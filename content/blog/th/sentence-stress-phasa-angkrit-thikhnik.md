@@ -9,7 +9,7 @@ tags: [sentence-stress, intonation, pronunciation, speaking]
 keyword: "sentence stress ภาษาอังกฤษ"
 cover: path
 coverAlt: "ผู้เรียนฝึกฝน sentence stress ภาษาอังกฤษ และจังหวะการลงน้ำหนักเสียงพร้อมคลื่นเสียงอะคูสติก"
-publishAt: 2026-12-15T20:16:00+07:00
+publishAt: 2027-01-06T09:32:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

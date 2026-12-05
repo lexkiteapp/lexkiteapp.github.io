@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { retry5xx, isNetErr, quota, quotaLine, quotaPct, rateWaitOf, noteQuota } from '../lib/retry5xx.mjs';
+import { retry5xx, isNetErr, quota, quotaLine, quotaPct, rateWaitOf, noteQuota, yieldToGate, GATE_RESERVE } from '../lib/retry5xx.mjs';
 let bad = 0; const ok = (c, m) => { if (!c) { bad++; console.error('✗', m); } };
 
 // 1) thư viện JS
@@ -71,4 +71,9 @@ for (const f of fs.readdirSync(WF).filter(f => /\.ya?ml$/.test(f))) fs.readFileS
   if (m && !/\|\|\s*(true|echo|:)|\|\s*\w/.test(m[0])) polls.push(`${f}:${i + 1}`);
 });
 ok(!polls.length, 'vòng thăm dò curl thiếu `|| true` (bash -e làm đỏ cả bước khi mạng chập chờn): ' + polls.join(', '));
+// 05/12: script bảo trì nhường hạn mức cho required-gate
+{ const f = rem => async () => ({ json: async () => ({ resources: { core: { remaining: rem, limit: 5000 } } }) }), q = o => yieldToGate('t', { log: () => {}, ...o });
+  ok(await q({ fetcher: f(GATE_RESERVE - 1) }) === true && await q({ fetcher: f(GATE_RESERVE) }) === false && await q({ fetcher: async () => { throw new Error('x'); } }) === false, 'yieldToGate: dưới ngưỡng → bỏ lượt; đủ/lỗi đọc → chạy');
+  for (const s of ['scripts/ci/main-red-retry.mjs', 'scripts/ci/main-red-age.mjs', 'scripts/ci/autopilot.mjs']) ok(/await yieldToGate\(/.test(fs.readFileSync(s, 'utf8')), s + ' phải nhường hạn mức cho cổng');
+  ok(/GH_RL_BUDGET_MS: '3700000'/.test(fs.readFileSync('.github/workflows/required-gate.yml', 'utf8')), 'required-gate phải chờ tới reset khi hết hạn mức'); }
 if (bad) process.exit(1); console.log('✓ retry5xx: dispatch workflow thử lại 5xx 3 lần, 4xx đỏ ngay, không còn gọi trần');

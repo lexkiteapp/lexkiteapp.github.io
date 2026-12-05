@@ -12,7 +12,7 @@ coverAlt: "Lexkite TOEFL iBT hazırlık modülü: 2026 yeni sınav yapısı ve s
 qualityScore: 91
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-03T08:45:00+03:00
+publishAt: 2027-03-04T20:25:00+03:00
 status: ready
 quiz: [
   {

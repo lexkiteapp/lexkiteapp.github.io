@@ -59,7 +59,7 @@ quiz: [
     explain: "O IELTS Reading dá um ponto por resposta certa e não desconta nada pelas erradas; um campo vazio só pode prejudicar."
   }
 ]
-publishAt: 2027-01-10T19:01:00-03:00
+publishAt: 2027-03-25T09:14:00-03:00
 ---
 
 Quem quer sair de uma banda 6,0 e chegar a 7,5 ou mais precisa, além de ler bem, de uma boa **gestão do tempo no IELTS Reading**. Diferente da prova de compreensão auditiva (*Listening*), na qual o ritmo dos áudios guia o andamento de cada bloco, na seção de leitura quem controla os 60 minutos é você, para três seções e 40 questões. No Academic são três textos longos que somam entre 2.150 e 2.750 palavras; no General Training, vários textos mais curtos e um longo, somando 2.150 a 2.375 palavras (Cambridge). O orçamento 15-20-25 abaixo foi pensado para o Academic.

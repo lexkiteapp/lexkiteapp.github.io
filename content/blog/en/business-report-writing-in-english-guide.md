@@ -9,7 +9,7 @@ tags: [business-report, business-english, report-writing, office-skills]
 keyword: "business report writing in english"
 cover: path
 coverAlt: "Comprehensive guide to business report writing in English with corporate structure"
-publishAt: 2027-01-05T12:04:00+05:30
+publishAt: 2027-02-05T07:09:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -9,7 +9,7 @@ tags: [time-management, business-english, productivity, speaking]
 keyword: "การจัดการเวลาภาษาอังกฤษในที่ทำงาน"
 cover: path
 coverAlt: "Lexkite วิศวกรพลังงานหมุนเวียนและโซลาร์ฟาร์มเจรจาการจัดการเวลาภาษาอังกฤษในที่ทำงาน"
-publishAt: 2026-12-12T08:30:00+07:00
+publishAt: 2026-12-28T19:53:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -9,7 +9,7 @@ tags: [toeic, part-5, dilbilgisi, kelime, sinav]
 keyword: "toeic part 5"
 cover: toeic
 coverAlt: "Lexkite TOEIC sayfası: deneme sınavları, Part bazlı çalışma ve TSL kelimeleri"
-publishAt: 2027-01-02T08:14:00+03:00
+publishAt: 2027-03-01T19:28:00+03:00
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

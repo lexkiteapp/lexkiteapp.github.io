@@ -9,7 +9,7 @@ tags: [grammar, relative-clauses, ielts, writing]
 keyword: "الجمل الموصولة في الإنجليزية"
 cover: write
 coverAlt: "شاشة غرفة الكتابة في Lexkite: اختيار الموضوع والأفكار والمفردات وبنية المقال ونموذج مقال بدرجة ثمانية مع شروح"
-publishAt: 2026-12-23T20:05:00+03:00
+publishAt: 2027-01-30T12:20:00+03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

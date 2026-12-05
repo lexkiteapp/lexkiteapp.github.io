@@ -9,7 +9,7 @@ tags: [time-management, business-english, workplace-communication, speaking]
 keyword: "ऑफिस में टाइम मैनेजमेंट इंग्लिश"
 cover: home
 coverAlt: "Lexkite का आज वाला पेज: आज दोहराने वाले कार्ड, दिन के काम और आज की योजना"
-publishAt: 2027-01-01T08:14:00+05:30
+publishAt: 2027-02-26T08:15:00+05:30
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

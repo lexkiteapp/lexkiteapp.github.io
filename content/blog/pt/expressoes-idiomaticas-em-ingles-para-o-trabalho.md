@@ -9,7 +9,7 @@ tags: [idioms, business-english, trabalho, vocabulario]
 keyword: "expressões idiomáticas em inglês para o trabalho"
 cover: path
 coverAlt: "Infográfico com expressões idiomáticas em inglês para o ambiente de trabalho e reuniões"
-publishAt: 2026-12-25T09:17:00-03:00
+publishAt: 2027-02-05T21:51:00-03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

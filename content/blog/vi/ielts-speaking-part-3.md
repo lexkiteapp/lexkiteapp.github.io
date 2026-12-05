@@ -42,7 +42,7 @@ quiz: [
     explain: "Bước Alternative thêm một góc nhìn khác (on the other hand, unless…), giúp câu trả lời có chiều sâu thay vì chỉ một chiều."
   }
 ]
-publishAt: 2027-01-04T07:24:00+07:00
+publishAt: 2027-03-05T20:25:00+07:00
 ---
 Nhiều bạn đi thi về kể: "Part 2 em nói ổn, nhưng sang Part 3 thì đuối hẳn". Đó là cảm giác rất phổ biến, vì **IELTS Speaking Part 3** đổi luật chơi: bạn không còn kể chuyện của mình nữa mà phải bàn về xã hội, giải thích nguyên nhân, so sánh và dự đoán. Tin tốt là phần này có khuôn tư duy rõ ràng, luyện được trong vài tuần. Bài viết dưới đây đi từ cách giám khảo đặt câu hỏi đến khung trả lời, ngôn ngữ cần có và các lỗi riêng của người Việt.
 

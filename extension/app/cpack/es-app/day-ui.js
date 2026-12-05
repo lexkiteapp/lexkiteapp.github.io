@@ -172,13 +172,17 @@
     const words = W.map((w, k) => `<div class="row" style="align-items:flex-start;gap:.6rem;padding:.35rem 0"><button type="button" class="icon-btn sm" data-sp="${esc(w[0])}" aria-label="${esc(w[0])}">🔊</button>
       <div><b lang="${TL}">${art(w) ? `<span class="muted">${esc(art(w).trim())}</span>${/'$/.test(art(w)) ? '' : ' '}` : ''}${esc(w[0])}</b>${w[5] ? ` <span class="small muted" lang="${TL}">(${esc(w[5])})</span>` : ''} <span class="ipa">/${esc(w[2])}/</span> <span class="muted small">${esc(w[1])}</span><div dir="auto">${esc(G[k])}</div><div class="small muted" lang="${TL}">${esc(w[3])} <button type="button" class="icon-btn sm" data-sp="${esc(w[3])}" aria-label="${esc(w[3])}">🔊</button></div></div></div>`).join('');
     view.innerHTML = `${window.Target ? Target.chip(TL) : ''}<div class="page-head"><div><h1>${esc(fmt(u('dy'), { n: n + 1 }))}</h1><p class="muted"><span class="chip">${lv}</span> ${esc(fmt(u('pr'), { d: n + 1, t: DAYS.length, p: doneOf(n, d).length }))}</p>${goalOf(n) ? `<p dir="auto" class="tp-goal">🎯 ${esc(goalOf(n))}</p>` : ''}</div><a class="btn ghost" href="${home()}">${esc(u('ti'))}</a></div>
-      ${has('w') ? row('w', u('w'), words + `<button type="button" class="btn ${have.includes('w') ? '' : 'primary'}" id="dsMk">${esc(u('mk'))}</button>`) : ''}
+      ${has('w') ? row('w', u('w'), words + `<div class="row" style="gap:.5rem;flex-wrap:wrap"><button type="button" class="btn ${have.includes('w') ? '' : 'primary'}" id="dsPr">${esc(t('Luyện tập'))}</button><button type="button" class="btn" id="dsMk">${esc(u('mk'))}</button></div>`) : ''}
       ${row('g', u('g') + ' · ' + gxOf(gid), '', `${route('vocab')}?lv=${lv}&p=${encodeURIComponent(gid)}`)}
       ${has('p') ? row('p', u('p') + ' · ' + pxOf(tp), '', `${route('skills')}?tp=${tp}&m=${m}`) : ''}
       ${call ? row('c', u('c') + ' · ' + call.title, `<p class="small muted" lang="${TL}">${esc(call.role)}</p>`, `#/call/${encodeURIComponent(cid)}`) : ''}
       ${full(n, d) ? `<div class="card center" role="status"><b>${esc(u('fin'))}</b></div>` : ''}`;
     view.querySelectorAll('[data-sp]').forEach(x => { x.onclick = () => speak(x.dataset.sp); });
     view.querySelectorAll('a[data-s]').forEach(x => { x.onclick = () => ls(CTX(), JSON.stringify({ d: n, s: x.dataset.s }), 1); });
+    // Luyện từ mới (docs/TARGET-PARITY.md P2): bài trắc nghiệm trong khung bài học (js/espr.js) – chọn nghĩa + điền từ vào câu ví dụ; xong → đánh dấu bước w + đưa từ vào Ôn tập (như "Đánh dấu xong")
+    const pr = $('#dsPr'); if (pr) pr.onclick = async () => { const gl = (X().wdl || {})[lang()] ? lang() : 'en'; ls(CTX(), null, 1);
+      try { await App.need('espr'); } catch (e) { return; }
+      App.espr(lv, undefined, TL, { words: W.map((w, k) => ({ w: w[0], g: G[k], ex: w[3] })), lang: gl, back: home(), next: () => day(n, d), done: async () => { mark(n, 'w'); try { await toDeck(d[0], d[1]); } catch (e) { /* lưu thẻ lỗi: bước vẫn ghi */ } } }); };
     const mk = $('#dsMk'); if (mk) mk.onclick = async () => { mark(n, 'w'); let k = 0; try { k = await toDeck(d[0], d[1]); } catch (e) { /* lưu thẻ lỗi: bước vẫn ghi */ } day(n, d); if (k && UI.toast) UI.toast(fmt(u('sv'), { n: k })); };
   }
 })();

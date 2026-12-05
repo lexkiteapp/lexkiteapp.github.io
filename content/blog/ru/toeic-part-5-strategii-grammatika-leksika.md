@@ -9,7 +9,7 @@ tags: [toeic, part-5, grammatika, leksika, ekzamen]
 keyword: "toeic part 5"
 cover: toeic
 coverAlt: "Страница TOEIC в Lexkite: пробные тесты, тренировка по Part и словарь TSL"
-publishAt: 2027-01-02T08:45:00+03:00
+publishAt: 2027-03-01T19:28:00+03:00
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

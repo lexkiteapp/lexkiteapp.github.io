@@ -9,7 +9,7 @@ tags: [grammar, relative-clauses, writing, b1]
 keyword: "relative clauses ในภาษาอังกฤษ"
 cover: phrases
 coverAlt: "สมุดวลีและโครงสร้างใน Lexkite เพิ่มวลีหรือประโยค ดูบทความตัวอย่างที่ชี้โครงสร้าง และติดป้าย Task หรือ band"
-publishAt: 2026-12-26T21:30:00+07:00
+publishAt: 2027-02-08T21:02:00+07:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

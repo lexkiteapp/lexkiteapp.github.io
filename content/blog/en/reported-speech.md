@@ -42,7 +42,7 @@ quiz: [
     explain: "Advise follows the pattern advise + person + to-infinitive. Suggest does not take a person + to-infinitive, and say does not take a personal object."
   }
 ]
-publishAt: 2026-12-08T12:53:00+05:30
+publishAt: 2026-12-11T08:44:00+05:30
 ---
 **Reported speech** (also called indirect speech) is how we tell someone what another person said without quoting their exact words. *"I'm running late,"* becomes *She said she was running late.* Three things usually change: the **pronouns**, the **tense**, and words for **time and place**. Questions and commands follow their own patterns, and the reporting verb you choose (*say, tell, ask, advise, promise*) affects the grammar after it.
 

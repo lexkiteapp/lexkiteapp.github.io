@@ -3,12 +3,13 @@
 import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module';
 import { chromium } from 'playwright';
 import { serve } from './stitch-screens.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 const ROOT = path.resolve(process.argv[2] || 'web'), OUT = process.argv[3] || 'out/stories-e2e'; fs.mkdirSync(OUT, { recursive: true });
 const AXE = createRequire(import.meta.url).resolve('axe-core');
 let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.error('✗', m); } else console.log('✓', m); };
 
 async function run(tag, ctxOpts, lang) {
-  const browser = await chromium.launch(), ctx = await browser.newContext({ ...ctxOpts, serviceWorkers: 'block' }); await serve(ctx, ROOT);
+  const browser = apiOffline(await chromium.launch()), ctx = await browser.newContext({ ...ctxOpts, serviceWorkers: 'block' }); await serve(ctx, ROOT);
   const page = await ctx.newPage(), errs = [];
   page.on('pageerror', e => errs.push(e.message));
   const url = h => `https://lk.test/app/?sandbox=1&hl=${lang}#/${h}`, mobile = ctxOpts.viewport.width < 600;

@@ -9,7 +9,7 @@ tags: [time-management, business-eigo, productivity, speaking]
 keyword: "ビジネス英語の時間管理表現"
 cover: path
 coverAlt: "Lexkite ゲーム開発エンジニアが議論するビジネス英語の時間管理表現とタスク優先度交渉"
-publishAt: 2026-12-25T09:47:00+09:00
+publishAt: 2027-02-05T21:51:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

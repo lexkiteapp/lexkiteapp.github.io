@@ -9,7 +9,7 @@ tags: [business-english, workplace-communication, email-acronyms, vocabulary]
 keyword: "ऑफिस में इंग्लिश शॉर्ट फॉर्म्स"
 cover: phrases
 coverAlt: "Lexkite की फ्रेज़ नोटबुक: उपयोगी वाक्यांश और वाक्य जोड़ने और सहेजने की स्क्रीन, जहाँ ईमेल के वाक्य रखे जा सकते हैं"
-publishAt: 2027-01-06T09:46:00+05:30
+publishAt: 2027-03-13T07:25:00+05:30
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

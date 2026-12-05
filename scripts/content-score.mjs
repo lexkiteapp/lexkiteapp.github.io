@@ -11,6 +11,7 @@ import fs from 'node:fs';
 import { execFileSync, spawnSync } from 'node:child_process';
 import { loadContent } from './lib/content-load.mjs';
 import { loadAllPlus, key } from './lexicon/lib.mjs';
+import { WORD_TARGET } from './lexicon/target.mjs';
 import { auditBank } from './content-qa/bank-audit.mjs';
 
 const ARG = process.argv.slice(2), BUDGET = 'content/pipeline/score.budget.json', OUT = 'content/pipeline/SCORE.md';
@@ -74,7 +75,8 @@ const grammar = C.GRAMMAR || [], gLv = l => grammar.filter(g => g.level === l).l
 const readLv = l => +(S['Bài đọc ngắn']?.[l] || 0);
 const roleplay = (() => { const w = { self: {} }; w.window = w.self; for (const d of ['web/js/roleplay', 'web/cpack/roleplay']) for (const f of ls(d, /^data-.*\.js$/)) { try { new Function('self', 'window', rd(d + '/' + f))(w.self, w.self); } catch {} } return (w.self.ROLEPLAY || []).length; })(); // lô lớn ở web/cpack (tải lười, ngoài ngân sách web/js)
 // Thành phần đếm tuyệt đối so với chuẩn cố định → thêm nội dung không bao giờ làm tụt điểm; chỉ xoá/lỗi/thiếu trường bắt buộc mới tụt.
-const VSTD = 20000; // kho đích 20k từ#loại (docs/CONTENT-WORLD-PLAN.md §2)
+const VSTD = WORD_TARGET; // đích kho từ#loại (owner 5/12, scripts/lexicon/target.mjs)
+const PACK_STD = 20000; // gói nghĩa từ theo ngôn ngữ (mảng i18n) – owner chỉ đổi đích kho từ, chỉ tiêu này giữ nguyên
 // Chuẩn đề thi "đủ format + nhiều đề hoàn chỉnh" (≈ 20 đề IELTS, 10 TOEIC/TOEFL) – cố định, độc lập với targets.json
 const EXAM_STD = { 'IELTS Listening': 800, 'IELTS Reading AC': 800, 'IELTS Reading GT': 400, 'IELTS Writing Task 2': 200, 'IELTS Writing Task 1 Academic': 80,
   'TOEIC Listening': 1000, 'TOEIC Reading': 1000, 'TOEIC Speaking & Writing': 190, 'TOEFL Reading': 500, 'TOEFL Listening': 400, 'TOEFL Writing': 200, 'TOEFL Speaking': 300 };
@@ -85,7 +87,8 @@ const BJ = ex('content/pipeline/bank-judge.json') ? JSON.parse(rd('content/pipel
 const pen = (v, free, k) => Math.max(0, 100 - Math.max(0, v - free) * k); // ≤ free % = 100 điểm, mỗi % vượt trừ k điểm
 // ---------- Ngôn ngữ đích (content/target/<tl>): chuẩn A1→B2 cố định, độ phủ × tỉ lệ từ qua cổng (đủ 15 nghĩa + IPA + ví dụ + điểm giám khảo ≥ 4) ----------
 // Trục này KHÔNG vào "Tổng" (tránh kéo sàn Tổng cũ); có sàn riêng "target" (+ "target:<tl>") chỉ tăng. Mọi ngôn ngữ cùng một chuẩn → ja/ko/pt thua es/fr là đo thật.
-const TLS = ['es', 'fr', 'ja', 'ko', 'pt'], TSTD = { words: 3000, grammar: 165, drills: 495, cando: 150, calls: 24, pron: 8, placement: 40 };
+// TL_AVG = ngôn ngữ vào trung bình "target" (sàn cũ giữ nguyên nghĩa); khóa mới có sàn riêng target:<tl>, vào trung bình khi đã đạt
+const TL_AVG = ['es', 'fr', 'ja', 'ko', 'pt'], TLS = [...TL_AVG, 'de'], TSTD = { words: 3000, grammar: 165, drills: 495, cando: 150, calls: 24, pron: 8, placement: 40 };
 const jr = p => { try { return JSON.parse(rd(p)); } catch { return null; } };
 const TLM = {};
 for (const tl of TLS) {
@@ -153,13 +156,14 @@ const AREAS = {
   i18n: { name: 'i18n', err: 0, parts: [
     ['ngôn ngữ đạt i18n-qa', qaRows.reduce((a, q) => a + (1 - Math.min(1, q.hard / NK)), 0), LANGS.length, 45],
     ['nhãn ngắn dịch tay', qaRows.reduce((a, q) => a + (1 - Math.min(1, q.short / NK)), 0), LANGS.length, 10],
-    ['gói nghĩa từ theo ngôn ngữ', packs.reduce((a, k) => a + Math.min(1, k / VSTD), 0), LANGS.length, 20],
+    ['gói nghĩa từ theo ngôn ngữ', packs.reduce((a, k) => a + Math.min(1, k / PACK_STD), 0), LANGS.length, 20],
     ['điểm bản xứ (native-score/5)', nativeAvg, 5, 25, 1]] },
 
   'target:es': { name: 'Đích es', err: 0, items: Math.max(1, TLM.es.wordsAll), parts: tlParts('es') },
   'target:fr': { name: 'Đích fr', err: 0, items: Math.max(1, TLM.fr.wordsAll), parts: tlParts('fr') },
   'target:ja': { name: 'Đích ja', err: 0, items: Math.max(1, TLM.ja.wordsAll), parts: tlParts('ja') },
   'target:ko': { name: 'Đích ko', err: 0, items: Math.max(1, TLM.ko.wordsAll), parts: tlParts('ko') },
+  'target:de': { name: 'Đích de', err: 0, items: Math.max(1, TLM.de.wordsAll), parts: tlParts('de') },
   'target:pt': { name: 'Đích pt', err: 0, items: Math.max(1, TLM.pt.wordsAll), parts: tlParts('pt') },
   'parity:es': { name: 'Ngang EN es', err: 0, items: Math.max(1, TLM.es.wordsAll), parts: parityParts('es') },
   'parity:fr': { name: 'Ngang EN fr', err: 0, items: Math.max(1, TLM.fr.wordsAll), parts: parityParts('fr') },
@@ -179,8 +183,8 @@ for (const [id, A] of Object.entries(AREAS)) {
 }
 const core = Object.entries(out).filter(([k]) => !k.startsWith('target:') && !k.startsWith('parity:')).map(([, v]) => v);
 const total = r1(core.reduce((a, x) => a + x.score, 0) / core.length);
-out.target = { name: 'Ngôn ngữ đích', score: r1(TLS.reduce((a, t) => a + out['target:' + t].score, 0) / TLS.length), coverage: 0, pass: 100, errors: 0, parts: [] }; // trung bình 5 ngôn ngữ; sàn riêng
-out.parity = { name: 'Đích ngang tiếng Anh', score: r1(TLS.reduce((a, t) => a + out['parity:' + t].score, 0) / TLS.length), coverage: 0, pass: 100, errors: 0, parts: [] }; // chuẩn cao (TARGET-PARITY.md); sàn riêng
+out.target = { name: 'Ngôn ngữ đích', score: r1(TL_AVG.reduce((a, t) => a + out['target:' + t].score, 0) / TL_AVG.length), coverage: 0, pass: 100, errors: 0, parts: [] }; // trung bình 5 ngôn ngữ; sàn riêng
+out.parity = { name: 'Đích ngang tiếng Anh', score: r1(TL_AVG.reduce((a, t) => a + out['parity:' + t].score, 0) / TL_AVG.length), coverage: 0, pass: 100, errors: 0, parts: [] }; // chuẩn cao (TARGET-PARITY.md); sàn riêng
 
 // ---------- Sàn (chỉ tăng) ----------
 const budget = ex(BUDGET) ? JSON.parse(rd(BUDGET)) : {};

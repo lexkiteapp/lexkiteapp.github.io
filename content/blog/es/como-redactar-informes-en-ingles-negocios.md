@@ -9,7 +9,7 @@ tags: [informes, business-english, redaccion, oficina]
 keyword: "cómo redactar informes en inglés"
 cover: path
 coverAlt: "Infografía sobre cómo redactar informes en inglés de negocios y estructura corporativa"
-publishAt: 2026-12-15T07:46:00-06:00
+publishAt: 2027-01-06T09:32:00-06:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

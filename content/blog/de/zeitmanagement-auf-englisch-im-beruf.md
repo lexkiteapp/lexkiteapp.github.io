@@ -9,7 +9,7 @@ tags: [time-management, business-english, productivity, speaking]
 keyword: "zeitmanagement auf englisch im beruf"
 cover: path
 coverAlt: "Lexkite Leitfaden für Zeitmanagement auf Englisch im Beruf und Prioritätensetzung"
-publishAt: 2026-12-25T08:49:00+01:00
+publishAt: 2027-02-05T21:51:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

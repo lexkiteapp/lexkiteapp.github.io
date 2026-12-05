@@ -10,7 +10,7 @@ keyword: "oet vs ielts for nurses"
 cover: goal
 coverAlt: "Lexkite goal and study plan screen with exam choice, target score, test date and weekly hours"
 coverArt: {mood: think, icon: target}
-publishAt:
+publishAt: 2027-06-23T20:09:00+05:30
 factChecked: 2026-12-03
 qualityScore: 95
 author: Lexkite

@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import { chromium } from 'playwright';
 import { serve } from './ux-guard-lib.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 const argv = process.argv.slice(2), flag = n => { const i = argv.indexOf(n); return i < 0 ? null : argv.splice(i, 2)[1]; };
 const LABEL = flag('--label') || 'sau', REPORT = argv.includes('--report-only'), [ROOT = 'web', OUT = 'out/shell-responsive'] = argv.filter(a => a !== '--report-only');
 fs.mkdirSync(OUT, { recursive: true });
@@ -18,7 +19,7 @@ for (const w of [1280, 1440]) for (const zoom of [1.5, 2]) CASES.push({ win: w, 
 for (const w of [360, 1280]) CASES.push({ win: w, zoom: 1, lang: 'vi', th: 'light', routes: ['home'] });
 for (const w of [768, 1280]) CASES.push({ win: w, zoom: 1, lang: 'de', th: 'dark', routes: ['home'] });
 for (const c of CASES) c.vw = Math.floor(c.win / c.zoom);
-const browser = await chromium.launch();
+const browser = apiOffline(await chromium.launch());
 const rows = [], fails = [];
 const measure = () => {
   const vis = e => { if (!e) return false; const r = e.getBoundingClientRect(), c = getComputedStyle(e); return r.width > 0 && r.height > 0 && c.visibility !== 'hidden' && c.display !== 'none' && r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth; };

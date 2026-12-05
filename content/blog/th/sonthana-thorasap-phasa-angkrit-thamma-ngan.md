@@ -9,7 +9,7 @@ tags: [telephoning, business-english, thorasap, speaking]
 keyword: "สนทนาโทรศัพท์ภาษาอังกฤษทำงาน"
 cover: path
 coverAlt: "แผนการเรียนรู้ทักษะการสนทนาโทรศัพท์ภาษาอังกฤษในที่ทำงานบน Lexkite"
-publishAt: 2026-12-17T08:36:00+07:00
+publishAt: 2027-01-12T09:41:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

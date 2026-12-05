@@ -14,7 +14,7 @@ factChecked: 2026-11-03
 author: Lexkite
 status: ready
 coverArt: {mood: cheer, icon: pen}
-publishAt: 2026-12-24T20:04:00+07:00
+publishAt: 2027-02-02T19:17:00+07:00
 quiz: [
   {
     q: "Apa kepanjangan dan arti tepat dari singkatan EOD dalam tenggat waktu kerja?",

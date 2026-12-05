@@ -9,7 +9,7 @@ tags: [feedback, ingles-corporativo, lideranca, speaking]
 keyword: "como dar feedback em inglês"
 cover: path
 coverAlt: "Trilha de aprendizado para feedback profissional em inglês na Lexkite"
-publishAt: 2026-12-22T19:33:00-03:00
+publishAt: 2027-01-27T08:09:00-03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

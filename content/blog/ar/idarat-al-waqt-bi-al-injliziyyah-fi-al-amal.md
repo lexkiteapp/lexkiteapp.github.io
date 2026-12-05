@@ -9,7 +9,7 @@ tags: [time-management, business-english, workplace-communication, speaking]
 keyword: "إدارة الوقت بالإنجليزية في العمل"
 cover: home
 coverAlt: "صفحة اليوم في Lexkite: عدد البطاقات المطلوب مراجعتها ومهام اليوم وخطة اليوم"
-publishAt: 2026-12-28T19:51:00+03:00
+publishAt: 2027-02-14T08:34:00+03:00
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

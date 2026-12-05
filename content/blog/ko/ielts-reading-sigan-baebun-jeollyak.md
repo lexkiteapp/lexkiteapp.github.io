@@ -9,7 +9,7 @@ tags: [ielts, reading, time-management, exam-tips]
 keyword: "아이엘츠 리딩 시간 배분"
 cover: reading
 coverAlt: "A2부터 C1까지 IELTS 스타일 지문이 나열된 Lexkite 리딩 라이브러리"
-publishAt: 2027-01-02T19:51:00+09:00
+publishAt: 2027-02-27T08:15:00+09:00
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

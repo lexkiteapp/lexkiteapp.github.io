@@ -12,7 +12,7 @@ coverAlt: "Интерфейс модуля подготовки к TOEFL iBT н�
 qualityScore: 91
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2026-12-29T19:51:00+03:00
+publishAt: 2027-02-17T08:15:00+03:00
 status: ready
 quiz: [
   {

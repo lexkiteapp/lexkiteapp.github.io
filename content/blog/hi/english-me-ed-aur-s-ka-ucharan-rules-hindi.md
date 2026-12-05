@@ -9,7 +9,7 @@ tags: [phonetics, pronunciation, grammar, ipa]
 keyword: "अंग्रेज़ी में ed और s के उच्चारण के नियम"
 cover: practice-speak
 coverAlt: "Lexkite उच्चारण अभ्यास: एक वाक्यांश बोलकर आवाज़ से स्कोर पाने की स्क्रीन"
-publishAt: 2026-12-22T12:26:00+05:30
+publishAt: 2027-01-27T08:09:00+05:30
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

@@ -14,7 +14,7 @@ factChecked: 2026-11-05
 author: Lexkite
 status: ready
 coverArt: {mood: cheer, icon: pen}
-publishAt: 2026-12-30T19:51:00+03:00
+publishAt: 2027-02-20T07:05:00+03:00
 quiz: [
   {
     q: "New York'taki bir meslektaşınız size \"Please send it by EOD Friday.\" yazdı. Yanlış anlaşılmayı en iyi ne önler?",

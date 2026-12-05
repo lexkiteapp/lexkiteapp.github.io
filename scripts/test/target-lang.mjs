@@ -23,7 +23,7 @@ function env() {
   sb.self = sb; sb.globalThis = sb; vm.createContext(sb);
   return { sb, ls, mem };
 }
-const ready = T => { T.TABLE.pt.ready = T.TABLE.fr.ready = T.TABLE.ja.ready = T.TABLE.ko.ready = true; return T; }; // các ca logic cờ/thẻ giả định khóa đã sẵn sàng; luật ready:false có khối riêng ở cuối tệp
+const ready = T => { T.TABLE.pt.ready = T.TABLE.fr.ready = T.TABLE.ja.ready = T.TABLE.ko.ready = T.TABLE.de.ready = true; return T; }; // các ca logic cờ/thẻ giả định khóa đã sẵn sàng; luật ready:false có khối riêng ở cuối tệp
 const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
 
 // ---------- 1) cờ + ngôn ngữ hiện tại ----------
@@ -44,7 +44,7 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
 // ---------- 1b) es: cờ es_course RIÊNG, mặc định tắt (docs/specs/spanish-course.md W0) ----------
 {
   const { sb, ls } = env(); load(sb, 'web/js/target.js'); const T = ready(sb.Target);
-  ok(T.LANGS.join() === 'en,pt,es,fr,ja,ko' && !T.enabled('es') && T.avail().join() === 'en', 'es: mặc định tắt, chỉ chọn được en');
+  ok(T.LANGS.join() === 'en,pt,es,fr,ja,de,ko' && !T.enabled('es') && T.avail().join() === 'en', 'es: mặc định tắt, chỉ chọn được en');
   T.set('es'); ok(T.cur() === 'en', 'cờ es tắt: chọn es vẫn ra en');
   ls.set('lk.pt', '1'); ok(T.cur() === 'en' && !T.enabled('es') && T.avail().join() === 'en,pt', 'bật pt KHÔNG bật es');
   ls.set('lk.es', '1'); ok(T.cur() === 'es' && T.avail().join() === 'en,pt,es', 'lk.es=1 → es');
@@ -65,7 +65,7 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
   cfg({ es_course: '0', es_course_pct: '100' }); ok(!T.enabled('es'), 'es_course=0 rõ ràng thắng pct');
   // quản trị (App.isAdmin ghi lk.adm=1): mọi ngôn ngữ beta bật như lk.<tl>=1 dù ngoài nhóm %/cờ 0; kill vẫn thắng; người thường không có lk.adm → không đổi
   cfg({ es_course_pct: '10' }); ls.set('lk.esb', '50'); ok(!T.enabled('es') && !T.enabled('fr') && !T.enabled('pt'), 'ngoài nhóm 10 %, không phải quản trị → tắt');
-  ls.set('lk.adm', '1'); ok(T.enabled('es') && T.enabled('fr') && T.enabled('pt') && T.enabled('ja') && T.enabled('ko') && T.avail().join() === 'en,pt,es,fr,ja,ko', 'lk.adm=1 → es, fr, pt, ja, ko đều bật');
+  ls.set('lk.adm', '1'); ok(T.enabled('es') && T.enabled('fr') && T.enabled('pt') && T.enabled('ja') && T.enabled('ko') && T.enabled('de') && T.avail().join() === 'en,pt,es,fr,ja,de,ko', 'lk.adm=1 → es, fr, pt, ja, ko đều bật');
   cfg({ es_course: '0' }); ok(T.enabled('es'), 'quản trị thấy es kể cả cờ es_course=0');
   cfg({ es_kill: '1' }); ok(!T.enabled('es') && T.enabled('fr'), 'es_kill=1 vẫn tắt es cho quản trị (công tắc khẩn)');
   ls.delete('lk.adm'); ok(!T.enabled('fr'), 'bỏ lk.adm → fr tắt lại');
@@ -89,7 +89,7 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
 {
   const ux = rd('web/js/ux1.js'), { sb } = env(); load(sb, 'web/js/target.js'); const T = ready(sb.Target);
   ok(/Target\.cur\(\) !== 'en'[^;]*Target\.homeOf\(Target\.cur\(\)\)/.test(ux) && /location\.replace\(tlHome\)/.test(ux), 'ux1.map: tl≠en → vào lộ trình của ngôn ngữ đích, không vẽ lộ trình IELTS');
-  ok(T.LANGS.filter(k => k !== 'en').every(k => k === 'fr' || k === 'ja' || k === 'ko' /* fr, ja, ko: trang chủ = lộ trình ngày W4 */ || /^#\/practice\//.test(T.table(k).home || '')), 'mọi ngôn ngữ đích có trang chủ riêng');
+  ok(T.LANGS.filter(k => k !== 'en').every(k => k === 'fr' || k === 'ja' || k === 'ko' || k === 'de' /* fr, ja, ko: trang chủ = lộ trình ngày W4 */ || /^#\/practice\//.test(T.table(k).home || '')), 'mọi ngôn ngữ đích có trang chủ riêng');
 }
 
 // ---------- 1c) nhãn ngôn ngữ đích (W7a): en = rỗng; es = huy hiệu cờ+tên → Cài đặt; mark chèn đúng 1 lần ----------
@@ -110,7 +110,7 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
   ok(T.kokoroVoice('en-US') === 'af_heart' && T.kokoroVoice('en-GB') === 'bf_emma' && T.kokoroVoice(undefined) === 'bf_emma' && T.kokoroVoice('en-AU') === 'bf_emma', 'Kokoro en như cũ (US af_heart, còn lại bf_emma)');
   ok(T.wordVoice('en-US') === 'af_heart' && T.wordVoice('en-GB') === 'bf_emma', 'file từ en như cũ');
   ok(T.accent('en-US') === 'en-US' && T.accent('en-GB') === 'en-GB', 'accent en = Cài đặt');
-  ok(T.prefixFor('en-GB') === 'en' && T.prefixFor('de-DE') === 'en' && T.prefixFor('') === 'en', 'lọc giọng: accent tiếng Anh/lạ → en như cũ');
+  ok(T.prefixFor('en-GB') === 'en' && T.prefixFor('it-IT') === 'en' && T.prefixFor('') === 'en', 'lọc giọng: accent tiếng Anh/lạ → en như cũ');
   ok(T.recLang('en', 'en-US') === 'en-US' && T.recLang('en', undefined) === 'en-GB', 'nhận giọng en như cũ');
   ok(T.speechLang('pt') === 'pt-BR' && T.recLang('pt', 'en-GB') === 'pt-BR' && T.prefixFor('pt-BR') === 'pt' && T.kokoroVoice('pt-BR') === 'pf_dora', 'pt: pt-BR + pf_dora');
   ok(T.wordVoice('pt-BR') === '' && !T.isEn('pt-BR') && T.isEn('en-GB') && T.isEn(''), 'pt chưa có file từ → giọng máy; isEn');
@@ -212,6 +212,8 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
   fs.writeFileSync(raw, JSON.stringify(rep)); ok(JSON.stringify(readReport(core)) === JSON.stringify(rep), 'đọc được báo cáo thô cũ');
   writeReport(core, rep); ok(!fs.existsSync(raw) && fs.existsSync(reportFile(core)) && JSON.stringify(readReport(core)) === JSON.stringify(rep), 'ghi gzip, bỏ bản thô, đọc lại khớp');
   fs.rmSync(td, { recursive: true, force: true });
+  const plain = fs.readdirSync('content/target').flatMap(tl => fs.readdirSync('content/target/' + tl).filter(f => f.endsWith('.report.json')).map(f => `content/target/${tl}/${f}`));
+  ok(!plain.length, 'báo cáo lô chưa nén (docs/STORAGE.md §2c) – chạy: gzip -9 -n ' + plain.join(' '));
   for (const tl of fs.readdirSync('content/target')) for (const c of coreFiles(tl)) if (fs.existsSync(reportFile(c))) ok(Array.isArray(readReport(c).rejected || []), 'báo cáo hỏng ' + c);
   const sc = structuredClone(deck); sc.words[0].gl.ja = 'casa'; sc.words[1].gl.vi = sc.words[1].word; const e3 = validate(sc);
   ok(e3.some(e => /ja sai chữ viết/.test(e)) && e3.some(e => /nghĩa vi = nguyên từ/.test(e)), 'cổng bắt nghĩa sai chữ viết + vi = nguyên từ');
@@ -332,7 +334,7 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
   ok(/w\.pron \? \{ pron: w\.pron, romaja: w\.romaja/.test(rd('web/js/settings.js')) && /tiếng Hàn vào Sổ từ/.test(rd('web/js/settings.js')), 'settings.js: thẻ ko giữ pron/romaja/conj + thông báo tiếng Hàn');
   const V = readJSON('scripts/word-audio/tl-voices.json'); ok(!V.ko.voices.length && V.ko.ipaCheck === 'pron' && V.ko.cut === false && V.ko.require.every(r => V.ko.alts.some(a => a.label === r)) && V.ko.alts.every(a => a.engine === 'supertonic' && /Open RAIL-M/.test(a.name)) && /g2pk2/.test(V.ko.pip), 'tl-voices.json: ko (không Kokoro; Supertonic 3 Open RAIL-M; phát âm seed ↔ g2pk2)');
   ok(/supertonic/.test(rd('scripts/word-audio/tl_piper.py')) && /ipaCheck'\) == 'pron'/.test(rd('scripts/word-audio/tl_ipa.py')) && /!VOICES\.length/.test(rd('scripts/word-audio/tl-sample.mjs')), 'lượt mẫu: động cơ supertonic, kiểm pron g2pk2, bỏ Kokoro khi bảng không có giọng');
-  ok(/word-audio-ko/.test(rd('.github/workflows/word-audio-tl.yml')) && /tl: \[pt, es, fr, ja, ko\]/.test(rd('.github/workflows/target-content.yml')), 'workflow: nhãn word-audio-ko + ma trận target-content có ko');
+  ok(/word-audio-ko/.test(rd('.github/workflows/word-audio-tl.yml')) && /tl: \[pt, es, fr, ja, ko, de\]/.test(rd('.github/workflows/target-content.yml')), 'workflow: nhãn word-audio-ko + ma trận target-content có ko');
   const { TL_GEN } = await import('../target/tl-gen.mjs'); ok(TL_GEN.ko.variant === 'ko-KR' && TL_GEN.ko.kaikki === 'Korean' && /ko\.wiktionary\.org/.test(TL_GEN.ko.source.url) && /ko_full/.test(TL_GEN.ko.source.name) && TL_GEN.ko.one.test('집') && !TL_GEN.ko.one.test('ㄱ'), 'tl-gen.mjs: dòng ko');
   { const { fetchRetry } = await import('../target/tl-gen.mjs'); const waits = [], st = [429, 503, 200], go = codes => fetchRetry('u', { fetchFn: async () => { const s = codes.shift(); return { ok: s === 200, status: s, headers: new Map(s === 429 ? [['retry-after', '7']] : []), text: async () => 'x' }; }, wait: async ms => waits.push(ms), tries: 3 });
     ok(await go(st) === 'x' && waits.join() === '7000,10000', 'fetchRetry: 429 theo Retry-After, 5xx giãn dần, rồi trả nội dung');
@@ -340,6 +342,16 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
   { const { koCands } = await import('../target/tl-gen.mjs'); const c = await koCands(u => Promise.resolve(/wiktionary/.test(u) ? ': [[것]]\n: [[오다]] (자동사)\n: [[오다]]\n' : '오다 9\n먹었어요 5\n'));
     ok(TL_GEN.ko.cands === koCands && c.map(x => x.form).join() === '것,오다,먹었어요' && c[1].lemma === true && !c[2].lemma && c[2].rank === 3, 'koCands: 5800 từ cơ bản (mục từ, đứng trước) rồi FrequencyWords, bỏ trùng'); }
 }
+// ---------- 4f) de (W0): cờ riêng de_course/de_course_pct/de_kill (mặc định tắt) + bộ từ mẫu de (giống m/f/n, số nhiều, danh từ viết hoa) ----------
+{ const deck = readJSON(seedPath('de')), err = validate(deck, { img: imgKeys() });
+  ok(!err.length, 'seed de đúng schema + cổng: ' + err.slice(0, 5).join(' | '));
+  ok(deck.words.length === 30 && deck.variant === 'de-DE' && deck.words.every(w => MEAN_LANGS.every(L => w.gl[L]) && w.gl.de === w.word && w.ex.de && w.ex.en), 'seed de = 30 từ, đủ nghĩa 15 ngôn ngữ');
+  const bad = structuredClone(deck), W = x => bad.words.find(w => w.word === x);
+  W('Haus').gender = 'mf'; delete W('Hund').plural; W('Katze').word = 'katze'; W('Brot').ex.de = 'Heuer kaufen wir Brot.';
+  const e2 = validate(bad, { img: imgKeys() });
+  ok([/Haus: .*giống/, /Hund: .*số nhiều/, /katze: danh từ phải viết hoa/, /Brot: câu ví dụ lệch chuẩn/].every(re => e2.some(e => re.test(e))), 'cổng de bắt giống/số nhiều/viết hoa/từ Áo: ' + e2.join(' | '));
+  for (const k of ['de_course', 'de_course_pct', 'de_kill']) ok(rd('functions/api/config.js').includes(`'${k}'`) && rd('functions/api/admin.js').includes(`'${k}'`), k + ' có trong PUBLIC_KEYS + CONFIG_KEYS');
+  try { execFileSync(process.execPath, ['scripts/target/build.mjs', 'de', '--check'], { stdio: 'pipe' }); ok(true); } catch (e) { ok(false, 'web/js/target-de-seed.json lệch seed.json'); } }
 // W1 ko: gen.mjs SINH pron/romaja/ipa từ chữ trước cổng (derive), lệch người soạn → qa.<trường>Ai; ngôn ngữ khác không đổi; tiểu từ bóc theo bảng
 { const { derive } = await import('../target/lib.mjs'), d = derive({ word: '국물', pos: 'n', pron: '국물', romaja: 'gungmul', ipa: 'x' }, 'ko');
   ok(d.pron === '궁물' && d.romaja === 'gungmul' && d.ipa === 'kuŋmul' && d.qa.pronAi === '국물' && d.qa.ipaAi === 'x' && !d.qa.romajaAi, 'derive ko: pron/RR/IPA sinh từ chữ, lệch → qa.*Ai');

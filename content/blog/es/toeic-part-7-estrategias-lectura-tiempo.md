@@ -9,7 +9,7 @@ tags: [toeic, part-7, reading, time-management]
 keyword: "toeic part 7"
 cover: path
 coverAlt: "Estudiante preparando la seccion TOEIC Part 7 con temporizador y tecnicas de escaneo visual"
-publishAt: 2026-12-25T09:48:00-06:00
+publishAt: 2027-02-05T21:51:00-06:00
 factChecked: 2026-11-03
 author: Lexkite
 status: ready

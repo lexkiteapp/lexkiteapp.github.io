@@ -9,7 +9,7 @@ tags: [sentence-stress, intonation, pronunciation, speaking]
 keyword: "نبر الجمل في الإنجليزية"
 cover: path
 coverAlt: "متعلم يتدرب على نبر الجمل في الإنجليزية وإيقاع الكلام بمساعدة مخطط الموجات الصوتية"
-publishAt: 2026-12-18T08:47:00+03:00
+publishAt: 2027-01-15T12:50:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

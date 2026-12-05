@@ -9,7 +9,7 @@ tags: [time-management, ingles-de-negocios, productivity, speaking]
 keyword: "gestión del tiempo en inglés en el trabajo"
 cover: path
 coverAlt: "Lexkite guía práctica de gestión del tiempo en inglés en el trabajo y negociación de plazos"
-publishAt: 2026-12-16T19:46:00-06:00
+publishAt: 2027-01-09T19:04:00-06:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

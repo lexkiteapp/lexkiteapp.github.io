@@ -9,7 +9,7 @@ tags: [grammar, reported-speech, ielts, writing]
 keyword: "الكلام المنقول في الإنجليزية"
 cover: grammar
 coverAlt: "شاشة القواعد في Lexkite: فصول المسار واثنا عشر زماناً ومستويات من A1 إلى B2 وتمارين مختلطة"
-publishAt: 2026-12-21T12:34:00+03:00
+publishAt: 2027-01-24T09:00:00+03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 91

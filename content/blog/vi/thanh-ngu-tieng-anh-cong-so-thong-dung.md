@@ -9,7 +9,7 @@ tags: [thanh-ngu, business-english, cong-so, idioms]
 keyword: "thành ngữ tiếng anh công sở"
 cover: path
 coverAlt: "Cẩm nang học thành ngữ tiếng Anh công sở và giao tiếp đa quốc gia"
-publishAt: 2027-01-20T08:01:00+07:00
+publishAt: 2027-04-22T20:49:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -9,7 +9,7 @@ tags: [ielts, reading, time-management, exam-tips]
 keyword: "雅思阅读时间分配"
 cover: reading
 coverAlt: "Lexkite 阅读库：从A2到C1的雅思风格阅读文章"
-publishAt: 2027-01-04T07:36:00+08:00
+publishAt: 2027-03-05T20:25:00+08:00
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

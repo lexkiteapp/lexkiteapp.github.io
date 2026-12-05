@@ -22,7 +22,18 @@ Tác động giữ chân: C cao · V vừa · T thấp. Token: $ nhỏ (≤ 1 PR
 | Offline | `sw.js` cache khung + `audio-offline.js`, `lk-audio`, học offline | CÓ | V | – | `UX-PUBLIC.md` |
 | Tốc độ / mượt | Số đo: trang chủ di động LCP 2,6 s · CLS 0,014 · TBT 0; khung app 362,5/374 KB gz | YẾU (LCP 2,6 > 2,5; còn 3 %) | C | $ mỗi sửa | `UX-BENCHMARK.md` (bảng tự sinh), `UX-PUBLIC.md` §LCP |
 
+## Rà 05/12: Duolingo · Busuu · Memrise · Babbel · ELSA (máy thật 375 px + nguồn công khai)
+Ảnh: thư mục ghi chú chung `duo-uplift-shots/`. Chỉ lấy ý tưởng. Đã có (không làm lại): sửa chuỗi bằng bài 5 câu (`firstlesson.js` repairBtn), chấm phát âm theo âm (`pron/shadow.js` phones), "Vì sao?", "↺ Lỗi cũ", dòng "tuần này nhớ N từ".
+
+| Khoảng cách (thấy trên máy thật) | Đối thủ | Tác động | Việc |
+|---|---|---|---|
+| Xong bài học vẫn "Mục tiêu hôm nay: 0/20 lượt ôn"; vòng ở Hôm nay 0/20 (chỉ thẻ ôn và trò chơi được tính) | Duolingo/Busuu: mục tiêu ngày tăng theo mọi bài | C | **PR 1**: mỗi từ chấm trong bài = 1 lượt ôn (`lesson/ui.js` finish → `Stats.logReview`) |
+| Sổ lỗi chưa có nhóm "từ khó" theo độ nhớ + đánh dấu tay; phiên ôn không giới hạn cỡ | Memrise Difficult Words (≤ 20/phiên), Busuu Weak/Medium/Strong | V–C | PR 2: nhóm Yếu từ FSRS lapses/độ nhớ, phiên 10–20 |
+| Mục tiêu đo bằng "lượt ôn", người mới khó hình dung | Busuu 5–30 phút/ngày + ngày dự kiến xong cấp | V | PR 3: hiện thêm phút đã học bên cạnh lượt (không đổi cài đặt cũ) |
+| Bạn bè / streak bạn bè | Duolingo Friend Streak (+22 % xong bài, quan sát) | V–C | cần spec + D1 (giữ như trên) |
+
 ## Nâng cấp đã làm từ bảng này
+- 05/12: bài học EN + bài ngữ pháp/phát âm đích (`espr.js`) tính vào mục tiêu ngày (PR 1; test `lesson.mjs`, `es-practice.mjs`).
 - Ngọn lửa chuỗi xám + đứng yên tới khi học hôm nay (1 dòng `app.js` + 1 dòng CSS lười; không thêm chuỗi i18n; test `scripts/test/streak-ui.mjs`).
 
 ## Nâng cấp kế (rẻ → đắt, chỉ làm sau khi CI learn-walk có số)

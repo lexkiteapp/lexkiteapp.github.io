@@ -9,7 +9,7 @@ tags: [salary-negotiation, business-english, workplace-communication, speaking]
 keyword: "negociación salarial en inglés"
 cover: path
 coverAlt: "Profesional de ingeniería y responsable de recursos humanos en una negociación salarial en inglés"
-publishAt: 2026-12-21T07:48:00-06:00
+publishAt: 2027-01-24T09:00:00-06:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

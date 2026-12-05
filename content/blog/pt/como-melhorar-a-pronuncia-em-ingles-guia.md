@@ -9,7 +9,7 @@ tags: [pronunciation, phonetics, ipa, speaking, b1]
 keyword: "plano de estudo de pronúncia em inglês"
 cover: practice-speak
 coverAlt: "Tela de pronúncia do Lexkite com a frase cut down on e o botão de microfone"
-publishAt: 2027-01-03T21:16:00-03:00
+publishAt: 2027-03-04T20:25:00-03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 91

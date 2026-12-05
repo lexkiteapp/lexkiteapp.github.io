@@ -76,4 +76,5 @@ Thành phần chưa làm (giải thích sâu, câu dịch, truyện) được đ
 
 ## 5. Tiến độ
 - [x] P1: thẻ ghi nhớ + xếp câu trong `web/js/espr.js`, dùng `word-arrange.js` (PR này)
-- [ ] P2 … P9
+- [x] P2 (phần 1): nút "Luyện tập" ở bước từ mới của ngày es/fr/pt → bài trắc nghiệm trong khung bài học (`espr.js` wordItems: chọn nghĩa + điền từ vào câu ví dụ), xong → đánh dấu bước + vào Ôn tập. Còn: ghép cặp, nghe rồi gõ
+- [ ] P3 … P9

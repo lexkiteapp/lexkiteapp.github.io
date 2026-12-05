@@ -9,7 +9,7 @@ tags: [rapor-yazma, is-ingilizcesi, yazma, ofis]
 keyword: "ingilizce rapor nasıl yazılır"
 cover: path
 coverAlt: "İş hayatında İngilizce rapor nasıl yazılır ve kurumsal rapor formatı rehberi"
-publishAt: 2026-12-14T20:45:00+03:00
+publishAt: 2027-01-03T07:18:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

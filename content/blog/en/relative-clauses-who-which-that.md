@@ -41,7 +41,7 @@ quiz: [
     explain: "A comma plus which can refer back to the whole previous clause. It was the fact that he passed, not the exam itself, that surprised people."
   }
 ]
-publishAt: 2026-12-07T09:15:00+05:30
+publishAt: 2026-12-09T21:01:00+05:30
 ---
 **Relative clauses** let you add information about a noun without starting a new sentence: *the teacher **who** marked my essay*, *the app **that** I use every day*. They are short clauses that begin with a relative word (*who, which, that, whose, where, when*) and sit right after the noun they describe. Get them right and your writing sounds connected and mature; get them wrong and examiners notice at once, because the errors (a missing comma, a doubled pronoun, *that* after a comma) are easy to spot.
 

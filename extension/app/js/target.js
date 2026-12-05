@@ -11,6 +11,9 @@
       flag: 'fr_course', pct: 'fr_course_pct', kill: 'fr_kill', ls: 'lk.fr', label: 'Français (bêta)' },
     ja: { em: '🇯🇵', name: '日本語', speech: 'ja-JP', rec: 'ja-JP', fallback: [], prefix: 'ja', kokoro: { 'ja-JP': 'jf_alpha' }, voices: { ama: 'jf_alpha', carlos: 'jm_kumo' }, wordFiles: false,
       ready: false, home: '#/tlprep/ja', flag: 'ja_course', pct: 'ja_course_pct', kill: 'ja_kill', ls: 'lk.ja', label: '日本語 (ベータ)' },
+    // de (german-course.md): Kokoro-82M không có giọng Đức → giọng máy de-DE tới khi giọng dựng sẵn qua cổng word-audio-de
+    de: { em: '🇩🇪', name: 'Deutsch', speech: 'de-DE', rec: 'de-DE', fallback: ['de-AT', 'de-CH'], prefix: 'de', kokoro: {}, voices: {}, wordFiles: false,
+      ready: false, home: '#/tlprep/de', flag: 'de_course', pct: 'de_course_pct', kill: 'de_kill', ls: 'lk.de', label: 'Deutsch (Beta)' },
     // ko (korean-course.md §3/§7): Kokoro-82M không có giọng Hàn → kokoro rỗng (giọng file/giọng máy ko-KR); giọng giáo viên chốt sau lượt mẫu word-audio-ko
     ko: { em: '🇰🇷', name: '한국어', speech: 'ko-KR', rec: 'ko-KR', fallback: [], prefix: 'ko', kokoro: {}, voices: {}, wordFiles: false,
       ready: false, home: '#/tlprep/ko', flag: 'ko_course', pct: 'ko_course_pct', kill: 'ko_kill', ls: 'lk.ko', label: '한국어 (베타)' },

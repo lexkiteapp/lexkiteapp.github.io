@@ -12,7 +12,7 @@ coverAlt: "Página TOEIC do Lexkite: prática por Part, simulados com pontuaçã
 qualityScore: 91
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-12T12:11:00-03:00
+publishAt: 2027-03-31T07:47:00-03:00
 status: ready
 quiz: [
   {

@@ -28,6 +28,7 @@ Cập nhật 15/10/2026. Không chứa mật khẩu/khóa bí mật. Chi tiết 
 
 ## Lịch đăng thông minh (`scripts/blog-schedule.mjs`)
 - Tối đa **1 bài/ngôn ngữ/ngày** (`--per`), giờ ngẫu nhiên 07:00–21:59 theo **múi giờ nước đó** (`config.json → timezones`, tính cả giờ mùa hè; en theo Ấn Độ, es theo Mexico, pt theo Brazil…).
+- **Nhịp từ 05/12/2026** (domain mới, phần lớn URL chưa index): giãn kho chờ bằng `blog-schedule.mjs --reflow --space 3` (en `--space 2`) – ≈ 2–3,5 bài/ngôn ngữ/tuần; kho 815 bài đủ tới tháng 4–7/2027. Chưa tăng nhịp khi tỉ lệ index < 3 % (SEO-GROWTH-PLAN).
 - **Chống ăn thịt từ khóa:** bài cùng cụm (`cluster` trong brief, mặc định `translationKey`) trong cùng ngôn ngữ cách nhau **≥ 7 ngày**.
 - Xếp theo thứ tự briefs.json (trụ cột trước), lấp ngày trống sớm nhất; `--reflow` xếp lại các bài chưa đăng theo luật mới; `--verify` kiểm toàn bộ lịch (chạy trong `blog-pipeline gate` và CI) – vi phạm → lỗi.
 

@@ -41,7 +41,7 @@ quiz: [
     explain: "Each bullet point must be covered and developed. Missing one is a key reason for a low Task Achievement score."
   }
 ]
-publishAt: 2026-12-10T07:07:00+05:30
+publishAt: 2026-12-15T09:37:00+05:30
 ---
 An **IELTS General Training letter** is Writing Task 1 of the General Training test: you read a short situation and write a letter of **at least 150 words** that covers three bullet points. You have 60 minutes for the whole Writing test, and the usual advice is to spend about 20 of them on the letter, because Task 2 (the essay) is worth more. The letter can be **formal**, **semi-formal** or **informal**, and choosing the right tone is half the task.
 

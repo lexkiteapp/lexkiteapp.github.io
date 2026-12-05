@@ -12,6 +12,9 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const P = (...a) => path.join(ROOT, ...a);
+/** Thuần: SW có mở APP từ cache khi điều hướng mất mạng không. Nhận cả hàm bọc của caches.match (cmatch, #3153 bắt lỗi WebKit). */
+export const offlineNav = sw => { const w = [...sw.matchAll(/const (\w+) = \([^)]*\) => caches\.match\(/g)].map(m => m[1]);
+  return /navigate/.test(sw) && new RegExp(`(?<![\\w.])(?:caches\\.match|${w.join('|') || 'caches\\.match'})\\(\\s*APP`).test(sw); };
 const read = f => { try { return fs.readFileSync(P(f), 'utf8'); } catch { return null; } };
 const json = f => { const s = read(f); try { return s ? JSON.parse(s) : null; } catch { return null; } };
 const ls = d => { try { return fs.readdirSync(P(d)); } catch { return []; } };
@@ -88,7 +91,7 @@ function measure(ax) {
   m.personal = r1((fsrs ? 50 : 0) + Math.min(1, l1n / 15) * 50); note.personal = `${fsrs ? '✓' : '✗'} FSRS theo người · lỗi L1 ${l1n}/15 ngôn ngữ (≥${perLang / 2} mục)`;
   // offline
   const sw = read('web/sw.js') || '';
-  const O = [['shell', /SHELL\s*=\s*\[/.test(sw) && /SHELL\.map\(|addAll\(\s*SHELL/.test(sw)], ['điều hướng dự phòng', /navigate/.test(sw) && /caches\.match\(\s*APP/.test(sw)], ['gói từ offline', /offline-pack/.test(sw)]];
+  const O = [['shell', /SHELL\s*=\s*\[/.test(sw) && /SHELL\.map\(|addAll\(\s*SHELL/.test(sw)], ['điều hướng dự phòng', offlineNav(sw)], ['gói từ offline', /offline-pack/.test(sw)]];
   m.offline = r1(O.filter(x => x[1]).length / O.length * 100); note.offline = O.map(([n, ok]) => (ok ? '✓' : '✗') + n).join(' ');
   // cỡ khung app
   const ss = spawnSync(process.execPath, [P('scripts/test/shell-size.mjs')], { cwd: ROOT, encoding: 'utf8', timeout: 120000 });

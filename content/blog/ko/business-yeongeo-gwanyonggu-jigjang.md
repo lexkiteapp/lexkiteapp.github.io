@@ -9,7 +9,7 @@ tags: [gwanyonggu, business-yeongeo, jigjang, daneo]
 keyword: "비즈니스 영어 관용구"
 cover: path
 coverAlt: "직장에서 자주 쓰이는 비즈니스 영어 관용구와 글로벌 커뮤니케이션 가이드 인포그래픽"
-publishAt: 2026-12-15T09:34:00+09:00
+publishAt: 2027-01-04T07:18:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

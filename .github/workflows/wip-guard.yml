@@ -1,15 +1,16 @@
 # ci-policy: all-paths – gác mọi PR mới mở (đếm số PR đang mở), không liên quan đường dẫn
 # 06/11 máy gác WIP: PR mới mở khi > 15 PR đang mở → nhãn `frozen` + 1 comment (trừ nhãn `main-red` / `main-red-fix` / `p0`); gắn nhãn miễn trừ sau → tự gỡ `frozen` (24/11). Chủ: "finish before start".
-# pull_request_target: chạy bản workflow/script của main, KHÔNG checkout mã PR (không chạy mã không tin cậy); chỉ đọc API + gắn nhãn/comment.
+# 05/12: GitHub chặn mặc định `pull_request_target` ở repo công khai (mọi lượt từ 03/12 là startup_failure → máy gác mù) → dùng `pull_request`.
+# Vẫn chỉ checkout scripts/ci của main, KHÔNG chạy mã PR. Token PR từ fork/dependabot chỉ đọc (không gắn nhãn được) → bỏ qua, ghi rõ ở job fork.
 name: wip-guard
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, labeled]
 permissions: { contents: read, pull-requests: write, issues: write }
 concurrency: { group: "wip-guard-${{ github.event.pull_request.number }}", cancel-in-progress: true }
 jobs:
   wip:
-    if: github.event.action != 'labeled' || (contains(fromJSON('["main-red","main-red-fix","p0"]'), github.event.label.name) && contains(github.event.pull_request.labels.*.name, 'frozen'))
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]' && (github.event.action != 'labeled' || (contains(fromJSON('["main-red","main-red-fix","p0"]'), github.event.label.name) && contains(github.event.pull_request.labels.*.name, 'frozen')))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -19,3 +20,9 @@ jobs:
         env:
           GITHUB_TOKEN: '${{ github.token }}'
           LX_IN1: ${{ github.event.pull_request.number }}
+  fork:
+    if: github.event.action != 'labeled' && (github.event.pull_request.head.repo.full_name != github.repository || github.actor == 'dependabot[bot]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: echo "::warning::wip-guard – PR từ fork/dependabot (token chỉ đọc) không tự gắn nhãn frozen; kiểm số PR mở bằng tay"

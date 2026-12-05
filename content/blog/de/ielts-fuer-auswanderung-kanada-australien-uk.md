@@ -9,7 +9,7 @@ tags: [ielts, auswandern, ielts-general, kanada, australien]
 keyword: "ielts auswandern"
 cover: goal
 coverAlt: "Lexkite Zielseite, auf der Prüfungsziel und Lernplan festgelegt werden"
-publishAt: 2026-12-26T08:48:00+01:00
+publishAt: 2027-02-08T21:02:00+01:00
 factChecked: 2026-11-05
 qualityScore: 93
 author: Lexkite

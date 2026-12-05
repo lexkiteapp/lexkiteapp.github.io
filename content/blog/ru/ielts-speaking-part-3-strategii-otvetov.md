@@ -9,7 +9,7 @@ tags: [speaking, part-3, ielts]
 keyword: "ielts speaking part 3"
 cover: speaking
 coverAlt: "Интерфейс практики Speaking в Lexkite с глубокими дискуссионными вопросами Part 3 и образцами ответов"
-publishAt: 2026-12-11T20:04:00+03:00
+publishAt: 2026-12-25T07:21:00+03:00
 factChecked: 2026-11-03
 author: Lexkite
 status: ready

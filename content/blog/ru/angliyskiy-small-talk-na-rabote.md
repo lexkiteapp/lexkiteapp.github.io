@@ -9,7 +9,7 @@ tags: [small-talk, business-english, razgovor, rabota]
 keyword: "small talk на английском"
 cover: path
 coverAlt: "Инфографика о фразах для small talk на английском в офисе"
-publishAt: 2026-12-08T19:11:00+03:00
+publishAt: 2026-12-16T19:20:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

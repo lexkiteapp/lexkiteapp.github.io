@@ -10,7 +10,7 @@ keyword: "us citizenship test english"
 cover: goal
 coverAlt: "Lexkite goal and study plan screen where you choose an exam, a date and weekly study hours"
 coverArt: {mood: think, icon: pen}
-publishAt:
+publishAt: 2027-06-29T09:22:00+05:30
 factChecked: 2026-12-03
 qualityScore: 94
 author: Lexkite

@@ -9,7 +9,7 @@ tags: [star-method, interview-skills, business-english, speaking]
 keyword: "phương pháp star trong phỏng vấn tiếng anh"
 cover: path
 coverAlt: "Ứng viên trả lời phỏng vấn tự tin trước hội đồng tuyển dụng của tập đoàn đa quốc gia"
-publishAt: 2027-01-30T20:08:00+07:00
+publishAt: 2027-05-22T12:37:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

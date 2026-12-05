@@ -9,7 +9,7 @@ tags: [business-proposal, business-english, workplace-communication, writing]
 keyword: "como escrever uma business proposal em inglês"
 cover: path
 coverAlt: "Consultores de tecnologia corporativa analisando como escrever uma business proposal em inglês com parceiros internacionais"
-publishAt: 2026-12-24T12:28:00-03:00
+publishAt: 2027-02-02T19:17:00-03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -9,7 +9,7 @@ tags: [networking, business-english, workplace-communication, speaking]
 keyword: "networking bahasa inggris di konferensi"
 cover: path
 coverAlt: "Lexkite software engineers mempraktikkan networking bahasa Inggris di konferensi teknologi internasional"
-publishAt: 2026-12-21T09:54:00+07:00
+publishAt: 2027-01-24T09:00:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -9,7 +9,7 @@ tags: [conflict-resolution, business-english, workplace-communication, speaking]
 keyword: "การแก้ปัญหาความขัดแย้งภาษาอังกฤษในที่ทำงาน"
 cover: path
 coverAlt: "Lexkite วิศวกรพลังงานหมุนเวียนเจรจาการแก้ปัญหาความขัดแย้งภาษาอังกฤษในที่ทำงานด้วยโมเดล TKI"
-publishAt: 2026-12-13T21:15:00+07:00
+publishAt: 2026-12-31T09:25:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

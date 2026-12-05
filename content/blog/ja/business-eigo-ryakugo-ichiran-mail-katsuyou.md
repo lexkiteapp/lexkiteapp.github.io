@@ -14,7 +14,7 @@ factChecked: 2026-11-03
 author: Lexkite
 status: ready
 coverArt: {mood: cheer, icon: pen}
-publishAt: 2026-12-28T08:28:00+09:00
+publishAt: 2027-02-14T08:34:00+09:00
 quiz: [
   {
     q: "業務連絡で頻出する「EOD」の正確な意味と締め切り時間はどれですか？",

@@ -5,6 +5,7 @@
 // Dùng: node scripts/test/hub-bar.mjs [web=web] [out=out/hub-bar] [--engine=webkit|chromium]   (CI: .github/workflows/hub-bar.yml)
 import fs from 'node:fs'; import path from 'node:path';
 import { chromium, webkit, devices } from 'playwright';
+import { apiOffline } from './lib/api-offline.mjs';
 const argv = process.argv.slice(2), eng = (argv.find(a => a.startsWith('--engine=')) || '').slice(9), [ROOT = 'web', OUT = 'out/hub-bar'] = argv.filter(a => !a.startsWith('--'));
 fs.mkdirSync(OUT, { recursive: true });
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2' };
@@ -33,7 +34,7 @@ const measure = () => {
   return o;
 };
 const run = async (name, type, ctxOpts, th, w, route) => {
-  const browser = await type.launch(); const ctx = await browser.newContext({ ...ctxOpts, colorScheme: th, serviceWorkers: 'block' });
+  const browser = apiOffline(await type.launch()); const ctx = await browser.newContext({ ...ctxOpts, colorScheme: th, serviceWorkers: 'block' });
   await ctx.addInitScript(([t]) => { try { localStorage.setItem('sbx.settings', JSON.stringify({ onboarded: true, theme: t, exam: 'ielts', examTarget: '6.5' })); localStorage.setItem('lk.ux1', '1'); localStorage.setItem('lk.onb', '1'); } catch (e) { /* */ } }, [th]);
   await ctx.route('**/*', r => { const u = new URL(r.request().url()); if (u.hostname !== 'lk.test') return r.abort(); let p = decodeURIComponent(u.pathname); if (p.startsWith('/api/')) return r.fulfill({ status: 200, body: '{}', contentType: 'application/json' }); if (p.endsWith('/')) p += 'index.html'; const f = path.join(ROOT, p); if (!fs.existsSync(f) || fs.statSync(f).isDirectory()) return r.fulfill({ status: 404, body: '' }); return r.fulfill({ status: 200, body: fs.readFileSync(f), contentType: MIME[path.extname(f)] || 'application/octet-stream' }); });
   const page = await ctx.newPage(), errs = []; page.on('pageerror', e => errs.push(e.message));

@@ -10,7 +10,7 @@ keyword: "pte academic vocabulary"
 cover: dict
 coverAlt: "Lexkite English dictionary entry for resilient with UK and US pronunciation, meaning, example sentence, collocations, synonyms and a save button"
 coverArt: {mood: think, icon: book}
-publishAt:
+publishAt: 2027-06-19T19:59:00+05:30
 factChecked: 2026-12-03
 qualityScore: 94
 author: Lexkite

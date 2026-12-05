@@ -9,7 +9,7 @@ tags: [grammar, reported-speech, tenses, b1]
 keyword: "reported speech ในภาษาอังกฤษ"
 cover: grammar
 coverAlt: "หน้าไวยากรณ์ใน Lexkite แสดงเส้นทางบทเรียนเป็นบท 12 tense ระดับ A1 ถึง B2 และแบบฝึกหัดรวม"
-publishAt: 2026-12-27T07:11:00+07:00
+publishAt: 2027-02-11T09:50:00+07:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 91

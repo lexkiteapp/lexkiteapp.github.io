@@ -9,7 +9,7 @@ tags: [toeic, part-7, reading, time-management]
 keyword: "toeic part 7"
 cover: path
 coverAlt: "Englischlernender trainiert TOEIC Part 7 mit Stoppuhr und visuellen Markierungstechniken"
-publishAt: 2026-12-24T07:27:00+01:00
+publishAt: 2027-02-02T19:17:00+01:00
 factChecked: 2026-11-03
 author: Lexkite
 status: ready

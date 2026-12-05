@@ -9,7 +9,7 @@ tags: [toeic, test-format, listening, reading]
 keyword: "formato do toeic"
 cover: toeic
 coverAlt: "Prática de TOEIC Listening e Reading do Lexkite com simulados e vocabulário de TOEIC"
-publishAt: 2027-01-20T07:55:00-03:00
+publishAt: 2027-04-24T12:35:00-03:00
 factChecked: 2026-11-16
 author: Lexkite
 status: ready

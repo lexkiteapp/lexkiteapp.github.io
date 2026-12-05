@@ -9,7 +9,7 @@ tags: [business-proposal, business-english, technical-writing, executive-summary
 keyword: "วิธีเขียน business proposal ภาษาอังกฤษ"
 cover: path
 coverAlt: "ทีมวิศวกรและผู้จัดการฝ่ายผลิตร่วมกันตรวจสอบข้อเสนอโครงการภาษาอังกฤษในโรงงานผลิตชิ้นส่วนยานยนต์"
-publishAt: 2026-12-22T09:49:00+07:00
+publishAt: 2027-01-27T08:09:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

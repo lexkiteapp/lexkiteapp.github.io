@@ -10,7 +10,7 @@ keyword: "medical english vocabulary for nurses"
 cover: dict
 coverAlt: "Lexkite English dictionary entry with UK and US pronunciation, meaning, example sentence and a save to flashcards button"
 coverArt: {mood: happy, icon: chat}
-publishAt:
+publishAt: 2027-07-05T21:03:00+05:30
 factChecked: 2026-12-03
 qualityScore: 94
 author: Lexkite

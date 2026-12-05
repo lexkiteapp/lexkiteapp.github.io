@@ -9,7 +9,7 @@ tags: [sentence-stress, intonation, pronunciation, speaking]
 keyword: "sentence stress bahasa inggris"
 cover: path
 coverAlt: "Pembelajar bahasa Inggris melatih ritme dan sentence stress dengan panduan bentuk gelombang suara"
-publishAt: 2026-12-23T08:16:00+07:00
+publishAt: 2027-01-30T12:20:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

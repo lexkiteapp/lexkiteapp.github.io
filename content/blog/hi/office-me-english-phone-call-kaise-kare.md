@@ -9,7 +9,7 @@ tags: [telephoning, business-english, office, speaking]
 keyword: "english phone call"
 cover: path
 coverAlt: "Lexkite पर ऑफिस में प्रोफेशनल अंग्रेजी फोन कॉल सीखने का मास्टर स्टडी प्लान"
-publishAt: 2026-12-17T20:16:00+05:30
+publishAt: 2027-01-12T09:41:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

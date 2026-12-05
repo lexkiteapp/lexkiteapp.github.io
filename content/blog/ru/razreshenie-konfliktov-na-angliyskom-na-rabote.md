@@ -9,7 +9,7 @@ tags: [conflict-resolution, business-english, workplace-communication, speaking]
 keyword: "разрешение конфликтов на английском на работе"
 cover: path
 coverAlt: "Lexkite Инженеры Smart Grid обсуждают разрешение конфликтов на английском на работе и модель TKI"
-publishAt: 2026-12-18T19:01:00+03:00
+publishAt: 2027-01-15T12:50:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready
