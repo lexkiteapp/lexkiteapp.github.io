@@ -111,11 +111,11 @@
     const M = { order, i: 0, bands: {}, detail: {}, lt: +query.get('l') || 1, rt: +query.get('r') || 1, timers: [], player: null, rec: null };
     M.clocks = []; // đồng hồ ExamClock đang chạy (clearAll dừng hết)
     const clearAll = () => { M.timers.forEach(clearInterval); M.timers = []; M.clocks.forEach(c => c.stop()); M.clocks = []; if (M.player) M.player.stop(); if (M.rec) M.rec.cancel(); UI.stopSpeak(); };
-    document.body.classList.add('bare');
+    document.body.classList.add('bare', 'mk-on');
     window.onbeforeunload = () => t('Bạn đang làm bài thi – rời trang sẽ mất kết quả.');
-    App.cleanup = () => { clearAll(); document.body.classList.remove('bare'); window.onbeforeunload = null; };
-    const bar = (title, right = '') => `<div class="mk-bar"><div class="row nowrap"><img src="icons/icon.svg" alt="" style="width:26px;height:26px;border-radius:7px"><b>Lexkite · IELTS Mock</b><span class="chip">${esc(title)}</span></div><div class="row nowrap">${right}<button class="btn sm ghost" id="mkQuit">${t('Thoát')}</button></div></div>
-      <div class="mk-steps">${M.order.map((k, j) => { const s = SKILLS().find(x => x[0] === k); return `<span class="${j < M.i ? 'done' : j === M.i ? 'on' : ''}">${s[1]} ${s[2]}</span>`; }).join('')}</div>`;
+    App.cleanup = () => { clearAll(); document.body.classList.remove('bare', 'mk-on'); window.onbeforeunload = null; };
+    const bar = (title, right = '') => `<div class="mk-bar"><div class="row nowrap mk-id"><img src="icons/icon.svg" alt="" style="width:26px;height:26px;border-radius:7px"><b class="mk-brand">Lexkite · IELTS Mock</b><span class="chip">${esc(title)}</span></div><div class="row nowrap mk-r">${right}<button class="btn sm ghost" id="mkQuit">${t('Thoát')}</button></div></div>
+      <div class="mk-steps">${M.order.map((k, j) => { const s = SKILLS().find(x => x[0] === k); return `<span class="${j < M.i ? 'done' : j === M.i ? 'on' : ''}">${UI.glyph(s[1])} ${s[2]}</span>`; }).join('')}</div>`;
     const bindQuit = () => { $('#mkQuit').onclick = () => { const box = UI.modal(`<div class="celebrate lk-exit-ask"><h2>${t('Thoát bài thi? Kết quả sẽ không được lưu.')}</h2><div class="row center"><button type="button" class="btn primary" data-close data-exit-stay>${t('Tiếp tục học')}</button><button type="button" class="btn" data-exit-go>${t('Thoát')}</button></div></div>`); box.querySelector('[data-exit-go]').onclick = () => { UI.closeModal(); App.cleanup(); App.cleanup = null; location.hash = '#/mock'; }; }; };
     const countdown = (secs, el, onEnd) => { let left = secs; const id = setInterval(() => { left--; const e = $(el); if (e) { e.textContent = clock(left); e.classList.toggle('warn', left <= 300); } if ([600, 300, 60].includes(left) && secs > left + 5) toast('⏰ ' + t('Còn {n} phút', { n: left / 60 })); if (left <= 0) { clearInterval(id); onEnd(); } }, 1000); M.timers.push(id); const e = $(el); if (e) e.textContent = clock(left); return () => left; };
     // Lưu tiến độ theo kỹ năng (bài thi ~3 giờ): tải lại trang / app bị tắt vẫn tiếp tục từ kỹ năng đang làm; bài viết lưu nháp liên tục
@@ -132,7 +132,7 @@
     const intro = (k, html, go) => {
       const s = SKILLS().find(x => x[0] === k);
       const left = window.ExamClock ? ExamClock.saved(CK(k)) : null;
-      view.innerHTML = `${bar(s[2])}<div class="study-wrap"><div class="card mk-intro empty"><div class="em">${s[1]}</div><h1>${s[2]}</h1>${html}<button class="btn primary lg" id="mkStart" data-lk-primary>${left != null ? t('Tiếp tục {skill} · còn {t}', { skill: s[2], t: ExamClock.fmt(left) }) : t('Bắt đầu {skill}', { skill: s[2] })}</button></div></div>`;
+      view.innerHTML = `${bar(s[2])}<div class="study-wrap"><div class="card mk-intro empty"><div class="em">${UI.glyph(s[1])}</div><h1>${s[2]}</h1>${html}<button class="btn primary lg" id="mkStart" data-lk-primary>${left != null ? t('Tiếp tục {skill} · còn {t}', { skill: s[2], t: ExamClock.fmt(left) }) : t('Bắt đầu {skill}', { skill: s[2] })}</button></div></div>`;
       bindQuit(); $('#mkStart').onclick = () => { keep(); go(); }; // cú bấm thật: mở khóa âm thanh + lưu "đang làm kỹ năng này" để tải lại trang tiếp tục được
     };
 
@@ -142,18 +142,18 @@
       intro('listening', `<p class="muted">${t('Test {n} · 4 phần · 40 câu. Mỗi phần có 30 giây đọc câu hỏi, sau đó nghe <b>một lần</b>. Đáp án được lưu khi chuyển phần.', { n: M.lt })}</p>`, () => part(0));
       function part(k) {
         const p = parts[k];
-        view.innerHTML = `${bar(t('Nghe hiểu'), `<span class="mk-clock" id="mkClock" role="timer" aria-live="off">00:30</span>`)}
-          <div class="card lplayer"><b id="mkState">⏳ ${t('Đọc câu hỏi Part {n}', { n: p.part })}</b><button class="btn sm ghost" id="mkSkip">${t('Nghe ngay')}</button><span class="lnow small muted" id="lNow"></span></div>
+        view.innerHTML = `${bar(t('Nghe hiểu'), `<span class="mk-now small muted" id="lNow"></span><span class="mk-clock" id="mkClock" role="timer" aria-live="off">00:30</span>`)}
+          <div class="card lplayer mk-lp"><b id="mkState">${UI.glyph('⏳')} ${t('Đọc câu hỏi Part {n}', { n: p.part })}</b><button class="btn sm ghost" id="mkSkip">${t('Nghe ngay')}</button></div>
           <div class="card" id="lQs"><div class="tiny muted">Part ${p.part} · ${t('Câu {a}–{b}', { a: App.listening.qNums(p)[0], b: App.listening.qNums(p).slice(-1)[0] })}</div>${QE.questionsHtml(p)}
           <div class="row" style="margin-top:1rem"><button class="btn primary" id="mkNext" aria-describedby="mkNextWhy" disabled>${k < parts.length - 1 ? t('Sang phần tiếp') + ' →' : t('Kết thúc Listening') + ' →'}</button><p class="next-why" id="mkNextWhy">${t('Nghe hết phần này để mở nút tiếp')}</p></div></div>`;
         bindQuit(); QE.bind($('#lQs'));
         let started = false;
         const start = () => {
-          if (started) return; started = true; clearAll(); $('#mkSkip').remove(); $('#mkClock').textContent = '🔊';
+          if (started) return; started = true; clearAll(); $('#mkSkip').remove(); $('#mkClock').innerHTML = UI.glyph('🔊');
           // Chỉ ghi "Đang phát" khi THẬT có tiếng (onSound); iOS chặn → nút ▶, lượt nghe 1 lần chưa bị tính (phát tiếp từ đúng câu)
-          $('#mkState').textContent = '⏳ ' + t('Đang tải…');
-          const blockedUI = () => { const s = $('#mkState'); if (!s) return; s.innerHTML = `<button class="btn primary" id="mkTap">▶ ${t('Chạm ▶ để nghe')}</button> <span class="small muted">${t('Âm thanh chưa phát được – chạm để nghe (chưa tính lượt nghe)')}</span>`; $('#mkTap').onclick = () => { s.textContent = '⏳ ' + t('Đang tải…'); M.player.play(); }; };
-          M.player = App.listening.Player(p, { onSound: () => { const s = $('#mkState'); if (s) s.textContent = '🔊 ' + t('Đang phát – chỉ nghe 1 lần'); }, onBlocked: blockedUI, onLine: i => { const l = p.script[i]; const n = $('#lNow'); if (n) n.textContent = !l || l.pause != null ? '' : l.say ? '🎙️ ' + t('Lời dẫn') : '🗣️ ' + ((p.speakers[l.s] || {}).name || ''); }, onEnd: () => { const s = $('#mkState'); if (s) s.textContent = '✓ ' + t('Hết phần nghe – kiểm tra đáp án'); const b = $('#mkNext'); if (b) { b.disabled = false; $('#mkNextWhy')?.remove(); } } });
+          $('#mkState').innerHTML = UI.glyph('⏳') + ' ' + t('Đang tải…');
+          const blockedUI = () => { const s = $('#mkState'); if (!s) return; s.innerHTML = `<button class="btn primary" id="mkTap">▶ ${t('Chạm ▶ để nghe')}</button> <span class="small muted">${t('Âm thanh chưa phát được – chạm để nghe (chưa tính lượt nghe)')}</span>`; $('#mkTap').onclick = () => { s.innerHTML = UI.glyph('⏳') + ' ' + t('Đang tải…'); M.player.play(); }; };
+          M.player = App.listening.Player(p, { onSound: () => { const s = $('#mkState'); if (s) s.innerHTML = UI.glyph('🔊') + ' ' + t('Đang phát – chỉ nghe 1 lần'); }, onBlocked: blockedUI, onLine: i => { const l = p.script[i]; const n = $('#lNow'); if (n) n.innerHTML = !l || l.pause != null ? '' : l.say ? UI.glyph('🎙') + ' ' + esc(t('Lời dẫn')) : UI.glyph('🗣') + ' ' + esc((p.speakers[l.s] || {}).name || ''); }, onEnd: () => { const s = $('#mkState'); if (s) s.textContent = '✓ ' + t('Hết phần nghe – kiểm tra đáp án'); const b = $('#mkNext'); if (b) { b.disabled = false; $('#mkNextWhy')?.remove(); } } });
           M.player.play(0);
           setTimeout(() => { const b = $('#mkNext'); if (b) { b.disabled = false; $('#mkNextWhy')?.remove(); } }, 30000);
         };
@@ -303,7 +303,7 @@
 
     // ---------- KẾT QUẢ ----------
     async function finish() {
-      document.body.classList.remove('bare'); window.onbeforeunload = null;
+      document.body.classList.remove('bare', 'mk-on'); window.onbeforeunload = null;
       const got = M.order.filter(k => M.bands[k]);
       const overall = got.length === 4 ? QE.overall(got.map(k => M.bands[k])) : null;
       const hist = await Store.get('mocks', []);

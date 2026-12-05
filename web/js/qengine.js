@@ -148,7 +148,7 @@
     if (!root || !root.querySelectorAll || root._qeRv) return; root._qeRv = 1;
     $$('.lq-item', root).forEach(item => {
       const n = qLabel(item), b = document.createElement('button');
-      b.type = 'button'; b.className = 'qe-flag'; b.textContent = '🚩';
+      b.type = 'button'; b.className = 'qe-flag'; b.innerHTML = g.UI && g.UI.icon ? g.UI.icon('flag') : '🚩'; item.classList.add('qe-fi'); // icon DS; câu chừa lề cuối cho cờ (chữ dài/cỡ lớn không bị che)
       const sync = () => { const on = item.classList.contains('qe-flagged'); b.setAttribute('aria-pressed', on); b.setAttribute('aria-label', t(on ? 'Bỏ đánh dấu câu {n}' : 'Đánh dấu câu {n} để xem lại', { n })); b.title = t('Xem lại sau'); };
       b.onclick = () => { item.classList.toggle('qe-flagged'); sync(); reviewBar(root); };
       sync(); if (!item.style.position) item.style.position = 'relative'; item.appendChild(b); // cờ đặt tuyệt đối trong câu (không thêm luật .lq-item vào CSS lười)
