@@ -124,6 +124,23 @@ body.cbt-mode .view { max-width: none; padding: 0; }
 .mk-hist > div { padding: .45rem 0; border-bottom: 1px dashed var(--line); }
 .mk-ov { font-size: 1.2rem; color: var(--primary); min-width: 2.2rem; text-align: right; }
 .mk-bar { display: flex; justify-content: space-between; align-items: center; gap: .6rem; flex-wrap: wrap; padding: .6rem .9rem; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; position: sticky; top: .5rem; z-index: 6; }
+/* Khung đề thi dùng chung (IELTS/TOEIC/TOEFL Mock): thanh dính phủ cả vùng tai thỏ/Dynamic Island (app iOS – đồng hồ/pin không đè chữ, kể cả khi cuộn).
+   var(--sat, env(safe-area-inset-top)) – test đặt --sat giả để kiểm trên Chromium. Điện thoại: MỘT hàng (logo · phần thi · đồng hồ · Thoát), sát mép. */
+.view .mk-bar { top: 0; padding-top: calc(var(--sp-2) + var(--sat, env(safe-area-inset-top, 0px))); }
+.lnow .i, .mk-clock .i { width: 1em; height: 1em; vertical-align: -.125em; }
+.lplayer.mk-lp { position: static; } /* thanh dính chỉ một hàng; thẻ trình phát (trạng thái + người nói, hiện đủ chữ) cuộn theo nội dung */
+@media (max-width: 900px) {
+  html body.mk-on.bare #view.view { padding-top: 0; } /* thanh thi chạm mép trên, tự chừa safe-area bằng padding → không có dải chữ cuộn lộ dưới đồng hồ/pin */
+  /* khung chung (frame-consistency): hộp thanh giữ lề 16 px như mọi màn; nền + vạch dưới tràn mép bằng bóng hai bên (không đổi hộp) → chữ cuộn không lộ ở hai mép */
+  .view .mk-bar { flex-wrap: nowrap; gap: var(--sp-2); border-width: 0; border-radius: 0; padding: calc(var(--sp-1) + var(--sat, env(safe-area-inset-top, 0px))) 0 var(--sp-1); box-shadow: calc(-1 * var(--sp-4)) 0 0 var(--surface), var(--sp-4) 0 0 var(--surface), calc(-1 * var(--sp-4)) 1px 0 var(--line), var(--sp-4) 1px 0 var(--line), 0 1px 0 var(--line); }
+  .mk-bar #mkQuit { flex: none; }
+  .mk-bar .mk-brand { display: none; }
+  .mk-bar .mk-id { flex: 0 1 auto; min-width: 0; gap: var(--sp-2); }
+  .mk-bar .mk-id .chip { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .mk-bar .mk-r { flex: none; justify-content: flex-end; gap: var(--sp-2); }
+  .mk-bar .mk-clock { font-size: 1rem; }
+}
+@media (max-width: 360px) { .mk-bar .mk-id img { display: none; } } /* máy hẹp/cỡ chữ lớn: bỏ logo trước, vẫn một hàng */
 .mk-clock { font: 800 1.15rem ui-monospace, SFMono-Regular, Menlo, monospace; padding: .25rem .6rem; border-radius: 8px; background: var(--primary-soft); }
 .mk-clock.warn { background: rgba(229, 72, 77, .14); color: #e5484d; }
 .mk-steps { display: flex; gap: .4rem; flex-wrap: wrap; margin: .7rem 0 1rem; }
@@ -299,9 +316,11 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 .annot.hl-mode { cursor: text; outline: 2px dashed rgba(245, 158, 11, .5); outline-offset: 6px; }
 
 /* 🚩 Xem lại sau (qengine.js): cờ từng câu + thanh câu cần xem lại */
-.qe-flag { position: absolute; inset-block-start: var(--sp-1); inset-inline-end: var(--sp-1); min-width: 44px; min-height: 44px; border: 1px solid var(--line); border-radius: var(--r-pill); background: var(--bg); color: var(--muted); font-size: 1rem; cursor: pointer; filter: grayscale(1); opacity: .7; }
-.qe-flag:hover, .qe-flag:focus-visible { opacity: 1; outline: 2px solid var(--primary); outline-offset: 2px; }
-.qe-flag[aria-pressed="true"] { filter: none; opacity: 1; border-color: var(--gold-text); }
+.qe-flag { position: absolute; inset-block-start: var(--sp-1); inset-inline-end: 0; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: var(--r-pill); background: none; color: var(--muted); cursor: pointer; opacity: .55; } /* nhẹ: chỉ icon 16 px, vùng chạm vẫn 44×44 */
+.qe-flag .i { width: 16px; height: 16px; }
+.qe-flag:hover, .qe-flag:focus-visible { opacity: 1; outline: 2px solid var(--primary); outline-offset: -2px; }
+.qe-flag[aria-pressed="true"] { opacity: 1; color: var(--gold-text); }
+.qe-flag[aria-pressed="true"] .i { fill: currentColor; }
 .qe-flagged { box-shadow: inset 3px 0 0 var(--gold-text); }
 .qe-rv { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-4); align-items: center; padding: var(--sp-2) var(--sp-3); margin-bottom: var(--sp-3); border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--bg); font-size: var(--fs-sm); }
 .qe-n.fl { border-color: var(--gold-text); color: var(--gold-text); }

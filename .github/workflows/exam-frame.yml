@@ -1,0 +1,89 @@
+# ci-policy: heavy-gate – việc nặng trên PR chờ npm test xanh (job `gate`, luật 11)
+# 📱 Khung đề thi dùng chung (IELTS/TOEIC/TOEFL Mock + cờ qengine): safe-area trên của thanh dính (app iOS) + cờ "Xem lại sau" không đè chữ,
+# 320–430 px × LTR/RTL × cỡ chữ 125 % (scripts/test/exam-frame.mjs). Ảnh trước (main) / sau (PR): artifact exam-frame-report.
+name: Khung đề thi
+on:
+  pull_request:
+    paths:
+      - 'web/js/mock.js'
+      - 'web/js/qengine.js'
+      - 'web/js/toeic.js'
+      - 'web/js/toefl.js'
+      - 'web/js/listening.js'
+      - 'web/css/lazy-ui.css'
+      - 'web/css/exam.css'
+      - 'web/css/style.css'
+      - 'scripts/test/exam-frame.mjs'
+      - '.github/workflows/exam-frame.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'web/js/mock.js'
+      - 'web/js/qengine.js'
+      - 'web/js/toeic.js'
+      - 'web/js/toefl.js'
+      - 'web/js/listening.js'
+      - 'web/css/lazy-ui.css'
+      - 'web/css/exam.css'
+      - 'web/css/style.css'
+      - 'scripts/test/exam-frame.mjs'
+      - '.github/workflows/exam-frame.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  # luật 11 (làn nhanh trước làn nặng, scripts/test/ci-policy.mjs): trên PR việc nặng chỉ chạy khi `npm test` đã XANH cùng sha (hoặc PR có nhãn `ready`) – đỏ/chưa xong thì mọi job dưới là skipped
+  # (không chiếm runner); npm-test.yml job `heavy` chạy lại lượt này ngay khi npm test xanh (scripts/ci/heavy-rerun.mjs). Lỗi API → mở cổng (không mất kiểm).
+  gate:
+    # luật 18 (CI làn nhanh, 16/11): PR chỉ chờ làn nhanh – việc nặng bỏ qua trên PR (skipped, không tốn máy), chạy SAU gộp trên push main; nhãn ready-heavy/ready = chạy nặng ngay trên PR
+    if: ${{ github.event_name != 'pull_request' || contains(github.event.pull_request.labels.*.name, 'ready-heavy') || contains(github.event.pull_request.labels.*.name, 'ready') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions: { contents: read, checks: read }
+    outputs: { go: '${{ steps.g.outputs.go }}' }
+    steps:
+      - id: g
+        env: { GH_TOKEN: '${{ github.token }}', EV: '${{ github.event_name }}', SHA: '${{ github.event.pull_request.head.sha }}', REPO: '${{ github.repository }}', READY: '${{ contains(github.event.pull_request.labels.*.name, ''ready'') }}', FIX: '${{ contains(github.event.pull_request.labels.*.name, ''main-red-fix'') }}' }
+        run: |
+          go=true
+          if [ "$EV" = pull_request ] && [ "$READY" != true ]; then
+            n=$(gh api "repos/$REPO/commits/$SHA/check-runs?check_name=npm%20test&per_page=20" --jq '[.check_runs[] | select(.conclusion == "success")] | length' 2>/dev/null) || n=1
+            [ "${n:-1}" -ge 1 ] || go=false
+          fi
+          # máy gác 3/4 (23/11): CÙNG workflow đang ĐỎ trên main → dừng sớm (gate đỏ, 0 job nặng); main-red-retry.mjs chạy lại 1 lần khi main xanh. PR nhãn main-red-fix không bị chặn.
+          wf=$(basename "${GITHUB_WORKFLOW_REF%%@*}"); red=
+          if [ "$go" = true ] && [ "$EV" = pull_request ] && [ "$FIX" != true ]; then
+            m=$(gh api "repos/$REPO/actions/workflows/$wf/runs?branch=main&event=push&status=completed&per_page=5" --jq '[.workflow_runs[] | select(.conclusion != "cancelled" and .conclusion != "skipped")][0].conclusion' 2>/dev/null) || m=
+            if [ "$m" = failure ]; then go=false; red=1; echo "::error title=main đỏ – chờ::$wf đang đỏ trên main – dừng sớm, tự chạy lại 1 lần khi main xanh"; fi
+          fi
+          echo "go=$go" >> "$GITHUB_OUTPUT"; echo "npm test xanh cùng sha (hoặc nhãn ready) → go=$go"
+          [ -z "$red" ] || exit 1
+  exam-frame:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: ./.github/actions/playwright-cache
+        with: { browsers: '--with-deps chromium' }
+      - name: Cài Playwright
+        run: |
+          npm i --no-save --no-audit --no-fund playwright@1.48.2
+          bash scripts/ci/pw-install.sh --with-deps chromium
+      - name: Ảnh "trước" (web/ của main – chỉ chụp, không chấm)
+        if: github.event_name == 'pull_request'
+        continue-on-error: true
+        run: |
+          git fetch --depth=1 origin main && mkdir -p before && git archive FETCH_HEAD web | tar -x -C before
+          node scripts/test/exam-frame.mjs before/web --shots=exam-frame-report/before
+      - name: Kiểm khung đề thi (safe-area + cờ không đè chữ)
+        run: node scripts/test/exam-frame.mjs web
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: exam-frame-report, path: exam-frame-report/, if-no-files-found: ignore, retention-days: 14 }
