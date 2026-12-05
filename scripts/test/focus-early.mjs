@@ -11,6 +11,7 @@ for (const r of E.ALWAYS) if (r !== 'review') ok(early(`#/${r}`), `${r}: thiếu
 for (const r of E.WITH_ARG) { const a = r === 'lesson' ? 'go' : 'x1'; ok(early(`#/${r}/${a}`) === E.isLearn(r, a, ''), `${r}/${a}: lệch ExitGuard`); ok(!early(`#/${r}`) || E.ALWAYS.includes(r), `${r} không tham số không phải màn học`); }
 for (const r of E.NOT_LEARN) ok(!early(`#/${r}`), `${r}: trang trung tâm không được ẩn khung`);
 ok(early('#/listen/t1p1?ux1=1'), 'màn nghe có query'); ok(early('#/review'), 'phiên ôn'); ok(!early('#/review?hub=1'), 'trung tâm Ôn'); ok(!early('#/practice/mix'), 'practice/mix'); ok(!early('#/lesson'), 'bản đồ bài học'); ok(!early(''), 'trang chủ');
+ok(!early('#/practice/esd') && !early('#/practice/frd?d=3') && early('#/practice/es'), 'lộ trình ngày ngôn ngữ đích = trang trung tâm (giữ khung app), luyện tl vẫn là màn học');
 ok(!early('#/listen/t1p1', { 'lk.exitbar': '0' }), 'tôn trọng lk.exitbar=0'); ok(!early('#/listen/t1p1?exitbar=0'), 'tôn trọng ?exitbar=0');
 // Khung chờ (data-lkph): màn học mở từ link không được đen trơn – có ✕ về trang chủ ngay, quá 12 s thêm nút Tải lại; trang không phải màn học không đụng
 const ph = /<script data-lkph>([\s\S]*?)<\/script>/.exec(html);
