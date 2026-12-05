@@ -126,7 +126,6 @@
   // ---------- Trung tâm #/class ----------
   async function hub(code, task) {
     const w = App.W;
-    if (!window.Sync) await App.need('sync').catch(() => {}); // sync.js ngoài khung app (docs/specs/byte-diet.md)
     if (window.Sync && Sync.authed && !Sync.user) { view.innerHTML = head(UI.icon('school') + ' ' + t('Lớp học')) + '<div class="skel skel-l"></div>'; await w(Sync.authed()); } // phiên đã nhớ: chờ Firebase
     if (!window.Sync || !Sync.user) return signedOut(code ? `<p><b>${t('Bạn được mời vào lớp {code}.', { code: `<span translate="no">${esc(code)}</span>` })}</b> ${t('Đăng nhập để tham gia.')}</p>` : '');
     view.innerHTML = head(UI.icon('school') + ' ' + t('Lớp học'), t('Giáo viên giao bài, học sinh luyện tập – miễn phí, không quảng cáo.')) + '<div class="skel skel-l"></div><div class="skel skel-l"></div>';
@@ -247,7 +246,6 @@
     const w = App.W, a = String(arg || '');
     if (a.startsWith('join/')) return hub(a.slice(5).toUpperCase(), query && query.get('task'));
     if (!a) return hub();
-    if (!window.Sync) await App.need('sync').catch(() => {}); // sync.js ngoài khung app (docs/specs/byte-diet.md)
     if (window.Sync && Sync.authed && !Sync.user) { view.innerHTML = head(UI.icon('school') + ' ' + t('Lớp học')) + '<div class="skel skel-l"></div>'; await w(Sync.authed()); }
     if (!window.Sync || !Sync.user) return signedOut();
     view.innerHTML = head(UI.icon('school') + ' ' + t('Lớp học'), '', true) + '<div class="skel skel-l"></div><div class="skel skel-l"></div>';
