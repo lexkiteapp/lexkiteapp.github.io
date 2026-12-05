@@ -2,7 +2,7 @@
 
 Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipeline/score.budget.json` · kế hoạch `docs/CONTENT-WORLD-PLAN.md` §3.5. Điểm = độ phủ so với chuẩn × tỉ lệ qua cổng.
 
-**Tổng: 87.8 / 100**
+**Tổng: 87.9 / 100**
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Ngữ pháp | **81** | 81 | 81% | 100% | 0 |
 | Giao tiếp | **89.7** | 89.7 | 89.7% | 100% | 0 |
 | 4 kỹ năng | **99.8** | 99.8 | 99.8% | 100% | 0 |
-| Đề thi | **95.3** | 95.3 | 95.3% | 100% | 0 |
+| Đề thi | **96.6** | 96.6 | 96.6% | 100% | 0 |
 | Chất lượng đề | **96.6** | 96.6 | 96.6% | 100% | 0 |
 | Khung Can-do | **82.9** | 82.9 | 82.9% | 100% | 0 |
 | Dễ học – dễ nhớ | **94.2** | 94.2 | 94.2% | 100% | 0 |
@@ -18,15 +18,14 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Đích es | **100** | 100 | 100% | 100% | 0 |
 | Đích fr | **100** | 100 | 100% | 100% | 0 |
 | Đích ja | **100** | 100 | 100% | 100% | 0 |
-| Đích ko | **98.4** | 96.7 | 98.4% | 100% | 0 |
-| Đích de | **0.3** | – | 0.3% | 100% | 0 |
+| Đích ko | **98.4** | 98.4 | 98.4% | 100% | 0 |
 | Đích pt | **100** | 100 | 100% | 100% | 0 |
 | Ngang EN es | **40.1** | – | 40.1% | 100% | 0 |
 | Ngang EN fr | **46.4** | – | 46.4% | 100% | 0 |
 | Ngang EN ja | **49.7** | – | 49.7% | 100% | 0 |
 | Ngang EN ko | **34.6** | – | 34.6% | 100% | 0 |
 | Ngang EN pt | **40** | – | 40% | 100% | 0 |
-| Ngôn ngữ đích | **99.7** | 99.3 | 0% | 100% | 0 |
+| Ngôn ngữ đích | **99.7** | 99.7 | 0% | 100% | 0 |
 | Đích ngang tiếng Anh | **42.2** | – | 0% | 100% | 0 |
 
 ## Kho từ
@@ -81,7 +80,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Đọc ngắn C2 (chưa làm) | 165 / 80 | 100% | 3 |
 | Nói: chủ đề | 70 / 60 | 100% | 10 |
 | Nói: câu trả lời mẫu | 680 / 600 | 100% | 10 |
-| Viết: bài mẫu | 418 / 400 | 100% | 18 |
+| Viết: bài mẫu | 442 / 400 | 100% | 18 |
 | trung gian (mediation) (chưa làm) | 30 / 30 | 100% | 14 |
 
 ## Đề thi
@@ -91,8 +90,8 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | IELTS Listening | 800 / 800 | 100% | 5 |
 | IELTS Reading AC | 600 / 800 | 75% | 5 |
 | IELTS Reading GT | 360 / 400 | 90% | 5 |
-| IELTS Writing Task 2 | 116 / 200 | 58% | 5 |
-| IELTS Writing Task 1 Academic | 68 / 80 | 85% | 5 |
+| IELTS Writing Task 2 | 136 / 200 | 68% | 5 |
+| IELTS Writing Task 1 Academic | 80 / 80 | 100% | 5 |
 | TOEIC Listening | 1000 / 1000 | 100% | 5 |
 | TOEIC Reading | 1000 / 1000 | 100% | 5 |
 | TOEIC Speaking & Writing | 190 / 190 | 100% | 5 |
@@ -122,7 +121,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | mục tiêu LKF tự soạn | 585 / 600 | 98% | 25 |
 | ô kỹ năng × cấp đủ ≥ 15 | 36 / 36 | 100% | 15 |
-| nội dung có lo hợp lệ | 12254 / 12258 | 100% | 35 |
+| nội dung có lo hợp lệ | 12282 / 12282 | 100% | 35 |
 | mục tiêu đã có nội dung luyện | 205 / 600 | 34% | 25 |
 
 ## Dễ học – dễ nhớ
@@ -132,7 +131,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Ngữ pháp | 97.3 / 100 | 97% | 25 |
 | Bài lộ trình | 100 / 100 | 100% | 25 |
 | Bộ từ | 83.3 / 100 | 83% | 25 |
-| Kỹ năng | 96.2 / 100 | 96% | 25 |
+| Kỹ năng | 96.3 / 100 | 96% | 25 |
 
 ## i18n
 
@@ -190,18 +189,6 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | cuộc gọi AI A1→B2+ (chưa làm) | 25 / 24 | 100% | 10 |
 | chủ đề phát âm (chưa làm) | 8 / 8 | 100% | 5 |
 | kiểm tra cấp độ trong khóa (chưa làm) | 40 / 40 | 100% | 8 |
-
-## Đích de
-
-| Thành phần | Có / chuẩn | % | Trọng số |
-|---|---|---|---|
-| từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 30 / 3000 | 1% | 30 |
-| điểm ngữ pháp A1–B2 (chưa làm) | 0 / 165 | 0% | 10 |
-| câu điền từ (3/điểm) (chưa làm) | 0 / 495 | 0% | 15 |
-| mục Can-do (15 ngôn ngữ) (chưa làm) | 0 / 150 | 0% | 10 |
-| cuộc gọi AI A1→B2+ (chưa làm) | 0 / 24 | 0% | 10 |
-| chủ đề phát âm (chưa làm) | 0 / 8 | 0% | 5 |
-| kiểm tra cấp độ trong khóa (chưa làm) | 0 / 40 | 0% | 8 |
 
 ## Đích pt
 
