@@ -15,7 +15,8 @@ assert.equal(typeof workerDef.scheduled, 'function');
 // (1) hằng số khớp cron-watch + khoảng lịch khớp workflow thật + C2 (khoá lạ không lọt qua bảng tra)
 assert.equal(K.BACKFILL_MAX, BACKFILL_MAX); assert.deepEqual([K.FLOOR_MIN, K.TIMES, K.LONG_GAP, K.GRACE_MIN], [FLOOR_MIN, TIMES, LONG_GAP, GRACE_MIN]);
 for (const g of [1, 10, 30, 60, 719, 720, 1440, 10080]) assert.equal(K.limitMin(g), limitMin(g), 'limitMin ' + g);
-assert.deepEqual(K.ORDER, ['free-tier-guard.yml', 'required-gate.yml', 'ci-triage.yml', 'social-auto.yml']);
+assert.deepEqual(K.ORDER, ['free-tier-guard.yml', 'required-gate.yml', 'ci-triage.yml', 'social-auto.yml', 'social-reconcile.yml']);
+assert.equal(K.limitOf('social-reconcile.yml'), 180);
 // 03/12: social-auto (đăng bài) ngưỡng riêng 150 phút < limitMin(120) = 360; luôn được xét kể cả khi Worker cũ gửi danh sách 3 workflow
 assert.equal(K.limitOf('social-auto.yml'), 150); assert.equal(K.limitOf('ci-triage.yml'), K.limitMin(10));
 assert.deepEqual(K.parseWfs(JSON.stringify({ op: 'kick', wfs: ['free-tier-guard.yml', 'required-gate.yml', 'ci-triage.yml'] })), K.ORDER, 'Worker bản cũ: social-auto vẫn được xét');
@@ -23,7 +24,7 @@ assert.deepEqual(K.plan(['social-auto.yml'], { 'social-auto.yml': { status: 'com
 assert.deepEqual(K.plan(['social-auto.yml'], { 'social-auto.yml': { status: 'completed', created_at: new Date(Date.now() - 151 * 6e4).toISOString() } }).map(p => p.act), ['dispatch'], 'social-auto quá 150 phút → dispatch');
 for (const [f, gap] of Object.entries(K.ALLOW)) assert.equal(maxGap(cronsOf(fs.readFileSync('.github/workflows/' + f, 'utf8'))), gap, f + ': khoảng lịch trong _cronkick.ALLOW lệch cron thật');
 for (const bad of ['constructor', '__proto__', 'toString', 'hasOwnProperty', 'ci-filler.yml', '../x.yml', 'required-gate.yml/../x', '', null, undefined, 5]) assert.equal(K.isAllowed(bad), false, String(bad));
-assert.equal(K.plan(K.ORDER, { constructor: { status: 'queued' } }).length, 4);
+assert.equal(K.plan(K.ORDER, { constructor: { status: 'queued' } }).length, 5);
 
 // (2) chữ ký + thời gian
 const SECRET = 'k'.repeat(40), NOW = Date.parse('2026-11-03T03:00:00Z'), ts = String(NOW), body = JSON.stringify({ op: 'kick', wfs: K.ORDER });
@@ -53,7 +54,7 @@ o = await go(await req(body), mkEnv({ CRON_KICK_SECRET: '' })); assert.equal(o.r
 o = await go(await req('x'.repeat(2000))); assert.equal(o.res.status, 413);
 // workflow ngoài danh sách: ký đúng nhưng body liệt kê workflow lạ → 403, không gọi GitHub
 for (const w of [['video.yml'], ['required-gate.yml', 'ci-filler.yml'], ['constructor'], ['__proto__'], ['../../x.yml']]) { const b = JSON.stringify({ op: 'kick', wfs: w }); o = await go(await req(b)); assert.equal(o.res.status, 403, w.join()); assert.equal(o.g.calls.length, 0); }
-for (const b of ['not json', '{"op":"x"}', JSON.stringify({ op: 'kick', wfs: [] }), JSON.stringify({ op: 'kick', wfs: 'required-gate.yml' }), JSON.stringify({ op: 'kick', wfs: ['a', 'b', 'c', 'd', 'e'] })]) { o = await go(await req(b)); assert.equal(o.res.status, 400, b); }
+for (const b of ['not json', '{"op":"x"}', JSON.stringify({ op: 'kick', wfs: [] }), JSON.stringify({ op: 'kick', wfs: 'required-gate.yml' }), JSON.stringify({ op: 'kick', wfs: ['a', 'b', 'c', 'd', 'e', 'f'] })]) { o = await go(await req(b)); assert.equal(o.res.status, 400, b); }
 // phát lại cùng chữ ký + giới hạn giờ (ở Pages)
 { const limit = memLimit(), r1 = await req(); const a = await go(r1.clone(), mkEnv(), mkGh({}), limit); assert.equal(a.res.status, 200); const b = await go(r1.clone(), mkEnv(), mkGh({}), limit); assert.equal(b.res.status, 409, 'phát lại');
   for (let i = 0; i < K.HOURLY_MAX - 1; i++) assert.equal((await go(await req(JSON.stringify({ op: 'kick', wfs: K.ORDER, n: i })), mkEnv(), mkGh({}), limit)).res.status, 200);
@@ -65,15 +66,15 @@ assert.deepEqual(K.plan(['free-tier-guard.yml'], { 'free-tier-guard.yml': { stat
   assert.equal(q('ci-triage.yml', 20), 'skip', 'workflow khác giữ nguyên ngưỡng 2 giờ');
   assert.deepEqual(K.plan(['required-gate.yml'], { 'required-gate.yml': { status: 'pending', created_at: new Date(Date.now() - 20 * 6e4).toISOString() } }).map(p => p.act), ['skip'], "'pending' = lượt nối khoẻ chờ concurrency"); }
 // chống trùng: đang chờ/chạy, lượt mới trong ngưỡng → không dispatch; hết hạn → dispatch
-o = await go(await req(), mkEnv(), mkGh({ 'free-tier-guard.yml': { status: 'queued', created_at: ago(100) }, 'required-gate.yml': { status: 'in_progress', created_at: ago(500) }, 'ci-triage.yml': done(30), 'social-auto.yml': done(30) }));
-assert.deepEqual(dispatched(o.g), [], 'đang chờ/chạy + lượt gần đây → không dispatch'); assert.deepEqual(o.body.results.map(r => r.why.split(' ')[0]), ['in-flight', 'in-flight', 'recent', 'recent']);
-o = await go(await req(), mkEnv(), mkGh({ 'free-tier-guard.yml': done(179), 'required-gate.yml': done(89), 'ci-triage.yml': done(59), 'social-auto.yml': done(149) })); assert.deepEqual(dispatched(o.g), [], 'sát ngưỡng chưa bù');
-o = await go(await req(), mkEnv(), mkGh({ 'free-tier-guard.yml': done(181), 'required-gate.yml': done(91), 'ci-triage.yml': done(61), 'social-auto.yml': done(151) })); assert.deepEqual(dispatched(o.g), K.ORDER, 'quá ngưỡng một chút → bù đủ');
+o = await go(await req(), mkEnv(), mkGh({ 'free-tier-guard.yml': { status: 'queued', created_at: ago(100) }, 'required-gate.yml': { status: 'in_progress', created_at: ago(500) }, 'ci-triage.yml': done(30), 'social-auto.yml': done(30), 'social-reconcile.yml': done(30) }));
+assert.deepEqual(dispatched(o.g), [], 'đang chờ/chạy + lượt gần đây → không dispatch'); assert.deepEqual(o.body.results.map(r => r.why.split(' ')[0]), ['in-flight', 'in-flight', 'recent', 'recent', 'recent']);
+o = await go(await req(), mkEnv(), mkGh({ 'free-tier-guard.yml': done(179), 'required-gate.yml': done(89), 'ci-triage.yml': done(59), 'social-auto.yml': done(149), 'social-reconcile.yml': done(179) })); assert.deepEqual(dispatched(o.g), [], 'sát ngưỡng chưa bù');
+o = await go(await req(), mkEnv(), mkGh({ 'free-tier-guard.yml': done(181), 'required-gate.yml': done(91), 'ci-triage.yml': done(61), 'social-auto.yml': done(151), 'social-reconcile.yml': done(181) })); assert.deepEqual(dispatched(o.g), K.ORDER, 'quá ngưỡng một chút → bù đủ');
 // kịch bản 03/11: GitHub bỏ hết cron → mọi workflow quá hạn / không có lượt nào → dispatch đủ 3, đúng thứ tự, không quá trần
-o = await go(await req(), mkEnv(), mkGh({ 'free-tier-guard.yml': done(700), 'required-gate.yml': done(400), 'ci-triage.yml': done(900), 'social-auto.yml': done(400) }));
-assert.deepEqual(dispatched(o.g), ['free-tier-guard.yml', 'required-gate.yml', 'ci-triage.yml', 'social-auto.yml']); assert.ok(dispatched(o.g).length <= K.BACKFILL_MAX); assert.ok(o.g.calls.filter(c => c.startsWith('POST')).every(c => c.includes('dispatches')));
+o = await go(await req(), mkEnv(), mkGh({ 'free-tier-guard.yml': done(700), 'required-gate.yml': done(400), 'ci-triage.yml': done(900), 'social-auto.yml': done(400), 'social-reconcile.yml': done(400) }));
+assert.deepEqual(dispatched(o.g), K.ORDER); assert.ok(dispatched(o.g).length <= K.BACKFILL_MAX); assert.ok(o.g.calls.filter(c => c.startsWith('POST')).every(c => c.includes('dispatches')));
 o = await go(await req(), mkEnv(), mkGh({})); assert.deepEqual(dispatched(o.g), K.ORDER, 'repo chưa có lượt nào');
-o = await go(await req(JSON.stringify({ op: 'kick', wfs: ['ci-triage.yml', 'free-tier-guard.yml'] })), mkEnv(), mkGh({})); assert.deepEqual(dispatched(o.g), ['free-tier-guard.yml', 'ci-triage.yml', 'social-auto.yml'], 'thứ tự theo ưu tiên, không theo body (social-auto luôn xét)');
+o = await go(await req(JSON.stringify({ op: 'kick', wfs: ['ci-triage.yml', 'free-tier-guard.yml'] })), mkEnv(), mkGh({})); assert.deepEqual(dispatched(o.g), ['free-tier-guard.yml', 'ci-triage.yml', 'social-auto.yml', 'social-reconcile.yml'], 'thứ tự theo ưu tiên, không theo body (social-auto luôn xét)');
 // GitHub lỗi → không dispatch mù; dispatch bị từ chối → báo skip, token không lộ ra phản hồi
 { const g = { calls: [], fetchGh: async (t, p) => { g.calls.push(p); return p.includes('/runs') ? { ok: false, status: 502 } : { ok: true, status: 204 }; } }; o = await go(await req(), mkEnv(), g); assert.equal(g.calls.filter(c => c.includes('dispatches')).length, 0); assert.ok(o.body.results.every(r => r.why === 'github-error')); }
 { const g = { calls: [], fetchGh: async (t, p) => p.includes('/runs') ? { ok: true, json: async () => ({ workflow_runs: [] }) } : { ok: false, status: 403 } }; o = await go(await req(), mkEnv(), g); assert.ok(o.body.results.every(r => r.act === 'skip' && r.why === 'dispatch-403')); assert.ok(!JSON.stringify(o.body).includes('tok-secret')); }

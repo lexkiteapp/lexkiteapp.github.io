@@ -9,7 +9,7 @@ import { guardBg } from './_d1guard.js';
 import { limit } from './sync.js';
 import { manifest } from './admin-shorts.js';
 import { setup, chanCfg, chanCfgs, pauseChannel } from './youtube.js';
-import { LANG_TZ, dayCapOf, gapOf, capCfg, langOfChannel, foreignAccount, pausedAccount, extAccount, normCfg, route, routeAll, implicitSocialRules, pickEmbed, explain, platformOf, planAll, localDate, localHM, PLAN_DAYS, isCardClip } from './_distribution.js';
+import { LANG_TZ, dayCapOf, gapOf, capCfg, langOfChannel, channelLang, foreignAccount, pausedAccount, extAccount, normCfg, route, routeAll, implicitSocialRules, pickEmbed, explain, platformOf, planAll, localDate, localHM, PLAN_DAYS, isCardClip } from './_distribution.js';
 import { embedMeta, socialMeta, PLATFORMS } from './_role_meta.js';
 import { viewOf, typeOf } from './_clip_logic.js';
 import { TOPICS, SKILLS, EXAMS, CEFR, TYPES } from './_taxonomy.js';
@@ -28,7 +28,7 @@ async function channels(db) {
   const cf = await chanCfgs(db), get = id => cf.get(id) || { cfg: normCfg({}), explicit_lang: false, explicit_tz: false, paused_reason: '' }, out = [];
   for (const c of yt) { const x = get(c.channel_id); out.push({ channel_id: c.channel_id, title: c.title, thumb: c.thumb, status: c.status, cfg: x.cfg, paused_reason: x.paused_reason }); }
   for (const c of ext) { const x = get(c.channel_id), info = parseInfo(c.info); delete c.info;
-    out.push({ ...c, thumb: avatarUrl(info) || c.thumb, thumb_src: c.thumb, info, lang_src: x.explicit_lang ? 'cfg' : langOfChannel(c.title) ? 'name' : 'default', cfg: (lang => ({ ...x.cfg, role: 'social', lang, tz: x.explicit_tz ? x.cfg.tz : (LANG_TZ[lang || 'en'] || x.cfg.tz) }))(x.explicit_lang ? x.cfg.lang : (langOfChannel(c.title) || x.cfg.lang)), paused_reason: x.paused_reason, ext: 1 }); }
+    out.push({ ...c, thumb: avatarUrl(info) || c.thumb, thumb_src: c.thumb, info, lang_src: x.explicit_lang ? 'cfg' : langOfChannel(c.title) ? 'name' : 'default', cfg: (lang => ({ ...x.cfg, role: 'social', lang, tz: x.explicit_tz ? x.cfg.tz : (LANG_TZ[lang || 'en'] || x.cfg.tz) }))(x.explicit_lang ? channelLang(x.cfg.lang, c.title) : (langOfChannel(c.title) || x.cfg.lang)), paused_reason: x.paused_reason, ext: 1 }); }
   return out.map(c => { const lang = c.cfg.lang || langOfChannel(c.title) || ''; return { ...c, platform: c.platform || platformOf(c.channel_id), cfg: c.cfg.role === 'embed' ? c.cfg : { ...c.cfg, daily_cap: dayCapOf(lang, c.cfg.daily_cap), min_gap_min: gapOf(lang, c.cfg.min_gap_min) } }; }); // trần theo loại kênh (chính 2–3 · bản ngữ 1), MỘT nguồn
 }
 const parseInfo = v => { try { const o = JSON.parse(v || '{}'); return o && typeof o === 'object' && !Array.isArray(o) ? o : {}; } catch (e) { return {}; } };
@@ -97,7 +97,7 @@ export async function socialChannels(db) {
   const out = [];
   for (const c of await all(db, 'SELECT channel_id, platform, account_id, title, status, updated FROM dist_ext ORDER BY platform, title LIMIT 100')) {
     const x = await chanCfg(db, c.channel_id).catch(() => ({ cfg: {}, explicit_lang: false })), auto = langOfChannel(c.title);
-    out.push({ ...c, platform: c.platform || platformOf(c.channel_id), lang: String((x.explicit_lang ? x.cfg.lang : auto || x.cfg.lang) || 'en').toLowerCase(), lang_src: x.explicit_lang ? 'cfg' : auto ? 'name' : 'default', paused_reason: x.paused_reason || null });
+    out.push({ ...c, platform: c.platform || platformOf(c.channel_id), lang: String((x.explicit_lang ? channelLang(x.cfg.lang, c.title) : auto || x.cfg.lang) || 'en').toLowerCase(), lang_src: x.explicit_lang ? 'cfg' : auto ? 'name' : 'default', paused_reason: x.paused_reason || null });
   }
   return out;
 }

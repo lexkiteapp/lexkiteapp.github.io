@@ -11,7 +11,7 @@
 import { setupMgr, boardSync, contentHash, pushClip, bodyFor, PLAT, platOf, healthOf, validateCompose, boardStateOf } from './_social_mgr.js';
 import { setupDist, DIST, clipOf, socialSetup, socialChannels } from './distribution.js';
 import { previewClip, pickPreviewClip, PREVIEW_CLIP_RE } from './_social_preview.js';
-import { isCardClip, foreignAccount, pausedAccount, extAccount, localDate, LANG_TZ, langOfChannel, dayCapOf, gapOf, peakOk, peakSlot } from './_distribution.js';
+import { isCardClip, foreignAccount, pausedAccount, extAccount, localDate, LANG_TZ, channelLang, dayCapOf, gapOf, peakOk, peakSlot } from './_distribution.js';
 import { setup as ytSetup, chanCfg } from './youtube.js';
 import { postViolation } from './_social_audit.js';
 import { field } from './_clip_logic.js';
@@ -102,7 +102,7 @@ export async function rebalanceDays(db, now, capOver = 0, horizonDays = 120, sto
 }
 /** Trần/ngày, giãn cách (ms), múi giờ THỊ TRƯỜNG của một kênh social – một nguồn cho rebalanceDays + fillGaps (ngôn ngữ: cấu hình > tên kênh; múi giờ ngôn ngữ thắng cfg.tz như capCfg / audit). */
 async function chanCtx(db, ch, title, capOver = 0) {
-  const x = (await chanCfg(db, ch).catch(() => ({ cfg: {} }))).cfg, lang = (x.lang || langOfChannel(title || '') || '').toLowerCase();
+  const x = (await chanCfg(db, ch).catch(() => ({ cfg: {} }))).cfg, lang = channelLang(x.lang, title);
   return { cap: capOver || dayCapOf(lang, x.daily_cap), gap: capOver ? 0 : gapOf(lang, x.min_gap_min) * 6e4, tz: LANG_TZ[lang || 'en'] || x.tz || 'America/New_York' };
 }
 /** 03/12 (TikTok + IG 0 bài từ 02/12): purge sai ngôn ngữ 25/11 gỡ ~230 bài/kênh nhưng bài đúng ngôn ngữ còn lại đã xếp ở 01–04/2027 → 5 tuần trống, rebalanceDays chỉ biết đẩy LÙI.
@@ -247,7 +247,7 @@ export const ledgerDay = ms => new Date(ms + 7 * 36e5).toISOString().slice(0, 10
 /** Luật sổ cái của kênh: trần/ngày + giãn cách + múi giờ – MỘT nguồn với rebalanceDays (dayCapOf/gapOf/LANG_TZ): kênh chính 2–3/ngày ≥ 4 giờ, kênh bản ngữ 1/ngày. Lỗi đọc cấu hình → 1/ngày (an toàn). */
 export async function ledgerRule(db, channel_id) {
   try {
-    const t = await one(db, 'SELECT title FROM dist_ext WHERE channel_id = ?', channel_id), x = (await chanCfg(db, channel_id).catch(() => ({ cfg: {} }))).cfg || {}, lang = (x.lang || langOfChannel((t && t.title) || '') || '').toLowerCase();
+    const t = await one(db, 'SELECT title FROM dist_ext WHERE channel_id = ?', channel_id), x = (await chanCfg(db, channel_id).catch(() => ({ cfg: {} }))).cfg || {}, lang = channelLang(x.lang, t && t.title);
     return { cap: Math.max(1, dayCapOf(lang, x.daily_cap)), gap: Math.max(LEDGER_GAP_MS, gapOf(lang, x.min_gap_min) * 6e4), tz: (x.tz && x.tz !== 'America/New_York' ? x.tz : LANG_TZ[lang || 'en']) || 'America/New_York' };
   } catch (e) { return { cap: 1, gap: LEDGER_GAP_MS, tz: 'Asia/Ho_Chi_Minh' }; }
 }
@@ -610,7 +610,7 @@ export async function runAuto(env, { src = 'cron', now = Date.now(), fetcher = f
       if (!a) { rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'account-gone' }); continue; }
       const h = healthOf(a, []); if (h.state === 'reconnect' || h.state === 'limit') { rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: h.state }); continue; }
       { // CỔNG đúng page/ngôn ngữ/giờ (chủ 23/11, _social_audit.js): sai ngôn ngữ page → không đăng (đánh dấu lỗi để người xem); giờ cao điểm do bộ xếp lịch + rebalanceDays giữ, audit/CI báo nếu còn lệch
-        const x = (await chanCfg(db, r.channel_id).catch(() => ({ cfg: {} }))).cfg || {}, lang = (x.lang || langOfChannel(a.name || a.title || '') || 'en').toLowerCase(), v = postViolation({ lang, tz: LANG_TZ[lang] || x.tz }, c._it || c, r.slot_ms);
+        const x = (await chanCfg(db, r.channel_id).catch(() => ({ cfg: {} }))).cfg || {}, lang = channelLang(x.lang, a.name || a.title) || 'en', v = postViolation({ lang, tz: LANG_TZ[lang] || x.tz }, c._it || c, r.slot_ms);
         if (v && v.code === 'wrong-lang') { await DIST.social_ack(db, { clip: r.clip, channel_id: r.channel_id, state: 'failed', err: 'gate-wrong-lang' }); rec.skipped.push({ clip: r.clip, ch: r.channel_id, why: 'gate-wrong-lang' }); continue; }
       }
       done++;

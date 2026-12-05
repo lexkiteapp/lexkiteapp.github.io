@@ -28,7 +28,7 @@ ok(typeof w.App.routes.report === 'function', 'tự đăng ký route #/report (k
 w.console.error('Boom: test error'); w.dispatchEvent(new w.ErrorEvent('error', { message: 'TypeError: x is null', filename: 'https://lexkite.com/js/app.js', lineno: 42 }));
 ok(w.__lkErrs.length === 2 && w.__lkErrs[1].includes('app.js:42'), 'bộ đệm lỗi console ghi lỗi + console.error');
 w.location.hash = '#/practice/flash'; w.dispatchEvent(new w.HashChangeEvent('hashchange'));
-ok(pill.hidden, 'ẩn khi đang luyện tập'); w.location.hash = '#/dict/record?q=private'; w.dispatchEvent(new w.HashChangeEvent('hashchange')); ok(!pill.hidden, 'hiện lại ngoài bài luyện');
+ok(pill.hidden, 'ẩn khi đang luyện tập'); w.location.hash = '#/say/say-no/not-my-cup-of-tea'; w.dispatchEvent(new w.HashChangeEvent('hashchange')); ok(pill.hidden, 'thẻ say: ẩn (hàng Nghe từ tốn/Tự nói dính đáy, nút nổi sẽ đè)'); w.location.hash = '#/say/say-no'; w.dispatchEvent(new w.HashChangeEvent('hashchange')); ok(!pill.hidden, 'danh sách say: vẫn hiện'); w.location.hash = '#/dict/record?q=private'; w.dispatchEvent(new w.HashChangeEvent('hashchange')); ok(!pill.hidden, 'hiện lại ngoài bài luyện');
 
 // Không che nội dung: nút tròn 44 px, tên đọc được, .view chừa đáy (--fab-space), ẩn khi cuộn xuống/gõ phím/có thanh dính đáy
 ok(lazyTag && fs.statSync(new URL('../../web/js/report-pill.js', import.meta.url)).size < 3072, 'lõi report-pill.js < 3 KB, tự nạp phần lười report-pill-ui.js');
@@ -37,6 +37,8 @@ ok(/\.side-foot:not\(\.sf-ok\)>a:not\(\[data-blog\]\)/.test(CSS) && /\.side-foot
 ok(pill.querySelector('.lk-rep-l') && pill.querySelector('.lk-rep-l').textContent === 'Report' && /width:44px;height:44px/.test(CSS), 'nút gọn 44×44 px, nhãn "Report" cho trình đọc màn hình (data-i18n – đổi ngôn ngữ vẫn dịch)');
 ok(d.documentElement.classList.contains('lk-fab') && /--fab-space:\d+px/.test(CSS) && /html\.lk-fab body:not\(\.cbt-mode\):not\(\.bare\) \.view\{padding-bottom:calc\([^}]*var\(--fab-space\)/.test(CSS), 'html.lk-fab + .view padding-bottom có var(--fab-space) → nội dung cuối trang không bị nút che');
 ok(/html\[data-has-learn\] \.lk-rep:not\(\.in-side\)[^{]*html\[data-has-grade\] \.lk-rep[^{]*html\[data-has-sheet\] \.lk-rep[^{]*html\[data-has-overlay\] \.lk-rep[^{]*\{display:none\}/.test(CSS) && /FLAGS\s*=\s*\{[^}]*\.learn-bar[^}]*\.grade-bar[^}]*#modal:not\(\[hidden\]\)[^}]*dialog\[open\]/.test(fs.readFileSync(new URL('../../web/js/ui.js', import.meta.url), 'utf8')) && /body\.focus \.lk-rep/.test(CSS), 'ẩn khi có thanh "Tiếp tục"/thanh chấm/hộp thoại/màn tập trung (cờ data-has-* trên <html>, không :has() gốc)');
+ok(/\.lk-rep-l\{display:none\}/.test(CSS) && /\.lk-rep\.in-side \.lk-rep-l\{display:inline\}/.test(CSS) && pill.title === 'Report' && pill.getAttribute('data-i18n-title'), 'nút nổi 44 px: nhãn không vẽ (không thành chữ tràn/bị cắt – visual-qa btn-text-overflow, stitch-diff chữ cắt), tên đọc = title đã dịch; thanh bên hiện nhãn');
+ok(/FLAGS\s*=\s*\{[^}]*overlay:\s*'\.sel-bar:not\(\[hidden\]\)/.test(fs.readFileSync(new URL('../../web/js/ui.js', import.meta.url), 'utf8')), 'cờ overlay chỉ tính thanh bôi đen ĐANG HIỆN (.sel-bar luôn có sẵn, ẩn bằng [hidden]) – không ẩn vĩnh viễn nút ⚑');
 const scrollTo = y => { Object.defineProperty(w, 'scrollY', { configurable: true, value: y }); w.dispatchEvent(new w.Event('scroll')); };
 scrollTo(400); ok(pill.classList.contains('off'), 'cuộn xuống → ẩn nút');
 scrollTo(300); ok(!pill.classList.contains('off'), 'cuộn lên → hiện lại');

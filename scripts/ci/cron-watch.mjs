@@ -46,7 +46,7 @@ export function backfillOrder(files, jobs = new Set()) {
 export const MARK = '<!-- ci-triage:cron -->', TITLE = 'Lịch CI không chạy (cron)';
 /** 03/12 (social-auto 0 lượt schedule từ 02/12 16:27Z, TikTok/IG/YouTube đứng ~20 giờ mà không ai biết): việc ĐĂNG BÀI báo động khi > N phút không có lượt NÀO (mọi sự kiện:
  *  schedule, dispatch tay, Worker lexkite-cronkick dispatch sau 150 phút – functions/api/_cronkick.js OVERDUE). Ngưỡng 4 giờ = 2 khoảng lịch. */
-export const PUBLISH_MAX_MIN = { 'social-auto.yml': 240 };
+export const PUBLISH_MAX_MIN = { 'social-auto.yml': 240, 'social-reconcile.yml': 360 };
 export function publishVerdict(file, lastAny, now) {
   if (!Object.prototype.hasOwnProperty.call(PUBLISH_MAX_MIN, file)) return null;
   const lim = PUBLISH_MAX_MIN[file], age = lastAny ? (now - Date.parse(lastAny.created_at)) / 6e4 : Infinity;
