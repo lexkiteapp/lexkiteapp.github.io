@@ -1,0 +1,708 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "하이힐",
+   "pos": "n",
+   "pron": "하이힐",
+   "romaja": "haihil",
+   "topik": 3,
+   "ipa": "haihil",
+   "gl": {
+    "vi": "giày cao gót",
+    "en": "high heel",
+    "es": "tacón alto",
+    "pt": "salto alto",
+    "fr": "talon haut",
+    "de": "High Heel",
+    "id": "sepatu hak tinggi",
+    "th": "ส้นสูง",
+    "zh": "高跟鞋",
+    "ja": "ハイヒール",
+    "ko": "하이힐",
+    "hi": "हाई हील",
+    "ar": "حذاء كعب عالي",
+    "ru": "высокий каблук",
+    "tr": "yüksek topuk"
+   },
+   "ex": {
+    "ko": "그녀는 하이힐을 신었어요.",
+    "en": "She wore high heels."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 34230
+  },
+  {
+   "word": "끼다",
+   "pos": "v",
+   "pron": "끼다",
+   "romaja": "kkida",
+   "topik": 2,
+   "conj": "reg",
+   "ipa": "k͈ida",
+   "gl": {
+    "vi": "đeo (nhẫn, găng)",
+    "en": "to put on (ring, gloves); to insert",
+    "es": "ponerse (anillo, guantes)",
+    "pt": "colocar (anel, luvas)",
+    "fr": "mettre (bague, gants)",
+    "de": "anstecken, anziehen (Ring, Handschuhe)",
+    "id": "memakai (cincin, sarung tangan)",
+    "th": "สวม (แหวน, ถุงมือ)",
+    "zh": "戴（戒指、手套）",
+    "ja": "はめる",
+    "ko": "끼다",
+    "hi": "(अंगूठी, दस्ताने) पहनना",
+    "ar": "يلبس (خاتمًا أو قفازًا)",
+    "ru": "надевать (кольцо, перчатки)",
+    "tr": "takmak"
+   },
+   "ex": {
+    "ko": "손가락에 반지를 꼈어요.",
+    "en": "I put a ring on my finger."
+   },
+   "exForm": "꼈어요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 35053
+  },
+  {
+   "word": "힘",
+   "pos": "n",
+   "pron": "힘",
+   "romaja": "him",
+   "topik": 1,
+   "ipa": "him",
+   "gl": {
+    "ko": "힘",
+    "en": "strength",
+    "es": "fuerza",
+    "fr": "force",
+    "de": "Kraft",
+    "zh": "力量",
+    "ja": "力",
+    "ru": "сила",
+    "ar": "قوة",
+    "tr": "güç",
+    "vi": "sức mạnh",
+    "pt": "força",
+    "id": "kekuatan",
+    "th": "พลัง",
+    "hi": "शक्ति"
+   },
+   "ex": {
+    "ko": "힘이 필요해요.",
+    "en": "I need strength."
+   },
+   "rank": 36870,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "위생",
+   "pos": "n",
+   "pron": "위생",
+   "romaja": "wisaeng",
+   "topik": 2,
+   "hanja": "衛生",
+   "ipa": "ɥisɛŋ",
+   "gl": {
+    "vi": "vệ sinh",
+    "en": "hygiene",
+    "es": "higiene",
+    "pt": "higiene",
+    "fr": "hygiène",
+    "de": "Hygiene",
+    "id": "kebersihan",
+    "th": "สุขอนามัย",
+    "zh": "卫生",
+    "ja": "衛生",
+    "ko": "위생",
+    "hi": "स्वच्छता",
+    "ar": "النظافة",
+    "ru": "гигиена",
+    "tr": "hijyen"
+   },
+   "ex": {
+    "ko": "위생에 신경을 써요.",
+    "en": "I pay attention to hygiene."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 42648
+  },
+  {
+   "word": "증명서",
+   "pos": "n",
+   "pron": "증명서",
+   "romaja": "jeungmyeongseo",
+   "topik": 2,
+   "hanja": "證明書",
+   "ipa": "tɕɯŋmjʌŋsʌ",
+   "gl": {
+    "vi": "giấy chứng nhận",
+    "en": "certificate",
+    "es": "certificado",
+    "pt": "certificado",
+    "fr": "certificat",
+    "de": "Zertifikat",
+    "id": "sertifikat",
+    "th": "ใบรับรอง",
+    "zh": "证明书",
+    "ja": "証明書",
+    "ko": "증명서",
+    "hi": "प्रमाणपत्र",
+    "ar": "شهادة",
+    "ru": "сертификат",
+    "tr": "sertifika"
+   },
+   "ex": {
+    "ko": "증명서가 필요해요.",
+    "en": "I need a certificate."
+   },
+   "rank": 45911,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "이렇다",
+   "pos": "adj",
+   "pron": "이러타",
+   "romaja": "ireota",
+   "topik": 3,
+   "conj": "ㅎ",
+   "ipa": "iɾʌtʰa",
+   "gl": {
+    "en": "to be like this",
+    "vi": "như thế này",
+    "es": "ser así",
+    "pt": "ser assim",
+    "fr": "être ainsi",
+    "de": "so sein",
+    "id": "begini",
+    "th": "เป็นอย่างนี้",
+    "zh": "这样",
+    "ja": "こうだ",
+    "ko": "이렇다",
+    "hi": "ऐसा होना",
+    "ar": "يكون هكذا",
+    "ru": "быть таким",
+    "tr": "böyle olmak"
+   },
+   "ex": {
+    "ko": "상황이 이래요.",
+    "en": "This is how the situation is."
+   },
+   "exForm": "이래요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 48354
+  },
+  {
+   "word": "포화도",
+   "pos": "n",
+   "pron": "포화도",
+   "romaja": "pohwado",
+   "topik": 4,
+   "hanja": "飽和度",
+   "ipa": "pʰohwado",
+   "gl": {
+    "vi": "độ bão hòa",
+    "en": "saturation degree",
+    "es": "grado de saturación",
+    "pt": "grau de saturação",
+    "fr": "degré de saturation",
+    "de": "Sättigungsgrad",
+    "id": "derajat kejenuhan",
+    "th": "ระดับอิ่มตัว",
+    "zh": "饱和度",
+    "ja": "飽和度",
+    "ko": "포화도",
+    "hi": "संतृप्ति स्तर",
+    "ar": "درجة التشبع",
+    "ru": "степень насыщения",
+    "tr": "doygunluk derecesi"
+   },
+   "ex": {
+    "ko": "혈액의 산소 포화도를 재요.",
+    "en": "They measure blood oxygen saturation."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 50072
+  },
+  {
+   "word": "야전",
+   "pos": "n",
+   "pron": "야전",
+   "romaja": "yajeon",
+   "topik": 4,
+   "hanja": "野戰",
+   "ipa": "jadʑʌn",
+   "gl": {
+    "vi": "dã chiến",
+    "en": "field operations (military)",
+    "es": "combate de campaña",
+    "pt": "combate em campanha",
+    "fr": "combat en campagne",
+    "de": "Feldeinsatz",
+    "id": "pertempuran lapangan",
+    "th": "การรบภาคสนาม",
+    "zh": "野战",
+    "ja": "野戦",
+    "ko": "야전",
+    "hi": "मैदानी युद्ध",
+    "ar": "قتال ميداني",
+    "ru": "полевой бой",
+    "tr": "sahra muharebesi"
+   },
+   "ex": {
+    "ko": "군인들이 야전 훈련을 해요.",
+    "en": "The soldiers are doing field training."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 52045
+  },
+  {
+   "word": "클라우드",
+   "pos": "n",
+   "pron": "클라우드",
+   "romaja": "keullaudeu",
+   "topik": 4,
+   "ipa": "kʰɯllaudɯ",
+   "gl": {
+    "vi": "đám mây (điện toán)",
+    "en": "cloud (computing)",
+    "es": "nube (informática)",
+    "pt": "nuvem (computação)",
+    "fr": "cloud (informatique)",
+    "de": "Cloud (Informatik)",
+    "id": "cloud (komputasi)",
+    "th": "คลาวด์ (คอมพิวเตอร์)",
+    "zh": "云（计算）",
+    "ja": "クラウド",
+    "ko": "클라우드",
+    "hi": "क्लाउड (कंप्यूटिंग)",
+    "ar": "سحابة (حوسبة)",
+    "ru": "облако (вычисления)",
+    "tr": "bulut (bilişim)"
+   },
+   "ex": {
+    "ko": "클라우드 서비스를 이용해요.",
+    "en": "I use cloud services."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 53420
+  },
+  {
+   "word": "혼전",
+   "pos": "n",
+   "pron": "혼전",
+   "romaja": "honjeon",
+   "topik": 4,
+   "hanja": "婚前",
+   "ipa": "hondʑʌn",
+   "gl": {
+    "vi": "trước hôn nhân",
+    "en": "before marriage",
+    "es": "antes del matrimonio",
+    "pt": "antes do casamento",
+    "fr": "avant le mariage",
+    "de": "vor der Ehe",
+    "id": "sebelum menikah",
+    "th": "ก่อนสมรส",
+    "zh": "婚前",
+    "ja": "婚前",
+    "ko": "혼전",
+    "hi": "शादी से पहले",
+    "ar": "قبل الزواج",
+    "ru": "до брака",
+    "tr": "evlilik öncesi"
+   },
+   "ex": {
+    "ko": "그들은 혼전 계약을 맺었어요.",
+    "en": "They signed a prenuptial agreement."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 53518
+  },
+  {
+   "word": "내키다",
+   "pos": "v",
+   "pron": "내키다",
+   "romaja": "naekida",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "nɛkʰida",
+   "gl": {
+    "vi": "cảm thấy muốn",
+    "en": "to feel like",
+    "es": "sentir ganas de",
+    "pt": "sentir vontade de",
+    "fr": "avoir envie de",
+    "de": "Lust haben zu",
+    "id": "merasa ingin",
+    "th": "รู้สึกอยาก",
+    "zh": "想要做",
+    "ja": "したい気分になる",
+    "ko": "내키다",
+    "hi": "इच्छा महसूस करना",
+    "ar": "يشعر بالرغبة في",
+    "ru": "хотеть сделать",
+    "tr": "istemek"
+   },
+   "ex": {
+    "ko": "그 일은 내키지 않아요.",
+    "en": "I don't feel like doing that work."
+   },
+   "exForm": "내키지",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 54894
+  },
+  {
+   "word": "레시피",
+   "pos": "n",
+   "pron": "레시피",
+   "romaja": "resipi",
+   "topik": 3,
+   "ipa": "ɾeɕipʰi",
+   "gl": {
+    "vi": "công thức nấu ăn",
+    "en": "recipe",
+    "es": "receta",
+    "pt": "receita",
+    "fr": "recette",
+    "de": "Rezept",
+    "id": "resep",
+    "th": "สูตรอาหาร",
+    "zh": "食谱",
+    "ja": "レシピ",
+    "ko": "레시피",
+    "hi": "विधि",
+    "ar": "وصفة",
+    "ru": "рецепт",
+    "tr": "tarif"
+   },
+   "ex": {
+    "ko": "레시피를 따라 요리를 만들었어요.",
+    "en": "I made the dish following the recipe."
+   },
+   "exForm": "레시피를",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 55429
+  },
+  {
+   "word": "재미없다",
+   "pos": "adj",
+   "pron": "재미업따",
+   "romaja": "jaemieopda",
+   "topik": 2,
+   "conj": "reg",
+   "ipa": "tɕɛmiʌp̚t͈a",
+   "gl": {
+    "vi": "không thú vị",
+    "en": "boring; not fun",
+    "es": "aburrido",
+    "pt": "chato",
+    "fr": "ennuyeux",
+    "de": "langweilig",
+    "id": "membosankan",
+    "th": "น่าเบื่อ",
+    "zh": "无趣",
+    "ja": "つまらない",
+    "ko": "재미없다",
+    "hi": "बोरिंग",
+    "ar": "ممل",
+    "ru": "скучный",
+    "tr": "sıkıcı"
+   },
+   "ex": {
+    "ko": "그 영화는 재미없지 않아요?",
+    "en": "Isn't that movie boring?"
+   },
+   "exForm": "재미없지",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 55516
+  },
+  {
+   "word": "아깝다",
+   "pos": "adj",
+   "pron": "아깝따",
+   "romaja": "akkapda",
+   "topik": 3,
+   "conj": "ㅂ",
+   "ipa": "ak͈ap̚t͈a",
+   "gl": {
+    "vi": "tiếc, phí",
+    "en": "to be a pity to waste",
+    "es": "dar pena desperdiciar",
+    "pt": "ser uma pena desperdiçar",
+    "fr": "être dommage à gaspiller",
+    "de": "zu schade sein",
+    "id": "sayang (jika terbuang)",
+    "th": "น่าเสียดาย",
+    "zh": "可惜",
+    "ja": "もったいない",
+    "ko": "아깝다",
+    "hi": "गँवाना अफ़सोस की बात होना",
+    "ar": "من المؤسف إهداره",
+    "ru": "жалко (тратить)",
+    "tr": "yazık olmak"
+   },
+   "ex": {
+    "ko": "시간이 아까워요.",
+    "en": "It is a pity to waste the time."
+   },
+   "exForm": "아까워요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 55528
+  },
+  {
+   "word": "버전",
+   "pos": "n",
+   "pron": "버전",
+   "romaja": "beojeon",
+   "topik": 3,
+   "ipa": "pʌdʑʌn",
+   "gl": {
+    "en": "version",
+    "es": "versión",
+    "pt": "versão",
+    "fr": "version",
+    "de": "Version",
+    "vi": "phiên bản",
+    "id": "versi",
+    "th": "เวอร์ชัน",
+    "zh": "版本",
+    "ja": "バージョン",
+    "ko": "버전",
+    "hi": "संस्करण",
+    "ar": "إصدار",
+    "ru": "версия",
+    "tr": "sürüm"
+   },
+   "ex": {
+    "ko": "새 버전이 나왔어요.",
+    "en": "A new version has come out."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 55789
+  },
+  {
+   "word": "부탁하다",
+   "pos": "v",
+   "pron": "부타카다",
+   "romaja": "butakada",
+   "topik": 2,
+   "conj": "하",
+   "ipa": "putʰakʰada",
+   "gl": {
+    "vi": "yêu cầu",
+    "en": "to request",
+    "es": "pedir",
+    "pt": "pedir",
+    "fr": "demander",
+    "de": "bitten",
+    "id": "meminta",
+    "th": "ขอร้อง",
+    "zh": "请求",
+    "ja": "頼む",
+    "ko": "부탁하다",
+    "hi": "अनुरोध करना",
+    "ar": "يطلب",
+    "ru": "просить",
+    "tr": "rica etmek"
+   },
+   "ex": {
+    "ko": "도와달라고 부탁했어요.",
+    "en": "I asked for help."
+   },
+   "exForm": "부탁했어요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   },
+   "rank": 56381
+  }
+ ]
+}

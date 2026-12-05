@@ -1,0 +1,485 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "매스컴",
+   "pos": "n",
+   "pron": "매스컴",
+   "romaja": "maeseukeom",
+   "topik": 4,
+   "ipa": "mɛsɯkʰʌm",
+   "gl": {
+    "vi": "truyền thông đại chúng",
+    "en": "mass media",
+    "es": "medios de comunicación",
+    "pt": "mídia de massa",
+    "fr": "médias de masse",
+    "de": "Massenmedien",
+    "id": "media massa",
+    "th": "สื่อมวลชน",
+    "zh": "大众媒体",
+    "ja": "マスコミ",
+    "ko": "매스컴",
+    "hi": "जनसंचार",
+    "ar": "وسائل الإعلام الجماهيرية",
+    "ru": "массовые медиа",
+    "tr": "kitle iletişimi"
+   },
+   "ex": {
+    "ko": "매스컴은 사회에 큰 영향을 미쳐요.",
+    "en": "The mass media have a great influence on society."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.6-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 4754
+  },
+  {
+   "word": "고무신",
+   "pos": "n",
+   "pron": "고무신",
+   "romaja": "gomusin",
+   "topik": 2,
+   "ipa": "komuɕin",
+   "gl": {
+    "vi": "giày cao su",
+    "en": "rubber shoes",
+    "es": "zapatos de goma",
+    "pt": "sapatos de borracha",
+    "fr": "chaussures en caoutchouc",
+    "de": "Gummischuhe",
+    "id": "sepatu karet",
+    "th": "รองเท้ายาง",
+    "zh": "橡胶鞋",
+    "ja": "ゴム靴",
+    "ko": "고무신",
+    "hi": "रबर जूते",
+    "ar": "أحذية مطاطية",
+    "ru": "резиновые туфли",
+    "tr": "lastik ayakkabı"
+   },
+   "ex": {
+    "ko": "어릴 때 고무신을 신었어요.",
+    "en": "I wore rubber shoes when I was a child."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.6-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 5176
+  },
+  {
+   "word": "개요",
+   "pos": "n",
+   "pron": "개요",
+   "romaja": "gaeyo",
+   "topik": 2,
+   "hanja": "概要",
+   "ipa": "kɛjo",
+   "gl": {
+    "ko": "개요",
+    "en": "summary",
+    "es": "resumen",
+    "pt": "resumo",
+    "fr": "résumé",
+    "de": "Zusammenfassung",
+    "id": "ringkasan",
+    "th": "สรุป",
+    "zh": "概要",
+    "ja": "概要",
+    "hi": "सारांश",
+    "ar": "ملخص",
+    "ru": "резюме",
+    "tr": "özet",
+    "vi": "tóm tắt"
+   },
+   "ex": {
+    "ko": "개요를 읽었어요.",
+    "en": "I read the summary."
+   },
+   "rank": 22266,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.8-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "고리",
+   "pos": "n",
+   "pron": "고리",
+   "romaja": "gori",
+   "topik": 1,
+   "ipa": "koɾi",
+   "gl": {
+    "en": "loop; hook ring",
+    "es": "argolla",
+    "pt": "argola",
+    "fr": "anneau, boucle",
+    "de": "Öse, Haken",
+    "vi": "móc, vòng",
+    "id": "gelang pengait",
+    "th": "ห่วง",
+    "zh": "环扣",
+    "ja": "輪、留め金",
+    "ko": "고리",
+    "hi": "कड़ी, छल्ला",
+    "ar": "حلقة",
+    "ru": "петля, крючок",
+    "tr": "halka, kanca"
+   },
+   "ex": {
+    "ko": "문에 고리를 달았어요.",
+    "en": "I attached a hook ring to the door."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 27475
+  },
+  {
+   "word": "고관절",
+   "pos": "n",
+   "pron": "고관절",
+   "romaja": "gogwanjeol",
+   "topik": 4,
+   "hanja": "股關節",
+   "ipa": "koɡwandʑʌl",
+   "gl": {
+    "ko": "고관절",
+    "en": "hip joint",
+    "es": "articulación de la cadera",
+    "pt": "articulação do quadril",
+    "fr": "articulation de la hanche",
+    "de": "Hüftgelenk",
+    "vi": "khớp hông",
+    "id": "sendi pinggul",
+    "th": "ข้อสะโพก",
+    "zh": "髋关节",
+    "ja": "股関節",
+    "hi": "कूल्हे का जोड़",
+    "ar": "مفصل الورك",
+    "ru": "тазобедренный сустав",
+    "tr": "kalça eklemi"
+   },
+   "ex": {
+    "ko": "고관절이 아파요.",
+    "en": "My hip joint hurts."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 33660
+  },
+  {
+   "word": "객실",
+   "pos": "n",
+   "pron": "객씰",
+   "romaja": "gaeksil",
+   "topik": 2,
+   "hanja": "客室",
+   "ipa": "kɛk̚ɕ͈il",
+   "gl": {
+    "vi": "phòng khách",
+    "en": "guest room",
+    "es": "habitación de huéspedes",
+    "pt": "quarto de hóspedes",
+    "fr": "chambre d'hôte",
+    "de": "Gästezimmer",
+    "id": "kamar tamu",
+    "th": "ห้องพัก",
+    "zh": "客房",
+    "ja": "客室",
+    "ko": "객실",
+    "hi": "अतिथि कक्ष",
+    "ar": "غرفة الضيوف",
+    "ru": "гостевая комната",
+    "tr": "misafir odası"
+   },
+   "ex": {
+    "ko": "객실을 예약했어요.",
+    "en": "I booked a guest room."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 39195
+  },
+  {
+   "word": "사본",
+   "pos": "n",
+   "pron": "사본",
+   "romaja": "sabon",
+   "topik": 2,
+   "hanja": "寫本",
+   "ipa": "sabon",
+   "gl": {
+    "vi": "bản sao",
+    "en": "copy",
+    "es": "copia",
+    "pt": "cópia",
+    "fr": "copie",
+    "de": "Kopie",
+    "id": "salinan",
+    "th": "สำเนา",
+    "zh": "副本",
+    "ja": "コピー",
+    "ko": "사본",
+    "hi": "प्रतिलिपि",
+    "ar": "نسخة",
+    "ru": "копия",
+    "tr": "kopya"
+   },
+   "ex": {
+    "ko": "책의 사본을 찾았어요.",
+    "en": "I found a copy of the book."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 39245
+  },
+  {
+   "word": "영생",
+   "pos": "n",
+   "pron": "영생",
+   "romaja": "yeongsaeng",
+   "topik": 4,
+   "hanja": "永生",
+   "ipa": "jʌŋsɛŋ",
+   "gl": {
+    "vi": "sự sống vĩnh cửu",
+    "en": "eternal life",
+    "es": "vida eterna",
+    "pt": "vida eterna",
+    "fr": "vie éternelle",
+    "de": "ewiges Leben",
+    "id": "kehidupan abadi",
+    "th": "ชีวิตนิรันดร์",
+    "zh": "永生",
+    "ja": "永遠の命",
+    "ko": "영생",
+    "hi": "अमर जीवन",
+    "ar": "حياة أبدية",
+    "ru": "вечная жизнь",
+    "tr": "ebedi yaşam"
+   },
+   "ex": {
+    "ko": "영생의 의미는 무엇인가요?",
+    "en": "What does eternal life mean?"
+   },
+   "exForm": "영생의",
+   "rank": 41321,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "그전",
+   "pos": "n",
+   "pron": "그전",
+   "romaja": "geujeon",
+   "topik": 3,
+   "ipa": "kɯdʑʌn",
+   "gl": {
+    "vi": "trước đó",
+    "en": "before that",
+    "es": "antes de eso",
+    "pt": "antes disso",
+    "fr": "avant cela",
+    "de": "davor",
+    "id": "sebelumnya",
+    "th": "ก่อนหน้านั้น",
+    "zh": "之前",
+    "ja": "前に",
+    "ko": "그전",
+    "hi": "उससे पहले",
+    "ar": "قبل ذلك",
+    "ru": "до того",
+    "tr": "ondan önce"
+   },
+   "ex": {
+    "ko": "그전엔 비가 많이 왔어요.",
+    "en": "It rained a lot before that."
+   },
+   "exForm": "그전엔",
+   "rank": 41372,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "스파이크",
+   "pos": "n",
+   "pron": "스파이크",
+   "romaja": "seupaikeu",
+   "topik": 4,
+   "ipa": "sɯpʰaikʰɯ",
+   "gl": {
+    "vi": "cú đập bóng",
+    "en": "spike (volleyball)",
+    "es": "remate",
+    "pt": "cortada",
+    "fr": "smash",
+    "de": "Schmetterball",
+    "id": "smes",
+    "th": "การตบลูก",
+    "zh": "扣球",
+    "ja": "スパイク",
+    "ko": "스파이크",
+    "hi": "स्पाइक (वॉलीबॉल)",
+    "ar": "ضربة ساحقة",
+    "ru": "нападающий удар",
+    "tr": "smaç"
+   },
+   "ex": {
+    "ko": "배구 경기에서 스파이크에 성공했어요.",
+    "en": "I landed a spike in the volleyball match."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   },
+   "rank": 42468
+  },
+  {
+   "word": "유인",
+   "pos": "n",
+   "pron": "유인",
+   "romaja": "yuin",
+   "topik": 4,
+   "hanja": "誘引",
+   "ipa": "juin",
+   "gl": {
+    "vi": "sự dụ dỗ, nhử",
+    "en": "lure",
+    "es": "señuelo",
+    "pt": "isca; atração",
+    "fr": "leurre",
+    "de": "Lockmittel",
+    "id": "umpan",
+    "th": "การล่อ",
+    "zh": "诱饵",
+    "ja": "誘引",
+    "ko": "유인",
+    "hi": "प्रलोभन",
+    "ar": "استدراج",
+    "ru": "приманивание",
+    "tr": "tuzağa çekme"
+   },
+   "ex": {
+    "ko": "경찰은 유인 작전을 폈어요.",
+    "en": "The police carried out a lure operation."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 42495
+  }
+ ]
+}
