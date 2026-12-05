@@ -6,13 +6,14 @@
 //           không tràn ngang 390/1280, sáng/tối, Esc/bấm ngoài đóng bảng, không lỗi JS. Không --gate: chỉ chụp ảnh (bản "trước").
 import { chromium } from 'playwright';
 import fs from 'node:fs';
+import { apiOffline } from './lib/api-offline.mjs';
 const [BASE, OUT, TAG] = process.argv.slice(2), GATE = process.argv.includes('--gate');
 fs.mkdirSync(OUT, { recursive: true });
 const STILL = '*,*::before,*::after{animation:none!important;transition:none!important}#toast,body>canvas{display:none!important}';
 let n = 0, fails = 0; const ok = (c, m) => { n++; if (!c) fails++; console.log(c ? '✓' : '✗', m); };
 const p95 = a => { const s = [...a].sort((x, y) => x - y); return s[Math.ceil(s.length * 0.95) - 1]; };
 const FREE = ['My neighbour quietly repaired the old bicycle yesterday.', 'The museum will reopen after the long winter break.', 'She forgot her umbrella at the busy train station.', 'Our team finally solved the tricky puzzle together.', 'Fresh bread smells wonderful early in the morning.'];
-const browser = await chromium.launch();
+const browser = apiOffline(await chromium.launch());
 
 // Mạng giả cho từng nguồn: { gtx: ms | 'block', mm: ms | 'block' }
 async function net(ctx, cfg) {

@@ -3,6 +3,7 @@
 //   App.streakLost (lỡ chuỗi chỉ khi hôm nay + hôm qua trống và chuỗi cũ ≥ 2), nối lesson/ui.js + ux1.js, không tiếng, giảm chuyển động, 15 ngôn ngữ.
 //  Trình duyệt (CI teacher-bubble.yml): gợi ý khi đứng yên đúng 1 lần/màn, ≤ 3/ngày, ẩn khi chạm, không khi tab ẩn/hộp thoại, CLS 0, tương phản AA sáng/tối.
 import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm'; import { createRequire } from 'node:module'; import { fileURLToPath } from 'node:url';
+import { apiOffline } from './lib/api-offline.mjs';
 const require = createRequire(import.meta.url);
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..'), W = p => path.join(ROOT, 'web', p), read = p => fs.readFileSync(W(p), 'utf8');
 const STATIC = process.argv.includes('--static'), OUT = process.argv.includes('--out') ? process.argv[process.argv.indexOf('--out') + 1] : 'out/teacher-mood';
@@ -61,7 +62,7 @@ if (chromium) {
 <div id=modal hidden></div><script>window.t=s=>s;window.__cls=0;new PerformanceObserver(l=>{for(const e of l.getEntries())if(!e.hadRecentInput)window.__cls+=e.value}).observe({type:'layout-shift',buffered:true});
 window.__au=0;const P=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){window.__au++;return P.apply(this,arguments)};</script>
 <script src="js/characters.js"></script><script src="js/teacher-mood.js"></script>`;
-  const browser = await chromium.launch();
+  const browser = apiOffline(await chromium.launch());
   const open = async (o = {}) => {
     const c = await browser.newContext({ viewport: { width: 360, height: 640 }, colorScheme: o.dark ? 'dark' : 'light', reducedMotion: o.reduce ? 'reduce' : 'no-preference' });
     await c.route('**/*', r => { const u = new URL(r.request().url()); if (u.pathname === '/m.html') return r.fulfill({ body: PAGE, contentType: 'text/html' });

@@ -3,9 +3,10 @@
 // after: đỏ khi chữ < 4,5:1, nút < 44 px, tràn ngang, hoặc lỗi JS. Câu thử = "Hi! Can I have a large coffee, please?" (truyện s-cafe).
 import { chromium } from 'playwright';
 import fs from 'node:fs';
+import { apiOffline } from './lib/api-offline.mjs';
 const [BASE, OUT, TAG] = process.argv.slice(2); fs.mkdirSync(OUT, { recursive: true });
 const STILL = '*,*::before,*::after{animation:none!important;transition:none!important}#toast,body>canvas{display:none!important}';
-const browser = await chromium.launch(); const errs = [];
+const browser = apiOffline(await chromium.launch()); const errs = [];
 const seed = () => { localStorage.setItem('lk.ux1', '1'); localStorage.setItem('lk.onb', '1'); localStorage.setItem('lk.lesson', '1'); };
 for (const [lang, scheme, res] of [['vi', 'dark', 'ok'], ['vi', 'light', 'ok'], ['vi', 'dark', 'bad'], ['vi', 'light', 'bad'], ['ar', 'light', 'ok']]) {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, locale: lang, colorScheme: scheme, reducedMotion: 'reduce' });

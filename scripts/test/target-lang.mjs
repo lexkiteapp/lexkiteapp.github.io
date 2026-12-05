@@ -212,6 +212,8 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
   fs.writeFileSync(raw, JSON.stringify(rep)); ok(JSON.stringify(readReport(core)) === JSON.stringify(rep), 'đọc được báo cáo thô cũ');
   writeReport(core, rep); ok(!fs.existsSync(raw) && fs.existsSync(reportFile(core)) && JSON.stringify(readReport(core)) === JSON.stringify(rep), 'ghi gzip, bỏ bản thô, đọc lại khớp');
   fs.rmSync(td, { recursive: true, force: true });
+  const plain = fs.readdirSync('content/target').flatMap(tl => fs.readdirSync('content/target/' + tl).filter(f => f.endsWith('.report.json')).map(f => `content/target/${tl}/${f}`));
+  ok(!plain.length, 'báo cáo lô chưa nén (docs/STORAGE.md §2c) – chạy: gzip -9 -n ' + plain.join(' '));
   for (const tl of fs.readdirSync('content/target')) for (const c of coreFiles(tl)) if (fs.existsSync(reportFile(c))) ok(Array.isArray(readReport(c).rejected || []), 'báo cáo hỏng ' + c);
   const sc = structuredClone(deck); sc.words[0].gl.ja = 'casa'; sc.words[1].gl.vi = sc.words[1].word; const e3 = validate(sc);
   ok(e3.some(e => /ja sai chữ viết/.test(e)) && e3.some(e => /nghĩa vi = nguyên từ/.test(e)), 'cổng bắt nghĩa sai chữ viết + vi = nguyên từ');

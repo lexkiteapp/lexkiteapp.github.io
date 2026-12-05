@@ -5,6 +5,7 @@
 // Dùng: node scripts/test/topbar-lang.mjs <web> [out=out/topbar-lang] [--label sau] [--report-only]   (CI: .github/workflows/topbar-lang.yml)
 import fs from 'node:fs'; import path from 'node:path';
 import { chromium } from 'playwright';
+import { apiOffline } from './lib/api-offline.mjs';
 const argv = process.argv.slice(2), flag = n => { const i = argv.indexOf(n); return i < 0 ? null : argv.splice(i, 2)[1]; };
 const LABEL = flag('--label') || 'sau', REPORT = argv.includes('--report-only'), [ROOT = 'web', OUT = 'out/topbar-lang'] = argv.filter(a => a !== '--report-only');
 fs.mkdirSync(OUT, { recursive: true });
@@ -20,7 +21,7 @@ for (const w of [1024, 1100, 1279, 1360]) for (const lang of ['vi', 'de']) CASES
 for (const w of [1680, 1920, 2560]) CASES.push({ w, lang: 'vi', th: 'dark', routes: HUBS });
 for (const w of [1920]) { CASES.push({ w, lang: 'ar', th: 'dark', routes: ['home', 'vocab'] }); CASES.push({ w, lang: 'vi', th: 'light', routes: ['home'] }); }
 for (const w of [390, 1280]) for (const th of ['dark', 'light']) CASES.push({ w, lang: 'vi', th, routes: ['home'], fresh: true });
-const browser = await chromium.launch();
+const browser = apiOffline(await chromium.launch());
 const rows = [], fails = [];
 const measure = () => {
   const vis = e => { const r = e.getBoundingClientRect(), c = getComputedStyle(e); return r.width > 0 && r.height > 0 && c.visibility !== 'hidden' && c.display !== 'none' && r.bottom > 0; };
