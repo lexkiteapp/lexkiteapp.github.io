@@ -7,6 +7,7 @@
 .lq-group { margin-bottom: 1.3rem; }
 .lq-instr { background: var(--primary-soft); border-radius: 10px; padding: .6rem .8rem; margin-bottom: .6rem; font-size: .92rem; }
 .lq-item { padding: .45rem .3rem; border-radius: 10px; }
+.lq-item.qe-fi { padding-inline-end: calc(var(--sp-6) + var(--sp-3) + var(--sp-1)); min-height: calc(var(--sp-6) + var(--sp-3) + var(--sp-2)); } /* chừa chỗ cờ 44 px: chữ/ô câu hỏi không chạy dưới nút (mọi độ dài, cỡ chữ, RTL) */
 .lq-item.ok { background: rgba(22, 163, 74, .08); } .lq-item.no { background: rgba(229, 72, 77, .08); } .lq-item.half { background: rgba(245, 158, 11, .1); }
 .lq-gap { line-height: 2.3; }
 .lq-gap .gap { min-width: 8rem; }
