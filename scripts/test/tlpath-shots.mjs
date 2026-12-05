@@ -11,7 +11,11 @@ const AFTER = (process.argv[2] || 'http://localhost:8080').replace(/\/$/, ''), B
 fs.mkdirSync(OUT, { recursive: true });
 const TLS = [...fs.readFileSync('web/js/target.js', 'utf8').matchAll(/^ {4}([a-z]{2}): \{ em: [^\n]*?home: '#\/practice\/([a-z]{2})d'/gm)].map(m => m[1]);
 if (!TLS.length) { console.error('✗ không đọc được ngôn ngữ nào có home trong web/js/target.js'); process.exit(1); }
-const SIZES = { 390: { width: 390, height: 844, isMobile: true, deviceScaleFactor: 2 }, 768: { width: 768, height: 1024, deviceScaleFactor: 1 }, 1280: { width: 1280, height: 900, deviceScaleFactor: 1 } };
+const SIZES = {
+  390: { width: 390, height: 844, isMobile: true, deviceScaleFactor: 2 },
+  768: { width: 768, height: 1024, deviceScaleFactor: 1 },
+  1280: { width: 1280, height: 900, deviceScaleFactor: 1 }, // desktop: cột phải
+};
 const browser = apiOffline(await chromium.launch());
 const report = { shots: [], errors: [], overflow: [], missing: [], legacyGrid: [] };
 async function shot(tag, base, tl, w, scheme, lang, extra) {
