@@ -137,12 +137,12 @@ body.cbt-mode .view { max-width: none; padding: 0; }
   .mk-bar .mk-brand { display: none; }
   .mk-bar .mk-id { flex: 0 1 auto; min-width: 0; gap: var(--sp-2); }
   .mk-bar .mk-id .chip { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .mk-bar .mk-r { flex: 1 1 auto; min-width: 0; justify-content: flex-end; gap: var(--sp-2); }
+  .mk-bar .mk-r { flex: 1 1 0; min-width: 0; justify-content: flex-end; gap: var(--sp-2); } /* basis 0: tên người nói co trước, logo + phần thi giữ nguyên */
   .mk-bar .mk-r > :not(.mk-now) { flex: none; }
   .mk-bar .mk-now { flex: 1 1 0; text-align: end; }
   .mk-bar .mk-clock { font-size: 1rem; }
 }
-@media (max-width: 400px) { .mk-bar .mk-id img { display: none; } } /* máy hẹp/cỡ chữ lớn: bỏ logo trước, vẫn một hàng */
+@media (max-width: 360px) { .mk-bar .mk-id img { display: none; } } /* máy hẹp/cỡ chữ lớn: bỏ logo trước, vẫn một hàng */
 .mk-clock { font: 800 1.15rem ui-monospace, SFMono-Regular, Menlo, monospace; padding: .25rem .6rem; border-radius: 8px; background: var(--primary-soft); }
 .mk-clock.warn { background: rgba(229, 72, 77, .14); color: #e5484d; }
 .mk-steps { display: flex; gap: .4rem; flex-wrap: wrap; margin: .7rem 0 1rem; }
