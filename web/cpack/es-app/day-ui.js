@@ -169,7 +169,7 @@
     if (App.routeStale(tok)) return false; if (!App.todayTL) return null;
     let due = 0; try { const Co = window.Core; if (Co && Co.Cards) due = Co.Cards.dueList(await Co.Cards.all()).filter(c => c.tl === TL).length; } catch (e) { /* chưa có thẻ */ }
     const href = `${home()}?d=${cur + 1}`, all = DAYS.every((x, n) => full(n, x)), first = S.findIndex(x => !x.ok);
-    const items = S.map((x, i) => ({ v: i === first ? 'cur' : 'row', t: x.label, sub: x.ok ? '✓ ' + t('Đã xong') : i === first ? t('Đang làm') + ' · ' + x.mn : x.mn, tag: x.ok ? '✓' : i === first ? t('Việc hiện tại') : x.mn, href })); // mỗi bước bấm được (vùng chạm cả hàng) → trang ngày
+    const items = S.map((x, i) => ({ v: i === first ? 'cur' : x.s === 'p' ? 'lis' : 'row', t: x.label, sub: x.ok ? '✓ ' + t('Đã xong') : i === first ? t('Đang làm') + ' · ' + x.mn : x.mn, tag: x.ok ? '✓' : i === first ? t('Việc hiện tại') : x.mn, href })); // phát âm = hàng tai nghe của mẫu (như bài nghe EN), từ/ngữ pháp = hàng sách; mỗi bước bấm được (vùng chạm cả hàng) → trang ngày
     const root = await App.todayTL({ due,
       c: { tg: d[3], tgHref: route('tests') + '?lv=' + d[3] },
       k: { unit: (n => n[0].toUpperCase() + n.slice(1))(lname()), of: fmt(u('dy'), { n: cur + 1 }) + ' / ' + D.length, title: gxOf(d[2]), mins: fmt(u('mn'), { n: minOf(d) }), lvl: d[3], pct: Math.round(nd / ns * 100), href, words: goalOf(cur) ? esc(goalOf(cur)) : esc(u('sub')) },
@@ -177,6 +177,7 @@
       pathHtml: `<div class="tp tp-in">${path}</div>` });
     if (!root) return null; if (App.routeStale(tok)) return false;
     const go = root.querySelector('[data-cont] span'); if (go) go.textContent = all ? u('fin') : nd ? t('Tiếp tục') : u('go'); // chưa làm bước nào = Bắt đầu · đang dở = Tiếp tục · xong lộ trình = nhãn kết
+    const gl = root.querySelector('p.line-clamp-1[data-show]'); if (gl) gl.style.webkitLineClamp = '2'; // câu mục tiêu bài ("Sau bài này bạn có thể …") hiện đủ 2 dòng
     root.classList.add('tp-hub'); return root.querySelector('.tp');
   }
   function wire(root, D, cur, old) {

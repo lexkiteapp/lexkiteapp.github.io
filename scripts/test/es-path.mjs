@@ -90,6 +90,9 @@ ok(JSON.parse(w.localStorage.getItem('lk.es.day'))['0'] === 'wg' && !w.sessionSt
 { w.localStorage.removeItem('lk.es.day'); await App.esday('1'); await tick(60);
   const d0 = P.days[0], W1 = w.ESX.wd.slice(d0[0], d0[1]), G1 = w.ESX.wdl.en.slice(d0[0], d0[1]); let mean = 0, cloze = 0, n = 0, wrongOk = true, markOk = false, missW = '';
   ok($('#dsPr') && $('#dsMk'), 'ngày 1: bước từ mới có nút Luyện tập (+ giữ Đánh dấu xong)');
+  // số liệu đầu trang CHUNG (Hôm nay EN + hub tl, ux1.js homeBase): chuỗi cũ 2 ngày (hôm qua, hôm kia), hôm nay chưa học → xong bài tl phải tăng mục tiêu ngày, XP, chuỗi ≥ 3 (2 ngày cũ + hôm nay, không mất chuỗi cũ)
+  const Co = w.Core, kd = n => { const d = new Date(); d.setDate(d.getDate() - n); return Co.todayKey(d); }, st0 = await Co.Stats.get(); st0.days = { ...st0.days, [kd(1)]: 20, [kd(2)]: 20 }; delete st0.days[kd(0)];
+  await Co.Store.set('stats', st0); App.state.stats = st0; const sk0 = App.streak(), xp0 = (App.state.game || {}).xp || 0;
   $('#dsPr').click(); for (let k = 0; k < 60 && !$('#lsnBub'); k++) await tick(50);
   for (let q = 0; q < 12 && $('#lsnBub') && !$('#lsnAgain'); q++) {
     const bub = $('#lsnBub'), sp = bub.querySelector('span[lang="es"]'), isM = /Chọn nghĩa đúng|Choose the correct meaning/i.test(bub.textContent) && sp;
@@ -104,6 +107,8 @@ ok(JSON.parse(w.localStorage.getItem('lk.es.day'))['0'] === 'wg' && !w.sessionSt
   ok(n === W1.length && mean > 0 && mean + cloze === n && wrongOk, `luyện từ: ${n}/${W1.length} câu (chọn nghĩa ${mean}, điền từ ${cloze}), phương án nghĩa theo ngôn ngữ người học, câu điền có ô trống`);
   await tick(40); ok(!!$('#lsnAgain') && (JSON.parse(w.localStorage.getItem('lk.es.day') || '{}')['0'] || '').includes('w'), 'xong luyện từ → màn kết + đánh dấu bước w');
   ok(/7\/8/.test(App.view.textContent), 'màn kết: đúng lần đầu 7/8 (không còn 0/N)');
+  { const rv = ((App.state.stats || {}).days || {})[kd(0)] || 0, sk = App.streak(), xp = (App.state.game || {}).xp || 0;
+    ok(sk0 >= 2 && rv === W1.length && sk >= 3 && sk >= sk0 && xp > xp0, `xong bài từ mới tl: mục tiêu ngày +${rv} (= ${W1.length} từ), XP ${xp0}→${xp}, chuỗi ${sk0}→${sk} (giữ chuỗi cũ) – đúng nguồn header chung đọc`); }
   { const ch = $$('.lsn-learned [data-say]'), wk = $('.lsn-learned').textContent, rv = $('#lsnAgain + a');
     ok(ch.length === W1.length && ch.every(b => b.lang === 'es') && wk.includes(missW), `màn kết: thẻ có ${ch.length} từ vừa học (chạm nghe, lang=es) + dòng cần ôn lại (${missW}) – không còn khung trống`);
     ok((!rv || rv.hidden) && /Tiếp tục|Continue/i.test($('#lsnAgain').textContent) && !/Bài tiếp theo|Next lesson/i.test($('#lsnAgain').textContent), 'màn kết: một hành động chính "Tiếp tục", không còn hai nút cùng nghĩa'); }
