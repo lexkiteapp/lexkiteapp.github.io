@@ -9,7 +9,7 @@ tags: [networking, business-english, workplace-communication, speaking]
 keyword: "ทักษะ networking ภาษาอังกฤษในการประชุมวิชาการ"
 cover: path
 coverAlt: "Lexkite วิศวกรพลังงานหมุนเวียนและระบบไฟฟ้ากำลังแลกเปลี่ยนทักษะ networking ภาษาอังกฤษในการประชุมวิชาการระดับนานาชาติ"
-publishAt: 2026-12-18T20:14:00+07:00
+publishAt: 2027-01-15T12:50:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

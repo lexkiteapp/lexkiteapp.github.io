@@ -35,6 +35,8 @@ export function blogWords(p, max = 8) {
   for (const t of [p.keyword, ...(p.tags || [])]) if (/^[a-z]{3,}$/i.test(String(t || '').trim())) add(t);
   return seen;
 }
+// vi/en: hộp từ điển (scripts/dict/links.mjs) đổi đích sang /<lang>/words/ khi trang đó index được – /vi/tu-dien/, /en/dictionary/ phần lớn còn noindex.
+export const wordsHref = (l, word) => { const e = W && W.inSet[l] && W.inSet[l].get(String(word).toLowerCase()); return e && W.indexable(l, e) ? W.wPath(l, e) : null; };
 export const blogWordsBox = p => {
   const ws = blogWords(p); if (!ws.length) return '';
   return `<aside class="tool-links dict-links" aria-label="${esc(H[p.lang])}"><p class="tl-h">📖 ${esc(H[p.lang])}</p><ul>${ws.map(e => `<li><a href="${W.wPath(p.lang, e)}" lang="en" dir="ltr">${esc(e.word)}</a> <small>${esc(String(W.gloss(p.lang, e)[0]).split(/[;,，、；]/)[0])}</small></li>`).join('')}</ul></aside>`;

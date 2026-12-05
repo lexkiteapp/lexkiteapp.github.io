@@ -9,7 +9,7 @@ tags: [business-proposal, business-english, workplace-communication, writing]
 keyword: "cara menulis business proposal bahasa inggris"
 cover: path
 coverAlt: "Konsultan teknologi dan pimpinan korporasi mendiskusikan cara menulis business proposal bahasa Inggris untuk proyek enterprise"
-publishAt: 2026-12-13T07:28:00+07:00
+publishAt: 2026-12-31T09:25:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

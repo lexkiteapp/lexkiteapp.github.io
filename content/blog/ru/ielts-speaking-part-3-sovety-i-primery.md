@@ -9,7 +9,7 @@ tags: [ielts, ielts-speaking, part-3, exam-tips]
 keyword: "типы вопросов ielts speaking part 3"
 cover: speaking
 coverAlt: "Раздел Speaking в Lexkite: темы Part 1–3, примеры вопросов, образцы ответов и полезная лексика"
-publishAt: 2026-12-22T09:17:00+03:00
+publishAt: 2027-01-27T08:09:00+03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

@@ -9,7 +9,7 @@ tags: [sentence-stress, intonation, pronunciation, speaking]
 keyword: "фразовое ударение в английском"
 cover: path
 coverAlt: "Студент отрабатывает фразовое ударение в английском языке по графику звуковой волны"
-publishAt: 2026-12-10T20:02:00+03:00
+publishAt: 2026-12-22T19:53:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

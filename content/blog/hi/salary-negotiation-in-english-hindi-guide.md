@@ -9,7 +9,7 @@ tags: [salary-negotiation, business-english, workplace-communication, speaking]
 keyword: "अंग्रेजी में सैलरी नेगोशिएशन कैसे करें"
 cover: path
 coverAlt: "5जी टेलीकॉम इंफ्रास्ट्रक्चर लीड और टैलेंट एक्विजिशन डायरेक्टर सैलरी नेगोशिएशन पर चर्चा करते हुए"
-publishAt: 2026-12-19T21:45:00+05:30
+publishAt: 2027-01-18T19:10:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -9,7 +9,7 @@ tags: [business-proposal, business-english, workplace-communication, writing]
 keyword: "comment rédiger une business proposal en anglais"
 cover: path
 coverAlt: "Consultants et directeurs de projets technologiques analysant comment rédiger une business proposal en anglais"
-publishAt: 2026-12-11T21:09:00+01:00
+publishAt: 2026-12-25T07:21:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

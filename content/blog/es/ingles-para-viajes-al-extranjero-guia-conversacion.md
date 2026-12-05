@@ -9,7 +9,7 @@ tags: [travel, vocabulary, speaking, phrases, b1]
 keyword: "inglés para resolver problemas durante un viaje"
 cover: practice-speak
 coverAlt: "Práctica de pronunciación con puntuación en Lexkite: la frase cut down on, botón de micrófono para hablar y puntuación según la voz"
-publishAt: 2026-12-27T07:57:00-06:00
+publishAt: 2027-02-11T09:50:00-06:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

@@ -9,7 +9,7 @@ tags: [feedback, business-englisch, fuehrung, speaking]
 keyword: "feedback auf englisch"
 cover: path
 coverAlt: "Lernpfad für professionelles Feedback auf Englisch im Beruf auf Lexkite"
-publishAt: 2026-12-15T07:48:00+01:00
+publishAt: 2027-01-06T09:32:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

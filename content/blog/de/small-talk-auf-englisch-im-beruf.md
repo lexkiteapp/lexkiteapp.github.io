@@ -9,7 +9,7 @@ tags: [small-talk, networking, konversation, sprechen]
 keyword: "small talk auf englisch"
 cover: path
 coverAlt: "Leitfaden für Small Talk auf Englisch im Beruf und Networking"
-publishAt: 2026-12-21T08:02:00+01:00
+publishAt: 2027-01-24T09:00:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

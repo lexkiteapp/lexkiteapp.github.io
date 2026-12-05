@@ -9,7 +9,7 @@ tags: [ngu-phap, grammar-gaps-vi-plus, relative-clauses, writing]
 keyword: "mệnh đề quan hệ"
 cover: grammar
 coverAlt: "Lộ trình ngữ pháp IELTS trong Lexkite: các chương, 12 thì, cấp A1–B2 và bài luyện tổng hợp"
-publishAt: 2027-01-10T07:30:00+07:00
+publishAt: 2027-03-23T12:41:00+07:00
 factChecked: 2026-10-26
 qualityScore: 90
 author: Lexkite

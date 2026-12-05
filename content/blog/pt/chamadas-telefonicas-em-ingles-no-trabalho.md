@@ -9,7 +9,7 @@ tags: [telephoning, ingles-corporativo, chamadas, speaking]
 keyword: "chamadas telefônicas em inglês"
 cover: path
 coverAlt: "Trilha de aprendizado para chamadas telefônicas em inglês no trabalho na Lexkite"
-publishAt: 2026-12-21T20:40:00-03:00
+publishAt: 2027-01-24T09:00:00-03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

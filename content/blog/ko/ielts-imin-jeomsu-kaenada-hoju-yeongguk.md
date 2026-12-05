@@ -18,7 +18,7 @@ diagrams: [
   {id: d1, type: compare, title: '이민 IELTS 점수 한눈에 보기 (2026-11-05 공식 사이트 확인)', cols: ['캐나다 Express Entry', '호주 기술이민', '영국 Skilled Worker', '뉴질랜드 SMC'], rows: [['시험: General Training만 인정', '시험: Academic과 General 모두 인정', '시험: IELTS for UKVI(승인 SELT)', '시험: General과 Academic 모두 인정'], ['기준: FSW는 영어 CLB 7 (각 영역 6.0)', '기준: 영역별 6 / 7 / 8이 Competent / Proficient / Superior', '기준: CEFR B2 수준 증명', '기준: 주 신청자 전체(overall) 6.5'], ['유효 기간: 프로필 작성·영주권 신청 시 2년 미만', '유효 기간: 대체로 신청 전 3년 이내(비자별 상이)', '유효 기간: 발급일부터 2년', '유효 기간: 신청 시점에 2년 이내']]},
   {id: d2, type: compare, title: '한국인이 자주 하는 영어 오류와 고친 문장', cols: ['흔한 오류', '고친 문장'], rows: [['I have moved to Canada last year.', 'I moved to Canada last year.'], ['I need an informations about the visa.', 'I need some information about the visa.'], ['I want to work as engineer in Australia.', 'I want to work as an engineer in Australia.'], ['I live in Seoul since 2019.', 'I have lived in Seoul since 2019.']]}
 ]
-publishAt: 2026-12-25T12:56:00+09:00
+publishAt: 2027-02-03T19:17:00+09:00
 factChecked: 2026-11-05
 qualityScore: 93
 author: Lexkite

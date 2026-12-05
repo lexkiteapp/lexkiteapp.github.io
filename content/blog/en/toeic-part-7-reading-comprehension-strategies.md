@@ -9,7 +9,7 @@ tags: [toeic, part-7, reading, time-management]
 keyword: "toeic part 7"
 cover: path
 coverAlt: "TOEIC candidate practicing reading comprehension with digital timer and passage scanning highlights"
-publishAt: 2027-01-14T12:51:00+05:30
+publishAt: 2027-02-23T09:47:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

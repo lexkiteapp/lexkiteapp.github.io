@@ -9,7 +9,7 @@ tags: [ielts, immigration, ielts-general, canada, australia]
 keyword: "ielts for immigration"
 cover: goal
 coverAlt: "Lexkite goal screen for choosing an exam, target score, exam date and weekly study hours"
-publishAt: 2027-01-18T19:21:00+05:30
+publishAt: 2027-03-03T08:22:00+05:30
 factChecked: 2026-11-05
 qualityScore: 93
 author: Lexkite

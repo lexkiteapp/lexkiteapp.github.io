@@ -9,7 +9,7 @@ tags: [travel, speaking, safar, phrases]
 keyword: "قوالب جمل إنجليزية للسفر"
 cover: practice-speak
 coverAlt: "شاشة تدريب النطق في Lexkite: عبارة قصيرة وزر الميكروفون للتحدث والتقييم بحسب الصوت"
-publishAt: 2026-12-22T08:54:00+03:00
+publishAt: 2027-01-27T08:09:00+03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

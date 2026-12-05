@@ -9,7 +9,7 @@ tags: [time-management, anglais-des-affaires, productivity, speaking]
 keyword: "gestion du temps en anglais au travail"
 cover: path
 coverAlt: "Lexkite guide complet de gestion du temps en anglais au travail et négociation des priorités"
-publishAt: 2026-12-14T21:52:00+01:00
+publishAt: 2027-01-03T07:18:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

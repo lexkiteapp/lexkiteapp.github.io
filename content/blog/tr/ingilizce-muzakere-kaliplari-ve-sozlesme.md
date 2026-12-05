@@ -9,7 +9,7 @@ tags: [muzakere, is-ingilizcesi, speaking, sozlesme]
 keyword: "ingilizce müzakere kalıpları"
 cover: path
 coverAlt: "İş dünyasında İngilizce müzakere ve sözleşme bağlama stratejileri yol haritası"
-publishAt: 2026-12-07T07:43:00+03:00
+publishAt: 2026-12-13T08:44:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -9,7 +9,7 @@ tags: [star-method, interview-skills, business-english, speaking]
 keyword: "अंग्रेजी इंटरव्यू में star तकनीक"
 cover: path
 coverAlt: "उम्मीदवार बहुराष्ट्रीय कंपनी के इंटरव्यू पैनल के सामने STAR तकनीक का उपयोग करके आत्मविश्वास से उत्तर देते हुए"
-publishAt: 2026-12-11T12:32:00+05:30
+publishAt: 2026-12-25T07:21:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -9,7 +9,7 @@ tags: [feedback, retroalimentacion, ingles-de-negocios, speaking]
 keyword: "cómo dar feedback en inglés"
 cover: path
 coverAlt: "Ruta de aprendizaje para dominar el feedback profesional en inglés en Lexkite"
-publishAt: 2026-12-13T07:43:00-06:00
+publishAt: 2026-12-31T09:25:00-06:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

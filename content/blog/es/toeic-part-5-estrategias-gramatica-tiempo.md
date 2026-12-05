@@ -9,7 +9,7 @@ tags: [toeic, part-5, reading, grammar, exam-prep]
 keyword: "estrategias para toeic part 5"
 cover: toeic
 coverAlt: "Página TOEIC de Lexkite con exámenes simulados, práctica por Part y vocabulario TSL"
-publishAt: 2027-01-09T08:57:00-06:00
+publishAt: 2027-03-22T12:41:00-06:00
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

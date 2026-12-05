@@ -9,7 +9,7 @@ tags: [business-proposal, business-english, workplace-communication, writing]
 keyword: "business proposal auf englisch"
 cover: path
 coverAlt: "Projektleiter und Technologieberater analysieren ein Business Proposal auf Englisch für internationale Industrieausschreibungen"
-publishAt: 2026-12-11T09:55:00+01:00
+publishAt: 2026-12-25T07:21:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

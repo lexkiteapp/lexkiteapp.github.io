@@ -9,7 +9,7 @@ tags: [salary-negotiation, business-english, workplace-communication, speaking]
 keyword: "英語での給与交渉術"
 cover: path
 coverAlt: "ゲーム開発リードエンジニアと人事責任者が外資系企業のオファー面談で英語での給与交渉術を実践する様子"
-publishAt: 2026-12-26T07:59:00+09:00
+publishAt: 2027-02-08T21:02:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

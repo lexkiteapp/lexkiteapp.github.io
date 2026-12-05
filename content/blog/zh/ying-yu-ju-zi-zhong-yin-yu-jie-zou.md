@@ -9,7 +9,7 @@ tags: [sentence-stress, intonation, pronunciation, speaking]
 keyword: "英语句子重音"
 cover: path
 coverAlt: "英语学习者结合声学波形图训练英语句子重音与自然节奏"
-publishAt: 2026-12-21T20:22:00+08:00
+publishAt: 2027-01-22T07:33:00+08:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

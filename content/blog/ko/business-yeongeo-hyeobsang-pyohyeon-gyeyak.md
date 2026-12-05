@@ -9,7 +9,7 @@ tags: [hyeobsang, business-yeongeo, speaking, gyeyak]
 keyword: "영어 협상 표현"
 cover: path
 coverAlt: "비즈니스 영어 협상과 글로벌 계약 조율 커뮤니케이션 로드맵"
-publishAt: 2026-12-11T07:44:00+09:00
+publishAt: 2026-12-23T19:53:00+09:00
 factChecked: 2026-11-01
 author: Lexkite
 status: ready

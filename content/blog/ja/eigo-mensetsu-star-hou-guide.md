@@ -9,7 +9,7 @@ tags: [star-method, interview-skills, business-english, speaking]
 keyword: "英語面接のstar法"
 cover: path
 coverAlt: "外資系企業の採用面接でSTAR法を用いて自信を持って回答するビジネスプロフェッショナル"
-publishAt: 2027-01-02T21:01:00+09:00
+publishAt: 2027-03-01T19:28:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

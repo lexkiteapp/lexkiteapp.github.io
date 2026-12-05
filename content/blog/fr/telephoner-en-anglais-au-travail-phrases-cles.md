@@ -9,7 +9,7 @@ tags: [telephoning, anglais-professionnel, appels, speaking]
 keyword: "téléphoner en anglais au travail"
 cover: path
 coverAlt: "Parcours d'apprentissage des appels professionnels en anglais sur Lexkite"
-publishAt: 2026-12-22T21:21:00+01:00
+publishAt: 2027-01-27T08:09:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -9,7 +9,7 @@ tags: [negotiation, business-english, speaking, contract]
 keyword: "business english negotiation phrases"
 cover: path
 coverAlt: "व्यावसायिक बातचीत और अंतरराष्ट्रीय अनुबंध समापन के लिए बिजनेस इंग्लिश रोडमैप"
-publishAt: 2026-12-08T21:39:00+05:30
+publishAt: 2026-12-16T19:20:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

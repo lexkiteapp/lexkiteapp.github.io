@@ -9,7 +9,7 @@ tags: [proiznoshenie, phonetics, ipa, accent]
 keyword: "как улучшить произношение на английском самостоятельно"
 cover: pron
 coverAlt: "Библиотека произношения Lexkite: гласные, дифтонги и согласные IPA, примеры слов и проверка по голосу"
-publishAt: 2026-12-23T09:41:00+03:00
+publishAt: 2027-01-30T12:20:00+03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

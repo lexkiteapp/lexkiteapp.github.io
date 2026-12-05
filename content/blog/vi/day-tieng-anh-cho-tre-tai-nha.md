@@ -9,7 +9,7 @@ tags: [kids, english-for-kids, parents, listening]
 keyword: "dạy tiếng anh cho trẻ tại nhà"
 cover: home
 coverAlt: "Trang Hôm nay của Lexkite: số thẻ cần ôn, nhiệm vụ trong ngày và nút bắt đầu ôn tập, luyện tập"
-publishAt: 2027-01-11T08:38:00+07:00
+publishAt: 2027-03-26T09:14:00+07:00
 factChecked: 2026-10-26
 qualityScore: 90
 author: Lexkite

@@ -12,7 +12,7 @@ coverAlt: "LexkiteのIPA発音ライブラリ。単母音・二重母音・子�
 qualityScore: 90
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-12T19:01:00+09:00
+publishAt: 2027-03-31T07:47:00+09:00
 status: ready
 quiz: [
   {

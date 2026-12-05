@@ -9,7 +9,7 @@ tags: [star-method, interview-skills, business-english, speaking]
 keyword: "star-methode im vorstellungsgespräch auf englisch"
 cover: path
 coverAlt: "Bewerber antwortet im internationalen Vorstellungsgespräch souverän nach der STAR-Methode auf verhaltensbasierte Fragen"
-publishAt: 2026-12-22T19:17:00+01:00
+publishAt: 2027-01-27T08:09:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

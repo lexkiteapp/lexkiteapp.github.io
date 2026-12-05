@@ -1416,6 +1416,7 @@ App.ptGx = {}; App.ptPx = {}; for (const l of 'en vi es pt fr de id th zh ja ko 
   let loginP = null;
   function loginOnboard(empty) {
     return loginP || (loginP = (async () => {
+      if (!window.Sync) await App.need('sync').catch(() => {});
       if (!window.Sync) return empty && empty();
       await Sync.signIn();
       for (let i = 0; i < 30 && !state.user; i++) await new Promise(r => setTimeout(r, 200));
@@ -1529,6 +1530,11 @@ App.ptGx = {}; App.ptPx = {}; for (const l of 'en vi es pt fr de id th zh ja ko 
     App.offerRescue = offerRescue; applyFreeze().then(() => setTimeout(() => offerRescue().catch(() => {}), 1500)).catch(() => {});
     later(() => App.need('install').catch(() => {})); // 📲 mời cài app (chỉ sau khi đã học, js/install-sheet.js)
     later(() => App.need('remind').then(() => Remind.start()).catch(() => {})); // ⏰ nhắc học (js/remind.js, docs/REMINDERS.md)
+    // Tài khoản & đồng bộ (js/sync.js) ngoài khung: đã đăng nhập → nạp ngay sau lần vẽ đầu; khách → lúc rảnh. Bấm [data-acct] trước khi nạp xong → chờ rồi bấm lại
+    let acct = null; try { acct = localStorage.getItem('lk.acct'); } catch (e) { /* bỏ qua */ }
+    const syncUp = () => App.need('sync').then(() => updateChrome()).catch(() => {});
+    if (acct) setTimeout(syncUp, 0); else idle(syncUp);
+    document.addEventListener('click', e => { const el = !window.Sync && e.target.closest && e.target.closest('[data-acct]'); if (!el) return; e.preventDefault(); e.stopPropagation(); syncUp().then(() => window.Sync && el.isConnected && el.click()); }, true);
     // Add-on: lấy sẵn vé người thật cho service worker (khách; docs/HUMAN.md)
     if (Store.isExtension) setTimeout(() => idle(() => { if (!(window.Sync && Sync.user)) UI.human().then(H => H && H.ticket()).catch(() => {}); }), 8000);
     // Bàn phím ảo "resizes-visual" (iOS WKWebView, Chrome Android): --kb = cao bàn phím → html thêm đệm đáy (style.css), ô #ans không bị che

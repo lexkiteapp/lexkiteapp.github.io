@@ -9,7 +9,7 @@ tags: [sentence-stress, intonation, pronunciation, speaking]
 keyword: "acento oracional en inglés"
 cover: path
 coverAlt: "Estudiante de idiomas practicando el acento oracional en inglés con gráfico de ondas sonoras"
-publishAt: 2026-12-12T19:21:00-06:00
+publishAt: 2026-12-28T19:53:00-06:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

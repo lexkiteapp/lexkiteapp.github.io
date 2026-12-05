@@ -14,7 +14,7 @@ factChecked: 2026-11-03
 author: Lexkite
 status: ready
 coverArt: {mood: cheer, icon: pen}
-publishAt: 2027-01-16T20:32:00+05:30
+publishAt: 2027-02-27T19:59:00+05:30
 quiz: [
   {
     q: "What does the abbreviation EOD stand for in workplace project deadlines?",

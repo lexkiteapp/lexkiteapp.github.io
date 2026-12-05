@@ -9,7 +9,7 @@ tags: [feedback, business-eigo, leadership, speaking]
 keyword: "ビジネス英語 フィードバック"
 cover: path
 coverAlt: "Lexkiteで学ぶビジネス英語フィードバック伝達スキル学習ロードマップ"
-publishAt: 2026-12-23T09:30:00+09:00
+publishAt: 2027-01-30T12:20:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

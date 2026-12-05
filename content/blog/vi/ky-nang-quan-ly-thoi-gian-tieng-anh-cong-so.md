@@ -9,7 +9,7 @@ tags: [time-management, tieng-anh-cong-so, productivity, speaking]
 keyword: "kỹ năng quản lý thời gian tiếng anh công sở"
 cover: path
 coverAlt: "Lexkite cẩm nang kỹ năng quản lý thời gian tiếng Anh công sở và phương pháp ưu tiên công việc"
-publishAt: 2027-01-29T19:20:00+07:00
+publishAt: 2027-05-19T09:57:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

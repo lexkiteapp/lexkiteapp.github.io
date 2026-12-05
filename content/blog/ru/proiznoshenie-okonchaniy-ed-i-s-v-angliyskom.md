@@ -9,7 +9,7 @@ tags: [proiznoshenie, grammar, phonetics, ipa]
 keyword: "произношение окончаний ed и s"
 cover: practice-speak
 coverAlt: "Тренировка произношения в Lexkite: фраза, кнопка микрофона и оценка по голосу"
-publishAt: 2026-12-25T09:23:00+03:00
+publishAt: 2027-02-05T21:51:00+03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 91

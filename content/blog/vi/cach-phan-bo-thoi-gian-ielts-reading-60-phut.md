@@ -9,7 +9,7 @@ tags: [ielts-reading, time-management, reading-skills, exam-tips]
 keyword: "cách phân bổ thời gian ielts reading"
 cover: reading
 coverAlt: "Thư viện bài đọc Lexkite với các bài đọc kiểu IELTS từ A2 đến C1"
-publishAt: 2027-02-10T19:01:00+07:00
+publishAt: 2027-06-24T07:49:00+07:00
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

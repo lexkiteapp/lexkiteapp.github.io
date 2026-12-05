@@ -9,7 +9,7 @@ tags: [conflict-resolution, business-english, workplace-communication, speaking]
 keyword: "职场英语冲突解决技巧"
 cover: path
 coverAlt: "Lexkite 芯片工程团队探讨职场英语冲突解决技巧与托马斯基尔曼TKI模型"
-publishAt: 2026-12-23T09:52:00+08:00
+publishAt: 2027-01-28T08:09:00+08:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

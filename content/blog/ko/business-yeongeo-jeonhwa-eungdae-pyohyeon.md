@@ -9,7 +9,7 @@ tags: [telephoning, business-yeongeo, jeonhwa, speaking]
 keyword: "비즈니스 영어 전화 응대"
 cover: path
 coverAlt: "Lexkite 비즈니스 영어 전화 응대 실무 마스터 학습 로드맵"
-publishAt: 2026-12-16T12:28:00+09:00
+publishAt: 2027-01-07T09:32:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

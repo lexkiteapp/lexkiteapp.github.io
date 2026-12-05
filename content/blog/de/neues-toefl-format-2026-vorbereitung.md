@@ -12,7 +12,7 @@ coverAlt: "TOEFL-iBT-Vorbereitung in Lexkite mit der Strukturtabelle des Testfor
 qualityScore: 90
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-02T19:01:00+01:00
+publishAt: 2027-03-01T19:28:00+01:00
 status: ready
 quiz: [
   {

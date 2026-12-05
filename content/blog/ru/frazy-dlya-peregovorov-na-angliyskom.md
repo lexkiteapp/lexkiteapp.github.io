@@ -9,7 +9,7 @@ tags: [peregovory, delovoy-angliyskiy, speaking, kontrakt]
 keyword: "фразы для переговоров на английском"
 cover: path
 coverAlt: "Стратегия деловых переговоров на английском языке и заключение контракта"
-publishAt: 2026-12-06T08:38:00+03:00
+publishAt: 2026-12-10T21:01:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

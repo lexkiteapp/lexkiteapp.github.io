@@ -9,7 +9,7 @@ tags: [business-proposal, business-english, technical-writing, executive-summary
 keyword: "كيفية كتابة مقترح عمل بالإنجليزية"
 cover: path
 coverAlt: "مهندسون ومديرو مشاريع يراجعون مقترح عمل باللغة الإنجليزية في قاعة اجتماعات مصفاة نفط"
-publishAt: 2026-12-14T21:04:00+03:00
+publishAt: 2027-01-03T07:18:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

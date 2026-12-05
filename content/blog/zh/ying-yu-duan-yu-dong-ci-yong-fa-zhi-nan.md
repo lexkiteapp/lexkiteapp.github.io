@@ -9,7 +9,7 @@ tags: [phrasal-verbs, vocabulary, register, collocations]
 keyword: "短语动词和单个动词的区别"
 cover: practice-test
 coverAlt: "Lexkite 测验页面：看英文短语，在 4 个选项中选出正确的意思"
-publishAt: 2026-12-27T12:55:00+08:00
+publishAt: 2027-02-09T21:02:00+08:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

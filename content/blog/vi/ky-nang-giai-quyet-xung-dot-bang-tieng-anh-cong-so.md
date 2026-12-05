@@ -9,7 +9,7 @@ tags: [conflict-resolution, business-english, workplace-communication, speaking]
 keyword: "kỹ năng giải quyết xung đột bằng tiếng anh"
 cover: path
 coverAlt: "Lexkite hướng dẫn kỹ năng giải quyết xung đột bằng tiếng Anh công sở chuyên nghiệp"
-publishAt: 2027-01-27T09:49:00+07:00
+publishAt: 2027-05-13T20:39:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

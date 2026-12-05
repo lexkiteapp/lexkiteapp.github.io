@@ -9,7 +9,7 @@ tags: [idiom, business-english, tempat-kerja, kosakata]
 keyword: "idiom bahasa inggris di tempat kerja"
 cover: path
 coverAlt: "Infografik kumpulan idiom bahasa inggris di tempat kerja dan komunikasi korporat"
-publishAt: 2026-12-15T21:04:00+07:00
+publishAt: 2027-01-06T09:32:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

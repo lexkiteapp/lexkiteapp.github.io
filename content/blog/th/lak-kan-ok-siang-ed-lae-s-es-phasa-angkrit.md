@@ -9,7 +9,7 @@ tags: [pronunciation, phonetics, ipa, speaking, b1]
 keyword: "หลักการออกเสียง ed และ s es"
 cover: pron
 coverAlt: "คลังเสียง IPA ใน Lexkite แสดงสระเดี่ยว สระประสม และพยัญชนะ พร้อมคำตัวอย่างและการฝึกออกเสียงทีละเสียง"
-publishAt: 2026-12-25T12:03:00+07:00
+publishAt: 2027-02-05T21:51:00+07:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 91

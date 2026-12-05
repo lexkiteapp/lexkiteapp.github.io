@@ -10,7 +10,7 @@ keyword: "english phrases for renting an apartment"
 cover: phrases
 coverAlt: "Lexkite phrase notebook where you save useful phrases and sentence structures"
 coverArt: {mood: think, icon: chat}
-publishAt: 2027-01-19T21:33:00+05:30
+publishAt: 2027-03-05T20:08:00+05:30
 factChecked: 2026-11-05
 qualityScore: 92
 author: Lexkite

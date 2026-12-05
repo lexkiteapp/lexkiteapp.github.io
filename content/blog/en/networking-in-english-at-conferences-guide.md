@@ -9,7 +9,7 @@ tags: [networking, business-english, workplace-communication, speaking]
 keyword: "networking in english at conferences"
 cover: path
 coverAlt: "Lexkite software engineers discussing networking in English at conferences during an international technology summit"
-publishAt: 2027-01-10T09:21:00+05:30
+publishAt: 2027-02-15T12:41:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

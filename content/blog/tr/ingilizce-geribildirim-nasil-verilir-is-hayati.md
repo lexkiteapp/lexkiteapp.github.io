@@ -9,7 +9,7 @@ tags: [feedback, is-ingilizcesi, leadership, speaking]
 keyword: "ingilizce geribildirim verme"
 cover: path
 coverAlt: "Lexkite iş hayatında İngilizce yapıcı geribildirim ve profesyonel iletişim rehberi"
-publishAt: 2026-12-10T09:56:00+03:00
+publishAt: 2026-12-22T19:53:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

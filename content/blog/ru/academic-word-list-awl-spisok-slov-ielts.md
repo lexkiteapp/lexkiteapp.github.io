@@ -9,7 +9,7 @@ tags: [awl, ielts, academic-vocabulary, toefl]
 keyword: "academic word list"
 cover: library
 coverAlt: "Библиотека слов Lexkite со вкладками: все слова, ядро NGSL, темы IELTS, Writing, Speaking и TOEIC"
-publishAt: 2026-12-27T09:30:00+03:00
+publishAt: 2027-02-11T09:50:00+03:00
 factChecked: 2026-11-16
 author: Lexkite
 status: ready

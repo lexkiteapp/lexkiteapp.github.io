@@ -9,7 +9,7 @@ tags: [ielts, immigration, ielts-general, canada, australie]
 keyword: "ielts immigration canada"
 cover: goal
 coverAlt: "Écran Objectif et plan d'étude de Lexkite pour choisir l'examen, le score cible et la date"
-publishAt: 2026-12-24T09:33:00+01:00
+publishAt: 2027-02-02T19:17:00+01:00
 factChecked: 2026-11-05
 qualityScore: 93
 author: Lexkite

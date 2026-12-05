@@ -12,7 +12,7 @@ coverAlt: "Lexkite TOEIC Prüfungsvorbereitungsoberfläche mit kompletten Übung
 qualityScore: 90
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-03T19:51:00+01:00
+publishAt: 2027-03-04T20:25:00+01:00
 status: ready
 quiz: [
   {
