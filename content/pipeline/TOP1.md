@@ -3,7 +3,7 @@
 <!-- top1-score -->
 ## 🏆 Top-1 score: **91.5 / 100** · trên 2 trục có mốc: Lexkite 96.9 vs Duolingo 59.5
 
-Gộp từ nguồn đã có, không quét lại – cách đo: [docs/TOP1-SCORE.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/docs/TOP1-SCORE.md) · sàn chỉ tăng: `content/pipeline/top1.budget.json` · lượt: https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/47458030680 · quality-sweep: https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/47323447385
+Gộp từ nguồn đã có, không quét lại – cách đo: [docs/TOP1-SCORE.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/docs/TOP1-SCORE.md) · sàn chỉ tăng: `content/pipeline/top1.budget.json` · lượt: https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/47462274608 · quality-sweep: https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/47323447385
 
 | Trục | Trọng số | Lexkite | Duolingo | Sàn | Thành phần |
 |---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Gộp từ nguồn đã có, không quét lại – cách đo: [docs/TOP1-SCORE.
 | Nội dung (content-qa, dễ học) | 10 | **91** | – | 91 | content-qa 87.8 · learnability 94.2 |
 | i18n (15 ngôn ngữ) | 10 | **100** | – | 100 | i18n-qa --strict 100 |
 | Thông báo (chuẩn notif-ux) | 5 | **100** | – | 100 | nhắc học + notify-ux 100 · chuẩn thông báo (tĩnh) 100 |
-| **Tổng** | 100 | **91.5** | 59.5 (2 trục) | 86.6 | trục thiếu số đo không tính (trọng số còn 100) |
+| **Tổng** | 100 | **91.5** | 59.5 (2 trục) | 89.5 | trục thiếu số đo không tính (trọng số còn 100) |
 
 ### ⛔ Dưới sàn
 
@@ -28,7 +28,7 @@ Gộp từ nguồn đã có, không quét lại – cách đo: [docs/TOP1-SCORE.
 | 1 | ui | SSIM vs Stitch: 38.6 → 100 | +3.1 | 5 | 0.6 | [stitch-diff.json](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/scripts/test/stitch-diff.json) |
 | 2 | ui | màn đã Stitch: 40.8 → 100 | +3 | 5 | 0.6 | [WORLD.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/content/pipeline/WORLD.md) · 29 Stitch / 71 màn (ref 33, tay 0) |
 | 3 | a11y | high axe-serious: `color-contrast .empty` | +0.6 | 1 | 0.6 | [ảnh](https://raw.githubusercontent.com/lexkiteapp/lexkiteapp.github.io/quality-qa/ar/ar-m-dark__phrases.png) · route ar #/phrases m-dark, ar #/phrases d-dark, en #/phrases m-dark (6) |
-| 4 | ux | lần đầu → câu đầu: 77.8 → 100 | +0.7 | 2 | 0.3 | [WORLD.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/content/pipeline/WORLD.md) · 6.1 s · 9 chạm (probe 2026-12-05) |
+| 4 | ux | lần đầu → câu đầu: 77.8 → 100 | +0.7 | 2 | 0.3 | [WORLD.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/content/pipeline/WORLD.md) · 5.9 s · 9 chạm (probe 2026-12-05) |
 | 5 | content | content-qa: 87.8 → 100 | +0.6 | 4 | 0.2 | [WORLD.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/content/pipeline/WORLD.md) · content/pipeline/SCORE.md |
 | 6 | content | learnability: 94.2 → 100 | +0.3 | 4 | 0.1 | [WORLD.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/content/pipeline/WORLD.md) · content/pipeline/LEARN.md |
 | 7 | perf | medium cls: `layout-shift` | +0.1 | 2 | 0.1 | [ảnh](https://raw.githubusercontent.com/lexkiteapp/lexkiteapp.github.io/quality-qa/ar/ar-m-dark__phrases.png) · route ar #/phrases m-dark, ar #/speaking d-dark, ar #/speaking d-light (9) |
@@ -42,7 +42,7 @@ Gộp từ nguồn đã có, không quét lại – cách đo: [docs/TOP1-SCORE.
 - **ui/màn đã Stitch** 40.8 – 29 Stitch / 71 màn (ref 33, tay 0) ([WORLD.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/content/pipeline/WORLD.md) · 29 Stitch / 71 màn (ref 33, tay 0))
 - **ux/qa-bot (live)** 100 – success 2026-12-05 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/47456172914
 - **ux/journey-e2e** 100 – success 2026-12-05 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/47447509052
-- **ux/lần đầu → câu đầu** 77.8 – 6.1 s · 9 chạm (probe 2026-12-05) ([WORLD.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/content/pipeline/WORLD.md) · 6.1 s · 9 chạm (probe 2026-12-05))
+- **ux/lần đầu → câu đầu** 77.8 – 5.9 s · 9 chạm (probe 2026-12-05) ([WORLD.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/content/pipeline/WORLD.md) · 5.9 s · 9 chạm (probe 2026-12-05))
 - **ux/chạm tới bài hôm nay** 100 – 1 chạm ([WORLD.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/content/pipeline/WORLD.md) · 1 chạm)
 - **ux/Thoát/Back + luồng học** 100 – ✓exit-guard.mjs ✓learn-flow.mjs
 - **perf/Lighthouse perf** 97.3 – / 100, /en/ 89, /app/?hl=en 99, /en/vocabulary/ 97, /en/blog/ 99, /en/blog/about/ 100 (quality-sweep › lighthouse (6 trang, điện thoại))
