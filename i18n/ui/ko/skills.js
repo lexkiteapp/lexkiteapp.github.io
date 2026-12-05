@@ -7,6 +7,8 @@
 "8 nguyên âm đôi – trượt từ âm này sang âm kia":"8개의 이중모음 – 한 모음에서 다른 모음으로 미끄러지듯 이동",
 "Bài tiếp theo":"다음 레슨",
 "Bài tập tự luận ({n} câu)":"쓰기 연습 ({n}문항)",
+"Luyện thêm (tùy chọn)":"추가 연습 (선택)",
+"Không bắt buộc, không tính vào tiến độ bài. Câu sai vẫn vào Sổ lỗi sai.":"필수가 아니며 수업 진도에 포함되지 않습니다. 틀린 문제는 오답 노트에 저장됩니다.",
 "Bản chữ (máy nhận dạng)":"자동 인식 대본",
 "Bấm các mảnh theo đúng thứ tự để tạo công thức “{label}”":"올바른 순서로 조각을 탭하여 \"{label}\" 공식을 만듭니다.",
 "Bấm micro để trả lời":"응답하려면 마이크를 탭하세요.",

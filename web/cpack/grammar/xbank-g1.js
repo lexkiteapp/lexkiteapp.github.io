@@ -1,4 +1,4 @@
-/* Kho luyện thêm lô 1: trắc nghiệm + tự luận cho bài A2–B2 (tự biên soạn, không chép đề thật). Nối vào quiz/drills của bài đã nạp. */
+/* Kho "Luyện thêm" tùy chọn lô 1: trắc nghiệm + tự luận cho bài A2–B2 (tự biên soạn, không chép đề thật). Gắn vào l.extra, không đụng quiz/drills bài lõi. */
 (function (g) {
 const B = {
 "present-simple": { q: [
@@ -65,7 +65,7 @@ const B = {
 {"q":"Câu nào nhấn mạnh việc đọc vẫn đang tiếp diễn?","options":["I read that novel last year.","I've read that novel twice.","I had read that novel before.","I've been reading that novel all week."],"answer":3,"explain":"Have been reading cùng all week nhấn mạnh quá trình chưa dứt. read twice đếm số lần đã xong; hai câu còn lại thuộc quá khứ."},
 {"q":"Why are your shoes so muddy? ___ in the fields?","options":["Has you been walking","Have you been walking","Are you been walking","Do you been walking"],"answer":1,"explain":"Hỏi về hoạt động để lại bùn trên giày: Have you been walking. Do và Are không đi với been; Has sai ngôi you."},
 {"q":"We ___ for a new flat for months, but we still haven't found one.","options":["are looking since","has been looking","have been looking","have been look"],"answer":2,"explain":"For months và chưa tìm được cho thấy quá trình còn tiếp: have been looking. are looking since sai giới từ và thì; has sai ngôi; been look thiếu -ing."},
-{"q":"Diego has been feeling much better ___ he changed his diet.","options":["for","from","since","during"],"answer":2,"explain":"Sau chỗ trống là mệnh đề he changed chỉ mốc bắt đầu nên dùng since. for và during đi với khoảng thời gian hoặc danh từ; from không đứng như vậy."},
+{"q":"Diego has been feeling much better ___ he changed his diet.","options":["for","from","since","during"],"answer":2,"explain":"He changed his diet là một mệnh đề đánh dấu mốc bắt đầu, vì vậy chọn since. for và during đi với khoảng thời gian hoặc danh từ; from không đứng như vậy."},
 {"q":"The team has been practising ___ six weeks.","options":["for","since","from","at"],"answer":0,"explain":"Six weeks là độ dài thời gian nên dùng for. since cần mốc bắt đầu; from và at không diễn tả khoảng kéo dài ở đây."},
 {"q":"I can smell smoke on your jacket. ___ someone been smoking near you?","options":["Was","Has","Is","Have"],"answer":1,"explain":"Someone chia số ít và đứng trước been smoking: Has. Have sai số; Is và Was không kết hợp với been theo cách này."}
 ], d: [
@@ -310,7 +310,7 @@ const B = {
 {"q":"\"Do you like jazz?\" Omar asked. → Omar asked me ___ I liked jazz.","options":["what","do","that","if"],"answer":3,"explain":"Câu hỏi yes/no tường thuật bằng if. that dùng cho câu kể; what hỏi vật; do không giữ lại trong lời thuật."},
 {"q":"\"Let me pay,\" said Ken. → Ken ___ to pay.","options":["said","told","suggested","offered"],"answer":3,"explain":"Offer to V diễn tả đề nghị tự làm giúp. suggest không đi với to V; said và told không dùng như vậy khi thiếu tân ngữ."},
 {"q":"\"I'll bring the drinks,\" Zoe said. → Zoe promised ___ the drinks.","options":["bringing","that bring","to bring","bring"],"answer":2,"explain":"Promise đi với to V. bringing và bring không theo sau promise; that bring thiếu chủ ngữ."},
-{"q":"\"Where is the lift?\" the visitor asked. → The visitor asked where ___.","options":["is the lift","the lift be","the lift was","was the lift"],"answer":2,"explain":"Câu hỏi gián tiếp đặt chủ ngữ trước và lùi is thành was. was the lift, is the lift còn đảo ngữ; the lift be chưa chia."}
+{"q":"\"Where is the lift?\" the visitor asked. → The visitor asked where ___.","options":["is the lift","the lift be","the lift was","was the lift"],"answer":2,"explain":"Khi tường thuật, the lift đứng trước động từ và is lùi thành was. was the lift, is the lift còn đảo ngữ; the lift be chưa chia."}
 ], d: [
 {"t":"fill","q":"She asked me ___ I wanted tea or coffee.","a":["whether","if"],"ex":"Câu hỏi lựa chọn được thuật lại bằng whether hoặc if."},
 {"t":"fill","q":"The guard told us ___ to feed the monkeys.","a":["not"],"ex":"Lời cấm thuật lại bằng told + người + not to V."},
@@ -326,14 +326,14 @@ const B = {
 {"t":"rewrite","q":"\"Open your books,\" the tutor said to the class.","start":"The tutor told","a":["The tutor told the class to open their books."],"ex":"Mệnh lệnh thuật lại bằng told + người + to V, your đổi thành their."}
 ] },
 "adverbial-clauses": { q: [
-{"q":"Minh kept working ___ he had a terrible headache.","options":["despite","in spite","because of","even though"],"answer":3,"explain":"Sau chỗ trống là mệnh đề 'he had a terrible headache' và ý tương phản nên dùng even though. Despite và because of cần danh từ; in spite còn thiếu of."},
+{"q":"Minh kept working ___ he had a terrible headache.","options":["despite","in spite","because of","even though"],"answer":3,"explain":"'he had a terrible headache' đủ chủ ngữ, động từ và trái với việc vẫn làm, nên even though phù hợp. Despite và because of cần danh từ; in spite còn thiếu of."},
 {"q":"___ the new bypass, traffic in the town centre is still heavy.","options":["Although","Even though","Whereas","Despite"],"answer":3,"explain":"'the new bypass' chỉ là cụm danh từ nên cần Despite. Ba từ còn lại đều đòi một mệnh đề có động từ."},
 {"q":"Please speak slowly ___ everyone can follow the instructions.","options":["in order to","so as to","because of","so that"],"answer":3,"explain":"Phía sau có chủ ngữ everyone và can follow, chỉ mục đích: so that. In order to, so as to đi với động từ nguyên mẫu; because of đi với danh từ."},
 {"q":"The museum is closed on Monday, ___ the café next door stays open.","options":["despite","so that","whereas","because of"],"answer":2,"explain":"Hai mệnh đề đối lập nhau (đóng và mở) nên dùng whereas. So that chỉ mục đích, còn despite và because of không nối được mệnh đề."},
 {"q":"Priya took an evening course ___ improve her accounting skills.","options":["in order to","so that","for","because"],"answer":0,"explain":"Chỗ trống đứng ngay trước động từ nguyên mẫu improve nên chọn in order to. So that và because cần chủ ngữ; for không đi với động từ nguyên mẫu để chỉ mục đích."},
 {"q":"We arrived on time ___ leaving home twenty minutes late.","options":["in spite of","although","even though","whereas"],"answer":0,"explain":"'leaving' là V-ing nên cần giới từ in spite of. Các liên từ although, even though, whereas phải có chủ ngữ và động từ chia."},
 {"q":"The picnic was moved indoors ___ it was so windy.","options":["because of","because","despite","so that"],"answer":1,"explain":"'it was so windy' là mệnh đề nêu nguyên nhân: because. Because of cần danh từ, despite diễn tả trái ngược, so that diễn tả mục đích."},
-{"q":"___ being the youngest on the team, Omar leads most of the meetings.","options":["Although","Despite","Because","Even though"],"answer":1,"explain":"Sau chỗ trống là V-ing 'being the youngest' và ý trái ngược, nên dùng giới từ Despite. Although và Even though cần mệnh đề đủ chủ ngữ; Because không đi với being theo cách này."},
+{"q":"___ being the youngest on the team, Omar leads most of the meetings.","options":["Although","Despite","Because","Even though"],"answer":1,"explain":"'being the youngest' là cụm V-ing mang ý trái ngược, vì thế cần giới từ Despite. Although và Even though cần mệnh đề đủ chủ ngữ; Because không đi với being theo cách này."},
 {"q":"Our flat is small, ___ it is very close to my office.","options":["but","despite","because of","in order to"],"answer":0,"explain":"Hai mệnh đề độc lập mang ý bù trừ, nối bằng but. Despite, because of không đi trước mệnh đề 'it is…'; in order to cần động từ nguyên mẫu."},
 {"q":"He lowered his voice so as ___ the sleeping baby.","options":["to not waking","not waking","not to wake","don't wake"],"answer":2,"explain":"Phủ định của so as to là so as not to + V nguyên mẫu. Dạng waking và don't wake không ghép được sau so as."},
 {"q":"___ the instructions were printed clearly, several people filled in the wrong form.","options":["Despite","Because of","Although","In spite of"],"answer":2,"explain":"Có mệnh đề 'the instructions were printed' và kết quả trái mong đợi nên dùng Although. Ba lựa chọn kia là giới từ, chỉ đi với danh từ hoặc V-ing."},
@@ -382,7 +382,7 @@ const B = {
 "questions": { q: [
 {"q":"Where ___ your brother usually park?","options":["is","do","does","has"],"answer":2,"explain":"Câu hỏi hiện tại đơn với your brother (số ít) cần does + park. Do sai ngôi; is và has không đi với động từ nguyên mẫu park."},
 {"q":"How many people ___ to your party last Friday?","options":["did come","did they come","came","have come"],"answer":2,"explain":"'How many people' là chủ ngữ nên không đảo, dùng came. Did come chỉ dùng khi nhấn mạnh; last Friday loại have come."},
-{"q":"Do you know where ___?","options":["does Sara work","Sara works","works Sara","Sara work"],"answer":1,"explain":"Câu hỏi gián tiếp giữ trật tự chủ ngữ + động từ: Sara works. Không dùng does đảo, và work thiếu -s."},
+{"q":"Do you know where ___?","options":["does Sara work","Sara works","works Sara","Sara work"],"answer":1,"explain":"Sau Do you know, phần hỏi viết như câu kể: Sara works. Không dùng does đảo, và work thiếu -s."},
 {"q":"___ you ever tried Ethiopian food?","options":["Did","Are","Do","Have"],"answer":3,"explain":"Có ever và quá khứ phân từ tried nên dùng Have. Did, Do cần try; Are không hợp với trải nghiệm này."},
 {"q":"What ___ at the moment?","options":["are the children doing","the children are doing","do the children doing","are doing the children"],"answer":0,"explain":"At the moment dùng hiện tại tiếp diễn, đảo are lên trước the children. Các phương án khác sai trật tự hoặc ghép do với doing."},
 {"q":"Which team ___ the final last night?","options":["did win","did won","won","has win"],"answer":2,"explain":"Which team là chủ ngữ nên động từ đứng ngay sau ở quá khứ: won. 'did won' và 'has win' sai dạng."},
@@ -542,11 +542,11 @@ const B = {
 {"t":"rewrite","q":"Ben is too young to vote.","start":"Ben isn't","a":["Ben isn't old enough to vote.","Ben isn't old enough to vote yet."],"ex":"Too young tương đương not old enough."}
 ] },
 "adverbs-position": { q: [
-{"q":"Chloe ___ late for work.","options":["rarely is being","is rarely","is being rarely a","rare is"],"answer":1,"explain":"Trạng từ tần suất đứng sau to be: is rarely. 'rare is' dùng tính từ sai chỗ; hai cụm còn lại thừa being."},
+{"q":"Chloe ___ late for work.","options":["rarely is being","is rarely","is being rarely a","rare is"],"answer":1,"explain":"Với to be, rarely đứng ngay phía sau: is rarely. 'rare is' dùng tính từ sai chỗ; hai cụm còn lại thừa being."},
 {"q":"I ___ that mistake again.","options":["never will to make","will make never","will never make","will never to make"],"answer":2,"explain":"Never đứng giữa will và động từ chính. Đặt sau make hoặc thêm to đều sai."},
 {"q":"The instructions were ___ clear, so nobody asked questions.","options":["perfectly","perfect","perfection","more perfect"],"answer":0,"explain":"Cần trạng từ mức độ bổ nghĩa cho clear: perfectly."},
 {"q":"___, no one was hurt in the fire.","options":["Fortunate","Fortune","By fortunate","Fortunately"],"answer":3,"explain":"Trạng từ câu đầu câu, có dấu phẩy: Fortunately."},
-{"q":"We ___ our grandparents on Sundays.","options":["visit usually to","usually are visit","usually visit","visit usual"],"answer":2,"explain":"Trạng từ tần suất đứng trước động từ thường. 'are visit' sai và usual là tính từ."},
+{"q":"We ___ our grandparents on Sundays.","options":["visit usually to","usually are visit","usually visit","visit usual"],"answer":2,"explain":"visit là động từ thường, nên usually đứng ngay trước nó. 'are visit' sai và usual là tính từ."},
 {"q":"He ___ finished his homework when the power went out.","options":["almost had to","had finish almost","almost has","had almost"],"answer":3,"explain":"Almost đứng sau trợ động từ had, trước phân từ finished. Các lựa chọn khác sai thì hoặc vị trí."},
 {"q":"The new phone is ___ more expensive than I expected.","options":["considerably","considerable","very","too much of"],"answer":0,"explain":"Trước so sánh hơn dùng considerably. Very không bổ nghĩa cho more expensive; considerable là tính từ."},
 {"q":"She ___ the piano.","options":["beautifully plays to","plays beautiful","play beautifully","plays beautifully"],"answer":3,"explain":"Trạng từ cách thức đi sau động từ bổ nghĩa, chủ ngữ she cần plays. Beautiful là tính từ."},
@@ -654,7 +654,7 @@ const B = {
 {"q":"The museum is free on Sundays ___ however, the special exhibition is not.","options":["a colon (:)","an apostrophe (')","a comma (,)","a semicolon (;)"],"answer":3,"explain":"Trước “however” nối hai câu độc lập phải dùng chấm phẩy. Dấu phẩy gây lỗi comma splice; hai chấm báo hiệu giải thích, còn dấu nháy không nối câu."},
 {"q":"Our results point to one conclusion ___ the new timetable does not work.","options":["a comma (,)","an apostrophe (')","a hyphen (-)","a colon (:)"],"answer":3,"explain":"Vế sau nói rõ “one conclusion” là gì nên dùng dấu hai chấm. Dấu phẩy không đủ nối hai câu trọn vẹn; gạch nối và dấu nháy sai chức năng."},
 {"q":"Both of my ___ offices are on the third floor. (two bosses)","options":["bosses","boss'es","bosses'","boss's"],"answer":2,"explain":"“Both” và “two bosses” cho thấy chủ sở hữu số nhiều: bosses + ’. boss's chỉ một sếp, bosses thiếu dấu sở hữu, boss'es không tồn tại."},
-{"q":"Nobody knows ___ going to replace the manager.","options":["who's","who'is","whos","whose"],"answer":0,"explain":"Sau chỗ trống là “going to” nên cần who is = who's. “whose” chỉ sở hữu; hai dạng còn lại viết sai."},
+{"q":"Nobody knows ___ going to replace the manager.","options":["who's","who'is","whos","whose"],"answer":0,"explain":"Đi trước “going to” phải là who is, viết gọn thành who's. “whose” chỉ sở hữu; hai dạng còn lại viết sai."},
 {"q":"Which phrase correctly describes a girl who is six years old?","options":["a six-year-old girl","a six year's old girl","a six-year-old's girl","a six-years-old girl"],"answer":0,"explain":"Tính từ ghép trước danh từ được gạch nối và “year” ở số ít. “years” thừa -s; hai phương án có ’s biến cụm thành sở hữu vô lý."},
 {"q":"Which sentence is punctuated correctly?","options":["If the bus is late we will, take a taxi.","If it rains, we will move indoors.","When, the shop opens we will go in.","Unless you hurry; you will miss the start."],"answer":1,"explain":"Mệnh đề if đứng trước nên dấu phẩy đặt ngay sau “If it rains”. Ba câu còn lại đặt dấu phẩy giữa will và động từ, ngay sau When, hoặc dùng chấm phẩy sau mệnh đề phụ."},
 {"q":"Which sentence uses its punctuation correctly?","options":["Our guests are: from Chile and Peru.","We visited Hue, Hoi An and Da Nang.","The menu offers; soup, rice and fruit.","Mia bought pens, paper, and, a ruler."],"answer":1,"explain":"Các tên riêng trong danh sách cách nhau bằng dấu phẩy, trước and không bắt buộc. Câu khác chen dấu hai chấm sau are, chấm phẩy sau offers, hoặc dấu phẩy ngay sau and."},
@@ -786,7 +786,7 @@ const B = {
 ] },
 "reported-advanced": { q: [
 {"q":"The nurse asked me ___ I was allergic to anything.","options":["unless","what","whether","that"],"answer":2,"explain":"Câu hỏi Yes/No tường thuật bằng if/whether. that không mở câu hỏi; what thừa vì đã đủ bổ ngữ; unless nghĩa là trừ khi."},
-{"q":"He wanted to know where ___.","options":["had I bought the lamp","I did bought the lamp","did I buy the lamp","I had bought the lamp"],"answer":3,"explain":"Câu hỏi gián tiếp dùng trật tự câu khẳng định. Đảo had/did là trật tự câu hỏi; “did bought” sai dạng."},
+{"q":"He wanted to know where ___.","options":["had I bought the lamp","I did bought the lamp","did I buy the lamp","I had bought the lamp"],"answer":3,"explain":"Phần sau where giữ chủ ngữ rồi mới đến động từ, như một câu kể. Đảo had/did là trật tự câu hỏi; “did bought” sai dạng."},
 {"q":"The guide warned us ___ too close to the edge.","options":["not going to","to not going","not to go","don't go"],"answer":2,"explain":"warn sb not to V. Các dạng còn lại đặt not sai, dùng mệnh lệnh trực tiếp hoặc V-ing."},
 {"q":"Priya suggested ___ a taxi to the airport.","options":["us to take","take","to take","taking"],"answer":3,"explain":"suggest + V-ing. Không dùng to V, động từ trần sau suggested, hay suggest sb to V."},
 {"q":"My boss advised me ___ the offer carefully.","options":["considering","that to consider","consider","to consider"],"answer":3,"explain":"advise sb to V. Có tân ngữ me thì không dùng V-ing; động từ trần và “that to” sai."},
@@ -816,7 +816,7 @@ const B = {
 {"q":"“I wanted to swim, but the pool was closed.” là loại câu gì?","options":["Câu phức","Câu ghép","Câu đơn","Câu ghép-phức"],"answer":1,"explain":"Hai mệnh đề độc lập nối bằng but. Không có mệnh đề phụ, và rõ ràng nhiều hơn một mệnh đề."},
 {"q":"“If you heat ice, it melts.” là loại câu gì?","options":["Câu ghép","Câu đơn","Câu phức","Câu cảm thán"],"answer":2,"explain":"Có mệnh đề phụ If you heat ice và một mệnh đề chính. Không có liên từ đẳng lập và không bộc lộ cảm xúc."},
 {"q":"“The man who sells flowers waved, and I waved back.” là loại câu gì?","options":["Câu phức","Câu ghép","Câu đơn","Câu ghép-phức"],"answer":3,"explain":"Hai mệnh đề độc lập (nối bằng and) cộng mệnh đề phụ who. Câu ghép hay phức riêng lẻ chỉ mô tả được một nửa."},
-{"q":"___ lovely flowers these are!","options":["So","How","Such","What"],"answer":3,"explain":"Sau chỗ trống là tính từ + danh từ số nhiều nên dùng What. How đứng trước tính từ không kèm danh từ; So/Such không mở câu kiểu này."},
+{"q":"___ lovely flowers these are!","options":["So","How","Such","What"],"answer":3,"explain":"Câu cảm thán với cụm lovely flowers (tính từ + danh từ số nhiều) mở bằng What. How đứng trước tính từ không kèm danh từ; So/Such không mở câu kiểu này."},
 {"q":"___ quietly the cat moves!","options":["Such","How","What a","What"],"answer":1,"explain":"How + trạng từ + S + V. What/What a cần danh từ; Such không dùng trước trạng từ."},
 {"q":"“Where did you park the car?” là câu:","options":["trần thuật","nghi vấn","mệnh lệnh","cảm thán"],"answer":1,"explain":"Có từ hỏi Where, đảo trợ động từ did và dấu hỏi. Không ra lệnh, không cảm thán, không khẳng định."},
 {"q":"Câu nào đúng?","options":["What awful weather it is!","What awful weather is it!","How awful weather it is!","What an awful weather it is!"],"answer":0,"explain":"weather không đếm được nên không có an; có danh từ thì dùng What; câu cảm thán giữ trật tự S + V."},
@@ -948,7 +948,7 @@ const B = {
 ] },
 "purpose-result": { q: [
 {"q":"I set two alarms ___ to oversleep.","options":["not so as","so that not","for not","so as not"],"answer":3,"explain":"Mục đích phủ định: so as not to V. so that cần mệnh đề; for không đi với to V; “not so as” sai trật tự."},
-{"q":"Grandpa wears glasses ___ he can read the newspaper.","options":["in order to","so that","so as to","because of"],"answer":1,"explain":"Sau chỗ trống là mệnh đề có can nên dùng so that. in order to, so as to cần V; because of cần danh từ."},
+{"q":"Grandpa wears glasses ___ he can read the newspaper.","options":["in order to","so that","so as to","because of"],"answer":1,"explain":"he can read là mệnh đề nêu mục đích đeo kính, hợp với so that. in order to, so as to cần V; because of cần danh từ."},
 {"q":"She went to the shop ___ some stamps.","options":["to buy","so buy","for to buy","for buy"],"answer":0,"explain":"Mục đích của hành động: to V. for + V trần, for to V, so + V đều sai."},
 {"q":"They are ___ kind people that everyone likes them.","options":["so","such","too","very"],"answer":1,"explain":"such + adj + danh từ số nhiều + that. so cần tính từ đứng ngay trước that; too, very không đi với that."},
 {"q":"He had ___ little money that he walked home.","options":["so","very","such","too"],"answer":0,"explain":"so little + danh từ không đếm được + that. such không đứng trước little chỉ lượng; too, very không có khuôn that."},
@@ -974,5 +974,5 @@ const B = {
 {"t":"rewrite","q":"I left a note. I wanted my mum to know where I was.","start":"I left a note so that","a":["I left a note so that my mum would know where I was.","I left a note so that my mum could know where I was.","I left a note so that my mum knew where I was.","I left a note so that my mum might know where I was."],"ex":"Mục đích có chủ ngữ riêng dùng so that + chủ ngữ + would hoặc could + động từ."}
 ] }
 };
-(g.GRAMMAR || []).forEach(l => { const x = B[l.id]; if (x) { l.quiz = (l.quiz || []).concat(x.q); l.drills = (l.drills || []).concat(x.d); } });
+(g.GRAMMAR || []).forEach(l => { const x = B[l.id]; if (x) l.extra = { quiz: x.q, drills: x.d }; });
 })(typeof self !== 'undefined' ? self : this);

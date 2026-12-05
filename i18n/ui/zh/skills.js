@@ -7,6 +7,8 @@
 "8 nguyên âm đôi – trượt từ âm này sang âm kia":"8 个双元音 – 从一个元音滑移到另一个元音",
 "Bài tiếp theo":"下一课",
 "Bài tập tự luận ({n} câu)":"书面练习（{n} 个问题）",
+"Luyện thêm (tùy chọn)":"加练（选做）",
+"Không bắt buộc, không tính vào tiến độ bài. Câu sai vẫn vào Sổ lỗi sai.":"非必做，不计入本课进度。答错的题仍会进入错题本。",
 "Bản chữ (máy nhận dạng)":"文字稿（自动识别）",
 "Bấm các mảnh theo đúng thứ tự để tạo công thức “{label}”":"按正确的顺序点击各个部分以构建“{label}”公式",
 "Bấm micro để trả lời":"轻按麦克风即可接听",

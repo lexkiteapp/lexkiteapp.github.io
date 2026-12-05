@@ -7,6 +7,8 @@
 "8 nguyên âm đôi – trượt từ âm này sang âm kia":"8 diptongos: deslizándose de una vocal a otra",
 "Bài tiếp theo":"Siguiente lección",
 "Bài tập tự luận ({n} câu)":"Ejercicios escritos ({n} preguntas)",
+"Luyện thêm (tùy chọn)":"Práctica extra (opcional)",
+"Không bắt buộc, không tính vào tiến độ bài. Câu sai vẫn vào Sổ lỗi sai.":"No es obligatorio ni cuenta para el progreso de la lección. Los errores se guardan igualmente en el Cuaderno de errores.",
 "Bản chữ (máy nhận dạng)":"Transcripción (automática)",
 "Bấm các mảnh theo đúng thứ tự để tạo công thức “{label}”":"Toca las piezas en el orden correcto para crear la fórmula “{label}”",
 "Bấm micro để trả lời":"Toca el micrófono para responder",

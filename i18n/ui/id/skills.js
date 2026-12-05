@@ -7,6 +7,8 @@
 "8 nguyên âm đôi – trượt từ âm này sang âm kia":"8 diftong – meluncur dari satu vokal ke vokal lainnya",
 "Bài tiếp theo":"Pelajaran berikutnya",
 "Bài tập tự luận ({n} câu)":"Latihan tertulis ({n} pertanyaan)",
+"Luyện thêm (tùy chọn)":"Latihan tambahan (opsional)",
+"Không bắt buộc, không tính vào tiến độ bài. Câu sai vẫn vào Sổ lỗi sai.":"Tidak wajib dan tidak dihitung dalam progres pelajaran. Jawaban salah tetap masuk ke Buku Kesalahan.",
 "Bản chữ (máy nhận dạng)":"Transkrip (otomatis)",
 "Bấm các mảnh theo đúng thứ tự để tạo công thức “{label}”":"Ketuk potongan dalam urutan yang benar untuk membuat rumus “{label}”.",
 "Bấm micro để trả lời":"Ketuk mikrofon untuk menjawab",

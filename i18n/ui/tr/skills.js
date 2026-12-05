@@ -7,6 +7,8 @@
 "8 nguyên âm đôi – trượt từ âm này sang âm kia":"8 ikili ünlü – bir sesli harften diğerine kayan",
 "Bài tiếp theo":"Sonraki ders",
 "Bài tập tự luận ({n} câu)":"Yazılı alıştırmalar ({n} soru)",
+"Luyện thêm (tùy chọn)":"Ek alıştırma (isteğe bağlı)",
+"Không bắt buộc, không tính vào tiến độ bài. Câu sai vẫn vào Sổ lỗi sai.":"Zorunlu değildir ve ders ilerlemesine sayılmaz. Yanlış cevaplar yine Hata Defteri'ne eklenir.",
 "Bản chữ (máy nhận dạng)":"Metin (otomatik)",
 "Bấm các mảnh theo đúng thứ tự để tạo công thức “{label}”":"“{label}” formülünü oluşturmak için parçalara doğru sırayla dokunun",
 "Bấm micro để trả lời":"Yanıtlamak için mikrofona dokunun",

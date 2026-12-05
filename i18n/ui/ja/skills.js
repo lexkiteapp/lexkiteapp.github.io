@@ -7,6 +7,8 @@
 "8 nguyên âm đôi – trượt từ âm này sang âm kia":"8 つの二重母音 - 母音から母音への移動",
 "Bài tiếp theo":"次のレッスン",
 "Bài tập tự luận ({n} câu)":"筆記演習 ({n} 個の質問)",
+"Luyện thêm (tùy chọn)":"追加練習（任意）",
+"Không bắt buộc, không tính vào tiến độ bài. Câu sai vẫn vào Sổ lỗi sai.":"必須ではなく、レッスンの進捗には含まれません。間違えた問題は間違いノートに記録されます。",
 "Bản chữ (máy nhận dạng)":"文字起こし（自動）",
 "Bấm các mảnh theo đúng thứ tự để tạo công thức “{label}”":"正しい順序でピースをタップして「{label}」の式を構築します",
 "Bấm micro để trả lời":"マイクをタップして応答します",
