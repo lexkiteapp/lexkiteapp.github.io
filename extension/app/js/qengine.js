@@ -144,7 +144,7 @@
     if (!bar) { root.insertAdjacentHTML('afterbegin', '<div class="qe-rv" role="region" aria-live="polite"></div>'); bar = $('.qe-rv', root); }
     const chips = (arr, cls) => arr.map(n => `<button type="button" class="qe-n ${cls}" data-rvq="${n.split('–')[0]}" aria-label="${esc(t('Đi tới câu {n}', { n }))}">${n}</button>`).join('');
     bar.setAttribute('aria-label', t('Câu cần xem lại'));
-    bar.innerHTML = `<span class="qe-rv-g"><b>🚩 ${t('Xem lại sau')}</b> ${fl.length ? chips(fl, 'fl') : '<span class="muted">–</span>'}</span><span class="qe-rv-g"><b>${t('Chưa làm')}</b> ${unans.length ? chips(unans, '') : '<span class="muted">0</span>'}</span>`;
+    bar.innerHTML = `<span class="qe-rv-g"><b>${g.UI && g.UI.icon ? g.UI.icon('flag') : '🚩'} ${t('Xem lại sau')}</b> ${fl.length ? chips(fl, 'fl') : '<span class="muted">–</span>'}</span><span class="qe-rv-g"><b>${t('Chưa làm')}</b> ${unans.length ? chips(unans, '') : '<span class="muted">0</span>'}</span>`;
   }
   function reviewBind(root) {
     if (!root || !root.querySelectorAll || root._qeRv) return; root._qeRv = 1;
