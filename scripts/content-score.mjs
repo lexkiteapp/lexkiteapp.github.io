@@ -100,6 +100,20 @@ for (const tl of TLS) {
 const tlParts = tl => [['từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)', TLM[tl].words, TSTD.words, 30, 1], ['điểm ngữ pháp A1–B2', TLM[tl].grammar, TSTD.grammar, 10, 1],
   ['câu điền từ (3/điểm)', TLM[tl].drills, TSTD.drills, 15, 1], ['mục Can-do (15 ngôn ngữ)', TLM[tl].cando, TSTD.cando, 10, 1], ['cuộc gọi AI A1→B2+', TLM[tl].calls, TSTD.calls, 10, 1],
   ['chủ đề phát âm', TLM[tl].pron, TSTD.pron, 5, 1], ['kiểm tra cấp độ trong khóa', TLM[tl].placement, TSTD.placement, 8, 1]];
+// ---------- Đích ngang tiếng Anh (docs/TARGET-PARITY.md §3): chuẩn CAO hơn TSTD, trục riêng "parity:<tl>" → không đụng sàn target cũ; sàn mới chỉ tăng (--bump) ----------
+const PSTD = { words: 5000, grammar: 230, drills: 2300, deep: 230, extr: 5000, stories: 30, calls: 48, pron: 12, cando: 230 };
+for (const tl of TLS) {
+  const d = `content/target/${tl}`, gx = jr(`${d}/gx/en.json`) || {}, W = [...(jr(`${d}/seed.json`)?.words || []), ...ls(d, /^core-\d+\.json$/).map(f => jr(`${d}/${f}`)).filter(x => x && x.status === 'reviewed').flatMap(c => c.words || [])];
+  const st = jr(`${d}/stories.json`);
+  Object.assign(TLM[tl], { grammarAll: (jr(`${d}/grammar-inventory.json`)?.points || []).length,
+    deep: Object.values(gx).filter(v => String(v?.x ?? v?.[1] ?? '').length >= 400).length, // giải thích đủ sâu (≥ 400 ký tự: quy tắc + ví dụ + lỗi hay gặp)
+    extr: W.filter(w => w.exTr && Object.values(w.exTr).filter(Boolean).length >= 15).length, // câu ví dụ có bản dịch 15 ngôn ngữ
+    stories: Array.isArray(st) ? st.length : (st?.stories || []).length });
+}
+const parityParts = tl => [['từ qua cổng (C1)', TLM[tl].words, PSTD.words, 15], ['điểm ngữ pháp A1–C2', TLM[tl].grammarAll, PSTD.grammar, 8],
+  ['bài tập ngữ pháp (10/điểm)', TLM[tl].drills, PSTD.drills, 15], ['giải thích ngữ pháp sâu (≥ 400 ký tự)', TLM[tl].deep, PSTD.deep, 12, 1],
+  ['câu ví dụ dịch 15 ngôn ngữ', TLM[tl].extr, PSTD.extr, 10, 1], ['truyện ngắn có câu hỏi', TLM[tl].stories, PSTD.stories, 10, 1],
+  ['cuộc gọi AI', TLM[tl].calls, PSTD.calls, 10], ['chủ đề phát âm', TLM[tl].pron, PSTD.pron, 5], ['mục Can-do A1–C2', TLM[tl].cando, PSTD.cando, 5]];
 const AREAS = {
   vocab: { name: 'Kho từ', err: ERR.vocab, items: n('Từ vựng (mục)'), gate: lexOk, parts: [
     ['từ#loại duy nhất', NV, VSTD, 25], ['IPA·nghĩa·định nghĩa·ví dụ·CEFR', (has(1) + has(3) + has(4) + has(5) + has(8)) / 5 * NV, NV, 20],
@@ -147,6 +161,11 @@ const AREAS = {
   'target:ja': { name: 'Đích ja', err: 0, items: Math.max(1, TLM.ja.wordsAll), parts: tlParts('ja') },
   'target:ko': { name: 'Đích ko', err: 0, items: Math.max(1, TLM.ko.wordsAll), parts: tlParts('ko') },
   'target:pt': { name: 'Đích pt', err: 0, items: Math.max(1, TLM.pt.wordsAll), parts: tlParts('pt') },
+  'parity:es': { name: 'Ngang EN es', err: 0, items: Math.max(1, TLM.es.wordsAll), parts: parityParts('es') },
+  'parity:fr': { name: 'Ngang EN fr', err: 0, items: Math.max(1, TLM.fr.wordsAll), parts: parityParts('fr') },
+  'parity:ja': { name: 'Ngang EN ja', err: 0, items: Math.max(1, TLM.ja.wordsAll), parts: parityParts('ja') },
+  'parity:ko': { name: 'Ngang EN ko', err: 0, items: Math.max(1, TLM.ko.wordsAll), parts: parityParts('ko') },
+  'parity:pt': { name: 'Ngang EN pt', err: 0, items: Math.max(1, TLM.pt.wordsAll), parts: parityParts('pt') },
 };
 
 // ---------- Tính điểm ----------
@@ -158,9 +177,10 @@ for (const [id, A] of Object.entries(AREAS)) {
   out[id] = { name: A.name, score: r1(cov * pass * 100), coverage: r1(cov * 100), pass: r1(pass * 100), errors: A.err, parts: A.parts.map(p => ({ k: p[0], have: r1(p[1]), std: p[2], w: p[3], future: !!p[4] })) };
   for (const p of A.parts) if (!p[4] && !(p[1] > 0)) fails.push(`${A.name}: "${p[0]}" đếm được 0 (nguồn hỏng hoặc bị xoá)`);
 }
-const core = Object.entries(out).filter(([k]) => !k.startsWith('target:')).map(([, v]) => v);
+const core = Object.entries(out).filter(([k]) => !k.startsWith('target:') && !k.startsWith('parity:')).map(([, v]) => v);
 const total = r1(core.reduce((a, x) => a + x.score, 0) / core.length);
 out.target = { name: 'Ngôn ngữ đích', score: r1(TLS.reduce((a, t) => a + out['target:' + t].score, 0) / TLS.length), coverage: 0, pass: 100, errors: 0, parts: [] }; // trung bình 5 ngôn ngữ; sàn riêng
+out.parity = { name: 'Đích ngang tiếng Anh', score: r1(TLS.reduce((a, t) => a + out['parity:' + t].score, 0) / TLS.length), coverage: 0, pass: 100, errors: 0, parts: [] }; // chuẩn cao (TARGET-PARITY.md); sàn riêng
 
 // ---------- Sàn (chỉ tăng) ----------
 const budget = ex(BUDGET) ? JSON.parse(rd(BUDGET)) : {};
