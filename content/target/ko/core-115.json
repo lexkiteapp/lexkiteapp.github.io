@@ -1,0 +1,638 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "계획",
+   "pos": "n",
+   "pron": "계획",
+   "romaja": "gyehoek",
+   "topik": 2,
+   "hanja": "計劃",
+   "ipa": "kjehwek̚",
+   "gl": {
+    "vi": "kế hoạch",
+    "en": "plan",
+    "es": "plan",
+    "pt": "plano",
+    "fr": "plan",
+    "de": "Plan",
+    "id": "rencana",
+    "th": "แผน",
+    "zh": "计划",
+    "ja": "計画",
+    "ko": "계획",
+    "hi": "योजना",
+    "ar": "خطة",
+    "ru": "план",
+    "tr": "plan"
+   },
+   "ex": {
+    "ko": "그것은 좋은 계획이었어요.",
+    "en": "It was a good plan."
+   },
+   "exForm": "계획이었어요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   },
+   "rank": 40148
+  },
+  {
+   "word": "배낭",
+   "pos": "n",
+   "pron": "배낭",
+   "romaja": "baenang",
+   "topik": 3,
+   "ipa": "pɛnaŋ",
+   "gl": {
+    "en": "backpack",
+    "es": "mochila",
+    "pt": "mochila",
+    "fr": "sac à dos",
+    "de": "Rucksack",
+    "vi": "ba lô",
+    "th": "กระเป๋าเป้",
+    "zh": "背包",
+    "ja": "バックパック",
+    "ko": "배낭",
+    "hi": "बैकपैक",
+    "ar": "حقيبة ظهر",
+    "ru": "рюкзак",
+    "tr": "sırt çantası",
+    "id": "ransel"
+   },
+   "ex": {
+    "ko": "배낭을 메고 있어요.",
+    "en": "I am wearing a backpack."
+   },
+   "rank": 43892,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review",
+    "spot": true
+   },
+   "hanja": "背囊"
+  },
+  {
+   "word": "도미노",
+   "pos": "n",
+   "pron": "도미노",
+   "romaja": "domino",
+   "topik": 5,
+   "ipa": "tomino",
+   "gl": {
+    "en": "dominoes",
+    "es": "dominó",
+    "pt": "dominó",
+    "fr": "domino",
+    "de": "Domino",
+    "vi": "cờ domino",
+    "th": "โดมิโน",
+    "zh": "多米诺",
+    "ja": "ドミノ",
+    "ko": "도미노",
+    "hi": "डोमिनो",
+    "ar": "دومينو",
+    "ru": "домино",
+    "tr": "domino",
+    "id": "domino"
+   },
+   "ex": {
+    "ko": "도미노 게임을 해요.",
+    "en": "We play a domino game."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 43913
+  },
+  {
+   "word": "심심하다",
+   "pos": "adj",
+   "pron": "심심하다",
+   "romaja": "simsimhada",
+   "topik": 3,
+   "conj": "하",
+   "ipa": "ɕimɕimhada",
+   "gl": {
+    "en": "to be bored",
+    "es": "estar aburrido",
+    "pt": "estar entediado",
+    "fr": "s'ennuyer",
+    "de": "sich langweilen",
+    "vi": "buồn chán",
+    "id": "bosan",
+    "th": "เบื่อ",
+    "zh": "无聊",
+    "ja": "退屈する",
+    "ko": "심심하다",
+    "hi": "ऊब महसूस करना",
+    "ar": "يشعر بالملل",
+    "ru": "скучать",
+    "tr": "sıkılmak"
+   },
+   "ex": {
+    "ko": "심심해서 책을 읽었어요.",
+    "en": "I was bored, so I read a book."
+   },
+   "exForm": "심심해서",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 45196
+  },
+  {
+   "word": "연결되다",
+   "pos": "v",
+   "pron": "연결되다",
+   "romaja": "yeongyeoldoeda",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "jʌnɡjʌldweda",
+   "gl": {
+    "vi": "kết nối (được)",
+    "en": "to be connected",
+    "es": "conectarse",
+    "pt": "estar conectado",
+    "fr": "être connecté",
+    "de": "verbunden sein",
+    "id": "terhubung",
+    "th": "เชื่อมต่อ",
+    "zh": "连接上",
+    "ja": "接続される",
+    "ko": "연결되다",
+    "hi": "जुड़ा होना",
+    "ar": "متصل",
+    "ru": "быть соединённым",
+    "tr": "bağlı olmak"
+   },
+   "ex": {
+    "ko": "인터넷이 연결돼요.",
+    "en": "The internet is connected."
+   },
+   "exForm": "연결돼요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 45440
+  },
+  {
+   "word": "우편함",
+   "pos": "n",
+   "pron": "우편함",
+   "romaja": "upyeonham",
+   "topik": 4,
+   "hanja": "郵便函",
+   "ipa": "upʰjʌnham",
+   "gl": {
+    "vi": "hộp thư",
+    "en": "mailbox",
+    "es": "buzón",
+    "pt": "caixa de correio",
+    "fr": "boîte aux lettres",
+    "de": "Briefkasten",
+    "id": "kotak surat",
+    "th": "ตู้ไปรษณีย์",
+    "zh": "信箱",
+    "ja": "郵便受け",
+    "ko": "우편함",
+    "hi": "डाक बॉक्स",
+    "ar": "صندوق بريد",
+    "ru": "почтовый ящик",
+    "tr": "posta kutusu"
+   },
+   "ex": {
+    "ko": "우편함에 편지가 있어요.",
+    "en": "There is a letter in the mailbox."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 46165
+  },
+  {
+   "word": "회계사",
+   "pos": "n",
+   "pron": "회계사",
+   "romaja": "hoegyesa",
+   "topik": 5,
+   "hanja": "會計士",
+   "ipa": "hweɡjesa",
+   "gl": {
+    "vi": "kế toán viên",
+    "en": "accountant",
+    "es": "contable",
+    "pt": "contador",
+    "fr": "comptable",
+    "de": "Buchhalter",
+    "id": "akuntan",
+    "th": "นักบัญชี",
+    "zh": "会计师",
+    "ja": "会計士",
+    "ko": "회계사",
+    "hi": "लेखाकार",
+    "ar": "محاسب",
+    "ru": "бухгалтер",
+    "tr": "muhasebeci"
+   },
+   "ex": {
+    "ko": "그는 회계사예요.",
+    "en": "He is an accountant."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 50648
+  },
+  {
+   "word": "일시정지",
+   "pos": "n",
+   "pron": "일씨정지",
+   "romaja": "ilsijeongji",
+   "topik": 5,
+   "hanja": "一時停止",
+   "ipa": "ilɕ͈idʑʌŋdʑi",
+   "gl": {
+    "vi": "tạm dừng",
+    "en": "pause",
+    "es": "pausa",
+    "pt": "pausa",
+    "fr": "pause",
+    "de": "Pause",
+    "id": "jeda",
+    "th": "หยุดชั่วคราว",
+    "zh": "暂停",
+    "ja": "一時停止",
+    "ko": "일시정지",
+    "hi": "विराम",
+    "ar": "إيقاف مؤقت",
+    "ru": "пауза",
+    "tr": "duraklatma"
+   },
+   "ex": {
+    "ko": "잠깐 일시정지를 눌러 주세요.",
+    "en": "Please press pause for a moment."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 50732,
+   "exForm": "일시정지를",
+   "pronX": {
+    "tense": [
+     1
+    ]
+   }
+  },
+  {
+   "word": "기한",
+   "pos": "n",
+   "pron": "기한",
+   "romaja": "gihan",
+   "topik": 4,
+   "hanja": "期限",
+   "ipa": "kihan",
+   "gl": {
+    "en": "deadline",
+    "es": "fecha límite",
+    "pt": "prazo",
+    "fr": "échéance",
+    "de": "Frist",
+    "id": "batas waktu",
+    "th": "กำหนดเวลา",
+    "zh": "截止日期",
+    "ja": "期限",
+    "ko": "기한",
+    "hi": "समय सीमा",
+    "ar": "موعد نهائي",
+    "ru": "срок",
+    "tr": "son tarih",
+    "vi": "hạn chót"
+   },
+   "ex": {
+    "ko": "기한이 다가와요.",
+    "en": "The deadline is approaching."
+   },
+   "rank": 51192,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   }
+  },
+  {
+   "word": "없애다",
+   "pos": "v",
+   "pron": "업쌔다",
+   "romaja": "eopsaeda",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "ʌp̚s͈ɛda",
+   "gl": {
+    "vi": "loại bỏ, xóa bỏ",
+    "en": "to remove, get rid of",
+    "es": "eliminar",
+    "pt": "eliminar",
+    "fr": "éliminer",
+    "de": "beseitigen",
+    "id": "menghilangkan",
+    "th": "กำจัด",
+    "zh": "消除",
+    "ja": "取り除く",
+    "ko": "없애다",
+    "hi": "हटाना",
+    "ar": "إزالة",
+    "ru": "устранять",
+    "tr": "ortadan kaldırmak"
+   },
+   "ex": {
+    "ko": "얼룩을 깨끗이 없앴어요.",
+    "en": "I removed the stain completely."
+   },
+   "exForm": "없앴어요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 51287
+  },
+  {
+   "word": "나오다",
+   "pos": "v",
+   "pron": "나오다",
+   "romaja": "naoda",
+   "topik": 1,
+   "conj": "reg",
+   "ipa": "naoda",
+   "gl": {
+    "vi": "đi ra, xuất hiện",
+    "en": "to come out",
+    "es": "salir",
+    "pt": "sair",
+    "fr": "sortir",
+    "de": "herauskommen",
+    "id": "keluar",
+    "th": "ออกมา",
+    "zh": "出来",
+    "ja": "出てくる",
+    "ko": "나오다",
+    "hi": "बाहर आना",
+    "ar": "يخرج",
+    "ru": "выходить",
+    "tr": "çıkmak"
+   },
+   "ex": {
+    "ko": "달이 구름 사이에서 나왔어요.",
+    "en": "The moon came out from between the clouds."
+   },
+   "exForm": "나왔어요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 51372
+  },
+  {
+   "word": "여드름",
+   "pos": "n",
+   "pron": "여드름",
+   "romaja": "yeodeureum",
+   "topik": 4,
+   "ipa": "jʌdɯɾɯm",
+   "gl": {
+    "vi": "mụn",
+    "en": "acne",
+    "es": "acné",
+    "pt": "acne",
+    "fr": "acné",
+    "de": "Pickel",
+    "id": "jerawat",
+    "th": "สิว",
+    "zh": "痤疮",
+    "ja": "にきび",
+    "ko": "여드름",
+    "hi": "मुँहासे",
+    "ar": "حب الشباب",
+    "ru": "акне",
+    "tr": "sivilce"
+   },
+   "ex": {
+    "ko": "여드름이 많이 났어요.",
+    "en": "I got a lot of acne."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 53208
+  },
+  {
+   "word": "성깔",
+   "pos": "n",
+   "pron": "성깔",
+   "romaja": "seongkkal",
+   "topik": 6,
+   "ipa": "sʌŋk͈al",
+   "gl": {
+    "vi": "tính khí nóng nảy",
+    "en": "temper, disposition",
+    "es": "carácter",
+    "pt": "caráter",
+    "fr": "tempérament",
+    "de": "Temperament",
+    "id": "perangai",
+    "th": "ลักษณะนิสัย",
+    "zh": "性格",
+    "ja": "性格",
+    "ko": "성격",
+    "hi": "स्वभाव",
+    "ar": "طبع",
+    "ru": "характер",
+    "tr": "karakter"
+   },
+   "ex": {
+    "ko": "그 사람은 성깔이 있어요.",
+    "en": "That person has a temper."
+   },
+   "rank": 53171,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   }
+  },
+  {
+   "word": "직속",
+   "pos": "n",
+   "pron": "직쏙",
+   "romaja": "jiksok",
+   "topik": 6,
+   "hanja": "直屬",
+   "ipa": "tɕik̚s͈ok̚",
+   "gl": {
+    "vi": "trực thuộc",
+    "en": "direct reporting line",
+    "es": "dependencia directa",
+    "pt": "subordinação direta",
+    "fr": "rattachement direct",
+    "de": "direkte Unterstellung",
+    "id": "bawahan langsung",
+    "th": "การขึ้นตรง",
+    "zh": "直属",
+    "ja": "直属",
+    "ko": "직속",
+    "hi": "सीधी अधीनता",
+    "ar": "التبعية المباشرة",
+    "ru": "прямое подчинение",
+    "tr": "doğrudan bağlılık"
+   },
+   "ex": {
+    "ko": "직속 상사와 회의를 했어요.",
+    "en": "I had a meeting with my immediate supervisor."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 53244
+  }
+ ]
+}

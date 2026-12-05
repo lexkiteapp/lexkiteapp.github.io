@@ -1,0 +1,193 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "진동",
+   "pos": "n",
+   "pron": "진동",
+   "romaja": "jindong",
+   "topik": 4,
+   "hanja": "振動",
+   "ipa": "tɕindoŋ",
+   "gl": {
+    "vi": "rung động",
+    "en": "vibration",
+    "es": "vibración",
+    "pt": "vibração",
+    "fr": "vibration",
+    "de": "Vibration",
+    "id": "getaran",
+    "th": "การสั่น",
+    "zh": "振动",
+    "ja": "振動",
+    "ko": "진동",
+    "hi": "कंपन",
+    "ar": "اهتزاز",
+    "ru": "вибрация",
+    "tr": "titreşim"
+   },
+   "ex": {
+    "ko": "휴대폰에서 진동이 느껴졌어요.",
+    "en": "I felt the phone vibrate."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review",
+    "spot": true
+   },
+   "rank": 4527,
+   "exForm": "진동이"
+  },
+  {
+   "word": "매매",
+   "pos": "n",
+   "pron": "매매",
+   "romaja": "maemae",
+   "topik": 5,
+   "hanja": "賣買",
+   "ipa": "mɛmɛ",
+   "gl": {
+    "ko": "매매",
+    "en": "buying and selling",
+    "es": "compraventa",
+    "pt": "compra e venda",
+    "fr": "achat et vente",
+    "de": "An- und Verkauf",
+    "id": "jual beli",
+    "th": "การซื้อขาย",
+    "zh": "买卖",
+    "ja": "売買",
+    "hi": "व्यापार",
+    "ar": "البيع والشراء",
+    "ru": "купля-продажа",
+    "tr": "alım satım",
+    "vi": "mua bán"
+   },
+   "ex": {
+    "ko": "이 가게는 중고차를 매매해요.",
+    "en": "This shop buys and sells used cars."
+   },
+   "rank": 49500,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "exForm": "매매해요"
+  },
+  {
+   "word": "궁",
+   "pos": "n",
+   "pron": "궁",
+   "romaja": "gung",
+   "topik": 3,
+   "ipa": "kuŋ",
+   "gl": {
+    "en": "palace",
+    "es": "palacio",
+    "pt": "palácio",
+    "fr": "palais",
+    "de": "Palast",
+    "id": "istana",
+    "th": "พระราชวัง",
+    "zh": "宫殿",
+    "ja": "宮殿",
+    "ko": "궁",
+    "hi": "महल",
+    "ar": "قصر",
+    "ru": "дворец",
+    "tr": "saray",
+    "vi": "cung"
+   },
+   "ex": {
+    "ko": "주말에 궁을 구경했어요.",
+    "en": "I toured a palace on the weekend."
+   },
+   "rank": 52179,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "exForm": "궁을",
+   "hanja": "宮"
+  },
+  {
+   "word": "감기약",
+   "pos": "n",
+   "pron": "감기약",
+   "romaja": "gamgiyak",
+   "topik": 2,
+   "ipa": "kamɡijak̚",
+   "gl": {
+    "ko": "감기약",
+    "en": "cold medicine",
+    "es": "medicamento para el resfriado",
+    "pt": "remédio para resfriado",
+    "fr": "médicament contre le rhume",
+    "de": "Erkältungsmedikament",
+    "id": "obat pilek",
+    "th": "ยารักษาอาการหวัด",
+    "zh": "感冒药",
+    "ja": "風邪薬",
+    "hi": "सर्दी की दवा",
+    "ar": "دواء البرد",
+    "ru": "лекарство от простуды",
+    "tr": "soğuk algınlığı ilacı",
+    "vi": "thuốc cảm lạnh"
+   },
+   "ex": {
+    "ko": "감기약을 먹었어요.",
+    "en": "I took cold medicine."
+   },
+   "exForm": "감기약을",
+   "rank": 53503,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   }
+  }
+ ]
+}

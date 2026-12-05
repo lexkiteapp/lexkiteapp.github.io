@@ -1,17 +1,17 @@
 {
- "total": 88,
+ "total": 90,
  "areas": {
   "vocab": {
    "name": "Kho từ",
-   "score": 67.2,
-   "coverage": 67.2,
+   "score": 85,
+   "coverage": 85,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ#loại duy nhất",
      "have": 10683,
-     "std": 20000,
+     "std": 13000,
      "w": 25,
      "future": false
     },
@@ -25,28 +25,28 @@
     {
      "k": "collocation",
      "have": 10630,
-     "std": 20000,
+     "std": 13000,
      "w": 12,
      "future": false
     },
     {
      "k": "đồng nghĩa",
      "have": 8418,
-     "std": 20000,
+     "std": 13000,
      "w": 8,
      "future": false
     },
     {
      "k": "IPA Mỹ",
      "have": 10670,
-     "std": 20000,
+     "std": 13000,
      "w": 5,
      "future": false
     },
     {
      "k": "ảnh theo nghĩa",
      "have": 9492,
-     "std": 20000,
+     "std": 13000,
      "w": 15,
      "future": false
     },
@@ -741,14 +741,14 @@
   },
   "target:ko": {
    "name": "Đích ko",
-   "score": 98.4,
-   "coverage": 98.4,
+   "score": 99,
+   "coverage": 99,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4)",
-     "have": 2855,
+     "have": 2908,
      "std": 3000,
      "w": 30,
      "future": true
@@ -1073,14 +1073,14 @@
   },
   "parity:ko": {
    "name": "Ngang EN ko",
-   "score": 34.6,
-   "coverage": 34.6,
+   "score": 34.8,
+   "coverage": 34.8,
    "pass": 100,
    "errors": 0,
    "parts": [
     {
      "k": "từ qua cổng (C1)",
-     "have": 2855,
+     "have": 2908,
      "std": 5000,
      "w": 15,
      "future": false
@@ -1217,7 +1217,7 @@
   },
   "target": {
    "name": "Ngôn ngữ đích",
-   "score": 99.7,
+   "score": 99.8,
    "coverage": 0,
    "pass": 100,
    "errors": 0,

@@ -1,0 +1,146 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "튀기다",
+   "pos": "v",
+   "pron": "튀기다",
+   "romaja": "twigida",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "tʰɥiɡida",
+   "gl": {
+    "vi": "chiên, rán",
+    "en": "to deep-fry",
+    "es": "freír",
+    "pt": "fritar",
+    "fr": "frire",
+    "de": "frittieren",
+    "id": "menggoreng",
+    "th": "ทอด",
+    "zh": "炸",
+    "ja": "揚げる",
+    "ko": "튀기다",
+    "hi": "तलना",
+    "ar": "يقلي",
+    "ru": "жарить",
+    "tr": "kızartmak"
+   },
+   "ex": {
+    "ko": "감자를 튀겨요.",
+    "en": "I fry potatoes."
+   },
+   "exForm": "튀겨요",
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true,
+    "fixed": "review"
+   },
+   "rank": 4581
+  },
+  {
+   "word": "컨디션",
+   "pos": "n",
+   "pron": "컨디션",
+   "romaja": "keondisyeon",
+   "topik": 4,
+   "ipa": "kʰʌndiɕjʌn",
+   "gl": {
+    "vi": "tình trạng sức khỏe",
+    "en": "condition (physical state)",
+    "es": "condición (estado físico)",
+    "pt": "condição (estado físico)",
+    "fr": "condition (état physique)",
+    "de": "Zustand (physisch)",
+    "id": "kondisi (kesehatan)",
+    "th": "สภาพร่างกาย",
+    "zh": "状态（身体）",
+    "ja": "体調",
+    "ko": "컨디션",
+    "hi": "स्थिति (शारीरिक)",
+    "ar": "حالة (جسدية)",
+    "ru": "состояние (физическое)",
+    "tr": "durum (fiziksel)"
+   },
+   "ex": {
+    "ko": "컨디션이 좋아요.",
+    "en": "My condition is good."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 5161
+  },
+  {
+   "word": "속다",
+   "pos": "v",
+   "pron": "속따",
+   "romaja": "sokda",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "sok̚t͈a",
+   "gl": {
+    "vi": "bị lừa",
+    "en": "to be deceived",
+    "es": "ser engañado",
+    "pt": "ser enganado",
+    "fr": "être trompé",
+    "de": "betrogen werden",
+    "id": "tertipu",
+    "th": "ถูกหลอก",
+    "zh": "被欺骗",
+    "ja": "騙される",
+    "ko": "속다",
+    "hi": "धोखा खाना",
+    "ar": "ينخدع",
+    "ru": "быть обманутым",
+    "tr": "aldanmak"
+   },
+   "ex": {
+    "ko": "거짓말에 속았어요.",
+    "en": "I was fooled by a lie."
+   },
+   "exForm": "속았어요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 33236
+  }
+ ]
+}

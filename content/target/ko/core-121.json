@@ -1,0 +1,146 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "감소",
+   "pos": "n",
+   "pron": "감소",
+   "romaja": "gamso",
+   "topik": 4,
+   "hanja": "減少",
+   "ipa": "kamso",
+   "gl": {
+    "ko": "감소",
+    "en": "decrease",
+    "es": "disminución",
+    "pt": "diminuição",
+    "fr": "diminution",
+    "de": "Abnahme",
+    "id": "penurunan",
+    "th": "การลดลง",
+    "zh": "减少",
+    "ja": "減少",
+    "hi": "घटाव",
+    "ar": "انخفاض",
+    "ru": "уменьшение",
+    "tr": "azalma",
+    "vi": "sự giảm"
+   },
+   "ex": {
+    "ko": "최근에 체중이 감소했어요.",
+    "en": "My weight has decreased recently."
+   },
+   "rank": 3893,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review",
+    "spot": true
+   }
+  },
+  {
+   "word": "전술",
+   "pos": "n",
+   "pron": "전술",
+   "romaja": "jeonsul",
+   "topik": 5,
+   "hanja": "戰術",
+   "ipa": "tɕʌnsul",
+   "gl": {
+    "vi": "chiến thuật",
+    "en": "tactics",
+    "es": "táctica",
+    "pt": "tática",
+    "fr": "tactique",
+    "de": "Taktik",
+    "id": "taktik",
+    "th": "ยุทธวิธี",
+    "zh": "战术",
+    "ja": "戦術",
+    "ko": "전술",
+    "hi": "युद्धनीति",
+    "ar": "تكتيك",
+    "ru": "тактика",
+    "tr": "taktik"
+   },
+   "ex": {
+    "ko": "그는 전술을 잘 사용해요.",
+    "en": "He uses tactics well."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review",
+    "spot": true
+   },
+   "rank": 21057
+  },
+  {
+   "word": "빤히",
+   "pos": "adv",
+   "pron": "빤히",
+   "romaja": "ppanhi",
+   "topik": 5,
+   "ipa": "p͈anhi",
+   "gl": {
+    "vi": "chằm chằm",
+    "en": "fixedly (staring)",
+    "es": "fijamente",
+    "pt": "fixamente",
+    "fr": "fixement",
+    "de": "unverwandt",
+    "id": "lekat-lekat",
+    "th": "จ้องเขม็ง",
+    "zh": "目不转睛地",
+    "ja": "じっと",
+    "ko": "빤히",
+    "hi": "टकटकी लगाकर",
+    "ar": "بتحديق",
+    "ru": "пристально",
+    "tr": "dik dik"
+   },
+   "ex": {
+    "ko": "그는 나를 빤히 바라봤어요.",
+    "en": "He stared straight at me."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 24159
+  }
+ ]
+}
