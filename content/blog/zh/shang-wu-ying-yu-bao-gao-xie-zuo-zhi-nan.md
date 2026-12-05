@@ -9,7 +9,7 @@ tags: [shang-wu-bao-gao, business-english, xie-zuo, zhi-chang]
 keyword: "商务英语报告写作"
 cover: path
 coverAlt: "商务英语报告写作指南与企业英文报告标准架构图解"
-publishAt: 2026-12-12T08:35:00+08:00
+publishAt: 2026-12-26T07:21:00+08:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

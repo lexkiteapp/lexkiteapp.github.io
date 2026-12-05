@@ -9,7 +9,7 @@ tags: [small-talk, networking, percakapan, berbicara]
 keyword: "small talk bahasa inggris"
 cover: path
 coverAlt: "Infografik small talk bahasa Inggris dan percakapan santai di tempat kerja"
-publishAt: 2026-12-25T19:34:00+07:00
+publishAt: 2027-02-05T21:51:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

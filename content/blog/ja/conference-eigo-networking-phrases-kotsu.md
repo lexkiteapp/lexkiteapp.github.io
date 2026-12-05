@@ -9,7 +9,7 @@ tags: [networking, business-english, workplace-communication, speaking]
 keyword: "国際学会・カンファレンスでの英語ネットワーキング"
 cover: path
 coverAlt: "Lexkite ソフトウェアエンジニアが国際カンファレンスで英語ネットワーキングを実践する様子"
-publishAt: 2026-12-31T20:36:00+09:00
+publishAt: 2027-02-23T21:06:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

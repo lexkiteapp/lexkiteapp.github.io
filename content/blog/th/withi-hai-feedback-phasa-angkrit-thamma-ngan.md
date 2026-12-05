@@ -9,7 +9,7 @@ tags: [feedback, phasa-angkrit-thurakit, leadership, speaking]
 keyword: "การให้ feedback ภาษาอังกฤษ"
 cover: path
 coverAlt: "Lexkite คู่มือการให้ feedback ภาษาอังกฤษอย่างสร้างสรรค์เพื่อพัฒนาศักยภาพทีมงาน"
-publishAt: 2026-12-21T21:22:00+07:00
+publishAt: 2027-01-24T09:00:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

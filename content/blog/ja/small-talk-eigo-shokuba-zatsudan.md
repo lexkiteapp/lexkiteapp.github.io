@@ -9,7 +9,7 @@ tags: [small-talk, networking, kaiwa, hanasu]
 keyword: "スモールトーク 英語 職場"
 cover: path
 coverAlt: "職場で役立つ英語スモールトークとビジネス雑談の解説ガイド"
-publishAt: 2027-01-04T21:48:00+09:00
+publishAt: 2027-03-07T07:09:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

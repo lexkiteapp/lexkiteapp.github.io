@@ -9,7 +9,7 @@ tags: [speaking, part-3, ielts]
 keyword: "ielts speaking part 3"
 cover: speaking
 coverAlt: "Lexkite Speaking çalışma odasında IELTS Part 3 derinlemesine tartışma soruları ve yüksek bantlı örnek cevaplar"
-publishAt: 2026-12-08T07:45:00+03:00
+publishAt: 2026-12-16T19:20:00+03:00
 factChecked: 2026-11-03
 author: Lexkite
 status: ready

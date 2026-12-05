@@ -1,0 +1,233 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "젤리",
+   "pos": "n",
+   "pron": "젤리",
+   "romaja": "jelli",
+   "topik": 3,
+   "ipa": "tɕelli",
+   "gl": {
+    "vi": "thạch",
+    "en": "jelly",
+    "es": "gelatina",
+    "pt": "gelatina",
+    "fr": "gelée",
+    "de": "Gelee",
+    "id": "jeli",
+    "th": "เยลลี่",
+    "zh": "果冻",
+    "ja": "ゼリー",
+    "ko": "젤리",
+    "hi": "जेली",
+    "ar": "هلام",
+    "ru": "желе",
+    "tr": "jöle"
+   },
+   "ex": {
+    "ko": "젤리를 먹어요.",
+    "en": "I eat jelly."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review",
+    "spot": true
+   },
+   "rank": 18007
+  },
+  {
+   "word": "주류",
+   "pos": "n",
+   "pron": "주류",
+   "romaja": "juryu",
+   "topik": 5,
+   "hanja": "主流",
+   "ipa": "tɕuɾju",
+   "gl": {
+    "vi": "xu hướng chủ đạo",
+    "en": "mainstream",
+    "es": "corriente principal",
+    "pt": "corrente dominante",
+    "fr": "courant dominant",
+    "de": "Mainstream",
+    "id": "arus utama",
+    "th": "กระแสหลัก",
+    "zh": "主流",
+    "ja": "主流",
+    "ko": "주류",
+    "hi": "मुख्यधारा",
+    "ar": "التيار السائد",
+    "ru": "мейнстрим",
+    "tr": "ana akım"
+   },
+   "ex": {
+    "ko": "요즘은 온라인 수업이 주류예요.",
+    "en": "These days, online classes are the mainstream."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 35217
+  },
+  {
+   "word": "클래스",
+   "pos": "n",
+   "pron": "클래스",
+   "romaja": "keullaeseu",
+   "topik": 5,
+   "ipa": "kʰɯllɛsɯ",
+   "gl": {
+    "vi": "lớp",
+    "en": "class",
+    "es": "clase",
+    "pt": "classe",
+    "fr": "classe",
+    "de": "Klasse",
+    "id": "kelas",
+    "th": "คลาส",
+    "zh": "班级",
+    "ja": "クラス",
+    "ko": "클래스",
+    "hi": "कक्षा",
+    "ar": "صف",
+    "ru": "класс",
+    "tr": "sınıf"
+   },
+   "ex": {
+    "ko": "저는 요리 클래스를 들어요.",
+    "en": "I take a cooking class."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 48964,
+   "exForm": "클래스를"
+  },
+  {
+   "word": "수심",
+   "pos": "n",
+   "pron": "수심",
+   "romaja": "susim",
+   "topik": 5,
+   "hanja": "水深",
+   "ipa": "suɕim",
+   "gl": {
+    "vi": "độ sâu nước",
+    "en": "water depth",
+    "es": "profundidad del agua",
+    "pt": "profundidade da água",
+    "fr": "profondeur de l'eau",
+    "de": "Wassertiefe",
+    "id": "kedalaman air",
+    "th": "ความลึกของน้ำ",
+    "zh": "水深",
+    "ja": "水深",
+    "ko": "수심",
+    "hi": "पानी की गहराई",
+    "ar": "عمق الماء",
+    "ru": "глубина воды",
+    "tr": "su derinliği"
+   },
+   "ex": {
+    "ko": "수심이 깊어요.",
+    "en": "The water depth is deep."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true,
+    "fixed": "review"
+   },
+   "rank": 48996
+  },
+  {
+   "word": "플러그",
+   "pos": "n",
+   "pron": "플러그",
+   "romaja": "peulleogeu",
+   "topik": 4,
+   "ipa": "pʰɯllʌɡɯ",
+   "gl": {
+    "vi": "phích",
+    "en": "plug",
+    "es": "enchufe",
+    "pt": "plugue",
+    "fr": "fiche",
+    "de": "Stecker",
+    "id": "colokan",
+    "th": "ปลั๊ก",
+    "zh": "插头",
+    "ja": "プラグ",
+    "ko": "플러그",
+    "hi": "प्लग",
+    "ar": "قابس",
+    "ru": "вилка",
+    "tr": "fiş"
+   },
+   "ex": {
+    "ko": "플러그를 꽂아 주세요.",
+    "en": "Please plug it in."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.7-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 49753
+  }
+ ]
+}

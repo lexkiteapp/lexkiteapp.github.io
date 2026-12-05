@@ -9,7 +9,7 @@ tags: [phrasal-verbs, kelime, deyimsel-fiiller, vocabulary]
 keyword: "phrasal verb nesne yeri"
 cover: practice-learn
 coverAlt: "Lexkite akıllı öğrenme kartında come up with ifadesi: anlam, örnek cümle, ipucu ve sık yapılan hata"
-publishAt: 2026-12-25T08:34:00+03:00
+publishAt: 2027-02-05T21:51:00+03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

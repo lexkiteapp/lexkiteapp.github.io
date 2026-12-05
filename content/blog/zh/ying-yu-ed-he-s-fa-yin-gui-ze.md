@@ -9,7 +9,7 @@ tags: [phonetics, pronunciation, grammar, ipa]
 keyword: "英语ed和s发音规则"
 cover: practice-speak
 coverAlt: "Lexkite 发音练习页面：点麦克风说出短语，按语音评分"
-publishAt: 2026-12-28T09:37:00+08:00
+publishAt: 2027-02-12T09:50:00+08:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 92

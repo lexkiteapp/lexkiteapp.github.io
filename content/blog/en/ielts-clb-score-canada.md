@@ -12,7 +12,7 @@ coverAlt: "Lexkite goal planner where you choose an IELTS exam, a target band, a
 factChecked: 2026-11-05
 author: Lexkite
 status: ready
-publishAt: 2027-01-25T09:27:00+05:30
+publishAt: 2027-03-17T19:56:00+05:30
 qualityScore: 93
 coverArt: {mood: think, icon: target, chip: CLB}
 shots: [

@@ -9,7 +9,7 @@ tags: [networking, business-english, workplace-communication, speaking]
 keyword: "kỹ năng networking tiếng anh tại hội nghị quốc tế"
 cover: path
 coverAlt: "Lexkite chuyên gia công nghệ trao đổi kỹ năng networking tiếng Anh tại hội nghị quốc tế"
-publishAt: 2027-01-28T20:20:00+07:00
+publishAt: 2027-05-16T09:56:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

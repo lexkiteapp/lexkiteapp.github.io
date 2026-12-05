@@ -9,7 +9,7 @@ tags: [business-proposal, business-english, technical-writing, executive-summary
 keyword: "商务提案英语写作"
 cover: path
 coverAlt: "跨国商务团队在会议室共同审阅光伏设备自动化升级的英文商业提案"
-publishAt: 2026-12-11T12:12:00+08:00
+publishAt: 2026-12-23T19:53:00+08:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

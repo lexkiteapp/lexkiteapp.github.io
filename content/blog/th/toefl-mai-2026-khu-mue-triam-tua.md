@@ -12,7 +12,7 @@ coverAlt: "หน้าจอเตรียมสอบ TOEFL iBT บน Lexkit
 qualityScore: 91
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-05T08:45:00+07:00
+publishAt: 2027-03-10T12:21:00+07:00
 status: ready
 quiz: [
   {

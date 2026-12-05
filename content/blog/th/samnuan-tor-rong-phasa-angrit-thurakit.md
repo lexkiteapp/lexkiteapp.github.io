@@ -9,7 +9,7 @@ tags: [tor-rong, business-english, speaking, sanya]
 keyword: "ภาษาอังกฤษ เจรจาต่อรอง"
 cover: path
 coverAlt: "แผนการเรียนรู้ภาษาอังกฤษ เจรจาต่อรองธุรกิจและการลงนามสัญญาการค้าระหว่างประเทศ"
-publishAt: 2026-12-10T21:16:00+07:00
+publishAt: 2026-12-22T19:53:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

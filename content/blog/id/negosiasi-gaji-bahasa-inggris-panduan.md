@@ -9,7 +9,7 @@ tags: [salary-negotiation, business-english, workplace-communication, speaking]
 keyword: "negosiasi gaji bahasa inggris"
 cover: path
 coverAlt: "Arsitek sistem data stream dan pimpinan HR berdiskusi dalam negosiasi gaji bahasa Inggris"
-publishAt: 2026-12-20T09:04:00+07:00
+publishAt: 2027-01-21T07:33:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

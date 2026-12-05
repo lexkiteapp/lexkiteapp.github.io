@@ -12,7 +12,7 @@ coverAlt: "Lexkite-Seite zum TOEIC: Übungen nach Parts, Probetests mit geschät
 qualityScore: 91
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-05T07:36:00+01:00
+publishAt: 2027-03-10T12:21:00+01:00
 status: ready
 quiz: [
   {

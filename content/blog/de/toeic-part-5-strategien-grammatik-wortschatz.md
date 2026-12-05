@@ -9,7 +9,7 @@ tags: [toeic, part-5, grammatik, wortschatz, pruefung]
 keyword: "toeic part 5"
 cover: toeic
 coverAlt: "Die TOEIC-Seite in Lexkite mit Probetests, Übungen nach Part und dem Wortschatz TSL"
-publishAt: 2027-01-04T12:11:00+01:00
+publishAt: 2027-03-07T07:09:00+01:00
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

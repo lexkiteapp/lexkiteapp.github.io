@@ -9,7 +9,7 @@ tags: [grammar, reported-speech, ielts, writing]
 keyword: "直接引语变间接引语"
 cover: path
 coverAlt: "Lexkite 路线页面：按分数目标分阶段的雅思备考路线"
-publishAt: 2026-12-30T12:19:00+08:00
+publishAt: 2027-02-18T08:15:00+08:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

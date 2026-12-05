@@ -12,7 +12,7 @@ coverAlt: "شاشة اختبارات TOEIC التفاعلية في تطبيق Le
 qualityScore: 90
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-03T08:57:00+03:00
+publishAt: 2027-03-04T20:25:00+03:00
 status: ready
 quiz: [
   {

@@ -9,7 +9,7 @@ tags: [toeic, part-5, grammaire, vocabulaire, examen]
 keyword: "toeic part 5"
 cover: toeic
 coverAlt: "Page TOEIC de Lexkite avec tests blancs, entraînement par Part et vocabulaire TSL"
-publishAt: 2027-01-05T08:45:00+01:00
+publishAt: 2027-03-10T12:21:00+01:00
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { api, evaluate, gateDrift, applyDrift, applyWindow, WINDOW_HOLD, gateFilesOf, inMergeWindow, rerunCancelled, MAX_AUTO_RERUN, prCapable, checkWorkflow, dirtyShas, probeOf, run, paceDue, PACED, chainAlive, CHAIN_CHECK_MS, CHAIN_RETRIES, CONTEXT, SELF_JOB, SELF_PATH } from '../ci/required-gate.mjs';
+import { api, evaluate, gateDrift, applyDrift, applyWindow, WINDOW_HOLD, gateFilesOf, inMergeWindow, rerunCancelled, MAX_AUTO_RERUN, prCapable, checkWorkflow, dirtyShas, probeOf, run, paceDue, PACED, chainAlive, CHAIN_CHECK_MS, CHAIN_RETRIES, CONTEXT, SELF_JOB, SELF_PATH, newerWatcher, YIELD_AFTER_MS, YIELD_CHECK_MS } from '../ci/required-gate.mjs';
 let fails = 0, n = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', m); } };
 
 const cr = (name, status, conclusion, id = 1) => ({ name, status, conclusion, id });
@@ -249,6 +249,13 @@ ok(!prCapable('name: a\non:\n  workflow_run:\n    workflows: [b]\njobs: {}\n'), 
       ok(calls === 0 && lg.some(m => /đã có bộ canh khác/.test(m)), 'lượt lịch: thoát ngay khi đã có bộ canh khác sống (không canh song song)');
       let c2 = 0; t = 0; await run(['--watch', '3'], { GATE_EVENT: 'schedule' }, { ...A, otherWatchers: async () => [], recentRuns: async () => { c2++; return []; } }, () => {}, clock); ok(c2 > 0, 'lượt lịch khi chưa có bộ canh khác: canh bình thường');
       let c3 = 0; t = 0; await run(['--watch', '3'], { GATE_EVENT: 'workflow_dispatch' }, { ...A, otherWatchers: async () => [{ id: 7, status: 'in_progress' }], recentRuns: async () => { c3++; return []; } }, () => {}, clock); ok(c3 > 0, 'lượt nối (dispatch) luôn canh dù lượt trước còn sống (chồng ≤ 45 phút)'); }
+    // 05/12: hai chuỗi a/b song song ăn hết hạn mức → lượt cũ nhường lượt mới đã chạy thật
+    { const at = ms => new Date(ms).toISOString(), w = (id, status, ms) => ({ id, status, run_started_at: at(ms) });
+      ok(newerWatcher([w(10, 'in_progress', 0)], '9', YIELD_AFTER_MS)?.id === 10 && !newerWatcher([w(10, 'queued', 0), w(8, 'in_progress', 0)], '9', 1e7) && !newerWatcher([w(10, 'in_progress', 0)], '9', YIELD_AFTER_MS - 1), 'newerWatcher: chỉ lượt mới hơn, đang chạy ≥ 2 phút');
+      const go = async st => { let n = 0; const lg = []; t = 0; await run(['--watch', '200'], { GITHUB_RUN_ID: '9', GATE_EVENT: 'workflow_dispatch' }, { ...A, otherWatchers: async () => [w(10, st, 0)], recentRuns: async () => { n++; return []; } }, m => lg.push(m), clock); return { n, end: t, lg }; };
+      const y = await go('in_progress'), k = await go('queued');
+      ok(y.end <= YIELD_CHECK_MS + 200e3 && y.lg.some(m => /nhường/.test(m)), 'có bộ canh mới hơn đang chạy → nhường trong ~5 phút: ' + y.end);
+      ok(k.end > 190 * 60e3, 'lượt mới còn xếp hàng → lượt cũ canh tiếp (không hở): ' + k.end); }
     const d2 = []; t = 0;
     await run(['--watch', '20', '--dry'], { GATE_CHAIN_REF: 'main' }, { ...A, dispatchSelf: async () => d2.push(1) }, () => {}, clock);
     ok(!d2.length, '--dry không tự nối');

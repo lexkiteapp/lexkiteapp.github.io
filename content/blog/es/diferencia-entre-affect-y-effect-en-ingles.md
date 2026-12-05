@@ -10,7 +10,7 @@ keyword: "diferencia entre affect y effect"
 cover: dict
 coverAlt: "Entrada del diccionario de Lexkite para la palabra resilient con pronunciación, ejemplo, colocaciones y sinónimos"
 coverArt: {mood: think, icon: book}
-publishAt: 2027-01-01T09:26:00-06:00
+publishAt: 2027-02-26T08:15:00-06:00
 factChecked: 2026-11-16
 author: Lexkite
 status: ready

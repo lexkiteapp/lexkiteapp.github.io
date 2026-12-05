@@ -9,7 +9,7 @@ tags: [networking, business-english, workplace-communication, speaking]
 keyword: "التواصل المهني بالإنجليزية في المؤتمرات الدولية"
 cover: path
 coverAlt: "Lexkite مهندسو الطاقة والبتروكيماويات يمارسون التواصل المهني بالإنجليزية في المؤتمرات الدولية"
-publishAt: 2026-12-09T19:25:00+03:00
+publishAt: 2026-12-19T09:37:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

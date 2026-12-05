@@ -1,0 +1,325 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "구매",
+   "pos": "n",
+   "pron": "구매",
+   "romaja": "gumae",
+   "topik": 4,
+   "hanja": "購買",
+   "ipa": "kumɛ",
+   "gl": {
+    "vi": "mua",
+    "en": "purchase",
+    "es": "compra",
+    "pt": "compra",
+    "fr": "achat",
+    "de": "Kauf",
+    "id": "pembelian",
+    "th": "การซื้อ",
+    "zh": "购买",
+    "ja": "購入",
+    "ko": "구매",
+    "hi": "खरीद",
+    "ar": "شراء",
+    "ru": "покупка",
+    "tr": "satın alma"
+   },
+   "ex": {
+    "ko": "새 핸드폰을 구매했어요.",
+    "en": "I bought a new smartphone."
+   },
+   "exForm": "구매했어요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review",
+    "spot": true
+   },
+   "rank": 34417
+  },
+  {
+   "word": "엄청나다",
+   "pos": "adj",
+   "pron": "엄청나다",
+   "romaja": "eomcheongnada",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "ʌmtɕʰʌŋnada",
+   "gl": {
+    "vi": "đáng kinh ngạc",
+    "en": "amazing; huge",
+    "es": "asombroso",
+    "pt": "incrível",
+    "fr": "incroyable",
+    "de": "erstaunlich",
+    "id": "menakjubkan",
+    "th": "น่าทึ่ง",
+    "zh": "惊人",
+    "ja": "すごい",
+    "ko": "엄청나다",
+    "hi": "शानदार",
+    "ar": "مذهل",
+    "ru": "потрясающий",
+    "tr": "şaşırtıcı"
+   },
+   "ex": {
+    "ko": "그 영화는 엄청나네요.",
+    "en": "That movie is amazing."
+   },
+   "exForm": "엄청나네요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 37781
+  },
+  {
+   "word": "아름답다",
+   "pos": "adj",
+   "pron": "아름답따",
+   "romaja": "areumdapda",
+   "topik": 2,
+   "conj": "ㅂ",
+   "ipa": "aɾɯmdap̚t͈a",
+   "gl": {
+    "vi": "đẹp",
+    "en": "beautiful",
+    "es": "hermoso",
+    "pt": "bonito",
+    "fr": "beau",
+    "de": "schön",
+    "id": "indah",
+    "th": "สวยงาม",
+    "zh": "美丽",
+    "ja": "美しい",
+    "ko": "아름답다",
+    "hi": "सुंदर",
+    "ar": "جميل",
+    "ru": "красивый",
+    "tr": "güzel"
+   },
+   "ex": {
+    "ko": "그 풍경이 아름답다고 생각해요.",
+    "en": "I think the scenery is beautiful."
+   },
+   "exForm": "아름답다고",
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.7-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.7-flash",
+    "scores": [
+     5,
+     5
+    ]
+   },
+   "rank": 38791
+  },
+  {
+   "word": "잠수",
+   "pos": "n",
+   "pron": "잠수",
+   "romaja": "jamsu",
+   "topik": 5,
+   "hanja": "潜水",
+   "ipa": "tɕamsu",
+   "gl": {
+    "vi": "lặn",
+    "en": "diving; submergence",
+    "es": "buceo",
+    "pt": "mergulho",
+    "fr": "plongée",
+    "de": "Tauchen",
+    "id": "menyelam",
+    "th": "ดำน้ำ",
+    "zh": "潜水",
+    "ja": "潜水",
+    "ko": "잠수",
+    "hi": "डुबकी",
+    "ar": "غوص",
+    "ru": "дайвинг",
+    "tr": "dalma"
+   },
+   "ex": {
+    "ko": "그는 잠수를 배워요.",
+    "en": "He learns diving."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.7-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.7-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 38863
+  },
+  {
+   "word": "환기",
+   "pos": "n",
+   "pron": "환기",
+   "romaja": "hwangi",
+   "topik": 4,
+   "hanja": "換氣",
+   "ipa": "hwanɡi",
+   "gl": {
+    "vi": "thông gió",
+    "en": "ventilation",
+    "es": "ventilación",
+    "pt": "ventilação",
+    "fr": "ventilation",
+    "de": "Belüftung",
+    "id": "ventilasi",
+    "th": "การระบายอากาศ",
+    "zh": "通风",
+    "ja": "換気",
+    "ko": "환기",
+    "hi": "वेंटिलेशन",
+    "ar": "تهوية",
+    "ru": "вентиляция",
+    "tr": "havalandırma"
+   },
+   "ex": {
+    "ko": "방을 환기해요.",
+    "en": "I ventilate the room."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.7-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.7-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 38926
+  },
+  {
+   "word": "예언자",
+   "pos": "n",
+   "pron": "예언자",
+   "romaja": "yeeonja",
+   "topik": 5,
+   "hanja": "預言者",
+   "ipa": "jeʌndʑa",
+   "gl": {
+    "vi": "nhà tiên tri",
+    "en": "prophet",
+    "es": "profeta",
+    "pt": "profeta",
+    "fr": "prophète",
+    "de": "Prophet",
+    "id": "nabi",
+    "th": "นักพยากรณ์",
+    "zh": "预言者",
+    "ja": "預言者",
+    "ko": "예언자",
+    "hi": "भविष्यवक्ता",
+    "ar": "نبي",
+    "ru": "пророк",
+    "tr": "peygamber"
+   },
+   "ex": {
+    "ko": "그는 예언자예요.",
+    "en": "He is a prophet."
+   },
+   "exForm": "예언자예요",
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 40217
+  },
+  {
+   "word": "캐러멜",
+   "pos": "n",
+   "pron": "캐러멜",
+   "romaja": "kaereomel",
+   "topik": 2,
+   "ipa": "kʰɛɾʌmel",
+   "gl": {
+    "vi": "kẹo caramel",
+    "en": "caramel",
+    "es": "caramelo",
+    "pt": "caramelo",
+    "fr": "caramel",
+    "de": "Karamell",
+    "id": "karamel",
+    "th": "คาราเมล",
+    "zh": "焦糖",
+    "ja": "キャラメル",
+    "ko": "캐러멜",
+    "hi": "करामेल",
+    "ar": "كراميل",
+    "ru": "карамель",
+    "tr": "karamel"
+   },
+   "ex": {
+    "ko": "캐러멜이 맛있어요.",
+    "en": "The caramel is delicious."
+   },
+   "exForm": "캐러멜이",
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b",
+    "spot": true
+   },
+   "rank": 39862
+  }
+ ]
+}

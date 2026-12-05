@@ -24,6 +24,7 @@
 - [CHARACTERS.md](CHARACTERS.md) — 1 bộ nhân vật duy nhất: 2 giáo viên 2D Ama/Carlos cho app, add-on, social, video; registry web/teach/characters.json + cổng; đọc khi: đụng bất cứ chỗ nào hiện giáo viên
 - [exam-sheet](specs/exam-sheet.md) — chọn ngôn ngữ rồi kỳ thi; đọc khi: sửa chip kỳ thi
 - [samples-visual](specs/samples-visual.md) — thư viện công khai lướt bằng mắt (huy hiệu, bento, thẻ, cổng SEO); đọc khi sửa /samples/ và các tab cùng họ
+- [byte-diet](specs/byte-diet.md) — đo khung app/web/js theo tệp + 4 PR gọt byte (dữ liệu ra gói lười, CSS gói, sync nạp lúc rảnh, dọn chết); đọc khi PR đỏ size-budget
 - [toeic-learn-first](specs/toeic-learn-first.md) — spec "học cách làm trước, luyện sau" cho TOEIC; đọc khi làm bài giảng/UX luyện đề TOEIC
 - [muse-intake](specs/muse-intake.md) — clip Meta Muse thả inbox → QC → autopilot
 - [retention-1211](specs/retention-1211.md) — baseline giữ chân 12/11 (D1/D7, 5 điểm rơi) + cách đo ở Quản trị; đọc khi: làm vòng thói quen/nhắc/quay lại
@@ -200,3 +201,4 @@
 - [INDEX-ARCHIVE.md](INDEX-ARCHIVE.md) — Con trỏ tài liệu đã chuyển, thư mục con (agents/audits/legal/research/specs…), kho docs/archive/ (tách nguyên văn từ INDEX.md khi INDEX chạm 45 KB); đọc khi: tìm dòng mục lục của doc trong thư mục con hoặc archive, hoặc thêm doc mới ở đó
 - [LEARN-UX-GAP.md](LEARN-UX-GAP.md) — Bảng điểm học trên web so với chuẩn hấp dẫn + thực tế (27/11) và top PR nhỏ; đọc khi: chọn việc kế cho trải nghiệm học
 - [DUO-GAP.md](DUO-GAP.md) — Lexkite vs Duolingo theo vòng giữ chân, 1 trang có/yếu/thiếu; đọc khi: chọn việc giữ chân kế
+- [reports/seo-traffic-2026-12-05.md](reports/seo-traffic-2026-12-05.md) — chẩn đoán vì sao Google chưa mang người tới, mốc 30/90/180 ngày; đọc khi chọn việc SEO tháng 12

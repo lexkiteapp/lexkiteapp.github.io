@@ -9,7 +9,7 @@ tags: [ielts, reading, matching-headings, academic, b2]
 keyword: "ielts matching headings"
 cover: read-article
 coverAlt: "Lectura de IELTS en Lexkite con palabras clave coloreadas, toque para consultar y guardar, lista de palabras clave a la derecha y preguntas True, False, Not Given"
-publishAt: 2026-12-26T07:37:00-06:00
+publishAt: 2027-02-08T21:02:00-06:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

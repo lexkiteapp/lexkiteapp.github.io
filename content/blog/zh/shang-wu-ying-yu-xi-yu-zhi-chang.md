@@ -9,7 +9,7 @@ tags: [xi-yu, shang-wu-ying-yu, zhi-chang, ci-hui]
 keyword: "商务英语 习语"
 cover: path
 coverAlt: "商务英语习语与跨国职场沟通表达指南图解"
-publishAt: 2026-12-17T08:50:00+08:00
+publishAt: 2027-01-10T19:04:00+08:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

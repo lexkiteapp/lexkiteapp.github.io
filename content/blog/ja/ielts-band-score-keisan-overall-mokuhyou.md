@@ -9,7 +9,7 @@ tags: [ielts, band-score, scoring, strategy]
 keyword: "ielts バンドスコア 計算"
 cover: mock
 coverAlt: "LexkiteのIELTS模試の画面。リスニング・リーディング・ライティング・スピーキングの4技能と過去の受験履歴"
-publishAt: 2027-01-15T21:28:00+09:00
+publishAt: 2027-04-09T19:59:00+09:00
 factChecked: 2026-11-16
 author: Lexkite
 status: ready

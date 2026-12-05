@@ -9,7 +9,7 @@ tags: [business-proposal, business-english, technical-writing, executive-summary
 keyword: "ingilizce iş teklifi nasıl yazılır"
 cover: path
 coverAlt: "Mühendisler ve proje yöneticileri toplantı odasında açık deniz rüzgar türbini projesi için hazırlanan İngilizce iş teklifini inceliyor"
-publishAt: 2026-12-11T21:35:00+03:00
+publishAt: 2026-12-25T07:21:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

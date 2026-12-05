@@ -9,7 +9,7 @@ tags: [toeic, part-7, reading, time-management]
 keyword: "toeic part 7"
 cover: toeic
 coverAlt: "Lexkite का TOEIC पेज: मॉक टेस्ट, Part के अनुसार अभ्यास और TSL शब्दावली"
-publishAt: 2027-01-04T08:57:00+05:30
+publishAt: 2027-03-07T07:09:00+05:30
 factChecked: 2026-11-05
 author: Lexkite
 status: ready

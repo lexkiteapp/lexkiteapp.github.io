@@ -12,7 +12,7 @@ coverAlt: "واجهة التحضير لاختبار توفل على ليكسكا
 qualityScore: 91
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2026-12-27T19:01:00+03:00
+publishAt: 2027-02-11T09:50:00+03:00
 status: ready
 quiz: [
   {

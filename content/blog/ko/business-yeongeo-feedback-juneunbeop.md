@@ -9,7 +9,7 @@ tags: [feedback, business-yeongeo, leadership, speaking]
 keyword: "비즈니스 영어 피드백"
 cover: path
 coverAlt: "Lexkite 비즈니스 영어 직장 내 건설적 피드백과 소통 능력 강화 학습 경로"
-publishAt: 2026-12-13T19:03:00+09:00
+publishAt: 2026-12-29T19:53:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

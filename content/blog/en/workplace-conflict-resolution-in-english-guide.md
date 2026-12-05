@@ -9,7 +9,7 @@ tags: [conflict-resolution, business-english, communication, speaking]
 keyword: "workplace conflict resolution in english"
 cover: path
 coverAlt: "Lexkite comprehensive guide to workplace conflict resolution in English with collaborative negotiation strategies"
-publishAt: 2027-01-15T12:23:00+05:30
+publishAt: 2027-02-25T19:36:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

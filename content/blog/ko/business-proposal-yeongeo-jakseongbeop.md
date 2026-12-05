@@ -9,7 +9,7 @@ tags: [business-proposal, business-english, technical-writing, executive-summary
 keyword: "영어 사업 제안서 작성법"
 cover: path
 coverAlt: "글로벌 디스플레이 제조 엔지니어링 팀이 회의실에서 첨단 결함 검사 솔루션의 영문 사업 제안서를 검토하는 모습"
-publishAt: 2026-12-12T08:24:00+09:00
+publishAt: 2026-12-26T07:21:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

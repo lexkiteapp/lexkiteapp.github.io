@@ -9,7 +9,7 @@ tags: [grammar, collocations, vocabulary, verbs, b1]
 keyword: "ความแตกต่างระหว่าง make กับ do"
 cover: dict
 coverAlt: "หน้าพจนานุกรมใน Lexkite แสดงคำเดียว พร้อมการออกเสียง ความหมาย ประโยคตัวอย่าง คำเหมือน และ collocation"
-publishAt: 2026-12-24T21:33:00+07:00
+publishAt: 2027-02-02T19:17:00+07:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 91

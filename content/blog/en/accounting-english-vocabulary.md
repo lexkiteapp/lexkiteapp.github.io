@@ -9,7 +9,7 @@ tags: [accounting, finance, vocabulary]
 keyword: "accounting english vocabulary"
 cover: dict
 coverAlt: "Lexkite English dictionary entry with UK and US pronunciation, meaning, example sentences and collocations"
-publishAt: 2027-03-23T08:39:00+05:30
+publishAt: 2027-07-07T12:06:00+05:30
 factChecked: 2026-12-03
 qualityScore: 93
 author: Lexkite

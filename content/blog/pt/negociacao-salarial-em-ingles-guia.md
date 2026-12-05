@@ -9,7 +9,7 @@ tags: [salary-negotiation, business-english, workplace-communication, speaking]
 keyword: "negociação salarial em inglês"
 cover: path
 coverAlt: "Especialista em segurança cibernética e diretora de recursos humanos em negociação salarial em inglês"
-publishAt: 2026-12-29T19:07:00-03:00
+publishAt: 2027-02-17T08:15:00-03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -9,7 +9,7 @@ tags: [star-method, interview-skills, business-english, speaking]
 keyword: "تقنية star في المقابلات بالإنجليزية"
 cover: path
 coverAlt: "مرشح مهني يجيب بثقة على الأسئلة السلوكية باستخدام تقنية STAR أمام لجنة توظيف دولية"
-publishAt: 2026-12-19T09:19:00+03:00
+publishAt: 2027-01-18T19:10:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

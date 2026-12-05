@@ -241,6 +241,7 @@ UI.recognize = (target, acc, cb) => { setTimeout(() => cb.result({ heard: target
 Core.Cards.update = async c => { updates.push(JSON.parse(JSON.stringify(c))); };
 App.addWord = async e => { added.push(e.word); App.state.cards[Core.keyOf(e.word)] = { word: e.word, vi: e.vi, srs: Core.SRS.newState() }; };
 App.reward = async d => { rewards.push(d); };
+const logs = []; Core.Stats.logReview = async n => { logs.push(n); const d = { ...((App.state.stats || {}).days || {}) }; d[Core.todayKey()] = (d[Core.todayKey()] || 0) + 1; return { ...(App.state.stats || {}), days: d }; };
 const $ = s => w.document.querySelector(s);
 const st = () => App.lessonState();
 
@@ -471,7 +472,7 @@ App.state.cards = {
   afraid: { word: 'afraid', pos: 'adjective', vi: 'sợ', ex: "She's afraid of the dark.", contexts: [], srs: { ef: 2.5, interval: 3, reps: 2, lapses: 0, due: now - 864e5, last: now - 4 * 864e5, step: 0, S: 3, D: 5 } },
 };
 w.location.hash = '#/lesson/go';
-await App.routes.lesson('go'); await tick(60);
+const u0 = updates.length, l0 = logs.length; await App.routes.lesson('go'); await tick(60);
 const target = st().sess.cur.word;
 await solve(false); $('#lsnNext').click(); await tick();
 // tắt nói giữa bài → bài nói còn lại đổi dạng
@@ -484,6 +485,9 @@ await tick(60);
 const up = updates.find(c => c.word === target);
 ok(up && up.srs.lapses === 1 && up.srs.reps === 0, `thật: từ sai (${target}) → FSRS Quên, vào hàng ôn`);
 ok(rewards.length === 1 && rewards[0].quizzes === 1, 'thật: ghi XP 1 lần');
+{ const lu = updates.slice(u0), ws = new Set(lu.map(c => c.word)), nl = logs.length - l0;
+  ok(nl > 0 && nl === lu.length && nl === ws.size && logs.every(x => x === false) && (App.state.stats.days[Core.todayKey()] || 0) >= nl, `thật: mỗi từ chấm = đúng 1 lượt ôn (${nl} lượt = ${ws.size} từ khác nhau, từ sai làm lại trong bài không đếm đôi; không tính là từ mới)`);
+  ok(lu.every(c => c.srs && c.srs.last >= now - 6e4 && c.srs.due > 0), 'thật: mỗi từ được tính lượt đều vào lịch ôn FSRS (srs.last = lúc học, có hạn ôn)'); }
 ok(!consoleErr.length, '0 lỗi console' + (consoleErr.length ? ': ' + consoleErr.slice(0, 3).join(' | ') : ''));
 w.localStorage.removeItem('lk.lsn.off');
 

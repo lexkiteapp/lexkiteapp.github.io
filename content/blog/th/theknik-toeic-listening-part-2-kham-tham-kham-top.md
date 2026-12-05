@@ -12,7 +12,7 @@ coverAlt: "หน้าจอฝึกทำข้อสอบ TOEIC ใน Lexk
 qualityScore: 90
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-02T12:11:00+07:00
+publishAt: 2027-03-01T19:28:00+07:00
 status: ready
 quiz: [
   {

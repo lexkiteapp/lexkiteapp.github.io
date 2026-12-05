@@ -9,7 +9,7 @@ tags: [rapport, business-english, redaction, travail]
 keyword: "rédiger un rapport en anglais"
 cover: path
 coverAlt: "Guide pour rédiger un rapport en anglais professionnel et structure d'entreprise"
-publishAt: 2026-12-19T07:57:00+01:00
+publishAt: 2027-01-18T19:10:00+01:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

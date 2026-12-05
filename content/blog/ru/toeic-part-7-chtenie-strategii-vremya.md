@@ -9,7 +9,7 @@ tags: [toeic, part-7, reading, time-management]
 keyword: "toeic part 7"
 cover: path
 coverAlt: "Студент готовится к секции чтения TOEIC Part 7 с секундомером и методикой сканирования"
-publishAt: 2026-12-19T20:10:00+03:00
+publishAt: 2027-01-18T19:10:00+03:00
 factChecked: 2026-11-03
 author: Lexkite
 status: ready

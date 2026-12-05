@@ -42,7 +42,7 @@ quiz: [
     explain: "Play ends in a vowel sound, which is voiced, so -ed sounds like /d/. Worked and kissed take /t/; visited takes /ɪd/."
   }
 ]
-publishAt: 2026-12-06T12:39:00+05:30
+publishAt: 2026-12-07T09:33:00+05:30
 ---
 **Ed pronunciation** trips up learners at every level: *walked* is not "walk-ed", and *played* does not have two syllables. In fact, the regular past tense ending *-ed* has three possible sounds, /t/, /d/ and /ɪd/, and which one you use depends on the last *sound* of the verb, not its spelling. Learn the two-question rule below and you will pronounce thousands of regular verbs correctly without memorising them one by one.
 

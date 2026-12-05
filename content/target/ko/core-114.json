@@ -1,0 +1,508 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "꼭꼭",
+   "pos": "adv",
+   "pron": "꼭꼭",
+   "romaja": "kkokkkok",
+   "topik": 3,
+   "ipa": "k͈ok̚k͈ok̚",
+   "gl": {
+    "vi": "thật chặt",
+    "en": "tightly, firmly",
+    "es": "firmemente",
+    "pt": "firmemente",
+    "fr": "fermement",
+    "de": "fest",
+    "id": "dengan kuat",
+    "th": "แน่น ๆ",
+    "zh": "紧紧",
+    "ja": "しっかり",
+    "ko": "꼭꼭",
+    "hi": "मजबूती से",
+    "ar": "بقوة",
+    "ru": "крепко",
+    "tr": "sıkıca"
+   },
+   "ex": {
+    "ko": "꼭꼭 잡아요.",
+    "en": "Hold it tightly."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review",
+    "spot": true
+   },
+   "rank": 34208
+  },
+  {
+   "word": "소화기",
+   "pos": "n",
+   "pron": "소화기",
+   "romaja": "sohwagi",
+   "topik": 4,
+   "hanja": "消火器",
+   "ipa": "sohwaɡi",
+   "gl": {
+    "vi": "bình chữa cháy",
+    "en": "fire extinguisher",
+    "es": "extintor",
+    "pt": "extintor",
+    "fr": "extincteur",
+    "de": "Feuerlöscher",
+    "id": "alat pemadam api",
+    "th": "ถังดับเพลิง",
+    "zh": "灭火器",
+    "ja": "消火器",
+    "ko": "소화기",
+    "hi": "अग्निशामक",
+    "ar": "طفاية حريق",
+    "ru": "огнетушитель",
+    "tr": "yangın söndürücü"
+   },
+   "ex": {
+    "ko": "소화기를 사용하세요.",
+    "en": "Please use the fire extinguisher."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review",
+    "spot": true
+   },
+   "rank": 35752
+  },
+  {
+   "word": "모자라다",
+   "pos": "v",
+   "pron": "모자라다",
+   "romaja": "mojarada",
+   "topik": 3,
+   "conj": "reg",
+   "ipa": "modʑaɾada",
+   "gl": {
+    "vi": "thiếu, không đủ",
+    "en": "to be short, not enough",
+    "es": "faltar",
+    "pt": "faltar",
+    "fr": "manquer",
+    "de": "fehlen",
+    "id": "kurang",
+    "th": "ขาด",
+    "zh": "不足",
+    "ja": "不足する",
+    "ko": "모자라다",
+    "hi": "कम पड़ना",
+    "ar": "ينقص",
+    "ru": "не хватать",
+    "tr": "yetmemek"
+   },
+   "ex": {
+    "ko": "시간이 모자라요.",
+    "en": "There isn't enough time."
+   },
+   "exForm": "모자라요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 41155
+  },
+  {
+   "word": "바둑",
+   "pos": "n",
+   "pron": "바둑",
+   "romaja": "baduk",
+   "topik": 3,
+   "ipa": "paduk̚",
+   "gl": {
+    "vi": "cờ vây",
+    "en": "go (board game)",
+    "es": "go (juego de mesa)",
+    "pt": "go (jogo de tabuleiro)",
+    "fr": "jeu de go",
+    "de": "Go (Brettspiel)",
+    "id": "permainan go",
+    "th": "หมากล้อม",
+    "zh": "围棋",
+    "ja": "囲碁",
+    "ko": "바둑",
+    "hi": "गो (बोर्ड खेल)",
+    "ar": "لعبة غو",
+    "ru": "го (настольная игра)",
+    "tr": "go oyunu"
+   },
+   "ex": {
+    "ko": "바둑을 배워요.",
+    "en": "I'm learning to play go."
+   },
+   "exForm": "바둑을",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 41279
+  },
+  {
+   "word": "가정방문",
+   "pos": "n",
+   "pron": "가정방문",
+   "romaja": "gajeongbangmun",
+   "topik": 5,
+   "hanja": "家庭訪問",
+   "ipa": "kadʑʌŋbaŋmun",
+   "gl": {
+    "vi": "đến thăm nhà",
+    "en": "home visit",
+    "es": "visita a domicilio",
+    "pt": "visita domiciliar",
+    "fr": "visite à domicile",
+    "de": "Hausbesuch",
+    "id": "kunjungan rumah",
+    "th": "เยี่ยมบ้าน",
+    "zh": "家访",
+    "ja": "家庭訪問",
+    "ko": "가정방문",
+    "hi": "घर का दौरा",
+    "ar": "زيارة منزلية",
+    "ru": "домашний визит",
+    "tr": "ev ziyareti"
+   },
+   "ex": {
+    "ko": "선생님이 가정방문을 오셨어요.",
+    "en": "The teacher came for a home visit."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 42819,
+   "exForm": "가정방문을"
+  },
+  {
+   "word": "담낭",
+   "pos": "n",
+   "pron": "담낭",
+   "romaja": "damnang",
+   "topik": 6,
+   "hanja": "膽囊",
+   "ipa": "tamnaŋ",
+   "gl": {
+    "en": "gallbladder",
+    "es": "vesícula biliar",
+    "pt": "vesícula biliar",
+    "fr": "vésicule biliaire",
+    "de": "Gallenblase",
+    "id": "kantong empedu",
+    "th": "ถุงน้ำดี",
+    "zh": "胆囊",
+    "ja": "胆嚢",
+    "ko": "담낭",
+    "hi": "पित्ताशय",
+    "ar": "المرارة",
+    "ru": "желчный пузырь",
+    "tr": "safra kesesi",
+    "vi": "bàng mật"
+   },
+   "ex": {
+    "ko": "담낭에 문제가 있어요.",
+    "en": "There is a problem with the gallbladder."
+   },
+   "rank": 46846,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   }
+  },
+  {
+   "word": "광부",
+   "pos": "n",
+   "pron": "광부",
+   "romaja": "gwangbu",
+   "topik": 4,
+   "hanja": "鑛夫",
+   "ipa": "kwaŋbu",
+   "gl": {
+    "en": "miner",
+    "es": "minero",
+    "pt": "minerador",
+    "fr": "mineur",
+    "de": "Bergarbeiter",
+    "vi": "thợ mỏ",
+    "id": "penambang",
+    "th": "คนขุดแร่",
+    "zh": "矿工",
+    "ja": "鉱夫",
+    "ko": "광부",
+    "hi": "खनिक",
+    "ar": "عامل منجم",
+    "ru": "шахтёр",
+    "tr": "madenci"
+   },
+   "ex": {
+    "ko": "광부들이 열심히 일해요.",
+    "en": "The miners work hard."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 47664
+  },
+  {
+   "word": "은신처",
+   "pos": "n",
+   "pron": "은신처",
+   "romaja": "eunsincheo",
+   "topik": 6,
+   "hanja": "隱身處",
+   "ipa": "ɯnɕintɕʰʌ",
+   "gl": {
+    "en": "hideout",
+    "es": "escondite",
+    "fr": "cachette",
+    "de": "Versteck",
+    "vi": "nơi ẩn náu",
+    "pt": "esconderijo",
+    "id": "tempat persembunyian",
+    "th": "ที่หลบซ่อน",
+    "zh": "藏身处",
+    "ja": "隠れ家",
+    "ko": "은신처",
+    "hi": "छिपने की जगह",
+    "ar": "مخبأ",
+    "ru": "убежище",
+    "tr": "saklanma yeri"
+   },
+   "ex": {
+    "ko": "그는 은신처에 숨었어요.",
+    "en": "He hid in a hideout."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 47903
+  },
+  {
+   "word": "율법",
+   "pos": "n",
+   "pron": "율뻡",
+   "romaja": "yulbeop",
+   "topik": 6,
+   "hanja": "律法",
+   "ipa": "julp͈ʌp̚",
+   "gl": {
+    "ko": "율법",
+    "en": "religious law",
+    "es": "ley religiosa",
+    "pt": "lei religiosa",
+    "fr": "loi religieuse",
+    "de": "religiöses Gesetz",
+    "id": "hukum agama",
+    "th": "ธรรมบัญญัติ",
+    "zh": "律法",
+    "ja": "律法",
+    "hi": "धार्मिक विधान",
+    "ar": "الشريعة",
+    "ru": "религиозный закон",
+    "tr": "dini yasa",
+    "vi": "luật pháp (tôn giáo)"
+   },
+   "ex": {
+    "ko": "성경에서는 율법을 따르는 것이 중요해요.",
+    "en": "In the Bible, it is important to follow the law."
+   },
+   "exForm": "율법을",
+   "rank": 49934,
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "pronX": {
+    "tense": [
+     1
+    ]
+   }
+  },
+  {
+   "word": "짖다",
+   "pos": "v",
+   "pron": "짇따",
+   "romaja": "jitda",
+   "topik": 4,
+   "conj": "reg",
+   "ipa": "tɕit̚t͈a",
+   "gl": {
+    "vi": "sủa",
+    "en": "to bark",
+    "es": "ladrar",
+    "pt": "latir",
+    "fr": "aboyer",
+    "de": "bellen",
+    "id": "menggonggong",
+    "th": "เห่า",
+    "zh": "吠叫",
+    "ja": "吠える",
+    "ko": "짖다",
+    "hi": "भौंकना",
+    "ar": "ينبح",
+    "ru": "лаять",
+    "tr": "havlamak"
+   },
+   "ex": {
+    "ko": "개가 크게 짖어요.",
+    "en": "The dog barks loudly."
+   },
+   "exForm": "짖어요",
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 51222
+  },
+  {
+   "word": "대왕",
+   "pos": "n",
+   "pron": "대왕",
+   "romaja": "daewang",
+   "topik": 3,
+   "hanja": "大王",
+   "ipa": "tɛwaŋ",
+   "gl": {
+    "vi": "vua vĩ đại",
+    "en": "great king; the Great",
+    "es": "gran rey",
+    "pt": "grande rei",
+    "fr": "grand roi",
+    "de": "großer König",
+    "id": "raja besar",
+    "th": "กษัตริย์ใหญ่",
+    "zh": "大王",
+    "ja": "大王",
+    "ko": "대왕",
+    "hi": "महान राजा",
+    "ar": "الملك العظيم",
+    "ru": "великий король",
+    "tr": "büyük kral"
+   },
+   "ex": {
+    "ko": "세종 대왕은 한글을 만들었어요.",
+    "en": "King Sejong the Great created Hangul."
+   },
+   "qa": {
+    "gen": "openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review"
+   },
+   "rank": 53434,
+   "exForm": "대왕은"
+  }
+ ]
+}

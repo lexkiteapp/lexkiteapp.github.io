@@ -13,7 +13,7 @@ coverArt: {mood: cheer, icon: mic}
 diagrams: [
   {id: d1, type: compare, title: "Câu dịch từ tiếng Việt và câu tự nhiên", cols: ["Câu dịch thẳng", "Câu người bản xứ hay nói"], rows: [["Give me one iced tea.", "Could I have an iced tea, please?"], ["I don't understand what you say.", "Sorry, I didn't quite catch that."], ["Please wait me.", "Could you give me a minute?"], ["I think you are not right.", "I'm not sure I agree with that."]]}
 ]
-publishAt: 2027-01-01T07:37:00+07:00
+publishAt: 2027-02-24T21:06:00+07:00
 factChecked: 2026-10-24
 author: Lexkite
 status: ready

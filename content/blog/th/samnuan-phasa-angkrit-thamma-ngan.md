@@ -9,7 +9,7 @@ tags: [samnuan, business-english, thamma-ngan, kham-sap]
 keyword: "สำนวนภาษาอังกฤษ ทำงาน"
 cover: path
 coverAlt: "ภาพอินโฟกราฟิกสำนวนภาษาอังกฤษ ทำงาน และการสื่อสารในองค์กรธุรกิจ"
-publishAt: 2026-12-14T20:10:00+07:00
+publishAt: 2027-01-03T07:18:00+07:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

@@ -12,7 +12,7 @@ coverAlt: "Interfaz de preparación para el examen TOEIC en Lexkite con simulacr
 qualityScore: 90
 factChecked: 2026-11-05
 author: Lexkite
-publishAt: 2027-01-08T08:24:00-06:00
+publishAt: 2027-03-19T20:08:00-06:00
 status: ready
 quiz: [
   {

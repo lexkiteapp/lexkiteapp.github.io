@@ -9,7 +9,7 @@ tags: [salary-negotiation, business-english, workplace-communication, speaking]
 keyword: "التفاوض على الراتب بالإنجليزية"
 cover: path
 coverAlt: "مهندس سلامة عمليات بتروكيماوية ومدير موارد بشرية يناقشان شروط العرض الوظيفي باللغة الإنجليزية"
-publishAt: 2026-12-08T09:01:00+03:00
+publishAt: 2026-12-16T19:20:00+03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

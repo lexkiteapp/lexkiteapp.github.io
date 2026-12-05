@@ -9,7 +9,7 @@ tags: [conflict-resolution, business-eigo, workplace-communication, speaking]
 keyword: "ビジネス英語の対立解消フレーズ"
 cover: path
 coverAlt: "Lexkite ゲーム開発の多国籍チームが対話するビジネス英語の対立解消フレーズと意見衝突の調停"
-publishAt: 2026-12-29T12:48:00+09:00
+publishAt: 2027-02-17T08:15:00+09:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

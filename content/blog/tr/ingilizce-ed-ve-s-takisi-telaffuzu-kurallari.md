@@ -9,7 +9,7 @@ tags: [telaffuz, phonetics, grammar, ipa]
 keyword: "ingilizce ed ve s ekleri telaffuzu"
 cover: dict
 coverAlt: "Lexkite sözlükte resilient kelimesinin UK ve US fonetik yazımı ve dinleme düğmesi"
-publishAt: 2026-12-24T20:57:00+03:00
+publishAt: 2027-02-02T19:17:00+03:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 90

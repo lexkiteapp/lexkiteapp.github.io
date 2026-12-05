@@ -9,7 +9,7 @@ tags: [travel, speaking, tourism, phrases]
 keyword: "出国遇到麻烦英语怎么说"
 cover: practice-learn
 coverAlt: "Lexkite 智能学习页面：短语的释义、英文定义、例句、记忆提示与常见错误"
-publishAt: 2026-12-25T20:53:00+08:00
+publishAt: 2027-02-03T19:17:00+08:00
 factChecked: 2026-11-11
 author: Lexkite
 qualityScore: 91

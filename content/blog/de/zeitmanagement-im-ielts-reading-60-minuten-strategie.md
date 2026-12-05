@@ -59,7 +59,7 @@ quiz: [
     explain: "IELTS Reading gibt einen Punkt für jede richtige Antwort und zieht für falsche nichts ab. Ein leeres Feld kann Ihnen deshalb nur schaden."
   }
 ]
-publishAt: 2027-01-06T08:14:00+01:00
+publishAt: 2027-03-13T07:25:00+01:00
 ---
 
 Wer in IELTS Reading Band 7,0 oder höher anstrebt, braucht neben Lesekönnen vor allem **Zeitmanagement im IELTS Reading**. Im Gegensatz zum Hörverstehen (*Listening*), bei dem das Tempo der Audioaufnahmen den Ablauf minutiös vorgibt, sind Sie im Lesetest ganz auf sich allein gestellt: Sie müssen innerhalb von exakt 60 Minuten drei Abschnitte bearbeiten und 40 Fragen beantworten. Im Academic-Teil sind das drei lange Texte mit insgesamt etwa 2.150 bis 2.750 Wörtern; im General Training sind es mehrere kürzere Texte und ein langer Text mit zusammen 2.150 bis 2.375 Wörtern (Cambridge). Das 15-20-25-Budget unten ist auf den Academic-Teil ausgerichtet.

@@ -9,7 +9,7 @@ tags: [star-method, interview-skills, business-english, speaking]
 keyword: "método star en entrevistas en inglés"
 cover: path
 coverAlt: "Candidato profesional respondiendo con seguridad preguntas de comportamiento mediante el método STAR ante un panel internacional"
-publishAt: 2026-12-19T12:23:00-06:00
+publishAt: 2027-01-18T19:10:00-06:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

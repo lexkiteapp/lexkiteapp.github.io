@@ -9,7 +9,7 @@ tags: [conflict-resolution, business-english, workplace-communication, speaking]
 keyword: "resolução de conflitos em inglês no trabalho"
 cover: path
 coverAlt: "Lexkite Guia executivo de resolução de conflitos em inglês no trabalho e mediação colaborativa"
-publishAt: 2026-12-31T20:47:00-03:00
+publishAt: 2027-02-23T21:06:00-03:00
 factChecked: 2026-11-02
 author: Lexkite
 status: ready

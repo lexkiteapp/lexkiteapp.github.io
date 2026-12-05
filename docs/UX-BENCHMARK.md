@@ -16,7 +16,7 @@ _Tự sinh từ `content/pipeline/WORLD.md` (2026-12-05)._
 | 3 | Cá nhân hoá: SRS theo người (FSRS) + lỗi theo tiếng mẹ đẻ | 60 → 100 | 5 | 3 | 66.7 | ✓ FSRS theo người · lỗi L1 3/15 ngôn ngữ (≥100 mục) |
 | 4 | Tới câu đúng đầu tiên từ màn đầu (giây máy, số chạm) | 77.8 → 100 | 5 | 2 | 55.5 | 5.9 s · 9 chạm (probe 2026-12-05) |
 | 5 | Màn theo Lexkite Kit/Stitch (stitch-coverage) | 40.8 → 100 | 3 | 4 | 44.4 | 29 Stitch / 71 màn (ref 33, tay 0) |
-| 6 | Cổng QA máy xanh trên main (visual-qa, new-ui-qa, mobile-qa, journey-e2e, npm test) | 77.8 → 100 | 4 | 2 | 44.4 | ✓npm-test ✓visual-qa ∅new-ui-qa ✗mobile-qa ✓journey-e2e ✓stitch-quality-qc ✓ext-e2e ✓native-auth-e2e ✓qa-bot · mobile-qa LCP 2413 ms, CLS 0.0025, INP 176 ms |
+| 6 | Cổng QA máy xanh trên main (visual-qa, new-ui-qa, mobile-qa, journey-e2e, npm test) | 77.8 → 100 | 4 | 2 | 44.4 | ✓npm-test ✓visual-qa ∅new-ui-qa ✓mobile-qa ✓journey-e2e ✓stitch-quality-qc ✓ext-e2e ✓native-auth-e2e ∅qa-bot · mobile-qa LCP 2417 ms, CLS 0.0022, INP 96 ms |
 | 7 | Luyện thi thật IELTS · TOEIC · TOEFL · Cambridge (đề chạy được, mục tiêu 10/kỳ) | 77.5 → 100 | 5 | 4 | 28.1 | IELTS 10 · TOEIC 10 · TOEFL 11 · Cambridge 1 đề (đích 10/kỳ) |
 | 8 | Truy cập (Lighthouse accessibility trang chủ + app) | 99 → 100 | 3 | 1 | 3 | Lighthouse trang chủ + /app/ (axe/a11y tĩnh chạy trong npm test) |
 | 9 | Độ phủ nội dung (content:score) | 87.8 → 90 | 5 | 4 | 2.8 | content/pipeline/SCORE.md |

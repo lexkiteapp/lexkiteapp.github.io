@@ -1,0 +1,145 @@
+{
+ "v": 1,
+ "tl": "ko",
+ "variant": "ko-KR",
+ "status": "reviewed",
+ "source": {
+  "name": "Wiktionary (ko) – 부록:자주 쓰이는 한국어 낱말 5800 (국립국어원 한국어 학습용 어휘) + FrequencyWords ko_full",
+  "url": "https://ko.wiktionary.org/w/index.php?title=%EB%B6%80%EB%A1%9D%3A%EC%9E%90%EC%A3%BC_%EC%93%B0%EC%9D%B4%EB%8A%94_%ED%95%9C%EA%B5%AD%EC%96%B4_%EB%82%B1%EB%A7%90_5800&action=raw",
+  "license": "CC BY-SA 4.0 (Wiktionary) – chỉ dùng danh sách/thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "동화책",
+   "pos": "n",
+   "pron": "동화책",
+   "romaja": "donghwachaek",
+   "topik": 2,
+   "hanja": "童話冊",
+   "ipa": "toŋhwatɕʰɛk̚",
+   "gl": {
+    "vi": "sách truyện thiếu nhi",
+    "en": "children's storybook",
+    "es": "libro infantil",
+    "pt": "livro infantil",
+    "fr": "livre pour enfants",
+    "de": "Kinderbuch",
+    "id": "buku cerita anak",
+    "th": "หนังสือเด็ก",
+    "zh": "童话书",
+    "ja": "童話の本",
+    "ko": "동화책",
+    "hi": "बच्चों की किताब",
+    "ar": "كتاب أطفال",
+    "ru": "детская книга",
+    "tr": "çocuk kitabı"
+   },
+   "ex": {
+    "ko": "동화책을 읽어요.",
+    "en": "I read a children's book."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "review",
+    "spot": true
+   },
+   "rank": 4810
+  },
+  {
+   "word": "반말",
+   "pos": "n",
+   "pron": "반말",
+   "romaja": "banmal",
+   "topik": 3,
+   "ipa": "panmal",
+   "gl": {
+    "vi": "cách nói thân mật",
+    "en": "informal speech",
+    "es": "habla informal",
+    "pt": "fala informal",
+    "fr": "parole informelle",
+    "de": "Umgangssprache",
+    "id": "bahasa tidak formal",
+    "th": "ภาษาพูดไม่เป็นทางการ",
+    "zh": "非敬语",
+    "ja": "タメ口",
+    "ko": "반말",
+    "hi": "अनौपचारिक भाषा",
+    "ar": "لغة غير رسمية",
+    "ru": "неформальная речь",
+    "tr": "samimi konuşma"
+   },
+   "ex": {
+    "ko": "친구와 반말로 얘기해요.",
+    "en": "I talk informally with my friend."
+   },
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true,
+    "fixed": "review"
+   },
+   "rank": 5295
+  },
+  {
+   "word": "토스트",
+   "pos": "n",
+   "pron": "토스트",
+   "romaja": "toseuteu",
+   "topik": 2,
+   "ipa": "tʰosɯtʰɯ",
+   "gl": {
+    "vi": "bánh mì nướng",
+    "en": "toast",
+    "es": "tostada",
+    "pt": "torrada",
+    "fr": "toast",
+    "de": "Toast",
+    "id": "roti panggang",
+    "th": "ขนมปังปิ้ง",
+    "zh": "烤面包",
+    "ja": "トースト",
+    "ko": "토스트",
+    "hi": "टोस्ट",
+    "ar": "توست",
+    "ru": "тост",
+    "tr": "tost"
+   },
+   "ex": {
+    "ko": "아침에 토스트를 먹어요.",
+    "en": "I eat toast in the morning."
+   },
+   "rank": 20929,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "qwen/qwen3.8-27b",
+     "gemini-3.8-flash"
+    ],
+    "bt": "qwen/qwen3.8-27b",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  }
+ ]
+}

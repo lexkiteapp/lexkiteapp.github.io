@@ -14,7 +14,7 @@ factChecked: 2026-11-03
 author: Lexkite
 status: ready
 coverArt: {mood: cheer, icon: pen}
-publishAt: 2027-02-02T12:43:00+07:00
+publishAt: 2027-05-31T19:53:00+07:00
 quiz: [
   {
     q: "Từ viết tắt EOD thường có ý nghĩa gì trong hạn chót bàn giao công việc?",

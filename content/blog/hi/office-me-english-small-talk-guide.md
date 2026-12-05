@@ -9,7 +9,7 @@ tags: [small-talk, business-english, speaking, office-skills]
 keyword: "office me english small talk"
 cover: path
 coverAlt: "Office me English small talk aur casual conversation phrases ki infographic"
-publishAt: 2026-12-18T20:34:00+05:30
+publishAt: 2027-01-15T12:50:00+05:30
 factChecked: 2026-11-02
 author: Lexkite
 status: ready
