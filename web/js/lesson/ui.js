@@ -773,7 +773,7 @@
         try {
           if (r.add) { const e = r.entry; await App.addWord({ word: e.word, pos: e.pos, ipa: e.ipa, ipaUS: e.ipaUS, vi: e.vi, def: e.def, ex: e.ex, sentences: e.sentences }, null, { silent: true }); added++; }
           const k = Core.keyOf(r.word), c = state.cards[k];
-          if (c) { c.srs = Core.SRS.review(c.srs, r.grade); await Core.Cards.update(c); state.cards[k] = c; }
+          if (c) { c.srs = Core.SRS.review(c.srs, r.grade); await Core.Cards.update(c); state.cards[k] = c; state.stats = await Core.Stats.logReview(false); } // mỗi từ chấm = 1 lượt ôn → vòng mục tiêu ngày/giờ học thói quen tính cả bài học (như trò chơi/thẻ)
         } catch (e) { /* một thẻ lỗi không làm hỏng màn kết */ }
       }
       try { await App.reward({ quizzes: 1, spoken: L.spoken, perfect: s.wrong.size ? 0 : 1, xp }); } catch (e) { /* bỏ qua */ }

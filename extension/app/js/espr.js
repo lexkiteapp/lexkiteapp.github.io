@@ -202,6 +202,7 @@
     try { if (oc.day && sessionStorage.getItem('lk.' + ot + '.dayctx')) App.need(oc.day).then(() => App.esDayMark('gp', ot)); } catch (e) { /* bỏ qua */ } // lộ trình ngày TBN: bài ngữ pháp/phát âm xong → đánh dấu bước (cpack/es-app/day-ui.js)
     const n = o.n, acc = Math.round(o.ok / n * 100), xp = Game.xpFor('set', { right: o.ok, total: n });
     try { await App.reward({ quizzes: 1, perfect: o.ok === n ? 1 : 0, xp }); } catch (e) { /* bỏ qua */ }
+    try { for (let i = 0; i < n; i++) App.state.stats = await Core.Stats.logReview(false); } catch (e) { /* bỏ qua */ } // mỗi câu = 1 lượt → mục tiêu ngày tính cả bài ngữ pháp/phát âm đích (như bài học EN)
     const run = App.streak ? App.streak() : 0;
     const d = { close: '#/practice', mapL: t('Làm lại'), title: o.title || oc.title, chip: o.chip, acc: acc + '%', xpL: '+' + xp + ' XP', combo: String(o.best), first: o.first + '/' + n, mins: '', nwords: '', streakT: t('Chuỗi hiện tại') + ': ' + run, weekN: '', streak: String(run),
       off1: Math.round(201.06 * (1 - acc / 100) * 100) / 100, off2: Math.round(144.51 * (1 - o.first / Math.max(1, n)) * 100) / 100,
