@@ -958,6 +958,8 @@
 "Đã thêm {n} từ tiếng Hàn vào Sổ từ":"{n} kata bahasa Korea ditambahkan ke daftar katamu",
 "Đã thêm {n} từ tiếng Nhật vào Sổ từ":"{n} kata bahasa Jepang ditambahkan ke daftar katamu",
 "Đã thêm {n} từ tiếng Pháp vào Sổ từ":"{n} kata bahasa Prancis ditambahkan ke daftar katamu",
+"Đã thêm {n} từ tiếng Phần Lan vào Sổ từ":"{n} kata bahasa Finlandia ditambahkan ke daftar katamu",
+"Đã thêm {n} từ tiếng Trung vào Sổ từ":"{n} kata bahasa Mandarin ditambahkan ke daftar katamu",
 "Đã thêm {n} từ tiếng Tây Ban Nha vào Sổ từ":"{n} kata bahasa Spanyol ditambahkan ke daftar katamu",
 "Đã thêm {n} từ tiếng Đức vào Sổ từ":"{n} kata bahasa Jerman ditambahkan ke daftar katamu",
 "Đã tạo bộ “{d}” với {n} thẻ":"Membuat dek “{d}” dengan kartu {n}.",
