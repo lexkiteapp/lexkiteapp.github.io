@@ -53,6 +53,7 @@
   League.renderHomeCard = async function (el) {
     if (!el) return;
     el.innerHTML = `<div class="card league-home-card"><div class="skel skel-l"></div></div>`;
+    if (!window.Sync) await App.need('sync').catch(() => {}); // sync.js ngoài khung app (docs/specs/byte-diet.md)
     if (window.Sync && window.Sync.authed) await window.Sync.authed();
     if (!el.isConnected) return;
     // Thẻ hạng ở trang chủ: lưới [biểu tượng | chữ | nút] – chữ tự xuống dòng, hẹp (<440 px khung) thì nút xuống hàng riêng; không còn .row.nowrap tràn đè thẻ bên cạnh (owner 28/10)
@@ -196,6 +197,7 @@
     const body = $('#leagueBody');
     const meta = $('#leagueHeaderMeta');
 
+    if (!window.Sync) await App.need('sync').catch(() => {}); // sync.js ngoài khung app (docs/specs/byte-diet.md)
     if (window.Sync && window.Sync.authed) await w(window.Sync.authed()); // phiên đã nhớ: chờ Firebase, không hiện nhầm “Đăng nhập”
     // Trường hợp 1: Chưa đăng nhập
     if (!window.Sync || !window.Sync.user) {
@@ -230,8 +232,8 @@
           </button>
         </div>`;
       const btn = $('#leagueSignInBtn');
-      if (btn && window.Sync.can === false) btn.outerHTML = `<p class="muted">${t('Đăng nhập và đồng bộ có trên bản web {link}.', { link: '<a href="https://lexkite.com/app/" target="_blank" rel="noopener">lexkite.com</a>' })}</p>`; // app gốc chưa cấu hình đăng nhập
-      else if (btn) btn.onclick = () => window.Sync.signIn();
+      if (btn && window.Sync && window.Sync.can === false) btn.outerHTML = `<p class="muted">${t('Đăng nhập và đồng bộ có trên bản web {link}.', { link: '<a href="https://lexkite.com/app/" target="_blank" rel="noopener">lexkite.com</a>' })}</p>`; // app gốc chưa cấu hình đăng nhập
+      else if (btn) btn.onclick = async () => { if (!window.Sync) await App.need('sync').catch(() => {}); if (window.Sync) window.Sync.signIn(); };
       return;
     }
 
