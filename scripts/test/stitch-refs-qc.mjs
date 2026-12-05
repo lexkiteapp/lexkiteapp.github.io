@@ -12,6 +12,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import { chromium } from 'playwright';
 import { textBoxes, contrastMiss, brightShare } from '../lib/pixel-contrast.mjs';
 import { PNG } from 'pngjs'; import { frameScores, btnScore, TABS } from '../lib/frame-check.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 const [SRC = 'brand/stitch/v2', OUT = 'out/stitch-refs-qc'] = process.argv.slice(2);
 const SURF = ['web', 'email', 'addon', 'admin', 'app', 'store'], MAX_BRIGHT_DARK = 0.12, MIN_BRIGHT_LIGHT = 0.35, WORD_DRIFT = 0.2;
 // khung: SSIM tối thiểu (đo 31/10 trên cặp khung mẫu dẫn xuất: tab 0.66–0.77; thanh tab sai kiểu Kit 0.50–0.53), lệch màu nền thanh tối đa (RGB)
@@ -36,7 +37,7 @@ for (const s of SURF) { const f = path.join(SRC, s, '.index.txt'); if (!fs.exist
     const [page, , , dev, verdict, ...flags] = tok;
     if (verdict === 'PASS') rows.push({ s, page, w: dev === 'DESKTOP' ? 1280 : 390, teacher: flags.includes('teacher-slot'),
       frame: (flags.find(f => f.startsWith('frame-')) || '').slice(6) || null, tab: ((flags.find(f => f.startsWith('tab-')) || '').slice(4) || null) }); } }
-const browser = await chromium.launch(), report = [];
+const browser = apiOffline(await chromium.launch()), report = [];
 async function frameCheck(r, m, p, res) { const F = msg => res.fails.push(`${m}: khung – ${msg}`);
   if (!r.frame) return F("chưa gắn 'frame-hub|inner|modal|focus' trong .index.txt");
   if (r.frame === 'desktop') return; // mô phỏng thi máy tính (CBT) – khổ desktop có chủ đích

@@ -9,6 +9,7 @@ import { chromium, webkit } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { apiOffline } from './lib/api-offline.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const which = (process.argv[2] || 'chromium,webkit').split(',');
 
@@ -46,7 +47,7 @@ const check = (c, msg) => { if (c) { passes++; console.log('  ✓ ' + msg); } el
 for (const name of which) {
   const type = { chromium, webkit }[name]; if (!type) continue;
   console.log(`— ${name}`);
-  const browser = await type.launch(name === 'chromium' ? { args: ['--autoplay-policy=no-user-gesture-required'] } : {});
+  const browser = apiOffline(await type.launch(name === 'chromium' ? { args: ['--autoplay-policy=no-user-gesture-required'] } : {}));
   const page = await browser.newPage({ bypassCSP: true });
   const logs = []; page.on('console', m => logs.push(m.text())); page.on('pageerror', e => logs.push('PAGEERROR ' + e.message));
   const hits = [];

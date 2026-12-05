@@ -8,6 +8,7 @@
 import path from 'node:path';
 import { chromium, webkit, devices } from 'playwright';
 import { serve } from './stitch-screens.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 const ROOT = path.resolve(process.argv[2] || 'web'), which = (process.argv[3] || 'webkit,chromium').split(',');
 const PROJECTS = { webkit: [webkit, 'iPhone 13'], chromium: [chromium, 'Pixel 7'] };
 
@@ -197,7 +198,7 @@ const SET_STORY = `(() => async () => { localStorage.setItem('lk.lsn.path.demo',
 for (const name of which) {
   const P = PROJECTS[name]; if (!P) continue;
   const [type, dev] = P; console.log(`— ${name} (${dev})`);
-  const browser = await type.launch(), opts = { ...devices[dev] };
+  const browser = apiOffline(await type.launch()), opts = { ...devices[dev] };
   for (const [key, mode] of [['mock', 'skip'], ['mock', 'count'], ['mock', 'block'], ['listenTest', 'skip'], ['listenTest', 'count'], ['listenTest', 'block']]) await examCase(browser, opts, key, mode);
   await toeicCase(browser, opts, 'play'); await toeicCase(browser, opts, 'block');
   await speakCase(browser, opts);

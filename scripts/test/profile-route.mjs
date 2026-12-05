@@ -4,10 +4,11 @@
 // TAP=1: thêm hồ sơ TƯƠNG TÁC (INP) – chạm đáp án quiz như mobile-qa (CPU 4×), in Event Timing (trễ/xử lý/vẽ) + việc tự thân trong từng lượt chạm.
 import { chromium } from 'playwright';
 import { rateFor } from './lib/perf-calibrate.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 const BASE = process.argv[2] || 'http://localhost:8080', ROUTE = process.argv[3] || 'path', N = +process.argv[4] || 1;
 const UA = 'Mozilla/5.0 (Linux; Android 14; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36';
 const short = u => (u || '').replace(/^https?:\/\/[^/]+\//, '');
-const browser = await chromium.launch();
+const browser = apiOffline(await chromium.launch());
 for (let run = 0; run < N; run++) {
   const ctx = await browser.newContext({ viewport: { width: 412, height: 823 }, deviceScaleFactor: 1.75, isMobile: true, hasTouch: true, userAgent: UA });
   const page = await ctx.newPage(), cdp = await ctx.newCDPSession(page);

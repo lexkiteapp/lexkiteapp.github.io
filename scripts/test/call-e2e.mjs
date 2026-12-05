@@ -12,6 +12,7 @@ import fs from 'fs';
 import path from 'path';
 import zlib from 'zlib';
 import { rateFor } from './lib/perf-calibrate.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 
 const arg = k => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : null; };
 const OUT = path.resolve(arg('--out') || 'qa-call'), BEFORE = process.argv.includes('--before'), WAV = arg('--whisper');
@@ -73,7 +74,7 @@ const MOCK = cfg => {
 };
 
 const fakeAudio = WAV ? [`--use-file-for-fake-audio-capture=${path.resolve(WAV)}`] : [];
-const browser = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', '--autoplay-policy=no-user-gesture-required', ...fakeAudio] });
+const browser = apiOffline(await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', '--autoplay-policy=no-user-gesture-required', ...fakeAudio] }));
 const fails = [], ok = (cond, msg) => { console.log(`${cond ? '✓' : '✗'} ${msg}`); if (!cond) fails.push(msg); };
 const shot = async (page, name) => { await page.waitForTimeout(250); await page.screenshot({ path: path.join(OUT, name + '.png') }); };
 
