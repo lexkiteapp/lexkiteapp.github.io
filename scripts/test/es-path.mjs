@@ -88,7 +88,7 @@ App.esDayMark('gp');
 ok(JSON.parse(w.localStorage.getItem('lk.es.day'))['0'] === 'wg' && !w.sessionStorage.getItem('lk.es.dayctx'), 'màn kết bài ngữ pháp đánh dấu g và xoá ngữ cảnh');
 // P2 (docs/TARGET-PARITY.md): "Luyện tập" từ mới của ngày → bài trắc nghiệm trong khung bài học (espr.js): chọn nghĩa + điền từ vào câu ví dụ; xong → đánh dấu w, nút Tiếp tục về lại ngày
 { w.localStorage.removeItem('lk.es.day'); await App.esday('1'); await tick(60);
-  const d0 = P.days[0], W1 = w.ESX.wd.slice(d0[0], d0[1]), G1 = w.ESX.wdl.en.slice(d0[0], d0[1]); let mean = 0, cloze = 0, n = 0, wrongOk = true;
+  const d0 = P.days[0], W1 = w.ESX.wd.slice(d0[0], d0[1]), G1 = w.ESX.wdl.en.slice(d0[0], d0[1]); let mean = 0, cloze = 0, n = 0, wrongOk = true, markOk = false, missW = '';
   ok($('#dsPr') && $('#dsMk'), 'ngày 1: bước từ mới có nút Luyện tập (+ giữ Đánh dấu xong)');
   $('#dsPr').click(); for (let k = 0; k < 60 && !$('#lsnBub'); k++) await tick(50);
   for (let q = 0; q < 12 && $('#lsnBub') && !$('#lsnAgain'); q++) {
@@ -96,10 +96,17 @@ ok(JSON.parse(w.localStorage.getItem('lk.es.day'))['0'] === 'wg' && !w.sessionSt
     const k = isM ? W1.findIndex(x => x[0] === sp.textContent.trim()) : G1.findIndex(g => bub.textContent.includes(g));
     const ans = k < 0 ? null : isM ? G1[k] : W1[k][0], o = [...w.document.querySelectorAll('#lsnBody [data-o]')];
     if (isM) { mean++; wrongOk = wrongOk && o.every(x => x.lang === 'en'); } else { cloze++; wrongOk = wrongOk && !!bub.querySelector('#lsnGap'); }
-    const pick = o.find(x => x.dataset.o === ans); if (!pick) break; pick.click(); $('#lsnCheck').click(); await tick(); n++; $('#lsnNext').click(); await tick(); }
+    const bad = q === 1, pick = bad ? o.find(x => x.dataset.o !== ans) : o.find(x => x.dataset.o === ans); if (!pick) break; pick.click(); $('#lsnCheck').click(); await tick(); n++;
+    if (bad) { const res = [...w.document.querySelectorAll('#lsnBody [data-o]')], r = x => res.find(b => b.dataset.o === x); missW = isM ? sp.textContent.trim() : W1[k][0];
+      markOk = r(pick.dataset.o).dataset.res === 'bad' && r(ans).dataset.res === 'ok' && res.filter(b => b.dataset.res).length === 2 && /cancel/.test(r(pick.dataset.o).textContent) && /check_circle/.test(r(ans).textContent); }
+    $('#lsnNext').click(); await tick(); }
+  ok(markOk, 'chọn sai → phương án đã chọn đỏ + ✕, đáp án đúng teal + ✓ (như bài tiếng Anh), không còn ✓ "đang chọn" ở câu sai');
   ok(n === W1.length && mean > 0 && mean + cloze === n && wrongOk, `luyện từ: ${n}/${W1.length} câu (chọn nghĩa ${mean}, điền từ ${cloze}), phương án nghĩa theo ngôn ngữ người học, câu điền có ô trống`);
   await tick(40); ok(!!$('#lsnAgain') && (JSON.parse(w.localStorage.getItem('lk.es.day') || '{}')['0'] || '').includes('w'), 'xong luyện từ → màn kết + đánh dấu bước w');
-  ok(/8\/8/.test(App.view.textContent) && $('a[href="#/practice/esd"]'), 'màn kết: đúng lần đầu 8/8 (không còn 0/N), Tiếp tục → trang lộ trình');
+  ok(/7\/8/.test(App.view.textContent), 'màn kết: đúng lần đầu 7/8 (không còn 0/N)');
+  { const ch = $$('.lsn-learned [data-say]'), wk = $('.lsn-learned').textContent, rv = $('#lsnAgain + a');
+    ok(ch.length === W1.length && ch.every(b => b.lang === 'es') && wk.includes(missW), `màn kết: thẻ có ${ch.length} từ vừa học (chạm nghe, lang=es) + dòng cần ôn lại (${missW}) – không còn khung trống`);
+    ok((!rv || rv.hidden) && /Tiếp tục|Continue/i.test($('#lsnAgain').textContent) && !/Bài tiếp theo|Next lesson/i.test($('#lsnAgain').textContent), 'màn kết: một hành động chính "Tiếp tục", không còn hai nút cùng nghĩa'); }
   $('#lsnAgain').click(); await tick(40); ok($('#ds-w') && /^✓/.test($('#ds-w h3').textContent.trim()) && $('#dsPr'), 'Bài tiếp theo → vẽ lại ngày, bước từ mới ✓'); }
 await App.esday('5'); await tick(60);
 ok($('a[href="#/call/' + P.days[4][6] + '"]'), 'ngày 5 có cuộc gọi ' + P.days[4][6]);

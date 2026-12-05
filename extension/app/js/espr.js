@@ -150,6 +150,21 @@
     f.scrollIntoView({ block: 'end', behavior: 'auto' });
   }
   App.esFoot = foot;
+  // Đánh dấu phương án sau khi chấm – cùng lớp/biểu tượng với bài học tiếng Anh (lesson/ui.js v2optMark): đúng = viền teal + ✓, chọn sai = viền đỏ + ✕, còn lại mờ; ô trống trong câu = viên teal/đỏ
+  const OPT_OK = 'lt:!bg-[#E8F5F3] lt:!border-[#0D6964] lt:![box-shadow:0_4px_0_0_#0D6964] dk:!bg-[#163632] dk:!border-[#2BA39A] dk:![box-shadow:0_4px_0_0_#0f4f49]';
+  const OPT_BAD = 'lt:!bg-[#FFEEE4] lt:!border-[#ba1a1a] lt:![box-shadow:0_4px_0_0_#ba1a1a] dk:!border-[#F2553B] dk:![box-shadow:0_4px_0_0_#9B1E0A]';
+  const GAP_OK = 'lt:bg-[#0D6964]/15 lt:text-[#0D6964] border lt:border-[#0D6964]/30 dk:bg-[#2BA39A]/20 dk:text-[#4FD1C5] dk:border-[#2BA39A]/40';
+  const GAP_BAD = 'lt:bg-[#ffdad6] lt:text-[#ba1a1a] lt:shadow-[0_2px_0_0_#ba1a1a] dk:bg-[#3B1510] dk:text-[#F2553B] border border-transparent dk:border-[#F2553B]/50 dk:shadow-[0_2px_0_0_#9B1E0A]';
+  function markOpts(ans, given, ok) {
+    $('#lsnBody').querySelectorAll('[data-o]').forEach(b => {
+      const good = b.dataset.o === ans, bad = !ok && b.dataset.o === String(given) && !good;
+      if (!good && !bad) { b.classList.add('opacity-60'); return; }
+      b.classList.add(...(good ? OPT_OK : OPT_BAD).split(' ')); b.dataset.res = good ? 'ok' : 'bad';
+      b.querySelectorAll('.material-symbols-outlined,.material-symbols-rounded').forEach(x => { const p = x.parentElement; (p !== b && !p.textContent.replace(x.textContent, '').trim() ? p : x).remove(); }); // bỏ dấu ✓ "đang chọn" của mẫu
+      (b.querySelector(':scope > div') || b).insertAdjacentHTML('beforeend', `<span class="material-symbols-outlined text-[20px] ${good ? 'lt:text-[#0D6964] dk:text-[#2BA39A]' : 'lt:text-[#ba1a1a] dk:text-[#F2553B]'}" style="font-variation-settings:'FILL' 1" aria-hidden="true">${good ? 'check_circle' : 'cancel'}</span>`);
+    });
+    const gap = $('#lsnGap'); if (gap) gap.className = 'lsn-gap inline-block px-2.5 py-0.5 rounded-lg font-bold ' + (ok ? GAP_OK : GAP_BAD);
+  }
 
   function check() {
     if (S.checked) return; const it = S.items[S.i], typed = it[0] === 'c', build = it[0] === 'b', ans = it[3];
@@ -159,7 +174,7 @@
       ok = QE.gradeGap({ a: [ans] }, 0, given).ok;
       if (!ok && noAcc(given).trim() === noAcc(ans)) { ok = true; note = C().acc(ans); }
     } else ok = given === ans;
-    S.checked = true; S.last = given; S.run = ok ? S.run + 1 : 0; S.best = Math.max(S.best, S.run); if (ok) { S.ok++; S.first++; } // không làm lại câu trong phiên → đúng lần đầu = đúng (trước đây first luôn 0: màn kết hiện "0/N")
+    S.checked = true; S.last = given; S.run = ok ? S.run + 1 : 0; S.best = Math.max(S.best, S.run); if (ok) { S.ok++; S.first++; } else if (S.wo) (S.miss = S.miss || []).push(it[0] === 'm' ? it[2] : it[3]); // không làm lại câu trong phiên → đúng lần đầu = đúng (trước đây first luôn 0: màn kết hiện "0/N")
     document.querySelectorAll('#lsnBody button, #lsnIn').forEach(x => { x.disabled = true; });
     try { if (window.Sfx) (ok ? Sfx.correct : Sfx.wrong)(); } catch (e) { /* bỏ qua */ }
     const mean = it[0] === 'm', full = build ? ans : mean ? it[2] : it[2].replace('___', ans).replace(/\s*\([^)]*\)/, '');
@@ -169,7 +184,7 @@
     const dd = { head: ok ? t('Tuyệt!') : t('Chưa đúng'), xp: '', answer: ok ? '' : ans, tlabel: '', word: '', ipa: '', mean: '', a1: '', a2: '', acc1: '', acc2: '', url1: '', url2: '', ar1: '', ar2: '', say: '',
       qkind: build ? t('Nghe rồi xếp thành câu') : typed ? t('Chia động từ') : mean ? t('Chọn nghĩa đúng') : t('Điền từ còn thiếu'), qpre: build || mean ? '' : split(it[2])[0], qpick: ok ? ans : String(given), qpost: build || mean ? '' : split(it[2])[1], extra: note ? `<span class="text-[13px]">${esc(note)}</span>` : '', boxes: why };
     foot(ok, dd, tr, next);
-    $('#lsnBody').querySelectorAll('.lsn-opt').forEach(b => { b.classList.toggle('opacity-60', b.dataset.o !== ans && b.dataset.o !== String(given)); });
+    markOpts(ans, given, ok);
     if (build) { const bk = $('#lsnBank'); if (bk) bk.style.display = 'none'; }
     if (!typed || ok) setTimeout(() => speak(full), 150);
   }
@@ -179,7 +194,7 @@
     if (++S.i < S.items.length) return ask();
     finish();
   }
-  const finish = () => S.wo ? (Promise.resolve().then(() => S.wo.done && S.wo.done(S.ok, S.items.length)).catch(() => {}), end({ tl: S.tl, n: S.items.length, ok: S.ok, first: S.first, best: S.best, chip: S.lv, rev: t('Tiếp tục'), revHref: S.wo.back, again: S.wo.next || (() => App.espr(S.lv, undefined, S.tl, S.wo)) })) : end({ tl: S.tl, n: S.items.length, ok: S.ok, first: S.first, best: S.best, chip: S.lv, rev: t('Cấp {l}', { l: nx() }), revHref: '#/practice/' + S.tl + '?lv=' + nx(), again: () => App.espr(S.lv, undefined, S.tl) });
+  const finish = () => S.wo ? (Promise.resolve().then(() => S.wo.done && S.wo.done(S.ok, S.items.length)).catch(() => {}), end({ tl: S.tl, n: S.items.length, ok: S.ok, first: S.first, best: S.best, chip: S.lv, rev: t('Tiếp tục'), revHref: S.wo.back, again: S.wo.next || (() => App.espr(S.lv, undefined, S.tl, S.wo)), againL: t('Tiếp tục'), noRev: !!S.wo.next, wl: S.wo.words.map(x => ({ card: { word: x.w } })), weak: S.miss || [] })) : end({ tl: S.tl, n: S.items.length, ok: S.ok, first: S.first, best: S.best, chip: S.lv, rev: t('Cấp {l}', { l: nx() }), revHref: '#/practice/' + S.tl + '?lv=' + nx(), again: () => App.espr(S.lv, undefined, S.tl) });
   const nx = () => LVS()[(LVS().indexOf(S.lv) + 1) % LVS().length];
   // Màn kết Stitch (lesson-complete) dùng chung với cpack/es-app/pron-ui.js qua App.esEnd: o = { n, ok, first, best, chip, title, rev, revHref, again }
   async function end(o) {
@@ -190,10 +205,15 @@
     const run = App.streak ? App.streak() : 0;
     const d = { close: '#/practice', mapL: t('Làm lại'), title: o.title || oc.title, chip: o.chip, acc: acc + '%', xpL: '+' + xp + ' XP', combo: String(o.best), first: o.first + '/' + n, mins: '', nwords: '', streakT: t('Chuỗi hiện tại') + ': ' + run, weekN: '', streak: String(run),
       off1: Math.round(201.06 * (1 - acc / 100) * 100) / 100, off2: Math.round(144.51 * (1 - o.first / Math.max(1, n)) * 100) / 100,
-      sub: acc >= 80 ? t('Tuyệt vời!') : t('Làm tốt lắm, cứ tiếp tục nhé!'), learned: ' ', more: '', wl: [],
+      sub: acc >= 80 ? t('Tuyệt vời!') : t('Làm tốt lắm, cứ tiếp tục nhé!'), learned: ' ', wl: o.wl || [],
+      more: (o.weak || []).length ? `<span class="flex flex-wrap items-center gap-1 mt-1 text-[15px] leading-5 font-medium lt:text-[#0F3D3E] dk:text-[#EEF6F7]"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit_note</span>${esc(t('Cần ôn lại:'))} <span lang="${ot}">${esc(o.weak.join(', '))}</span></span>` : '',
       rev: o.rev, revHref: o.revHref, revIcon: 'arrow_forward' };
     const root = ST2.mount(view, 'lesson-complete', d, null); root.id = 'lsn'; root.classList.add('lsn-v2', 'lsn-end', 'st-end');
     root.querySelectorAll('.lsn-tiles > div:nth-child(n+3), .lsn-week > div:nth-child(2)').forEach(x => { x.hidden = true; }); // bài ngữ pháp/phát âm: không có đồng hồ, không có danh sách từ, chưa có chấm tuần thật → ẩn (không vẽ số giả)
+    try { const tc = root.querySelector('#lsnTch'); if (tc && window.Chars) tc.innerHTML = ST.tStill('ama', acc >= 80 ? 'cheer' : 'talk', 'absolute inset-x-0 bottom-0 mx-auto'); } catch (e) { /* không có nhân vật: thẻ vẫn có lời khen */ } // Ama trong thẻ như màn kết tiếng Anh (không còn khung trống)
+    root.querySelectorAll('.lsn-learned [data-say]').forEach(b => { b.lang = ot; b.onclick = () => speak(b.dataset.say); }); // từ vừa học: chạm để nghe (giọng ngôn ngữ đích)
+    if (o.againL) { const sp = root.querySelector('#lsnAgain > span'); if (sp && sp.firstChild) sp.firstChild.nodeValue = ' ' + o.againL + ' '; }
+    if (o.noRev) { const rv = root.querySelector('#lsnAgain + a'); if (rv) rv.hidden = true; } // một hành động chính, không hai nút cùng nghĩa
     try { if (window.Sfx) Sfx.win(); } catch (e) { /* bỏ qua */ }
     $('#lsnAgain').onclick = o.again; $('#lsnAgain').focus({ preventScroll: true });
   }
