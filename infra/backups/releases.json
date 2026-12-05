@@ -4,6 +4,27 @@
  "kinds": {
   "android-aab": [
    {
+    "run": 47491472470,
+    "run_number": 1402,
+    "version": "1.1.0",
+    "build": 2402,
+    "name": "lexkite-1.1.0-2402.aab",
+    "sha256": "f0d466fd248fb71cd7f1f13c1cbbbe69ff4241cd32fbc72dfe189d24665baae1",
+    "size": 86294660,
+    "commit": "95345f4bf581b37e4ed21f6ca23200c6a580329a",
+    "at": "2026-12-05T07:38:59Z",
+    "copies": [
+     {
+      "driveId": 26,
+      "fileId": "1fqkdT3NyUchApQsH8Dl3w_mlCdMh_dPx"
+     },
+     {
+      "driveId": 15,
+      "fileId": "1IUmQWngqUKNws-3sIY_YZKDnTrycsPLj"
+     }
+    ]
+   },
+   {
     "run": 47490182973,
     "run_number": 1401,
     "version": "1.1.0",
@@ -42,27 +63,6 @@
      {
       "driveId": 30,
       "fileId": "1Bdg3jBuAoUFj0SKah6FS_HcWemJb7kW2"
-     }
-    ]
-   },
-   {
-    "run": 47484547675,
-    "run_number": 1399,
-    "version": "1.1.0",
-    "build": 2399,
-    "name": "lexkite-1.1.0-2399.aab",
-    "sha256": "d824fe39bc8090916489a61fed0fc5ac875a9f010510b429b964113574c40cd0",
-    "size": 86140022,
-    "commit": "01cf856f12b7be453320044048ae30bb56f8cd2c",
-    "at": "2026-12-05T06:24:11Z",
-    "copies": [
-     {
-      "driveId": 12,
-      "fileId": "1KnKLcTxkP8OaA2bSr-1uFAGPlXaMkete"
-     },
-     {
-      "driveId": 47,
-      "fileId": "1cVESAYdqgj-osdsSh6axJ6ehpec-4Jby"
      }
     ]
    }
@@ -198,5 +198,5 @@
    }
   ]
  },
- "updated": "2026-12-05T07:15:51.972Z"
+ "updated": "2026-12-05T07:45:41.981Z"
 }
