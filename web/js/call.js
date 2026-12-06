@@ -428,7 +428,7 @@ body.call-on{overflow:hidden}
   // Harper (đã bật ở Cài đặt): sửa thêm ngữ pháp ngay trong bản tổng kết, không chặn màn hình; lỗi/quá hạn → bỏ qua, luật Call vẫn đủ
   async function harperPass(c, r) {
     if (c.tl || !window.CallHarper || !CallHarper.on()) return;
-    const rows = $$('.call-tx', view), why = t('Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).');
+    const rows = $$('.call-tx', view), why = CallHarper.why(); // chuỗi nằm ở harper.js: tính năng chỉ web, không thuộc màn gọi của app gốc (native-m2-vectors M4)
     for (let i = 0; i < r.turns.length; i++) {
       const x = r.turns[i], row = rows[i]; if (x.picked || !row) continue;
       const base = x.fix ? x.fix.good : x.text, out = await CallHarper.fix(base);

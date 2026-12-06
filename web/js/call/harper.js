@@ -18,5 +18,6 @@
     let k; try { k = ++id; pend.set(k, res); spawn().postMessage({ type: 'fix', id: k, text }); } catch (e) { pend.delete(k); return res(null); }
     setTimeout(() => { if (pend.delete(k)) res(null); }, ms);
   });
-  g.CallHarper = { on, web, warm, fix };
+  const why = () => g.t('Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).');
+  g.CallHarper = { on, web, warm, fix, why };
 })(window);
