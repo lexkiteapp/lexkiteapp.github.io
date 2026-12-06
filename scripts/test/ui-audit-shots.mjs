@@ -83,6 +83,7 @@ async function measureBox(page) {
   }).catch(e => ({ fail: String(e.message).slice(0, 80) }));
 }
 const boxIssues = b => { const o = []; if (!b || b.noRoot) o.push({ sev: 'high', rule: 'panel', msg: 'bảng tra không xuất hiện (không có ielts-lexi-popup)' }); else if (b.hidden) o.push({ sev: 'high', rule: 'panel', msg: 'bảng tra ẩn sau thao tác' }); else if (!b.fail) { if (b.outside) o.push({ sev: 'high', rule: 'panel', msg: `bảng ra ngoài màn: ${JSON.stringify(b.rect)} trong ${b.W}×${b.H}` }); for (const s of b.small.slice(0, 6)) o.push({ sev: 'medium', rule: 'touch', msg: `nút trong bảng nhỏ ${s.w}×${s.h} (<44): ${s.el} "${s.text}"` }); for (const s of b.over) o.push({ sev: 'medium', rule: 'overflow', msg: `chữ tràn khỏi ô trong bảng: ${s}` }); } return o; };
+const snap = async (pg, f, full) => { await pg.bringToFront().catch(() => {}); for (const fp of full ? [true, false] : [false]) { try { await pg.screenshot({ path: f, type: 'jpeg', quality: 70, fullPage: fp, timeout: 10000 }); return; } catch (e) { console.log('chụp lỗi', f, String(e.message).slice(0, 60)); } } fs.writeFileSync(f, ''); };
 async function extShots() {
   const EXT_DIR = path.resolve('extension'), prof = fs.mkdtempSync(path.join(os.tmpdir(), 'uiaext-'));
   const FIX = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Fixture</title><style>body{font:18px/1.7 Georgia,serif;max-width:720px;margin:30px auto;padding:0 20px}.end{margin-top:60vh;text-align:right}.dk{background:#111418;color:#e6e6e6}</style></head><body><h1>Why cities are planting forests</h1><p>Urban planners argue that trees are infrastructure. Dense canopies improve the <span id="w">resilience</span> of neighbourhoods during <span id="w2">heatwaves</span>.</p><p id="s">Although the initial cost is considerable, the long-term benefits to public health far outweigh the investment.</p><p>A <span id="x">zzqxvplm</span> and an <span id="long">incomprehensibilities</span>.</p><p class="end">Residents demand <span id="edge">action</span></p></body></html>`;
@@ -92,7 +93,7 @@ async function extShots() {
   for (const scheme of ['light', 'dark']) {
     // 1) Popup + tab mới: tối đa 6 ngôn ngữ × (trống | có dữ liệu mẫu)
     for (const vn of ['p', 'n', 't']) {
-      const { ctx, id } = await mk(scheme, 'en-US', VPS[vn]); const pg = await ctx.newPage(); const errs = []; pg.on('pageerror', e => errs.push(String(e.message).slice(0, 100)));
+      const { ctx, id } = await mk(scheme, 'en-US', VPS[vn]); const pg = await ctx.newPage(); await pg.bringToFront(); const errs = []; pg.on('pageerror', e => errs.push(String(e.message).slice(0, 100)));
       const url = vn === 'p' ? `chrome-extension://${id}/popup.html` : `chrome-extension://${id}/newtab.html`, stem = vn === 'p' ? 'popup' : 'newtab';
       for (const seeded of [false, true]) {
         if (seeded) { const ap = await ctx.newPage(); await ap.goto(`chrome-extension://${id}/app/index.html?demo=1&hl=en#/home`, { waitUntil: 'domcontentloaded' }).catch(() => {}); await ap.waitForTimeout(6000); await ap.close(); }
@@ -101,7 +102,7 @@ async function extShots() {
           await pg.goto(url, { waitUntil: 'domcontentloaded' }).catch(() => {}); await pg.evaluate(l => chrome.storage.local.set({ uiLang: l }), lang).catch(() => {});
           const t0 = Date.now(); await pg.goto(url, { waitUntil: 'load' }).catch(() => {}); if (vn === 'p') await pg.waitForFunction(() => { const d = document.getElementById('due'); return d && d.textContent !== '0' || document.querySelector('#recent *, #quick *'); }, null, { timeout: 4000 }).catch(() => {}); const ready = Date.now() - t0;
           await pg.addStyleTag({ content: still }).catch(() => {}); await pg.waitForTimeout(500);
-          const name = `${stem}-${lang}-${seeded ? 'seed' : 'empty'}`, f = `${OUT}/shots/${vn}-${scheme}-${safe(name)}.jpg`; await pg.screenshot({ path: f, type: 'jpeg', quality: 70, fullPage: vn === 'p' });
+          const name = `${stem}-${lang}-${seeded ? 'seed' : 'empty'}`, f = `${OUT}/shots/${vn}-${scheme}-${safe(name)}.jpg`; await snap(pg, f, vn === 'p');
           const extra = vn === 'p' && ready > 150 ? [{ sev: 'low', rule: 'perf', msg: `popup mở xong sau ${ready} ms (mục tiêu <150; gồm khởi động CI lạnh)` }] : [];
           if (vn === 'p') { const w = await pg.evaluate(() => document.documentElement.scrollHeight); if (w > 600) extra.push({ sev: 'low', rule: 'popup-h', msg: `popup cao ${w}px > 600 (Chrome cắt + cuộn)` }); }
           note(vn, scheme, name, f, extra, { ...(await measure(pg, false)), textLen: await pg.evaluate(() => document.body.innerText.trim().length).catch(() => 0), errs: [...errs] }); errs.length = 0;
@@ -119,7 +120,7 @@ async function extShots() {
         else await pg.locator(sel).dblclick().catch(() => {});
         await pg.waitForFunction(() => { const h = document.querySelector('ielts-lexi-popup'); const b = h && h.shadowRoot && h.shadowRoot.querySelector('.box'); return b && !b.hidden && b.innerText.trim().length > 3; }, null, { timeout: 6000 }).catch(() => {});
         await pg.waitForTimeout(2500);
-        const b = await measureBox(pg), name = `panel-${lang.slice(0, 2)}-${key}-${vp === 'c' ? 'desk' : 'phone'}`, f = `${OUT}/shots/${vp}-${scheme}-${safe(name)}.jpg`; await pg.screenshot({ path: f, type: 'jpeg', quality: 70 });
+        const b = await measureBox(pg), name = `panel-${lang.slice(0, 2)}-${key}-${vp === 'c' ? 'desk' : 'phone'}`, f = `${OUT}/shots/${vp}-${scheme}-${safe(name)}.jpg`; await snap(pg, f, false);
         note(vp, scheme, name, f, boxIssues(b), { vw: VPS[vp].width, vh: VPS[vp].height, small: [], covered: [], contrast: [], placeholders: [], emptyBoxes: [], brokenImgs: [], textLen: (b.text || '').length, docW: VPS[vp].width, panel: b });
         await pg.keyboard.press('Escape').catch(() => {}); await pg.mouse.click(5, 5).catch(() => {});
       }
