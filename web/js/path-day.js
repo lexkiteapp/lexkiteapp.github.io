@@ -272,7 +272,13 @@
     const row = view.querySelector('.day-bar'); if (!row) return;
     if (window.ST2 && ST2.dayChip) { ST2.dayChip(view); if (!view.querySelector('.day-bar')) return; }
     const n = row.dataset.n, ok = row.dataset.ok, of = row.dataset.of, ts = document.querySelector('.topbar .top-stats'), eb = view.querySelector('.lk-exitbar');
-    const host = ts && ts.offsetParent ? ts : eb; if (!host) return; if (host.querySelector('.day-chip')) { row.remove(); return; }
+    const tsOn = ts && ts.offsetParent && getComputedStyle(ts).visibility !== 'hidden' && !document.body.classList.contains('focus'); // màn tập trung: thanh trên bị ẩn bằng visibility (offsetParent vẫn có)
+    const host = tsOn ? ts : eb;
+    if (!host) { // màn Stitch có đầu trang cố định (Từ của tôi, Thống kê, Lỗi sai): hàng nằm TRÊN main nên bị đầu trang che → đưa xuống ngay dưới phần đệm đầu trang của main (đầu trang đã đủ 4 viên số, không còn chỗ cho chip thứ 5)
+      const hd = document.querySelector('header.fixed'), mn = view.querySelector('main');
+      if (hd && mn && !mn.contains(row)) { row.style.margin = '0 var(--sp-4) var(--sp-2)'; mn.prepend(row); }
+      return;
+    } if (host.querySelector('.day-chip')) { row.remove(); return; }
     const c = document.createElement('a'); c.className = 'pill day-chip'; c.href = row.getAttribute('href');
     c.setAttribute('aria-label', t('Ngày {n}', { n }) + ' · ' + t('{a}/{b} hoạt động', { a: ok, b: of }));
     c.innerHTML = `<svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg><span>${ok}/${of}</span>`;
