@@ -87,7 +87,7 @@ w.document.dispatchEvent(new w.KeyboardEvent('keydown', { key: 'Escape', bubbles
 ok(/s=goal/.test(hash()) && $('[role=progressbar][aria-valuenow="1"]'), 'Esc lùi 1 bước');
 await go('#/welcome/setup?s=level'); await until(() => $('[data-lv]'));
 ok($('#go') && !$('#obNext') && /Ngày 1/.test($('#go').textContent) && $('[data-lv]:not([data-lv="test"])[aria-checked=true]') && $('[role=progressbar][aria-valuenow="2"][aria-valuemax="2"]'), 'P1-11: trình độ = bước cuối luồng đầu (2/2), mặc định chặng cơ bản → nút chính #go "Bắt đầu Ngày 1"')
-click($('[data-lv="test"]')); await tick(); ok(/5/.test($('#go').textContent), 'chọn "Làm bài kiểm tra đầu vào" → nút chính mời kiểm tra 5 phút');
+click($('[data-lv="test"]')); await tick(); ok(/kiểm tra/i.test($('#go').textContent), 'chọn "Làm bài kiểm tra đầu vào" → nút chính mời kiểm tra');
 await go('#/welcome/setup?s=target'); ok($('#bandT') && $('[role=progressbar][aria-valuenow="1"][aria-valuemax="3"]'), 'vào thẳng ?s=target: đúng bước (đoạn chỉnh kế hoạch 1/3), không khung chờ');
 click($('#bandT [data-v="900+"]')); await tick();
 ok($('#bandT [data-v="900+"][aria-pressed=true]') && pickOf().target === '900+', 'nhãn 900+ để hiển thị');
@@ -96,7 +96,7 @@ ok(/15 phút/.test($('[data-pace="40"]').textContent) && /20 từ mới/.test($(
 ok(/10 phút/.test($('[data-pace="20"]').textContent) && /5 phút/.test($('[data-pace="10"]').textContent), 'nhãn các mức còn lại khớp 5 / 10 phút');
 click($('#obNext')); await tick();
 ok($('#go'), 'tới màn cuối');
-ok(/5/.test($('#go').textContent), 'chưa chọn trình độ: nút cuối mời bài đầu vào 5 phút');
+ok(/kiểm tra/i.test($('#go').textContent), 'đã chọn kiểm tra đầu vào: nút cuối mời bài đầu vào');
 click($('#go')); await until(() => S.settings.onboarded && $('#plSkip'), 15000); await tick(400);
 ok(S.settings.onboarded && /^#\/placement/.test(hash()) && $('#plSkip') && $('.pl-inv .tslot') && $('.pl-say') && $('#go'), 'chưa chọn trình độ → lời mời bài đầu vào: Ama (Chars.slot), Bắt đầu + Bỏ qua: ' + hash());
 const nSeed = Object.keys(S.cards).length; ok(nSeed > 0, 'bộ thẻ ban đầu đã có trước lời mời');
