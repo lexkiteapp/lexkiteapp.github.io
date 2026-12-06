@@ -4,7 +4,7 @@
 // (nhãn ci-queue, tự mở) + Summary. Chỉ ĐỌC API Actions. Chạy: ci-queue-report.yml (07:20Z) · node scripts/ci/queue-report.mjs [--dry]
 // Test: scripts/test/queue-report.mjs. Bối cảnh + mốc: docs/CI-RUNNERS.md § Lượt thừa.
 // R8 (docs/plans/root-causes.md): hàng việc máy đọc được = issue nhãn `queue` + `zone:<z>`, thứ tự = số ưu tiên đầu tiêu đề ("P1 …", "2: …").
-//   node scripts/ci/queue-report.mjs next --zone <z>   → JSON { issue, title, url } việc kế của vùng còn < ZONE_CAP PR mở (đếm PR theo nhãn zone:<z>, không theo phiên); { issue: null, reason } nếu đầy/hết
+//   node scripts/ci/queue-report.mjs next --zone <z>   → JSON { issue, title, url } việc kế của vùng còn < ZONE_CAP PR mở (đếm PR mở theo vùng: nhãn zone:<z>, PR chưa nhãn được `next` tự suy từ tệp đổi + gắn nhãn); { issue: null, reason } nếu đầy/hết
 //   node scripts/ci/queue-report.mjs owner [--dry]     → cập nhật TẠI CHỖ issue "Chờ owner" (nhãn `owner`; danh sách + số ngày chờ); gọi mỗi giờ từ tick của coordinator, ghim 1 lần bằng tay
 import { pathToFileURL } from 'node:url';
 import { fetchRuns } from './ci-hog.mjs';
@@ -92,11 +92,38 @@ async function client() {
   const { ghApi } = await import('./gh-api.mjs'), R = `/repos/${process.env.GITHUB_REPOSITORY || 'lexkiteapp/lexkiteapp.github.io'}`;
   return async (p, o = {}) => { const r = await ghApi(o.method || 'GET', R + p, o.body ? { data: JSON.stringify(o.body) } : {}); if (r.rateLimited) throw new Error('rate-limited'); if (r.status >= 400) throw new Error(`${o.method || 'GET'} ${p.slice(0, 60)} → ${r.status}`); return typeof r.body === 'string' ? JSON.parse(r.body || '{}') : r.body; };
 }
+/** Vùng tệp (thuần): tệp đầu khớp bảng → vùng; PR thuộc vùng có nhiều tệp nhất (hòa → thứ tự bảng); không khớp → 'other'. */
+export const ZONES = [['ci', /^(\.github\/|scripts\/(ci|lib|test)\/|docs\/(CI|plans))/], ['ext-ui', /^(extension\/|web\/(js|css|app)\/)/], ['content', /^(content\/|i18n\/|web\/(cpack|packs|i18n)\/)/], ['native', /^native\//], ['infra', /^(infra\/|functions\/)/]];
+export function zoneOf(files) {
+  const n = new Map(); for (const f of files) { const z = (ZONES.find(([, re]) => re.test(f)) || ['other'])[0]; n.set(z, (n.get(z) || 0) + 1); }
+  const order = [...ZONES.map(z => z[0]), 'other'];
+  return [...n].sort((x, y) => y[1] - x[1] || order.indexOf(x[0]) - order.indexOf(y[0]))[0]?.[0] || 'other';
+}
+const zoneLabel = i => names(i).find(l => l.startsWith('zone:'));
+async function pages(gh, path) { const out = []; for (let n = 1; n <= 10; n++) { const r = (await gh(`${path}${path.includes('?') ? '&' : '?'}per_page=100&page=${n}`)) || []; out.push(...r); if (r.length < 100) break; } return out; }
+/** PR mở chưa có nhãn zone: → suy từ tệp đổi rồi gắn nhãn (một lần mỗi PR, bền vững) – máy gắn nhãn chính là `next`, nên trần luôn tính đủ PR. */
+export async function labelOpenPRs(gh, prs) {
+  const out = [];
+  for (const p of prs) {
+    let z = zoneLabel(p);
+    if (!z) {
+      const files = (await pages(gh, `/pulls/${p.number}/files`)).map(f => f.filename); z = 'zone:' + zoneOf(files);
+      await gh('/labels', { method: 'POST', body: { name: z, color: 'ededed' } }).catch(() => {});   // đã có → 422, bỏ qua
+      await gh(`/issues/${p.number}/labels`, { method: 'POST', body: { labels: [z] } });
+    }
+    out.push({ number: p.number, state: 'open', pull_request: {}, labels: [{ name: z }] });
+  }
+  return out;
+}
 async function nextCmd() {
   const a = process.argv, k = a.findIndex(x => x === '--zone' || x.startsWith('--zone=')), zone = k < 0 ? '' : a[k].includes('=') ? a[k].split('=')[1] : a[k + 1];
   if (!/^[\w-]+$/.test(zone || '')) throw new Error('thiếu --zone <vùng> (vd. ci, ext-ui)');
   const gh = await client();
-  console.log(JSON.stringify(nextInZone((await gh(`/issues?state=open&labels=${encodeURIComponent('zone:' + zone)}&per_page=100`)) || [], zone)));
+  try {
+    const prs = await labelOpenPRs(gh, (await pages(gh, '/pulls?state=open')));
+    const issues = (await pages(gh, `/issues?state=open&labels=${encodeURIComponent('queue,zone:' + zone)}`)).filter(i => !i.pull_request);
+    console.log(JSON.stringify(nextInZone([...issues, ...prs], zone)));
+  } catch (e) { if (e.message !== 'rate-limited') throw e; console.log(JSON.stringify({ issue: null, reason: 'rate-limited' })); }   // hết hạn mức → bỏ lượt, không đỏ
 }
 async function ownerCmd() {
   const gh = await client(), list = (await gh(`/issues?state=open&labels=${OWNER_LABEL}&per_page=100`)) || [], body = ownerBody(list), self = list.find(i => (i.body || '').includes(OWNER_MARK));

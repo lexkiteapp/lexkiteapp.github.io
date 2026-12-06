@@ -1,6 +1,6 @@
 // Test thuần cho scripts/ci/queue-report.mjs (đo hàng chờ CI hằng ngày, 05/11).
 import assert from 'node:assert/strict';
-import { report, sampleRuns, snapshot, BASELINE, priority, nextInZone, ownerBody } from '../ci/queue-report.mjs';
+import { report, sampleRuns, snapshot, BASELINE, priority, nextInZone, ownerBody, zoneOf, labelOpenPRs } from '../ci/queue-report.mjs';
 const T = m => new Date(Date.parse('2026-11-06T00:00:00Z') + m * 60e3).toISOString();
 const run = (id, o = {}) => ({ id, path: '.github/workflows/a.yml', event: 'pull_request', head_sha: 's' + id, status: 'completed', conclusion: 'success', created_at: T(0), run_started_at: T(0), updated_at: T(10), ...o });
 const runs = [run(1), run(2, { head_sha: 's1' }), run(3, { head_sha: 's1', conclusion: 'cancelled', updated_at: T(5) }), run(4, { event: 'schedule', head_sha: 's1' }), run(5, { conclusion: 'skipped' }), run(6, { path: '.github/workflows/b.yml', event: 'push', head_sha: 'p' }), run(7, { path: '.github/workflows/b.yml', event: 'push', head_sha: 'p' })];
@@ -28,4 +28,13 @@ assert.deepEqual(nextInZone([], 'ci'), { issue: null, reason: 'empty', prs: 0 })
 const ow = ownerBody([it(9, 'Meta token', ['owner'], { created_at: '2026-12-04T00:00:00Z' }), it(10, 'Ký iOS', ['owner'], { created_at: '2026-12-01T00:00:00Z' }), it(11, 'tự nó', ['owner'], { body: '<!-- queue-owner -->' }), it(12, 'PR', ['owner'], { pull_request: {} })], Date.parse('2026-12-06T00:00:00Z'));
 assert.ok(ow.includes('2 việc:') && ow.indexOf('#10') < ow.indexOf('#9') && ow.includes('#10 Ký iOS — chờ 5 ngày') && !ow.includes('tự nó') && !ow.includes('#12'), 'lâu nhất trước, bỏ chính issue ghim và PR');
 assert.equal(ownerBody([], 0), ownerBody([], 1), 'thân không chứa giờ → không ghi lại khi không đổi');
+assert.deepEqual(['scripts/ci/a.mjs', '.github/workflows/x.yml', 'extension/a.js'].map(f => zoneOf([f])), ['ci', 'ci', 'ext-ui']);
+assert.equal(zoneOf(['scripts/ci/a.mjs', 'scripts/test/b.mjs', 'extension/x.js']), 'ci', 'nhiều tệp nhất thắng');
+assert.equal(zoneOf(['README.md']), 'other'); assert.equal(zoneOf([]), 'other');
+// PR không nhãn vẫn được xếp vùng + gắn nhãn (trần không phụ thuộc người gắn)
+const calls = [], gh2 = async (p, o = {}) => { calls.push([o.method || 'GET', p, o.body]); if (p.startsWith('/pulls/7/files')) return [{ filename: 'scripts/ci/a.mjs' }]; return {}; };
+const lab = await labelOpenPRs(gh2, [{ number: 7, labels: [] }, { number: 8, labels: [{ name: 'zone:ext-ui' }] }]);
+assert.deepEqual(lab.map(x => x.labels[0].name), ['zone:ci', 'zone:ext-ui']);
+assert.ok(calls.some(c => c[0] === 'POST' && c[1] === '/issues/7/labels' && c[2].labels[0] === 'zone:ci') && !calls.some(c => c[1].includes('/pulls/8/')), 'chỉ PR chưa nhãn bị gọi files/gắn nhãn');
+assert.equal(nextInZone([...q, ...lab, { ...lab[0], number: 9 }], 'ci').reason, 'zone-full', '2 PR (đã tự gắn nhãn) → vùng đầy');
 console.log('✓ queue-report: phút/huỷ/trùng, chờ runner mức job, job PR nhỏ, ảnh chụp busy/queued/zombie, bảng so mốc 05/11');
