@@ -51,7 +51,7 @@ quiz: [
 
 {{diagram: d1 | Mỗi lỗi hại nặng nhất một tiêu chí; biết đó là tiêu chí nào giúp bạn chọn sửa gì trước}}
 
-Writing được chấm theo Task Achievement (Task 1) hoặc Task Response (Task 2), Coherence and Cohesion, Lexical Resource, và Grammatical Range and Accuracy; bốn tiêu chí có trọng số ngang nhau trong điểm từng bài. Task 2 có giá trị gấp đôi Task 1, vì vậy một lỗi trong Task 2 "đắt" hơn. Để hiểu cách chấm tổng thể và chọn mục tiêu, hãy xem [lộ trình tự học IELTS](/vi/blog/lo-trinh-tu-hoc-ielts/).
+Writing được chấm theo Task Achievement (Task 1) hoặc Task Response (Task 2), Coherence and Cohesion, Lexical Resource, và Grammatical Range and Accuracy; bốn tiêu chí có trọng số ngang nhau trong điểm từng bài. Task 2 có giá trị gấp đôi Task 1, vì vậy một lỗi trong Task 2 "đắt" hơn. Để hiểu cách chấm tổng thể và chọn mục tiêu, hãy xem [lộ trình tự học IELTS](/vi/blog/lo-trinh-tu-hoc-ielts/). Một lỗi ngữ pháp hay gặp là động từ không khớp chủ ngữ, được giải thích trong bài [sự hòa hợp chủ ngữ - động từ](/vi/blog/su-hoa-hop-chu-ngu-dong-tu/) này.
 
 ## Lỗi Task Response
 

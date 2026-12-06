@@ -29,7 +29,7 @@ A good **IELTS Writing Task 2 sample answer** is only useful if you can see why 
 
 ## The question
 
-*Some people believe that children should begin learning a foreign language at primary school. Others think it is better to wait until secondary school. Discuss both views and give your own opinion.*
+*Some people believe that children should begin learning a foreign language at primary school. Others think it is better to wait until secondary school. Discuss both views and give your own opinion.* To practise the opening paragraph of an answer like this, follow the steps in our [IELTS Writing Task 2 introduction guide](/en/blog/ielts-writing-task-2-introduction/).
 
 This is a **discussion plus opinion** question. The task has three jobs: explain the first view, explain the second view, and state your own position. If one of these is missing, Task Response suffers. See [IELTS Writing Task 2 structure](/en/blog/ielts-writing-task-2-structure/) for the five question types.
 

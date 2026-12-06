@@ -185,6 +185,7 @@ node scripts/test/rollback.mjs
 node scripts/test/media-archive.mjs
 node scripts/test/backup-health.mjs
 node scripts/test/code-mirror.mjs
+node scripts/test/ledger-branch.mjs
 node scripts/test/drive-repair.mjs
 node scripts/test/keys.mjs
 node scripts/test/ai-chain.mjs
@@ -361,6 +362,7 @@ node scripts/test/grammar-6part.mjs
 node scripts/content-qa/grammar-map-check.mjs
 node scripts/target/drill-pack.mjs --check
 node scripts/target/drill-pack.mjs --tl fr --check
+node scripts/target/drill-pack.mjs --quality
 node scripts/test/fr-practice.mjs
 node scripts/test/fr-path.mjs
 node scripts/target/exam-es-check.mjs
@@ -616,3 +618,5 @@ node scripts/test/tl-placement.mjs
 node scripts/content-qa/level-fit.mjs
 node scripts/test/level-fit.mjs
 node scripts/test/cefrj-grammar.mjs
+node scripts/test/sync-algebra.mjs
+node scripts/test/srs-property.mjs

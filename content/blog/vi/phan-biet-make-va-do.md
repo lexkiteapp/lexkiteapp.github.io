@@ -46,7 +46,7 @@ quiz: [
 ---
 **Phân biệt make và do** dựa trên một quy tắc gốc: **make** là *tạo ra* một thứ mới, chú ý vào kết quả (*make a cake, make a plan, make a decision*); **do** là *thực hiện* một hoạt động, công việc, chú ý vào hành động (*do homework, do the dishes, do research*). Ngoài quy tắc đó có một nhóm cụm cố định phải học thuộc, như *make a mistake*, *do someone a favour*. Với từ chung chung như *something, anything, nothing*, gần như luôn dùng **do**.
 
-Người Việt hay nhầm vì cả hai đều dịch là "làm": làm bánh, làm bài tập, làm sai, làm ơn. Bài này giải thích quy tắc, liệt kê 40 cụm hay gặp theo nhóm, so sánh thêm với *take*, và kết thúc bằng bài tập có đáp án.
+Người Việt hay nhầm vì cả hai đều dịch là "làm": làm bánh, làm bài tập, làm sai, làm ơn. Bài này giải thích quy tắc, liệt kê 40 cụm hay gặp theo nhóm, so sánh thêm với *take*, và kết thúc bằng bài tập có đáp án. Nếu anh/chị còn lẫn lộn các động từ nói, bài [say, tell, speak, talk khác nhau thế nào](/vi/blog/say-tell-speak-talk-khac-nhau-the-nao/) giải thích từng mẫu câu.
 
 ## Phân biệt make và do: quy tắc cốt lõi
 
