@@ -94,16 +94,17 @@ for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['light', 'dark
   const go = await page.$('#go'); if (go) { await go.click().catch(() => {}); await page.waitForTimeout(1800); }
   // Đi bài đầu: chụp câu đầu + từng bước tới màn thưởng (tối đa 14 ảnh, không chấm, lỗi không làm hỏng lần chụp). Đếm chạm ghi ở first-lesson.txt
   if (go) try {
-    let taps = 1, tries = 0, lastQ = ''; const t0 = Date.now(), log = [];
+    let taps = 1, tries = 0, lastQ = ''; const known = []; const t0 = Date.now(), log = [];
     for (let i = 0; i < 70; i++) {
       await page.addStyleTag({ content: still }).catch(() => {});
       await page.evaluate(() => { const t = document.getElementById('toast'); if (t) { t.classList.remove('show'); t._msg = null; } }).catch(() => {});
+      const fbt = await page.evaluate(() => { const n = document.querySelector('#lsnNext'); if (!n) return ''; let e = n; for (let k = 0; k < 4 && e.parentElement; k++) e = e.parentElement; return e.innerText || ''; }).catch(() => ''); if (fbt) known.push(fbt);
       const reward = await page.evaluate(() => !/practice\/learn/.test(location.hash) || !!document.querySelector('.celebrate, [data-reward], .reward') || /\+\d+\s*XP/.test((document.getElementById('view') || document.body).innerText.slice(0, 600)) && !document.querySelector('.option, [data-opt]'));
       const nm = i === 0 ? 'lesson q1' : reward ? 'lesson reward' : 'lesson step ' + i, f = `${OUT}/shots/${vn}-${scheme}-${safe(nm)}.jpg`;
       if (i < 4 || i % 6 === 0 || reward) { await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: nm, f }); } log.push(`${nm}\t${page.url().split('#')[1] || ''}\t${taps} chạm\t${((Date.now() - t0) / 1000).toFixed(1)}s`);
       if (reward && i > 0) break;
       const cont = await page.locator('button, a.btn').filter({ hasText: /^\\s*(continue|next|check|got it|finish|done|let's go|tiếp)/i }).locator('visible=true').last().elementHandle({ timeout: 800 }).catch(() => null);
-      const btn = (await page.$('#lsnNext:not([disabled]), #lsnGo:not([disabled])')) || cont || (await (async () => { const q = await page.evaluate(() => ((document.querySelector('#lsnBody, #view') || {}).innerText || '').slice(0, 60)); tries = q === lastQ ? tries + 1 : 0; lastQ = q; const os = await page.$$('.option:not([disabled]), [data-opt]:not([disabled])'); return os.length ? os[tries % os.length] : null; })()) || (await page.$('[data-lk-primary]:not([disabled]), #view .btn.primary:not([disabled])'));
+      const btn = (await page.$('#lsnNext:not([disabled]), #lsnGo:not([disabled])')) || cont || (await (async () => { const q = await page.evaluate(() => ((document.querySelector('#lsnBody, #view') || {}).innerText || '').slice(0, 60)); tries = q === lastQ ? tries + 1 : 0; lastQ = q; const os = await page.$$('.option:not([disabled]), [data-opt]:not([disabled])'); if (!os.length) return null; for (const o of os) { const tx = ((await o.innerText().catch(() => '')) || '').replace(/^\s*\d+\s*/, '').trim(); if (tx.length > 3 && known.some(k => k.includes(tx))) return o; } return os[tries % os.length]; })()) || (await page.$('[data-lk-primary]:not([disabled]), #view .btn.primary:not([disabled])'));
       if (!btn) break; await btn.evaluate(e => e.click()).catch(() => {}); taps++; await page.waitForTimeout(700);
     }
     fs.appendFileSync(`${OUT}/first-lesson.txt`, `${vn} ${scheme}\n${log.join('\n')}\n`);
