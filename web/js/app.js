@@ -285,7 +285,16 @@
   const lean = () => { const c = navigator.connection || {}; return !!c.saveData || /(^|-)2g|3g/.test(c.effectiveType || '') || (navigator.deviceMemory && navigator.deviceMemory <= 2); };
   // Tải sẵn mọi gói vào bộ đệm trình duyệt KHÔNG thực thi (<link rel=prefetch>, ưu tiên thấp) → trang đầu không bị khựng,
   // vào trang khác thì gói đã có sẵn, chỉ còn bước thực thi. (Trước đây thực thi hết ~1 MB JS → chặn luồng chính ~3 s)
-  App.prefetchAll = () => { if (!Store.isExtension && lean()) return; idle(() => { const have = new Set([...document.querySelectorAll('script[src],link[rel=prefetch]')].map(x => x.getAttribute('src') || x.getAttribute('href'))); [...new Set(Object.values(BUNDLES).flat())].filter(f => typeof f === 'string' && /\.js$/.test(f) && !have.has(f)).forEach(f => { const l = document.createElement('link'); l.rel = 'prefetch'; l.as = 'script'; l.href = f; document.head.appendChild(l); }); }); };
+  // Hàng đợi chậm: mỗi lô 3 file, chỉ khi máy rảnh + tab đang hiện + mạng không yếu (rtt/downlink) → không tranh băng thông/CPU với màn đang dùng; gói của trang đang mở xếp trước
+  let pfQ = null, pfBusy = false;
+  const weak = () => { const c = navigator.connection || {}; return lean() || (c.rtt && c.rtt > 400) || (c.downlink && c.downlink < 1.5); };
+  const pfStep = () => {
+    if (pfBusy || !pfQ || !pfQ.length) return;
+    if (document.hidden || weak()) { pfBusy = true; setTimeout(() => { pfBusy = false; if (!(Store.isExtension ? false : weak())) pfStep(); }, 15000); return; }
+    pfBusy = true;
+    idle(() => { pfQ.splice(0, 3).forEach(f => { const l = document.createElement('link'); l.rel = 'prefetch'; l.as = 'script'; l.href = f; document.head.appendChild(l); }); setTimeout(() => { pfBusy = false; pfStep(); }, 1200); });
+  };
+  App.prefetchAll = () => { if (pfQ || (!Store.isExtension && weak())) return; const have = new Set([...document.querySelectorAll('script[src],link[rel=prefetch]')].map(x => x.getAttribute('src') || x.getAttribute('href'))); const cur = (location.hash.slice(2).split(/[/?]/)[0]); const first = [].concat(ROUTE_BUNDLE[cur] || []).flatMap(n => BUNDLES[n] || []); pfQ = [...new Set([...first, ...Object.values(BUNDLES).flat()])].filter(f => typeof f === 'string' && /\.js$/.test(f) && !have.has(f)); setTimeout(pfStep, 3000); };
 
 
   // Làm mới phiên âm của thẻ lưu từ bản cũ (trước khi chọn IPA theo từ loại): chạy ngầm lúc rảnh, chậm rãi, mỗi thẻ 1 lần
