@@ -20,7 +20,7 @@ ok(/!\(window\.Target && Target\.hub\(arg, query\)\)/.test(src('web/js/app.js'))
 ok(/Target\.hub\(arg, q\)\)\)\) return false/.test(src('web/js/exit-guard.js')), 'exit-guard.js: hub không phải màn học (không nút X)');
 ok(/Target\.tabOf\(arg\); if \(tt === 'vocab' \|\| tt === 'tests' \|\| tt === 'skills'\) return tt/.test(src('web/js/ux1.js')), 'ux1 tabOf: tô đúng tab');
 ok(/tlhub: \['cpack\/es-app\/hubs-ui\.js'\]/.test(src('web/js/bundles.js')), 'bundles.js: gói lười tlhub');
-ok(/exam: tl && tl !== 'en' \? \(\/\^\[ABC\]\[12\]\$\/\.test\(lv\) \? lv : 'A1'\) : X\.short/.test(src('web/js/st/v2/runtime.js')), 'chip đầu trang: ngôn ngữ đích hiện cấp (A1…), không IELTS');
+ok(/if \(tl && tl !== 'en'\) \{[^\n]*lv = \/\^\[ABC\]\[12\]\$\/\.test\(lv\) \? lv : 'A1'; \}[^\n]*\n\s*return \{ exam: lv \|\| X\.short,/.test(src('web/js/st/v2/runtime.js')), 'chip đầu trang: ngôn ngữ đích hiện cấp (A1…), không IELTS');
 ok(/\(tlc && !\(tlD && self\.ST2 && ST2\['today-rail'\]\)\)\) \{ r\.innerHTML = ''; return; \}/.test(src('web/js/ux1.js')) && /tlD && \(tlD\[0\] === location\.hash \|\| tlc\)/.test(src('web/js/ux1.js')), 'cột phải desktop: ngôn ngữ đích dùng dữ liệu Hôm nay của nó, chưa có thì trống (không mục tiêu IELTS)');
 
 // hubs-ui.js với môi trường giả
