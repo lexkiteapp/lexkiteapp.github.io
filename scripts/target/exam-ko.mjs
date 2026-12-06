@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { pack as koReading } from './exam-ko-reading.mjs';
 
 export const D = 'content/exams/ko/', SETS = ['topik1-1', 'topik1-2', 'topik2-1', 'topik2-2'];
 export const L15 = ['en', 'vi', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'];
@@ -63,16 +64,17 @@ export function check(sets = load(), { allLangs = false } = {}) {
 }
 
 // Gói tải lười: x-TOPIK1/2.js (câu đọc + câu viết) + x-ui-<ngôn ngữ>.js (nhãn + lời giải của ngôn ngữ đó). Phần nghe CHƯA đóng gói vì chưa có audio.
+// 읽기 đoạn văn (korean-reading.md, exam-ko-reading.mjs): gói x-TOPIK2-dk.js + cờ dk của cấp + khoá dkwhy trong x-ui (cùng dạng hook EXT.ja.extra của buildExam)
 export const OUT = 'web/packs/tl/ko/drill/';
 export function pack(sets = load()) {
-  const ui = JSON.parse(fs.readFileSync(D + 'ui.json', 'utf8')), files = {};
+  const ui = JSON.parse(fs.readFileSync(D + 'ui.json', 'utf8')), XT = koReading(), files = { ...XT.files };
   const js = (k, key, v) => `self.KOX=self.KOX||{};(KOX.${k}=KOX.${k}||{})[${JSON.stringify(key)}]=${JSON.stringify(v)};\n`;
   for (const n of [1, 2]) {
     const e = SETS.filter(s => s.startsWith(`topik${n}-`)).map(s => ({
       c: sets[s].items.filter(i => i.section === 'read').map(i => [i.q, i.passage || '', i.options, i.answer, i.id]),
       w: (sets[s].writing || []).map(w => [w.n, w.prompt, w.min, w.max, w.sample, `${s}-w${w.n}`]),
     }));
-    files[`x-TOPIK${n}.js`] = js('x', `TOPIK${n}`, { p: e[0].w.length ? ['rd', 'wr'] : ['rd'], sp: {}, e });
+    files[`x-TOPIK${n}.js`] = js('x', `TOPIK${n}`, { p: e[0].w.length ? ['rd', 'wr'] : ['rd'], sp: {}, e, ...XT.lv[`TOPIK${n}`] });
   }
   for (const l of L15) {
     const why = {};
@@ -80,7 +82,7 @@ export function pack(sets = load()) {
       for (const i of sets[s].items) if (i.section === 'read') why[i.id] = i.why[l];
       for (const w of sets[s].writing || []) why[`${s}-w${w.n}`] = w.why[l];
     }
-    files[`x-ui-${l}.js`] = js('xl', l, { ...ui[l], why });
+    files[`x-ui-${l}.js`] = js('xl', l, { ...ui[l], why, ...XT.ui[l] });
   }
   return files;
 }

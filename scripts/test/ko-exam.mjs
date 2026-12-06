@@ -41,7 +41,7 @@ const { App, UI } = w, $ = x => w.document.querySelector(x), $$ = x => [...w.doc
 App.loadScript = async src => { loaded.push(src); w.eval(fs.readFileSync(path.join(WEB, src), 'utf8')); };
 const spoken = []; UI.tts = x => spoken.push(x); App.reward = async () => {};
 await App.esexam(undefined, undefined, undefined, 'ko'); await tick(80);
-ok($$('section.card').length === 2 && /TOPIK I\b/.test($('#x-TOPIK1 h3').textContent) && $$('a.btn[href*="/practice/kox?"]').length === 6 && !$('a.btn[href*="p=ls"]') && !$('a.btn[href*="p=sp"]'), 'danh sách: TOPIK I (đọc) + TOPIK II (đọc, viết), không nghe/nói');
+ok($$('section.card').length === 2 && /TOPIK I\b/.test($('#x-TOPIK1 h3').textContent) && $$('a.btn[href*="/practice/kox?"]').length === 8 && $$('a.btn[href*="lv=TOPIK2&"][href*="p=dk"]').length === 2 && !$('a.btn[href*="p=ls"]') && !$('a.btn[href*="p=sp"]'), 'danh sách: TOPIK I (đọc) + TOPIK II (đọc, viết, 읽기 đoạn văn – ko-reading.mjs), không nghe/nói');
 ok(!/null|undefined|NaN|Tatoeba/.test(App.view.textContent), 'không in null/undefined, không ghi công Tatoeba cho đề tự soạn');
 ok(loaded.every(f => f.startsWith('packs/tl/ko/drill/')), 'chỉ tải gói web/packs/tl/ko/drill');
 const first = w.KOX.x.TOPIK1.e[0].c[0];
