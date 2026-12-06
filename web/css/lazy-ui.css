@@ -416,7 +416,7 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 #camBody .lq-opts label, #camBody .btn.sm, #camBody .toeic-u .btn, #camBody details > summary { min-height: 44px; }
 #camBody .lq-opts label { display: flex; align-items: center; gap: var(--sp-2); }
 #camBody .btn.sm { min-width: 44px; display: inline-flex; align-items: center; justify-content: center; }
-.cam-clock { flex: none; color: var(--text); vertical-align: middle; }
+.cam-clock { flex: none; color: #1f2937; vertical-align: middle; } /* mặt trắng cố định → kim luôn tối, đọc được ở nền tối */
 .cam-opt { display: inline-flex; align-items: center; gap: var(--sp-2); font-weight: 600; }
 .cam-notice { display: flex; align-items: flex-start; gap: var(--sp-3); margin: var(--sp-2) 0; border-inline-start: 4px solid var(--primary); }
 .cam-sign { flex: none; color: var(--primary-text, var(--primary)); }

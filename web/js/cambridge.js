@@ -60,6 +60,7 @@
     const tabs = `<div class="tabs" role="tablist" style="margin-bottom:.8rem">${Object.entries(PAPERS).map(([k, [ic, nm]]) => `<a role="tab" aria-selected="${k === p}" class="${k === p ? 'on' : ''}" href="#/cambridge/${T.id}?p=${k}">${ic} ${PN(nm)}</a>`).join('')}</div>`;
     view.innerHTML = head(`🎓 ${esc(T.title)}`, `<a href="#/cambridge">← Cambridge English</a>`) + tabs + '<div id="camBody"></div>';
     const body = $('#camBody');
+    tabsIntoView();
     if (p === 'speaking') return speaking(T, body);
     const { P, groups, html } = build(T, p);
     body.innerHTML = html
