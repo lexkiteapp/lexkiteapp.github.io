@@ -136,4 +136,4 @@ Mọi workflow dùng chung 5.000 lệnh/giờ. Đo 09:10–11:30 VN (403 "rate l
 - Ratchet `scripts/ci/zizmor-ratchet.mjs` theo (luật|tệp) so với `scripts/ci/zizmor.known.json`: phát hiện mới → đỏ; giảm → siết bằng `--update`. Baseline 06/12: 1055 phát hiện cũ, `unpinned-uses` = 0.
 
 ## Hàng việc máy đọc được (R8, 06/12)
-Việc = issue nhãn `queue` + `zone:<z>`, số ưu tiên đầu tiêu đề (`P1 …`). `node scripts/ci/queue-report.mjs next --zone <z>` trả việc kế nếu vùng còn <2 PR mở (đếm theo nhãn `zone:<z>` của PR, không theo phiên). Việc chờ owner: nhãn `owner`; `queue-report.mjs owner` cập nhật tại chỗ issue "Chờ owner" (tick coordinator gọi mỗi giờ; ghim 1 lần).
+Việc = issue nhãn `queue` + `zone:<z>`, số ưu tiên đầu tiêu đề (`P1 …`); `next` tự suy vùng PR từ tệp đổi và gắn nhãn `zone:<z>` cho PR chưa có. `node scripts/ci/queue-report.mjs next --zone <z>` trả việc kế nếu vùng còn <2 PR mở (đếm theo nhãn `zone:<z>` của PR, không theo phiên). Việc chờ owner: nhãn `owner`; `queue-report.mjs owner` cập nhật tại chỗ issue "Chờ owner" (tick coordinator gọi mỗi giờ; ghim 1 lần).
