@@ -20,7 +20,7 @@
   // ---------- 5 tab ----------
   const TABS = () => [['home', '#/home', 'house', t('Hôm nay')], ['vocab', '#/vocab', 'book-open', t('Từ vựng')], ['skills', '#/skills', 'target', t('Kỹ năng')], ['tests', '#/tests', 'flag', t('Thi')], ['me', '#/me', 'user', t('Tôi')]];
   const ME = ['me', 'goal', 'stats', 'mistakes', 'settings', 'class', 'method', 'resources', 'tracks', 'streak', 'contact', 'outcome', 'handoff', 'qstats', 'report'];
-  const tabOf = (name, arg) => { if (!name || ['home', 'lesson', 'path', 'day', 'league'].includes(name) || (name === 'practice' && /^[a-z]{2}d$/.test(arg || ''))) return 'home'; if (ME.includes(name)) return 'me'; const tt = name === 'practice' && window.Target && Target.tabOf(arg); if (tt === 'vocab' || tt === 'tests' || tt === 'skills') return tt; const o = (navOf0 ? navOf0(name, arg) : [])[0]; return o === 'vocab' || o === 'tests' ? o : 'skills'; }; // còn lại (#/train, #/say, #/call…) thuộc Kỹ năng
+  const tabOf = (name, arg) => { if (!name || ['home', 'lesson', 'path', 'day', 'league'].includes(name) || (name === 'practice' && /^[a-z]{2}d$/.test(arg || ''))) return 'home'; if (ME.includes(name)) return 'me'; const o = (navOf0 ? navOf0(name, arg) : [])[0]; return o === 'vocab' || o === 'tests' ? o : 'skills'; }; // còn lại (#/train, #/say, #/call…) thuộc Kỹ năng
   const SKN = () => ({ listening: t('Nghe hiểu'), reading: t('Đọc hiểu'), writing: t('Viết'), speaking: t('Nói') });
   const navOf0 = App.navOf, crumb0 = App.crumb, after0 = App.afterRoute;
   App.navOf = (name, arg) => { if (!on()) return navOf0 ? navOf0(name, arg) : [name, name]; const k = tabOf(name, arg); return [k, k]; };
@@ -66,7 +66,7 @@
   const TRACK_LO = { comm: 1, toeic: 2, toefl: 3, work: 2 };
   const selfLevel = c => { const sid = c && c.lv && c.lv[c.cur] && c.lv[c.cur].s, m = /^([a-z]+)(\d)$/.exec(sid || ''); return m && TRACK_LO[m[1]] ? TRACK_LO[m[1]] + (+m[2] - 1) : 0; };
   const level = () => { const p = (state.settings || {}).placement; if (p) { const n = cefrN(p.vCefr || p.gCefr); if (n) return n; if (p.band) return p.band >= 7 ? 5 : p.band >= 5.5 ? 4 : p.band >= 4.5 ? 3 : 2; } return selfLevel((state.settings || {}).tracks) || 2; }; // chưa kiểm tra → tự chọn lúc thiết lập, không có → A2
-  // Điểm dự đoán: thi thử TOEIC · kiểm tra trình độ; IELTS đọc bất đồng bộ
+  // Điểm hiện tại (dự đoán) từ dữ liệu có sẵn: thi thử TOEIC · kiểm tra trình độ (band/CEFR); IELTS thi thử 4 kỹ năng đọc bất đồng bộ
   const current = ex => { const s = state.settings || {}, g = state.game || {}, p = s.placement;
     if (ex === 'toeic') { const x = (g.toeicTests || []).slice(-1)[0]; return x ? String(x.total) : ''; }
     if (ex === 'general') return p ? (p.vCefr || '') : '';
@@ -94,7 +94,7 @@
       <p class="center"><a class="small" href="#/placement">${ic('compass')} ${t('Kiểm tra trình độ (5 phút)')}</a></p></div>`;
     view.querySelectorAll('[data-pk]').forEach(b => { b.onclick = () => choose(b.dataset.pk, b.dataset.tg); });
   }
-  // 🧭 Chưa rõ trình độ → mời kiểm tra 5 phút (Bỏ qua: settings.plSkip)
+  // 🧭 Chọn kỳ thi mà chưa rõ trình độ → mời kiểm tra đầu vào 5 phút trước bài đầu; không ép (Bỏ qua nhớ theo settings.plSkip, đồng bộ).
   const needLevel = () => { const s = state.settings || {}; return on() && picked() && exam() !== 'general' && !s.placement && !s.plSkip && !Object.keys((s.tracks || {}).lv || {}).length; };
   function levelInvite(then) {
     const box = UI.modal(`<h2 style="margin-top:0">${ic('compass')} ${t('Biết trình độ để xếp lộ trình đúng sức')}</h2><p class="muted">${t('Bài kiểm tra ngắn giúp bạn bắt đầu đúng chặng. Không bắt buộc, làm sau cũng được.')}</p><div class="row center"><a class="btn primary" id="lvlGo" href="#/placement">${t('Kiểm tra trình độ (5 phút)')}</a><button type="button" class="btn" id="lvlSkip">${t('Bỏ qua')}</button></div>`);
@@ -211,7 +211,7 @@
   }
 
   // ---------- 🏠 Home v2 "Hôm nay" (docs/HOME-V2.md · khung Stitch tự sinh web/js/st/v2/today*.js) ----------
-  // Chỉ dữ liệu THẬT (khối rỗng → gỡ)
+  // Chỉ dữ liệu THẬT (khối không dữ liệu → gỡ). Điện thoại: today/today-new · ≥ 1024 px: today-desk + today-rail.
   const DSK = () => matchMedia('(min-width: 1024px)').matches;
   const MINS = { ielts: 165, ieltsgt: 165, toeic: 120, toefl: 120 };
   const PLAN_TTL = 30e3; let planC = null; // nhớ 30 s; đổi kỳ thi / vừa học → tính lại
@@ -259,7 +259,7 @@
     if (!v && legacy && window.League && League.renderHomeCard) League.renderHomeCard(legacy);
   }
   const prune = root => root.querySelectorAll('[data-show="0"]').forEach(x => x.remove());
-  // Một lối nhắc ôn: còn việc ôn → gỡ khối "phai dần"
+  // Một lối nhắc ôn: kế hoạch còn việc ôn → gỡ khối "phai dần" + số trên ô Từ cần ôn (ô vẫn dẫn tới #/review)
   const oneReview = d => { if (d.p.items.some(x => x.href === '#/review' && x.tag !== '✓')) { d.r.due = 0; d.q.dueN = 0; } };
   // Đầu Hôm nay trên điện thoại: dùng lại ô tìm #gq, #notifBtn, nút sáng/tối, bộ chọn kỳ thi.
   const headBtns = root => { const el = id => document.getElementById(id), on = (a, f) => root.querySelectorAll(`[data-act="${a}"]`).forEach(b => b.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); f(); }));
@@ -334,13 +334,12 @@
   let tlD = null; // [hash, dữ liệu] Hôm nay ngôn ngữ đích gần nhất
   function rail() {
     const r = document.getElementById('ux1Rail'); if (!r) return;
-    const tlc = window.Target && Target.cur() !== 'en'; // tl: chỉ dữ liệu Hôm nay của tl
-    if (document.body.classList.contains('focus') || !matchMedia('(min-width: 1024px)').matches || (tlc && !(tlD && self.ST2 && ST2['today-rail']))) { r.innerHTML = ''; return; }
+    if (document.body.classList.contains('focus') || !matchMedia('(min-width: 1024px)').matches) { r.innerHTML = ''; return; }
     const promo = `<section class="card ux1-promo"><a class="btn sm" data-get-app="rail" hidden href="#/me">${ic('smartphone')} ${t('Tải app')}</a><a class="btn sm" data-ext-cta="rail" hidden href="#/me">${ic('puzzle')} ${t('Thêm vào Chrome')}</a></section>`;
     const tail = () => { if (App.getApp) App.getApp(r).then(() => { if (window.LKExt) LKExt.scan(r); }).catch(() => {}); };
     if (self.ST2 && ST2['today-rail']) { // 🎨 Stitch v2 cột phải (desk Home v2)
       const tok = r.dataset.tok = String(Date.now() + Math.random());
-      (tlD && (tlD[0] === location.hash || tlc) ? Promise.resolve(tlD[1]) : homeBase()).then(b => { if (r.dataset.tok !== tok || !document.body.contains(r)) return;
+      (tlD && tlD[0] === location.hash ? Promise.resolve(tlD[1]) : homeBase()).then(b => { if (r.dataset.tok !== tok || !document.body.contains(r)) return;
         const o = ST2['today-rail'](b);
         r.innerHTML = `<div class="v2s-today-rail"><div class="${o.root.replace(/\bmin-h-screen\b/, '')}">${o.main}</div></div><div id="ux1League"></div>${promo}`;
         const v = r.firstElementChild; ST2.css && ST2.css('today-rail', v); if (b.noEx) v.querySelectorAll('[data-blk="exam"]').forEach(x => x.remove()); prune(v); fillLeague(v, document.getElementById('ux1League')); tail();
@@ -365,7 +364,7 @@
     [t('Thêm'), '', [['#/home?all=1', 'calendar', t('Kế hoạch hôm nay')], ['#/handsfree', 'headphones', t('Học rảnh tay')], ['#/reflex', 'brain', t('Phản xạ 60 giây')], ['#/lesson', 'sparkles', t('Bài học trộn')], ['#/tracks', 'compass', t('Gói học')], ['#/class', 'school', t('Lớp học')], ['#/resources', 'globe', t('Tài nguyên miễn phí')], ['#/method', 'flask-conical', t('Cách Lexkite giúp bạn nhớ lâu')]]],
   ];
   // 🎨 Stitch v2 "Practice" (khung tự sinh web/js/st/v2/practice.js · bind/practice.json): thẻ kỳ thi, nước rút hằng ngày, 8 mô-đun, hàng thi thử.
-  // Mục còn lại của GROUPS(): cùng khuôn ô mô-đun
+  // Mọi mục còn lại của GROUPS() vẫn có: cùng khuôn ô mô-đun, huy hiệu = tên nhóm (không cắt tính năng nào).
   // @icons headphones menu_book edit mic auto_fix_high graphic_eq call auto_stories school work account_balance flag checklist explore bar_chart map local_library edit_note bolt timer extension search text_fields grid_view forum groups event psychology auto_awesome public science
   const MS = { 'graduation-cap': 'school', briefcase: 'work', landmark: 'account_balance', flag: 'flag', 'clipboard-list': 'checklist', compass: 'explore', 'chart-column': 'bar_chart', map: 'map', library: 'local_library', 'notebook-pen': 'edit_note', zap: 'bolt', timer: 'timer', puzzle: 'extension', search: 'search', 'a-large-small': 'text_fields', 'book-a': 'menu_book', 'layout-grid': 'grid_view', headphones: 'headphones', newspaper: 'menu_book', 'pen-line': 'edit', mic: 'mic', ruler: 'auto_fix_high', 'audio-lines': 'graphic_eq', 'message-circle': 'forum', school: 'school', users: 'groups', phone: 'call', pencil: 'edit', calendar: 'event', brain: 'psychology', sparkles: 'auto_awesome', globe: 'public', 'flask-conical': 'science' };
   const FOCUS = ['#/skill/listening', '#/skill/reading', '#/skill/writing', '#/skill/speaking', '#/grammar', '#/pron', '#/call']; // 7 ô đầu = mục có sẵn của nhóm Kỹ năng; ô 8 = Truyện
@@ -412,7 +411,7 @@
       + GROUPS().map(([h, big, items]) => `<h2 class="set-h ux1-gh">${esc(h)}</h2><div class="ux1-tiles${big ? ' big' : ''}">${items.map(([href, i, n, d]) => `<a class="ux1-tile" href="${href}"><span class="ux1-ti" aria-hidden="true">${ic(i)}</span><b>${esc(n)}</b>${big && d ? `<small>${esc(d)}</small>` : ''}</a>`).join('')}</div>`).join('');
   };
 
-  // Bong bóng Hôm nay = TeacherBubble (docs/specs/teacher-bubble.md)
+  // Bong bóng Hôm nay = TeacherBubble (js/teacher-bubble.js, tải lười; docs/specs/teacher-bubble.md): chữ gõ 1 lần/ngày, 🔊 Ama đọc, miệng/vòng nghỉ bằng TeacherRig.
   // chỗ giữ nút 🔊 của TeacherBubble: cùng dấu chân dòng với .tb-snd (44 px + lề trái 2 px, cao dòng 16 px nhờ lề âm -14 px) – cổng teacher-bubble.mjs đọc đúng hằng này
   const TB_SLOT = '<span class="tb-snd-slot" aria-hidden="true" style="display:inline-block;width:46px;height:16px;vertical-align:middle"></span>';
   function sayIn(root, say, lost, mood) {
