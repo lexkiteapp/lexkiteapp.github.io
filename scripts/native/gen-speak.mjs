@@ -511,7 +511,7 @@ async function reflexVectors() {
 
 // ================================================================== #/rtype (web/js/rtype.js: Reading practice by question type) ==================================================================
 const RTFILES = ['web/js/lexis.js', 'web/js/qengine.js', 'web/js/qtips.js'];
-const RT_DATA = ['web/js/readtest/_i.js', ...Array.from({ length: 10 }, (_, i) => `web/js/readtest/test${i + 1}.js`).filter(f => fs.existsSync(path.join(ROOT, f))), ...fs.readdirSync(path.join(ROOT, 'web/js/readtest')).filter(f => /^explain-[a-g]\.js$/.test(f)).sort().map(f => 'web/js/readtest/' + f)];
+const RT_DATA = ['web/cpack/readtest/_i.js', ...Array.from({ length: 10 }, (_, i) => `web/cpack/readtest/test${i + 1}.js`).filter(f => fs.existsSync(path.join(ROOT, f))), ...fs.readdirSync(path.join(ROOT, 'web/cpack/readtest')).filter(f => /^explain-[a-g]\.js$/.test(f)).sort().map(f => 'web/cpack/readtest/' + f)];
 const RT_KINDS = ['completion', 'tfng', 'ynng', 'mcq', 'multi', 'headings', 'info', 'features'];
 let RTC = null;
 /** READTESTS cut to ONE group per question kind (+ the explanations of those questions); the full IELTS reading tests belong to the P09 (mock test) pack. */
@@ -692,7 +692,7 @@ async function speakBody(starter) {
   const samples = Object.fromEntries(Object.entries(C.SAMPLES).filter(([k]) => !starter || qs.has(k)));
   const pronKeep = starter ? C.PRON.filter((l, i) => i < 6 || ['th-sounds', 'weak-forms'].includes(l.id)) : C.PRON;
   return { speaking: { bank, samples, parts: S.parts, fillers: S.fillers, tips: S.tips }, pron: { lessons: clone(pronKeep), pairs: clone(C.pairs), coach: clone(C.coach) }, roleplay: { scripts: starter ? C.ROLEPLAY.filter(s => s.kind === 'everyday').slice(0, 6) : C.ROLEPLAY, ...rpConsts() }, consts: { weak: C.WEAK, similarity: 'lesson.json similarity', speakScore: clone((await speakScoreVectors()).cal) },
-    sources: { say: 'https://lexkite.com/data/say.json (4 series, ~39 KB: not repeated here)', situations: 'cpack/speak/s/<id>.js (#/speak, flag speak_pack): SPK_B bodies are JSON after "= " in the first statement; translations are positional arrays (SPK_T) merged by SPK_fill', readtests: 'rtype: the P09 reading-test pack (web/js/readtest/test*.js + explain-*.js)' } };
+    sources: { say: 'https://lexkite.com/data/say.json (4 series, ~39 KB: not repeated here)', situations: 'cpack/speak/s/<id>.js (#/speak, flag speak_pack): SPK_B bodies are JSON after "= " in the first statement; translations are positional arrays (SPK_T) merged by SPK_fill', readtests: 'rtype: the P09 reading-test pack (web/cpack/readtest/test*.js + explain-*.js)' } };
 }
 const hash12 = o => crypto.createHash('sha256').update(JSON.stringify(o)).digest('hex').slice(0, 12);
 /** Text of web/data/speak-pack.json: the COMPLETE content of the P07 screens (speaking bank + sample answers, 56 pronunciation lessons + pair/coach data, 31 roleplay scripts) + constants read from the web code. v = content hash. */
