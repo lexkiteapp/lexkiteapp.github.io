@@ -1,4 +1,4 @@
-// Luồng NGƯỜI MỚI thật (Playwright): welcome → setup → ngày 1 → vài câu → thoát → quay lại (ngày 2 giả lập) → ôn.
+// Luồng NGƯỜI MỚI thật (Playwright): welcome → setup → ngày 1 → vài câu → thoát → quay lại (ngày 2 giả lập) → ôn → bài đích chỉ bằng bàn phím (aria-live) → tắt mạng mở lại bài ngày.
 // Đo (không chấm cảm tính): số chạm tới câu đầu, thời gian tới câu đầu, phản hồi sau trả lời, thanh tiến độ, âm/mic tắt được,
 // lối vào cạnh tranh ở Hôm nay, lỗi console. Ra learn-walk-out/report.md + ảnh. Chạy: node scripts/test/learn-walk.mjs http://localhost:8080 learn-walk-out
 import { chromium } from 'playwright';
@@ -62,6 +62,30 @@ for (const [vp, w, h] of [['390', 390, 844], ['1280', 1280, 800]]) {
   const cta = await p.locator('a[href*="path"], a[href*="review"], button.primary, a.btn.primary').first().isVisible().catch(() => false);
   row(vp, 'day2-home', 'có 1 nút tiếp tục nổi bật', cta, cta);
   row(vp, 'day2-home', 'có mục tiêu/streak hiện', await p.getByText(/streak|chuỗi|🔥|goal|mục tiêu/i).first().isVisible().catch(() => false), true);
+  // ⌨️ + aria-live + 📴: bài ngôn ngữ đích chỉ bằng bàn phím (1–9 chọn · Enter kiểm tra · Enter tiếp tục), trình đọc màn hình nghe đúng/sai (#fxLive),
+  // rồi tắt mạng và mở lại bài ngày + bài từ vựng (service worker phục vụ từ cache). LEARN-UX-GAP #1.
+  const live = () => p.evaluate(() => { const l = document.getElementById('fxLive'); return l && l.getAttribute('aria-live') ? l.textContent.trim() : ''; });
+  const kbRun = async tag => {
+    await p.waitForTimeout(2500); await p.locator('body').click({ position: { x: 2, y: 2 } }).catch(() => {});
+    const n = await p.locator('#lsnBody [data-o]').count().catch(() => 0);
+    if (!n) { row(vp, tag, 'có câu chọn phương án', false, false); return; }
+    await p.keyboard.press('1'); await p.waitForTimeout(300);
+    row(vp, tag, 'phím 1 chọn phương án A', await p.locator('#lsnBody [data-o]').first().getAttribute('aria-pressed').catch(() => null) === 'true', true);
+    await p.keyboard.press('Enter'); await p.waitForTimeout(600);
+    row(vp, tag, 'Enter = Kiểm tra (hiện tấm phản hồi)', await p.locator('#lsnFoot:not([hidden]) #lsnNext').isVisible().catch(() => false), true);
+    const said = await live(); row(vp, tag, 'aria-live đọc đúng/sai', said || '–', !!said);
+    await shot(`7-${tag}`);
+    await p.keyboard.press('Enter'); await p.waitForTimeout(700);
+    row(vp, tag, 'Enter = Tiếp tục (sang câu kế)', !(await p.locator('#lsnFoot').count().catch(() => 1)), true);
+  };
+  await p.evaluate(() => { localStorage.setItem('lk.es', '1'); localStorage.setItem('lk.tl', 'es'); });
+  await p.goto(`${BASE}/app/#/practice/es`); await p.reload(); await kbRun('kbd-es'); // tải lại: service worker điều khiển trang, cache bài
+  await p.goto(`${BASE}/app/#/practice/esd`); await p.waitForTimeout(2500);
+  await ctx.setOffline(true);
+  await p.reload().catch(() => {}); await p.waitForTimeout(3000); await shot('8-offline-day');
+  row(vp, 'offline', 'Hôm nay/bài ngày mở khi tắt mạng', await p.locator('main').first().isVisible().catch(() => false) && !(await p.getByText(/ERR_INTERNET_DISCONNECTED|No internet/i).count().catch(() => 0)), true);
+  await p.evaluate(() => { location.hash = '#/practice/es'; }).catch(() => {}); await kbRun('offline-es');
+  await ctx.setOffline(false);
   await ctx.close();
 }
 await browser.close();
