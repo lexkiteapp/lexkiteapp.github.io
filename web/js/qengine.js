@@ -102,7 +102,7 @@
     return it.avif ? `<picture><source type="image/avif" srcset="${esc(src.replace(/\.jpe?g$/i, '.avif'))}">${img}</picture>` : img;
   };
   function groupHtml(gr, gi, tips) {
-    const head = `<div class="lq-instr">${gr.title ? `<b>${esc(gr.title)}</b><br>` : ''}<i>${esc(gr.instr)}</i></div>${tips && g.QT ? g.QT.box(g.QT.kindOf(gr)) : ''}`;
+    const head = `${gr.title || gr.instr ? `<div class="lq-instr">${gr.title ? `<b>${esc(gr.title)}</b>${gr.instr ? '<br>' : ''}` : ''}${gr.instr ? `<i>${esc(gr.instr)}</i>` : ''}</div>` : ''}${tips && g.QT ? g.QT.box(g.QT.kindOf(gr)) : ''}`;
     // TOEIC Part 1 (photo): ảnh + chỉ chữ (A)–(D); 4 câu mô tả chỉ nghe, hiện lại sau khi nộp (mark)
     if (gr.type === 'mcq' && gr.photo) return `<div class="lq-group">${head}${gr.items.map(it => `<div class="lq-item" data-item="${it.n}"><div><span class="qn">${it.n}</span> ${esc(it.q)}</div>
       ${photoHtml(it)}
@@ -144,7 +144,7 @@
     if (!bar) { root.insertAdjacentHTML('afterbegin', '<div class="qe-rv" role="region" aria-live="polite"></div>'); bar = $('.qe-rv', root); }
     const chips = (arr, cls) => arr.map(n => `<button type="button" class="qe-n ${cls}" data-rvq="${n.split('–')[0]}" aria-label="${esc(t('Đi tới câu {n}', { n }))}">${n}</button>`).join('');
     bar.setAttribute('aria-label', t('Câu cần xem lại'));
-    bar.innerHTML = `<span class="qe-rv-g"><b>${g.UI && g.UI.icon ? g.UI.icon('flag') : '🚩'} ${t('Xem lại sau')}</b> ${fl.length ? chips(fl, 'fl') : '<span class="muted">–</span>'}</span><span class="qe-rv-g"><b>${t('Chưa làm')}</b> ${unans.length ? chips(unans, '') : '<span class="muted">0</span>'}</span>`;
+    bar.innerHTML = `<span class="qe-rv-g"><b>${g.UI && g.UI.icon ? g.UI.icon('flag') : '🚩'} ${t('Xem lại sau')}</b> <span class="qe-cnt">${fl.length}</span> ${chips(fl, 'fl')}</span><span class="qe-rv-g"><b>${t('Chưa làm')}</b> <span class="qe-cnt">${unans.length}</span> ${chips(unans, '')}</span>`;
   }
   function reviewBind(root) {
     if (!root || !root.querySelectorAll || root._qeRv) return; root._qeRv = 1;

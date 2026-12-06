@@ -12,7 +12,7 @@
   d.addEventListener('DOMContentLoaded', function () {
     var b = d.createElement('button'), L = w.t ? t('Báo lỗi') : 'Report', html = d.documentElement, wide = w.matchMedia ? w.matchMedia('(min-width: 901px)') : null;
     b.type = 'button'; b.className = 'lk-rep'; b.id = 'lkRep'; b.title = L; b.setAttribute('data-i18n-title', 'Báo lỗi');
-    b.innerHTML = '<span class="ic"><svg class="i" aria-hidden="true"><use href="#i-flag"/></svg></span><span class="lk-rep-l" data-i18n="Báo lỗi">' + L + '</span>';
+    b.innerHTML = '<span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span><span class="lk-rep-l" data-i18n="Báo lỗi">' + L + '</span>';
     b.onclick = function () { b.disabled = true; load().then(function (R) { R.open(); }, function () {}).then(function () { b.disabled = false; }); };
     var place = function () { // rộng: chân thanh bên
       var f = d.querySelector('.side-foot'), side = !!(wide && wide.matches && f);
