@@ -357,7 +357,7 @@ object Reader {
         fun sentenceText(s: List<Any>) = s.joinToString("") { if (it is Lexis.Tok) it.text else it as String }
     }
     fun passage(r: Reading, lexis: Lexis, known: (String) -> Boolean = { false }, inDeck: (String) -> Boolean): Passage {
-        val p = lexis.markText(r.text, r.keywords.map { it.lowercase() }.toSet(), inDeck, known)
+        val p = lexis.markText(r.text, r.keywords.map { it.lowercase() }.toSet(), known = known, mine = inDeck)
         return Passage(p, COUNT_KEYS.associateWith { lexis.count(p, it) })
     }
     /** First sentence (whitespace collapsed) that contains the keyword token. */

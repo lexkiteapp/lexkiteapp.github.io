@@ -189,7 +189,7 @@ class Lexis(awl: Collection<String>, link: Collection<String>, phrases: List<Pai
 
     private fun esc(s: String) = s
     /** One sentence -> alternating plain [String] and [Tok]; adjacent plain text is merged, empty pieces dropped. */
-    fun markSentence(s: String, keywords: Set<String> = emptySet(), mine: (String) -> Boolean = { false }, known: (String) -> Boolean = { false }): List<Any> {
+    fun markSentence(s: String, keywords: Set<String> = emptySet(), known: (String) -> Boolean = { false }, mine: (String) -> Boolean = { false }): List<Any> {
         class Range(val a: Int, val b: Int, val type: String, val text: String)
         val ranges = phraseRe?.findAll(s)?.map { m -> val k = m.value.lowercase().replace(WS, " "); Range(m.range.first, m.range.last + 1, phraseType[k] ?: "col", k) }?.toList() ?: emptyList()
         val out = ArrayList<Any>(); val sb = StringBuilder()
@@ -221,8 +221,8 @@ class Lexis(awl: Collection<String>, link: Collection<String>, phrases: List<Pai
     }
     fun sentencesOf(p: String): List<String> = SENT.findAll(p).map { it.value }.toList().ifEmpty { listOf(p) }
     /** passage -> paragraphs (split on blank lines) -> sentences -> tokens. */
-    fun markText(text: String, keywords: Set<String> = emptySet(), mine: (String) -> Boolean = { false }, known: (String) -> Boolean = { false }): List<List<List<Any>>> =
-        BLANK.split(text).map { p -> sentencesOf(p).map { markSentence(it, keywords, mine, known) } }
+    fun markText(text: String, keywords: Set<String> = emptySet(), known: (String) -> Boolean = { false }, mine: (String) -> Boolean = { false }): List<List<List<Any>>> =
+        BLANK.split(text).map { p -> sentencesOf(p).map { markSentence(it, keywords, known, mine) } }
 
     /** Distinct words (by phrase when part of one) carrying highlight [k]; `link` also counts collocations. */
     fun count(passage: List<List<List<Any>>>, k: String): Int =
