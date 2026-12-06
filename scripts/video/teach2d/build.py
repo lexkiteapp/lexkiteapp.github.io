@@ -41,7 +41,7 @@ HG = json.load(open(f'{o.host}/geom.json')); EMBED = o.format == 'wide'
 LAYOUTS = dict(   # same cards / timing; only where the card region, captions and teacher sit (owner 29/10: varied layouts)
     corner=dict(region=[60, 324, 960, 1150], cap=[60, 1168, 960, 1282], host_h=640, host_cx=540),
     opener=dict(region=[60, 300, 960, 1145], cap=[60, 1156, 960, 1256], host_h=900, host_cx=540, head_top=1264),
-    big=dict(region=[60, 324, 960, 1148], cap=[60, 1156, 960, 1256], host_h=900, host_cx=540, head_top=1264),   # the opener's teacher size under the series chip
+    big=dict(region=[60, 324, 960, 1150], cap=[60, 1156, 960, 1256], host_h=900, host_cx=540, head_top=1264),   # the opener's teacher size under the series chip
     side=dict(region=[60, 324, 960, 1150], cap=[510, 1196, 960, 1364], cap_rows=2, host_h=760, host_cx=260),
     bubble=dict(region=[60, 324, 960, 1396], cap=[60, 1410, 610, 1496], host_h=744, host_cx=None, bubble=[632, 1440, 1032, 1840]))
 FMT = dict(short=dict(W=1080, H=1920, chip=[60, 236], safe=[48, 232, 960, 1497], **LAYOUTS[o.layout or 'corner']),
