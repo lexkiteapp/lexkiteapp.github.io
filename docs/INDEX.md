@@ -4,6 +4,7 @@
 > Test `scripts/test/docs-budget.mjs` (chạy trong `npm test`) FAIL nếu tài liệu thiếu ở đây hoặc vượt ngân sách dung lượng. Thêm doc mới = thêm 1 dòng vào đây.
 
 ## Tài liệu hiện hành (docs/)
+- [plans/top1-master-plan.md](plans/top1-master-plan.md) — Kế hoạch tổng top 1: số đo, 4 đợt, 27 brief, vùng tệp; đọc khi: chọn việc hoặc nhận brief
 - [reports/learner-analytics-2026-12-03.md](reports/learner-analytics-2026-12-03.md) — Phân tích người học 3/12 (retention, chuỗi, lỗi, top 10); đọc khi: chọn việc
 - [audit/ui-audit-1911.md](audit/ui-audit-1911.md) — Kết quả rà giao diện app 19/11 (bảng màn–lỗi–mức); đọc khi: sửa UI hoặc cần biết lỗi đã biết
 - [CSS-NOTES.md](CSS-NOTES.md) — Chú thích dài của web/css/style.css (neo theo selector, §n) chuyển ra khỏi khung app; đọc khi sửa khối CSS có dấu `CSS-NOTES §n`
