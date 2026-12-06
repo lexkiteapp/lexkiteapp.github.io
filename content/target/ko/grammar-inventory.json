@@ -1,5 +1,5 @@
 {
- "_doc": "Kho điểm ngữ pháp tiếng Hàn (chuẩn Seoul, TOPIK 1–4 ≈ A1–B2) của LexKite. 100% tự soạn: tên điểm, câu \"Can …\" và ví dụ là của LexKite, không chép giáo trình hay danh sách của Viện Quốc ngữ (CONTENT-RULES §1). tenses để trống tới khi bộ chia ko mở rộng (korean-course.md W2); lessons = id bài ko (chưa có → []); kiểm: node scripts/content-qa/grammar-map-check.mjs --tl ko; id điểm KHÔNG đổi/tái dùng.",
+ "_doc": "Kho điểm ngữ pháp tiếng Hàn (chuẩn Seoul, TOPIK 1–5 ≈ A1–C1) của LexKite. 100% tự soạn: tên điểm, câu \"Can …\" và ví dụ là của LexKite, không chép giáo trình hay danh sách của Viện Quốc ngữ (CONTENT-RULES §1). tenses để trống tới khi bộ chia ko mở rộng (korean-course.md W2); lessons = id bài ko (chưa có → []); kiểm: node scripts/content-qa/grammar-map-check.mjs --tl ko; id điểm KHÔNG đổi/tái dùng.",
  "version": 1,
  "areas": {
   "copula": "Copula & existence",
@@ -1899,6 +1899,116 @@
    "can_do_en": "Can use N이 / 가 아니에요 to say no and deny things.",
    "example": "저는 학생이 아니에요.",
    "example_en": "I am not a student.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "not-only-eul-ppundeoreo",
+   "level": "C1",
+   "area": "conn",
+   "name": "-(으)ㄹ뿐더러 (not only … but also)",
+   "can_do_en": "Can use -(으)ㄹ뿐더러 to add a second, reinforcing fact to the first.",
+   "example": "이 식당은 음식이 맛있을뿐더러 값도 싸요.",
+   "example_en": "The food here is not only tasty but also cheap.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "far-from-gineun-keonyeong",
+   "level": "C1",
+   "area": "contrast",
+   "name": "은/는커녕 · -기는커녕 (far from; let alone)",
+   "can_do_en": "Can use 은/는커녕 and -기는커녕 to say that even much less than expected happened.",
+   "example": "바빠서 여행은커녕 산책도 못 해요.",
+   "example_en": "I am so busy that I cannot even take a walk, let alone travel.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "even-though-eul-jieonjeong",
+   "level": "C1",
+   "area": "contrast",
+   "name": "-(으)ㄹ지언정 (even if; rather … than)",
+   "can_do_en": "Can use -(으)ㄹ지언정 to accept a hardship while firmly rejecting something worse.",
+   "example": "실패할지언정 포기하지는 않겠습니다.",
+   "example_en": "I may fail, but I will not give up.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "while-also-neun-hanpyeon",
+   "level": "C1",
+   "area": "conn",
+   "name": "-는 한편 (while also; on the other hand)",
+   "can_do_en": "Can use -는 한편 to report two parallel actions or sides in formal speech.",
+   "example": "그는 회사에 다니는 한편 대학원에서 공부도 해요.",
+   "example_en": "He works at a company and also studies at graduate school.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "in-step-eume-ttara",
+   "level": "C1",
+   "area": "change",
+   "name": "-(으)ㅁ에 따라 (as; in step with)",
+   "can_do_en": "Can use -(으)ㅁ에 따라 to describe how one change brings about another.",
+   "example": "기술이 발달함에 따라 생활이 편리해졌어요.",
+   "example_en": "As technology developed, life became more convenient.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "now-that-neun-isang",
+   "level": "C1",
+   "area": "cond",
+   "name": "-(으)ㄴ/는 이상 (now that; as long as it is the case)",
+   "can_do_en": "Can use -(으)ㄴ/는 이상 to state the duty or conclusion that follows from a fact.",
+   "example": "약속한 이상 꼭 지켜야지요.",
+   "example_en": "Now that you have promised, you really have to keep it.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "bound-to-gi-maryeon",
+   "level": "C1",
+   "area": "disc",
+   "name": "-기 마련이다 (be bound to)",
+   "can_do_en": "Can use -기 마련이다 to express general truths about what naturally happens.",
+   "example": "누구나 실수하기 마련이에요.",
+   "example_en": "Everyone is bound to make mistakes.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "so-much-that-eun-nameoji",
+   "level": "C1",
+   "area": "conn",
+   "name": "-(으)ㄴ 나머지 (so … that (as a result of excess))",
+   "can_do_en": "Can use -(으)ㄴ 나머지 to explain an unwanted or unusual result of an extreme state.",
+   "example": "너무 긴장한 나머지 제 이름을 잊어버렸어요.",
+   "example_en": "I was so nervous that I forgot my own name.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "plausible-eul-beophada",
+   "level": "C1",
+   "area": "guess",
+   "name": "-(으)ㄹ 법하다 (be likely; one would expect)",
+   "can_do_en": "Can use -(으)ㄹ 법하다 to say that something seems plausible or only to be expected.",
+   "example": "그 이야기는 사실일 법해요.",
+   "example_en": "That story could well be true.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "formal-reason-eumeuro",
+   "level": "C1",
+   "area": "conn",
+   "name": "-(으)므로 (because; since (formal))",
+   "can_do_en": "Can use -(으)므로 to give reasons in notices, reports and other formal writing.",
+   "example": "비가 많이 오므로 야외 행사를 취소합니다.",
+   "example_en": "As it is raining heavily, the outdoor event is cancelled.",
    "tenses": [],
    "lessons": []
   }

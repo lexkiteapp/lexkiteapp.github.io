@@ -1,5 +1,5 @@
 {
- "_doc": "Câu điền từ A1–B2 (3 câu/điểm) gắn id điểm ngữ pháp ko; dựng gói bởi scripts/target/drill-pack.mjs. s = câu có ___, a = đáp án, o = phương án (đáp án + 2–3 phương án sai về hình thức hoặc nghĩa), en = bản dịch tiếng Anh.",
+ "_doc": "Câu điền từ A1–C1 (3 câu/điểm) gắn id điểm ngữ pháp ko; dựng gói bởi scripts/target/drill-pack.mjs. s = câu có ___, a = đáp án, o = phương án (đáp án + 2–3 phương án sai về hình thức hoặc nghĩa), en = bản dịch tiếng Anh.",
  "cloze": {
   "copula-ida": [
    {
@@ -5949,6 +5949,356 @@
      "이"
     ],
     "en": "That person is not a doctor."
+   }
+  ],
+  "not-only-eul-ppundeoreo": [
+   {
+    "s": "이 식당은 음식이 맛있___ 값도 싸요.",
+    "a": "을뿐더러",
+    "o": [
+     "을지언정",
+     "을뿐더러",
+     "기는커녕",
+     "은 나머지"
+    ],
+    "en": "The food at this restaurant is not only tasty but also cheap."
+   },
+   {
+    "s": "그는 영어를 잘할___ 중국어도 잘해요.",
+    "a": "뿐더러",
+    "o": [
+     "지언정",
+     "뿐더러",
+     "뻔",
+     "줄"
+    ],
+    "en": "He is good not only at English but also at Chinese."
+   },
+   {
+    "s": "이 일은 시간이 많이 ___ 돈도 많이 들어요.",
+    "a": "들뿐더러",
+    "o": [
+     "들을뿐더러",
+     "들뿐더러",
+     "들지언정",
+     "드는커녕"
+    ],
+    "en": "This job not only takes a lot of time but also costs a lot of money."
+   }
+  ],
+  "far-from-gineun-keonyeong": [
+   {
+    "s": "바빠서 여행은___ 산책도 못 해요.",
+    "a": "커녕",
+    "o": [
+     "마저",
+     "커녕",
+     "조차",
+     "부터"
+    ],
+    "en": "I am so busy that I cannot even take a walk, let alone travel."
+   },
+   {
+    "s": "그 사람은 도와주___ 오히려 방해만 했어요.",
+    "a": "기는커녕",
+    "o": [
+     "기에는",
+     "기는커녕",
+     "기만큼",
+     "기조차"
+    ],
+    "en": "Far from helping, that person only got in the way."
+   },
+   {
+    "s": "어제는 밥___ 물도 못 마셨어요.",
+    "a": "은커녕",
+    "o": [
+     "는커녕",
+     "은커녕",
+     "을커녕",
+     "이커녕"
+    ],
+    "en": "Yesterday I could not even drink water, let alone eat."
+   }
+  ],
+  "even-though-eul-jieonjeong": [
+   {
+    "s": "차라리 굶___ 남의 것을 훔치지는 않겠어요.",
+    "a": "을지언정",
+    "o": [
+     "을뿐더러",
+     "을지언정",
+     "은 나머지",
+     "기 마련"
+    ],
+    "en": "I would rather starve than steal from others."
+   },
+   {
+    "s": "실패할___ 포기하지는 않겠습니다.",
+    "a": "지언정",
+    "o": [
+     "뿐더러",
+     "지언정",
+     "겸",
+     "만큼"
+    ],
+    "en": "I may fail, but I will not give up."
+   },
+   {
+    "s": "몸은 멀리 ___ 마음은 늘 함께예요.",
+    "a": "있을지언정",
+    "o": [
+     "있을뿐더러",
+     "있을지언정",
+     "있는커녕",
+     "있은 나머지"
+    ],
+    "en": "We may be far apart, but our hearts are always together."
+   }
+  ],
+  "while-also-neun-hanpyeon": [
+   {
+    "s": "그는 회사에 다니는 ___ 대학원에서 공부도 해요.",
+    "a": "한편",
+    "o": [
+     "바람에",
+     "한편",
+     "나머지",
+     "법"
+    ],
+    "en": "He works at a company and also studies at graduate school."
+   },
+   {
+    "s": "정부는 물가를 안정시키___ 일자리도 늘리겠다고 밝혔어요.",
+    "a": "는 한편",
+    "o": [
+     "는커녕",
+     "는 한편",
+     "기 마련",
+     "을지언정"
+    ],
+    "en": "The government said it would stabilise prices while also creating jobs."
+   },
+   {
+    "s": "새 제품이 인기를 ___ 문제점도 지적되고 있어요.",
+    "a": "끄는 한편",
+    "o": [
+     "끌는 한편",
+     "끄는 한편",
+     "끄는커녕",
+     "끌지언정"
+    ],
+    "en": "While the new product is popular, problems with it are also being pointed out."
+   }
+  ],
+  "in-step-eume-ttara": [
+   {
+    "s": "기술이 발달___ 생활이 편리해졌어요.",
+    "a": "함에 따라",
+    "o": [
+     "하기는커녕",
+     "함에 따라",
+     "할지언정",
+     "하기 마련"
+    ],
+    "en": "As technology developed, life became more convenient."
+   },
+   {
+    "s": "나이가 ___ 취미도 달라져요.",
+    "a": "듦에 따라",
+    "o": [
+     "들음에 따라",
+     "듦에 따라",
+     "듬에 따라",
+     "들기에 따라"
+    ],
+    "en": "Hobbies change as people grow older."
+   },
+   {
+    "s": "인구가 감소___ 학교 수도 줄고 있어요.",
+    "a": "함에 따라",
+    "o": [
+     "할지언정",
+     "함에 따라",
+     "하기는커녕",
+     "하기 마련"
+    ],
+    "en": "As the population falls, the number of schools is also shrinking."
+   }
+  ],
+  "now-that-neun-isang": [
+   {
+    "s": "약속한 ___ 꼭 지켜야지요.",
+    "a": "이상",
+    "o": [
+     "채",
+     "이상",
+     "척",
+     "듯"
+    ],
+    "en": "Now that you have promised, you really have to keep it."
+   },
+   {
+    "s": "학생인 ___ 공부를 게을리하면 안 돼요.",
+    "a": "이상",
+    "o": [
+     "채",
+     "이상",
+     "척",
+     "김에"
+    ],
+    "en": "As long as you are a student, you must not neglect your studies."
+   },
+   {
+    "s": "일을 맡___ 끝까지 책임지겠습니다.",
+    "a": "은 이상",
+    "o": [
+     "는커녕",
+     "은 이상",
+     "을지언정",
+     "은 척"
+    ],
+    "en": "Now that I have taken on the job, I will see it through."
+   }
+  ],
+  "bound-to-gi-maryeon": [
+   {
+    "s": "누구나 실수하기 ___이에요.",
+    "a": "마련",
+    "o": [
+     "마저",
+     "마련",
+     "커녕",
+     "조차"
+    ],
+    "en": "Everyone is bound to make mistakes."
+   },
+   {
+    "s": "시간이 지나면 잊히___ 마련이에요.",
+    "a": "기",
+    "o": [
+     "게",
+     "기",
+     "는",
+     "고"
+    ],
+    "en": "Things are bound to be forgotten as time passes."
+   },
+   {
+    "s": "겨울이 가면 봄이 ___ 마련이다.",
+    "a": "오기",
+    "o": [
+     "오는",
+     "오기",
+     "온",
+     "올"
+    ],
+    "en": "When winter goes, spring is bound to come."
+   }
+  ],
+  "so-much-that-eun-nameoji": [
+   {
+    "s": "너무 긴장한 ___ 제 이름을 잊어버렸어요.",
+    "a": "나머지",
+    "o": [
+     "이상",
+     "나머지",
+     "한편",
+     "법"
+    ],
+    "en": "I was so nervous that I forgot my own name."
+   },
+   {
+    "s": "너무 기쁜 ___ 눈물이 났어요.",
+    "a": "나머지",
+    "o": [
+     "이상",
+     "나머지",
+     "한편",
+     "채"
+    ],
+    "en": "I was so happy that tears came."
+   },
+   {
+    "s": "시험에만 신경을 ___ 건강을 해쳤어요.",
+    "a": "쓴 나머지",
+    "o": [
+     "쓸지언정",
+     "쓴 나머지",
+     "쓰기는커녕",
+     "쓸뿐더러"
+    ],
+    "en": "He focused so much on the exam that he damaged his health."
+   }
+  ],
+  "plausible-eul-beophada": [
+   {
+    "s": "그 이야기는 사실일 ___ 해요.",
+    "a": "법",
+    "o": [
+     "겸",
+     "법",
+     "채",
+     "리"
+    ],
+    "en": "That story could well be true."
+   },
+   {
+    "s": "이쯤 되면 화를 낼 ___ 한데 그는 웃기만 했어요.",
+    "a": "법",
+    "o": [
+     "겸",
+     "법",
+     "리",
+     "채"
+    ],
+    "en": "You would expect him to get angry at this point, but he just smiled."
+   },
+   {
+    "s": "한 번쯤 들어 봤을 ___ 이름이에요.",
+    "a": "법한",
+    "o": [
+     "법인",
+     "법한",
+     "법을",
+     "법에"
+    ],
+    "en": "It is a name you have probably heard at least once."
+   }
+  ],
+  "formal-reason-eumeuro": [
+   {
+    "s": "비가 많이 오___ 야외 행사를 취소합니다.",
+    "a": "므로",
+    "o": [
+     "으므로",
+     "므로",
+     "느라",
+     "거나"
+    ],
+    "en": "As it is raining heavily, the outdoor event is cancelled."
+   },
+   {
+    "s": "위험하___ 들어가지 마십시오.",
+    "a": "므로",
+    "o": [
+     "으므로",
+     "므로",
+     "거나",
+     "려고"
+    ],
+    "en": "It is dangerous, so please do not enter."
+   },
+   {
+    "s": "회원 수가 많___ 미리 신청해 주시기 바랍니다.",
+    "a": "으므로",
+    "o": [
+     "므로",
+     "으므로",
+     "느라",
+     "으려고"
+    ],
+    "en": "As there are many members, please apply in advance."
    }
   ]
  }
