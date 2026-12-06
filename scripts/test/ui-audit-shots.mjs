@@ -32,6 +32,7 @@ if (process.env.UIA_BANNER) {
   for (const rg of ['eea', 'us']) for (const [w, h] of [[390, 844], [1280, 800]]) for (const scheme of ['light', 'dark']) {
     const ctx = await bb.newContext({ viewport: { width: w, height: h }, colorScheme: scheme, locale: 'en', reducedMotion: 'reduce' }), pg = await ctx.newPage();
     await ctx.route(/connect\.facebook\.net|facebook\.com/, r => r.abort()); await noProd(ctx);
+    await pg.addInitScript(() => { Object.defineProperty(navigator, 'webdriver', { get: () => false }); }); // meta-pixel.js tắt khi webdriver (bot) – chỉ để chụp ảnh
     await pg.addInitScript(([r]) => { try { localStorage.setItem('lk.cfg', JSON.stringify({ at: Date.now(), v: { meta_pixel: '123456789012345' } })); localStorage.setItem('lk.rg', r); localStorage.setItem('lk.rgAt', String(Date.now())); } catch (e) { /* bỏ qua */ } }, [rg]);
     await pg.goto(`${BASE}/en/`, { waitUntil: 'load' }).catch(() => {});
     await pg.addScriptTag({ url: '/js/meta-pixel.js' }).catch(() => {}); await pg.waitForSelector('#lk-mp', { timeout: 9000 }).catch(() => {}); await pg.addStyleTag({ content: still }).catch(() => {});
