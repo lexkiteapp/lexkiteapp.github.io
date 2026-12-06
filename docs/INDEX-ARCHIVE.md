@@ -90,3 +90,4 @@
 - [AUDIT-2026-10.md](AUDIT-2026-10.md) — Audit 17/10: SEO, pháp lý, khung trang, bảo mật + sửa đã làm; đọc khi: tra vì sao một lỗi/chính sách được sửa
 - [CONTENT-AUDIT-2026-10-25.md](CONTENT-AUDIT-2026-10-25.md) — Kiểm định nội dung học 25/10: mẫu ngẫu nhiên, lớp lỗi toàn kho 9.588 dòng, sửa tại nguồn, cổng mới và hàng sinh lại; đọc khi: tra lịch sử sửa lỗi nội dung
 - [i18n-review-2026-10-16.md](i18n-review-2026-10-16.md) — Nhật ký rà soát bản dịch 16/10/2026 cho các chuỗi bị back-translation gắn cờ (OK/WRONG); đọc khi: tra quyết định dịch cũ
+- [GAP-JA-KO.md](GAP-JA-KO.md) — Bảng khoảng cách đo được ja/ko so với tiếng Anh (từ, ngữ pháp, đề, đọc/nghe, UI, điểm) + 8 lô lấp xếp hạng; đọc khi: chọn việc kế cho khóa ja/ko

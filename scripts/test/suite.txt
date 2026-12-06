@@ -515,6 +515,7 @@ node scripts/test/install-sheet.mjs
 node scripts/build-go.mjs --check
 node scripts/test/go-landing.mjs
 node scripts/test/mistake-variant.mjs
+node scripts/test/review-log.mjs
 node scripts/test/adsense-hygiene.mjs
 node scripts/test/play-duel.mjs
 node scripts/test/play-rhythm.mjs
@@ -601,3 +602,4 @@ node scripts/test/first-lesson.mjs
 node scripts/test/cf-paid-deny.mjs
 node scripts/test/learn-counters.mjs
 node scripts/test/streak-tz.mjs
+node scripts/test/cefrj-grammar.mjs
