@@ -603,3 +603,6 @@ node scripts/test/streak-tz.mjs
 node scripts/target/placement-pack.mjs --check
 node scripts/test/target-placement.mjs
 node scripts/test/tl-placement.mjs
+node scripts/content-qa/level-fit.mjs
+node scripts/test/level-fit.mjs
+node scripts/test/cefrj-grammar.mjs
