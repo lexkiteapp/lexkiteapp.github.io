@@ -14,7 +14,7 @@ factChecked: 2026-10-15
 author: Lexkite
 status: ready
 ---
-Cách viết email tiếng Anh công việc tốt gói gọn trong năm điều: tiêu đề nói rõ nội dung, lời chào đúng mức trang trọng, **mục đích nằm ngay trong một hai câu đầu**, đoạn văn ngắn, và kết thúc bằng một yêu cầu hoặc bước tiếp theo rõ ràng. Email hay không cần từ vựng cầu kỳ. Nó cần người đọc hiểu ngay bạn muốn gì, và cảm thấy được tôn trọng khi đọc. Phần lớn email "nghe không ổn" của người Việt không sai ngữ pháp, mà sai **giọng điệu**: hoặc quá cứng, hoặc quá thẳng.
+Cách viết email tiếng Anh công việc tốt gói gọn trong năm điều: tiêu đề nói rõ nội dung, lời chào đúng mức trang trọng, **mục đích nằm ngay trong một hai câu đầu**, đoạn văn ngắn, và kết thúc bằng một yêu cầu hoặc bước tiếp theo rõ ràng. Email hay không cần từ vựng cầu kỳ. Nó cần người đọc hiểu ngay bạn muốn gì, và cảm thấy được tôn trọng khi đọc. Phần lớn email "nghe không ổn" của người Việt không sai ngữ pháp, mà sai **giọng điệu**: hoặc quá cứng, hoặc quá thẳng. Nếu làm trong ngành công nghệ, đọc thêm [tiếng Anh cho dân IT](/vi/blog/tieng-anh-cho-dan-it/).
 
 ## Cấu trúc chuẩn của một email công việc
 
