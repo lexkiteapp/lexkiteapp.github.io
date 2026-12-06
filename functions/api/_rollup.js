@@ -61,8 +61,12 @@ export async function rollupSetup(db) {
 
 /** Dựng bản tổng hợp 1 ngày từ các dòng sessions của ngày đó. adm = Set vid quản trị. */
 export function buildDay(rows, adm) {
-  const r = { s: 0, dS: 0, dN: 0, pS: 0, pN: 0, rS: 0, rN: 0, bo: 0, bN: 0, lg: 0, lz: 0, ln: 0, lh: {}, fr: 0, bk: 0, wv: {},
-    V: [], dm: Object.fromEntries(DIMS.map(d => [d, {}])), hr: new Array(24).fill(0), wd: new Array(7).fill(0), du: {}, ex: {} };
+  const r = {
+    s: 0, dS: 0, dN: 0, pS: 0, pN: 0, rS: 0, rN: 0, bo: 0, bN: 0,
+    lg: 0, lz: 0, ln: 0, lh: {}, fr: 0, bk: 0,
+    wv: {},
+    V: [], dm: Object.fromEntries(DIMS.map(d => [d, {}])), hr: new Array(24).fill(0), wd: new Array(7).fill(0), du: {}, ex: {},
+  };
   const idx = new Map(), exV = {};
   const vi = vid => { const k = key(vid); let i = idx.get(k); if (i == null) { idx.set(k, i = r.V.length); r.V.push([k, 0, vid != null && adm.has(vid) ? 1 : 0, 0, {}]); } return i; };
   const exAdd = (k, vid) => { const e = r.ex[k] || (r.ex[k] = [0, []]); e[0]++; if (vid != null) (exV[k] || (exV[k] = new Set())).add(vid); };
@@ -151,8 +155,13 @@ export async function loadDays(db, from, adm, now = Date.now()) {
 const avg = (s, n) => (n ? s / n : null);
 /** Gộp các ngày trong [a, z] (z mặc định hết). → tổng hợp người thật (đã loại bot + vid quản trị) */
 export function merge(days, a, z = '9999') {
-  const m = { s: 0, dS: 0, dN: 0, pS: 0, pN: 0, rS: 0, rN: 0, bo: 0, bN: 0, lg: 0, lz: 0, ln: 0, lh: new Map(), wv: {}, fr: 0, bk: 0, vids: new Set(), vs: new Map(),
-    dm: Object.fromEntries(DIMS.map(d => [d, new Map()])), hr: new Array(24).fill(0), wd: new Array(7).fill(0), du: new Map(), ex: new Map(), exV: new Set() };
+  const m = {
+    s: 0, dS: 0, dN: 0, pS: 0, pN: 0, rS: 0, rN: 0, bo: 0, bN: 0,
+    lg: 0, lz: 0, ln: 0, lh: new Map(), fr: 0, bk: 0,
+    wv: {},
+    vids: new Set(), vs: new Map(),
+    dm: Object.fromEntries(DIMS.map(d => [d, new Map()])), hr: new Array(24).fill(0), wd: new Array(7).fill(0), du: new Map(), ex: new Map(), exV: new Set(),
+  };
   for (const [d, r] of days) {
     if (d < a || d > z) continue;
     for (const f of ['s', 'dS', 'dN', 'pS', 'pN', 'rS', 'rN', 'bo', 'bN', 'lg', 'lz', 'ln', 'fr', 'bk']) m[f] += r[f];
