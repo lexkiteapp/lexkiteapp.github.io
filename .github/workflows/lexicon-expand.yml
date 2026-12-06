@@ -24,6 +24,8 @@ on:
       rescue: { description: 'Rescue hàng duyệt theo lớp lỗi, cổng KHÔNG đổi (13/11): wd:300 = 300 mục rớt vi/ví dụ có nhãn Wikidata-vi · rewrite:300 = rớt nghĩa/def/ví dụ → viết lại qua AI; pilot nhỏ trước, đo yieldRetry, rồi nâng số', default: '' }
       retry_share: { description: 'Phần N dành cho mục làm lại (mặc định 0.25; rescue pilot đặt 1)', default: '' }
       vi_ai3: { description: 'Làn vi-AI3 (02/12): 1 = nghĩa vi thiếu nguồn người viết vào làn AI – nhận khi CẢ 3 họ AI trùng + trắc nghiệm nghĩa 3/3 + từ điển Việt + dịch ngược; cổng khác không đổi', default: '0' }
+      count: { description: '1 = chỉ ĐẾM ứng viên đủ nguồn theo CEFR, có/không câu VOA (không AI, không ghi repo)', default: '' }
+      voa: { description: '1 = thêm câu VOA Learning English (PD) – CHỈ dùng với words= (pilot) ', default: '' }
       words: { description: 'Mẫu pilot CỐ ĐỊNH (vd content/lexicon/expand/pilot/hard.json): chỉ xử lý các từ đó, chấm tự động (grade.mjs), KHÔNG ghi repo', default: '' }
 permissions:
   contents: write
@@ -134,8 +136,17 @@ jobs:
         run: |
           S="$RUNNER_TEMP/exstore.tsv"; [ -s "$S" ] && cat "$S" >> "$RUNNER_TEMP/tatoeba.tsv"
           python scripts/lexicon/expand/examples.py --words "$RUNNER_TEMP/candidates.json" --tatoeba "$RUNNER_TEMP/tatoeba.tsv" --bad "$RUNNER_TEMP/bad.txt" --out "$RUNNER_TEMP/exall.json" --store "$S.new" && mv "$S.new" "$S" || echo '::warning::kho câu tích luỹ: lỗi – giữ bản cũ'
+      - name: Câu VOA Learning English (đo/pilot – public domain, loại bài AP/Reuters/AFP)
+        if: ${{ steps.lease.outputs.skip != '1' && (github.event.inputs.count == '1' || (github.event.inputs.voa == '1' && github.event.inputs.words != '')) }}
+        env: { PILOT: '${{ github.event.inputs.voa }}', ONLY_COUNT: '${{ github.event.inputs.count }}' }
+        run: |
+          python3 scripts/lexicon/expand/voa.py --out "$RUNNER_TEMP/voa.tsv"
+          if [ "$ONLY_COUNT" != 1 ]; then cat "$RUNNER_TEMP/voa.tsv" >> "$RUNNER_TEMP/tatoeba.tsv"; fi
+      - name: Đếm ứng viên đủ nguồn (count=1)
+        if: ${{ steps.lease.outputs.skip != '1' && github.event.inputs.count == '1' }}
+        run: node scripts/lexicon/expand/job.mjs --count --extra "$RUNNER_TEMP/voa.tsv" --candidates "$RUNNER_TEMP/candidates.json" --gpl "$RUNNER_TEMP/gpl.json" --viwk "$RUNNER_TEMP/viwk.json" --cmu "$RUNNER_TEMP/cmu.dict" --britfone "$RUNNER_TEMP/britfone.csv" --tatoeba "$RUNNER_TEMP/tatoeba.tsv" --bad "$RUNNER_TEMP/bad.txt"
       - name: Sinh + 2 giám khảo + cổng
-        if: ${{ steps.lease.outputs.skip != '1' && github.event.inputs.audit == '' }}
+        if: ${{ steps.lease.outputs.skip != '1' && github.event.inputs.audit == '' && github.event.inputs.count != '1' }}
         env:  # ai-pool (scripts/lib/ai-pool.mjs): Gemini kho Lexkite (nếu còn khóa) → cf2 = kho CF_POOL xoay vòng (gpt-oss-120b soạn/giám khảo A, llama-3.3-70b giám khảo B) 
           LX_IN1: ${{ github.event.inputs.n }}
           LX_IN2: ${{ github.event.inputs.pilot }}
@@ -173,7 +184,7 @@ jobs:
         if: ${{ always() && steps.lease.outputs.skip != '1' && github.event.inputs.words != '' }}
         run: node scripts/lexicon/expand/grade.mjs --labels content/lexicon/expand/pilot/labels.json --sheet 50
       - name: Soát mẫu + xuất lô chờ đã KHÉP – mọi lượt trước, kể cả cùng ngày (tự động 31/10 – audit.mjs 3 giám khảo khác họ, sai ≥ 2/3; promote.mjs cổng IPA + spot ≤ 2 %)
-        if: ${{ always() && steps.lease.outputs.skip != '1' && github.event.inputs.words == '' && matrix.shard == 0 }}
+        if: ${{ always() && steps.lease.outputs.skip != '1' && github.event.inputs.words == '' && github.event.inputs.count != '1' && matrix.shard == 0 }}
         env:
           LX_IN1: ${{ github.event.inputs.audit }}
           LX_IN2: ${{ github.event.inputs.batch }}
@@ -193,7 +204,7 @@ jobs:
             node scripts/lexicon/expand/promote.mjs "$B" --checked "$RUNNER_TEMP/checked-$B.json" --fix-ipa --britfone "$RUNNER_TEMP/britfone.csv" --cmu "$RUNNER_TEMP/cmu.dict" || echo "::warning::xuất lô $B bị từ chối (xem log bước này)"
           done
       - name: Lưu kết quả (chờ soát – chưa xuất)
-        if: ${{ always() && steps.lease.outputs.skip != '1' && github.event.inputs.words == '' && github.event.inputs.audit == '' }}
+        if: ${{ always() && steps.lease.outputs.skip != '1' && github.event.inputs.words == '' && github.event.inputs.audit == '' && github.event.inputs.count != '1' }}
         run: |
           cat reports/lexicon-expand.json 2>/dev/null >> "$GITHUB_STEP_SUMMARY" || true
           node scripts/ai-capacity.mjs || true   # thẻ Sức chứa AI (Quản trị › Khóa API)
@@ -218,7 +229,7 @@ jobs:
         if: always()
         with: { name: 'lexicon-expand-${{ matrix.shard }}', path: reports/, retention-days: 14 }
       - name: Tự nối lượt (chạy liên tục trong ngày thay vì chờ cron – như vocab-img-scene)
-        if: ${{ always() && steps.lease.outputs.skip != '1' && github.event.inputs.words == '' && github.event.inputs.audit == '' && matrix.shard == 0 }}
+        if: ${{ github.event.inputs.count != '1' && always() && steps.lease.outputs.skip != '1' && github.event.inputs.words == '' && github.event.inputs.audit == '' && matrix.shard == 0 }}
         env: { GH_TOKEN: '${{ github.token }}', CHAIN: '${{ vars.LX_CHAIN }}' }
         run: |
           [ "$CHAIN" = 0 ] && { echo "chuỗi tắt (LX_CHAIN=0)"; exit 0; }

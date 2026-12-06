@@ -54,7 +54,7 @@
     if (it) { grade(it, ok); await Store.set('mistakes', all); }
     if (x.kind !== 'vocab') return;
     const k = nrm(x.ref), c = App.state.cards[k];
-    if (c) { c.srs = SRS.review(c.srs, ok ? 2 : 0); await Cards.update(c); if (window.Sync) Sync.schedule(); } // thẻ flashcard cùng từ: cùng một lịch FSRS
+    if (c) { c.srs = SRS.review(c.srs, ok ? 2 : 0); SRS.log(c, ok ? 2 : 0); await Cards.update(c); if (window.Sync) Sync.schedule(); } // thẻ flashcard cùng từ: cùng một lịch FSRS
     else if (!ok && w) await App.addWord(w, null, { silent: true });
   };
 
