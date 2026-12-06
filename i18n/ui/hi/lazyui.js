@@ -1024,5 +1024,7 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"शैक्षणिक शब्द घनत्व, संयोजन, शब्दों को जोड़ने, शाब्दिक विविधता और पुनरावृत्ति के आधार पर स्वचालित अनुमान - केवल संदर्भ के लिए, किसी परीक्षक के विकल्प के लिए नहीं।",
 "Ủng hộ":"पक्ष में",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"\"फिर से\" = आप इसे याद नहीं कर सके → कार्ड सीखने के चरण (1 मिनट) पर वापस चला जाता है और इसकी स्थिरता गिर जाती है। \"कठिन\" = आपने इसे प्रयास से याद किया → अंतराल थोड़ा ही बढ़ता है। ईमानदारी से उत्तर दें - एफएसआरएस इसका उपयोग आपके लिए सर्वोत्तम शेड्यूल बनाने के लिए करता है।",
+"Đo quảng cáo Facebook (Meta)":"Facebook विज्ञापन मापन (Meta)",
+"Cho phép Meta (Facebook) biết bạn đã mở Lexkite, đăng ký hoặc xong bài đầu tiên để đo hiệu quả quảng cáo của chúng tôi. Không gửi email, tên hay nội dung học. Mặc định tắt; tắt bất cứ lúc nào.":"Meta (Facebook) को बताने दें कि आपने Lexkite खोला, साइन-अप किया या पहला पाठ पूरा किया, ताकि हम अपने विज्ञापनों को माप सकें। ईमेल, नाम या पढ़ाई की सामग्री नहीं भेजी जाती। डिफ़ॉल्ट रूप से बंद; कभी भी बंद करें।",
 });
 })(typeof self !== 'undefined' ? self : this);

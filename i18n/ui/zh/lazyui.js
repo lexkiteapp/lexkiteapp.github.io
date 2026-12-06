@@ -1024,5 +1024,7 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"基于学术单词密度、搭配、连接词、词汇多样性和重复的自动估计——仅供参考，不能替代考官。",
 "Ủng hộ":"支持",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“再次”=你无法回忆起它→卡片返回到学习步骤（1分钟）并且其稳定性下降。 “难”=你费了很大力气才回忆起来→间隔只增长了一点点。诚实回答 – FSRS 使用此为您制定最佳时间表。",
+"Đo quảng cáo Facebook (Meta)":"衡量 Facebook 广告（Meta）",
+"Cho phép Meta (Facebook) biết bạn đã mở Lexkite, đăng ký hoặc xong bài đầu tiên để đo hiệu quả quảng cáo của chúng tôi. Không gửi email, tên hay nội dung học. Mặc định tắt; tắt bất cứ lúc nào.":"允许 Meta（Facebook）知道你打开了 Lexkite、注册或完成了第一课，以便我们衡量广告效果。不会发送邮箱、姓名或学习内容。默认关闭，可随时关闭。",
 });
 })(typeof self !== 'undefined' ? self : this);
