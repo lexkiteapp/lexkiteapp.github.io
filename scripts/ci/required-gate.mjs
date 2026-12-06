@@ -14,7 +14,7 @@ import { isZombie } from './zombie.mjs';
 import { retry5xx } from '../lib/retry5xx.mjs';
 import { workflowMatches, readsAny, skipsOnPr } from './gate-relevance.mjs';
 import { dispatchOnce } from './dispatch-once.mjs';
-import { CONTEXT as RECHECK_CONTEXT, recheckVerdict } from './cheap.mjs';
+import { CONTEXT as RECHECK_CONTEXT, recheckVerdict, meaningfulAhead } from './cheap.mjs';
 import { retestPlan, verdict as retestVerdict, tagOf, stillValid, mainTagOf, CONTEXT as RETEST_CONTEXT, WORKFLOW as RETEST_WORKFLOW } from './gate-retest.mjs';
 
 export const CONTEXT = 'required-gate';            // tên commit status (thứ ruleset sẽ yêu cầu)
@@ -299,7 +299,7 @@ export function api(token, repo, fetchImpl = globalThis.fetch) {
     recheck: async sha => {
       const prs = await call(`/commits/${sha}/pulls`); if (!(prs || []).some(p => p.head && p.head.sha === sha && p.head.repo && p.head.repo.full_name === repo)) return {};
       const main = (await call('/branches/main')).commit.sha, st = ((await call(`/commits/${sha}/status?per_page=100`)).statuses || []).find(x => x.context === RECHECK_CONTEXT);
-      const m = st && /main@([0-9a-f]{8})/.exec(st.description || ''), ahead = m ? ((await call(`/compare/${m[1]}...${main}`).catch(() => null)) || {}).ahead_by ?? null : null;
+      const m = st && /main@([0-9a-f]{8})/.exec(st.description || ''), ahead = m ? await meaningfulAhead(await call(`/compare/${m[1]}...${main}`).catch(() => null), async c => ((await call(`/commits/${c}`)).files || []).map(f => f.filename)) : null;   // chỉ đếm commit main đụng tệp ngoài danh sách bot (cheap.mjs BOT_FILES)
       const v = recheckVerdict(st, ahead);
       if (v === 'clear') return {};
       if (v === 'fail') return { fail: true, note: st.description };

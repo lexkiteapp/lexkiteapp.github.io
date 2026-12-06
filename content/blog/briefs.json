@@ -562,7 +562,7 @@
    "category": "toeic",
    "tags": [
     "toeic",
-    "tu-vung"
+    "vocabulary"
    ],
    "shots": [
     "toeic",
@@ -21842,6 +21842,174 @@
    "cluster": "ielts-intro",
    "role": "pillar",
    "pillar": "mo-bai-ielts-writing-task-2"
+  },
+  {
+   "slug": "wish-and-if-only",
+   "keyword": "wish and if only",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 5 (07/12/2026): wish / if only: wishes about present (past simple), past (past perfect), future/annoyance (would), vs hope, were vs was, mistakes. Original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "wish",
+   "cluster": "wish",
+   "role": "pillar",
+   "pillar": "wish-and-if-only"
+  },
+  {
+   "slug": "cau-uoc-wish-va-if-only",
+   "keyword": "câu ước wish và if only",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 5 (07/12/2026): câu ước wish/if only cho người Việt: ước hiện tại, quá khứ, tương lai; 'ước gì' không đủ để chọn thì; wish vs hope. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "wish",
+   "cluster": "wish",
+   "role": "pillar",
+   "pillar": "cau-uoc-wish-va-if-only"
+  },
+  {
+   "slug": "future-perfect-and-future-continuous",
+   "keyword": "future perfect and future continuous",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 5 (07/12/2026): will be doing vs will have done: form, use, time markers (by, by the time, at this time tomorrow), vs will/going to, mistakes. Original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "future-adv",
+   "cluster": "future-adv",
+   "role": "pillar",
+   "pillar": "future-perfect-and-future-continuous"
+  },
+  {
+   "slug": "tuong-lai-hoan-thanh-va-tuong-lai-tiep-dien",
+   "keyword": "tương lai hoàn thành và tương lai tiếp diễn",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 5 (07/12/2026): tương lai hoàn thành và tương lai tiếp diễn cho người Việt: 'sẽ' dùng chung nên khó chọn; mốc thời gian, lỗi hay gặp. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "future-adv",
+   "cluster": "future-adv",
+   "role": "pillar",
+   "pillar": "tuong-lai-hoan-thanh-va-tuong-lai-tiep-dien"
+  },
+  {
+   "slug": "toeic-vocabulary-by-topic",
+   "keyword": "toeic vocabulary",
+   "category": "toeic",
+   "tags": [
+    "toeic",
+    "vocabulary"
+   ],
+   "shots": [
+    "toeic",
+    "phrases"
+   ],
+   "routes": [
+    "/#/toeic",
+    "/#/phrases"
+   ],
+   "angle": "SEO batch 5 (07/12/2026): TOEIC vocabulary by workplace topic (office, meetings, finance, travel, hiring, manufacturing): how to learn in context and word families; original short example sentences; hedged; no invented frequency stats; no word-list copying from ETS materials.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "toeic-vocab",
+   "cluster": "toeic-vocab",
+   "role": "pillar",
+   "pillar": "toeic-vocabulary-by-topic"
+  },
+  {
+   "slug": "say-tell-speak-talk",
+   "keyword": "say tell speak talk",
+   "category": "tu-vung",
+   "tags": [
+    "vocabulary",
+    "confusing-words"
+   ],
+   "shots": [
+    "phrases",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/phrases",
+    "/#/practice/test"
+   ],
+   "angle": "SEO batch 5 (07/12/2026): say vs tell vs speak vs talk: patterns (tell someone, say to someone), fixed phrases, reported speech link, mistakes. Original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "say-tell",
+   "cluster": "say-tell",
+   "role": "pillar",
+   "pillar": "say-tell-speak-talk"
+  },
+  {
+   "slug": "say-tell-speak-talk-khac-nhau-the-nao",
+   "keyword": "say tell speak talk khác nhau",
+   "category": "tu-vung",
+   "tags": [
+    "vocabulary",
+    "confusing-words"
+   ],
+   "shots": [
+    "phrases",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/phrases",
+    "/#/practice/test"
+   ],
+   "angle": "SEO batch 5 (07/12/2026): say/tell/speak/talk: Việt dịch chung là 'nói' nên dễ lẫn; cấu trúc, cụm cố định, lỗi hay gặp. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "say-tell",
+   "cluster": "say-tell",
+   "role": "pillar",
+   "pillar": "say-tell-speak-talk-khac-nhau-the-nao"
   }
  ]
 }
