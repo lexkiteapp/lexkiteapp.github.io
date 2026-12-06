@@ -92,3 +92,8 @@
 - [i18n-review-2026-10-16.md](i18n-review-2026-10-16.md) — Nhật ký rà soát bản dịch 16/10/2026 cho các chuỗi bị back-translation gắn cờ (OK/WRONG); đọc khi: tra quyết định dịch cũ
 - [target-placement](specs/target-placement.md) — Xếp lớp + test-out mỗi cấp (≥ 80 %) + kiểm tra cuối unit cho es/fr/pt/ja (TARGET-PARITY P3); đọc khi làm `placement.json` của khóa đích.
 - [GAP-JA-KO.md](GAP-JA-KO.md) — Bảng khoảng cách đo được ja/ko so với tiếng Anh (từ, ngữ pháp, đề, đọc/nghe, UI, điểm) + 8 lô lấp xếp hạng; đọc khi: chọn việc kế cho khóa ja/ko
+- [korean-ui-shell](specs/korean-ui-shell.md) — Nối UI ko (path-ui, gói cl/dr/dy/gx/px/từ, dòng ko/ja ở day-ui/pron-ui) + khung bài can-do/tự đánh giá/ôn cuối ngưỡng → SRS, chia ~12 PR (coordinator duyệt 6/12); đọc khi làm GAP-JA-KO lô 4
+- [jp-ko-listening](specs/jp-ko-listening.md) — 聴解/듣기 nghe hiểu JLPT N2 / TOPIK II: schema câu nghe TOPIK, văn nguồn mở + TTS Open JTalk/Supertonic dựng trên CI, cổng ASR (coordinator duyệt 6/12); đọc khi làm nghe ja/ko
+- [LEARN-UX-GAP.md](LEARN-UX-GAP.md) — Bảng điểm học trên web so với chuẩn hấp dẫn + thực tế (27/11) và top PR nhỏ; đọc khi: chọn việc kế cho trải nghiệm học
+- [DUO-GAP.md](DUO-GAP.md) — Lexkite vs Duolingo theo vòng giữ chân, 1 trang có/yếu/thiếu; đọc khi: chọn việc giữ chân kế
+- [reports/seo-traffic-2026-12-05.md](reports/seo-traffic-2026-12-05.md) — chẩn đoán vì sao Google chưa mang người tới, mốc 30/90/180 ngày; đọc khi chọn việc SEO tháng 12
