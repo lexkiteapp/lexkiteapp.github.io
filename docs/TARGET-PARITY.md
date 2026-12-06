@@ -99,10 +99,11 @@ Cờ khoá `de_*`/`zh_*`/`fi_*` TẮT (`ready:false`); chỉ bật khi đạt ch
 
 ### Thứ tự lấp (tác động lớn nhất trước, mỗi lô 1 PR, nối liên tục)
 1. **Kho từ de ≥ 3.000** (đang chạy `target-content` tl=de) rồi **zh/fi** cùng đường (HSK 1–5 từ `complete-hsk-vocabulary` MIT; fi từ thứ hạng tần suất). Mọi thứ khác dựa vào kho từ.
-2. **Ngữ pháp W2**: `grammar-inventory` ≥ 230 điểm + `gx` 15 ngôn ngữ + bài tập 10/điểm + giải thích sâu ≥ 400 ký tự (Sonnet viết, một phiên khác soát độc lập, cổng QA).
-3. **Can-do + phát âm + xếp lớp (W3)**: dùng lại `#/placement` và `espr.js` (P1–P3 cho de/zh/fi), chữ Hán/pinyin cho zh theo mẫu tab chữ ja/ko.
-4. **Cuộc gọi + lộ trình ngày (W4)**: ≥ 48 cuộc gọi, `path-ui` theo cấp CEFR/HSK/YKI.
-5. **Đề kiểu Goethe/HSK/YKI đủ 4 kỹ năng (W5)**, tự soạn theo khung công khai; truyện, bài đọc/nghe, câu ví dụ có dịch (P7, P8).
-6. Mở cờ (W7) chỉ khi: từ ≥ 3.000 qua cổng, ngữ pháp ≥ 165 điểm A1–B2, drills, Can-do, ≥ 24 cuộc gọi, giọng đạt, `parity:<tl>` không thấp hơn sàn, chủ duyệt ảnh UI.
+2. **Khung + giáo trình (trước khi viết bài)**: LKF + `grammar-inventory` theo `tl` ở `content/target/<tl>/`, mỗi điểm có `lo` (mục tiêu học), `lkf-check` xanh. Không chép Goethe Wortliste/Profile Deutsch (bản quyền); không ship dữ liệu SA/NC. zh: thêm cột HSK 3.0 từ `complete-hsk-vocabulary` (MIT) để gác cấp.
+3. **Ngữ pháp W2**: bài đủ 6 phần: giải thích ≥ 400 ký tự, công thức, ≥ 2 lỗi hay gặp, ≥ 2 ví dụ, "vì sao sai" cho từng lựa chọn nhiễu, ≥ 8 bài đa dạng/điểm; thêm tiêu chí `parity:<tl>` vào `learnability.mjs`. Mục tiêu can-do đầu bài, bài sản sinh tự đánh giá, bài ôn cuối có ngưỡng ghi vào SRS. Bài tập 10/điểm, `gx` 15 ngôn ngữ (Sonnet viết, một phiên khác soát độc lập, cổng QA).
+4. **Can-do + phát âm + xếp lớp (W3)**: dùng lại `#/placement` và `espr.js` (P1–P3 cho de/zh/fi), chữ Hán/pinyin cho zh theo mẫu tab chữ ja/ko.
+5. **Cuộc gọi + lộ trình ngày (W4)**: ≥ 48 cuộc gọi, `path-ui` theo cấp CEFR/HSK/YKI.
+6. **Đề kiểu Goethe/HSK/YKI đủ 4 kỹ năng (W5)**, tự soạn theo khung công khai; truyện, bài đọc/nghe, câu ví dụ có dịch (P7, P8).
+7. Mở cờ (W7) chỉ khi: từ ≥ 3.000 qua cổng, ngữ pháp ≥ 165 điểm A1–B2, drills, Can-do, ≥ 24 cuộc gọi, giọng đạt, `parity:<tl>` không thấp hơn sàn, chủ duyệt ảnh UI.
 
 Luật: nguồn mở/giấy phép đúng; không chép đề bản quyền; không nới cổng; UI đổi → ảnh trước/sau gửi chủ duyệt.
