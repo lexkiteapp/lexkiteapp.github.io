@@ -7,6 +7,7 @@
 "Nghe lần 2":"Ouvir de novo",
 "Thêm lý do hoặc ví dụ (because, so, for example…)":"Acrescente um motivo ou um exemplo (because, so, for example…)",
 "Tiêu chí chấm (0–5 mỗi tiêu chí)":"Critérios de avaliação (0–5 cada)",
+"Tiến độ nghe":"Progresso da audição",
 "Trả lời":"Resposta",
 "Từ nối đã dùng: {w}":"Conectivos usados: {w}",
 "Viết {n} từ trở lên.":"Escreva {n} palavras ou mais.",
@@ -16,6 +17,7 @@
 "Đang soạn đề cho cấp này.":"Estamos preparando testes para este nível.",
 "Điểm trong ứng dụng là tỉ lệ câu đúng để tự theo dõi, không phải điểm Cambridge English Scale chính thức.":"A pontuação no app é a porcentagem de acertos para você acompanhar seu progresso; não é uma nota oficial da Cambridge English Scale.",
 "Đã nghe 2 lần (như thi thật)":"Ouvido 2 vezes (como na prova real)",
+"Đã nghe {a}/{b} lần":"Ouvido {a} de {b} vezes",
 "Đề tự biên soạn đúng định dạng Cambridge từ A2 Key đến C2 Proficiency: Đọc & Viết, Nghe, Nói – có lời giải, bài mẫu và tiêu chí chấm.":"Testes originais no formato Cambridge, do A2 Key ao C2 Proficiency: Reading & Writing, Listening e Speaking, com explicações, respostas-modelo e critérios de avaliação.",
 });
 })(typeof self !== 'undefined' ? self : this);

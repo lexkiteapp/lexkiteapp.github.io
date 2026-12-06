@@ -16,7 +16,7 @@ status: ready
 qualityScore: 95
 ---
 
-Trong môi trường doanh nghiệp đa quốc gia, người bản xứ rất thường xuyên sử dụng các **thành ngữ tiếng Anh công sở** (Business Idioms) để diễn đạt ý tưởng một cách súc tích, tinh tế và giàu hình ảnh. Nếu chỉ dịch từng từ theo nghĩa đen (word-by-word), bạn sẽ rất dễ rơi vào trạng thái bối rối khi nghe đồng nghiệp nói *"touch base"*, *"cut corners"* hay *"get the ball rolling"*.
+Trong môi trường doanh nghiệp đa quốc gia, người bản xứ rất thường xuyên sử dụng các **thành ngữ tiếng Anh công sở** (Business Idioms) để diễn đạt ý tưởng một cách súc tích, tinh tế và giàu hình ảnh. Nếu chỉ dịch từng từ theo nghĩa đen (word-by-word), bạn sẽ rất dễ rơi vào trạng thái bối rối khi nghe đồng nghiệp nói *"touch base"*, *"cut corners"* hay *"get the ball rolling"*. Với vốn từ ngành công nghệ, xem [từ vựng tiếng Anh chuyên ngành IT](/vi/blog/tu-vung-tieng-anh-chuyen-nganh-it/).
 
 Việc nắm vững các thành ngữ thông dụng không chỉ giúp bạn xóa bỏ rào cản nghe hiểu trong các cuộc họp điều hành quan trọng, mà còn nâng tầm phong cách giao tiếp chuyên nghiệp khi trao đổi công việc qua email và đàm phán hợp đồng. Hãy cùng khám phá hệ thống thành ngữ công sở thực chiến được phân loại theo từng giai đoạn dự án ngay dưới đây. Bạn cũng có thể tra cứu thêm các mẫu câu hữu ích tại [kho tài liệu mẫu](/samples/) của Lexkite.
 
