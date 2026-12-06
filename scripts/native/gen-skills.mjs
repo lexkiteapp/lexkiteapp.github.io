@@ -54,17 +54,18 @@ export function platform(sb, opt = {}) {
   sb.Audio = class {
     constructor(src) { this._src = src || ''; this.playbackRate = 1; this.preservesPitch = false; this.dead = false; this.used = false; }
     get src() { return this._src; }
-    set src(v) { this._src = v; setImmediate(() => { if (!this.used) preload.push(String(v).replace(/^.*\/audio\/l\//, '').replace(/\.mp3$/, '')); }); }
+    set src(v) { this._src = v; this.dead = false; this.gen = (this.gen || 0) + 1; setImmediate(() => { if (!this.used) preload.push(String(v).replace(/^.*\/audio\/l\//, '').replace(/\.mp3$/, '')); }); }
     pause() { this.dead = true; }
     addEventListener(ev, fn) { (this._ls ||= {})[ev] = fn; }
     setAttribute() {}
     play() {
       this.used = true;
       if (ctl.notAllowed) { const e = new Error('blocked'); e.name = 'NotAllowedError'; return Promise.reject(e); }
+      const gen0 = this.gen = (this.gen || 0) + 1;   // a later src assignment / play() invalidates this call's pending events
       played++; log.push(['audio', this._src.replace(/^.*\/audio\/l\//, '').replace(/\.mp3$/, ''), Math.round(this.playbackRate * 1e6) / 1e6]);
       if (held()) return Promise.resolve();
       const failing = [...ctl.failSrc].some(s => this._src.includes(s));
-      setImmediate(() => { if (this.dead) return; if (failing) { if (this.onerror) this.onerror(); else if (this._ls && this._ls.error) this._ls.error(); return; } if (this.onplaying) this.onplaying(); if (this.onended) this.onended(); else if (this._ls && this._ls.ended) this._ls.ended(); });
+      setImmediate(() => { if (this.dead || this.gen !== gen0) return; if (failing) { if (this.onerror) this.onerror(); else if (this._ls && this._ls.error) this._ls.error(); return; } if (this.onplaying) this.onplaying(); if (this.onended) this.onended(); else if (this._ls && this._ls.ended) this._ls.ended(); });
       return Promise.resolve();
     }
   };
@@ -163,7 +164,10 @@ function liveText(e) {
 async function page(o = {}) {
   const D = await content();
   const P = await mk({ ...o, files: BASE, sets: sb => { sb.LISTENING = clone(o.listening || D.listening); sb.READINGS = clone(o.readings || D.readings); if (o.sets) o.sets(sb); }, late: ['web/js/listening.js', 'web/cpack/readings/hl.js', 'web/js/reading.js'] });
-  liveText(P.$('#lNow')); return P;
+  liveText(P.$('#lNow'));
+  // the recording DOM invents an element for ANY selector; a browser has #lRetry only after listening.js onStall wrote it into #lNow (otherwise onSound would blank the now-line)
+  { const rt = P.E.dom.mkEl('#lRetry'); P.E.dom.resolve('#lRetry', () => (String(P.$('#lNow').innerHTML).includes('id="lRetry"') ? rt : null)); }
+  return P;
 }
 
 // ---------- HTML → data parsers (the web pages emit HTML; the vector keeps what it says) ----------
@@ -567,14 +571,14 @@ async function readerVectors() {
   const D = await content(), out = { render: [], popup: [], questions: [], actions: [] }; const R0 = D.readings;
   const base = async (o = {}) => { const P = await page({ cards: o.cards, settings: o.settings, learnLang: o.learnLang, game: o.game, dict: o.dict, confirm: o.confirm, voices: {} }); const r = R0.find(x => x.id === (o.id || R0[0].id)); const W = wireReader(P, r, o); await P.routes.read(r.id); return { P, r, W }; };
   // ---- render ----
-  for (const [i, r] of R0.entries()) { const { P, W } = await base({ id: r.id, cards: i === 1 ? { [r.keywords[0].toLowerCase()]: { word: r.keywords[0] } } : undefined }); const init = readInit(P, r, W); const e = { id: `render-${r.id}`, why: i === 0 ? 'reader: passage = Lexis.markText(text, {keywords, mine: inDeck}) → paragraphs (split on blank lines) → sentences (split on . ! ? runs) → tokens (see shared.lexis); highlight chips default "kw awl link mine" (settings.hl) with distinct-word counts (link counts link + col classes, by phrase or word); keyword chips; a "Câu hỏi" card' : i === 1 ? 'a keyword already in the deck gets class mine ("Từ của tôi" count > 0)' : 'another passage', input: { reading: r.id, cards: i === 1 ? [r.keywords[0]] : [] }, out: init };
+  for (const [i, r] of R0.entries()) { const { P, W } = await base({ id: r.id, cards: i === 1 ? { [r.keywords[0].toLowerCase()]: { word: r.keywords[0] } } : undefined }); const init = readInit(P, r, W); const e = { id: `render-${r.id}`, why: i === 0 ? 'reader: passage = Lexis.markText(text, {keywords, mine: inDeck}) → paragraphs (split on blank lines) → sentences (split on . ! ? runs) → tokens (see shared.lexis); highlight chips kw awl link mine known new, default "kw mine known" (settings.hl unset; Lexis.markText known = SRS mastery 3 → class known, else in deck → mine) with distinct-word counts (link counts link + col classes, by phrase or word); keyword chips; a "Câu hỏi" card' : i === 1 ? 'a keyword already in the deck gets class mine ("Từ của tôi" count > 0)' : 'another passage', input: { reading: r.id, cards: i === 1 ? [r.keywords[0]] : [] }, out: init };
     e.out.layers = layersOut(P, W); // tô sáng: mỗi từ MỘT lớp (mine > kw > link > awl), từ phổ biến không tô, lớp rỗng ẩn chip
     if (i === 0) e.out.passage = paras((P.view.innerHTML.split('id="passage">')[1] || '').split('</div>')[0]); out.render.push(e); note('read', 'render', P); }
   { const P = await page({}); await P.routes.read('zzz'); out.render.push({ id: 'unknown-id', why: 'unknown id → the list (routes.reading())', input: { id: 'zzz' }, out: { fallback: 'reading', cards: readingListOut(P.view.innerHTML).cards.length } }); }
   // ---- highlight chips ----
   { const { P, r, W } = await base({}); const chips = P.E.dom.$$('[data-hl]'); const seq = []; W.parse().passageClasses.split(' ').filter(Boolean).forEach(x => P.$('#passage')._cls.add(x));
     for (const k of ['awl', 'kw', 'mine', 'link']) { chips.find(c => c.dataset.hl === k).onclick(); seq.push({ toggled: k, settings: lastW(P, 'settings', 'hl'), passage: [...P.$('#passage')._cls].sort() }); }
-    out.actions.push({ id: 'highlight-toggle', why: 'each chip toggles class "on" and hl-<k> on the passage; settings.hl = the chips that are on, space-joined in DOM order (kw awl link mine) and saved (App.saveSettings)', input: { reading: r.id, start: 'kw', toggles: ['awl', 'kw', 'mine', 'link'] }, out: { steps: seq } }); note('read', 'highlight-toggle', P); }
+    out.actions.push({ id: 'highlight-toggle', why: 'each chip toggles class "on" and hl-<k> on the passage; settings.hl = the chips that are on, space-joined in DOM order (kw awl link mine known new) and saved (App.saveSettings); the page starts with settings.hl unset = "kw mine known" (#3371)', input: { reading: r.id, start: 'kw mine known', toggles: ['awl', 'kw', 'mine', 'link'] }, out: { steps: seq } }); note('read', 'highlight-toggle', P); }
   { const { P, r } = await base({ settings: { hl: 'kw' } }); out.render.push({ id: 'settings-hl-kw', why: 'settings.hl = "kw" → only the keyword highlight is on', input: { settingsHl: 'kw' }, out: { passageClasses: readInit(P, r, { parse: () => ({ passageClasses: (/<div [^>]*class="passage ([^"]*)" id="passage">/.exec(P.view.innerHTML) || [])[1] || '', sents: [], tws: [] }) }).passageClasses } }); }
   // ---- word popup ----
   const popFlow = async (id, why, o) => {

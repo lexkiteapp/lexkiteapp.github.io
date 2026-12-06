@@ -46,6 +46,8 @@ final class LiveListenIO: NSObject, ListenIO, AVAudioPlayerDelegate, AVSpeechSyn
     }
 
     // MARK: ListenIO
+    /// `resolver.fetch` walks every origin in one call
+    var failsOverItself: Bool { true }
     func clip(_ key: String, rate: Double, onPlaying: @escaping () -> Void) async -> ListenClipResult {
         let my = token
         guard let hit = await resolver.fetch(kind: .sentence, key: key) else { return .failed(played: false) }
