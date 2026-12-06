@@ -1,5 +1,5 @@
 // Test flake-tracker: đỏ rồi xanh trên cùng (workflow, sha) = chập chờn; huỷ/đang chạy không tính; testOf đọc chú thích run-suite.
-import { groupFlakes, tally, testOf, render, MARK } from '../ci/flake-tracker.mjs';
+import { groupFlakes, tally, testOf, render, MARK, windows, SLICE_H } from '../ci/flake-tracker.mjs';
 let bad = 0; const ok = (c, m) => { console.log(`${c ? '✓' : '✗'} ${m}`); if (!c) bad++; };
 const R = (name, sha, conclusion, id = 1, run_attempt = 1) => ({ name, head_sha: sha + '0'.repeat(40 - sha.length), conclusion, id, run_attempt });
 const T = (runs, conf = [], ver = []) => tally(groupFlakes(runs), new Set(conf), new Set(ver));
@@ -19,4 +19,9 @@ ok(g.total === 0 && g.unverified === 0, 'đã kiểm: lần trước huỷ/hạ 
 const md = render(T([R('b', 'y', 'timed_out', 3), R('b', 'y', 'success', 4)]), new Map([['scripts/test/keys.mjs', 2]]), 3);
 ok(md.includes(MARK) && md.includes('keys.mjs') && md.includes('| b |'), 'render có bảng + theo từng test');
 ok(render(T([])).includes('Không có chập chờn'), 'render rỗng');
+{ // 2 ngày chia khung 3 giờ, liền nhau, không chồng, phủ đủ (API chỉ trả ≤ 1.000 lượt mỗi truy vấn)
+  const now = Date.parse('2026-12-06T12:00:00Z'), w = windows(2, now).map(x => decodeURIComponent(x).split('..').map(Date.parse));
+  const good = w.length === 48 / SLICE_H && w[0][1] === now && w.at(-1)[0] === now - 48 * 3600e3 + 1000 && w.every((x, i) => !i || x[1] === w[i - 1][0] - 1000);
+  console.log(good ? '✓ khung giờ phủ đủ' : '✗ khung giờ sai'); if (!good) process.exit(1);
+}
 if (bad) process.exit(1);
