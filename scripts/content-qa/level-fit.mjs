@@ -1,0 +1,95 @@
+#!/usr/bin/env node
+// Cổng "đúng cấp" cho bài ĐỌC (READINGS, READTESTS) và bài NGHE (LISTENING) – 0 token, chỉ đọc repo (chủ yêu cầu 6/12).
+// Với mỗi bài cấp L (khoảng "B2–C1" lấy đầu trên, "B1+" = cấp kế): đối chiếu từng từ với kho từ một nguồn (loadAllPlus, cột CEFR).
+//   Luật 1: ≥ 95 % số từ (đã biết cấp) nằm ở cấp ≤ L.      Luật 2: KHÔNG từ nào vượt cấp > L+1 (cùng ngưỡng với cefrOver của cổng QA).
+// Từ có trong danh sách từ của chính bài (keywords / vocab) được dạy sẵn → tính là trong cấp. Từ không có trong kho (tên riêng, từ lạ) không vào mẫu số, chỉ báo cáo.
+// Bài đỏ có sẵn nằm ở content/pipeline/level-fit.baseline.json (chỉ GIẢM: bài mới phải sạch; bài trong baseline không được tệ hơn, hết đỏ thì phải xoá khỏi baseline).
+// Dùng: node scripts/content-qa/level-fit.mjs [--write]   (--write ghi content/pipeline/LEVEL-FIT.md + level-fit.baseline.json theo hiện trạng – chỉ khi sửa bài, không để nới)
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { loadContent, ROOT } from '../lib/content-load.mjs';
+
+export const LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], MIN_PCT = 0.95, OVER_GAP = 1;
+const rank = l => LV.indexOf(String(l || '').slice(0, 2).toUpperCase()) + 1;
+export function topLevel(label) {
+  const s = String(label || ''), m = s.match(/[ABC][12]/g) || []; if (!m.length) return 0;
+  return Math.min(6, rank(m[m.length - 1]) + (/\+\s*$/.test(s) ? 1 : 0));
+}
+export const tokens = t => (String(t || '').replace(/<[^>]+>/g, ' ').match(/[A-Za-z][A-Za-z'’]*/g) || []).map(w => w.toLowerCase().replace(/’/g, "'"));
+export function forms(w) { // dạng gốc có thể (không cần từ điển hình thái): đủ để bắt biến cách thường gặp
+  const o = [w], add = x => { if (x.length > 1) o.push(x); };
+  if (w.endsWith("'s")) add(w.slice(0, -2));
+  if (w.endsWith('ies')) add(w.slice(0, -3) + 'y'); if (w.endsWith('es')) add(w.slice(0, -2)); if (w.endsWith('s')) add(w.slice(0, -1));
+  if (w.endsWith('ied')) add(w.slice(0, -3) + 'y');
+  if (w.endsWith('ed')) { add(w.slice(0, -2)); add(w.slice(0, -1)); if (/(.)\1ed$/.test(w)) add(w.slice(0, -3)); }
+  if (w.endsWith('ing')) { add(w.slice(0, -3)); add(w.slice(0, -3) + 'e'); if (/(.)\1ing$/.test(w)) add(w.slice(0, -4)); }
+  if (w.endsWith('er')) { add(w.slice(0, -2)); add(w.slice(0, -1)); }
+  if (w.endsWith('est')) { add(w.slice(0, -3)); add(w.slice(0, -2)); }
+  if (w.endsWith('ly')) { add(w.slice(0, -2)); if (w.endsWith('ily')) add(w.slice(0, -3) + 'y'); }
+  return o;
+}
+export const rankOf = (lex, w) => { for (const c of forms(w)) if (lex.has(c)) return lex.get(c); return 0; };
+export function analyze(text, level, lex, taught = new Set()) {
+  const L = topLevel(level); let known = 0, inLevel = 0, unknown = 0, total = 0; const over = new Map();
+  for (const w of tokens(text)) {
+    total++; const r = rankOf(lex, w); if (!r) { unknown++; continue; }
+    known++; if (r <= L || taught.has(w)) { inLevel++; continue; }
+    if (r > L + OVER_GAP) over.set(w, r);
+  }
+  return { L, total, known, unknown, pct: known ? inLevel / known : 1, over: [...over.keys()].sort() };
+}
+export const bad = a => a.L > 0 && (a.pct < MIN_PCT || a.over.length > 0);
+const taughtOf = list => new Set((list || []).flatMap(x => tokens(typeof x === 'string' ? x : x?.w)));
+export function unitsOf(c) {
+  const U = [];
+  for (const r of c.READINGS || []) U.push({ id: `read:${r.id}`, level: r.level, text: r.text, taught: taughtOf(r.keywords) });
+  for (const t of c.READTESTS || []) for (const p of t.passages || []) U.push({ id: `readtest:${t.id}#${p.n}`, level: p.level, text: (p.paras || []).map(x => x.t).join(' '), taught: taughtOf(p.vocab) });
+  for (const l of c.LISTENING || []) U.push({ id: `listen:${l.id}`, level: l.level, text: (l.script || []).filter(x => x.t).map(x => x.t).join(' '), taught: taughtOf(l.vocab) });
+  return U;
+}
+export function check(units, lex, baseline = {}) {
+  const errs = [], rows = [];
+  for (const u of units) {
+    const a = analyze(u.text, u.level, lex, u.taught), b = baseline[u.id]; rows.push({ id: u.id, level: u.level, ...a });
+    if (!bad(a)) { if (b) errs.push(`${u.id}: đã đạt cấp ${u.level} – xoá khỏi level-fit.baseline.json (baseline chỉ giảm)`); continue; }
+    if (!b) { errs.push(`${u.id} (${u.level}): ${(a.pct * 100).toFixed(1)} % từ trong cấp${a.pct < MIN_PCT ? ` < ${MIN_PCT * 100} %` : ''}${a.over.length ? `, từ vượt cấp: ${a.over.slice(0, 8).join(', ')}` : ''}`); continue; }
+    const fresh = a.over.filter(w => !(b.over || []).includes(w));
+    if (a.pct + 1e-9 < b.pct - 0.0005 || fresh.length) errs.push(`${u.id}: tệ hơn baseline (${(a.pct * 100).toFixed(1)} % < ${(b.pct * 100).toFixed(1)} % hoặc từ vượt cấp mới: ${fresh.join(', ') || '–'})`);
+  }
+  const ids = new Set(units.map(u => u.id)); for (const id of Object.keys(baseline)) if (!ids.has(id)) errs.push(`baseline: bài "${id}" không còn trong nội dung – xoá khỏi baseline`);
+  return { errs, rows };
+}
+export function report(rows) {
+  const L = ['# Bài đọc/nghe đúng cấp (level-fit)', '', '> Sinh bởi `node scripts/content-qa/level-fit.mjs --write`. Luật: ≥ 95 % từ trong cấp, không từ vượt cấp > 1 bậc (từ đã có trong danh sách từ của bài tính là đã dạy). Bài đỏ có sẵn ở `level-fit.baseline.json` (chỉ giảm).', ''];
+  const by = {}; for (const r of rows) (by[r.id.split(':')[0]] ||= []).push(r);
+  L.push('| Loại | Bài | Đỏ | Trung bình trong cấp |', '|---|---|---|---|');
+  for (const [k, a] of Object.entries(by)) L.push(`| ${k} | ${a.length} | ${a.filter(bad).length} | ${(a.reduce((s, x) => s + x.pct, 0) / a.length * 100).toFixed(1)} % |`);
+  L.push('', '## Bài đỏ (xếp theo % trong cấp tăng dần)', '', '| Bài | Cấp | % trong cấp | Từ vượt cấp |', '|---|---|---|---|');
+  for (const r of rows.filter(bad).sort((a, b) => a.pct - b.pct)) L.push(`| ${r.id} | ${r.level} | ${(r.pct * 100).toFixed(1)} % | ${r.over.slice(0, 10).join(', ')}${r.over.length > 10 ? ` … +${r.over.length - 10}` : ''} |`);
+  return L.join('\n') + '\n';
+}
+export async function buildLex() {
+  const { loadAllPlus } = await import('../lexicon/lib.mjs'), lex = new Map();
+  for (const { row } of await loadAllPlus()) { const w = String(row[0] || '').toLowerCase(), r = rank(row[8]); if (w && r && !w.includes(' ') && !(lex.get(w) <= r)) lex.set(w, r); }
+  return lex;
+}
+export async function run(argv) {
+  const BASE = path.join(ROOT, 'content/pipeline/level-fit.baseline.json'), MD = path.join(ROOT, 'content/pipeline/LEVEL-FIT.md');
+  const base = fs.existsSync(BASE) ? JSON.parse(fs.readFileSync(BASE, 'utf8')) : {}, units = unitsOf(loadContent()), lex = await buildLex();
+  if (argv.includes('--write')) {
+    const rows = check(units, lex, {}).rows; const nb = {};
+    for (const r of rows.filter(bad)) nb[r.id] = { pct: +r.pct.toFixed(4), over: r.over };
+    const worse = Object.keys(nb).filter(id => base[id] && (nb[id].pct < base[id].pct - 0.0005 || nb[id].over.some(w => !base[id].over.includes(w))));
+    if (worse.length) { console.log(`✗ level-fit --write: không được ghi baseline tệ hơn (${worse.slice(0, 5).join(', ')})`); process.exit(1); }
+    const added = Object.keys(nb).filter(id => !base[id]);
+    if (Object.keys(base).length && added.length) { console.log(`✗ level-fit --write: bài mới đỏ không được vào baseline (${added.slice(0, 5).join(', ')}) – sửa bài`); process.exit(1); }
+    fs.writeFileSync(BASE, JSON.stringify(nb, null, 1) + '\n'); fs.writeFileSync(MD, report(rows));
+    console.log(`✓ level-fit: ghi baseline ${Object.keys(nb).length}/${rows.length} bài đỏ`); return;
+  }
+  const { errs, rows } = check(units, lex, base);
+  if (fs.existsSync(MD) && fs.readFileSync(MD, 'utf8') !== report(rows)) errs.push('content/pipeline/LEVEL-FIT.md lệch – chạy node scripts/content-qa/level-fit.mjs --write');
+  if (errs.length) { errs.slice(0, 40).forEach(e => console.log('✗', e)); if (errs.length > 40) console.log(`… +${errs.length - 40} lỗi`); console.log(`✗ level-fit: ${errs.length} lỗi`); process.exit(1); }
+  console.log(`✓ level-fit: ${rows.length} bài đọc/nghe, ${rows.filter(bad).length} đỏ có sẵn (baseline), 0 bài mới vượt cấp`);
+}
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await run(process.argv.slice(2));
