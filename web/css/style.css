@@ -1491,3 +1491,10 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
   body.v2on #view:has(> .v2s-lesson-complete) { max-width: 1080px; } /* màn kết bài tự có px-margin như mẫu Stitch: không thêm lề #view (viền kép làm lệch ssim header/top) */
 }
 /* /frame-inset */
+/* Thanh tab cuộn ngang ở ≤ 480 px: mờ mép + tab đang chọn vào tầm nhìn (phòng thi Cambridge) */
+@media (max-width: 480px) {
+  .tabs[role="tablist"] { scroll-snap-type: x proximity; -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent); }
+  [dir="rtl"] .tabs[role="tablist"] { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 24px), transparent); mask-image: linear-gradient(to left, #000 calc(100% - 24px), transparent); }
+  .tabs[role="tablist"] { padding-inline-end: 28px; }
+  .tabs[role="tablist"] > * { scroll-snap-align: center; flex: none; }
+}
