@@ -1163,7 +1163,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
       <form class="card contact-form" id="ctForm" style="max-width:640px" novalidate>
         <label>${t('Tên của bạn')}<input name="name" maxlength="100" autocomplete="name" value="${esc(u.displayName || '')}"></label>
         <label>${t('Email của bạn')} *<input name="email" type="email" required maxlength="200" autocomplete="email" value="${esc(u.email || '')}"></label>
-        <label>${t('Nội dung')} *<textarea name="msg" required minlength="10" maxlength="5000" rows="6"></textarea></label>
+        <label>${t('Nội dung')} *<textarea name="msg" required minlength="10" maxlength="5000" rows="4"></textarea></label>
         <input name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
         <div id="cfTurnstile" style="margin:.6rem 0"></div>
         <div class="row" style="gap:.8rem;align-items:center"><button class="btn primary" type="submit">${t('Gửi tin nhắn')}</button><span class="small muted" id="ctMsg" role="status"></span></div>

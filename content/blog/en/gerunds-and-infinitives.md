@@ -17,7 +17,7 @@ qualityScore: 93
 ---
 Should you say *I enjoy to read* or *I enjoy reading*? The second one. With gerunds and infinitives, the short answer is this: some verbs are followed by the *-ing* form (the gerund), some by *to* + base verb (the infinitive), and a few take both, sometimes with a change in meaning. You do need to learn the common verbs, but there is a logic underneath that makes most of them predictable.
 
-The infinitive tends to look **forward**, towards something not yet done. The gerund tends to look at an action as a **real experience or activity**, something already happening, already done, or treated as a general idea. Once you see this, lists stop feeling random.
+The infinitive tends to look **forward**, towards something not yet done. The gerund tends to look at an action as a **real experience or activity**, something already happening, already done, or treated as a general idea. Once you see this, lists stop feeling random. One tricky pair, *used to do* versus *be used to doing*, is explained step by step in our [guide to used to, would and be used to](/en/blog/used-to-would-be-used-to/).
 
 ## What gerunds and infinitives are
 
