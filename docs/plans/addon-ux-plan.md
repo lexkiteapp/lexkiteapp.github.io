@@ -25,7 +25,7 @@ Bằng chứng: ảnh thật `addon-ui/{before,after}` và `addon-ui-lo2/{before
 9. **`content.js` là một tệp 117 KB:** #3434 và #3439 cùng sửa nó; mọi việc UI trên trang đều phải xếp hàng sau nhau.
 
 **Gốc**
-- Add-on được dựng trước và ngoài design system; lô 1–2 sửa theo luật máy (tương phản, vùng chạm, tràn) nên hết lỗi đo được nhưng không đổi cảm nhận. Chưa có màn Stitch nào cho add-on, nên không có đích thị giác để so.
+- Add-on được dựng trước và ngoài design system; lô 1–2 sửa theo luật máy (tương phản, vùng chạm, tràn) nên hết lỗi đo được nhưng không đổi cảm nhận. Đã có 5 màn Stitch PASS cho add-on (`brand/stitch/v2/addon`: popup, newtab, newtab-off, word-popup, select-fab) nhưng bản phát hành chưa từng được dựng theo chúng và không có cổng so ảnh cho add-on.
 - Thiếu thứ bậc: mỗi bề mặt bày mọi khả năng thay vì một việc chính. Google Dictionary thắng bằng một thẻ nhỏ đúng một nghĩa; Grammarly bằng một gạch chân + một thẻ; Mate bằng bản dịch ngay dòng đầu.
 - Vòng lặp tra → lưu → ôn bị cắt giữa trang web và app; không có phản hồi ngay tại chỗ rằng "từ này mình đã gặp 3 lần".
 
@@ -73,12 +73,12 @@ Bằng chứng: ảnh thật `addon-ui/{before,after}` và `addon-ui-lo2/{before
 
 **E1 · Nền thiết kế add-on (spec trước)**
 - Mục tiêu: add-on dùng cùng token, font, biểu tượng với app, có cổng chặn lệch.
-- Spec `docs/specs/addon-design.md` (O): 5 màn Stitch từ design system Lexkite Kit (popup, thẻ tra, thẻ dịch câu, tab mới, side panel) + bảng biểu tượng; chủ duyệt ảnh Stitch.
+- Spec [addon-design](../specs/addon-design.md) (O): dựng theo 5 ref đã PASS (không vẽ lại), vẽ mới 5 màn còn thiếu (thẻ dịch câu, bảng cạnh ×2, trang chào, ôn trên trang), bảng biểu tượng Lucide, font Plus Jakarta Sans; coordinator duyệt ảnh Stitch.
 - Code (S), được đụng: `extension/ui/**` (mới: `tokens.css` sinh từ `brand/tokens.json`, `icons.svg`, font woff2 tách tập con đóng trong gói), `scripts/build-extension.sh`, `scripts/build-tokens.mjs` (chỉ thêm đích add-on), `scripts/test/token-drift.mjs` + `brand-check.mjs` (mở rộng sang `extension/`, trừ `extension/app`).
 - Cấm: sửa `popup.*`, `newtab.*`, `content.js` (các brief sau mới áp nền); tải font từ mạng; tự chọn màu/font.
 - Cổng: `token-drift`, `brand-check`, `cws-check`, `ext-version`; gói zip tăng ≤150 KB.
 - Xong khi: spec + ảnh Stitch được duyệt; `extension/ui/` có trong gói; cổng đỏ nếu thêm màu ngoài token vào `extension/`.
-- Ảnh: 5 màn Stitch.
+- Ảnh: 5 màn Stitch mới (5 màn cũ đã PASS).
 
 **E2 · Tách `content.js` thành mô-đun (không đổi hành vi)**
 - Mục tiêu: mỗi phần UI trên trang một tệp, để các brief sau không giẫm nhau.
@@ -133,7 +133,7 @@ Bằng chứng: ảnh thật `addon-ui/{before,after}` và `addon-ui-lo2/{before
 
 **E7 · Side panel (spec trước, cần chủ duyệt quyền mới)**
 - Mục tiêu: bảng cạnh trang gồm ba tab: "Trang này" (từ đã tra ở tab hiện tại), "Đã lưu", "Ôn 5 thẻ". Mở bằng nút trên thẻ tra hoặc phím tắt.
-- Spec `docs/specs/addon-sidepanel.md` (O): lý do quyền `sidePanel`, dữ liệu dùng (không gửi nội dung trang), trạng thái rỗng.
+- Spec [addon-sidepanel](../specs/addon-sidepanel.md) (O, quyền `sidePanel` chủ đã duyệt 06/12): lý do quyền `sidePanel`, dữ liệu dùng (không gửi nội dung trang), trạng thái rỗng.
 - Được đụng: `extension/sidepanel.{html,js,css}` (mới), `extension/manifest.json`, `store/chrome/permissions.lock.json`, `store/chrome/PRIVACY-PRACTICES.md`, `extension/background.js` (chỉ đăng ký mở panel), `_locales`.
 - Cấm: tự mở panel khi người dùng chưa bấm; đọc nội dung trang ngoài từ đã tra.
 - Cổng: `cws-check`, `ext-e2e`, `chrome-fit`, `ext-sync`.
