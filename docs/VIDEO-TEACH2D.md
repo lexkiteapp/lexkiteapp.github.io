@@ -47,6 +47,8 @@
 - Anti-repeat: no axis repeats the previous clip; background (layout+canvas) and opening (hook+cam) never repeat in the last 6, gestures and music never in the last 4. Diversity = mean pairwise normalised Hamming distance per 6-clip window, gate ≥ 70 (`mix.py --check`, `scripts/test/teach2d-mix.py`). `mix.py --stats` = pieces, distinct clips, score.
 - Kling only ADDS a new kind of piece (a new approved gesture image → it enters the gesture lists automatically via `characters.json`); never per clip. Look stays `dusk` (owner pick); dark/light are an axis only after the owner says so.
 
+- Attention trial (owner 6/12, `mix.py` `ATTN`, 3 clips until the owner approves): teacher at opener size (`build.py` layout `big`), a nod from frame 0 (`rig_plan.mjs`), one bank picture within 1 s; gate `open_motion`. Every short ends with the follow line + QR (gate `follow_cta`). `qc.py` prints `mid_gap_pct` (info, not a gate yet).
+
 ## QC gates (`qc.py`, all must pass, weighted score ≥ 90)
 Slang voice clock: the voice job keeps the spec speeds (`pace.keep_speed` → `NV_KEEP_SPEED=1`) – the ~15 chars/s caption redo of `news_voice.py` made reels miss `hook` and `duration`; `pace.py` still slows lines > 4.6 syl/s.
 
