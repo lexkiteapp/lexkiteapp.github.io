@@ -64,7 +64,12 @@
       });
     });
   }
-  g.LexPixel = { track, allowed, consent, choose, effective: () => !!consent() };
+  // Công tắc ở Cài đặt (settings.js gọi sau khi vẽ #mpSlot): chỉ hiện khi có Pixel + không bị chặn
+  function mount(el) {
+    if (!el || blocked() || !id()) return;
+    tx(lang()).then(x => { if (!x || !x[8]) return; el.innerHTML = '<label class="set-row switch"><span class="set-l"><span>' + x[7] + '</span><small>' + x[8] + '</small></span><input type="checkbox"' + (consent() ? ' checked' : '') + '></label>'; el.querySelector('input').onchange = e => choose(e.target.checked ? '1' : '0'); });
+  }
+  g.LexPixel = { track, allowed, consent, choose, mount, effective: () => !!consent() };
   g.addEventListener('lexkite:signup', () => track('CompleteRegistration'));
   g.addEventListener('lexkite:first-win', () => track('Lead'));
   if (ls('lk.rgAt') && Date.now() - +ls('lk.rgAt') > 864e5) { ss('lk.rg', ''); } // làm mới vùng mỗi ngày (đi du lịch/VPN)

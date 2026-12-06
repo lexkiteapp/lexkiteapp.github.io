@@ -24,3 +24,4 @@ Dữ liệu gửi Meta: tên sự kiện, URL không query/fragment (chỉ lexki
 `node scripts/test/meta-web.mjs` (trong `npm test`): không đồng ý/DNT/GPC/bé/lớp/cờ trống = 0 mạng; dedup event_id; không PII; URL sạch; CSP; chính sách nêu Meta Pixel + `_fbp`.
 
 - Chữ banner 15 ngôn ngữ nằm ở `web/packs/meta/mp/<lang>.json` (chỉ tải đúng một ngôn ngữ, giữ ngân sách byte người học; add-on loại cả thư mục).
+- Công tắc web ở Cài đặt do `packs/meta/pixel.js` tự vẽ vào `#mpSlot` (`LexPixel.mount`, chữ ở mp/<lang>.json mục 7–8) → không tốn byte nền; android giữ công tắc cài app trong settings.js.

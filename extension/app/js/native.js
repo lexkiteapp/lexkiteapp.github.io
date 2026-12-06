@@ -139,4 +139,7 @@
     g.addEventListener('unhandledrejection', e => { const r = e && e.reason; put('promise', r && (r.message || String(r)), r && r.stack); });
     window.addEventListener('load', () => { const s = document.createElement('script'); s.src = 'js/crash.js'; document.head.appendChild(s); });
   }
+  // Meta Pixel web (docs/META-WEB.md)
+  try { const q = JSON.parse(localStorage.getItem('lk.cfg') || 'null'), v = q && Date.now() - q.at < 36e5 && q.v;
+    if (!(v && !/^\d{8,20}$/.test(String(v.meta_pixel || ''))) && !native && location.protocol[0] === 'h') g.addEventListener('load', () => { const s = document.createElement('script'); s.src = 'packs/meta/pixel.js'; document.head.appendChild(s); }); } catch (e) { /* - */ }
 })(typeof self !== 'undefined' ? self : this);
