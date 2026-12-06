@@ -37,7 +37,7 @@ publishAt: 2026-12-31T09:41:00+05:30
 ---
 In the TOEIC Reading test, time is your fiercest opponent. With 100 questions to complete in exactly 75 minutes, spending more than 40 seconds on an incomplete sentence in Part 5 leaves you virtually no time to conquer the dense, multi-text passages of Part 7. Implementing systematic **toeic part 5 strategies** allows high-scoring candidates to solve grammatical questions in 10 to 15 seconds, banking precious minutes for the remainder of the examination.
 
-Part 5 consists of 30 sentence-completion questions. These items test both structural grammar mechanics and business-oriented vocabulary. By categorizing questions instantly into predictable archetypes, you eliminate hesitation and drastically boost your score accuracy. Agreement questions are common in Part 5, so review these [subject-verb agreement rules](/en/blog/subject-verb-agreement/) before practising more sentence-completion items.
+Part 5 consists of 30 sentence-completion questions. These items test both structural grammar mechanics and business-oriented vocabulary. By categorizing questions instantly into predictable archetypes, you eliminate hesitation and drastically boost your score accuracy. Agreement questions are common in Part 5, so review these [subject-verb agreement rules](/en/blog/subject-verb-agreement/) before practising more sentence-completion items. Once the grammar is under control, build the business vocabulary Part 5 tests with our [TOEIC vocabulary by topic](/en/blog/toeic-vocabulary-by-topic/) word lists.
 
 ## Essential toeic part 5 strategies: the 30-second decision method
 
