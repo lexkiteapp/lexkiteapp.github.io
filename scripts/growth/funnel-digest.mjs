@@ -11,11 +11,19 @@ export function weekLine(w) {
   const ok = (a, b, min) => (b > 0 ? (a / b) * 100 >= min ? '✓' : '✗' : '–');
   return `- 7 ngày từ ${w.from}: /go **${w.views}** → làm quiz **${w.starts}** (${pct(w.starts, w.views)} ${ok(w.starts, w.views, GATE.start)} cổng ≥ ${GATE.start}%) → mở app **${w.app}** → xong bài đầu **${w.fl}** (${pct(w.fl, w.app)} ${ok(w.fl, w.app, GATE.fl)} cổng ≥ ${GATE.fl}%)`;
 }
+/** Bảng phễu theo nguồn (W1-1): máy mới → câu đầu → xong bài 1 → D1 → D7+ (+ chia sẻ). Số đếm theo thiết bị; D1/D7+ theo ngày địa phương của máy. */
+export function srcTable(f) {
+  if (!f || !f.rows || !f.rows.length) return [];
+  const c = (a, b) => `${a}${b > 0 ? ` (${pct(a, b)})` : ''}`;
+  const line = r => `| ${r.src} | ${r.new} | ${c(r.fa, r.new)} | ${c(r.l1, r.new)} | ${c(r.d1, r.n1)} / ${r.n1} | ${c(r.d7, r.n7)} / ${r.n7} | ${c(r.sh, r.new)} |`;
+  return ['', `Phễu theo nguồn – máy mới ${f.day} (D1: nhóm ${f.c1} · D7+: nhóm ${f.c7}):`, '', '| Nguồn | Máy mới | Câu đầu | Xong bài 1 | D1 | D7+ | Chia sẻ |', '|---|--:|--:|--:|--:|--:|--:|', ...f.rows.map(line), line({ ...f.total, src: '**Tổng**' })];
+}
 export function format(d) {
   const L = [`**Phễu ${d.day}** (người thật, so với hôm trước)`, '',
     `- Xem trang /go: **${d.views}** ${arrow(d.views, d.prevViews)} · bấm tải: **${d.ctas}** ${arrow(d.ctas, d.prevCtas)} (${pct(d.ctas, d.views)})`,
     `- Mở app từ link kênh: **${d.app}** ${arrow(d.app, d.prevApp)} · xong bài đầu: **${d.fl}** ${arrow(d.fl, d.prevFl)} (${pct(d.fl, d.app)})`];
   if (d.week) L.push(weekLine(d.week));
+  L.push(...srcTable(d.src));
   if (d.install && d.install.length) L.push('', '| Cài app | xem lời mời | bấm | tỷ lệ | nút Tải |', '|---|--:|--:|--:|--:|', ...d.install.map(r => `| ${r.plat} | ${r.seen} | ${r.click} | ${r.clickPct == null ? '–' : r.clickPct + '%'} | ${r.btn} |`));
   if (d.share && d.share.open) L.push('', `Chia sẻ (7 ngày): mở thẻ **${d.share.open}** → gửi **${d.share.send}** (${d.share.sendPct == null ? '–' : d.share.sendPct + '%'}) · tải ảnh ${d.share.dl} · mời ${d.share.inv} · về /go từ share/QR/mời **${d.share.views}** → app ${d.share.app} → xong bài đầu ${d.share.fl}`);
   if (d.top && d.top.length) L.push('', 'Kênh/mã đứng đầu (7 ngày): ' + d.top.map(r => `${r.src || '?'}/${r.code || r.camp || '-'} (${r.views}→${r.app}→${r.fl})`).join(' · '));
@@ -25,6 +33,7 @@ export function format(d) {
 async function main() {
   const dry = process.argv.includes('--dry'), E = process.env;
   const r = await fetch(E.FUNNEL_API || 'https://lexkite.com/api/funnel-digest', { headers: { 'X-Studio-Secret': E.STUDIO_CALLBACK_SECRET || '', 'User-Agent': 'lexkite-ci', ...(E.LEXKITE_CI_HEADER ? { 'X-Lexkite-CI': E.LEXKITE_CI_HEADER } : {}) } });
+  if (r.status === 429) return console.log('::notice::funnel-digest: D1 quota-guard – bỏ lượt hôm nay'); // _d1guard: không thử lại
   if (!r.ok) throw new Error('funnel-digest ' + r.status);
   const d = await r.json(), md = format(d);
   console.log(md);
