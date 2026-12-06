@@ -427,7 +427,7 @@
     "en": "We really like the summer holidays."
    },
    {
-    "s": "Ferme ___ porte, s'il te plaît.",
+    "s": "Nous aimons beaucoup ___ musique classique.",
     "a": "la",
     "o": [
      "l'",
@@ -435,7 +435,7 @@
      "les",
      "le"
     ],
-    "en": "Close the door, please."
+    "en": "We like classical music a lot."
    },
    {
     "s": "Paris est ___ capitale de la France.",
@@ -1027,10 +1027,10 @@
     "s": "Elle revient ___ supermarché avec du pain.",
     "a": "du",
     "o": [
-     "des",
+     "aux",
      "du",
-     "de le",
-     "de la"
+     "des",
+     "de"
     ],
     "en": "She is coming back from the supermarket with some bread."
    },
@@ -1038,10 +1038,10 @@
     "s": "Nous donnons des fleurs ___ professeurs.",
     "a": "aux",
     "o": [
-     "à la",
-     "à les",
-     "au",
-     "aux"
+     "du",
+     "à",
+     "aux",
+     "au"
     ],
     "en": "We give flowers to the teachers."
    },
@@ -1049,10 +1049,10 @@
     "s": "Les enfants jouent ___ parc après l'école.",
     "a": "au",
     "o": [
+     "du",
      "au",
      "aux",
-     "à le",
-     "à la"
+     "à"
     ],
     "en": "The children play in the park after school."
    },
@@ -1060,10 +1060,10 @@
     "s": "Voici les clés ___ voisins.",
     "a": "des",
     "o": [
+     "au",
      "des",
-     "du",
-     "de les",
-     "aux"
+     "de",
+     "du"
     ],
     "en": "Here are the neighbours' keys."
    },
@@ -1071,10 +1071,10 @@
     "s": "Je parle ___ directeur demain matin.",
     "a": "au",
     "o": [
-     "au",
-     "à le",
+     "de",
      "aux",
-     "à la"
+     "au",
+     "à"
     ],
     "en": "I am speaking to the director tomorrow morning."
    },
@@ -1082,10 +1082,10 @@
     "s": "Je pose une question ___ étudiantes.",
     "a": "aux",
     "o": [
-     "à les",
+     "à",
+     "du",
      "aux",
-     "au",
-     "à la"
+     "au"
     ],
     "en": "I ask the female students a question."
    },
@@ -1094,8 +1094,8 @@
     "a": "du",
     "o": [
      "du",
-     "de la",
-     "de le",
+     "de",
+     "aux",
      "des"
     ],
     "en": "The living room door is open."
@@ -1139,10 +1139,10 @@
     "s": "Au petit déjeuner, je mange ___ pain et de la confiture.",
     "a": "du",
     "o": [
-     "de",
-     "du",
      "des",
-     "de la"
+     "du",
+     "au",
+     "de"
     ],
     "en": "For breakfast I eat some bread and jam."
    },
@@ -1150,10 +1150,10 @@
     "s": "Pour la fête, nous préparons ___ salade.",
     "a": "de la",
     "o": [
+     "de le",
+     "à la",
      "de la",
-     "des",
-     "de",
-     "du"
+     "de les"
     ],
     "en": "For the party, we are preparing some salad."
    },
@@ -1161,10 +1161,10 @@
     "s": "Tu veux ___ thé ou un jus d'orange ?",
     "a": "du",
     "o": [
-     "de la",
-     "du",
+     "au",
+     "des",
      "de",
-     "des"
+     "du"
     ],
     "en": "Do you want some tea or an orange juice?"
    },
@@ -1172,10 +1172,10 @@
     "s": "Dans ce gâteau, il y a ___ œufs et du sucre.",
     "a": "des",
     "o": [
-     "de la",
-     "du",
      "des",
-     "de"
+     "aux",
+     "de",
+     "du"
     ],
     "en": "In this cake there are some eggs and some sugar."
    },
@@ -1183,10 +1183,10 @@
     "s": "Pour faire des crêpes, il faut ___ farine et du lait.",
     "a": "de la",
     "o": [
-     "de la",
-     "du",
-     "de",
-     "des"
+     "de le",
+     "à la",
+     "de les",
+     "de la"
     ],
     "en": "To make pancakes, you need flour and milk."
    },
@@ -1194,10 +1194,10 @@
     "s": "Nous mangeons ___ riz avec du poulet.",
     "a": "du",
     "o": [
-     "de la",
      "des",
-     "de",
-     "du"
+     "au",
+     "du",
+     "de"
     ],
     "en": "We are eating rice with chicken."
    },
@@ -1206,9 +1206,9 @@
     "a": "des",
     "o": [
      "du",
+     "de",
      "des",
-     "de la",
-     "de"
+     "aux"
     ],
     "en": "The children eat pasta for dinner."
    }
@@ -1306,10 +1306,10 @@
     "s": "Je ne prends pas ___ sucre dans mon thé.",
     "a": "de",
     "o": [
+     "des",
      "de",
      "un",
-     "du",
-     "de la"
+     "du"
     ],
     "en": "I don't take sugar in my tea."
    },
@@ -3715,10 +3715,10 @@
     "s": "Regarde cette photo : ___ mes grands-parents.",
     "a": "Ce sont",
     "o": [
-     "C'est",
      "Elles sont",
-     "Ce sont",
-     "Ils sont"
+     "Il est",
+     "Ils sont",
+     "Ce sont"
     ],
     "en": "Look at this photo: these are my grandparents."
    },
@@ -3726,10 +3726,10 @@
     "s": "Qui est-ce ? ___ le professeur d'anglais.",
     "a": "C'est",
     "o": [
-     "Ce sont",
-     "Il est",
-     "Elle est",
-     "C'est"
+     "Ce",
+     "C'est",
+     "Il",
+     "Elle"
     ],
     "en": "Who is it? It's the English teacher."
    },
@@ -3738,9 +3738,9 @@
     "a": "ne sont",
     "o": [
      "ne suis",
-     "n'est",
-     "n'êtes",
-     "ne sont"
+     "ne sont",
+     "ne est",
+     "ne sommes"
     ],
     "en": "These are not my keys: mine are red."
    },
@@ -3748,10 +3748,10 @@
     "s": "___ une très bonne idée !",
     "a": "C'est",
     "o": [
-     "Il est",
+     "Ce",
      "C'est",
-     "Ce sont",
-     "Ils sont"
+     "Il",
+     "Elle"
     ],
     "en": "That's a very good idea!"
    },
@@ -3759,10 +3759,10 @@
     "s": "Voici Anna et Marc : ___ mes voisins.",
     "a": "ce sont",
     "o": [
-     "ce sont",
      "elle est",
      "il est",
-     "c'est"
+     "ce sont",
+     "ce est"
     ],
     "en": "Here are Anna and Marc: they are my neighbours."
    },
@@ -3770,10 +3770,10 @@
     "s": "Allô, ___ Sophie, je suis devant ta porte.",
     "a": "c'est",
     "o": [
-     "il est",
-     "c'est",
+     "il",
      "elle",
-     "ce sont"
+     "ce",
+     "c'est"
     ],
     "en": "Hello, it's Sophie, I'm in front of your door."
    },
@@ -3782,9 +3782,9 @@
     "a": "elles sont",
     "o": [
      "il est",
+     "elle est",
      "elles sont",
-     "ce sont",
-     "c'est"
+     "ce sont"
     ],
     "en": "Look at these flowers: they are very beautiful!"
    }
@@ -3947,13 +3947,13 @@
     "en": "There is too much noise in the street: I can't sleep."
    },
    {
-    "s": "Je parle ___ français, mais je comprends bien.",
-    "a": "un peu",
+    "s": "Je parle un ___ français, mais je comprends bien.",
+    "a": "peu",
     "o": [
      "très",
-     "un peu",
-     "trop",
-     "beaucoup"
+     "peu",
+     "beaucoup",
+     "trop"
     ],
     "en": "I speak a little French, but I understand well."
    },
@@ -3961,10 +3961,10 @@
     "s": "Il pleut ___ en automne : presque tous les jours.",
     "a": "beaucoup",
     "o": [
-     "un peu",
+     "beaucoup",
      "très",
      "hier",
-     "beaucoup"
+     "peu"
     ],
     "en": "It rains a lot in autumn: almost every day."
    },
@@ -3972,10 +3972,10 @@
     "s": "Cette montagne est ___ haute : elle fait quatre mille mètres.",
     "a": "très",
     "o": [
-     "beaucoup",
-     "un peu",
      "peu",
-     "très"
+     "tant",
+     "très",
+     "beaucoup"
     ],
     "en": "This mountain is very high: it is four thousand metres tall."
    },
@@ -3991,13 +3991,13 @@
     "en": "Do you have a lot of brothers and sisters?"
    },
    {
-    "s": "Je voudrais seulement ___ de sucre dans mon thé, merci.",
-    "a": "un peu",
+    "s": "Je voudrais seulement un ___ de sucre dans mon thé, merci.",
+    "a": "peu",
     "o": [
-     "un peu",
-     "très",
      "beaucoup",
-     "trop"
+     "très",
+     "trop",
+     "peu"
     ],
     "en": "I would only like a little sugar in my tea, thank you."
    },
@@ -4005,10 +4005,10 @@
     "s": "Tu parles ___ vite pour moi : peux-tu répéter ?",
     "a": "trop",
     "o": [
+     "tant",
      "beaucoup",
      "trop",
-     "très",
-     "un peu"
+     "très"
     ],
     "en": "You speak too fast for me: can you repeat?"
    }
@@ -4163,9 +4163,9 @@
     "s": "Je prends le bus ___ ma voiture est en panne.",
     "a": "parce que",
     "o": [
-     "ou",
-     "mais",
-     "et",
+     "bien que",
+     "sans que",
+     "pour que",
      "parce que"
     ],
     "en": "I take the bus because my car has broken down."
@@ -4174,10 +4174,10 @@
     "s": "Tu viens au cinéma ___ tu restes à la maison ?",
     "a": "ou",
     "o": [
-     "parce que",
      "mais",
+     "ou",
      "et",
-     "ou"
+     "donc"
     ],
     "en": "Are you coming to the cinema or staying at home?"
    },
@@ -4185,10 +4185,10 @@
     "s": "Il fait beau, ___ je dois rester à la maison.",
     "a": "mais",
     "o": [
+     "si",
+     "et",
      "mais",
-     "ou",
-     "parce que",
-     "et"
+     "ou"
     ],
     "en": "The weather is nice, but I have to stay at home."
    },
@@ -4196,10 +4196,10 @@
     "s": "Au dîner, nous avons mangé une salade ___ un gâteau au chocolat.",
     "a": "et",
     "o": [
-     "mais",
-     "et",
+     "si",
      "ou",
-     "parce que"
+     "et",
+     "mais"
     ],
     "en": "For dinner, we ate a salad and a chocolate cake."
    },
@@ -4207,10 +4207,10 @@
     "s": "Paul est content ___ nous partons en vacances demain.",
     "a": "parce que",
     "o": [
-     "ou",
      "parce que",
-     "et",
-     "mais"
+     "bien que",
+     "sans que",
+     "pour que"
     ],
     "en": "Paul is happy because we are leaving on holiday tomorrow."
    },
@@ -4218,10 +4218,10 @@
     "s": "Mon frère aime le sport, ___ il n'aime pas courir.",
     "a": "mais",
     "o": [
+     "si",
+     "mais",
      "et",
-     "parce que",
-     "ou",
-     "mais"
+     "ou"
     ],
     "en": "My brother likes sport, but he doesn't like running."
    },
@@ -5059,10 +5059,10 @@
     "s": "Quand nous étions petits, il ___ souvent en hiver.",
     "a": "neigeait",
     "o": [
-     "neigera",
-     "a neigé",
+     "neigeait",
      "neige",
-     "neigeait"
+     "neigera",
+     "neigea"
     ],
     "en": "When we were little, it often snowed in winter."
    },
@@ -5092,10 +5092,10 @@
     "s": "Quand j'étais enfant, chaque dimanche, ma mère ___ un gâteau pour la famille.",
     "a": "préparait",
     "o": [
-     "préparait",
      "prépare",
-     "a préparé",
-     "préparera"
+     "prépara",
+     "préparera",
+     "préparait"
     ],
     "en": "When I was a child, every Sunday, my mother used to make a cake for the family."
    },
@@ -5105,7 +5105,7 @@
     "o": [
      "vas",
      "iras",
-     "es allé",
+     "allas",
      "allais"
     ],
     "en": "Did you walk to school when you were little?"
@@ -5125,7 +5125,7 @@
     "s": "Dans mon ancienne école, nous ___ l'anglais tous les jours.",
     "a": "apprenions",
     "o": [
-     "avons appris",
+     "apprîmes",
      "apprenons",
      "apprendrons",
      "apprenions"
@@ -5193,10 +5193,10 @@
     "s": "Hier soir, nous ___ au restaurant, puis nous sommes rentrés.",
     "a": "avons dîné",
     "o": [
-     "dînerons",
+     "aurons dîné",
+     "allions dîner",
      "avons dîné",
-     "dînions",
-     "dînons"
+     "irons dîner"
     ],
     "en": "Last night, we had dinner at a restaurant, then we went home."
    },
@@ -5204,10 +5204,10 @@
     "s": "Samedi dernier, Paul ___ un accident en rentrant du travail.",
     "a": "a eu",
     "o": [
-     "avait",
-     "aura",
-     "a eu",
-     "a"
+     "va avoir",
+     "aura eu",
+     "aurait eu",
+     "a eu"
     ],
     "en": "Last Saturday, Paul had an accident on his way home from work."
    },
@@ -5226,10 +5226,10 @@
     "s": "Soudain, un chien ___ la route devant notre voiture.",
     "a": "a traversé",
     "o": [
-     "traversait",
-     "traversera",
-     "traverse",
-     "a traversé"
+     "a traversé",
+     "va traverser",
+     "aura traversé",
+     "avait traversé"
     ],
     "en": "Suddenly, a dog crossed the road in front of our car."
    },
@@ -5338,10 +5338,10 @@
     "s": "À quelle heure ___-vous demain pour l'aéroport ?",
     "a": "partirez",
     "o": [
-     "partiez",
+     "partirez",
      "partirions",
-     "êtes partis",
-     "partirez"
+     "partirais",
+     "partiez"
     ],
     "en": "What time will you leave for the airport tomorrow?"
    },
@@ -5349,10 +5349,10 @@
     "s": "Demain, il ne ___ pas le bus : il ira à pied.",
     "a": "prendra",
     "o": [
-     "prendrait",
-     "a pris",
+     "prenne",
      "prenait",
-     "prendra"
+     "prendra",
+     "prendrait"
     ],
     "en": "Tomorrow he will not take the bus: he will walk."
    }
@@ -5406,10 +5406,10 @@
     "s": "Ne t'inquiète pas : demain, tout ___ mieux.",
     "a": "ira",
     "o": [
-     "ira",
-     "irait",
+     "aille",
      "allait",
-     "est allé"
+     "ira",
+     "irait"
     ],
     "en": "Don't worry: tomorrow, everything will be better."
    },
@@ -5417,10 +5417,10 @@
     "s": "Le mois prochain, nous ___ enfin partir en vacances.",
     "a": "pourrons",
     "o": [
-     "pourrez",
      "pourrons",
+     "puissions",
      "pouvions",
-     "avons pu"
+     "pourrez"
     ],
     "en": "Next month, we will finally be able to go on holiday."
    },
@@ -5428,10 +5428,10 @@
     "s": "Tu ___ ta sœur demain : dis-lui bonjour de ma part.",
     "a": "verras",
     "o": [
-     "as vu",
-     "verras",
      "voyais",
-     "vois"
+     "vois",
+     "verras",
+     "verrai"
     ],
     "en": "You will see your sister tomorrow: say hello to her from me."
    },
@@ -5450,10 +5450,10 @@
     "s": "Dès la semaine prochaine, vous ___ arriver à huit heures.",
     "a": "devrez",
     "o": [
-     "devrons",
-     "avez dû",
+     "devrez",
+     "dûtes",
      "deviez",
-     "devrez"
+     "devrons"
     ],
     "en": "From next week, you will have to arrive at eight o'clock."
    },
@@ -5462,9 +5462,9 @@
     "a": "seras",
     "o": [
      "serait",
+     "sois",
      "seras",
-     "étais",
-     "as été"
+     "étais"
     ],
     "en": "Will you be at the party next Saturday?"
    }
@@ -6849,9 +6849,9 @@
     "s": "Il pleut ___ ce matin : je n'ai pas pu sortir.",
     "a": "depuis",
     "o": [
-     "pendant",
-     "il y a",
      "depuis",
+     "avant",
+     "pendant",
      "dans"
     ],
     "en": "It has been raining since this morning: I couldn't go out."
@@ -6860,10 +6860,10 @@
     "s": "Nous avons visité ce musée ___ trois semaines.",
     "a": "il y a",
     "o": [
+     "il y aurait",
      "il y a",
-     "pendant",
-     "depuis",
-     "en"
+     "il y avait",
+     "il y aura"
     ],
     "en": "We visited this museum three weeks ago."
    },
@@ -6871,10 +6871,10 @@
     "s": "Ils ont attendu le bus ___ une heure sous la pluie.",
     "a": "pendant",
     "o": [
+     "depuis",
      "dans",
      "pendant",
-     "il y a",
-     "depuis"
+     "vers"
     ],
     "en": "They waited for the bus for an hour in the rain."
    },
@@ -6883,9 +6883,9 @@
     "a": "pendant",
     "o": [
      "pendant",
-     "il y a",
-     "depuis",
-     "dans"
+     "dans",
+     "avant",
+     "depuis"
     ],
     "en": "Léo studied in Lyon for two years, from 2019 to 2021, then he left."
    },
@@ -6894,7 +6894,7 @@
     "a": "depuis",
     "o": [
      "pendant",
-     "il y a",
+     "avant",
      "depuis",
      "dans"
     ],
@@ -6904,10 +6904,10 @@
     "s": "Mon cousin a téléphoné ___ dix minutes : il arrive bientôt.",
     "a": "il y a",
     "o": [
-     "dans",
+     "il y avait",
+     "il y aurait",
      "il y a",
-     "depuis",
-     "pendant"
+     "il y aura"
     ],
     "en": "My cousin called ten minutes ago: he will be here soon."
    },
@@ -6915,10 +6915,10 @@
     "s": "Elle est malade ___ lundi : elle reste au lit.",
     "a": "depuis",
     "o": [
-     "dans",
+     "avant",
+     "depuis",
      "pendant",
-     "il y a",
-     "depuis"
+     "dans"
     ],
     "en": "She has been ill since Monday: she is staying in bed."
    }
@@ -7756,10 +7756,10 @@
     "s": "Il reste un peu ___ soupe, tu en veux ?",
     "a": "de",
     "o": [
-     "de la",
-     "la",
      "de",
-     "du"
+     "des",
+     "du",
+     "la"
     ],
     "en": "There is a little soup left, do you want some?"
    },
@@ -7857,10 +7857,10 @@
     "s": "Ma sœur ? ___ infirmière dans un grand hôpital à Lyon.",
     "a": "Elle est",
     "o": [
-     "C'est",
      "Ce sont",
      "Elle est",
-     "Elles sont"
+     "Elles sont",
+     "Il est"
     ],
     "en": "My sister? She is a nurse in a big hospital in Lyon."
    },
@@ -7868,10 +7868,10 @@
     "s": "Qui est-ce ? — ___ ma voisine, Mme Dubois.",
     "a": "C'est",
     "o": [
-     "Elle est",
      "C'est",
-     "Ce sont",
-     "Elles sont"
+     "Il",
+     "Ce",
+     "Elle"
     ],
     "en": "Who is it? — It is my neighbour, Mrs Dubois."
    },
@@ -7879,10 +7879,10 @@
     "s": "Mes parents ? ___ très gentils avec moi et avec mes amis.",
     "a": "Ils sont",
     "o": [
-     "C'est",
-     "Il est",
      "Ils sont",
-     "Ce sont"
+     "Elles sont",
+     "Ce sont",
+     "Il est"
     ],
     "en": "My parents? They are very kind to me and to my friends."
    },
@@ -7890,10 +7890,10 @@
     "s": "Tu vois ces fleurs dans le jardin ? ___ des roses.",
     "a": "Ce sont",
     "o": [
-     "Elles sont",
+     "Il est",
      "Ils sont",
-     "Ce sont",
-     "C'est"
+     "Elles sont",
+     "Ce sont"
     ],
     "en": "Do you see those flowers in the garden? They are roses."
    },
@@ -7901,10 +7901,10 @@
     "s": "Mon frère ? ___ un très bon musicien dans un orchestre.",
     "a": "C'est",
     "o": [
-     "Ils sont",
-     "Ce sont",
-     "Il est",
-     "C'est"
+     "C'est",
+     "Ce",
+     "Il",
+     "Ils"
     ],
     "en": "My brother? He is a very good musician in an orchestra."
    },
@@ -7912,10 +7912,10 @@
     "s": "Mon chat s'appelle Max. ___ noir et très gentil.",
     "a": "Il est",
     "o": [
-     "Il est",
-     "Elle est",
+     "Ils sont",
      "Ce sont",
-     "C'est"
+     "Elle est",
+     "Il est"
     ],
     "en": "My cat is called Max. He is black and very kind."
    },
@@ -7923,10 +7923,10 @@
     "s": "Elle s'appelle Clara. ___ étudiante en médecine à Paris.",
     "a": "Elle est",
     "o": [
-     "Ce sont",
-     "C'est",
      "Il est",
-     "Elle est"
+     "Ils sont",
+     "Elle est",
+     "Ce sont"
     ],
     "en": "Her name is Clara. She is a medical student in Paris."
    }
@@ -8082,9 +8082,9 @@
     "a": "Qu'est-ce que",
     "o": [
      "Qu'est-ce que",
-     "Quoi",
-     "Qui",
-     "Qu'est-ce qui"
+     "Qui est-ce",
+     "Qu'est-ce qui",
+     "Quoi que"
     ],
     "en": "You look lost. What are you looking for? — My keys, they have disappeared."
    },
@@ -8092,10 +8092,10 @@
     "s": "___ est-ce que tu invites à ta fête ? — Tous mes collègues.",
     "a": "Qui",
     "o": [
-     "Que",
-     "Qu'est-ce que",
      "Quoi",
-     "Qui"
+     "Qui",
+     "Quel",
+     "Que"
     ],
     "en": "Who are you inviting to your party? — All my colleagues."
    },
@@ -8125,10 +8125,10 @@
     "s": "___ se passe ? — Rien, tout va bien.",
     "a": "Qu'est-ce qui",
     "o": [
-     "Qui est-ce que",
+     "Qui est-ce",
      "Qu'est-ce que",
-     "Quoi",
-     "Qu'est-ce qui"
+     "Qu'est-ce qui",
+     "Quoi que"
     ],
     "en": "What is happening? — Nothing, everything is fine."
    },
@@ -8136,10 +8136,10 @@
     "s": "___ a téléphoné ce matin ? — C'est Julie.",
     "a": "Qui",
     "o": [
-     "Qui",
-     "Quoi",
      "Que",
-     "Qu'est-ce que"
+     "Quel",
+     "Qui",
+     "Quoi"
     ],
     "en": "Who called this morning? — It was Julie."
    },
@@ -8147,10 +8147,10 @@
     "s": "___ voulez-vous boire ? — Un thé, s'il vous plaît.",
     "a": "Que",
     "o": [
-     "Que",
      "Quoi",
-     "Qu'est-ce que",
-     "Qui"
+     "Que",
+     "Qui",
+     "Quel"
     ],
     "en": "What would you like to drink? — A tea, please."
    }
@@ -8865,10 +8865,10 @@
     "s": "Mon oncle est ___ dans un grand restaurant à Lyon.",
     "a": "cuisinier",
     "o": [
-     "le cuisinier",
-     "des cuisiniers",
+     "cuisiniers",
      "cuisinier",
-     "un cuisinier"
+     "cuisiner",
+     "cuisinière"
     ],
     "en": "My uncle is a cook in a big restaurant in Lyon."
    },
@@ -8876,10 +8876,10 @@
     "s": "Ma tante est ___ : elle se lève à quatre heures du matin.",
     "a": "boulangère",
     "o": [
-     "la boulangère",
-     "une boulangère",
      "boulangère",
-     "des boulangères"
+     "boulangerie",
+     "boulangères",
+     "boulangeries"
     ],
     "en": "My aunt is a baker: she gets up at four in the morning."
    },
@@ -8887,10 +8887,10 @@
     "s": "Qu'est-ce que tu fais dans la vie ? — Je suis ___.",
     "a": "ingénieur",
     "o": [
-     "un ingénieur",
-     "des ingénieurs",
+     "ingénierie",
+     "ingénieuse",
      "ingénieur",
-     "l'ingénieur"
+     "ingénieurs"
     ],
     "en": "What do you do for a living? — I am an engineer."
    },
@@ -8899,9 +8899,9 @@
     "a": "médecin",
     "o": [
      "médecin",
-     "des médecins",
-     "un médecin",
-     "le médecin"
+     "médecine",
+     "médical",
+     "médecins"
     ],
     "en": "His sister has been a doctor for two years in a hospital in Nantes."
    },
@@ -8909,10 +8909,10 @@
     "s": "Les parents de Paul sont ___ : ils vendent des fruits au marché.",
     "a": "commerçants",
     "o": [
-     "des commerçants",
-     "les commerçants",
-     "commerçants",
-     "un commerçant"
+     "commerçante",
+     "commerce",
+     "commerçant",
+     "commerçants"
     ],
     "en": "Paul's parents are shopkeepers: they sell fruit at the market."
    },
@@ -8920,10 +8920,10 @@
     "s": "Mon voisin est ___ : il joue dans un orchestre.",
     "a": "musicien",
     "o": [
-     "des musiciens",
-     "le musicien",
-     "un musicien",
-     "musicien"
+     "musiciens",
+     "musical",
+     "musicien",
+     "musicienne"
     ],
     "en": "My neighbour is a musician: he plays in an orchestra."
    },
@@ -8931,10 +8931,10 @@
     "s": "Elle veut devenir ___ parce qu'elle aime les animaux.",
     "a": "vétérinaire",
     "o": [
-     "la vétérinaire",
      "vétérinaire",
-     "des vétérinaires",
-     "une vétérinaire"
+     "vétérinariat",
+     "vétérinaires",
+     "vétérinairement"
     ],
     "en": "She wants to become a vet because she loves animals."
    }
