@@ -31,25 +31,27 @@ Nguồn: T [top1](top1-master-plan.md) · AD [addon](addon-ux-plan.md) · RC [ro
 |---|---|---|---|---|---|---|
 | R3 | một client GitHub API | CI | S | R2a | main-red #3464 | RC |
 | R2a | recheck commit có nghĩa | CI | S | – | red-gates #3449 | RC |
-| R8 | hàng việc máy đọc | CI | S | – | pr-shepherd #3465 | RC |
+| R8 | hàng việc máy đọc | CI | S | – | conflicts #3465 | RC |
 | R1a–c | tệp sinh rời PR | CI | S | R3 | – | RC |
 | U1 | bài đầu 3 phút | BÀI HỌC | S | #3451 | #3458 | T |
 | U2 | thưởng → bài kế | BÀI HỌC | S | U1 | – | T |
 | U3 | một thanh trên | KHUNG | S | – | – | T |
-| U4 | 8 lỗi cao | MÀN LẺ | S | #3437 | #3461 | T |
+| U4 | 8 lỗi cao | MÀN LẺ | S | #3437 | exam-ux-sync #3461 | T |
 | U5 | lỗi tải lười | KHUNG | S | U3 | – | T |
-| D0+M6 | đo theo cờ | ĐO | S | #3453 | – | BD |
+| D0+M6 | đo theo cờ | ĐO | S | #3453 | growth-30d #3478 | BD |
 | D1 PR1 | Phiên ngày (lõi) | BÀI HỌC | S | U2 | – | SE §9 |
 | D2 | kết phiên + ST4 | GIỮ CHÂN | S | D1 PR1 | – | SE §4 |
-| D11a | cổng âm câu | ÂM | S | – | #3470 | BD |
-| P1, P5 | âm trong xưởng; một lệnh | XƯỞNG | S, H | D11a | – | BD |
-| ST0 | nhập 4 ref + bản tối | STITCH | S | – | #3474 | SM |
+| D11a | cổng âm câu | ÂM | S | – | listen-nosound #3470 | BD |
+| P1, P5 | âm trong xưởng; một lệnh | XƯỞNG | S, H | D11a | lang-es-fr-pt | BD |
+| ST0 | nhập 4 ref + bản tối | STITCH | S | – | ads-meta #3474 | SM |
 | E0, E1-A/B, E2, E9 | đo, nền, tách, trang chào | ADD-ON | S | #3439 | addon-ux | AD |
 | S1 | tầng index | SEO | S | #3448 | seo-tiers | T |
 | S3, S6 | sitemap; backlink | SEO, PR | S | S1; – | #3456 | T |
 | M8 | video → đúng bài | VIDEO | S | #3453 | – | T |
-| BE1–5 | en.js ≤ 85 KB | I18N | S | – | – | B3 |
-| Q2+Q6 | cổng drill + xáo | ĐÍCH | S | #3443, #3429 | – | TQ |
+| BE1–5 | en.js ≤ 85 KB | I18N | S | – | lang-ja-ko | B3 |
+| Q2+Q6 | cổng drill + xáo | ĐÍCH | S | #3443, #3429 | lang-de-zh-fi #3479 |
+| BA0 | test đọc `appSrc()` | TEST | H | – | lang-zh-fi |
+| cổng SRS, đồng bộ | test thuộc tính | TEST | S | – | perf-light #3467, #3469 | TQ |
 
 ## Đợt 2 – tới 17/01
 
