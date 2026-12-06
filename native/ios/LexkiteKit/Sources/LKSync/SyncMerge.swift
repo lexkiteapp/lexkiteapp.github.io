@@ -118,6 +118,34 @@ public enum SyncMerge {
         return .object(o)
     }
 
+    /// web `mergeCamProg`: Cambridge test progress `camProg[test:part][cell] = {v,t}`; per cell the newer `t` wins (tie → larger stable string, so it is commutative + idempotent);
+    /// cell `~` is the submit/restart marker – every other cell not newer than it is dropped. Empty tests are omitted.
+    static func mergeCamProg(_ a: JSON?, _ b: JSON?) -> [String: JSON] {
+        let A = JSON.spread(a), B = JSON.spread(b)
+        var o: [String: JSON] = [:]
+        for k in Set(A.keys).union(B.keys) {
+            let x = JSON.spread(A[k]), y = JSON.spread(B[k])
+            var m: [String: JSON] = [:]
+            for q in Set(x.keys).union(y.keys) {
+                let u = x[q], v = y[q]
+                if !JSON.truthy(u) { if let v { m[q] = v } }
+                else if !JSON.truthy(v) { m[q] = u }
+                else {
+                    let ut = JSON.num(u?["t"]), vt = JSON.num(v?["t"])
+                    m[q] = (vt > ut || (vt == ut && JSON.utf16Less(u!.stableString, v!.stableString))) ? v : u
+                }
+            }
+            let mt = JSON.truthy(m["~"]) ? JSON.num(m["~"]?["t"]) : 0
+            let cut = mt.isNaN ? 0 : mt
+            for (q, c) in m where q != "~" {
+                let t = JSON.num(c["t"])
+                if (t.isNaN ? 0 : t) <= cut { m[q] = nil }
+            }
+            if !m.isEmpty { o[k] = .object(m) }
+        }
+        return o
+    }
+
     static func mergeRet(_ a: JSON?, _ b: JSON?) -> JSON? {
         guard JSON.truthy(b) else { return a }
         guard JSON.truthy(a) else { return b }
@@ -210,6 +238,9 @@ public enum SyncMerge {
         o["readDone"] = over("readDone")
         o["questsDone"] = over("questsDone")
         if JSON.truthy(A["ret"]) || JSON.truthy(B["ret"]) { o["ret"] = mergeRet(A["ret"], B["ret"]) ?? .null }
+        if JSON.truthy(A["camBest"]) || JSON.truthy(B["camBest"]) { o["camBest"] = maxMerge(A["camBest"], B["camBest"]) }
+        let cp = mergeCamProg(A["camProg"], B["camProg"])
+        if !cp.isEmpty { o["camProg"] = .object(cp) }
         return .object(o)
     }
 
