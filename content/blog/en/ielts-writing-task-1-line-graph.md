@@ -15,7 +15,7 @@ author: Lexkite
 status: ready
 qualityScore: 94
 ---
-To describe an **IELTS line graph**, write four paragraphs: a one-sentence introduction that paraphrases the title, an overview that names the two or three biggest trends, and two body paragraphs that support those trends with selected figures. Do not explain causes or give opinions; your job is to report what the lines show, accurately and selectively. The rest of this guide walks through a three-minute reading routine, an original example graph with a full model answer, the trend language examiners expect and the mistakes that keep candidates below their target band.
+To describe an **IELTS line graph**, write four paragraphs: a one-sentence introduction that paraphrases the title, an overview that names the two or three biggest trends, and two body paragraphs that support those trends with selected figures. Do not explain causes or give opinions; your job is to report what the lines show, accurately and selectively. The rest of this guide walks through a three-minute reading routine, an original example graph with a full model answer, the trend language examiners expect and the mistakes that keep candidates below their target band. For the full rules on comparing things, read [comparatives and superlatives](/en/blog/comparatives-and-superlatives/).
 
 ## What Task 1 asks of you
 
