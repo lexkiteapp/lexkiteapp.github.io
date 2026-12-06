@@ -34,7 +34,7 @@ quiz: [
   }
 ]
 ---
-Cách dùng mạo từ a an the xoay quanh hai câu hỏi: danh từ này **đếm được hay không**, và người nghe **đã biết** mình đang nói tới cái nào chưa. *A/an* giới thiệu một thứ "một cái nào đó" mà người nghe chưa xác định được; *the* chỉ thứ cả hai bên cùng xác định được; còn khi nói chung chung về cả một loại, tiếng Anh thường không dùng mạo từ nào.
+Cách dùng mạo từ a an the xoay quanh hai câu hỏi: danh từ này **đếm được hay không**, và người nghe **đã biết** mình đang nói tới cái nào chưa. *A/an* giới thiệu một thứ "một cái nào đó" mà người nghe chưa xác định được; *the* chỉ thứ cả hai bên cùng xác định được; còn khi nói chung chung về cả một loại, tiếng Anh thường không dùng mạo từ nào. Quy tắc so sánh đầy đủ nằm ở bài [so sánh hơn và so sánh nhất](/vi/blog/so-sanh-hon-va-so-sanh-nhat-trong-tieng-anh/).
 
 Nghe đơn giản, nhưng mạo từ là lỗi "dai dẳng" nhất của người Việt, kể cả ở trình độ cao. Lý do nằm ở chỗ tiếng Việt không có hệ thống này. Bài dưới đây đi từ gốc rễ đó tới một cây quyết định bạn có thể dùng ngay khi viết.
 
