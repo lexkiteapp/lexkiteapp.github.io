@@ -60,7 +60,7 @@ android {
     sourceSets["main"].assets.srcDirs("../../shared/gen")
     androidResources { ignoreAssetsPatterns += listOf("!.svn", "!.git", "!.ds_store", "!*.scc", ".*", "<dir>_*", "!CVS", "!thumbs.db", "!picasa.ini", "!*~", "<dir>vectors") }
     sourceSets["test"].resources.srcDirs("../../shared/gen/vectors", "../../shared/gen/content-pack", "../../../web/data") // web/data/skills-pack.json = the downloaded P06 pack (test only) // starter.json (bundled pack = main assets) is read by the onboarding test
-    testOptions { unitTests { isIncludeAndroidResources = true; all { it.systemProperty("user.timezone", "UTC"); it.testLogging { events("failed"); exceptionFormat = org.gradle.api.tasks.testing.logging.TestExceptionFormat.FULL; showStackTraces = false } } } }   // tên + lý do test lỗi hiện ngay trong log CI
+    testOptions { unitTests { isIncludeAndroidResources = true; all { it.systemProperty("user.timezone", "UTC"); it.afterTest(KotlinClosure2<org.gradle.api.tasks.testing.TestDescriptor, org.gradle.api.tasks.testing.TestResult, Unit>({ d, r -> if (r.resultType == org.gradle.api.tasks.testing.TestResult.ResultType.FAILURE) println("TEST FAILED: ${d.className}.${d.name}: ${r.exception}") })) } } }   // tên + lý do test lỗi hiện ngay trong log CI
 }
 
 kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21) } }
