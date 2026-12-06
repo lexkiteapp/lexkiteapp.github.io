@@ -1,0 +1,699 @@
+{
+ "v": 1,
+ "tl": "de",
+ "variant": "de-DE",
+ "status": "pending-review",
+ "source": {
+  "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 de_50k",
+  "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+  "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "Stand",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Stände",
+   "ipa": "ʃtaːnt",
+   "gl": {
+    "de": "Zustand",
+    "en": "state",
+    "es": "estado",
+    "pt": "estado",
+    "fr": "état",
+    "vi": "trạng thái",
+    "id": "keadaan",
+    "th": "สถานะ",
+    "zh": "状态",
+    "ja": "状態",
+    "ko": "상태",
+    "hi": "स्थिति",
+    "ar": "حالة",
+    "ru": "состояние",
+    "tr": "durum"
+   },
+   "ex": {
+    "de": "Der Stand der Dinge ist unklar.",
+    "en": "The state of affairs is unclear."
+   },
+   "rank": 842,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Stimme",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Stimmen",
+   "ipa": "ˈʃtɪmə",
+   "gl": {
+    "de": "Stimme",
+    "en": "voice",
+    "es": "voz",
+    "pt": "voz",
+    "fr": "voix",
+    "vi": "giọng nói",
+    "id": "suara",
+    "th": "เสียง",
+    "zh": "声音",
+    "ja": "声",
+    "ko": "목소리",
+    "hi": "आवाज़",
+    "ar": "صوت",
+    "ru": "голос",
+    "tr": "ses"
+   },
+   "ex": {
+    "de": "Sie hat eine schöne Stimme.",
+    "en": "She has a beautiful voice."
+   },
+   "rank": 848,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "lustig",
+   "pos": "adj",
+   "ipa": "ˈlʊstɪç",
+   "gl": {
+    "de": "lustig",
+    "en": "funny",
+    "es": "gracioso",
+    "pt": "engraçado",
+    "fr": "drôle",
+    "vi": "vui nhộn",
+    "id": "lucu",
+    "th": "ตลก",
+    "zh": "有趣的",
+    "ja": "面白い",
+    "ko": "재미있는",
+    "hi": "मज़ेदार",
+    "ar": "مضحك",
+    "ru": "забавный",
+    "tr": "komik"
+   },
+   "ex": {
+    "de": "Der Film war sehr lustig.",
+    "en": "The movie was very funny."
+   },
+   "rank": 860,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "schlimm",
+   "pos": "adj",
+   "ipa": "ʃlɪm",
+   "gl": {
+    "de": "schlimm",
+    "en": "bad",
+    "es": "grave",
+    "pt": "grave",
+    "fr": "grave",
+    "vi": "nghiêm trọng",
+    "id": "buruk",
+    "th": "ร้ายแรง",
+    "zh": "糟糕的",
+    "ja": "ひどい",
+    "ko": "심각한",
+    "hi": "बुरा",
+    "ar": "سيء",
+    "ru": "плохой",
+    "tr": "kötü"
+   },
+   "ex": {
+    "de": "Das Wetter ist schlimm.",
+    "en": "The weather is bad."
+   },
+   "rank": 864,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "word": "führen",
+   "pos": "v",
+   "ipa": "ˈfyːʁən",
+   "gl": {
+    "de": "leiten",
+    "en": "to lead",
+    "es": "liderar",
+    "pt": "liderar",
+    "fr": "conduire",
+    "vi": "dẫn dắt",
+    "id": "memimpin",
+    "th": "นำ",
+    "zh": "领导",
+    "ja": "導く",
+    "ko": "이끌다",
+    "hi": "नेतृत्व करना",
+    "ar": "يقود",
+    "ru": "вести",
+    "tr": "yönetmek"
+   },
+   "ex": {
+    "de": "Er führt die Gruppe.",
+    "en": "He leads the group."
+   },
+   "exForm": "führt",
+   "rank": 869,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Meinung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Meinungen",
+   "ipa": "ˈmaɪ̯nʊŋ",
+   "gl": {
+    "de": "Ansicht",
+    "en": "opinion",
+    "es": "opinión",
+    "pt": "opinião",
+    "fr": "opinion",
+    "vi": "ý kiến",
+    "id": "pendapat",
+    "th": "ความคิดเห็น",
+    "zh": "意见",
+    "ja": "意見",
+    "ko": "의견",
+    "hi": "राय",
+    "ar": "رأي",
+    "ru": "мнение",
+    "tr": "görüş"
+   },
+   "ex": {
+    "de": "Ich habe eine andere Meinung.",
+    "en": "I have a different opinion."
+   },
+   "rank": 872,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Mörder",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Mörder",
+   "ipa": "ˈmøːɐ̯dɐ",
+   "gl": {
+    "de": "Mörder",
+    "en": "murderer",
+    "es": "asesino",
+    "pt": "assassino",
+    "fr": "meurtrier",
+    "vi": "kẻ giết người",
+    "id": "pembunuh",
+    "th": "ฆาตกร",
+    "zh": "凶手",
+    "ja": "殺人犯",
+    "ko": "살인자",
+    "hi": "हत्यारा",
+    "ar": "قاتل",
+    "ru": "убийца",
+    "tr": "katil"
+   },
+   "ex": {
+    "de": "Der Mörder wurde verhaftet.",
+    "en": "The murderer was arrested."
+   },
+   "rank": 874,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "ähm",
+   "pos": "interj",
+   "ipa": "ɛːm",
+   "gl": {
+    "de": "ähm",
+    "en": "uh",
+    "es": "eh",
+    "pt": "hum",
+    "fr": "euh",
+    "vi": "ừ",
+    "id": "eh",
+    "th": "อืม",
+    "zh": "呃",
+    "ja": "えーと",
+    "ko": "음",
+    "hi": "उह",
+    "ar": "آه",
+    "ru": "ээм",
+    "tr": "eh"
+   },
+   "ex": {
+    "de": "Ähm, ich weiß nicht.",
+    "en": "Um, I don’t know."
+   },
+   "rank": 876,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Geschäft",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Geschäfte",
+   "ipa": "ɡəˈʃæft",
+   "gl": {
+    "de": "Laden",
+    "en": "shop",
+    "es": "tienda",
+    "pt": "loja",
+    "fr": "magasin",
+    "vi": "cửa hàng",
+    "id": "toko",
+    "th": "ร้านค้า",
+    "zh": "商店",
+    "ja": "店",
+    "ko": "가게",
+    "hi": "दुकान",
+    "ar": "متجر",
+    "ru": "магазин",
+    "tr": "dükkan"
+   },
+   "ex": {
+    "de": "Ich gehe ins Geschäft.",
+    "en": "I am going to the shop."
+   },
+   "rank": 878,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "General",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Generäle",
+   "ipa": "ɡeˈneːʁaːl",
+   "gl": {
+    "vi": "tướng quân",
+    "en": "general",
+    "es": "general",
+    "pt": "general",
+    "fr": "général",
+    "de": "General",
+    "id": "jenderal",
+    "th": "นายพล",
+    "zh": "将军",
+    "ja": "将軍",
+    "ko": "장군",
+    "hi": "जनरल",
+    "ar": "جنرال",
+    "ru": "генерал",
+    "tr": "general"
+   },
+   "ex": {
+    "de": "Der General befahl den Angriff.",
+    "en": "The general ordered the attack."
+   },
+   "rank": 884,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "aufs",
+   "pos": "prep",
+   "ipa": "aʊfs",
+   "gl": {
+    "vi": "trên (cái)",
+    "en": "onto, on the",
+    "es": "sobre el",
+    "pt": "sobre o",
+    "fr": "sur le",
+    "de": "aufs",
+    "id": "di atas (itu)",
+    "th": "บน (นั้น)",
+    "zh": "在…上",
+    "ja": "上に",
+    "ko": "위에",
+    "hi": "पर (यह)",
+    "ar": "على الـ",
+    "ru": "на (это)",
+    "tr": "üzerine"
+   },
+   "ex": {
+    "de": "Er legt das Buch aufs Regal.",
+    "en": "He puts the book onto the shelf."
+   },
+   "rank": 886,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b",
+    "spot": true,
+    "wikt": "từ loại prep ↔ contraction"
+   }
+  },
+  {
+   "word": "vorher",
+   "pos": "adv",
+   "ipa": "fɔʁˈheːɐ̯",
+   "gl": {
+    "vi": "trước",
+    "en": "before",
+    "es": "antes",
+    "pt": "antes",
+    "fr": "avant",
+    "de": "vorher",
+    "id": "sebelumnya",
+    "th": "ก่อนหน้านี้",
+    "zh": "之前",
+    "ja": "前に",
+    "ko": "이전에",
+    "hi": "पहले",
+    "ar": "قبل",
+    "ru": "ранее",
+    "tr": "önceden"
+   },
+   "ex": {
+    "de": "Ich habe das vorher gesagt.",
+    "en": "I said that before."
+   },
+   "rank": 888,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "perfekt",
+   "pos": "adj",
+   "ipa": "pɛʁˈfɛkt",
+   "gl": {
+    "vi": "hoàn hảo",
+    "en": "perfect",
+    "es": "perfecto",
+    "pt": "perfeito",
+    "fr": "parfait",
+    "de": "perfekt",
+    "id": "sempurna",
+    "th": "สมบูรณ์แบบ",
+    "zh": "完美的",
+    "ja": "完璧な",
+    "ko": "완벽한",
+    "hi": "परिपूर्ण",
+    "ar": "مثالي",
+    "ru": "идеальный",
+    "tr": "mükemmel"
+   },
+   "ex": {
+    "de": "Das Ergebnis ist perfekt.",
+    "en": "The result is perfect."
+   },
+   "rank": 897,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "hinten",
+   "pos": "adv",
+   "ipa": "ˈhɪntən",
+   "gl": {
+    "vi": "phía sau",
+    "en": "behind, at the back",
+    "es": "detrás",
+    "pt": "atrás",
+    "fr": "derrière",
+    "de": "hinten",
+    "id": "di belakang",
+    "th": "ด้านหลัง",
+    "zh": "后面",
+    "ja": "後ろに",
+    "ko": "뒤에",
+    "hi": "पीछे",
+    "ar": "خلف",
+    "ru": "сзади",
+    "tr": "arkada"
+   },
+   "ex": {
+    "de": "Der Garten ist hinten.",
+    "en": "The garden is at the back."
+   },
+   "rank": 900,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "nötig",
+   "pos": "adj",
+   "ipa": "ˈnøːtɪç",
+   "gl": {
+    "vi": "cần thiết",
+    "en": "necessary",
+    "es": "necesario",
+    "pt": "necessário",
+    "fr": "nécessaire",
+    "de": "nötig",
+    "id": "perlu",
+    "th": "จำเป็น",
+    "zh": "必要的",
+    "ja": "必要な",
+    "ko": "필요한",
+    "hi": "आवश्यक",
+    "ar": "ضروري",
+    "ru": "необходимый",
+    "tr": "gerekli"
+   },
+   "ex": {
+    "de": "Das ist nicht nötig.",
+    "en": "That is not necessary."
+   },
+   "rank": 907,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "heraus",
+   "pos": "adv",
+   "ipa": "hɛˈʁaʊs",
+   "gl": {
+    "vi": "ra",
+    "en": "out",
+    "es": "afuera",
+    "pt": "para fora",
+    "fr": "dehors",
+    "de": "heraus",
+    "id": "keluar",
+    "th": "ออกมา",
+    "zh": "出来",
+    "ja": "外へ",
+    "ko": "밖으로",
+    "hi": "बाहर",
+    "ar": "خارج",
+    "ru": "наружу",
+    "tr": "dışarı"
+   },
+   "ex": {
+    "de": "Komm heraus!",
+    "en": "Come out!"
+   },
+   "rank": 910,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "folgen",
+   "pos": "v",
+   "ipa": "ˈfɔlɡən",
+   "gl": {
+    "vi": "theo",
+    "en": "follow",
+    "es": "seguir",
+    "pt": "seguir",
+    "fr": "suivre",
+    "de": "folgen",
+    "id": "mengikuti",
+    "th": "ตาม",
+    "zh": "跟随",
+    "ja": "従う",
+    "ko": "따르다",
+    "hi": "अनुसरण करना",
+    "ar": "يتبع",
+    "ru": "следовать",
+    "tr": "takip etmek"
+   },
+   "ex": {
+    "de": "Ich **folge** dir.",
+    "en": "I follow you."
+   },
+   "exForm": "folge",
+   "rank": 916,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  }
+ ]
+}
