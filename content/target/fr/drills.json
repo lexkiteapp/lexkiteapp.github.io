@@ -1382,15 +1382,15 @@
     "en": "My brothers are tall and sporty."
    },
    {
-    "s": "Cette maison est ___ mais confortable.",
+    "s": "Cette maison est ___, mais très confortable.",
     "a": "petite",
     "o": [
      "petites",
-     "petite",
      "petit",
-     "petits"
+     "petits",
+     "petite"
     ],
-    "en": "This house is small but comfortable."
+    "en": "This house is small, but very comfortable."
    },
    {
     "s": "Les chaussures de Paul sont ___.",
@@ -1595,15 +1595,15 @@
     "en": "Pierre likes his sister a lot."
    },
    {
-    "s": "Julie, tu as ___ passeport avec toi, et moi j'ai le mien ?",
+    "s": "Julie, tu as ___ passeport avec toi ? Moi, j'ai déjà le mien.",
     "a": "ton",
     "o": [
+     "ta",
      "tes",
      "ton",
-     "mes",
-     "ta"
+     "mes"
     ],
-    "en": "Julie, do you have your passport with you, and I have mine?"
+    "en": "Julie, do you have your passport with you? I already have mine."
    },
    {
     "s": "Mes parents vendent ___ voiture parce qu'elle est trop vieille pour eux.",
@@ -2401,11 +2401,11 @@
     "en": "My parents don't eat meat."
    },
    {
-    "s": "Je ___ ai pas de frère.",
+    "s": "Je ___ai pas de frère.",
     "a": "n'",
     "o": [
-     "n'",
      "ne",
+     "n'",
      "pas",
      "non"
     ],
@@ -2423,15 +2423,15 @@
     "en": "It isn't warm today."
    },
    {
-    "s": "Ce ___ est pas ma clé.",
+    "s": "Ce ___est pas ma clé.",
     "a": "n'",
     "o": [
-     "ne",
-     "non",
+     "pas",
      "n'",
-     "pas"
+     "ne",
+     "non"
     ],
-    "en": "This isn't my key."
+    "en": "This is not my key."
    },
    {
     "s": "Nous ne parlons ___ espagnol.",
@@ -2882,13 +2882,13 @@
     "en": "Look at the sky: it's going to rain."
    },
    {
-    "s": "Nous ne ___ pas rester longtemps.",
+    "s": "Nous n'___ pas rester longtemps.",
     "a": "allons",
     "o": [
      "allez",
      "vais",
-     "vont",
-     "allons"
+     "allons",
+     "vont"
     ],
     "en": "We are not going to stay long."
    }
@@ -4305,15 +4305,15 @@
     "en": "You worked very well today, well done everyone!"
    },
    {
-    "s": "Ce matin, je ___ téléphoné à ma sœur avant de partir.",
+    "s": "Ce matin, j'___ téléphoné à ma sœur avant de partir.",
     "a": "ai",
     "o": [
-     "ai",
      "a",
      "suis",
-     "as"
+     "as",
+     "ai"
     ],
-    "en": "This morning, I phoned my sister before leaving."
+    "en": "This morning I phoned my sister before leaving."
    },
    {
     "s": "Hier soir, Paul a ___ une pizza pour toute la famille.",
@@ -4742,15 +4742,15 @@
     "en": "I have never taken a plane in my life."
    },
    {
-    "s": "Nous ne ___ pas dormi cette nuit : le bruit était trop fort.",
+    "s": "Nous n'___ pas dormi cette nuit : le bruit était trop fort.",
     "a": "avons",
     "o": [
+     "ont",
      "sommes",
-     "avons",
      "avez",
-     "ont"
+     "avons"
     ],
-    "en": "We didn't sleep last night: the noise was too loud."
+    "en": "We did not sleep last night: the noise was too loud."
    },
    {
     "s": "Elle n'est pas ___ au travail aujourd'hui, elle est malade.",
@@ -4843,15 +4843,15 @@
     "en": "Yesterday, we were very cold on the beach."
    },
    {
-    "s": "Le week-end dernier, j'ai ___ à Lyon chez mes amis.",
+    "s": "Hier, nous avons ___ très contents de vous voir.",
     "a": "été",
     "o": [
      "étant",
-     "étais",
+     "étions",
      "été",
      "être"
     ],
-    "en": "Last weekend, I was in Lyon at my friends' house."
+    "en": "Yesterday we were very happy to see you."
    },
    {
     "s": "Ce matin, Julie a ___ le train de sept heures.",
@@ -5425,22 +5425,22 @@
     "en": "Next month, we will finally be able to go on holiday."
    },
    {
-    "s": "Tu ___ ce film demain, je te le prête.",
+    "s": "Tu ___ ta sœur demain : dis-lui bonjour de ma part.",
     "a": "verras",
     "o": [
-     "voyais",
-     "verras",
      "as vu",
+     "verras",
+     "voyais",
      "vois"
     ],
-    "en": "You'll watch this film tomorrow, I'll lend it to you."
+    "en": "You will see your sister tomorrow: say hello to her from me."
    },
    {
-    "s": "Dans dix ans, je ___ des messages à mes petits-enfants sur un écran géant.",
+    "s": "Dans dix ans, j'___ des messages à mes petits-enfants sur un écran géant.",
     "a": "enverrai",
     "o": [
-     "enverrai",
      "envoyais",
+     "enverrai",
      "envoie",
      "enverrais"
     ],
@@ -5649,13 +5649,13 @@
     "en": "Do you like this dress? Yes, I think it is very pretty."
    },
    {
-    "s": "Ma grand-mère vit seule : nous ___ appelons tous les dimanches.",
+    "s": "Ma grand-mère vit seule : nous ___appelons tous les dimanches.",
     "a": "l'",
     "o": [
-     "le",
      "lui",
-     "la",
-     "l'"
+     "l'",
+     "le",
+     "la"
     ],
     "en": "My grandmother lives alone: we call her every Sunday."
    },
@@ -5985,15 +5985,15 @@
     "en": "There is a good cinema near here. Let's go there tonight!"
    },
    {
-    "s": "Tu réponds à cette lettre ? — Non, je ne ___ réponds pas.",
+    "s": "Tu réponds à cette lettre ? — Non, je n'___ réponds pas.",
     "a": "y",
     "o": [
-     "le",
      "y",
      "lui",
-     "en"
+     "en",
+     "le"
     ],
-    "en": "Are you replying to this letter? — No, I'm not replying to it."
+    "en": "Are you replying to this letter? — No, I am not replying to it."
    },
    {
     "s": "Vous êtes allés chez le dentiste ? — Oui, nous ___ sommes allés hier.",
@@ -7136,15 +7136,15 @@
     "en": "Don't eat the last cake, children: it's for Dad."
    },
    {
-    "s": "Ne ___ pas la fenêtre, Tom : il fait très froid dehors.",
+    "s": "N'___ pas la fenêtre, Tom : il fait très froid dehors.",
     "a": "ouvre",
     "o": [
-     "ouvrir",
-     "ouvrez",
      "ouvre",
+     "ouvrez",
+     "ouvrir",
      "ouvres"
     ],
-    "en": "Don't open the window, Tom: it's very cold outside."
+    "en": "Don't open the window, Tom: it is very cold outside."
    }
   ],
   "imperatif-pronoms": [
@@ -7294,15 +7294,15 @@
     "en": "The book you are reading is very long."
    },
    {
-    "s": "Le gâteau ___ ma mère prépare sent très bon.",
+    "s": "Le gâteau ___ ma mère a préparé sent très bon.",
     "a": "que",
     "o": [
+     "qui",
      "dont",
      "que",
-     "qui",
      "où"
     ],
-    "en": "The cake my mother is making smells very good."
+    "en": "The cake my mother made smells very good."
    },
    {
     "s": "J'ai un voisin ___ joue du piano tous les soirs.",
@@ -7406,7 +7406,40 @@
     "en": "The moment he went out, it started to rain."
    },
    {
-    "s": "La ville ___ j'habite est très calme.",
+    "s": "Le jour ___ j'ai rencontré Paul, il pleuvait beaucoup.",
+    "a": "où",
+    "o": [
+     "où",
+     "qui",
+     "dont",
+     "que"
+    ],
+    "en": "The day I met Paul, it was raining a lot."
+   },
+   {
+    "s": "Le jour ___ Léa a passé son examen, elle était très calme.",
+    "a": "où",
+    "o": [
+     "que",
+     "dont",
+     "qui",
+     "où"
+    ],
+    "en": "The day Léa took her exam, she was very calm."
+   },
+   {
+    "s": "Je me souviens du moment ___ le train est arrivé : il pleuvait.",
+    "a": "où",
+    "o": [
+     "où",
+     "dont",
+     "qui",
+     "que"
+    ],
+    "en": "I remember the moment the train arrived: it was raining."
+   },
+   {
+    "s": "C'est le jour ___ mes grands-parents se sont mariés.",
     "a": "où",
     "o": [
      "où",
@@ -7414,21 +7447,10 @@
      "dont",
      "qui"
     ],
-    "en": "The town where I live is very quiet."
+    "en": "It is the day my grandparents got married."
    },
    {
-    "s": "Voici le restaurant ___ nous dînons tous les vendredis.",
-    "a": "où",
-    "o": [
-     "qui",
-     "que",
-     "dont",
-     "où"
-    ],
-    "en": "Here is the restaurant where we have dinner every Friday."
-   },
-   {
-    "s": "Le matin ___ elle est partie, il faisait très froid.",
+    "s": "Je n'oublierai jamais le jour ___ nous avons déménagé ici.",
     "a": "où",
     "o": [
      "dont",
@@ -7436,29 +7458,7 @@
      "qui",
      "où"
     ],
-    "en": "The morning she left, it was very cold."
-   },
-   {
-    "s": "C'est la maison ___ mes grands-parents ont grandi.",
-    "a": "où",
-    "o": [
-     "qui",
-     "où",
-     "que",
-     "dont"
-    ],
-    "en": "It is the house where my grandparents grew up."
-   },
-   {
-    "s": "Je cherche un hôtel ___ on peut laisser son chien.",
-    "a": "où",
-    "o": [
-     "dont",
-     "où",
-     "qui",
-     "que"
-    ],
-    "en": "I am looking for a hotel where you can leave your dog."
+    "en": "I will never forget the day we moved here."
    },
    {
     "s": "L'année ___ nous avons déménagé, mon frère est né.",
@@ -7472,15 +7472,15 @@
     "en": "The year we moved, my brother was born."
    },
    {
-    "s": "Dans le village ___ vit ma tante, il y a une belle église.",
+    "s": "Au moment ___ la pluie a commencé, nous étions déjà à la maison.",
     "a": "où",
     "o": [
-     "dont",
      "qui",
      "où",
+     "dont",
      "que"
     ],
-    "en": "In the village where my aunt lives, there is a beautiful church."
+    "en": "When the rain started, we were already at home."
    }
   ],
   "il-faut": [
@@ -7663,13 +7663,13 @@
     "en": "My grandfather no longer smokes: he stopped ten years ago."
    },
    {
-    "s": "Tu n'as ___ visité l'Italie ? Alors il faut y aller !",
+    "s": "Tu n'as ___ visité l'Italie ? Alors, il faut y aller !",
     "a": "jamais",
     "o": [
      "plus",
+     "rien",
      "personne",
-     "jamais",
-     "rien"
+     "jamais"
     ],
     "en": "You have never visited Italy? Then you must go!"
    },
@@ -8313,15 +8313,15 @@
     "en": "First, I peel the vegetables; then I cook them; finally, I eat them."
    },
    {
-    "s": "Tu vas tout droit, ___ tu tournes à gauche, et enfin tu vois la poste.",
+    "s": "Tu vas tout droit, ___ tu tournes à gauche ; enfin, tu vois la poste.",
     "a": "puis",
     "o": [
      "d'abord",
-     "mais",
      "enfin",
+     "mais",
      "puis"
     ],
-    "en": "You go straight on, then you turn left, and finally you see the post office."
+    "en": "You go straight on, then you turn left; finally, you see the post office."
    },
    {
     "s": "Pour faire une omelette, casse ___ les œufs ; ensuite, bats-les.",
@@ -8335,15 +8335,15 @@
     "en": "To make an omelette, first break the eggs; then beat them."
    },
    {
-    "s": "Nous avons visité le musée, puis mangé au restaurant et ___ nous sommes rentrés.",
+    "s": "Nous avons visité le musée, puis mangé au restaurant ; ___, nous sommes rentrés.",
     "a": "enfin",
     "o": [
+     "enfin",
      "pourtant",
      "d'abord",
-     "enfin",
      "car"
     ],
-    "en": "We visited the museum, then ate at the restaurant and finally went home."
+    "en": "We visited the museum, then ate at a restaurant; finally, we went home."
    },
    {
     "s": "Après vingt minutes de recherche, Paul a ___ trouvé ses clés dans sa poche.",
