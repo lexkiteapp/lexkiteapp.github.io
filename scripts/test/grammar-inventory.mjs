@@ -56,6 +56,12 @@ expect('ja: bản thật xanh', run(JA, TGT, 'ja'), true);
 { const r = spawnSync('node', ['scripts/content-qa/grammar-map-check.mjs', '--tl', 'es', '--report', path.join(dir, 'r.json')], { encoding: 'utf8', env: { ...process.env, CI: 'true', LT_URL: '' } }); expect('es: CI thiếu LanguageTool', r, false, /thiếu LT_URL/); }
 // ko gx (giải thích ngữ pháp): đủ 170 điểm × 14 ngôn ngữ dịch từ en, giữ nguyên ví dụ tiếng Hàn
 for (const l of ['vi', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr']) expect(`ko: gx/${l}`, spawnSync('node', ['scripts/target/ja-gx-check.mjs', l, '--tl', 'ko'], { encoding: 'utf8' }), true);
+// --tl de (german-course.md W2): kho de xanh; ví dụ lẫn Jänner, thiếu example_en, cắt dưới 165 điểm → đỏ
+const DE = JSON.parse(fs.readFileSync('content/target/de/grammar-inventory.json', 'utf8'));
+expect('de: bản thật xanh', run(DE, TGT, 'de'), true);
+{ const i = clone(DE); i.points[0].example = 'Im Jänner bin ich zu Hause.'; expect('de: ví dụ Áo/Thụy Sĩ', run(i, TGT, 'de'), false, /lệch chuẩn de/); }
+{ const i = clone(DE); delete i.points[2].example_en; expect('de: thiếu example_en', run(i, TGT, 'de'), false, /thiếu example_en/); }
+{ const i = clone(DE); i.points = i.points.slice(0, 150); expect('de: cắt dưới 165 điểm', run(i, TGT, 'de'), false, /< 165/); }
 fs.rmSync(dir, { recursive: true, force: true });
 if (bad) { console.log(`✗ grammar-inventory test: ${bad} ca sai`); process.exit(1); }
 console.log(`✓ grammar-inventory test: cổng bắt đủ ${n} kiểu hỏng`);
