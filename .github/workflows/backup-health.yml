@@ -22,6 +22,8 @@ jobs:
       LX_DRILL: ${{ github.event.schedule == '20 9 1 * *' || github.event.inputs.drill == 'true' }}
     steps:
       - uses: actions/checkout@v4
+      - name: Sổ code-mirror nằm ở nhánh bot-state (chưa có → dùng bản trong main)
+        run: git fetch -q origin +refs/heads/bot-state:refs/remotes/origin/bot-state || true
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
       - name: Kiểm tuổi bản sao lưu (mọi sổ)

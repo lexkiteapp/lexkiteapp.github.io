@@ -91,5 +91,12 @@ export const roleHex = (r, mode) => { const v = T.roles[r], x = typeof v === 'st
   const body = `\n| Biến web | Sáng "Bright Day" | Tối "Tactile Night" |\n|---|---|---|\n${keys.map(row).join('\n')}\n\nVai trò M3 (màn Stitch \`--st-*\`, SwiftUI \`LKColor\`, Compose) – một giá trị cho mọi nền tảng:\n\n| Vai trò | Nguồn | Sáng | Tối |\n|---|---|---|---|\n${Object.keys(T.roles).map(rrow).join('\n')}\n`;
   put(f, s.slice(0, i + A.length) + body + s.slice(j)); }
 
+// 8) Add-on: extension/ui/tokens.css – một bộ biến cho popup, tab mới, bảng cạnh, trang chào và Shadow DOM của content.js (docs/specs/addon-design.md §4).
+//    Màu từ brand/tokens.json; thang khoảng cách/bo góc/cỡ chữ (--sp-* --r-* --fs-*) đọc từ khối :root đầu web/css/style.css (một nguồn với app).
+{ const css = fs.readFileSync('web/css/style.css', 'utf8'), root = css.slice(0, css.indexOf('\n}')),
+    scale = [...root.matchAll(/--(?:sp|r|fs)-[a-z0-9]+:\s*[^;]+;/g)].map(m => m[0].replace(/:\s+/, ':')).join(''), mini = o => decl(o, '').replace(/: /g, ':');
+  fs.mkdirSync('extension/ui', { recursive: true });
+  put('extension/ui/tokens.css', `/* SINH bởi scripts/build-tokens.mjs từ brand/tokens.json + thang web/css/style.css – không sửa tay */\n:root,:host{${mini(T.light)}${scale}}\n@media (prefers-color-scheme:dark){:root:not(.light),:host(:not(.light)){${mini(T.dark)}}}\n:root.dark,:host(.dark),.dark{${mini(T.dark)}}\n`); }
+
 if (CHECK) { if (drift.length) { console.error('✗ tokens: lệch brand/tokens.json → chạy node scripts/build-tokens.mjs:\n  - ' + drift.join('\n  - ')); process.exit(1); } console.log('✓ tokens: CSS/add-on/icon/Stitch/dtcg/native/DESIGN-SYSTEM khớp brand/tokens.json'); }
 else console.log('✓ build-tokens: đã ghi style.css, st-*.css, tokens.dtcg.json, content.js, writecheck.js, icon.svg, logo tối, Capacitor, DESIGN-SYSTEM.md từ brand/tokens.json');
