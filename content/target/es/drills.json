@@ -8439,6 +8439,83 @@
 "vivirás"
 ],
 "en": "Next year we will live in a new house."
+},
+{
+"s": "El año próximo, mis padres ___ a Chile.",
+"a": "viajarán",
+"o": [
+"viajarán",
+"viajará",
+"viajaremos",
+"viajaban"
+],
+"en": "Next year, my parents will travel to Chile."
+},
+{
+"s": "Te prometo que mañana te ___ temprano.",
+"a": "llamaré",
+"o": [
+"llamé",
+"llamará",
+"llamaré",
+"llamarás"
+],
+"en": "I promise that tomorrow I will call you early."
+},
+{
+"s": "La próxima semana tú ___ el informe a tu jefa.",
+"a": "entregarás",
+"o": [
+"entregaste",
+"entregarás",
+"entregaré",
+"entregará"
+],
+"en": "Next week you will hand the report to your boss."
+},
+{
+"s": "Dentro de dos horas, el tren ___ a la estación.",
+"a": "llegará",
+"o": [
+"llegaste",
+"llegarán",
+"llegará",
+"llegaré"
+],
+"en": "In two hours, the train will arrive at the station."
+},
+{
+"s": "Esta noche nosotros ___ en un restaurante nuevo.",
+"a": "cenaremos",
+"o": [
+"cenaré",
+"cenaron",
+"cenarán",
+"cenaremos"
+],
+"en": "Tonight we will have dinner at a new restaurant."
+},
+{
+"s": "En diciembre ustedes ___ la nueva oficina.",
+"a": "abrirán",
+"o": [
+"abrirán",
+"abriremos",
+"abrirá",
+"abrirás"
+],
+"en": "In December you all will open the new office."
+},
+{
+"s": "Cuando termine la reunión, yo te ___ el resumen.",
+"a": "enviaré",
+"o": [
+"enviaré",
+"enviará",
+"enviaron",
+"enviarás"
+],
+"en": "When the meeting ends, I will send you the summary."
 }
 ],
 "future-irregular": [
@@ -8474,6 +8551,83 @@
 "diré"
 ],
 "en": "They will tell me the truth tomorrow."
+},
+{
+"s": "Mañana nosotros ___ que salir muy temprano.",
+"a": "tendremos",
+"o": [
+"tendremos",
+"tenderemos",
+"tendrán",
+"tendrás"
+],
+"en": "Tomorrow we will have to leave very early."
+},
+{
+"s": "Si sigue lloviendo, nosotros no ___ salir esta tarde.",
+"a": "podremos",
+"o": [
+"podremos",
+"podrán",
+"podrás",
+"poderemos"
+],
+"en": "If it keeps raining, we will not be able to go out this afternoon."
+},
+{
+"s": "Dentro de un mes, Ana ___ a vivir con nosotros.",
+"a": "vendrá",
+"o": [
+"vendré",
+"vendrá",
+"venirá",
+"vendrás"
+],
+"en": "In a month, Ana will come to live with us."
+},
+{
+"s": "Yo no ___ nada hasta hablar con mi abogado.",
+"a": "diré",
+"o": [
+"dirá",
+"dirás",
+"diré",
+"deciré"
+],
+"en": "I will not say anything until I talk to my lawyer."
+},
+{
+"s": "Mañana tú ___ el resultado del examen.",
+"a": "sabrás",
+"o": [
+"sabrás",
+"sabremos",
+"saberás",
+"sabré"
+],
+"en": "Tomorrow you will know the exam result."
+},
+{
+"s": "En la reunión de mañana, ¿quién ___ la presentación?",
+"a": "hará",
+"o": [
+"haré",
+"hará",
+"hacerá",
+"harán"
+],
+"en": "At tomorrow's meeting, who will give the presentation?"
+},
+{
+"s": "Esta tarde yo ___ de la oficina a las seis.",
+"a": "saldré",
+"o": [
+"saldrás",
+"saliré",
+"saldré",
+"saldrá"
+],
+"en": "This afternoon I will leave the office at six."
 }
 ],
 "future-probability": [
@@ -8509,6 +8663,83 @@
 "estarán"
 ],
 "en": "My neighbors are not answering; they are probably away on a trip."
+},
+{
+"s": "¿Dónde están las llaves? ___ en la mesa de la cocina.",
+"a": "Estarán",
+"o": [
+"Estarás",
+"Estará",
+"Estaré",
+"Estarán"
+],
+"en": "Where are the keys? They are probably on the kitchen table."
+},
+{
+"s": "Mi hermana no contesta el teléfono; ___ durmiendo.",
+"a": "estará",
+"o": [
+"estarán",
+"estará",
+"estarás",
+"estaré"
+],
+"en": "My sister is not answering the phone; she is probably sleeping."
+},
+{
+"s": "Ese niño ___ unos diez años, creo.",
+"a": "tendrá",
+"o": [
+"tendré",
+"tendrán",
+"tendrá",
+"tendrás"
+],
+"en": "That boy is probably about ten years old, I think."
+},
+{
+"s": "Pablo todavía no llega; ___ mucho tráfico en la avenida.",
+"a": "habrá",
+"o": [
+"habré",
+"habrá",
+"habrán",
+"habrás"
+],
+"en": "Pablo has not arrived yet; there must be a lot of traffic on the avenue."
+},
+{
+"s": "Esa bicicleta ___ mucho dinero; mira lo bonita que es.",
+"a": "valdrá",
+"o": [
+"valdrán",
+"valdré",
+"valdrá",
+"valerá"
+],
+"en": "That bicycle is probably worth a lot of money; look how beautiful it is."
+},
+{
+"s": "Hay mucho ruido arriba; los vecinos ___ una fiesta.",
+"a": "darán",
+"o": [
+"darán",
+"dará",
+"daré",
+"darás"
+],
+"en": "There is a lot of noise upstairs; the neighbors are probably having a party."
+},
+{
+"s": "Ya ___ las nueve; mi esposo no tarda en llegar.",
+"a": "serán",
+"o": [
+"será",
+"seré",
+"serás",
+"serán"
+],
+"en": "It is probably already nine o'clock; my husband will be here any moment."
 }
 ],
 "conditional-polite": [
@@ -8544,6 +8775,83 @@
 "querrías"
 ],
 "en": "Good afternoon, I would like a double room."
+},
+{
+"s": "Disculpe, ¿___ decirme dónde queda la estación?",
+"a": "podría",
+"o": [
+"podríamos",
+"podría",
+"podrían",
+"podrías"
+],
+"en": "Excuse me, could you tell me where the station is?"
+},
+{
+"s": "Nosotros ___ reservar una mesa para cuatro personas.",
+"a": "querríamos",
+"o": [
+"querrían",
+"querrías",
+"querría",
+"querríamos"
+],
+"en": "We would like to reserve a table for four people."
+},
+{
+"s": "Yo ___ pagar con tarjeta, si no es molestia.",
+"a": "preferiría",
+"o": [
+"preferirías",
+"preferiría",
+"preferías",
+"preferirían"
+],
+"en": "I would prefer to pay by card, if it is no trouble."
+},
+{
+"s": "Señor Ruiz, ¿le ___ sentarse con nosotros?",
+"a": "gustaría",
+"o": [
+"gustarían",
+"gustaban",
+"gustarías",
+"gustaría"
+],
+"en": "Mr. Ruiz, would you like to sit with us?"
+},
+{
+"s": "¿___ ustedes bajar un poco el volumen?",
+"a": "Podrían",
+"o": [
+"Podrías",
+"Podría",
+"Podríamos",
+"Podrían"
+],
+"en": "Could you all turn the volume down a little?"
+},
+{
+"s": "Para el postre, yo ___ un café con leche, por favor.",
+"a": "tomaría",
+"o": [
+"tomarían",
+"tomarías",
+"tomaría",
+"tomaban"
+],
+"en": "For dessert, I would have a coffee with milk, please."
+},
+{
+"s": "¿Te ___ ayudarme con esta maleta?",
+"a": "importaría",
+"o": [
+"importaría",
+"importaste",
+"importarían",
+"importarás"
+],
+"en": "Would you mind helping me with this suitcase?"
 }
 ],
 "conditional-advice": [
@@ -8579,6 +8887,83 @@
 "deberíamos"
 ],
 "en": "You all should eat less sugar."
+},
+{
+"s": "Si estás tan cansada, ___ dormir un poco.",
+"a": "deberías",
+"o": [
+"debería",
+"deberías",
+"deberíamos",
+"deberían"
+],
+"en": "If you are so tired, you should sleep a little."
+},
+{
+"s": "Yo en tu lugar, no ___ ese contrato sin leerlo.",
+"a": "firmaría",
+"o": [
+"firmaba",
+"firmaré",
+"firmarías",
+"firmaría"
+],
+"en": "If I were you, I would not sign that contract without reading it."
+},
+{
+"s": "Mi amigo ___ pedir ayuda a su jefe si no entiende.",
+"a": "debería",
+"o": [
+"deberías",
+"debería",
+"debimos",
+"deberían"
+],
+"en": "My friend should ask his boss for help if he does not understand."
+},
+{
+"s": "¿Qué ___ tú en mi situación?",
+"a": "harías",
+"o": [
+"harás",
+"harías",
+"harían",
+"hacías"
+],
+"en": "What would you do in my situation?"
+},
+{
+"s": "Yo que ustedes, ___ el tren en lugar del autobús.",
+"a": "tomaría",
+"o": [
+"tomarán",
+"tomaríamos",
+"tomaría",
+"tomaba"
+],
+"en": "If I were you all, I would take the train instead of the bus."
+},
+{
+"s": "Para bajar de peso, nosotros ___ caminar más cada día.",
+"a": "deberíamos",
+"o": [
+"deberías",
+"deberían",
+"deberíamos",
+"debería"
+],
+"en": "To lose weight, we should walk more every day."
+},
+{
+"s": "Si fuera tú, ___ con tu madre antes de decidir.",
+"a": "hablaría",
+"o": [
+"hablaría",
+"hablaré",
+"hablarías",
+"hablaba"
+],
+"en": "If I were you, I would talk to your mother before deciding."
 }
 ],
 "past-perfect": [
@@ -8614,6 +8999,83 @@
 "habían salido"
 ],
 "en": "They had already left when we called."
+},
+{
+"s": "Cuando mis padres llegaron, nosotros ya ___ la cena.",
+"a": "habíamos preparado",
+"o": [
+"hemos preparado",
+"habíamos preparado",
+"había preparado",
+"habían preparado"
+],
+"en": "When my parents arrived, we had already prepared dinner."
+},
+{
+"s": "Ana me dijo que nunca ___ en avión antes de ese día.",
+"a": "había viajado",
+"o": [
+"ha viajado",
+"había viajado",
+"habías viajado",
+"habían viajado"
+],
+"en": "Ana told me she had never traveled by plane before that day."
+},
+{
+"s": "Antes de mudarme a Lima, yo ya ___ allí dos veces.",
+"a": "había estado",
+"o": [
+"habíamos estado",
+"he estado",
+"había estado",
+"habías estado"
+],
+"en": "Before moving to Lima, I had already been there twice."
+},
+{
+"s": "Cuando salimos del examen, tú ya ___, ¿verdad?",
+"a": "habías terminado",
+"o": [
+"habías terminado",
+"había terminado",
+"habían terminado",
+"has terminado"
+],
+"en": "When we left the exam, you had already finished, right?"
+},
+{
+"s": "Ustedes ya ___ el contrato cuando el jefe cambió de opinión.",
+"a": "habían firmado",
+"o": [
+"han firmado",
+"habías firmado",
+"habían firmado",
+"habíamos firmado"
+],
+"en": "You all had already signed the contract when the boss changed his mind."
+},
+{
+"s": "El profesor se enfadó porque los alumnos no ___ la tarea.",
+"a": "habían hecho",
+"o": [
+"han hecho",
+"había hecho",
+"habían hecho",
+"habíamos hecho"
+],
+"en": "The teacher got angry because the students had not done the homework."
+},
+{
+"s": "Cuando llegó el doctor, el niño ya se ___.",
+"a": "había dormido",
+"o": [
+"habían dormido",
+"había durmido",
+"ha dormido",
+"había dormido"
+],
+"en": "When the doctor arrived, the child had already fallen asleep."
 }
 ],
 "pret-vs-imperfect-narrative": [
@@ -8649,6 +9111,83 @@
 "jugarán"
 ],
 "en": "When I was a girl, I always played with my cousins in the yard."
+},
+{
+"s": "Eran las ocho y ___ mucho frío cuando salimos de casa.",
+"a": "hacía",
+"o": [
+"hará",
+"hizo",
+"hacía",
+"haga"
+],
+"en": "It was eight o'clock and it was very cold when we left the house."
+},
+{
+"s": "De repente, la luz se ___ y todos gritaron.",
+"a": "apagó",
+"o": [
+"apagaría",
+"apagaba",
+"apagaban",
+"apagó"
+],
+"en": "Suddenly, the light went out and everyone screamed."
+},
+{
+"s": "Mi abuelo ___ el periódico todas las mañanas mientras tomaba café.",
+"a": "leía",
+"o": [
+"leía",
+"leyó",
+"leyera",
+"leerá"
+],
+"en": "My grandfather used to read the newspaper every morning while drinking coffee."
+},
+{
+"s": "Estaba en la ducha cuando ___ el timbre.",
+"a": "sonó",
+"o": [
+"sonará",
+"sonaba",
+"sonó",
+"sonaría"
+],
+"en": "I was in the shower when the doorbell rang."
+},
+{
+"s": "Ayer el jefe nos ___ que la reunión era a las tres.",
+"a": "dijo",
+"o": [
+"dijo",
+"dirá",
+"diría",
+"decía"
+],
+"en": "Yesterday the boss told us that the meeting was at three."
+},
+{
+"s": "Mientras ellos ___ la película, yo estudiaba en mi cuarto.",
+"a": "veían",
+"o": [
+"vieron",
+"vean",
+"verán",
+"veían"
+],
+"en": "While they were watching the movie, I was studying in my room."
+},
+{
+"s": "Era un día soleado y los niños ___ cerca del lago cuando llegó la tormenta.",
+"a": "corrían",
+"o": [
+"corren",
+"corrieron",
+"correrán",
+"corrían"
+],
+"en": "It was a sunny day and the children were running near the lake when the storm arrived."
 }
 ],
 "pret-meaning-change": [
@@ -8684,6 +9223,83 @@
 "puedo"
 ],
 "en": "After a lot of effort, I finally managed to open the door."
+},
+{
+"s": "Anoche, al ver las noticias, nosotros ___ que habían cancelado el vuelo.",
+"a": "supimos",
+"o": [
+"sabremos",
+"sabíamos",
+"sabemos",
+"supimos"
+],
+"en": "Last night, when watching the news, we found out they had canceled the flight."
+},
+{
+"s": "Ayer mis padres ___ que ganamos el premio.",
+"a": "supieron",
+"o": [
+"supieron",
+"saben",
+"sabrán",
+"sabían"
+],
+"en": "Yesterday my parents found out that we won the prize."
+},
+{
+"s": "El año pasado, mis hijos ___ a su mejor amigo en la escuela.",
+"a": "conocieron",
+"o": [
+"conocían",
+"conocieron",
+"conocen",
+"conocerán"
+],
+"en": "Last year, my children met their best friend at school."
+},
+{
+"s": "Después de tres intentos, ellos por fin ___ resolver el problema.",
+"a": "pudieron",
+"o": [
+"pueden",
+"podían",
+"podrán",
+"pudieron"
+],
+"en": "After three attempts, they finally managed to solve the problem."
+},
+{
+"s": "Ayer en la fiesta ___ por primera vez al famoso escritor.",
+"a": "conocimos",
+"o": [
+"conocimos",
+"conocemos",
+"conoceremos",
+"conocíamos"
+],
+"en": "Yesterday at the party we met the famous writer for the first time."
+},
+{
+"s": "Tras mucho estudiar, Elena ___ aprobar el examen de manejo.",
+"a": "pudo",
+"o": [
+"podría",
+"podrá",
+"podía",
+"pudo"
+],
+"en": "After studying a lot, Elena managed to pass the driving test."
+},
+{
+"s": "Ayer por la tarde Marcos ___ que su empresa cerraba.",
+"a": "supo",
+"o": [
+"sabía",
+"supo",
+"sabe",
+"sabrá"
+],
+"en": "Yesterday afternoon Marcos found out that his company was closing."
 }
 ],
 "perfect-vs-preterite": [
@@ -8719,6 +9335,83 @@
 "comprará"
 ],
 "en": "Last month my cousins bought a new house."
+},
+{
+"s": "Hasta ahora, este mes ___ cuatro veces al gimnasio.",
+"a": "he ido",
+"o": [
+"he ido",
+"había ido",
+"iba",
+"iré"
+],
+"en": "So far this month, I have gone to the gym four times."
+},
+{
+"s": "El verano pasado nosotros ___ a la playa dos semanas.",
+"a": "fuimos",
+"o": [
+"hemos ido",
+"habíamos ido",
+"iremos",
+"fuimos"
+],
+"en": "Last summer we went to the beach for two weeks."
+},
+{
+"s": "En lo que va del año, la empresa ___ cien empleados nuevos.",
+"a": "ha contratado",
+"o": [
+"había contratado",
+"contratará",
+"ha contratado",
+"contrataría"
+],
+"en": "So far this year, the company has hired a hundred new employees."
+},
+{
+"s": "Anoche mi equipo ___ el partido por un gol.",
+"a": "perdió",
+"o": [
+"ha perdido",
+"había perdido",
+"perdería",
+"perdió"
+],
+"en": "Last night my team lost the game by one goal."
+},
+{
+"s": "Hace tres años yo ___ mi primer trabajo.",
+"a": "conseguí",
+"o": [
+"conseguiré",
+"he conseguido",
+"había conseguido",
+"conseguí"
+],
+"en": "Three years ago I got my first job."
+},
+{
+"s": "Hoy ya ___ dos cafés y todavía tengo sueño.",
+"a": "he tomado",
+"o": [
+"he tomado",
+"tomaría",
+"tomaba",
+"tomaré"
+],
+"en": "Today I have already had two coffees and I am still sleepy."
+},
+{
+"s": "En 2019 mi hermana ___ a Bogotá.",
+"a": "se mudó",
+"o": [
+"se ha mudado",
+"se mudó",
+"se mudaría",
+"se había mudado"
+],
+"en": "In 2019 my sister moved to Bogotá."
 }
 ],
 "past-progressive": [
@@ -8754,6 +9447,83 @@
 "estábamos visto"
 ],
 "en": "Yesterday at eight o'clock we were watching a movie."
+},
+{
+"s": "Cuando sonó la alarma, nosotros ___ en la cocina.",
+"a": "estábamos hablando",
+"o": [
+"estábamos hablando",
+"estaba hablando",
+"estaban hablando",
+"estamos hablando"
+],
+"en": "When the alarm rang, we were talking in the kitchen."
+},
+{
+"s": "Anoche a las diez, yo ___ un libro en mi cuarto.",
+"a": "estaba leyendo",
+"o": [
+"estaba leyendo",
+"estoy leyendo",
+"estabas leyendo",
+"estaba leído"
+],
+"en": "Last night at ten, I was reading a book in my room."
+},
+{
+"s": "¿Qué ___ tú cuando te llamé esta mañana?",
+"a": "estabas haciendo",
+"o": [
+"estás haciendo",
+"estabas haciendo",
+"estabas hecho",
+"estaba haciendo"
+],
+"en": "What were you doing when I called you this morning?"
+},
+{
+"s": "El profesor ___ la lección cuando entró el director.",
+"a": "estaba explicando",
+"o": [
+"estaba explicando",
+"estaban explicando",
+"estaba explicado",
+"estoy explicando"
+],
+"en": "The teacher was explaining the lesson when the principal came in."
+},
+{
+"s": "Ustedes ___ en la fila cuando se fue la luz.",
+"a": "estaban esperando",
+"o": [
+"estaban esperando",
+"estábamos esperando",
+"estaban esperado",
+"estaba esperando"
+],
+"en": "You all were waiting in line when the power went out."
+},
+{
+"s": "Ayer a esta hora mi mamá ___ el jardín.",
+"a": "estaba regando",
+"o": [
+"estaba regando",
+"estaban regando",
+"estoy regando",
+"estaba regado"
+],
+"en": "Yesterday at this time my mom was watering the garden."
+},
+{
+"s": "Cuando me caí, los niños ___ en la calle.",
+"a": "estaban corriendo",
+"o": [
+"estábamos corriendo",
+"estaban corrido",
+"estaban corriendo",
+"estaba corriendo"
+],
+"en": "When I fell, the children were running in the street."
 }
 ],
 "subj-present-forms": [
@@ -8789,6 +9559,83 @@
 "volvió"
 ],
 "en": "I hope Marta comes back soon."
+},
+{
+"s": "Espero que mis primos ___ a la fiesta el sábado.",
+"a": "vengan",
+"o": [
+"vienen",
+"vengan",
+"vengamos",
+"vendrán"
+],
+"en": "I hope my cousins come to the party on Saturday."
+},
+{
+"s": "Es necesario que yo me ___ más temprano mañana.",
+"a": "levante",
+"o": [
+"levantaré",
+"levanto",
+"levante",
+"levantes"
+],
+"en": "It is necessary that I get up earlier tomorrow."
+},
+{
+"s": "Quiero que tú ___ la verdad sobre lo que pasó.",
+"a": "sepas",
+"o": [
+"sepas",
+"sabrás",
+"sepa",
+"sabes"
+],
+"en": "I want you to know the truth about what happened."
+},
+{
+"s": "Ojalá que nosotros ___ el premio este año.",
+"a": "ganemos",
+"o": [
+"ganen",
+"ganemos",
+"ganaremos",
+"ganamos"
+],
+"en": "I hope we win the prize this year."
+},
+{
+"s": "Mi jefe espera que yo ___ el informe hoy.",
+"a": "termine",
+"o": [
+"termine",
+"termines",
+"terminé",
+"termino"
+],
+"en": "My boss hopes that I finish the report today."
+},
+{
+"s": "Les sugiero que ___ el mapa antes de salir.",
+"a": "miren",
+"o": [
+"mirarán",
+"miren",
+"miran",
+"miras"
+],
+"en": "I suggest that you all look at the map before leaving."
+},
+{
+"s": "Deseo que ustedes ___ muy felices en su nuevo hogar.",
+"a": "sean",
+"o": [
+"sean",
+"eran",
+"son",
+"serán"
+],
+"en": "I wish you all to be very happy in your new home."
 }
 ],
 "subj-wishes": [
@@ -8824,6 +9671,83 @@
 "trabajábamos"
 ],
 "en": "The teacher prefers that we work in silence."
+},
+{
+"s": "Mis padres quieren que yo ___ medicina en la universidad.",
+"a": "estudie",
+"o": [
+"estudio",
+"estudie",
+"estudiaré",
+"estudiaba"
+],
+"en": "My parents want me to study medicine at the university."
+},
+{
+"s": "El gerente exige que los empleados ___ a tiempo.",
+"a": "lleguen",
+"o": [
+"lleguen",
+"llegan",
+"llegue",
+"llegarán"
+],
+"en": "The manager demands that the employees arrive on time."
+},
+{
+"s": "Prefiero que tú me ___ por la mañana, no por la noche.",
+"a": "llames",
+"o": [
+"llamarás",
+"llames",
+"llamas",
+"llamabas"
+],
+"en": "I prefer that you call me in the morning, not at night."
+},
+{
+"s": "Mi abuela desea que toda la familia ___ junta en Navidad.",
+"a": "esté",
+"o": [
+"estaba",
+"estará",
+"esté",
+"está"
+],
+"en": "My grandmother wishes the whole family to be together at Christmas."
+},
+{
+"s": "Necesito que alguien me ___ a mover estos muebles.",
+"a": "ayude",
+"o": [
+"ayuda",
+"ayudaba",
+"ayudará",
+"ayude"
+],
+"en": "I need someone to help me move this furniture."
+},
+{
+"s": "¿Quieres que yo ___ la ventana porque hace frío?",
+"a": "cierre",
+"o": [
+"cerraré",
+"cerraba",
+"cierre",
+"cierro"
+],
+"en": "Do you want me to close the window because it is cold?"
+},
+{
+"s": "Los organizadores quieren que nosotros ___ el formulario hoy.",
+"a": "completemos",
+"o": [
+"completaremos",
+"completamos",
+"completemos",
+"completábamos"
+],
+"en": "The organizers want us to complete the form today."
 }
 ],
 "subj-emotion": [
@@ -8859,6 +9783,83 @@
 "ponían"
 ],
 "en": "It bothers us that the neighbors play music so late."
+},
+{
+"s": "Me da pena que ustedes ___ tan lejos de nosotros.",
+"a": "vivan",
+"o": [
+"vivían",
+"vivirán",
+"vivan",
+"viven"
+],
+"en": "It makes me sad that you all live so far from us."
+},
+{
+"s": "Me sorprende que Rosa no ___ nada de la boda.",
+"a": "sepa",
+"o": [
+"sabía",
+"sabe",
+"sabrá",
+"sepa"
+],
+"en": "It surprises me that Rosa knows nothing about the wedding."
+},
+{
+"s": "Estamos felices de que nuestros amigos ___ con nosotros hoy.",
+"a": "estén",
+"o": [
+"están",
+"estarán",
+"estén",
+"estaban"
+],
+"en": "We are happy that our friends are with us today."
+},
+{
+"s": "Me enoja que el tren siempre ___ retrasado.",
+"a": "llegue",
+"o": [
+"llega",
+"llegará",
+"llegaba",
+"llegue"
+],
+"en": "It makes me angry that the train always arrives late."
+},
+{
+"s": "Tengo miedo de que mi perro ___ la comida de la mesa.",
+"a": "coma",
+"o": [
+"comerá",
+"come",
+"comía",
+"coma"
+],
+"en": "I am afraid that my dog will eat the food from the table."
+},
+{
+"s": "Me encanta que ustedes me ___ siempre tan bien.",
+"a": "traten",
+"o": [
+"trataban",
+"traten",
+"tratan",
+"tratarán"
+],
+"en": "I love that you all always treat me so well."
+},
+{
+"s": "Siento que tú no ___ venir con nosotros mañana.",
+"a": "puedas",
+"o": [
+"podías",
+"podrás",
+"puedas",
+"puedes"
+],
+"en": "I am sorry that you cannot come with us tomorrow."
 }
 ],
 "subj-doubt": [
@@ -8894,6 +9895,83 @@
 "tenía"
 ],
 "en": "I am not sure that my brother has time."
+},
+{
+"s": "Dudo que el avión ___ a tiempo con esta tormenta.",
+"a": "llegue",
+"o": [
+"llega",
+"llegue",
+"llegará",
+"llegaba"
+],
+"en": "I doubt that the plane will arrive on time with this storm."
+},
+{
+"s": "No creo que ustedes ___ la dirección sin el mapa.",
+"a": "encuentren",
+"o": [
+"encuentran",
+"encuentre",
+"encontrarán",
+"encuentren"
+],
+"en": "I do not think you all will find the address without the map."
+},
+{
+"s": "No es verdad que yo ___ tanto dinero como dicen.",
+"a": "gane",
+"o": [
+"ganaba",
+"ganaré",
+"gane",
+"gano"
+],
+"en": "It is not true that I earn as much money as they say."
+},
+{
+"s": "Dudamos que la película ___ buena; tiene malas críticas.",
+"a": "sea",
+"o": [
+"sea",
+"será",
+"es",
+"era"
+],
+"en": "We doubt that the movie is good; it has bad reviews."
+},
+{
+"s": "No creo que ___ muchas personas en la reunión.",
+"a": "haya",
+"o": [
+"había",
+"haya",
+"habrá",
+"hay"
+],
+"en": "I do not think there will be many people at the meeting."
+},
+{
+"s": "Es dudoso que tú ___ terminar todo esta noche.",
+"a": "puedas",
+"o": [
+"puedes",
+"podías",
+"podrás",
+"puedas"
+],
+"en": "It is doubtful that you can finish everything tonight."
+},
+{
+"s": "No estoy segura de que ellos ___ el camino correcto.",
+"a": "sigan",
+"o": [
+"seguirán",
+"siguen",
+"seguían",
+"sigan"
+],
+"en": "I am not sure that they are following the right way."
 }
 ],
 "subj-impersonal": [
@@ -8929,6 +10007,83 @@
 "hacía"
 ],
 "en": "It is possible that it will be colder tomorrow."
+},
+{
+"s": "Es necesario que nosotros ___ los documentos antes del viernes.",
+"a": "entreguemos",
+"o": [
+"entregaremos",
+"entregábamos",
+"entreguemos",
+"entregamos"
+],
+"en": "It is necessary that we hand in the documents before Friday."
+},
+{
+"s": "Es posible que ellos ___ la reunión por el mal tiempo.",
+"a": "cancelen",
+"o": [
+"cancelan",
+"cancelarán",
+"cancele",
+"cancelen"
+],
+"en": "It is possible that they will cancel the meeting because of the bad weather."
+},
+{
+"s": "Es mejor que tú no ___ tan tarde esta noche.",
+"a": "salgas",
+"o": [
+"salías",
+"saldrás",
+"salgas",
+"sales"
+],
+"en": "It is better that you do not go out so late tonight."
+},
+{
+"s": "Es increíble que ustedes ___ hablar tres idiomas.",
+"a": "sepan",
+"o": [
+"sabrán",
+"saben",
+"sepan",
+"sabían"
+],
+"en": "It is incredible that you all can speak three languages."
+},
+{
+"s": "Es probable que mañana ___ en la costa durante todo el día.",
+"a": "llueva",
+"o": [
+"lloverá",
+"llueve",
+"llovía",
+"llueva"
+],
+"en": "It is likely that it will rain on the coast all day tomorrow."
+},
+{
+"s": "Es importante que mi hija ___ bien antes del examen.",
+"a": "duerma",
+"o": [
+"dormía",
+"dormirá",
+"duerma",
+"duerme"
+],
+"en": "It is important that my daughter sleeps well before the exam."
+},
+{
+"s": "Es una pena que la tienda ___ tan temprano los domingos.",
+"a": "cierre",
+"o": [
+"cerrará",
+"cierra",
+"cerraba",
+"cierre"
+],
+"en": "It is a shame that the store closes so early on Sundays."
 }
 ],
 "subj-recommend": [
@@ -8964,6 +10119,83 @@
 "apagaban"
 ],
 "en": "We ask you all to turn off your phones during class."
+},
+{
+"s": "Te aconsejo que ___ pronto; hay mucho tráfico por la tarde.",
+"a": "salgas",
+"o": [
+"saldrás",
+"salgas",
+"salías",
+"sales"
+],
+"en": "I advise you to leave soon; there is a lot of traffic in the afternoon."
+},
+{
+"s": "La profesora nos pide que ___ el ensayo el lunes.",
+"a": "entreguemos",
+"o": [
+"entreguemos",
+"entregaremos",
+"entregábamos",
+"entregamos"
+],
+"en": "The teacher asks us to hand in the essay on Monday."
+},
+{
+"s": "Le recomiendo a usted que ___ una cita con el especialista.",
+"a": "pida",
+"o": [
+"pide",
+"pida",
+"pedirá",
+"pedía"
+],
+"en": "I recommend that you make an appointment with the specialist."
+},
+{
+"s": "Mis amigos me proponen que ___ con ellos a la playa.",
+"a": "vaya",
+"o": [
+"iré",
+"vaya",
+"voy",
+"iba"
+],
+"en": "My friends suggest that I go to the beach with them."
+},
+{
+"s": "El guía sugiere que los turistas ___ agua y protector solar.",
+"a": "lleven",
+"o": [
+"llevaban",
+"lleven",
+"llevarán",
+"llevan"
+],
+"en": "The guide suggests that the tourists bring water and sunscreen."
+},
+{
+"s": "Te ruego que no ___ ruido; el bebé duerme.",
+"a": "hagas",
+"o": [
+"haces",
+"hacías",
+"harás",
+"hagas"
+],
+"en": "I beg you not to make noise; the baby is sleeping."
+},
+{
+"s": "Nuestro asesor nos aconseja que ___ a ahorrar una parte del sueldo.",
+"a": "empecemos",
+"o": [
+"empecemos",
+"empezamos",
+"empezábamos",
+"empezaremos"
+],
+"en": "Our advisor advises us to start saving part of our salary."
 }
 ],
 "subj-irregular-forms": [
@@ -8999,6 +10231,83 @@
 "daban"
 ],
 "en": "It is necessary that they give us the answer today."
+},
+{
+"s": "Es importante que tú ___ puntual en la entrevista de mañana.",
+"a": "seas",
+"o": [
+"seas",
+"fuiste",
+"serás",
+"eres"
+],
+"en": "It is important that you are on time at tomorrow's interview."
+},
+{
+"s": "Ojalá que mi hermana ___ bien después de la operación de hoy.",
+"a": "esté",
+"o": [
+"estará",
+"estuvo",
+"está",
+"esté"
+],
+"en": "I hope my sister is doing well after today's surgery."
+},
+{
+"s": "Mi jefa quiere que yo ___ a la reunión con el cliente.",
+"a": "vaya",
+"o": [
+"voy",
+"iba",
+"iré",
+"vaya"
+],
+"en": "My boss wants me to go to the meeting with the client."
+},
+{
+"s": "Dudo que el profesor ___ la respuesta de esa pregunta.",
+"a": "sepa",
+"o": [
+"sabrá",
+"supo",
+"sepa",
+"sabe"
+],
+"en": "I doubt that the teacher knows the answer to that question."
+},
+{
+"s": "No creo que ___ tiempo suficiente para terminar el informe hoy.",
+"a": "haya",
+"o": [
+"hubo",
+"habrá",
+"haya",
+"hay"
+],
+"en": "I do not think there is enough time to finish the report today."
+},
+{
+"s": "Mamá pide que nosotros le ___ las gracias a la vecina.",
+"a": "demos",
+"o": [
+"dimos",
+"daremos",
+"demos",
+"damos"
+],
+"en": "Mom asks that we thank the neighbor."
+},
+{
+"s": "Es posible que ellos ___ de vacaciones la próxima semana.",
+"a": "vayan",
+"o": [
+"fueron",
+"vayan",
+"van",
+"irán"
+],
+"en": "It is possible that they go on vacation next week."
 }
 ],
 "subj-cuando-future": [
@@ -9034,6 +10343,83 @@
 "llegarán"
 ],
 "en": "We will let you know when the results arrive."
+},
+{
+"s": "Cuando ___ el semestre en junio, voy a buscar un trabajo de medio tiempo.",
+"a": "acabe",
+"o": [
+"acaba",
+"acababa",
+"acabe",
+"acabó"
+],
+"en": "When the semester ends in June, I am going to look for a part-time job."
+},
+{
+"s": "Mi hermana me llamará cuando ___ al aeropuerto esta noche.",
+"a": "llegue",
+"o": [
+"llegue",
+"llega",
+"llegaría",
+"llegó"
+],
+"en": "My sister will call me when she arrives at the airport tonight."
+},
+{
+"s": "Esta noche, cuando tú ___ de cocinar, avísame y pongo la mesa.",
+"a": "termines",
+"o": [
+"terminaste",
+"termines",
+"terminas",
+"terminabas"
+],
+"en": "Tonight, when you finish cooking, let me know and I will set the table."
+},
+{
+"s": "Cuando nosotros ___ la nueva oficina el año próximo, habrá más espacio.",
+"a": "tengamos",
+"o": [
+"tuvimos",
+"tengamos",
+"tendremos",
+"tenemos"
+],
+"en": "When we have the new office next year, there will be more space."
+},
+{
+"s": "Cuando ___ la lluvia mañana, saldremos a caminar por el parque.",
+"a": "pare",
+"o": [
+"para",
+"pare",
+"parará",
+"paró"
+],
+"en": "When the rain stops tomorrow, we will go for a walk in the park."
+},
+{
+"s": "No podré salir cuando ___ mucho trabajo la próxima semana.",
+"a": "tenga",
+"o": [
+"tuve",
+"tenga",
+"tendré",
+"tengo"
+],
+"en": "I will not be able to go out whenever I have a lot of work next week."
+},
+{
+"s": "Cuando los estudiantes ___ el examen final mañana, podrán descansar.",
+"a": "presenten",
+"o": [
+"presentaron",
+"presentarán",
+"presentan",
+"presenten"
+],
+"en": "When the students take the final exam tomorrow, they will be able to rest."
 }
 ],
 "subj-para-que": [
@@ -9069,6 +10455,83 @@
 "entraba"
 ],
 "en": "I open the window so that the fresh air comes in."
+},
+{
+"s": "Te presto mi laptop para que ___ el trabajo a tiempo.",
+"a": "termines",
+"o": [
+"terminarás",
+"termines",
+"terminabas",
+"terminas"
+],
+"en": "I lend you my laptop so that you finish the work on time."
+},
+{
+"s": "La empresa ofrece cursos para que sus empleados ___ nuevas habilidades.",
+"a": "aprendan",
+"o": [
+"aprendieron",
+"aprenden",
+"aprenderán",
+"aprendan"
+],
+"en": "The company offers courses so that its employees learn new skills."
+},
+{
+"s": "Dejé una nota en la mesa para que mi compañero la ___.",
+"a": "vea",
+"o": [
+"ve",
+"vio",
+"vea",
+"verá"
+],
+"en": "I left a note on the table so that my roommate sees it."
+},
+{
+"s": "Voy a hablar más fuerte para que tú me ___ desde el fondo.",
+"a": "oigas",
+"o": [
+"oigas",
+"oyes",
+"oías",
+"oirás"
+],
+"en": "I am going to speak louder so that you can hear me from the back."
+},
+{
+"s": "Los padres trabajan mucho para que sus hijos ___ ir a la universidad.",
+"a": "puedan",
+"o": [
+"pudieron",
+"puedan",
+"pueden",
+"podrán"
+],
+"en": "Parents work hard so that their children can go to university."
+},
+{
+"s": "Mi jefe nos mandó el horario por correo para que lo ___ con calma.",
+"a": "leamos",
+"o": [
+"leeremos",
+"leamos",
+"leemos",
+"leíamos"
+],
+"en": "My boss emailed us the schedule so that we read it calmly."
+},
+{
+"s": "Te escribo ahora para que no ___ la fecha límite.",
+"a": "olvides",
+"o": [
+"olvidas",
+"olvides",
+"olvidarás",
+"olvidaste"
+],
+"en": "I am writing to you now so that you do not forget the deadline."
 }
 ],
 "indicative-vs-subjunctive": [
@@ -9104,6 +10567,83 @@
 "tener"
 ],
 "en": "I think they are right."
+},
+{
+"s": "Creo que mi vecino ___ en una empresa grande.",
+"a": "trabaja",
+"o": [
+"trabaja",
+"trabajara",
+"trabaje",
+"trabajar"
+],
+"en": "I think my neighbor works at a big company."
+},
+{
+"s": "No creo que ellos ___ hoy a la fiesta.",
+"a": "vengan",
+"o": [
+"vienen",
+"vengan",
+"vendrán",
+"vinieron"
+],
+"en": "I do not think they are coming to the party today."
+},
+{
+"s": "Creo que Luis ___ la respuesta correcta.",
+"a": "sabe",
+"o": [
+"saber",
+"sabe",
+"sepa",
+"supiera"
+],
+"en": "I think Luis knows the correct answer."
+},
+{
+"s": "No creo que Marta ___ tanta prisa por terminar.",
+"a": "tenga",
+"o": [
+"tuvo",
+"tendrá",
+"tiene",
+"tenga"
+],
+"en": "I do not think Marta is in such a hurry to finish."
+},
+{
+"s": "Creo que mañana ___ mucho frío en la ciudad.",
+"a": "hará",
+"o": [
+"hará",
+"hacía",
+"haga",
+"hacer"
+],
+"en": "I think it will be very cold in the city tomorrow."
+},
+{
+"s": "No creo que mi hermana ___ el idioma tan rápido.",
+"a": "aprenda",
+"o": [
+"aprende",
+"aprendió",
+"aprenderá",
+"aprenda"
+],
+"en": "I do not think my sister is learning the language so quickly."
+},
+{
+"s": "Mis compañeros creen que el examen ___ muy fácil este año.",
+"a": "es",
+"o": [
+"es",
+"ser",
+"sea",
+"fuera"
+],
+"en": "My classmates think the exam is very easy this year."
 }
 ],
 "imperative-clitics-affirmative": [
@@ -9139,6 +10679,83 @@
 "Explícamelas"
 ],
 "en": "I have a question. Explain it to me, please."
+},
+{
+"s": "Si tienes sed, ___ un vaso de agua.",
+"a": "sírvete",
+"o": [
+"sírvate",
+"sirvete",
+"servirte",
+"sírvete"
+],
+"en": "If you are thirsty, serve yourself a glass of water."
+},
+{
+"s": "Oye, Pablo, mi amigo necesita ayuda. ___, por favor.",
+"a": "Ayúdalo",
+"o": [
+"Ayudarlo",
+"Ayudalo",
+"Ayúdalo",
+"Ayúdelo"
+],
+"en": "Hey, Pablo, my friend needs help. Help him, please."
+},
+{
+"s": "Esa carta es para tu jefa; ___ hoy mismo, Luis.",
+"a": "dásela",
+"o": [
+"dáselo",
+"dásele",
+"dasela",
+"dásela"
+],
+"en": "That letter is for your boss; give it to her today, Luis."
+},
+{
+"s": "Hijo, no hay prisa. ___ y come tranquilo.",
+"a": "Siéntate",
+"o": [
+"Sientate",
+"Siéntese",
+"Te sienta",
+"Siéntate"
+],
+"en": "Son, there is no hurry. Sit down and eat calmly."
+},
+{
+"s": "Quiero ver tus fotos del viaje. ___ ahora, por favor.",
+"a": "Muéstramelas",
+"o": [
+"Muéstrame las",
+"Muestramelas",
+"Muéstramelos",
+"Muéstramelas"
+],
+"en": "I want to see your photos from the trip. Show them to me now, please."
+},
+{
+"s": "Hace frío afuera, Sofía. ___ la chaqueta antes de salir.",
+"a": "Ponte",
+"o": [
+"Te pon",
+"Pónte",
+"Póntete",
+"Ponte"
+],
+"en": "It is cold outside, Sofía. Put on your jacket before going out."
+},
+{
+"s": "Sé que tienes un secreto. ___ ya, no me hagas esperar.",
+"a": "Dímelo",
+"o": [
+"Dímelo",
+"Dilo me",
+"Dimelo",
+"Dígamelo"
+],
+"en": "I know you have a secret. Tell me already, do not make me wait."
 }
 ],
 "imperative-clitics-negative": [
@@ -9174,6 +10791,83 @@
 "sientete"
 ],
 "en": "Do not sit here, please."
+},
+{
+"s": "Ese archivo es confidencial; no ___ a la prensa.",
+"a": "se lo envíes",
+"o": [
+"se lo envías",
+"se lo envíes",
+"lo se envíes",
+"envíaselo"
+],
+"en": "That file is confidential; do not send it to the press."
+},
+{
+"s": "Hace mucho frío, Ana. No ___ la bufanda en casa.",
+"a": "te quites",
+"o": [
+"quites te",
+"te quita",
+"te quites",
+"quítate"
+],
+"en": "It is very cold, Ana. Do not take off your scarf at home."
+},
+{
+"s": "Mi computadora es nueva; por favor, no ___ a Luis.",
+"a": "se la prestes",
+"o": [
+"préstasela",
+"se la prestes",
+"se la prestas",
+"la se prestes"
+],
+"en": "My computer is new; please do not lend it to Luis."
+},
+{
+"s": "Estoy trabajando; no ___ ahora, por favor.",
+"a": "me molestes",
+"o": [
+"me molestas",
+"molestes me",
+"molestame",
+"me molestes"
+],
+"en": "I am working; do not bother me now, please."
+},
+{
+"s": "La sopa está muy caliente; no ___ todavía.",
+"a": "la tomes",
+"o": [
+"la tomes",
+"tomes la",
+"tómala",
+"la tomas"
+],
+"en": "The soup is very hot; do not drink it yet."
+},
+{
+"s": "Estos documentos son míos; no ___ sin permiso.",
+"a": "los toques",
+"o": [
+"toques los",
+"los toques",
+"tócalos",
+"los tocas"
+],
+"en": "These documents are mine; do not touch them without permission."
+},
+{
+"s": "Esta es mi dirección; no ___ a nadie.",
+"a": "se la des",
+"o": [
+"se la das",
+"la se des",
+"dásela",
+"se la des"
+],
+"en": "This is my address; do not give it to anyone."
 }
 ],
 "imperative-ustedes": [
@@ -9209,6 +10903,83 @@
 "llegarán"
 ],
 "en": "Guys, do not arrive late to class."
+},
+{
+"s": "Señoras y señores, ___ sus asientos, por favor.",
+"a": "ocupen",
+"o": [
+"ocupar",
+"ocupen",
+"ocupe",
+"ocupan"
+],
+"en": "Ladies and gentlemen, take your seats, please."
+},
+{
+"s": "Niños, ___ la tarea antes de ver televisión.",
+"a": "terminen",
+"o": [
+"terminó",
+"terminas",
+"terminen",
+"terminan"
+],
+"en": "Children, finish your homework before watching television."
+},
+{
+"s": "Compañeros, no ___ el documento sin revisarlo, por favor.",
+"a": "envíen",
+"o": [
+"envíen",
+"envían",
+"envíes",
+"envíe"
+],
+"en": "Colleagues, do not send the document without reviewing it, please."
+},
+{
+"s": "Muchachos, ___ cuidado al cruzar la calle.",
+"a": "tengan",
+"o": [
+"tienen",
+"tenga",
+"tengas",
+"tengan"
+],
+"en": "Boys, be careful when crossing the street."
+},
+{
+"s": "Estimados clientes, ___ con nosotros si tienen alguna duda.",
+"a": "comuníquense",
+"o": [
+"comuníquense",
+"comuníquese",
+"comunicanse",
+"comunícate"
+],
+"en": "Dear customers, contact us if you have any questions."
+},
+{
+"s": "Chicos, ___ ahora mismo y vamos a la escuela.",
+"a": "vístanse",
+"o": [
+"vístete",
+"visten",
+"vistan se",
+"vístanse"
+],
+"en": "Kids, get dressed right now and we will go to school."
+},
+{
+"s": "Señores pasajeros, no ___ del autobús hasta que se detenga.",
+"a": "salgan",
+"o": [
+"salgan",
+"salen",
+"salgas",
+"salga"
+],
+"en": "Dear passengers, do not get off the bus until it stops."
 }
 ],
 "double-object-pronouns": [
@@ -9244,6 +11015,83 @@
 "te le"
 ],
 "en": "The cake is for you. Tomorrow I will bring it to you."
+},
+{
+"s": "Necesito tus apuntes. ¿___ puedes prestar hoy?",
+"a": "Me los",
+"o": [
+"Los me",
+"Me las",
+"Me lo",
+"Me los"
+],
+"en": "I need your notes. Can you lend them to me today?"
+},
+{
+"s": "¿La receta? Mi abuela ___ enseñó cuando yo era niña.",
+"a": "me la",
+"o": [
+"me lo",
+"la me",
+"me le",
+"me la"
+],
+"en": "The recipe? My grandmother taught it to me when I was a child."
+},
+{
+"s": "Las entradas son para nosotras, y Pedro ___ trae mañana.",
+"a": "nos las",
+"o": [
+"nos les",
+"nos los",
+"nos las",
+"las nos"
+],
+"en": "The tickets are for us, and Pedro is bringing them to us tomorrow."
+},
+{
+"s": "Si no entiendes la lección, te prometo que ___ explico después de clase.",
+"a": "te la",
+"o": [
+"te la",
+"te lo",
+"te las",
+"la te"
+],
+"en": "If you do not understand the lesson, I promise I will explain it to you after class."
+},
+{
+"s": "Quiero esas fotos. ¿Cuándo ___ vas a mandar, Javier?",
+"a": "me las",
+"o": [
+"me las",
+"me los",
+"las me",
+"me les"
+],
+"en": "I want those photos. When are you going to send them to me, Javier?"
+},
+{
+"s": "¿Tus zapatos? Si los necesitas, yo ___ presto.",
+"a": "te los",
+"o": [
+"te lo",
+"los te",
+"te los",
+"te las"
+],
+"en": "Your shoes? If you need them, I will lend them to you."
+},
+{
+"s": "Nuestro jefe cambió el horario y ayer ___ explicó con calma.",
+"a": "nos lo",
+"o": [
+"nos la",
+"nos le",
+"nos lo",
+"lo nos"
+],
+"en": "Our boss changed the schedule and yesterday he explained it to us calmly."
 }
 ],
 "se-lo-rule": [
@@ -9279,6 +11127,83 @@
 "la se"
 ],
 "en": "Carolina wants the recipe and I am going to give it to her tomorrow."
+},
+{
+"s": "Mi hermana necesita los apuntes y yo ___ presto hoy.",
+"a": "se los",
+"o": [
+"se las",
+"les los",
+"los se",
+"se los"
+],
+"en": "My sister needs the notes and I am lending them to her today."
+},
+{
+"s": "Los clientes pidieron la factura y la contadora ___ mandó anoche.",
+"a": "se la",
+"o": [
+"se la",
+"se lo",
+"les la",
+"la se"
+],
+"en": "The clients asked for the invoice and the accountant sent it to them last night."
+},
+{
+"s": "El niño quiere el juguete y su tía ___ compró ayer.",
+"a": "se lo",
+"o": [
+"se la",
+"se lo",
+"le lo",
+"lo se"
+],
+"en": "The boy wants the toy and his aunt bought it for him yesterday."
+},
+{
+"s": "Mis abuelos querían las fotos y yo ___ enseñé el domingo.",
+"a": "se las",
+"o": [
+"les las",
+"las se",
+"se las",
+"se los"
+],
+"en": "My grandparents wanted the photos and I showed them to them on Sunday."
+},
+{
+"s": "El plan era secreto, pero Luis ___ contó a Marta.",
+"a": "se lo",
+"o": [
+"le lo",
+"lo se",
+"se la",
+"se lo"
+],
+"en": "The plan was secret, but Luis told it to Marta."
+},
+{
+"s": "Mis vecinos pidieron el cargador y ___ prestamos ayer.",
+"a": "se lo",
+"o": [
+"se lo",
+"lo se",
+"se la",
+"les lo"
+],
+"en": "My neighbors asked for the charger and we lent it to them yesterday."
+},
+{
+"s": "La directora quiere las cifras y el gerente ___ presentará mañana.",
+"a": "se las",
+"o": [
+"se los",
+"les las",
+"se las",
+"las se"
+],
+"en": "The director wants the figures and the manager will present them to her tomorrow."
 }
 ],
 "se-accidental": [
@@ -9314,6 +11239,83 @@
 "acabamos"
 ],
 "en": "We ran out of milk."
+},
+{
+"s": "A Camila se le ___ los lentes en el baño.",
+"a": "cayeron",
+"o": [
+"cayimos",
+"cayeron",
+"cayeras",
+"cayó"
+],
+"en": "Camila accidentally dropped her glasses in the bathroom."
+},
+{
+"s": "Se me ___ el nombre de tu amiga.",
+"a": "olvidó",
+"o": [
+"olvidaste",
+"olvidó",
+"olvidé",
+"olvidaron"
+],
+"en": "I forgot your friend's name."
+},
+{
+"s": "Ayer se nos ___ el auto en medio de la carretera.",
+"a": "descompuso",
+"o": [
+"descompuse",
+"descompuso",
+"descompusieron",
+"descompusimos"
+],
+"en": "Yesterday our car broke down in the middle of the highway."
+},
+{
+"s": "A los niños se les ___ los zapatos en la playa.",
+"a": "perdieron",
+"o": [
+"perdimos",
+"perdí",
+"perdieron",
+"perdió"
+],
+"en": "The children lost their shoes at the beach."
+},
+{
+"s": "Ayer se te ___ el café en la alfombra, ¿verdad?",
+"a": "derramó",
+"o": [
+"derramaste",
+"derramaron",
+"derramé",
+"derramó"
+],
+"en": "Yesterday you spilled the coffee on the rug, right?"
+},
+{
+"s": "A mi jefe se le ___ la reunión de las nueve.",
+"a": "pasó",
+"o": [
+"pasamos",
+"pasó",
+"pasaron",
+"pasé"
+],
+"en": "My boss missed the nine o'clock meeting by mistake."
+},
+{
+"s": "Se me ___ los archivos del proyecto anoche.",
+"a": "borraron",
+"o": [
+"borré",
+"borramos",
+"borró",
+"borraron"
+],
+"en": "I accidentally deleted the project files last night."
 }
 ],
 "passive-se": [
@@ -9349,6 +11351,83 @@
 "compramos"
 ],
 "en": "Here the tickets are bought at the ticket office."
+},
+{
+"s": "En Perú se ___ muchos tipos de papa.",
+"a": "cultivan",
+"o": [
+"cultivan",
+"cultivas",
+"cultiva",
+"cultivamos"
+],
+"en": "Many types of potato are grown in Peru."
+},
+{
+"s": "En la biblioteca se ___ libros gratis a los estudiantes.",
+"a": "prestan",
+"o": [
+"prestas",
+"prestamos",
+"prestan",
+"presta"
+],
+"en": "Books are lent free to students at the library."
+},
+{
+"s": "Se ___ dos habitaciones cerca de la universidad.",
+"a": "alquilan",
+"o": [
+"alquilar",
+"alquilamos",
+"alquila",
+"alquilan"
+],
+"en": "Two rooms near the university are for rent."
+},
+{
+"s": "Aquí se ___ el pan fresco cada madrugada.",
+"a": "hornea",
+"o": [
+"horneamos",
+"horneas",
+"hornean",
+"hornea"
+],
+"en": "Here the fresh bread is baked every early morning."
+},
+{
+"s": "Ayer se ___ varias noticias importantes en la televisión.",
+"a": "anunciaron",
+"o": [
+"anunciará",
+"anunciamos",
+"anunció",
+"anunciaron"
+],
+"en": "Yesterday several important news items were announced on television."
+},
+{
+"s": "En México se ___ las clases a las ocho de la mañana.",
+"a": "empiezan",
+"o": [
+"empezamos",
+"empieza",
+"empiezan",
+"empiezas"
+],
+"en": "In Mexico classes start at eight in the morning."
+},
+{
+"s": "En esta ciudad se ___ muchas bicicletas porque hay ciclovías.",
+"a": "usan",
+"o": [
+"usas",
+"usamos",
+"usa",
+"usan"
+],
+"en": "Many bicycles are used in this city because there are bike lanes."
 }
 ],
 "impersonal-se": [
@@ -9384,6 +11463,83 @@
 "tomas"
 ],
 "en": "When it is hot, people drink more water."
+},
+{
+"s": "En mi país se ___ muy tarde los fines de semana.",
+"a": "cena",
+"o": [
+"cenas",
+"cenan",
+"cenamos",
+"cena"
+],
+"en": "In my country people have dinner very late on weekends."
+},
+{
+"s": "En este pueblo se ___ tranquilo y sin estrés.",
+"a": "vive",
+"o": [
+"vivimos",
+"viven",
+"vives",
+"vive"
+],
+"en": "In this town one lives calmly and without stress."
+},
+{
+"s": "Con este método se ___ rápido y sin estrés.",
+"a": "aprende",
+"o": [
+"aprende",
+"aprenden",
+"aprendes",
+"aprendemos"
+],
+"en": "With this method one learns fast and without stress."
+},
+{
+"s": "En la biblioteca no se ___ en voz alta.",
+"a": "habla",
+"o": [
+"hablas",
+"hablan",
+"habla",
+"hablamos"
+],
+"en": "You do not talk out loud in the library."
+},
+{
+"s": "¿Cómo se ___ a la estación desde aquí?",
+"a": "llega",
+"o": [
+"llegan",
+"llegas",
+"llegamos",
+"llega"
+],
+"en": "How do you get to the station from here?"
+},
+{
+"s": "Si se ___ mucho, se necesita descansar bien.",
+"a": "estudia",
+"o": [
+"estudiamos",
+"estudian",
+"estudias",
+"estudia"
+],
+"en": "If you study a lot, you need to rest well."
+},
+{
+"s": "Dicen que en el sur se ___ mejor que en la capital.",
+"a": "duerme",
+"o": [
+"duerme",
+"duermen",
+"duermes",
+"dormimos"
+],
+"en": "They say that in the south people sleep better than in the capital."
 }
 ],
 "passive-ser-intro": [
@@ -9419,6 +11575,83 @@
 "fuimos"
 ],
 "en": "These photos were taken by my grandfather."
+},
+{
+"s": "La ley fue ___ por el congreso el año pasado.",
+"a": "aprobada",
+"o": [
+"aprobar",
+"aprobada",
+"aprobado",
+"aprobadas"
+],
+"en": "The law was approved by Congress last year."
+},
+{
+"s": "Los ganadores serán ___ en la ceremonia de mañana.",
+"a": "anunciados",
+"o": [
+"anunciada",
+"anunciar",
+"anunciados",
+"anunciado"
+],
+"en": "The winners will be announced at tomorrow's ceremony."
+},
+{
+"s": "Las ventanas ___ cerradas por el guardia anoche.",
+"a": "fueron",
+"o": [
+"fue",
+"fui",
+"fuimos",
+"fueron"
+],
+"en": "The windows were closed by the guard last night."
+},
+{
+"s": "El museo fue ___ por miles de turistas el verano pasado.",
+"a": "visitado",
+"o": [
+"visitada",
+"visitados",
+"visitado",
+"visitar"
+],
+"en": "The museum was visited by thousands of tourists last summer."
+},
+{
+"s": "Esta canción ___ compuesta por un músico joven en 1998.",
+"a": "fue",
+"o": [
+"fui",
+"fueron",
+"fuiste",
+"fue"
+],
+"en": "This song was composed by a young musician in 1998."
+},
+{
+"s": "Las cartas fueron ___ por el cartero esta mañana.",
+"a": "entregadas",
+"o": [
+"entregados",
+"entregado",
+"entregada",
+"entregadas"
+],
+"en": "The letters were delivered by the mail carrier this morning."
+},
+{
+"s": "El proyecto será ___ por todo el equipo la próxima semana.",
+"a": "presentado",
+"o": [
+"presentados",
+"presentando",
+"presentado",
+"presentada"
+],
+"en": "The project will be presented by the whole team next week."
 }
 ],
 "llevar-gerund": [
@@ -9454,6 +11687,83 @@
 "estudio"
 ],
 "en": "I have been studying English for three months."
+},
+{
+"s": "Llevo seis meses ___ en esta empresa.",
+"a": "trabajando",
+"o": [
+"trabajo",
+"trabajado",
+"trabajando",
+"trabajar"
+],
+"en": "I have been working at this company for six months."
+},
+{
+"s": "Mis padres ___ tres horas conduciendo sin parar.",
+"a": "llevan",
+"o": [
+"lleva",
+"llevan",
+"llevamos",
+"llevo"
+],
+"en": "My parents have been driving for three hours without stopping."
+},
+{
+"s": "Tú ___ un mes buscando casa, ¿verdad?",
+"a": "llevas",
+"o": [
+"lleva",
+"llevan",
+"llevo",
+"llevas"
+],
+"en": "You have been looking for a house for a month, right?"
+},
+{
+"s": "Ellos llevan dos años ___ para el maratón.",
+"a": "entrenando",
+"o": [
+"entrenando",
+"entrenar",
+"entrenado",
+"entrenan"
+],
+"en": "They have been training for the marathon for two years."
+},
+{
+"s": "¿Cuánto tiempo ___ ustedes viviendo en este barrio?",
+"a": "llevan",
+"o": [
+"llevas",
+"lleva",
+"llevan",
+"llevamos"
+],
+"en": "How long have you all been living in this neighborhood?"
+},
+{
+"s": "Llevamos toda la mañana ___ el informe.",
+"a": "escribiendo",
+"o": [
+"escribimos",
+"escrito",
+"escribir",
+"escribiendo"
+],
+"en": "We have been writing the report all morning."
+},
+{
+"s": "Mi abuela lleva diez años ___ en el coro del pueblo.",
+"a": "cantando",
+"o": [
+"cantado",
+"cantar",
+"cantando",
+"canto"
+],
+"en": "My grandmother has been singing in the town choir for ten years."
 }
 ],
 "seguir-gerund": [
@@ -9489,6 +11799,83 @@
 "tomo"
 ],
 "en": "I am still taking the same English course."
+},
+{
+"s": "A pesar de la lluvia, nosotros ___ caminando por el parque.",
+"a": "seguimos",
+"o": [
+"sigue",
+"siguen",
+"seguimos",
+"sigo"
+],
+"en": "Despite the rain, we keep walking in the park."
+},
+{
+"s": "Después de tantos años, tú ___ pensando en tu antiguo trabajo.",
+"a": "sigues",
+"o": [
+"sigue",
+"sigo",
+"siguen",
+"sigues"
+],
+"en": "After so many years, you are still thinking about your old job."
+},
+{
+"s": "Sigo ___ en el mismo barrio desde que nací.",
+"a": "viviendo",
+"o": [
+"vivido",
+"vivo",
+"vivir",
+"viviendo"
+],
+"en": "I still live in the same neighborhood since I was born."
+},
+{
+"s": "Los vecinos ___ discutiendo por el ruido de la fiesta.",
+"a": "siguen",
+"o": [
+"siguen",
+"seguimos",
+"sigue",
+"sigues"
+],
+"en": "The neighbors keep arguing about the noise from the party."
+},
+{
+"s": "Aunque está cansada, Lucía ___ estudiando para el examen.",
+"a": "sigue",
+"o": [
+"sigo",
+"sigues",
+"siguen",
+"sigue"
+],
+"en": "Although she is tired, Lucía keeps studying for the exam."
+},
+{
+"s": "Seguimos ___ una solución al problema del tráfico.",
+"a": "buscando",
+"o": [
+"buscado",
+"buscando",
+"buscar",
+"buscamos"
+],
+"en": "We are still looking for a solution to the traffic problem."
+},
+{
+"s": "Ya es medianoche y yo todavía ___ trabajando.",
+"a": "sigo",
+"o": [
+"seguimos",
+"siguen",
+"sigo",
+"sigue"
+],
+"en": "It is already midnight and I am still working."
 }
 ],
 "soler-volver-a": [
@@ -9524,6 +11911,83 @@
 "volvemos"
 ],
 "en": "If you do not understand, the teacher explains again."
+},
+{
+"s": "Mi padre ___ leer el periódico antes de desayunar.",
+"a": "suele",
+"o": [
+"suelen",
+"suele",
+"suelo",
+"sueles"
+],
+"en": "My father usually reads the newspaper before breakfast."
+},
+{
+"s": "Esta mañana tuve que ___ a conectar mi computadora.",
+"a": "volver",
+"o": [
+"volviendo",
+"volver",
+"volví",
+"vuelvo"
+],
+"en": "This morning I had to connect my computer again."
+},
+{
+"s": "Los fines de semana, nosotros ___ cenar en casa de mis tíos.",
+"a": "solemos",
+"o": [
+"suelo",
+"sueles",
+"solemos",
+"suelen"
+],
+"en": "On weekends, we usually have dinner at my aunt and uncle's house."
+},
+{
+"s": "Anoche el perro ___ a ladrar a las tres de la mañana.",
+"a": "volvió",
+"o": [
+"vuelve",
+"volvió",
+"volví",
+"volvieron"
+],
+"en": "Last night the dog started barking again at three in the morning."
+},
+{
+"s": "Cuando estoy estresada, yo ___ salir a correr.",
+"a": "suelo",
+"o": [
+"solemos",
+"sueles",
+"suelo",
+"suele"
+],
+"en": "When I am stressed, I usually go out for a run."
+},
+{
+"s": "Ayer mis hermanos ___ a discutir por el control remoto.",
+"a": "volvieron",
+"o": [
+"volvimos",
+"volvió",
+"volvieron",
+"vuelven"
+],
+"en": "Yesterday my brothers argued again over the remote control."
+},
+{
+"s": "Mañana yo ___ a llamarte para confirmar la cita.",
+"a": "vuelvo",
+"o": [
+"volví",
+"vuelves",
+"volvemos",
+"vuelvo"
+],
+"en": "Tomorrow I will call you again to confirm the appointment."
 }
 ],
 "deber-deber-de": [
@@ -9559,6 +12023,83 @@
 "debes"
 ],
 "en": "The passengers must show their passports."
+},
+{
+"s": "Para renovar la visa, nosotros ___ llevar una foto reciente.",
+"a": "debemos",
+"o": [
+"debemos de",
+"debe",
+"deben",
+"debemos"
+],
+"en": "To renew the visa, we must bring a recent photo."
+},
+{
+"s": "Mi jefe no contesta el teléfono; ___ estar en una reunión.",
+"a": "debe de",
+"o": [
+"debes de",
+"deben de",
+"debemos de",
+"debe de"
+],
+"en": "My boss is not answering the phone; he must be in a meeting."
+},
+{
+"s": "Tienes los ojos rojos; ___ de haber dormido muy poco.",
+"a": "debes",
+"o": [
+"debes",
+"debemos",
+"deben",
+"debe"
+],
+"en": "Your eyes are red; you must have slept very little."
+},
+{
+"s": "Los estudiantes ___ entregar el trabajo antes del lunes.",
+"a": "deben",
+"o": [
+"debe",
+"deben de",
+"debemos",
+"deben"
+],
+"en": "The students must hand in the assignment before Monday."
+},
+{
+"s": "Los vecinos tienen las luces apagadas; ___ estar de viaje.",
+"a": "deben de",
+"o": [
+"debes de",
+"debemos de",
+"debe de",
+"deben de"
+],
+"en": "The neighbors have their lights off; they must be away on a trip."
+},
+{
+"s": "Yo ___ ahorrar más dinero si quiero comprar un coche.",
+"a": "debo",
+"o": [
+"debes",
+"debo",
+"debo de",
+"debe"
+],
+"en": "I must save more money if I want to buy a car."
+},
+{
+"s": "Tenemos muchísimo sueño; ___ estar agotados.",
+"a": "debemos",
+"o": [
+"debes",
+"debo",
+"debemos",
+"deben"
+],
+"en": "We are very sleepy; we must be exhausted."
 }
 ],
 "comparatives-irregular": [
@@ -9594,6 +12135,83 @@
 "peor"
 ],
 "en": "I am twenty years old and my sister is ten; she is younger than I am."
+},
+{
+"s": "Mi abuelo es ___ que mi abuela; él nació en 1945 y ella en 1950.",
+"a": "mayor",
+"o": [
+"peor",
+"mayor",
+"menor",
+"mejor"
+],
+"en": "My grandfather is older than my grandmother; he was born in 1945 and she in 1950."
+},
+{
+"s": "Este celular es ___ que el anterior; la batería dura el doble.",
+"a": "mejor",
+"o": [
+"mayor",
+"más bueno",
+"peor",
+"mejor"
+],
+"en": "This phone is better than the previous one; the battery lasts twice as long."
+},
+{
+"s": "Hoy la señal de internet está ___ que ayer; ni siquiera abre el correo.",
+"a": "peor",
+"o": [
+"menor",
+"más mala",
+"mejor",
+"peor"
+],
+"en": "Today the internet signal is worse than yesterday; it will not even open email."
+},
+{
+"s": "Mi primo tiene doce años; es ___ que yo, que tengo quince.",
+"a": "menor",
+"o": [
+"menor",
+"peor",
+"mejor",
+"mayor"
+],
+"en": "My cousin is twelve; he is younger than I am, and I am fifteen."
+},
+{
+"s": "Mis notas de este semestre son ___ que las del anterior; subí mi promedio.",
+"a": "mejores",
+"o": [
+"mayores",
+"mejores",
+"más buenas",
+"mejor"
+],
+"en": "My grades this semester are better than last semester's; I raised my average."
+},
+{
+"s": "La temperatura de hoy es ___ que la de ayer: treinta grados contra veinticinco.",
+"a": "mayor",
+"o": [
+"peor",
+"mayor",
+"mejor",
+"menor"
+],
+"en": "Today's temperature is higher than yesterday's: thirty degrees against twenty-five."
+},
+{
+"s": "Dormir cuatro horas es ___ para la salud que dormir ocho.",
+"a": "peor",
+"o": [
+"peor",
+"más malo",
+"menor",
+"mejor"
+],
+"en": "Sleeping four hours is worse for your health than sleeping eight."
 }
 ],
 "adjective-position": [
@@ -9629,6 +12247,83 @@
 "malos"
 ],
 "en": "It was a bad day; everything went wrong."
+},
+{
+"s": "Marta es una ___ amiga; siempre me ayuda cuando la necesito.",
+"a": "buena",
+"o": [
+"bueno",
+"buen",
+"bien",
+"buena"
+],
+"en": "Marta is a good friend; she always helps me when I need her."
+},
+{
+"s": "Tengo un ___ presentimiento sobre la entrevista; creo que saldrá mal.",
+"a": "mal",
+"o": [
+"malo",
+"mal",
+"mala",
+"malos"
+],
+"en": "I have a bad feeling about the interview; I think it will go badly."
+},
+{
+"s": "Ese es un ___ edificio; tiene cuarenta pisos y se ve desde todas partes.",
+"a": "gran",
+"o": [
+"grandes",
+"grando",
+"gran",
+"grande"
+],
+"en": "That is a great building; it has forty floors and can be seen from everywhere."
+},
+{
+"s": "Los ___ días de vacaciones pasan muy rápido.",
+"a": "buenos",
+"o": [
+"bueno",
+"buen",
+"buenos",
+"bien"
+],
+"en": "The good vacation days go by very fast."
+},
+{
+"s": "Hoy fue un muy ___ día para mí: me dieron el trabajo.",
+"a": "buen",
+"o": [
+"bien",
+"buen",
+"buena",
+"bueno"
+],
+"en": "Today was a very good day for me: they gave me the job."
+},
+{
+"s": "Ayer nos dieron una ___ noticia: cerraron la oficina.",
+"a": "mala",
+"o": [
+"mala",
+"malo",
+"malas",
+"mal"
+],
+"en": "Yesterday they gave us bad news: they closed the office."
+},
+{
+"s": "Roberto es un ___ amigo; me ayudó a mudarme sin pedir nada.",
+"a": "buen",
+"o": [
+"bueno",
+"buenos",
+"buen",
+"bien"
+],
+"en": "Roberto is a good friend; he helped me move without asking for anything."
 }
 ],
 "relative-quien-donde": [
@@ -9664,6 +12359,83 @@
 "donde"
 ],
 "en": "I do not understand what you are saying."
+},
+{
+"s": "La vecina de ___ te hablé se mudó ayer a otra ciudad.",
+"a": "quien",
+"o": [
+"quienes",
+"quien",
+"lo que",
+"donde"
+],
+"en": "The neighbor I told you about moved to another city yesterday."
+},
+{
+"s": "El café ___ trabaja mi hermana abrió hace un año.",
+"a": "donde",
+"o": [
+"donde",
+"lo que",
+"quien",
+"cuando"
+],
+"en": "The cafe where my sister works opened a year ago."
+},
+{
+"s": "Dime ___ necesitas y te lo consigo mañana mismo.",
+"a": "lo que",
+"o": [
+"quien",
+"donde",
+"lo que",
+"el que"
+],
+"en": "Tell me what you need and I will get it for you tomorrow."
+},
+{
+"s": "Los amigos con ___ viajé a Cusco son de Perú.",
+"a": "quienes",
+"o": [
+"quienes",
+"lo que",
+"quien",
+"donde"
+],
+"en": "The friends I traveled to Cusco with are from Peru."
+},
+{
+"s": "Ese es el pueblo ___ crecieron mis padres.",
+"a": "donde",
+"o": [
+"quien",
+"lo que",
+"quienes",
+"donde"
+],
+"en": "That is the town where my parents grew up."
+},
+{
+"s": "___ más me gusta de mi trabajo es la gente.",
+"a": "Lo que",
+"o": [
+"Lo que",
+"Quien",
+"Donde",
+"Cuando"
+],
+"en": "What I like most about my job is the people."
+},
+{
+"s": "El compañero junto a ___ me siento habla tres idiomas.",
+"a": "quien",
+"o": [
+"quien",
+"lo que",
+"donde",
+"quienes"
+],
+"en": "The classmate I sit next to speaks three languages."
 }
 ],
 "lo-neutral": [
@@ -9699,6 +12471,83 @@
 "bien"
 ],
 "en": "The good thing is that nobody was hurt."
+},
+{
+"s": "Lo más ___ de la fiesta fue la música en vivo.",
+"a": "divertido",
+"o": [
+"divertido",
+"divertidos",
+"diversión",
+"divertida"
+],
+"en": "The most fun thing about the party was the live music."
+},
+{
+"s": "No te imaginas lo ___ que es manejar en esta ciudad.",
+"a": "peligroso",
+"o": [
+"peligrosos",
+"peligro",
+"peligroso",
+"peligrosa"
+],
+"en": "You cannot imagine how dangerous it is to drive in this city."
+},
+{
+"s": "Lo ___ de mi barrio es que todos se conocen.",
+"a": "bonito",
+"o": [
+"bonita",
+"bonitos",
+"bonito",
+"bonitamente"
+],
+"en": "The nice thing about my neighborhood is that everyone knows each other."
+},
+{
+"s": "Para mí, lo ___ es llegar a tiempo a las reuniones.",
+"a": "importante",
+"o": [
+"importantes",
+"importante",
+"importancia",
+"importantemente"
+],
+"en": "For me, the important thing is to arrive at meetings on time."
+},
+{
+"s": "Me sorprendió lo ___ que es el tren en esta ciudad.",
+"a": "rápido",
+"o": [
+"rápidamente",
+"rápido",
+"rápida",
+"rápidos"
+],
+"en": "I was surprised by how fast the train is in this city."
+},
+{
+"s": "Lo ___ de esta película es el final; me hizo llorar.",
+"a": "triste",
+"o": [
+"triste",
+"tristemente",
+"tristeza",
+"tristes"
+],
+"en": "The sad thing about this movie is the ending; it made me cry."
+},
+{
+"s": "Lo ___ es que el vuelo salió tarde y perdimos la conexión.",
+"a": "malo",
+"o": [
+"malo",
+"mala",
+"malos",
+"mal"
+],
+"en": "The bad thing is that the flight left late and we missed the connection."
 }
 ],
 "si-real-conditions": [
@@ -9734,6 +12583,83 @@
 "tenías"
 ],
 "en": "If you are hungry, you can eat a piece of fruit."
+},
+{
+"s": "Si mañana ___ tarde a la oficina, llámame antes de las nueve.",
+"a": "llegas",
+"o": [
+"llegarás",
+"llegabas",
+"llegaras",
+"llegas"
+],
+"en": "If you arrive late to the office tomorrow, call me before nine."
+},
+{
+"s": "Si me das tu número, te ___ esta noche.",
+"a": "llamo",
+"o": [
+"llamé",
+"llamaría",
+"llamo",
+"llamara"
+],
+"en": "If you give me your number, I will call you tonight."
+},
+{
+"s": "Si el tráfico está pesado, nosotros ___ el metro.",
+"a": "tomamos",
+"o": [
+"tomábamos",
+"tomáramos",
+"tomaríamos",
+"tomamos"
+],
+"en": "If traffic is heavy, we take the subway."
+},
+{
+"s": "Si ellos no ___ pronto, perderán el vuelo.",
+"a": "llegan",
+"o": [
+"llegarían",
+"llegarán",
+"llegan",
+"llegaran"
+],
+"en": "If they do not arrive soon, they will miss the flight."
+},
+{
+"s": "Si llueve este fin de semana, ___ en casa y veremos una película.",
+"a": "nos quedaremos",
+"o": [
+"nos quedaríamos",
+"nos quedábamos",
+"nos quedaremos",
+"nos quedáramos"
+],
+"en": "If it rains this weekend, we will stay home and watch a movie."
+},
+{
+"s": "Si Ana ___ el proyecto a tiempo, el jefe le dará un bono.",
+"a": "termina",
+"o": [
+"terminara",
+"terminaría",
+"termina",
+"terminará"
+],
+"en": "If Ana finishes the project on time, the boss will give her a bonus."
+},
+{
+"s": "Si no ___ agua suficiente, te dolerá la cabeza.",
+"a": "tomas",
+"o": [
+"tomarás",
+"tomas",
+"tomaras",
+"tomabas"
+],
+"en": "If you do not drink enough water, you will get a headache."
 }
 ],
 "si-hypothetical": [
@@ -9769,6 +12695,83 @@
 "serías"
 ],
 "en": "If you were president, what would you change?"
+},
+{
+"s": "Si yo ___ en la playa ahora, estaría nadando.",
+"a": "estuviera",
+"o": [
+"estaría",
+"estoy",
+"estaré",
+"estuviera"
+],
+"en": "If I were at the beach now, I would be swimming."
+},
+{
+"s": "Si nosotros ___ más tiempo libre, aprenderíamos a bailar.",
+"a": "tuviéramos",
+"o": [
+"tendríamos",
+"tuvimos",
+"tenemos",
+"tuviéramos"
+],
+"en": "If we had more free time, we would learn to dance."
+},
+{
+"s": "Si ella ___ la verdad, no estaría tan tranquila.",
+"a": "supiera",
+"o": [
+"sabría",
+"supiera",
+"supo",
+"sabe"
+],
+"en": "If she knew the truth, she would not be so calm."
+},
+{
+"s": "Si no ___ tanto, podría correr una maratón.",
+"a": "fumara",
+"o": [
+"fumaría",
+"fuma",
+"fumó",
+"fumara"
+],
+"en": "If I did not smoke so much, I could run a marathon."
+},
+{
+"s": "Si mis padres ___ en otra ciudad, los extrañaría mucho.",
+"a": "vivieran",
+"o": [
+"viven",
+"vivirían",
+"vivieron",
+"vivieran"
+],
+"en": "If my parents lived in another city, I would miss them a lot."
+},
+{
+"s": "¿Qué harías si te ___ la lotería mañana?",
+"a": "tocara",
+"o": [
+"tocara",
+"tocará",
+"toca",
+"tocaría"
+],
+"en": "What would you do if you won the lottery tomorrow?"
+},
+{
+"s": "Yo ___ un viaje a Japón si tuviera vacaciones largas.",
+"a": "haría",
+"o": [
+"haría",
+"hago",
+"hiciera",
+"haré"
+],
+"en": "I would take a trip to Japan if I had long vacations."
 }
 ],
 "por-para-contrast": [
@@ -9804,6 +12807,83 @@
 "contra"
 ],
 "en": "I need the report by Friday."
+},
+{
+"s": "Llegué tarde al trabajo ___ el tráfico.",
+"a": "por",
+"o": [
+"a",
+"por",
+"para",
+"de"
+],
+"en": "I arrived late to work because of the traffic."
+},
+{
+"s": "Tengo que terminar la tarea ___ mañana a las ocho.",
+"a": "para",
+"o": [
+"en",
+"desde",
+"por",
+"para"
+],
+"en": "I have to finish the homework by eight tomorrow."
+},
+{
+"s": "Pagué veinte dólares ___ esta camisa.",
+"a": "por",
+"o": [
+"por",
+"de",
+"a",
+"para"
+],
+"en": "I paid twenty dollars for this shirt."
+},
+{
+"s": "Compré flores ___ mi vecina, que cumple años hoy.",
+"a": "para",
+"o": [
+"de",
+"con",
+"para",
+"por"
+],
+"en": "I bought flowers for my neighbor, whose birthday is today."
+},
+{
+"s": "Cancelaron el concierto ___ la lluvia.",
+"a": "por",
+"o": [
+"de",
+"sin",
+"para",
+"por"
+],
+"en": "They canceled the concert because of the rain."
+},
+{
+"s": "Cambié mi turno ___ el de Laura porque ella necesitaba la mañana libre.",
+"a": "por",
+"o": [
+"de",
+"por",
+"para",
+"con"
+],
+"en": "I swapped my shift for Laura's because she needed the morning off."
+},
+{
+"s": "Esta medicina es buena ___ la tos.",
+"a": "para",
+"o": [
+"a",
+"para",
+"de",
+"por"
+],
+"en": "This medicine is good for coughs."
 }
 ],
 "verb-preposition-pairs": [
@@ -9839,6 +12919,83 @@
 "a"
 ],
 "en": "They depend on their parents in order to study."
+},
+{
+"s": "Mi vecino se casó ___ una médica de Cali.",
+"a": "con",
+"o": [
+"a",
+"con",
+"en",
+"de"
+],
+"en": "My neighbor married a doctor from Cali."
+},
+{
+"s": "Hoy me olvidé ___ traer el almuerzo.",
+"a": "de",
+"o": [
+"a",
+"de",
+"con",
+"en"
+],
+"en": "Today I forgot to bring my lunch."
+},
+{
+"s": "Puedes contar ___ nosotros para la mudanza.",
+"a": "con",
+"o": [
+"de",
+"a",
+"con",
+"en"
+],
+"en": "You can count on us for the move."
+},
+{
+"s": "Aprendí ___ nadar cuando tenía cinco años.",
+"a": "a",
+"o": [
+"de",
+"con",
+"a",
+"en"
+],
+"en": "I learned to swim when I was five years old."
+},
+{
+"s": "Nos enamoramos ___ esa ciudad desde el primer día.",
+"a": "de",
+"o": [
+"con",
+"de",
+"por",
+"a"
+],
+"en": "We fell in love with that city from the first day."
+},
+{
+"s": "Ella insiste ___ pagar la cuenta.",
+"a": "en",
+"o": [
+"en",
+"con",
+"a",
+"de"
+],
+"en": "She insists on paying the bill."
+},
+{
+"s": "Tienes que asistir ___ la reunión del lunes.",
+"a": "a",
+"o": [
+"de",
+"con",
+"a",
+"en"
+],
+"en": "You have to attend Monday's meeting."
 }
 ],
 "aunque-indicative": [
@@ -9874,6 +13031,83 @@
 "ser"
 ],
 "en": "Although the exam was difficult, everyone passed."
+},
+{
+"s": "Aunque ya sabemos que el vuelo ___ retrasado, iremos temprano al aeropuerto.",
+"a": "está",
+"o": [
+"esté",
+"estuviera",
+"estaría",
+"está"
+],
+"en": "Although we already know the flight is delayed, we will go to the airport early."
+},
+{
+"s": "Aunque anoche ___ muy tarde, hoy me levanté temprano.",
+"a": "me acosté",
+"o": [
+"me acostara",
+"me acueste",
+"me acostaré",
+"me acosté"
+],
+"en": "Although I went to bed very late last night, I got up early today."
+},
+{
+"s": "Aunque mi hermano ___ vegetariano desde hace años, hoy comió pollo.",
+"a": "es",
+"o": [
+"fuera",
+"será",
+"sea",
+"es"
+],
+"en": "Although my brother has been a vegetarian for years, he ate chicken today."
+},
+{
+"s": "Aunque Rosa estudió toda la noche, no ___ el examen.",
+"a": "aprobó",
+"o": [
+"aprobara",
+"aprobará",
+"aprobó",
+"aprobaría"
+],
+"en": "Although Rosa studied all night, she did not pass the exam."
+},
+{
+"s": "Aunque, como sabes, mis vecinos ___ ruido todas las noches, nunca me quejo.",
+"a": "hacen",
+"o": [
+"harán",
+"hagan",
+"hacen",
+"hicieran"
+],
+"en": "Although, as you know, my neighbors make noise every night, I never complain."
+},
+{
+"s": "Aunque ella ya ___ cinco años en esta empresa, todavía no tiene vacaciones largas.",
+"a": "lleva",
+"o": [
+"lleva",
+"llevará",
+"llevara",
+"lleve"
+],
+"en": "Although she has already been at this company for five years, she still does not get long vacations."
+},
+{
+"s": "Aunque el médico me ___ reposo ayer, fui a trabajar.",
+"a": "recomendó",
+"o": [
+"recomendara",
+"recomendó",
+"recomiende",
+"recomendará"
+],
+"en": "Although the doctor recommended rest to me yesterday, I went to work."
 }
 ],
 "reported-simple": [
@@ -9909,6 +13143,83 @@
 "puedes"
 ],
 "en": "My friends said that they could not come to the party."
+},
+{
+"s": "Cuando la conocí, Elena me dijo que ___ en Quito, pero hoy vive aquí.",
+"a": "vivía",
+"o": [
+"vivía",
+"vive",
+"viva",
+"vivirá"
+],
+"en": "When I met her, Elena told me she lived in Quito, but today she lives here."
+},
+{
+"s": "El lunes mi jefe dijo que la reunión ___ el miércoles, pero ya la cambió.",
+"a": "era",
+"o": [
+"será",
+"es",
+"era",
+"sea"
+],
+"en": "On Monday my boss said the meeting was on Wednesday, but he has already changed it."
+},
+{
+"s": "Anoche Luis dijo que ___ muchísimo sueño y se fue a dormir.",
+"a": "tenía",
+"o": [
+"tiene",
+"tenga",
+"tendrá",
+"tenía"
+],
+"en": "Last night Luis said he was very sleepy and went to bed."
+},
+{
+"s": "Los vecinos dijeron que ___ a llamar a la policía, pero no lo hicieron.",
+"a": "iban",
+"o": [
+"van",
+"vayan",
+"iban",
+"irán"
+],
+"en": "The neighbors said they were going to call the police, but they did not."
+},
+{
+"s": "Ayer la doctora dijo que yo ___ descansar más.",
+"a": "debía",
+"o": [
+"deba",
+"debía",
+"deberé",
+"debes"
+],
+"en": "Yesterday the doctor said I had to rest more."
+},
+{
+"s": "Mis abuelos dijeron que ___ conocer Cartagena algún día, y por fin fueron.",
+"a": "querían",
+"o": [
+"querían",
+"querrán",
+"quieren",
+"quieran"
+],
+"en": "My grandparents said they wanted to visit Cartagena someday, and they finally went."
+},
+{
+"s": "Marcos me dijo que no ___ nada de la fiesta, pero sí sabía.",
+"a": "sabía",
+"o": [
+"sabrá",
+"sepa",
+"sabía",
+"sabe"
+],
+"en": "Marcos told me he knew nothing about the party, but he did know."
 }
 ],
 "indirect-questions": [
@@ -9944,6 +13255,83 @@
 "quién"
 ],
 "en": "Tell me what time the class starts."
+},
+{
+"s": "No recuerdo ___ puse las llaves.",
+"a": "dónde",
+"o": [
+"cuántos",
+"quién",
+"cuál",
+"dónde"
+],
+"en": "I do not remember where I put the keys."
+},
+{
+"s": "Mi jefe me preguntó ___ terminaría el informe.",
+"a": "cuándo",
+"o": [
+"cuántas",
+"cuándo",
+"cuál",
+"qué"
+],
+"en": "My boss asked me when I would finish the report."
+},
+{
+"s": "¿Sabes ___ cuesta este abrigo?",
+"a": "cuánto",
+"o": [
+"cuánto",
+"cuántos",
+"cuál",
+"cuánta"
+],
+"en": "Do you know how much this coat costs?"
+},
+{
+"s": "Quiero saber con ___ saliste anoche.",
+"a": "quién",
+"o": [
+"quién",
+"cuándo",
+"cuánto",
+"dónde"
+],
+"en": "I want to know who you went out with last night."
+},
+{
+"s": "Dime ___ prefieres, el té o el café.",
+"a": "cuál",
+"o": [
+"cuándo",
+"cuál",
+"dónde",
+"quién"
+],
+"en": "Tell me which you prefer, tea or coffee."
+},
+{
+"s": "No entiendo por ___ llegaron tan tarde.",
+"a": "qué",
+"o": [
+"cuánto",
+"qué",
+"cuál",
+"cuándo"
+],
+"en": "I do not understand why they arrived so late."
+},
+{
+"s": "Nadie sabe cuántos años ___ ahora mismo el abuelo de Ana.",
+"a": "tiene",
+"o": [
+"tenemos",
+"tienen",
+"tiene",
+"tengo"
+],
+"en": "Nobody knows how old Ana's grandfather is right now."
 }
 ],
 "tag-questions": [
@@ -9979,6 +13367,83 @@
 "cuál"
 ],
 "en": "There is no class tomorrow, right?"
+},
+{
+"s": "Vienes a la fiesta el sábado, ¿___?",
+"a": "verdad",
+"o": [
+"verdad",
+"cuál",
+"dónde",
+"quién"
+],
+"en": "You are coming to the party on Saturday, right?"
+},
+{
+"s": "Esta película es muy buena, ¿___?",
+"a": "no",
+"o": [
+"nunca",
+"quién",
+"no",
+"cuánto"
+],
+"en": "This movie is very good, isn't it?"
+},
+{
+"s": "Mañana no trabajas, ¿___?",
+"a": "verdad",
+"o": [
+"qué",
+"tampoco",
+"verdad",
+"cuál"
+],
+"en": "You are not working tomorrow, right?"
+},
+{
+"s": "Antes vivías en Bogotá, ¿___?",
+"a": "cierto",
+"o": [
+"quién",
+"nunca",
+"cuál",
+"cierto"
+],
+"en": "You used to live in Bogotá, right?"
+},
+{
+"s": "Hoy el jefe llegó tarde, ¿___?",
+"a": "no",
+"o": [
+"cuándo",
+"tampoco",
+"nadie",
+"no"
+],
+"en": "The boss arrived late today, didn't he?"
+},
+{
+"s": "Tu hermana estudia derecho, ¿___?",
+"a": "verdad",
+"o": [
+"nadie",
+"verdad",
+"cuánto",
+"dónde"
+],
+"en": "Your sister studies law, right?"
+},
+{
+"s": "Ya compraste los boletos, ¿___?",
+"a": "no",
+"o": [
+"cuándo",
+"dónde",
+"no",
+"nada"
+],
+"en": "You already bought the tickets, didn't you?"
 }
 ],
 "exclamations-que": [
@@ -10014,6 +13479,83 @@
 "Cuán"
 ],
 "en": "How much food you prepared for the party!"
+},
+{
+"s": "¡___ gente había en el concierto!",
+"a": "Cuánta",
+"o": [
+"Cuántos",
+"Cuánto",
+"Cuántas",
+"Cuánta"
+],
+"en": "How many people were at the concert!"
+},
+{
+"s": "¡___ bonita está tu casa nueva!",
+"a": "Qué",
+"o": [
+"Cuántas",
+"Cuánta",
+"Qué",
+"Cuánto"
+],
+"en": "How pretty your new house is!"
+},
+{
+"s": "¡___ problemas tuvimos con el internet hoy!",
+"a": "Cuántos",
+"o": [
+"Cuánta",
+"Cuánto",
+"Cuántas",
+"Cuántos"
+],
+"en": "How many problems we had with the internet today!"
+},
+{
+"s": "¡___ cansado estoy después de trabajar doce horas!",
+"a": "Qué",
+"o": [
+"Cuánta",
+"Qué",
+"Cuántos",
+"Cuánto"
+],
+"en": "How tired I am after working twelve hours!"
+},
+{
+"s": "¡___ cosas aprendiste en el viaje!",
+"a": "Cuántas",
+"o": [
+"Cuánto",
+"Cuánta",
+"Cuántos",
+"Cuántas"
+],
+"en": "How many things you learned on the trip!"
+},
+{
+"s": "¡___ tiempo perdimos esperando el autobús!",
+"a": "Cuánto",
+"o": [
+"Cuántos",
+"Cuánto",
+"Cuánta",
+"Cuántas"
+],
+"en": "How much time we wasted waiting for the bus!"
+},
+{
+"s": "¡___ rico huele el pan recién hecho!",
+"a": "Qué",
+"o": [
+"Cuánta",
+"Cuánto",
+"Cuántos",
+"Qué"
+],
+"en": "How good freshly baked bread smells!"
 }
 ],
 "diminutives": [
@@ -10049,6 +13591,83 @@
 "perritas"
 ],
 "en": "My brother has a very friendly little dog."
+},
+{
+"s": "¿Quieres un ___ de café con leche?",
+"a": "cafecito",
+"o": [
+"cafecito",
+"cafito",
+"cafetito",
+"cafeito"
+],
+"en": "Would you like a little coffee with milk?"
+},
+{
+"s": "Espérame un ___; ya casi termino.",
+"a": "ratito",
+"o": [
+"ratitos",
+"ratote",
+"ratita",
+"ratito"
+],
+"en": "Wait for me a little while; I am almost done."
+},
+{
+"s": "Mi abuela tiene un ___ lleno de flores en el patio.",
+"a": "jardincito",
+"o": [
+"jardinito",
+"jardines",
+"jardincito",
+"jardincita"
+],
+"en": "My grandmother has a little garden full of flowers in the patio."
+},
+{
+"s": "Tengo una gata muy ___ que duerme en mi cama.",
+"a": "chiquita",
+"o": [
+"chiquito",
+"chiquitos",
+"chiquitas",
+"chiquita"
+],
+"en": "I have a very tiny cat that sleeps on my bed."
+},
+{
+"s": "Voy a la tienda a comprar unos ___ para el desayuno.",
+"a": "panecitos",
+"o": [
+"paneitos",
+"panecito",
+"panecitas",
+"panecitos"
+],
+"en": "I am going to the store to buy some little rolls for breakfast."
+},
+{
+"s": "Mi hijo se llama Pablo, pero todos le dicen ___.",
+"a": "Pablito",
+"o": [
+"Pablecito",
+"Pablita",
+"Pablito",
+"Pableito"
+],
+"en": "My son is named Pablo, but everyone calls him Pablito."
+},
+{
+"s": "Vivo en un pueblo ___ con calles empedradas.",
+"a": "pequeñito",
+"o": [
+"pequeñitos",
+"pequeñitas",
+"pequeñito",
+"pequeñita"
+],
+"en": "I live in a tiny town with cobblestone streets."
 }
 ],
 "years-dates-long": [
@@ -10084,6 +13703,83 @@
 "primeros"
 ],
 "en": "Today is the first of January."
+},
+{
+"s": "Mi abuela nació en mil novecientos cuarenta ___ dos.",
+"a": "y",
+"o": [
+"de",
+"a",
+"y",
+"con"
+],
+"en": "My grandmother was born in nineteen forty-two."
+},
+{
+"s": "Mi hijo nació en el año dos ___ veinte.",
+"a": "mil",
+"o": [
+"cien",
+"mil",
+"mi",
+"miles"
+],
+"en": "My son was born in the year two thousand twenty."
+},
+{
+"s": "Terminé la universidad en el año dos mil ___.",
+"a": "ocho",
+"o": [
+"ocho",
+"el ocho",
+"octavo",
+"y ocho"
+],
+"en": "I finished university in the year two thousand eight."
+},
+{
+"s": "Mañana es ___ de mayo, el Día del Trabajo.",
+"a": "el primero",
+"o": [
+"la primera",
+"el primer",
+"el primeros",
+"el primero"
+],
+"en": "Tomorrow is the first of May, Labor Day."
+},
+{
+"s": "Estamos en dos mil veintiséis; el año pasado fue dos mil ___.",
+"a": "veinticinco",
+"o": [
+"veintisiete",
+"veinticinco",
+"veintiséis",
+"veinticuatro"
+],
+"en": "We are in two thousand twenty-six; last year was two thousand twenty-five."
+},
+{
+"s": "Mi hijo nació el ocho de agosto ___ dos mil quince.",
+"a": "de",
+"o": [
+"a",
+"por",
+"de",
+"en"
+],
+"en": "My son was born on the eighth of August, two thousand fifteen."
+},
+{
+"s": "Hoy es nueve de noviembre; en tres días será el ___ de noviembre.",
+"a": "doce",
+"o": [
+"doce",
+"diez",
+"once",
+"trece"
+],
+"en": "Today is the ninth of November; in three days it will be the twelfth of November."
 }
 ],
 "future-perfect": [
