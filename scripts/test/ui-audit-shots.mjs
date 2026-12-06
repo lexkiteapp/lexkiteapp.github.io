@@ -89,6 +89,8 @@ for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['light', 'dark
     metrics.push({ vn, scheme, route: 'welcome step ' + i, f, ...mm, covered: [...(mm.covered || []), ...cov.filter(c => !SKIP_RE.test(c)).map(t => ({ el: 'đáy trang', text: String(t).slice(0, 40), by: 'nút dính' }))].slice(0, 6), errs: [] });
     if ((await page.$('#go')) || !(await page.$('#obNext'))) break; await page.click('#obNext').catch(() => {}); await page.waitForTimeout(200);
   }
+  // bước trình độ: người thật chọn 1 mức (chưa chọn = nút chính là bài kiểm tra đầu vào, không vào Bài 1) → chọn mức đầu rồi mới bấm #go; ghi nhãn nút trước/sau
+  { const f0 = `${OUT}/shots/${vn}-${scheme}-welcome_level_before.jpg`; const g0 = await page.$('#go'); if (g0) { const lbl = ((await g0.innerText().catch(() => '')) || '').trim(); fs.appendFileSync(`${OUT}/first-lesson.txt`, `${vn} ${scheme} nút #go khi chưa chọn mức: "${lbl}"\n`); await page.locator('#view').getByText(/^A1/).first().click({ timeout: 2000 }).catch(() => {}); await page.waitForTimeout(300); const lbl2 = ((await (await page.$('#go'))?.innerText().catch(() => '')) || '').trim(); fs.appendFileSync(`${OUT}/first-lesson.txt`, `${vn} ${scheme} nút #go sau khi chọn mức: "${lbl2}"\n`); } }
   const go = await page.$('#go'); if (go) { await go.click().catch(() => {}); await page.waitForTimeout(1800); }
   // Đi bài đầu: chụp câu đầu + từng bước tới màn thưởng (tối đa 14 ảnh, không chấm, lỗi không làm hỏng lần chụp). Đếm chạm ghi ở first-lesson.txt
   if (go) try {
