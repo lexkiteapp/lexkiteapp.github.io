@@ -43,7 +43,7 @@ quiz: [
   }
 ]
 ---
-Một **IELTS opinion essay** chỉ hỏi bạn một điều: bạn đồng ý hay không với một nhận định, và bạn bảo vệ quan điểm đó tốt đến đâu. Đề thường kết thúc bằng *To what extent do you agree or disagree?* hoặc *Do you agree or disagree?*. Không có đáp án đúng tuyệt đối. Giám khảo thưởng cho lập trường rõ ràng, ý được giải thích và có dẫn chứng, cùng bài viết bám sát lập trường ấy từ câu đầu đến câu cuối. Bài này chỉ ra ba cách trả lời, một bài mẫu có chú thích, và những lỗi làm mờ lập luận của một bài vốn khá tốt.
+Một **IELTS opinion essay** chỉ hỏi bạn một điều: bạn đồng ý hay không với một nhận định, và bạn bảo vệ quan điểm đó tốt đến đâu. Đề thường kết thúc bằng *To what extent do you agree or disagree?* hoặc *Do you agree or disagree?*. Không có đáp án đúng tuyệt đối. Giám khảo thưởng cho lập trường rõ ràng, ý được giải thích và có dẫn chứng, cùng bài viết bám sát lập trường ấy từ câu đầu đến câu cuối. Bài này chỉ ra ba cách trả lời, một bài mẫu có chú thích, và những lỗi làm mờ lập luận của một bài vốn khá tốt. Dạng bài khác có hướng dẫn riêng: [discuss both views](/vi/blog/ielts-writing-task-2-dang-discuss-both-views/).
 
 (IELTS là nhãn hiệu của chủ sở hữu tương ứng. Lexkite là ứng dụng độc lập; đề bài và bài mẫu trong trang này do chúng tôi tự viết, chưa được giám khảo chấm.)
 

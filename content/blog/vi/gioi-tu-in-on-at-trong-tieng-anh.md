@@ -44,7 +44,7 @@ quiz: [
 ]
 publishAt: 2027-03-17T19:19:00+07:00
 ---
-Ba **giới từ in on at** xuất hiện trong gần như mọi câu tiếng Anh nói về thời gian và nơi chốn, và cũng là ba từ người Việt dùng sai nhiều nhất trong bài thi TOEIC Part 5 lẫn khi giao tiếp. Quy tắc cốt lõi chỉ có một: **in cho khoảng lớn, on cho bề mặt hoặc ngày, at cho điểm**. Phần khó nằm ở các trường hợp đặc biệt và ở thói quen dịch từ "trong, trên, ở" của tiếng Việt. Bài này giải thích cả hai, kèm bài tập tự kiểm tra.
+Ba **giới từ in on at** xuất hiện trong gần như mọi câu tiếng Anh nói về thời gian và nơi chốn, và cũng là ba từ người Việt dùng sai nhiều nhất trong bài thi TOEIC Part 5 lẫn khi giao tiếp. Quy tắc cốt lõi chỉ có một: **in cho khoảng lớn, on cho bề mặt hoặc ngày, at cho điểm**. Phần khó nằm ở các trường hợp đặc biệt và ở thói quen dịch từ "trong, trên, ở" của tiếng Việt. Bài này giải thích cả hai, kèm bài tập tự kiểm tra. Quy tắc so sánh đầy đủ nằm ở bài [so sánh hơn và so sánh nhất](/vi/blog/so-sanh-hon-va-so-sanh-nhat-trong-tieng-anh/).
 
 ## Quy tắc tam giác ngược: từ lớn đến nhỏ
 
