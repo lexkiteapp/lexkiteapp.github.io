@@ -73,7 +73,7 @@ for (const r of rows) { const res = { surface: r.s, page: r.page, fails: [], inf
     const p = await ctx.newPage(), errs = []; p.on('pageerror', e => errs.push(String(e.message || e).slice(0, 120)));
     await p.goto('file://' + path.resolve(f), { waitUntil: 'networkidle', timeout: 60000 }).catch(e => errs.push('load: ' + e.message.slice(0, 80)));
     await p.addStyleTag({ content: STILL }); await p.evaluate(() => document.fonts && document.fonts.ready); await p.waitForTimeout(300);
-    const png = path.join(OUT, 'png', `${r.s}-${r.page}-${m}.png`); await p.screenshot({ path: png, fullPage: true });
+    const png = path.join(OUT, 'png', `${r.s}-${r.page.replace(/\//g, '-')}-${m}.png`); await p.screenshot({ path: png, fullPage: true });
     const boxes = await p.evaluate(textBoxes), txt = await p.evaluate(() => document.body.innerText);
     words[m] = (txt.match(/\S+/g) || []).length;
     const miss = contrastMiss(png, boxes), br = brightShare(png);
