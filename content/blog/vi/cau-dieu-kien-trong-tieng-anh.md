@@ -64,7 +64,7 @@ Loại 1 dùng để nói về một tình huống có thật hoặc rất có t
 
 ### 3. Câu điều kiện loại 2 (Second Conditional): Giả định trái ngược với hiện tại
 
-Loại 2 dùng để giả định một điều không có thật hoặc không thể xảy ra ở hiện tại hay tương lai. Đây là cách người bản xứ biểu đạt ước muốn hoặc lời khuyên giả định.
+Loại 2 dùng để giả định một điều không có thật hoặc không thể xảy ra ở hiện tại hay tương lai. Đây là cách người bản xứ biểu đạt ước muốn hoặc lời khuyên giả định. Để diễn đạt điều ước và sự tiếc nuối, anh/chị xem thêm [cấu trúc wish và if only](/vi/blog/cau-uoc-wish-va-if-only/) với các quy tắc lùi thì tương ứng.
 
 - **Công thức:** `If + S + V-ed / V2 (quá khứ đơn), S + would / could / might + V-nguyên thể`
 - **Quy tắc to be:** Trong văn phong trang trọng hoặc bài thi học thuật, động từ *to be* trong mệnh đề *If* thường được chia là *were* cho mọi ngôi (I, he, she, it).

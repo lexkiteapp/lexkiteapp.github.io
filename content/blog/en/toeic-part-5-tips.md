@@ -50,7 +50,7 @@ publishAt: 2026-12-03T20:03:00+05:30
 
 ## TOEIC Part 5 in the Reading section
 
-The Reading section has 100 questions in 75 minutes: Part 5 (30 incomplete sentences), Part 6 (16 text-completion items) and Part 7 (54 reading comprehension questions). Our [TOEIC test format guide](/en/blog/toeic-test-format/) explains every part in detail. Many Part 5 items hinge on noun type, so our [guide to countable and uncountable nouns](/en/blog/countable-and-uncountable-nouns/) helps you pick the correct quantifier quickly.
+The Reading section has 100 questions in 75 minutes: Part 5 (30 incomplete sentences), Part 6 (16 text-completion items) and Part 7 (54 reading comprehension questions). Our [TOEIC test format guide](/en/blog/toeic-test-format/) explains every part in detail. Many Part 5 items hinge on noun type, so our [guide to countable and uncountable nouns](/en/blog/countable-and-uncountable-nouns/) helps you pick the correct quantifier quickly. Once the grammar is under control, build the business vocabulary Part 5 tests with our [TOEIC vocabulary by topic](/en/blog/toeic-vocabulary-by-topic/) word lists.
 
 Related reading: [the TOEIC self-study roadmap](/en/blog/toeic-self-study-roadmap-guide/).
 
