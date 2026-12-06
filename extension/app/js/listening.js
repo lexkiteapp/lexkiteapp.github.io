@@ -61,14 +61,14 @@
     // làm cả chuỗi dừng im lặng. Giữ tham chiếu utterance + đồng hồ canh mỗi câu: quá hạn → câu kế (mp3 chưa phát được → giọng máy cho câu đó).
     const utts = [], WD_START = 8000, WD_STALL = 6000;
     const rate = () => opts.rate ? opts.rate() : (state.settings.listenRate || 0.95);
-    const stopNow = () => { seq++; clearTimeout(timer); clearTimeout(wd); utts.length = 0; if ('speechSynthesis' in window) speechSynthesis.cancel(); if (el) { el.onended = el.onerror = el.onpause = el.ontimeupdate = null; el.pause(); el = null; } };
+    const stopNow = () => { seq++; clearTimeout(timer); clearTimeout(wd); clearTimeout(hearT); utts.length = 0; if ('speechSynthesis' in window) speechSynthesis.cancel(); if (el) { el.onended = el.onerror = el.onpause = el.ontimeupdate = null; el.pause(); el = null; } };
     const hqKey = l => { if (!kv || !hqOn()) return null; const k = KVoice.lineKey(l.say ? kv._narrator : (kv[l.s] || kv._narrator), l.say || l.t); return LISTEN_AUDIO.has(k) ? k : null; };
     // iOS chặn play() (chưa có cú chạm): dừng tại câu này, giữ vị trí, báo trang hiện ▶ "Chạm để nghe" – không ghi "Đang phát" khi im lặng
-    let heard = false; const sound = () => { if (!heard) { heard = true; opts.onSound && opts.onSound(); } }; // lần đầu THẬT có tiếng (playing/onstart)
+    let heard = false, hearT = 0; const sound = () => { if (!heard) { heard = true; clearTimeout(hearT); opts.onSound && opts.onSound(); } }; // lần đầu THẬT có tiếng (playing/onstart)
     const blockedAt = () => { playing = false; if (window.LKAudio && LKAudio.blocked) LKAudio.blocked('listening'); opts.onState && opts.onState(false); if (opts.onBlocked) opts.onBlocked(); else toast(t('Chạm ▶ để nghe')); };
     function step(my) {
       if (my !== seq) return;
-      if (pos >= q.length) { playing = false; opts.onLine && opts.onLine(-1); opts.onEnd && opts.onEnd(); return; }
+      if (pos >= q.length) { playing = false; opts.onLine && opts.onLine(-1); if (!heard && opts.onStall) { opts.onState && opts.onState(false); opts.onStall(); return; } opts.onEnd && opts.onEnd(); return; }
       const l = q[pos];
       opts.onLine && opts.onLine(l.i);
       let done = false; const next = () => { if (my !== seq || done) return; done = true; clearTimeout(wd); pos++; step(my); };
@@ -76,25 +76,38 @@
       if (l.say && opts.skipNarrator) { next(); return; }
       const key = hqKey(l);
       if (key) {
-        el = window.LKAudio && LKAudio.el ? LKAudio.el() : new Audio(); el.src = aUrl(key); el.preservesPitch = true; el.playbackRate = l.say ? 1 : Math.min(1.3, Math.max(0.6, rate() / 0.95)); // phần tử đã mồi trong cú chạm đầu: iOS cho phát câu kế sau setTimeout
-        const me = el, url = el.src; let ok = false;
+        // Gốc CDN hỏng/kẹt (vd. WebKit + máy chủ không trả 206 cho Range → <audio> đứng im, không có error) → thử gốc kế TRƯỚC khi lùi về giọng máy
+        const urls = window.audioUrls ? audioUrls(key) : [aUrl(key)]; let bi = 0, url = '';
+        el = window.LKAudio && LKAudio.el ? LKAudio.el() : new Audio(); el.preservesPitch = true; el.playbackRate = l.say ? 1 : Math.min(1.3, Math.max(0.6, rate() / 0.95)); // phần tử đã mồi trong cú chạm đầu: iOS cho phát câu kế sau setTimeout
+        const me = el; let ok = false;
         const mine = () => my === seq && el === me && (me.currentSrc || me.src || '').endsWith(url.replace(/^https?:\/\/[^/]+/, ''));
-        // đồng hồ canh: chưa phát sau 8 s → giọng máy cho câu này; đang phát mà đứng yên 6 s → câu kế. Phần tử đã bị trang khác lấy → coi như tạm dừng.
+        // đồng hồ canh: chưa phát sau 3,5 s (gốc cuối: 8 s) → gốc kế / giọng máy cho câu này; đang phát mà đứng yên 6 s → câu kế. Phần tử đã bị trang khác lấy → coi như tạm dừng.
         const arm = ms => { clearTimeout(wd); wd = setTimeout(() => {
           if (my !== seq || el !== me) return;
           if (!mine()) { el = null; playing = false; seq++; opts.onState && opts.onState(false); return; }
+          if (!ok && badBase('stall')) return;
           me.onended = me.onerror = me.onpause = me.ontimeupdate = me.onplaying = null; try { me.pause(); } catch (e) { /* bỏ qua */ } el = null;
           if (window.LKAudio && LKAudio.note) LKAudio.note('listen-wd', ok ? 'stall' : 'start');
           if (ok) next(); else { audioDown++; ttsLine(); }
         }, ms); };
-        arm(WD_START);
-        el.onplaying = () => { ok = true; audioDown = 0; sound(); arm(WD_STALL); };
-        el.ontimeupdate = () => { if (ok && el === me) arm(WD_STALL); };
-        el.onpause = () => { if (me.ended || !mine() || !ok) return; clearTimeout(wd); playing = false; seq++; el = null; opts.onState && opts.onState(false); }; // dừng từ ngoài (phím media, giọng khác) → hiện ▶, giữ vị trí
-        el.onended = () => { if (el === me) { clearTimeout(wd); timer = setTimeout(next, l.say ? 600 : 280); } };
-        el.onerror = () => { if (el !== me) return; clearTimeout(wd); el = null; if (!ok) { audioDown++; window.audioFail && window.audioFail(); } ttsLine(); };
-        let pr; try { pr = el.play(); } catch (e) { pr = Promise.reject(e); }
-        if (pr && pr.catch) pr.catch(err => { if (el !== me || ok) return; clearTimeout(wd); el = null; if (err && err.name === 'NotAllowedError') return blockedAt(); ttsLine(); });
+        const badBase = why => { // gốc hiện tại không phát được → đánh dấu hỏng (2 lần = tụt gốc cho các câu sau) và thử gốc kế trên cùng phần tử
+          if (bi + 1 >= urls.length) return false;
+          if (window.audioFail) { audioFail(); audioFail(); }
+          if (window.LKAudio && LKAudio.note) LKAudio.note('cdn', 'listen-' + why + ' ' + urls[bi]);
+          bi++; begin(); return true;
+        };
+        const begin = () => {
+          url = urls[bi]; me.onplaying = me.onerror = null; try { me.pause(); } catch (e) { /* bỏ qua */ }
+          me.src = url; arm(bi + 1 < urls.length ? 3500 : WD_START);
+          me.onplaying = () => { ok = true; audioDown = 0; sound(); arm(WD_STALL); };
+          me.ontimeupdate = () => { if (ok && el === me) arm(WD_STALL); };
+          me.onpause = () => { if (me.ended || !mine() || !ok) return; clearTimeout(wd); playing = false; seq++; el = null; opts.onState && opts.onState(false); }; // dừng từ ngoài (phím media, giọng khác) → hiện ▶, giữ vị trí
+          me.onended = () => { if (el === me) { clearTimeout(wd); timer = setTimeout(next, l.say ? 600 : 280); } };
+          me.onerror = () => { if (el !== me || ok) return; if (badBase('error')) return; clearTimeout(wd); el = null; audioDown++; window.audioFail && window.audioFail(); ttsLine(); };
+          let pr; try { pr = me.play(); } catch (e) { pr = Promise.reject(e); }
+          if (pr && pr.catch) pr.catch(err => { if (el !== me || ok || !mine()) return; if (err && err.name === 'AbortError') return; if (err && err.name === 'NotAllowedError') { clearTimeout(wd); el = null; return blockedAt(); } if (badBase('reject')) return; clearTimeout(wd); el = null; ttsLine(); });
+        };
+        begin();
         // tải trước câu kế tiếp → không bị khựng giữa các câu
         const nx = q.slice(pos + 1).find(x => x.t || x.say), nk = nx && hqKey(nx); if (nk) { const pre = new Audio(); pre.preload = 'auto'; pre.src = aUrl(nk); }
         return;
@@ -117,7 +130,7 @@
       }
     }
     return {
-      play(from) { if (!('speechSynthesis' in window) && !(window.LISTEN_AUDIO && LISTEN_AUDIO.size)) { toast(t('Trình duyệt không hỗ trợ đọc giọng nói – hãy dùng Chrome/Edge/Safari')); return; } stopNow(); if (from != null) pos = Math.max(0, q.findIndex(x => x.i === from)); playing = true; opts.onState && opts.onState(true); step(seq); },
+      play(from) { if (!('speechSynthesis' in window) && !(window.LISTEN_AUDIO && LISTEN_AUDIO.size)) { toast(t('Trình duyệt không hỗ trợ đọc giọng nói – hãy dùng Chrome/Edge/Safari')); return; } stopNow(); if (from != null) pos = Math.max(0, q.findIndex(x => x.i === from)); playing = true; heard = false; hearT = opts.onStall ? setTimeout(() => { if (!heard && playing) { stopNow(); playing = false; opts.onState && opts.onState(false); opts.onStall(); } }, 15000) : 0; opts.onState && opts.onState(true); step(seq); },
       pause() { stopNow(); playing = false; opts.onState && opts.onState(false); },
       stop() { stopNow(); playing = false; pos = 0; opts.onState && opts.onState(false); },
       back() { const was = playing; stopNow(); let k = pos - 1; while (k > 0 && (q[k].pause != null || q[k].say)) k--; pos = Math.max(0, k); if (was) { playing = true; step(seq); } else opts.onLine && opts.onLine(q[pos].i); },
@@ -240,6 +253,13 @@
         const el = $(`.tl[data-line="${i}"]`, trans);
         if (el) { el.classList.add('now'); if (!trans.classList.contains('blur')) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
         const l = p.script[i]; $('#lNow').innerHTML = !l ? '' : l.pause != null ? '… (' + esc(t('khoảng lặng')) + ')' : l.say ? UI.glyph('🎙') + ' ' + esc(t('Lời dẫn')) : UI.glyph('🗣') + ' ' + esc(((p.speakers[l.s] || {}).name || l.s));
+      },
+      onSound: () => { const r = $('#lRetry'); if (r) $('#lNow').textContent = ''; },
+      // 15 s mà chưa có tiếng nào (gốc CDN hỏng, giọng máy không có, công tắc im lặng…) → báo rõ + nút thử lại, không để nút "Tạm dừng" im lặng mãi
+      onStall: () => {
+        const at = player.pos < p.script.length ? player.pos : 0; if (exam && plays) plays--; $('#lPlay').disabled = false; $('#lPlay').textContent = '▶ ' + t('Nghe');
+        $('#lNow').innerHTML = `<span role="alert">${esc(t('Không phát được âm thanh – bấm 🔊 thử lại'))}</span> <button class="btn sm primary" id="lRetry">↻ ${esc(t('Thử lại'))}</button>`;
+        $('#lRetry').onclick = () => { $('#lNow').textContent = ''; plays++; player.play(exam ? 0 : at); if (exam) { $('#lPlay').disabled = true; $('#lPlay').textContent = '🔊 ' + t('Đang phát…'); } };
       },
       onState: on => { $('#lPlay').textContent = on ? '⏸ ' + t('Tạm dừng') : (plays ? '▶ ' + t('Nghe tiếp') : '▶ ' + t('Nghe')); },
       onEnd: () => { $('#lPlay').textContent = exam ? '✓ ' + t('Đã nghe xong') : '↺ ' + t('Nghe lại từ đầu'); if (exam) $('#lPlay').disabled = true; else player.stop(); $('#lNow').textContent = exam && !submitted ? t('Hết bài nghe – kiểm tra lại đáp án rồi nộp bài.') : ''; },
