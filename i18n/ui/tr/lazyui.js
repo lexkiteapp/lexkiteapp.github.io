@@ -130,6 +130,7 @@
 "Chi tiêu công (nghệ thuật, thể thao)":"Kamu harcamaları (sanat, spor)",
 "Chia bài thành <b>3–4 đoạn</b> rõ ràng (mở bài, tổng quan, 2 thân bài).":"Yanıtınızı <b>3-4 net paragraf</b> (giriş, genel bakış, 2 ana paragraf) halinde düzenleyin.",
 "Chia đoạn rõ: lời chào – mục đích – 3 ý – kết thư (ít nhất 4 đoạn).":"Açık paragraflar: selamlama – amaç – 3 puan – kapanış (en az 4 paragraf).",
+"Cho phép Meta (Facebook) biết bạn đã mở Lexkite, đăng ký hoặc xong bài đầu tiên để đo hiệu quả quảng cáo của chúng tôi. Không gửi email, tên hay nội dung học. Mặc định tắt; tắt bất cứ lúc nào.":"Meta’nın (Facebook) Lexkite’ı açtığınızı, kaydolduğunuzu veya ilk dersinizi bitirdiğinizi bilmesine izin verir; böylece reklamlarımızı ölçebiliriz. E-posta, ad veya çalışma içeriği gönderilmez. Varsayılan olarak kapalı; istediğiniz zaman kapatın.",
 "Cho phép thông báo":"Bildirimlere izin ver",
 "Cho phép tải bằng dữ liệu di động":"Mobil veriyle indirmeye izin ver",
 "Chrome đang tải AI trên máy lần đầu ({pct}%) – chỉ tải một lần…":"Chrome, cihazdaki yapay zekayı (%{pct}) indiriyor – tek seferlik indirme…",
@@ -929,6 +930,7 @@
 "Điểm mục tiêu":"Hedef puan",
 "Điểm {exam} từ {a} đến {b}":"{exam} puanları {a} ile {b} arasında değişir",
 "Đo nói + viết (12 phút)":"Konuşma + yazma testi (12 dk)",
+"Đo quảng cáo Facebook (Meta)":"Facebook reklamlarını ölç (Meta)",
 "Đo quảng cáo cài app (Meta)":"Uygulama yükleme reklamı ölçümü (Meta)",
 "Đoạn {p}":"Paragraf {p}",
 "Đàm phán lương":"Maaş pazarlığı",
@@ -1024,7 +1026,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Akademik kelime yoğunluğuna, sıralamalara, bağlantılı kelimelere, sözcük çeşitliliğine ve tekrara dayalı otomatik tahmin; yalnızca referans amaçlıdır, sınav yapan kişinin yerine geçmez.",
 "Ủng hộ":"Lehte",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"\"Tekrar\" = hatırlayamadınız → kart öğrenme adımına (1 dakika) geri döner ve kararlılığı düşer. “Zor” = çaba harcayarak hatırladınız → aralık sadece biraz uzuyor. Dürüstçe cevap verin – FSRS bunu sizin için en iyi programı oluşturmak için kullanır.",
-"Đo quảng cáo Facebook (Meta)":"Facebook reklamlarını ölç (Meta)",
-"Cho phép Meta (Facebook) biết bạn đã mở Lexkite, đăng ký hoặc xong bài đầu tiên để đo hiệu quả quảng cáo của chúng tôi. Không gửi email, tên hay nội dung học. Mặc định tắt; tắt bất cứ lúc nào.":"Meta’nın (Facebook) Lexkite’ı açtığınızı, kaydolduğunuzu veya ilk dersinizi bitirdiğinizi bilmesine izin verir; böylece reklamlarımızı ölçebiliriz. E-posta, ad veya çalışma içeriği gönderilmez. Varsayılan olarak kapalı; istediğiniz zaman kapatın.",
 });
 })(typeof self !== 'undefined' ? self : this);

@@ -55,6 +55,6 @@ for (const [name, ls, extra] of [['chưa chọn', { 'lk.cfg': CFG }, {}], ['tắ
 ok(WEB_EVENTS.every(x => /^[A-Za-z]+$/.test(x)), 'tên sự kiện chuẩn');
 const hd = rd('web/_headers'); ok(/script-src[^;]*connect\.facebook\.net/.test(hd) && /connect-src[^;]*www\.facebook\.com/.test(hd), 'CSP cho phép connect.facebook.net (script) + www.facebook.com (connect)');
 for (const l of ['en', 'vi']) { const pv = rd(`content/legal/${l}/privacy.html`); ok(/Meta Pixel/.test(pv) && /_fbp/.test(pv) && /Do Not Track/i.test(pv), `privacy ${l}: khai báo Meta Pixel, cookie _fbp, DNT/GPC`); ok(/IP/.test(pv.slice(pv.indexOf('Meta Pixel'))), `privacy ${l}: mục web nêu rõ gửi IP/user-agent cho Meta`); }
-ok(rd('web/app/index.html').includes('js/meta-pixel.js') && !/fbq|facebook/.test(rd('web/app/index.html').replace(/js\/meta-pixel\.js/, '')), 'app nạp loader lười, không nhúng mã Meta nội tuyến');
+ok(rd('web/js/ads.js').includes('js/meta-pixel.js') && !rd('web/app/index.html').includes('meta-pixel') && !/fbq|facebook/.test(rd('web/app/index.html')), 'app nạp meta-pixel.js lười từ ads.js (ngoài khung), không nhúng mã Meta trong index.html');
 console.log(fails ? `✗ meta-web: ${fails} lỗi / ${n}` : `✓ meta-web: ${n} kiểm tra đạt (đồng ý mới nạp, dedup event_id, không PII, URL sạch, CSP, chính sách)`);
 process.exit(fails ? 1 : 0);
