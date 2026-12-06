@@ -46,9 +46,12 @@ Nguồn số: `node scripts/content-score.mjs` (trục `parity:<tl>`) + đếm `
 | Đề thi (DELE·SIELE / DELF·DALF / Celpe-Bras) | ~7.000 câu, 5 cấp Cambridge | 192 | 192 | 192 | 12 đề/ngôn ngữ; chuẩn thật ≥ 6 đề/cấp × 4 kỹ năng |
 | Nghe · Đọc · Viết · Nói | 80 bộ nghe · 728 bài đọc · 418 bài viết · nói | chỉ điền từ + nghe 6 | như es | như es | chưa có bài đọc, bài viết có chấm, bài nói |
 | Lộ trình ngày | 398 ngày | 230 | 233 | 170 (mở bằng cờ `pt_course`, tắt) | pt chưa live |
+| Khung can-do `lo` mỗi điểm + LKF/inventory theo `tl` (lkf-check xanh) | có | chưa đủ | chưa đủ | chưa đủ | đo bằng lkf-check; chuẩn giáo trình mới 6/12 |
+| Bài ngữ pháp đủ 6 phần (giải thích ≥400 ký tự · công thức · ≥2 lỗi hay gặp · ≥2 ví dụ · "vì sao sai" từng phương án nhiễu · ≥8 bài, 7 dạng) | 9 bước, 7 dạng | 1 đoạn, 2–3 dạng | như es | như es | 0/230 mỗi ngôn ngữ; thêm tiêu chí vào `learnability.mjs` trục `parity:<tl>` |
+| Mở bài bằng mục tiêu can-do + bài sản sinh tự đánh giá + bài ôn cuối có ngưỡng đạt/chưa đạt ghi vào SRS | có | chưa | chưa | chưa | cần P5/P6 |
 | Điểm trục `parity` | – | 41,9 | 46,4 | 40,0 | |
 
-Thứ tự lấp (tác động ÷ công, mỗi lô một PR, nối liên tục): ① bài tập ngữ pháp 3→10/điểm (es A2→C2, rồi fr, pt; mỗi lô ~250–300 câu, 3 Sonnet viết + 2 Opus giải mù, LanguageTool CI) ② pt C1/C2 điểm ngữ pháp ③ giải thích sâu 230 điểm/ngôn ngữ ④ từ C1 (+1.950) ⑤ câu ví dụ dịch ⑥ truyện ⑦ đề thi 2→6 đề/cấp + bài đọc/viết/nói ⑧ cuộc gọi C2, phát âm. UI/UX đổi → ảnh trước/sau xin duyệt trước.
+Thứ tự lấp (tác động ÷ công, mỗi lô một PR, nối liên tục): ⓪ chuẩn giáo trình mới (6/12): `lo` + LKF + inventory theo `tl`, rồi bài đủ 6 phần/≥8 dạng + tiêu chí `learnability.mjs` (làm cùng ③, nền cho mọi lô sau; không chép EVP/EGP/Goethe/DELE, không ship dữ liệu SA/NC) ① bài tập ngữ pháp 3→10/điểm (es A2→C2, rồi fr, pt; mỗi lô ~250–300 câu, 3 Sonnet viết + 2 Opus giải mù, LanguageTool CI) ② pt C1/C2 điểm ngữ pháp ③ giải thích sâu 230 điểm/ngôn ngữ ④ từ C1 (+1.950) ⑤ câu ví dụ dịch ⑥ truyện ⑦ đề thi 2→6 đề/cấp + bài đọc/viết/nói ⑧ cuộc gọi C2, phát âm. UI/UX đổi → ảnh trước/sau xin duyệt trước.
 
 ## 2. Học ý tưởng từ Duolingo (nguồn công khai, không chép nội dung, hình hay thương hiệu)
 
