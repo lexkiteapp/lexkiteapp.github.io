@@ -36,7 +36,7 @@ quiz: [
 ---
 Các cặp từ dễ nhầm lẫn trong tiếng Anh thường rơi vào bốn nhóm: viết gần giống nhau (*affect/effect*), cùng gốc nhưng khác hậu tố (*economic/economical*), khác nhau về ngữ pháp (*rise/raise*, *say/tell*), và cùng một nghĩa tiếng Việt nhưng khác cách dùng (*alone/lonely*). Biết cặp từ thuộc nhóm nào, bạn sẽ biết cần chú ý vào đâu: chính tả, sắc thái, cấu trúc câu hay ngữ cảnh.
 
-Bài này gom hơn 30 cặp phổ biến nhất với người học Việt, mỗi cặp có một mẹo ngắn và câu ví dụ tự đặt. Đừng cố học hết trong một buổi; chọn những cặp bạn từng sai, rồi quay lại khi gặp nhóm khác.
+Bài này gom hơn 30 cặp phổ biến nhất với người học Việt, mỗi cặp có một mẹo ngắn và câu ví dụ tự đặt. Đừng cố học hết trong một buổi; chọn những cặp bạn từng sai, rồi quay lại khi gặp nhóm khác. Nếu anh/chị còn lẫn lộn các động từ nói, bài [say, tell, speak, talk khác nhau thế nào](/vi/blog/say-tell-speak-talk-khac-nhau-the-nao/) giải thích từng mẫu câu.
 
 ## Vì sao có các cặp từ dễ nhầm lẫn trong tiếng Anh
 
