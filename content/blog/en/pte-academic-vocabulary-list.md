@@ -44,7 +44,7 @@ quiz: [
   }
 ]
 ---
-Good **PTE Academic vocabulary** is not a stack of rare words. It is a few hundred academic words you can read fast, pronounce clearly, spell correctly and combine with the right partners. PTE Academic is scored on a 10–90 scale linked to the Global Scale of English, and many of its tasks mix skills, so one weak word can cost you in reading, writing and speaking at the same time. This guide shows which words to learn first, how each task type rewards them, and how to practise so the words come out correctly under time pressure.
+Good **PTE Academic vocabulary** is not a stack of rare words. It is a few hundred academic words you can read fast, pronounce clearly, spell correctly and combine with the right partners. PTE Academic is scored on a 10–90 scale linked to the Global Scale of English, and many of its tasks mix skills, so one weak word can cost you in reading, writing and speaking at the same time. This guide shows which words to learn first, how each task type rewards them, and how to practise so the words come out correctly under time pressure. For an overview of the whole test, see our [PTE Academic exam format guide](/en/blog/pte-academic-exam-format/).
 
 We checked the task types on Pearson's PTE Academic format pages on 3 December 2026. Pearson can change the test, so confirm the current format on pearsonpte.com before you plan your final weeks. Lexkite is an independent learning tool with no connection to Pearson.
 

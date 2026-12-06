@@ -7,6 +7,7 @@
 "Nghe lần 2":"もう一度聞く",
 "Thêm lý do hoặc ví dụ (because, so, for example…)":"理由や例を加えましょう（because, so, for example…）",
 "Tiêu chí chấm (0–5 mỗi tiêu chí)":"採点基準（各項目 0〜5 点）",
+"Tiến độ nghe":"リスニングの進行",
 "Trả lời":"回答",
 "Từ nối đã dùng: {w}":"使った接続表現：{w}",
 "Viết {n} từ trở lên.":"{n} 語以上で書きましょう。",
@@ -16,6 +17,7 @@
 "Đang soạn đề cho cấp này.":"このレベルの問題は準備中です。",
 "Điểm trong ứng dụng là tỉ lệ câu đúng để tự theo dõi, không phải điểm Cambridge English Scale chính thức.":"アプリ内のスコアは学習の進み具合を確認するための正答率で、公式の Cambridge English Scale のスコアではありません。",
 "Đã nghe 2 lần (như thi thật)":"2 回聞きました（本番と同じ）",
+"Đã nghe {a}/{b} lần":"再生 {a}/{b} 回",
 "Đề tự biên soạn đúng định dạng Cambridge từ A2 Key đến C2 Proficiency: Đọc & Viết, Nghe, Nói – có lời giải, bài mẫu và tiêu chí chấm.":"A2 Key から C2 Proficiency まで、ケンブリッジ形式に沿ったオリジナル問題（Reading & Writing、Listening、Speaking）。解説・模範解答・採点基準つきです。",
 });
 })(typeof self !== 'undefined' ? self : this);

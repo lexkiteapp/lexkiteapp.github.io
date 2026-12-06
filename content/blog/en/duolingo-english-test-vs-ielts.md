@@ -44,7 +44,7 @@ quiz: [
   }
 ]
 ---
-The **Duolingo English Test vs IELTS** decision is mostly about one question: who will read your result? The Duolingo English Test (DET) is a short online test you take at home, built mainly for university admission. IELTS is a longer test taken at a centre with a live speaking interview, and it is accepted for study, work and many migration systems. If your university accepts both, choose the format that suits you; if you need a visa, check the official list before anything else. For how the DET itself works, see our [Duolingo English Test guide](/en/blog/duolingo-english-test/).
+The **Duolingo English Test vs IELTS** decision is mostly about one question: who will read your result? The Duolingo English Test (DET) is a short online test you take at home, built mainly for university admission. IELTS is a longer test taken at a centre with a live speaking interview, and it is accepted for study, work and many migration systems. If your university accepts both, choose the format that suits you; if you need a visa, check the official list before anything else. For how the DET itself works, see our [Duolingo English Test guide](/en/blog/duolingo-english-test/). If you need to compare scores, see how [Duolingo English Test scores compare with IELTS](/en/blog/duolingo-english-test-score-to-ielts/) on Duolingo's own chart.
 
 We checked ielts.org on 3 December 2026. Duolingo's own website did not load fully for our checker, so for DET prices, timings and score details, read englishtest.duolingo.com directly before you book. Neither test is better in general, and this article is not immigration or admissions advice.
 
