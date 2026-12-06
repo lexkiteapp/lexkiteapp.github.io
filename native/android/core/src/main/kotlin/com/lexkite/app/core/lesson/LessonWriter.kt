@@ -45,7 +45,7 @@ object LessonWriter {
             val key = MigrationImport.keyOf(r.word)
             val card = cards[key] ?: continue
             val next = srs.review(toSrs(card["srs"] as? JsonObject), r.grade, now)
-            val m = LinkedHashMap<String, JsonElement>(card); m["srs"] = fromSrs(card["srs"] as? JsonObject, next); m["mod"] = JsonPrimitive(now)
+            val m = LinkedHashMap<String, JsonElement>(card); m["srs"] = fromSrs(card["srs"] as? JsonObject, next); m["rl"] = com.lexkite.app.core.vocab.reviewLog(card["rl"], r.grade, now); m["mod"] = JsonPrimitive(now)
             cards[key] = JsonObject(m)
         }
         return doc.copy(cards = cards, deleted = deleted, game = reward(doc.game, xp, spoken, perfect, now, tz))

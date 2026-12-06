@@ -1,5 +1,5 @@
 {
- "_doc": "Câu điền từ A1–C1 (3 câu/điểm) gắn id điểm ngữ pháp ko; dựng gói bởi scripts/target/drill-pack.mjs. s = câu có ___, a = đáp án, o = phương án (đáp án + 2–3 phương án sai về hình thức hoặc nghĩa), en = bản dịch tiếng Anh.",
+ "_doc": "Câu điền từ A1–C2 (3 câu/điểm) gắn id điểm ngữ pháp ko; dựng gói bởi scripts/target/drill-pack.mjs. s = câu có ___, a = đáp án, o = phương án (đáp án + 2–3 phương án sai về hình thức hoặc nghĩa), en = bản dịch tiếng Anh.",
  "cloze": {
   "copula-ida": [
    {
@@ -149,7 +149,7 @@
      "가",
      "를",
      "에",
-     "에서"
+     "도"
     ],
     "en": "I live in Seoul."
    },
@@ -6299,6 +6299,356 @@
      "으려고"
     ],
     "en": "As there are many members, please apply in advance."
+   }
+  ],
+  "even-if-eul-mangjeong": [
+   {
+    "s": "비록 가난___ 마음만은 부자예요.",
+    "a": "할망정",
+    "o": [
+     "할망정",
+     "하길망정",
+     "한망정",
+     "할수록"
+    ],
+    "en": "I may be poor, but at least my heart is rich."
+   },
+   {
+    "s": "아무리 굶___ 남의 물건에는 손대지 않겠어요.",
+    "a": "을망정",
+    "o": [
+     "을망정",
+     "ㄹ망정",
+     "는망정",
+     "을수록"
+    ],
+    "en": "I would go hungry before I touched other people's things."
+   },
+   {
+    "s": "몸은 늙었___ 정신만은 젊은 시절 그대로예요.",
+    "a": "을망정",
+    "o": [
+     "을망정",
+     "었망정",
+     "다망정",
+     "어서"
+    ],
+    "en": "My body may have grown old, but my mind is just as it was in my youth."
+   }
+  ],
+  "besides-geoniwa": [
+   {
+    "s": "그 사람은 실력도 뛰어나___ 성격도 좋습니다.",
+    "a": "거니와",
+    "o": [
+     "거니와",
+     "을뿐더러",
+     "거니와서",
+     "기는커녕"
+    ],
+    "en": "He is not only highly skilled but also good-natured."
+   },
+   {
+    "s": "이 책은 내용이 알차___ 디자인도 아름답습니다.",
+    "a": "거니와",
+    "o": [
+     "거니와",
+     "거니는",
+     "다가",
+     "으므로"
+    ],
+    "en": "This book is not only rich in content but also beautifully designed."
+   },
+   {
+    "s": "그는 노래를 잘하___ 춤도 잘 춰요.",
+    "a": "거니와",
+    "o": [
+     "거니와",
+     "거나와",
+     "고서",
+     "는지"
+    ],
+    "en": "He sings well and dances well too."
+   }
+  ],
+  "even-if-eun-deul": [
+   {
+    "s": "후회___ 소용없어요.",
+    "a": "한들",
+    "o": [
+     "한들",
+     "하는들",
+     "할들",
+     "하면서"
+    ],
+    "en": "Even if you regret it, it is no use."
+   },
+   {
+    "s": "지금 가 ___ 이미 문을 닫았을 거예요.",
+    "a": "본들",
+    "o": [
+     "본들",
+     "보는들",
+     "볼들",
+     "보니까"
+    ],
+    "en": "Even if I go now, it will already be closed."
+   },
+   {
+    "s": "아무리 부자___ 건강을 잃으면 무슨 소용이겠어요?",
+    "a": "인들",
+    "o": [
+     "인들",
+     "이은들",
+     "이는들",
+     "이라서"
+    ],
+    "en": "However rich you are, what good is it if you lose your health?"
+   }
+  ],
+  "unable-da-motae": [
+   {
+    "s": "그는 동생의 거짓말을 참___ 못해 화를 냈어요.",
+    "a": "다",
+    "o": [
+     "다",
+     "아",
+     "고",
+     "면"
+    ],
+    "en": "Unable to put up with his younger sibling's lies any longer, he got angry."
+   },
+   {
+    "s": "한 시간을 기다리___ 제가 먼저 전화를 걸었어요.",
+    "a": "다 못해",
+    "o": [
+     "다 못해",
+     "았다 못해",
+     "아서 못해",
+     "다 안 해"
+    ],
+    "en": "Unable to wait any longer after an hour, I called first."
+   },
+   {
+    "s": "그의 태도는 불친절하___ 무례하기까지 했어요.",
+    "a": "다 못해",
+    "o": [
+     "다 못해",
+     "는다 못해",
+     "아서 못해",
+     "다 못 해야"
+    ],
+    "en": "His attitude was not just unfriendly but even rude."
+   }
+  ],
+  "keep-doing-noramyeon": [
+   {
+    "s": "이 길을 걷___ 어린 시절이 떠올라요.",
+    "a": "노라면",
+    "o": [
+     "노라면",
+     "노라서",
+     "느라면",
+     "노라야"
+    ],
+    "en": "Walking down this road brings back my childhood."
+   },
+   {
+    "s": "살아가___ 좋은 날도 오겠지요.",
+    "a": "노라면",
+    "o": [
+     "노라면",
+     "노라는",
+     "노라서는",
+     "느라면"
+    ],
+    "en": "If we keep on living, good days will come too."
+   },
+   {
+    "s": "혼자 책을 읽___ 시간 가는 줄 몰라요.",
+    "a": "노라면",
+    "o": [
+     "노라면",
+     "노라다",
+     "라면",
+     "노랍니다"
+    ],
+    "en": "When I read a book alone, I lose track of time."
+   }
+  ],
+  "lest-eul-sera": [
+   {
+    "s": "아기가 깰___ 살금살금 걸었어요.",
+    "a": "세라",
+    "o": [
+     "세라",
+     "세라고",
+     "세라서",
+     "을세라"
+    ],
+    "en": "I tiptoed so that the baby would not wake."
+   },
+   {
+    "s": "넘어___ 아이의 손을 꼭 잡았어요.",
+    "a": "질세라",
+    "o": [
+     "질세라",
+     "지세라",
+     "질까세라",
+     "졌세라"
+    ],
+    "en": "I held the child's hand tightly so that he would not fall."
+   },
+   {
+    "s": "보물을 잃___ 그는 가방을 품에 꼭 안았어요.",
+    "a": "을세라",
+    "o": [
+     "을세라",
+     "ㄹ세라",
+     "을까 봐서라",
+     "었세라"
+    ],
+    "en": "Afraid of losing the treasure, he hugged the bag tightly to his chest."
+   }
+  ],
+  "as-i-see-geondae": [
+   {
+    "s": "제가 보___ 이 계획은 무리가 있습니다.",
+    "a": "건대",
+    "o": [
+     "건대",
+     "건데",
+     "거든",
+     "니까만"
+    ],
+    "en": "In my view, this plan is unrealistic."
+   },
+   {
+    "s": "생각하___ 그의 말이 옳은 듯합니다.",
+    "a": "건대",
+    "o": [
+     "건대",
+     "건데",
+     "기대",
+     "거대"
+    ],
+    "en": "I think what he says seems right."
+   },
+   {
+    "s": "바라___ 올해에는 모든 가정에 평화가 깃들기를.",
+    "a": "건대",
+    "o": [
+     "건대",
+     "건데",
+     "건대는",
+     "거든"
+    ],
+    "en": "I hope that this year peace will settle on every family."
+   }
+  ],
+  "only-eul-ttareumida": [
+   {
+    "s": "도와주셔서 그저 감사___ 따름입니다.",
+    "a": "할",
+    "o": [
+     "할",
+     "하는",
+     "했던",
+     "하기"
+    ],
+    "en": "I can only say thank you for your help."
+   },
+   {
+    "s": "이렇게 큰 상을 받다니 그저 영광___ 따름입니다.",
+    "a": "일",
+    "o": [
+     "일",
+     "인",
+     "이다",
+     "임"
+    ],
+    "en": "To receive such a big prize is truly an honour."
+   },
+   {
+    "s": "이제는 결과를 기다릴 ___입니다.",
+    "a": "따름",
+    "o": [
+     "따름",
+     "때문",
+     "수록",
+     "적"
+    ],
+    "en": "All that is left now is to wait for the result."
+   }
+  ],
+  "to-the-point-eul-jigyeong": [
+   {
+    "s": "일이 너무 많아서 쓰러질 ___이에요.",
+    "a": "지경",
+    "o": [
+     "지경",
+     "겨를",
+     "수",
+     "때"
+    ],
+    "en": "I have so much work that I am about to collapse."
+   },
+   {
+    "s": "배가 너무 고파서 죽___ 지경이에요.",
+    "a": "을",
+    "o": [
+     "을",
+     "ㄹ",
+     "기",
+     "으면"
+    ],
+    "en": "I am so hungry I could die."
+   },
+   {
+    "s": "시험이 다가올수록 불안해서 미칠 ___이었어요.",
+    "a": "지경",
+    "o": [
+     "지경",
+     "리",
+     "듯",
+     "채"
+    ],
+    "en": "As the exam drew near, I was so anxious that I felt I was going mad."
+   }
+  ],
+  "good-thing-gie-mangjeongiji": [
+   {
+    "s": "우산을 가져왔기에 ___ 비를 다 맞을 뻔했어요.",
+    "a": "망정이지",
+    "o": [
+     "망정이지",
+     "망정이라",
+     "망정은",
+     "망정으로"
+    ],
+    "en": "It's lucky I brought an umbrella; I'd have got soaked."
+   },
+   {
+    "s": "일찍 출발했기에 망정이지 비행기를 놓칠 ___.",
+    "a": "뻔했어요",
+    "o": [
+     "뻔했어요",
+     "뻔해요",
+     "뻔하세요",
+     "뻔했다요"
+    ],
+    "en": "It's a good thing we left early; we nearly missed the flight."
+   },
+   {
+    "s": "그가 도와줬___ 망정이지 아니었으면 일을 끝내지 못했을 거예요.",
+    "a": "기에",
+    "o": [
+     "기에",
+     "길에",
+     "기도",
+     "더니"
+    ],
+    "en": "It's a good thing he helped; otherwise I could not have finished the work."
    }
   ]
  }

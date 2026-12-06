@@ -64,6 +64,9 @@ object SyncMerge {
             val wc = arr(win["contexts"]); val lc = arr(lose["contexts"])
             val merged = wc + lc.filter { x -> wc.none { y -> Js.strictEq(prop(y, "text"), prop(x, "text")) } }
             win["contexts"] = JsonArray(merged.take(5))
+            // review log (card.rl): union of both sides, newest 50
+            val rl = (arr(mine["rl"]) + arr(c["rl"])).distinctBy { Js.num(it) }.sortedBy { Js.num(it) }
+            if (rl.isNotEmpty()) win["rl"] = JsonArray(rl.takeLast(50))
             out[k] = JsonObject(win)
         }
         for ((k, t) in deleted) { val c = out[k]; if (c != null && activity(c) < Js.num(t)) out.remove(k) }

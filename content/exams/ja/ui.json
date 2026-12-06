@@ -31,7 +31,10 @@
   "tk": "{n} tasks",
   "go": "Start",
   "sc": "Score: {n}%",
-  "ns": "Speak at least {n} words"
+  "ns": "Speak at least {n} words",
+  "dk": "Reading passages (読解)",
+  "dkq": "Read the passage and choose the best answer",
+  "dkn": "Notes"
  },
  "vi": {
   "ti": "Luyện theo định dạng JLPT",
@@ -65,7 +68,10 @@
   "tk": "{n} phần",
   "go": "Bắt đầu",
   "sc": "Điểm: {n}%",
-  "ns": "Nói ít nhất {n} từ"
+  "ns": "Nói ít nhất {n} từ",
+  "dk": "Đọc hiểu đoạn văn (読解)",
+  "dkq": "Đọc đoạn văn và chọn đáp án đúng nhất",
+  "dkn": "Chú thích"
  },
  "es": {
   "ti": "Práctica con formato JLPT",
@@ -99,7 +105,10 @@
   "tk": "{n} tareas",
   "go": "Empezar",
   "sc": "Puntuación: {n} %",
-  "ns": "Habla al menos {n} palabras"
+  "ns": "Habla al menos {n} palabras",
+  "dk": "Lectura de textos (読解)",
+  "dkq": "Lee el texto y elige la mejor respuesta",
+  "dkn": "Notas"
  },
  "pt": {
   "ti": "Prática no formato JLPT",
@@ -133,7 +142,10 @@
   "tk": "{n} tarefas",
   "go": "Começar",
   "sc": "Pontuação: {n}%",
-  "ns": "Fale pelo menos {n} palavras"
+  "ns": "Fale pelo menos {n} palavras",
+  "dk": "Leitura de textos (読解)",
+  "dkq": "Leia o texto e escolha a melhor resposta",
+  "dkn": "Notas"
  },
  "fr": {
   "ti": "Entraînement au format JLPT",
@@ -167,7 +179,10 @@
   "tk": "{n} tâches",
   "go": "Commencer",
   "sc": "Score : {n} %",
-  "ns": "Parlez au moins {n} mots"
+  "ns": "Parlez au moins {n} mots",
+  "dk": "Compréhension de textes (読解)",
+  "dkq": "Lisez le texte et choisissez la meilleure réponse",
+  "dkn": "Notes"
  },
  "de": {
   "ti": "Übung im JLPT-Format",
@@ -201,7 +216,10 @@
   "tk": "{n} Aufgaben",
   "go": "Starten",
   "sc": "Punktzahl: {n} %",
-  "ns": "Sprich mindestens {n} Wörter"
+  "ns": "Sprich mindestens {n} Wörter",
+  "dk": "Textverständnis (読解)",
+  "dkq": "Lies den Text und wähle die beste Antwort",
+  "dkn": "Anmerkungen"
  },
  "id": {
   "ti": "Latihan format JLPT",
@@ -235,7 +253,10 @@
   "tk": "{n} tugas",
   "go": "Mulai",
   "sc": "Skor: {n}%",
-  "ns": "Ucapkan minimal {n} kata"
+  "ns": "Ucapkan minimal {n} kata",
+  "dk": "Membaca teks (読解)",
+  "dkq": "Baca teks lalu pilih jawaban yang paling tepat",
+  "dkn": "Catatan"
  },
  "th": {
   "ti": "ฝึกตามรูปแบบ JLPT",
@@ -269,7 +290,10 @@
   "tk": "{n} ส่วน",
   "go": "เริ่ม",
   "sc": "คะแนน: {n}%",
-  "ns": "พูดอย่างน้อย {n} คำ"
+  "ns": "พูดอย่างน้อย {n} คำ",
+  "dk": "การอ่านบทความ (読解)",
+  "dkq": "อ่านบทความแล้วเลือกคำตอบที่ถูกที่สุด",
+  "dkn": "หมายเหตุ"
  },
  "zh": {
   "ti": "JLPT 题型练习",
@@ -303,7 +327,10 @@
   "tk": "{n} 个任务",
   "go": "开始",
   "sc": "得分：{n}%",
-  "ns": "至少说 {n} 个词"
+  "ns": "至少说 {n} 个词",
+  "dk": "阅读理解（読解）",
+  "dkq": "阅读短文，选出最恰当的答案",
+  "dkn": "注释"
  },
  "ja": {
   "ti": "JLPT 形式の練習",
@@ -337,7 +364,10 @@
   "tk": "{n} 課題",
   "go": "開始",
   "sc": "スコア：{n}%",
-  "ns": "{n} 語以上で話してください"
+  "ns": "{n} 語以上で話してください",
+  "dk": "読解",
+  "dkq": "文章を読んで、いちばんよいものを選んでください",
+  "dkn": "注"
  },
  "ko": {
   "ti": "JLPT 형식 연습",
@@ -371,7 +401,10 @@
   "tk": "{n}개 과제",
   "go": "시작",
   "sc": "점수: {n}%",
-  "ns": "{n}단어 이상 말하세요"
+  "ns": "{n}단어 이상 말하세요",
+  "dk": "독해 (読解)",
+  "dkq": "글을 읽고 가장 알맞은 답을 고르십시오",
+  "dkn": "주석"
  },
  "hi": {
   "ti": "JLPT प्रारूप अभ्यास",
@@ -405,7 +438,10 @@
   "tk": "{n} कार्य",
   "go": "शुरू करें",
   "sc": "अंक: {n}%",
-  "ns": "कम से कम {n} शब्द बोलें"
+  "ns": "कम से कम {n} शब्द बोलें",
+  "dk": "पाठ पढ़ना (読解)",
+  "dkq": "पाठ पढ़ें और सबसे सही उत्तर चुनें",
+  "dkn": "टिप्पणी"
  },
  "ar": {
   "ti": "تدريب بصيغة JLPT",
@@ -439,7 +475,10 @@
   "tk": "{n} مهام",
   "go": "ابدأ",
   "sc": "النتيجة: {n}%",
-  "ns": "تحدث {n} كلمة على الأقل"
+  "ns": "تحدث {n} كلمة على الأقل",
+  "dk": "قراءة النصوص (読解)",
+  "dkq": "اقرأ النص واختر أفضل إجابة",
+  "dkn": "ملاحظات"
  },
  "ru": {
   "ti": "Практика в формате JLPT",
@@ -473,7 +512,10 @@
   "tk": "Заданий: {n}",
   "go": "Начать",
   "sc": "Результат: {n}%",
-  "ns": "Скажите не менее {n} слов"
+  "ns": "Скажите не менее {n} слов",
+  "dk": "Чтение текстов (読解)",
+  "dkq": "Прочитайте текст и выберите лучший ответ",
+  "dkn": "Примечания"
  },
  "tr": {
   "ti": "JLPT biçiminde alıştırma",
@@ -507,6 +549,9 @@
   "tk": "{n} görev",
   "go": "Başla",
   "sc": "Puan: %{n}",
-  "ns": "En az {n} sözcük söyleyin"
+  "ns": "En az {n} sözcük söyleyin",
+  "dk": "Metin okuma (読解)",
+  "dkq": "Metni okuyun ve en uygun cevabı seçin",
+  "dkn": "Notlar"
  }
 }

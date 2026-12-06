@@ -1,0 +1,30 @@
+// Test cổng đúng cấp (level-fit): cấp khoảng/"+", biến cách, từ đã dạy, ngưỡng 95 %, từ vượt cấp > 1 bậc, baseline chỉ giảm. Kho từ giả, không mạng.
+import { topLevel, forms, analyze, check, bad } from '../content-qa/level-fit.mjs';
+let fails = 0; const ok = (c, m) => { console.log(`${c ? '✓' : '✗'} ${m}`); if (!c) fails++; };
+const lex = new Map([['the', 1], ['dog', 1], ['run', 1], ['big', 1], ['happy', 2], ['farm', 2], ['pollinator', 4], ['yield', 4], ['conditioning', 3]]);
+ok(topLevel('B1') === 3 && topLevel('B2–C1') === 5 && topLevel('B1+') === 4 && topLevel('B1-B2') === 4 && topLevel('x') === 0, 'topLevel: đơn, khoảng (đầu trên), "+" = cấp kế');
+ok(forms('farms').includes('farm') && forms('running').includes('run') && forms('happily').includes('happy') && forms('studied').includes('study'), 'forms: số nhiều, -ing gấp đôi phụ âm, -ily, -ied');
+let a = analyze('The big dog runs. Zorblax!', 'A1', lex);
+ok(a.known === 4 && a.unknown === 1 && a.pct === 1 && !a.over.length && !bad(a), 'từ lạ (tên riêng) không vào mẫu số');
+a = analyze('The dog ran to pollinators', 'A2', lex);
+ok(a.over.join() === 'pollinators' && bad(a), 'từ vượt > 1 bậc → đỏ');
+a = analyze('The dog and the pollinators', 'A2', lex, new Set(['pollinators']));
+ok(!a.over.length && a.pct === 1 && !bad(a), 'từ đã dạy trong danh sách của bài = trong cấp');
+a = analyze('The farm yield', 'A2', lex);
+ok(a.over.length === 1 && a.pct < 1, 'yield (C1=4) ở A2: vượt 2 bậc');
+const txt = `${'the dog '.repeat(19)}conditioning`; // 1/39 từ ở B1 (3) cho cấp A2 (2): vượt đúng 1 bậc → không cấm nhưng kéo % xuống
+a = analyze(txt, 'A2', lex); ok(a.over.length === 0 && a.pct < 1 && a.pct > 0.95 && !bad(a), 'vượt 1 bậc, ≥ 95 % → vẫn đạt');
+const many = `${'the dog '.repeat(9)}conditioning farm`; a = analyze(many, 'A1', lex);
+ok(a.pct < 0.95 && bad(a), '< 95 % trong cấp → đỏ');
+const U = (id, text, level = 'A2') => ({ id, level, text, taught: new Set() });
+let r = check([U('u1', 'the dog pollinators')], lex, {});
+ok(r.errs.length === 1 && /u1/.test(r.errs[0]), 'bài mới đỏ, không trong baseline → lỗi');
+r = check([U('u1', 'the dog pollinators')], lex, { u1: { pct: 0.66, over: ['pollinators'] } });
+ok(!r.errs.length, 'bài trong baseline, không tệ hơn → qua');
+r = check([U('u1', 'the dog pollinators yield')], lex, { u1: { pct: 0.66, over: ['pollinators'] } });
+ok(r.errs.length === 1 && /tệ hơn/.test(r.errs[0]), 'bài trong baseline thêm từ vượt cấp mới → lỗi');
+r = check([U('u1', 'the dog')], lex, { u1: { pct: 0.5, over: ['x'] } });
+ok(r.errs.length === 1 && /xoá khỏi/.test(r.errs[0]), 'bài đã sạch mà còn trong baseline → phải xoá (chỉ giảm)');
+r = check([], lex, { gone: { pct: 0.5, over: [] } });
+ok(r.errs.length === 1 && /không còn/.test(r.errs[0]), 'baseline trỏ bài đã mất → lỗi');
+process.exit(fails ? 1 : 0);

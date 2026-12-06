@@ -1,31 +1,112 @@
 {
  "copula-ida": {
   "t": "N이에요 / N예요 – '-dır, -im'",
-  "x": "Bu kibar ek bir şeyin ne veya kim olduğunu söyler. Doğrudan isme gelir: son ünsüzden sonra 이에요, ünlüden sonra 예요: \"저는 학생이에요.\" (Ben öğrenciyim.) \"제 친구는 가수예요.\" (Arkadaşım şarkıcı.) Soru aynı biçimdedir, tonlama yükselir: \"이거 책이에요?\" (Bu kitap mı?) Yer veya varlık için kullanılmaz; o 있어요'dur. Olumsuzu 안 이에요 değil, 이 / 가 아니에요'dur."
+  "x": "Bu kibar ek bir şeyin ne veya kim olduğunu söyler. Doğrudan isme gelir: son ünsüzden sonra 이에요, ünlüden sonra 예요: \"저는 학생이에요.\" (Ben öğrenciyim.) \"제 친구는 가수예요.\" (Arkadaşım şarkıcı.) Soru aynı biçimdedir, tonlama yükselir: \"이거 책이에요?\" (Bu kitap mı?) Yer veya varlık için kullanılmaz; o 있어요'dur. Olumsuzu 안 이에요 değil, 이 / 가 아니에요'dur. İpucu: ismin son hecesine bakın; son ses ünsüzse (받침) 이에요 kullanın.",
+  "mw": [
+   "학생 ünsüzle biter, bu yüzden 이에요 gerekir; 예요 yalnızca ünlüden sonra gelir.",
+   "이에요 olumsuzu 이 / 가 아니에요 ile yapılır, asla 안 ile yapılmaz."
+  ],
+  "ow": {
+   "예요": "예요 yalnızca ünlüyle biten isimden sonra gelir; son ses ünsüzse 이에요 kullanın.",
+   "이에": "이에 eksiktir; kibar ek her zaman 요 ister: 이에요.",
+   "가에요": "가 özne ekidir, 이다'nın parçası değildir; 가에요 diye bir biçim yoktur.",
+   "이에요": "이에요 yalnızca ünsüzle biten isimden sonra gelir; ünlüden sonra 예요 olarak kısalır.",
+   "이예요": "이예요 sık yapılan bir yazım hatasıdır; ünsüzden sonra 이에요, ünlüden sonra 예요 yazın.",
+   "은예요": "은 konu ekidir ve 이다'ya bağlanmaz, bu yüzden 은예요 yoktur; ünlüden sonra 예요 yazın."
+  }
  },
  "topic-eun-neun": {
   "t": "은 / 는 – konu eki",
-  "x": "Cümlenin neyle ilgili olduğunu gösterir, 'ise' gibi. Ünsüzden sonra 은, ünlüden sonra 는: \"저는 한국 사람이에요.\" (Ben Koreliyim.) \"오늘은 바빠요.\" (Bugün meşgulüm.) Karşıtlık da bildirir: \"커피는 좋아해요. 차는 안 좋아해요.\" (Kahveyi severim. Çayı ise sevmem.) 이 / 가 ve 을 / 를 yerine geçebilir; 에 veya 에서'den sonra ise eklenir. Soru sözcüğünden hemen sonra kullanılmaz: kimi sorarken 누가 denir, 누구는 denmez."
+  "x": "Cümlenin neyle ilgili olduğunu gösterir, 'ise' gibi. Ünsüzden sonra 은, ünlüden sonra 는: \"저는 한국 사람이에요.\" (Ben Koreliyim.) \"오늘은 바빠요.\" (Bugün meşgulüm.) Karşıtlık da bildirir: \"커피는 좋아해요. 차는 안 좋아해요.\" (Kahveyi severim. Çayı ise sevmem.) 이 / 가 ve 을 / 를 yerine geçebilir; 에 veya 에서'den sonra ise eklenir. Soru sözcüğünden hemen sonra kullanılmaz: kimi sorarken 누가 denir, 누구는 denmez. Seçmek için yalnızca ismin son sesine bakın: 저는, 책은, 동생은.",
+  "mw": [
+   "책 ünsüzle biter, bu yüzden konu eki 는 değil 은'dir.",
+   "Soru sözcüğü yeni bilgi sorar, bu yüzden 이 / 가 (누가) alır, konu ekini asla almaz."
+  ],
+  "ow": {
+   "가": "가 özne ekidir, konu eki değildir; ayrıca 저 + 가, 제가 olur.",
+   "은": "은 son ünsüzden sonra gelir; 저 gibi bir ünlüden sonra 는 kullanın.",
+   "이": "이 özne ekidir, bu cümlelerin istediği konu eki değildir.",
+   "는": "는 ünlüden sonra gelir; 책 veya 생 gibi son ünsüzden sonra 은 kullanın.",
+   "를": "를 fiilin nesnesini gösterir; buradaki isim nesne değil konudur.",
+   "을": "을 fiilin nesnesini gösterir; buradaki isim cümlenin ne hakkında olduğudur."
+  }
  },
  "subject-i-ga": {
   "t": "이 / 가 – özne eki",
-  "x": "Özneyi, çoğu zaman yeni bilgiyi veya 'kim, hangisi' sorusunun cevabını belirtir. Ünsüzden sonra 이, ünlüden sonra 가: \"비가 와요.\" (Yağmur yağıyor.) \"날씨가 좋아요.\" (Hava güzel.) Bazı sözcükler değişir: 저 제가 olur, 나 내가, 누구 누가: \"누가 왔어요?\" (Kim geldi?) \"제가 했어요.\" (Ben yaptım.) Konu belirleyen 은 / 는'den farklı olarak 이 / 가 tam olarak hangisi olduğunu gösterir."
+  "x": "Özneyi, çoğu zaman yeni bilgiyi veya 'kim, hangisi' sorusunun cevabını belirtir. Ünsüzden sonra 이, ünlüden sonra 가: \"비가 와요.\" (Yağmur yağıyor.) \"날씨가 좋아요.\" (Hava güzel.) Bazı sözcükler değişir: 저 제가 olur, 나 내가, 누구 누가: \"누가 왔어요?\" (Kim geldi?) \"제가 했어요.\" (Ben yaptım.) Konu belirleyen 은 / 는'den farklı olarak 이 / 가 tam olarak hangisi olduğunu gösterir. Önce son sese bakın: 비가, 날씨가, ama 선생님이.",
+  "mw": [
+   "가 ile 저, 제'ye dönüşür: 제가. 저가 asla denmez.",
+   "누구 ve 가 birleşip 누가 olur; 누구가 kullanılmaz."
+  ],
+  "ow": {
+   "를": "를 eylemin nesnesini gösterir; yağmur ya da gelen kişi öznedir.",
+   "은": "은 konu belirler; özneyi yeni bilgi olarak göstermek için 이 veya 가 kullanın.",
+   "이": "이 son ünsüzden sonra gelir; 비 veya 누 gibi bir ünlüden sonra 가 kullanın.",
+   "가": "가 ünlüden sonra gelir; 님 gibi son ünsüzden sonra 이 kullanın.",
+   "도": "도 'de / da' anlamına gelir; cümlede buna gerek yoktur."
+  }
  },
  "object-eul-reul": {
   "t": "을 / 를 – nesne eki",
-  "x": "Eylemden etkilenen şeyi gösterir. Ünsüzden sonra 을, ünlüden sonra 를: \"저는 물을 마셔요.\" (Su içiyorum.) \"영화를 봐요.\" (Film izliyorum.) 하다 fiillerinde isim ayrılabilir: \"운동을 해요.\" (Spor yapıyorum.) Konuşma dilinde ek çoğu zaman düşer. Sık hata: 좋아하다 을 / 를 alır, 좋다 sıfatı ise 이 / 가 alır: \"저는 개를 좋아해요.\" (Köpekleri severim.)"
+  "x": "Eylemden etkilenen şeyi gösterir. Ünsüzden sonra 을, ünlüden sonra 를: \"저는 물을 마셔요.\" (Su içiyorum.) \"영화를 봐요.\" (Film izliyorum.) 하다 fiillerinde isim ayrılabilir: \"운동을 해요.\" (Spor yapıyorum.) Konuşma dilinde ek çoğu zaman düşer. Sık hata: 좋아하다 을 / 를 alır, 좋다 sıfatı ise 이 / 가 alır: \"저는 개를 좋아해요.\" (Köpekleri severim.) Önce nesneyi bulun, sonra son sesine bakın: 물을, 영화를, 책을.",
+  "mw": [
+   "물 ünsüzle biter, bu yüzden nesne eki 를 değil 을'dir.",
+   "좋아하다 bir fiildir ve 을 / 를 alır; 이 / 가 alan yalnızca sıfat olan 좋다'dır."
+  ],
+  "ow": {
+   "를": "를 ünlüden sonra gelir; 물 veya 책 gibi son ünsüzden sonra 을 kullanın.",
+   "에": "에 yer veya zaman gösterir; içtiğiniz, izlediğiniz ya da okuduğunuz şeyi göstermez.",
+   "이": "이 özneyi gösterir; eylemden etkilenen şey 을 veya 를 ister.",
+   "가": "가 özneyi gösterir, oysa film izlenen şeydir, yani nesnedir.",
+   "는": "는 konuyu gösterir; 봐요'nun nesnesi 를 ile gösterilir.",
+   "을": "을 son ünsüzden sonra gelir; 화 gibi bir ünlüden sonra 를 kullanın.",
+   "에서": "에서 eylemin yapıldığı yeri gösterir, 읽어요'nun nesnesini değil."
+  }
  },
  "place-e": {
   "t": "에 – yer, zaman, varış",
-  "x": "Son ünsüz olsun olmasın tüm isimlerde tek biçim. Bir şeyin nerede olduğunu, nereye gidildiğini ve ne zaman olduğunu gösterir: \"저는 서울에 살아요.\" (Seul'de yaşıyorum.) \"학교에 가요.\" (Okula gidiyorum.) \"세 시에 만나요.\" (Saat üçte buluşalım.) 오늘, 어제, 내일, 지금 ve 언제 hiçbir zaman 에 almaz: \"내일 가요.\" (Yarın gidiyorum.) Bir etkinliğin yapıldığı yer için 에서 kullanın."
+  "x": "Son ünsüz olsun olmasın tüm isimlerde tek biçim. Bir şeyin nerede olduğunu, nereye gidildiğini ve ne zaman olduğunu gösterir: \"저는 서울에 살아요.\" (Seul'de yaşıyorum.) \"학교에 가요.\" (Okula gidiyorum.) \"세 시에 만나요.\" (Saat üçte buluşalım.) 오늘, 어제, 내일, 지금 ve 언제 hiçbir zaman 에 almaz: \"내일 가요.\" (Yarın gidiyorum.) Bir etkinliğin yapıldığı yer için 에서 kullanın. Kendinize sorun: bir şey orada mı, oraya mı gidiyor, yoksa o zaman mı oluyor? Öyleyse 에 kullanın.",
+  "mw": [
+   "오늘, 어제, 내일 ve 지금 gibi zaman sözcükleri asla 에 almaz.",
+   "Bir eylemin yapıldığı yer 에서 alır; 에 varlık, hedef ve zaman içindir."
+  ],
+  "ow": {
+   "가": "가 özneyi gösterir; yer, zaman ya da hedef göstermez.",
+   "를": "를 nesneyi gösterir; yaşadığınız ya da gittiğiniz yer 에 alır.",
+   "에서": "에서 eylemin yapıldığı yeri veya çıkış noktasını gösterir, hedefi ya da zamanı değil.",
+   "도": "도 'de / da' anlamına gelir; tek başına yer veya zaman göstermez.",
+   "이": "이 özneyi gösterir; 학교 gibi bir hedef 에 alır."
+  }
  },
  "place-eseo": {
   "t": "에서 – eylem yeri, '-den'",
-  "x": "Birinin bir şey yaptığı yeri ve hareketin başlangıç noktasını gösterir. Biçimi değişmez: \"도서관에서 공부해요.\" (Kütüphanede ders çalışıyorum.) \"식당에서 점심을 먹어요.\" (Öğle yemeğini restoranda yiyorum.) \"베트남에서 왔어요.\" (Vietnam'dan geldim.) 있어요, 없어요, 가요, 와요 ile ise 에 kullanılır: \"지금 집에 있어요.\" (Şimdi evdeyim.) 살다 ile hem 에 hem 에서 duyulur."
+  "x": "Birinin bir şey yaptığı yeri ve hareketin başlangıç noktasını gösterir. Biçimi değişmez: \"도서관에서 공부해요.\" (Kütüphanede ders çalışıyorum.) \"식당에서 점심을 먹어요.\" (Öğle yemeğini restoranda yiyorum.) \"베트남에서 왔어요.\" (Vietnam'dan geldim.) 있어요, 없어요, 가요, 와요 ile ise 에 kullanılır: \"지금 집에 있어요.\" (Şimdi evdeyim.) 살다 ile hem 에 hem 에서 duyulur. Hızlı test: orada biri bir şey yapıyorsa 에서, bir şey sadece oradaysa 에 kullanın.",
+  "mw": [
+   "있다 ve 없다 varlık bildirir, bu yüzden yer 에서 değil 에 alır.",
+   "Yemek yemek bir eylemdir, bu yüzden yapıldığı yer 에서 alır."
+  ],
+  "ow": {
+   "를": "를 nesneyi gösterir; kütüphane ya da lokanta eylemin yeridir.",
+   "에": "에 varlık veya hedef içindir; ders çalıştığınız, yemek yediğiniz ya da buluştuğunuz yer 에서 alır.",
+   "이": "이 özneyi gösterir, bir şeyin yapıldığı yeri değil.",
+   "가": "가 özneyi gösterir, bir şeyin yapıldığı yeri değil.",
+   "도": "도 'de / da' anlamına gelir; eylemin yeri yine de 에서 ister."
+  }
  },
  "exist-itda-eopda": {
   "t": "있어요 / 없어요 – var / yok",
-  "x": "있어요 bir şeyin var olduğunu veya bir yerde bulunduğunu, 없어요 ise olmadığını söyler. Nesne 이 / 가, yer 에 alır: \"집에 고양이가 있어요.\" (Evde kedi var.) \"교실에 학생이 없어요.\" (Sınıfta öğrenci yok.) Bir şeyin yerini de sorabilirsiniz: \"화장실이 어디에 있어요?\" (Tuvalet nerede?) Bir şeyin ne olduğunu belirten 이에요 ile karıştırmayın. 있어요'nun olumsuzu 없어요'dur, 안 있어요 değil."
+  "x": "있어요 bir şeyin var olduğunu veya bir yerde bulunduğunu, 없어요 ise olmadığını söyler. Nesne 이 / 가, yer 에 alır: \"집에 고양이가 있어요.\" (Evde kedi var.) \"교실에 학생이 없어요.\" (Sınıfta öğrenci yok.) Bir şeyin yerini de sorabilirsiniz: \"화장실이 어디에 있어요?\" (Tuvalet nerede?) Bir şeyin ne olduğunu belirten 이에요 ile karıştırmayın. 있어요'nun olumsuzu 없어요'dur, 안 있어요 değil. 있어요 ve 없어요 özneye göre asla değişmez: ben, sen ve onlar için aynı biçim kullanılır.",
+  "mw": [
+   "있어요'nun olumsuzu 없어요'dur; 안 있어요 kullanılmaz.",
+   "Var olan şey nesne eki 을 / 를 değil, 이 / 가 alır."
+  ],
+  "ow": {
+   "아니에요": "아니에요 bir şeyin X olmadığını söyler; orada olmadığını söylemek için 없어요 kullanın.",
+   "없어요": "없어요 'yok' demektir; bu cümle ise var olduğunu söylüyor.",
+   "이에요": "이에요 bir şeyin ne olduğunu söyler; varlık ya da konum için 있어요 veya 없어요 kullanın.",
+   "있어요": "있어요 'var' demektir; bu cümle orada kimsenin olmadığını söylüyor.",
+   "좋아요": "좋아요 'iyi' demektir; bir şeyin var olup olmadığını söylemez."
+  }
  },
  "have-itda": {
   "t": "N이 / 가 있어요 – sahip olmak",
@@ -37,11 +118,30 @@
  },
  "hada-haeyo": {
   "t": "하다 → 해요 – -하다 fiilleri",
-  "x": "Birçok sözcük isim + 하다'dan oluşur: 공부하다, 일하다, 요리하다. Kibar konuşmada 하다 her zaman 해요 olur, asla 하아요 değil: \"저는 한국어를 공부해요.\" (Korece çalışıyorum.) \"아버지는 은행에서 일해요.\" (Babam bankada çalışıyor.) \"주말에 뭐 해요?\" (Hafta sonu ne yaparsın?) İsim + 하다 olumsuz yapılırken 안 araya girer: 공부 안 해요. Niteleme sözcükleri de aynı kurala uyar: 조용하다 → 조용해요."
+  "x": "Birçok sözcük isim + 하다'dan oluşur: 공부하다, 일하다, 요리하다. Kibar konuşmada 하다 her zaman 해요 olur, asla 하아요 değil: \"저는 한국어를 공부해요.\" (Korece çalışıyorum.) \"아버지는 은행에서 일해요.\" (Babam bankada çalışıyor.) \"주말에 뭐 해요?\" (Hafta sonu ne yaparsın?) İsim + 하다 olumsuz yapılırken 안 araya girer: 공부 안 해요. Niteleme sözcükleri de aynı kurala uyar: 조용하다 → 조용해요. Resmî biçim 합니다, geçmiş zaman ise 했어요'dur: 어제 공부했어요 (Dün ders çalıştım).",
+  "mw": [
+   "하다'nın kibar şimdiki zamanı her zaman 해요'dur; 하요 doğru bir biçim değildir.",
+   "하다 ile biten niteleyici sözcükler de aynı kurala uyar: 조용하다 → 조용해요."
+  ],
+  "ow": {
+   "해다요": "해다요, 해 ile sözlük eki 다'yı karıştırır; kibar biçim yalnızca 해요'dur.",
+   "하어요": "하어요 kullanılmaz; 하다 her zaman 해요 olarak kısalır.",
+   "하요": "하요 yalnızca 다'yı atıp 요 ekler, bu yetmez; 하다, 해요 olur."
+  }
  },
  "negation-an": {
   "t": "안 + fiil – olumsuzluk",
-  "x": "Olumsuz yapmak için 안'ı fiil veya sıfatın hemen önüne koyun. Ek değişmez, konuşmada çok yaygındır: \"저는 커피를 안 마셔요.\" (Kahve içmem.) \"오늘은 안 추워요.\" (Bugün hava soğuk değil.) İsim + 하다 fiillerinde 안 ortaya girer: \"주말에는 일 안 해요.\" (Hafta sonu çalışmam.) 좋아하다 bölünmez: 안 좋아해요. 있다, 알다 veya 이다 ile 안 kullanmayın; 없다, 모르다, 아니다 kullanın."
+  "x": "Olumsuz yapmak için 안'ı fiil veya sıfatın hemen önüne koyun. Ek değişmez, konuşmada çok yaygındır: \"저는 커피를 안 마셔요.\" (Kahve içmem.) \"오늘은 안 추워요.\" (Bugün hava soğuk değil.) İsim + 하다 fiillerinde 안 ortaya girer: \"주말에는 일 안 해요.\" (Hafta sonu çalışmam.) 좋아하다 bölünmez: 안 좋아해요. 있다, 알다 veya 이다 ile 안 kullanmayın; 없다, 모르다, 아니다 kullanın. 'Yapamamak' için 못 kullanın; 안 yalnızca yapmadığınızı ya da yapmayacağınızı söyler.",
+  "mw": [
+   "İsim + 하다 fiillerinde 안, isim ile 해요 arasına girer.",
+   "알다'nın olumsuzu 안 ile değil, 모르다 (몰라요) ile yapılır."
+  ],
+  "ow": {
+   "않": "않 uzun olumsuzluk -지 않아요'nun parçasıdır ve fiilden önce tek başına gelmez.",
+   "없": "없, 없다 'yok olmak' fiilinin köküdür; başka bir fiili olumsuz yapamaz.",
+   "아니": "아니, 아니에요'nun parçasıdır; isimleri olumsuz yapar, fiil ve sıfatları değil.",
+   "못": "못 'yapamamak' demektir; cümle yalnızca yemeğin acı olmadığını söylüyor."
+  }
  },
  "negation-ji-anayo": {
   "t": "-지 않아요 – uzun olumsuzluk",
@@ -121,7 +221,17 @@
  },
  "want-go-sipda": {
   "t": "-고 싶어요 – istemek",
-  "x": "Ne yapmak istediğinizi söylemek için fiil köküne 고 싶어요 ekleyin. Ünlü ve ünsüzden sonra aynıdır: \"저는 한국에 가고 싶어요.\" (Kore'ye gitmek istiyorum.) \"떡볶이를 먹고 싶어요.\" (Tteokbokki yemek istiyorum.) \"뭐 하고 싶어요?\" (Ne yapmak istersin?) Konuşan veya soruda dinleyen için; üçüncü kişi için -고 싶어 해요: \"동생은 자고 싶어 해요.\" (Kardeşim uyumak istiyor.) Bir nesne isterken de fiil kullanın."
+  "x": "Ne yapmak istediğinizi söylemek için fiil köküne 고 싶어요 ekleyin. Ünlü ve ünsüzden sonra aynıdır: \"저는 한국에 가고 싶어요.\" (Kore'ye gitmek istiyorum.) \"떡볶이를 먹고 싶어요.\" (Tteokbokki yemek istiyorum.) \"뭐 하고 싶어요?\" (Ne yapmak istersin?) Konuşan veya soruda dinleyen için; üçüncü kişi için -고 싶어 해요: \"동생은 자고 싶어 해요.\" (Kardeşim uyumak istiyor.) Bir nesne isterken de fiil kullanın. 다'yı atıp 고 ekleyin: 가다 → 가고 싶어요.",
+  "mw": [
+   "Başkasının isteği için -고 싶어 해요 kullanın; -고 싶어요 konuşan kişi içindir.",
+   "고 yalın kök 마시-'ye eklenir, kibar biçim 마셔'ya değil."
+  ],
+  "ow": {
+   "는": "-는 fiili isimden önce gelen bir niteleyiciye çevirir; 싶다 ise bağlaç -고 ister.",
+   "면": "-면 'eğer' demektir; 싶어요 yalnızca -고 ile birleşir.",
+   "서": "-서 sebep veya sıra bağlar; 'yapmak istemek' her zaman -고 싶어요'dur.",
+   "니까": "-니까 sebep bildirir; 싶어요 ile birleşemez."
+  }
  },
  "please-juseyo": {
   "t": "-아 / -어 주세요 – lütfen yapın",
@@ -718,5 +828,45 @@
  "formal-reason-eumeuro": {
   "t": "-(으)므로 – …dığından (resmî)",
   "x": "Son ünsüzden sonra 으므로, ünlü veya ㄹ sonrası 므로. Duyuru, kural ve raporlarda gerekçeyi açık ve resmî biçimde belirtir: \"비가 많이 오므로 야외 행사를 취소합니다.\" (Şiddetli yağış nedeniyle açık hava etkinliği iptaldir.) \"위험하므로 들어가지 마십시오.\" (Tehlikelidir, girmeyiniz.) Geçmiş biçim 었으므로 da olur. Günlük konuşmada 아서 / 어서 veya 니까 daha doğaldır."
+ },
+ "even-if-eul-mangjeong": {
+  "t": "-(으)ㄹ망정 – …se bile; …maktansa",
+  "x": "Son ünsüzden sonra 을망정, ünlü veya ㄹ sonrası ㄹ망정. İlk bölüm bir zorluğu ya da eksikliği kabul eder; ikinci bölüm yine de değişmeyen şeyi vurgular: \"굶을망정 남의 도움은 받지 않겠어요.\" (Aç kalırım ama başkalarının yardımını kabul etmem.) \"비록 가난할망정 마음만은 부자예요.\" (Fakir olabilirim ama en azından kalbim zengin.) 지언정 gibidir ama biraz daha konuşma dilindedir; sık sık 비록, 아무리 ya da 차라리 ile gelir."
+ },
+ "besides-geoniwa": {
+  "t": "-거니와 – hem … hem de; üstelik",
+  "x": "거니와 doğrudan fiil ya da sıfat köküne veya 이다'ya eklenir (이거니와); geçmiş biçim 었거니와. Aynı yönde ikinci bir noktayı ekler, çoğunlukla 도 ile, resmî veya yazı diliyle: \"그 사람은 실력도 뛰어나거니와 성격도 좋습니다.\" (Hem çok yetenekli hem de iyi huylu.) \"그는 노래도 잘하거니와 춤도 잘 춰요.\" (İyi şarkı söyler, iyi dans da eder.) Bazen önce bilinen ya da kabul edilen bir noktayı onaylar, sonra asıl noktaya geçer. Günlük konuşmada 고 veya 을 뿐만 아니라 daha yaygındır."
+ },
+ "even-if-eun-deul": {
+  "t": "-(으)ㄴ들 – …sa bile; ne faydası var",
+  "x": "Ünlüyle biten köke ㄴ들, ünsüzden sonra 은들 eklenir; ㄹ kökleri ㄹ'yi düşürür (알다 → 안들); adlar 인들 alır. İlk bölüm taviz verir, ikinci bölüm çoğunlukla olumsuz ya da retorik bir sorudur: \"후회한들 소용없어요.\" (Pişman olsan bile faydası yok.) \"지금 가 본들 이미 문을 닫았을 거예요.\" (Şimdi gitsem bile çoktan kapanmıştır.) Çoğunlukla 아무리 ve 소용없다, 무슨 소용이에요 ya da 어쩌겠어요 ile gelir. Edebî bir tonu vardır; konuşmada 'olsa bile' için 어도 / 아도 kullanılır."
+ },
+ "unable-da-motae": {
+  "t": "-다(가) 못해 – daha fazla dayanamayıp; …ten öte",
+  "x": "Fiil veya sıfat köküne 다 못해 (ya da 다가 못해) eklenir. Eylem ya da durum, konuşan kişi artık dayanamayana kadar sürer ve daha güçlü bir şey olur; sıfatlarla 'yalnızca … değil, hatta …' anlamına gelir: \"참다 못해 화를 냈어요.\" (Daha fazla dayanamayıp sinirlendim.) \"그의 태도는 불친절하다 못해 무례하기까지 했어요.\" (Tavrı yalnızca samimiyetsiz değil, hatta kabaydı.) 다'dan önce geçmiş 았 getirmeyin. İkinci bölüm daha güçlü bir eylem ya da durumdur. 지 못해 ('…ememek') başka bir kalıptır."
+ },
+ "keep-doing-noramyeon": {
+  "t": "-노라면 – …meye devam edersen; …dıkça",
+  "x": "노라면 fiil köküne eklenir (이다 ile kullanılmaz, zaman eki almaz). Eylem sürerse bir sonuç ya da fark ediş geleceğini söyler; edebî bir tonu vardır: \"이 길을 걷노라면 어린 시절이 떠올라요.\" (Bu yolda yürürken çocukluğum aklıma geliyor.) \"살아가노라면 좋은 날도 오겠지요.\" (Yaşamaya devam edersek güzel günler de gelir.) Ana tümce çoğunlukla bir duygu, kavrayış ya da umut bildirir. Özne konuşan kişi ya da genel olarak insanlardır. Konuşmada 다 보면 kullanılır."
+ },
+ "lest-eul-sera": {
+  "t": "-(으)ㄹ세라 – …ecek diye; korkusuyla",
+  "x": "Ünsüzden sonra 을세라, ünlüden sonra ㄹ세라. Konuşan kişi istenmeyen bir şeyin olmasından korkar; bu yüzden ana tümce, bunu önlemek için yapılan dikkatli bir eylemi anlatır: \"아기가 깰세라 살금살금 걸었어요.\" (Bebek uyanmasın diye parmak uçlarımda yürüdüm.) \"넘어질세라 아이의 손을 꼭 잡았어요.\" (Düşmesin diye çocuğun elini sıkıca tuttum.) Edebî bir biçimdir. İlk bölüm yalın kök biçiminde kalır (geçmiş zaman yok), ana tümce gerçek bir eylemdir; emir ya da öneri değildir. Konuşmada (으)ㄹ까 봐 kullanılır."
+ },
+ "as-i-see-geondae": {
+  "t": "-건대 – bana göre; …e bakılırsa",
+  "x": "건대, düşünme, görme, işitme ya da umma fiillerine (보다, 생각하다, 짐작하다, 바라다) eklenir. Konuşan kişi önce kendi bakış açısını söyler, sonra bir yargı ya da dilek belirtir; resmî konuşma ve yazıda kullanılır: \"제가 보건대 이 계획은 무리가 있습니다.\" (Bence bu plan gerçekçi değil.) \"바라건대 올해에는 모든 가정에 평화가 깃들기를.\" (Umarım bu yıl her aileye huzur gelir.) Genel bir bağlaç değildir. 건대 diye yazılır, sık yapılan 건데 yazım hatasıyla değil. Tipik kalıplar: 생각하건대, 보건대, 듣건대, 바라건대."
+ },
+ "only-eul-ttareumida": {
+  "t": "-(으)ㄹ 따름이다 – …den başka çare yok; yalnızca",
+  "x": "(으)ㄹ 따름이다 fiil ya da sıfata, 일 따름이다 ada eklenir. Konuşanın bu duygu ya da eylemden başka söyleyecek ya da yapacak bir şeyi yoktur; resmîdir ve sık sık 그저 ile gelir: \"도와주셔서 그저 감사할 따름입니다.\" (Yardımınız için yalnızca teşekkür edebilirim.) \"이렇게 큰 상을 받다니 그저 영광일 따름입니다.\" (Bu kadar büyük bir ödül almak gerçekten onurdur.) -(으)ㄹ 뿐이다 ile aynı anlamdadır ama daha resmîdir; konuşmalarda ve teşekkürlerde yaygındır. 'Yalnızca bir tane var' gibi sıradan olgular için kullanmayın."
+ },
+ "to-the-point-eul-jigyeong": {
+  "t": "-(으)ㄹ 지경이다 – …e varacak kadar; neredeyse",
+  "x": "(으)ㄹ 지경이다 fiil ya da sıfata eklenir. Ciddi bir şeyin olmak üzere olduğu kadar uç bir durumu anlatır; genellikle bir neden tümcesiyle gelir: \"일이 너무 많아서 쓰러질 지경이에요.\" (O kadar çok işim var ki yığılıp kalacağım.) \"배가 너무 고파서 죽을 지경이에요.\" (O kadar açım ki öleceğim.) Geçmiş biçim 지경이었다 o günkü durumu anlatır. Genellikle olumsuz ya da zor durumlar için kullanılır; 지경 bir addır, bu yüzden 을/ㄹ sıfat-fiilinden sonra gelir. Daha yumuşak seçenek 정도'dur."
+ },
+ "good-thing-gie-mangjeongiji": {
+  "t": "-기에 망정이지 – iyi ki …; yoksa",
+  "x": "기에 망정이지 geçmiş ya da şimdiki zaman köküne eklenir (en yaygını 았기에 망정이지). İlk bölüm şanslı bir olguyu belirtir; ikinci bölüm o olmasaydı ne olacağını söyler: \"우산을 가져왔기에 망정이지 비를 다 맞을 뻔했어요.\" (İyi ki şemsiye getirmişim, yoksa iliklerime kadar ıslanırdım.) \"일찍 출발했기에 망정이지 비행기를 놓칠 뻔했어요.\" (İyi ki erken çıktık, yoksa uçağı kaçırıyorduk.) İkinci tümce çoğunlukla 뻔했다 ya da 'yoksa' türü bir tümcedir. 었으니 망정이지 konuşma dilindeki bir çeşididir. Rahatlama bildirir, suçlama değil."
  }
 }

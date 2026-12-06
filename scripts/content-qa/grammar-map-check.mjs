@@ -7,6 +7,7 @@
 // --tl es (khóa ngôn ngữ đích, spanish-course.md W2): kho content/target/<tl>/grammar-inventory.json; ví dụ = câu ngôn ngữ đích qua lint TL_RULES
 // (es-419: không vosotros…) + example_en; tenses = khóa của bộ chia động từ; lessons rỗng tới khi có bài <tl>; ≥ 200 điểm (≈ 220 theo spec).
 // Dùng: node scripts/content-qa/grammar-map-check.mjs [--tl es] [--inv <file>] [--targets <file>] [--report <file>]  → ghi reports/grammar-inventory[-<tl>].json
+//   --cefrj [--csv f] [--write]: đối chiếu với CEFR-J Grammar Profile (scripts/content-qa/cefrj-grammar.mjs) → content/pipeline/GRAMMAR-CEFRJ.md
 import fs from 'node:fs';
 import path from 'node:path';
 import { loadContent, ROOT } from '../lib/content-load.mjs';
@@ -16,6 +17,7 @@ import { TENSES as ES_TENSES } from '../target/conjugate.mjs';
 import { TENSES as FR_TENSES } from '../target/conj-fr.mjs';
 import { FORMS as JA_TENSES } from '../target/conj-ja.mjs';
 
+if (process.argv.includes('--cefrj')) { await (await import('./cefrj-grammar.mjs')).run(process.argv.slice(2)); process.exit(0); }
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const P = f => path.resolve(ROOT, f), rd = f => fs.readFileSync(P(f), 'utf8');
 const TL = arg('--tl'), TL_TENSES = { es: ES_TENSES, fr: FR_TENSES, ja: JA_TENSES, ko: [], pt: [] }, MIN_TL = { ko: 165, pt: 165 }[TL] || 200; // ko/pt: chuẩn điểm số target (content-score TSTD.grammar = 165), chưa có bộ chia thì tenses rỗng

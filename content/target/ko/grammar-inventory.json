@@ -1,5 +1,5 @@
 {
- "_doc": "Kho điểm ngữ pháp tiếng Hàn (chuẩn Seoul, TOPIK 1–5 ≈ A1–C1) của LexKite. 100% tự soạn: tên điểm, câu \"Can …\" và ví dụ là của LexKite, không chép giáo trình hay danh sách của Viện Quốc ngữ (CONTENT-RULES §1). tenses để trống tới khi bộ chia ko mở rộng (korean-course.md W2); lessons = id bài ko (chưa có → []); kiểm: node scripts/content-qa/grammar-map-check.mjs --tl ko; id điểm KHÔNG đổi/tái dùng.",
+ "_doc": "Kho điểm ngữ pháp tiếng Hàn (chuẩn Seoul, TOPIK 1–6 ≈ A1–C2) của LexKite. 100% tự soạn: tên điểm, câu \"Can …\" và ví dụ là của LexKite, không chép giáo trình hay danh sách của Viện Quốc ngữ (CONTENT-RULES §1). tenses để trống tới khi bộ chia ko mở rộng (korean-course.md W2); lessons = id bài ko (chưa có → []); kiểm: node scripts/content-qa/grammar-map-check.mjs --tl ko; id điểm KHÔNG đổi/tái dùng.",
  "version": 1,
  "areas": {
   "copula": "Copula & existence",
@@ -41,7 +41,28 @@
    "example": "저는 학생이에요.",
    "example_en": "I am a student.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침○) + 이에요 · N(받침×) + 예요",
+   "mistakes": [
+    {
+     "wrong": "저는 학생예요.",
+     "right": "저는 학생이에요."
+    },
+    {
+     "wrong": "저는 학생 안 이에요.",
+     "right": "저는 학생이 아니에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 학생이에요.",
+     "en": "I am a student."
+    },
+    {
+     "s": "제 친구는 가수예요.",
+     "en": "My friend is a singer."
+    }
+   ]
   },
   {
    "id": "topic-eun-neun",
@@ -52,7 +73,28 @@
    "example": "저는 한국 사람이에요.",
    "example_en": "I am Korean.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침○) + 은 · N(받침×) + 는",
+   "mistakes": [
+    {
+     "wrong": "책는 재미있어요.",
+     "right": "책은 재미있어요."
+    },
+    {
+     "wrong": "누구는 왔어요?",
+     "right": "누가 왔어요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 한국 사람이에요.",
+     "en": "I am Korean."
+    },
+    {
+     "s": "오늘은 바빠요.",
+     "en": "Today I am busy."
+    }
+   ]
   },
   {
    "id": "subject-i-ga",
@@ -63,7 +105,28 @@
    "example": "비가 와요.",
    "example_en": "It is raining.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침○) + 이 · N(받침×) + 가 (저 → 제가, 나 → 내가, 누구 → 누가)",
+   "mistakes": [
+    {
+     "wrong": "저가 했어요.",
+     "right": "제가 했어요."
+    },
+    {
+     "wrong": "누구가 왔어요?",
+     "right": "누가 왔어요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 와요.",
+     "en": "It is raining."
+    },
+    {
+     "s": "날씨가 좋아요.",
+     "en": "The weather is nice."
+    }
+   ]
   },
   {
    "id": "object-eul-reul",
@@ -74,7 +137,28 @@
    "example": "저는 물을 마셔요.",
    "example_en": "I drink water.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침○) + 을 · N(받침×) + 를 + V",
+   "mistakes": [
+    {
+     "wrong": "저는 물를 마셔요.",
+     "right": "저는 물을 마셔요."
+    },
+    {
+     "wrong": "저는 개가 좋아해요.",
+     "right": "저는 개를 좋아해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 물을 마셔요.",
+     "en": "I drink water."
+    },
+    {
+     "s": "영화를 봐요.",
+     "en": "I watch a movie."
+    }
+   ]
   },
   {
    "id": "place-e",
@@ -85,7 +169,28 @@
    "example": "저는 서울에 살아요.",
    "example_en": "I live in Seoul.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(장소·시간) + 에 + 있다 / 없다 / 가다 / 오다",
+   "mistakes": [
+    {
+     "wrong": "내일에 가요.",
+     "right": "내일 가요."
+    },
+    {
+     "wrong": "도서관에 공부해요.",
+     "right": "도서관에서 공부해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 서울에 살아요.",
+     "en": "I live in Seoul."
+    },
+    {
+     "s": "세 시에 만나요.",
+     "en": "Let's meet at three."
+    }
+   ]
   },
   {
    "id": "place-eseo",
@@ -96,7 +201,28 @@
    "example": "도서관에서 공부해요.",
    "example_en": "I study at the library.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(장소) + 에서 + V(동작) · N(출발점) + 에서 + 오다",
+   "mistakes": [
+    {
+     "wrong": "지금 집에서 있어요.",
+     "right": "지금 집에 있어요."
+    },
+    {
+     "wrong": "식당에 점심을 먹어요.",
+     "right": "식당에서 점심을 먹어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "도서관에서 공부해요.",
+     "en": "I study at the library."
+    },
+    {
+     "s": "베트남에서 왔어요.",
+     "en": "I came from Vietnam."
+    }
+   ]
   },
   {
    "id": "exist-itda-eopda",
@@ -107,7 +233,28 @@
    "example": "집에 고양이가 있어요.",
    "example_en": "There is a cat at home.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(장소) + 에 + N + 이 / 가 + 있어요 / 없어요",
+   "mistakes": [
+    {
+     "wrong": "집에 고양이가 안 있어요.",
+     "right": "집에 고양이가 없어요."
+    },
+    {
+     "wrong": "교실에 학생을 없어요.",
+     "right": "교실에 학생이 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "집에 고양이가 있어요.",
+     "en": "There is a cat at home."
+    },
+    {
+     "s": "화장실이 어디에 있어요?",
+     "en": "Where is the restroom?"
+    }
+   ]
   },
   {
    "id": "have-itda",
@@ -140,7 +287,28 @@
    "example": "저는 한국어를 공부해요.",
    "example_en": "I study Korean.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 하다 → N + 해요",
+   "mistakes": [
+    {
+     "wrong": "저는 매일 공부하요.",
+     "right": "저는 매일 공부해요."
+    },
+    {
+     "wrong": "도서관이 조용하어요.",
+     "right": "도서관이 조용해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 한국어를 공부해요.",
+     "en": "I study Korean."
+    },
+    {
+     "s": "주말에 뭐 해요?",
+     "en": "What do you do on weekends?"
+    }
+   ]
   },
   {
    "id": "negation-an",
@@ -151,7 +319,28 @@
    "example": "저는 커피를 안 마셔요.",
    "example_en": "I don't drink coffee.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "안 + V / A · N + 안 + 하다",
+   "mistakes": [
+    {
+     "wrong": "저는 주말에 안 공부해요.",
+     "right": "저는 주말에 공부 안 해요."
+    },
+    {
+     "wrong": "저는 그 사람을 안 알아요.",
+     "right": "저는 그 사람을 몰라요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 커피를 안 마셔요.",
+     "en": "I don't drink coffee."
+    },
+    {
+     "s": "오늘은 안 추워요.",
+     "en": "It isn't cold today."
+    }
+   ]
   },
   {
    "id": "negation-ji-anayo",
@@ -371,7 +560,28 @@
    "example": "저는 한국에 가고 싶어요.",
    "example_en": "I want to go to Korea.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(어간) + 고 싶어요 · (다른 사람) V(어간) + 고 싶어 해요",
+   "mistakes": [
+    {
+     "wrong": "동생은 자고 싶어요.",
+     "right": "동생은 자고 싶어 해요."
+    },
+    {
+     "wrong": "물을 마셔고 싶어요.",
+     "right": "물을 마시고 싶어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 한국에 가고 싶어요.",
+     "en": "I want to go to Korea."
+    },
+    {
+     "s": "떡볶이를 먹고 싶어요.",
+     "en": "I want to eat tteokbokki."
+    }
+   ]
   },
   {
    "id": "please-juseyo",
@@ -2009,6 +2219,116 @@
    "can_do_en": "Can use -(으)므로 to give reasons in notices, reports and other formal writing.",
    "example": "비가 많이 오므로 야외 행사를 취소합니다.",
    "example_en": "As it is raining heavily, the outdoor event is cancelled.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "even-if-eul-mangjeong",
+   "level": "C2",
+   "area": "contrast",
+   "name": "-(으)ㄹ망정 (even if; rather than)",
+   "can_do_en": "Can use -(으)ㄹ망정 to concede a hardship while holding firm to what matters.",
+   "example": "굶을망정 남의 도움은 받지 않겠어요.",
+   "example_en": "I would go hungry before I accepted help from others.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "besides-geoniwa",
+   "level": "C2",
+   "area": "conn",
+   "name": "-거니와 (not only … but also; granted that)",
+   "can_do_en": "Can use -거니와 to add a second point in formal speech and writing.",
+   "example": "그 사람은 실력도 뛰어나거니와 성격도 좋습니다.",
+   "example_en": "He is not only highly skilled but also good-natured.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "even-if-eun-deul",
+   "level": "C2",
+   "area": "contrast",
+   "name": "-(으)ㄴ들 (even if; what good would it do)",
+   "can_do_en": "Can use -(으)ㄴ들 to say that even if something happens, it is no use.",
+   "example": "후회한들 소용없어요.",
+   "example_en": "Even if you regret it, it is no use.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "unable-da-motae",
+   "level": "C2",
+   "area": "conn",
+   "name": "-다(가) 못해 (unable to bear any longer; so … that)",
+   "can_do_en": "Can use -다(가) 못해 to say that a limit was reached and something stronger followed.",
+   "example": "참다 못해 화를 냈어요.",
+   "example_en": "Unable to hold back any longer, I lost my temper.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "keep-doing-noramyeon",
+   "level": "C2",
+   "area": "cond",
+   "name": "-노라면 (if one keeps …ing; as one goes on)",
+   "can_do_en": "Can use -노라면 to say what comes if one keeps on doing something.",
+   "example": "이 길을 걷노라면 어린 시절이 떠올라요.",
+   "example_en": "Walking down this road brings back my childhood.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "lest-eul-sera",
+   "level": "C2",
+   "area": "purpose",
+   "name": "-(으)ㄹ세라 (for fear that)",
+   "can_do_en": "Can use -(으)ㄹ세라 to describe acting carefully for fear of something unwanted.",
+   "example": "아기가 깰세라 살금살금 걸었어요.",
+   "example_en": "I walked on tiptoe so the baby would not wake.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "as-i-see-geondae",
+   "level": "C2",
+   "area": "disc",
+   "name": "-건대 (as I see; judging from)",
+   "can_do_en": "Can use -건대 to open a judgement or wish with your own point of view.",
+   "example": "제가 보건대 이 계획은 무리가 있습니다.",
+   "example_en": "In my view, this plan is unrealistic.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "only-eul-ttareumida",
+   "level": "C2",
+   "area": "disc",
+   "name": "-(으)ㄹ 따름이다 (can only; nothing but)",
+   "can_do_en": "Can use -(으)ㄹ 따름이다 to say that one can only feel or do one thing.",
+   "example": "도와주셔서 그저 감사할 따름입니다.",
+   "example_en": "I can only say thank you for your help.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "to-the-point-eul-jigyeong",
+   "level": "C2",
+   "area": "quantity",
+   "name": "-(으)ㄹ 지경이다 (be on the verge of; to the point of)",
+   "can_do_en": "Can use -(으)ㄹ 지경이다 to describe a state on the verge of an extreme.",
+   "example": "일이 너무 많아서 쓰러질 지경이에요.",
+   "example_en": "I have so much work that I am about to collapse.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "good-thing-gie-mangjeongiji",
+   "level": "C2",
+   "area": "unreal",
+   "name": "-기에 망정이지 (it is a good thing that … (otherwise))",
+   "can_do_en": "Can use -기에 망정이지 to say what would have gone wrong but for luck.",
+   "example": "우산을 가져왔기에 망정이지 비를 다 맞을 뻔했어요.",
+   "example_en": "It's lucky I brought an umbrella; I'd have got soaked.",
    "tenses": [],
    "lessons": []
   }

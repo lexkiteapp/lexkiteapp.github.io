@@ -1,31 +1,112 @@
 {
  "copula-ida": {
   "t": "N이에요 / N예요 – « être »",
-  "x": "Cette terminaison polie dit ce qu'est ou qui est quelque chose. Elle se colle au nom : 이에요 après une consonne finale, 예요 après une voyelle : \"저는 학생이에요.\" (Je suis étudiant.) \"제 친구는 가수예요.\" (Mon ami est chanteur.) La question a la même forme, avec une intonation montante : \"이거 책이에요?\" (C'est un livre ?) Ne l'employez pas pour le lieu ou l'existence : c'est 있어요. La négation n'est pas 안 이에요 mais 이 / 가 아니에요."
+  "x": "Cette terminaison polie dit ce qu'est ou qui est quelque chose. Elle se colle au nom : 이에요 après une consonne finale, 예요 après une voyelle : \"저는 학생이에요.\" (Je suis étudiant.) \"제 친구는 가수예요.\" (Mon ami est chanteur.) La question a la même forme, avec une intonation montante : \"이거 책이에요?\" (C'est un livre ?) Ne l'employez pas pour le lieu ou l'existence : c'est 있어요. La négation n'est pas 안 이에요 mais 이 / 가 아니에요. Astuce : regardez la dernière syllabe du nom ; une consonne finale (받침) appelle 이에요.",
+  "mw": [
+   "학생 se termine par une consonne, il faut donc 이에요 ; 예요 ne suit qu'une voyelle.",
+   "이에요 se met à la forme négative avec 이 / 가 아니에요, jamais avec 안."
+  ],
+  "ow": {
+   "예요": "예요 ne suit qu'un nom terminé par une voyelle ; après une consonne finale, utilisez 이에요.",
+   "이에": "이에 est incomplet ; la terminaison polie a toujours besoin de 요 : 이에요.",
+   "가에요": "가 est la particule du sujet, pas une partie de la copule ; 가에요 n'existe pas.",
+   "이에요": "이에요 ne suit qu'un nom terminé par une consonne ; après une voyelle, il se contracte en 예요.",
+   "이예요": "이예요 est une faute d'orthographe fréquente ; écrivez 이에요 après une consonne et 예요 après une voyelle.",
+   "은예요": "은 est la particule du thème et ne s'attache pas à la copule : 은예요 n'existe pas ; après une voyelle, écrivez 예요."
+  }
  },
  "topic-eun-neun": {
   "t": "은 / 는 – particule de thème",
-  "x": "Elle indique de quoi parle la phrase, comme « quant à ». 은 après une consonne finale, 는 après une voyelle : \"저는 한국 사람이에요.\" (Je suis coréen.) \"오늘은 바빠요.\" (Aujourd'hui, je suis occupé.) Elle marque aussi le contraste : \"커피는 좋아해요. 차는 안 좋아해요.\" (Le café, j'aime. Le thé, non.) Elle peut remplacer 이 / 가 et 을 / 를, mais s'ajoute après 에 ou 에서. Pas juste après un mot interrogatif : « qui » se demande avec 누가, jamais 누구는."
+  "x": "Elle indique de quoi parle la phrase, comme « quant à ». 은 après une consonne finale, 는 après une voyelle : \"저는 한국 사람이에요.\" (Je suis coréen.) \"오늘은 바빠요.\" (Aujourd'hui, je suis occupé.) Elle marque aussi le contraste : \"커피는 좋아해요. 차는 안 좋아해요.\" (Le café, j'aime. Le thé, non.) Elle peut remplacer 이 / 가 et 을 / 를, mais s'ajoute après 에 ou 에서. Pas juste après un mot interrogatif : « qui » se demande avec 누가, jamais 누구는. Pour choisir, regardez seulement le son final du nom : 저는, 책은, 동생은.",
+  "mw": [
+   "책 se termine par une consonne, la particule du thème est donc 은, pas 는.",
+   "Un mot interrogatif demande une information nouvelle : il prend 이 / 가 (누가), jamais la particule du thème."
+  ],
+  "ow": {
+   "가": "가 est la particule du sujet, pas celle du thème ; de plus, 저 + 가 devient 제가.",
+   "은": "은 suit une consonne finale ; après une voyelle comme dans 저, utilisez 는.",
+   "이": "이 est la particule du sujet, pas la marque du thème dont ces phrases ont besoin.",
+   "는": "는 suit une voyelle ; après une consonne finale comme dans 책 ou 생, utilisez 은.",
+   "를": "를 marque le complément d'objet d'un verbe ; ici, le nom est le thème, pas un objet.",
+   "을": "을 marque le complément d'objet d'un verbe ; ici, le nom est ce dont parle la phrase."
+  }
  },
  "subject-i-ga": {
   "t": "이 / 가 – particule de sujet",
-  "x": "Elle marque le sujet, souvent une information nouvelle ou la réponse à « qui » ou « lequel ». 이 après une consonne finale, 가 après une voyelle : \"비가 와요.\" (Il pleut.) \"날씨가 좋아요.\" (Il fait beau.) Certains mots changent de forme : 저 devient 제가, 나 devient 내가, 누구 devient 누가 : \"누가 왔어요?\" (Qui est venu ?) \"제가 했어요.\" (C'est moi qui l'ai fait.) Contrairement à 은 / 는, qui pose un thème, 이 / 가 désigne précisément lequel."
+  "x": "Elle marque le sujet, souvent une information nouvelle ou la réponse à « qui » ou « lequel ». 이 après une consonne finale, 가 après une voyelle : \"비가 와요.\" (Il pleut.) \"날씨가 좋아요.\" (Il fait beau.) Certains mots changent de forme : 저 devient 제가, 나 devient 내가, 누구 devient 누가 : \"누가 왔어요?\" (Qui est venu ?) \"제가 했어요.\" (C'est moi qui l'ai fait.) Contrairement à 은 / 는, qui pose un thème, 이 / 가 désigne précisément lequel. Vérifiez d'abord le son final : 비가, 날씨가, mais 선생님이.",
+  "mw": [
+   "Avec 가, 저 devient 제 : 제가. On ne dit jamais 저가.",
+   "누구 et 가 se contractent en 누가 ; 누구가 ne s'emploie pas."
+  ],
+  "ow": {
+   "를": "를 marque l'objet d'une action ; la pluie ou la personne qui vient est le sujet.",
+   "은": "은 pose un thème ; pour désigner le sujet comme information nouvelle, utilisez 이 ou 가.",
+   "이": "이 suit une consonne finale ; après une voyelle comme dans 비 ou 누, utilisez 가.",
+   "가": "가 suit une voyelle ; après une consonne finale comme dans 님, utilisez 이.",
+   "도": "도 signifie « aussi » ; rien dans la phrase n'appelle « aussi »."
+  }
  },
  "object-eul-reul": {
   "t": "을 / 를 – particule d'objet",
-  "x": "Elle marque ce qui subit l'action. 을 après une consonne finale, 를 après une voyelle : \"저는 물을 마셔요.\" (Je bois de l'eau.) \"영화를 봐요.\" (Je regarde un film.) Avec les verbes en 하다, on peut détacher le nom : \"운동을 해요.\" (Je fais du sport.) À l'oral familier, la particule tombe souvent. Erreur fréquente : 좋아하다 prend 을 / 를, mais l'adjectif 좋다 prend 이 / 가 : \"저는 개를 좋아해요.\" (J'aime les chiens.)"
+  "x": "Elle marque ce qui subit l'action. 을 après une consonne finale, 를 après une voyelle : \"저는 물을 마셔요.\" (Je bois de l'eau.) \"영화를 봐요.\" (Je regarde un film.) Avec les verbes en 하다, on peut détacher le nom : \"운동을 해요.\" (Je fais du sport.) À l'oral familier, la particule tombe souvent. Erreur fréquente : 좋아하다 prend 을 / 를, mais l'adjectif 좋다 prend 이 / 가 : \"저는 개를 좋아해요.\" (J'aime les chiens.) Trouvez d'abord l'objet, puis regardez son son final : 물을, 영화를, 책을.",
+  "mw": [
+   "물 se termine par une consonne, la particule de l'objet est donc 을, pas 를.",
+   "좋아하다 est un verbe et prend 을 / 를 ; seul l'adjectif 좋다 prend 이 / 가."
+  ],
+  "ow": {
+   "를": "를 suit une voyelle ; après une consonne finale comme dans 물 ou 책, utilisez 을.",
+   "에": "에 marque un lieu ou un moment, pas ce que l'on boit, regarde ou lit.",
+   "이": "이 marque le sujet ; ce qui subit l'action a besoin de 을 ou 를.",
+   "가": "가 marque le sujet, mais le film est ce que l'on regarde : l'objet.",
+   "는": "는 marque un thème ; l'objet de 봐요 se marque avec 를.",
+   "을": "을 suit une consonne finale ; après une voyelle comme dans 화, utilisez 를.",
+   "에서": "에서 marque le lieu où se fait une action, pas l'objet de 읽어요."
+  }
  },
  "place-e": {
   "t": "에 – lieu, moment, destination",
-  "x": "Une seule forme pour tous les noms, avec ou sans consonne finale. Elle indique où se trouve une chose, où l'on va et quand une chose se passe : \"저는 서울에 살아요.\" (J'habite à Séoul.) \"학교에 가요.\" (Je vais à l'école.) \"세 시에 만나요.\" (Retrouvons-nous à trois heures.) 오늘, 어제, 내일, 지금 et 언제 ne prennent jamais 에 : \"내일 가요.\" (J'y vais demain.) Pour le lieu d'une activité, utilisez 에서."
+  "x": "Une seule forme pour tous les noms, avec ou sans consonne finale. Elle indique où se trouve une chose, où l'on va et quand une chose se passe : \"저는 서울에 살아요.\" (J'habite à Séoul.) \"학교에 가요.\" (Je vais à l'école.) \"세 시에 만나요.\" (Retrouvons-nous à trois heures.) 오늘, 어제, 내일, 지금 et 언제 ne prennent jamais 에 : \"내일 가요.\" (J'y vais demain.) Pour le lieu d'une activité, utilisez 에서. Demandez-vous : quelque chose est-il là, va-t-il là ou se passe-t-il à ce moment ? Si oui, utilisez 에.",
+  "mw": [
+   "Les mots de temps comme 오늘, 어제, 내일 et 지금 ne prennent jamais 에.",
+   "Le lieu où l'on fait une action prend 에서 ; 에 sert pour l'existence, la destination et le temps."
+  ],
+  "ow": {
+   "가": "가 marque le sujet, pas un lieu, un moment ou une destination.",
+   "를": "를 marque un objet ; le lieu où l'on habite ou où l'on va prend 에.",
+   "에서": "에서 marque le lieu d'une action ou un point de départ, pas une destination ni un moment.",
+   "도": "도 signifie « aussi » ; à lui seul, il ne marque ni lieu ni moment.",
+   "이": "이 marque le sujet ; une destination comme 학교 prend 에."
+  }
  },
  "place-eseo": {
   "t": "에서 – lieu d'une action, « de »",
-  "x": "Elle marque le lieu où l'on fait quelque chose, ainsi que le point de départ d'un déplacement. Sa forme ne change pas : \"도서관에서 공부해요.\" (J'étudie à la bibliothèque.) \"식당에서 점심을 먹어요.\" (Je déjeune au restaurant.) \"베트남에서 왔어요.\" (Je viens du Vietnam.) À distinguer de 에, employé avec 있어요, 없어요, 가요, 와요 : \"지금 집에 있어요.\" (Je suis chez moi.) Avec 살다, on entend aussi bien 에 que 에서."
+  "x": "Elle marque le lieu où l'on fait quelque chose, ainsi que le point de départ d'un déplacement. Sa forme ne change pas : \"도서관에서 공부해요.\" (J'étudie à la bibliothèque.) \"식당에서 점심을 먹어요.\" (Je déjeune au restaurant.) \"베트남에서 왔어요.\" (Je viens du Vietnam.) À distinguer de 에, employé avec 있어요, 없어요, 가요, 와요 : \"지금 집에 있어요.\" (Je suis chez moi.) Avec 살다, on entend aussi bien 에 que 에서. Test rapide : si quelqu'un y fait quelque chose, utilisez 에서 ; si quelque chose s'y trouve simplement, utilisez 에.",
+  "mw": [
+   "있다 et 없다 expriment l'existence : le lieu prend donc 에, pas 에서.",
+   "Manger est une action : le lieu où elle se passe prend donc 에서."
+  ],
+  "ow": {
+   "를": "를 marque un objet ; la bibliothèque ou le restaurant est le lieu de l'action.",
+   "에": "에 sert pour l'existence ou la destination ; le lieu où l'on étudie, mange ou se retrouve prend 에서.",
+   "이": "이 marque le sujet, pas le lieu où l'on fait quelque chose.",
+   "가": "가 marque le sujet, pas le lieu où l'on fait quelque chose.",
+   "도": "도 signifie « aussi » ; le lieu de l'action a toujours besoin de 에서."
+  }
  },
  "exist-itda-eopda": {
   "t": "있어요 / 없어요 – il y a / il n'y a pas",
-  "x": "있어요 dit qu'une chose existe ou se trouve quelque part ; 없어요 dit le contraire. La chose prend 이 / 가 et le lieu 에 : \"집에 고양이가 있어요.\" (Il y a un chat à la maison.) \"교실에 학생이 없어요.\" (Il n'y a pas d'élèves en classe.) On peut aussi demander où est une chose : \"화장실이 어디에 있어요?\" (Où sont les toilettes ?) Ne confondez pas avec 이에요, qui dit ce qu'est une chose. La négation de 있어요 est 없어요, pas 안 있어요."
+  "x": "있어요 dit qu'une chose existe ou se trouve quelque part ; 없어요 dit le contraire. La chose prend 이 / 가 et le lieu 에 : \"집에 고양이가 있어요.\" (Il y a un chat à la maison.) \"교실에 학생이 없어요.\" (Il n'y a pas d'élèves en classe.) On peut aussi demander où est une chose : \"화장실이 어디에 있어요?\" (Où sont les toilettes ?) Ne confondez pas avec 이에요, qui dit ce qu'est une chose. La négation de 있어요 est 없어요, pas 안 있어요. 있어요 et 없어요 ne changent jamais selon le sujet : la même forme vaut pour je, tu et ils.",
+  "mw": [
+   "La négation de 있어요 est 없어요 ; 안 있어요 ne s'emploie pas.",
+   "Ce qui existe prend 이 / 가, pas la particule de l'objet 을 / 를."
+  ],
+  "ow": {
+   "아니에요": "아니에요 dit que quelque chose n'est pas X ; pour dire qu'il n'y en a pas, utilisez 없어요.",
+   "없어요": "없어요 signifie « il n'y a pas » ; cette phrase dit qu'il y en a.",
+   "이에요": "이에요 dit ce qu'est une chose ; pour l'existence ou le lieu, utilisez 있어요 ou 없어요.",
+   "있어요": "있어요 signifie « il y a » ; cette phrase dit qu'il n'y a personne.",
+   "좋아요": "좋아요 signifie « c'est bien » ; il ne dit pas si quelque chose existe."
+  }
  },
  "have-itda": {
   "t": "N이 / 가 있어요 – avoir",
@@ -37,11 +118,30 @@
  },
  "hada-haeyo": {
   "t": "하다 → 해요 – verbes en -하다",
-  "x": "Beaucoup de mots sont un nom suivi de 하다, comme 공부하다, 일하다, 요리하다. En langage poli, 하다 devient toujours 해요, jamais 하아요 : \"저는 한국어를 공부해요.\" (J'étudie le coréen.) \"아버지는 은행에서 일해요.\" (Mon père travaille dans une banque.) \"주말에 뭐 해요?\" (Que faites-vous le week-end ?) Pour nier un verbe nom + 하다, placez 안 entre les deux : 공부 안 해요. Les adjectifs suivent la même règle : 조용하다 → 조용해요."
+  "x": "Beaucoup de mots sont un nom suivi de 하다, comme 공부하다, 일하다, 요리하다. En langage poli, 하다 devient toujours 해요, jamais 하아요 : \"저는 한국어를 공부해요.\" (J'étudie le coréen.) \"아버지는 은행에서 일해요.\" (Mon père travaille dans une banque.) \"주말에 뭐 해요?\" (Que faites-vous le week-end ?) Pour nier un verbe nom + 하다, placez 안 entre les deux : 공부 안 해요. Les adjectifs suivent la même règle : 조용하다 → 조용해요. La forme formelle est 합니다 et le passé est 했어요 : 어제 공부했어요 (Hier, j'ai étudié).",
+  "mw": [
+   "Le présent poli de 하다 est toujours 해요 ; 하요 n'est pas une forme correcte.",
+   "Les mots descriptifs en 하다 suivent la même règle : 조용하다 → 조용해요."
+  ],
+  "ow": {
+   "해다요": "해다요 mélange 해 et la terminaison du dictionnaire 다 ; la forme polie est simplement 해요.",
+   "하어요": "하어요 ne s'emploie pas ; 하다 se contracte toujours en 해요.",
+   "하요": "하요 se contente d'enlever 다 et d'ajouter 요, ce qui ne suffit pas ; 하다 devient 해요."
+  }
  },
  "negation-an": {
   "t": "안 + verbe – « ne… pas »",
-  "x": "Placez 안 juste avant un verbe ou un adjectif pour le nier. La terminaison ne change pas ; c'est très courant à l'oral : \"저는 커피를 안 마셔요.\" (Je ne bois pas de café.) \"오늘은 안 추워요.\" (Il ne fait pas froid aujourd'hui.) Avec les verbes nom + 하다, 안 va au milieu : \"주말에는 일 안 해요.\" (Je ne travaille pas le week-end.) 좋아하다 reste entier : 안 좋아해요. Pas de 안 avec 있다, 알다 ou 이다 : utilisez 없다, 모르다, 아니다."
+  "x": "Placez 안 juste avant un verbe ou un adjectif pour le nier. La terminaison ne change pas ; c'est très courant à l'oral : \"저는 커피를 안 마셔요.\" (Je ne bois pas de café.) \"오늘은 안 추워요.\" (Il ne fait pas froid aujourd'hui.) Avec les verbes nom + 하다, 안 va au milieu : \"주말에는 일 안 해요.\" (Je ne travaille pas le week-end.) 좋아하다 reste entier : 안 좋아해요. Pas de 안 avec 있다, 알다 ou 이다 : utilisez 없다, 모르다, 아니다. Pour « ne pas pouvoir », utilisez 못 ; 안 dit seulement qu'on ne fait pas ou qu'on ne fera pas.",
+  "mw": [
+   "Avec les verbes nom + 하다, 안 se place entre le nom et 해요.",
+   "알다 se nie avec 모르다 (몰라요), pas avec 안."
+  ],
+  "ow": {
+   "않": "않 appartient à la négation longue -지 않아요 et ne s'emploie jamais seul devant un verbe.",
+   "없": "없 est le radical de 없다 « ne pas exister » ; il ne peut pas nier un autre verbe.",
+   "아니": "아니 appartient à 아니에요, qui nie les noms, pas les verbes ni les adjectifs.",
+   "못": "못 signifie « ne pas pouvoir » ; la phrase dit seulement que le plat n'est pas épicé."
+  }
  },
  "negation-ji-anayo": {
   "t": "-지 않아요 – négation longue",
@@ -121,7 +221,17 @@
  },
  "want-go-sipda": {
   "t": "-고 싶어요 – vouloir",
-  "x": "Ajoutez 고 싶어요 au radical d'un verbe pour dire ce que vous voulez faire. Même forme après voyelle ou consonne : \"저는 한국에 가고 싶어요.\" (Je veux aller en Corée.) \"떡볶이를 먹고 싶어요.\" (Je veux manger des tteokbokki.) \"뭐 하고 싶어요?\" (Que voulez-vous faire ?) Cela vaut pour le locuteur, ou l'auditeur dans les questions ; pour un tiers, utilisez -고 싶어 해요 : \"동생은 자고 싶어 해요.\" (Mon petit frère veut dormir.) Pour vouloir une chose, ajoutez aussi un verbe."
+  "x": "Ajoutez 고 싶어요 au radical d'un verbe pour dire ce que vous voulez faire. Même forme après voyelle ou consonne : \"저는 한국에 가고 싶어요.\" (Je veux aller en Corée.) \"떡볶이를 먹고 싶어요.\" (Je veux manger des tteokbokki.) \"뭐 하고 싶어요?\" (Que voulez-vous faire ?) Cela vaut pour le locuteur, ou l'auditeur dans les questions ; pour un tiers, utilisez -고 싶어 해요 : \"동생은 자고 싶어 해요.\" (Mon petit frère veut dormir.) Pour vouloir une chose, ajoutez aussi un verbe. Retirez 다 et ajoutez 고 : 가다 → 가고 싶어요.",
+  "mw": [
+   "Pour le souhait de quelqu'un d'autre, utilisez -고 싶어 해요 ; -고 싶어요 est pour celui qui parle.",
+   "고 s'attache au radical nu 마시-, pas à la forme polie 마셔."
+  ],
+  "ow": {
+   "는": "-는 transforme un verbe en déterminant devant un nom ; 싶다 a besoin du connecteur -고.",
+   "면": "-면 signifie « si » ; 싶어요 ne se combine qu'avec -고.",
+   "서": "-서 relie une cause ou une suite ; « vouloir faire » est toujours -고 싶어요.",
+   "니까": "-니까 donne une raison ; il ne peut pas se joindre à 싶어요."
+  }
  },
  "please-juseyo": {
   "t": "-아 / -어 주세요 – veuillez faire",
@@ -718,5 +828,45 @@
  "formal-reason-eumeuro": {
   "t": "-(으)므로 – parce que ; étant donné (formel)",
   "x": "Employez 으므로 après une consonne finale et 므로 après une voyelle ou ㄹ. On donne une raison claire et formelle dans les avis, règlements et rapports : \"비가 많이 오므로 야외 행사를 취소합니다.\" (En raison de la pluie, l'événement est annulé.) \"위험하므로 들어가지 마십시오.\" (Danger : n'entrez pas.) Le passé 었으므로 est possible. À l'oral courant, 아서 / 어서 ou 니까 sont plus naturels."
+ },
+ "even-if-eul-mangjeong": {
+  "t": "-(으)ㄹ망정 – même si ; plutôt que",
+  "x": "Employez 을망정 après une consonne finale et ㄹ망정 après une voyelle ou ㄹ. La première proposition admet une difficulté ou un manque pour que la seconde souligne ce qui reste ferme : \"굶을망정 남의 도움은 받지 않겠어요.\" (Plutôt mourir de faim que d'accepter l'aide des autres.) \"비록 가난할망정 마음만은 부자예요.\" (Je suis peut-être pauvre, mais mon cœur est riche.) Proche de 지언정, mais un peu plus parlé ; il va souvent avec 비록, 아무리 ou 차라리."
+ },
+ "besides-geoniwa": {
+  "t": "-거니와 – non seulement … mais aussi ; certes",
+  "x": "Ajoutez 거니와 directement au radical d'un verbe ou d'un adjectif, ou à 이다 (이거니와) ; le passé est 었거니와. Il ajoute un second point dans le même sens, souvent avec 도, sur un ton soutenu ou écrit : \"그 사람은 실력도 뛰어나거니와 성격도 좋습니다.\" (Il est non seulement très compétent, mais aussi de bon caractère.) \"그는 노래도 잘하거니와 춤도 잘 춰요.\" (Il chante bien et danse bien aussi.) Il peut aussi concéder d'abord un point connu ou admis, avant l'essentiel. À l'oral courant, 고 ou 을 뿐만 아니라 sont plus usuels."
+ },
+ "even-if-eun-deul": {
+  "t": "-(으)ㄴ들 – même si ; à quoi bon",
+  "x": "Ajoutez ㄴ들 aux radicaux terminés par une voyelle et 은들 après une consonne ; les radicaux en ㄹ perdent le ㄹ (알다 → 안들) ; les noms prennent 인들. La première proposition concède et la seconde est souvent négative ou une question rhétorique : \"후회한들 소용없어요.\" (Même si vous le regrettez, cela ne sert à rien.) \"지금 가 본들 이미 문을 닫았을 거예요.\" (Même si j'y vais maintenant, ce sera déjà fermé.) Souvent avec 아무리 et avec 소용없다, 무슨 소용이에요 ou 어쩌겠어요. Ton littéraire ; à l'oral, on dit plutôt 어도 / 아도 pour « même si »."
+ },
+ "unable-da-motae": {
+  "t": "-다(가) 못해 – ne plus pouvoir ; au point de",
+  "x": "Ajoutez 다 못해 (ou 다가 못해) au radical d'un verbe ou d'un adjectif. L'action ou l'état s'est prolongé jusqu'à ce que le locuteur n'en puisse plus, et quelque chose de plus fort a suivi ; avec un adjectif, cela veut dire « non seulement … mais même … » : \"참다 못해 화를 냈어요.\" (Ne pouvant plus me retenir, je me suis mis en colère.) \"그의 태도는 불친절하다 못해 무례하기까지 했어요.\" (Son attitude n'était pas seulement peu aimable, elle était même impolie.) Ne mettez pas le passé 았 avant 다. La seconde proposition est une action ou un état plus fort. 지 못해 (« ne pas pouvoir … ») est une autre construction."
+ },
+ "keep-doing-noramyeon": {
+  "t": "-노라면 – si l'on continue à … ; au fil de",
+  "x": "Ajoutez 노라면 au radical d'un verbe (pas avec 이다, et sans temps). Cela dit que, si l'action se poursuit, un résultat ou une prise de conscience viendra, sur un ton littéraire : \"이 길을 걷노라면 어린 시절이 떠올라요.\" (En marchant sur ce chemin, je me souviens de mon enfance.) \"살아가노라면 좋은 날도 오겠지요.\" (Si nous continuons à vivre, de beaux jours viendront aussi.) La principale exprime d'ordinaire un sentiment, une prise de conscience ou un espoir. Le sujet est le locuteur ou les gens en général. À l'oral, on dit 다 보면."
+ },
+ "lest-eul-sera": {
+  "t": "-(으)ㄹ세라 – de peur que ; de crainte de",
+  "x": "Employez 을세라 après une consonne finale et ㄹ세라 après une voyelle. Le locuteur craint qu'un événement indésirable ne se produise ; la principale décrit donc une action prudente pour l'éviter : \"아기가 깰세라 살금살금 걸었어요.\" (J'ai marché sur la pointe des pieds de peur de réveiller le bébé.) \"넘어질세라 아이의 손을 꼭 잡았어요.\" (J'ai serré fort la main de l'enfant de peur qu'il ne tombe.) C'est littéraire. La première proposition reste au radical simple (sans passé) et la principale est une action réelle, pas un ordre ni une suggestion. À l'oral, on emploie (으)ㄹ까 봐."
+ },
+ "as-i-see-geondae": {
+  "t": "-건대 – à mon avis ; à en juger par",
+  "x": "Ajoutez 건대 à des verbes de pensée, de vision, d'audition ou de souhait (보다, 생각하다, 짐작하다, 바라다). Le locuteur ouvre avec son point de vue puis donne un jugement ou un vœu, en langue soutenue, parlée ou écrite : \"제가 보건대 이 계획은 무리가 있습니다.\" (À mon avis, ce projet est peu réaliste.) \"바라건대 올해에는 모든 가정에 평화가 깃들기를.\" (J'espère que cette année la paix s'installera dans chaque foyer.) Ce n'est pas un connecteur général. On écrit 건대, et non la faute courante 건데. Expressions types : 생각하건대, 보건대, 듣건대, 바라건대."
+ },
+ "only-eul-ttareumida": {
+  "t": "-(으)ㄹ 따름이다 – ne pouvoir que ; rien d'autre que",
+  "x": "Ajoutez (으)ㄹ 따름이다 à un verbe ou un adjectif, ou 일 따름이다 à un nom. Le locuteur n'a rien d'autre à dire ni à faire que ce sentiment ou cette action ; c'est formel et souvent avec 그저 : \"도와주셔서 그저 감사할 따름입니다.\" (Je ne peux que vous remercier de votre aide.) \"이렇게 큰 상을 받다니 그저 영광일 따름입니다.\" (Recevoir un si grand prix est un véritable honneur.) Même sens que -(으)ㄹ 뿐이다 mais plus formel, courant dans les discours et les remerciements. Ne l'employez pas pour de simples faits comme « il n'y en a qu'un »."
+ },
+ "to-the-point-eul-jigyeong": {
+  "t": "-(으)ㄹ 지경이다 – au point de ; sur le point de",
+  "x": "Ajoutez (으)ㄹ 지경이다 à un verbe ou un adjectif. Cela décrit un état si extrême que quelque chose de grave est sur le point d'arriver, généralement avec une proposition de cause : \"일이 너무 많아서 쓰러질 지경이에요.\" (J'ai tellement de travail que je suis sur le point de m'effondrer.) \"배가 너무 고파서 죽을 지경이에요.\" (J'ai tellement faim que j'en mourrais.) Le passé 지경이었다 décrit la situation d'alors. Il décrit en général une situation négative ou difficile, et 지경 est un nom, donc il suit le modificateur 을/ㄹ. Une variante plus douce est 정도."
+ },
+ "good-thing-gie-mangjeongiji": {
+  "t": "-기에 망정이지 – heureusement que … (sinon) ; sans cela",
+  "x": "Ajoutez 기에 망정이지 à un radical au passé ou au présent (았기에 망정이지 est le plus courant). La première partie nomme un fait heureux ; la seconde dit ce qui serait arrivé sans lui : \"우산을 가져왔기에 망정이지 비를 다 맞을 뻔했어요.\" (Heureusement que j'avais un parapluie, sinon j'aurais été trempé.) \"일찍 출발했기에 망정이지 비행기를 놓칠 뻔했어요.\" (Heureusement que nous sommes partis tôt, nous avons failli rater le vol.) La seconde proposition est souvent 뻔했다 ou une phrase du type « sinon ». 었으니 망정이지 est une variante orale. Elle exprime le soulagement, pas le reproche."
  }
 }

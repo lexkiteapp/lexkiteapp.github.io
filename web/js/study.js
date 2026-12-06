@@ -195,7 +195,7 @@
 
   async function undo() {
     const L = session.last; if (!L) return; session.last = null;
-    const c0 = state.cards[L.key]; if (c0) { c0.srs = L.srs; await Cards.update(c0); state.cards[L.key] = c0; }
+    const c0 = state.cards[L.key]; if (c0) { c0.srs = L.srs; c0.rl = L.rl; await Cards.update(c0); state.cards[L.key] = c0; }
     Object.assign(session, { queue: L.queue, done: L.done, again: L.again, missed: L.missed, xp: Math.max(0, session.xp - L.xp) });
     if (session.g && session.g[L.g] > 0) session.g[L.g]--;
     // gỡ lượt ôn & XP vừa cộng
@@ -360,8 +360,9 @@
       const tFly = Date.now();
       const wasNew = c.srs.reps === 0 && !c.srs.last;
       // Lưu trạng thái trước khi chấm → cho phép hoàn tác khi bấm nhầm (như Anki)
-      const snap = { key, srs: JSON.parse(JSON.stringify(c.srs)), queue: session.queue.slice(), done: session.done, again: session.again, missed: session.missed.slice(), wasNew, g };
+      const snap = { key, srs: JSON.parse(JSON.stringify(c.srs)), queue: session.queue.slice(), done: session.done, again: session.again, missed: session.missed.slice(), wasNew, g, rl: c.rl };
       c.srs = SRS.review(c.srs, g);
+      SRS.log(c, g);
       state.cards[key] = c;
       await Cards.update(c);
       state.stats = await Stats.logReview(wasNew);
@@ -418,7 +419,7 @@
     speak: { em: '🎙️', get name() { return t('Luyện phát âm'); }, run: runSpeak },
     esp: { em: '🇪🇸', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'))) }, // phát âm TBN W3 (js/cpack/es-app/pron-ui.js; danh sách chủ đề khi không có m)
     esx: { em: '🇪🇸', get name() { return t('Luyện định dạng DELE/SIELE'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'))) }, // luyện định dạng DELE/SIELE W5 (cpack/es-app/exam-ui.js; không có lv → danh sách đề)
-    esd: { em: '📅', get name() { return t('Luyện tiếng Tây Ban Nha'); }, run: (src, q) => App.need('esday').then(() => App.esday && App.esday(q.get('d'))) }, es: { em: '🇪🇸', get name() { return t('Luyện tiếng Tây Ban Nha'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'))) },
+    esd: { em: '📅', get name() { return t('Luyện tiếng Tây Ban Nha'); }, run: (src, q) => App.need('esday').then(() => App.esday && App.esday(q.get('d'))) }, esl: { em: '🧭', get name() { return t('Kiểm tra trình độ (5 phút)'); }, run: () => App.need('esl').then(() => App.tlpl && App.tlpl('es')) }, frl: { em: '🧭', get name() { return t('Kiểm tra trình độ (5 phút)'); }, run: () => App.need('frl').then(() => App.tlpl && App.tlpl('fr')) }, ptl: { em: '🧭', get name() { return t('Kiểm tra trình độ (5 phút)'); }, run: () => App.need('ptl').then(() => App.tlpl && App.tlpl('pt')) }, es: { em: '🇪🇸', get name() { return t('Luyện tiếng Tây Ban Nha'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'))) },
     frp: { em: '🇫🇷', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'), 'fr')) }, // phát âm tiếng Pháp W3 (cùng cpack/es-app/pron-ui.js, bảng TLX; danh sách chủ đề khi không có m)
     frd: { em: '📅', get name() { return t('Luyện tiếng Pháp'); }, run: (src, q) => App.need('frday').then(() => App.frday && App.frday(q.get('d'))) }, // lộ trình ngày tiếng Pháp W4 (cpack/es-app/day-ui.js, cùng engine esd)
     fr: { em: '🇫🇷', get name() { return t('Luyện tiếng Pháp'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'fr')) }, // luyện tiếng Pháp W2 (cùng js/espr.js, cờ fr_course ở lối vào) // phiên luyện TBN W2b (js/espr.js, cờ es_course ở lối vào)
