@@ -21,7 +21,7 @@ qualityScore: 93
 
 ## How IELTS Speaking Part 1 works
 
-The full Speaking test takes 11–14 minutes and has three parts. Part 1 usually fills the first four to five minutes:
+The full Speaking test takes 11–14 minutes and has three parts. Part 1 usually fills the first four to five minutes: Short pauses are normal, and our [guide to fluency and hesitation in IELTS Speaking](/en/blog/ielts-speaking-fluency-and-hesitation/) explains which ones examiners accept and which ones cost marks.
 
 - The examiner introduces themselves, asks your name and checks your identity.
 - You then answer questions on **two or three familiar topics**.

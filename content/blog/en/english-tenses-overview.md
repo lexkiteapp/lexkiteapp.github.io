@@ -51,7 +51,7 @@ It is an overview, so we link out to longer guides when a point deserves its own
 
 ## English tenses with examples: the grid behind all 12
 
-A tense answers two questions at once. First, **when** is the action: now, before now or after now? Second, **how** do we see it: as a plain fact (simple), as something in progress (continuous), as finished with a link to another moment (perfect), or as an activity that has been going on (perfect continuous)?
+A tense answers two questions at once. First, **when** is the action: now, before now or after now? Second, **how** do we see it: as a plain fact (simple), as something in progress (continuous), as finished with a link to another moment (perfect), or as an activity that has been going on (perfect continuous)? To see one tense choice change the meaning of a very common structure, try our [guide to the have something done causative](/en/blog/have-something-done-causative/).
 
 {{diagram: d2 | Pick a time, pick an aspect, and the verb phrase follows.}}
 

@@ -37,7 +37,7 @@ publishAt: 2027-01-04T19:10:00+05:30
 ---
 In IELTS Writing Task 2 and Speaking Part 3, technology is undeniably one of the most recurring thematic domains. From essays debating algorithmic automation to discussions about surveillance capitalism, examiners assess whether you possess the lexical precision to discuss complex modern phenomena. Memorizing broad, vague terms like *convenient* or *modern machines* will cap your Lexical Resource score at Band 6. Mastering nuanced **ielts vocabulary for technology and ai** terminology unlocks the Band 7 and Band 8 threshold.
 
-High-scoring candidates avoid simplistic slogans. Instead, they deploy precise academic collocations, distinguish between narrow artificial intelligence and general automation, and weigh ethical implications with balanced hedging.
+High-scoring candidates avoid simplistic slogans. Instead, they deploy precise academic collocations, distinguish between narrow artificial intelligence and general automation, and weigh ethical implications with balanced hedging. Work and careers are another frequent theme, and our [IELTS vocabulary for work](/en/blog/ielts-vocabulary-for-work/) offers matching collocations.
 
 ## Why ielts vocabulary for technology and ai matters for Band 7+
 
