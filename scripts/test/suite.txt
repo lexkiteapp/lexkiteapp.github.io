@@ -391,7 +391,6 @@ node scripts/test/lesson-drag.mjs
 node scripts/test/theme-switch.mjs web
 node scripts/test/review-lookup.js web
 node scripts/test/hit-retry.mjs
-node scripts/test/web-vitals.mjs
 node scripts/test/tr-race.mjs
 node scripts/test/topic-leave.mjs
 node scripts/test/tr-packs.mjs

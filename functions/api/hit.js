@@ -139,13 +139,11 @@ export function devOrigin(request) {
 // không tính "đang online"; quá hạn/sai → bỏ (không dồn vào hôm nay). Trả 0 = phiên thường, −1 = bỏ, > 0 = thời điểm gốc.
 export const LATE_MAX = 36 * 3600e3;
 export const lateAt = (b, now) => { if (!b || !b.late) return 0; const t = Math.floor(+b.t0 || 0); return t > now - LATE_MAX && t <= now - 60e3 ? t : -1; };
-// INP (ms) / CLS × 1000 từ web-vitals (web/js/app.js): số nguyên 0 ≤ v < max, còn lại NULL (thiếu/hỏng không ghi đè số đã có – COALESCE(MAX…) trong upsert)
-export const vital = (v, max) => (typeof v === 'number' && v >= 0 && v < max ? Math.round(v) : null);
 const NOT_ROUTE = new Set(['admin']); // trang quản trị không phải "trang của người dùng" – không ghi vào lượt xem/đang xem
 
 export async function setup(db) {
   if (ready) return;
-  await once(db, 'hit', 4, async () => { // lược đồ: chỉ chạy khi đổi phiên bản (_schema.js) – sửa CREATE/ALTER ở đây thì TĂNG số 1
+  await once(db, 'hit', 3, async () => { // lược đồ: chỉ chạy khi đổi phiên bản (_schema.js) – sửa CREATE/ALTER ở đây thì TĂNG số 1
     await db.batch([
       db.prepare('CREATE TABLE IF NOT EXISTS sessions (sid TEXT PRIMARY KEY, vid TEXT, day TEXT NOT NULL, at INTEGER NOT NULL, country TEXT, ref TEXT, dev TEXT, lang TEXT, plat TEXT, path TEXT, dur INTEGER, pages INTEGER, ret INTEGER) WITHOUT ROWID'),
       db.prepare('CREATE INDEX IF NOT EXISTS sessions_day ON sessions (day)'),
@@ -162,8 +160,6 @@ export async function setup(db) {
     await db.prepare('ALTER TABLE sessions ADD COLUMN last_path TEXT').run().catch(() => {}); // trang đang xem lúc gửi gần nhất
     await db.prepare('CREATE INDEX IF NOT EXISTS sessions_last ON sessions (last)').run().catch(() => {});
     await db.prepare('ALTER TABLE sessions ADD COLUMN bot TEXT').run().catch(() => {}); // loại máy tự động (NULL = người thật)
-    await db.prepare('ALTER TABLE sessions ADD COLUMN inp INTEGER').run().catch(() => {}); // INP thật (ms, web-vitals) – cùng dòng phiên, không thêm lượt ghi
-    await db.prepare('ALTER TABLE sessions ADD COLUMN cls INTEGER').run().catch(() => {}); // CLS thật × 1000 (web-vitals)
     await migrate(db).catch(() => {});
   });
   ready = true;
@@ -233,8 +229,8 @@ export async function onRequestPost({ request, env }) {
       if (hb && !late && hitMode(env) === 'hybrid') return ok(); // nhịp "đang online" 3 phút: chỉ AE (Quản trị đọc "đang online" từ AE) – D1 chỉ ghi lúc vào + lúc rời trang
       // Gửi bù: đếm 'hit:late' 1 lần/phiên (chỉ khi sid chưa có) – chạy trước lệnh ghi phiên trong cùng lô
       const batch = late && !bot ? [env.DB.prepare("INSERT INTO ext_events (day, kind, n) SELECT ?1, 'hit:late', 1 WHERE NOT EXISTS (SELECT 1 FROM sessions WHERE sid = ?2) ON CONFLICT (day, kind) DO UPDATE SET n = n + 1").bind(day, sid)] : [];
-      batch.push(env.DB.prepare('INSERT INTO sessions (sid, vid, day, at, country, ref, dev, lang, plat, path, dur, pages, ret, lcp, last, last_path, bot, inp, cls) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13, ?14, ?17, ?15, ?16, ?18, ?19) ON CONFLICT (sid) DO UPDATE SET dur = MAX(COALESCE(dur, 0), ?11), pages = MAX(COALESCE(pages, 0), ?12), lcp = COALESCE(lcp, ?14), inp = COALESCE(MAX(inp, ?18), inp, ?18), cls = COALESCE(MAX(cls, ?19), cls, ?19), last = MAX(COALESCE(last, 0), ?17), last_path = COALESCE(?15, last_path), bot = COALESCE(bot, ?16)')
-        .bind(cut(b.sid, 32), cut(b.vid, 32), day, at, cut(request.cf && request.cf.country, 2) || 'XX', ref, cut(b.dev, 10), cut(b.lang, 8), cut(b.plat, 8), cut(b.path, 60), Math.min(Math.max(+b.dur || 0, 0), 86400), Math.min(Math.max(Math.floor(+b.pages || 1), 1), 999), b.ret ? 1 : 0, +b.lcp > 0 && +b.lcp < 60000 ? Math.round(+b.lcp) : null, route(cut(b.cur || b.path, 40)) || null, bot, late ? Math.min(now, late + Math.min(Math.max(+b.dur || 0, 0), 86400) * 1000) : now, vital(b.inp, 6e4), vital(b.cls, 1e5)));
+      batch.push(env.DB.prepare('INSERT INTO sessions (sid, vid, day, at, country, ref, dev, lang, plat, path, dur, pages, ret, lcp, last, last_path, bot) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13, ?14, ?17, ?15, ?16) ON CONFLICT (sid) DO UPDATE SET dur = MAX(COALESCE(dur, 0), ?11), pages = MAX(COALESCE(pages, 0), ?12), lcp = COALESCE(lcp, ?14), last = MAX(COALESCE(last, 0), ?17), last_path = COALESCE(?15, last_path), bot = COALESCE(bot, ?16)')
+        .bind(cut(b.sid, 32), cut(b.vid, 32), day, at, cut(request.cf && request.cf.country, 2) || 'XX', ref, cut(b.dev, 10), cut(b.lang, 8), cut(b.plat, 8), cut(b.path, 60), Math.min(Math.max(+b.dur || 0, 0), 86400), Math.min(Math.max(Math.floor(+b.pages || 1), 1), 999), b.ret ? 1 : 0, +b.lcp > 0 && +b.lcp < 60000 ? Math.round(+b.lcp) : null, route(cut(b.cur || b.path, 40)) || null, bot, late ? Math.min(now, late + Math.min(Math.max(+b.dur || 0, 0), 86400) * 1000) : now));
       // Lượt xem theo trang/ngày: chỉ phần tăng thêm từ lần gửi trước (tối đa 20 trang, mỗi trang ≤ 200) – cùng 1 lượt gọi D1. Máy tự động: bỏ.
       if (!bot && !hb && b.pv && typeof b.pv === 'object') for (const [k, v] of Object.entries(b.pv).slice(0, 20)) {
         const n = Math.min(Math.floor(+v || 0), 200); if (n > 0 && route(k)) batch.push(env.DB.prepare('INSERT INTO pageviews_day (day, path, n) VALUES (?1, ?2, ?3) ON CONFLICT (day, path) DO UPDATE SET n = n + ?3').bind(day, k, n));

@@ -99,8 +99,6 @@
     'Khoảng thời gian (phần Chi tiết)': 'Date range (Details section)', 'Đang lấy mẫu {p}% người dùng – số phiên/người thực tế ≈ số dưới đây × {x}; tỉ lệ % và trung bình giữ nguyên.': 'Sampling {p}% of users – actual sessions/users ≈ figures below × {x}; percentages and averages are unaffected.',
     'Trực tiếp · hôm nay': 'Live · today', 'Khách theo quốc gia · hôm nay': 'Visitors by country · today', 'Bản đồ khách theo quốc gia hôm nay': 'Map of visitors by country today', 'Không tải được số liệu trực tiếp.': 'Could not load live data.', 'Chi tiết · {r}': 'Details · {r}',
     'Phiên truy cập': 'Sessions', 'Khách (thiết bị)': 'Visitors (devices)', '{n} phiên/khách': '{n} sessions/visitor', 'Thời gian TB/phiên': 'Avg. time/session', 'Trang/phiên': 'Pages/session', 'Khách quay lại': 'Returning visitors',
-    'Core Web Vitals người dùng thật · p75': 'Real-user Core Web Vitals · p75', 'Nhóm': 'Group', 'Phiên': 'Sessions', 'Theo trang vào đầu tiên': 'By landing page', 'Trang × thiết bị': 'Page × device',
-    'Mốc “Tốt”: LCP ≤ 2,5 s · INP ≤ 200 ms · CLS ≤ 0,1 (màu theo p75; % = phiên đạt “Tốt” · số mẫu). Đo bằng web-vitals tự host, đi chung beacon phiên, tính từ ngày triển khai.': '“Good”: LCP ≤ 2.5 s · INP ≤ 200 ms · CLS ≤ 0.1 (colour by p75; % = sessions rated “Good” · samples). Measured with self-hosted web-vitals on the existing session beacon, counted from rollout day.',
     'Thoát ngay (&lt;15 giây, 1 trang)': 'Bounce (&lt;15s, 1 page)', 'LCP thật (tốc độ hiện nội dung)': 'Real-user LCP (content load speed)', 'p75 · {p} phiên đạt “Tốt” (≤ 2,5 s)': 'p75 · {p} of sessions “Good” (≤ 2.5 s)',
     'Nhóm CPM cao': 'High-CPM group', 'Việt Nam': 'Vietnam', 'Nhóm CPM cao (giả định)': 'High-CPM group (assumed)', 'Nước khác': 'Other countries', 'Khách thật trong khoảng đã chọn, đã loại bot và tài khoản quản trị. Danh sách nước: functions/api/_cpm.js.': 'Real visitors in the selected range, excluding bots and admin accounts. Country list: functions/api/_cpm.js.', 'Khách từ ngoài vào trang tĩnh': 'Outside visitors to static pages', 'Nước của khách từ ngoài': 'Their countries', 'Loại trang họ vào': 'Page type they landed on', 'Chưa có lượt nào.': 'No visits yet.',
     'Phiên theo ngày': 'Sessions per day', 'Nguồn truy cập': 'Traffic sources', 'Quốc gia': 'Countries', 'Trang vào đầu tiên': 'Landing pages', 'Tần suất (số phiên mỗi khách)': 'Frequency (sessions per visitor)', '{k} lần': '{k}×',
@@ -1351,15 +1349,6 @@
       setActions('');
       const tabs = `<div class="range-tabs" role="group" aria-label="${esc(L('Khoảng thời gian (phần Chi tiết)'))}">${[1, 7, 30, 90, 365].map(d => `<button type="button" data-d="${d}" aria-pressed="${d === days}">${d === 1 ? L('Hôm nay') : L('{n} ngày', { n: d })}</button>`).join('')}</div>`;
       const T = (l2, val, sub = '') => tile({ l: l2, v: val, s: sub });
-      // Core Web Vitals người dùng thật (p75 theo thiết bị / trang vào đầu tiên – functions/api/_rollup.js vitalsOf); màu theo mốc Google tốt / cần cải thiện / kém
-      const VQ = { lcp: [2500, 4000, v => (v / 1000).toFixed(2) + ' s'], inp: [200, 500, v => v + ' ms'], cls: [100, 250, v => (v / 1000).toFixed(2)] };
-      const vc = (x, f) => { if (!x) return '<td class="muted">–</td>'; const [g, p, fm] = VQ[f]; return `<td><span class="chip ${x.p75 <= g ? 'ok' : x.p75 <= p ? 'warn' : 'bad'}">${fm(x.p75)}</span> <span class="tiny muted">${pct(x.good, x.n)} · ${num(x.n)}</span></td>`; };
-      const vrow = (name, r) => `<tr><th scope="row">${esc(name)}</th><td>${num(r.n)}</td>${vc(r.lcp, 'lcp')}${vc(r.inp, 'inp')}${vc(r.cls, 'cls')}</tr>`;
-      const vtbl = rows => `<div class="tbl-wrap"><table class="tbl"><thead><tr><th scope="col">${L('Nhóm')}</th><th scope="col">${L('Phiên')}</th><th scope="col">LCP</th><th scope="col">INP</th><th scope="col">CLS</th></tr></thead><tbody>${rows}</tbody></table></div>`;
-      const vt = a.vit, vitCard = vt && vt.all ? `<div class="card mt" id="vitCard"><h3>${L('Core Web Vitals người dùng thật · p75')}</h3>${vtbl(vrow(L('Tất cả'), vt.all) + vt.dev.map(r => vrow(r.k || '–', r)).join(''))}
-        <h3 class="mt">${L('Theo trang vào đầu tiên')}</h3>${vtbl(vt.path.map(r => vrow('#/' + (r.k || '–'), r)).join(''))}
-        <details class="mt"><summary>${L('Trang × thiết bị')}</summary>${vtbl(vt.pd.map(r => vrow('#/' + (r.k[0] || '–') + ' · ' + (r.k[1] || '–'), r)).join(''))}</details>
-        <p class="tiny muted">${L('Mốc “Tốt”: LCP ≤ 2,5 s · INP ≤ 200 ms · CLS ≤ 0,1 (màu theo p75; % = phiên đạt “Tốt” · số mẫu). Đo bằng web-vitals tự host, đi chung beacon phiên, tính từ ngày triển khai.')}</p></div>` : '';
       main.innerHTML = `
         ${a.rate < 1 ? `<div class="card" role="note">${ic('info')}${L('Đang lấy mẫu {p}% người dùng – số phiên/người thực tế ≈ số dưới đây × {x}; tỉ lệ % và trung bình giữ nguyên.', { p: Math.round(a.rate * 100), x: Math.round(1 / a.rate) })}</div>` : ''}
         ${l ? `<h2 class="sec-t">${L('Trực tiếp · hôm nay')}</h2><section class="card live-card" id="liveCard">${liveCard(l)}</section>
@@ -1375,7 +1364,6 @@
           ${T(L('Thoát ngay (&lt;15 giây, 1 trang)'), pct(s.bounce, s.s))}
           ${T(L('LCP thật (tốc độ hiện nội dung)'), s.lcp ? (s.lcp / 1000).toFixed(2) + ' s' : '–', s.lcpN ? L('p75 · {p} phiên đạt “Tốt” (≤ 2,5 s)', { p: pct(s.lcpGood, s.lcpN) }) : L('chưa có dữ liệu'))}
         </div>
-        ${vitCard}
         <div class="card mt"><h3>${L('Phiên theo ngày')}</h3>${chart(padDays(a.daily, a.days), 's', L('Phiên theo ngày: {r}', { r: span }))}</div>
         <div class="adm-grid">
           <div class="card"><h3>${L('Nguồn truy cập')}</h3>${bars(a.refs, r => L(r.k), r => r.n, r => ` · ${dur(r.dur)}`)}</div>

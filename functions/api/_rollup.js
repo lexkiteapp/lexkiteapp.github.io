@@ -21,37 +21,7 @@ export const addDays = (d, n) => new Date(dayMs(d) + n * DAY).toISOString().slic
 const dayOf = t => new Date(t + VN).toISOString().slice(0, 10); // = hit.js dayOf (không import để tránh vòng phụ thuộc)
 export const DIMS = ['ref', 'country', 'dev', 'lang', 'plat', 'path'];
 export const DUR_B = d => (d == null ? '30+ phút' : d < 15 ? '<15 giây' : d < 60 ? '15–60 giây' : d < 180 ? '1–3 phút' : d < 600 ? '3–10 phút' : d < 1800 ? '10–30 phút' : '30+ phút'); // = CASE … ELSE (NULL rơi vào ELSE như SQL)
-export const COLS = 'day, vid, at, country, ref, dev, lang, plat, path, dur, pages, ret, lcp, bot, inp, cls';
-// Core Web Vitals người dùng thật (Quản trị › Phân tích): tần suất theo trang mở đầu × thiết bị, ô LCP 100 ms · INP 10 ms · CLS 0,01 (×1000),
-// làm tròn LÊN (p75 không đẹp hơn thật; mốc "Tốt" 2500/200/100 trùng mép ô). Ngày chốt trước bản này không có wv → chỉ tính từ ngày triển khai
-// (không đổi ROLLUP_VER: dựng lại cả lịch sử = thêm lượt ghi D1, mà các ngày đó vốn chưa có INP/CLS).
-export const WV = [['lcp', 100, 2500, 6e4], ['inp', 10, 200, 6e4], ['cls', 10, 100, 1e5]];
-export function wvAdd(acc, x) {
-  let e = null;
-  WV.forEach(([f, st, , mx], i) => {
-    const v = x[f]; if (v == null || v < 0 || v >= mx || (v === 0 && f !== 'cls')) return;
-    if (!e) { const k = key(x.path) + '\t' + key(x.dev); e = acc[k] || (acc[k] = [{}, {}, {}, 0]); e[3]++; }
-    const b = Math.ceil(v / st) * st; e[i][b] = (e[i][b] || 0) + 1;
-  });
-}
-const wvSum = (t, e) => { for (let i = 0; i < 3; i++) for (const [b, n] of Object.entries(e[i])) t[i][b] = (t[i][b] || 0) + n; t[3] += e[3]; };
-const p75 = (h, good) => {
-  const vs = Object.keys(h).map(Number).sort((a, b) => a - b), n = vs.reduce((s, v) => s + h[v], 0); if (!n) return null;
-  const at = Math.floor(n * 0.75); let c = 0, p = null; for (const v of vs) { c += h[v]; if (c > at) { p = v; break; } }
-  return { p75: p, n, good: vs.filter(v => v <= good).reduce((s, v) => s + h[v], 0) };
-};
-/** wv (khoá "path\tdev") → { all, dev[], path[≤15], pd[≤30] }: mỗi dòng { k, n, lcp, inp, cls } với { p75, n, good } (null = chưa có số) */
-export function vitalsOf(wv) {
-  const G = { all: new Map(), dev: new Map(), path: new Map(), pd: new Map() };
-  const add = (g, k, e) => { const t = G[g].get(k) || (G[g].set(k, [{}, {}, {}, 0]), G[g].get(k)); wvSum(t, e); };
-  for (const [k, e] of Object.entries(wv || {})) { const [p, d] = k.split('\t'); add('all', '', e); add('dev', d, e); add('path', p, e); add('pd', k, e); }
-  const rows = (g, lim) => [...G[g]].map(([k, e]) => {
-    const o = { k: g === 'pd' ? k.split('\t').map(unkey) : unkey(k), n: e[3] };
-    WV.forEach(([f, , good], i) => { o[f] = p75(e[i], good); }); return o;
-  }).sort((a, b) => b.n - a.n || (JSON.stringify(a.k) < JSON.stringify(b.k) ? -1 : 1)).slice(0, lim);
-  const all = rows('all', 1)[0] || null; if (all) delete all.k;
-  return { all, dev: rows('dev', 8), path: rows('path', 15), pd: rows('pd', 30) };
-}
+export const COLS = 'day, vid, at, country, ref, dev, lang, plat, path, dur, pages, ret, lcp, bot';
 // Băm ngắn danh sách vid quản trị (FNV-1a) – đổi danh sách → dựng lại các ngày (số liệu "người thật" phải loại đúng tài khoản quản trị hiện tại)
 export const vidsHash = vids => { let h = 0x811c9dc5; for (const c of [...vids].sort().join(',')) { h ^= c.charCodeAt(0); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(36); };
 
@@ -61,12 +31,8 @@ export async function rollupSetup(db) {
 
 /** Dựng bản tổng hợp 1 ngày từ các dòng sessions của ngày đó. adm = Set vid quản trị. */
 export function buildDay(rows, adm) {
-  const r = {
-    s: 0, dS: 0, dN: 0, pS: 0, pN: 0, rS: 0, rN: 0, bo: 0, bN: 0,
-    lg: 0, lz: 0, ln: 0, lh: {}, fr: 0, bk: 0,
-    wv: {},
-    V: [], dm: Object.fromEntries(DIMS.map(d => [d, {}])), hr: new Array(24).fill(0), wd: new Array(7).fill(0), du: {}, ex: {},
-  };
+  const r = { s: 0, dS: 0, dN: 0, pS: 0, pN: 0, rS: 0, rN: 0, bo: 0, bN: 0, lg: 0, lz: 0, ln: 0, lh: {}, fr: 0, bk: 0,
+    V: [], dm: Object.fromEntries(DIMS.map(d => [d, {}])), hr: new Array(24).fill(0), wd: new Array(7).fill(0), du: {}, ex: {} };
   const idx = new Map(), exV = {};
   const vi = vid => { const k = key(vid); let i = idx.get(k); if (i == null) { idx.set(k, i = r.V.length); r.V.push([k, 0, vid != null && adm.has(vid) ? 1 : 0, 0, {}]); } return i; };
   const exAdd = (k, vid) => { const e = r.ex[k] || (r.ex[k] = [0, []]); e[0]++; if (vid != null) (exV[k] || (exV[k] = new Set())).add(vid); };
@@ -86,7 +52,6 @@ export function buildDay(rows, adm) {
     const p1 = x.pages == null ? null : x.pages <= 1, d1 = x.dur == null ? null : x.dur < 15;
     if (p1 === false || d1 === false) r.bN++; else if (p1 && d1) { r.bN++; r.bo++; }
     if (x.lcp != null) { r.lz++; if (x.lcp > 0) { r.ln++; if (x.lcp <= 2500) r.lg++; r.lh[x.lcp] = (r.lh[x.lcp] || 0) + 1; } }
-    wvAdd(r.wv, x);
     for (const d of DIMS) { const m = r.dm[d], k = key(x[d]), e = m[k] || (m[k] = [0, 0, 0, new Set()]); e[0]++; if (x.dur != null) { e[1] += x.dur; e[2]++; } if (x.vid != null) e[3].add(i); }
     r.hr[Math.floor((x.at + VN) / 3600e3) % 24]++;
     r.wd[(Math.floor((x.at + VN) / DAY) + 4) % 7]++;
@@ -155,18 +120,12 @@ export async function loadDays(db, from, adm, now = Date.now()) {
 const avg = (s, n) => (n ? s / n : null);
 /** Gộp các ngày trong [a, z] (z mặc định hết). → tổng hợp người thật (đã loại bot + vid quản trị) */
 export function merge(days, a, z = '9999') {
-  const m = {
-    s: 0, dS: 0, dN: 0, pS: 0, pN: 0, rS: 0, rN: 0, bo: 0, bN: 0,
-    lg: 0, lz: 0, ln: 0, lh: new Map(), fr: 0, bk: 0,
-    wv: {},
-    vids: new Set(), vs: new Map(),
-    dm: Object.fromEntries(DIMS.map(d => [d, new Map()])), hr: new Array(24).fill(0), wd: new Array(7).fill(0), du: new Map(), ex: new Map(), exV: new Set(),
-  };
+  const m = { s: 0, dS: 0, dN: 0, pS: 0, pN: 0, rS: 0, rN: 0, bo: 0, bN: 0, lg: 0, lz: 0, ln: 0, lh: new Map(), fr: 0, bk: 0, vids: new Set(), vs: new Map(),
+    dm: Object.fromEntries(DIMS.map(d => [d, new Map()])), hr: new Array(24).fill(0), wd: new Array(7).fill(0), du: new Map(), ex: new Map(), exV: new Set() };
   for (const [d, r] of days) {
     if (d < a || d > z) continue;
     for (const f of ['s', 'dS', 'dN', 'pS', 'pN', 'rS', 'rN', 'bo', 'bN', 'lg', 'lz', 'ln', 'fr', 'bk']) m[f] += r[f];
     for (const [v, n] of Object.entries(r.lh)) m.lh.set(+v, (m.lh.get(+v) || 0) + n);
-    for (const [k, e] of Object.entries(r.wv || {})) wvSum(m.wv[k] || (m.wv[k] = [{}, {}, {}, 0]), e); // ngày chốt trước bản đo INP/CLS: không có wv
     for (const V of r.V) if (!V[2] && V[1]) { m.vs.set(V[0], (m.vs.get(V[0]) || 0) + V[1]); if (V[0] !== NUL) m.vids.add(V[0]); }
     for (const dim of DIMS) for (const [k, e] of Object.entries(r.dm[dim])) {
       const t = m.dm[dim].get(k) || (m.dm[dim].set(k, { n: 0, dS: 0, dN: 0, v: new Set() }), m.dm[dim].get(k));
