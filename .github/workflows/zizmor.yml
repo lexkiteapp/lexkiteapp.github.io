@@ -12,7 +12,7 @@ on:
 permissions: { contents: read }
 concurrency:
   group: zizmor-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name != 'push' }}
 jobs:
   audit:
     runs-on: ubuntu-latest
