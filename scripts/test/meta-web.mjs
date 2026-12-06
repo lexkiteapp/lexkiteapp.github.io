@@ -20,37 +20,52 @@ const run = async (b, d) => handleMw(b, { env, db: db('123456789012345'), hdr, l
   ok(await run(B, { fetcher: f }) === 'sent' && got.u === GRAPH + '123456789012345/events' && got.o.method === 'POST', 'đủ điều kiện → gửi tới /<pixel>/events');
   ok(JSON.parse(got.o.body).data[0].event_id === B.eid, 'event_id trong thân = event_id client (chống trùng với pixel)'); }
 const never = async () => { throw new Error('không được gọi mạng'); };
-ok(await run({ ...B, c: 'u' }, { fetcher: never }) === 'skip' && await run({ ...B, c: undefined }, { fetcher: never }) === 'skip', 'không đồng ý (c≠y) → không gửi');
+ok(await run({ ...B, c: 'u' }, { fetcher: never }) === 'skip' && await run({ ...B, c: undefined }, { fetcher: never }) === 'skip', 'không đồng ý (c lạ/thiếu) → không gửi');
 ok(await run({ ...B, ev: 'Purchase' }, { fetcher: never }) === 'skip' && await run({ ...B, eid: 'x' }, { fetcher: never }) === 'skip', 'sự kiện lạ / event_id xấu → bỏ');
 ok(await run(B, { fetcher: never, env: {} }) === 'skip', 'thiếu META_CAPI_TOKEN → bỏ');
 ok(await run(B, { fetcher: never, db: db(null) }) === 'off' && await run(B, { fetcher: never, db: db('') }) === 'off' && await run(B, { fetcher: never, db: db('abc') }) === 'off', 'cờ meta_pixel trống/sai = tắt khẩn');
 ok(await run(B, { fetcher: never, limited: async () => true }) === 'limited', 'giới hạn tần suất');
 ok(await run(B, { fetcher: never }) === 'fail', 'lỗi mạng không ném ra ngoài');
-// 3) máy khách (vm): không đồng ý = 0 mạng, 0 script, 0 cookie
-function client(ls, extra = {}) {
-  const calls = { scripts: [], beacons: [], listeners: {} };
-  const doc = { cookie: '_fbp=fb.1.1700000000000.1234567890', head: { appendChild: s => { calls.scripts.push(s.src); setTimeout(() => s.onload && s.onload(), 0); } }, createElement: () => ({}) };
-  const g = { addEventListener: (t, f) => { calls.listeners[t] = f; }, requestIdleCallback: f => f(), location: { search: '', origin: 'https://lexkite.com', pathname: '/en/', protocol: 'https:' }, ...extra };
-  g.self = g;
-  vm.runInNewContext(rd('web/js/meta-pixel.js'), { self: g, document: doc, localStorage: { getItem: k => (k in ls ? ls[k] : null), setItem: (k, v) => { ls[k] = v; } }, navigator: { sendBeacon: (u, b) => { calls.beacons.push(JSON.parse(b)); return true; }, ...(extra.nav || {}) },
-    crypto: { getRandomValues: a => a.fill(7) }, setTimeout: f => f(), location: g.location }, { filename: 'meta-pixel.js' });
-  return { g, calls };
+// 3) máy khách (vm) – đồng ý theo vùng
+function client(ls, { region = 'eea', nav = {}, cfg = '123456789012345', lang = 'en' } = {}) {
+  const calls = { scripts: [], beacons: [], fetches: [], banner: 0, listeners: {} }; let banner = null;
+  const el = () => ({ style: {}, setAttribute() {}, addEventListener() {}, remove() { banner = null; }, set innerHTML(v) { this._h = v; } });
+  const doc = { readyState: 'complete', documentElement: { lang }, cookie: '_fbp=fb.1.1700000000000.1234567890', head: { appendChild: s => { calls.scripts.push(s.src); setTimeout(() => s.onload && s.onload(), 0); } },
+    body: { appendChild: e => { banner = e; calls.banner++; } }, getElementById: () => banner, createElement: () => el(), dispatchEvent() {} };
+  const g = { addEventListener: (t, f) => { calls.listeners[t] = f; }, requestIdleCallback: f => f(), location: { search: '', origin: 'https://lexkite.com', pathname: '/en/', protocol: 'https:' } }; g.self = g;
+  const fetchF = async u => { calls.fetches.push(u); return u === '/api/rg' ? { ok: !!region, json: async () => ({ r: region }) } : { ok: true, json: async () => (cfg ? { meta_pixel: cfg } : {}) }; };
+  vm.runInNewContext(rd('web/js/meta-pixel.js'), { self: g, document: doc, fetch: fetchF, Date, JSON, Array, Uint8Array, localStorage: { getItem: k => (k in ls ? ls[k] : null), setItem: (k, v) => { ls[k] = v; } },
+    navigator: { sendBeacon: (u, b) => { calls.beacons.push(JSON.parse(b)); return true; }, ...nav }, crypto: { getRandomValues: a => a.fill(7) }, setTimeout: f => f(), location: g.location, URL, Event: class {} }, { filename: 'meta-pixel.js' });
+  return { g, calls, ls, banner: () => banner };
 }
-const CFG = JSON.stringify({ v: { meta_pixel: '123456789012345' } }), tick = () => new Promise(r => setTimeout(r, 5));
-for (const [name, ls, extra] of [['chưa chọn', { 'lk.cfg': CFG }, {}], ['tắt', { 'lk.cfg': CFG, 'lk.metaAds': '0' }, {}], ['bé <13', { 'lk.cfg': CFG, 'lk.metaAds': '1', 'lk.u13': '1' }, {}], ['lớp học', { 'lk.cfg': CFG, 'lk.metaAds': '1', 'lk.edu': '1' }, {}],
-  ['DNT', { 'lk.cfg': CFG, 'lk.metaAds': '1' }, { nav: { doNotTrack: '1' } }], ['GPC', { 'lk.cfg': CFG, 'lk.metaAds': '1' }, { nav: { globalPrivacyControl: true } }], ['cờ trống', { 'lk.metaAds': '1' }, {}], ['pixel sai dạng', { 'lk.cfg': JSON.stringify({ v: { meta_pixel: 'x"y' } }), 'lk.metaAds': '1' }, {}],
-  ['công tắc khẩn', { 'lk.cfg': JSON.stringify({ v: { meta_pixel: '123456789012345', ads_kill: '1' } }), 'lk.metaAds': '1' }, {}]]) {
-  const { g, calls } = client({ ...ls }, extra); calls.listeners.load && calls.listeners.load(); calls.listeners['lexkite:signup'] && calls.listeners['lexkite:signup'](); await tick();
-  ok(calls.scripts.length === 0 && calls.beacons.length === 0 && !g.fbq, `${name}: không nạp script Meta, không beacon, không fbq`);
-}
-{ const ls = { 'lk.cfg': CFG, 'lk.metaAds': '1' }, { g, calls } = client(ls); calls.listeners.load(); await tick();
-  ok(calls.scripts.length === 1 && calls.scripts[0] === 'https://connect.facebook.net/en_US/fbevents.js', 'đồng ý: nạp đúng fbevents.js');
-  ok(calls.beacons.length === 1 && calls.beacons[0].t === 'mw' && calls.beacons[0].ev === 'PageView' && calls.beacons[0].c === 'y' && calls.beacons[0].url === 'https://lexkite.com/en/', 'đồng ý: PageView → beacon mw, URL không query');
-  const q = g.fbq.queue.map(a => Array.from(a)); ok(q[0][0] === 'init' && q[0][1] === '123456789012345' && q[0].length === 2, 'fbq init chỉ có mã Pixel (không so khớp nâng cao/PII)');
-  ok(q[1][0] === 'track' && q[1][3].eventID === calls.beacons[0].eid, 'Pixel + CAPI cùng event_id (dedup)');
-  calls.listeners['lexkite:signup'](); await tick(); ok(calls.beacons.length === 2 && calls.beacons[1].ev === 'CompleteRegistration', 'đăng ký → CompleteRegistration');
-  calls.listeners['lexkite:signup'](); await tick(); ok(calls.beacons.length === 2, 'không lặp sự kiện trong cùng ngày');
-  calls.listeners['lexkite:first-win'](); await tick(); ok(calls.beacons.length === 3 && calls.beacons[2].ev === 'Lead', 'bài đầu tiên → Lead'); }
+const tick = () => new Promise(r => setTimeout(r, 10)), none = (c, g) => c.scripts.length === 0 && c.beacons.length === 0 && !g.fbq;
+{ const { g, calls, ls, banner } = client({}); await tick();
+  ok(none(calls, g) && calls.banner === 1 && ls['lk.rg'] === 'eea', 'EEA chưa chọn: hiện banner, 0 script Meta, 0 beacon, 0 fbq (opt-in)');
+  g.LexPixel.choose('1'); await tick();
+  ok(calls.scripts.join() === 'https://connect.facebook.net/en_US/fbevents.js' && calls.beacons.length === 1 && calls.beacons[0].c === 'y' && calls.beacons[0].ev === 'PageView' && calls.beacons[0].url === 'https://lexkite.com/en/', 'EEA bấm Cho phép → nạp fbevents + beacon c:y, URL không query');
+  const q = g.fbq.queue.map(a => Array.from(a)); ok(q[0][0] === 'init' && q[0][1] === '123456789012345' && q[0].length === 2 && q[1][0] === 'track' && q[1][3].eventID === calls.beacons[0].eid, 'init chỉ có mã Pixel; Pixel + CAPI cùng event_id (dedup)');
+  calls.listeners['lexkite:signup'](); await tick(); calls.listeners['lexkite:signup'](); await tick();
+  ok(calls.beacons.length === 2 && calls.beacons[1].ev === 'CompleteRegistration', 'đăng ký → CompleteRegistration, không lặp trong ngày');
+  calls.listeners['lexkite:first-win'](); await tick(); ok(calls.beacons[2].ev === 'Lead', 'bài đầu tiên → Lead'); }
+{ const { g, calls } = client({}); await tick(); g.LexPixel.choose('0'); await tick(); calls.listeners['lexkite:signup'](); await tick(); ok(none(calls, g), 'EEA bấm Từ chối → không bao giờ nạp/gửi'); }
+{ const { g, calls, banner } = client({}, { region: 'us' }); await tick();
+  ok(calls.scripts.length === 1 && calls.beacons.length === 1 && calls.beacons[0].c === 'd' && calls.banner === 1, 'Mỹ chưa chọn: mặc định bật (c:d) + thông báo có nút Từ chối');
+  g.LexPixel.choose('0'); await tick(); calls.listeners['lexkite:signup'](); await tick(); ok(calls.beacons.length === 1, 'Mỹ bấm Không đồng ý → dừng gửi ngay'); }
+{ const { g, calls } = client({}, { region: 'row' }); await tick(); ok(calls.beacons.length === 1 && calls.beacons[0].c === 'd' && calls.banner === 0, 'vùng khác: mặc định bật, không banner (tắt ở Cài đặt)'); }
+const CFGJ = JSON.stringify({ at: Date.now(), v: { meta_pixel: '123456789012345' } });
+for (const [name, ls, o] of [['Mỹ + GPC', {}, { region: 'us', nav: { globalPrivacyControl: true } }], ['Mỹ + DNT', {}, { region: 'us', nav: { doNotTrack: '1' } }], ['EEA bật nhưng GPC', { 'lk.metaAds': '1' }, { nav: { globalPrivacyControl: true } }],
+  ['đã tắt ở Cài đặt', { 'lk.metaAds': '0' }, { region: 'row' }], ['bé <13', { 'lk.u13': '1' }, { region: 'row' }], ['lớp học', { 'lk.edu': '1' }, { region: 'row' }], ['cờ trống', {}, { region: 'row', cfg: '' }],
+  ['pixel sai dạng', {}, { region: 'row', cfg: 'x"y' }], ['không biết vùng', {}, { region: '' }], ['webdriver', {}, { region: 'row', nav: { webdriver: true } }],
+  ['công tắc khẩn', { 'lk.cfg': JSON.stringify({ at: Date.now(), v: { meta_pixel: '123456789012345', ads_kill: '1' } }) }, { region: 'row' }]]) {
+  const { g, calls } = client({ ...ls }, o); await tick(); ok(none(calls, g), `${name}: không nạp script Meta, không beacon, không fbq`); }
+{ const { calls } = client({ 'lk.metaAds': '0' }, { region: 'row' }); await tick(); ok(calls.fetches.length === 0, 'đã tắt: không gọi cả /api/config và /api/rg'); }
+// vùng + cờ: máy chủ tự chặn c:'d' ở EEA, không tin máy khách
+{ const f = async () => ({ ok: true }); const r = c => handleMw({ ...B, c }, { env, db: db('123456789012345'), hdr, limited: async () => false, fetcher: f, country: undefined });
+  const x = (c, country) => handleMw({ ...B, c }, { env, db: db('123456789012345'), hdr, limited: async () => false, fetcher: f, country });
+  ok(await x('d', 'DE') === 'noconsent' && await x('d', 'GB') === 'noconsent' && await x('d', 'CH') === 'noconsent' && await x('d', undefined) === 'noconsent', "server: c:'d' ở EEA/UK/CH/không rõ nước → bỏ");
+  ok(await x('d', 'US') === 'sent' && await x('d', 'VN') === 'sent' && await x('y', 'DE') === 'sent', "server: c:'d' ở Mỹ/VN gửi; c:'y' ở EEA gửi (đã bấm Cho phép)"); }
+{ const rgm = await import('../../functions/api/rg.js'); const call = c => rgm.onRequestGet({ request: { cf: c ? { country: c } : {} } }).json();
+  ok((await call('DE')).r === 'eea' && (await call('GB')).r === 'eea' && (await call('CH')).r === 'eea' && (await call('US')).r === 'us' && (await call('VN')).r === 'row' && (await call(null)).r === 'eea', '/api/rg: EEA+UK+CH → eea, US → us, nơi khác → row, không rõ → eea'); }
 // 4) tĩnh: cờ không bí mật, CSP, chính sách, mặc định tắt
 ok(WEB_EVENTS.every(x => /^[A-Za-z]+$/.test(x)), 'tên sự kiện chuẩn');
 const hd = rd('web/_headers'); ok(/script-src[^;]*connect\.facebook\.net/.test(hd) && /connect-src[^;]*www\.facebook\.com/.test(hd), 'CSP cho phép connect.facebook.net (script) + www.facebook.com (connect)');
