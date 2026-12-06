@@ -113,6 +113,7 @@ for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['light', 'dark
   // Ôn thẻ (#/review → phiên): mặt trước → mặt sau → cuộn tới đáy, thường + chữ lớn (125%) · chỉ ảnh + đo, ép chế độ 'flip' để có thẻ lật như người học thường gặp
   try {
     for (const big of [false, true]) {
+      await page.evaluate(() => { try { window.UI && UI.closeModal && UI.closeModal(); } catch (e) { /* bỏ qua */ } }).catch(() => {}); // modal 'Take Lexkite to your phone' sau bài đầu (máy tính) không che ảnh ôn thẻ
       await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/review/'); await page.waitForTimeout(300);
       await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/review'); await page.waitForTimeout(1200);
       const st0 = await page.$('#view a.btn.primary[href="#/review"], #view a[href="#/review"][class*="primary"], #view a[href="#/review"]'); if (st0 && !(await page.$('#flipBtn'))) { await st0.evaluate(e => e.click()); await page.waitForTimeout(1200); }

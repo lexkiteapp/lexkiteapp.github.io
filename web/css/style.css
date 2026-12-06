@@ -1522,3 +1522,6 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
 .wi-gen { margin-top: .8rem; }
 .wi-gen > summary { color: var(--primary); border: 1.5px dashed color-mix(in srgb, var(--primary) 55%, transparent); background: color-mix(in srgb, var(--primary) 8%, transparent); }
 .wi-more > summary::-webkit-details-marker, .wi-gen > summary::-webkit-details-marker { display: none; }
+.wc-hd .wi-pron { justify-content: flex-start; }
+.wi-gen > summary { flex-wrap: wrap; row-gap: 0; }
+.wi-gen > summary .muted { flex-basis: 100%; font-weight: 500; font-size: .8rem; }
