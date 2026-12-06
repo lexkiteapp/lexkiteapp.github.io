@@ -365,6 +365,7 @@ node scripts/test/fr-exam.mjs
 node scripts/test/pt-exam.mjs
 node scripts/test/ko-exam.mjs
 node scripts/test/pt-practice.mjs
+node scripts/test/skill-acc.mjs
 node scripts/test/grammar-inventory.mjs
 node scripts/grammar/build-lazy-idx.mjs
 node scripts/test/grammar-lazy.mjs
