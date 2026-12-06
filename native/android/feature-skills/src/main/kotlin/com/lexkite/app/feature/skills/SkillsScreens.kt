@@ -351,7 +351,7 @@ fun ReadingListScreen(ui: ReadingUi, a: ReadingActions) {
 
 // ---------------------------------------------------------------- #/read/<id>
 data class ReaderUi(
-    val r: com.lexkite.app.core.skills.Reading, val summary: String, val passage: Reader.Passage, val on: Set<String> = Reader.HL.toSet(), val active: String? = null, val popup: PopupUi? = null, val picks: Map<Int, String> = emptyMap(),
+    val r: com.lexkite.app.core.skills.Reading, val summary: String, val passage: Reader.Passage, val on: Set<String> = Reader.HL.filter { it != "new" }.toSet(), val active: String? = null, val popup: PopupUi? = null, val picks: Map<Int, String> = emptyMap(),
     val graded: Reader.Graded? = null, val reading: Int = -1, val saved: Boolean = false, val confirm: Boolean = false, val playing: Boolean = false,
 )
 class ReaderActions(
