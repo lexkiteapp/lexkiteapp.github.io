@@ -116,6 +116,7 @@ for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['light', 'dark
       await page.evaluate(() => { try { window.UI && UI.closeModal && UI.closeModal(); } catch (e) { /* bỏ qua */ } }).catch(() => {}); // modal 'Take Lexkite to your phone' sau bài đầu (máy tính) không che ảnh ôn thẻ
       await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/review/'); await page.waitForTimeout(300);
       await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/review'); await page.waitForTimeout(1200);
+      await page.evaluate(() => { try { window.UI && UI.closeModal && UI.closeModal(); } catch (e) { /* bỏ qua */ } }).catch(() => {});
       const st0 = await page.$('#view a.btn.primary[href="#/review"], #view a[href="#/review"][class*="primary"], #view a[href="#/review"]'); if (st0 && !(await page.$('#flipBtn'))) { await st0.evaluate(e => e.click()); await page.waitForTimeout(1200); }
       const sel = await page.$('#rmSel'); if (sel) { await sel.selectOption('flip').catch(() => {}); await page.waitForTimeout(500); }
       const sty = big ? await page.addStyleTag({ content: 'html{font-size:125%!important}' }) : null;
