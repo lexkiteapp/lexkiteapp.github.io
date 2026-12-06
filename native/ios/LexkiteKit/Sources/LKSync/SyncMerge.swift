@@ -61,6 +61,9 @@ public enum SyncMerge {
             let winCtx = win["contexts"]?.array ?? [], lc = lose["contexts"]?.array ?? []
             let extra = lc.filter { x in !winCtx.contains { y in textOf(y) == textOf(x) } }
             win["contexts"] = .array(Array((winCtx + extra).prefix(5)))
+            // review log (card.rl): union of both sides, newest 50
+            let rl = Set(((mine["rl"]?.array ?? []) + (c["rl"]?.array ?? [])).map { JSON.orZero($0) }).sorted()
+            if !rl.isEmpty { win["rl"] = .array(rl.suffix(50).map { .number($0) }) }
             out[k] = .object(win)
         }
         // deleted on any device after the card's last activity → drop
