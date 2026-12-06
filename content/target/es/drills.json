@@ -34,6 +34,77 @@
 "es"
 ],
 "en": "I am a student."
+},
+{
+"s": "Tú ___ muy buen amigo.",
+"a": "eres",
+"o": [
+"estás",
+"soy",
+"eres"
+],
+"en": "You are a very good friend."
+},
+{
+"s": "Mis abuelos ___ de Perú.",
+"a": "son",
+"o": [
+"son",
+"es",
+"somos"
+],
+"en": "My grandparents are from Peru."
+},
+{
+"s": "¿De dónde ___ usted, señora Ruiz?",
+"a": "es",
+"o": [
+"es",
+"soy",
+"eres"
+],
+"en": "Where are you from, Mrs. Ruiz?"
+},
+{
+"s": "Lucía y yo ___ enfermeras.",
+"a": "somos",
+"o": [
+"somos",
+"son",
+"estamos"
+],
+"en": "Lucía and I are nurses."
+},
+{
+"s": "Hola, yo ___ Diego, el nuevo profesor.",
+"a": "soy",
+"o": [
+"eres",
+"estoy",
+"es",
+"soy"
+],
+"en": "Hello, I am Diego, the new teacher."
+},
+{
+"s": "Javier y Marta, ¿ustedes ___ cocineros?",
+"a": "son",
+"o": [
+"están",
+"son",
+"somos"
+],
+"en": "Javier and Marta, are you cooks?"
+},
+{
+"s": "El señor de la camisa azul ___ mi jefe.",
+"a": "es",
+"o": [
+"es",
+"está",
+"eres"
+],
+"en": "The man in the blue shirt is my boss."
 }
 ],
 "estar-location": [
@@ -69,6 +140,77 @@
 "estás"
 ],
 "en": "Where is the bathroom?"
+},
+{
+"s": "Yo ___ en la biblioteca ahora.",
+"a": "estoy",
+"o": [
+"soy",
+"estoy",
+"está"
+],
+"en": "I am in the library now."
+},
+{
+"s": "Las llaves ___ debajo de la cama.",
+"a": "están",
+"o": [
+"están",
+"está",
+"son"
+],
+"en": "The keys are under the bed."
+},
+{
+"s": "Camila, ¿___ en la oficina?",
+"a": "estás",
+"o": [
+"estás",
+"eres",
+"estoy"
+],
+"en": "Camila, are you in the office?"
+},
+{
+"s": "Madrid ___ en España.",
+"a": "está",
+"o": [
+"hay",
+"está",
+"están",
+"es"
+],
+"en": "Madrid is in Spain."
+},
+{
+"s": "Mi compañero y yo ___ en el autobús.",
+"a": "estamos",
+"o": [
+"están",
+"estamos",
+"somos"
+],
+"en": "My classmate and I are on the bus."
+},
+{
+"s": "La farmacia ___ al lado del supermercado.",
+"a": "está",
+"o": [
+"es",
+"está",
+"hay"
+],
+"en": "The pharmacy is next to the supermarket."
+},
+{
+"s": "Los niños ___ en el jardín.",
+"a": "están",
+"o": [
+"son",
+"estamos",
+"están"
+],
+"en": "The children are in the garden."
 }
 ],
 "estar-feelings": [
@@ -104,6 +246,77 @@
 "estás"
 ],
 "en": "My mom is sick today."
+},
+{
+"s": "Hoy yo ___ un poco triste.",
+"a": "estoy",
+"o": [
+"estoy",
+"soy",
+"está"
+],
+"en": "Today I am a little sad."
+},
+{
+"s": "¿Cómo ___ tú hoy, Mateo?",
+"a": "estás",
+"o": [
+"estás",
+"eres",
+"está"
+],
+"en": "How are you today, Mateo?"
+},
+{
+"s": "Después del partido, nosotros ___ muy cansados.",
+"a": "estamos",
+"o": [
+"estamos",
+"somos",
+"están"
+],
+"en": "After the game, we are very tired."
+},
+{
+"s": "Mis hermanas ___ nerviosas por el examen.",
+"a": "están",
+"o": [
+"están",
+"son",
+"está"
+],
+"en": "My sisters are nervous about the exam."
+},
+{
+"s": "Hoy mi abuela ___ muy cansada.",
+"a": "está",
+"o": [
+"está",
+"están",
+"es"
+],
+"en": "My grandmother is very tired today."
+},
+{
+"s": "Señor Vega, ¿usted ___ preocupado?",
+"a": "está",
+"o": [
+"estás",
+"está",
+"estoy"
+],
+"en": "Mr. Vega, are you worried?"
+},
+{
+"s": "Antes del partido, los jugadores ___ muy tranquilos.",
+"a": "están",
+"o": [
+"está",
+"son",
+"están",
+"hay"
+],
+"en": "Before the match, the players are very calm."
 }
 ],
 "ser-estar-intro": [
@@ -139,6 +352,76 @@
 "estoy"
 ],
 "en": "We are students."
+},
+{
+"s": "Mi casa ___ en el centro.",
+"a": "está",
+"o": [
+"es",
+"está",
+"hay"
+],
+"en": "My house is downtown."
+},
+{
+"s": "Hoy la tienda ___ cerrada.",
+"a": "está",
+"o": [
+"hay",
+"está",
+"es"
+],
+"en": "Today the store is closed."
+},
+{
+"s": "Elena ___ profesora de música.",
+"a": "es",
+"o": [
+"está",
+"es",
+"eres"
+],
+"en": "Elena is a music teacher."
+},
+{
+"s": "El café ___ frío; no puedo beberlo.",
+"a": "está",
+"o": [
+"hay",
+"está",
+"es"
+],
+"en": "The coffee is cold; I can't drink it."
+},
+{
+"s": "Mis primos ___ de Chile.",
+"a": "son",
+"o": [
+"son",
+"están",
+"es"
+],
+"en": "My cousins are from Chile."
+},
+{
+"s": "Sofía, ¿por qué ___ tú tan contenta hoy?",
+"a": "estás",
+"o": [
+"está",
+"eres",
+"estás"
+],
+"en": "Sofía, why are you so happy today?"
+},
+{
+"s": "Mi abuelo ___ una persona muy amable.",
+"a": "es",
+"o": [
+"está",
+"eres",
+"es"
+],
+"en": "My grandfather is a very kind person."
 }
 ],
 "hay-existence": [
@@ -174,6 +457,76 @@
 "son"
 ],
 "en": "There is no milk in the refrigerator."
+},
+{
+"s": "En mi calle ___ tres restaurantes.",
+"a": "hay",
+"o": [
+"son",
+"hay",
+"están"
+],
+"en": "On my street there are three restaurants."
+},
+{
+"s": "¿___ un cajero automático por aquí?",
+"a": "Hay",
+"o": [
+"Hay",
+"Está",
+"Es"
+],
+"en": "Is there an ATM around here?"
+},
+{
+"s": "En la mochila ___ un cuaderno y dos lápices.",
+"a": "hay",
+"o": [
+"hay",
+"está",
+"es"
+],
+"en": "In the backpack there are a notebook and two pencils."
+},
+{
+"s": "En mi habitación no ___ televisor.",
+"a": "hay",
+"o": [
+"es",
+"está",
+"hay"
+],
+"en": "There is no television in my room."
+},
+{
+"s": "¿Cuántas sillas ___ en la cocina?",
+"a": "hay",
+"o": [
+"son",
+"hay",
+"es"
+],
+"en": "How many chairs are there in the kitchen?"
+},
+{
+"s": "Hoy ___ mucha gente en la playa.",
+"a": "hay",
+"o": [
+"son",
+"hay",
+"es"
+],
+"en": "Today there are a lot of people on the beach."
+},
+{
+"s": "Cerca de la estación ___ unos hoteles baratos.",
+"a": "hay",
+"o": [
+"son",
+"están",
+"hay"
+],
+"en": "Near the station there are some cheap hotels."
 }
 ],
 "present-ar": [
@@ -209,6 +562,76 @@
 "canta"
 ],
 "en": "You (plural) sing very well."
+},
+{
+"s": "Yo ___ el autobús a las ocho.",
+"a": "tomo",
+"o": [
+"tomas",
+"tomo",
+"toma"
+],
+"en": "I take the bus at eight."
+},
+{
+"s": "Tú ___ la guitarra muy bien.",
+"a": "tocas",
+"o": [
+"tocas",
+"toco",
+"toca"
+],
+"en": "You play the guitar very well."
+},
+{
+"s": "Andrés ___ la cocina los sábados.",
+"a": "limpia",
+"o": [
+"limpia",
+"limpian",
+"limpio"
+],
+"en": "Andrés cleans the kitchen on Saturdays."
+},
+{
+"s": "Valeria y yo ___ en el parque los domingos.",
+"a": "caminamos",
+"o": [
+"camina",
+"caminamos",
+"caminan"
+],
+"en": "Valeria and I walk in the park on Sundays."
+},
+{
+"s": "Mis vecinos ___ francés en la universidad.",
+"a": "estudian",
+"o": [
+"estudiamos",
+"estudian",
+"estudia"
+],
+"en": "My neighbors study French at the university."
+},
+{
+"s": "¿Usted ___ inglés?",
+"a": "habla",
+"o": [
+"habla",
+"hablo",
+"hablas"
+],
+"en": "Do you speak English?"
+},
+{
+"s": "Los turistas ___ muchas fotos de la plaza.",
+"a": "sacan",
+"o": [
+"saca",
+"sacamos",
+"sacan"
+],
+"en": "The tourists take many photos of the square."
 }
 ],
 "present-er-ir": [
@@ -244,6 +667,76 @@
 "leen"
 ],
 "en": "I read a cookbook."
+},
+{
+"s": "Todos los viernes nosotros ___ en un restaurante.",
+"a": "comemos",
+"o": [
+"comen",
+"como",
+"comemos"
+],
+"en": "Every Friday we eat at a restaurant."
+},
+{
+"s": "Paula ___ un correo a su abuela cada semana.",
+"a": "escribe",
+"o": [
+"escriben",
+"escribe",
+"escribo"
+],
+"en": "Paula writes an email to her grandmother every week."
+},
+{
+"s": "¿Tú ___ en Bogotá?",
+"a": "vives",
+"o": [
+"vivo",
+"vives",
+"vive"
+],
+"en": "Do you live in Bogotá?"
+},
+{
+"s": "Los niños ___ a leer en la escuela.",
+"a": "aprenden",
+"o": [
+"aprenden",
+"aprende",
+"aprendemos"
+],
+"en": "The children learn to read at school."
+},
+{
+"s": "Cuando hace calor, yo ___ mucho jugo.",
+"a": "bebo",
+"o": [
+"bebe",
+"bebo",
+"bebes"
+],
+"en": "When it is hot, I drink a lot of juice."
+},
+{
+"s": "Mi papá ___ fruta en el mercado.",
+"a": "vende",
+"o": [
+"venden",
+"vendo",
+"vende"
+],
+"en": "My dad sells fruit at the market."
+},
+{
+"s": "Mi amiga y yo ___ la puerta de la tienda a las diez cada día.",
+"a": "abrimos",
+"o": [
+"abre",
+"abren",
+"abrimos"
+],
+"en": "My friend and I open the shop door at ten every day."
 }
 ],
 "present-irregular-yo": [
@@ -279,6 +772,76 @@
 "ponen"
 ],
 "en": "I put the cell phone on the table."
+},
+{
+"s": "Yo siempre ___ ejercicio por la mañana.",
+"a": "hago",
+"o": [
+"haces",
+"hago",
+"hace"
+],
+"en": "I always exercise in the morning."
+},
+{
+"s": "Los domingos yo ___ ejercicio en el parque.",
+"a": "hago",
+"o": [
+"hago",
+"hace",
+"haces"
+],
+"en": "On Sundays I exercise in the park."
+},
+{
+"s": "Yo ___ la mesa antes de cenar.",
+"a": "pongo",
+"o": [
+"pone",
+"pongo",
+"pones"
+],
+"en": "I set the table before dinner."
+},
+{
+"s": "Los viernes por la noche yo ___ con mis amigos.",
+"a": "salgo",
+"o": [
+"salen",
+"salgo",
+"sale"
+],
+"en": "On Friday nights I go out with my friends."
+},
+{
+"s": "Yo ___ la televisión después del trabajo.",
+"a": "veo",
+"o": [
+"ves",
+"ve",
+"veo"
+],
+"en": "I watch television after work."
+},
+{
+"s": "Yo no ___ la respuesta.",
+"a": "sé",
+"o": [
+"sé",
+"sabes",
+"sabe"
+],
+"en": "I don't know the answer."
+},
+{
+"s": "Yo ___ a muchas personas en este barrio.",
+"a": "conozco",
+"o": [
+"conoces",
+"conoce",
+"conozco"
+],
+"en": "I know many people in this neighborhood."
 }
 ],
 "tener-present": [
@@ -314,6 +877,76 @@
 "tengo"
 ],
 "en": "How old are you?"
+},
+{
+"s": "Yo ___ tres primas en Argentina.",
+"a": "tengo",
+"o": [
+"tienes",
+"tiene",
+"tengo"
+],
+"en": "I have three cousins in Argentina."
+},
+{
+"s": "Mis abuelos ___ un perro pequeño.",
+"a": "tienen",
+"o": [
+"tiene",
+"tenemos",
+"tienen"
+],
+"en": "My grandparents have a small dog."
+},
+{
+"s": "Tú ___ una bicicleta roja, ¿verdad?",
+"a": "tienes",
+"o": [
+"tienes",
+"tengo",
+"tiene"
+],
+"en": "You have a red bicycle, right?"
+},
+{
+"s": "Isabel ___ veinticinco años.",
+"a": "tiene",
+"o": [
+"está",
+"tiene",
+"es"
+],
+"en": "Isabel is twenty-five years old."
+},
+{
+"s": "Mi esposo y yo ___ dos hijas.",
+"a": "tenemos",
+"o": [
+"tenemos",
+"tengo",
+"tienen"
+],
+"en": "My husband and I have two daughters."
+},
+{
+"s": "¿Usted ___ una cita hoy?",
+"a": "tiene",
+"o": [
+"tengo",
+"tienes",
+"tiene"
+],
+"en": "Do you have an appointment today?"
+},
+{
+"s": "Quiero un vaso de agua porque ___ mucha sed.",
+"a": "tengo",
+"o": [
+"soy",
+"tengo",
+"estoy"
+],
+"en": "I want a glass of water because I am very thirsty."
 }
 ],
 "ir-present": [
@@ -349,6 +982,76 @@
 "va"
 ],
 "en": "Where are you (plural) going today?"
+},
+{
+"s": "Tú ___ al gimnasio los lunes.",
+"a": "vas",
+"o": [
+"va",
+"voy",
+"vas"
+],
+"en": "You go to the gym on Mondays."
+},
+{
+"s": "Daniela ___ a la panadería temprano.",
+"a": "va",
+"o": [
+"va",
+"van",
+"voy"
+],
+"en": "Daniela goes to the bakery early."
+},
+{
+"s": "Mi familia y yo ___ a la playa en julio.",
+"a": "vamos",
+"o": [
+"van",
+"vamos",
+"va"
+],
+"en": "My family and I go to the beach in July."
+},
+{
+"s": "Hoy yo ___ al médico.",
+"a": "voy",
+"o": [
+"vas",
+"va",
+"voy"
+],
+"en": "Today I am going to the doctor."
+},
+{
+"s": "Los estudiantes ___ al museo con la profesora.",
+"a": "van",
+"o": [
+"vamos",
+"va",
+"van"
+],
+"en": "The students are going to the museum with the teacher."
+},
+{
+"s": "Después de clase, yo voy ___ la cafetería.",
+"a": "a",
+"o": [
+"de",
+"en",
+"a"
+],
+"en": "After class, I go to the cafeteria."
+},
+{
+"s": "El sábado vamos ___ cine.",
+"a": "al",
+"o": [
+"en",
+"a",
+"al"
+],
+"en": "On Saturday we are going to the movies."
 }
 ],
 "stem-change-e-ie": [
@@ -384,6 +1087,76 @@
 "quieren"
 ],
 "en": "We want to go to the movies."
+},
+{
+"s": "Yo ___ un té, por favor.",
+"a": "quiero",
+"o": [
+"quiero",
+"quero",
+"quiere"
+],
+"en": "I want a tea, please."
+},
+{
+"s": "¿Tú ___ francés?",
+"a": "entiendes",
+"o": [
+"entiendes",
+"entiende",
+"entendes"
+],
+"en": "Do you understand French?"
+},
+{
+"s": "Los bancos ___ a las dos.",
+"a": "cierran",
+"o": [
+"cerran",
+"cierra",
+"cierran"
+],
+"en": "The banks close at two."
+},
+{
+"s": "Mi novio ___ viajar en tren.",
+"a": "prefiere",
+"o": [
+"prefieren",
+"prefiere",
+"prefere"
+],
+"en": "My boyfriend prefers to travel by train."
+},
+{
+"s": "Nosotros ___ a trabajar a las nueve.",
+"a": "empezamos",
+"o": [
+"empiezan",
+"empiezamos",
+"empezamos"
+],
+"en": "We start working at nine."
+},
+{
+"s": "Carmen ___ que el examen es fácil.",
+"a": "piensa",
+"o": [
+"pienso",
+"piensa",
+"pensa"
+],
+"en": "Carmen thinks that the exam is easy."
+},
+{
+"s": "Ustedes siempre ___ el partido de ajedrez.",
+"a": "pierden",
+"o": [
+"pierde",
+"pierden",
+"perden"
+],
+"en": "You (plural) always lose the chess game."
 }
 ],
 "stem-change-o-ue": [
@@ -419,6 +1192,76 @@
 "pueden"
 ],
 "en": "We can eat here."
+},
+{
+"s": "Yo ___ en el sofá los domingos.",
+"a": "duermo",
+"o": [
+"duerme",
+"duermo",
+"dormo"
+],
+"en": "I sleep on the sofa on Sundays."
+},
+{
+"s": "¿Cuánto ___ este sombrero?",
+"a": "cuesta",
+"o": [
+"costa",
+"cuesta",
+"cuestan"
+],
+"en": "How much does this hat cost?"
+},
+{
+"s": "Tú ___ a casa a las seis.",
+"a": "vuelves",
+"o": [
+"volves",
+"vuelve",
+"vuelves"
+],
+"en": "You return home at six."
+},
+{
+"s": "Mis tíos ___ en un hotel pequeño.",
+"a": "almuerzan",
+"o": [
+"almuerza",
+"almorzan",
+"almuerzan"
+],
+"en": "My aunt and uncle have lunch in a small hotel."
+},
+{
+"s": "Sara no ___ el número de teléfono.",
+"a": "recuerda",
+"o": [
+"recuerdo",
+"recorda",
+"recuerda"
+],
+"en": "Sara doesn't remember the phone number."
+},
+{
+"s": "Julián y yo ___ la bicicleta en la tienda.",
+"a": "encontramos",
+"o": [
+"encontramos",
+"encuentran",
+"encuentramos"
+],
+"en": "Julián and I find the bicycle in the store."
+},
+{
+"s": "¿Ustedes ___ venir mañana?",
+"a": "pueden",
+"o": [
+"puede",
+"poden",
+"pueden"
+],
+"en": "Can you (plural) come tomorrow?"
 }
 ],
 "reflexive-daily": [
@@ -454,6 +1297,82 @@
 "te"
 ],
 "en": "We go to bed at ten."
+},
+{
+"s": "Camila, ¿a qué hora ___ despiertas?",
+"a": "te",
+"o": [
+"se",
+"me",
+"te"
+],
+"en": "Camila, what time do you wake up?"
+},
+{
+"s": "Después de comer, yo ___ cepillo los dientes.",
+"a": "me",
+"o": [
+"nos",
+"te",
+"me",
+"se"
+],
+"en": "After eating, I brush my teeth."
+},
+{
+"s": "Mis primos ___ levantan tarde los domingos.",
+"a": "se",
+"o": [
+"te",
+"se",
+"me",
+"nos"
+],
+"en": "My cousins get up late on Sundays."
+},
+{
+"s": "Mi esposa y yo ___ vestimos antes del desayuno.",
+"a": "nos",
+"o": [
+"nos",
+"te",
+"se",
+"me"
+],
+"en": "My wife and I get dressed before breakfast."
+},
+{
+"s": "Don Ramón, ¿usted ___ afeita todos los días?",
+"a": "se",
+"o": [
+"se",
+"me",
+"nos",
+"te"
+],
+"en": "Don Ramón, do you shave every day?"
+},
+{
+"s": "Antes de cenar, tú ___ lavas las manos.",
+"a": "te",
+"o": [
+"me",
+"se",
+"te",
+"nos"
+],
+"en": "Before dinner, you wash your hands."
+},
+{
+"s": "Valentina ___ peina delante del espejo.",
+"a": "se",
+"o": [
+"te",
+"nos",
+"se",
+"me"
+],
+"en": "Valentina combs her hair in front of the mirror."
 }
 ],
 "gustar-basic": [
@@ -489,6 +1408,76 @@
 "gustas"
 ],
 "en": "Do you like music?"
+},
+{
+"s": "A Diego le ___ los perros grandes.",
+"a": "gustan",
+"o": [
+"gusta",
+"gusto",
+"gustan"
+],
+"en": "Diego likes big dogs."
+},
+{
+"s": "Nos ___ nadar en el mar.",
+"a": "gusta",
+"o": [
+"gustamos",
+"gustan",
+"gusta"
+],
+"en": "We like to swim in the sea."
+},
+{
+"s": "¿Te ___ estas botas negras?",
+"a": "gustan",
+"o": [
+"gustas",
+"gusta",
+"gustan"
+],
+"en": "Do you like these black boots?"
+},
+{
+"s": "No me ___ el pescado.",
+"a": "gusta",
+"o": [
+"gusto",
+"gustan",
+"gusta"
+],
+"en": "I don't like fish."
+},
+{
+"s": "A mis abuelos les ___ las películas antiguas.",
+"a": "gustan",
+"o": [
+"gusta",
+"gustamos",
+"gustan"
+],
+"en": "My grandparents like old movies."
+},
+{
+"s": "A Lucía le ___ mucho su nueva escuela.",
+"a": "gusta",
+"o": [
+"gustas",
+"gusta",
+"gustan"
+],
+"en": "Lucía likes her new school a lot."
+},
+{
+"s": "A nosotros no nos ___ los días fríos.",
+"a": "gustan",
+"o": [
+"gustan",
+"gustamos",
+"gusta"
+],
+"en": "We don't like cold days."
 }
 ],
 "noun-gender": [
@@ -524,6 +1513,82 @@
 "rojos"
 ],
 "en": "The book is red."
+},
+{
+"s": "___ problema es muy fácil.",
+"a": "El",
+"o": [
+"Los",
+"El",
+"La",
+"Las"
+],
+"en": "The problem is very easy."
+},
+{
+"s": "Dame ___ mano, por favor.",
+"a": "la",
+"o": [
+"los",
+"las",
+"el",
+"la"
+],
+"en": "Give me your hand, please."
+},
+{
+"s": "Hoy es ___ día muy bonito.",
+"a": "un",
+"o": [
+"unos",
+"unas",
+"un",
+"una"
+],
+"en": "Today is a very nice day."
+},
+{
+"s": "La puerta de mi cuarto es ___.",
+"a": "blanca",
+"o": [
+"blancas",
+"blancos",
+"blanca",
+"blanco"
+],
+"en": "The door of my room is white."
+},
+{
+"s": "Tenemos ___ foto de la boda.",
+"a": "una",
+"o": [
+"un",
+"unos",
+"una"
+],
+"en": "We have a photo of the wedding."
+},
+{
+"s": "___ mapa de la ciudad está en la mesa.",
+"a": "El",
+"o": [
+"Una",
+"El",
+"Las",
+"La"
+],
+"en": "The map of the city is on the table."
+},
+{
+"s": "___ ciudad donde vivo es tranquila.",
+"a": "La",
+"o": [
+"La",
+"Las",
+"Los",
+"El"
+],
+"en": "The city where I live is quiet."
 }
 ],
 "noun-plural": [
@@ -557,6 +1622,78 @@
 "profesor"
 ],
 "en": "The teachers at my school are kind."
+},
+{
+"s": "En el jardín hay muchas ___.",
+"a": "flores",
+"o": [
+"flor",
+"flors",
+"flores"
+],
+"en": "There are many flowers in the garden."
+},
+{
+"s": "El hotel tiene veinte ___.",
+"a": "habitaciones",
+"o": [
+"habitaciónes",
+"habitacions",
+"habitaciones"
+],
+"en": "The hotel has twenty rooms."
+},
+{
+"s": "En el río hay muchos ___.",
+"a": "peces",
+"o": [
+"pez",
+"pezes",
+"peces",
+"pezs"
+],
+"en": "There are many fish in the river."
+},
+{
+"s": "Mi gata tiene dos ___ verdes.",
+"a": "ojos",
+"o": [
+"ojos",
+"ojoes",
+"ojo"
+],
+"en": "My cat has two green eyes."
+},
+{
+"s": "La sala tiene cuatro ___ blancas.",
+"a": "paredes",
+"o": [
+"pared",
+"paredes",
+"pareds"
+],
+"en": "The living room has four white walls."
+},
+{
+"s": "Esta calle tiene muchas ___ bonitas.",
+"a": "luces",
+"o": [
+"luzs",
+"luces",
+"luz",
+"luzes"
+],
+"en": "This street has many pretty lights."
+},
+{
+"s": "En la oficina hay seis ___ nuevos.",
+"a": "relojes",
+"o": [
+"relojs",
+"relojes",
+"reloj"
+],
+"en": "There are six new clocks in the office."
 }
 ],
 "definite-articles": [
@@ -592,6 +1729,83 @@
 "El"
 ],
 "en": "The windows are open."
+},
+{
+"s": "___ sol brilla hoy.",
+"a": "El",
+"o": [
+"La",
+"Los",
+"El",
+"Las"
+],
+"en": "The sun is shining today."
+},
+{
+"s": "___ luna está muy bonita esta noche.",
+"a": "La",
+"o": [
+"Las",
+"El",
+"La",
+"Los"
+],
+"en": "The moon looks very pretty tonight."
+},
+{
+"s": "___ zapatos de Andrés están debajo de la cama.",
+"a": "Los",
+"o": [
+"Los",
+"La",
+"El",
+"Las"
+],
+"en": "Andrés's shoes are under the bed."
+},
+{
+"s": "Abre ___ ventanas, por favor.",
+"a": "las",
+"o": [
+"la",
+"las",
+"los",
+"el"
+],
+"en": "Open the windows, please."
+},
+{
+"s": "¿Dónde está ___ baño?",
+"a": "el",
+"o": [
+"las",
+"los",
+"el",
+"la"
+],
+"en": "Where is the bathroom?"
+},
+{
+"s": "___ manzanas de esta tienda son muy dulces.",
+"a": "Las",
+"o": [
+"Las",
+"La",
+"Los",
+"El"
+],
+"en": "The apples from this store are very sweet."
+},
+{
+"s": "Todos ___ días camino al trabajo.",
+"a": "los",
+"o": [
+"los",
+"la",
+"las",
+"el"
+],
+"en": "I walk to work every day."
 }
 ],
 "indefinite-articles": [
@@ -627,6 +1841,83 @@
 "unas"
 ],
 "en": "In the house there is a pretty garden."
+},
+{
+"s": "Quiero comer ___ naranja.",
+"a": "una",
+"o": [
+"un",
+"unos",
+"unas",
+"una"
+],
+"en": "I want to eat an orange."
+},
+{
+"s": "Javier busca ___ apartamento pequeño.",
+"a": "un",
+"o": [
+"un",
+"unos",
+"una",
+"unas"
+],
+"en": "Javier is looking for a small apartment."
+},
+{
+"s": "Hay ___ sillas libres al fondo.",
+"a": "unas",
+"o": [
+"unos",
+"una",
+"unas",
+"un"
+],
+"en": "There are some free chairs at the back."
+},
+{
+"s": "Tengo ___ amigos en Chile.",
+"a": "unos",
+"o": [
+"unas",
+"unos",
+"una",
+"un"
+],
+"en": "I have some friends in Chile."
+},
+{
+"s": "Mi tía es dueña de ___ tienda de ropa.",
+"a": "una",
+"o": [
+"unas",
+"unos",
+"un",
+"una"
+],
+"en": "My aunt owns a clothing store."
+},
+{
+"s": "Necesito ___ vaso de agua.",
+"a": "un",
+"o": [
+"un",
+"unas",
+"unos",
+"una"
+],
+"en": "I need a glass of water."
+},
+{
+"s": "En el parque hay ___ árboles muy altos.",
+"a": "unos",
+"o": [
+"una",
+"un",
+"unas",
+"unos"
+],
+"en": "In the park there are some very tall trees."
 }
 ],
 "adjective-agreement": [
@@ -662,6 +1953,83 @@
 "mexicana"
 ],
 "en": "I have two Mexican friends."
+},
+{
+"s": "Las sopas de mi abuelo son ___.",
+"a": "deliciosas",
+"o": [
+"deliciosas",
+"delicioso",
+"deliciosos",
+"deliciosa"
+],
+"en": "My grandfather's soups are delicious."
+},
+{
+"s": "Mi apartamento es ___.",
+"a": "pequeño",
+"o": [
+"pequeños",
+"pequeñas",
+"pequeño",
+"pequeña"
+],
+"en": "My apartment is small."
+},
+{
+"s": "Paula está ___ hoy porque trabajó mucho.",
+"a": "cansada",
+"o": [
+"cansadas",
+"cansada",
+"cansados",
+"cansado"
+],
+"en": "Paula is tired today because she worked a lot."
+},
+{
+"s": "Los exámenes de esta clase son muy ___.",
+"a": "largos",
+"o": [
+"larga",
+"largos",
+"largo",
+"largas"
+],
+"en": "The exams in this class are very long."
+},
+{
+"s": "Quiero una camiseta ___.",
+"a": "amarilla",
+"o": [
+"amarillo",
+"amarillas",
+"amarilla",
+"amarillos"
+],
+"en": "I want a yellow T-shirt."
+},
+{
+"s": "Mis hermanas son muy ___.",
+"a": "altas",
+"o": [
+"altos",
+"alta",
+"alto",
+"altas"
+],
+"en": "My sisters are very tall."
+},
+{
+"s": "Las chicas ___ de la foto son mis primas.",
+"a": "altas",
+"o": [
+"altos",
+"alto",
+"alta",
+"altas"
+],
+"en": "The tall girls in the photo are my cousins."
 }
 ],
 "possessive-short": [
@@ -697,6 +2065,78 @@
 "nuestros"
 ],
 "en": "We live with our grandmother."
+},
+{
+"s": "Yo tengo un gato. ___ gato se llama Sol.",
+"a": "Mi",
+"o": [
+"Mis",
+"Tu",
+"Mi"
+],
+"en": "I have a cat. My cat is called Sol."
+},
+{
+"s": "Tú tienes dos primas, ¿verdad? ¿Cómo se llaman ___ primas?",
+"a": "tus",
+"o": [
+"tu",
+"mis",
+"tus"
+],
+"en": "You have two cousins, right? What are your cousins' names?"
+},
+{
+"s": "Elena visita a ___ abuelos; ella los quiere mucho.",
+"a": "sus",
+"o": [
+"su",
+"mis",
+"sus"
+],
+"en": "Elena visits her grandparents; she loves them very much."
+},
+{
+"s": "Nosotros tenemos un jardín. ___ jardín es pequeño.",
+"a": "Nuestro",
+"o": [
+"Nuestros",
+"Nuestra",
+"Nuestras",
+"Nuestro"
+],
+"en": "We have a garden. Our garden is small."
+},
+{
+"s": "Carlos está con ___ novia en el cine; él la invitó.",
+"a": "su",
+"o": [
+"mi",
+"sus",
+"su"
+],
+"en": "Carlos is at the movies with his girlfriend; he invited her."
+},
+{
+"s": "Nosotras guardamos ___ bicicletas en el garaje de nuestra casa.",
+"a": "nuestras",
+"o": [
+"nuestras",
+"nuestros",
+"nuestra",
+"nuestro"
+],
+"en": "We keep our bicycles in the garage of our house."
+},
+{
+"s": "Yo no encuentro ___ llaves.",
+"a": "mis",
+"o": [
+"nuestro",
+"mis",
+"mi"
+],
+"en": "I can't find my keys."
 }
 ],
 "demonstratives": [
@@ -732,6 +2172,80 @@
 "eso"
 ],
 "en": "I like that shirt, the one you are wearing."
+},
+{
+"s": "___ libro que tengo aquí es de Marta.",
+"a": "Este",
+"o": [
+"Esto",
+"Estos",
+"Esta",
+"Este"
+],
+"en": "This book I have here is Marta's."
+},
+{
+"s": "¿Ves ___ montañas allá, a lo lejos?",
+"a": "aquellas",
+"o": [
+"aquella",
+"aquellos",
+"aquellas"
+],
+"en": "Do you see those mountains over there in the distance?"
+},
+{
+"s": "Pásame ___ vaso que está ahí, a tu lado, por favor.",
+"a": "ese",
+"o": [
+"ese",
+"esos",
+"esa",
+"eso"
+],
+"en": "Pass me that glass there next to you, please."
+},
+{
+"s": "___ flores que tengo aquí son para ti.",
+"a": "Estas",
+"o": [
+"Esta",
+"Estas",
+"Estos"
+],
+"en": "These flowers I have here are for you."
+},
+{
+"s": "¿Cuánto cuestan ___ pantalones que están ahí, cerca de ti?",
+"a": "esos",
+"o": [
+"esos",
+"ese",
+"esas"
+],
+"en": "How much are those pants there, near you?"
+},
+{
+"s": "___ edificio que está allá, muy lejos, es un hospital.",
+"a": "Aquel",
+"o": [
+"Aquellos",
+"Aquello",
+"Aquella",
+"Aquel"
+],
+"en": "That building over there, very far away, is a hospital."
+},
+{
+"s": "Aquí, en ___ habitación donde estoy, hace calor.",
+"a": "esta",
+"o": [
+"estas",
+"este",
+"esta",
+"esto"
+],
+"en": "Here, in this room where I am, it is hot."
 }
 ],
 "subject-pronouns": [
@@ -767,6 +2281,77 @@
 "Nosotros"
 ],
 "en": "They live in Quito, but I live in Lima."
+},
+{
+"s": "___ me llamo Daniela.",
+"a": "Yo",
+"o": [
+"Yo",
+"Él",
+"Tú"
+],
+"en": "My name is Daniela."
+},
+{
+"s": "Pablo es médico y ___ es enfermera; se llama Rosa.",
+"a": "ella",
+"o": [
+"él",
+"yo",
+"ella"
+],
+"en": "Pablo is a doctor and she is a nurse; her name is Rosa."
+},
+{
+"s": "Señor Gómez, ¿___ quiere un café?",
+"a": "usted",
+"o": [
+"yo",
+"tú",
+"ustedes",
+"usted"
+],
+"en": "Mr. Gómez, would you like a coffee?"
+},
+{
+"s": "Mi padre cocina muy bien; ___ prepara la cena.",
+"a": "él",
+"o": [
+"ellos",
+"él",
+"ella"
+],
+"en": "My father cooks very well; he makes dinner."
+},
+{
+"s": "Niños, ¿___ tienen hambre?",
+"a": "ustedes",
+"o": [
+"nosotros",
+"tú",
+"ustedes"
+],
+"en": "Children, are you hungry?"
+},
+{
+"s": "Marta y Carmen son doctoras; ___ trabajan en un hospital.",
+"a": "ellas",
+"o": [
+"ellas",
+"ella",
+"ellos"
+],
+"en": "Marta and Carmen are doctors; they work at a hospital."
+},
+{
+"s": "Mi amiga y yo somos vegetarianas; ___ no comemos carne.",
+"a": "nosotras",
+"o": [
+"ustedes",
+"ellas",
+"nosotras"
+],
+"en": "My friend and I are vegetarians; we don't eat meat."
 }
 ],
 "question-words": [
@@ -802,6 +2387,77 @@
 "Cuándo"
 ],
 "en": "How many siblings do you have?"
+},
+{
+"s": "¿___ es tu profesora? Es la señora Ruiz.",
+"a": "Quién",
+"o": [
+"Quién",
+"Dónde",
+"Cuándo"
+],
+"en": "Who is your teacher? It is Mrs. Ruiz."
+},
+{
+"s": "¿___ es tu cumpleaños? En mayo.",
+"a": "Cuándo",
+"o": [
+"Quién",
+"Cuántos",
+"Cuándo",
+"Dónde"
+],
+"en": "When is your birthday? In May."
+},
+{
+"s": "¿___ quieres beber? Un jugo de piña.",
+"a": "Qué",
+"o": [
+"Quién",
+"Dónde",
+"Qué"
+],
+"en": "What do you want to drink? A pineapple juice."
+},
+{
+"s": "¿___ está tu papá? Está muy bien, gracias.",
+"a": "Cómo",
+"o": [
+"Quién",
+"Cuándo",
+"Cómo"
+],
+"en": "How is your dad? He is very well, thank you."
+},
+{
+"s": "¿___ años tiene tu hijo? Tiene cinco.",
+"a": "Cuántos",
+"o": [
+"Cuánto",
+"Cuántos",
+"Cuántas"
+],
+"en": "How old is your son? He is five."
+},
+{
+"s": "¿___ personas hay en tu familia?",
+"a": "Cuántas",
+"o": [
+"Cuántas",
+"Cuánta",
+"Cuántos"
+],
+"en": "How many people are there in your family?"
+},
+{
+"s": "¿De ___ eres? Soy de Guatemala.",
+"a": "dónde",
+"o": [
+"dónde",
+"cuándo",
+"quién"
+],
+"en": "Where are you from? I am from Guatemala."
 }
 ],
 "yes-no-questions": [
@@ -836,6 +2492,76 @@
 "hablan"
 ],
 "en": "Do you speak Spanish?"
+},
+{
+"s": "¿Trabajas los sábados? Sí, ___ los sábados.",
+"a": "trabajo",
+"o": [
+"trabajas",
+"trabaja",
+"trabajo"
+],
+"en": "Do you work on Saturdays? Yes, I work on Saturdays."
+},
+{
+"s": "¿Comes carne? No, ___ como carne.",
+"a": "no",
+"o": [
+"tú",
+"sí",
+"no"
+],
+"en": "Do you eat meat? No, I don't eat meat."
+},
+{
+"s": "¿Estudian ustedes francés? Sí, ___ francés.",
+"a": "estudiamos",
+"o": [
+"estudiamos",
+"estudian",
+"estudias"
+],
+"en": "Do you study French? Yes, we study French."
+},
+{
+"s": "¿Tienes un lápiz? ___, tengo uno. Toma.",
+"a": "Sí",
+"o": [
+"Si",
+"Sí",
+"No"
+],
+"en": "Do you have a pencil? Yes, I have one. Here you are."
+},
+{
+"s": "Julia, ¿___ café? Sí, tomo café por la mañana.",
+"a": "tomas",
+"o": [
+"tomo",
+"tomas",
+"toman"
+],
+"en": "Julia, do you drink coffee? Yes, I drink coffee in the morning."
+},
+{
+"s": "¿Está abierta la farmacia? No, ___ cerrada.",
+"a": "está",
+"o": [
+"estás",
+"está",
+"estoy"
+],
+"en": "Is the pharmacy open? No, it is closed."
+},
+{
+"s": "¿Viven tus padres en Sevilla? No, ___ en Madrid.",
+"a": "viven",
+"o": [
+"vives",
+"viven",
+"vivo"
+],
+"en": "Do your parents live in Seville? No, they live in Madrid."
 }
 ],
 "negation-no": [
@@ -869,6 +2595,76 @@
 "y"
 ],
 "en": "They do not have a car."
+},
+{
+"s": "Estoy a dieta: yo ___ como pasteles.",
+"a": "no",
+"o": [
+"sin",
+"no",
+"nada"
+],
+"en": "I am on a diet: I do not eat cakes."
+},
+{
+"s": "Lucía ___ habla francés, solo habla español.",
+"a": "no",
+"o": [
+"sin",
+"nada",
+"no"
+],
+"en": "Lucía does not speak French; she only speaks Spanish."
+},
+{
+"s": "Hoy es domingo y las tiendas ___ abren; están cerradas.",
+"a": "no",
+"o": [
+"sin",
+"nada",
+"no"
+],
+"en": "Today is Sunday and the shops do not open; they are closed."
+},
+{
+"s": "___, gracias, no quiero más sopa.",
+"a": "No",
+"o": [
+"Sin",
+"No",
+"Ningún"
+],
+"en": "No, thank you, I do not want more soup."
+},
+{
+"s": "Diego ___ sabe nadar, por eso tiene miedo del agua.",
+"a": "no",
+"o": [
+"no",
+"nada",
+"sin"
+],
+"en": "Diego does not know how to swim, so he is afraid of the water."
+},
+{
+"s": "¿Por qué ___ quieres venir a la fiesta? ¿Estás cansado?",
+"a": "no",
+"o": [
+"no",
+"nada",
+"sin"
+],
+"en": "Why don't you want to come to the party? Are you tired?"
+},
+{
+"s": "El ascensor está roto y ___ funciona.",
+"a": "no",
+"o": [
+"nada de",
+"sin",
+"no"
+],
+"en": "The elevator is broken and does not work."
 }
 ],
 "prep-a-de-en": [
@@ -901,6 +2697,76 @@
 "con"
 ],
 "en": "I am going to the beach on Saturday."
+},
+{
+"s": "Las llaves están ___ la mesa.",
+"a": "en",
+"o": [
+"de",
+"en",
+"a"
+],
+"en": "The keys are on the table."
+},
+{
+"s": "Javier llega ___ Madrid desde Sevilla esta noche.",
+"a": "a",
+"o": [
+"de",
+"a",
+"con"
+],
+"en": "Javier arrives in Madrid from Seville tonight."
+},
+{
+"s": "Este café es ___ Colombia; lo producen allí.",
+"a": "de",
+"o": [
+"a",
+"de",
+"en"
+],
+"en": "This coffee is from Colombia; they produce it there."
+},
+{
+"s": "Por la mañana los niños van ___ la escuela.",
+"a": "a",
+"o": [
+"en",
+"de",
+"a"
+],
+"en": "In the morning the children go to school."
+},
+{
+"s": "Mi padre trabaja ___ un hospital.",
+"a": "en",
+"o": [
+"de",
+"a",
+"en"
+],
+"en": "My father works in a hospital."
+},
+{
+"s": "Salgo ___ casa a las siete y llego a la oficina a las ocho.",
+"a": "de",
+"o": [
+"en",
+"a",
+"de"
+],
+"en": "I leave home at seven and get to the office at eight."
+},
+{
+"s": "En verano vamos ___ Perú para visitar a mis tíos.",
+"a": "a",
+"o": [
+"en",
+"a",
+"de"
+],
+"en": "In summer we go to Peru to visit my aunt and uncle."
 }
 ],
 "contractions-al-del": [
@@ -936,6 +2802,83 @@
 "a la"
 ],
 "en": "The office is far from downtown."
+},
+{
+"s": "Los domingos Camila va ___ parque con su perro.",
+"a": "al",
+"o": [
+"a el",
+"al",
+"a la",
+"del"
+],
+"en": "On Sundays Camila goes to the park with her dog."
+},
+{
+"s": "La entrada ___ cine está a la derecha.",
+"a": "del",
+"o": [
+"del",
+"de el",
+"de la",
+"al"
+],
+"en": "The entrance to the cinema is on the right."
+},
+{
+"s": "La farmacia está al lado ___ supermercado.",
+"a": "del",
+"o": [
+"de la",
+"de el",
+"al",
+"del"
+],
+"en": "The pharmacy is next to the supermarket."
+},
+{
+"s": "Esta tarde llamo ___ médico.",
+"a": "al",
+"o": [
+"a el",
+"a la",
+"del",
+"al"
+],
+"en": "This afternoon I am calling the doctor."
+},
+{
+"s": "El color ___ coche es rojo.",
+"a": "del",
+"o": [
+"de la",
+"al",
+"del",
+"de el"
+],
+"en": "The color of the car is red."
+},
+{
+"s": "Después ___ desayuno, leo el periódico.",
+"a": "del",
+"o": [
+"del",
+"al",
+"de el",
+"de la"
+],
+"en": "After breakfast, I read the newspaper."
+},
+{
+"s": "Mateo invita ___ profesor a la fiesta.",
+"a": "al",
+"o": [
+"al",
+"a el",
+"a la",
+"del"
+],
+"en": "Mateo invites the teacher to the party."
 }
 ],
 "numbers-0-100": [
@@ -971,6 +2914,78 @@
 "sesenta"
 ],
 "en": "After seventy-nine comes eighty."
+},
+{
+"s": "Diez más cinco son ___.",
+"a": "quince",
+"o": [
+"cinco",
+"cincuenta",
+"quince"
+],
+"en": "Ten plus five is fifteen."
+},
+{
+"s": "Una semana tiene ___ días.",
+"a": "siete",
+"o": [
+"nueve",
+"ocho",
+"seis",
+"siete"
+],
+"en": "A week has seven days."
+},
+{
+"s": "Tres por diez son ___.",
+"a": "treinta",
+"o": [
+"tres",
+"treinta",
+"trece"
+],
+"en": "Three times ten is thirty."
+},
+{
+"s": "Un año tiene ___ meses.",
+"a": "doce",
+"o": [
+"dos",
+"veinte",
+"doce"
+],
+"en": "A year has twelve months."
+},
+{
+"s": "Cien menos uno son ___.",
+"a": "noventa y nueve",
+"o": [
+"ochenta y nueve",
+"noventa y nueve",
+"noventa y uno"
+],
+"en": "One hundred minus one is ninety-nine."
+},
+{
+"s": "Una hora tiene ___ minutos.",
+"a": "sesenta",
+"o": [
+"seis",
+"sesenta",
+"dieciséis",
+"setenta"
+],
+"en": "An hour has sixty minutes."
+},
+{
+"s": "La mitad de cuarenta y dos es ___.",
+"a": "veintiuno",
+"o": [
+"veintidós",
+"doce",
+"veintiuno"
+],
+"en": "Half of forty-two is twenty-one."
 }
 ],
 "time-clock": [
@@ -1006,6 +3021,76 @@
 "hora"
 ],
 "en": "It is half past three."
+},
+{
+"s": "___ la una en punto.",
+"a": "Es",
+"o": [
+"Están",
+"Son",
+"Es"
+],
+"en": "It is exactly one o'clock."
+},
+{
+"s": "Son ___ cinco de la mañana.",
+"a": "las",
+"o": [
+"los",
+"la",
+"las"
+],
+"en": "It is five in the morning."
+},
+{
+"s": "Son las dos y ___: las dos y quince.",
+"a": "cuarto",
+"o": [
+"cuarto",
+"cuatro",
+"cuarta"
+],
+"en": "It is a quarter past two: two fifteen."
+},
+{
+"s": "Son las nueve ___ diez: faltan diez minutos para las nueve.",
+"a": "menos",
+"o": [
+"menos",
+"más",
+"y"
+],
+"en": "It is ten to nine: there are ten minutes left until nine."
+},
+{
+"s": "La clase de música empieza a ___ cuatro.",
+"a": "las",
+"o": [
+"los",
+"la",
+"las"
+],
+"en": "The music class starts at four."
+},
+{
+"s": "¿Qué hora ___? Son las seis.",
+"a": "es",
+"o": [
+"son",
+"es",
+"está"
+],
+"en": "What time is it? It is six o'clock."
+},
+{
+"s": "Son las siete ___ veinte: las siete y veinte.",
+"a": "y",
+"o": [
+"o",
+"y",
+"menos"
+],
+"en": "It is twenty past seven: seven twenty."
 }
 ],
 "days-months-dates": [
@@ -1038,6 +3123,76 @@
 "a"
 ],
 "en": "My birthday is on July tenth."
+},
+{
+"s": "Después del viernes viene el ___.",
+"a": "sábado",
+"o": [
+"domingo",
+"sábado",
+"jueves"
+],
+"en": "After Friday comes Saturday."
+},
+{
+"s": "El primer mes del año es ___.",
+"a": "enero",
+"o": [
+"febrero",
+"diciembre",
+"enero"
+],
+"en": "The first month of the year is January."
+},
+{
+"s": "Antes del jueves está el ___.",
+"a": "miércoles",
+"o": [
+"miércoles",
+"viernes",
+"martes"
+],
+"en": "Before Thursday there is Wednesday."
+},
+{
+"s": "Navidad es el veinticinco de ___.",
+"a": "diciembre",
+"o": [
+"diciembre",
+"noviembre",
+"enero"
+],
+"en": "Christmas is on December twenty-fifth."
+},
+{
+"s": "Tengo clase de baile ___ lunes: voy cada semana.",
+"a": "los",
+"o": [
+"las",
+"el de",
+"los"
+],
+"en": "I have dance class on Mondays: I go every week."
+},
+{
+"s": "Hoy es domingo, así que mañana es ___.",
+"a": "lunes",
+"o": [
+"martes",
+"lunes",
+"sábado"
+],
+"en": "Today is Sunday, so tomorrow is Monday."
+},
+{
+"s": "El último mes del año es ___.",
+"a": "diciembre",
+"o": [
+"diciembre",
+"enero",
+"noviembre"
+],
+"en": "The last month of the year is December."
 }
 ],
 "weather-hacer": [
@@ -1072,6 +3227,76 @@
 "está"
 ],
 "en": "When it rains, I use an umbrella."
+},
+{
+"s": "En enero ___ mucho frío en Burgos.",
+"a": "hace",
+"o": [
+"es",
+"está",
+"hace"
+],
+"en": "In January it is very cold in Burgos."
+},
+{
+"s": "Hoy ___ sol; vamos al parque.",
+"a": "hace",
+"o": [
+"es",
+"hace",
+"llueve"
+],
+"en": "Today it is sunny; let's go to the park."
+},
+{
+"s": "No veo la calle porque ___ mucha niebla.",
+"a": "hay",
+"o": [
+"hay",
+"es",
+"está"
+],
+"en": "I cannot see the street because it is very foggy."
+},
+{
+"s": "En la playa siempre ___ mucho viento.",
+"a": "hace",
+"o": [
+"está",
+"llueve",
+"hace"
+],
+"en": "At the beach it is always very windy."
+},
+{
+"s": "Lleva el paraguas, porque está ___.",
+"a": "lloviendo",
+"o": [
+"lloviendo",
+"llueve",
+"lluvia"
+],
+"en": "Take the umbrella, because it is raining."
+},
+{
+"s": "En abril ___ mucho en mi ciudad; todo está mojado.",
+"a": "llueve",
+"o": [
+"llueve",
+"hay",
+"hace"
+],
+"en": "In April it rains a lot in my city; everything is wet."
+},
+{
+"s": "¿Qué tiempo ___ hoy en Quito?",
+"a": "hace",
+"o": [
+"está",
+"es",
+"hace"
+],
+"en": "What is the weather like today in Quito?"
 }
 ],
 "muy-mucho": [
@@ -1106,6 +3331,76 @@
 "mucha"
 ],
 "en": "She walks very fast."
+},
+{
+"s": "Mi abuela cocina ___ bien.",
+"a": "muy",
+"o": [
+"mucho",
+"muy",
+"mucha"
+],
+"en": "My grandmother cooks very well."
+},
+{
+"s": "Los fines de semana leo ___.",
+"a": "mucho",
+"o": [
+"mucha",
+"mucho",
+"muy"
+],
+"en": "On weekends I read a lot."
+},
+{
+"s": "Estas maletas son ___ pesadas.",
+"a": "muy",
+"o": [
+"mucho",
+"muchas",
+"muy"
+],
+"en": "These suitcases are very heavy."
+},
+{
+"s": "Pablo trabaja ___ y llega tarde a casa.",
+"a": "mucho",
+"o": [
+"muy",
+"mucha",
+"mucho"
+],
+"en": "Pablo works a lot and gets home late."
+},
+{
+"s": "El hotel está ___ cerca de la estación.",
+"a": "muy",
+"o": [
+"mucha",
+"muy",
+"mucho"
+],
+"en": "The hotel is very close to the station."
+},
+{
+"s": "Me gusta ___ esta canción.",
+"a": "mucho",
+"o": [
+"muy",
+"muchos",
+"mucho"
+],
+"en": "I like this song a lot."
+},
+{
+"s": "Las niñas están ___ contentas con el regalo.",
+"a": "muy",
+"o": [
+"muy",
+"mucho",
+"muchas"
+],
+"en": "The girls are very happy with the present."
 }
 ],
 "tambien-tampoco": [
@@ -1138,6 +3433,76 @@
 "tanto"
 ],
 "en": "I like ice cream. Me too."
+},
+{
+"s": "Carlos no sabe cocinar y yo ___ sé cocinar.",
+"a": "tampoco",
+"o": [
+"tanto",
+"también",
+"tampoco"
+],
+"en": "Carlos cannot cook and I cannot cook either."
+},
+{
+"s": "Valeria vive en Bogotá y su primo ___ vive allí.",
+"a": "también",
+"o": [
+"tanto",
+"también",
+"tampoco"
+],
+"en": "Valeria lives in Bogotá and her cousin lives there too."
+},
+{
+"s": "—No quiero salir hoy. —Yo ___.",
+"a": "tampoco",
+"o": [
+"también",
+"tampoco",
+"tanto"
+],
+"en": "\"I do not want to go out today.\" \"Me neither.\""
+},
+{
+"s": "—Estoy muy cansado. —Yo ___.",
+"a": "también",
+"o": [
+"tanto",
+"también",
+"tampoco"
+],
+"en": "\"I am very tired.\" \"Me too.\""
+},
+{
+"s": "—No me gusta el pescado. —A mí ___.",
+"a": "tampoco",
+"o": [
+"también",
+"tanto",
+"tampoco"
+],
+"en": "\"I do not like fish.\" \"Me neither.\""
+},
+{
+"s": "Tengo un gato y ___ tengo dos peces.",
+"a": "también",
+"o": [
+"tan",
+"también",
+"tampoco"
+],
+"en": "I have a cat and I also have two fish."
+},
+{
+"s": "Marta no tiene bicicleta. Su hermano ___ tiene bicicleta.",
+"a": "tampoco",
+"o": [
+"tanto",
+"tampoco",
+"también"
+],
+"en": "Marta does not have a bicycle. Her brother does not have a bicycle either."
 }
 ],
 "formal-usted": [
@@ -1173,6 +3538,76 @@
 "nosotros"
 ],
 "en": "Doctor, do you have time now?"
+},
+{
+"s": "Señora García, ¿dónde ___ usted?",
+"a": "vive",
+"o": [
+"vive",
+"vives",
+"vivo"
+],
+"en": "Mrs. García, where do you live?"
+},
+{
+"s": "Tomás, tú ___ mi mejor amigo.",
+"a": "eres",
+"o": [
+"eres",
+"soy",
+"es"
+],
+"en": "Tomás, you are my best friend."
+},
+{
+"s": "Perdone, señor, ¿___ usted ayuda?",
+"a": "necesita",
+"o": [
+"necesito",
+"necesita",
+"necesitas"
+],
+"en": "Excuse me, sir, do you need help?"
+},
+{
+"s": "Señora García, ¿___ usted las gafas de sol?",
+"a": "tiene",
+"o": [
+"tengo",
+"tiene",
+"tienes"
+],
+"en": "Mrs García, do you have the sunglasses?"
+},
+{
+"s": "Profesor Ruiz, ¿puede ___ repetir, por favor?",
+"a": "usted",
+"o": [
+"usted",
+"yo",
+"tú"
+],
+"en": "Professor Ruiz, could you repeat that, please?"
+},
+{
+"s": "Sofi, ¿___ quieres un refresco? Eres mi mejor amiga.",
+"a": "tú",
+"o": [
+"él",
+"tú",
+"usted"
+],
+"en": "Sofi, do you want a soft drink? You are my best friend."
+},
+{
+"s": "Buenos días, señor director. ¿Cómo se ___ usted?",
+"a": "llama",
+"o": [
+"llama",
+"llamo",
+"llamas"
+],
+"en": "Good morning, Mr. Director. What is your name?"
 }
 ],
 "basic-connectors": [
@@ -1205,6 +3640,76 @@
 "porque"
 ],
 "en": "Do you want tea or coffee?"
+},
+{
+"s": "No voy a la piscina ___ tengo un resfriado.",
+"a": "porque",
+"o": [
+"o",
+"porque",
+"pero"
+],
+"en": "I am not going to the pool because I have a cold."
+},
+{
+"s": "Quiero comprar la camisa, ___ no tengo dinero.",
+"a": "pero",
+"o": [
+"porque",
+"o",
+"pero"
+],
+"en": "I want to buy the shirt, but I do not have money."
+},
+{
+"s": "En mi mochila hay un libro ___ también un cuaderno.",
+"a": "y",
+"o": [
+"o",
+"y",
+"porque"
+],
+"en": "In my backpack there is a book and also a notebook."
+},
+{
+"s": "Solo puedes elegir uno: ¿el rojo ___ el azul?",
+"a": "o",
+"o": [
+"porque",
+"o",
+"y"
+],
+"en": "You can only choose one: the red one or the blue one?"
+},
+{
+"s": "Bebo mucha agua ___ tengo sed.",
+"a": "porque",
+"o": [
+"pero",
+"o",
+"porque"
+],
+"en": "I drink a lot of water because I am thirsty."
+},
+{
+"s": "El restaurante es bueno, ___ es muy caro.",
+"a": "pero",
+"o": [
+"porque",
+"o",
+"pero"
+],
+"en": "The restaurant is good, but it is very expensive."
+},
+{
+"s": "Elena canta ___ baila al mismo tiempo: hace las dos cosas.",
+"a": "y",
+"o": [
+"o",
+"y",
+"pero"
+],
+"en": "Elena sings and dances at the same time: she does both things."
 }
 ],
 "ir-a-near-future": [
@@ -1240,6 +3745,76 @@
 "voy"
 ],
 "en": "My friends are going to travel in December."
+},
+{
+"s": "¿Tú ___ a llamar a Andrés esta tarde?",
+"a": "vas",
+"o": [
+"va",
+"vas",
+"voy"
+],
+"en": "Are you going to call Andrés this afternoon?"
+},
+{
+"s": "El tren ___ a salir en cinco minutos.",
+"a": "va",
+"o": [
+"va",
+"van",
+"vas"
+],
+"en": "The train is going to leave in five minutes."
+},
+{
+"s": "Voy ___ comprar fruta en el mercado.",
+"a": "a",
+"o": [
+"de",
+"a",
+"en"
+],
+"en": "I am going to buy fruit at the market."
+},
+{
+"s": "El sábado mi prima y yo vamos a ___ una película.",
+"a": "ver",
+"o": [
+"viendo",
+"ver",
+"vemos"
+],
+"en": "On Saturday my cousin and I are going to watch a movie."
+},
+{
+"s": "¿Ustedes ___ a tomar el autobús?",
+"a": "van",
+"o": [
+"vamos",
+"van",
+"vais"
+],
+"en": "Are you going to take the bus?"
+},
+{
+"s": "Daniela va a ___ a su abuela mañana.",
+"a": "visitar",
+"o": [
+"visitar",
+"visitando",
+"visita"
+],
+"en": "Daniela is going to visit her grandmother tomorrow."
+},
+{
+"s": "Después de cenar, yo voy a ___ los platos.",
+"a": "lavar",
+"o": [
+"lavo",
+"lavando",
+"lavar"
+],
+"en": "After dinner, I am going to wash the dishes."
 }
 ],
 "pret-regular": [
