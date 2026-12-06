@@ -46,6 +46,7 @@ const answerPlacement = async page => { await page.click('#go'); await page.wait
   ok(/s=goal/.test(await P.hash()), 'bước 1 có hash riêng');
   await P.page.click('[data-track]'); await sleep(300);
   await P.page.click('#obNext'); await see(P.page, '[data-lv]');
+  ok(/Day 1|Ngày 1/.test(await P.page.evaluate(() => (document.querySelector('#go') || {}).innerText || '')), 'bước trình độ: chưa chạm gì, nút chính là Bắt đầu Ngày 1 (mặc định từ cơ bản)');
   await P.page.click('[data-lv]:not([data-lv="test"])');
   await steps(P.page); await P.page.click('#go');
   ok(await hashIs(P.page, /^#\/practice\/[a-z]+\?src=topic%3A/, 15000), 'xong thiết lập → vào THẲNG bài 1 (bước đầu của Ngày 1), không dừng ở trang tổng: ' + await P.hash());
@@ -138,8 +139,8 @@ for (const h of ['#/tests', '#/dict/hello']) {
 for (const done of [false, true]) {
   const P = await open('#/welcome/setup');
   await see(P.page, '#obNext'); await P.page.click('[data-track]'); await sleep(250);
-  await steps(P.page); await P.page.click('#go');
-  ok(await hashIs(P.page, /^#\/placement/, 15000) && await see(P.page, '#plSkip') && await see(P.page, '.pl-inv .tslot'), 'chưa chọn trình độ → lời mời 5 phút có Ama + Bỏ qua');
+  await steps(P.page); await P.page.click('[data-lv="test"]'); await sleep(250); await P.page.click('#go');
+  ok(await hashIs(P.page, /^#\/placement/, 15000) && await see(P.page, '#plSkip') && await see(P.page, '.pl-inv .tslot'), 'chọn "Làm bài kiểm tra đầu vào" → lời mời 5 phút có Ama + Bỏ qua');
   if (done) {
     await answerPlacement(P.page);
     ok(await see(P.page, '.pl-result a[href="#/home"]', 30000), 'làm xong: kết quả có nút về Hôm nay');
