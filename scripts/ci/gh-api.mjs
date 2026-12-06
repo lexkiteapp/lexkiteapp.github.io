@@ -7,13 +7,17 @@
 //     coi là "PR đóng"/lỗi thật: hết lượt thử → thoát 75 (EX_TEMPFAIL) + thông báo "rate-limited", không in body giả.
 //   - Đường dẫn bắt đầu bằng "/" (tương đối api.github.com); "--repo" thêm tiền tố /repos/lexkiteapp/lexkiteapp.github.io.
 // Token: GITHUB_TOKEN | GH_TOKEN | `gh auth token`. Không bao giờ in token. Thoát: 0 ok · 1 lỗi HTTP thật (in mã + body) · 75 hạn mức.
-// Dùng như thư viện: import { ghApi } from './gh-api.mjs'. Test: scripts/test/gh-api.mjs.
+// Dùng như thư viện: import { ghApi, ghFetch, ghJson, ghList } from './gh-api.mjs' – CLIENT DUY NHẤT cho script tự động (R3 06/12; test scripts/test/gh-client.mjs):
+//   ghFetch(url, init) → Response (chờ hạn mức theo retry-after/reset, thử lại 5xx/socket, đếm quota; lớp mỏng trong lib/retry5xx.mjs)
+//   ghJson(url, init) → body JSON hoặc ném GhError{status, rateLimited}; ghList(url, key?) → LUÔN mảng hoặc ném GhError (lỗi {message} không bị coi là mảng: main-red-retry `.filter is not a function`).
+//   Lỗi 403/429 do hạn mức → GhError.rateLimited=true (KHÔNG phải lỗi quyền/PR đóng): nơi gọi bỏ lượt, không đỏ. Test: scripts/test/gh-api.mjs.
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { ghFetch as retryFetch } from '../lib/retry5xx.mjs';   // vòng nhập với retry5xx.mjs (nó nhập isRateLimited ở đây): chỉ dùng lúc gọi hàm, không lúc nạp
 
 export const FLOOR = +(process.env.GH_API_FLOOR || 500), MIN_POLL = Math.max(300, +(process.env.GH_API_MIN_POLL || 300));
 export const REPO = 'lexkiteapp/lexkiteapp.github.io';
@@ -81,4 +85,29 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   if (r.rateLimited) console.error('rate-limited: trả bản đệm cũ');
   process.stdout.write((typeof r.body === 'string' ? r.body : JSON.stringify(r.body)) + '\n');
   if (r.status >= 400) { console.error(`HTTP ${r.status}`); process.exit(1); }
+}
+
+// ---- R3: helper cho script CI ----
+export const ghFetch = (url, init = {}, ro) => retryFetch(url, init, ro);
+export { yieldToGate, retry5xx } from '../lib/retry5xx.mjs';
+export class GhError extends Error {
+  constructor(status, msg, { rateLimited = false } = {}) { super(msg); this.name = 'GhError'; this.status = status; this.rateLimited = rateLimited; }
+}
+/** Phản hồi → body JSON; lỗi HTTP → GhError (rateLimited khi 429 hoặc 403 do hạn mức theo isRateLimited). 204 → null. */
+export async function ghJson(url, init = {}, { fetcher = null } = {}) {
+  const f = fetcher || ghFetch, abs = url.startsWith('http') ? url : 'https://api.github.com' + url;
+  const r = await f(abs, init), text = await r.text().catch(() => '');
+  if (r.status === 204) return null;
+  if (!r.ok) {
+    const hd = Object.fromEntries([...(r.headers?.entries?.() || [])].map(([k, v]) => [k.toLowerCase(), v]));
+    throw new GhError(r.status, `GitHub ${(init.method || 'GET')} ${abs.replace(/^https:\/\/api\.github\.com(\/repos\/[^/]+\/[^/]+)?/, '')} → HTTP ${r.status}${isRateLimited(r.status, hd, text) ? ' (hạn mức)' : ''}`, { rateLimited: isRateLimited(r.status, hd, text) });
+  }
+  try { return text ? JSON.parse(text) : null; } catch { throw new GhError(502, `GitHub ${abs} → JSON hỏng`); }
+}
+/** Luôn trả MẢNG (hoặc ném GhError): body là mảng → nó; body là đối tượng có `key` là mảng (workflow_runs, jobs, statuses…) → phần đó; còn lại (vd. {message}) → ném. */
+export async function ghList(url, key = null, init = {}, opts = {}) {
+  const b = await ghJson(url, init, opts);
+  if (Array.isArray(b)) return b;
+  if (key && b && Array.isArray(b[key])) return b[key];
+  throw new GhError(502, `GitHub ${url.slice(0, 100)} → không phải danh sách${b && b.message ? ': ' + String(b.message).slice(0, 100) : ''}`);
 }

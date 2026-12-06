@@ -27,10 +27,10 @@ jobs:
         env: { MAIN: '${{ inputs.main }}' }
         run: |
           git fetch --no-tags origin main
-          # cheap.mjs import '../lib/is-main.mjs' (tương đối) → giữ đúng cây thư mục scripts/{ci,lib} từ main, không chép lẻ một tệp (26/11: ERR_MODULE_NOT_FOUND)
-          mkdir -p "$RUNNER_TEMP/gate/scripts/ci" "$RUNNER_TEMP/gate/scripts/lib"
-          git show "$MAIN:scripts/ci/cheap.mjs" > "$RUNNER_TEMP/gate/scripts/ci/cheap.mjs"
-          git show "$MAIN:scripts/lib/is-main.mjs" > "$RUNNER_TEMP/gate/scripts/lib/is-main.mjs"
+          # cheap.mjs import ../lib/is-main.mjs và ./gh-api.mjs (→ ../lib/retry5xx.mjs) → chép CẢ cây scripts/{ci,lib} từ main bằng MỘT lệnh, không liệt kê tay (26/11 + 06/12: ERR_MODULE_NOT_FOUND)
+          mkdir -p "$RUNNER_TEMP/gate"; git archive "$MAIN" scripts/ci scripts/lib | tar -x -C "$RUNNER_TEMP/gate"
+          # thử nạp trước khi đo: hỏng import → lỗi rõ ở bước này, không phải status treo
+          node --check "$RUNNER_TEMP/gate/scripts/ci/cheap.mjs" && node -e 'import(process.argv[1]).then(()=>console.log("cheap.mjs nạp được"))' "$RUNNER_TEMP/gate/scripts/ci/cheap.mjs"
       - name: Ghép main vào đầu PR (không commit) rồi chạy check rẻ (không token)
         env: { MAIN: '${{ inputs.main }}', SHA: '${{ inputs.sha }}' }
         run: |
@@ -39,7 +39,7 @@ jobs:
           npm ci --no-audit --no-fund
           # PR sửa CHÍNH cổng đo (cheap.mjs / is-main.mjs / workflow này) thì đo bằng mã của PR, không bằng mã main đang hỏng (vòng kẹt 26/11: #2137 sửa merge-recheck nhưng bị merge-recheck hỏng chặn). Bước này KHÔNG có token.
           CH="$RUNNER_TEMP/gate/scripts/ci/cheap.mjs"
-          if git diff --name-only "$MAIN" "$SHA" | grep -qE '^(scripts/ci/cheap\.mjs|scripts/lib/is-main\.mjs|\.github/workflows/merge-recheck\.yml)$'; then CH=scripts/ci/cheap.mjs; echo "PR sửa cổng đo → chạy cheap.mjs của PR"; fi
+          if git diff --name-only "$MAIN" "$SHA" | grep -qE '^(scripts/ci/cheap\.mjs|scripts/ci/gh-api\.mjs|scripts/lib/(is-main|retry5xx)\.mjs|\.github/workflows/merge-recheck\.yml)$'; then CH=scripts/ci/cheap.mjs; echo "PR sửa cổng đo → chạy cheap.mjs của PR"; fi
           node "$CH" run --out "$RUNNER_TEMP/result.json" || true
       - name: Ghi commit status merge-recheck
         id: post
