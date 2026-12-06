@@ -74,6 +74,10 @@ public enum Vocab {
         return c
     }
     /// Merge a typed SRS state over the card's own srs object (keeps unknown keys).
+    /// core.js SRS.log – review log (card.rl): seconds*4 + grade, newest 50
+    public static func reviewLog(_ cur: JSON?, grade: Int, now: Int64) -> JSON {
+        .array(Array(((cur?.array ?? []) + [.number(Double(now / 1000 * 4 + Int64(grade)))]).suffix(50)))
+    }
     public static func srsJSON(_ c: SRSCard, over base: JSON? = nil) -> JSON {
         var o = base?.object ?? [:]
         o["ef"] = .number(c.ef); o["interval"] = .int(c.interval); o["reps"] = .int(c.reps); o["lapses"] = .int(c.lapses); o["step"] = .int(c.step)

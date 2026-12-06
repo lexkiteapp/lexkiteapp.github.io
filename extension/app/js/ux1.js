@@ -284,7 +284,7 @@
   App.todayTL = async o => {
     if (!on() || !self.ST2 || !ST2.today) return null;
     const tok = location.hash, b = await homeBase(); if (location.hash !== tok) return null;
-    const d = Object.assign(b, o, { c: Object.assign(b.c, o.c), x: { p: null }, s: [], xpReady: '', noEx: 1 }); tlD = [tok, d]; rail(); // cột phải desktop cũng theo ngôn ngữ đích
+    const d = Object.assign(b, o, { c: Object.assign(b.c, o.c), x: { p: null }, s: [], xpReady: '', noEx: 1 }); tlD = [tok, d]; rail(); if (!d.teacher && window.Chars) d.teacher = Chars.slot('ama', { pose: 'happy', idle: true, size: 'm', hip: true, lazy: false, style: 'margin-left:auto' }); // cột phải desktop theo ngôn ngữ đích; giáo viên trên thẻ chính như EN
     return mountToday(d, null, 0, o.mood);
   };
   async function home2(o) {

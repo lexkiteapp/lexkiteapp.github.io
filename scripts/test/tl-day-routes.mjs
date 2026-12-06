@@ -34,5 +34,6 @@ ok(/App\.todayTL = async o => \{[\s\S]{0,300}?await homeBase\(\)/.test(ux) && /x
 ok(/name === 'practice' && !!arg && !\/\^\[a-z\]\{2\}d\$\/\.test\(arg\)/.test(app), 'app.js: #/practice/<tl>d không bật focus (có thanh tab, chuỗi, XP như Hôm nay)');
 ok(!/[🔤📘🎧📞🏅🎯🔒▶↺🔥]/u.test(ui.replace(/\/\*[\s\S]*?\*\/|\/\/[^\n]*|emoji: '[^']*'/g, '')), 'day-ui.js: không emoji trong giao diện hub (Material Symbols)');
 ok(/Intl\.DisplayNames\(\[ui\], \{ type: 'language' \}\)\.of\(TL\)/.test(ui), 'day-ui.js: tên ngôn ngữ đích theo ngôn ngữ giao diện (không chèn "Español" vào câu tiếng Việt)');
+ok(/tlD = \[tok, d\]; rail\(\); if \(!d\.teacher && window\.Chars\) d\.teacher = Chars\.slot\('ama', \{ pose: 'happy', idle: true, size: 'm', hip: true/.test(ux), 'ux1.js todayTL: thẻ chính có giáo viên như Hôm nay tiếng Anh (không để trống chỗ nhân vật)');
 console.log(fails ? `✗ tl-day-routes: ${fails}/${n} lỗi` : `✓ tl-day-routes: ${n}/${n} đạt (${TLS.join(', ')})`);
 process.exit(fails ? 1 : 0);

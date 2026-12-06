@@ -14,7 +14,7 @@ public struct ReviewSession: Sendable {
     public var g = [0, 0, 0, 0]
     public var startedAt: Int64
     public var reverse = false
-    struct Snapshot: Sendable { var key: String; var srs: JSON; var queue: [String]; var done: Int; var again: Int; var missed: [String]; var wasNew: Bool; var g: Int; var xp: Int }
+    struct Snapshot: Sendable { var key: String; var srs: JSON; var queue: [String]; var done: Int; var again: Int; var missed: [String]; var wasNew: Bool; var g: Int; var xp: Int; var rl: JSON? }
     var last: Snapshot?
     /// the grade just given can still be undone (key Z) – once, only the latest
     public var canUndo: Bool { last != nil }
@@ -72,9 +72,10 @@ public struct ReviewState: Sendable {
         var c = c0
         let wasNew = Vocab.isNew(c)
         let xp = RewardRules.xp("card", isNew: wasNew, again: g == 0)
-        session.last = ReviewSession.Snapshot(key: key, srs: c["srs"] ?? .null, queue: session.queue, done: session.done, again: session.again, missed: session.missed, wasNew: wasNew, g: g, xp: xp)
+        session.last = ReviewSession.Snapshot(key: key, srs: c["srs"] ?? .null, queue: session.queue, done: session.done, again: session.again, missed: session.missed, wasNew: wasNew, g: g, xp: xp, rl: c0["rl"])
         let next = clock.srs().review(Vocab.srs(c), grade: g, now: now)
         c["srs"] = Vocab.srsJSON(next, over: c["srs"])
+        c["rl"] = Vocab.reviewLog(c["rl"], grade: g, now: now)
         c["mod"] = .number(Double(now))
         cards[key] = c
         stats = Vocab.logReview(stats, isNew: wasNew, now: now, clock: clock)
@@ -96,7 +97,7 @@ public struct ReviewState: Sendable {
     public mutating func undo(now: Int64) -> ReviewUndo? {
         guard let L = session.last else { return nil }
         session.last = nil
-        if var c = cards[L.key] { c["srs"] = L.srs; c["mod"] = .number(Double(now)); cards[L.key] = c }
+        if var c = cards[L.key] { c["srs"] = L.srs; c["rl"] = L.rl; c["mod"] = .number(Double(now)); cards[L.key] = c }
         session.queue = L.queue; session.done = L.done; session.again = L.again; session.missed = L.missed
         session.xp = max(0, session.xp - L.xp)
         if session.g[L.g] > 0 { session.g[L.g] -= 1 }
