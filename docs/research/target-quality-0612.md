@@ -99,7 +99,7 @@ Thiếu chung, đã nêu ở TARGET-PARITY: es/fr/pt chưa có công thức + l�
 
 Vùng tệp: `content/target/<tl>/**` (một người viết mỗi ngôn ngữ) và `scripts/target/drill-pack.mjs`. Q2 làm trước; ngưỡng ban đầu của cổng mới = số hiện tại, chỉ được giảm, để main không đỏ.
 
-**Q2 – Mở rộng cổng trong `drill-pack.mjs` (S, một PR).** Thêm vào bộ kiểm đã có (đáp án nằm trong phương án, phương án duy nhất, 3–4 mục): (a) số từ của mỗi phương án = số từ của đáp án; (b) vị trí đáp án mỗi ngôn ngữ: không vị trí nào > 30 %; (c) `en` không chứa mẫu giải thích (means, is used, dấu ngoặc kép) – lời giải thích chuyển sang trường mới `why`; (d) câu sau khi điền ≥ 5 từ với es/fr/pt từ A2; (e) không câu trùng. Ratchet ghi trong `content/target/quality-baseline.json`. Test trong tệp test hiện có của drill-pack.
+**Q2 – Mở rộng cổng trong `drill-pack.mjs` (S, một PR).** Thêm vào bộ kiểm đã có (đáp án nằm trong phương án, phương án duy nhất, 3–4 mục): (a) số từ của mỗi phương án = số từ của đáp án; (b) vị trí đáp án mỗi ngôn ngữ: không vị trí nào > 30 %; (c) `en` không chứa mẫu giải thích (means, is used, dấu ngoặc kép) – lời giải thích chuyển sang trường mới `why`; (d) câu sau khi điền ≥ 5 từ với es/fr/pt từ A2; (e) không câu trùng. Ratchet ghi trong `content/target/quality-baseline.json`. Test đặt cùng chỗ với test hiện có của drill-pack (không tạo bộ test thứ hai).
 
 **Q6 – Xáo phương án (S, cùng PR với Q2 hoặc ngay sau).** Kiểm màn luyện có xáo lúc chạy không; nếu không, xáo lúc dựng gói bằng hạt giống theo id câu. Xong khi (b) của Q2 xanh với ngưỡng 30 %.
 
@@ -109,7 +109,7 @@ Vùng tệp: `content/target/<tl>/**` (một người viết mỗi ngôn ngữ) 
 
 **Q4 – Kiểm ngược nghĩa (Sonnet + script).** Dùng lại cơ chế kiểm ngược đã có cho i18n (`content/i18n-backcheck-cache.json`): với mỗi từ, nghĩa ở từng ngôn ngữ phải khớp nghĩa của câu ví dụ. Sửa máy trước: danh từ tiếng Đức viết hoa (551), chữ phồn thể → giản thể (27), động từ thống nhất dạng trích dẫn. Rồi soát tay các mục kiểm ngược lệch. Ưu tiên ja, ko.
 
-**Q5 – Dữ liệu từ (S).** Chỉ sinh số nhiều cho danh từ đếm được (bỏ tháng, danh từ trừu tượng không đếm được); loại tên riêng và từ nhạy cảm khỏi danh sách lõi (dùng danh sách chặn an toàn quảng cáo đã có cho nội dung tiếng Anh); đối chiếu IPA tiếng Bồ với bộ quy tắc phát âm, liệt kê mục lệch để soát. Thêm cấp CEFR cho từ es/fr/pt (từ hạng tần suất `rank`).
+**Q5 – Dữ liệu từ (S).** Chỉ sinh số nhiều cho danh từ đếm được (bỏ tháng, danh từ trừu tượng không đếm được); loại tên riêng và từ nhạy cảm khỏi danh sách lõi (dùng lại danh sách chặn an toàn quảng cáo nếu repo đã có; chưa có thì thêm một tệp dữ liệu, không thêm công cụ); đối chiếu IPA tiếng Bồ với bộ quy tắc phát âm, liệt kê mục lệch để soát. Thêm cấp CEFR cho từ es/fr/pt (từ hạng tần suất `rank`).
 
 **Q7 – Thêm ngữ cảnh và số câu (thuộc lộ trình TARGET-PARITY).** fr/pt/ko lên ≥ 6 câu mỗi điểm; câu mới phải qua rubric §1 và cổng Q2 ngay từ đầu. Không làm trước Q1 của ngôn ngữ đó.
 
