@@ -13815,6 +13815,83 @@
 "había terminado"
 ],
 "en": "Next year I will have finished my degree."
+},
+{
+"s": "Cuando se publique el informe, la empresa ya ___ a cientos de empleados.",
+"a": "habrá despedido",
+"o": [
+"despidió",
+"habrá despedido",
+"despedirá",
+"había despedido"
+],
+"en": "By the time the report is published, the company will already have laid off hundreds of employees."
+},
+{
+"s": "Dentro de diez años, los científicos ___ una cura para esa enfermedad.",
+"a": "habrán descubierto",
+"o": [
+"descubrieron",
+"habrán descubierto",
+"habían descubierto",
+"descubren"
+],
+"en": "Ten years from now, scientists will have discovered a cure for that disease."
+},
+{
+"s": "Seguramente a estas horas el periodista ya ___ la entrevista con la ministra.",
+"a": "habrá grabado",
+"o": [
+"grabar",
+"había grabado",
+"grababa",
+"habrá grabado"
+],
+"en": "I suppose that by now the journalist will have already recorded the interview with the minister."
+},
+{
+"s": "Para fines de año el gobierno ya ___ la reforma educativa, según sus cálculos.",
+"a": "habrá aprobado",
+"o": [
+"aprobó",
+"había aprobado",
+"aprobaba",
+"habrá aprobado"
+],
+"en": "By the end of the year the government will already have passed the education reform, according to its calculations."
+},
+{
+"s": "No me llames antes de las diez; para entonces mis padres ya ___ del viaje.",
+"a": "habrán vuelto",
+"o": [
+"volvían",
+"volvieron",
+"habrán vuelto",
+"habían vuelto"
+],
+"en": "Don't call me before ten; by then my parents will have already come back from the trip."
+},
+{
+"s": "Si sigues así, en junio ya ___ todos tus ahorros.",
+"a": "habrás gastado",
+"o": [
+"gastabas",
+"habías gastado",
+"gastaste",
+"habrás gastado"
+],
+"en": "If you carry on like this, by June you will have spent all your savings."
+},
+{
+"s": "Mañana a esta hora, los estudiantes ya ___ el examen final.",
+"a": "habrán entregado",
+"o": [
+"entregaban",
+"habrán entregado",
+"habían entregado",
+"entregaron"
+],
+"en": "Tomorrow at this time, the students will have already handed in the final exam."
 }
 ],
 "conditional-perfect": [
@@ -13850,6 +13927,83 @@
 "habrá ido a"
 ],
 "en": "She said she would have gone to the party if they had invited her."
+},
+{
+"s": "Con más presupuesto, el museo ___ la exposición el verano pasado.",
+"a": "habría inaugurado",
+"o": [
+"inauguró",
+"habría inaugurado",
+"inauguraría",
+"había inaugurado"
+],
+"en": "With a bigger budget, the museum would have opened the exhibition last summer."
+},
+{
+"s": "De haber sabido los riesgos, ellos no ___ el contrato.",
+"a": "habrían firmado",
+"o": [
+"habrían firmado",
+"han firmado",
+"firmaron",
+"habían firmado"
+],
+"en": "Had they known the risks, they would not have signed the contract."
+},
+{
+"s": "Ayer, sin tu ayuda, yo no ___ terminar el proyecto a tiempo.",
+"a": "habría podido",
+"o": [
+"pude",
+"habría podido",
+"había podido",
+"podría"
+],
+"en": "Yesterday, without your help, I would not have been able to finish the project on time."
+},
+{
+"s": "El entrenador reconoció que, con otro delantero, el equipo ___ la final del año pasado.",
+"a": "habría ganado",
+"o": [
+"había ganado",
+"ganó",
+"habría ganado",
+"ganaría"
+],
+"en": "The coach admitted that, with another striker, the team would have won last year's final."
+},
+{
+"s": "Sin las redes sociales, la protesta de 2019 no ___ tanta difusión.",
+"a": "habría tenido",
+"o": [
+"había tenido",
+"habría tenido",
+"tenía",
+"tendría"
+],
+"en": "Without social media, the 2019 protest would not have had so much reach."
+},
+{
+"s": "¿Qué ___ tú si te hubieran ofrecido ese puesto en Bogotá?",
+"a": "habrías hecho",
+"o": [
+"habrías hecho",
+"has hecho",
+"habías hecho",
+"hiciste"
+],
+"en": "What would you have done if they had offered you that position in Bogotá?"
+},
+{
+"s": "Con una buena campaña, la película ___ más espectadores el fin de semana pasado.",
+"a": "habría atraído",
+"o": [
+"atraería",
+"habría atraído",
+"atrajo",
+"había atraído"
+],
+"en": "With a good campaign, the film would have attracted more viewers last weekend."
 }
 ],
 "subj-imperfect-forms": [
@@ -13885,6 +14039,83 @@
 "trabajaremos"
 ],
 "en": "The teacher asked us to work in silence."
+},
+{
+"s": "Era increíble que la empresa no ___ ninguna queja ese año.",
+"a": "recibiera",
+"o": [
+"recibiera",
+"reciba",
+"recibió",
+"recibe"
+],
+"en": "It was incredible that the company did not receive a single complaint that year."
+},
+{
+"s": "Los vecinos exigieron que el ayuntamiento ___ el parque antes del invierno.",
+"a": "reparara",
+"o": [
+"repara",
+"repare",
+"reparara",
+"repararía"
+],
+"en": "The neighbors demanded that the city council repair the park before winter."
+},
+{
+"s": "No me parecía justo que nosotros ___ las consecuencias de un error ajeno.",
+"a": "pagáramos",
+"o": [
+"paguemos",
+"pagamos",
+"pagaríamos",
+"pagáramos"
+],
+"en": "It did not seem fair to me that we should pay the consequences of someone else's mistake."
+},
+{
+"s": "La periodista dudaba de que el testigo ___ al acusado.",
+"a": "conociera",
+"o": [
+"conoce",
+"conozca",
+"conociera",
+"conocerá"
+],
+"en": "The journalist doubted that the witness knew the accused."
+},
+{
+"s": "Mi jefa me pidió que ___ el informe antes de irme de vacaciones.",
+"a": "hiciera",
+"o": [
+"hago",
+"haga",
+"hiciera",
+"haré"
+],
+"en": "My boss asked me to do the report before I left on vacation."
+},
+{
+"s": "Fue una lástima que los investigadores no ___ más fondos para el estudio.",
+"a": "obtuvieran",
+"o": [
+"obtuvieran",
+"obtengan",
+"obtuvieron",
+"obtienen"
+],
+"en": "It was a shame that the researchers did not obtain more funds for the study."
+},
+{
+"s": "El director prohibió que los empleados ___ el móvil durante las reuniones.",
+"a": "usaran",
+"o": [
+"usarán",
+"usan",
+"usaran",
+"usen"
+],
+"en": "The director forbade employees from using their phones during meetings."
 }
 ],
 "subj-perfect": [
@@ -13920,6 +14151,83 @@
 "terminaba"
 ],
 "en": "I don't think she has finished all the work."
+},
+{
+"s": "Es improbable que el equipo ya ___ las conclusiones del estudio.",
+"a": "haya publicado",
+"o": [
+"ha publicado",
+"publicó",
+"haya publicado",
+"publicaba"
+],
+"en": "It is unlikely that the team has already published the study's conclusions."
+},
+{
+"s": "Me sorprende que los alumnos no ___ todavía las instrucciones.",
+"a": "hayan entendido",
+"o": [
+"hayan entendido",
+"entendieron",
+"entendían",
+"han entendido"
+],
+"en": "It surprises me that the students still haven't understood the instructions."
+},
+{
+"s": "Dudo que ella ___ esa decisión sin consultar a su familia.",
+"a": "haya tomado",
+"o": [
+"tomaba",
+"tomó",
+"haya tomado",
+"ha tomado"
+],
+"en": "I doubt that she has made that decision without consulting her family."
+},
+{
+"s": "Ojalá que mis padres ya ___ al hotel cuando yo llame esta noche.",
+"a": "hayan llegado",
+"o": [
+"llegaron",
+"hayan llegado",
+"llegarán",
+"han llegado"
+],
+"en": "I hope my parents have already arrived at the hotel when I call tonight."
+},
+{
+"s": "No es verdad que el ministro ___ mentido en la entrevista de ayer.",
+"a": "haya",
+"o": [
+"había",
+"ha",
+"habría",
+"haya"
+],
+"en": "It is not true that the minister has lied in yesterday's interview."
+},
+{
+"s": "Es una pena que ustedes no ___ venir a la conferencia de ayer.",
+"a": "hayan podido",
+"o": [
+"hayan podido",
+"pudieron",
+"podían",
+"han podido"
+],
+"en": "It is a pity that you were not able to come to yesterday's conference."
+},
+{
+"s": "Me alegro de que por fin ___ tu novela; llevabas años trabajando en ella.",
+"a": "hayas terminado",
+"o": [
+"hayas terminado",
+"terminarás",
+"terminaste",
+"has terminado"
+],
+"en": "I am glad that you have finally finished your novel; you had been working on it for years."
 }
 ],
 "subj-pluperfect": [
@@ -13955,6 +14263,83 @@
 "hayan salido"
 ],
 "en": "If they had left on time, they would not have missed the flight."
+},
+{
+"s": "Me habría gustado que el gobierno ___ antes la crisis del agua.",
+"a": "hubiera atendido",
+"o": [
+"haya atendido",
+"atendió",
+"había atendido",
+"hubiera atendido"
+],
+"en": "I would have liked the government to have dealt with the water crisis sooner."
+},
+{
+"s": "Ojalá nosotros ___ las advertencias de los expertos hace una década.",
+"a": "hubiéramos escuchado",
+"o": [
+"escuchamos",
+"habíamos escuchado",
+"hayamos escuchado",
+"hubiéramos escuchado"
+],
+"en": "If only we had listened to the experts' warnings a decade ago."
+},
+{
+"s": "Si el jurado ___ todas las pruebas, la sentencia habría sido distinta.",
+"a": "hubiera visto",
+"o": [
+"hubiera visto",
+"había visto",
+"vio",
+"haya visto"
+],
+"en": "If the jury had seen all the evidence, the sentence would have been different."
+},
+{
+"s": "No me gustó que ___ sin despedirte de nadie.",
+"a": "te hubieras ido",
+"o": [
+"te ibas",
+"te hubieras ido",
+"te habías ido",
+"te fuiste"
+],
+"en": "I did not like that you had left without saying goodbye to anyone."
+},
+{
+"s": "Lamentaron que la comunidad no ___ a tiempo del peligro del huracán.",
+"a": "se hubiera enterado",
+"o": [
+"se enteró",
+"se había enterado",
+"se enterará",
+"se hubiera enterado"
+],
+"en": "They regretted that the community had not found out about the hurricane danger in time."
+},
+{
+"s": "Me molestaba que mi compañero no ___ la verdad desde el principio.",
+"a": "hubiera dicho",
+"o": [
+"había dicho",
+"hubiera dicho",
+"dijo",
+"haya dicho"
+],
+"en": "It bothered me that my colleague had not told the truth from the start."
+},
+{
+"s": "Habría sido mejor que el autor ___ el final de la novela.",
+"a": "hubiera cambiado",
+"o": [
+"hubiera cambiado",
+"cambió",
+"había cambiado",
+"haya cambiado"
+],
+"en": "It would have been better if the author had changed the ending of the novel."
 }
 ],
 "si-past-unreal": [
@@ -13990,6 +14375,83 @@
 "sepa"
 ],
 "en": "If I had known the answer, I would have told you."
+},
+{
+"s": "Si la empresa ___ a tiempo las señales, no habría quebrado.",
+"a": "hubiera detectado",
+"o": [
+"detectó",
+"hubiera detectado",
+"había detectado",
+"haya detectado"
+],
+"en": "If the company had detected the signs in time, it would not have gone bankrupt."
+},
+{
+"s": "Habríamos ganado el concurso si ___ un poco más de práctica.",
+"a": "hubiéramos tenido",
+"o": [
+"teníamos",
+"hubiéramos tenido",
+"tuvimos",
+"tengamos"
+],
+"en": "We would have won the contest if we had had a little more practice."
+},
+{
+"s": "Si no ___ tanto en la carretera, habrías llegado antes a la boda.",
+"a": "hubieras parado",
+"o": [
+"hubieras parado",
+"parabas",
+"paraste",
+"hayas parado"
+],
+"en": "If you had not stopped so much on the road, you would have arrived at the wedding earlier."
+},
+{
+"s": "Si los organizadores ___ las entradas más baratas, el concierto se habría llenado.",
+"a": "hubieran puesto",
+"o": [
+"ponían",
+"hayan puesto",
+"pusieron",
+"hubieran puesto"
+],
+"en": "If the organizers had made the tickets cheaper, the concert would have sold out."
+},
+{
+"s": "La obra no habría tenido tanto éxito si el crítico no la ___ en su columna.",
+"a": "hubiera elogiado",
+"o": [
+"haya elogiado",
+"hubiera elogiado",
+"elogiaba",
+"elogió"
+],
+"en": "The play would not have been so successful if the critic had not praised it in his column."
+},
+{
+"s": "Habría renunciado en ese momento si mi jefa no me ___ un aumento de sueldo.",
+"a": "hubiera ofrecido",
+"o": [
+"ofrecía",
+"había ofrecido",
+"hubiera ofrecido",
+"ofreció"
+],
+"en": "I would have quit at that moment if my boss had not offered me a raise."
+},
+{
+"s": "¿Qué habría pasado si los vecinos no ___ a los bomberos aquella noche?",
+"a": "hubieran llamado",
+"o": [
+"llamaron",
+"hubieran llamado",
+"llamaban",
+"hayan llamado"
+],
+"en": "What would have happened if the neighbors had not called the firefighters that night?"
 }
 ],
 "si-mixed": [
@@ -14025,6 +14487,83 @@
 "casarán"
 ],
 "en": "If they had married in 2010, they would have three children today."
+},
+{
+"s": "Si hubiera aprendido inglés de niño, hoy ___ en una empresa internacional.",
+"a": "trabajaría",
+"o": [
+"trabajaría",
+"trabajé",
+"trabajaba",
+"habría trabajado"
+],
+"en": "If I had learned English as a child, today I would be working at an international company."
+},
+{
+"s": "Si no ___ la beca en 2015, ahora no tendría esta profesión.",
+"a": "hubiera conseguido",
+"o": [
+"consigo",
+"conseguí",
+"hubiera conseguido",
+"consiguiera"
+],
+"en": "If I had not gotten the scholarship in 2015, I would not have this profession now."
+},
+{
+"s": "Si mis abuelos no hubieran emigrado, yo ___ ahora en otro país.",
+"a": "viviría",
+"o": [
+"vivía",
+"viví",
+"habría vivido",
+"viviría"
+],
+"en": "If my grandparents had not emigrated, I would be living in another country now."
+},
+{
+"s": "Si ella ___ el examen de ingreso, hoy no tendría que repetir el curso.",
+"a": "hubiera aprobado",
+"o": [
+"hubiera aprobado",
+"aprobaba",
+"aprobó",
+"aprobaría"
+],
+"en": "If she had passed the entrance exam, she would not have to repeat the course today."
+},
+{
+"s": "Si los científicos hubieran actuado antes, el río ahora no ___ tan contaminado.",
+"a": "estaría",
+"o": [
+"estuvo",
+"estaría",
+"esté",
+"habría estado"
+],
+"en": "If the scientists had acted sooner, the river would not be so polluted now."
+},
+{
+"s": "Si tú no ___ ese correo ayer, hoy mi jefe estaría tranquilo.",
+"a": "hubieras enviado",
+"o": [
+"enviaste",
+"enviabas",
+"hubieras enviado",
+"enviarías"
+],
+"en": "If you had not sent that email yesterday, my boss would be calm today."
+},
+{
+"s": "Si nos hubiéramos mudado a la costa, ahora ___ más tiempo libre.",
+"a": "tendríamos",
+"o": [
+"tendríamos",
+"tuvimos",
+"habríamos tenido",
+"tenemos"
+],
+"en": "If we had moved to the coast, we would have more free time now."
 }
 ],
 "como-si": [
@@ -14060,6 +14599,83 @@
 "vivió"
 ],
 "en": "She talks about Mexico as if she had lived there."
+},
+{
+"s": "El candidato habla como si ___ ya las elecciones.",
+"a": "hubiera ganado",
+"o": [
+"hubiera ganado",
+"ha ganado",
+"ganó",
+"gana"
+],
+"en": "The candidate talks as if he had already won the election."
+},
+{
+"s": "Mi vecino sube la música como si en el edificio no ___ nadie más.",
+"a": "viviera",
+"o": [
+"vivió",
+"viviera",
+"vive",
+"vivirá"
+],
+"en": "My neighbor turns the music up as if nobody else lived in the building."
+},
+{
+"s": "Reaccionó con calma, como si ya ___ la noticia desde hacía días.",
+"a": "hubiera sabido",
+"o": [
+"sabía",
+"hubiera sabido",
+"supo",
+"sabe"
+],
+"en": "He reacted calmly, as if he had known the news for days."
+},
+{
+"s": "Los turistas caminaban por la plaza como si ___ los dueños de la ciudad.",
+"a": "fueran",
+"o": [
+"fueran",
+"son",
+"serán",
+"fueron"
+],
+"en": "The tourists walked through the square as if they were the owners of the city."
+},
+{
+"s": "En la reunión de ayer, mi antiguo jefe me miró como si no me ___ nunca.",
+"a": "hubiera visto",
+"o": [
+"ha visto",
+"vea",
+"hubiera visto",
+"vio"
+],
+"en": "At yesterday's meeting, my former boss looked at me as if he had never seen me."
+},
+{
+"s": "Se comporta como si el trabajo de los demás no ___ importancia.",
+"a": "tuviera",
+"o": [
+"tendrá",
+"tuvo",
+"tuviera",
+"tiene"
+],
+"en": "He behaves as if other people's work had no importance."
+},
+{
+"s": "El pianista toca como si ___ la vida en ello.",
+"a": "se jugara",
+"o": [
+"se jugará",
+"se jugó",
+"se juega",
+"se jugara"
+],
+"en": "The pianist plays as if his life were at stake."
 }
 ],
 "sequence-of-tenses-subj": [
@@ -14095,6 +14711,83 @@
 "serán"
 ],
 "en": "I always wanted my children to be happy."
+},
+{
+"s": "Cuando llegue la inspección, el gerente querrá que todos ___ el protocolo.",
+"a": "sigan",
+"o": [
+"seguirán",
+"siguieran",
+"siguen",
+"sigan"
+],
+"en": "When the inspection arrives, the manager will want everyone to follow the protocol."
+},
+{
+"s": "Cuando era estudiante, mis profesores siempre me aconsejaban que ___ más libros.",
+"a": "leyera",
+"o": [
+"lea",
+"leeré",
+"leo",
+"leyera"
+],
+"en": "When I was a student, my teachers always advised me to read more books."
+},
+{
+"s": "Ahora mismo el ministro pide que los medios ___ con responsabilidad.",
+"a": "informen",
+"o": [
+"informarán",
+"informen",
+"informaran",
+"informan"
+],
+"en": "Right now the minister is asking the media to report responsibly."
+},
+{
+"s": "La semana pasada la doctora recomendó que yo ___ menos café.",
+"a": "tomara",
+"o": [
+"tomo",
+"tomara",
+"tomaré",
+"tomaba"
+],
+"en": "Last week the doctor recommended that I drink less coffee."
+},
+{
+"s": "Los vecinos temían que la tormenta ___ el puente.",
+"a": "destruyera",
+"o": [
+"destruya",
+"destruyera",
+"destruirá",
+"destruye"
+],
+"en": "The neighbors feared that the storm would destroy the bridge."
+},
+{
+"s": "Te sugiero que ___ la oferta antes de firmar el contrato.",
+"a": "revises",
+"o": [
+"revisaras",
+"revisas",
+"revises",
+"revisarás"
+],
+"en": "I suggest that you review the offer before signing the contract."
+},
+{
+"s": "Era importante que el público ___ el mensaje sin confusiones.",
+"a": "entendiera",
+"o": [
+"entenderá",
+"entendiera",
+"entienda",
+"entiende"
+],
+"en": "It was important for the audience to understand the message without confusion."
 }
 ],
 "aunque-subjunctive": [
@@ -14130,6 +14823,83 @@
 "tuve"
 ],
 "en": "Even if one day I have a lot of money, I will not change."
+},
+{
+"s": "Aunque el precio de la vivienda ___ el año que viene, no podremos comprar un piso.",
+"a": "suba",
+"o": [
+"subió",
+"suba",
+"sube",
+"subía"
+],
+"en": "Even if housing prices go up next year, we will not be able to buy an apartment."
+},
+{
+"s": "Aunque mañana la oposición ___ la propuesta, el gobierno la aprobará de todas formas.",
+"a": "rechace",
+"o": [
+"rechazó",
+"rechazaba",
+"rechace",
+"rechaza"
+],
+"en": "Even if the opposition rejects the proposal tomorrow, the government will pass it anyway."
+},
+{
+"s": "Aunque el resultado no me ___ cuando lo anuncien, aceptaré la decisión del jurado.",
+"a": "guste",
+"o": [
+"gustó",
+"gusta",
+"gustaba",
+"guste"
+],
+"en": "Even if I do not like the result when they announce it, I will accept the jury's decision."
+},
+{
+"s": "Aunque algún día nos ___ obligados a cerrar, jamás traicionaremos a nuestros lectores.",
+"a": "veamos",
+"o": [
+"vimos",
+"veamos",
+"vemos",
+"veíamos"
+],
+"en": "Even if one day we find ourselves forced to close, we will never betray our readers."
+},
+{
+"s": "Aunque la conferencia ___ cancelada la semana próxima, igual viajaré a Santiago.",
+"a": "sea",
+"o": [
+"fue",
+"sea",
+"es",
+"era"
+],
+"en": "Even if the conference is canceled next week, I will travel to Santiago anyway."
+},
+{
+"s": "Aunque el próximo semestre me ___ más trabajo del habitual, seguiré yendo al gimnasio.",
+"a": "den",
+"o": [
+"dan",
+"den",
+"dieron",
+"daban"
+],
+"en": "Even if they give me more work than usual next semester, I will keep going to the gym."
+},
+{
+"s": "Aunque en el futuro ___ millones de seguidores, ella seguirá grabando sus videos en casa.",
+"a": "consiga",
+"o": [
+"consigue",
+"consiga",
+"consiguió",
+"conseguía"
+],
+"en": "Even if she gets millions of followers in the future, she will keep recording her videos at home."
 }
 ],
 "relative-unknown-antecedent": [
@@ -14165,6 +14935,83 @@
 "permitirá"
 ],
 "en": "I want a job that lets me travel."
+},
+{
+"s": "Buscamos una traductora que ___ el árabe y el francés.",
+"a": "domine",
+"o": [
+"dominaba",
+"dominó",
+"domine",
+"domina"
+],
+"en": "We are looking for a translator who masters Arabic and French."
+},
+{
+"s": "Queremos un sistema de transporte que ___ la contaminación del centro.",
+"a": "reduzca",
+"o": [
+"reducía",
+"reduce",
+"redujo",
+"reduzca"
+],
+"en": "We want a transport system that reduces pollution in the city center."
+},
+{
+"s": "Ojalá encuentre un piso que no ___ demasiado y que esté cerca del metro.",
+"a": "cueste",
+"o": [
+"costó",
+"costaba",
+"cueste",
+"cuesta"
+],
+"en": "I hope I find an apartment that does not cost too much and is close to the metro."
+},
+{
+"s": "Quiero leer una novela que me ___ reflexionar sobre la memoria histórica.",
+"a": "haga",
+"o": [
+"haga",
+"hace",
+"hacía",
+"hizo"
+],
+"en": "I want to read a novel that makes me reflect on historical memory."
+},
+{
+"s": "La ONG necesita voluntarios que ___ trabajar los fines de semana.",
+"a": "puedan",
+"o": [
+"podían",
+"pueden",
+"pudieron",
+"puedan"
+],
+"en": "The NGO needs volunteers who can work on weekends."
+},
+{
+"s": "Aún no sé quién será, pero busco a alguien que me ___ con la presentación.",
+"a": "ayude",
+"o": [
+"ayuda",
+"ayudaba",
+"ayude",
+"ayudó"
+],
+"en": "I do not know who it will be yet, but I am looking for someone to help me with the presentation."
+},
+{
+"s": "El museo quiere contratar a un guía que ___ explicar la exposición en tres idiomas.",
+"a": "sepa",
+"o": [
+"sabía",
+"sepa",
+"sabe",
+"supo"
+],
+"en": "The museum wants to hire a guide who can explain the exhibition in three languages."
 }
 ],
 "relative-negative-antecedent": [
@@ -14200,6 +15047,83 @@
 "gustará"
 ],
 "en": "There is nothing here that I like."
+},
+{
+"s": "No existe ninguna ley que ___ a las empresas a publicar sus emisiones.",
+"a": "obligue",
+"o": [
+"obligue",
+"obligaba",
+"obliga",
+"obligó"
+],
+"en": "There is no law that obliges companies to publish their emissions."
+},
+{
+"s": "En esta ciudad no hay ningún cine que ___ películas en versión original.",
+"a": "proyecte",
+"o": [
+"proyecte",
+"proyecta",
+"proyectó",
+"proyectaba"
+],
+"en": "In this city there is no cinema that shows films in the original version."
+},
+{
+"s": "No encontré ningún argumento que me ___ de lo contrario.",
+"a": "convenciera",
+"o": [
+"convenció",
+"convenciera",
+"convence",
+"convencía"
+],
+"en": "I did not find any argument that convinced me otherwise."
+},
+{
+"s": "No hay ningún estudio que ___ esa teoría de forma concluyente.",
+"a": "confirme",
+"o": [
+"confirma",
+"confirmó",
+"confirmaba",
+"confirme"
+],
+"en": "There is no study that confirms that theory conclusively."
+},
+{
+"s": "Entre mis amigos no hay nadie que ___ hablar de política sin acabar discutiendo.",
+"a": "pueda",
+"o": [
+"pueda",
+"pudo",
+"puede",
+"podía"
+],
+"en": "Among my friends there is nobody who can talk about politics without ending up arguing."
+},
+{
+"s": "No quedó nada en la nevera que se ___ comer.",
+"a": "pudiera",
+"o": [
+"podía",
+"pudiera",
+"pudo",
+"puede"
+],
+"en": "There was nothing left in the fridge that could be eaten."
+},
+{
+"s": "En todo el barrio no hay una sola farmacia que ___ las veinticuatro horas.",
+"a": "abra",
+"o": [
+"abre",
+"abra",
+"abría",
+"abrió"
+],
+"en": "In the whole neighborhood there is not a single pharmacy that is open twenty-four hours."
 }
 ],
 "adverbial-time-subjunctive": [
@@ -14235,6 +15159,83 @@
 "llegaremos"
 ],
 "en": "When we get to Lima, we will visit the museum."
+},
+{
+"s": "Hasta que el comité no ___ su informe, no tomaremos ninguna decisión.",
+"a": "presente",
+"o": [
+"presente",
+"presentaba",
+"presenta",
+"presentó"
+],
+"en": "Until the committee presents its report, we will not make any decision."
+},
+{
+"s": "Apenas ___ los resultados de la encuesta, los publicaremos en el sitio web.",
+"a": "tengamos",
+"o": [
+"teníamos",
+"tenemos",
+"tuvimos",
+"tengamos"
+],
+"en": "As soon as we have the survey results, we will publish them on the website."
+},
+{
+"s": "Antes de que el sol ___, los pescadores ya habían salido a alta mar.",
+"a": "saliera",
+"o": [
+"salga",
+"saliera",
+"salió",
+"sale"
+],
+"en": "Before the sun came up, the fishermen had already gone out to open sea."
+},
+{
+"s": "Después de que el presidente ___ su discurso, comenzará el debate.",
+"a": "termine",
+"o": [
+"terminó",
+"termine",
+"terminaba",
+"termina"
+],
+"en": "After the president finishes his speech, the debate will begin."
+},
+{
+"s": "Cuando mis hijos ___ mayores, quiero volver a estudiar una carrera.",
+"a": "sean",
+"o": [
+"eran",
+"son",
+"fueron",
+"sean"
+],
+"en": "When my children are older, I want to go back to studying for a degree."
+},
+{
+"s": "Los pasajeros deberán esperar hasta que el piloto ___ la señal de los cinturones.",
+"a": "apague",
+"o": [
+"apagó",
+"apague",
+"apaga",
+"apagaba"
+],
+"en": "Passengers must wait until the pilot turns off the seat belt sign."
+},
+{
+"s": "Tan pronto como el laboratorio ___ la vacuna, empezará la distribución.",
+"a": "autorice",
+"o": [
+"autorizó",
+"autoriza",
+"autorice",
+"autorizaba"
+],
+"en": "As soon as the laboratory authorizes the vaccine, distribution will begin."
 }
 ],
 "conjunctions-condition-purpose": [
@@ -14270,6 +15271,83 @@
 "saldrá"
 ],
 "en": "\"A menos que\" takes the subjunctive: I will not go out unless the sun comes out."
+},
+{
+"s": "El proyecto no avanzará a menos que los socios ___ más dinero.",
+"a": "aporten",
+"o": [
+"aportan",
+"aportaban",
+"aportaron",
+"aporten"
+],
+"en": "The project will not move forward unless the partners contribute more money."
+},
+{
+"s": "Salieron del edificio sin que nadie los ___.",
+"a": "viera",
+"o": [
+"veía",
+"ve",
+"viera",
+"vio"
+],
+"en": "They left the building without anyone seeing them."
+},
+{
+"s": "Te acompaño a la reunión con tal de que no me ___ hablar.",
+"a": "obligues",
+"o": [
+"obligas",
+"obligarás",
+"obligaste",
+"obligues"
+],
+"en": "I will go with you to the meeting as long as you do not force me to speak."
+},
+{
+"s": "Guarda una copia del archivo en caso de que el sistema ___.",
+"a": "falle",
+"o": [
+"fallaba",
+"falla",
+"falló",
+"falle"
+],
+"en": "Keep a copy of the file in case the system fails."
+},
+{
+"s": "La ministra visitó la región para que los afectados ___ de primera mano sus necesidades.",
+"a": "expresaran",
+"o": [
+"expresarán",
+"expresen",
+"expresaran",
+"expresan"
+],
+"en": "The minister visited the region so that those affected could express their needs firsthand."
+},
+{
+"s": "Publicaron los datos a fin de que cualquier ciudadano los ___ consultar.",
+"a": "pudiera",
+"o": [
+"puede",
+"pudiera",
+"podía",
+"pudo"
+],
+"en": "They published the data so that any citizen could consult it."
+},
+{
+"s": "El cambio de horario se aprobó sin que los sindicatos ___ consultados.",
+"a": "fueran",
+"o": [
+"serán",
+"fueran",
+"son",
+"fueron"
+],
+"en": "The schedule change was approved without the unions being consulted."
 }
 ],
 "quiza-tal-vez": [
@@ -14305,6 +15383,83 @@
 "viniese"
 ],
 "en": "\"A lo mejor\" takes the indicative: maybe he will come to see you tonight."
+},
+{
+"s": "Tal vez el nuevo director ___ la política de la empresa el próximo trimestre.",
+"a": "cambie",
+"o": [
+"cambiando",
+"cambiado",
+"cambie",
+"cambiar"
+],
+"en": "Maybe the new director will change the company's policy next quarter."
+},
+{
+"s": "A lo mejor mis primos ___ este fin de semana a visitarnos.",
+"a": "vienen",
+"o": [
+"vienen",
+"vengan",
+"viniesen",
+"vinieran"
+],
+"en": "Maybe my cousins will come to visit us this weekend."
+},
+{
+"s": "Quizás la autora ___ publicar su novela con otra editorial.",
+"a": "quiera",
+"o": [
+"queriendo",
+"querido",
+"querer",
+"quiera"
+],
+"en": "Perhaps the author wants to publish her novel with another publisher."
+},
+{
+"s": "A lo mejor ella ya ___ el capítulo, pero no me avisó.",
+"a": "terminó",
+"o": [
+"termine",
+"terminó",
+"terminase",
+"terminara"
+],
+"en": "Maybe she already finished the chapter, but she did not tell me."
+},
+{
+"s": "Tal vez ___ un error en las cuentas, porque los números no coinciden.",
+"a": "haya",
+"o": [
+"habido",
+"habiendo",
+"haya",
+"haber"
+],
+"en": "Maybe there is a mistake in the accounts, because the numbers do not match."
+},
+{
+"s": "A lo mejor la profesora ___ mañana el examen para la semana siguiente.",
+"a": "aplaza",
+"o": [
+"aplazara",
+"aplace",
+"aplaza",
+"aplazar"
+],
+"en": "Maybe the teacher will postpone the exam tomorrow until the following week."
+},
+{
+"s": "Tal vez el virus ___ de nuevo en otoño, según algunos expertos.",
+"a": "mute",
+"o": [
+"mute",
+"mutar",
+"mutando",
+"mutado"
+],
+"en": "Maybe the virus will mutate again in autumn, according to some experts."
 }
 ],
 "ojala-imperfect": [
@@ -14340,6 +15495,83 @@
 "tuvimos"
 ],
 "en": "I wish we had more money to travel."
+},
+{
+"s": "Ojalá mi hermana ___ en nuestra ciudad, pero se mudó a Tokio hace años.",
+"a": "viviera",
+"o": [
+"viviera",
+"vivió",
+"vive",
+"vivirá"
+],
+"en": "I wish my sister lived in our city, but she moved to Tokyo years ago."
+},
+{
+"s": "Ojalá los políticos ___ más a la gente, pero casi nunca lo hacen.",
+"a": "escucharan",
+"o": [
+"escucharon",
+"escucharán",
+"escuchan",
+"escucharan"
+],
+"en": "I wish politicians listened more to people, but they almost never do."
+},
+{
+"s": "Estoy agotado. Ojalá hoy ___ domingo y no tuviera que ir a la oficina.",
+"a": "fuera",
+"o": [
+"fue",
+"será",
+"es",
+"fuera"
+],
+"en": "I'm exhausted. I wish today were Sunday and I didn't have to go to the office."
+},
+{
+"s": "Ojalá nosotros ___ el valor de decirle la verdad al director, pero nos da miedo.",
+"a": "tuviéramos",
+"o": [
+"tuvimos",
+"tenemos",
+"tuviéramos",
+"tendremos"
+],
+"en": "I wish we had the courage to tell the director the truth, but we are afraid."
+},
+{
+"s": "Ojalá la ciencia ___ una cura para esa enfermedad, pero hoy no existe ninguna.",
+"a": "encontrara",
+"o": [
+"encontró",
+"encuentra",
+"encontrara",
+"encontrará"
+],
+"en": "I wish science would find a cure for that disease, but today there is none."
+},
+{
+"s": "Ojalá tú ___ más paciencia con tus alumnos; se nota que te estresas.",
+"a": "tuvieras",
+"o": [
+"tuviste",
+"tienes",
+"tendrás",
+"tuvieras"
+],
+"en": "I wish you had more patience with your students; it's obvious you get stressed."
+},
+{
+"s": "Ojalá yo ___ tocar la guitarra tan bien como mi abuelo cuando era joven.",
+"a": "supiera",
+"o": [
+"supiera",
+"sabré",
+"supe",
+"sé"
+],
+"en": "I wish I knew how to play the guitar as well as my grandfather did when he was young."
 }
 ],
 "passive-ser-agent": [
@@ -14375,6 +15607,83 @@
 "se detuvo"
 ],
 "en": "The thief was arrested by the police."
+},
+{
+"s": "La nueva ley ___ por el parlamento la semana pasada.",
+"a": "fue aprobada",
+"o": [
+"fue aprobada",
+"estaba aprobando",
+"fueron aprobada",
+"aprobó"
+],
+"en": "The new law was approved by parliament last week."
+},
+{
+"s": "Los resultados del estudio ___ por un equipo de biólogos marinos.",
+"a": "fueron publicados",
+"o": [
+"se publicó",
+"publicaron",
+"fueron publicados",
+"fue publicado"
+],
+"en": "The results of the study were published by a team of marine biologists."
+},
+{
+"s": "La película será ___ por un joven director colombiano el próximo año.",
+"a": "dirigida",
+"o": [
+"dirigido",
+"dirigiendo",
+"dirigida",
+"dirigir"
+],
+"en": "The film will be directed by a young Colombian director next year."
+},
+{
+"s": "Muchos periodistas ___ por el gobierno durante la dictadura.",
+"a": "fueron perseguidos",
+"o": [
+"se persiguieron",
+"fue perseguido",
+"persiguieron",
+"fueron perseguidos"
+],
+"en": "Many journalists were persecuted by the government during the dictatorship."
+},
+{
+"s": "El discurso inaugural fue ___ por la presidenta ante miles de personas.",
+"a": "pronunciado",
+"o": [
+"pronunciando",
+"pronunciado",
+"pronunciada",
+"pronunciar"
+],
+"en": "The inaugural speech was delivered by the president before thousands of people."
+},
+{
+"s": "Las víctimas del huracán ___ por voluntarios de distintos países.",
+"a": "fueron ayudadas",
+"o": [
+"fue ayudada",
+"serán ayudando",
+"ayudaron",
+"fueron ayudadas"
+],
+"en": "The hurricane victims were helped by volunteers from different countries."
+},
+{
+"s": "Esa catedral ___ por un arquitecto español en el siglo XVI.",
+"a": "fue diseñada",
+"o": [
+"fue diseñado",
+"está diseñando",
+"fue diseñada",
+"diseñó"
+],
+"en": "That cathedral was designed by a Spanish architect in the sixteenth century."
 }
 ],
 "passive-se-vs-ser": [
@@ -14410,6 +15719,83 @@
 "fue enviada"
 ],
 "en": "The letters were sent by the secretary."
+},
+{
+"s": "En esta librería ___ libros usados a precios muy bajos.",
+"a": "se venden",
+"o": [
+"se vende",
+"se venden",
+"vendiendo",
+"vendidos"
+],
+"en": "In this bookstore, used books are sold at very low prices."
+},
+{
+"s": "El informe ___ por la comisión de expertos antes de la votación.",
+"a": "fue redactado",
+"o": [
+"se redactó",
+"fue redactado",
+"redactaron",
+"fue redactada"
+],
+"en": "The report was drafted by the expert committee before the vote."
+},
+{
+"s": "En Argentina ___ mucho mate durante todo el año.",
+"a": "se toma",
+"o": [
+"tomando",
+"se toman",
+"se toma",
+"tomado"
+],
+"en": "In Argentina, a lot of mate is drunk all year round."
+},
+{
+"s": "Los dos candidatos ___ por los votantes jóvenes en las últimas elecciones.",
+"a": "fueron elegidos",
+"o": [
+"se eligieron",
+"eligieron",
+"fueron elegidos",
+"se eligió"
+],
+"en": "The two candidates were chosen by young voters in the latest elections."
+},
+{
+"s": "El mes pasado se ___ varias medidas para reducir la contaminación del aire.",
+"a": "aprobaron",
+"o": [
+"aprobó",
+"aprobaron",
+"aprobadas",
+"aprobando"
+],
+"en": "Last month several measures to reduce air pollution were approved."
+},
+{
+"s": "Esa teoría ___ por varios científicos antes de ser aceptada.",
+"a": "fue cuestionada",
+"o": [
+"se cuestionó",
+"cuestionaron",
+"fue cuestionado",
+"fue cuestionada"
+],
+"en": "That theory was questioned by several scientists before being accepted."
+},
+{
+"s": "Se ___ traductores con experiencia en textos científicos.",
+"a": "necesitan",
+"o": [
+"necesitando",
+"necesitan",
+"necesita",
+"necesitados"
+],
+"en": "Translators with experience in scientific texts are needed."
 }
 ],
 "estar-participle": [
@@ -14445,6 +15831,83 @@
 "hay"
 ],
 "en": "The work is already finished."
+},
+{
+"s": "La exposición ya está ___ al público desde el lunes.",
+"a": "abierta",
+"o": [
+"abriendo",
+"abierta",
+"abrir",
+"abierto"
+],
+"en": "The exhibition has been open to the public since Monday."
+},
+{
+"s": "Los documentos que pediste ya ___ firmados y listos para enviar.",
+"a": "están",
+"o": [
+"son",
+"hay",
+"están",
+"tienen"
+],
+"en": "The documents you asked for are already signed and ready to send."
+},
+{
+"s": "Cuando llegué, la cena ya estaba ___.",
+"a": "servida",
+"o": [
+"sirviendo",
+"servido",
+"sirvió",
+"servida"
+],
+"en": "When I arrived, dinner was already served."
+},
+{
+"s": "No me llames ahora: ___ reunido con unos clientes.",
+"a": "estoy",
+"o": [
+"hay",
+"tengo",
+"estoy",
+"soy"
+],
+"en": "Don't call me now: I'm in a meeting with some clients."
+},
+{
+"s": "Mira el cuarto: las camas ___ hechas y todo está ordenado.",
+"a": "están",
+"o": [
+"están",
+"hay",
+"son",
+"hacen"
+],
+"en": "Look at the room: the beds are made and everything is tidy."
+},
+{
+"s": "El problema está ___ desde que cambiaron al responsable del proyecto.",
+"a": "resuelto",
+"o": [
+"resolviendo",
+"resuelto",
+"resolver",
+"resuelta"
+],
+"en": "The problem has been solved since they replaced the person in charge of the project."
+},
+{
+"s": "Mi abuela está muy ___ con la noticia del premio.",
+"a": "emocionada",
+"o": [
+"emocionante",
+"emocionada",
+"emocionar",
+"emocionado"
+],
+"en": "My grandmother is very moved by the news of the award."
 }
 ],
 "ser-estar-meaning-change": [
@@ -14480,6 +15943,83 @@
 "hay"
 ],
 "en": "\"Estar verde\" means to be unripe."
+},
+{
+"s": "No te fíes de él; ese vendedor ___ muy malo y siempre engaña a los clientes.",
+"a": "es",
+"o": [
+"es",
+"está",
+"estaba",
+"son"
+],
+"en": "Don't trust him; that salesman is a very bad person and always cheats customers."
+},
+{
+"s": "Mi vecino no vino a trabajar porque ___ muy malo desde ayer, con fiebre.",
+"a": "está",
+"o": [
+"son",
+"será",
+"está",
+"es"
+],
+"en": "My neighbor didn't come to work because he has been very ill since yesterday, with a fever."
+},
+{
+"s": "Los aguacates que compré ahora mismo ___ maduros; podemos hacer guacamole.",
+"a": "están",
+"o": [
+"están",
+"son",
+"hay",
+"es"
+],
+"en": "The avocados I bought are ripe right now; we can make guacamole."
+},
+{
+"s": "Ten cuidado con ese perro: ___ muy vivo y siempre se escapa del jardín.",
+"a": "es",
+"o": [
+"son",
+"está",
+"es",
+"estaba"
+],
+"en": "Be careful with that dog: it is very sharp and always escapes from the garden."
+},
+{
+"s": "Esta zona de la ciudad no ___ segura de noche; evita caminar solo.",
+"a": "es",
+"o": [
+"está",
+"es",
+"son",
+"estaba"
+],
+"en": "This area of the city is not safe at night; avoid walking alone."
+},
+{
+"s": "Mi padre ___ muy orgulloso de ti porque terminaste la carrera.",
+"a": "está",
+"o": [
+"está",
+"fue",
+"son",
+"es"
+],
+"en": "My father is very proud of you because you finished your degree."
+},
+{
+"s": "Su hermano ___ muy rico; heredó tres empresas y vive en una mansión.",
+"a": "es",
+"o": [
+"son",
+"está",
+"es",
+"estaba"
+],
+"en": "His brother is very wealthy; he inherited three companies and lives in a mansion."
 }
 ],
 "reported-backshift": [
@@ -14515,6 +16055,83 @@
 "llame"
 ],
 "en": "He promised he would call me the next day."
+},
+{
+"s": "Dijo que, si seguían las reformas, la economía ___ pronto.",
+"a": "mejoraría",
+"o": [
+"mejorará",
+"mejoraría",
+"mejoró",
+"mejore"
+],
+"en": "He said that, if the reforms continued, the economy would improve soon."
+},
+{
+"s": "La periodista explicó que ya ___ a los testigos antes de publicar el artículo.",
+"a": "había entrevistado",
+"o": [
+"había entrevistado",
+"entrevistaba",
+"ha entrevistado",
+"entrevistará"
+],
+"en": "The journalist explained that she had already interviewed the witnesses before publishing the article."
+},
+{
+"s": "Mi madre me escribió que ___ preocupada por mi salud y que quería verme.",
+"a": "estaba",
+"o": [
+"esté",
+"estará",
+"está",
+"estaba"
+],
+"en": "My mother wrote to me that she was worried about my health and wanted to see me."
+},
+{
+"s": "El científico reconoció que los datos ___ incompletos cuando presentó el estudio.",
+"a": "eran",
+"o": [
+"sean",
+"eran",
+"son",
+"serán"
+],
+"en": "The scientist admitted that the data were incomplete when he presented the study."
+},
+{
+"s": "Los vecinos aseguraron que no ___ ningún ruido la noche del robo.",
+"a": "habían oído",
+"o": [
+"habían oído",
+"han oído",
+"oirían",
+"oigan"
+],
+"en": "The neighbors claimed they hadn't heard any noise the night of the robbery."
+},
+{
+"s": "Anunció que ___ la empresa a finales de año para dedicarse a la enseñanza.",
+"a": "dejaría",
+"o": [
+"dejara",
+"dejó",
+"dejaría",
+"deja"
+],
+"en": "He announced that he would leave the company at the end of the year to devote himself to teaching."
+},
+{
+"s": "El director nos comentó que no ___ a nadie nuevo hasta que mejorara la situación.",
+"a": "contrataría",
+"o": [
+"contrata",
+"contrató",
+"contrataría",
+"contratará"
+],
+"en": "The director told us he wouldn't hire anyone new until the situation improved."
 }
 ],
 "reported-commands-questions": [
@@ -14550,6 +16167,83 @@
 "esperábamos"
 ],
 "en": "They asked us to wait in line."
+},
+{
+"s": "La doctora le aconsejó que ___ más agua y que durmiera mejor.",
+"a": "bebiera",
+"o": [
+"bebía",
+"bebe",
+"beberá",
+"bebiera"
+],
+"en": "The doctor advised him to drink more water and sleep better."
+},
+{
+"s": "Mi hija me preguntó ___ podía quedarse a dormir en casa de su amiga.",
+"a": "si",
+"o": [
+"qué",
+"cuál",
+"si",
+"que"
+],
+"en": "My daughter asked me whether she could stay overnight at her friend's house."
+},
+{
+"s": "El profesor exigió que los estudiantes ___ el ensayo antes del viernes.",
+"a": "entregaran",
+"o": [
+"entregaron",
+"entregaran",
+"entregarán",
+"entregan"
+],
+"en": "The teacher demanded that the students hand in the essay before Friday."
+},
+{
+"s": "Hoy ya no trabajamos allí, pero entonces los inspectores nos preguntaron cuánto tiempo ___ en esa fábrica.",
+"a": "llevábamos",
+"o": [
+"llevemos",
+"llevábamos",
+"llevaremos",
+"llevamos"
+],
+"en": "We no longer work there today, but back then the inspectors asked us how long we had been at that factory."
+},
+{
+"s": "Le rogué a mi jefe que me ___ unos días libres por motivos familiares.",
+"a": "diera",
+"o": [
+"dio",
+"da",
+"dará",
+"diera"
+],
+"en": "I begged my boss to give me a few days off for family reasons."
+},
+{
+"s": "El periodista quiso saber ___ el presidente había leído el informe.",
+"a": "si",
+"o": [
+"si",
+"qué",
+"que",
+"como"
+],
+"en": "The journalist wanted to know whether the president had read the report."
+},
+{
+"s": "La policía le ordenó al conductor que ___ el motor y bajara del coche.",
+"a": "apagara",
+"o": [
+"apagara",
+"apagará",
+"apaga",
+"apagó"
+],
+"en": "The police ordered the driver to turn off the engine and get out of the car."
 }
 ],
 "reported-time-shifts": [
@@ -14585,6 +16279,83 @@
 "mañana"
 ],
 "en": "In reported speech \"aquí\" becomes \"allí\"."
+},
+{
+"s": "El martes, Luis comentó: «Esta semana estoy muy ocupado». Un mes después, Luis recordó que ___ semana estaba muy ocupado.",
+"a": "esa",
+"o": [
+"aquel",
+"ese",
+"esta",
+"esa"
+],
+"en": "On Tuesday, Luis said, \"I'm very busy this week.\" A month later, Luis recalled that he had been very busy that week."
+},
+{
+"s": "En su carta me contaba que ___ estaba lloviendo sin parar en el pueblo, y que quería volver.",
+"a": "allí",
+"o": [
+"anteayer",
+"aquí",
+"mañana",
+"allí"
+],
+"en": "In her letter she told me that it was raining nonstop there in the village, and that she wanted to come back."
+},
+{
+"s": "Carmen dijo: «La semana pasada renuncié». Carmen dijo que ___ había renunciado.",
+"a": "la semana anterior",
+"o": [
+"la semana siguiente",
+"la semana próxima",
+"esta semana",
+"la semana anterior"
+],
+"en": "Carmen said, \"Last week I resigned.\" Carmen said she had resigned the week before."
+},
+{
+"s": "El lunes me prometió: «Te lo entrego pasado mañana». Me prometió que me lo entregaría ___.",
+"a": "dos días después",
+"o": [
+"hace dos días",
+"dos días después",
+"ahora mismo",
+"anteayer"
+],
+"en": "On Monday he promised me, \"I'll hand it to you the day after tomorrow.\" He promised he would hand it to me two days later."
+},
+{
+"s": "Sofía anunció: «Ahora vivo en Lima». Sofía anunció que ___ vivía en Lima.",
+"a": "entonces",
+"o": [
+"mañana",
+"entonces",
+"anoche",
+"pronto"
+],
+"en": "Sofía announced, \"I live in Lima now.\" Sofía announced that she was living in Lima then."
+},
+{
+"s": "En la reunión, el gerente dijo: «Este proyecto es prioritario». Meses después, el gerente recordó que ___ proyecto era prioritario.",
+"a": "ese",
+"o": [
+"ese",
+"este",
+"aquí",
+"esto"
+],
+"en": "In the meeting, the manager said, \"This project is a priority.\" Months later, the manager recalled that that project had been a priority."
+},
+{
+"s": "Me escribió que había llegado tres días ___.",
+"a": "antes",
+"o": [
+"hace",
+"antes",
+"después",
+"luego"
+],
+"en": "She wrote to me that she had arrived three days earlier."
 }
 ],
 "relative-el-cual": [
@@ -14620,6 +16391,83 @@
 "cuya"
 ],
 "en": "The friends I traveled with are very fun."
+},
+{
+"s": "La empresa para ___ trabajo ofrece buenos beneficios a sus empleados.",
+"a": "la cual",
+"o": [
+"el cual",
+"cuya",
+"la cual",
+"lo cual"
+],
+"en": "The company I work for offers good benefits to its employees."
+},
+{
+"s": "Los estudios en ___ se basa la teoría fueron publicados hace décadas.",
+"a": "los cuales",
+"o": [
+"el cual",
+"las cuales",
+"cuyos",
+"los cuales"
+],
+"en": "The studies on which the theory is based were published decades ago."
+},
+{
+"s": "Mi tía, a ___ visito cada domingo, cumplirá noventa años en marzo.",
+"a": "la cual",
+"o": [
+"cuya",
+"el cual",
+"lo cual",
+"la cual"
+],
+"en": "My aunt, whom I visit every Sunday, will turn ninety in March."
+},
+{
+"s": "El puente bajo ___ pasamos anoche estaba cerrado por obras.",
+"a": "el cual",
+"o": [
+"lo cual",
+"el cual",
+"los cuales",
+"la cual"
+],
+"en": "The bridge we passed under last night was closed for roadworks."
+},
+{
+"s": "Las razones por ___ renunció la ministra no se han explicado.",
+"a": "las cuales",
+"o": [
+"los cuales",
+"la cual",
+"las cuales",
+"lo cual"
+],
+"en": "The reasons for which the minister resigned have not been explained."
+},
+{
+"s": "Hay cuatro candidatos, entre ___ destaca una joven economista.",
+"a": "los cuales",
+"o": [
+"el cual",
+"cuyos",
+"la cual",
+"los cuales"
+],
+"en": "There are four candidates, among whom a young economist stands out."
+},
+{
+"s": "Esa es la ventana a través de ___ vimos el eclipse.",
+"a": "la cual",
+"o": [
+"la cual",
+"el cual",
+"cuya",
+"lo cual"
+],
+"en": "That is the window through which we saw the eclipse."
 }
 ],
 "relative-cuyo": [
@@ -14655,6 +16503,83 @@
 "cuyo"
 ],
 "en": "I know a writer whose novels are famous."
+},
+{
+"s": "La escritora ___ novela ganó el premio dará una charla hoy.",
+"a": "cuya",
+"o": [
+"cuyo",
+"cuyas",
+"que",
+"cuya"
+],
+"en": "The writer whose novel won the prize will give a talk today."
+},
+{
+"s": "Hablé con un ingeniero ___ proyectos han transformado la región.",
+"a": "cuyos",
+"o": [
+"cuya",
+"cuyas",
+"cuyos",
+"cuyo"
+],
+"en": "I spoke with an engineer whose projects have transformed the region."
+},
+{
+"s": "Es una región ___ tradiciones se mantienen vivas.",
+"a": "cuyas",
+"o": [
+"cuya",
+"cuyo",
+"cuyos",
+"cuyas"
+],
+"en": "It is a region whose traditions are kept alive."
+},
+{
+"s": "El museo, ___ colección incluye obras de Frida Kahlo, abre los domingos.",
+"a": "cuya",
+"o": [
+"cuyo",
+"cuyos",
+"cuyas",
+"cuya"
+],
+"en": "The museum, whose collection includes works by Frida Kahlo, opens on Sundays."
+},
+{
+"s": "Conocí a una activista ___ discurso inspira a miles de jóvenes.",
+"a": "cuyo",
+"o": [
+"cuyas",
+"cuyos",
+"cuyo",
+"cuya"
+],
+"en": "I met an activist whose speech inspires thousands of young people."
+},
+{
+"s": "Trabajo en un laboratorio ___ equipo de investigadores descubrió una nueva especie.",
+"a": "cuyo",
+"o": [
+"cuyas",
+"cuyo",
+"cuya",
+"cuyos"
+],
+"en": "I work in a laboratory whose team of researchers discovered a new species."
+},
+{
+"s": "El periódico, ___ director renunció ayer, publicará un comunicado.",
+"a": "cuyo",
+"o": [
+"cuya",
+"cuyas",
+"cuyo",
+"cuyos"
+],
+"en": "The newspaper, whose editor resigned yesterday, will publish a statement."
 }
 ],
 "lo-que-lo-cual": [
@@ -14690,6 +16615,83 @@
 "Quien"
 ],
 "en": "\"Lo que\" starts a clause meaning \"what\": what I like most is traveling."
+},
+{
+"s": "Nadie sabe ___ pasó realmente aquella noche en la reunión.",
+"a": "lo que",
+"o": [
+"cuyo",
+"lo cual",
+"lo que",
+"el que"
+],
+"en": "Nobody knows what really happened that night at the meeting."
+},
+{
+"s": "El tren se retrasó dos horas, ___ nos obligó a cancelar la entrevista.",
+"a": "lo cual",
+"o": [
+"lo cual",
+"el cual",
+"cual",
+"cuyo"
+],
+"en": "The train was two hours late, which forced us to cancel the interview."
+},
+{
+"s": "Me encanta ___ cuentas sobre tu viaje por Perú.",
+"a": "lo que",
+"o": [
+"lo cual",
+"cuyo",
+"lo que",
+"el que"
+],
+"en": "I love what you tell about your trip through Peru."
+},
+{
+"s": "Ganaron las elecciones por mayoría, ___ cambiará el rumbo del país.",
+"a": "lo cual",
+"o": [
+"cuyo",
+"la cual",
+"lo cual",
+"el cual"
+],
+"en": "They won the elections by a majority, which will change the country's course."
+},
+{
+"s": "Todo ___ aprendí en la universidad me sirvió en mi trabajo.",
+"a": "lo que",
+"o": [
+"lo cual",
+"lo que",
+"el que",
+"cual"
+],
+"en": "Everything I learned at university was useful in my job."
+},
+{
+"s": "Los precios subieron un diez por ciento, a ___ se suma la inflación de los alimentos.",
+"a": "lo cual",
+"o": [
+"la cual",
+"el cual",
+"lo cual",
+"cuyo"
+],
+"en": "Prices rose by ten percent, to which is added food inflation."
+},
+{
+"s": "No comprendo ___ te molesta tanto de su comentario.",
+"a": "lo que",
+"o": [
+"el que",
+"cual",
+"lo que",
+"lo cual"
+],
+"en": "I don't understand what bothers you so much about his comment."
 }
 ],
 "gerund-adverbial": [
@@ -14725,6 +16727,83 @@
 "Salí"
 ],
 "en": "Leaving early, you will arrive on time."
+},
+{
+"s": "___ en una ciudad pequeña, conocí a casi todos mis vecinos.",
+"a": "Viviendo",
+"o": [
+"Vivía",
+"Vivido",
+"Vivir",
+"Viviendo"
+],
+"en": "Living in a small town, I got to know almost all my neighbors."
+},
+{
+"s": "La actriz entró en la sala ___ y saludando a todo el mundo.",
+"a": "sonriendo",
+"o": [
+"sonriendo",
+"sonríe",
+"sonreír",
+"sonreído"
+],
+"en": "The actress walked into the room smiling and greeting everyone."
+},
+{
+"s": "Se puede ahorrar mucho dinero ___ menos carne y más verduras.",
+"a": "comiendo",
+"o": [
+"comía",
+"comido",
+"comiendo",
+"comer"
+],
+"en": "You can save a lot of money by eating less meat and more vegetables."
+},
+{
+"s": "___ los precios tan altos, decidimos aplazar la compra de la casa.",
+"a": "Viendo",
+"o": [
+"Viendo",
+"Ver",
+"Vemos",
+"Visto"
+],
+"en": "Seeing that prices were so high, we decided to postpone buying the house."
+},
+{
+"s": "El detective resolvió el caso ___ las huellas del sospechoso con la base de datos.",
+"a": "comparando",
+"o": [
+"comparar",
+"comparó",
+"comparando",
+"comparado"
+],
+"en": "The detective solved the case by comparing the suspect's fingerprints with the database."
+},
+{
+"s": "Mi vecina pasa las tardes ___ novelas en el balcón.",
+"a": "leyendo",
+"o": [
+"leyendo",
+"leída",
+"lee",
+"leer"
+],
+"en": "My neighbor spends her afternoons reading novels on the balcony."
+},
+{
+"s": "___ por la autopista, llegarás antes a la ciudad.",
+"a": "Yendo",
+"o": [
+"Fuiste",
+"Yendo",
+"Ido",
+"Ir"
+],
+"en": "Going by the highway, you will reach the city sooner."
 }
 ],
 "al-plus-infinitive": [
@@ -14760,6 +16839,83 @@
 "recibió"
 ],
 "en": "On receiving the news, he became very happy."
+},
+{
+"s": "Al ___ el informe, el gerente se dio cuenta de varios errores.",
+"a": "leer",
+"o": [
+"leer",
+"leyó",
+"leído",
+"leyendo"
+],
+"en": "On reading the report, the manager noticed several errors."
+},
+{
+"s": "Salió del aula sin ___ a nadie.",
+"a": "saludar",
+"o": [
+"saludando",
+"saludar",
+"saludó",
+"saludado"
+],
+"en": "He left the classroom without greeting anyone."
+},
+{
+"s": "Lo reconocí al ___ la voz, aunque llevaba años sin verlo.",
+"a": "oír",
+"o": [
+"oyó",
+"oído",
+"oír",
+"oyendo"
+],
+"en": "I recognized him when I heard his voice, even though I hadn't seen him for years."
+},
+{
+"s": "Pasó toda la tarde estudiando ___ mirar el teléfono ni una vez.",
+"a": "sin",
+"o": [
+"por",
+"con",
+"al",
+"sin"
+],
+"en": "He spent the whole afternoon studying without looking at his phone once."
+},
+{
+"s": "___ mudarme a otro país, aprendí a valorar mi propia cultura.",
+"a": "Al",
+"o": [
+"De",
+"Con",
+"Al",
+"En"
+],
+"en": "When I moved to another country, I learned to value my own culture."
+},
+{
+"s": "Los manifestantes avanzaron por la avenida sin ___ ningún incidente.",
+"a": "causar",
+"o": [
+"causado",
+"causar",
+"causando",
+"causaron"
+],
+"en": "The protesters marched along the avenue without causing any incident."
+},
+{
+"s": "Al ___ de la oficina, me di cuenta de que había olvidado el paraguas.",
+"a": "salir",
+"o": [
+"salir",
+"salí",
+"saliendo",
+"salido"
+],
+"en": "On leaving the office, I realized I had forgotten the umbrella."
 }
 ],
 "absolute-participle": [
@@ -14795,6 +16951,83 @@
 "Terminan"
 ],
 "en": "The participle agrees with \"clases\" (feminine plural)."
+},
+{
+"s": "___ las votaciones, los candidatos felicitaron a los ganadores.",
+"a": "Cerradas",
+"o": [
+"Cerradas",
+"Cerrar",
+"Cerrada",
+"Cerrados"
+],
+"en": "Once the voting was closed, the candidates congratulated the winners."
+},
+{
+"s": "___ el discurso, el público aplaudió durante varios minutos.",
+"a": "Pronunciado",
+"o": [
+"Pronunciado",
+"Pronunciar",
+"Pronunciada",
+"Pronunciando"
+],
+"en": "Once the speech was delivered, the audience applauded for several minutes."
+},
+{
+"s": "___ las pruebas, los científicos publicaron sus conclusiones.",
+"a": "Analizadas",
+"o": [
+"Analizados",
+"Analizando",
+"Analizada",
+"Analizadas"
+],
+"en": "Once the samples were analyzed, the scientists published their conclusions."
+},
+{
+"s": "Una vez ___ la reunión, todos volvieron a sus puestos.",
+"a": "terminada",
+"o": [
+"terminar",
+"terminada",
+"terminando",
+"terminado"
+],
+"en": "Once the meeting was over, everyone went back to their desks."
+},
+{
+"s": "___ los documentos, el notario dio por concluido el trámite.",
+"a": "Firmados",
+"o": [
+"Firmar",
+"Firmados",
+"Firmado",
+"Firmada"
+],
+"en": "Once the documents were signed, the notary considered the procedure complete."
+},
+{
+"s": "___ la crisis, el gobierno retomó su agenda de reformas.",
+"a": "Resuelta",
+"o": [
+"Resuelto",
+"Resuelta",
+"Resolver",
+"Resueltas"
+],
+"en": "Once the crisis was resolved, the government resumed its reform agenda."
+},
+{
+"s": "Una vez ___ los exámenes, los profesores se reunieron para calificar.",
+"a": "corregidos",
+"o": [
+"corregida",
+"corregidos",
+"corregido",
+"corrigiendo"
+],
+"en": "Once the exams were corrected, the teachers met to assign grades."
 }
 ],
 "clitic-climbing": [
@@ -14830,6 +17063,83 @@
 "se"
 ],
 "en": "The pronoun agrees with \"zapatos\" (masculine plural) and can go before the whole verb phrase."
+},
+{
+"s": "Si quieres el libro, puedo ___ mañana.",
+"a": "prestártelo",
+"o": [
+"prestarlote",
+"te lo prestar",
+"prestártelo",
+"prestartelo"
+],
+"en": "If you want the book, I can lend it to you tomorrow."
+},
+{
+"s": "No ___ puedo creer: ¡ganamos el campeonato!",
+"a": "lo",
+"o": [
+"la",
+"se",
+"lo",
+"le"
+],
+"en": "I can't believe it: we won the championship!"
+},
+{
+"s": "Quiero que veas esta película; ___ debes ver antes del viernes.",
+"a": "la",
+"o": [
+"le",
+"lo",
+"la",
+"las"
+],
+"en": "I want you to watch this movie; you must see it before Friday."
+},
+{
+"s": "Ya tengo las entradas; ahora debo ___ a mi hermana.",
+"a": "dárselas",
+"o": [
+"se las dar",
+"dárselas",
+"dárselos",
+"darselas"
+],
+"en": "I already have the tickets; now I have to give them to my sister."
+},
+{
+"s": "Estos formularios ___ tiene que rellenar antes de entrar.",
+"a": "los",
+"o": [
+"se",
+"los",
+"les",
+"lo"
+],
+"en": "You have to fill out these forms before going in."
+},
+{
+"s": "Llevo meses queriendo ___ la verdad a mis amigos.",
+"a": "contársela",
+"o": [
+"contarsela",
+"se la contar",
+"contárla se",
+"contársela"
+],
+"en": "I've spent months wanting to tell my friends the truth."
+},
+{
+"s": "No ___ voy a perdonar jamás lo que me hiciste.",
+"a": "te lo",
+"o": [
+"se lo",
+"lo te",
+"te le",
+"te lo"
+],
+"en": "I'm never going to forgive you for what you did to me."
 }
 ],
 "causative-hacer": [
@@ -14865,6 +17175,83 @@
 "hagamos"
 ],
 "en": "My mother made us clean the room."
+},
+{
+"s": "El profesor nos hizo ___ el ensayo completo otra vez.",
+"a": "reescribir",
+"o": [
+"reescribiendo",
+"reescrito",
+"reescribir",
+"reescribe"
+],
+"en": "The teacher made us rewrite the whole essay again."
+},
+{
+"s": "Las declaraciones del ministro hicieron ___ a miles de usuarios en las redes sociales.",
+"a": "reaccionar",
+"o": [
+"reaccionado",
+"reaccionar",
+"reacciona",
+"reaccionando"
+],
+"en": "The minister's statements made thousands of users react on social media."
+},
+{
+"s": "Mañana voy a hacer ___ el contrato a un abogado antes de firmarlo.",
+"a": "revisar",
+"o": [
+"revisar",
+"reviso",
+"revisado",
+"revisando"
+],
+"en": "Tomorrow I am going to have a lawyer review the contract before signing it."
+},
+{
+"s": "El año pasado, el nuevo jefe ___ cambiar toda la estrategia de comunicación de la empresa.",
+"a": "hizo",
+"o": [
+"hizo",
+"haga",
+"hace",
+"hará"
+],
+"en": "Last year the new boss had the company's whole communication strategy changed."
+},
+{
+"s": "Esa noticia me hizo ___ mis prejuicios sobre la inmigración.",
+"a": "cuestionar",
+"o": [
+"cuestionar",
+"cuestionado",
+"cuestioné",
+"cuestionando"
+],
+"en": "That news made me question my prejudices about immigration."
+},
+{
+"s": "La policía hizo ___ a los manifestantes de la plaza sin usar la fuerza.",
+"a": "salir",
+"o": [
+"salido",
+"salió",
+"salir",
+"saliendo"
+],
+"en": "The police made the demonstrators leave the square without using force."
+},
+{
+"s": "Para validar los resultados, hicimos ___ un estudio independiente en dos universidades.",
+"a": "realizar",
+"o": [
+"realizar",
+"realizado",
+"realizamos",
+"realizando"
+],
+"en": "To validate the results, we had an independent study carried out at two universities."
 }
 ],
 "connectors-result": [
@@ -14900,6 +17287,83 @@
 "pese a"
 ],
 "en": "\"Por eso\" introduces a result: that is why."
+},
+{
+"s": "La inflación subió de nuevo; ___, el banco central decidió ajustar las tasas de interés.",
+"a": "en consecuencia",
+"o": [
+"aunque",
+"en consecuencia",
+"en cambio",
+"sin embargo"
+],
+"en": "Inflation rose again; consequently, the central bank decided to adjust interest rates."
+},
+{
+"s": "El servidor falló durante horas, ___ la empresa perdió muchos clientes ese día.",
+"a": "de modo que",
+"o": [
+"aunque",
+"de modo que",
+"a pesar de",
+"sin embargo"
+],
+"en": "The server was down for hours, so the company lost many customers that day."
+},
+{
+"s": "Nadie confirmó la fuente de la noticia; ___ el periódico decidió no publicarla.",
+"a": "por consiguiente",
+"o": [
+"es decir",
+"sin embargo",
+"aunque",
+"por consiguiente"
+],
+"en": "Nobody confirmed the source of the story; therefore the newspaper decided not to publish it."
+},
+{
+"s": "Los precios del alquiler se duplicaron, ___ muchos jóvenes siguen viviendo con sus padres.",
+"a": "así que",
+"o": [
+"así que",
+"aunque",
+"mientras tanto",
+"pese a que"
+],
+"en": "Rental prices doubled, so many young people still live with their parents."
+},
+{
+"s": "La reunión se alargó más de lo previsto; ___ tuvimos que posponer la presentación.",
+"a": "por eso",
+"o": [
+"en cambio",
+"por eso",
+"sin embargo",
+"aunque"
+],
+"en": "The meeting ran longer than expected; that is why we had to postpone the presentation."
+},
+{
+"s": "Los estudios demuestran que el sueño mejora la memoria; ___, conviene dormir bien antes de un examen.",
+"a": "por lo tanto",
+"o": [
+"no obstante",
+"por lo tanto",
+"aunque",
+"en cambio"
+],
+"en": "Studies show that sleep improves memory; therefore, it is a good idea to sleep well before an exam."
+},
+{
+"s": "Hubo una huelga de transportes, ___ llegué tarde a la oficina.",
+"a": "así que",
+"o": [
+"sino",
+"porque",
+"así que",
+"aunque"
+],
+"en": "There was a transport strike, so I got to the office late."
 }
 ],
 "connectors-concession": [
@@ -14935,6 +17399,83 @@
 "Con tal de"
 ],
 "en": "\"A pesar de que\" + indicative: even though he was sick."
+},
+{
+"s": "___ las críticas de la prensa, el director mantuvo su decisión sobre el proyecto.",
+"a": "A pesar de",
+"o": [
+"A pesar de",
+"Por culpa de",
+"Gracias a",
+"Debido a"
+],
+"en": "Despite the press criticism, the director stood by his decision on the project."
+},
+{
+"s": "El proyecto tenía fallos graves; ___, el comité decidió financiarlo.",
+"a": "aun así",
+"o": [
+"aun así",
+"por eso",
+"es decir",
+"por lo tanto"
+],
+"en": "The project had serious flaws; even so, the committee decided to fund it."
+},
+{
+"s": "Se esforzó mucho durante meses; ___ no consiguió la beca que buscaba.",
+"a": "sin embargo",
+"o": [
+"así que",
+"sin embargo",
+"por consiguiente",
+"en consecuencia"
+],
+"en": "She worked very hard for months; however, she did not get the scholarship she wanted."
+},
+{
+"s": "A pesar de ___ cansada, la médica atendió a todos los pacientes de la guardia.",
+"a": "estar",
+"o": [
+"esté",
+"estaba",
+"estando",
+"estar"
+],
+"en": "Despite being tired, the doctor saw all the patients on duty."
+},
+{
+"s": "La cantante se presentó a pesar ___ que tenía fiebre.",
+"a": "de",
+"o": [
+"con",
+"de",
+"en",
+"por"
+],
+"en": "The singer performed even though she had a fever."
+},
+{
+"s": "Los precios bajaron un poco; ___, mucha gente sigue sin poder comprar una vivienda.",
+"a": "no obstante",
+"o": [
+"por consiguiente",
+"por eso",
+"así que",
+"no obstante"
+],
+"en": "Prices fell slightly; nevertheless, many people still cannot afford a home."
+},
+{
+"s": "Hizo el examen pese ___ la fiebre y sacó la mejor nota del curso.",
+"a": "a",
+"o": [
+"a",
+"por",
+"con",
+"de"
+],
+"en": "He took the exam despite his fever and got the best grade in the class."
 }
 ],
 "conversation-markers": [
@@ -14970,6 +17511,83 @@
 "Aunque"
 ],
 "en": "\"Bueno\" is a common marker to start or change a topic."
+},
+{
+"s": "Mi jefa es muy exigente, ___, no deja pasar ni el más mínimo error.",
+"a": "o sea",
+"o": [
+"o sea",
+"sin embargo",
+"mientras",
+"aunque"
+],
+"en": "My boss is very demanding, that is, she does not let even the slightest mistake go."
+},
+{
+"s": "No me convence el plan; ___ me parece demasiado arriesgado para una empresa tan joven.",
+"a": "la verdad es que",
+"o": [
+"aunque",
+"a menos que",
+"mientras que",
+"la verdad es que"
+],
+"en": "The plan does not convince me; to be honest, it seems too risky for such a young company."
+},
+{
+"s": "___, déjame pensarlo un momento antes de contestarte.",
+"a": "A ver",
+"o": [
+"Sin embargo",
+"Es decir",
+"A ver",
+"Por cierto"
+],
+"en": "Let's see, let me think about it for a moment before answering you."
+},
+{
+"s": "—¿Y qué piensas hacer ahora? —___, no lo tengo muy claro todavía.",
+"a": "Pues",
+"o": [
+"Pues",
+"Por eso",
+"Sin embargo",
+"Aunque"
+],
+"en": "\"And what do you plan to do now?\" \"Well, I am not very sure yet.\""
+},
+{
+"s": "—Ya es muy tarde para salir. —___, entonces pidamos algo de cenar en casa.",
+"a": "Bueno",
+"o": [
+"Sin embargo",
+"Mientras",
+"Bueno",
+"Aunque"
+],
+"en": "\"It is already too late to go out.\" \"Okay then, let's order something for dinner at home.\""
+},
+{
+"s": "Te lo digo con franqueza: ___, no esperaba que ganáramos el campeonato este año.",
+"a": "la verdad",
+"o": [
+"la verdad",
+"por lo tanto",
+"así que",
+"de modo que"
+],
+"en": "I will be frank with you: honestly, I did not expect us to win the championship this year."
+},
+{
+"s": "Mi opinión sobre la reforma es, ___, bastante difícil de resumir en pocas palabras.",
+"a": "pues",
+"o": [
+"aunque",
+"porque",
+"sino",
+"pues"
+],
+"en": "My opinion about the reform is, well, quite hard to sum up in a few words."
 }
 ],
 "prep-verb-regime": [
@@ -15005,6 +17623,83 @@
 "en"
 ],
 "en": "\"Casarse con\" takes \"con\"."
+},
+{
+"s": "La economía del país depende demasiado ___ las exportaciones de petróleo.",
+"a": "de",
+"o": [
+"a",
+"en",
+"con",
+"de"
+],
+"en": "The country's economy depends too much on oil exports."
+},
+{
+"s": "El presidente renunció ___ su cargo tras el escándalo de corrupción.",
+"a": "a",
+"o": [
+"en",
+"con",
+"a",
+"de"
+],
+"en": "The president resigned from his post after the corruption scandal."
+},
+{
+"s": "No confío ___ los resultados de esa encuesta porque la muestra es muy pequeña.",
+"a": "en",
+"o": [
+"con",
+"de",
+"a",
+"en"
+],
+"en": "I do not trust the results of that survey because the sample is very small."
+},
+{
+"s": "Mis vecinos nunca se acostumbraron ___ el ruido constante de la autopista.",
+"a": "a",
+"o": [
+"en",
+"de",
+"con",
+"a"
+],
+"en": "My neighbors never got used to the constant noise from the highway."
+},
+{
+"s": "Se arrepiente ___ no haber estudiado medicina cuando tuvo la oportunidad.",
+"a": "de",
+"o": [
+"con",
+"de",
+"en",
+"a"
+],
+"en": "He regrets not having studied medicine when he had the chance."
+},
+{
+"s": "El éxito de este método consiste ___ combinar la teoría con la práctica diaria.",
+"a": "en",
+"o": [
+"en",
+"con",
+"de",
+"a"
+],
+"en": "The success of this method lies in combining theory with daily practice."
+},
+{
+"s": "Los científicos cuentan ___ el apoyo de varias universidades para realizar el experimento.",
+"a": "con",
+"o": [
+"en",
+"a",
+"con",
+"de"
+],
+"en": "The scientists are counting on the support of several universities to carry out the experiment."
 }
 ],
 "por-para-expressions": [
@@ -15040,6 +17735,83 @@
 "para siempre"
 ],
 "en": "\"Para nada\" means not at all."
+},
+{
+"s": "Salí temprano, perdí el autobús y, ___, empezó a llover a cántaros.",
+"a": "para colmo",
+"o": [
+"por lo menos",
+"para siempre",
+"para colmo",
+"por si acaso"
+],
+"en": "I left early, missed the bus and, to top it all off, it started pouring rain."
+},
+{
+"s": "No creo que lo necesites, pero llévate el cargador ___.",
+"a": "por si acaso",
+"o": [
+"por lo visto",
+"para colmo",
+"para siempre",
+"por si acaso"
+],
+"en": "I do not think you will need it, but take the charger just in case."
+},
+{
+"s": "La entrega no fue perfecta, pero ___ llegó antes del fin de semana.",
+"a": "por lo menos",
+"o": [
+"por si acaso",
+"por lo menos",
+"para nada",
+"para colmo"
+],
+"en": "The delivery was not perfect, but at least it arrived before the weekend."
+},
+{
+"s": "Después de dos años de trámites, ___ recibimos la visa para mudarnos.",
+"a": "por fin",
+"o": [
+"por si acaso",
+"por fin",
+"para colmo",
+"para nada"
+],
+"en": "After two years of paperwork, we finally received the visa to move."
+},
+{
+"s": "—¿Te molesta que abra la ventana? —No, ___; me gusta el aire fresco.",
+"a": "para nada",
+"o": [
+"por lo menos",
+"para colmo",
+"por si acaso",
+"para nada"
+],
+"en": "\"Do you mind if I open the window?\" \"Not at all; I like fresh air.\""
+},
+{
+"s": "El médico dijo que, ___, no hace falta cambiar el tratamiento.",
+"a": "por ahora",
+"o": [
+"para siempre",
+"por ahora",
+"para nada",
+"por si acaso"
+],
+"en": "The doctor said that, for now, there is no need to change the treatment."
+},
+{
+"s": "Mañana presento el informe; ___, ¿ya revisaste los números que te pedí?",
+"a": "por cierto",
+"o": [
+"para siempre",
+"para nada",
+"para colmo",
+"por cierto"
+],
+"en": "Tomorrow I am presenting the report; by the way, have you checked the figures I asked you for?"
 }
 ],
 "double-negation": [
@@ -15075,6 +17847,83 @@
 "Alguna vez"
 ],
 "en": "\"Nunca\" ... \"nada\" shows the double negative: I have never seen anything like it."
+},
+{
+"s": "En toda la reunión, el gerente no hizo ___ comentario sobre los despidos.",
+"a": "ningún",
+"o": [
+"ninguna",
+"nadie",
+"nunca",
+"ningún"
+],
+"en": "During the whole meeting, the manager did not make a single comment about the layoffs."
+},
+{
+"s": "Nadie me avisó, y yo ___ sabía nada del cambio de horario.",
+"a": "no",
+"o": [
+"también",
+"sí",
+"ya",
+"no"
+],
+"en": "Nobody told me, and I did not know anything about the schedule change."
+},
+{
+"s": "Mi abuelo ___ ha viajado en avión y tampoco quiere hacerlo.",
+"a": "nunca",
+"o": [
+"ya",
+"siempre",
+"a veces",
+"nunca"
+],
+"en": "My grandfather has never traveled by plane and does not want to either."
+},
+{
+"s": "No encontré ___ en la bodega que sirviera para arreglar el techo.",
+"a": "nada",
+"o": [
+"ningún",
+"nadie",
+"nunca",
+"nada"
+],
+"en": "I did not find anything in the storeroom that would be useful for fixing the roof."
+},
+{
+"s": "Esta vez los periodistas no consiguieron hablar con ___ de los testigos.",
+"a": "ninguno",
+"o": [
+"nada",
+"ningún",
+"ninguno",
+"nadie"
+],
+"en": "This time the journalists were not able to speak with any of the witnesses."
+},
+{
+"s": "Ese vendedor jamás me dio ___ garantía por escrito de la compra.",
+"a": "ninguna",
+"o": [
+"nadie",
+"ningún",
+"ninguna",
+"nada"
+],
+"en": "That salesman never gave me any written guarantee for the purchase."
+},
+{
+"s": "No tengo tiempo ___ ganas de discutir ese asunto ahora mismo.",
+"a": "ni",
+"o": [
+"pero",
+"también",
+"ni",
+"sino"
+],
+"en": "I have neither the time nor the desire to discuss that matter right now."
 }
 ],
 "prefixes-suffixes": [
@@ -15110,6 +17959,83 @@
 "recreíble"
 ],
 "en": "The prefix \"in-\" gives the opposite meaning: \"increíble\"."
+},
+{
+"s": "La ___ entre ricos y pobres ha aumentado en la última década.",
+"a": "desigualdad",
+"o": [
+"regualdad",
+"desigualdad",
+"inigualdad",
+"antiigualdad"
+],
+"en": "The inequality between rich and poor has increased over the last decade."
+},
+{
+"s": "Es ___ firmar ese contrato sin leerlo; podría tener cláusulas abusivas.",
+"a": "irresponsable",
+"o": [
+"rerresponsable",
+"desresponsable",
+"inresponsable",
+"irresponsable"
+],
+"en": "It is irresponsible to sign that contract without reading it; it could contain abusive clauses."
+},
+{
+"s": "Después del terremoto, la ciudad tardó años en ___ los edificios dañados.",
+"a": "reconstruir",
+"o": [
+"inconstruir",
+"reconstruir",
+"preconstruir",
+"desconstruir"
+],
+"en": "After the earthquake, the city took years to rebuild the damaged buildings."
+},
+{
+"s": "La ___ de los votantes fue baja: apenas votó el cuarenta por ciento.",
+"a": "participación",
+"o": [
+"participamiento",
+"participedad",
+"participación",
+"participancia"
+],
+"en": "Voter turnout was low: only forty percent voted."
+},
+{
+"s": "El resultado del partido era ___ porque ambos equipos jugaban muy parejo.",
+"a": "imprevisible",
+"o": [
+"reprevisible",
+"desprevisible",
+"imprevisible",
+"inprevisible"
+],
+"en": "The result of the match was unpredictable because both teams were evenly matched."
+},
+{
+"s": "Su ___ para resolver problemas complejos impresionó a todo el equipo.",
+"a": "capacidad",
+"o": [
+"capaciedad",
+"capacidad",
+"capacio",
+"capación"
+],
+"en": "Her ability to solve complex problems impressed the whole team."
+},
+{
+"s": "La tienda va a ___ el lunes tras una semana cerrada por reformas.",
+"a": "reabrir",
+"o": [
+"desabrir",
+"preabrir",
+"inabrir",
+"reabrir"
+],
+"en": "The store will reopen on Monday after a week closed for renovations."
 }
 ],
 "augmentatives": [
@@ -15145,6 +18071,83 @@
 "grandemente"
 ],
 "en": "The suffix \"-ote\" makes it big: \"grandote\"."
+},
+{
+"s": "El boxeador le dio un ___ en la mandíbula y el rival cayó.",
+"a": "puñetazo",
+"o": [
+"puñal",
+"puñado",
+"puñetazo",
+"puñeta"
+],
+"en": "The boxer punched him on the jaw and the opponent fell."
+},
+{
+"s": "Resbaló en la escalera y se dio un ___ tremendo que le dejó la espalda morada.",
+"a": "golpazo",
+"o": [
+"golpeador",
+"golpería",
+"golpecito",
+"golpazo"
+],
+"en": "He slipped on the stairs and took a huge blow that left his back purple."
+},
+{
+"s": "No hay quien le haga cambiar de opinión; es tan ___ que nunca escucha a nadie.",
+"a": "cabezota",
+"o": [
+"cabezal",
+"cabecera",
+"cabecita",
+"cabezota"
+],
+"en": "Nobody can make her change her mind; she is so stubborn that she never listens to anyone."
+},
+{
+"s": "A los cuarenta años seguía siendo un ___ convencido y disfrutaba de vivir solo.",
+"a": "solterón",
+"o": [
+"solterón",
+"solteril",
+"solterito",
+"soltería"
+],
+"en": "At forty he was still a confirmed bachelor and enjoyed living alone."
+},
+{
+"s": "Se sentó en un cómodo ___ frente a la chimenea y se quedó dormido.",
+"a": "sillón",
+"o": [
+"sillita",
+"sillar",
+"sillón",
+"silleta"
+],
+"en": "He sat in a comfortable armchair in front of the fireplace and fell asleep."
+},
+{
+"s": "Le dio un ___ al despertador para apagarlo y lo tiró al suelo.",
+"a": "manotazo",
+"o": [
+"manecilla",
+"manotazo",
+"manita",
+"manotear"
+],
+"en": "He swatted the alarm clock to turn it off and knocked it onto the floor."
+},
+{
+"s": "No seas ___, no voy a contarte quién me lo dijo.",
+"a": "preguntón",
+"o": [
+"preguntado",
+"preguntón",
+"preguntar",
+"preguntita"
+],
+"en": "Don't be nosy, I am not going to tell you who told me."
 }
 ],
 "fractions-percentages": [
@@ -15180,6 +18183,83 @@
 "treces"
 ],
 "en": "Two thirds: \"dos tercios\"."
+},
+{
+"s": "Solo una ___ parte de los encuestados, el veinte por ciento, apoya la medida.",
+"a": "quinta",
+"o": [
+"quinto",
+"quince",
+"quinta",
+"cinco"
+],
+"en": "Only a fifth of those surveyed, twenty percent, support the measure."
+},
+{
+"s": "Si de cada diez estudiantes siete aprobaron, aprobó el ___ por ciento.",
+"a": "setenta",
+"o": [
+"sesenta",
+"siete",
+"setecientos",
+"setenta"
+],
+"en": "If seven out of every ten students passed, seventy percent passed."
+},
+{
+"s": "Tres de cada cuatro vecinos votaron, es decir, los tres ___ del barrio.",
+"a": "cuartos",
+"o": [
+"cuatros",
+"cuartas",
+"cuartos",
+"cuarto"
+],
+"en": "Three out of every four residents voted, that is, three quarters of the neighborhood."
+},
+{
+"s": "La población se duplicó, es decir, ahora es el ___ de la de hace treinta años.",
+"a": "doble",
+"o": [
+"triple",
+"mitad",
+"tercio",
+"doble"
+],
+"en": "The population doubled, that is, it is now twice what it was thirty years ago."
+},
+{
+"s": "Dividí la herencia en tres partes iguales; cada hermano recibió un ___.",
+"a": "tercio",
+"o": [
+"treinta",
+"tercero",
+"tercio",
+"trescientos"
+],
+"en": "I divided the inheritance into three equal parts; each sibling received a third."
+},
+{
+"s": "La tasa de desempleo bajó del doce al ocho por ciento, una reducción de cuatro ___ porcentuales.",
+"a": "puntos",
+"o": [
+"puntos",
+"cuartos",
+"por cientos",
+"partes"
+],
+"en": "The unemployment rate fell from twelve to eight percent, a drop of four percentage points."
+},
+{
+"s": "Una pizza dividida en ocho porciones: cada porción es un ___ de la pizza.",
+"a": "octavo",
+"o": [
+"ochenta",
+"octava",
+"ocho",
+"octavo"
+],
+"en": "A pizza cut into eight slices: each slice is an eighth of the pizza."
 }
 ],
 "subj-imperfect-ra-se": [
@@ -15215,6 +18295,83 @@
 "entregaré"
 ],
 "en": "They asked me to hand in the report before Monday."
+},
+{
+"s": "Si el gobierno ___ más fondos a la investigación, tendríamos menos fuga de científicos.",
+"a": "destinara",
+"o": [
+"destinaba",
+"destina",
+"destinara",
+"destinaría"
+],
+"en": "If the government allocated more funds to research, we would have less brain drain."
+},
+{
+"s": "La directora exigió que todos los empleados ___ la capacitación antes de fin de mes.",
+"a": "completaran",
+"o": [
+"completaron",
+"completan",
+"completaran",
+"completarán"
+],
+"en": "The director demanded that all employees complete the training before the end of the month."
+},
+{
+"s": "Buenos días, ___ reservar una mesa para cuatro personas, por favor.",
+"a": "quisiera",
+"o": [
+"queriendo",
+"querer",
+"quisiera",
+"quiera"
+],
+"en": "Good morning, I would like to reserve a table for four people, please."
+},
+{
+"s": "Era increíble que nadie se ___ del error antes de publicar el libro.",
+"a": "percatase",
+"o": [
+"percate",
+"percatase",
+"percatará",
+"percataba"
+],
+"en": "It was incredible that nobody noticed the error before the book was published."
+},
+{
+"s": "Mi abuela deseaba que sus nietos ___ el verano entero en el pueblo.",
+"a": "pasasen",
+"o": [
+"pasasen",
+"pasarán",
+"pasaron",
+"pasan"
+],
+"en": "My grandmother wished her grandchildren would spend the whole summer in the village."
+},
+{
+"s": "Si ___ la oportunidad, estudiaría un doctorado en neurociencia en el extranjero.",
+"a": "tuviera",
+"o": [
+"tuviera",
+"tenga",
+"tendría",
+"tuve"
+],
+"en": "If I had the chance, I would do a doctorate in neuroscience abroad."
+},
+{
+"s": "El juez ordenó que la empresa ___ a los afectados en un plazo de treinta días.",
+"a": "compensara",
+"o": [
+"compensa",
+"compensaría",
+"compensara",
+"compensará"
+],
+"en": "The judge ordered the company to compensate those affected within thirty days."
 }
 ],
 "subj-por-mas-que": [
@@ -15250,6 +18407,83 @@
 "pedir"
 ],
 "en": "I do not intend to go back, however much you ask me."
+},
+{
+"s": "Por más que la oposición ___ la ley, el gobierno la aprobará mañana.",
+"a": "critique",
+"o": [
+"criticando",
+"critique",
+"criticará",
+"criticar"
+],
+"en": "However much the opposition criticizes the law, the government will pass it tomorrow."
+},
+{
+"s": "Por mucho que ___ el sueldo, no alcanzaría para pagar esa hipoteca.",
+"a": "subieran",
+"o": [
+"subirán",
+"subirían",
+"subieran",
+"subir"
+],
+"en": "However much they raised the salary, it would not be enough to pay that mortgage."
+},
+{
+"s": "Por más que ___ de noche, si no descansas bien, no retendrás la información.",
+"a": "estudies",
+"o": [
+"estudiarás",
+"estudiar",
+"estudies",
+"estudiando"
+],
+"en": "However much you study at night, if you do not rest well, you will not retain the information."
+},
+{
+"s": "Por mucho dinero que ___, nadie puede comprar la salud.",
+"a": "tenga",
+"o": [
+"tendrá",
+"tener",
+"teniendo",
+"tenga"
+],
+"en": "However much money someone may have, nobody can buy health."
+},
+{
+"s": "Por más veces que me lo ___, no voy a cambiar de opinión.",
+"a": "repitan",
+"o": [
+"repetirán",
+"repitan",
+"repetir",
+"repitiendo"
+],
+"en": "No matter how many times they repeat it to me, I am not going to change my mind."
+},
+{
+"s": "Por mucho que la prensa lo ___, el problema de fondo seguirá sin resolverse.",
+"a": "ignore",
+"o": [
+"ignorará",
+"ignorando",
+"ignore",
+"ignorar"
+],
+"en": "However much the press ignores it, the underlying problem will remain unresolved."
+},
+{
+"s": "Por más que lo ___ los expertos en su momento, nadie quiso prestar atención.",
+"a": "advirtieran",
+"o": [
+"advertirían",
+"advertirán",
+"advertir",
+"advirtieran"
+],
+"en": "However much the experts warned about it at the time, nobody wanted to pay attention."
 }
 ],
 "subj-reduplication": [
@@ -15285,6 +18519,83 @@
 "decir"
 ],
 "en": "Whatever they say, I am not going to change my mind."
+},
+{
+"s": "Cueste lo que ___, vamos a terminar la obra antes de la inauguración.",
+"a": "cueste",
+"o": [
+"cueste",
+"costará",
+"cuesta",
+"costar"
+],
+"en": "Whatever it costs, we are going to finish the construction before the opening."
+},
+{
+"s": "Venga quien ___, la reunión empezará puntual a las nueve.",
+"a": "venga",
+"o": [
+"vendrá",
+"viene",
+"venga",
+"venir"
+],
+"en": "Whoever comes, the meeting will start on time at nine."
+},
+{
+"s": "___ lo que haga, siempre encuentra a alguien que lo critique.",
+"a": "Haga",
+"o": [
+"Hizo",
+"Hace",
+"Haga",
+"Hará"
+],
+"en": "Whatever he does, he always finds someone who criticizes him."
+},
+{
+"s": "Ocurra lo que ___, mañana tendremos que presentar el informe al comité.",
+"a": "ocurra",
+"o": [
+"ocurra",
+"ocurre",
+"ocurrirá",
+"ocurrió"
+],
+"en": "Whatever happens, tomorrow we will have to present the report to the committee."
+},
+{
+"s": "Vaya donde ___, mi hermano siempre encuentra amigos en cualquier ciudad.",
+"a": "vaya",
+"o": [
+"ir",
+"irá",
+"va",
+"vaya"
+],
+"en": "Wherever he goes, my brother always finds friends in any city."
+},
+{
+"s": "Sea quien ___ el responsable, la empresa tendrá que asumir los daños.",
+"a": "sea",
+"o": [
+"es",
+"fue",
+"será",
+"sea"
+],
+"en": "Whoever is responsible, the company will have to bear the damages."
+},
+{
+"s": "Llueva o ___, el festival se celebrará en la plaza principal.",
+"a": "truene",
+"o": [
+"tronar",
+"tronará",
+"truena",
+"truene"
+],
+"en": "Rain or shine, the festival will take place in the main square."
 }
 ],
 "subj-no-es-que": [
@@ -15320,6 +18631,83 @@
 "saber"
 ],
 "en": "It is not that they do not know the answer; they would rather keep quiet."
+},
+{
+"s": "No es que me ___ el trabajo, sino que el horario no me deja tiempo libre.",
+"a": "disguste",
+"o": [
+"disgusta",
+"disguste",
+"disgustará",
+"disgustar"
+],
+"en": "It is not that I dislike the job, but that the schedule leaves me no free time."
+},
+{
+"s": "No es que los datos ___ falsos; simplemente se interpretaron de forma incorrecta.",
+"a": "fueran",
+"o": [
+"serán",
+"son",
+"siendo",
+"fueran"
+],
+"en": "It is not that the data were false; they were simply interpreted incorrectly."
+},
+{
+"s": "No es que ___ miedo a hablar en público; es que no he preparado nada.",
+"a": "tenga",
+"o": [
+"tenga",
+"tendré",
+"tener",
+"tengo"
+],
+"en": "It is not that I am afraid of public speaking; it is that I have not prepared anything."
+},
+{
+"s": "No es que Marta ___ poco, es que tiene demasiadas tareas pendientes.",
+"a": "trabaje",
+"o": [
+"trabajará",
+"trabaje",
+"trabajar",
+"trabaja"
+],
+"en": "It is not that Marta works too little; it is that she has too many pending tasks."
+},
+{
+"s": "No es que el tratamiento no ___ efecto; los resultados tardan semanas en notarse.",
+"a": "surta",
+"o": [
+"surta",
+"surtirá",
+"surte",
+"surtir"
+],
+"en": "It is not that the treatment has no effect; the results take weeks to show."
+},
+{
+"s": "No es que ___ de mis colegas, pero preferiría trabajar solo en este proyecto.",
+"a": "desconfíe",
+"o": [
+"desconfíe",
+"desconfiaré",
+"desconfiar",
+"desconfío"
+],
+"en": "It is not that I distrust my colleagues, but I would rather work alone on this project."
+},
+{
+"s": "No es que los jóvenes ya no ___ interés por la política, sino que no se sienten representados.",
+"a": "tengan",
+"o": [
+"tendrán",
+"tienen",
+"tengan",
+"tener"
+],
+"en": "It is not that young people no longer have an interest in politics, but that they do not feel represented."
 }
 ],
 "aunque-mood-contrast": [
@@ -15355,6 +18743,83 @@
 "llover"
 ],
 "en": "Although it rained a lot yesterday, today the streets are already dry."
+},
+{
+"s": "Todavía no me han dicho nada, pero aunque me ___ un aumento, no pienso quedarme en esta empresa.",
+"a": "ofrezcan",
+"o": [
+"ofrecerán",
+"ofrecen",
+"ofrezcan",
+"ofrecer"
+],
+"en": "They have not told me anything yet, but even if they offer me a raise, I do not plan to stay at this company."
+},
+{
+"s": "Aunque el informe ___ errores graves, como se comprobó después, el comité lo aprobó.",
+"a": "contenía",
+"o": [
+"contendría",
+"contenía",
+"contenga",
+"contener"
+],
+"en": "Although the report contained serious errors, as was later confirmed, the committee approved it."
+},
+{
+"s": "No sé cuánto durará la huelga, pero aunque ___ semanas, los trabajadores no cederán.",
+"a": "dure",
+"o": [
+"durar",
+"durará",
+"dure",
+"dura"
+],
+"en": "I do not know how long the strike will last, but even if it lasts weeks, the workers will not give in."
+},
+{
+"s": "Aunque ahora mismo ___ a cántaros, los niños siguen jugando en el patio.",
+"a": "llueve",
+"o": [
+"llueve",
+"lloverá",
+"llover",
+"llueva"
+],
+"en": "Although it is pouring right now, the children are still playing in the yard."
+},
+{
+"s": "Aunque ___ rico, jamás compraría un yate; me parece un gasto absurdo.",
+"a": "fuera",
+"o": [
+"fuera",
+"fui",
+"seré",
+"soy"
+],
+"en": "Even if I were rich, I would never buy a yacht; it seems an absurd expense to me."
+},
+{
+"s": "Aunque la economía ___ el año pasado, el desempleo no bajó.",
+"a": "creció",
+"o": [
+"crecer",
+"crecerá",
+"crezca",
+"creció"
+],
+"en": "Although the economy grew last year, unemployment did not fall."
+},
+{
+"s": "Nadie me ha dicho nada aún, pero aunque el director me ___ que renuncie, no voy a firmar la carta.",
+"a": "pida",
+"o": [
+"pidió",
+"pide",
+"pida",
+"pedirá"
+],
+"en": "Nobody has said anything to me yet, but even if the director asks me to resign, I am not going to sign the letter."
 }
 ],
 "si-de-plus-infinitive": [
@@ -15390,6 +18855,83 @@
 "En"
 ],
 "en": "If we had left earlier, we would have arrived on time."
+},
+{
+"s": "De ___ tomado el vuelo anterior, ahora estaríamos en Lima.",
+"a": "haber",
+"o": [
+"habríamos",
+"hubiéramos",
+"habiendo",
+"haber"
+],
+"en": "Had we taken the earlier flight, we would be in Lima now."
+},
+{
+"s": "De ___ en tu lugar, yo aceptaría la oferta sin pensarlo dos veces.",
+"a": "estar",
+"o": [
+"estaría",
+"estando",
+"estar",
+"estuviera"
+],
+"en": "If I were in your place, I would accept the offer without thinking twice."
+},
+{
+"s": "De ___ cierta la noticia, el ministro tendría que renunciar de inmediato.",
+"a": "ser",
+"o": [
+"ser",
+"sea",
+"fuera",
+"siendo"
+],
+"en": "If the news were true, the minister would have to resign immediately."
+},
+{
+"s": "___ llegar tarde, avísame por mensaje para que no te esperemos.",
+"a": "De",
+"o": [
+"En",
+"Que",
+"De",
+"Si"
+],
+"en": "If you are going to be late, message me so that we do not wait for you."
+},
+{
+"s": "De ___ tiempo, visitaría todos los museos de la ciudad esta semana.",
+"a": "tener",
+"o": [
+"tengo",
+"tener",
+"teniendo",
+"tuviera"
+],
+"en": "If I had time, I would visit all the museums in the city this week."
+},
+{
+"s": "De ___ mañana, se suspenderá el concierto al aire libre.",
+"a": "llover",
+"o": [
+"lloviendo",
+"llover",
+"lloverá",
+"llueva"
+],
+"en": "If it rains tomorrow, the open-air concert will be cancelled."
+},
+{
+"s": "___ no haber intervenido los bomberos, el incendio habría destruido todo el barrio.",
+"a": "De",
+"o": [
+"De",
+"En",
+"Por",
+"Si"
+],
+"en": "Had the firefighters not intervened, the fire would have destroyed the whole neighbourhood."
 }
 ],
 "en-caso-de-que": [
@@ -15425,6 +18967,83 @@
 "de"
 ],
 "en": "In case of fire, use the stairs."
+},
+{
+"s": "Llevaremos paraguas en caso de que ___ durante la excursión de mañana.",
+"a": "llueva",
+"o": [
+"llueve",
+"llover",
+"lloverá",
+"llueva"
+],
+"en": "We will take umbrellas in case it rains during tomorrow's excursion."
+},
+{
+"s": "La empresa contratará más personal siempre y cuando las ventas ___ el próximo trimestre.",
+"a": "aumenten",
+"o": [
+"aumentan",
+"aumenten",
+"aumentar",
+"aumentarán"
+],
+"en": "The company will hire more staff as long as sales increase next quarter."
+},
+{
+"s": "En caso ___ que falle el sistema, los datos se guardarán en un servidor externo.",
+"a": "de",
+"o": [
+"por",
+"de",
+"con",
+"a"
+],
+"en": "In case the system fails, the data will be saved on an external server."
+},
+{
+"s": "Podrás usar mi cuenta siempre ___ cuando no cambies la contraseña.",
+"a": "y",
+"o": [
+"de",
+"y",
+"o",
+"que"
+],
+"en": "You can use my account as long as you do not change the password."
+},
+{
+"s": "El comité aprobará mañana la propuesta siempre que se ___ todos los requisitos legales.",
+"a": "cumplan",
+"o": [
+"cumplirán",
+"cumplan",
+"cumplir",
+"cumplen"
+],
+"en": "The committee will approve the proposal tomorrow provided that all legal requirements are met."
+},
+{
+"s": "Ayer dejaron la puerta abierta en caso de que el vecino ___ regresar antes de la medianoche.",
+"a": "pudiera",
+"o": [
+"podrá",
+"pudiera",
+"poder",
+"puede"
+],
+"en": "Yesterday they left the door open in case the neighbour was able to come back before midnight."
+},
+{
+"s": "En caso de que ___ un corte de luz esta noche, el hospital usará generadores.",
+"a": "haya",
+"o": [
+"haber",
+"habrá",
+"hay",
+"haya"
+],
+"en": "In case there is a power cut tonight, the hospital will use generators."
 }
 ],
 "conditional-conjecture-past": [
@@ -15460,6 +19079,83 @@
 "estar"
 ],
 "en": "She did not come to dinner last night; I suppose she was probably tired."
+},
+{
+"s": "Hace diez años esa fábrica ___ unos doscientos empleados, calculo yo.",
+"a": "tendría",
+"o": [
+"tendrá",
+"tener",
+"tenga",
+"tendría"
+],
+"en": "Ten years ago that factory probably had about two hundred employees, I reckon."
+},
+{
+"s": "Nadie recuerda cuánto costó entonces el pasaje, pero ___ unos cinco dólares.",
+"a": "costaría",
+"o": [
+"costar",
+"costará",
+"costaría",
+"cueste"
+],
+"en": "Nobody remembers how much the fare cost back then, but it was probably about five dollars."
+},
+{
+"s": "En aquel entonces, en esa aldea ___ menos de cincuenta familias, según creo.",
+"a": "vivirían",
+"o": [
+"vivir",
+"vivan",
+"vivirían",
+"vivirán"
+],
+"en": "At that time, fewer than fifty families probably lived in that village, I believe."
+},
+{
+"s": "Aquella tarde de hace años la profesora no apareció en clase; ___ perdido el tren, supongo.",
+"a": "habría",
+"o": [
+"habiendo",
+"haya",
+"haber",
+"habría"
+],
+"en": "That afternoon years ago the teacher did not show up for class; she must have missed the train, I suppose."
+},
+{
+"s": "Ese cuadro no tenía firma, pero el pintor ___ muy joven cuando lo hizo, a juzgar por el estilo.",
+"a": "sería",
+"o": [
+"sea",
+"será",
+"siendo",
+"sería"
+],
+"en": "That painting had no signature, but the painter must have been very young when he made it, judging by the style."
+},
+{
+"s": "Cuando mis padres compraron la casa, ___ la mitad que ahora, supongo.",
+"a": "valdría",
+"o": [
+"valdrá",
+"valga",
+"valer",
+"valdría"
+],
+"en": "When my parents bought the house, it was probably worth half as much as now, I suppose."
+},
+{
+"s": "No cronometré la reunión de ayer, pero ___ unas dos horas.",
+"a": "duraría",
+"o": [
+"durará",
+"dure",
+"durar",
+"duraría"
+],
+"en": "I did not time yesterday's meeting, but it probably lasted about two hours."
 }
 ],
 "passive-se-formal": [
@@ -15495,6 +19191,83 @@
 "ruega"
 ],
 "en": "You are kindly requested not to touch the exhibits."
+},
+{
+"s": "Se ___ camareros con experiencia para el turno de noche.",
+"a": "buscan",
+"o": [
+"buscados",
+"buscan",
+"busca",
+"buscando"
+],
+"en": "Waiters with experience wanted for the night shift."
+},
+{
+"s": "En esta sala se ___ el acceso a personas no autorizadas.",
+"a": "restringe",
+"o": [
+"restringido",
+"restringe",
+"restringiendo",
+"restringen"
+],
+"en": "In this room access is restricted to unauthorised persons."
+},
+{
+"s": "Se ___ a los visitantes llegar con treinta minutos de anticipación.",
+"a": "recomienda",
+"o": [
+"recomendando",
+"recomiendan",
+"recomendados",
+"recomienda"
+],
+"en": "Visitors are advised to arrive thirty minutes early."
+},
+{
+"s": "No se ___ devoluciones pasados siete días desde la compra.",
+"a": "aceptan",
+"o": [
+"aceptadas",
+"acepta",
+"aceptando",
+"aceptan"
+],
+"en": "Returns are not accepted after seven days from the purchase."
+},
+{
+"s": "Se ___ sugerencias en el buzón de la entrada principal.",
+"a": "reciben",
+"o": [
+"recibiendo",
+"recibidos",
+"reciben",
+"recibe"
+],
+"en": "Suggestions are received in the box at the main entrance."
+},
+{
+"s": "Se ___ la colaboración de todos los vecinos para mantener limpio el patio.",
+"a": "agradece",
+"o": [
+"agradeciendo",
+"agradecen",
+"agradece",
+"agradecidos"
+],
+"en": "The cooperation of all neighbours in keeping the courtyard clean is appreciated."
+},
+{
+"s": "Con motivo de las obras, se ___ la circulación de vehículos por esta calle.",
+"a": "suspende",
+"o": [
+"suspenden",
+"suspende",
+"suspendiendo",
+"suspendido"
+],
+"en": "Due to the roadworks, vehicle traffic on this street is suspended."
 }
 ],
 "passive-ser-formal": [
@@ -15530,6 +19303,83 @@
 "entre"
 ],
 "en": "The prize will be presented by the Minister of Culture."
+},
+{
+"s": "La nueva ley fue ___ por el Congreso tras un largo debate.",
+"a": "aprobada",
+"o": [
+"aprobando",
+"aprobada",
+"aprobar",
+"aprobado"
+],
+"en": "The new law was approved by Congress after a long debate."
+},
+{
+"s": "Los resultados del estudio serán ___ la próxima semana por la universidad.",
+"a": "publicados",
+"o": [
+"publicando",
+"publicado",
+"publicar",
+"publicados"
+],
+"en": "The results of the study will be published next week by the university."
+},
+{
+"s": "Ayer las víctimas del accidente ___ trasladadas al hospital por una ambulancia.",
+"a": "fueron",
+"o": [
+"fueron",
+"fue",
+"sean",
+"estuvieron"
+],
+"en": "Yesterday the accident victims were taken to the hospital by an ambulance."
+},
+{
+"s": "El tratado fue firmado ___ ambos presidentes en una ceremonia solemne.",
+"a": "por",
+"o": [
+"por",
+"con",
+"de",
+"para"
+],
+"en": "The treaty was signed by both presidents in a solemn ceremony."
+},
+{
+"s": "La película, que había sido ___ por la crítica, ganó el premio principal.",
+"a": "elogiada",
+"o": [
+"elogiando",
+"elogiada",
+"elogiar",
+"elogiado"
+],
+"en": "The film, which had been praised by the critics, won the main prize."
+},
+{
+"s": "Los edificios dañados por el terremoto ___ reconstruidos en los próximos cinco años.",
+"a": "serán",
+"o": [
+"fueron",
+"serán",
+"sido",
+"estaban"
+],
+"en": "The buildings damaged by the earthquake will be rebuilt over the next five years."
+},
+{
+"s": "El director fue ___ por unanimidad como presidente de la asociación.",
+"a": "elegido",
+"o": [
+"elegiendo",
+"elegir",
+"elegido",
+"elegida"
+],
+"en": "The director was elected unanimously as president of the association."
 }
 ],
 "impersonal-uno": [
@@ -15565,6 +19415,83 @@
 "Es"
 ],
 "en": "It is said that the house is haunted."
+},
+{
+"s": "A veces ___ se siente solo en una ciudad tan grande.",
+"a": "uno",
+"o": [
+"le",
+"lo",
+"cada",
+"uno"
+],
+"en": "Sometimes one feels lonely in such a big city."
+},
+{
+"s": "Se ___ que el nuevo presidente cambiará la política económica.",
+"a": "cree",
+"o": [
+"creyendo",
+"creído",
+"creen",
+"cree"
+],
+"en": "It is believed that the new president will change economic policy."
+},
+{
+"s": "Cuando ___ trabaja doce horas al día, no queda tiempo para los amigos.",
+"a": "uno",
+"o": [
+"lo",
+"le",
+"uno",
+"unos"
+],
+"en": "When you work twelve hours a day, there is no time left for friends."
+},
+{
+"s": "En muchos países ___ considera de mala educación hablar con la boca llena.",
+"a": "se",
+"o": [
+"se",
+"su",
+"lo",
+"le"
+],
+"en": "In many countries it is considered rude to talk with your mouth full."
+},
+{
+"s": "Con tantos problemas, ___ termina por perder la paciencia, aunque no quiera.",
+"a": "uno",
+"o": [
+"su",
+"le",
+"lo",
+"uno"
+],
+"en": "With so many problems, one ends up losing patience, even if one does not want to."
+},
+{
+"s": "En los pasillos se ___ que habrá recortes de personal el año próximo.",
+"a": "rumorea",
+"o": [
+"rumoreado",
+"rumorea",
+"rumorean",
+"rumoreando"
+],
+"en": "In the corridors it is rumoured that there will be staff cuts next year."
+},
+{
+"s": "En esta oficina ___ se acostumbra a todo, incluso a las reuniones interminables.",
+"a": "uno",
+"o": [
+"ese",
+"le",
+"lo",
+"uno"
+],
+"en": "In this office you get used to everything, even endless meetings."
 }
 ],
 "impersonal-third-plural": [
@@ -15600,6 +19527,83 @@
 "robaron"
 ],
 "en": "My bike was stolen in the park and I do not know who did it."
+},
+{
+"s": "Ayer en la radio ___ que habrá huelga de transporte.",
+"a": "anunciaron",
+"o": [
+"anunciaron",
+"anunciamos",
+"anunciado",
+"anunciar"
+],
+"en": "Yesterday on the radio they announced that there will be a transport strike."
+},
+{
+"s": "Mientras yo trabajaba, ___ un cartel nuevo en la fachada del edificio.",
+"a": "pusieron",
+"o": [
+"poner",
+"pusieron",
+"pusimos",
+"pondrán"
+],
+"en": "While I was working, they put up a new sign on the front of the building."
+},
+{
+"s": "En ese restaurante ___ muy bien; los platos son abundantes y sabrosos.",
+"a": "sirven",
+"o": [
+"servir",
+"sirven",
+"sirvió",
+"sirvo"
+],
+"en": "In that restaurant they serve very well; the dishes are generous and tasty."
+},
+{
+"s": "Si preguntas en la oficina, te ___ que el trámite tarda un mes.",
+"a": "dirán",
+"o": [
+"diré",
+"decir",
+"dirán",
+"diciendo"
+],
+"en": "If you ask at the office, they will tell you the procedure takes a month."
+},
+{
+"s": "Han ___ a nuestro hijo para una beca en el extranjero y está feliz.",
+"a": "seleccionado",
+"o": [
+"seleccionar",
+"seleccionados",
+"seleccionado",
+"seleccionando"
+],
+"en": "They have selected our son for a scholarship abroad and he is delighted."
+},
+{
+"s": "En esa región ___ unos quesos excelentes, famosos en todo el país.",
+"a": "elaboran",
+"o": [
+"elaborado",
+"elaboran",
+"elabora",
+"elaborar"
+],
+"en": "In that region they make some excellent cheeses, famous throughout the country."
+},
+{
+"s": "Anoche ___ al vecino de al lado; la policía sigue investigando el caso.",
+"a": "asaltaron",
+"o": [
+"asaltarán",
+"asaltaré",
+"asaltando",
+"asaltaron"
+],
+"en": "Last night they mugged the next-door neighbour; the police are still investigating the case."
 }
 ],
 "nominalised-infinitive": [
@@ -15635,6 +19639,83 @@
 "saber"
 ],
 "en": "It is well known that knowledge takes up no space."
+},
+{
+"s": "___ en voz alta ayuda a recordar mejor los textos difíciles.",
+"a": "Leer",
+"o": [
+"Lea",
+"Lees",
+"Leído",
+"Leer"
+],
+"en": "Reading aloud helps you remember difficult texts better."
+},
+{
+"s": "El ___ y venir de la gente en la estación mareaba a cualquiera.",
+"a": "ir",
+"o": [
+"vaya",
+"ir",
+"yendo",
+"voy"
+],
+"en": "The coming and going of people in the station made anyone dizzy."
+},
+{
+"s": "Para muchos jóvenes, ___ por el mundo es más importante que tener un buen sueldo.",
+"a": "viajar",
+"o": [
+"viajar",
+"viajado",
+"viajando",
+"viajamos"
+],
+"en": "For many young people, travelling the world is more important than having a good salary."
+},
+{
+"s": "Al ___ de la tarde, los pescadores regresaron al puerto.",
+"a": "caer",
+"o": [
+"caído",
+"cae",
+"caer",
+"cayendo"
+],
+"en": "As evening fell, the fishermen returned to the port."
+},
+{
+"s": "El ___ de los años no perdona a nadie.",
+"a": "pasar",
+"o": [
+"pasando",
+"pasa",
+"pasado",
+"pasar"
+],
+"en": "The passing of the years spares no one."
+},
+{
+"s": "Dormir poco y ___ mal afectan al rendimiento de los estudiantes.",
+"a": "comer",
+"o": [
+"comido",
+"comen",
+"comer",
+"comiendo"
+],
+"en": "Sleeping little and eating badly affect students' performance."
+},
+{
+"s": "El ___ de la gente no siempre coincide con lo que dicen los políticos.",
+"a": "sentir",
+"o": [
+"sienta",
+"sintió",
+"sentir",
+"siente"
+],
+"en": "The feeling of the people does not always match what politicians say."
 }
 ],
 "lo-adjective-relative": [
@@ -15670,6 +19751,83 @@
 "cuyo"
 ],
 "en": "That is exactly what I wanted to tell you."
+},
+{
+"s": "Lo ___ de este proyecto es que beneficia a toda la comunidad.",
+"a": "importante",
+"o": [
+"importantes",
+"importantemente",
+"importancia",
+"importante"
+],
+"en": "The important thing about this project is that it benefits the whole community."
+},
+{
+"s": "Nadie imagina lo ___ que fueron los exámenes de este año.",
+"a": "difíciles",
+"o": [
+"difíciles",
+"difícilmente",
+"difícil",
+"dificultad"
+],
+"en": "Nobody imagines how difficult this year's exams were."
+},
+{
+"s": "Me sorprendió lo ___ que cambió la ciudad en solo diez años.",
+"a": "mucho",
+"o": [
+"muy",
+"mucho",
+"mucha",
+"tanto"
+],
+"en": "I was surprised at how much the city changed in just ten years."
+},
+{
+"s": "Lo mejor de la obra fue el final; lo ___ de ella fue la duración.",
+"a": "peor",
+"o": [
+"muy",
+"más",
+"peor",
+"tan"
+],
+"en": "The best thing about the play was the ending; the worst thing about it was the length."
+},
+{
+"s": "Me impresionó lo ___ que habla ese niño, sin ninguna timidez.",
+"a": "bien",
+"o": [
+"bueno",
+"buen",
+"bien",
+"mejor"
+],
+"en": "I was impressed by how well that boy speaks, without any shyness."
+},
+{
+"s": "Resultó ser mucho más caro ___ lo que habíamos calculado.",
+"a": "de",
+"o": [
+"por",
+"a",
+"que",
+"de"
+],
+"en": "It turned out to be much more expensive than we had calculated."
+},
+{
+"s": "Eso es ___ que nos preocupa: que nadie asuma la responsabilidad.",
+"a": "lo",
+"o": [
+"la",
+"un",
+"lo",
+"el"
+],
+"en": "That is what worries us: that nobody takes responsibility."
 }
 ],
 "nominalisation-suffixes": [
@@ -15705,6 +19863,83 @@
 "creceza"
 ],
 "en": "The growth of the economy was slow."
+},
+{
+"s": "El ___ de una vacuna en tiempo récord cambió el curso de la pandemia.",
+"a": "descubrimiento",
+"o": [
+"descubridad",
+"descubrimiento",
+"descubrición",
+"descubreza"
+],
+"en": "The discovery of a vaccine in record time changed the course of the pandemic."
+},
+{
+"s": "La ___ del aire en las grandes ciudades afecta la salud de los niños.",
+"a": "contaminación",
+"o": [
+"contaminación",
+"contaminamente",
+"contamineza",
+"contaminidad"
+],
+"en": "Air pollution in big cities affects children's health."
+},
+{
+"s": "La ___ de ese pueblo contrasta con el ruido de la capital.",
+"a": "tranquilidad",
+"o": [
+"tranquilación",
+"tranquileza",
+"tranquilamiento",
+"tranquilidad"
+],
+"en": "The tranquillity of that town contrasts with the noise of the capital."
+},
+{
+"s": "La ___ del agua de este manantial es reconocida por los científicos.",
+"a": "pureza",
+"o": [
+"purimiento",
+"pureza",
+"purdad",
+"purción"
+],
+"en": "The purity of the water from this spring is recognised by scientists."
+},
+{
+"s": "El ___ de la población ha sido más rápido de lo previsto.",
+"a": "envejecimiento",
+"o": [
+"envejecimiento",
+"envejecidad",
+"envejeción",
+"envejeceza"
+],
+"en": "The ageing of the population has been faster than expected."
+},
+{
+"s": "Muchos filósofos han defendido la ___ de todos los seres humanos ante la ley.",
+"a": "igualdad",
+"o": [
+"igualdad",
+"igualanza",
+"igualimiento",
+"igualeza"
+],
+"en": "Many philosophers have defended the equality of all human beings before the law."
+},
+{
+"s": "Gracias a su ___ para resolver problemas, ascendió rápidamente en la empresa.",
+"a": "capacidad",
+"o": [
+"capaceza",
+"capación",
+"capacidad",
+"capacimiento"
+],
+"en": "Thanks to his ability to solve problems, he rose quickly in the company."
 }
 ],
 "relative-formal-quienes": [
@@ -15740,6 +19975,83 @@
 "cuales"
 ],
 "en": "Three proposals were presented, none of which was approved."
+},
+{
+"s": "Los candidatos, la mayoría de ___ cuales carecía de experiencia, fueron rechazados.",
+"a": "los",
+"o": [
+"lo",
+"las",
+"los",
+"esos"
+],
+"en": "The candidates, most of whom lacked experience, were rejected."
+},
+{
+"s": "Los científicos con ___ colaboramos publicaron sus conclusiones ayer.",
+"a": "quienes",
+"o": [
+"quienes",
+"cuyos",
+"quien",
+"cuales"
+],
+"en": "The scientists we collaborated with published their conclusions yesterday."
+},
+{
+"s": "Presentó varias hipótesis, algunas de las ___ resultaron falsas.",
+"a": "cuales",
+"o": [
+"cuyas",
+"cuales",
+"quienes",
+"quien"
+],
+"en": "She put forward several hypotheses, some of which turned out to be false."
+},
+{
+"s": "Los ponentes, dos de ___ eran extranjeros, recibieron una invitación especial.",
+"a": "quienes",
+"o": [
+"cuyos",
+"quien",
+"cual",
+"quienes"
+],
+"en": "The speakers, two of whom were foreign, received a special invitation."
+},
+{
+"s": "Se aprobaron tres medidas, la primera de ___ cuales reduce los impuestos.",
+"a": "las",
+"o": [
+"las",
+"los",
+"la",
+"lo"
+],
+"en": "Three measures were approved, the first of which reduces taxes."
+},
+{
+"s": "Las autoridades invitaron a los periodistas, muchos de ___ cubrieron el acto en directo.",
+"a": "los cuales",
+"o": [
+"los cual",
+"lo cual",
+"las cuales",
+"los cuales"
+],
+"en": "The authorities invited the journalists, many of whom covered the event live."
+},
+{
+"s": "Entrevistaron a varias científicas, ninguna de ___ aceptó hablar de política.",
+"a": "las cuales",
+"o": [
+"los cuales",
+"la cual",
+"quien",
+"las cuales"
+],
+"en": "They interviewed several scientists, none of whom agreed to talk about politics."
 }
 ],
 "relative-preposition-article": [
@@ -15775,6 +20087,83 @@
 "le"
 ],
 "en": "That is the friend I travelled to Cusco with."
+},
+{
+"s": "La casa en ___ que vivimos de niños fue demolida el año pasado.",
+"a": "la",
+"o": [
+"lo",
+"el",
+"la",
+"las"
+],
+"en": "The house we lived in as children was demolished last year."
+},
+{
+"s": "Los argumentos con los ___ defendió su postura no convencieron al jurado.",
+"a": "que",
+"o": [
+"quienes",
+"donde",
+"cuyos",
+"que"
+],
+"en": "The arguments with which she defended her position did not convince the jury."
+},
+{
+"s": "La razón por ___ que renunció sigue siendo un misterio para sus colegas.",
+"a": "la",
+"o": [
+"el",
+"lo",
+"las",
+"la"
+],
+"en": "The reason why he resigned remains a mystery to his colleagues."
+},
+{
+"s": "El hospital al ___ llevaron al herido está a pocos minutos del centro.",
+"a": "que",
+"o": [
+"donde",
+"que",
+"cuyo",
+"quien"
+],
+"en": "The hospital they took the injured man to is a few minutes from the centre."
+},
+{
+"s": "Esas son las personas a las ___ debemos agradecer el éxito del evento.",
+"a": "que",
+"o": [
+"lo",
+"quien",
+"que",
+"cuyo"
+],
+"en": "Those are the people we must thank for the success of the event."
+},
+{
+"s": "El pueblo ___ nació mi abuela queda al pie de la montaña.",
+"a": "donde",
+"o": [
+"donde",
+"que",
+"cual",
+"quien"
+],
+"en": "The town where my grandmother was born lies at the foot of the mountain."
+},
+{
+"s": "Las condiciones bajo ___ que firmaron el contrato nunca se hicieron públicas.",
+"a": "las",
+"o": [
+"la",
+"lo",
+"los",
+"las"
+],
+"en": "The conditions under which they signed the contract were never made public."
 }
 ],
 "concessive-por-muy": [
@@ -15810,6 +20199,83 @@
 "muchos"
 ],
 "en": "However fast you run, you are not going to catch the train."
+},
+{
+"s": "Por muy caro que ___ el billete, el equipo viajará a la final.",
+"a": "sea",
+"o": [
+"ser",
+"es",
+"será",
+"sea"
+],
+"en": "However expensive the ticket may be, the team will travel to the final."
+},
+{
+"s": "Por muy sorprendente que ___ el resultado de ayer, los analistas lo habían previsto.",
+"a": "fuera",
+"o": [
+"será",
+"es",
+"fuera",
+"siendo"
+],
+"en": "However surprising yesterday's result was, the analysts had foreseen it."
+},
+{
+"s": "Por muy ___ que parezca la solución, tiene un coste oculto.",
+"a": "sencilla",
+"o": [
+"sencillamente",
+"sencilla",
+"sencillez",
+"sencillo"
+],
+"en": "However simple the solution may seem, it has a hidden cost."
+},
+{
+"s": "Por muy buenos ___ sean los actores, la película no se salvará.",
+"a": "que",
+"o": [
+"como",
+"si",
+"que",
+"cuanto"
+],
+"en": "However good the actors are, the film will not be saved."
+},
+{
+"s": "Por muy lejos que ___, tienes que venir a la reunión.",
+"a": "vivas",
+"o": [
+"vivas",
+"vivirás",
+"vives",
+"vivir"
+],
+"en": "However far away you live, you have to come to the meeting."
+},
+{
+"s": "Por muy ___ que fueran sus argumentos, nadie quiso escucharlo.",
+"a": "convincentes",
+"o": [
+"convenciendo",
+"convincente",
+"convencido",
+"convincentes"
+],
+"en": "However convincing his arguments were, nobody wanted to listen to him."
+},
+{
+"s": "Por muy tarde que ___ la función, iremos al teatro esta noche.",
+"a": "termine",
+"o": [
+"terminará",
+"terminar",
+"termine",
+"termina"
+],
+"en": "However late the show ends, we will go to the theatre tonight."
 }
 ],
 "gerund-absolute": [
@@ -15845,6 +20311,83 @@
 "Siendo"
 ],
 "en": "Since he was the boss, nobody dared to contradict him."
+},
+{
+"s": "Habiendo ___ las pruebas, el jurado dictó sentencia.",
+"a": "revisado",
+"o": [
+"revisando",
+"revisado",
+"revisar",
+"revisadas"
+],
+"en": "Having reviewed the evidence, the jury delivered its verdict."
+},
+{
+"s": "___ conscientes del riesgo, los alpinistas decidieron continuar la ascensión.",
+"a": "Siendo",
+"o": [
+"Siendo",
+"Ser",
+"Fueron",
+"Sido"
+],
+"en": "Being aware of the risk, the climbers decided to continue the ascent."
+},
+{
+"s": "___ el museo cerrado por obras, los turistas visitaron la catedral.",
+"a": "Estando",
+"o": [
+"Estado",
+"Estar",
+"Estando",
+"Estaba"
+],
+"en": "With the museum closed for works, the tourists visited the cathedral."
+},
+{
+"s": "Siendo ___, no tiene sentido continuar con la discusión.",
+"a": "así",
+"o": [
+"mismo",
+"así",
+"tan",
+"como"
+],
+"en": "That being so, there is no point in continuing the discussion."
+},
+{
+"s": "Habiéndose ___ la fecha límite, la empresa solicitó una prórroga.",
+"a": "vencido",
+"o": [
+"vencido",
+"vencer",
+"vencida",
+"venciendo"
+],
+"en": "The deadline having passed, the company requested an extension."
+},
+{
+"s": "___ resuelto el conflicto, ambas delegaciones firmaron la paz.",
+"a": "Habiendo",
+"o": [
+"Habiendo",
+"Haber",
+"Habido",
+"Hemos"
+],
+"en": "Having resolved the conflict, both delegations signed the peace."
+},
+{
+"s": "No ___ existido pruebas suficientes, el juez archivó la causa.",
+"a": "habiendo",
+"o": [
+"habido",
+"había",
+"habrá",
+"habiendo"
+],
+"en": "There being no sufficient evidence, the judge dismissed the case."
 }
 ],
 "aspectual-periphrases": [
@@ -15880,6 +20423,83 @@
 "llegó"
 ],
 "en": "Through great effort, she came to be director of the hospital."
+},
+{
+"s": "Nunca ___ a entender por qué renunció tan de repente.",
+"a": "llegué",
+"o": [
+"eché",
+"llegué",
+"puse",
+"rompí"
+],
+"en": "I never came to understand why he resigned so suddenly."
+},
+{
+"s": "Con los años, aquel pequeño taller ___ a ser una de las empresas más importantes del país.",
+"a": "llegó",
+"o": [
+"rompió",
+"llegó",
+"puso",
+"echó"
+],
+"en": "Over the years, that small workshop came to be one of the most important companies in the country."
+},
+{
+"s": "Los niños se echaron ___ reír en cuanto vieron al payaso tropezar.",
+"a": "a",
+"o": [
+"de",
+"en",
+"a",
+"por"
+],
+"en": "The children burst out laughing as soon as they saw the clown trip."
+},
+{
+"s": "Después de la discusión, él se ___ a recoger sus cosas sin decir una palabra.",
+"a": "puso",
+"o": [
+"llegó",
+"dejó",
+"echó",
+"puso"
+],
+"en": "After the argument, he started packing up his things without saying a word."
+},
+{
+"s": "Nadie imaginaba que aquel joven tímido ___ a convertirse en un líder mundial.",
+"a": "llegaría",
+"o": [
+"llegaría",
+"echaría",
+"rompería",
+"pondría"
+],
+"en": "Nobody imagined that that shy young man would come to become a world leader."
+},
+{
+"s": "Al sentir el temblor, los pájaros ___ a volar en bandada.",
+"a": "echaron",
+"o": [
+"llegaron",
+"dejaron",
+"echaron",
+"rompieron"
+],
+"en": "On feeling the tremor, the birds took off flying in a flock."
+},
+{
+"s": "De repente, el público rompió ___ aplaudir y nadie supo por qué.",
+"a": "a",
+"o": [
+"en",
+"a",
+"de",
+"por"
+],
+"en": "Suddenly the audience broke into applause and nobody knew why."
 }
 ],
 "probability-periphrases": [
@@ -15915,6 +20535,83 @@
 "es"
 ],
 "en": "After so many hours of travel, she must be exhausted."
+},
+{
+"s": "Nadie contesta el teléfono; los jefes ___ de estar en la reunión.",
+"a": "deben",
+"o": [
+"hay",
+"deben",
+"tienen",
+"debe"
+],
+"en": "Nobody answers the phone; the bosses must be in the meeting."
+},
+{
+"s": "Son las tres de la madrugada y sigue encendida la luz; ella ___ de estar estudiando.",
+"a": "debe",
+"o": [
+"tiene",
+"hay",
+"deben",
+"debe"
+],
+"en": "It is three in the morning and the light is still on; she must be studying."
+},
+{
+"s": "Si no contesta mis mensajes, tiene que ___ perdido el celular.",
+"a": "haber",
+"o": [
+"haber",
+"estar",
+"hacer",
+"ser"
+],
+"en": "If he does not answer my messages, he must have lost his phone."
+},
+{
+"s": "El experimento falló dos veces; los datos han ___ estar contaminados.",
+"a": "de",
+"o": [
+"que",
+"por",
+"a",
+"de"
+],
+"en": "The experiment failed twice; the data must be contaminated."
+},
+{
+"s": "No vino a la fiesta; ___ que haber tenido algún problema grave, porque nunca falta.",
+"a": "tiene",
+"o": [
+"tuvo",
+"ha",
+"tienen",
+"tiene"
+],
+"en": "He did not come to the party; he must have had a serious problem, because he never misses one."
+},
+{
+"s": "Con esa cara de sueño, anoche ___ de haberse acostado muy tarde.",
+"a": "ha",
+"o": [
+"es",
+"ha",
+"está",
+"hay"
+],
+"en": "With that sleepy face, last night he must have gone to bed very late."
+},
+{
+"s": "El motor hace un ruido extraño; ___ de haberse roto alguna pieza.",
+"a": "debe",
+"o": [
+"deben",
+"hay",
+"tiene",
+"debe"
+],
+"en": "The engine is making a strange noise; some part must have broken."
 }
 ],
 "haber-impersonal-tenses": [
@@ -15950,6 +20647,83 @@
 "eran"
 ],
 "en": "There used to be three cinemas in this neighbourhood."
+},
+{
+"s": "Cuando llegamos al estadio, ya ___ mucha gente haciendo fila en la entrada.",
+"a": "había",
+"o": [
+"hay",
+"hubo",
+"había",
+"habrá"
+],
+"en": "When we got to the stadium, there were already many people queuing at the entrance."
+},
+{
+"s": "Mañana por la noche ___ una conferencia sobre cambio climático en la universidad.",
+"a": "habrá",
+"o": [
+"hubo",
+"había",
+"habrá",
+"haya"
+],
+"en": "Tomorrow night there will be a lecture on climate change at the university."
+},
+{
+"s": "Es poco probable que ___ suficientes votos para aprobar la ley en esta sesión.",
+"a": "haya",
+"o": [
+"hubo",
+"hay",
+"habrá",
+"haya"
+],
+"en": "It is unlikely that there will be enough votes to pass the law in this session."
+},
+{
+"s": "El año pasado ___ dos huelgas generales en el sector del transporte.",
+"a": "hubo",
+"o": [
+"hubo",
+"hubieron",
+"habían",
+"han habido"
+],
+"en": "Last year there were two general strikes in the transport sector."
+},
+{
+"s": "Si no ___ tantos errores en el informe, lo habrían aprobado sin cambios.",
+"a": "hubiera habido",
+"o": [
+"habría habido",
+"hubiera habido",
+"había habido",
+"hubieran habido"
+],
+"en": "If there had not been so many errors in the report, they would have approved it without changes."
+},
+{
+"s": "Mi abuelo contaba que, cuando era niño, ___ un lago donde ahora está la plaza.",
+"a": "había",
+"o": [
+"hay",
+"habrá",
+"habían",
+"había"
+],
+"en": "My grandfather used to say that, when he was a child, there was a lake where the square is now."
+},
+{
+"s": "Cuando termine el semestre, ___ que revisar todo el plan de estudios.",
+"a": "habrá",
+"o": [
+"habrán",
+"había",
+"habrá",
+"hubo"
+],
+"en": "When the semester ends, we will have to review the whole curriculum."
 }
 ],
 "ser-estar-set-phrases": [
@@ -15985,6 +20759,83 @@
 "con"
 ],
 "en": "Sorry, I am in no mood for jokes today."
+},
+{
+"s": "El nuevo teléfono ___ de un material reciclado muy resistente.",
+"a": "es",
+"o": [
+"está",
+"es",
+"tiene",
+"hay"
+],
+"en": "The new phone is made of a very resistant recycled material."
+},
+{
+"s": "Después de tanto trabajo, no ___ para viajes largos este fin de semana.",
+"a": "estoy",
+"o": [
+"voy",
+"estoy",
+"soy",
+"hago"
+],
+"en": "After so much work, I am not up for long trips this weekend."
+},
+{
+"s": "La reforma de la ley todavía está ___ aprobar, aunque se discute desde hace meses.",
+"a": "por",
+"o": [
+"de",
+"en",
+"para",
+"por"
+],
+"en": "The law reform has still not been approved, although it has been debated for months."
+},
+{
+"s": "El tren ___ para salir; corre o lo perdemos.",
+"a": "está",
+"o": [
+"va",
+"hay",
+"es",
+"está"
+],
+"en": "The train is about to leave; run or we will miss it."
+},
+{
+"s": "Los dos investigadores que ganaron el premio ___ de Colombia.",
+"a": "son",
+"o": [
+"son",
+"hay",
+"tienen",
+"están"
+],
+"en": "The two researchers who won the award are from Colombia."
+},
+{
+"s": "Con este calor sofocante, nadie ___ para reuniones largas.",
+"a": "está",
+"o": [
+"está",
+"va",
+"tiene",
+"es"
+],
+"en": "With this stifling heat, nobody is in the mood for long meetings."
+},
+{
+"s": "El informe aún ___ por revisar, así que no podemos enviarlo.",
+"a": "está",
+"o": [
+"va",
+"es",
+"fue",
+"está"
+],
+"en": "The report is still to be reviewed, so we cannot send it."
 }
 ],
 "clitic-redundancy": [
@@ -16020,6 +20871,83 @@
 "le"
 ],
 "en": "The keys, I left them on the table."
+},
+{
+"s": "A los estudiantes ___ explicamos el reglamento el primer día de clases.",
+"a": "les",
+"o": [
+"los",
+"las",
+"les",
+"se"
+],
+"en": "To the students, we explained the rules on the first day of class."
+},
+{
+"s": "La noticia aún no ___ he contado a nadie.",
+"a": "la",
+"o": [
+"le",
+"les",
+"la",
+"lo"
+],
+"en": "The news, I have not told it to anyone yet."
+},
+{
+"s": "A mis primos ___ regalé unos libros de ciencia ficción en Navidad.",
+"a": "les",
+"o": [
+"se",
+"las",
+"les",
+"los"
+],
+"en": "To my cousins, I gave some science fiction books at Christmas."
+},
+{
+"s": "Esos cuadros, ___ compró mi abuelo en una subasta en Lima.",
+"a": "los",
+"o": [
+"las",
+"los",
+"les",
+"lo"
+],
+"en": "Those paintings, my grandfather bought them at an auction in Lima."
+},
+{
+"s": "Lo de la reunión del martes, ya ___ comenté con la directora.",
+"a": "lo",
+"o": [
+"le",
+"la",
+"se",
+"lo"
+],
+"en": "As for the Tuesday meeting, I already discussed it with the director."
+},
+{
+"s": "A Marta ___ encantan los documentales sobre el espacio y la astronomía.",
+"a": "le",
+"o": [
+"lo",
+"le",
+"se",
+"la"
+],
+"en": "Marta loves documentaries about space and astronomy."
+},
+{
+"s": "A nosotros nadie ___ avisó del cambio de horario, y llegamos tarde.",
+"a": "nos",
+"o": [
+"nosotros",
+"les",
+"nos",
+"se"
+],
+"en": "As for us, nobody told us about the schedule change, and we arrived late."
 }
 ],
 "leismo-recognition": [
@@ -16055,6 +20983,83 @@
 "directo"
 ],
 "en": "In \"I have known him since childhood\", said of a man, \"le\" works as a direct object."
+},
+{
+"s": "Cuando un periodista español escribe «Al ministro le entrevistaron ayer», en América se diría «Al ministro ___ entrevistaron ayer».",
+"a": "lo",
+"o": [
+"les",
+"la",
+"le",
+"lo"
+],
+"en": "When a Spanish journalist writes \"They interviewed the minister yesterday\" with le, in Latin America one would say it with lo."
+},
+{
+"s": "En la frase «A tu hermano le vi en el cine», un hablante latinoamericano usaría el pronombre ___.",
+"a": "lo",
+"o": [
+"la",
+"lo",
+"les",
+"los"
+],
+"en": "In the sentence \"I saw your brother at the cinema\", a Latin American speaker would use the pronoun lo."
+},
+{
+"s": "La norma académica tolera el leísmo solo cuando el referente es una persona de sexo ___.",
+"a": "masculino",
+"o": [
+"femenino",
+"masculino",
+"indefinido",
+"neutro"
+],
+"en": "The academic norm tolerates leísmo only when the referent is a male person."
+},
+{
+"s": "Si se habla de una mujer, la norma culta rechaza «Le vi ayer»; lo correcto es «___ vi ayer».",
+"a": "La",
+"o": [
+"Las",
+"Le",
+"La",
+"Lo"
+],
+"en": "When speaking of a woman, the standard norm rejects \"Le vi ayer\"; the correct form is \"La vi ayer\"."
+},
+{
+"s": "Un lector que encuentra «A los niños les vi jugando» en un libro español diría en América «A los niños ___ vi jugando».",
+"a": "los",
+"o": [
+"los",
+"lo",
+"les",
+"las"
+],
+"en": "A reader who finds \"I saw the children playing\" with les in a Spanish book would say it with los in Latin America."
+},
+{
+"s": "En la frase «A María le dije la verdad», el pronombre «le» es complemento ___.",
+"a": "indirecto",
+"o": [
+"indirecto",
+"predicativo",
+"directo",
+"circunstancial"
+],
+"en": "In the sentence \"I told María the truth\", the pronoun le is an indirect object."
+},
+{
+"s": "Un amigo de Madrid dice «A Elena le conozco bien», pero en la norma culta sería «A Elena ___ conozco bien».",
+"a": "la",
+"o": [
+"le",
+"lo",
+"la",
+"les"
+],
+"en": "A friend from Madrid says \"I know Elena well\" with le, but in the standard norm it would be with la."
 }
 ],
 "ethical-dative": [
@@ -16090,6 +21095,83 @@
 "ir"
 ],
 "en": "Don't you go getting sick on me right before the trip."
+},
+{
+"s": "A mí se ___ acabó la paciencia con tanta burocracia en la oficina.",
+"a": "me",
+"o": [
+"mí",
+"me",
+"le",
+"yo"
+],
+"en": "I ran out of patience with so much bureaucracy at the office."
+},
+{
+"s": "A los técnicos se ___ cayó el servidor justo durante la presentación.",
+"a": "les",
+"o": [
+"le",
+"les",
+"se",
+"los"
+],
+"en": "The technicians had the server go down right during the presentation."
+},
+{
+"s": "Lo siento, a mí se ___ olvidó traer tu libro; mañana te lo doy.",
+"a": "me",
+"o": [
+"le",
+"nos",
+"me",
+"te"
+],
+"en": "Sorry, I forgot to bring your book; I will give it to you tomorrow."
+},
+{
+"s": "Al cocinero se ___ quemó la salsa por distraerse con el celular.",
+"a": "le",
+"o": [
+"le",
+"les",
+"lo",
+"me"
+],
+"en": "The cook burned the sauce because he got distracted with his phone."
+},
+{
+"s": "A ustedes se ___ perdió la maleta en la escala, ¿verdad?",
+"a": "les",
+"o": [
+"los",
+"se",
+"les",
+"nos"
+],
+"en": "You lost your suitcase during the layover, didn't you?"
+},
+{
+"s": "Con este calor, a mis hijos se ___ van las ganas de estudiar.",
+"a": "les",
+"o": [
+"le",
+"los",
+"les",
+"nos"
+],
+"en": "With this heat, my children lose all desire to study."
+},
+{
+"s": "A la profesora se le ___ los apuntes en el tren y no pudo dar la clase.",
+"a": "perdieron",
+"o": [
+"perdían",
+"perdió",
+"perdí",
+"perdieron"
+],
+"en": "The teacher lost her notes on the train and could not give the class."
 }
 ],
 "speech-verbs-reporting": [
@@ -16125,6 +21207,83 @@
 "por"
 ],
 "en": "The neighbour warned us that the floor was wet."
+},
+{
+"s": "El ministro ___ que renunciaría si se comprobaba su responsabilidad en el caso.",
+"a": "prometió",
+"o": [
+"preguntó",
+"prometió",
+"lamentó",
+"saludó"
+],
+"en": "The minister promised he would resign if his responsibility in the case were proven."
+},
+{
+"s": "La empresa negó ___ despedido a empleados por razones políticas.",
+"a": "haber",
+"o": [
+"que haber",
+"de haber",
+"haber",
+"haberse"
+],
+"en": "The company denied having dismissed employees for political reasons."
+},
+{
+"s": "Tras revisar las cuentas, la auditora ___ que había irregularidades en el balance.",
+"a": "señaló",
+"o": [
+"ofreció",
+"señaló",
+"brindó",
+"saludó"
+],
+"en": "After reviewing the accounts, the auditor pointed out that there were irregularities in the balance sheet."
+},
+{
+"s": "La periodista le ___ al presidente que respondiera a las críticas de la oposición.",
+"a": "exigió",
+"o": [
+"declaró",
+"exigió",
+"aseguró",
+"afirmó"
+],
+"en": "The journalist demanded that the president respond to the opposition's criticism."
+},
+{
+"s": "Los vecinos se quejaron ___ el ruido de las obras no los dejaba dormir.",
+"a": "de que",
+"o": [
+"de que",
+"en que",
+"que",
+"a que"
+],
+"en": "The neighbours complained that the noise from the roadworks did not let them sleep."
+},
+{
+"s": "La científica ___ que los resultados no eran concluyentes y pidió más tiempo.",
+"a": "reconoció",
+"o": [
+"saludó",
+"reconoció",
+"regañó",
+"felicitó"
+],
+"en": "The scientist admitted that the results were not conclusive and asked for more time."
+},
+{
+"s": "El jugador prometió ___ más en los entrenamientos de la próxima temporada.",
+"a": "esforzarse",
+"o": [
+"esforzarse",
+"esfuerza",
+"esforzado",
+"esfuerzo"
+],
+"en": "The player promised to make more of an effort in next season's training."
 }
 ],
 "formal-connectors": [
@@ -16160,6 +21319,83 @@
 "en"
 ],
 "en": "The plan is expensive; however, it is necessary."
+},
+{
+"s": "Los costos de producción aumentaron; por ___, el precio final tendrá que subir.",
+"a": "consiguiente",
+"o": [
+"consiguiente",
+"consiguiendo",
+"conseguir",
+"conseguido"
+],
+"en": "Production costs rose; consequently, the final price will have to go up."
+},
+{
+"s": "El tratamiento es eficaz; con ___, faltan datos sobre sus efectos a largo plazo.",
+"a": "todo",
+"o": [
+"ello",
+"nada",
+"esto",
+"todo"
+],
+"en": "The treatment is effective; even so, data on its long-term effects are lacking."
+},
+{
+"s": "La empresa incumplió el contrato; ___ lo tanto, deberá pagar una indemnización.",
+"a": "por",
+"o": [
+"con",
+"sin",
+"en",
+"por"
+],
+"en": "The company breached the contract; therefore, it will have to pay compensation."
+},
+{
+"s": "La planta debe ampliarse, ___ que la demanda crece cada año.",
+"a": "dado",
+"o": [
+"mientras",
+"dado",
+"pese",
+"aunque"
+],
+"en": "The plant must be expanded, given that demand grows every year."
+},
+{
+"s": "El informe es extenso; a ___ de ello, resulta fácil de leer.",
+"a": "pesar",
+"o": [
+"pese",
+"pesado",
+"peso",
+"pesar"
+],
+"en": "The report is long; despite that, it is easy to read."
+},
+{
+"s": "Los resultados son concluyentes y, ___ lo tanto, no hay motivo para repetir el estudio.",
+"a": "por",
+"o": [
+"aunque",
+"pese",
+"sin",
+"por"
+],
+"en": "The results are conclusive and, therefore, there is no reason to repeat the study."
+},
+{
+"s": "Algunos expertos creen que la medida funcionará; otros, en ___, piensan que será inútil.",
+"a": "cambio",
+"o": [
+"caso",
+"cambio",
+"vez",
+"contra"
+],
+"en": "Some experts believe the measure will work; others, on the other hand, think it will be useless."
 }
 ],
 "hedging-stance": [
@@ -16195,6 +21431,83 @@
 "tenga"
 ],
 "en": "It is possible that the measure has unwanted effects."
+},
+{
+"s": "___ parecer, la reunión se pospuso hasta el próximo mes.",
+"a": "Al",
+"o": [
+"Por",
+"De",
+"Al",
+"En"
+],
+"en": "Apparently, the meeting was postponed until next month."
+},
+{
+"s": "A mi ___, la reforma educativa no resolverá el problema de fondo.",
+"a": "juicio",
+"o": [
+"saber",
+"opinión",
+"juicio",
+"dicho"
+],
+"en": "In my judgment, the education reform will not solve the underlying problem."
+},
+{
+"s": "Da la impresión ___ que el gobierno no tiene un plan claro para la crisis.",
+"a": "de",
+"o": [
+"en",
+"con",
+"de",
+"a"
+],
+"en": "It gives the impression that the government has no clear plan for the crisis."
+},
+{
+"s": "Es probable que los resultados ___ distintos si se amplía la muestra.",
+"a": "sean",
+"o": [
+"sean",
+"serán",
+"serían",
+"son"
+],
+"en": "It is likely that the results would be different if the sample were expanded."
+},
+{
+"s": "Cabe ___ que estas cifras proceden de una encuesta con pocos participantes.",
+"a": "destacar",
+"o": [
+"destacado",
+"destaca",
+"destacar",
+"destacando"
+],
+"en": "It is worth stressing that these figures come from a survey with few participants."
+},
+{
+"s": "Tal ___ el problema no sea tan grave como parece, pero conviene revisarlo.",
+"a": "vez",
+"o": [
+"vez",
+"tiempo",
+"hora",
+"caso"
+],
+"en": "Perhaps the problem is not as serious as it seems, but it is worth checking."
+},
+{
+"s": "Según parece, el nuevo software ___ varios fallos de seguridad que aún no se han corregido.",
+"a": "tiene",
+"o": [
+"tiene",
+"tenga",
+"tendrá",
+"tuviera"
+],
+"en": "Apparently, the new software has several security flaws that have not yet been fixed."
 }
 ],
 "formal-letter-register": [
@@ -16230,6 +21543,83 @@
 "envía tú"
 ],
 "en": "I would be grateful if you would send me the requirements."
+},
+{
+"s": "Estimado doctor Salazar: ___ escribo para solicitar una cita lo antes posible.",
+"a": "Le",
+"o": [
+"Se",
+"Te",
+"Lo",
+"Le"
+],
+"en": "Dear Dr Salazar: I am writing to request an appointment as soon as possible."
+},
+{
+"s": "Quedo a su entera ___ para cualquier consulta adicional.",
+"a": "disposición",
+"o": [
+"favor",
+"ayuda",
+"disposición",
+"cargo"
+],
+"en": "I remain at your full disposal for any further queries."
+},
+{
+"s": "Con motivo de ___ reciente nombramiento, le envío mis más sinceras felicitaciones.",
+"a": "su",
+"o": [
+"tu",
+"mi",
+"vuestro",
+"su"
+],
+"en": "On the occasion of your recent appointment, I send you my sincere congratulations."
+},
+{
+"s": "Querido Andrés: ¿Cómo ___? Hace mucho que no sé de ti.",
+"a": "estás",
+"o": [
+"estar",
+"estás",
+"esté",
+"está"
+],
+"en": "Dear Andrés: How are you? It has been a long time since I heard from you."
+},
+{
+"s": "Ruego ___ disculpe las molestias ocasionadas por el retraso en la entrega.",
+"a": "que",
+"o": [
+"que",
+"por",
+"de",
+"a"
+],
+"en": "I beg you to excuse the inconvenience caused by the delay in delivery."
+},
+{
+"s": "Un abrazo enorme a toda la familia y hasta ___, Lucía.",
+"a": "pronto",
+"o": [
+"mucho",
+"desde",
+"pronto",
+"dentro"
+],
+"en": "A huge hug to the whole family and see you soon, Lucía."
+},
+{
+"s": "Me dirijo a ustedes para ___ información sobre el programa de becas.",
+"a": "solicitar",
+"o": [
+"solicitado",
+"solicitando",
+"solicito",
+"solicitar"
+],
+"en": "I am writing to you to request information about the scholarship programme."
 }
 ],
 "cleft-sentences": [
@@ -16265,6 +21655,83 @@
 "son de"
 ],
 "en": "What I like most is travelling by train."
+},
+{
+"s": "Fue en 1998 ___ se inauguró el museo que hoy visitan miles de turistas.",
+"a": "cuando",
+"o": [
+"cuando",
+"cual",
+"quien",
+"donde"
+],
+"en": "It was in 1998 that the museum, which thousands of tourists visit today, was opened."
+},
+{
+"s": "Fueron los investigadores jóvenes ___ descubrieron el error en los cálculos.",
+"a": "quienes",
+"o": [
+"cuando",
+"quienes",
+"donde",
+"cuyo"
+],
+"en": "It was the young researchers who discovered the error in the calculations."
+},
+{
+"s": "Lo que quiero decir ___ que no hay una solución rápida para este problema.",
+"a": "es",
+"o": [
+"fue",
+"está",
+"sea",
+"es"
+],
+"en": "What I mean is that there is no quick solution to this problem."
+},
+{
+"s": "Es con paciencia ___ se logran los mejores resultados en cualquier oficio.",
+"a": "como",
+"o": [
+"como",
+"cuando",
+"quien",
+"donde"
+],
+"en": "It is with patience that the best results are achieved in any trade."
+},
+{
+"s": "No fue el sueldo lo que me ___ aceptar el empleo, sino el ambiente laboral.",
+"a": "hizo",
+"o": [
+"hace",
+"haría",
+"hizo",
+"hará"
+],
+"en": "It was not the salary that made me accept the job, but the working atmosphere."
+},
+{
+"s": "Lo ___ me molesta no es el ruido, sino la falta de respeto.",
+"a": "que",
+"o": [
+"cual",
+"cuanto",
+"quien",
+"que"
+],
+"en": "What bothers me is not the noise, but the lack of respect."
+},
+{
+"s": "Es a mi jefe ___ debes entregarle el informe, no a su asistente.",
+"a": "a quien",
+"o": [
+"cuando",
+"donde",
+"a quien",
+"quien"
+],
+"en": "It is to my boss that you must hand in the report, not to his assistant."
 }
 ],
 "punctuation-spanish": [
@@ -16300,6 +21767,83 @@
 "¡"
 ],
 "en": "My father always says the same thing: \"Patience\"."
+},
+{
+"s": "___Cuándo empieza el curso de redacción periodística que anunciaron en la universidad?",
+"a": "¿",
+"o": [
+"?",
+"¿",
+"¡",
+"«"
+],
+"en": "When does the journalistic writing course they announced at the university start?"
+},
+{
+"s": "Cuando vio el resultado de la votación, gritó emocionado: ___Lo logramos!",
+"a": "¡",
+"o": [
+"—",
+"¿",
+"¡",
+"«"
+],
+"en": "When he saw the result of the vote, he shouted excitedly: We did it!"
+},
+{
+"s": "La profesora dijo con voz firme: ___Entreguen el ensayo el lunes a primera hora».",
+"a": "«",
+"o": [
+"»",
+"¿",
+"¡",
+"«"
+],
+"en": "The teacher said firmly: \"Hand in the essay on Monday first thing.\""
+},
+{
+"s": "La conferencia fue larguísima___ sin embargo, nadie se aburrió durante las tres horas.",
+"a": ";",
+"o": [
+"¿",
+"¡",
+":",
+";"
+],
+"en": "The lecture was extremely long; however, nobody got bored during the three hours."
+},
+{
+"s": "Tengo tres hermanos___ Ana, Luis y Marta, y los tres viven en el extranjero.",
+"a": ":",
+"o": [
+"¿",
+"¡",
+":",
+";"
+],
+"en": "I have three siblings: Ana, Luis and Marta, and all three live abroad."
+},
+{
+"s": "¿Podrías explicarme cómo funciona el programa nuevo del departamento de contabilidad___",
+"a": "?",
+"o": [
+"?",
+"¡",
+"!",
+"¿"
+],
+"en": "Could you explain to me how the accounting department's new program works?"
+},
+{
+"s": "En los diálogos de una novela, la intervención de cada personaje suele introducirse con una ___.",
+"a": "raya",
+"o": [
+"diéresis",
+"coma",
+"raya",
+"tilde"
+],
+"en": "In the dialogues of a novel, each character's line is usually introduced with a dash."
 }
 ],
 "absolute-superlative": [
@@ -16335,6 +21879,83 @@
 "cansadísimos"
 ],
 "en": "After the race we were exhausted."
+},
+{
+"s": "La película me pareció ___; casi me quedo dormida en el cine.",
+"a": "larguísima",
+"o": [
+"muy larguísima",
+"largísima",
+"larguísima",
+"largaísima"
+],
+"en": "The film seemed extremely long to me; I almost fell asleep in the cinema."
+},
+{
+"s": "Este microscopio es ___ preciso; detecta partículas diminutas sin ninguna dificultad.",
+"a": "sumamente",
+"o": [
+"suma",
+"sumo",
+"sumamente",
+"sumísimo"
+],
+"en": "This microscope is extremely precise; it detects tiny particles without any difficulty."
+},
+{
+"s": "Los precios de la vivienda están ___ en la capital desde hace años.",
+"a": "altísimos",
+"o": [
+"altísimos",
+"muy altísimos",
+"altosísimos",
+"altísima"
+],
+"en": "Housing prices in the capital have been extremely high for years."
+},
+{
+"s": "Fue un día ___; nunca olvidaré la boda de mi hermana.",
+"a": "felicísimo",
+"o": [
+"felízsimo",
+"felizísimo",
+"felicísimo",
+"muy felicísimo"
+],
+"en": "It was a very happy day; I will never forget my sister's wedding."
+},
+{
+"s": "Esa ciudad es ___; sus murallas datan de hace dos mil años.",
+"a": "antiquísima",
+"o": [
+"antigüísima",
+"antigua muy",
+"antiquísima",
+"antiguísima"
+],
+"en": "That city is extremely old; its walls date back two thousand years."
+},
+{
+"s": "Llegó un cliente ___ y se disculpó por la tardanza de su pedido.",
+"a": "amabilísimo",
+"o": [
+"amabilísimo",
+"amableísimo",
+"amabilísimos",
+"amablísimo"
+],
+"en": "A very kind customer arrived and apologised for the delay of his order."
+},
+{
+"s": "Es una oportunidad muy ___ para crecer profesionalmente en el extranjero.",
+"a": "buena",
+"o": [
+"mejor",
+"bien",
+"buenísima",
+"buena"
+],
+"en": "It is a very good opportunity to grow professionally abroad."
 }
 ],
 "discourse-adverbs": [
@@ -16370,6 +21991,83 @@
 "técnicas"
 ],
 "en": "It seems a minor detail but, technically speaking, it is decisive."
+},
+{
+"s": "—¿Entonces el contrato era por dos años? —Sí, ___, eso fue lo que firmamos.",
+"a": "efectivamente",
+"o": [
+"jamás",
+"tampoco",
+"efectivamente",
+"apenas"
+],
+"en": "\"So the contract was for two years?\" \"Yes, indeed, that is what we signed.\""
+},
+{
+"s": "Fue ___ por esa razón por la que renunció, no por el salario.",
+"a": "precisamente",
+"o": [
+"precisamente",
+"apenas",
+"difícilmente",
+"nunca"
+],
+"en": "It was precisely for that reason that he resigned, not because of the salary."
+},
+{
+"s": "Se esperaba un invierno duro; ___, las temperaturas han sido suaves.",
+"a": "afortunadamente",
+"o": [
+"afortunado",
+"afortunadamente",
+"afortunada",
+"afortunar"
+],
+"en": "A harsh winter was expected; fortunately, temperatures have been mild."
+},
+{
+"s": "Hablando ___, la decisión fue un error, aunque económicamente tuvo sentido.",
+"a": "políticamente",
+"o": [
+"políticamente",
+"políticos",
+"político",
+"política"
+],
+"en": "Politically speaking, the decision was a mistake, although economically it made sense."
+},
+{
+"s": "La prueba fue clara; ___, el acusado no pudo haber estado en ese lugar.",
+"a": "evidentemente",
+"o": [
+"evidentemente",
+"difícilmente",
+"ni siquiera",
+"apenas"
+],
+"en": "The evidence was clear; obviously, the accused could not have been at that place."
+},
+{
+"s": "Quería hablar contigo, y ___ ahora llegas tú; qué casualidad.",
+"a": "justamente",
+"o": [
+"justamente",
+"tampoco",
+"nunca",
+"jamás"
+],
+"en": "I wanted to talk to you, and it is precisely now that you arrive; what a coincidence."
+},
+{
+"s": "Aunque el plan parecía perfecto, ___ nadie había calculado el costo real.",
+"a": "curiosamente",
+"o": [
+"curiosidad",
+"curiosamente",
+"curioso",
+"curiosear"
+],
+"en": "Although the plan seemed perfect, curiously nobody had calculated the real cost."
 }
 ],
 "comparatives-proportional": [
@@ -16405,6 +22103,83 @@
 "apenas"
 ],
 "en": "The less I sleep, the worse I concentrate."
+},
+{
+"s": "Cuanto mayor es la presión, ___ errores comete el equipo.",
+"a": "más",
+"o": [
+"tan",
+"más",
+"tantos",
+"muy"
+],
+"en": "The greater the pressure, the more mistakes the team makes."
+},
+{
+"s": "Ese edificio tiene más años ___ que aparenta.",
+"a": "de los",
+"o": [
+"de los",
+"de las",
+"que los",
+"en los"
+],
+"en": "That building is older than it looks."
+},
+{
+"s": "Cuanto menos tiempo tengo, ___ cosas logro hacer en el día.",
+"a": "menos",
+"o": [
+"menos",
+"mucho",
+"tantas",
+"muy"
+],
+"en": "The less time I have, the fewer things I manage to do in a day."
+},
+{
+"s": "Cuanto más ___ el idioma, más fácil resulta entender películas sin subtítulos.",
+"a": "practicas",
+"o": [
+"practicando",
+"practicar",
+"practicado",
+"practicas"
+],
+"en": "The more you practise the language, the easier it is to understand films without subtitles."
+},
+{
+"s": "Gastaron más dinero ___ que habían presupuestado para la obra.",
+"a": "del",
+"o": [
+"de la",
+"que el",
+"del",
+"en el"
+],
+"en": "They spent more money than they had budgeted for the work."
+},
+{
+"s": "Cuanto antes se publiquen los datos, ___ será para todos.",
+"a": "mejor",
+"o": [
+"bueno",
+"mejor",
+"muy",
+"más"
+],
+"en": "The sooner the data are published, the better it will be for everyone."
+},
+{
+"s": "Cuanto más ___ la ciudad, más me enamoro de ella.",
+"a": "conozco",
+"o": [
+"conocer",
+"conocía",
+"conozco",
+"conozca"
+],
+"en": "The more I get to know the city, the more I fall in love with it."
 }
 ],
 "subj-fixed-expressions": [
