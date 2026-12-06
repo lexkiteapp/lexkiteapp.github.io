@@ -88,7 +88,9 @@ let poolStop = ''; // lý do dừng vì ai-pool (đo yield/lượt)
 const accepted = [...prev], rejected = [], seen = new Set(have); let fixedN = 0;
 if (EXTOUT) { const items = await fillQ(N); fs.mkdirSync(path.dirname(path.resolve(EXTOUT)), { recursive: true });
   fs.writeFileSync(path.resolve(EXTOUT), JSON.stringify({ v: 1, tl: TL, prompts: { gen: SYS.lxgen, audit: SYS.lxaudit, backTranslate: SYS.lxjudge }, items }, null, 1) + '\n'); console.log(`✓ ${items.length} ứng viên → ${EXTOUT}`); process.exit(items.length ? 0 : 1); }
-const AIJ = EXT ? { judgePair: async () => ({ a: { out: EXT.auditA, model: EXT.models.A }, b: { out: EXT.auditB, model: EXT.models.B } }), judge: async () => ({ out: EXT.bt, model: EXT.models.bt }) } : AI;
+const AIJ = EXT ? { // phiếu chấm có trong tệp → dùng; thiếu → ai-pool chấm (giám khảo khác họ với người soạn 'claude': cf2/gemini)
+  judgePair: (req, o) => EXT.auditA && EXT.auditB ? Promise.resolve({ a: { out: EXT.auditA, model: EXT.models.A }, b: { out: EXT.auditB, model: EXT.models.B } }) : AI.judgePair(req, o),
+  judge: (req, o) => EXT.bt ? Promise.resolve({ out: EXT.bt, model: EXT.models.bt }) : AI.judge(req, o) } : AI;
 // Hạn mức miễn phí theo PHÚT (Gemini 429 cả 16 khoá khi nhiều shard cùng chạy – run 44982384784: shard dừng sau 40/300) → chờ rồi thử lại
 // thay vì bỏ cả lượt; vẫn không tuyến nào sau ~15 phút = hết hạn mức ngày → dừng, lượt sau nối tiếp. Không đổi cổng/ngưỡng.
 const WAITS = (process.env.GEN_WAITS || '60,120,240,480,900').split(',').map(Number);
