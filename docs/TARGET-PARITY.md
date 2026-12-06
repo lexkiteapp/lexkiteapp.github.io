@@ -131,3 +131,7 @@ Cờ khoá `de_*`/`zh_*`/`fi_*` TẮT (`ready:false`); chỉ bật khi đạt ch
 7. Mở cờ (W7) chỉ khi: từ ≥ 3.000 qua cổng, ngữ pháp ≥ 165 điểm A1–B2, drills, Can-do, ≥ 24 cuộc gọi, giọng đạt, `parity:<tl>` không thấp hơn sàn, chủ duyệt ảnh UI.
 
 Luật: nguồn mở/giấy phép đúng; không chép đề bản quyền; không nới cổng; UI đổi → ảnh trước/sau gửi chủ duyệt.
+
+## 7. Tuyến Claude cho kho từ (06/12, khi hạn mức Gemini/Groq nghẽn: 24 từ/100 phút)
+`gen.mjs --ext-out f` dựng lô ứng viên (lemma qua kaikki, chống trùng, kèm lời nhắc soạn/chấm/dịch ngược của bảng `tl-gen.mjs`), không gọi AI. Phiên Claude: Sonnet soạn mục (lô 50–100), hai phiên chấm mù tách biệt (khác phiên, ưu tiên khác mô hình) + một phiên dịch ngược, ghi vào `content/target/<tl>/ext/in-NN.json` (`drafts`, `auditA`, `auditB`, `bt`, `models`). Dispatch `target-content` với `ext=<đường tệp>` chạy `gen.mjs --ext-in`: ĐÚNG cổng cũ (LanguageTool 0 lỗi → ngưỡng giám khảo ≥ 4 cả hai → dịch ngược đủ 13 ngôn ngữ → `validate` → trùng lemma → IPA espeak → Wiktionary), không vòng sửa, không nới ngưỡng. `qa.judges` ghi tên mô hình thật. Giám khảo cùng họ với người soạn là điểm yếu so với đường ai-pool → bù bằng LanguageTool + Wiktionary tự kiểm (de) và mẫu soát ≥ 5 %. Tệp `ext/` chỉ nằm ở nhánh dispatch, không vào PR dữ liệu.
+Chạy cục bộ chỉ dựng ứng viên: `NODE_USE_ENV_PROXY=1 node scripts/target/gen.mjs --tl de --n 60 --ext-out <tệp>`.
