@@ -1,8 +1,8 @@
 {
- "mode": "shed",
- "since": "2026-12-05T04:35:28.948Z",
- "level": "alert",
- "day": "2026-12-05",
+ "mode": "normal",
+ "since": "2026-12-06T01:01:55.783Z",
+ "level": "warn",
+ "day": "2026-12-06",
  "paused": [
   "ci-filler.yml",
   "vocab-img-scene.yml",

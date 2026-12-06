@@ -1,4 +1,5 @@
 # Merge queue – spec-lite (chủ 10/11: "không để PR xung đột")
+> ⚠️ 6/12: KHÔNG áp dụng được – merge queue không có cho repo thuộc tài khoản cá nhân. Cách đang dùng: `docs/METHODS.md` §2b.
 > TL;DR: PR xanh → bấm "Merge when ready" → GitHub xếp hàng, chạy `npm test` trên bản đã gộp với main (+ PR xếp trước), xanh thì gộp tuần tự. Hết cảnh update-branch hàng loạt và "xanh riêng, đỏ khi gộp". Chủ bấm 1 lần trong ruleset.
 > Đọc khi: sửa `.github/workflows/merge-queue.yml`, `required-gate`, cách tự gộp của merge-captain, hoặc PR kẹt trong hàng.
 

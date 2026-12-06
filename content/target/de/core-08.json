@@ -1,0 +1,1265 @@
+{
+ "v": 1,
+ "tl": "de",
+ "variant": "de-DE",
+ "status": "pending-review",
+ "source": {
+  "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 de_50k",
+  "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+  "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "genug",
+   "pos": "adv",
+   "ipa": "ɡəˈnʊk",
+   "gl": {
+    "vi": "đủ",
+    "en": "enough",
+    "es": "suficiente",
+    "pt": "suficiente",
+    "fr": "assez",
+    "de": "genug",
+    "id": "cukup",
+    "th": "พอ",
+    "zh": "足够",
+    "ja": "十分",
+    "ko": "충분히",
+    "hi": "पर्याप्त",
+    "ar": "كافٍ",
+    "ru": "достаточно",
+    "tr": "yeterli"
+   },
+   "ex": {
+    "de": "Ich habe genug Zeit.",
+    "en": "I have enough time."
+   },
+   "rank": 287,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Problem",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Probleme",
+   "ipa": "pʁoˈbleːm",
+   "gl": {
+    "vi": "vấn đề",
+    "en": "problem",
+    "es": "problema",
+    "pt": "problema",
+    "fr": "problème",
+    "de": "Problem",
+    "id": "masalah",
+    "th": "ปัญหา",
+    "zh": "问题",
+    "ja": "問題",
+    "ko": "문제",
+    "hi": "समस्या",
+    "ar": "مشكلة",
+    "ru": "проблема",
+    "tr": "problem"
+   },
+   "ex": {
+    "de": "Das ist ein Problem.",
+    "en": "That is a problem."
+   },
+   "rank": 310,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "wahr",
+   "pos": "adj",
+   "ipa": "vaːɐ̯",
+   "gl": {
+    "vi": "đúng, thật",
+    "en": "true",
+    "es": "verdadero",
+    "pt": "verdadeiro",
+    "fr": "vrai",
+    "de": "wahr",
+    "id": "benar",
+    "th": "จริง",
+    "zh": "真实的",
+    "ja": "本当の",
+    "ko": "진실된",
+    "hi": "सच्चा",
+    "ar": "صحيح",
+    "ru": "правда",
+    "tr": "gerçek"
+   },
+   "ex": {
+    "de": "Das ist wahr.",
+    "en": "That is true."
+   },
+   "rank": 338,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Musik",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Musiken",
+   "ipa": "muˈziːk",
+   "gl": {
+    "vi": "âm nhạc",
+    "en": "music",
+    "es": "música",
+    "pt": "música",
+    "fr": "musique",
+    "de": "Musik",
+    "id": "musik",
+    "th": "ดนตรี",
+    "zh": "音乐",
+    "ja": "音楽",
+    "ko": "음악",
+    "hi": "संगीत",
+    "ar": "موسيقى",
+    "ru": "музыка",
+    "tr": "müzik"
+   },
+   "ex": {
+    "de": "Ich höre gern Musik.",
+    "en": "I like listening to music."
+   },
+   "rank": 295,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "gern",
+   "pos": "adv",
+   "ipa": "ɡɛʁn",
+   "gl": {
+    "vi": "vui lòng, sẵn sàng",
+    "en": "gladly",
+    "es": "con gusto",
+    "pt": "com prazer",
+    "fr": "volontiers",
+    "de": "gern",
+    "id": "dengan senang hati",
+    "th": "ยินดี",
+    "zh": "乐意",
+    "ja": "喜んで",
+    "ko": "기꺼이",
+    "hi": "खुशी से",
+    "ar": "بسرور",
+    "ru": "охотно",
+    "tr": "memnuniyetle"
+   },
+   "ex": {
+    "de": "Ich helfe dir gern.",
+    "en": "I gladly help you."
+   },
+   "rank": 328,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "Bruder",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Brüder",
+   "ipa": "ˈbʁuːdɐ",
+   "gl": {
+    "vi": "anh/em trai",
+    "en": "brother",
+    "es": "hermano",
+    "pt": "irmão",
+    "fr": "frère",
+    "de": "Bruder",
+    "id": "saudara laki-laki",
+    "th": "พี่ชาย/น้องชาย",
+    "zh": "兄弟",
+    "ja": "兄弟",
+    "ko": "형제",
+    "hi": "भाई",
+    "ar": "أخ",
+    "ru": "брат",
+    "tr": "erkek kardeş"
+   },
+   "ex": {
+    "de": "Mein Bruder ist hier.",
+    "en": "My brother is here."
+   },
+   "rank": 341,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "Fall",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Fälle",
+   "ipa": "fal",
+   "gl": {
+    "vi": "trường hợp",
+    "en": "case",
+    "es": "caso",
+    "pt": "caso",
+    "fr": "cas",
+    "de": "Fall",
+    "id": "kasus",
+    "th": "กรณี",
+    "zh": "情况",
+    "ja": "ケース",
+    "ko": "경우",
+    "hi": "मामला",
+    "ar": "حالة",
+    "ru": "случай",
+    "tr": "durum"
+   },
+   "ex": {
+    "de": "In diesem Fall muss ich gehen.",
+    "en": "In this case I have to leave."
+   },
+   "rank": 349,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Baby",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Babys",
+   "ipa": "ˈbeːbi",
+   "gl": {
+    "vi": "em bé",
+    "en": "baby",
+    "es": "bebé",
+    "pt": "bebê",
+    "fr": "bébé",
+    "de": "Baby",
+    "id": "bayi",
+    "th": "ทารก",
+    "zh": "婴儿",
+    "ja": "赤ちゃん",
+    "ko": "아기",
+    "hi": "बच्चा",
+    "ar": "طفل",
+    "ru": "младенец",
+    "tr": "bebek"
+   },
+   "ex": {
+    "de": "Das Baby schläft.",
+    "en": "The baby is sleeping."
+   },
+   "rank": 371,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "später",
+   "pos": "adv",
+   "ipa": "ˈʃpɛːtɐ",
+   "gl": {
+    "vi": "sau",
+    "en": "later",
+    "es": "más tarde",
+    "pt": "mais tarde",
+    "fr": "plus tard",
+    "de": "später",
+    "id": "nanti",
+    "th": "ต่อมา",
+    "zh": "稍后",
+    "ja": "後で",
+    "ko": "나중에",
+    "hi": "बाद में",
+    "ar": "لاحقًا",
+    "ru": "позже",
+    "tr": "daha sonra"
+   },
+   "ex": {
+    "de": "Wir treffen uns später.",
+    "en": "We will meet later."
+   },
+   "rank": 379,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Ende",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Enden",
+   "ipa": "ˈʔɛndə",
+   "gl": {
+    "vi": "kết thúc",
+    "en": "end",
+    "es": "fin",
+    "pt": "fim",
+    "fr": "fin",
+    "de": "Ende",
+    "id": "akhir",
+    "th": "สิ้นสุด",
+    "zh": "结束",
+    "ja": "終わり",
+    "ko": "끝",
+    "hi": "अंत",
+    "ar": "نهاية",
+    "ru": "конец",
+    "tr": "son"
+   },
+   "ex": {
+    "de": "Am Ende des Tages bin ich müde.",
+    "en": "At the end of the day I am tired."
+   },
+   "rank": 386,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "töten",
+   "pos": "v",
+   "ipa": "ˈtøːtən",
+   "gl": {
+    "vi": "giết",
+    "en": "kill",
+    "es": "matar",
+    "pt": "matar",
+    "fr": "tuer",
+    "de": "töten",
+    "id": "membunuh",
+    "th": "ฆ่า",
+    "zh": "杀",
+    "ja": "殺す",
+    "ko": "죽이다",
+    "hi": "मारना",
+    "ar": "يقتل",
+    "ru": "убивать",
+    "tr": "öldürmek"
+   },
+   "ex": {
+    "de": "Er will das Tier töten.",
+    "en": "He wants to kill the animal."
+   },
+   "rank": 389,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Kopf",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Köpfe",
+   "ipa": "kɔpf",
+   "gl": {
+    "vi": "đầu",
+    "en": "head",
+    "es": "cabeza",
+    "pt": "cabeça",
+    "fr": "tête",
+    "de": "Kopf",
+    "id": "kepala",
+    "th": "ศีรษะ",
+    "zh": "头",
+    "ja": "頭",
+    "ko": "머리",
+    "hi": "सिर",
+    "ar": "رأس",
+    "ru": "голова",
+    "tr": "kafa"
+   },
+   "ex": {
+    "de": "Der Kopf tut ihm weh.",
+    "en": "His head hurts."
+   },
+   "rank": 375,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b",
+    "spot": true
+   }
+  },
+  {
+   "word": "eins",
+   "pos": "num",
+   "ipa": "aɪ̯ns",
+   "gl": {
+    "vi": "một",
+    "en": "one",
+    "es": "uno",
+    "pt": "um",
+    "fr": "un",
+    "de": "eins",
+    "id": "satu",
+    "th": "หนึ่ง",
+    "zh": "一",
+    "ja": "いち",
+    "ko": "하나",
+    "hi": "एक",
+    "ar": "واحد",
+    "ru": "один",
+    "tr": "bir"
+   },
+   "ex": {
+    "de": "Ich habe nur eins.",
+    "en": "I only have one."
+   },
+   "rank": 393,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "weit",
+   "pos": "adj",
+   "ipa": "vaɪ̯t",
+   "gl": {
+    "vi": "xa",
+    "en": "far, wide",
+    "es": "lejos",
+    "pt": "longe",
+    "fr": "loin",
+    "de": "weit",
+    "id": "jauh",
+    "th": "ไกล",
+    "zh": "远",
+    "ja": "遠い",
+    "ko": "멀리",
+    "hi": "दूर",
+    "ar": "بعيد",
+    "ru": "далеко",
+    "tr": "uzak"
+   },
+   "ex": {
+    "de": "Der Bahnhof ist weit entfernt.",
+    "en": "The train station is far away."
+   },
+   "rank": 397,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "bisschen",
+   "pos": "adv",
+   "ipa": "ˈbɪsçən",
+   "gl": {
+    "vi": "một chút",
+    "en": "a little, a bit",
+    "es": "un poco",
+    "pt": "um pouco",
+    "fr": "un peu",
+    "de": "bisschen",
+    "id": "sedikit",
+    "th": "นิดหน่อย",
+    "zh": "一点儿",
+    "ja": "少し",
+    "ko": "조금",
+    "hi": "थोड़ा",
+    "ar": "قليل",
+    "ru": "немного",
+    "tr": "biraz"
+   },
+   "ex": {
+    "de": "Kannst du ein bisschen warten?",
+    "en": "Can you wait a little?"
+   },
+   "rank": 400,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "Auto",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Autos",
+   "ipa": "ˈaʊ̯to",
+   "gl": {
+    "vi": "ô tô",
+    "en": "car",
+    "es": "coche",
+    "pt": "carro",
+    "fr": "voiture",
+    "de": "Auto",
+    "id": "mobil",
+    "th": "รถ",
+    "zh": "汽车",
+    "ja": "車",
+    "ko": "자동차",
+    "hi": "कार",
+    "ar": "سيارة",
+    "ru": "автомобиль",
+    "tr": "araba"
+   },
+   "ex": {
+    "de": "Ich kaufe ein neues Auto.",
+    "en": "I am buying a new car."
+   },
+   "rank": 402,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "euer",
+   "pos": "pron",
+   "ipa": "ˈɔʏ̯ɐ",
+   "gl": {
+    "vi": "của các bạn",
+    "en": "your (plural)",
+    "es": "vuestro",
+    "pt": "vosso",
+    "fr": "votre (pl)",
+    "de": "euer",
+    "id": "milik kalian",
+    "th": "ของคุณหลายคน",
+    "zh": "你们的",
+    "ja": "あなたたちの",
+    "ko": "너희의",
+    "hi": "आपका (बहु.)",
+    "ar": "لكم",
+    "ru": "ваш",
+    "tr": "sizin"
+   },
+   "ex": {
+    "de": "Ist das euer Buch?",
+    "en": "Is that your book?"
+   },
+   "rank": 404,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "runter",
+   "pos": "adv",
+   "ipa": "ˈʁʊntɐ",
+   "gl": {
+    "vi": "xuống",
+    "en": "down",
+    "es": "abajo",
+    "pt": "baixo",
+    "fr": "en bas",
+    "de": "runter",
+    "id": "turun",
+    "th": "ลง",
+    "zh": "下来",
+    "ja": "下へ",
+    "ko": "아래로",
+    "hi": "नीचे",
+    "ar": "إلى الأسفل",
+    "ru": "вниз",
+    "tr": "aşağı"
+   },
+   "ex": {
+    "de": "Komm bitte runter.",
+    "en": "Please come down."
+   },
+   "rank": 413,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b",
+    "spot": true
+   }
+  },
+  {
+   "word": "dran",
+   "pos": "adv",
+   "ipa": "dʁaːn",
+   "gl": {
+    "vi": "lượt của bạn",
+    "en": "at it, one's turn",
+    "es": "en ello, su turno",
+    "pt": "na sua vez",
+    "fr": "à ton tour",
+    "de": "dran",
+    "id": "giliranmu",
+    "th": "ถึงคิวของคุณ",
+    "zh": "轮到",
+    "ja": "順番が来た",
+    "ko": "당신 차례",
+    "hi": "आपकी बारी",
+    "ar": "دورك",
+    "ru": "очередь",
+    "tr": "sıra sende"
+   },
+   "ex": {
+    "de": "Jetzt bist du dran.",
+    "en": "Now it's your turn."
+   },
+   "rank": 417,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "verrückt",
+   "pos": "adj",
+   "ipa": "fɛʁˈʁʏkt",
+   "gl": {
+    "vi": "điên",
+    "en": "crazy",
+    "es": "loco",
+    "pt": "louco",
+    "fr": "fou",
+    "de": "verrückt",
+    "id": "gila",
+    "th": "บ้า",
+    "zh": "疯狂",
+    "ja": "狂っている",
+    "ko": "미친",
+    "hi": "पागल",
+    "ar": "مجنون",
+    "ru": "сумасшедший",
+    "tr": "çılgın"
+   },
+   "ex": {
+    "de": "Er ist verrückt.",
+    "en": "He is crazy."
+   },
+   "rank": 421,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Tochter",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Töchter",
+   "ipa": "ˈtɔx.tɐ",
+   "gl": {
+    "vi": "con gái",
+    "en": "daughter",
+    "es": "hija",
+    "pt": "filha",
+    "fr": "fille",
+    "de": "Tochter",
+    "id": "anak perempuan",
+    "th": "ลูกสาว",
+    "zh": "女儿",
+    "ja": "娘",
+    "ko": "딸",
+    "hi": "बेटी",
+    "ar": "ابنة",
+    "ru": "дочь",
+    "tr": "kız evlat"
+   },
+   "ex": {
+    "de": "Meine Tochter ist zehn Jahre alt.",
+    "en": "My daughter is ten years old."
+   },
+   "rank": 429,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Idee",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Ideen",
+   "ipa": "iˈdeː",
+   "gl": {
+    "vi": "ý tưởng",
+    "en": "idea",
+    "es": "idea",
+    "pt": "ideia",
+    "fr": "idée",
+    "de": "Idee",
+    "id": "ide",
+    "th": "ความคิด",
+    "zh": "想法",
+    "ja": "アイデア",
+    "ko": "아이디어",
+    "hi": "विचार",
+    "ar": "فكرة",
+    "ru": "идея",
+    "tr": "fikir"
+   },
+   "ex": {
+    "de": "Das ist eine gute Idee.",
+    "en": "That is a good idea."
+   },
+   "rank": 431,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "drin",
+   "pos": "adv",
+   "ipa": "dʁɪn",
+   "gl": {
+    "vi": "bên trong",
+    "en": "inside",
+    "es": "dentro",
+    "pt": "dentro",
+    "fr": "dedans",
+    "de": "drin",
+    "id": "di dalam",
+    "th": "ข้างใน",
+    "zh": "里面",
+    "ja": "中に",
+    "ko": "안에",
+    "hi": "भीतर",
+    "ar": "في الداخل",
+    "ru": "внутри",
+    "tr": "içeride"
+   },
+   "ex": {
+    "de": "Ich bin drin.",
+    "en": "I am inside."
+   },
+   "rank": 433,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "spät",
+   "pos": "adv",
+   "ipa": "ʃpɛːt",
+   "gl": {
+    "vi": "muộn",
+    "en": "late",
+    "es": "tarde",
+    "pt": "tarde",
+    "fr": "tard",
+    "de": "spät",
+    "id": "terlambat",
+    "th": "สาย",
+    "zh": "晚",
+    "ja": "遅い",
+    "ko": "늦게",
+    "hi": "देर",
+    "ar": "متأخر",
+    "ru": "поздно",
+    "tr": "geç"
+   },
+   "ex": {
+    "de": "Es ist spät.",
+    "en": "It is late."
+   },
+   "rank": 437,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại adv ↔ adj"
+   }
+  },
+  {
+   "word": "sogar",
+   "pos": "adv",
+   "ipa": "zoˈɡaːɐ̯",
+   "gl": {
+    "vi": "ngay cả",
+    "en": "even",
+    "es": "incluso",
+    "pt": "até",
+    "fr": "même",
+    "de": "sogar",
+    "id": "bahkan",
+    "th": "แม้",
+    "zh": "甚至",
+    "ja": "さえ",
+    "ko": "심지어",
+    "hi": "भी",
+    "ar": "حتى",
+    "ru": "даже",
+    "tr": "bile"
+   },
+   "ex": {
+    "de": "Sogar Kinder verstehen das.",
+    "en": "Even children understand that."
+   },
+   "rank": 441,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Kerl",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Kerle",
+   "ipa": "kɛʁl",
+   "gl": {
+    "vi": "chàng trai",
+    "en": "guy",
+    "es": "tipo",
+    "pt": "cara",
+    "fr": "type",
+    "de": "Kerl",
+    "id": "pria",
+    "th": "ผู้ชาย",
+    "zh": "家伙",
+    "ja": "やつ",
+    "ko": "남자",
+    "hi": "आदमी",
+    "ar": "رجل",
+    "ru": "парень",
+    "tr": "adam"
+   },
+   "ex": {
+    "de": "Er ist ein netter Kerl.",
+    "en": "He is a nice guy."
+   },
+   "rank": 443,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "liegen",
+   "pos": "v",
+   "ipa": "ˈliːɡən",
+   "gl": {
+    "vi": "nằm",
+    "en": "to lie",
+    "es": "yacer",
+    "pt": "estar deitado",
+    "fr": "être allongé",
+    "de": "liegen",
+    "id": "berbaring",
+    "th": "นอน",
+    "zh": "躺",
+    "ja": "横たわる",
+    "ko": "눕다",
+    "hi": "लेटना",
+    "ar": "يستلقي",
+    "ru": "лежать",
+    "tr": "yatmak"
+   },
+   "ex": {
+    "de": "Das Buch liegt auf dem Tisch.",
+    "en": "The book lies on the table."
+   },
+   "exForm": "liegt",
+   "rank": 445,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "woher",
+   "pos": "adv",
+   "ipa": "voˈheːɐ̯",
+   "gl": {
+    "vi": "từ đâu",
+    "en": "where from",
+    "es": "de dónde",
+    "pt": "de onde",
+    "fr": "d'où",
+    "de": "woher",
+    "id": "dari mana",
+    "th": "มาจากไหน",
+    "zh": "从哪里",
+    "ja": "どこから",
+    "ko": "어디서",
+    "hi": "कहाँ से",
+    "ar": "من أين",
+    "ru": "откуда",
+    "tr": "nereden"
+   },
+   "ex": {
+    "de": "Woher kommst du?",
+    "en": "Where are you from?"
+   },
+   "rank": 449,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "sorgen",
+   "pos": "v",
+   "ipa": "ˈzɔʁɡən",
+   "gl": {
+    "vi": "lo lắng",
+    "en": "to worry",
+    "es": "preocuparse",
+    "pt": "preocupar",
+    "fr": "s'inquiéter",
+    "de": "sorgen",
+    "id": "khawatir",
+    "th": "กังวล",
+    "zh": "担心",
+    "ja": "心配する",
+    "ko": "걱정하다",
+    "hi": "चिंता करना",
+    "ar": "يقلق",
+    "ru": "беспокоиться",
+    "tr": "endişelenmek"
+   },
+   "ex": {
+    "de": "Ich sorge mich um dich.",
+    "en": "I worry about you."
+   },
+   "exForm": "sorge",
+   "rank": 425,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "Grund",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Gründe",
+   "ipa": "ɡʁʊnt",
+   "gl": {
+    "vi": "lý do",
+    "en": "reason, ground",
+    "es": "razón",
+    "pt": "motivo",
+    "fr": "raison",
+    "de": "Grund",
+    "id": "alasan",
+    "th": "เหตุผล",
+    "zh": "原因",
+    "ja": "理由",
+    "ko": "이유",
+    "hi": "कारण",
+    "ar": "سبب",
+    "ru": "причина",
+    "tr": "neden"
+   },
+   "ex": {
+    "de": "Das ist ein guter Grund.",
+    "en": "That is a good reason."
+   },
+   "rank": 464,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Art",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Arten",
+   "ipa": "aːɐ̯t",
+   "gl": {
+    "vi": "loại",
+    "en": "type, kind",
+    "es": "tipo",
+    "pt": "tipo",
+    "fr": "type",
+    "de": "Art",
+    "id": "jenis",
+    "th": "ประเภท",
+    "zh": "种类",
+    "ja": "種類",
+    "ko": "종류",
+    "hi": "प्रकार",
+    "ar": "نوع",
+    "ru": "вид",
+    "tr": "tür"
+   },
+   "ex": {
+    "de": "Welche Art von Kuchen magst du?",
+    "en": "What kind of cake do you like?"
+   },
+   "rank": 477,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  }
+ ]
+}
