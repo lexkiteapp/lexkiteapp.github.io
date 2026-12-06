@@ -86,7 +86,8 @@ click($('#obNext')); await tick();
 w.document.dispatchEvent(new w.KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); await until(() => /s=goal/.test(hash())); await tick();
 ok(/s=goal/.test(hash()) && $('[role=progressbar][aria-valuenow="1"]'), 'Esc lùi 1 bước');
 await go('#/welcome/setup?s=level'); await until(() => $('[data-lv]'));
-ok($('#go') && !$('#obNext') && /5/.test($('#go').textContent) && $('[role=progressbar][aria-valuenow="2"][aria-valuemax="2"]'), 'P1-11: trình độ = bước cuối luồng đầu (2/2), nút chính #go (chưa chọn trình độ → kiểm tra 5 phút)');
+ok($('#go') && !$('#obNext') && /Ngày 1/.test($('#go').textContent) && $('[data-lv]:not([data-lv="test"])[aria-checked=true]') && $('[role=progressbar][aria-valuenow="2"][aria-valuemax="2"]'), 'P1-11: trình độ = bước cuối luồng đầu (2/2), mặc định chặng cơ bản → nút chính #go "Bắt đầu Ngày 1"')
+click($('[data-lv="test"]')); await tick(); ok(/5/.test($('#go').textContent), 'chọn "Làm bài kiểm tra đầu vào" → nút chính mời kiểm tra 5 phút');
 await go('#/welcome/setup?s=target'); ok($('#bandT') && $('[role=progressbar][aria-valuenow="1"][aria-valuemax="3"]'), 'vào thẳng ?s=target: đúng bước (đoạn chỉnh kế hoạch 1/3), không khung chờ');
 click($('#bandT [data-v="900+"]')); await tick();
 ok($('#bandT [data-v="900+"][aria-pressed=true]') && pickOf().target === '900+', 'nhãn 900+ để hiển thị');
@@ -131,7 +132,7 @@ ok(w.__empty !== 2 && S.settings.onboarded && hash() === '#/home', 'tài khoản
 
 // ---- lời mời bài đầu vào: làm xong → Hôm nay, chặng + bộ từ theo kết quả; đã chọn trình độ → Ngày 1 ----
 const toGo = async () => { await go('#/welcome/setup', 900); await until(() => $('#obNext')); for (let i = 0; i < 8 && !$('#go'); i++) { click($('#obNext')); await tick(150); } };
-asNew(); await toGo(); click($('#go')); await until(() => $('#plSkip'), 15000);
+asNew(); await toGo(); click($('[data-lv="test"]')); await tick(250); click($('#go')); await until(() => $('#plSkip'), 15000);
 ok($('#plSkip') && /placement/.test(hash()), 'người mới thứ hai: tới lời mời');
 const n0 = Object.keys(S.cards).length; click($('#go')); await tick(400);
 for (let i = 0; i < 40 && !$('.pl-result h2'); i++) { const o = [...w.document.querySelectorAll('.pl-wrap .option[data-k]')].filter(b => b.dataset.k !== '-1'); if (o.length) click(o[i % o.length]); await tick(320); }
