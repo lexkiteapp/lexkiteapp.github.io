@@ -1,0 +1,39 @@
+# ci-policy: fast-lane – đường dẫn rất hẹp (chỉ màn xếp lớp khóa đích + day-ui), một job ≤ 25 phút, chụp ảnh để duyệt; không phải cổng chặn
+# 🧭 Ảnh trước/sau màn xếp lớp khóa đích (es/fr/pt: 390 sáng/tối + 768 + RTL; giới thiệu → câu hỏi → kết quả → lộ trình mở từ cấp đã xếp): web/ của commit gốc và của commit này.
+# PR đổi hub chạy tự động (trước = base của PR); chạy tay chọn commit `before`. Artifact 7 ngày (mở ảnh để duyệt: scripts/test/tlpl-shots.mjs).
+name: TL placement shots
+on:
+  workflow_dispatch:
+    inputs:
+      before: { description: 'Commit TRƯỚC khi có hub mới (để trống = chỉ chụp bản mới)', required: false, default: '' }
+  pull_request:
+    paths: ['web/js/tlpl.js', 'web/cpack/tl-placement/*.js', 'web/cpack/es-app/day-ui.js', 'scripts/test/tlpl-shots.mjs', '.github/workflows/tlpl-shots.yml']
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('tlpl-shots-pr-{0}', github.ref) || 'tlpl-shots' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+jobs:
+  shots:
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: ./.github/actions/playwright-cache
+        with: { browsers: '--with-deps chromium' }
+      - name: Chụp
+        env: { BEFORE: "${{ github.event.inputs.before || github.event.pull_request.base.sha }}" }
+        run: |
+          npm i --no-save --no-audit --no-fund playwright@1.48.2
+          bash scripts/ci/pw-install.sh --with-deps chromium
+          (cd web && python3 -m http.server 8080 >/dev/null 2>&1 &)
+          B=""
+          if [ -n "$BEFORE" ]; then git worktree add -q /tmp/before "$BEFORE"; (cd /tmp/before/web && python3 -m http.server 8081 >/dev/null 2>&1 &) ; B=http://localhost:8081; fi
+          sleep 1
+          node scripts/test/tlpl-shots.mjs http://localhost:8080 "$B" out/tlpl
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: tlpl-shots, path: out/tlpl, retention-days: 7 }

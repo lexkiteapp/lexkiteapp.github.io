@@ -30,6 +30,7 @@
 "Gọi cho Ama & Carlos":"Telepon Ama & Carlos",
 "Gọi hỏi thuê căn hộ":"Menelepon soal sewa apartemen",
 "Gọi ngay":"Telepon sekarang",
+"Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"Saran tambahan dari pemeriksa tata bahasa di perangkat (Harper).",
 "Gợi ý trả lời":"Saran jawaban",
 "Hoặc gõ câu trả lời…":"Atau ketik jawaban Anda…",
 "Họp đầu ngày (stand-up)":"Rapat harian (stand-up)",
