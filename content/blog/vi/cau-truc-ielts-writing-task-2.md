@@ -14,7 +14,7 @@ factChecked: 2026-10-15
 author: Lexkite
 status: ready
 ---
-Bốn mươi phút, ít nhất 250 từ, và một đề bài bạn chưa từng thấy. Task 2 chiếm tỉ trọng gấp đôi Task 1 trong điểm Writing, nên viết tốt phần này gần như quyết định band của bạn. Tin tốt là: dù đề thay đổi liên tục, **cấu trúc IELTS Writing Task 2** lại khá ổn định. Nếu bạn có sẵn một bộ khung chắc chắn trong đầu, bạn chỉ còn phải lo nội dung, thay vì vừa nghĩ ý vừa loay hoay sắp xếp.
+Bốn mươi phút, ít nhất 250 từ, và một đề bài bạn chưa từng thấy. Task 2 chiếm tỉ trọng gấp đôi Task 1 trong điểm Writing, nên viết tốt phần này gần như quyết định band của bạn. Tin tốt là: dù đề thay đổi liên tục, **cấu trúc IELTS Writing Task 2** lại khá ổn định. Nếu bạn có sẵn một bộ khung chắc chắn trong đầu, bạn chỉ còn phải lo nội dung, thay vì vừa nghĩ ý vừa loay hoay sắp xếp. Dạng bài khác có hướng dẫn riêng: [discuss both views](/vi/blog/ielts-writing-task-2-dang-discuss-both-views/).
 
 Bài này đi qua 5 dạng đề phổ biến, một bố cục 4 đoạn dùng được cho hầu hết các dạng, và cách lập dàn ý trong 5 phút đầu – bước mà nhiều bạn bỏ qua rồi phải trả giá ở đoạn thân bài.
 

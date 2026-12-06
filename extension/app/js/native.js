@@ -139,7 +139,4 @@
     g.addEventListener('unhandledrejection', e => { const r = e && e.reason; put('promise', r && (r.message || String(r)), r && r.stack); });
     window.addEventListener('load', () => { const s = document.createElement('script'); s.src = 'js/crash.js'; document.head.appendChild(s); });
   }
-  // Meta Pixel web (docs/META-WEB.md): nạp lười, pixel.js tự kiểm đồng ý
-  try { const L = k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, v = (() => { try { const q = JSON.parse(L('lk.cfg') || 'null'); return q && Date.now() - q.at < 36e5 ? q.v : null; } catch (e) { return null; } })();
-    if (!(v && !/^\d{8,20}$/.test(String(v.meta_pixel || ''))) && !native && !/^(chrome|moz)-extension:/.test(location.protocol)) g.addEventListener('load', () => { const s = document.createElement('script'); s.async = true; s.src = 'packs/meta/pixel.js'; document.head.appendChild(s); }); } catch (e) { /* bỏ qua */ }
 })(typeof self !== 'undefined' ? self : this);

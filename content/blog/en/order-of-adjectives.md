@@ -44,7 +44,7 @@ quiz: [
 ]
 publishAt: 2027-06-11T20:24:00+05:30
 ---
-Native speakers rarely think about the **order of adjectives**, yet they notice at once when it is wrong. *A wooden old table* is understood, but it sounds off, while *an old wooden table* sounds natural. The good news is that the order is not random: English follows a fairly stable sequence, and a short chart plus a few tests will cover almost every sentence you write.
+Native speakers rarely think about the **order of adjectives**, yet they notice at once when it is wrong. *A wooden old table* is understood, but it sounds off, while *an old wooden table* sounds natural. The good news is that the order is not random: English follows a fairly stable sequence, and a short chart plus a few tests will cover almost every sentence you write. For the full rules on comparing things, read [comparatives and superlatives](/en/blog/comparatives-and-superlatives/).
 
 This guide gives the chart, explains when it applies, shows how to use commas and *and*, covers the real exceptions, and ends with practice you can check yourself.
 

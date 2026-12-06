@@ -347,8 +347,6 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
 'Cần đăng nhập để nhận email': 'Sign in to receive emails',
 'Báo cáo não bộ qua email': 'Weekly brain report via email',
 'Đo quảng cáo cài app (Meta)': 'Measure app-install ads (Meta)',
-'Đo quảng cáo Facebook (Meta)': 'Measure Facebook ads (Meta)',
-'Cho phép Meta (Facebook) biết bạn đã mở Lexkite, đăng ký hoặc xong bài đầu tiên để đo hiệu quả quảng cáo của chúng tôi. Không gửi email, tên hay nội dung học. Mặc định tắt; tắt bất cứ lúc nào.': 'Let Meta (Facebook) know that you opened Lexkite, signed up or finished your first lesson, so we can measure our ads. No email, name or study content is sent. Off by default; switch it off any time.',
 'Chỉ khi bạn cài app từ quảng cáo Facebook hoặc Instagram: gửi mã cài đặt ẩn danh và việc bạn xong bài đầu tiên cho Meta để đo hiệu quả quảng cáo. Không gửi nội dung học. Tắt bất cứ lúc nào.': 'Only if you installed the app from a Facebook or Instagram ad: sends an anonymous install ID and the fact that you finished your first lesson to Meta, to measure ad results. No study content is sent. Turn off any time.',
 'Gửi tóm tắt trí nhớ FSRS và các từ sắp quên vào sáng Chủ nhật (khi đã đăng nhập)': 'Send an FSRS memory summary and words at risk of fading on Sunday morning (when signed in)',
 'Mục tiêu học': 'Study goals',
