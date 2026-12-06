@@ -71,6 +71,11 @@ for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['light', 'dark
   const page = await ctx.newPage(); const errs = [];
   page.on('pageerror', e => errs.push(String(e.message).slice(0, 100)));
   page.on('console', m => { if (m.type() === 'error' && !OFFLINE_RE.test(m.text())) errs.push('console: ' + m.text().slice(0, 100)); });
+  // 1) Welcome landing (#/welcome) – chỉ ảnh, không chấm; 2) bước thiết lập; 3) câu đầu Bài 1 + màn thưởng (bước 3 ở dưới)
+  await page.goto(`${BASE}/app/?sandbox=1&hl=${LANG}#/welcome`, { waitUntil: 'networkidle' }).catch(() => {});
+  await page.waitForTimeout(800); await page.addStyleTag({ content: still }).catch(() => {});
+  await page.evaluate(() => { const t = document.getElementById('toast'); if (t) { t.classList.remove('show'); t._msg = null; } }).catch(() => {});
+  { const f = `${OUT}/shots/${vn}-${scheme}-welcome_landing.jpg`; await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: 'welcome landing', f }); }
   await page.goto(`${BASE}/app/?sandbox=1&hl=${LANG}#/welcome/setup`, { waitUntil: 'networkidle' }).catch(() => {});
   await page.waitForSelector('#obNext, #go', { timeout: 8000 }).catch(() => {});
   // chụp từng bước Welcome rồi hoàn tất
@@ -85,6 +90,21 @@ for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['light', 'dark
     if ((await page.$('#go')) || !(await page.$('#obNext'))) break; await page.click('#obNext').catch(() => {}); await page.waitForTimeout(200);
   }
   const go = await page.$('#go'); if (go) { await go.click().catch(() => {}); await page.waitForTimeout(1800); }
+  // Đi bài đầu: chụp câu đầu + từng bước tới màn thưởng (tối đa 14 ảnh, không chấm, lỗi không làm hỏng lần chụp). Đếm chạm ghi ở first-lesson.txt
+  if (go) try {
+    let taps = 1; const t0 = Date.now(), log = [];
+    for (let i = 0; i < 14; i++) {
+      await page.addStyleTag({ content: still }).catch(() => {});
+      await page.evaluate(() => { const t = document.getElementById('toast'); if (t) { t.classList.remove('show'); t._msg = null; } }).catch(() => {});
+      const reward = await page.evaluate(() => !!document.querySelector('.celebrate, [data-reward], .reward') || /\+\d+\s*XP/.test((document.getElementById('view') || document.body).innerText.slice(0, 600)) && !document.querySelector('.option, [data-opt]'));
+      const nm = i === 0 ? 'lesson q1' : reward ? 'lesson reward' : 'lesson step ' + i, f = `${OUT}/shots/${vn}-${scheme}-${safe(nm)}.jpg`;
+      await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: nm, f }); log.push(`${nm}\t${page.url().split('#')[1] || ''}\t${taps} chạm\t${((Date.now() - t0) / 1000).toFixed(1)}s`);
+      if (reward && i > 0) break;
+      const btn = (await page.$('.option:not([disabled]), [data-opt]:not([disabled])')) || (await page.$('#view .btn.primary:not([disabled]), #view .btn.cta:not([disabled]), #view button[id]:not([disabled])'));
+      if (!btn) break; await btn.click({ timeout: 2000 }).catch(() => {}); taps++; await page.waitForTimeout(700);
+    }
+    fs.appendFileSync(`${OUT}/first-lesson.txt`, `${vn} ${scheme}\n${log.join('\n')}\n`);
+  } catch (e) { /* ảnh bài đầu là phụ, không chặn */ }
   const list = [...ROUTES.slice(1).map(r => [r, null]), ...STATES];
   for (const [r, st] of list) {
     errs.length = 0;
