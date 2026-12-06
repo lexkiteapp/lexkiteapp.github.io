@@ -14,9 +14,9 @@ factChecked: 2026-10-15
 author: Lexkite
 status: ready
 ---
-"Firstly… Secondly… Moreover… Furthermore… In addition… In conclusion…" Nếu bài viết của bạn đọc lên giống một danh sách từ nối nối đuôi nhau, bạn không đơn độc. Rất nhiều người học được dạy rằng càng nhiều từ nối càng mạch lạc. Thực tế ngược lại: dùng từ nối máy móc là một trong những lý do phổ biến khiến điểm Coherence and Cohesion dậm chân tại chỗ. Bài này sắp xếp lại từ nối trong IELTS Writing theo chức năng, chỉ ra các lỗi lạm dụng và cách tạo liên kết tự nhiên hơn.
+"Firstly… Secondly… Moreover… Furthermore… In addition… In conclusion…" Nếu bài viết của bạn đọc lên giống một danh sách từ nối nối đuôi nhau, bạn không đơn độc. Rất nhiều người học được dạy rằng càng nhiều từ nối càng mạch lạc. Thực tế ngược lại: dùng từ nối máy móc là một trong những lý do phổ biến khiến điểm Coherence and Cohesion dậm chân tại chỗ. Bài này sắp xếp lại từ nối trong IELTS Writing theo chức năng, chỉ ra các lỗi lạm dụng và cách tạo liên kết tự nhiên hơn. Dạng bài khác có hướng dẫn riêng: [discuss both views](/vi/blog/ielts-writing-task-2-dang-discuss-both-views/).
 
-## Từ nối ảnh hưởng thế nào đến Coherence and Cohesion
+## Từ nối ảnh hưởng thế nào đến Coherence and Cohesion Với vốn từ ngành công nghệ, xem [từ vựng tiếng Anh chuyên ngành IT](/vi/blog/tu-vung-tieng-anh-chuyen-nganh-it/).
 
 IELTS Writing được chấm theo bốn tiêu chí: Task Achievement (Task 1) hoặc Task Response (Task 2), Coherence and Cohesion, Lexical Resource, và Grammatical Range and Accuracy. Từ nối thuộc về **Cohesion** – sự gắn kết giữa các câu, các đoạn.
 
