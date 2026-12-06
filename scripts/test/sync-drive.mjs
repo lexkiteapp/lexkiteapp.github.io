@@ -144,6 +144,20 @@ async function device(uid, disk, { drive: on = true, cfg = {} } = {}) {
   ok(comm === 300, 'mergeCards giao hoán 300/300 (kể cả hòa giờ hoạt động): ' + comm);
   ok(idem === 300, 'mergeCards lũy đẳng: ' + idem);
   ok(gcomm === 300, 'mergeGame giao hoán: ' + gcomm);
+  { // Cambridge: điểm cao nhất không bị ghi đè; tiến độ/cờ gộp theo từng ô (mới thắng), giao hoán, lũy đẳng, mốc nộp xóa ô cũ
+    const g = (camBest, camProg) => ({ xp: 1, camBest, camProg }), J = JSON.stringify;
+    const x = m.mergeGame(g({ 'a2-t1:rw': 40, 'a2-t1:listening': 90 }), g({ 'a2-t1:rw': 75 }));
+    ok(x.camBest['a2-t1:rw'] === 75 && x.camBest['a2-t1:listening'] === 90, 'camBest: giữ điểm cao nhất mỗi phần, không mất khóa của máy kia – ' + J(x.camBest));
+    const A = { 'a2-t1:rw': { 'r:1': { v: '0', t: 100 }, 'r:2': { v: '1', t: 300 }, 'f:1': { v: 1, t: 100 } } }, B = { 'a2-t1:rw': { 'r:1': { v: '2', t: 200 }, 'r:2': { v: '0', t: 150 }, 'f:3': { v: 1, t: 50 } } };
+    const p1 = m.mergeCamProg(A, B), p2 = m.mergeCamProg(B, A);
+    ok(J(p1) === J(p2) || m.stable(p1) === m.stable(p2), 'camProg giao hoán');
+    ok(p1['a2-t1:rw']['r:1'].v === '2' && p1['a2-t1:rw']['r:2'].v === '1', 'camProg: từng câu bản mới hơn thắng (không ghi đè bản mới bằng bản cũ)');
+    ok(p1['a2-t1:rw']['f:1'] && p1['a2-t1:rw']['f:3'], 'camProg: ô chỉ có ở một máy được giữ');
+    ok(m.stable(m.mergeCamProg(p1, p1)) === m.stable(p1) && m.stable(m.mergeCamProg(p1, A)) === m.stable(p1), 'camProg lũy đẳng, gộp lại bản cũ không đổi');
+    const done = m.mergeCamProg(p1, { 'a2-t1:rw': { '~': { t: 250 } } });
+    ok(!done['a2-t1:rw']['r:1'] && done['a2-t1:rw']['r:2'].v === '1', 'camProg: mốc nộp bài xóa ô cũ hơn, giữ ô làm lại sau mốc');
+    ok(m.stable(m.mergeCamProg(undefined, A)) === m.stable(A) && m.stable(m.mergeCamProg(A, null)) === m.stable(A), 'camProg: bên kia chưa có (khách mới đăng nhập) không mất dữ liệu');
+  }
   const dd = m.mergeCards({ a: card('a', 100) }, { b: card('b', 100) }, { a: 1_800_000_000_000 });
   ok(!dd.a && dd.b, 'dấu xóa mới hơn hoạt động cuối → thẻ bị bỏ ở mọi máy');
   D.close();
