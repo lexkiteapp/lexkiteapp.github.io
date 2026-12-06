@@ -6,7 +6,25 @@
 import fs from 'node:fs';
 import { readJSON, TL_RULES, ltErrors, ltPrefetch } from './lib.mjs';
 import { TL_GEN } from './tl-gen.mjs';
-import { LV, GX_LANGS, TLP, build, sayText } from './drill-lib.mjs';
+import { LV, GX_LANGS, TLP, build, sayText, qualityOf, QUALITY_KEYS, QUALITY_MAX_POS } from './drill-lib.mjs';
+
+// --quality [--bump]: cổng chất lượng mọi ngôn ngữ có drills.json (ratchet content/pipeline/target-quality-baseline.json; ngôn ngữ chưa có trong sổ phải sạch: a=c=d=e=0, b ≤ 30). --bump = ghi lại sổ khi số đo giảm.
+if (process.argv.includes('--quality')) {
+  const BF = 'content/pipeline/target-quality-baseline.json', tls = fs.readdirSync('content/target').filter(t => fs.existsSync(`content/target/${t}/drills.json`)).sort();
+  const has = fs.existsSync(BF), boot = process.argv.includes('--bump') && !has, base = has ? readJSON(BF) : {}, cur = Object.fromEntries(tls.map(t => [t, qualityOf(t)])), bad = [];
+  const next = Object.fromEntries(tls.map(t => {
+    const b = base[t] || (boot ? cur[t] : { a: 0, b: QUALITY_MAX_POS, c: 0, d: 0, e: 0 }), c = cur[t];
+    for (const k of QUALITY_KEYS) if (c[k] > b[k]) bad.push(`${t}: chỉ số ${k} = ${c[k]} > sổ ${b[k]}`);
+    return [t, Object.fromEntries(QUALITY_KEYS.map(k => [k, Math.min(c[k], b[k])]))];
+  }));
+  if (bad.length) { console.error('✗ drill-quality (docs/research/target-quality-0612.md; sửa dữ liệu, không nới sổ):\n  - ' + bad.join('\n  - ')); process.exit(1); }
+  const txt = JSON.stringify(next, null, 1) + '\n';
+  if (process.argv.includes('--bump')) fs.writeFileSync(BF, txt);
+  else if (!has) { console.error(`✗ thiếu ${BF} – chạy: node scripts/target/drill-pack.mjs --quality --bump`); process.exit(1); }
+  else if (txt !== fs.readFileSync(BF, 'utf8')) console.log(`(số đo đã giảm hoặc có ngôn ngữ mới – nên chạy --bump để siết sổ)`);
+  console.log('✓ drill-quality: ' + tls.map(t => `${t} a${cur[t].a} b${cur[t].b} c${cur[t].c} d${cur[t].d} e${cur[t].e}`).join(' · '));
+  process.exit(0);
+}
 
 const ti = process.argv.indexOf('--tl'), TL = ti > 0 ? process.argv[ti + 1] : 'es';
 if (!TLP[TL]) { console.error(`✗ tl "${TL}" chưa có dòng TLP (drill-lib.mjs)`); process.exit(2); }

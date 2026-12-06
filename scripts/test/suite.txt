@@ -363,6 +363,7 @@ node scripts/target/drill-pack.mjs --check
 node scripts/target/drill-pack.mjs --tl fr --check
 node scripts/target/drill-pack.mjs --tl ko --check
 node scripts/target/calls-pack.mjs ko --check
+node scripts/target/drill-pack.mjs --quality
 node scripts/test/fr-practice.mjs
 node scripts/test/fr-path.mjs
 node scripts/test/tl-shell.mjs
@@ -619,3 +620,5 @@ node scripts/test/tl-placement.mjs
 node scripts/content-qa/level-fit.mjs
 node scripts/test/level-fit.mjs
 node scripts/test/cefrj-grammar.mjs
+node scripts/test/sync-algebra.mjs
+node scripts/test/srs-property.mjs
