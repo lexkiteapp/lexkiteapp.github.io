@@ -1,7 +1,7 @@
 // Chạy CUỐI trong build: dist/sitemap.xml (urlset của app + trang SEO) → dist/sitemap-pages.xml,
 // rồi sinh dist/sitemap.xml dạng <sitemapindex> liệt kê mọi dist/sitemap-*.xml (sitemap-blog.xml, -2, -3… do blog engine sinh).
 import fs from 'node:fs';
-import { lastmodStore } from './lib/lastmod.mjs';
+import { lastmodStore, mainHash } from './lib/lastmod.mjs';
 const SITE = 'https://lexkite.com/', D = 'dist/';
 const today = new Date().toISOString().slice(0, 10);
 const cur = fs.existsSync(D + 'sitemap.xml') ? fs.readFileSync(D + 'sitemap.xml', 'utf8') : '';
@@ -42,8 +42,13 @@ for (const f of files) {
   lm[f] = [...x.matchAll(/<lastmod>(\d{4}-\d{2}-\d{2})/g)].map(m => m[1]).filter(d => d <= today).sort().at(-1) || '';
 }
 const listed = files.filter(f => !empty.includes(f));
+// IndexNow cho MỌI URL có trong sitemap (công cụ, authority, landing, /go, trang vi tĩnh, blog khi sửa…): URL + băm <main> → .seo-urls-static.txt;
+// seo-indexnow.yml gộp với .seo-urls.txt (words/conversations/bài học) rồi chỉ báo URL mới/đổi. Trước đây chỉ 2 generator ghi danh sách → ~260 trang + bài blog sửa không bao giờ được báo.
+const urls = new Map();
+for (const f of listed) for (const m of fs.readFileSync(D + f, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)) { const html = !urls.has(m[1]) && htmlOf(m[1]); if (html) urls.set(m[1], mainHash(html)); }
+fs.writeFileSync('.seo-urls-static.txt', [...urls].map(([u, h]) => `${u} ${h}`).join('\n') + '\n');
 // Trang từ điển (docs/SEO-DICT-PAGES.md §4): shard sitemap do Worker lexkite-dict phục vụ – chỉ liệt kê khi bộ điều khiển giai đoạn đã mở index (content/dict/stage.json)
 const ST = fs.existsSync('content/dict/stage.json') ? JSON.parse(fs.readFileSync('content/dict/stage.json', 'utf8')) : null;
 const dict = ST && ST.index ? ['vi', 'en'].flatMap(l => Array.from({ length: Math.ceil(ST.n / 10000) }, (_, i) => `sitemap-dict-${l}-${i + 1}.xml`)) : [];
 fs.writeFileSync(D + 'sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...listed.map(f => [f, lm[f]]), ...dict.map(f => [f, today])].map(([f, d]) => `  <sitemap><loc>${SITE}${f}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</sitemap>`).join('\n')}\n</sitemapindex>\n`);
-console.log(`✓ Sitemap index: ${listed.length} file (${listed.join(', ')}), ${n} URL · lastmod tĩnh ${fixed - dropped} theo sổ, ${dropped} bỏ (chưa có ngày thật)${empty.length ? ` · bỏ sitemap rỗng: ${empty.join(', ')}` : ''}`);
+console.log(`✓ Sitemap index: ${listed.length} file (${listed.join(', ')}), ${n} URL (IndexNow: ${urls.size}) · lastmod tĩnh ${fixed - dropped} theo sổ, ${dropped} bỏ (chưa có ngày thật)${empty.length ? ` · bỏ sitemap rỗng: ${empty.join(', ')}` : ''}`);
