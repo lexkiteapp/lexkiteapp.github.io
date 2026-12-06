@@ -165,7 +165,7 @@
   function speaking(T, body) {
     const S = T.speaking || { parts: [] }, R = rub(T.level), qs = [];
     const qRow = (q, models) => { const i = qs.push([q, models[q]]) - 1; return `<div class="lq-item cam-sq" data-sq="${i}"><div class="cam-sq-q"><span>${esc(q)}</span><span class="cam-sq-b"><button class="btn sm" data-hear="${i}" aria-label="${esc(t('Nghe'))}">🔊</button><button class="btn sm primary" data-rec="${i}">🎙️ ${t('Trả lời')}</button></span></div><div data-sfb="${i}" class="small"></div></div>`; };
-    body.innerHTML = S.parts.map(p => `<div class="card"><h3 style="margin-top:0">Part ${p.n} · ${SPKN[p.type] || 'Discussion'}${p.minutes ? ` · ${t('{n} phút', { n: p.minutes })}` : ''}</h3>
+    body.innerHTML = S.parts.map(p => `<div class="card"><h3 style="margin-top:0">Part ${p.n} · ${SPKN[p.type] || 'Discussion'}${p.minutes ? ` · ${t('{n} phút', { n: [].concat(p.minutes).join('–') })}` : ''}</h3>
       ${p.type === 'interview' ? p.phases.map(ph => `${ph.topic ? `<h4 style="margin:.6rem 0 .2rem">${esc(ph.topic)}</h4>` : ''}${[...ph.q, ...(ph.extended ? [ph.extended] : [])].map(q => qRow(q, p.models || {})).join('')}`).join('')
         : `<p class="lq-instr">${esc(p.prompt)}</p>${p.options ? `<div class="grid g3">${p.options.map(o => `<div class="card" style="margin:0;text-align:center"><div style="font-size:2rem" aria-hidden="true">${o.ic}</div><div class="small">${esc(o.label)}</div></div>`).join('')}</div>` : ''}
         ${p.partnerLines ? `<div class="small" style="margin:.6rem 0"><b>${t('Bạn cùng thi nói:')}</b>${p.partnerLines.map(l => `<div class="row" style="gap:.4rem"><button class="btn sm" data-say="${esc(l)}" aria-label="${esc(t('Nghe'))}">🔊</button><i>${esc(l)}</i></div>`).join('')}</div>` : ''}
