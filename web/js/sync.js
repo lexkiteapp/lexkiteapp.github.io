@@ -114,13 +114,6 @@
   }
   // Gộp bảng điểm 2 thiết bị: giữ điểm cao nhất của mỗi bài
   const maxMerge = (x = {}, y = {}) => { const o = { ...(x || {}) }; for (const [k, v] of Object.entries(y || {})) o[k] = typeof v === 'number' && typeof o[k] === 'number' ? Math.max(o[k], v) : (o[k] != null ? o[k] : v); return o; };
-  const mergeGame = ord(mergeGame0);
-  function mergeRet(a, b) {
-    if (!b) return a; if (!a) return b;
-    const ev = {}; for (const src of [a.ev || {}, b.ev || {}]) for (const [id, arr] of Object.entries(src)) ev[id] = [...new Set([...(ev[id] || []), ...arr])].sort().slice(0, 7);
-    const lead = (+b.frameAt || 0) > (+a.frameAt || 0) ? b : a;
-    return { ms: { ...(b.ms || {}), ...(a.ms || {}) }, own: { ...(b.own || {}), ...(a.own || {}) }, evDone: { ...(b.evDone || {}), ...(a.evDone || {}) }, ev, opened: Math.max(+a.opened || 0, +b.opened || 0), frame: lead.frame || '', frameAt: +lead.frameAt || 0 };
-  }
   // Tiến độ làm đề Cambridge (game.camProg[đề:phần][ô] = {v,t}; ô '~' = mốc làm lại/nộp): từng ô thắng theo t mới hơn, hòa → so chuỗi (giao hoán, lũy đẳng); ô cũ hơn mốc bị bỏ
   function mergeCamProg(a, b) {
     const o = {}, A = a || {}, B = b || {};
@@ -135,6 +128,13 @@
       if (Object.keys(m).length) o[k] = m;
     }
     return o;
+  }
+  const mergeGame = ord(mergeGame0);
+  function mergeRet(a, b) {
+    if (!b) return a; if (!a) return b;
+    const ev = {}; for (const src of [a.ev || {}, b.ev || {}]) for (const [id, arr] of Object.entries(src)) ev[id] = [...new Set([...(ev[id] || []), ...arr])].sort().slice(0, 7);
+    const lead = (+b.frameAt || 0) > (+a.frameAt || 0) ? b : a;
+    return { ms: { ...(b.ms || {}), ...(a.ms || {}) }, own: { ...(b.own || {}), ...(a.own || {}) }, evDone: { ...(b.evDone || {}), ...(a.evDone || {}) }, ev, opened: Math.max(+a.opened || 0, +b.opened || 0), frame: lead.frame || '', frameAt: +lead.frameAt || 0 };
   }
   function mergeGame0(a, b) {
     if (!b) return a; if (!a) return b;
