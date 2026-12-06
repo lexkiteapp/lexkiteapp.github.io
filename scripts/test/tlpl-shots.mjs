@@ -21,12 +21,12 @@ async function run(tag, base, tl, w, scheme, lang) {
   await snap('1-gioi-thieu');
   if (tag === 'after') {
     await page.click('#go').catch(() => {});
-    for (let i = 0; i < 20; i++) { // làm đúng từ A1 đến B1, sai ở B2
+    for (let i = 0; i < 24; i++) { // làm đúng từ A1 đến B1, sai ở B2
       const ok = await page.waitForSelector('.pl-wrap .option', { timeout: 5000 }).then(() => true).catch(() => false); if (!ok) break;
       if (i === 2) await snap('2-cau-hoi');
       const pick = await page.evaluate(tl => { const tag = (document.querySelector('.pl-tag') || {}).textContent || '', lv = tag.split('·').pop().trim(), q = (document.querySelector('.pl-q') || {}).textContent, it = ((self.TLPL || {})[tl] || { items: [] }).items.find(x => x.q === q); if (!it) return -1; return lv === 'B2' ? (it.a + 1) % 4 : it.a; }, tl);
       if (pick < 0) { report.missing.push(`${name('q')}: không tìm thấy câu trong gói TLPL.${tl}`); break; }
-      await page.click(`.pl-wrap .option[data-k="${pick}"]`).catch(() => {}); await page.waitForTimeout(260);
+      await page.click(`.pl-wrap .option[data-k="${pick}"]`).catch(() => {}); await page.waitForTimeout(550); // câu mới chặn bấm 250 ms (chống chạm đúp) → chờ qua mốc đó
     }
     await page.waitForSelector('.pl-result[data-lesson-done]', { timeout: 8000 }).catch(() => {});
     await snap('3-ket-qua');
