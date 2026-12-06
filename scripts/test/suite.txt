@@ -600,3 +600,5 @@ node scripts/test/first-lesson.mjs
 node scripts/test/cf-paid-deny.mjs
 node scripts/test/learn-counters.mjs
 node scripts/test/streak-tz.mjs
+node scripts/target/placement-pack.mjs --check
+node scripts/test/target-placement.mjs
