@@ -15,7 +15,7 @@ export function weekLine(w) {
 export function srcTable(f) {
   if (!f || !f.rows || !f.rows.length) return [];
   const c = (a, b) => `${a}${b > 0 ? ` (${pct(a, b)})` : ''}`;
-  const line = r => `| ${r.src} | ${r.new} | ${c(r.fa, r.new)} | ${c(r.fl, r.new)} | ${c(r.d1, r.n1)} / ${r.n1} | ${c(r.d7, r.n7)} / ${r.n7} | ${c(r.sh, r.new)} |`;
+  const line = r => `| ${r.src} | ${r.new} | ${c(r.fa, r.new)} | ${c(r.l1, r.new)} | ${c(r.d1, r.n1)} / ${r.n1} | ${c(r.d7, r.n7)} / ${r.n7} | ${c(r.sh, r.new)} |`;
   return ['', `Phễu theo nguồn – máy mới ${f.day} (D1: nhóm ${f.c1} · D7+: nhóm ${f.c7}):`, '', '| Nguồn | Máy mới | Câu đầu | Xong bài 1 | D1 | D7+ | Chia sẻ |', '|---|--:|--:|--:|--:|--:|--:|', ...f.rows.map(line), line({ ...f.total, src: '**Tổng**' })];
 }
 export function format(d) {

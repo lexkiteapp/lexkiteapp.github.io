@@ -10,9 +10,11 @@
 - Còn lại: tóm tắt hằng ngày đẩy sang kênh báo (hiện hiển thị trong Quản trị). `/api/go/*` (bio, clip không có trang video) đã trỏ `/go/<lang>/` (03/12).
 
 ## W1-1 – Phễu theo nguồn cho mọi máy mới (06/12)
-- Beacon phiên đầu (`app.js` `ax`) luôn mang `ld` = ngày địa phương (`Core.todayKey`) + `at` nếu có; cờ 1 lần/máy: `fa` câu trả lời đầu (có ôn/XP đầu) · `fl` xong bài đầu (`lk.fw` là ngày – `remind.js` firstWin) · `sh` chia sẻ đầu (`lk.shr` – `share-card.js` gửi/tải/mời). Mã đo trong khung: −14 B gz.
-- `attrStmts`: máy mới không UTM nhưng có `ld` → `vid_attr` dòng `org = 1`, nguồn = `orgSrc(referrer)`: `direct` · `store` (app native) · `site` · tên miền. Một thiết bị = một dòng (PK vid, `INSERT OR IGNORE`); cờ chỉ ghi lần đầu; `fl` kéo theo `fa`.
+- Beacon phiên (`app.js` `ax`): `ld` = ngày địa phương (`Core.todayKey`) chỉ ở phiên đầu mỗi ngày (`lk.ld`) + `at` nếu có; cờ 1 lần/máy: `fl` câu được chấm đầu (**nghĩa cũ**: có ôn/XP đầu – `refCount` thưởng giới thiệu dùng) · `l1` xong bài 1 (`lk.fw` là ngày – `remind.js` firstWin; `OFF` chỉ là demo/sandbox/webdriver) · `sh` chia sẻ đầu (`lk.shr` – `share-card.js` gửi/tải/mời). Khung app không tăng.
+- `attrStmts`: máy mới không UTM nhưng có `ld` → `vid_attr` dòng `org = 1`, nguồn = `orgSrc(referrer)`: `direct` · `store` (app native) · `site` · tên miền. Một thiết bị = một dòng (PK vid, `INSERT OR IGNORE`); cờ chỉ ghi lần đầu; `l1` kéo theo `fl`.
+- **Ngân sách ghi**: điều kiện D1/D7+/cờ nằm trong `WHERE` → chỉ ghi khi đổi. Cả vòng đời ≤ 6 lượt ghi/máy (1 INSERT + d1 + d7 + fl + l1 + sh); máy lỡ D1 không bị ghi lại mỗi phiên. 10k máy mới/ngày ≈ ≤ 30k dòng ghi/ngày trường hợp xấu nhất (thường ~2–3/máy).
 - D1/D7+ theo **ngày địa phương** (`ld`, nhận khi lệch ngày VN ≤ 1): máy UTC−5 qua nửa đêm giờ VN không bị tính D1 nhầm. Bản cũ (không `ld`) → ngày VN như trước.
-- Bảng kênh (`channelData`, `refCount`) chỉ đọc `org IS NULL` – số kênh không đổi.
-- `funnel-digest` (08:05 VN): bảng theo nguồn – máy mới hôm qua → câu đầu → xong bài 1 → D1 (nhóm hôm kia) → D7+ (nhóm 8 ngày trước) → chia sẻ; top 8 nguồn + other; trừ máy tự động. Endpoint gọi `guardBackground` (D1 ≥ 50 % → 429, CI bỏ lượt). Test: `scripts/test/funnel-source.mjs` (trùng thiết bị, múi giờ, top-N, chỉ mục).
+- Bảng kênh (`channelData`, `refCount`) chỉ đọc `org IS NULL` – số kênh và thưởng giới thiệu không đổi.
+- Lưu giữ: dòng `org` xoá sau 120 ngày (phễu theo nguồn cần 8 ngày; bảng kênh tối đa 90); dòng UTM giữ 400 ngày như cũ. ~150 B/dòng → 10k máy/ngày ≈ 180 MB ổn định.
+- `funnel-digest` (08:05 VN): bảng theo nguồn – máy mới hôm qua → câu đầu → xong bài 1 → D1 (nhóm hôm kia) → D7+ (≥ ngày 7, nhóm 8 ngày trước) → chia sẻ; top 8 nguồn + other; trừ máy tự động. Endpoint gọi `guardBackground` (D1 ≥ 50 % → 429, CI bỏ lượt). Test: `scripts/test/funnel-source.mjs` (trùng thiết bị, múi giờ, chỉ ghi khi đổi, top-N, chỉ mục).
 - Giới hạn: chỉ máy trong mẫu beacon (`hit_rate`); nhóm hôm kia có thể chưa đủ D1 với máy múi giờ Mỹ lúc 08:05 VN.

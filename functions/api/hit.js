@@ -164,7 +164,7 @@ export async function setup(db) {
     await db.prepare('ALTER TABLE sessions ADD COLUMN bot TEXT').run().catch(() => {}); // loại máy tự động (NULL = người thật)
     await db.prepare('ALTER TABLE sessions ADD COLUMN inp INTEGER').run().catch(() => {}); // INP thật (ms, web-vitals) – cùng dòng phiên, không thêm lượt ghi
     await db.prepare('ALTER TABLE sessions ADD COLUMN cls INTEGER').run().catch(() => {}); // CLS thật × 1000 (web-vitals)
-    for (const q of FUN_ALTER) await db.prepare(q).run().catch(() => {}); // vid_attr: fa/sh/ld/org – phễu theo nguồn (_funnel.js)
+    for (const q of FUN_ALTER) await db.prepare(q).run().catch(() => {}); // vid_attr: l1/sh/ld/org – phễu theo nguồn (_funnel.js)
     await migrate(db).catch(() => {});
   });
   ready = true;
@@ -241,11 +241,11 @@ export async function onRequestPost({ request, env }) {
         const n = Math.min(Math.floor(+v || 0), 200); if (n > 0 && route(k)) batch.push(env.DB.prepare('INSERT INTO pageviews_day (day, path, n) VALUES (?1, ?2, ?3) ON CONFLICT (day, path) DO UPDATE SET n = n + ?3').bind(day, k, n));
       }
       await env.DB.batch(batch);
-      if (!bot && !late && (b.at || b.fl || b.fa || b.sh || b.ld) && !(await limit('at:' + await sha('ip|' + (request.headers.get('CF-Connecting-IP') || '?')), 40, 3600))) { // phễu kênh (_funnel.js)
-        const st = attrStmts(env.DB, { vid, day, ret: b.ret, at: b.at, fl: b.fl, fa: b.fa, sh: b.sh, ld: b.ld, ref, plat: b.plat, lang: b.lang }); if (st.length) await env.DB.batch(st);
+      if (!bot && !late && (b.at || b.fl || b.l1 || b.sh || b.ld) && !(await limit('at:' + await sha('ip|' + (request.headers.get('CF-Connecting-IP') || '?')), 40, 3600))) { // phễu kênh (_funnel.js)
+        const st = attrStmts(env.DB, { vid, day, ret: b.ret, at: b.at, fl: b.fl, l1: b.l1, sh: b.sh, ld: b.ld, ref, plat: b.plat, lang: b.lang }); if (st.length) await env.DB.batch(st);
       }
       // Lưu giữ: ~1/500 lượt ghi phiên dọn số liệu quá 400 ngày (Quản trị xem tối đa 365 ngày) – chính sách riêng tư "chỉ giữ khi cần"
-      if (Math.random() < 0.002) await env.DB.batch([env.DB.prepare('DELETE FROM sessions WHERE day < ?').bind(dayOf(now - 400 * DAY)), /* theo chỉ mục sessions_day – at không có chỉ mục → quét cả bảng (docs/CAPACITY.md) */ env.DB.prepare('DELETE FROM vid_attr WHERE day < ?').bind(dayOf(now - 400 * DAY)), env.DB.prepare('DELETE FROM pageviews_day WHERE day < ?').bind(dayOf(now - 400 * DAY))]);
+      if (Math.random() < 0.002) await env.DB.batch([env.DB.prepare('DELETE FROM sessions WHERE day < ?').bind(dayOf(now - 400 * DAY)), /* theo chỉ mục sessions_day – at không có chỉ mục → quét cả bảng (docs/CAPACITY.md) */ env.DB.prepare('DELETE FROM vid_attr WHERE day < ?').bind(dayOf(now - 400 * DAY)), env.DB.prepare('DELETE FROM vid_attr WHERE org = 1 AND day < ?').bind(dayOf(now - 120 * DAY)), /* dòng org (máy không UTM, W1-1): phễu theo nguồn chỉ cần 8 ngày, giữ 120 */ env.DB.prepare('DELETE FROM pageviews_day WHERE day < ?').bind(dayOf(now - 400 * DAY))]);
     } else if (b.t === 'l') {
       // Khách từ ngoài vào trang tĩnh: sessions chỉ ghi app nên lượt Google vào blog/từ điển trước đây không để lại dấu. Không lưu URL/IP/vid; 1 dòng ghi/lượt, số dòng/ngày theo lượng khách thật.
       if (env.HIT_LAND === '0' || devOrigin(request)) return ok();

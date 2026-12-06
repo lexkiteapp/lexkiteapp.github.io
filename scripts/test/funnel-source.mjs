@@ -25,13 +25,13 @@ ok(attrStmts(db, { vid: 'zz', day: '2026-12-01', ret: 0 }).length === 0, 'bản 
 // 2) Đếm trùng thiết bị: 1 máy mở 5 phiên ngày đầu, gửi lại cờ nhiều lần → 1 máy mới, 1 câu đầu, 1 xong bài
 for (let i = 0; i < 5; i++) await beacon('dup1', T0 + i * H, 7, { ret: i ? 1 : 0 });
 await beacon('dup1', T0 + 6 * H, 7, { ret: 0 }); // ret=0 lặp (xoá cờ ret ở máy) – INSERT OR IGNORE
-await beacon('dup1', T0 + 7 * H, 7, { ret: 1, fa: 1 }); await beacon('dup1', T0 + 8 * H, 7, { ret: 1, fa: 1, fl: 1 }); await beacon('dup1', T0 + 9 * H, 7, { ret: 1, fl: 1, sh: 1 });
+await beacon('dup1', T0 + 7 * H, 7, { ret: 1, fl: 1 }); await beacon('dup1', T0 + 8 * H, 7, { ret: 1, fl: 1, l1: 1 }); await beacon('dup1', T0 + 9 * H, 7, { ret: 1, l1: 1, sh: 1 });
 const r1 = row('dup1');
-ok(r1 && r1.src === 'direct' && r1.org === 1 && r1.fa === vn(T0 + 7 * H) && r1.fl === vn(T0 + 8 * H) && r1.sh === vn(T0 + 9 * H), 'cờ chỉ ghi lần đầu: ' + JSON.stringify(r1));
+ok(r1 && r1.src === 'direct' && r1.org === 1 && r1.fl === vn(T0 + 7 * H) && r1.l1 === vn(T0 + 8 * H) && r1.sh === vn(T0 + 9 * H), 'cờ chỉ ghi lần đầu: ' + JSON.stringify(r1));
 ok(be.sql.prepare("SELECT COUNT(*) AS n FROM vid_attr WHERE vid = 'dup1'").get().n === 1, 'một thiết bị = một dòng');
-// xong bài đầu kéo theo câu đầu (cờ fa bị mất vẫn tính)
-await beacon('flonly', T0, 7, { ret: 0, ref: 'google.com' }); await beacon('flonly', T0 + H, 7, { ret: 1, fl: 1 });
-ok(row('flonly').fa === row('flonly').fl && row('flonly').src === 'google.com', 'fl phải kéo theo fa');
+// xong bài 1 (l1) kéo theo câu đầu (fl, nghĩa cũ – refCount dùng) khi cờ fl bị mất
+await beacon('flonly', T0, 7, { ret: 0, ref: 'google.com' }); await beacon('flonly', T0 + H, 7, { ret: 1, l1: 1 });
+ok(row('flonly').fl === row('flonly').l1 && row('flonly').src === 'google.com', 'l1 phải kéo theo fl');
 // UTM thắng nguồn referrer; lượt đầu thắng
 await beacon('utm1', T0, 7, { ret: 0, at: { s: 'tiktok', c: 'bio' }, ref: 'google.com' }); await beacon('utm1', T0 + H, 7, { ret: 0, at: { s: 'fb' } });
 ok(row('utm1').src === 'tiktok' && row('utm1').org === null, 'UTM: nguồn kênh, org NULL, lượt đầu thắng');
@@ -51,18 +51,25 @@ ok(vn(B0 + H) === vn(B0) && row('tzE').d1 === vn(B0 + H), 'UTC+9 qua nửa đêm
 // c) D7+: quay lại ngày địa phương thứ 7; ngày thứ 6 thì chưa
 await beacon('tzW', A0 + (24 * 6 + 2) * H, -5, { ret: 1 }); ok(row('tzW').d7 === null, 'ngày thứ 6 chưa phải D7+');
 await beacon('tzW', A0 + (24 * 7 + 2) * H, -5, { ret: 1 }); ok(row('tzW').d7 === vn(A0 + (24 * 7 + 2) * H), 'ngày thứ 7 địa phương phải là D7+');
+// e) Ghi chỉ khi đổi: máy lỡ D1 quay lại nhiều phiên → UPDATE không ghi dòng nào (changes = 0); cờ đã có → 0 lượt ghi
+const chg = async st => { let c = 0; for (const x of st) c += ((await x.run()).meta || {}).changes || 0; return c; };
+await beacon('miss', T0, 7, { ret: 0 });
+let w = 0; for (let k = 2; k <= 5; k++) w += await chg(attrStmts(db, { vid: 'miss', day: vn(T0 + k * 24 * H), ld: local(T0 + k * 24 * H, 7), ret: 1 }));
+ok(w === 0, 'lỡ D1, chưa tới D7 → 0 lượt ghi (có ' + w + ')');
+ok(await chg(attrStmts(db, { vid: 'miss', day: vn(T0 + 7 * 24 * H), ld: local(T0 + 7 * 24 * H, 7), ret: 1 })) === 1 && await chg(attrStmts(db, { vid: 'miss', day: vn(T0 + 8 * 24 * H), ld: local(T0 + 8 * 24 * H, 7), ret: 1 })) === 0, 'D7+ ghi đúng 1 lần');
+ok(await chg(attrStmts(db, { vid: 'dup1', day: vn(T0), ret: 1, fl: 1, l1: 1, sh: 1 })) === 0, 'cờ đã có → 0 lượt ghi');
 // d) ld bịa (lệch > 1 ngày) → dùng ngày VN, không ghi ld
 await run(attrStmts(db, { vid: 'fake', day: '2026-12-01', ret: 0, ld: '2030-01-01' })); ok(!row('fake'), 'ld bịa + không UTM → không ghi');
 
 // 4) Đọc theo nguồn: nhóm ngày D, D1 nhóm D−1, D7+ nhóm D−7; trừ máy tự động
 const D = '2026-12-09', c1 = '2026-12-08', c7 = '2026-12-02';
-const mk = async (vid, day, x = {}) => { await run(attrStmts(db, { vid, day, ld: day, ret: 0, ref: x.ref, at: x.at, plat: 'web' })); if (x.fl || x.fa || x.sh) await run(attrStmts(db, { vid, day, ret: 1, fa: x.fa, fl: x.fl, sh: x.sh })); if (x.back) await run(attrStmts(db, { vid, day: x.back, ld: x.back, ret: 1 })); };
-await mk('n1', D, { fa: 1 }); await mk('n2', D, { fl: 1, sh: 1 }); await mk('n3', D, { ref: 'google.com', fa: 1 }); await mk('n4', D, { at: { s: 'tiktok' } });
+const mk = async (vid, day, x = {}) => { await run(attrStmts(db, { vid, day, ld: day, ret: 0, ref: x.ref, at: x.at, plat: 'web' })); if (x.fl || x.l1 || x.sh) await run(attrStmts(db, { vid, day, ret: 1, fl: x.fl, l1: x.l1, sh: x.sh })); if (x.back) await run(attrStmts(db, { vid, day: x.back, ld: x.back, ret: 1 })); };
+await mk('n1', D, { fl: 1 }); await mk('n2', D, { l1: 1, sh: 1 }); await mk('n3', D, { ref: 'google.com', fl: 1 }); await mk('n4', D, { at: { s: 'tiktok' } });
 await mk('bot1', D); be.sql.prepare("INSERT INTO sessions (sid, vid, day, at, bot) VALUES ('sb', 'bot1', ?, 0, 'dc')").run(D);
 await mk('o1', c1, { back: D }); await mk('o2', c1); await mk('w1', c7, { back: D }); await mk('w2', c7, { ref: 'google.com', back: '2026-12-08' });
 const f = await sourceFunnel(db, D), dir = f.rows.find(r => r.src === 'direct'), g = f.rows.find(r => r.src === 'google.com');
 ok(f.total.new === 4, 'máy mới (trừ bot) phải = 4: ' + JSON.stringify(f.total));
-ok(dir.new === 2 && dir.fa === 2 && dir.fl === 1 && dir.sh === 1, 'direct sai: ' + JSON.stringify(dir));
+ok(dir.new === 2 && dir.fa === 2 && dir.l1 === 1 && dir.sh === 1, 'direct sai: ' + JSON.stringify(dir));
 ok(dir.n1 === 2 && dir.d1 === 1 && dir.n7 === 1 && dir.d7 === 1, 'direct D1/D7+ sai: ' + JSON.stringify(dir));
 ok(g.new === 1 && g.fa === 1 && g.n7 === 1 && g.d7 === 0 && f.rows.find(r => r.src === 'tiktok').new === 1, 'google/tiktok sai: ' + JSON.stringify(f.rows));
 const many = []; for (let i = 0; i < 12; i++) many.push(mk('m' + i, D, { ref: `s${i}.com` })); await Promise.all(many);
