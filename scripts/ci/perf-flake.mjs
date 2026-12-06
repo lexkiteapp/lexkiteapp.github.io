@@ -1,7 +1,7 @@
 // Báo cáo tỉ lệ chập chờn hằng tuần của các bài đo hiệu năng (16/11, điều phối): "chập chờn" = lượt chạy xanh chỉ sau khi chạy lại (run_attempt > 1) – cùng mã lúc đỏ lúc xanh.
 // Chỉ ĐỌC API. Dùng: node scripts/ci/perf-flake.mjs [--days 7] [--out perf-flake.md]   (GITHUB_TOKEN + GITHUB_REPOSITORY trong CI)
 import fs from 'node:fs';
-import { ghFetch } from '../lib/retry5xx.mjs';
+import { ghFetch } from './gh-api.mjs';
 export const WORKFLOWS = ['call-rt', 'story-stage', 'scroll-perf', 'mobile-qa', 'ux-cards'];
 
 /** Hàm thuần: runs = workflow_runs của 1 workflow trong kỳ → thống kê. Bỏ lượt đang chạy/bị huỷ/bỏ qua (không có kết luận về mã). */

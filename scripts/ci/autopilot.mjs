@@ -14,7 +14,7 @@ import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { measure } from './filler.mjs';
-import { retry5xx, yieldToGate } from '../lib/retry5xx.mjs';
+import { ghFetch, yieldToGate } from './gh-api.mjs';
 import { TAKE_MAIN } from '../pr-unconflict.mjs';
 import { mayUpdateBranch, GATE_DRIFT_DESC } from './guards.mjs';
 
@@ -108,7 +108,7 @@ export function renderIssue({ busy, queued, tallyR, stuck, ready, ts, dry, canMe
 const REPO = process.env.GITHUB_REPOSITORY || 'lexkiteapp/lexkiteapp.github.io';
 const API = 'https://api.github.com';
 async function call(token, method, p, body) {
-  const r = await retry5xx(() => fetch(p.startsWith('http') ? p : `${API}${p}`, { method, headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'lexkite-ci-autopilot', ...(body ? { 'Content-Type': 'application/json' } : {}) }, body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout(30e3) }));
+  const r = await ghFetch(p.startsWith('http') ? p : `${API}${p}`, { method, headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'lexkite-ci-autopilot', ...(body ? { 'Content-Type': 'application/json' } : {}) }, body: body ? JSON.stringify(body) : undefined, signal: AbortSignal.timeout(30e3) });
   const text = await r.text(); let j = null; try { j = text ? JSON.parse(text) : null; } catch { /* không JSON */ }
   return { status: r.status, ok: r.ok, body: j };
 }

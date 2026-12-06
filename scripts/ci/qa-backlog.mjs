@@ -4,7 +4,7 @@
 //   RUN_ID=… node scripts/ci/qa-backlog.mjs        (cần GITHUB_TOKEN)
 import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
-import { ghFetch } from '../lib/retry5xx.mjs';
+import { ghFetch } from './gh-api.mjs';
 export const FILE = 'docs/QA-BACKLOG.md';
 // workflow → [file sở hữu, lệnh tái hiện cục bộ/CI]
 export const OWNERS = {

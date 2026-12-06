@@ -4,7 +4,7 @@
 //   1) GET /rate_limit (KHÔNG tính hạn mức) → còn bao nhiêu; < 20 % → ::warning:: + mở/cập nhật issue `gh-quota`, ≥ 20 % → đóng.
 //   2) Tiêu thụ theo workflow: đọc các dòng `gh-quota <workflow>: N lượt …` (scripts/lib/retry5xx.mjs in lúc thoát tiến trình) trong log các lượt vừa chạy (≤ MAX_RUNS, mỗi lượt ~2 lệnh) → bảng top tiêu thụ vào step summary.
 import fs from 'node:fs';
-import { ghFetch } from '../lib/retry5xx.mjs';
+import { ghFetch } from './gh-api.mjs';
 import { isMain } from '../lib/is-main.mjs';
 export const WARN_PCT = 0.2, MAX_RUNS = 12, LABEL = 'gh-quota';
 /** Hàm thuần: các dòng "gh-quota <nhãn>: N lượt (trừ X hạn mức) · còn R/L = P %" trong log → [{ label, calls, used, remaining, limit }]. */
