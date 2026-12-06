@@ -35,10 +35,13 @@ if EP['template'] == 'slang' and o.layout == 'bubble': o.layout = 'corner'   # S
 TINT = _TJ['tints'][EP['template']]   # series colour: the big canvas blob carries it, so each series is recognisable from frame 0
 OPENER = EP['template'] == 'react' and bool(EP['data'].get('short')) and o.format == 'short'   # situation openers: big teacher, captions above the head, scene background
 if OPENER: o.layout = 'opener'
+ATTN = MIX.get('attn') if o.format == 'short' else None   # mix.py attention trial (img.json key)
+if ATTN and o.layout in ('', MIX.get('layout')): o.layout = 'big'   # --layout stills of the OTHER layouts stay as asked
 HG = json.load(open(f'{o.host}/geom.json')); EMBED = o.format == 'wide'
 LAYOUTS = dict(   # same cards / timing; only where the card region, captions and teacher sit (owner 29/10: varied layouts)
     corner=dict(region=[60, 324, 960, 1150], cap=[60, 1168, 960, 1282], host_h=640, host_cx=540),
     opener=dict(region=[60, 300, 960, 1145], cap=[60, 1156, 960, 1256], host_h=900, host_cx=540, head_top=1264),
+    big=dict(region=[60, 324, 960, 1150], cap=[60, 1156, 960, 1256], host_h=900, host_cx=540, head_top=1264),   # the opener's teacher size under the series chip
     side=dict(region=[60, 324, 960, 1150], cap=[510, 1196, 960, 1364], cap_rows=2, host_h=760, host_cx=260),
     bubble=dict(region=[60, 324, 960, 1396], cap=[60, 1410, 610, 1496], host_h=744, host_cx=None, bubble=[632, 1440, 1032, 1840]))
 FMT = dict(short=dict(W=1080, H=1920, chip=[60, 236], safe=[48, 232, 960, 1497], **LAYOUTS[o.layout or 'corner']),
@@ -278,6 +281,12 @@ def series_chip():   # fixed series chip (whole video, inside the platform top b
     NODES.append(dict(id='series', type='chip', text=txt, tone='chip', size=S['chip'], box=[x0, y0, x0 + w, y0 + S['chip'] + 28], **{'in': dict(t=-0.2, k='fade')}, out=dict(t=round(start('c') - 0.2, 3))))
 
 
+def hero(y, size, t_out):
+    """attention trial: one bank picture under the hook headline, from 0.5 s until the hook leaves."""
+    if ATTN:
+        x = RX0 + (RW - size) / 2; top('img', [x, y, x + size, y + size], 0.55, k='pop', out=t_out, src='hero.png', radius=40, hero=True)
+
+
 def hook_card(text_runs, t_out, extra=None):
     """hook = fully visible from frame 0 (alpha 1 by t = 0), names the payoff in <= 6 words."""
     c = Card(RY0)
@@ -302,9 +311,9 @@ def end_card():
         c.text([['Next step →', 'primary']], S['body'], t_url, align='c')
     else:
         c.add(dict(type='cta', lines=[cta['say']], size=S['body'], box=[PAD, 0, PAD + c.inner, 0], **{'in': cue(t_url)}), 118)
-        q = 220; c.add(dict(type='img', src='qr.png', radius=24, box=[PAD + (c.inner - q) / 2, 0, PAD + (c.inner + q) / 2, 0], **{'in': cue(t_url)}), q, gap=14)
+        q = 220 if OPENER else 200; c.add(dict(type='img', src='qr.png', radius=24, box=[PAD + (c.inner - q) / 2, 0, PAD + (c.inner + q) / 2, 0], **{'in': cue(t_url)}), q, gap=14)
         c.text([['lexkite.com', 'muted']], S['sub'], t_url, align='c')
-        if OPENER: c.text([['+ Follow for real-life English', 'primary']], S['sub'], t_url, align='c')
+        c.text([['+ Follow for real-life English' if OPENER else '+ Follow for more English', 'primary']], S['sub'], t_url, align='c')   # every short (qc.py follow_cta); English in L1 too
     c.place(t_in, None, 'a')
 
 
@@ -351,6 +360,7 @@ def T_verbs():
     D = EP['data']; series_chip(); t_out = start('q') - 0.2
     y = title([['VERB CHALLENGE', 'primary']], 40, RY0, None, t_out)
     y = title([['Three forms of ', 'ink'], [D['base'], 'accent']], 84, y + 4, None, t_out, hook=True)
+    hero(y + 110, 440, start('b') - 0.2)
     cy = y + 36; tw_, th_ = 560, 172; steps = [(RX0 + 10, cy + 404), (RX0 + (RW - tw_) / 2, cy + 206), (RX1 - 10 - tw_, cy + 8)]
     top('path', [RX0, cy, RX1, cy + 580], start('b'), out=t_out, pts=[[x + tw_ / 2 - RX0, yy + th_ / 2 - cy] for x, yy in steps])
     for i, (lab, wd, lid, tone, hint) in enumerate([('BASE FORM', D['base'], 'b', 'coral', 'now · always'), ('PAST SIMPLE', D['past'], 'p', 'amber', 'yesterday'),
@@ -412,7 +422,8 @@ def T_mistake():
     y = title([['Stop saying', 'ink']], 96, RY0 + 120, None, t_h, hook=True)
     hs = 96
     while hs > 72 and tw(f'“{ph}”!', hs) > RX1 - RX0: hs -= 4   # one-line hook: a wrapped hook pushed the tip card past the card region (t2a_mistake_ec31bdce, 25 px)
-    title([[f'“{ph}”!', 'coral']], hs, y, None, t_h, hook=True)
+    y2 = title([[f'“{ph}”!', 'coral']], hs, y, None, t_h, hook=True)
+    hero(y2 + 48, 360, t_h)
     CG = 14 if max(len(Card(0, w=RW - 70).wrap([[D[k], 'ink']], S['body'], width=RW - 70 - 2 * PAD - 96)) for k in ('wrong', 'right')) > 1 else 30   # two-line bubbles: tighter gap between cards
     c = Card(RY0, tone='bubble_bad', w=RW - 70, badge='cross', t_badge=start('w')); c.tail = 'l'
     tn = c.text([[D['wrong'], 'onbad']], S['body'], start('w')); b1 = c.place(start('w'), t_out, 'a')
@@ -453,6 +464,7 @@ def T_usuk():
     D = EP['data']; series_chip(); t_split = start('sh') - 0.2
     title([['US', 'primary'], [' or ', 'ink'], ['UK', 'coral'], ['?', 'ink']], 112, RY0 + 120, None, at('us', D['us']) - 0.2, hook=True)
     top('flags', [RX0 + (RW - 300) / 2, RY0 + 290, RX0 + (RW + 300) / 2, RY0 + 390], None, out=at('us', D['us']) - 0.2)
+    hero(RY0 + 420, 380, at('us', D['us']) - 0.2)
     H2 = 330; half = RW / 2
     top('split', [RX0, RY0, RX1, RY0 + H2], at('us', D['us']), out=t_split)
     for i, (cc, wd, ipa, col, lid, lab) in enumerate([('us', D['us'], D['ipa_us'], 'primary', 'us', 'US ENGLISH'), ('uk', D['uk'], D['ipa_uk'], 'coral', 'uk', 'UK ENGLISH')]):
@@ -1107,6 +1119,11 @@ if 'pose' in LEN: shutil.copy(f'{o.host}/pose.webm', f'{o.public}/host_pose.webm
 if EP['template'] == 'roots':   # the ring the lesson's words sit on (transparent PNG, Kit edge colour)
     from PIL import Image as _I, ImageDraw as _D
     _n = 520; _im = _I.new('RGBA', (_n * 2, _n * 2), (0, 0, 0, 0)); _D.Draw(_im).ellipse([6, 6, _n * 2 - 6, _n * 2 - 6], outline=TH['edge'], width=12); _im.resize((_n, _n), _I.LANCZOS).save(f'{o.public}/ring.png')
+if ATTN:   # attention trial picture: the licensed bank image on a white tile
+    from PIL import Image as _I
+    raw_ = f'{o.public}/_hero.webp'; fetch_media(json.load(open(f'{ROOT}/content/lexicon/img.json'))['items'][ATTN]['url'], raw_)
+    im_ = _I.open(raw_).convert('RGBA'); im_.thumbnail((440, 440), _I.LANCZOS); bg_ = _I.new('RGBA', (480, 480), (255, 255, 255, 255))
+    bg_.alpha_composite(im_, ((480 - im_.width) // 2, (480 - im_.height) // 2)); bg_.save(f'{o.public}/hero.png'); os.remove(raw_)
 if EP['template'] == 'guess':   # picture from content/lexicon/img.json (licensed bank image, the same one the app shows) -> pic.png
     it = json.load(open(f'{ROOT}/content/lexicon/img.json'))['items'][EP['data']['img']]; raw_ = f'{o.public}/_pic.webp'
     fetch_media(it['url'], raw_)

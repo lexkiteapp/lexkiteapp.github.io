@@ -31,14 +31,15 @@ let seed = 20261103; const rnd = () => ((seed = (Math.imul(seed, 1664525) + 1013
 const DAY = 864e5, VN = 7 * 3600e3, today = H.dayOf(NOW);
 const VIDS = Array.from({ length: 70 }, (_, i) => 'v' + String(i).padStart(3, '0') + 'aaaaaa');
 const BOSS = ['b1bossvida', 'b2bossvidb'];
-const ins = sql.prepare('INSERT INTO sessions (sid, vid, day, at, country, ref, dev, lang, plat, path, dur, pages, ret, lcp, last, last_path, bot) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)');
+const ins = sql.prepare('INSERT INTO sessions (sid, vid, day, at, country, ref, dev, lang, plat, path, dur, pages, ret, lcp, last, last_path, bot, inp, cls) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)');
 let sid = 0;
 const addSession = (at, o = {}) => {
   const vid = o.vid || pick(VIDS), dur = maybe(0.95, Math.floor(rnd() * 2400), null), pages = maybe(0.97, 1 + Math.floor(rnd() * 6), null);
   ins.run('s' + String(sid++).padStart(9, '0'), vid, H.dayOf(at), at, pick(['VN', 'VN', 'US', 'IN', 'ID', 'BR', 'XX', 'JP']), pick(['', '', 'google.com', 'facebook.com', 't.co', null, 'bing.com', 'youtube.com']),
     pick(['mobile', 'desktop', 'tablet', null]), pick(['vi', 'en', 'es', 'pt', '']), pick(['web', 'web', 'pwa', 'android', 'ios', '', null]), pick(['home', 'review', 'learn', 'dict', 'welcome', 'blog', 'say', 'call', 'me', 'video']),
     dur, pages, o.ret !== undefined ? o.ret : pick([0, 0, 1, 1, 1, null]), pick([null, null, 0, 900, 1800, 2400, 2600, 4100, 1200 + Math.floor(rnd() * 3000)]),
-    o.last || at + (dur || 0) * 1000, pick(['home', 'review', null, 'learn']), o.bot !== undefined ? o.bot : maybe(0.25, pick(['ci', 'ua', 'dc', 'ci-app', 'admin', 'bot'])));
+    o.last || at + (dur || 0) * 1000, pick(['home', 'review', null, 'learn']), o.bot !== undefined ? o.bot : maybe(0.25, pick(['ci', 'ua', 'dc', 'ci-app', 'admin', 'bot'])),
+    pick([null, null, 0, 40, 200, 210, 480, 520, 16 + Math.floor(rnd() * 900)]), pick([null, null, 0, 0, 100, 101, 250, Math.floor(rnd() * 600)])); // inp ms, cls ×1000 (web-vitals)
 };
 for (let k = 70; k >= 0; k--) {
   const d0 = Date.parse(H.dayOf(NOW - k * DAY) + 'T00:00:00Z') - VN; // 0h giờ VN
@@ -83,6 +84,15 @@ const same = async (op, extra, skip = []) => {
 };
 
 const before = {};
+// Core Web Vitals (INP/CLS người dùng thật): p75 theo ô làm tròn lên, mốc "Tốt" đúng mép ô; có dòng theo thiết bị/trang mở đầu
+{ const v = (await call(envNew, 'analytics', { days: 90 })).j.vit;
+  ok(v && v.all && v.all.inp && v.all.cls && v.all.lcp && v.all.inp.p75 % 10 === 0 && v.all.cls.p75 % 10 === 0 && v.all.lcp.p75 % 100 === 0, `vit.all có p75 LCP/INP/CLS theo ô (${JSON.stringify(v && v.all)})`);
+  ok(v.dev.length >= 3 && v.path.length >= 5 && v.pd.length >= 10 && v.pd.every(x => Array.isArray(x.k) && x.k.length === 2), 'vit có dòng theo thiết bị, trang và trang × thiết bị');
+  ok(v.all.inp.good <= v.all.inp.n && v.all.cls.good <= v.all.cls.n && v.all.n >= v.all.inp.n, 'vit: số đạt "Tốt" ≤ số mẫu');
+  const R0 = await import(new URL('../../functions/api/_rollup.js', import.meta.url)), acc = {};
+  for (const x of [{ path: 'a', dev: 'm', inp: 201 }, { path: 'a', dev: 'm', inp: 200, cls: 0 }, { path: 'a', dev: 'm', inp: 0, lcp: 0 }, { path: 'a', dev: 'm', cls: 100001 }]) R0.wvAdd(acc, x);
+  const w = R0.vitalsOf(acc).all; ok(w.n === 2 && w.inp.n === 2 && w.inp.good === 1 && w.inp.p75 === 210 && w.cls.n === 1 && w.cls.p75 === 0 && w.lcp === null, `wvAdd: 0/ngoài khoảng bị bỏ, CLS 0 hợp lệ, ô làm tròn lên (${JSON.stringify(w)})`);
+}
 for (const days of [1, 7, 30, 90, 365]) {
   const r = await same('analytics', { days }, ['hours', 'wdays']); before['analytics' + days] = r.old.reads;
   // Giờ cao điểm & thứ trong tuần: nay theo NGÀY VN của khoảng (như mọi thẻ khác) – so với SQL theo day >= from

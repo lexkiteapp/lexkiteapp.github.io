@@ -1606,6 +1606,9 @@ App.ptGx = {}; App.ptPx = {}; for (const l of 'en vi es pt fr de id th zh ja ko 
     // lk.noTrack = máy của quản trị (admin.js tự đặt khi mở trang Quản trị) → không gửi phiên (vẫn báo lỗi JS & nhận thông báo)
     let noTrack = false; try { noTrack = localStorage.getItem('lk.noTrack') === '1'; } catch (e) { /* bỏ qua */ }
     const inSample = !noTrack && (parseInt(vid.slice(0, 6), 36) % 1000) < rate * 1000;
+    // INP + CLS thật: web-vitals (Apache-2.0) tự host, chỉ máy trong mẫu nạp sau khi trang tải xong; số đi chung beacon phiên (0 request, 0 lượt ghi D1 thêm)
+    let inp, cls; const wv = () => setTimeout(() => { const s = document.createElement('script'); s.src = 'js/vendor/web-vitals.js'; s.onload = () => { const w = window.webVitals, o = { reportAllChanges: true }; cls = 0; w.onINP(m => { inp = Math.round(m.value); }, o); w.onCLS(m => { cls = Math.round(m.value * 1e3); }, o); }; document.head.appendChild(s); }, 2e3);
+    if (inSample) document.readyState === 'complete' ? wv() : addEventListener('load', wv);
     // Gửi bù: /api chết (01/11 hạn mức Workers cạn → 7,9 giờ không ghi được phiên nào) → web cùng nguồn đọc được mã lỗi: 429/5xx/mất mạng
     // → giữ phiên (theo sid, cộng dồn pv) trong lk.hitq; lần gửi thành công sau đó gửi lại với late:1 + t0 (máy chủ ghi vào ngày gốc, ≤ 36 giờ).
     // App/add-on (khác nguồn, phản hồi opaque) vẫn dùng sendBeacon như cũ.
@@ -1631,7 +1634,7 @@ App.ptGx = {}; App.ptPx = {}; for (const l of 'en vi es pt fr de id th zh ja ko 
       if (since) { dur += (Date.now() - since) / 1000; since = document.visibilityState === 'visible' ? Date.now() : 0; }
       if (!inSample || (!force && Date.now() - lastSent < 60000)) return;
       lastSent = Date.now(); const d = pv; if (!hb) pv = {};
-      (document.visibilityState === 'visible' ? sendS : send)({ t: 's', sid, vid, ret, path, cur: cur(), ref, lang: window.I18N ? I18N.lang() : '', dev, plat, dur: Math.round(dur), pages, lcp, pv: Object.keys(d).length ? d : undefined, hb, t0, ...ax() });
+      (document.visibilityState === 'visible' ? sendS : send)({ t: 's', sid, vid, ret, path, cur: cur(), ref, lang: window.I18N ? I18N.lang() : '', dev, plat, dur: Math.round(dur), pages, lcp, inp, cls, pv: Object.keys(d).length ? d : undefined, hb, t0, ...ax() });
     };
     addEventListener('hashchange', () => { pages++; const r = cur(); if (r in pv || Object.keys(pv).length < 20) pv[r] = (pv[r] || 0) + 1; });
     // "Đang online": 15 giây rồi nhịp 3 phút khi tab hiển thị VÀ có thao tác 3 phút qua (tab để đó → không gửi; dur vẫn đủ lúc rời – docs/FREE-AT-SCALE.md §4)

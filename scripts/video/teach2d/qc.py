@@ -119,6 +119,27 @@ if T['template'] in ('rule', 'band', 'progress') and T['format'] == 'short':
     for i in range(int(T['total'] * 10)):
         k = len([n for n in T['nodes'] if n['type'] in ROWS and n['id'] != 'series' and alpha(n, i / 10) > 0.3]); mx = max(mx, k)
     gate('platform_zones', not zp and mx <= 6, 3, outside=zp[:6], max_rows=mx, zones=dict(top=0.12, bottom=0.22, right=0.14, max_rows=6))
+# every social short ends on the follow line + the QR, both fully on screen at the last moment
+if T['format'] == 'short':
+    end = lambda n: alpha(n, T['total'] - 0.1) >= 0.99
+    fl_ = [n['id'] for n in T['nodes'] if n['type'] == 'text' and ''.join(r[0] for r in n['runs']).startswith('+ Follow') and end(n)]
+    qr_ = [n['id'] for n in T['nodes'] if n['type'] == 'img' and n.get('src') == 'qr.png' and end(n)]
+    gate('follow_cta', fl_ and qr_, 2, follow=fl_, qr=qr_)
+# attention trial (mix.py ATTN): picture fully on screen at 1 s and the opening nod in the rig plan
+if T['format'] == 'short' and (T.get('mix') or {}).get('attn'):
+    hero_ = [n['id'] for n in T['nodes'] if n.get('hero') and alpha(n, 1.0) >= 0.99]
+    fp = (T.get('rig') or {}).get('frames', '')
+    nod = os.path.exists(fp) and any(e.get('kind') == 'gesture' and e.get('name') == 'nod' and e.get('t') == 0 for e in json.load(open(fp)).get('events', []))
+    gate('open_motion', hero_ and (nod or not os.path.exists(fp)), 2, hero_at_1s=hero_, nod_t0=bool(nod))
+# info only (no threshold yet, not scored): tallest run between the card region and the captions with nothing on it, % of the frame height, averaged over the video
+if T['format'] == 'short' and T['cap_box']:
+    gaps = []
+    for i in range(int(T['total'] * 4)):
+        iv = sorted((n['box'][1], n['box'][3]) for n in T['nodes'] if alpha(n, i / 4) > 0.3 and n['type'] not in ('confetti', 'backdrop') and n['box'])
+        y, g = SAFE[1], 0
+        for a_, b_ in iv: g = max(g, min(a_, T['cap_box'][1]) - y); y = max(y, b_)
+        gaps.append(max(g, T['cap_box'][1] - y))
+    print(f"INFO mid_gap_pct mean {round(100 * sum(gaps) / len(gaps) / 1920, 1)} max {round(100 * max(gaps) / 1920, 1)}")
 # contrast on the real fill (card tone / chip / pill / caption plate), both themes are separate renders
 def rgb(c, over=None):
     if c.startswith('#'): return c

@@ -678,5 +678,45 @@
  "negation-ani": {
   "t": "N이 / 가 아니에요 – ist nicht",
   "x": "Die Verneinung von 이에요 / 예요. Das Nomen bekommt 이 nach Konsonant, 가 nach Vokal, dann 아니에요: \"저는 학생이 아니에요.\" (Ich bin kein Student.) \"이건 제 가방이 아니에요.\" (Das ist nicht meine Tasche.) \"저 사람은 의사가 아니에요.\" (Die Person dort ist kein Arzt.) Zum Korrigieren 아니라: \"커피가 아니라 차예요.\" (Kein Kaffee, sondern Tee.) Nie 안 이에요. Schreibweise 아니에요, nicht 아니예요."
+ },
+ "not-only-eul-ppundeoreo": {
+  "t": "-(으)ㄹ뿐더러 – nicht nur … sondern auch",
+  "x": "Nach Endkonsonant steht 을뿐더러, nach Vokal ㄹ뿐더러; ㄹ-Stämme nehmen nur 뿐더러. Man schreibt es zusammen. Eine zweite Tatsache gleicher Richtung kommt hinzu, oft mit 도: \"이 식당은 음식이 맛있을뿐더러 값도 싸요.\" (Das Essen ist lecker und auch billig.) \"그는 영어를 잘할뿐더러 중국어도 잘해요.\" (Er kann gut Englisch und auch Chinesisch.) Beide Aussagen sind positiv oder negativ; der zweite Satz ist meist kein Befehl."
+ },
+ "far-from-gineun-keonyeong": {
+  "t": "은/는커녕 · -기는커녕 – weit davon entfernt; geschweige denn",
+  "x": "Nach Nomen 은커녕 / 는커녕, nach Verben 기는커녕. Das Erste war die höhere Erwartung, und nicht einmal Kleineres geschah: \"바빠서 여행은커녕 산책도 못 해요.\" (Nicht einmal spazieren, geschweige denn reisen.) \"도와주기는커녕 방해만 했어요.\" (Statt zu helfen, störte er nur.) Der zweite Teil ist meist verneint oder das Gegenteil, oft mit 도, 조차 oder 오히려."
+ },
+ "even-though-eul-jieonjeong": {
+  "t": "-(으)ㄹ지언정 – selbst wenn; lieber … als",
+  "x": "Nach Endkonsonant 을지언정, nach Vokal oder ㄹ ㄹ지언정. Der erste Teil räumt eine Härte ein, um eine feste Haltung zu betonen: \"실패할지언정 포기하지는 않겠습니다.\" (Ich mag scheitern, aber ich gebe nicht auf.) \"몸은 멀리 있을지언정 마음은 늘 함께예요.\" (Wir mögen fern sein, im Herzen sind wir zusammen.) Klingt literarisch und entschlossen, oft mit 차라리 'lieber'."
+ },
+ "while-also-neun-hanpyeon": {
+  "t": "-는 한편 – während zugleich; andererseits",
+  "x": "Verben nehmen 는 한편, Adjektive (으)ㄴ 한편. Zwei parallele Handlungen oder zwei Seiten einer Sache: \"그는 회사에 다니는 한편 대학원에서 공부도 해요.\" (Er arbeitet und studiert nebenbei im Aufbaustudium.) \"정부는 물가를 안정시키는 한편 일자리도 늘리겠다고 밝혔어요.\" (Die Regierung will die Preise stabilisieren und zugleich Stellen schaffen.) Häufig in Nachrichten; umgangssprachlich sagt man eher 으면서."
+ },
+ "in-step-eume-ttara": {
+  "t": "-(으)ㅁ에 따라 – in dem Maße wie",
+  "x": "Das Verb wird mit ㅁ / 음 nominalisiert (ㄹ-Stämme: ㄻ), dann folgt 에 따라. Eine Veränderung geht mit einer anderen einher: \"기술이 발달함에 따라 생활이 편리해졌어요.\" (Mit der Technik wurde das Leben bequemer.) \"나이가 듦에 따라 취미도 달라져요.\" (Mit dem Alter ändern sich auch Hobbys.) Eher schriftlich. Nach einem Nomen heißt 에 따라 'je nach' oder 'gemäß', wie in 계획에 따라."
+ },
+ "now-that-neun-isang": {
+  "t": "-(으)ㄴ/는 이상 – da nun einmal",
+  "x": "Verben: 는 이상 für Gegenwart, (으)ㄴ 이상 für Abgeschlossenes; Nomen: 인 이상. Aus einer feststehenden Tatsache folgt eine Pflicht oder klare Schlussfolgerung: \"약속한 이상 꼭 지켜야지요.\" (Da du es versprochen hast, halte es.) \"학생인 이상 공부를 게을리하면 안 돼요.\" (Als Schüler darf man das Lernen nicht vernachlässigen.) Es folgt oft 어야 하다, 으면 안 되다 oder 겠."
+ },
+ "bound-to-gi-maryeon": {
+  "t": "-기 마련이다 – zwangsläufig; es ist nun mal so",
+  "x": "기 마련이다 wird an den Verb- oder Adjektivstamm gehängt. Es sagt, was jedem natürlicherweise geschieht, eine allgemeine Wahrheit: \"누구나 실수하기 마련이에요.\" (Jeder macht Fehler.) \"겨울이 가면 봄이 오기 마련이다.\" (Nach dem Winter kommt der Frühling.) 게 마련이다 bedeutet dasselbe. Nicht für ein einzelnes vergangenes Ereignis oder einen eigenen Plan."
+ },
+ "so-much-that-eun-nameoji": {
+  "t": "-(으)ㄴ 나머지 – so sehr, dass",
+  "x": "(으)ㄴ 나머지 steht nach Verb oder Adjektiv. Ein übermäßiges Gefühl oder Tun führt zu einem ungewöhnlichen, oft unerwünschten Ergebnis: \"너무 긴장한 나머지 제 이름을 잊어버렸어요.\" (Vor Nervosität vergaß ich meinen Namen.) \"너무 기쁜 나머지 눈물이 났어요.\" (Vor Freude kamen mir die Tränen.) Oft mit 너무. Die Folge ist kein Befehl, Vorschlag oder Zukunftsplan."
+ },
+ "plausible-eul-beophada": {
+  "t": "-(으)ㄹ 법하다 – gut möglich; eigentlich zu erwarten",
+  "x": "Nach Endkonsonant 을 법하다, nach Vokal ㄹ 법하다. Etwas wird als plausibel oder naheliegend beurteilt: \"그 이야기는 사실일 법해요.\" (Die Geschichte könnte durchaus stimmen.) \"화를 낼 법한데 그는 웃기만 했어요.\" (Ärger wäre zu erwarten, doch er lächelte nur.) Die Gegensatzform 법한데 ist sehr häufig. Nicht mit 는 법이다 verwechseln, das eine Regel nennt."
+ },
+ "formal-reason-eumeuro": {
+  "t": "-(으)므로 – weil; da (förmlich)",
+  "x": "Nach Endkonsonant 으므로, nach Vokal oder ㄹ 므로. Es nennt eine klare, förmliche Begründung in Aushängen, Regeln und Berichten: \"비가 많이 오므로 야외 행사를 취소합니다.\" (Wegen Regens entfällt die Veranstaltung im Freien.) \"위험하므로 들어가지 마십시오.\" (Gefahr, nicht betreten.) Die Vergangenheit 었으므로 ist möglich. Im Alltag klingen 아서 / 어서 oder 니까 natürlicher."
  }
 }

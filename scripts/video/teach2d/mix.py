@@ -35,6 +35,11 @@ GROUPS = dict(background=(('layout', 'canvas'), 6), gestures=(('g_line', 'g_prai
 KEYS = list(AX) + ['g_line', 'g_praise']
 
 
+# attention trial (owner 6/12, 3 clips): big teacher (build.py LAYOUTS.big), a head nod from frame 0 (rig_plan.mjs) and ONE bank picture
+# (content/lexicon/img.json key = the value) within 1 s. Added after the plan so every other piece of every clip stays as it was.
+ATTN = {'t2_usuk_elevator': 'elevator#n', 't2_verbs_break': 'break#v', 't2_mistake_discuss': 'discuss#v'}
+
+
 def rig_gestures():   # web/js/teacher-rig.js GESTURES (pose + alt), the single source the renderer uses
     src = open(f'{ROOT}/web/js/teacher-rig.js', encoding='utf8').read(); out = {}
     import re
@@ -85,6 +90,8 @@ def plan():
                 if ok(c, hist): best = (0, c); break
         assert best, ('no candidate passes the anti-repeat rule', eid)
         c = best[1]; c['seed'] = hashlib.sha256(eid.encode()).hexdigest()[:12]; hist.append(c); out[eid] = c
+    for eid, img in ATTN.items():
+        if eid in out: out[eid] = dict(out[eid], attn=img)
     return out
 
 
