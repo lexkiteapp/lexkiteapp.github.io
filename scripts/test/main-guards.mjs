@@ -51,7 +51,7 @@ ok(recheckVerdict(st('success'), 0) === 'clear' && recheckVerdict(st('success'),
 ok(recheckVerdict(st('pending'), 1) === 'wait' && recheckVerdict(st('failure'), 1) === 'fail' && recheckVerdict({ state: 'success', description: 'không có main' }, 0) === 'stale', 'pending → chờ; đỏ → chặn; thiếu main@ → đo lại');
 // A1 (06/12): commit bot (sổ sao lưu, CODEMAP, reports…) không làm kết quả merge-recheck hết hạn; commit người vẫn tính đủ, TOLERANCE giữ nguyên
 ok(TOLERANCE === 5, 'TOLERANCE không đổi');
-ok(['infra/backups/code-mirror.json', 'docs/CODEMAP.md', 'docs/codemap.json', 'reports/x.md', 'scripts/test/cpack-floor.json'].every(isBotFile) && !['docs/INDEX.md', 'web/js/app.js', 'infra/resources.json', 'docs/CODEMAP.md.bak'].some(isBotFile), 'danh sách tệp bot đúng, không nuốt tệp thật');
+ok(['infra/backups/code-mirror.json', 'docs/CODEMAP.md', 'docs/codemap.json', 'reports/x.md'].every(isBotFile) && !['scripts/test/cpack-floor.json', 'docs/INDEX.md', 'web/js/app.js', 'infra/resources.json', 'docs/CODEMAP.md.bak'].some(isBotFile), 'danh sách tệp bot đúng, không nuốt tệp thật');
 ok(meaningful(['docs/CODEMAP.md', 'docs/codemap.json']) === false && meaningful(['docs/CODEMAP.md', 'web/js/app.js']) === true && meaningful([]) === true && meaningful(null) === true, 'commit chỉ đụng tệp bot → bỏ; lẫn tệp thật/không rõ → tính');
 {
   const shas = n => Array.from({ length: n }, (_, i) => ({ sha: 'c' + i })), calls = [];
@@ -59,8 +59,10 @@ ok(meaningful(['docs/CODEMAP.md', 'docs/codemap.json']) === false && meaningful(
   const getFiles = map => async sha => { calls.push(sha); return map[sha]; };
   ok(await meaningfulAhead(null, getFiles({})) === null && await meaningfulAhead({}, getFiles({})) === null, 'không biết → null');
   ok(await meaningfulAhead(mk(TOLERANCE), getFiles({})) === TOLERANCE && calls.length === 0, '≤ dung sai: khỏi lọc, không gọi API');
-  ok(await meaningfulAhead(mk(41), getFiles({})) === 41 && calls.length === 0, 'quá nhiều: trả nguyên (đằng nào cũng đo lại)');
+  ok(await meaningfulAhead(mk(41), getFiles({})) === null && calls.length === 0, 'quá 40 commit: null = đo lại, không gọi API');
+  ok(await meaningfulAhead({ ahead_by: 12, commits: shas(10) }, getFiles({})) === null && calls.length === 0, 'compare cắt bớt commit → null = đo lại');
   ok(await meaningfulAhead(mk(10, 0, { files: [{ filename: 'docs/CODEMAP.md' }, { filename: 'infra/backups/code-mirror.json' }] }), getFiles({})) === 0 && calls.length === 0, 'toàn bộ diff là tệp bot → 0, chỉ 1 lệnh compare');
+  ok(await meaningfulAhead(mk(10, 0, { files: [{ filename: 'scripts/test/cpack-floor.json' }] }), getFiles({})) !== 0, 'main chỉ đổi cpack-floor.json (size-budget đọc làm trần) → vẫn tính, không bỏ qua');
   const map = {}; for (let i = 0; i < 10; i++) map['c' + i] = i < 7 ? ['infra/backups/code-mirror.json'] : ['web/js/app.js'];
   ok(await meaningfulAhead(mk(10, 0, { files: [{ filename: 'web/js/app.js' }] }), getFiles(map)) === 3, '10 commit, 7 bot → chỉ 3 commit người');
   ok(await meaningfulAhead(mk(6, 0, { files: [{ filename: 'web/js/app.js' }] }), async () => { throw new Error('x'); }) === 6, 'lỗi đọc tệp → tính là có ý nghĩa (an toàn)');
