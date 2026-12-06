@@ -29,6 +29,7 @@
 - [ielts-format-coverage-2311.md](research/ielts-format-coverage-2311.md) — Độ phủ định dạng IELTS (Reading/Listening/Writing) so với format công khai, số đề/câu và khoảng trống; đọc khi: bổ sung dạng câu/đề IELTS
 - [ai-speaking-first.md](specs/ai-speaking-first.md) — Spec-lite 05/11: đưa Nói với AI (Call/Roleplay) lên 1 chạm, phản hồi mỗi lượt (sửa câu · vì sao · câu tự nhiên · phát âm), cổng độ trễ/độ đúng, 9 việc PR; đọc khi sửa lối vào hoặc chấm nói
 - [play-and-speak.md](specs/play-and-speak.md) — Spec-lite (chờ chủ duyệt) vừa học vừa chơi + luyện nói theo tình huống: kiểm kê, so app top, 9 tính năng, P0–P2, kế hoạch 40 tình huống × 12 mẫu câu, $0; đọc khi: làm luyện nói/mini-game nói/nhập vai
+- [session-5min.md](specs/session-5min.md) — Spec phiên ngày ≤15 bước trên LessonEngine cho cả #/day/go và #/lesson/go, màn kết + ngày mai, chuỗi/XP/nhắc, công thức D1/D7; đọc khi: làm D1–D3 của beat-duolingo-plan
 
 ## Lưu trữ (docs/archive/ – nguyên văn, chỉ để tra cứu)
 - [PLAYBOOK.md](archive/PLAYBOOK.md) — Sổ tay vận hành cũ (15/10): kiến trúc 0 đồng, thứ tự ship, pipeline GitHub Actions, nội dung/bản quyền, giọng đọc. METHODS.md thắng khi lệch; đọc khi: tra quy trình cũ
