@@ -29,6 +29,30 @@ Màn hình: mọi route chỉ-tiếng-Anh (`lesson|grammar|listen|read|write|pat
 
 Ảnh (trước): `es-daily-path.jpg` (lộ trình ngày) · `es-day1-words.jpg` (từ mới: danh sách đọc) · `es-grammar-mcq.jpg` (ngữ pháp: vào thẳng trắc nghiệm, mẹo 1 dòng sau khi trả lời) · `es-pronunciation.jpg` · `ja-coming-soon.jpg`. Tiếng Anh để so: `en-grammar-hub.jpg`, `en-grammar-lesson.jpg`.
 
+## 1b. Đo lại 06/12/2026 (es · fr · pt so với EN, chuẩn thi thật)
+
+Nguồn số: `node scripts/content-score.mjs` (trục `parity:<tl>`) + đếm `content/target/<tl>/`, `content/exams/<tl>/`. Chuẩn thi chỉ để định dạng và độ khó; **không chép đề** (đề tự soạn từ Tatoeba CC-BY / viết mới, `content/exams/<tl>/CREDITS.md`).
+
+| Mảng (chuẩn EN / chuẩn trục) | EN | es | fr | pt | Thiếu lớn nhất |
+|---|---|---|---|---|---|
+| Từ qua cổng (C1 = 5.000) | 10.683 | 3.068 | 3.063 | 4.569 | es, fr thiếu ~1.950 |
+| Điểm ngữ pháp A1–C2 (230) | 300 | 230 | 233 | **170** | pt thiếu C1/C2 (60) |
+| Bài tập ngữ pháp (10/điểm = 2.300) | 3.258 | **942** (4,1/điểm) | **699** (3,0) | **510** (3,0) | es −1.358, fr −1.601, pt −1.790 |
+| Giải thích sâu ≥ 400 ký tự (230) | 112 bài 9 bước | 0 | 0 | 0 | cả ba 0/230 |
+| Câu ví dụ dịch 15 ngôn ngữ (5.000) | có | 0 | 0 | 0 | cả ba 0/5.000 |
+| Truyện có câu hỏi (30) | 36 | 0 | 0 | 0 | cả ba 0/30 |
+| Cuộc gọi AI (48) | 60 | 29 | 51 | 29 | es, pt −19 (C2 chưa có) |
+| Chủ đề phát âm (12) | – | 8 | 12 | 8 | es, pt −4 |
+| Đề thi (DELE·SIELE / DELF·DALF / Celpe-Bras) | ~7.000 câu, 5 cấp Cambridge | 192 | 192 | 192 | 12 đề/ngôn ngữ; chuẩn thật ≥ 6 đề/cấp × 4 kỹ năng |
+| Nghe · Đọc · Viết · Nói | 80 bộ nghe · 728 bài đọc · 418 bài viết · nói | chỉ điền từ + nghe 6 | như es | như es | chưa có bài đọc, bài viết có chấm, bài nói |
+| Lộ trình ngày | 398 ngày | 230 | 233 | 170 (mở bằng cờ `pt_course`, tắt) | pt chưa live |
+| Khung can-do `lo` mỗi điểm + LKF/inventory theo `tl` (lkf-check xanh) | có | chưa đủ | chưa đủ | chưa đủ | đo bằng lkf-check; chuẩn giáo trình mới 6/12 |
+| Bài ngữ pháp đủ 6 phần (giải thích ≥400 ký tự · công thức · ≥2 lỗi hay gặp · ≥2 ví dụ · "vì sao sai" từng phương án nhiễu · ≥8 bài, 7 dạng) | 9 bước, 7 dạng | 1 đoạn, 2–3 dạng | như es | như es | 0/230 mỗi ngôn ngữ; thêm tiêu chí vào `learnability.mjs` trục `parity:<tl>` |
+| Mở bài bằng mục tiêu can-do + bài sản sinh tự đánh giá + bài ôn cuối có ngưỡng đạt/chưa đạt ghi vào SRS | có | chưa | chưa | chưa | cần P5/P6 |
+| Điểm trục `parity` | – | 41,9 | 46,4 | 40,0 | |
+
+Thứ tự lấp (tác động ÷ công, mỗi lô một PR, nối liên tục): ⓪ chuẩn giáo trình mới (6/12): `lo` + LKF + inventory theo `tl`, rồi bài đủ 6 phần/≥8 dạng + tiêu chí `learnability.mjs` (làm cùng ③, nền cho mọi lô sau; không chép EVP/EGP/Goethe/DELE, không ship dữ liệu SA/NC) ① bài tập ngữ pháp 3→10/điểm (es A2→C2, rồi fr, pt; mỗi lô ~250–300 câu, 3 Sonnet viết + 2 Opus giải mù, LanguageTool CI) ② pt C1/C2 điểm ngữ pháp ③ giải thích sâu 230 điểm/ngôn ngữ ④ từ C1 (+1.950) ⑤ câu ví dụ dịch ⑥ truyện ⑦ đề thi 2→6 đề/cấp + bài đọc/viết/nói ⑧ cuộc gọi C2, phát âm. UI/UX đổi → ảnh trước/sau xin duyệt trước.
+
 ## 2. Học ý tưởng từ Duolingo (nguồn công khai, không chép nội dung, hình hay thương hiệu)
 
 Ý tưởng lấy từ: blog.duolingo.com (cách ôn bài, ngữ pháp, Tips/Guidebook, Practice Hub, Birdbrain, cập nhật khóa tiếng Hàn và chữ Nhật) và thư cổ đông 2025–2026.
@@ -78,3 +102,32 @@ Thành phần chưa làm (giải thích sâu, câu dịch, truyện) được đ
 - [x] P1: thẻ ghi nhớ + xếp câu trong `web/js/espr.js`, dùng `word-arrange.js` (PR này)
 - [x] P2 (phần 1): nút "Luyện tập" ở bước từ mới của ngày es/fr/pt → bài trắc nghiệm trong khung bài học (`espr.js` wordItems: chọn nghĩa + điền từ vào câu ví dụ), xong → đánh dấu bước + vào Ôn tập. Còn: ghép cặp, nghe rồi gõ
 - [ ] P3 … P9
+
+## 6. de / zh / fi so với EN và với es/fr (06/12/2026, theo yêu cầu chủ dự án: ngang EN, chuẩn Cambridge-like, sánh Duolingo)
+
+Cờ khoá `de_*`/`zh_*`/`fi_*` TẮT (`ready:false`); chỉ bật khi đạt chuẩn ở bảng này (Spec: `german-course.md`, `chinese-course.md`, `finnish-course.md`). Chuẩn ghi trong `content-score.mjs` (TSTD cổng mở, PSTD ngang EN). Số đếm từ repo, trên main.
+
+| | EN | es (mốc so) | de | zh | fi |
+|---|---|---|---|---|---|
+| Từ qua cổng (đích 3.000 → 5.000) | 10.683 | 3.068 | 333 (30 + 303; đang chạy lô, ~66–86/lô) | 30 | 30 |
+| Điểm ngữ pháp A1–C2 (đích 230) | 300 | 230 | 0 | 0 | 0 |
+| Giải thích sâu · bài tập (10/điểm) | 9 bước · ~11 | 143 ký tự · 3 | 0 · 0 | 0 · 0 | 0 · 0 |
+| Câu ví dụ dịch 15 ngôn ngữ | có | ✗ | ✗ | ✗ | ✗ |
+| Can-do · pron · xếp lớp | đủ | đủ (xếp lớp chưa có màn) | 0 · 0 · 0 | 0 · 0 · 0 | 0 · 0 · 0 |
+| Cuộc gọi AI (đích 48) | 60 + 60 + 40 | 29 | 0 | 0 | 0 |
+| Lộ trình ngày / `path-ui` | 398 ngày | 230 ngày | ✗ | ✗ | ✗ |
+| Truyện · nghe · đọc · viết | 36 · 80 · 728 · 418 | 0 | 0 | 0 | 0 |
+| Đề (đúng khung kỳ thi, tự soạn, không chép đề thật) | ~7.000 câu | 192 (DELE) | 0 (Goethe A1–B2: Lesen/Hören/Schreiben/Sprechen) | 0 (HSK 1–4/5) | 0 (YKI: luetun/kuullun/kirjoittaminen/puhuminen) |
+| Giọng đọc | Kokoro | Kokoro | Piper thorsten, đạt 20/20 | Piper chaowen (CC0), chưa thử | Piper harri (CC0), chưa thử |
+| Riêng ngôn ngữ | – | – | danh từ viết hoa, giống, cách | chữ Hán + pinyin + thanh, bộ đếm | 15 cách, biến cách, hài hoà nguyên âm (không giống) |
+
+### Thứ tự lấp (tác động lớn nhất trước, mỗi lô 1 PR, nối liên tục)
+1. **Kho từ de ≥ 3.000** (đang chạy `target-content` tl=de) rồi **zh/fi** cùng đường (HSK 1–5 từ `complete-hsk-vocabulary` MIT; fi từ thứ hạng tần suất). Mọi thứ khác dựa vào kho từ.
+2. **Khung + giáo trình (trước khi viết bài)**: LKF + `grammar-inventory` theo `tl` ở `content/target/<tl>/`, mỗi điểm có `lo` (mục tiêu học), `lkf-check` xanh. Không chép Goethe Wortliste/Profile Deutsch (bản quyền); không ship dữ liệu SA/NC. zh: thêm cột HSK 3.0 từ `complete-hsk-vocabulary` (MIT) để gác cấp.
+3. **Ngữ pháp W2**: bài đủ 6 phần: giải thích ≥ 400 ký tự, công thức, ≥ 2 lỗi hay gặp, ≥ 2 ví dụ, "vì sao sai" cho từng lựa chọn nhiễu, ≥ 8 bài đa dạng/điểm; thêm tiêu chí `parity:<tl>` vào `learnability.mjs`. Mục tiêu can-do đầu bài, bài sản sinh tự đánh giá, bài ôn cuối có ngưỡng ghi vào SRS. Bài tập 10/điểm, `gx` 15 ngôn ngữ (Sonnet viết, một phiên khác soát độc lập, cổng QA).
+4. **Can-do + phát âm + xếp lớp (W3)**: dùng lại `#/placement` và `espr.js` (P1–P3 cho de/zh/fi), chữ Hán/pinyin cho zh theo mẫu tab chữ ja/ko.
+5. **Cuộc gọi + lộ trình ngày (W4)**: ≥ 48 cuộc gọi, `path-ui` theo cấp CEFR/HSK/YKI.
+6. **Đề kiểu Goethe/HSK/YKI đủ 4 kỹ năng (W5)**, tự soạn theo khung công khai; truyện, bài đọc/nghe, câu ví dụ có dịch (P7, P8).
+7. Mở cờ (W7) chỉ khi: từ ≥ 3.000 qua cổng, ngữ pháp ≥ 165 điểm A1–B2, drills, Can-do, ≥ 24 cuộc gọi, giọng đạt, `parity:<tl>` không thấp hơn sàn, chủ duyệt ảnh UI.
+
+Luật: nguồn mở/giấy phép đúng; không chép đề bản quyền; không nới cổng; UI đổi → ảnh trước/sau gửi chủ duyệt.
