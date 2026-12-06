@@ -521,7 +521,7 @@
     const r = L.sess.answer(ok); if (r && r.requeued) L.reQ = (L.reQ || 0) + 1;
     document.querySelectorAll('#lsnBody button, #lsnIn').forEach(x => { x.disabled = true; }); // đã chấm: khóa đáp án (luật QA)
     bar(it);
-    react(ok, r.combo); try { Sfx.verdict(ok, it.type === 'match' ? '' : it.answer); } catch (e) { /* bỏ qua */ } // aria-live đúng/sai + đáp án
+    react(ok, r.combo);
     feedback(it, ok, heard);
   }
 

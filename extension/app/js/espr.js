@@ -36,14 +36,17 @@
       return ['m', '', x.w, x.g, rnd([x.g].concat(oth.map(y => y.g))), x.w];
     }).filter(Boolean));
   }
-  // Chọn N câu của cấp: xen điền từ (g), xếp câu (b) và chia động từ (c), mỗi điểm ngữ pháp tối đa 2 câu
+  // Chọn N câu của cấp: xen điền từ (g), xếp câu (b) và chia động từ (c), mỗi điểm ngữ pháp tối đa 2 câu.
+  // Thích ứng giữa các ngày (LEARN-UX-GAP #7, SkillAcc theo ngôn ngữ đích; tắt: localStorage vb.noSkillAcc=1 → 'ok' = như cũ):
+  // gõ yếu ('ease') → chia động từ mỗi 4 câu + chỉ 1 câu xếp; gõ + chọn đều vững ('push') → chia động từ mỗi 2 câu.
   function pick(lv, only) {
+    const adv = window.SkillAcc ? SkillAcc.advice(TL) : 'ok', cp = adv === 'ease' ? 4 : adv === 'push' ? 2 : 3;
     const all = X().dr[lv].filter(i => !only || i[1] === only), rnd = a => a.map(v => [Math.random(), v]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
     const g = rnd(all.filter(i => i[0] === 'g')), c = rnd(all.filter(i => i[0] === 'c')), per = {}, out = [];
     for (let k = 0; out.length < Math.min(N, all.length) && (g.length || c.length); k++) {
-      const it = (k % 3 === 2 && c.length ? c : g.length ? g : c).shift(); if (!it) continue;
+      const it = (k % cp === cp - 1 && c.length ? c : g.length ? g : c).shift(); if (!it) continue;
       if ((per[it[1]] = (per[it[1]] || 0) + 1) > (only ? 99 : 2)) continue;
-      out.push(it[0] === 'g' ? (out.length % 3 === 1 && canBuild(it) ? asBuild(it, rnd) : it.map((v, j) => (j === 4 ? rnd(v) : v))) : it); // dữ liệu lưu đáp án đúng đứng đầu → trộn phương án mỗi lượt; câu thứ 2, 5, 8 → xếp câu
+      out.push(it[0] === 'g' ? (out.length % 3 === 1 && adv !== 'ease' && canBuild(it) ? asBuild(it, rnd) : it.map((v, j) => (j === 4 ? rnd(v) : v))) : it); // dữ liệu lưu đáp án đúng đứng đầu → trộn phương án mỗi lượt; câu thứ 2, 5, 8 → xếp câu
     }
     if (!out.some(i => i[0] === 'b')) { // các lượt 2, 5, 8 rơi đúng câu không xếp được → đổi một câu điền từ để phiên luôn có xếp câu
       const alt = all.find(canBuild), at = out.findIndex(i => i[0] === 'g' && canBuild(i)), k = at >= 0 ? at : out.findIndex(i => i[0] === 'g' && alt && i[1] === alt[1]), j = k >= 0 ? k : out.findIndex(i => i[0] === 'g');
@@ -133,19 +136,6 @@
       n.onclick = () => { if (locked && locked()) return; onPick(o); const nb = body.children[i]; if (nb) nb.focus({ preventScroll: true }); };
       body.appendChild(n);
     });
-    kbBody = body; kbPick = pick; if (!kbOn) { kbOn = 1; document.addEventListener('keydown', kb); }
-  }
-  // ⌨️ Bàn phím như bài tiếng Anh (lesson/ui.js keyH): 1–9 chọn phương án · Enter = Kiểm tra (kể cả khi đang đứng trên phương án vừa chọn) · Enter ở tấm phản hồi = Tiếp tục.
-  // Một bộ nghe cho cả bài ngày, phát âm, đề thi (cùng opts); câu khác vẽ #lsnBody mới → kbBody rời DOM → bộ nghe không làm gì.
-  let kbBody = null, kbPick, kbOn = 0;
-  function kb(e) {
-    const tg = e.target.closest ? e.target : document.body;
-    if (!kbBody || !kbBody.isConnected || e.defaultPrevented || e.isComposing || e.ctrlKey || e.metaKey || e.altKey || tg.closest('input,textarea,select')) return;
-    const chk = $('#lsnCheck'), nx = $('#lsnFoot:not([hidden]) #lsnNext');
-    if (/^[1-9]$/.test(e.key) && !nx) { const o = kbBody.querySelectorAll('[data-o]')[e.key - 1]; if (o && !o.disabled) { e.preventDefault(); o.click(); } return; }
-    if (e.key !== 'Enter') return;
-    if (nx) { if (!tg.closest('button,a')) { e.preventDefault(); nx.click(); } return; }
-    if (chk && !chk.disabled && chk.offsetParent && (!tg.closest('button,a') || (tg.closest('[data-o]') || {}).dataset?.o === kbPick)) { e.preventDefault(); chk.click(); }
   }
   App.esQ = { frame, opts };
   function paint(it) {
@@ -191,9 +181,10 @@
       ok = QE.gradeGap({ a: [ans] }, 0, given).ok;
       if (!ok && noAcc(given).trim() === noAcc(ans)) { ok = true; note = C().acc(ans); }
     } else ok = given === ans;
+    if (window.SkillAcc && !S.wo) SkillAcc.rec(typed || build ? 'type' : 'mcq', ok, 0, TL); // năng lực theo ngôn ngữ đích cho phiên kế (pick)
     S.checked = true; S.last = given; S.run = ok ? S.run + 1 : 0; S.best = Math.max(S.best, S.run); if (ok) { S.ok++; S.first++; } else if (S.wo) (S.miss = S.miss || []).push(it[0] === 'm' ? it[2] : it[3]); // không làm lại câu trong phiên → đúng lần đầu = đúng (trước đây first luôn 0: màn kết hiện "0/N")
     document.querySelectorAll('#lsnBody button, #lsnIn').forEach(x => { x.disabled = true; });
-    try { if (window.Sfx) { (ok ? Sfx.correct : Sfx.wrong)(); Sfx.verdict(ok, ans); } } catch (e) { /* bỏ qua */ } // âm + aria-live đúng/sai
+    try { if (window.Sfx) (ok ? Sfx.correct : Sfx.wrong)(); } catch (e) { /* bỏ qua */ }
     const mean = it[0] === 'm', full = build ? ans : mean ? it[2] : it[2].replace('___', ans).replace(/\s*\([^)]*\)/, '');
     const g = gx(it[1]);
     const why = (g.t || g.x) ? `<div class="lsn-fb flex flex-col gap-[0.5rem]"><div class="${ST.XP}" dir="auto" lang="${lang()}"><b>${esc(g.t)}</b><br>${esc(g.x)}</div></div>` : '';

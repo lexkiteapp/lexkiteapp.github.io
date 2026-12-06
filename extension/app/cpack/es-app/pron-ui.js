@@ -116,7 +116,7 @@
     if (S.checked) return; const it = S.items[S.i], g = tpx(it.tp);
     S.checked = true; S.run = ok ? S.run + 1 : 0; S.best = Math.max(S.best, S.run); if (ok) S.ok++; bump(it.tp, ok);
     document.querySelectorAll('#lsnBody button, #lsnIn').forEach(x => { x.disabled = true; });
-    try { if (window.Sfx) { (ok ? Sfx.correct : Sfx.wrong)(); Sfx.verdict(ok, it.a); } } catch (e) { /* bỏ qua */ } // âm + aria-live đúng/sai
+    try { if (window.Sfx) (ok ? Sfx.correct : Sfx.wrong)(); } catch (e) { /* bỏ qua */ }
     const pair = it.b ? `<span lang="${TL}" class="text-[13px]">${esc(it.a)} /${esc(it.ia)}/ ≠ ${esc(it.b)} /${esc(it.ib)}/</span>` : `<span lang="${TL}" class="text-[13px]">${esc(it.a)} /${esc(it.ia)}/</span>`;
     const heard = it.k === 'sy' && given && !ok ? `<span class="text-[13px]">${esc(u('hd').replace('{h}', given))}</span>` : '';
     const why = `<div class="lsn-fb flex flex-col gap-[0.5rem]"><div class="${ST.XP}" dir="auto" lang="${lang()}"><b>${esc(g.t)}</b><br>${esc(g.x)}</div></div>`;
