@@ -13,6 +13,8 @@ const hard = [], soft = [];
 const idx = await get(`${B}/sitemap.xml`);
 if (idx.s !== 200) { console.log(`✗ live-audit: ${B}/sitemap.xml → ${idx.s}`); process.exit(1); }
 const maps = idx.t.includes('<sitemapindex') ? locs(idx.t) : [`${B}/sitemap.xml`];
+// Tầng index (docs/specs/seo-index-tiers.md): index chỉ liệt kê tầng mở → kiểm thêm mọi sitemap họ trang theo /data/seo-tiers.json (đủ A+B+C)
+{ const t = await get(`${B}/data/seo-tiers.json`); let j = null; try { j = t.s === 200 ? JSON.parse(t.t) : null; } catch {} for (const f of Object.keys((j && j.files) || {})) if (!maps.includes(`${B}/${f}`)) maps.push(`${B}/${f}`); }
 const sample = new Set(); let total = 0;
 await Promise.all(maps.map(async m => {
   const r = await get(m); if (r.s !== 200) return hard.push(`sitemap ${m} → ${r.s}`);
