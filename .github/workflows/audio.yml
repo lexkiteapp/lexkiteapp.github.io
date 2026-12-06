@@ -92,6 +92,30 @@ jobs:
           TL: '${{ github.event.inputs.tl }}'
           LX_IN1: ${{ github.event.inputs.limit || '1500' }}
         run: AUDIO_MIN=150 NODE_PATH=/tmp/kk/node_modules node scripts/gen-audio.mjs ${TL:+--tl $TL} --shard ${{ matrix.shard }}/${{ strategy.job-total }} --limit "$LX_IN1"
+      # D11a – cổng TRƯỚC xuất bản cho câu vừa render (docs/plans/beat-duolingo-plan.md §4): ASR khớp chữ (cùng cổng sentence-audio-asr.yml, WER ≤ 10 %), không cắt đầu/đuôi,
+      # không im lặng > 400 ms giữa câu; câu trượt render lại Kokoro fp32 nhiều phương án → -s2 (mono 24 kHz 64 kbps, khoá mới). Vẫn trượt → KHÔNG đẩy (đêm sau tạo lại). Độ to −16 LUFS: bước chuẩn hoá ở publish.
+      - uses: actions/setup-python@v5
+        if: ${{ needs.plan.outputs.engine != 'piper' }}
+        with: { python-version: '3.12' }
+      - name: Cổng trước xuất bản – cài Whisper
+        if: ${{ needs.plan.outputs.engine != 'piper' }}
+        run: pip install -q 'faster-whisper==1.2.1' 'av==18.1.0' 'whisper-normalizer==0.1.12'
+      - uses: actions/cache@v4
+        if: ${{ needs.plan.outputs.engine != 'piper' }}
+        with: { path: ~/.cache/huggingface, key: whisper-small-en-ct2 }
+      - name: Cổng trước xuất bản – nghe + kiểm cấu trúc + render lại câu trượt
+        if: ${{ needs.plan.outputs.engine != 'piper' }}
+        run: |
+          [ -d .media-out/audio/l ] || { echo "shard không có file mới"; exit 0; }
+          R=.sa/res-pre.json
+          node scripts/sentence-audio/todo.mjs --fresh .media-out/audio/l --limit 100000 --out .sa/todo.json
+          python3 scripts/sentence-asr.py --todo .sa/todo.json --local .media-out/audio/l --res $R --minutes 45
+          CI=1 node scripts/audio/clip-gate.mjs check .sa/todo.json .media-out/audio/l --res $R --fail .sa/fail.json
+          [ "$(cat .sa/fail.json)" = "[]" ] || AUDIO_MIN=25 NODE_PATH=/tmp/kk/node_modules node scripts/sentence-audio/render.mjs .sa/fail.json .sa/cands.json
+          [ -f .sa/cands.json ] && python3 scripts/sentence-asr.py --cands .sa/cands.json --res $R --minutes 30 || true
+          CI=1 node scripts/audio/clip-gate.mjs check .sa/todo.json .media-out/audio/l --res $R --fail .sa/fail2.json --suffix -s2
+          CI=1 node scripts/audio/clip-gate.mjs prune .sa/todo.json .media-out/audio/l --res $R
+          mkdir -p .media-out/.sa && cp $R ".media-out/.sa/res-${{ matrix.shard }}.json"
       - name: Kiểm độ to của shard (Piper) – chuẩn hoá thử sang thư mục tạm rồi đo, lệch chuẩn −16 LUFS ±1 LU / đỉnh > −1 dBTP / lặng → đỏ (chuẩn không hạ; mp3 gốc giữ nguyên, bước publish chuẩn hoá như mọi lượt)
         if: ${{ needs.plan.outputs.engine == 'piper' }}
         run: |
@@ -166,8 +190,8 @@ jobs:
         run: |
           rm -f ~/.ssh/m2
           bash scripts/ci/commit-regen.sh "Âm thanh: thêm giọng Kokoro (còn ${{ needs.plan.outputs.left }} câu trước lượt này, ${{ needs.plan.outputs.cues }} mốc khớp miệng) [CF-Pages-Skip] [skip ci]" \
-            'node scripts/gen-audio.mjs --index-only && node scripts/audio/coverage.mjs --ratchet && node scripts/lipsync/call_cues.mjs --index-only' \
-            web/cpack/audio/audio-index.js extension/app/cpack/audio/audio-index.js web/cpack/audio/audio-index-1.js extension/app/cpack/audio/audio-index-1.js web/cpack/audio/audio-index-2.js extension/app/cpack/audio/audio-index-2.js web/cpack/audio/audio-index-3.js extension/app/cpack/audio/audio-index-3.js web/audio/coverage.json web/js/call/cues.js extension/app/js/call/cues.js
+            'node scripts/gen-audio.mjs --index-only && node scripts/sentence-audio/merge.mjs .media-out/.sa/res-*.json && node scripts/audio/coverage.mjs --ratchet && node scripts/lipsync/call_cues.mjs --index-only' \
+            web/audio/l/asr.tsv web/audio/l/asr-fail.tsv web/audio/l/asr-stats.json web/cpack/audio/audio-index.js extension/app/cpack/audio/audio-index.js web/cpack/audio/audio-index-1.js extension/app/cpack/audio/audio-index-1.js web/cpack/audio/audio-index-2.js extension/app/cpack/audio/audio-index-2.js web/cpack/audio/audio-index-3.js extension/app/cpack/audio/audio-index-3.js web/audio/coverage.json web/js/call/cues.js extension/app/js/call/cues.js
       - name: Chỉ mục → chính nhánh PR (dispatch ref=nhánh; không nâng sàn – main nâng sau khi gộp)
         if: github.ref != 'refs/heads/main'
         env: { BR: '${{ github.ref_name }}' }
