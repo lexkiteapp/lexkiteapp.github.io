@@ -110,6 +110,26 @@ for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['light', 'dark
     }
     fs.appendFileSync(`${OUT}/first-lesson.txt`, `${vn} ${scheme}\n${log.join('\n')}\n`);
   } catch (e) { /* ảnh bài đầu là phụ, không chặn */ }
+  // Ôn thẻ (#/review → phiên): mặt trước → mặt sau → cuộn tới đáy, thường + chữ lớn (125%) · chỉ ảnh + đo, ép chế độ 'flip' để có thẻ lật như người học thường gặp
+  try {
+    for (const big of [false, true]) {
+      await page.evaluate(() => { try { window.UI && UI.closeModal && UI.closeModal(); } catch (e) { /* bỏ qua */ } }).catch(() => {}); // modal 'Take Lexkite to your phone' sau bài đầu (máy tính) không che ảnh ôn thẻ
+      await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/review/'); await page.waitForTimeout(300);
+      await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/review'); await page.waitForTimeout(1200);
+      await page.evaluate(() => { try { window.UI && UI.closeModal && UI.closeModal(); } catch (e) { /* bỏ qua */ } }).catch(() => {});
+      const st0 = await page.$('#view a.btn.primary[href="#/review"], #view a[href="#/review"][class*="primary"], #view a[href="#/review"]'); if (st0 && !(await page.$('#flipBtn'))) { await st0.evaluate(e => e.click()); await page.waitForTimeout(1200); }
+      const sel = await page.$('#rmSel'); if (sel) { await sel.selectOption('flip').catch(() => {}); await page.waitForTimeout(500); }
+      const sty = big ? await page.addStyleTag({ content: 'html{font-size:125%!important}' }) : null;
+      const sfx = big ? '_big' : '';
+      const snap = async (nm, full) => { await page.evaluate(() => { try { window.UI && UI.closeModal && UI.closeModal(); } catch (e) { /* bỏ qua */ } }).catch(() => {}); await page.waitForTimeout(200); await page.addStyleTag({ content: still }).catch(() => {}); await page.evaluate(() => { const t = document.getElementById('toast'); if (t) { t.classList.remove('show'); t._msg = null; } }).catch(() => {}); const f = `${OUT}/shots/${vn}-${scheme}-${safe(nm)}.jpg`; await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: nm, f }); metrics.push({ vn, scheme, route: nm, f, ...(await measure(page)), errs: [] }); };
+      await snap('review_card_front' + sfx);
+      const fb = await page.$('#flipBtn'); if (fb) { await fb.evaluate(e => e.click()); await page.waitForTimeout(700); }
+      await snap('review_card_back' + sfx);
+      await page.evaluate(() => scrollTo(0, 1e6)); await page.waitForTimeout(300);
+      await snap('review_card_back_end' + sfx);
+      if (sty) await sty.evaluate(e => e.remove());
+    }
+  } catch (e) { /* ảnh ôn thẻ là phụ, không chặn */ }
   const list = [...ROUTES.slice(1).map(r => [r, null]), ...STATES];
   for (const [r, st] of list) {
     errs.length = 0;
