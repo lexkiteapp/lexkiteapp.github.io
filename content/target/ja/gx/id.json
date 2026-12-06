@@ -1,7 +1,16 @@
 {
  "desu-identity": {
   "t": "は ... です: siapa atau apa sesuatu itu",
-  "x": "Taruh topik di depan dengan \"は\" dan akhiri dengan \"です\" untuk mengatakan 'X adalah Y': \"私は田中です\" (Saya Tanaka), \"山田さんは先生です\" (Pak Yamada adalah guru). です adalah bentuk sopan untuk 'adalah'. Tidak berubah menurut orang atau jumlah. Contoh: \"学生です\", \"日本人です\"."
+  "x": "Taruh topik di depan dengan \"は\" dan akhiri dengan \"です\" untuk mengatakan 'X adalah Y': \"私は田中です\" (Saya Tanaka), \"山田さんは先生です\" (Pak Yamada adalah guru). です adalah bentuk sopan untuk 'adalah'. Tidak berubah menurut orang atau jumlah. Contoh: \"学生です\", \"日本人です\". Negasinya ではありません dan bentuk lampaunya でした. Untuk bertanya, tambahkan か: \"学生ですか\" (Apakah kamu mahasiswa?). Jangan pernah menambahkan さん pada nama sendiri, dan jangan letakkan ます setelah kata benda, karena ます milik kata kerja.",
+  "mw": [
+   "ます melekat pada kata kerja; setelah kata benda seperti 学生, 'adalah' yang sopan adalah です.",
+   "さん adalah sebutan hormat untuk orang lain; jangan pernah memakainya dengan nama sendiri."
+  ],
+  "ow": {
+   "ます": "ます adalah akhiran kata kerja; setelah kata benda seperti 学生, 'adalah' yang sopan adalah です.",
+   "ください": "ください dipakai untuk meminta; ia tidak bisa menyatakan siapa atau apa seseorang.",
+   "します": "します berarti 'melakukan'; setelah kata benda artinya bukan 'adalah'."
+  }
  },
  "desu-negative": {
   "t": "ではありません / じゃないです: bukan",
@@ -17,11 +26,33 @@
  },
  "wa-topic": {
   "t": "は: penanda topik",
-  "x": "\"は\" (dibaca 'wa') menandai hal yang dibicarakan dalam kalimat, yaitu topik: \"私は犬が好きです\" (Kalau saya, saya suka anjing). Ia menyiapkan latar; keterangannya menyusul. Jangan keliru dengan penanda objek. Contoh: \"今日は寒いです\", \"山田さんは医者です\"."
+  "x": "\"は\" (dibaca 'wa') menandai hal yang dibicarakan dalam kalimat, yaitu topik: \"私は犬が好きです\" (Kalau saya, saya suka anjing). Ia menyiapkan latar; keterangannya menyusul. Jangan keliru dengan penanda objek. Contoh: \"今日は寒いです\", \"山田さんは医者です\". Meskipun dibaca 'wa', partikel ini selalu ditulis は, tidak pernah わ. Kata tanya seperti だれ atau 何 tidak bisa menjadi topik: tanyakan \"だれが来ましたか\" (Siapa yang datang?). Jika topiknya sudah jelas, ia sering dihilangkan.",
+  "mw": [
+   "Partikel ini dibaca 'wa' tetapi selalu ditulis は, tidak pernah わ.",
+   "Kata tanya tidak bisa menjadi topik; ia memakai が."
+  ],
+  "ow": {
+   "を": "を menandai objek kata kerja; di sini kata bendanya adalah hal yang dibicarakan.",
+   "に": "に menandai waktu, tujuan, atau tempat keberadaan, bukan topik.",
+   "で": "で menandai tempat atau sarana tindakan, bukan topik.",
+   "へ": "へ menandai arah gerakan; tidak ada yang bergerak dalam kalimat ini.",
+   "と": "と berarti 'dan' atau 'dengan'; ia tidak bisa memperkenalkan topik."
+  }
  },
  "mo-also": {
   "t": "も: juga",
-  "x": "\"も\" menggantikan は, が, atau を untuk mengatakan 'juga': \"田中さんも学生です\" (Pak Tanaka juga mahasiswa). Ia sering menggantikan を dan が, tetapi setelah に, で, dan と ia ditambahkan: \"ここにも\". Contoh: \"私も行きます\", \"これも好きです\"."
+  "x": "\"も\" menggantikan は, が, atau を untuk mengatakan 'juga': \"田中さんも学生です\" (Pak Tanaka juga mahasiswa). Ia sering menggantikan を dan が, tetapi setelah に, で, dan と ia ditambahkan: \"ここにも\". Contoh: \"私も行きます\", \"これも好きです\". Jangan pernah menumpuknya di atas は, が, atau を: katakan \"私も\", bukan \"私もは\". Setelah に, で, dan と, も ditambahkan setelah partikel: \"ここにも\", \"公園でも\". Setelah kata tanya dalam kalimat negatif, も berarti 'tidak … sama sekali', itu poin tata bahasa tersendiri.",
+  "mw": [
+   "も menggantikan は; kedua partikel ini tidak pernah dipakai bersama.",
+   "も menggantikan を; をも tidak dipakai dalam bahasa Jepang sehari-hari."
+  ],
+  "ow": {
+   "を": "を hanya menandai objek; ia tidak menambahkan arti 'juga'.",
+   "に": "に menandai waktu atau tempat; artinya bukan 'juga'.",
+   "で": "で menandai tempat atau sarana, bukan 'juga'.",
+   "が": "が menandai subjek dan tidak menambahkan arti 'juga'.",
+   "へ": "へ menandai arah; artinya bukan 'juga'."
+  }
  },
  "no-possessive": {
   "t": "の: kepemilikan dan atribut",
@@ -29,11 +60,33 @@
  },
  "ga-subject": {
   "t": "が: subjek, kesukaan, dan kemampuan",
-  "x": "\"が\" menandai subjek gramatikal, informasi baru, dan objek perasaan serta kemampuan: \"私は猫が好きです\" (Saya suka kucing), \"兄は料理が上手です\". Pakai dengan 好き, 嫌い, 上手, 下手, ある, dan いる. Contoh: \"水が飲みたいです\", \"誰が来ますか\"."
+  "x": "\"が\" menandai subjek gramatikal, informasi baru, dan objek perasaan serta kemampuan: \"私は猫が好きです\" (Saya suka kucing), \"兄は料理が上手です\". Pakai dengan 好き, 嫌い, 上手, 下手, ある, dan いる. Contoh: \"水が飲みたいです\", \"誰が来ますか\". Kata tanya tidak pernah diikuti は; ia memakai が, begitu juga jawabannya: \"田中さんが来ます\" (Pak Tanaka akan datang). Dengan 好き, 嫌い, dan 上手, orangnya biasanya ditandai は dan objek perasaannya ditandai が.",
+  "mw": [
+   "好き adalah kata sifat, jadi hal yang kamu sukai memakai が, bukan を.",
+   "Kata tanya yang menjadi subjek selalu memakai が, begitu juga jawabannya."
+  ],
+  "ow": {
+   "を": "を menandai objek kata kerja tindakan; subjek, atau objek dari 好き, 上手, atau 怖い, memakai が.",
+   "に": "に menandai waktu atau tujuan, bukan subjek atau objek perasaan.",
+   "で": "で menandai tempat atau sarana tindakan, bukan subjek.",
+   "へ": "へ menandai arah gerakan, bukan subjek.",
+   "と": "と berarti 'dan' atau 'dengan'; ia tidak bisa menandai subjek."
+  }
  },
  "wo-object": {
   "t": "を: objek langsung",
-  "x": "\"を\" menandai objek langsung, yaitu sasaran tindakan: \"パンを食べます\" (Saya makan roti). Dibaca 'o'. Letakkan objek sebelum kata kerja. Kata kerja seperti 行く tidak memakai を untuk tujuan; pakai に atau へ. Contoh: \"水を飲みます\", \"本を読みます\"."
+  "x": "\"を\" menandai objek langsung, yaitu sasaran tindakan: \"パンを食べます\" (Saya makan roti). Dibaca 'o'. Letakkan objek sebelum kata kerja. Kata kerja seperti 行く tidak memakai を untuk tujuan; pakai に atau へ. Contoh: \"水を飲みます\", \"本を読みます\". Meskipun dibaca 'o', partikel ini selalu ditulis を, tidak pernah お. Banyak pemula berkata \"学校を行きます\", padahal tujuan perlu に atau へ: \"学校に行きます\" (Saya pergi ke sekolah). Dalam percakapan santai を kadang dihilangkan, tetapi pertahankan dalam kalimat sopan.",
+  "mw": [
+   "Tujuan memakai に atau へ; を menandai hal yang dikenai tindakan.",
+   "Partikel ini terdengar 'o' tetapi selalu ditulis を, tidak pernah お."
+  ],
+  "ow": {
+   "が": "が menandai subjek; hal yang dimakan, dibaca, atau dibeli adalah objek.",
+   "に": "に menandai waktu atau tujuan, bukan hal yang dikenai tindakan.",
+   "で": "で menandai tempat atau sarana tindakan; objek perlu を.",
+   "へ": "へ menandai arah gerakan, bukan objek kata kerja.",
+   "の": "の menghubungkan dua kata benda; ia tidak bisa menghubungkan kata benda dengan kata kerja."
+  }
  },
  "ni-time": {
   "t": "に: titik waktu",
@@ -41,11 +94,30 @@
  },
  "ni-destination": {
   "t": "に / へ: tujuan",
-  "x": "\"に\" dan \"へ\" (dibaca 'e') menandai tempat tujuan pergi, datang, atau kembali: \"学校へ行きます\" (Saya pergi ke sekolah). Keduanya benar; に lebih umum dalam percakapan. Pakai dengan 行く, 来る, dan 帰る. Contoh: \"日本へ来ました\", \"家に帰ります\"."
+  "x": "\"に\" dan \"へ\" (dibaca 'e') menandai tempat tujuan pergi, datang, atau kembali: \"学校へ行きます\" (Saya pergi ke sekolah). Keduanya benar; に lebih umum dalam percakapan. Pakai dengan 行く, 来る, dan 帰る. Contoh: \"日本へ来ました\", \"家に帰ります\". へ dibaca 'e' tetapi ditulis へ, tidak pernah え. へ menekankan arah dan に titik kedatangan, tetapi dalam sebagian besar kalimat sehari-hari keduanya boleh. Jangan pakai で untuk tempat yang dituju: \"学校で行きます\" salah; katakan 学校に行きます.",
+  "mw": [
+   "で menandai tempat terjadinya tindakan; tempat yang dituju memakai に atau へ.",
+   "Partikel ini dibaca 'e' tetapi selalu ditulis へ, tidak pernah え."
+  ],
+  "ow": {
+   "を": "を menandai objek tindakan; tempat yang kamu tuju, datangi, atau tempat kamu pulang memakai に atau へ.",
+   "で": "で menandai tempat terjadinya tindakan, bukan tempat yang dituju.",
+   "が": "が menandai subjek, bukan tujuan."
+  }
  },
  "de-place": {
   "t": "で: tempat tindakan",
-  "x": "\"で\" menandai tempat terjadinya suatu tindakan: \"図書館で勉強します\" (Saya belajar di perpustakaan). Untuk keberadaan, pakai に + あります/います. Contoh: \"レストランで食べます\", \"公園で遊びます\"."
+  "x": "\"で\" menandai tempat terjadinya suatu tindakan: \"図書館で勉強します\" (Saya belajar di perpustakaan). Untuk keberadaan, pakai に + あります/います. Contoh: \"レストランで食べます\", \"公園で遊びます\". Tanyakan apa yang dilakukan kata kerjanya: untuk tindakan seperti makan, belajar, atau membeli, tempatnya memakai で; untuk sekadar berada di suatu tempat dengan あります atau います, memakai に: \"公園にベンチがあります\" (Ada bangku di taman). で juga bisa menandai alat atau sarana, itu poin tersendiri.",
+  "mw": [
+   "Belajar adalah tindakan, jadi tempatnya memakai で; に untuk keberadaan dan tujuan.",
+   "あります dan います menyatakan keberadaan, jadi tempatnya memakai に, bukan で."
+  ],
+  "ow": {
+   "を": "を menandai objek kata kerja; tempat terjadinya tindakan memakai で.",
+   "が": "が menandai subjek; tempat tindakan ditandai dengan で.",
+   "は": "は menjadikan tempat sebagai topik dan kehilangan arti 'di'; di sini perlu で.",
+   "へ": "へ menandai arah gerakan; makan, bermain, atau membeli terjadi di suatu tempat, dengan で."
+  }
  },
  "de-means": {
   "t": "で: sarana dan alat",
@@ -77,7 +149,19 @@
  },
  "aru-iru": {
   "t": "ある dan いる: keberadaan",
-  "x": "Dua kata kerja menyatakan 'ada': \"ある\" untuk benda dan tumbuhan, \"いる\" untuk orang dan hewan. \"庭に猫がいます\" (Di kebun ada kucing), \"机の上に本があります\". Bentuk negatifnya \"ありません\" dan \"いません\". Contoh: \"犬がいます\", \"お金があります\"."
+  "x": "Dua kata kerja menyatakan 'ada': \"ある\" untuk benda dan tumbuhan, \"いる\" untuk orang dan hewan. \"庭に猫がいます\" (Di kebun ada kucing), \"机の上に本があります\". Bentuk negatifnya \"ありません\" dan \"いません\". Contoh: \"犬がいます\", \"お金があります\". Tes sederhana: jika bisa bergerak sendiri, pakai いる; jika tidak, pakai ある. Ikan dan serangga memakai いる, sedangkan pohon dan bunga memakai ある. Tempat memakai に dan bendanya memakai が: \"部屋にテレビがあります\" (Ada TV di kamar).",
+  "mw": [
+   "Hewan dan manusia bergerak sendiri, jadi memakai います.",
+   "Benda dan tumbuhan tidak bergerak sendiri, jadi memakai あります."
+  ],
+  "ow": {
+   "あります": "あります untuk benda dan tumbuhan; manusia dan hewan memakai います.",
+   "ません": "ません hanya akhiran kata kerja; ia butuh akar seperti あり atau い.",
+   "します": "します berarti 'melakukan'; ia tidak menyatakan bahwa sesuatu ada di sana.",
+   "います": "います untuk manusia dan hewan; benda seperti buku memakai あります.",
+   "きます": "きます berarti 'datang'; ia tidak menyatakan keberadaan.",
+   "ききます": "ききます berarti 'mendengar' atau 'bertanya'; ia tidak menyatakan keberadaan."
+  }
  },
  "location-ni-aru": {
   "t": "tempat に benda が あります",
@@ -97,7 +181,16 @@
  },
  "mashita-past": {
   "t": "ました: lampau sopan",
-  "x": "Ubah ます menjadi \"ました\" untuk lampau sopan: \"昨日、友達に会いました\" (Kemarin saya bertemu teman). Menandai tindakan yang sudah selesai. Biasanya disertai kata waktu seperti 昨日, 先週, dan 去年. Contoh: \"食べました\", \"見ました\"."
+  "x": "Ubah ます menjadi \"ました\" untuk lampau sopan: \"昨日、友達に会いました\" (Kemarin saya bertemu teman). Menandai tindakan yang sudah selesai. Biasanya disertai kata waktu seperti 昨日, 先週, dan 去年. Contoh: \"食べました\", \"見ました\". Bentuklah dari bentuk ます: buang ます lalu tambahkan ました, jadi 食べる menjadi 食べます lalu \"食べました\". Jangan pernah menempelkannya pada bentuk kamus. Bentuk lampau negatifnya ませんでした, dan ましょう adalah ajakan, bukan bentuk lampau. Seperti ます, ia tidak berubah untuk saya, kamu, atau mereka.",
+  "mw": [
+   "昨日 menunjukkan masa lalu, jadi kata kerjanya harus berakhir dengan ました.",
+   "ました melekat pada akar ます (食べ), bukan pada bentuk kamus 食べる."
+  ],
+  "ow": {
+   "ます": "ます adalah bentuk sekarang atau akan datang; tindakan yang sudah selesai perlu ました.",
+   "ません": "ません adalah negatif bentuk sekarang 'tidak'; kalimat ini menceritakan hal yang sudah terjadi.",
+   "ましょう": "ましょう berarti 'mari'; ia berupa ajakan dan tidak bisa menceritakan tindakan lampau."
+  }
  },
  "masendeshita-past-neg": {
   "t": "ませんでした: negatif lampau sopan",
@@ -113,7 +206,19 @@
  },
  "tai-want": {
   "t": "たい: ingin melakukan",
-  "x": "Ganti ます dengan \"たい\" untuk mengatakan ingin melakukan sesuatu: \"日本へ行きたいです\" (Saya ingin pergi ke Jepang). Ia berperilaku seperti kata sifat-い: \"行きたくないです\" (Saya tidak ingin pergi). Objeknya boleh を atau が. Contoh: \"食べたいです\", \"寝たいです\"."
+  "x": "Ganti ます dengan \"たい\" untuk mengatakan ingin melakukan sesuatu: \"日本へ行きたいです\" (Saya ingin pergi ke Jepang). Ia berperilaku seperti kata sifat-い: \"行きたくないです\" (Saya tidak ingin pergi). Objeknya boleh を atau が. Contoh: \"食べたいです\", \"寝たいです\". Tempelkan pada akar ます: 行きます menjadi \"行きたいです\". Seperti kata sifat い, negasinya \"たくないです\", tidak pernah たいじゃないです. Pakai untuk keinginan sendiri atau untuk bertanya kepada teman; bertanya \"飲みたいですか\" kepada atasan terdengar terlalu langsung.",
+  "mw": [
+   "たい melekat pada akar ます (行き), bukan pada bentuk kamus 行く.",
+   "たい berubah seperti kata sifat い: negasinya たくない, bukan たいじゃない."
+  ],
+  "ow": {
+   "ます": "ます tidak bisa diikuti です; untuk 'ingin' pakai たい.",
+   "ない": "ない adalah negasi bentuk biasa dan tidak melekat pada akar ます dengan cara ini.",
+   "たく": "たく harus diikuti ない; sendirian sebelum です pakai たい.",
+   "ました": "ました tidak bisa diikuti です; 'ingin' adalah たい.",
+   "たい": "たい tidak bisa langsung diikuti ない; negasinya mengubah い menjadi く: たくない.",
+   "ません": "ません tidak bisa diikuti ない; negasi dari たい adalah たくない."
+  }
  },
  "te-kudasai": {
   "t": "てください: tolong lakukan",
