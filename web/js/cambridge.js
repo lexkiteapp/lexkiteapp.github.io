@@ -71,6 +71,7 @@
     $$('[data-w]', body).forEach(ta => { const out = $(`[data-wc="${ta.dataset.w}"]`, body); ta.oninput = () => { out.textContent = t('{n} từ', { n: wc(ta.value) }); }; });
     if (p === 'listening') bindPlayers(P, body);
     $('#camSub').onclick = () => submit(T, p, P, groups, body);
+    progressBind(T, p, body);
   }
   const tabsIntoView = () => { const on = $('.tabs[role=tablist] .on'); if (on && on.scrollIntoView) on.scrollIntoView({ block: 'nearest', inline: 'center' }); };
   // Đồng hồ emoji (🕗…) gần như giống nhau ở cỡ nhỏ → SVG đúng giờ vẽ từ chính chữ "8.15" của đáp án
@@ -123,10 +124,54 @@
     P.forEach((x, k) => { if (WR.has(x.type)) writeFb(T, x, k, body); });
     const pct = total ? Math.round(100 * right / total) : 0, b = best(), key = T.id + ':' + p;
     if (b[key] == null || pct > b[key]) b[key] = pct;
+    progressDone(key, pct);
     $('#camRes').innerHTML = `<div class="card"><h3 style="margin-top:0">${t('Kết quả: {a}/{b} câu đúng ({p}%)', { a: right, b: total, p: pct })}</h3><p class="small muted" style="margin:0">${t('Xem lời giải dưới từng câu. Phần viết có nhận xét riêng ngay dưới bài.')}</p></div>`;
     if (window.QT) QT.record('cb', all, p === 'listening' ? null : $('.lq-wrap', body));
     App.reward({ quizzes: 1, [p === 'listening' ? 'listens' : 'readings']: 1, xp: Game.xpFor('set', { right, total }) }); // bài Listening/Reading & Writing → đếm vào thống kê nghe/đọc
   }
+  // ---------- Tiến độ làm đề: lưu cục bộ trước (game.camProg), đồng bộ đa máy qua sync.js (mergeCamProg: từng ô, bản mới thắng) ----------
+  const fieldsOf = body => {
+    const o = {};
+    $$('input[type=radio]', body).forEach(r => { const k = 'r:' + r.name; if (!(k in o)) o[k] = ''; if (r.checked) o[k] = r.value; });
+    $$('input[data-multi]', body).forEach(c => { o['m:' + c.dataset.multi] = $$(`input[data-multi="${c.dataset.multi}"]:checked`, body).map(x => x.value).join(','); });
+    $$('input.gap', body).forEach(i => { o['g:' + i.dataset.qn] = i.value; });
+    $$('select[data-qn]', body).forEach(i => { o['s:' + i.dataset.qn] = i.value; });
+    $$('textarea[data-w]', body).forEach(i => { o['w:' + i.dataset.w] = i.value; });
+    $$('.lq-item[data-item]', body).forEach(i => { o['f:' + i.dataset.item] = i.classList.contains('qe-flagged') ? '1' : ''; });
+    return o;
+  };
+  function applyField(body, k, v) {
+    const kind = k[0], id = k.slice(2);
+    if (kind === 'r') { const rs = $$('input[type=radio]', body).filter(x => x.name === id); rs.forEach(x => { x.checked = x.value === v; }); }
+    else if (kind === 'm') { const vs = v ? v.split(',') : []; $$(`input[data-multi="${id}"]`, body).forEach(c => { c.checked = vs.includes(c.value); }); }
+    else if (kind === 'g' || kind === 's') { const e = $(kind === 'g' ? `input.gap[data-qn="${id}"]` : `select[data-qn="${id}"]`, body); if (e) e.value = v; }
+    else if (kind === 'w') { const e = $(`textarea[data-w="${id}"]`, body); if (e) e.value = v; }
+    else if (kind === 'f') { const it = $$('.lq-item[data-item]', body).find(x => x.dataset.item === id); if (it && it.classList.contains('qe-flagged') !== !!v) { const b = $('.qe-flag', it); if (b) b.click(); } }
+  }
+  async function progressBind(T, p, body) {
+    const key = T.id + ':' + p; let last = fieldsOf(body), timer = 0, dirty = false;
+    try { // khôi phục bản đã lưu (kể cả từ máy khác); không điền đè nếu người dùng đã làm trong lúc chờ
+      const saved = ((await Game.get()).camProg || {})[key] || {};
+      if (!Object.values(last).some(Boolean)) {
+        Object.entries(saved).forEach(([k, e]) => { if (k !== '~' && e && e.v != null) applyField(body, k, e.v); });
+        body.dispatchEvent(new Event('change', { bubbles: true })); $$('textarea[data-w]', body).forEach(ta => ta.dispatchEvent(new Event('input'))); last = fieldsOf(body);
+      }
+    } catch (e) { /* kho cục bộ chưa sẵn sàng → làm bài bình thường */ }
+    const flush = async () => {
+      timer = 0; if (!dirty) return; dirty = false;
+      const now = fieldsOf(body), ch = {}, t = Date.now();
+      for (const k of Object.keys(now)) if (now[k] !== (last[k] || '')) ch[k] = { v: now[k], t };
+      last = now; if (!Object.keys(ch).length) return;
+      try { await Game.mutate(gs => { const P = (gs.camProg = gs.camProg || {}), m = (P[key] = P[key] || {}); for (const [k, e] of Object.entries(ch)) if (!m[k] || m[k].t <= e.t) m[k] = e; }); } catch (e) { /* lưu lỗi không chặn làm bài */ }
+    };
+    const mark = () => { dirty = true; if (!timer) timer = setTimeout(flush, 500); };
+    ['change', 'input', 'click'].forEach(ev => body.addEventListener(ev, mark));
+    addEventListener('pagehide', () => { if (dirty) flush(); });
+  }
+  const progressDone = (key, pct) => Game.mutate(gs => { // nộp bài: mốc "~" bỏ ô cũ ở mọi máy; điểm cao nhất lấy max
+    (gs.camProg = gs.camProg || {})[key] = { '~': { t: Date.now() } };
+    const b = (gs.camBest = gs.camBest || {}); if (b[key] == null || pct > b[key]) b[key] = pct;
+  }).catch(() => {});
   // Kết quả gọn: mỗi Part một mục gập, tiêu đề có số câu đúng; Part còn câu sai/bỏ trống mở sẵn (trang kết quả từng dài ~19.000 px ở 390)
   function foldParts(body) {
     let opened = false;
