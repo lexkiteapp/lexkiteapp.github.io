@@ -267,6 +267,20 @@
     App.replaceHash(nx.href);
   }
 
+  // Hàng "Ngày n · a/b" chiếm ~60 px màn đầu (đẩy nút chính xuống): nhập thành chip vào MỘT thanh có sẵn – hub (.hb-r2, ST2.dayChip) → thanh trên (.topbar .top-stats) → thanh thoát bài (.lk-exitbar); không có thanh nào thì giữ hàng
+  function place(view) {
+    const row = view.querySelector('.day-bar'); if (!row) return;
+    if (window.ST2 && ST2.dayChip) { ST2.dayChip(view); if (!view.querySelector('.day-bar')) return; }
+    const n = row.dataset.n, ok = row.dataset.ok, of = row.dataset.of, ts = document.querySelector('.topbar .top-stats'), eb = view.querySelector('.lk-exitbar');
+    const host = ts && ts.offsetParent ? ts : eb; if (!host) return; if (host.querySelector('.day-chip')) { row.remove(); return; }
+    const c = document.createElement('a'); c.className = 'pill day-chip'; c.href = row.getAttribute('href');
+    c.setAttribute('aria-label', t('Ngày {n}', { n }) + ' · ' + t('{a}/{b} hoạt động', { a: ok, b: of }));
+    c.innerHTML = `<svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg><span>${ok}/${of}</span>`;
+    if (host === ts) { ts.insertBefore(c, ts.querySelector('#streakPill') || ts.firstChild); if (App.onCleanup) App.onCleanup(() => c.remove()); } else { c.style.marginInlineStart = 'auto'; host.appendChild(c); }
+    row.remove();
+  }
+  g.PathDay = Object.assign(g.PathDay || {}, { place });
+
   // ---------- Thanh tiến độ buổi học trên trang bài tập ----------
   async function bar() {
     await load(); await TK().ready(curTr());
@@ -276,7 +290,7 @@
     const st = plan(d), okN = st.filter(s => s.ok).length;
     view.insertAdjacentHTML('afterbegin', `<a class="day-bar" href="#/day/${d.n}" data-n="${d.n}" data-ok="${okN}" data-of="${st.length}"><span>📅 ${t('Ngày {n}', { n: d.n })}</span><span class="progress" aria-hidden="true"><i style="width:${okN / st.length * 100}%"></i></span><span>${okN}/${st.length}</span><span class="sr-only">${t('{a}/{b} hoạt động', { a: okN, b: st.length })}</span><span aria-hidden="true">›</span></a>`);
     css();
-    if (window.ST2 && ST2.dayChip) ST2.dayChip(view); // trang có thanh hub: chip "Ngày n · a/b" nhập vào hàng chip của thanh hub, không thêm hàng
+    place(view);
   }
 
   // ---------- Xong 1 lượt luyện (study.js → 'lexkite:practice-done') ----------
