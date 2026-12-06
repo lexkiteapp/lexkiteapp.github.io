@@ -619,3 +619,4 @@ node scripts/test/tl-placement.mjs
 node scripts/content-qa/level-fit.mjs
 node scripts/test/level-fit.mjs
 node scripts/test/cefrj-grammar.mjs
+node scripts/test/srs-property.mjs
