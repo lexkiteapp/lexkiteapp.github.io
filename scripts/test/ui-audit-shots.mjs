@@ -88,6 +88,11 @@ for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['light', 'dark
   const page = await ctx.newPage(); const errs = [];
   page.on('pageerror', e => errs.push(String(e.message).slice(0, 100)));
   page.on('console', m => { if (m.type() === 'error' && !OFFLINE_RE.test(m.text())) errs.push('console: ' + m.text().slice(0, 100)); });
+  // 1) Welcome landing (#/welcome) – chỉ ảnh, không chấm; 2) bước thiết lập; 3) câu đầu Bài 1 + màn thưởng (bước 3 ở dưới)
+  await page.goto(`${BASE}/app/?sandbox=1&hl=${LANG}#/welcome`, { waitUntil: 'networkidle' }).catch(() => {});
+  await page.waitForTimeout(800); await page.addStyleTag({ content: still }).catch(() => {});
+  await page.evaluate(() => { const t = document.getElementById('toast'); if (t) { t.classList.remove('show'); t._msg = null; } }).catch(() => {});
+  { const f = `${OUT}/shots/${vn}-${scheme}-welcome_landing.jpg`; await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: 'welcome landing', f }); }
   await page.goto(`${BASE}/app/?sandbox=1&hl=${LANG}#/welcome/setup`, { waitUntil: 'networkidle' }).catch(() => {});
   await page.waitForSelector('#obNext, #go', { timeout: 8000 }).catch(() => {});
   // chụp từng bước Welcome rồi hoàn tất
@@ -101,7 +106,27 @@ for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['light', 'dark
     metrics.push({ vn, scheme, route: 'welcome step ' + i, f, ...mm, covered: [...(mm.covered || []), ...cov.filter(c => !SKIP_RE.test(c)).map(t => ({ el: 'đáy trang', text: String(t).slice(0, 40), by: 'nút dính' }))].slice(0, 6), errs: [] });
     if ((await page.$('#go')) || !(await page.$('#obNext'))) break; await page.click('#obNext').catch(() => {}); await page.waitForTimeout(200);
   }
+  // bước trình độ: người thật chọn 1 mức (chưa chọn = nút chính là bài kiểm tra đầu vào, không vào Bài 1) → chọn mức đầu rồi mới bấm #go; ghi nhãn nút trước/sau
+  { const f0 = `${OUT}/shots/${vn}-${scheme}-welcome_level_before.jpg`; const g0 = await page.$('#go'); if (g0) { const lbl = ((await g0.innerText().catch(() => '')) || '').trim(); fs.appendFileSync(`${OUT}/first-lesson.txt`, `${vn} ${scheme} nút #go khi chưa chọn mức: "${lbl}"\n`); await page.locator('#view').getByText(/^A1/).first().click({ timeout: 2000 }).catch(() => {}); await page.waitForTimeout(300); const lbl2 = ((await (await page.$('#go'))?.innerText().catch(() => '')) || '').trim(); fs.appendFileSync(`${OUT}/first-lesson.txt`, `${vn} ${scheme} nút #go sau khi chọn mức: "${lbl2}"\n`); } }
   const go = await page.$('#go'); if (go) { await go.click().catch(() => {}); await page.waitForTimeout(1800); }
+  // Đi bài đầu: chụp câu đầu + từng bước tới màn thưởng (tối đa 14 ảnh, không chấm, lỗi không làm hỏng lần chụp). Đếm chạm ghi ở first-lesson.txt
+  if (go) try {
+    let taps = 1, tries = 0, lastQ = ''; const known = []; const t0 = Date.now(), log = [];
+    for (let i = 0; i < 70; i++) {
+      await page.addStyleTag({ content: still }).catch(() => {});
+      await page.evaluate(() => { const t = document.getElementById('toast'); if (t) { t.classList.remove('show'); t._msg = null; } }).catch(() => {});
+      const fbt = await page.evaluate(() => { const n = document.querySelector('#lsnNext'); if (!n) return ''; let e = n; for (let k = 0; k < 4 && e.parentElement; k++) e = e.parentElement; return e.innerText || ''; }).catch(() => ''); if (fbt) known.push(fbt);
+      const good = !fbt ? [] : await page.evaluate(() => [...document.querySelectorAll('[data-o]')].filter(e => { const m = /rgba?\((\d+), (\d+), (\d+)/.exec(getComputedStyle(e).borderTopColor + ' ' + getComputedStyle(e).backgroundColor); return m && +m[2] > +m[1] + 25 && +m[2] > +m[3] + 10; }).map(e => e.dataset.o)).catch(() => []); for (const g of good) if (!known.includes(g)) known.push(g);
+      const reward = await page.evaluate(() => !/practice\/learn/.test(location.hash) || !!document.querySelector('.celebrate, [data-reward], .reward') || /\+\d+\s*XP/.test((document.getElementById('view') || document.body).innerText.slice(0, 600)) && !document.querySelector('.option, [data-opt]'));
+      const nm = i === 0 ? 'lesson q1' : reward ? 'lesson reward' : 'lesson step ' + i, f = `${OUT}/shots/${vn}-${scheme}-${safe(nm)}.jpg`;
+      if (i < 4 || i % 6 === 0 || reward) { await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: nm, f }); } log.push(`${nm}\t${JSON.stringify((fbt || '').replace(/\s+/g, ' ').slice(0, 70))}\tgood=${JSON.stringify(known.slice(-2).map(x => x.slice(0, 30)))}\t${taps} chạm\t${((Date.now() - t0) / 1000).toFixed(1)}s`);
+      if (reward && i > 0) break;
+      // thứ tự: Tiếp tục (#lsnNext/#lsnGo) → Kiểm tra (#lsnCheck, đã chọn xong) → chọn đáp án ([data-o]; ưu tiên nghĩa đã thấy ở thẻ phản hồi) → nút chính
+      const btn = (await page.$('#nextQ:not([disabled]), #gotIt:not([disabled])')) || (await page.$('#lsnNext:not([disabled]), #lsnGo:not([disabled])')) || (await page.locator('#view button').filter({ hasText: /don.t know|show answer|skip/i }).locator('visible=true').first().elementHandle({ timeout: 600 }).catch(() => null)) || (await page.$('#lsnCheck:not([disabled]):not([hidden])')) || (await (async () => { const q = await page.evaluate(() => ((document.querySelector('#lsnBub') || document.querySelector('#view') || {}).innerText || '').slice(0, 60)); tries = q === lastQ ? tries + 1 : 0; lastQ = q; const os = await page.$$('[data-o]'); if (!os.length) return null; const lines = await page.evaluate(() => (document.getElementById('view') || document.body).innerText.split('\n').map(x => x.trim().toLowerCase())); for (const o of os) { const w = ((await o.getAttribute('data-o').catch(() => '')) || '').toLowerCase(); if (w && lines.includes(w)) return o; } for (const o of os) { const tx = (await o.getAttribute('data-o').catch(() => '')) || ''; if (tx.length > 3 && known.some(k => k.includes(tx))) return o; } return os[tries % os.length]; })()) || (await page.$('[data-lk-primary]:not([disabled]), #view .btn.primary:not([disabled])'));
+      if (!btn) break; await btn.evaluate(e => e.click()).catch(() => {}); taps++; await page.waitForTimeout(700);
+    }
+    fs.appendFileSync(`${OUT}/first-lesson.txt`, `${vn} ${scheme}\n${log.join('\n')}\n`);
+  } catch (e) { /* ảnh bài đầu là phụ, không chặn */ }
   const list = [...ROUTES.slice(1).map(r => [r, null]), ...STATES];
   for (const [r, st] of list) {
     errs.length = 0;
