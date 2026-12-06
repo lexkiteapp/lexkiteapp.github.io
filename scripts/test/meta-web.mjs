@@ -34,7 +34,7 @@ function client(ls, { region = 'eea', nav = {}, cfg = '123456789012345', lang = 
     body: { appendChild: e => { banner = e; calls.banner++; } }, getElementById: () => banner, createElement: () => el(), dispatchEvent() {} };
   const g = { addEventListener: (t, f) => { calls.listeners[t] = f; }, requestIdleCallback: f => f(), location: { search: '', origin: 'https://lexkite.com', pathname: '/en/', protocol: 'https:' } }; g.self = g;
   const fetchF = async u => { calls.fetches.push(u); if (/^\/cpack\/meta\/mp\/[a-z]{2}\.json$/.test(u)) return { ok: true, json: async () => ['q', 'n', 'a', 'x', 'o', 'k', 'p'] }; return u === '/api/rg' ? { ok: !!region, json: async () => ({ r: region }) } : { ok: true, json: async () => (cfg ? { meta_pixel: cfg } : {}) }; };
-  vm.runInNewContext(rd('web/cpack/meta/pixel.js'), { self: g, document: doc, fetch: fetchF, Date, JSON, Array, Uint8Array, localStorage: { getItem: k => (k in ls ? ls[k] : null), setItem: (k, v) => { ls[k] = v; } },
+  vm.runInNewContext(rd('web/packs/meta/pixel.js'), { self: g, document: doc, fetch: fetchF, Date, JSON, Array, Uint8Array, localStorage: { getItem: k => (k in ls ? ls[k] : null), setItem: (k, v) => { ls[k] = v; } },
     navigator: { sendBeacon: (u, b) => { calls.beacons.push(JSON.parse(b)); return true; }, ...nav }, crypto: { getRandomValues: a => a.fill(7) }, setTimeout: f => f(), location: g.location, URL, Event: class {} }, { filename: 'meta-pixel.js' });
   return { g, calls, ls, banner: () => banner };
 }
@@ -70,6 +70,6 @@ for (const [name, ls, o] of [['Mỹ + GPC', {}, { region: 'us', nav: { globalPri
 ok(WEB_EVENTS.every(x => /^[A-Za-z]+$/.test(x)), 'tên sự kiện chuẩn');
 const hd = rd('web/_headers'); ok(/script-src[^;]*connect\.facebook\.net/.test(hd) && /connect-src[^;]*www\.facebook\.com/.test(hd), 'CSP cho phép connect.facebook.net (script) + www.facebook.com (connect)');
 for (const l of ['en', 'vi']) { const pv = rd(`content/legal/${l}/privacy.html`); ok(/Meta Pixel/.test(pv) && /_fbp/.test(pv) && /Do Not Track/i.test(pv), `privacy ${l}: khai báo Meta Pixel, cookie _fbp, DNT/GPC`); ok(/IP/.test(pv.slice(pv.indexOf('Meta Pixel'))), `privacy ${l}: mục web nêu rõ gửi IP/user-agent cho Meta`); }
-ok(rd('web/js/native.js').includes('cpack/meta/pixel.js') && !rd('web/app/index.html').includes('meta-pixel') && !/fbq|facebook/.test(rd('web/app/index.html')), 'app nạp meta-pixel.js lười từ native.js (ngoài khung), không nhúng mã Meta trong index.html');
+ok(rd('web/js/native.js').includes('packs/meta/pixel.js') && !rd('web/app/index.html').includes('meta-pixel') && !/fbq|facebook/.test(rd('web/app/index.html')), 'app nạp meta-pixel.js lười từ native.js (ngoài khung), không nhúng mã Meta trong index.html');
 console.log(fails ? `✗ meta-web: ${fails} lỗi / ${n}` : `✓ meta-web: ${n} kiểm tra đạt (đồng ý mới nạp, dedup event_id, không PII, URL sạch, CSP, chính sách)`);
 process.exit(fails ? 1 : 0);

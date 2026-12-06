@@ -35,7 +35,7 @@ if (process.env.UIA_BANNER) {
     await pg.addInitScript(() => { Object.defineProperty(navigator, 'webdriver', { get: () => false }); }); // meta-pixel.js tắt khi webdriver (bot) – chỉ để chụp ảnh
     await pg.addInitScript(([r]) => { try { localStorage.setItem('lk.cfg', JSON.stringify({ at: Date.now(), v: { meta_pixel: '123456789012345' } })); localStorage.setItem('lk.rg', r); localStorage.setItem('lk.rgAt', String(Date.now())); } catch (e) { /* bỏ qua */ } }, [rg]);
     await pg.goto(`${BASE}/en/`, { waitUntil: 'load' }).catch(() => {});
-    await pg.addScriptTag({ url: '/cpack/meta/pixel.js' }).catch(() => {}); await pg.waitForSelector('#lk-mp', { timeout: 9000 }).catch(() => {}); await pg.addStyleTag({ content: still }).catch(() => {});
+    await pg.addScriptTag({ url: '/packs/meta/pixel.js' }).catch(() => {}); await pg.waitForSelector('#lk-mp', { timeout: 9000 }).catch(() => {}); await pg.addStyleTag({ content: still }).catch(() => {});
     const f = `${rg}-${w}-${scheme}.jpg`, m = await pg.evaluate(() => { const b = document.getElementById('lk-mp'); if (!b) return null; const r = b.getBoundingClientRect(); return { x: r.x, y: r.y, w: r.width, h: r.height, vw: innerWidth, vh: innerHeight, docW: document.documentElement.scrollWidth, btn: [...b.querySelectorAll('button')].map(x => { const q = x.getBoundingClientRect(); return [x.textContent, Math.round(q.width), Math.round(q.height)]; }) }; });
     await pg.screenshot({ path: `${OUT}/banner/${f}`, type: 'jpeg', quality: 80 }); out.push({ f, banner: !!m, ...(m || {}) }); await ctx.close();
   }
