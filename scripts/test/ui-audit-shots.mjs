@@ -34,6 +34,23 @@ if (EXT) { for (const k of Object.keys(VPS)) delete VPS[k]; Object.assign(VPS, {
 const metrics = [], shots = [];
 const still = '*,*::before,*::after{animation:none!important;transition:none!important}';
 const safe = s => s.replace(/[^a-z0-9]+/gi, '_');
+// UIA_BANNER=1 → chỉ chụp banner đồng ý Meta (docs/META-WEB.md): trang tĩnh /en/ + cấu hình/vùng giả (lk.cfg, lk.rg = eea | us) → nạp js/meta-pixel.js. 390 & 1280 × sáng/tối; fbevents.js bị chặn (không gọi Meta).
+if (process.env.UIA_BANNER) {
+  fs.mkdirSync(`${OUT}/banner`, { recursive: true }); const bb = await chromium.launch(); const out = [];
+  for (const rg of ['eea', 'us']) for (const [w, h] of [[390, 844], [1280, 800]]) for (const scheme of ['light', 'dark']) {
+    const ctx = await bb.newContext({ viewport: { width: w, height: h }, colorScheme: scheme, locale: 'en', reducedMotion: 'reduce' }), pg = await ctx.newPage();
+    await ctx.route(/connect\.facebook\.net|facebook\.com/, r => r.abort()); await noProd(ctx);
+    await pg.addInitScript(() => { Object.defineProperty(navigator, 'webdriver', { get: () => false }); }); // meta-pixel.js tắt khi webdriver (bot) – chỉ để chụp ảnh
+    await pg.addInitScript(([r]) => { try { localStorage.setItem('lk.cfg', JSON.stringify({ at: Date.now(), v: { meta_pixel: '123456789012345' } })); localStorage.setItem('lk.rg', r); localStorage.setItem('lk.rgAt', String(Date.now())); } catch (e) { /* bỏ qua */ } }, [rg]);
+    await pg.goto(`${BASE}/en/`, { waitUntil: 'load' }).catch(() => {});
+    await pg.addScriptTag({ url: '/packs/meta/pixel.js' }).catch(() => {}); await pg.waitForSelector('#lk-mp', { timeout: 9000 }).catch(() => {}); await pg.addStyleTag({ content: still }).catch(() => {});
+    const f = `${rg}-${w}-${scheme}.jpg`, m = await pg.evaluate(() => { const b = document.getElementById('lk-mp'); if (!b) return null; const r = b.getBoundingClientRect(); return { x: r.x, y: r.y, w: r.width, h: r.height, vw: innerWidth, vh: innerHeight, docW: document.documentElement.scrollWidth, btn: [...b.querySelectorAll('button')].map(x => { const q = x.getBoundingClientRect(); return [x.textContent, Math.round(q.width), Math.round(q.height)]; }) }; });
+    await pg.screenshot({ path: `${OUT}/banner/${f}`, type: 'jpeg', quality: 80 }); out.push({ f, banner: !!m, ...(m || {}) }); await ctx.close();
+  }
+  await bb.close(); fs.writeFileSync(`${OUT}/banner/metrics.json`, JSON.stringify(out, null, 1));
+  fs.writeFileSync(`${OUT}/summary.txt`, `Banner Meta: ${out.filter(o => o.banner).length}/${out.length} ảnh có banner; tràn ngang ${out.filter(o => o.docW > o.vw).length}\n`);
+  console.log('✓ banner', out.length, 'ảnh'); process.exit(out.every(o => o.banner) ? 0 : 1);
+}
 // Đo trong trang: chỉ thu số liệu thô; mọi phán xét (ngưỡng, mức) nằm ở audit() để test được không cần trình duyệt.
 async function measure(page, modal) {
   return page.evaluate(modal => {
