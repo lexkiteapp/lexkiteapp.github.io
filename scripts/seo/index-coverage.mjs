@@ -13,6 +13,9 @@ import crypto from 'crypto';
 import { fileURLToPath } from 'url';
 import { SITE, ORIGIN, getToken, call } from './gsc.mjs';
 
+// Tầng index (docs/specs/seo-index-tiers.md): có /data/seo-tiers.json → nhóm theo họ trang trên MỌI tầng (ước tính không tụt giả khi sitemap thu về tầng A)
+// + TIER_A_BUDGET lượt thêm cho tầng A (đánh dấu extra, không tính vào tỉ lệ nhóm để khỏi lệch) → reports/seo/index-status.json tỉ lệ theo tầng.
+export const TIER_A_BUDGET = 150;
 export const BUDGET = 400, MIN_PER = 4, DEADLINE_MIN = Number(process.env.INDEX_DEADLINE_MIN || 9), DROP = 0.25, STALE_DAYS = 9, KEEP = 26;
 const API = 'https://searchconsole.googleapis.com/';
 const locs = x => [...String(x).matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].trim());
@@ -37,6 +40,7 @@ export function summarize(maps, checked) {
   for (const m of maps) { const g = groups[group(m.sitemap)] ||= { urls: 0, sampled: 0, indexed: 0, states: {}, canonMismatch: 0, errors: 0 }; g.urls += m.urls.length; }
   for (const c of checked) {
     const g = groups[c.group]; if (!g) continue;
+    if (c.extra) continue;
     if (c.error) { g.errors++; continue; }
     g.sampled++; if (isIndexed(c.result)) g.indexed++;
     const st = c.result?.coverageState || c.result?.verdict || '?'; g.states[st] = (g.states[st] || 0) + 1;
@@ -54,6 +58,29 @@ export function summarize(maps, checked) {
     for (const [k, v] of Object.entries(g.states)) states[k] = (states[k] || 0) + v;
   }
   return { urls, sampled, indexed, estIndexed: est, rate: sampled ? indexed / sampled : null, states, groups, crawl, fetch };
+}
+/** seo-tiers.json → maps theo họ trang (mọi tầng) + maps tầng A + tầng của từng URL. */
+export function tierMaps(tj, origin = ORIGIN) {
+  const maps = [], aMaps = [], tierOf = new Map();
+  for (const [f, by] of Object.entries(tj.files || {})) {
+    const u = t => (by[t] || []).map(p => origin + p); for (const t of Object.keys(by)) for (const x of u(t)) tierOf.set(x, t);
+    maps.push({ sitemap: `${origin}/${f}`, urls: Object.keys(by).flatMap(u) }); if (by.A) aMaps.push({ sitemap: `${origin}/${f}`, urls: u('A') });
+  }
+  return { maps, aMaps, tierOf };
+}
+/** Tỉ lệ index theo tầng: n = số URL mỗi tầng (seo-tiers.json), checked có .tier. */
+export function tierSummary(n = {}, checked = []) {
+  const out = {};
+  for (const [t, urls] of Object.entries(n)) {
+    const c = checked.filter(x => x.tier === t && !x.error), k = c.filter(x => isIndexed(x.result)).length;
+    out[t] = { urls, sampled: c.length, indexed: k, rate: c.length ? k / c.length : null, est: c.length ? Math.round(k / c.length * urls) : null };
+  }
+  return out;
+}
+/** index-status.json: tỉ lệ theo tầng + mốc (est tầng A lần đo đầu từ ngày since) để build-sitemap-index quyết mở tầng / mở lại toàn bộ. */
+export function indexStatus(prev, date, open, tiers, since) {
+  const base = prev?.base?.since === since ? prev.base : since && date >= since && tiers.A?.est != null ? { since, date, A: tiers.A.est } : null;
+  return { date, open, tiers, base };
 }
 export const weekOf = t => { const d = new Date(String(t).slice(0, 10) + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7)); return d.toISOString().slice(0, 10); };
 /** Chẩn đoán nhu cầu crawl: tỉ lệ URL đã từng được thu thập mà lần cuối cách ngày đo > STALE_CRAWL_DAYS (không phải ngưỡng máy gác – chỉ ghi trong báo cáo). */
@@ -99,6 +126,8 @@ export function markdown(rep) {
   const s = rep.summary, L = [`# Độ phủ chỉ mục – ${rep.date}`, '', `Thuộc tính \`${SITE}\` · mẫu ${s.sampled} URL (URL Inspection API) trên ${s.urls} URL sitemap.`, '',
     `**Ước tính đã index: ${s.estIndexed} / ${s.urls} (${pct(s.rate)} mẫu)**`, '', '| Nhóm sitemap | URL | Mẫu | Index | Tỉ lệ | Ước tính index | Canonical Google ≠ mình |', '|---|---|---|---|---|---|---|'];
   for (const [k, g] of Object.entries(s.groups).sort((a, b) => b[1].urls - a[1].urls)) L.push(`| ${k} | ${g.urls} | ${g.sampled} | ${g.indexed} | ${pct(g.rate)} | ${g.estIndexed ?? '–'} | ${g.canonMismatch} |`);
+  if (rep.tiers) { L.push('', `## Tầng index (mở ${rep.tiers.open}/3)`, '', '| Tầng | URL | Mẫu | Index | Tỉ lệ | Ước tính |', '|---|---|---|---|---|---|');
+    for (const [k, t] of Object.entries(rep.tiers)) if (k !== 'open') L.push(`| ${k} | ${t.urls} | ${t.sampled} | ${t.indexed} | ${pct(t.rate)} | ${t.est ?? '–'} |`); }
   L.push('', '## Trạng thái phủ (mẫu)', '', '| Trạng thái | Số URL |', '|---|---|');
   for (const [k, v] of Object.entries(s.states).sort((a, b) => b[1] - a[1])) L.push(`| ${k} | ${v} |`);
   if (s.crawl && Object.keys(s.crawl).length) {
@@ -124,11 +153,15 @@ export async function pull(sa, date, fetchImpl = fetch) {
   const token = await getToken(sa, fetchImpl), H = { authorization: `Bearer ${token}`, 'content-type': 'application/json' };
   const idx = await (await fetchImpl(`${ORIGIN}/sitemap.xml`, { headers: { 'user-agent': 'lexkite-index-coverage' } })).text();
   const children = idx.includes('<sitemapindex') ? locs(idx) : [`${ORIGIN}/sitemap.xml`];
-  const maps = await pool(children, 4, async sm => ({ sitemap: sm, urls: locs(await (await fetchImpl(sm, { headers: { 'user-agent': 'lexkite-index-coverage' } })).text()) }));
+  let tj = null; try { const r = await fetchImpl(`${ORIGIN}/data/seo-tiers.json`, { headers: { 'user-agent': 'lexkite-index-coverage' } }); if (r.ok) tj = await r.json(); } catch {}
+  const T = tj && tj.files ? tierMaps(tj) : null;
+  const maps = T ? T.maps : await pool(children, 4, async sm => ({ sitemap: sm, urls: locs(await (await fetchImpl(sm, { headers: { 'user-agent': 'lexkite-index-coverage' } })).text()) }));
   let sitemaps = [];
   try { sitemaps = (await call(fetchImpl, `${API}webmasters/v3/sites/${encodeURIComponent(SITE)}/sitemaps`, { headers: H }, 'sitemaps')).sitemap || []; } catch (e) { console.warn(`⚠ ${e.message}`); }
   // xen kẽ các nhóm (thứ tự băm) → hết giờ giữa chừng vẫn có mẫu ở mọi nhóm, không lệch về sitemap đầu danh sách
-  const picks = sample(maps, BUDGET, date).map(p => [crypto.createHash('sha1').update(date + '|' + p.url).digest('hex'), p]).sort((a, b) => a[0] < b[0] ? -1 : 1).map(([, p]) => p);
+  const base = sample(maps, T ? BUDGET - TIER_A_BUDGET : BUDGET, date), got = new Set(base.map(p => p.url));
+  const extra = T ? sample(T.aMaps, TIER_A_BUDGET, date + '|A').filter(p => !got.has(p.url)).map(p => ({ ...p, extra: true })) : [];
+  const picks = [...base, ...extra].map(p => (T ? { ...p, tier: T.tierOf.get(p.url) } : p)).map(p => [crypto.createHash('sha1').update(date + '|' + p.url).digest('hex'), p]).sort((a, b) => a[0] < b[0] ? -1 : 1).map(([, p]) => p);
   const stop = Date.now() + DEADLINE_MIN * 60e3; // 22/11: URL Inspection ~3–5 s/lượt → 600 lượt vượt timeout job; hết giờ → báo phần đã kiểm
   const checked = (await pool(picks, 4, async p => {
     if (Date.now() > stop) return null;
@@ -139,7 +172,7 @@ export async function pull(sa, date, fetchImpl = fetch) {
     } catch (e) { return { ...p, error: e.message.slice(0, 160) }; }
   })).filter(Boolean);
   if (checked.length < picks.length) console.warn(`⚠ index-coverage: hết ${DEADLINE_MIN} phút – kiểm ${checked.length}/${picks.length} URL`);
-  return { maps, sitemaps, checked };
+  return { maps, sitemaps, checked, tiers: tj ? { open: tj.open, n: tj.n } : null };
 }
 
 export function build(root, date, data) {
@@ -147,6 +180,7 @@ export function build(root, date, data) {
   const errs = data.checked.filter(c => c.error);
   if (data.checked.length && errs.length === data.checked.length) throw new Error(`URL Inspection lỗi mọi lượt: ${errs[0].error}`);
   const rep = { date, site: SITE, summary, sitemaps: (data.sitemaps || []).map(({ path: p, lastDownloaded, errors, warnings, isPending, contents }) => ({ path: p, lastDownloaded, errors: Number(errors || 0), warnings: Number(warnings || 0), isPending, contents })), checked: data.checked, alerts: [] };
+  if (data.tiers) rep.tiers = { open: data.tiers.open, ...tierSummary(data.tiers.n, data.checked) };
   rep.alerts = alerts(root, date, summary);
   return rep;
 }
@@ -155,6 +189,8 @@ export function write(root, date, rep) {
   const dir = path.join(root, 'reports/seo'); fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, `index-${date}.json`), JSON.stringify(rep, null, 1) + '\n');
   fs.writeFileSync(path.join(dir, `index-${date}.md`), markdown(rep));
+  if (rep.tiers) { const { open, ...t } = rep.tiers, f = path.join(dir, 'index-status.json'), cfg = readJson(path.join(root, 'content/seo/tiers.json'));
+    fs.writeFileSync(f, JSON.stringify(indexStatus(readJson(f), date, open, t, cfg?.since), null, 1) + '\n'); }
   const keep = latest(dir, /^index-(\d{4}-\d{2}-\d{2})\.json$/).slice(KEEP).map(f => f.slice(6, 16));
   for (const d of keep) for (const e of ['json', 'md']) fs.rmSync(path.join(dir, `index-${d}.${e}`), { force: true });
 }
