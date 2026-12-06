@@ -103,6 +103,9 @@
     uA: ['js/usage/adv.js'],
     uS: ['js/usage/struct.js'],
     uC: ['js/usage/pair.js'],
+    esl: ['js/i18n/en/espr.js', 'js/tlpl.js', 'cpack/tl-placement/es.js'], // 🧭 xếp lớp khóa es (tlpl.js, docs/specs/target-placement.md)
+    frl: ['js/i18n/en/espr.js', 'js/tlpl.js', 'cpack/tl-placement/fr.js'], // 🧭 xếp lớp khóa fr (tlpl.js, docs/specs/target-placement.md)
+    ptl: ['js/i18n/en/espr.js', 'js/tlpl.js', 'cpack/tl-placement/pt.js'], // 🧭 xếp lớp khóa pt (tlpl.js, docs/specs/target-placement.md)
     placement: ['js/placement.js'], // 🧭 Kiểm tra đầu vào thích ứng (ước tính band + khoảng tin cậy)
     outcome: ['js/i18n/en/outcomes.js', 'js/writecheck-rules.js', 'cpack/outcomes/forms.js', 'cpack/outcomes-app/outcomes-core.js', 'cpack/outcomes-app/outcomes.js'],
     // 🇪🇸 Luyện tiếng TBN (spanish-course.md W2b); dữ liệu cpack/es
