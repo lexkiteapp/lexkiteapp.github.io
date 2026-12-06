@@ -92,3 +92,6 @@
 - [i18n-review-2026-10-16.md](i18n-review-2026-10-16.md) — Nhật ký rà soát bản dịch 16/10/2026 cho các chuỗi bị back-translation gắn cờ (OK/WRONG); đọc khi: tra quyết định dịch cũ
 - [target-placement](specs/target-placement.md) — Xếp lớp + test-out mỗi cấp (≥ 80 %) + kiểm tra cuối unit cho es/fr/pt/ja (TARGET-PARITY P3); đọc khi làm `placement.json` của khóa đích.
 - [GAP-JA-KO.md](GAP-JA-KO.md) — Bảng khoảng cách đo được ja/ko so với tiếng Anh (từ, ngữ pháp, đề, đọc/nghe, UI, điểm) + 8 lô lấp xếp hạng; đọc khi: chọn việc kế cho khóa ja/ko
+- [korean-ui-shell](specs/korean-ui-shell.md) — Nối UI ko (path-ui, gói cl/dr/dy/gx/px/từ, dòng ko/ja ở day-ui/pron-ui) + khung bài can-do/tự đánh giá/ôn cuối ngưỡng → SRS, chia ~12 PR (spec chưa duyệt); đọc khi làm GAP-JA-KO lô 4
+- [jp-ko-listening](specs/jp-ko-listening.md) — 聴解/듣기 nghe hiểu JLPT N2 / TOPIK II: schema câu nghe TOPIK, văn nguồn mở + TTS Open JTalk/Supertonic dựng trên CI, cổng ASR (spec chưa duyệt); đọc khi làm nghe ja/ko
+- [reports/seo-traffic-2026-12-05.md](reports/seo-traffic-2026-12-05.md) — chẩn đoán vì sao Google chưa mang người tới, mốc 30/90/180 ngày; đọc khi chọn việc SEO tháng 12
