@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lexkite — Reading Part 3 (dark – dark-from-light.mjs)</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: "#FFF7EA",
+            "card-white": "#FFFFFF",
+            "beige-border": "#E6DCCB",
+            "beige-ledge": "#DED4C4",
+            "deep-teal": "#0F3D3E",
+            "secondary-ink": "#45555A",
+            "teal-primary": "#2BA39A",
+            "teal-selected": "#187770",
+            "teal-tint": "#DDF1EE",
+            "coral-cta": "#F2553B",
+            "amber-cta": "#FFB054",
+            "coral-ledge": "#B53A22",
+            "dark-ink": "#1A0E0B"
+          },
+          fontFamily: {
+            sans: ["Plus Jakarta Sans", "system-ui", "sans-serif"]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background-color: #1D2F33;
+      color: #D7E5E9;
+      -webkit-font-smoothing: antialiased;
+    }
+    .tactile-card {
+      box-shadow: 0 4px 0 0 #0E191C;
+    }
+    .tactile-btn {
+      box-shadow: 0 4px 0 0 #0E191C;
+      transition: transform 120ms ease, box-shadow 120ms ease, background-color 150ms ease, border-color 150ms ease;
+    }
+    .tactile-btn:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 0 #0E191C;
+    }
+    .tactile-btn-selected {
+      box-shadow: 0 4px 0 0 #12514D;
+    }
+    .tactile-btn-selected:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 0 #12514D;
+    }
+    .tactile-cta {
+      background: #FF7A4D;
+      box-shadow: 0 5px 0 0 #B53A22;
+      transition: transform 120ms ease, box-shadow 120ms ease;
+    }
+    .tactile-cta:active {
+      transform: translateY(3px);
+      box-shadow: 0 2px 0 0 #B53A22;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen bg-[#1D2F33] flex justify-center">
+<div class="w-full max-w-[390px] min-h-screen flex flex-col bg-[#1D2F33] relative">
+<!-- Top Focus Header -->
+<header class="sticky top-0 z-20 bg-[#1D2F33]/95 backdrop-blur-sm px-4 pt-3 pb-2.5 flex items-center gap-3">
+<button aria-label="Close" class="w-11 h-11 min-w-[44px] min-h-[44px] rounded-xl bg-[#162528] border-2 border-[#33494F] tactile-btn flex items-center justify-center text-[#D7E5E9] shrink-0" type="button">
+<span class="material-symbols-outlined text-[22px]" data-icon="close">close</span>
+</button>
+<div class="flex-1 h-3 bg-[#33494F] rounded-full overflow-hidden p-[2px]">
+<div aria-valuemax="32" aria-valuemin="1" aria-valuenow="14" class="h-full bg-[#2BA39A] rounded-full transition-all duration-300" role="progressbar" style="width: 44%;"></div>
+</div>
+</header>
+<!-- Main Scrollable Content -->
+<main class="flex-1 px-4 pt-1 pb-28 flex flex-col gap-4">
+<!-- Meta Row: Progress Label & Timer Chip -->
+<div class="flex items-center justify-between gap-2">
+<p class="text-[12px] leading-4 font-extrabold tracking-[0.03em] text-[#A3B9B7]">
+          Reading · Part 3 · Question 14 of 32
+        </p>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#162528] border-2 border-[#33494F] text-[#D7E5E9] shrink-0">
+<span class="material-symbols-outlined text-[15px] text-[#5FD0C4]" data-icon="schedule">schedule</span>
+<span class="text-[12px] leading-4 font-extrabold tabular-nums">12:45</span>
+</div>
+</div>
+<!-- Reading Passage Card -->
+<section class="bg-[#162528] rounded-2xl border-2 border-[#33494F] tactile-card p-4">
+<p class="text-[14.5px] leading-[1.6] font-medium text-[#D7E5E9]">
+          Last Saturday morning, twelve local volunteers gathered at Elm Street Park to clear overgrown paths and prepare new garden beds. Although a family workshop was scheduled for the afternoon, the group worked steadily through the morning.
+          <span class="bg-[#10302F] text-[#D7E5E9] font-semibold px-1.5 py-0.5 rounded-md">Because dark clouds were moving in from the west, they finished planting the herbs an hour ahead of schedule</span>
+          just before heavy rain began to fall.
+        </p>
+</section>
+<!-- Question & Answer Options -->
+<section class="flex flex-col gap-3">
+<h1 class="text-[17px] leading-[1.35] font-extrabold text-[#D7E5E9]">
+          Why did the volunteers finish their main work early?
+        </h1>
+<div aria-label="Answer options" class="flex flex-col gap-2.5" id="options-list" role="radiogroup">
+<!-- Option A -->
+<button aria-checked="false" class="option-btn w-full min-h-[56px] rounded-2xl bg-[#162528] border-2 border-[#33494F] tactile-btn px-3.5 py-3 flex items-center gap-3 text-left" data-option="A" role="radio" type="button">
+<span class="option-chip w-8 h-8 rounded-lg bg-[#1D2F33] border border-[#33494F] text-[#D7E5E9] text-[13px] font-extrabold flex items-center justify-center shrink-0">
+              A
+            </span>
+<span class="flex-1 text-[14px] leading-[1.35] font-semibold text-[#D7E5E9]">
+              They wanted to attend a family workshop.
+            </span>
+<span class="option-check material-symbols-outlined text-[20px] text-[#5FD0C4] hidden shrink-0" data-icon="check">check</span>
+</button>
+<!-- Option B (SELECTED) -->
+<button aria-checked="true" class="option-btn w-full min-h-[56px] rounded-2xl bg-[#10302F] border-2 border-[#187770] tactile-btn tactile-btn-selected px-3.5 py-3 flex items-center gap-3 text-left" data-option="B" role="radio" type="button">
+<span class="option-chip w-8 h-8 rounded-lg bg-[#187770] border border-[#187770] text-[#FFFFFF] text-[13px] font-extrabold flex items-center justify-center shrink-0">
+              B
+            </span>
+<span class="flex-1 text-[14px] leading-[1.35] font-bold text-[#D7E5E9]">
+              They completed the beds before the rain arrived.
+            </span>
+<span class="option-check material-symbols-outlined text-[20px] text-[#5FD0C4] shrink-0" data-icon="check">check</span>
+</button>
+<!-- Option C -->
+<button aria-checked="false" class="option-btn w-full min-h-[56px] rounded-2xl bg-[#162528] border-2 border-[#33494F] tactile-btn px-3.5 py-3 flex items-center gap-3 text-left" data-option="C" role="radio" type="button">
+<span class="option-chip w-8 h-8 rounded-lg bg-[#1D2F33] border border-[#33494F] text-[#D7E5E9] text-[13px] font-extrabold flex items-center justify-center shrink-0">
+              C
+            </span>
+<span class="flex-1 text-[14px] leading-[1.35] font-semibold text-[#D7E5E9]">
+              They ran out of herbs to plant in the park.
+            </span>
+<span class="option-check material-symbols-outlined text-[20px] text-[#5FD0C4] hidden shrink-0" data-icon="check">check</span>
+</button>
+<!-- Option D -->
+<button aria-checked="false" class="option-btn w-full min-h-[56px] rounded-2xl bg-[#162528] border-2 border-[#33494F] tactile-btn px-3.5 py-3 flex items-center gap-3 text-left" data-option="D" role="radio" type="button">
+<span class="option-chip w-8 h-8 rounded-lg bg-[#1D2F33] border border-[#33494F] text-[#D7E5E9] text-[13px] font-extrabold flex items-center justify-center shrink-0">
+              D
+            </span>
+<span class="flex-1 text-[14px] leading-[1.35] font-semibold text-[#D7E5E9]">
+              They had to clear the paths before lunch.
+            </span>
+<span class="option-check material-symbols-outlined text-[20px] text-[#5FD0C4] hidden shrink-0" data-icon="check">check</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom Action Bar -->
+<footer class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-[#1D2F33]/95 backdrop-blur-sm border-t border-[#33494F] px-4 py-3 flex items-center gap-3 z-20">
+<button class="h-12 min-h-[48px] px-4 rounded-2xl bg-[#162528] border-2 border-[#33494F] tactile-btn flex items-center justify-center gap-1.5 text-[#D7E5E9] text-[14px] font-extrabold shrink-0" id="flag-btn" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="flag">flag</span>
+<span>Flag</span>
+</button>
+<button class="flex-1 h-12 min-h-[48px] rounded-2xl tactile-cta text-[#1A0E0B] text-[15px] font-extrabold tracking-[0.01em] flex items-center justify-center" type="button">
+        Check
+      </button>
+</footer>
+</div>
+<script>
+    const optionButtons = document.querySelectorAll('.option-btn');
+    optionButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        optionButtons.forEach((other) => {
+          other.setAttribute('aria-checked', 'false');
+          other.classList.remove('bg-[#10302F]', 'border-[#187770]', 'tactile-btn-selected');
+          other.classList.add('bg-[#162528]', 'border-[#33494F]');
+          const chip = other.querySelector('.option-chip');
+          chip.classList.remove('bg-[#187770]', 'border-[#187770]', 'text-[#FFFFFF]');
+          chip.classList.add('bg-[#1D2F33]', 'border-[#33494F]', 'text-[#D7E5E9]');
+          const check = other.querySelector('.option-check');
+          check.classList.add('hidden');
+        });
+
+        btn.setAttribute('aria-checked', 'true');
+        btn.classList.remove('bg-[#162528]', 'border-[#33494F]');
+        btn.classList.add('bg-[#10302F]', 'border-[#187770]', 'tactile-btn-selected');
+        const chip = btn.querySelector('.option-chip');
+        chip.classList.remove('bg-[#1D2F33]', 'border-[#33494F]', 'text-[#D7E5E9]');
+        chip.classList.add('bg-[#187770]', 'border-[#187770]', 'text-[#FFFFFF]');
+        const check = btn.querySelector('.option-check');
+        check.classList.remove('hidden');
+      });
+    });
+
+    const flagBtn = document.getElementById('flag-btn');
+    flagBtn.addEventListener('click', () => {
+      const isFlagged = flagBtn.classList.toggle('bg-[#10302F]');
+      flagBtn.classList.toggle('bg-[#162528]', !isFlagged);
+      flagBtn.classList.toggle('border-[#187770]', isFlagged);
+      flagBtn.classList.toggle('border-[#33494F]', !isFlagged);
+    });
+  </script>
+</body></html>

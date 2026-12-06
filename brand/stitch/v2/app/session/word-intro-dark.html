@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lexkite - New Word (dark – dark-from-light.mjs)</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary": "#003733",
+            "secondary-fixed": "#ffdad3",
+            "inverse-on-surface": "#263236",
+            "on-tertiary": "#402e00",
+            "outline-variant": "#3d4947",
+            "background": "#091518",
+            "on-surface": "#d8e5e9",
+            "surface-variant": "#2b373a",
+            "tertiary-fixed": "#ffdf9e",
+            "on-secondary-fixed-variant": "#900f00",
+            "surface-container-high": "#202c2f",
+            "on-primary-container": "#00322e",
+            "tertiary-container": "#ba8b00",
+            "surface-container": "#162125",
+            "on-secondary-fixed": "#3f0300",
+            "primary-fixed-dim": "#6bd8ce",
+            "inverse-surface": "#d8e5e9",
+            "on-secondary": "#660800",
+            "on-error-container": "#ffdad6",
+            "tertiary-fixed-dim": "#f4bf40",
+            "surface-container-highest": "#2b373a",
+            "secondary-fixed-dim": "#ffb4a6",
+            "on-tertiary-fixed": "#261a00",
+            "on-primary-fixed-variant": "#00504b",
+            "on-error": "#690005",
+            "primary": "#6bd8ce",
+            "inverse-primary": "#006a64",
+            "on-tertiary-container": "#392900",
+            "secondary-container": "#981201",
+            "surface-dim": "#091518",
+            "on-surface-variant": "#bcc9c7",
+            "surface-container-lowest": "#051013",
+            "error": "#ffb4ab",
+            "on-secondary-container": "#ffa493",
+            "on-tertiary-fixed-variant": "#5b4300",
+            "surface-tint": "#6bd8ce",
+            "primary-fixed": "#88f5ea",
+            "error-container": "#93000a",
+            "secondary": "#ffb4a6",
+            "surface-bright": "#2f3b3e",
+            "primary-container": "#2ba39a",
+            "on-primary-fixed": "#00201e",
+            "tertiary": "#f4bf40",
+            "surface": "#091518",
+            "on-background": "#d8e5e9",
+            "surface-container-low": "#121d20",
+            "outline": "#879391"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {},
+          "fontFamily": {
+            "headline": [
+              "Plus Jakarta Sans"
+            ],
+            "display": [
+              "Plus Jakarta Sans"
+            ],
+            "body": [
+              "Plus Jakarta Sans"
+            ],
+            "label": [
+              "Plus Jakarta Sans"
+            ]
+          },
+          "fontSize": {}
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #1D2F33;
+      color: #D7E5E9;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 600, 'GRAD' 0, 'opsz' 24;
+    }
+
+    .bright-surface {
+      background-color: #1D2F33;
+    }
+
+    .tactile-card {
+      background-color: #162528;
+      border: 2px solid #33494F;
+      box-shadow: 0 5px 0 #0E191C;
+      border-radius: 16px;
+    }
+
+    .tactile-btn-secondary {
+      background-color: #162528;
+      border: 2px solid #33494F;
+      box-shadow: 0 4px 0 #0E191C;
+      transition: transform 100ms ease, box-shadow 100ms ease;
+    }
+
+    .tactile-btn-secondary:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 #0E191C;
+    }
+
+    .tactile-btn-teal {
+      background-color: #2BA39A;
+      border: 2px solid #12514D;
+      box-shadow: 0 4px 0 #12514D;
+      color: #FFFFFF;
+      transition: transform 100ms ease, box-shadow 100ms ease;
+    }
+
+    .tactile-btn-teal:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 #12514D;
+    }
+
+    .tactile-btn-primary {
+      background-color: #FF7A4D;
+      border: 2px solid #B53A22;
+      box-shadow: 0 6px 0 #B53A22;
+      color: #1A0E0B;
+      border-radius: 16px;
+      transition: transform 100ms ease, box-shadow 100ms ease;
+    }
+
+    .tactile-btn-primary:active {
+      transform: translateY(3px);
+      box-shadow: 0 3px 0 #B53A22;
+    }
+
+    .teacher-slot-box {
+      background-color: #2A3F44;
+      border: 2px dashed #33494F;
+      border-radius: 16px;
+    }
+
+    .speech-bubble {
+      background-color: #162528;
+      border: 2px solid #33494F;
+      box-shadow: 0 3px 0 #0E191C;
+      border-radius: 14px;
+    }
+
+    .placeholder-art-box {
+      background-color: #2A3F44;
+      border: 2px solid #33494F;
+      border-radius: 16px;
+    }
+
+    .progress-track {
+      background-color: #33494F;
+    }
+
+    .progress-fill {
+      background-color: #2BA39A;
+    }
+
+    .text-muted-teal {
+      color: #A3B9B7;
+    }
+
+    .text-deep-ink {
+      color: #D7E5E9;
+    }
+
+    .text-deep-teal {
+      color: #5FD0C4;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bright-surface min-h-screen flex justify-center">
+<div class="w-full max-w-[390px] min-h-screen flex flex-col relative bright-surface">
+<!-- Top Bar: Focus Mode -->
+<header class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-50 h-14 px-4 flex items-center justify-between gap-3 bright-surface">
+<button aria-label="Close" class="w-11 h-11 -ml-2 flex items-center justify-center rounded-full text-deep-teal hover:bg-white/10 active:translate-y-0.5 transition-transform duration-100" type="button">
+<span class="material-symbols-outlined text-[26px]" data-icon="close">close</span>
+</button>
+<div aria-valuemax="100" aria-valuemin="0" aria-valuenow="25" class="flex-1 h-3 rounded-full progress-track overflow-hidden" role="progressbar">
+<div class="h-full w-1/4 rounded-full progress-fill transition-all duration-300"></div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 pt-16 pb-28 px-4 flex flex-col gap-4">
+<!-- Small Label -->
+<p class="text-xs font-extrabold tracking-wider text-muted-teal">
+        New word 1 of 4
+      </p>
+<!-- Large Rounded Tactile Card -->
+<section class="tactile-card p-5 flex flex-col items-center text-center">
+<!-- Square Picture Placeholder Area -->
+<div aria-hidden="true" class="w-36 h-36 placeholder-art-box mb-4 flex items-center justify-center"></div>
+<!-- Word -->
+<h1 class="text-[36px] leading-[42px] font-extrabold text-deep-ink tracking-tight">
+          coffee
+        </h1>
+<!-- IPA -->
+<p class="text-base font-semibold text-muted-teal mt-1">
+          /ˈkɒfi/
+        </p>
+<!-- Audio Controls Row -->
+<div class="flex items-center justify-center gap-3 mt-4 mb-5">
+<button aria-label="Listen" class="w-12 h-12 rounded-full tactile-btn-teal flex items-center justify-center" id="btn-audio-normal" type="button">
+<span class="material-symbols-outlined text-[24px]" data-icon="volume_up">volume_up</span>
+</button>
+<button class="h-11 px-4 rounded-xl tactile-btn-secondary flex items-center justify-center gap-1.5 text-sm font-bold text-deep-ink" id="btn-audio-slow" type="button">
+<span class="material-symbols-outlined text-[20px] text-deep-teal" data-icon="slow_motion_video">slow_motion_video</span>
+<span>Slow</span>
+</button>
+</div>
+<!-- Divider -->
+<div class="w-full h-[2px] bg-[#33494F] mb-4"></div>
+<!-- Meaning in Learner's Language -->
+<p class="text-xl font-extrabold text-deep-teal mb-2">
+          cà phê
+        </p>
+<!-- Short Example Sentence -->
+<p class="text-base font-medium text-deep-ink leading-relaxed">
+          I drink <strong class="font-extrabold">coffee</strong> every morning.
+        </p>
+</section>
+<!-- Teacher Slot + Speech Bubble -->
+<div class="flex items-center gap-3 mt-1">
+<div aria-label="TEACHER" class="w-14 h-14 shrink-0 teacher-slot-box"></div>
+<div class="speech-bubble px-4 py-2.5 flex-1">
+<p class="text-sm font-bold text-deep-ink leading-snug">
+            Listen, then say it
+          </p>
+</div>
+</div>
+</main>
+<!-- Sticky Bottom CTA -->
+<footer class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] px-4 pb-5 pt-3 bright-surface">
+<button class="w-full h-14 tactile-btn-primary text-lg font-extrabold tracking-tight flex items-center justify-center" id="btn-got-it" type="button">
+        Got it
+      </button>
+</footer>
+</div>
+<script>
+    (function () {
+      const normalBtn = document.getElementById('btn-audio-normal');
+      const slowBtn = document.getElementById('btn-audio-slow');
+      const gotItBtn = document.getElementById('btn-got-it');
+
+      function pulseButton(el) {
+        el.classList.add('scale-95');
+        setTimeout(() => el.classList.remove('scale-95'), 150);
+      }
+
+      normalBtn.addEventListener('click', () => pulseButton(normalBtn));
+      slowBtn.addEventListener('click', () => pulseButton(slowBtn));
+      gotItBtn.addEventListener('click', () => pulseButton(gotItBtn));
+    })();
+  </script>
+</body></html>

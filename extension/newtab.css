@@ -106,3 +106,8 @@ button, input { font: inherit; color: inherit; }
 .qz-msg { min-height: 1.4em; margin-top: 8px; color: var(--ink); font-size: .85rem; }
 .qz-skip { min-height: 44px; padding: 0 14px; }
 @media (prefers-reduced-motion: reduce) { .qz-bar i { transition: none; } }
+
+/* vùng chạm ≥44px thật (không dùng ::after vì chồng lên nút kề) */
+.nt-card .btn, .nt-card .spk, .nt-card button:not(.btn) { min-height: 44px; }
+.nt-card button:not(.btn):not(.spk):not(.ex) { display: inline-flex; align-items: center; }
+.nt-foot a, .nt-foot button { display: inline-flex; align-items: center; min-height: 44px; }
