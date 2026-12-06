@@ -109,6 +109,6 @@ Như `spanish-course.md` §6 cho ko: mọi phần ở §1 đủ TOPIK 1→6, qua
 1. ko: giải thích ngữ pháp 170 × 15 + cổng `gx-check`.
 2. ko: từ → ≥ 3.000 (artifact run 47045600211, rồi `target-content` tl=ko).
 3. ko: đề TOPIK I–II tự soạn (W5).
-4. ko: ngữ pháp TOPIK 5–6 (~70 điểm) + câu điền từ.
+4. ko: ngữ pháp TOPIK 5–6 (~70 điểm) + câu điền từ. **Đợt 1 (06/12): 10 điểm C1 (TOPIK 5) × 15 ngôn ngữ + 30 câu điền từ + Can-do; còn ~60 điểm C1–C2.**
 5. ja: bài đọc N2–N1 + đề JLPT thêm + câu điền từ (sau khi #2840 gộp).
 6. ja/ko: mở rộng kho từ; ko UI/lộ trình (W4, W7).
