@@ -94,6 +94,8 @@
       const lose = remoteWins ? mine : c;
       const cx = [...(win.contexts || []), ...(lose.contexts || []).filter(x => !(win.contexts || []).some(y => y.text === x.text))].slice(0, 5);
       if (cx.length || win.contexts) win.contexts = cx; // không thêm contexts: [] → gộp lũy đẳng, không "đổi" giả
+      const rl = [...new Set([...(mine.rl || []), ...(c.rl || [])])].sort((x, y) => x - y).slice(-50); // nhật ký ôn: hợp 2 máy
+      if (rl.length) win.rl = rl;
       out[k] = win;
     }
     // Thẻ đã xóa (ở bất kỳ thiết bị nào) sau lần hoạt động cuối → bỏ

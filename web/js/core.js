@@ -154,6 +154,8 @@
       return out;
     },
 
+    // Nhật ký ôn (card.rl): mỗi lượt = giây*4 + điểm 0–3, giữ 50 lượt mới nhất; gộp đồng bộ = hợp (sync.js, iOS, Android)
+    log(c, grade, now = Date.now()) { c.rl = [...(c.rl || []), Math.floor(now / 1000) * 4 + grade].slice(-50); },
     review(s, grade, now = Date.now(), noFuzz) {
       s = ensureFsrs({ step: 0, ...s });
       const G = grade + 1, r = SRS.retentionTarget;

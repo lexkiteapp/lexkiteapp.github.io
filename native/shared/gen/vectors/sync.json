@@ -1220,6 +1220,178 @@
       }
     },
     {
+      "name": "same card: review log (rl) union across devices",
+      "local": {
+        "cards": {
+          "pollution": {
+            "word": "pollution",
+            "imageCredit": null,
+            "added": 1768910400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 0,
+              "reps": 0,
+              "lapses": 0,
+              "due": 1768910400000,
+              "last": null,
+              "step": 0
+            },
+            "mod": 1771934400000,
+            "rl": [
+              100,
+              206,
+              311
+            ],
+            "L": 1
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "remote": {
+        "cards": {
+          "pollution": {
+            "word": "pollution",
+            "imageCredit": null,
+            "added": 1768910400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 0,
+              "reps": 0,
+              "lapses": 0,
+              "due": 1768910400000,
+              "last": null,
+              "step": 0
+            },
+            "mod": 1772280000000,
+            "rl": [
+              100,
+              250
+            ],
+            "L": 1
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      },
+      "out": {
+        "cards": {
+          "pollution": {
+            "word": "pollution",
+            "imageCredit": null,
+            "added": 1768910400000,
+            "srs": {
+              "ef": 2.5,
+              "interval": 0,
+              "reps": 0,
+              "lapses": 0,
+              "due": 1768910400000,
+              "last": null,
+              "step": 0
+            },
+            "mod": 1772280000000,
+            "rl": [
+              100,
+              206,
+              250,
+              311
+            ],
+            "L": 1
+          }
+        },
+        "deleted": {},
+        "stats": {
+          "days": {},
+          "newToday": {
+            "day": "",
+            "n": 0
+          }
+        },
+        "game": {
+          "xp": 0,
+          "days": {},
+          "total": {
+            "reviews": 0,
+            "newWords": 0,
+            "quizzes": 0,
+            "perfect": 0,
+            "matches": 0,
+            "spoken": 0,
+            "readings": 0,
+            "listens": 0,
+            "lookups": 0
+          },
+          "best": {},
+          "badges": {},
+          "questsDone": {},
+          "unitDone": {},
+          "freezes": 0,
+          "freezeAt": 0,
+          "frozen": {},
+          "listenDone": {},
+          "grammarDone": {},
+          "pronDone": {},
+          "listenBest": {},
+          "rtype": {},
+          "readDone": {}
+        },
+        "settings": {},
+        "settingsAt": 0
+      }
+    },
+    {
       "name": "same card: contexts union (winner first)",
       "local": {
         "cards": {

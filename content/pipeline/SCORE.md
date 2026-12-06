@@ -26,10 +26,10 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Ngang EN es | **41.9** | 40.1 | 41.9% | 100% | 0 |
 | Ngang EN fr | **46.4** | 46.4 | 46.4% | 100% | 0 |
 | Ngang EN ja | **49.7** | 49.7 | 49.7% | 100% | 0 |
-| Ngang EN ko | **35.7** | 34.8 | 35.7% | 100% | 0 |
+| Ngang EN ko | **37.1** | 34.8 | 37.1% | 100% | 0 |
 | Ngang EN pt | **40** | 40 | 40% | 100% | 0 |
 | Ngôn ngữ đích | **99.8** | 99.8 | 0% | 100% | 0 |
-| Đích ngang tiếng Anh | **42.7** | 42.2 | 0% | 100% | 0 |
+| Đích ngang tiếng Anh | **43** | 42.2 | 0% | 100% | 0 |
 
 ## Kho từ
 
@@ -187,8 +187,8 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 2908 / 3000 | 97% | 30 |
 | điểm ngữ pháp A1–B2 (chưa làm) | 170 / 165 | 100% | 10 |
-| câu điền từ (3/điểm) (chưa làm) | 540 / 495 | 100% | 15 |
-| mục Can-do (15 ngôn ngữ) (chưa làm) | 180 / 150 | 100% | 10 |
+| câu điền từ (3/điểm) (chưa làm) | 570 / 495 | 100% | 15 |
+| mục Can-do (15 ngôn ngữ) (chưa làm) | 190 / 150 | 100% | 10 |
 | cuộc gọi AI A1→B2+ (chưa làm) | 25 / 24 | 100% | 10 |
 | chủ đề phát âm (chưa làm) | 8 / 8 | 100% | 5 |
 | kiểm tra cấp độ trong khóa (chưa làm) | 40 / 40 | 100% | 8 |
@@ -288,14 +288,14 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
 | từ qua cổng (C1) | 2908 / 5000 | 58% | 15 |
-| điểm ngữ pháp A1–C2 | 180 / 230 | 78% | 8 |
-| bài tập ngữ pháp (10/điểm) | 540 / 2300 | 23% | 15 |
-| giải thích ngữ pháp sâu (≥ 400 ký tự) (chưa làm) | 22 / 230 | 10% | 12 |
+| điểm ngữ pháp A1–C2 | 190 / 230 | 83% | 8 |
+| bài tập ngữ pháp (10/điểm) | 570 / 2300 | 25% | 15 |
+| giải thích ngữ pháp sâu (≥ 400 ký tự) (chưa làm) | 32 / 230 | 14% | 12 |
 | câu ví dụ dịch 15 ngôn ngữ (chưa làm) | 0 / 5000 | 0% | 10 |
 | truyện ngắn có câu hỏi (chưa làm) | 0 / 30 | 0% | 10 |
 | cuộc gọi AI | 25 / 48 | 52% | 10 |
 | chủ đề phát âm | 8 / 12 | 67% | 5 |
-| mục Can-do A1–C2 | 180 / 230 | 78% | 5 |
+| mục Can-do A1–C2 | 190 / 230 | 83% | 5 |
 
 ## Ngang EN pt
 
