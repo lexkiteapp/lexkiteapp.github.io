@@ -43,7 +43,7 @@ quiz: [
   }
 ]
 ---
-Muốn hiểu **cách tính điểm IELTS**, bạn chỉ cần nhớ ba điều. Thứ nhất, mỗi kỹ năng (Listening, Reading, Writing, Speaking) có một band riêng từ 0 đến 9. Thứ hai, điểm overall là trung bình cộng của bốn band đó, làm tròn tới 0.5 gần nhất. Thứ ba, band mô tả năng lực tiếng Anh của bạn chứ không phải tỷ lệ phần trăm câu đúng. Hiểu ba điều này, bạn sẽ biết cần đặt mục tiêu thế nào, kỹ năng nào đang kéo điểm xuống, và giờ học kế tiếp nên dồn vào đâu.
+Muốn hiểu **cách tính điểm IELTS**, bạn chỉ cần nhớ ba điều. Thứ nhất, mỗi kỹ năng (Listening, Reading, Writing, Speaking) có một band riêng từ 0 đến 9. Thứ hai, điểm overall là trung bình cộng của bốn band đó, làm tròn tới 0.5 gần nhất. Thứ ba, band mô tả năng lực tiếng Anh của bạn chứ không phải tỷ lệ phần trăm câu đúng. Hiểu ba điều này, bạn sẽ biết cần đặt mục tiêu thế nào, kỹ năng nào đang kéo điểm xuống, và giờ học kế tiếp nên dồn vào đâu. Một số trường còn nhận Duolingo English Test với thang 10–160, xem [Duolingo English Test là gì](/vi/blog/duolingo-english-test-la-gi/).
 
 (IELTS là nhãn hiệu của chủ sở hữu tương ứng. Lexkite là ứng dụng học độc lập, mọi ví dụ trong bài đều do chúng tôi tự viết.)
 
