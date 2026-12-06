@@ -93,11 +93,11 @@ Lệnh/tệp: `node scripts/content-qa/lkf-check.mjs` (en: 585 mục tiêu, `lo`
 | Chuẩn | en | ja | ko | gap / P |
 |---|---|---|---|---|
 | (1) LKF + `lo` theo `tl`: điểm có `lo` trỏ `content/framework/lkf.json` | grammar 112/112 bài có `lo` (lo-map); inventory 295/300 có `lessons` | ✅ 302/302 (`content/target/ja/lo-map.json`; can-do 15 ngôn ngữ 302/302) | ✅ 190/190 (`content/target/ko/lo-map.json`; can-do 15 ngôn ngữ 190/190) | xong cho ja + ko: `lkf-check --tl <tl>` (nhóm theo `tl`, test `scripts/test/lkf.mjs`, vào `suite.txt` + `sources.json`); P 8 |
-| (2a) giải thích ≥ 400 ký tự | 112 bài đủ 9 bước (TARGET-PARITY §1) | 30/302 (trung vị 226 ký tự) | 22/180 (trung vị 371) | 272 / 158 điểm; P 6 |
-| (2b) công thức riêng · ≥ 2 lỗi hay gặp · ≥ 2 ví dụ | bước "Ghép công thức/Bắt lỗi/Cách dùng" | `gx` chỉ có `t`+`x` (không trường riêng): công thức 0, lỗi 0; thô: 70 nhắc công thức/101 nhắc lỗi (regex); ví dụ 1/điểm + 6 cloze | 0, 0; thô: 32/107; ví dụ 1/điểm + 3 cloze | cần trường có cấu trúc; P 7 |
-| (2c) "vì sao sai" từng nhiễu | `learnability` g = 92,5 % (grammar) | 0/1.812 cloze có `why` | 0/540 | P 7 |
-| (2d) ≥ 8 dạng bài | 7 dạng lesson + chính tả, sửa lỗi, nghe… (TARGET-PARITY §1) | 1 (cloze) | 1 (cloze) + đọc TOPIK | 7 dạng so với 1; P 8 |
-| `parity:<tl>` / learnability áp cho tl | grammar 97,3 · tổng 94,5 (112 bài) | CHƯA có: 0 bài được chấm (`learnability.mjs` chỉ đọc kho en); `parity:ja` chỉ đếm deep 30/230 | deep 22/230 | thêm tiêu chí vào `parity:<tl>`, chỉ cộng, đo đạt/230 điểm (en chuẩn PSTD 230); P 8 |
+| (2a) giải thích ≥ 400 ký tự | 112 bài đủ 9 bước (TARGET-PARITY §1) | 40/302 (lô 0 +10; trung vị 226 ký tự) | 42/190 (32 trước lô 0, +10) | 262 / 148 điểm; lô 10 điểm/tl ([spec](specs/grammar-6part-tl.md)); P 6 |
+| (2b) công thức riêng · ≥ 2 lỗi hay gặp · ≥ 2 ví dụ | bước "Ghép công thức/Bắt lỗi/Cách dùng" | trường có cấu trúc (`formula`, `mistakes`, `examples` ở inventory; `mw` ở gx 15 ngôn ngữ): 10/302 | 10/190 | `grammar-6part.mjs --tl` (chưa chuyển = đếm); P 7 |
+| (2c) "vì sao sai" từng nhiễu | `learnability` g = 92,5 % (grammar) | `ow` từng phương án nhiễu × 15 ngôn ngữ: 10/302 điểm (60 cloze) | 10/190 (30 cloze) | P 7 |
+| (2d) ≥ 8 dạng bài | 7 dạng lesson + chính tả, sửa lỗi, nghe… (TARGET-PARITY §1) | 1 (cloze) | 1 (cloze) + đọc TOPIK | 7 dạng so với 1; luật ≥ 8 bài + 7 dạng CHỈ BÁO CÁO tới khi có engine bài tập tl (lô 4); P 8 |
+| `parity:<tl>` / learnability áp cho tl | grammar 97,3 · tổng 94,5 (112 bài) | CHƯA có: 0 bài được chấm (`learnability.mjs` chỉ đọc kho en); `parity:ja` deep 40/230 + dòng "6 phần" 10/230 (trọng số 0) | deep 42/230 + "6 phần" 10/230 | thêm tiêu chí vào `parity:<tl>`, chỉ cộng, đo đạt/230 điểm (en chuẩn PSTD 230); P 8 |
 | (3a) can-do đầu bài | `can_do_en` + `lo` mỗi bài | dữ liệu có (302), bài/UI chưa hiện (chưa có route lesson ja) | dữ liệu có (180), chưa UI | P 6 |
 | (3b) bài sản sinh tự đánh giá | grammar j = 100 % (112/112) | 0 bài | 0 bài | P 6 |
 | (3c) bài ôn cuối có ngưỡng → SRS | b (lặp giãn cách) 100 % grammar; vocab 83,8 | chỉ nhãn "Thêm {n} từ vào Ôn tập" ở gói ngày `dy` (từ, không ngưỡng); 0 bài | 0 | P 6 |
