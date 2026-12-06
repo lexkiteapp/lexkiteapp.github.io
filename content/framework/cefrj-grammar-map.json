@@ -1,0 +1,425 @@
+{
+ "_doc": "Bản đối chiếu tay: mã mục CEFR-J Grammar Profile (cột ID) → id điểm trong grammar-inventory.json. [] = chưa có điểm tương ứng (thiếu). Mục con (vd 1-1) kế thừa mục cha. Chỉ chứa mã, không chứa dữ liệu CEFR-J. Nguồn: CEFR-J Grammar Profile 20180315, Tono Laboratory, TUFS (openlanguageprofiles/olp-en-cefrj), dùng thương mại được khi ghi nguồn.",
+ "map": {
+  "1": [
+   "be-present"
+  ],
+  "2": [
+   "be-present"
+  ],
+  "3": [
+   "be-present"
+  ],
+  "4": [
+   "be-present"
+  ],
+  "5": [
+   "be-present"
+  ],
+  "6": [
+   "possessive-adjectives"
+  ],
+  "7": [
+   "object-pronouns"
+  ],
+  "8": [
+   "this-that-these-those"
+  ],
+  "10": [
+   "it-empty-subject"
+  ],
+  "11": [
+   "this-that-these-those"
+  ],
+  "12": [
+   "this-that-these-those"
+  ],
+  "13": [
+   "a-an"
+  ],
+  "14": [
+   "the-basic"
+  ],
+  "15": [
+   "some-any-basic"
+  ],
+  "16": [
+   "determiners-each-every-all"
+  ],
+  "17": [],
+  "18": [
+   "much-many-a-lot-of"
+  ],
+  "21": [
+   "prepositions-place-basic",
+   "prepositions-time-basic"
+  ],
+  "22": [
+   "possessive-pronouns"
+  ],
+  "23": [
+   "reflexive-basic"
+  ],
+  "24": [
+   "indefinite-pronouns"
+  ],
+  "25": [
+   "one-ones"
+  ],
+  "26": [],
+  "27": [
+   "reflexive-each-other"
+  ],
+  "29": [],
+  "31": [
+   "indefinite-pronouns"
+  ],
+  "32": [
+   "frequency-adverbs-basic"
+  ],
+  "33": [
+   "very-really"
+  ],
+  "34": [
+   "sentence-adverbs"
+  ],
+  "35": [
+   "frequency-adverbs-basic"
+  ],
+  "37": [
+   "as-as"
+  ],
+  "38": [
+   "comparatives-short"
+  ],
+  "39": [
+   "comparatives-long"
+  ],
+  "40": [
+   "superlatives"
+  ],
+  "41": [
+   "superlatives"
+  ],
+  "42": [
+   "comparison-advanced"
+  ],
+  "43": [
+   "too-enough-basic"
+  ],
+  "46": [
+   "so-such-that"
+  ],
+  "51": [
+   "comparatives-modifiers"
+  ],
+  "53": [
+   "emphatic-do"
+  ],
+  "55": [
+   "phrasal-verbs-separable"
+  ],
+  "56": [
+   "phrasal-verbs-separable"
+  ],
+  "57": [
+   "phrasal-verbs-separable"
+  ],
+  "58": [
+   "be-present"
+  ],
+  "59": [
+   "present-simple-routines"
+  ],
+  "60": [
+   "present-simple-third-person"
+  ],
+  "61": [
+   "present-continuous-now"
+  ],
+  "62": [
+   "present-perfect-experience-basic"
+  ],
+  "63": [
+   "present-perfect-continuous"
+  ],
+  "64": [
+   "past-be"
+  ],
+  "65": [
+   "past-simple-regular-basic"
+  ],
+  "66": [
+   "past-continuous-background"
+  ],
+  "67": [
+   "past-perfect"
+  ],
+  "69": [
+   "going-to-plans-basic",
+   "will-offers-decisions"
+  ],
+  "70": [
+   "future-continuous",
+   "future-perfect"
+  ],
+  "73": [
+   "passive-present-past"
+  ],
+  "75": [
+   "passive-other-tenses"
+  ],
+  "76": [
+   "passive-present-past"
+  ],
+  "79": [
+   "passive-other-tenses"
+  ],
+  "82": [
+   "passive-other-tenses"
+  ],
+  "85": [
+   "passive-advanced"
+  ],
+  "87": [
+   "causative-have-get"
+  ],
+  "88": [
+   "want-to-infinitive"
+  ],
+  "89": [
+   "verb-gerund-infinitive"
+  ],
+  "91": [
+   "passive-gerund-infinitive"
+  ],
+  "93": [
+   "too-enough-infinitive"
+  ],
+  "95": [
+   "infinitive-of-purpose"
+  ],
+  "99": [
+   "modal-nuance"
+  ],
+  "101": [
+   "want-to-infinitive"
+  ],
+  "103": [
+   "verb-object-infinitive"
+  ],
+  "105": [
+   "gerund-subject-object"
+  ],
+  "106": [
+   "verb-gerund-infinitive"
+  ],
+  "108": [
+   "passive-gerund-infinitive"
+  ],
+  "110": [
+   "dependent-prepositions-verbs",
+   "gerund-subject-object"
+  ],
+  "112": [
+   "like-ing"
+  ],
+  "114": [
+   "verb-object-infinitive"
+  ],
+  "117": [
+   "imperatives-basic"
+  ],
+  "120": [
+   "lets-suggestions"
+  ],
+  "121": [
+   "be-able-to"
+  ],
+  "122": [
+   "going-to-plans-basic"
+  ],
+  "123": [
+   "can-ability"
+  ],
+  "124": [
+   "could-past-ability"
+  ],
+  "127": [
+   "have-to-must-basic"
+  ],
+  "129": [
+   "may-might-possibility-basic"
+  ],
+  "132": [
+   "may-might-possibility-basic"
+  ],
+  "135": [
+   "must-have-to-contrast"
+  ],
+  "136": [
+   "need-neednt"
+  ],
+  "139": [
+   "should-advice-basic"
+  ],
+  "140": [
+   "used-to-basic"
+  ],
+  "141": [
+   "will-offers-decisions"
+  ],
+  "142": [
+   "would-like"
+  ],
+  "144": [
+   "modal-perfect-continuous"
+  ],
+  "145": [
+   "past-deduction"
+  ],
+  "146": [
+   "there-is-are"
+  ],
+  "149": [],
+  "150": [
+   "and-but-or"
+  ],
+  "152": [
+   "reported-statements"
+  ],
+  "153": [
+   "indirect-questions"
+  ],
+  "154": [
+   "noun-clauses-that-wh"
+  ],
+  "155": [
+   "when-before-after"
+  ],
+  "156": [
+   "first-conditional"
+  ],
+  "157": [
+   "time-clauses"
+  ],
+  "160": [
+   "purpose-so-that"
+  ],
+  "161": [
+   "because-basic",
+   "contrast-although"
+  ],
+  "162": [
+   "noun-clauses-that-wh"
+  ],
+  "167": [],
+  "168": [
+   "ing-ed-adjectives-basic"
+  ],
+  "169": [
+   "participle-clauses"
+  ],
+  "170": [
+   "ing-ed-adjectives-basic"
+  ],
+  "171": [
+   "reduced-relative"
+  ],
+  "172": [
+   "defining-relative"
+  ],
+  "173": [
+   "defining-relative"
+  ],
+  "174": [
+   "defining-relative"
+  ],
+  "175": [
+   "defining-relative"
+  ],
+  "176": [
+   "defining-relative"
+  ],
+  "177": [
+   "defining-relative"
+  ],
+  "178": [
+   "defining-relative"
+  ],
+  "179": [
+   "relative-omit"
+  ],
+  "181": [
+   "non-defining-relative"
+  ],
+  "183": [
+   "whatever-however"
+  ],
+  "184": [
+   "relative-advanced"
+  ],
+  "185": [],
+  "186": [],
+  "188": [
+   "whatever-however"
+  ],
+  "189": [
+   "question-prepositions-end"
+  ],
+  "194": [
+   "basic-word-order"
+  ],
+  "196": [
+   "basic-word-order"
+  ],
+  "200": [
+   "reported-statements"
+  ],
+  "201": [
+   "say-tell"
+  ],
+  "202": [
+   "indirect-questions"
+  ],
+  "203": [
+   "reported-questions"
+  ],
+  "206": [
+   "verb-object-infinitive"
+  ],
+  "207": [
+   "causative-have-get"
+  ],
+  "209": [
+   "reported-commands"
+  ],
+  "213": [
+   "participle-clauses"
+  ],
+  "215": [
+   "second-conditional"
+  ],
+  "235": [
+   "wh-questions-basic"
+  ],
+  "237": [
+   "subject-object-questions"
+  ],
+  "239": [
+   "wh-questions-basic"
+  ],
+  "245": [
+   "wh-questions-basic"
+  ],
+  "246": [
+   "how-questions"
+  ],
+  "247": [
+   "how-questions"
+  ],
+  "249": [
+   "can-requests"
+  ]
+ }
+}
