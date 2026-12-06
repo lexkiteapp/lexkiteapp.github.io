@@ -5,6 +5,7 @@ import path from 'node:path';
 import { chromium, webkit } from 'playwright';
 import { devices } from 'playwright';
 import { serve } from './stitch-screens.mjs';
+import { apiOffline } from './lib/api-offline.mjs';
 const ROOT = path.resolve(process.argv[2] || 'web'), which = (process.argv[3] || 'webkit,chromium').split(',');
 const PROJECTS = { webkit: [webkit, 'iPhone 13'], chromium: [chromium, 'Pixel 7'] };
 function wav(sec) {
@@ -55,7 +56,7 @@ async function run(browser, opts, mode) {
   await ctx.close();
 }
 for (const w of which) {
-  const [bt, dev] = PROJECTS[w], browser = await bt.launch();
+  const [bt, dev] = PROJECTS[w], browser = apiOffline(await bt.launch());
   for (const mode of ['norange', 'allfail']) { console.log(`${w} · ${mode}`); await run(browser, devices[dev], mode); }
   await browser.close();
 }
