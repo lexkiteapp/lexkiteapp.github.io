@@ -19,7 +19,7 @@ import { espeakUK } from './espeak.mjs';
 import { parseCmu, pickPron, heteronym, ipaAgrees } from './cmu.mjs';
 import { loadRefs, checkEntry } from '../ipa-check.mjs';
 // nguồn câu NGƯỜI VIẾT theo tiền tố id TSV (tatoeba-native/simplewiki.py --prefix/commonvoice.py) – 08/11 thêm Wikivoyage/Wikinews/Wikibooks
-const EX_SRC = [[/^\d+$/, 'tatoeba'], [/^cv/, 'commonvoice'], [/^wv\d/, 'wikivoyage'], [/^wnw\d/, 'wikinews'], [/^wb\d/, 'wikibooks'], [/^wvs\d/, 'wikiversity'], [/^ew\d/, 'wikipedia'], [/^sw\d/, 'simplewiki']];
+const EX_SRC = [[/^\d+$/, 'tatoeba'], [/^cv/, 'commonvoice'], [/^wv\d/, 'wikivoyage'], [/^wnw\d/, 'wikinews'], [/^wb\d/, 'wikibooks'], [/^wvs\d/, 'wikiversity'], [/^ew\d/, 'wikipedia'], [/^voa\d/, 'voa'], [/^sw\d/, 'simplewiki']];
 const exSrc = id => (EX_SRC.find(([r]) => r.test(String(id))) || [0, 'simplewiki'])[1];
 const VI_AI3 = process.env.LX_VI_AI3 === '1';   // làn vi-AI3 (xem HUM bên dưới)
 const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d; };
@@ -43,7 +43,9 @@ if (SN > 1) C.items = C.items.filter(e => shardOf(kk(e), SN) === SI);
 const CK = new Set(C.items.map(kk)), byW = new Map(); for (const e of C.items) if (!done.has(kk(e)) && !byW.has(e.w)) byW.set(e.w, kk(e));
 retry.items = [...new Set(retry.items.map(k => SN > 1 && shardOf(k, SN) !== SI ? k : CK.has(k) ? k : byW.get(k.split('#')[0]) || k))]; // mục của shard khác giữ nguyên khoá // đổi khoá cũ ngay → lưu lại đúng khoá, gỡ được khi đạt
 const want = new Set(retry.items.filter(k => CK.has(k)));
-let pool = C.items.filter(e => !done.has(kk(e)) && !want.has(kk(e))); // từ làm lại KHÔNG tính vào N từ mới
+// owner 6/12: đích 12–13k – đuôi C2 xếp SAU mọi cấp A1–C1 (ổn định, chỉ đổi thứ tự; cổng không đổi)
+const c2Last = l => [...l].sort((a, b) => (a.cefr === 'C2') - (b.cefr === 'C2'));
+let pool = c2Last(C.items.filter(e => !done.has(kk(e)) && !want.has(kk(e)))); // từ làm lại KHÔNG tính vào N từ mới
 const FRESH_ALL = pool; let RT_ALL = [];
 if (WORDS) { const want = JSON.parse(fs.readFileSync(WORDS, 'utf8')).items, miss = [];
   pool = want.map(k => { const [w, p] = k.split('#'); return C.items.find(e => e.w === w && e.pos === p) || C.items.find(e => e.w === w) || (miss.push(k), null); }).filter(Boolean);
@@ -59,7 +61,7 @@ if (WORDS) { const want = JSON.parse(fs.readFileSync(WORDS, 'utf8')).items, miss
 // trong 1 lượt ≈ 20 giờ ≫ timeout 200 phút → mất cả lượt); retry nhiều hơn N thì lượt sau làm tiếp
 // 03/11 (sản lượng 336 → 35 → 15 mục/ngày): retry đứng TRƯỚC và chiếm trọn N – 3.641 mục rớt-vi/ví-dụ làm lại (requeue --funnel 01/11) nuốt cả lượt, ứng viên MỚI không bao giờ tới
 // (cùng dải Zipf 3,5: 0,67 ở 30/10 → 0,11 ở 01/11 → 0,06 ở 02/11). Hạn ngạch: retry ≤ RETRY_SHARE × N (lib.mjs mixPool); thiếu ứng viên mới thì retry lấp chỗ trống, không bỏ phí lượt.
-if (!NORETRY && !WORDS) { const inPool = new Set(pool.map(kk)); const seenW = new Set(); const rt = C.items.filter(e => want.has(kk(e)) && !done.has(kk(e)) && !inPool.has(kk(e)) && !seenW.has(kk(e)) && seenW.add(kk(e))).map(e => (e._retry = true, e)); RT_ALL = rt;
+if (!NORETRY && !WORDS) { const inPool = new Set(pool.map(kk)); const seenW = new Set(); const rt = c2Last(C.items.filter(e => want.has(kk(e)) && !done.has(kk(e)) && !inPool.has(kk(e)) && !seenW.has(kk(e)) && seenW.add(kk(e))).map(e => (e._retry = true, e))); RT_ALL = rt;
   pool = mixPool(rt, pool, N, +arg('--retry-share', process.env.LX_RETRY_SHARE || RETRY_SHARE)); stat.retry = pool.filter(e => e._retry).length; stat.retryWait = rt.length - stat.retry; }
 console.log(`lexicon-expand ${BATCH}: ${pool.length} từ (đã có ${done.size}) · bands ${JSON.stringify(pool.reduce((o, e) => (o[e.band] = (o[e.band] || 0) + 1, o), {}))}`);
 
@@ -89,6 +91,19 @@ function runExamples(list) { if (!list.length || !TAT || !fs.existsSync(TAT)) re
 // → không gọi AI, không vào hàng duyệt, giữ nguyên trong ứng viên/retry (nguồn tăng thì lượt sau tự qua). Quét tiếp tới khi đủ N (≤ --pre-scan × N). Cổng KHÔNG đổi. Tắt: --no-prefilter.
 const KC = new Map(); const kaikkiC = async e => { if (!KC.has(kk(e))) KC.set(kk(e), await kaikki(e.w, e.pos, stat)); return KC.get(kk(e)); };
 const PRE = !WORDS && !PILOT && !DRY && !process.argv.includes('--no-prefilter'), PRE_SCAN = +arg('--pre-scan', 6);
+// --count (6/12): CHỈ ĐẾM ứng viên đủ nguồn người viết theo CEFR rồi thoát (không AI, không ghi repo); --extra <tsv> = đo thêm một nguồn câu mới trên cùng mẫu
+if (process.argv.includes('--count')) {
+  const all = [...RT_ALL, ...FRESH_ALL]; await pmap(all, 10, kaikkiC);
+  const measure = () => { for (const k of Object.keys(EXT)) delete EXT[k]; runExamples(all); const t = {}, ok = [];
+    for (const e of all) { const h = humanSrc(e, KC.get(kk(e)) || {}, WV[kk(e)], EXT[kk(e)]), r = t[e.cefr] ||= { n: 0, vi: 0, ex2: 0, both: 0, profile: 0 };
+      r.n++; if (h.vi) r.vi++; if (h.ex >= 2) r.ex2++; if (h.vi && h.ex >= 2) { r.both++; if (e.cefrSrc !== 'freq') r.profile++; ok.push(kk(e)); } }
+    return { t, ok }; };
+  const base = measure(); console.log(`count base: ${all.length} ứng viên (retry ${RT_ALL.length}) · đủ nguồn ${base.ok.length} · ${JSON.stringify(base.t)}`);
+  const out = { n: all.length, retry: RT_ALL.length, base };
+  if (arg('--extra')) { fs.appendFileSync(TAT, fs.readFileSync(arg('--extra'))); const x = measure(), had = new Set(base.ok), gained = x.ok.filter(k => !had.has(k));
+    console.log(`count extra: đủ nguồn ${x.ok.length} (+${gained.length}) · ${JSON.stringify(x.t)}`); console.log(`count gained: ${gained.join(',')}`); out.extra = x; out.gained = gained; }
+  fs.mkdirSync('reports', { recursive: true }); fs.writeFileSync('reports/lexicon-count.json', JSON.stringify(out)); process.exit(0);
+}
 if (PRE) { stat.pre = { scanned: 0, noVi: 0, noEx: 0 };
   const scan = async (list, need) => { const keep = []; let i = 0;
     while (keep.length < need && i < list.length && i < need * PRE_SCAN) { const ch = list.slice(i, i + Math.max(2 * (need - keep.length), 100)); i += ch.length;
