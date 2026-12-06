@@ -1,0 +1,25 @@
+{
+ "objectives": 585,
+ "cells": 36,
+ "cellsOk": 36,
+ "minCell": 16,
+ "objectivesUsed": 144,
+ "coverage": {
+  "grammar": {
+   "items": 190,
+   "tagged": 190,
+   "pct": 100
+  },
+  "cando": {
+   "items": 190,
+   "tagged": 190,
+   "pct": 100
+  }
+ },
+ "total": {
+  "items": 380,
+  "tagged": 380,
+  "pct": 100
+ },
+ "errors": 0
+}
