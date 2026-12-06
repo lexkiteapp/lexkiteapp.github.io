@@ -16,3 +16,10 @@
 - Bảng kênh (`channelData`, `refCount`) chỉ đọc `org IS NULL` – số kênh không đổi.
 - `funnel-digest` (08:05 VN): bảng theo nguồn – máy mới hôm qua → câu đầu → xong bài 1 → D1 (nhóm hôm kia) → D7+ (nhóm 8 ngày trước) → chia sẻ; top 8 nguồn + other; trừ máy tự động. Endpoint gọi `guardBackground` (D1 ≥ 50 % → 429, CI bỏ lượt). Test: `scripts/test/funnel-source.mjs` (trùng thiết bị, múi giờ, top-N, chỉ mục).
 - Giới hạn: chỉ máy trong mẫu beacon (`hit_rate`); nhóm hôm kia có thể chưa đủ D1 với máy múi giờ Mỹ lúc 08:05 VN.
+
+## D0 – Đo theo nhóm cờ (06/12, docs/plans/beat-duolingo-plan.md D0)
+- Máy khách `web/js/d0.js` (gói lười `d0`, nạp cùng `sync`; khung app không tăng): chỉ máy trong mẫu `hit_rate`; bọc `App.reward` (mọi câu/bài được chấm). Beacon `t:'d0'`: `r` máy mới (1 lần, ngày nhóm = ngày địa phương đầu tiên) · `a` câu được chấm đầu tiên của ngày · `s` cuối phiên với số giây học. Máy có ngày học trước D0 → nhóm `old` (chỉ phút/phiên). Không vid, không nội dung trả lời.
+- Máy chủ (`_funnel.js d0Rows`, gọi từ `hit.js`): số đếm gộp `ext_events` `d0:<r0|a0|a1|a7|u|s|m>:<all|p:|l:|w:|f:>`; r0/a*n* ghi ở **ngày nhóm**, u/s/m ở ngày học. ≤ 16 dòng/beacon, 40 beacon/giờ/IP.
+- Công thức (`_retention.js d0Shape`): D*n* = Σ a*n* ÷ Σ r0 trên ngày nhóm đã đủ *n* ngày tuổi (28 ngày nhóm). Phút/ngày = Σ giây học (khoảng giữa hai câu > 90 s bị bỏ) ÷ Σ máy·ngày học (7 ngày, trung bình). Phiên/ngày = Σ phiên có trả lời ÷ Σ máy·ngày học.
+- `funnel-digest`: bảng D0 theo tuần nhóm · nền tảng · ngôn ngữ (top 6) · cờ bật/đối chứng (`App.retArm`, `App.ux1Arm`; cờ mới = thêm 1 dòng trong `d0.js flags`). Test `scripts/test/d0.mjs` (múi giờ −12…+14, nhóm chưa đủ tuổi, nghỉ > 90 s, mẫu, không vid).
+- Lệch brief: đơn vị là **máy** (đa số người học không đăng nhập), đo theo tài khoản cần M6; phút/ngày là trung bình (trung vị cần tổng theo ngày từng máy – để sau).

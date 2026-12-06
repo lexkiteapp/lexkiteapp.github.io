@@ -16,6 +16,7 @@
  *   { t:'q', ev:'share_<open|send|dl|inv>_<streak|result|goal|day>' }   → thẻ chia sẻ (web/js/share-card.js): kind 'cta:<ev>'
  *   { t:'q', ev:'ret_<on|off>_<seen|d7>' }                              → thử nghiệm cờ ret: ext_events kind 'ret:<ev>' (1 lượt/máy/sự kiện)
  *   { t:'q', ev:'plan_seen'|'plan_start'|'plan_done'|'resume_seen'|'resume_click' } → vòng thói quen trang chủ: ext_events kind 'hab:<ev>' (1 lượt/máy/ngày)
+ *   { t:'d0', e:'r'|'a'|'s', c, d, p, l, f:[cờ_on|off], m }            → D0 đo theo nhóm cờ (web/js/d0.js): ext_events 'd0:<chỉ số>:<chiều>' (_funnel.js d0Rows, chỉ đếm)
  *   { t:'q', ev:'quiz_view'|'quiz_done'|'quiz_cta' }                     → mini-quiz cuối bài blog: ext_events kind 'blog:<ev>' (chỉ đếm, không lưu bài/IP; 30 lượt/giờ/IP)
  * Quốc gia lấy từ Cloudflare (request.cf.country). vid = mã ngẫu nhiên trên máy người dùng, không gắn danh tính.
  * Định nghĩa (đồng bộ với Quản trị): khách = vid khác nhau · lượt xem = SUM(pages) · "ngày" = giờ Việt Nam (TZ, UTC+7) ·
@@ -27,7 +28,7 @@ import { adRows, guardOf } from './_ads.js';
 import { purgeConfig } from './config.js';
 import { readJSON } from './_body.js';
 import { landKey, normRef } from './_cpm.js';
-import { DDL as FUN_DDL, ALTER as FUN_ALTER, attrStmts, funStmt } from './_funnel.js';
+import { DDL as FUN_DDL, ALTER as FUN_ALTER, attrStmts, funStmt, d0Rows } from './_funnel.js';
 import { handleMa } from './_meta_capi.js';
 const QUIZ_EV = ['quiz_view', 'quiz_done', 'quiz_cta'];
 // Phễu lần đầu (docs/specs/retention-1211.md §22/11): Welcome → từng bước thiết lập → xong thiết lập → xong bài đầu → quay lại D1/D7 sau bài đầu (welcome.js, onboard.js, remind.js qua App.habTrack, 1 lượt/máy/ngày)
@@ -266,6 +267,11 @@ export async function onRequestPost({ request, env }) {
       } else {
         await env.DB.prepare('INSERT INTO ext_events (day, kind, n) VALUES (?1, ?2, 1) ON CONFLICT (day, kind) DO UPDATE SET n = n + 1').bind(today, ((CTA_EV.includes(b.ev) || INST_EV.includes(b.ev) || SC_EV.includes(b.ev)) ? 'cta:' : RET_EV.includes(b.ev) ? 'ret:' : UX1_EV.includes(b.ev) ? 'ux1:' : HAB_EV.includes(b.ev) ? 'hab:' : 'blog:') + b.ev).run();
       }
+    } else if (b.t === 'd0') {
+      // 📏 D0 – đo D1/D7/phút·ngày theo nhóm cờ (web/js/d0.js → _funnel.js d0Rows): chỉ số đếm gộp, ≤ 16 dòng/beacon, 40 beacon/giờ/IP
+      const rows = d0Rows(b, dayOf(now)); if (!rows.length || devOrigin(request)) return ok();
+      if (await limit('hd0:' + await sha('ip|' + (request.headers.get('CF-Connecting-IP') || '?')), 40, 3600)) return ok();
+      await env.DB.batch(rows.map(([day, kind, n]) => env.DB.prepare('INSERT INTO ext_events (day, kind, n) VALUES (?1, ?2, ?3) ON CONFLICT (day, kind) DO UPDATE SET n = n + ?3').bind(day, kind, n)));
     } else if (b.t === 'v' && VID_EV.includes(b.ev) && /^[a-z0-9_]{6,80}$/.test(b.id || '')) {
       // 🎬 Video bài học trên web (web/js/lesson-video.js): lượt xem / xem hết / câu đố đúng-sai theo clip → kind 'vid:<ev>:<id>' (Quản trị → Thư viện video → Web)
       if (await limit('hv:' + await sha('ip|' + (request.headers.get('CF-Connecting-IP') || '?')), 60, 3600)) return ok();

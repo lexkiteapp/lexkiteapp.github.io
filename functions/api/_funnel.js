@@ -126,3 +126,33 @@ export function shareData(rows, list = []) {
   const out = o.send + o.dl + o.inv;
   return { ...o, byKind: by, ...back, sendPct: pct(out, o.open), backPct: pct(back.views, out) };
 }
+
+/* ---------- D0 · Đo theo nhóm cờ (docs/specs/funnel.md §D0) ----------
+ * Beacon t:'d0' từ web/js/d0.js (tải lười, chỉ máy trong mẫu hit_rate): chỉ SỐ ĐẾM gộp trong ext_events 'd0:<chỉ số>:<chiều>' – không vid, không IP, không nội dung trả lời.
+ *   e:'r' máy mới (1 lần/máy)             → r0 ở ngày nhóm c
+ *   e:'a' câu được chấm đầu tiên của ngày d → u (máy·ngày học) ở ngày d; a<n> ở ngày nhóm c khi n = d − c ∈ {0, 1, 7}
+ *   e:'s' cuối phiên, m giây học (n:1 = lần gửi đầu của phiên trong ngày) → s (phiên) + m (giây; khoảng giữa hai câu > 90 s bị bỏ) ở ngày d
+ * c, d = ngày ĐỊA PHƯƠNG của máy (Core.todayKey); d lệch ngày VN ≤ 1, c ∈ [d − 60, d]. Máy có lịch sử trước D0: c = 'old' → chỉ u/s/m.
+ * Chiều: all · p:<nền tảng> · l:<ngôn ngữ> · w:<tuần ISO của c> · f:<cờ>_<on|off> (≤ 4 cờ). ≤ 16 dòng ghi/beacon. */
+export const D0_PLAT = ['web', 'pwa', 'ext', 'ios', 'android', 'app'], D0_LANG = ['vi', 'en', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'], D0_N = [0, 1, 7];
+const FLAG_RE = /^[a-z0-9]{1,12}_(on|off)$/;
+/** Tuần ISO (YYYY-Www) của ngày YYYY-MM-DD */
+export function isoWeek(d) {
+  const t = new Date(d + 'T00:00:00Z'), wd = (t.getUTCDay() + 6) % 7; t.setUTCDate(t.getUTCDate() - wd + 3);
+  const y = t.getUTCFullYear(), w1 = new Date(Date.UTC(y, 0, 4)), n = 1 + Math.round(((t - w1) / DAY - 3 + ((w1.getUTCDay() + 6) % 7)) / 7);
+  return `${y}-W${String(n).padStart(2, '0')}`;
+}
+/** Beacon d0 → [[ngày, kind, số]] (rỗng nếu sai). vnDay = ngày VN lúc nhận (hit.js dayOf). */
+export function d0Rows(b, vnDay) {
+  if (!b || !['r', 'a', 's'].includes(b.e)) return [];
+  const d = okLd(b.d, vnDay); if (!d) return [];
+  const old = b.c === 'old', c = old ? '' : (DAY_RE.test(b.c || '') && b.c <= d && b.c >= dAdd(d, -60) ? b.c : null);
+  if (c === null) return [];
+  const dims = ['all', ...(D0_PLAT.includes(b.p) ? ['p:' + b.p] : []), ...(D0_LANG.includes(b.l) ? ['l:' + b.l] : []), 'w:' + (old ? 'old' : isoWeek(c)),
+    ...[...new Set(Array.isArray(b.f) ? b.f.filter(x => typeof x === 'string' && FLAG_RE.test(x)) : [])].slice(0, 4).map(x => 'f:' + x)];
+  const out = [], put = (day, k, n) => { for (const x of dims) out.push([day, `d0:${k}:${x}`, n]); };
+  if (b.e === 'r') { if (old || c !== d) return []; put(c, 'r0', 1); }
+  if (b.e === 'a') { put(d, 'u', 1); const n = old ? -1 : Math.round((Date.parse(d) - Date.parse(c)) / DAY); if (D0_N.includes(n)) put(c, 'a' + n, 1); }
+  if (b.e === 's') { const m = Math.min(Math.max(Math.round(+b.m || 0), 0), 4 * 3600); if (!m) return []; if (b.n) put(d, 's', 1); put(d, 'm', m); }
+  return out;
+}
