@@ -121,6 +121,7 @@
     japr: ['packs/tl/ja/drill/dr.js'], // câu hỏi luyện tiếng Nhật (js/espr.js TLC.ja; japanese-course.md W2b), ngoài cpack
     callja: ['packs/tl/ja/cl.js'], // cuộc gọi ja (japanese-course.md W4), ngoài cpack
     esx: ['cpack/es-app/exam-ui.js'],
+    tlhub: ['cpack/es-app/hubs-ui.js'], // hub Từ vựng ngôn ngữ đích trong khung app (docs/specs/tl-hubs.md; tự nạp vhub)
     esday: ['cpack/es/dy.js', 'cpack/es-app/day-ui.js'], // từ lộ trình: web/packs/<tl>/*.json (day-ui tự tải)
     frday: ['cpack/fr/dy.js', 'cpack/es-app/day-ui.js'], // lộ trình ngày tiếng Pháp: CÙNG day-ui.js (bảng TLD theo tl)
     ptday: ['packs/tl/pt/drill/dy.js', 'cpack/es-app/day-ui.js'], // lộ trình ngày pt-BR: CÙNG day-ui.js

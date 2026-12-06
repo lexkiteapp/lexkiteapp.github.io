@@ -373,6 +373,7 @@ node scripts/target/exam-ja-reading.mjs --check --all-langs
 node scripts/test/ja-reading.mjs
 node scripts/test/pt-practice.mjs
 node scripts/test/skill-acc.mjs
+node scripts/test/tl-hubs.mjs
 node scripts/test/grammar-inventory.mjs
 node scripts/grammar/build-lazy-idx.mjs
 node scripts/test/grammar-lazy.mjs
