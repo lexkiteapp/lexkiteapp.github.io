@@ -144,7 +144,8 @@
     if (!bar) { root.insertAdjacentHTML('afterbegin', '<div class="qe-rv" role="region" aria-live="polite"></div>'); bar = $('.qe-rv', root); }
     const chips = (arr, cls) => arr.map(n => `<button type="button" class="qe-n ${cls}" data-rvq="${n.split('–')[0]}" aria-label="${esc(t('Đi tới câu {n}', { n }))}">${n}</button>`).join('');
     bar.setAttribute('aria-label', t('Câu cần xem lại'));
-    bar.innerHTML = `<span class="qe-rv-g"><b>${g.UI && g.UI.icon ? g.UI.icon('flag') : '🚩'} ${t('Xem lại sau')}</b> <span class="qe-cnt">${fl.length}</span> ${chips(fl, 'fl')}</span><span class="qe-rv-g"><b>${t('Chưa làm')}</b> <span class="qe-cnt">${unans.length}</span> ${chips(unans, '')}</span>`;
+    const was = $$('details', bar).map(d => d.open), grp = (head, n, list, k) => `<details class="qe-rv-g"${was[k] ? ' open' : ''}><summary><b>${head}</b> <span class="qe-cnt">${n}</span></summary><div class="qe-rv-l">${list}</div></details>`; // chip gập: thanh dính chỉ 1–2 dòng dù đề 30 câu
+    bar.innerHTML = grp(`${g.UI && g.UI.icon ? g.UI.icon('flag') : '🚩'} ${t('Xem lại sau')}`, fl.length, chips(fl, 'fl'), 0) + grp(t('Chưa làm'), unans.length, chips(unans, ''), 1);
   }
   function reviewBind(root) {
     if (!root || !root.querySelectorAll || root._qeRv) return; root._qeRv = 1;

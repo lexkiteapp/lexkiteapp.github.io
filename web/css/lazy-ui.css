@@ -408,7 +408,9 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 }
 
 /* Phòng thi Cambridge (cambridge.js): thanh Xem lại sau có số đếm, vùng chạm ≥ 44 px, biển báo Part 1, hàng câu Nói, Part gập, tab cuộn */
-.qe-rv-g { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--sp-1) var(--sp-2); }
+.qe-rv { max-height: 45vh; overflow: auto; }
+.qe-rv-g > summary { display: inline-flex; align-items: center; gap: var(--sp-2); min-height: 44px; cursor: pointer; }
+.qe-rv-l { display: flex; flex-wrap: wrap; gap: var(--sp-1) var(--sp-2); padding-block: var(--sp-1); }
 .qe-cnt { display: inline-flex; align-items: center; justify-content: center; min-width: 1.6em; padding: 0 .45em; border-radius: var(--r-pill); background: var(--surface-3); color: var(--text); font-weight: 700; font-size: var(--fs-sm); }
 .qe-cnt.bad { background: var(--bad-soft, var(--surface-3)); } .qe-cnt.good { background: var(--good-soft); }
 #camBody .lq-opts label, #camBody .btn.sm, #camBody .toeic-u .btn, #camBody details > summary { min-height: 44px; }
