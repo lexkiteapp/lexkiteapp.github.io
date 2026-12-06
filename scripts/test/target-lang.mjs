@@ -529,5 +529,13 @@ for (const [tl, variant] of [['zh', 'zh-CN'], ['fi', 'fi-FI']]) {
   ok(e === 'LanguageTool 503' && calls === 9, 'LT: tối đa 5 lượt rồi đỏ, không bỏ cổng');
   globalThis.fetch = real; if (was === undefined) delete process.env.LT_CACHE; else process.env.LT_CACHE = was; }
 
+// 4g. cổng chất lượng câu điền từ (drill-lib qualityItems; docs/research/target-quality-0612.md Q2): đếm đúng a–e, bản thật không vượt sổ ratchet
+{ const { qualityItems, qualityOf } = await import('../target/drill-lib.mjs'), lv = new Map([['x', 'A2']]), it = (s, a, o, en = 'T.') => ({ s, a, o, en });
+  const q = qualityItems('es', { x: [it('Ella ___ muy bien.', 'habla', ['habla', 'habla bien', 'hablo']), it('Ella ___ muy bien.', 'habla', ['habla', 'hablas', 'hablo']), it('Yo ___.', 'voy', ['hablo', 'voy', 'ir'], 'Ir "means" go.')] }, lv);
+  ok(q.a === 1 && q.c === 1 && q.d === 3 && q.e === 1 && q.n === 3, `qualityItems: ${JSON.stringify(q)}`);
+  ok(qualityItems('es', { x: [it('a ___ b c d e.', 'x', ['x', 'y', 'z']), it('b ___ b c d e.', 'x', ['y', 'x', 'z']), it('c ___ b c d e.', 'x', ['y', 'z', 'x'])] }, lv).b === 33.3, 'vị trí đáp án: tỉ lệ lớn nhất');
+  const base = readJSON('content/pipeline/target-quality-baseline.json');
+  for (const t of Object.keys(base)) { const c = qualityOf(t); ok(['a', 'b', 'c', 'd', 'e'].every(k => c[k] <= base[t][k]), `${t}: chất lượng câu điền từ vượt sổ ratchet ${JSON.stringify(c)}`); } }
+
 console.log(fails ? `✗ target-lang: ${fails}/${n} lỗi` : `✓ target-lang: ${n}/${n} đạt`);
 process.exit(fails ? 1 : 0);
