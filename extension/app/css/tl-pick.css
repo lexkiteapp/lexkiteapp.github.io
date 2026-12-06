@@ -17,7 +17,7 @@ button.tlp-row{cursor:pointer}button.tlp-row:active{transform:translateY(1px);bo
 .tlp-body{display:flex;flex-direction:column;gap:var(--sp-1);min-width:0;flex:1}.tlp-name{font-weight:800;color:var(--heading)}.tlp-sub,.tlp-cnt{color:var(--muted);font-size:var(--fs-sm)}
 .tlp-bar{display:block;height:8px;border-radius:99px;background:var(--surface-3);overflow:hidden;margin-top:var(--sp-1)}.tlp-bar i{display:block;height:100%;background:var(--done);border-radius:99px}
 .tlp-tick{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:var(--on-done);background:transparent}.tlp-row.on .tlp-tick{background:var(--done)}
-.tlp-row.soon{opacity:1;flex-wrap:wrap}.tlp-pill{align-self:flex-start;background:var(--accent-soft);color:var(--accent);border-radius:99px;padding:.1rem var(--sp-2);font-size:var(--fs-xs);font-weight:800}
+.tlp-row.soon{opacity:1;flex-wrap:wrap}.tlp-pill{align-self:flex-start;background:var(--accent-soft);color:var(--accent-text);border-radius:99px;padding:.1rem var(--sp-2);font-size:var(--fs-xs);font-weight:800}
 .tlp-notify{min-height:44px;padding:0 var(--sp-4);border:1.5px solid var(--line-2);border-radius:var(--r-pill,999px);background:var(--surface);color:var(--heading);font:inherit;font-weight:700;cursor:pointer}.tlp-notify[disabled]{color:var(--muted);cursor:default;background:var(--chip)}
 .tlp-foot{margin:var(--sp-3) 0 0;text-align:center;color:var(--muted);font-size:var(--fs-sm)}
 .tlp-card{margin:var(--sp-4) 0}.tlp-card h3{margin:0 0 var(--sp-2);font-size:var(--fs-md);color:var(--heading)}

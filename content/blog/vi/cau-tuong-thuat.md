@@ -46,7 +46,7 @@ quiz: [
 ---
 **Câu tường thuật** (reported speech, còn gọi là câu gián tiếp) là cách kể lại lời người khác mà không trích nguyên văn: *"I am tired,"* Mai said → *Mai said (that) she **was** tired.* Khi động từ tường thuật ở quá khứ (*said, told, asked*), bạn làm ba việc: **lùi thì** một bậc về quá khứ, **đổi đại từ** cho đúng người nói, và **đổi trạng từ chỉ thời gian, nơi chốn** (*today → that day, here → there*). Câu hỏi thì dùng *if/whether* hoặc từ để hỏi, đưa về trật tự câu kể; mệnh lệnh dùng *tell/ask + người + (not) to V*.
 
-Đây là chủ điểm gần như năm nào cũng có trong bài kiểm tra ở trường và đề ôn thi tốt nghiệp THPT, thường ở dạng viết lại câu. Bài dưới đây đi từng bước, kèm lỗi điển hình của người Việt và bài tập có đáp án.
+Đây là chủ điểm gần như năm nào cũng có trong bài kiểm tra ở trường và đề ôn thi tốt nghiệp THPT, thường ở dạng viết lại câu. Bài dưới đây đi từng bước, kèm lỗi điển hình của người Việt và bài tập có đáp án. Khi lùi thì, câu trực tiếp ở quá khứ đơn thường thành quá khứ hoàn thành, nên anh/chị hãy ôn trước [thì quá khứ hoàn thành](/vi/blog/thi-qua-khu-hoan-thanh/) cho chắc.
 
 ## Câu tường thuật tiếng Anh là gì
 
