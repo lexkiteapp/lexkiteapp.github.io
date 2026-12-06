@@ -30,6 +30,7 @@
 "Gọi cho Ama & Carlos":"给 Ama 和 Carlos 打电话",
 "Gọi hỏi thuê căn hộ":"打电话咨询租房",
 "Gọi ngay":"立即通话",
+"Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"来自设备端语法检查器（Harper）的额外建议。",
 "Gợi ý trả lời":"推荐回答",
 "Hoặc gõ câu trả lời…":"或者输入您的答案...",
 "Họp đầu ngày (stand-up)":"每日站会",
