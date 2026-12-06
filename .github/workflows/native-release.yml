@@ -96,7 +96,7 @@ jobs:
         run: node scripts/native/gen.mjs --check
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 21 }
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a # v4.4.3
         with: { gradle-version: '8.14.3' }
       - name: bundleRelease (ký upload key)
         working-directory: native/android
@@ -127,7 +127,7 @@ jobs:
         run: node scripts/store-metadata.mjs --check && node scripts/store-metadata.mjs --whatsnew "$RUNNER_TEMP/whatsnew" --field whatsNewNative
       - name: Đẩy Play Internal testing
         if: env.HAS_PLAY == 'true' && inputs.track != 'production'
-        uses: r0adkll/upload-google-play@v1
+        uses: r0adkll/upload-google-play@e738b9dd8f2476ea806d921b64aacd24f34515a5 # v1.1.5
         with:
           serviceAccountJsonPlainText: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
           packageName: com.lexkite.app
@@ -137,7 +137,7 @@ jobs:
           whatsNewDirectory: ${{ runner.temp }}/whatsnew
       - name: Đẩy Play Production (phát hành dần)
         if: env.HAS_PLAY == 'true' && inputs.track == 'production'
-        uses: r0adkll/upload-google-play@v1
+        uses: r0adkll/upload-google-play@e738b9dd8f2476ea806d921b64aacd24f34515a5 # v1.1.5
         with:
           serviceAccountJsonPlainText: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
           packageName: com.lexkite.app

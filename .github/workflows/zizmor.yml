@@ -1,0 +1,27 @@
+# ci-policy: no-gen – chỉ quét YAML workflow/action
+name: zizmor
+# Cổng bảo mật GitHub Actions (06/12): zizmor ghim bản + băm (scripts/ci/zizmor-req.txt), ratchet scripts/ci/zizmor.known.json.
+# Chỉ chạy khi đổi .github/**; ~30 giây (zizmor quét 278 workflow < 3 s, offline).
+on:
+  pull_request:
+    paths: ['.github/**', 'scripts/ci/zizmor-*']
+  push:
+    branches: [main]
+    paths: ['.github/**', 'scripts/ci/zizmor-*']
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency:
+  group: zizmor-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name != 'push' }}
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - name: Cài zizmor (ghim bản + băm)
+        timeout-minutes: 2
+        run: python3 -m venv "$RUNNER_TEMP/zz" && "$RUNNER_TEMP/zz/bin/pip" install -q --no-deps --require-hashes -r scripts/ci/zizmor-req.txt
+      - name: Ratchet zizmor
+        run: ZIZMOR="$RUNNER_TEMP/zz/bin/zizmor" node scripts/ci/zizmor-ratchet.mjs
