@@ -85,6 +85,9 @@
   {"id":"store-shots","area":"store","name":"Ảnh cửa hàng (Chrome/iOS/Play)","routes":[],"status":"derived","batch":"-","note":"chụp từ app/add-on thật; chụp lại sau A*/X1"},
   {"id":"gallery","area":"web","name":"web/design/gallery.html (QA nội bộ)","routes":[],"status":"skip","batch":"-"},
   {"id":"interpret","area":"app","name":"Phiên dịch: đối mặt 2 ngôn ngữ","routes":["interpret"],"status":"todo","stitch":[],"batch":"-","note":"Stitch tạo màn quá giờ 23/11 – dựng bằng token Tactile, đối chiếu lại khi Stitch trả màn (docs/INTERPRET.md)"},
-  {"id":"mediate","area":"app","name":"Trung gian: luyện chuyển ý","routes":["mediate"],"status":"pr","stitch":["9c6d553f","99b55586"],"batch":"-","note":"project 17380622463903601788 · điều phối duyệt 10/11 · khung FOCUS + card/chip/learn-bar có sẵn"}
+  {"id":"mediate","area":"app","name":"Trung gian: luyện chuyển ý","routes":["mediate"],"status":"pr","stitch":["9c6d553f","99b55586"],"batch":"-","note":"project 17380622463903601788 · điều phối duyệt 10/11 · khung FOCUS + card/chip/learn-bar có sẵn"},
+  {"id":"word-intro","area":"app","name":"Học: giới thiệu từ","routes":[],"status":"ref","stitch":["2e778aee"],"batch":"S1","ref":"brand/stitch/v2/app/session","note":"ref S0 06/12; dựng ở brief S1 (study.js runLearn + thẻ #/dict)"},
+  {"id":"session-end","area":"app","name":"Cuối phiên","routes":[],"status":"ref","stitch":["266b846e"],"batch":"S4","ref":"brand/stitch/v2/app/session","note":"ref S0 06/12; dựng ở brief S4 (session-5min PR 2)"},
+  {"id":"cambridge","area":"app","name":"Thư viện đề + làm bài Cambridge","routes":[],"status":"ref","stitch":["d7ed8bf0","9ef89355"],"batch":"S3","ref":"brand/stitch/v2/app/cambridge","note":"ref S0 06/12: hub + paper; dựng ở brief S3"}
  ]
 }
