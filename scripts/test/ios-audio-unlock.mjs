@@ -9,8 +9,8 @@ assert.ok(/const el = h\.el = borrow\(\)/.test(au), 'LKAudio.play mượn phần
 assert.ok(/NotAllowedError'\) \{[^}]*blocked\('play'\)/.test(au), 'play bị chặn → đếm + sự kiện lk-audio-blocked');
 assert.ok(/el: borrow, blocked/.test(au), 'API LKAudio.el / LKAudio.blocked');
 const ls = rd('web/js/listening.js'), ui = rd('web/js/ui.js');
-assert.ok(/el = window\.LKAudio && LKAudio\.el \? LKAudio\.el\(\) : new Audio\(\); el\.src = aUrl\(key\)/.test(ls), 'Listening Player mượn phần tử đã mồi');
-assert.ok(/NotAllowedError'\) return blockedAt\(\)/.test(ls) && /opts\.onBlocked/.test(ls) && /opts\.onSound/.test(ls), 'Listening Player: chặn → onBlocked (giữ vị trí), có tiếng → onSound');
+assert.ok(/el = window\.LKAudio && LKAudio\.el \? LKAudio\.el\(\) : new Audio\(\);/.test(ls) && /me\.src = url/.test(ls), 'Listening Player mượn phần tử đã mồi');
+assert.ok(/NotAllowedError'\) \{[^}]*return blockedAt\(\)/.test(ls) && /opts\.onBlocked/.test(ls) && /opts\.onSound/.test(ls), 'Listening Player: chặn → onBlocked (giữ vị trí), có tiếng → onSound');
 assert.ok(/audioEl = g\.LKAudio && LKAudio\.el \? LKAudio\.el\(\) : new Audio\(\); audioEl\.src = src/.test(ui), 'UI.speak (sau await) mượn phần tử đã mồi');
 // Màn thi nghe 1 lần: không ghi "Đang phát" trước khi có tiếng; chặn → nút ▶, phát tiếp từ đúng câu (chưa tính lượt nghe)
 for (const f of ['web/js/mock.js', 'web/js/listening.js', 'web/js/toeic.js']) {

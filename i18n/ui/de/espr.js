@@ -1,11 +1,16 @@
 /* UI de – espr (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["de"] = Object.assign(D["de"] || {}, {
+"Bắt đầu từ cấp {cefr}":"Auf Niveau {cefr} starten",
 "Chưa có bài cho mục này.":"Zu diesem Thema gibt es noch keine Übungen.",
 "Cấp {l}":"Stufe {l}",
 "Cẩn thận dấu (tilde): {a}":"Achte auf den Akzent: {a}",
 "Cẩn thận dấu (ã, ç, é…): {a}":"Achte auf die Akzente (ã, ç, é…): {a}",
 "Cẩn thận dấu (é, è, ç…): {a}":"Achte auf die Akzente (é, è, ç …): {a}",
 "Không tải được bài. Kiểm tra mạng rồi thử lại.":"Lektion konnte nicht geladen werden. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+"Kiểm tra trình độ {lang}":"{lang}-Einstufungstest",
+"Trình độ {lang} ước tính: {cefr}":"Geschätztes {lang}-Niveau: {cefr}",
+"{n} câu điền từ từ A1 đến B2. Lexkite xếp bạn vào đúng cấp rồi mở lộ trình {lang} từ cấp đó.":"{n} Lückentext-Fragen von A1 bis B2. Lexkite ordnet Sie dem passenden Niveau zu und öffnet Ihren {lang}-Pfad ab dort.",
 "Điền từ còn thiếu":"Fehlendes Wort ergänzen",
+"Đúng {a}/{b} câu. Lộ trình {lang} sẽ mở từ cấp {cefr}.":"{a} von {b} richtig. Ihr {lang}-Pfad beginnt auf Niveau {cefr}.",
 });
 })(typeof self !== 'undefined' ? self : this);

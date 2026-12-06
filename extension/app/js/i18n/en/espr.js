@@ -7,4 +7,9 @@
 'Cẩn thận dấu (ã, ç, é…): {a}': 'Watch the accents (ã, ç, é…): {a}',
 'Không tải được bài. Kiểm tra mạng rồi thử lại.': "Couldn't load the lesson. Check your connection and try again.",
 'Chưa có bài cho mục này.': 'No exercises for this topic yet.',
+'Kiểm tra trình độ {lang}': '{lang} level check',
+'{n} câu điền từ từ A1 đến B2. Lexkite xếp bạn vào đúng cấp rồi mở lộ trình {lang} từ cấp đó.': '{n} fill-in-the-blank questions from A1 to B2. Lexkite places you at the right level and opens your {lang} path from there.',
+'Trình độ {lang} ước tính: {cefr}': 'Estimated {lang} level: {cefr}',
+'Đúng {a}/{b} câu. Lộ trình {lang} sẽ mở từ cấp {cefr}.': '{a} of {b} correct. Your {lang} path will open at level {cefr}.',
+'Bắt đầu từ cấp {cefr}': 'Start at level {cefr}',
 }); })(typeof self !== 'undefined' ? self : this);

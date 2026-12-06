@@ -1,31 +1,112 @@
 {
  "copula-ida": {
   "t": "N이에요 / N예요 – 'là'",
-  "x": "Đuôi lịch sự dùng để nói ai đó hay cái gì đó là gì. Gắn liền sau danh từ: có patchim dùng 이에요, không patchim dùng 예요: \"저는 학생이에요.\" (Tôi là học sinh.) \"제 친구는 가수예요.\" (Bạn tôi là ca sĩ.) Câu hỏi giữ nguyên dạng, chỉ lên giọng: \"이거 책이에요?\" (Đây là sách à?) Không dùng để chỉ vị trí hay sự tồn tại (phải dùng 있어요). Phủ định không nói 안 이에요 mà nói 이 / 가 아니에요."
+  "x": "Đuôi lịch sự dùng để nói ai đó hay cái gì đó là gì. Gắn liền sau danh từ: có patchim dùng 이에요, không patchim dùng 예요: \"저는 학생이에요.\" (Tôi là học sinh.) \"제 친구는 가수예요.\" (Bạn tôi là ca sĩ.) Câu hỏi giữ nguyên dạng, chỉ lên giọng: \"이거 책이에요?\" (Đây là sách à?) Không dùng để chỉ vị trí hay sự tồn tại (phải dùng 있어요). Phủ định không nói 안 이에요 mà nói 이 / 가 아니에요. Mẹo: nhìn âm tiết cuối của danh từ; có phụ âm cuối (받침) thì dùng 이에요.",
+  "mw": [
+   "학생 kết thúc bằng phụ âm nên cần 이에요; 예요 chỉ đứng sau nguyên âm.",
+   "이에요 phủ định bằng 이 / 가 아니에요, không bao giờ dùng 안."
+  ],
+  "ow": {
+   "예요": "예요 chỉ đứng sau danh từ kết thúc bằng nguyên âm; sau phụ âm cuối dùng 이에요.",
+   "이에": "이에 chưa đủ; đuôi lịch sự luôn cần 요: 이에요.",
+   "가에요": "가 là trợ từ chủ ngữ, không thuộc đuôi 이다; không có dạng 가에요.",
+   "이에요": "이에요 chỉ đứng sau danh từ kết thúc bằng phụ âm; sau nguyên âm rút gọn thành 예요.",
+   "이예요": "이예요 là lỗi chính tả hay gặp; viết 이에요 sau phụ âm và 예요 sau nguyên âm.",
+   "은예요": "은 là trợ từ chủ đề, không ghép được với 이다, nên không có 은예요; sau nguyên âm viết 예요."
+  }
  },
  "topic-eun-neun": {
   "t": "은 / 는 – tiểu từ chủ đề",
-  "x": "Đánh dấu điều mà câu đang nói đến, gần như 'còn về...'. Có patchim dùng 은, không patchim dùng 는: \"저는 한국 사람이에요.\" (Tôi là người Hàn.) \"오늘은 바빠요.\" (Hôm nay thì tôi bận.) Còn dùng để đối chiếu: \"커피는 좋아해요. 차는 안 좋아해요.\" (Cà phê thì tôi thích. Trà thì không.) Nó thay cho 이 / 가 và 을 / 를, nhưng được thêm vào sau 에, 에서. Không gắn ngay sau từ để hỏi: hỏi 'ai làm' thì nói 누가, không nói 누구는."
+  "x": "Đánh dấu điều mà câu đang nói đến, gần như 'còn về...'. Có patchim dùng 은, không patchim dùng 는: \"저는 한국 사람이에요.\" (Tôi là người Hàn.) \"오늘은 바빠요.\" (Hôm nay thì tôi bận.) Còn dùng để đối chiếu: \"커피는 좋아해요. 차는 안 좋아해요.\" (Cà phê thì tôi thích. Trà thì không.) Nó thay cho 이 / 가 và 을 / 를, nhưng được thêm vào sau 에, 에서. Không gắn ngay sau từ để hỏi: hỏi 'ai làm' thì nói 누가, không nói 누구는. Để chọn, chỉ cần nhìn âm cuối của danh từ: 저는, 책은, 동생은.",
+  "mw": [
+   "책 kết thúc bằng phụ âm nên trợ từ chủ đề là 은, không phải 는.",
+   "Từ để hỏi hỏi thông tin mới nên đi với 이 / 가 (누가), không bao giờ đi với trợ từ chủ đề."
+  ],
+  "ow": {
+   "가": "가 là trợ từ chủ ngữ, không phải trợ từ chủ đề; hơn nữa 저 + 가 thành 제가.",
+   "은": "은 đứng sau phụ âm cuối; sau nguyên âm như 저 dùng 는.",
+   "이": "이 là trợ từ chủ ngữ, không phải trợ từ chủ đề mà câu này cần.",
+   "는": "는 đứng sau nguyên âm; sau phụ âm cuối như 책 hay 생 dùng 은.",
+   "를": "를 đánh dấu tân ngữ của động từ; danh từ ở đây là chủ đề, không phải tân ngữ.",
+   "을": "을 đánh dấu tân ngữ của động từ; danh từ ở đây là điều câu nói tới."
+  }
  },
  "subject-i-ga": {
   "t": "이 / 가 – tiểu từ chủ ngữ",
-  "x": "Đánh dấu chủ ngữ, thường là thông tin mới hoặc câu trả lời cho 'ai', 'cái nào'. Có patchim dùng 이, không patchim dùng 가: \"비가 와요.\" (Trời đang mưa.) \"날씨가 좋아요.\" (Thời tiết đẹp.) Một số từ đổi dạng: 저 thành 제가, 나 thành 내가, 누구 thành 누가: \"누가 왔어요?\" (Ai đã đến?) \"제가 했어요.\" (Chính tôi làm.) Khác với 은 / 는 là nêu chủ đề, 이 / 가 chỉ đích danh đối tượng nào."
+  "x": "Đánh dấu chủ ngữ, thường là thông tin mới hoặc câu trả lời cho 'ai', 'cái nào'. Có patchim dùng 이, không patchim dùng 가: \"비가 와요.\" (Trời đang mưa.) \"날씨가 좋아요.\" (Thời tiết đẹp.) Một số từ đổi dạng: 저 thành 제가, 나 thành 내가, 누구 thành 누가: \"누가 왔어요?\" (Ai đã đến?) \"제가 했어요.\" (Chính tôi làm.) Khác với 은 / 는 là nêu chủ đề, 이 / 가 chỉ đích danh đối tượng nào. Hãy xem âm cuối trước: 비가, 날씨가, nhưng 선생님이.",
+  "mw": [
+   "Khi đi với 가, 저 đổi thành 제: 제가. Không bao giờ nói 저가.",
+   "누구 và 가 rút gọn thành 누가; không dùng 누구가."
+  ],
+  "ow": {
+   "를": "를 đánh dấu tân ngữ của hành động; mưa hay người đến là chủ ngữ.",
+   "은": "은 nêu chủ đề; muốn chỉ ra chủ ngữ là thông tin mới thì dùng 이 hoặc 가.",
+   "이": "이 đứng sau phụ âm cuối; sau nguyên âm như 비 hay 누 dùng 가.",
+   "가": "가 đứng sau nguyên âm; sau phụ âm cuối như 님 dùng 이.",
+   "도": "도 nghĩa là 'cũng'; trong câu không có gì cần nghĩa 'cũng'."
+  }
  },
  "object-eul-reul": {
   "t": "을 / 를 – tiểu từ tân ngữ",
-  "x": "Đánh dấu đối tượng chịu tác động của hành động. Có patchim dùng 을, không patchim dùng 를: \"저는 물을 마셔요.\" (Tôi uống nước.) \"영화를 봐요.\" (Tôi xem phim.) Với động từ 하다 có thể tách danh từ ra: \"운동을 해요.\" (Tôi tập thể dục.) Khi nói thân mật tiểu từ này hay được lược bỏ. Lỗi thường gặp: 좋아하다 đi với 을 / 를, còn tính từ 좋다 đi với 이 / 가: \"저는 개를 좋아해요.\" (Tôi thích chó.)"
+  "x": "Đánh dấu đối tượng chịu tác động của hành động. Có patchim dùng 을, không patchim dùng 를: \"저는 물을 마셔요.\" (Tôi uống nước.) \"영화를 봐요.\" (Tôi xem phim.) Với động từ 하다 có thể tách danh từ ra: \"운동을 해요.\" (Tôi tập thể dục.) Khi nói thân mật tiểu từ này hay được lược bỏ. Lỗi thường gặp: 좋아하다 đi với 을 / 를, còn tính từ 좋다 đi với 이 / 가: \"저는 개를 좋아해요.\" (Tôi thích chó.) Tìm tân ngữ trước, rồi xem âm cuối của nó: 물을, 영화를, 책을.",
+  "mw": [
+   "물 kết thúc bằng phụ âm nên trợ từ tân ngữ là 을, không phải 를.",
+   "좋아하다 là động từ nên đi với 을 / 를; chỉ tính từ 좋다 mới đi với 이 / 가."
+  ],
+  "ow": {
+   "를": "를 đứng sau nguyên âm; sau phụ âm cuối như 물 hay 책 dùng 을.",
+   "에": "에 chỉ nơi chốn hoặc thời gian, không chỉ thứ bạn uống, xem hay đọc.",
+   "이": "이 đánh dấu chủ ngữ; thứ chịu tác động của hành động cần 을 hoặc 를.",
+   "가": "가 đánh dấu chủ ngữ, nhưng bộ phim là thứ được xem, tức là tân ngữ.",
+   "는": "는 đánh dấu chủ đề; tân ngữ của 봐요 dùng 를.",
+   "을": "을 đứng sau phụ âm cuối; sau nguyên âm như 화 dùng 를.",
+   "에서": "에서 chỉ nơi hành động diễn ra, không đánh dấu tân ngữ của 읽어요."
+  }
  },
  "place-e": {
   "t": "에 – nơi chốn, thời gian, điểm đến",
-  "x": "Chỉ có một dạng cho mọi danh từ, có hay không có patchim. Dùng để chỉ nơi tồn tại, nơi đi đến và thời điểm: \"저는 서울에 살아요.\" (Tôi sống ở Seoul.) \"학교에 가요.\" (Tôi đến trường.) \"세 시에 만나요.\" (Gặp nhau lúc ba giờ nhé.) Các từ 오늘, 어제, 내일, 지금, 언제 không bao giờ đi với 에: \"내일 가요.\" (Mai tôi đi.) Nơi diễn ra một hoạt động thì phải dùng 에서."
+  "x": "Chỉ có một dạng cho mọi danh từ, có hay không có patchim. Dùng để chỉ nơi tồn tại, nơi đi đến và thời điểm: \"저는 서울에 살아요.\" (Tôi sống ở Seoul.) \"학교에 가요.\" (Tôi đến trường.) \"세 시에 만나요.\" (Gặp nhau lúc ba giờ nhé.) Các từ 오늘, 어제, 내일, 지금, 언제 không bao giờ đi với 에: \"내일 가요.\" (Mai tôi đi.) Nơi diễn ra một hoạt động thì phải dùng 에서. Hãy tự hỏi: có cái gì ở đó, đi tới đó hay xảy ra lúc đó không? Nếu có, dùng 에.",
+  "mw": [
+   "Từ chỉ thời gian như 오늘, 어제, 내일 và 지금 không bao giờ đi với 에.",
+   "Nơi diễn ra hành động dùng 에서; 에 dành cho sự tồn tại, điểm đến và thời gian."
+  ],
+  "ow": {
+   "가": "가 đánh dấu chủ ngữ, không chỉ nơi chốn, thời gian hay điểm đến.",
+   "를": "를 đánh dấu tân ngữ; nơi bạn sống hoặc đi tới dùng 에.",
+   "에서": "에서 chỉ nơi hành động diễn ra hoặc điểm xuất phát, không chỉ điểm đến hay thời điểm.",
+   "도": "도 nghĩa là 'cũng'; tự nó không chỉ nơi chốn hay thời gian.",
+   "이": "이 đánh dấu chủ ngữ; điểm đến như 학교 dùng 에."
+  }
  },
  "place-eseo": {
   "t": "에서 – nơi diễn ra hành động, 'từ'",
-  "x": "Chỉ nơi ai đó làm việc gì, và cả điểm xuất phát của di chuyển. Hình thức không đổi: \"도서관에서 공부해요.\" (Tôi học ở thư viện.) \"식당에서 점심을 먹어요.\" (Tôi ăn trưa ở quán.) \"베트남에서 왔어요.\" (Tôi đến từ Việt Nam.) Phân biệt với 에, vốn đi cùng 있어요, 없어요, 가요, 와요: \"지금 집에 있어요.\" (Bây giờ tôi đang ở nhà.) Riêng với 살다 thì 에 và 에서 đều được dùng."
+  "x": "Chỉ nơi ai đó làm việc gì, và cả điểm xuất phát của di chuyển. Hình thức không đổi: \"도서관에서 공부해요.\" (Tôi học ở thư viện.) \"식당에서 점심을 먹어요.\" (Tôi ăn trưa ở quán.) \"베트남에서 왔어요.\" (Tôi đến từ Việt Nam.) Phân biệt với 에, vốn đi cùng 있어요, 없어요, 가요, 와요: \"지금 집에 있어요.\" (Bây giờ tôi đang ở nhà.) Riêng với 살다 thì 에 và 에서 đều được dùng. Cách thử nhanh: nếu ai đó làm gì ở đó thì dùng 에서; nếu chỉ là có cái gì ở đó thì dùng 에.",
+  "mw": [
+   "있다 và 없다 nói về sự tồn tại nên nơi chốn dùng 에, không dùng 에서.",
+   "Ăn là hành động nên nơi diễn ra hành động dùng 에서."
+  ],
+  "ow": {
+   "를": "를 đánh dấu tân ngữ; thư viện hay nhà hàng là nơi diễn ra hành động.",
+   "에": "에 dành cho sự tồn tại hoặc điểm đến; nơi bạn học, ăn hay gặp ai dùng 에서.",
+   "이": "이 đánh dấu chủ ngữ, không chỉ nơi làm việc gì đó.",
+   "가": "가 đánh dấu chủ ngữ, không chỉ nơi làm việc gì đó.",
+   "도": "도 nghĩa là 'cũng'; nơi diễn ra hành động vẫn cần 에서."
+  }
  },
  "exist-itda-eopda": {
   "t": "있어요 / 없어요 – có / không có, đang ở",
-  "x": "있어요 nói rằng cái gì đó tồn tại hoặc đang ở đâu; 없어요 là không có. Sự vật đi với 이 / 가, nơi chốn đi với 에: \"집에 고양이가 있어요.\" (Ở nhà có con mèo.) \"교실에 학생이 없어요.\" (Trong lớp không có học sinh.) Cũng dùng để hỏi vị trí: \"화장실이 어디에 있어요?\" (Nhà vệ sinh ở đâu ạ?) Đừng nhầm với 이에요 là để nói đó là cái gì. Phủ định của 있어요 là 없어요, không nói 안 있어요."
+  "x": "있어요 nói rằng cái gì đó tồn tại hoặc đang ở đâu; 없어요 là không có. Sự vật đi với 이 / 가, nơi chốn đi với 에: \"집에 고양이가 있어요.\" (Ở nhà có con mèo.) \"교실에 학생이 없어요.\" (Trong lớp không có học sinh.) Cũng dùng để hỏi vị trí: \"화장실이 어디에 있어요?\" (Nhà vệ sinh ở đâu ạ?) Đừng nhầm với 이에요 là để nói đó là cái gì. Phủ định của 있어요 là 없어요, không nói 안 있어요. 있어요 và 없어요 không đổi theo chủ ngữ: cùng một dạng dùng cho tôi, bạn và họ.",
+  "mw": [
+   "Phủ định của 있어요 là 없어요; không dùng 안 있어요.",
+   "Vật tồn tại đi với 이 / 가, không đi với trợ từ tân ngữ 을 / 를."
+  ],
+  "ow": {
+   "아니에요": "아니에요 nói cái gì đó không phải là X; muốn nói không có ở đó thì dùng 없어요.",
+   "없어요": "없어요 nghĩa là 'không có'; câu này nói rằng có.",
+   "이에요": "이에요 nói cái gì đó là gì; để nói tồn tại hay vị trí dùng 있어요 hoặc 없어요.",
+   "있어요": "있어요 nghĩa là 'có'; câu này nói rằng không có ai ở đó.",
+   "좋아요": "좋아요 nghĩa là 'tốt'; nó không nói cái gì có tồn tại hay không."
+  }
  },
  "have-itda": {
   "t": "N이 / 가 있어요 – có (sở hữu)",
@@ -37,11 +118,30 @@
  },
  "hada-haeyo": {
   "t": "하다 → 해요 – động từ đuôi -하다",
-  "x": "Nhiều từ được tạo bởi danh từ + 하다, như 공부하다, 일하다, 요리하다. Khi nói lịch sự, 하다 luôn thành 해요, không bao giờ là 하아요: \"저는 한국어를 공부해요.\" (Tôi học tiếng Hàn.) \"아버지는 은행에서 일해요.\" (Bố tôi làm việc ở ngân hàng.) \"주말에 뭐 해요?\" (Cuối tuần bạn làm gì?) Muốn phủ định động từ dạng danh từ + 하다, đặt 안 vào giữa: 공부 안 해요. Tính từ cũng theo quy tắc này: 조용하다 → 조용해요."
+  "x": "Nhiều từ được tạo bởi danh từ + 하다, như 공부하다, 일하다, 요리하다. Khi nói lịch sự, 하다 luôn thành 해요, không bao giờ là 하아요: \"저는 한국어를 공부해요.\" (Tôi học tiếng Hàn.) \"아버지는 은행에서 일해요.\" (Bố tôi làm việc ở ngân hàng.) \"주말에 뭐 해요?\" (Cuối tuần bạn làm gì?) Muốn phủ định động từ dạng danh từ + 하다, đặt 안 vào giữa: 공부 안 해요. Tính từ cũng theo quy tắc này: 조용하다 → 조용해요. Dạng trang trọng là 합니다, còn quá khứ là 했어요: 어제 공부했어요 (Hôm qua tôi đã học).",
+  "mw": [
+   "Hiện tại lịch sự của 하다 luôn là 해요; 하요 không phải là một dạng đúng.",
+   "Từ miêu tả đuôi 하다 cũng theo quy tắc này: 조용하다 → 조용해요."
+  ],
+  "ow": {
+   "해다요": "해다요 trộn 해 với đuôi từ điển 다; dạng lịch sự chỉ là 해요.",
+   "하어요": "Không dùng 하어요; 하다 luôn rút gọn thành 해요.",
+   "하요": "하요 chỉ bỏ 다 rồi thêm 요, như vậy chưa đủ; 하다 thành 해요."
+  }
  },
  "negation-an": {
   "t": "안 + động từ – 'không'",
-  "x": "Đặt 안 ngay trước động từ hoặc tính từ để phủ định. Đuôi câu giữ nguyên, rất hay dùng trong văn nói: \"저는 커피를 안 마셔요.\" (Tôi không uống cà phê.) \"오늘은 안 추워요.\" (Hôm nay không lạnh.) Với động từ danh từ + 하다, 안 đứng giữa: \"주말에는 일 안 해요.\" (Cuối tuần tôi không làm việc.) Riêng 좋아하다 không tách: 안 좋아해요. Không dùng 안 với 있다, 알다, 이다; hãy dùng 없다, 모르다, 아니다."
+  "x": "Đặt 안 ngay trước động từ hoặc tính từ để phủ định. Đuôi câu giữ nguyên, rất hay dùng trong văn nói: \"저는 커피를 안 마셔요.\" (Tôi không uống cà phê.) \"오늘은 안 추워요.\" (Hôm nay không lạnh.) Với động từ danh từ + 하다, 안 đứng giữa: \"주말에는 일 안 해요.\" (Cuối tuần tôi không làm việc.) Riêng 좋아하다 không tách: 안 좋아해요. Không dùng 안 với 있다, 알다, 이다; hãy dùng 없다, 모르다, 아니다. Muốn nói 'không thể' thì dùng 못; 안 chỉ nói là không làm hoặc sẽ không làm.",
+  "mw": [
+   "Với động từ danh từ + 하다, 안 đứng giữa danh từ và 해요.",
+   "알다 phủ định bằng 모르다 (몰라요), không dùng 안."
+  ],
+  "ow": {
+   "않": "않 thuộc phủ định dài -지 않아요 và không bao giờ đứng một mình trước động từ.",
+   "없": "없 là gốc của 없다 'không có'; nó không phủ định được động từ khác.",
+   "아니": "아니 thuộc 아니에요, dùng để phủ định danh từ, không phải động từ hay tính từ.",
+   "못": "못 nghĩa là 'không thể'; câu này chỉ nói món ăn không cay."
+  }
  },
  "negation-ji-anayo": {
   "t": "-지 않아요 – phủ định dạng dài",
@@ -121,7 +221,17 @@
  },
  "want-go-sipda": {
   "t": "-고 싶어요 – muốn",
-  "x": "Thêm 고 싶어요 vào gốc động từ để nói điều mình muốn làm. Sau nguyên âm hay patchim đều giống nhau: \"저는 한국에 가고 싶어요.\" (Tôi muốn đi Hàn Quốc.) \"떡볶이를 먹고 싶어요.\" (Tôi muốn ăn bánh gạo cay.) \"뭐 하고 싶어요?\" (Bạn muốn làm gì?) Dùng cho người nói, hoặc người nghe trong câu hỏi; nói về ngôi thứ ba thì dùng -고 싶어 해요: \"동생은 자고 싶어 해요.\" (Em tôi muốn ngủ.) Muốn một món đồ cũng phải kèm động từ."
+  "x": "Thêm 고 싶어요 vào gốc động từ để nói điều mình muốn làm. Sau nguyên âm hay patchim đều giống nhau: \"저는 한국에 가고 싶어요.\" (Tôi muốn đi Hàn Quốc.) \"떡볶이를 먹고 싶어요.\" (Tôi muốn ăn bánh gạo cay.) \"뭐 하고 싶어요?\" (Bạn muốn làm gì?) Dùng cho người nói, hoặc người nghe trong câu hỏi; nói về ngôi thứ ba thì dùng -고 싶어 해요: \"동생은 자고 싶어 해요.\" (Em tôi muốn ngủ.) Muốn một món đồ cũng phải kèm động từ. Bỏ 다 rồi thêm 고: 가다 → 가고 싶어요.",
+  "mw": [
+   "Mong muốn của người khác dùng -고 싶어 해요; -고 싶어요 dành cho người nói.",
+   "고 gắn vào gốc động từ 마시-, không gắn vào dạng lịch sự 마셔."
+  ],
+  "ow": {
+   "는": "-는 biến động từ thành định ngữ đứng trước danh từ; 싶다 cần đuôi nối -고.",
+   "면": "-면 nghĩa là 'nếu'; 싶어요 chỉ kết hợp với -고.",
+   "서": "-서 nối nguyên nhân hoặc trình tự; 'muốn làm' luôn là -고 싶어요.",
+   "니까": "-니까 nêu lý do; nó không ghép được với 싶어요."
+  }
  },
  "please-juseyo": {
   "t": "-아 / -어 주세요 – làm ơn... giúp",

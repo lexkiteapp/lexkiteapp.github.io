@@ -1,0 +1,28 @@
+{
+ "tl": "ko",
+ "points": 190,
+ "migrated": 10,
+ "passing": 10,
+ "notMigrated": 180,
+ "exercises": {
+  "rule": "≥ 8 bài, ≥ 7 dạng (chỉ báo cáo – máy bài tập ko mới có dạng cloze)",
+  "met": 0,
+  "ofMigrated": 10,
+  "typesAvailable": [
+   "cloze"
+  ]
+ },
+ "migratedIds": [
+  "copula-ida",
+  "topic-eun-neun",
+  "subject-i-ga",
+  "object-eul-reul",
+  "place-e",
+  "place-eseo",
+  "exist-itda-eopda",
+  "hada-haeyo",
+  "negation-an",
+  "want-go-sipda"
+ ],
+ "errors": 0
+}
