@@ -258,7 +258,7 @@
       // 15 s mà chưa có tiếng nào (gốc CDN hỏng, giọng máy không có, công tắc im lặng…) → báo rõ + nút thử lại, không để nút "Tạm dừng" im lặng mãi
       onStall: () => {
         const at = player.pos < p.script.length ? player.pos : 0; if (exam && plays) plays--; $('#lPlay').disabled = false; $('#lPlay').textContent = '▶ ' + t('Nghe');
-        $('#lNow').innerHTML = `<span role="alert">${esc(t('Không phát được âm thanh. Kiểm tra mạng, âm lượng, công tắc im lặng (iPhone) rồi thử lại.'))}</span> <button class="btn sm primary" id="lRetry">↻ ${esc(t('Thử lại'))}</button>`;
+        $('#lNow').innerHTML = `<span role="alert">${esc(t('Không phát được âm thanh – bấm 🔊 thử lại'))}</span> <button class="btn sm primary" id="lRetry">↻ ${esc(t('Thử lại'))}</button>`;
         $('#lRetry').onclick = () => { $('#lNow').textContent = ''; plays++; player.play(exam ? 0 : at); if (exam) { $('#lPlay').disabled = true; $('#lPlay').textContent = '🔊 ' + t('Đang phát…'); } };
       },
       onState: on => { $('#lPlay').textContent = on ? '⏸ ' + t('Tạm dừng') : (plays ? '▶ ' + t('Nghe tiếp') : '▶ ' + t('Nghe')); },
