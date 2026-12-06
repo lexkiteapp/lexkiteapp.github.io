@@ -17,7 +17,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: scripts/ci }
+        with: { sparse-checkout: "scripts/ci\nscripts/lib" }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node scripts/ci/zombie-sweep.mjs ${{ github.event_name == 'pull_request' && '--dry' || '' }}
