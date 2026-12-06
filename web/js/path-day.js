@@ -284,7 +284,7 @@
     const d = find(ls('daySess')); if (!d || d.done) { ls('daySess', null); return; }
     const view = App.view; if (view.querySelector('.day-bar')) return;
     const st = plan(d), okN = st.filter(s => s.ok).length;
-    view.insertAdjacentHTML('afterbegin', `<a class="day-bar" href="#/day/${d.n}" data-n="${d.n}" data-ok="${okN}" data-of="${st.length}"><span>📅 ${t('Ngày {n}', { n: d.n })}</span><span class="progress" aria-hidden="true"><i style="width:${okN / st.length * 100}%"></i></span><span>${okN}/${st.length}</span><span class="sr-only">${t('{a}/{b} hoạt động', { a: okN, b: st.length })}</span><span aria-hidden="true">›</span></a>`);
+    view.insertAdjacentHTML('afterbegin', `<a class="day-bar" href="#/day/${d.n}" data-n="${d.n}" data-ok="${okN}" data-of="${st.length}" data-lab="${t('{a}/{b} hoạt động', { a: okN, b: st.length })}"><span>📅 ${t('Ngày {n}', { n: d.n })}</span><span class="progress" aria-hidden="true"><i style="width:${okN / st.length * 100}%"></i></span><span>${okN}/${st.length}</span><span class="sr-only">${t('{a}/{b} hoạt động', { a: okN, b: st.length })}</span><span aria-hidden="true">›</span></a>`);
     css();
     place(view);
   }

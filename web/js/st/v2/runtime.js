@@ -72,8 +72,8 @@
   // Trang cũ (Thi): gắn thanh hub vào đầu #view + ẩn thanh trên cũ
   // Buổi học theo ngày (path-day.js .day-bar) trên trang có thanh hub: nhập thành chip thứ 5 của hàng chip (thanh dính che mất hàng riêng – audit 6/12 "Day 1 · 1/6" bị che)
   S.dayChip = v => { const d = v.querySelector('.day-bar'), r = v.querySelector('.hb-r2'); if (!d || !r || r.querySelector('.day-chip')) return;
-    const n = d.dataset.n, ok = d.dataset.ok, of = d.dataset.of, lab = d.querySelector('.sr-only'), a = document.createElement('a');
-    a.className = 'hb-c day-chip'; a.href = d.getAttribute('href'); a.setAttribute('aria-label', (lab ? lab.textContent + ' · ' : '') + t('Ngày {n}', { n }));
+    const n = d.dataset.n, ok = d.dataset.ok, of = d.dataset.of, lab = d.dataset.lab, a = document.createElement('a');
+    a.className = 'hb-c day-chip'; a.href = d.getAttribute('href'); a.setAttribute('aria-label', (lab ? lab + ' · ' : '') + t('Ngày {n}', { n }));
     a.innerHTML = `<span>${ic('calendar')}<b>${esc(ok + '/' + of)}</b></span>`; r.appendChild(a); d.remove(); };
   S.hubPage = v => { document.body.classList.add('hb-on'); v.insertAdjacentHTML('afterbegin', S.hubbar({ hdr: S.hdr() })); S.hubWire(v); if (self.App && App.onCleanup) App.onCleanup(() => document.body.classList.remove('hb-on')); };
   const HUBK = ['today', 'today-new', 'vocab-hub'];
