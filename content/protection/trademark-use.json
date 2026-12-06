@@ -10,10 +10,12 @@
    "firstUse": "2026-11-05T11:22:11.000Z",
    "firstUseSource": "git log -S Lexkite -- web/index.html (chưa có bản lưu công khai)",
    "archives": [
-    "https://web.archive.org/web/20261105124543/https://lexkite.com/en/"
+    "https://web.archive.org/web/20261105124543/https://lexkite.com/en/",
+    "https://web.archive.org/web/20261206130416/https://lexkite.com/en/"
    ],
    "registry": [
-    336
+    336,
+    1597
    ]
   },
   {
@@ -23,9 +25,12 @@
    "goods": "Browser extension – dictionary/translation software (class 9)",
    "firstUse": "2026-11-05T11:22:11.000Z",
    "firstUseSource": "git log -S Lexkite -- extension/manifest.json (chưa có bản lưu công khai)",
-   "archives": [],
+   "archives": [
+    "https://web.archive.org/web/20261206130433/https://chromewebstore.google.com/detail/lexkite-%E2%80%93-english-diction/idalfipabpfcajpkfkifbdlpejcdmfcd"
+   ],
    "registry": [
-    337
+    337,
+    1599
    ]
   },
   {
@@ -33,13 +38,14 @@
    "use": "google-play",
    "url": "https://play.google.com/store/apps/details?id=com.lexkite.app",
    "goods": "Android app – downloadable education software (class 9)",
-   "firstUse": "2026-11-05T11:22:11.000Z",
-   "firstUseSource": "git log -S com.lexkite.app -- mobile (chưa có bản lưu công khai)",
+   "firstUse": "2026-11-04T19:52:02Z",
+   "firstUseSource": "https://web.archive.org/web/20261104195202/https://play.google.com/store/apps/details?id=com.lexkite.app",
    "archives": [
     "https://web.archive.org/web/20261105124744/https://play.google.com/store/apps/details?id=com.lexkite.app"
    ],
    "registry": [
-    340
+    340,
+    1600
    ]
   },
   {
@@ -50,10 +56,12 @@
    "firstUse": "2026-11-05T11:22:11.000Z",
    "firstUseSource": "git log -S Lexkite -- mobile (chưa có bản lưu công khai)",
    "archives": [
-    "https://web.archive.org/web/20261105124805/https://apps.apple.com/us/app/lexkite-english-vocabulary/id6824714708"
+    "https://web.archive.org/web/20261105124805/https://apps.apple.com/us/app/lexkite-english-vocabulary/id6824714708",
+    "https://web.archive.org/web/20261206130553/https://apps.apple.com/us/app/lexkite-english-vocabulary/id6824714708"
    ],
    "registry": [
-    341
+    341,
+    1601
    ]
   },
   {
@@ -67,7 +75,8 @@
     "https://web.archive.org/web/20261105124822/https://lexkite.com/icons/icon.svg"
    ],
    "registry": [
-    342
+    342,
+    1602
    ]
   }
  ]

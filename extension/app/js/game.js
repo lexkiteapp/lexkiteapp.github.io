@@ -188,13 +188,15 @@
     if (!r) { r = document.createElement('div'); r.id = 'fxLive'; r.className = 'sr-only'; r.setAttribute('aria-live', 'polite'); r.setAttribute('role', 'status'); document.body.appendChild(r); }
     r.textContent = ''; setTimeout(() => { r.textContent = m; }, 40);
   };
+  // aria-live: trình đọc màn hình nghe "Chính xác!" / "Chưa đúng. Đáp án: …" – dùng chung Sfx.answer, bài học EN (lesson/ui.js) và bài đích (espr.js, pron-ui, exam-ui)
+  const verdict = Sfx.verdict = (ok, a) => say(ok ? tt('Chính xác!') : a ? `${tt('Chưa đúng')}. ${tt('Đáp án')}: ${a}` : tt('Chưa đúng'));
   const lazy = (...b) => (g.App && g.App.need ? g.App.need(...b) : Promise.resolve());
   Sfx.answer = (ok, o = {}) => {
     if (o.exam) return 0;
     route(); ok ? Sfx.correct() : Sfx.wrong();
     const el = o.el, c = ok ? 'ans-bounce' : 'ans-shake';
     if (el && el.classList && !rm()) { el.classList.remove(c); void el.offsetWidth; el.classList.add(c); setTimeout(() => el.classList.remove(c), 500); }
-    say(ok ? tt('Chính xác!') : o.answer ? `${tt('Chưa đúng')}. ${tt('Đáp án')}: ${o.answer}` : tt('Chưa đúng'));
+    verdict(ok, o.answer);
     run = ok ? run + 1 : 0;
     const n = run;
     if (ok && (n === 3 || n === 5 || (n >= 10 && n % 5 === 0))) lazy('streak', 'lfx').then(() => { Sfx.combo(n); if (o.badge !== false && g.LessonFx && g.LessonFx.comboBadge) g.LessonFx.comboBadge(n, el); }).catch(() => {});
