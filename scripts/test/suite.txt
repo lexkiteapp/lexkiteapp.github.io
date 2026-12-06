@@ -185,6 +185,7 @@ node scripts/test/rollback.mjs
 node scripts/test/media-archive.mjs
 node scripts/test/backup-health.mjs
 node scripts/test/code-mirror.mjs
+node scripts/test/ledger-branch.mjs
 node scripts/test/drive-repair.mjs
 node scripts/test/keys.mjs
 node scripts/test/ai-chain.mjs

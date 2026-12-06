@@ -84,9 +84,9 @@ const getSettings = async () => ({ ...DEFAULT_SETTINGS, ...(await Store.get('set
 const REM_DAY = 864e5, REM_LATE = 3 * 3600e3, REM_TOL = 10 * 60e3;
 const remKey = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 async function remPlan(now) {
-  const [s, cards, stats, recent, hist, ops, s2] = await Promise.all([getSettings(), Cards.all(), Stats.get(), Store.get('remRecent', []), Store.get('remHist', []), Store.get('remOp', []), Store.get('remS2', null)]);
+  const [s, cards, stats, recent, hist, ops, s2, game] = await Promise.all([getSettings(), Cards.all(), Stats.get(), Store.get('remRecent', []), Store.get('remHist', []), Store.get('remOp', []), Store.get('remS2', null), Store.get('game', null)]);
   const opens = (ops || []).filter(o => o && o.day >= remKey(new Date(now - 14 * REM_DAY))).length; // tin 2 "giữ chuỗi": chuỗi ≥ 2 hoặc đã mở thông báo gần đây; cầu dao từ máy chủ (cfg.s2)
-  const p = self.Remind ? self.Remind.plan({ now, cards: Object.values(cards || {}), stats, settings: s, streak: Stats.streak(stats), hist, recent, t: tx, opens, s2: !(s2 && s2.v === 0) }) : [];
+  const p = self.Remind ? self.Remind.plan({ now, cards: Object.values(cards || {}), stats, settings: s, streak: Core.Streak.count(Core.Streak.active(stats, game)), hist, recent, t: tx, opens, s2: !(s2 && s2.v === 0) }) : [];
   return { s, p, stats };
 }
 // Cầu dao tin 2 (máy chủ: công tắc khẩn SAVE2_ON hoặc tỉ lệ tắt thông báo tăng) – hỏi lại ≤ 1 lần/6 giờ, lỗi mạng → giữ giá trị cũ
