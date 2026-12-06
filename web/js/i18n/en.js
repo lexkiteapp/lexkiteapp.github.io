@@ -808,7 +808,6 @@
 "Từ vừa quên khác:": "Other missed words:",
 "Phiên ôn xuất sắc!": "Flawless review!",
 "Bạn không quên từ nào trong phiên này.": "You didn't forget a single word in this session.",
-"Chọn mức nhớ – số dưới nút là lần ôn kế tiếp": "How well did you remember? The time under each button is when you will see this card again.",
 }); })(typeof self !== 'undefined' ? self : this);
 
 /* English UI strings – web/js/app.js, web/index.html (app shell) */

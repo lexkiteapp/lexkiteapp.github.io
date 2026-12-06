@@ -190,7 +190,6 @@
 "Chọn bộ từ":"Elige un conjunto de palabras",
 "Chọn chủ đề muốn học trước":"Elige temas para empezar",
 "Chọn câu đáp phù hợp":"Elige la mejor respuesta",
-"Chọn mức nhớ – số dưới nút là lần ôn kế tiếp":"Elige cuánto lo recordaste. El tiempo bajo cada botón es cuándo volverás a ver esta tarjeta.",
 "Chọn nghĩa đúng":"Elige el significado correcto",
 "Chọn nguồn khác":"Elegir otra fuente",
 "Chọn nguồn từ, rồi chọn cách luyện. Mỗi bài đều cộng XP và tính vào nhiệm vụ ngày.":"Elige una fuente de palabras y luego un modo de práctica. Cada sesión gana XP y cuenta para tus misiones diarias.",

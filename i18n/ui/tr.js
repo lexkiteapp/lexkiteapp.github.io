@@ -190,7 +190,6 @@
 "Chọn bộ từ":"Bir kelime seti seçin",
 "Chọn chủ đề muốn học trước":"Başlamak için konuları seçin",
 "Chọn câu đáp phù hợp":"En iyi yanıtı seç",
-"Chọn mức nhớ – số dưới nút là lần ôn kế tiếp":"Ne kadar hatırladığını seç. Düğmenin altındaki süre, kartı ne zaman tekrar göreceğini gösterir.",
 "Chọn nghĩa đúng":"Doğru anlamı seçin",
 "Chọn nguồn khác":"Başka kaynak seç",
 "Chọn nguồn từ, rồi chọn cách luyện. Mỗi bài đều cộng XP và tính vào nhiệm vụ ngày.":"Bir kelime kaynağı ve ardından bir pratik modu seçin. Her oturum XP kazandırır ve günlük görevleriniz için sayılır.",
