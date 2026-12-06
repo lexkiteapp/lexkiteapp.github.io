@@ -44,7 +44,7 @@ quiz: [
   }
 ]
 ---
-The **Duolingo English Test (DET)** is an English proficiency test you take online, at home, in about one hour, and use mainly to apply to universities. You need a computer with a camera and microphone, a quiet room and a stable connection. The test adapts to your answers, so every candidate sees a different set of questions, and your result is reported on a scale of 10–160 with four skill subscores.
+The **Duolingo English Test (DET)** is an English proficiency test you take online, at home, in about one hour, and use mainly to apply to universities. You need a computer with a camera and microphone, a quiet room and a stable connection. The test adapts to your answers, so every candidate sees a different set of questions, and your result is reported on a scale of 10–160 with four skill subscores. If you need to compare scores, see how [Duolingo English Test scores compare with IELTS](/en/blog/duolingo-english-test-score-to-ielts/) on Duolingo's own chart.
 
 This guide explains how the test is built, how scoring works, who reads the result, and how to prepare without wasting time. We read Duolingo's own pages on 6 December 2026. Prices, task names and rules change, so confirm the details you need on the official website before you book. This article is not admissions or immigration advice, and Lexkite is not affiliated with Duolingo.
 

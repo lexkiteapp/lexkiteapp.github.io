@@ -7,22 +7,27 @@ import { chromium } from 'playwright';
 import { noProd } from './lib/no-prod.mjs';
 import { audit, SEV_ORDER } from './lib/ui-audit-rules.mjs';
 import fs from 'fs';
+import os from 'os';
+import path from 'path';
 const BASE = (process.argv[2] || 'http://localhost:8080').replace(/\/$/, '');
 const OUT = process.argv[3] || 'uiaudit-out', LANG = process.argv[4] || 'en';
 for (const d of ['shots', 'sheets', 'flagged']) fs.mkdirSync(`${OUT}/${d}`, { recursive: true });
 // lỗi chỉ có vì CI chạy offline (noProd chặn lexkite.com): không phải lỗi người dùng
 const OFFLINE_RE = /Turnstile|sitekey|net::ERR|Failed to load resource|Failed to fetch|NetworkError|lexkite\.com|ERR_BLOCKED|datamuse|CORS policy/i;
 const SKIP_RE = /sandbox|toast|🧪|thử nghiệm/i; // banner chế độ thử nghiệm của ?sandbox=1 không phải giao diện thật
-const ROUTES = ['welcome/setup', 'home', 'vocab', 'skills', 'tests', 'me', 'path', 'day/1', 'review', 'practice', 'dict/hello', 'dict/zzqxv', 'deck', 'library', 'grammar', 'grammar/ed-s-endings', 'courses', 'course', 'speaking', 'call', 'roleplay', 'say', 'speak', 'pron', 'listening', 'dictation', 'reading', 'write', 'paraphrase', 'cbt', 'qstats', 'quick', 'stats', 'streak', 'league', 'goal', 'settings', 'mistakes', 'toeic', 'toefl', 'resources', 'placement', 'contact', 'zzz-not-found'];
+const ROUTES = ['welcome/setup', 'home', 'vocab', 'skills', 'tests', 'me', 'path', 'day/1', 'review', 'practice', 'dict/hello', 'dict/zzqxv', 'deck', 'library', 'grammar', 'grammar/ed-s-endings', 'courses', 'course', 'speaking', 'call', 'roleplay', 'say', 'speak', 'pron', 'listening', 'dictation', 'reading', 'write', 'paraphrase', 'cbt', 'qstats', 'quick', 'stats', 'streak', 'league', 'goal', 'settings', 'mistakes', 'toeic', 'toefl', 'resources', 'placement', 'contact', 'zzz-not-found', 'cambridge/a2-t1?p=listening', 'cambridge/a2-t1?p=speaking'];
 const STATES = [['home', 'toast'], ['home', 'modal'], ['me', 'signed'], ['home', 'examsheet'], ['home', 'langsheet']];
 const AREA = { 'welcome': 'chao', 'home': 'hoc', 'path': 'hoc', 'day/1': 'hoc', 'review': 'hoc', 'practice': 'hoc', 'courses': 'hoc', 'course': 'hoc', 'deck': 'hoc', 'library': 'hoc', 'mistakes': 'hoc', 'placement': 'hoc',
   'vocab': 'tu', 'dict/hello': 'tu', 'dict/zzqxv': 'tu', 'skills': 'ky-nang', 'grammar': 'ky-nang', 'grammar/ed-s-endings': 'ky-nang', 'speaking': 'ky-nang', 'call': 'ky-nang', 'roleplay': 'ky-nang', 'say': 'ky-nang', 'speak': 'ky-nang', 'pron': 'ky-nang', 'listening': 'ky-nang', 'dictation': 'ky-nang', 'reading': 'ky-nang', 'write': 'ky-nang', 'paraphrase': 'ky-nang',
-  'tests': 'thi', 'cbt': 'thi', 'quick': 'thi', 'toeic': 'thi', 'toefl': 'thi', 'qstats': 'thi' };
-const areaOf = name => name.startsWith('welcome') ? 'chao' : AREA[name.split('+')[0]] || 'toi-he-thong';
+  'tests': 'thi', 'cambridge/a2-t1?p=listening': 'thi', 'cambridge/a2-t1?p=speaking': 'thi', 'cbt': 'thi', 'quick': 'thi', 'toeic': 'thi', 'toefl': 'thi', 'qstats': 'thi' };
+const areaOf = name => /^(popup|newtab|panel)/.test(name) ? name.split('-')[0] : name.startsWith('welcome') ? 'chao' : AREA[name.split('+')[0]] || 'toi-he-thong';
 const VPS = { m: { width: 375, height: 812, isMobile: true, hasTouch: true }, d: { width: 1440, height: 900 } };
 // UIA_VPS='390x844,768x1024' → khổ tùy chọn (chương trình rà soát toàn app 23/11: 390 + 768); UIA_ALL=1 → mọi route trong docs/ui-inventory.json
 if (process.env.UIA_VPS) { for (const k of Object.keys(VPS)) delete VPS[k]; for (const v of process.env.UIA_VPS.split(',')) { const [w, h] = v.split('x').map(Number); VPS['w' + w] = { width: w, height: h, isMobile: w < 700, hasTouch: w < 700 }; } }
 if (process.env.UIA_ALL) { try { const inv = JSON.parse(fs.readFileSync('docs/ui-inventory.json', 'utf8')); for (const r of inv.routes) { const h = r.hash.replace(/^#\//, ''); if (h && !ROUTES.includes(h) && !/^(welcome|lesson)/.test(h)) ROUTES.push(h); } } catch (e) { /* chưa có kiểm kê */ } }
+// UIA_EXT=1 → chụp add-on Chrome (extension/ nạp unpacked): popup 360, tab mới 1440/390, bảng tra từ content.js chèn lên trang; không chụp web app
+const EXT = !!process.env.UIA_EXT;
+if (EXT) { for (const k of Object.keys(VPS)) delete VPS[k]; Object.assign(VPS, { p: { width: 360, height: 640 }, n: { width: 1440, height: 900 }, t: { width: 390, height: 844, isMobile: true, hasTouch: true }, c: { width: 1280, height: 800 } }); }
 const metrics = [], shots = [];
 const still = '*,*::before,*::after{animation:none!important;transition:none!important}';
 const safe = s => s.replace(/[^a-z0-9]+/gi, '_');
@@ -64,8 +69,68 @@ async function measure(page, modal) {
     return { touch: matchMedia('(pointer: coarse)').matches, vw: W, vh: H, docH: document.documentElement.scrollHeight, docW: document.documentElement.scrollWidth, primary: prim.length, primaryInFold: first ? fr.bottom <= H || fixed : null, small, covered, contrast, placeholders, emptyBoxes, brokenImgs, contentW: vr ? Math.round(vr.width) : null, textLen: view ? view.innerText.trim().length : 0 };
   }, modal).catch(e => ({ measureFail: String(e.message).slice(0, 80) }));
 }
+
+// ── Add-on: popup / tab mới / bảng tra từ ──────────────────────────────────────
+// Shadow DOM của bảng tra là 'open' khi navigator.webdriver (content.js) → đo được nút nhỏ, chữ tràn, bảng ra ngoài màn.
+async function measureBox(page) {
+  return page.evaluate(() => {
+    const host = document.querySelector('ielts-lexi-popup'); const root = host && host.shadowRoot; if (!root) return { noRoot: true };
+    const box = root.querySelector('.box'); if (!box || box.hidden) return { hidden: true };
+    const r = box.getBoundingClientRect(), W = innerWidth, H = innerHeight;
+    const small = [...root.querySelectorAll('button,a,[role=button],select,input')].map(e => ({ e, q: e.getBoundingClientRect() })).filter(x => x.q.width > 2 && Math.min(x.q.width, x.q.height) < 44).map(x => ({ el: x.e.tagName.toLowerCase() + (x.e.className ? '.' + String(x.e.className).split(' ')[0] : ''), text: (x.e.innerText || x.e.getAttribute('aria-label') || x.e.title || '').trim().slice(0, 24), w: Math.round(x.q.width), h: Math.round(x.q.height) }));
+    const over = [...root.querySelectorAll('.box *')].filter(e => e.scrollWidth > e.clientWidth + 2 && e.clientWidth > 0 && getComputedStyle(e).overflowX === 'visible' && !/^(svg|path)$/i.test(e.tagName)).slice(0, 5).map(e => e.tagName.toLowerCase() + '.' + String(e.className).split(' ')[0] + ' ' + (e.innerText || '').trim().slice(0, 30));
+    return { rect: { l: Math.round(r.left), t: Math.round(r.top), r: Math.round(r.right), b: Math.round(r.bottom), w: Math.round(r.width), h: Math.round(r.height) }, W, H, outside: r.left < 0 || r.top < 0 || r.right > W + 1 || r.bottom > H + 1, small, over, text: box.innerText.trim().replace(/\s+/g, ' ').slice(0, 160), btns: [...root.querySelectorAll('button')].map(b => (b.innerText || b.title || b.getAttribute('aria-label') || '').trim().slice(0, 14)) };
+  }).catch(e => ({ fail: String(e.message).slice(0, 80) }));
+}
+const boxIssues = (b, coarse) => { const o = []; if (!b || b.noRoot) o.push({ sev: 'high', rule: 'panel', msg: 'bảng tra không xuất hiện (không có ielts-lexi-popup)' }); else if (b.hidden) o.push({ sev: 'high', rule: 'panel', msg: 'bảng tra ẩn sau thao tác' }); else if (!b.fail) { if (b.outside) o.push({ sev: 'high', rule: 'panel', msg: `bảng ra ngoài màn: ${JSON.stringify(b.rect)} trong ${b.W}×${b.H}` }); for (const s of coarse ? b.small.slice(0, 6) : []) o.push({ sev: 'medium', rule: 'touch', msg: `nút trong bảng nhỏ ${s.w}×${s.h} (<44): ${s.el} "${s.text}"` }); for (const s of b.over) o.push({ sev: 'medium', rule: 'overflow', msg: `chữ tràn khỏi ô trong bảng: ${s}` }); } return o; };
+const snap = async (pg, f, full) => { await pg.bringToFront().catch(() => {}); for (const fp of full ? [true, false] : [false]) { try { await pg.screenshot({ path: f, type: 'jpeg', quality: 70, fullPage: fp, timeout: 10000 }); return; } catch (e) { console.log('chụp lỗi', f, String(e.message).slice(0, 60)); } } fs.writeFileSync(f, ''); };
+async function extShots() {
+  const EXT_DIR = path.resolve('extension'), prof = fs.mkdtempSync(path.join(os.tmpdir(), 'uiaext-'));
+  const FIX = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fixture</title><style>body{font:18px/1.7 Georgia,serif;max-width:720px;margin:30px auto;padding:0 20px}.end{margin-top:60vh;text-align:right}.dk{background:#111418;color:#e6e6e6}</style></head><body><h1>Why cities are planting forests</h1><p>Urban planners argue that trees are infrastructure. Dense canopies improve the <span id="w">resilience</span> of neighbourhoods during <span id="w2">heatwaves</span>.</p><p id="s">Although the initial cost is considerable, the long-term benefits to public health far outweigh the investment.</p><p>A <span id="x">zzqxvplm</span> and an <span id="long">incomprehensibilities</span>.</p><p class="end">Residents demand <span id="edge">action</span></p></body></html>`;
+  const mk = async (scheme, lang, vp) => { const ctx = await chromium.launchPersistentContext(fs.mkdtempSync(path.join(os.tmpdir(), 'uiaext-')), { channel: 'chromium', headless: true, locale: lang, viewport: { width: vp.width, height: vp.height }, colorScheme: scheme, reducedMotion: 'reduce', isMobile: !!vp.isMobile, hasTouch: !!vp.hasTouch, args: [`--disable-extensions-except=${EXT_DIR}`, `--load-extension=${EXT_DIR}`, `--lang=${lang}`] }); await noProd(ctx); await ctx.route('https://t1.example.com/**', r => r.fulfill({ contentType: 'text/html', body: FIX })); let sw = ctx.serviceWorkers()[0]; if (!sw) sw = await ctx.waitForEvent('serviceworker', { timeout: 15000 }); return { ctx, id: new URL(sw.url()).host }; };
+  const LANGS = ['en', 'vi', 'de', 'ru', 'ja', 'ar'];
+  const note = (vn, scheme, name, f, extra, mm) => { shots.push({ vn, scheme, name, f }); metrics.push({ vn, scheme, route: name, f, ...mm, extra, errs: [] }); };
+  for (const scheme of ['light', 'dark']) {
+    // 1) Popup + tab mới: tối đa 6 ngôn ngữ × (trống | có dữ liệu mẫu)
+    for (const vn of ['p', 'n', 't']) {
+      const { ctx, id } = await mk(scheme, 'en-US', VPS[vn]); const pg = await ctx.newPage(); await pg.bringToFront(); const errs = []; pg.on('pageerror', e => errs.push(String(e.message).slice(0, 100)));
+      const url = vn === 'p' ? `chrome-extension://${id}/popup.html` : `chrome-extension://${id}/newtab.html`, stem = vn === 'p' ? 'popup' : 'newtab';
+      for (const seeded of [false, true]) {
+        if (seeded) { const ap = await ctx.newPage(); await ap.goto(`chrome-extension://${id}/app/index.html?demo=1&hl=en#/home`, { waitUntil: 'domcontentloaded' }).catch(() => {}); await ap.waitForTimeout(6000); await ap.close(); }
+        for (const lang of seeded ? LANGS : ['en', 'vi']) {
+          if (vn !== 'p' && !['en', 'vi', 'ar'].includes(lang) && !(lang === 'de' && vn === 'n')) continue;
+          await pg.goto(url, { waitUntil: 'domcontentloaded' }).catch(() => {}); await pg.evaluate(l => chrome.storage.local.set({ uiLang: l }), lang).catch(() => {});
+          const t0 = Date.now(); await pg.goto(url, { waitUntil: 'load' }).catch(() => {}); if (vn === 'p') await pg.waitForFunction(() => { const d = document.getElementById('due'); return d && d.textContent !== '0' || document.querySelector('#recent *, #quick *'); }, null, { timeout: 4000 }).catch(() => {}); const ready = Date.now() - t0;
+          await pg.addStyleTag({ content: still }).catch(() => {}); await pg.waitForTimeout(500);
+          const name = `${stem}-${lang}-${seeded ? 'seed' : 'empty'}`, f = `${OUT}/shots/${vn}-${scheme}-${safe(name)}.jpg`; await snap(pg, f, vn === 'p');
+          const extra = vn === 'p' && ready > 150 ? [{ sev: 'low', rule: 'perf', msg: `popup mở xong sau ${ready} ms (mục tiêu <150; gồm khởi động CI lạnh)` }] : [];
+          if (vn === 'p') { const w = await pg.evaluate(() => document.documentElement.scrollHeight); if (w > 600) extra.push({ sev: 'low', rule: 'popup-h', msg: `popup cao ${w}px > 600 (Chrome cắt + cuộn)` }); }
+          note(vn, scheme, name, f, extra, { ...(await measure(pg, false)), textLen: await pg.evaluate(() => document.body.innerText.trim().length).catch(() => 0), errs: [...errs] }); errs.length = 0;
+        }
+      }
+      await ctx.close();
+    }
+    // 2) Bảng tra từ trên trang bài báo
+    for (const [lang, vp] of [['en-US', 'c'], ['vi-VN', 'c'], ['en-US', 't']]) {
+      const { ctx, id } = await mk(scheme, lang, VPS[vp]); const ap = await ctx.newPage(); await ap.goto(`chrome-extension://${id}/app/index.html?demo=1&hl=${lang.slice(0, 2)}#/home`, { waitUntil: 'domcontentloaded' }).catch(() => {}); await ap.waitForTimeout(4000);
+      const pg = await ctx.newPage(); await pg.goto('https://t1.example.com/article', { waitUntil: 'load' }); if (scheme === 'dark') await pg.evaluate(() => document.body.parentElement.classList.add('dk') || document.body.classList.add('dk')); await pg.waitForTimeout(800);
+      for (const [key, sel] of [['word', '#w'], ['word2', '#w2'], ['unknown', '#x'], ['long', '#long'], ['edge', '#edge'], ['sentence', '#s']]) {
+        await pg.evaluate(() => window.scrollTo(0, 0)); await pg.locator(sel).scrollIntoViewIfNeeded().catch(() => {});
+        if (key === 'sentence') { await pg.evaluate(() => { const r = document.createRange(); r.selectNodeContents(document.getElementById('s')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }); await pg.locator(sel).click({ clickCount: 1, button: 'left', trial: false }).catch(() => {}); await pg.evaluate(() => { const r = document.createRange(); r.selectNodeContents(document.getElementById('s')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }); const b = await pg.locator(sel).boundingBox(); if (b) { await pg.mouse.move(b.x + 2, b.y + 2); await pg.mouse.down(); await pg.mouse.move(b.x + b.width - 2, b.y + b.height - 2, { steps: 5 }); await pg.mouse.up(); } }
+        else await pg.locator(sel).dblclick().catch(() => {});
+        await pg.waitForFunction(() => { const h = document.querySelector('ielts-lexi-popup'); const b = h && h.shadowRoot && h.shadowRoot.querySelector('.box'); return b && !b.hidden && b.innerText.trim().length > 3; }, null, { timeout: key === 'sentence' ? 19000 : 6000 }).catch(() => {});
+        await pg.waitForTimeout(2500);
+        const b = await measureBox(pg), name = `panel-${lang.slice(0, 2)}-${key}-${vp === 'c' ? 'desk' : 'phone'}`, f = `${OUT}/shots/${vp}-${scheme}-${safe(name)}.jpg`; await snap(pg, f, false);
+        note(vp, scheme, name, f, boxIssues(b, vp === 't'), { vw: VPS[vp].width, vh: VPS[vp].height, small: [], covered: [], contrast: [], placeholders: [], emptyBoxes: [], brokenImgs: [], textLen: 99, docW: VPS[vp].width, panel: b });
+        await pg.keyboard.press('Escape').catch(() => {}); await pg.mouse.click(5, 5).catch(() => {});
+      }
+      await ctx.close();
+    }
+  }
+}
+if (EXT) await extShots();
 const browser = await chromium.launch();
-for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['light', 'dark']) {
+if (!EXT) for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['light', 'dark']) {
   const ctx = await browser.newContext({ viewport: { width: vp.width, height: vp.height }, isMobile: !!vp.isMobile, hasTouch: !!vp.hasTouch, colorScheme: scheme, locale: LANG, reducedMotion: 'reduce' });
   await noProd(ctx);
   const page = await ctx.newPage(); const errs = [];
@@ -129,7 +194,7 @@ for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['light', 'dark
   await ctx.close();
 }
 // ── chấm từng ô, ghi số liệu thô ──
-for (const m of metrics) { m.issues = m.fail ? [{ sev: 'high', rule: 'js', msg: 'không chụp/đo được: ' + m.fail }] : audit(m); m.area = areaOf(m.route); }
+for (const m of metrics) { m.issues = m.fail ? [{ sev: 'high', rule: 'js', msg: 'không chụp/đo được: ' + m.fail }] : [...audit(m), ...(m.extra || [])]; m.area = areaOf(m.route); }
 fs.writeFileSync(OUT + '/metrics.json', JSON.stringify(metrics.map(({ f, ...m }) => m), null, 1));
 // ── tờ lưới theo khu vực, ≤12 ô/tờ, khung đỏ ô lỗi, JPEG ≤300 KB ──
 const cellOf = new Map(metrics.filter(m => m.f).map(m => [m.f, m]));
@@ -137,7 +202,7 @@ const sheetCtx = await browser.newContext({ viewport: { width: 1500, height: 900
 const flaggedSheets = [], sheetsOut = [];
 const rank = iss => iss.some(i => i.sev === 'high') ? 'high' : iss.some(i => i.sev === 'medium') ? 'medium' : iss.length ? 'low' : '';
 const SHEET_MAX = 300 * 1024;
-for (const vn of ['m', 'd']) for (const scheme of ['light', 'dark']) {
+for (const vn of Object.keys(VPS)) for (const scheme of ['light', 'dark']) {
   const vp = VPS[vn], arr = shots.filter(s => s.vn === vn && s.scheme === scheme);
   for (const area of [...new Set(arr.map(s => areaOf(s.name)))]) {
     const inArea = arr.filter(s => areaOf(s.name) === area);

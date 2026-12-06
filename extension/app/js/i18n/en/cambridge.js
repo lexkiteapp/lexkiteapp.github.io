@@ -6,6 +6,8 @@
 'Viết {n} từ trở lên.': 'Write {n} words or more.',
 'Đã nghe 2 lần (như thi thật)': 'Heard twice (as in the real exam)',
 'Nghe lần 2': 'Listen again',
+'Đã nghe {a}/{b} lần': 'Listened {a} of {b} times',
+'Tiến độ nghe': 'Listening progress',
 'Kết quả: {a}/{b} câu đúng ({p}%)': 'Result: {a}/{b} correct ({p}%)',
 'Xem lời giải dưới từng câu. Phần viết có nhận xét riêng ngay dưới bài.': 'See the explanation under each question. Your writing has its own feedback just below it.',
 '{n} từ (tối thiểu {m})': '{n} words (minimum {m})',
