@@ -51,7 +51,7 @@ Bài này giải thích bài Speaking & Writing thi thế nào, khác bài Nghe 
 
 ## TOEIC 4 kỹ năng là gì và khác gì bài Nghe và Đọc?
 
-Trang giới thiệu của ETS nói bài Speaking và bài Writing có thể thi cùng nhau hoặc thi riêng. Khi kết hợp với bài Listening and Reading, kết quả cho bức tranh đầy đủ về bốn kỹ năng giao tiếp tiếng Anh. Vậy nên cụm "TOEIC 4 kỹ năng" thật ra là một cách gọi chung cho hai bài thi đi cùng nhau, chứ không phải một đề thi duy nhất.
+Trang giới thiệu của ETS nói bài Speaking và bài Writing có thể thi cùng nhau hoặc thi riêng. Khi kết hợp với bài Listening and Reading, kết quả cho bức tranh đầy đủ về bốn kỹ năng giao tiếp tiếng Anh. Vậy nên cụm "TOEIC 4 kỹ năng" thật ra là một cách gọi chung cho hai bài thi đi cùng nhau, chứ không phải một đề thi duy nhất. Để biết mức điểm nào đủ dùng cho công việc hay hồ sơ, anh/chị xem thêm bài [điểm TOEIC bao nhiêu là tốt](/vi/blog/diem-toeic-bao-nhieu-la-tot/).
 
 {{diagram: d3 | Hai bài thi có điểm riêng. Điểm Nghe và Đọc không thay thế được điểm Nói và Viết, và ngược lại.}}
 
