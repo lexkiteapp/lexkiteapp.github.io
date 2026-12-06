@@ -609,6 +609,9 @@ node scripts/test/first-lesson.mjs
 node scripts/test/cf-paid-deny.mjs
 node scripts/test/learn-counters.mjs
 node scripts/test/streak-tz.mjs
+node scripts/target/placement-pack.mjs --check
+node scripts/test/target-placement.mjs
+node scripts/test/tl-placement.mjs
 node scripts/content-qa/level-fit.mjs
 node scripts/test/level-fit.mjs
 node scripts/test/cefrj-grammar.mjs
