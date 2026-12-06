@@ -30,6 +30,7 @@
 "Gọi cho Ama & Carlos":"Appeler Ama et Carlos",
 "Gọi hỏi thuê căn hộ":"Appeler pour un appartement à louer",
 "Gọi ngay":"Appeler",
+"Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"Suggestion supplémentaire du correcteur grammatical de l'appareil (Harper).",
 "Gợi ý trả lời":"Réponses suggérées",
 "Hoặc gõ câu trả lời…":"Ou tapez votre réponse…",
 "Họp đầu ngày (stand-up)":"Réunion quotidienne (stand-up)",
