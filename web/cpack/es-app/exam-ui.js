@@ -97,7 +97,7 @@
     else { ok = QE.gradeGap({ a: [ans] }, 0, given).ok; if (!ok && fold(given).replace(C.dict, ' ').replace(/\s+/g, ' ').trim() === fold(ans).replace(C.dict, ' ').replace(/\s+/g, ' ').trim()) { ok = true; note = C.note(ans); } }
     S.checked = true; if (ok) S.ok++; S.run = ok ? S.run + 1 : 0; S.best = Math.max(S.best, S.run);
     document.querySelectorAll('#lsnBody button, #lsnIn').forEach(x => { x.disabled = true; });
-    try { if (window.Sfx) (ok ? Sfx.correct : Sfx.wrong)(); } catch (e) { /* bỏ qua */ }
+    try { if (window.Sfx) { (ok ? Sfx.correct : Sfx.wrong)(); Sfx.verdict(ok, ans); } } catch (e) { /* bỏ qua */ } // âm + aria-live đúng/sai
     const src = mc ? '' : `<span class="text-[13px]">Tatoeba #${it[cl ? 3 : 1]} · ${esc(it[cl ? 4 : 2])}</span>`, full = mc ? '' : cl ? it[0].replace('___', ans) : ans;
     const [pre, post] = mc ? [it[0] + ' → ', ''] : cl ? it[0].split('___') : ['', ''];
     const dd = { head: ok ? t('Tuyệt!') : t('Chưa đúng'), xp: '', answer: ok ? '' : ans, tlabel: '', word: '', ipa: '', mean: '', a1: '', a2: '', acc1: '', acc2: '', url1: '', url2: '', ar1: '', ar2: '', say: '',
