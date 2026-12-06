@@ -73,12 +73,12 @@
   function ask() {
     const it = S.items[S.i], mc = S.p === 'dk' || (S.p === 'rd' && C.mc), cl = mc || S.p === 'rd', pct = Math.round(S.i / S.items.length * 100);
     S.pick = null; S.checked = false;
-    const d = { close: C.route, title: u('ti'), pct, combo: '', chip: name(S.lv) + ' · ' + u('ex', { n: S.e }), play: t('Nghe lại'), who: '', teacher: '', slow: t('Nghe chậm'), opts: ['off', 'on', 'off', 'off'].map((v, i) => ({ v, o: '', k: 'ABCD'[i], t: '' })) };
+    const d = { close: C.route, title: u('ti'), pct, combo: '', chip: name(S.lv) + ' · ' + u('ex', { n: S.e }), play: t('Nghe lại'), who: '', teacher: '', slow: S.p === 'ls' ? t('Nghe chậm') : '', opts: ['off', 'on', 'off', 'off'].map((v, i) => ({ v, o: '', k: 'ABCD'[i], t: '' })) };
     const body = App.esQ.frame(d), chk = $('#lsnCheck'); chk.disabled = true; chk.onclick = check;
     const sk = $('.lsn-skipb'); if (sk) sk.hidden = true;
     if (mc) {
-      const [q, passage, options, , , nt, cr] = it;
-      $('#lsnBub').innerHTML = ST.lsnTag(u(S.p), false) + (passage ? `<p lang="${C.lang}" dir="auto">${nl(passage)}</p>` : '') + (nt && nt.length ? `<p class="small muted" dir="auto">${esc(u('dkn'))}: <span lang="${C.lang}">${esc(nt.map(x => `${x.w}（${x.r}）${x.gl ? ' ' + x.gl : ''}`).join('、'))}</span></p>` : '') + (cr ? `<p class="small muted" dir="auto">${esc(cr)}</p>` : '') + ST.lsnSent(`<span lang="${C.lang}">${nl(q)}</span>`) + ST.lsnSub(u(S.p === 'dk' ? 'dkq' : 'qrd'), lang());
+      const [q, passage, options, , , nt, cr] = it, dk = S.p === 'dk', seat = $('.lsn-tchw'); if (dk && seat) seat.style.display = 'none'; // 読解: bỏ ghế giáo viên trống, đoạn văn cỡ chữ bài đọc trong khung cuộn → câu hỏi nằm ngay màn đầu
+      $('#lsnBub').innerHTML = ST.lsnTag(u(S.p), false) + (passage ? `<p lang="${C.lang}" dir="auto"${dk ? ' tabindex="0" style="font-size:1.1rem;font-weight:400;line-height:1.8;text-align:start;max-height:42vh;overflow:auto;border:1px solid rgba(127,127,127,.35);border-radius:12px;padding:.6rem .8rem;margin:.4rem 0"' : ''}>${nl(passage)}</p>` : '') + (nt && nt.length ? `<p class="small muted" dir="auto">${esc(u('dkn'))}: <span lang="${C.lang}">${esc(nt.map(x => `${x.w}（${x.r}）${x.gl ? ' ' + x.gl : ''}`).join('、'))}</span></p>` : '') + (cr ? `<p class="small muted" dir="auto">${esc(cr)}</p>` : '') + ST.lsnSent(`<span lang="${C.lang}">${nl(q)}</span>`) + ST.lsnSub(u(S.p === 'dk' ? 'dkq' : 'qrd'), lang());
       $('#lsnPlay').hidden = true; const sl = $('#lsnSlow'); if (sl) sl.hidden = true;
       const paint = () => App.esQ.opts(options, S.pick, o => { S.pick = o; chk.disabled = false; paint(); }, () => S.checked, C.lang); paint();
     } else if (cl) {

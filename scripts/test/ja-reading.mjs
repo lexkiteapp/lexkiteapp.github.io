@@ -72,6 +72,7 @@ ok(loaded.includes('packs/tl/ja/drill/x-N2-dk.js') && loaded.every(f => f.starts
 await App.esexam('N2', null, 'dk', 'ja'); await tick(60); // #/practice/jax?lv=N2&p=dk (không có e → đề 1)
 const D = w.JAX.dk.N2, n = w.JAX.x.N2.e.length, items = D.e.filter((x, i) => i % n === 0).flatMap(p => p[4].map(q => [p, q]));
 ok(items.length >= 3 && $$('#lsnBody button').length === 4 && $$('#lsnBody button').every(b => b.lang === 'ja'), `đọc hiểu: đề 1 có ${items.length} câu, 4 lựa chọn lang=ja`);
+{ const pp = $('#lsnBub p[lang="ja"][tabindex]'), seat = $('.lsn-tchw'); ok(pp && /max-height/.test(pp.getAttribute('style')) && /font-weight:400/.test(pp.getAttribute('style')) && (!seat || seat.style.display === 'none') && !$('#lsn').textContent.includes(w.t('Nghe chậm')), 'màn đọc: đoạn văn cỡ chữ thường trong khung cuộn, không ghế giáo viên trống, không nhãn nghe chậm'); }
 ok($('#lsnBub').textContent.includes(items[0][0][2].split('\n')[0]) && $('#lsnBub').textContent.includes(D.cr[items[0][0][0]]), 'hiện đoạn văn + ghi công nguồn');
 let whyOk = true, notesSeen = false;
 for (const [p, q] of items) {
