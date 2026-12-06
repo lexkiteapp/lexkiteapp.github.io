@@ -25,8 +25,8 @@ export function d0Table(x) {
   const line = (k, r) => `| ${k} | ${r.new} | ${v(r.d1, r.n1)} | ${v(r.d7, r.n7)} | ${f(r.mins)} | ${f(r.spd)} | ${r.act} |`;
   const sec = (arr, pre) => (arr && arr.length ? arr.map(r => line(pre + r.k, r)) : []);
   return ['', `D0 – theo nhóm (máy, ngày địa phương; D1/D7 nhóm đủ tuổi trong 28 ngày tới ${x.yesterday}, phút/phiên 7 ngày):`, '',
-    '| Nhóm | Máy mới 7 ngày | D1 / nhóm | D7 / nhóm | Phút/ngày học | Phiên/ngày học | Máy·ngày học |', '|---|--:|--:|--:|--:|--:|--:|',
-    line('**Tất cả**', x.all), ...sec(x.w, 'tuần '), ...sec(x.p, 'nền tảng '), ...sec(x.l, 'ngôn ngữ '), ...sec(x.f, 'cờ ')];
+    '| Nhóm | Máy mới 7 ngày | D1 / nhóm | D7 / nhóm | Phút chấm bài/ngày | Phiên/ngày học | Máy·ngày học |', '|---|--:|--:|--:|--:|--:|--:|',
+    line('**Tất cả**', x.all), ...sec(x.w, 'tuần '), ...sec(x.p, 'nền tảng '), ...sec(x.l, 'ngôn ngữ '), ...sec(x.f, 'cờ '), '', '_D7 ở bảng này = học đúng ngày thứ 7 (bảng nguồn: D7+ = mở lại từ ngày 7). Phút chấm bài chỉ cộng khoảng giữa hai lần chấm ≤ 90 s – không so thẳng với đích "phiên 5 phút"._'];
 }
 export function format(d) {
   const L = [`**Phễu ${d.day}** (người thật, so với hôm trước)`, '',
