@@ -42,6 +42,20 @@ export function firstBad(n, isBad) {
 /** Hàm thuần: status `merge-recheck` + số commit main đã đi tiếp từ main lúc đo (aheadBy; null = không biết) → 'clear' | 'wait' | 'fail' | 'stale'.
  *  Chịu lệch ≤ TOLERANCE commit (main đổi liên tục – đòi đúng đầu main sẽ đuổi mãi); merge-window-pr.sh thì đo lại đúng đầu main ngay trước khi gộp. */
 export const TOLERANCE = 5;
+/** Tệp do bot ghi vào main mà KHÔNG check rẻ nào (size/docs/content-qa/fmt) đọc → commit chỉ đụng các tệp này không làm kết quả đo hết hạn. */
+export const BOT_FILES = [/^infra\/backups\//, /^docs\/CODEMAP\.md$/, /^docs\/codemap\.json$/, /^reports\//, /^scripts\/test\/cpack-floor\.json$/];
+export const isBotFile = f => BOT_FILES.some(r => r.test(f));
+/** Hàm thuần: danh sách tệp của một commit → có ý nghĩa (đụng ít nhất 1 tệp NGOÀI danh sách bot; commit không rõ tệp = có ý nghĩa). */
+export const meaningful = files => !Array.isArray(files) || !files.length || files.some(f => !isBotFile(f));
+/** Số commit main đã đi tiếp mà CÓ Ý NGHĨA (bỏ commit bot). getFiles(sha) → mảng tên tệp; chỉ gọi khi cần (tổng ≤ tol thì khỏi lọc; > maxLook thì trả nguyên). */
+export async function meaningfulAhead(cmp, getFiles, tol = TOLERANCE, maxLook = 40) {
+  const n = cmp && cmp.ahead_by; if (n == null) return null;
+  if (n <= tol || n > maxLook || !Array.isArray(cmp.commits) || cmp.commits.length !== n) return n;
+  if (Array.isArray(cmp.files) && cmp.files.length && cmp.files.length < 300 && !cmp.files.some(f => !isBotFile(f.filename))) return 0;
+  let k = 0;
+  for (const c of cmp.commits) { let f = null; try { f = await getFiles(c.sha); } catch (e) { /* không rõ → tính */ } if (meaningful(f)) k++; }
+  return k;
+}
 export function recheckVerdict(status, aheadBy, tol = TOLERANCE) {
   if (!status || !/main@[0-9a-f]{8}/.test(status.description || '') || aheadBy == null || aheadBy > tol) return 'stale';
   return status.state === 'success' ? 'clear' : status.state === 'pending' ? 'wait' : 'fail';
