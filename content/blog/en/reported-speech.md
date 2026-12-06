@@ -46,7 +46,7 @@ publishAt: 2026-12-11T08:44:00+05:30
 ---
 **Reported speech** (also called indirect speech) is how we tell someone what another person said without quoting their exact words. *"I'm running late,"* becomes *She said she was running late.* Three things usually change: the **pronouns**, the **tense**, and words for **time and place**. Questions and commands follow their own patterns, and the reporting verb you choose (*say, tell, ask, advise, promise*) affects the grammar after it.
 
-This guide explains each rule, shows when you do **not** need to change the tense, and ends with a self-check so you can test yourself.
+This guide explains each rule, shows when you do **not** need to change the tense, and ends with a self-check so you can test yourself. Backshifting often produces the past perfect, so it helps to review the [past perfect tense: form, uses and common mistakes](/en/blog/past-perfect-tense/) first.
 
 ## Direct vs reported speech
 

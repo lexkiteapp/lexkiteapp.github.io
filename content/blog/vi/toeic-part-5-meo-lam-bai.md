@@ -36,7 +36,7 @@ quiz: [
 ---
 Ba mươi câu, mỗi câu một chỗ trống, bốn lựa chọn. Nhìn qua thì **TOEIC Part 5** có vẻ là phần nhẹ nhàng nhất của Reading. Nhưng chính ở đây, rất nhiều thí sinh đánh mất thời gian quý giá: đọc cả câu, dịch từng chữ, cân nhắc mãi giữa hai đáp án, để rồi vào Part 7 với chưa đầy 45 phút cho 54 câu đọc hiểu.
 
-Tin vui là Part 5 có tính quy luật rất cao. Khi biết câu hỏi thuộc nhóm nào, bạn thường chỉ cần nhìn vài từ quanh chỗ trống là chọn được. Mục tiêu thực tế: trung bình khoảng 20 giây mỗi câu, tức chừng 10 phút cho cả phần. Nếu bạn đang ở mức 450–550, Part 5 cũng là trọng tâm của chặng đầu trong [lộ trình tự học TOEIC lên 750+](/vi/blog/lo-trinh-tu-hoc-toeic/).
+Tin vui là Part 5 có tính quy luật rất cao. Khi biết câu hỏi thuộc nhóm nào, bạn thường chỉ cần nhìn vài từ quanh chỗ trống là chọn được. Mục tiêu thực tế: trung bình khoảng 20 giây mỗi câu, tức chừng 10 phút cho cả phần. Nếu bạn đang ở mức 450–550, Part 5 cũng là trọng tâm của chặng đầu trong [lộ trình tự học TOEIC lên 750+](/vi/blog/lo-trinh-tu-hoc-toeic/). Nhiều câu Part 5 xoay quanh loại danh từ, vì vậy anh/chị nên ôn bài [danh từ đếm được và không đếm được](/vi/blog/danh-tu-dem-duoc-va-khong-dem-duoc/) trước khi luyện đề.
 
 ## TOEIC Part 5: nhìn đáp án trước khi đọc câu
 
