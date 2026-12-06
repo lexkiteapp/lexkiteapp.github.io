@@ -90,6 +90,7 @@
 - [chon-cta-khu-b](specs/chon-cta-khu-b.md) — Một kiểu chọn (.on) + một CTA chính/màn (khu B rà soát 23/11); đọc khi: sửa chip/tab/thẻ chọn hoặc nút chính
 - [japanese-reading](specs/japanese-reading.md) — 読解 đọc hiểu JLPT N5→N1 (N2–N1 trước): schema, cổng, gói, nguồn mở (spec đã duyệt #3361); đọc khi làm 読解
 - [korean-reading](specs/korean-reading.md) — 읽기 đọc hiểu đoạn văn TOPIK II: cùng engine `reading-lib.mjs` với 読解, nguồn ko.wikipedia/Wikisource (coordinator duyệt 6/12); đọc khi làm 읽기
+- [plans/top1-master-plan.md](plans/top1-master-plan.md) — Kế hoạch tổng top 1: số đo, 4 đợt, 27 brief, vùng tệp; đọc khi: chọn việc hoặc nhận brief
 - [research/vocab-top1-2311.md](research/vocab-top1-2311.md) — Kế hoạch kho từ vựng EN + ảnh theo nghĩa lên top-1 (23/11), số đo vocab-stats; đọc khi: làm kho từ/ảnh nghĩa
 - [Vượt Duolingo về giữ chân](research/beat-duolingo-retention.md) — nghiên cứu các đòn giữ chân người học (streak, mục tiêu ngày, thích ứng); đọc khi nâng UX học/giữ chân
 - [AUDIT-2026-10.md](AUDIT-2026-10.md) — Audit 17/10: SEO, pháp lý, khung trang, bảo mật + sửa đã làm; đọc khi: tra vì sao một lỗi/chính sách được sửa

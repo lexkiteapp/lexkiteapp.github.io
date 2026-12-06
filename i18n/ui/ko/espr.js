@@ -8,6 +8,7 @@
 "Cẩn thận dấu (é, è, ç…): {a}":"악센트 기호에 주의하세요(é, è, ç…): {a}",
 "Không tải được bài. Kiểm tra mạng rồi thử lại.":"수업을 불러오지 못했어요. 연결을 확인하고 다시 시도해 주세요.",
 "Kiểm tra trình độ {lang}":"{lang} 레벨 테스트",
+"Luyện tiếng Hàn":"한국어 연습",
 "Trình độ {lang} ước tính: {cefr}":"예상 {lang} 레벨: {cefr}",
 "{n} câu điền từ từ A1 đến B2. Lexkite xếp bạn vào đúng cấp rồi mở lộ trình {lang} từ cấp đó.":"A1부터 B2까지 빈칸 채우기 {n}문항입니다. Lexkite가 알맞은 레벨을 정하고 그 레벨부터 {lang} 학습 경로를 열어 줍니다.",
 "Điền từ còn thiếu":"빈칸 채우기",

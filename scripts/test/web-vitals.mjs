@@ -27,7 +27,7 @@ ok(!/web-vitals/.test(sw) && !/web-vitals/.test(html), 'web-vitals không vào k
 
 // ---------- 3) Máy chủ: cùng dòng phiên, chặn giá trị hỏng ----------
 const hitSrc = rd('functions/api/hit.js');
-ok(/once\(db, 'hit', 4,/.test(hitSrc) && /ADD COLUMN inp INTEGER/.test(hitSrc) && /ADD COLUMN cls INTEGER/.test(hitSrc), 'lược đồ hit v4 thêm cột inp/cls');
+ok(+((hitSrc.match(/once\(db, 'hit', (\d+),/) || [])[1] || 0) >= 4 && /ADD COLUMN inp INTEGER/.test(hitSrc) && /ADD COLUMN cls INTEGER/.test(hitSrc), 'lược đồ hit ≥ v4 (v4 thêm cột inp/cls; v5 vid_attr fa/sh/ld/org) phải có inp/cls');
 const store = new Map();
 globalThis.caches = { default: { async match() { return undefined; }, async put() {} } };
 const sql = new DatabaseSync(':memory:');
