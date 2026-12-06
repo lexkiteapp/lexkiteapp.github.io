@@ -6,14 +6,17 @@ on:
     inputs:
       lang: { description: 'Ngôn ngữ giao diện', required: false, default: 'en' }
       vps: { description: 'Khổ chụp, vd 390x844,768x1024 (rỗng = 375 + 1440)', required: false, default: '' }
+      banner: { description: 'Chỉ chụp banner đồng ý Meta (1 = có)', required: false, default: '' }
       ext: { description: 'Chụp add-on Chrome (extension/: popup, tab mới, bảng tra từ) thay cho web app (1 = có)', required: false, default: '' }
       all: { description: 'Chụp mọi route trong docs/ui-inventory.json (1 = có)', required: false, default: '' }
+      tl: { description: 'Ngôn ngữ đích (vd es): chụp hub ngôn ngữ đích thay route tiếng Anh', required: false, default: '' }
+      cfg: { description: 'JSON lk.cfg (vd {"v":{"tl_hubs":0}} = ảnh trước)', required: false, default: '' }
   pull_request:
     paths: ['scripts/test/ui-audit-shots.mjs', 'scripts/test/lib/ui-audit-rules.mjs', '.github/workflows/ui-audit-shots.yml']
 permissions:
   contents: read
 concurrency:
-  group: ui-audit-shots-${{ github.ref }}-${{ github.event.inputs.lang || 'en' }}
+  group: ui-audit-shots-${{ github.ref }}-${{ github.event.inputs.lang || 'en' }}-${{ github.event.inputs.tl }}-${{ github.event.inputs.cfg != '' }}
   cancel-in-progress: true
 jobs:
   shots:
@@ -27,7 +30,7 @@ jobs:
       - uses: ./.github/actions/playwright-cache
         with: { browsers: '--with-deps chromium' }
       - name: Chụp
-        env: { LANG_IN: "${{ github.event.inputs.lang || 'en' }}", UIA_VPS: "${{ github.event.inputs.vps }}", UIA_ALL: "${{ github.event.inputs.all }}", UIA_EXT: "${{ github.event.inputs.ext }}", LEXKITE_NO_PROD_SW: "${{ github.event.inputs.ext && 'off' || '' }}" }
+        env: { LANG_IN: "${{ github.event.inputs.lang || 'en' }}", UIA_VPS: "${{ github.event.inputs.vps }}", UIA_ALL: "${{ github.event.inputs.all }}", UIA_BANNER: "${{ github.event.inputs.banner }}", UIA_EXT: "${{ github.event.inputs.ext }}", UIA_TL: "${{ github.event.inputs.tl }}", UIA_CFG: "${{ github.event.inputs.cfg }}", LEXKITE_NO_PROD_SW: "${{ github.event.inputs.ext && 'off' || '' }}" }
         run: |
           npm i --no-save --no-audit --no-fund playwright@1.50.1
           bash scripts/ci/pw-install.sh --with-deps chromium
