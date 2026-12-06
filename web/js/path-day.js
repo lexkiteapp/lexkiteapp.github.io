@@ -268,10 +268,16 @@
   }
 
   // Hàng "Ngày n · a/b" nằm trên main nên bị đầu trang dính che (audit 6/12 "Day 1 · 1/6" bị che ở Từ của tôi/Thống kê/Lỗi sai): trang có thanh hub → nhập thành chip của hàng chip
-  // (ST2.dayChip, không thêm hàng); trang Stitch có đầu trang cố định (đã đủ 4 viên số) → đưa hàng xuống dưới phần đệm đầu trang của main. Hợp nhất với .topbar cũ: việc U3 (docs/plans/top1-master-plan.md).
+  // (chip, không thêm hàng); trang Stitch có đầu trang cố định (đã đủ 4 viên số) → đưa hàng xuống dưới phần đệm đầu trang của main. Hợp nhất với .topbar cũ: việc U3 (docs/plans/top1-master-plan.md).
   function place(view) {
     const row = view.querySelector('.day-bar'); if (!row) return;
-    if (window.ST2 && ST2.dayChip) { ST2.dayChip(view); if (!view.querySelector('.day-bar')) return; }
+    const r2 = view.querySelector('.hb-r2');
+    if (r2 && !r2.querySelector('.day-chip')) { // chip thứ 5 của hàng chip hub (không thêm hàng)
+      const a = document.createElement('a'), lab = row.dataset.lab;
+      a.className = 'hb-c day-chip'; a.href = row.getAttribute('href'); a.setAttribute('aria-label', (lab ? lab + ' · ' : '') + t('Ngày {n}', { n: row.dataset.n }));
+      a.innerHTML = '<span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg><b></b></span>'; a.querySelector('b').textContent = row.dataset.ok + '/' + row.dataset.of;
+      r2.appendChild(a); row.remove(); return;
+    }
     const hd = document.querySelector('header.fixed'), mn = view.querySelector('main');
     if (hd && mn && !mn.contains(row)) { row.style.margin = '0 var(--sp-4) var(--sp-2)'; mn.prepend(row); }
   }
