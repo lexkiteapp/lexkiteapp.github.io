@@ -183,6 +183,7 @@
       box-shadow: 0 6px 18px rgba(79,70,229,.45); animation: pop .12s ease-out; }
     .fab:hover { transform: scale(1.08); }
     .fab[hidden], .box[hidden], .vbtoast[hidden], .vbtip[hidden] { display: none; }
+    @media (pointer: coarse) { .spk, .btn, .back, .x { min-height: 44px; min-width: 44px; } .fab { width: 44px; height: 44px; } }
     .vbtip { position: fixed; z-index: 2147483647; max-width: 300px; background: #1c1d2b; color: #fff; padding: 5px 9px; border-radius: 8px; font: 500 12.5px/1.4 -apple-system, "Segoe UI", sans-serif; box-shadow: 0 6px 18px rgba(0,0,0,.22); pointer-events: none; }
     .vbtoast { position: fixed; right: 18px; bottom: 18px; z-index: 2147483647; background: #1c1d2b; color: #fff; padding: 10px 14px; border-radius: 12px; font: 600 13px/1.4 -apple-system, "Segoe UI", sans-serif; box-shadow: 0 10px 30px rgba(0,0,0,.25); animation: pop .2s ease-out; }
     .tr-head { display: flex; gap: 8px; align-items: center; padding: 12px 14px 8px; }
@@ -480,7 +481,7 @@
     if (mode === 'nested' && cur) hist.push(cur); else if (mode !== 'back') hist = [];
     cur = { word, rect, context, meta };
     if (mode !== 'back') try { send({ type: 'usage', ev: 'lookup' }).catch(() => {}); } catch (x) { /* add-on vừa cập nhật */ } // chỉ đếm số lần – không gửi từ/URL
-    ensureHost();
+    ensureHost(); hideFab(); hideTip();
     hideFab();
     const b = box();
     b.hidden = false; b.classList.toggle('dark', pageDark(rect)); b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', word); b.dataset.kind = '';
@@ -742,6 +743,7 @@
 
   function showFab(info) {
     ensureHost();
+    { const bx = root.querySelector('.box'); if (bx && !bx.hidden) return; } // bảng tra đang mở: nút 🌐 không chồng lên bảng
     const f = root.querySelector('.fab');
     const rects = info.range ? info.range.getClientRects() : [];
     const last = rects[rects.length - 1] || info.rect;
@@ -791,7 +793,7 @@ Return ONLY JSON: {"meaning": string (meaning in THIS context, simple English), 
   let trSeq = 0;
   const TR_MS = () => globalThis.__lkTrMs || 15000; // test đặt nhỏ để thử đường hết giờ
   async function translateSelection(info, opts = {}) {
-    ensureHost();
+    ensureHost(); hideTip();
     hideFab();
     const b = box(), seq = ++trSeq, text = nfc(info.text).replace(/\s+/g, ' ').trim();
     const live = () => seq === trSeq && !b.hidden;
@@ -1106,6 +1108,7 @@ Return ONLY JSON: {"meaning": string (meaning in THIS context, simple English), 
   function hideTip() { clearTimeout(tipT); tipH = null; const t = root && root.querySelector('.vbtip'); if (t) t.hidden = true; }
   function showTip(h) {
     ensureHost(); if (!root) return;
+    { const bx = root.querySelector('.box'); if (bx && !bx.hidden) return; } // bảng tra đang mở: chú thích không đè lên bảng
     let t = root.querySelector('.vbtip');
     if (!t) { t = document.createElement('div'); t.className = 'vbtip'; t.setAttribute('role', 'tooltip'); root.appendChild(t); }
     t.textContent = hlTitle(h.k); t.hidden = false;
