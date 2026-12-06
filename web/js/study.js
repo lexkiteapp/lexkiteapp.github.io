@@ -195,7 +195,7 @@
 
   async function undo() {
     const L = session.last; if (!L) return; session.last = null;
-    const c0 = state.cards[L.key]; if (c0) { c0.srs = L.srs; await Cards.update(c0); state.cards[L.key] = c0; }
+    const c0 = state.cards[L.key]; if (c0) { c0.srs = L.srs; c0.rl = L.rl; await Cards.update(c0); state.cards[L.key] = c0; }
     Object.assign(session, { queue: L.queue, done: L.done, again: L.again, missed: L.missed, xp: Math.max(0, session.xp - L.xp) });
     if (session.g && session.g[L.g] > 0) session.g[L.g]--;
     // gỡ lượt ôn & XP vừa cộng
@@ -360,8 +360,9 @@
       const tFly = Date.now();
       const wasNew = c.srs.reps === 0 && !c.srs.last;
       // Lưu trạng thái trước khi chấm → cho phép hoàn tác khi bấm nhầm (như Anki)
-      const snap = { key, srs: JSON.parse(JSON.stringify(c.srs)), queue: session.queue.slice(), done: session.done, again: session.again, missed: session.missed.slice(), wasNew, g };
+      const snap = { key, srs: JSON.parse(JSON.stringify(c.srs)), queue: session.queue.slice(), done: session.done, again: session.again, missed: session.missed.slice(), wasNew, g, rl: c.rl };
       c.srs = SRS.review(c.srs, g);
+      SRS.log(c, g);
       state.cards[key] = c;
       await Cards.update(c);
       state.stats = await Stats.logReview(wasNew);

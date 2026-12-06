@@ -1,5 +1,5 @@
 {
- "_doc": "Kho điểm ngữ pháp tiếng Hàn (chuẩn Seoul, TOPIK 1–5 ≈ A1–C1) của LexKite. 100% tự soạn: tên điểm, câu \"Can …\" và ví dụ là của LexKite, không chép giáo trình hay danh sách của Viện Quốc ngữ (CONTENT-RULES §1). tenses để trống tới khi bộ chia ko mở rộng (korean-course.md W2); lessons = id bài ko (chưa có → []); kiểm: node scripts/content-qa/grammar-map-check.mjs --tl ko; id điểm KHÔNG đổi/tái dùng.",
+ "_doc": "Kho điểm ngữ pháp tiếng Hàn (chuẩn Seoul, TOPIK 1–6 ≈ A1–C2) của LexKite. 100% tự soạn: tên điểm, câu \"Can …\" và ví dụ là của LexKite, không chép giáo trình hay danh sách của Viện Quốc ngữ (CONTENT-RULES §1). tenses để trống tới khi bộ chia ko mở rộng (korean-course.md W2); lessons = id bài ko (chưa có → []); kiểm: node scripts/content-qa/grammar-map-check.mjs --tl ko; id điểm KHÔNG đổi/tái dùng.",
  "version": 1,
  "areas": {
   "copula": "Copula & existence",
@@ -2009,6 +2009,116 @@
    "can_do_en": "Can use -(으)므로 to give reasons in notices, reports and other formal writing.",
    "example": "비가 많이 오므로 야외 행사를 취소합니다.",
    "example_en": "As it is raining heavily, the outdoor event is cancelled.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "even-if-eul-mangjeong",
+   "level": "C2",
+   "area": "contrast",
+   "name": "-(으)ㄹ망정 (even if; rather than)",
+   "can_do_en": "Can use -(으)ㄹ망정 to concede a hardship while holding firm to what matters.",
+   "example": "굶을망정 남의 도움은 받지 않겠어요.",
+   "example_en": "I would go hungry before I accepted help from others.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "besides-geoniwa",
+   "level": "C2",
+   "area": "conn",
+   "name": "-거니와 (not only … but also; granted that)",
+   "can_do_en": "Can use -거니와 to add a second point in formal speech and writing.",
+   "example": "그 사람은 실력도 뛰어나거니와 성격도 좋습니다.",
+   "example_en": "He is not only highly skilled but also good-natured.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "even-if-eun-deul",
+   "level": "C2",
+   "area": "contrast",
+   "name": "-(으)ㄴ들 (even if; what good would it do)",
+   "can_do_en": "Can use -(으)ㄴ들 to say that even if something happens, it is no use.",
+   "example": "후회한들 소용없어요.",
+   "example_en": "Even if you regret it, it is no use.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "unable-da-motae",
+   "level": "C2",
+   "area": "conn",
+   "name": "-다(가) 못해 (unable to bear any longer; so … that)",
+   "can_do_en": "Can use -다(가) 못해 to say that a limit was reached and something stronger followed.",
+   "example": "참다 못해 화를 냈어요.",
+   "example_en": "Unable to hold back any longer, I lost my temper.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "keep-doing-noramyeon",
+   "level": "C2",
+   "area": "cond",
+   "name": "-노라면 (if one keeps …ing; as one goes on)",
+   "can_do_en": "Can use -노라면 to say what comes if one keeps on doing something.",
+   "example": "이 길을 걷노라면 어린 시절이 떠올라요.",
+   "example_en": "Walking down this road brings back my childhood.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "lest-eul-sera",
+   "level": "C2",
+   "area": "purpose",
+   "name": "-(으)ㄹ세라 (for fear that)",
+   "can_do_en": "Can use -(으)ㄹ세라 to describe acting carefully for fear of something unwanted.",
+   "example": "아기가 깰세라 살금살금 걸었어요.",
+   "example_en": "I walked on tiptoe so the baby would not wake.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "as-i-see-geondae",
+   "level": "C2",
+   "area": "disc",
+   "name": "-건대 (as I see; judging from)",
+   "can_do_en": "Can use -건대 to open a judgement or wish with your own point of view.",
+   "example": "제가 보건대 이 계획은 무리가 있습니다.",
+   "example_en": "In my view, this plan is unrealistic.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "only-eul-ttareumida",
+   "level": "C2",
+   "area": "disc",
+   "name": "-(으)ㄹ 따름이다 (can only; nothing but)",
+   "can_do_en": "Can use -(으)ㄹ 따름이다 to say that one can only feel or do one thing.",
+   "example": "도와주셔서 그저 감사할 따름입니다.",
+   "example_en": "I can only say thank you for your help.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "to-the-point-eul-jigyeong",
+   "level": "C2",
+   "area": "quantity",
+   "name": "-(으)ㄹ 지경이다 (be on the verge of; to the point of)",
+   "can_do_en": "Can use -(으)ㄹ 지경이다 to describe a state on the verge of an extreme.",
+   "example": "일이 너무 많아서 쓰러질 지경이에요.",
+   "example_en": "I have so much work that I am about to collapse.",
+   "tenses": [],
+   "lessons": []
+  },
+  {
+   "id": "good-thing-gie-mangjeongiji",
+   "level": "C2",
+   "area": "unreal",
+   "name": "-기에 망정이지 (it is a good thing that … (otherwise))",
+   "can_do_en": "Can use -기에 망정이지 to say what would have gone wrong but for luck.",
+   "example": "우산을 가져왔기에 망정이지 비를 다 맞을 뻔했어요.",
+   "example_en": "It's lucky I brought an umbrella; I'd have got soaked.",
    "tenses": [],
    "lessons": []
   }
