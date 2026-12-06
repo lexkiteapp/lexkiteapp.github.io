@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cambridge English — Lexkite</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-fixed": "#ffdf9e",
+            "on-secondary": "#660800",
+            "tertiary-fixed-dim": "#f4bf40",
+            "background": "#091518",
+            "inverse-on-surface": "#263236",
+            "inverse-primary": "#006a64",
+            "secondary-fixed": "#ffdad3",
+            "on-surface": "#d8e5e9",
+            "secondary-container": "#981201",
+            "on-background": "#d8e5e9",
+            "on-error-container": "#ffdad6",
+            "on-tertiary-fixed-variant": "#5b4300",
+            "error-container": "#93000a",
+            "tertiary-container": "#ba8b00",
+            "primary-container": "#2ba39a",
+            "on-surface-variant": "#bcc9c7",
+            "primary-fixed-dim": "#6bd8ce",
+            "on-primary-container": "#00322e",
+            "primary": "#6bd8ce",
+            "error": "#ffb4ab",
+            "on-tertiary": "#3f2e00",
+            "on-tertiary-container": "#392900",
+            "surface-dim": "#091518",
+            "surface-container-highest": "#2b373a",
+            "on-primary-fixed-variant": "#00504b",
+            "coral-shadow": "#981201",
+            "surface-bright": "#2f3b3e",
+            "on-primary": "#003733",
+            "secondary-fixed-dim": "#ffb4a6",
+            "surface-container-lowest": "#051013",
+            "surface-container-high": "#202c2f",
+            "surface-container-low": "#121d20",
+            "surface-variant": "#2b373a",
+            "surface": "#091518",
+            "on-secondary-fixed": "#3f0300",
+            "inverse-surface": "#d8e5e9",
+            "outline": "#879391",
+            "coral-cta": "#f2553b",
+            "on-secondary-container": "#ffa493",
+            "on-tertiary-fixed": "#261a00",
+            "surface-container": "#162125",
+            "primary-shadow": "#00504b",
+            "on-primary-fixed": "#00201e",
+            "on-error": "#690005",
+            "on-secondary-fixed-variant": "#900f00",
+            "outline-variant": "#3d4947",
+            "tertiary": "#f4bf40",
+            "primary-fixed": "#88f5ea",
+            "gold-shadow": "#5b4300",
+            "surface-tint": "#6bd8ce",
+            "secondary": "#ffb4a6"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "4px",
+            "margin": "16px",
+            "space-lg": "24px",
+            "space-md": "16px",
+            "space-sm": "8px",
+            "space-xl": "32px",
+            "gutter": "16px"
+          },
+          "fontFamily": {
+            "label-sm": ["Plus Jakarta Sans"],
+            "title-lg": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "title-sm": ["Plus Jakarta Sans"],
+            "label-xs": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "title-md": ["Plus Jakarta Sans"],
+            "display": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "800" }],
+            "title-lg": ["22px", { "lineHeight": "28px", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "800" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "500" }],
+            "title-sm": ["16px", { "lineHeight": "22px", "fontWeight": "700" }],
+            "label-xs": ["10px", { "lineHeight": "12px", "letterSpacing": "0.04em", "fontWeight": "800" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+            "title-md": ["20px", { "lineHeight": "26px", "fontWeight": "700" }],
+            "display": ["32px", { "lineHeight": "38px", "fontWeight": "800" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FFF7EA;
+      color: #0F3D3E;
+      -webkit-font-smoothing: antialiased;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 600, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex justify-center bg-[#FFF7EA]">
+<div class="w-full max-w-[390px] min-h-screen bg-[#FFF7EA] flex flex-col pb-8">
+<!-- 1. Top App Bar (56px) -->
+<header class="sticky top-0 z-30 w-full h-[56px] bg-[#FFF7EA]/95 backdrop-blur-sm flex items-center gap-3 px-4">
+<button aria-label="Go back" class="w-[44px] h-[44px] shrink-0 rounded-xl bg-[#FFFFFF] border-2 border-[#E6DCCB] shadow-[0_4px_0_0_#DED4C4] active:translate-y-[2px] active:shadow-[0_2px_0_0_#DED4C4] transition-all duration-150 flex items-center justify-center text-[#0F3D3E]" type="button">
+<span class="material-symbols-outlined text-[22px]" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-title-md text-title-md font-extrabold tracking-tight text-[#0F3D3E] leading-tight">Cambridge English</h1>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-4 pt-3 flex flex-col gap-4">
+<!-- 2. Level Pills Row -->
+<section aria-label="Exam levels" class="flex flex-wrap gap-2">
+<button class="level-pill min-h-[44px] px-3.5 py-2 rounded-full bg-[#FFFFFF] border-2 border-[#E6DCCB] shadow-[0_4px_0_0_#DED4C4] active:translate-y-[2px] active:shadow-[0_2px_0_0_#DED4C4] transition-all duration-150 font-label-md text-label-md text-[#0F3D3E] text-center" data-level="A2 Key" type="button">
+          A2 Key
+        </button>
+<button aria-pressed="true" class="level-pill min-h-[44px] px-3.5 py-2 rounded-full bg-[#DDF1EE] border-2 border-[#2BA39A] shadow-[0_4px_0_0_#1D7D75] active:translate-y-[2px] active:shadow-[0_2px_0_0_#1D7D75] transition-all duration-150 font-label-md text-label-md text-[#0F3D3E] text-center" data-level="B1 Preliminary" type="button">
+          B1 Preliminary
+        </button>
+<button class="level-pill min-h-[44px] px-3.5 py-2 rounded-full bg-[#FFFFFF] border-2 border-[#E6DCCB] shadow-[0_4px_0_0_#DED4C4] active:translate-y-[2px] active:shadow-[0_2px_0_0_#DED4C4] transition-all duration-150 font-label-md text-label-md text-[#0F3D3E] text-center" data-level="B2 First" type="button">
+          B2 First
+        </button>
+<button class="level-pill min-h-[44px] px-3.5 py-2 rounded-full bg-[#FFFFFF] border-2 border-[#E6DCCB] shadow-[0_4px_0_0_#DED4C4] active:translate-y-[2px] active:shadow-[0_2px_0_0_#DED4C4] transition-all duration-150 font-label-md text-label-md text-[#0F3D3E] text-center" data-level="C1 Advanced" type="button">
+          C1 Advanced
+        </button>
+<button class="level-pill min-h-[44px] px-3.5 py-2 rounded-full bg-[#FFFFFF] border-2 border-[#E6DCCB] shadow-[0_4px_0_0_#DED4C4] active:translate-y-[2px] active:shadow-[0_2px_0_0_#DED4C4] transition-all duration-150 font-label-md text-label-md text-[#0F3D3E] text-center" data-level="C2 Proficiency" type="button">
+          C2 Proficiency
+        </button>
+</section>
+<!-- 3. Progress Summary -->
+<section aria-label="Progress summary" class="flex flex-col gap-2 pt-1">
+<div class="flex items-center justify-between gap-2">
+<p class="font-body-sm text-body-sm font-bold text-[#0F3D3E]">2 of 6 tests done</p>
+</div>
+<div aria-valuemax="6" aria-valuemin="0" aria-valuenow="2" class="w-full h-2.5 rounded-full bg-[#E6DCCB] overflow-hidden" role="progressbar">
+<div class="h-full w-1/3 rounded-full bg-[#2BA39A]"></div>
+</div>
+</section>
+<!-- 5. Test Cards List ("Test 1" to "Test 4") -->
+<section aria-label="Practice tests" class="flex flex-col gap-4">
+<!-- Test 1: Completed -->
+<article class="w-full rounded-xl bg-[#FFFFFF] border-2 border-[#E6DCCB] shadow-[0_5px_0_0_#DED4C4] p-4 flex flex-col gap-3">
+<div class="flex items-center justify-between gap-2">
+<h2 class="font-title-sm text-title-sm text-[#0F3D3E]">Test 1</h2>
+</div>
+<div class="flex flex-wrap gap-2">
+<div class="px-2.5 py-1.5 rounded-lg bg-[#DDF1EE] border border-[#2BA39A]/40 flex flex-col">
+<span class="font-label-sm text-label-sm text-[#0F3D3E]">Reading &amp; Writing</span>
+<span class="font-body-sm text-body-sm text-[#0F3D3E] font-semibold">Done · 84%</span>
+</div>
+<div class="px-2.5 py-1.5 rounded-lg bg-[#DDF1EE] border border-[#2BA39A]/40 flex flex-col">
+<span class="font-label-sm text-label-sm text-[#0F3D3E]">Listening</span>
+<span class="font-body-sm text-body-sm text-[#0F3D3E] font-semibold">Done · 90%</span>
+</div>
+<div class="px-2.5 py-1.5 rounded-lg bg-[#DDF1EE] border border-[#2BA39A]/40 flex flex-col">
+<span class="font-label-sm text-label-sm text-[#0F3D3E]">Speaking</span>
+<span class="font-body-sm text-body-sm text-[#0F3D3E] font-semibold">Done · 78%</span>
+</div>
+</div>
+</article>
+<!-- Test 2: Highlighted as next/active -->
+<article class="w-full rounded-xl bg-[#F4FBF8] border-2 border-[#2BA39A] shadow-[0_5px_0_0_#1D7D75] p-4 flex flex-col gap-3.5">
+<div class="flex items-center justify-between gap-2 flex-wrap">
+<h2 class="font-title-sm text-title-sm text-[#0F3D3E]">Test 2</h2>
+<span class="px-2.5 py-1 rounded-full bg-[#DDF1EE] border border-[#2BA39A] font-label-sm text-label-sm text-[#0F3D3E]">Up next</span>
+</div>
+<div class="flex flex-wrap gap-2">
+<div class="px-2.5 py-1.5 rounded-lg bg-[#DDF1EE] border border-[#2BA39A]/40 flex flex-col">
+<span class="font-label-sm text-label-sm text-[#0F3D3E]">Reading &amp; Writing</span>
+<span class="font-body-sm text-body-sm text-[#0F3D3E] font-semibold">Done · 82%</span>
+</div>
+<div class="px-2.5 py-1.5 rounded-lg bg-[#FFF3DA] border border-[#F2553B]/40 flex flex-col">
+<span class="font-label-sm text-label-sm text-[#0F3D3E]">Listening</span>
+<span class="font-body-sm text-body-sm text-[#45555A] font-semibold">In progress</span>
+</div>
+<div class="px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] border border-[#E6DCCB] flex flex-col">
+<span class="font-label-sm text-label-sm text-[#0F3D3E]">Speaking</span>
+<span class="font-body-sm text-body-sm text-[#45555A]">Not started</span>
+</div>
+</div>
+<button class="w-full min-h-[56px] px-4 py-3 rounded-xl bg-[#FF7A4D] shadow-[0_6px_0_0_#B53A22] active:translate-y-[3px] active:shadow-[0_3px_0_0_#B53A22] transition-all duration-150 font-title-sm text-title-sm font-extrabold text-[#1A0E0B] text-center" type="button">
+            Continue Test 2
+          </button>
+</article>
+<!-- Test 3 -->
+<article class="w-full rounded-xl bg-[#FFFFFF] border-2 border-[#E6DCCB] shadow-[0_5px_0_0_#DED4C4] p-4 flex flex-col gap-3">
+<div class="flex items-center justify-between gap-2">
+<h2 class="font-title-sm text-title-sm text-[#0F3D3E]">Test 3</h2>
+</div>
+<div class="flex flex-wrap gap-2">
+<div class="px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] border border-[#E6DCCB] flex flex-col">
+<span class="font-label-sm text-label-sm text-[#0F3D3E]">Reading &amp; Writing</span>
+<span class="font-body-sm text-body-sm text-[#45555A]">Not started</span>
+</div>
+<div class="px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] border border-[#E6DCCB] flex flex-col">
+<span class="font-label-sm text-label-sm text-[#0F3D3E]">Listening</span>
+<span class="font-body-sm text-body-sm text-[#45555A]">Not started</span>
+</div>
+<div class="px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] border border-[#E6DCCB] flex flex-col">
+<span class="font-label-sm text-label-sm text-[#0F3D3E]">Speaking</span>
+<span class="font-body-sm text-body-sm text-[#45555A]">Not started</span>
+</div>
+</div>
+</article>
+<!-- Test 4 -->
+<article class="w-full rounded-xl bg-[#FFFFFF] border-2 border-[#E6DCCB] shadow-[0_5px_0_0_#DED4C4] p-4 flex flex-col gap-3">
+<div class="flex items-center justify-between gap-2">
+<h2 class="font-title-sm text-title-sm text-[#0F3D3E]">Test 4</h2>
+</div>
+<div class="flex flex-wrap gap-2">
+<div class="px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] border border-[#E6DCCB] flex flex-col">
+<span class="font-label-sm text-label-sm text-[#0F3D3E]">Reading &amp; Writing</span>
+<span class="font-body-sm text-body-sm text-[#45555A]">Not started</span>
+</div>
+<div class="px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] border border-[#E6DCCB] flex flex-col">
+<span class="font-label-sm text-label-sm text-[#0F3D3E]">Listening</span>
+<span class="font-body-sm text-body-sm text-[#45555A]">Not started</span>
+</div>
+<div class="px-2.5 py-1.5 rounded-lg bg-[#FFFFFF] border border-[#E6DCCB] flex flex-col">
+<span class="font-label-sm text-label-sm text-[#0F3D3E]">Speaking</span>
+<span class="font-body-sm text-body-sm text-[#45555A]">Not started</span>
+</div>
+</div>
+</article>
+</section>
+</main>
+</div>
+<script>
+    document.querySelectorAll('.level-pill').forEach((pill) => {
+      pill.addEventListener('click', () => {
+        document.querySelectorAll('.level-pill').forEach((btn) => {
+          btn.setAttribute('aria-pressed', 'false');
+          btn.classList.remove('bg-[#DDF1EE]', 'border-[#2BA39A]', 'shadow-[0_4px_0_0_#1D7D75]', 'active:shadow-[0_2px_0_0_#1D7D75]');
+          btn.classList.add('bg-[#FFFFFF]', 'border-[#E6DCCB]', 'shadow-[0_4px_0_0_#DED4C4]', 'active:shadow-[0_2px_0_0_#DED4C4]');
+        });
+        pill.setAttribute('aria-pressed', 'true');
+        pill.classList.remove('bg-[#FFFFFF]', 'border-[#E6DCCB]', 'shadow-[0_4px_0_0_#DED4C4]', 'active:shadow-[0_2px_0_0_#DED4C4]');
+        pill.classList.add('bg-[#DDF1EE]', 'border-[#2BA39A]', 'shadow-[0_4px_0_0_#1D7D75]', 'active:shadow-[0_2px_0_0_#1D7D75]');
+      });
+    });
+  </script>
+</body></html>
