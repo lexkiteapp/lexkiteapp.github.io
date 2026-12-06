@@ -1,5 +1,5 @@
 // Gộp kết quả cổng ASR audio câu của các shard (sentence-audio-asr.yml) → web/audio/l/asr.tsv, asr-fail.tsv, asr-stats.json
-// và LISTEN_AUDIO_S2 trong web/js/listen/audio-index.js (app tải <khóa>-s2.mp3). Chỉ ghi câu đã có kết quả CUỐI ("pending" → lượt sau làm lại).
+// và LISTEN_AUDIO_S2 trong web/cpack/audio/audio-index.js (app tải <khóa>-s2.mp3). Chỉ ghi câu đã có kết quả CUỐI ("pending" → lượt sau làm lại).
 //   node scripts/sentence-audio/merge.mjs <res1.json> [res2.json …]
 // Chạy SAU khi scripts/media/push.mjs đẩy xong mp3 -s2 (đẩy lỗi → workflow dừng, app không trỏ tới tệp chưa có).
 import fs from 'node:fs'; import { collect } from './corpus.mjs';
