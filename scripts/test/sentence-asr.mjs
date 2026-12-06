@@ -26,7 +26,14 @@ ok(/WER ≤ 10 %/.test(fs.readFileSync('docs/WORD-AUDIO.md', 'utf8')), 'docs/WOR
 { const { encode, decode } = await import('../sentence-audio/keyset.mjs');
   const rnd = Array.from({ length: 5000 }, (_, i) => ((Math.imul(i + 1, 2654435761) >>> 0)).toString(36)).concat(['0', (2 ** 32 - 1).toString(36)]);
   for (const t of [rnd, [], ['zik0zj']]) { const d = decode(encode(t)), w = new Set(t); ok(d.size === w.size && [...w].every(k => d.has(k)), `keyset: mã hoá/giải mã lệch (${t.length} khóa)`); }
-  ok(have.size > 1000 && [...have].every(k => /^[0-9a-z]{1,7}$/.test(k)), `${'web/js/listen/audio-index.js'}: giải mã ra khóa lạ / quá ít khóa (${have.size})`); }
+  ok(have.size > 1000 && [...have].every(k => /^[0-9a-z]{1,7}$/.test(k)), `${'web/cpack/audio/audio-index.js'}: giải mã ra khóa lạ / quá ít khóa (${have.size})`); }
+// 8) chỉ mục là dữ liệu lười trong web/cpack (không tính vào byte web/js): đủ 4 lô nằm trong mọi gói dùng giọng, không quay lại web/js
+{ const { idxFiles } = await import('../sentence-audio/lib.mjs'), { readBundles } = await import('../lib/bundles.mjs');
+  const want = idxFiles().map(f => f.replace(/^web\//, '')), B = readBundles();
+  ok(want.every(f => f.startsWith('cpack/audio/') && fs.existsSync('web/' + f)), 'chỉ mục giọng đọc phải ở web/cpack/audio/');
+  ok(B.voice && want.every(f => B.voice.includes(f)), 'gói voice thiếu lô chỉ mục giọng đọc');
+  for (const [k, l] of Object.entries(B)) ok(!l.includes(want[0]) || want.every(f => l.includes(f)), `gói ${k}: thiếu lô chỉ mục giọng đọc`);
+  ok(!fs.readdirSync('web/js/listen').some(f => f.startsWith('audio-index')), 'chỉ mục giọng đọc quay lại web/js/listen'); }
 // 6) CI nghe tệp thẳng từ gốc Pages kho media, không qua Worker audio.lexkite.com (gói Free 100k lượt/ngày – 2/11 hết hạn mức, lỗi 1027 cho cả người dùng)
 for (const f of ['scripts/sentence-asr.py', 'scripts/word-audio-asr.py', 'scripts/word-audio/asr_lib.py']) ok(!/default=['"]https:\/\/audio\.lexkite\.com/.test(fs.readFileSync(f, 'utf8')), `${f}: mặc định tải qua Worker audio.lexkite.com – dùng ORIGINS_L/ORIGINS_W (asr_lib.py)`);
 ok(/lexkite-media-2/.test(fs.readFileSync('scripts/word-audio/asr_lib.py', 'utf8')) && fs.readFileSync('workers/audio/index.js', 'utf8').includes("'https://lexkiteapp.github.io/lexkite-media-2', 'https://lexkiteapp.github.io'"), 'asr_lib.ORIGINS phải khớp ORIGINS của workers/audio/index.js');

@@ -596,6 +596,7 @@
   "web/cpack/qstats": "MÃ giao diện dải tỉ lệ đúng 8 tuần của #/qstats (week.js) dời khỏi web/js để vào ngân sách người học – không phải nội dung học; test scripts/test/qwk.mjs",
   "web/cpack/mail-app": "MÃ email nhắc học (mail.js) dời khỏi web/js để vào ngân sách người học – không phải nội dung học; test scripts/test/mail-digest.mjs",
   "web/cpack/ret-app": "MÃ giao diện thẻ trang chủ quay lại + tổng kết tuần (cards.js) dời khỏi web/js để vào ngân sách người học – không phải nội dung học; test scripts/test/retention.mjs",
+  "web/cpack/audio": "Chỉ mục khóa tệp giọng đọc (audio-index*.js, TỰ SINH bởi scripts/gen-audio.mjs / sentence-audio) dời khỏi web/js để tải lười – không phải nội dung học; test scripts/test/sentence-asr.mjs",
   "web/cpack/es-app": "MÃ giao diện bài phát âm TBN (pron-ui.js) dời khỏi web/js để vào ngân sách người học – không phải nội dung học; dữ liệu ở web/cpack/es (nguồn px), test scripts/test/es-pron.mjs",
   "web/cpack/game": "MÃ giao diện màn kết mini-game chung (game-end.js, gói lười gend) dời khỏi web/js để vào ngân sách người học – không phải nội dung học; test scripts/test/game-end.mjs",
   "web/cpack/play-app": "MÃ giao diện Thử thách 60 giây (play-blitz.js) dời khỏi web/js để vào ngân sách người học – không phải nội dung học; test scripts/test/play-blitz.mjs",

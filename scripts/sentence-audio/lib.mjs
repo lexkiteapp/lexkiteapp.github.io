@@ -1,8 +1,8 @@
 // Dùng chung cho cổng ASR audio câu (sentence-audio-asr.yml, docs/WORD-AUDIO.md mục "Audio câu"):
-//  - web/js/listen/audio-index.js: LISTEN_AUDIO (khóa có file) + LISTEN_AUDIO_S2 (khóa đã render lại s2 → app tải <khóa>-s2.mp3, web/js/ui.js audioUrl)
+//  - web/cpack/audio/audio-index.js: LISTEN_AUDIO (khóa có file) + LISTEN_AUDIO_S2 (khóa đã render lại s2 → app tải <khóa>-s2.mp3, web/js/ui.js audioUrl)
 //  - web/audio/l/asr.tsv: "khóa \t ok | s2 | fail" (khóa đã có kết quả CUỐI) · asr-fail.tsv: câu trượt (giữ bản cũ) kèm lý do · asr-stats.json: cộng dồn
 import fs from 'node:fs';
-export const IDX = 'web/js/listen/audio-index.js', LEDGER = 'web/audio/l/asr.tsv', FAIL = 'web/audio/l/asr-fail.tsv', STATS = 'web/audio/l/asr-stats.json';
+export const IDX = 'web/cpack/audio/audio-index.js', LEDGER = 'web/audio/l/asr.tsv', FAIL = 'web/audio/l/asr-fail.tsv', STATS = 'web/audio/l/asr-stats.json';
 export const S2 = '-s2'; // hậu tố khóa mới (CDN đệm 1 năm – không ghi đè khóa cũ). Đổi cách tạo lần nữa → hậu tố mới, không dùng lại.
 import { encode, DEC } from './keyset.mjs';
 // Chỉ mục tách 4 lô theo KHOẢNG GIÁ TRỊ khóa (FNV-1a 32 bit: lô = floor(giá_trị / 2^30)) → thành viên lô ổn định, thêm khóa chỉ đổi lô chứa nó.

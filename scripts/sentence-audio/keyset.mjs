@@ -1,4 +1,4 @@
-// Tập khóa audio (FNV-1a 32 bit, base36 – KVoice.lineKey) nén gọn cho web/js/listen/audio-index.js: sắp xếp → hiệu số → mã Rice (tham số k) → base64.
+// Tập khóa audio (FNV-1a 32 bit, base36 – KVoice.lineKey) nén gọn cho web/cpack/audio/audio-index.js: sắp xếp → hiệu số → mã Rice (tham số k) → base64.
 // 2/11: dạng chuỗi "k1 k2 …" 48,5k khóa = 372 KB thô / 207 KB gzip (vượt ngân sách tệp 160 KB gzip và tổng web/js) → Rice ≈ 18 bit/khóa.
 // DEC là bộ giải mã chạy trong trình duyệt/Node/vm (không cần atob), trả về Set chuỗi base36 như cũ → mọi chỗ dùng LISTEN_AUDIO.has(k) giữ nguyên.
 const B64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';
