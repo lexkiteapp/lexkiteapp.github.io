@@ -69,6 +69,9 @@ UI.tts = () => {}; App.reward = async () => {}; if (w.I18N) w.I18N.learnLang = (
 await App.esexam(undefined, undefined, undefined, 'ja'); await tick(80);
 ok($$('a.btn[href*="lv=N2&e=1&p=dk"]').length === 1 && !$('a.btn[href*="lv=N5&"][href*="p=dk"]'), 'danh sách: N2 có nút 読解 (dk), cấp chưa có đoạn thì không');
 ok(loaded.includes('packs/tl/ja/drill/x-N2-dk.js') && loaded.every(f => f.startsWith('packs/tl/ja/drill/')), 'chỉ tải gói web/packs/tl/ja/drill, x-N2-dk.js tải theo cờ dk');
+await App.esexam('N2', 1, 'rd', 'ja'); await tick(60); const slowRd = $('#lsn').textContent.includes(w.t('Nghe chậm'));
+await App.esexam('N2', 1, 'ls', 'ja'); await tick(60); const slowLs = $('#lsn').textContent.includes(w.t('Nghe chậm'));
+ok(slowRd && slowLs, 'màn đọc điền từ và màn nghe vẫn giữ nhãn nghe chậm như cũ');
 await App.esexam('N2', null, 'dk', 'ja'); await tick(60); // #/practice/jax?lv=N2&p=dk (không có e → đề 1)
 const D = w.JAX.dk.N2, n = w.JAX.x.N2.e.length, items = D.e.filter((x, i) => i % n === 0).flatMap(p => p[4].map(q => [p, q]));
 ok(items.length >= 3 && $$('#lsnBody button').length === 4 && $$('#lsnBody button').every(b => b.lang === 'ja'), `đọc hiểu: đề 1 có ${items.length} câu, 4 lựa chọn lang=ja`);

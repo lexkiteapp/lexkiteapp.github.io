@@ -73,7 +73,7 @@
   function ask() {
     const it = S.items[S.i], mc = S.p === 'dk' || (S.p === 'rd' && C.mc), cl = mc || S.p === 'rd', pct = Math.round(S.i / S.items.length * 100);
     S.pick = null; S.checked = false;
-    const d = { close: C.route, title: u('ti'), pct, combo: '', chip: name(S.lv) + ' · ' + u('ex', { n: S.e }), play: t('Nghe lại'), who: '', teacher: '', slow: S.p === 'ls' ? t('Nghe chậm') : '', opts: ['off', 'on', 'off', 'off'].map((v, i) => ({ v, o: '', k: 'ABCD'[i], t: '' })) };
+    const d = { close: C.route, title: u('ti'), pct, combo: '', chip: name(S.lv) + ' · ' + u('ex', { n: S.e }), play: t('Nghe lại'), who: '', teacher: '', slow: S.p === 'dk' ? '' : t('Nghe chậm'), opts: ['off', 'on', 'off', 'off'].map((v, i) => ({ v, o: '', k: 'ABCD'[i], t: '' })) };
     const body = App.esQ.frame(d), chk = $('#lsnCheck'); chk.disabled = true; chk.onclick = check;
     const sk = $('.lsn-skipb'); if (sk) sk.hidden = true;
     if (mc) {
