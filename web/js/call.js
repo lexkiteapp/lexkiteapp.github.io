@@ -12,7 +12,7 @@
   const E = window.CallEngine;
   // Ngôn ngữ đích (Target.cur): 'en' = hành vi cũ từng byte; es → cuộc gọi gắn tl:'es' từ gói cpack/es/cl.js, giọng/ASR/lang theo bảng Target
   let TLC = 'en', ACCENT = 'en-US', TLG = 'en';
-  const TLB = { es: 'calles', fr: 'callfr', pt: 'callpt', ja: 'callja', ko: 'callko' }, TLD = { es: 'esday', fr: 'frday', pt: 'ptday', ko: 'koday' }; // gói cuộc gọi + gói lộ trình ngày theo tl (bundles.js; id 'fr-…' mở thẳng cuộc gọi fr)
+  const TLB = { es: 'calles', fr: 'callfr', pt: 'callpt', ja: 'callja', ...(App.shellOn('ko') ? { ko: 'callko' } : {}) }, TLD = { es: 'esday', fr: 'frday', pt: 'ptday', ko: 'koday' }; // gói cuộc gọi + gói lộ trình ngày theo tl (bundles.js; id 'fr-…' mở thẳng cuộc gọi fr)
   const setTl = id => { const m = /^([a-z]{2})-/.exec(id || ''); TLC = m && TLB[m[1]] ? m[1] : window.Target ? Target.cur() : 'en'; ACCENT = TLC !== 'en' ? Target.accent('en-US', TLC) : 'en-US'; // id 'es-…' (từ lộ trình ngày) mở thẳng cuộc gọi es, không đổi ngôn ngữ đang học
     TLG = TLC === 'en' ? 'en' : TLC; };
   const callsNow = () => (window.CALLS || []).filter(x => (x.tl || 'en') === TLC);
