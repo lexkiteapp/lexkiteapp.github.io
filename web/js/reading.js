@@ -35,8 +35,8 @@
     if (!r) return routes.reading();
     const kw = new Set(r.keywords.map(k => k.toLowerCase()));
     // Bọc từng từ thành phần tử chạm được + tô sáng AWL / từ nối / collocation / từ của tôi
-    const paras = Lexis.markText(r.text, { keywords: kw, mine: w => App.inDeck(w) });
-    const hl = (state.settings.hl == null ? 'kw' : state.settings.hl).split(' ');
+    const paras = Lexis.markText(r.text, { keywords: kw, mine: w => App.inDeck(w), known: w => Core.SRS.mastery(state.cards[String(w).toLowerCase()].srs) === 3 });
+    const hl = (state.settings.hl == null ? 'kw mine known' : state.settings.hl).split(' ');
 
     view.innerHTML = `
       <a href="#/reading" class="small">← ${t('Tất cả bài đọc')}</a>
@@ -48,7 +48,7 @@
           <p class="muted" style="margin-bottom:.8rem">${App.viHtml(r.summaryVi, r.summaryEn)}</p>
           <div class="hl-bar" id="hlBar">
             <span class="tiny muted" style="font-weight:700">${t('TÔ SÁNG:')}</span>
-            ${[['kw', '🔑 ' + t('Từ khóa')], ['awl', UI.icon('graduation-cap') + ' ' + t('Học thuật AWL')], ['link', '🧷 ' + t('Từ nối & cụm')], ['mine', UI.icon('notebook') + ' ' + t('Từ của tôi')]].map(([k, l]) => `<button class="hl-chip ${k} ${hl.includes(k) ? 'on' : ''}" data-hl="${k}" aria-pressed="${hl.includes(k)}"><i class="hl-sw ${k}" aria-hidden="true">Aa</i>${l} <b data-count="${k}"></b></button>`).join('')}
+            ${[['kw', '🔑 ' + t('Từ khóa')], ['awl', UI.icon('graduation-cap') + ' ' + t('Học thuật AWL')], ['link', '🧷 ' + t('Từ nối & cụm')], ['mine', t('Đang học')], ['known', t('Đã thuộc')], ['new', t('Từ mới')]].map(([k, l]) => `<button class="hl-chip ${k} ${hl.includes(k) ? 'on' : ''}" data-hl="${k}" aria-pressed="${hl.includes(k)}"><i class="hl-sw ${k}" aria-hidden="true">Aa</i>${l} <b data-count="${k}"></b></button>`).join('')}
           </div>
           <div data-one class="passage ${hl.map(x => 'hl-' + x).join(' ')}" id="passage">${paras}</div>
           <div class="small muted">${UI.icon('lightbulb')} ${t('Chạm vào từ để tra · bấm đúp vào câu để nghe câu đó · gạch chấm = từ khóa IELTS · nền xanh = từ đã có trong sổ')}</div>

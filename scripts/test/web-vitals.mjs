@@ -47,8 +47,10 @@ const hit = async body => {
 const base = { t: 's', vid: 'vwvaaaaaaa', ret: 1, path: 'home', cur: 'home', ref: '', lang: 'vi', dev: 'mobile', plat: 'web', dur: 30, pages: 1, lcp: 1800 };
 const row = sid => sql.prepare('SELECT inp, cls, lcp FROM sessions WHERE sid = ?').get(sid);
 await hit({ ...base, sid: 'wvwarmupaaaa' }); // lược đồ + di chuyển chạy 1 lần
+const rnd = Math.random; Math.random = () => 0.5; // tắt lượt dọn số liệu cũ ngẫu nhiên (~1/500, hit.js) trong lúc đếm lệnh – CI từng đỏ chập chờn 1 = 4
 stmts = 0; await hit({ ...base, sid: 'wvplainaaaa1' }); const plain = stmts;
 stmts = 0; await hit({ ...base, sid: 'wvsess1aaaaa', inp: 120, cls: 50 }); const withV = stmts;
+Math.random = rnd;
 ok(plain > 0 && withV === plain, `cùng số lệnh ghi D1 có/không INP-CLS (${plain} = ${withV})`);
 ok(JSON.stringify(row('wvsess1aaaaa')) === JSON.stringify({ inp: 120, cls: 50, lcp: 1800 }), 'ghi inp/cls vào dòng phiên');
 await hit({ ...base, sid: 'wvsess1aaaaa', dur: 60 }); // beacon sau không có số (chưa thao tác) → giữ nguyên

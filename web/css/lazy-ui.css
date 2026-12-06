@@ -305,10 +305,14 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 .hl-bar + .passage .tw[data-l="awl"] { text-decoration: underline solid 1.5px var(--primary-text); text-underline-offset: .22em; }
 .hl-bar + .passage .tw[data-l="link"] { background: var(--accent-soft); }
 .hl-bar + .passage .tw[data-l="mine"] { background: var(--good-soft); }
+.hl-bar + .passage .tw[data-l="known"] { text-decoration: underline solid 2px var(--good-text); text-underline-offset: .22em; }
+.hl-bar + .passage .tw[data-l="new"] { background: var(--gold-soft); }
 .hl-sw.kw { text-decoration: underline dotted 2px var(--gold-text); text-underline-offset: .22em; }
 .hl-sw.awl { text-decoration: underline solid 1.5px var(--primary-text); text-underline-offset: .22em; }
 .hl-sw.link { background: var(--accent-soft); }
 .hl-sw.mine { background: var(--good-soft); }
+.hl-sw.known { text-decoration: underline solid 2px var(--good-text); text-underline-offset: .22em; }
+.hl-sw.new { background: var(--gold-soft); }
 .hl-bar + .passage { max-width: 70ch; line-height: 1.9; }
 .passage:not([data-one]).hl-awl .tw.awl { border-bottom: 2px solid var(--primary-text); }
 .passage:not([data-one]).hl-link .tw.link, .passage:not([data-one]).hl-link .tw.col { background: var(--accent-soft); }
