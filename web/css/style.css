@@ -1498,3 +1498,27 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
   .tabs[role="tablist"] { padding-inline-end: var(--sp-6); }
   .tabs[role="tablist"] > * { scroll-snap-align: center; flex: none; }
 }
+
+/* ===== Ôn thẻ (6/12): thanh trên gọn · hàng phát âm thẳng hàng · thanh chấm điểm có nền · phụ gom "Xem thêm" · "Tự đặt câu" rõ ===== */
+.study-wrap { padding-top: env(safe-area-inset-top, 0); }
+.study-top { gap: .5rem; flex-wrap: nowrap; }
+.study-top > a.icon-btn, .study-top > button.icon-btn { flex: none; min-width: 44px; min-height: 44px; }
+.study-top > span.small { flex: none; max-width: 7.5rem; line-height: 1.2; text-align: right; }
+.study-top .study-kit-mini { flex: none; }
+.pron2 { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1rem; }
+.pron2 .pron-acc { display: inline-grid; grid-template-columns: 2rem auto auto; align-items: center; gap: .35rem; }
+.pron2 .pron-lb { min-width: 2rem; }
+.pron2 .icon-btn.sm { min-width: 44px; min-height: 44px; }
+.pron2 .ipa-st { display: block; line-height: 1.2; }
+.ipa { font-family: var(--ipa), "Noto Sans", "Charis SIL", "Gentium Plus", "DejaVu Sans", "Segoe UI", system-ui, sans-serif; font-variant-ligatures: none; }
+.grade-bar { background: var(--bg); position: sticky; }
+.grade-bar::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 1.4rem; background: linear-gradient(to top, var(--bg), transparent); pointer-events: none; }
+.grade-hint { margin: 0 0 .45rem; text-align: center; font-size: .8rem; line-height: 1.3; color: var(--muted); }
+.wi-more { margin-top: .8rem; }
+.wi-more > summary, .wi-gen > summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: .5rem; min-height: 44px; padding: .55rem .9rem; border-radius: 12px; font-weight: 700; }
+.wi-more > summary { color: var(--muted); border: 1.5px solid var(--border); }
+.wi-more > summary::before { content: "＋"; }
+.wi-more[open] > summary::before { content: "－"; }
+.wi-gen { margin-top: .8rem; }
+.wi-gen > summary { color: var(--primary); border: 1.5px dashed color-mix(in srgb, var(--primary) 55%, transparent); background: color-mix(in srgb, var(--primary) 8%, transparent); }
+.wi-more > summary::-webkit-details-marker, .wi-gen > summary::-webkit-details-marker { display: none; }
