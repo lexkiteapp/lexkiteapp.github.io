@@ -130,6 +130,7 @@
 "Chi tiêu công (nghệ thuật, thể thao)":"الإنفاق العام (الفنون والرياضة)",
 "Chia bài thành <b>3–4 đoạn</b> rõ ràng (mở bài, tổng quan, 2 thân bài).":"قم بتنظيم إجابتك في <b>3-4 فقرات واضحة</b> (مقدمة، نظرة عامة، فقرتان أساسيتان).",
 "Chia đoạn rõ: lời chào – mục đích – 3 ý – kết thư (ít nhất 4 đoạn).":"فقرات واضحة: التحية – الغرض – 3 نقاط – الختام (4 فقرات على الأقل).",
+"Cho phép Meta (Facebook) biết bạn đã mở Lexkite, đăng ký hoặc xong bài đầu tiên để đo hiệu quả quảng cáo của chúng tôi. Không gửi email, tên hay nội dung học. Mặc định tắt; tắt bất cứ lúc nào.":"اسمح لـ Meta (Facebook) بمعرفة أنك فتحت Lexkite أو سجّلت أو أنهيت درسك الأول لنقيس إعلاناتنا. لا يُرسل بريد إلكتروني أو اسم أو محتوى دراسة. متوقف افتراضيًا؛ يمكنك إيقافه في أي وقت.",
 "Cho phép thông báo":"السماح بالإشعارات",
 "Cho phép tải bằng dữ liệu di động":"السماح بالتنزيل عبر بيانات الجوال",
 "Chrome đang tải AI trên máy lần đầu ({pct}%) – chỉ tải một lần…":"يقوم Chrome بتنزيل الذكاء الاصطناعي على الجهاز ({pct}%) - تنزيل لمرة واحدة...",
@@ -929,6 +930,7 @@
 "Điểm mục tiêu":"الدرجة المستهدفة",
 "Điểm {exam} từ {a} đến {b}":"{exam} تتراوح الدرجات من {a} إلى {b}",
 "Đo nói + viết (12 phút)":"اختبار التحدث + الكتابة (12 دقيقة)",
+"Đo quảng cáo Facebook (Meta)":"قياس إعلانات Facebook (Meta)",
 "Đo quảng cáo cài app (Meta)":"قياس إعلانات تثبيت التطبيق (Meta)",
 "Đoạn {p}":"الفقرة {p}",
 "Đàm phán lương":"التفاوض على الراتب",
@@ -1024,7 +1026,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"يعتمد التقدير التلقائي على كثافة الكلمات الأكاديمية، والتجميعات، وربط الكلمات، والتنوع المعجمي والتكرار - كمرجع فقط، وليس بديلاً عن الفاحص.",
 "Ủng hộ":"مؤيد",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"\"مرة أخرى\" = لا يمكنك تذكرها ← تعود البطاقة إلى خطوة التعلم (دقيقة واحدة) وينخفض ​​ثباتها. \"صعب\" = تذكرته بجهد ← الفاصل الزمني لا يزيد إلا قليلاً. أجب بصراحة - تستخدم FSRS هذا لإنشاء أفضل جدول زمني لك.",
-"Đo quảng cáo Facebook (Meta)":"قياس إعلانات Facebook (Meta)",
-"Cho phép Meta (Facebook) biết bạn đã mở Lexkite, đăng ký hoặc xong bài đầu tiên để đo hiệu quả quảng cáo của chúng tôi. Không gửi email, tên hay nội dung học. Mặc định tắt; tắt bất cứ lúc nào.":"اسمح لـ Meta (Facebook) بمعرفة أنك فتحت Lexkite أو سجّلت أو أنهيت درسك الأول لنقيس إعلاناتنا. لا يُرسل بريد إلكتروني أو اسم أو محتوى دراسة. متوقف افتراضيًا؛ يمكنك إيقافه في أي وقت.",
 });
 })(typeof self !== 'undefined' ? self : this);

@@ -130,6 +130,7 @@
 "Chi tiêu công (nghệ thuật, thể thao)":"Dépenses publiques (arts, sport)",
 "Chia bài thành <b>3–4 đoạn</b> rõ ràng (mở bài, tổng quan, 2 thân bài).":"Organisez votre réponse en <b>3 à 4 paragraphes clairs</b> (introduction, aperçu, 2 paragraphes de corps).",
 "Chia đoạn rõ: lời chào – mục đích – 3 ý – kết thư (ít nhất 4 đoạn).":"Des paragraphes clairs : salutation – objectif – 3 points – conclusion (au moins 4 paragraphes).",
+"Cho phép Meta (Facebook) biết bạn đã mở Lexkite, đăng ký hoặc xong bài đầu tiên để đo hiệu quả quảng cáo của chúng tôi. Không gửi email, tên hay nội dung học. Mặc định tắt; tắt bất cứ lúc nào.":"Permet à Meta (Facebook) de savoir que vous avez ouvert Lexkite, vous êtes inscrit ou avez terminé votre première leçon, afin de mesurer nos publicités. Aucun e-mail, nom ni contenu d’étude n’est envoyé. Désactivé par défaut ; désactivez-le à tout moment.",
 "Cho phép thông báo":"Autoriser les notifications",
 "Cho phép tải bằng dữ liệu di động":"Autoriser le téléchargement en données mobiles",
 "Chrome đang tải AI trên máy lần đầu ({pct}%) – chỉ tải một lần…":"Chrome télécharge l'IA sur l'appareil ({pct}%) – téléchargement unique…",
@@ -929,6 +930,7 @@
 "Điểm mục tiêu":"Score visé",
 "Điểm {exam} từ {a} đến {b}":"Les scores {exam} vont de {a} à {b}",
 "Đo nói + viết (12 phút)":"Test oral + écrit (12 min)",
+"Đo quảng cáo Facebook (Meta)":"Mesurer les publicités Facebook (Meta)",
 "Đo quảng cáo cài app (Meta)":"Mesure des publicités d’installation (Meta)",
 "Đoạn {p}":"Paragraphe {p}",
 "Đàm phán lương":"Négociation salariale",
@@ -1024,7 +1026,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Estimation automatique basée sur la densité des mots académiques, les collocations, les mots de liaison, la variété lexicale et la répétition – à titre de référence uniquement et ne remplace pas un examinateur.",
 "Ủng hộ":"Pour",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"« Encore » = impossible de le rappeler → la carte repasse à l'étape d'apprentissage (1 min) et sa stabilité chute. « Difficile » = vous l'avez rappelé avec effort → l'intervalle ne s'allonge qu'un peu. Répondez honnêtement : le FSRS utilise cela pour établir le meilleur horaire pour vous.",
-"Đo quảng cáo Facebook (Meta)":"Mesurer les publicités Facebook (Meta)",
-"Cho phép Meta (Facebook) biết bạn đã mở Lexkite, đăng ký hoặc xong bài đầu tiên để đo hiệu quả quảng cáo của chúng tôi. Không gửi email, tên hay nội dung học. Mặc định tắt; tắt bất cứ lúc nào.":"Permet à Meta (Facebook) de savoir que vous avez ouvert Lexkite, vous êtes inscrit ou avez terminé votre première leçon, afin de mesurer nos publicités. Aucun e-mail, nom ni contenu d’étude n’est envoyé. Désactivé par défaut ; désactivez-le à tout moment.",
 });
 })(typeof self !== 'undefined' ? self : this);

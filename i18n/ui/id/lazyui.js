@@ -130,6 +130,7 @@
 "Chi tiêu công (nghệ thuật, thể thao)":"Belanja publik (seni, olahraga)",
 "Chia bài thành <b>3–4 đoạn</b> rõ ràng (mở bài, tổng quan, 2 thân bài).":"Susun jawaban Anda ke dalam <b>3–4 paragraf yang jelas</b> (pendahuluan, ikhtisar, 2 paragraf isi).",
 "Chia đoạn rõ: lời chào – mục đích – 3 ý – kết thư (ít nhất 4 đoạn).":"Paragraf jelas: salam – tujuan – 3 poin – penutup (minimal 4 paragraf).",
+"Cho phép Meta (Facebook) biết bạn đã mở Lexkite, đăng ký hoặc xong bài đầu tiên để đo hiệu quả quảng cáo của chúng tôi. Không gửi email, tên hay nội dung học. Mặc định tắt; tắt bất cứ lúc nào.":"Izinkan Meta (Facebook) mengetahui bahwa Anda membuka Lexkite, mendaftar, atau menyelesaikan pelajaran pertama, agar kami dapat mengukur iklan kami. Email, nama, dan isi belajar tidak dikirim. Mati secara default; matikan kapan saja.",
 "Cho phép thông báo":"Izinkan notifikasi",
 "Cho phép tải bằng dữ liệu di động":"Izinkan unduh dengan data seluler",
 "Chrome đang tải AI trên máy lần đầu ({pct}%) – chỉ tải một lần…":"Chrome sedang mendownload AI di perangkat ({pct}%) – download satu kali…",
@@ -929,6 +930,7 @@
 "Điểm mục tiêu":"Skor target",
 "Điểm {exam} từ {a} đến {b}":"{exam} skor berkisar dari {a} hingga {b}",
 "Đo nói + viết (12 phút)":"Tes bicara + menulis (12 menit)",
+"Đo quảng cáo Facebook (Meta)":"Ukur iklan Facebook (Meta)",
 "Đo quảng cáo cài app (Meta)":"Ukur iklan instal aplikasi (Meta)",
 "Đoạn {p}":"Paragraf {p}",
 "Đàm phán lương":"Negosiasi gaji",
@@ -1024,7 +1026,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"Perkiraan otomatis berdasarkan kepadatan kata akademis, kolokasi, kata penghubung, variasi leksikal, dan pengulangan – hanya untuk referensi, bukan pengganti penguji.",
 "Ủng hộ":"Mendukung",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"“Lagi” = Anda tidak dapat mengingatnya → kartu kembali ke langkah pembelajaran (1 menit) dan stabilitasnya menurun. “Sulit” = Anda mengingatnya dengan susah payah → intervalnya hanya bertambah sedikit. Jawab dengan jujur ​​– FSRS menggunakan ini untuk membuat jadwal terbaik untuk Anda.",
-"Đo quảng cáo Facebook (Meta)":"Ukur iklan Facebook (Meta)",
-"Cho phép Meta (Facebook) biết bạn đã mở Lexkite, đăng ký hoặc xong bài đầu tiên để đo hiệu quả quảng cáo của chúng tôi. Không gửi email, tên hay nội dung học. Mặc định tắt; tắt bất cứ lúc nào.":"Izinkan Meta (Facebook) mengetahui bahwa Anda membuka Lexkite, mendaftar, atau menyelesaikan pelajaran pertama, agar kami dapat mengukur iklan kami. Email, nama, dan isi belajar tidak dikirim. Mati secara default; matikan kapan saja.",
 });
 })(typeof self !== 'undefined' ? self : this);
