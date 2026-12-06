@@ -1,0 +1,706 @@
+{
+ "sein-present-forms": {
+  "t": "\"sein\" in the present tense: ich bin, du bist, er ist",
+  "x": "The verb \"sein\" means \"to be\" and is the most important irregular verb in German. The present forms are ich bin, du bist, er ist, wir sind, ihr seid, sie sind and Sie sind. Use it to say who you are, where you are from, how you feel and what something is, for example \"Ich bin müde.\" A typical pitfall is applying the regular endings, which gives wrong forms such as \"du seist\" or \"er sein\". Learn all six forms together as one block, because none of them can be guessed from the infinitive."
+ },
+ "haben-present-forms": {
+  "t": "\"haben\" in the present tense: ich habe, du hast, er hat",
+  "x": "The verb \"haben\" means \"to have\" and is irregular in the du and er forms. The present forms are ich habe, du hast, er hat, wir haben, ihr habt, sie haben and Sie haben. Use it to talk about what you own, your family, your age and also feelings such as hunger, for example \"Ich habe Hunger.\" A typical pitfall is forming the du and er forms regularly, which gives wrong forms like \"du habst\" or \"er habt\". Remember that the b disappears in hast and hat."
+ },
+ "regular-verb-endings": {
+  "t": "Regular verbs: present endings -e, -st, -t, -en",
+  "x": "Most German verbs are regular. To conjugate them, remove -en from the infinitive to get the stem, then add an ending that matches the subject: ich -e, du -st, er sie es -t, wir -en, ihr -t, sie and Sie -en. Use the present tense for what happens now, for habits and often for the near future, for example \"Wir wohnen jetzt in Berlin.\" A typical pitfall is leaving the infinitive ending on the verb after ich or du, which gives wrong forms like \"ich wohnen\" or \"du lernen\"."
+ },
+ "verb-stem-t-d-e-insertion": {
+  "t": "Verbs with stem in -t or -d: du arbeitest, er arbeitet",
+  "x": "When the verb stem ends in -t or -d, or in a consonant cluster such as -tn or -dn, German adds an extra -e before the endings -st and -t so that the word stays easy to pronounce. This gives du arbeitest, er arbeitet, ihr arbeitet and du findest, er findet. Typical verbs are arbeiten, finden, warten, baden, öffnen and antworten. Use them like any regular verb, for example \"Du arbeitest sehr viel.\" A common pitfall is leaving out the e, which gives unpronounceable forms like \"du arbeitst\" or \"er findt\"."
+ },
+ "fahren-a-umlaut-verbs": {
+  "t": "Verbs with a to ä: fahren (du fährst, er fährt)",
+  "x": "Some common verbs change the stem vowel a to ä, but only in the du and er sie es forms of the present tense. For fahren this gives ich fahre, du fährst, er fährt, wir fahren, ihr fahrt, sie fahren. Other verbs that work this way are tragen, waschen and fallen. Use them like all other verbs, for example \"Er fährt jeden Tag mit dem Bus.\" The typical pitfall is forgetting the umlaut, which produces wrong forms like \"du fahrst\" or \"er fahrt\", or adding it to ich and wir by mistake."
+ },
+ "essen-nehmen-e-i-verbs": {
+  "t": "Verbs with e to i: essen, nehmen (du isst, er nimmt)",
+  "x": "A group of common irregular verbs changes the stem vowel e to i in the du and er sie es forms, while ich, wir, ihr and sie keep the e. Examples are essen (du isst, er isst), nehmen (du nimmst, er nimmt), geben (du gibst, er gibt), sprechen and helfen. Use these verbs for everyday actions such as eating, taking and giving, for example \"Er nimmt einen Kaffee mit Milch.\" A typical pitfall is treating them as regular verbs, which gives wrong forms like \"du esst\", \"er nehmt\" or \"du gebst\". Note that nehmen also doubles the m."
+ },
+ "lesen-sehen-e-ie-verbs": {
+  "t": "Verbs with e to ie: lesen, sehen (du liest, er sieht)",
+  "x": "A few important verbs change the long stem vowel e to ie in the du and er sie es forms of the present tense: lesen (du liest, er liest), sehen (du siehst, er sieht), empfehlen and stehlen. The other persons keep the normal e, for example ich lese, wir sehen. Use these verbs to talk about reading and seeing, for example \"Sie liest jeden Abend ein Buch.\" A typical pitfall is keeping the e, which gives wrong forms like \"du lest\" or \"er sehst\", or adding the -s to the er form, as in \"er liests\"."
+ },
+ "schlafen-laufen-a-umlaut-verbs": {
+  "t": "Verbs with a or au to ä or äu: schlafen, laufen",
+  "x": "The verbs schlafen, laufen, schlagen, raten and a few others add an umlaut in the du and er sie es forms of the present tense: a becomes ä and au becomes äu. So we say ich schlafe, du schläfst, er schläft and ich laufe, du läufst, er läuft. The forms for wir, ihr and sie stay normal. Use them like other verbs, for example \"Mein Bruder schläft am Sonntag lange.\" A frequent pitfall is leaving out the umlaut, which gives wrong forms like \"du laufst\" or \"er schlaft\"."
+ },
+ "verb-second-position": {
+  "t": "Main clause: the verb is in position 2",
+  "x": "In a German statement the conjugated verb always stands in second position, no matter what comes first. Position 1 can be the subject or another element such as a time word, and then the subject moves behind the verb. So we say \"Ich gehe heute ins Kino.\" and also \"Heute gehe ich ins Kino.\" The verb stays where it is and the subject swaps places with it. A typical pitfall is copying English order and saying \"Heute ich gehe ins Kino.\" Count the elements, not the words, to find position 2."
+ },
+ "yes-no-question-order": {
+  "t": "Yes or no questions: verb first",
+  "x": "A question that can be answered with ja or nein has no question word. The conjugated verb moves to the very first position and the subject follows it: \"Machst du am Wochenende Sport?\" Compare this with the statement \"Du machst am Wochenende Sport.\" In writing, the question ends with a question mark and in speech the voice usually rises at the end. Typical answers are \"Ja, gern.\" or \"Nein, leider nicht.\" A common pitfall is keeping the statement order and only adding a question mark, or translating the English helper \"do\"."
+ },
+ "w-questions-basic": {
+  "t": "W-questions: W-word first, then the verb",
+  "x": "Questions that ask for information begin with a question word such as was, wer, wo, wann, wie or warum. The conjugated verb follows directly in second position and then comes the subject: \"Wo wohnst du eigentlich?\" The answer gives the missing information, for example \"In München.\" These questions end with a question mark and are very common in small talk, at the doctor and when shopping. A typical pitfall is putting the subject before the verb, as in \"Wann der Kurs beginnt?\", or adding an extra \"do\" like English."
+ },
+ "woher-wohin-wer-warum": {
+  "t": "Question words: woher, wohin, wer, warum",
+  "x": "Besides wo, was and wann, German uses several useful question words. \"Woher\" asks about origin, \"wohin\" asks about direction or goal, \"wer\" asks about a person and \"warum\" asks for a reason. After the question word the verb comes second: \"Woher kommen Sie?\" \"Wohin gehst du?\" \"Wer ist das?\" \"Warum lernst du Deutsch?\" Do not confuse wo (where, a place) with wohin (to where, a movement). A typical pitfall is using wo for everything, which sounds wrong when you ask about direction or origin."
+ },
+ "definite-articles-gender": {
+  "t": "Definite articles: der, die, das",
+  "x": "Every German noun has a grammatical gender: masculine, feminine or neuter. The definite article shows it: der for masculine, die for feminine, das for neuter and die for all plurals. Use it when a thing is known or unique, for example \"Das Kind spielt im Garten.\" The gender is usually not predictable from the meaning, so always learn each noun together with its article, such as der Tisch, die Lampe, das Buch. A typical pitfall is using one article for all nouns or guessing the gender from the English word."
+ },
+ "indefinite-articles-nominative": {
+  "t": "Indefinite articles: ein, eine, ein",
+  "x": "The indefinite article means \"a\" or \"an\" and is used when you mention something for the first time or when it is one of many. In the nominative it is ein for masculine and neuter nouns and eine for feminine nouns, for example ein Mann, ein Kind, eine Frau. There is no plural form, so you simply use the noun alone: \"Das sind Kinder.\" Use it after \"Das ist\" and \"Da ist\". A typical pitfall is choosing the wrong form for the noun, such as \"eine Auto\" or \"ein Lampe\", so learn the gender with each noun."
+ },
+ "accusative-masculine-article": {
+  "t": "Accusative: den and einen for masculine nouns",
+  "x": "The direct object of a verb, the thing or person that is bought, seen or has, stands in the accusative case. For masculine nouns the article changes in this case: der becomes den and ein becomes einen. Feminine, neuter and plural nouns look the same as in the nominative. Compare \"Der Salat ist frisch.\" with \"Ich kaufe einen frischen Salat.\" Verbs such as haben, kaufen, sehen, brauchen and mögen take an accusative object. A typical pitfall is using the nominative form, which gives \"Ich kaufe ein Salat\" or \"Ich sehe der Lehrer\"."
+ },
+ "kein-negative-article": {
+  "t": "Negating nouns with kein and keine",
+  "x": "To negate a noun that has an indefinite article or no article at all, German uses kein. It takes the same endings as ein: kein for masculine and neuter in the nominative, keine for feminine and for all plurals, and keinen for masculine in the accusative. Examples are \"Ich habe keine Zeit.\" and \"Das ist kein Problem.\" Use nicht when you negate a verb, an adjective or a definite noun instead. A typical pitfall is saying \"Ich habe nicht Zeit\" or \"Das ist nicht Problem\", which sounds wrong in German."
+ },
+ "nicht-negation-position": {
+  "t": "Negation with nicht: where it goes",
+  "x": "The word nicht negates a verb, an adjective, a time or a place. When the whole sentence is negated, nicht usually goes to the end: \"Ich komme heute nicht.\" If there is a time word, it comes after it. Before an adjective or an adverb it stands directly in front: \"Das Wetter ist nicht schön.\" Before a preposition phrase it stands in front of that phrase: \"Ich komme nicht zur Party.\" Use kein, not nicht, for nouns without a definite article. A typical pitfall is putting nicht right after the subject, as in \"Ich nicht komme\"."
+ },
+ "plural-noun-forms": {
+  "t": "Plural of nouns: -e, -er, -n, -en and umlaut",
+  "x": "German nouns form the plural in several ways, and the article is always die. Common patterns are no ending, an umlaut, -e, -er, -n and -en: der Bruder becomes die Brüder, das Kind becomes die Kinder, die Frau becomes die Frauen and der Apfel becomes die Äpfel. There is no safe rule for every noun, but many feminine nouns take -n or -en. Use the plural for more than one thing, for example \"Ich habe zwei Schwestern.\" A typical pitfall is adding an English -s, as in \"Kinders\", so learn the plural with each noun."
+ },
+ "possessive-mein-dein": {
+  "t": "Possessives: mein and dein",
+  "x": "The possessive words mein (my) and dein (your, informal) show who something belongs to. They take the same endings as ein and kein: no ending for masculine and neuter nouns in the nominative, and -e for feminine nouns and all plurals. So we say mein Bruder, mein Auto, meine Tasche, meine Eltern, and in the same way dein Bruder, deine Tasche. Use them for family, friends and things, for example \"Mein Bruder wohnt jetzt in Hamburg.\" A typical pitfall is forgetting the -e, which gives wrong forms like \"mein Tasche\" or \"mein Eltern\"."
+ },
+ "possessive-unser-ihr-sein": {
+  "t": "Possessives: sein, ihr, unser, euer",
+  "x": "The possessive words sein (his), ihr (her, their), unser (our) and euer (your, plural) follow the same endings as ein: no ending for masculine and neuter nouns in the nominative, and -e for feminine nouns and plurals. The word depends on the owner, not on the thing owned: Tom has seine Schwester, Anna has ihre Schwester. When euer gets an ending, the e before r is dropped: eure Tasche. Use them for family and things, for example \"Unser Lehrer kommt aus Italien.\" A typical pitfall is mixing up sein and ihr."
+ },
+ "personal-pronouns-nominative": {
+  "t": "Personal pronouns: ich, du, er, sie, es, wir, ihr, sie",
+  "x": "Personal pronouns replace a noun that is the subject of the sentence. The forms are ich, du, er, sie, es, wir, ihr, sie and the polite Sie. The pronoun matches the grammatical gender of the noun: er for masculine, sie for feminine, es for neuter and sie for the plural. So \"der Mann\" becomes er, \"die Frau\" becomes sie and \"das Kind\" becomes es. Use pronouns to avoid repeating a name, for example \"Das ist Tom. Er spielt gern Fußball.\" A typical pitfall is using the English word \"it\" as a model and saying es for every thing."
+ },
+ "personal-pronouns-accusative": {
+  "t": "Accusative pronouns: mich, dich, ihn, sie, es, uns",
+  "x": "When a pronoun is the direct object of the verb, it takes the accusative form: ich becomes mich, du becomes dich, er becomes ihn, sie stays sie, es stays es, wir becomes uns, ihr becomes euch and sie stays sie, with Sie unchanged. Use them after verbs such as besuchen, mögen, lieben, brauchen and sehen, for example \"Ich besuche dich am Samstag.\" Only the masculine form ihn is new, the others look partly familiar. A typical pitfall is using the subject form, which gives wrong sentences such as \"Ich besuche du\" or \"Ich mag er\"."
+ },
+ "modal-koennen": {
+  "t": "\"können\": ability and permission",
+  "x": "The modal verb \"können\" expresses ability, possibility and permission. The present forms are ich kann, du kannst, er kann, wir können, ihr könnt, sie können and Sie können. The second verb stands at the end of the sentence in the infinitive: \"Ich kann ziemlich gut schwimmen.\" Use it to say what you are able to do, to ask for help politely with \"Kannst du mir helfen?\" and to ask permission. A typical pitfall is adding -t to the ich and er forms, as in \"ich kannt\", or putting the second verb in a conjugated form, or in the middle of the sentence."
+ },
+ "modal-muessen": {
+  "t": "\"müssen\": necessity",
+  "x": "The modal verb \"müssen\" expresses necessity or obligation, like \"must\" or \"have to\". The present forms are ich muss, du musst, er muss, wir müssen, ihr müsst, sie müssen and Sie müssen. The main verb goes to the end of the sentence in the infinitive: \"Ich muss morgen leider lange arbeiten.\" Use it for duties, plans you cannot avoid and strong advice. A typical pitfall is adding -t, as in \"ich musst\", or forming the main verb with an ending such as \"ich muss arbeite\"."
+ },
+ "modal-wollen": {
+  "t": "\"wollen\": plans and wishes",
+  "x": "The modal verb \"wollen\" expresses a firm wish, a plan or an intention. The present forms are ich will, du willst, er will, wir wollen, ihr wollt, sie wollen and Sie wollen. The main verb stands at the end in the infinitive: \"Wir wollen am Samstag ins Kino gehen.\" Use it to talk about what you are planning or what someone wants to do, for example \"Er will später Arzt werden.\" The word is stronger than \"möchten\" and can sound blunt when you ask for something. A typical pitfall is saying \"ich wolle\" or \"er wollt\" and forgetting the singular forms."
+ },
+ "modal-moechten": {
+  "t": "\"möchten\": polite wishes",
+  "x": "The verb \"möchten\" is the polite way to say what you would like. The present forms are ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten and Sie möchten. You can use it with a noun, as in \"Ich möchte bitte einen Kaffee.\", or with an infinitive at the end of the sentence, as in \"Ich möchte gern tanzen.\" It is the standard form in shops, restaurants and offices. A typical pitfall is using \"ich will\" in these situations, which sounds rude, or using the form \"möchten\" for ich and er, which is wrong."
+ },
+ "separable-verbs-basic": {
+  "t": "Separable verbs: aufstehen, einkaufen, anrufen",
+  "x": "Many German verbs have a prefix that separates from the verb in a main clause. The conjugated verb stays in second position and the prefix moves to the end of the sentence: \"Der Zug kommt um acht Uhr an.\" The infinitive is written as one word, for example ankommen, aufstehen, einkaufen and anrufen. The prefix is stressed and often changes the meaning of the base verb. Use these verbs in everyday routines such as \"Ich stehe um sieben Uhr auf.\" A typical pitfall is leaving the prefix attached or forgetting it, as in \"Ich aufstehe um sieben\"."
+ },
+ "imperative-du-form": {
+  "t": "Imperative with du: Komm! Mach! Sprich!",
+  "x": "The imperative is used for requests, instructions and advice to someone you address as du. To form it, take the verb stem and drop the -st ending: kommen gives Komm, machen gives Mach. Verbs with e to i keep the vowel change and have no ending: sprechen gives Sprich, geben gives Gib, lesen gives Lies. There is no subject pronoun and the verb stands first. Adding \"bitte\" makes it friendlier, for example \"Komm bitte schnell zu mir!\" A typical pitfall is keeping du or the -st, as in \"Kommst du\", or using the infinitive form."
+ },
+ "imperative-ihr-form": {
+  "t": "Imperative with ihr: Macht! Kommt!",
+  "x": "When you give an instruction to several people whom you address as ihr, use the imperative with ihr. It looks like the present tense ihr form without the pronoun: ihr macht becomes Macht!, ihr kommt becomes Kommt!, ihr seid becomes Seid! The verb stands at the first position and \"bitte\" can be added: \"Macht bitte vor dem Unterricht die Hausaufgaben!\" Use this form with groups of friends, children and family members. A typical pitfall is using the du form for a group, as in \"Mach bitte\", or forgetting that sein is irregular and saying \"Sein leise!\"."
+ },
+ "imperative-sie-form": {
+  "t": "Imperative with Sie: Kommen Sie! Warten Sie!",
+  "x": "The polite imperative is used with people you address as Sie. It is formed with the infinitive of the verb followed by the pronoun Sie: Kommen Sie! Warten Sie! Schreiben Sie! The verb is first and the pronoun follows directly, which makes it look like a yes or no question, but the voice goes down and the sentence ends with an exclamation mark or a full stop. Adding \"bitte\" makes it politer: \"Kommen Sie bitte hier herein!\" The only irregular verb is sein: Seien Sie! A typical pitfall is dropping Sie or using the du form."
+ },
+ "in-akkusativ-dativ-place": {
+  "t": "\"in\": wohin with accusative, wo with dative",
+  "x": "The preposition \"in\" can take the accusative or the dative. When it answers the question \"wohin?\" and shows movement toward a place, use the accusative: \"Wir gehen in den Park.\" When it answers \"wo?\" and shows where something is or happens, use the dative: \"Die Kinder spielen in dem Garten.\" The dative forms are dem for masculine and neuter nouns, der for feminine nouns and den plus -n for plurals. Often \"in dem\" becomes \"im\". A typical pitfall is using the dative after a verb of movement, as in \"Wir gehen in dem Park\"."
+ },
+ "mit-dative-transport": {
+  "t": "\"mit\" with the dative: mit dem Bus",
+  "x": "The preposition \"mit\" always takes the dative case. It is used for means of transport, for accompaniment and for tools: \"Ich fahre mit dem Bus.\" \"Sie kommt mit ihrer Freundin.\" The dative articles are dem for masculine and neuter nouns, der for feminine nouns and den for plurals, where the noun also gets an -n: \"mit den Kindern\". Possessives follow the same pattern, for example mit meinem Bruder. A typical pitfall is using the nominative or accusative, which gives wrong phrases such as \"mit der Bus\", \"mit den Bus\" or \"mit meine Freundin\"."
+ },
+ "nach-zu-direction": {
+  "t": "\"nach\" with places, \"zu\" with people and places",
+  "x": "Both words answer the question \"wohin?\" and both take the dative. Use \"nach\" with cities, countries and continents that have no article, and in set phrases such as nach Hause: \"Wir fahren nach Italien.\" Use \"zu\" with people and with most buildings and institutions: \"Ich gehe zu meiner Oma.\" Often \"zu dem\" becomes \"zum\" and \"zu der\" becomes \"zur\", for example zum Bäcker or zur Schule. A typical pitfall is mixing the two, as in \"Ich gehe nach meiner Oma\" or \"Wir fahren zu Italien\"."
+ },
+ "bei-aus-von-dative": {
+  "t": "\"bei\", \"aus\", \"von\" with the dative",
+  "x": "The prepositions bei, aus and von always take the dative case. \"Bei\" means at or with a person or a place: \"Er wohnt bei seinen Eltern.\" \"Aus\" shows origin or what something is made of: \"Ich komme aus der Türkei.\" \"Von\" means from a person or a starting point, and it can also show who gave or made something: \"Das Geschenk ist von meiner Tante.\" The forms are dem, der, dem and den plus -n for plurals, with bei dem becoming beim and von dem becoming vom. A typical pitfall is mixing up aus and von."
+ },
+ "clock-time-um": {
+  "t": "Telling time: Es ist Viertel nach drei; um acht Uhr",
+  "x": "To say what time it is, use \"Es ist\" with the time: \"Es ist drei Uhr.\" \"Es ist Viertel nach drei.\" \"Es ist halb vier.\" Note that \"halb vier\" means half an hour before four, so 3:30. Other useful words are Viertel vor, fünf nach and zehn vor. To say when something happens, use \"um\" with the time: \"Der Film beginnt um acht Uhr.\" In everyday speech people often leave out the word Uhr after the number. A typical pitfall is saying \"halb drei\" for 3:30, or using \"am\" or \"in\" instead of \"um\" for a time of day."
+ },
+ "ordinal-numbers-dates": {
+  "t": "Ordinal numbers and dates: am zwölften Mai",
+  "x": "Ordinal numbers tell the order of things and are used for dates. From 2 to 19 you add -te to the number, and from 20 you add -ste: der zweite, der vierte, der zwanzigste. Irregular ones are erste, dritte, siebte and achte. In a date after \"am\", the ordinal ends in -en: \"am ersten April\", \"am dritten Mai\", \"am zwölften Mai\". With \"der\" the ending is -e: \"Heute ist der dritte Juni.\" In writing, a dot follows the figure: 3. Juni. A typical pitfall is saying \"am drei Mai\" or forgetting the -en after \"am\"."
+ },
+ "days-months-prepositions": {
+  "t": "Days and months: am Montag, im Juli",
+  "x": "To say when something happens on a day or in a month, German uses fixed prepositions. For days of the week and parts of the day use \"am\": am Montag, am Wochenende, am Abend. For months and seasons use \"im\": im Juli, im Winter. Both are contractions of \"an dem\" and \"in dem\". For a clock time use \"um\". Days and months are masculine, so they take the article der. Use them to talk about plans and routines, for example \"Am Montag habe ich Deutschkurs.\" A typical pitfall is using \"in\" or \"an\" without the contraction, or mixing up am and im, as in \"im Montag\"."
+ },
+ "cardinal-numbers-spelling": {
+  "t": "Cardinal numbers 1 to 100: einundzwanzig, dreißig",
+  "x": "German numbers from 13 to 19 add -zehn to the base: dreizehn, vierzehn, fünfzehn. The tens end in -zig, with the exceptions dreißig, sechzig and siebzig. From 21 to 99 the ones come first and are joined to the tens with \"und\": einundzwanzig, fünfunddreißig, zweiunddreißig. Everything is written as one word. Use the numbers for prices, ages, phone numbers and quantities, for example \"Das Buch kostet fünfunddreißig Euro.\" A typical pitfall is saying the tens first, as in English, which gives wrong forms like \"dreißigfünf\"."
+ },
+ "conjunctions-und-aber-oder-denn": {
+  "t": "Conjunctions und, aber, oder, denn",
+  "x": "The words und, aber, oder and denn join two main clauses and do not change the word order. After the comma the clause keeps the normal order of subject and verb: \"Ich bleibe zu Hause, denn ich bin krank.\" Und means and, aber means but, oder means or and denn means because. Use them to connect ideas and give reasons. Remember that denn gives a reason in a main clause, while weil sends the verb to the end. A typical pitfall is putting the verb at the end after denn, as in \"denn ich krank bin\", or using the word order of weil."
+ },
+ "formal-sie-vs-du": {
+  "t": "Formal Sie versus informal du",
+  "x": "German has two ways to say \"you\" to one person. Use \"du\" with family, friends, children and often with young people, and use \"Sie\" with adults you do not know well, in shops, offices and with older people. The verb forms differ: \"Wie heißt du?\" but \"Wie heißen Sie?\" Sie always takes the same verb form as the plural wir and sie, and it is written with a capital S. Its possessive is Ihr. When in doubt, start with Sie until the other person offers du. A typical pitfall is using the du form with Sie, such as \"Sie bist\" or \"Sie kannst\"."
+ },
+ "gern-lieber-preference": {
+  "t": "Adverbs gern and lieber: likes and preferences",
+  "x": "The adverb \"gern\" shows that you like doing something. It stands after the verb: \"Ich trinke gern Tee.\" To say you prefer something, use \"lieber\": \"Ich trinke lieber Kaffee.\" For your favourite, use \"am liebsten\". So the pattern is gern, lieber, am liebsten. The word does not change with the subject and is used with verbs, not with nouns. Use it for hobbies, food and plans, for example \"Ich trinke gern Tee, aber lieber Kaffee.\" A typical pitfall is using the verb mögen for every action or translating \"I like to\" with \"mögen\"."
+ },
+ "es-gibt-accusative": {
+  "t": "\"es gibt\" with the accusative: Es gibt einen Supermarkt",
+  "x": "The phrase \"es gibt\" means \"there is\" or \"there are\" and is used to say that something exists in a place. It is always followed by the accusative case, so a masculine noun takes einen or keinen: \"In unserer Straße gibt es einen Supermarkt.\" Feminine, neuter and plural nouns look the same as in the nominative: \"Gibt es hier eine Bank?\" The verb always stays gibt, even when the noun is plural. A typical pitfall is using the nominative, as in \"Es gibt ein Supermarkt\", or changing the verb to \"geben\" for plurals."
+ },
+ "perfekt-haben-regular": {
+  "t": "Perfekt with haben, regular verbs (habe gespielt)",
+  "x": "The Perfekt describes finished events and is the normal past tense in conversation. Put a form of haben in second position and the participle at the very end of the clause. Regular verbs form the participle with ge plus stem plus t, so spielen becomes gespielt and machen becomes gemacht. Most verbs and all verbs with an accusative object take haben. A typical pitfall is placing the participle right after haben. Correct: \"Ich habe gestern lange Fußball gespielt.\""
+ },
+ "perfekt-sein-movement": {
+  "t": "Perfekt with sein (ich bin gefahren)",
+  "x": "Verbs of movement from one place to another and verbs that describe a change of state form the Perfekt with sein instead of haben. Sein stands in second position and the participle goes to the end: \"Wir sind nach Italien gefahren.\" Typical examples are gehen, fahren, kommen, fliegen, laufen, aufstehen and einschlafen. Sein and bleiben also use sein. The common pitfall is using haben out of habit, as in the wrong sentence \"Ich habe nach Hause gegangen.\""
+ },
+ "perfekt-irregular-participles": {
+  "t": "Irregular participles (geschrieben, gegessen, getrunken)",
+  "x": "Irregular verbs, often called strong verbs, form the participle with ge plus stem plus en, and the stem frequently changes its vowel. Examples are schreiben, geschrieben; essen, gegessen; trinken, getrunken; nehmen, genommen. There is no safe rule for the vowel, so learn the participle together with each verb. A typical pitfall is adding the regular ending t to a strong verb, as in the wrong form \"geschreibt\". Correct: \"Er hat mir einen langen Brief geschrieben.\""
+ },
+ "perfekt-separable-participles": {
+  "t": "Participles of separable verbs (aufgemacht, angerufen)",
+  "x": "With separable verbs the ge goes between the prefix and the stem, and the participle is written as one word: aufmachen becomes aufgemacht, anrufen becomes angerufen, aufstehen becomes aufgestanden. The ending follows the usual pattern, t for regular verbs and en for irregular ones. The participle still stands at the end of the clause. A typical pitfall is putting ge at the front, as in the wrong form \"geanrufen\". Correct: \"Sie hat das Fenster aufgemacht.\""
+ },
+ "perfekt-inseparable-participles": {
+  "t": "Participles without ge- (verstanden, bekommen, besucht)",
+  "x": "Verbs that begin with an inseparable prefix such as be, ge, ver, ent, er or zer form their participle without adding ge. The stress is not on the prefix, which is the clue: verstehen becomes verstanden, bekommen stays bekommen, besuchen becomes besucht. Regular verbs end in t, irregular ones in en. A typical pitfall is adding ge anyway, giving wrong forms like \"gebesucht\". Correct: \"Ich habe den Film nicht verstanden.\""
+ },
+ "praeteritum-sein-haben": {
+  "t": "Präteritum of sein and haben (ich war, ich hatte)",
+  "x": "For sein and haben the Präteritum is normally used instead of the Perfekt, even in speech. Sein becomes war, warst, war, waren, wart, waren. Haben becomes hatte, hattest, hatte, hatten, hattet, hatten. The first and third person singular are identical and have no ending. A typical pitfall is saying \"Ich habe müde gewesen\" where Germans say \"Ich war müde\". Example: \"Gestern war ich müde und hatte Kopfschmerzen.\""
+ },
+ "praeteritum-modal-verbs": {
+  "t": "Präteritum of modal verbs (konnte, musste, wollte)",
+  "x": "Modal verbs are usually used in the Präteritum when talking about the past, not in the Perfekt. Take the infinitive stem without umlaut and add te plus the personal ending: können becomes konnte, müssen becomes musste, wollen becomes wollte, dürfen becomes durfte. Ich and er use the same form. The main verb stays in the infinitive at the end. Pitfall: keeping the umlaut, as in the wrong form \"könnte\". Example: \"Als Kind konnte ich nicht schwimmen.\""
+ },
+ "dativ-verbs-gehoeren-helfen": {
+  "t": "Verbs with Dativ (gehören, helfen, gefallen)",
+  "x": "Some verbs take their object in the dative case, not the accusative. The most important are helfen, gehören, gefallen, schmecken, danken and antworten. The person is the dative object, for example \"Ich helfe dem Mann.\" or \"Das Buch gehört mir.\" These verbs cannot be recognised by their meaning, so learn them as a group. A typical pitfall is using the accusative because the English equivalent has a direct object, as in the wrong sentence \"Ich helfe ihn\"."
+ },
+ "dativ-personal-pronouns": {
+  "t": "Personal pronouns in the dative (mir, dir, ihm, ihr)",
+  "x": "The dative pronouns are mir, dir, ihm, ihr, ihm, uns, euch, ihnen and Ihnen for polite address. They replace a noun in the dative, typically the indirect object, the person who receives or benefits: \"Ich gebe ihm morgen das Buch.\" They also follow dative verbs and dative prepositions. A typical pitfall is mixing them up with accusative forms, for instance saying \"Ich schreibe dich eine E-Mail\" instead of \"Ich schreibe dir eine E-Mail\"."
+ },
+ "dativ-akkusativ-pronoun-order": {
+  "t": "Order of dative and accusative objects (es ihr, es dem Kind)",
+  "x": "When a clause has two objects, pronouns come before nouns. If both are nouns, the dative usually comes first: \"Ich gebe dem Kind den Ball.\" If both are pronouns, the accusative comes first and the dative second: \"Ich gebe ihn ihm.\" A noun and a pronoun give the pronoun first, whichever case it is: \"Ich schenke es meiner Mutter.\" A typical pitfall is copying the English order and writing \"Ich gebe dir es\"."
+ },
+ "wechselpraep-akkusativ-wohin": {
+  "t": "Two-way prepositions with Akkusativ for direction (auf den Tisch)",
+  "x": "Nine prepositions, an, auf, hinter, in, neben, über, unter, vor and zwischen, can take the accusative or the dative. They take the accusative when the question is wohin, so when something moves to a new place or someone puts something there. Verbs like legen, stellen, setzen, hängen and gehen signal this: \"Ich lege das Buch auf den Tisch.\" A typical pitfall is using the dative here, as in the wrong \"auf dem Tisch legen\"."
+ },
+ "wechselpraep-dativ-wo": {
+  "t": "Two-way prepositions with Dativ for location (auf dem Tisch)",
+  "x": "The same nine two-way prepositions take the dative when the question is wo, so when something is in a fixed place and does not change position. Verbs like liegen, stehen, sitzen, hängen and sein usually go with it: \"Das Buch liegt auf dem Tisch.\" Remember dem for masculine and neuter, der for feminine and den plus n for plural nouns. A typical pitfall is using the accusative for a location, as in the wrong \"Das Buch liegt auf den Tisch\"."
+ },
+ "dativ-prepositions-mit-bei-nach": {
+  "t": "Prepositions with Dativ (mit, bei, nach, von, zu, aus)",
+  "x": "Seven prepositions always take the dative: aus, bei, mit, nach, seit, von and zu. Learn them as a group, for example with the rhyme style list aus bei mit nach seit von zu. The article changes to dem, dem, der or den plus n in the plural, and zu plus dem becomes zum, zu plus der becomes zur. Example: \"Ich fahre mit dem Bus zur Arbeit.\" A typical pitfall is using the accusative, as in the wrong \"mit den Bus\"."
+ },
+ "reflexive-verbs-akkusativ": {
+  "t": "Reflexive verbs (ich freue mich, er interessiert sich)",
+  "x": "With reflexive verbs the action refers back to the subject, so a reflexive pronoun is needed: mich, dich, sich, uns, euch, sich. It usually stands directly after the conjugated verb. Many verbs are always reflexive, such as sich freuen, sich interessieren, sich beeilen and sich treffen. Often a preposition follows, for example sich freuen auf or sich interessieren für. Pitfall: using the personal pronoun instead, as in the wrong \"Ich freue ihn\". Example: \"Ich freue mich auf das Wochenende.\""
+ },
+ "reflexive-dative-body-parts": {
+  "t": "Reflexive pronoun in the dative (ich putze mir die Zähne)",
+  "x": "When a sentence already has an accusative object, the reflexive pronoun is in the dative: mir, dir, sich, uns, euch, sich. This is typical with body parts and clothing, where German uses the pronoun instead of a possessive word: \"Ich putze mir die Zähne.\" The dative shows whose body part it is. Without another object the accusative is used, as in \"Ich wasche mich.\" A pitfall is saying \"meine Zähne\" or using mich: \"Ich putze mich die Zähne\" is wrong."
+ },
+ "weil-clause-verb-end": {
+  "t": "weil-clauses with verb at the end (weil ich krank bin)",
+  "x": "Weil introduces a reason and starts a subordinate clause. In a subordinate clause the conjugated verb moves to the very end, after all other parts: \"Ich bleibe zu Hause, weil ich krank bin.\" The clause is separated by a comma. With a separable verb or a Perfekt form, the finite verb still comes last: \"weil er früh aufgestanden ist\". When the weil clause comes first, the main clause starts with its verb. Pitfall: normal word order after weil, as in the wrong \"weil ich bin krank\"."
+ },
+ "dass-clause": {
+  "t": "dass-clauses (Ich glaube, dass er kommt)",
+  "x": "Dass means that and introduces a subordinate clause after verbs of thinking, saying and feeling, such as glauben, sagen, wissen, hoffen and finden, or after phrases like es ist wichtig. A comma comes before dass, and the conjugated verb stands at the end: \"Ich glaube, dass er heute kommt.\" Do not confuse dass with the article or pronoun das, which has one s. A typical pitfall is leaving the verb in second position, as in the wrong \"dass er kommt heute\"."
+ },
+ "wenn-clause-conditions": {
+  "t": "wenn-clauses (Wenn es regnet, bleiben wir hier)",
+  "x": "Wenn introduces a condition or a repeated event, meaning if or whenever. The conjugated verb goes to the end of the wenn clause. If the wenn clause comes first, the main clause begins with the verb, so the verb is in position one of the second part: \"Wenn es regnet, bleiben wir zu Hause.\" Do not use als for present or repeated events, and do not use wenn for a single past event. A typical pitfall is a normal subject start after the comma, as in the wrong \"Wenn es regnet, wir bleiben\"."
+ },
+ "ob-indirect-question": {
+  "t": "ob-clauses for yes/no questions (Ich weiß nicht, ob er kommt)",
+  "x": "Ob means whether or if and turns a yes or no question into a subordinate clause. It is used after verbs such as wissen, fragen, sich fragen, and in polite requests like Können Sie mir sagen. The conjugated verb stands at the end and a comma comes before ob: \"Ich weiß nicht, ob er heute Zeit hat.\" Question words work the same way: \"Ich weiß nicht, wann er kommt.\" A typical pitfall is keeping the question order, as in the wrong \"ob hat er Zeit\"."
+ },
+ "comparative-aelter-als": {
+  "t": "Comparative with als (älter als, größer als)",
+  "x": "To compare two things add er to the adjective: schnell becomes schneller, neu becomes neuer. Many short adjectives also add an umlaut: alt becomes älter, groß becomes größer, warm becomes wärmer. Gut becomes besser and viel becomes mehr. Use als after the comparative for the thing you compare with: \"Mein Bruder ist älter als ich.\" For equal things use so wie. A typical pitfall is using wie instead of als after a comparative, as in the wrong \"älter wie ich\"."
+ },
+ "superlative-am-schoensten": {
+  "t": "Superlative (am schnellsten, der schönste)",
+  "x": "The superlative says that something is the most. Predicative use takes am plus adjective plus sten: \"Dieser Zug ist am schnellsten.\" Before a noun, use the article, the adjective plus ste and the usual adjective ending: \"Das ist der schönste Park der Stadt.\" Adjectives ending in d, t or z add est, for example am ältesten. Irregular forms are gut, am besten, viel, am meisten and gern, am liebsten. Pitfall: using the comparative where the superlative is needed."
+ },
+ "adj-ending-indefinite-nom-akk": {
+  "t": "Adjective endings after ein-words (ein neues Auto)",
+  "x": "After ein, kein and the possessives the adjective carries the information that the article lacks. In the nominative masculine it is ein neuer Mantel, feminine eine neue Jacke, neuter ein neues Auto. In the accusative only the masculine changes: einen neuen Mantel. Feminine and neuter stay the same as in the nominative. Plural after kein ends in en. A typical pitfall is using the nominative ending for a masculine object, as in the wrong \"Ich kaufe einen neuer Mantel\"."
+ },
+ "adj-ending-definite-article": {
+  "t": "Adjective endings after der-words (der neue Lehrer)",
+  "x": "After der, die, das, dieser and similar words the article already shows the case, so the adjective takes a weak ending. In the nominative singular and the feminine and neuter accusative it is e: der neue Lehrer, die neue Lehrerin, das neue Buch. In all other cases and the whole plural it is en: den neuen Lehrer, die neuen Bücher. Example: \"Der neue Lehrer ist sehr freundlich.\" A typical pitfall is writing e everywhere, as in the wrong \"den neue Lehrer\"."
+ },
+ "adj-ending-dative": {
+  "t": "Adjective endings in the dative (mit dem alten Auto)",
+  "x": "In the dative the adjective always ends in en, whatever the gender, whether the article is definite or indefinite. The article shows the case: dem alten Mann, der alten Frau, dem alten Kind, den alten Leuten. After ein-words the same applies: einem alten Mann, einer kleinen Wohnung. Example: \"Ich wohne in einer kleinen Wohnung.\" This holds after dative prepositions and after two-way prepositions answering wo. A typical pitfall is a nominative ending, as in the wrong \"mit dem alte Auto\"."
+ },
+ "future-werden": {
+  "t": "Future with werden (ich werde fahren)",
+  "x": "The future tense is formed with werden in second position and the infinitive at the end: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden. It expresses plans, predictions and promises: \"Nächste Woche werde ich nach Köln fahren.\" In everyday German the present plus a time word is often used instead: \"Morgen fahre ich nach Köln.\" Werden is also a full verb meaning to become. A typical pitfall is putting the infinitive after werden or forgetting the stem change in wirst and wird."
+ },
+ "konjunktiv2-wuerde-wishes": {
+  "t": "Konjunktiv II with würde (ich würde gern ...)",
+  "x": "Würde plus infinitive expresses polite wishes, advice and unreal situations. Conjugate würde in second position and put the infinitive at the end: ich würde, du würdest, er würde, wir würden, ihr würdet, sie würden. It sounds friendlier than a plain statement: \"Ich würde gern einen Kaffee trinken.\" It is also used for advice: \"Ich würde zum Arzt gehen.\" A typical pitfall is mixing it up with werden, which is the future, or with wurde, the Präteritum of werden."
+ },
+ "konjunktiv2-haette-waere-koennte": {
+  "t": "Konjunktiv II of haben, sein and können (hätte, wäre, könnte)",
+  "x": "With the verbs haben, sein and können, and often with the modal verbs, German prefers the real Konjunktiv II forms to würde plus infinitive. They are hätte, hättest, hätte, hätten, hättet, hätten; wäre, wärst, wäre, wären, wärt, wären; könnte, könntest, könnte, könnten, könntet, könnten. They express wishes, unreal conditions and polite requests: \"Wenn ich mehr Zeit hätte, würde ich reisen.\" A typical pitfall is saying \"würde haben\" or \"würde sein\" instead."
+ },
+ "zu-infinitiv-basics": {
+  "t": "zu + Infinitiv (Ich versuche, früh aufzustehen)",
+  "x": "Many verbs and expressions are followed by an infinitive with zu, for example Lust haben, versuchen, anfangen, vergessen and es ist schön. A comma usually separates the infinitive group, and zu stands directly before the infinitive at the end: \"Ich habe keine Lust, heute zu kochen.\" With separable verbs zu goes between prefix and verb and the word is written together: aufzustehen, anzurufen. Modal verbs do not take zu. A pitfall is leaving zu out or placing it elsewhere."
+ },
+ "um-zu-purpose": {
+  "t": "um ... zu for purpose (um Geld abzuheben)",
+  "x": "Um plus zu plus infinitive gives the purpose of an action and answers the question wozu or what for. The infinitive group goes at the end after a comma: \"Ich gehe zur Bank, um Geld abzuheben.\" Use it when both parts of the sentence have the same subject. If the subjects differ, use damit with a finite verb instead: \"Ich rufe an, damit du Bescheid weißt.\" Zu stands before the infinitive and with separable verbs inside the word. A pitfall is using für plus infinitive."
+ },
+ "trotzdem-concession": {
+  "t": "trotzdem as a connecting adverb (trotzdem gehen wir)",
+  "x": "Trotzdem means nevertheless and links two main clauses, expressing that something happens despite an obstacle. It counts as position one of the second clause, so the verb follows directly and the subject comes after it: \"Es regnet, trotzdem gehen wir spazieren.\" Do not confuse it with obwohl, a conjunction that sends the verb to the end: \"Wir gehen spazieren, obwohl es regnet.\" A typical pitfall is putting the subject before the verb after trotzdem, as in the wrong \"trotzdem wir gehen\"."
+ },
+ "deshalb-consequence": {
+  "t": "deshalb for consequences (deshalb gehe ich)",
+  "x": "Deshalb means that is why and states the result of what was said before. It links two main clauses and stands in first position of the second clause, so the verb comes next and the subject after it: \"Ich bin müde, deshalb gehe ich früh ins Bett.\" Synonyms are darum and deswegen. Do not mix it up with weil, which gives the reason and sends the verb to the end: \"Ich gehe früh ins Bett, weil ich müde bin.\" A typical pitfall is the wrong order \"deshalb ich gehe\"."
+ },
+ "genitiv-basics-des-mannes": {
+  "t": "Genitiv basics (das Auto meines Vaters)",
+  "x": "The genitive shows possession or belonging and answers the question wessen. Masculine and neuter nouns take des, eines or meines plus an ending s or es on the noun: das Auto meines Vaters, das Ende des Films. Feminine and plural nouns take der, einer or meiner and no ending: die Tasche der Frau. In speech von plus dative is a common alternative: das Auto von meinem Vater. A typical pitfall is forgetting the noun ending, as in the wrong \"das Auto meines Vater\"."
+ },
+ "indefinite-pronoun-man": {
+  "t": "The pronoun man (man darf nicht rauchen)",
+  "x": "Man is an impersonal pronoun meaning people in general, you or one. It is always followed by a verb in the third person singular: man darf, man kann, man sagt. It is used for rules, general facts and customs: \"Hier darf man nicht rauchen.\" Man is written with a single n and a small letter, and it is only ever the subject. Do not confuse it with der Mann, the man. A typical pitfall is using the second person plural wir or du, or adding the plural verb ending en."
+ },
+ "indefinite-jemand-niemand-etwas": {
+  "t": "jemand, niemand, etwas, nichts",
+  "x": "Jemand means someone and niemand means no one, both for people. Etwas means something and nichts means nothing, both for things. They are used without article and are not declined for gender. Jemand and niemand add en in the accusative and em in the dative: Ich sehe niemanden. Ich helfe jemandem. The verb stays singular. Questions often use jemand and etwas, negative sentences niemand and nichts: \"Hat jemand meinen Schlüssel gesehen?\" A pitfall is adding nicht or kein as well, giving a double negative."
+ },
+ "time-prepositions-seit-vor-in": {
+  "t": "Time prepositions seit, vor, in (seit zwei Jahren)",
+  "x": "Seit plus dative names the starting point of something that is still going on, so the verb is in the present: \"Ich lerne seit zwei Jahren Deutsch.\" Vor plus dative means ago and goes with a past tense: \"Ich bin vor zwei Jahren umgezogen.\" In plus dative means in the future, after a period: \"Der Kurs beginnt in einer Woche.\" The time expression is dative, so keep an on plural nouns: zwei Jahren. A typical pitfall is using für or the present perfect with seit."
+ },
+ "time-prepositions-am-um-bis": {
+  "t": "Time prepositions am, um, im, bis (am Montag um neun)",
+  "x": "Am is used with days and parts of the day: am Montag, am Morgen, am Wochenende. Um is used with clock times: um neun Uhr. Im is used with months and seasons: im Mai, im Sommer. Bis means until and marks the end of a period: bis Freitag, bis 17 Uhr. Example: \"Der Kurs beginnt am Montag um neun Uhr.\" Remember that in der Nacht and am Abend are different from the English pattern. A typical pitfall is using in or on as in English, as in the wrong \"in Montag\"."
+ },
+ "ordinal-numbers-date": {
+  "t": "Ordinal numbers and dates (am fünften Mai)",
+  "x": "Ordinal numbers say the order and are needed for dates. Up to nineteen add te to the number: der vierte, der fünfte; irregular are erste, dritte, siebte and achte. From twenty add ste: der zwanzigste, der dreißigste. With a date after am the ending is en: am fünften Mai, am ersten Januar. After der in the nominative it is e: Heute ist der dritte Oktober. In writing a dot replaces the ending: 5. Mai. A typical pitfall is saying the plain number, as in the wrong \"am fünf Mai\"."
+ },
+ "relative-pronoun-intro": {
+  "t": "Relative clauses with der, die, das (der Mann, der wohnt)",
+  "x": "A relative clause gives more information about a noun. It begins with a relative pronoun, which takes its gender and number from the noun it refers to and its case from its role inside the clause. The forms are mostly like the article, but dative plural is denen and dative masculine is dem. The conjugated verb stands at the end and commas separate the clause: \"Das ist der Mann, der neben mir wohnt.\" As accusative object masculine it is den: \"der Mann, den ich kenne\". Pitfall: using was or wer instead."
+ },
+ "lassen-causative": {
+  "t": "lassen with an infinitive (ich lasse reparieren)",
+  "x": "Lassen plus infinitive means to have something done by someone else, or to let someone do something. The infinitive goes to the end without zu: \"Ich lasse mein Fahrrad reparieren.\" Lassen is irregular, ich lasse, du lässt, er lässt, wir lassen. With a person as the object it means let or allow: \"Lass mich bitte ausreden.\" In the Perfekt lassen stays in the infinitive form: \"Ich habe es machen lassen.\" A typical pitfall is adding zu, as in the wrong \"ich lasse reparieren zu\"."
+ },
+ "adjectives-as-nouns": {
+  "t": "Adjectives used as nouns (ein Deutscher, die Kranke)",
+  "x": "Many adjectives can be used as nouns, especially for people. They are written with a capital letter but are declined like adjectives: der Deutsche but ein Deutscher, die Kranke but eine Kranke, die Deutschen in the plural. In the accusative masculine it is einen Deutschen. After etwas, nichts, viel and alles neuter forms are used: etwas Neues, nichts Gutes, alles Gute. A typical pitfall is writing them with a small letter or using the wrong ending after ein."
+ },
+ "imperativ-separable-verbs": {
+  "t": "Imperative of separable verbs (Mach das Licht an!)",
+  "x": "In the imperative a separable verb splits in the same way as in a normal main clause. The conjugated imperative form comes first and the prefix goes to the end: anrufen becomes Ruf mich an!, aufstehen becomes Steh auf!, anmachen becomes Mach das Licht an! With ihr the verb ends in t, with Sie it is the infinitive followed by Sie: Macht das Licht an! Machen Sie das Licht an! A typical pitfall is keeping the verb together, as in the wrong \"Anruf mich!\"."
+ },
+ "wo-wohin-woher": {
+  "t": "Question words wo, wohin, woher",
+  "x": "Wo asks for a place where something is: \"Wo wohnst du?\" Wohin asks for a direction, where to: \"Wohin gehst du heute Abend?\" Woher asks for origin, where from: \"Woher kommst du?\" The answers use different prepositions: in Hamburg for wo, nach Hamburg for wohin, aus Hamburg for woher. In speech wo and her or hin are often split, for example Wo gehst du hin? A typical pitfall is using wo for everything, as in the wrong \"Wo gehst du heute Abend?\""
+ },
+ "wissen-vs-kennen": {
+  "t": "wissen vs. kennen (Ich weiß, ich kenne)",
+  "x": "German has two verbs for the English to know. Kennen means to be familiar with a person, place or thing: \"Ich kenne den Mann.\" Wissen means to know a fact or a piece of information and is often followed by a dass clause or a question word: \"Ich weiß, wo er wohnt.\" Wissen is irregular in the present, ich weiß, du weißt, er weiß. Kennen is regular in the present and has the Präteritum kannte. A typical pitfall is using kennen with a clause, as in the wrong \"Ich kenne, wo sie wohnt\"."
+ },
+ "brauchen-nicht-zu": {
+  "t": "brauchen ... nicht zu + Infinitiv (Du brauchst nicht zu kommen)",
+  "x": "Brauchen with nicht or kein and an infinitive with zu means need not and replaces nicht müssen. Zu stands directly before the infinitive at the end: \"Du brauchst heute nicht zu kommen.\" With separable verbs zu goes inside the word: \"Du brauchst nicht anzurufen.\" Without a negation brauchen does not take an infinitive, use müssen instead. Brauchen is also a regular full verb meaning to need: \"Ich brauche Hilfe.\" A typical pitfall is leaving out zu, as in the wrong \"Du brauchst nicht kommen\"."
+ },
+ "de-b1-praeteritum-regular-narration": {
+  "t": "Präteritum of regular verbs (er lachte, sie machte)",
+  "x": "The Präteritum is the simple past, used mostly in written narration, news and stories. For regular verbs take the stem and add -te, -test, -te, -ten, -tet, -ten: \"Sie machte die Tür auf.\" If the stem ends in -t or -d, insert an e: \"Er arbeitete lange.\" Spoken German prefers the Perfekt, so use the Präteritum when you tell a story in writing. A common pitfall is adding the ge- prefix, which belongs only to the Partizip II: say \"er lachte\", never \"er gelachte\"."
+ },
+ "de-b1-praeteritum-strong-verbs": {
+  "t": "Präteritum of strong verbs (er ging, sie kam)",
+  "x": "Strong verbs change their stem vowel in the Präteritum and take no -te ending: gehen becomes ging, kommen becomes kam, sehen becomes sah. The ich and er forms are identical and have no ending, while wir and sie add -en: \"Er kam spät nach Hause.\" You have to learn the forms by heart from verb lists, because the vowel change follows only loose patterns. A typical pitfall is mixing strong and weak patterns, such as \"gehte\" instead of \"ging\". Use this tense in writing, reports and stories."
+ },
+ "de-b1-praeteritum-sein-haben-modals": {
+  "t": "Präteritum of sein, haben and modals (war, hatte, konnte)",
+  "x": "For sein, haben and the modal verbs, German normally uses the Präteritum even in speech instead of the Perfekt: ich war, ich hatte, ich konnte, ich musste, ich wollte. Modals lose their umlaut and add -te: können becomes konnte, müssen becomes musste. The ich and er forms are the same: \"Er hatte keine Zeit.\" The other persons add the usual endings, for example \"wir waren\". A pitfall is saying \"ich habe gewesen\" or \"ich habe gekonnt\" in everyday talk where war and konnte sound natural."
+ },
+ "de-b1-plusquamperfekt": {
+  "t": "Plusquamperfekt (hatte gemacht, war gegangen)",
+  "x": "The Plusquamperfekt is the past perfect. It describes an action that happened before another past action. Form it with the Präteritum of haben or sein plus the Partizip II: \"Ich hatte schon gegessen, als sie anrief.\" Verbs of movement and change of state take sein: \"Wir waren schon gegangen.\" It often appears with nachdem, als and bevor. A common pitfall is using the Perfekt or the simple Präteritum for the earlier event, which blurs the order of events."
+ },
+ "de-b1-relative-clauses-nominative": {
+  "t": "Relative clauses, nominative (der Mann, der ...)",
+  "x": "A relative clause gives more information about a noun. It is a subordinate clause, so the verb goes to the end, and it is set off by commas. The relative pronoun matches the noun in gender and number, and it is nominative when it is the subject of the clause: der for masculine, die for feminine, das for neuter, die for plural. \"Das ist die Frau, die hier arbeitet.\" A pitfall is taking the pronoun's gender from a noun inside the clause instead of from the noun it refers to."
+ },
+ "de-b1-relative-clauses-accusative": {
+  "t": "Relative clauses, accusative (der Film, den wir ...)",
+  "x": "When the relative pronoun is the direct object of the relative clause, it stands in the accusative. Only the masculine changes: den, while die, das and die stay the same as in the nominative. The pronoun takes gender and number from the noun it refers to, and the subject of the clause follows it: \"Das ist der Film, den wir gestern gesehen haben.\" The verb stands at the end. A typical pitfall is using der because the noun is the subject of the main sentence."
+ },
+ "de-b1-relative-clauses-dative": {
+  "t": "Relative clauses, dative (der Freund, dem ich ...)",
+  "x": "When the relative pronoun is the indirect object, or follows a verb that takes the dative such as helfen, danken or gehören, it stands in the dative: dem for masculine and neuter, der for feminine, denen for plural. It still agrees with the noun it refers to: \"Der Freund, dem ich geholfen habe, wohnt in Berlin.\" The verb goes to the end of the clause. A pitfall is the plural: the dative plural relative pronoun is denen, not den or dem."
+ },
+ "de-b1-relative-clauses-genitive": {
+  "t": "Relative clauses, genitive (dessen, deren)",
+  "x": "The genitive relative pronoun expresses possession: dessen for masculine and neuter, deren for feminine and plural. It replaces the article of the noun that follows it, so there is no extra article: \"Das ist der Mann, dessen Auto gestohlen wurde.\" The pronoun agrees with the owner it refers to, not with the possessed noun. The verb is at the end of the clause. A common pitfall is adding an article after the pronoun, as in \"dessen das Auto\", which is wrong."
+ },
+ "de-b1-relative-clauses-with-prepositions": {
+  "t": "Relative clauses with prepositions (das Haus, in dem ...)",
+  "x": "When the verb or noun in a relative clause needs a preposition, the preposition comes before the relative pronoun, and the pronoun takes the case the preposition requires. \"Das ist das Haus, in dem ich aufgewachsen bin.\" Gender and number still come from the noun being described. For people use the same pronouns: \"Der Freund, mit dem ich reise.\" Do not leave the preposition at the end as in English, and check the case. A pitfall is using the accusative after a dative preposition like mit."
+ },
+ "de-b1-passive-present": {
+  "t": "Passiv Präsens (wird gebaut)",
+  "x": "The passive puts the action in focus rather than the person who does it. Form it with werden in the present plus the Partizip II: \"Das Haus wird gebaut.\" The doer can be added with von plus dative: \"Das Haus wird von einer Firma gebaut.\" The object of an active sentence becomes the subject of the passive one, and werden agrees with that new subject: \"Die Autos werden repariert.\" A pitfall is mixing up werden with sein, which would describe a state instead of an action."
+ },
+ "de-b1-passive-praeteritum": {
+  "t": "Passiv Präteritum (wurde gebaut)",
+  "x": "To talk about a passive action in the past, especially in writing, use wurde or wurden plus the Partizip II: \"Die Brücke wurde 1950 gebaut.\" Wurde goes with singular subjects and wurden with plural ones: \"Die Briefe wurden gestern verschickt.\" The agent can be added with von: \"Er wurde von der Polizei gefragt.\" This form is common in news, reports and history texts. A pitfall is using worden or geworden alone, which belong only in the Perfekt passive."
+ },
+ "de-b1-passive-perfect": {
+  "t": "Passiv Perfekt (ist gebaut worden)",
+  "x": "The Perfekt passive combines sein, the Partizip II of the main verb and the special form worden: \"Das Haus ist gebaut worden.\" Worden is the Partizip II of werden used only in the passive; geworden means \"became\". With plural subjects use sind: \"Die Fenster sind geputzt worden.\" In subordinate clauses the order is Partizip II, worden, then sein: \"..., weil es repariert worden ist.\" This tense is mostly spoken. A common pitfall is writing geworden instead of worden."
+ },
+ "de-b1-passive-with-modal-verbs": {
+  "t": "Passiv with modal verbs (muss gemacht werden)",
+  "x": "To say that something must, can or should be done, combine a modal verb with the Partizip II and werden at the end: \"Die Arbeit muss heute gemacht werden.\" The modal is conjugated and agrees with the subject, and werden stays in the infinitive. In the Präteritum use the modal in the past: \"Das Problem konnte nicht gelöst werden.\" The doer is usually left out. A pitfall is using wird instead of the infinitive werden, or leaving werden out completely."
+ },
+ "de-b1-vorgangspassiv-vs-zustandspassiv": {
+  "t": "Vorgangspassiv vs. Zustandspassiv (wird geöffnet, ist geöffnet)",
+  "x": "The Vorgangspassiv uses werden plus Partizip II and describes an action in progress: \"Die Tür wird geöffnet.\" The Zustandspassiv uses sein plus Partizip II and describes the result or state afterwards: \"Die Tür ist geöffnet.\" The state usually follows a completed action, so it works mainly with verbs that have a clear result, such as öffnen, schließen or reparieren. Ask yourself whether you describe the process or the outcome. A pitfall is using ist when you want to stress that someone is doing the action right now."
+ },
+ "de-b1-konjunktiv2-unreal-conditions": {
+  "t": "Konjunktiv II unreal conditions (wenn ich ... hätte, würde ich ...)",
+  "x": "Unreal conditions describe situations that are not true or unlikely now. Use wenn plus Konjunktiv II in the subordinate clause and würde plus infinitive or Konjunktiv II in the main clause: \"Wenn ich Zeit hätte, würde ich mehr lesen.\" Common verbs such as sein, haben and the modals use their own Konjunktiv II forms: wäre, hätte, könnte. With most other verbs the würde form sounds natural. A pitfall is using würde in both clauses: say \"Wenn ich Zeit hätte\", not \"Wenn ich Zeit würde haben\"."
+ },
+ "de-b1-konjunktiv2-wishes": {
+  "t": "Konjunktiv II wishes (ich wünschte, ich hätte ...)",
+  "x": "To express a wish that does not match reality, use Konjunktiv II. Typical frames are \"Ich wünschte, ich hätte mehr Zeit\" and \"Wenn ich doch nur mehr Zeit hätte!\" The particles doch nur or nur strengthen the wish. Sein, haben and modals use their own forms such as wäre, hätte, könnte, and other verbs often use würde plus infinitive: \"Ich wünschte, es würde aufhören zu regnen.\" The verb in the wish clause is in Konjunktiv II, not in the present. A pitfall is using the indicative after wünschte."
+ },
+ "de-b1-konjunktiv2-advice-polite": {
+  "t": "Konjunktiv II for advice and polite requests (du solltest)",
+  "x": "Konjunktiv II makes advice and requests softer and more polite. Use sollte for advice: \"Du solltest mehr schlafen.\" Use an der Stelle phrase: \"An deiner Stelle würde ich zum Arzt gehen.\" For polite requests use könnte or würde: \"Könntest du mir helfen?\" or \"Würden Sie bitte das Fenster schließen?\" Compared with \"Kannst du\", the Konjunktiv II sounds more courteous. A pitfall is using the plain indicative \"Du sollst\" for advice, which sounds like an order."
+ },
+ "de-b1-konjunktiv2-past": {
+  "t": "Konjunktiv II past (hätte gemacht, wäre gegangen)",
+  "x": "Use the Konjunktiv II of the past to talk about things that did not happen. Form it with hätte or wäre plus the Partizip II: \"Wenn ich früher aufgestanden wäre, hätte ich den Zug erreicht.\" Verbs of movement and change of state take wäre, most other verbs take hätte. Modals appear as \"hätte ... machen können\" with a double infinitive at the end. The tense expresses regret, missed chances or criticism. A pitfall is using the present Konjunktiv II when you mean the past."
+ },
+ "de-b1-wenn-falls-conditions": {
+  "t": "Real conditions with wenn and falls",
+  "x": "Use wenn or falls to describe a condition that is possible or real. Both introduce a subordinate clause with the verb at the end. If the wenn clause comes first, the main clause starts with its verb: \"Wenn es regnet, bleiben wir zu Hause.\" Falls stresses that the condition is uncertain: \"Falls du Zeit hast, ruf mich an.\" Both can also follow the main clause. A pitfall is putting the subject before the verb in the main clause after the first clause, as in \"Wenn es regnet, wir bleiben\"."
+ },
+ "de-b1-als-vs-wenn": {
+  "t": "als vs. wenn (als ich klein war, wenn ich müde bin)",
+  "x": "Both words mean \"when\" but are used differently. Als refers to a single event or a single period in the past: \"Als ich in Wien war, habe ich Oma besucht.\" Wenn is used for repeated events in the past or present, and for the future: \"Immer wenn ich müde bin, trinke ich Kaffee.\" For a repeated past event, use immer wenn or jedes Mal, wenn. For a one-time event in the future, wenn is also correct. A pitfall is using wenn for a single past event."
+ },
+ "de-b1-waehrend-bevor-nachdem": {
+  "t": "Temporal clauses with während, bevor, nachdem",
+  "x": "Während means \"while\" and links two actions at the same time. Bevor means \"before\" and introduces the later action. Nachdem means \"after\" and introduces the earlier action. All three start a subordinate clause with the verb at the end: \"Bevor ich gehe, schalte ich das Licht aus.\" After nachdem, the earlier action is usually in the Perfekt or Plusquamperfekt: \"Nachdem er gegessen hatte, ging er spazieren.\" A pitfall is mixing up bevor and nachdem, which reverses the order of events."
+ },
+ "de-b1-obwohl-concessive": {
+  "t": "Concessive clauses with obwohl",
+  "x": "Obwohl means \"although\" and introduces a fact that contrasts with what you would expect. It starts a subordinate clause, so the verb goes to the end: \"Obwohl es regnet, gehen wir spazieren.\" If the obwohl clause comes first, the main clause starts with its verb. The clause states a real contrast, not a reason. Do not confuse obwohl with weil, which gives the reason, and do not use trotzdem as a conjunction: it needs the verb in second position. A pitfall is writing \"Obwohl es regnet, wir gehen\"."
+ },
+ "de-b1-damit-sodass": {
+  "t": "Purpose and result clauses (damit, sodass)",
+  "x": "Damit introduces a purpose, the reason why someone does something: \"Ich spreche langsam, damit du mich verstehst.\" Sodass introduces a result: \"Es regnete stark, sodass die Straße überflutet war.\" Both start a subordinate clause with the verb at the end. Use damit when the subject of the two clauses differs, and um ... zu when it is the same person. Damit expresses a goal, sodass a consequence that really happened. A pitfall is using damit for a result or using damit with the same subject where um ... zu is better."
+ },
+ "de-b1-indirect-questions": {
+  "t": "Indirect questions (Ich weiß nicht, wo ...)",
+  "x": "An indirect question is a question inside another sentence. After an opener such as \"Ich weiß nicht\" or \"Können Sie mir sagen\", the question becomes a subordinate clause with the verb at the end. Use a question word, or ob for yes or no questions: \"Ich weiß nicht, wo er wohnt.\" \"Weißt du, ob sie kommt?\" The word order of the direct question is not kept. A pitfall is keeping the verb in second position, as in \"Ich weiß nicht, wo wohnt er.\""
+ },
+ "de-b1-infinitive-um-ohne-statt-zu": {
+  "t": "Infinitive clauses (um ... zu, ohne ... zu, (an)statt ... zu)",
+  "x": "These infinitive clauses have no subject of their own and share the subject of the main clause. Um ... zu expresses a purpose: \"Ich lerne Deutsch, um in Berlin zu arbeiten.\" Ohne ... zu means that something happens without the second action: \"Er ging, ohne zu grüßen.\" (An)statt ... zu names an alternative: \"Statt zu schlafen, sah sie fern.\" The zu stands directly before the infinitive; with separable verbs it goes between the prefix and the verb: \"um aufzustehen\". A pitfall is adding a subject or forgetting zu."
+ },
+ "de-b1-adjective-endings-after-definite-article": {
+  "t": "Adjective endings after der, die, das",
+  "x": "After the definite article, the adjective ending is almost always -e or -en. In the nominative singular, and in the accusative feminine and neuter, the ending is -e: \"der neue Lehrer\", \"die alte Stadt\", \"das kleine Kind\". In all other cases and in the plural, the ending is -en: \"mit dem neuen Auto\", \"die großen Hunde\". The article already shows case and gender, so the adjective stays simple. A pitfall is using -e in the dative or the genitive, or in the plural after die."
+ },
+ "de-b1-adjective-endings-after-indefinite-article": {
+  "t": "Adjective endings after ein, kein, mein",
+  "x": "After ein, kein and possessives, the adjective must show the gender because these articles have no ending in some forms. The masculine nominative takes -er: \"ein guter Freund\". The neuter nominative and accusative take -es: \"ein neues Auto\". The feminine nominative and accusative take -e: \"eine nette Frau\". The other forms, such as the masculine accusative and the dative, take -en: \"einen guten Freund\", \"mit einem neuen Handy\". A pitfall is writing -e or -en where the missing article ending requires -er or -es."
+ },
+ "de-b1-adjective-endings-without-article": {
+  "t": "Adjective endings without article (frischer Kaffee)",
+  "x": "When there is no article, the adjective itself carries the case and gender ending, almost like the definite article: \"frischer Kaffee\", \"kalte Milch\", \"frisches Brot\". The ending is -er for masculine nominative, -e for feminine nominative and accusative and for plural nominative and accusative, and -es for neuter. In the dative the ending is -em for masculine and neuter, \"mit frischem Brot\", and -en for the plural. The genitive uses -en for masculine and neuter. A pitfall is using -en everywhere."
+ },
+ "de-b1-genitive-case-nouns": {
+  "t": "Genitive case (das Auto meines Vaters)",
+  "x": "The genitive shows possession or belonging. Masculine and neuter nouns take des and usually add -s or -es: \"das Auto des Vaters\", \"der Preis des Hauses\". Feminine and plural nouns take der and add no ending: \"die Tasche der Lehrerin\", \"die Namen der Kinder\". Names take -s without an article: \"Annas Buch\". The genitive noun comes after the noun it describes. In speech, von plus dative is a common alternative. A pitfall is forgetting the -s on masculine nouns."
+ },
+ "de-b1-genitive-prepositions": {
+  "t": "Genitive prepositions (wegen, trotz, während)",
+  "x": "Some prepositions take the genitive, mainly in writing and formal speech: wegen (because of), trotz (despite), während (during), innerhalb, außerhalb and statt. \"Wegen des Regens bleiben wir hier.\" Masculine and neuter nouns take des plus -s, feminine and plural take der: \"trotz der Kälte\". In everyday speech the dative is common after wegen and trotz, but the genitive is the standard form. A pitfall is confusing the preposition während with the conjunction während, which opens a clause with the verb at the end."
+ },
+ "de-b1-verbs-with-fixed-prepositions": {
+  "t": "Verbs with fixed prepositions (warten auf, denken an)",
+  "x": "Many German verbs are tied to one fixed preposition that you must learn together with the verb and its case. Examples: warten auf plus Akkusativ, denken an plus Akkusativ, sich freuen über plus Akkusativ for something present, sich freuen auf plus Akkusativ for something coming, and teilnehmen an plus Dativ. \"Ich warte auf den Bus.\" The preposition rarely matches the English one. A pitfall is translating the preposition word for word, such as \"warten für\" instead of \"warten auf\"."
+ },
+ "de-b1-pronominal-adverbs": {
+  "t": "Pronominal adverbs (darauf, worüber)",
+  "x": "For things, not people, a preposition plus pronoun is replaced by da plus preposition, or dar before a vowel: \"Ich warte auf den Bus. Ich warte darauf.\" For questions use wo or wor: \"Worauf wartest du?\" For people keep the preposition and pronoun: \"Auf wen wartest du?\" They also anticipate a dass clause or an infinitive clause: \"Ich freue mich darauf, dass du kommst.\" A pitfall is saying \"auf es\" for things, or using wo for questions about people."
+ },
+ "de-b1-noun-verb-combinations": {
+  "t": "Nomen-Verb-Verbindungen (eine Entscheidung treffen)",
+  "x": "Many German expressions combine a noun with a fixed verb, and the verb is often not the one you would guess. They are often more formal than a single verb. Examples: eine Entscheidung treffen, eine Frage stellen, Rat geben, in Kauf nehmen, Abschied nehmen. \"Wir müssen heute eine Entscheidung treffen.\" The combination must be learned as a block. A pitfall is translating the English verb literally, such as \"eine Entscheidung machen\" instead of \"treffen\"."
+ },
+ "de-b1-reflexive-verbs-dative": {
+  "t": "Reflexive pronouns in the dative (ich putze mir die Zähne)",
+  "x": "A reflexive pronoun is in the dative when the sentence already has an accusative object, often a body part or an item of clothing. The forms are mir, dir, sich, uns, euch, sich: \"Ich putze mir die Zähne.\" \"Sie wäscht sich die Hände.\" Without another object the pronoun is accusative: \"Ich wasche mich.\" The dative also appears with verbs like sich etwas vorstellen or sich etwas kaufen: \"Ich kaufe mir ein Buch.\" A pitfall is using mich or dich when a direct object is present."
+ },
+ "de-b1-lassen-uses": {
+  "t": "lassen (sich die Haare schneiden lassen)",
+  "x": "Lassen has several uses. It can mean \"let\" or \"allow\": \"Er lässt mich fahren.\" It can mean \"have something done by someone\": \"Ich lasse mein Auto reparieren.\" With sich it means that something can be done: \"Das lässt sich leicht lösen.\" As a modal-like verb it takes an infinitive at the end, and in the Perfekt it uses the infinitive form lassen instead of gelassen: \"Ich habe mir die Haare schneiden lassen.\" A pitfall is using gelassen in the Perfekt before another infinitive."
+ },
+ "de-b1-werden-future-assumption": {
+  "t": "werden for future and assumptions (er wird wohl ...)",
+  "x": "The Futur I is formed with werden in second position and the infinitive at the end: \"Ich werde nächstes Jahr umziehen.\" For plans, German often uses the present with a time word, so werden is used for promises, predictions and assumptions: \"Es wird morgen regnen.\" \"Er wird wohl krank sein.\" With wohl, vermutlich or sicher, werden expresses a guess about the present. The infinitive goes to the end. A pitfall is using werden plus the Partizip II, which would be the passive."
+ },
+ "de-b1-word-order-tekamolo": {
+  "t": "Word order of adverbials (TeKaMoLo)",
+  "x": "When a sentence has several adverbials, the usual order is time, reason, manner, place: temporal, kausal, modal, lokal. \"Ich fahre morgen wegen der Arbeit mit dem Zug nach Berlin.\" The conjugated verb stays in second position, and the subject usually follows it or comes first. Objects: pronouns come before nouns, and the dative comes before the accusative for nouns. You may move an adverbial to the front for emphasis, but then keep the verb second. A pitfall is putting the place before the time."
+ },
+ "de-b1-participles-as-adjectives": {
+  "t": "Partizip I and II as adjectives (der schlafende Hund)",
+  "x": "Participles can work like adjectives and take adjective endings. Partizip I is the infinitive plus d and expresses an ongoing action: \"der schlafende Hund\" means the dog that is sleeping. Partizip II usually expresses a completed action or a result: \"das gekochte Ei\", \"die geöffnete Tür\". The endings follow the normal adjective rules: \"ein spielendes Kind\", \"mit dem gekochten Ei\". Partizip I is active, while Partizip II of transitive verbs is passive in meaning. A pitfall is forgetting the ending or mixing up the two participles."
+ },
+ "de-b1-particles-doch-mal-ja": {
+  "t": "Modal particles doch, mal, ja",
+  "x": "Modal particles add attitude and tone, and they have no direct translation. Mal softens a request: \"Komm mal her!\" Doch makes a suggestion or an invitation sound friendlier, or contradicts a negative: \"Komm doch mit!\" and \"Du kommst nicht? Doch, ich komme.\" Ja signals that something is known or surprising: \"Das ist ja toll!\" or \"Du weißt ja, dass ich müde bin.\" The particles stand after the verb, in the middle of the sentence, and they are unstressed except in contradiction. A pitfall is putting them at the beginning."
+ },
+ "de-b1-n-declension": {
+  "t": "n-Deklination (der Student, den Studenten)",
+  "x": "A group of masculine nouns add -n or -en in every case except the nominative singular. These include nouns for people and animals such as der Student, der Junge, der Kollege, der Mensch, der Löwe, der Name. \"Der Student kommt.\" \"Ich kenne den Studenten.\" \"Ich helfe dem Studenten.\" The plural also ends in -n or -en. Most masculine nouns are not of this type, so you must learn the list. A pitfall is leaving the noun unchanged after den and dem, as in \"den Student\"."
+ },
+ "de-b1-konjunktiv1-reported-speech": {
+  "t": "Konjunktiv I for reported speech (er sagt, er habe ...)",
+  "x": "Konjunktiv I is used in formal writing and in news reports to show that you are quoting what somebody else said. It is formed from the infinitive stem plus -e, -est, -e, -en, -et, -en, and sein is irregular: er sei. \"Der Minister sagt, er habe keine Zeit.\" \"Sie sagt, sie komme morgen.\" If the form equals the indicative, as with wir haben, use Konjunktiv II or würde instead. In everyday speech the indicative is normal. A pitfall is using Konjunktiv I in the first person plural."
+ },
+ "de-b1-je-desto-comparison": {
+  "t": "je ... desto (je mehr, desto besser)",
+  "x": "Je ... desto compares two changes that depend on each other: \"Je mehr ich lerne, desto besser verstehe ich.\" Both parts contain a comparative. The je clause is a subordinate clause with the verb at the end. After desto, the main clause has its verb in second position, directly after desto plus comparative, then the subject: \"desto besser verstehe ich\". You may also use je ... umso. A pitfall is putting the verb at the end of the second clause or using a positive adjective instead of a comparative."
+ },
+ "de-b1-so-wie-genauso-wie-als": {
+  "t": "Equal and unequal comparison (so ... wie, genauso ... wie, ... als)",
+  "x": "To say that two things are equal, use so plus the basic adjective plus wie: \"Er ist so groß wie sein Vater.\" Genauso ... wie stresses the equality. For inequality, use the comparative plus als: \"Sie ist älter als ich.\" Do not use wie after a comparative. Negated equality uses nicht so ... wie: \"Das Auto ist nicht so teuer wie das Haus.\" The adjective does not take an ending after so or before als in a predicate. A pitfall is writing \"größer wie\" or \"so groß als\"."
+ },
+ "de-b1-indefinite-pronouns-einige-manche-jeder": {
+  "t": "Indefinite words (einige, manche, jeder)",
+  "x": "Jeder means \"every\" or \"each\" and takes a singular noun: \"Jeder Schüler hat ein Buch.\" It declines like the definite article: jeder, jede, jedes, jeden. Einige means \"some, a few\" and manche means \"some, certain\" in the plural: \"Einige Freunde kommen.\" \"Manche Menschen mögen Kälte.\" Both can also stand alone as pronouns: \"Einige sind schon da.\" Alle is plural and needs a plural verb. A pitfall is using jeder with a plural verb or noun."
+ },
+ "de-b1-zwar-aber-entweder-oder": {
+  "t": "zwar ... aber and entweder ... oder",
+  "x": "Zwar ... aber admits one point and then adds a contrast: \"Das Hotel ist zwar teuer, aber es ist sehr schön.\" Aber stands in position zero before the second clause, so the verb is not displaced. Entweder ... oder presents two exclusive alternatives: \"Entweder bleiben wir hier, oder wir gehen ins Kino.\" With entweder at the front of a clause, the verb follows it as the second element, and oder does not change the order. A pitfall is putting entweder in position zero with the verb pushed to the end."
+ },
+ "de-b1-sowohl-weder-nicht-nur": {
+  "t": "sowohl ... als auch, weder ... noch, nicht nur ... sondern auch",
+  "x": "These pairs link two elements. Sowohl ... als auch means both: \"Er spricht sowohl Deutsch als auch Englisch.\" Weder ... noch means neither and makes the sentence negative without nicht or kein: \"Ich habe weder Zeit noch Lust.\" Nicht nur ... sondern auch means not only but also: \"Sie ist nicht nur klug, sondern auch freundlich.\" The linked parts should have the same grammatical form. A pitfall is adding a second negation, as in \"Ich habe weder keine Zeit noch Lust\"."
+ },
+ "konjunktiv-i-reported-speech": {
+  "t": "Konjunktiv I in reported speech (er habe, sie sei)",
+  "x": "Konjunktiv I reports what someone else said without taking responsibility for it. Take the infinitive stem and add -e, -est, -e, -en, -et, -en: \"er komme\", \"sie habe\". Only sein is irregular: \"er sei\". It is used mostly for the third person in news, reports and formal writing. A typical pitfall is using the indicative \"er ist\" after \"sagte\", which sounds like you confirm the statement yourself. Example: \"Er sagte, er sei krank.\""
+ },
+ "konjunktiv-ii-substitute-reported-speech": {
+  "t": "Konjunktiv II as substitute in reported speech (hätten, würden)",
+  "x": "When the Konjunktiv I form looks exactly like the indicative, reported speech becomes unclear. In that case you switch to Konjunktiv II or to würde plus infinitive. This happens mostly in the plural and with ich, wir, sie: \"sie haben\" turns into \"sie hätten\", and \"sie kommen\" into \"sie würden kommen\". A common pitfall is keeping the plain indicative, which hides the fact that you are reporting. Example: \"Sie sagten, sie hätten keine Zeit.\""
+ },
+ "konjunktiv-ii-past-unreal-conditions": {
+  "t": "Konjunktiv II der Vergangenheit (hätte gelernt, wäre gegangen)",
+  "x": "To talk about something that did not happen in the past, use hätte or wäre plus Partizip II. Verbs that form the Perfekt with sein, such as gehen or kommen, take wäre; most others take hätte. The pattern works in both halves of a conditional: \"Wenn ich gelernt hätte, hätte ich bestanden.\" A typical pitfall is using the simple past or würde in the unreal past, or choosing hätte where the verb needs wäre."
+ },
+ "als-ob-irreal-comparison": {
+  "t": "als ob and als + Konjunktiv II (as if)",
+  "x": "Use als ob or als to compare reality with something imagined or untrue, like \"as if\" in English. After als ob the verb goes to the end in Konjunktiv II: \"Er tut so, als ob er alles wüsste.\" After plain als the verb follows right away: \"als wüsste er alles\". The Konjunktiv II signals that the comparison is not real. A common pitfall is using the indicative or forgetting the subject after als, which breaks the structure."
+ },
+ "passive-substitute-sein-zu": {
+  "t": "sein + zu + Infinitiv as a passive substitute",
+  "x": "The construction sein plus zu plus infinitive replaces a passive with können or müssen. It expresses either possibility or necessity, and the context shows which one: \"Die Aufgabe ist leicht zu lösen\" means it can be solved, \"Die Rechnung ist zu bezahlen\" means it must be paid. Only transitive verbs work this way. A typical pitfall is forgetting zu, or placing it wrongly with separable verbs, which take zu between prefix and stem: \"abzugeben\"."
+ },
+ "passive-substitute-lassen-sich-bar": {
+  "t": "sich lassen + Infinitiv and -bar adjectives",
+  "x": "Two compact ways to say that something can be done: sich lassen plus infinitive, and an adjective ending in -bar. \"Das Fenster lässt sich öffnen\" and \"Das Fenster ist öffenbar\" both say it can be opened, although -bar is rarer with some verbs. The subject of lassen is the thing, and sich stays reflexive in every person form. A typical pitfall is adding a passive participle, such as \"lässt sich geöffnet\", instead of the plain infinitive."
+ },
+ "participial-attributes-present-past": {
+  "t": "Partizipialattribute (der bellende Hund, das gekaufte Buch)",
+  "x": "A participle can stand before a noun like an adjective and takes the normal adjective ending. Partizip I, formed with infinitive plus -d, is active and simultaneous: \"der bellende Hund\". Partizip II is usually passive or finished: \"das gekaufte Buch\". In formal texts the participle can carry extra information before the noun. A typical pitfall is using the wrong ending or choosing Partizip I when the action is already completed."
+ },
+ "gerundive-zu-partizip-attribute": {
+  "t": "Gerundivum: zu + Partizip I before nouns (die zu lösende Aufgabe)",
+  "x": "The gerundive is zu plus infinitive plus -d with an adjective ending, placed before a noun. It has a passive meaning with the sense of can or must: \"die zu lösende Aufgabe\" is a task that has to be or can be solved. It is common in written German, such as official texts. A typical pitfall is leaving out the ending or dropping zu, which changes the meaning completely. Example: \"ein nicht zu verzeihender Fehler\" is an unforgivable mistake."
+ },
+ "nominalization-noun-style": {
+  "t": "Nominalisierung: Nominalstil with Genitiv",
+  "x": "Nominal style turns a verb or a clause into a noun and attaches the logical subject or object as a Genitiv: \"Die Preise steigen\" becomes \"die Erhöhung der Preise\". Nouns often end in -ung, -keit or -heit, or are the capitalised infinitive. This makes texts denser and more formal, as in science and administration. A typical pitfall is choosing the wrong noun gender or forgetting the Genitiv, for example saying \"die Erhöhung die Preise\"."
+ },
+ "verbalization-nominal-to-clause": {
+  "t": "Verbalisierung: noun phrase to subordinate clause",
+  "x": "Verbalisation is the reverse of nominal style: a preposition with a noun becomes a full clause with a conjunction, subject and finite verb. \"Wegen des Regens\" turns into \"weil es regnet\", \"nach seiner Ankunft\" into \"nachdem er angekommen war\", \"bei der Arbeit\" into \"während er arbeitet\". This makes speech clearer and more natural. A typical pitfall is forgetting that the finite verb goes to the end of the new subordinate clause."
+ },
+ "noun-verb-combinations-accusative": {
+  "t": "Nomen-Verb-Verbindungen (eine Entscheidung treffen)",
+  "x": "Many nouns form a fixed unit with one particular verb, and the verb carries little meaning of its own. You cannot swap the verb freely: \"eine Entscheidung treffen\", \"Kritik üben\", \"Rücksicht nehmen\". These units are typical for formal and written German. Learn them as chunks, together with the noun. A typical pitfall is translating word for word and choosing the English verb, such as saying \"eine Entscheidung machen\"."
+ },
+ "funktionsverbgefuege-prepositional": {
+  "t": "Funktionsverbgefüge (zur Verfügung stellen, in Kraft treten)",
+  "x": "A Funktionsverbgefüge combines a preposition, a noun and a verb with little own meaning into one fixed expression. Examples are \"in Kraft treten\", \"zur Verfügung stellen\" and \"in Betracht ziehen\". They often replace a simple verb and sound formal. The preposition and the article are fixed, for instance \"zur\" is zu plus der. A typical pitfall is exchanging the preposition or the verb, which makes the phrase unnatural or wrong."
+ },
+ "indem-modal-clause": {
+  "t": "indem for the means or method (by doing)",
+  "x": "The conjunction indem introduces a subordinate clause that tells how something is done, similar to English \"by\" plus a verb form. The finite verb goes to the end and both clauses have the same subject in most cases: \"Man lernt Wörter, indem man sie wiederholt.\" It answers the question Wie? Do not mix it up with damit, which expresses a purpose. A typical pitfall is translating \"by learning\" with \"durch lernen\" or using an infinitive after indem."
+ },
+ "ohne-dass-anstatt-dass": {
+  "t": "ohne dass, ohne zu and anstatt dass, anstatt zu",
+  "x": "Ohne dass and anstatt dass introduce clauses with a finite verb at the end, while ohne zu and anstatt zu take an infinitive and are used when both clauses share the same subject. \"Er ging, ohne ein Wort zu sagen\" means he did not say a word. \"Sie ging, ohne dass wir es bemerkten\" has a different subject. A typical pitfall is using ohne dass although the subject is identical, or forgetting zu in the infinitive version."
+ },
+ "es-sei-denn-sofern-falls": {
+  "t": "Conditions with es sei denn, sofern and falls",
+  "x": "Falls and sofern introduce a condition and send the finite verb to the end: \"Falls du Hilfe brauchst, ruf an.\" Sofern is more formal and often stresses limits. Es sei denn introduces an exception and is followed by a main clause with the verb in second position: \"Ich komme, es sei denn, ich bin krank.\" That means unless. A typical pitfall is putting the verb at the end after es sei denn, or turning sei into ist."
+ },
+ "je-nachdem-insofern-als": {
+  "t": "je nachdem (ob, wie) and insofern als",
+  "x": "Je nachdem says that the result depends on a circumstance, followed by ob or a question word and a subordinate clause: \"Je nachdem, ob es regnet, bleiben wir zu Hause.\" Insofern als limits a statement and means only to the extent that, with a finite verb at the end: \"Das stimmt nur insofern, als er ehrlich ist.\" The main clause after je nachdem begins with the verb. A pitfall is writing \"je nach\" with a clause, because je nach takes only a noun."
+ },
+ "temporal-solange-sobald-seitdem": {
+  "t": "Time conjunctions solange, sobald, seitdem",
+  "x": "Solange means for as long as something lasts, sobald means at the moment something happens, and seitdem means from a past point until now. All three send the finite verb to the end of the clause: \"Seitdem ich hier wohne, schlafe ich besser.\" If the subordinate clause comes first, the main clause starts with the verb. A typical pitfall is mixing up solange with sobald, which changes the meaning from duration to a single moment."
+ },
+ "wohingegen-waehrend-contrast": {
+  "t": "Contrast with wohingegen and während",
+  "x": "Während and wohingegen join two clauses that stand in contrast, for example two people or two places. Both send the finite verb to the end: \"Mein Bruder liebt Fußball, während ich lieber tanze.\" Während also has a temporal meaning, while wohingegen is purely contrastive and mostly written. The contrast clause is separated with a comma. A typical pitfall is using wohingegen at the beginning of a sentence, where it does not work."
+ },
+ "adverbial-connector-dennoch-trotzdem": {
+  "t": "dennoch and trotzdem as concession connectors",
+  "x": "Dennoch and trotzdem are adverbs that link two main clauses and express that something happens despite an obstacle. They are not conjunctions, so they occupy the first position and the verb follows immediately: \"Es regnete, trotzdem gingen wir spazieren.\" The word order is verb then subject. A typical pitfall is treating them like obwohl and sending the verb to the end, which is wrong. Dennoch is a little more formal than trotzdem."
+ },
+ "adverbial-connector-folglich-somit-demnach": {
+  "t": "folglich, somit and demnach for consequences",
+  "x": "Folglich, somit and demnach are connecting adverbs that state a logical result of the previous sentence, like therefore or consequently. They are common in formal writing and stand in first position, with the verb directly after them: \"Der Zug fiel aus, folglich kamen wir zu spät.\" Demnach can also mean according to this. A typical pitfall is using them as subordinating conjunctions like weil and sending the verb to the end."
+ },
+ "adverbial-connector-andernfalls-zudem-dagegen": {
+  "t": "andernfalls, zudem and dagegen as connectors",
+  "x": "Andernfalls means otherwise and warns about a consequence, zudem adds another point, and dagegen sets up a contrast. All three are adverbs, so the verb comes immediately after them in the second clause: \"Beeil dich, andernfalls verpasst du den Bus.\" They are used mainly in written and formal speech. A typical pitfall is using them like conjunctions with the verb at the end, or mixing up zudem with the contrast meaning of dagegen."
+ },
+ "double-conjunction-nicht-nur-sowohl": {
+  "t": "nicht nur ... sondern auch, sowohl ... als auch",
+  "x": "These double conjunctions connect two parts of equal rank and put both in focus. Nicht nur A, sondern auch B means not only A but also B. Sowohl A als auch B means both A and B. The two parts must have the same grammatical form, such as two nouns or two verbs. If they are subjects, the verb takes the plural: \"Sowohl mein Vater als auch meine Mutter arbeiten.\" A pitfall is replacing sondern with aber."
+ },
+ "double-conjunction-weder-entweder-je-desto": {
+  "t": "weder ... noch, entweder ... oder, je ... desto",
+  "x": "Weder A noch B means neither A nor B, and the verb stays positive because the negation is already inside the pair. Entweder A oder B offers a choice between two options. Je plus comparative sends the verb to the end, and desto plus comparative starts the main clause with the verb: \"Je früher du anfängst, desto schneller bist du fertig.\" A typical pitfall is adding nicht or kein to a weder clause."
+ },
+ "modal-particles-eben-halt-ja-doch": {
+  "t": "Modalpartikeln eben, halt, ja, doch",
+  "x": "Modal particles colour a sentence with attitude and have no direct translation. Eben and halt mean that something is simply how it is and cannot be changed: \"Das ist eben so.\" Ja reminds the listener of something already known, and doch expresses mild surprise, contrast or a reminder: \"Du weißt doch, dass ich Geburtstag habe.\" They stand in the middle of the sentence and are not stressed. A pitfall is translating them literally or using them in formal writing."
+ },
+ "modal-particles-wohl-schon-mal": {
+  "t": "Modalpartikeln wohl, schon, mal",
+  "x": "Wohl expresses a guess and means probably: \"Er ist wohl noch im Büro.\" Schon often reassures the listener or gives mild agreement, as in \"Das wird schon klappen\" meaning it will work out. Mal softens requests and commands, because it reduces them to something small: \"Komm mal her.\" These particles sit in the middle of the sentence and are usually unstressed. A typical pitfall is mistaking wohl for the adverb well, since gut is the word for that."
+ },
+ "subjective-modal-verbs-present": {
+  "t": "Subjektiver Gebrauch: soll, dürfte, muss",
+  "x": "Modal verbs can express how sure the speaker is instead of obligation. Muss means a strong assumption, dürfte means probably, and soll means that others say it so, without proof: \"Der Minister soll zurücktreten\" means it is reported. The infinitive stays in the present infinitive, with a present time reference. The meaning differs from the objective use, so context matters. A typical pitfall is translating soll as should instead of is said to."
+ },
+ "subjective-modal-verbs-past": {
+  "t": "Subjektive Modalverben in the past (muss ... gewesen sein)",
+  "x": "To make a guess or a report about the past, use the modal verb in the present plus Partizip II plus haben or sein as a perfect infinitive. \"Sie muss den Zug verpasst haben\" means she must have missed the train. \"Er soll Profisportler gewesen sein\" means he is said to have been one. Choose haben or sein according to the main verb, as in the Perfekt. A typical pitfall is using the modal in the past tense, such as musste, which changes the meaning."
+ },
+ "futur-ii-perfect-future": {
+  "t": "Futur II (werden + Partizip II + haben oder sein)",
+  "x": "Futur II describes an action that will be completed at a future point, or it expresses a guess about the past. Form it with werden plus Partizip II plus haben or sein: \"Bis morgen wird sie die Arbeit beendet haben.\" The auxiliary at the end depends on the verb, as in the Perfekt. In everyday speech people often use the Perfekt with an adverb instead. A pitfall is forgetting the final haben or sein, leaving a sentence that sounds unfinished."
+ },
+ "plusquamperfekt-in-subordinate-clauses": {
+  "t": "Plusquamperfekt in subordinate clauses (nachdem, weil, dass)",
+  "x": "The Plusquamperfekt shows that an action happened before another past action. Form it with hatte or war plus Partizip II. In a subordinate clause the auxiliary stands at the very end: \"Nachdem er gegessen hatte, ging er schlafen.\" After nachdem the earlier action takes the Plusquamperfekt and the main clause takes the Präteritum. A typical pitfall is using the Präsens or Perfekt auxiliary in the subordinate clause, which breaks the time sequence."
+ },
+ "relative-clause-was-wo": {
+  "t": "Relative clauses with was and wo",
+  "x": "Use was as a relative pronoun after alles, etwas, nichts, vieles, das Beste and after a whole clause: \"Das ist alles, was ich weiß.\" Use wo for places and sometimes for times, in place of in dem or an dem: \"Das Dorf, wo ich aufgewachsen bin.\" Never use das after alles or nichts, and never use was for a person. A typical pitfall is saying \"alles, das\" or choosing wo for something that is not a place."
+ },
+ "relative-clause-wer-generic": {
+  "t": "Relative clauses with wer, wem, wen (generic)",
+  "x": "Wer, wem and wen start a clause that refers to any person in general, like whoever. The case depends on the verb of this first clause: \"Wer nicht kommt, verpasst die Party.\" The main clause often starts with a demonstrative pronoun in its own case, such as der, dem or den, which repeats the person and shows the role: \"Wem man vertraut, dem erzählt man alles.\" A typical pitfall is using the wrong case, or using welche instead of wer."
+ },
+ "genitive-prepositions-aufgrund-infolge-trotz": {
+  "t": "Genitiv prepositions: aufgrund, infolge, trotz, angesichts",
+  "x": "Aufgrund, infolge, trotz and angesichts are formal prepositions that take the Genitiv. Aufgrund and infolge give a reason, trotz gives a concession, and angesichts refers to a given situation: \"Trotz des Regens gingen wir spazieren.\" Masculine and neuter nouns take the ending -s or -es. In spoken German trotz often takes the Dativ, but in writing the Genitiv is expected. A typical pitfall is forgetting the Genitiv ending on the noun or the article."
+ },
+ "genitive-prepositions-anhand-mithilfe": {
+  "t": "anhand, mithilfe, mittels, anstelle with Genitiv",
+  "x": "These prepositions express means, evidence or substitution and take the Genitiv in formal German. Anhand means by means of evidence, mithilfe and mittels name a tool or method, and anstelle means instead of: \"Anhand der Fingerabdrücke fand man den Täter.\" Anhand and anstelle are often written as two words in older texts, while mithilfe is one word. A typical pitfall is using the Dativ after them or forgetting the Genitiv ending of the noun."
+ },
+ "verbs-with-genitive-object": {
+  "t": "Verbs with Genitiv: gedenken, beschuldigen, sich bedienen",
+  "x": "A small group of formal verbs takes a Genitiv object. Gedenken needs the Genitiv alone: \"Wir gedenken der Opfer.\" Beschuldigen and anklagen have an accusative person and a Genitiv for the accusation: \"Man beschuldigte ihn des Diebstahls.\" Sich bedienen takes the Genitiv for the thing used. These forms appear mostly in legal, formal and literary texts. A typical pitfall is using the Akkusativ for the object instead of the Genitiv."
+ },
+ "adjective-rection-prepositions": {
+  "t": "Adjektive mit festen Präpositionen (stolz auf, abhängig von)",
+  "x": "Many adjectives combine with a fixed preposition, and the preposition decides the case. Stolz takes auf plus Akkusativ, abhängig takes von plus Dativ, and dankbar takes für plus Akkusativ: \"Wir sind stolz auf unseren Sohn.\" You cannot guess the preposition from English, so learn each adjective together with its preposition and case. A typical pitfall is choosing the English preposition, for example saying \"stolz von\" instead of \"stolz auf\"."
+ },
+ "prepositional-adverbs-darauf-worauf": {
+  "t": "Präpositionaladverbien (darauf, worauf) and dass-clauses",
+  "x": "A verb with a fixed preposition uses da plus preposition for things and wo plus preposition for questions. Before a vowel an r is inserted: \"darauf\", \"woran\". Often the pronoun points ahead to a dass-clause or an infinitive clause: \"Ich warte darauf, dass der Regen aufhört.\" For people use the preposition with a normal pronoun instead, such as auf ihn. A typical pitfall is using the wrong preposition inside the compound, or skipping the pointing word before dass."
+ },
+ "vorfeld-nachfeld-satzklammer": {
+  "t": "Vorfeld, Nachfeld and Satzklammer (sentence frame)",
+  "x": "In a main clause the finite verb stays in second position, so only one element stands in the Vorfeld before it. The rest of the verb, such as a participle, an infinitive or a separable prefix, goes to the end and forms a bracket with the first verb: \"Der Zug fährt um acht Uhr ab.\" Clauses and long phrases may stand after the bracket in the Nachfeld. A typical pitfall is putting the subject before the verb after an opening adverb, or placing the participle too early."
+ },
+ "negation-position-nicht-kein": {
+  "t": "Position of negation: nicht and kein",
+  "x": "Use kein to negate a noun with an indefinite article or without an article: \"Ich habe keine Zeit.\" Use nicht to negate a verb, an adjective or a noun with a definite article. In a whole-sentence negation nicht moves toward the end, but stays before a participle, a separable prefix, an infinitive or a prepositional phrase: \"Er kommt heute nicht zur Arbeit.\" To negate a single element, put nicht directly before it. A common pitfall is saying \"nicht Zeit\" instead of \"keine Zeit\"."
+ },
+ "focus-particles-sogar-nur-erst-schon": {
+  "t": "Focus particles sogar, nur, erst, schon, selbst",
+  "x": "Focus particles stand before the word they highlight and tell the listener how to rate it. Sogar and selbst mean even and signal surprise, nur means only and limits, erst means only so far and suggests that more is expected, and schon means already and suggests that it is more than expected. Compare \"Es ist erst acht Uhr\" with \"Es ist schon acht Uhr.\" A typical pitfall is mixing up nur and erst, which changes the speaker's attitude."
+ },
+ "word-formation-ung-keit-heit": {
+  "t": "Wortbildung: -ung, -keit, -heit",
+  "x": "German builds abstract nouns with suffixes. Add -ung to verb stems: \"renovieren\" gives \"die Renovierung\". Add -keit or -heit to adjectives: \"freundlich\" gives \"die Freundlichkeit\", \"gesund\" gives \"die Gesundheit\". Words ending in -lich, -ig, -sam usually take -keit, many others take -heit. All these nouns are feminine, so the article is die. A typical pitfall is choosing the wrong suffix, or forgetting the plural -en of the -ung nouns."
+ },
+ "lassen-perfect-double-infinitive": {
+  "t": "lassen in the Perfekt: hat ... lassen (double infinitive)",
+  "x": "When lassen is used with another infinitive, the Perfekt does not use a normal participle. Instead of gelassen you use the infinitive form lassen, so two infinitives stand at the end: \"Ich habe mir die Haare schneiden lassen.\" In a subordinate clause the auxiliary comes before the double infinitive: \"..., dass er das Auto hat reparieren lassen.\" A pitfall is saying \"habe schneiden gelassen\". The form gelassen is only correct when lassen stands alone."
+ },
+ "consecutive-final-sodass-damit-um-zu": {
+  "t": "so ... dass, damit and um ... zu (result and purpose)",
+  "x": "So plus adjective plus dass expresses a result: \"Er war so müde, dass er sofort einschlief.\" Damit introduces a purpose with a finite verb at the end and is used when the subjects differ. Um plus zu plus infinitive expresses the same purpose when the subject is the same: \"Ich lerne Deutsch, um in Berlin zu studieren.\" A typical pitfall is using damit with an identical subject, or using um without zu, which is incomplete."
+ },
+ "formal-register-letters-and-emails": {
+  "t": "Formal register: letters, emails, polite Konjunktiv II",
+  "x": "Formal writing in German uses Sie, polite openings and closings, and the Konjunktiv II for requests. Begin with \"Sehr geehrte Frau Müller\" or \"Sehr geehrter Herr Schmidt\" and end with \"Mit freundlichen Grüßen\". Soften requests with könnten or wäre: \"Ich wäre Ihnen dankbar, wenn Sie mir die Unterlagen schicken könnten.\" Avoid slang, contractions and the informal du. A typical pitfall is using the indicative in requests, which sounds blunt or demanding."
+ },
+ "als-wenn-ob-falls-distinction": {
+  "t": "Difference between als, wenn, ob and falls",
+  "x": "Als is used for a single event in the past: \"Als ich Kind war, wohnten wir auf dem Land.\" Wenn is used for repeated past events, for the present and future, and for conditions: \"Immer wenn ich in Köln bin, besuche ich den Dom.\" Ob introduces an indirect yes or no question. Falls expresses a condition that might not occur. A typical pitfall is using wenn for a single past event, or ob instead of wenn in a condition."
+ }
+}
