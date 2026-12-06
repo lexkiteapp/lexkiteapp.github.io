@@ -155,7 +155,6 @@
 "Chưa có từ nào sắp quên":"暂无即将遗忘的单词",
 "Chưa có từ nào để nghe.":"还没有可玩的词。",
 "Chưa có từ sắp quên":"暂无即将遗忘的单词",
-"Chưa dịch được cả câu – nghĩa từng từ:":"暂时无法翻译整句。各个单词的意思：",
 "Chưa nêu rõ quan điểm.":"立场未明确表述。",
 "Chưa thấy cấu trúc của bài trong câu.":"本课的结构尚未包含在您的句子中。",
 "Chưa đúng – nghe chậm từng âm rồi thử lại":"不完全是——慢慢听每个声音，然后再试一次",

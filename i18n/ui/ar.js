@@ -157,6 +157,7 @@
 "Chưa có trong từ điển – đã dịch tự động.":"ليس في القاموس بعد – مترجم آليًا.",
 "Chưa có từ nào để chia sẻ":"لا توجد كلمات للمشاركة بعد",
 "Chưa có từ để luyện":"لا توجد كلمات لممارسة بعد",
+"Chưa dịch được cả câu – nghĩa từng từ:":"تعذّرت ترجمة الجملة كاملة. معنى كل كلمة:",
 "Chưa gửi được, vui lòng thử lại hoặc email support@lexkite.com.":"لا يمكن إرسالها. يرجى المحاولة مرة أخرى أو إرسال بريد إلكتروني إلى support@lexkite.com.",
 "Chưa học":"لم تُدرَس",
 "Chưa xem hết video – chuỗi chưa được khôi phục":"لم ينته الفيديو - لم تتم استعادة الخط",

@@ -155,7 +155,6 @@
 "Chưa có từ nào sắp quên":"Henüz solan kelimeler yok",
 "Chưa có từ nào để nghe.":"Henüz oynanacak kelime yok.",
 "Chưa có từ sắp quên":"Henüz unutulmaya yüz tutan kelime yok",
-"Chưa dịch được cả câu – nghĩa từng từ:":"Cümlenin tamamı çevrilemedi. Kelimelerin anlamları:",
 "Chưa nêu rõ quan điểm.":"Pozisyon açıkça belirtilmemiştir.",
 "Chưa thấy cấu trúc của bài trong câu.":"Bu dersin yapısı henüz cümlenizde yok.",
 "Chưa đúng – nghe chậm từng âm rồi thử lại":"Pek değil – her sesi yavaşça dinleyin ve tekrar deneyin",

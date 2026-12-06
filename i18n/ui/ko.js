@@ -157,6 +157,7 @@
 "Chưa có trong từ điển – đã dịch tự động.":"아직 사전에는 없습니다 – 기계 번역입니다.",
 "Chưa có từ nào để chia sẻ":"아직 공유할 단어가 없습니다.",
 "Chưa có từ để luyện":"아직 연습할 단어가 없습니다.",
+"Chưa dịch được cả câu – nghĩa từng từ:":"문장 전체를 번역하지 못했습니다. 단어별 뜻:",
 "Chưa gửi được, vui lòng thử lại hoặc email support@lexkite.com.":"보낼 수 없습니다. 다시 시도하거나 support@lexkite.com으로 이메일을 보내주세요.",
 "Chưa học":"학습 전",
 "Chưa xem hết video – chuỗi chưa được khôi phục":"비디오가 완료되지 않음 - 연속이 복원되지 않음",

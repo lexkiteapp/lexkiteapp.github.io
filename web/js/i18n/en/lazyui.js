@@ -1092,7 +1092,6 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
   'Tài khoản: {name}': 'Account: {name}',
   // ← en/writing.js
   'Lưu từ Lexkite': 'Saved from Lexkite',
-  'Chưa dịch được cả câu – nghĩa từng từ:': 'Couldn’t translate the whole sentence. Word meanings:',
   'Nghĩa từng từ (tạm):': 'Word by word (rough):',
   'Không dịch được – thử lại sau.': 'Couldn’t translate – please try again later.',
   'Học bài này →': 'Study this lesson →',

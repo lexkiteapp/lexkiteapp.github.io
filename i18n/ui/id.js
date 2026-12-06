@@ -157,6 +157,7 @@
 "Chưa có trong từ điển – đã dịch tự động.":"Belum ada dalam kamus – diterjemahkan mesin.",
 "Chưa có từ nào để chia sẻ":"Belum ada kata-kata untuk dibagikan",
 "Chưa có từ để luyện":"Belum ada kata-kata untuk dipraktikkan",
+"Chưa dịch được cả câu – nghĩa từng từ:":"Kalimat lengkap belum bisa diterjemahkan. Arti tiap kata:",
 "Chưa gửi được, vui lòng thử lại hoặc email support@lexkite.com.":"Tidak dapat mengirim. Silakan coba lagi atau kirim email ke support@lexkite.com.",
 "Chưa học":"Belum dipelajari",
 "Chưa xem hết video – chuỗi chưa được khôi phục":"Video belum selesai – coretan tidak dipulihkan",

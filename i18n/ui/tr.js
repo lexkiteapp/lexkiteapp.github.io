@@ -157,6 +157,7 @@
 "Chưa có trong từ điển – đã dịch tự động.":"Henüz sözlükte yok; makine çevirisi.",
 "Chưa có từ nào để chia sẻ":"Henüz paylaşılacak kelime yok",
 "Chưa có từ để luyện":"Henüz pratik yapacak kelime yok",
+"Chưa dịch được cả câu – nghĩa từng từ:":"Cümlenin tamamı çevrilemedi. Kelimelerin anlamları:",
 "Chưa gửi được, vui lòng thử lại hoặc email support@lexkite.com.":"Gönderilemedi. Lütfen tekrar deneyin veya support@lexkite.com adresine e-posta gönderin.",
 "Chưa học":"Başlanmadı",
 "Chưa xem hết video – chuỗi chưa được khôi phục":"Video bitmedi – seri geri yüklenmedi",

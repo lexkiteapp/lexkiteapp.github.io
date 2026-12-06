@@ -155,7 +155,6 @@
 "Chưa có từ nào sắp quên":"Belum ada kata-kata yang memudar",
 "Chưa có từ nào để nghe.":"Belum ada kata untuk dimainkan.",
 "Chưa có từ sắp quên":"Belum ada kata yang mulai terlupa",
-"Chưa dịch được cả câu – nghĩa từng từ:":"Kalimat lengkap belum bisa diterjemahkan. Arti tiap kata:",
 "Chưa nêu rõ quan điểm.":"Posisinya tidak disebutkan dengan jelas.",
 "Chưa thấy cấu trúc của bài trong câu.":"Struktur pelajaran ini belum ada dalam kalimat Anda.",
 "Chưa đúng – nghe chậm từng âm rồi thử lại":"Kurang tepat – dengarkan perlahan setiap suara dan coba lagi",

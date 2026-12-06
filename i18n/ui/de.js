@@ -157,6 +157,7 @@
 "Chưa có trong từ điển – đã dịch tự động.":"Noch nicht im Wörterbuch – maschinell übersetzt.",
 "Chưa có từ nào để chia sẻ":"Noch keine Worte zum Teilen",
 "Chưa có từ để luyện":"Noch keine Wörter zum Üben",
+"Chưa dịch được cả câu – nghĩa từng từ:":"Der ganze Satz konnte nicht übersetzt werden. Bedeutung der einzelnen Wörter:",
 "Chưa gửi được, vui lòng thử lại hoặc email support@lexkite.com.":"Konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder senden Sie eine E-Mail an support@lexkite.com.",
 "Chưa học":"Nicht begonnen",
 "Chưa xem hết video – chuỗi chưa được khôi phục":"Video nicht fertig – Serie nicht wiederhergestellt",

@@ -157,6 +157,7 @@
 "Chưa có trong từ điển – đã dịch tự động.":"Aún no está en el diccionario, traducido automáticamente.",
 "Chưa có từ nào để chia sẻ":"Aún no hay palabras para compartir",
 "Chưa có từ để luyện":"Aún no hay palabras para practicar.",
+"Chưa dịch được cả câu – nghĩa từng từ:":"No se pudo traducir la frase completa. Significado de cada palabra:",
 "Chưa gửi được, vui lòng thử lại hoặc email support@lexkite.com.":"No se pudo enviar. Inténtalo de nuevo o envía un correo electrónico a support@lexkite.com.",
 "Chưa học":"Sin empezar",
 "Chưa xem hết video – chuỗi chưa được khôi phục":"Vídeo no terminado – racha no restaurada",

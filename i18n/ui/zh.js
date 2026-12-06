@@ -157,6 +157,7 @@
 "Chưa có trong từ điển – đã dịch tự động.":"字典里还没有——机器翻译的。",
 "Chưa có từ nào để chia sẻ":"还没有可以分享的话",
 "Chưa có từ để luyện":"还没有可以练习的单词",
+"Chưa dịch được cả câu – nghĩa từng từ:":"暂时无法翻译整句。各个单词的意思：",
 "Chưa gửi được, vui lòng thử lại hoặc email support@lexkite.com.":"无法发送。请重试或发送电子邮件至support@lexkite.com。",
 "Chưa học":"未学习",
 "Chưa xem hết video – chuỗi chưa được khôi phục":"视频未完成 – 条纹未恢复",

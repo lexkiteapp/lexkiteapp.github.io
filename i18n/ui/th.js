@@ -157,6 +157,7 @@
 "Chưa có trong từ điển – đã dịch tự động.":"ยังไม่มีในพจนานุกรม – แปลด้วยเครื่อง",
 "Chưa có từ nào để chia sẻ":"ยังไม่มีคำพูดที่จะแบ่งปัน",
 "Chưa có từ để luyện":"ยังไม่มีคำศัพท์ให้ฝึกเลย",
+"Chưa dịch được cả câu – nghĩa từng từ:":"ยังแปลทั้งประโยคไม่ได้ ความหมายของแต่ละคำ:",
 "Chưa gửi được, vui lòng thử lại hoặc email support@lexkite.com.":"ไม่สามารถส่งได้ โปรดลองอีกครั้งหรือส่งอีเมลไปที่ support@lexkite.com",
 "Chưa học":"ยังไม่ได้เรียน",
 "Chưa xem hết video – chuỗi chưa được khôi phục":"วิดีโอไม่เสร็จ – สตรีคไม่คืนค่า",

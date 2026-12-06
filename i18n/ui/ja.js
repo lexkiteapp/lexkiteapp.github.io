@@ -157,6 +157,7 @@
 "Chưa có trong từ điển – đã dịch tự động.":"まだ辞書に載っていないので機械翻訳したものです。",
 "Chưa có từ nào để chia sẻ":"共有する言葉はまだありません",
 "Chưa có từ để luyện":"まだ練習する単語がありません",
+"Chưa dịch được cả câu – nghĩa từng từ:":"文全体を翻訳できませんでした。各単語の意味：",
 "Chưa gửi được, vui lòng thử lại hoặc email support@lexkite.com.":"送信できませんでした。もう一度試すか、support@lexkite.com に電子メールを送信してください。",
 "Chưa học":"未学習",
 "Chưa xem hết video – chuỗi chưa được khôi phục":"ビデオは完了していません – ストリークは復元されていません",

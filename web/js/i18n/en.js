@@ -310,6 +310,7 @@
 'Lưu cụm': 'Save phrase',
 'Đang tra “{text}”…': 'Looking up “{text}”…',
 'Đang dịch “{text}”…': 'Translating “{text}”…',
+'Chưa dịch được cả câu – nghĩa từng từ:': 'Couldn’t translate the whole sentence. Word meanings:',
 'Bản dịch': 'Translation',
 'Cấu trúc trong đoạn': 'Structures in this text',
 'Giải thích sâu': 'Explain in depth',

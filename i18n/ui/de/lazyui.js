@@ -155,7 +155,6 @@
 "Chưa có từ nào sắp quên":"Noch sind keine Worte verblasst",
 "Chưa có từ nào để nghe.":"Noch keine Wörter zum Spielen.",
 "Chưa có từ sắp quên":"Noch keine Wörter kurz vorm Vergessen",
-"Chưa dịch được cả câu – nghĩa từng từ:":"Der ganze Satz konnte nicht übersetzt werden. Bedeutung der einzelnen Wörter:",
 "Chưa nêu rõ quan điểm.":"Position nicht klar angegeben.",
 "Chưa thấy cấu trúc của bài trong câu.":"Der Aufbau dieser Lektion ist noch nicht in Ihrem Satz enthalten.",
 "Chưa đúng – nghe chậm từng âm rồi thử lại":"Nicht ganz – hören Sie sich jeden Ton langsam an und versuchen Sie es erneut",
