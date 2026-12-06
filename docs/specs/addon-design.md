@@ -33,7 +33,7 @@ Sinh bằng `scripts/stitch/batch.mjs`, một màn mỗi prompt, bản sáng (Br
 
 | Ref | Id màn (sáng) | Project | Thiết bị | Brief | Ghi chú dựng |
 |---|---|---|---|---|---|
-| `sentence-card` | `5f0aaede89b24136adfe3509df55fff8` | `7268539912208977707` (key1) | DESKTOP | E4 | Chỉ dựng thẻ; bài báo nền là ngữ cảnh. Nút lưu dùng màu CTA của token. |
+| `sentence-card` | `5f0aaede89b24136adfe3509df55fff8` | `7268539912208977707` (key1) | DESKTOP | E4 | Chỉ dựng thẻ; bài báo nền là ngữ cảnh. Nút "Save sentence" dựng bằng nút cam đặc như nút Save của `welcome` (gradient đỏ-cam của Stitch nằm ngoài bảng màu, không dùng). |
 | `sidepanel-page` | `d1262bda46204c71987f6c127cb96be2` | `7268539912208977707` (key1) | MOBILE | E7 | Danh sách từ đã tra + nút ôn dính đáy. Thanh tab dựng theo kiểu liền khối của `sidepanel-review` (một kiểu cho cả bảng); logo = diều thật. |
 | `sidepanel-review` | `0a27b28749b34eeb88a4f68416e6ba2a` | `10804635390057604965` (key2) | MOBILE | E7 | Thẻ lật + 4 nút chấm; khoảng trống trên thẻ thu lại khi dựng; logo = diều thật. |
 | `welcome` | `bab9c6cf7ffe4582a8ce98244ffaeb14` | `10804635390057604965` (key2) | DESKTOP | E9 | Logo thay bằng diều thật (`extension/icons`); thẻ tra neo dưới từ, không che chữ đoạn văn. |
@@ -45,6 +45,8 @@ Việc còn lại sau khi coordinator duyệt ảnh (thuộc brief code E1, mô 
 1. Chép `html` + `png` vào `brand/stitch/v2/addon/<tên>-light.*`, thêm dòng vào `.index.txt` và prompt vào `prompts.txt`.
 2. Bản tối: `node scripts/stitch/dark-from-light.mjs` cho 5 màn, rồi `qc-pick.mjs`; chỉ ghi PASS khi `stitch-refs-qc` xanh.
 3. `stitch-theme-lint` và `stitch-sync-palette --check` xanh.
+
+Coordinator đã duyệt 5 màn thay owner (06/12). Không merge bề mặt nào vào `extension/` trước khi ref của nó có bản tối.
 
 Điểm khác ref được phép khi dựng: chữ thật theo `_locales` (15 ngôn ngữ, dài hơn 40 %), số liệu thật, bỏ mọi phần Stitch tự thêm ngoài mô tả (thanh điều hướng, chân trang, thẻ phụ).
 
