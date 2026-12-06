@@ -12,4 +12,5 @@
 'Trình độ {lang} ước tính: {cefr}': 'Estimated {lang} level: {cefr}',
 'Đúng {a}/{b} câu. Lộ trình {lang} sẽ mở từ cấp {cefr}.': '{a} of {b} correct. Your {lang} path will open at level {cefr}.',
 'Bắt đầu từ cấp {cefr}': 'Start at level {cefr}',
+'Luyện tiếng Hàn': 'Korean practice',
 }); })(typeof self !== 'undefined' ? self : this);
