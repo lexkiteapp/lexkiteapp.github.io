@@ -14,7 +14,7 @@ factChecked: 2026-10-15
 author: Lexkite
 status: ready
 ---
-Biểu đồ đường trông có vẻ là dạng dễ nhất của Task 1: vài đường kẻ, một trục thời gian, nhìn là thấy lên hay xuống. Nhưng chính sự "dễ" đó lại tạo ra bài viết dở – liệt kê từng con số theo từng năm, đọc như một bảng tính được dịch sang tiếng Anh. Người chấm không muốn bạn chép lại biểu đồ; họ muốn thấy bạn **chọn lọc và so sánh**. Bài hướng dẫn **IELTS Writing Task 1 line graph** này tập trung vào đúng kỹ năng đó: nhìn ra xu hướng chính, viết overview sắc gọn, và dùng từ vựng mô tả thay đổi một cách chính xác.
+Biểu đồ đường trông có vẻ là dạng dễ nhất của Task 1: vài đường kẻ, một trục thời gian, nhìn là thấy lên hay xuống. Nhưng chính sự "dễ" đó lại tạo ra bài viết dở – liệt kê từng con số theo từng năm, đọc như một bảng tính được dịch sang tiếng Anh. Người chấm không muốn bạn chép lại biểu đồ; họ muốn thấy bạn **chọn lọc và so sánh**. Bài hướng dẫn **IELTS Writing Task 1 line graph** này tập trung vào đúng kỹ năng đó: nhìn ra xu hướng chính, viết overview sắc gọn, và dùng từ vựng mô tả thay đổi một cách chính xác. Quy tắc so sánh đầy đủ nằm ở bài [so sánh hơn và so sánh nhất](/vi/blog/so-sanh-hon-va-so-sanh-nhat-trong-tieng-anh/).
 
 Nhắc lại khung thời gian: Task 1 yêu cầu ít nhất 150 từ, gợi ý khoảng 20 phút. Hướng dẫn này dành cho Academic; nếu thi General Training, Task 1 của bạn là [một lá thư trang trọng hoặc thân mật](/vi/blog/ielts-general-writing-task-1-viet-thu/). Đây là phần nhỏ hơn trong bài Writing, nên mục tiêu là viết **đủ, rõ, đúng** – không cần dài.
 

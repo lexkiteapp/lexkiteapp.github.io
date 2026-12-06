@@ -23,7 +23,7 @@ diagrams: [
   {id: d2, type: boxes, title: 'Each solution needs a link', parts: [{t: 'Problem', r: 'named clearly'}, {t: 'Solution', r: 'matched to it'}, {t: 'How', r: 'who does what'}, {t: 'Result', r: 'what improves'}]}
 ]
 ---
-An **IELTS problem solution essay** has two jobs, and the question tells you exactly which two. *What problems does this cause, and what solutions can you suggest?* means one body paragraph on problems and one on solutions. *What are the causes and what can be done?* means causes first, then actions. Many candidates lose marks because they answer a slightly different question than the one printed. This guide shows how to read the wording, plan the essay, and write a model with clear links between each problem and each solution.
+An **IELTS problem solution essay** has two jobs, and the question tells you exactly which two. *What problems does this cause, and what solutions can you suggest?* means one body paragraph on problems and one on solutions. *What are the causes and what can be done?* means causes first, then actions. Many candidates lose marks because they answer a slightly different question than the one printed. This guide shows how to read the wording, plan the essay, and write a model with clear links between each problem and each solution. Other Task 2 types have their own guides: the [discussion essay](/en/blog/ielts-discussion-essay/) and the [advantages and disadvantages essay](/en/blog/ielts-advantages-disadvantages-essay/).
 
 (IELTS is a registered mark belonging to its owners; Lexkite has no connection with them. We wrote the question and the essay below ourselves, and no examiner has marked the essay.)
 

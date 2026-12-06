@@ -71,6 +71,7 @@
     $$('[data-w]', body).forEach(ta => { const out = $(`[data-wc="${ta.dataset.w}"]`, body); ta.oninput = () => { out.textContent = t('{n} từ', { n: wc(ta.value) }); }; });
     if (p === 'listening') bindPlayers(P, body);
     $('#camSub').onclick = () => submit(T, p, P, groups, body);
+    progressBind(T, p, body);
   }
   const tabsIntoView = () => { const on = $('.tabs[role=tablist] .on'); if (on && on.scrollIntoView) on.scrollIntoView({ block: 'nearest', inline: 'center' }); };
   // Đồng hồ emoji (🕗…) gần như giống nhau ở cỡ nhỏ → SVG đúng giờ vẽ từ chính chữ "8.15" của đáp án
@@ -90,7 +91,7 @@
       <p class="small"><b>${esc(x.prompt)}</b> <span class="muted">${t('Viết {n} từ trở lên.', { n: x.min_words })}</span></p>
       <textarea class="input" data-w="${k}" style="min-height:160px;line-height:1.6" spellcheck="false" aria-label="Part ${x.n}"></textarea><div class="tiny muted" data-wc="${k}">${t('{n} từ', { n: 0 })}</div><div data-wfb="${k}"></div>`;
     if (p === 'listening') return x.units.map((u, j) => { const g = groupOf(u.options ? { ...x, options: u.options } : x, u.items); groups.push([k, j, g]);
-      return `<div class="toeic-u" data-u="${k}-${j}">${u.title ? `<b>${esc(u.title)}</b>` : ''}<div class="row nowrap" style="margin:.4rem 0"><button class="btn sm" data-play="${k}-${j}">▶ ${t('Nghe')}</button><span class="tiny muted" data-now="${k}-${j}"></span></div>
+      return `<div class="toeic-u" data-u="${k}-${j}">${u.title ? `<b>${esc(u.title)}</b>` : ''}<div class="row nowrap" style="margin:.4rem 0"><button class="btn sm" data-play="${k}-${j}">▶ ${t('Nghe')}</button><span class="tiny muted" data-now="${k}-${j}"></span><progress class="cam-prog" data-prog="${k}-${j}" max="100" value="0" aria-label="${esc(t('Tiến độ nghe'))}"></progress></div>
         ${x.type === 'matching' && (u.options || j === 0) && !(g.options || []).some(o => QE.label(o)) ? `<div class="lq-box">${(u.options || x.options).map(o => `<span>${esc(o)}</span>`).join('')}</div>` : ''}<div class="lq-wrap" data-g="${k}-${j}">${QE.questionsHtml({ groups: [g] })}</div>
         <details data-tr="${k}-${j}" hidden><summary class="small"><b>📜 ${t('Lời thoại (transcript)')}</b></summary>${u.script.filter(l => l.t).map(l => `<div class="small"><b>${esc((u.speakers[l.s] || {}).name || l.s)}:</b> ${esc(l.t)}</div>`).join('')}</details></div>`; }).join('');
     const lead = x.texts ? x.texts.map(y => `<div class="card" style="margin:.4rem 0"><b>${y.code} · ${esc(y.title)}</b>${passage(y.text)}</div>`).join('')
@@ -105,7 +106,7 @@
     P.forEach((x, k) => x.units.forEach((u, j) => {
       const id = `${k}-${j}`, btn = $(`[data-play="${id}"]`, body), now = $(`[data-now="${id}"]`, body);
       if (!can) { btn.disabled = true; now.textContent = t('Trình phát chưa sẵn sàng – hãy tải lại trang.'); return; }
-      let plays = 0; now.textContent = '0/2'; const pl = App.listening.Player(u, { onState: on => { btn.textContent = on ? '⏸ ' + t('Tạm dừng') : '▶ ' + t('Nghe'); }, onEnd: () => { btn.textContent = '↻ ' + t('Nghe lại');  plays++; now.textContent = plays >= 2 ? '✓ ' + t('Đã nghe 2 lần (như thi thật)') : plays + '/2 · ' + t('Nghe lần 2'); } });
+      let plays = 0; const prog = $(`[data-prog="${id}"]`, body), said = () => t('Đã nghe {a}/{b} lần', { a: plays, b: 2 }); now.textContent = said(); const pl = App.listening.Player(u, { onLine: i => { if (prog) prog.value = i < 0 ? (plays ? 100 : 0) : Math.round(100 * (i + 1) / u.script.length); }, onState: on => { btn.textContent = on ? '⏸ ' + t('Tạm dừng') : '▶ ' + t('Nghe'); }, onEnd: () => { btn.textContent = '↻ ' + t('Nghe lại');  plays++; now.textContent = plays >= 2 ? '✓ ' + t('Đã nghe 2 lần (như thi thật)') : said() + ' · ' + t('Nghe lần 2'); } });
       pls.push(pl); btn.onclick = () => { if (pl.playing) return pl.pause(); pls.forEach(o => o !== pl && o.stop()); pl.play(pl.pos > 0 && pl.pos < u.script.length ? undefined : 0); };
     }));
   }
@@ -123,10 +124,54 @@
     P.forEach((x, k) => { if (WR.has(x.type)) writeFb(T, x, k, body); });
     const pct = total ? Math.round(100 * right / total) : 0, b = best(), key = T.id + ':' + p;
     if (b[key] == null || pct > b[key]) b[key] = pct;
+    progressDone(key, pct);
     $('#camRes').innerHTML = `<div class="card"><h3 style="margin-top:0">${t('Kết quả: {a}/{b} câu đúng ({p}%)', { a: right, b: total, p: pct })}</h3><p class="small muted" style="margin:0">${t('Xem lời giải dưới từng câu. Phần viết có nhận xét riêng ngay dưới bài.')}</p></div>`;
     if (window.QT) QT.record('cb', all, p === 'listening' ? null : $('.lq-wrap', body));
     App.reward({ quizzes: 1, [p === 'listening' ? 'listens' : 'readings']: 1, xp: Game.xpFor('set', { right, total }) }); // bài Listening/Reading & Writing → đếm vào thống kê nghe/đọc
   }
+  // ---------- Tiến độ làm đề: lưu cục bộ trước (game.camProg), đồng bộ đa máy qua sync.js (mergeCamProg: từng ô, bản mới thắng) ----------
+  const fieldsOf = body => {
+    const o = {};
+    $$('input[type=radio]', body).forEach(r => { const k = 'r:' + r.name; if (!(k in o)) o[k] = ''; if (r.checked) o[k] = r.value; });
+    $$('input[data-multi]', body).forEach(c => { o['m:' + c.dataset.multi] = $$(`input[data-multi="${c.dataset.multi}"]:checked`, body).map(x => x.value).join(','); });
+    $$('input.gap', body).forEach(i => { o['g:' + i.dataset.qn] = i.value; });
+    $$('select[data-qn]', body).forEach(i => { o['s:' + i.dataset.qn] = i.value; });
+    $$('textarea[data-w]', body).forEach(i => { o['w:' + i.dataset.w] = i.value; });
+    $$('.lq-item[data-item]', body).forEach(i => { o['f:' + i.dataset.item] = i.classList.contains('qe-flagged') ? '1' : ''; });
+    return o;
+  };
+  function applyField(body, k, v) {
+    const kind = k[0], id = k.slice(2);
+    if (kind === 'r') { const rs = $$('input[type=radio]', body).filter(x => x.name === id); rs.forEach(x => { x.checked = x.value === v; }); }
+    else if (kind === 'm') { const vs = v ? v.split(',') : []; $$(`input[data-multi="${id}"]`, body).forEach(c => { c.checked = vs.includes(c.value); }); }
+    else if (kind === 'g' || kind === 's') { const e = $(kind === 'g' ? `input.gap[data-qn="${id}"]` : `select[data-qn="${id}"]`, body); if (e) e.value = v; }
+    else if (kind === 'w') { const e = $(`textarea[data-w="${id}"]`, body); if (e) e.value = v; }
+    else if (kind === 'f') { const it = $$('.lq-item[data-item]', body).find(x => x.dataset.item === id); if (it && it.classList.contains('qe-flagged') !== !!v) { const b = $('.qe-flag', it); if (b) b.click(); } }
+  }
+  async function progressBind(T, p, body) {
+    const key = T.id + ':' + p; let last = fieldsOf(body), timer = 0, dirty = false;
+    try { // khôi phục bản đã lưu (kể cả từ máy khác); không điền đè nếu người dùng đã làm trong lúc chờ
+      const saved = ((await Game.get()).camProg || {})[key] || {};
+      if (!Object.values(last).some(Boolean)) {
+        Object.entries(saved).forEach(([k, e]) => { if (k !== '~' && e && e.v != null) applyField(body, k, e.v); });
+        body.dispatchEvent(new Event('change', { bubbles: true })); $$('textarea[data-w]', body).forEach(ta => ta.dispatchEvent(new Event('input'))); last = fieldsOf(body);
+      }
+    } catch (e) { /* kho cục bộ chưa sẵn sàng → làm bài bình thường */ }
+    const flush = async () => {
+      timer = 0; if (!dirty) return; dirty = false;
+      const now = fieldsOf(body), ch = {}, t = Date.now();
+      for (const k of Object.keys(now)) if (now[k] !== (last[k] || '')) ch[k] = { v: now[k], t };
+      last = now; if (!Object.keys(ch).length) return;
+      try { await Game.mutate(gs => { const P = (gs.camProg = gs.camProg || {}), m = (P[key] = P[key] || {}); for (const [k, e] of Object.entries(ch)) if (!m[k] || m[k].t <= e.t) m[k] = e; }); } catch (e) { /* lưu lỗi không chặn làm bài */ }
+    };
+    const mark = () => { dirty = true; if (!timer) timer = setTimeout(flush, 500); };
+    ['change', 'input', 'click'].forEach(ev => body.addEventListener(ev, mark));
+    addEventListener('pagehide', () => { if (dirty) flush(); });
+  }
+  const progressDone = (key, pct) => Game.mutate(gs => { // nộp bài: mốc "~" bỏ ô cũ ở mọi máy; điểm cao nhất lấy max
+    (gs.camProg = gs.camProg || {})[key] = { '~': { t: Date.now() } };
+    const b = (gs.camBest = gs.camBest || {}); if (b[key] == null || pct > b[key]) b[key] = pct;
+  }).catch(() => {});
   // Kết quả gọn: mỗi Part một mục gập, tiêu đề có số câu đúng; Part còn câu sai/bỏ trống mở sẵn (trang kết quả từng dài ~19.000 px ở 390)
   function foldParts(body) {
     let opened = false;
@@ -165,7 +210,7 @@
   function speaking(T, body) {
     const S = T.speaking || { parts: [] }, R = rub(T.level), qs = [];
     const qRow = (q, models) => { const i = qs.push([q, models[q]]) - 1; return `<div class="lq-item cam-sq" data-sq="${i}"><div class="cam-sq-q"><span>${esc(q)}</span><span class="cam-sq-b"><button class="btn sm" data-hear="${i}" aria-label="${esc(t('Nghe'))}">🔊</button><button class="btn sm primary" data-rec="${i}">🎙️ ${t('Trả lời')}</button></span></div><div data-sfb="${i}" class="small"></div></div>`; };
-    body.innerHTML = S.parts.map(p => `<div class="card"><h3 style="margin-top:0">Part ${p.n} · ${SPKN[p.type] || 'Discussion'}</h3>
+    body.innerHTML = S.parts.map(p => `<div class="card"><h3 style="margin-top:0">Part ${p.n} · ${SPKN[p.type] || 'Discussion'}${p.minutes ? ` · ${t('{n} phút', { n: [].concat(p.minutes).join('–') })}` : ''}</h3>
       ${p.type === 'interview' ? p.phases.map(ph => `${ph.topic ? `<h4 style="margin:.6rem 0 .2rem">${esc(ph.topic)}</h4>` : ''}${[...ph.q, ...(ph.extended ? [ph.extended] : [])].map(q => qRow(q, p.models || {})).join('')}`).join('')
         : `<p class="lq-instr">${esc(p.prompt)}</p>${p.options ? `<div class="grid g3">${p.options.map(o => `<div class="card" style="margin:0;text-align:center"><div style="font-size:2rem" aria-hidden="true">${o.ic}</div><div class="small">${esc(o.label)}</div></div>`).join('')}</div>` : ''}
         ${p.partnerLines ? `<div class="small" style="margin:.6rem 0"><b>${t('Bạn cùng thi nói:')}</b>${p.partnerLines.map(l => `<div class="row" style="gap:.4rem"><button class="btn sm" data-say="${esc(l)}" aria-label="${esc(t('Nghe'))}">🔊</button><i>${esc(l)}</i></div>`).join('')}</div>` : ''}
