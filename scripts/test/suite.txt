@@ -352,6 +352,7 @@ node scripts/test/lesson-card.mjs
 node scripts/test/sentence-punct.mjs
 node scripts/test/toeic-photos.mjs
 node scripts/content-qa/lkf-check.mjs
+node scripts/content-qa/lkf-check.mjs --tl ko
 node scripts/test/lkf.mjs
 node scripts/content-qa/grammar-map-check.mjs
 node scripts/target/drill-pack.mjs --check
@@ -600,4 +601,6 @@ node scripts/test/first-lesson.mjs
 node scripts/test/cf-paid-deny.mjs
 node scripts/test/learn-counters.mjs
 node scripts/test/streak-tz.mjs
+node scripts/content-qa/level-fit.mjs
+node scripts/test/level-fit.mjs
 node scripts/test/cefrj-grammar.mjs

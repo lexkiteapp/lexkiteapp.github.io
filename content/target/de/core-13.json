@@ -1,0 +1,1104 @@
+{
+ "v": 1,
+ "tl": "de",
+ "variant": "de-DE",
+ "status": "pending-review",
+ "source": {
+  "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 de_50k",
+  "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+  "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "still",
+   "pos": "adj",
+   "ipa": "ˈʃtɪl",
+   "gl": {
+    "vi": "yên tĩnh",
+    "en": "quiet",
+    "es": "silencioso",
+    "pt": "silencioso",
+    "fr": "silencieux",
+    "de": "still",
+    "id": "tenang",
+    "th": "เงียบ",
+    "zh": "安静的",
+    "ja": "静かな",
+    "ko": "조용한",
+    "hi": "शांत",
+    "ar": "هادئ",
+    "ru": "тихий",
+    "tr": "sessiz"
+   },
+   "ex": {
+    "de": "Es ist still im Zimmer.",
+    "en": "It is quiet in the room."
+   },
+   "rank": 850,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Mund",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Münder",
+   "ipa": "ˈmʊnt",
+   "gl": {
+    "vi": "miệng",
+    "en": "mouth",
+    "es": "boca",
+    "pt": "boca",
+    "fr": "bouche",
+    "de": "Mund",
+    "id": "mulut",
+    "th": "ปาก",
+    "zh": "嘴巴",
+    "ja": "口",
+    "ko": "입",
+    "hi": "मुंह",
+    "ar": "فم",
+    "ru": "рот",
+    "tr": "ağız"
+   },
+   "ex": {
+    "de": "Er öffnete den Mund.",
+    "en": "He opened his mouth."
+   },
+   "rank": 854,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "geschehen",
+   "pos": "v",
+   "ipa": "ɡəˈʃeːən",
+   "gl": {
+    "vi": "xảy ra",
+    "en": "to happen",
+    "es": "suceder",
+    "pt": "acontecer",
+    "fr": "se passer",
+    "de": "geschehen",
+    "id": "terjadi",
+    "th": "เกิดขึ้น",
+    "zh": "发生",
+    "ja": "起こる",
+    "ko": "일어나다",
+    "hi": "घटना",
+    "ar": "يحدث",
+    "ru": "происходить",
+    "tr": "olmak"
+   },
+   "ex": {
+    "de": "Was ist hier geschehen?",
+    "en": "What happened here?"
+   },
+   "rank": 877,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Boden",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Böden",
+   "ipa": "ˈboːdn̩",
+   "gl": {
+    "vi": "đất, sàn",
+    "en": "ground, floor",
+    "es": "suelo",
+    "pt": "chão",
+    "fr": "sol",
+    "de": "Boden",
+    "id": "lantai, tanah",
+    "th": "พื้น",
+    "zh": "地面",
+    "ja": "床, 地面",
+    "ko": "바닥",
+    "hi": "फ़र्श, जमीन",
+    "ar": "أرضية",
+    "ru": "пол, земля",
+    "tr": "zemin"
+   },
+   "ex": {
+    "de": "Der Ball liegt auf dem Boden.",
+    "en": "The ball is on the floor."
+   },
+   "rank": 846,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "unglaublich",
+   "pos": "adj",
+   "ipa": "ˈʊŋɡlaʊ̯pɪç",
+   "gl": {
+    "vi": "không thể tin được",
+    "en": "incredible, unbelievable",
+    "es": "increíble",
+    "pt": "incrível",
+    "fr": "incroyable",
+    "de": "unglaublich",
+    "id": "luar biasa",
+    "th": "น่าอัศจรรย์",
+    "zh": "难以置信的",
+    "ja": "信じられない",
+    "ko": "믿을 수 없는",
+    "hi": "अविश्वसनीय",
+    "ar": "لا يصدق",
+    "ru": "невероятный",
+    "tr": "inanılmaz"
+   },
+   "ex": {
+    "de": "Das ist unglaublich!",
+    "en": "That is unbelievable!"
+   },
+   "rank": 866,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "laden",
+   "pos": "v",
+   "ipa": "ˈlaːdn̩",
+   "gl": {
+    "vi": "tải, nạp",
+    "en": "to load",
+    "es": "cargar",
+    "pt": "carregar",
+    "fr": "charger",
+    "de": "laden",
+    "id": "memuat",
+    "th": "โหลด",
+    "zh": "装载",
+    "ja": "積む",
+    "ko": "적재하다",
+    "hi": "लोड करना",
+    "ar": "يحمل",
+    "ru": "загружать",
+    "tr": "yüklemek"
+   },
+   "ex": {
+    "de": "Wir laden das Auto.",
+    "en": "We load the car."
+   },
+   "rank": 868,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     4,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "lesen",
+   "pos": "v",
+   "ipa": "ˈleːzn̩",
+   "gl": {
+    "vi": "đọc",
+    "en": "to read",
+    "es": "leer",
+    "pt": "ler",
+    "fr": "lire",
+    "de": "lesen",
+    "id": "membaca",
+    "th": "อ่าน",
+    "zh": "阅读",
+    "ja": "読む",
+    "ko": "읽다",
+    "hi": "पढ़ना",
+    "ar": "يقرأ",
+    "ru": "читать",
+    "tr": "okumak"
+   },
+   "ex": {
+    "de": "Ich möchte ein Buch lesen.",
+    "en": "I would like to read a book."
+   },
+   "rank": 873,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "fliegen",
+   "pos": "v",
+   "ipa": "ˈfliːɡən",
+   "gl": {
+    "vi": "bay",
+    "en": "to fly",
+    "es": "volar",
+    "pt": "voar",
+    "fr": "voler",
+    "de": "fliegen",
+    "id": "terbang",
+    "th": "บิน",
+    "zh": "飞",
+    "ja": "飛ぶ",
+    "ko": "날다",
+    "hi": "उड़ना",
+    "ar": "يطير",
+    "ru": "летать",
+    "tr": "uçmak"
+   },
+   "ex": {
+    "de": "Der Vogel fliegt über den See.",
+    "en": "The bird flies over the lake."
+   },
+   "exForm": "fliegt",
+   "rank": 881,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "Schluss",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Schlüsse",
+   "ipa": "ˈʃlʊs",
+   "gl": {
+    "vi": "kết thúc",
+    "en": "conclusion, end",
+    "es": "conclusión",
+    "pt": "conclusão",
+    "fr": "fin, conclusion",
+    "de": "Schluss",
+    "id": "akhir",
+    "th": "จบ",
+    "zh": "结束",
+    "ja": "結末",
+    "ko": "결말",
+    "hi": "समाप्ति",
+    "ar": "خاتمة",
+    "ru": "конец",
+    "tr": "son"
+   },
+   "ex": {
+    "de": "Am Ende des Films gibt es einen überraschenden Schluss.",
+    "en": "At the end of the movie there is a surprising conclusion."
+   },
+   "rank": 889,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "versprechen",
+   "pos": "v",
+   "ipa": "fɛɐ̯ˈʃpʁeːçən",
+   "gl": {
+    "vi": "hứa",
+    "en": "to promise",
+    "es": "prometer",
+    "pt": "prometer",
+    "fr": "promettre",
+    "de": "versprechen",
+    "id": "menjanjikan",
+    "th": "สัญญา",
+    "zh": "承诺",
+    "ja": "約束する",
+    "ko": "약속하다",
+    "hi": "वादा करना",
+    "ar": "يعد",
+    "ru": "обещать",
+    "tr": "söz vermek"
+   },
+   "ex": {
+    "de": "Ich verspreche, pünktlich zu sein.",
+    "en": "I promise to be on time."
+   },
+   "exForm": "verspreche",
+   "rank": 898,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "acht",
+   "pos": "num",
+   "ipa": "ˈaχt",
+   "gl": {
+    "vi": "tám",
+    "en": "eight",
+    "es": "ocho",
+    "pt": "oito",
+    "fr": "huit",
+    "de": "acht",
+    "id": "delapan",
+    "th": "แปด",
+    "zh": "八",
+    "ja": "八",
+    "ko": "여덟",
+    "hi": "आठ",
+    "ar": "ثمانية",
+    "ru": "восемь",
+    "tr": "sekiz"
+   },
+   "ex": {
+    "de": "Ich habe acht Äpfel.",
+    "en": "I have eight apples."
+   },
+   "rank": 903,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Team",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Teams",
+   "ipa": "tiːm",
+   "gl": {
+    "vi": "đội",
+    "en": "team",
+    "es": "equipo",
+    "pt": "equipe",
+    "fr": "équipe",
+    "de": "Team",
+    "id": "tim",
+    "th": "ทีม",
+    "zh": "团队",
+    "ja": "チーム",
+    "ko": "팀",
+    "hi": "टीम",
+    "ar": "فريق",
+    "ru": "команда",
+    "tr": "takım"
+   },
+   "ex": {
+    "de": "Unser Team gewinnt das Spiel.",
+    "en": "Our team wins the match."
+   },
+   "rank": 883,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "Monat",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Monate",
+   "ipa": "ˈmoːnat",
+   "gl": {
+    "vi": "tháng",
+    "en": "month",
+    "es": "mes",
+    "pt": "mês",
+    "fr": "mois",
+    "de": "Monat",
+    "id": "bulan",
+    "th": "เดือน",
+    "zh": "月",
+    "ja": "月",
+    "ko": "월",
+    "hi": "महीना",
+    "ar": "شهر",
+    "ru": "месяц",
+    "tr": "ay"
+   },
+   "ex": {
+    "de": "Jeden Monat lese ich ein Buch.",
+    "en": "Every month I read a book."
+   },
+   "rank": 901,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "Liebling",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Lieblinge",
+   "ipa": "ˈliːblɪŋ",
+   "gl": {
+    "vi": "yêu thích",
+    "de": "Liebling",
+    "en": "darling, favourite",
+    "es": "favorito, querido",
+    "pt": "querido, favorito",
+    "fr": "chéri, préféré",
+    "id": "kesayangan",
+    "th": "ที่รัก",
+    "zh": "亲爱的人",
+    "ja": "恋人、好きな人",
+    "ko": "연인, 애인",
+    "hi": "प्यारा, प्रिय",
+    "ar": "حبيب",
+    "ru": "любимый",
+    "tr": "sevgili"
+   },
+   "ex": {
+    "de": "Mein Liebling kommt später nach Hause.",
+    "en": "My darling will come home later."
+   },
+   "rank": 913,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "plötzlich",
+   "pos": "adv",
+   "ipa": "ˈplœt͡slɪç",
+   "gl": {
+    "vi": "đột nhiên",
+    "en": "suddenly",
+    "es": "de repente",
+    "pt": "de repente",
+    "fr": "soudain",
+    "de": "plötzlich",
+    "id": "tiba-tiba",
+    "th": "ทันใด",
+    "zh": "突然",
+    "ja": "突然に",
+    "ko": "갑자기",
+    "hi": "अचानक",
+    "ar": "فجأة",
+    "ru": "внезапно",
+    "tr": "aniden"
+   },
+   "ex": {
+    "de": "Plötzlich klingelte das Telefon.",
+    "en": "Suddenly the phone rang."
+   },
+   "rank": 923,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "verkaufen",
+   "pos": "v",
+   "ipa": "fɛɐ̯ˈkaʊ̯fn̩",
+   "gl": {
+    "vi": "bán",
+    "en": "to sell",
+    "es": "vender",
+    "pt": "vender",
+    "fr": "vendre",
+    "de": "verkaufen",
+    "id": "menjual",
+    "th": "ขาย",
+    "zh": "卖",
+    "ja": "売る",
+    "ko": "판매하다",
+    "hi": "बेचना",
+    "ar": "بيع",
+    "ru": "продавать",
+    "tr": "satmak"
+   },
+   "ex": {
+    "de": "Er will sein Auto verkaufen.",
+    "en": "He wants to sell his car."
+   },
+   "rank": 931,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Hotel",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Hotels",
+   "ipa": "hoˈtɛl",
+   "gl": {
+    "vi": "khách sạn",
+    "en": "hotel",
+    "es": "hotel",
+    "pt": "hotel",
+    "fr": "hôtel",
+    "de": "Hotel",
+    "id": "hotel",
+    "th": "โรงแรม",
+    "zh": "酒店",
+    "ja": "ホテル",
+    "ko": "호텔",
+    "hi": "होटल",
+    "ar": "فندق",
+    "ru": "отель",
+    "tr": "otel"
+   },
+   "ex": {
+    "de": "Das Hotel liegt am See.",
+    "en": "The hotel is located by the lake."
+   },
+   "rank": 937,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "sieben",
+   "pos": "num",
+   "ipa": "ˈziːbən",
+   "gl": {
+    "vi": "bảy",
+    "en": "seven",
+    "es": "siete",
+    "pt": "sete",
+    "fr": "sept",
+    "de": "sieben",
+    "id": "tujuh",
+    "th": "เจ็ด",
+    "zh": "七",
+    "ja": "七",
+    "ko": "일곱",
+    "hi": "सात",
+    "ar": "سبعة",
+    "ru": "семь",
+    "tr": "yedi"
+   },
+   "ex": {
+    "de": "Sie hat sieben Bücher gelesen.",
+    "en": "She has read seven books."
+   },
+   "rank": 947,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "tatsächlich",
+   "pos": "adv",
+   "ipa": "ˈtat͡sɛçlɪç",
+   "gl": {
+    "vi": "thực sự",
+    "en": "actually",
+    "es": "de hecho",
+    "pt": "na verdade",
+    "fr": "en fait",
+    "de": "tatsächlich",
+    "id": "sebenarnya",
+    "th": "จริงๆ",
+    "zh": "实际上",
+    "ja": "実際に",
+    "ko": "실제로",
+    "hi": "वास्तव में",
+    "ar": "في الواقع",
+    "ru": "на самом деле",
+    "tr": "aslında"
+   },
+   "ex": {
+    "de": "Das ist tatsächlich nicht wahr.",
+    "en": "That is actually not true."
+   },
+   "rank": 915,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "bitten",
+   "pos": "v",
+   "ipa": "ˈbɪtn̩",
+   "gl": {
+    "vi": "yêu cầu",
+    "en": "to ask, request",
+    "es": "pedir",
+    "pt": "pedir",
+    "fr": "demander",
+    "de": "bitten",
+    "id": "meminta",
+    "th": "ขอ",
+    "zh": "请求",
+    "ja": "頼む",
+    "ko": "부탁하다",
+    "hi": "अनुरोध करना",
+    "ar": "طلب",
+    "ru": "просить",
+    "tr": "istemek"
+   },
+   "ex": {
+    "de": "Kann ich dich um Hilfe bitten?",
+    "en": "May I ask you for help?"
+   },
+   "rank": 917,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "Kampf",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Kämpfe",
+   "ipa": "ˈkampf",
+   "gl": {
+    "vi": "cuộc chiến",
+    "en": "fight, battle",
+    "es": "lucha",
+    "pt": "luta",
+    "fr": "combat",
+    "de": "Kampf",
+    "id": "pertarungan",
+    "th": "การต่อสู้",
+    "zh": "战斗",
+    "ja": "戦い",
+    "ko": "전투",
+    "hi": "युद्ध",
+    "ar": "معركة",
+    "ru": "бой",
+    "tr": "savaş"
+   },
+   "ex": {
+    "de": "Der Kampf dauerte drei Stunden.",
+    "en": "The fight lasted three hours."
+   },
+   "rank": 941,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ],
+    "fixed": "@cf/openai/gpt-oss-120b"
+   }
+  },
+  {
+   "word": "bezahlen",
+   "pos": "v",
+   "ipa": "bəˈtsaːlən",
+   "gl": {
+    "vi": "trả tiền",
+    "en": "to pay",
+    "es": "pagar",
+    "pt": "pagar",
+    "fr": "payer",
+    "de": "bezahlen",
+    "id": "membayar",
+    "th": "จ่าย",
+    "zh": "付钱",
+    "ja": "支払う",
+    "ko": "지불하다",
+    "hi": "भुगतान करना",
+    "ar": "يدفع",
+    "ru": "платить",
+    "tr": "ödemek"
+   },
+   "ex": {
+    "de": "Ich muss die Rechnung bezahlen.",
+    "en": "I have to pay the bill."
+   },
+   "rank": 951,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Bild",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Bilder",
+   "ipa": "bɪlt",
+   "gl": {
+    "vi": "hình ảnh",
+    "en": "picture",
+    "es": "imagen",
+    "pt": "imagem",
+    "fr": "image",
+    "de": "Bild",
+    "id": "gambar",
+    "th": "ภาพ",
+    "zh": "图片",
+    "ja": "画像",
+    "ko": "그림",
+    "hi": "चित्र",
+    "ar": "صورة",
+    "ru": "изображение",
+    "tr": "resim"
+   },
+   "ex": {
+    "de": "Das Bild hängt an der Wand.",
+    "en": "The picture hangs on the wall."
+   },
+   "rank": 957,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Leiche",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Leichen",
+   "ipa": "ˈlaɪ̯çə",
+   "gl": {
+    "vi": "xác chết",
+    "en": "corpse",
+    "es": "cadáver",
+    "pt": "cadáver",
+    "fr": "cadavre",
+    "de": "Leiche",
+    "id": "mayat",
+    "th": "ศพ",
+    "zh": "尸体",
+    "ja": "死体",
+    "ko": "시체",
+    "hi": "शव",
+    "ar": "جثة",
+    "ru": "труп",
+    "tr": "ceset"
+   },
+   "ex": {
+    "de": "Die Polizei fand die Leiche im Wald.",
+    "en": "The police found the corpse in the forest."
+   },
+   "rank": 966,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Agent",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Agenten",
+   "ipa": "aˈɡeːnt",
+   "gl": {
+    "vi": "đặc vụ",
+    "en": "agent",
+    "es": "agente",
+    "pt": "agente",
+    "fr": "agent",
+    "de": "Agent",
+    "id": "agen",
+    "th": "ตัวแทน",
+    "zh": "代理人",
+    "ja": "エージェント",
+    "ko": "대리인",
+    "hi": "एजेंट",
+    "ar": "وكيل",
+    "ru": "агент",
+    "tr": "ajan"
+   },
+   "ex": {
+    "de": "Der Agent arbeitet für die Firma.",
+    "en": "The agent works for the company."
+   },
+   "rank": 975,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "Entscheidung",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Entscheidungen",
+   "ipa": "ɛntˈʃaɪ̯dʊŋ",
+   "gl": {
+    "vi": "quyết định",
+    "en": "decision",
+    "es": "decisión",
+    "pt": "decisão",
+    "fr": "décision",
+    "de": "Entscheidung",
+    "id": "keputusan",
+    "th": "การตัดสินใจ",
+    "zh": "决定",
+    "ja": "決定",
+    "ko": "결정",
+    "hi": "निर्णय",
+    "ar": "قرار",
+    "ru": "решение",
+    "tr": "karar"
+   },
+   "ex": {
+    "de": "Wir müssen eine Entscheidung treffen.",
+    "en": "We have to make a decision."
+   },
+   "rank": 977,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "regeln",
+   "pos": "v",
+   "ipa": "ˈʁeːɡlən",
+   "gl": {
+    "vi": "điều chỉnh",
+    "en": "to settle, to regulate",
+    "es": "regular",
+    "pt": "regular",
+    "fr": "régler",
+    "de": "regeln",
+    "id": "mengatur",
+    "th": "แก้ไข",
+    "zh": "解决",
+    "ja": "解決する",
+    "ko": "해결하다",
+    "hi": "सुलझाना",
+    "ar": "ينظم",
+    "ru": "урегулировать",
+    "tr": "düzenlemek"
+   },
+   "ex": {
+    "de": "Wir müssen das Problem schnell regeln.",
+    "en": "We have to settle the problem quickly."
+   },
+   "rank": 979,
+   "qa": {
+    "gen": "@cf/openai/gpt-oss-120b",
+    "judges": [
+     "gemini-3.8-flash",
+     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+    ],
+    "bt": "gemini-3.8-flash",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  }
+ ]
+}

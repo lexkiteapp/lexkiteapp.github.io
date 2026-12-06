@@ -33,6 +33,21 @@ expect('bản thật xanh', run(LKF, MAP), true);
 { const l = clone(LKF); l.objectives = l.objectives.filter(o => !(o.skill === 'M' && o.level === 'C2' && o.id !== 'M.C2.01')); const m = clone(MAP);
   expect('ô kỹ năng×cấp < 15', run(l, m), false, /lkf M×C2: 1 mục tiêu < 15/); }
 { const l = clone(LKF); l.objectives = l.objectives.filter(o => !(o.skill === 'R' && o.level === 'A1' && o.audience === 'work')); expect('thiếu đối tượng', run(l, MAP), false, /R×A1: thiếu đối tượng work/); }
+// Nhóm theo tl (--tl ko, docs/GAP-JA-KO.md §8 lô 2): cùng luật lo + lớp can-do 15 ngôn ngữ dùng lại cando.json
+const KO = JSON.parse(fs.readFileSync('content/target/ko/lo-map.json', 'utf8')), KCD = JSON.parse(fs.readFileSync('content/target/ko/cando.json', 'utf8'));
+const runTl = (map, cando = KCD) => {
+  const b = path.join(dir, 'ko-map.json'), c = path.join(dir, 'ko-cando.json');
+  fs.writeFileSync(b, JSON.stringify(map)); fs.writeFileSync(c, JSON.stringify(cando));
+  return spawnSync('node', ['scripts/content-qa/lkf-check.mjs', '--tl', 'ko', '--map', b, '--cando', c, '--report', path.join(dir, 'rk.json')], { encoding: 'utf8' });
+};
+expect('ko: bản thật xanh', runTl(KO), true);
+{ const m = clone(KO); m.items.grammar['copula-ida'] = 'S.A1.99'; expect('ko: lo không tồn tại', runTl(m), false, /lo grammar\/copula-ida: .*không có trong lkf\.json/); }
+{ const m = clone(KO); m.items.grammar['copula-ida'] = 'W.C1.06'; expect('ko: lệch cấp > 1 bậc', runTl(m), false, /lệch cấp nội dung A1/); }
+{ const m = clone(KO); m.items.grammar['khong-co-diem-nay'] = 'S.A1.01'; expect('ko: khoá thừa', runTl(m), false, /không còn trong dữ liệu/); }
+{ const m = clone(KO); for (const k of Object.keys(m.items.grammar).slice(0, 12)) delete m.items.grammar[k]; expect('ko: độ phủ < 95 %', runTl(m), false, /grammar: độ phủ lo .* < 95 %/); }
+{ const c = clone(KCD); delete c.th['copula-ida']; expect('ko: can-do thiếu 1 ngôn ngữ', runTl(KO, c), false, /cando ko\/copula-ida: cando\.json thiếu th/); }
+{ const c = clone(KCD); for (const l of Object.keys(c)) for (const k of Object.keys(c[l]).slice(0, 12)) delete c[l][k]; expect('ko: can-do phủ < 95 %', runTl(KO, c), false, /cando: độ phủ lo .* < 95 %/); }
+{ const r = spawnSync('node', ['scripts/content-qa/lkf-check.mjs', '--tl', 'xx'], { encoding: 'utf8' }); expect('tl không tồn tại', r, false, /không có content\/target\/xx/); }
 fs.rmSync(dir, { recursive: true, force: true });
 if (bad) { console.log(`✗ lkf test: ${bad} ca sai`); process.exit(1); }
-console.log('✓ lkf test: cổng bắt đủ 11 kiểu hỏng');
+console.log('✓ lkf test: cổng bắt đủ 18 kiểu hỏng (11 en + 7 theo tl ko)');
