@@ -130,13 +130,14 @@ for (const l of LANGS) {
     if (idx) twins.w[l][k] = slug.get(e);
   });
   writeShards(l);
-  // Mục lục A–Z (chỉ liệt kê, mọi trang trong ngôn ngữ đều được liên kết → không mồ côi)
+  // Mục lục A–Z (mọi trang trong ngôn ngữ đều được liên kết → không mồ côi). Trang noindex: rel=nofollow – đo 6/12: 51 % (en 4.222/8.234) / 54 % (vi)
+  // link của mục lục trỏ trang noindex, 66 % URL sitemap Google chưa biết (URL Inspection 3/12) → lượt bò dồn vào trang index được (seo-pages.mjs §9)
   const by = {}; for (const e of [...list].sort((a, b) => a.word.localeCompare(b.word, 'en'))) (by[e.word[0].toUpperCase()] ||= []).push(e);
   const hp = `/${l}/words/`, n = list.length, title = fill(t.hubW, { n }), desc = clip(fill(t.hubWd, { n }));
   const alts = withDefault(LANGS.map(x => [x, `/${x}/words/`]), '/en/words/');
   const body = `<article class="page"><header class="hero"><h1>${esc(title)}</h1><p>${esc(desc)}</p></header>
 <nav class="letters" aria-label="A–Z">${Object.keys(by).map(c => `<a href="#l-${c}">${c}</a>`).join('')}</nav>
-${Object.entries(by).map(([c, es]) => `<section aria-labelledby="l-${c}"><h2 id="l-${c}">${c}</h2><ul class="az">${es.map(e => `<li><a href="${wPath(l, e)}" lang="en" dir="ltr">${esc(e.word)}</a> <small>${esc(clip(l === 'en' ? e.def : l === 'vi' ? e.vi : gloss(l, e)[0], 40))}</small></li>`).join('')}</ul></section>`).join('\n')}
+${Object.entries(by).map(([c, es]) => `<section aria-labelledby="l-${c}"><h2 id="l-${c}">${c}</h2><ul class="az">${es.map(e => `<li><a href="${wPath(l, e)}"${idxW[l].has(e) ? '' : ' rel="nofollow"'} lang="en" dir="ltr">${esc(e.word)}</a> <small>${esc(clip(l === 'en' ? e.def : l === 'vi' ? e.vi : gloss(l, e)[0], 40))}</small></li>`).join('')}</ul></section>`).join('\n')}
 ${cta(t.ctaB, t.ctaWn, appLink(l, 'vocab'), t.open)}${goLine(l, 'hub')}${toolLine(l)}</article>`;
   const jl = { '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: t.words, description: desc, inLanguage: l, url: url(hp) };
   write(hp, page({ lang: l, title: title + ' | Lexkite', desc, p: hp, alts, crumbs: [[t.home, landingHref(l)], [t.words, hp]], body, jsonld: [jl], langHref: x => `/${x}/words/`, section: hp }), { lm: lmW, alts, type: 'words', lang: l, index: true });
@@ -148,7 +149,7 @@ ${cta(t.ctaB, t.ctaWn, appLink(l, 'vocab'), t.open)}${goLine(l, 'hub')}${toolLin
     const title = uniq(usedT, l, fill(u.title, { name: tp.name, n }) + ' | Lexkite', fill(u.title, { name: tp.name, n: n + '+' }) + ' | Lexkite'), desc = uniq(usedD, l, clip(fill(u.desc, { name: tp.name, n })), clip(fill(u.desc, { name: tp.name, n }) + ' ' + tp.intro));
     const others = [...tpl.values()].filter(x => x.id !== id).slice(0, 12);
     const body = `<article class="page wd"><header class="hero"><h1>${esc(tp.name)}</h1><p>${esc(tp.intro)}</p></header>
-<section><h2>${esc(u.list)}</h2><ul class="az">${ws.map(e => `<li><a href="${wPath(l, e)}" lang="en" dir="ltr">${esc(e.word)}</a> <small>${esc(clip(gloss(l, e)[0], 40))}</small></li>`).join('')}</ul></section>
+<section><h2>${esc(u.list)}</h2><ul class="az">${ws.map(e => `<li><a href="${wPath(l, e)}"${idxW[l].has(e) ? '' : ' rel="nofollow"'} lang="en" dir="ltr">${esc(e.word)}</a> <small>${esc(clip(gloss(l, e)[0], 40))}</small></li>`).join('')}</ul></section>
 <section><h2>${esc(u.more)}</h2><p class="chips">${others.map(x => `<a href="${topicPath(l, x.id)}">${esc(x.name)}</a>`).join('')}</p></section>
 ${cta(t.ctaB, t.ctaWn, appLink(l, 'vocab'), t.open)}${goLine(l, 'hub')}${toolLine(l)}</article>`;
     const jl = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: tp.name, description: tp.intro, inLanguage: l, url: url(p), isPartOf: { '@type': 'DefinedTermSet', name: t.words, url: `${SITE}/${l}/words/` }, mainEntity: { '@type': 'ItemList', numberOfItems: n, itemListElement: ws.slice(0, 50).map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: url(wPath(l, e)), name: e.word })) } };

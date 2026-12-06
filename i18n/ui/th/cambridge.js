@@ -7,6 +7,7 @@
 "Nghe lần 2":"ฟังอีกครั้ง",
 "Thêm lý do hoặc ví dụ (because, so, for example…)":"เพิ่มเหตุผลหรือตัวอย่าง (because, so, for example…)",
 "Tiêu chí chấm (0–5 mỗi tiêu chí)":"เกณฑ์การให้คะแนน (เกณฑ์ละ 0–5)",
+"Tiến độ nghe":"ความคืบหน้าการฟัง",
 "Trả lời":"คำตอบ",
 "Từ nối đã dùng: {w}":"คำเชื่อมที่ใช้: {w}",
 "Viết {n} từ trở lên.":"เขียน {n} คำขึ้นไป",
@@ -16,6 +17,7 @@
 "Đang soạn đề cho cấp này.":"กำลังเตรียมข้อสอบสำหรับระดับนี้",
 "Điểm trong ứng dụng là tỉ lệ câu đúng để tự theo dõi, không phải điểm Cambridge English Scale chính thức.":"คะแนนในแอปคือเปอร์เซ็นต์ข้อที่ตอบถูกไว้ติดตามความก้าวหน้าของคุณ ไม่ใช่คะแนน Cambridge English Scale อย่างเป็นทางการ",
 "Đã nghe 2 lần (như thi thật)":"ฟัง 2 รอบแล้ว (เหมือนสอบจริง)",
+"Đã nghe {a}/{b} lần":"ฟังแล้ว {a} จาก {b} ครั้ง",
 "Đề tự biên soạn đúng định dạng Cambridge từ A2 Key đến C2 Proficiency: Đọc & Viết, Nghe, Nói – có lời giải, bài mẫu và tiêu chí chấm.":"ข้อสอบฝึกที่เขียนขึ้นเองตามรูปแบบ Cambridge ตั้งแต่ A2 Key ถึง C2 Proficiency ได้แก่ Reading & Writing, Listening และ Speaking พร้อมเฉลยอธิบาย บทตัวอย่าง และเกณฑ์การให้คะแนน",
 });
 })(typeof self !== 'undefined' ? self : this);
