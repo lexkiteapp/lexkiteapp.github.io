@@ -743,6 +743,7 @@
 
   function showFab(info) {
     ensureHost();
+    { const bx = root.querySelector('.box'); if (bx && !bx.hidden) return; } // bảng tra đang mở: nút 🌐 không chồng lên bảng
     const f = root.querySelector('.fab');
     const rects = info.range ? info.range.getClientRects() : [];
     const last = rects[rects.length - 1] || info.rect;
