@@ -36,7 +36,7 @@ quiz: [
 ---
 Muốn phân biệt hiện tại hoàn thành và quá khứ đơn, hãy hỏi một câu duy nhất: người nói đang nhìn sự việc từ **hiện tại** hay đặt nó vào **một khoảng thời gian đã khép lại**? Quá khứ đơn (*I lost my keys yesterday*) kể một chuyện thuộc về "lúc đó". Hiện tại hoàn thành (*I've lost my keys*) nói về một chuyện đã xảy ra nhưng người nói quan tâm tới hệ quả **bây giờ**: tôi đang không có chìa khóa. Muốn thấy cả 12 thì trên một trang, xem [các thì trong tiếng Anh](/vi/blog/cac-thi-trong-tieng-anh/). Khi nói về tương lai, xem [will và be going to](/vi/blog/thi-tuong-lai-will-va-be-going-to/).
 
-Hai thì này dùng cùng một sự kiện, khác nhau ở góc nhìn. Phần còn lại của bài giải thích góc nhìn đó kỹ hơn, kèm những cặp câu đối chiếu, các lỗi điển hình của người Việt và một bài tự kiểm tra cuối bài. Khi có hai sự việc trong quá khứ xảy ra trước sau, anh/chị cần thêm một thì nữa: xem [thì quá khứ hoàn thành và cách dùng](/vi/blog/thi-qua-khu-hoan-thanh/).
+Hai thì này dùng cùng một sự kiện, khác nhau ở góc nhìn. Phần còn lại của bài giải thích góc nhìn đó kỹ hơn, kèm những cặp câu đối chiếu, các lỗi điển hình của người Việt và một bài tự kiểm tra cuối bài. Khi có hai sự việc trong quá khứ xảy ra trước sau, anh/chị cần thêm một thì nữa: xem [thì quá khứ hoàn thành và cách dùng](/vi/blog/thi-qua-khu-hoan-thanh/). Với hai thì tương lai ít gặp hơn, anh/chị đọc [tương lai hoàn thành và tương lai tiếp diễn](/vi/blog/tuong-lai-hoan-thanh-va-tuong-lai-tiep-dien/) kèm ví dụ phân biệt.
 
 ## Khung thời gian mở và khung thời gian đóng
 
