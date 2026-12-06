@@ -584,7 +584,7 @@ explain: '"please stay seated while the boat is moving" = ngồi yên tại ch�
 { type: 'mcq', instr: g.TQL[30],
 items: [
 { n: 74, q: 'What is the purpose of the message?', options: ['To arrange a repair', 'To confirm a payment', 'To cancel an appointment', 'To reply to an inquiry'], a: 3, cue: "I'm returning your call about the apartment on Willow Street.",
-explain: 'Gregory "returning your call" – gọi lại để trả lời câu hỏi của cô Ferreira về căn hộ còn trống không → trả lời một yêu cầu thông tin (inquiry), D.' },
+explain: 'Gregory "returning your call" – gọi lại để trả lời câu hỏi của cô Ferreira về căn hộ còn trống không → trả lời một yêu cầu thông tin (inquiry), C.' },
 { n: 75, q: 'According to the speaker, what will happen after this week?', options: ['The rent will increase.', 'The apartment will be renovated.', 'The office will move.', 'A new owner will take over.'], a: 0, cue: 'the owner has decided to raise the monthly rent by fifty dollars',
 explain: 'Chủ nhà quyết định tăng tiền thuê thêm 50 đô la/tháng với hợp đồng ký sau tuần này → A. Chủ nhà vẫn là người cũ; không nhắc đến sửa chữa hay chuyển văn phòng.' },
 { n: 76, q: 'What does the speaker recommend?', options: ['Visiting the apartment soon', 'Applying by Friday', 'Signing a longer lease', 'Paying a deposit online'], a: 1, cue: "I'd recommend submitting your application by Friday",
