@@ -72,8 +72,8 @@
     return out;
   }
 
-  // ---------- Trạng thái mở/đóng nhớ trên máy (Core.Store, mặc định đóng, phân cấp nghĩa → ví dụ → phụ) ----------
-  const KEY = 'wcOpen'; let open = [];
+  // ---------- Trạng thái mở/đóng nhớ trên máy (Core.Store, mặc định mở "Mẹo nhớ") ----------
+  const KEY = 'wcOpen'; let open = ['m'];
   // CSS riêng tải cùng module; chờ tối đa 1,5 s để khối hiện ra đã có kiểu (không nháy chữ trần)
   const css = new Promise(res => { if (document.querySelector('link[data-wc-css]')) return res(); const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'css/wordcard.css'; l.dataset.wcCss = 1; l.onload = l.onerror = () => res(); setTimeout(res, 1500); document.head.appendChild(l); });
   const ready = Promise.all([css, (window.Core && Core.Store ? Core.Store.get(KEY, open) : Promise.resolve(open)).then(v => { if (Array.isArray(v)) open = v; }).catch(() => {})]);
