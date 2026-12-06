@@ -14,7 +14,7 @@ factChecked: 2026-10-15
 author: Lexkite
 status: ready
 ---
-Câu hỏi tiếng Anh gần như luôn cần một **trợ động từ đứng trước chủ ngữ**, và từ để hỏi (*what, where, why…*) thì đứng **đầu câu**. Tiếng Việt không làm cả hai điều này, nên cách đặt câu hỏi trong tiếng Anh là chỗ người Việt sai nhiều nhất, kể cả người đã học nhiều năm. Bài này đi qua năm loại câu hỏi, giải thích logic đằng sau, chỉ ra từng lỗi điển hình và cho bạn một sơ đồ để tự kiểm tra trước khi nói.
+Câu hỏi tiếng Anh gần như luôn cần một **trợ động từ đứng trước chủ ngữ**, và từ để hỏi (*what, where, why…*) thì đứng **đầu câu**. Tiếng Việt không làm cả hai điều này, nên cách đặt câu hỏi trong tiếng Anh là chỗ người Việt sai nhiều nhất, kể cả người đã học nhiều năm. Bài này đi qua năm loại câu hỏi, giải thích logic đằng sau, chỉ ra từng lỗi điển hình và cho bạn một sơ đồ để tự kiểm tra trước khi nói. Muốn thấy cả 12 thì trên một trang, xem [các thì trong tiếng Anh](/vi/blog/cac-thi-trong-tieng-anh/).
 
 ## Vì sao người Việt hay sai trật tự câu hỏi
 

@@ -44,7 +44,7 @@ quiz: [
 ]
 publishAt: 2026-12-01T19:59:00+05:30
 ---
-The **passive voice** puts the *receiver* of an action at the start of the sentence: *The window was broken* instead of *Someone broke the window*. It is not a "harder" or "more advanced" version of the active; it is a tool for choosing what your sentence is about. This guide shows how to form the passive in any tense, when it is the better choice, and the mistakes that examiners notice most.
+The **passive voice** puts the *receiver* of an action at the start of the sentence: *The window was broken* instead of *Someone broke the window*. It is not a "harder" or "more advanced" version of the active; it is a tool for choosing what your sentence is about. This guide shows how to form the passive in any tense, when it is the better choice, and the mistakes that examiners notice most. For all twelve tenses on one page, see our [guide to English tenses](/en/blog/english-tenses-overview/).
 
 ## How to form the passive voice
 
