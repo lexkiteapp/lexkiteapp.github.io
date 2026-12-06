@@ -142,7 +142,7 @@ jobs:
         id: emu1
         continue-on-error: true
         timeout-minutes: 28
-        uses: reactivecircus/android-emulator-runner@v2
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
         with:
           api-level: 34
           arch: x86_64
@@ -172,7 +172,7 @@ jobs:
       - name: Emulator + hành trình Android – lần 2 (chỉ khi máy ảo chết ở lần 1)
         if: steps.emudead.outputs.retry == '1'
         timeout-minutes: 28
-        uses: reactivecircus/android-emulator-runner@v2
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
         with:
           api-level: 34
           arch: x86_64

@@ -130,3 +130,7 @@ Mọi workflow dùng chung 5.000 lệnh/giờ. Đo 09:10–11:30 VN (403 "rate l
 - Còn < 1.500 lệnh: `main-red-retry`, `ci-autopilot` bỏ lượt (`yieldToGate`, `scripts/lib/retry5xx.mjs`), nhường cổng.
 - `required-gate` hết hạn mức thì chờ tới reset rồi gọi lại (`GH_RL_BUDGET_MS`), không bỏ cuộc sau 100 s.
 - `main-red-age` (~290 lệnh/lượt) chỉ hỏi workflow có lượt đỏ gần đây trên main hoặc có issue mở; quét đủ mỗi 6 giờ.
+
+## zizmor – cổng bảo mật GitHub Actions (06/12)
+- `.github/workflows/zizmor.yml` chỉ chạy khi đổi `.github/**` (~30 s): zizmor ghim bản + băm (`scripts/ci/zizmor-req.txt`), cấu hình `.github/zizmor.yml` (actions/* ghim thẻ, bên thứ ba ghim SHA commit + `# vX.Y.Z`).
+- Ratchet `scripts/ci/zizmor-ratchet.mjs` theo (luật|tệp) so với `scripts/ci/zizmor.known.json`: phát hiện mới → đỏ; giảm → siết bằng `--update`. Baseline 06/12: 1055 phát hiện cũ, `unpinned-uses` = 0.

@@ -1,0 +1,7 @@
+# zizmor (scripts/ci/zizmor-ratchet.mjs): action của GitHub (actions/*) ghim theo thẻ, bên thứ ba bắt buộc ghim SHA commit.
+rules:
+  unpinned-uses:
+    config:
+      policies:
+        "actions/*": ref-pin
+        "*": hash-pin
