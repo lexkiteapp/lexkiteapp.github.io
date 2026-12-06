@@ -31,7 +31,7 @@
   const full = (n, d) => doneOf(n, d).length === steps(d).length;
   const speak = (x, rate) => { try { UI.tts(x, window.Target && Target.speechLang ? Target.speechLang(TL) || C().acc : C().acc, rate || 0.9); } catch (e) { /* không có giọng */ } };
   let DAYS = []; // kế hoạch: <G>.dyp (planDay của path-lib, sinh vào dy.js) áp lên <G>.dy
-  const startKey = () => 'lk.' + TL + '.start', startAt = () => Math.max(0, Math.min(DAYS.length - 1, parseInt(ls(startKey()), 10) || 0)); // điểm bắt đầu do người học chọn (không đánh dấu xong ngày nào)
+  const startKey = () => 'lk.' + TL + '.start', plLv = () => { try { return ((App.state.settings.placementTl || {})[TL] || {}).level || ''; } catch (e) { return ''; } }, plAt = () => Math.max(0, DAYS.findIndex(d => d[3] === plLv())), startAt = () => Math.max(0, Math.min(DAYS.length - 1, ls(startKey()) !== null && ls(startKey()) !== undefined ? parseInt(ls(startKey()), 10) || 0 : plAt())); // xếp lớp (tlpl.js): chưa chọn điểm bắt đầu → mở từ cấp đã xếp; // điểm bắt đầu do người học chọn (không đánh dấu xong ngày nào)
   const firstOpen = () => { const k = DAYS.findIndex((d, n) => n >= startAt() && !full(n, d)); return k < 0 ? DAYS.length - 1 : k; };
   const goalOf = n => ((X().cdl || {})[lang()] || (X().cdl || {}).en || [])[n] || ''; // "Sau bài này bạn có thể …" (data cando.json của tl)
   const gxOf = id => { const at = l => ((X().gx || {})[l] || {})[id] || ((X().gx2 || {})[l] || {})[id]; return (at(lang()) || at('en') || [id])[0]; };
@@ -141,7 +141,7 @@
   }
   // lần đầu (chưa có tiến độ, chưa chọn): hỏi trình độ → điểm bắt đầu (không đánh dấu xong ngày nào)
   function askHtml(D) {
-    if (ls(startKey()) !== null && ls(startKey()) !== undefined || Object.keys(prog()).length) return '';
+    if (ls(startKey()) !== null && ls(startKey()) !== undefined || Object.keys(prog()).length || plLv()) return '';
     const sg = stages(D);
     return `<section class="tp-card tp-ask" id="tpAsk" aria-labelledby="tpAq"><h3 id="tpAq">${esc(fmt(u('ob'), { L: lname() }))}</h3><div class="tp-ask-b">${[['o1', 0], ['o2', (sg[1] || {}).from], ['o3', (sg[2] || {}).from]].map(([k, at]) => `<button type="button" class="tp-btn" data-start="${at || 0}">${esc(u(k))}</button>`).join('')}</div></section>`;
   }
