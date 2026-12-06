@@ -36,11 +36,11 @@ quiz: [
 ---
 Muốn phân biệt hiện tại hoàn thành và quá khứ đơn, hãy hỏi một câu duy nhất: người nói đang nhìn sự việc từ **hiện tại** hay đặt nó vào **một khoảng thời gian đã khép lại**? Quá khứ đơn (*I lost my keys yesterday*) kể một chuyện thuộc về "lúc đó". Hiện tại hoàn thành (*I've lost my keys*) nói về một chuyện đã xảy ra nhưng người nói quan tâm tới hệ quả **bây giờ**: tôi đang không có chìa khóa. Muốn thấy cả 12 thì trên một trang, xem [các thì trong tiếng Anh](/vi/blog/cac-thi-trong-tieng-anh/). Khi nói về tương lai, xem [will và be going to](/vi/blog/thi-tuong-lai-will-va-be-going-to/).
 
-Hai thì này dùng cùng một sự kiện, khác nhau ở góc nhìn. Phần còn lại của bài giải thích góc nhìn đó kỹ hơn, kèm những cặp câu đối chiếu, các lỗi điển hình của người Việt và một bài tự kiểm tra cuối bài.
+Hai thì này dùng cùng một sự kiện, khác nhau ở góc nhìn. Phần còn lại của bài giải thích góc nhìn đó kỹ hơn, kèm những cặp câu đối chiếu, các lỗi điển hình của người Việt và một bài tự kiểm tra cuối bài. Khi có hai sự việc trong quá khứ xảy ra trước sau, anh/chị cần thêm một thì nữa: xem [thì quá khứ hoàn thành và cách dùng](/vi/blog/thi-qua-khu-hoan-thanh/).
 
 ## Khung thời gian mở và khung thời gian đóng
 
-Hình dung mỗi câu tiếng Anh có một "khung thời gian" vô hình. Người nói chọn khung đó trước, rồi mới chọn thì.
+Hình dung mỗi câu tiếng Anh có một "khung thời gian" vô hình. Người nói chọn khung đó trước, rồi mới chọn thì. Thói quen và trạng thái đã chấm dứt trong quá khứ thì dùng cấu trúc khác, xem [used to, would và be used to](/vi/blog/used-to-would-va-be-used-to/) để phân biệt.
 
 - **Khung đã đóng**: hôm qua, năm 2019, hồi tôi học cấp ba, lúc cuộc họp diễn ra. Khoảng thời gian ấy kết thúc rồi, không còn kéo dài tới hiện tại. Mọi sự việc nằm trong khung này dùng **quá khứ đơn**.
 - **Khung còn mở**: từ trước đến nay, trong đời tôi, tuần này (khi tuần chưa hết), từ năm 2020 đến giờ. Khung chạm vào thời điểm nói. Sự việc nằm trong khung này dùng **hiện tại hoàn thành**.
