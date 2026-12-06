@@ -25,5 +25,5 @@ jobs:
         env:
           LX_IN1: ${{ inputs.dry && '--dry' || '' }}
           GITHUB_TOKEN: ${{ github.token }}
-          # AUTOPILOT_MERGE_TOKEN: nối secret cùng tên vào env SAU KHI chủ tạo secret (accounts.mjs chặn secret chưa có trong sổ)
+          AUTOPILOT_MERGE_TOKEN: ${{ secrets.AUTOPILOT_MERGE_TOKEN }}   # chủ tự tạo; chưa có = rỗng → chỉ gắn nhãn ready-to-merge, không gộp
         run: node scripts/ci/autopilot.mjs $LX_IN1

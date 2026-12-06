@@ -1,7 +1,8 @@
 // Kiểm ci-autopilot (scripts/ci/autopilot.mjs + .github/workflows/ci-autopilot.yml): ngân sách runner, phân loại hạ tầng, quyết định theo PR (KHÔNG bao giờ gộp khi đỏ), nhật ký 24 h,
 // và workflow giữ concurrency + timeout + không workflow_run (fan-out) + không bỏ qua check.
 import fs from 'node:fs';
-import { staleQueued, STALE_QUEUE_H, UNFIXABLE_H, MAX_STALE_PER_TICK, stuckQueued, needsKick, STUCK_QUEUE_MIN, NO_CHECK_MIN, UPDATE_BEHIND, behindOf, budget, isInfraJob, shouldRerun, decide, tally, parseLog, renderIssue, BUSY_MAX, KEEP_FREE, TOTAL, MAX_RERUN_ATTEMPT, isPriority, isRecent, MAX_UPDATES, QUEUE_MAX, UPDATE_GAP_H, updatedRecently } from '../ci/autopilot.mjs';
+import { staleQueued, STALE_QUEUE_H, UNFIXABLE_H, MAX_STALE_PER_TICK, stuckQueued, needsKick, STUCK_QUEUE_MIN, NO_CHECK_MIN, UPDATE_BEHIND, behindOf, budget, isInfraJob, shouldRerun, decide, tally, parseLog, renderIssue, BUSY_MAX, KEEP_FREE, TOTAL, MAX_RERUN_ATTEMPT, isPriority, isRecent, MAX_UPDATES, QUEUE_MAX, UPDATE_GAP_H, updatedRecently, gateHung, mergeTitle } from '../ci/autopilot.mjs';
+import { mayUpdateBranch } from '../ci/guards.mjs';
 let fail = 0; const ok = (c, m) => { if (!c) { fail++; console.error('✗ ' + m); } };
 
 // --- ngân sách: chừa ≥ 16 runner trống, chỉ nạp khi busy < 24
@@ -48,6 +49,17 @@ ok(budget(0, 30) === 6 && budget(0, 31) === 0 && budget(5, 149) === 0 && budget(
 // 15/11 (hàng đợi 332 lượt): PR chỉ 'tụt' main KHÔNG bị gộp main; nhánh update chỉ chạy khi UPDATE_BEHIND bật, uc.fix còn đúng 2 chỗ gọi (conflict + update có cờ)
 ok(UPDATE_BEHIND === false && /UPDATE_BEHIND && d\.act === 'update'/.test(src0()), 'autopilot không gộp main vào PR chỉ tụt (UPDATE_BEHIND tắt, nhánh update có cờ chặn)');
 ok(/budget\(m\.busy, m\.queued\)/.test(src0()) && (src0().match(/updatedRecently\(\[\.\.\.prev, \.\.\.events\], n, now\)/g) || []).length === 2, 'autopilot áp luật hàng chờ + 3 giờ cho cả gỡ xung đột lẫn gộp main');
+{ // 6/12: luật gộp lại main + cổng treo
+  const R = s => [{ name: 'e2e', status: s }], D = 'Main đã đổi tệp cổng (x.mjs): gộp lại main rồi chờ CI';
+  ok(mayUpdateBranch({ mergeable: 'MERGEABLE', gateDesc: D, checkRuns: R('completed') }) === 'drift' && mayUpdateBranch({ mergeable: 'CONFLICTING', checkRuns: [] }) === 'conflict', 'chỉ gộp main khi xung đột hoặc đổi tệp cổng');
+  ok(mayUpdateBranch({ mergeable: 'MERGEABLE', gateDesc: D, checkRuns: R('in_progress') }) === null && mayUpdateBranch({ mergeable: 'MERGEABLE', gateDesc: 'Chờ 2/60', checkRuns: [] }) === null, 'check đang chạy / chỉ tụt → không đẩy');
+  ok(mayUpdateBranch({ mergeable: 'MERGEABLE', gateDesc: D, checkRuns: [{ name: 'required-gate-eval', status: 'in_progress' }] }) === 'drift', 'lượt của chính bộ canh không tính là check nặng');
+  const now = Date.parse('2026-12-06T12:00:00Z'), H = o => ({ draft: false, labels: [], gate: 'PENDING', gateDesc: 'Chờ 1/60', gateAt: '2026-12-06T11:40:00Z', ...o });
+  ok(gateHung(H(), R('completed'), now) && !gateHung(H(), R('queued'), now) && !gateHung(H(), [], now) && gateHung(H({ gateDesc: 'đang merge-recheck' }), R('queued'), now), 'cổng treo: mọi lượt đã xong hoặc mô tả đòi chạy lại');
+  ok(!gateHung(H({ draft: true }), R('completed'), now) && !gateHung(H({ labels: ['hold'] }), R('completed'), now) && !gateHung(H({ labels: ['frozen'] }), R('completed'), now) && !gateHung(H({ gateAt: '2026-12-06T11:55:00Z' }), R('completed'), now), 'draft/hold/frozen/mới 5 phút → không');
+  ok(decide({ draft: false, labels: ['frozen'], mergeable: 'MERGEABLE', gate: 'PENDING', gateDesc: D, behind: 0 }).act === 'skip' && decide({ draft: false, labels: [], mergeable: 'MERGEABLE', gate: 'PENDING', gateDesc: D, behind: 0 }).act === 'drift', 'frozen không bị đẩy; drift được nhận');
+  ok(mergeTitle({ title: 'x [skip ci]', number: 3 }) === 'x (#3)', 'tiêu đề gộp không mang cờ bỏ CI');
+}
 function src0() { return fs.readFileSync(new URL('../ci/autopilot.mjs', import.meta.url), 'utf8'); }
 // --- nhật ký 24 h + issue
 const now = Date.parse('2026-11-12T12:00:00Z'), ev = (k, h) => ({ k, n: 1, t: new Date(now - h * 3600e3).toISOString() });
