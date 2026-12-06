@@ -2,10 +2,11 @@
 // Cổng cấu trúc + chặn xuất bản cho audio CÂU (D11a, docs/plans/beat-duolingo-plan.md §4): đi cùng cổng ASR (scripts/sentence-asr.py) và chuẩn −16 LUFS (norm.mjs)
 // TRƯỚC khi scripts/media/push.mjs đẩy lên kho media. Chỉ chạy trên CI (ffmpeg hàng loạt).
 //   check <todo.json> <thư mục> --res R.json --fail F.json [--suffix -s2]  → mỗi câu: không cắt đầu/đuôi, không im lặng > 400 ms giữa câu; trượt → res "pending: …" + thêm vào fail.json
+//   scan <thư mục> --res R.json                                              → mọi <khóa>.mp3 trong thư mục: kiểm cấu trúc, trượt → xoá (lượt ngôn ngữ đích/Piper: chưa có ASR đa ngữ)
 //   prune <todo.json> <thư mục> --res R.json                                 → câu trong todo chưa "ok"/"s2" → xoá mp3 gốc (không xuất bản); -s2 mồ côi cũng xoá
 import fs from 'node:fs'; import path from 'node:path'; import { execFile } from 'node:child_process';
 import { isMain } from '../lib/is-main.mjs';
-export const GAP_MAX = 0.4, SIL_DB = -45, EDGE_DB = -30, EDGE_S = 0.01; // KHÔNG được nới (scripts/test/audio-clip-gate.mjs giữ)
+export const GAP_MAX = 0.4, SIL_DB = -45, EDGE_DB = -30, EDGE_S = 0.06; // mép 60 ms (≥ 1 khung mp3 24 kHz = 48 ms: cửa sổ 10 ms có thể không ra số đo) // KHÔNG được nới (scripts/test/audio-clip-gate.mjs giữ)
 /** Đọc silencedetect → [{start,end}] (đuôi thiếu silence_end = im lặng tới hết file). */
 export function parseSilence(stderr, dur) {
   const out = []; let s = null;
@@ -17,11 +18,12 @@ export function parseSilence(stderr, dur) {
   return out;
 }
 export const parseMean = stderr => { const m = String(stderr).match(/mean_volume:\s*(-?[\d.]+|-inf)\s*dB/); return m ? (m[1] === '-inf' ? -Infinity : Number(m[1])) : null; };
-/** Kết luận: '' = đạt, ngược lại lý do. head/tail = mean_volume 10 ms đầu/cuối (dB). */
+/** Kết luận: '' = đạt, ngược lại lý do. head/tail = mean_volume EDGE_S đầu/cuối (dB); null = không đo được → trượt. */
 export function clipVerdict({ dur, silences, head, tail }) {
   if (!dur || dur <= 0.05) return 'rỗng/quá ngắn';
-  if (head != null && head > EDGE_DB) return `cắt đầu (10 ms đầu ${head.toFixed(0)} dB)`;
-  if (tail != null && tail > EDGE_DB) return `cắt đuôi (10 ms cuối ${tail.toFixed(0)} dB)`;
+  if (head == null || tail == null) return 'không đo được mép đầu/đuôi'; // fail-closed: không có số đo thì không coi là đạt
+  if (head > EDGE_DB) return `cắt đầu (${EDGE_S * 1000} ms đầu ${head.toFixed(0)} dB)`;
+  if (tail > EDGE_DB) return `cắt đuôi (${EDGE_S * 1000} ms cuối ${tail.toFixed(0)} dB)`;
   const gap = silences.filter(x => x.start > 0.05 && x.end < dur - 0.05).map(x => Math.round((x.end - x.start) * 1000)).sort((a, b) => b - a)[0];
   if (gap > GAP_MAX * 1000) return `im lặng ${gap} ms giữa câu (> ${GAP_MAX * 1000})`;
   return '';
@@ -40,6 +42,12 @@ export const held = (rows, res) => rows.map(r => r.key).filter(k => res[k] !== '
 async function main() {
   const A = process.argv.slice(2), cmd = A[0], opt = (k, d) => { const i = A.indexOf('--' + k); return i > 0 ? A[i + 1] : d; };
   if (!process.env.CI) { console.error('clip-gate: chỉ chạy trên CI (ffmpeg hàng loạt)'); process.exit(2); }
+  if (cmd === 'scan') {
+    const dir = A[1], bad = []; let n = 0;
+    for (const f of fs.existsSync(dir) ? fs.readdirSync(dir).filter(x => /^[0-9a-z]+\.mp3$/.test(x)) : []) { n++; const why = await inspect(path.join(dir, f)); if (why) { bad.push(`${f}: ${why}`); fs.rmSync(path.join(dir, f)); } }
+    const m = `## Cổng cấu trúc (mọi lượt): ${n - bad.length}/${n} đạt · ${bad.length} bị giữ lại (không đẩy)` + (bad.length ? '\n' + bad.slice(0, 20).map(x => '- ' + x).join('\n') : '');
+    console.log(m); if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, m + '\n'); return;
+  }
   const [todo, dir] = [A[1], A[2]], rows = rd(todo, []), res = rd(opt('res', '.sa/res.json'), {}), md = [];
   if (cmd === 'check') {
     const suf = opt('suffix', ''), failF = opt('fail', '.sa/fail.json'), fail = rd(failF, []), bad = [];
