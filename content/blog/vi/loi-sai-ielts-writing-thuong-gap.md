@@ -43,7 +43,7 @@ quiz: [
   }
 ]
 ---
-**Lỗi sai IELTS Writing** phổ biến nhất không hề lạ lùng. Phần lớn điểm mất đi vì vài thói quen: chỉ trả lời một nửa đề, lập trường biến mất giữa bài, từ nối dùng như máy, và những lỗi ngữ pháp nhỏ lặp lại suốt bài. Mỗi loại đều sửa được khi bạn gọi được tên nó. Bài này xếp lỗi theo bốn tiêu chí chấm, đưa câu sai và câu sửa (đặc biệt là những lỗi người Việt thường gặp), và kết bằng quy trình tự soát bạn có thể rút ngắn cho vừa thời gian trong phòng thi.
+**Lỗi sai IELTS Writing** phổ biến nhất không hề lạ lùng. Phần lớn điểm mất đi vì vài thói quen: chỉ trả lời một nửa đề, lập trường biến mất giữa bài, từ nối dùng như máy, và những lỗi ngữ pháp nhỏ lặp lại suốt bài. Mỗi loại đều sửa được khi bạn gọi được tên nó. Bài này xếp lỗi theo bốn tiêu chí chấm, đưa câu sai và câu sửa (đặc biệt là những lỗi người Việt thường gặp), và kết bằng quy trình tự soát bạn có thể rút ngắn cho vừa thời gian trong phòng thi. Dạng bài khác có hướng dẫn riêng: [discuss both views](/vi/blog/ielts-writing-task-2-dang-discuss-both-views/).
 
 (IELTS là nhãn hiệu của chủ sở hữu nó. Lexkite hoạt động độc lập và mọi câu ví dụ bên dưới đều do chúng tôi tự đặt.)
 

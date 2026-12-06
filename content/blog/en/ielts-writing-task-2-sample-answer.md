@@ -23,7 +23,7 @@ diagrams: [
   {id: d2, type: compare, title: 'Four criteria, what the essay does', cols: ['Criterion', 'Evidence in the sample'], rows: [['Task response', 'Both views discussed, own opinion stated early and repeated'], ['Coherence and cohesion', 'One idea per paragraph, clear linking, no repeated connectors'], ['Lexical resource', 'Topic words and collocations used accurately'], ['Grammatical range and accuracy', 'Complex sentences with few slips']]}
 ]
 ---
-A good **IELTS Writing Task 2 sample answer** is only useful if you can see why it works. This page gives an original essay for a discussion question, then goes through it paragraph by paragraph against the four marking criteria, shows what would lower it, and ends with a checklist you can use on your own writing. The essay was written for this guide to show the features of a strong band 7 response; it has not been scored by an examiner, and you should not memorise it.
+A good **IELTS Writing Task 2 sample answer** is only useful if you can see why it works. This page gives an original essay for a discussion question, then goes through it paragraph by paragraph against the four marking criteria, shows what would lower it, and ends with a checklist you can use on your own writing. The essay was written for this guide to show the features of a strong band 7 response; it has not been scored by an examiner, and you should not memorise it. Practise a specific question type with our [advantages and disadvantages essay guide](/en/blog/ielts-advantages-disadvantages-essay/).
 
 (IELTS is a trademark of its respective owners. Lexkite is independent, and the question and answer on this page were written by us.)
 

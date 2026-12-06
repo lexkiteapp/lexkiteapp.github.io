@@ -21280,6 +21280,192 @@
    "cluster": "work-english",
    "role": "spoke",
    "translationKey": "project-management-english-vocabulary"
+  },
+  {
+   "slug": "english-tenses-overview",
+   "keyword": "english tenses with examples",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 2 (06/12/2026): all 12 tenses on one timeline: form, meaning, 1-2 natural examples, signal words, the contrasts learners confuse (simple vs continuous, past simple vs present perfect, will vs going to, past perfect). Decision table + self-check. Link to existing detail posts; do not duplicate present-perfect-vs-past-simple.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "tenses",
+   "cluster": "tenses",
+   "role": "pillar",
+   "pillar": "english-tenses-overview"
+  },
+  {
+   "slug": "cac-thi-trong-tieng-anh",
+   "keyword": "các thì trong tiếng anh",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 2 (06/12/2026): 12 thì trên một trục thời gian cho người Việt: công thức, nghĩa, dấu hiệu nhận biết, lỗi do tiếng Việt không chia động từ (bỏ -ed/-s, dịch 'đã/đang' từng chữ), bảng chọn thì nhanh, tự kiểm tra. Viết riêng cho người Việt, không dịch bài en. Link tới bài chi tiết có sẵn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "tenses",
+   "cluster": "tenses",
+   "role": "pillar",
+   "pillar": "cac-thi-trong-tieng-anh"
+  },
+  {
+   "slug": "comparatives-and-superlatives",
+   "keyword": "comparatives and superlatives",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 2: -er/-est vs more/most incl. spelling changes and irregulars (good/better/best), as...as, the + superlative, the more..., the more..., common errors, use in IELTS. Self-check.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "comparatives",
+   "cluster": "comparatives",
+   "role": "pillar",
+   "pillar": "comparatives-and-superlatives"
+  },
+  {
+   "slug": "so-sanh-hon-va-so-sanh-nhat-trong-tieng-anh",
+   "keyword": "so sánh hơn và so sánh nhất trong tiếng anh",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 2: so sánh hơn / nhất cho người Việt: tính từ ngắn dài, bất quy tắc, as...as, càng...càng, lỗi (more better, the most biggest), dùng trong IELTS Writing Task 1. Bài tập có đáp án.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "comparatives",
+   "cluster": "comparatives",
+   "role": "pillar",
+   "pillar": "so-sanh-hon-va-so-sanh-nhat-trong-tieng-anh"
+  },
+  {
+   "slug": "ielts-discussion-essay",
+   "keyword": "ielts discussion essay",
+   "category": "ielts",
+   "tags": [
+    "writing",
+    "task-2"
+   ],
+   "shots": [
+    "write"
+   ],
+   "routes": [
+    "/#/write",
+    "/samples/"
+   ],
+   "angle": "SEO batch 2: IELTS Task 2 discuss both views and give your opinion: reading the prompt, 4-paragraph plan, position placement, balance, linking, model outline and paragraph-level model, mistakes, 40-minute timing. Link to ielts-writing-task-2-structure, ielts-opinion-essay, linking-words-for-ielts-writing; do not duplicate them.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-task2-essays",
+   "cluster": "ielts-task2-essays",
+   "role": "pillar",
+   "pillar": "ielts-discussion-essay"
+  },
+  {
+   "slug": "ielts-advantages-disadvantages-essay",
+   "keyword": "ielts advantages and disadvantages essay",
+   "category": "ielts",
+   "tags": [
+    "writing",
+    "task-2"
+   ],
+   "shots": [
+    "write"
+   ],
+   "routes": [
+    "/#/write",
+    "/samples/"
+   ],
+   "angle": "SEO batch 2: IELTS Task 2 advantages-disadvantages essay incl. the 'do advantages outweigh disadvantages' variant: question types, plan, topic sentences, balance, model outline, mistakes, comparing language. Link to discussion essay and structure posts.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-task2-essays",
+   "cluster": "ielts-task2-essays",
+   "role": "satellite",
+   "pillar": "ielts-discussion-essay"
+  },
+  {
+   "slug": "thi-tuong-lai-will-va-be-going-to",
+   "keyword": "will và be going to",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 2: will vs be going to cho người Việt: quyết định tức thời vs kế hoạch/dự đoán có căn cứ, hiện tại tiếp diễn chỉ lịch hẹn, hiện tại đơn chỉ lịch trình, lỗi hay gặp, bảng chọn nhanh, bài tập có đáp án.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "future-forms",
+   "cluster": "future-forms",
+   "role": "satellite",
+   "pillar": "cac-thi-trong-tieng-anh"
+  },
+  {
+   "slug": "ielts-writing-task-2-dang-discuss-both-views",
+   "keyword": "ielts writing task 2 discuss both views",
+   "category": "ielts",
+   "tags": [
+    "writing",
+    "task-2"
+   ],
+   "shots": [
+    "write"
+   ],
+   "routes": [
+    "/#/write",
+    "/samples/"
+   ],
+   "angle": "SEO batch 2: dạng discuss both views IELTS Task 2 cho người Việt: nhận diện đề, dàn ý 4 đoạn, đặt quan điểm, cân bằng hai vế, liên kết, ví dụ đoạn văn, lỗi hay gặp, 40 phút. Link tới cau-truc-ielts-writing-task-2, ielts-opinion-essay-dong-y-hay-phan-doi, tu-noi-trong-ielts-writing.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-task2-essays",
+   "cluster": "ielts-task2-essays",
+   "role": "pillar",
+   "pillar": "ielts-writing-task-2-dang-discuss-both-views"
   }
  ]
 }
