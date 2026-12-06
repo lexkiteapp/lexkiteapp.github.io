@@ -47,7 +47,7 @@ Mô hình: H máy móc · S code/nội dung · O spec hoặc lỗi khó. Cổng 
 **D3 · Chuỗi thân thiện** (S) — nâng M3
 - Mục tiêu: (a) bật lớp `ret` (lịch tuần, mốc, rã băng) lên 100 % sau khi đo 14 ngày; (b) thêm "mục tiêu tuần 5/7": đạt 5 ngày trong tuần thì chuỗi tuần tăng, nghỉ 2 ngày không mất gì; (c) mất chuỗi: màn "chào lại" không hiện số đã mất, cho khôi phục bằng 2 phiên trong 48 giờ.
 - Được đụng: `web/js/retention.js`, `web/js/streak-ui.js`, `web/js/game.js` (phần chuỗi), `functions/api/_streak.js`.
-- Cấm: bán/đổi quảng cáo lấy chuỗi; đổi công thức `activeDays`.
+- Cấm: bán/đổi quảng cáo lấy chuỗi; đổi công thức `Core.Streak.active`.
 - Cổng: `streak-tz`, `streak-ui`, `logic-invariants`.
 - Chỉ số: "chuỗi hiện tại > 0" 8,6 % → 25 %; D7 16 → 22 %.
 
