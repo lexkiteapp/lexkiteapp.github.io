@@ -3,6 +3,9 @@
 // khởi động/giờ + % job < 90 s, ảnh chụp lúc chạy (job chạy/chờ, lượt zombie 0 job). Ghi 1 comment vào issue "CI hàng chờ – đo hằng ngày"
 // (nhãn ci-queue, tự mở) + Summary. Chỉ ĐỌC API Actions. Chạy: ci-queue-report.yml (07:20Z) · node scripts/ci/queue-report.mjs [--dry]
 // Test: scripts/test/queue-report.mjs. Bối cảnh + mốc: docs/CI-RUNNERS.md § Lượt thừa.
+// R8 (docs/plans/root-causes.md): hàng việc máy đọc được = issue nhãn `queue` + `zone:<z>`, thứ tự = số ưu tiên đầu tiêu đề ("P1 …", "2: …").
+//   node scripts/ci/queue-report.mjs next --zone <z>   → JSON { issue, title, url } việc kế của vùng còn < ZONE_CAP PR mở (đếm PR theo nhãn zone:<z>, không theo phiên); { issue: null, reason } nếu đầy/hết
+//   node scripts/ci/queue-report.mjs owner [--dry]     → cập nhật TẠI CHỖ issue "Chờ owner" (nhãn `owner`; danh sách + số ngày chờ); gọi mỗi giờ từ tick của coordinator, ghim 1 lần bằng tay
 import { pathToFileURL } from 'node:url';
 import { fetchRuns } from './ci-hog.mjs';
 
@@ -65,7 +68,47 @@ export async function snapshot(gh, now = Date.now()) {
   }
   return { busy, queued, zombies };
 }
+export const ZONE_CAP = 2, OWNER_LABEL = 'owner', OWNER_TITLE = 'Chờ owner', OWNER_MARK = '<!-- queue-owner -->';
+/** Số ưu tiên ở đầu tiêu đề: "P1 …", "[2] …", "3: …"; không có → 999 (cuối hàng). Thuần. */
+export const priority = t => { const m = /^\s*[[(]?P?(\d{1,3})(?![\w])/i.exec(t || ''); return m ? +m[1] : 999; };
+const names = i => (i.labels || []).map(l => (typeof l === 'string' ? l : l.name));
+/** Việc kế của vùng (thuần): `items` = issue+PR mở mang nhãn zone:<z> (API /issues trộn cả hai). null + lý do nếu vùng đã đủ PR hoặc hết việc. */
+export function nextInZone(items, zone, cap = ZONE_CAP) {
+  const open = items.filter(i => (i.state || 'open') === 'open' && names(i).includes(`zone:${zone}`));
+  const prs = open.filter(i => i.pull_request).length;
+  if (prs >= cap) return { issue: null, reason: 'zone-full', prs };
+  const q = open.filter(i => !i.pull_request && names(i).includes('queue') && !names(i).includes(OWNER_LABEL))
+    .sort((a, b) => priority(a.title) - priority(b.title) || a.number - b.number)[0];
+  return q ? { issue: q.number, title: q.title, url: q.html_url, prs } : { issue: null, reason: 'empty', prs };
+}
+/** Thân issue "Chờ owner" (thuần): mỗi việc nhãn `owner` một dòng + số ngày chờ, lâu nhất trước. Không có giờ trong thân → chỉ đổi khi danh sách đổi. */
+export function ownerBody(issues, now = Date.now()) {
+  const l = issues.filter(i => !i.pull_request && names(i).includes(OWNER_LABEL) && !(i.body || '').includes(OWNER_MARK))
+    .sort((a, b) => Date.parse(a.created_at) - Date.parse(b.created_at));
+  return `${OWNER_MARK}\nViệc chỉ owner làm được (nhãn \`${OWNER_LABEL}\`), cập nhật tại chỗ bởi scripts/ci/queue-report.mjs owner. ${l.length ? `${l.length} việc:` : 'Không có việc nào chờ.'}\n\n`
+    + l.map(i => `- #${i.number} ${i.title} — chờ ${Math.floor((now - Date.parse(i.created_at)) / 864e5)} ngày`).join('\n');
+}
+async function client() {
+  const { ghApi } = await import('./gh-api.mjs'), R = `/repos/${process.env.GITHUB_REPOSITORY || 'lexkiteapp/lexkiteapp.github.io'}`;
+  return async (p, o = {}) => { const r = await ghApi(o.method || 'GET', R + p, o.body ? { data: JSON.stringify(o.body) } : {}); if (r.rateLimited) throw new Error('rate-limited'); if (r.status >= 400) throw new Error(`${o.method || 'GET'} ${p.slice(0, 60)} → ${r.status}`); return typeof r.body === 'string' ? JSON.parse(r.body || '{}') : r.body; };
+}
+async function nextCmd() {
+  const a = process.argv, k = a.findIndex(x => x === '--zone' || x.startsWith('--zone=')), zone = k < 0 ? '' : a[k].includes('=') ? a[k].split('=')[1] : a[k + 1];
+  if (!/^[\w-]+$/.test(zone || '')) throw new Error('thiếu --zone <vùng> (vd. ci, ext-ui)');
+  const gh = await client();
+  console.log(JSON.stringify(nextInZone((await gh(`/issues?state=open&labels=${encodeURIComponent('zone:' + zone)}&per_page=100`)) || [], zone)));
+}
+async function ownerCmd() {
+  const gh = await client(), list = (await gh(`/issues?state=open&labels=${OWNER_LABEL}&per_page=100`)) || [], body = ownerBody(list), self = list.find(i => (i.body || '').includes(OWNER_MARK));
+  console.log(body);
+  if (process.argv.includes('--dry')) return;
+  if (!self) { const c = await gh('/issues', { method: 'POST', body: { title: OWNER_TITLE, labels: [OWNER_LABEL], body } }); console.log(`→ tạo #${c.number} (ghim bằng tay một lần)`); }
+  else if (self.body !== body) { await gh(`/issues/${self.number}`, { method: 'PATCH', body: { body } }); console.log(`→ cập nhật #${self.number}`); }
+  else console.log(`• #${self.number} không đổi`);
+}
 async function main() {
+  if (process.argv[2] === 'next') return nextCmd();
+  if (process.argv[2] === 'owner') return ownerCmd();
   const { ghApi } = await import('./gh-api.mjs'), dry = process.argv.includes('--dry'), R = `/repos/${process.env.GITHUB_REPOSITORY || 'lexkiteapp/lexkiteapp.github.io'}`;
   const gh = async (p, o = {}) => { const r = await ghApi(o.method || 'GET', R + p, o.body ? { data: JSON.stringify(o.body) } : {}); if (r.rateLimited) throw new Error('rate-limited'); if (r.status >= 400) throw new Error(`${o.method || 'GET'} ${p.slice(0, 60)} → ${r.status}`); return typeof r.body === 'string' ? JSON.parse(r.body || '{}') : r.body; };
   const now = Date.now(), runs = await fetchRuns(gh, now, 24, 2), jobs = {};

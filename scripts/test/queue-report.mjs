@@ -1,6 +1,6 @@
 // Test thuần cho scripts/ci/queue-report.mjs (đo hàng chờ CI hằng ngày, 05/11).
 import assert from 'node:assert/strict';
-import { report, sampleRuns, snapshot, BASELINE } from '../ci/queue-report.mjs';
+import { report, sampleRuns, snapshot, BASELINE, priority, nextInZone, ownerBody } from '../ci/queue-report.mjs';
 const T = m => new Date(Date.parse('2026-11-06T00:00:00Z') + m * 60e3).toISOString();
 const run = (id, o = {}) => ({ id, path: '.github/workflows/a.yml', event: 'pull_request', head_sha: 's' + id, status: 'completed', conclusion: 'success', created_at: T(0), run_started_at: T(0), updated_at: T(10), ...o });
 const runs = [run(1), run(2, { head_sha: 's1' }), run(3, { head_sha: 's1', conclusion: 'cancelled', updated_at: T(5) }), run(4, { event: 'schedule', head_sha: 's1' }), run(5, { conclusion: 'skipped' }), run(6, { path: '.github/workflows/b.yml', event: 'push', head_sha: 'p' }), run(7, { path: '.github/workflows/b.yml', event: 'push', head_sha: 'p' })];
@@ -16,4 +16,16 @@ assert.equal(sampleRuns(Array.from({ length: 300 }, (_, i) => run(i)), 150).leng
 const gh = async p => { if (p.includes('status=in_progress')) return { workflow_runs: [{ id: 1, created_at: T(0) }] }; if (p.includes('status=queued')) return { workflow_runs: [{ id: 2, created_at: '2026-10-26T04:23:15Z' }, { id: 3, created_at: T(0) }] };
   if (p.startsWith('/actions/runs/1/')) return { jobs: [{ status: 'in_progress' }, { status: 'queued' }] }; if (p.startsWith('/actions/runs/3/')) return { jobs: [{ status: 'queued' }] }; return { jobs: [] }; };
 assert.deepEqual(await snapshot(gh, Date.parse(T(30))), { busy: 1, queued: 2, zombies: 1 }, 'zombie = queued 0 job > 2 giờ; lượt mới 0 job không tính');
+// R8: hàng việc theo vùng
+assert.deepEqual(['P1 a', '[2] a', '3: a', '(4) a', 'no pri', 'P12', 'P1x'].map(priority), [1, 2, 3, 4, 999, 12, 999]);
+const L = (...n) => n.map(name => ({ name })), it = (number, title, labels, o = {}) => ({ number, title, labels: L(...labels), state: 'open', html_url: 'u' + number, created_at: '2026-12-01T00:00:00Z', ...o });
+const q = [it(1, 'P3 c', ['queue', 'zone:ci']), it(2, 'P1 a', ['queue', 'zone:ci']), it(3, 'P1 b', ['queue', 'zone:ci']), it(4, 'P0 chờ', ['queue', 'zone:ci', 'owner']), it(5, 'P0 khác vùng', ['queue', 'zone:web']), it(6, 'không nhãn queue', ['zone:ci'])];
+assert.deepEqual(nextInZone(q, 'ci'), { issue: 2, title: 'P1 a', url: 'u2', prs: 0 }, 'ưu tiên nhỏ nhất, hòa theo số issue; bỏ việc owner / vùng khác / thiếu nhãn queue');
+assert.equal(nextInZone([...q, it(7, 'pr1', ['zone:ci'], { pull_request: {} })], 'ci').issue, 2, '1 PR < cap');
+assert.deepEqual(nextInZone([...q, it(7, 'p', ['zone:ci'], { pull_request: {} }), it(8, 'p', ['zone:ci'], { pull_request: {} })], 'ci'), { issue: null, reason: 'zone-full', prs: 2 }, '2 PR nhãn vùng → không giao thêm, bất kể phiên');
+assert.equal(nextInZone([...q, it(7, 'đã đóng', ['zone:ci'], { pull_request: {}, state: 'closed' }), it(8, 'đã đóng', ['zone:ci'], { pull_request: {}, state: 'closed' })], 'ci').issue, 2, 'PR đóng không tính');
+assert.deepEqual(nextInZone([], 'ci'), { issue: null, reason: 'empty', prs: 0 });
+const ow = ownerBody([it(9, 'Meta token', ['owner'], { created_at: '2026-12-04T00:00:00Z' }), it(10, 'Ký iOS', ['owner'], { created_at: '2026-12-01T00:00:00Z' }), it(11, 'tự nó', ['owner'], { body: '<!-- queue-owner -->' }), it(12, 'PR', ['owner'], { pull_request: {} })], Date.parse('2026-12-06T00:00:00Z'));
+assert.ok(ow.includes('2 việc:') && ow.indexOf('#10') < ow.indexOf('#9') && ow.includes('#10 Ký iOS — chờ 5 ngày') && !ow.includes('tự nó') && !ow.includes('#12'), 'lâu nhất trước, bỏ chính issue ghim và PR');
+assert.equal(ownerBody([], 0), ownerBody([], 1), 'thân không chứa giờ → không ghi lại khi không đổi');
 console.log('✓ queue-report: phút/huỷ/trùng, chờ runner mức job, job PR nhỏ, ảnh chụp busy/queued/zombie, bảng so mốc 05/11');
