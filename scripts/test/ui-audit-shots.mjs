@@ -23,6 +23,9 @@ const VPS = { m: { width: 375, height: 812, isMobile: true, hasTouch: true }, d:
 // UIA_VPS='390x844,768x1024' → khổ tùy chọn (chương trình rà soát toàn app 23/11: 390 + 768); UIA_ALL=1 → mọi route trong docs/ui-inventory.json
 if (process.env.UIA_VPS) { for (const k of Object.keys(VPS)) delete VPS[k]; for (const v of process.env.UIA_VPS.split(',')) { const [w, h] = v.split('x').map(Number); VPS['w' + w] = { width: w, height: h, isMobile: w < 700, hasTouch: w < 700 }; } }
 if (process.env.UIA_ALL) { try { const inv = JSON.parse(fs.readFileSync('docs/ui-inventory.json', 'utf8')); for (const r of inv.routes) { const h = r.hash.replace(/^#\//, ''); if (h && !ROUTES.includes(h) && !/^(welcome|lesson)/.test(h)) ROUTES.push(h); } } catch (e) { /* chưa có kiểm kê */ } }
+const metrics = [], shots = [];
+const still = '*,*::before,*::after{animation:none!important;transition:none!important}';
+const safe = s => s.replace(/[^a-z0-9]+/gi, '_');
 // UIA_BANNER=1 → chỉ chụp banner đồng ý Meta (docs/META-WEB.md): trang tĩnh /en/ + cấu hình/vùng giả (lk.cfg, lk.rg = eea | us) → nạp js/meta-pixel.js. 390 & 1280 × sáng/tối; fbevents.js bị chặn (không gọi Meta).
 if (process.env.UIA_BANNER) {
   fs.mkdirSync(`${OUT}/banner`, { recursive: true }); const bb = await chromium.launch(); const out = [];
@@ -39,9 +42,6 @@ if (process.env.UIA_BANNER) {
   fs.writeFileSync(`${OUT}/summary.txt`, `Banner Meta: ${out.filter(o => o.banner).length}/${out.length} ảnh có banner; tràn ngang ${out.filter(o => o.docW > o.vw).length}\n`);
   console.log('✓ banner', out.length, 'ảnh'); process.exit(out.every(o => o.banner) ? 0 : 1);
 }
-const metrics = [], shots = [];
-const still = '*,*::before,*::after{animation:none!important;transition:none!important}';
-const safe = s => s.replace(/[^a-z0-9]+/gi, '_');
 // Đo trong trang: chỉ thu số liệu thô; mọi phán xét (ngưỡng, mức) nằm ở audit() để test được không cần trình duyệt.
 async function measure(page, modal) {
   return page.evaluate(modal => {
