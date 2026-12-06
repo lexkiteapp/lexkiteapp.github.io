@@ -113,7 +113,7 @@
     P.App.addListener('appUrlOpen', e => openDeep(e && e.url));
     window.addEventListener('load', () => { P.App.getLaunchUrl && P.App.getLaunchUrl().then(r => openDeep(r && r.url)).catch(() => {}); });
   }
-  // 📣 Đo cài quảng cáo Meta (docs/META-ADS.md): chỉ Android; mã ở mobile/meta-attr.js (không vào web/add-on)
+  // 📣 Đo cài/kích hoạt quảng cáo Meta (docs/META-ADS.md): chỉ Android có Install Referrer; mã ở mobile/meta-attr.js (build-mobile.sh chép vào app Android, KHÔNG vào web/extension)
   if (P.InstallReferrer && !(function () { try { return localStorage.getItem('lk.ir') === '-' || localStorage.getItem('lk.metaAds') === '0'; } catch (e) { return true; } })()) {
     const ma = f => (window.MetaAttr ? Promise.resolve() : new Promise((ok, no) => { const e = document.createElement('script'); e.src = 'js/meta-attr.js'; e.onload = ok; e.onerror = no; document.head.appendChild(e); })).then(() => MetaAttr[f]()).catch(() => {});
     window.addEventListener('load', () => setTimeout(() => ma('install'), 4000)); window.addEventListener('lexkite:first-win', () => ma('activate'));
@@ -128,16 +128,15 @@
   };
   g.VBNative.scheduleReminder = scheduleReminder;
   g.VBNative.openDeep = openDeep; // kiểm thử E2E (simctl openurl bị hộp "Mở bằng Lexkite?" của hệ thống chặn)
-  // OTA + nhắc cập nhật (js/ota.js, docs/OTA.md): báo bản web chạy được NGAY (không báo → plugin quay về bản trước)
+  // OTA + nhắc cập nhật app (js/ota.js, docs/OTA.md): báo bản web chạy được NGAY (không báo → plugin tự quay về bản trước); phần còn lại nạp lười
   if (P.CapacitorUpdater) P.CapacitorUpdater.notifyAppReady().catch(() => {});
   if (P.CapacitorUpdater || P.AppUpdate) window.addEventListener('load', () => setTimeout(() => g.App && g.App.need('ota').then(() => g.VBOta.start()).catch(() => {}), 8000));
   window.addEventListener('load', () => setTimeout(() => scheduleReminder({ ask: false }), 3000));
-  // Crashlytics: hàng đợi lỗi JS; js/crash.js (sau load) lọc dữ liệu cá nhân rồi gửi
+  // Crashlytics: lỗi JS từ đầu vào hàng đợi; js/crash.js (sau load) lọc dữ liệu cá nhân rồi gửi non-fatal
   if (P.FirebaseCrashlytics) {
     const q = g.__lkCrashQ = [], put = (k, m, s) => (g.LKCrash ? g.LKCrash.report(k, m, s) : q.length < 20 && q.push([k, m, s]));
     g.addEventListener('error', e => { if (e && e.message) put('js', e.message, (e.error && e.error.stack) || (e.filename ? e.filename + ':' + e.lineno : '')); });
     g.addEventListener('unhandledrejection', e => { const r = e && e.reason; put('promise', r && (r.message || String(r)), r && r.stack); });
     window.addEventListener('load', () => { const s = document.createElement('script'); s.src = 'js/crash.js'; document.head.appendChild(s); });
   }
-  !native && location.protocol[0] == 'h' && addEventListener('load', () => document.head.append(Object.assign(document.createElement('script'), { src: 'packs/meta/pixel.js' })));
 })(typeof self !== 'undefined' ? self : this);
