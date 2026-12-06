@@ -20,7 +20,7 @@ import { FORMS as JA_TENSES } from '../target/conj-ja.mjs';
 if (process.argv.includes('--cefrj')) { await (await import('./cefrj-grammar.mjs')).run(process.argv.slice(2)); process.exit(0); }
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const P = f => path.resolve(ROOT, f), rd = f => fs.readFileSync(P(f), 'utf8');
-const TL = arg('--tl'), TL_TENSES = { es: ES_TENSES, fr: FR_TENSES, ja: JA_TENSES, ko: [], pt: [] }, MIN_TL = { ko: 165, pt: 165 }[TL] || 200; // ko/pt: chuẩn điểm số target (content-score TSTD.grammar = 165), chưa có bộ chia thì tenses rỗng
+const TL = arg('--tl'), TL_TENSES = { es: ES_TENSES, fr: FR_TENSES, ja: JA_TENSES, ko: [], pt: [], de: [] }, MIN_TL = { ko: 165, pt: 165, de: 165 }[TL] || 200; // ko/pt: chuẩn điểm số target (content-score TSTD.grammar = 165), chưa có bộ chia thì tenses rỗng
 const INV = arg('--inv', TL ? `content/target/${TL}/grammar-inventory.json` : 'content/framework/grammar-inventory.json'), TGT = arg('--targets', 'content/pipeline/targets.json'), REPORT = arg('--report', TL ? `reports/grammar-inventory-${TL}.json` : 'reports/grammar-inventory.json');
 if (TL && !TL_TENSES[TL]) { console.log(`✗ tl "${TL}" chưa có bộ chia động từ / luật`); process.exit(2); }
 const LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], base = l => (String(l || '').match(/[ABC][12]/) || [])[0];
