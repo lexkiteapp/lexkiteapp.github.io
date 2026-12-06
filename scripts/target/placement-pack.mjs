@@ -1,11 +1,13 @@
 #!/usr/bin/env node
 // Gói xếp lớp khóa đích (docs/specs/target-placement.md): chuẩn hoá content/target/<tl>/placement.json (3 khuôn nguồn: es/fr {q,o,a:chỉ số}, pt/ko {lv,s,a:chữ}, ja {level,s,a:chữ}) → web/cpack/tl-placement/<tl>.js.
+// ja/ko: chỉ kiểm tra dữ liệu (chưa có màn, gói mồ côi bị scripts/test/cpack.mjs chặn).
 // Gói: self.TLPL[tl] = { v:1, pass:0.8, items:[{id,l,q,o,a,en}] } (a = chỉ số đáp án đúng trong o, q chứa đúng một ___). Dùng: node scripts/target/placement-pack.mjs [--check]
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const TLS = ['es', 'fr', 'pt', 'ja', 'ko'], LEVELS = ['A1', 'A2', 'B1', 'B2'], PER_LEVEL = 10, PASS = 0.8;
+export const TLS = ['es', 'fr', 'pt', 'ja', 'ko'], PACKS = ['es', 'fr', 'pt'], // PACKS = ngôn ngữ đã có màn (tlpl.js); ja/ko chỉ kiểm dữ liệu, dựng gói khi mở khóa
+   LEVELS = ['A1', 'A2', 'B1', 'B2'], PER_LEVEL = 10, PASS = 0.8;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const passes = (right, total) => total > 0 && right / total >= PASS - 1e-9; // 8/10 qua, 7/10 trượt
 export function normalize(raw) {
@@ -40,8 +42,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const check = process.argv.includes('--check'); let bad = 0;
   for (const tl of TLS) {
     const b = build(tl); b.errs.forEach(e => { console.log('✗', e); bad++; });
-    if (check) { if (!fs.existsSync(b.file) || fs.readFileSync(b.file, 'utf8') !== b.text) { console.log(`✗ ${tl}: web/cpack/tl-placement/${tl}.js cũ – chạy node scripts/target/placement-pack.mjs`); bad++; } }
-    else if (!b.errs.length) { fs.mkdirSync(path.dirname(b.file), { recursive: true }); fs.writeFileSync(b.file, b.text); }
+    if (check && PACKS.includes(tl)) { if (!fs.existsSync(b.file) || fs.readFileSync(b.file, 'utf8') !== b.text) { console.log(`✗ ${tl}: web/cpack/tl-placement/${tl}.js cũ – chạy node scripts/target/placement-pack.mjs`); bad++; } }
+    else if (!check && PACKS.includes(tl) && !b.errs.length) { fs.mkdirSync(path.dirname(b.file), { recursive: true }); fs.writeFileSync(b.file, b.text); }
   }
   if (bad) { console.log(`✗ placement-pack: ${bad} lỗi`); process.exit(1); }
   console.log(`✓ placement-pack: ${TLS.join(' ')} × 40 câu (10/cấp A1–B2), ngưỡng qua ${PASS * 100} %`);
