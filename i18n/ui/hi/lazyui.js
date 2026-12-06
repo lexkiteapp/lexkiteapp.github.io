@@ -130,6 +130,7 @@
 "Chi tiêu công (nghệ thuật, thể thao)":"सार्वजनिक व्यय (कला, खेल)",
 "Chia bài thành <b>3–4 đoạn</b> rõ ràng (mở bài, tổng quan, 2 thân bài).":"अपने उत्तर को <b>3-4 स्पष्ट अनुच्छेदों</b> (परिचय, सिंहावलोकन, 2 मुख्य अनुच्छेद) में व्यवस्थित करें।",
 "Chia đoạn rõ: lời chào – mục đích – 3 ý – kết thư (ít nhất 4 đoạn).":"स्पष्ट अनुच्छेद: अभिवादन - उद्देश्य - 3 अंक - समापन (कम से कम 4 अनुच्छेद)।",
+"Cho phép Meta (Facebook) biết bạn đã mở Lexkite, đăng ký hoặc xong bài đầu tiên để đo hiệu quả quảng cáo của chúng tôi. Không gửi email, tên hay nội dung học. Mặc định tắt; tắt bất cứ lúc nào.":"Meta (Facebook) को बताने दें कि आपने Lexkite खोला, साइन-अप किया या पहला पाठ पूरा किया, ताकि हम अपने विज्ञापनों को माप सकें। ईमेल, नाम या पढ़ाई की सामग्री नहीं भेजी जाती। डिफ़ॉल्ट रूप से बंद; कभी भी बंद करें।",
 "Cho phép thông báo":"सूचनाएँ अनुमति दें",
 "Cho phép tải bằng dữ liệu di động":"मोबाइल डेटा से डाउनलोड की अनुमति दें",
 "Chrome đang tải AI trên máy lần đầu ({pct}%) – chỉ tải một lần…":"Chrome ऑन-डिवाइस AI ({pct}%) डाउनलोड कर रहा है - एक बार डाउनलोड...",
@@ -929,6 +930,7 @@
 "Điểm mục tiêu":"लक्ष्य अंक",
 "Điểm {exam} từ {a} đến {b}":"{exam} स्कोर की सीमा {a} से {b} तक होती है",
 "Đo nói + viết (12 phút)":"बोलना + लिखना जाँच (12 मिनट)",
+"Đo quảng cáo Facebook (Meta)":"Facebook विज्ञापन मापन (Meta)",
 "Đo quảng cáo cài app (Meta)":"ऐप इंस्टॉल विज्ञापनों की माप (Meta)",
 "Đoạn {p}":"अनुच्छेद {p}",
 "Đàm phán lương":"सैलरी पर बातचीत",
@@ -1024,7 +1026,5 @@
 "Ước tính tự động dựa trên mật độ từ học thuật, collocation, từ nối, độ đa dạng và lặp từ – chỉ để tham khảo, không thay thế giám khảo.":"शैक्षणिक शब्द घनत्व, संयोजन, शब्दों को जोड़ने, शाब्दिक विविधता और पुनरावृत्ति के आधार पर स्वचालित अनुमान - केवल संदर्भ के लिए, किसी परीक्षक के विकल्प के लिए नहीं।",
 "Ủng hộ":"पक्ष में",
 "“Quên” = không nhớ ra → thẻ quay lại bước học (1 phút), độ ổn định giảm. “Khó” = nhớ ra nhưng vất vả → khoảng ôn tăng ít. Hãy trả lời trung thực – FSRS dựa vào đó để tính lịch tối ưu cho riêng bạn.":"\"फिर से\" = आप इसे याद नहीं कर सके → कार्ड सीखने के चरण (1 मिनट) पर वापस चला जाता है और इसकी स्थिरता गिर जाती है। \"कठिन\" = आपने इसे प्रयास से याद किया → अंतराल थोड़ा ही बढ़ता है। ईमानदारी से उत्तर दें - एफएसआरएस इसका उपयोग आपके लिए सर्वोत्तम शेड्यूल बनाने के लिए करता है।",
-"Đo quảng cáo Facebook (Meta)":"Facebook विज्ञापन मापन (Meta)",
-"Cho phép Meta (Facebook) biết bạn đã mở Lexkite, đăng ký hoặc xong bài đầu tiên để đo hiệu quả quảng cáo của chúng tôi. Không gửi email, tên hay nội dung học. Mặc định tắt; tắt bất cứ lúc nào.":"Meta (Facebook) को बताने दें कि आपने Lexkite खोला, साइन-अप किया या पहला पाठ पूरा किया, ताकि हम अपने विज्ञापनों को माप सकें। ईमेल, नाम या पढ़ाई की सामग्री नहीं भेजी जाती। डिफ़ॉल्ट रूप से बंद; कभी भी बंद करें।",
 });
 })(typeof self !== 'undefined' ? self : this);
