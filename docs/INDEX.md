@@ -11,6 +11,7 @@
 - [HUMAN.md](HUMAN.md) — Người thật (Turnstile, vé 12 h /api/human), prompt cố định /api/ai theo task, giới hạn body, ghim OIDC, cờ AI_HUMAN_ENFORCE; đọc khi sửa /api/ai, contact, report, lexai
 - [ADS.md](ADS.md) — Thiết kế quảng cáo một lần, mọi cờ TẮT: AdMob (app), AdSense (web), add-on Chrome không bao giờ; chỉ đặt ở điểm nghỉ của bài học; đọc khi: đụng tới quảng cáo, đồng ý, hoặc bật nền tảng quảng cáo mới
 - [META-ADS.md](META-ADS.md) — Đo lượt cài + bài đầu tiên cho quảng cáo cài app Meta không SDK (Play Install Referrer → Conversions API, SKAdNetwork iOS), mặc định TẮT; đọc khi: chạy quảng cáo Meta, đụng meta-attr/_meta_capi, khai Data safety
+- [META-WEB.md](META-WEB.md) — Pixel+CAPI web, đồng ý theo vùng; đọc khi: sửa Pixel
 - [ADSENSE-READY.md](ADSENSE-READY.md) — Checklist duyệt AdSense/AdMob + bằng chứng, 3 cú bấm của chủ; đọc khi: gửi lại duyệt hoặc đổi trang bắt buộc/ads.txt
 - [API-KEYS.md](API-KEYS.md) — Bộ quản lý khóa API (Gemini, Groq, OpenRouter, Anthropic, OpenAI, Resend, Brevo, Cloudflare) trong một kho mã hóa, tự xoay vòng và báo sức khỏe; đọc khi: thêm/xoay khóa hoặc sửa _keys.js
 - [ACCOUNTS-LEDGER.md](ACCOUNTS-LEDGER.md) — Sổ tài khoản & khóa trong Admin: dịch vụ/khóa thuộc email nào, giữ ở đâu (chỉ tên), hạn + nhắc 14 ngày, có/thiếu secret. Đọc khi thêm secret hoặc gia hạn token.
@@ -54,6 +55,7 @@
 - [admin-audit](specs/admin-audit.md) — Kiểm toán Quản trị 05/11 (R1–R12, hub, kiểm kê tab); đọc khi: sửa /admin.html
 - [admin-ia-v2](specs/admin-ia-v2.md) — Admin IA v2: menu 7 nhóm, quy tắc một chỗ, 3 đợt; đọc khi: sửa menu/banner admin
 - [welcome](specs/welcome.md) — màn chào + thiết lập lần đầu: ai thấy gì, đi đâu; đọc khi sửa welcome.js, onboard.js, gen-hero
+- [first-lesson-3min](specs/first-lesson-3min.md) — bài đầu 3 phút cho người mới: 4 từ nội dung, ≤15 bước; đọc khi sửa firstlesson.js, path-day.js go, study.js runLearn
 - [kokoro-on-device](specs/kokoro-on-device.md) — Kokoro chạy trên máy (kokoro-js, Web Worker) cho chữ chưa có file dựng sẵn: cấp máy, tải lười, R2, cờ kl/kl_pct, lùi giọng máy; đọc khi: sửa web/js/klocal*.js, bật/tắt từ xa
 - [community](specs/community.md) — Spec Cộng đồng người học 3/11: phòng học, chat, phòng nói WebRTC, mời bạn/bạn học, học chung, an toàn + tuổi, $0 (DO/D1/TURN), 7 đợt sau cờ `community`; đọc khi: làm bất kỳ phần nào của #/community
 - [play-learn](specs/play-learn.md) — Spec vừa chơi vừa học 3/11: benchmark 6 app, lớp phản hồi (âm −16 LUFS, rung, reduced-motion), Thử thách 60 giây trên SRS thật + thách đấu bạn, mốc M1–M3, gate CI; đọc khi: thêm mini-game/âm thanh/hiệu ứng phản hồi
@@ -84,6 +86,7 @@
 - [CREDITS.md](CREDITS.md) — Bảng nguồn dữ liệu và giấy phép (từ điển, mô hình/thư viện tách nền video); đọc khi: thêm dữ liệu/mô hình/giọng mới
 - [CWS-FEATURED.md](CWS-FEATURED.md) — Checklist huy hiệu Featured trên Chrome Web Store: kỹ thuật & tuân thủ, listing & trải nghiệm, cách gửi xét, cách giữ huy hiệu; đọc khi: chuẩn bị listing add-on
 - [CWS-RULES.md](CWS-RULES.md) — Quy tắc Chrome Web Store và quy trình phát hành add-on: không mã từ xa, giới hạn cửa hàng, phát hành tự động, thiết lập workflow, kiểm thử; đọc khi: sửa extension/ hoặc phát hành add-on
+- [plans/addon-ux-plan.md](plans/addon-ux-plan.md) — Kế hoạch UI/UX add-on: 13 brief E0–E12, vùng tệp; đọc khi: chọn việc add-on
 - [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md) — Hệ thiết kế web app + add-on: một họ icon Lucide, token, chuyển động, vi hiệu ứng, thành phần, kiểm tra trước khi ship UI. Chất lượng chỉ đi lên; đọc khi: mọi thay đổi giao diện
 - [STITCH-WEB.md](STITCH-WEB.md) — Thiết kế lại mọi trang web + add-on theo Stitch: 16 loại trang → file sinh trang → màn Stitch, luật port, thứ tự PR; đọc khi: đổi giao diện trang tĩnh/blog/công cụ/add-on
 - [WEB-PAGES](WEB-PAGES.md) — kiểm kê mọi trang không phải app + admin: trạng thái Stitch Kit, screen, PR chủ, cổng web-sweep; đọc khi đổi giao diện trang tĩnh/blog/SEO/pháp lý/admin

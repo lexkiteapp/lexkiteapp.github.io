@@ -8,6 +8,7 @@
 "Cẩn thận dấu (é, è, ç…): {a}":"アクセント記号に注意(é・è・ç など):{a}",
 "Không tải được bài. Kiểm tra mạng rồi thử lại.":"レッスンを読み込めませんでした。接続を確認して、もう一度お試しください。",
 "Kiểm tra trình độ {lang}":"{lang}レベルチェック",
+"Luyện tiếng Hàn":"韓国語の練習",
 "Trình độ {lang} ước tính: {cefr}":"{lang}の推定レベル：{cefr}",
 "{n} câu điền từ từ A1 đến B2. Lexkite xếp bạn vào đúng cấp rồi mở lộ trình {lang} từ cấp đó.":"A1からB2までの穴埋め問題{n}問です。Lexkiteが適切なレベルを判定し、そのレベルから{lang}の学習パスを開きます。",
 "Điền từ còn thiếu":"空所を埋めよう",

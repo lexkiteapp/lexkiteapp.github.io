@@ -79,7 +79,7 @@
           return {
             due: isDue, word: c.word, url: UI.audioFor(c),
             emH: c.image ? `<img src="${esc(c.image)}" alt="" class="w-full h-full object-cover rounded-[13px]" loading="lazy" referrerpolicy="no-referrer">` : esc(c.emoji || '📘'),
-            wordH: `<a class="[color:inherit] hover:underline" href="#/dict/${encodeURIComponent(c.word)}">${esc(c.word)}</a>`, ipa: c.ipa || '', pos: posT(c.pos), mean: App.meanOf(c), ctxH,
+            wordH: `<a class="[color:inherit] hover:underline" style="display:inline-block;padding:12px 0;margin:-12px 0;min-width:44px" href="#/dict/${encodeURIComponent(c.word)}">${esc(c.word)}</a>`, ipa: c.ipa || '', pos: posT(c.pos), mean: App.meanOf(c), ctxH,
             dotsH: dots, mL: `${t('Mức thuộc')}: ${label(k)}`,
             src: [o ? o.name : '', T2 ? T2.name : c.deck || '', isDue && v !== 'due' ? t('Ôn hôm nay') : ''].filter(Boolean).join(' · '),
             retH: pr == null ? '' : `<span class="material-symbols-rounded text-[12px]" aria-hidden="true">${pr >= 85 ? 'trending_up' : pr >= 60 ? 'horizontal_rule' : 'trending_down'}</span> ${pr}%`,

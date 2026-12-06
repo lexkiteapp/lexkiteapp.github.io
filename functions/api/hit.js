@@ -6,6 +6,7 @@
  *   { t:'l', ref, p, lang }                                           → khách từ NGOÀI vào trang tĩnh (js/site-ui.js SRC_JS, ≤ 1 lần/nguồn/30 phút/máy): chỉ đếm, ext_events 'land:<nguồn>:<nước>:<loại trang>:<ngôn ngữ trang>'. Tắt: biến Pages HIT_LAND=0
  *   { t:'vo', c:{f,k,s,s_off,s_wait,s_load,s_fail,s_lang,s_pref,s_part,s_off_{user,probe,ios,mem,cores,remote,state}}, p:'web'|'app'|'ext' } → nguồn giọng THỰC phát (web/js/audio.js flushVo): f file Kokoro dựng sẵn ·
  *     k Kokoro trên máy · s giọng máy (+ lý do) → ext_events 'vo:<k>' + 'vo:<f|k|s>:<p>' (chỉ số đếm; tỷ lệ giọng máy = s/(f+k+s), docs/specs/kokoro-on-device.md §Số đo)
+ *   { t:'mw', ev, eid, c:'y', fbp?, fbc?, url }                                    → Conversions API cho Meta Pixel web (_meta_web.js; cờ meta_pixel, mặc định trống)
  *   { t:'ma', ev:'install'|'activate', iid, ref, c:'y'|'u' }                → đo cài/kích hoạt quảng cáo Meta (_meta_capi.js; cờ ads_meta_capi, mặc định TẮT)
  *   { t:'e', msg, src, line, path, ver }                              → gộp lỗi giống nhau thành 1 dòng + đếm
  *   { t:'x', vid, day, ev:{lookup,save,popup,newtab}, prev:{day, ev}, ver, lang } → add-on Chrome: 1 lượt/ngày/máy → ext_daily (lấy MAX, gửi lại không cộng trùng)
@@ -27,8 +28,9 @@ import { adRows, guardOf } from './_ads.js';
 import { purgeConfig } from './config.js';
 import { readJSON } from './_body.js';
 import { landKey, normRef } from './_cpm.js';
-import { DDL as FUN_DDL, attrStmts, funStmt } from './_funnel.js';
+import { DDL as FUN_DDL, ALTER as FUN_ALTER, attrStmts, funStmt } from './_funnel.js';
 import { handleMa } from './_meta_capi.js';
+import { handleMw } from './_meta_web.js';
 const QUIZ_EV = ['quiz_view', 'quiz_done', 'quiz_cta'];
 // Phễu lần đầu (docs/specs/retention-1211.md §22/11): Welcome → từng bước thiết lập → xong thiết lập → xong bài đầu → quay lại D1/D7 sau bài đầu (welcome.js, onboard.js, remind.js qua App.habTrack, 1 lượt/máy/ngày)
 const ONB_EV = ['onb_welcome', ...['lang', 'goal', 'level', 'target', 'pace', 'ready'].map(k => 'onb_s_' + k), 'onb_done', 'first_win', 'fw_d1', 'fw_d7'];
@@ -145,7 +147,7 @@ const NOT_ROUTE = new Set(['admin']); // trang quản trị không phải "trang
 
 export async function setup(db) {
   if (ready) return;
-  await once(db, 'hit', 4, async () => { // lược đồ: chỉ chạy khi đổi phiên bản (_schema.js) – sửa CREATE/ALTER ở đây thì TĂNG số 1
+  await once(db, 'hit', 5, async () => { // lược đồ: chỉ chạy khi đổi phiên bản (_schema.js) – sửa CREATE/ALTER ở đây thì TĂNG số 1
     await db.batch([
       db.prepare('CREATE TABLE IF NOT EXISTS sessions (sid TEXT PRIMARY KEY, vid TEXT, day TEXT NOT NULL, at INTEGER NOT NULL, country TEXT, ref TEXT, dev TEXT, lang TEXT, plat TEXT, path TEXT, dur INTEGER, pages INTEGER, ret INTEGER) WITHOUT ROWID'),
       db.prepare('CREATE INDEX IF NOT EXISTS sessions_day ON sessions (day)'),
@@ -164,6 +166,7 @@ export async function setup(db) {
     await db.prepare('ALTER TABLE sessions ADD COLUMN bot TEXT').run().catch(() => {}); // loại máy tự động (NULL = người thật)
     await db.prepare('ALTER TABLE sessions ADD COLUMN inp INTEGER').run().catch(() => {}); // INP thật (ms, web-vitals) – cùng dòng phiên, không thêm lượt ghi
     await db.prepare('ALTER TABLE sessions ADD COLUMN cls INTEGER').run().catch(() => {}); // CLS thật × 1000 (web-vitals)
+    for (const q of FUN_ALTER) await db.prepare(q).run().catch(() => {}); // vid_attr: l1/sh/ld/org – phễu theo nguồn (_funnel.js)
     await migrate(db).catch(() => {});
   });
   ready = true;
@@ -210,7 +213,7 @@ export async function adsGuard(db, now = Date.now()) {
   return g;
 }
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost({ request, env, waitUntil }) {
   if (!env.DB) return ok();
   if ((await gate(request, env, 'hit', { who: null })).res) return ok(); // 1 IP gửi dồn dập → bỏ qua im lặng (thống kê không bao giờ làm hỏng app)
   let b; try { b = await readJSON(request, 65536); } catch (e) { return ok(); } // beacon thật chỉ vài KB; vượt trần/Content-Length giả → bỏ qua im lặng
@@ -240,11 +243,11 @@ export async function onRequestPost({ request, env }) {
         const n = Math.min(Math.floor(+v || 0), 200); if (n > 0 && route(k)) batch.push(env.DB.prepare('INSERT INTO pageviews_day (day, path, n) VALUES (?1, ?2, ?3) ON CONFLICT (day, path) DO UPDATE SET n = n + ?3').bind(day, k, n));
       }
       await env.DB.batch(batch);
-      if (!bot && !late && (b.at || b.fl) && !(await limit('at:' + await sha('ip|' + (request.headers.get('CF-Connecting-IP') || '?')), 40, 3600))) { // phễu kênh (_funnel.js)
-        const st = attrStmts(env.DB, { vid, day, ret: b.ret, at: b.at, fl: b.fl, plat: b.plat, lang: b.lang }); if (st.length) await env.DB.batch(st);
+      if (!bot && !late && (b.at || b.fl || b.l1 || b.sh || b.ld) && !(await limit('at:' + await sha('ip|' + (request.headers.get('CF-Connecting-IP') || '?')), 40, 3600))) { // phễu kênh (_funnel.js)
+        const st = attrStmts(env.DB, { vid, day, ret: b.ret, at: b.at, fl: b.fl, l1: b.l1, sh: b.sh, ld: b.ld, ref, plat: b.plat, lang: b.lang }); if (st.length) await env.DB.batch(st);
       }
       // Lưu giữ: ~1/500 lượt ghi phiên dọn số liệu quá 400 ngày (Quản trị xem tối đa 365 ngày) – chính sách riêng tư "chỉ giữ khi cần"
-      if (Math.random() < 0.002) await env.DB.batch([env.DB.prepare('DELETE FROM sessions WHERE day < ?').bind(dayOf(now - 400 * DAY)), /* theo chỉ mục sessions_day – at không có chỉ mục → quét cả bảng (docs/CAPACITY.md) */ env.DB.prepare('DELETE FROM vid_attr WHERE day < ?').bind(dayOf(now - 400 * DAY)), env.DB.prepare('DELETE FROM pageviews_day WHERE day < ?').bind(dayOf(now - 400 * DAY))]);
+      if (Math.random() < 0.002) await env.DB.batch([env.DB.prepare('DELETE FROM sessions WHERE day < ?').bind(dayOf(now - 400 * DAY)), /* theo chỉ mục sessions_day – at không có chỉ mục → quét cả bảng (docs/CAPACITY.md) */ env.DB.prepare('DELETE FROM vid_attr WHERE day < ?').bind(dayOf(now - 400 * DAY)), env.DB.prepare('DELETE FROM vid_attr WHERE org = 1 AND day < ?').bind(dayOf(now - 120 * DAY)), /* dòng org (máy không UTM, W1-1): phễu theo nguồn chỉ cần 8 ngày, giữ 120 */ env.DB.prepare('DELETE FROM pageviews_day WHERE day < ?').bind(dayOf(now - 400 * DAY))]);
     } else if (b.t === 'l') {
       // Khách từ ngoài vào trang tĩnh: sessions chỉ ghi app nên lượt Google vào blog/từ điển trước đây không để lại dấu. Không lưu URL/IP/vid; 1 dòng ghi/lượt, số dòng/ngày theo lượng khách thật.
       if (env.HIT_LAND === '0' || devOrigin(request)) return ok();
@@ -299,6 +302,10 @@ export async function onRequestPost({ request, env }) {
     } else if (b.t === 'ma' && !devOrigin(request)) {
       // 📣 Đo cài đặt/kích hoạt cho quảng cáo Meta (functions/api/_meta_capi.js, docs/META-ADS.md): cờ ads_meta_capi mặc định TẮT → không ghi gì
       await handleMa(b, { env, db: env.DB, country: request.cf && request.cf.country, now, day: dayOf(now), limited: async () => !!(await limit('hma:' + await sha('ip|' + (request.headers.get('CF-Connecting-IP') || '?')), 20, 3600)) });
+    } else if (b.t === 'mw' && !devOrigin(request)) {
+      // 📣 Conversions API web (functions/api/_meta_web.js, docs/META-WEB.md): cờ config meta_pixel (mã Pixel) mặc định trống → không gửi gì
+      const mw = handleMw(b, { env, db: env.DB, now, hdr: { ip: request.headers.get('CF-Connecting-IP') || '', ua: request.headers.get('User-Agent') || '' }, limited: async () => !!(await limit('hmw:' + await sha('ip|' + (request.headers.get('CF-Connecting-IP') || '?')), 40, 3600)) });
+      if (waitUntil) waitUntil(mw); else await mw; // không giữ phản hồi beacon chờ Graph API
     } else if (b.t === 'e' && b.msg && !devOrigin(request)) {
       const msg = cut(b.msg, 300), src = cut(b.src, 200) + (b.line ? ':' + (+b.line || 0) : '');
       await env.DB.prepare('INSERT INTO errors (h, msg, src, path, ver, n, first, last) VALUES (?1, ?2, ?3, ?4, ?5, 1, ?6, ?6) ON CONFLICT (h) DO UPDATE SET n = n + 1, last = ?6, path = ?4, ver = ?5')

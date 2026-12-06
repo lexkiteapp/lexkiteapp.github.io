@@ -17,7 +17,7 @@ qualityScore: 93
 ---
 The **TOEIC test format** for Listening & Reading is simple to summarize: 200 multiple-choice questions in about two hours, split into a Listening section (about 45 minutes, 100 questions, Parts 1–4) and a Reading section (75 minutes, 100 questions, Parts 5–7). Your score ranges from 10 to 990. Knowing exactly what each part tests, and how long you can afford to spend on it, is the fastest way to stop losing points to the clock rather than to your English.
 
-(TOEIC is a trademark of its owner, ETS. Lexkite is not affiliated with ETS, and all practice questions below are our own.)
+(TOEIC is a trademark of its owner, ETS. Lexkite is not affiliated with ETS, and all practice questions below are our own.) Once you know the format, set a target by reading [what counts as a good TOEIC score](/en/blog/what-is-a-good-toeic-score/) for your goal.
 
 ## TOEIC test format at a glance
 

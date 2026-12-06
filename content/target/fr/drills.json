@@ -34,6 +34,83 @@
      "sont"
     ],
     "en": "Are you French?"
+   },
+   {
+    "s": "Elle ___ professeure de maths à Nantes.",
+    "a": "est",
+    "o": [
+     "est",
+     "suis",
+     "êtes",
+     "sont"
+    ],
+    "en": "She is a maths teacher in Nantes."
+   },
+   {
+    "s": "Je ___ très fatigué ce soir.",
+    "a": "suis",
+    "o": [
+     "est",
+     "sommes",
+     "es",
+     "suis"
+    ],
+    "en": "I am very tired this evening."
+   },
+   {
+    "s": "Tu ___ en retard, Paul !",
+    "a": "es",
+    "o": [
+     "est",
+     "suis",
+     "êtes",
+     "es"
+    ],
+    "en": "You are late, Paul!"
+   },
+   {
+    "s": "Mes parents ___ au travail aujourd'hui.",
+    "a": "sont",
+    "o": [
+     "ont",
+     "sont",
+     "est",
+     "sommes"
+    ],
+    "en": "My parents are at work today."
+   },
+   {
+    "s": "Vous ___ de Marseille, madame ?",
+    "a": "êtes",
+    "o": [
+     "sont",
+     "êtes",
+     "sommes",
+     "est"
+    ],
+    "en": "Are you from Marseille, madam?"
+   },
+   {
+    "s": "Nous ___ contents de vous voir.",
+    "a": "sommes",
+    "o": [
+     "suis",
+     "êtes",
+     "sommes",
+     "sont"
+    ],
+    "en": "We are happy to see you."
+   },
+   {
+    "s": "Où ___ la gare, s'il vous plaît ?",
+    "a": "est",
+    "o": [
+     "es",
+     "est",
+     "sont",
+     "suis"
+    ],
+    "en": "Where is the station, please?"
    }
   ],
   "avoir-present": [
@@ -69,6 +146,83 @@
      "avez"
     ],
     "en": "They have a dog."
+   },
+   {
+    "s": "Ma sœur ___ vingt ans.",
+    "a": "a",
+    "o": [
+     "as",
+     "ai",
+     "a",
+     "ont"
+    ],
+    "en": "My sister is twenty years old."
+   },
+   {
+    "s": "Vous ___ des enfants, monsieur ?",
+    "a": "avez",
+    "o": [
+     "avez",
+     "as",
+     "ont",
+     "avons"
+    ],
+    "en": "Do you have children, sir?"
+   },
+   {
+    "s": "Nous ___ très faim ce midi.",
+    "a": "avons",
+    "o": [
+     "sommes",
+     "ont",
+     "avons",
+     "avez"
+    ],
+    "en": "We are very hungry at lunchtime."
+   },
+   {
+    "s": "Tu ___ un portable, Marie ?",
+    "a": "as",
+    "o": [
+     "a",
+     "ai",
+     "avez",
+     "as"
+    ],
+    "en": "Do you have a mobile phone, Marie?"
+   },
+   {
+    "s": "Mes voisins ___ deux chats noirs.",
+    "a": "ont",
+    "o": [
+     "avons",
+     "avez",
+     "ont",
+     "a"
+    ],
+    "en": "My neighbours have two black cats."
+   },
+   {
+    "s": "Demain, j'___ un examen important.",
+    "a": "ai",
+    "o": [
+     "as",
+     "ont",
+     "ai",
+     "a"
+    ],
+    "en": "Tomorrow I have an important exam."
+   },
+   {
+    "s": "Léa ___ les yeux bleus et les cheveux longs.",
+    "a": "a",
+    "o": [
+     "avons",
+     "a",
+     "ai",
+     "as"
+    ],
+    "en": "Léa has blue eyes and long hair."
    }
   ],
   "il-y-a": [
@@ -104,6 +258,83 @@
      "de"
     ],
     "en": "There is a car in front of the house."
+   },
+   {
+    "s": "Dans ma classe, il y ___ vingt élèves.",
+    "a": "a",
+    "o": [
+     "ont",
+     "a",
+     "est",
+     "as"
+    ],
+    "en": "In my class there are twenty pupils."
+   },
+   {
+    "s": "Dans mon quartier, il ___ a une boulangerie.",
+    "a": "y",
+    "o": [
+     "lui",
+     "y",
+     "ça",
+     "là"
+    ],
+    "en": "In my neighbourhood there is a bakery."
+   },
+   {
+    "s": "Est-ce qu'il y a ___ banque près d'ici ?",
+    "a": "une",
+    "o": [
+     "des",
+     "une",
+     "du",
+     "un"
+    ],
+    "en": "Is there a bank near here?"
+   },
+   {
+    "s": "Il n'y a ___ de bus le dimanche matin.",
+    "a": "pas",
+    "o": [
+     "non",
+     "pas",
+     "rien",
+     "personne"
+    ],
+    "en": "There is no bus on Sunday morning."
+   },
+   {
+    "s": "Qu'est-ce qu'il y ___ dans ton sac ?",
+    "a": "a",
+    "o": [
+     "as",
+     "est",
+     "a",
+     "ont"
+    ],
+    "en": "What is in your bag?"
+   },
+   {
+    "s": "Sur le bureau, il y a ___ stylos et un cahier.",
+    "a": "des",
+    "o": [
+     "des",
+     "les",
+     "de",
+     "du"
+    ],
+    "en": "On the desk there are some pens and a notebook."
+   },
+   {
+    "s": "Dans la rue, il y a beaucoup ___ voitures.",
+    "a": "de",
+    "o": [
+     "les",
+     "des",
+     "de",
+     "du"
+    ],
+    "en": "In the street there are a lot of cars."
    }
   ],
   "art-defini": [
@@ -139,6 +370,83 @@
      "des"
     ],
     "en": "I like music."
+   },
+   {
+    "s": "___ enfants jouent dans le parc.",
+    "a": "Les",
+    "o": [
+     "Le",
+     "Les",
+     "La",
+     "L'"
+    ],
+    "en": "The children are playing in the park."
+   },
+   {
+    "s": "Où est ___ clé de la maison ?",
+    "a": "la",
+    "o": [
+     "les",
+     "l'",
+     "le",
+     "la"
+    ],
+    "en": "Where is the house key?"
+   },
+   {
+    "s": "Mon frère adore ___ chocolat.",
+    "a": "le",
+    "o": [
+     "l'",
+     "le",
+     "la",
+     "les"
+    ],
+    "en": "My brother loves chocolate."
+   },
+   {
+    "s": "___ train pour Lyon part à huit heures.",
+    "a": "Le",
+    "o": [
+     "Le",
+     "Les",
+     "La",
+     "L'"
+    ],
+    "en": "The train to Lyon leaves at eight o'clock."
+   },
+   {
+    "s": "Nous aimons beaucoup ___ vacances d'été.",
+    "a": "les",
+    "o": [
+     "la",
+     "l'",
+     "le",
+     "les"
+    ],
+    "en": "We really like the summer holidays."
+   },
+   {
+    "s": "Nous aimons beaucoup ___ musique classique.",
+    "a": "la",
+    "o": [
+     "l'",
+     "la",
+     "les",
+     "le"
+    ],
+    "en": "We like classical music a lot."
+   },
+   {
+    "s": "Paris est ___ capitale de la France.",
+    "a": "la",
+    "o": [
+     "les",
+     "le",
+     "l'",
+     "la"
+    ],
+    "en": "Paris is the capital of France."
    }
   ],
   "art-indefini": [
@@ -174,6 +482,83 @@
      "de"
     ],
     "en": "I'm looking for an apartment."
+   },
+   {
+    "s": "Il y a ___ restaurant italien dans cette rue.",
+    "a": "un",
+    "o": [
+     "un",
+     "une",
+     "de",
+     "des"
+    ],
+    "en": "There is an Italian restaurant on this street."
+   },
+   {
+    "s": "Elle porte ___ robe verte aujourd'hui.",
+    "a": "une",
+    "o": [
+     "de",
+     "une",
+     "un",
+     "des"
+    ],
+    "en": "She is wearing a green dress today."
+   },
+   {
+    "s": "Nous avons ___ amis à Bordeaux.",
+    "a": "des",
+    "o": [
+     "de",
+     "des",
+     "un",
+     "une"
+    ],
+    "en": "We have friends in Bordeaux."
+   },
+   {
+    "s": "Il achète ___ journal et un stylo.",
+    "a": "un",
+    "o": [
+     "une",
+     "des",
+     "un",
+     "de"
+    ],
+    "en": "He buys a newspaper and a pen."
+   },
+   {
+    "s": "J'ai ___ idée : allons au cinéma !",
+    "a": "une",
+    "o": [
+     "une",
+     "un",
+     "de",
+     "des"
+    ],
+    "en": "I have an idea: let's go to the cinema!"
+   },
+   {
+    "s": "Sophie a ___ chien et deux chats.",
+    "a": "un",
+    "o": [
+     "un",
+     "des",
+     "de",
+     "une"
+    ],
+    "en": "Sophie has a dog and two cats."
+   },
+   {
+    "s": "Dans la cuisine, il y a ___ tomates et des œufs.",
+    "a": "des",
+    "o": [
+     "de",
+     "une",
+     "un",
+     "des"
+    ],
+    "en": "In the kitchen there are some tomatoes and some eggs."
    }
   ],
   "gender-nouns": [
@@ -209,6 +594,83 @@
      "des"
     ],
     "en": "Here is an important question."
+   },
+   {
+    "s": "___ information est importante pour tout le monde.",
+    "a": "Cette",
+    "o": [
+     "Ce",
+     "Cet",
+     "Cette",
+     "Ces"
+    ],
+    "en": "This information is important for everyone."
+   },
+   {
+    "s": "Nous visitons ___ monument célèbre.",
+    "a": "un",
+    "o": [
+     "un",
+     "des",
+     "la",
+     "une"
+    ],
+    "en": "We are visiting a famous monument."
+   },
+   {
+    "s": "Il envoie ___ message à son ami.",
+    "a": "un",
+    "o": [
+     "une",
+     "la",
+     "un",
+     "des"
+    ],
+    "en": "He sends a message to his friend."
+   },
+   {
+    "s": "Ils regardent ___ télévision le soir.",
+    "a": "la",
+    "o": [
+     "un",
+     "le",
+     "les",
+     "la"
+    ],
+    "en": "They watch television in the evening."
+   },
+   {
+    "s": "___ chaleur est très forte en août.",
+    "a": "La",
+    "o": [
+     "Les",
+     "Le",
+     "Un",
+     "La"
+    ],
+    "en": "The heat is very strong in August."
+   },
+   {
+    "s": "Ma sœur adore ___ fromage.",
+    "a": "le",
+    "o": [
+     "le",
+     "une",
+     "la",
+     "les"
+    ],
+    "en": "My sister loves cheese."
+   },
+   {
+    "s": "Nous avons ___ problème de voiture.",
+    "a": "un",
+    "o": [
+     "des",
+     "la",
+     "un",
+     "une"
+    ],
+    "en": "We have a car problem."
    }
   ],
   "plural-regular": [
@@ -241,6 +703,76 @@
      "stylo"
     ],
     "en": "The books are on the table."
+   },
+   {
+    "s": "Mes ___ habitent à Toulouse.",
+    "a": "cousins",
+    "o": [
+     "cousins",
+     "cousine",
+     "cousin"
+    ],
+    "en": "My cousins live in Toulouse."
+   },
+   {
+    "s": "Elle mange deux ___ au petit déjeuner.",
+    "a": "pommes",
+    "o": [
+     "pomme",
+     "pommier",
+     "pommes"
+    ],
+    "en": "She eats two apples for breakfast."
+   },
+   {
+    "s": "Il y a cinq ___ dans la classe.",
+    "a": "tables",
+    "o": [
+     "table",
+     "tables",
+     "tableau"
+    ],
+    "en": "There are five tables in the classroom."
+   },
+   {
+    "s": "Les ___ de Lucie sont très gentils.",
+    "a": "voisins",
+    "o": [
+     "voisins",
+     "voisin",
+     "voisine"
+    ],
+    "en": "Lucie's neighbours are very kind."
+   },
+   {
+    "s": "Nous avons deux grandes ___.",
+    "a": "chambres",
+    "o": [
+     "chambre",
+     "salon",
+     "chambres"
+    ],
+    "en": "We have two big bedrooms."
+   },
+   {
+    "s": "Les ___ jouent dans la cour.",
+    "a": "élèves",
+    "o": [
+     "élèves",
+     "élevé",
+     "élève"
+    ],
+    "en": "The pupils are playing in the playground."
+   },
+   {
+    "s": "Ma mère a trois ___ : Paul, Anne et Luc.",
+    "a": "enfants",
+    "o": [
+     "enfant",
+     "enfance",
+     "enfants"
+    ],
+    "en": "My mother has three children: Paul, Anne and Luc."
    }
   ],
   "plural-irregular": [
@@ -273,6 +805,76 @@
      "animé"
     ],
     "en": "We have two animals at home."
+   },
+   {
+    "s": "Elle a de longs ___ bruns.",
+    "a": "cheveux",
+    "o": [
+     "cheveux",
+     "chevaux",
+     "cheveu"
+    ],
+    "en": "She has long brown hair."
+   },
+   {
+    "s": "Il y a quatre ___ dans le champ.",
+    "a": "chevaux",
+    "o": [
+     "cheveux",
+     "cheval",
+     "chevaux"
+    ],
+    "en": "There are four horses in the field."
+   },
+   {
+    "s": "Pour la fête, ils achètent deux ___ au chocolat.",
+    "a": "gâteaux",
+    "o": [
+     "gâteau",
+     "gâteaux",
+     "gâteaus"
+    ],
+    "en": "For the party, they buy two chocolate cakes."
+   },
+   {
+    "s": "Elle a de beaux ___ bleus.",
+    "a": "yeux",
+    "o": [
+     "yeux",
+     "œil",
+     "eux"
+    ],
+    "en": "She has beautiful blue eyes."
+   },
+   {
+    "s": "Ces ___ de Noël sont très beaux.",
+    "a": "cadeaux",
+    "o": [
+     "cadeaux",
+     "cadeaus",
+     "cadeau"
+    ],
+    "en": "These Christmas presents are very beautiful."
+   },
+   {
+    "s": "Il y a trois ___ dans cette grande ville : on y soigne tous les malades.",
+    "a": "hôpitaux",
+    "o": [
+     "hôpital",
+     "hôpitaux",
+     "hôpitals"
+    ],
+    "en": "There are three hospitals in this big city: they treat all the sick."
+   },
+   {
+    "s": "Il y a de beaux ___ dans ce musée.",
+    "a": "tableaux",
+    "o": [
+     "tableaux",
+     "tables",
+     "tableau"
+    ],
+    "en": "There are beautiful paintings in this museum."
    }
   ],
   "elision-basic": [
@@ -308,6 +910,83 @@
      "ni"
     ],
     "en": "I don't like fish."
+   },
+   {
+    "s": "Tu ___as pas faim ?",
+    "a": "n'",
+    "o": [
+     "ne",
+     "te",
+     "n'",
+     "ni"
+    ],
+    "en": "Aren't you hungry?"
+   },
+   {
+    "s": "___homme parle avec mon père.",
+    "a": "L'",
+    "o": [
+     "Le",
+     "L'",
+     "La",
+     "Les"
+    ],
+    "en": "The man is talking with my father."
+   },
+   {
+    "s": "Je pense ___il va pleuvoir demain.",
+    "a": "qu'",
+    "o": [
+     "qui",
+     "qu'",
+     "que",
+     "quoi"
+    ],
+    "en": "I think it is going to rain tomorrow."
+   },
+   {
+    "s": "Moi, ___habite à Nice depuis deux ans.",
+    "a": "j'",
+    "o": [
+     "ma",
+     "me",
+     "je",
+     "j'"
+    ],
+    "en": "As for me, I have lived in Nice for two years."
+   },
+   {
+    "s": "Elle a beaucoup ___amis à Paris.",
+    "a": "d'",
+    "o": [
+     "du",
+     "de",
+     "d'",
+     "des"
+    ],
+    "en": "She has a lot of friends in Paris."
+   },
+   {
+    "s": "Elle ___appelle Camille.",
+    "a": "s'",
+    "o": [
+     "te",
+     "me",
+     "se",
+     "s'"
+    ],
+    "en": "Her name is Camille."
+   },
+   {
+    "s": "Regarde, ___est mon ami Paul !",
+    "a": "c'",
+    "o": [
+     "c'",
+     "se",
+     "ce",
+     "ça"
+    ],
+    "en": "Look, that is my friend Paul!"
    }
   ],
   "contractions-au-du": [
@@ -343,6 +1022,83 @@
      "des"
     ],
     "en": "The teacher's book is here."
+   },
+   {
+    "s": "Elle revient ___ supermarché avec du pain.",
+    "a": "du",
+    "o": [
+     "aux",
+     "du",
+     "des",
+     "de"
+    ],
+    "en": "She is coming back from the supermarket with some bread."
+   },
+   {
+    "s": "Nous donnons des fleurs ___ professeurs.",
+    "a": "aux",
+    "o": [
+     "du",
+     "à",
+     "aux",
+     "au"
+    ],
+    "en": "We give flowers to the teachers."
+   },
+   {
+    "s": "Les enfants jouent ___ parc après l'école.",
+    "a": "au",
+    "o": [
+     "du",
+     "au",
+     "aux",
+     "à"
+    ],
+    "en": "The children play in the park after school."
+   },
+   {
+    "s": "Voici les clés ___ voisins.",
+    "a": "des",
+    "o": [
+     "au",
+     "des",
+     "de",
+     "du"
+    ],
+    "en": "Here are the neighbours' keys."
+   },
+   {
+    "s": "Je parle ___ directeur demain matin.",
+    "a": "au",
+    "o": [
+     "de",
+     "aux",
+     "au",
+     "à"
+    ],
+    "en": "I am speaking to the director tomorrow morning."
+   },
+   {
+    "s": "Je pose une question ___ étudiantes.",
+    "a": "aux",
+    "o": [
+     "à",
+     "du",
+     "aux",
+     "au"
+    ],
+    "en": "I ask the female students a question."
+   },
+   {
+    "s": "La porte ___ salon est ouverte.",
+    "a": "du",
+    "o": [
+     "du",
+     "de",
+     "aux",
+     "des"
+    ],
+    "en": "The living room door is open."
    }
   ],
   "partitif": [
@@ -378,6 +1134,83 @@
      "de"
     ],
     "en": "We buy some vegetables."
+   },
+   {
+    "s": "Au petit déjeuner, je mange ___ pain et de la confiture.",
+    "a": "du",
+    "o": [
+     "des",
+     "du",
+     "au",
+     "de"
+    ],
+    "en": "For breakfast I eat some bread and jam."
+   },
+   {
+    "s": "Pour la fête, nous préparons ___ salade.",
+    "a": "de la",
+    "o": [
+     "de le",
+     "à la",
+     "de la",
+     "de les"
+    ],
+    "en": "For the party, we are preparing some salad."
+   },
+   {
+    "s": "Tu veux ___ thé ou un jus d'orange ?",
+    "a": "du",
+    "o": [
+     "au",
+     "des",
+     "de",
+     "du"
+    ],
+    "en": "Do you want some tea or an orange juice?"
+   },
+   {
+    "s": "Dans ce gâteau, il y a ___ œufs et du sucre.",
+    "a": "des",
+    "o": [
+     "des",
+     "aux",
+     "de",
+     "du"
+    ],
+    "en": "In this cake there are some eggs and some sugar."
+   },
+   {
+    "s": "Pour faire des crêpes, il faut ___ farine et du lait.",
+    "a": "de la",
+    "o": [
+     "de le",
+     "à la",
+     "de les",
+     "de la"
+    ],
+    "en": "To make pancakes, you need flour and milk."
+   },
+   {
+    "s": "Nous mangeons ___ riz avec du poulet.",
+    "a": "du",
+    "o": [
+     "des",
+     "au",
+     "du",
+     "de"
+    ],
+    "en": "We are eating rice with chicken."
+   },
+   {
+    "s": "Les enfants mangent ___ pâtes au dîner.",
+    "a": "des",
+    "o": [
+     "du",
+     "de",
+     "des",
+     "aux"
+    ],
+    "en": "The children eat pasta for dinner."
    }
   ],
   "de-negation": [
@@ -413,6 +1246,83 @@
      "de la"
     ],
     "en": "We don't have a car."
+   },
+   {
+    "s": "Je n'ai pas ___ frère, seulement deux sœurs.",
+    "a": "de",
+    "o": [
+     "des",
+     "de",
+     "du",
+     "un"
+    ],
+    "en": "I don't have a brother, only two sisters."
+   },
+   {
+    "s": "Elle ne boit jamais ___ café le soir.",
+    "a": "de",
+    "o": [
+     "le",
+     "des",
+     "du",
+     "de"
+    ],
+    "en": "She never drinks coffee in the evening."
+   },
+   {
+    "s": "Il n'y a plus ___ pain pour le petit déjeuner.",
+    "a": "de",
+    "o": [
+     "des",
+     "un",
+     "de",
+     "du"
+    ],
+    "en": "There is no more bread for breakfast."
+   },
+   {
+    "s": "Elle n'achète jamais ___ bonbons.",
+    "a": "de",
+    "o": [
+     "du",
+     "les",
+     "des",
+     "de"
+    ],
+    "en": "She never buys sweets."
+   },
+   {
+    "s": "Ils n'ont pas ___ chien, seulement des poissons.",
+    "a": "de",
+    "o": [
+     "un",
+     "du",
+     "de",
+     "des"
+    ],
+    "en": "They don't have a dog, only fish."
+   },
+   {
+    "s": "Je ne prends pas ___ sucre dans mon thé.",
+    "a": "de",
+    "o": [
+     "des",
+     "de",
+     "un",
+     "du"
+    ],
+    "en": "I don't take sugar in my tea."
+   },
+   {
+    "s": "Ce soir, nous n'avons pas ___ pain : allons à la boulangerie.",
+    "a": "de",
+    "o": [
+     "des",
+     "du",
+     "le",
+     "de"
+    ],
+    "en": "Tonight we have no bread: let's go to the bakery."
    }
   ],
   "adj-agreement": [
@@ -448,6 +1358,83 @@
      "heureuses"
     ],
     "en": "These girls are happy."
+   },
+   {
+    "s": "Ma mère est très ___ ce matin.",
+    "a": "fatiguée",
+    "o": [
+     "fatigués",
+     "fatiguées",
+     "fatiguée",
+     "fatigué"
+    ],
+    "en": "My mother is very tired this morning."
+   },
+   {
+    "s": "Mes frères sont ___ et sportifs.",
+    "a": "grands",
+    "o": [
+     "grandes",
+     "grande",
+     "grand",
+     "grands"
+    ],
+    "en": "My brothers are tall and sporty."
+   },
+   {
+    "s": "Cette maison est ___, mais très confortable.",
+    "a": "petite",
+    "o": [
+     "petites",
+     "petit",
+     "petits",
+     "petite"
+    ],
+    "en": "This house is small, but very comfortable."
+   },
+   {
+    "s": "Les chaussures de Paul sont ___.",
+    "a": "noires",
+    "o": [
+     "noirs",
+     "noir",
+     "noires",
+     "noire"
+    ],
+    "en": "Paul's shoes are black."
+   },
+   {
+    "s": "Mon voisin est un homme très ___.",
+    "a": "gentil",
+    "o": [
+     "gentilles",
+     "gentils",
+     "gentille",
+     "gentil"
+    ],
+    "en": "My neighbour is a very kind man."
+   },
+   {
+    "s": "Léa et Sara sont ___ de leurs résultats.",
+    "a": "fières",
+    "o": [
+     "fiers",
+     "fières",
+     "fier",
+     "fière"
+    ],
+    "en": "Léa and Sara are proud of their results."
+   },
+   {
+    "s": "Nous avons une voiture ___.",
+    "a": "neuve",
+    "o": [
+     "neuve",
+     "neufs",
+     "neuf",
+     "neuves"
+    ],
+    "en": "We have a new car."
    }
   ],
   "adj-position": [
@@ -483,6 +1470,83 @@
      "grandes"
     ],
     "en": "Paul has a big dog."
+   },
+   {
+    "s": "Mon frère habite dans une ___ maison près de la mer.",
+    "a": "grande",
+    "o": [
+     "grand",
+     "grandes",
+     "grande",
+     "grands"
+    ],
+    "en": "My brother lives in a big house near the sea."
+   },
+   {
+    "s": "Nous avons un chat ___ qui dort toute la journée.",
+    "a": "noir",
+    "o": [
+     "noir",
+     "noire",
+     "noirs",
+     "noires"
+    ],
+    "en": "We have a black cat that sleeps all day."
+   },
+   {
+    "s": "Ce sont de ___ enfants : ils sont très gentils.",
+    "a": "bons",
+    "o": [
+     "bonnes",
+     "bonne",
+     "bons",
+     "bon"
+    ],
+    "en": "They are good children: they are very kind."
+   },
+   {
+    "s": "Léa lit un livre ___ sur l'histoire de Paris.",
+    "a": "intéressant",
+    "o": [
+     "intéressante",
+     "intéressant",
+     "intéressantes",
+     "intéressants"
+    ],
+    "en": "Léa is reading an interesting book about the history of Paris."
+   },
+   {
+    "s": "Ils ont deux ___ filles.",
+    "a": "jolies",
+    "o": [
+     "jolie",
+     "joli",
+     "jolies",
+     "jolis"
+    ],
+    "en": "They have two pretty daughters."
+   },
+   {
+    "s": "Je cherche un restaurant ___ près d'ici.",
+    "a": "italien",
+    "o": [
+     "italien",
+     "italiens",
+     "italiennes",
+     "italienne"
+    ],
+    "en": "I'm looking for an Italian restaurant near here."
+   },
+   {
+    "s": "Emma a acheté une ___ jupe verte.",
+    "a": "petite",
+    "o": [
+     "petites",
+     "petite",
+     "petit",
+     "petits"
+    ],
+    "en": "Emma bought a small green skirt."
    }
   ],
   "possessifs": [
@@ -518,6 +1582,83 @@
      "sa"
     ],
     "en": "The children are looking for their shoes."
+   },
+   {
+    "s": "Pierre aime beaucoup ___ sœur.",
+    "a": "sa",
+    "o": [
+     "sa",
+     "ses",
+     "son",
+     "leur"
+    ],
+    "en": "Pierre likes his sister a lot."
+   },
+   {
+    "s": "Julie, tu as ___ passeport avec toi ? Moi, j'ai déjà le mien.",
+    "a": "ton",
+    "o": [
+     "ta",
+     "tes",
+     "ton",
+     "mes"
+    ],
+    "en": "Julie, do you have your passport with you? I already have mine."
+   },
+   {
+    "s": "Mes parents vendent ___ voiture parce qu'elle est trop vieille pour eux.",
+    "a": "leur",
+    "o": [
+     "notre",
+     "sa",
+     "leurs",
+     "leur"
+    ],
+    "en": "My parents are selling their car because it is too old for them."
+   },
+   {
+    "s": "Vous avez oublié ___ parapluie, monsieur.",
+    "a": "votre",
+    "o": [
+     "votre",
+     "notre",
+     "vos",
+     "ton"
+    ],
+    "en": "You forgot your umbrella, sir."
+   },
+   {
+    "s": "Mon mari et moi, nous invitons ___ amis ce week-end.",
+    "a": "nos",
+    "o": [
+     "notre",
+     "leurs",
+     "mes",
+     "nos"
+    ],
+    "en": "My husband and I are inviting our friends this weekend."
+   },
+   {
+    "s": "Je range ___ chambre tous les samedis.",
+    "a": "ma",
+    "o": [
+     "mes",
+     "ma",
+     "mon",
+     "sa"
+    ],
+    "en": "I tidy my room every Saturday."
+   },
+   {
+    "s": "Elle présente ___ amie Clara à ses parents.",
+    "a": "son",
+    "o": [
+     "sa",
+     "ses",
+     "son",
+     "leur"
+    ],
+    "en": "She introduces her friend Clara to her parents."
    }
   ],
   "demonstratifs": [
@@ -553,6 +1694,83 @@
      "Cet"
     ],
     "en": "These children are kind."
+   },
+   {
+    "s": "___ hôtel est très confortable.",
+    "a": "Cet",
+    "o": [
+     "Cette",
+     "Ce",
+     "Cet",
+     "Ces"
+    ],
+    "en": "This hotel is very comfortable."
+   },
+   {
+    "s": "Je n'aime pas ___ chaussures : elles sont trop petites.",
+    "a": "ces",
+    "o": [
+     "ce",
+     "cette",
+     "cet",
+     "ces"
+    ],
+    "en": "I don't like these shoes: they are too small."
+   },
+   {
+    "s": "Tu connais ___ homme, là-bas ?",
+    "a": "cet",
+    "o": [
+     "ces",
+     "cette",
+     "ce",
+     "cet"
+    ],
+    "en": "Do you know that man over there?"
+   },
+   {
+    "s": "___ soir, nous mangeons chez des amis.",
+    "a": "Ce",
+    "o": [
+     "Cette",
+     "Ce",
+     "Ces",
+     "Cet"
+    ],
+    "en": "Tonight, we are eating at friends' house."
+   },
+   {
+    "s": "Combien coûte ___ sac noir ?",
+    "a": "ce",
+    "o": [
+     "ce",
+     "cette",
+     "ces",
+     "cet"
+    ],
+    "en": "How much does this black bag cost?"
+   },
+   {
+    "s": "Elle adore ___ chanson, mais pas l'autre.",
+    "a": "cette",
+    "o": [
+     "cette",
+     "ces",
+     "cet",
+     "ce"
+    ],
+    "en": "She loves this song, but not the other one."
+   },
+   {
+    "s": "Regarde ___ beaux arbres dans le parc !",
+    "a": "ces",
+    "o": [
+     "ces",
+     "cette",
+     "ce",
+     "cet"
+    ],
+    "en": "Look at those beautiful trees in the park!"
    }
   ],
   "pres-er": [
@@ -588,6 +1806,83 @@
      "chantent"
     ],
     "en": "You sing very well."
+   },
+   {
+    "s": "Marie ___ à Lyon depuis deux ans.",
+    "a": "habite",
+    "o": [
+     "habites",
+     "habitons",
+     "habitent",
+     "habite"
+    ],
+    "en": "Marie has lived in Lyon for two years."
+   },
+   {
+    "s": "Tu ___ beaucoup de films le week-end ?",
+    "a": "regardes",
+    "o": [
+     "regarde",
+     "regardent",
+     "regardes",
+     "regardez"
+    ],
+    "en": "Do you watch a lot of films at the weekend?"
+   },
+   {
+    "s": "Mes voisins ___ toujours très fort le soir.",
+    "a": "chantent",
+    "o": [
+     "chantent",
+     "chante",
+     "chantez",
+     "chantons"
+    ],
+    "en": "My neighbours always sing very loudly in the evening."
+   },
+   {
+    "s": "Je ___ un café avec du lait.",
+    "a": "commande",
+    "o": [
+     "commande",
+     "commandons",
+     "commandes",
+     "commandent"
+    ],
+    "en": "I'm ordering a coffee with milk."
+   },
+   {
+    "s": "Vous ___ du piano depuis quand ?",
+    "a": "jouez",
+    "o": [
+     "jouent",
+     "joues",
+     "jouez",
+     "jouons"
+    ],
+    "en": "How long have you been playing the piano?"
+   },
+   {
+    "s": "Nous ___ nos amis à la gare à six heures.",
+    "a": "retrouvons",
+    "o": [
+     "retrouvons",
+     "retrouvez",
+     "retrouve",
+     "retrouvent"
+    ],
+    "en": "We meet our friends at the station at six o'clock."
+   },
+   {
+    "s": "Thomas ___ toujours son vélo devant la maison.",
+    "a": "laisse",
+    "o": [
+     "laisses",
+     "laissons",
+     "laissent",
+     "laisse"
+    ],
+    "en": "Thomas always leaves his bike in front of the house."
    }
   ],
   "pres-ir-re": [
@@ -623,6 +1918,83 @@
      "attendez"
     ],
     "en": "They are waiting for the train."
+   },
+   {
+    "s": "Les enfants ___ leurs devoirs avant le dîner.",
+    "a": "finissent",
+    "o": [
+     "finissez",
+     "finissons",
+     "finit",
+     "finissent"
+    ],
+    "en": "The children finish their homework before dinner."
+   },
+   {
+    "s": "Tu ___ tes amis devant le cinéma ?",
+    "a": "attends",
+    "o": [
+     "attends",
+     "attendez",
+     "attend",
+     "attendons"
+    ],
+    "en": "Are you waiting for your friends in front of the cinema?"
+   },
+   {
+    "s": "Mon père ___ des légumes au marché.",
+    "a": "vend",
+    "o": [
+     "vends",
+     "vend",
+     "vendent",
+     "vendons"
+    ],
+    "en": "My father sells vegetables at the market."
+   },
+   {
+    "s": "Vous ___ toujours votre assiette, bravo !",
+    "a": "finissez",
+    "o": [
+     "finis",
+     "finissez",
+     "finissons",
+     "finissent"
+    ],
+    "en": "You always finish your plate, well done!"
+   },
+   {
+    "s": "Je ne ___ pas à ses messages.",
+    "a": "réponds",
+    "o": [
+     "répondez",
+     "répond",
+     "réponds",
+     "répondons"
+    ],
+    "en": "I don't reply to his messages."
+   },
+   {
+    "s": "Nous ___ un cadeau pour Anna.",
+    "a": "choisissons",
+    "o": [
+     "choisissons",
+     "choisissez",
+     "choisit",
+     "choisissent"
+    ],
+    "en": "We are choosing a present for Anna."
+   },
+   {
+    "s": "Elle ___ le train de dix heures : il est en retard.",
+    "a": "attend",
+    "o": [
+     "attends",
+     "attendons",
+     "attend",
+     "attendent"
+    ],
+    "en": "She is waiting for the ten o'clock train: it is late."
    }
   ],
   "pres-irreguliers": [
@@ -658,6 +2030,83 @@
      "prenez"
     ],
     "en": "They take the bus in the morning."
+   },
+   {
+    "s": "Léa ___ à l'école à pied.",
+    "a": "va",
+    "o": [
+     "va",
+     "vas",
+     "vais",
+     "vont"
+    ],
+    "en": "Léa goes to school on foot."
+   },
+   {
+    "s": "Vous ___ de quel pays, madame ?",
+    "a": "venez",
+    "o": [
+     "venons",
+     "venez",
+     "viens",
+     "viennent"
+    ],
+    "en": "Which country do you come from, madam?"
+   },
+   {
+    "s": "Je ___ le métro pour aller au travail.",
+    "a": "prends",
+    "o": [
+     "prend",
+     "prends",
+     "prenons",
+     "prennent"
+    ],
+    "en": "I take the metro to go to work."
+   },
+   {
+    "s": "Qu'est-ce que vous ___ ce week-end ?",
+    "a": "faites",
+    "o": [
+     "faisons",
+     "fait",
+     "font",
+     "faites"
+    ],
+    "en": "What are you doing this weekend?"
+   },
+   {
+    "s": "Mes cousins ___ de Marseille.",
+    "a": "viennent",
+    "o": [
+     "vient",
+     "venez",
+     "viennent",
+     "venons"
+    ],
+    "en": "My cousins come from Marseille."
+   },
+   {
+    "s": "Tu ___ souvent à la piscine ?",
+    "a": "vas",
+    "o": [
+     "allez",
+     "vais",
+     "va",
+     "vas"
+    ],
+    "en": "Do you often go to the swimming pool?"
+   },
+   {
+    "s": "Nous ___ un taxi : il pleut trop.",
+    "a": "prenons",
+    "o": [
+     "prend",
+     "prennent",
+     "prenez",
+     "prenons"
+    ],
+    "en": "We are taking a taxi: it is raining too much."
    }
   ],
   "tu-vous": [
@@ -693,6 +2142,83 @@
      "nous"
     ],
     "en": "My friend, you're late!"
+   },
+   {
+    "s": "Bonjour monsieur, ___ désirez un café ?",
+    "a": "vous",
+    "o": [
+     "tu",
+     "on",
+     "nous",
+     "vous"
+    ],
+    "en": "Hello sir, would you like a coffee?"
+   },
+   {
+    "s": "Maman, ___ viens avec moi au parc ?",
+    "a": "tu",
+    "o": [
+     "nous",
+     "tu",
+     "il",
+     "vous"
+    ],
+    "en": "Mum, are you coming to the park with me?"
+   },
+   {
+    "s": "Madame Durand, ___ êtes très gentille.",
+    "a": "vous",
+    "o": [
+     "vous",
+     "elle",
+     "nous",
+     "tu"
+    ],
+    "en": "Mrs Durand, you are very kind."
+   },
+   {
+    "s": "Dis, Hugo, ___ as faim ?",
+    "a": "tu",
+    "o": [
+     "on",
+     "ils",
+     "tu",
+     "vous"
+    ],
+    "en": "Hey, Hugo, are you hungry?"
+   },
+   {
+    "s": "Excusez-moi, monsieur, ___ savez où est la poste ?",
+    "a": "vous",
+    "o": [
+     "tu",
+     "il",
+     "vous",
+     "ils"
+    ],
+    "en": "Excuse me, sir, do you know where the post office is?"
+   },
+   {
+    "s": "Les enfants, ___ êtes prêts ?",
+    "a": "vous",
+    "o": [
+     "nous",
+     "ils",
+     "vous",
+     "tu"
+    ],
+    "en": "Children, are you ready?"
+   },
+   {
+    "s": "Papa, ___ peux m'aider, s'il te plaît ?",
+    "a": "tu",
+    "o": [
+     "vous",
+     "tu",
+     "il",
+     "nous"
+    ],
+    "en": "Dad, can you help me, please?"
    }
   ],
   "on-nous": [
@@ -728,6 +2254,83 @@
      "fais"
     ],
     "en": "Here, we do sport every day."
+   },
+   {
+    "s": "En France, on ___ souvent du pain au petit-déjeuner.",
+    "a": "mange",
+    "o": [
+     "mangeons",
+     "manges",
+     "mange",
+     "mangent"
+    ],
+    "en": "In France, people often eat bread for breakfast."
+   },
+   {
+    "s": "Dimanche, on ___ chez mes grands-parents.",
+    "a": "déjeune",
+    "o": [
+     "déjeunons",
+     "déjeune",
+     "déjeunent",
+     "déjeunes"
+    ],
+    "en": "On Sunday, we're having lunch at my grandparents' house."
+   },
+   {
+    "s": "Mes amis et moi, on ___ toujours en retard.",
+    "a": "est",
+    "o": [
+     "est",
+     "sommes",
+     "sont",
+     "êtes"
+    ],
+    "en": "My friends and I are always late."
+   },
+   {
+    "s": "Ici, on ne ___ pas fumer.",
+    "a": "peut",
+    "o": [
+     "peut",
+     "peuvent",
+     "peux",
+     "pouvons"
+    ],
+    "en": "Here, you can't smoke."
+   },
+   {
+    "s": "Ce soir, on ___ une pizza ?",
+    "a": "prend",
+    "o": [
+     "prend",
+     "prenons",
+     "prends",
+     "prennent"
+    ],
+    "en": "Shall we have a pizza tonight?"
+   },
+   {
+    "s": "Après l'école, on ___ au football dans la cour.",
+    "a": "joue",
+    "o": [
+     "jouent",
+     "jouons",
+     "jouez",
+     "joue"
+    ],
+    "en": "After school, we play football in the playground."
+   },
+   {
+    "s": "Léo et moi, on ___ le même professeur.",
+    "a": "a",
+    "o": [
+     "a",
+     "as",
+     "ont",
+     "avons"
+    ],
+    "en": "Léo and I have the same teacher."
    }
   ],
   "neg-ne-pas": [
@@ -763,6 +2366,83 @@
      "sans"
     ],
     "en": "He doesn't drink coffee."
+   },
+   {
+    "s": "Tu ___ viens pas à la fête ?",
+    "a": "ne",
+    "o": [
+     "non",
+     "ne",
+     "pas",
+     "n'"
+    ],
+    "en": "Aren't you coming to the party?"
+   },
+   {
+    "s": "Nous n'habitons ___ à Paris.",
+    "a": "pas",
+    "o": [
+     "pas",
+     "ni",
+     "sans",
+     "non"
+    ],
+    "en": "We don't live in Paris."
+   },
+   {
+    "s": "Mes parents ___ mangent pas de viande.",
+    "a": "ne",
+    "o": [
+     "non",
+     "ni",
+     "ne",
+     "n'"
+    ],
+    "en": "My parents don't eat meat."
+   },
+   {
+    "s": "Je ___ai pas de frère.",
+    "a": "n'",
+    "o": [
+     "ne",
+     "n'",
+     "pas",
+     "non"
+    ],
+    "en": "I don't have a brother."
+   },
+   {
+    "s": "Il ne fait ___ chaud aujourd'hui.",
+    "a": "pas",
+    "o": [
+     "sans",
+     "ni",
+     "pas",
+     "non"
+    ],
+    "en": "It isn't warm today."
+   },
+   {
+    "s": "Ce ___est pas ma clé.",
+    "a": "n'",
+    "o": [
+     "pas",
+     "n'",
+     "ne",
+     "non"
+    ],
+    "en": "This is not my key."
+   },
+   {
+    "s": "Nous ne parlons ___ espagnol.",
+    "a": "pas",
+    "o": [
+     "ni",
+     "non",
+     "sans",
+     "pas"
+    ],
+    "en": "We don't speak Spanish."
    }
   ],
   "q-est-ce-que": [
@@ -798,6 +2478,83 @@
      "aiment"
     ],
     "en": "Do you like tea?"
+   },
+   {
+    "s": "___ tu veux du thé ?",
+    "a": "Est-ce que",
+    "o": [
+     "Est-ce que",
+     "Est-ce qui",
+     "Est-il que",
+     "Qu'est-ce que"
+    ],
+    "en": "Do you want some tea?"
+   },
+   {
+    "s": "Est-ce que Paul ___ à la maison ce soir ?",
+    "a": "dîne",
+    "o": [
+     "dînons",
+     "dîne",
+     "dînes",
+     "dînent"
+    ],
+    "en": "Is Paul having dinner at home tonight?"
+   },
+   {
+    "s": "Est-ce ___ vous êtes fatigués ?",
+    "a": "que",
+    "o": [
+     "quoi",
+     "qu'",
+     "qui",
+     "que"
+    ],
+    "en": "Are you tired?"
+   },
+   {
+    "s": "Est-ce que ___ parlez anglais, madame ?",
+    "a": "vous",
+    "o": [
+     "il",
+     "tu",
+     "on",
+     "vous"
+    ],
+    "en": "Do you speak English, madam?"
+   },
+   {
+    "s": "Est-ce que tes parents ___ un chien ?",
+    "a": "ont",
+    "o": [
+     "as",
+     "ont",
+     "avons",
+     "a"
+    ],
+    "en": "Do your parents have a dog?"
+   },
+   {
+    "s": "Est-ce que nous ___ assez de pain pour ce soir ?",
+    "a": "avons",
+    "o": [
+     "a",
+     "avez",
+     "ont",
+     "avons"
+    ],
+    "en": "Do we have enough bread for tonight?"
+   },
+   {
+    "s": "Est-ce que le magasin ___ à midi ?",
+    "a": "ferme",
+    "o": [
+     "ferment",
+     "fermons",
+     "ferme",
+     "fermes"
+    ],
+    "en": "Does the shop close at noon?"
    }
   ],
   "q-mots-interrogatifs": [
@@ -833,6 +2590,83 @@
      "Combien"
     ],
     "en": "— When are you leaving? — Tomorrow morning."
+   },
+   {
+    "s": "___ habites-tu ? — À Lille.",
+    "a": "Où",
+    "o": [
+     "Pourquoi",
+     "Quand",
+     "Où",
+     "Comment"
+    ],
+    "en": "Where do you live? — In Lille."
+   },
+   {
+    "s": "___ tu es triste ? — Parce que mon chat est malade.",
+    "a": "Pourquoi",
+    "o": [
+     "Pourquoi",
+     "Comment",
+     "Où",
+     "Combien"
+    ],
+    "en": "Why are you sad? — Because my cat is ill."
+   },
+   {
+    "s": "___ allez-vous, madame Martin ? — Très bien, merci.",
+    "a": "Comment",
+    "o": [
+     "Quand",
+     "Comment",
+     "Combien",
+     "Où"
+    ],
+    "en": "How are you, Mrs Martin? — Very well, thank you."
+   },
+   {
+    "s": "___ de frères as-tu ? — J'ai deux frères.",
+    "a": "Combien",
+    "o": [
+     "Combien",
+     "Comment",
+     "Pourquoi",
+     "Quand"
+    ],
+    "en": "How many brothers do you have? — I have two brothers."
+   },
+   {
+    "s": "___ commence le film ? — À vingt heures.",
+    "a": "Quand",
+    "o": [
+     "Comment",
+     "Quand",
+     "Où",
+     "Combien"
+    ],
+    "en": "When does the film start? — At eight p.m."
+   },
+   {
+    "s": "___ s'appelle ton chien ? — Il s'appelle Max.",
+    "a": "Comment",
+    "o": [
+     "Combien",
+     "Comment",
+     "Quand",
+     "Où"
+    ],
+    "en": "What is your dog called? — He is called Max."
+   },
+   {
+    "s": "— ___ est ton sac ? — Sur la chaise.",
+    "a": "Où",
+    "o": [
+     "Combien",
+     "Quand",
+     "Où",
+     "Pourquoi"
+    ],
+    "en": "— Where is your bag? — On the chair."
    }
   ],
   "q-quel": [
@@ -868,6 +2702,83 @@
      "Quels"
     ],
     "en": "Which languages do you speak?"
+   },
+   {
+    "s": "___ jour sommes-nous aujourd'hui ?",
+    "a": "Quel",
+    "o": [
+     "Quelle",
+     "Quels",
+     "Quelles",
+     "Quel"
+    ],
+    "en": "What day is it today?"
+   },
+   {
+    "s": "___ est ta couleur préférée ?",
+    "a": "Quelle",
+    "o": [
+     "Quelles",
+     "Quels",
+     "Quelle",
+     "Quel"
+    ],
+    "en": "What is your favourite colour?"
+   },
+   {
+    "s": "___ sont tes films préférés ?",
+    "a": "Quels",
+    "o": [
+     "Quels",
+     "Quelle",
+     "Quel",
+     "Quelles"
+    ],
+    "en": "What are your favourite films?"
+   },
+   {
+    "s": "Tu préfères ___ robe, la rouge ou la bleue ?",
+    "a": "quelle",
+    "o": [
+     "quels",
+     "quelles",
+     "quel",
+     "quelle"
+    ],
+    "en": "Which dress do you prefer, the red one or the blue one?"
+   },
+   {
+    "s": "Dans ___ pays habitent tes grands-parents ?",
+    "a": "quel",
+    "o": [
+     "quel",
+     "quelle",
+     "quelles",
+     "quels"
+    ],
+    "en": "Which country do your grandparents live in?"
+   },
+   {
+    "s": "___ chaussures tu mets aujourd'hui ?",
+    "a": "Quelles",
+    "o": [
+     "Quelles",
+     "Quel",
+     "Quelle",
+     "Quels"
+    ],
+    "en": "Which shoes are you wearing today?"
+   },
+   {
+    "s": "Avec ___ amis vas-tu au cinéma samedi ?",
+    "a": "quels",
+    "o": [
+     "quel",
+     "quelles",
+     "quelle",
+     "quels"
+    ],
+    "en": "Which friends are you going to the cinema with on Saturday?"
    }
   ],
   "futur-proche": [
@@ -903,6 +2814,83 @@
      "viennent"
     ],
     "en": "They are going to arrive soon."
+   },
+   {
+    "s": "Ce week-end, Paul ___ rendre visite à sa sœur.",
+    "a": "va",
+    "o": [
+     "vont",
+     "allons",
+     "va",
+     "vas"
+    ],
+    "en": "This weekend, Paul is going to visit his sister."
+   },
+   {
+    "s": "Tu ___ prendre le train demain ?",
+    "a": "vas",
+    "o": [
+     "va",
+     "vas",
+     "vais",
+     "vont"
+    ],
+    "en": "Are you going to take the train tomorrow?"
+   },
+   {
+    "s": "Vous ___ aimer ce film : il est très drôle.",
+    "a": "allez",
+    "o": [
+     "va",
+     "allons",
+     "allez",
+     "vont"
+    ],
+    "en": "You are going to like this film: it is very funny."
+   },
+   {
+    "s": "Je ___ faire des courses cet après-midi.",
+    "a": "vais",
+    "o": [
+     "va",
+     "vais",
+     "vont",
+     "vas"
+    ],
+    "en": "I'm going to do some shopping this afternoon."
+   },
+   {
+    "s": "Ce soir, mes amis ___ dîner chez nous.",
+    "a": "vont",
+    "o": [
+     "allons",
+     "allez",
+     "va",
+     "vont"
+    ],
+    "en": "Tonight, my friends are going to have dinner at our place."
+   },
+   {
+    "s": "Regarde le ciel : il ___ pleuvoir.",
+    "a": "va",
+    "o": [
+     "va",
+     "vais",
+     "vas",
+     "vont"
+    ],
+    "en": "Look at the sky: it's going to rain."
+   },
+   {
+    "s": "Nous n'___ pas rester longtemps.",
+    "a": "allons",
+    "o": [
+     "allez",
+     "vais",
+     "allons",
+     "vont"
+    ],
+    "en": "We are not going to stay long."
    }
   ],
   "pres-pronominaux": [
@@ -938,6 +2926,83 @@
      "te"
     ],
     "en": "We get dressed quickly."
+   },
+   {
+    "s": "Tu ___ réveilles à quelle heure le dimanche ?",
+    "a": "te",
+    "o": [
+     "se",
+     "te",
+     "me",
+     "vous"
+    ],
+    "en": "What time do you wake up on Sundays?"
+   },
+   {
+    "s": "Les enfants ___ brossent les dents après le dîner.",
+    "a": "se",
+    "o": [
+     "te",
+     "nous",
+     "me",
+     "se"
+    ],
+    "en": "The children brush their teeth after dinner."
+   },
+   {
+    "s": "Vous ___ promenez souvent le long de la rivière ?",
+    "a": "vous",
+    "o": [
+     "te",
+     "vous",
+     "nous",
+     "se"
+    ],
+    "en": "Do you often go for a walk along the river?"
+   },
+   {
+    "s": "Ma mère ___ maquille avant de partir au travail.",
+    "a": "se",
+    "o": [
+     "nous",
+     "te",
+     "se",
+     "me"
+    ],
+    "en": "My mother puts on her make-up before leaving for work."
+   },
+   {
+    "s": "Le samedi, nous ___ reposons à la maison.",
+    "a": "nous",
+    "o": [
+     "vous",
+     "me",
+     "se",
+     "nous"
+    ],
+    "en": "On Saturdays, we rest at home."
+   },
+   {
+    "s": "Je ne ___ couche jamais avant minuit.",
+    "a": "me",
+    "o": [
+     "nous",
+     "te",
+     "se",
+     "me"
+    ],
+    "en": "I never go to bed before midnight."
+   },
+   {
+    "s": "Pauline ___ lave les mains avant le repas.",
+    "a": "se",
+    "o": [
+     "se",
+     "me",
+     "vous",
+     "te"
+    ],
+    "en": "Pauline washes her hands before the meal."
    }
   ],
   "imperatif-present": [
@@ -973,6 +3038,83 @@
      "ouvres"
     ],
     "en": "Children, open your books, please."
+   },
+   {
+    "s": "___ ton manteau, il fait froid dehors !",
+    "a": "Prends",
+    "o": [
+     "Prends",
+     "Prenez",
+     "Prendre",
+     "Prend"
+    ],
+    "en": "Take your coat, it's cold outside!"
+   },
+   {
+    "s": "Monsieur, ___ ici, s'il vous plaît.",
+    "a": "venez",
+    "o": [
+     "vient",
+     "viens",
+     "venez",
+     "venons"
+    ],
+    "en": "Sir, come here, please."
+   },
+   {
+    "s": "Ne ___ pas trop vite, Paul, la route est mouillée !",
+    "a": "conduis",
+    "o": [
+     "conduire",
+     "conduisez",
+     "conduis",
+     "conduit"
+    ],
+    "en": "Don't drive too fast, Paul, the road is wet!"
+   },
+   {
+    "s": "Nous avons le temps : ___ un café avant le cours !",
+    "a": "buvons",
+    "o": [
+     "bois",
+     "boit",
+     "buvons",
+     "buvez"
+    ],
+    "en": "We have time: let's have a coffee before class!"
+   },
+   {
+    "s": "Anna, ___ plus fort, je ne t'entends pas !",
+    "a": "parle",
+    "o": [
+     "parler",
+     "parles",
+     "parle",
+     "parlez"
+    ],
+    "en": "Anna, speak louder, I can't hear you!"
+   },
+   {
+    "s": "Messieurs, ___ patience, le train arrive dans cinq minutes.",
+    "a": "ayez",
+    "o": [
+     "aie",
+     "ayons",
+     "avez",
+     "ayez"
+    ],
+    "en": "Gentlemen, be patient, the train arrives in five minutes."
+   },
+   {
+    "s": "___ gentil avec ta petite sœur, Hugo !",
+    "a": "Sois",
+    "o": [
+     "Soyez",
+     "Soit",
+     "Sois",
+     "Es"
+    ],
+    "en": "Be nice to your little sister, Hugo!"
    }
   ],
   "modaux-pouvoir-vouloir": [
@@ -1008,6 +3150,83 @@
      "veulent"
     ],
     "en": "She wants to learn French."
+   },
+   {
+    "s": "Je ___ aller au cinéma ce soir, mais je dois travailler.",
+    "a": "veux",
+    "o": [
+     "veut",
+     "veulent",
+     "veux",
+     "voulons"
+    ],
+    "en": "I want to go to the cinema tonight, but I have to work."
+   },
+   {
+    "s": "Vous ___ prendre le bus douze pour aller au centre-ville.",
+    "a": "pouvez",
+    "o": [
+     "peut",
+     "pouvez",
+     "peuvent",
+     "pouvons"
+    ],
+    "en": "You can take bus twelve to get to the town centre."
+   },
+   {
+    "s": "Les élèves ___ rester en silence pendant l'examen.",
+    "a": "doivent",
+    "o": [
+     "doit",
+     "devons",
+     "doivent",
+     "devez"
+    ],
+    "en": "The pupils must stay silent during the exam."
+   },
+   {
+    "s": "Ma sœur ne ___ pas venir samedi : elle est malade.",
+    "a": "peut",
+    "o": [
+     "pouvons",
+     "peuvent",
+     "peux",
+     "peut"
+    ],
+    "en": "My sister can't come on Saturday: she is ill."
+   },
+   {
+    "s": "Qu'est-ce que tu ___ manger ce soir ?",
+    "a": "veux",
+    "o": [
+     "voulez",
+     "veut",
+     "vouloir",
+     "veux"
+    ],
+    "en": "What do you want to eat tonight?"
+   },
+   {
+    "s": "Mon frère et moi, nous ne ___ pas sortir : nous avons trop de devoirs.",
+    "a": "pouvons",
+    "o": [
+     "pouvons",
+     "peuvent",
+     "pouvez",
+     "peut"
+    ],
+    "en": "My brother and I can't go out: we have too much homework."
+   },
+   {
+    "s": "Tu ___ dormir plus : tu es très fatigué.",
+    "a": "dois",
+    "o": [
+     "doit",
+     "devons",
+     "devez",
+     "dois"
+    ],
+    "en": "You should sleep more: you are very tired."
    }
   ],
   "prep-lieu": [
@@ -1043,6 +3262,83 @@
      "dans"
     ],
     "en": "The bank is between the post office and the bakery."
+   },
+   {
+    "s": "Le tapis est par terre, ___ la table.",
+    "a": "sous",
+    "o": [
+     "sous",
+     "entre",
+     "dans",
+     "sur"
+    ],
+    "en": "The rug is on the floor, under the table."
+   },
+   {
+    "s": "Les fleurs sont ___ un vase bleu, au milieu de la table.",
+    "a": "dans",
+    "o": [
+     "entre",
+     "dans",
+     "chez",
+     "sur"
+    ],
+    "en": "The flowers are in a blue vase in the middle of the table."
+   },
+   {
+    "s": "Regarde ! Le bus s'arrête ___ l'école.",
+    "a": "devant",
+    "o": [
+     "sous",
+     "entre",
+     "dans",
+     "devant"
+    ],
+    "en": "Look! The bus is stopping in front of the school."
+   },
+   {
+    "s": "Le garage est ___ la maison, loin de la rue.",
+    "a": "derrière",
+    "o": [
+     "devant",
+     "sur",
+     "sous",
+     "derrière"
+    ],
+    "en": "The garage is behind the house, away from the street."
+   },
+   {
+    "s": "Pose les verres ___ la table, s'il te plaît.",
+    "a": "sur",
+    "o": [
+     "sous",
+     "chez",
+     "entre",
+     "sur"
+    ],
+    "en": "Put the glasses on the table, please."
+   },
+   {
+    "s": "Marie est assise ___ Paul et Sophie à table.",
+    "a": "entre",
+    "o": [
+     "dans",
+     "sous",
+     "sur",
+     "entre"
+    ],
+    "en": "Marie is sitting between Paul and Sophie at the table."
+   },
+   {
+    "s": "Ton passeport est ___ ton sac, dans la petite poche.",
+    "a": "dans",
+    "o": [
+     "dans",
+     "sous",
+     "sur",
+     "devant"
+    ],
+    "en": "Your passport is in your bag, in the small pocket."
    }
   ],
   "prep-a-chez-de": [
@@ -1078,6 +3374,83 @@
      "de"
     ],
     "en": "I get home at six o'clock."
+   },
+   {
+    "s": "Ce week-end, je vais ___ mes grands-parents à la campagne.",
+    "a": "chez",
+    "o": [
+     "de",
+     "chez",
+     "dans",
+     "à"
+    ],
+    "en": "This weekend, I'm going to my grandparents' place in the countryside."
+   },
+   {
+    "s": "Il vient ___ Paris en train, il arrive à midi.",
+    "a": "de",
+    "o": [
+     "de",
+     "à",
+     "en",
+     "chez"
+    ],
+    "en": "He is coming from Paris by train, he arrives at noon."
+   },
+   {
+    "s": "Les enfants sont ___ la maison avec leur père.",
+    "a": "à",
+    "o": [
+     "en",
+     "à",
+     "de",
+     "chez"
+    ],
+    "en": "The children are at home with their father."
+   },
+   {
+    "s": "Demain, nous dînons ___ Sophie, elle habite près d'ici.",
+    "a": "chez",
+    "o": [
+     "chez",
+     "de",
+     "dans",
+     "à"
+    ],
+    "en": "Tomorrow, we are having dinner at Sophie's, she lives near here."
+   },
+   {
+    "s": "Mes parents reviennent ___ supermarché avec les courses.",
+    "a": "du",
+    "o": [
+     "de",
+     "chez",
+     "au",
+     "du"
+    ],
+    "en": "My parents are coming back from the supermarket with the shopping."
+   },
+   {
+    "s": "Samedi, nous allons ___ Nice pour voir des amis.",
+    "a": "à",
+    "o": [
+     "de",
+     "en",
+     "à",
+     "chez"
+    ],
+    "en": "On Saturday, we are going to Nice to see some friends."
+   },
+   {
+    "s": "Ma sœur travaille ___ l'hôpital de la ville.",
+    "a": "à",
+    "o": [
+     "de",
+     "en",
+     "chez",
+     "à"
+    ],
+    "en": "My sister works at the town hospital."
    }
   ],
   "nombres": [
@@ -1113,6 +3486,83 @@
      "dix"
     ],
     "en": "My father is seventy."
+   },
+   {
+    "s": "Si tu ajoutes dix à vingt, tu obtiens ___.",
+    "a": "trente",
+    "o": [
+     "treize",
+     "vingt",
+     "quarante",
+     "trente"
+    ],
+    "en": "If you add ten to twenty, you get thirty."
+   },
+   {
+    "s": "Si tu enlèves dix de cinquante, il reste ___.",
+    "a": "quarante",
+    "o": [
+     "soixante",
+     "quatorze",
+     "quarante",
+     "quatre"
+    ],
+    "en": "If you take ten from fifty, you have forty left."
+   },
+   {
+    "s": "Il y a ___ minutes dans une heure.",
+    "a": "soixante",
+    "o": [
+     "cent",
+     "quarante",
+     "soixante",
+     "cinquante"
+    ],
+    "en": "There are sixty minutes in an hour."
+   },
+   {
+    "s": "Un siècle, c'est une période de ___ ans.",
+    "a": "cent",
+    "o": [
+     "quatre-vingts",
+     "cent",
+     "mille",
+     "dix"
+    ],
+    "en": "A century is a period of one hundred years."
+   },
+   {
+    "s": "Il y a ___ mois dans une année.",
+    "a": "douze",
+    "o": [
+     "treize",
+     "dix",
+     "onze",
+     "douze"
+    ],
+    "en": "There are twelve months in a year."
+   },
+   {
+    "s": "Mon frère a vingt et ___ ans, il est étudiant.",
+    "a": "un",
+    "o": [
+     "une",
+     "un",
+     "onze",
+     "deux"
+    ],
+    "en": "My brother is twenty-one, he is a student."
+   },
+   {
+    "s": "Quand on ajoute dix à soixante, on obtient ___.",
+    "a": "soixante-dix",
+    "o": [
+     "soixante",
+     "soixante-dix",
+     "soixante-sept",
+     "quatre-vingts"
+    ],
+    "en": "When you add ten to sixty, you get seventy."
    }
   ],
   "heure-date": [
@@ -1148,6 +3598,83 @@
      "sur"
     ],
     "en": "The class starts at nine o'clock."
+   },
+   {
+    "s": "Il est une heure moins ___ quart : nous allons manger.",
+    "a": "le",
+    "o": [
+     "du",
+     "de",
+     "un",
+     "le"
+    ],
+    "en": "It's a quarter to one: we are going to eat."
+   },
+   {
+    "s": "Aujourd'hui, nous sommes ___ premier mai.",
+    "a": "le",
+    "o": [
+     "un",
+     "en",
+     "au",
+     "le"
+    ],
+    "en": "Today is the first of May."
+   },
+   {
+    "s": "Mon anniversaire est ___ juin, en début d'été.",
+    "a": "en",
+    "o": [
+     "dans",
+     "en",
+     "à",
+     "au"
+    ],
+    "en": "My birthday is in June, at the start of summer."
+   },
+   {
+    "s": "Il est sept heures et ___ : la grande aiguille est sur le trois.",
+    "a": "quart",
+    "o": [
+     "cinq",
+     "quarts",
+     "quatre",
+     "quart"
+    ],
+    "en": "It is a quarter past seven: the big hand is on the three."
+   },
+   {
+    "s": "Hier, c'était lundi : aujourd'hui, nous sommes ___.",
+    "a": "mardi",
+    "o": [
+     "vendredi",
+     "dimanche",
+     "mardi",
+     "jeudi"
+    ],
+    "en": "Yesterday was Monday: today is Tuesday."
+   },
+   {
+    "s": "Noël, c'est le vingt-cinq ___.",
+    "a": "décembre",
+    "o": [
+     "janvier",
+     "juillet",
+     "décembre",
+     "novembre"
+    ],
+    "en": "Christmas is on the twenty-fifth of December."
+   },
+   {
+    "s": "Le train part à quatorze ___ trente, quai deux.",
+    "a": "heures",
+    "o": [
+     "heures",
+     "heure",
+     "ans",
+     "jours"
+    ],
+    "en": "The train leaves at 2:30 p.m. from platform two."
    }
   ],
   "c-est-ce-sont": [
@@ -1183,6 +3710,83 @@
      "elle est"
     ],
     "en": "What is it?"
+   },
+   {
+    "s": "Regarde cette photo : ___ mes grands-parents.",
+    "a": "Ce sont",
+    "o": [
+     "Elles sont",
+     "Il est",
+     "Ils sont",
+     "Ce sont"
+    ],
+    "en": "Look at this photo: these are my grandparents."
+   },
+   {
+    "s": "Qui est-ce ? ___ le professeur d'anglais.",
+    "a": "C'est",
+    "o": [
+     "Ce",
+     "C'est",
+     "Il",
+     "Elle"
+    ],
+    "en": "Who is it? It's the English teacher."
+   },
+   {
+    "s": "Ce ___ pas mes clés : les miennes sont rouges.",
+    "a": "ne sont",
+    "o": [
+     "ne suis",
+     "ne sont",
+     "ne est",
+     "ne sommes"
+    ],
+    "en": "These are not my keys: mine are red."
+   },
+   {
+    "s": "___ une très bonne idée !",
+    "a": "C'est",
+    "o": [
+     "Ce",
+     "C'est",
+     "Il",
+     "Elle"
+    ],
+    "en": "That's a very good idea!"
+   },
+   {
+    "s": "Voici Anna et Marc : ___ mes voisins.",
+    "a": "ce sont",
+    "o": [
+     "elle est",
+     "il est",
+     "ce sont",
+     "ce est"
+    ],
+    "en": "Here are Anna and Marc: they are my neighbours."
+   },
+   {
+    "s": "Allô, ___ Sophie, je suis devant ta porte.",
+    "a": "c'est",
+    "o": [
+     "il",
+     "elle",
+     "ce",
+     "c'est"
+    ],
+    "en": "Hello, it's Sophie, I'm in front of your door."
+   },
+   {
+    "s": "Regarde ces fleurs : ___ très belles !",
+    "a": "elles sont",
+    "o": [
+     "il est",
+     "elle est",
+     "elles sont",
+     "ce sont"
+    ],
+    "en": "Look at these flowers: they are very beautiful!"
    }
   ],
   "gouts-aimer": [
@@ -1218,6 +3822,83 @@
      "du"
     ],
     "en": "He likes classical music."
+   },
+   {
+    "s": "Mon frère adore ___ pizza, surtout avec du fromage.",
+    "a": "la",
+    "o": [
+     "de",
+     "la",
+     "les",
+     "le"
+    ],
+    "en": "My brother loves pizza, especially with cheese."
+   },
+   {
+    "s": "Ma sœur déteste ___ araignées : elle crie toujours.",
+    "a": "les",
+    "o": [
+     "la",
+     "des",
+     "le",
+     "les"
+    ],
+    "en": "My sister hates spiders: she always screams."
+   },
+   {
+    "s": "Mon père aime ___ football et regarde tous les matchs.",
+    "a": "le",
+    "o": [
+     "le",
+     "les",
+     "du",
+     "la"
+    ],
+    "en": "My father likes football and watches every match."
+   },
+   {
+    "s": "Nous adorons ___ vacances à la mer.",
+    "a": "les",
+    "o": [
+     "la",
+     "le",
+     "les",
+     "des"
+    ],
+    "en": "We love holidays at the seaside."
+   },
+   {
+    "s": "Je n'aime pas ___ café, il est trop amer.",
+    "a": "le",
+    "o": [
+     "de",
+     "le",
+     "du",
+     "un"
+    ],
+    "en": "I don't like coffee, it is too bitter."
+   },
+   {
+    "s": "Elles détestent ___ pluie : elles restent à la maison.",
+    "a": "la",
+    "o": [
+     "la",
+     "le",
+     "les",
+     "une"
+    ],
+    "en": "They hate the rain: they stay at home."
+   },
+   {
+    "s": "Elle déteste ___ bruit des motos dans la rue.",
+    "a": "le",
+    "o": [
+     "les",
+     "le",
+     "du",
+     "la"
+    ],
+    "en": "She hates the noise of the motorbikes in the street."
    }
   ],
   "adv-intensite": [
@@ -1253,6 +3934,83 @@
      "très"
     ],
     "en": "You dance very well!"
+   },
+   {
+    "s": "Il y a ___ de bruit dans la rue : je ne peux pas dormir.",
+    "a": "trop",
+    "o": [
+     "trop",
+     "mal",
+     "bien",
+     "très"
+    ],
+    "en": "There is too much noise in the street: I can't sleep."
+   },
+   {
+    "s": "Je parle un ___ français, mais je comprends bien.",
+    "a": "peu",
+    "o": [
+     "très",
+     "peu",
+     "beaucoup",
+     "trop"
+    ],
+    "en": "I speak a little French, but I understand well."
+   },
+   {
+    "s": "Il pleut ___ en automne : presque tous les jours.",
+    "a": "beaucoup",
+    "o": [
+     "beaucoup",
+     "très",
+     "hier",
+     "peu"
+    ],
+    "en": "It rains a lot in autumn: almost every day."
+   },
+   {
+    "s": "Cette montagne est ___ haute : elle fait quatre mille mètres.",
+    "a": "très",
+    "o": [
+     "peu",
+     "tant",
+     "très",
+     "beaucoup"
+    ],
+    "en": "This mountain is very high: it is four thousand metres tall."
+   },
+   {
+    "s": "Vous avez ___ de frères et sœurs ?",
+    "a": "beaucoup",
+    "o": [
+     "très",
+     "mal",
+     "bien",
+     "beaucoup"
+    ],
+    "en": "Do you have a lot of brothers and sisters?"
+   },
+   {
+    "s": "Je voudrais seulement un ___ de sucre dans mon thé, merci.",
+    "a": "peu",
+    "o": [
+     "beaucoup",
+     "très",
+     "trop",
+     "peu"
+    ],
+    "en": "I would only like a little sugar in my tea, thank you."
+   },
+   {
+    "s": "Tu parles ___ vite pour moi : peux-tu répéter ?",
+    "a": "trop",
+    "o": [
+     "tant",
+     "beaucoup",
+     "trop",
+     "très"
+    ],
+    "en": "You speak too fast for me: can you repeat?"
    }
   ],
   "avoir-expressions": [
@@ -1288,6 +4046,83 @@
      "faim"
     ],
     "en": "We're hungry: it's noon."
+   },
+   {
+    "s": "Mon petit frère ___ dix ans aujourd'hui.",
+    "a": "a",
+    "o": [
+     "as",
+     "a",
+     "ont",
+     "est"
+    ],
+    "en": "My little brother is ten years old today."
+   },
+   {
+    "s": "Il y a du soleil et trente degrés : nous avons ___.",
+    "a": "chaud",
+    "o": [
+     "chaud",
+     "chaude",
+     "faim",
+     "froid"
+    ],
+    "en": "It's sunny and thirty degrees: we are hot."
+   },
+   {
+    "s": "Tu n'as rien mangé depuis ce matin : tu ___ faim ?",
+    "a": "as",
+    "o": [
+     "as",
+     "avons",
+     "a",
+     "es"
+    ],
+    "en": "You haven't eaten anything since this morning: are you hungry?"
+   },
+   {
+    "s": "Les enfants ont ___ du noir : ils dorment avec la lumière.",
+    "a": "peur",
+    "o": [
+     "froid",
+     "peur",
+     "soif",
+     "faim"
+    ],
+    "en": "The children are afraid of the dark: they sleep with the light on."
+   },
+   {
+    "s": "Après le sport, j'ai très ___ : je voudrais de l'eau.",
+    "a": "soif",
+    "o": [
+     "soif",
+     "froid",
+     "faim",
+     "peur"
+    ],
+    "en": "After sport, I'm very thirsty: I would like some water."
+   },
+   {
+    "s": "Excusez-moi, madame, vous ___ quel âge ?",
+    "a": "avez",
+    "o": [
+     "avons",
+     "avez",
+     "ont",
+     "êtes"
+    ],
+    "en": "Excuse me, madam, how old are you?"
+   },
+   {
+    "s": "Il est minuit et Lucas a très ___ : il va se coucher.",
+    "a": "sommeil",
+    "o": [
+     "peur",
+     "sommeil",
+     "soif",
+     "faim"
+    ],
+    "en": "It's midnight and Lucas is very sleepy: he is going to bed."
    }
   ],
   "clause-et-mais-parce-que": [
@@ -1323,6 +4158,83 @@
      "parce que"
     ],
     "en": "I would like to go out, but it's raining too much."
+   },
+   {
+    "s": "Je prends le bus ___ ma voiture est en panne.",
+    "a": "parce que",
+    "o": [
+     "bien que",
+     "sans que",
+     "pour que",
+     "parce que"
+    ],
+    "en": "I take the bus because my car has broken down."
+   },
+   {
+    "s": "Tu viens au cinéma ___ tu restes à la maison ?",
+    "a": "ou",
+    "o": [
+     "mais",
+     "ou",
+     "et",
+     "donc"
+    ],
+    "en": "Are you coming to the cinema or staying at home?"
+   },
+   {
+    "s": "Il fait beau, ___ je dois rester à la maison.",
+    "a": "mais",
+    "o": [
+     "si",
+     "et",
+     "mais",
+     "ou"
+    ],
+    "en": "The weather is nice, but I have to stay at home."
+   },
+   {
+    "s": "Au dîner, nous avons mangé une salade ___ un gâteau au chocolat.",
+    "a": "et",
+    "o": [
+     "si",
+     "ou",
+     "et",
+     "mais"
+    ],
+    "en": "For dinner, we ate a salad and a chocolate cake."
+   },
+   {
+    "s": "Paul est content ___ nous partons en vacances demain.",
+    "a": "parce que",
+    "o": [
+     "parce que",
+     "bien que",
+     "sans que",
+     "pour que"
+    ],
+    "en": "Paul is happy because we are leaving on holiday tomorrow."
+   },
+   {
+    "s": "Mon frère aime le sport, ___ il n'aime pas courir.",
+    "a": "mais",
+    "o": [
+     "si",
+     "mais",
+     "et",
+     "ou"
+    ],
+    "en": "My brother likes sport, but he doesn't like running."
+   },
+   {
+    "s": "Voulez-vous payer par carte ___ en espèces ?",
+    "a": "ou",
+    "o": [
+     "mais",
+     "et",
+     "ou",
+     "donc"
+    ],
+    "en": "Would you like to pay by card or in cash?"
    }
   ],
   "pc-avoir": [
@@ -1358,6 +4270,83 @@
      "sont"
     ],
     "en": "They bought a house."
+   },
+   {
+    "s": "Samedi dernier, tu ___ regardé un bon film chez moi.",
+    "a": "as",
+    "o": [
+     "es",
+     "a",
+     "ai",
+     "as"
+    ],
+    "en": "Last Saturday, you watched a good film at my place."
+   },
+   {
+    "s": "Mes parents ___ vendu leur vieille voiture le mois dernier.",
+    "a": "ont",
+    "o": [
+     "ont",
+     "a",
+     "sont",
+     "avons"
+    ],
+    "en": "My parents sold their old car last month."
+   },
+   {
+    "s": "Vous ___ très bien travaillé aujourd'hui, bravo à tous !",
+    "a": "avez",
+    "o": [
+     "êtes",
+     "avez",
+     "avons",
+     "ont"
+    ],
+    "en": "You worked very well today, well done everyone!"
+   },
+   {
+    "s": "Ce matin, j'___ téléphoné à ma sœur avant de partir.",
+    "a": "ai",
+    "o": [
+     "a",
+     "suis",
+     "as",
+     "ai"
+    ],
+    "en": "This morning I phoned my sister before leaving."
+   },
+   {
+    "s": "Hier soir, Paul a ___ une pizza pour toute la famille.",
+    "a": "préparé",
+    "o": [
+     "préparer",
+     "préparée",
+     "préparait",
+     "préparé"
+    ],
+    "en": "Last night, Paul made a pizza for the whole family."
+   },
+   {
+    "s": "Tu as ___ ton parapluie à la maison ce matin ?",
+    "a": "oublié",
+    "o": [
+     "oublies",
+     "oublié",
+     "oublier",
+     "oubliée"
+    ],
+    "en": "Did you leave your umbrella at home this morning?"
+   },
+   {
+    "s": "Mon père n'___ pas encore fini son travail ce soir.",
+    "a": "a",
+    "o": [
+     "est",
+     "as",
+     "ai",
+     "a"
+    ],
+    "en": "My father hasn't finished his work yet this evening."
    }
   ],
   "pc-etre": [
@@ -1393,6 +4382,83 @@
      "avons"
     ],
     "en": "They left very early."
+   },
+   {
+    "s": "Ce matin, je ___ tombé dans l'escalier de l'immeuble.",
+    "a": "suis",
+    "o": [
+     "es",
+     "suis",
+     "ai",
+     "sont"
+    ],
+    "en": "This morning, I fell down the stairs of the building."
+   },
+   {
+    "s": "Tu ___ rentré très tard hier soir, non ?",
+    "a": "es",
+    "o": [
+     "as",
+     "es",
+     "suis",
+     "est"
+    ],
+    "en": "You came home very late last night, didn't you?"
+   },
+   {
+    "s": "Mon frère ___ né en 1998 à Lyon.",
+    "a": "est",
+    "o": [
+     "a",
+     "sont",
+     "ai",
+     "est"
+    ],
+    "en": "My brother was born in Lyon in 1998."
+   },
+   {
+    "s": "Pardon, vous ___ montés au troisième étage tout à l'heure ?",
+    "a": "êtes",
+    "o": [
+     "sont",
+     "êtes",
+     "avez",
+     "sommes"
+    ],
+    "en": "Excuse me, did you go up to the third floor a moment ago?"
+   },
+   {
+    "s": "Mes cousins ___ restés chez nous tout l'été.",
+    "a": "sont",
+    "o": [
+     "ont",
+     "sont",
+     "est",
+     "avons"
+    ],
+    "en": "My cousins stayed at our place all summer."
+   },
+   {
+    "s": "Hier, Paul est ___ chez ses grands-parents à pied.",
+    "a": "allé",
+    "o": [
+     "allait",
+     "aller",
+     "allée",
+     "allé"
+    ],
+    "en": "Yesterday, Paul walked to his grandparents' house."
+   },
+   {
+    "s": "Nous ne ___ pas descendus à la gare de Lyon.",
+    "a": "sommes",
+    "o": [
+     "êtes",
+     "sommes",
+     "avons",
+     "ont"
+    ],
+    "en": "We did not get off at the Lyon station."
    }
   ],
   "pc-accord-etre": [
@@ -1428,6 +4494,83 @@
      "allée"
     ],
     "en": "Julie and Anna went to Paris."
+   },
+   {
+    "s": "Ma mère est ___ du bureau à six heures.",
+    "a": "sortie",
+    "o": [
+     "sortis",
+     "sortie",
+     "sorti",
+     "sorties"
+    ],
+    "en": "My mother left the office at six o'clock."
+   },
+   {
+    "s": "Mes frères sont ___ à la gare ce matin.",
+    "a": "descendus",
+    "o": [
+     "descendus",
+     "descendue",
+     "descendues",
+     "descendu"
+    ],
+    "en": "My brothers got off at the station this morning."
+   },
+   {
+    "s": "Sophie, tu es ___ à quelle heure hier soir ?",
+    "a": "rentrée",
+    "o": [
+     "rentrés",
+     "rentrée",
+     "rentré",
+     "rentrées"
+    ],
+    "en": "Sophie, what time did you get home last night?"
+   },
+   {
+    "s": "Nous, les filles, nous sommes ___ en retard au cinéma.",
+    "a": "arrivées",
+    "o": [
+     "arrivés",
+     "arrivé",
+     "arrivées",
+     "arrivée"
+    ],
+    "en": "We girls arrived late at the cinema."
+   },
+   {
+    "s": "Pierre et Marc ne sont pas ___ à l'école aujourd'hui.",
+    "a": "allés",
+    "o": [
+     "allés",
+     "allées",
+     "allée",
+     "allé"
+    ],
+    "en": "Pierre and Marc did not go to school today."
+   },
+   {
+    "s": "Ma petite sœur est ___ en 2015, au mois de mai.",
+    "a": "née",
+    "o": [
+     "né",
+     "née",
+     "nés",
+     "nées"
+    ],
+    "en": "My little sister was born in 2015, in May."
+   },
+   {
+    "s": "Anne et son mari sont ___ en vacances en Italie.",
+    "a": "partis",
+    "o": [
+     "parties",
+     "parti",
+     "partis",
+     "partie"
+    ],
+    "en": "Anne and her husband went on holiday to Italy."
    }
   ],
   "pc-pronominaux": [
@@ -1463,6 +4606,83 @@
      "sommes"
     ],
     "en": "They walked in the park."
+   },
+   {
+    "s": "Ce matin, Paul s'est ___ avant tout le monde.",
+    "a": "réveillé",
+    "o": [
+     "réveillés",
+     "réveiller",
+     "réveillé",
+     "réveillée"
+    ],
+    "en": "This morning, Paul woke up before everyone else."
+   },
+   {
+    "s": "Nous nous ___ bien amusés à la fête hier soir.",
+    "a": "sommes",
+    "o": [
+     "sont",
+     "sommes",
+     "avons",
+     "êtes"
+    ],
+    "en": "We had a good time at the party last night."
+   },
+   {
+    "s": "Les filles se sont ___ devant le cinéma.",
+    "a": "retrouvées",
+    "o": [
+     "retrouvé",
+     "retrouvées",
+     "retrouvés",
+     "retrouver"
+    ],
+    "en": "The girls met up in front of the cinema."
+   },
+   {
+    "s": "Pourquoi est-ce que tu ne t'___ pas dépêché ce matin ?",
+    "a": "es",
+    "o": [
+     "es",
+     "êtes",
+     "as",
+     "est"
+    ],
+    "en": "Why didn't you hurry this morning?"
+   },
+   {
+    "s": "Où est-ce que vous vous ___ rencontrés pour la première fois ?",
+    "a": "êtes",
+    "o": [
+     "sont",
+     "avez",
+     "sommes",
+     "êtes"
+    ],
+    "en": "Where did you meet for the first time?"
+   },
+   {
+    "s": "Mon frère ne s'est pas ___ du tout pendant le film.",
+    "a": "ennuyé",
+    "o": [
+     "ennuyer",
+     "ennuyé",
+     "ennuyés",
+     "ennuyée"
+    ],
+    "en": "My brother wasn't bored at all during the film."
+   },
+   {
+    "s": "Léa s'est ___ avant son rendez-vous chez le médecin.",
+    "a": "préparée",
+    "o": [
+     "préparer",
+     "préparées",
+     "préparée",
+     "préparé"
+    ],
+    "en": "Léa got ready before her appointment at the doctor's."
    }
   ],
   "pc-negation": [
@@ -1498,6 +4718,83 @@
      "trouve"
     ],
     "en": "She didn't find her keys."
+   },
+   {
+    "s": "Je n'ai vu ___ au parc, car il était vide.",
+    "a": "personne",
+    "o": [
+     "pas",
+     "personne",
+     "jamais",
+     "rien"
+    ],
+    "en": "I didn't see anyone in the park, because it was empty."
+   },
+   {
+    "s": "Je n'ai ___ pris l'avion de ma vie.",
+    "a": "jamais",
+    "o": [
+     "plus",
+     "jamais",
+     "personne",
+     "rien"
+    ],
+    "en": "I have never taken a plane in my life."
+   },
+   {
+    "s": "Nous n'___ pas dormi cette nuit : le bruit était trop fort.",
+    "a": "avons",
+    "o": [
+     "ont",
+     "sommes",
+     "avez",
+     "avons"
+    ],
+    "en": "We did not sleep last night: the noise was too loud."
+   },
+   {
+    "s": "Elle n'est pas ___ au travail aujourd'hui, elle est malade.",
+    "a": "allée",
+    "o": [
+     "allé",
+     "allées",
+     "aller",
+     "allée"
+    ],
+    "en": "She didn't go to work today, she is ill."
+   },
+   {
+    "s": "Dans le noir, je n'ai ___ vu de toute la soirée.",
+    "a": "rien",
+    "o": [
+     "aucun",
+     "ni",
+     "personne",
+     "rien"
+    ],
+    "en": "In the dark, I saw nothing all evening."
+   },
+   {
+    "s": "Mon père n'___ jamais voulu venir avec nous au cinéma.",
+    "a": "a",
+    "o": [
+     "a",
+     "est",
+     "as",
+     "ai"
+    ],
+    "en": "My father has never wanted to come to the cinema with us."
+   },
+   {
+    "s": "Pourquoi n'as-tu pas ___ ton devoir hier soir ?",
+    "a": "fini",
+    "o": [
+     "fini",
+     "finis",
+     "finie",
+     "finir"
+    ],
+    "en": "Why didn't you finish your homework last night?"
    }
   ],
   "pc-participes-irreguliers": [
@@ -1533,6 +4830,83 @@
      "écrit"
     ],
     "en": "He wrote a message."
+   },
+   {
+    "s": "Hier, nous avons ___ très froid sur la plage.",
+    "a": "eu",
+    "o": [
+     "avoir",
+     "avait",
+     "ayant",
+     "eu"
+    ],
+    "en": "Yesterday, we were very cold on the beach."
+   },
+   {
+    "s": "Hier, nous avons ___ très contents de vous voir.",
+    "a": "été",
+    "o": [
+     "étant",
+     "étions",
+     "été",
+     "être"
+    ],
+    "en": "Yesterday we were very happy to see you."
+   },
+   {
+    "s": "Ce matin, Julie a ___ le train de sept heures.",
+    "a": "pris",
+    "o": [
+     "prise",
+     "prendre",
+     "pris",
+     "prenait"
+    ],
+    "en": "This morning, Julie took the seven o'clock train."
+   },
+   {
+    "s": "Pierre a ___ qu'il était malade hier.",
+    "a": "dit",
+    "o": [
+     "disait",
+     "dire",
+     "dite",
+     "dit"
+    ],
+    "en": "Pierre said that he was ill yesterday."
+   },
+   {
+    "s": "Vous avez ___ le journal ce matin ?",
+    "a": "lu",
+    "o": [
+     "lire",
+     "lisait",
+     "lu",
+     "lisez"
+    ],
+    "en": "Did you read the newspaper this morning?"
+   },
+   {
+    "s": "Nous avons ___ du thé après le repas.",
+    "a": "bu",
+    "o": [
+     "boire",
+     "buvait",
+     "bu",
+     "bois"
+    ],
+    "en": "We drank some tea after the meal."
+   },
+   {
+    "s": "Nous n'avons pas ___ la fenêtre : il faisait trop froid.",
+    "a": "ouvert",
+    "o": [
+     "ouvrit",
+     "ouverte",
+     "ouvert",
+     "ouvrir"
+    ],
+    "en": "We didn't open the window: it was too cold."
    }
   ],
   "imparfait-formation": [
@@ -1568,6 +4942,83 @@
      "allaient"
     ],
     "en": "We often used to go to our grandparents'."
+   },
+   {
+    "s": "Quand j'étais jeune, je ___ du tennis tous les samedis.",
+    "a": "faisais",
+    "o": [
+     "faisaient",
+     "faisait",
+     "faisais",
+     "faisions"
+    ],
+    "en": "When I was young, I played tennis every Saturday."
+   },
+   {
+    "s": "Chaque matin, mon père ___ un café avant de partir.",
+    "a": "buvait",
+    "o": [
+     "buvions",
+     "buvais",
+     "buvaient",
+     "buvait"
+    ],
+    "en": "Every morning, my father used to drink a coffee before leaving."
+   },
+   {
+    "s": "Quand vous étiez étudiants, vous ___ souvent au café ?",
+    "a": "sortiez",
+    "o": [
+     "sortaient",
+     "sortiez",
+     "sortions",
+     "sortais"
+    ],
+    "en": "When you were students, did you often go out to the café?"
+   },
+   {
+    "s": "Autrefois, ils ___ à la campagne, loin de la ville.",
+    "a": "vivaient",
+    "o": [
+     "vivais",
+     "vivait",
+     "vivions",
+     "vivaient"
+    ],
+    "en": "In the past, they lived in the countryside, far from the city."
+   },
+   {
+    "s": "Avant, nous ___ nos devoirs ensemble chaque soir.",
+    "a": "finissions",
+    "o": [
+     "finissaient",
+     "finissions",
+     "finissais",
+     "finissons"
+    ],
+    "en": "We used to finish our homework together every evening."
+   },
+   {
+    "s": "Petite, tu ___ toujours ta poupée avec toi.",
+    "a": "emportais",
+    "o": [
+     "emportais",
+     "emportions",
+     "emportait",
+     "emportaient"
+    ],
+    "en": "As a little girl, you always took your doll with you."
+   },
+   {
+    "s": "Il y a dix ans, elle ___ dans une petite boulangerie.",
+    "a": "travaillait",
+    "o": [
+     "travaillions",
+     "travaillaient",
+     "travaillais",
+     "travaillait"
+    ],
+    "en": "Ten years ago, she worked in a small bakery."
    }
   ],
   "imparfait-usage": [
@@ -1603,6 +5054,83 @@
      "irions"
     ],
     "en": "When I was little, we went to my grandparents' every summer."
+   },
+   {
+    "s": "Quand nous étions petits, il ___ souvent en hiver.",
+    "a": "neigeait",
+    "o": [
+     "neigeait",
+     "neige",
+     "neigera",
+     "neigea"
+    ],
+    "en": "When we were little, it often snowed in winter."
+   },
+   {
+    "s": "À cette époque-là, ma grand-mère ___ dans un petit village.",
+    "a": "habitait",
+    "o": [
+     "habite",
+     "habitait",
+     "habiterait",
+     "habitera"
+    ],
+    "en": "At that time, my grandmother lived in a small village."
+   },
+   {
+    "s": "Il était minuit, il pleuvait et les rues ___ vides.",
+    "a": "étaient",
+    "o": [
+     "serait",
+     "étaient",
+     "sont",
+     "seront"
+    ],
+    "en": "It was midnight, it was raining and the streets were empty."
+   },
+   {
+    "s": "Quand j'étais enfant, chaque dimanche, ma mère ___ un gâteau pour la famille.",
+    "a": "préparait",
+    "o": [
+     "prépare",
+     "prépara",
+     "préparera",
+     "préparait"
+    ],
+    "en": "When I was a child, every Sunday, my mother used to make a cake for the family."
+   },
+   {
+    "s": "Est-ce que tu ___ à l'école à pied quand tu étais petit ?",
+    "a": "allais",
+    "o": [
+     "vas",
+     "iras",
+     "allas",
+     "allais"
+    ],
+    "en": "Did you walk to school when you were little?"
+   },
+   {
+    "s": "Hier matin, il faisait froid et le ciel ___ gris.",
+    "a": "était",
+    "o": [
+     "est",
+     "serait",
+     "était",
+     "sera"
+    ],
+    "en": "Yesterday morning, it was cold and the sky was grey."
+   },
+   {
+    "s": "Dans mon ancienne école, nous ___ l'anglais tous les jours.",
+    "a": "apprenions",
+    "o": [
+     "apprîmes",
+     "apprenons",
+     "apprendrons",
+     "apprenions"
+    ],
+    "en": "At my old school we used to learn English every day."
    }
   ],
   "impf-vs-pc": [
@@ -1638,6 +5166,83 @@
      "ont joué"
     ],
     "en": "While I was cooking, my children were playing in the garden."
+   },
+   {
+    "s": "Il ___ très fort quand nous sommes sortis de la maison.",
+    "a": "pleuvait",
+    "o": [
+     "pleut",
+     "pleuvait",
+     "pleuvrait",
+     "pleuvra"
+    ],
+    "en": "It was raining hard when we left the house."
+   },
+   {
+    "s": "Quand je suis rentré hier, mon frère ___ encore la vaisselle.",
+    "a": "faisait",
+    "o": [
+     "fait",
+     "faisait",
+     "ferait",
+     "fera"
+    ],
+    "en": "When I got home yesterday, my brother was still doing the dishes."
+   },
+   {
+    "s": "Hier soir, nous ___ au restaurant, puis nous sommes rentrés.",
+    "a": "avons dîné",
+    "o": [
+     "aurons dîné",
+     "allions dîner",
+     "avons dîné",
+     "irons dîner"
+    ],
+    "en": "Last night, we had dinner at a restaurant, then we went home."
+   },
+   {
+    "s": "Samedi dernier, Paul ___ un accident en rentrant du travail.",
+    "a": "a eu",
+    "o": [
+     "va avoir",
+     "aura eu",
+     "aurait eu",
+     "a eu"
+    ],
+    "en": "Last Saturday, Paul had an accident on his way home from work."
+   },
+   {
+    "s": "Quand elle était jeune, elle ___ souvent à Paris pour voir sa tante.",
+    "a": "allait",
+    "o": [
+     "va",
+     "allait",
+     "ira",
+     "irait"
+    ],
+    "en": "When she was young, she often went to Paris to see her aunt."
+   },
+   {
+    "s": "Soudain, un chien ___ la route devant notre voiture.",
+    "a": "a traversé",
+    "o": [
+     "a traversé",
+     "va traverser",
+     "aura traversé",
+     "avait traversé"
+    ],
+    "en": "Suddenly, a dog crossed the road in front of our car."
+   },
+   {
+    "s": "Que ___-vous quand la lumière s'est éteinte hier soir ?",
+    "a": "faisiez",
+    "o": [
+     "ferez",
+     "feriez",
+     "faisiez",
+     "faites"
+    ],
+    "en": "What were you doing when the light went out last night?"
    }
   ],
   "futur-simple": [
@@ -1673,6 +5278,83 @@
      "reçu"
     ],
     "en": "You'll get your gift next week."
+   },
+   {
+    "s": "Dans une heure, elle ___ un gâteau pour ses invités, qui arrivent à huit heures.",
+    "a": "préparera",
+    "o": [
+     "prépare",
+     "préparerait",
+     "préparera",
+     "préparait"
+    ],
+    "en": "In an hour she will prepare a cake for her guests, who arrive at eight."
+   },
+   {
+    "s": "Dans deux ans, vous ___ vos études et vous chercherez un travail.",
+    "a": "finirez",
+    "o": [
+     "finissez",
+     "finirez",
+     "finirait",
+     "finissiez"
+    ],
+    "en": "In two years, you will finish your studies and look for a job."
+   },
+   {
+    "s": "Ne t'inquiète pas, je te ___ dès que j'arriverai demain matin.",
+    "a": "téléphonerai",
+    "o": [
+     "téléphonais",
+     "téléphone",
+     "téléphonerais",
+     "téléphonerai"
+    ],
+    "en": "Don't worry, I will phone you as soon as I arrive tomorrow morning."
+   },
+   {
+    "s": "Samedi prochain, mes amis ___ chez nous vers sept heures, puis nous dînerons ensemble.",
+    "a": "arriveront",
+    "o": [
+     "arriveraient",
+     "arriveront",
+     "arrivent",
+     "arriverons"
+    ],
+    "en": "Next Saturday my friends will arrive at our place around seven, then we will have dinner together."
+   },
+   {
+    "s": "Le professeur ___ les examens pendant les vacances, et il rendra les notes en septembre.",
+    "a": "corrigera",
+    "o": [
+     "corrigerait",
+     "corrigera",
+     "corrige",
+     "corrigeait"
+    ],
+    "en": "The teacher will mark the exams during the holidays, and will hand back the grades in September."
+   },
+   {
+    "s": "À quelle heure ___-vous demain pour l'aéroport ?",
+    "a": "partirez",
+    "o": [
+     "partirez",
+     "partirions",
+     "partirais",
+     "partiez"
+    ],
+    "en": "What time will you leave for the airport tomorrow?"
+   },
+   {
+    "s": "Demain, il ne ___ pas le bus : il ira à pied.",
+    "a": "prendra",
+    "o": [
+     "prenne",
+     "prenait",
+     "prendra",
+     "prendrait"
+    ],
+    "en": "Tomorrow he will not take the bus: he will walk."
    }
   ],
   "futur-irreguliers": [
@@ -1708,6 +5390,83 @@
      "viendront"
     ],
     "en": "They'll come to see us this weekend."
+   },
+   {
+    "s": "Dans cinq ans, j'___ un petit appartement à Lyon.",
+    "a": "aurai",
+    "o": [
+     "aurais",
+     "ai",
+     "avais",
+     "aurai"
+    ],
+    "en": "In five years, I will have a small flat in Lyon."
+   },
+   {
+    "s": "Ne t'inquiète pas : demain, tout ___ mieux.",
+    "a": "ira",
+    "o": [
+     "aille",
+     "allait",
+     "ira",
+     "irait"
+    ],
+    "en": "Don't worry: tomorrow, everything will be better."
+   },
+   {
+    "s": "Le mois prochain, nous ___ enfin partir en vacances.",
+    "a": "pourrons",
+    "o": [
+     "pourrons",
+     "puissions",
+     "pouvions",
+     "pourrez"
+    ],
+    "en": "Next month, we will finally be able to go on holiday."
+   },
+   {
+    "s": "Tu ___ ta sœur demain : dis-lui bonjour de ma part.",
+    "a": "verras",
+    "o": [
+     "voyais",
+     "vois",
+     "verras",
+     "verrai"
+    ],
+    "en": "You will see your sister tomorrow: say hello to her from me."
+   },
+   {
+    "s": "Dans dix ans, j'___ des messages à mes petits-enfants sur un écran géant.",
+    "a": "enverrai",
+    "o": [
+     "envoyais",
+     "enverrai",
+     "envoie",
+     "enverrais"
+    ],
+    "en": "In ten years I will send messages to my grandchildren on a giant screen."
+   },
+   {
+    "s": "Dès la semaine prochaine, vous ___ arriver à huit heures.",
+    "a": "devrez",
+    "o": [
+     "devrez",
+     "dûtes",
+     "deviez",
+     "devrons"
+    ],
+    "en": "From next week, you will have to arrive at eight o'clock."
+   },
+   {
+    "s": "Est-ce que tu ___ à la fête samedi prochain ?",
+    "a": "seras",
+    "o": [
+     "serait",
+     "sois",
+     "seras",
+     "étais"
+    ],
+    "en": "Will you be at the party next Saturday?"
    }
   ],
   "conditionnel-politesse": [
@@ -1743,6 +5502,83 @@
      "voudrions"
     ],
     "en": "We would like to book a table."
+   },
+   {
+    "s": "Bonjour, j'___ essayer cette robe, si c'est possible.",
+    "a": "aimerais",
+    "o": [
+     "aimais",
+     "aime",
+     "aimerais",
+     "aimerai"
+    ],
+    "en": "Hello, I would like to try on this dress, if possible."
+   },
+   {
+    "s": "Tu ___ me prêter ton stylo, s'il te plaît ?",
+    "a": "pourrais",
+    "o": [
+     "pouvais",
+     "pourrais",
+     "pourrait",
+     "pourriez"
+    ],
+    "en": "Could you lend me your pen, please?"
+   },
+   {
+    "s": "Qu'est-ce que vous ___ boire, madame ?",
+    "a": "voudriez",
+    "o": [
+     "voudraient",
+     "voudrais",
+     "voudrions",
+     "voudriez"
+    ],
+    "en": "What would you like to drink, madam?"
+   },
+   {
+    "s": "Mon mari ___ un verre d'eau, s'il vous plaît.",
+    "a": "voudrait",
+    "o": [
+     "voudra",
+     "voudrais",
+     "voulait",
+     "voudrait"
+    ],
+    "en": "My husband would like a glass of water, please."
+   },
+   {
+    "s": "Nous ___ visiter le musée demain, si c'est possible.",
+    "a": "aimerions",
+    "o": [
+     "aimons",
+     "aimeriez",
+     "aimerons",
+     "aimerions"
+    ],
+    "en": "We would like to visit the museum tomorrow, if possible."
+   },
+   {
+    "s": "___-il possible de payer par carte, s'il vous plaît ?",
+    "a": "Serait",
+    "o": [
+     "Était",
+     "Serait",
+     "Serions",
+     "Serais"
+    ],
+    "en": "Would it be possible to pay by card, please?"
+   },
+   {
+    "s": "___-vous une chambre libre pour ce soir ?",
+    "a": "Auriez",
+    "o": [
+     "Auriez",
+     "Avaient",
+     "Aviez",
+     "Aurais"
+    ],
+    "en": "Would you have a free room for tonight?"
    }
   ],
   "cod-pronoms": [
@@ -1778,6 +5614,83 @@
      "lui"
     ],
     "en": "Do you want these shoes? Yes, I'll take them."
+   },
+   {
+    "s": "Où est mon stylo ? Je ne ___ trouve plus.",
+    "a": "le",
+    "o": [
+     "les",
+     "le",
+     "lui",
+     "la"
+    ],
+    "en": "Where is my pen? I can't find it anymore."
+   },
+   {
+    "s": "Mes clés ? Je ne ___ trouve pas dans mon sac.",
+    "a": "les",
+    "o": [
+     "la",
+     "leur",
+     "le",
+     "les"
+    ],
+    "en": "My keys? I can't find them in my bag."
+   },
+   {
+    "s": "Tu aimes cette robe ? Oui, je ___ trouve très jolie.",
+    "a": "la",
+    "o": [
+     "les",
+     "le",
+     "lui",
+     "la"
+    ],
+    "en": "Do you like this dress? Yes, I think it is very pretty."
+   },
+   {
+    "s": "Ma grand-mère vit seule : nous ___appelons tous les dimanches.",
+    "a": "l'",
+    "o": [
+     "lui",
+     "l'",
+     "le",
+     "la"
+    ],
+    "en": "My grandmother lives alone: we call her every Sunday."
+   },
+   {
+    "s": "Tes cousins arrivent à six heures ? Je ___ attends à la gare.",
+    "a": "les",
+    "o": [
+     "leur",
+     "les",
+     "le",
+     "la"
+    ],
+    "en": "Are your cousins arriving at six? I'll wait for them at the station."
+   },
+   {
+    "s": "Julie est malade et le médecin ___ voit demain matin.",
+    "a": "la",
+    "o": [
+     "le",
+     "la",
+     "les",
+     "lui"
+    ],
+    "en": "Julie is ill and the doctor is seeing her tomorrow morning."
+   },
+   {
+    "s": "Ces gâteaux sont délicieux : je ___ mange chaque matin au petit-déjeuner.",
+    "a": "les",
+    "o": [
+     "leur",
+     "lui",
+     "y",
+     "les"
+    ],
+    "en": "These cakes are delicious: I eat them every morning at breakfast."
    }
   ],
   "coi-pronoms": [
@@ -1813,6 +5726,83 @@
      "leurs"
     ],
     "en": "I give the book to my friends: I give them the book."
+   },
+   {
+    "s": "Ma mère a des problèmes d'argent, alors je ___ prête de l'argent.",
+    "a": "lui",
+    "o": [
+     "lui",
+     "leur",
+     "la",
+     "y"
+    ],
+    "en": "My mother has money problems, so I lend her some money."
+   },
+   {
+    "s": "Mes enfants rentrent ce soir. Je ___ prépare un bon dîner.",
+    "a": "leur",
+    "o": [
+     "leur",
+     "leurs",
+     "lui",
+     "les"
+    ],
+    "en": "My children are coming home tonight. I'm making them a nice dinner."
+   },
+   {
+    "s": "Mon grand-père est seul, alors je ___ écris une lettre chaque semaine.",
+    "a": "lui",
+    "o": [
+     "la",
+     "lui",
+     "leur",
+     "le"
+    ],
+    "en": "My grandfather is alone, so I write him a letter every week."
+   },
+   {
+    "s": "Les clients attendent depuis une heure : le serveur ___ apporte enfin le menu.",
+    "a": "leur",
+    "o": [
+     "lui",
+     "le",
+     "leur",
+     "les"
+    ],
+    "en": "The customers have been waiting for an hour: the waiter finally brings them the menu."
+   },
+   {
+    "s": "Quand tu vois Marie, tu peux ___ dire bonjour de ma part ?",
+    "a": "lui",
+    "o": [
+     "la",
+     "leur",
+     "lui",
+     "le"
+    ],
+    "en": "When you see Marie, can you say hello to her from me?"
+   },
+   {
+    "s": "Je n'ai pas vu mes voisins, donc je ne ___ ai pas dit bonjour.",
+    "a": "leur",
+    "o": [
+     "lui",
+     "leur",
+     "les",
+     "leurs"
+    ],
+    "en": "I didn't see my neighbours, so I didn't say hello to them."
+   },
+   {
+    "s": "Tu connais Anne ? Je ___ ai parlé hier au téléphone.",
+    "a": "lui",
+    "o": [
+     "la",
+     "leur",
+     "l'",
+     "lui"
+    ],
+    "en": "Do you know Anne? I spoke to her on the phone yesterday."
    }
   ],
   "pronoms-me-te-nous-vous": [
@@ -1848,6 +5838,83 @@
      "me"
     ],
     "en": "Madam, I thank you."
+   },
+   {
+    "s": "Paul, je ne ___ vois pas : où es-tu ?",
+    "a": "te",
+    "o": [
+     "me",
+     "nous",
+     "te",
+     "vous"
+    ],
+    "en": "Paul, I can't see you: where are you?"
+   },
+   {
+    "s": "Monsieur Girard, nous ___ attendons dans la salle de réunion.",
+    "a": "vous",
+    "o": [
+     "te",
+     "nous",
+     "vous",
+     "me"
+    ],
+    "en": "Mr Girard, we are waiting for you in the meeting room."
+   },
+   {
+    "s": "Les voisins ___ invitent samedi, ma femme et moi.",
+    "a": "nous",
+    "o": [
+     "te",
+     "vous",
+     "me",
+     "nous"
+    ],
+    "en": "The neighbours are inviting us on Saturday, my wife and me."
+   },
+   {
+    "s": "Marie, tu peux ___ prêter ton stylo, s'il te plaît ? Le mien ne marche plus.",
+    "a": "me",
+    "o": [
+     "vous",
+     "te",
+     "me",
+     "nous"
+    ],
+    "en": "Marie, can you lend me your pen, please? Mine doesn't work any more."
+   },
+   {
+    "s": "Les enfants, je ___ emmène au parc cet après-midi.",
+    "a": "vous",
+    "o": [
+     "me",
+     "vous",
+     "nous",
+     "te"
+    ],
+    "en": "Children, I'm taking you to the park this afternoon."
+   },
+   {
+    "s": "Papa, tu ne ___ écoutes jamais, Julie et moi !",
+    "a": "nous",
+    "o": [
+     "te",
+     "me",
+     "vous",
+     "nous"
+    ],
+    "en": "Dad, you never listen to us, Julie and me!"
+   },
+   {
+    "s": "Ma sœur ne ___ répond pas : je lui ai écrit hier.",
+    "a": "me",
+    "o": [
+     "me",
+     "nous",
+     "te",
+     "vous"
+    ],
+    "en": "My sister isn't answering me: I wrote to her yesterday."
    }
   ],
   "y-pronom": [
@@ -1883,6 +5950,83 @@
      "lui"
     ],
     "en": "Are you going to Rome? No, we aren't going there."
+   },
+   {
+    "s": "Tu vas souvent à la bibliothèque ? — Oui, j'___ vais deux fois par semaine.",
+    "a": "y",
+    "o": [
+     "y",
+     "le",
+     "en",
+     "lui"
+    ],
+    "en": "Do you often go to the library? — Yes, I go there twice a week."
+   },
+   {
+    "s": "Elle est déjà au bureau ? — Oui, elle ___ est depuis huit heures.",
+    "a": "y",
+    "o": [
+     "en",
+     "le",
+     "y",
+     "lui"
+    ],
+    "en": "Is she already at the office? — Yes, she has been there since eight o'clock."
+   },
+   {
+    "s": "Il y a un bon cinéma près d'ici. Allons-___ ce soir !",
+    "a": "y",
+    "o": [
+     "lui",
+     "en",
+     "y",
+     "le"
+    ],
+    "en": "There is a good cinema near here. Let's go there tonight!"
+   },
+   {
+    "s": "Tu réponds à cette lettre ? — Non, je n'___ réponds pas.",
+    "a": "y",
+    "o": [
+     "y",
+     "lui",
+     "en",
+     "le"
+    ],
+    "en": "Are you replying to this letter? — No, I am not replying to it."
+   },
+   {
+    "s": "Vous êtes allés chez le dentiste ? — Oui, nous ___ sommes allés hier.",
+    "a": "y",
+    "o": [
+     "le",
+     "y",
+     "en",
+     "lui"
+    ],
+    "en": "Did you go to the dentist's? — Yes, we went there yesterday."
+   },
+   {
+    "s": "Tu joues au tennis ? — Oui, j'___ joue le samedi.",
+    "a": "y",
+    "o": [
+     "en",
+     "le",
+     "y",
+     "lui"
+    ],
+    "en": "Do you play tennis? — Yes, I play it on Saturdays."
+   },
+   {
+    "s": "Tu es déjà allé en Italie ? — Non, je n'___ suis jamais allé.",
+    "a": "y",
+    "o": [
+     "en",
+     "le",
+     "y",
+     "lui"
+    ],
+    "en": "Have you ever been to Italy? — No, I have never been there."
    }
   ],
   "en-pronom": [
@@ -1918,6 +6062,83 @@
      "lui"
     ],
     "en": "Do you eat cheese? No, I don't eat any."
+   },
+   {
+    "s": "Il reste du gâteau ? — Oui, il ___ reste un peu.",
+    "a": "en",
+    "o": [
+     "le",
+     "y",
+     "lui",
+     "en"
+    ],
+    "en": "Is there any cake left? — Yes, there is a little left."
+   },
+   {
+    "s": "Combien de pommes achètes-tu ? — J'___ achète un kilo.",
+    "a": "en",
+    "o": [
+     "en",
+     "les",
+     "leur",
+     "y"
+    ],
+    "en": "How many apples are you buying? — I'm buying a kilo of them."
+   },
+   {
+    "s": "Il y a des tomates dans le frigo ? — Oui, il y ___ a quatre.",
+    "a": "en",
+    "o": [
+     "en",
+     "leur",
+     "y",
+     "les"
+    ],
+    "en": "Are there any tomatoes in the fridge? — Yes, there are four."
+   },
+   {
+    "s": "Elle a de l'argent ? — Non, elle n'___ a pas beaucoup.",
+    "a": "en",
+    "o": [
+     "lui",
+     "en",
+     "le",
+     "y"
+    ],
+    "en": "Does she have any money? — No, she doesn't have much."
+   },
+   {
+    "s": "Vous avez une voiture ? — Oui, nous ___ avons une petite.",
+    "a": "en",
+    "o": [
+     "lui",
+     "en",
+     "y",
+     "la"
+    ],
+    "en": "Do you have a car? — Yes, we have a small one."
+   },
+   {
+    "s": "Elle parle de son voyage ? — Oui, elle ___ parle tout le temps.",
+    "a": "en",
+    "o": [
+     "le",
+     "en",
+     "y",
+     "lui"
+    ],
+    "en": "Does she talk about her trip? — Yes, she talks about it all the time."
+   },
+   {
+    "s": "Vous avez besoin de conseils ? — Oui, nous ___ avons besoin.",
+    "a": "en",
+    "o": [
+     "en",
+     "leur",
+     "les",
+     "y"
+    ],
+    "en": "Do you need some advice? — Yes, we need some."
    }
   ],
   "pronoms-toniques": [
@@ -1953,6 +6174,83 @@
      "leur"
     ],
     "en": "They are kind: I like working with them."
+   },
+   {
+    "s": "Mon frère et ___, nous aimons le football.",
+    "a": "moi",
+    "o": [
+     "je",
+     "me",
+     "moi",
+     "mon"
+    ],
+    "en": "My brother and I love football."
+   },
+   {
+    "s": "Ce cadeau est pour ___, Marie : joyeux anniversaire !",
+    "a": "toi",
+    "o": [
+     "ton",
+     "tu",
+     "te",
+     "toi"
+    ],
+    "en": "This gift is for you, Marie: happy birthday!"
+   },
+   {
+    "s": "Je vais chez ___ ce soir : c'est mon ami Paul.",
+    "a": "lui",
+    "o": [
+     "le",
+     "il",
+     "son",
+     "lui"
+    ],
+    "en": "I'm going to his place tonight: he is my friend Paul."
+   },
+   {
+    "s": "Vous venez avec ___, madame ? Nous partons à huit heures.",
+    "a": "nous",
+    "o": [
+     "nos",
+     "on",
+     "notre",
+     "nous"
+    ],
+    "en": "Are you coming with us, madam? We are leaving at eight."
+   },
+   {
+    "s": "Ma sœur est très gentille : je dors souvent chez ___.",
+    "a": "elle",
+    "o": [
+     "la",
+     "il",
+     "sa",
+     "elle"
+    ],
+    "en": "My sister is very kind: I often sleep at her place."
+   },
+   {
+    "s": "Toi, tu aimes le thé ? ___, je préfère le café.",
+    "a": "Moi",
+    "o": [
+     "Mon",
+     "Me",
+     "Je",
+     "Moi"
+    ],
+    "en": "You, do you like tea? Me, I prefer coffee."
+   },
+   {
+    "s": "Mes amies m'attendent : je dîne avec ___ ce soir.",
+    "a": "elles",
+    "o": [
+     "leur",
+     "elles",
+     "ils",
+     "elle"
+    ],
+    "en": "My friends are waiting for me: I'm having dinner with them tonight."
    }
   ],
   "comparatifs": [
@@ -1988,6 +6286,83 @@
      "très"
     ],
     "en": "The pen is less expensive than the book: it costs one euro and the book fifteen."
+   },
+   {
+    "s": "Mon appartement est ___ grand que le tien : il a trois pièces et le tien en a cinq.",
+    "a": "moins",
+    "o": [
+     "moins",
+     "très",
+     "aussi",
+     "plus"
+    ],
+    "en": "My flat is less big than yours: it has three rooms and yours has five."
+   },
+   {
+    "s": "À Moscou, il fait -20 degrés, à Paris 5 degrés : il fait ___ froid à Paris qu'à Moscou.",
+    "a": "moins",
+    "o": [
+     "aussi",
+     "moins",
+     "très",
+     "plus"
+    ],
+    "en": "In Moscow it is -20 degrees, in Paris 5 degrees: it is less cold in Paris than in Moscow."
+   },
+   {
+    "s": "Mon frère et moi, nous avons le même âge : il est ___ âgé que moi.",
+    "a": "aussi",
+    "o": [
+     "moins",
+     "plus",
+     "très",
+     "aussi"
+    ],
+    "en": "My brother and I are the same age: he is as old as me."
+   },
+   {
+    "s": "Le TGV roule à trois cents kilomètres à l'heure, la voiture à cent trente : le TGV est ___ rapide que la voiture.",
+    "a": "plus",
+    "o": [
+     "très",
+     "moins",
+     "plus",
+     "aussi"
+    ],
+    "en": "The TGV travels at three hundred kilometres an hour, the car at a hundred and thirty: the TGV is faster than the car."
+   },
+   {
+    "s": "Tu cours ___ vite que moi : je ne peux pas te suivre !",
+    "a": "plus",
+    "o": [
+     "plus",
+     "très",
+     "moins",
+     "aussi"
+    ],
+    "en": "You run faster than me: I can't keep up with you!"
+   },
+   {
+    "s": "Cette année, les vacances sont ___ courtes que l'an dernier : deux semaines au lieu de trois.",
+    "a": "plus",
+    "o": [
+     "très",
+     "plus",
+     "moins",
+     "aussi"
+    ],
+    "en": "This year the holidays are shorter than last year: two weeks instead of three."
+   },
+   {
+    "s": "Aujourd'hui, il fait ___ chaud qu'hier : trente degrés les deux jours.",
+    "a": "aussi",
+    "o": [
+     "plus",
+     "moins",
+     "très",
+     "aussi"
+    ],
+    "en": "Today it is as hot as yesterday: thirty degrees on both days."
    }
   ],
   "superlatifs": [
@@ -2023,6 +6398,83 @@
      "l'"
     ],
     "en": "These are the most beautiful gardens in the city."
+   },
+   {
+    "s": "C'est ___ plus vieux château de la région.",
+    "a": "le",
+    "o": [
+     "les",
+     "le",
+     "la",
+     "l'"
+    ],
+    "en": "It is the oldest castle in the region."
+   },
+   {
+    "s": "Ces chaussures sont ___ moins chères du magasin.",
+    "a": "les",
+    "o": [
+     "le",
+     "les",
+     "l'",
+     "la"
+    ],
+    "en": "These shoes are the cheapest in the shop."
+   },
+   {
+    "s": "Cette salle est ___ plus grande de l'école.",
+    "a": "la",
+    "o": [
+     "les",
+     "le",
+     "l'",
+     "la"
+    ],
+    "en": "This room is the biggest in the school."
+   },
+   {
+    "s": "Pour moi, Paris est ___ plus belle ville du monde.",
+    "a": "la",
+    "o": [
+     "les",
+     "le",
+     "l'",
+     "la"
+    ],
+    "en": "For me, Paris is the most beautiful city in the world."
+   },
+   {
+    "s": "Ce sont ___ plus gentils voisins de la rue.",
+    "a": "les",
+    "o": [
+     "le",
+     "les",
+     "la",
+     "l'"
+    ],
+    "en": "They are the nicest neighbours in the street."
+   },
+   {
+    "s": "Mon frère est ___ moins sportif de la famille.",
+    "a": "le",
+    "o": [
+     "l'",
+     "les",
+     "le",
+     "la"
+    ],
+    "en": "My brother is the least sporty in the family."
+   },
+   {
+    "s": "C'est Paul qui court ___ plus vite de la classe.",
+    "a": "le",
+    "o": [
+     "les",
+     "la",
+     "le",
+     "l'"
+    ],
+    "en": "It is Paul who runs the fastest in the class."
    }
   ],
   "meilleur-mieux": [
@@ -2058,6 +6510,83 @@
      "la meilleur"
     ],
     "en": "It's the best idea in the world!"
+   },
+   {
+    "s": "Marc est mon ___ ami depuis l'école.",
+    "a": "meilleur",
+    "o": [
+     "mieux",
+     "bon",
+     "meilleur",
+     "meilleure"
+    ],
+    "en": "Marc has been my best friend since school."
+   },
+   {
+    "s": "Mon fils dessine ___ que sa sœur.",
+    "a": "mieux",
+    "o": [
+     "mieux",
+     "meilleure",
+     "meilleur",
+     "bon"
+    ],
+    "en": "My son draws better than his sister."
+   },
+   {
+    "s": "Cette tarte est ___ que celle de ma mère.",
+    "a": "meilleure",
+    "o": [
+     "bon",
+     "meilleure",
+     "meilleures",
+     "meilleur"
+    ],
+    "en": "This tart is better than my mother's."
+   },
+   {
+    "s": "Je me sens ___ aujourd'hui : mon rhume est presque fini.",
+    "a": "mieux",
+    "o": [
+     "mieux",
+     "meilleure",
+     "bon",
+     "meilleur"
+    ],
+    "en": "I feel better today: my cold is almost over."
+   },
+   {
+    "s": "Les pommes de ce marché sont ___ que celles du supermarché.",
+    "a": "meilleures",
+    "o": [
+     "bonnes",
+     "meilleures",
+     "meilleurs",
+     "meilleure"
+    ],
+    "en": "The apples at this market are better than those at the supermarket."
+   },
+   {
+    "s": "Mon voisin est un ___ musicien que moi : il joue du piano depuis vingt ans.",
+    "a": "meilleur",
+    "o": [
+     "meilleur",
+     "meilleure",
+     "bien",
+     "mieux"
+    ],
+    "en": "My neighbour is a better musician than me: he has played the piano for twenty years."
+   },
+   {
+    "s": "Il vaut ___ partir tôt : la route est longue.",
+    "a": "mieux",
+    "o": [
+     "mieux",
+     "meilleur",
+     "bon",
+     "bien"
+    ],
+    "en": "It is better to leave early: the road is long."
    }
   ],
   "adverbes-ment": [
@@ -2093,6 +6622,81 @@
      "vraiment"
     ],
     "en": "She is really happy."
+   },
+   {
+    "s": "Marie répond ___ aux questions : elle a de bonnes manières.",
+    "a": "poliment",
+    "o": [
+     "polie",
+     "poli",
+     "poliment",
+     "polis"
+    ],
+    "en": "Marie answers questions politely: she has good manners."
+   },
+   {
+    "s": "Le médecin a examiné ___ le malade.",
+    "a": "attentivement",
+    "o": [
+     "attentive",
+     "attentifs",
+     "attentivement",
+     "attentif"
+    ],
+    "en": "The doctor examined the patient carefully."
+   },
+   {
+    "s": "Il travaille ___ : il finit tout en une heure.",
+    "a": "rapidement",
+    "o": [
+     "rapidement",
+     "rapide",
+     "rapides"
+    ],
+    "en": "He works quickly: he finishes everything in an hour."
+   },
+   {
+    "s": "Cette histoire est ___ fausse : personne n'y croit.",
+    "a": "complètement",
+    "o": [
+     "complète",
+     "complet",
+     "complètement",
+     "complets"
+    ],
+    "en": "This story is completely false: nobody believes it."
+   },
+   {
+    "s": "Parle plus ___, s'il te plaît : le bébé dort.",
+    "a": "doucement",
+    "o": [
+     "doucement",
+     "douces",
+     "doux",
+     "douce"
+    ],
+    "en": "Speak more quietly, please: the baby is sleeping."
+   },
+   {
+    "s": "Il parle ___ français : il l'étudie depuis dix ans.",
+    "a": "couramment",
+    "o": [
+     "courant",
+     "courants",
+     "couramment",
+     "courante"
+    ],
+    "en": "He speaks French fluently: he has studied it for ten years."
+   },
+   {
+    "s": "Il a réussi son examen ___ : il a à peine travaillé.",
+    "a": "facilement",
+    "o": [
+     "facile",
+     "faciles",
+     "facilement"
+    ],
+    "en": "He passed his exam easily: he hardly studied."
    }
   ],
   "prep-pays-villes": [
@@ -2128,6 +6732,83 @@
      "aux"
     ],
     "en": "He works in Paris."
+   },
+   {
+    "s": "Mes cousins habitent ___ Italie.",
+    "a": "en",
+    "o": [
+     "aux",
+     "à",
+     "au",
+     "en"
+    ],
+    "en": "My cousins live in Italy."
+   },
+   {
+    "s": "Nous passons nos vacances ___ États-Unis cette année.",
+    "a": "aux",
+    "o": [
+     "à",
+     "aux",
+     "au",
+     "en"
+    ],
+    "en": "We are spending our holidays in the United States this year."
+   },
+   {
+    "s": "Ma sœur étudie ___ Madrid depuis septembre.",
+    "a": "à",
+    "o": [
+     "en",
+     "au",
+     "aux",
+     "à"
+    ],
+    "en": "My sister has been studying in Madrid since September."
+   },
+   {
+    "s": "Il part ___ Portugal la semaine prochaine.",
+    "a": "au",
+    "o": [
+     "à",
+     "en",
+     "au",
+     "aux"
+    ],
+    "en": "He is leaving for Portugal next week."
+   },
+   {
+    "s": "Nous revenons ___ Brésil demain.",
+    "a": "du",
+    "o": [
+     "des",
+     "à",
+     "de",
+     "du"
+    ],
+    "en": "We are coming back from Brazil tomorrow."
+   },
+   {
+    "s": "Ma tante vit ___ Suisse depuis longtemps.",
+    "a": "en",
+    "o": [
+     "aux",
+     "à",
+     "en",
+     "au"
+    ],
+    "en": "My aunt has lived in Switzerland for a long time."
+   },
+   {
+    "s": "Ce fromage vient ___ France.",
+    "a": "de",
+    "o": [
+     "des",
+     "du",
+     "de",
+     "en"
+    ],
+    "en": "This cheese comes from France."
    }
   ],
   "depuis-pendant-il-y-a": [
@@ -2163,6 +6844,83 @@
      "dans"
     ],
     "en": "She arrived two days ago."
+   },
+   {
+    "s": "Il pleut ___ ce matin : je n'ai pas pu sortir.",
+    "a": "depuis",
+    "o": [
+     "depuis",
+     "avant",
+     "pendant",
+     "dans"
+    ],
+    "en": "It has been raining since this morning: I couldn't go out."
+   },
+   {
+    "s": "Nous avons visité ce musée ___ trois semaines.",
+    "a": "il y a",
+    "o": [
+     "il y aurait",
+     "il y a",
+     "il y avait",
+     "il y aura"
+    ],
+    "en": "We visited this museum three weeks ago."
+   },
+   {
+    "s": "Ils ont attendu le bus ___ une heure sous la pluie.",
+    "a": "pendant",
+    "o": [
+     "depuis",
+     "dans",
+     "pendant",
+     "vers"
+    ],
+    "en": "They waited for the bus for an hour in the rain."
+   },
+   {
+    "s": "Léo a étudié à Lyon ___ deux ans, de 2019 à 2021, puis il est parti.",
+    "a": "pendant",
+    "o": [
+     "pendant",
+     "dans",
+     "avant",
+     "depuis"
+    ],
+    "en": "Léo studied in Lyon for two years, from 2019 to 2021, then he left."
+   },
+   {
+    "s": "Vous êtes mariés ___ combien de temps ?",
+    "a": "depuis",
+    "o": [
+     "pendant",
+     "avant",
+     "depuis",
+     "dans"
+    ],
+    "en": "How long have you been married?"
+   },
+   {
+    "s": "Mon cousin a téléphoné ___ dix minutes : il arrive bientôt.",
+    "a": "il y a",
+    "o": [
+     "il y avait",
+     "il y aurait",
+     "il y a",
+     "il y aura"
+    ],
+    "en": "My cousin called ten minutes ago: he will be here soon."
+   },
+   {
+    "s": "Elle est malade ___ lundi : elle reste au lit.",
+    "a": "depuis",
+    "o": [
+     "avant",
+     "depuis",
+     "pendant",
+     "dans"
+    ],
+    "en": "She has been ill since Monday: she is staying in bed."
    }
   ],
   "passe-recent": [
@@ -2198,6 +6956,83 @@
      "ont"
     ],
     "en": "They have just left: you missed them."
+   },
+   {
+    "s": "Chut, le film ___ de commencer : asseyez-vous vite.",
+    "a": "vient",
+    "o": [
+     "vient",
+     "vont",
+     "est",
+     "viennent"
+    ],
+    "en": "Shh, the film has just started: sit down quickly."
+   },
+   {
+    "s": "Les clients ___ de sortir du magasin.",
+    "a": "viennent",
+    "o": [
+     "viennent",
+     "vont",
+     "sont",
+     "viens"
+    ],
+    "en": "The customers have just left the shop."
+   },
+   {
+    "s": "Je ___ de recevoir ton message : merci !",
+    "a": "viens",
+    "o": [
+     "vais",
+     "suis",
+     "viens",
+     "vient"
+    ],
+    "en": "I have just received your message: thank you!"
+   },
+   {
+    "s": "Nous ___ de rentrer de vacances : la valise est encore dans l'entrée.",
+    "a": "venons",
+    "o": [
+     "sommes",
+     "venons",
+     "viennent",
+     "allons"
+    ],
+    "en": "We have just come back from holiday: the suitcase is still in the hall."
+   },
+   {
+    "s": "Vous ___ de voir Paul ? Comment va-t-il ?",
+    "a": "venez",
+    "o": [
+     "êtes",
+     "venez",
+     "viennent",
+     "allez"
+    ],
+    "en": "Have you just seen Paul? How is he?"
+   },
+   {
+    "s": "Anna vient ___ prendre une douche.",
+    "a": "de",
+    "o": [
+     "pour",
+     "de",
+     "en",
+     "à"
+    ],
+    "en": "Anna has just taken a shower."
+   },
+   {
+    "s": "Elle ___ de se lever : elle a encore les yeux fermés.",
+    "a": "vient",
+    "o": [
+     "vient",
+     "est",
+     "va",
+     "viennent"
+    ],
+    "en": "She has just got up: her eyes are still closed."
    }
   ],
   "imperatif-negatif": [
@@ -2233,6 +7068,83 @@
      "prennent"
     ],
     "en": "Gentlemen, don't take photos here!"
+   },
+   {
+    "s": "Marie, ne ___ pas trop tard ce soir !",
+    "a": "rentre",
+    "o": [
+     "rentrer",
+     "rentre",
+     "rentres",
+     "rentrez"
+    ],
+    "en": "Marie, don't come home too late tonight!"
+   },
+   {
+    "s": "Madame, ne ___ pas, je vous en prie : le médecin arrive.",
+    "a": "bougez",
+    "o": [
+     "bougez",
+     "bouger",
+     "bouge",
+     "bouges"
+    ],
+    "en": "Madam, please don't move: the doctor is coming."
+   },
+   {
+    "s": "Les enfants, ne ___ pas la porte ouverte !",
+    "a": "laissez",
+    "o": [
+     "laisse",
+     "laissez",
+     "laisses",
+     "laisser"
+    ],
+    "en": "Children, don't leave the door open!"
+   },
+   {
+    "s": "Ne ___ pas triste, Léa : tout va bien se passer.",
+    "a": "sois",
+    "o": [
+     "soyez",
+     "sois",
+     "soit",
+     "es"
+    ],
+    "en": "Don't be sad, Léa: everything will be fine."
+   },
+   {
+    "s": "Papa, ne ___ pas de bruit : le bébé dort.",
+    "a": "fais",
+    "o": [
+     "faites",
+     "fais",
+     "fait",
+     "faire"
+    ],
+    "en": "Dad, don't make any noise: the baby is sleeping."
+   },
+   {
+    "s": "Ne ___ pas le dernier gâteau, les enfants : c'est pour papa.",
+    "a": "mangez",
+    "o": [
+     "manges",
+     "mange",
+     "mangez",
+     "manger"
+    ],
+    "en": "Don't eat the last cake, children: it's for Dad."
+   },
+   {
+    "s": "N'___ pas la fenêtre, Tom : il fait très froid dehors.",
+    "a": "ouvre",
+    "o": [
+     "ouvre",
+     "ouvrez",
+     "ouvrir",
+     "ouvres"
+    ],
+    "en": "Don't open the window, Tom: it is very cold outside."
    }
   ],
   "imperatif-pronoms": [
@@ -2268,6 +7180,83 @@
      "le"
     ],
     "en": "Here is Marie: call her tomorrow."
+   },
+   {
+    "s": "Si tu veux de mes nouvelles, écris-___ une lettre !",
+    "a": "moi",
+    "o": [
+     "moi",
+     "je",
+     "me",
+     "mon"
+    ],
+    "en": "If you want news from me, write me a letter!"
+   },
+   {
+    "s": "Les enfants ont faim : donne-___ un sandwich.",
+    "a": "leur",
+    "o": [
+     "leur",
+     "lui",
+     "eux",
+     "les"
+    ],
+    "en": "The children are hungry: give them a sandwich."
+   },
+   {
+    "s": "Marc a perdu ses clés : aide-___ à les chercher.",
+    "a": "le",
+    "o": [
+     "il",
+     "lui",
+     "le",
+     "moi"
+    ],
+    "en": "Marc has lost his keys: help him look for them."
+   },
+   {
+    "s": "Madame Dupont arrive : écoutez-___ bien, elle va parler.",
+    "a": "la",
+    "o": [
+     "lui",
+     "la",
+     "le",
+     "elle"
+    ],
+    "en": "Madame Dupont is arriving: listen to her carefully, she is going to speak."
+   },
+   {
+    "s": "Nous sommes perdus : montrez-___ la route, s'il vous plaît.",
+    "a": "nous",
+    "o": [
+     "me",
+     "vous",
+     "leur",
+     "nous"
+    ],
+    "en": "We are lost: show us the way, please."
+   },
+   {
+    "s": "Tu as ce livre ? Prête-___-moi, s'il te plaît.",
+    "a": "le",
+    "o": [
+     "les",
+     "lui",
+     "leur",
+     "le"
+    ],
+    "en": "Do you have this book? Lend it to me, please."
+   },
+   {
+    "s": "Vous avez les billets ? Donnez-___ au contrôleur.",
+    "a": "les",
+    "o": [
+     "les",
+     "leur",
+     "lui",
+     "eux"
+    ],
+    "en": "Do you have the tickets? Give them to the inspector."
    }
   ],
   "rel-qui-que": [
@@ -2303,6 +7292,83 @@
      "dont"
     ],
     "en": "The book you are reading is very long."
+   },
+   {
+    "s": "Le gâteau ___ ma mère a préparé sent très bon.",
+    "a": "que",
+    "o": [
+     "qui",
+     "dont",
+     "que",
+     "où"
+    ],
+    "en": "The cake my mother made smells very good."
+   },
+   {
+    "s": "J'ai un voisin ___ joue du piano tous les soirs.",
+    "a": "qui",
+    "o": [
+     "qui",
+     "dont",
+     "où",
+     "que"
+    ],
+    "en": "I have a neighbour who plays the piano every evening."
+   },
+   {
+    "s": "Les amis ___ nous avons invités arrivent à huit heures.",
+    "a": "que",
+    "o": [
+     "qui",
+     "dont",
+     "que",
+     "où"
+    ],
+    "en": "The friends we invited are arriving at eight."
+   },
+   {
+    "s": "C'est le train ___ part à midi.",
+    "a": "qui",
+    "o": [
+     "où",
+     "qui",
+     "dont",
+     "que"
+    ],
+    "en": "It is the train that leaves at noon."
+   },
+   {
+    "s": "Voici la robe ___ je voudrais acheter.",
+    "a": "que",
+    "o": [
+     "où",
+     "que",
+     "dont",
+     "qui"
+    ],
+    "en": "Here is the dress I would like to buy."
+   },
+   {
+    "s": "Tu connais l'homme ___ parle avec Sophie ?",
+    "a": "qui",
+    "o": [
+     "qui",
+     "où",
+     "dont",
+     "que"
+    ],
+    "en": "Do you know the man who is talking with Sophie?"
+   },
+   {
+    "s": "La chanson ___ tu écoutes est très triste.",
+    "a": "que",
+    "o": [
+     "qui",
+     "dont",
+     "que",
+     "où"
+    ],
+    "en": "The song you are listening to is very sad."
    }
   ],
   "rel-ou": [
@@ -2338,6 +7404,83 @@
      "dont"
     ],
     "en": "The moment he went out, it started to rain."
+   },
+   {
+    "s": "Le jour ___ j'ai rencontré Paul, il pleuvait beaucoup.",
+    "a": "où",
+    "o": [
+     "où",
+     "qui",
+     "dont",
+     "que"
+    ],
+    "en": "The day I met Paul, it was raining a lot."
+   },
+   {
+    "s": "Le jour ___ Léa a passé son examen, elle était très calme.",
+    "a": "où",
+    "o": [
+     "que",
+     "dont",
+     "qui",
+     "où"
+    ],
+    "en": "The day Léa took her exam, she was very calm."
+   },
+   {
+    "s": "Je me souviens du moment ___ le train est arrivé : il pleuvait.",
+    "a": "où",
+    "o": [
+     "où",
+     "dont",
+     "qui",
+     "que"
+    ],
+    "en": "I remember the moment the train arrived: it was raining."
+   },
+   {
+    "s": "C'est le jour ___ mes grands-parents se sont mariés.",
+    "a": "où",
+    "o": [
+     "où",
+     "que",
+     "dont",
+     "qui"
+    ],
+    "en": "It is the day my grandparents got married."
+   },
+   {
+    "s": "Je n'oublierai jamais le jour ___ nous avons déménagé ici.",
+    "a": "où",
+    "o": [
+     "dont",
+     "que",
+     "qui",
+     "où"
+    ],
+    "en": "I will never forget the day we moved here."
+   },
+   {
+    "s": "L'année ___ nous avons déménagé, mon frère est né.",
+    "a": "où",
+    "o": [
+     "que",
+     "qui",
+     "où",
+     "dont"
+    ],
+    "en": "The year we moved, my brother was born."
+   },
+   {
+    "s": "Au moment ___ la pluie a commencé, nous étions déjà à la maison.",
+    "a": "où",
+    "o": [
+     "qui",
+     "où",
+     "dont",
+     "que"
+    ],
+    "en": "When the rain started, we were already at home."
    }
   ],
   "il-faut": [
@@ -2373,6 +7516,83 @@
      "faut"
     ],
     "en": "You must not smoke here."
+   },
+   {
+    "s": "Pour aller à la gare, il ___ prendre le bus 12.",
+    "a": "faut",
+    "o": [
+     "fait",
+     "faut",
+     "vaut",
+     "est"
+    ],
+    "en": "To get to the station, you have to take bus 12."
+   },
+   {
+    "s": "Il ne ___ pas oublier ton passeport demain.",
+    "a": "faut",
+    "o": [
+     "vaut",
+     "faut",
+     "fait",
+     "va"
+    ],
+    "en": "You must not forget your passport tomorrow."
+   },
+   {
+    "s": "Il ___ combien de temps pour aller à Lyon en train ?",
+    "a": "faut",
+    "o": [
+     "fait",
+     "a",
+     "faut",
+     "vaut"
+    ],
+    "en": "How long does it take to get to Lyon by train?"
+   },
+   {
+    "s": "Il ___ être à l'heure : le film commence à vingt heures.",
+    "a": "faut",
+    "o": [
+     "est",
+     "faut",
+     "vaut",
+     "fait"
+    ],
+    "en": "You have to be on time: the film starts at eight p.m."
+   },
+   {
+    "s": "Pour acheter une maison à Paris, il ___ beaucoup d'argent.",
+    "a": "faut",
+    "o": [
+     "faut",
+     "est",
+     "fait",
+     "vaut"
+    ],
+    "en": "To buy a house in Paris, you need a lot of money."
+   },
+   {
+    "s": "Il ne ___ pas de sucre dans ce café, il est déjà sucré.",
+    "a": "faut",
+    "o": [
+     "va",
+     "faut",
+     "vaut",
+     "fait"
+    ],
+    "en": "There is no need for sugar in this coffee, it is already sweet."
+   },
+   {
+    "s": "Qu'est-ce qu'il ___ pour faire un gâteau au chocolat ?",
+    "a": "faut",
+    "o": [
+     "faut",
+     "vaut",
+     "sait",
+     "va"
+    ],
+    "en": "What do you need to make a chocolate cake?"
    }
   ],
   "neg-jamais-plus-rien": [
@@ -2408,6 +7628,83 @@
      "jamais"
     ],
     "en": "We no longer live in Paris: we have moved."
+   },
+   {
+    "s": "Il n'y a ___ dans le frigo : je dois faire les courses.",
+    "a": "rien",
+    "o": [
+     "jamais",
+     "plus",
+     "personne",
+     "rien"
+    ],
+    "en": "There is nothing in the fridge: I have to go shopping."
+   },
+   {
+    "s": "Elle ne connaît ___ dans cette ville, alors elle se sent seule.",
+    "a": "personne",
+    "o": [
+     "jamais",
+     "personne",
+     "plus",
+     "rien"
+    ],
+    "en": "She doesn't know anybody in this city, so she feels lonely."
+   },
+   {
+    "s": "Mon grand-père ne fume ___ : il a arrêté il y a dix ans.",
+    "a": "plus",
+    "o": [
+     "rien",
+     "personne",
+     "plus",
+     "jamais"
+    ],
+    "en": "My grandfather no longer smokes: he stopped ten years ago."
+   },
+   {
+    "s": "Tu n'as ___ visité l'Italie ? Alors, il faut y aller !",
+    "a": "jamais",
+    "o": [
+     "plus",
+     "rien",
+     "personne",
+     "jamais"
+    ],
+    "en": "You have never visited Italy? Then you must go!"
+   },
+   {
+    "s": "Je n'ai vu ___ à la fenêtre : la rue était vide.",
+    "a": "personne",
+    "o": [
+     "personne",
+     "jamais",
+     "rien",
+     "plus"
+    ],
+    "en": "I didn't see anyone at the window: the street was empty."
+   },
+   {
+    "s": "Ne dis ___ à Paul : c'est une surprise pour son anniversaire.",
+    "a": "rien",
+    "o": [
+     "jamais",
+     "rien",
+     "personne",
+     "plus"
+    ],
+    "en": "Don't tell Paul anything: it's a surprise for his birthday."
+   },
+   {
+    "s": "Léa n'est ___ allée en Espagne, mais elle rêve d'y aller.",
+    "a": "jamais",
+    "o": [
+     "plus",
+     "rien",
+     "personne",
+     "jamais"
+    ],
+    "en": "Léa has never been to Spain, but she dreams of going."
    }
   ],
   "quantite-de": [
@@ -2443,6 +7740,83 @@
      "le"
     ],
     "en": "We have enough time."
+   },
+   {
+    "s": "Elle a beaucoup ___ collègues sympathiques dans cette entreprise.",
+    "a": "de",
+    "o": [
+     "des",
+     "la",
+     "de",
+     "du"
+    ],
+    "en": "She has a lot of friendly colleagues in this company."
+   },
+   {
+    "s": "Il reste un peu ___ soupe, tu en veux ?",
+    "a": "de",
+    "o": [
+     "de",
+     "des",
+     "du",
+     "la"
+    ],
+    "en": "There is a little soup left, do you want some?"
+   },
+   {
+    "s": "Il y a trop ___ voitures dans cette rue le matin.",
+    "a": "de",
+    "o": [
+     "les",
+     "du",
+     "de",
+     "des"
+    ],
+    "en": "There are too many cars in this street in the morning."
+   },
+   {
+    "s": "Combien ___ frères et sœurs as-tu dans ta famille ?",
+    "a": "de",
+    "o": [
+     "des",
+     "les",
+     "du",
+     "de"
+    ],
+    "en": "How many brothers and sisters do you have in your family?"
+   },
+   {
+    "s": "Nous mangeons beaucoup ___ fruits en été.",
+    "a": "de",
+    "o": [
+     "des",
+     "les",
+     "de",
+     "du"
+    ],
+    "en": "We eat a lot of fruit in summer."
+   },
+   {
+    "s": "Ce bébé dort peu : il boit très peu ___ lait.",
+    "a": "de",
+    "o": [
+     "le",
+     "du",
+     "de",
+     "au"
+    ],
+    "en": "This baby sleeps little: he drinks very little milk."
+   },
+   {
+    "s": "Tu as pris assez ___ vitamines cet hiver ?",
+    "a": "de",
+    "o": [
+     "de",
+     "du",
+     "les",
+     "des"
+    ],
+    "en": "Did you take enough vitamins this winter?"
    }
   ],
   "c-est-il-est": [
@@ -2478,6 +7852,83 @@
      "sont"
     ],
     "en": "She is very kind."
+   },
+   {
+    "s": "Ma sœur ? ___ infirmière dans un grand hôpital à Lyon.",
+    "a": "Elle est",
+    "o": [
+     "Ce sont",
+     "Elle est",
+     "Elles sont",
+     "Il est"
+    ],
+    "en": "My sister? She is a nurse in a big hospital in Lyon."
+   },
+   {
+    "s": "Qui est-ce ? — ___ ma voisine, Mme Dubois.",
+    "a": "C'est",
+    "o": [
+     "C'est",
+     "Il",
+     "Ce",
+     "Elle"
+    ],
+    "en": "Who is it? — It is my neighbour, Mrs Dubois."
+   },
+   {
+    "s": "Mes parents ? ___ très gentils avec moi et avec mes amis.",
+    "a": "Ils sont",
+    "o": [
+     "Ils sont",
+     "Elles sont",
+     "Ce sont",
+     "Il est"
+    ],
+    "en": "My parents? They are very kind to me and to my friends."
+   },
+   {
+    "s": "Tu vois ces fleurs dans le jardin ? ___ des roses.",
+    "a": "Ce sont",
+    "o": [
+     "Il est",
+     "Ils sont",
+     "Elles sont",
+     "Ce sont"
+    ],
+    "en": "Do you see those flowers in the garden? They are roses."
+   },
+   {
+    "s": "Mon frère ? ___ un très bon musicien dans un orchestre.",
+    "a": "C'est",
+    "o": [
+     "C'est",
+     "Ce",
+     "Il",
+     "Ils"
+    ],
+    "en": "My brother? He is a very good musician in an orchestra."
+   },
+   {
+    "s": "Mon chat s'appelle Max. ___ noir et très gentil.",
+    "a": "Il est",
+    "o": [
+     "Ils sont",
+     "Ce sont",
+     "Elle est",
+     "Il est"
+    ],
+    "en": "My cat is called Max. He is black and very kind."
+   },
+   {
+    "s": "Elle s'appelle Clara. ___ étudiante en médecine à Paris.",
+    "a": "Elle est",
+    "o": [
+     "Il est",
+     "Ils sont",
+     "Elle est",
+     "Ce sont"
+    ],
+    "en": "Her name is Clara. She is a medical student in Paris."
    }
   ],
   "q-inversion": [
@@ -2513,6 +7964,83 @@
      "faisons"
     ],
     "en": "What are they doing?"
+   },
+   {
+    "s": "Madame Martin, où ___-vous passer vos vacances cet été ?",
+    "a": "allez",
+    "o": [
+     "allez",
+     "allons",
+     "vont",
+     "vas"
+    ],
+    "en": "Mrs Martin, where are you going to spend your holidays this summer?"
+   },
+   {
+    "s": "Quand ___-elle arriver à la gare demain matin ?",
+    "a": "doit",
+    "o": [
+     "devons",
+     "doivent",
+     "doit",
+     "dois"
+    ],
+    "en": "When is she due to arrive at the station tomorrow morning?"
+   },
+   {
+    "s": "Tu parles souvent de ta famille : combien de frères ___-tu ?",
+    "a": "as",
+    "o": [
+     "a",
+     "as",
+     "ai",
+     "avez"
+    ],
+    "en": "You often talk about your family: how many brothers do you have?"
+   },
+   {
+    "s": "Pourquoi ___-ils toujours si tard à la maison le dimanche ?",
+    "a": "arrivent",
+    "o": [
+     "arrivez",
+     "arrivent",
+     "arrivons",
+     "arrive"
+    ],
+    "en": "Why do they always get home so late on Sundays?"
+   },
+   {
+    "s": "Il est tard : que ___-nous manger ce soir chez Paul ?",
+    "a": "voulons",
+    "o": [
+     "voulez",
+     "voulons",
+     "veux",
+     "veulent"
+    ],
+    "en": "It is late: what do we want to eat tonight at Paul's?"
+   },
+   {
+    "s": "Excusez-moi, madame, dans quelle ville ___-vous maintenant ?",
+    "a": "habitez",
+    "o": [
+     "habitent",
+     "habitez",
+     "habitons",
+     "habites"
+    ],
+    "en": "Excuse me, madam, which city do you live in now?"
+   },
+   {
+    "s": "Excusez-moi, monsieur, quelle heure ___-il, s'il vous plaît ?",
+    "a": "est",
+    "o": [
+     "es",
+     "a",
+     "est",
+     "sont"
+    ],
+    "en": "Excuse me, sir, what time is it, please?"
    }
   ],
   "q-qui-que-quoi": [
@@ -2548,6 +8076,83 @@
      "quel"
     ],
     "en": "What are you talking about? — My holidays."
+   },
+   {
+    "s": "Tu as l'air perdu. ___ tu cherches ? — Mes clés, elles ont disparu.",
+    "a": "Qu'est-ce que",
+    "o": [
+     "Qu'est-ce que",
+     "Qui est-ce",
+     "Qu'est-ce qui",
+     "Quoi que"
+    ],
+    "en": "You look lost. What are you looking for? — My keys, they have disappeared."
+   },
+   {
+    "s": "___ est-ce que tu invites à ta fête ? — Tous mes collègues.",
+    "a": "Qui",
+    "o": [
+     "Quoi",
+     "Qui",
+     "Quel",
+     "Que"
+    ],
+    "en": "Who are you inviting to your party? — All my colleagues."
+   },
+   {
+    "s": "Avec ___ tu parles au téléphone ? — Avec ma mère.",
+    "a": "qui",
+    "o": [
+     "que",
+     "qui",
+     "quoi",
+     "quel"
+    ],
+    "en": "Who are you talking to on the phone? — My mother."
+   },
+   {
+    "s": "À ___ tu penses ? — À mes prochaines vacances.",
+    "a": "quoi",
+    "o": [
+     "que",
+     "qui",
+     "quoi",
+     "quel"
+    ],
+    "en": "What are you thinking about? — My next holidays."
+   },
+   {
+    "s": "___ se passe ? — Rien, tout va bien.",
+    "a": "Qu'est-ce qui",
+    "o": [
+     "Qui est-ce",
+     "Qu'est-ce que",
+     "Qu'est-ce qui",
+     "Quoi que"
+    ],
+    "en": "What is happening? — Nothing, everything is fine."
+   },
+   {
+    "s": "___ a téléphoné ce matin ? — C'est Julie.",
+    "a": "Qui",
+    "o": [
+     "Que",
+     "Quel",
+     "Qui",
+     "Quoi"
+    ],
+    "en": "Who called this morning? — It was Julie."
+   },
+   {
+    "s": "___ voulez-vous boire ? — Un thé, s'il vous plaît.",
+    "a": "Que",
+    "o": [
+     "Quoi",
+     "Que",
+     "Qui",
+     "Quel"
+    ],
+    "en": "What would you like to drink? — A tea, please."
    }
   ],
   "adj-irreguliers": [
@@ -2583,6 +8188,83 @@
      "blanches"
     ],
     "en": "The snow is white."
+   },
+   {
+    "s": "Ce village a une très ___ église.",
+    "a": "belle",
+    "o": [
+     "belle",
+     "beau",
+     "belles",
+     "bel"
+    ],
+    "en": "This village has a very beautiful church."
+   },
+   {
+    "s": "Nous avons un ___ appartement près du parc.",
+    "a": "nouvel",
+    "o": [
+     "nouveau",
+     "nouvelle",
+     "nouvel",
+     "nouvelles"
+    ],
+    "en": "We have a new flat near the park."
+   },
+   {
+    "s": "Mes voisins ont deux ___ chiens.",
+    "a": "beaux",
+    "o": [
+     "belle",
+     "beaux",
+     "beau",
+     "belles"
+    ],
+    "en": "My neighbours have two beautiful dogs."
+   },
+   {
+    "s": "Ma ___ maison est à la campagne : elle date de 1850.",
+    "a": "vieille",
+    "o": [
+     "vieilles",
+     "vieil",
+     "vieux",
+     "vieille"
+    ],
+    "en": "My old house is in the countryside: it dates from 1850."
+   },
+   {
+    "s": "Ce sont de ___ fleurs, merci beaucoup !",
+    "a": "belles",
+    "o": [
+     "belle",
+     "bel",
+     "belles",
+     "beaux"
+    ],
+    "en": "These are beautiful flowers, thank you very much!"
+   },
+   {
+    "s": "Mes ___ collègues sont très sympathiques : ils sont arrivés lundi.",
+    "a": "nouveaux",
+    "o": [
+     "nouveau",
+     "nouvelles",
+     "nouvel",
+     "nouveaux"
+    ],
+    "en": "My new colleagues are very friendly: they arrived on Monday."
+   },
+   {
+    "s": "Ce ___ château a plus de cinq cents ans.",
+    "a": "vieux",
+    "o": [
+     "vieille",
+     "vieil",
+     "vieux",
+     "vieilles"
+    ],
+    "en": "This old castle is more than five hundred years old."
    }
   ],
   "connecteurs-temps": [
@@ -2618,6 +8300,83 @@
      "puis"
     ],
     "en": "After six hours on the road, we have finally arrived."
+   },
+   {
+    "s": "D'abord, j'épluche les légumes ; ___, je les fais cuire ; enfin, je les mange.",
+    "a": "ensuite",
+    "o": [
+     "car",
+     "enfin",
+     "ensuite",
+     "pourtant"
+    ],
+    "en": "First, I peel the vegetables; then I cook them; finally, I eat them."
+   },
+   {
+    "s": "Tu vas tout droit, ___ tu tournes à gauche ; enfin, tu vois la poste.",
+    "a": "puis",
+    "o": [
+     "d'abord",
+     "enfin",
+     "mais",
+     "puis"
+    ],
+    "en": "You go straight on, then you turn left; finally, you see the post office."
+   },
+   {
+    "s": "Pour faire une omelette, casse ___ les œufs ; ensuite, bats-les.",
+    "a": "d'abord",
+    "o": [
+     "pourtant",
+     "enfin",
+     "aussi",
+     "d'abord"
+    ],
+    "en": "To make an omelette, first break the eggs; then beat them."
+   },
+   {
+    "s": "Nous avons visité le musée, puis mangé au restaurant ; ___, nous sommes rentrés.",
+    "a": "enfin",
+    "o": [
+     "enfin",
+     "pourtant",
+     "d'abord",
+     "car"
+    ],
+    "en": "We visited the museum, then ate at a restaurant; finally, we went home."
+   },
+   {
+    "s": "Après vingt minutes de recherche, Paul a ___ trouvé ses clés dans sa poche.",
+    "a": "enfin",
+    "o": [
+     "car",
+     "d'abord",
+     "enfin",
+     "pourtant"
+    ],
+    "en": "After twenty minutes of searching, Paul finally found his keys in his pocket."
+   },
+   {
+    "s": "Pour envoyer un colis, il faut ___ aller à la poste, puis remplir un formulaire.",
+    "a": "d'abord",
+    "o": [
+     "d'abord",
+     "enfin",
+     "car",
+     "pourtant"
+    ],
+    "en": "To send a parcel, you first have to go to the post office, then fill in a form."
+   },
+   {
+    "s": "Je me brosse les dents, ___ je mets mon pyjama et je vais me coucher.",
+    "a": "puis",
+    "o": [
+     "d'abord",
+     "car",
+     "pourtant",
+     "puis"
+    ],
+    "en": "I brush my teeth, then I put on my pyjamas and go to bed."
    }
   ],
   "si-present-futur": [
@@ -2653,6 +8412,83 @@
      "auriez"
     ],
     "en": "If you have time, call me."
+   },
+   {
+    "s": "Si nous prenons un taxi, nous ___ à l'heure.",
+    "a": "arriverons",
+    "o": [
+     "arrivèrent",
+     "arrivions",
+     "arriverons",
+     "arriverions"
+    ],
+    "en": "If we take a taxi, we will arrive on time."
+   },
+   {
+    "s": "Si tu ne ___ pas assez, tu seras fatigué demain.",
+    "a": "dors",
+    "o": [
+     "dormais",
+     "dormirais",
+     "dormiras",
+     "dors"
+    ],
+    "en": "If you don't sleep enough, you will be tired tomorrow."
+   },
+   {
+    "s": "Si elle réussit son examen, elle ___ à l'université de Lyon.",
+    "a": "ira",
+    "o": [
+     "irait",
+     "allait",
+     "ira",
+     "irais"
+    ],
+    "en": "If she passes her exam, she will go to the University of Lyon."
+   },
+   {
+    "s": "Que ferez-vous s'il ___ beau ce week-end ?",
+    "a": "fait",
+    "o": [
+     "fait",
+     "fera",
+     "faisait",
+     "ferait"
+    ],
+    "en": "What will you do if the weather is nice this weekend?"
+   },
+   {
+    "s": "Si vous ne ___ pas le médicament, vous ne guérirez pas vite.",
+    "a": "prenez",
+    "o": [
+     "preniez",
+     "prendriez",
+     "prendrez",
+     "prenez"
+    ],
+    "en": "If you don't take the medicine, you won't get better quickly."
+   },
+   {
+    "s": "Si j'ai le temps demain, je ___ te voir.",
+    "a": "viendrai",
+    "o": [
+     "viendrais",
+     "viendrai",
+     "venir",
+     "venais"
+    ],
+    "en": "If I have time tomorrow, I will come and see you."
+   },
+   {
+    "s": "Si les enfants ne ___ pas leurs devoirs, ils ne regarderont pas la télé.",
+    "a": "font",
+    "o": [
+     "feraient",
+     "font",
+     "feront",
+     "faisaient"
+    ],
+    "en": "If the children don't do their homework, they won't watch TV."
    }
   ],
   "savoir-connaitre": [
@@ -2688,6 +8524,83 @@
      "connaissent"
     ],
     "en": "She doesn't know my brother."
+   },
+   {
+    "s": "Tu ___ où habite Marie ?",
+    "a": "sais",
+    "o": [
+     "sait",
+     "sais",
+     "connais",
+     "connaît"
+    ],
+    "en": "Do you know where Marie lives?"
+   },
+   {
+    "s": "Nous ___ très bien ce quartier : nous y habitons depuis dix ans.",
+    "a": "connaissons",
+    "o": [
+     "savons",
+     "connaissons",
+     "connaissez",
+     "sais"
+    ],
+    "en": "We know this neighbourhood very well: we have lived here for ten years."
+   },
+   {
+    "s": "Vous ___ jouer du piano, madame ?",
+    "a": "savez",
+    "o": [
+     "savez",
+     "savons",
+     "sait",
+     "connaissez"
+    ],
+    "en": "Can you play the piano, madam?"
+   },
+   {
+    "s": "Ils ne ___ pas à quelle heure le train part.",
+    "a": "savent",
+    "o": [
+     "savent",
+     "connaît",
+     "connaissent",
+     "sait"
+    ],
+    "en": "They don't know what time the train leaves."
+   },
+   {
+    "s": "Mon père ___ le directeur de l'école depuis longtemps.",
+    "a": "connaît",
+    "o": [
+     "savent",
+     "sait",
+     "connais",
+     "connaît"
+    ],
+    "en": "My father has known the headmaster of the school for a long time."
+   },
+   {
+    "s": "Je ne ___ pas nager, mais je veux apprendre cet été.",
+    "a": "sais",
+    "o": [
+     "connais",
+     "sais",
+     "sait",
+     "connaît"
+    ],
+    "en": "I can't swim, but I want to learn this summer."
+   },
+   {
+    "s": "Tu ___ Julien ? C'est un ami de ma sœur.",
+    "a": "connais",
+    "o": [
+     "connaît",
+     "connais",
+     "sais",
+     "savons"
+    ],
+    "en": "Do you know Julien? He is a friend of my sister's."
    }
   ],
   "pres-irreguliers-2": [
@@ -2723,6 +8636,83 @@
      "écrivez"
     ],
     "en": "They are writing a letter."
+   },
+   {
+    "s": "Le matin, je ___ un café avec du lait.",
+    "a": "bois",
+    "o": [
+     "buvons",
+     "boivent",
+     "bois",
+     "boit"
+    ],
+    "en": "In the morning, I drink a coffee with milk."
+   },
+   {
+    "s": "Tu ___ souvent tes amis le week-end ?",
+    "a": "vois",
+    "o": [
+     "voient",
+     "voit",
+     "vois",
+     "voyons"
+    ],
+    "en": "Do you often see your friends at the weekend?"
+   },
+   {
+    "s": "Mes enfants ___ beaucoup de livres.",
+    "a": "lisent",
+    "o": [
+     "lisons",
+     "lisent",
+     "lit",
+     "lisez"
+    ],
+    "en": "My children read a lot of books."
+   },
+   {
+    "s": "Qu'est-ce qu'il ___ ? Je n'entends pas bien.",
+    "a": "dit",
+    "o": [
+     "disent",
+     "disons",
+     "dit",
+     "dis"
+    ],
+    "en": "What is he saying? I can't hear well."
+   },
+   {
+    "s": "Nous ___ une carte postale à nos grands-parents.",
+    "a": "écrivons",
+    "o": [
+     "écrivons",
+     "écris",
+     "écrivent",
+     "écrivez"
+    ],
+    "en": "We are writing a postcard to our grandparents."
+   },
+   {
+    "s": "Vous ___ de l'eau pendant le repas ?",
+    "a": "buvez",
+    "o": [
+     "boivent",
+     "bois",
+     "buvons",
+     "buvez"
+    ],
+    "en": "Do you drink water during the meal?"
+   },
+   {
+    "s": "Elle ___ le journal tous les matins dans le train.",
+    "a": "lit",
+    "o": [
+     "lis",
+     "lisent",
+     "lisons",
+     "lit"
+    ],
+    "en": "She reads the newspaper every morning on the train."
    }
   ],
   "meteo-il": [
@@ -2758,6 +8748,83 @@
      "fait"
     ],
     "en": "It is cold this morning."
+   },
+   {
+    "s": "En été, il ___ très chaud dans le sud.",
+    "a": "fait",
+    "o": [
+     "fait",
+     "est",
+     "neige",
+     "pleut"
+    ],
+    "en": "In summer, it is very hot in the south."
+   },
+   {
+    "s": "Il ___ depuis ce matin : prends ton parapluie.",
+    "a": "pleut",
+    "o": [
+     "est",
+     "pleut",
+     "neige",
+     "fait"
+    ],
+    "en": "It has been raining since this morning: take your umbrella."
+   },
+   {
+    "s": "Regarde par la fenêtre : il ___ et tout est blanc dehors !",
+    "a": "neige",
+    "o": [
+     "est",
+     "fait",
+     "pleut",
+     "neige"
+    ],
+    "en": "Look out of the window: it is snowing and everything is white outside!"
+   },
+   {
+    "s": "Il ne ___ plus : regarde, la route est sèche et le soleil revient.",
+    "a": "pleut",
+    "o": [
+     "pleut",
+     "est",
+     "fait",
+     "neige"
+    ],
+    "en": "It is not raining any more: look, the road is dry and the sun is coming back."
+   },
+   {
+    "s": "Quel temps ___-il à Marseille en avril ?",
+    "a": "fait",
+    "o": [
+     "fait",
+     "pleut",
+     "est",
+     "va"
+    ],
+    "en": "What is the weather like in Marseille in April?"
+   },
+   {
+    "s": "En automne, il ___ souvent et les journées sont grises.",
+    "a": "pleut",
+    "o": [
+     "fait",
+     "neige",
+     "est",
+     "pleut"
+    ],
+    "en": "In autumn, it often rains and the days are grey."
+   },
+   {
+    "s": "Ferme la fenêtre, s'il te plaît : il ___ beaucoup de vent.",
+    "a": "fait",
+    "o": [
+     "pleut",
+     "fait",
+     "est",
+     "neige"
+    ],
+    "en": "Close the window, please: it is very windy."
    }
   ],
   "profession-sans-article": [
@@ -2793,6 +8860,83 @@
      "avocat"
     ],
     "en": "He has been a lawyer for ten years."
+   },
+   {
+    "s": "Mon oncle est ___ dans un grand restaurant à Lyon.",
+    "a": "cuisinier",
+    "o": [
+     "cuisiniers",
+     "cuisinier",
+     "cuisiner",
+     "cuisinière"
+    ],
+    "en": "My uncle is a cook in a big restaurant in Lyon."
+   },
+   {
+    "s": "Ma tante est ___ : elle se lève à quatre heures du matin.",
+    "a": "boulangère",
+    "o": [
+     "boulangère",
+     "boulangerie",
+     "boulangères",
+     "boulangeries"
+    ],
+    "en": "My aunt is a baker: she gets up at four in the morning."
+   },
+   {
+    "s": "Qu'est-ce que tu fais dans la vie ? — Je suis ___.",
+    "a": "ingénieur",
+    "o": [
+     "ingénierie",
+     "ingénieuse",
+     "ingénieur",
+     "ingénieurs"
+    ],
+    "en": "What do you do for a living? — I am an engineer."
+   },
+   {
+    "s": "Sa sœur est ___ depuis deux ans dans un hôpital de Nantes.",
+    "a": "médecin",
+    "o": [
+     "médecin",
+     "médecine",
+     "médical",
+     "médecins"
+    ],
+    "en": "His sister has been a doctor for two years in a hospital in Nantes."
+   },
+   {
+    "s": "Les parents de Paul sont ___ : ils vendent des fruits au marché.",
+    "a": "commerçants",
+    "o": [
+     "commerçante",
+     "commerce",
+     "commerçant",
+     "commerçants"
+    ],
+    "en": "Paul's parents are shopkeepers: they sell fruit at the market."
+   },
+   {
+    "s": "Mon voisin est ___ : il joue dans un orchestre.",
+    "a": "musicien",
+    "o": [
+     "musiciens",
+     "musical",
+     "musicien",
+     "musicienne"
+    ],
+    "en": "My neighbour is a musician: he plays in an orchestra."
+   },
+   {
+    "s": "Elle veut devenir ___ parce qu'elle aime les animaux.",
+    "a": "vétérinaire",
+    "o": [
+     "vétérinaire",
+     "vétérinariat",
+     "vétérinaires",
+     "vétérinairement"
+    ],
+    "en": "She wants to become a vet because she loves animals."
    }
   ],
   "subj-il-faut-que": [

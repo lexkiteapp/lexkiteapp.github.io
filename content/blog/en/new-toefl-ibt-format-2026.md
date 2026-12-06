@@ -17,7 +17,7 @@ qualityScore: 92
 ---
 The **new TOEFL format 2026** took effect on January 21, 2026, and it is a different test from the one most prep books describe. The TOEFL iBT is now shorter (about 1.5 hours), adaptive (the difficulty responds to your answers), scored on a band scale of 1–6, and built around new task types such as Complete the Words, Read in Daily Life and Build a Sentence. If you are studying with older materials, your vocabulary and general skills still count, but your knowledge of the test structure and your timing strategy need an update.
 
-(TOEFL is a trademark of ETS. Lexkite is not affiliated with ETS, and all examples here are written by us. For registration details and official score information, always check the ETS website.)
+(TOEFL is a trademark of ETS. Lexkite is not affiliated with ETS, and all examples here are written by us. For registration details and official score information, always check the ETS website.) If you want a closer look at the spoken tasks, read our [TOEFL speaking section 2026 guide](/en/blog/toefl-speaking-section-2026/) with task types and timing tips.
 
 ## What changed in the new TOEFL format 2026
 
