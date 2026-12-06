@@ -66,10 +66,15 @@
       + `<a class="hb-b hb-av" href="#/me" aria-label="${esc(t('Tài khoản'))}"><i>${av}</i></a></div>`
       + (chips ? `<div class="hb-r hb-r2">${chip('exam', '#/goal', 'graduation-cap', h.exam, t('Mức sẵn sàng thi'))}${chip('streak', '#/streak', '', h.streak, t('Chuỗi ngày học'), S.flame(S.flameState(h.streak), 18))}${chip('xp', '#/league', 'zap', h.xp, t('Tổng XP'))}${chip('goal', '#/stats', 'goal', h.goal, t('Mục tiêu hôm nay'))}</div>` : '') + `</header>`; };
   // Nối nút cho màn không tự nối (Hôm nay đã nối trong ux1.js).
-  S.hubWire = root => { const h = root.querySelector('.hb'); if (!h) return; if (self.Target && Target.LANGS.length > 1) App.need('tlpick').then(() => TLPick.head(h)).catch(() => {}); // cờ tl: mọi màn
+  S.hubWire = root => { const h = root.querySelector('.hb'); if (!h) return; S.dayChip(root); if (self.Target && Target.LANGS.length > 1) App.need('tlpick').then(() => TLPick.head(h)).catch(() => {}); // cờ tl: mọi màn
     if (window.Ux1 && Ux1.headBtns) Ux1.headBtns(h); else h.querySelectorAll('[data-act="search"]').forEach(b => b.addEventListener('click', () => { location.hash = '#/dict'; }));
     h.querySelectorAll('[data-act="lang"]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); UI.modal(`<div class="ux1-lang"><h2>${t('Chọn ngôn ngữ giao diện')}</h2><p>${App.langPicker ? App.langPicker() : ''}</p></div>`); })); };
   // Trang cũ (Thi): gắn thanh hub vào đầu #view + ẩn thanh trên cũ
+  // Buổi học theo ngày (path-day.js .day-bar) trên trang có thanh hub: nhập thành chip thứ 5 của hàng chip (thanh dính che mất hàng riêng – audit 6/12 "Day 1 · 1/6" bị che)
+  S.dayChip = v => { const d = v.querySelector('.day-bar'), r = v.querySelector('.hb-r2'); if (!d || !r || r.querySelector('.day-chip')) return;
+    const n = d.dataset.n, ok = d.dataset.ok, of = d.dataset.of, lab = d.dataset.lab, a = document.createElement('a');
+    a.className = 'hb-c day-chip'; a.href = d.getAttribute('href'); a.setAttribute('aria-label', (lab ? lab + ' · ' : '') + t('Ngày {n}', { n }));
+    a.innerHTML = `<span>${ic('calendar')}<b>${esc(ok + '/' + of)}</b></span>`; r.appendChild(a); d.remove(); };
   S.hubPage = v => { document.body.classList.add('hb-on'); v.insertAdjacentHTML('afterbegin', S.hubbar({ hdr: S.hdr() })); S.hubWire(v); if (self.App && App.onCleanup) App.onCleanup(() => document.body.classList.remove('hb-on')); };
   const HUBK = ['today', 'today-new', 'vocab-hub'];
   let bound = false;
