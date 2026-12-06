@@ -437,7 +437,7 @@
 
   routes.practice = function (mode, query) {
     const src = query.get('src') || 'deck';
-    if (window.Target && Target.hub(mode, query)) return App.need('tlhub').then(() => App.tlhub(mode, Target.hub(mode, query)));
+    if (window.Target && Target.hub(mode, query)) return App.need('tlhub').then(() => App.tlhub ? App.tlhub(mode) : location.replace('#/practice/' + mode + '?go=1')); // gói lỗi mạng → vào bài
     if (mode && MODES[mode]) return MODES[mode].run(src, query);
     view.innerHTML = `
       <div class="page-head"><div><h1>${t('Trò chơi & bài tập')}</h1><p class="muted">${t('Chọn nguồn từ, rồi chọn cách luyện. Mỗi bài đều cộng XP và tính vào nhiệm vụ ngày.')}</p></div>
