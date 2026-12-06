@@ -56,6 +56,8 @@ public final class ListenPlayer {
     public let cast: [String: CastVoice]
     private let kv: [String: String], q: [Line], io: ListenIO, config: Config
     private var seq = 0, audioDown = 0, heard = false
+    /// accumulated CDN failures (web `cdnFail`): two per origin that failed a line, one per line that fell back to the voice; every 2 = the next origin first
+    private var cdnFails = 0
     private var task: Task<Void, Never>?
 
     public init(_ part: JSON, cast: [String: CastVoice], io: ListenIO, config: Config = Config()) {
@@ -83,6 +85,7 @@ public final class ListenPlayer {
         if !io.canSpeak && !anyClip { onToast(.skillListenTrinhDuyetKhongHo); return }
         stopNow()
         if let from { pos = max(0, q.firstIndex { $0.i == from } ?? -1) }
+        heard = false   // web: `sound` fires once per play (a resume or a retry too)
         playing = true; onState(true); start()
     }
     public func pause() { stopNow(); running = false; playing = false; onState(false) }
@@ -114,12 +117,19 @@ public final class ListenPlayer {
             if let key = hqKey(l) {
                 if let nx = q[(pos + 1)...].first(where: { $0.t != nil || $0.say != nil }), let nk = hqKey(nx) { io.preload(nk) }
                 let rate = l.say != nil ? 1 : min(ListenRules.clipRateMax, max(ListenRules.clipRateMin, config.rate() / ListenRules.defaultRate))
-                let r = await io.clip(key, rate: rate) { [weak self] in self?.audioDown = 0; self?.sound() }
-                guard my == seq else { return }
+                // web: a clip that cannot start tries the next origin (on the same element) before the device voice
+                let origins = VoiceCore.bases.count - min(VoiceCore.bases.count - 1, cdnFails >> 1)
+                var bi = 0, r: ListenClipResult
+                while true {
+                    r = await io.clip(key, rate: rate) { [weak self] in self?.audioDown = 0; self?.sound() }
+                    guard my == seq else { return }
+                    if case .failed(false) = r, bi + 1 < origins { cdnFails += 2; bi += 1; continue }
+                    break
+                }
                 switch r {
                 case .ended: done = true
                 case .blocked: blockedAt(); return
-                case .failed(let played): if !played { audioDown += 1 }
+                case .failed(let played): if !played { audioDown += 1; cdnFails += 1 }
                 }
             }
             if !done {

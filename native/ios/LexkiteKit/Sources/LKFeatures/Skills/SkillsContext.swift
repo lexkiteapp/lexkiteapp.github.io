@@ -28,6 +28,8 @@ final class SkillsContext {
     var settings: JSON { bundle.settings }
     var now: Int64 { core.now() }
     func inDeck(_ w: String) -> Bool { let k = Vocab.keyOf(w); return bundle.cards.contains { Vocab.cardKey($0) == k } }
+    /// saved AND mastered (SRS mastery 3: interval ≥ 21 days) – the reader's "Đã thuộc" layer
+    func isKnown(_ w: String) -> Bool { let k = Vocab.keyOf(w); return bundle.cards.contains { Vocab.cardKey($0) == k && Vocab.mastery($0) == 3 } }
 
     /// One write of what a screen changed. `reward` is the `App.reward` argument: its XP and day counters go into the game on top of the screen's own change.
     func commit(game: JSON? = nil, mistakes: [JSON]? = nil, settings: JSON? = nil, reward: [String: Int]? = nil, src: String? = nil) async {

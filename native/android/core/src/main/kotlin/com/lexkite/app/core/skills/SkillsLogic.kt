@@ -331,15 +331,18 @@ object Reader {
         return ListModel(tabs, cards, if (tabs.isEmpty()) null else lv, lv)
     }
 
-    val HL = listOf("kw", "awl", "link", "mine")
-    const val HL_DEFAULT = "kw"
+    /** Chips (web reading.js #3371): known = in the deck and mastered, mine = in the deck, new = a word that is neither. */
+    val HL = listOf("kw", "awl", "link", "mine", "known", "new")
+    /** The chips that carry a counter (the page's `counts` and layer maps). */
+    val COUNT_KEYS = listOf("kw", "awl", "link", "mine")
+    const val HL_DEFAULT = "kw mine known"
     fun highlights(setting: String?) = (setting ?: HL_DEFAULT).ifEmpty { HL_DEFAULT }.split(' ').filter { it.isNotEmpty() }
-    /** Chip tapped: the new set, and the string saved as settings.hl (always in chip order: kw awl link mine). */
+    /** Chip tapped: the new set, and the string saved as settings.hl (always in chip order: kw awl link mine known new). */
     fun toggle(on: Set<String>, k: String): Pair<Set<String>, String> { val n = if (k in on) on - k else on + k; return n to HL.filter { it in n }.joinToString(" ") }
 
     /** Highlight layers, strongest first: a word carries ONE style (the first layer that is on and applies). Words in `highlightCommon` (web cpack/readings/hl.js COMMON) are never painted, except keywords and phrase members. */
-    val LAYERS = listOf("mine", "kw", "link", "awl")
-    fun has(t: Lexis.Tok, l: String): Boolean { val c = t.cls.split(' '); return if (l == "link") "link" in c || "col" in c else l in c && (l == "kw" || t.ph != null || t.w !in SkillsConsts.highlightCommon) }
+    val LAYERS = listOf("known", "mine", "kw", "link", "awl", "new")
+    fun has(t: Lexis.Tok, l: String): Boolean { val c = t.cls.split(' '); if (l == "new") return "mine" !in c && "known" !in c && t.ph == null && t.w.length > 2 && t.w !in SkillsConsts.highlightCommon; return if (l == "link") "link" in c || "col" in c else l in c && (l == "kw" || t.ph != null || t.w !in SkillsConsts.highlightCommon) }
     fun layerOf(t: Lexis.Tok, on: Set<String>): String? = LAYERS.firstOrNull { it in on && has(t, it) }
     private fun toks(p: Passage) = p.paras.flatten().flatten().filterIsInstance<Lexis.Tok>()
     /** Distinct words (by phrase) actually painted per layer while [on] is active (the chip counts). */
@@ -353,9 +356,9 @@ object Reader {
         val words get() = paras.flatten().flatten().count { it is Lexis.Tok }
         fun sentenceText(s: List<Any>) = s.joinToString("") { if (it is Lexis.Tok) it.text else it as String }
     }
-    fun passage(r: Reading, lexis: Lexis, inDeck: (String) -> Boolean): Passage {
-        val p = lexis.markText(r.text, r.keywords.map { it.lowercase() }.toSet(), inDeck)
-        return Passage(p, HL.associateWith { lexis.count(p, it) })
+    fun passage(r: Reading, lexis: Lexis, inDeck: (String) -> Boolean, known: (String) -> Boolean = { false }): Passage {
+        val p = lexis.markText(r.text, r.keywords.map { it.lowercase() }.toSet(), inDeck, known)
+        return Passage(p, COUNT_KEYS.associateWith { lexis.count(p, it) })
     }
     /** First sentence (whitespace collapsed) that contains the keyword token. */
     fun contextOf(p: Passage, word: String): String? = p.paras.flatten().firstOrNull { s -> s.any { it is Lexis.Tok && it.w == word.lowercase() } }?.let { p.sentenceText(it).replace(Regex("\\s+"), " ").trim() }
