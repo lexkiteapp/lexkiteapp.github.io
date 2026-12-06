@@ -86,3 +86,23 @@ export function build(tl = 'es') {
 
 // Câu đọc to của một câu hỏi (đáp án điền sẵn; bài chia động từ: bỏ phần "(động từ)") – js/espr.js dùng đúng phép biến đổi này
 export const sayText = it => it[2].replace('___', it[3]).replace(/\s*\([^)]*\)/, '');
+
+// ---------- Cổng chất lượng câu điền từ (docs/research/target-quality-0612.md Q2/Q6): ratchet theo ngôn ngữ, chỉ được giảm ----------
+// a: câu có phương án lệch số từ so với đáp án · b: tỉ lệ % vị trí đáp án chiếm nhiều nhất (ngưỡng 30; màn luyện xáo phương án mỗi lượt – web/js/espr.js – nên chỉ là chỉ số dữ liệu)
+// c: `en` là lời giải thích (means / is used / dấu ngoặc kép) thay cho bản dịch – lời giải thích để ở trường `why` · d: câu đã điền < 5 từ (es/fr/pt từ A2) · e: câu trùng
+export const QUALITY_KEYS = ['a', 'b', 'c', 'd', 'e'], QUALITY_MAX_POS = 30;
+const wc = s => String(s).trim().split(/\s+/).filter(Boolean).length, EXPLAIN = /\bmeans\b|\bis used\b|"/;
+export const qualityOf = tl => qualityItems(tl, readJSON(`content/target/${tl}/drills.json`).cloze, new Map(readJSON(`content/target/${tl}/grammar-inventory.json`).points.map(p => [p.id, p.level])));
+export function qualityItems(tl, cloze, lv) {
+  const q = { a: 0, b: 0, c: 0, d: 0, e: 0 }, pos = {}, seen = new Set(); let n = 0;
+  for (const [id, items] of Object.entries(cloze)) for (const it of items) {
+    n++; const full = it.s.replace('___', it.a);
+    if (it.o.some(o => wc(o) !== wc(it.a))) q.a++;
+    const k = it.o.indexOf(it.a); pos[k] = (pos[k] || 0) + 1;
+    if (EXPLAIN.test(it.en || '')) q.c++;
+    if (['es', 'fr', 'pt'].includes(tl) && lv.get(id) !== 'A1' && wc(full) < 5) q.d++;
+    if (seen.has(full)) q.e++; else seen.add(full);
+  }
+  q.b = n ? Math.round(1000 * Math.max(...Object.values(pos)) / n) / 10 : 0;
+  return { n, ...q };
+}

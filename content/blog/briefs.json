@@ -21466,6 +21466,190 @@
    "cluster": "ielts-task2-essays",
    "role": "pillar",
    "pillar": "ielts-writing-task-2-dang-discuss-both-views"
+  },
+  {
+   "slug": "subject-verb-agreement",
+   "keyword": "subject verb agreement",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 3 (06/12/2026): subject-verb agreement rules and the tricky cases (each/every, either/or, collective nouns, there is/are, phrases between subject and verb, quantity expressions, who/which clauses), errors in IELTS/TOEIC Part 5, self-check.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "sva",
+   "cluster": "sva",
+   "role": "pillar",
+   "pillar": "subject-verb-agreement"
+  },
+  {
+   "slug": "su-hoa-hop-chu-ngu-dong-tu",
+   "keyword": "sự hòa hợp chủ ngữ và động từ",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 3: sự hòa hợp chủ ngữ – động từ cho người Việt (tiếng Việt không chia động từ nên hay quên -s): quy tắc và các ca khó, lỗi trong TOEIC Part 5 và IELTS Writing, bài tập có đáp án. Viết riêng, không dịch bài en.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "sva",
+   "cluster": "sva",
+   "role": "pillar",
+   "pillar": "su-hoa-hop-chu-ngu-dong-tu"
+  },
+  {
+   "slug": "countable-and-uncountable-nouns",
+   "keyword": "countable and uncountable nouns",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 3: countable vs uncountable nouns: rules, many/much/a lot of/few/little, units (a piece of), nouns that are both, common errors (informations, advices), articles link, self-check.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "countable",
+   "cluster": "countable",
+   "role": "pillar",
+   "pillar": "countable-and-uncountable-nouns"
+  },
+  {
+   "slug": "danh-tu-dem-duoc-va-khong-dem-duoc",
+   "keyword": "danh từ đếm được và không đếm được",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 3: danh từ đếm được/không đếm được cho người Việt: much/many/few/little, đơn vị đo (a piece of), danh từ vừa đếm được vừa không, lỗi informations/advices, liên hệ mạo từ, bài tập có đáp án. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "countable",
+   "cluster": "countable",
+   "role": "pillar",
+   "pillar": "danh-tu-dem-duoc-va-khong-dem-duoc"
+  },
+  {
+   "slug": "toefl-speaking-section-2026",
+   "keyword": "toefl speaking 2026",
+   "category": "toefl",
+   "tags": [
+    "toefl",
+    "speaking"
+   ],
+   "shots": [
+    "toefl"
+   ],
+   "routes": [
+    "/#/toefl"
+   ],
+   "angle": "SEO batch 3: the speaking section of the new TOEFL iBT (from 21 Jan 2026): task types as ETS lists them (verify on ets.org with the built-in browser, cite date), timing, scoring scale, practical preparation. No invented numbers; no prices.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "toefl-new",
+   "cluster": "toefl-new",
+   "role": "pillar",
+   "pillar": "toefl-speaking-section-2026"
+  },
+  {
+   "slug": "toefl-speaking-2026-cau-truc-va-cach-on",
+   "keyword": "toefl speaking 2026",
+   "category": "toefl",
+   "tags": [
+    "toefl",
+    "speaking"
+   ],
+   "shots": [
+    "toefl"
+   ],
+   "routes": [
+    "/#/toefl"
+   ],
+   "angle": "SEO batch 3: phần Speaking của TOEFL iBT mới (từ 21/01/2026) cho người Việt: các dạng nhiệm vụ theo ETS (xác minh trên ets.org, ghi ngày), thời gian, thang điểm, cách ôn. Không bịa số, không giá. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "toefl-new",
+   "cluster": "toefl-new",
+   "role": "pillar",
+   "pillar": "toefl-speaking-2026-cau-truc-va-cach-on"
+  },
+  {
+   "slug": "what-is-a-good-toeic-score",
+   "keyword": "what is a good toeic score",
+   "category": "toeic",
+   "tags": [
+    "toeic"
+   ],
+   "shots": [
+    "toeic",
+    "goal"
+   ],
+   "routes": [
+    "/#/toeic",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 3: what counts as a good TOEIC score: official score scales (verify on ets.org), how employers and schools use scores (hedged), how to set a target from your goal, realistic study time ranges without invented stats, link to toeic-test-format and roadmap.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "toeic-score",
+   "cluster": "toeic-score",
+   "role": "pillar",
+   "pillar": "what-is-a-good-toeic-score"
+  },
+  {
+   "slug": "diem-toeic-bao-nhieu-la-tot",
+   "keyword": "điểm toeic bao nhiêu là tốt",
+   "category": "toeic",
+   "tags": [
+    "toeic"
+   ],
+   "shots": [
+    "toeic",
+    "goal"
+   ],
+   "routes": [
+    "/#/toeic",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 3: điểm TOEIC bao nhiêu là tốt cho người Việt: thang điểm chính thức (xác minh ets.org), cách trường/doanh nghiệp dùng điểm (nêu hedged), đặt mục tiêu theo nhu cầu, không bịa thống kê. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "toeic-score",
+   "cluster": "toeic-score",
+   "role": "pillar",
+   "pillar": "diem-toeic-bao-nhieu-la-tot"
   }
  ]
 }
