@@ -149,9 +149,10 @@
 - [french-course](specs/french-course.md) — Khóa tiếng Pháp (tl `fr`) cho 14 ngôn ngữ: cùng engine với es, nguồn miễn phí, 8 đợt W0–W7, h muet/aspiré + tu/vous, cổng QC; đọc khi thêm ngôn ngữ đích thứ ba hoặc đụng `content/target/fr/`.
 - [portuguese-course](specs/portuguese-course.md) — Khóa tiếng Bồ Đào Nha Brazil (tl `pt`): cùng engine es/fr, đợt W0–W7; đọc khi đụng `content/target/pt/`.
 - [target-gap](specs/target-gap-es-fr-pt.md) — Còn thiếu es/fr/pt.
+- [tl-hubs](specs/tl-hubs.md) — Hub tab đích.
 - [japanese-course](specs/japanese-course.md) — Khóa tiếng Nhật (tl `ja`, JLPT N5→N1) cho 14 ngôn ngữ: cùng engine es/fr, đặc thù chữ viết ở `scripts/target/ja-kana.mjs` (kana → romaji/IPA, mora, furigana, chấm IME), 8 đợt W0–W7; đọc khi đụng `content/target/ja/`.
 - [japanese-exam-w5](specs/japanese-exam-w5.md) — W5 luyện theo định dạng JLPT N5→N1 (spec, chờ duyệt); đọc khi làm thi thử tiếng Nhật
-- [korean-course](specs/korean-course.md) — Khóa tiếng Hàn (tl `ko`, TOPIK 1→6): như es/fr/ja, đặc thù ở `ko-hangul.mjs`; đọc khi đụng `content/target/ko/`.
+- [korean-course](specs/korean-course.md) — Khóa tiếng Hàn (tl `ko`, TOPIK 1→6): như es/fr/ja, đặc thù ở `ko-hangul.mjs`; đọc khi đụng `content/target/ko/`. 6 phần: [g6](specs/grammar-6part-tl.md).
 - [german-course](specs/german-course.md) · [chinese](specs/chinese-course.md) · [finnish](specs/finnish-course.md) — khóa de/zh/fi; đọc khi đụng content/target/<tl>
 - [spanish-exam-w5](specs/spanish-exam-w5.md) — W5 luyện định dạng DELE/SIELE (spec + trạng thái đợt 1); đọc khi làm thi thử TBN
 - [content-private](specs/content-private.md) — Chuyển đề/lời giải/bài học/kho từ sang repo private lexkite-content ($0, runner public + deploy key, fixtures, cổng chống lộ); đọc khi: sửa dữ liệu nội dung, workflow sinh nội dung, build/deploy hoặc job đỏ content-leak
@@ -199,6 +200,3 @@
 
 ## Phần còn lại của mục lục
 - [INDEX-ARCHIVE.md](INDEX-ARCHIVE.md) — Con trỏ tài liệu đã chuyển, thư mục con (agents/audits/legal/research/specs…), kho docs/archive/ (tách nguyên văn từ INDEX.md khi INDEX chạm 45 KB); đọc khi: tìm dòng mục lục của doc trong thư mục con hoặc archive, hoặc thêm doc mới ở đó
-- [LEARN-UX-GAP.md](LEARN-UX-GAP.md) — Bảng điểm học trên web so với chuẩn hấp dẫn + thực tế (27/11) và top PR nhỏ; đọc khi: chọn việc kế cho trải nghiệm học
-- [DUO-GAP.md](DUO-GAP.md) — Lexkite vs Duolingo theo vòng giữ chân, 1 trang có/yếu/thiếu; đọc khi: chọn việc giữ chân kế
-- [reports/seo-traffic-2026-12-05.md](reports/seo-traffic-2026-12-05.md) — chẩn đoán vì sao Google chưa mang người tới, mốc 30/90/180 ngày; đọc khi chọn việc SEO tháng 12

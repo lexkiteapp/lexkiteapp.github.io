@@ -374,6 +374,13 @@
      "future": false
     },
     {
+     "k": "JLPT 読解",
+     "have": 30,
+     "std": 150,
+     "w": 0,
+     "future": false
+    },
+    {
      "k": "Cambridge A2",
      "have": 6,
      "std": 6,
@@ -1098,6 +1105,13 @@
      "std": 230,
      "w": 5,
      "future": false
+    },
+    {
+     "k": "bài ngữ pháp đủ 6 phần (báo cáo, trọng số 0)",
+     "have": 0,
+     "std": 230,
+     "w": 0,
+     "future": true
     }
    ]
   },
@@ -1170,13 +1184,20 @@
      "std": 230,
      "w": 5,
      "future": false
+    },
+    {
+     "k": "bài ngữ pháp đủ 6 phần (báo cáo, trọng số 0)",
+     "have": 0,
+     "std": 230,
+     "w": 0,
+     "future": true
     }
    ]
   },
   "parity:ja": {
    "name": "Ngang EN ja",
-   "score": 50.7,
-   "coverage": 50.7,
+   "score": 51.3,
+   "coverage": 51.3,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -1203,7 +1224,7 @@
     },
     {
      "k": "giải thích ngữ pháp sâu (≥ 400 ký tự)",
-     "have": 30,
+     "have": 40,
      "std": 230,
      "w": 12,
      "future": true
@@ -1242,13 +1263,20 @@
      "std": 230,
      "w": 5,
      "future": false
+    },
+    {
+     "k": "bài ngữ pháp đủ 6 phần (báo cáo, trọng số 0)",
+     "have": 10,
+     "std": 230,
+     "w": 0,
+     "future": true
     }
    ]
   },
   "parity:ko": {
    "name": "Ngang EN ko",
-   "score": 37.1,
-   "coverage": 37.1,
+   "score": 37.7,
+   "coverage": 37.7,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -1275,7 +1303,7 @@
     },
     {
      "k": "giải thích ngữ pháp sâu (≥ 400 ký tự)",
-     "have": 32,
+     "have": 42,
      "std": 230,
      "w": 12,
      "future": true
@@ -1314,6 +1342,13 @@
      "std": 230,
      "w": 5,
      "future": false
+    },
+    {
+     "k": "bài ngữ pháp đủ 6 phần (báo cáo, trọng số 0)",
+     "have": 10,
+     "std": 230,
+     "w": 0,
+     "future": true
     }
    ]
   },
@@ -1386,6 +1421,13 @@
      "std": 230,
      "w": 5,
      "future": false
+    },
+    {
+     "k": "bài ngữ pháp đủ 6 phần (báo cáo, trọng số 0)",
+     "have": 0,
+     "std": 230,
+     "w": 0,
+     "future": true
     }
    ]
   },
@@ -1399,7 +1441,7 @@
   },
   "parity": {
    "name": "Đích ngang tiếng Anh",
-   "score": 44.1,
+   "score": 44.4,
    "coverage": 0,
    "pass": 100,
    "errors": 0,

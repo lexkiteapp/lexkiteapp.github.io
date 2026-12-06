@@ -290,7 +290,10 @@
    "delegate": [
     "test/target-lang.mjs",
     "content-qa/lkf-check.mjs --tl ko",
-    "content-qa/lkf-check.mjs --tl ja"
+    "content-qa/lkf-check.mjs --tl ja",
+    "content-qa/grammar-6part.mjs --tl ko",
+    "content-qa/grammar-6part.mjs --tl ja",
+    "test/grammar-6part.mjs"
    ],
    "_note": "Ngôn ngữ đích (docs/specs/target-language.md): seed soát tay; bộ lõi do scripts/target/gen.mjs sinh – 2 giám khảo khác họ + dịch ngược en + mẫu soát ≥5 %"
   },
@@ -585,7 +588,8 @@
    ]
   },
   { "id": "phrase-book", "paths": ["web/cpack/framework", "content/framework/functions.json"], "owner": "claude", "gen": true, "checks": ["schema"], "delegate": ["test/phrasebook.mjs", "test/content-factory.mjs"], "doc": "docs/CONTENT-FACTORY.md" },
-  { "id": "topic-depth", "paths": ["content/topic-depth", "web/cpack/topic"], "owner": "claude", "gen": false, "checks": ["schema"], "delegate": ["test/topic-depth.mjs"], "doc": "docs/specs/topic-depth.md" }
+  { "id": "topic-depth", "paths": ["content/topic-depth", "web/cpack/topic"], "owner": "claude", "gen": false, "checks": ["schema"], "delegate": ["test/topic-depth.mjs"], "doc": "docs/specs/topic-depth.md" },
+  {"id": "target-placement", "paths": ["web/cpack/tl-placement"], "owner": "claude", "gen": false, "checks": ["schema"], "delegate": ["target/placement-pack.mjs --check", "test/target-placement.mjs"], "_note": "Gói xếp lớp khóa đích (docs/specs/target-placement.md): dựng từ content/target/<tl>/placement.json; --check = khớp nguồn, 10 câu/cấp A1–B2, 4 phương án, đáp án không dồn một vị trí"}
  ],
  "skip": {
   "web/cpack/diary-app": "MÃ giao diện Nhật ký giọng nói (diary.js) + bộ dựng video trên máy (diary-video.js) – không phải nội dung học; 3 câu cố định viết tay 8–18 từ (test scripts/test/voice-diary.mjs), thiết kế docs/specs/voice-diary.md",

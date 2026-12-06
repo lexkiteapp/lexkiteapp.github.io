@@ -1,4 +1,4 @@
-/* ⚑ Báo lỗi – LÕI < 3 KB (size-guard): 20 lỗi console+nút+route. CSS: style.css § report-pill. Lười: report-pill-ui.js, report.js. docs/REPORTS.md */
+/* Báo lỗi – LÕI < 3 KB (size-guard): 20 lỗi+nút+route. CSS: style.css § report-pill. Lười: report-pill-ui.js, report.js. docs/REPORTS.md */
 (function (w, d) {
   var E = w.__lkErrs = [], P;
   var push = function (m) { m = String(m || '').slice(0, 300); if (m && !/ResizeObserver loop|^Script error/.test(m)) { E.push(m); if (E.length > 20) E.shift(); } };
@@ -12,7 +12,7 @@
   d.addEventListener('DOMContentLoaded', function () {
     var b = d.createElement('button'), L = w.t ? t('Báo lỗi') : 'Report', html = d.documentElement, wide = w.matchMedia ? w.matchMedia('(min-width: 901px)') : null;
     b.type = 'button'; b.className = 'lk-rep'; b.id = 'lkRep'; b.title = L; b.setAttribute('data-i18n-title', 'Báo lỗi');
-    b.innerHTML = '<span class="ic"><svg class="i" aria-hidden="true"><use href="#i-flag"/></svg></span><span class="lk-rep-l" data-i18n="Báo lỗi">' + L + '</span>';
+    b.innerHTML = '<span class="ic"><svg class="i" aria-hidden="true"><use href="#i-megaphone"/></svg></span><span class="lk-rep-l" data-i18n="Báo lỗi">' + L + '</span>';
     b.onclick = function () { b.disabled = true; load().then(function (R) { R.open(); }, function () {}).then(function () { b.disabled = false; }); };
     var place = function () { // rộng: chân thanh bên
       var f = d.querySelector('.side-foot'), side = !!(wide && wide.matches && f);
