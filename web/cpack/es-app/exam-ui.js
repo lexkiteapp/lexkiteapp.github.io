@@ -15,7 +15,7 @@
       score: (d, p, pct) => d.rl ? { n: Math.round(pct * d.rl.partMax / 100), b: '' } : null, // mỗi phần /25 (quy tắc chung DELF/DALF), ước lượng từ %
       groups: r => PARTS.map(p => r[p]), pass: (d, g) => { const r = d.rl; if (!r) return null; const n = g.map(x => x * r.partMax / 100); return n.reduce((a, b) => a + b, 0) >= r.passTotal && n.every(x => x >= r.partMin); } },
     // ja (japanese-exam-w5.md): cấp N5–N1; chữ không cách từ → fold = NFKC + katakana→hiragana, bỏ dấu câu/khoảng trắng; viết/nói đếm KÝ TỰ, từ nối so chuỗi; ngưỡng đạt chưa xác minh → chỉ %
-    ja: { key: 'lk.ja.x', route: '#/practice/jax', G: 'JAX', lang: 'ja', acc: 'ja-JP', xp: () => App.jaX, XL: {}, LV: ['N5', 'N4', 'N3', 'N2', 'N1'], NEED: { N5: 2, N4: 3, N3: 4, N2: 5, N1: 6 },
+    ja: { key: 'lk.ja.x', route: '#/practice/jax', G: 'JAX', lang: 'ja', acc: 'ja-JP', xp: () => App.jaX, XL: {}, dk: true, LV: ['N5', 'N4', 'N3', 'N2', 'N1'], NEED: { N5: 2, N4: 3, N3: 4, N2: 5, N1: 6 },
       fold: s => String(s).normalize('NFKC').replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 96)).toLowerCase(), rub: /[\s\p{P}\p{S}]+/gu, dict: /[\s\p{P}\p{S}]+/gu, chars: true,
       note: () => '', name: () => t('Luyện theo định dạng JLPT'), score: () => null, groups: r => PARTS.map(p => r[p]), pass: () => null },
     // pt (portuguese-course.md W5/W7): định dạng tham chiếu Celpe-Bras pt-BR, gói ngoài cpack (App.ptX → web/packs/tl/pt/drill); sp = { written, oral } và thang/quy tắc chưa xác minh (rl null) → không phán đạt, chỉ %
@@ -28,7 +28,7 @@
       xp: () => ({ lv: { TOPIK1: KO + 'x-TOPIK1.js', TOPIK2: KO + 'x-TOPIK2.js' }, ui: Object.fromEntries('en vi es pt fr de id th zh ja ko hi ar ru tr'.split(' ').map(l => [l, `${KO}x-ui-${l}.js`])) }),
       name: () => t('Luyện theo định dạng TOPIK'), score: () => null },
   };
-  const KO = 'packs/tl/ko/drill/', parts = d => d.p || PARTS, name = lv => (C.names || {})[lv] || lv, nl = s => esc(s).replace(/\n/g, '<br>'), why = id => (((X().xl || {})[lang()] || {}).why || {})[id] || '';
+  const KO = 'packs/tl/ko/drill/', parts = d => d.p || PARTS, name = lv => (C.names || {})[lv] || lv, nl = s => esc(s).replace(/\n/g, '<br>'), why = id => { const L = (X().xl || {})[lang()] || {}; return ({ ...L.why, ...L.dkwhy })[id] || ''; };
   let C = TX.es, TL = 'es', XP = null;
   const ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { /* riêng tư */ } return null; };
   const X = () => (self[C.G] = self[C.G] || {});
@@ -42,6 +42,10 @@
   const save = (lv, e, p, pct) => { const s = stats(); ((s[lv] = s[lv] || {})[e] = s[lv][e] || {})[p] = pct; ls(KEY(), JSON.stringify(s)); };
   const href = (lv, e, p) => `${C.route}?lv=${lv}&e=${e}&p=${p}`;
   const dat = lv => (X().x || {})[lv];
+  // 読解 (C.dk, japanese-reading.md): gói x-<cấp>-dk.js cạnh x-<cấp>.js khi cấp có cờ dk; đoạn chia vòng theo số đề → câu [q, đoạn, lựa chọn, đáp án, id, notes, ghi công]
+  const DK = () => X().dk || {}, dkload = ls => Promise.all(ls.filter(l => C.dk && (dat(l) || {}).dk && !DK()[l]).map(l => App.loadScript(XP.lv[l].replace(/\.js$/, '-dk.js')).catch(() => {})));
+  const dki = (lv, e) => { const k = DK()[lv], n = dat(lv).e.length; return k ? k.e.filter((x, i) => i % n === e - 1).flatMap(([pid, , tx, nt, qs]) => qs.map(([q, o, a, id]) => [q, tx, o, a, id, nt, k.cr[pid]])) : []; };
+  const pts = (lv, e) => parts(dat(lv)).concat(C.dk && dki(lv, e).length ? ['dk'] : []);
   let S = null;
 
   // Ước lượng theo thang kỳ thi (SIELE 0–250 tuyến tính theo % → cấp theo dải đã xác minh; DELF/DALF: /25 mỗi phần) – luôn ghi "ước lượng"; không có thang/số liệu → ''
@@ -60,21 +64,21 @@
       const fmt = [['rd', 'read'], ['wr', 'write'], ['ls', 'listen'], ['sp', 'speak']].filter(([p]) => parts(d).includes(p)).map(([p, k]) => { const q = sp[k] || {}; return `${u(p)}${q.min ? ' ' + u('mn', { n: q.min }) : ''}${q.tareas ? ' (' + u('tk', { n: q.tareas }) + ')' : ''}`; }).join(' · '); // pt: sp chia written/oral, không có read/… → chỉ tên phần
       return `<section class="card" id="x-${lv}"><div class="row between"><h3 style="margin:0">${name(lv)}</h3><span class="chip">${esc(u('pr'))}</span></div><p class="small muted" dir="auto">${esc(fmt)}</p>` + d.e.map((ex, i) => {
         const r = (st[lv] || {})[i + 1] || {};
-        return `<div style="margin-top:.6rem"><b>${esc(u('ex', { n: i + 1 }))}</b><div class="row">${parts(d).map(p => `<a class="btn ${typeof r[p] === 'number' ? '' : 'primary'}" href="${href(lv, i + 1, p)}">${esc(u(p))}${typeof r[p] === 'number' ? ` · ${r[p]}%` : ''}</a>`).join('')}</div>${summary(lv, i + 1, d)}</div>`;
+        return `<div style="margin-top:.6rem"><b>${esc(u('ex', { n: i + 1 }))}</b><div class="row">${pts(lv, i + 1).map(p => `<a class="btn ${typeof r[p] === 'number' ? '' : 'primary'}" href="${href(lv, i + 1, p)}">${esc(u(p))}${typeof r[p] === 'number' ? ` · ${r[p]}%` : ''}</a>`).join('')}</div>${summary(lv, i + 1, d)}</div>`;
       }).join('') + `<p class="small muted" dir="auto" style="margin-top:.6rem">${esc(au ? u('cr', { a: au }) : u('nola'))}</p></section>`;
     }).join('');
   }
 
   // Đọc (điền từ, 3 phương án) và Nghe (chép câu): khung bài học có sẵn
   function ask() {
-    const it = S.items[S.i], cl = S.p === 'rd', pct = Math.round(S.i / S.items.length * 100);
+    const it = S.items[S.i], mc = S.p === 'dk' || (S.p === 'rd' && C.mc), cl = mc || S.p === 'rd', pct = Math.round(S.i / S.items.length * 100);
     S.pick = null; S.checked = false;
     const d = { close: C.route, title: u('ti'), pct, combo: '', chip: name(S.lv) + ' · ' + u('ex', { n: S.e }), play: t('Nghe lại'), who: '', teacher: '', slow: t('Nghe chậm'), opts: ['off', 'on', 'off', 'off'].map((v, i) => ({ v, o: '', k: 'ABCD'[i], t: '' })) };
     const body = App.esQ.frame(d), chk = $('#lsnCheck'); chk.disabled = true; chk.onclick = check;
     const sk = $('.lsn-skipb'); if (sk) sk.hidden = true;
-    if (cl && C.mc) {
-      const [q, passage, options] = it;
-      $('#lsnBub').innerHTML = ST.lsnTag(u('rd'), false) + (passage ? `<p lang="${C.lang}" dir="auto">${nl(passage)}</p>` : '') + ST.lsnSent(`<span lang="${C.lang}">${nl(q)}</span>`) + ST.lsnSub(u('qrd'), lang());
+    if (mc) {
+      const [q, passage, options, , , nt, cr] = it;
+      $('#lsnBub').innerHTML = ST.lsnTag(u(S.p), false) + (passage ? `<p lang="${C.lang}" dir="auto">${nl(passage)}</p>` : '') + (nt && nt.length ? `<p class="small muted" dir="auto">${esc(u('dkn'))}: <span lang="${C.lang}">${esc(nt.map(x => `${x.w}（${x.r}）${x.gl ? ' ' + x.gl : ''}`).join('、'))}</span></p>` : '') + (cr ? `<p class="small muted" dir="auto">${esc(cr)}</p>` : '') + ST.lsnSent(`<span lang="${C.lang}">${nl(q)}</span>`) + ST.lsnSub(u(S.p === 'dk' ? 'dkq' : 'qrd'), lang());
       $('#lsnPlay').hidden = true; const sl = $('#lsnSlow'); if (sl) sl.hidden = true;
       const paint = () => App.esQ.opts(options, S.pick, o => { S.pick = o; chk.disabled = false; paint(); }, () => S.checked, C.lang); paint();
     } else if (cl) {
@@ -91,7 +95,7 @@
   }
 
   function check() {
-    if (S.checked) return; const it = S.items[S.i], cl = S.p === 'rd', mc = cl && C.mc, ans = mc ? it[2][it[3]] : cl ? it[1] : it[0], given = cl ? S.pick : ($('#lsnIn') || {}).value || '';
+    if (S.checked) return; const it = S.items[S.i], mc = S.p === 'dk' || (S.p === 'rd' && C.mc), cl = mc || S.p === 'rd', ans = mc ? it[2][it[3]] : cl ? it[1] : it[0], given = cl ? S.pick : ($('#lsnIn') || {}).value || '';
     let ok, note = '';
     if (cl) ok = given === ans;
     else { ok = QE.gradeGap({ a: [ans] }, 0, given).ok; if (!ok && fold(given).replace(C.dict, ' ').replace(/\s+/g, ' ').trim() === fold(ans).replace(C.dict, ' ').replace(/\s+/g, ' ').trim()) { ok = true; note = C.note(ans); } }
@@ -101,7 +105,7 @@
     const src = mc ? '' : `<span class="text-[13px]">Tatoeba #${it[cl ? 3 : 1]} · ${esc(it[cl ? 4 : 2])}</span>`, full = mc ? '' : cl ? it[0].replace('___', ans) : ans;
     const [pre, post] = mc ? [it[0] + ' → ', ''] : cl ? it[0].split('___') : ['', ''];
     const dd = { head: ok ? t('Tuyệt!') : t('Chưa đúng'), xp: '', answer: ok ? '' : ans, tlabel: '', word: '', ipa: '', mean: '', a1: '', a2: '', acc1: '', acc2: '', url1: '', url2: '', ar1: '', ar2: '', say: '',
-      qkind: cl ? u('rd') : u('ls'), qpre: pre, qpick: cl ? (ok ? ans : String(given)) : full, qpost: post, extra: (note ? `<span class="text-[13px]">${esc(note)}</span>` : '') + src,
+      qkind: u(S.p), qpre: pre, qpick: cl ? (ok ? ans : String(given)) : full, qpost: post, extra: (note ? `<span class="text-[13px]">${esc(note)}</span>` : '') + src,
       boxes: mc ? `<div class="lsn-fb flex flex-col gap-[0.5rem]"><div class="${ST.XP}" dir="auto" lang="${lang()}">${esc(why(it[4]))}</div></div>` : '' };
     App.esFoot(ok, dd, '', next);
     $('#lsnBody').querySelectorAll('.lsn-opt').forEach(b => { b.classList.toggle('opacity-60', b.dataset.o !== ans && b.dataset.o !== String(given)); });
@@ -161,7 +165,7 @@
 
   const AV = () => (C.LV || LVS).filter(l => XP.lv[l] || C.XL[l]); // cấp đã có gói đề (fr: chỉ sau khi CI dựng nguồn Tatoeba và thêm dòng vào App.frX)
   App.esexam = async function (lv, e, p, tl) { // #/practice/esx|frx|ptx|jax[?lv=A1&e=1&p=rd|ls|wr|sp] (study.js MODES.esx / MODES.frx); không có lv → danh sách đề
-    TL = TX[tl] ? tl : 'es'; C = TX[TL]; XP = C.xp(); const tok = App.routeToken(), av = AV();
+    TL = TX[tl] ? tl : 'es'; C = TX[TL]; XP = C.xp(); const tok = App.routeToken(), av = AV(); if (p === 'dk' && !e) e = 1;
     view.innerHTML = `<div class="card" role="status">${esc(t('Đang tải…'))}</div>`;
     const bad = () => { view.innerHTML = `<div class="card">${esc(t('Không tải được bài. Kiểm tra mạng rồi thử lại.'))}</div>`; };
     if (!av.length) { try { await App.need('espr'); } catch (er) { /* dùng khóa gốc */ } if (App.routeStale(tok)) return; view.innerHTML = `<div class="page-head"><div><h1>${esc(C.name())}</h1><p class="muted" dir="auto">${esc(t('Chưa có bài cho mục này.'))}</p></div></div>`; return; } // chưa có đề nào (fr trước khi dựng nguồn)
@@ -169,14 +173,16 @@
     try { await Promise.all([App.need('espr'), ...want.map(l => App.loadScript(XP.lv[l] || C.XL[l])), App.loadScript(XP.ui[lang()]), lang() === 'en' ? 0 : App.loadScript(XP.ui.en)]); } catch (er) { if (!App.routeStale(tok)) bad(); return; }
     if (App.routeStale(tok)) return;
     if (!(X().xl && X().xl[lang()] && want.every(dat))) return bad();
-    if (!av.includes(lv) || !parts(dat(lv)).includes(p) || !(+e >= 1 && +e <= dat(lv).e.length)) { // link lv hợp lệ nhưng e/p sai → danh sách đề cần gói MỌI cấp (trước chỉ nạp cấp lv → hub đọc dat(cấp khác).sp ném 'reading sp')
+    await dkload(want); if (App.routeStale(tok)) return;
+    if (!av.includes(lv) || !pts(lv, +e).includes(p) || !(+e >= 1 && +e <= dat(lv).e.length)) { // link lv hợp lệ nhưng e/p sai → danh sách đề cần gói MỌI cấp (trước chỉ nạp cấp lv → hub đọc dat(cấp khác).sp ném 'reading sp')
       const miss = av.filter(l => !dat(l)); if (miss.length) { await Promise.all(miss.map(l => App.loadScript(XP.lv[l] || C.XL[l]))).catch(() => {}); if (App.routeStale(tok)) return; }
+      await dkload(av); if (App.routeStale(tok)) return;
       return hub();
     }
     S = { lv, e: +e, p, i: 0, ok: 0, best: 0, run: 0 };
     if (p === 'wr' && C.manual) return writing();
     if (p === 'wr' || p === 'sp') return freeform();
     if (!(window.ST2 && ST2['lesson-question'] && ST2['feedback-correct'] && ST2['feedback-wrong'] && ST2['lesson-complete'] && window.QE && App.esQ)) return bad();
-    const ex = dat(lv).e[S.e - 1]; S.items = p === 'rd' ? ex.c : ex.l; ask();
+    const ex = dat(lv).e[S.e - 1]; S.items = p === 'rd' ? ex.c : p === 'dk' ? dki(lv, S.e) : ex.l; ask();
   };
 })();
