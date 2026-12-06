@@ -13,7 +13,4 @@
     quota: j => { if (on()) load().then(a => a.quota(j)).catch(() => {}); },
   };
   if (on()) g.addEventListener('load', () => (g.requestIdleCallback || setTimeout)(() => load().then(a => a.start()).catch(() => {}), 3000));
-  // Đo quảng cáo Meta (docs/META-WEB.md): nạp lười js/meta-pixel.js (KHÔNG nằm trong khung); bỏ qua khi cấu hình đệm chưa có mã Pixel / app gốc / add-on (đồng ý, <13, lớp học do chính meta-pixel.js quyết)
-  try { const v = (() => { try { const q = JSON.parse(ls('lk.cfg') || 'null'); return q && Date.now() - q.at < 36e5 ? q.v : null; } catch (e) { return null; } })();
-    if (!(v && !/^\d{8,20}$/.test(String(v.meta_pixel || ''))) && plat === 'web' && !/^(chrome|moz)-extension:/.test(location.protocol)) g.addEventListener('load', () => { const s = document.createElement('script'); s.async = true; s.src = 'js/meta-pixel.js'; document.head.appendChild(s); }); } catch (e) { /* bỏ qua */ }
 })(typeof self !== 'undefined' ? self : this);
