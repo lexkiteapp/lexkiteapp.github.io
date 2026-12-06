@@ -1,7 +1,7 @@
 /* 📈 Năng lực theo kỹ năng (Birdbrain-lite, phía máy, tải kèm gói 'lesson' + 'pathx'): độ chính xác trượt (EWMA) cho 4 nhóm câu –
  * recog (chọn đáp án) · produce (gõ/xếp/điền) · listen (nghe chép) · speak (nói). Ghi ở LessonEngine.answer; ĐỌC ở path-day.js để chọn
  * dạng bài của ngày kế (người gõ yếu → trắc nghiệm thay điền từ). Dữ liệu nhỏ (<300 B) trong localStorage 'vb.skillAcc', không gửi đi đâu.
- * Ngôn ngữ đích (espr.js): cùng API kèm ns = mã ngôn ngữ → khoá riêng 'vb.skillAcc.<tl>' (năng lực tiếng Anh không lẫn tiếng Tây Ban Nha…).
+ * Ngôn ngữ đích (espr.js): cùng API kèm ns = mã ngôn ngữ → khóa riêng 'vb.skillAcc.<tl>' (năng lực tiếng Anh không lẫn tiếng Tây Ban Nha…).
  * Kill switch: localStorage 'vb.noSkillAcc' = '1'. Không gọi t() lúc nạp module. */
 (function (g) {
   'use strict';
