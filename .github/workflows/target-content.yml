@@ -13,6 +13,7 @@ on:
       n: { description: 'Số mục mới (1 lô)', default: '300' }
       dry: { description: '1 = chỉ dựng danh sách ứng viên (không gọi AI)', default: '1' }
       shards: { description: 'Số job song song (1–12; mỗi shard ≤ n mục)', default: '1' }
+      ext: { description: 'Tuyến Claude: đường tệp bản soạn+phiếu chấm trong repo (vd content/target/de/ext/in-01.json); trống = sinh bằng ai-pool', default: '' }
       gc: { description: 'Trần lượt GrabCast mỗi shard (0 = không dùng GrabCast – để dành cho đăng bài; Gemini 429 → giám khảo B sang cf2)', default: '100' }
   pull_request:
     paths: ['scripts/target/**', 'content/target/**', 'scripts/content-qa/grammar-map-check.mjs', 'scripts/ci/lt-up.sh', 'scripts/word-audio/tl-voices.json', 'scripts/word-audio/tl_kana.py', '.github/workflows/target-content.yml']
@@ -158,7 +159,8 @@ jobs:
           AI_GEM_MAX: '150'   # es: ≤ 150 lượt Gemini/lượt chạy (chỉ chấm), chừa hạn mức ngày cho fr/ja – lịch: chạy ngay sau 08:00 UTC
           CF_ACCOUNT_1: ${{ secrets.CF_ACCOUNT_ID }}
           VIMG_POOL_SKIP: '0'
-        run: node scripts/target/gen.mjs --tl "$TL" --n $LX_IN1 --shard "${{ matrix.k }}/$SHARDS" $LX_IN2
+          LX_EXT: ${{ github.event.inputs.ext }}
+        run: node scripts/target/gen.mjs --tl "$TL" --n $LX_IN1 --shard "${{ matrix.k }}/$SHARDS" $LX_IN2 ${LX_EXT:+--ext-in "$LX_EXT"}
       - name: IPA espeak-ng theo bảng (ghi đè IPA người soạn, lệch → qa.ipaAi)
         if: ${{ github.event.inputs.dry != '1' }}
         run: |
