@@ -34,8 +34,8 @@
     });
   }
   // ---- Thông báo đồng ý: [0]=EEA [1]=Mỹ [2]=Cho phép [3]=Từ chối [4]=Không đồng ý [5]=OK [6]=chính sách ----
-  const LANGS = 'en vi es pt fr de id th zh ja ko hi ar ru tr'.split(' '); // chữ: js/mp/<lang>.json
-  const tx = l => fetch('/js/mp/' + l + '.json').then(r => (r.ok ? r.json() : Promise.reject())).catch(() => (l === 'en' ? null : tx('en')));
+  const LANGS = 'en vi es pt fr de id th zh ja ko hi ar ru tr'.split(' '); // chữ: cpack/meta/mp/<lang>.json
+  const tx = l => fetch('/cpack/meta/mp/' + l + '.json').then(r => (r.ok ? r.json() : Promise.reject())).catch(() => (l === 'en' ? null : tx('en')));
   const lang = () => { const l = String(d.documentElement.lang || ls('vb.uiLang') || 'en').toLowerCase().split('-')[0]; return LANGS.indexOf(l) >= 0 ? l : 'en'; };
   function choose(v) { ss('lk.metaAds', v); ss('lk.mpSeen', '1'); const b = d.getElementById('lk-mp'); if (b) b.remove(); if (v === '1') { track('PageView'); } else if (g.fbq) g.fbq('consent', 'revoke'); try { d.dispatchEvent(new Event('lexkite:meta-choice')); } catch (e) { /* - */ } }
   function banner(eea) {

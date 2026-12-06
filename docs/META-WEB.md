@@ -7,9 +7,9 @@
 |---|---|---|
 | Cờ | config `meta_pixel` = mã Pixel (8–20 số; công khai; xoá = tắt khẩn) | Quản trị › Cấu hình (ADS_KEYS), đọc qua `/api/config` |
 | Đồng ý | `lk.metaAds` '1'/'0' (cùng công tắc app Android) + vùng `lk.rg` từ `/api/rg` (không rõ nước = EEA) | EEA chưa bấm Cho phép / đã tắt → 0 script, 0 cookie `_fbp`, 0 mạng. Beacon `c:'y'` (đã bật) · `c:'d'` (mặc định bật; máy chủ tự chặn ở EEA/UK/CH) |
-| Nạp | app: `<script defer>`; trang tĩnh: `site-ui.js` (META_JS) nạp sau load chỉ khi cấu hình chưa biết hoặc có mã Pixel | banner `position:fixed` (0 CLS), 15 ngôn ngữ trong `meta-pixel.js` |
+| Nạp | app: `<script defer>`; trang tĩnh: `site-ui.js` (META_JS) nạp sau load chỉ khi cấu hình chưa biết hoặc có mã Pixel | banner `position:fixed` (0 CLS), 15 ngôn ngữ trong `cpack/meta/pixel.js` |
 | Chặn | `lk.u13`, `lk.edu`, `lk.noTrack`, DNT, Global Privacy Control, `?sandbox/?demo`, webdriver, `ads_kill`, app gốc, tiện ích | |
-| Pixel | `meta-pixel.js` nạp lười (rảnh, 4 s sau `load`, không đụng LCP) → `fbq('init', id)` (không so khớp nâng cao) → `fbq('track', ev, {}, {eventID})` | |
+| Pixel | `cpack/meta/pixel.js` nạp lười (rảnh, 4 s sau `load`, không đụng LCP) → `fbq('init', id)` (không so khớp nâng cao) → `fbq('track', ev, {}, {eventID})` | |
 | CAPI | cùng lúc `POST /api/hit {t:'mw', ev, eid, c:'y', fbp, fbc, url}` → `_meta_web.js` → `graph.facebook.com/v21.0/<pixel>/events` | cần secret `META_CAPI_TOKEN` (dùng chung CAPI app); chống trùng: Meta gộp theo `event_name + event_id` |
 | Sự kiện | `PageView` (mỗi lần tải) · `CompleteRegistration` (`lexkite:signup` = đăng nhập lần đầu, sync.js) · `Lead` (`lexkite:first-win` = bài học đầu tiên) | `Subscribe`/`StartTrial` có trong allowlist, chưa phát vì chưa có gói trả phí |
 
@@ -23,4 +23,4 @@ Dữ liệu gửi Meta: tên sự kiện, URL không query/fragment (chỉ lexki
 ## Máy gác
 `node scripts/test/meta-web.mjs` (trong `npm test`): không đồng ý/DNT/GPC/bé/lớp/cờ trống = 0 mạng; dedup event_id; không PII; URL sạch; CSP; chính sách nêu Meta Pixel + `_fbp`.
 
-- Chữ banner 15 ngôn ngữ nằm ở `web/js/mp/<lang>.json` (chỉ tải đúng một ngôn ngữ, giữ ngân sách byte người học; add-on loại cả thư mục).
+- Chữ banner 15 ngôn ngữ nằm ở `web/cpack/meta/mp/<lang>.json` (chỉ tải đúng một ngôn ngữ, giữ ngân sách byte người học; add-on loại cả thư mục).
