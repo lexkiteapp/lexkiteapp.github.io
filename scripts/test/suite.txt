@@ -353,6 +353,7 @@ node scripts/test/sentence-punct.mjs
 node scripts/test/toeic-photos.mjs
 node scripts/content-qa/lkf-check.mjs
 node scripts/content-qa/lkf-check.mjs --tl ko
+node scripts/content-qa/lkf-check.mjs --tl ja
 node scripts/test/lkf.mjs
 node scripts/content-qa/grammar-map-check.mjs
 node scripts/target/drill-pack.mjs --check
@@ -366,6 +367,7 @@ node scripts/test/fr-exam.mjs
 node scripts/test/pt-exam.mjs
 node scripts/test/ko-exam.mjs
 node scripts/test/pt-practice.mjs
+node scripts/test/skill-acc.mjs
 node scripts/test/grammar-inventory.mjs
 node scripts/grammar/build-lazy-idx.mjs
 node scripts/test/grammar-lazy.mjs
