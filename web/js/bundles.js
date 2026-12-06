@@ -125,6 +125,10 @@
     esday: ['cpack/es/dy.js', 'cpack/es-app/day-ui.js'], // từ lộ trình: web/packs/<tl>/*.json (day-ui tự tải)
     frday: ['cpack/fr/dy.js', 'cpack/es-app/day-ui.js'], // lộ trình ngày tiếng Pháp: CÙNG day-ui.js (bảng TLD theo tl)
     ptday: ['packs/tl/pt/drill/dy.js', 'cpack/es-app/day-ui.js'], // lộ trình ngày pt-BR: CÙNG day-ui.js
+    // ko: lộ trình ngày + câu điền từ + cuộc gọi (packs/tl/ko, ngoài cpack)
+    koday: ['packs/tl/ko/drill/dy.js', 'cpack/es-app/day-ui.js'],
+    kopr: ['packs/tl/ko/drill/dr.js'],
+    callko: ['packs/tl/ko/cl.js'],
     lvideo: ['js/i18n/en/lvideo.js', 'js/lib/video-rank.js', 'js/lesson-video.js'], // 🎬 Video bài học (thẻ từ, ngữ pháp, ngày học) – docs/VIDEO-SCALE-PLAN.md §10
     vimg: ['js/vocab-img.js'], // 🖼️ Ảnh minh họa theo nghĩa – CHỈ tải khi cờ vocab_img bật (App.vimgReady), khung app +0
     wordcard: ['js/wordcard.js'], // 🧠 Khối "Hiểu sâu" của thẻ từ (mẹo nhớ · lỗi sai/đúng · dùng khi thi · họ từ)

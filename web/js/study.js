@@ -405,6 +405,7 @@
   const runPicmatch = lazyGame('runPicmatch'), runCrossword = lazyGame('runCrossword');
 
   // ================= TRUNG TÂM LUYỆN TẬP =================
+  App.shellOn = tl => { try { return [true, 1, '1', 'true'].includes(JSON.parse(localStorage.getItem('lk.cfg')).v[tl + '_shell']); } catch (e) { return false; } }; // cờ cấu hình <tl>_shell: MẶC ĐỊNH TẮT (khung bài ko ẩn hoàn toàn)
   const MODES = {
     learn: { em: '🧠', get name() { return t('Học thông minh'); }, run: runLearn },
     mcq: { em: '🧩', get name() { return t('Trắc nghiệm'); }, run: src => runQuiz(src, 'mcq') },
@@ -431,14 +432,15 @@
     ja: { em: '🇯🇵', get name() { return t('Luyện tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'ja')) },
     jak: { em: '🇯🇵', get name() { return t('Chữ cái tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.need('jakana')).then(() => App.jakana && App.jakana(q.get('sc'), q.get('r'), q.get('m'))) },
     jax: { em: '🇯🇵', get name() { return t('Luyện theo định dạng JLPT'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ja')) },
-    kox: { em: '🇰🇷', get name() { return t('Luyện theo định dạng TOPIK'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ko')) }, // TOPIK I/II W5 (exam-ui.js, bảng TX.ko; cờ ko_course ở lối vào)
+    kox: { em: '🇰🇷', get name() { return t('Luyện theo định dạng TOPIK'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ko')) },
+    kod: { em: '📅', name: '한국어', off: () => !App.shellOn('ko'), run: (src, q) => App.need('koday').then(() => App.koday && App.koday(q.get('d'))) }, ko: { em: '🇰🇷', name: '한국어', off: () => !App.shellOn('ko'), run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'ko')) }, // ko: sau cờ ko_shell
     ptx: { em: '🇧🇷', get name() { return t('Luyện định dạng Celpe-Bras'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'pt')) }, // luyện định dạng Celpe-Bras pt-BR (cùng exam-ui.js, bảng TX.pt; gói web/packs/tl/pt/drill)
   };
 
   routes.practice = function (mode, query) {
     const src = query.get('src') || 'deck';
     if (window.Target && Target.hub(mode, query)) return App.need('tlhub').then(() => App.tlhub ? App.tlhub(mode) : location.replace('#/practice/' + mode + '?go=1')); // gói lỗi mạng → vào bài
-    if (mode && MODES[mode]) return MODES[mode].run(src, query);
+    if (mode && MODES[mode] && !(MODES[mode].off && MODES[mode].off())) return MODES[mode].run(src, query);
     view.innerHTML = `
       <div class="page-head"><div><h1>${t('Trò chơi & bài tập')}</h1><p class="muted">${t('Chọn nguồn từ, rồi chọn cách luyện. Mỗi bài đều cộng XP và tính vào nhiệm vụ ngày.')}</p></div>
         <label class="field" style="min-width:260px"><span class="small">${t('Nguồn từ')}</span><select class="input" id="srcSel">${sourceList().map(([v, l]) => `<option value="${esc(v)}" ${v === src ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select></label></div>
