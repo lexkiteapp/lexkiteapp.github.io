@@ -104,7 +104,7 @@ for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['light', 'dark
       if (reward && i > 0) break;
       const cont = await page.locator('button, a.btn').filter({ hasText: /^\\s*(continue|next|check|got it|finish|done|let's go|tiếp)/i }).locator('visible=true').last().elementHandle({ timeout: 800 }).catch(() => null);
       const btn = (await page.$('#lsnNext:not([disabled]), #lsnGo:not([disabled])')) || cont || (await page.$('.option:not([disabled]), [data-opt]:not([disabled])')) || (await page.$('[data-lk-primary]:not([disabled]), #view .btn.primary:not([disabled])'));
-      if (!btn) break; await btn.click({ timeout: 2000 }).catch(() => {}); taps++; await page.waitForTimeout(700);
+      if (!btn) break; await btn.evaluate(e => e.click()).catch(() => {}); taps++; await page.waitForTimeout(700);
     }
     fs.appendFileSync(`${OUT}/first-lesson.txt`, `${vn} ${scheme}\n${log.join('\n')}\n`);
   } catch (e) { /* ảnh bài đầu là phụ, không chặn */ }
