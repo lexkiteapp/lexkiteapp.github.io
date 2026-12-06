@@ -10,6 +10,19 @@ export const DDL = [
   'CREATE INDEX IF NOT EXISTS vid_attr_day ON vid_attr (day)',
   'CREATE INDEX IF NOT EXISTS vid_attr_code ON vid_attr (code)',
 ];
+// Phễu theo nguồn cho MỌI máy mới (W1-1, 06/12): fa = câu trả lời đầu · sh = lần chia sẻ đầu · ld = ngày địa phương của máy lúc mở đầu (D1/D7 theo lịch của người học,
+// không theo giờ VN) · org = 1 khi máy không mang UTM (nguồn suy từ referrer: direct|store|site|<tên miền>) – bảng kênh (channelData, refCount) bỏ qua dòng org.
+export const ALTER = ['fa TEXT', 'sh TEXT', 'ld TEXT', 'org INTEGER'].map(c => 'ALTER TABLE vid_attr ADD COLUMN ' + c);
+/** Nguồn của máy không UTM từ referrer đã gộp (hit.js normRef): '' → direct (app native → store) · site:<trang> → site · tên miền → giữ (khớp ATTR_RE) */
+export function orgSrc(ref, plat) {
+  const r = String(ref || '');
+  if (!r) return /^(android|ios)$/.test(plat || '') ? 'store' : 'direct';
+  if (r.startsWith('site:')) return 'site';
+  return ATTR_RE.test(r) ? r : 'other';
+}
+const DAY_RE = /^\d{4}-\d{2}-\d{2}$/, dAdd = (d, k) => new Date(Date.parse(d + 'T00:00:00Z') + k * DAY).toISOString().slice(0, 10);
+/** Ngày địa phương máy gửi (YYYY-MM-DD) chỉ nhận khi lệch ngày VN ≤ 1 (UTC−12…+14 so với UTC+7); sai → '' (dùng ngày VN). */
+export const okLd = (ld, day) => (DAY_RE.test(ld || '') && ld >= dAdd(day, -1) && ld <= dAdd(day, 1) ? ld : '');
 
 /** Khoá ngắn s/m/c/k (nguồn, phương tiện, chiến dịch, mã) từ client → object sạch hoặc null (cần ít nhất nguồn hoặc mã). */
 export function attrOf(x) {
@@ -19,14 +32,15 @@ export function attrOf(x) {
 }
 const keyOf = a => [a.s || '', a.c || '', a.k || ''].join('|');
 
-/** Lệnh ghi cho 1 beacon phiên: máy MỚI (ret = 0) có UTM → dòng đầu tiên (INSERT OR IGNORE: lượt đầu thắng); máy cũ có UTM → đánh dấu quay lại D1/D7+;
- *  fl = đã xong bài đầu (chỉ khi có dòng, chỉ lần đầu). Ghi nhiều nhất vài dòng/máy trong cả vòng đời; không khớp → 0 dòng ghi. */
-export function attrStmts(db, { vid, day, ret, at, fl, plat, lang }) {
-  const a = attrOf(at), s = [];
+/** Lệnh ghi cho 1 beacon phiên: máy MỚI (ret = 0) có UTM → dòng đầu tiên (INSERT OR IGNORE: lượt đầu thắng = đếm 1 lần/thiết bị); máy mới KHÔNG UTM nhưng có ld
+ *  (bản app mới) → dòng org với nguồn suy từ referrer; máy cũ → đánh dấu quay lại D1/D7+ theo ngày địa phương (ld; bản cũ không gửi ld → ngày VN);
+ *  fa/fl/sh = câu đầu / xong bài đầu / chia sẻ đầu (chỉ khi có dòng, chỉ lần đầu; xong bài đầu kéo theo câu đầu). Không khớp → 0 dòng ghi. */
+export function attrStmts(db, { vid, day, ret, at, fl, fa, sh, ld, ref, plat, lang }) {
+  const a = attrOf(at), s = [], L = okLd(ld, day);
   if (!vid) return s;
-  if (a && !ret) s.push(db.prepare('INSERT OR IGNORE INTO vid_attr (vid, day, src, med, camp, code, lang, plat) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)').bind(vid, day, a.s || '', a.m || '', a.c || '', a.k || '', String(lang || '').slice(0, 8), String(plat || '').slice(0, 8)));
-  if (a && ret) s.push(db.prepare("UPDATE vid_attr SET d1 = CASE WHEN d1 IS NULL AND ?2 = date(day, '+1 day') THEN ?2 ELSE d1 END, d7 = CASE WHEN d7 IS NULL AND ?2 >= date(day, '+7 day') THEN ?2 ELSE d7 END WHERE vid = ?1 AND (d1 IS NULL OR d7 IS NULL)").bind(vid, day));
-  if (fl) s.push(db.prepare('UPDATE vid_attr SET fl = ?2 WHERE vid = ?1 AND fl IS NULL').bind(vid, day));
+  if (!ret && (a || L)) s.push(db.prepare('INSERT OR IGNORE INTO vid_attr (vid, day, src, med, camp, code, lang, plat, ld, org) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10)').bind(vid, day, a ? a.s || '' : orgSrc(ref, plat), a ? a.m || '' : '', a ? a.c || '' : '', a ? a.k || '' : '', String(lang || '').slice(0, 8), String(plat || '').slice(0, 8), L || null, a ? null : 1));
+  if (ret && (a || L)) s.push(db.prepare("UPDATE vid_attr SET d1 = CASE WHEN d1 IS NULL AND ?3 = date(COALESCE(ld, day), '+1 day') THEN ?2 ELSE d1 END, d7 = CASE WHEN d7 IS NULL AND ?3 >= date(COALESCE(ld, day), '+7 day') THEN ?2 ELSE d7 END WHERE vid = ?1 AND (d1 IS NULL OR d7 IS NULL)").bind(vid, day, L || day));
+  if (fl || fa || sh) s.push(db.prepare('UPDATE vid_attr SET fa = COALESCE(fa, ?2), fl = COALESCE(fl, ?3), sh = COALESCE(sh, ?4) WHERE vid = ?1 AND (fa IS NULL OR fl IS NULL OR sh IS NULL)').bind(vid, fl || fa ? day : null, fl ? day : null, sh ? day : null));
   return s;
 }
 
@@ -45,9 +59,9 @@ export async function channelData(db, P, now = Date.now()) {
   P = [7, 30, 90].includes(+P) ? +P : 30;
   const from = dayOf(now - (P - 1) * DAY), today = dayOf(now), cut7 = dayOf(now - 7 * DAY), cut1 = dayOf(now - DAY);
   const [att, fun, dd, cta] = await Promise.all([
-    db.prepare("SELECT src, camp, code, COUNT(*) AS app, SUM(fl IS NOT NULL) AS fl, SUM(CASE WHEN day <= ?2 THEN 1 ELSE 0 END) AS n1, SUM(CASE WHEN day <= ?2 AND d1 IS NOT NULL THEN 1 ELSE 0 END) AS d1, SUM(CASE WHEN day <= ?3 THEN 1 ELSE 0 END) AS n7, SUM(CASE WHEN day <= ?3 AND d7 IS NOT NULL THEN 1 ELSE 0 END) AS d7 FROM vid_attr WHERE day >= ?1 GROUP BY src, camp, code").bind(from, cut1, cut7).all(),
+    db.prepare("SELECT src, camp, code, COUNT(*) AS app, SUM(fl IS NOT NULL) AS fl, SUM(CASE WHEN day <= ?2 THEN 1 ELSE 0 END) AS n1, SUM(CASE WHEN day <= ?2 AND d1 IS NOT NULL THEN 1 ELSE 0 END) AS d1, SUM(CASE WHEN day <= ?3 THEN 1 ELSE 0 END) AS n7, SUM(CASE WHEN day <= ?3 AND d7 IS NOT NULL THEN 1 ELSE 0 END) AS d7 FROM vid_attr WHERE day >= ?1 AND org IS NULL GROUP BY src, camp, code").bind(from, cut1, cut7).all(),
     db.prepare("SELECT day, kind, n FROM ext_events WHERE day >= ?1 AND kind LIKE 'fun:%'").bind(from).all(),
-    db.prepare('SELECT day, COUNT(*) AS app, SUM(fl IS NOT NULL) AS fl FROM vid_attr WHERE day >= ?1 GROUP BY day').bind(dayOf(now - 2 * DAY)).all(),
+    db.prepare('SELECT day, COUNT(*) AS app, SUM(fl IS NOT NULL) AS fl FROM vid_attr WHERE day >= ?1 AND org IS NULL GROUP BY day').bind(dayOf(now - 2 * DAY)).all(),
     db.prepare("SELECT kind, SUM(n) AS n FROM ext_events WHERE day >= ?1 AND kind LIKE 'cta:%' AND kind NOT LIKE '%:lang:%' AND kind NOT LIKE '%:page:%' GROUP BY kind").bind(from).all(),
   ]);
   const rows = new Map(), row = (s, c, k) => { const id = [s, c, k].join('|'); if (!rows.has(id)) rows.set(id, { src: s, camp: c, code: k, go_view: 0, go_start: 0, go_done: 0, go_cta: 0, app: 0, fl: 0, n1: 0, d1: 0, n7: 0, d7: 0 }); return rows.get(id); };
@@ -64,11 +78,30 @@ export async function channelData(db, P, now = Date.now()) {
   return { days: P, today, install: installData(cta.results || []), share: shareData(cta.results || [], list), rows: list, total: { ...tot, flPct: pct(tot.fl, tot.app), d1Pct: pct(tot.d1, tot.n1), d7Pct: pct(tot.d7, tot.n7) }, summary: { day: y, views: (byDay[y] || {}).go_view || 0, prevViews: (byDay[y2] || {}).go_view || 0, ctas: (byDay[y] || {}).go_cta || 0, prevCtas: (byDay[y2] || {}).go_cta || 0, app: (A[y] || {}).app || 0, prevApp: (A[y2] || {}).app || 0, fl: (A[y] || {}).fl || 0, prevFl: (A[y2] || {}).fl || 0 } };
 }
 
+/** Phễu theo nguồn cho bản tóm tắt ngày (W1-1): máy mới ngày `day` → câu đầu → xong bài 1 → chia sẻ; D1 = nhóm `day`−1 (quay lại đúng ngày địa phương kế);
+ *  D7+ = nhóm `day`−7 (quay lại từ ngày thứ 7). Gồm kênh UTM + org; trừ máy tự động (sessions.bot, chỉ mục sessions_day). 1 câu đọc theo chỉ mục day. Top 8 nguồn + other. */
+export async function sourceFunnel(db, day, top = 8) {
+  const c1 = dAdd(day, -1), c7 = dAdd(day, -7);
+  const r = await db.prepare('SELECT day, src, COUNT(*) AS n, SUM(fa IS NOT NULL OR fl IS NOT NULL) AS fa, SUM(fl IS NOT NULL) AS fl, SUM(sh IS NOT NULL) AS sh, SUM(d1 IS NOT NULL) AS d1, SUM(d7 IS NOT NULL) AS d7 FROM vid_attr WHERE day IN (?1, ?2, ?3) AND vid NOT IN (SELECT vid FROM sessions WHERE day IN (?1, ?2, ?3) AND bot IS NOT NULL) GROUP BY day, src').bind(day, c1, c7).all();
+  const by = new Map(), at = s => { if (!by.has(s)) by.set(s, { src: s, new: 0, fa: 0, fl: 0, sh: 0, n1: 0, d1: 0, n7: 0, d7: 0 }); return by.get(s); };
+  for (const x of r.results || []) {
+    const o = at(x.src || 'direct');
+    if (x.day === day) { o.new += x.n; o.fa += x.fa || 0; o.fl += x.fl || 0; o.sh += x.sh || 0; }
+    if (x.day === c1) { o.n1 += x.n; o.d1 += x.d1 || 0; }
+    if (x.day === c7) { o.n7 += x.n; o.d7 += x.d7 || 0; }
+  }
+  const K = ['new', 'fa', 'fl', 'sh', 'n1', 'd1', 'n7', 'd7'], sum = (a, b) => { for (const k of K) a[k] += b[k]; return a; }, z = s => Object.fromEntries([['src', s], ...K.map(k => [k, 0])]);
+  const all = [...by.values()].sort((a, b) => (b.new + b.n1 + b.n7) - (a.new + a.n1 + a.n7) || (a.src < b.src ? -1 : 1));
+  const rows = all.slice(0, top), rest = all.slice(top);
+  if (rest.length) rows.push(rest.reduce(sum, z('other')));
+  return { day, c1, c7, rows, total: all.reduce(sum, z('all')) };
+}
+
 export const REF_PER_DAY = 3, REF_TOTAL = 10; // chống lạm dụng: mỗi mã mời được thưởng tối đa 3 bạn/ngày, 10 bạn tổng
 /** Số bạn mới (máy mới, nguồn 'ref', mã này) đã học xong bài đầu, áp trần ngày/tổng. Mã sai định dạng → 0. */
 export async function refCount(db, code) {
   if (!/^[a-z0-9]{8}$/.test(String(code || ''))) return 0;
-  const r = await db.prepare("SELECT fl AS d, COUNT(*) AS n FROM vid_attr WHERE code = ?1 AND src = 'ref' AND fl IS NOT NULL GROUP BY fl").bind(code).all();
+  const r = await db.prepare("SELECT fl AS d, COUNT(*) AS n FROM vid_attr WHERE code = ?1 AND src = 'ref' AND org IS NULL AND fl IS NOT NULL GROUP BY fl").bind(code).all();
   return Math.min(REF_TOTAL, (r.results || []).reduce((s, x) => s + Math.min(REF_PER_DAY, x.n), 0));
 }
 

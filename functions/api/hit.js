@@ -27,7 +27,7 @@ import { adRows, guardOf } from './_ads.js';
 import { purgeConfig } from './config.js';
 import { readJSON } from './_body.js';
 import { landKey, normRef } from './_cpm.js';
-import { DDL as FUN_DDL, attrStmts, funStmt } from './_funnel.js';
+import { DDL as FUN_DDL, ALTER as FUN_ALTER, attrStmts, funStmt } from './_funnel.js';
 import { handleMa } from './_meta_capi.js';
 const QUIZ_EV = ['quiz_view', 'quiz_done', 'quiz_cta'];
 // Phễu lần đầu (docs/specs/retention-1211.md §22/11): Welcome → từng bước thiết lập → xong thiết lập → xong bài đầu → quay lại D1/D7 sau bài đầu (welcome.js, onboard.js, remind.js qua App.habTrack, 1 lượt/máy/ngày)
@@ -145,7 +145,7 @@ const NOT_ROUTE = new Set(['admin']); // trang quản trị không phải "trang
 
 export async function setup(db) {
   if (ready) return;
-  await once(db, 'hit', 4, async () => { // lược đồ: chỉ chạy khi đổi phiên bản (_schema.js) – sửa CREATE/ALTER ở đây thì TĂNG số 1
+  await once(db, 'hit', 5, async () => { // lược đồ: chỉ chạy khi đổi phiên bản (_schema.js) – sửa CREATE/ALTER ở đây thì TĂNG số 1
     await db.batch([
       db.prepare('CREATE TABLE IF NOT EXISTS sessions (sid TEXT PRIMARY KEY, vid TEXT, day TEXT NOT NULL, at INTEGER NOT NULL, country TEXT, ref TEXT, dev TEXT, lang TEXT, plat TEXT, path TEXT, dur INTEGER, pages INTEGER, ret INTEGER) WITHOUT ROWID'),
       db.prepare('CREATE INDEX IF NOT EXISTS sessions_day ON sessions (day)'),
@@ -164,6 +164,7 @@ export async function setup(db) {
     await db.prepare('ALTER TABLE sessions ADD COLUMN bot TEXT').run().catch(() => {}); // loại máy tự động (NULL = người thật)
     await db.prepare('ALTER TABLE sessions ADD COLUMN inp INTEGER').run().catch(() => {}); // INP thật (ms, web-vitals) – cùng dòng phiên, không thêm lượt ghi
     await db.prepare('ALTER TABLE sessions ADD COLUMN cls INTEGER').run().catch(() => {}); // CLS thật × 1000 (web-vitals)
+    for (const q of FUN_ALTER) await db.prepare(q).run().catch(() => {}); // vid_attr: fa/sh/ld/org – phễu theo nguồn (_funnel.js)
     await migrate(db).catch(() => {});
   });
   ready = true;
@@ -240,8 +241,8 @@ export async function onRequestPost({ request, env }) {
         const n = Math.min(Math.floor(+v || 0), 200); if (n > 0 && route(k)) batch.push(env.DB.prepare('INSERT INTO pageviews_day (day, path, n) VALUES (?1, ?2, ?3) ON CONFLICT (day, path) DO UPDATE SET n = n + ?3').bind(day, k, n));
       }
       await env.DB.batch(batch);
-      if (!bot && !late && (b.at || b.fl) && !(await limit('at:' + await sha('ip|' + (request.headers.get('CF-Connecting-IP') || '?')), 40, 3600))) { // phễu kênh (_funnel.js)
-        const st = attrStmts(env.DB, { vid, day, ret: b.ret, at: b.at, fl: b.fl, plat: b.plat, lang: b.lang }); if (st.length) await env.DB.batch(st);
+      if (!bot && !late && (b.at || b.fl || b.fa || b.sh || b.ld) && !(await limit('at:' + await sha('ip|' + (request.headers.get('CF-Connecting-IP') || '?')), 40, 3600))) { // phễu kênh (_funnel.js)
+        const st = attrStmts(env.DB, { vid, day, ret: b.ret, at: b.at, fl: b.fl, fa: b.fa, sh: b.sh, ld: b.ld, ref, plat: b.plat, lang: b.lang }); if (st.length) await env.DB.batch(st);
       }
       // Lưu giữ: ~1/500 lượt ghi phiên dọn số liệu quá 400 ngày (Quản trị xem tối đa 365 ngày) – chính sách riêng tư "chỉ giữ khi cần"
       if (Math.random() < 0.002) await env.DB.batch([env.DB.prepare('DELETE FROM sessions WHERE day < ?').bind(dayOf(now - 400 * DAY)), /* theo chỉ mục sessions_day – at không có chỉ mục → quét cả bảng (docs/CAPACITY.md) */ env.DB.prepare('DELETE FROM vid_attr WHERE day < ?').bind(dayOf(now - 400 * DAY)), env.DB.prepare('DELETE FROM pageviews_day WHERE day < ?').bind(dayOf(now - 400 * DAY))]);
