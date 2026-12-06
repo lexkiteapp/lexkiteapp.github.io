@@ -1,10 +1,10 @@
 {
  "job": "say-native",
- "at": "2026-12-06T21:18:18.021Z",
+ "at": "2026-12-06T21:59:24.950Z",
  "used": {
   "lexai": 0,
   "gc": 0,
-  "cf2": 346,
+  "cf2": 240,
   "cfLeak": 0,
   "cf2Dead": [],
   "gem": 0,
@@ -18,11 +18,11 @@
  "by": {
   "groq|openai/gpt-oss-120b": {
    "ok": 0,
-   "fail": 8,
+   "fail": 6,
    "bad": 0
   },
   "cf2|@cf/openai/gpt-oss-120b": {
-   "ok": 8,
+   "ok": 6,
    "fail": 0,
    "bad": 0
   },
