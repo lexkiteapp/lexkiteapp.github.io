@@ -61,7 +61,7 @@
       if (ph) cls.push(ph.type === 'link' ? 'link' : 'col');
       else if (c.link) cls.push('link');
       if (c.awl) cls.push('awl');
-      if (opts.mine && opts.mine(w)) cls.push('mine');
+      if (opts.mine && opts.mine(w)) cls.push(opts.known && opts.known(w) ? 'known' : 'mine'); // mức quen: trong sổ = đang học, SRS.mastery 3 (khoảng ôn ≥ 21 ngày) = đã thuộc
       return `${esc(m[1])}<span class="${cls.join(' ')}" data-w="${esc(w)}"${ph ? ` data-ph="${esc(ph.text)}"` : ''}>${esc(m[2])}</span>${esc(m[3])}`;
     }).join('');
   }
