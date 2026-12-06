@@ -47,7 +47,7 @@ quiz: [
 ---
 The twelve **English tenses with examples** are easier to learn as a grid than as a list: three times (present, past, future) crossed with four aspects (simple, continuous, perfect, perfect continuous). Once you see the grid, each tense is just a time plus a way of looking at the action. This page gives you the form, the meaning, natural examples and the usual time signals for all twelve, then a chooser table and the contrasts that cause most mistakes.
 
-It is an overview, so we link out to longer guides when a point deserves its own page. Read it once from top to bottom, then come back to the tables when you are writing.
+It is an overview, so we link out to longer guides when a point deserves its own page. Read it once from top to bottom, then come back to the tables when you are writing. Once tenses feel natural, check that every verb also matches its subject with this [guide to subject-verb agreement rules](/en/blog/subject-verb-agreement/) and tricky cases.
 
 ## English tenses with examples: the grid behind all 12
 
