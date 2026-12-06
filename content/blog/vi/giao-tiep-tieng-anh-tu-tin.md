@@ -39,7 +39,7 @@ quiz: [
   }
 ]
 ---
-Giao tiếp tiếng Anh tự tin không đến từ việc thuộc thêm vài nghìn từ. Phần lớn người Việt đã có đủ vốn từ để gọi đồ uống, hỏi đường hay trả lời phỏng vấn. Cái thiếu là một nhóm câu mình **đã nói ra miệng nhiều lần**, để khi tình huống tới, câu bật ra trước khi kịp sợ. Bài này đi qua 12 tình huống hằng ngày, chỉ ra câu người Việt hay nói (đúng ngữ pháp nhưng lệch sắc thái) và câu tự nhiên nên dùng thay.
+Giao tiếp tiếng Anh tự tin không đến từ việc thuộc thêm vài nghìn từ. Phần lớn người Việt đã có đủ vốn từ để gọi đồ uống, hỏi đường hay trả lời phỏng vấn. Cái thiếu là một nhóm câu mình **đã nói ra miệng nhiều lần**, để khi tình huống tới, câu bật ra trước khi kịp sợ. Bài này đi qua 12 tình huống hằng ngày, chỉ ra câu người Việt hay nói (đúng ngữ pháp nhưng lệch sắc thái) và câu tự nhiên nên dùng thay. Nếu làm trong ngành dịch vụ, xem [tiếng Anh nhà hàng khách sạn](/vi/blog/tieng-anh-nha-hang-khach-san/).
 
 ## Vì sao người Việt ngại mở miệng
 
