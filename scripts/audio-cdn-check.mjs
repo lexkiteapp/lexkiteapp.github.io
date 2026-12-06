@@ -5,6 +5,7 @@
 //                                                              cây git các kho media kind audio (infra/media-repos.json; clone nông không blob, vài MB)
 //   node scripts/audio-cdn-check.mjs [--base URL] [--sample N] [--concurrency C] [--retries R]
 //     --base mặc định https://audio.lexkite.com/audio/l/ ; gốc Pages kho m2: https://lexkiteapp.github.io/lexkite-media-2/audio/l/
+//   node scripts/audio-cdn-check.mjs --range [--base URL] [--sample N]  → máy chủ phải trả 206 + Content-Range cho yêu cầu Range (WebKit/iOS KHÔNG phát <audio> nếu nhận 200 nguyên tệp – lỗi 6/12 "Test 20 im lặng")
 //     --sample N: kiểm N file ngẫu nhiên (mặc định: tất cả)
 // Thoát mã 1 nếu có file thiếu (sau khi thử lại --retries lần, cách nhau 30 s – chờ Pages lan truyền).
 import { pagesPending, MAX_MIN, mirrorPending, MIRROR_MAX_MIN } from './lib/pages-lag.mjs';
@@ -45,6 +46,19 @@ if (args.includes('--media')) {
   const miss = [...keys.map(k => `audio/l/${k}.mp3`), ...words.flatMap(w => ['bf_emma', 'af_heart'].filter((v, i) => !st.has(w) || st.get(w)[i] === 'ok').map(v => `audio/w/${st.size ? wordKey(v, w) : fnv(v + '|' + w)}.mp3`))].filter(f => !have.has(f));
   console.log(`audio-cdn-check --media: ${keys.length} khóa câu + ${words.length} từ · kho có ${have.size} tệp · thiếu ${miss.length}`);
   if (miss.length) { console.log(miss.slice(0, 20).join(' ')); process.exit(1); }
+  process.exit(0);
+}
+
+if (args.includes('--range')) {
+  const b = opt('base', 'https://audio.lexkite.com/audio/l/'), n = +opt('sample', 8), pick = [...keys].sort(() => Math.random() - 0.5).slice(0, n), bad = [];
+  for (const k of pick) {
+    try {
+      const r = await fetch(b + k + '.mp3', { headers: { range: 'bytes=0-1' } }); await r.arrayBuffer();
+      if (r.status !== 206 || !/^bytes 0-1\/\d+$/.test(r.headers.get('content-range') || '')) bad.push(`${k}: HTTP ${r.status} content-range=${r.headers.get('content-range')}`);
+    } catch (e) { bad.push(`${k}: ${e.message}`); }
+  }
+  console.log(`audio-cdn-check --range ${b}: ${pick.length - bad.length}/${pick.length} trả 206`);
+  if (bad.length) { console.error('✗ Máy chủ không hỗ trợ Range (iOS/Safari sẽ không phát được):\n  ' + bad.slice(0, 10).join('\n  ')); process.exit(1); }
   process.exit(0);
 }
 

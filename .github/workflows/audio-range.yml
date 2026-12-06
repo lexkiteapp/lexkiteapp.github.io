@@ -1,0 +1,24 @@
+# Gác CDN âm thanh: audio.lexkite.com (và Pages kho media) phải trả 206 cho yêu cầu Range.
+# Gốc lỗi 6/12 "Luyện nghe Test 20 nút Tạm dừng nhưng im lặng" trên iPhone: R2/Cloudflare trả 200 nguyên tệp → WebKit không phát <audio>.
+name: Audio CDN – Range 206
+on:
+  schedule: [{ cron: '17 */6 * * *' }]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/audio-cdn-check.mjs', '.github/workflows/audio-range.yml']
+permissions:
+  contents: read
+concurrency: { group: audio-range, cancel-in-progress: true }
+jobs:
+  range:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: CDN chính (R2) trả 206
+        run: node scripts/audio-cdn-check.mjs --range --sample 10
+      - name: Pages kho media (đường lùi) trả 206
+        run: node scripts/audio-cdn-check.mjs --range --sample 10 --base https://lexkiteapp.github.io/lexkite-media-2/audio/l/

@@ -1202,6 +1202,7 @@
 '⏳ Đang đồng bộ…': '⏳ Syncing…',
 '✓ Đã đồng bộ': '✓ Synced',
 'Thử lại': 'Retry',
+'Không phát được âm thanh. Kiểm tra mạng, âm lượng, công tắc im lặng (iPhone) rồi thử lại.': 'Audio could not play. Check your connection, volume and the silent switch (iPhone), then try again.',
 '⏳ Đang tra…': '⏳ Looking up…',
 ' Dịch: <b>{vi}</b>': ' Translation: <b>{vi}</b>',
 '✓ Đã có': '✓ Saved',
