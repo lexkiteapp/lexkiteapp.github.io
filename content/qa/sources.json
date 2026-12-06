@@ -290,7 +290,10 @@
    "delegate": [
     "test/target-lang.mjs",
     "content-qa/lkf-check.mjs --tl ko",
-    "content-qa/lkf-check.mjs --tl ja"
+    "content-qa/lkf-check.mjs --tl ja",
+    "content-qa/grammar-6part.mjs --tl ko",
+    "content-qa/grammar-6part.mjs --tl ja",
+    "test/grammar-6part.mjs"
    ],
    "_note": "Ngôn ngữ đích (docs/specs/target-language.md): seed soát tay; bộ lõi do scripts/target/gen.mjs sinh – 2 giám khảo khác họ + dịch ngược en + mẫu soát ≥5 %"
   },

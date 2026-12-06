@@ -410,3 +410,23 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 }
 @media (min-width:901px) {.sp-row>.side-acct{flex:0 0 100%;order:3}
 }
+
+/* Phòng thi Cambridge (cambridge.js): thanh Xem lại sau có số đếm, vùng chạm ≥ 44 px, biển báo Part 1, hàng câu Nói, Part gập, tab cuộn */
+.qe-rv { max-height: 45vh; overflow: auto; }
+.qe-rv-g > summary { display: inline-flex; align-items: center; gap: var(--sp-2); min-height: 44px; cursor: pointer; }
+.qe-rv-l { display: flex; flex-wrap: wrap; gap: var(--sp-1) var(--sp-2); padding-block: var(--sp-1); }
+.qe-cnt { display: inline-flex; align-items: center; justify-content: center; min-width: 1.6em; padding: 0 var(--sp-2); border-radius: var(--r-pill); background: var(--surface-3); color: var(--text); font-weight: 700; font-size: var(--fs-sm); }
+.qe-cnt.bad { background: var(--bad-soft, var(--surface-3)); } .qe-cnt.good { background: var(--good-soft); }
+#camBody .lq-opts label, #camBody .btn.sm, #camBody .toeic-u .btn, #camBody details > summary { min-height: 44px; }
+#camBody .lq-opts label { display: flex; align-items: center; gap: var(--sp-2); }
+#camBody .btn.sm { min-width: 44px; display: inline-flex; align-items: center; justify-content: center; }
+.cam-clock { flex: none; color: var(--text); vertical-align: middle; } .cam-clock circle:first-child { fill: var(--surface); } /* mặt theo nền thẻ, kim theo màu chữ → đọc được cả sáng/tối */
+.cam-opt { display: inline-flex; align-items: center; gap: var(--sp-2); font-weight: 600; }
+.cam-notice { display: flex; align-items: flex-start; gap: var(--sp-3); margin: var(--sp-2) 0; border-inline-start: 4px solid var(--primary); }
+.cam-sign { flex: none; color: var(--primary-text, var(--primary)); }
+.cam-notice-t { white-space: pre-wrap; font-weight: 600; line-height: 1.5; min-width: 0; overflow-wrap: anywhere; }
+.cam-sq-q { display: grid; gap: var(--sp-2); }
+.cam-sq-b { display: flex; flex-wrap: nowrap; gap: var(--sp-2); }
+.cam-sq-b .btn.primary { flex: 1 1 auto; max-width: 14rem; }
+.cam-fold > summary { display: flex; align-items: center; gap: var(--sp-2); cursor: pointer; list-style-position: inside; }
+.cam-fold > summary h3 { margin: 0; }

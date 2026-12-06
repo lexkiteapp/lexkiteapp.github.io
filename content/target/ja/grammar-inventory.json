@@ -40,7 +40,28 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N1 は N2 です",
+   "mistakes": [
+    {
+     "wrong": "私は学生ます。",
+     "right": "私は学生です。"
+    },
+    {
+     "wrong": "私は田中さんです。",
+     "right": "私は田中です。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "私は田中です。",
+     "en": "I am Tanaka."
+    },
+    {
+     "s": "山田さんは先生です。",
+     "en": "Mr. Yamada is a teacher."
+    }
+   ]
   },
   {
    "id": "desu-negative",
@@ -94,7 +115,28 @@
    "example": "私は犬が好きです。",
    "example_en": "As for me, I like dogs.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N は + 〜です / 〜ます",
+   "mistakes": [
+    {
+     "wrong": "私わ学生です。",
+     "right": "私は学生です。"
+    },
+    {
+     "wrong": "だれは来ましたか。",
+     "right": "だれが来ましたか。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "私は犬が好きです。",
+     "en": "As for me, I like dogs."
+    },
+    {
+     "s": "今日は寒いです。",
+     "en": "It is cold today."
+    }
+   ]
   },
   {
    "id": "mo-also",
@@ -106,7 +148,28 @@
    "example": "田中さんも学生です。",
    "example_en": "Mr. Tanaka is also a student.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N も (は・が・を → も) · N に / で / と + も",
+   "mistakes": [
+    {
+     "wrong": "私もは学生です。",
+     "right": "私も学生です。"
+    },
+    {
+     "wrong": "私はコーヒーをも飲みます。",
+     "right": "私はコーヒーも飲みます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "田中さんも学生です。",
+     "en": "Mr. Tanaka is also a student."
+    },
+    {
+     "s": "私も行きます。",
+     "en": "I will go too."
+    }
+   ]
   },
   {
    "id": "no-possessive",
@@ -130,7 +193,28 @@
    "example": "兄は料理が上手です。",
    "example_en": "My older brother is good at cooking.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N が + 好き / 上手 / ある / いる · 疑問詞 + が",
+   "mistakes": [
+    {
+     "wrong": "私は猫を好きです。",
+     "right": "私は猫が好きです。"
+    },
+    {
+     "wrong": "誰は来ますか。",
+     "right": "誰が来ますか。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "私は猫が好きです。",
+     "en": "I like cats."
+    },
+    {
+     "s": "誰が来ますか。",
+     "en": "Who is coming?"
+    }
+   ]
   },
   {
    "id": "wo-object",
@@ -144,7 +228,28 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "N を + V",
+   "mistakes": [
+    {
+     "wrong": "学校を行きます。",
+     "right": "学校に行きます。"
+    },
+    {
+     "wrong": "水お飲みます。",
+     "right": "水を飲みます。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "パンを食べます。",
+     "en": "I eat bread."
+    },
+    {
+     "s": "本を読みます。",
+     "en": "I read a book."
+    }
+   ]
   },
   {
    "id": "ni-time",
@@ -172,7 +277,28 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "場所 に / へ + 行く・来る・帰る",
+   "mistakes": [
+    {
+     "wrong": "学校で行きます。",
+     "right": "学校に行きます。"
+    },
+    {
+     "wrong": "日本え来ました。",
+     "right": "日本へ来ました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "学校へ行きます。",
+     "en": "I go to school."
+    },
+    {
+     "s": "家に帰ります。",
+     "en": "I go home."
+    }
+   ]
   },
   {
    "id": "de-place",
@@ -186,7 +312,28 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "場所 で + V(動作)",
+   "mistakes": [
+    {
+     "wrong": "図書館に勉強します。",
+     "right": "図書館で勉強します。"
+    },
+    {
+     "wrong": "公園でベンチがあります。",
+     "right": "公園にベンチがあります。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "図書館で勉強します。",
+     "en": "I study at the library."
+    },
+    {
+     "s": "公園で遊びます。",
+     "en": "I play in the park."
+    }
+   ]
   },
   {
    "id": "de-means",
@@ -296,7 +443,28 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "場所 に N(物・植物) が あります · 場所 に N(人・動物) が います",
+   "mistakes": [
+    {
+     "wrong": "庭に猫があります。",
+     "right": "庭に猫がいます。"
+    },
+    {
+     "wrong": "机の上に本がいます。",
+     "right": "机の上に本があります。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "庭に猫がいます。",
+     "en": "There is a cat in the garden."
+    },
+    {
+     "s": "机の上に本があります。",
+     "en": "There is a book on the desk."
+    }
+   ]
   },
   {
    "id": "location-ni-aru",
@@ -366,7 +534,28 @@
    "tenses": [
     "mashita"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(ます形) − ます + ました",
+   "mistakes": [
+    {
+     "wrong": "昨日、映画を見ます。",
+     "right": "昨日、映画を見ました。"
+    },
+    {
+     "wrong": "昨日、パンを食べるました。",
+     "right": "昨日、パンを食べました。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "昨日、友達に会いました。",
+     "en": "Yesterday I met a friend."
+    },
+    {
+     "s": "先週、映画を見ました。",
+     "en": "Last week I watched a movie."
+    }
+   ]
   },
   {
    "id": "masendeshita-past-neg",
@@ -422,7 +611,28 @@
    "tenses": [
     "masu"
    ],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(ます形) − ます + たいです · 〜たくないです",
+   "mistakes": [
+    {
+     "wrong": "日本へ行くたいです。",
+     "right": "日本へ行きたいです。"
+    },
+    {
+     "wrong": "肉は食べたいじゃないです。",
+     "right": "肉は食べたくないです。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "日本へ行きたいです。",
+     "en": "I want to go to Japan."
+    },
+    {
+     "s": "水が飲みたいです。",
+     "en": "I want to drink water."
+    }
+   ]
   },
   {
    "id": "te-kudasai",
