@@ -1495,6 +1495,6 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
 @media (max-width: 480px) {
   .tabs[role="tablist"] { scroll-snap-type: x proximity; -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent); }
   [dir="rtl"] .tabs[role="tablist"] { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 24px), transparent); mask-image: linear-gradient(to left, #000 calc(100% - 24px), transparent); }
-  .tabs[role="tablist"] { padding-inline-end: 28px; }
+  .tabs[role="tablist"] { padding-inline-end: var(--sp-6); }
   .tabs[role="tablist"] > * { scroll-snap-align: center; flex: none; }
 }
