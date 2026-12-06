@@ -7,6 +7,7 @@ import path from 'node:path';
 import { api, evaluate, gateDrift, applyDrift, applyWindow, WINDOW_HOLD, gateFilesOf, inMergeWindow, rerunCancelled, MAX_AUTO_RERUN, prCapable, checkWorkflow, dirtyShas, probeOf, run, paceDue, PACED, chainAlive, CHAIN_CHECK_MS, CHAIN_RETRIES, CONTEXT, SELF_JOB, SELF_PATH, newerWatcher, YIELD_AFTER_MS, YIELD_CHECK_MS } from '../ci/required-gate.mjs';
 let fails = 0, n = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', m); } };
 
+import { meaningfulAhead, recheckVerdict } from '../ci/cheap.mjs';
 const cr = (name, status, conclusion, id = 1) => ({ name, status, conclusion, id });
 const wr = (name, status, conclusion, run_number = 1, extra = {}) => ({ name, status, conclusion, run_number, workflow_id: name, path: `.github/workflows/${name}.yml`, ...extra });
 const st = (context, state, updated_at = '2026-11-01T00:00:00Z') => ({ context, state, updated_at });
@@ -394,6 +395,15 @@ ok(!prCapable('name: a\non:\n  workflow_run:\n    workflows: [b]\njobs: {}\n'), 
   await run(['--watch', '8'], {}, A, m => logs.push(m), { now: () => t, sleep: async ms => { t += ms; } });
   ok(posted.includes('success'), 'sau 1 lỗi liệt kê PR + 1 lỗi gather, bộ canh vẫn đánh giá và đăng gate: ' + posted.join() + ' | ' + logs.filter(l => /::warning::/.test(l)).join(' ; '));
   ok(logs.filter(l => /lỗi API/.test(l)).length >= 2, 'lỗi API được ghi cảnh báo (không im lặng)');
+}
+
+// A1 (06/12): recheck chỉ đếm commit main có nghĩa — 3 ca: toàn bot / lẫn / toàn mã
+{
+  const st = { state: 'success', description: 'main@abcdef12: check rẻ xanh khi ghép main' }, C = n => ({ ahead_by: n, commits: Array.from({ length: n }, (_, i) => ({ sha: 'c' + i })), files: [{ filename: 'web/js/app.js' }] });
+  const v = async files => recheckVerdict(st, await meaningfulAhead(C(12), async sha => files(+sha.slice(1))));
+  ok(await v(() => ['infra/backups/code-mirror.json']) === 'clear', 'recheck: 12 commit toàn bot → đo còn hạn (clear)');
+  ok(await v(i => i < 8 ? ['docs/codemap.json'] : ['web/js/app.js']) === 'clear' && await v(i => i < 4 ? ['docs/codemap.json'] : ['web/js/app.js']) === 'stale', 'recheck: lẫn → chỉ tính commit mã (4 → clear, 8 → stale)');
+  ok(await v(() => ['web/js/app.js']) === 'stale', 'recheck: 12 commit toàn mã → hết hạn như cũ');
 }
 
 console.log(fails ? `✗ required-gate: ${fails}/${n} lỗi` : `✓ required-gate: ${n} kiểm tra đạt`);
