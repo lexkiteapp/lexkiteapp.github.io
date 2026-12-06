@@ -38,7 +38,7 @@ publishAt: 2027-01-20T09:50:00+05:30
 
 Starting to learn a foreign language from zero can feel daunting. Countless adults who attempt to pick up English abandon their efforts within weeks—not because English is impossibly difficult, but because they start in the wrong order. Tackling thick grammar manuals, memorizing obscure vocabulary lists, or jumping into advanced audio before training the ear invariably produces mental exhaustion and self-doubt.
 
-Learning effectively is about sequencing: sound perception first, top-frequency vocabulary second, core sentence patterns third, and consistent, comprehensible input every single day. If you want to know **how to learn english from scratch**, this structured 90-day roadmap provides a realistic framework to progress from zero to holding confident everyday conversations and reading practical texts independently.
+Learning effectively is about sequencing: sound perception first, top-frequency vocabulary second, core sentence patterns third, and consistent, comprehensible input every single day. If you want to know **how to learn english from scratch**, this structured 90-day roadmap provides a realistic framework to progress from zero to holding confident everyday conversations and reading practical texts independently. If you also want a realistic timeline for the whole journey, read [how long it takes to learn English](/en/blog/how-long-does-it-take-to-learn-english/) for hour estimates by level.
 
 To understand your current foundation accurately, take the 5-minute diagnostic assessment in the [Lexkite placement test](/#/placement) to identify your starting baseline and benchmark your strengths.
 

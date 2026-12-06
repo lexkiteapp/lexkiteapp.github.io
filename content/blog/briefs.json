@@ -21650,6 +21650,198 @@
    "cluster": "toeic-score",
    "role": "pillar",
    "pillar": "diem-toeic-bao-nhieu-la-tot"
+  },
+  {
+   "slug": "past-perfect-tense",
+   "keyword": "past perfect tense",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 4 (07/12/2026): past perfect: form, use for the earlier of two past events, vs past simple, with time words, common mistakes, IELTS/TOEIC use. Original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "past-perfect",
+   "cluster": "past-perfect",
+   "role": "pillar",
+   "pillar": "past-perfect-tense"
+  },
+  {
+   "slug": "thi-qua-khu-hoan-thanh",
+   "keyword": "thì quá khứ hoàn thành",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 4 (07/12/2026): quá khứ hoàn thành cho người Việt: khi nào dùng, so với quá khứ đơn, lỗi hay gặp, 'đã' trong tiếng Việt không đủ để chọn thì. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "past-perfect",
+   "cluster": "past-perfect",
+   "role": "pillar",
+   "pillar": "thi-qua-khu-hoan-thanh"
+  },
+  {
+   "slug": "used-to-would-be-used-to",
+   "keyword": "used to would be used to",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 4 (07/12/2026): used to vs would vs be/get used to: habits and states in the past, -ing after be used to, questions and negatives, mistakes. Original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "used-to",
+   "cluster": "used-to",
+   "role": "pillar",
+   "pillar": "used-to-would-be-used-to"
+  },
+  {
+   "slug": "used-to-would-va-be-used-to",
+   "keyword": "used to would be used to",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 4 (07/12/2026): used to / would / be used to cho người Việt: thói quen quá khứ vs quen với, lỗi hay gặp. Viết riêng, khác bài en.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "used-to",
+   "cluster": "used-to",
+   "role": "pillar",
+   "pillar": "used-to-would-va-be-used-to"
+  },
+  {
+   "slug": "how-long-does-it-take-to-learn-english",
+   "keyword": "how long does it take to learn english",
+   "category": "phuong-phap",
+   "tags": [
+    "phuong-phap",
+    "tu-hoc"
+   ],
+   "shots": [
+    "placement",
+    "goal"
+   ],
+   "routes": [
+    "/#/placement",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 4 (07/12/2026): how long to reach B1/B2: factors, how range estimates work (hedged, no invented hours), set a target by gap, weekly routine. No promises.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "learn-time",
+   "cluster": "learn-time",
+   "role": "pillar",
+   "pillar": "how-long-does-it-take-to-learn-english"
+  },
+  {
+   "slug": "hoc-tieng-anh-mat-bao-lau",
+   "keyword": "học tiếng anh mất bao lâu",
+   "category": "phuong-phap",
+   "tags": [
+    "phuong-phap",
+    "tu-hoc"
+   ],
+   "shots": [
+    "placement",
+    "goal"
+   ],
+   "routes": [
+    "/#/placement",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 4 (07/12/2026): học tiếng Anh mất bao lâu để đạt B1/B2: yếu tố ảnh hưởng, khoảng ước lượng (nêu hedged), đặt mục tiêu theo khoảng cách, lịch tuần. Không hứa, không bịa số giờ. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "learn-time",
+   "cluster": "learn-time",
+   "role": "pillar",
+   "pillar": "hoc-tieng-anh-mat-bao-lau"
+  },
+  {
+   "slug": "ielts-writing-task-2-introduction",
+   "keyword": "ielts writing task 2 introduction",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "writing"
+   ],
+   "shots": [
+    "write",
+    "goal"
+   ],
+   "routes": [
+    "/#/write",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 4 (07/12/2026): Task 2 introduction paragraph: paraphrase the question, thesis, outline sentence by essay type, 2 band-aware samples, mistakes. Original, hedged, no band promises.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-intro",
+   "cluster": "ielts-intro",
+   "role": "pillar",
+   "pillar": "ielts-writing-task-2-introduction"
+  },
+  {
+   "slug": "mo-bai-ielts-writing-task-2",
+   "keyword": "mở bài ielts writing task 2",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "writing"
+   ],
+   "shots": [
+    "write",
+    "goal"
+   ],
+   "routes": [
+    "/#/write",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 4 (07/12/2026): mở bài Task 2: paraphrase đề, câu luận điểm, theo dạng bài, 2 mẫu, lỗi hay gặp của người Việt. Viết riêng, không hứa band.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-intro",
+   "cluster": "ielts-intro",
+   "role": "pillar",
+   "pillar": "mo-bai-ielts-writing-task-2"
   }
  ]
 }
