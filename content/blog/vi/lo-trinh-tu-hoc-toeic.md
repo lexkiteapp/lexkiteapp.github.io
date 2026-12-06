@@ -16,7 +16,7 @@ status: ready
 ---
 Mốc 450 điểm TOEIC thường là lúc bạn "biết tiếng Anh" nhưng chưa dùng được nó. Bạn nghe được vài từ quen trong Part 3, đoán được kha khá câu Part 5, nhưng Part 7 vẫn là một bức tường. Còn 750 trở lên là mức nhiều doanh nghiệp đặt ra cho vị trí phải làm việc bằng tiếng Anh. Khoảng cách 300 điểm này hoàn toàn có thể tự vượt qua, nếu bạn có một **lộ trình tự học TOEIC** đi đúng thứ tự. Nếu cần cả kỹ năng nói và viết, xem [TOEIC 4 kỹ năng: Speaking & Writing](/vi/blog/toeic-4-ky-nang-speaking-writing/).
 
-Bài viết dành cho người đã có nền cơ bản (khoảng 400–500 điểm hoặc từng học tiếng Anh ở trường) và có khoảng 45–90 phút mỗi ngày. Thời gian ở từng chặng là gợi ý; tốc độ thật tùy vào sự đều đặn của bạn.
+Bài viết dành cho người đã có nền cơ bản (khoảng 400–500 điểm hoặc từng học tiếng Anh ở trường) và có khoảng 45–90 phút mỗi ngày. Thời gian ở từng chặng là gợi ý; tốc độ thật tùy vào sự đều đặn của bạn. Trước khi chọn thời gian cho từng chặng, anh/chị hãy xác định mục tiêu qua bài [điểm TOEIC bao nhiêu là tốt](/vi/blog/diem-toeic-bao-nhieu-la-tot/).
 
 ## Vì sao nhiều người tự học TOEIC mãi không lên điểm?
 
