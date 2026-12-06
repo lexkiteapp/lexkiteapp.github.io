@@ -67,5 +67,30 @@
     if (c.noShield) { const y = box.querySelector('#rsYes'); if (y) y.remove(); const p = box.querySelector('p.muted'); if (p) p.textContent = T('Làm bài 5 câu (khoảng 1 phút) để khôi phục chuỗi 🔥 {n} ngày!', { n: c.prev }); }
     b.onclick = () => { c.close(); run(g.App.view, () => { if (g.location.hash === '#/home') g.dispatchEvent(new Event('hashchange')); else g.location.hash = '#/home'; }, { repair: true, onWin: () => c.save() }); };
   }
-  g.FirstLesson = { run, enabled, canRepair, repairBtn };
+  // 🌱 Bài đầu 3 phút (docs/specs/first-lesson-3min.md): 4 từ nội dung + 1 bước xếp câu (chạy trong study.js runLearn)
+  const FN = new Set('a an and be the to of in is it you that he was for on are as with his they at have this from or one had by but not what all were we when your can said there use each which she do how their if will up other about out many then them these so some her would make like him into time has look two more write go see no way could people my than first been call who its now find long down did get come made may part'.split(' '));
+  function words(list, picOk, topicOf, shuffle, st) {
+    if (Object.values(st.cards || {}).some(c => c.srs && c.srs.reps > 0)) return null; // đã ôn thẻ → không phải người mới
+    const ok = w => w && w.word && !/\s/.test(w.word.trim()) && !FN.has(w.word.toLowerCase()) && !/^(det|prep|conj|pron|aux|modal)/i.test(w.pos || '');
+    let c = list.filter(ok); if (c.length < 4) { const f = topicOf('food'); c = c.concat(((f && f.words) || []).filter(ok)); }
+    const pk = c.filter(picOk); c = shuffle(pk.length >= 4 ? pk : c).slice(0, 4); return c.length >= 4 ? c : null;
+  }
+  function order(x) {
+    const { items, box, esc, shuffle } = x, q = e => box.querySelector(e);
+    const w = items.find(e => e.ex && e.ex.split(/\s+/).length >= 3 && e.ex.split(/\s+/).length <= 9);
+    if (!w || !box) return x.done();
+    const ws = w.ex.replace(/[“”"]/g, '').trim().split(/\s+/), done = [];
+    box.innerHTML = `<div class="card center"><h2>${x.t('Xếp thành câu')}</h2><div class="ctx" id="ordOut" style="min-height:3rem" aria-live="polite"></div><div class="row center" id="ordBank" style="flex-wrap:wrap;gap:.5rem;margin-top:1rem"></div></div>`;
+    const bank = shuffle(ws.map((s, i) => ({ s, i }))), out = q('#ordOut'), bx = q('#ordBank');
+    const draw = () => { out.textContent = done.map(o => o.s).join(' '); bx.innerHTML = bank.filter(o => !done.includes(o)).map(o => `<button type="button" class="btn lg" data-i="${o.i}">${esc(o.s)}</button>`).join(''); };
+    bx.onclick = e => {
+      const b = e.target.closest('button[data-i]'); if (!b) return;
+      const o = bank.find(z => z.i === +b.dataset.i), hit = ws[done.length].toLowerCase() === o.s.toLowerCase();
+      if (hit) { done.push(o); draw(); }
+      x.r(hit, hit && done.length === ws.length ? out : null);
+      if (hit && done.length === ws.length) setTimeout(x.done, 700);
+    };
+    draw(); x.say(w.ex);
+  }
+  g.FirstLesson = { run, enabled, canRepair, repairBtn, words, order };
 })(window);

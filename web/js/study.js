@@ -14,13 +14,13 @@
     m = /^Bài mẫu Task (\d+)$/.exec(s); if (m) return t('Bài mẫu Task {n}', { n: m[1] });
     return s;
   };
-  // Phản hồi xúc giác chuẩn Duolingo: đúng = rung ngắn 35ms; sai = rung đôi [50, 40, 50]ms (tôn trọng prefers-reduced-motion & tắt âm)
+  // Phản hồi xúc giác chuẩn Duolingo: đúng = rung ngắn 35ms
   const haptic = ok => { try { if (window.Sfx && Sfx.haptic) Sfx.haptic(ok ? 'correct' : 'wrong'); } catch (e) { /* bỏ qua */ } };
 
   // ---------- Nguồn từ ----------
   // Nghĩa hiển thị theo ngôn ngữ người học: tiếng Việt, hoặc định nghĩa tiếng Anh cho người học quốc tế
   const mean = x => App.meanOf(x);
-  // ▶ Xem lại đoạn YouTube gốc (thẻ lưu từ phụ đề có t=): nhúng youtube-nocookie khoảng 8 giây quanh câu
+  // ▶ Xem lại đoạn YouTube gốc (thẻ lưu từ phụ đề có t=): nhúng youtube-nocookie
   const ytOf = src => { try { const u = new URL(src); if (!/(^|\.)(youtube\.com|youtu\.be)$/.test(u.hostname)) return null; const id = /youtu\.be$/.test(u.hostname) ? u.pathname.slice(1) : u.searchParams.get('v'); const tt = parseInt(String(u.searchParams.get('t') || '0').replace(/s$/, ''), 10) || 0; return id && /^[\w-]{6,15}$/.test(id) ? { id, t: tt } : null; } catch (e) { return null; } };
   document.addEventListener('click', e => {
     const b = e.target.closest && e.target.closest('[data-ytsrc]'); if (!b) return;
@@ -60,8 +60,8 @@
   const practiceDone = detail => window.dispatchEvent(new CustomEvent('lexkite:practice-done', { detail }));
   let libN = null, libW = null;
   const libNorm = () => libN && (libN.length === TOPICS.length || libW) ? libN.list : (libN = { length: TOPICS.length, list: TOPICS.flatMap(t => t.words).filter(x => x.vi || x.def).map(norm) }).list;
-  // Lượt trắc nghiệm đầu: chuẩn hóa kho (~20k từ) + làm đầy bộ nhớ của Distract theo LÁT ≤ 8 ms, nhường luồng chính giữa các lát
-  // (trước đây 1 tác vụ ~100 ms ngay câu đầu → CPU chậm 4× ≈ 400 ms, TBT mobile #/practice > 200 ms). Kết quả y hệt libNorm().
+  // Lượt trắc nghiệm đầu: chuẩn hóa kho
+  // (trước đây 1 tác vụ ~100 ms ngay câu đầu
   const yieldMain = () => new Promise(r => (window.scheduler && scheduler.yield ? scheduler.yield().then(r) : setTimeout(r, 0)));
   const warmLib = () => {
     if (libN && libN.length === TOPICS.length) return libW || Promise.resolve();
@@ -77,10 +77,10 @@
     })().catch(() => {}).then(() => { libW = null; });
   };
   addEventListener('lk:soft', () => { if (/^#\/practice\//.test(location.hash)) warmLib(); }); // kho từ về sau lần vẽ: chuẩn hóa theo lát
-  // Câu đầu vẽ khi p xong (kho đã làm nóng); giữ thanh "Ngày n" mà path-day.js chèn vào view trong lúc chờ
-  // Bỏ khi đã có lượt điều hướng mới (token) – kể cả đi rồi quay lại đúng hash cũ (A→B→A: hash trùng nhưng phiên cũ đã bị thay) – hoặc hash đã đổi
+  // Câu đầu vẽ khi p xong (kho đã làm nóng)
+  // Bỏ khi đã có lượt điều hướng mới (token) – kể cả đi rồi quay lại đúng hash cũ
   const startWhen = (p, next) => { const h0 = location.hash, tok = App.routeToken(); p.then(() => { if (App.routeStale(tok) || location.hash !== h0) return; const bar = view.querySelector('.day-bar'); next(); if (bar && !view.querySelector('.day-bar')) view.prepend(bar); }); };
-  // Phương án nhiễu tính trước theo lát (Distract.pickAsync – cùng thuật toán pick): câu đầu trước khi vẽ, câu sau lúc rảnh sau khi vẽ câu trước.
+  // Phương án nhiễu tính trước theo lát (Distract.pickAsync
   // Chưa xong / không đủ 3 → renderQuestion tự tính đồng bộ như cũ.
   const disKey = q => (q.type === 'mcq-vi' ? 'vi' : q.type === 'mcq-en' ? 'word' : null);
   const preDis = q => {
@@ -102,7 +102,7 @@
   // ================= ÔN TẬP SRS =================
   let session = null;
   App.currentSession = () => session;
-  // ahead > 0: ôn trước các thẻ đến hạn trong N ngày tới (như "Custom Study" của Anki) – không thêm từ mới
+  // ahead > 0: ôn trước các thẻ đến hạn trong N ngày tới
   function buildQueue(ahead = 0) {
     const list = Object.values(state.cards);
     const end = endOfToday() + ahead * DAY;
@@ -115,10 +115,10 @@
   }
 
   routes.review = function (arg, query) {
-    // Từ thông báo "sắp quên" (checkReminder): ôn đúng nhóm từ sắp quên bằng chế độ học nhanh (nguồn 'forgetting')
+    // Từ thông báo "sắp quên" (checkReminder): ôn đúng nhóm từ sắp quên bằng chế độ
     if (query && query.get && query.get('src') === 'forgetting' && App.forgetting().length) { location.hash = '#/practice/learn?src=forgetting'; return; }
     const ahead = Math.min(7, Math.max(0, +((query && query.get && query.get('ahead')) || 0)));
-    // 🎨 Stitch v2 (cờ ux1): vào bằng thanh tab (#/review?hub=1) → màn "Ôn" của Stitch (Ux1.reviewHub); nút Bắt đầu mở phiên ôn này (#/review). Mọi lối cũ (?ahead= ?src= ?w=, #/review trần) vẫn vào thẳng phiên ôn.
+    // 🎨 Stitch v2 (cờ ux1): vào bằng thanh tab (#/review?hub=1) → màn "Ôn" của Stitch (Ux1.reviewHub)
     if (query && query.get && query.get('hub') === '1' && window.Ux1 && Ux1.reviewHub && self.ST2 && ST2.review && App.ux1On && App.ux1On()) { Ux1.reviewHub(); return; }
     if (!Object.keys(state.cards).length) {
       document.body.classList.remove('focus'); // chưa có thẻ → không có phiên ôn: giữ thanh tab để người dùng đi tiếp (không kẹt)
@@ -209,8 +209,8 @@
     const key = session.queue[0];
     const c = state.cards[key];
     if (!c) { session.queue.shift(); return session.queue.length ? showCard() : reviewDone(false); }
-    // 🖼️ mảnh chỉ mục ảnh của thẻ này chưa về (vocab-img v3, ~5 KB) → tải rồi mới vẽ (không chèn hộp rỗng); lỗi mạng = mảnh rỗng, không lặp
-    // App.live: mảnh về muộn sau khi người học đã rời phiên (vd. Bắt đầu ôn rồi chạm ngay tab Ôn) → bỏ, không vẽ thẻ đè trang mới (review-taps 1/11)
+    // 🖼️ mảnh chỉ mục ảnh của thẻ này chưa về (vocab-img v3, ~5 KB) → tải rồi mới vẽ
+    // App.live: mảnh về muộn sau khi người học đã rời phiên (vd
     if (window.VImg && VImg.loaded && !VImg.loaded(c.word)) { App.live(VImg.need(session.queue.slice(0, 4).map(k => state.cards[k]).filter(Boolean).map(x => x.word))).then(showCard); return; }
     // Thẻ thêm hàng loạt chưa có phiên âm/định nghĩa → bổ sung ngầm cho thẻ này và vài thẻ kế tiếp
     session.queue.slice(0, 3).forEach(k => { const x = state.cards[k]; if (x && (!x.ipa || !x.def) && App.enrichLater) App.enrichLater(k); });
@@ -283,7 +283,7 @@
     // Nghe riêng giọng UK/US
     $$('[data-say-acc]').forEach(b => b.onclick = e => { e.stopPropagation(); const a = b.dataset.sayAcc, u = c.audio || '', us = /-us\.mp3$/.test(u); speak(c.word, a, a === 'en-US' ? (us ? u : '') : (us ? '' : u)); });
     nativeFill($('.back [data-native]'), c.word, c.pos);
-    // Tìm sẵn bản ghi giọng người thật cho 3 thẻ kế tiếp (chạy ngầm, lưu vào thẻ) → thay dần giọng máy bằng giọng thật
+    // Tìm sẵn bản ghi giọng người thật cho 3 thẻ kế tiếp (chạy ngầm, lưu vào thẻ)
     session.queue.slice(1, 4).forEach(k => { const n = state.cards[k]; if (n && !n.tl && !n.audio && !n._aq && navigator.onLine) { n._aq = 1; Dict.lookup(n.word, { image: false, examples: false }).then(e => { if (e && e.found && (e.audio || e.audioUS)) Cards.patch(k, x => { if (!x.audio) x.audio = e.audio || e.audioUS; if (!x.ipaUS && e.ipaUS) x.ipaUS = e.ipaUS; }).then(c2 => { if (c2) state.cards[k] = c2; }); }).catch(() => {}); } });
 
     // 🐦 Kit mini + 👆 vuốt: study-swipe.js (tải lười)
@@ -329,7 +329,7 @@
     }
     $('#genSave').onclick = async ev => {
       ev.stopPropagation();
-      const btn = ev.currentTarget; // giữ nút ngay lúc bấm (sự kiện phát xong thì currentTarget thành null – lỗi #/review 'setting textContent' 150+ lượt)
+      const btn = ev.currentTarget; // giữ nút ngay lúc bấm (sự kiện phát xong thì currentTarget thành null
       const text = $('#genTxt').value.trim();
       if (!text) return;
       if (!UI.wordRegex(c.word).test(text)) return toast(t('Câu cần có từ “{word}” nhé', { word: c.word }));
@@ -422,7 +422,7 @@
     esd: { em: '📅', get name() { return t('Luyện tiếng Tây Ban Nha'); }, run: (src, q) => App.need('esday').then(() => App.esday && App.esday(q.get('d'))) }, esl: { em: '🧭', get name() { return t('Kiểm tra trình độ (5 phút)'); }, run: () => App.need('esl').then(() => App.tlpl && App.tlpl('es')) }, frl: { em: '🧭', get name() { return t('Kiểm tra trình độ (5 phút)'); }, run: () => App.need('frl').then(() => App.tlpl && App.tlpl('fr')) }, ptl: { em: '🧭', get name() { return t('Kiểm tra trình độ (5 phút)'); }, run: () => App.need('ptl').then(() => App.tlpl && App.tlpl('pt')) }, es: { em: '🇪🇸', get name() { return t('Luyện tiếng Tây Ban Nha'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'))) },
     frp: { em: '🇫🇷', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'), 'fr')) }, // phát âm tiếng Pháp W3 (cùng cpack/es-app/pron-ui.js, bảng TLX; danh sách chủ đề khi không có m)
     frd: { em: '📅', get name() { return t('Luyện tiếng Pháp'); }, run: (src, q) => App.need('frday').then(() => App.frday && App.frday(q.get('d'))) }, // lộ trình ngày tiếng Pháp W4 (cpack/es-app/day-ui.js, cùng engine esd)
-    fr: { em: '🇫🇷', get name() { return t('Luyện tiếng Pháp'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'fr')) }, // luyện tiếng Pháp W2 (cùng js/espr.js, cờ fr_course ở lối vào) // phiên luyện TBN W2b (js/espr.js, cờ es_course ở lối vào)
+    fr: { em: '🇫🇷', get name() { return t('Luyện tiếng Pháp'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'fr')) }, // luyện tiếng Pháp W2 (cùng js/espr.js, cờ fr_course ở lối vào) // phiên luyện TBN
     ptd: { em: '📅', get name() { return t('Luyện tiếng Bồ Đào Nha'); }, run: (src, q) => App.need('ptday').then(() => App.ptday && App.ptday(q.get('d'))) }, // lộ trình ngày pt-BR (cùng engine esd)
     pt: { em: '🇧🇷', get name() { return t('Luyện tiếng Bồ Đào Nha'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'pt')) }, // luyện ngữ pháp pt-BR A1–B2 (cùng js/espr.js, bảng TLC.pt; gói web/packs/tl/pt/drill)
     ptp: { em: '🇧🇷', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'), 'pt')) }, // phát âm pt-BR (cùng cpack/es-app/pron-ui.js, bảng TLX.pt)
@@ -461,7 +461,7 @@
     const later = f => requestAnimationFrame(() => setTimeout(f, 0)); // sau lần vẽ kế tiếp (không chặn khung phản hồi)
     const finish = (ok, given, ty) => {
       if (answered) return; answered = true;
-      // INP: lượt bấm chỉ làm phần nhìn thấy (tô đáp án + bảng phản hồi); ghi lỗi, âm/rung, đọc to, 💡 giải thích chạy SAU lần vẽ đó
+      // INP: lượt bấm chỉ làm phần nhìn thấy (tô đáp án + bảng phản hồi)
       later(() => {
         if (!ok && App.logMistake) App.logMistake({ kind: 'vocab', q: q.type === 'type-listen' ? I18N.tk('Gõ lại từ bạn nghe được') : q.type === 'mcq-vi' ? I18N.tk('Nghĩa của “{word}”?', { word: w.word }) : q.type === 'type-cloze' && w.ex ? I18N.tk('Điền từ: {sentence}', { sentence: w.ex.replace(UI.wordRegex(w.word), '___') }) : I18N.tk('Từ tiếng Anh nghĩa là “{vi}”?', { vi: mean(w) }), /* đề khớp đáp án: chỉ câu chọn nghĩa hỏi Nghĩa của X */ answer: q.type === 'mcq-vi' ? w.vi : (q.answer || w.word), given: given || '', explain: `${w.word} ${w.ipa || ''} = ${mean(w)}`, ref: w.word });
         Sfx.answer(ok, { badge: false }); // huy hiệu chuỗi: lượt quiz đã có chip LessonFx.decorate
@@ -474,7 +474,7 @@
         <button class="btn lg block sheet-next" id="nextQ">${t('Tiếp tục')}<span class="kbd-hint" aria-hidden="true"> ↵</span></button></div></div>`;
       // chừa đáy đúng chiều cao bảng phản hồi
       const fit = () => { const sh = $('.sheet', fb), wrap = box.closest('.study-wrap'); if (sh && wrap) wrap.style.setProperty('--sheet-h', (sh.offsetHeight || 280) + 'px'); };
-      // INP (mqa 14/11: 200 ms @4×, style 39 + layout 46 ms ép đồng bộ): chèn .sheet (cố định đáy) KHÔNG đổi bố cục trang; chừa đáy (.sheet-up → luật :has trong style.css), đo chiều cao, cuộn, focus đều chạy SAU lần vẽ
+      // INP (mqa 14/11: 200 ms @4×, style 39 + layout 46 ms ép đồng bộ): chèn .sheet
       later(() => { const s0 = $('.sheet', fb); if (s0) s0.classList.add('sheet-up'); fit(); $('#nextQ') && $('#nextQ').focus({ preventScroll: true }); const sh = $('.sheet', fb), tg = $('.option.right', box) || $('.q-card', box) || box; if (!sh || !tg) return; const top = sh.getBoundingClientRect().top, r = tg.getBoundingClientRect(); if (r.bottom > top - 12) scrollBy({ top: Math.min(r.bottom - top + 16, Math.max(0, r.top - 72)), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }); // đáp án đúng không bị khung kết quả che
       if (FX && (!ok || (ty && ty.typo))) later(() => FX.explain(fb, w.word, fit)); // 💡 Giải thích: chỉ khi từ có ghi chú "Hiểu sâu"
       const tr = $('[data-tr]', fb); if (tr) tr.onclick = async () => { const t = $('.sheet-tr', fb); if (!t.hidden) { t.hidden = true; return; } t.hidden = false; t.textContent = '…'; const L = I18N.learnLang(); t.textContent = L === 'vi' ? await Dict.translateVi(w.ex) : await Dict.translateTo(w.ex, L); };
@@ -560,9 +560,9 @@
       if (answered) return $('#nextQ').click();
       const a = $('#ans').value.trim().toLowerCase().replace(/\s+/g, ' ');
       if (!a) return;
-      // Biến thể viết đúng (hoa/thường, nháy cong, dấu câu cuối, viết tắt don't = do not) – ChoiceKit.accept, gói lfx
+      // Biến thể viết đúng (hoa/thường, nháy cong, dấu câu cuối, viết tắt don't = do
       let ok = a === w.word.toLowerCase() || a === target.toLowerCase() || !!(window.ChoiceKit && (ChoiceKit.accept($('#ans').value, target).ok || ChoiceKit.accept($('#ans').value, w.word).ok)), ty = null;
-      // Lỗi chính tả nhỏ (≤ 1 sửa/từ ≥ 4 chữ cái) → vẫn đúng + gạch chân chỗ sửa. Không áp cho bài chính tả và dạng từ đang kiểm (điền từ đã chia ≠ từ gốc)
+      // Lỗi chính tả nhỏ (≤ 1 sửa/từ ≥ 4 chữ cái) → vẫn đúng + gạch chân chỗ sửa
       if (!ok && FX) {
         const strict = q.type === 'type-spell' || (isCloze && target.toLowerCase() !== w.word.toLowerCase());
         ty = FX.typo(a, target, { strict, isWord: x => x !== target.toLowerCase() && !!INDEX[x] });
@@ -600,7 +600,7 @@
   }
 
   // ---------- Trắc nghiệm / Điền từ / Nghe / Kiểm tra ----------
-  // as: báo bước khác khi chạy thay thế (vd. 'speak' khi tạm tắt micro → trắc nghiệm nghĩa vẫn tính bước nói của lộ trình)
+  // as: báo bước khác khi chạy thay thế (vd. 'speak' khi tạm tắt micro
   function runQuiz(src, mode, as) {
     const FX = window.LessonFx;
     const list = pool(src);
@@ -657,7 +657,7 @@
       if (unitPassed) unitPassed.then(first => { if (first) { confetti(160); Sfx.win(); } });
       practiceDone({ mode: as || mode, src, pct, wait: unitPassed, second: !!run.second });
       $('#again').onclick = again;
-      // 🎁 Lời mời có thưởng (tự chọn): cơ hội 2 cho câu sai lẻ tẻ · nhân đôi XP – không bao giờ cho máy Lớp học (điểm bài giao phải thật)
+      // 🎁 Lời mời có thưởng (tự chọn): cơ hội 2 cho câu sai lẻ tẻ · nhân đôi XP
       const edu = (() => { try { return localStorage.getItem('lk.edu') === '1'; } catch (e) { return false; } })();
       if (!run.second && !edu && (run.wrong.length || (window.Ads && Ads.on()))) App.need('adoffer').then(() => window.AdOffers && AdOffers.attach($('#aoHost'), {
         done: $('#adDone'), wrong: run.wrong.length, total: qs.length, score: run.score, pct, unit: !!unit, xp: run.xp + run.base,
@@ -674,31 +674,37 @@
   }
 
   // ---------- Học thông minh (kiểu Quizlet Learn) ----------
+  // bài đầu 3 phút: docs/specs/first-lesson-3min.md
+  const firstRun = src => /~1$/.test(src || '') && !state.settings.flDone && !((state.game || {}).xp > 0);
   function runLearn(src) {
-    const list = pool(src);
+    let fl = firstRun(src);
+    if (fl && !window.FirstLesson) return App.need('firstlesson').then(() => runLearn(src), () => { state.settings.flDone = 1; runLearn(src); });
+    const fw = fl && FirstLesson.words(pool(src), picOk, App.topicOf, shuffle, state), list = (fl = !!fw) ? fw : pool(src);
     // Ưu tiên từ chưa thuộc
     const rank = w => { const c = state.cards[w.word.toLowerCase()]; return c ? SRS.mastery(c.srs) : -1; };
-    const items = shuffle(list).sort((a, b) => rank(a) - rank(b)).slice(0, Math.min(8, list.length));
+    const items = fl ? list : shuffle(list).sort((a, b) => rank(a) - rank(b)).slice(0, Math.min(8, list.length));
     if (!items.length) return emptySource(src);
     const stage = new Map(items.map(w => [w.word, 0])); // 0: chọn nghĩa, 1: chọn từ, 2: gõ từ, 3: xong
-    const STAGES = ['mcq-vi', 'type-listen', 'type-spell']; // nhận diện → nghe & viết lại → tự nhớ ra cách viết
+    const STAGES = fl ? ['mcq-vi', 'type-listen'] : ['mcq-vi', 'type-listen', 'type-spell'], TOP = STAGES.length; // nhận diện → nghe & viết lại → tự nhớ ra cách viết
     let queue = shuffle(items), mistakes = 0, answered = 0;
     const missBy = new Map(); // từ → số lần sai trong phiên; sai lần 2 → đóng từ này (đã hiện đáp án đúng), không bắt lặp mãi
     const introduced = new Set(), knownSkip = new Set();
     const title = `🧠 ${t('Học thông minh')} · ${esc(srcName(src))}`;
+    let ordered = !fl;
+    const orderStep = () => { ordered = true; FirstLesson.order({ items, box: $('#qbox'), esc, shuffle, t, say: x => speak(x, accent()), done: finish, r: (ok, el) => { Sfx.answer(ok, { badge: false }); if (!ok) mistakes++; else if (el) { answered++; App.reward({ xp: Game.xpFor('step') }, el); } } }); };
     const next = () => {
-      queue = queue.filter(w => stage.get(w.word) < 3);
-      if (!queue.length) return finish();
+      queue = queue.filter(w => stage.get(w.word) < TOP);
+      if (!queue.length) return fl && !ordered ? orderStep() : finish();
       const w = queue.shift();
       const doneSteps = [...stage.values()].reduce((a, b) => a + b, 0);
-      view.innerHTML = `<div class="study-wrap">${head(title, doneSteps, items.length * 3, `🎯 ${t('{done}/{total} từ', { done: [...stage.values()].filter(v => v === 3).length, total: items.length })}`)}<div id="qbox"></div></div>`;
+      view.innerHTML = `<div class="study-wrap">${head(title, doneSteps, items.length * TOP, `🎯 ${t('{done}/{total} từ', { done: [...stage.values()].filter(v => v === TOP).length, total: items.length })}`)}<div id="qbox"></div></div>`;
       guardExit(() => answered > 0 || introduced.size > 1);
       const st = stage.get(w.word);
       // Lần đầu gặp từ chưa thuộc → giới thiệu từ (hình, âm, nghĩa, ví dụ) trước khi kiểm tra
       if (st === 0 && !introduced.has(w.word) && rank(w) <= 0) {
         introduced.add(w.word);
         // Thẻ giới thiệu từ mới: mọi thông tin cần để hiểu & nhớ trên 1 mặt, sắp theo thứ tự đọc tự nhiên
-        // (hình → từ & âm → nghĩa → định nghĩa → ví dụ có dịch → kết hợp từ) – không phải lật, không bỏ sót ví dụ
+        // (hình → từ & âm → nghĩa → định nghĩa → ví dụ có dịch → kết hợp từ)
         const arr = x => [].concat(x || []).filter(Boolean);
         const col = arr((typeof ColX !== 'undefined' ? ColX.of(w) : w.col || [])).slice(0, 4), syn = arr(w.syn).slice(0, 4);
         const vimg = w.tl && !w.img ? '' : App.vimg(...App.imgKey(w), mean(w), 'card', [].concat(w.ex || [])[0] || ''); // 🖼️ ảnh theo nghĩa (cờ vocab_img) thay emoji/ảnh cũ, hộp cố định
@@ -732,7 +738,7 @@
         // Đã biết → bỏ khỏi phiên học, lưu thẻ với lịch ôn xa (FSRS: độ ổn định ~30 ngày)
         $('#known').onclick = async () => {
           if (went) return; went = true;
-          stage.set(w.word, 3); knownSkip.add(w.word);
+          stage.set(w.word, TOP); knownSkip.add(w.word);
           const entry = INDEX[w.word.toLowerCase()] || w;
           if (!App.inDeck(w.word)) await App.addWord(entry, null, { silent: true });
           const now = Date.now();
@@ -747,8 +753,8 @@
       renderQuestion($('#qbox'), { type: STAGES[st], w, list }, (ok, el) => {
         answered++;
         if (ok) { stage.set(w.word, st + 1); App.reward({ xp: Game.xpFor('step') }, el); }
-        else { mistakes++; stage.set(w.word, Math.max(0, st - 1)); const m = (missBy.get(w.word) || 0) + 1; missBy.set(w.word, m); if (m >= 2) stage.set(w.word, 3); }
-        if (stage.get(w.word) < 3) queue.splice(Math.min(queue.length, 2 + Math.floor(Math.random() * 2)), 0, w);
+        else { mistakes++; stage.set(w.word, Math.max(0, st - 1)); const m = (missBy.get(w.word) || 0) + 1; missBy.set(w.word, m); if (m >= 2) stage.set(w.word, TOP); }
+        if (stage.get(w.word) < TOP) queue.splice(Math.min(queue.length, 2 + Math.floor(Math.random() * 2)), 0, w);
         next();
       });
     };
@@ -765,6 +771,7 @@
         <div class="row center" style="margin-top:.6rem"><button class="btn" id="again">${t('Học 8 từ tiếp theo')}</button><a class="btn" href="#/practice/match?src=${encodeURIComponent(src)}">⚡ ${t('Ghép thẻ')}</a></div>
       </div></div>`;
       $('#again').onclick = () => runLearn(src);
+      if (fl) { state.settings.flDone = 1; App.saveSettings && App.saveSettings(); }
       practiceDone({ mode: 'learn', src, items });
       const al = $('#addLearned');
       if (al) al.onclick = async () => { for (const w of notIn) await App.addWord(INDEX[w.word.toLowerCase()] || w, null, { silent: true }); al.disabled = true; al.textContent = '✓ ' + t('Đã thêm'); Sfx.win(); };
