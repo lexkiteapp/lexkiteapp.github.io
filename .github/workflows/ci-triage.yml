@@ -7,7 +7,8 @@ name: ci-triage
 on:
   schedule:
     - cron: '*/10 * * * *'  # quét lượt đỏ mới (scan)
-    - cron: '12 * * * *'    # mỗi giờ: thêm sweep – đóng issue khi xanh lại; lượt 00:12 UTC (sau khi hạn mức D1 đặt lại 00:00): chạy lại lượt hoãn + bản tin ngày
+    - cron: '12 * * * *'    # hằng ngày: đo test chập chờn (flake-tracker.mjs --issue)
+    - cron: '41 1 * * *'    # mỗi giờ: thêm sweep – đóng issue khi xanh lại; lượt 00:12 UTC (sau khi hạn mức D1 đặt lại 00:00): chạy lại lượt hoãn + bản tin ngày
   workflow_dispatch:
     inputs:
       daily: { description: 'Chạy luôn phần hoãn hạn mức + bản tin ngày', type: boolean, default: false }
@@ -29,3 +30,7 @@ jobs:
         if: github.event.schedule == '12 * * * *' || github.event_name == 'workflow_dispatch'
         run: node scripts/ci/triage.mjs sweep
         env: { GITHUB_TOKEN: '${{ github.token }}', LEXKITE_DRIVE_CLI_KEY: '${{ secrets.LEXKITE_DRIVE_CLI_KEY }}', TRIAGE_FORCE_DAILY: "${{ github.event.inputs.daily == 'true' && '1' || '' }}" }
+      - name: Test chập chờn (hằng ngày, cập nhật 1 issue)
+        if: github.event.schedule == '41 1 * * *' || (github.event_name == 'workflow_dispatch' && github.event.inputs.daily == 'true')
+        run: node scripts/ci/flake-tracker.mjs --days 2 --verify 60 --detail 25 --issue
+        env: { GITHUB_TOKEN: '${{ github.token }}', GH_TOKEN: '${{ github.token }}' }

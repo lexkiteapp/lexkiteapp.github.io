@@ -269,6 +269,7 @@ export const ROWS = [
   "store": "github",
   "names": [
    "BOT_DEPLOY_KEY",
+   "AUTOPILOT_MERGE_TOKEN",
    "FOOTAGE_DEPLOY_KEY",
    "SHORTS_DEPLOY_KEY",
    "MEDIA2_DEPLOY_KEY",

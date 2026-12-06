@@ -382,7 +382,8 @@ export const REG = {
    "workflow": "ci-triage.yml",
    "cron": [
     "*/10 * * * *",
-    "12 * * * *"
+    "12 * * * *",
+    "41 1 * * *"
    ],
    "priority": "reports",
    "resources": [

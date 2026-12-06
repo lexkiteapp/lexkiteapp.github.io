@@ -8,6 +8,12 @@ import { fileURLToPath } from 'node:url';
 export const MARK = '<!-- flake-tracker -->', TITLE = 'CI: test chập chờn (đỏ rồi xanh trên cùng sha)';
 const OKC = new Set(['success']), BADC = new Set(['failure', 'timed_out']);   // huỷ/bỏ qua không phải kết luận về mã
 
+export const SLICE_H = 3;
+/** Các khung `created=từ..đến` (đã mã hoá URL) phủ `days` ngày tới `now`, mỗi khung SLICE_H giờ. Thuần. */
+export function windows(days, now = Date.now(), h = SLICE_H) {
+  const iso = t => new Date(t).toISOString().slice(0, 19) + 'Z';
+  return Array.from({ length: Math.ceil(days * 24 / h) }, (_, i) => encodeURIComponent(`${iso(now - (i + 1) * h * 3600e3 + 1000)}..${iso(now - i * h * 3600e3)}`));
+}
 /** runs = workflow_runs → { cands: [{ name, sha, id, attempt, certain }], shas }. certain = thấy cả lượt đỏ lẫn xanh cùng (workflow, sha); !certain = xanh ở lần chạy lại > 1
  *  (API chỉ trả lượt MỚI NHẤT của 1 run) – lần trước có thể là đỏ THẬT hoặc chỉ bị huỷ/hạ tầng → phải kiểm bằng /attempts. Thuần. */
 export function groupFlakes(runs = []) {
@@ -54,8 +60,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const { ghApi, REPO } = await import('./gh-api.mjs');
   const a = process.argv.slice(2), arg = (k, d) => { const i = a.indexOf(k); return i >= 0 ? +a[i + 1] : d; }, days = arg('--days', 2), detail = arg('--detail', 40);
   const gh = async (p, o = {}) => { const r = await ghApi(o.method || 'GET', `/repos/${REPO}${p}`, { data: o.body && JSON.stringify(o.body) }); if (r.status >= 400 || r.rateLimited) throw new Error(`GitHub ${r.status || 'rate-limited'} ${p}`); return typeof r.body === 'string' ? JSON.parse(r.body) : r.body; };
-  const since = new Date(Date.now() - days * 864e5).toISOString().slice(0, 10), runs = [];
-  for (let p = 1; p <= 25; p++) { const j = await gh(`/actions/runs?event=pull_request&status=completed&per_page=100&page=${p}&created=%3E%3D${since}`); runs.push(...(j.workflow_runs || [])); if ((j.workflow_runs || []).length < 100) break; }
+  const runs = [];
+  // API lọc `created` chỉ trả tối đa 1.000 lượt (6/12: "2 ngày" thực ra ~9 giờ, issue báo 0 chập chờn) → chia khung giờ, mỗi khung ≤ 1.000.
+  for (const w of windows(days)) for (let p = 1; p <= 10; p++) { const j = await gh(`/actions/runs?event=pull_request&status=completed&per_page=100&page=${p}&created=${w}`); runs.push(...(j.workflow_runs || [])); if ((j.workflow_runs || []).length < 100) break; }
   const raw = groupFlakes(runs), perTest = new Map(), confirmed = new Set(), verified = new Set(), annot = [];
   // xác minh lần chạy trước của ứng viên "chạy lại": đỏ THẬT (failure/timed_out) mới tính; huỷ/hạ tầng thì không. Hạn --verify để giữ hạn mức API.
   let budget = arg('--verify', 200);
@@ -71,6 +78,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, md + '\n');
   if (a.includes('--issue')) {
     const open = ((await gh('/issues?state=open&labels=ci-failure&per_page=100')) || []).find(i => (i.body || '').includes(MARK));
-    if (open) await gh(`/issues/${open.number}`, { method: 'PATCH', body: { title: TITLE, body: md } }); else await gh('/issues', { method: 'POST', body: { title: TITLE, body: md, labels: ['ci-failure'] } });
+    // Không có chập chờn thì không mở issue (nhãn ci-failure bị máy gác leo thang p0); issue cũ được đóng.
+    if (open) await gh(`/issues/${open.number}`, { method: 'PATCH', body: { title: TITLE, body: md, ...(gf.total ? {} : { state: 'closed' }) } }); else if (gf.total) await gh('/issues', { method: 'POST', body: { title: TITLE, body: md, labels: ['ci-failure'] } });
   }
 }

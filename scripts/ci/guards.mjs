@@ -34,6 +34,15 @@ export function wipVerdict({ openCount, labels = [] }) {
   return openCount > WIP_MAX ? { freeze: true, why: `${openCount} PR đang mở > ${WIP_MAX}` } : { freeze: false, why: `${openCount} ≤ ${WIP_MAX}` };
 }
 /** Chỉ số hằng ngày (thuần): files = đường dẫn file của 1 PR → có chạm web/ không. */
+/** LUẬT CHUNG gộp lại main vào PR (6/12: #3285 10/13 commit là "Merge main"): chỉ khi xung đột thật hoặc required-gate báo main đã đổi tệp cổng,
+ *  và không bao giờ khi còn check chưa xong trên head (đẩy nhánh = huỷ cả lượt đang chạy). → 'conflict' | 'drift' | null. Không đổi gateDrift. */
+export const GATE_DRIFT_DESC = /^Main đã đổi tệp cổng/, GATE_SELF_JOB = 'required-gate-eval';
+export const checksRunning = runs => (runs || []).some(c => c.status !== 'completed' && c.name !== GATE_SELF_JOB);
+export function mayUpdateBranch({ mergeable, gateDesc = '', checkRuns = [] }) {
+  if (checksRunning(checkRuns)) return null;
+  if (mergeable === 'CONFLICTING') return 'conflict';
+  return GATE_DRIFT_DESC.test(gateDesc || '') ? 'drift' : null;
+}
 export const touchesWeb = files => (files || []).some(f => /^web\//.test(f));
 /** stall = không PR web nào gộp trong 24 giờ mà còn PR web đang mở. */
 export const webStall = ({ mergedWeb24h, openWeb }) => mergedWeb24h === 0 && openWeb > 0;
