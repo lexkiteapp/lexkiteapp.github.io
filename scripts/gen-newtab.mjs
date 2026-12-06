@@ -1,6 +1,6 @@
 // Dữ liệu thẻ từ ở tab mới của add-on: extension/nt/<chữ cái>.json = { "word": { … } } – CHỈ dữ liệu thật đã có trong kho Lexkite.
 // Nguồn: web/js/data.js + web/js/lib/*.js (từ, IPA, loại từ, CEFR, nghĩa vi, định nghĩa en, ví dụ, collocation, đồng nghĩa),
-// ghi chú tự soạn WORD_NOTES (họ từ "f", trái nghĩa "Trái nghĩa: …"), danh sách file giọng Kokoro (web/cpack/audio/audio-index.js).
+// ghi chú tự soạn WORD_NOTES (họ từ "f", trái nghĩa "Trái nghĩa: …"), danh sách file giọng Kokoro (web/js/listen/audio-index.js).
 // Nhãn kỳ thi suy ra từ danh sách chứa từ (AWL/NAWL/NGSL/TSL-BSL/đề IELTS-TOEIC-TOEFL). Chạy trong build-extension.sh.
 // Khóa: i ipa Anh · u ipa Mỹ · l CEFR · x nhãn thi · s nghĩa [[loại từ, vi, en]] (≤ 3) · e ví dụ · c collocation · y đồng nghĩa · a trái nghĩa · f họ từ · k có mp3 giọng Anh
 import fs from 'fs';
@@ -13,7 +13,7 @@ new Function('self', rd('web/js/data.js'))(g);
 for (const p of lexFiles(f => f !== 'qr.js')) { try { new Function('self', 'window', rd(p))(g, g); } catch (e) { /* bỏ qua */ } }
 const kv = {};
 new Function('self', 'window', rd('web/js/listen/kvoice.js'))(kv, kv);
-for (const f of ['', '-1', '-2', '-3']) new Function('self', 'window', rd(`web/cpack/audio/audio-index${f}.js`))(kv, kv); // 4 lô – scripts/sentence-audio/lib.mjs
+for (const f of ['', '-1', '-2', '-3']) new Function('self', 'window', rd(`web/js/listen/audio-index${f}.js`))(kv, kv); // 4 lô – scripts/sentence-audio/lib.mjs
 const WAUD = new Set((() => { try { return rd('web/audio/w/index.txt'); } catch (e) { return ''; } })().split('\n').filter(Boolean)); // từ có file giọng Anh + Mỹ (gen-word-audio.mjs)
 // Ghi chú tự soạn: nay ở web/js/notes/<chữ>.json (build-notes.mjs) – trước là WORD_NOTES trong lib/notes-*.js (thiếu → mất họ từ/trái nghĩa ở tab mới)
 const NOTES = Object.assign({}, g.WORD_NOTES || {}, ...fs.readdirSync(new URL('web/js/notes/', R)).filter(f => /\.json$/.test(f)).map(f => JSON.parse(rd('web/js/notes/' + f))));

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Kiểm file giọng đọc mà app tham chiếu (web/cpack/audio/audio-index.js → LISTEN_AUDIO) có thật trên CDN.
+// Kiểm file giọng đọc mà app tham chiếu (web/js/listen/audio-index.js → LISTEN_AUDIO) có thật trên CDN.
 //   node scripts/audio-cdn-check.mjs --local                 → không mạng (npm test): chỉ mục đọc được, web/audio KHÔNG còn mp3
 //   node scripts/audio-cdn-check.mjs --media                 → kiểm mọi khóa (audio/l) + mọi từ trong web/audio/w/index.txt (audio/w, 2 giọng) có trong
 //                                                              cây git các kho media kind audio (infra/media-repos.json; clone nông không blob, vài MB)
@@ -19,7 +19,7 @@ import { readIndex } from './sentence-audio/lib.mjs';
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf('--' + k); return i >= 0 ? args[i + 1] : d; };
-const keys = [...readIndex(path.join(root, 'web/cpack/audio/audio-index.js')).have]; // dạng nén Rice – chạy tệp (scripts/sentence-audio/keyset.mjs)
+const keys = [...readIndex(path.join(root, 'web/js/listen/audio-index.js')).have]; // dạng nén Rice – chạy tệp (scripts/sentence-audio/keyset.mjs)
 if (!keys.length) { console.error('audio-cdn-check: không đọc được LISTEN_AUDIO'); process.exit(1); }
 
 // --local (npm test, không mạng): chỉ mục đọc được + repo chính KHÔNG chứa mp3 (đã chuyển sang kho media – docs/STORAGE.md); đủ tệp trong kho: --media (pages.yml)
