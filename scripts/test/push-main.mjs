@@ -52,6 +52,13 @@ try {
   // 5) remote hỏng → hết lượt → mã 1 + ::error:: (không treo vô hạn)
   const G = clone('G'); g(G, 'remote', 'set-url', 'origin', path.join(T, 'khong-co.git')); W(G, 'out/a.json', '9');
   r = run(G, ['dead', 'out'], { PUSH_MAIN_TRIES: '2' }); ok(r.status === 1 && /::error::push-main/.test(r.stdout + r.stderr), 'remote hỏng → đỏ rõ sau N lần');
+
+  // 5b) 6/12: workflow đang chạy đã đổi trên main → commit-regen không đẩy (YAML cũ = danh sách đường dẫn cũ); không đổi → đẩy bình thường
+  const S = clone('S'), wfp = '.github/workflows/x.yml', cr = (d, sha) => spawnSync('bash', [path.join(ROOT, 'scripts/ci/commit-regen.sh'), 'bot', 'echo r >> reg.txt', 'reg.txt'], { cwd: d, env: { ...ENV, PUSH_MAIN_TRIES: '1', COMMIT_REGEN_NO_EXT: '1', GITHUB_SHA: sha, GITHUB_WORKFLOW_REF: 'o/r/' + wfp + '@refs/heads/main' }, encoding: 'utf8' });
+  const sha0 = g(S, 'rev-parse', 'HEAD');
+  r = cr(S, sha0); ok(r.status === 0 && R(clone('S2'), 'reg.txt') === 'r\n', 'commit-regen: workflow không đổi → đẩy' + r.stdout + r.stderr);
+  const Y = clone('Y'); W(Y, wfp, 'moi'); g(Y, 'add', '-A'); g(Y, 'commit', '-qm', 'doi wf'); g(Y, 'push', '-q', 'origin', 'HEAD:main');
+  r = cr(S, g(S, 'rev-parse', sha0)); ok(r.status === 1 && /đã đổi trên main/.test(r.stdout + r.stderr) && R(clone('S3'), 'reg.txt') === 'r\n', 'commit-regen: workflow đổi giữa chừng → không đẩy');
 } finally { fs.rmSync(T, { recursive: true, force: true }); }
 
 // 6) máy gác: không workflow nào còn vòng pull --rebase tự viết để đẩy main (dùng scripts/ci/push-main.sh / commit-regen.sh)
