@@ -430,7 +430,8 @@
     ja: { em: '🇯🇵', get name() { return t('Luyện tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'ja')) }, // luyện tiếng Nhật W2b (cùng js/espr.js, bảng TLC.ja; cờ ja_course ở lối vào)
     jak: { em: '🇯🇵', get name() { return t('Chữ cái tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.need('jakana')).then(() => App.jakana && App.jakana(q.get('sc'), q.get('r'), q.get('m'))) }, // bài chữ cái W1a (packs/tl/ja/kana-ui.js; không có m → bảng theo hàng)
     jax: { em: '🇯🇵', get name() { return t('Luyện theo định dạng JLPT'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ja')) }, // luyện theo định dạng JLPT N5–N1 W5 (cùng cpack/es-app/exam-ui.js, bảng TX.ja)
-    kox: { em: '🇰🇷', get name() { return t('Luyện theo định dạng TOPIK'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ko')) }, // TOPIK I/II W5 (exam-ui.js, bảng TX.ko; cờ ko_course ở lối vào)
+    kox: { em: '🇰🇷', get name() { return t('Luyện theo định dạng TOPIK'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ko')) },
+    kod: { em: '📅', name: '한국어', run: (src, q) => App.need('koday').then(() => App.koday && App.koday(q.get('d'))) }, ko: { em: '🇰🇷', name: '한국어', run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'ko')) }, // ko: lộ trình ngày + luyện ngữ pháp (cùng engine esd/espr)
     ptx: { em: '🇧🇷', get name() { return t('Luyện định dạng Celpe-Bras'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'pt')) }, // luyện định dạng Celpe-Bras pt-BR (cùng exam-ui.js, bảng TX.pt; gói web/packs/tl/pt/drill)
   };
 
