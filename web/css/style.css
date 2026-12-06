@@ -1518,5 +1518,4 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
 .wi-gen > summary { color: var(--primary); border: 1.5px dashed color-mix(in srgb, var(--primary) 55%, transparent); background: color-mix(in srgb, var(--primary) 8%, transparent); flex-wrap: wrap; row-gap: 0; }
 .wi-gen > summary .muted { flex-basis: 100%; font-weight: 500; font-size: var(--fs-xs); }
 .wc-hd .wi-pron { justify-content: flex-start; }
-.pron2 > .muted { display: none; }
 .pron-wk { flex-basis: 100%; display: flex; align-items: center; gap: var(--sp-1); }
