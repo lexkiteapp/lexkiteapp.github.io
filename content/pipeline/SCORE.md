@@ -102,6 +102,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | TOEFL Listening | 470 / 400 | 100% | 5 |
 | TOEFL Writing | 212 / 200 | 100% | 5 |
 | TOEFL Speaking | 300 / 300 | 100% | 5 |
+| JLPT 読解 | 30 / 150 | 20% | 0 |
 | Cambridge A2 (chưa làm) | 6 / 6 | 100% | 8 |
 | Cambridge B1 (chưa làm) | 6 / 6 | 100% | 8 |
 | Cambridge B2 (chưa làm) | 6 / 6 | 100% | 8 |
