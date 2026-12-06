@@ -121,7 +121,7 @@ for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['light', 'dark
       const sel = await page.$('#rmSel'); if (sel) { await sel.selectOption('flip').catch(() => {}); await page.waitForTimeout(500); }
       const sty = big ? await page.addStyleTag({ content: 'html{font-size:125%!important}' }) : null;
       const sfx = big ? '_big' : '';
-      const snap = async (nm, full) => { await page.addStyleTag({ content: still }).catch(() => {}); await page.evaluate(() => { const t = document.getElementById('toast'); if (t) { t.classList.remove('show'); t._msg = null; } }).catch(() => {}); const f = `${OUT}/shots/${vn}-${scheme}-${safe(nm)}.jpg`; await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: nm, f }); metrics.push({ vn, scheme, route: nm, f, ...(await measure(page)), errs: [] }); };
+      const snap = async (nm, full) => { await page.evaluate(() => { try { window.UI && UI.closeModal && UI.closeModal(); } catch (e) { /* bỏ qua */ } }).catch(() => {}); await page.waitForTimeout(200); await page.addStyleTag({ content: still }).catch(() => {}); await page.evaluate(() => { const t = document.getElementById('toast'); if (t) { t.classList.remove('show'); t._msg = null; } }).catch(() => {}); const f = `${OUT}/shots/${vn}-${scheme}-${safe(nm)}.jpg`; await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: nm, f }); metrics.push({ vn, scheme, route: nm, f, ...(await measure(page)), errs: [] }); };
       await snap('review_card_front' + sfx);
       const fb = await page.$('#flipBtn'); if (fb) { await fb.evaluate(e => e.click()); await page.waitForTimeout(700); }
       await snap('review_card_back' + sfx);

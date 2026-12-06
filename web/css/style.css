@@ -1525,3 +1525,5 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
 .wc-hd .wi-pron { justify-content: flex-start; }
 .wi-gen > summary { flex-wrap: wrap; row-gap: 0; }
 .wi-gen > summary .muted { flex-basis: 100%; font-weight: 500; font-size: .8rem; }
+.pron2 > .muted { display: none; }
+.pron2 .pron-wk { flex-basis: 100%; display: flex; align-items: center; gap: .4rem; }
