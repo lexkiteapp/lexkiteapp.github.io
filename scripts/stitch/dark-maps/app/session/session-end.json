@@ -1,0 +1,19 @@
+{
+ "_doc": "Bảng tối cho session/session-end (S0 nhập ref 06/12, Lexkite Kit Tactile Night, chỉ dùng màu có trong brand/tokens.json): nền #1D2F33, thẻ #162528, viền #33494F, chữ #D7E5E9/#A3B9B7, teal #5FD0C4/#2BA39A, CTA cam đặc #FF7A4D giữ nguyên (chữ #1A0E0B); sinh bằng quy tắc theo vai trò (nền/chữ/viền/bóng) từ bản sáng, kiểm tương phản bằng stitch-refs-qc.",
+ "config": {},
+ "hex": {
+  " --bg-cream: #fff8f5": " --bg-cream: #1D2F33",
+  " --card-white: #ffffff": " --card-white: #162528",
+  " --ink-dark: #1a0d00": " --ink-dark: #1A0E0B",
+  " --ink-muted: #4a3f38": " --ink-muted: #A3B9B7",
+  " --teal-deep: #00504b": " --teal-deep: #5FD0C4",
+  " --teal-tint: #e6f4f2": " --teal-tint: #10302F",
+  " --border-subtle: #e5dcd6": " --border-subtle: #33494F",
+  " --ledge-subtle: #d6cbc3": " --ledge-subtle: #0E191C",
+  " border: 2px dashed #b8aba2": " border: 2px dashed #6F878B",
+  " background-color: #f7efe9": " background-color: #2A3F44"
+ },
+ "cls": {
+  "bg-white": "bg-[#162528]"
+ }
+}
