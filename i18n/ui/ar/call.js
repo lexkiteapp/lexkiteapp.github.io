@@ -30,6 +30,7 @@
 "Gọi cho Ama & Carlos":"اتصل بـ Ama و Carlos",
 "Gọi hỏi thuê căn hộ":"الاتصال بشأن شقة للإيجار",
 "Gọi ngay":"اتصل الآن",
+"Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"اقتراح إضافي من مدقق القواعد على الجهاز (Harper).",
 "Gợi ý trả lời":"ردود مقترحة",
 "Hoặc gõ câu trả lời…":"أو أكتب إجابتك...",
 "Họp đầu ngày (stand-up)":"الاجتماع اليومي (stand-up)",

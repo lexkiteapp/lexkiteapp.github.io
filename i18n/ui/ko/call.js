@@ -30,6 +30,7 @@
 "Gọi cho Ama & Carlos":"Ama & Carlos에게 전화",
 "Gọi hỏi thuê căn hộ":"아파트 임대 문의 전화",
 "Gọi ngay":"지금 전화",
+"Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"기기 내 문법 검사기(Harper)의 추가 제안입니다.",
 "Gợi ý trả lời":"추천 답변",
 "Hoặc gõ câu trả lời…":"아니면 답을 입력하세요...",
 "Họp đầu ngày (stand-up)":"데일리 스탠드업",

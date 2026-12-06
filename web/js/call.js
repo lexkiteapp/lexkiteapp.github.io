@@ -425,6 +425,19 @@ body.call-on{overflow:hidden}
   const BAND = { great: () => t('Xuất sắc!'), good: () => t('Tốt lắm – tiến bộ rõ!'), keep: () => t('Khởi đầu tốt – luyện thêm chút nữa nhé!') };
   const sayBtn = (w, rate) => `<button type="button" class="icon-btn sm" data-say="${esc(w)}" data-rate="${rate || ''}" aria-label="${t('Nghe')}">🔊</button>`;
 
+  // Harper (đã bật ở Cài đặt): sửa thêm ngữ pháp ngay trong bản tổng kết, không chặn màn hình; lỗi/quá hạn → bỏ qua, luật Call vẫn đủ
+  async function harperPass(c, r) {
+    if (c.tl || !window.CallHarper || !CallHarper.on()) return;
+    const rows = $$('.call-tx', view), why = t('Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).');
+    for (let i = 0; i < r.turns.length; i++) {
+      const x = r.turns[i], row = rows[i]; if (x.picked || !row) continue;
+      const base = x.fix ? x.fix.good : x.text, out = await CallHarper.fix(base);
+      if (!row.isConnected) return;
+      if (!out || out.trim() === base.trim()) continue;
+      (row.querySelector('[data-fix]') || row.querySelector('.a')).insertAdjacentHTML('afterend', `<div class="small" data-harper><span lang="${TLG}"><s>${esc(base)}</s> → <b>${esc(out)}</b></span> <span class="muted">${esc(why)}</span></div>`);
+    }
+  }
+
   function summary(c, log, secs, avgLat) {
     const r = E.recap(c, log), nm = Chars.name(c.who);
     try { if (TLD[c.tl] && sessionStorage.getItem('lk.' + c.tl + '.dayctx')) App.need(TLD[c.tl]).then(() => App.esDayMark('c', c.tl)); } catch (e) { /* bỏ qua */ } // lộ trình ngày TBN: cuộc gọi xong → đánh dấu bước (cpack/es-app/day-ui.js)
@@ -432,7 +445,7 @@ body.call-on{overflow:hidden}
     App.reward({ spoken: voiced, xp });
     const tx = r.turns.map(x => `<div class="call-tx ${x.weak ? 'weak' : ''}"><div class="small q" lang="${TLG}"><b>${nm}:</b> ${esc(x.m || '')}</div>
         <div class="a" lang="${TLG}"><b>${t('Bạn')}:</b> ${esc(x.text)}${x.picked ? ` <span class="chip">${t('gợi ý')}</span>` : ''}</div>
-        ${x.fix ? `<div class="small"><span lang="${TLG}"><s>${esc(x.fix.bad)}</s> → <b>${esc(x.fix.good)}</b></span> <span class="muted">${esc(x.fix.why)}</span></div>` : ''}
+        ${x.fix ? `<div class="small" data-fix><span lang="${TLG}"><s>${esc(x.fix.bad)}</s> → <b>${esc(x.fix.good)}</b></span> <span class="muted">${esc(x.fix.why)}</span></div>` : ''}
         ${x.slips.map(s => `<div class="small">👂 <span lang="${TLG}"><b>${esc(s.meant)}</b> ${UI.ipaTag ? UI.ipaTag(s.meant, ACCENT) : ''} ${sayBtn(s.meant)} ≠ ${esc(s.said)} ${UI.ipaTag ? UI.ipaTag(s.said, ACCENT) : ''} ${sayBtn(s.said)}</span> <a href="#/pron/${encodeURIComponent(s.skill)}" class="tiny">${t('Luyện cặp âm này')}</a></div>`).join('')}
         ${x.fl.short ? `<div class="small muted">↻ ${t('Trả lời đầy đủ hơn: thêm lý do hoặc ví dụ.')}</div>` : ''}
         ${x.weak || x.picked ? `<div class="small muted">${t('Câu mẫu')}: <span lang="${TLG}">${esc(x.model)}</span> ${sayBtn(x.model)} ${sayBtn(x.model, 0.7)}🐢</div>` : ''}</div>`).join('');
@@ -448,6 +461,7 @@ body.call-on{overflow:hidden}
         <p class="tiny muted" style="margin-top:.8rem">${t('Lời bạn nói chỉ được xử lý trên máy để chấm và hiện lời thoại – Lexkite không lưu lại.')}</p></div>`;
     $$('[data-say]', view).forEach(b => b.onclick = () => UI.tts(b.dataset.say, ACCENT, b.dataset.rate ? +b.dataset.rate : undefined));
     const rb = $('#cRetry'); if (rb) rb.onclick = () => { const base = (window.CALLS || []).find(x => x.id === c.id) || c; start(E.retry(E.prep(base), r.weak)); };
+    harperPass(c, r);
     $('#cSave').onclick = async () => {
       const b = $('#cSave'); b.disabled = true;
       const fixes = r.turns.filter(x => x.fix).map(x => x.fix);
