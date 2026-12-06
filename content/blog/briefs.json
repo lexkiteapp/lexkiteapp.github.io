@@ -562,7 +562,7 @@
    "category": "toeic",
    "tags": [
     "toeic",
-    "tu-vung"
+    "vocabulary"
    ],
    "shots": [
     "toeic",
@@ -21466,6 +21466,550 @@
    "cluster": "ielts-task2-essays",
    "role": "pillar",
    "pillar": "ielts-writing-task-2-dang-discuss-both-views"
+  },
+  {
+   "slug": "subject-verb-agreement",
+   "keyword": "subject verb agreement",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 3 (06/12/2026): subject-verb agreement rules and the tricky cases (each/every, either/or, collective nouns, there is/are, phrases between subject and verb, quantity expressions, who/which clauses), errors in IELTS/TOEIC Part 5, self-check.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "sva",
+   "cluster": "sva",
+   "role": "pillar",
+   "pillar": "subject-verb-agreement"
+  },
+  {
+   "slug": "su-hoa-hop-chu-ngu-dong-tu",
+   "keyword": "sự hòa hợp chủ ngữ và động từ",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 3: sự hòa hợp chủ ngữ – động từ cho người Việt (tiếng Việt không chia động từ nên hay quên -s): quy tắc và các ca khó, lỗi trong TOEIC Part 5 và IELTS Writing, bài tập có đáp án. Viết riêng, không dịch bài en.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "sva",
+   "cluster": "sva",
+   "role": "pillar",
+   "pillar": "su-hoa-hop-chu-ngu-dong-tu"
+  },
+  {
+   "slug": "countable-and-uncountable-nouns",
+   "keyword": "countable and uncountable nouns",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 3: countable vs uncountable nouns: rules, many/much/a lot of/few/little, units (a piece of), nouns that are both, common errors (informations, advices), articles link, self-check.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "countable",
+   "cluster": "countable",
+   "role": "pillar",
+   "pillar": "countable-and-uncountable-nouns"
+  },
+  {
+   "slug": "danh-tu-dem-duoc-va-khong-dem-duoc",
+   "keyword": "danh từ đếm được và không đếm được",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 3: danh từ đếm được/không đếm được cho người Việt: much/many/few/little, đơn vị đo (a piece of), danh từ vừa đếm được vừa không, lỗi informations/advices, liên hệ mạo từ, bài tập có đáp án. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "countable",
+   "cluster": "countable",
+   "role": "pillar",
+   "pillar": "danh-tu-dem-duoc-va-khong-dem-duoc"
+  },
+  {
+   "slug": "toefl-speaking-section-2026",
+   "keyword": "toefl speaking 2026",
+   "category": "toefl",
+   "tags": [
+    "toefl",
+    "speaking"
+   ],
+   "shots": [
+    "toefl"
+   ],
+   "routes": [
+    "/#/toefl"
+   ],
+   "angle": "SEO batch 3: the speaking section of the new TOEFL iBT (from 21 Jan 2026): task types as ETS lists them (verify on ets.org with the built-in browser, cite date), timing, scoring scale, practical preparation. No invented numbers; no prices.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "toefl-new",
+   "cluster": "toefl-new",
+   "role": "pillar",
+   "pillar": "toefl-speaking-section-2026"
+  },
+  {
+   "slug": "toefl-speaking-2026-cau-truc-va-cach-on",
+   "keyword": "toefl speaking 2026",
+   "category": "toefl",
+   "tags": [
+    "toefl",
+    "speaking"
+   ],
+   "shots": [
+    "toefl"
+   ],
+   "routes": [
+    "/#/toefl"
+   ],
+   "angle": "SEO batch 3: phần Speaking của TOEFL iBT mới (từ 21/01/2026) cho người Việt: các dạng nhiệm vụ theo ETS (xác minh trên ets.org, ghi ngày), thời gian, thang điểm, cách ôn. Không bịa số, không giá. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "toefl-new",
+   "cluster": "toefl-new",
+   "role": "pillar",
+   "pillar": "toefl-speaking-2026-cau-truc-va-cach-on"
+  },
+  {
+   "slug": "what-is-a-good-toeic-score",
+   "keyword": "what is a good toeic score",
+   "category": "toeic",
+   "tags": [
+    "toeic"
+   ],
+   "shots": [
+    "toeic",
+    "goal"
+   ],
+   "routes": [
+    "/#/toeic",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 3: what counts as a good TOEIC score: official score scales (verify on ets.org), how employers and schools use scores (hedged), how to set a target from your goal, realistic study time ranges without invented stats, link to toeic-test-format and roadmap.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "toeic-score",
+   "cluster": "toeic-score",
+   "role": "pillar",
+   "pillar": "what-is-a-good-toeic-score"
+  },
+  {
+   "slug": "diem-toeic-bao-nhieu-la-tot",
+   "keyword": "điểm toeic bao nhiêu là tốt",
+   "category": "toeic",
+   "tags": [
+    "toeic"
+   ],
+   "shots": [
+    "toeic",
+    "goal"
+   ],
+   "routes": [
+    "/#/toeic",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 3: điểm TOEIC bao nhiêu là tốt cho người Việt: thang điểm chính thức (xác minh ets.org), cách trường/doanh nghiệp dùng điểm (nêu hedged), đặt mục tiêu theo nhu cầu, không bịa thống kê. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "toeic-score",
+   "cluster": "toeic-score",
+   "role": "pillar",
+   "pillar": "diem-toeic-bao-nhieu-la-tot"
+  },
+  {
+   "slug": "past-perfect-tense",
+   "keyword": "past perfect tense",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 4 (07/12/2026): past perfect: form, use for the earlier of two past events, vs past simple, with time words, common mistakes, IELTS/TOEIC use. Original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "past-perfect",
+   "cluster": "past-perfect",
+   "role": "pillar",
+   "pillar": "past-perfect-tense"
+  },
+  {
+   "slug": "thi-qua-khu-hoan-thanh",
+   "keyword": "thì quá khứ hoàn thành",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 4 (07/12/2026): quá khứ hoàn thành cho người Việt: khi nào dùng, so với quá khứ đơn, lỗi hay gặp, 'đã' trong tiếng Việt không đủ để chọn thì. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "past-perfect",
+   "cluster": "past-perfect",
+   "role": "pillar",
+   "pillar": "thi-qua-khu-hoan-thanh"
+  },
+  {
+   "slug": "used-to-would-be-used-to",
+   "keyword": "used to would be used to",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 4 (07/12/2026): used to vs would vs be/get used to: habits and states in the past, -ing after be used to, questions and negatives, mistakes. Original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "used-to",
+   "cluster": "used-to",
+   "role": "pillar",
+   "pillar": "used-to-would-be-used-to"
+  },
+  {
+   "slug": "used-to-would-va-be-used-to",
+   "keyword": "used to would be used to",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 4 (07/12/2026): used to / would / be used to cho người Việt: thói quen quá khứ vs quen với, lỗi hay gặp. Viết riêng, khác bài en.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "used-to",
+   "cluster": "used-to",
+   "role": "pillar",
+   "pillar": "used-to-would-va-be-used-to"
+  },
+  {
+   "slug": "how-long-does-it-take-to-learn-english",
+   "keyword": "how long does it take to learn english",
+   "category": "phuong-phap",
+   "tags": [
+    "phuong-phap",
+    "tu-hoc"
+   ],
+   "shots": [
+    "placement",
+    "goal"
+   ],
+   "routes": [
+    "/#/placement",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 4 (07/12/2026): how long to reach B1/B2: factors, how range estimates work (hedged, no invented hours), set a target by gap, weekly routine. No promises.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "learn-time",
+   "cluster": "learn-time",
+   "role": "pillar",
+   "pillar": "how-long-does-it-take-to-learn-english"
+  },
+  {
+   "slug": "hoc-tieng-anh-mat-bao-lau",
+   "keyword": "học tiếng anh mất bao lâu",
+   "category": "phuong-phap",
+   "tags": [
+    "phuong-phap",
+    "tu-hoc"
+   ],
+   "shots": [
+    "placement",
+    "goal"
+   ],
+   "routes": [
+    "/#/placement",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 4 (07/12/2026): học tiếng Anh mất bao lâu để đạt B1/B2: yếu tố ảnh hưởng, khoảng ước lượng (nêu hedged), đặt mục tiêu theo khoảng cách, lịch tuần. Không hứa, không bịa số giờ. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "learn-time",
+   "cluster": "learn-time",
+   "role": "pillar",
+   "pillar": "hoc-tieng-anh-mat-bao-lau"
+  },
+  {
+   "slug": "ielts-writing-task-2-introduction",
+   "keyword": "ielts writing task 2 introduction",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "writing"
+   ],
+   "shots": [
+    "write",
+    "goal"
+   ],
+   "routes": [
+    "/#/write",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 4 (07/12/2026): Task 2 introduction paragraph: paraphrase the question, thesis, outline sentence by essay type, 2 band-aware samples, mistakes. Original, hedged, no band promises.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-intro",
+   "cluster": "ielts-intro",
+   "role": "pillar",
+   "pillar": "ielts-writing-task-2-introduction"
+  },
+  {
+   "slug": "mo-bai-ielts-writing-task-2",
+   "keyword": "mở bài ielts writing task 2",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "writing"
+   ],
+   "shots": [
+    "write",
+    "goal"
+   ],
+   "routes": [
+    "/#/write",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 4 (07/12/2026): mở bài Task 2: paraphrase đề, câu luận điểm, theo dạng bài, 2 mẫu, lỗi hay gặp của người Việt. Viết riêng, không hứa band.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-intro",
+   "cluster": "ielts-intro",
+   "role": "pillar",
+   "pillar": "mo-bai-ielts-writing-task-2"
+  },
+  {
+   "slug": "wish-and-if-only",
+   "keyword": "wish and if only",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 5 (07/12/2026): wish / if only: wishes about present (past simple), past (past perfect), future/annoyance (would), vs hope, were vs was, mistakes. Original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "wish",
+   "cluster": "wish",
+   "role": "pillar",
+   "pillar": "wish-and-if-only"
+  },
+  {
+   "slug": "cau-uoc-wish-va-if-only",
+   "keyword": "câu ước wish và if only",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 5 (07/12/2026): câu ước wish/if only cho người Việt: ước hiện tại, quá khứ, tương lai; 'ước gì' không đủ để chọn thì; wish vs hope. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "wish",
+   "cluster": "wish",
+   "role": "pillar",
+   "pillar": "cau-uoc-wish-va-if-only"
+  },
+  {
+   "slug": "future-perfect-and-future-continuous",
+   "keyword": "future perfect and future continuous",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 5 (07/12/2026): will be doing vs will have done: form, use, time markers (by, by the time, at this time tomorrow), vs will/going to, mistakes. Original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "future-adv",
+   "cluster": "future-adv",
+   "role": "pillar",
+   "pillar": "future-perfect-and-future-continuous"
+  },
+  {
+   "slug": "tuong-lai-hoan-thanh-va-tuong-lai-tiep-dien",
+   "keyword": "tương lai hoàn thành và tương lai tiếp diễn",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 5 (07/12/2026): tương lai hoàn thành và tương lai tiếp diễn cho người Việt: 'sẽ' dùng chung nên khó chọn; mốc thời gian, lỗi hay gặp. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "future-adv",
+   "cluster": "future-adv",
+   "role": "pillar",
+   "pillar": "tuong-lai-hoan-thanh-va-tuong-lai-tiep-dien"
+  },
+  {
+   "slug": "toeic-vocabulary-by-topic",
+   "keyword": "toeic vocabulary",
+   "category": "toeic",
+   "tags": [
+    "toeic",
+    "vocabulary"
+   ],
+   "shots": [
+    "toeic",
+    "phrases"
+   ],
+   "routes": [
+    "/#/toeic",
+    "/#/phrases"
+   ],
+   "angle": "SEO batch 5 (07/12/2026): TOEIC vocabulary by workplace topic (office, meetings, finance, travel, hiring, manufacturing): how to learn in context and word families; original short example sentences; hedged; no invented frequency stats; no word-list copying from ETS materials.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "toeic-vocab",
+   "cluster": "toeic-vocab",
+   "role": "pillar",
+   "pillar": "toeic-vocabulary-by-topic"
+  },
+  {
+   "slug": "say-tell-speak-talk",
+   "keyword": "say tell speak talk",
+   "category": "tu-vung",
+   "tags": [
+    "vocabulary",
+    "confusing-words"
+   ],
+   "shots": [
+    "phrases",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/phrases",
+    "/#/practice/test"
+   ],
+   "angle": "SEO batch 5 (07/12/2026): say vs tell vs speak vs talk: patterns (tell someone, say to someone), fixed phrases, reported speech link, mistakes. Original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "say-tell",
+   "cluster": "say-tell",
+   "role": "pillar",
+   "pillar": "say-tell-speak-talk"
+  },
+  {
+   "slug": "say-tell-speak-talk-khac-nhau-the-nao",
+   "keyword": "say tell speak talk khác nhau",
+   "category": "tu-vung",
+   "tags": [
+    "vocabulary",
+    "confusing-words"
+   ],
+   "shots": [
+    "phrases",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/phrases",
+    "/#/practice/test"
+   ],
+   "angle": "SEO batch 5 (07/12/2026): say/tell/speak/talk: Việt dịch chung là 'nói' nên dễ lẫn; cấu trúc, cụm cố định, lỗi hay gặp. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "say-tell",
+   "cluster": "say-tell",
+   "role": "pillar",
+   "pillar": "say-tell-speak-talk-khac-nhau-the-nao"
   }
  ]
 }

@@ -406,6 +406,7 @@
   const runPicmatch = lazyGame('runPicmatch'), runCrossword = lazyGame('runCrossword');
 
   // ================= TRUNG TÂM LUYỆN TẬP =================
+  App.shellOn = tl => { try { return [true, 1, '1', 'true'].includes(JSON.parse(localStorage.getItem('lk.cfg')).v[tl + '_shell']); } catch (e) { return false; } }; // cờ cấu hình <tl>_shell: MẶC ĐỊNH TẮT (khung bài ko ẩn hoàn toàn)
   const MODES = {
     learn: { em: '🧠', get name() { return t('Học thông minh'); }, run: runLearn },
     mcq: { em: '🧩', get name() { return t('Trắc nghiệm'); }, run: src => runQuiz(src, 'mcq') },
@@ -418,26 +419,29 @@
     crossword: { em: '🧩', get name() { return t('Ô chữ mỗi ngày'); }, run: runCrossword },
     match: { em: '⚡', get name() { return t('Ghép thẻ'); }, run: runMatch },
     speak: { em: '🎙️', get name() { return t('Luyện phát âm'); }, run: runSpeak },
-    esp: { em: '🇪🇸', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'))) }, // phát âm TBN W3 (js/cpack/es-app/pron-ui.js; danh sách chủ đề khi không có m)
-    esx: { em: '🇪🇸', get name() { return t('Luyện định dạng DELE/SIELE'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'))) }, // luyện định dạng DELE/SIELE W5 (cpack/es-app/exam-ui.js; không có lv → danh sách đề)
+    // ngôn ngữ đích (<tl> = es|fr|pt|ja…): <tl> luyện (js/espr.js, bảng TLC), <tl>d lộ trình ngày (cpack/es-app/day-ui.js), <tl>p phát âm (pron-ui.js, TLX), <tl>x định dạng thi (exam-ui.js, TX), <tl>l xếp lớp (tlpl.js)
+    esp: { em: '🇪🇸', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'))) },
+    esx: { em: '🇪🇸', get name() { return t('Luyện định dạng DELE/SIELE'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'))) },
     esd: { em: '📅', get name() { return t('Luyện tiếng Tây Ban Nha'); }, run: (src, q) => App.need('esday').then(() => App.esday && App.esday(q.get('d'))) }, esl: { em: '🧭', get name() { return t('Kiểm tra trình độ (5 phút)'); }, run: () => App.need('esl').then(() => App.tlpl && App.tlpl('es')) }, frl: { em: '🧭', get name() { return t('Kiểm tra trình độ (5 phút)'); }, run: () => App.need('frl').then(() => App.tlpl && App.tlpl('fr')) }, ptl: { em: '🧭', get name() { return t('Kiểm tra trình độ (5 phút)'); }, run: () => App.need('ptl').then(() => App.tlpl && App.tlpl('pt')) }, es: { em: '🇪🇸', get name() { return t('Luyện tiếng Tây Ban Nha'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'))) },
-    frp: { em: '🇫🇷', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'), 'fr')) }, // phát âm tiếng Pháp W3 (cùng cpack/es-app/pron-ui.js, bảng TLX; danh sách chủ đề khi không có m)
-    frd: { em: '📅', get name() { return t('Luyện tiếng Pháp'); }, run: (src, q) => App.need('frday').then(() => App.frday && App.frday(q.get('d'))) }, // lộ trình ngày tiếng Pháp W4 (cpack/es-app/day-ui.js, cùng engine esd)
-    fr: { em: '🇫🇷', get name() { return t('Luyện tiếng Pháp'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'fr')) }, // luyện tiếng Pháp W2 (cùng js/espr.js, cờ fr_course ở lối vào) // phiên luyện TBN W2b (js/espr.js, cờ es_course ở lối vào)
-    ptd: { em: '📅', get name() { return t('Luyện tiếng Bồ Đào Nha'); }, run: (src, q) => App.need('ptday').then(() => App.ptday && App.ptday(q.get('d'))) }, // lộ trình ngày pt-BR (cùng engine esd)
-    pt: { em: '🇧🇷', get name() { return t('Luyện tiếng Bồ Đào Nha'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'pt')) }, // luyện ngữ pháp pt-BR A1–B2 (cùng js/espr.js, bảng TLC.pt; gói web/packs/tl/pt/drill)
-    ptp: { em: '🇧🇷', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'), 'pt')) }, // phát âm pt-BR (cùng cpack/es-app/pron-ui.js, bảng TLX.pt)
-    frx: { em: '🇫🇷', get name() { return t('Luyện định dạng DELF/DALF'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'fr')) }, // luyện định dạng DELF/DALF W5 (cùng cpack/es-app/exam-ui.js, bảng TX theo tl)
-    ja: { em: '🇯🇵', get name() { return t('Luyện tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'ja')) }, // luyện tiếng Nhật W2b (cùng js/espr.js, bảng TLC.ja; cờ ja_course ở lối vào)
-    jak: { em: '🇯🇵', get name() { return t('Chữ cái tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.need('jakana')).then(() => App.jakana && App.jakana(q.get('sc'), q.get('r'), q.get('m'))) }, // bài chữ cái W1a (packs/tl/ja/kana-ui.js; không có m → bảng theo hàng)
-    jax: { em: '🇯🇵', get name() { return t('Luyện theo định dạng JLPT'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ja')) }, // luyện theo định dạng JLPT N5–N1 W5 (cùng cpack/es-app/exam-ui.js, bảng TX.ja)
-    kox: { em: '🇰🇷', get name() { return t('Luyện theo định dạng TOPIK'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ko')) }, // TOPIK I/II W5 (exam-ui.js, bảng TX.ko; cờ ko_course ở lối vào)
+    frp: { em: '🇫🇷', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'), 'fr')) },
+    frd: { em: '📅', get name() { return t('Luyện tiếng Pháp'); }, run: (src, q) => App.need('frday').then(() => App.frday && App.frday(q.get('d'))) },
+    fr: { em: '🇫🇷', get name() { return t('Luyện tiếng Pháp'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'fr')) },
+    ptd: { em: '📅', get name() { return t('Luyện tiếng Bồ Đào Nha'); }, run: (src, q) => App.need('ptday').then(() => App.ptday && App.ptday(q.get('d'))) },
+    pt: { em: '🇧🇷', get name() { return t('Luyện tiếng Bồ Đào Nha'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'pt')) },
+    ptp: { em: '🇧🇷', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'), 'pt')) },
+    frx: { em: '🇫🇷', get name() { return t('Luyện định dạng DELF/DALF'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'fr')) },
+    ja: { em: '🇯🇵', get name() { return t('Luyện tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'ja')) },
+    jak: { em: '🇯🇵', get name() { return t('Chữ cái tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.need('jakana')).then(() => App.jakana && App.jakana(q.get('sc'), q.get('r'), q.get('m'))) },
+    jax: { em: '🇯🇵', get name() { return t('Luyện theo định dạng JLPT'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ja')) },
+    kox: { em: '🇰🇷', get name() { return t('Luyện theo định dạng TOPIK'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ko')) },
+    kod: { em: '📅', name: '한국어', off: () => !App.shellOn('ko'), run: (src, q) => App.need('koday').then(() => App.koday && App.koday(q.get('d'))) }, ko: { em: '🇰🇷', name: '한국어', off: () => !App.shellOn('ko'), run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'ko')) }, // ko: sau cờ ko_shell
     ptx: { em: '🇧🇷', get name() { return t('Luyện định dạng Celpe-Bras'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'pt')) }, // luyện định dạng Celpe-Bras pt-BR (cùng exam-ui.js, bảng TX.pt; gói web/packs/tl/pt/drill)
   };
 
   routes.practice = function (mode, query) {
     const src = query.get('src') || 'deck';
-    if (mode && MODES[mode]) return MODES[mode].run(src, query);
+    if (window.Target && Target.hub(mode, query)) return App.need('tlhub').then(() => App.tlhub ? App.tlhub(mode) : location.replace('#/practice/' + mode + '?go=1')); // gói lỗi mạng → vào bài
+    if (mode && MODES[mode] && !(MODES[mode].off && MODES[mode].off())) return MODES[mode].run(src, query);
     view.innerHTML = `
       <div class="page-head"><div><h1>${t('Trò chơi & bài tập')}</h1><p class="muted">${t('Chọn nguồn từ, rồi chọn cách luyện. Mỗi bài đều cộng XP và tính vào nhiệm vụ ngày.')}</p></div>
         <label class="field" style="min-width:260px"><span class="small">${t('Nguồn từ')}</span><select class="input" id="srcSel">${sourceList().map(([v, l]) => `<option value="${esc(v)}" ${v === src ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select></label></div>

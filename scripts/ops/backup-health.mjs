@@ -10,7 +10,7 @@
 import fs from 'fs';
 import path from 'path';
 import { execFileSync } from 'child_process';
-import { arg, loadJson, summary, alert, downloadCopy } from './lib.mjs';
+import { arg, loadJson, loadLedger, summary, alert, downloadCopy } from './lib.mjs';
 import { restoreChain } from './code-mirror.mjs';
 
 const DAY = 864e5;
@@ -41,7 +41,7 @@ async function fetchItem(it, dir) {
 }
 
 async function drillCode(OUT) {
-  const inc = (loadJson('infra/backups/code-mirror.json', { items: [] }).items || [])[0], fulls = loadJson('infra/backups/code-bundle.json', { items: [] }).items || [];
+  const inc = (loadLedger('infra/backups/code-mirror.json', { items: [] }).items || [])[0], fulls = loadJson('infra/backups/code-bundle.json', { items: [] }).items || [];
   const full = inc ? fulls.find(x => x.name === inc.baseName) : fulls[0];
   if (!full) throw new Error('không có bản đầy đủ' + (inc ? ' ' + inc.baseName : '') + ' trong sổ code-bundle');
   const f = await fetchItem(full, OUT), i = inc ? await fetchItem(inc, OUT) : null;
@@ -85,7 +85,7 @@ async function drillHf(OUT) {
 async function main() {
   const A = process.argv.slice(2), lines = [], fails = [];
   if (A.includes('--stale')) {
-    for (const r of staleness(f => loadJson(f, null))) {
+    for (const r of staleness(f => loadLedger(f, null))) {
       lines.push(`| ${r.ok ? '✓' : '✗'} | ${r.label} | ${r.days == null ? '–' : r.days.toFixed(1) + ' ngày'} | ${r.maxDays} | ${r.why || ''} |`);
       if (!r.ok) fails.push([r.kind, `${r.label}: ${r.why}`]);
     }

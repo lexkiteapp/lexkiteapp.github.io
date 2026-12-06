@@ -8,6 +8,7 @@
 "Cẩn thận dấu (é, è, ç…): {a}":"उच्चारण चिह्नों पर ध्यान दें (é, è, ç…): {a}",
 "Không tải được bài. Kiểm tra mạng rồi thử lại.":"पाठ लोड नहीं हो सका। कनेक्शन जाँचें और दोबारा कोशिश करें।",
 "Kiểm tra trình độ {lang}":"{lang} स्तर परीक्षा",
+"Luyện tiếng Hàn":"कोरियाई का अभ्यास",
 "Trình độ {lang} ước tính: {cefr}":"अनुमानित {lang} स्तर: {cefr}",
 "{n} câu điền từ từ A1 đến B2. Lexkite xếp bạn vào đúng cấp rồi mở lộ trình {lang} từ cấp đó.":"A1 से B2 तक के {n} रिक्त-स्थान प्रश्न। Lexkite आपको सही स्तर पर रखता है और वहीं से आपका {lang} पथ खोलता है।",
 "Điền từ còn thiếu":"छूटा शब्द भरें",

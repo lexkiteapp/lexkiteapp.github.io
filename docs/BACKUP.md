@@ -47,8 +47,9 @@ node scripts/ops/fetch-backup.mjs code --out out/restore          # bản đầy
 node scripts/ops/fetch-backup.mjs code-inc --out out/restore      # bản tăng dần mới nhất (luỹ kế từ bản đầy đủ đó)
 git clone out/restore/lexkite-repo-*.bundle restored && cd restored
 git fetch ../out/restore/lexkite-main-*.inc.bundle +refs/heads/main:refs/heads/main   # cần --update-head-ok nếu đang đứng ở main
-git log -1 main                                                   # = trường "main" của mục đầu infra/backups/code-mirror.json
+git log -1 main                                                   # = trường "main" của mục đầu infra/backups/code-mirror.json (sổ ở nhánh bot-state, xem dưới)
 ```
+**Sổ `code-mirror.json` nằm ở nhánh `bot-state`, không phải main** (06/12, A2: commit bot làm `merge-recheck` của PR hết hạn). `code-mirror.yml` nạp sổ từ nhánh, ghi lại bằng `ledger-push.mjs --branch bot-state` (nhánh mồ côi chỉ có sổ; xung đột → gộp). Đọc tay: `git fetch origin bot-state && git show origin/bot-state:infra/backups/code-mirror.json`; `fetch-backup.mjs`/`backup-health.mjs` tự đọc `origin/bot-state` (thiếu → bản trong main).
 Bản tăng dần ghi trường `baseName` = bản đầy đủ nó dựa vào; tải đúng cặp đó (`fetch-backup.mjs code --index N`). Pages hỏng → tải tay theo tên file trong sổ từ
 thư mục `backups/code` và `backups/code-inc` trên Drive. Đẩy lại lên kho mới: xem ROLLBACK.md §2.
 

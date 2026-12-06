@@ -21,7 +21,7 @@ The most reliable **IELTS Writing Task 2 structure** is four paragraphs: an intr
 
 ## Why structure matters so much in Task 2
 
-Task 2 asks for at least 250 words in about 40 minutes, and it carries twice the weight of Task 1 in your Writing score. Examiners use four criteria: Task Response, Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy. Structure feeds directly into the first two. A clear position that runs from the introduction to the conclusion is part of Task Response; logical paragraphing, with one central idea per paragraph, is part of Coherence and Cohesion.
+Task 2 asks for at least 250 words in about 40 minutes, and it carries twice the weight of Task 1 in your Writing score. Examiners use four criteria: Task Response, Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy. Structure feeds directly into the first two. A clear position that runs from the introduction to the conclusion is part of Task Response; logical paragraphing, with one central idea per paragraph, is part of Coherence and Cohesion. Once the frame is clear, the first paragraph is the quickest to polish, and our [IELTS Writing Task 2 introduction guide](/en/blog/ielts-writing-task-2-introduction/) shows how to write it in two sentences.
 
 Put simply, a good structure will not turn weak English into strong English, but a weak structure can hide good English. Plenty of candidates write accurate sentences and still lose marks because the reader cannot tell what they think, or why one paragraph follows another.
 
