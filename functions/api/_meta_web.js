@@ -1,9 +1,8 @@
 /* Đo chuyển đổi WEB cho quảng cáo Facebook (Meta Pixel + Conversions API) – docs/META-WEB.md. TẮT mặc định.
- * Máy khách (web/js/meta-pixel.js) chạy theo vùng: EEA/UK/CH chỉ khi người dùng bấm Cho phép (c:'y'); nơi khác mặc định bật, tôn trọng GPC/DNT + nút từ chối (c:'d'). Gửi cùng một sự kiện qua 2 đường:
+ * Máy khách (web/packs/meta/pixel.js): OPT-IN ở mọi nước, chỉ gửi sau khi người dùng bấm Cho phép (c:'y'). Gửi cùng một sự kiện qua 2 đường:
  *   (a) Pixel trình duyệt fbq('track', ev, {}, { eventID }) · (b) POST /api/hit { t:'mw', ev, eid, c:'y', fbp?, fbc?, url } → máy chủ → Conversions API.
  * Meta gộp trùng nhờ cùng event_name + event_id. Máy chủ chỉ chuyển khi: cờ config `meta_pixel` = mã Pixel (số 8–20 chữ số; xoá = tắt khẩn) + bí mật META_CAPI_TOKEN + c ∈ {y, d} (d bị chặn ở EEA).
  * Không gửi email/tên/nội dung học; user_data chỉ có IP + user-agent của chính yêu cầu, và fbp/fbc (cookie Meta) nếu có. Không lưu gì trong D1. */
-import { region } from './_ads.js';
 export const WEB_EVENTS = ['PageView', 'CompleteRegistration', 'Lead', 'StartTrial', 'Subscribe'];
 export const GRAPH = 'https://graph.facebook.com/v21.0/';
 const PIXEL = /^\d{8,20}$/, EID = /^[\w:.-]{8,64}$/, FBP = /^fb\.[0-2]\.\d{10,13}\.\d{4,20}$/, FBC = /^fb\.[0-2]\.\d{10,13}\.[\w-]{8,300}$/;
@@ -22,15 +21,21 @@ export function webBody(b, hdr, env, now = Date.now()) {
   return body;
 }
 
+// Đệm mã Pixel 60 s trong isolate: mỗi beacon không phải đọc D1
+let FLAG = { at: 0, v: '' };
+async function pixelId(db, now) {
+  if (now - FLAG.at < 60000) return FLAG.v;
+  const f = await db.prepare("SELECT v FROM config WHERE k = 'meta_pixel'").first().catch(() => null);
+  FLAG = { at: now, v: f ? String(f.v) : '' }; return FLAG.v;
+}
+export const _resetFlag = () => { FLAG = { at: 0, v: '' }; };
+
 /** Xử lý beacon t:'mw'. deps = { env, db, hdr: { ip, ua }, limited (async () => bool), fetcher, now }. Không bao giờ ném. → 'sent'|'fail'|lý do bỏ qua. */
 export async function handleMw(b, d) {
   try {
     const { env, db } = d;
-    if (!b || !WEB_EVENTS.includes(b.ev) || !EID.test(String(b.eid || '')) || !['y', 'd'].includes(b.c) || !env.META_CAPI_TOKEN) return 'skip';
-    // c='y' = người dùng đã bật · c='d' = mặc định bật ngoài EEA/UK/CH (opt-out): máy chủ tự kiểm vùng, không tin máy khách
-    if (b.c === 'd' && (!d.country || region(String(d.country).toUpperCase()) === 'eea')) return 'noconsent';
-    const flag = await db.prepare("SELECT v FROM config WHERE k = 'meta_pixel'").first().catch(() => null);
-    const pixel = flag && String(flag.v);
+    if (!b || !WEB_EVENTS.includes(b.ev) || !EID.test(String(b.eid || '')) || b.c !== 'y' || !env.META_CAPI_TOKEN) return 'skip';
+    const pixel = await pixelId(db, d.now || Date.now());
     if (!pixel || !PIXEL.test(pixel)) return 'off';
     if (await d.limited()) return 'limited';
     const r = await (d.fetcher || fetch)(GRAPH + pixel + '/events', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(webBody(b, d.hdr || {}, env, d.now || Date.now())) });

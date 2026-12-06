@@ -6,7 +6,7 @@
  *   { t:'l', ref, p, lang }                                           → khách từ NGOÀI vào trang tĩnh (js/site-ui.js SRC_JS, ≤ 1 lần/nguồn/30 phút/máy): chỉ đếm, ext_events 'land:<nguồn>:<nước>:<loại trang>:<ngôn ngữ trang>'. Tắt: biến Pages HIT_LAND=0
  *   { t:'vo', c:{f,k,s,s_off,s_wait,s_load,s_fail,s_lang,s_pref,s_part,s_off_{user,probe,ios,mem,cores,remote,state}}, p:'web'|'app'|'ext' } → nguồn giọng THỰC phát (web/js/audio.js flushVo): f file Kokoro dựng sẵn ·
  *     k Kokoro trên máy · s giọng máy (+ lý do) → ext_events 'vo:<k>' + 'vo:<f|k|s>:<p>' (chỉ số đếm; tỷ lệ giọng máy = s/(f+k+s), docs/specs/kokoro-on-device.md §Số đo)
- *   { t:'mw', ev, eid, c:'y'|'d', fbp?, fbc?, url }                                    → Conversions API cho Meta Pixel web (_meta_web.js; cờ meta_pixel, mặc định trống)
+ *   { t:'mw', ev, eid, c:'y', fbp?, fbc?, url }                                    → Conversions API cho Meta Pixel web (_meta_web.js; cờ meta_pixel, mặc định trống)
  *   { t:'ma', ev:'install'|'activate', iid, ref, c:'y'|'u' }                → đo cài/kích hoạt quảng cáo Meta (_meta_capi.js; cờ ads_meta_capi, mặc định TẮT)
  *   { t:'e', msg, src, line, path, ver }                              → gộp lỗi giống nhau thành 1 dòng + đếm
  *   { t:'x', vid, day, ev:{lookup,save,popup,newtab}, prev:{day, ev}, ver, lang } → add-on Chrome: 1 lượt/ngày/máy → ext_daily (lấy MAX, gửi lại không cộng trùng)
@@ -212,7 +212,7 @@ export async function adsGuard(db, now = Date.now()) {
   return g;
 }
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost({ request, env, waitUntil }) {
   if (!env.DB) return ok();
   if ((await gate(request, env, 'hit', { who: null })).res) return ok(); // 1 IP gửi dồn dập → bỏ qua im lặng (thống kê không bao giờ làm hỏng app)
   let b; try { b = await readJSON(request, 65536); } catch (e) { return ok(); } // beacon thật chỉ vài KB; vượt trần/Content-Length giả → bỏ qua im lặng
@@ -303,7 +303,8 @@ export async function onRequestPost({ request, env }) {
       await handleMa(b, { env, db: env.DB, country: request.cf && request.cf.country, now, day: dayOf(now), limited: async () => !!(await limit('hma:' + await sha('ip|' + (request.headers.get('CF-Connecting-IP') || '?')), 20, 3600)) });
     } else if (b.t === 'mw' && !devOrigin(request)) {
       // 📣 Conversions API web (functions/api/_meta_web.js, docs/META-WEB.md): cờ config meta_pixel (mã Pixel) mặc định trống → không gửi gì
-      await handleMw(b, { env, db: env.DB, now, country: request.cf && request.cf.country, hdr: { ip: request.headers.get('CF-Connecting-IP') || '', ua: request.headers.get('User-Agent') || '' }, limited: async () => !!(await limit('hmw:' + await sha('ip|' + (request.headers.get('CF-Connecting-IP') || '?')), 40, 3600)) });
+      const mw = handleMw(b, { env, db: env.DB, now, hdr: { ip: request.headers.get('CF-Connecting-IP') || '', ua: request.headers.get('User-Agent') || '' }, limited: async () => !!(await limit('hmw:' + await sha('ip|' + (request.headers.get('CF-Connecting-IP') || '?')), 40, 3600)) });
+      if (waitUntil) waitUntil(mw); else await mw; // không giữ phản hồi beacon chờ Graph API
     } else if (b.t === 'e' && b.msg && !devOrigin(request)) {
       const msg = cut(b.msg, 300), src = cut(b.src, 200) + (b.line ? ':' + (+b.line || 0) : '');
       await env.DB.prepare('INSERT INTO errors (h, msg, src, path, ver, n, first, last) VALUES (?1, ?2, ?3, ?4, ?5, 1, ?6, ?6) ON CONFLICT (h) DO UPDATE SET n = n + 1, last = ?6, path = ?4, ver = ?5')
