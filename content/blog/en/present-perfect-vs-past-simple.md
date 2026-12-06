@@ -29,9 +29,9 @@ The difference between **present perfect vs past simple** comes down to one ques
 
 ## Open time frames and closed time frames
 
-Picture two windows. The first is closed and sits entirely in the past: *yesterday*, *last summer*, *in 2015*, *when I was a child*. Anything you place in that window takes the **past simple**.
+Picture two windows. The first is closed and sits entirely in the past: *yesterday*, *last summer*, *in 2015*, *when I was a child*. Anything you place in that window takes the **past simple**. When one past event happened before another, neither tense is enough, so read our [guide to the past perfect tense](/en/blog/past-perfect-tense/) for timelines and examples.
 
-The second window is still open; its right-hand edge is the present moment: *today* (while it is still today), *this year*, *ever*, *so far*, *since I moved here*. Events placed in that window take the **present perfect**.
+The second window is still open; its right-hand edge is the present moment: *today* (while it is still today), *this year*, *ever*, *so far*, *since I moved here*. Events placed in that window take the **present perfect**. Past habits and states that no longer hold are a separate topic, covered in [used to, would and be used to](/en/blog/used-to-would-be-used-to/) with clear contrasts.
 
 {{diagram: d1 | The closed window ends before now; the open window reaches the present moment}}
 
