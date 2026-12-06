@@ -5,13 +5,13 @@
 import fs from 'node:fs';
 import { readJSON, TL_RULES } from './lib.mjs';
 
-const D = 'content/target/ja/', inv = new Map(readJSON(D + 'grammar-inventory.json').points.map(p => [p.id, p]));
+const TLX = process.argv.indexOf('--tl'), TL = TLX > 0 ? process.argv[TLX + 1] : 'ja', D = `content/target/${TL}/`, inv = new Map(readJSON(D + 'grammar-inventory.json').points.map(p => [p.id, p]));
 const hash = s => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 const rd = (f, d) => fs.existsSync(f) ? readJSON(f) : d;
-const dr = rd(D + 'drills.json', { _doc: 'Câu điền từ A1–B1 (tiếng Nhật) – gắn id điểm ngữ pháp; dựng gói bởi scripts/target/drill-pack.mjs', cloze: {} });
+const dr = rd(D + 'drills.json', { _doc: `Câu điền từ A1–B2 (${TL}) – gắn id điểm ngữ pháp; dựng gói bởi scripts/target/drill-pack.mjs`, cloze: {} });
 fs.mkdirSync(D + 'gx', { recursive: true });
-const gx = rd(D + 'gx/en.json', {}), cd = rd(D + 'cando.json', { en: {} }), errs = [], lint = TL_RULES.ja.lint;
-for (const f of process.argv.slice(2)) {
+const gx = rd(D + 'gx/en.json', {}), cd = rd(D + 'cando.json', { en: {} }), errs = [], lint = TL_RULES[TL].lint;
+for (const f of process.argv.slice(2).filter((a, i, v) => a !== '--tl' && v[i - 1] !== '--tl')) {
   let cur = null;
   for (const raw of fs.readFileSync(f, 'utf8').split('\n')) {
     const ln = raw.trim(); if (!ln) continue;
@@ -25,7 +25,7 @@ for (const f of process.argv.slice(2)) {
     const o = [a, ...wr]; if (new Set(o).size !== o.length || o.length < 3 || o.length > 4) errs.push(`${w}: phương án ${o.join('|')}`);
     const full = s.replace('___', a);
     if (lint.some(re => re.test(full))) errs.push(`${w}: lint: ${full}`);
-    if (!/[。？」]$/.test(full)) errs.push(`${w}: không kết thúc 。/？: ${full}`);
+    if (!(TL === 'de' ? /[.?!]$/ : /[。？」]$/).test(full)) errs.push(`${w}: không kết thúc đúng dấu câu: ${full}`);
     const k = hash(cur + s) % o.length, oo = [...wr]; oo.splice(k, 0, a);
     dr.cloze[cur].push({ s, a, o: oo, en });
   }

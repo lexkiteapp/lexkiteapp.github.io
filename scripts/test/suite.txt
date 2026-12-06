@@ -617,3 +617,4 @@ node scripts/content-qa/level-fit.mjs
 node scripts/test/level-fit.mjs
 node scripts/test/cefrj-grammar.mjs
 node scripts/test/sync-algebra.mjs
+node scripts/test/srs-property.mjs
