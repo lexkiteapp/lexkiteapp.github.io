@@ -82,3 +82,7 @@ Nguồn: T [top1](top1-master-plan.md) · AD [addon](addon-ux-plan.md) · RC [ro
 | Q5, Q7 | dữ liệu từ; thêm câu | Q1 | TQ |
 
 Song song an toàn ngay: R8 · U3 · BE1 · D11a · ST0 · S6 · M8 · Q2 (sau hai PR cloze).
+
+## Đã cân nhắc, không làm
+
+- **pixelfx** (patch-gg, MIT, 06/12): không dùng cho D2/D3/D10/thưởng. Lý do: pixel art RPG lệch Lexkite Kit (một design system); chữ trong hiệu ứng là font bitmap Latin, không đủ 15 ngôn ngữ; lõi ~127 KB thô, vẽ CPU trên luồng chính, không có sẵn `prefers-reduced-motion`. Mở lại chỉ khi D4 chọn mini-game phong cách pixel: vendor ≤ 6 hiệu ứng không chữ, gói lười riêng, ghi công Hugo Duprez + Hollow Crown.
