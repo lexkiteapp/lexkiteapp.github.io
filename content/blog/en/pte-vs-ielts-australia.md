@@ -44,7 +44,7 @@ quiz: [
 ]
 publishAt: 2027-05-20T19:00:00+05:30
 ---
-Australia accepts both Pearson Test of English (PTE) Academic and IELTS for many visa applications, so **PTE vs IELTS for Australia** is a choice between two formats, not between a good test and a bad one. The better choice is the one in which your weakest skill scores highest. This guide explains how the Department of Home Affairs describes English levels, what changed on 7 August 2025, how the two tests differ in format and scoring, and how to decide with your own evidence.
+Australia accepts both Pearson Test of English (PTE) Academic and IELTS for many visa applications, so **PTE vs IELTS for Australia** is a choice between two formats, not between a good test and a bad one. The better choice is the one in which your weakest skill scores highest. This guide explains how the Department of Home Affairs describes English levels, what changed on 7 August 2025, how the two tests differ in format and scoring, and how to decide with your own evidence. For an overview of the whole test, see our [PTE Academic exam format guide](/en/blog/pte-academic-exam-format/).
 
 This is language-test guidance and not migration advice. We read Pearson's article on the Home Affairs requirements (dated 7 August 2025) on 15 November 2026, and our companion guide to [IELTS for immigration](/en/blog/ielts-for-immigration-guide/) reports what the department's pages said about IELTS. The Department's site blocked our automated check, so confirm every number on the live pages for your own subclass before you book.
 

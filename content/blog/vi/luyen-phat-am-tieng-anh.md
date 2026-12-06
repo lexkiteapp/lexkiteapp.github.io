@@ -14,7 +14,7 @@ factChecked: 2026-10-15
 author: Lexkite
 status: ready
 ---
-Thử đọc to câu này: *"I liked the three big books."* Nếu bạn là người Việt và chưa luyện phát âm bài bản, rất có thể câu đó nghe như "ai lai đờ tri bít búc". Âm cuối /kt/ của *liked* biến mất, /ð/ thành "đờ", /θr/ thành "tr", /g/ cuối của *big* nghe như /t/, và /s/ của *books* bị nuốt. Người nghe vẫn đoán được ý, nhưng phải cố gắng – và trong một cuộc hội thoại dài, sự cố gắng đó cộng dồn lại.
+Thử đọc to câu này: *"I liked the three big books."* Nếu bạn là người Việt và chưa luyện phát âm bài bản, rất có thể câu đó nghe như "ai lai đờ tri bít búc". Âm cuối /kt/ của *liked* biến mất, /ð/ thành "đờ", /θr/ thành "tr", /g/ cuối của *big* nghe như /t/, và /s/ của *books* bị nuốt. Người nghe vẫn đoán được ý, nhưng phải cố gắng – và trong một cuộc hội thoại dài, sự cố gắng đó cộng dồn lại. Làm lễ tân thì có bài riêng về [tiếng Anh lễ tân khách sạn](/vi/blog/tieng-anh-le-tan-khach-san/).
 
 **Luyện phát âm tiếng Anh** không phải để nói giọng "chuẩn Anh" hay "chuẩn Mỹ". Mục tiêu thực tế là **dễ hiểu**: người nghe không phải đoán. Tin vui là người Việt thường mắc cùng một nhóm lỗi, xuất phát từ khác biệt giữa hai ngôn ngữ. Biết rõ lỗi nằm ở đâu thì sửa nhanh hơn nhiều so với luyện tràn lan.
 
