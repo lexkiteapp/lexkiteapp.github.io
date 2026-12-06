@@ -382,6 +382,7 @@ node scripts/test/pt-practice.mjs
 node scripts/test/tl-feedback.mjs
 node scripts/test/lesson-a11y.mjs
 node scripts/test/skill-acc.mjs
+node scripts/test/tl-hubs.mjs
 node scripts/test/grammar-inventory.mjs
 node scripts/grammar/build-lazy-idx.mjs
 node scripts/test/grammar-lazy.mjs
