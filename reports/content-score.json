@@ -588,7 +588,7 @@
     },
     {
      "k": "câu điền từ (3/điểm)",
-     "have": 942,
+     "have": 1565,
      "std": 495,
      "w": 15,
      "future": true
@@ -711,7 +711,7 @@
     },
     {
      "k": "mục Can-do (15 ngôn ngữ)",
-     "have": 187,
+     "have": 302,
      "std": 150,
      "w": 10,
      "future": true
@@ -1031,8 +1031,8 @@
   },
   "parity:es": {
    "name": "Ngang EN es",
-   "score": 41.9,
-   "coverage": 41.9,
+   "score": 46.4,
+   "coverage": 46.4,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -1052,7 +1052,7 @@
     },
     {
      "k": "bài tập ngữ pháp (10/điểm)",
-     "have": 942,
+     "have": 1565,
      "std": 2300,
      "w": 15,
      "future": false
@@ -1175,8 +1175,8 @@
   },
   "parity:ja": {
    "name": "Ngang EN ja",
-   "score": 49.7,
-   "coverage": 49.7,
+   "score": 50.7,
+   "coverage": 50.7,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -1238,7 +1238,7 @@
     },
     {
      "k": "mục Can-do A1–C2",
-     "have": 187,
+     "have": 302,
      "std": 230,
      "w": 5,
      "future": false
@@ -1399,7 +1399,7 @@
   },
   "parity": {
    "name": "Đích ngang tiếng Anh",
-   "score": 43,
+   "score": 44.1,
    "coverage": 0,
    "pass": 100,
    "errors": 0,
