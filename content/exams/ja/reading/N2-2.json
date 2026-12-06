@@ -1,0 +1,1691 @@
+{
+ "v": 1,
+ "exam": "JLPT",
+ "lv": "N2",
+ "batch": 2,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ja-N2-2-n2-dokusho-2",
+   "ja-N2-2-n2-dansui-3",
+   "ja-N2-2-n2-igirisu-1",
+   "ja-N2-2-n2-kyushoku-2"
+  ],
+  "by": "Claude (AI tự soát: đúng một đáp án, evidence, why khớp nhãn; chưa có người soát)",
+  "date": "2026-12-06"
+ },
+ "passages": [
+  {
+   "pid": "n2-dokusho",
+   "type": "long",
+   "text": "将来書物がいっさい不用になる時代が来るであろうか。英国の空想小説家は何百年間眠り続けた後に目をさました男の体験を描いているうちにその時代のライブラリーの事を述べている。すなわち、書物の代わりに活動のフィルムの巻物のようなものができていて文字を読まなくても万事がことごとくわかることになっている。しかしこれは少し書物というものの本質を誤解した見当ちがいの空想であると思われる。\nそれにしても映画フィルムがだんだんに書物の領分を侵略して来る事はたしかである。おそらく近い将来においていろいろのフィルムが書店の商品の一部となって出現するときが来るのではないか。もしも安直なトーキーの器械やフィルムが書店に出るようになれば教育器械としてのプロフェッサーなどはだいぶ暇になることであろう。\n今からでも大書店で十六ミリフィルムを売り出してもよくはないか。そうして小さな試写室を設けて客足をひくのも一案ではないかと思われるのである。近ごろ写真ばかりの本のはやるのはもうこの方向への第一歩とも見られる。\n読みたい本、読まなければならない本があまり多い。みんな読むには一生がいくつあっても足りない。また、もしかみんな読んだら頭はからっぽになるであろう。頭をからっぽにする最良法は読書だからである。それで日下部氏のいわゆる少なく読む、その少数の書物にどうしたらめぐり会えるか。これも親のかたきのようなもので、私の尋ねる敵と他の人の敵とは別人であるように私の書物は私が尋ねるよりほかに道はない。\nある天才生物学者があった。山を歩いていてすべってころんで尻もちをついた拍子に、一握りの草をつかんだと思ったら、その草はいまだかつて知られざる新種であった。そういう事がたびたびあったというのである。読書の上手な人にもどうもこれに類した不思議なことがありそうに思われる。のんきに書店の棚を見てあるくうちに時々気まぐれに手を延ばして引っぱりだす書物が偶然にもその人にとって最も必要な本であるというようなことになるのではないか。そういうぐあいに行けるものならさぞ都合がいいであろう。",
+   "src": {
+    "kind": "aozora",
+    "work": "読書の今昔",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2464.html",
+    "license": "public-domain",
+    "date": "2026-12-06",
+    "edit": "trích nguyên văn 5 đoạn liền (từ \"将来書物が\" đến \"さぞ都合がいいであろう\"), xuống dòng theo đoạn gốc"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-dokusho-1",
+     "section": "read",
+     "type": "long",
+     "q": "英国の空想小説に描かれた、書物の代わりにフィルムを使う未来について、筆者はどう考えているか。",
+     "options": [
+      "近い将来に必ず実現すると考えている",
+      "書物の本質を誤解した空想だと考えている",
+      "教育にはいちばんよい方法だと考えている",
+      "書物よりも便利な、すばらしい未来だと考えている"
+     ],
+     "answer": 1,
+     "evidence": "しかしこれは少し書物というものの本質を誤解した見当ちがいの空想であると思われる",
+     "why": {
+      "en": "(2) “本質を誤解した見当ちがいの空想” – the author calls this future, where films replace books, a fantasy that misunderstands what books really are.",
+      "vi": "(2) “本質を誤解した見当ちがいの空想” – tác giả cho rằng tương lai phim thay sách là một mộng tưởng hiểu sai bản chất của sách.",
+      "es": "(2) “本質を誤解した見当ちがいの空想” – el autor llama a ese futuro, con películas en lugar de libros, una fantasía que malinterpreta la esencia del libro.",
+      "pt": "(2) “本質を誤解した見当ちがいの空想” – o autor chama esse futuro, com filmes no lugar de livros, de fantasia que entende mal a essência do livro.",
+      "fr": "(2) “本質を誤解した見当ちがいの空想” – l’auteur juge ce futur où le film remplace le livre comme une rêverie qui méconnaît la nature du livre.",
+      "de": "(2) “本質を誤解した見当ちがいの空想” – der Autor hält diese Zukunft, in der Filme Bücher ersetzen, für eine Fantasie, die das Wesen des Buches verkennt.",
+      "id": "(2) “本質を誤解した見当ちがいの空想” – penulis menyebut masa depan ketika film menggantikan buku itu khayalan yang salah memahami hakikat buku.",
+      "th": "(2) “本質を誤解した見当ちがいの空想” – ผู้เขียนมองว่าอนาคตที่ฟิล์มมาแทนหนังสือเป็นจินตนาการที่เข้าใจธรรมชาติของหนังสือผิดไป",
+      "zh": "(2) “本質を誤解した見当ちがいの空想” – 作者认为用胶片代替书的未来，是误解了书本质的空想。",
+      "ja": "(2) “本質を誤解した見当ちがいの空想”とあり、筆者は書物の本質を誤解した空想だと考えています。",
+      "ko": "(2) “本質を誤解した見当ちがいの空想” – 필름이 책을 대신하는 미래는 책의 본질을 오해한 공상이라고 필자는 봐요.",
+      "hi": "(2) “本質を誤解した見当ちがいの空想” – लेखक के अनुसार किताबों की जगह फ़िल्म वाला भविष्य किताब के स्वभाव को ग़लत समझने वाली कल्पना है।",
+      "ar": "(2) “本質を誤解した見当ちがいの空想” – يرى الكاتب أن مستقبلًا تحل فيه الأفلام محل الكتب خيالٌ يسيء فهم جوهر الكتاب.",
+      "ru": "(2) “本質を誤解した見当ちがいの空想” – автор считает будущее, где фильмы заменят книги, фантазией, неверно понимающей суть книги.",
+      "tr": "(2) “本質を誤解した見当ちがいの空想” – yazara göre filmlerin kitapların yerini aldığı gelecek, kitabın özünü yanlış anlayan bir hayaldir."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-dokusho-2",
+     "section": "read",
+     "type": "long",
+     "q": "筆者が書店に対して提案していることは何か。",
+     "options": [
+      "写真ばかりの本をやめ、文字の本だけを売ること",
+      "先生の代わりになる教育器械を作ること",
+      "本を少なくして、棚を広くすること",
+      "フィルムを売り、小さな試写室を設けること"
+     ],
+     "answer": 3,
+     "evidence": "今からでも大書店で十六ミリフィルムを売り出してもよくはないか",
+     "why": {
+      "en": "(4) “十六ミリフィルムを売り出してもよくはないか” – he suggests big bookshops sell films now and set up small screening rooms to draw customers.",
+      "vi": "(4) “十六ミリフィルムを売り出してもよくはないか” – ông gợi ý hiệu sách lớn bán phim ngay từ bây giờ và làm phòng chiếu nhỏ để hút khách.",
+      "es": "(4) “十六ミリフィルムを売り出してもよくはないか” – propone que las grandes librerías vendan películas ya y monten pequeñas salas de proyección.",
+      "pt": "(4) “十六ミリフィルムを売り出してもよくはないか” – sugere que as grandes livrarias vendam filmes já e montem pequenas salas de projeção.",
+      "fr": "(4) “十六ミリフィルムを売り出してもよくはないか” – il propose que les grandes librairies vendent dès maintenant des films et ouvrent une petite salle de projection.",
+      "de": "(4) “十六ミリフィルムを売り出してもよくはないか” – er schlägt vor, dass große Buchläden schon jetzt Filme verkaufen und kleine Vorführräume einrichten.",
+      "id": "(4) “十六ミリフィルムを売り出してもよくはないか” – ia mengusulkan toko buku besar menjual film sekarang juga dan membuat ruang putar kecil.",
+      "th": "(4) “十六ミリフィルムを売り出してもよくはないか” – เขาเสนอให้ร้านหนังสือใหญ่ขายฟิล์มตั้งแต่ตอนนี้และทำห้องฉายเล็ก ๆ เพื่อดึงลูกค้า",
+      "zh": "(4) “十六ミリフィルムを売り出してもよくはないか” – 他建议大书店现在就卖胶片，并设小放映室招揽顾客。",
+      "ja": "(4) “十六ミリフィルムを売り出してもよくはないか”とあり、フィルムを売り、小さな試写室を設けることを提案しています。",
+      "ko": "(4) “十六ミリフィルムを売り出してもよくはないか” – 큰 서점에서 지금부터 필름을 팔고 작은 시사실을 만들자고 제안해요.",
+      "hi": "(4) “十六ミリフィルムを売り出してもよくはないか” – वह सुझाव देता है कि बड़ी किताब दुकानें अभी से फ़िल्म बेचें और छोटा प्रदर्शन-कक्ष बनाएँ।",
+      "ar": "(4) “十六ミリフィルムを売り出してもよくはないか” – يقترح أن تبيع المكتبات الكبيرة الأفلام من الآن وتُنشئ غرف عرض صغيرة.",
+      "ru": "(4) “十六ミリフィルムを売り出してもよくはないか” – он предлагает крупным книжным уже сейчас продавать плёнки и устроить маленькие просмотровые залы.",
+      "tr": "(4) “十六ミリフィルムを売り出してもよくはないか” – büyük kitapçıların şimdiden film satmasını ve küçük gösterim odaları açmasını önerir."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-dokusho-3",
+     "section": "read",
+     "type": "long",
+     "q": "「頭をからっぽにする最良法は読書だからである」とあるが、筆者はどういうことを言っているか。",
+     "options": [
+      "あまり多くの本を読むと、かえって頭がからっぽになる",
+      "読書は、つかれた頭をゆっくり休めるのにいちばんよい方法だ",
+      "本を読まない人は、頭がからっぽである",
+      "一生のうちに、すべての本を読むべきである"
+     ],
+     "answer": 0,
+     "evidence": "また、もしかみんな読んだら頭はからっぽになるであろう",
+     "why": {
+      "en": "(1) “みんな読んだら頭はからっぽになる” – reading every book would leave your head empty – reading too much backfires.",
+      "vi": "(1) “みんな読んだら頭はからっぽになる” – đọc hết mọi sách thì đầu óc sẽ trống rỗng – đọc quá nhiều lại phản tác dụng.",
+      "es": "(1) “みんな読んだら頭はからっぽになる” – leerlo todo dejaría la cabeza vacía: leer demasiado resulta contraproducente.",
+      "pt": "(1) “みんな読んだら頭はからっぽになる” – ler tudo deixaria a cabeça vazia: ler demais tem o efeito contrário.",
+      "fr": "(1) “みんな読んだら頭はからっぽになる” – tout lire viderait la tête : trop lire produit l’effet inverse.",
+      "de": "(1) “みんな読んだら頭はからっぽになる” – wer alles liest, hat einen leeren Kopf – zu viel Lesen bewirkt das Gegenteil.",
+      "id": "(1) “みんな読んだら頭はからっぽになる” – membaca semua buku justru membuat kepala kosong – terlalu banyak membaca malah merugikan.",
+      "th": "(1) “みんな読んだら頭はからっぽになる” – ถ้าอ่านทุกเล่มหัวจะว่างเปล่า อ่านมากเกินไปกลับได้ผลตรงข้าม",
+      "zh": "(1) “みんな読んだら頭はからっぽになる” – 书全读了脑子反而会空空的——读得太多适得其反。",
+      "ja": "(1) “みんな読んだら頭はからっぽになる”とあり、本を読みすぎるとかえって頭がからっぽになると言っています。",
+      "ko": "(1) “みんな読んだら頭はからっぽになる” – 책을 다 읽으면 오히려 머리가 텅 빈다는 뜻으로, 너무 많이 읽으면 역효과예요.",
+      "hi": "(1) “みんな読んだら頭はからっぽになる” – सब किताबें पढ़ने से दिमाग़ ख़ाली हो जाएगा – ज़्यादा पढ़ना उल्टा असर करता है।",
+      "ar": "(1) “みんな読んだら頭はからっぽになる” – قراءة كل الكتب تُفرغ الرأس؛ فالإفراط في القراءة يأتي بنتيجة عكسية.",
+      "ru": "(1) “みんな読んだら頭はからっぽになる” – прочитав всё, получишь пустую голову – избыток чтения даёт обратный эффект.",
+      "tr": "(1) “みんな読んだら頭はからっぽになる” – her kitabı okumak kafayı boşaltır; fazla okumak ters etki yapar."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-dokusho-4",
+     "section": "read",
+     "type": "long",
+     "q": "天才生物学者の話は、何を言うために書かれているか。",
+     "options": [
+      "山を歩くときには、足もとに注意しなければならない",
+      "新しい草を見つけるには、長い研究が必要である",
+      "偶然手に取った本が、その人に最も必要な本であることがある",
+      "読む本は、自分ではなく書店の人に選んでもらうのがいちばんよい"
+     ],
+     "answer": 2,
+     "evidence": "偶然にもその人にとって最も必要な本であるというようなことになるのではないか",
+     "why": {
+      "en": "(3) “偶然にもその人にとって最も必要な本” – like the biologist grabbing a new species by chance, a good reader may pick up by chance the very book they need.",
+      "vi": "(3) “偶然にもその人にとって最も必要な本” – như nhà sinh vật học tình cờ nắm được loài mới, người giỏi đọc có thể tình cờ rút ra đúng cuốn mình cần nhất.",
+      "es": "(3) “偶然にもその人にとって最も必要な本” – como el biólogo que agarra por azar una especie nueva, un buen lector puede tomar por azar el libro que más necesita.",
+      "pt": "(3) “偶然にもその人にとって最も必要な本” – como o biólogo que agarra por acaso uma espécie nova, o bom leitor pode pegar por acaso o livro de que mais precisa.",
+      "fr": "(3) “偶然にもその人にとって最も必要な本” – comme le biologiste qui saisit par hasard une espèce nouvelle, le bon lecteur tombe par hasard sur le livre qu’il lui faut.",
+      "de": "(3) “偶然にもその人にとって最も必要な本” – wie der Biologe zufällig eine neue Art greift, zieht ein guter Leser zufällig genau das Buch, das er braucht.",
+      "id": "(3) “偶然にもその人にとって最も必要な本” – seperti ahli biologi yang kebetulan meraih spesies baru, pembaca yang pandai bisa kebetulan mengambil buku yang paling ia perlukan.",
+      "th": "(3) “偶然にもその人にとって最も必要な本” – เหมือนนักชีววิทยาที่บังเอิญคว้าพืชชนิดใหม่ คนอ่านเก่งก็อาจบังเอิญหยิบเล่มที่จำเป็นที่สุดได้",
+      "zh": "(3) “偶然にもその人にとって最も必要な本” – 就像生物学家偶然抓到新种，会读书的人也可能偶然抽出自己最需要的书。",
+      "ja": "(3) “偶然にもその人にとって最も必要な本”とあり、偶然手に取った本が最も必要な本であることがあると言うための話です。",
+      "ko": "(3) “偶然にもその人にとって最も必要な本” – 생물학자가 우연히 신종을 잡듯, 책을 잘 읽는 사람은 우연히 꼭 필요한 책을 뽑기도 해요.",
+      "hi": "(3) “偶然にもその人にとって最も必要な本” – जैसे जीवविज्ञानी संयोग से नई प्रजाति पकड़ लेता है, अच्छा पाठक संयोग से सबसे ज़रूरी किताब उठा लेता है।",
+      "ar": "(3) “偶然にもその人にとって最も必要な本” – كما يقبض عالم الأحياء مصادفةً على نوع جديد، قد يسحب القارئ الماهر مصادفةً الكتاب الذي يحتاجه.",
+      "ru": "(3) “偶然にもその人にとって最も必要な本” – как биолог случайно хватает новый вид, хороший читатель случайно берёт именно нужную книгу.",
+      "tr": "(3) “偶然にもその人にとって最も必要な本” – biyoloğun tesadüfen yeni bir tür yakalaması gibi, iyi okur da tesadüfen en çok ihtiyaç duyduğu kitabı çeker."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-konzatsu",
+   "type": "long",
+   "text": "電車の最も混雑する時間は線路と方向によってだいたい一定しているようである。このような特別な時間だと、いくら待ってもなかなかすいた電車はなさそうに思われるが、そういう時刻でも、気長く待っているうちには、まれに一台ぐらいはかなりに楽なのが回って来るのである。これは不思議なようであるが、実は不思議でもなんでもない、当然な理由があっての事である。この理由に気のついたのは、しかしほんの近ごろで、それまでは単に一つの実験的事実として認識し、利用していただけであった。\nなんと言ってもあまり混雑のはげしい時刻には、来る電車も来る電車も、普通の意味の満員は通り越した特別の超越的満員であるが、それでも停留所に立って、ものの十分か十五分も観察していると、相次いで来る車の満員の程度におのずからな一定の律動のある事に気がつく。六七台も待つ間には、必ず満員の各種の変化の相の循環するのを認める事ができる。\nそういう時刻に、試みにある一つの停留所に立って見ると、いつでもほとんどきまったように、次のような週期的の現象が認められる。\nまず停留所に来て見るとそこには十人ないし二十人の群れが集まっている。そうして大多数の人はいずれも熱心に電車の来る方向を気にして落ち着かない表情を露出している。その間に群れの人数はだんだんに増す一方である。五分か七分かするとようやく電車が来る。するとおおぜいの人々は、降りる人を待つだけの時間さえ惜しむように先を争って乗り込む。あたかも、もうそれかぎりで、あとから来る電車は永久にないかのように争って乗り込むのである。しかしこういう場合にはほとんどきまったように、第二第三の電車が、時間にしてわずかに数十秒長くて二分以内の間隔をおいて、すぐあとから続いて来る。第一のでは、入り口の踏み台までも人がぶら下がっているのに、それがまだ発車するかしないくらいの時同じ所に来る第二のものでは、もうつり皮にすがっている人はほんの一人か二人くらいであったり、どうかすると座席に空間ができたりする。第三のになると降りる人の降りたあとはまるでがら明きの空車になる事も決して珍しくない。\nこういうすいた車が数台つづくと、それからまた五分あるいは十分ぐらいの間はしばらく車がと絶える。その間に停留所に立つ人の数はほぼ一定の統計的増加率をもって増して行く。それが二十人三十人と集まったころにやって来る最初の車は、必ずすでに初めからある程度の満員である。それがそこで下車する数人を降ろして、しかして二十人三十人を新たに収容しなければならない事になる。",
+   "notes": [
+    {
+     "w": "群れ",
+     "r": "むれ"
+    },
+    {
+     "w": "秒",
+     "r": "びょう"
+    },
+    {
+     "w": "惜しむ",
+     "r": "おしむ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "電車の混雑について",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2449.html",
+    "license": "public-domain",
+    "date": "2026-12-06",
+    "edit": "trích đoạn 3–8 (từ \"電車の最も混雑する\" đến \"新たに収容しなければならない事になる\"), bỏ 1 câu (\"このような律動の最も鮮明に…\"), xuống dòng theo đoạn gốc"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-konzatsu-1",
+     "section": "read",
+     "type": "long",
+     "q": "筆者によると、混雑する時間でもすいた電車に乗るにはどうすればよいか。",
+     "options": [
+      "混雑しない線路を選ぶ",
+      "最初に来た電車に急いで乗る",
+      "停留所で気長く待つ",
+      "電車をやめて歩いて行く"
+     ],
+     "answer": 2,
+     "evidence": "気長く待っているうちには、まれに一台ぐらいはかなりに楽なのが回って来るのである",
+     "why": {
+      "en": "(3) “気長く待っているうちには” – if you wait patiently, a fairly empty car comes along now and then even at rush hour.",
+      "vi": "(3) “気長く待っているうちには” – nếu kiên nhẫn chờ, ngay giờ cao điểm thỉnh thoảng cũng có một chuyến khá vắng.",
+      "es": "(3) “気長く待っているうちには” – si esperas con paciencia, incluso en hora punta pasa de vez en cuando un tranvía bastante vacío.",
+      "pt": "(3) “気長く待っているうちには” – se esperar com paciência, mesmo no pico passa de vez em quando um bonde bem vazio.",
+      "fr": "(3) “気長く待っているうちには” – en attendant patiemment, même à l’heure de pointe, passe parfois une voiture assez vide.",
+      "de": "(3) “気長く待っているうちには” – wer geduldig wartet, bekommt auch zur Stoßzeit ab und zu einen recht leeren Wagen.",
+      "id": "(3) “気長く待っているうちには” – kalau sabar menunggu, bahkan di jam sibuk sesekali datang trem yang cukup lengang.",
+      "th": "(3) “気長く待っているうちには” – ถ้ารออย่างใจเย็น แม้ชั่วโมงเร่งด่วนก็มีรถค่อนข้างว่างมาบ้าง",
+      "zh": "(3) “気長く待っているうちには” – 只要耐心等，即使在高峰时段也偶尔会来一辆比较空的车。",
+      "ja": "(3) “気長く待っているうちには”とあり、気長く待てば混雑する時間でも楽な電車が来ます。",
+      "ko": "(3) “気長く待っているうちには” – 느긋하게 기다리면 혼잡한 시간에도 가끔 꽤 한산한 전차가 와요.",
+      "hi": "(3) “気長く待っているうちには” – धैर्य से इंतज़ार करें तो भीड़ के समय भी कभी-कभी काफ़ी ख़ाली गाड़ी आती है।",
+      "ar": "(3) “気長く待っているうちには” – إذا انتظرت بصبر تأتي أحيانًا عربة شبه فارغة حتى في وقت الزحام.",
+      "ru": "(3) “気長く待っているうちには” – если терпеливо ждать, даже в час пик изредка приходит довольно свободный вагон.",
+      "tr": "(3) “気長く待っているうちには” – sabırla beklerseniz yoğun saatte bile ara sıra oldukça boş bir araç gelir."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-konzatsu-2",
+     "section": "read",
+     "type": "long",
+     "q": "満員の電車のすぐあとに来る第二、第三の電車はどうだと述べているか。",
+     "options": [
+      "かなりすいていて、座れることもある",
+      "第一の電車よりもさらに混んでいる",
+      "十分以上待たないと来ない",
+      "満員なので停留所に止まらずに通り過ぎる"
+     ],
+     "answer": 0,
+     "evidence": "どうかすると座席に空間ができたりする",
+     "why": {
+      "en": "(1) “座席に空間ができたりする” – the second car has only one or two standing, sometimes free seats, and the third may be almost empty.",
+      "vi": "(1) “座席に空間ができたりする” – chuyến thứ hai chỉ một hai người đứng, có khi còn ghế trống; chuyến thứ ba có thể gần như trống.",
+      "es": "(1) “座席に空間ができたりする” – en el segundo apenas van uno o dos de pie y a veces hay asientos libres; el tercero puede ir casi vacío.",
+      "pt": "(1) “座席に空間ができたりする” – no segundo há só um ou dois de pé e às vezes lugares vagos; o terceiro pode ir quase vazio.",
+      "fr": "(1) “座席に空間ができたりする” – dans la deuxième, un ou deux debout, parfois des places libres ; la troisième peut être presque vide.",
+      "de": "(1) “座席に空間ができたりする” – im zweiten stehen nur ein, zwei Leute, manchmal sind Sitze frei; der dritte ist oft fast leer.",
+      "id": "(1) “座席に空間ができたりする” – trem kedua hanya satu dua orang berdiri, kadang ada kursi kosong; yang ketiga bisa hampir kosong.",
+      "th": "(1) “座席に空間ができたりする” – คันที่สองมีคนยืนแค่หนึ่งสองคน บางทีมีที่นั่งว่าง คันที่สามอาจเกือบว่าง",
+      "zh": "(1) “座席に空間ができたりする” – 第二辆只有一两人站着，有时还有空座；第三辆可能几乎是空车。",
+      "ja": "(1) “座席に空間ができたりする”とあり、第二、第三の電車はすいていて座れることもあります。",
+      "ko": "(1) “座席に空間ができたりする” – 두 번째 전차는 서 있는 사람이 한두 명뿐이고 자리가 비기도 하며, 세 번째는 거의 텅 비기도 해요.",
+      "hi": "(1) “座席に空間ができたりする” – दूसरी गाड़ी में बस एक-दो लोग खड़े होते हैं, कभी सीट ख़ाली होती है; तीसरी लगभग ख़ाली हो सकती है।",
+      "ar": "(1) “座席に空間ができたりする” – في العربة الثانية يقف شخص أو اثنان وقد تخلو مقاعد، والثالثة قد تكون شبه فارغة.",
+      "ru": "(1) “座席に空間ができたりする” – во втором стоят один-два человека, бывают свободные места; третий бывает почти пустым.",
+      "tr": "(1) “座席に空間ができたりする” – ikinci araçta yalnızca bir iki kişi ayaktadır, bazen boş koltuk olur; üçüncüsü neredeyse boş olabilir."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-konzatsu-3",
+     "section": "read",
+     "type": "long",
+     "q": "すいた電車が数台つづいたあと、どうなると述べているか。",
+     "options": [
+      "すぐにまた満員の電車が、何台も何台も続けてやって来る",
+      "待っている人がいなくなり、停留所が空になる",
+      "電車の数が増えて、ずっとすいたままになる",
+      "しばらく電車が来なくなり、その間に待つ人が増えていく"
+     ],
+     "answer": 3,
+     "evidence": "それからまた五分あるいは十分ぐらいの間はしばらく車がと絶える",
+     "why": {
+      "en": "(4) “しばらく車がと絶える” – no car comes for five or ten minutes, and meanwhile the crowd at the stop grows steadily.",
+      "vi": "(4) “しばらく車がと絶える” – khoảng năm đến mười phút không có xe, trong lúc đó người chờ ở trạm tăng dần.",
+      "es": "(4) “しばらく車がと絶える” – no pasa ningún tranvía durante cinco o diez minutos y mientras tanto la gente en la parada aumenta.",
+      "pt": "(4) “しばらく車がと絶える” – nenhum bonde passa por cinco ou dez minutos, e enquanto isso a fila no ponto cresce.",
+      "fr": "(4) “しばらく車がと絶える” – aucune voiture pendant cinq ou dix minutes, et pendant ce temps la foule à l’arrêt grossit.",
+      "de": "(4) “しばらく車がと絶える” – fünf bis zehn Minuten kommt kein Wagen, und inzwischen wächst die Menge an der Haltestelle.",
+      "id": "(4) “しばらく車がと絶える” – selama lima sampai sepuluh menit tak ada trem, dan sementara itu orang di halte terus bertambah.",
+      "th": "(4) “しばらく車がと絶える” – ไม่มีรถมาราวห้าถึงสิบนาที ระหว่างนั้นคนที่ป้ายเพิ่มขึ้นเรื่อย ๆ",
+      "zh": "(4) “しばらく車がと絶える” – 五到十分钟没有车来，这期间站上等车的人不断增加。",
+      "ja": "(4) “しばらく車がと絶える”とあり、しばらく電車がとだえ、その間に停留所の人が増えていきます。",
+      "ko": "(4) “しばらく車がと絶える” – 5~10분쯤 전차가 끊기고, 그동안 정류장에 기다리는 사람이 늘어나요.",
+      "hi": "(4) “しばらく車がと絶える” – पाँच-दस मिनट कोई गाड़ी नहीं आती, और इस बीच स्टॉप पर भीड़ बढ़ती जाती है।",
+      "ar": "(4) “しばらく車がと絶える” – لا تأتي عربة لخمس أو عشر دقائق، وفي أثناء ذلك يزداد المنتظرون في المحطة.",
+      "ru": "(4) “しばらく車がと絶える” – минут пять-десять вагонов нет, а толпа на остановке тем временем растёт.",
+      "tr": "(4) “しばらく車がと絶える” – beş on dakika araç gelmez; bu arada duraktaki kalabalık giderek artar."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-dansui",
+   "type": "long",
+   "text": "このような事のある一方で、私の宅の客間の電燈をつけたり消したりするために壁に取りつけてあるスイッチが破損して、明かりがつかなくなってしまった。それでやむを得ず私は道具箱の中から銅線の切れはしを捜し出して、ともかくも応急の修理を自分でやって、その夜はどうにか間に合わせた。その時に調べてみるとボタンを押した時に電路を閉じるべき銅板のばねの片方の翼が根元から折れてしまっていたのである。\n実はよほど前に、便所に取り付けてある同じ型のスイッチが、やはり同じ局部の破損のために役に立たなくなって、これもその当座自分で間に合わせの修理をしたままで、ついそれなりにしておいたのである。取り付けてからまだ三年にもならないうちに二個までも同じ部分が破損するところを見ると、このスイッチのこしらえ方はあまりよくないと言わなければならない。もう少し作り方なり材料なりを親切に研究したのなら、これほどもろくできるはずはないだろうと思われた。\n水道の断水とスイッチの故障との偶然な合致から、私はいろいろの日本でできる日用品について平生から不満に思っていた事を一度に思い出させられるような心持ちになって来た。\n第一に思い出したのが呼び鈴の事であった。今の住居に移った際に近所の電気屋さんに頼んで、玄関や客間の呼び鈴を取り付けてもらった。ところが、それがどうも故障が多くて鳴らぬ勝ちである。電池が悪いかと思って取り換えてもすぐいけなくなる。よく調べてみると銅線の接合した所はハンダ付けもしないでテープも巻かずにちょっとねじり合わせてあるのだが、それが台所の戸棚の中などにあるからまっ黒くさびてしまっている。それをみがいて継ぎ直したらいくらかよくなったが、またすぐにいけなくなる。ほんとうなら白金か何か酸化しない金属を付けておくべき接触点がニッケルぐらいでできているので、少し火花が出るとすぐに電気を通さなくなるらしい。時々そこをゴリゴリすり合わせるとうまく鳴るが、毎日忘れずにそれをやるのはやっかいである。これはいったいコイルの巻き数や銅線の大きさなどが全くいいかげんにできていて、むやみに強い電流が流れるからと思われる。それだからちょっとやってみる試験には通過しても、長い使用には堪えないように初めからできている。それを二年も三年も使おうというほうが無理だということがわかった。",
+   "notes": [
+    {
+     "w": "電燈",
+     "r": "でんとう"
+    },
+    {
+     "w": "捜し出して",
+     "r": "さがしだして"
+    },
+    {
+     "w": "呼び鈴",
+     "r": "よびりん"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "断水の日",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2445.html",
+    "license": "public-domain",
+    "date": "2026-12-06",
+    "edit": "trích đoạn 9–12 (về công tắc và chuông điện), bỏ 3 câu (\"電燈会社の出張所へ…\", \"銅板を曲げた角の所には…\", \"だんだんに吟味してみると…\"), bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-dansui-1",
+     "section": "read",
+     "type": "long",
+     "q": "客間のスイッチが壊れたとき、筆者はどうしたか。",
+     "options": [
+      "電燈会社に、すぐ新しいものに付け換えてもらった",
+      "銅線を使って、自分で応急の修理をした",
+      "近所の電気屋さんを呼んで、直してもらった",
+      "修理をせずに、何日も明かりなしで過ごした"
+     ],
+     "answer": 1,
+     "evidence": "応急の修理を自分でやって、その夜はどうにか間に合わせた",
+     "why": {
+      "en": "(2) “応急の修理を自分でやって” – he found a scrap of copper wire in his toolbox and did a makeshift repair himself.",
+      "vi": "(2) “応急の修理を自分でやって” – ông tìm mẩu dây đồng trong hộp đồ nghề và tự sửa tạm.",
+      "es": "(2) “応急の修理を自分でやって” – buscó un trozo de cable de cobre en su caja de herramientas e hizo él mismo un arreglo provisional.",
+      "pt": "(2) “応急の修理を自分でやって” – achou um pedaço de fio de cobre na caixa de ferramentas e fez ele mesmo um conserto provisório.",
+      "fr": "(2) “応急の修理を自分でやって” – il a trouvé un bout de fil de cuivre dans sa boîte à outils et a fait lui-même une réparation de fortune.",
+      "de": "(2) “応急の修理を自分でやって” – er suchte ein Stück Kupferdraht aus dem Werkzeugkasten und reparierte notdürftig selbst.",
+      "id": "(2) “応急の修理を自分でやって” – ia mencari potongan kawat tembaga di kotak perkakas dan memperbaikinya sendiri secara darurat.",
+      "th": "(2) “応急の修理を自分でやって” – เขาหาเศษลวดทองแดงในกล่องเครื่องมือแล้วซ่อมชั่วคราวเอง",
+      "zh": "(2) “応急の修理を自分でやって” – 他从工具箱里找出一截铜线，自己做了应急修理。",
+      "ja": "(2) “応急の修理を自分でやって”とあり、銅線を使って自分で応急の修理をしました。",
+      "ko": "(2) “応急の修理を自分でやって” – 공구함에서 구리선 조각을 찾아 직접 응급 수리를 했어요.",
+      "hi": "(2) “応急の修理を自分でやって” – उसने औज़ार-बक्से से तांबे के तार का टुकड़ा निकालकर ख़ुद अस्थायी मरम्मत की।",
+      "ar": "(2) “応急の修理を自分でやって” – أخرج قطعة سلك نحاسي من صندوق العدة وأصلحها بنفسه إصلاحًا مؤقتًا.",
+      "ru": "(2) “応急の修理を自分でやって” – он нашёл в ящике кусок медной проволоки и сам наскоро починил.",
+      "tr": "(2) “応急の修理を自分でやって” – alet kutusundan bir parça bakır tel bulup kendisi geçici bir onarım yaptı."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-dansui-2",
+     "section": "read",
+     "type": "long",
+     "q": "筆者が、このスイッチのこしらえ方はあまりよくないと考えたのはなぜか。",
+     "options": [
+      "値段が高いわりに、明かりが暗かったから",
+      "取り付けてもらうのに、とても長い時間がかかったから",
+      "三年もたたないうちに、二つが同じ部分で壊れたから",
+      "会社専用のものではなく、式がちがっていたから"
+     ],
+     "answer": 2,
+     "evidence": "取り付けてからまだ三年にもならないうちに二個までも同じ部分が破損する",
+     "why": {
+      "en": "(3) “三年にもならないうちに二個までも同じ部分が破損” – two switches broke in the same part within less than three years of being installed.",
+      "vi": "(3) “三年にもならないうちに二個までも同じ部分が破損” – chưa đầy ba năm sau khi lắp, đã có hai cái hỏng ở cùng một chỗ.",
+      "es": "(3) “三年にもならないうちに二個までも同じ部分が破損” – en menos de tres años desde su instalación, dos se rompieron por la misma pieza.",
+      "pt": "(3) “三年にもならないうちに二個までも同じ部分が破損” – em menos de três anos após a instalação, dois quebraram na mesma peça.",
+      "fr": "(3) “三年にもならないうちに二個までも同じ部分が破損” – moins de trois ans après la pose, deux se sont cassés au même endroit.",
+      "de": "(3) “三年にもならないうちに二個までも同じ部分が破損” – weniger als drei Jahre nach dem Einbau gingen zwei an derselben Stelle kaputt.",
+      "id": "(3) “三年にもならないうちに二個までも同じ部分が破損” – belum tiga tahun dipasang, sudah dua yang rusak di bagian yang sama.",
+      "th": "(3) “三年にもならないうちに二個までも同じ部分が破損” – ติดตั้งยังไม่ถึงสามปี ก็พังที่จุดเดียวกันไปแล้วสองอัน",
+      "zh": "(3) “三年にもならないうちに二個までも同じ部分が破損” – 安装还不到三年，就有两个在同一部位坏了。",
+      "ja": "(3) “三年にもならないうちに二個までも同じ部分が破損”とあり、三年もたたないうちに二つが同じ部分で壊れたからです。",
+      "ko": "(3) “三年にもならないうちに二個までも同じ部分が破損” – 설치한 지 3년도 안 돼 두 개나 같은 부분이 망가졌기 때문이에요.",
+      "hi": "(3) “三年にもならないうちに二個までも同じ部分が破損” – लगाने के तीन साल के भीतर ही दो स्विच एक ही हिस्से में टूट गए।",
+      "ar": "(3) “三年にもならないうちに二個までも同じ部分が破損” – لم تمضِ ثلاث سنوات على تركيبها حتى انكسر اثنان في الجزء نفسه.",
+      "ru": "(3) “三年にもならないうちに二個までも同じ部分が破損” – меньше чем за три года два выключателя сломались в одном и том же месте.",
+      "tr": "(3) “三年にもならないうちに二個までも同じ部分が破損” – takıldıktan sonra üç yıl dolmadan ikisi aynı yerinden bozuldu."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-dansui-3",
+     "section": "read",
+     "type": "long",
+     "q": "呼び鈴がよく鳴らなくなる原因として、筆者が最後に考えたことは何か。",
+     "options": [
+      "作り方がいいかげんで、強すぎる電流が流れること",
+      "電池の質が、とても悪いこと",
+      "家の中を通っている電気の線が、古くなっていること",
+      "毎日すり合わせて、使いすぎたこと"
+     ],
+     "answer": 0,
+     "evidence": "むやみに強い電流が流れるからと思われる",
+     "why": {
+      "en": "(1) “むやみに強い電流が流れる” – the coil and wire are made carelessly, so too strong a current flows and the bell soon fails.",
+      "vi": "(1) “むやみに強い電流が流れる” – cuộn dây và dây đồng làm cẩu thả nên dòng điện quá mạnh chạy qua, chuông chóng hỏng.",
+      "es": "(1) “むやみに強い電流が流れる” – la bobina y el cable están mal hechos, pasa una corriente demasiado fuerte y el timbre falla pronto.",
+      "pt": "(1) “むやみに強い電流が流れる” – a bobina e o fio são malfeitos, passa uma corrente forte demais e a campainha logo falha.",
+      "fr": "(1) “むやみに強い電流が流れる” – bobine et fil sont faits n’importe comment, le courant est trop fort et la sonnette lâche vite.",
+      "de": "(1) “むやみに強い電流が流れる” – Spule und Draht sind schlampig gemacht, der Strom ist zu stark, und die Klingel versagt bald.",
+      "id": "(1) “むやみに強い電流が流れる” – kumparan dan kawatnya asal-asalan, arus terlalu kuat mengalir sehingga bel cepat rusak.",
+      "th": "(1) “むやみに強い電流が流れる” – ขดลวดและสายทำอย่างลวก ๆ กระแสไฟจึงแรงเกินไป กริ่งจึงเสียเร็ว",
+      "zh": "(1) “むやみに強い電流が流れる” – 线圈和铜线做得马虎，电流过强，所以铃很快就坏。",
+      "ja": "(1) “むやみに強い電流が流れる”とあり、作り方がいいかげんで強すぎる電流が流れるからだと考えました。",
+      "ko": "(1) “むやみに強い電流が流れる” – 코일과 구리선을 대충 만들어 전류가 지나치게 세게 흘러서라고 생각했어요.",
+      "hi": "(1) “むやみに強い電流が流れる” – कॉइल और तार लापरवाही से बने हैं, इसलिए बहुत तेज़ करंट बहता है और घंटी जल्दी ख़राब होती है।",
+      "ar": "(1) “むやみに強い電流が流れる” – الملف والسلك مصنوعان بإهمال، فيمر تيار قوي جدًا ويتعطل الجرس سريعًا.",
+      "ru": "(1) “むやみに強い電流が流れる” – катушка и провод сделаны кое-как, ток идёт слишком сильный, и звонок быстро портится.",
+      "tr": "(1) “むやみに強い電流が流れる” – bobin ve tel özensiz yapılmış; çok güçlü akım geçtiği için zil çabuk bozulur."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-atama",
+   "type": "medium",
+   "text": "頭のいい学者はまた、何か思いついた仕事があった場合にでも、その仕事が結果の価値という点から見るとせっかく骨を折っても結局たいした重要なものになりそうもないという見込みをつけて着手しないで終わる場合が多い。しかし頭の悪い学者はそんな見込みが立たないために、人からはきわめてつまらないと思われる事でもなんでもがむしゃらに仕事に取りついてわき目もふらずに進行して行く。そうしているうちに、初めには予期しなかったような重大な結果にぶつかる機会も決して少なくはない。この場合にも頭のいい人は人間の頭の力を買いかぶって天然の無際限な奥行きを忘却するのである。科学的研究の結果の価値はそれが現われるまではたいていだれにもわからない。また、結果が出た時にはだれも認めなかった価値が十年百年の後に初めて認められることも珍しくはない。\n頭がよくて、そうして、自分を頭がいいと思い利口だと思う人は先生にはなれても科学者にはなれない。",
+   "notes": [
+    {
+     "w": "忘却",
+     "r": "ぼうきゃく"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "科学者とあたま",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2359.html",
+    "license": "public-domain",
+    "date": "2026-12-06",
+    "edit": "trích nguyên văn 1 đoạn + câu đầu đoạn sau (từ \"頭のいい学者はまた\" đến \"科学者にはなれない\")"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-atama-1",
+     "section": "read",
+     "type": "medium",
+     "q": "頭の悪い学者について、筆者はどう述べているか。",
+     "options": [
+      "見込みを立ててから、価値のありそうな仕事だけを選んで、まじめに進めていく",
+      "他人の仕事のまねばかりして、自分では新しいことをしない",
+      "結果が出るまでは、だれにも自分の研究のことを話さない",
+      "つまらなそうな仕事にも取り組み、思いがけない大きな結果にぶつかる"
+     ],
+     "answer": 3,
+     "evidence": "初めには予期しなかったような重大な結果にぶつかる機会も決して少なくはない",
+     "why": {
+      "en": "(4) “予期しなかったような重大な結果にぶつかる” – such scholars plunge even into work others think trivial, and often hit unexpected major results.",
+      "vi": "(4) “予期しなかったような重大な結果にぶつかる” – họ lao vào cả việc người khác cho là vô vị và không ít lần gặp kết quả lớn ngoài dự kiến.",
+      "es": "(4) “予期しなかったような重大な結果にぶつかる” – se lanzan incluso a trabajos que otros creen triviales y a menudo dan con resultados importantes inesperados.",
+      "pt": "(4) “予期しなかったような重大な結果にぶつかる” – mergulham até em trabalhos que outros acham banais e muitas vezes chegam a resultados importantes inesperados.",
+      "fr": "(4) “予期しなかったような重大な結果にぶつかる” – ils se lancent même dans des travaux jugés insignifiants et tombent souvent sur de grands résultats imprévus.",
+      "de": "(4) “予期しなかったような重大な結果にぶつかる” – sie stürzen sich auch in scheinbar belanglose Arbeit und stoßen oft auf unerwartet wichtige Ergebnisse.",
+      "id": "(4) “予期しなかったような重大な結果にぶつかる” – mereka menekuni bahkan pekerjaan yang dianggap remeh dan tak jarang menemukan hasil besar yang tak terduga.",
+      "th": "(4) “予期しなかったような重大な結果にぶつかる” – พวกเขาลงมือแม้งานที่คนอื่นคิดว่าไร้ค่า และไม่น้อยครั้งที่พบผลสำคัญโดยไม่คาดคิด",
+      "zh": "(4) “予期しなかったような重大な結果にぶつかる” – 他们连别人觉得无聊的工作也埋头去做，常常碰上意想不到的重大结果。",
+      "ja": "(4) “予期しなかったような重大な結果にぶつかる”とあり、つまらないと思われる仕事にも取り組んで、思いがけない大きな結果にぶつかります。",
+      "ko": "(4) “予期しなかったような重大な結果にぶつかる” – 남들이 시시하게 여기는 일에도 매달리다가 뜻밖의 큰 결과를 만나는 일이 적지 않아요.",
+      "hi": "(4) “予期しなかったような重大な結果にぶつかる” – वे दूसरों को बेकार लगने वाले काम में भी जुट जाते हैं और अक्सर अप्रत्याशित बड़े नतीजे पाते हैं।",
+      "ar": "(4) “予期しなかったような重大な結果にぶつかる” – ينكبّون حتى على عمل يراه غيرهم تافهًا، وكثيرًا ما يصادفون نتائج كبيرة غير متوقعة.",
+      "ru": "(4) “予期しなかったような重大な結果にぶつかる” – они берутся даже за работу, которую считают пустяковой, и нередко натыкаются на важные неожиданные результаты.",
+      "tr": "(4) “予期しなかったような重大な結果にぶつかる” – başkalarının önemsiz bulduğu işlere bile dalarlar ve sık sık beklenmedik büyük sonuçlara rastlarlar."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-atama-2",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者の考えに合うものはどれか。",
+     "options": [
+      "頭のいい人ほど、よい科学者になることができる",
+      "研究の価値は、結果が出るまでたいていだれにもわからない",
+      "価値のなさそうな研究は、初めからしないほうがよい",
+      "研究の価値は、結果が出るとすぐにみんなに認められる"
+     ],
+     "answer": 1,
+     "evidence": "科学的研究の結果の価値はそれが現われるまではたいていだれにもわからない",
+     "why": {
+      "en": "(2) “それが現われるまではたいていだれにもわからない” – the value of research is usually unknown to anyone until the result appears, and may be recognized only decades later.",
+      "vi": "(2) “それが現われるまではたいていだれにもわからない” – giá trị của nghiên cứu thường chẳng ai biết cho đến khi có kết quả, có khi hàng chục năm sau mới được công nhận.",
+      "es": "(2) “それが現われるまではたいていだれにもわからない” – el valor de una investigación suele ser desconocido hasta que aparece el resultado, y a veces se reconoce décadas después.",
+      "pt": "(2) “それが現われるまではたいていだれにもわからない” – o valor de uma pesquisa costuma ser desconhecido até surgir o resultado, e às vezes só é reconhecido décadas depois.",
+      "fr": "(2) “それが現われるまではたいていだれにもわからない” – la valeur d’une recherche reste en général inconnue jusqu’au résultat, et n’est parfois reconnue que des décennies après.",
+      "de": "(2) “それが現われるまではたいていだれにもわからない” – den Wert einer Forschung kennt meist niemand, bis das Ergebnis da ist; manchmal wird er erst Jahrzehnte später erkannt.",
+      "id": "(2) “それが現われるまではたいていだれにもわからない” – nilai penelitian biasanya tak diketahui siapa pun sampai hasilnya muncul, kadang baru diakui puluhan tahun kemudian.",
+      "th": "(2) “それが現われるまではたいていだれにもわからない” – คุณค่าของงานวิจัยมักไม่มีใครรู้จนกว่าผลจะปรากฏ บางครั้งได้รับการยอมรับหลังผ่านไปหลายสิบปี",
+      "zh": "(2) “それが現われるまではたいていだれにもわからない” – 研究的价值在结果出来之前大多没人知道，有时几十年后才被认可。",
+      "ja": "(2) “それが現われるまではたいていだれにもわからない”とあり、研究の価値は結果が出るまでたいていだれにもわかりません。",
+      "ko": "(2) “それが現われるまではたいていだれにもわからない” – 연구의 가치는 결과가 나오기 전까지 대개 아무도 모르고, 수십 년 뒤에야 인정되기도 해요.",
+      "hi": "(2) “それが現われるまではたいていだれにもわからない” – शोध का मूल्य नतीजा आने तक प्रायः किसी को पता नहीं होता, कभी दशकों बाद पहचाना जाता है।",
+      "ar": "(2) “それが現われるまではたいていだれにもわからない” – قيمة البحث لا يعرفها أحد غالبًا حتى تظهر النتيجة، وقد لا يُعترف بها إلا بعد عقود.",
+      "ru": "(2) “それが現われるまではたいていだれにもわからない” – ценность исследования обычно никому не ясна до появления результата, иногда её признают через десятилетия.",
+      "tr": "(2) “それが現われるまではたいていだれにもわからない” – araştırmanın değeri genellikle sonuç ortaya çıkana dek kimsece bilinmez; bazen onlarca yıl sonra anlaşılır."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-gogaku",
+   "type": "medium",
+   "text": "親しい友だちどうしで道を歩いていると、二人が同時に同じ事を考える事がある。してみると人間の考え方にも一定の公式のようなものがあるかもしれない。\nこんな空想はどうでもよい事にして、平凡な実際問題として見た時にも、数学の学習と語学の学習とは方法の上でかなり似通った要訣があるようである。\n語学を修得するにまず単語を覚え文法を覚えなければならない。しかしただそれを一通り理解し暗記しただけでは自分で話す事もできなければ文章も書けない。長い修練によってそれをすっかり体得した上で、始めて自分自身の考えを運ぶ道具にする事ができる。\n数学でも、ただ教科書や講義のノートにある事がらを全部理解しただけではなかなか自分の用には立たない。やはりいろいろな符号の意味をすっかり徹底的にのみ込む事はもちろん、またいろいろな公式をかなりの程度まで暗記して、一度わがものにしてしまわなければ実際の計算は困難である。\nそれで語学も数学もその修得は一気呵成にはできない。",
+   "notes": [
+    {
+     "w": "平凡",
+     "r": "へいぼん"
+    },
+    {
+     "w": "要訣",
+     "r": "ようけつ"
+    },
+    {
+     "w": "一気呵成",
+     "r": "いっきかせい"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "数学と語学",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2364.html",
+    "license": "public-domain",
+    "date": "2026-12-06",
+    "edit": "trích đoạn 7–11, bỏ 2 câu (\"縁側で日向ぼっこを…\", \"その公式からひどく離れると…\"), dừng trước câu có ngoặc 「」"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-gogaku-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者によると、語学を自分の考えを運ぶ道具にできるのはいつか。",
+     "options": [
+      "単語や文法を、長い修練ですっかり体得したとき",
+      "単語と文法を、一通り理解してすべて暗記したとき",
+      "友だちと同時に、同じことを考えたとき",
+      "数学の公式を、いくつか覚えたとき"
+     ],
+     "answer": 0,
+     "evidence": "長い修練によってそれをすっかり体得した上で、始めて自分自身の考えを運ぶ道具にする事ができる",
+     "why": {
+      "en": "(1) “長い修練によってそれをすっかり体得した上で” – only after mastering words and grammar through long practice can you use the language to carry your own thoughts.",
+      "vi": "(1) “長い修練によってそれをすっかり体得した上で” – chỉ khi đã thấm nhuần từ vựng và ngữ pháp qua luyện tập lâu dài mới dùng được ngôn ngữ để chuyên chở suy nghĩ.",
+      "es": "(1) “長い修練によってそれをすっかり体得した上で” – solo tras dominar palabras y gramática con larga práctica puedes usar la lengua para expresar tus ideas.",
+      "pt": "(1) “長い修練によってそれをすっかり体得した上で” – só depois de dominar palavras e gramática com longa prática se pode usar a língua para levar as próprias ideias.",
+      "fr": "(1) “長い修練によってそれをすっかり体得した上で” – ce n’est qu’après avoir assimilé mots et grammaire par une longue pratique qu’on peut porter sa pensée.",
+      "de": "(1) “長い修練によってそれをすっかり体得した上で” – erst wer Wörter und Grammatik durch lange Übung verinnerlicht hat, kann die Sprache für eigene Gedanken nutzen.",
+      "id": "(1) “長い修練によってそれをすっかり体得した上で” – baru setelah benar-benar menguasai kosakata dan tata bahasa lewat latihan panjang, bahasa bisa jadi alat pikiran sendiri.",
+      "th": "(1) “長い修練によってそれをすっかり体得した上で” – ต้องฝึกนานจนซึมซับศัพท์และไวยากรณ์ก่อน จึงใช้ภาษาเป็นเครื่องมือสื่อความคิดของตนได้",
+      "zh": "(1) “長い修練によってそれをすっかり体得した上で” – 只有经过长期练习把单词和语法完全掌握之后，才能用语言来表达自己的想法。",
+      "ja": "(1) “長い修練によってそれをすっかり体得した上で”とあり、長い修練ですっかり体得してから、はじめて自分の考えを運ぶ道具になります。",
+      "ko": "(1) “長い修練によってそれをすっかり体得した上で” – 오랜 수련으로 단어와 문법을 완전히 체득한 뒤에야 자기 생각을 나르는 도구가 돼요.",
+      "hi": "(1) “長い修練によってそれをすっかり体得した上で” – लंबे अभ्यास से शब्द और व्याकरण पूरी तरह आत्मसात करने के बाद ही भाषा अपने विचारों का औज़ार बनती है।",
+      "ar": "(1) “長い修練によってそれをすっかり体得した上で” – لا تصبح اللغة أداة لنقل أفكارك إلا بعد إتقان المفردات والقواعد بتمرين طويل.",
+      "ru": "(1) “長い修練によってそれをすっかり体得した上で” – лишь усвоив слова и грамматику долгой практикой, можно сделать язык орудием своих мыслей.",
+      "tr": "(1) “長い修練によってそれをすっかり体得した上で” – kelime ve dilbilgisini uzun alıştırmayla tamamen özümsedikten sonra dil, kendi düşüncelerinin aracı olur."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-gogaku-2",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者が言う、数学の学習と語学の学習の似ている点は何か。",
+     "options": [
+      "どちらも、教科書を一度読めばすぐに使えるようになる",
+      "どちらも、暗記することはまったく必要ない",
+      "理解するだけでは足りず、時間をかけて自分のものにする必要がある",
+      "どちらも、友だちといっしょに学ぶのがいちばんよい"
+     ],
+     "answer": 2,
+     "evidence": "それで語学も数学もその修得は一気呵成にはできない",
+     "why": {
+      "en": "(3) “一気呵成にはできない” – in both, understanding is not enough; you must make it your own over time – neither can be learned in one go.",
+      "vi": "(3) “一気呵成にはできない” – cả hai đều không chỉ cần hiểu mà phải mất thời gian biến thành của mình – không thể học một mạch là xong.",
+      "es": "(3) “一気呵成にはできない” – en ambos no basta con entender; hay que hacerlo propio con tiempo, no se aprende de un tirón.",
+      "pt": "(3) “一気呵成にはできない” – em ambos não basta entender; é preciso assimilar com tempo, não se aprende de uma vez.",
+      "fr": "(3) “一気呵成にはできない” – dans les deux, comprendre ne suffit pas : il faut se l’approprier avec le temps, pas d’un seul coup.",
+      "de": "(3) “一気呵成にはできない” – in beiden reicht Verstehen nicht; man muss es sich mit Zeit aneignen – nichts geht in einem Zug.",
+      "id": "(3) “一気呵成にはできない” – keduanya tak cukup dipahami saja; harus dikuasai perlahan, tak bisa dipelajari sekaligus.",
+      "th": "(3) “一気呵成にはできない” – ทั้งสองอย่างแค่เข้าใจไม่พอ ต้องใช้เวลาทำให้เป็นของตน เรียนรวดเดียวไม่ได้",
+      "zh": "(3) “一気呵成にはできない” – 两者都是光理解不够，要花时间化为己有，不能一气呵成。",
+      "ja": "(3) “一気呵成にはできない”とあり、どちらも理解だけでは足りず、時間をかけて自分のものにする必要があります。",
+      "ko": "(3) “一気呵成にはできない” – 둘 다 이해만으로는 부족하고 시간을 들여 자기 것으로 만들어야 해서 단숨에 익힐 수 없어요.",
+      "hi": "(3) “一気呵成にはできない” – दोनों में सिर्फ़ समझना काफ़ी नहीं; समय लगाकर अपना बनाना पड़ता है – एक झटके में नहीं सीखा जाता।",
+      "ar": "(3) “一気呵成にはできない” – في كليهما لا يكفي الفهم، بل يلزم وقت لتمتلكه؛ فلا يُتعلَّمان دفعة واحدة.",
+      "ru": "(3) “一気呵成にはできない” – в обоих мало понять – нужно со временем сделать своим; разом не выучишь.",
+      "tr": "(3) “一気呵成にはできない” – ikisinde de anlamak yetmez, zamanla özümsemek gerekir; bir çırpıda öğrenilmez."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-koneko",
+   "type": "medium",
+   "text": "ちびは大きくなるにつれてかわいくなって行った。彼は三毛にも玉にもない長いしっぽをもっていると同時に、また三毛にも玉にもない性情のある一面を備えていた。たとえば三毛が昔かたぎの若い母親で、玉が田舎出の書生だとすれば、ちびには都会の山の手の坊ちゃんのようなところがあった。どこか才はじけたような、しかしそれがためのいやみのない愛くるしさがあった。\n小さな背を立てて、長いしっぽをへの字に曲げて、よく養母の三毛にけんかをいどんだが、三毛のほうでは母親らしくいいかげんにあやしていた。あまりうるさくなると相手になってかなり手荒く子猫の首をしめつけてころがしておいて逃げ出す事もあった。しかしそんな場合に口ぎたなくののしらないだけでも人間の母親のある階級のものよりははるかに感じがよかった。また子猫のほうでもどんなにひどくされてもいじけたり、すねたりしない点がわれわれの子供よりもずっと立派なように思われた。\nもう一人立ちができるようになって、ちびは親戚の内へもらわれて行った。",
+   "notes": [
+    {
+     "w": "玉",
+     "r": "たま"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "子猫",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2336.html",
+    "license": "public-domain",
+    "date": "2026-12-06",
+    "edit": "trích nguyên văn 3 đoạn liền (về chú mèo con \"ちび\"), bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-koneko-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者は、ちびをどのような猫だと述べているか。",
+     "options": [
+      "田舎出の書生のような、のんびりとして少しいやみのある猫",
+      "昔かたぎの若い母親のような、やさしい猫",
+      "都会の坊ちゃんのような、いやみのない愛くるしさがある猫",
+      "三毛や玉と同じように、しっぽの短い猫"
+     ],
+     "answer": 2,
+     "evidence": "ちびには都会の山の手の坊ちゃんのようなところがあった",
+     "why": {
+      "en": "(3) “都会の山の手の坊ちゃんのような” – Chibi is likened to a smart city boy, with a lovable charm free of any unpleasantness.",
+      "vi": "(3) “都会の山の手の坊ちゃんのような” – Chibi được ví như cậu ấm khu phố sang ở thành thị, đáng yêu mà không hề khó chịu.",
+      "es": "(3) “都会の山の手の坊ちゃんのような” – a Chibi se le compara con un niño de buena familia de la ciudad, con un encanto sin pizca de antipatía.",
+      "pt": "(3) “都会の山の手の坊ちゃんのような” – Chibi é comparado a um menino de boa família da cidade, com um encanto sem nenhuma antipatia.",
+      "fr": "(3) “都会の山の手の坊ちゃんのような” – Chibi est comparé à un fils de bonne famille de la ville, d’un charme sans rien de déplaisant.",
+      "de": "(3) “都会の山の手の坊ちゃんのような” – Chibi wird mit einem Jungen aus gutem Stadthaus verglichen – liebenswert und ganz ohne Unart.",
+      "id": "(3) “都会の山の手の坊ちゃんのような” – Chibi diibaratkan anak kota dari keluarga berada, lucu tanpa kesan menyebalkan.",
+      "th": "(3) “都会の山の手の坊ちゃんのような” – ชิบิถูกเปรียบกับคุณหนูย่านดีในเมือง น่ารักโดยไม่น่ารำคาญเลย",
+      "zh": "(3) “都会の山の手の坊ちゃんのような” – 小不点被比作城里高地人家的少爷，可爱而不惹人嫌。",
+      "ja": "(3) “都会の山の手の坊ちゃんのような”とあり、ちびは都会の山の手の坊ちゃんのような、いやみのない愛くるしい猫です。",
+      "ko": "(3) “都会の山の手の坊ちゃんのような” – 치비는 도시 고급 주택가 도련님 같아서, 밉지 않은 귀여움이 있는 고양이예요.",
+      "hi": "(3) “都会の山の手の坊ちゃんのような” – चिबी की तुलना शहर के अच्छे मोहल्ले के लड़के से है – प्यारा और बिना किसी चिढ़ के।",
+      "ar": "(3) “都会の山の手の坊ちゃんのような” – شُبّه تشيبي بفتى من حي راقٍ في المدينة، فيه لطف محبب بلا أي تكلّف مزعج.",
+      "ru": "(3) “都会の山の手の坊ちゃんのような” – Тиби сравнивают с барчуком из хорошего городского квартала – милым и без всякой противности.",
+      "tr": "(3) “都会の山の手の坊ちゃんのような” – Chibi, şehrin varlıklı semtinden bir çocuğa benzetilir; hiç itici olmayan bir sevimliliği vardır."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-koneko-2",
+     "section": "read",
+     "type": "medium",
+     "q": "三毛と子猫の様子について、文章の内容に合うものはどれか。",
+     "options": [
+      "子猫がけんかをいどむと、三毛はいつも本気で怒った",
+      "子猫は三毛をこわがって、そばに近づかなかった",
+      "三毛は子猫を連れて、親戚の家へ行ってしまった",
+      "三毛に手荒くされても、子猫はいじけたりすねたりしなかった"
+     ],
+     "answer": 3,
+     "evidence": "どんなにひどくされてもいじけたり、すねたりしない",
+     "why": {
+      "en": "(4) “いじけたり、すねたりしない” – however roughly Mike treated it, the kitten never sulked or pouted.",
+      "vi": "(4) “いじけたり、すねたりしない” – dù bị Mike đối xử mạnh tay thế nào, mèo con cũng không hờn dỗi hay rụt rè.",
+      "es": "(4) “いじけたり、すねたりしない” – por muy brusca que fuera Mike, el gatito nunca se acobardaba ni se enfurruñaba.",
+      "pt": "(4) “いじけたり、すねたりしない” – por mais brusca que Mike fosse, o filhote nunca se encolhia nem emburrava.",
+      "fr": "(4) “いじけたり、すねたりしない” – même rudoyé par Mike, le chaton ne se renfrognait ni ne boudait jamais.",
+      "de": "(4) “いじけたり、すねたりしない” – wie grob Mike auch war, das Kätzchen wurde nie verschüchtert oder trotzig.",
+      "id": "(4) “いじけたり、すねたりしない” – sekasar apa pun Mike, anak kucing itu tak pernah merajuk atau ngambek.",
+      "th": "(4) “いじけたり、すねたりしない” – ไม่ว่ามิเกะจะทำแรงแค่ไหน ลูกแมวก็ไม่งอนหรือหงอยเลย",
+      "zh": "(4) “いじけたり、すねたりしない” – 不管三毛下手多重，小猫都不畏缩也不闹别扭。",
+      "ja": "(4) “いじけたり、すねたりしない”とあり、子猫はひどくされてもいじけたりすねたりしませんでした。",
+      "ko": "(4) “いじけたり、すねたりしない” – 미케가 아무리 거칠게 대해도 새끼 고양이는 주눅 들거나 토라지지 않았어요.",
+      "hi": "(4) “いじけたり、すねたりしない” – माइके कितना भी सख़्ती करे, बिल्ली का बच्चा न सहमता था न रूठता था।",
+      "ar": "(4) “いじけたり、すねたりしない” – مهما عاملته ميكه بخشونة لم يكن الهريرة يتذمر أو يغضب.",
+      "ru": "(4) “いじけたり、すねたりしない” – как бы грубо ни обращалась Мике, котёнок не дулся и не обижался.",
+      "tr": "(4) “いじけたり、すねたりしない” – Mike ne kadar sert davransa da yavru kedi ne küsüyor ne de içine kapanıyordu."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-douwa",
+   "type": "medium",
+   "text": "何故口で語られる童話と紙に印刷される童話が全然別種なものとされねばならぬのか。私には紙の童話も口の童話も同じジャンルだと思われる。紙で読んで面白くない童話は口から聞かされても面白くない。口から聞かされてつまらない童話は紙で読んでもつまらなくないはずがない。このことは童話ばかりではなく、大人の小説についてもいえると思う。小説が口から離れて紙に移ったところから小説の堕落がはじまるのである。それが嘘だというなら、例えば西鶴やトルストイや宇野浩二などのすぐれた小説を読んで見るとよろしい。そこにはあなた方は作家の手からでなく、作家の口から出て来る息吹きのこもった言葉をきくであろう。\n童話はもと――それが文学などという立派な名前で呼ばれなかった時分――話であった、物語りであった。文芸童話の時代になっても童話は物語りであることをやめてはならなかったのである。ちょうど、人間が様々な時代に様々の帽子をかむって来たのにかかわらず頭そのものは変わらなかったように。",
+   "notes": [
+    {
+     "w": "堕落",
+     "r": "だらく"
+    },
+    {
+     "w": "西鶴",
+     "r": "さいかく"
+    },
+    {
+     "w": "宇野浩二",
+     "r": "うのこうじ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "童話における物語性の喪失",
+    "author": "新美南吉",
+    "died": 1943,
+    "url": "https://www.aozora.gr.jp/cards/000121/card2329.html",
+    "license": "public-domain",
+    "date": "2026-12-06",
+    "edit": "trích đoạn 5–6: bỏ phần đầu có lời trích trong ngoặc và 1 câu có ngoặc （…）; giữ nguyên văn các câu còn lại"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-douwa-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者は、口で語られる童話と紙に印刷される童話について、どう考えているか。",
+     "options": [
+      "まったく別の種類のもので、比べることはできない",
+      "同じジャンルであり、片方で面白くないものはもう片方でも面白くない",
+      "紙に印刷された童話のほうが、口で語る童話より面白い",
+      "口で語る童話は子ども向けで、紙に印刷する童話は大人向けのものである"
+     ],
+     "answer": 1,
+     "evidence": "私には紙の童話も口の童話も同じジャンルだと思われる",
+     "why": {
+      "en": "(2) “同じジャンルだと思われる” – he sees both as one genre: a tale dull on paper is dull when told, and vice versa.",
+      "vi": "(2) “同じジャンルだと思われる” – ông coi cả hai là một thể loại: truyện đọc trên giấy chán thì kể miệng cũng chán, và ngược lại.",
+      "es": "(2) “同じジャンルだと思われる” – los ve como un mismo género: un cuento aburrido en papel lo es también contado, y al revés.",
+      "pt": "(2) “同じジャンルだと思われる” – vê ambos como um só gênero: um conto chato no papel é chato contado, e vice-versa.",
+      "fr": "(2) “同じジャンルだと思われる” – il y voit un seul genre : un conte ennuyeux sur papier l’est aussi raconté, et inversement.",
+      "de": "(2) “同じジャンルだと思われる” – für ihn ist beides ein Genre: was gedruckt langweilt, langweilt auch erzählt, und umgekehrt.",
+      "id": "(2) “同じジャンルだと思われる” – ia menganggap keduanya satu genre: dongeng yang membosankan di kertas juga membosankan saat dituturkan.",
+      "th": "(2) “同じジャンルだと思われる” – เขามองว่าเป็นประเภทเดียวกัน นิทานที่อ่านแล้วไม่สนุกเล่าปากเปล่าก็ไม่สนุก และกลับกัน",
+      "zh": "(2) “同じジャンルだと思われる” – 他认为两者是同一类：纸上无趣的童话讲出来也无趣，反之亦然。",
+      "ja": "(2) “同じジャンルだと思われる”とあり、同じジャンルで、片方で面白くないものはもう片方でも面白くないと考えています。",
+      "ko": "(2) “同じジャンルだと思われる” – 둘은 같은 장르라서, 종이로 재미없는 동화는 입으로 들어도 재미없고 그 반대도 같다고 봐요.",
+      "hi": "(2) “同じジャンルだと思われる” – वह दोनों को एक ही विधा मानता है: काग़ज़ पर नीरस कहानी सुनाने पर भी नीरस है, और उलटा भी।",
+      "ar": "(2) “同じジャンルだと思われる” – يراهما نوعًا واحدًا: الحكاية المملة على الورق مملة حين تُروى، والعكس صحيح.",
+      "ru": "(2) “同じジャンルだと思われる” – он считает их одним жанром: скучная на бумаге сказка скучна и в пересказе, и наоборот.",
+      "tr": "(2) “同じジャンルだと思われる” – ikisini tek tür sayar: kâğıtta sıkıcı olan masal anlatılınca da sıkıcıdır, tersi de doğrudur."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-douwa-2",
+     "section": "read",
+     "type": "medium",
+     "q": "帽子と頭のたとえで、筆者が言いたいことは何か。",
+     "options": [
+      "時代が変わっても、童話は物語りであることをやめてはならない",
+      "童話は、時代に合わせて形をどんどん変えるべきである",
+      "人間は、時代ごとにまったくちがう考え方をする",
+      "文学という名前がついて、童話は立派なものになった"
+     ],
+     "answer": 0,
+     "evidence": "文芸童話の時代になっても童話は物語りであることをやめてはならなかったのである",
+     "why": {
+      "en": "(1) “物語りであることをやめてはならなかった” – hats change with the times but the head stays the same: tales must remain stories in any era.",
+      "vi": "(1) “物語りであることをやめてはならなかった” – mũ thay theo thời nhưng đầu vẫn vậy: truyện đồng thoại thời nào cũng không được thôi là câu chuyện kể.",
+      "es": "(1) “物語りであることをやめてはならなかった” – el sombrero cambia con la época pero la cabeza no: el cuento debe seguir siendo relato en cualquier época.",
+      "pt": "(1) “物語りであることをやめてはならなかった” – o chapéu muda com a época, mas a cabeça não: o conto deve continuar sendo narrativa em qualquer época.",
+      "fr": "(1) “物語りであることをやめてはならなかった” – le chapeau change avec l’époque, pas la tête : le conte doit rester un récit à toute époque.",
+      "de": "(1) “物語りであることをやめてはならなかった” – Hüte wechseln mit der Zeit, der Kopf bleibt: Märchen müssen in jeder Epoche Erzählung bleiben.",
+      "id": "(1) “物語りであることをやめてはならなかった” – topi berganti menurut zaman, kepala tetap: dongeng harus tetap menjadi cerita di zaman apa pun.",
+      "th": "(1) “物語りであることをやめてはならなかった” – หมวกเปลี่ยนตามยุค แต่หัวยังเหมือนเดิม นิทานยุคไหนก็ต้องเป็นเรื่องเล่าต่อไป",
+      "zh": "(1) “物語りであることをやめてはならなかった” – 帽子随时代变，头却不变：童话无论哪个时代都不能不再是故事。",
+      "ja": "(1) “物語りであることをやめてはならなかった”とあり、時代が変わっても童話は物語りであることをやめてはならないと言っています。",
+      "ko": "(1) “物語りであることをやめてはならなかった” – 모자는 시대마다 바뀌어도 머리는 그대로이듯, 동화는 어느 시대에도 이야기이기를 그만두면 안 돼요.",
+      "hi": "(1) “物語りであることをやめてはならなかった” – टोपी समय के साथ बदलती है, सिर नहीं: बाल-कथा किसी भी युग में कथा बनी रहनी चाहिए।",
+      "ar": "(1) “物語りであることをやめてはならなかった” – تتغير القبعة مع الزمن ويبقى الرأس: يجب أن تظل الحكاية قصةً في كل عصر.",
+      "ru": "(1) “物語りであることをやめてはならなかった” – шляпы меняются, голова остаётся: сказка в любую эпоху должна оставаться рассказом.",
+      "tr": "(1) “物語りであることをやめてはならなかった” – şapka çağa göre değişir ama baş aynı kalır: masal her çağda hikâye olmayı sürdürmelidir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-kimatsuri",
+   "type": "medium",
+   "text": "木に白い美しい花がいっぱいさきました。木は自分のすがたがこんなに美しくなったので、うれしくてたまりません。木はめったに人のとおらない緑の野原のまんなかにぽつんと立っていたのであります。\nやわらかな風が木のすぐそばをとおって流れていきました。その風に木の花のにおいがふんわりのっていきました。においは小川をわたって麦畑をこえて、崖っぷちをすべりおりて流れていきました。そしてとうとうちょうちょうがたくさんいるじゃがいも畑まで、流れてきました。\nちょうちょうは花のにおいがとてもすきでしたので、こんなによいにおいがしてくるのに、それをうっちゃっておくわけにはまいりません。そこでちょうちょうたちはみんなでそうだんをして、木のところへやっていくことにきめました。そして木のためにみんなで祭りをしてあげようということになりました。\nそこではねにもようのあるいちばん大きなちょうちょうを先にして、白いのや黄色いのや、かれた木の葉みたいなのや、小さな小さなしじみみたいなのや、いろいろなちょうちょうがにおいの流れてくる方へひらひらと飛んでいきました。\nところが中でいちばん小さかったしじみちょうははねがあまりつよくなかったので、小川のふちで休まなければなりませんでした。しじみちょうが小川のふちの水草の葉にとまってやすんでいますと、となりの葉のうらにみたことのない虫が一ぴきうつらうつらしていることに気がつきました。",
+   "notes": [
+    {
+     "w": "小川",
+     "r": "おがわ"
+    },
+    {
+     "w": "崖っぷち",
+     "r": "がけっぷち"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "木の祭り",
+    "author": "新美南吉",
+    "died": 1943,
+    "url": "https://www.aozora.gr.jp/cards/000121/card4724.html",
+    "license": "public-domain",
+    "date": "2026-12-06",
+    "edit": "trích phần đầu truyện: bỏ các câu thoại trong ngoặc 「」 và 1 câu kể lặp (\"崖っぷちをのぼって…\"), xuống dòng theo đoạn gốc"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-kimatsuri-1",
+     "section": "read",
+     "type": "medium",
+     "q": "ちょうちょうたちが、木のところへ行くことにきめたのはなぜか。",
+     "options": [
+      "木が大きな声で、ちょうちょうたちを呼んだから",
+      "じゃがいも畑に、食べるものがなくなったから",
+      "小川のふちで、ほたるに会いたかったから",
+      "風にのってきた花のにおいが、とてもすきだったから"
+     ],
+     "answer": 3,
+     "evidence": "ちょうちょうは花のにおいがとてもすきでしたので",
+     "why": {
+      "en": "(4) “花のにおいがとてもすきでしたので” – the butterflies loved the scent of flowers, so they could not ignore the fragrance carried on the wind.",
+      "vi": "(4) “花のにおいがとてもすきでしたので” – bướm rất thích mùi hoa nên không thể làm ngơ trước hương thơm theo gió bay tới.",
+      "es": "(4) “花のにおいがとてもすきでしたので” – a las mariposas les encantaba el olor de las flores y no podían ignorar el aroma que traía el viento.",
+      "pt": "(4) “花のにおいがとてもすきでしたので” – as borboletas adoravam o cheiro das flores e não podiam ignorar o perfume trazido pelo vento.",
+      "fr": "(4) “花のにおいがとてもすきでしたので” – les papillons adoraient le parfum des fleurs et ne pouvaient ignorer l’odeur portée par le vent.",
+      "de": "(4) “花のにおいがとてもすきでしたので” – die Schmetterlinge liebten Blütenduft und konnten den vom Wind getragenen Geruch nicht ignorieren.",
+      "id": "(4) “花のにおいがとてもすきでしたので” – kupu-kupu sangat suka harum bunga, jadi tak bisa mengabaikan wangi yang dibawa angin.",
+      "th": "(4) “花のにおいがとてもすきでしたので” – ผีเสื้อชอบกลิ่นดอกไม้มาก จึงเมินกลิ่นหอมที่ลมพามาไม่ได้",
+      "zh": "(4) “花のにおいがとてもすきでしたので” – 蝴蝶非常喜欢花香，不能对随风飘来的香气置之不理。",
+      "ja": "(4) “花のにおいがとてもすきでしたので”とあり、風にのってきた花のにおいがとてもすきだったからです。",
+      "ko": "(4) “花のにおいがとてもすきでしたので” – 나비들은 꽃향기를 아주 좋아해서 바람에 실려 온 향기를 그냥 둘 수 없었어요.",
+      "hi": "(4) “花のにおいがとてもすきでしたので” – तितलियों को फूलों की ख़ुशबू बहुत पसंद थी, इसलिए हवा से आई महक को वे अनदेखा नहीं कर सकीं।",
+      "ar": "(4) “花のにおいがとてもすきでしたので” – كانت الفراشات تحب رائحة الزهور كثيرًا فلم تستطع تجاهل العطر الذي حملته الريح.",
+      "ru": "(4) “花のにおいがとてもすきでしたので” – бабочки очень любили запах цветов и не могли пропустить аромат, принесённый ветром.",
+      "tr": "(4) “花のにおいがとてもすきでしたので” – kelebekler çiçek kokusunu çok sevdiği için rüzgârın getirdiği kokuyu görmezden gelemedi."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-kimatsuri-2",
+     "section": "read",
+     "type": "medium",
+     "q": "しじみちょうが、小川のふちで休まなければならなかったのはなぜか。",
+     "options": [
+      "小川の水を、どうしても飲みたかったから",
+      "はねが、あまりつよくなかったから",
+      "見たことのない虫を、さがしていたから",
+      "木のある場所が、わからなくなったから"
+     ],
+     "answer": 1,
+     "evidence": "はねがあまりつよくなかったので",
+     "why": {
+      "en": "(2) “はねがあまりつよくなかった” – the little blue butterfly was the smallest and its wings were not strong, so it had to rest.",
+      "vi": "(2) “はねがあまりつよくなかった” – con bướm xanh nhỏ nhất, cánh lại không khỏe nên phải nghỉ.",
+      "es": "(2) “はねがあまりつよくなかった” – la mariposita azul era la más pequeña y sus alas no eran fuertes, así que tuvo que descansar.",
+      "pt": "(2) “はねがあまりつよくなかった” – a borboletinha azul era a menor e suas asas não eram fortes, por isso precisou descansar.",
+      "fr": "(2) “はねがあまりつよくなかった” – le petit argus était le plus petit et ses ailes n’étaient pas solides : il dut se reposer.",
+      "de": "(2) “はねがあまりつよくなかった” – der kleine Bläuling war der kleinste, seine Flügel waren schwach, also musste er rasten.",
+      "id": "(2) “はねがあまりつよくなかった” – kupu-kupu biru kecil itu paling mungil dan sayapnya tak kuat, jadi harus beristirahat.",
+      "th": "(2) “はねがあまりつよくなかった” – ผีเสื้อสีฟ้าตัวเล็กที่สุดและปีกไม่ค่อยแข็งแรง จึงต้องพัก",
+      "zh": "(2) “はねがあまりつよくなかった” – 小灰蝶是最小的，翅膀不太有力，所以只好休息。",
+      "ja": "(2) “はねがあまりつよくなかった”とあり、しじみちょうははねがあまりつよくなかったので休みました。",
+      "ko": "(2) “はねがあまりつよくなかった” – 부전나비는 가장 작고 날개가 그다지 튼튼하지 않아서 쉬어야 했어요.",
+      "hi": "(2) “はねがあまりつよくなかった” – छोटी नीली तितली सबसे छोटी थी और उसके पंख मज़बूत नहीं थे, इसलिए उसे रुकना पड़ा।",
+      "ar": "(2) “はねがあまりつよくなかった” – كانت الفراشة الزرقاء الصغيرة أصغرها وجناحاها غير قويين فاضطرت إلى الاستراحة.",
+      "ru": "(2) “はねがあまりつよくなかった” – голубянка была самой маленькой, крылья у неё были слабые, и ей пришлось отдохнуть.",
+      "tr": "(2) “はねがあまりつよくなかった” – küçük mavi kelebek en ufaklarıydı ve kanatları güçlü değildi, bu yüzden dinlenmek zorunda kaldı."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-igirisu",
+   "type": "medium",
+   "text": "雲が大へんけわしかったのです。救助係に私は今日は少しのお礼をしようと思ってその支度もして来たのでしたがその人はいつもの処に見えませんでした。私たちはまっすぐにそのイギリス海岸を昨日の処に行きました。それからていねいにあのあやしい化石を掘りはじめました。もうあちこちで掘り出されました。足あとを二つつづけて取ろうとしている人もありましたし、も少しのところでこわした人もありました。\nまだ上流の方にまた別のがあると、一人の生徒が云って走って来ました。私は暑いので、すっかりはだかになって泳ぐ時のようなかたちをしていましたが、すぐその白い岩を走って行ってみました。そのあしあとは、いままでのとはまるで形もちがい、よほど小さかったのです、あるものは水の中にありました。水がもっと退いたらまだまだ沢山出るだろうと思われました。その上流の方から、南のイギリス海岸のまん中で、みんなの一生けん命掘り取っているのを見ますと、こんどはそこは英国でなく、イタリヤのポンペイの火山灰の中のように思われるのでした。殊に四、五人の女たちが、けばけばしい色の着物を着て、向うを歩いていましたし、おまけに雲がだんだんうすくなって日がまっ白に照ってきたからでした。\nいつか校長も黄いろの実習服を着て来ていました。そして足あとはもう四つまで完全にとられたのです。",
+   "notes": [
+    {
+     "w": "云って",
+     "r": "いって"
+    },
+    {
+     "w": "泳ぐ",
+     "r": "およぐ"
+    },
+    {
+     "w": "殊に",
+     "r": "ことに"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "イギリス海岸",
+    "author": "宮沢賢治",
+    "died": 1933,
+    "url": "https://www.aozora.gr.jp/cards/000081/card50766.html",
+    "license": "public-domain",
+    "date": "2026-12-06",
+    "edit": "trích 3 đoạn liền về việc đào dấu chân hoá thạch, bỏ 3 câu (\"気がついてみると…除草鎌…\", \"岩が大へん柔らかで…\", \"私はせわしくそれをとめて…\"), bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-igirisu-1",
+     "section": "read",
+     "type": "medium",
+     "q": "上流の方で見つかった足あとは、それまでのものとどう違ったか。",
+     "options": [
+      "形がまるでちがい、ずっと小さかった",
+      "形は同じだが、ずっと大きかった",
+      "岩の上ではなく、砂の上についていた",
+      "すでに、だれかに掘り取られていた"
+     ],
+     "answer": 0,
+     "evidence": "そのあしあとは、いままでのとはまるで形もちがい、よほど小さかったのです",
+     "why": {
+      "en": "(1) “まるで形もちがい、よほど小さかった” – the new footprints upstream had a completely different shape and were much smaller.",
+      "vi": "(1) “まるで形もちがい、よほど小さかった” – dấu chân mới ở thượng nguồn có hình dạng khác hẳn và nhỏ hơn nhiều.",
+      "es": "(1) “まるで形もちがい、よほど小さかった” – las nuevas huellas río arriba tenían una forma muy distinta y eran mucho más pequeñas.",
+      "pt": "(1) “まるで形もちがい、よほど小さかった” – as novas pegadas rio acima tinham forma bem diferente e eram muito menores.",
+      "fr": "(1) “まるで形もちがい、よほど小さかった” – les nouvelles empreintes en amont avaient une tout autre forme et étaient bien plus petites.",
+      "de": "(1) “まるで形もちがい、よほど小さかった” – die neuen Spuren flussaufwärts hatten eine ganz andere Form und waren viel kleiner.",
+      "id": "(1) “まるで形もちがい、よほど小さかった” – jejak baru di hulu bentuknya sama sekali berbeda dan jauh lebih kecil.",
+      "th": "(1) “まるで形もちがい、よほど小さかった” – รอยเท้าใหม่ทางต้นน้ำมีรูปร่างต่างไปเลยและเล็กกว่ามาก",
+      "zh": "(1) “まるで形もちがい、よほど小さかった” – 上游发现的新脚印形状完全不同，而且小得多。",
+      "ja": "(1) “まるで形もちがい、よほど小さかった”とあり、新しい足あとは形がまるでちがい、ずっと小さかったのです。",
+      "ko": "(1) “まるで形もちがい、よほど小さかった” – 상류에서 찾은 발자국은 모양이 전혀 다르고 훨씬 작았어요.",
+      "hi": "(1) “まるで形もちがい、よほど小さかった” – ऊपर की ओर मिले नए पदचिह्न बिल्कुल अलग आकार के और बहुत छोटे थे।",
+      "ar": "(1) “まるで形もちがい、よほど小さかった” – كانت الآثار الجديدة في أعلى النهر مختلفة الشكل تمامًا وأصغر بكثير.",
+      "ru": "(1) “まるで形もちがい、よほど小さかった” – новые следы выше по течению были совсем другой формы и гораздо меньше.",
+      "tr": "(1) “まるで形もちがい、よほど小さかった” – yukarıda bulunan yeni ayak izlerinin şekli bambaşkaydı ve çok daha küçüktü."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-igirisu-2",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者が、そこはポンペイの火山灰の中のように思えたのは、なぜか。",
+     "options": [
+      "イタリヤから来た人たちが、いっしょに掘っていたから",
+      "近くの火山が、ちょうど煙を出しはじめていたから",
+      "みんなが掘る中、はでな着物の女たちがいて日が白く照ったから",
+      "足あとが、もう全部掘り出されてしまっていたから"
+     ],
+     "answer": 2,
+     "evidence": "殊に四、五人の女たちが、けばけばしい色の着物を着て",
+     "why": {
+      "en": "(3) “けばけばしい色の着物を着て” – with everyone digging, women in gaudy kimonos walking by and the sun shining white, it looked like Pompeii.",
+      "vi": "(3) “けばけばしい色の着物を着て” – mọi người đang đào, mấy người phụ nữ mặc kimono sặc sỡ đi qua và nắng trắng chói, nên trông như Pompeii.",
+      "es": "(3) “けばけばしい色の着物を着て” – todos cavando, mujeres con kimonos llamativos y el sol blanco brillando: parecía Pompeya.",
+      "pt": "(3) “けばけばしい色の着物を着て” – todos cavando, mulheres de quimonos berrantes e o sol branco brilhando: parecia Pompeia.",
+      "fr": "(3) “けばけばしい色の着物を着て” – tout le monde creusait, des femmes en kimonos criards passaient et le soleil brillait blanc : on aurait dit Pompéi.",
+      "de": "(3) “けばけばしい色の着物を着て” – alle gruben, Frauen in grellen Kimonos gingen vorbei, die Sonne schien weiß – wie in Pompeji.",
+      "id": "(3) “けばけばしい色の着物を着て” – semua menggali, beberapa perempuan berkimono mencolok lewat dan matahari bersinar putih, seperti Pompeii.",
+      "th": "(3) “けばけばしい色の着物を着て” – ทุกคนกำลังขุด มีผู้หญิงใส่กิโมโนสีฉูดฉาดเดินผ่าน และแดดส่องขาวจ้า จึงดูเหมือนปอมเปอี",
+      "zh": "(3) “けばけばしい色の着物を着て” – 大家都在挖，几个穿着艳丽和服的女人走过，阳光又白亮，看起来就像庞贝。",
+      "ja": "(3) “けばけばしい色の着物を着て”とあり、掘る人々に加えて、はでな着物の女たちや白く照る日が見えたからです。",
+      "ko": "(3) “けばけばしい色の着物を着て” – 모두 땅을 파는 가운데 화려한 기모노의 여자들이 걷고 햇빛이 하얗게 비쳐 폼페이처럼 보였어요.",
+      "hi": "(3) “けばけばしい色の着物を着て” – सब खुदाई कर रहे थे, भड़कीले किमोनो वाली औरतें गुज़र रही थीं और धूप सफ़ेद चमक रही थी – पोम्पेई जैसा लगा।",
+      "ar": "(3) “けばけばしい色の着物を着て” – الجميع يحفرون ونساء بكيمونو صارخ الألوان يمررن والشمس تسطع بيضاء، فبدا المكان كبومبي.",
+      "ru": "(3) “けばけばしい色の着物を着て” – все копали, мимо шли женщины в ярких кимоно, и солнце светило белым – совсем как Помпеи.",
+      "tr": "(3) “けばけばしい色の着物を着て” – herkes kazıyor, cafcaflı kimonolu kadınlar geçiyor, güneş bembeyaz parlıyordu; Pompeii gibiydi."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-akatonbo",
+   "type": "medium",
+   "text": "赤とんぼは、三回ほど空をまわって、いつも休む一本の垣根の竹の上に、チョイととまりました。\n赤とんぼの休んでいる竹には、朝顔のつるがまきついています。昨年の夏、この別荘の主人が植えていった朝顔の結んだ実が、また生えたんだろう――と赤とんぼは思いました。\n今はこの家には誰もいないので、雨戸が淋しくしまっています。\n赤とんぼは、ツイと竹の先からからだを離して、高い空に舞い上がりました。\n三四人の人が、こっちへやって来ます。\n赤とんぼは、さっきの竹にまたとまって、じっと近づいて来る人々を見ていました。\n一番最初にかけて来たのは、赤いリボンの帽子をかぶったかあいいおじょうちゃんでした。それから、おじょうちゃんのお母さん、荷物をドッサリ持った書生さん――と、こう三人です。\n赤とんぼは、かあいいおじょうちゃんの赤いリボンにとまってみたくなりました。\nでも、おじょうちゃんが怒るとこわいな――と、赤とんぼは頭をかたげました。\nけど、とうとう、おじょうちゃんが前へ来たとき、赤とんぼは、おじょうちゃんの赤いリボンに飛びうつりました。",
+   "notes": [
+    {
+     "w": "淋しく",
+     "r": "さびしく"
+    },
+    {
+     "w": "舞い上がりました",
+     "r": "まいあがりました"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "赤とんぼ",
+    "author": "新美南吉",
+    "died": 1943,
+    "url": "https://www.aozora.gr.jp/cards/000121/card4253.html",
+    "license": "public-domain",
+    "date": "2026-12-06",
+    "edit": "trích phần mở đầu truyện, bỏ 3 câu ngắn (cảnh làng núi, \"眼玉\"), dừng trước câu thoại đầu tiên"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-akatonbo-1",
+     "section": "read",
+     "type": "medium",
+     "q": "竹にまきついている朝顔を見て、赤とんぼはどう思ったか。",
+     "options": [
+      "今年の春に、だれかが新しく植えたのだろう",
+      "風が遠くの畑から、種を運んできたのだろう",
+      "おじょうちゃんが、竹といっしょに持ってきたのだろう",
+      "去年の夏に主人が植えた朝顔の実から、また生えたのだろう"
+     ],
+     "answer": 3,
+     "evidence": "昨年の夏、この別荘の主人が植えていった朝顔の結んだ実が、また生えたんだろう",
+     "why": {
+      "en": "(4) “朝顔の結んだ実が、また生えたんだろう” – it thought seeds from the morning glory the owner planted last summer had sprouted again.",
+      "vi": "(4) “朝顔の結んだ実が、また生えたんだろう” – nó nghĩ hạt của cây bìm bìm chủ nhà trồng mùa hè năm ngoái lại mọc lên.",
+      "es": "(4) “朝顔の結んだ実が、また生えたんだろう” – pensó que las semillas de la campanilla que el dueño plantó el verano pasado habían vuelto a brotar.",
+      "pt": "(4) “朝顔の結んだ実が、また生えたんだろう” – pensou que as sementes da glória-da-manhã plantada pelo dono no verão passado brotaram de novo.",
+      "fr": "(4) “朝顔の結んだ実が、また生えたんだろう” – elle pensa que les graines du liseron planté par le propriétaire l’été dernier avaient repoussé.",
+      "de": "(4) “朝顔の結んだ実が、また生えたんだろう” – sie dachte, die Samen der Prunkwinde, die der Besitzer letzten Sommer pflanzte, seien neu aufgegangen.",
+      "id": "(4) “朝顔の結んだ実が、また生えたんだろう” – ia mengira biji kembang pagi yang ditanam pemilik musim panas lalu tumbuh lagi.",
+      "th": "(4) “朝顔の結んだ実が、また生えたんだろう” – มันคิดว่าเมล็ดผักบุ้งฝรั่งที่เจ้าของปลูกไว้เมื่อฤดูร้อนปีก่อนงอกขึ้นมาอีก",
+      "zh": "(4) “朝顔の結んだ実が、また生えたんだろう” – 它想，是去年夏天主人种的牵牛花结的籽又长出来了吧。",
+      "ja": "(4) “朝顔の結んだ実が、また生えたんだろう”とあり、去年の夏に主人が植えた朝顔の実からまた生えたのだろうと思いました。",
+      "ko": "(4) “朝顔の結んだ実が、また生えたんだろう” – 작년 여름 주인이 심고 간 나팔꽃 씨에서 다시 났겠지 하고 생각했어요.",
+      "hi": "(4) “朝顔の結んだ実が、また生えたんだろう” – उसने सोचा कि पिछली गर्मी मालिक के लगाए मॉर्निंग ग्लोरी के बीज फिर उग आए होंगे।",
+      "ar": "(4) “朝顔の結んだ実が、また生えたんだろう” – ظنّ أن بذور نبات مجد الصباح الذي زرعه المالك الصيف الماضي نبتت من جديد.",
+      "ru": "(4) “朝顔の結んだ実が、また生えたんだろう” – она решила, что семена вьюнка, посаженного хозяином прошлым летом, снова проросли.",
+      "tr": "(4) “朝顔の結んだ実が、また生えたんだろう” – sahibinin geçen yaz diktiği sabah sefasının tohumlarının yeniden filizlendiğini düşündü."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-akatonbo-2",
+     "section": "read",
+     "type": "medium",
+     "q": "赤とんぼは、最後にどうしたか。",
+     "options": [
+      "おじょうちゃんがこわくて、高い空へにげた",
+      "おじょうちゃんの赤いリボンに飛びうつった",
+      "書生さんが持っている荷物の上にとまった",
+      "垣根の竹にとまったまま、じっと動かなかった"
+     ],
+     "answer": 1,
+     "evidence": "赤とんぼは、おじょうちゃんの赤いリボンに飛びうつりました",
+     "why": {
+      "en": "(2) “赤いリボンに飛びうつりました” – after hesitating, the dragonfly finally hopped onto the girl’s red ribbon.",
+      "vi": "(2) “赤いリボンに飛びうつりました” – sau một hồi do dự, chuồn chuồn đỏ cuối cùng bay sang đậu lên chiếc nơ đỏ của cô bé.",
+      "es": "(2) “赤いリボンに飛びうつりました” – tras dudar, la libélula por fin saltó al lazo rojo de la niña.",
+      "pt": "(2) “赤いリボンに飛びうつりました” – depois de hesitar, a libélula finalmente pulou para o laço vermelho da menina.",
+      "fr": "(2) “赤いリボンに飛びうつりました” – après avoir hésité, la libellule sauta enfin sur le ruban rouge de la fillette.",
+      "de": "(2) “赤いリボンに飛びうつりました” – nach kurzem Zögern sprang die Libelle schließlich auf das rote Band des Mädchens.",
+      "id": "(2) “赤いリボンに飛びうつりました” – setelah ragu, capung merah akhirnya pindah ke pita merah si gadis kecil.",
+      "th": "(2) “赤いリボンに飛びうつりました” – หลังลังเลอยู่ แมลงปอแดงก็บินไปเกาะโบว์สีแดงของหนูน้อยในที่สุด",
+      "zh": "(2) “赤いリボンに飛びうつりました” – 犹豫之后，红蜻蜓终于飞到了小姑娘的红丝带上。",
+      "ja": "(2) “赤いリボンに飛びうつりました”とあり、赤とんぼは最後におじょうちゃんの赤いリボンに飛びうつりました。",
+      "ko": "(2) “赤いリボンに飛びうつりました” – 망설이다가 결국 고추잠자리는 아가씨의 빨간 리본으로 옮겨 앉았어요.",
+      "hi": "(2) “赤いリボンに飛びうつりました” – झिझकने के बाद लाल ड्रैगनफ़्लाई आख़िर बच्ची के लाल रिबन पर जा बैठी।",
+      "ar": "(2) “赤いリボンに飛びうつりました” – بعد تردد قفزت اليعسوبة أخيرًا إلى شريط الفتاة الأحمر.",
+      "ru": "(2) “赤いリボンに飛びうつりました” – поколебавшись, стрекоза всё-таки перелетела на красную ленту девочки.",
+      "tr": "(2) “赤いリボンに飛びうつりました” – bir süre tereddüt ettikten sonra kırmızı yusufçuk sonunda kızın kırmızı kurdelesine kondu."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-himawari",
+   "type": "short",
+   "text": "若いヒマワリの茎の上部の葉は太陽に正対になるように動き、朝には東を向いていたのが夕方には西を向く。日没後はまもなく起きあがり、夜明け前にはふたたび東に向く。この運動はつぼみを付ける頃まで続くが、つぼみが大きくなり花が開く頃には生長が止まるため動かなくなる。その過程で日中の西への動きがだんだん小さくなるにもかかわらず夜間に東へ戻る動きは変わらないため、完全に開いた花は基本的に東を向いたままほとんど動かない。",
+   "notes": [
+    {
+     "w": "茎",
+     "r": "くき"
+    },
+    {
+     "w": "日没",
+     "r": "にちぼつ"
+    }
+   ],
+   "src": {
+    "kind": "wikipedia",
+    "work": "ヒマワリ",
+    "url": "https://ja.wikipedia.org/w/index.php?title=%E3%83%92%E3%83%9E%E3%83%AF%E3%83%AA&oldid=112007625",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 112007625,
+    "edit": "mục 特徴 (chuyển động theo mặt trời): trích 4 câu liền, không sửa"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-himawari-1",
+     "section": "read",
+     "type": "short",
+     "q": "花が完全に開いたヒマワリは、どのようになると述べているか。",
+     "options": [
+      "一日中、太陽を追って動きつづける",
+      "朝は東、夕方は西を向くようになる",
+      "ほとんど動かずに、東を向いたままになる",
+      "ほとんど動かずに、西を向いたままになる"
+     ],
+     "answer": 2,
+     "evidence": "完全に開いた花は基本的に東を向いたままほとんど動かない",
+     "why": {
+      "en": "(3) “東を向いたままほとんど動かない” – the westward daytime motion shrinks while the return east continues, so the open flower stays facing east.",
+      "vi": "(3) “東を向いたままほとんど動かない” – chuyển động về tây ban ngày nhỏ dần còn việc quay lại phía đông vẫn giữ, nên hoa nở hẳn cứ hướng đông.",
+      "es": "(3) “東を向いたままほとんど動かない” – el giro diurno al oeste se reduce y el regreso al este sigue, así que la flor abierta queda mirando al este.",
+      "pt": "(3) “東を向いたままほとんど動かない” – o giro diurno para oeste diminui e o retorno ao leste continua, então a flor aberta fica voltada para o leste.",
+      "fr": "(3) “東を向いたままほとんど動かない” – le mouvement vers l’ouest diminue mais le retour à l’est demeure : la fleur ouverte reste tournée vers l’est.",
+      "de": "(3) “東を向いたままほとんど動かない” – die Bewegung nach Westen wird kleiner, die Rückkehr nach Osten bleibt – die offene Blüte schaut nach Osten.",
+      "id": "(3) “東を向いたままほとんど動かない” – gerak ke barat di siang hari mengecil, tetapi kembali ke timur tetap, jadi bunga mekar tetap menghadap timur.",
+      "th": "(3) “東を向いたままほとんど動かない” – การหันไปทางตะวันตกตอนกลางวันลดลง แต่การหันกลับทางตะวันออกยังเท่าเดิม ดอกที่บานเต็มจึงหันทางตะวันออก",
+      "zh": "(3) “東を向いたままほとんど動かない” – 白天向西转动越来越小，夜里回东却不变，所以完全开放的花一直朝东。",
+      "ja": "(3) “東を向いたままほとんど動かない”とあり、完全に開いた花は東を向いたままほとんど動きません。",
+      "ko": "(3) “東を向いたままほとんど動かない” – 낮에 서쪽으로 도는 움직임은 줄지만 동쪽으로 돌아오는 움직임은 그대로라, 활짝 핀 꽃은 동쪽을 향해요.",
+      "hi": "(3) “東を向いたままほとんど動かない” – दिन में पश्चिम की ओर घूमना घटता है पर पूर्व लौटना बना रहता है, इसलिए खिला फूल पूर्व की ओर रहता है।",
+      "ar": "(3) “東を向いたままほとんど動かない” – تقل حركة النهار نحو الغرب ويبقى الرجوع إلى الشرق، فتظل الزهرة المتفتحة متجهة شرقًا.",
+      "ru": "(3) “東を向いたままほとんど動かない” – дневной поворот на запад слабеет, а возврат на восток остаётся, поэтому раскрытый цветок смотрит на восток.",
+      "tr": "(3) “東を向いたままほとんど動かない” – gündüz batıya dönüş azalır ama doğuya dönüş sürer; bu yüzden açmış çiçek doğuya bakar kalır."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-furin",
+   "type": "short",
+   "text": "秋を知らせるスズムシなどの虫の声とも似ている。冷房のなかった時代に日本のむしむしとした湿気の多い暑い夏をやり過ごすため、日本人は風鈴の音を聞くことに涼しの風情を感じてきた。\nガラス製の風鈴には絵付けされているものが多く、花火、トンボ、朝顔、金魚などを図案が定番になっているが、元々は魔除けのためのものであったため赤色に塗られていた。\n日本では夏の風物詩の一つとなっている。",
+   "notes": [
+    {
+     "w": "風鈴",
+     "r": "ふうりん"
+    }
+   ],
+   "src": {
+    "kind": "wikipedia",
+    "work": "風鈴",
+    "url": "https://ja.wikipedia.org/w/index.php?title=%E9%A2%A8%E9%88%B4&oldid=111184262",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 111184262,
+    "edit": "mục 概要: trích 4 câu liền (từ \"秋を知らせる\" đến \"夏の風物詩\"), không sửa"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-furin-1",
+     "section": "read",
+     "type": "short",
+     "q": "ガラス製の風鈴は、もともと何色に塗られていたか。また、それはなぜか。",
+     "options": [
+      "赤色で、魔除けのためのものだったから",
+      "青色で、涼しく見せるためだったから",
+      "金色で、金魚の色に合わせたから",
+      "白色で、音をよく響かせるためだったから"
+     ],
+     "answer": 0,
+     "evidence": "元々は魔除けのためのものであったため赤色に塗られていた",
+     "why": {
+      "en": "(1) “魔除けのためのものであったため赤色” – wind chimes were originally meant to ward off evil, so they were painted red.",
+      "vi": "(1) “魔除けのためのものであったため赤色” – chuông gió vốn để xua tà nên được sơn màu đỏ.",
+      "es": "(1) “魔除けのためのものであったため赤色” – los furin servían en origen para alejar el mal, por eso se pintaban de rojo.",
+      "pt": "(1) “魔除けのためのものであったため赤色” – os furin serviam originalmente para afastar o mal, por isso eram pintados de vermelho.",
+      "fr": "(1) “魔除けのためのものであったため赤色” – à l’origine, les carillons servaient à éloigner le mal, d’où la peinture rouge.",
+      "de": "(1) “魔除けのためのものであったため赤色” – Windspiele sollten ursprünglich Unheil abwehren, deshalb waren sie rot bemalt.",
+      "id": "(1) “魔除けのためのものであったため赤色” – lonceng angin awalnya untuk menolak bala, jadi dicat merah.",
+      "th": "(1) “魔除けのためのものであったため赤色” – กระดิ่งลมเดิมใช้ปัดเป่าสิ่งชั่วร้าย จึงทาสีแดง",
+      "zh": "(1) “魔除けのためのものであったため赤色” – 风铃原本用来驱邪，所以涂成红色。",
+      "ja": "(1) “魔除けのためのものであったため赤色”とあり、もともと魔除けのためのものだったので赤色に塗られていました。",
+      "ko": "(1) “魔除けのためのものであったため赤色” – 풍경은 원래 액막이용이어서 빨간색으로 칠해졌어요.",
+      "hi": "(1) “魔除けのためのものであったため赤色” – विंड-चाइम मूल रूप से बुरी शक्तियाँ दूर रखने के लिए थे, इसलिए लाल रंगे जाते थे।",
+      "ar": "(1) “魔除けのためのものであったため赤色” – كانت أجراس الريح في الأصل لطرد الشر، فكانت تُطلى بالأحمر.",
+      "ru": "(1) “魔除けのためのものであったため赤色” – изначально колокольчики отгоняли зло, поэтому их красили в красный.",
+      "tr": "(1) “魔除けのためのものであったため赤色” – rüzgâr çanları aslen kötülüğü uzak tutmak içindi, bu yüzden kırmızıya boyanırdı."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-kocha",
+   "type": "short",
+   "text": "茶葉を熱湯で抽出し、その抽出液を飲用する。\n好みにより、砂糖、ミルク、レモン、ジャムなどを入れて飲むが、後述するようにこれは茶湯の水色の呈色に影響する。ティーバッグを使えば、手軽に紅茶を楽しむことができる。さらに、シナモンなど入れて飲んだりすることがあり、独特の風味や味を楽しむことができる。これは、シナモンティーという。\n紅茶とミルクを合わせたもの、いわゆるミルクティーをいれる際に、ミルクを先に入れるか、紅茶の中にミルクを落とすかが、紅茶好きの間では常に議論の種になる。",
+   "notes": [
+    {
+     "w": "呈色",
+     "r": "ていしょく"
+    }
+   ],
+   "src": {
+    "kind": "wikipedia",
+    "work": "紅茶",
+    "url": "https://ja.wikipedia.org/w/index.php?title=%E7%B4%85%E8%8C%B6&oldid=111673102",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 111673102,
+    "edit": "mục cách uống: giữ câu 1 và 4 câu tiếp theo, bỏ 1 câu có ngoặc 「」 và đoạn có số/chữ Latin"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-kocha-1",
+     "section": "read",
+     "type": "short",
+     "q": "紅茶好きの間で、いつも議論になるのはどんなことか。",
+     "options": [
+      "紅茶に入れるのは、砂糖とジャムとレモンのどれがいちばんよいか",
+      "ティーバッグと茶葉の、どちらがおいしいか",
+      "シナモンを入れた紅茶を、何と呼ぶか",
+      "ミルクティーを作るとき、ミルクを先に入れるか後に入れるか"
+     ],
+     "answer": 3,
+     "evidence": "ミルクを先に入れるか、紅茶の中にミルクを落とすかが、紅茶好きの間では常に議論の種になる",
+     "why": {
+      "en": "(4) “常に議論の種になる” – whether to pour milk first or add it to the tea afterwards is a constant debate among tea lovers.",
+      "vi": "(4) “常に議論の種になる” – cho sữa trước hay rót sữa vào trà sau luôn là đề tài tranh cãi của người mê trà.",
+      "es": "(4) “常に議論の種になる” – si echar la leche antes o después en el té es un debate constante entre los amantes del té.",
+      "pt": "(4) “常に議論の種になる” – colocar o leite antes ou depois no chá é um debate constante entre os amantes de chá.",
+      "fr": "(4) “常に議論の種になる” – mettre le lait avant ou après le thé est un éternel débat chez les amateurs.",
+      "de": "(4) “常に議論の種になる” – ob die Milch zuerst oder danach in den Tee kommt, ist unter Teefreunden ein Dauerstreit.",
+      "id": "(4) “常に議論の種になる” – menuang susu lebih dulu atau sesudah teh selalu jadi bahan perdebatan para pencinta teh.",
+      "th": "(4) “常に議論の種になる” – ใส่นมก่อนหรือเทนมลงในชาทีหลัง เป็นเรื่องถกเถียงตลอดในหมู่คนรักชา",
+      "zh": "(4) “常に議論の種になる” – 先放牛奶还是后把牛奶倒进茶里，一直是红茶爱好者争论的话题。",
+      "ja": "(4) “常に議論の種になる”とあり、ミルクを先に入れるか後に入れるかがいつも議論になります。",
+      "ko": "(4) “常に議論の種になる” – 우유를 먼저 넣을지 홍차에 나중에 넣을지가 홍차 애호가들 사이에서 늘 논쟁거리예요.",
+      "hi": "(4) “常に議論の種になる” – दूध पहले डालें या बाद में चाय में – यह चाय-प्रेमियों में हमेशा बहस का विषय है।",
+      "ar": "(4) “常に議論の種になる” – هل يُصب الحليب أولًا أم يُضاف إلى الشاي لاحقًا؟ جدال دائم بين محبي الشاي.",
+      "ru": "(4) “常に議論の種になる” – наливать молоко первым или добавлять в чай потом – вечный спор любителей чая.",
+      "tr": "(4) “常に議論の種になる” – sütü önce mi koymalı yoksa çaya sonra mı eklemeli, çay severler arasında hep tartışma konusudur."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-jitensha",
+   "type": "short",
+   "text": "自転車の普及によって自転車メッセンジャー、自転車教室などの新たな職業が生まれ、また自転車レースも開催されるようになった。自転車レースの形態はのちにオートバイレースや自動車レースへとつながっていった。\n初期の自動車や飛行機の開発者には自転車によって機械製造の基礎を身に付けたものが多く、飛行機を発明したライト兄弟もオハイオ州デイトンの自転車屋であった。いくつかの自動車メーカーは自転車メーカーから成長してきたものである。",
+   "src": {
+    "kind": "wikipedia",
+    "work": "自転車",
+    "url": "https://ja.wikipedia.org/w/index.php?title=%E8%87%AA%E8%BB%A2%E8%BB%8A&oldid=111566101",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 111566101,
+    "edit": "mục ảnh hưởng xã hội: trích 4 câu liền, bỏ câu có chữ Latin/số"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-jitensha-1",
+     "section": "read",
+     "type": "short",
+     "q": "本文の内容に合うものはどれか。",
+     "options": [
+      "自転車レースは、自動車レースをまねて始まった",
+      "自動車メーカーの中には、自転車メーカーから成長したものがある",
+      "ライト兄弟は、オハイオ州デイトンで初めて自転車を発明した人である",
+      "自転車が普及して、多くの職業がなくなった"
+     ],
+     "answer": 1,
+     "evidence": "いくつかの自動車メーカーは自転車メーカーから成長してきたものである",
+     "why": {
+      "en": "(2) “自転車メーカーから成長してきた” – some carmakers grew out of bicycle makers; bicycle racing came first and led to car racing.",
+      "vi": "(2) “自転車メーカーから成長してきた” – một số hãng ô tô lớn lên từ hãng xe đạp; đua xe đạp có trước rồi dẫn tới đua ô tô.",
+      "es": "(2) “自転車メーカーから成長してきた” – algunos fabricantes de coches surgieron de fabricantes de bicicletas; las carreras de bici llevaron a las de coches.",
+      "pt": "(2) “自転車メーカーから成長してきた” – alguns fabricantes de carros nasceram de fabricantes de bicicletas; as corridas de bicicleta levaram às de carro.",
+      "fr": "(2) “自転車メーカーから成長してきた” – certains constructeurs automobiles sont issus de fabricants de vélos ; les courses cyclistes ont mené aux courses auto.",
+      "de": "(2) “自転車メーカーから成長してきた” – manche Autohersteller gingen aus Fahrradherstellern hervor; Radrennen führten zu Autorennen.",
+      "id": "(2) “自転車メーカーから成長してきた” – beberapa produsen mobil tumbuh dari produsen sepeda; balap sepeda lebih dulu lalu mengarah ke balap mobil.",
+      "th": "(2) “自転車メーカーから成長してきた” – ผู้ผลิตรถยนต์บางรายเติบโตมาจากผู้ผลิตจักรยาน และการแข่งจักรยานนำไปสู่การแข่งรถยนต์",
+      "zh": "(2) “自転車メーカーから成長してきた” – 有些汽车厂商是从自行车厂商发展起来的；自行车赛在先，后来发展为汽车赛。",
+      "ja": "(2) “自転車メーカーから成長してきた”とあり、自転車メーカーから成長した自動車メーカーがあります。",
+      "ko": "(2) “自転車メーカーから成長してきた” – 자전거 회사에서 성장한 자동차 회사도 있고, 자전거 경주가 먼저 생겨 자동차 경주로 이어졌어요.",
+      "hi": "(2) “自転車メーカーから成長してきた” – कुछ कार कंपनियाँ साइकिल कंपनियों से बढ़ीं; साइकिल दौड़ पहले थी जो आगे कार दौड़ तक पहुँची।",
+      "ar": "(2) “自転車メーカーから成長してきた” – بعض صانعي السيارات نشؤوا من صانعي الدراجات، وسباقات الدراجات سبقت سباقات السيارات.",
+      "ru": "(2) “自転車メーカーから成長してきた” – некоторые автозаводы выросли из велосипедных фирм; велогонки появились раньше и привели к автогонкам.",
+      "tr": "(2) “自転車メーカーから成長してきた” – bazı otomobil üreticileri bisiklet üreticilerinden doğdu; bisiklet yarışları önce gelip otomobil yarışlarına yol açtı."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-tsuyu",
+   "type": "short",
+   "text": "梅雨は春と盛夏の間、あるいは初夏と盛夏の間にある。\n東アジアでは、春や秋は、温帯低気圧と移動性高気圧が交互に通過して周期的に天気が変化する。そして、春から盛夏の間と、盛夏から秋の間には、中国大陸東部から日本の東方沖に前線が停滞することで雨季となる。この中で、春から盛夏の間の雨季が梅雨、盛夏から秋の間の雨季が秋雨である。\n梅雨は東アジア全体で明瞭である一方、秋雨は中国大陸方面では弱く日本列島方面で明瞭である。また、盛夏から秋の間の雨季の雨の内訳として、台風による雨も無視できないほど影響力を持っている。",
+   "notes": [
+    {
+     "w": "明瞭",
+     "r": "めいりょう"
+    }
+   ],
+   "src": {
+    "kind": "wikipedia",
+    "work": "梅雨",
+    "url": "https://ja.wikipedia.org/w/index.php?title=%E6%A2%85%E9%9B%A8&oldid=112032534",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 112032534,
+    "edit": "mục 季節上の特徴: giữ 6 câu, bỏ 1 câu có ngoặc （…）"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-tsuyu-1",
+     "section": "read",
+     "type": "short",
+     "q": "本文によると、梅雨と秋雨はどう違うか。",
+     "options": [
+      "梅雨は日本列島だけに見られ、秋雨は東アジア全体に見られる",
+      "梅雨は台風による雨で、秋雨は前線が停滞して起こる雨である",
+      "梅雨は東アジア全体ではっきりしているが、秋雨は中国大陸では弱い",
+      "梅雨は盛夏から秋の間に、秋雨は春から盛夏の間に起こる"
+     ],
+     "answer": 2,
+     "evidence": "梅雨は東アジア全体で明瞭である一方、秋雨は中国大陸方面では弱く日本列島方面で明瞭である",
+     "why": {
+      "en": "(3) “秋雨は中国大陸方面では弱く” – the tsuyu rains are clear across East Asia, while autumn rains are weak over mainland China and clear over Japan.",
+      "vi": "(3) “秋雨は中国大陸方面では弱く” – mùa mưa tsuyu rõ rệt khắp Đông Á, còn mưa thu yếu ở lục địa Trung Quốc và rõ ở quần đảo Nhật.",
+      "es": "(3) “秋雨は中国大陸方面では弱く” – la tsuyu es clara en toda Asia oriental; las lluvias de otoño son débiles en China continental y claras en Japón.",
+      "pt": "(3) “秋雨は中国大陸方面では弱く” – a tsuyu é nítida em toda a Ásia Oriental; as chuvas de outono são fracas na China continental e nítidas no Japão.",
+      "fr": "(3) “秋雨は中国大陸方面では弱く” – la saison tsuyu est nette dans toute l’Asie de l’Est ; les pluies d’automne sont faibles en Chine continentale et nettes au Japon.",
+      "de": "(3) “秋雨は中国大陸方面では弱く” – die Tsuyu ist in ganz Ostasien deutlich, der Herbstregen über dem chinesischen Festland schwach, über Japan deutlich.",
+      "id": "(3) “秋雨は中国大陸方面では弱く” – musim hujan tsuyu jelas di seluruh Asia Timur, sedangkan hujan musim gugur lemah di daratan Tiongkok dan jelas di Jepang.",
+      "th": "(3) “秋雨は中国大陸方面では弱く” – ฤดูฝนสึยุชัดเจนทั่วเอเชียตะวันออก ส่วนฝนฤดูใบไม้ร่วงอ่อนในจีนแผ่นดินใหญ่แต่ชัดในญี่ปุ่น",
+      "zh": "(3) “秋雨は中国大陸方面では弱く” – 梅雨在整个东亚都很明显，而秋雨在中国大陆较弱、在日本列岛明显。",
+      "ja": "(3) “秋雨は中国大陸方面では弱く”とあり、梅雨は東アジア全体ではっきりしていますが、秋雨は中国大陸では弱いのです。",
+      "ko": "(3) “秋雨は中国大陸方面では弱く” – 장마는 동아시아 전체에서 뚜렷하지만, 가을장마는 중국 대륙 쪽에서는 약하고 일본 열도 쪽에서 뚜렷해요.",
+      "hi": "(3) “秋雨は中国大陸方面では弱く” – त्सुयु वर्षा पूरे पूर्वी एशिया में स्पष्ट है, जबकि शरद वर्षा चीन की मुख्य भूमि पर कमज़ोर और जापान में स्पष्ट है।",
+      "ar": "(3) “秋雨は中国大陸方面では弱く” – أمطار تسويو واضحة في شرق آسيا كله، أما أمطار الخريف فضعيفة في البر الصيني وواضحة في اليابان.",
+      "ru": "(3) “秋雨は中国大陸方面では弱く” – цую отчётливы по всей Восточной Азии, а осенние дожди слабы над материковым Китаем и выражены над Японией.",
+      "tr": "(3) “秋雨は中国大陸方面では弱く” – tsuyu yağmurları tüm Doğu Asya’da belirgindir; sonbahar yağmurları ise ana kara Çin’de zayıf, Japonya’da belirgindir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-natsujikan",
+   "type": "short",
+   "text": "赤道付近では、日の出と日の入の時刻が時間を調整するほど大きく変動することはないので、一般的にサマータイムの習慣はない。また、オーストラリアのように一部の地域でのみサマータイムを実施している国もある。アメリカ合衆国では、ハワイ州とアリゾナ州を除き、サマータイムが実施されている。世界の人口に占める割合から見れば、サマータイムを採用している国・地域は少数派であり、アジアとアフリカの国々では一般的にサマータイムを採用していない。",
+   "src": {
+    "kind": "wikipedia",
+    "work": "夏時間",
+    "url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%8F%E6%99%82%E9%96%93&oldid=111307213",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 111307213,
+    "edit": "mục 概要: giữ 4 câu, bỏ 1 câu có số"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-natsujikan-1",
+     "section": "read",
+     "type": "short",
+     "q": "赤道付近の地域で、一般にサマータイムの習慣がないのはなぜか。",
+     "options": [
+      "日の出と日の入の時刻が、あまり大きく変わらないから",
+      "その地域に住む人の数が、とても少ないから",
+      "一年中とても暑くて、昼間に外で働くことができないから",
+      "アジアやアフリカの国々が、反対しているから"
+     ],
+     "answer": 0,
+     "evidence": "日の出と日の入の時刻が時間を調整するほど大きく変動することはないので",
+     "why": {
+      "en": "(1) “大きく変動することはないので” – near the equator, sunrise and sunset times do not change enough to be worth shifting the clock.",
+      "vi": "(1) “大きく変動することはないので” – gần xích đạo, giờ mặt trời mọc và lặn không thay đổi đến mức cần chỉnh đồng hồ.",
+      "es": "(1) “大きく変動することはないので” – cerca del ecuador, la salida y la puesta del sol no varían lo bastante como para cambiar la hora.",
+      "pt": "(1) “大きく変動することはないので” – perto do equador, o nascer e o pôr do sol não variam o bastante para mudar o relógio.",
+      "fr": "(1) “大きく変動することはないので” – près de l’équateur, lever et coucher du soleil varient trop peu pour justifier un changement d’heure.",
+      "de": "(1) “大きく変動することはないので” – in Äquatornähe ändern sich Sonnenauf- und -untergang zu wenig, um die Uhr umzustellen.",
+      "id": "(1) “大きく変動することはないので” – dekat khatulistiwa, waktu matahari terbit dan terbenam tak cukup berubah untuk menggeser jam.",
+      "th": "(1) “大きく変動することはないので” – ใกล้เส้นศูนย์สูตร เวลาพระอาทิตย์ขึ้นและตกเปลี่ยนไม่มากพอที่จะต้องปรับนาฬิกา",
+      "zh": "(1) “大きく変動することはないので” – 赤道附近日出日落时间变化不大，不值得调整时钟。",
+      "ja": "(1) “大きく変動することはないので”とあり、日の出と日の入の時刻があまり大きく変わらないからです。",
+      "ko": "(1) “大きく変動することはないので” – 적도 부근은 해 뜨고 지는 시각이 시계를 조정할 만큼 크게 변하지 않기 때문이에요.",
+      "hi": "(1) “大きく変動することはないので” – भूमध्य रेखा के पास सूर्योदय-सूर्यास्त का समय इतना नहीं बदलता कि घड़ी बदलनी पड़े।",
+      "ar": "(1) “大きく変動することはないので” – قرب خط الاستواء لا تتغير أوقات الشروق والغروب بما يكفي لتعديل الساعة.",
+      "ru": "(1) “大きく変動することはないので” – у экватора время восхода и заката меняется слишком мало, чтобы переводить часы.",
+      "tr": "(1) “大きく変動することはないので” – ekvator yakınında gün doğumu ve batımı saati, saati ayarlamayı gerektirecek kadar değişmez."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-undokai",
+   "type": "compare",
+   "text": "A\n日本の学校運動会は全日の授業を行わずに実施されることが多い。\nその目的は、連帯感・協力・調和・団結力などを養う点にあるとされる。学習指導要領においては、児童生徒の自主的・自発的な活動が助長されるように指導を行うこととされている。\n高校の場合は学校の運動場ではなく、地元の陸上競技場や体育館等の施設で行う場合もある。\nまた、運動会の準備や練習に割く時間の確保が難しい等の事情で、運動会の時間を短縮する傾向があり、結果的に昼食時間を取らない運動会も増えつつある。さらに学校現場での教職員の負担軽減の観点からも、競技種目の精選や半日開催などが提言されるようになった。\n種目内容は、競走競技、団体競技、球技、格技、体操・ダンス・マスゲーム、レクリエーション種目、応援合戦などである。\nB\nタイの運動会は保健・体育科における一つの行事として位置づけられている。日本の運動会の目的とは異なり、タイの運動会の目的は、生徒が興味を持ったスポーツや得意であるスポーツに自主的に参加させることや、体育科の時間で習ったスキルの発揮が重視されている。\nまた、実施種目と組分けの方法も日本の運動会とは異なり、クラス全体で参加するような種目がなく、スポーツ種目はスポーツが得意な生徒が自主的に参加するものとなっている。スポーツ種目に参加した生徒個人に対して金・銀・銅などのメダルを授与することもタイの運動会の特徴とされている。",
+   "notes": [
+    {
+     "w": "保健",
+     "r": "ほけん"
+    },
+    {
+     "w": "位置づけ",
+     "r": "いちづけ"
+    }
+   ],
+   "src": {
+    "kind": "wikipedia",
+    "work": "運動会",
+    "url": "https://ja.wikipedia.org/w/index.php?title=%E9%81%8B%E5%8B%95%E4%BC%9A&oldid=111764734",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 111764734,
+    "edit": "A = mục 学校運動会 (Nhật Bản): giữ 7 câu, bỏ câu có ngoặc/số/chữ Latin; B = mục 海外の運動会・タイ: trích 4 câu liền"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-undokai-1",
+     "section": "read",
+     "type": "compare",
+     "q": "AとBの運動会の目的について、正しいものはどれか。",
+     "options": [
+      "AもBも、メダルを取ることをいちばんの目的としている",
+      "Aは協力や団結力を養うこと、Bは好きなスポーツへの自主的な参加を重んじる",
+      "Aは個人の記録を、Bはクラス全体の団結を大切にしている",
+      "AもBも、全日の授業を休んで行うことを目的としている"
+     ],
+     "answer": 1,
+     "evidence": "その目的は、連帯感・協力・調和・団結力などを養う点にあるとされる",
+     "why": {
+      "en": "(2) “連帯感・協力・調和・団結力などを養う” – A aims to build solidarity and cooperation; B stresses pupils freely joining sports they like or are good at.",
+      "vi": "(2) “連帯感・協力・調和・団結力などを養う” – A nhằm bồi dưỡng tinh thần đoàn kết, hợp tác; B coi trọng việc học sinh tự nguyện tham gia môn mình thích.",
+      "es": "(2) “連帯感・協力・調和・団結力などを養う” – A busca fomentar la solidaridad y la cooperación; B valora que el alumno participe por iniciativa propia en el deporte que le gusta.",
+      "pt": "(2) “連帯感・協力・調和・団結力などを養う” – A visa cultivar união e cooperação; B valoriza a participação espontânea do aluno no esporte de que gosta.",
+      "fr": "(2) “連帯感・協力・調和・団結力などを養う” – A vise à cultiver solidarité et coopération ; B privilégie la participation volontaire aux sports qu’on aime.",
+      "de": "(2) “連帯感・協力・調和・団結力などを養う” – A will Zusammenhalt und Kooperation fördern; B legt Wert auf freiwillige Teilnahme an Lieblingssportarten.",
+      "id": "(2) “連帯感・協力・調和・団結力などを養う” – A bertujuan memupuk kebersamaan dan kerja sama; B mengutamakan siswa ikut sukarela di olahraga yang disukai.",
+      "th": "(2) “連帯感・協力・調和・団結力などを養う” – A มุ่งปลูกฝังความสามัคคีและความร่วมมือ ส่วน B เน้นให้นักเรียนสมัครใจเข้าร่วมกีฬาที่ชอบ",
+      "zh": "(2) “連帯感・協力・調和・団結力などを養う” – A的目的是培养团结与合作；B重视学生自主参加自己喜欢或擅长的运动。",
+      "ja": "(2) “連帯感・協力・調和・団結力などを養う”とあり、Aは協力や団結力を養うこと、Bは好きなスポーツへの自主的な参加を重んじています。",
+      "ko": "(2) “連帯感・協力・調和・団結力などを養う” – A는 연대감과 협력을 기르는 것이 목적이고, B는 좋아하는 스포츠에 자발적으로 참가하는 것을 중시해요.",
+      "hi": "(2) “連帯感・協力・調和・団結力などを養う” – A का उद्देश्य एकजुटता और सहयोग बढ़ाना है; B पसंद के खेल में स्वेच्छा से भाग लेने पर ज़ोर देता है।",
+      "ar": "(2) “連帯感・協力・調和・団結力などを養う” – تهدف A إلى تنمية التضامن والتعاون، وتركز B على مشاركة الطالب طوعًا في الرياضة التي يحبها.",
+      "ru": "(2) “連帯感・協力・調和・団結力などを養う” – цель A – сплочённость и сотрудничество; B ценит добровольное участие в любимом виде спорта.",
+      "tr": "(2) “連帯感・協力・調和・団結力などを養う” – A dayanışma ve işbirliği geliştirmeyi amaçlar; B öğrencinin sevdiği spora gönüllü katılımını önemser."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-undokai-2",
+     "section": "read",
+     "type": "compare",
+     "q": "Bのタイの運動会について、Aの日本の運動会と比べて言えることはどれか。",
+     "options": [
+      "日本と同じく、応援合戦や団体競技が中心になっている",
+      "日本と同じく、昼食時間を取らない運動会が増えている",
+      "日本とちがって、地元の陸上競技場でしか行わない",
+      "クラス全体で出る種目がなく、得意な生徒が自主的に参加する"
+     ],
+     "answer": 3,
+     "evidence": "クラス全体で参加するような種目がなく",
+     "why": {
+      "en": "(4) “クラス全体で参加するような種目がなく” – unlike Japan, Thai sports days have no whole-class events; pupils good at a sport take part voluntarily.",
+      "vi": "(4) “クラス全体で参加するような種目がなく” – khác Nhật, hội thao Thái không có môn cả lớp cùng tham gia; học sinh giỏi môn nào tự nguyện tham gia môn đó.",
+      "es": "(4) “クラス全体で参加するような種目がなく” – a diferencia de Japón, en Tailandia no hay pruebas de toda la clase; participan por voluntad propia los alumnos hábiles.",
+      "pt": "(4) “クラス全体で参加するような種目がなく” – diferente do Japão, na Tailândia não há provas da turma inteira; participam por vontade própria os alunos que se destacam.",
+      "fr": "(4) “クラス全体で参加するような種目がなく” – contrairement au Japon, pas d’épreuves pour toute la classe en Thaïlande : les élèves doués participent volontairement.",
+      "de": "(4) “クラス全体で参加するような種目がなく” – anders als in Japan gibt es in Thailand keine Klassenwettbewerbe; sportliche Schüler nehmen freiwillig teil.",
+      "id": "(4) “クラス全体で参加するような種目がなく” – berbeda dari Jepang, di Thailand tak ada lomba seluruh kelas; siswa yang mahir ikut secara sukarela.",
+      "th": "(4) “クラス全体で参加するような種目がなく” – ต่างจากญี่ปุ่น งานกีฬาไทยไม่มีรายการที่ทั้งห้องร่วมกัน นักเรียนที่เก่งจะสมัครใจเข้าร่วมเอง",
+      "zh": "(4) “クラス全体で参加するような種目がなく” – 与日本不同，泰国运动会没有全班参加的项目，由擅长的学生自主参加。",
+      "ja": "(4) “クラス全体で参加するような種目がなく”とあり、タイではクラス全体で出る種目がなく、得意な生徒が自主的に参加します。",
+      "ko": "(4) “クラス全体で参加するような種目がなく” – 일본과 달리 태국 운동회에는 반 전체가 나가는 종목이 없고, 잘하는 학생이 자발적으로 참가해요.",
+      "hi": "(4) “クラス全体で参加するような種目がなく” – जापान के उलट थाईलैंड में पूरी कक्षा वाली स्पर्धाएँ नहीं; खेल में अच्छे छात्र स्वेच्छा से भाग लेते हैं।",
+      "ar": "(4) “クラス全体で参加するような種目がなく” – على خلاف اليابان، لا توجد في تايلاند مسابقات للفصل كله، بل يشارك المتميزون طوعًا.",
+      "ru": "(4) “クラス全体で参加するような種目がなく” – в отличие от Японии, в Таиланде нет состязаний всем классом; участвуют по желанию сильные ученики.",
+      "tr": "(4) “クラス全体で参加するような種目がなく” – Japonya’nın aksine Tayland’da tüm sınıfın katıldığı yarış yoktur; o sporda iyi olan öğrenciler gönüllü katılır."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-kyushoku",
+   "type": "compare",
+   "text": "A\nヨーロッパではすべての児童に一斉に学校給食が提供される例は少なく、保護者が学校給食の利用を選択したり家庭で食事が準備できない児童が利用できる制度の場合が多い。\nイギリスの小学校では学校によって、決定された献立を提供する方式の学校やカフェテリア方式の学校など様々である。学校給食をとるのは義務ではなく食事を持参してもよいとされている。イギリスでは教員と給食スタッフが区別されており、昼食時には教員は休憩をとり、給食は給食スタッフや補助職員が担当している。\nB\nドイツでは州の教育指針等で決定されているが、首都ベルリンの小学校には学校給食はなく帰宅して食事を取るのが一般的であり、家で昼食を準備できない児童に対して学童保育として給食が提供されている。\nハンガリーでは小規模な都市では自校式の施設で給食が調理されているが、大都市ではケータリングで給食が実施されることが多くなっている。\nフランスの小学校では家で昼食をとることができない児童に対して有料で給食が提供されている。",
+   "src": {
+    "kind": "wikipedia",
+    "work": "給食",
+    "url": "https://ja.wikipedia.org/w/index.php?title=%E7%B5%A6%E9%A3%9F&oldid=111739635",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 111739635,
+    "edit": "A = mục ヨーロッパ・イギリス: giữ 4 câu; B = các mục ドイツ, ハンガリー, フランス: mỗi mục 1 câu; bỏ câu có số/ngoặc"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-kyushoku-1",
+     "section": "read",
+     "type": "compare",
+     "q": "AとBの両方から言えることは何か。",
+     "options": [
+      "どの国でも、給食はすべての児童に無料で出される",
+      "どの国でも、教員が給食の準備と片づけをしている",
+      "家で昼食を準備できない子どものために、給食が用意されることがある",
+      "どの国でも、給食をとることが義務になっている"
+     ],
+     "answer": 2,
+     "evidence": "家庭で食事が準備できない児童が利用できる制度の場合が多い",
+     "why": {
+      "en": "(3) “家庭で食事が準備できない児童” – A says European lunches often serve children whose families cannot prepare a meal; B says the same of Berlin and France.",
+      "vi": "(3) “家庭で食事が準備できない児童” – A nói ở châu Âu suất ăn thường dành cho trẻ mà gia đình không chuẩn bị được bữa; B cũng nói vậy về Berlin và Pháp.",
+      "es": "(3) “家庭で食事が準備できない児童” – A dice que en Europa el comedor suele ser para niños cuyas familias no pueden preparar comida; B dice lo mismo de Berlín y Francia.",
+      "pt": "(3) “家庭で食事が準備できない児童” – A diz que na Europa a merenda costuma atender crianças cujas famílias não podem preparar refeição; B diz o mesmo de Berlim e França.",
+      "fr": "(3) “家庭で食事が準備できない児童” – A indique qu’en Europe la cantine sert souvent aux enfants dont la famille ne peut cuisiner ; B dit pareil pour Berlin et la France.",
+      "de": "(3) “家庭で食事が準備できない児童” – A: in Europa ist Schulessen oft für Kinder, deren Familie kein Essen machen kann; B sagt das auch für Berlin und Frankreich.",
+      "id": "(3) “家庭で食事が準備できない児童” – A menyebut di Eropa makan siang sering untuk anak yang keluarganya tak bisa menyiapkan makan; B menyebut hal sama di Berlin dan Prancis.",
+      "th": "(3) “家庭で食事が準備できない児童” – A บอกว่าในยุโรปอาหารกลางวันมักมีไว้ให้เด็กที่บ้านเตรียมอาหารไม่ได้ B ก็กล่าวเช่นนั้นถึงเบอร์ลินและฝรั่งเศส",
+      "zh": "(3) “家庭で食事が準備できない児童” – A说欧洲的供餐多为家里无法准备饭的孩子而设；B说柏林和法国也是如此。",
+      "ja": "(3) “家庭で食事が準備できない児童”とあり、Aにも、ベルリンやフランスについて書いたBにも、家で昼食を準備できない子どものための給食があります。",
+      "ko": "(3) “家庭で食事が準備できない児童” – A는 유럽 급식이 집에서 식사를 준비할 수 없는 아이를 위한 경우가 많다고 하고, B도 베를린과 프랑스에 대해 같은 말을 해요.",
+      "hi": "(3) “家庭で食事が準備できない児童” – A कहता है कि यूरोप में भोजन अक्सर उन बच्चों के लिए है जिनके घर खाना नहीं बन सकता; B बर्लिन और फ़्रांस के बारे में यही कहता है।",
+      "ar": "(3) “家庭で食事が準備できない児童” – تذكر A أن الوجبات في أوروبا كثيرًا ما تكون للأطفال الذين لا تستطيع أسرهم إعداد الطعام، وتقول B الشيء نفسه عن برلين وفرنسا.",
+      "ru": "(3) “家庭で食事が準備できない児童” – A пишет, что в Европе питание часто для детей, чьи семьи не могут готовить; B – то же про Берлин и Францию.",
+      "tr": "(3) “家庭で食事が準備できない児童” – A, Avrupa’da okul yemeğinin çoğu zaman evde yemek hazırlanamayan çocuklar için olduğunu söyler; B de Berlin ve Fransa için aynısını söyler."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-kyushoku-2",
+     "section": "read",
+     "type": "compare",
+     "q": "Bの内容に合うものはどれか。",
+     "options": [
+      "ハンガリーの大都市では、ケータリングで給食を出すことが多い",
+      "ベルリンの小学校では、すべての児童が毎日学校で給食を食べている",
+      "フランスの小学校では、給食はすべて無料である",
+      "ドイツでは、国が給食の内容をすべて決めている"
+     ],
+     "answer": 0,
+     "evidence": "大都市ではケータリングで給食が実施されることが多くなっている",
+     "why": {
+      "en": "(1) “大都市ではケータリング” – in Hungary, small towns cook lunch at school, but big cities increasingly use catering.",
+      "vi": "(1) “大都市ではケータリング” – ở Hungary, thị trấn nhỏ nấu tại trường, còn thành phố lớn ngày càng dùng dịch vụ suất ăn.",
+      "es": "(1) “大都市ではケータリング” – en Hungría, las ciudades pequeñas cocinan en la escuela, pero las grandes usan cada vez más el catering.",
+      "pt": "(1) “大都市ではケータリング” – na Hungria, cidades pequenas cozinham na escola, mas as grandes usam cada vez mais o catering.",
+      "fr": "(1) “大都市ではケータリング” – en Hongrie, les petites villes cuisinent à l’école, mais les grandes recourent de plus en plus au traiteur.",
+      "de": "(1) “大都市ではケータリング” – in Ungarn kochen Kleinstädte in der Schule, Großstädte setzen zunehmend auf Catering.",
+      "id": "(1) “大都市ではケータリング” – di Hongaria kota kecil memasak di sekolah, tetapi kota besar makin sering memakai katering.",
+      "th": "(1) “大都市ではケータリング” – ในฮังการี เมืองเล็กทำอาหารที่โรงเรียน แต่เมืองใหญ่ใช้บริการจัดเลี้ยงมากขึ้น",
+      "zh": "(1) “大都市ではケータリング” – 在匈牙利，小城市在学校自己做饭，大城市则越来越多地采用外送餐。",
+      "ja": "(1) “大都市ではケータリング”とあり、ハンガリーの大都市ではケータリングの給食が多くなっています。",
+      "ko": "(1) “大都市ではケータリング” – 헝가리의 작은 도시는 학교에서 조리하지만, 대도시는 케이터링 급식이 많아지고 있어요.",
+      "hi": "(1) “大都市ではケータリング” – हंगरी के छोटे शहरों में स्कूल में खाना बनता है, पर बड़े शहरों में अब कैटरिंग ज़्यादा होती है।",
+      "ar": "(1) “大都市ではケータリング” – في المجر تطبخ المدن الصغيرة في المدرسة، أما المدن الكبيرة فتعتمد متزايدًا على التموين.",
+      "ru": "(1) “大都市ではケータリング” – в Венгрии в малых городах готовят в школе, а в крупных всё чаще используют кейтеринг.",
+      "tr": "(1) “大都市ではケータリング” – Macaristan’da küçük şehirlerde yemek okulda pişer, büyük şehirlerde ise giderek daha çok catering kullanılır."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-rodo",
+   "type": "info",
+   "text": "第三十二条\n使用者は、労働者に、休憩時間を除き一週間について四十時間を超えて、労働させてはならない。\n使用者は、一週間の各日については、労働者に、休憩時間を除き一日について八時間を超えて、労働させてはならない。\n第三十四条\n使用者は、労働時間が六時間を超える場合においては少くとも四十五分、八時間を超える場合においては少くとも一時間の休憩時間を労働時間の途中に与えなければならない。\n使用者は、第一項の休憩時間を自由に利用させなければならない。\n第三十五条\n使用者は、労働者に対して、毎週少くとも一回の休日を与えなければならない。\n前項の規定は、四週間を通じ四日以上の休日を与える使用者については適用しない。\n第三十九条\n使用者は、その雇入れの日から起算して六箇月間継続勤務し全労働日の八割以上出勤した労働者に対して、継続し、又は分割した十労働日の有給休暇を与えなければならない。",
+   "notes": [
+    {
+     "w": "箇月",
+     "r": "かげつ"
+    },
+    {
+     "w": "又は",
+     "r": "または"
+    }
+   ],
+   "src": {
+    "kind": "wikisource",
+    "work": "労働基準法",
+    "url": "https://ja.wikisource.org/w/index.php?title=%E5%8A%B4%E5%83%8D%E5%9F%BA%E6%BA%96%E6%B3%95&oldid=206125",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 206125,
+    "edit": "Điều 32, 34, 35, 39: giữ 8/12 câu, bỏ đề mục trong ngoặc và số khoản; bản gốc là luật (không thuộc quyền tác giả), Wikisource ghi CC BY-SA"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-rodo-1",
+     "section": "read",
+     "type": "info",
+     "q": "一日に九時間働く人には、労働時間の途中に少なくともどれだけの休憩時間を与えなければならないか。",
+     "options": [
+      "四十五分",
+      "一時間",
+      "三十分",
+      "休憩は必要ない"
+     ],
+     "answer": 1,
+     "evidence": "八時間を超える場合においては少くとも一時間の休憩時間を労働時間の途中に与えなければならない",
+     "why": {
+      "en": "(2) “八時間を超える場合においては少くとも一時間” – nine hours is over eight, so at least one hour of break must be given during work.",
+      "vi": "(2) “八時間を超える場合においては少くとも一時間” – chín tiếng là quá tám tiếng, nên phải cho nghỉ ít nhất một tiếng trong giờ làm.",
+      "es": "(2) “八時間を超える場合においては少くとも一時間” – nueve horas superan las ocho, así que hay que dar al menos una hora de descanso durante la jornada.",
+      "pt": "(2) “八時間を超える場合においては少くとも一時間” – nove horas passam de oito, então é preciso dar pelo menos uma hora de intervalo durante o trabalho.",
+      "fr": "(2) “八時間を超える場合においては少くとも一時間” – neuf heures dépassent huit : il faut accorder au moins une heure de pause pendant le travail.",
+      "de": "(2) “八時間を超える場合においては少くとも一時間” – neun Stunden sind mehr als acht, also ist mindestens eine Stunde Pause während der Arbeit nötig.",
+      "id": "(2) “八時間を超える場合においては少くとも一時間” – sembilan jam melebihi delapan, jadi wajib diberi istirahat minimal satu jam di tengah kerja.",
+      "th": "(2) “八時間を超える場合においては少くとも一時間” – เก้าชั่วโมงเกินแปดชั่วโมง จึงต้องให้พักอย่างน้อยหนึ่งชั่วโมงระหว่างทำงาน",
+      "zh": "(2) “八時間を超える場合においては少くとも一時間” – 九小时超过八小时，所以工作中至少要给一小时休息。",
+      "ja": "(2) “八時間を超える場合においては少くとも一時間”とあり、九時間は八時間を超えるので、少なくとも一時間の休憩が必要です。",
+      "ko": "(2) “八時間を超える場合においては少くとも一時間” – 9시간은 8시간을 넘으므로 근무 중에 최소 1시간의 휴게 시간을 줘야 해요.",
+      "hi": "(2) “八時間を超える場合においては少くとも一時間” – नौ घंटे आठ से ज़्यादा हैं, इसलिए काम के बीच कम से कम एक घंटे का विश्राम देना होगा।",
+      "ar": "(2) “八時間を超える場合においては少くとも一時間” – تسع ساعات تتجاوز الثماني، فيجب منح ساعة راحة على الأقل أثناء العمل.",
+      "ru": "(2) “八時間を超える場合においては少くとも一時間” – девять часов больше восьми, значит, перерыв во время работы – не меньше часа.",
+      "tr": "(2) “八時間を超える場合においては少くとも一時間” – dokuz saat sekizi aştığı için çalışma sırasında en az bir saat mola verilmelidir."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-rodo-2",
+     "section": "read",
+     "type": "info",
+     "q": "十労働日の有給休暇を与えられるのは、どのような労働者か。",
+     "options": [
+      "雇われてから一年以上続けて、一日も休まずに毎日勤務した労働者",
+      "一週間に四十時間を超えて、労働したことがある人",
+      "四週間に四日以上の休日を、とったことがある人",
+      "雇われてから六か月続けて勤務し、全労働日の八割以上出勤した人"
+     ],
+     "answer": 3,
+     "evidence": "六箇月間継続勤務し全労働日の八割以上出勤した労働者",
+     "why": {
+      "en": "(4) “六箇月間継続勤務し全労働日の八割以上出勤” – workers who have worked continuously for six months from hiring and attended 80% or more of working days.",
+      "vi": "(4) “六箇月間継続勤務し全労働日の八割以上出勤” – người đã làm liên tục sáu tháng kể từ ngày được tuyển và đi làm từ 80% số ngày làm việc trở lên.",
+      "es": "(4) “六箇月間継続勤務し全労働日の八割以上出勤” – quien ha trabajado seis meses seguidos desde su contratación y asistido al 80 % o más de los días laborables.",
+      "pt": "(4) “六箇月間継続勤務し全労働日の八割以上出勤” – quem trabalhou seis meses seguidos desde a contratação e compareceu a 80% ou mais dos dias úteis.",
+      "fr": "(4) “六箇月間継続勤務し全労働日の八割以上出勤” – le salarié ayant travaillé six mois sans interruption depuis l’embauche et présent au moins 80 % des jours ouvrés.",
+      "de": "(4) “六箇月間継続勤務し全労働日の八割以上出勤” – wer seit der Einstellung sechs Monate durchgehend arbeitet und an mindestens 80 % der Arbeitstage anwesend war.",
+      "id": "(4) “六箇月間継続勤務し全労働日の八割以上出勤” – pekerja yang bekerja terus-menerus enam bulan sejak direkrut dan hadir 80% atau lebih dari hari kerja.",
+      "th": "(4) “六箇月間継続勤務し全労働日の八割以上出勤” – ผู้ที่ทำงานต่อเนื่องหกเดือนนับจากวันจ้าง และมาทำงานตั้งแต่ร้อยละแปดสิบของวันทำงานขึ้นไป",
+      "zh": "(4) “六箇月間継続勤務し全労働日の八割以上出勤” – 自受雇之日起连续工作六个月、并出勤全部工作日八成以上的劳动者。",
+      "ja": "(4) “六箇月間継続勤務し全労働日の八割以上出勤”とあり、六か月続けて勤務し、全労働日の八割以上出勤した人に与えられます。",
+      "ko": "(4) “六箇月間継続勤務し全労働日の八割以上出勤” – 고용된 날부터 6개월 계속 근무하고 전체 근로일의 80% 이상 출근한 사람이에요.",
+      "hi": "(4) “六箇月間継続勤務し全労働日の八割以上出勤” – जो नियुक्ति से छह महीने लगातार काम करे और कुल कार्यदिवसों में 80% या अधिक उपस्थित रहे।",
+      "ar": "(4) “六箇月間継続勤務し全労働日の八割以上出勤” – العامل الذي عمل ستة أشهر متواصلة منذ تعيينه وحضر 80% أو أكثر من أيام العمل.",
+      "ru": "(4) “六箇月間継続勤務し全労働日の八割以上出勤” – тем, кто проработал без перерыва шесть месяцев с найма и вышел на работу не менее 80% рабочих дней.",
+      "tr": "(4) “六箇月間継続勤務し全労働日の八割以上出勤” – işe girişinden itibaren altı ay kesintisiz çalışan ve iş günlerinin en az %80’inde işe gelen kişiye."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-kotsu",
+   "type": "info",
+   "text": "第六十三条の四\n普通自転車は、次に掲げるときは、第十七条第一項の規定にかかわらず、歩道を通行することができる。\n道路標識等により普通自転車が当該歩道を通行することができることとされているとき。\n当該普通自転車の運転者が、児童、幼児その他の普通自転車により車道を通行することが危険であると認められるものとして政令で定める者であるとき。\n第六十三条の六\n自転車は、道路を横断しようとするときは、自転車横断帯がある場所の付近においては、その自転車横断帯によつて道路を横断しなければならない。\n第六十三条の十一\n自転車の運転者は、乗車用ヘルメットをかぶるよう努めなければならない。\n自転車の運転者は、他人を当該自転車に乗車させるときは、当該他人に乗車用ヘルメットをかぶらせるよう努めなければならない。",
+   "notes": [
+    {
+     "w": "標識",
+     "r": "ひょうしき"
+    },
+    {
+     "w": "当該",
+     "r": "とうがい"
+    },
+    {
+     "w": "努め",
+     "r": "つとめ"
+    }
+   ],
+   "src": {
+    "kind": "wikisource",
+    "work": "道路交通法",
+    "url": "https://ja.wikisource.org/w/index.php?title=%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E6%B3%95&oldid=230806",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-06",
+    "rev": 230806,
+    "edit": "Điều 63-4, 63-6, 63-11 (xe đạp): giữ 6 câu, bỏ đề mục, số khoản và câu có từ trong danh sách cấm; bản gốc là luật (không thuộc quyền tác giả), Wikisource ghi CC BY-SA"
+   },
+   "items": [
+    {
+     "id": "ja-N2-2-n2-kotsu-1",
+     "section": "read",
+     "type": "info",
+     "q": "普通自転車が歩道を通行できるのは、どのようなときか。",
+     "options": [
+      "道路標識等で、その歩道を通行できるとされているとき",
+      "車道が混んでいるときは、いつでも",
+      "夜で、車道が暗くて危ないとき",
+      "運転者が、ヘルメットをかぶっているとき"
+     ],
+     "answer": 0,
+     "evidence": "道路標識等により普通自転車が当該歩道を通行することができることとされているとき",
+     "why": {
+      "en": "(1) “道路標識等により” – one listed case is when road signs show bicycles may use that sidewalk; another is riders such as small children.",
+      "vi": "(1) “道路標識等により” – một trường hợp được nêu là khi biển báo cho phép xe đạp đi trên vỉa hè đó; trường hợp khác là người lái như trẻ nhỏ.",
+      "es": "(1) “道路標識等により” – un caso citado es cuando las señales permiten a las bicis usar esa acera; otro, conductores como niños pequeños.",
+      "pt": "(1) “道路標識等により” – um caso citado é quando a sinalização permite bicicletas naquela calçada; outro, condutores como crianças pequenas.",
+      "fr": "(1) “道路標識等により” – un cas cité : quand la signalisation autorise les vélos sur ce trottoir ; un autre : les cyclistes comme les jeunes enfants.",
+      "de": "(1) “道路標識等により” – ein genannter Fall: Verkehrszeichen erlauben Rädern diesen Gehweg; ein anderer: Fahrer wie kleine Kinder.",
+      "id": "(1) “道路標識等により” – satu kasus yang disebut ialah bila rambu mengizinkan sepeda di trotoar itu; kasus lain pengendara seperti anak kecil.",
+      "th": "(1) “道路標識等により” – กรณีหนึ่งคือเมื่อป้ายจราจรอนุญาตให้จักรยานใช้ทางเท้านั้น อีกกรณีคือผู้ขี่อย่างเด็กเล็ก",
+      "zh": "(1) “道路標識等により” – 其中一种情况是道路标志允许自行车在该人行道通行；另一种是骑车人为幼儿等。",
+      "ja": "(1) “道路標識等により”とあり、道路標識等で通行できるとされている歩道なら、普通自転車も通れます。",
+      "ko": "(1) “道路標識等により” – 도로 표지 등으로 그 보도를 통행할 수 있다고 정해진 경우가 그중 하나이고, 어린이 같은 운전자도 해당돼요.",
+      "hi": "(1) “道路標識等により” – एक स्थिति यह है कि सड़क-संकेत उस फ़ुटपाथ पर साइकिल की अनुमति दें; दूसरी, छोटे बच्चे जैसे चालक।",
+      "ar": "(1) “道路標識等により” – من الحالات المذكورة أن تسمح إشارات الطريق للدراجات بذلك الرصيف، ومنها أن يكون الراكب طفلًا صغيرًا.",
+      "ru": "(1) “道路標識等により” – один из случаев – когда дорожные знаки разрешают велосипедам этот тротуар; другой – если едет, например, маленький ребёнок.",
+      "tr": "(1) “道路標識等により” – sayılan durumlardan biri, trafik işaretlerinin bisikletin o kaldırımı kullanmasına izin vermesidir; diğeri küçük çocuk gibi sürücülerdir."
+     }
+    },
+    {
+     "id": "ja-N2-2-n2-kotsu-2",
+     "section": "read",
+     "type": "info",
+     "q": "乗車用ヘルメットについて、本文ではどのように定められているか。",
+     "options": [
+      "子どもだけが、必ずかぶらなければならない",
+      "かぶらずに運転した場合は、歩道を通行することができなくなる",
+      "自分がかぶり、乗せる人にもかぶらせるよう努める",
+      "自転車横断帯を渡るときだけ、かぶればよい"
+     ],
+     "answer": 2,
+     "evidence": "自転車の運転者は、乗車用ヘルメットをかぶるよう努めなければならない",
+     "why": {
+      "en": "(3) “ヘルメットをかぶるよう努めなければならない” – riders must try to wear a helmet, and also try to have any passenger they carry wear one.",
+      "vi": "(3) “ヘルメットをかぶるよう努めなければならない” – người lái phải cố gắng đội mũ bảo hiểm, và cố gắng cho người được chở cũng đội.",
+      "es": "(3) “ヘルメットをかぶるよう努めなければならない” – el ciclista debe procurar llevar casco y procurar que también lo lleve quien vaya con él.",
+      "pt": "(3) “ヘルメットをかぶるよう努めなければならない” – o ciclista deve procurar usar capacete e procurar que o passageiro também use.",
+      "fr": "(3) “ヘルメットをかぶるよう努めなければならない” – le cycliste doit s’efforcer de porter un casque et d’en faire porter un à son passager.",
+      "de": "(3) “ヘルメットをかぶるよう努めなければならない” – Radfahrer sollen sich bemühen, einen Helm zu tragen, und auch Mitfahrer einen tragen zu lassen.",
+      "id": "(3) “ヘルメットをかぶるよう努めなければならない” – pengendara harus berusaha memakai helm dan berusaha agar penumpangnya juga memakainya.",
+      "th": "(3) “ヘルメットをかぶるよう努めなければならない” – ผู้ขี่ต้องพยายามสวมหมวกนิรภัย และพยายามให้คนที่ซ้อนท้ายสวมด้วย",
+      "zh": "(3) “ヘルメットをかぶるよう努めなければならない” – 骑车人应努力戴头盔，载人时也应努力让对方戴上。",
+      "ja": "(3) “ヘルメットをかぶるよう努めなければならない”とあり、運転者は自分がかぶり、乗せる人にもかぶらせるよう努めなければなりません。",
+      "ko": "(3) “ヘルメットをかぶるよう努めなければならない” – 운전자는 헬멧을 쓰도록 노력하고, 다른 사람을 태울 때도 그 사람에게 씌우도록 노력해야 해요.",
+      "hi": "(3) “ヘルメットをかぶるよう努めなければならない” – चालक को हेलमेट पहनने का प्रयास करना है, और बैठाए गए व्यक्ति को भी पहनवाने का प्रयास करना है।",
+      "ar": "(3) “ヘルメットをかぶるよう努めなければならない” – على راكب الدراجة أن يسعى إلى ارتداء الخوذة، وأن يسعى لجعل من يركب معه يرتديها أيضًا.",
+      "ru": "(3) “ヘルメットをかぶるよう努めなければならない” – велосипедист должен стараться носить шлем и стараться, чтобы его надевал и пассажир.",
+      "tr": "(3) “ヘルメットをかぶるよう努めなければならない” – sürücü kask takmaya çalışmalı, birini taşırken ona da kask taktırmaya çalışmalıdır."
+     }
+    }
+   ]
+  }
+ ]
+}
