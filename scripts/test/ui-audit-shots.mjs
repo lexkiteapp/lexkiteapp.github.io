@@ -102,7 +102,7 @@ for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['light', 'dark
       const nm = i === 0 ? 'lesson q1' : reward ? 'lesson reward' : 'lesson step ' + i, f = `${OUT}/shots/${vn}-${scheme}-${safe(nm)}.jpg`;
       await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: nm, f }); log.push(`${nm}\t${page.url().split('#')[1] || ''}\t${taps} chạm\t${((Date.now() - t0) / 1000).toFixed(1)}s`);
       if (reward && i > 0) break;
-      const btn = (await page.$('.option:not([disabled]), [data-opt]:not([disabled])')) || (await page.$('#view .btn.primary:not([disabled]), #view .btn.cta:not([disabled]), #view button[id]:not([disabled])'));
+      const btn = (await page.$('[data-lk-primary]:not([disabled])')) || (await page.$('.option:not([disabled]), [data-opt]:not([disabled])')) || (await page.locator('#view button, #view a.btn').filter({ hasText: /^\\s*(continue|next|check|got it|start|finish|done|learn|let's go|tiếp)/i }).first().elementHandle({ timeout: 800 }).catch(() => null)) || (await page.$('#view .btn.primary:not([disabled])'));
       if (!btn) break; await btn.click({ timeout: 2000 }).catch(() => {}); taps++; await page.waitForTimeout(700);
     }
     fs.appendFileSync(`${OUT}/first-lesson.txt`, `${vn} ${scheme}\n${log.join('\n')}\n`);
