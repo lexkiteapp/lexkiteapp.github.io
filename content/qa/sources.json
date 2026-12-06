@@ -288,7 +288,9 @@
     "spot"
    ],
    "delegate": [
-    "test/target-lang.mjs"
+    "test/target-lang.mjs",
+    "content-qa/lkf-check.mjs --tl ko",
+    "content-qa/lkf-check.mjs --tl ja"
    ],
    "_note": "Ngôn ngữ đích (docs/specs/target-language.md): seed soát tay; bộ lõi do scripts/target/gen.mjs sinh – 2 giám khảo khác họ + dịch ngược en + mẫu soát ≥5 %"
   },
