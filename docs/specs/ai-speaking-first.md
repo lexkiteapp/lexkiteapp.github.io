@@ -58,7 +58,3 @@
 | T10 | Khớp môi + cử chỉ cho câu AI sinh động: mốc viseme lấy từ âm vị Kokoro trên máy (không đoán theo chữ), biểu cảm theo trạng thái lượt, cổng ±33 ms | dùng rig/cue của chủ sở hữu teacher-rive-rig, không sửa file rig |
 | T11 | Màn giải thích trước khi xin micro + xử lý bị từ chối (Cài đặt + gõ/chọn) ở mọi chỗ nói; chuỗi quyền iOS/Android 15 ngôn ngữ; cập nhật privacy 15 ngôn ngữ + nhãn store | làm trước/cùng T4; ref Stitch |
 | T12 | Lớp chọn tầng `Feedback.engine()` (trên máy trước, mạng chỉ nâng thêm) + test giả lập hết quota/offline/máy yếu theo cổng §4 | cùng/ngay sau T2; không sửa `functions/api/ai.js` (#742) |
-
-## T4 – Harper (6/12/2026): sửa ngữ pháp trên máy, tắt mặc định
-- Đo trên `scripts/feedback/gec-set.jsonl` (420 câu): luật Call + Harper 3.2.0 (chỉ loại lỗi Agreement/Grammar/Usage/WordChoice/Redundancy; bỏ chính tả/viết hoa) → precision 1,0 · editP 0,973 · recall 0,264 · fixR 0,225 (luật một mình 0,20 / 0,175). Harper thô (cả chính tả) chỉ 0,948 / 0,67 → không dùng. Mốc `harper` trong `baseline.json`.
-- Mã chạy = mã đo: `web/js/call/harper-fix.mjs` (worker + `eval.mjs --engine=harper`). Worker `harper-worker.js` nạp lười harper.js từ jsDelivr (WASM ~20 MB), chỉ khi người dùng bật ở Cài đặt (`settings.harper`); lỗi/quá hạn → bỏ qua. Chỉ bản web: add-on (CWS cấm mã tải từ xa) và app gốc không có.

@@ -64,7 +64,6 @@
     const TL = window.Target && Target.enabled() ? Target.cur() : '';
     const tlRow = () => (TL ? row(t('Ngôn ngữ đang học'), seg('sTl', Target.avail().map(k => [k, k === 'en' ? 'English' : Target.table(k).label, ` translate="no" lang="${k}"`]), TL)
       + (TL !== 'en' ? ` <button type="button" class="btn sm" id="sTlSeed">${t('Thêm 30 từ cơ bản')}</button>` : '')) : '');
-    const HARP = !Store.isExtension && !(window.VBNative && VBNative.is); // Harper nạp mã từ CDN: chỉ bản web (CWS cấm mã tải từ xa)
     const OFFP = !!(window.LKAudio && LKAudio.offline.supported() && LKAudio.offline.flag()); // 📥 gói nghe offline (cờ offline_pack)
     const tog = (id, on, label, hint = '') => `<label class="set-row switch"><span class="set-l"><span>${label}</span>${hint ? `<small>${hint}</small>` : ''}</span><input type="checkbox" id="${id}" ${on ? 'checked' : ''}></label>`;
     const slide = (label, vid, val, input, hint = '') => `<label class="set-row col"><span class="set-top"><span>${label}</span><b id="${vid}">${val}</b></span>${input}${hint ? `<small>${hint}</small>` : ''}</label>`;
@@ -111,7 +110,6 @@
         + row(`<button type="button" class="btn sm" id="sTry">${t('Nghe thử câu mẫu')}</button>`, '', t('Từ đơn ưu tiên bản ghi giọng người thật'))
         + tog('sAuto', s.autoSpeak, t('Tự phát âm khi hiện thẻ'))
         + tog('sWhisper', s.whisperMode, t('Chế độ thì thầm khi luyện nói'))
-        + (HARP ? tog('sHarper', !!s.harper, t('Sửa ngữ pháp nâng cao khi luyện nói (tải khoảng 20 MB)'), t('Bộ kiểm tra Harper chạy ngay trên máy bạn và chỉ tải về một lần. Lời bạn nói không được gửi đi đâu. Nên dùng Wi-Fi.')) : '')
         + tog('sHq', s.hqVoice !== false, t('Giọng đọc tự nhiên cho bài nghe & giám khảo (tải âm thanh từ mạng)'))
         + (OFFP ? tog('sOff', LKAudio.offline.on(), t('Nghe offline: tải sẵn khoảng {n} từ thông dụng và bài đang học', { n: LKAudio.offline.N.toLocaleString(I18N.lang ? I18N.lang() : undefined) }), t('Khoảng {mb} MB, tối đa {max} MB. Tắt để xóa khỏi máy.', { mb: LKAudio.offline.EST_MB, max: LKAudio.offline.MAX_MB })) + '<div id="offStat" class="tip small set-tip" aria-live="polite" hidden></div>' : '')
         + '<div id="klBox"></div>' // 🎧 Kokoro trên máy: bật/tắt, MB, Xóa, dữ liệu di động – vẽ trong js/klocal.js (KLocal.settings)
@@ -208,7 +206,6 @@
     $('#sAccent').onchange = e => { s.accent = e.target.value; s.accentPicked = true; save(); fillVoices(); if (OFFP && LKAudio.offline.on()) LKAudio.offline.enable(s.accent); /* gói offline theo giọng mới */ speak('pronunciation', s.accent); };
     $('#sAuto').onchange = e => { s.autoSpeak = e.target.checked; save(); };
     $('#sWhisper').onchange = e => { s.whisperMode = e.target.checked; save(); if (s.whisperMode) toast(t('Hãy đeo tai nghe và nói thì thầm vào micro – không làm phiền người xung quanh.'), 4500); };
-    if (HARP) $('#sHarper').onchange = e => { s.harper = e.target.checked; save(); if (s.harper) App.need('call').then(() => window.CallHarper.warm()).then(ok => toast(ok ? t('Đã sẵn sàng sửa ngữ pháp nâng cao.') : t('Không tải được – thử lại sau'))).catch(() => toast(t('Không tải được – thử lại sau'))); };
     $('#sHq').onchange = e => { s.hqVoice = e.target.checked; save(); };
     if (OFFP) { // 📥 gói nghe offline (web/js/audio.js + web/sw.js): mặc định tắt; bật → service worker tải dần, hiện tiến độ + dung lượng
       const st = $('#offStat'); let tm = 0;

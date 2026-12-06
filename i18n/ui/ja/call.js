@@ -30,7 +30,6 @@
 "Gọi cho Ama & Carlos":"Ama と Carlos に電話",
 "Gọi hỏi thuê căn hộ":"賃貸アパートについて電話する",
 "Gọi ngay":"今すぐ電話",
-"Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"デバイス上の文法チェッカー（Harper）からの追加の提案。",
 "Gợi ý trả lời":"回答の候補",
 "Hoặc gõ câu trả lời…":"または答えを入力してください…",
 "Họp đầu ngày (stand-up)":"朝会（スタンドアップ）",

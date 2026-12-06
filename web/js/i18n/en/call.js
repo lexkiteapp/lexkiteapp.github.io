@@ -78,7 +78,6 @@
 'Luyện cặp âm này': 'Practise this sound pair',
 'Trả lời đầy đủ hơn: thêm lý do hoặc ví dụ.': 'Answer more fully: add a reason or an example.',
 'Câu mẫu': 'Model answer',
-'Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).': 'Extra suggestion from the on-device grammar checker (Harper).',
 'Bạn đã trả lời {n} lượt, trong đó {s} lượt bằng giọng nói.': 'You answered {n} turns, {s} of them out loud.',
 'Bạn đã dùng {n}/{k} từ chủ đề': 'You used {n}/{k} topic words',
 'Nhận xét độ trôi chảy': 'Fluency notes',

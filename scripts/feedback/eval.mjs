@@ -26,17 +26,9 @@ function loadCallEngine() {
   for (const f of ['pron/pairs.js', 'call/engine.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, 'web/js', f), 'utf8'), c);
   return c.CallEngine;
 }
-export const KIND = { rules: 'edit', harper: 'edit' };
+export const KIND = { rules: 'edit' };
 export const ENGINES = {
   rules: () => { const E = loadCallEngine(); return (src, q) => { const r = E.correct(src, q); return r ? r.good : null; }; },
-  // Luật Call rồi Harper (web/js/call/harper-fix.mjs – chính mã chạy trong app). Bất đồng bộ: chạy trước trên cả tập, trả hàm đồng bộ. null = harper.js chưa cài (máy cục bộ; CI cài qua devDependencies và đỏ nếu thiếu).
-  harper: async set => {
-    let H, B; try { H = await import('harper.js'); B = await import('harper.js/binary'); } catch (e) { return null; }
-    const { fixText } = await import('../../web/js/call/harper-fix.mjs'), E = loadCallEngine(), linter = new H.LocalLinter({ binary: B.binary }); await linter.setup();
-    const memo = new Map();
-    for (const x of set) { const r = E.correct(x.src, x.q), base = r ? r.good : x.src, out = await fixText(linter, base); memo.set(x.src, out || (r ? r.good : null)); }
-    return s => memo.get(s) ?? null;
-  },
 };
 
 // Căn LCS theo từ → các thao tác NGUYÊN TỬ: "-i:từ" (bỏ từ thứ i của câu gốc) · "+i:từ" (thêm từ trước vị trí i).
@@ -88,9 +80,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const set = loadSet(), names = arg('engine') ? [arg('engine')] : Object.keys(ENGINES);
   const base = fs.existsSync(BASE) ? JSON.parse(fs.readFileSync(BASE, 'utf8')) : {}, out = {}, errs = [];
   for (const name of names) {
-    const fix = await ENGINES[name](set);
-    if (!fix) { if (process.env.CI) errs.push(`${name}: thiếu thư viện (npm ci)`); else console.log(`- ${name}: bỏ qua (chưa cài thư viện; CI chạy)`); continue; }
-    const m = score(set, fix); out[name] = m; errs.push(...gate(name, m, base));
+    const m = score(set, ENGINES[name]()); out[name] = m; errs.push(...gate(name, m, base));
     const tags = Object.entries(m.byTag).sort().map(([t, b]) => `${t} ${b.hit}/${b.n}`).join(' · ');
     if (!has('json')) console.log(`${name}: n=${m.n} (sai ${m.err}, đúng ${m.ok}) · precision ${m.precision} · recall ${m.recall} · báo nhầm ${m.fp}/${m.ok} · editP ${m.editP} · fixP ${m.fixP} · fixR ${m.fixR}\n  theo nhãn: ${tags}`);
     const show = arg('show'); if (show) for (const row of m[show + 's'] || m[show] || []) console.log('  ' + row.join(' | '));

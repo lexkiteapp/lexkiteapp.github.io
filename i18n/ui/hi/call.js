@@ -30,7 +30,6 @@
 "Gọi cho Ama & Carlos":"Ama और Carlos को कॉल करें",
 "Gọi hỏi thuê căn hộ":"किराए के अपार्टमेंट के लिए कॉल",
 "Gọi ngay":"अभी कॉल करें",
-"Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"डिवाइस पर व्याकरण जाँचकर्ता (Harper) का अतिरिक्त सुझाव।",
 "Gợi ý trả lời":"सुझाए गए जवाब",
 "Hoặc gõ câu trả lời…":"या अपना उत्तर टाइप करें...",
 "Họp đầu ngày (stand-up)":"डेली स्टैंड-अप मीटिंग",

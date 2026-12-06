@@ -30,7 +30,6 @@
 "Gọi cho Ama & Carlos":"Ama ve Carlos’u ara",
 "Gọi hỏi thuê căn hộ":"Kiralık daire için aramak",
 "Gọi ngay":"Şimdi ara",
-"Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"Cihazdaki dil bilgisi denetleyicisinden ek öneri (Harper).",
 "Gợi ý trả lời":"Önerilen cevaplar",
 "Hoặc gõ câu trả lời…":"Veya cevabınızı yazın…",
 "Họp đầu ngày (stand-up)":"Günlük stand-up toplantısı",

@@ -30,7 +30,6 @@
 "Gọi cho Ama & Carlos":"โทรหา Ama และ Carlos",
 "Gọi hỏi thuê căn hộ":"โทรถามเช่าอพาร์ตเมนต์",
 "Gọi ngay":"โทรเลย",
-"Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"คำแนะนำเพิ่มเติมจากตัวตรวจไวยากรณ์บนอุปกรณ์ (Harper)",
 "Gợi ý trả lời":"คำตอบที่แนะนำ",
 "Hoặc gõ câu trả lời…":"หรือพิมพ์คำตอบของคุณ...",
 "Họp đầu ngày (stand-up)":"ประชุมเช้า (stand-up)",
