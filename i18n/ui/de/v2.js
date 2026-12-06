@@ -115,7 +115,6 @@
 "{n} bộ":"{n} Sets",
 "Ôn ngắt quãng đang bật":"Intervallwiederholung aktiv",
 "Ôn tập hằng ngày":"Tägliche Wiederholung",
-"Đang luyện":"Im Training",
 "Điểm":"PUNKTE",
 "Điểm dự đoán":"Geschätzte Punktzahl",
 "Đáp án đúng:":"Richtige Antwort:",

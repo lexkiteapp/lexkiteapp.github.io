@@ -115,7 +115,6 @@
 "{n} bộ":"{n} set",
 "Ôn ngắt quãng đang bật":"Aralıklı tekrar açık",
 "Ôn tập hằng ngày":"Günlük tekrar",
-"Đang luyện":"Çalışılıyor",
 "Điểm":"PUAN",
 "Điểm dự đoán":"Tahmini puan",
 "Đáp án đúng:":"Doğru cevap:",

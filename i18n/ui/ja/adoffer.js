@@ -2,7 +2,6 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ja"] = Object.assign(D["ja"] || {}, {
 "+{xp} XP đã được cộng!":"+{xp} XP が追加されました!",
 "Chưa xem hết video – thử lại nhé":"ビデオが終了しませんでした – もう一度お試しください",
-"Cơ hội thứ 2":"セカンドチャンス",
 "Làm lại miễn phí":"無料でやり直す",
 "Làm lại {n} câu sai – đúng hết là qua bài!":"{n} 個の間違った答えをやり直して、すべて正解してレッスンをクリアしましょう!",
 "Làm lại {n} câu sai – đúng hết thì điểm được tính lại.":"{n} 個の間違った答えをやり直します。正解するとスコアが更新されます。",

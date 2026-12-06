@@ -2,7 +2,6 @@
 (function (g) {
 const D = g.I18N_DICT = g.I18N_DICT || {};
 D.en = Object.assign(D.en || {}, {
-'Cơ hội thứ 2': 'Second chance',
 'Làm lại {n} câu sai – đúng hết là qua bài!': 'Redo your {n} wrong answers – get them all right to pass the lesson!',
 'Làm lại {n} câu sai – đúng hết thì điểm được tính lại.': 'Redo your {n} wrong answers – get them right and your score is updated.',
 'Xem video để làm lại': 'Watch a video to retry',

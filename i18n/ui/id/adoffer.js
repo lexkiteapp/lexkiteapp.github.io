@@ -2,7 +2,6 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["id"] = Object.assign(D["id"] || {}, {
 "+{xp} XP đã được cộng!":"+{xp} XP ditambahkan!",
 "Chưa xem hết video – thử lại nhé":"Video tidak selesai – silakan coba lagi",
-"Cơ hội thứ 2":"Kesempatan kedua",
 "Làm lại miễn phí":"Ulangi gratis",
 "Làm lại {n} câu sai – đúng hết là qua bài!":"Ulangi {n} jawaban Anda yang salah – selesaikan semuanya dengan benar agar dapat lulus pelajaran!",
 "Làm lại {n} câu sai – đúng hết thì điểm được tính lại.":"Ulangi {n} jawaban Anda yang salah – perbaiki dan skor Anda akan diperbarui.",

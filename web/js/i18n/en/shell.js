@@ -318,4 +318,14 @@
 /* Thiết lập P1-11: hỏi lại mục tiêu + cường độ 1 lần ở Hôm nay sau bài đầu (app.js planAsk) */
 (function (g) { Object.assign(g.I18N_DICT.en, {"Chỉnh mục tiêu và cường độ học?": "Adjust your goal and study pace?", "Mình đang để mặc định: mục tiêu {t} · {m} phút/ngày. Chỉnh trong 20 giây, hoặc để sau – lúc nào cũng đổi được ở Cài đặt.": "We picked defaults for you: target {t} · {m} min/day. Adjust them in 20 seconds or later – you can always change them in Settings.", "Chỉnh ngay": "Adjust now"}); })(typeof self !== 'undefined' ? self : this);
 /* Chuỗi P1-11: quà đóng băng bài đầu + tự đóng băng 2 ngày (app.js applyFreeze/reward, streak-ui) */
-(function (g) { Object.assign(g.I18N_DICT.en, {"Quà bài học đầu tiên: 1 lượt đóng băng – lỡ học 1 ngày, chuỗi vẫn được giữ.": "First-lesson gift: 1 streak freeze – miss a day and your streak stays safe.", "Bạn lỡ học {d} ngày, nhưng Lexkite đã tự động dùng {d} lượt đóng băng để giữ chuỗi 🔥{n} ngày của bạn!": "You missed {d} days, but Lexkite automatically used {d} streak freezes to keep your 🔥{n}-day streak!"}); })(typeof self !== 'undefined' ? self : this);
+(function (g) { Object.assign(g.I18N_DICT.en, {"Quà bài học đầu tiên: 1 lượt đóng băng – lỡ học 1 ngày, chuỗi vẫn được giữ.": "First-lesson gift: 1 streak freeze – miss a day and your streak stays safe.", "Bạn lỡ học {d} ngày, nhưng Lexkite đã tự động dùng {d} lượt đóng băng để giữ chuỗi 🔥{n} ngày của bạn!": "You missed {d} days, but Lexkite automatically used {d} streak freezes to keep your 🔥{n}-day streak!",
+  // ← từ nhóm tải lười (cổng i18n-missing: chuỗi của khung phải ở nhóm khung)
+  "Bắt đầu Ngày {n}": "Start Day {n}",
+  "Tiếp tục Ngày {n}": "Continue Day {n}",
+  "Bài 3 phút: ôn nhanh 6 từ": "3-minute lesson: quick review of 6 words",
+  "Vừa đủ giữ nhịp học hôm nay – xong là xong": "Just enough to keep today's rhythm – done when it's done",
+  "Đang luyện": "In training",
+  'Cơ hội thứ 2': 'Second chance',
+  "Luyện": "Practice",
+  "Mọi bài luyện theo nhóm, luyện thi trước": "All practice by group, exam prep first",
+}); })(typeof self !== 'undefined' ? self : this);

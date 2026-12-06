@@ -115,7 +115,6 @@
   "{n} bộ": "{n} sets",
   "Ôn ngắt quãng đang bật": "Spaced Repetition Active",
   "Ôn tập hằng ngày": "Daily Review",
-  "Đang luyện": "In training",
   "Điểm dự đoán": "Estimated Readiness",
   "Điểm": "SCORE",
   "Đáp án đúng:": "Correct answer:",

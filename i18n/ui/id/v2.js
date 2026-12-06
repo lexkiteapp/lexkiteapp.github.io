@@ -115,7 +115,6 @@
 "{n} bộ":"{n} set",
 "Ôn ngắt quãng đang bật":"Pengulangan berjarak aktif",
 "Ôn tập hằng ngày":"Ulasan harian",
-"Đang luyện":"Sedang dilatih",
 "Điểm":"SKOR",
 "Điểm dự đoán":"Skor perkiraan",
 "Đáp án đúng:":"Jawaban benar:",

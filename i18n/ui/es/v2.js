@@ -115,7 +115,6 @@
 "{n} bộ":"{n} sets",
 "Ôn ngắt quãng đang bật":"Repetición espaciada activa",
 "Ôn tập hằng ngày":"Repaso diario",
-"Đang luyện":"En práctica",
 "Điểm":"PUNTUACIÓN",
 "Điểm dự đoán":"Puntuación estimada",
 "Đáp án đúng:":"Respuesta correcta:",

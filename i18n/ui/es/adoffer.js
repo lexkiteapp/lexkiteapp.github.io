@@ -2,7 +2,6 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["es"] = Object.assign(D["es"] || {}, {
 "+{xp} XP đã được cộng!":"+{xp} ¡XP añadido!",
 "Chưa xem hết video – thử lại nhé":"El vídeo no terminó. Inténtalo de nuevo.",
-"Cơ hội thứ 2":"Segunda oportunidad",
 "Làm lại miễn phí":"Reintentar gratis",
 "Làm lại {n} câu sai – đúng hết là qua bài!":"Vuelve a hacer tus {n} respuestas incorrectas: ¡hazlas bien para aprobar la lección!",
 "Làm lại {n} câu sai – đúng hết thì điểm được tính lại.":"Vuelve a hacer tus {n} respuestas incorrectas: hazlas correctas y tu puntuación se actualizará.",
