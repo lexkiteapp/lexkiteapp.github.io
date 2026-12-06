@@ -44,7 +44,7 @@ quiz: [
 ]
 publishAt: 2027-03-11T12:21:00+07:00
 ---
-**Câu bị động** (passive voice) đưa đối tượng *chịu tác động* lên đầu câu: *The bridge was built in 1998* thay vì *Workers built the bridge in 1998*. Công thức chỉ có một: **be + V3 (quá khứ phân từ)**, thì của câu nằm ở động từ *be*. Khó khăn thật sự của người Việt không nằm ở công thức mà ở chỗ **khi nào dùng** và những lỗi do hai chữ "bị", "được" trong tiếng Việt gây ra. Bài này đi qua cả hai.
+**Câu bị động** (passive voice) đưa đối tượng *chịu tác động* lên đầu câu: *The bridge was built in 1998* thay vì *Workers built the bridge in 1998*. Công thức chỉ có một: **be + V3 (quá khứ phân từ)**, thì của câu nằm ở động từ *be*. Khó khăn thật sự của người Việt không nằm ở công thức mà ở chỗ **khi nào dùng** và những lỗi do hai chữ "bị", "được" trong tiếng Việt gây ra. Bài này đi qua cả hai. Muốn thấy cả 12 thì trên một trang, xem [các thì trong tiếng Anh](/vi/blog/cac-thi-trong-tieng-anh/).
 
 ## Công thức câu bị động
 

@@ -43,7 +43,7 @@ quiz: [
   }
 ]
 ---
-**IELTS Writing Task 1 bar chart** là dạng bài yêu cầu bạn viết ít nhất 150 từ trong khoảng 20 phút để mô tả số liệu từ một biểu đồ cột. Bạn không cần nêu ý kiến, cũng không cần giải thích vì sao con số thay đổi. Việc phải làm là chọn ra đặc điểm quan trọng, nhóm chúng lại cho hợp lý và báo cáo chính xác. Bài này đưa ra một quy trình 4 bước, một bài mẫu tự viết từ dữ liệu giả định, kho từ vựng mô tả số liệu và những lỗi khiến người Việt mất điểm nhiều nhất.
+**IELTS Writing Task 1 bar chart** là dạng bài yêu cầu bạn viết ít nhất 150 từ trong khoảng 20 phút để mô tả số liệu từ một biểu đồ cột. Bạn không cần nêu ý kiến, cũng không cần giải thích vì sao con số thay đổi. Việc phải làm là chọn ra đặc điểm quan trọng, nhóm chúng lại cho hợp lý và báo cáo chính xác. Bài này đưa ra một quy trình 4 bước, một bài mẫu tự viết từ dữ liệu giả định, kho từ vựng mô tả số liệu và những lỗi khiến người Việt mất điểm nhiều nhất. Quy tắc so sánh đầy đủ nằm ở bài [so sánh hơn và so sánh nhất](/vi/blog/so-sanh-hon-va-so-sanh-nhat-trong-tieng-anh/).
 
 (IELTS là nhãn hiệu thuộc chủ sở hữu của nó. Lexkite là ứng dụng độc lập; dữ liệu và bài báo cáo trong bài này do chúng tôi tự đặt ra để luyện tập.)
 

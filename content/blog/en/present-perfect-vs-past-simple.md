@@ -25,7 +25,7 @@ diagrams: [
   {id: d2, type: boxes, title: 'Present perfect form', parts: [{t: 'I', r: 'subject'}, {t: 'have', r: 'have / has'}, {t: 'written', r: 'past participle (V3)'}, {t: 'three emails', r: 'object'}, {t: 'this morning', r: 'time frame still open'}]}
 ]
 ---
-The difference between **present perfect vs past simple** comes down to one question: is the time frame you are talking about still open, or is it finished? Use the past simple (*I visited Rome in 2019*) for actions inside a closed, finished period. Use the present perfect (*I have visited Rome twice*) when the period connects to now, such as "in my life so far", "this week" or "since January". The action itself may be over in both cases; what changes is the window of time you are looking through.
+The difference between **present perfect vs past simple** comes down to one question: is the time frame you are talking about still open, or is it finished? Use the past simple (*I visited Rome in 2019*) for actions inside a closed, finished period. Use the present perfect (*I have visited Rome twice*) when the period connects to now, such as "in my life so far", "this week" or "since January". The action itself may be over in both cases; what changes is the window of time you are looking through. For all twelve tenses on one page, see our [guide to English tenses](/en/blog/english-tenses-overview/).
 
 ## Open time frames and closed time frames
 

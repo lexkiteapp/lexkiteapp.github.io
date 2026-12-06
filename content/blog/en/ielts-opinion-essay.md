@@ -23,7 +23,7 @@ diagrams: [
   {id: d2, type: boxes, title: 'Plan in five minutes', parts: [{t: 'Underline', r: 'topic and instruction'}, {t: 'Decide', r: 'your position'}, {t: 'Choose', r: 'two reasons'}, {t: 'Example', r: 'one for each reason'}, {t: 'Write', r: 'four paragraphs'}]}
 ]
 ---
-An **IELTS opinion essay** asks one thing: do you agree or disagree with a statement, and how well can you defend your view? The question usually ends with *To what extent do you agree or disagree?* or *Do you agree or disagree?* There is no right answer. Examiners reward a clear position, ideas that are explained and supported, and an essay that stays on that position from the first sentence to the last. This guide shows three ways to answer, a model essay with notes, and the mistakes that blur an otherwise good argument.
+An **IELTS opinion essay** asks one thing: do you agree or disagree with a statement, and how well can you defend your view? The question usually ends with *To what extent do you agree or disagree?* or *Do you agree or disagree?* There is no right answer. Examiners reward a clear position, ideas that are explained and supported, and an essay that stays on that position from the first sentence to the last. This guide shows three ways to answer, a model essay with notes, and the mistakes that blur an otherwise good argument. Other Task 2 types have their own guides: the [discussion essay](/en/blog/ielts-discussion-essay/) and the [advantages and disadvantages essay](/en/blog/ielts-advantages-disadvantages-essay/).
 
 (IELTS is a trademark of its respective owners. Lexkite is independent, and the question and essay on this page were written by us. The essay has not been marked by an examiner.)
 
