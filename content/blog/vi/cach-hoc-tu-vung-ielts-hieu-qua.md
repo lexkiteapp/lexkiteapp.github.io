@@ -14,7 +14,7 @@ factChecked: 2026-10-15
 author: Lexkite
 status: ready
 ---
-Bạn chép 50 từ mới vào sổ, tối hôm sau mở ra thì nhớ được chừng mười từ, một tuần sau còn lại ba. Nếu cảnh này quen thuộc, vấn đề gần như không nằm ở trí nhớ của bạn mà nằm ở cách học từ vựng IELTS: học quá nhiều một lúc, học từ đứng một mình và không có kế hoạch ôn lại. Bài này đưa ra một quy trình 7 bước đã được nhiều người tự học áp dụng, kèm ví dụ cụ thể để bạn làm theo ngay từ hôm nay.
+Bạn chép 50 từ mới vào sổ, tối hôm sau mở ra thì nhớ được chừng mười từ, một tuần sau còn lại ba. Nếu cảnh này quen thuộc, vấn đề gần như không nằm ở trí nhớ của bạn mà nằm ở cách học từ vựng IELTS: học quá nhiều một lúc, học từ đứng một mình và không có kế hoạch ôn lại. Bài này đưa ra một quy trình 7 bước đã được nhiều người tự học áp dụng, kèm ví dụ cụ thể để bạn làm theo ngay từ hôm nay. Cách học này dùng được cho cả Duolingo English Test, xem [Duolingo English Test là gì](/vi/blog/duolingo-english-test-la-gi/).
 
 ## Vì sao học từ vựng IELTS hay "học trước quên sau"
 
