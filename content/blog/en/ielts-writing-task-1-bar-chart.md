@@ -23,7 +23,7 @@ diagrams: [
   {id: d2, type: compare, title: 'Describing change and comparison', cols: ['To show', 'Useful language'], rows: [['Increase', 'rose, climbed, grew, went up'], ['Decrease', 'fell, dropped, declined, went down'], ['Stability', 'remained stable, stayed at, levelled off'], ['Comparison', 'higher than, lower than, twice as high as, the highest']]}
 ]
 ---
-An **IELTS Writing Task 1 bar chart** asks you to describe data in at least 150 words in about 20 minutes. You are not asked for an opinion or an explanation of why the figures changed; you must select the key features, group them sensibly and report them accurately. The report works best when it follows a simple plan: introduction, overview, then two detail paragraphs. This guide gives the method, an original model answer built on invented data, the language you need and the mistakes that most often cost marks.
+An **IELTS Writing Task 1 bar chart** asks you to describe data in at least 150 words in about 20 minutes. You are not asked for an opinion or an explanation of why the figures changed; you must select the key features, group them sensibly and report them accurately. The report works best when it follows a simple plan: introduction, overview, then two detail paragraphs. This guide gives the method, an original model answer built on invented data, the language you need and the mistakes that most often cost marks. For the full rules on comparing things, read [comparatives and superlatives](/en/blog/comparatives-and-superlatives/).
 
 (IELTS is a trademark of its respective owners. Lexkite is independent, and the data and report on this page were invented by us for practice.)
 

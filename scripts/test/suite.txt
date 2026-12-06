@@ -374,6 +374,7 @@ node scripts/test/ja-reading.mjs
 node scripts/target/exam-ko-reading.mjs --check --all-langs
 node scripts/test/ko-reading.mjs
 node scripts/test/pt-practice.mjs
+node scripts/test/tl-feedback.mjs
 node scripts/test/lesson-a11y.mjs
 node scripts/test/skill-acc.mjs
 node scripts/test/grammar-inventory.mjs
