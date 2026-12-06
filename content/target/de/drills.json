@@ -1,0 +1,5770 @@
+{
+ "_doc": "Câu điền từ A1–B2 (de) – gắn id điểm ngữ pháp; dựng gói bởi scripts/target/drill-pack.mjs",
+ "cloze": {
+  "sein-present-forms": [
+   {
+    "s": "Ich ___ Anna und komme aus Köln.",
+    "a": "bin",
+    "o": [
+     "bin",
+     "bist",
+     "ist"
+    ],
+    "en": "I am Anna and I come from Cologne."
+   },
+   {
+    "s": "Wir ___ heute zu Hause.",
+    "a": "sind",
+    "o": [
+     "seid",
+     "sind",
+     "ist"
+    ],
+    "en": "We are at home today."
+   },
+   {
+    "s": "Ihr ___ sehr nett.",
+    "a": "seid",
+    "o": [
+     "sind",
+     "bist",
+     "seid"
+    ],
+    "en": "You are all very nice."
+   }
+  ],
+  "haben-present-forms": [
+   {
+    "s": "Sie ___ zwei Brüder und eine Schwester.",
+    "a": "hat",
+    "o": [
+     "haben",
+     "hast",
+     "hat"
+    ],
+    "en": "She has two brothers and one sister."
+   },
+   {
+    "s": "Du ___ heute Geburtstag, oder?",
+    "a": "hast",
+    "o": [
+     "hat",
+     "habe",
+     "hast"
+    ],
+    "en": "It is your birthday today, right?"
+   },
+   {
+    "s": "Wir ___ einen großen Hund.",
+    "a": "haben",
+    "o": [
+     "habt",
+     "haben",
+     "hat"
+    ],
+    "en": "We have a big dog."
+   }
+  ],
+  "regular-verb-endings": [
+   {
+    "s": "Wir ___ jetzt in Berlin.",
+    "a": "wohnen",
+    "o": [
+     "wohnen",
+     "wohnt",
+     "wohne"
+    ],
+    "en": "We live in Berlin now."
+   },
+   {
+    "s": "Du ___ jetzt schon lange Deutsch.",
+    "a": "lernst",
+    "o": [
+     "lernst",
+     "lernt",
+     "lerne"
+    ],
+    "en": "You have been learning German for a long time now."
+   },
+   {
+    "s": "Ich ___ am Abend gern Musik.",
+    "a": "höre",
+    "o": [
+     "hörst",
+     "hört",
+     "höre"
+    ],
+    "en": "I like listening to music in the evening."
+   }
+  ],
+  "verb-stem-t-d-e-insertion": [
+   {
+    "s": "Du ___ sehr viel in dieser Woche.",
+    "a": "arbeitest",
+    "o": [
+     "arbeitst",
+     "arbeitet",
+     "arbeitest"
+    ],
+    "en": "You are working a lot this week."
+   },
+   {
+    "s": "Er ___ seinen Schlüssel nicht.",
+    "a": "findet",
+    "o": [
+     "findet",
+     "findt",
+     "findest"
+    ],
+    "en": "He cannot find his key."
+   },
+   {
+    "s": "Ihr ___ heute lange im Büro.",
+    "a": "arbeitet",
+    "o": [
+     "arbeitet",
+     "arbeitt",
+     "arbeitest"
+    ],
+    "en": "You all work in the office for a long time today."
+   }
+  ],
+  "fahren-a-umlaut-verbs": [
+   {
+    "s": "Er ___ jeden Tag mit dem Bus.",
+    "a": "fährt",
+    "o": [
+     "fahrt",
+     "fährt",
+     "fahre"
+    ],
+    "en": "He takes the bus every day."
+   },
+   {
+    "s": "Du ___ morgen nach Hamburg, oder?",
+    "a": "fährst",
+    "o": [
+     "fahrst",
+     "fährt",
+     "fährst"
+    ],
+    "en": "You are going to Hamburg tomorrow, right?"
+   },
+   {
+    "s": "Meine Mutter ___ sehr vorsichtig.",
+    "a": "fährt",
+    "o": [
+     "fahrt",
+     "fährt",
+     "fahren"
+    ],
+    "en": "My mother drives very carefully."
+   }
+  ],
+  "essen-nehmen-e-i-verbs": [
+   {
+    "s": "Er ___ einen Kaffee mit Milch.",
+    "a": "nimmt",
+    "o": [
+     "nehmt",
+     "nehme",
+     "nimmt"
+    ],
+    "en": "He takes a coffee with milk."
+   },
+   {
+    "s": "Du ___ immer sehr schnell.",
+    "a": "isst",
+    "o": [
+     "esst",
+     "isst",
+     "ist"
+    ],
+    "en": "You always eat very fast."
+   },
+   {
+    "s": "Was ___ du ihm zum Geburtstag?",
+    "a": "gibst",
+    "o": [
+     "gebst",
+     "gibst",
+     "gibt"
+    ],
+    "en": "What are you giving him for his birthday?"
+   }
+  ],
+  "lesen-sehen-e-ie-verbs": [
+   {
+    "s": "Sie ___ jeden Abend ein Buch.",
+    "a": "liest",
+    "o": [
+     "lest",
+     "lese",
+     "liest"
+    ],
+    "en": "She reads a book every evening."
+   },
+   {
+    "s": "Du ___ den Bus dort drüben, oder?",
+    "a": "siehst",
+    "o": [
+     "sehst",
+     "sieht",
+     "siehst"
+    ],
+    "en": "You can see the bus over there, right?"
+   },
+   {
+    "s": "Mein Vater ___ morgens die Zeitung.",
+    "a": "liest",
+    "o": [
+     "liest",
+     "lest",
+     "lesen"
+    ],
+    "en": "My father reads the newspaper in the morning."
+   }
+  ],
+  "schlafen-laufen-a-umlaut-verbs": [
+   {
+    "s": "Mein Bruder ___ am Sonntag lange.",
+    "a": "schläft",
+    "o": [
+     "schlaft",
+     "schläft",
+     "schlafe"
+    ],
+    "en": "My brother sleeps late on Sunday."
+   },
+   {
+    "s": "Du ___ aber schnell!",
+    "a": "läufst",
+    "o": [
+     "laufst",
+     "läufst",
+     "läuft"
+    ],
+    "en": "You run fast!"
+   },
+   {
+    "s": "Das Baby ___ noch tief und fest.",
+    "a": "schläft",
+    "o": [
+     "schlaft",
+     "schläft",
+     "schlafen"
+    ],
+    "en": "The baby is still sound asleep."
+   }
+  ],
+  "verb-second-position": [
+   {
+    "s": "Heute ___ mit Freunden ins Kino.",
+    "a": "gehe ich",
+    "o": [
+     "ich gehe",
+     "gehe ich",
+     "ich gehen"
+    ],
+    "en": "Today I am going to the cinema with friends."
+   },
+   {
+    "s": "Am Samstag ___ ins Kino.",
+    "a": "gehen wir",
+    "o": [
+     "wir gehen",
+     "wir gehen nicht",
+     "gehen wir"
+    ],
+    "en": "On Saturday we are going to the cinema."
+   },
+   {
+    "s": "Im Sommer ___ nach Spanien.",
+    "a": "fliegen wir",
+    "o": [
+     "fliegen wir",
+     "wir fliegen",
+     "wir fliege"
+    ],
+    "en": "We are flying to Spain in the summer."
+   }
+  ],
+  "yes-no-question-order": [
+   {
+    "s": "___ du am Wochenende Sport?",
+    "a": "Machst",
+    "o": [
+     "Machst",
+     "Du machst",
+     "Machen"
+    ],
+    "en": "Do you do sports at the weekend?"
+   },
+   {
+    "s": "___ Sie Kaffee oder Tee?",
+    "a": "Möchten",
+    "o": [
+     "Sie möchten",
+     "Möchten",
+     "Möchte"
+    ],
+    "en": "Would you like coffee or tea?"
+   },
+   {
+    "s": "___ ihr heute Abend Zeit?",
+    "a": "Habt",
+    "o": [
+     "Ihr habt",
+     "Hast",
+     "Habt"
+    ],
+    "en": "Do you all have time this evening?"
+   }
+  ],
+  "w-questions-basic": [
+   {
+    "s": "Wann ___ der Deutschkurs heute?",
+    "a": "beginnt",
+    "o": [
+     "beginnen",
+     "beginne",
+     "beginnt"
+    ],
+    "en": "When does the German class start today?"
+   },
+   {
+    "s": "Wo ___ du eigentlich?",
+    "a": "wohnst",
+    "o": [
+     "wohnt",
+     "wohnen",
+     "wohnst"
+    ],
+    "en": "Where do you actually live?"
+   },
+   {
+    "s": "Was ___ du heute Abend?",
+    "a": "machst",
+    "o": [
+     "machen",
+     "macht",
+     "machst"
+    ],
+    "en": "What are you doing this evening?"
+   }
+  ],
+  "woher-wohin-wer-warum": [
+   {
+    "s": "___ kommen Sie, Frau Schmidt?",
+    "a": "Woher",
+    "o": [
+     "Wohin",
+     "Wo",
+     "Woher"
+    ],
+    "en": "Where do you come from, Mrs Schmidt?"
+   },
+   {
+    "s": "___ gehst du heute Abend?",
+    "a": "Wohin",
+    "o": [
+     "Woher",
+     "Wohin",
+     "Wer"
+    ],
+    "en": "Where are you going this evening?"
+   },
+   {
+    "s": "___ bist du so müde?",
+    "a": "Warum",
+    "o": [
+     "Warum",
+     "Wer",
+     "Woher"
+    ],
+    "en": "Why are you so tired?"
+   }
+  ],
+  "definite-articles-gender": [
+   {
+    "s": "___ Kind spielt im Garten.",
+    "a": "Das",
+    "o": [
+     "Der",
+     "Die",
+     "Das"
+    ],
+    "en": "The child is playing in the garden."
+   },
+   {
+    "s": "___ Lampe ist neu.",
+    "a": "Die",
+    "o": [
+     "Der",
+     "Das",
+     "Die"
+    ],
+    "en": "The lamp is new."
+   },
+   {
+    "s": "___ Tisch ist sehr groß.",
+    "a": "Der",
+    "o": [
+     "Die",
+     "Das",
+     "Der"
+    ],
+    "en": "The table is very big."
+   }
+  ],
+  "indefinite-articles-nominative": [
+   {
+    "s": "Das ist ___ sehr schöne Lampe.",
+    "a": "eine",
+    "o": [
+     "ein",
+     "einen",
+     "eine"
+    ],
+    "en": "That is a very beautiful lamp."
+   },
+   {
+    "s": "Da ist ___ Auto vor dem Haus.",
+    "a": "ein",
+    "o": [
+     "eine",
+     "einen",
+     "ein"
+    ],
+    "en": "There is a car in front of the house."
+   },
+   {
+    "s": "Das ist ___ guter Freund von mir.",
+    "a": "ein",
+    "o": [
+     "eine",
+     "einen",
+     "ein"
+    ],
+    "en": "That is a good friend of mine."
+   }
+  ],
+  "accusative-masculine-article": [
+   {
+    "s": "Ich kaufe heute ___ frischen Salat.",
+    "a": "einen",
+    "o": [
+     "ein",
+     "einen",
+     "der"
+    ],
+    "en": "Today I am buying a fresh salad."
+   },
+   {
+    "s": "Hast du ___ Bruder?",
+    "a": "einen",
+    "o": [
+     "ein",
+     "einen",
+     "eine"
+    ],
+    "en": "Do you have a brother?"
+   },
+   {
+    "s": "Ich sehe ___ Lehrer vor der Tür.",
+    "a": "den",
+    "o": [
+     "den",
+     "der",
+     "dem"
+    ],
+    "en": "I can see the teacher in front of the door."
+   }
+  ],
+  "kein-negative-article": [
+   {
+    "s": "Ich habe heute leider ___ Zeit.",
+    "a": "keine",
+    "o": [
+     "nicht",
+     "kein",
+     "keine"
+    ],
+    "en": "Unfortunately I have no time today."
+   },
+   {
+    "s": "Das ist ___ Problem.",
+    "a": "kein",
+    "o": [
+     "keine",
+     "nicht",
+     "kein"
+    ],
+    "en": "That is no problem."
+   },
+   {
+    "s": "Sie hat ___ Geschwister.",
+    "a": "keine",
+    "o": [
+     "keine",
+     "kein",
+     "nicht"
+    ],
+    "en": "She has no brothers or sisters."
+   }
+  ],
+  "nicht-negation-position": [
+   {
+    "s": "Ich komme heute leider ___ zur Party.",
+    "a": "nicht",
+    "o": [
+     "nicht",
+     "kein",
+     "keine"
+    ],
+    "en": "Unfortunately I am not coming to the party today."
+   },
+   {
+    "s": "Das Wetter ist heute ___ schön.",
+    "a": "nicht",
+    "o": [
+     "nicht",
+     "kein",
+     "keine"
+    ],
+    "en": "The weather is not nice today."
+   },
+   {
+    "s": "Mein Vater arbeitet heute ___.",
+    "a": "nicht",
+    "o": [
+     "kein",
+     "nicht",
+     "keine"
+    ],
+    "en": "My father is not working today."
+   }
+  ],
+  "plural-noun-forms": [
+   {
+    "s": "In der Tasche sind drei ___.",
+    "a": "Bücher",
+    "o": [
+     "Buchs",
+     "Bücher",
+     "Buchen"
+    ],
+    "en": "There are three books in the bag."
+   },
+   {
+    "s": "Ich habe zwei ___ und einen Bruder.",
+    "a": "Schwestern",
+    "o": [
+     "Schwester",
+     "Schwestere",
+     "Schwestern"
+    ],
+    "en": "I have two sisters and one brother."
+   },
+   {
+    "s": "Im Park stehen viele ___.",
+    "a": "Bäume",
+    "o": [
+     "Baume",
+     "Baums",
+     "Bäume"
+    ],
+    "en": "There are many trees in the park."
+   }
+  ],
+  "possessive-mein-dein": [
+   {
+    "s": "___ Bruder wohnt jetzt in Hamburg.",
+    "a": "Mein",
+    "o": [
+     "Meine",
+     "Mein",
+     "Meinen"
+    ],
+    "en": "My brother lives in Hamburg now."
+   },
+   {
+    "s": "Wo ist ___ Tasche?",
+    "a": "deine",
+    "o": [
+     "deine",
+     "dein",
+     "deinen"
+    ],
+    "en": "Where is your bag?"
+   },
+   {
+    "s": "Das sind ___ Eltern.",
+    "a": "meine",
+    "o": [
+     "meine",
+     "mein",
+     "meinen"
+    ],
+    "en": "Those are my parents."
+   }
+  ],
+  "possessive-unser-ihr-sein": [
+   {
+    "s": "___ Lehrer kommt ursprünglich aus Italien.",
+    "a": "Unser",
+    "o": [
+     "Unsere",
+     "Unser",
+     "Uns"
+    ],
+    "en": "Our teacher comes originally from Italy."
+   },
+   {
+    "s": "Tom liebt ___ Schwester sehr.",
+    "a": "seine",
+    "o": [
+     "seine",
+     "sein",
+     "seinen"
+    ],
+    "en": "Tom loves his sister very much."
+   },
+   {
+    "s": "Anna und Lukas, ist das ___ Auto?",
+    "a": "euer",
+    "o": [
+     "euer",
+     "eure",
+     "euren"
+    ],
+    "en": "Anna and Lukas, is that your car?"
+   }
+  ],
+  "personal-pronouns-nominative": [
+   {
+    "s": "Das ist Tom. ___ spielt gern Fußball.",
+    "a": "Er",
+    "o": [
+     "Er",
+     "Du",
+     "Wir"
+    ],
+    "en": "This is Tom. He likes playing football."
+   },
+   {
+    "s": "Maria und Juan sind neu hier. ___ kommen aus Spanien.",
+    "a": "Sie",
+    "o": [
+     "Er",
+     "Ich",
+     "Sie"
+    ],
+    "en": "Maria and Juan are new here. They come from Spain."
+   },
+   {
+    "s": "___ bist heute ziemlich spät dran, Paul.",
+    "a": "Du",
+    "o": [
+     "Ihr",
+     "Du",
+     "Er"
+    ],
+    "en": "You are rather late today, Paul."
+   }
+  ],
+  "personal-pronouns-accusative": [
+   {
+    "s": "Ich besuche ___ am Samstag um drei.",
+    "a": "dich",
+    "o": [
+     "dich",
+     "du",
+     "dir"
+    ],
+    "en": "I will visit you on Saturday at three."
+   },
+   {
+    "s": "Tom ist nett. Ich mag ___ sehr.",
+    "a": "ihn",
+    "o": [
+     "ihn",
+     "er",
+     "ihm"
+    ],
+    "en": "Tom is nice. I like him a lot."
+   },
+   {
+    "s": "Das Buch ist gut. Ich lese ___ gerade.",
+    "a": "es",
+    "o": [
+     "ihn",
+     "sie",
+     "es"
+    ],
+    "en": "The book is good. I am reading it at the moment."
+   }
+  ],
+  "modal-koennen": [
+   {
+    "s": "Ich ___ ziemlich gut schwimmen.",
+    "a": "kann",
+    "o": [
+     "kannst",
+     "können",
+     "kann"
+    ],
+    "en": "I can swim quite well."
+   },
+   {
+    "s": "___ du mir bitte helfen?",
+    "a": "Kannst",
+    "o": [
+     "Kann",
+     "Könnt",
+     "Kannst"
+    ],
+    "en": "Can you help me, please?"
+   },
+   {
+    "s": "Wir ___ heute leider nicht kommen.",
+    "a": "können",
+    "o": [
+     "kann",
+     "könnt",
+     "können"
+    ],
+    "en": "Unfortunately we cannot come today."
+   }
+  ],
+  "modal-muessen": [
+   {
+    "s": "Ich ___ morgen leider lange arbeiten.",
+    "a": "muss",
+    "o": [
+     "musst",
+     "muss",
+     "müssen"
+    ],
+    "en": "Unfortunately I have to work for a long time tomorrow."
+   },
+   {
+    "s": "Du ___ jetzt sofort nach Hause gehen.",
+    "a": "musst",
+    "o": [
+     "muss",
+     "musst",
+     "müsst"
+    ],
+    "en": "You have to go home right now."
+   },
+   {
+    "s": "Wir ___ heute noch einkaufen.",
+    "a": "müssen",
+    "o": [
+     "muss",
+     "müssen",
+     "müsst"
+    ],
+    "en": "We still have to go shopping today."
+   }
+  ],
+  "modal-wollen": [
+   {
+    "s": "Wir ___ am Samstag ins Kino gehen.",
+    "a": "wollen",
+    "o": [
+     "will",
+     "wollt",
+     "wollen"
+    ],
+    "en": "We want to go to the cinema on Saturday."
+   },
+   {
+    "s": "Er ___ später Arzt werden.",
+    "a": "will",
+    "o": [
+     "will",
+     "willst",
+     "wollen"
+    ],
+    "en": "He wants to become a doctor later."
+   },
+   {
+    "s": "Was ___ du heute Abend machen?",
+    "a": "willst",
+    "o": [
+     "will",
+     "willst",
+     "wollt"
+    ],
+    "en": "What do you want to do this evening?"
+   }
+  ],
+  "modal-moechten": [
+   {
+    "s": "Ich ___ bitte einen Kaffee mit Milch.",
+    "a": "möchte",
+    "o": [
+     "möchtest",
+     "möchten",
+     "möchte"
+    ],
+    "en": "I would like a coffee with milk, please."
+   },
+   {
+    "s": "___ Sie noch etwas trinken?",
+    "a": "Möchten",
+    "o": [
+     "Möchte",
+     "Möchten",
+     "Möchtest"
+    ],
+    "en": "Would you like to drink something else?"
+   },
+   {
+    "s": "Mein Sohn ___ ein Eis.",
+    "a": "möchte",
+    "o": [
+     "möchte",
+     "möchten",
+     "möchtest"
+    ],
+    "en": "My son would like an ice cream."
+   }
+  ],
+  "separable-verbs-basic": [
+   {
+    "s": "Der Zug ___ um acht Uhr.",
+    "a": "kommt an",
+    "o": [
+     "ankommt",
+     "an kommt",
+     "kommt an"
+    ],
+    "en": "The train arrives at eight o'clock."
+   },
+   {
+    "s": "Ich ___ jeden Morgen um sechs Uhr.",
+    "a": "stehe auf",
+    "o": [
+     "stehe auf",
+     "aufstehe",
+     "auf stehe"
+    ],
+    "en": "I get up every morning at six o'clock."
+   },
+   {
+    "s": "Wir ___ am Samstag im Supermarkt.",
+    "a": "kaufen ein",
+    "o": [
+     "einkaufen",
+     "kaufen ein",
+     "ein kaufen"
+    ],
+    "en": "We go shopping in the supermarket on Saturday."
+   }
+  ],
+  "imperative-du-form": [
+   {
+    "s": "___ bitte schnell zu mir!",
+    "a": "Komm",
+    "o": [
+     "Komm",
+     "Kommst",
+     "Kommen"
+    ],
+    "en": "Please come to me quickly!"
+   },
+   {
+    "s": "___ bitte etwas langsamer!",
+    "a": "Sprich",
+    "o": [
+     "Sprich",
+     "Sprech",
+     "Sprichst"
+    ],
+    "en": "Please speak a little more slowly!"
+   },
+   {
+    "s": "___ mir bitte das Salz!",
+    "a": "Gib",
+    "o": [
+     "Geb",
+     "Gib",
+     "Gibst"
+    ],
+    "en": "Please pass me the salt!"
+   }
+  ],
+  "imperative-ihr-form": [
+   {
+    "s": "___ bitte vor dem Unterricht die Hausaufgaben!",
+    "a": "Macht",
+    "o": [
+     "Macht",
+     "Mach",
+     "Machst"
+    ],
+    "en": "Please do your homework before the lesson!"
+   },
+   {
+    "s": "Kinder, ___ bitte leise!",
+    "a": "seid",
+    "o": [
+     "sei",
+     "seid",
+     "sind"
+    ],
+    "en": "Children, please be quiet!"
+   },
+   {
+    "s": "Jungs, ___ bitte pünktlich zur Schule!",
+    "a": "kommt",
+    "o": [
+     "kommt",
+     "komm",
+     "kommen"
+    ],
+    "en": "Boys, please come to school on time!"
+   }
+  ],
+  "imperative-sie-form": [
+   {
+    "s": "___ Sie bitte hier herein!",
+    "a": "Kommen",
+    "o": [
+     "Kommen",
+     "Komm",
+     "Kommt"
+    ],
+    "en": "Please come in here!"
+   },
+   {
+    "s": "___ Sie bitte einen Moment!",
+    "a": "Warten",
+    "o": [
+     "Warten",
+     "Wartet",
+     "Warte"
+    ],
+    "en": "Please wait a moment!"
+   },
+   {
+    "s": "___ Sie bitte Ihren Namen!",
+    "a": "Schreiben",
+    "o": [
+     "Schreiben",
+     "Schreibt",
+     "Schreibe"
+    ],
+    "en": "Please write your name!"
+   }
+  ],
+  "in-akkusativ-dativ-place": [
+   {
+    "s": "Wir gehen heute Nachmittag in ___ Park.",
+    "a": "den",
+    "o": [
+     "den",
+     "dem",
+     "der"
+    ],
+    "en": "We are going to the park this afternoon."
+   },
+   {
+    "s": "Die Kinder spielen in ___ Garten.",
+    "a": "dem",
+    "o": [
+     "dem",
+     "den",
+     "der"
+    ],
+    "en": "The children are playing in the garden."
+   },
+   {
+    "s": "Ich lege das Buch in ___ Tasche.",
+    "a": "die",
+    "o": [
+     "der",
+     "dem",
+     "die"
+    ],
+    "en": "I put the book in the bag."
+   }
+  ],
+  "mit-dative-transport": [
+   {
+    "s": "Ich fahre jeden Morgen mit ___ Bus.",
+    "a": "dem",
+    "o": [
+     "den",
+     "dem",
+     "der"
+    ],
+    "en": "I take the bus every morning."
+   },
+   {
+    "s": "Sie kommt mit ___ Freundin.",
+    "a": "ihrer",
+    "o": [
+     "ihrer",
+     "ihre",
+     "ihrem"
+    ],
+    "en": "She is coming with her friend."
+   },
+   {
+    "s": "Ich spiele mit ___ Kindern Fußball.",
+    "a": "den",
+    "o": [
+     "den",
+     "dem",
+     "die"
+    ],
+    "en": "I am playing football with the children."
+   }
+  ],
+  "nach-zu-direction": [
+   {
+    "s": "Wir fahren morgen ___ Italien.",
+    "a": "nach",
+    "o": [
+     "nach",
+     "zu",
+     "bei"
+    ],
+    "en": "We are going to Italy tomorrow."
+   },
+   {
+    "s": "Ich gehe heute Abend ___ meiner Oma.",
+    "a": "zu",
+    "o": [
+     "nach",
+     "bei",
+     "zu"
+    ],
+    "en": "I am going to my grandmother's this evening."
+   },
+   {
+    "s": "Nach der Schule gehe ich ___ Bäcker.",
+    "a": "zum",
+    "o": [
+     "nach",
+     "zu",
+     "zum"
+    ],
+    "en": "After school I go to the baker."
+   }
+  ],
+  "bei-aus-von-dative": [
+   {
+    "s": "Er wohnt noch ___ seinen Eltern.",
+    "a": "bei",
+    "o": [
+     "bei",
+     "aus",
+     "von"
+    ],
+    "en": "He still lives with his parents."
+   },
+   {
+    "s": "Ich komme ___ der Türkei.",
+    "a": "aus",
+    "o": [
+     "von",
+     "aus",
+     "bei"
+    ],
+    "en": "I come from Turkey."
+   },
+   {
+    "s": "Das Geschenk ist ___ meiner Tante.",
+    "a": "von",
+    "o": [
+     "aus",
+     "von",
+     "zu"
+    ],
+    "en": "The present is from my aunt."
+   }
+  ],
+  "clock-time-um": [
+   {
+    "s": "Es ist jetzt ___ nach drei.",
+    "a": "Viertel",
+    "o": [
+     "Halb",
+     "Viertel",
+     "Uhr"
+    ],
+    "en": "It is a quarter past three now."
+   },
+   {
+    "s": "Der Film beginnt ___ acht Uhr.",
+    "a": "um",
+    "o": [
+     "am",
+     "um",
+     "im"
+    ],
+    "en": "The film starts at eight o'clock."
+   },
+   {
+    "s": "Wir treffen uns um zehn ___.",
+    "a": "Uhr",
+    "o": [
+     "Uhr",
+     "Stunde",
+     "Mal"
+    ],
+    "en": "We are meeting at ten o'clock."
+   }
+  ],
+  "ordinal-numbers-dates": [
+   {
+    "s": "Mein Geburtstag ist am ___ Mai.",
+    "a": "zwölften",
+    "o": [
+     "zwölften",
+     "zwölf",
+     "zwölfte"
+    ],
+    "en": "My birthday is on the twelfth of May."
+   },
+   {
+    "s": "Heute ist der ___ Juni.",
+    "a": "dritte",
+    "o": [
+     "dritte",
+     "drei",
+     "dritten"
+    ],
+    "en": "Today is the third of June."
+   },
+   {
+    "s": "Wir kommen am ___ April.",
+    "a": "ersten",
+    "o": [
+     "erste",
+     "ersten",
+     "eins"
+    ],
+    "en": "We are coming on the first of April."
+   }
+  ],
+  "days-months-prepositions": [
+   {
+    "s": "___ Montag habe ich Deutschkurs.",
+    "a": "Am",
+    "o": [
+     "Im",
+     "Am",
+     "Um"
+    ],
+    "en": "On Monday I have a German class."
+   },
+   {
+    "s": "Wir haben ___ Juli Urlaub.",
+    "a": "im",
+    "o": [
+     "am",
+     "um",
+     "im"
+    ],
+    "en": "We have our holiday in July."
+   },
+   {
+    "s": "Der Kurs beginnt ___ Dienstag um neun.",
+    "a": "am",
+    "o": [
+     "am",
+     "im",
+     "um"
+    ],
+    "en": "The course starts on Tuesday at nine."
+   }
+  ],
+  "cardinal-numbers-spelling": [
+   {
+    "s": "Das Buch kostet ___ Euro.",
+    "a": "fünfunddreißig",
+    "o": [
+     "fünfunddreißig",
+     "dreißigfünf",
+     "fünfdreißig"
+    ],
+    "en": "The book costs thirty-five euros."
+   },
+   {
+    "s": "Mein Opa ist ___ Jahre alt.",
+    "a": "einundachtzig",
+    "o": [
+     "einundachtzig",
+     "achtzigeins",
+     "achtzigundeins"
+    ],
+    "en": "My grandfather is eighty-one years old."
+   },
+   {
+    "s": "In der Klasse sind ___ Kinder.",
+    "a": "zweiunddreißig",
+    "o": [
+     "dreißigzwei",
+     "zweidreißig",
+     "zweiunddreißig"
+    ],
+    "en": "There are thirty-two children in the class."
+   }
+  ],
+  "conjunctions-und-aber-oder-denn": [
+   {
+    "s": "Ich bleibe zu Hause, ___ ich bin krank.",
+    "a": "denn",
+    "o": [
+     "denn",
+     "weil",
+     "dass"
+    ],
+    "en": "I am staying at home because I am ill."
+   },
+   {
+    "s": "Ich möchte kommen, ___ ich habe keine Zeit.",
+    "a": "aber",
+    "o": [
+     "aber",
+     "weil",
+     "dass"
+    ],
+    "en": "I would like to come, but I have no time."
+   },
+   {
+    "s": "Trinkst du Tee ___ Kaffee?",
+    "a": "oder",
+    "o": [
+     "oder",
+     "weil",
+     "dass"
+    ],
+    "en": "Do you drink tea or coffee?"
+   }
+  ],
+  "formal-sie-vs-du": [
+   {
+    "s": "Wie heißen ___, und woher kommen Sie?",
+    "a": "Sie",
+    "o": [
+     "du",
+     "Sie",
+     "ihr"
+    ],
+    "en": "What is your name, and where do you come from?"
+   },
+   {
+    "s": "Frau Weber, ___ Sie bitte kurz warten?",
+    "a": "können",
+    "o": [
+     "kannst",
+     "können",
+     "kann"
+    ],
+    "en": "Mrs Weber, could you wait a moment, please?"
+   },
+   {
+    "s": "Hallo Tim, wie alt ___ du?",
+    "a": "bist",
+    "o": [
+     "sind",
+     "ist",
+     "bist"
+    ],
+    "en": "Hello Tim, how old are you?"
+   }
+  ],
+  "gern-lieber-preference": [
+   {
+    "s": "Ich trinke ___ Tee, aber lieber Kaffee.",
+    "a": "gern",
+    "o": [
+     "gut",
+     "mögen",
+     "gern"
+    ],
+    "en": "I like drinking tea, but I prefer coffee."
+   },
+   {
+    "s": "Ich spiele ___ Fußball als Tennis.",
+    "a": "lieber",
+    "o": [
+     "gern",
+     "lieber",
+     "liebe"
+    ],
+    "en": "I prefer playing football to tennis."
+   },
+   {
+    "s": "Meine Schwester tanzt sehr ___.",
+    "a": "gern",
+    "o": [
+     "mögen",
+     "gern",
+     "lieb"
+    ],
+    "en": "My sister really likes dancing."
+   }
+  ],
+  "es-gibt-accusative": [
+   {
+    "s": "In unserer Straße gibt es ___ Supermarkt.",
+    "a": "einen",
+    "o": [
+     "ein",
+     "einen",
+     "eine"
+    ],
+    "en": "There is a supermarket in our street."
+   },
+   {
+    "s": "In der Stadt gibt es ___ Bahnhof.",
+    "a": "keinen",
+    "o": [
+     "keinen",
+     "kein",
+     "keine"
+    ],
+    "en": "There is no train station in the town."
+   },
+   {
+    "s": "Gibt es hier ___ Bank?",
+    "a": "eine",
+    "o": [
+     "ein",
+     "einen",
+     "eine"
+    ],
+    "en": "Is there a bank here?"
+   }
+  ],
+  "perfekt-haben-regular": [
+   {
+    "s": "Gestern ___ wir den ganzen Tag Karten gespielt.",
+    "a": "haben",
+    "o": [
+     "sind",
+     "waren",
+     "haben"
+    ],
+    "en": "Yesterday we played cards all day long."
+   },
+   {
+    "s": "Meine Mutter hat gestern eine leckere Suppe ___.",
+    "a": "gekocht",
+    "o": [
+     "kochte",
+     "gekochen",
+     "gekocht",
+     "kocht"
+    ],
+    "en": "My mother cooked a delicious soup yesterday."
+   },
+   {
+    "s": "Er hat lange auf den Bus ___.",
+    "a": "gewartet",
+    "o": [
+     "wartete",
+     "gewarten",
+     "warten",
+     "gewartet"
+    ],
+    "en": "He waited a long time for the bus."
+   }
+  ],
+  "perfekt-sein-movement": [
+   {
+    "s": "Letzte Woche ___ ich nach Berlin geflogen.",
+    "a": "bin",
+    "o": [
+     "habe",
+     "war",
+     "bin"
+    ],
+    "en": "Last week I flew to Berlin."
+   },
+   {
+    "s": "Er ___ gestern spät eingeschlafen.",
+    "a": "ist",
+    "o": [
+     "ist",
+     "hat",
+     "wird"
+    ],
+    "en": "He fell asleep late yesterday."
+   },
+   {
+    "s": "Wann ___ ihr gestern nach Hause gekommen?",
+    "a": "seid",
+    "o": [
+     "seid",
+     "habt",
+     "sind"
+    ],
+    "en": "When did you get home yesterday?"
+   }
+  ],
+  "perfekt-irregular-participles": [
+   {
+    "s": "Er hat mir gestern einen Brief ___.",
+    "a": "geschrieben",
+    "o": [
+     "geschrieben",
+     "geschreibt",
+     "geschriebt"
+    ],
+    "en": "He wrote me a letter yesterday."
+   },
+   {
+    "s": "Wir haben heute Mittag Pizza ___.",
+    "a": "gegessen",
+    "o": [
+     "geessen",
+     "gegesst",
+     "gegessen"
+    ],
+    "en": "We ate pizza at lunchtime today."
+   },
+   {
+    "s": "Hast du schon deinen Kaffee ___?",
+    "a": "getrunken",
+    "o": [
+     "getrunken",
+     "getrinkt",
+     "getrunkt"
+    ],
+    "en": "Have you drunk your coffee yet?"
+   }
+  ],
+  "perfekt-separable-participles": [
+   {
+    "s": "Sie hat gestern das Fenster ___.",
+    "a": "aufgemacht",
+    "o": [
+     "aufgemacht",
+     "gemacht auf",
+     "aufmachen"
+    ],
+    "en": "She opened the window yesterday."
+   },
+   {
+    "s": "Er hat mich heute Morgen ___.",
+    "a": "angerufen",
+    "o": [
+     "geanrufen",
+     "anrufen",
+     "angerufen"
+    ],
+    "en": "He called me this morning."
+   },
+   {
+    "s": "Wir sind heute früh ___.",
+    "a": "aufgestanden",
+    "o": [
+     "aufgestanden",
+     "geaufstanden",
+     "aufstanden"
+    ],
+    "en": "We got up early today."
+   }
+  ],
+  "perfekt-inseparable-participles": [
+   {
+    "s": "Ich habe den Film leider nicht ___.",
+    "a": "verstanden",
+    "o": [
+     "verstanden",
+     "geverstanden",
+     "verstehen"
+    ],
+    "en": "Unfortunately I did not understand the film."
+   },
+   {
+    "s": "Wir haben gestern unsere Oma ___.",
+    "a": "besucht",
+    "o": [
+     "gebesucht",
+     "besuchen",
+     "besucht"
+    ],
+    "en": "We visited our grandma yesterday."
+   },
+   {
+    "s": "Hast du das Paket schon ___?",
+    "a": "bekommen",
+    "o": [
+     "bekommen",
+     "gebekommen",
+     "bekam"
+    ],
+    "en": "Have you received the parcel yet?"
+   }
+  ],
+  "praeteritum-sein-haben": [
+   {
+    "s": "Gestern ___ ich sehr müde.",
+    "a": "war",
+    "o": [
+     "war",
+     "hatte",
+     "ware"
+    ],
+    "en": "Yesterday I was very tired."
+   },
+   {
+    "s": "Als Kind ___ ich einen kleinen Hund.",
+    "a": "hatte",
+    "o": [
+     "hattete",
+     "hattest",
+     "hatte"
+    ],
+    "en": "As a child I had a small dog."
+   },
+   {
+    "s": "Wir ___ letztes Jahr in Spanien.",
+    "a": "waren",
+    "o": [
+     "war",
+     "waren",
+     "wart"
+    ],
+    "en": "Last year we were in Spain."
+   }
+  ],
+  "praeteritum-modal-verbs": [
+   {
+    "s": "Als Kind ___ ich nicht schwimmen.",
+    "a": "konnte",
+    "o": [
+     "kannte",
+     "konnte",
+     "konntest"
+    ],
+    "en": "As a child I could not swim."
+   },
+   {
+    "s": "Gestern ___ wir lange arbeiten.",
+    "a": "mussten",
+    "o": [
+     "musste",
+     "mussten",
+     "musstet"
+    ],
+    "en": "Yesterday we had to work for a long time."
+   },
+   {
+    "s": "Er ___ unbedingt ein Eis essen.",
+    "a": "wollte",
+    "o": [
+     "wollte",
+     "wollten",
+     "wolltet"
+    ],
+    "en": "He absolutely wanted to eat an ice cream."
+   }
+  ],
+  "dativ-verbs-gehoeren-helfen": [
+   {
+    "s": "Kannst du ___ bitte beim Kochen helfen?",
+    "a": "mir",
+    "o": [
+     "mich",
+     "ich",
+     "mir"
+    ],
+    "en": "Can you please help me with the cooking?"
+   },
+   {
+    "s": "Der Film gefällt ___ sehr.",
+    "a": "dem Kind",
+    "o": [
+     "das Kind",
+     "des Kindes",
+     "dem Kind"
+    ],
+    "en": "The child likes the film a lot."
+   },
+   {
+    "s": "Wem ___ die Jacke da?",
+    "a": "gehört",
+    "o": [
+     "gehört",
+     "gehören",
+     "gehörst"
+    ],
+    "en": "Whose jacket is that over there?"
+   }
+  ],
+  "dativ-personal-pronouns": [
+   {
+    "s": "Kannst du ___ bitte das Salz geben?",
+    "a": "mir",
+    "o": [
+     "mir",
+     "mich",
+     "ich"
+    ],
+    "en": "Can you please pass me the salt?"
+   },
+   {
+    "s": "Ich schreibe ___ morgen eine E-Mail.",
+    "a": "dir",
+    "o": [
+     "dich",
+     "dir",
+     "du"
+    ],
+    "en": "I will write you an email tomorrow."
+   },
+   {
+    "s": "Kinder, wir zeigen ___ heute den Zoo.",
+    "a": "euch",
+    "o": [
+     "euch",
+     "ihr",
+     "dich"
+    ],
+    "en": "Children, today we are showing you the zoo."
+   }
+  ],
+  "dativ-akkusativ-pronoun-order": [
+   {
+    "s": "Ich schenke ___ meiner Mutter.",
+    "a": "es",
+    "o": [
+     "ihr",
+     "ihm",
+     "es"
+    ],
+    "en": "I am giving it to my mother as a present."
+   },
+   {
+    "s": "Das Buch? Ich leihe ___ gern.",
+    "a": "es dir",
+    "o": [
+     "es dir",
+     "dir es",
+     "dich es"
+    ],
+    "en": "The book? I will gladly lend it to you."
+   },
+   {
+    "s": "Der Brief ist fertig. Sie schickt ___ ihrem Opa.",
+    "a": "ihn",
+    "o": [
+     "ihm",
+     "ihr",
+     "ihn"
+    ],
+    "en": "The letter is ready. She is sending it to her grandfather."
+   }
+  ],
+  "wechselpraep-akkusativ-wohin": [
+   {
+    "s": "Ich lege das Buch auf ___ Tisch.",
+    "a": "den",
+    "o": [
+     "dem",
+     "den",
+     "der"
+    ],
+    "en": "I put the book on the table."
+   },
+   {
+    "s": "Er hängt das Bild an ___ Wand.",
+    "a": "die",
+    "o": [
+     "der",
+     "die",
+     "dem"
+    ],
+    "en": "He hangs the picture on the wall."
+   },
+   {
+    "s": "Die Kinder rennen in ___ Garten.",
+    "a": "den",
+    "o": [
+     "dem",
+     "den",
+     "der"
+    ],
+    "en": "The children run into the garden."
+   }
+  ],
+  "wechselpraep-dativ-wo": [
+   {
+    "s": "Das Buch liegt auf ___ Tisch.",
+    "a": "dem",
+    "o": [
+     "dem",
+     "den",
+     "der"
+    ],
+    "en": "The book is lying on the table."
+   },
+   {
+    "s": "Mein Auto steht vor ___ Haus.",
+    "a": "dem",
+    "o": [
+     "dem",
+     "das",
+     "der"
+    ],
+    "en": "My car is parked in front of the house."
+   },
+   {
+    "s": "Der Hund schläft unter ___ Tisch.",
+    "a": "dem",
+    "o": [
+     "den",
+     "das",
+     "dem"
+    ],
+    "en": "The dog is sleeping under the table."
+   }
+  ],
+  "dativ-prepositions-mit-bei-nach": [
+   {
+    "s": "Ich fahre jeden Tag mit ___ Bus zur Arbeit.",
+    "a": "dem",
+    "o": [
+     "den",
+     "dem",
+     "der"
+    ],
+    "en": "I take the bus to work every day."
+   },
+   {
+    "s": "Nach ___ Unterricht gehen wir zusammen essen.",
+    "a": "dem",
+    "o": [
+     "dem",
+     "den",
+     "der"
+    ],
+    "en": "After class we go and eat together."
+   },
+   {
+    "s": "Sie wohnt seit einem Jahr bei ___ Tante.",
+    "a": "ihrer",
+    "o": [
+     "ihre",
+     "ihrer",
+     "ihren"
+    ],
+    "en": "She has been living with her aunt for a year."
+   }
+  ],
+  "reflexive-verbs-akkusativ": [
+   {
+    "s": "Ich freue ___ auf das Wochenende.",
+    "a": "mich",
+    "o": [
+     "mir",
+     "sich",
+     "mich"
+    ],
+    "en": "I am looking forward to the weekend."
+   },
+   {
+    "s": "Er interessiert ___ sehr für Geschichte.",
+    "a": "sich",
+    "o": [
+     "ihn",
+     "sich",
+     "mich"
+    ],
+    "en": "He is very interested in history."
+   },
+   {
+    "s": "Ihr müsst ___ beeilen.",
+    "a": "euch",
+    "o": [
+     "euch",
+     "sich",
+     "uns"
+    ],
+    "en": "You have to hurry."
+   }
+  ],
+  "reflexive-dative-body-parts": [
+   {
+    "s": "Ich putze ___ jeden Morgen die Zähne.",
+    "a": "mir",
+    "o": [
+     "mich",
+     "sich",
+     "mir"
+    ],
+    "en": "I brush my teeth every morning."
+   },
+   {
+    "s": "Er wäscht ___ vor dem Essen die Hände.",
+    "a": "sich",
+    "o": [
+     "sich",
+     "mich",
+     "uns"
+    ],
+    "en": "He washes his hands before eating."
+   },
+   {
+    "s": "Du hast ___ das Bein gebrochen.",
+    "a": "dir",
+    "o": [
+     "dich",
+     "sich",
+     "dir"
+    ],
+    "en": "You have broken your leg."
+   }
+  ],
+  "weil-clause-verb-end": [
+   {
+    "s": "Ich bleibe heute zu Hause, weil ich ___.",
+    "a": "krank bin",
+    "o": [
+     "bin krank",
+     "krank habe",
+     "krank bin"
+    ],
+    "en": "I am staying at home today because I am ill."
+   },
+   {
+    "s": "Sie lernt Deutsch, weil sie in Berlin ___.",
+    "a": "arbeitet",
+    "o": [
+     "arbeitet sie",
+     "arbeitet",
+     "sie arbeitet"
+    ],
+    "en": "She is learning German because she works in Berlin."
+   },
+   {
+    "s": "Er kommt zu spät, weil der Bus nicht ___.",
+    "a": "gefahren ist",
+    "o": [
+     "gefahren ist",
+     "ist gefahren",
+     "hat gefahren"
+    ],
+    "en": "He is late because the bus did not run."
+   }
+  ],
+  "dass-clause": [
+   {
+    "s": "Es ist wichtig, ___ du pünktlich kommst.",
+    "a": "dass",
+    "o": [
+     "das",
+     "was",
+     "dass"
+    ],
+    "en": "It is important that you arrive on time."
+   },
+   {
+    "s": "Er sagt, dass er heute ___.",
+    "a": "arbeiten muss",
+    "o": [
+     "muss arbeiten",
+     "arbeiten muss",
+     "muss arbeitet"
+    ],
+    "en": "He says that he has to work today."
+   },
+   {
+    "s": "Wir hoffen, ___ ihr bald kommt.",
+    "a": "dass",
+    "o": [
+     "dass",
+     "das",
+     "ob"
+    ],
+    "en": "We hope that you will come soon."
+   }
+  ],
+  "wenn-clause-conditions": [
+   {
+    "s": "Wenn ich Zeit habe, ___ dich an.",
+    "a": "rufe ich",
+    "o": [
+     "rufe ich",
+     "ich rufe",
+     "wenn rufe ich"
+    ],
+    "en": "If I have time, I will call you."
+   },
+   {
+    "s": "___ du Hunger hast, kannst du etwas essen.",
+    "a": "Wenn",
+    "o": [
+     "Als",
+     "Wenn",
+     "Ob"
+    ],
+    "en": "If you are hungry, you can eat something."
+   },
+   {
+    "s": "Ich nehme einen Schirm mit, wenn es ___.",
+    "a": "regnet",
+    "o": [
+     "regnet",
+     "regnet es",
+     "regnen"
+    ],
+    "en": "I take an umbrella with me if it rains."
+   }
+  ],
+  "ob-indirect-question": [
+   {
+    "s": "Ich weiß nicht, ___ er heute Zeit hat.",
+    "a": "ob",
+    "o": [
+     "ob",
+     "dass",
+     "was"
+    ],
+    "en": "I do not know whether he has time today."
+   },
+   {
+    "s": "Kannst du mir sagen, ___ der Zug pünktlich ankommt?",
+    "a": "ob",
+    "o": [
+     "ob",
+     "dass",
+     "denn"
+    ],
+    "en": "Can you tell me whether the train arrives on time?"
+   },
+   {
+    "s": "Sie fragt, ob wir morgen ins Kino ___.",
+    "a": "gehen",
+    "o": [
+     "gehen",
+     "gehen wir",
+     "wir gehen"
+    ],
+    "en": "She asks whether we are going to the cinema tomorrow."
+   }
+  ],
+  "comparative-aelter-als": [
+   {
+    "s": "Mein Bruder ist ___ als ich.",
+    "a": "älter",
+    "o": [
+     "älter",
+     "alt",
+     "ältest"
+    ],
+    "en": "My brother is older than me."
+   },
+   {
+    "s": "Dieses Auto ist ___ als das rote.",
+    "a": "größer",
+    "o": [
+     "mehr groß",
+     "groß",
+     "größer"
+    ],
+    "en": "This car is bigger than the red one."
+   },
+   {
+    "s": "Im Sommer ist es hier ___ als im Winter.",
+    "a": "wärmer",
+    "o": [
+     "warmer",
+     "wärmst",
+     "wärmer"
+    ],
+    "en": "In summer it is warmer here than in winter."
+   }
+  ],
+  "superlative-am-schoensten": [
+   {
+    "s": "Das ist der ___ Park der Stadt.",
+    "a": "schönste",
+    "o": [
+     "schönste",
+     "schönsten",
+     "schönere"
+    ],
+    "en": "This is the most beautiful park in the city."
+   },
+   {
+    "s": "Welcher Zug ist am ___?",
+    "a": "schnellsten",
+    "o": [
+     "schnellste",
+     "schnellsten",
+     "schneller"
+    ],
+    "en": "Which train is the fastest?"
+   },
+   {
+    "s": "Sie ist die ___ Schülerin in der Klasse.",
+    "a": "beste",
+    "o": [
+     "gute",
+     "bester",
+     "beste"
+    ],
+    "en": "She is the best pupil in the class."
+   }
+  ],
+  "adj-ending-indefinite-nom-akk": [
+   {
+    "s": "Ich kaufe heute einen ___ Mantel.",
+    "a": "neuen",
+    "o": [
+     "neuen",
+     "neue",
+     "neuer"
+    ],
+    "en": "Today I am buying a new coat."
+   },
+   {
+    "s": "Das ist ein ___ Auto.",
+    "a": "neues",
+    "o": [
+     "neue",
+     "neues",
+     "neuer"
+    ],
+    "en": "That is a new car."
+   },
+   {
+    "s": "Sie hat eine ___ Idee.",
+    "a": "gute",
+    "o": [
+     "gute",
+     "guten",
+     "gutes"
+    ],
+    "en": "She has a good idea."
+   }
+  ],
+  "adj-ending-definite-article": [
+   {
+    "s": "Der ___ Lehrer ist sehr freundlich.",
+    "a": "neue",
+    "o": [
+     "neue",
+     "neuen",
+     "neuer"
+    ],
+    "en": "The new teacher is very friendly."
+   },
+   {
+    "s": "Ich sehe den ___ Hund.",
+    "a": "kleinen",
+    "o": [
+     "kleine",
+     "kleiner",
+     "kleinen"
+    ],
+    "en": "I see the little dog."
+   },
+   {
+    "s": "Die ___ Kinder spielen draußen.",
+    "a": "kleinen",
+    "o": [
+     "kleinen",
+     "kleine",
+     "kleiner"
+    ],
+    "en": "The little children are playing outside."
+   }
+  ],
+  "adj-ending-dative": [
+   {
+    "s": "Ich wohne in einer ___ Wohnung.",
+    "a": "kleinen",
+    "o": [
+     "kleine",
+     "kleinen",
+     "kleiner"
+    ],
+    "en": "I live in a small flat."
+   },
+   {
+    "s": "Er fährt mit dem ___ Auto zur Arbeit.",
+    "a": "alten",
+    "o": [
+     "alte",
+     "altem",
+     "alten"
+    ],
+    "en": "He drives to work in the old car."
+   },
+   {
+    "s": "Wir sprechen mit den ___ Nachbarn.",
+    "a": "netten",
+    "o": [
+     "nette",
+     "netter",
+     "netten"
+    ],
+    "en": "We are talking to the nice neighbours."
+   }
+  ],
+  "future-werden": [
+   {
+    "s": "Nächste Woche ___ ich nach Köln fahren.",
+    "a": "werde",
+    "o": [
+     "wurde",
+     "wirst",
+     "werde"
+    ],
+    "en": "Next week I will go to Cologne."
+   },
+   {
+    "s": "Ihr ___ das bestimmt schaffen.",
+    "a": "werdet",
+    "o": [
+     "werdet",
+     "werden",
+     "wirst"
+    ],
+    "en": "You will certainly manage that."
+   },
+   {
+    "s": "Wir ___ im Sommer ein Haus kaufen.",
+    "a": "werden",
+    "o": [
+     "werden",
+     "werde",
+     "wird"
+    ],
+    "en": "We will buy a house in summer."
+   }
+  ],
+  "konjunktiv2-wuerde-wishes": [
+   {
+    "s": "Ich ___ gern einen Kaffee trinken.",
+    "a": "würde",
+    "o": [
+     "würdest",
+     "würde",
+     "würden"
+    ],
+    "en": "I would like to drink a coffee."
+   },
+   {
+    "s": "Wir ___ gern im Garten sitzen.",
+    "a": "würden",
+    "o": [
+     "würde",
+     "würdet",
+     "würden"
+    ],
+    "en": "We would like to sit in the garden."
+   },
+   {
+    "s": "Was ___ du an meiner Stelle tun?",
+    "a": "würdest",
+    "o": [
+     "würdest",
+     "würde",
+     "würden"
+    ],
+    "en": "What would you do in my place?"
+   }
+  ],
+  "konjunktiv2-haette-waere-koennte": [
+   {
+    "s": "Wenn ich mehr Zeit ___, würde ich reisen.",
+    "a": "hätte",
+    "o": [
+     "hätte",
+     "hättest",
+     "hätten"
+    ],
+    "en": "If I had more time, I would travel."
+   },
+   {
+    "s": "Ich ___ gern reich.",
+    "a": "wäre",
+    "o": [
+     "wäre",
+     "wärst",
+     "wären"
+    ],
+    "en": "I would like to be rich."
+   },
+   {
+    "s": "Entschuldigung, ___ Sie mir bitte helfen?",
+    "a": "könnten",
+    "o": [
+     "könntest",
+     "konnte",
+     "könnten"
+    ],
+    "en": "Excuse me, could you please help me?"
+   }
+  ],
+  "zu-infinitiv-basics": [
+   {
+    "s": "Ich habe keine Lust, heute ___.",
+    "a": "zu kochen",
+    "o": [
+     "kochen zu",
+     "kochen",
+     "zu kochen"
+    ],
+    "en": "I do not feel like cooking today."
+   },
+   {
+    "s": "Er versucht, früh ___.",
+    "a": "aufzustehen",
+    "o": [
+     "zu aufstehen",
+     "aufzustehen",
+     "aufstehen zu"
+    ],
+    "en": "He tries to get up early."
+   },
+   {
+    "s": "Es ist schön, dich ___.",
+    "a": "zu sehen",
+    "o": [
+     "zu sehen",
+     "sehen zu",
+     "sehen"
+    ],
+    "en": "It is nice to see you."
+   }
+  ],
+  "um-zu-purpose": [
+   {
+    "s": "Ich gehe zur Bank, ___ Geld abzuheben.",
+    "a": "um",
+    "o": [
+     "um",
+     "damit",
+     "dass"
+    ],
+    "en": "I am going to the bank to withdraw money."
+   },
+   {
+    "s": "Sie lernt Deutsch, um in Berlin ___.",
+    "a": "zu arbeiten",
+    "o": [
+     "zu arbeiten",
+     "arbeiten zu",
+     "arbeiten"
+    ],
+    "en": "She is learning German to work in Berlin."
+   },
+   {
+    "s": "Wir fahren nach Spanien, um uns zu ___.",
+    "a": "erholen",
+    "o": [
+     "zu erholen",
+     "erholen",
+     "erholt"
+    ],
+    "en": "We are going to Spain to relax."
+   }
+  ],
+  "trotzdem-concession": [
+   {
+    "s": "Es regnet, ___ gehen wir spazieren.",
+    "a": "trotzdem",
+    "o": [
+     "trotzdem",
+     "obwohl",
+     "weil"
+    ],
+    "en": "It is raining, but we are going for a walk anyway."
+   },
+   {
+    "s": "Er ist krank, trotzdem ___ zur Arbeit.",
+    "a": "geht er",
+    "o": [
+     "er geht",
+     "geht er",
+     "gehen"
+    ],
+    "en": "He is ill, but he goes to work anyway."
+   },
+   {
+    "s": "Wir haben wenig Geld, ___ machen wir eine Reise.",
+    "a": "trotzdem",
+    "o": [
+     "obwohl",
+     "trotzdem",
+     "weil"
+    ],
+    "en": "We have little money, yet we are going on a trip."
+   }
+  ],
+  "deshalb-consequence": [
+   {
+    "s": "Ich bin müde, ___ gehe ich früh ins Bett.",
+    "a": "deshalb",
+    "o": [
+     "weil",
+     "deshalb",
+     "obwohl"
+    ],
+    "en": "I am tired, that is why I go to bed early."
+   },
+   {
+    "s": "Es regnet stark, ___ bleiben wir zu Hause.",
+    "a": "deshalb",
+    "o": [
+     "weil",
+     "deshalb",
+     "obwohl"
+    ],
+    "en": "It is raining hard, so we are staying at home."
+   },
+   {
+    "s": "Sie hat Hunger, deshalb ___ ein Brot.",
+    "a": "kauft sie",
+    "o": [
+     "sie kauft",
+     "kaufen",
+     "kauft sie"
+    ],
+    "en": "She is hungry, so she buys a bread roll."
+   }
+  ],
+  "genitiv-basics-des-mannes": [
+   {
+    "s": "Das ist das Auto meines ___.",
+    "a": "Vaters",
+    "o": [
+     "Vater",
+     "Vatern",
+     "Vaters"
+    ],
+    "en": "That is my father's car."
+   },
+   {
+    "s": "Die Tasche ___ Frau liegt hier.",
+    "a": "der",
+    "o": [
+     "der",
+     "die",
+     "den"
+    ],
+    "en": "The woman's bag is lying here."
+   },
+   {
+    "s": "Das Ende ___ Films war traurig.",
+    "a": "des",
+    "o": [
+     "des",
+     "der",
+     "dem"
+    ],
+    "en": "The end of the film was sad."
+   }
+  ],
+  "indefinite-pronoun-man": [
+   {
+    "s": "Hier darf ___ nicht rauchen.",
+    "a": "man",
+    "o": [
+     "mann",
+     "wir",
+     "man"
+    ],
+    "en": "You are not allowed to smoke here."
+   },
+   {
+    "s": "In Deutschland ___ man oft mit Karte.",
+    "a": "zahlt",
+    "o": [
+     "zahlen",
+     "zahle",
+     "zahlt"
+    ],
+    "en": "In Germany people often pay by card."
+   },
+   {
+    "s": "Wie ___ man dieses Wort aus?",
+    "a": "spricht",
+    "o": [
+     "spricht",
+     "sprechen",
+     "sprichst"
+    ],
+    "en": "How do you pronounce this word?"
+   }
+  ],
+  "indefinite-jemand-niemand-etwas": [
+   {
+    "s": "Hat ___ meinen Schlüssel gesehen?",
+    "a": "jemand",
+    "o": [
+     "jemand",
+     "jemanden",
+     "jemandem"
+    ],
+    "en": "Has anyone seen my key?"
+   },
+   {
+    "s": "Ich habe im Garten ___ gesehen.",
+    "a": "niemanden",
+    "o": [
+     "niemanden",
+     "niemand",
+     "niemandem"
+    ],
+    "en": "I did not see anyone in the garden."
+   },
+   {
+    "s": "Er hat ___ gegessen, er hatte keinen Hunger.",
+    "a": "nichts",
+    "o": [
+     "niemand",
+     "jemand",
+     "nichts"
+    ],
+    "en": "He ate nothing, he was not hungry."
+   }
+  ],
+  "time-prepositions-seit-vor-in": [
+   {
+    "s": "Ich lerne ___ zwei Jahren Deutsch.",
+    "a": "seit",
+    "o": [
+     "seit",
+     "für",
+     "bei"
+    ],
+    "en": "I have been learning German for two years."
+   },
+   {
+    "s": "Sie ist ___ drei Tagen angekommen.",
+    "a": "vor",
+    "o": [
+     "vor",
+     "seit",
+     "für"
+    ],
+    "en": "She arrived three days ago."
+   },
+   {
+    "s": "Wir sehen uns ___ einer Woche wieder.",
+    "a": "in",
+    "o": [
+     "seit",
+     "in",
+     "vor"
+    ],
+    "en": "We will see each other again in a week."
+   }
+  ],
+  "time-prepositions-am-um-bis": [
+   {
+    "s": "Der Kurs beginnt ___ Montag um neun Uhr.",
+    "a": "am",
+    "o": [
+     "im",
+     "um",
+     "am"
+    ],
+    "en": "The course starts on Monday at nine o'clock."
+   },
+   {
+    "s": "Wir fahren ___ Sommer nach Spanien.",
+    "a": "im",
+    "o": [
+     "am",
+     "um",
+     "im"
+    ],
+    "en": "We are going to Spain in summer."
+   },
+   {
+    "s": "Ich arbeite heute ___ 17 Uhr.",
+    "a": "bis",
+    "o": [
+     "am",
+     "im",
+     "bis"
+    ],
+    "en": "I am working until five o'clock today."
+   }
+  ],
+  "ordinal-numbers-date": [
+   {
+    "s": "Ich habe am ___ Mai Geburtstag.",
+    "a": "fünften",
+    "o": [
+     "fünften",
+     "fünfte",
+     "fünf"
+    ],
+    "en": "My birthday is on the fifth of May."
+   },
+   {
+    "s": "Heute ist der ___ Oktober.",
+    "a": "dritte",
+    "o": [
+     "dritten",
+     "dritte",
+     "drei"
+    ],
+    "en": "Today is the third of October."
+   },
+   {
+    "s": "Das Konzert ist am ___ Juli.",
+    "a": "zwanzigsten",
+    "o": [
+     "zwanzigste",
+     "zwanzigten",
+     "zwanzigsten"
+    ],
+    "en": "The concert is on the twentieth of July."
+   }
+  ],
+  "relative-pronoun-intro": [
+   {
+    "s": "Das ist der Mann, ___ neben mir wohnt.",
+    "a": "der",
+    "o": [
+     "der",
+     "den",
+     "dem"
+    ],
+    "en": "That is the man who lives next to me."
+   },
+   {
+    "s": "Die Frau, ___ ich gestern getroffen habe, ist Ärztin.",
+    "a": "die",
+    "o": [
+     "der",
+     "die",
+     "das"
+    ],
+    "en": "The woman whom I met yesterday is a doctor."
+   },
+   {
+    "s": "Das Buch, ___ auf dem Tisch liegt, gehört mir.",
+    "a": "das",
+    "o": [
+     "dass",
+     "das",
+     "der"
+    ],
+    "en": "The book that is on the table belongs to me."
+   }
+  ],
+  "lassen-causative": [
+   {
+    "s": "Ich ___ mein Fahrrad reparieren.",
+    "a": "lasse",
+    "o": [
+     "lässt",
+     "lasse",
+     "lassen"
+    ],
+    "en": "I am having my bicycle repaired."
+   },
+   {
+    "s": "Sie lässt sich die Haare ___.",
+    "a": "schneiden",
+    "o": [
+     "geschnitten",
+     "zu schneiden",
+     "schneiden"
+    ],
+    "en": "She is having her hair cut."
+   },
+   {
+    "s": "Wir ___ das Essen liefern.",
+    "a": "lassen",
+    "o": [
+     "lässt",
+     "lasse",
+     "lassen"
+    ],
+    "en": "We are having the food delivered."
+   }
+  ],
+  "adjectives-as-nouns": [
+   {
+    "s": "Ich kenne einen ___ aus Hamburg.",
+    "a": "Deutschen",
+    "o": [
+     "Deutschen",
+     "Deutscher",
+     "Deutsche"
+    ],
+    "en": "I know a German man from Hamburg."
+   },
+   {
+    "s": "Die ___ liegt im Krankenhaus.",
+    "a": "Kranke",
+    "o": [
+     "Kranke",
+     "Krankes",
+     "Kranker"
+    ],
+    "en": "The sick woman is in hospital."
+   },
+   {
+    "s": "Hast du etwas ___ gehört?",
+    "a": "Neues",
+    "o": [
+     "Neues",
+     "Neue",
+     "Neuen"
+    ],
+    "en": "Have you heard anything new?"
+   }
+  ],
+  "imperativ-separable-verbs": [
+   {
+    "s": "Steh bitte früher ___!",
+    "a": "auf",
+    "o": [
+     "aufstehen",
+     "auf",
+     "zu"
+    ],
+    "en": "Please get up earlier!"
+   },
+   {
+    "s": "Ruf mich bitte morgen ___!",
+    "a": "an",
+    "o": [
+     "anrufen",
+     "an",
+     "ab"
+    ],
+    "en": "Please call me tomorrow!"
+   },
+   {
+    "s": "___ bitte die Tür zu!",
+    "a": "Mach",
+    "o": [
+     "Machst",
+     "Machen",
+     "Mach"
+    ],
+    "en": "Please close the door!"
+   }
+  ],
+  "wo-wohin-woher": [
+   {
+    "s": "___ gehst du heute Abend?",
+    "a": "Wohin",
+    "o": [
+     "Wo",
+     "Woher",
+     "Wohin"
+    ],
+    "en": "Where are you going tonight?"
+   },
+   {
+    "s": "___ kommst du? Aus Spanien.",
+    "a": "Woher",
+    "o": [
+     "Woher",
+     "Wohin",
+     "Wo"
+    ],
+    "en": "Where do you come from? From Spain."
+   },
+   {
+    "s": "___ wohnt deine Oma? In Hamburg.",
+    "a": "Wo",
+    "o": [
+     "Wo",
+     "Wohin",
+     "Woher"
+    ],
+    "en": "Where does your grandma live? In Hamburg."
+   }
+  ],
+  "wissen-vs-kennen": [
+   {
+    "s": "Ich ___ nicht, wo sie wohnt.",
+    "a": "weiß",
+    "o": [
+     "kenne",
+     "kann",
+     "weiß"
+    ],
+    "en": "I do not know where she lives."
+   },
+   {
+    "s": "___ du Herrn Weber?",
+    "a": "Kennst",
+    "o": [
+     "Weißt",
+     "Kannst",
+     "Kennst"
+    ],
+    "en": "Do you know Mr Weber?"
+   },
+   {
+    "s": "Sie ___ diese Stadt sehr gut.",
+    "a": "kennt",
+    "o": [
+     "weiß",
+     "kann",
+     "kennt"
+    ],
+    "en": "She knows this city very well."
+   }
+  ],
+  "brauchen-nicht-zu": [
+   {
+    "s": "Du brauchst heute nicht ___ kommen.",
+    "a": "zu",
+    "o": [
+     "zu",
+     "um",
+     "zum"
+    ],
+    "en": "You do not need to come today."
+   },
+   {
+    "s": "Wir brauchen nicht lange ___ warten.",
+    "a": "zu",
+    "o": [
+     "dass",
+     "um",
+     "zu"
+    ],
+    "en": "We do not need to wait long."
+   },
+   {
+    "s": "Du brauchst keine Angst ___ haben.",
+    "a": "zu",
+    "o": [
+     "dass",
+     "zu",
+     "um"
+    ],
+    "en": "You do not need to be afraid."
+   }
+  ],
+  "de-b1-praeteritum-regular-narration": [
+   {
+    "s": "Gestern ___ wir den ganzen Abend im Garten.",
+    "a": "spielten",
+    "o": [
+     "spielten",
+     "spielen",
+     "gespielt"
+    ],
+    "en": "Yesterday we played in the garden all evening."
+   },
+   {
+    "s": "Er ___ den ganzen Nachmittag im Garten, bis es dunkel wurde.",
+    "a": "arbeitete",
+    "o": [
+     "arbeitte",
+     "arbeitete",
+     "gearbeitet"
+    ],
+    "en": "He worked in the garden all afternoon until it got dark."
+   },
+   {
+    "s": "Als Kind ___ ich jeden Sommer am See.",
+    "a": "angelte",
+    "o": [
+     "angelten",
+     "angelte",
+     "geangelt"
+    ],
+    "en": "As a child I went fishing at the lake every summer."
+   }
+  ],
+  "de-b1-praeteritum-strong-verbs": [
+   {
+    "s": "Gestern ___ mein Bruder sehr spät nach Hause.",
+    "a": "kam",
+    "o": [
+     "kam",
+     "kommte",
+     "gekommen"
+    ],
+    "en": "Yesterday my brother came home very late."
+   },
+   {
+    "s": "Als es regnete, ___ wir einfach ins Kino.",
+    "a": "gingen",
+    "o": [
+     "ging",
+     "gingen",
+     "gehten"
+    ],
+    "en": "When it rained, we simply went to the cinema."
+   },
+   {
+    "s": "Am Montag ___ ich einen alten Freund in der Stadt.",
+    "a": "sah",
+    "o": [
+     "sah",
+     "sehte",
+     "gesehen"
+    ],
+    "en": "On Monday I saw an old friend in town."
+   }
+  ],
+  "de-b1-praeteritum-sein-haben-modals": [
+   {
+    "s": "Gestern ___ ich leider sehr müde.",
+    "a": "war",
+    "o": [
+     "war",
+     "waren",
+     "wart"
+    ],
+    "en": "Unfortunately I was very tired yesterday."
+   },
+   {
+    "s": "Letzte Woche ___ wir keine Zeit für einen Ausflug.",
+    "a": "hatten",
+    "o": [
+     "hatte",
+     "hattet",
+     "hatten",
+     "gehabt"
+    ],
+    "en": "Last week we had no time for a trip."
+   },
+   {
+    "s": "Als Kind ___ ich nicht schwimmen.",
+    "a": "konnte",
+    "o": [
+     "konnten",
+     "kannte",
+     "gekonnt",
+     "konnte"
+    ],
+    "en": "As a child I could not swim."
+   }
+  ],
+  "de-b1-plusquamperfekt": [
+   {
+    "s": "Nachdem er das Buch ___, ging er schlafen.",
+    "a": "gelesen hatte",
+    "o": [
+     "gelesen hatte",
+     "gelesen war",
+     "hatte gelesen",
+     "gelesen werde"
+    ],
+    "en": "After he had read the book, he went to sleep."
+   },
+   {
+    "s": "Als wir am Bahnhof ankamen, ___ der Zug schon abgefahren.",
+    "a": "war",
+    "o": [
+     "hatte",
+     "war",
+     "wurde",
+     "wird"
+    ],
+    "en": "When we arrived at the station, the train had already left."
+   },
+   {
+    "s": "Ich ___ das Passwort vergessen, deshalb konnte ich mich nicht anmelden.",
+    "a": "hatte",
+    "o": [
+     "war",
+     "wurde",
+     "wollte",
+     "hatte"
+    ],
+    "en": "I had forgotten the password, so I could not log in."
+   }
+  ],
+  "de-b1-relative-clauses-nominative": [
+   {
+    "s": "Das ist der Mann, ___ neben uns wohnt.",
+    "a": "der",
+    "o": [
+     "den",
+     "dem",
+     "die",
+     "der"
+    ],
+    "en": "That is the man who lives next to us."
+   },
+   {
+    "s": "Die Frau, ___ dort arbeitet, ist meine Tante.",
+    "a": "die",
+    "o": [
+     "der",
+     "die",
+     "das",
+     "den"
+    ],
+    "en": "The woman who works there is my aunt."
+   },
+   {
+    "s": "Ich suche ein Buch, ___ spannend ist.",
+    "a": "das",
+    "o": [
+     "dass",
+     "das",
+     "was",
+     "der"
+    ],
+    "en": "I am looking for a book that is exciting."
+   }
+  ],
+  "de-b1-relative-clauses-accusative": [
+   {
+    "s": "Der Film, ___ wir gestern gesehen haben, war lang.",
+    "a": "den",
+    "o": [
+     "der",
+     "dem",
+     "den",
+     "das"
+    ],
+    "en": "The film that we saw yesterday was long."
+   },
+   {
+    "s": "Das ist die Jacke, ___ ich im Sale gekauft habe.",
+    "a": "die",
+    "o": [
+     "der",
+     "den",
+     "die",
+     "das"
+    ],
+    "en": "This is the jacket that I bought in the sale."
+   },
+   {
+    "s": "Wo sind die Schlüssel, ___ ich vorhin auf den Tisch gelegt habe?",
+    "a": "die",
+    "o": [
+     "denen",
+     "der",
+     "die",
+     "den"
+    ],
+    "en": "Where are the keys that I put on the table earlier?"
+   }
+  ],
+  "de-b1-relative-clauses-dative": [
+   {
+    "s": "Der Nachbar, ___ ich oft helfe, ist sehr nett.",
+    "a": "dem",
+    "o": [
+     "den",
+     "der",
+     "denen",
+     "dem"
+    ],
+    "en": "The neighbour whom I often help is very nice."
+   },
+   {
+    "s": "Die Kinder, ___ das Spielzeug gehört, sind noch klein.",
+    "a": "denen",
+    "o": [
+     "den",
+     "die",
+     "dem",
+     "denen"
+    ],
+    "en": "The children to whom the toy belongs are still small."
+   },
+   {
+    "s": "Das ist die Lehrerin, ___ wir alle danken wollen.",
+    "a": "der",
+    "o": [
+     "der",
+     "die",
+     "den",
+     "dem"
+    ],
+    "en": "This is the teacher whom we all want to thank."
+   }
+  ],
+  "de-b1-relative-clauses-genitive": [
+   {
+    "s": "Das ist der Mann, ___ Auto gestohlen wurde.",
+    "a": "dessen",
+    "o": [
+     "deren",
+     "dem",
+     "des",
+     "dessen"
+    ],
+    "en": "That is the man whose car was stolen."
+   },
+   {
+    "s": "Die Frau, ___ Tochter ich kenne, wohnt hier nebenan.",
+    "a": "deren",
+    "o": [
+     "dessen",
+     "der",
+     "deren",
+     "die"
+    ],
+    "en": "The woman whose daughter I know lives right next door."
+   },
+   {
+    "s": "Wir besuchen die Kinder, ___ Eltern im Ausland arbeiten.",
+    "a": "deren",
+    "o": [
+     "dessen",
+     "denen",
+     "die",
+     "deren"
+    ],
+    "en": "We are visiting the children whose parents work abroad."
+   }
+  ],
+  "de-b1-relative-clauses-with-prepositions": [
+   {
+    "s": "Das ist das Café, in ___ wir uns kennengelernt haben.",
+    "a": "dem",
+    "o": [
+     "dem",
+     "das",
+     "den",
+     "der"
+    ],
+    "en": "This is the cafe where we met."
+   },
+   {
+    "s": "Der Freund, mit ___ ich reise, kommt aus Spanien.",
+    "a": "dem",
+    "o": [
+     "den",
+     "der",
+     "dem",
+     "dessen"
+    ],
+    "en": "The friend I am travelling with comes from Spain."
+   },
+   {
+    "s": "Die Stadt, durch ___ der Fluss fließt, ist sehr alt.",
+    "a": "die",
+    "o": [
+     "der",
+     "dem",
+     "die",
+     "das"
+    ],
+    "en": "The town through which the river flows is very old."
+   }
+  ],
+  "de-b1-passive-present": [
+   {
+    "s": "In dieser Werkstatt ___ Fahrräder repariert.",
+    "a": "werden",
+    "o": [
+     "wird",
+     "werden",
+     "worden",
+     "haben"
+    ],
+    "en": "Bicycles are repaired in this workshop."
+   },
+   {
+    "s": "Das Essen ___ jeden Tag frisch gekocht.",
+    "a": "wird",
+    "o": [
+     "werden",
+     "wird",
+     "worden",
+     "geworden"
+    ],
+    "en": "The food is cooked fresh every day."
+   },
+   {
+    "s": "Die Kinder ___ von der Lehrerin begrüßt.",
+    "a": "werden",
+    "o": [
+     "werden",
+     "wird",
+     "worden",
+     "wurde"
+    ],
+    "en": "The children are greeted by the teacher."
+   }
+  ],
+  "de-b1-passive-praeteritum": [
+   {
+    "s": "Das Museum ___ im Jahr 1920 eröffnet.",
+    "a": "wurde",
+    "o": [
+     "wurden",
+     "wurde",
+     "worden",
+     "geworden"
+    ],
+    "en": "The museum was opened in 1920."
+   },
+   {
+    "s": "Die Fenster ___ gestern von Handwerkern repariert.",
+    "a": "wurden",
+    "o": [
+     "wurde",
+     "worden",
+     "geworden",
+     "wurden"
+    ],
+    "en": "The windows were repaired by craftsmen yesterday."
+   },
+   {
+    "s": "Der Dieb ___ von der Polizei schnell gefasst.",
+    "a": "wurde",
+    "o": [
+     "wurden",
+     "wurde",
+     "worden",
+     "geworden"
+    ],
+    "en": "The thief was quickly caught by the police."
+   }
+  ],
+  "de-b1-passive-perfect": [
+   {
+    "s": "Die Rechnung ist gestern schon bezahlt ___.",
+    "a": "worden",
+    "o": [
+     "worden",
+     "geworden",
+     "wurde",
+     "werden"
+    ],
+    "en": "The bill was already paid yesterday."
+   },
+   {
+    "s": "Das Paket ___ heute Morgen geliefert worden.",
+    "a": "ist",
+    "o": [
+     "wird",
+     "ist",
+     "hat",
+     "wurde"
+    ],
+    "en": "The parcel was delivered this morning."
+   },
+   {
+    "s": "Die Fenster sind im Frühling neu ___ worden.",
+    "a": "gestrichen",
+    "o": [
+     "streichen",
+     "gestreicht",
+     "strich",
+     "gestrichen"
+    ],
+    "en": "The windows were repainted in spring."
+   }
+  ],
+  "de-b1-passive-with-modal-verbs": [
+   {
+    "s": "Die Hausaufgaben müssen bis morgen gemacht ___.",
+    "a": "werden",
+    "o": [
+     "werden",
+     "wird",
+     "worden",
+     "geworden"
+    ],
+    "en": "The homework has to be done by tomorrow."
+   },
+   {
+    "s": "Das Fenster ___ unbedingt repariert werden.",
+    "a": "muss",
+    "o": [
+     "musst",
+     "muss",
+     "müssen",
+     "mussten"
+    ],
+    "en": "The window absolutely has to be repaired."
+   },
+   {
+    "s": "Der Fehler konnte leider nicht mehr korrigiert ___.",
+    "a": "werden",
+    "o": [
+     "worden",
+     "geworden",
+     "werden",
+     "wird"
+    ],
+    "en": "Unfortunately the mistake could no longer be corrected."
+   }
+  ],
+  "de-b1-vorgangspassiv-vs-zustandspassiv": [
+   {
+    "s": "Die Bank ___ seit zwei Uhr geschlossen.",
+    "a": "ist",
+    "o": [
+     "wird",
+     "hat",
+     "wurden",
+     "ist"
+    ],
+    "en": "The bank has been closed since two o'clock."
+   },
+   {
+    "s": "Das Zimmer ___ im Moment noch gereinigt, bitte warten Sie.",
+    "a": "wird",
+    "o": [
+     "ist",
+     "hat",
+     "wird",
+     "sind"
+    ],
+    "en": "The room is still being cleaned at the moment, please wait."
+   },
+   {
+    "s": "Keine Sorge, die Tür ___ noch nicht abgeschlossen.",
+    "a": "ist",
+    "o": [
+     "hat",
+     "ist",
+     "sind",
+     "wurden"
+    ],
+    "en": "Don't worry, the door is not locked yet."
+   }
+  ],
+  "de-b1-konjunktiv2-unreal-conditions": [
+   {
+    "s": "Wenn ich mehr Geld ___, würde ich um die Welt reisen.",
+    "a": "hätte",
+    "o": [
+     "hätte",
+     "habe",
+     "hatte",
+     "würde haben"
+    ],
+    "en": "If I had more money, I would travel around the world."
+   },
+   {
+    "s": "Wenn er nicht so müde ___, würde er mit uns kommen.",
+    "a": "wäre",
+    "o": [
+     "ist",
+     "wäre",
+     "war",
+     "würde sein"
+    ],
+    "en": "If he were not so tired, he would come with us."
+   },
+   {
+    "s": "Ich ___ einen Hund kaufen, wenn ich einen Garten hätte.",
+    "a": "würde",
+    "o": [
+     "wurde",
+     "würde",
+     "wäre",
+     "hätte"
+    ],
+    "en": "I would buy a dog if I had a garden."
+   }
+  ],
+  "de-b1-konjunktiv2-wishes": [
+   {
+    "s": "Ich wünschte, ich ___ mehr Zeit für meine Familie.",
+    "a": "hätte",
+    "o": [
+     "habe",
+     "hatte",
+     "hätte",
+     "hat"
+    ],
+    "en": "I wish I had more time for my family."
+   },
+   {
+    "s": "Wenn es doch nur nicht so kalt ___!",
+    "a": "wäre",
+    "o": [
+     "ist",
+     "wäre",
+     "war",
+     "sei"
+    ],
+    "en": "If only it were not so cold!"
+   },
+   {
+    "s": "Ich wünschte, du ___ mir öfter schreiben.",
+    "a": "würdest",
+    "o": [
+     "würdest",
+     "wirst",
+     "wurdest",
+     "willst"
+    ],
+    "en": "I wish you would write to me more often."
+   }
+  ],
+  "de-b1-konjunktiv2-advice-polite": [
+   {
+    "s": "Du ___ wirklich mehr Wasser trinken, das ist gesünder.",
+    "a": "solltest",
+    "o": [
+     "solltest",
+     "sollen",
+     "sollt",
+     "solltet"
+    ],
+    "en": "You should really drink more water, it is healthier."
+   },
+   {
+    "s": "___ du mir bitte kurz mit dem Koffer helfen?",
+    "a": "Könntest",
+    "o": [
+     "Könnten",
+     "Könnte",
+     "Könnt",
+     "Könntest"
+    ],
+    "en": "Could you please help me with the suitcase for a moment?"
+   },
+   {
+    "s": "An deiner Stelle ___ ich früher nach Hause gehen.",
+    "a": "würde",
+    "o": [
+     "wurde",
+     "würden",
+     "würdest",
+     "würde"
+    ],
+    "en": "In your place I would go home earlier."
+   }
+  ],
+  "de-b1-konjunktiv2-past": [
+   {
+    "s": "Wenn ich besser gelernt ___, hätte ich die Prüfung bestanden.",
+    "a": "hätte",
+    "o": [
+     "hätte",
+     "wäre",
+     "hatte",
+     "würde"
+    ],
+    "en": "If I had studied better, I would have passed the exam."
+   },
+   {
+    "s": "Wenn wir früher losgefahren ___, wären wir nicht in den Stau geraten.",
+    "a": "wären",
+    "o": [
+     "hätten",
+     "waren",
+     "wären",
+     "würden"
+    ],
+    "en": "If we had set off earlier, we would not have got into the traffic jam."
+   },
+   {
+    "s": "Ich ___ gern länger geblieben, aber ich musste gehen.",
+    "a": "wäre",
+    "o": [
+     "hätte",
+     "wäre",
+     "würde",
+     "war"
+    ],
+    "en": "I would have liked to stay longer, but I had to go."
+   }
+  ],
+  "de-b1-wenn-falls-conditions": [
+   {
+    "s": "___ du Hunger hast, kannst du dir ein Brot machen.",
+    "a": "Wenn",
+    "o": [
+     "Wenn",
+     "Damit",
+     "Sondern",
+     "Dass"
+    ],
+    "en": "If you are hungry, you can make yourself a sandwich."
+   },
+   {
+    "s": "Falls du den Schlüssel ___, ruf mich bitte sofort an.",
+    "a": "findest",
+    "o": [
+     "finden",
+     "findest",
+     "du findest",
+     "gefunden"
+    ],
+    "en": "If you find the key, please call me right away."
+   },
+   {
+    "s": "Wenn es morgen regnet, ___ wir im Museum.",
+    "a": "bleiben",
+    "o": [
+     "wir bleiben",
+     "bleibe",
+     "blieben",
+     "bleiben"
+    ],
+    "en": "If it rains tomorrow, we will stay in the museum."
+   }
+  ],
+  "de-b1-als-vs-wenn": [
+   {
+    "s": "___ ich zehn Jahre alt war, zogen wir nach Hamburg.",
+    "a": "Als",
+    "o": [
+     "Als",
+     "Wenn",
+     "Wann",
+     "Dass"
+    ],
+    "en": "When I was ten years old, we moved to Hamburg."
+   },
+   {
+    "s": "Immer ___ es schneit, fahren wir in die Berge.",
+    "a": "wenn",
+    "o": [
+     "als",
+     "wenn",
+     "wann",
+     "wie"
+    ],
+    "en": "Whenever it snows, we go to the mountains."
+   },
+   {
+    "s": "___ ich morgen in Berlin ankomme, rufe ich dich an.",
+    "a": "Wenn",
+    "o": [
+     "Als",
+     "Wann",
+     "Wie",
+     "Wenn"
+    ],
+    "en": "When I arrive in Berlin tomorrow, I will call you."
+   }
+  ],
+  "de-b1-waehrend-bevor-nachdem": [
+   {
+    "s": "___ ich koche, hört mein Bruder Musik.",
+    "a": "Während",
+    "o": [
+     "Während",
+     "Damit",
+     "Sondern",
+     "Dass"
+    ],
+    "en": "While I cook, my brother listens to music."
+   },
+   {
+    "s": "Ich putze mir die Zähne, ___ ich ins Bett gehe.",
+    "a": "bevor",
+    "o": [
+     "nachdem",
+     "sondern",
+     "dass",
+     "bevor"
+    ],
+    "en": "I brush my teeth before I go to bed."
+   },
+   {
+    "s": "Nachdem wir gegessen ___, gingen wir spazieren.",
+    "a": "hatten",
+    "o": [
+     "waren",
+     "hätten",
+     "hatten",
+     "wurden"
+    ],
+    "en": "After we had eaten, we went for a walk."
+   }
+  ],
+  "de-b1-obwohl-concessive": [
+   {
+    "s": "___ er sehr müde war, arbeitete er weiter.",
+    "a": "Obwohl",
+    "o": [
+     "Damit",
+     "Obwohl",
+     "Sondern",
+     "Dass"
+    ],
+    "en": "Although he was very tired, he kept on working."
+   },
+   {
+    "s": "Sie geht zur Arbeit, ___ sie Fieber hat.",
+    "a": "obwohl",
+    "o": [
+     "obwohl",
+     "damit",
+     "sondern",
+     "dass"
+    ],
+    "en": "She goes to work although she has a fever."
+   },
+   {
+    "s": "Obwohl das Wetter schlecht ___, machten wir einen Ausflug.",
+    "a": "war",
+    "o": [
+     "war",
+     "gewesen",
+     "waren",
+     "sein"
+    ],
+    "en": "Although the weather was bad, we went on a trip."
+   }
+  ],
+  "de-b1-damit-sodass": [
+   {
+    "s": "Ich schreibe alles auf, ___ du nichts vergisst.",
+    "a": "damit",
+    "o": [
+     "damit",
+     "sondern",
+     "obwohl",
+     "dass"
+    ],
+    "en": "I write everything down so that you forget nothing."
+   },
+   {
+    "s": "Es regnete stark, ___ wir zu Hause bleiben mussten.",
+    "a": "sodass",
+    "o": [
+     "damit",
+     "obwohl",
+     "sondern",
+     "sodass"
+    ],
+    "en": "It rained heavily, so that we had to stay at home."
+   },
+   {
+    "s": "Ich rufe dich an, ___ wir den Termin besprechen können.",
+    "a": "damit",
+    "o": [
+     "sondern",
+     "als",
+     "zwar",
+     "damit"
+    ],
+    "en": "I will call you so that we can discuss the appointment."
+   }
+  ],
+  "de-b1-indirect-questions": [
+   {
+    "s": "Können Sie mir sagen, wo der Bahnhof ___?",
+    "a": "ist",
+    "o": [
+     "sind",
+     "bin",
+     "seid",
+     "ist"
+    ],
+    "en": "Can you tell me where the station is?"
+   },
+   {
+    "s": "Ich möchte wissen, ___ du morgen Zeit hast.",
+    "a": "ob",
+    "o": [
+     "wenn",
+     "was",
+     "als",
+     "ob"
+    ],
+    "en": "I would like to know whether you have time tomorrow."
+   },
+   {
+    "s": "Weißt du, wann der Film ___?",
+    "a": "anfängt",
+    "o": [
+     "fängt an",
+     "anfangen",
+     "angefangen",
+     "anfängt"
+    ],
+    "en": "Do you know when the film starts?"
+   }
+  ],
+  "de-b1-infinitive-um-ohne-statt-zu": [
+   {
+    "s": "Ich fahre nach Wien, ___ meine Tante zu besuchen.",
+    "a": "um",
+    "o": [
+     "damit",
+     "um",
+     "für",
+     "zu"
+    ],
+    "en": "I am going to Vienna to visit my aunt."
+   },
+   {
+    "s": "Sie verließ das Haus, ohne die Tür ___ schließen.",
+    "a": "zu",
+    "o": [
+     "zu",
+     "um",
+     "zum",
+     "dass"
+    ],
+    "en": "She left the house without closing the door."
+   },
+   {
+    "s": "___ den ganzen Tag fernzusehen, solltest du lieber Sport machen.",
+    "a": "Statt",
+    "o": [
+     "Damit",
+     "Weil",
+     "Dass",
+     "Statt"
+    ],
+    "en": "Instead of watching TV all day, you should do some sport."
+   }
+  ],
+  "de-b1-adjective-endings-after-definite-article": [
+   {
+    "s": "Wir besuchen den ___ Mann im Nachbarhaus.",
+    "a": "alten",
+    "o": [
+     "alte",
+     "alten",
+     "alter",
+     "altem"
+    ],
+    "en": "We are visiting the old man in the house next door."
+   },
+   {
+    "s": "Die ___ Katze schläft auf dem Sofa.",
+    "a": "kleine",
+    "o": [
+     "kleinen",
+     "kleiner",
+     "kleines",
+     "kleine"
+    ],
+    "en": "The little cat is sleeping on the sofa."
+   },
+   {
+    "s": "Er wohnt in dem ___ Haus am Fluss.",
+    "a": "kleinen",
+    "o": [
+     "kleine",
+     "kleinen",
+     "kleiner",
+     "kleines"
+    ],
+    "en": "He lives in the small house by the river."
+   }
+  ],
+  "de-b1-adjective-endings-after-indefinite-article": [
+   {
+    "s": "Das ist ein ___ Computer, er war sehr teuer.",
+    "a": "neuer",
+    "o": [
+     "neue",
+     "neuer",
+     "neuen",
+     "neues"
+    ],
+    "en": "This is a new computer, it was very expensive."
+   },
+   {
+    "s": "Sie hat ein ___ Auto gekauft.",
+    "a": "neues",
+    "o": [
+     "neue",
+     "neuer",
+     "neues",
+     "neuen"
+    ],
+    "en": "She has bought a new car."
+   },
+   {
+    "s": "Wir wohnen in einer ___ Wohnung im Zentrum.",
+    "a": "kleinen",
+    "o": [
+     "kleinen",
+     "kleine",
+     "kleiner",
+     "kleines"
+    ],
+    "en": "We live in a small flat in the centre."
+   }
+  ],
+  "de-b1-adjective-endings-without-article": [
+   {
+    "s": "Zum Frühstück trinke ich ___ Kaffee.",
+    "a": "starken",
+    "o": [
+     "starken",
+     "starker",
+     "starke",
+     "starkes"
+    ],
+    "en": "For breakfast I drink strong coffee."
+   },
+   {
+    "s": "Zum Nachtisch esse ich gern ___ Schokolade.",
+    "a": "dunkle",
+    "o": [
+     "dunkler",
+     "dunklen",
+     "dunkle",
+     "dunkles"
+    ],
+    "en": "For dessert I like eating dark chocolate."
+   },
+   {
+    "s": "Mit ___ Brot schmeckt die Suppe viel besser.",
+    "a": "frischem",
+    "o": [
+     "frischen",
+     "frischer",
+     "frischem",
+     "frisches"
+    ],
+    "en": "The soup tastes much better with fresh bread."
+   }
+  ],
+  "de-b1-genitive-case-nouns": [
+   {
+    "s": "Das ist das Auto meines ___.",
+    "a": "Vaters",
+    "o": [
+     "Vaters",
+     "Vater",
+     "Vätern",
+     "Väter"
+    ],
+    "en": "This is my father's car."
+   },
+   {
+    "s": "Die Wohnung ___ Lehrerin liegt im Stadtzentrum.",
+    "a": "der",
+    "o": [
+     "des",
+     "dem",
+     "die",
+     "der"
+    ],
+    "en": "The teacher's flat is in the city centre."
+   },
+   {
+    "s": "Der Preis des ___ ist sehr hoch.",
+    "a": "Hauses",
+    "o": [
+     "Hauses",
+     "Haus",
+     "Häuser",
+     "Häusern"
+    ],
+    "en": "The price of the house is very high."
+   }
+  ],
+  "de-b1-genitive-prepositions": [
+   {
+    "s": "Wegen des ___ blieben wir zu Hause.",
+    "a": "Schneefalls",
+    "o": [
+     "Schneefall",
+     "Schneefälle",
+     "Schneefällen",
+     "Schneefalls"
+    ],
+    "en": "Because of the snowfall we stayed at home."
+   },
+   {
+    "s": "Trotz ___ Kälte gingen sie ohne Jacke hinaus.",
+    "a": "der",
+    "o": [
+     "des",
+     "dem",
+     "die",
+     "der"
+    ],
+    "en": "Despite the cold they went outside without a jacket."
+   },
+   {
+    "s": "___ des Konzerts durfte man nicht fotografieren.",
+    "a": "Während",
+    "o": [
+     "Während",
+     "Weil",
+     "Obwohl",
+     "Damit"
+    ],
+    "en": "During the concert, taking photos was not allowed."
+   }
+  ],
+  "de-b1-verbs-with-fixed-prepositions": [
+   {
+    "s": "Ich warte schon eine Stunde ___ den Bus.",
+    "a": "auf",
+    "o": [
+     "für",
+     "auf",
+     "an",
+     "über"
+    ],
+    "en": "I have been waiting for the bus for an hour."
+   },
+   {
+    "s": "Ich denke oft ___ meine Großeltern.",
+    "a": "an",
+    "o": [
+     "auf",
+     "für",
+     "mit",
+     "an"
+    ],
+    "en": "I often think of my grandparents."
+   },
+   {
+    "s": "Er interessiert sich sehr ___ Geschichte.",
+    "a": "für",
+    "o": [
+     "an",
+     "auf",
+     "für",
+     "über"
+    ],
+    "en": "He is very interested in history."
+   }
+  ],
+  "de-b1-pronominal-adverbs": [
+   {
+    "s": "Der Bus hat Verspätung, aber ich warte geduldig ___.",
+    "a": "darauf",
+    "o": [
+     "auf ihn",
+     "darauf",
+     "davon",
+     "worauf"
+    ],
+    "en": "The bus is late, but I am waiting patiently for it."
+   },
+   {
+    "s": "___ denkst du gerade? An deinen Urlaub?",
+    "a": "Woran",
+    "o": [
+     "Woran",
+     "Worauf",
+     "Wovon",
+     "Wem"
+    ],
+    "en": "What are you thinking about right now? Your holiday?"
+   },
+   {
+    "s": "Er ärgert sich ___, dass wir zu spät sind.",
+    "a": "darüber",
+    "o": [
+     "darauf",
+     "daran",
+     "darüber",
+     "dafür"
+    ],
+    "en": "He is annoyed that we are late."
+   }
+  ],
+  "de-b1-noun-verb-combinations": [
+   {
+    "s": "Wir müssen heute noch eine Entscheidung ___.",
+    "a": "treffen",
+    "o": [
+     "machen",
+     "tun",
+     "treffen",
+     "nehmen"
+    ],
+    "en": "We still have to make a decision today."
+   },
+   {
+    "s": "Darf ich Ihnen eine Frage ___?",
+    "a": "stellen",
+    "o": [
+     "machen",
+     "stellen",
+     "geben",
+     "setzen"
+    ],
+    "en": "May I ask you a question?"
+   },
+   {
+    "s": "Er ___ uns einen guten Rat.",
+    "a": "gab",
+    "o": [
+     "machte",
+     "gab",
+     "stellte",
+     "sagte"
+    ],
+    "en": "He gave us good advice."
+   }
+  ],
+  "de-b1-reflexive-verbs-dative": [
+   {
+    "s": "Ich putze ___ jeden Morgen die Zähne.",
+    "a": "mir",
+    "o": [
+     "mich",
+     "mein",
+     "mir",
+     "ich"
+    ],
+    "en": "I brush my teeth every morning."
+   },
+   {
+    "s": "Er hat ___ beim Fußball das Bein gebrochen.",
+    "a": "sich",
+    "o": [
+     "sich",
+     "ihn",
+     "er",
+     "sein"
+    ],
+    "en": "He broke his leg playing football."
+   },
+   {
+    "s": "Du solltest ___ vor dem Essen die Hände waschen.",
+    "a": "dir",
+    "o": [
+     "dich",
+     "dir",
+     "du",
+     "dein"
+    ],
+    "en": "You should wash your hands before eating."
+   }
+  ],
+  "de-b1-lassen-uses": [
+   {
+    "s": "Ich ___ morgen mein Fahrrad reparieren.",
+    "a": "lasse",
+    "o": [
+     "lässt",
+     "lasse",
+     "lassen",
+     "lasst"
+    ],
+    "en": "Tomorrow I am having my bicycle repaired."
+   },
+   {
+    "s": "Sie hat sich die Haare schneiden ___.",
+    "a": "lassen",
+    "o": [
+     "gelassen",
+     "zu lassen",
+     "lassen",
+     "lässt"
+    ],
+    "en": "She had her hair cut."
+   },
+   {
+    "s": "Bitte ___ Sie mich kurz ausreden!",
+    "a": "lassen",
+    "o": [
+     "lasst",
+     "lassen",
+     "lässt",
+     "ließen"
+    ],
+    "en": "Please let me finish speaking for a moment!"
+   }
+  ],
+  "de-b1-werden-future-assumption": [
+   {
+    "s": "Morgen ___ es wahrscheinlich viel regnen.",
+    "a": "wird",
+    "o": [
+     "wurde",
+     "wirst",
+     "wird",
+     "werden"
+    ],
+    "en": "It will probably rain a lot tomorrow."
+   },
+   {
+    "s": "Er ___ wohl noch im Büro sein.",
+    "a": "wird",
+    "o": [
+     "wirst",
+     "werde",
+     "wird",
+     "wurde"
+    ],
+    "en": "He is probably still at the office."
+   },
+   {
+    "s": "Wir ___ dir nächste Woche alles erklären.",
+    "a": "werden",
+    "o": [
+     "wurden",
+     "worden",
+     "wird",
+     "werden"
+    ],
+    "en": "We will explain everything to you next week."
+   }
+  ],
+  "de-b1-word-order-tekamolo": [
+   {
+    "s": "Ich fahre ___.",
+    "a": "morgen mit dem Zug nach Berlin",
+    "o": [
+     "nach Berlin mit dem Zug morgen",
+     "mit dem Zug nach Berlin morgen",
+     "morgen mit dem Zug nach Berlin",
+     "nach Berlin morgen mit dem Zug"
+    ],
+    "en": "I am going to Berlin by train tomorrow."
+   },
+   {
+    "s": "Er hat ___ gearbeitet.",
+    "a": "gestern wegen der Hitze zu Hause",
+    "o": [
+     "zu Hause wegen der Hitze gestern",
+     "wegen der Hitze zu Hause gestern",
+     "gestern wegen der Hitze zu Hause",
+     "zu Hause gestern wegen der Hitze"
+    ],
+    "en": "He worked at home yesterday because of the heat."
+   },
+   {
+    "s": "Die Kinder spielen ___.",
+    "a": "am Nachmittag fröhlich im Garten",
+    "o": [
+     "im Garten fröhlich am Nachmittag",
+     "am Nachmittag fröhlich im Garten",
+     "fröhlich im Garten am Nachmittag",
+     "im Garten am Nachmittag fröhlich"
+    ],
+    "en": "The children play happily in the garden in the afternoon."
+   }
+  ],
+  "de-b1-participles-as-adjectives": [
+   {
+    "s": "Der ___ Hund liegt unter dem Tisch.",
+    "a": "schlafende",
+    "o": [
+     "geschlafene",
+     "schlafender",
+     "schlafende",
+     "schlafenden"
+    ],
+    "en": "The sleeping dog is lying under the table."
+   },
+   {
+    "s": "Ich esse gern ein ___ Ei zum Frühstück.",
+    "a": "gekochtes",
+    "o": [
+     "gekochter",
+     "gekochtes",
+     "gekochte",
+     "gekochten"
+    ],
+    "en": "I like to eat a boiled egg for breakfast."
+   },
+   {
+    "s": "Sieh dir das ___ Kind auf dem Spielplatz an!",
+    "a": "spielende",
+    "o": [
+     "gespielte",
+     "spielendes",
+     "spielende",
+     "spielenden"
+    ],
+    "en": "Look at the child playing on the playground!"
+   }
+  ],
+  "de-b1-particles-doch-mal-ja": [
+   {
+    "s": "Komm ___ mit, wir fahren zum See!",
+    "a": "doch",
+    "o": [
+     "denn",
+     "eben",
+     "etwa",
+     "doch"
+    ],
+    "en": "Come along, we are going to the lake!"
+   },
+   {
+    "s": "Das Wetter ist ___ wunderschön heute!",
+    "a": "ja",
+    "o": [
+     "mal",
+     "denn",
+     "etwa",
+     "ja"
+    ],
+    "en": "The weather is gorgeous today, what a surprise!"
+   },
+   {
+    "s": "Kannst du mir ___ kurz helfen?",
+    "a": "mal",
+    "o": [
+     "ja",
+     "etwa",
+     "mal",
+     "sondern"
+    ],
+    "en": "Can you help me for a moment?"
+   }
+  ],
+  "de-b1-n-declension": [
+   {
+    "s": "Ich kenne den neuen ___ aus meinem Kurs.",
+    "a": "Studenten",
+    "o": [
+     "Student",
+     "Studenten",
+     "Studente",
+     "Studentes"
+    ],
+    "en": "I know the new student from my course."
+   },
+   {
+    "s": "Wir helfen dem ___ bei den Hausaufgaben.",
+    "a": "Jungen",
+    "o": [
+     "Junge",
+     "Jungem",
+     "Jungen",
+     "Jungs"
+    ],
+    "en": "We help the boy with his homework."
+   },
+   {
+    "s": "Sie hat ihren ___ zum Geburtstag eingeladen.",
+    "a": "Kollegen",
+    "o": [
+     "Kollege",
+     "Kollegen",
+     "Kolleger",
+     "Kollegens"
+    ],
+    "en": "She invited her colleague to her birthday."
+   }
+  ],
+  "de-b1-konjunktiv1-reported-speech": [
+   {
+    "s": "Er sagt, er ___ krank.",
+    "a": "sei",
+    "o": [
+     "bin",
+     "sei",
+     "seid",
+     "wart"
+    ],
+    "en": "He says he is ill."
+   },
+   {
+    "s": "Die Ärztin sagt, der Patient ___ sich gut erholt.",
+    "a": "habe",
+    "o": [
+     "habe",
+     "haben",
+     "habt",
+     "bin"
+    ],
+    "en": "The doctor says the patient has recovered well."
+   },
+   {
+    "s": "Sie erzählt, sie ___ gestern in Paris gewesen.",
+    "a": "sei",
+    "o": [
+     "seid",
+     "bin",
+     "sei",
+     "waren"
+    ],
+    "en": "She says she was in Paris yesterday."
+   }
+  ],
+  "de-b1-je-desto-comparison": [
+   {
+    "s": "Je länger ich warte, ___ nervöser werde ich.",
+    "a": "desto",
+    "o": [
+     "je",
+     "desto",
+     "als",
+     "wie"
+    ],
+    "en": "The longer I wait, the more nervous I get."
+   },
+   {
+    "s": "Je mehr du übst, desto ___ sprichst du.",
+    "a": "besser",
+    "o": [
+     "gut",
+     "am besten",
+     "besser",
+     "bester"
+    ],
+    "en": "The more you practise, the better you speak."
+   },
+   {
+    "s": "Je ___ das Wetter ist, desto mehr Leute gehen schwimmen.",
+    "a": "wärmer",
+    "o": [
+     "warm",
+     "am wärmsten",
+     "wärmere",
+     "wärmer"
+    ],
+    "en": "The warmer the weather is, the more people go swimming."
+   }
+  ],
+  "de-b1-so-wie-genauso-wie-als": [
+   {
+    "s": "Mein Bruder ist so groß ___ unser Vater.",
+    "a": "wie",
+    "o": [
+     "als",
+     "wie",
+     "so",
+     "dass"
+    ],
+    "en": "My brother is as tall as our father."
+   },
+   {
+    "s": "Dieses Buch ist viel spannender ___ das andere.",
+    "a": "als",
+    "o": [
+     "wie",
+     "so",
+     "als",
+     "dass"
+    ],
+    "en": "This book is much more exciting than the other one."
+   },
+   {
+    "s": "Sie spricht genauso gut Deutsch ___ ich.",
+    "a": "wie",
+    "o": [
+     "wie",
+     "als",
+     "dass",
+     "so"
+    ],
+    "en": "She speaks German just as well as I do."
+   }
+  ],
+  "de-b1-indefinite-pronouns-einige-manche-jeder": [
+   {
+    "s": "___ Schüler bekommt am Ende ein Zeugnis.",
+    "a": "Jeder",
+    "o": [
+     "Alle",
+     "Einige",
+     "Manche",
+     "Jeder"
+    ],
+    "en": "Every pupil receives a report at the end."
+   },
+   {
+    "s": "Einige meiner Freunde ___ schon verheiratet.",
+    "a": "sind",
+    "o": [
+     "ist",
+     "bist",
+     "sind",
+     "war"
+    ],
+    "en": "Some of my friends are already married."
+   },
+   {
+    "s": "Jedes ___ in der Klasse hat ein Handy.",
+    "a": "Kind",
+    "o": [
+     "Kinder",
+     "Kindern",
+     "Kinde",
+     "Kind"
+    ],
+    "en": "Every child in the class has a mobile phone."
+   }
+  ],
+  "de-b1-zwar-aber-entweder-oder": [
+   {
+    "s": "Das Essen war zwar gut, ___ es war sehr teuer.",
+    "a": "aber",
+    "o": [
+     "sondern",
+     "weil",
+     "aber",
+     "damit"
+    ],
+    "en": "The food was good, but it was very expensive."
+   },
+   {
+    "s": "Wir fahren ___ nach Italien oder nach Spanien.",
+    "a": "entweder",
+    "o": [
+     "weder",
+     "sowohl",
+     "zwar",
+     "entweder"
+    ],
+    "en": "We are going either to Italy or to Spain."
+   },
+   {
+    "s": "Er ist zwar sehr jung, ___ er arbeitet schon sehr professionell.",
+    "a": "aber",
+    "o": [
+     "sondern",
+     "dass",
+     "weil",
+     "aber"
+    ],
+    "en": "He is very young, but he already works very professionally."
+   }
+  ],
+  "de-b1-sowohl-weder-nicht-nur": [
+   {
+    "s": "Ich esse weder Fleisch ___ Fisch.",
+    "a": "noch",
+    "o": [
+     "oder",
+     "und",
+     "sondern",
+     "noch"
+    ],
+    "en": "I eat neither meat nor fish."
+   },
+   {
+    "s": "Er spricht sowohl Deutsch ___ auch Spanisch.",
+    "a": "als",
+    "o": [
+     "wie",
+     "und",
+     "noch",
+     "als"
+    ],
+    "en": "He speaks both German and Spanish."
+   },
+   {
+    "s": "Sie ist nicht nur klug, sondern ___ sehr freundlich.",
+    "a": "auch",
+    "o": [
+     "aber",
+     "noch",
+     "sowie",
+     "auch"
+    ],
+    "en": "She is not only clever but also very friendly."
+   }
+  ],
+  "konjunktiv-i-reported-speech": [
+   {
+    "s": "Der Chef sagte, er ___ morgen nicht im Büro.",
+    "a": "sei",
+    "o": [
+     "seien",
+     "bist",
+     "sei"
+    ],
+    "en": "The boss said he would not be in the office tomorrow."
+   },
+   {
+    "s": "Die Zeitung berichtet, der Zeuge ___ den Täter nie gesehen.",
+    "a": "habe",
+    "o": [
+     "haben",
+     "habe",
+     "habt"
+    ],
+    "en": "The newspaper reports that the witness never saw the culprit."
+   },
+   {
+    "s": "Sie meinte, ihr Bruder ___ nächste Woche nach Wien.",
+    "a": "komme",
+    "o": [
+     "komme",
+     "kommst",
+     "kommen"
+    ],
+    "en": "She said her brother was coming to Vienna next week."
+   }
+  ],
+  "konjunktiv-ii-substitute-reported-speech": [
+   {
+    "s": "Die Nachbarn sagten, sie ___ nichts gehört.",
+    "a": "hätten",
+    "o": [
+     "hätten",
+     "haben",
+     "hatten"
+    ],
+    "en": "The neighbours said they had heard nothing."
+   },
+   {
+    "s": "Die Kinder sagten, sie ___ morgen früher nach Hause kommen.",
+    "a": "würden",
+    "o": [
+     "würden",
+     "werden",
+     "wurden"
+    ],
+    "en": "The children said they would come home earlier tomorrow."
+   },
+   {
+    "s": "Sie sagten, sie ___ uns leider nicht helfen.",
+    "a": "könnten",
+    "o": [
+     "können",
+     "konnten",
+     "könnten"
+    ],
+    "en": "They said they unfortunately could not help us."
+   }
+  ],
+  "konjunktiv-ii-past-unreal-conditions": [
+   {
+    "s": "Wenn ich mehr gelernt ___, hätte ich die Prüfung bestanden.",
+    "a": "hätte",
+    "o": [
+     "hatte",
+     "hätte",
+     "wäre"
+    ],
+    "en": "If I had studied more, I would have passed the exam."
+   },
+   {
+    "s": "Wenn wir den Zug nicht verpasst hätten, ___ wir pünktlich angekommen.",
+    "a": "wären",
+    "o": [
+     "hätten",
+     "wären",
+     "würden"
+    ],
+    "en": "If we had not missed the train, we would have arrived on time."
+   },
+   {
+    "s": "Ohne deine Hilfe ___ ich das nie geschafft.",
+    "a": "hätte",
+    "o": [
+     "hätte",
+     "habe",
+     "wäre"
+    ],
+    "en": "Without your help I would never have managed that."
+   }
+  ],
+  "als-ob-irreal-comparison": [
+   {
+    "s": "Er tut so, als ob er alles ___.",
+    "a": "wüsste",
+    "o": [
+     "weiß",
+     "wusste",
+     "wüsste"
+    ],
+    "en": "He acts as if he knew everything."
+   },
+   {
+    "s": "Es sieht aus, als ___ es gleich regnen.",
+    "a": "würde",
+    "o": [
+     "würde",
+     "wird",
+     "wurde"
+    ],
+    "en": "It looks as if it were about to rain."
+   },
+   {
+    "s": "Sie lächelte, als ob nichts ___ wäre.",
+    "a": "passiert",
+    "o": [
+     "passieren",
+     "passiere",
+     "passiert"
+    ],
+    "en": "She smiled as if nothing had happened."
+   }
+  ],
+  "passive-substitute-sein-zu": [
+   {
+    "s": "Diese Aufgabe ist leicht ___ lösen.",
+    "a": "zu",
+    "o": [
+     "um",
+     "zum",
+     "zu"
+    ],
+    "en": "This task is easy to solve."
+   },
+   {
+    "s": "Die Rechnung ist bis Freitag ___ bezahlen.",
+    "a": "zu",
+    "o": [
+     "zu",
+     "zum",
+     "um"
+    ],
+    "en": "The invoice is to be paid by Friday."
+   },
+   {
+    "s": "Das Problem ist nicht mehr ___ übersehen.",
+    "a": "zu",
+    "o": [
+     "zum",
+     "um",
+     "zu"
+    ],
+    "en": "The problem can no longer be overlooked."
+   }
+  ],
+  "passive-substitute-lassen-sich-bar": [
+   {
+    "s": "Das Fenster ___ sich leicht öffnen.",
+    "a": "lässt",
+    "o": [
+     "lässt",
+     "lassen",
+     "lasse"
+    ],
+    "en": "The window opens easily."
+   },
+   {
+    "s": "Das Wasser aus dem Fluss ist nicht trink___.",
+    "a": "bar",
+    "o": [
+     "bar",
+     "lich",
+     "sam"
+    ],
+    "en": "The water from the river is not drinkable."
+   },
+   {
+    "s": "Die Ergebnisse ___ sich gut erklären.",
+    "a": "lassen",
+    "o": [
+     "lässt",
+     "lassen",
+     "lasse"
+    ],
+    "en": "The results can be explained well."
+   }
+  ],
+  "participial-attributes-present-past": [
+   {
+    "s": "Der ___ Hund gehört meiner Nachbarin.",
+    "a": "bellende",
+    "o": [
+     "bellende",
+     "bellender",
+     "bellenden"
+    ],
+    "en": "The barking dog belongs to my neighbour."
+   },
+   {
+    "s": "Das gestern ___ Buch liegt noch auf dem Tisch.",
+    "a": "gekaufte",
+    "o": [
+     "gekauft",
+     "kaufende",
+     "gekaufte"
+    ],
+    "en": "The book bought yesterday is still on the table."
+   },
+   {
+    "s": "Wir freuen uns über die ___ Zahl der Besucher.",
+    "a": "steigende",
+    "o": [
+     "steigenden",
+     "steigende",
+     "steigend"
+    ],
+    "en": "We are pleased about the rising number of visitors."
+   }
+  ],
+  "gerundive-zu-partizip-attribute": [
+   {
+    "s": "Das ist ein nicht ___ Fehler.",
+    "a": "zu verzeihender",
+    "o": [
+     "zu verzeihender",
+     "verzeihender",
+     "zu verzeihen"
+    ],
+    "en": "That is an unforgivable mistake."
+   },
+   {
+    "s": "Die ___ Aufgaben sind sehr schwer.",
+    "a": "zu lösenden",
+    "o": [
+     "lösenden",
+     "zu lösen",
+     "zu lösenden"
+    ],
+    "en": "The tasks to be solved are very difficult."
+   },
+   {
+    "s": "Wir besprechen die bis Montag ___ Unterlagen.",
+    "a": "zu prüfenden",
+    "o": [
+     "zu prüfenden",
+     "prüfenden",
+     "zu prüfen"
+    ],
+    "en": "We are discussing the documents to be checked by Monday."
+   }
+  ],
+  "nominalization-noun-style": [
+   {
+    "s": "Wegen der ___ der Preise kaufen viele weniger.",
+    "a": "Erhöhung",
+    "o": [
+     "Erhöht",
+     "Erhöhung",
+     "Erhöhen"
+    ],
+    "en": "Because of the increase in prices, many people buy less."
+   },
+   {
+    "s": "Nach der ___ des Vertrags begann die Zusammenarbeit.",
+    "a": "Unterzeichnung",
+    "o": [
+     "Unterzeichnung",
+     "Unterzeichnet",
+     "Unterzeichnen"
+    ],
+    "en": "After the signing of the contract, the cooperation began."
+   },
+   {
+    "s": "Die ___ des Problems dauerte drei Stunden.",
+    "a": "Lösung",
+    "o": [
+     "Löst",
+     "Lösen",
+     "Lösung"
+    ],
+    "en": "The solution of the problem took three hours."
+   }
+  ],
+  "verbalization-nominal-to-clause": [
+   {
+    "s": "Weil es ___, bleiben wir heute zu Hause.",
+    "a": "regnet",
+    "o": [
+     "Regen",
+     "regnen",
+     "regnet"
+    ],
+    "en": "Because it is raining, we are staying at home today."
+   },
+   {
+    "s": "Nachdem er ___, rief er sofort an.",
+    "a": "angekommen war",
+    "o": [
+     "angekommen war",
+     "ankommt",
+     "Ankunft"
+    ],
+    "en": "After he had arrived, he called at once."
+   },
+   {
+    "s": "Während er ___, hört er gern Musik.",
+    "a": "arbeitet",
+    "o": [
+     "Arbeit",
+     "arbeiten",
+     "arbeitet"
+    ],
+    "en": "While he works, he likes to listen to music."
+   }
+  ],
+  "noun-verb-combinations-accusative": [
+   {
+    "s": "Wir müssen bald eine Entscheidung ___.",
+    "a": "treffen",
+    "o": [
+     "treffen",
+     "nehmen",
+     "geben"
+    ],
+    "en": "We have to make a decision soon."
+   },
+   {
+    "s": "Der Professor ___ scharfe Kritik an der Regierung.",
+    "a": "übte",
+    "o": [
+     "machte",
+     "übte",
+     "gab"
+    ],
+    "en": "The professor sharply criticised the government."
+   },
+   {
+    "s": "Bitte nehmen Sie mehr ___ auf die Kinder!",
+    "a": "Rücksicht",
+    "o": [
+     "Rücksicht",
+     "Verständnis",
+     "Rückblick"
+    ],
+    "en": "Please be more considerate of the children."
+   }
+  ],
+  "funktionsverbgefuege-prepositional": [
+   {
+    "s": "Das neue Gesetz ___ im Januar in Kraft.",
+    "a": "tritt",
+    "o": [
+     "tritt",
+     "geht",
+     "läuft"
+    ],
+    "en": "The new law comes into force in January."
+   },
+   {
+    "s": "Die Firma stellt uns einen Raum zur ___.",
+    "a": "Verfügung",
+    "o": [
+     "Verfügung",
+     "Verfügen",
+     "Verfüge"
+    ],
+    "en": "The company provides us with a room."
+   },
+   {
+    "s": "Wir ziehen auch andere Lösungen in ___.",
+    "a": "Betracht",
+    "o": [
+     "Gespräch",
+     "Ordnung",
+     "Betracht"
+    ],
+    "en": "We are also considering other solutions."
+   }
+  ],
+  "indem-modal-clause": [
+   {
+    "s": "Man lernt Vokabeln am besten, ___ man sie oft wiederholt.",
+    "a": "indem",
+    "o": [
+     "damit",
+     "indem",
+     "trotzdem"
+    ],
+    "en": "The best way to learn vocabulary is by repeating it often."
+   },
+   {
+    "s": "Sie löste das Problem, ___ sie einfach nachfragte.",
+    "a": "indem",
+    "o": [
+     "damit",
+     "trotzdem",
+     "indem"
+    ],
+    "en": "She solved the problem simply by asking."
+   },
+   {
+    "s": "Er verbesserte sein Deutsch, indem er jeden Tag Podcasts ___.",
+    "a": "hörte",
+    "o": [
+     "hören",
+     "hörte",
+     "gehört"
+    ],
+    "en": "He improved his German by listening to podcasts every day."
+   }
+  ],
+  "ohne-dass-anstatt-dass": [
+   {
+    "s": "Er verließ den Raum, ___ ein Wort zu sagen.",
+    "a": "ohne",
+    "o": [
+     "ohne",
+     "damit",
+     "ohne dass"
+    ],
+    "en": "He left the room without saying a word."
+   },
+   {
+    "s": "Sie ging weg, ohne dass wir es ___.",
+    "a": "bemerkten",
+    "o": [
+     "bemerken",
+     "bemerkten",
+     "bemerkt"
+    ],
+    "en": "She left without us noticing it."
+   },
+   {
+    "s": "Anstatt ___ lernen, spielt er den ganzen Tag.",
+    "a": "zu",
+    "o": [
+     "dass",
+     "um",
+     "zu"
+    ],
+    "en": "Instead of studying, he plays all day."
+   }
+  ],
+  "es-sei-denn-sofern-falls": [
+   {
+    "s": "Ich komme morgen, es ___ denn, ich bin krank.",
+    "a": "sei",
+    "o": [
+     "ist",
+     "sei",
+     "wäre"
+    ],
+    "en": "I will come tomorrow unless I am ill."
+   },
+   {
+    "s": "___ du Hilfe brauchst, ruf mich einfach an.",
+    "a": "Falls",
+    "o": [
+     "Falls",
+     "Ob",
+     "Dass"
+    ],
+    "en": "If you need help, just call me."
+   },
+   {
+    "s": "Wir fahren zum See, ___ das Wetter es erlaubt.",
+    "a": "sofern",
+    "o": [
+     "obwohl",
+     "damit",
+     "sofern"
+    ],
+    "en": "We will go to the lake, provided the weather allows it."
+   }
+  ],
+  "je-nachdem-insofern-als": [
+   {
+    "s": "___, wie das Wetter wird, gehen wir wandern oder bleiben zu Hause.",
+    "a": "Je nachdem",
+    "o": [
+     "Je nach",
+     "Je nachdem",
+     "Nachdem"
+    ],
+    "en": "Depending on how the weather turns out, we go hiking or stay at home."
+   },
+   {
+    "s": "Der Preis ist unterschiedlich, je ___, ob man früh bucht.",
+    "a": "nachdem",
+    "o": [
+     "danach",
+     "nach",
+     "nachdem"
+    ],
+    "en": "The price varies depending on whether you book early."
+   },
+   {
+    "s": "Das stimmt nur insofern, ___ er die Wahrheit sagt.",
+    "a": "als",
+    "o": [
+     "wie",
+     "als",
+     "ob"
+    ],
+    "en": "That is only true insofar as he tells the truth."
+   }
+  ],
+  "temporal-solange-sobald-seitdem": [
+   {
+    "s": "___ wir umgezogen sind, schlafe ich viel besser.",
+    "a": "Seitdem",
+    "o": [
+     "Seitdem",
+     "Bevor",
+     "Damit"
+    ],
+    "en": "Since we moved, I sleep much better."
+   },
+   {
+    "s": "Du darfst fernsehen, ___ du deine Hausaufgaben fertig hast.",
+    "a": "sobald",
+    "o": [
+     "obwohl",
+     "sobald",
+     "damit"
+    ],
+    "en": "You may watch television as soon as you have finished your homework."
+   },
+   {
+    "s": "Wir bleiben drinnen, ___ es regnet.",
+    "a": "solange",
+    "o": [
+     "damit",
+     "obwohl",
+     "solange"
+    ],
+    "en": "We stay inside for as long as it is raining."
+   }
+  ],
+  "wohingegen-waehrend-contrast": [
+   {
+    "s": "Mein Bruder liebt Fußball, ___ ich lieber Tennis spiele.",
+    "a": "während",
+    "o": [
+     "weil",
+     "während",
+     "damit"
+    ],
+    "en": "My brother loves football, whereas I prefer to play tennis."
+   },
+   {
+    "s": "Sie wohnt in der Stadt, ___ ihre Eltern auf dem Land leben.",
+    "a": "wohingegen",
+    "o": [
+     "dagegen",
+     "wohingegen",
+     "außerdem"
+    ],
+    "en": "She lives in the city, whereas her parents live in the country."
+   },
+   {
+    "s": "___ der Norden im Regen versinkt, scheint im Süden die Sonne.",
+    "a": "Während",
+    "o": [
+     "Während",
+     "Dagegen",
+     "Denn"
+    ],
+    "en": "While the north is drowning in rain, the sun is shining in the south."
+   }
+  ],
+  "adverbial-connector-dennoch-trotzdem": [
+   {
+    "s": "Es regnete stark, ___ gingen wir spazieren.",
+    "a": "trotzdem",
+    "o": [
+     "obwohl",
+     "damit",
+     "trotzdem"
+    ],
+    "en": "It rained hard, but we went for a walk anyway."
+   },
+   {
+    "s": "Er war müde, ___ arbeitete er weiter.",
+    "a": "dennoch",
+    "o": [
+     "dennoch",
+     "obwohl",
+     "weil"
+    ],
+    "en": "He was tired, yet he kept on working."
+   },
+   {
+    "s": "Die Prüfung war schwer. ___ hat sie sie bestanden.",
+    "a": "Trotzdem",
+    "o": [
+     "Obwohl",
+     "Trotzdem",
+     "Weil"
+    ],
+    "en": "The exam was hard. Nevertheless, she passed it."
+   }
+  ],
+  "adverbial-connector-folglich-somit-demnach": [
+   {
+    "s": "Der Zug fiel aus, ___ kamen wir zu spät.",
+    "a": "folglich",
+    "o": [
+     "obwohl",
+     "dass",
+     "folglich"
+    ],
+    "en": "The train was cancelled, so we arrived late."
+   },
+   {
+    "s": "Alle Zahlen stimmen, ___ ist der Bericht korrekt.",
+    "a": "somit",
+    "o": [
+     "weil",
+     "damit",
+     "somit"
+    ],
+    "en": "All figures are right, so the report is correct."
+   },
+   {
+    "s": "Er hat nicht bezahlt, ___ kann er das Zimmer nicht behalten.",
+    "a": "demnach",
+    "o": [
+     "weil",
+     "dass",
+     "demnach"
+    ],
+    "en": "He did not pay, therefore he cannot keep the room."
+   }
+  ],
+  "adverbial-connector-andernfalls-zudem-dagegen": [
+   {
+    "s": "Beeil dich, ___ verpasst du den Bus.",
+    "a": "andernfalls",
+    "o": [
+     "andernfalls",
+     "falls",
+     "ob"
+    ],
+    "en": "Hurry up, otherwise you will miss the bus."
+   },
+   {
+    "s": "Die Wohnung ist günstig, ___ liegt sie zentral.",
+    "a": "zudem",
+    "o": [
+     "weil",
+     "zudem",
+     "sodass"
+    ],
+    "en": "The flat is cheap, and in addition it is centrally located."
+   },
+   {
+    "s": "Ich mag Tee, ___ trinkt mein Mann lieber Kaffee.",
+    "a": "dagegen",
+    "o": [
+     "während",
+     "dagegen",
+     "obwohl"
+    ],
+    "en": "I like tea, whereas my husband prefers coffee."
+   }
+  ],
+  "double-conjunction-nicht-nur-sowohl": [
+   {
+    "s": "Sie spricht nicht nur Deutsch, ___ auch Spanisch.",
+    "a": "sondern",
+    "o": [
+     "aber",
+     "als",
+     "sondern"
+    ],
+    "en": "She speaks not only German but also Spanish."
+   },
+   {
+    "s": "Sowohl mein Vater ___ meine Mutter arbeiten im Krankenhaus.",
+    "a": "als auch",
+    "o": [
+     "sondern auch",
+     "als auch",
+     "oder"
+    ],
+    "en": "Both my father and my mother work at the hospital."
+   },
+   {
+    "s": "Er ist nicht nur freundlich, sondern ___ sehr hilfsbereit.",
+    "a": "auch",
+    "o": [
+     "noch",
+     "aber",
+     "auch"
+    ],
+    "en": "He is not only friendly but also very helpful."
+   }
+  ],
+  "double-conjunction-weder-entweder-je-desto": [
+   {
+    "s": "Ich habe weder Zeit ___ Lust.",
+    "a": "noch",
+    "o": [
+     "oder",
+     "und",
+     "noch"
+    ],
+    "en": "I have neither time nor inclination."
+   },
+   {
+    "s": "Je früher du anfängst, ___ schneller bist du fertig.",
+    "a": "desto",
+    "o": [
+     "desto",
+     "je",
+     "so"
+    ],
+    "en": "The earlier you start, the sooner you will be done."
+   },
+   {
+    "s": "Wir fahren entweder nach Italien ___ nach Spanien.",
+    "a": "oder",
+    "o": [
+     "oder",
+     "noch",
+     "sondern"
+    ],
+    "en": "We are going either to Italy or to Spain."
+   }
+  ],
+  "modal-particles-eben-halt-ja-doch": [
+   {
+    "s": "Das ist ___ so, daran kann man nichts ändern.",
+    "a": "eben",
+    "o": [
+     "bereits",
+     "eben",
+     "nämlich"
+    ],
+    "en": "That is just the way it is, nothing can be done about it."
+   },
+   {
+    "s": "Du weißt ___, dass ich morgen Geburtstag habe!",
+    "a": "doch",
+    "o": [
+     "doch",
+     "sehr",
+     "lieber"
+    ],
+    "en": "You do know that it is my birthday tomorrow!"
+   },
+   {
+    "s": "Es regnet. Dann bleiben wir ___ zu Hause.",
+    "a": "halt",
+    "o": [
+     "halt",
+     "sehr",
+     "zwar"
+    ],
+    "en": "It is raining. Then we will just stay at home."
+   }
+  ],
+  "modal-particles-wohl-schon-mal": [
+   {
+    "s": "Er ist ___ noch im Büro, sein Auto steht noch da.",
+    "a": "wohl",
+    "o": [
+     "wohl",
+     "sehr",
+     "gar"
+    ],
+    "en": "He is probably still at the office, his car is still there."
+   },
+   {
+    "s": "Komm ___ her und schau dir das an!",
+    "a": "mal",
+    "o": [
+     "sehr",
+     "mal",
+     "wohl"
+    ],
+    "en": "Come over here and take a look at this!"
+   },
+   {
+    "s": "Das wird ___ klappen, mach dir keine Sorgen.",
+    "a": "schon",
+    "o": [
+     "sehr",
+     "schon",
+     "ziemlich"
+    ],
+    "en": "It will work out, do not worry."
+   }
+  ],
+  "subjective-modal-verbs-present": [
+   {
+    "s": "Laut Zeitung ___ der Minister bald zurücktreten.",
+    "a": "soll",
+    "o": [
+     "soll",
+     "sollen",
+     "sollst"
+    ],
+    "en": "According to the paper, the minister is supposed to resign soon."
+   },
+   {
+    "s": "Das Licht brennt, also ___ jemand zu Hause sein.",
+    "a": "muss",
+    "o": [
+     "müssen",
+     "musst",
+     "muss"
+    ],
+    "en": "The light is on, so someone must be at home."
+   },
+   {
+    "s": "Er hat gestern wenig geschlafen. Er ___ sehr müde sein.",
+    "a": "dürfte",
+    "o": [
+     "dürften",
+     "dürfte",
+     "dürft"
+    ],
+    "en": "He slept little yesterday. He is probably very tired."
+   }
+  ],
+  "subjective-modal-verbs-past": [
+   {
+    "s": "Sie muss den Zug verpasst ___.",
+    "a": "haben",
+    "o": [
+     "hat",
+     "sein",
+     "haben"
+    ],
+    "en": "She must have missed the train."
+   },
+   {
+    "s": "Er soll früher Profisportler gewesen ___.",
+    "a": "sein",
+    "o": [
+     "haben",
+     "worden",
+     "sein"
+    ],
+    "en": "He is said to have been a professional athlete."
+   },
+   {
+    "s": "Der Dieb dürfte durchs Fenster ___ sein.",
+    "a": "eingestiegen",
+    "o": [
+     "einsteigen",
+     "eingestiegen",
+     "eingestieg"
+    ],
+    "en": "The thief probably climbed in through the window."
+   }
+  ],
+  "futur-ii-perfect-future": [
+   {
+    "s": "Bis morgen ___ sie die Arbeit sicher beendet haben.",
+    "a": "wird",
+    "o": [
+     "werden",
+     "wird",
+     "wurde"
+    ],
+    "en": "By tomorrow she will surely have finished the work."
+   },
+   {
+    "s": "Bis Ende des Jahres werden wir das Haus verkauft ___.",
+    "a": "haben",
+    "o": [
+     "sein",
+     "werden",
+     "haben"
+    ],
+    "en": "By the end of the year we will have sold the house."
+   },
+   {
+    "s": "Er wird wohl schon abgereist ___.",
+    "a": "sein",
+    "o": [
+     "sein",
+     "haben",
+     "worden"
+    ],
+    "en": "He will probably have left already."
+   }
+  ],
+  "plusquamperfekt-in-subordinate-clauses": [
+   {
+    "s": "Nachdem er gegessen ___, ging er schlafen.",
+    "a": "hatte",
+    "o": [
+     "hat",
+     "wurde",
+     "hatte"
+    ],
+    "en": "After he had eaten, he went to bed."
+   },
+   {
+    "s": "Sie war traurig, weil ihre Freundin umgezogen ___.",
+    "a": "war",
+    "o": [
+     "war",
+     "hatte",
+     "wurde"
+    ],
+    "en": "She was sad because her friend had moved away."
+   },
+   {
+    "s": "Ich wusste nicht, dass er schon gegangen ___.",
+    "a": "war",
+    "o": [
+     "hatte",
+     "ist",
+     "war"
+    ],
+    "en": "I did not know that he had already left."
+   }
+  ],
+  "relative-clause-was-wo": [
+   {
+    "s": "Das ist alles, ___ ich weiß.",
+    "a": "was",
+    "o": [
+     "das",
+     "wo",
+     "was"
+    ],
+    "en": "That is everything I know."
+   },
+   {
+    "s": "Das Dorf, ___ ich aufgewachsen bin, ist sehr klein.",
+    "a": "wo",
+    "o": [
+     "wo",
+     "was",
+     "wer"
+    ],
+    "en": "The village where I grew up is very small."
+   },
+   {
+    "s": "Er hat gewonnen, ___ uns alle überrascht hat.",
+    "a": "was",
+    "o": [
+     "was",
+     "das",
+     "wo"
+    ],
+    "en": "He won, which surprised all of us."
+   }
+  ],
+  "relative-clause-wer-generic": [
+   {
+    "s": "___ nicht kommt, verpasst die Party.",
+    "a": "Wer",
+    "o": [
+     "Wen",
+     "Wem",
+     "Wer"
+    ],
+    "en": "Whoever does not come misses the party."
+   },
+   {
+    "s": "___ man vertraut, dem erzählt man alles.",
+    "a": "Wem",
+    "o": [
+     "Wer",
+     "Wem",
+     "Wen"
+    ],
+    "en": "The person you trust, you tell everything."
+   },
+   {
+    "s": "Wen ich nicht kenne, ___ lade ich nicht ein.",
+    "a": "den",
+    "o": [
+     "dem",
+     "der",
+     "den"
+    ],
+    "en": "Whoever I do not know, I do not invite."
+   }
+  ],
+  "genitive-prepositions-aufgrund-infolge-trotz": [
+   {
+    "s": "___ des schlechten Wetters fiel das Fest aus.",
+    "a": "Aufgrund",
+    "o": [
+     "Mit",
+     "Aufgrund",
+     "Für"
+    ],
+    "en": "Because of the bad weather, the party was cancelled."
+   },
+   {
+    "s": "Trotz ___ Krankheit ging er zur Arbeit.",
+    "a": "seiner",
+    "o": [
+     "seine",
+     "seinen",
+     "seiner"
+    ],
+    "en": "Despite his illness, he went to work."
+   },
+   {
+    "s": "Infolge ___ Unfalls blieb die Straße gesperrt.",
+    "a": "des",
+    "o": [
+     "dem",
+     "der",
+     "des"
+    ],
+    "en": "As a result of the accident, the road stayed closed."
+   }
+  ],
+  "genitive-prepositions-anhand-mithilfe": [
+   {
+    "s": "___ eines Wörterbuchs kann man unbekannte Wörter nachschlagen.",
+    "a": "Mithilfe",
+    "o": [
+     "Mithilfe",
+     "Wegen",
+     "Obwohl"
+    ],
+    "en": "With the help of a dictionary you can look up unknown words."
+   },
+   {
+    "s": "Der Täter wurde anhand ___ Fingerabdrücke gefunden.",
+    "a": "der",
+    "o": [
+     "die",
+     "der",
+     "dem"
+    ],
+    "en": "The culprit was identified by means of the fingerprints."
+   },
+   {
+    "s": "Anstelle ___ Geschenks gab er mir Geld.",
+    "a": "eines",
+    "o": [
+     "ein",
+     "eines",
+     "einen"
+    ],
+    "en": "Instead of a gift he gave me money."
+   }
+  ],
+  "verbs-with-genitive-object": [
+   {
+    "s": "Wir gedenken ___ Opfer des Krieges.",
+    "a": "der",
+    "o": [
+     "die",
+     "den",
+     "der"
+    ],
+    "en": "We commemorate the victims of the war."
+   },
+   {
+    "s": "Der Richter beschuldigte ihn ___ Diebstahls.",
+    "a": "des",
+    "o": [
+     "dem",
+     "den",
+     "des"
+    ],
+    "en": "The judge accused him of theft."
+   },
+   {
+    "s": "Er bediente sich ___ Hilfe seiner Freunde.",
+    "a": "der",
+    "o": [
+     "der",
+     "die",
+     "den"
+    ],
+    "en": "He made use of the help of his friends."
+   }
+  ],
+  "adjective-rection-prepositions": [
+   {
+    "s": "Wir sind sehr stolz ___ unseren Sohn.",
+    "a": "auf",
+    "o": [
+     "für",
+     "von",
+     "auf"
+    ],
+    "en": "We are very proud of our son."
+   },
+   {
+    "s": "Der Erfolg ist abhängig ___ guter Vorbereitung.",
+    "a": "von",
+    "o": [
+     "auf",
+     "von",
+     "für"
+    ],
+    "en": "Success depends on good preparation."
+   },
+   {
+    "s": "Ich bin dir sehr dankbar ___ deine Hilfe.",
+    "a": "für",
+    "o": [
+     "an",
+     "mit",
+     "für"
+    ],
+    "en": "I am very grateful to you for your help."
+   }
+  ],
+  "prepositional-adverbs-darauf-worauf": [
+   {
+    "s": "___ wartest du? Auf den Bus.",
+    "a": "Worauf",
+    "o": [
+     "Woran",
+     "Womit",
+     "Worauf"
+    ],
+    "en": "What are you waiting for? For the bus."
+   },
+   {
+    "s": "Ich warte ___, dass der Regen aufhört.",
+    "a": "darauf",
+    "o": [
+     "darüber",
+     "darauf",
+     "damit"
+    ],
+    "en": "I am waiting for the rain to stop."
+   },
+   {
+    "s": "Er hat sich ___ gewöhnt, dass er früh aufsteht.",
+    "a": "daran",
+    "o": [
+     "daran",
+     "darauf",
+     "davon"
+    ],
+    "en": "He has got used to getting up early."
+   }
+  ],
+  "vorfeld-nachfeld-satzklammer": [
+   {
+    "s": "Am Wochenende ___ endlich unsere Großeltern besucht.",
+    "a": "haben wir",
+    "o": [
+     "wir haben",
+     "haben wir",
+     "wir"
+    ],
+    "en": "At the weekend we finally visited our grandparents."
+   },
+   {
+    "s": "Sie hat mir gestern ___, dass sie umzieht.",
+    "a": "erzählt",
+    "o": [
+     "erzählt",
+     "erzählte",
+     "erzählen"
+    ],
+    "en": "She told me yesterday that she is moving."
+   },
+   {
+    "s": "Der Zug fährt um acht Uhr ___.",
+    "a": "ab",
+    "o": [
+     "abfährt",
+     "abgefahren",
+     "ab"
+    ],
+    "en": "The train leaves at eight o'clock."
+   }
+  ],
+  "negation-position-nicht-kein": [
+   {
+    "s": "Ich habe heute leider ___ Zeit für dich.",
+    "a": "keine",
+    "o": [
+     "keine",
+     "nicht",
+     "kein"
+    ],
+    "en": "Unfortunately I have no time for you today."
+   },
+   {
+    "s": "Er kommt heute ___ zur Arbeit.",
+    "a": "nicht",
+    "o": [
+     "kein",
+     "nicht",
+     "keine"
+    ],
+    "en": "He is not coming to work today."
+   },
+   {
+    "s": "Wir haben das Auto ___ gekauft.",
+    "a": "nicht",
+    "o": [
+     "kein",
+     "nicht",
+     "keine"
+    ],
+    "en": "We did not buy the car."
+   }
+  ],
+  "focus-particles-sogar-nur-erst-schon": [
+   {
+    "s": "Es ist ___ acht Uhr, wir haben noch Zeit.",
+    "a": "erst",
+    "o": [
+     "sogar",
+     "erst",
+     "gleich"
+    ],
+    "en": "It is only eight o'clock, we still have time."
+   },
+   {
+    "s": "___ der Lehrer hat den Fehler nicht bemerkt.",
+    "a": "Sogar",
+    "o": [
+     "Erst",
+     "Sogar",
+     "Zwar"
+    ],
+    "en": "Even the teacher did not notice the mistake."
+   },
+   {
+    "s": "Ich habe ___ zwei Bücher gelesen, nicht mehr.",
+    "a": "nur",
+    "o": [
+     "sogar",
+     "gleich",
+     "nur"
+    ],
+    "en": "I have read only two books, no more."
+   }
+  ],
+  "word-formation-ung-keit-heit": [
+   {
+    "s": "Die ___ des Zimmers dauert zwei Tage.",
+    "a": "Renovierung",
+    "o": [
+     "Renovierkeit",
+     "Renovierheit",
+     "Renovierung"
+    ],
+    "en": "The renovation of the room takes two days."
+   },
+   {
+    "s": "Wir bewundern seine ___ im Umgang mit Kindern.",
+    "a": "Freundlichkeit",
+    "o": [
+     "Freundlichkeit",
+     "Freundlichheit",
+     "Freundlichung"
+    ],
+    "en": "We admire his friendliness with children."
+   },
+   {
+    "s": "Die ___ der Kinder ist uns wichtig.",
+    "a": "Gesundheit",
+    "o": [
+     "Gesundheit",
+     "Gesundkeit",
+     "Gesundlichkeit"
+    ],
+    "en": "The health of the children is important to us."
+   }
+  ],
+  "lassen-perfect-double-infinitive": [
+   {
+    "s": "Ich habe mir die Haare schneiden ___.",
+    "a": "lassen",
+    "o": [
+     "gelassen",
+     "lassen",
+     "ließ"
+    ],
+    "en": "I had my hair cut."
+   },
+   {
+    "s": "Er sagt, dass er das Auto hat reparieren ___.",
+    "a": "lassen",
+    "o": [
+     "lassen",
+     "gelassen",
+     "ließ"
+    ],
+    "en": "He says that he had the car repaired."
+   },
+   {
+    "s": "Sie hat ihn lange draußen warten ___.",
+    "a": "lassen",
+    "o": [
+     "gelassen",
+     "ließ",
+     "lassen"
+    ],
+    "en": "She kept him waiting outside for a long time."
+   }
+  ],
+  "consecutive-final-sodass-damit-um-zu": [
+   {
+    "s": "Er war so müde, ___ er sofort einschlief.",
+    "a": "dass",
+    "o": [
+     "dass",
+     "damit",
+     "um"
+    ],
+    "en": "He was so tired that he fell asleep at once."
+   },
+   {
+    "s": "Ich lerne Deutsch, ___ in Berlin zu studieren.",
+    "a": "um",
+    "o": [
+     "damit",
+     "um",
+     "dass"
+    ],
+    "en": "I am learning German in order to study in Berlin."
+   },
+   {
+    "s": "Sie sprach langsam, ___ alle sie verstehen konnten.",
+    "a": "damit",
+    "o": [
+     "um",
+     "damit",
+     "ob"
+    ],
+    "en": "She spoke slowly so that everyone could understand her."
+   }
+  ],
+  "formal-register-letters-and-emails": [
+   {
+    "s": "Ich wäre Ihnen dankbar, ___ Sie mir die Unterlagen schicken könnten.",
+    "a": "wenn",
+    "o": [
+     "ob",
+     "damit",
+     "wenn"
+    ],
+    "en": "I would be grateful if you could send me the documents."
+   },
+   {
+    "s": "Sehr ___ Frau Müller, vielen Dank für Ihre Nachricht.",
+    "a": "geehrte",
+    "o": [
+     "geehrter",
+     "geehrte",
+     "geehrten"
+    ],
+    "en": "Dear Ms Müller, thank you for your message."
+   },
+   {
+    "s": "___ Sie mir bitte mitteilen, wann der Termin stattfindet?",
+    "a": "Könnten",
+    "o": [
+     "Kannst",
+     "Könnten",
+     "Konntest"
+    ],
+    "en": "Could you please let me know when the appointment takes place?"
+   }
+  ],
+  "als-wenn-ob-falls-distinction": [
+   {
+    "s": "___ ich ein Kind war, wohnten wir auf dem Land.",
+    "a": "Als",
+    "o": [
+     "Wenn",
+     "Als",
+     "Ob"
+    ],
+    "en": "When I was a child, we lived in the countryside."
+   },
+   {
+    "s": "Ich weiß nicht, ___ er heute kommt.",
+    "a": "ob",
+    "o": [
+     "wenn",
+     "ob",
+     "als"
+    ],
+    "en": "I do not know whether he is coming today."
+   },
+   {
+    "s": "Immer ___ ich in Köln bin, besuche ich den Dom.",
+    "a": "wenn",
+    "o": [
+     "als",
+     "wenn",
+     "ob"
+    ],
+    "en": "Whenever I am in Cologne, I visit the cathedral."
+   }
+  ]
+ }
+}
