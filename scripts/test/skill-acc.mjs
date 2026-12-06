@@ -1,4 +1,4 @@
-// Test (node) web/js/skill-acc.js: nhóm kỹ năng, EWMA, ngưỡng mẫu, câu gặp lại không ghi, lời khuyên 'ease'/'push', khoá riêng ngôn ngữ đích (espr.js), kill switch.
+// Test (node) web/js/skill-acc.js: nhóm kỹ năng, EWMA, ngưỡng mẫu, câu gặp lại không ghi, lời khuyên 'ease', kill switch.
 import fs from 'node:fs';
 let n = 0, fails = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', m); } };
 const store = {}; const g = { localStorage: { getItem: k => (k in store ? store[k] : null), setItem: (k, v) => { store[k] = String(v); } } };
@@ -14,18 +14,5 @@ S.rec('type', true, 1); ok(S.get('produce').n === 10, 'câu gặp lại (retry>0
 for (let i = 0; i < 20; i++) S.rec('type', true, 0);
 ok(S.get('produce').p > 0.5 && S.advice() === 'ok', 'khá lên → về ok');
 ok(S.get('recog') === null, 'nhóm khác độc lập');
-// Ngôn ngữ đích (espr.js): khoá riêng theo ns, 'push' khi gõ + chọn đều vững, phiên kế đổi tỉ lệ câu gõ/xếp
-ok(S.get('produce', 'es') === null && S.advice('es') === 'ok' && !('vb.skillAcc.es' in store), 'es chưa có mẫu, không lẫn năng lực tiếng Anh');
-for (let i = 0; i < 12; i++) S.rec('type', false, 0, 'es');
-ok(S.advice('es') === 'ease' && S.advice() === 'ok' && JSON.parse(store['vb.skillAcc.es']).produce.n === 12, 'es gõ yếu → ease (khoá vb.skillAcc.es), tiếng Anh giữ ok');
-for (let i = 0; i < 40; i++) { S.rec('type', true, 0, 'fr'); S.rec('mcq', true, 0, 'fr'); }
-ok(S.advice('fr') === 'push' && S.advice('es') === 'ease', 'fr gõ + chọn ≥ 85 % → push');
-for (let i = 0; i < 40; i++) S.rec('type', true, 0, 'pt');
-ok(S.advice('pt') === 'ok', 'push cần cả câu chọn vững (thiếu mẫu chọn → ok)');
-const es = fs.readFileSync('web/js/espr.js', 'utf8');
-ok(/const adv = window\.SkillAcc \? SkillAcc\.advice\(TL\) : 'ok', cp = adv === 'ease' \? 4 : adv === 'push' \? 2 : 3;/.test(es) && /k % cp === cp - 1 && c\.length/.test(es), 'espr pick(): nhịp chia động từ 4/3/2 theo ease/ok/push');
-ok(/out\.length % 3 === 1 && adv !== 'ease' && canBuild\(it\)/.test(es) && /if \(!out\.some\(i => i\[0\] === 'b'\)\)/.test(es), 'ease: chỉ giữ 1 câu xếp bắt buộc');
-ok(/if \(window\.SkillAcc && !S\.wo\) SkillAcc\.rec\(typed \|\| build \? 'type' : 'mcq', ok, 0, TL\);/.test(es), 'espr ghi năng lực theo ngôn ngữ đích (không tính bài từ mới của ngày)');
-ok(/espr: \[[^\]]*'js\/skill-acc\.js'/.test(fs.readFileSync('web/js/bundles.js', 'utf8')), "gói 'espr' nạp skill-acc.js");
-store['vb.noSkillAcc'] = '1'; ok(S.advice('fr') === 'ok', 'kill switch tắt cả thích ứng ngôn ngữ đích'); S.rec('type', false, 0); ok(S.get('produce') === null && S.advice() === 'ok', 'kill switch');
+store['vb.noSkillAcc'] = '1'; S.rec('type', false, 0); ok(S.get('produce') === null && S.advice() === 'ok', 'kill switch');
 console.log(fails ? `✗ ${fails}/${n}` : `✓ skill-acc ${n} kiểm tra`); process.exit(fails ? 1 : 0);
