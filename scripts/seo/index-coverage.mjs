@@ -14,7 +14,7 @@ import { fileURLToPath } from 'url';
 import { SITE, ORIGIN, getToken, call } from './gsc.mjs';
 
 // Tầng index (docs/specs/seo-index-tiers.md): có /data/seo-tiers.json → nhóm theo họ trang trên MỌI tầng (ước tính không tụt giả khi sitemap thu về tầng A)
-// + TIER_A_BUDGET lượt thêm cho tầng A (đánh dấu extra, không tính vào tỉ lệ nhóm để khỏi lệch) → reports/seo/index-status.json tỉ lệ theo tầng.
+// + TIER_A_BUDGET lượt thêm cho tầng mới mở nhất (đủ mẫu ≥ minSample để quyết mở tầng kế) (đánh dấu extra, không tính vào tỉ lệ nhóm để khỏi lệch) → reports/seo/index-status.json tỉ lệ theo tầng.
 export const TIER_A_BUDGET = 150;
 export const BUDGET = 400, MIN_PER = 4, DEADLINE_MIN = Number(process.env.INDEX_DEADLINE_MIN || 9), DROP = 0.25, STALE_DAYS = 9, KEEP = 26;
 const API = 'https://searchconsole.googleapis.com/';
@@ -59,12 +59,13 @@ export function summarize(maps, checked) {
   }
   return { urls, sampled, indexed, estIndexed: est, rate: sampled ? indexed / sampled : null, states, groups, crawl, fetch };
 }
-/** seo-tiers.json → maps theo họ trang (mọi tầng) + maps tầng A + tầng của từng URL. */
+/** seo-tiers.json → maps theo họ trang (mọi tầng) + maps của tầng mới mở nhất (nhận lượt thêm: A khi mới mở, B khi đã mở B…) + tầng từng URL. */
 export function tierMaps(tj, origin = ORIGIN) {
+  const nt = ['A', 'B', 'C'][Math.min(3, Math.max(1, tj.open || 1)) - 1];
   const maps = [], aMaps = [], tierOf = new Map();
   for (const [f, by] of Object.entries(tj.files || {})) {
     const u = t => (by[t] || []).map(p => origin + p); for (const t of Object.keys(by)) for (const x of u(t)) tierOf.set(x, t);
-    maps.push({ sitemap: `${origin}/${f}`, urls: Object.keys(by).flatMap(u) }); if (by.A) aMaps.push({ sitemap: `${origin}/${f}`, urls: u('A') });
+    maps.push({ sitemap: `${origin}/${f}`, urls: Object.keys(by).flatMap(u) }); if (by[nt]) aMaps.push({ sitemap: `${origin}/${f}`, urls: u(nt) });
   }
   return { maps, aMaps, tierOf };
 }

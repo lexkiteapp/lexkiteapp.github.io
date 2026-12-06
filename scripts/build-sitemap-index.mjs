@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import { lastmodStore, mainHash } from './lib/lastmod.mjs';
 import { measure } from './lib/word-depth.mjs';
+import { WORDS_DIR } from './lib/words-r2.mjs';
 const SITE = 'https://lexkite.com/', D = 'dist/';
 const today = new Date().toISOString().slice(0, 10);
 const cur = fs.existsSync(D + 'sitemap.xml') ? fs.readFileSync(D + 'sitemap.xml', 'utf8') : '';
@@ -55,9 +56,10 @@ const TC = fs.existsSync('content/seo/tiers.json') ? JSON.parse(fs.readFileSync(
 const TIERS = ['A', 'B', 'C'];
 export function tierOpen(tc, st, day = today) {
   const t = st && st.tiers || {}, ok = k => t[k] && t[k].sampled >= tc.minSample && t[k].indexed / t[k].sampled >= tc.minRate;
-  const due = Date.parse(day) >= Date.parse(tc.since) + tc.reopenDays * 864e5, flat = st && st.base && t.A && t.A.est != null && t.A.est <= st.base.A;
-  if (due && flat) return 3; // 28 ngày không tăng → mở lại toàn bộ (spec §Rủi ro)
-  let o = Math.max(1, tc.open || 1); while (o < 3 && ok(TIERS[o - 1])) o++;
+  // chốt một chiều: không bao giờ thấp hơn lần trước (st.open) → index không nhấp nháy theo nhiễu mẫu; đồng hồ 28 ngày tính từ mốc đo đầu (base.date)
+  const due = st && st.base && Date.parse(day) >= Date.parse(st.base.date) + tc.reopenDays * 864e5, flat = due && t.A && t.A.est != null && t.A.est <= st.base.A;
+  let o = Math.max(1, tc.open || 1, (st && st.open) || 1); if (flat) return 3; // 28 ngày không tăng → mở lại toàn bộ (spec §Rủi ro)
+  while (o < 3 && ok(TIERS[o - 1])) o++;
   return o;
 }
 let tiered = null;
@@ -69,7 +71,7 @@ if (TC) {
     const loc = (/<loc>([^<]+)<\/loc>/.exec(m[1]) || [])[1], p = loc && '/' + loc.replace(SITE, '');
     if (!p || dup.has(p)) continue; dup.add(p);
     const e = { p, f, b: m[0], l: (/^\/([a-z]{2})\//.exec(p) || [, 'en'])[1] };
-    if (/^sitemap-words-/.test(f) && /\/words\/[^/]+$/.test(p)) { e.d = measure(htmlOf(loc) || htmlOf(loc, 'dist-words/') || '').words; words.push(e); }
+    if (/^sitemap-words-/.test(f) && /\/words\/[^/]+$/.test(p)) { e.d = measure(htmlOf(loc) || htmlOf(loc, WORDS_DIR + '/') || '').words; words.push(e); }
     else { e.c = seen.has(p) ? -1 : (i => i < 0 ? cls.length : i)(cls.findIndex(r => r.test(f + p))); all.push(e); }
   }
   // xen kẽ ngôn ngữ trong cùng lớp: hạng = thứ tự xuất hiện của URL trong (lớp, ngôn ngữ)
@@ -79,12 +81,14 @@ if (TC) {
   const rest = [...all.slice(nA), ...words.slice(TC.cap - nA)], tierOf = new Map([...A.map(e => [e, 'A']), ...rest.slice(0, TC.cap).map(e => [e, 'B']), ...rest.slice(TC.cap).map(e => [e, 'C'])]);
   const NS = 'xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"', out = {}, map = {};
   for (const [e, t] of tierOf) { (out[t] ||= []).push(e.b); ((map[e.f] ||= {})[t] ||= []).push(e.p); }
-  tiered = TIERS.slice(0, open).filter(t => out[t]).map(t => `sitemap-tier-${t.toLowerCase()}.xml`);
-  for (const t of TIERS) if (out[t]) fs.writeFileSync(D + `sitemap-tier-${t.toLowerCase()}.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset ${NS}>\n${out[t].join('\n')}\n</urlset>\n`);
+  const z = words.filter(e => !e.d).length; if (z > words.length * 0.05) throw new Error(`build-sitemap-index: ${z}/${words.length} trang từ không đo được độ dày (thiếu tệp ở dist/ và ${WORDS_DIR}/) – tầng A sẽ sai`);
+  // mở hết (tầng 3) → liệt kê lại sitemap họ trang (mỗi tệp ≤ 50.000 URL), không dồn C vào một tệp; chỉ A, B có tệp tầng
+  tiered = open >= 3 ? null : TIERS.slice(0, open).filter(t => out[t]).map(t => `sitemap-tier-${t.toLowerCase()}.xml`);
+  for (const t of ['A', 'B']) if (out[t]) fs.writeFileSync(D + `sitemap-tier-${t.toLowerCase()}.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset ${NS}>\n${out[t].join('\n')}\n</urlset>\n`);
   for (const t of TIERS) lm[`sitemap-tier-${t.toLowerCase()}.xml`] = (out[t] || []).join('').match(/<lastmod>(\d{4}-\d{2}-\d{2})/g)?.map(x => x.slice(9)).filter(d => d <= today).sort().at(-1) || '';
   fs.mkdirSync(D + 'data', { recursive: true });
   fs.writeFileSync(D + 'data/seo-tiers.json', JSON.stringify({ v: 1, date: today, open, cap: TC.cap, n: Object.fromEntries(TIERS.map(t => [t, (out[t] || []).length])), files: map }));
-  console.log(`· tầng index: mở ${open}/3 · A ${(out.A || []).length} URL (${nA} trang + ${A.length - nA} trang từ) · B ${(out.B || []).length} · C ${(out.C || []).length}`);
+  console.log(`· tầng index: mở ${open}/3 · độ dày 0: ${z}/${words.length} · A ${(out.A || []).length} URL (${nA} trang + ${A.length - nA} trang từ) · B ${(out.B || []).length} · C ${(out.C || []).length}`);
 }
 // Trang từ điển (docs/SEO-DICT-PAGES.md §4): shard sitemap do Worker lexkite-dict phục vụ – chỉ liệt kê khi bộ điều khiển giai đoạn đã mở index (content/dict/stage.json)
 const ST = fs.existsSync('content/dict/stage.json') ? JSON.parse(fs.readFileSync('content/dict/stage.json', 'utf8')) : null;

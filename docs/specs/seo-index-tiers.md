@@ -27,17 +27,18 @@
   10. Trang còn lại.
   11. Bài giao tiếp.
 - Trong cùng một lớp, các ngôn ngữ xen kẽ nhau để cả 15 ngôn ngữ đều có mặt.
-- **Trang từ:** xếp theo `measure().words` của `scripts/lib/word-depth.mjs` (cùng thước đo với cổng độ dày). Bằng độ dày thì xen kẽ ngôn ngữ.
+- **Trang từ:** xếp theo `measure().words` của `scripts/lib/word-depth.mjs` (cùng thước đo với cổng độ dày), đọc từ `dist/` hoặc `dist-words/` (`WORDS_DIR`, các ngôn ngữ ở R2). Bằng độ dày thì xen kẽ ngôn ngữ. Trên 5 % trang từ không đo được → build đỏ, không để tầng A thành bảng chữ cái.
 - **Chia tầng:** A = `cap − words` trang + `words` trang từ. B = `cap` URL kế tiếp. C = phần còn lại.
 - **Tệp xuất:** `dist/data/seo-tiers.json` ghi đường dẫn của từng tầng theo họ sitemap.
 - **Đo:** `scripts/seo/index-coverage.mjs` đọc `/data/seo-tiers.json`.
   - Nhóm theo họ trang trên **mọi** tầng, nên số ước tính không tụt giả khi sitemap thu nhỏ.
-  - Thêm 150 lượt kiểm cho tầng A, đánh dấu `extra` và không tính vào tỉ lệ nhóm.
+  - Thêm 150 lượt kiểm cho tầng mới mở nhất (A, rồi B khi đã mở B), đánh dấu `extra` và không tính vào tỉ lệ nhóm. Nhờ đó tầng mới có đủ ≥ 30 mẫu để quyết mở tầng kế.
   - Ghi `reports/seo/index-status.json` gồm `{date, open, tiers: {A: {urls, sampled, indexed, rate, est}…}, base}`. `base` là số index ước tính của tầng A ở lần đo đầu từ ngày `since`.
 - **Mở tầng** (`tierOpen`, mỗi lần build):
   - Mở thêm tầng B khi tầng A có ≥ `minSample` (30) mẫu và tỉ lệ ≥ `minRate` (0,6). Tầng C theo cùng điều kiện với tầng B.
-  - Không cần sửa tay. `open` trong `tiers.json` là mức sàn.
-- **Mở lại toàn bộ:** khi ngày build ≥ `since` + 28 ngày và `tiers.A.est ≤ base.A`.
+  - **Chốt một chiều:** không bao giờ thấp hơn `open` của lần đo trước (`index-status.json`), nên index không nhấp nháy theo nhiễu mẫu. `open` trong `tiers.json` là mức sàn.
+- **Mở lại toàn bộ:** khi ngày build ≥ `base.date` + 28 ngày (tính từ lần đo đầu sau `since`) và `tiers.A.est ≤ base.A`. Mở hết (tầng 3) thì index liệt kê lại sitemap họ trang (mỗi tệp ≤ 50.000 URL), không dồn tầng C vào một tệp. Chỉ A, B có tệp tầng.
+- **Cổng không bị thu hẹp:** `seo-sitemap.mjs` thấy tệp tầng thì kiểm mọi sitemap họ trang (đủ A+B+C). `live-audit.mjs` thêm các họ trang theo `/data/seo-tiers.json`.
 
 ## Rủi ro
 - **Sitemap họ trang cũ:** Google có thể còn nhớ các sitemap này qua index cũ. Chúng vẫn hợp lệ (URL sống, không noindex) nên không gây lỗi; Google sẽ dần bỏ khi index không liệt kê nữa.
@@ -49,7 +50,8 @@
   - tầng A đúng cap, có trang ưu tiên và trang từ dày nhất;
   - index chỉ liệt kê tầng mở;
   - sitemap họ trang vẫn đủ;
-  - mở tầng ở ngưỡng 60 % và mở lại sau 28 ngày.
+  - mở tầng ở ngưỡng 60 %, chốt một chiều, mở lại sau 28 ngày bằng sitemap họ trang;
+  - seo-sitemap kiểm đủ A+B+C; build đỏ khi không đo được độ dày trang từ.
 - `scripts/test/index-coverage.mjs`: tierMaps, tierSummary, indexStatus.
 - seo-pages, seo-sitemap (đi theo index → kiểm URL của tầng), sitemap-lastmod, sitemap-indexnow giữ nguyên.
 

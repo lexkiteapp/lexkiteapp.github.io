@@ -69,6 +69,7 @@ fs.rmSync(root, { recursive: true, force: true });
 // Tầng index (docs/specs/seo-index-tiers.md): maps mọi tầng, tỉ lệ theo tầng, mốc tầng A, lượt thêm không làm lệch tỉ lệ nhóm
 { const tj = { open: 1, n: { A: 2, B: 1 }, files: { 'sitemap-words-en.xml': { A: ['/en/words/a', '/en/words/b'], B: ['/en/words/c'] } } }, T = I.tierMaps(tj);
   ok(T.maps[0].urls.length === 3 && T.aMaps[0].urls.length === 2 && T.tierOf.get(`${O}/en/words/c`) === 'B', 'tierMaps: họ trang gồm mọi tầng, tầng A riêng, tầng từng URL');
+  ok(I.tierMaps({ ...tj, open: 2 }).aMaps[0].urls.join() === `${O}/en/words/c`, 'tierMaps: đã mở B → lượt thêm dồn cho tầng B (đủ mẫu quyết mở C)');
   const IX = { verdict: 'PASS', coverageState: 'Submitted and indexed' }, NO = { verdict: 'NEUTRAL', coverageState: 'Crawled - currently not indexed' };
   const ck = [{ url: `${O}/en/words/a`, tier: 'A', group: 'words-en', result: IX }, { url: `${O}/en/words/b`, tier: 'A', group: 'words-en', result: NO, extra: true }, { url: `${O}/en/words/c`, tier: 'B', group: 'words-en', result: NO }];
   const ts = I.tierSummary(tj.n, ck); ok(ts.A.sampled === 2 && ts.A.indexed === 1 && ts.A.est === 1 && ts.B.rate === 0, 'tierSummary: tỉ lệ + ước tính theo tầng');
