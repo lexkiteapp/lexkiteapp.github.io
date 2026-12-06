@@ -1,7 +1,16 @@
 {
  "desu-identity": {
   "t": "は ... です: quién o qué es algo",
-  "x": "Pon el tema primero con \"は\" y termina con \"です\" para decir 'X es Y': \"私は田中です\" (Soy Tanaka), \"山田さんは先生です\" (El Sr. Yamada es profesor). です es el 'es/soy/eres' cortés. No cambia según la persona ni el número. Ejemplos: \"学生です\", \"日本人です\"."
+  "x": "Pon el tema primero con \"は\" y termina con \"です\" para decir 'X es Y': \"私は田中です\" (Soy Tanaka), \"山田さんは先生です\" (El Sr. Yamada es profesor). です es el 'es/soy/eres' cortés. No cambia según la persona ni el número. Ejemplos: \"学生です\", \"日本人です\". La negación es ではありません y el pasado es でした. Para preguntar, añade か: \"学生ですか\" (¿Eres estudiante?). Nunca añadas さん a tu propio nombre y no pongas ます después de un sustantivo, porque ます es de los verbos.",
+  "mw": [
+   "ます va con verbos; después de un sustantivo como 学生, el 'ser' cortés es です.",
+   "さん es un título de respeto para otros; nunca lo uses con tu propio nombre."
+  ],
+  "ow": {
+   "ます": "ます es una terminación verbal; después de un sustantivo como 学生, el 'ser' cortés es です.",
+   "ください": "ください sirve para pedir algo; no puede decir quién o qué es alguien.",
+   "します": "します significa 'hacer'; después de un sustantivo no significa 'ser'."
+  }
  },
  "desu-negative": {
   "t": "ではありません / じゃないです: no es",
@@ -17,11 +26,33 @@
  },
  "wa-topic": {
   "t": "は: marcador de tema",
-  "x": "\"は\" (se pronuncia 'wa') marca de qué trata la oración, el tema: \"私は犬が好きです\" (En cuanto a mí, me gustan los perros). Prepara el escenario; después viene el comentario. No lo confundas con el marcador de objeto. Ejemplos: \"今日は寒いです\", \"山田さんは医者です\"."
+  "x": "\"は\" (se pronuncia 'wa') marca de qué trata la oración, el tema: \"私は犬が好きです\" (En cuanto a mí, me gustan los perros). Prepara el escenario; después viene el comentario. No lo confundas con el marcador de objeto. Ejemplos: \"今日は寒いです\", \"山田さんは医者です\". Aunque suena 'wa', siempre se escribe は, nunca わ. Una palabra interrogativa como だれ o 何 no puede ser el tema: pregunta \"だれが来ましたか\" (¿Quién vino?). Cuando el tema ya está claro, a menudo se omite.",
+  "mw": [
+   "La partícula se pronuncia 'wa', pero siempre se escribe は, nunca わ.",
+   "Una palabra interrogativa no puede ser el tema; lleva が."
+  ],
+  "ow": {
+   "を": "を marca el objeto de un verbo; aquí el sustantivo es de lo que habla la frase.",
+   "に": "に marca un momento, un destino o un lugar de existencia, no el tema.",
+   "で": "で marca el lugar o el medio de una acción, no el tema.",
+   "へ": "へ marca la dirección de un movimiento; en la frase nada se mueve.",
+   "と": "と significa 'y' o 'con'; no puede introducir el tema."
+  }
  },
  "mo-also": {
   "t": "も: también",
-  "x": "\"も\" reemplaza a は, が o を para decir 'también': \"田中さんも学生です\" (El Sr. Tanaka también es estudiante). A menudo sustituye a を y が, pero después de に, で y と se añade: \"ここにも\". Ejemplos: \"私も行きます\", \"これも好きです\"."
+  "x": "\"も\" reemplaza a は, が o を para decir 'también': \"田中さんも学生です\" (El Sr. Tanaka también es estudiante). A menudo sustituye a を y が, pero después de に, で y と se añade: \"ここにも\". Ejemplos: \"私も行きます\", \"これも好きです\". Nunca la acumules sobre は, が o を: di \"私も\", no \"私もは\". Después de に, で y と se añade a la partícula: \"ここにも\", \"公園でも\". Tras una palabra interrogativa en una frase negativa, も significa 'ningún', que es otro punto gramatical.",
+  "mw": [
+   "も sustituye a は; las dos partículas nunca van juntas.",
+   "も sustituye a を; をも no se usa en el japonés cotidiano."
+  ],
+  "ow": {
+   "を": "を solo marca un objeto; no añade el sentido de 'también'.",
+   "に": "に marca un momento o un lugar; no significa 'también'.",
+   "で": "で marca un lugar o un medio, no 'también'.",
+   "が": "が marca un sujeto y no añade el sentido de 'también'.",
+   "へ": "へ marca una dirección; no significa 'también'."
+  }
  },
  "no-possessive": {
   "t": "の: posesión y atribución",
@@ -29,11 +60,33 @@
  },
  "ga-subject": {
   "t": "が: sujeto, gustos y habilidades",
-  "x": "\"が\" marca el sujeto gramatical, la información nueva y el objeto de los sentimientos y las habilidades: \"私は猫が好きです\" (Me gustan los gatos), \"兄は料理が上手です\". Úsalo con 好き, 嫌い, 上手, 下手, ある e いる. Ejemplos: \"水が飲みたいです\", \"誰が来ますか\"."
+  "x": "\"が\" marca el sujeto gramatical, la información nueva y el objeto de los sentimientos y las habilidades: \"私は猫が好きです\" (Me gustan los gatos), \"兄は料理が上手です\". Úsalo con 好き, 嫌い, 上手, 下手, ある e いる. Ejemplos: \"水が飲みたいです\", \"誰が来ますか\". Una palabra interrogativa nunca va seguida de は; lleva が, y la respuesta también: \"田中さんが来ます\" (Viene el señor Tanaka). Con 好き, 嫌い y 上手, la persona suele llevar は y el objeto del sentimiento, が.",
+  "mw": [
+   "好き es un adjetivo, así que lo que te gusta lleva が, no を.",
+   "Una palabra interrogativa que hace de sujeto siempre lleva が, y su respuesta también."
+  ],
+  "ow": {
+   "を": "を marca el objeto de un verbo de acción; el sujeto, o el objeto de 好き, 上手 o 怖い, lleva が.",
+   "に": "に marca un momento o un destino, no el sujeto ni el objeto de un sentimiento.",
+   "で": "で marca el lugar o el medio de una acción, no el sujeto.",
+   "へ": "へ marca la dirección de un movimiento, no el sujeto.",
+   "と": "と significa 'y' o 'con'; no puede marcar el sujeto."
+  }
  },
  "wo-object": {
   "t": "を: objeto directo",
-  "x": "\"を\" marca el objeto directo, aquello sobre lo que recae la acción: \"パンを食べます\" (Como pan). Se pronuncia 'o'. Pon el objeto antes del verbo. Verbos como 行く no llevan を para el destino; usa に o へ. Ejemplos: \"水を飲みます\", \"本を読みます\"."
+  "x": "\"を\" marca el objeto directo, aquello sobre lo que recae la acción: \"パンを食べます\" (Como pan). Se pronuncia 'o'. Pon el objeto antes del verbo. Verbos como 行く no llevan を para el destino; usa に o へ. Ejemplos: \"水を飲みます\", \"本を読みます\". Aunque suena 'o', la partícula siempre se escribe を, nunca お. Muchos principiantes dicen \"学校を行きます\", pero un destino necesita に o へ: \"学校に行きます\" (Voy a la escuela). En el habla informal を a veces se omite, pero mantenla en frases corteses.",
+  "mw": [
+   "Un destino lleva に o へ; を marca aquello sobre lo que recae la acción.",
+   "La partícula suena 'o', pero siempre se escribe を, nunca お."
+  ],
+  "ow": {
+   "が": "が marca el sujeto; lo que se come, se lee o se compra es el objeto.",
+   "に": "に marca un momento o un destino, no aquello sobre lo que recae la acción.",
+   "で": "で marca el lugar o el medio de una acción; el objeto necesita を.",
+   "へ": "へ marca la dirección de un movimiento, no el objeto de un verbo.",
+   "の": "の une dos sustantivos; no puede unir un sustantivo con un verbo."
+  }
  },
  "ni-time": {
   "t": "に: momento puntual",
@@ -41,11 +94,30 @@
  },
  "ni-destination": {
   "t": "に / へ: destino",
-  "x": "\"に\" y \"へ\" (se pronuncia 'e') marcan adónde vas, vienes o regresas: \"学校へ行きます\" (Voy a la escuela). Ambos son correctos; に es más común al hablar. Úsalos con 行く, 来る y 帰る. Ejemplos: \"日本へ来ました\", \"家に帰ります\"."
+  "x": "\"に\" y \"へ\" (se pronuncia 'e') marcan adónde vas, vienes o regresas: \"学校へ行きます\" (Voy a la escuela). Ambos son correctos; に es más común al hablar. Úsalos con 行く, 来る y 帰る. Ejemplos: \"日本へ来ました\", \"家に帰ります\". へ se pronuncia 'e', pero se escribe へ, nunca え. へ resalta la dirección y に el punto de llegada, aunque en la mayoría de las frases cotidianas sirven las dos. No uses で para el lugar al que vas: \"学校で行きます\" es incorrecto; di 学校に行きます.",
+  "mw": [
+   "で marca dónde ocurre una acción; el lugar al que vas lleva に o へ.",
+   "La partícula se pronuncia 'e', pero siempre se escribe へ, nunca え."
+  ],
+  "ow": {
+   "を": "を marca el objeto de una acción; el lugar al que vas, vienes o vuelves lleva に o へ.",
+   "で": "で marca dónde ocurre una acción, no adónde vas.",
+   "が": "が marca el sujeto, no un destino."
+  }
  },
  "de-place": {
   "t": "で: lugar de la acción",
-  "x": "\"で\" marca el lugar donde ocurre una acción: \"図書館で勉強します\" (Estudio en la biblioteca). Para la existencia usa en cambio に + あります/います. Ejemplos: \"レストランで食べます\", \"公園で遊びます\"."
+  "x": "\"で\" marca el lugar donde ocurre una acción: \"図書館で勉強します\" (Estudio en la biblioteca). Para la existencia usa en cambio に + あります/います. Ejemplos: \"レストランで食べます\", \"公園で遊びます\". Pregúntate qué hace el verbo: para una acción como comer, estudiar o comprar, el lugar lleva で; para simplemente estar en un sitio con あります o います, lleva に: \"公園にベンチがあります\" (Hay un banco en el parque). で también marca una herramienta o un medio, que es otro punto.",
+  "mw": [
+   "Estudiar es una acción, así que su lugar lleva で; に es para existencia y destinos.",
+   "あります y います expresan existencia, así que el lugar lleva に, no で."
+  ],
+  "ow": {
+   "を": "を marca el objeto del verbo; el lugar donde ocurre la acción lleva で.",
+   "が": "が marca el sujeto; el lugar de una acción se marca con で.",
+   "は": "は convierte el lugar en tema y pierde el sentido de 'en'; aquí necesitas で.",
+   "へ": "へ marca la dirección de un movimiento; comer, jugar o comprar ocurre en un lugar, con で."
+  }
  },
  "de-means": {
   "t": "で: medio e instrumento",
@@ -77,7 +149,19 @@
  },
  "aru-iru": {
   "t": "ある e いる: existencia",
-  "x": "Dos verbos dicen 'hay': \"ある\" para cosas y plantas, \"いる\" para personas y animales. \"庭に猫がいます\" (Hay un gato en el jardín), \"机の上に本があります\". Las formas negativas son \"ありません\" e \"いません\". Ejemplos: \"犬がいます\", \"お金があります\"."
+  "x": "Dos verbos dicen 'hay': \"ある\" para cosas y plantas, \"いる\" para personas y animales. \"庭に猫がいます\" (Hay un gato en el jardín), \"机の上に本があります\". Las formas negativas son \"ありません\" e \"いません\". Ejemplos: \"犬がいます\", \"お金があります\". Una prueba sencilla: si puede moverse por sí mismo, usa いる; si no, usa ある. Los peces y los insectos llevan いる, mientras que los árboles y las flores llevan ある. El lugar lleva に y la cosa lleva が: \"部屋にテレビがあります\" (Hay una tele en la habitación).",
+  "mw": [
+   "Los animales y las personas se mueven por sí mismos, así que llevan います.",
+   "Las cosas y las plantas no se mueven por sí mismas, así que llevan あります."
+  ],
+  "ow": {
+   "あります": "あります es para cosas y plantas; las personas y los animales llevan います.",
+   "ません": "ません es solo una terminación verbal; necesita una raíz como あり o い.",
+   "します": "します significa 'hacer'; no dice que algo esté allí.",
+   "います": "います es para personas y animales; cosas como los libros llevan あります.",
+   "きます": "きます significa 'venir'; no expresa existencia.",
+   "ききます": "ききます significa 'escuchar' o 'preguntar'; no expresa existencia."
+  }
  },
  "location-ni-aru": {
   "t": "lugar に cosa が あります",
@@ -97,7 +181,16 @@
  },
  "mashita-past": {
   "t": "ました: pasado cortés",
-  "x": "Cambia ます por \"ました\" para el pasado cortés: \"昨日、友達に会いました\" (Ayer me encontré con un amigo). Indica una acción terminada. Suele ir acompañado de palabras de tiempo como 昨日, 先週 y 去年. Ejemplos: \"食べました\", \"見ました\"."
+  "x": "Cambia ます por \"ました\" para el pasado cortés: \"昨日、友達に会いました\" (Ayer me encontré con un amigo). Indica una acción terminada. Suele ir acompañado de palabras de tiempo como 昨日, 先週 y 去年. Ejemplos: \"食べました\", \"見ました\". Fórmalo a partir de la forma ます: quita ます y añade ました, así 食べる pasa a 食べます y luego a \"食べました\". Nunca lo unas a la forma de diccionario. El pasado negativo es ませんでした, y ましょう es una invitación, no un pasado. Igual que ます, no cambia para yo, tú o ellos.",
+  "mw": [
+   "昨日 se refiere al pasado, así que el verbo debe terminar en ました.",
+   "ました se une a la raíz de ます (食べ), no a la forma de diccionario 食べる."
+  ],
+  "ow": {
+   "ます": "ます es presente o futuro; una acción terminada en el pasado necesita ました.",
+   "ません": "ません es el presente negativo 'no hago'; la frase describe algo que ya pasó.",
+   "ましょう": "ましょう significa 'vamos a'; invita y no puede describir una acción pasada."
+  }
  },
  "masendeshita-past-neg": {
   "t": "ませんでした: pasado negativo cortés",
@@ -113,7 +206,19 @@
  },
  "tai-want": {
   "t": "たい: querer hacer",
-  "x": "Cambia ます por \"たい\" para decir que quieres hacer algo: \"日本へ行きたいです\" (Quiero ir a Japón). Se comporta como un adjetivo en い: \"行きたくないです\" (No quiero ir). El objeto puede llevar を o が. Ejemplos: \"食べたいです\", \"寝たいです\"."
+  "x": "Cambia ます por \"たい\" para decir que quieres hacer algo: \"日本へ行きたいです\" (Quiero ir a Japón). Se comporta como un adjetivo en い: \"行きたくないです\" (No quiero ir). El objeto puede llevar を o が. Ejemplos: \"食べたいです\", \"寝たいです\". Únelo a la raíz de ます: 行きます pasa a \"行きたいです\". Como un adjetivo en い, su negación es \"たくないです\", nunca たいじゃないです. Úsalo para tus propios deseos o para preguntar a un amigo; preguntar a un superior \"飲みたいですか\" suena demasiado directo.",
+  "mw": [
+   "たい se une a la raíz de ます (行き), no a la forma de diccionario 行く.",
+   "たい se conjuga como un adjetivo en い: su negación es たくない, no たいじゃない."
+  ],
+  "ow": {
+   "ます": "ます no puede ir seguido de です; para decir 'querer' usa たい.",
+   "ない": "ない es la negación llana y no se une así a la raíz de ます.",
+   "たく": "たく debe ir seguido de ない; solo, antes de です, usa たい.",
+   "ました": "ました no puede ir seguido de です; 'querer' es たい.",
+   "たい": "たい no puede ir seguido directamente de ない; la negación cambia い por く: たくない.",
+   "ません": "ません no puede ir seguido de ない; la negación de たい es たくない."
+  }
  },
  "te-kudasai": {
   "t": "てください: por favor, haz",

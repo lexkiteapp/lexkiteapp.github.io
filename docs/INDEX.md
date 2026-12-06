@@ -151,7 +151,7 @@
 - [target-gap](specs/target-gap-es-fr-pt.md) — Còn thiếu es/fr/pt.
 - [japanese-course](specs/japanese-course.md) — Khóa tiếng Nhật (tl `ja`, JLPT N5→N1) cho 14 ngôn ngữ: cùng engine es/fr, đặc thù chữ viết ở `scripts/target/ja-kana.mjs` (kana → romaji/IPA, mora, furigana, chấm IME), 8 đợt W0–W7; đọc khi đụng `content/target/ja/`.
 - [japanese-exam-w5](specs/japanese-exam-w5.md) — W5 luyện theo định dạng JLPT N5→N1 (spec, chờ duyệt); đọc khi làm thi thử tiếng Nhật
-- [korean-course](specs/korean-course.md) — Khóa tiếng Hàn (tl `ko`, TOPIK 1→6): như es/fr/ja, đặc thù ở `ko-hangul.mjs`; đọc khi đụng `content/target/ko/`.
+- [korean-course](specs/korean-course.md) — Khóa tiếng Hàn (tl `ko`, TOPIK 1→6): như es/fr/ja, đặc thù ở `ko-hangul.mjs`; đọc khi đụng `content/target/ko/`. 6 phần: [g6](specs/grammar-6part-tl.md).
 - [german-course](specs/german-course.md) · [chinese](specs/chinese-course.md) · [finnish](specs/finnish-course.md) — khóa de/zh/fi; đọc khi đụng content/target/<tl>
 - [spanish-exam-w5](specs/spanish-exam-w5.md) — W5 luyện định dạng DELE/SIELE (spec + trạng thái đợt 1); đọc khi làm thi thử TBN
 - [content-private](specs/content-private.md) — Chuyển đề/lời giải/bài học/kho từ sang repo private lexkite-content ($0, runner public + deploy key, fixtures, cổng chống lộ); đọc khi: sửa dữ liệu nội dung, workflow sinh nội dung, build/deploy hoặc job đỏ content-leak

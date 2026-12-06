@@ -1,0 +1,28 @@
+{
+ "tl": "ja",
+ "points": 302,
+ "migrated": 10,
+ "passing": 10,
+ "notMigrated": 292,
+ "exercises": {
+  "rule": "≥ 8 bài, ≥ 7 dạng (chỉ báo cáo – máy bài tập ja mới có dạng cloze)",
+  "met": 0,
+  "ofMigrated": 10,
+  "typesAvailable": [
+   "cloze"
+  ]
+ },
+ "migratedIds": [
+  "desu-identity",
+  "wa-topic",
+  "mo-also",
+  "ga-subject",
+  "wo-object",
+  "ni-destination",
+  "de-place",
+  "aru-iru",
+  "mashita-past",
+  "tai-want"
+ ],
+ "errors": 0
+}
