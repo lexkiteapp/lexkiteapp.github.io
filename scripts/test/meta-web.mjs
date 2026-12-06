@@ -33,7 +33,7 @@ function client(ls, { region = 'eea', nav = {}, cfg = '123456789012345', lang = 
   const doc = { readyState: 'complete', documentElement: { lang }, cookie: '_fbp=fb.1.1700000000000.1234567890', head: { appendChild: s => { calls.scripts.push(s.src); setTimeout(() => s.onload && s.onload(), 0); } },
     body: { appendChild: e => { banner = e; calls.banner++; } }, getElementById: () => banner, createElement: () => el(), dispatchEvent() {} };
   const g = { addEventListener: (t, f) => { calls.listeners[t] = f; }, requestIdleCallback: f => f(), location: { search: '', origin: 'https://lexkite.com', pathname: '/en/', protocol: 'https:' } }; g.self = g;
-  const fetchF = async u => { calls.fetches.push(u); return u === '/api/rg' ? { ok: !!region, json: async () => ({ r: region }) } : { ok: true, json: async () => (cfg ? { meta_pixel: cfg } : {}) }; };
+  const fetchF = async u => { calls.fetches.push(u); if (/^\/js\/mp\/[a-z]{2}\.json$/.test(u)) return { ok: true, json: async () => ['q', 'n', 'a', 'x', 'o', 'k', 'p'] }; return u === '/api/rg' ? { ok: !!region, json: async () => ({ r: region }) } : { ok: true, json: async () => (cfg ? { meta_pixel: cfg } : {}) }; };
   vm.runInNewContext(rd('web/js/meta-pixel.js'), { self: g, document: doc, fetch: fetchF, Date, JSON, Array, Uint8Array, localStorage: { getItem: k => (k in ls ? ls[k] : null), setItem: (k, v) => { ls[k] = v; } },
     navigator: { sendBeacon: (u, b) => { calls.beacons.push(JSON.parse(b)); return true; }, ...nav }, crypto: { getRandomValues: a => a.fill(7) }, setTimeout: f => f(), location: g.location, URL, Event: class {} }, { filename: 'meta-pixel.js' });
   return { g, calls, ls, banner: () => banner };

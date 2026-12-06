@@ -500,7 +500,7 @@
       if (apple) { p.addScope('email'); p.addScope('name'); if (window.I18N) p.setCustomParameters({ locale: I18N.lang() }); } else { p.setCustomParameters({ prompt: 'select_account' }); if (driveOn()) p.addScope(DS); } // quyền Drive hỏi 1 lần, ngay ở màn đăng nhập Google
       signing = true;
       const res = await firebase.auth().signInWithPopup(p);
-      if (res && res.additionalUserInfo && res.additionalUserInfo.isNewUser) window.dispatchEvent(new Event('lexkite:signup')); // đo đăng ký mới (meta-pixel.js, chỉ khi người dùng bật đo Meta)
+      if (res && res.additionalUserInfo && res.additionalUserInfo.isNewUser) window.dispatchEvent(new Event('lexkite:signup'));
       if (driveOn()) await takeTok(res);
     } catch (e) {
       if (e && e.code === 'auth/popup-blocked') { signing = false; const rp = via === 'apple' && appleOn() ? new firebase.auth.OAuthProvider('apple.com') : new firebase.auth.GoogleAuthProvider(); if (!(via === 'apple' && appleOn())) { rp.setCustomParameters({ prompt: 'select_account' }); if (driveOn()) rp.addScope(DS); } return firebase.auth().signInWithRedirect(rp); }

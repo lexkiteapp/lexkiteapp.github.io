@@ -22,3 +22,5 @@ Dữ liệu gửi Meta: tên sự kiện, URL không query/fragment (chỉ lexki
 
 ## Máy gác
 `node scripts/test/meta-web.mjs` (trong `npm test`): không đồng ý/DNT/GPC/bé/lớp/cờ trống = 0 mạng; dedup event_id; không PII; URL sạch; CSP; chính sách nêu Meta Pixel + `_fbp`.
+
+- Chữ banner 15 ngôn ngữ nằm ở `web/js/mp/<lang>.json` (chỉ tải đúng một ngôn ngữ, giữ ngân sách byte người học; add-on loại cả thư mục).
