@@ -111,12 +111,14 @@ for (const tl of TLS) {
   Object.assign(TLM[tl], { grammarAll: (jr(`${d}/grammar-inventory.json`)?.points || []).length,
     deep: Object.values(gx).filter(v => String(v?.x ?? v?.[1] ?? '').length >= 400).length, // giải thích đủ sâu (≥ 400 ký tự: quy tắc + ví dụ + lỗi hay gặp)
     extr: W.filter(w => w.exTr && Object.values(w.exTr).filter(Boolean).length >= 15).length, // câu ví dụ có bản dịch 15 ngôn ngữ
-    stories: Array.isArray(st) ? st.length : (st?.stories || []).length });
+    stories: Array.isArray(st) ? st.length : (st?.stories || []).length,
+    g6: jr(`reports/grammar-6part-${tl}.json`)?.passing || 0 }); // bài ngữ pháp đủ 6 phần (docs/specs/grammar-6part-tl.md; cổng grammar-6part.mjs ghi báo cáo)
 }
 const parityParts = tl => [['từ qua cổng (C1)', TLM[tl].words, PSTD.words, 15], ['điểm ngữ pháp A1–C2', TLM[tl].grammarAll, PSTD.grammar, 8],
   ['bài tập ngữ pháp (10/điểm)', TLM[tl].drills, PSTD.drills, 15], ['giải thích ngữ pháp sâu (≥ 400 ký tự)', TLM[tl].deep, PSTD.deep, 12, 1],
   ['câu ví dụ dịch 15 ngôn ngữ', TLM[tl].extr, PSTD.extr, 10, 1], ['truyện ngắn có câu hỏi', TLM[tl].stories, PSTD.stories, 10, 1],
-  ['cuộc gọi AI', TLM[tl].calls, PSTD.calls, 10], ['chủ đề phát âm', TLM[tl].pron, PSTD.pron, 5], ['mục Can-do A1–C2', TLM[tl].cando, PSTD.cando, 5]];
+  ['cuộc gọi AI', TLM[tl].calls, PSTD.calls, 10], ['chủ đề phát âm', TLM[tl].pron, PSTD.pron, 5], ['mục Can-do A1–C2', TLM[tl].cando, PSTD.cando, 5],
+  ['bài ngữ pháp đủ 6 phần (báo cáo, trọng số 0)', TLM[tl].g6, PSTD.grammar, 0, 1]];
 const AREAS = {
   vocab: { name: 'Kho từ', err: ERR.vocab, items: n('Từ vựng (mục)'), gate: lexOk, parts: [
     ['từ#loại duy nhất', NV, VSTD, 25], ['IPA·nghĩa·định nghĩa·ví dụ·CEFR', (has(1) + has(3) + has(4) + has(5) + has(8)) / 5 * NV, NV, 20],

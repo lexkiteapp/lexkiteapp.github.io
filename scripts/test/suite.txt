@@ -355,6 +355,9 @@ node scripts/content-qa/lkf-check.mjs
 node scripts/content-qa/lkf-check.mjs --tl ko
 node scripts/content-qa/lkf-check.mjs --tl ja
 node scripts/test/lkf.mjs
+node scripts/content-qa/grammar-6part.mjs --tl ko
+node scripts/content-qa/grammar-6part.mjs --tl ja
+node scripts/test/grammar-6part.mjs
 node scripts/content-qa/grammar-map-check.mjs
 node scripts/target/drill-pack.mjs --check
 node scripts/target/drill-pack.mjs --tl fr --check

@@ -41,7 +41,28 @@
    "example": "저는 학생이에요.",
    "example_en": "I am a student.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침○) + 이에요 · N(받침×) + 예요",
+   "mistakes": [
+    {
+     "wrong": "저는 학생예요.",
+     "right": "저는 학생이에요."
+    },
+    {
+     "wrong": "저는 학생 안 이에요.",
+     "right": "저는 학생이 아니에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 학생이에요.",
+     "en": "I am a student."
+    },
+    {
+     "s": "제 친구는 가수예요.",
+     "en": "My friend is a singer."
+    }
+   ]
   },
   {
    "id": "topic-eun-neun",
@@ -52,7 +73,28 @@
    "example": "저는 한국 사람이에요.",
    "example_en": "I am Korean.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침○) + 은 · N(받침×) + 는",
+   "mistakes": [
+    {
+     "wrong": "책는 재미있어요.",
+     "right": "책은 재미있어요."
+    },
+    {
+     "wrong": "누구는 왔어요?",
+     "right": "누가 왔어요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 한국 사람이에요.",
+     "en": "I am Korean."
+    },
+    {
+     "s": "오늘은 바빠요.",
+     "en": "Today I am busy."
+    }
+   ]
   },
   {
    "id": "subject-i-ga",
@@ -63,7 +105,28 @@
    "example": "비가 와요.",
    "example_en": "It is raining.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침○) + 이 · N(받침×) + 가 (저 → 제가, 나 → 내가, 누구 → 누가)",
+   "mistakes": [
+    {
+     "wrong": "저가 했어요.",
+     "right": "제가 했어요."
+    },
+    {
+     "wrong": "누구가 왔어요?",
+     "right": "누가 왔어요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 와요.",
+     "en": "It is raining."
+    },
+    {
+     "s": "날씨가 좋아요.",
+     "en": "The weather is nice."
+    }
+   ]
   },
   {
    "id": "object-eul-reul",
@@ -74,7 +137,28 @@
    "example": "저는 물을 마셔요.",
    "example_en": "I drink water.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침○) + 을 · N(받침×) + 를 + V",
+   "mistakes": [
+    {
+     "wrong": "저는 물를 마셔요.",
+     "right": "저는 물을 마셔요."
+    },
+    {
+     "wrong": "저는 개가 좋아해요.",
+     "right": "저는 개를 좋아해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 물을 마셔요.",
+     "en": "I drink water."
+    },
+    {
+     "s": "영화를 봐요.",
+     "en": "I watch a movie."
+    }
+   ]
   },
   {
    "id": "place-e",
@@ -85,7 +169,28 @@
    "example": "저는 서울에 살아요.",
    "example_en": "I live in Seoul.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(장소·시간) + 에 + 있다 / 없다 / 가다 / 오다",
+   "mistakes": [
+    {
+     "wrong": "내일에 가요.",
+     "right": "내일 가요."
+    },
+    {
+     "wrong": "도서관에 공부해요.",
+     "right": "도서관에서 공부해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 서울에 살아요.",
+     "en": "I live in Seoul."
+    },
+    {
+     "s": "세 시에 만나요.",
+     "en": "Let's meet at three."
+    }
+   ]
   },
   {
    "id": "place-eseo",
@@ -96,7 +201,28 @@
    "example": "도서관에서 공부해요.",
    "example_en": "I study at the library.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(장소) + 에서 + V(동작) · N(출발점) + 에서 + 오다",
+   "mistakes": [
+    {
+     "wrong": "지금 집에서 있어요.",
+     "right": "지금 집에 있어요."
+    },
+    {
+     "wrong": "식당에 점심을 먹어요.",
+     "right": "식당에서 점심을 먹어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "도서관에서 공부해요.",
+     "en": "I study at the library."
+    },
+    {
+     "s": "베트남에서 왔어요.",
+     "en": "I came from Vietnam."
+    }
+   ]
   },
   {
    "id": "exist-itda-eopda",
@@ -107,7 +233,28 @@
    "example": "집에 고양이가 있어요.",
    "example_en": "There is a cat at home.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(장소) + 에 + N + 이 / 가 + 있어요 / 없어요",
+   "mistakes": [
+    {
+     "wrong": "집에 고양이가 안 있어요.",
+     "right": "집에 고양이가 없어요."
+    },
+    {
+     "wrong": "교실에 학생을 없어요.",
+     "right": "교실에 학생이 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "집에 고양이가 있어요.",
+     "en": "There is a cat at home."
+    },
+    {
+     "s": "화장실이 어디에 있어요?",
+     "en": "Where is the restroom?"
+    }
+   ]
   },
   {
    "id": "have-itda",
@@ -140,7 +287,28 @@
    "example": "저는 한국어를 공부해요.",
    "example_en": "I study Korean.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 하다 → N + 해요",
+   "mistakes": [
+    {
+     "wrong": "저는 매일 공부하요.",
+     "right": "저는 매일 공부해요."
+    },
+    {
+     "wrong": "도서관이 조용하어요.",
+     "right": "도서관이 조용해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 한국어를 공부해요.",
+     "en": "I study Korean."
+    },
+    {
+     "s": "주말에 뭐 해요?",
+     "en": "What do you do on weekends?"
+    }
+   ]
   },
   {
    "id": "negation-an",
@@ -151,7 +319,28 @@
    "example": "저는 커피를 안 마셔요.",
    "example_en": "I don't drink coffee.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "안 + V / A · N + 안 + 하다",
+   "mistakes": [
+    {
+     "wrong": "저는 주말에 안 공부해요.",
+     "right": "저는 주말에 공부 안 해요."
+    },
+    {
+     "wrong": "저는 그 사람을 안 알아요.",
+     "right": "저는 그 사람을 몰라요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 커피를 안 마셔요.",
+     "en": "I don't drink coffee."
+    },
+    {
+     "s": "오늘은 안 추워요.",
+     "en": "It isn't cold today."
+    }
+   ]
   },
   {
    "id": "negation-ji-anayo",
@@ -371,7 +560,28 @@
    "example": "저는 한국에 가고 싶어요.",
    "example_en": "I want to go to Korea.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(어간) + 고 싶어요 · (다른 사람) V(어간) + 고 싶어 해요",
+   "mistakes": [
+    {
+     "wrong": "동생은 자고 싶어요.",
+     "right": "동생은 자고 싶어 해요."
+    },
+    {
+     "wrong": "물을 마셔고 싶어요.",
+     "right": "물을 마시고 싶어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 한국에 가고 싶어요.",
+     "en": "I want to go to Korea."
+    },
+    {
+     "s": "떡볶이를 먹고 싶어요.",
+     "en": "I want to eat tteokbokki."
+    }
+   ]
   },
   {
    "id": "please-juseyo",
