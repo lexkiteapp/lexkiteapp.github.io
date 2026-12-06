@@ -54,7 +54,7 @@ ok(statusOf([{ id: 'size-budget', ok: false }, { id: 'fmt', ok: true }], 'abcdef
   ok(/recheck: async sha/.test(g) && /withRecheck/.test(g) && /RECHECK_CONTEXT\) continue/.test(g), 'required-gate gọi merge-recheck và không đếm status của nó như check PR');
   ok(/grep -qE '\^\(scripts\/ci\/cheap/.test(w) && /CH=scripts\/ci\/cheap\.mjs/.test(w), 'merge-recheck: PR sửa chính cổng đo → đo bằng mã của PR (bước không token)');
   ok(/steps\.post\.outcome == 'failure'/.test(w) && /context=merge-recheck/.test(w), 'merge-recheck: mã đo hỏng → status dự phòng, không treo pending');
-  { // cheap.mjs chạy từ bản main chép ra RUNNER_TEMP: mọi import tương đối phải nằm trong scripts/{ci,lib} và workflow phải chép CẢ cây (26/11 + 08/12 ERR_MODULE_NOT_FOUND) – R3: một lệnh git archive, không liệt kê tay
+  { // cheap.mjs chạy từ bản main chép ra RUNNER_TEMP: mọi import tương đối phải nằm trong scripts/{ci,lib} và workflow phải chép CẢ cây (26/11 + 06/12 ERR_MODULE_NOT_FOUND) – R3: một lệnh git archive, không liệt kê tay
     ok(/git archive "\$MAIN" scripts\/ci scripts\/lib \| tar -x -C "\$RUNNER_TEMP\/gate"/.test(w), 'merge-recheck chép cả cây scripts/{ci,lib} từ main');
     const rel = [...fs.readFileSync('scripts/ci/cheap.mjs', 'utf8').matchAll(/^import .*from '(\.{1,2}\/[\w./-]+)'/gm)].map(m => path.posix.normalize('scripts/ci/' + m[1]));
     for (const r of rel) ok(/^scripts\/(ci|lib)\//.test(r) && fs.existsSync(r), 'cheap.mjs: import tương đối nằm trong cây được chép', r);

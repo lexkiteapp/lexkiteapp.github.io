@@ -27,7 +27,7 @@ async function main() {
   if (!repo || !tok) { console.error('thiếu GITHUB_REPOSITORY / GITHUB_TOKEN'); process.exit(2); }
   if (!dry && await yieldToGate(tok)) return;
   const api = async (p, init = {}) => { const r = await ghFetch(`https://api.github.com/repos/${repo}${p}`, { ...init, headers: { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json' } }); return { status: r.status, json: await r.json().catch(() => ({})) }; };
-  const R = `https://api.github.com/repos/${repo}`, H = { headers: { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json' } }, list = (p, key) => ghList(R + p, key, H);   // R3: luôn mảng hoặc GhError (08/12: `(…json || []).filter is not a function` khi API trả {message})
+  const R = `https://api.github.com/repos/${repo}`, H = { headers: { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json' } }, list = (p, key) => ghList(R + p, key, H);   // R3: luôn mảng hoặc GhError (06/12: `(…json || []).filter is not a function` khi API trả {message})
   const heavy = heavyFiles(), since = Date.now() - 3 * 864e5, cache = new Map();
   const redOf = async f => { if (!cache.has(f)) cache.set(f, mainRed(await list(`/actions/workflows/${f}/runs?branch=main&event=push&status=completed&per_page=5`, 'workflow_runs'))); return cache.get(f); };
   const prs = (await list('/pulls?state=open&sort=updated&direction=desc&per_page=50')).filter(p => Date.parse(p.updated_at) >= since);
