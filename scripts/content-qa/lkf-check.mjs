@@ -5,7 +5,11 @@
 //    không chứa cụm đặc trưng của bộ mô tả đã xuất bản – CONTENT-RULES §1).
 // 2) content/framework/lo-map.json: mọi `lo` trỏ tới mục tiêu có thật, cấp mục tiêu lệch cấp nội dung ≤ 1 bậc gốc, không có mục thừa
 //    (khoá không còn trong dữ liệu), độ phủ từng nhóm và toàn bộ ≥ 95 %.
+// 3) --tl <ngôn ngữ đích> (docs/GAP-JA-KO.md §8, lô 2): cùng khung, nhóm theo `tl` – mọi điểm ngữ pháp content/target/<tl>/grammar-inventory.json
+//    có `lo` trong content/target/<tl>/lo-map.json (cùng luật: tồn tại, lệch cấp ≤ 1 bậc, không khoá thừa, phủ ≥ 95 %) và lớp can-do
+//    dùng lại dữ liệu sẵn có: can_do_en của điểm ("Can …") + cando.json đủ 15 ngôn ngữ (phủ ≥ 95 %). Không đọc kho en.
 // Dùng: node scripts/content-qa/lkf-check.mjs            → kiểm + ghi reports/lkf-coverage.json
+//       node scripts/content-qa/lkf-check.mjs --tl ko    → kiểm nhóm ko + ghi reports/lkf-coverage-ko.json
 //       node scripts/content-qa/lkf-check.mjs --suggest  → (tầng 0) điền `lo` gợi ý theo luật cho mục CHƯA gắn rồi kiểm; không ghi đè mục đã gắn tay
 import fs from 'node:fs';
 import path from 'node:path';
@@ -14,7 +18,10 @@ import { loadAllPlus, key } from '../lexicon/lib.mjs';
 
 const P = f => path.resolve(ROOT, f), rd = f => fs.readFileSync(P(f), 'utf8'), ex = f => fs.existsSync(P(f));
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; }; // --lkf/--map: tệp thay thế (dùng cho test hồi quy)
-const LKF = arg('--lkf', 'content/framework/lkf.json'), MAP = arg('--map', 'content/framework/lo-map.json'), REPORT = arg('--report', 'reports/lkf-coverage.json'), MIN_CELL = 15, MIN_COV = 0.95;
+const TL = arg('--tl', ''), TD = `content/target/${TL}`;
+if (TL && (!/^[a-z]{2}$/.test(TL) || TL === 'en' || !ex(`${TD}/grammar-inventory.json`))) { console.log(`✗ lkf-check: --tl "${TL}" không có ${TD}/grammar-inventory.json`); process.exit(1); }
+const LKF = arg('--lkf', 'content/framework/lkf.json'), MAP = arg('--map', TL ? `${TD}/lo-map.json` : 'content/framework/lo-map.json'), REPORT = arg('--report', TL ? `reports/lkf-coverage-${TL}.json` : 'reports/lkf-coverage.json'), MIN_CELL = 15, MIN_COV = 0.95;
+const CANDO = arg('--cando', `${TD}/cando.json`); // --cando: tệp thay thế (test hồi quy)
 const SUGGEST = process.argv.includes('--suggest');
 const errs = [], E = m => errs.push(m);
 const BASES = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], SKILLS = ['R', 'L', 'S', 'W', 'I', 'M'], AUD = ['gen', 'acad', 'work'];
@@ -60,12 +67,13 @@ for (const s of SKILLS) for (const b of BASES) {
 }
 
 // ---------- 2. Mục nội dung hiện có (khoá ổn định + cấp) ----------
-const C = loadContent();
+const C = TL ? {} : loadContent(); // --tl: không nạp kho en
 const vmFiles = (dirs, re, name) => { const g = {}; for (const dir of [].concat(dirs)) if (fs.existsSync(P(dir))) for (const f of fs.readdirSync(P(dir)).filter(f => re.test(f)).sort((a, b) => (a.includes('-') - b.includes('-')) || (a < b ? -1 : 1)) /* calls.js gán mảng, calls-exam.js nối thêm – nạp đúng thứ tự app */) { try { new Function('self', 'window', rd(`${dir}/${f}`))(g, g); } catch (e) { E(`nạp ${dir}/${f}: ${e.message}`); } } return g[name] || []; };
 const jsonDir = d => (ex(d) ? fs.readdirSync(P(d)).filter(f => f.endsWith('.json')).sort().map(f => JSON.parse(rd(`${d}/${f}`))) : []);
 const slug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').split('-').filter(Boolean).slice(0, 8).join('-');
 const TOEFL_B2 = new Set(['academic', 'talk', 'discussion']);
-const items = { // nhóm → [{id, level, ...thuộc tính cho luật gợi ý}]
+const TLG = TL ? JSON.parse(rd(`${TD}/grammar-inventory.json`)).points || [] : [];
+const items = TL ? { grammar: TLG.map(g => ({ id: g.id, level: g.level, area: g.area })) } : { // nhóm → [{id, level, ...thuộc tính cho luật gợi ý}]
   grammar: (C.GRAMMAR || []).map(g => ({ id: g.id, level: g.level })),
   reading: (C.READINGS || []).map(r => ({ id: r.id, level: r.level })),
   'ielts-reading': (C.READTESTS || []).map(r => ({ id: r.id, level: r.gt ? 'B1' : 'B2', gt: !!r.gt })),
@@ -143,10 +151,26 @@ for (const [col, list] of Object.entries(items)) {
 }
 // Từ vựng: lo theo cấp CEFR của nghĩa (luật trong lo-map.vocab – mọi từ#loại có cấp hợp lệ đều nhận mục tiêu "vốn từ" cùng cấp)
 const V = MAPJ.vocab || {};
-for (const [lv, lo] of Object.entries(V)) if (!lv.startsWith('_')) validLo(lo, lv, `lo-map vocab.${lv}`);
-const rows = new Map(); for (const e of await loadAllPlus()) { const k = key(e.row); if (!rows.has(k)) rows.set(k, e.row); }
-const vocabOk = [...rows.values()].filter(r => V[base(r[8])] && O.has(V[base(r[8])])).length;
-cov.vocab = { items: rows.size, tagged: vocabOk };
+if (!TL) {
+  for (const [lv, lo] of Object.entries(V)) if (!lv.startsWith('_')) validLo(lo, lv, `lo-map vocab.${lv}`);
+  const rows = new Map(); for (const e of await loadAllPlus()) { const k = key(e.row); if (!rows.has(k)) rows.set(k, e.row); }
+  const vocabOk = [...rows.values()].filter(r => V[base(r[8])] && O.has(V[base(r[8])])).length;
+  cov.vocab = { items: rows.size, tagged: vocabOk };
+} else {
+  // Lớp can-do theo tl: dùng lại dữ liệu sẵn có (không chép) – điểm có can_do_en tự viết + cando.json có câu cho đủ 15 ngôn ngữ
+  const L15 = ['en', 'vi', ...rd('scripts/i18n-langs.txt').split('\n').map(s => s.trim()).filter(s => s && !s.startsWith('#'))];
+  const CD = ex(CANDO) ? JSON.parse(rd(CANDO)) : {}, ids = new Set(TLG.map(g => g.id));
+  let ok = 0;
+  for (const g of TLG) {
+    const w = `cando ${TL}/${g.id}`, t = String(g.can_do_en || '');
+    if (!/^Can [a-z]/.test(t) || t.length < 20 || !/[.?!]$/.test(t)) { E(`${w}: can_do_en phải bắt đầu "Can …" và kết thúc bằng dấu câu`); continue; }
+    const miss = L15.filter(l => !String(CD[l]?.[g.id] || '').trim());
+    if (miss.length) { if (miss.length < L15.length) E(`${w}: cando.json thiếu ${miss.join(',')}`); continue; } // thiếu hẳn → chỉ hạ độ phủ
+    ok++;
+  }
+  for (const l of L15) for (const k of Object.keys(CD[l] || {})) if (!ids.has(k)) E(`cando.json ${TL}.${l}/${k}: điểm không còn trong grammar-inventory`);
+  cov.cando = { items: TLG.length, tagged: ok };
+}
 
 const tot = Object.values(cov).reduce((a, c) => ({ items: a.items + c.items, tagged: a.tagged + c.tagged }), { items: 0, tagged: 0 });
 for (const [col, c] of Object.entries(cov)) { if (!c.items) E(`${col}: đếm được 0 mục (nguồn hỏng?)`); else if (c.tagged / c.items < MIN_COV) E(`${col}: độ phủ lo ${(100 * c.tagged / c.items).toFixed(1)} % < 95 %`); }
@@ -158,5 +182,5 @@ const report = { objectives: O.size, cells: Object.keys(perCell).length, cellsOk
 fs.mkdirSync(path.dirname(P(REPORT)), { recursive: true });
 fs.writeFileSync(P(REPORT), JSON.stringify(report, null, 1) + '\n');
 const show = Object.entries(report.coverage).map(([k, c]) => `${k} ${c.tagged}/${c.items}`).join(' · ');
-if (errs.length) { errs.slice(0, 60).forEach(e => console.log('✗', e)); if (errs.length > 60) console.log(`… +${errs.length - 60} lỗi`); console.log(`✗ lkf-check: ${errs.length} lỗi`); process.exit(1); }
-console.log(`✓ lkf-check: ${O.size} mục tiêu (${report.cells} ô kỹ năng×cấp, ô ít nhất ${report.minCell}), ${report.objectivesUsed} mục tiêu đang được dùng · lo ${tot.tagged}/${tot.items} = ${report.total.pct} % (${show})`);
+if (errs.length) { errs.slice(0, 60).forEach(e => console.log('✗', e)); if (errs.length > 60) console.log(`… +${errs.length - 60} lỗi`); console.log(`✗ lkf-check${TL ? ' --tl ' + TL : ''}: ${errs.length} lỗi`); process.exit(1); }
+console.log(`✓ lkf-check${TL ? ' --tl ' + TL : ''}: ${O.size} mục tiêu (${report.cells} ô kỹ năng×cấp, ô ít nhất ${report.minCell}), ${report.objectivesUsed} mục tiêu đang được dùng · lo ${tot.tagged}/${tot.items} = ${report.total.pct} % (${show})`);
