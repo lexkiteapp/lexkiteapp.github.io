@@ -264,7 +264,9 @@
     ls('daySess', d.id);
     if (nx.tap) { mark(d.key, nx.k); finishIf(find(d.id)); }
     else if (nx.ext) ls('dayExt', JSON.stringify({ id: d.key, k: nx.k, c: nx.ext, base: today()[nx.ext] || 0, day: Core.todayKey() }));
-    App.replaceHash(nx.href);
+    if (!(first && nx.k === 'learn')) return App.replaceHash(nx.href);
+    // bài đầu 3 phút: nạp gói firstlesson trước (lỗi mạng → bài thường)
+    const tok = App.routeToken(); App.need('firstlesson').catch(() => {}).then(() => { if (!App.routeStale(tok)) App.replaceHash(nx.href); });
   }
 
   // ---------- Thanh tiến độ buổi học trên trang bài tập ----------
