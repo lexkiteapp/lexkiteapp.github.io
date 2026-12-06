@@ -1,0 +1,3526 @@
+{
+ "v": 1,
+ "tl": "de",
+ "models": {
+  "gen": "claude-sonnet-5-5",
+  "A": "claude-opus (blind)",
+  "B": "claude-sonnet-5-5 (blind)",
+  "bt": "claude-haiku"
+ },
+ "items": [
+  {
+   "k": "Dir",
+   "form": "Dir",
+   "rank": 45
+  },
+  {
+   "k": "einen",
+   "form": "einen",
+   "rank": 47
+  },
+  {
+   "k": "lass",
+   "form": "lass",
+   "rank": 174
+  },
+  {
+   "k": "Ihrer",
+   "form": "Ihrer",
+   "rank": 298
+  },
+  {
+   "k": "beim",
+   "form": "beim",
+   "rank": 317
+  },
+  {
+   "k": "gefunden",
+   "form": "gefunden",
+   "rank": 320
+  },
+  {
+   "k": "Freunde",
+   "form": "Freunde",
+   "rank": 382
+  },
+  {
+   "k": "gewesen",
+   "form": "gewesen",
+   "rank": 469
+  },
+  {
+   "k": "Guter",
+   "form": "Guter",
+   "rank": 541
+  },
+  {
+   "k": "Tage",
+   "form": "Tage",
+   "rank": 549
+  },
+  {
+   "k": "allen",
+   "form": "allen",
+   "rank": 553
+  },
+  {
+   "k": "jungen",
+   "form": "jungen",
+   "rank": 623
+  },
+  {
+   "k": "gegeben",
+   "form": "gegeben",
+   "rank": 652
+  },
+  {
+   "k": "geworden",
+   "form": "geworden",
+   "rank": 677
+  },
+  {
+   "k": "Neues",
+   "form": "Neues",
+   "rank": 683
+  },
+  {
+   "k": "Gutes",
+   "form": "Gutes",
+   "rank": 738
+  },
+  {
+   "k": "gebracht",
+   "form": "gebracht",
+   "rank": 742
+  },
+  {
+   "k": "Großer",
+   "form": "Großer",
+   "rank": 784
+  },
+  {
+   "k": "gefragt",
+   "form": "gefragt",
+   "rank": 789
+  },
+  {
+   "k": "gestorben",
+   "form": "gestorben",
+   "rank": 870
+  },
+  {
+   "k": "behalten",
+   "form": "behalten",
+   "rank": 918
+  },
+  {
+   "k": "jemals",
+   "form": "jemals",
+   "rank": 929
+  },
+  {
+   "k": "gefährlich",
+   "form": "gefährlich",
+   "rank": 932
+  },
+  {
+   "k": "ha",
+   "form": "ha",
+   "rank": 936
+  },
+  {
+   "k": "Meister",
+   "form": "Meister",
+   "rank": 940
+  },
+  {
+   "k": "Antwort",
+   "form": "Antwort",
+   "rank": 942
+  },
+  {
+   "k": "geschickt",
+   "form": "geschickt",
+   "rank": 944
+  },
+  {
+   "k": "obwohl",
+   "form": "obwohl",
+   "rank": 946
+  },
+  {
+   "k": "gewinnen",
+   "form": "gewinnen",
+   "rank": 949
+  },
+  {
+   "k": "voller",
+   "form": "voller",
+   "rank": 953
+  },
+  {
+   "k": "dumm",
+   "form": "dumm",
+   "rank": 955
+  },
+  {
+   "k": "schlimmer",
+   "form": "schlimmer",
+   "rank": 978
+  },
+  {
+   "k": "Augenblick",
+   "form": "Augenblick",
+   "rank": 988
+  },
+  {
+   "k": "rum",
+   "form": "rum",
+   "rank": 990
+  },
+  {
+   "k": "benutzen",
+   "form": "benutzen",
+   "rank": 994,
+   "seenAs": "benutzt"
+  },
+  {
+   "k": "welcher",
+   "form": "welcher",
+   "rank": 1000
+  },
+  {
+   "k": "Anfang",
+   "form": "Anfang",
+   "rank": 1002
+  },
+  {
+   "k": "schönen",
+   "form": "schönen",
+   "rank": 1010
+  },
+  {
+   "k": "monsieur",
+   "form": "monsieur",
+   "rank": 1011
+  },
+  {
+   "k": "arm",
+   "form": "arm",
+   "rank": 1013,
+   "seenAs": "arme"
+  },
+  {
+   "k": "Bier",
+   "form": "Bier",
+   "rank": 1014
+  },
+  {
+   "k": "fürs",
+   "form": "fürs",
+   "rank": 1015
+  },
+  {
+   "k": "Partner",
+   "form": "Partner",
+   "rank": 1016
+  },
+  {
+   "k": "Klappe",
+   "form": "Klappe",
+   "rank": 1019
+  },
+  {
+   "k": "süß",
+   "form": "süß",
+   "rank": 1020
+  },
+  {
+   "k": "herum",
+   "form": "herum",
+   "rank": 1021
+  },
+  {
+   "k": "Finger",
+   "form": "Finger",
+   "rank": 1022
+  },
+  {
+   "k": "ehe",
+   "form": "ehe",
+   "rank": 1023
+  },
+  {
+   "k": "Rolle",
+   "form": "Rolle",
+   "rank": 1024
+  },
+  {
+   "k": "Gleiche",
+   "form": "Gleiche",
+   "rank": 1026
+  }
+ ],
+ "drafts": {
+  "Dir": {
+   "word": "du",
+   "pos": "pron",
+   "ipa": "duː",
+   "gl": {
+    "vi": "bạn, mày (thân mật)",
+    "en": "you (informal)",
+    "es": "tú",
+    "pt": "tu, você (informal)",
+    "fr": "tu, toi",
+    "de": "du",
+    "id": "kamu (akrab)",
+    "th": "เธอ, คุณ (ไม่เป็นทางการ)",
+    "zh": "你",
+    "ja": "君、あなた(親称)",
+    "ko": "너 (친근한 말)",
+    "hi": "तू, तुम (अनौपचारिक)",
+    "ar": "أنت (غير رسمي)",
+    "ru": "ты",
+    "tr": "sen"
+   },
+   "ex": {
+    "de": "Ich helfe dir gern.",
+    "en": "I am happy to help you."
+   },
+   "exForm": "dir"
+  },
+  "einen": {
+   "word": "ein",
+   "pos": "det",
+   "ipa": "aɪn",
+   "gl": {
+    "vi": "một (mạo từ không xác định)",
+    "en": "a, an",
+    "es": "un, una",
+    "pt": "um, uma",
+    "fr": "un, une",
+    "de": "ein",
+    "id": "sebuah, seorang",
+    "th": "หนึ่ง (คำนำหน้านามไม่เจาะจง)",
+    "zh": "一个(不定冠词)",
+    "ja": "ひとつの(不定冠詞)",
+    "ko": "하나의 (부정관사)",
+    "hi": "एक",
+    "ar": "واحد (أداة تنكير)",
+    "ru": "один, какой-то (неопр. артикль)",
+    "tr": "bir"
+   },
+   "ex": {
+    "de": "Ich habe einen Bruder.",
+    "en": "I have a brother."
+   },
+   "exForm": "einen"
+  },
+  "lass": {
+   "word": "lassen",
+   "pos": "v",
+   "ipa": "ˈlasən",
+   "gl": {
+    "vi": "để, cho phép, bỏ lại",
+    "en": "to let, to leave",
+    "es": "dejar, permitir",
+    "pt": "deixar, permitir",
+    "fr": "laisser",
+    "de": "lassen",
+    "id": "membiarkan, mengizinkan",
+    "th": "ปล่อย, ยอมให้",
+    "zh": "让,允许",
+    "ja": "させる、放っておく",
+    "ko": "~하게 하다, 내버려 두다",
+    "hi": "देना, छोड़ना",
+    "ar": "يترك، يسمح",
+    "ru": "позволять, оставлять",
+    "tr": "bırakmak, izin vermek"
+   },
+   "ex": {
+    "de": "Lass uns heute Abend ins Kino gehen.",
+    "en": "Let's go to the cinema tonight."
+   },
+   "exForm": "Lass"
+  },
+  "Ihrer": {
+   "word": "Ihr",
+   "pos": "det",
+   "ipa": "iːɐ̯",
+   "gl": {
+    "vi": "của ngài, của quý vị",
+    "en": "your (formal)",
+    "es": "su (de usted)",
+    "pt": "seu, sua (formal)",
+    "fr": "votre (vouvoiement)",
+    "de": "Ihr",
+    "id": "milik Anda (formal)",
+    "th": "ของคุณ (สุภาพ)",
+    "zh": "您的",
+    "ja": "あなたの(敬称)",
+    "ko": "당신의 (존칭)",
+    "hi": "आपका",
+    "ar": "خاصتك (رسمي)",
+    "ru": "ваш (вежливая форма)",
+    "tr": "sizin"
+   },
+   "ex": {
+    "de": "Ich spreche mit Ihrer Frau.",
+    "en": "I am speaking with your wife."
+   },
+   "exForm": "Ihrer"
+  },
+  "beim": {
+   "word": "bei",
+   "pos": "prep",
+   "ipa": "baɪ",
+   "gl": {
+    "vi": "ở, tại, bên cạnh",
+    "en": "at, near, with",
+    "es": "en casa de, junto a",
+    "pt": "em, junto a, perto de",
+    "fr": "chez, auprès de",
+    "de": "bei",
+    "id": "di, pada, dekat",
+    "th": "ที่, ใกล้, กับ",
+    "zh": "在…那里,靠近",
+    "ja": "〜のところで、〜の近くに",
+    "ko": "~에게(서), ~ 옆에",
+    "hi": "के पास, के यहाँ",
+    "ar": "عند، بجانب",
+    "ru": "у, при, около",
+    "tr": "yanında, -de"
+   },
+   "ex": {
+    "de": "Er hilft mir beim Kochen.",
+    "en": "He helps me with the cooking."
+   },
+   "exForm": "beim"
+  },
+  "gefunden": {
+   "word": "finden",
+   "pos": "v",
+   "ipa": "ˈfɪndən",
+   "gl": {
+    "vi": "tìm thấy, thấy",
+    "en": "to find",
+    "es": "encontrar",
+    "pt": "encontrar, achar",
+    "fr": "trouver",
+    "de": "finden",
+    "id": "menemukan",
+    "th": "พบ, หาเจอ",
+    "zh": "找到,发现",
+    "ja": "見つける",
+    "ko": "찾다, 발견하다",
+    "hi": "ढूँढना, पाना",
+    "ar": "يجد",
+    "ru": "находить",
+    "tr": "bulmak"
+   },
+   "ex": {
+    "de": "Ich habe meinen Schlüssel gefunden.",
+    "en": "I found my key."
+   },
+   "exForm": "gefunden"
+  },
+  "Freunde": {
+   "word": "Freund",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Freunde",
+   "ipa": "fʁɔʏ̯nt",
+   "gl": {
+    "vi": "bạn, bạn trai",
+    "en": "friend, boyfriend",
+    "es": "amigo",
+    "pt": "amigo",
+    "fr": "ami",
+    "de": "Freund",
+    "id": "teman",
+    "th": "เพื่อน",
+    "zh": "朋友",
+    "ja": "友達",
+    "ko": "친구",
+    "hi": "दोस्त",
+    "ar": "صديق",
+    "ru": "друг",
+    "tr": "arkadaş"
+   },
+   "ex": {
+    "de": "Meine Freunde kommen heute Abend.",
+    "en": "My friends are coming this evening."
+   },
+   "exForm": "Freunde"
+  },
+  "gewesen": {
+   "word": "sein",
+   "pos": "v",
+   "ipa": "zaɪn",
+   "gl": {
+    "vi": "thì, là, ở",
+    "en": "to be",
+    "es": "ser, estar",
+    "pt": "ser, estar",
+    "fr": "être",
+    "de": "sein",
+    "id": "adalah, ada",
+    "th": "เป็น, อยู่, คือ",
+    "zh": "是,在",
+    "ja": "である、いる",
+    "ko": "이다, 있다",
+    "hi": "होना",
+    "ar": "يكون",
+    "ru": "быть",
+    "tr": "olmak"
+   },
+   "ex": {
+    "de": "Wir sind in Berlin gewesen.",
+    "en": "We have been in Berlin."
+   },
+   "exForm": "gewesen"
+  },
+  "Guter": {
+   "word": "gut",
+   "pos": "adj",
+   "ipa": "ɡuːt",
+   "gl": {
+    "vi": "tốt",
+    "en": "good",
+    "es": "bueno",
+    "pt": "bom",
+    "fr": "bon",
+    "de": "gut",
+    "id": "baik, bagus",
+    "th": "ดี",
+    "zh": "好",
+    "ja": "良い",
+    "ko": "좋은",
+    "hi": "अच्छा",
+    "ar": "جيد",
+    "ru": "хороший",
+    "tr": "iyi"
+   },
+   "ex": {
+    "de": "Guter Kaffee ist nicht billig.",
+    "en": "Good coffee is not cheap."
+   },
+   "exForm": "Guter"
+  },
+  "Tage": {
+   "word": "Tag",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Tage",
+   "ipa": "taːk",
+   "gl": {
+    "vi": "ngày",
+    "en": "day",
+    "es": "día",
+    "pt": "dia",
+    "fr": "jour",
+    "de": "Tag",
+    "id": "hari",
+    "th": "วัน",
+    "zh": "天",
+    "ja": "日",
+    "ko": "날",
+    "hi": "दिन",
+    "ar": "يوم",
+    "ru": "день",
+    "tr": "gün"
+   },
+   "ex": {
+    "de": "Wir bleiben drei Tage in Hamburg.",
+    "en": "We are staying three days in Hamburg."
+   },
+   "exForm": "Tage"
+  },
+  "allen": {
+   "word": "alle",
+   "pos": "pron",
+   "ipa": "ˈalə",
+   "gl": {
+    "vi": "tất cả mọi người",
+    "en": "all, everyone",
+    "es": "todos",
+    "pt": "todos",
+    "fr": "tous",
+    "de": "alle",
+    "id": "semua",
+    "th": "ทั้งหมด, ทุกคน",
+    "zh": "所有的,全部",
+    "ja": "すべての",
+    "ko": "모든",
+    "hi": "सब, सभी",
+    "ar": "كل، الجميع",
+    "ru": "все",
+    "tr": "hepsi, tüm"
+   },
+   "ex": {
+    "de": "Ich wünsche allen ein schönes Wochenende.",
+    "en": "I wish everyone a nice weekend."
+   },
+   "exForm": "allen"
+  },
+  "jungen": {
+   "word": "jung",
+   "pos": "adj",
+   "ipa": "jʊŋ",
+   "gl": {
+    "vi": "trẻ",
+    "en": "young",
+    "es": "joven",
+    "pt": "jovem",
+    "fr": "jeune",
+    "de": "jung",
+    "id": "muda",
+    "th": "หนุ่มสาว, อ่อนวัย",
+    "zh": "年轻的",
+    "ja": "若い",
+    "ko": "젊은",
+    "hi": "जवान",
+    "ar": "شاب، صغير السن",
+    "ru": "молодой",
+    "tr": "genç"
+   },
+   "ex": {
+    "de": "Ich kenne den jungen Mann.",
+    "en": "I know the young man."
+   },
+   "exForm": "jungen"
+  },
+  "gegeben": {
+   "word": "geben",
+   "pos": "v",
+   "ipa": "ˈɡeːbən",
+   "gl": {
+    "vi": "đưa, cho",
+    "en": "to give",
+    "es": "dar",
+    "pt": "dar",
+    "fr": "donner",
+    "de": "geben",
+    "id": "memberi",
+    "th": "ให้",
+    "zh": "给",
+    "ja": "与える、あげる",
+    "ko": "주다",
+    "hi": "देना",
+    "ar": "يعطي",
+    "ru": "давать",
+    "tr": "vermek"
+   },
+   "ex": {
+    "de": "Er hat mir ein Buch gegeben.",
+    "en": "He gave me a book."
+   },
+   "exForm": "gegeben"
+  },
+  "geworden": {
+   "word": "werden",
+   "pos": "v",
+   "ipa": "ˈveːɐ̯dən",
+   "gl": {
+    "vi": "trở thành",
+    "en": "to become",
+    "es": "volverse, llegar a ser",
+    "pt": "tornar-se, ficar",
+    "fr": "devenir",
+    "de": "werden",
+    "id": "menjadi",
+    "th": "กลายเป็น",
+    "zh": "变成,成为",
+    "ja": "なる",
+    "ko": "되다",
+    "hi": "बनना, होना",
+    "ar": "يصبح",
+    "ru": "становиться",
+    "tr": "olmak (haline gelmek)"
+   },
+   "ex": {
+    "de": "Sie ist Ärztin geworden.",
+    "en": "She became a doctor."
+   },
+   "exForm": "geworden"
+  },
+  "Neues": {
+   "word": "neu",
+   "pos": "adj",
+   "ipa": "nɔʏ̯",
+   "gl": {
+    "vi": "mới",
+    "en": "new",
+    "es": "nuevo",
+    "pt": "novo",
+    "fr": "nouveau",
+    "de": "neu",
+    "id": "baru",
+    "th": "ใหม่",
+    "zh": "新的",
+    "ja": "新しい",
+    "ko": "새로운",
+    "hi": "नया",
+    "ar": "جديد",
+    "ru": "новый",
+    "tr": "yeni"
+   },
+   "ex": {
+    "de": "Gibt es etwas Neues?",
+    "en": "Is there anything new?"
+   },
+   "exForm": "Neues"
+  },
+  "Gutes": {
+   "word": "gut",
+   "pos": "adj",
+   "ipa": "ɡuːt",
+   "gl": {
+    "vi": "tốt",
+    "en": "good",
+    "es": "bueno",
+    "pt": "bom",
+    "fr": "bon",
+    "de": "gut",
+    "id": "baik, bagus",
+    "th": "ดี",
+    "zh": "好",
+    "ja": "良い",
+    "ko": "좋은",
+    "hi": "अच्छा",
+    "ar": "جيد",
+    "ru": "хороший",
+    "tr": "iyi"
+   },
+   "ex": {
+    "de": "Ich wünsche dir nur Gutes.",
+    "en": "I wish you only good things."
+   },
+   "exForm": "Gutes"
+  },
+  "gebracht": {
+   "word": "bringen",
+   "pos": "v",
+   "ipa": "ˈbʁɪŋən",
+   "gl": {
+    "vi": "mang đến, đem",
+    "en": "to bring",
+    "es": "traer, llevar",
+    "pt": "trazer, levar",
+    "fr": "apporter",
+    "de": "bringen",
+    "id": "membawa",
+    "th": "นำมา, พาไป",
+    "zh": "带来,拿来",
+    "ja": "持ってくる",
+    "ko": "가져오다",
+    "hi": "लाना",
+    "ar": "يُحضِر",
+    "ru": "приносить",
+    "tr": "getirmek"
+   },
+   "ex": {
+    "de": "Er hat mir Blumen gebracht.",
+    "en": "He brought me flowers."
+   },
+   "exForm": "gebracht"
+  },
+  "Großer": {
+   "word": "groß",
+   "pos": "adj",
+   "ipa": "ɡʁoːs",
+   "gl": {
+    "vi": "lớn, to, cao",
+    "en": "big, tall, large",
+    "es": "grande, alto",
+    "pt": "grande, alto",
+    "fr": "grand",
+    "de": "groß",
+    "id": "besar, tinggi",
+    "th": "ใหญ่, สูง",
+    "zh": "大的,高的",
+    "ja": "大きい",
+    "ko": "큰",
+    "hi": "बड़ा",
+    "ar": "كبير",
+    "ru": "большой, высокий",
+    "tr": "büyük"
+   },
+   "ex": {
+    "de": "Großer Lärm kam aus der Küche.",
+    "en": "A great racket came from the kitchen."
+   },
+   "exForm": "Großer"
+  },
+  "gefragt": {
+   "word": "fragen",
+   "pos": "v",
+   "ipa": "ˈfʁaːɡən",
+   "gl": {
+    "vi": "hỏi",
+    "en": "to ask",
+    "es": "preguntar",
+    "pt": "perguntar",
+    "fr": "demander",
+    "de": "fragen",
+    "id": "bertanya",
+    "th": "ถาม",
+    "zh": "问",
+    "ja": "尋ねる",
+    "ko": "묻다",
+    "hi": "पूछना",
+    "ar": "يسأل",
+    "ru": "спрашивать",
+    "tr": "sormak"
+   },
+   "ex": {
+    "de": "Ich habe den Lehrer gefragt.",
+    "en": "I asked the teacher."
+   },
+   "exForm": "gefragt"
+  },
+  "gestorben": {
+   "word": "sterben",
+   "pos": "v",
+   "ipa": "ˈʃtɛʁbən",
+   "gl": {
+    "vi": "chết",
+    "en": "to die",
+    "es": "morir",
+    "pt": "morrer",
+    "fr": "mourir",
+    "de": "sterben",
+    "id": "meninggal",
+    "th": "ตาย",
+    "zh": "死,去世",
+    "ja": "死ぬ",
+    "ko": "죽다",
+    "hi": "मरना",
+    "ar": "يموت",
+    "ru": "умирать",
+    "tr": "ölmek"
+   },
+   "ex": {
+    "de": "Sein Großvater ist letztes Jahr gestorben.",
+    "en": "His grandfather died last year."
+   },
+   "exForm": "gestorben"
+  },
+  "behalten": {
+   "word": "behalten",
+   "pos": "v",
+   "ipa": "bəˈhaltən",
+   "gl": {
+    "vi": "giữ lại",
+    "en": "to keep",
+    "es": "quedarse con, conservar",
+    "pt": "ficar com, manter",
+    "fr": "garder",
+    "de": "behalten",
+    "id": "menyimpan, mempertahankan",
+    "th": "เก็บไว้",
+    "zh": "保留,留着",
+    "ja": "取っておく",
+    "ko": "간직하다",
+    "hi": "रख लेना",
+    "ar": "يحتفظ بـ",
+    "ru": "оставлять себе",
+    "tr": "saklamak"
+   },
+   "ex": {
+    "de": "Du kannst das Buch behalten.",
+    "en": "You can keep the book."
+   }
+  },
+  "jemals": {
+   "word": "jemals",
+   "pos": "adv",
+   "ipa": "ˈjeːmaːls",
+   "gl": {
+    "vi": "bao giờ, từng",
+    "en": "ever",
+    "es": "alguna vez, jamás",
+    "pt": "alguma vez, já",
+    "fr": "jamais, un jour",
+    "de": "jemals",
+    "id": "pernah",
+    "th": "เคย",
+    "zh": "曾经,有朝一日",
+    "ja": "かつて、これまでに",
+    "ko": "한 번이라도, 일찍이",
+    "hi": "कभी भी",
+    "ar": "في أي وقت، أبدًا",
+    "ru": "когда-либо",
+    "tr": "hiç, şimdiye kadar"
+   },
+   "ex": {
+    "de": "Hast du jemals Sushi gegessen?",
+    "en": "Have you ever eaten sushi?"
+   }
+  },
+  "gefährlich": {
+   "word": "gefährlich",
+   "pos": "adj",
+   "ipa": "ɡəˈfɛːɐ̯lɪç",
+   "gl": {
+    "vi": "nguy hiểm",
+    "en": "dangerous",
+    "es": "peligroso",
+    "pt": "perigoso",
+    "fr": "dangereux",
+    "de": "gefährlich",
+    "id": "berbahaya",
+    "th": "อันตราย",
+    "zh": "危险的",
+    "ja": "危険な",
+    "ko": "위험한",
+    "hi": "खतरनाक",
+    "ar": "خطير",
+    "ru": "опасный",
+    "tr": "tehlikeli"
+   },
+   "ex": {
+    "de": "Der Weg ist nachts gefährlich.",
+    "en": "The path is dangerous at night."
+   }
+  },
+  "ha": {
+   "skip": "interjection noise"
+  },
+  "Meister": {
+   "word": "Meister",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Meister",
+   "ipa": "ˈmaɪ̯stɐ",
+   "gl": {
+    "vi": "bậc thầy, thợ cả",
+    "en": "master, master craftsman",
+    "es": "maestro",
+    "pt": "mestre",
+    "fr": "maître",
+    "de": "Meister",
+    "id": "ahli, master",
+    "th": "ปรมาจารย์, ช่างฝีมือ",
+    "zh": "师傅,大师",
+    "ja": "親方、名人",
+    "ko": "장인, 명장",
+    "hi": "उस्ताद, कारीगर",
+    "ar": "أستاذ، معلّم حرفي",
+    "ru": "мастер",
+    "tr": "usta"
+   },
+   "ex": {
+    "de": "Der Meister zeigt dem Lehrling die Arbeit.",
+    "en": "The master craftsman shows the apprentice the work."
+   }
+  },
+  "Antwort": {
+   "word": "Antwort",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Antworten",
+   "ipa": "ˈantvɔʁt",
+   "gl": {
+    "vi": "câu trả lời",
+    "en": "answer, reply",
+    "es": "respuesta",
+    "pt": "resposta",
+    "fr": "réponse",
+    "de": "Antwort",
+    "id": "jawaban",
+    "th": "คำตอบ",
+    "zh": "回答,答案",
+    "ja": "答え",
+    "ko": "대답",
+    "hi": "उत्तर, जवाब",
+    "ar": "جواب",
+    "ru": "ответ",
+    "tr": "cevap"
+   },
+   "ex": {
+    "de": "Ich warte auf deine Antwort.",
+    "en": "I am waiting for your answer."
+   }
+  },
+  "geschickt": {
+   "word": "schicken",
+   "pos": "v",
+   "ipa": "ˈʃɪkən",
+   "gl": {
+    "vi": "gửi",
+    "en": "to send",
+    "es": "enviar, mandar",
+    "pt": "enviar, mandar",
+    "fr": "envoyer",
+    "de": "schicken",
+    "id": "mengirim",
+    "th": "ส่ง",
+    "zh": "寄,发送",
+    "ja": "送る",
+    "ko": "보내다",
+    "hi": "भेजना",
+    "ar": "يرسل",
+    "ru": "посылать",
+    "tr": "göndermek"
+   },
+   "ex": {
+    "de": "Ich habe dir eine E-Mail geschickt.",
+    "en": "I sent you an email."
+   },
+   "exForm": "geschickt"
+  },
+  "obwohl": {
+   "word": "obwohl",
+   "pos": "conj",
+   "ipa": "ɔpˈvoːl",
+   "gl": {
+    "vi": "mặc dù",
+    "en": "although",
+    "es": "aunque",
+    "pt": "embora, apesar de",
+    "fr": "bien que",
+    "de": "obwohl",
+    "id": "meskipun",
+    "th": "ถึงแม้ว่า",
+    "zh": "虽然",
+    "ja": "〜だけれども",
+    "ko": "비록 ~지만",
+    "hi": "हालाँकि, यद्यपि",
+    "ar": "على الرغم من أن",
+    "ru": "хотя",
+    "tr": "-e rağmen, gerçi"
+   },
+   "ex": {
+    "de": "Er geht spazieren, obwohl es regnet.",
+    "en": "He goes for a walk although it is raining."
+   }
+  },
+  "gewinnen": {
+   "word": "gewinnen",
+   "pos": "v",
+   "ipa": "ɡəˈvɪnən",
+   "gl": {
+    "vi": "thắng, giành được",
+    "en": "to win",
+    "es": "ganar",
+    "pt": "ganhar, vencer",
+    "fr": "gagner",
+    "de": "gewinnen",
+    "id": "menang",
+    "th": "ชนะ",
+    "zh": "赢,获胜",
+    "ja": "勝つ",
+    "ko": "이기다",
+    "hi": "जीतना",
+    "ar": "يفوز",
+    "ru": "выигрывать",
+    "tr": "kazanmak"
+   },
+   "ex": {
+    "de": "Unsere Mannschaft will das Spiel gewinnen.",
+    "en": "Our team wants to win the game."
+   }
+  },
+  "voller": {
+   "word": "voll",
+   "pos": "adj",
+   "ipa": "fɔl",
+   "gl": {
+    "vi": "đầy",
+    "en": "full",
+    "es": "lleno",
+    "pt": "cheio",
+    "fr": "plein",
+    "de": "voll",
+    "id": "penuh",
+    "th": "เต็ม",
+    "zh": "满的",
+    "ja": "いっぱいの",
+    "ko": "가득 찬",
+    "hi": "भरा हुआ",
+    "ar": "ممتلئ",
+    "ru": "полный",
+    "tr": "dolu"
+   },
+   "ex": {
+    "de": "Der Korb ist voller Äpfel.",
+    "en": "The basket is full of apples."
+   },
+   "exForm": "voller"
+  },
+  "dumm": {
+   "word": "dumm",
+   "pos": "adj",
+   "ipa": "dʊm",
+   "gl": {
+    "vi": "ngu, ngốc",
+    "en": "stupid, silly",
+    "es": "tonto",
+    "pt": "burro, bobo",
+    "fr": "bête",
+    "de": "dumm",
+    "id": "bodoh",
+    "th": "โง่",
+    "zh": "笨的",
+    "ja": "愚かな",
+    "ko": "어리석은",
+    "hi": "मूर्ख",
+    "ar": "غبي",
+    "ru": "глупый",
+    "tr": "aptal"
+   },
+   "ex": {
+    "de": "Die Frage ist gar nicht dumm.",
+    "en": "The question is not stupid at all."
+   }
+  },
+  "schlimmer": {
+   "word": "schlimm",
+   "pos": "adj",
+   "ipa": "ʃlɪm",
+   "gl": {
+    "vi": "tệ, tồi tệ",
+    "en": "bad, serious",
+    "es": "malo, grave",
+    "pt": "ruim, grave",
+    "fr": "grave, mauvais",
+    "de": "schlimm",
+    "id": "buruk, parah",
+    "th": "แย่, ร้ายแรง",
+    "zh": "糟糕的,严重的",
+    "ja": "ひどい",
+    "ko": "심한, 나쁜",
+    "hi": "बुरा, गंभीर",
+    "ar": "سيئ، خطير",
+    "ru": "плохой, тяжёлый",
+    "tr": "kötü, vahim"
+   },
+   "ex": {
+    "de": "Es wird immer schlimmer.",
+    "en": "It is getting worse and worse."
+   },
+   "exForm": "schlimmer"
+  },
+  "Augenblick": {
+   "word": "Augenblick",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Augenblicke",
+   "ipa": "ˈaʊ̯ɡənblɪk",
+   "gl": {
+    "vi": "khoảnh khắc",
+    "en": "moment",
+    "es": "momento",
+    "pt": "momento, instante",
+    "fr": "instant",
+    "de": "Augenblick",
+    "id": "saat, sekejap",
+    "th": "ชั่วขณะ",
+    "zh": "瞬间",
+    "ja": "瞬間",
+    "ko": "순간",
+    "hi": "क्षण, पल",
+    "ar": "لحظة",
+    "ru": "мгновение",
+    "tr": "an, anlık süre"
+   },
+   "ex": {
+    "de": "Einen Augenblick, bitte!",
+    "en": "One moment, please!"
+   }
+  },
+  "rum": {
+   "skip": "colloquial form of herum, not standard"
+  },
+  "benutzen": {
+   "word": "benutzen",
+   "pos": "v",
+   "ipa": "bəˈnʊtsən",
+   "gl": {
+    "vi": "sử dụng",
+    "en": "to use",
+    "es": "usar, utilizar",
+    "pt": "usar, utilizar",
+    "fr": "utiliser",
+    "de": "benutzen",
+    "id": "menggunakan",
+    "th": "ใช้",
+    "zh": "使用",
+    "ja": "使う",
+    "ko": "사용하다",
+    "hi": "इस्तेमाल करना",
+    "ar": "يستخدم",
+    "ru": "использовать",
+    "tr": "kullanmak"
+   },
+   "ex": {
+    "de": "Darf ich dein Handy benutzen?",
+    "en": "May I use your phone?"
+   }
+  },
+  "welcher": {
+   "word": "welcher",
+   "pos": "pron",
+   "ipa": "ˈvɛlçɐ",
+   "gl": {
+    "vi": "nào, cái nào",
+    "en": "which",
+    "es": "cuál",
+    "pt": "qual",
+    "fr": "quel",
+    "de": "welcher",
+    "id": "yang mana",
+    "th": "ไหน, อันไหน",
+    "zh": "哪个",
+    "ja": "どの",
+    "ko": "어느",
+    "hi": "कौन सा",
+    "ar": "أي",
+    "ru": "какой",
+    "tr": "hangi"
+   },
+   "ex": {
+    "de": "Welcher Bus fährt zum Bahnhof?",
+    "en": "Which bus goes to the station?"
+   }
+  },
+  "Anfang": {
+   "word": "Anfang",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Anfänge",
+   "ipa": "ˈanfaŋ",
+   "gl": {
+    "vi": "sự bắt đầu, phần đầu",
+    "en": "beginning, start",
+    "es": "comienzo, principio",
+    "pt": "começo, início",
+    "fr": "début",
+    "de": "Anfang",
+    "id": "awal",
+    "th": "จุดเริ่มต้น",
+    "zh": "开始,开头",
+    "ja": "始まり",
+    "ko": "시작",
+    "hi": "शुरुआत",
+    "ar": "بداية",
+    "ru": "начало",
+    "tr": "başlangıç"
+   },
+   "ex": {
+    "de": "Am Anfang war alles neu für mich.",
+    "en": "At the beginning everything was new to me."
+   }
+  },
+  "schönen": {
+   "word": "schön",
+   "pos": "adj",
+   "ipa": "ʃøːn",
+   "gl": {
+    "vi": "đẹp",
+    "en": "beautiful, nice",
+    "es": "bonito, hermoso",
+    "pt": "bonito, lindo",
+    "fr": "beau, joli",
+    "de": "schön",
+    "id": "indah, bagus",
+    "th": "สวย, ดี",
+    "zh": "美丽的,好的",
+    "ja": "美しい、素敵な",
+    "ko": "아름다운, 좋은",
+    "hi": "सुंदर",
+    "ar": "جميل",
+    "ru": "красивый, хороший",
+    "tr": "güzel"
+   },
+   "ex": {
+    "de": "Wir hatten einen schönen Urlaub.",
+    "en": "We had a lovely holiday."
+   },
+   "exForm": "schönen"
+  },
+  "monsieur": {
+   "skip": "French word, not standard de-DE"
+  },
+  "arm": {
+   "word": "arm",
+   "pos": "adj",
+   "ipa": "aʁm",
+   "gl": {
+    "vi": "nghèo",
+    "en": "poor",
+    "es": "pobre",
+    "pt": "pobre",
+    "fr": "pauvre",
+    "de": "arm",
+    "id": "miskin",
+    "th": "จน",
+    "zh": "穷的",
+    "ja": "貧しい",
+    "ko": "가난한",
+    "hi": "गरीब",
+    "ar": "فقير",
+    "ru": "бедный",
+    "tr": "fakir"
+   },
+   "ex": {
+    "de": "Der arme Mann hat kein Geld.",
+    "en": "The poor man has no money."
+   },
+   "exForm": "arme"
+  },
+  "Bier": {
+   "word": "Bier",
+   "pos": "n",
+   "gender": "n",
+   "plural": "Biere",
+   "ipa": "biːɐ̯",
+   "gl": {
+    "vi": "bia",
+    "en": "beer",
+    "es": "cerveza",
+    "pt": "cerveja",
+    "fr": "bière",
+    "de": "Bier",
+    "id": "bir",
+    "th": "เบียร์",
+    "zh": "啤酒",
+    "ja": "ビール",
+    "ko": "맥주",
+    "hi": "बियर",
+    "ar": "بيرة",
+    "ru": "пиво",
+    "tr": "bira"
+   },
+   "ex": {
+    "de": "Ich trinke gern ein Bier nach der Arbeit.",
+    "en": "I like to drink a beer after work."
+   }
+  },
+  "fürs": {
+   "word": "für",
+   "pos": "prep",
+   "ipa": "fyːɐ̯",
+   "gl": {
+    "vi": "cho, vì",
+    "en": "for",
+    "es": "para, por",
+    "pt": "para, por",
+    "fr": "pour",
+    "de": "für",
+    "id": "untuk",
+    "th": "สำหรับ, เพื่อ",
+    "zh": "为了,给",
+    "ja": "〜のために",
+    "ko": "~을 위해",
+    "hi": "के लिए",
+    "ar": "لـ، من أجل",
+    "ru": "для, за",
+    "tr": "için"
+   },
+   "ex": {
+    "de": "Ich kaufe Brot fürs Frühstück.",
+    "en": "I buy bread for breakfast."
+   },
+   "exForm": "fürs"
+  },
+  "Partner": {
+   "word": "Partner",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Partner",
+   "ipa": "ˈpaʁtnɐ",
+   "gl": {
+    "vi": "bạn đời, đối tác",
+    "en": "partner",
+    "es": "pareja, socio",
+    "pt": "parceiro",
+    "fr": "partenaire",
+    "de": "Partner",
+    "id": "pasangan, mitra",
+    "th": "คู่ครอง, หุ้นส่วน",
+    "zh": "伴侣,搭档",
+    "ja": "パートナー",
+    "ko": "파트너, 배우자",
+    "hi": "साथी, पार्टनर",
+    "ar": "شريك",
+    "ru": "партнёр",
+    "tr": "partner, eş"
+   },
+   "ex": {
+    "de": "Mein Partner kocht heute Abend.",
+    "en": "My partner is cooking tonight."
+   }
+  },
+  "Klappe": {
+   "word": "Klappe",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Klappen",
+   "ipa": "ˈklapə",
+   "gl": {
+    "vi": "nắp, cửa lật",
+    "en": "flap, hatch, lid",
+    "es": "trampilla, tapa",
+    "pt": "tampa, alçapão",
+    "fr": "clapet, trappe",
+    "de": "Klappe",
+    "id": "penutup, katup",
+    "th": "ฝาปิด, ช่องเปิด",
+    "zh": "盖板,翻盖",
+    "ja": "ふた、開閉口",
+    "ko": "덮개, 뚜껑 문",
+    "hi": "ढक्कन, छोटा दरवाज़ा",
+    "ar": "غطاء، فتحة",
+    "ru": "люк, крышка",
+    "tr": "kapak, klape"
+   },
+   "ex": {
+    "de": "Die Klappe zum Dachboden ist offen.",
+    "en": "The hatch to the attic is open."
+   }
+  },
+  "süß": {
+   "word": "süß",
+   "pos": "adj",
+   "ipa": "zyːs",
+   "gl": {
+    "vi": "ngọt, dễ thương",
+    "en": "sweet, cute",
+    "es": "dulce, mono",
+    "pt": "doce, fofo",
+    "fr": "sucré, mignon",
+    "de": "süß",
+    "id": "manis, lucu",
+    "th": "หวาน, น่ารัก",
+    "zh": "甜的,可爱的",
+    "ja": "甘い、かわいい",
+    "ko": "달콤한, 귀여운",
+    "hi": "मीठा, प्यारा",
+    "ar": "حلو",
+    "ru": "сладкий, милый",
+    "tr": "tatlı"
+   },
+   "ex": {
+    "de": "Der Kuchen ist mir zu süß.",
+    "en": "The cake is too sweet for me."
+   }
+  },
+  "herum": {
+   "word": "herum",
+   "pos": "adv",
+   "ipa": "hɛˈʁʊm",
+   "gl": {
+    "vi": "xung quanh",
+    "en": "around",
+    "es": "alrededor",
+    "pt": "em volta",
+    "fr": "autour",
+    "de": "herum",
+    "id": "sekeliling",
+    "th": "รอบ ๆ",
+    "zh": "围绕,四处",
+    "ja": "周りに",
+    "ko": "주위에",
+    "hi": "चारों ओर",
+    "ar": "حول",
+    "ru": "вокруг",
+    "tr": "etrafında"
+   },
+   "ex": {
+    "de": "Die Kinder laufen um den Tisch herum.",
+    "en": "The children are running around the table."
+   }
+  },
+  "Finger": {
+   "word": "Finger",
+   "pos": "n",
+   "gender": "m",
+   "plural": "Finger",
+   "ipa": "ˈfɪŋɐ",
+   "gl": {
+    "vi": "ngón tay",
+    "en": "finger",
+    "es": "dedo",
+    "pt": "dedo",
+    "fr": "doigt",
+    "de": "Finger",
+    "id": "jari",
+    "th": "นิ้วมือ",
+    "zh": "手指",
+    "ja": "指",
+    "ko": "손가락",
+    "hi": "उँगली",
+    "ar": "إصبع",
+    "ru": "палец",
+    "tr": "parmak"
+   },
+   "ex": {
+    "de": "Ich habe mir den Finger verletzt.",
+    "en": "I hurt my finger."
+   }
+  },
+  "ehe": {
+   "word": "ehe",
+   "pos": "conj",
+   "ipa": "ˈeːə",
+   "gl": {
+    "vi": "trước khi",
+    "en": "before",
+    "es": "antes de que",
+    "pt": "antes que",
+    "fr": "avant que",
+    "de": "ehe",
+    "id": "sebelum",
+    "th": "ก่อนที่",
+    "zh": "在…之前",
+    "ja": "〜する前に",
+    "ko": "~하기 전에",
+    "hi": "इससे पहले कि",
+    "ar": "قبل أن",
+    "ru": "прежде чем",
+    "tr": "-meden önce"
+   },
+   "ex": {
+    "de": "Ruf mich an, ehe du losfährst.",
+    "en": "Call me before you set off."
+   }
+  },
+  "Rolle": {
+   "word": "Rolle",
+   "pos": "n",
+   "gender": "f",
+   "plural": "Rollen",
+   "ipa": "ˈʁɔlə",
+   "gl": {
+    "vi": "vai trò, vai diễn",
+    "en": "role, part",
+    "es": "papel, rol",
+    "pt": "papel",
+    "fr": "rôle",
+    "de": "Rolle",
+    "id": "peran",
+    "th": "บทบาท",
+    "zh": "角色",
+    "ja": "役割、役",
+    "ko": "역할",
+    "hi": "भूमिका",
+    "ar": "دور",
+    "ru": "роль",
+    "tr": "rol"
+   },
+   "ex": {
+    "de": "Er spielt eine wichtige Rolle im Team.",
+    "en": "He plays an important role in the team."
+   }
+  },
+  "Gleiche": {
+   "word": "gleich",
+   "pos": "adj",
+   "ipa": "ɡlaɪ̯ç",
+   "gl": {
+    "vi": "giống nhau, như nhau",
+    "en": "same, equal",
+    "es": "igual, mismo",
+    "pt": "igual, mesmo",
+    "fr": "pareil, même",
+    "de": "gleich",
+    "id": "sama",
+    "th": "เหมือนกัน",
+    "zh": "相同的",
+    "ja": "同じ",
+    "ko": "같은",
+    "hi": "समान, वही",
+    "ar": "مماثل، نفس",
+    "ru": "одинаковый, тот же",
+    "tr": "aynı"
+   },
+   "ex": {
+    "de": "Ich nehme das Gleiche wie du.",
+    "en": "I'll have the same as you."
+   },
+   "exForm": "Gleiche"
+  }
+ },
+ "auditA": {
+  "Dir": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "einen": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "lass": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct; hi gloss slightly loose"
+  },
+  "Ihrer": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct; example a bit contrived but fine"
+  },
+  "beim": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct; gloss does not cover activity sense 'beim Kochen' (while/during) shown in example"
+  },
+  "gefunden": {
+   "ok": false,
+   "score": 3,
+   "why": "hi gloss ढूँढना means 'search/look for', not 'find'; rest correct"
+  },
+  "Freunde": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct; only vi/en carry 'boyfriend' sense"
+  },
+  "gewesen": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct; EN 'have been to Berlin' more idiomatic"
+  },
+  "Guter": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "Tage": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "allen": {
+   "ok": true,
+   "score": 4,
+   "why": "Pronoun sense; ja/ko glosses are attributive determiners (すべての/모든) rather than 'everyone'"
+  },
+  "jungen": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "gegeben": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "geworden": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "Neues": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "Gutes": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct; 'alles Gute' more common but natural"
+  },
+  "gebracht": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "Großer": {
+   "ok": false,
+   "score": 3,
+   "why": "Example unnatural: sentence-initial 'Großer Lärm kam aus der Küche' is odd; 'Lauter Lärm kam...' or 'Aus der Küche kam großer Lärm' is idiomatic"
+  },
+  "gefragt": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "gestorben": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "behalten": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "jemals": {
+   "ok": false,
+   "score": 3,
+   "why": "fr 'jamais' and ar 'أبدًا' primarily mean 'never' – misleading glosses for 'ever'; es 'jamás' likewise leans 'never'"
+  },
+  "gefährlich": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "Meister": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "Antwort": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "geschickt": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "obwohl": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "gewinnen": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "voller": {
+   "ok": true,
+   "score": 4,
+   "why": "'voller + noun' is an indeclinable form; acceptable under voll"
+  },
+  "dumm": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "schlimmer": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "Augenblick": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "benutzen": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "welcher": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct; example uses it as determiner while pos=pron"
+  },
+  "Anfang": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "schönen": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "arm": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "Bier": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "fürs": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "Partner": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "Klappe": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct; common colloquial 'mouth' sense omitted"
+  },
+  "süß": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "herum": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "Finger": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "ehe": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "Rolle": {
+   "ok": true,
+   "score": 5,
+   "why": "Lemma, pos, IPA, glosses and de-DE example correct"
+  },
+  "Gleiche": {
+   "ok": true,
+   "score": 4,
+   "why": "Nominalised 'das Gleiche' under adj gleich; acceptable"
+  }
+ },
+ "auditB": {
+  "Dir": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "einen": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "lass": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "Ihrer": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "beim": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "gefunden": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "Freunde": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "gewesen": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "Guter": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "Tage": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "allen": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation; IPA is for lemma alle"
+  },
+  "jungen": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "gegeben": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "geworden": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "Neues": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "Gutes": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "gebracht": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "Großer": {
+   "ok": false,
+   "score": 3,
+   "why": "Example \"Großer Lärm\" without article is stilted; \"Ein großer Lärm\"/\"Lauter Lärm\" more natural; EN \"great racket\" loose"
+  },
+  "gefragt": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "gestorben": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "behalten": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "jemals": {
+   "ok": false,
+   "score": 2,
+   "why": "Glosses misleading: es \"jamás\", fr \"jamais\", zh \"有朝一日\", ar \"أبدًا\" mean never/someday, not \"ever\" in questions"
+  },
+  "gefährlich": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "Meister": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "Antwort": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "geschickt": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "obwohl": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "gewinnen": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "voller": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "dumm": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "schlimmer": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "Augenblick": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "benutzen": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "welcher": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "Anfang": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "schönen": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "arm": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation; tr fakir slightly archaic (yoksul more common)"
+  },
+  "Bier": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "fürs": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "Partner": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "Klappe": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "süß": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "herum": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "Finger": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "ehe": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation; conj is dated/literary but valid"
+  },
+  "Rolle": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  },
+  "Gleiche": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct lemma/pos, IPA, glosses, natural de-DE example, faithful translation"
+  }
+ },
+ "bt": {
+  "Dir": {
+   "bt": {
+    "vi": "you, you (informal, close)",
+    "es": "you (informal)",
+    "pt": "you (informal)",
+    "fr": "you, you (informal)",
+    "id": "you (intimate)",
+    "th": "she, you (informal)",
+    "zh": "you",
+    "ja": "you (familiar)",
+    "ko": "you (friendly speech)",
+    "hi": "you (informal)",
+    "ar": "you (informal)",
+    "ru": "you (informal)",
+    "tr": "you (informal)"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": false,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "einen": {
+   "bt": {
+    "vi": "one (indefinite article)",
+    "es": "a, an (one)",
+    "pt": "a, an (one)",
+    "fr": "a, an (one)",
+    "id": "a, one person",
+    "th": "one (indefinite article)",
+    "zh": "a (indefinite article)",
+    "ja": "one (indefinite article)",
+    "ko": "one (indefinite article)",
+    "hi": "one",
+    "ar": "one (indefinite article)",
+    "ru": "one, some (indefinite article)",
+    "tr": "one"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "lass": {
+   "bt": {
+    "vi": "to let, allow, leave behind",
+    "es": "to let, to allow",
+    "pt": "to let, to allow",
+    "fr": "to let",
+    "id": "to let, to allow",
+    "th": "to let, to allow",
+    "zh": "to let, allow",
+    "ja": "to make do, to leave alone",
+    "ko": "to make (someone) do, to leave alone",
+    "hi": "to give, to leave",
+    "ar": "to leave, to allow",
+    "ru": "to allow, to leave",
+    "tr": "to let, to allow"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": false,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "Ihrer": {
+   "bt": {
+    "vi": "your (of you, honorific)",
+    "es": "your (of you, formal)",
+    "pt": "your (formal)",
+    "fr": "your (formal address)",
+    "id": "belonging to you (formal)",
+    "th": "of you (polite)",
+    "zh": "your (polite)",
+    "ja": "your (honorific)",
+    "ko": "your (honorific)",
+    "hi": "your (respectful)",
+    "ar": "yours (formal)",
+    "ru": "your (polite form)",
+    "tr": "yours"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "beim": {
+   "bt": {
+    "vi": "at, at, beside",
+    "es": "at the house of, next to",
+    "pt": "at, next to, near",
+    "fr": "at (someone's place), near",
+    "id": "at, on, near",
+    "th": "at, near, with",
+    "zh": "at ... there, near",
+    "ja": "at ~, near ~",
+    "ko": "to/at (someone), beside",
+    "hi": "near (someone), at (someone's place)",
+    "ar": "at, next to",
+    "ru": "at, near, around",
+    "tr": "next to, -at"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "gefunden": {
+   "bt": {
+    "vi": "to find, to see",
+    "es": "to find",
+    "pt": "to find, to figure out",
+    "fr": "to find",
+    "id": "to find",
+    "th": "to find, to meet with",
+    "zh": "to find, to discover",
+    "ja": "to find",
+    "ko": "to find, to discover",
+    "hi": "to search, to get",
+    "ar": "to find",
+    "ru": "to find",
+    "tr": "to find"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "Freunde": {
+   "bt": {
+    "vi": "friend, boyfriend",
+    "es": "friend",
+    "pt": "friend",
+    "fr": "friend",
+    "id": "friend",
+    "th": "friend",
+    "zh": "friend",
+    "ja": "friend",
+    "ko": "friend",
+    "hi": "friend",
+    "ar": "friend",
+    "ru": "friend",
+    "tr": "friend"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "gewesen": {
+   "bt": {
+    "vi": "is, are, at",
+    "es": "to be, to be (estar)",
+    "pt": "to be",
+    "fr": "to be",
+    "id": "is, there is",
+    "th": "to be, to be at, is",
+    "zh": "is, at",
+    "ja": "to be, to exist",
+    "ko": "to be, to exist",
+    "hi": "to be",
+    "ar": "to be",
+    "ru": "to be",
+    "tr": "to be"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "Guter": {
+   "bt": {
+    "vi": "good",
+    "es": "good",
+    "pt": "good",
+    "fr": "good",
+    "id": "good, nice",
+    "th": "good",
+    "zh": "good",
+    "ja": "good",
+    "ko": "good",
+    "hi": "good",
+    "ar": "good",
+    "ru": "good",
+    "tr": "good"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "Tage": {
+   "bt": {
+    "vi": "day",
+    "es": "day",
+    "pt": "day",
+    "fr": "day",
+    "id": "day",
+    "th": "day",
+    "zh": "day",
+    "ja": "day",
+    "ko": "day",
+    "hi": "day",
+    "ar": "day",
+    "ru": "day",
+    "tr": "day"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "allen": {
+   "bt": {
+    "vi": "all people",
+    "es": "all",
+    "pt": "all",
+    "fr": "all",
+    "id": "all",
+    "th": "all, everyone",
+    "zh": "all, whole",
+    "ja": "all",
+    "ko": "all",
+    "hi": "all, everyone",
+    "ar": "all, everyone",
+    "ru": "all",
+    "tr": "all, whole"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "jungen": {
+   "bt": {
+    "vi": "young",
+    "es": "young",
+    "pt": "young",
+    "fr": "young",
+    "id": "young",
+    "th": "youthful, young-aged",
+    "zh": "young",
+    "ja": "young",
+    "ko": "young",
+    "hi": "young",
+    "ar": "young, young age",
+    "ru": "young",
+    "tr": "young"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "gegeben": {
+   "bt": {
+    "vi": "to hand, to give",
+    "es": "to give",
+    "pt": "to give",
+    "fr": "to give",
+    "id": "to give",
+    "th": "to give",
+    "zh": "to give",
+    "ja": "to give",
+    "ko": "to give",
+    "hi": "to give",
+    "ar": "gives",
+    "ru": "to give",
+    "tr": "to give"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "geworden": {
+   "bt": {
+    "vi": "to become",
+    "es": "to become, to come to be",
+    "pt": "to become, to stay",
+    "fr": "to become",
+    "id": "to become",
+    "th": "to become",
+    "zh": "to become, to turn into",
+    "ja": "to become",
+    "ko": "to become",
+    "hi": "to become, to be",
+    "ar": "to become",
+    "ru": "to become",
+    "tr": "to become"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "Neues": {
+   "bt": {
+    "vi": "new",
+    "es": "new",
+    "pt": "new",
+    "fr": "new",
+    "id": "new",
+    "th": "new",
+    "zh": "new",
+    "ja": "new",
+    "ko": "new",
+    "hi": "new",
+    "ar": "new",
+    "ru": "new",
+    "tr": "new"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "Gutes": {
+   "bt": {
+    "vi": "good",
+    "es": "good",
+    "pt": "good",
+    "fr": "good",
+    "id": "good, nice",
+    "th": "good",
+    "zh": "good",
+    "ja": "good",
+    "ko": "good",
+    "hi": "good",
+    "ar": "good",
+    "ru": "good",
+    "tr": "good"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "gebracht": {
+   "bt": {
+    "vi": "to bring over, to carry",
+    "es": "to bring, to carry",
+    "pt": "to bring, to carry",
+    "fr": "to bring",
+    "id": "to bring",
+    "th": "to bring, to take along",
+    "zh": "to bring, to take",
+    "ja": "to bring",
+    "ko": "to bring",
+    "hi": "to bring",
+    "ar": "brings",
+    "ru": "to bring",
+    "tr": "to bring"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "Großer": {
+   "bt": {
+    "vi": "big, large, tall",
+    "es": "big, tall",
+    "pt": "big, tall",
+    "fr": "big",
+    "id": "big, tall",
+    "th": "big, tall",
+    "zh": "big, tall",
+    "ja": "big",
+    "ko": "big",
+    "hi": "big",
+    "ar": "big",
+    "ru": "big, tall",
+    "tr": "big"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "gefragt": {
+   "bt": {
+    "vi": "ask",
+    "es": "ask",
+    "pt": "ask",
+    "fr": "ask",
+    "id": "asked",
+    "th": "ask",
+    "zh": "ask",
+    "ja": "to ask",
+    "ko": "to ask",
+    "hi": "to ask",
+    "ar": "asks",
+    "ru": "to ask",
+    "tr": "to ask"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "gestorben": {
+   "bt": {
+    "vi": "to die",
+    "es": "to die",
+    "pt": "to die",
+    "fr": "to die",
+    "id": "passed away",
+    "th": "die",
+    "zh": "to die, to pass away",
+    "ja": "to die",
+    "ko": "to die",
+    "hi": "to die",
+    "ar": "dies",
+    "ru": "to die",
+    "tr": "to die"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "behalten": {
+   "bt": {
+    "vi": "to keep back",
+    "es": "to keep, to keep (conserve)",
+    "pt": "to keep, to maintain",
+    "fr": "to keep",
+    "id": "to store, to maintain",
+    "th": "to keep",
+    "zh": "to keep, to keep",
+    "ja": "to keep, to set aside",
+    "ko": "to keep, to hold",
+    "hi": "to keep, to take",
+    "ar": "keeps for",
+    "ru": "to keep for oneself",
+    "tr": "to keep"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "jemals": {
+   "bt": {
+    "vi": "ever, have ever",
+    "es": "ever, never",
+    "pt": "ever, already",
+    "fr": "never, one day",
+    "id": "ever, once",
+    "th": "ever",
+    "zh": "once, someday",
+    "ja": "once, ever",
+    "ko": "even once, once",
+    "hi": "ever, at any time",
+    "ar": "at any time, never",
+    "ru": "ever",
+    "tr": "ever, so far"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "gefährlich": {
+   "bt": {
+    "vi": "dangerous",
+    "es": "dangerous",
+    "pt": "dangerous",
+    "fr": "dangerous",
+    "id": "dangerous",
+    "th": "dangerous",
+    "zh": "dangerous",
+    "ja": "dangerous",
+    "ko": "dangerous",
+    "hi": "dangerous",
+    "ar": "dangerous",
+    "ru": "dangerous",
+    "tr": "dangerous"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "Meister": {
+   "bt": {
+    "vi": "masters, head workers",
+    "es": "master",
+    "pt": "master",
+    "fr": "master",
+    "id": "expert, master",
+    "th": "master, craftsman",
+    "zh": "master, expert",
+    "ja": "master craftsman, master (expert)",
+    "ko": "craftsman, master",
+    "hi": "master, craftsman",
+    "ar": "master, craft teacher",
+    "ru": "master",
+    "tr": "master"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "Antwort": {
+   "bt": {
+    "vi": "answer",
+    "es": "answer",
+    "pt": "answer",
+    "fr": "answer",
+    "id": "answer",
+    "th": "answer",
+    "zh": "answer, reply",
+    "ja": "answer",
+    "ko": "answer",
+    "hi": "answer, reply",
+    "ar": "answer",
+    "ru": "answer",
+    "tr": "answer"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "geschickt": {
+   "bt": {
+    "vi": "to send",
+    "es": "to send, to send",
+    "pt": "to send",
+    "fr": "to send",
+    "id": "sending",
+    "th": "to send",
+    "zh": "to mail, to send",
+    "ja": "to send",
+    "ko": "to send",
+    "hi": "to send",
+    "ar": "sends",
+    "ru": "to send",
+    "tr": "to send"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "obwohl": {
+   "bt": {
+    "vi": "although",
+    "es": "although",
+    "pt": "although, despite",
+    "fr": "although",
+    "id": "although",
+    "th": "although",
+    "zh": "although",
+    "ja": "although, though",
+    "ko": "even though",
+    "hi": "although, even though",
+    "ar": "although",
+    "ru": "although",
+    "tr": "despite, though"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "gewinnen": {
+   "bt": {
+    "vi": "to win, to obtain",
+    "es": "to win",
+    "pt": "to win, to defeat",
+    "fr": "to win",
+    "id": "to win",
+    "th": "to win",
+    "zh": "to win",
+    "ja": "to win",
+    "ko": "to win",
+    "hi": "to win",
+    "ar": "wins",
+    "ru": "to win",
+    "tr": "to win"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "voller": {
+   "bt": {
+    "vi": "full",
+    "es": "full",
+    "pt": "full",
+    "fr": "full",
+    "id": "full",
+    "th": "full",
+    "zh": "full",
+    "ja": "full of",
+    "ko": "full",
+    "hi": "filled",
+    "ar": "full",
+    "ru": "full",
+    "tr": "full"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "dumm": {
+   "bt": {
+    "vi": "stupid, foolish",
+    "es": "silly",
+    "pt": "stupid, dumb",
+    "fr": "stupid",
+    "id": "stupid",
+    "th": "stupid",
+    "zh": "stupid",
+    "ja": "foolish",
+    "ko": "foolish",
+    "hi": "fool, foolish",
+    "ar": "stupid",
+    "ru": "stupid",
+    "tr": "stupid"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "schlimmer": {
+   "bt": {
+    "vi": "bad, terrible",
+    "es": "bad, serious",
+    "pt": "bad, serious",
+    "fr": "serious, bad",
+    "id": "bad, severe",
+    "th": "bad, serious",
+    "zh": "bad, serious",
+    "ja": "terrible",
+    "ko": "severe, bad",
+    "hi": "bad, serious",
+    "ar": "bad, serious",
+    "ru": "bad, serious",
+    "tr": "bad, serious"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "Augenblick": {
+   "bt": {
+    "vi": "moment",
+    "es": "moment",
+    "pt": "moment, instant",
+    "fr": "instant",
+    "id": "moment, instant",
+    "th": "moment",
+    "zh": "moment",
+    "ja": "moment",
+    "ko": "moment",
+    "hi": "moment, instant",
+    "ar": "moment",
+    "ru": "moment",
+    "tr": "moment, instant"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "benutzen": {
+   "bt": {
+    "vi": "use",
+    "es": "use, utilize",
+    "pt": "use, utilize",
+    "fr": "use",
+    "id": "using",
+    "th": "use",
+    "zh": "use",
+    "ja": "use",
+    "ko": "use",
+    "hi": "to use",
+    "ar": "uses",
+    "ru": "to use",
+    "tr": "to use"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "welcher": {
+   "bt": {
+    "vi": "which, which one",
+    "es": "which",
+    "pt": "which",
+    "fr": "which",
+    "id": "which",
+    "th": "which, which one",
+    "zh": "which",
+    "ja": "which",
+    "ko": "which",
+    "hi": "which kind",
+    "ar": "which",
+    "ru": "which",
+    "tr": "which"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "Anfang": {
+   "bt": {
+    "vi": "beginning, first part",
+    "es": "beginning, start",
+    "pt": "beginning, start",
+    "fr": "beginning",
+    "id": "beginning",
+    "th": "starting point",
+    "zh": "start, beginning",
+    "ja": "beginning",
+    "ko": "start",
+    "hi": "beginning",
+    "ar": "beginning",
+    "ru": "beginning",
+    "tr": "beginning"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "schönen": {
+   "bt": {
+    "vi": "beautiful",
+    "es": "pretty, beautiful",
+    "pt": "pretty, cute",
+    "fr": "beautiful, pretty",
+    "id": "beautiful, good",
+    "th": "beautiful, good",
+    "zh": "beautiful, good",
+    "ja": "beautiful, lovely",
+    "ko": "beautiful, good",
+    "hi": "beautiful",
+    "ar": "beautiful",
+    "ru": "beautiful, good",
+    "tr": "beautiful"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "arm": {
+   "bt": {
+    "vi": "poor",
+    "es": "poor",
+    "pt": "poor",
+    "fr": "poor",
+    "id": "poor",
+    "th": "poor",
+    "zh": "poor",
+    "ja": "poor",
+    "ko": "poor",
+    "hi": "poor",
+    "ar": "poor",
+    "ru": "poor",
+    "tr": "poor"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "Bier": {
+   "bt": {
+    "vi": "beer",
+    "es": "beer",
+    "pt": "beer",
+    "fr": "beer",
+    "id": "beer",
+    "th": "beer",
+    "zh": "beer",
+    "ja": "beer",
+    "ko": "beer",
+    "hi": "beer",
+    "ar": "beer",
+    "ru": "beer",
+    "tr": "beer"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "fürs": {
+   "bt": {
+    "vi": "for, because",
+    "es": "for, by",
+    "pt": "for, by",
+    "fr": "for",
+    "id": "for",
+    "th": "for, in order to",
+    "zh": "for, to",
+    "ja": "for ~",
+    "ko": "for ~",
+    "hi": "for",
+    "ar": "for, from",
+    "ru": "for, for",
+    "tr": "for"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "Partner": {
+   "bt": {
+    "vi": "life partner, business partner",
+    "es": "partner, couple, partner (business)",
+    "pt": "partner",
+    "fr": "partner",
+    "id": "spouse, partner",
+    "th": "spouse, partner",
+    "zh": "partner, companion",
+    "ja": "partner",
+    "ko": "partner, spouse",
+    "hi": "partner, companion",
+    "ar": "partner",
+    "ru": "partner",
+    "tr": "partner, spouse"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "Klappe": {
+   "bt": {
+    "vi": "lid, flip door",
+    "es": "hatch, lid",
+    "pt": "lid, trapdoor",
+    "fr": "flap, trap",
+    "id": "lid, valve",
+    "th": "lid, opening",
+    "zh": "cover plate, flip cover",
+    "ja": "lid, opening and closing port",
+    "ko": "lid, lid door",
+    "hi": "lid, small door",
+    "ar": "cover, opening",
+    "ru": "hatch, lid",
+    "tr": "flap, lid, clapper"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "süß": {
+   "bt": {
+    "vi": "sweet, cute",
+    "es": "sweet, cute",
+    "pt": "sweet, cute",
+    "fr": "sweet, cute",
+    "id": "sweet, cute",
+    "th": "sweet, cute",
+    "zh": "sweet, cute",
+    "ja": "sweet, cute",
+    "ko": "sweet, cute",
+    "hi": "sweet, cute",
+    "ar": "sweet",
+    "ru": "sweet, cute",
+    "tr": "sweet"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "herum": {
+   "bt": {
+    "vi": "around",
+    "es": "around",
+    "pt": "around",
+    "fr": "around",
+    "id": "surroundings",
+    "th": "around",
+    "zh": "around, everywhere",
+    "ja": "around",
+    "ko": "around",
+    "hi": "all around",
+    "ar": "around",
+    "ru": "around",
+    "tr": "around"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "Finger": {
+   "bt": {
+    "vi": "finger",
+    "es": "finger",
+    "pt": "finger",
+    "fr": "finger",
+    "id": "finger",
+    "th": "finger",
+    "zh": "finger",
+    "ja": "finger",
+    "ko": "finger",
+    "hi": "finger",
+    "ar": "finger",
+    "ru": "finger",
+    "tr": "finger"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "ehe": {
+   "bt": {
+    "vi": "before that",
+    "es": "before that",
+    "pt": "before that",
+    "fr": "before that",
+    "id": "before",
+    "th": "before that",
+    "zh": "before",
+    "ja": "before doing",
+    "ko": "before doing",
+    "hi": "before that",
+    "ar": "before that",
+    "ru": "before",
+    "tr": "before doing"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "Rolle": {
+   "bt": {
+    "vi": "role, acting role",
+    "es": "role, part",
+    "pt": "paper, role",
+    "fr": "role",
+    "id": "role",
+    "th": "role",
+    "zh": "role",
+    "ja": "role, part",
+    "ko": "role",
+    "hi": "role",
+    "ar": "role",
+    "ru": "role",
+    "tr": "role"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "Gleiche": {
+   "bt": {
+    "vi": "same, alike",
+    "es": "same, equal",
+    "pt": "equal, same",
+    "fr": "same, equal",
+    "id": "same",
+    "th": "same",
+    "zh": "same",
+    "ja": "same",
+    "ko": "same",
+    "hi": "same, that very",
+    "ar": "identical, same",
+    "ru": "identical, same",
+    "tr": "same"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  }
+ }
+}
