@@ -183,7 +183,8 @@
       box-shadow: 0 6px 18px rgba(79,70,229,.45); animation: pop .12s ease-out; }
     .fab:hover { transform: scale(1.08); }
     .fab[hidden], .box[hidden], .vbtoast[hidden], .vbtip[hidden] { display: none; }
-    @media (pointer: coarse) { .spk, .btn, .back, .x { min-height: 44px; min-width: 44px; } .fab { width: 44px; height: 44px; } }
+    @media (pointer: coarse) { .spk, .btn, .back, .x { min-height: 44px; min-width: 44px; } .lw { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; } .st-l { min-height: 44px; } .fab { width: 44px; height: 44px; } }
+    .foot { flex-wrap: wrap; gap: 6px; } .foot .btn { padding: 7px 10px; }
     .vbtip { position: fixed; z-index: 2147483647; max-width: 300px; background: #1c1d2b; color: #fff; padding: 5px 9px; border-radius: 8px; font: 500 12.5px/1.4 -apple-system, "Segoe UI", sans-serif; box-shadow: 0 6px 18px rgba(0,0,0,.22); pointer-events: none; }
     .vbtoast { position: fixed; right: 18px; bottom: 18px; z-index: 2147483647; background: #1c1d2b; color: #fff; padding: 10px 14px; border-radius: 12px; font: 600 13px/1.4 -apple-system, "Segoe UI", sans-serif; box-shadow: 0 10px 30px rgba(0,0,0,.25); animation: pop .2s ease-out; }
     .tr-head { display: flex; gap: 8px; align-items: center; padding: 12px 14px 8px; }
