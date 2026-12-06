@@ -3,8 +3,8 @@
 :root { color-scheme: dark; --ink: #F4F7F6; --mut: rgba(244,247,246,.72); --dim: rgba(244,247,246,.55); --acc: #FFD8A8; --glass: rgba(10,25,25,.38); --line: rgba(255,255,255,.18); --chip: rgba(255,255,255,.14); --focus: #FFB054; }
 @media (prefers-color-scheme: dark) { :root { --glass: rgba(4,14,15,.5); } }
 * { box-sizing: border-box; }
-html, body { margin: 0; } html { background: #0F3D3E; }
-body { min-height: 100vh; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; color: var(--ink);
+html, body { margin: 0; }
+body { min-height: 100vh; min-height: 100dvh; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; color: var(--ink);
   background: linear-gradient(160deg, var(--a, #0F3D3E), var(--b, #1F7A72) 55%, var(--c, #E5502F)); background-attachment: fixed; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; }
 @media (prefers-color-scheme: dark) { body { background: linear-gradient(160deg, #061617, var(--a, #0F3D3E) 55%, color-mix(in srgb, var(--c, #E5502F) 45%, #0b1e2a)); background-attachment: fixed; } }
 button, input { font: inherit; color: inherit; }
