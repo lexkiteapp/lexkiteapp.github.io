@@ -72,6 +72,7 @@ export function schedule(T, lines, B) {
   const MX = mixGestures(T.mix);
   const XP = T.expr ? CORE.EXPR[T.expr] : null;
   if (T.expr && !XP) ev.push({ t: 0, kind: 'error', why: `unknown expression ${T.expr} (TeacherRig EXPR)` });
+  if (T.mix && T.mix.attn) ev.push({ t: 0, kind: 'gesture', name: 'nod', why: 'open' });   // attention trial: the head moves from frame 0 (procedural – never covers the mouth)
   const react = T.pose && T.pose.clip ? { after: T.pose.after, g: GEST_FOR_POSE(T.pose.clip) } : null;
   const at = (t, kind, name, why) => ev.push({ t: r3(Math.max(0, t)), kind, name, why });
   lines.forEach((l, i) => {
