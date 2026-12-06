@@ -90,7 +90,8 @@
       if (k === 'goal') { if (K) K.setupGoal(pick); // nạp CSS .trk-vs (chip biến thể) của tracks.js
         Object.assign(d, { q: t('Mục tiêu của bạn là gì?'), foot: t('Chọn 1 gói – có thể học thêm gói khác sau.'),
           tracks: (K ? K.IDS : []).map(id => { const x = K.TR[id], on = id === pick.track; return { id, on, tpl: TPL[id] || 'c4', name: x.name, sub: x.benefit, badge: x.em, vs: vsOf(x, on) }; }) }); }
-      if (k === 'level') { const ss = tr ? tr.stages : []; // cùng nhãn với Tracks.lvBtns; chưa chọn = chặng đầu sáng sẵn như bản cũ
+      if (k === 'level') { const ss = tr ? tr.stages : []; if (ss.length && pick.lv !== 'test' && !ss.some(x => x.id === pick.lv)) pick.lv = ss[0].id; // mặc định bắt đầu từ cơ bản (Duolingo: không bắt người mới chọn): nút chính = 'Bắt đầu Ngày 1'; 'Làm bài kiểm tra đầu vào' vẫn là lựa chọn bên dưới; xếp lớp chính xác sau
+        // cùng nhãn với Tracks.lvBtns; chưa chọn = chặng đầu sáng sẵn như bản cũ
         Object.assign(d, { q: t('Trình độ hiện tại của bạn?'), isTest: pick.lv === 'test', lvs: ss.map((x, i) => ({ id: x.id, on: pick.lv === x.id || (!pick.lv && !i), bars: bars(i, ss.length), ti: tr.id === 'ielts' ? x.cefr : 'CEFR ' + x.cefr, sub: tr.id === 'ielts' ? x.band : '' })) }); }
       if (k === 'target') Object.assign(d, { q: tLabel(), bands: TARGETS[pick.exam].map(v => ({ v, on: pick.target === v })) });
       if (k === 'pace') { const B = S.P['onb-pace'](t, esc); // phút khớp Tutor PACE · số từ mới = dailyNew: 1 chuỗi có sẵn, mẫu tách viên phút + dòng phụ

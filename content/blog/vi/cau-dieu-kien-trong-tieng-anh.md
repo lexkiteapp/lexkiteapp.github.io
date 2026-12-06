@@ -36,7 +36,7 @@ quiz: [
 ]
 ---
 
-Khi nói về những tình huống giả định, dự định trong tương lai hay tiếc nuối trong quá khứ, người bản ngữ luôn sử dụng các cấu trúc điều kiện để diễn đạt chính xác mức độ khả thi. Nắm vững bản chất của **câu điều kiện trong tiếng anh** không chỉ giúp bạn chấm dứt thói quen học vẹt công thức mà còn giúp nâng cao độ chính xác về ngữ pháp trong bài thi IELTS hay giao tiếp thường nhật.
+Khi nói về những tình huống giả định, dự định trong tương lai hay tiếc nuối trong quá khứ, người bản ngữ luôn sử dụng các cấu trúc điều kiện để diễn đạt chính xác mức độ khả thi. Nắm vững bản chất của **câu điều kiện trong tiếng anh** không chỉ giúp bạn chấm dứt thói quen học vẹt công thức mà còn giúp nâng cao độ chính xác về ngữ pháp trong bài thi IELTS hay giao tiếp thường nhật. Muốn thấy cả 12 thì trên một trang, xem [các thì trong tiếng Anh](/vi/blog/cac-thi-trong-tieng-anh/).
 
 Mỗi câu điều kiện cơ bản gồm hai phần: mệnh đề điều kiện (thường bắt đầu bằng *If*) và mệnh đề kết quả chính. Tùy vào tính xác thực của giả thiết tại thời điểm nói, chúng ta sẽ áp dụng các kiểu câu điều kiện từ loại 0, loại 1, loại 2, loại 3 cho đến câu điều kiện hỗn hợp. Cùng tìm hiểu cấu trúc chi tiết, cách đảo ngữ và bài tập thực hành ngay dưới đây.
 

@@ -24,7 +24,7 @@ for (const [W, H] of [[390, 844], [768, 1024]]) {
     await page.evaluate(x => { location.hash = x; scrollTo(0, 0); }, h); await page.waitForTimeout(1000);
     const r = await page.evaluate(() => {
       const vw = innerWidth, vh = innerHeight, sel = e => e.tagName.toLowerCase() + (e.id ? '#' + e.id : '') + (typeof e.className === 'string' && e.className ? '.' + e.className.trim().split(/\s+/)[0] : '');
-      const vis = e => { const q = e.getBoundingClientRect(), s = getComputedStyle(e); return q.width > 2 && q.height > 2 && s.visibility !== 'hidden' && s.display !== 'none' && q.bottom > 0 && q.top < vh; };
+      const vis = e => { const q = e.getBoundingClientRect(), s = getComputedStyle(e); return q.width > 2 && q.height > 2 && s.visibility !== 'hidden' && s.display !== 'none' && q.bottom > 0 && q.top < vh && (!e.checkVisibility || e.checkVisibility()); }; // checkVisibility: nội dung <details> đóng (content-visibility:hidden của ::details-content) vẫn có hộp nhưng không vẽ – không tính là "bị che" (báo giả #/skill/listening@768 06/12)
       const fixed = [...document.querySelectorAll('body *')].filter(e => { const s = getComputedStyle(e).position; return (s === 'fixed' || s === 'sticky') && vis(e) && !e.closest('.skip-link,#toast,.toast,[aria-hidden=true]') && !e.matches('.skip-link'); });
       const bad = fixed.filter(e => { const q = e.getBoundingClientRect(); return q.left < -1 || q.right > vw + 1; }).map(e => sel(e) + ' ' + Math.round(e.getBoundingClientRect().left) + '..' + Math.round(e.getBoundingClientRect().right));
       scrollTo(0, 1e7);

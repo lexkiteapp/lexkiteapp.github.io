@@ -45,7 +45,7 @@ quiz: [
 ]
 publishAt: 2026-11-30T12:18:00+05:30
 ---
-**Conditional sentences** describe a condition and its result: *If you heat ice, it melts. If I won the lottery, I'd travel.* The forms look confusing in lists, but they follow one logic. Ask two questions: **Is this real or imaginary?** and **When is it: always, the future, the present, or the past?** The answers tell you which conditional to use, and the verb forms follow automatically.
+**Conditional sentences** describe a condition and its result: *If you heat ice, it melts. If I won the lottery, I'd travel.* The forms look confusing in lists, but they follow one logic. Ask two questions: **Is this real or imaginary?** and **When is it: always, the future, the present, or the past?** The answers tell you which conditional to use, and the verb forms follow automatically. For all twelve tenses on one page, see our [guide to English tenses](/en/blog/english-tenses-overview/).
 
 ## How conditional sentences work
 

@@ -15,7 +15,7 @@ qualityScore: 94
 author: Lexkite
 status: ready
 ---
-The best linking words for IELTS Writing are the ones that show a real logical relationship, such as contrast (*however*, *whereas*), cause (*because of*, *as a result*) or addition (*moreover*, *in addition*), used accurately and only where the reader needs a signal. Examiners do not count connectors. Under Coherence and Cohesion they judge whether your ideas progress logically and whether cohesive devices are used appropriately; too many, or the wrong ones, can lower that score just as much as too few.
+The best linking words for IELTS Writing are the ones that show a real logical relationship, such as contrast (*however*, *whereas*), cause (*because of*, *as a result*) or addition (*moreover*, *in addition*), used accurately and only where the reader needs a signal. Examiners do not count connectors. Under Coherence and Cohesion they judge whether your ideas progress logically and whether cohesive devices are used appropriately; too many, or the wrong ones, can lower that score just as much as too few. Other Task 2 types have their own guides: the [discussion essay](/en/blog/ielts-discussion-essay/) and the [advantages and disadvantages essay](/en/blog/ielts-advantages-disadvantages-essay/).
 
 So the goal is not a longer list. It is choosing the right word for the relationship, punctuating it correctly and, often, linking ideas without a connector at all. This guide covers all three, with an exercise at the end.
 
