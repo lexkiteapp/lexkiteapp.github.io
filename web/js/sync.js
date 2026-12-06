@@ -121,7 +121,7 @@
       const x = A[k] || {}, y = B[k] || {}, m = {};
       for (const q of new Set([...Object.keys(x), ...Object.keys(y)])) {
         const u = x[q], v = y[q];
-        m[q] = !u ? v : !v ? u : (v.t > u.t || (v.t === u.t && JSON.stringify(v) > JSON.stringify(u))) ? v : u;
+        m[q] = !u ? v : !v ? u : (v.t > u.t || (v.t === u.t && stable(v) > stable(u))) ? v : u;
       }
       const cut = m['~'] ? +m['~'].t || 0 : 0;
       for (const q of Object.keys(m)) if (q !== '~' && (+m[q].t || 0) <= cut) delete m[q];
