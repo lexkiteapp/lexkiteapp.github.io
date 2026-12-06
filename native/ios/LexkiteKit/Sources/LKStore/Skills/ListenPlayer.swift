@@ -23,7 +23,10 @@ public protocol ListenIO: AnyObject {
     func speak(_ pieces: [String], voice: CastVoice, rate: Double, onStart: @escaping () -> Void) async
     func wait(ms: Int) async
     func stop()
+    /// true when one `clip` call already walks every CDN origin itself (the app's resolver): the player then does not retry a failed clip on the next origin
+    var failsOverItself: Bool { get }
 }
+public extension ListenIO { var failsOverItself: Bool { false } }
 
 /// web `Player` (listening.js:56): plays the lines of a part in order – clip when the CDN has one, else the cast device voice –
 /// with the pauses, the gaps, rewinding and the fallbacks. Event order, waits and rates are verified by vectors `listen.player`.
@@ -123,7 +126,7 @@ public final class ListenPlayer {
                 while true {
                     r = await io.clip(key, rate: rate) { [weak self] in self?.audioDown = 0; self?.sound() }
                     guard my == seq else { return }
-                    if case .failed(false) = r, bi + 1 < origins { cdnFails += 2; bi += 1; continue }
+                    if case .failed(false) = r, !io.failsOverItself, bi + 1 < origins { cdnFails += 2; bi += 1; continue }
                     break
                 }
                 switch r {

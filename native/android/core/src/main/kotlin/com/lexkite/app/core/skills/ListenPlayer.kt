@@ -13,6 +13,8 @@ enum class Clip { PLAYED, MISSING, FAILED, FAILED_AFTER_START, BLOCKED }
 
 /** The platform side of the player: clips (LkAudio), device speech (TextToSpeech / AVSpeech) and timers. Every call that takes time suspends until it is finished or cancelled. */
 interface PlayerIO {
+    /** true when one [playClip] already walks every CDN origin itself (LkAudio.resolve): the player then does not retry a failed clip on the next origin. */
+    val failsOverItself: Boolean get() = false
     /** Can anything be played at all (device speech or clips)? false -> the "not supported" toast. */
     val canPlay: Boolean
     /** Is device speech available (else a line is skipped after 300 ms, like the web). */
@@ -104,7 +106,7 @@ class ListenPlayer(
             while (true) {
                 r = io.playClip(k, if (l.say != null) 1.0 else (rate() / 0.95).coerceIn(0.6, 1.3)) { audioDown = 0; sound() }.also { if (it != Clip.MISSING) preloadNext() }
                 if (my != seq) return true
-                if (r == Clip.FAILED && bi + 1 < origins) { cdnFails += 2; bi++; continue }
+                if (r == Clip.FAILED && !io.failsOverItself && bi + 1 < origins) { cdnFails += 2; bi++; continue }
                 break
             }
             when (r) {
