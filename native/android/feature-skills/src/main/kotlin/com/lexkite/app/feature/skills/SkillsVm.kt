@@ -283,7 +283,7 @@ class ReaderVm(private val env: SkillsEnv, private val id: String) : ViewModel()
         ui = ReaderUi(r, if (env.learnLang == "vi" || r.summaryEn.isEmpty()) r.summaryVi else r.summaryEn, passage(), Reader.highlights(st.settingStr("hl")).toSet())
     } }
     override fun onCleared() { env.vocab.audio.stop() }
-    private fun passage() = Reader.passage(r, content.lexis, { it.lowercase() in mine }, { it.lowercase() in known })
+    private fun passage() = Reader.passage(r, content.lexis, known = { it.lowercase() in known }, inDeck = { it.lowercase() in mine })
 
     fun toggle(k: String) { val u = ui ?: return; val (on, s) = Reader.toggle(u.on, k); ui = u.copy(on = on); viewModelScope.launch { env.setSetting("hl", JsonPrimitive(s)) } }
     fun word(w: String, sentence: String) {

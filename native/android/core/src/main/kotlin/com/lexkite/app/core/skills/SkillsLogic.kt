@@ -356,7 +356,7 @@ object Reader {
         val words get() = paras.flatten().flatten().count { it is Lexis.Tok }
         fun sentenceText(s: List<Any>) = s.joinToString("") { if (it is Lexis.Tok) it.text else it as String }
     }
-    fun passage(r: Reading, lexis: Lexis, inDeck: (String) -> Boolean, known: (String) -> Boolean = { false }): Passage {
+    fun passage(r: Reading, lexis: Lexis, known: (String) -> Boolean = { false }, inDeck: (String) -> Boolean): Passage {
         val p = lexis.markText(r.text, r.keywords.map { it.lowercase() }.toSet(), inDeck, known)
         return Passage(p, COUNT_KEYS.associateWith { lexis.count(p, it) })
     }
