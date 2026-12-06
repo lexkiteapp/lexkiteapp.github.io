@@ -12,7 +12,7 @@
     <span class="streak" id="streak">🔥 0</span>
   </div>
 
-  <div class="card hero-main" style="margin-top:12px">
+  <div class="card hero-main">
     <div class="row between">
       <div><div class="big-num" id="due">0</div><div class="muted small" data-tx>thẻ cần học hôm nay</div></div>
       <button class="btn primary" id="review" data-tx>Ôn ngay →</button>
@@ -23,13 +23,16 @@
   </div>
 
   <div class="sync-row" id="syncRow"></div>
-  <form class="search" id="f" style="margin-top:12px" autocomplete="off">
+  <form class="search" id="f" autocomplete="off">
     <input class="input" id="q" placeholder="Tra nhanh một từ…" data-tx-ph autofocus>
   </form>
   <div id="res"></div>
   <div id="quick"></div>
   <div id="recent"></div>
   <div id="rate"></div>
+  <div class="pp-wc" id="siteBox" hidden>
+    <label class="pp-wc-top"><span><b id="siteTxt"></b><span class="tiny muted pp-wc-sub" data-tx>Tắt để Lexkite nghỉ hẳn trên trang này: không tra từ, không đánh dấu từ, không soát lỗi viết.</span></span><input type="checkbox" id="siteOn" class="pp-switch"></label>
+  </div>
   <details class="pp-set"><summary data-tx>⚙️ Cài đặt tra từ</summary>
 
   <div class="row between small" style="margin-top:12px">
@@ -62,9 +65,6 @@
     <div class="pp-qr-title" data-tx>Quét bằng camera điện thoại để học:</div>
     <div id="qrSvg" class="pp-qr-img"></div>
     <div class="tiny muted" style="margin-top:4px">https://lexkite.com</div>
-  </div>
-  <div class="pp-wc" id="siteBox" hidden>
-    <label class="pp-wc-top"><span><b id="siteTxt"></b><span class="tiny muted pp-wc-sub" data-tx>Tắt để Lexkite nghỉ hẳn trên trang này: không tra từ, không đánh dấu từ, không soát lỗi viết.</span></span><input type="checkbox" id="siteOn" class="pp-switch"></label>
   </div>
   <div class="pp-wc" id="wcBox">
     <label class="pp-wc-top"><span><b data-tx>✍️ Soát lỗi viết</b><span class="tiny muted pp-wc-sub" data-tx>Gạch chân lỗi tiếng Anh khi bạn gõ trên mọi trang · bấm để sửa và xem vì sao sai</span></span><input type="checkbox" id="wcOn" class="pp-switch"></label>
