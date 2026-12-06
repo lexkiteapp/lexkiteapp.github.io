@@ -136,7 +136,19 @@
       n.onclick = () => { if (locked && locked()) return; onPick(o); const nb = body.children[i]; if (nb) nb.focus({ preventScroll: true }); };
       body.appendChild(n);
     });
-    if (list.length % 2 && getComputedStyle(body).gridTemplateColumns.split(' ').length === 2) body.lastChild.style.gridColumn = '1 / -1'; // số lẻ phương án trong lưới 2 cột: ô cuối trải hết hàng (không để trống 1 ô)
+    kbBody = body; kbPick = pick; if (!kbOn) { kbOn = 1; document.addEventListener('keydown', kb); }
+  }
+  // ⌨️ Bàn phím như bài tiếng Anh (lesson/ui.js keyH): 1–9 chọn phương án · Enter = Kiểm tra (kể cả khi đang đứng trên phương án vừa chọn) · Enter ở tấm phản hồi = Tiếp tục.
+  // Một bộ nghe cho cả bài ngày, phát âm, đề thi (cùng opts); câu khác vẽ #lsnBody mới → kbBody rời DOM → bộ nghe không làm gì.
+  let kbBody = null, kbPick, kbOn = 0;
+  function kb(e) {
+    const tg = e.target.closest ? e.target : document.body;
+    if (!kbBody || !kbBody.isConnected || e.defaultPrevented || e.isComposing || e.ctrlKey || e.metaKey || e.altKey || tg.closest('input,textarea,select')) return;
+    const chk = $('#lsnCheck'), nx = $('#lsnFoot:not([hidden]) #lsnNext');
+    if (/^[1-9]$/.test(e.key) && !nx) { const o = kbBody.querySelectorAll('[data-o]')[e.key - 1]; if (o && !o.disabled) { e.preventDefault(); o.click(); } return; }
+    if (e.key !== 'Enter') return;
+    if (nx) { if (!tg.closest('button,a')) { e.preventDefault(); nx.click(); } return; }
+    if (chk && !chk.disabled && chk.offsetParent && (!tg.closest('button,a') || (tg.closest('[data-o]') || {}).dataset?.o === kbPick)) { e.preventDefault(); chk.click(); }
   }
   App.esQ = { frame, opts };
   function paint(it) {
@@ -152,7 +164,7 @@
     f.hidden = false; f.className = 'lsn-fv2 ' + (ok ? 'ok' : 'bad');
     const o2 = ST2[K](dd); f.innerHTML = `<div class="v2s-${K}">${o2.main}</div>`;
     f.querySelectorAll('.lsn-dict,.lsn-whyrow').forEach(x => x.remove()); const xp = f.querySelector('.lsn-xpp'); if (xp) xp.hidden = true; const an = f.querySelector('.lsn-ans'); if (an && ok) an.hidden = true;
-    if (tr) (f.querySelector('.lsn-fb') || f).insertAdjacentHTML('afterbegin', tr); // dòng phụ (bản dịch câu) nằm TRONG tấm phản hồi, không lạc ra trên tấm
+    if (tr) f.insertAdjacentHTML('afterbegin', tr);
     view.querySelectorAll('.lsn-fq').forEach(x => x.remove());
     $('#lsnNext').onclick = next; $('#lsnNext').focus({ preventScroll: true });
     f.scrollIntoView({ block: 'end', behavior: 'auto' });
@@ -185,13 +197,11 @@
     if (window.SkillAcc && !S.wo) SkillAcc.rec(typed || build ? 'type' : 'mcq', ok, 0, TL); // năng lực theo ngôn ngữ đích cho phiên kế (pick)
     S.checked = true; S.last = given; S.run = ok ? S.run + 1 : 0; S.best = Math.max(S.best, S.run); if (ok) { S.ok++; S.first++; } else if (S.wo) (S.miss = S.miss || []).push(it[0] === 'm' ? it[2] : it[3]); // không làm lại câu trong phiên → đúng lần đầu = đúng (trước đây first luôn 0: màn kết hiện "0/N")
     document.querySelectorAll('#lsnBody button, #lsnIn').forEach(x => { x.disabled = true; });
-    try { if (window.Sfx) (ok ? Sfx.correct : Sfx.wrong)(); } catch (e) { /* bỏ qua */ }
+    try { if (window.Sfx) { (ok ? Sfx.correct : Sfx.wrong)(); Sfx.verdict(ok, ans); } } catch (e) { /* bỏ qua */ } // âm + aria-live đúng/sai
     const mean = it[0] === 'm', full = build ? ans : mean ? it[2] : it[2].replace('___', ans).replace(/\s*\([^)]*\)/, '');
     const g = gx(it[1]);
-    const word = mean || it[0] === 'v', wd = mean ? it[2] : it[3], wg = mean ? it[3] : it[5]; // câu từ mới của ngày: từ · nghĩa (+ câu ví dụ đủ) thay cho phần "vì sao" ngữ pháp
-    const why = (g.t || g.x) ? `<div class="lsn-fb flex flex-col gap-[0.5rem]"><div class="${ST.XP}" dir="auto" lang="${lang()}"><b>${esc(g.t)}</b><br>${esc(g.x)}</div></div>`
-      : word && wg ? `<div class="lsn-fb flex flex-col gap-[0.5rem]"><div class="${ST.XP}" dir="auto"><b lang="${TL}">${esc(wd)}</b> = <span lang="${S.wo.lang}">${esc(wg)}</span>${mean ? '' : `<br><span lang="${TL}">${esc(full)}</span>`}</div></div>` : '';
-    const tr = !typed && !build && !word && it[5] ? `<span class="text-[13px] opacity-90" lang="${mean ? TL : it[0] === 'v' ? S.wo.lang : 'en'}">${esc(it[5])}</span>` : '';
+    const why = (g.t || g.x) ? `<div class="lsn-fb flex flex-col gap-[0.5rem]"><div class="${ST.XP}" dir="auto" lang="${lang()}"><b>${esc(g.t)}</b><br>${esc(g.x)}</div></div>` : '';
+    const tr = !typed && !build && it[5] ? `<span class="text-[13px] opacity-90" lang="${mean ? TL : it[0] === 'v' ? S.wo.lang : 'en'}">${esc(it[5])}</span>` : '';
     const dd = { head: ok ? t('Tuyệt!') : t('Chưa đúng'), xp: '', answer: ok ? '' : ans, tlabel: '', word: '', ipa: '', mean: '', a1: '', a2: '', acc1: '', acc2: '', url1: '', url2: '', ar1: '', ar2: '', say: '',
       qkind: build ? t('Nghe rồi xếp thành câu') : typed ? t('Chia động từ') : mean ? t('Chọn nghĩa đúng') : t('Điền từ còn thiếu'), qpre: build || mean ? '' : split(it[2])[0], qpick: ok ? ans : String(given), qpost: build || mean ? '' : split(it[2])[1], extra: note ? `<span class="text-[13px]">${esc(note)}</span>` : '', boxes: why };
     foot(ok, dd, tr, next);
