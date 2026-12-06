@@ -9,7 +9,7 @@ import { growthData, growthRoll } from './growth.js';
 import { retentionData } from './_retention.js';
 import { channelData } from './_funnel.js';
 import { tierShare, landStats } from './_cpm.js';
-import { loadDays, merge, top, distinctBy, sumOf, freqOf, perDay, unkey, vidsHash } from './_rollup.js';
+import { loadDays, merge, top, distinctBy, sumOf, freqOf, perDay, unkey, vidsHash, wvAdd, vitalsOf } from './_rollup.js';
 import { purgeNotices } from './notices.js';
 import { learnSummary } from './_streak.js';
 import { purgeConfig, ADS_PUBLIC } from './config.js';
@@ -280,8 +280,10 @@ export const LEGACY = {
       all(db, `SELECT strftime('%Y-%m-%d', (created + ${VN}) / 1000, 'unixepoch') AS day, COUNT(*) AS n FROM users WHERE created >= ? GROUP BY day ORDER BY day`, since),
     ]);
     const excluded = await one(db, `SELECT COUNT(*) AS s, COUNT(DISTINCT vid) AS v FROM sessions WHERE day >= ? AND NOT (${H})`, from);
-    const [allC, land] = await Promise.all([all(db, `SELECT country AS k, COUNT(DISTINCT vid) AS n FROM sessions WHERE ${H} AND day >= ? GROUP BY k`, from), all(db, LAND_SQL, from).catch(() => [])]);
-    return { days, tz: TZ, from, daily, refs, countries, devs, langs, plats, paths, sum, freq, rate, hours, wdays, durs, nr, signups, cpm: tierShare(allC), land: landStats(land), excluded };
+    const [allC, land, wvr] = await Promise.all([all(db, `SELECT country AS k, COUNT(DISTINCT vid) AS n FROM sessions WHERE ${H} AND day >= ? GROUP BY k`, from), all(db, LAND_SQL, from).catch(() => []),
+      all(db, `SELECT path, dev, lcp, inp, cls FROM sessions WHERE ${H} AND day >= ? AND (lcp > 0 OR inp > 0 OR cls >= 0)`, from).catch(() => [])]);
+    const wv = {}; for (const x of wvr) wvAdd(wv, x);
+    return { days, tz: TZ, from, daily, refs, countries, devs, langs, plats, paths, sum, vit: vitalsOf(wv), freq, rate, hours, wdays, durs, nr, signups, cpm: tierShare(allC), land: landStats(land), excluded };
   },
   // Lưu lượng trực tiếp (tự cập nhật 30 giây/lần): phần nhanh đệm 20 giây, phần nặng (tổng, 14 ngày, 30 ngày) đệm 10 phút
   async live(db, b, who, env) {
@@ -606,7 +608,7 @@ export const OPS = {
         days, tz: TZ, from,
         daily: perDay(D, from, '9999', (day, x) => ({ day, s: x.s, v: x.vids.size, dur: avgOf(x.dS, x.dN), pages: avgOf(x.pS, x.pN), ret: x.rN ? x.rS : null })),
         refs: top(m, 'ref', 12, k => (k == null || k === '' ? '(trực tiếp)' : k)), countries: top(m, 'country', 20), devs: top(m, 'dev', 12), langs: top(m, 'lang', 15), plats: top(m, 'plat', 12), paths: top(m, 'path', 15),
-        sum: sumOf(m), freq: freqOf(m), rate: +((rate || {}).v) || 1,
+        sum: sumOf(m), vit: vitalsOf(m.wv), freq: freqOf(m), rate: +((rate || {}).v) || 1,
         hours: m.hr.map((n, k) => ({ k, n })).filter(x => x.n), wdays: m.wd.map((n, k) => ({ k, n })).filter(x => x.n),
         durs: [...m.du].map(([k, [n, o]]) => ({ k, n, o })).sort((x, y) => (x.o == null ? -1 : y.o == null ? 1 : x.o - y.o)),
         nr: perDay(D, from, '9999', (day, x) => ({ day, fresh: x.rN ? x.fr : null, back: x.rN ? x.bk : null })),
