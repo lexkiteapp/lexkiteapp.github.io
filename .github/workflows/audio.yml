@@ -105,6 +105,7 @@ jobs:
         with: { path: ~/.cache/huggingface, key: whisper-small-en-ct2 }
       - name: Cổng trước xuất bản – nghe + kiểm cấu trúc + render lại câu trượt
         if: ${{ needs.plan.outputs.engine != 'piper' }}
+        env: { SHARD: '${{ matrix.shard }}' }
         run: |
           [ -d .media-out/audio/l ] || { echo "shard không có file mới"; exit 0; }
           R=.sa/res-pre.json
@@ -115,7 +116,7 @@ jobs:
           [ -f .sa/cands.json ] && python3 scripts/sentence-asr.py --cands .sa/cands.json --res $R --minutes 30 || true
           CI=1 node scripts/audio/clip-gate.mjs check .sa/todo.json .media-out/audio/l --res $R --fail .sa/fail2.json --suffix -s2
           CI=1 node scripts/audio/clip-gate.mjs prune .sa/todo.json .media-out/audio/l --res $R
-          mkdir -p .media-out/.sa && cp $R ".media-out/.sa/res-${{ matrix.shard }}.json"
+          mkdir -p .media-out/.sa && cp $R ".media-out/.sa/res-$SHARD.json"
       - name: Kiểm độ to của shard (Piper) – chuẩn hoá thử sang thư mục tạm rồi đo, lệch chuẩn −16 LUFS ±1 LU / đỉnh > −1 dBTP / lặng → đỏ (chuẩn không hạ; mp3 gốc giữ nguyên, bước publish chuẩn hoá như mọi lượt)
         if: ${{ needs.plan.outputs.engine == 'piper' }}
         run: |
