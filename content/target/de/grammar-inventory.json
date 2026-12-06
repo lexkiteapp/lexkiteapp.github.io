@@ -1,0 +1,5664 @@
+{
+ "_doc": "Kho điểm ngữ pháp tiếng Đức (Hochdeutsch, Goethe A1–B2 ≈ CEFR) của LexKite. 100% tự soạn: tên điểm, câu \"Can …\" và ví dụ là của LexKite, không chép giáo trình hay danh sách của Goethe-Institut (CONTENT-RULES §1). tenses để trống tới khi có bộ chia de (german-course.md W2); lessons = id bài de (chưa có → []); kiểm: node scripts/content-qa/grammar-map-check.mjs --tl de; id điểm KHÔNG đổi/tái dùng. C1–C2 thêm ở lô sau (parity).",
+ "version": 1,
+ "areas": {
+  "verb": "Verbs: present, irregular, 2nd position",
+  "tense": "Tenses: Perfekt, Präteritum, Plusquamperfekt, Futur",
+  "modal": "Modal verbs & subjective use",
+  "separable": "Separable & inseparable verbs",
+  "reflexive": "Reflexive verbs",
+  "noun": "Nouns, gender, plural, n-declension",
+  "article": "Articles & determiners",
+  "case": "Cases: nominative, accusative, dative, genitive",
+  "pronoun": "Pronouns & pronominal adverbs",
+  "adj": "Adjective endings & participles",
+  "comparison": "Comparison & degree",
+  "adv": "Adverbs & particles",
+  "prep": "Prepositions",
+  "question": "Questions",
+  "negation": "Negation",
+  "wordorder": "Word order & Satzklammer",
+  "clause": "Subordinate & relative clauses",
+  "passive": "Passive & substitutes",
+  "conditional": "Conditionals & Konjunktiv II",
+  "reported": "Reported speech & Konjunktiv I",
+  "connector": "Connectors & conjunctions",
+  "number": "Numbers, dates & time",
+  "register": "Register & formality",
+  "word": "Word formation & collocations"
+ },
+ "points": [
+  {
+   "id": "sein-present-forms",
+   "level": "A1",
+   "area": "verb",
+   "name": "sein: present tense (ich bin, du bist, er ist)",
+   "can_do_en": "Can use the present tense of sein to say who or how someone is.",
+   "example": "Wir sind heute zu Hause.",
+   "example_en": "We are at home today.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subjekt + sein (bin/bist/ist/sind/seid) + Angabe",
+   "mistakes": [
+    {
+     "wrong": "Ich bist heute sehr müde.",
+     "right": "Ich bin heute sehr müde."
+    },
+    {
+     "wrong": "Er sind Lehrer in Hamburg.",
+     "right": "Er ist Lehrer in Hamburg."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Du bist sehr freundlich.",
+     "en": "You are very friendly."
+    },
+    {
+     "s": "Meine Eltern sind im Urlaub.",
+     "en": "My parents are on vacation."
+    }
+   ]
+  },
+  {
+   "id": "haben-present-forms",
+   "level": "A1",
+   "area": "verb",
+   "name": "haben: present tense (ich habe, du hast, er hat)",
+   "can_do_en": "Can use the present tense of haben to talk about what people have.",
+   "example": "Sie hat zwei Brüder und eine Schwester.",
+   "example_en": "She has two brothers and a sister.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subjekt + haben (habe/hast/hat/haben/habt) + Objekt",
+   "mistakes": [
+    {
+     "wrong": "Er haben einen kleinen Hund.",
+     "right": "Er hat einen kleinen Hund."
+    },
+    {
+     "wrong": "Ich hat heute großen Hunger.",
+     "right": "Ich habe heute großen Hunger."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hast du morgen Zeit für mich?",
+     "en": "Do you have time for me tomorrow?"
+    },
+    {
+     "s": "Wir haben ein neues Auto.",
+     "en": "We have a new car."
+    }
+   ]
+  },
+  {
+   "id": "regular-verb-endings",
+   "level": "A1",
+   "area": "verb",
+   "name": "Regular verbs: present endings (-e, -st, -t, -en)",
+   "can_do_en": "Can conjugate regular verbs in the present tense for all persons.",
+   "example": "Wir wohnen jetzt in Berlin.",
+   "example_en": "We live in Berlin now.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Stamm + -e / -st / -t / -en / -t / -en",
+   "mistakes": [
+    {
+     "wrong": "Ich wohnst seit Jahren in Köln.",
+     "right": "Ich wohne seit Jahren in Köln."
+    },
+    {
+     "wrong": "Er wohnen schon lange in Bonn.",
+     "right": "Er wohnt schon lange in Bonn."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Du lernst sehr schnell Deutsch.",
+     "en": "You learn German very quickly."
+    },
+    {
+     "s": "Ihr spielt gern zusammen Fußball.",
+     "en": "You play football together happily."
+    }
+   ]
+  },
+  {
+   "id": "verb-stem-t-d-e-insertion",
+   "level": "A1",
+   "area": "verb",
+   "name": "Verbs with stem in -t/-d: arbeiten, finden (du arbeitest, er arbeitet)",
+   "can_do_en": "Can add the extra e in du- and er-forms of verbs whose stem ends in t or d.",
+   "example": "Du arbeitest sehr viel in dieser Woche.",
+   "example_en": "You work a lot this week.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Stamm auf -t/-d + -est / -et",
+   "mistakes": [
+    {
+     "wrong": "Du arbeitst heute besonders lange.",
+     "right": "Du arbeitest heute besonders lange."
+    },
+    {
+     "wrong": "Er findt seinen Schlüssel nicht.",
+     "right": "Er findet seinen Schlüssel nicht."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Er arbeitet bei einer kleinen Firma.",
+     "en": "He works at a small company."
+    },
+    {
+     "s": "Ihr findet das Restaurant bestimmt schnell.",
+     "en": "You will surely find the restaurant quickly."
+    }
+   ]
+  },
+  {
+   "id": "fahren-a-umlaut-verbs",
+   "level": "A1",
+   "area": "verb",
+   "name": "Irregular verbs with a → ä: fahren (du fährst, er fährt)",
+   "can_do_en": "Can use fahren and similar verbs with the vowel change a to ä in du and er/sie/es forms.",
+   "example": "Er fährt jeden Tag mit dem Bus.",
+   "example_en": "He takes the bus every day.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "du/er/sie/es: a → ä (fährst, fährt)",
+   "mistakes": [
+    {
+     "wrong": "Er fahrt morgen mit dem Zug.",
+     "right": "Er fährt morgen mit dem Zug."
+    },
+    {
+     "wrong": "Du fahrst im Sommer nach Hamburg.",
+     "right": "Du fährst im Sommer nach Hamburg."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Du fährst heute sehr vorsichtig.",
+     "en": "You drive very carefully today."
+    },
+    {
+     "s": "Wir fahren am Wochenende zu meiner Oma.",
+     "en": "We are going to my grandma's at the weekend."
+    }
+   ]
+  },
+  {
+   "id": "essen-nehmen-e-i-verbs",
+   "level": "A1",
+   "area": "verb",
+   "name": "Irregular verbs with e → i: essen, nehmen (du isst, er nimmt)",
+   "can_do_en": "Can use essen, nehmen, sprechen and similar verbs with the vowel change e to i.",
+   "example": "Er nimmt einen Kaffee mit Milch.",
+   "example_en": "He is having a coffee with milk.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "du/er/sie/es: e → i (isst, nimmt, spricht)",
+   "mistakes": [
+    {
+     "wrong": "Er esst jeden Morgen Brot.",
+     "right": "Er isst jeden Morgen Brot."
+    },
+    {
+     "wrong": "Du nehmst bestimmt einen Tee.",
+     "right": "Du nimmst bestimmt einen Tee."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Du isst heute sehr wenig.",
+     "en": "You are eating very little today."
+    },
+    {
+     "s": "Meine Tante spricht gut Englisch.",
+     "en": "My aunt speaks English well."
+    }
+   ]
+  },
+  {
+   "id": "lesen-sehen-e-ie-verbs",
+   "level": "A1",
+   "area": "verb",
+   "name": "Irregular verbs with e → ie: lesen, sehen (du liest, er sieht)",
+   "can_do_en": "Can use lesen and sehen with the vowel change e to ie.",
+   "example": "Sie liest jeden Abend ein Buch.",
+   "example_en": "She reads a book every evening.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "du/er/sie/es: e → ie (liest, siehst, sieht)",
+   "mistakes": [
+    {
+     "wrong": "Er sehst jeden Abend einen Film.",
+     "right": "Er sieht jeden Abend einen Film."
+    },
+    {
+     "wrong": "Sie lest jeden Tag die Zeitung.",
+     "right": "Sie liest jeden Tag die Zeitung."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Du siehst heute sehr müde aus.",
+     "en": "You look very tired today."
+    },
+    {
+     "s": "Mein Vater liest gern Krimis.",
+     "en": "My father likes reading crime novels."
+    }
+   ]
+  },
+  {
+   "id": "schlafen-laufen-a-umlaut-verbs",
+   "level": "A1",
+   "area": "verb",
+   "name": "Irregular verbs: schlafen, laufen (du schläfst, er läuft)",
+   "can_do_en": "Can use schlafen, laufen and similar verbs with the umlaut in the du and er forms.",
+   "example": "Mein Bruder schläft am Sonntag lange.",
+   "example_en": "My brother sleeps in on Sunday.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "du/er/sie/es: a/au → ä/äu (schläfst, läuft)",
+   "mistakes": [
+    {
+     "wrong": "Du schlafst am Wochenende sehr viel.",
+     "right": "Du schläfst am Wochenende sehr viel."
+    },
+    {
+     "wrong": "Er lauft jeden Morgen durch den Park.",
+     "right": "Er läuft jeden Morgen durch den Park."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Das Baby schläft schon seit zwei Stunden.",
+     "en": "The baby has been sleeping for two hours."
+    },
+    {
+     "s": "Du läufst wirklich schnell.",
+     "en": "You really run fast."
+    }
+   ]
+  },
+  {
+   "id": "verb-second-position",
+   "level": "A1",
+   "area": "wordorder",
+   "name": "Main clause: verb in position 2 (Heute gehe ich ...)",
+   "can_do_en": "Can keep the conjugated verb in second position when another element starts the sentence.",
+   "example": "Heute gehe ich mit Freunden ins Kino.",
+   "example_en": "Today I am going to the cinema with friends.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Position 1 + Verb (Position 2) + Subjekt + Rest",
+   "mistakes": [
+    {
+     "wrong": "Heute ich gehe mit Freunden ins Kino.",
+     "right": "Heute gehe ich mit Freunden ins Kino."
+    },
+    {
+     "wrong": "Am Montag ich arbeite bis sechs Uhr.",
+     "right": "Am Montag arbeite ich bis sechs Uhr."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Morgen besuchen wir unsere Großeltern.",
+     "en": "Tomorrow we are visiting our grandparents."
+    },
+    {
+     "s": "Jeden Samstag kaufe ich frisches Brot.",
+     "en": "Every Saturday I buy fresh bread."
+    }
+   ]
+  },
+  {
+   "id": "yes-no-question-order",
+   "level": "A1",
+   "area": "question",
+   "name": "Yes/no questions: verb first (Machst du Sport?)",
+   "can_do_en": "Can form yes/no questions by putting the verb at the start of the sentence.",
+   "example": "Machst du am Wochenende Sport?",
+   "example_en": "Do you do sports at the weekend?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb + Subjekt + Rest?",
+   "mistakes": [
+    {
+     "wrong": "Machen du am Wochenende Sport?",
+     "right": "Machst du am Wochenende Sport?"
+    },
+    {
+     "wrong": "Ist du heute Abend zu Hause?",
+     "right": "Bist du heute Abend zu Hause?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Spricht Ihre Kollegin auch Spanisch?",
+     "en": "Does your colleague also speak Spanish?"
+    },
+    {
+     "s": "Habt ihr schon Hunger?",
+     "en": "Are you hungry yet?"
+    }
+   ]
+  },
+  {
+   "id": "w-questions-basic",
+   "level": "A1",
+   "area": "question",
+   "name": "W-questions: W-word + verb (Wo wohnst du?)",
+   "can_do_en": "Can ask questions with wo, was, wann and wie, keeping the verb in second position.",
+   "example": "Wann beginnt der Deutschkurs heute?",
+   "example_en": "When does the German course start today?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "W-Wort + Verb + Subjekt + Rest?",
+   "mistakes": [
+    {
+     "wrong": "Wo du wohnst jetzt?",
+     "right": "Wo wohnst du jetzt?"
+    },
+    {
+     "wrong": "Was du machst am Abend?",
+     "right": "Was machst du am Abend?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Wie heißt deine neue Lehrerin?",
+     "en": "What is your new teacher called?"
+    },
+    {
+     "s": "Was kostet das Brot hier?",
+     "en": "How much is the bread here?"
+    }
+   ]
+  },
+  {
+   "id": "woher-wohin-wer-warum",
+   "level": "A1",
+   "area": "question",
+   "name": "Question words: woher, wohin, wer, warum",
+   "can_do_en": "Can choose between wo, woher and wohin and ask with wer and warum.",
+   "example": "Woher kommen Sie, Frau Schmidt?",
+   "example_en": "Where do you come from, Mrs Schmidt?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "woher (Herkunft) / wohin (Richtung) / wo (Ort) + Verb",
+   "mistakes": [
+    {
+     "wrong": "Wo kommen Sie, Frau Schmidt?",
+     "right": "Woher kommen Sie, Frau Schmidt?"
+    },
+    {
+     "wrong": "Wo gehst du morgen Abend?",
+     "right": "Wohin gehst du morgen Abend?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Wer wohnt in dieser Wohnung?",
+     "en": "Who lives in this apartment?"
+    },
+    {
+     "s": "Warum lernst du eigentlich Deutsch?",
+     "en": "Why exactly are you learning German?"
+    }
+   ]
+  },
+  {
+   "id": "definite-articles-gender",
+   "level": "A1",
+   "area": "article",
+   "name": "Definite articles: der, die, das (nominative)",
+   "can_do_en": "Can use der, die and das with the right gender of common nouns.",
+   "example": "Das Kind spielt im Garten.",
+   "example_en": "The child is playing in the garden.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "der (m.) / die (f.) / das (n.) + Nomen",
+   "mistakes": [
+    {
+     "wrong": "Der Mädchen ist heute sehr nett.",
+     "right": "Das Mädchen ist heute sehr nett."
+    },
+    {
+     "wrong": "Das Tisch in der Küche ist groß.",
+     "right": "Der Tisch in der Küche ist groß."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Lampe steht neben dem Sofa.",
+     "en": "The lamp is next to the sofa."
+    },
+    {
+     "s": "Der Bus kommt leider zu spät.",
+     "en": "The bus unfortunately arrives late."
+    }
+   ]
+  },
+  {
+   "id": "indefinite-articles-nominative",
+   "level": "A1",
+   "area": "article",
+   "name": "Indefinite articles: ein, eine, ein",
+   "can_do_en": "Can use ein and eine to introduce a new person or thing.",
+   "example": "Das ist eine sehr schöne Lampe.",
+   "example_en": "That is a very beautiful lamp.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "ein (m./n.) / eine (f.) + Nomen",
+   "mistakes": [
+    {
+     "wrong": "Das ist ein sehr schöne Lampe.",
+     "right": "Das ist eine sehr schöne Lampe."
+    },
+    {
+     "wrong": "Hier wohnt eine nette Kind.",
+     "right": "Hier wohnt ein nettes Kind."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Da vorne steht ein Auto.",
+     "en": "There is a car standing up ahead."
+    },
+    {
+     "s": "Sie ist eine gute Freundin von mir.",
+     "en": "She is a good friend of mine."
+    }
+   ]
+  },
+  {
+   "id": "accusative-masculine-article",
+   "level": "A1",
+   "area": "case",
+   "name": "Accusative: den / einen for masculine nouns",
+   "can_do_en": "Can mark the direct object with den and einen for masculine nouns.",
+   "example": "Ich kaufe heute einen frischen Salat.",
+   "example_en": "I am buying a fresh salad today.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subjekt + Verb + den/einen + maskulines Nomen",
+   "mistakes": [
+    {
+     "wrong": "Ich kaufe heute ein frischen Salat.",
+     "right": "Ich kaufe heute einen frischen Salat."
+    },
+    {
+     "wrong": "Er sieht der Hund im Garten.",
+     "right": "Er sieht den Hund im Garten."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Wir besuchen morgen den Zoo.",
+     "en": "We are visiting the zoo tomorrow."
+    },
+    {
+     "s": "Hast du einen Bruder?",
+     "en": "Do you have a brother?"
+    }
+   ]
+  },
+  {
+   "id": "kein-negative-article",
+   "level": "A1",
+   "area": "negation",
+   "name": "Negation of nouns: kein, keine",
+   "can_do_en": "Can negate a noun with an indefinite article or no article by using kein.",
+   "example": "Ich habe heute leider keine Zeit.",
+   "example_en": "Unfortunately I have no time today.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "kein/keine + Nomen",
+   "mistakes": [
+    {
+     "wrong": "Ich habe heute leider nicht Zeit.",
+     "right": "Ich habe heute leider keine Zeit."
+    },
+    {
+     "wrong": "Er hat nicht ein Auto.",
+     "right": "Er hat kein Auto."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Wir haben keinen Hunger mehr.",
+     "en": "We are not hungry any more."
+    },
+    {
+     "s": "Das ist kein Problem für mich.",
+     "en": "That is no problem for me."
+    }
+   ]
+  },
+  {
+   "id": "nicht-negation-position",
+   "level": "A1",
+   "area": "negation",
+   "name": "Negation with nicht: position in the sentence",
+   "can_do_en": "Can negate verbs and adjectives with nicht in the correct position.",
+   "example": "Ich komme heute leider nicht zur Party.",
+   "example_en": "Unfortunately I am not coming to the party today.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "... + nicht (am Ende / vor Adjektiv / vor Präposition)",
+   "mistakes": [
+    {
+     "wrong": "Ich nicht komme heute zur Party.",
+     "right": "Ich komme heute nicht zur Party."
+    },
+    {
+     "wrong": "Das Auto ist kein groß genug.",
+     "right": "Das Auto ist nicht groß genug."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Suppe schmeckt heute nicht gut.",
+     "en": "The soup does not taste good today."
+    },
+    {
+     "s": "Er arbeitet am Freitag nicht.",
+     "en": "He does not work on Friday."
+    }
+   ]
+  },
+  {
+   "id": "plural-noun-forms",
+   "level": "A1",
+   "area": "noun",
+   "name": "Plural of nouns: -e, -er, -n, -en, umlaut",
+   "can_do_en": "Can form the plural of common nouns and use die with plural nouns.",
+   "example": "In der Tasche sind drei Bücher.",
+   "example_en": "There are three books in the bag.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "die + Plural (Kind → Kinder, Apfel → Äpfel, Frau → Frauen)",
+   "mistakes": [
+    {
+     "wrong": "Ich kaufe drei Apfel für die Kinder.",
+     "right": "Ich kaufe drei Äpfel für die Kinder."
+    },
+    {
+     "wrong": "Zwei Buch liegen auf dem Tisch.",
+     "right": "Zwei Bücher liegen auf dem Tisch."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Kinder haben zwei Hunde.",
+     "en": "The children have two dogs."
+    },
+    {
+     "s": "Wir kennen viele Frauen aus dem Kurs.",
+     "en": "We know many women from the course."
+    }
+   ]
+  },
+  {
+   "id": "possessive-mein-dein",
+   "level": "A1",
+   "area": "pronoun",
+   "name": "Possessives: mein, dein (mein Bruder, meine Tasche)",
+   "can_do_en": "Can use mein and dein with the correct ending for gender and number.",
+   "example": "Mein Bruder wohnt jetzt in Hamburg.",
+   "example_en": "My brother lives in Hamburg now.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "mein/dein (+ -e bei f. und Plural) + Nomen",
+   "mistakes": [
+    {
+     "wrong": "Das ist meine Bruder aus Berlin.",
+     "right": "Das ist mein Bruder aus Berlin."
+    },
+    {
+     "wrong": "Wo ist dein Tasche?",
+     "right": "Wo ist deine Tasche?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Meine Schwester arbeitet in einer Bank.",
+     "en": "My sister works in a bank."
+    },
+    {
+     "s": "Ist das dein Fahrrad?",
+     "en": "Is that your bike?"
+    }
+   ]
+  },
+  {
+   "id": "possessive-unser-ihr-sein",
+   "level": "A1",
+   "area": "pronoun",
+   "name": "Possessives: sein, ihr, unser, euer",
+   "can_do_en": "Can talk about what belongs to him, her, us and you all using possessive words.",
+   "example": "Unser Lehrer kommt ursprünglich aus Italien.",
+   "example_en": "Our teacher originally comes from Italy.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "sein/ihr/unser/euer + Nomen (Endung wie ein/eine)",
+   "mistakes": [
+    {
+     "wrong": "Das ist unsere Haus am See.",
+     "right": "Das ist unser Haus am See."
+    },
+    {
+     "wrong": "Wo ist euer Eltern heute Abend?",
+     "right": "Wo sind eure Eltern heute Abend?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Anna zeigt uns ihre neue Wohnung.",
+     "en": "Anna shows us her new apartment."
+    },
+    {
+     "s": "Peter besucht seine Großeltern am Sonntag.",
+     "en": "Peter visits his grandparents on Sunday."
+    }
+   ]
+  },
+  {
+   "id": "personal-pronouns-nominative",
+   "level": "A1",
+   "area": "pronoun",
+   "name": "Personal pronouns: ich, du, er, sie, es, wir, ihr, sie",
+   "can_do_en": "Can replace nouns with the right personal pronoun in the nominative.",
+   "example": "Das ist Tom. Er spielt gern Fußball.",
+   "example_en": "That is Tom. He likes playing football.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "er (m.) / sie (f.) / es (n.) / sie (Plural)",
+   "mistakes": [
+    {
+     "wrong": "Das ist Anna. Er wohnt in Bonn.",
+     "right": "Das ist Anna. Sie wohnt in Bonn."
+    },
+    {
+     "wrong": "Das ist mein Buch. Sie ist neu.",
+     "right": "Das ist mein Buch. Es ist neu."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Wir kommen aus Polen, und ihr?",
+     "en": "We come from Poland, and you?"
+    },
+    {
+     "s": "Sie sind meine Nachbarn und sehr nett.",
+     "en": "They are my neighbours and very nice."
+    }
+   ]
+  },
+  {
+   "id": "personal-pronouns-accusative",
+   "level": "A1",
+   "area": "pronoun",
+   "name": "Accusative pronouns: mich, dich, ihn, sie, es, uns",
+   "can_do_en": "Can use mich, dich, ihn and other accusative pronouns as direct objects.",
+   "example": "Ich besuche dich am Samstag um drei.",
+   "example_en": "I will visit you on Saturday at three.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "mich / dich / ihn / sie / es / uns / euch / sie / Sie",
+   "mistakes": [
+    {
+     "wrong": "Ich sehe er jeden Tag im Bus.",
+     "right": "Ich sehe ihn jeden Tag im Bus."
+    },
+    {
+     "wrong": "Er liebt ich sehr.",
+     "right": "Er liebt mich sehr."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kannst du mich morgen anrufen?",
+     "en": "Can you call me tomorrow?"
+    },
+    {
+     "s": "Wir kennen sie schon lange.",
+     "en": "We have known her for a long time."
+    }
+   ]
+  },
+  {
+   "id": "modal-koennen",
+   "level": "A1",
+   "area": "modal",
+   "name": "können: ability and permission (ich kann, du kannst)",
+   "can_do_en": "Can use können with an infinitive at the end to say what someone is able to do.",
+   "example": "Ich kann ziemlich gut schwimmen.",
+   "example_en": "I can swim quite well.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subjekt + können + ... + Infinitiv (Satzende)",
+   "mistakes": [
+    {
+     "wrong": "Ich kann ziemlich gut schwimme.",
+     "right": "Ich kann ziemlich gut schwimmen."
+    },
+    {
+     "wrong": "Du könnt sehr gut Deutsch sprechen.",
+     "right": "Du kannst sehr gut Deutsch sprechen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kannst du mir bitte helfen?",
+     "en": "Can you help me, please?"
+    },
+    {
+     "s": "Wir können leider nicht kommen.",
+     "en": "Unfortunately we cannot come."
+    }
+   ]
+  },
+  {
+   "id": "modal-muessen",
+   "level": "A1",
+   "area": "modal",
+   "name": "müssen: necessity (ich muss, du musst)",
+   "can_do_en": "Can use müssen with an infinitive at the end to say what is necessary.",
+   "example": "Ich muss morgen leider lange arbeiten.",
+   "example_en": "Unfortunately I have to work late tomorrow.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subjekt + müssen + ... + Infinitiv (Satzende)",
+   "mistakes": [
+    {
+     "wrong": "Ich muss morgen leider lange arbeitet.",
+     "right": "Ich muss morgen leider lange arbeiten."
+    },
+    {
+     "wrong": "Er muss gehen nach Hause.",
+     "right": "Er muss nach Hause gehen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Du musst jetzt wirklich schlafen gehen.",
+     "en": "You really have to go to sleep now."
+    },
+    {
+     "s": "Wir müssen noch Milch kaufen.",
+     "en": "We still have to buy milk."
+    }
+   ]
+  },
+  {
+   "id": "modal-wollen",
+   "level": "A1",
+   "area": "modal",
+   "name": "wollen: plans and wishes (ich will, er will)",
+   "can_do_en": "Can use wollen to say what someone wants to do.",
+   "example": "Wir wollen am Samstag ins Kino gehen.",
+   "example_en": "We want to go to the cinema on Saturday.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subjekt + wollen + ... + Infinitiv (Satzende)",
+   "mistakes": [
+    {
+     "wrong": "Er wollt heute Abend Pizza essen.",
+     "right": "Er will heute Abend Pizza essen."
+    },
+    {
+     "wrong": "Ich will jetzt nach Hause gehe.",
+     "right": "Ich will jetzt nach Hause gehen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Willst du am Wochenende wandern gehen?",
+     "en": "Do you want to go hiking at the weekend?"
+    },
+    {
+     "s": "Sie will nächstes Jahr Spanisch lernen.",
+     "en": "She wants to learn Spanish next year."
+    }
+   ]
+  },
+  {
+   "id": "modal-moechten",
+   "level": "A1",
+   "area": "modal",
+   "name": "möchten: polite wishes (ich möchte, er möchte)",
+   "can_do_en": "Can use möchten to order food or politely say what one would like.",
+   "example": "Ich möchte bitte einen Kaffee mit Milch.",
+   "example_en": "I would like a coffee with milk, please.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "ich/er möchte, du möchtest + Objekt oder Infinitiv",
+   "mistakes": [
+    {
+     "wrong": "Er möchtet gern ein Eis essen.",
+     "right": "Er möchte gern ein Eis essen."
+    },
+    {
+     "wrong": "Ich möchte bitte ein Kaffee.",
+     "right": "Ich möchte bitte einen Kaffee."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Möchten Sie noch etwas trinken?",
+     "en": "Would you like something else to drink?"
+    },
+    {
+     "s": "Wir möchten gern einen Tisch reservieren.",
+     "en": "We would like to reserve a table."
+    }
+   ]
+  },
+  {
+   "id": "separable-verbs-basic",
+   "level": "A1",
+   "area": "separable",
+   "name": "Separable verbs: aufstehen, einkaufen, anrufen",
+   "can_do_en": "Can place the prefix of a separable verb at the end of the main clause.",
+   "example": "Der Zug kommt um acht Uhr an.",
+   "example_en": "The train arrives at eight o'clock.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subjekt + Verb + ... + Präfix (Satzende)",
+   "mistakes": [
+    {
+     "wrong": "Ich aufstehe jeden Tag um sieben Uhr.",
+     "right": "Ich stehe jeden Tag um sieben Uhr auf."
+    },
+    {
+     "wrong": "Wir einkaufen heute im Supermarkt.",
+     "right": "Wir kaufen heute im Supermarkt ein."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Meine Mutter ruft mich jeden Abend an.",
+     "en": "My mother calls me every evening."
+    },
+    {
+     "s": "Der Kurs fängt um neun Uhr an.",
+     "en": "The course starts at nine o'clock."
+    }
+   ]
+  },
+  {
+   "id": "imperative-du-form",
+   "level": "A1",
+   "area": "verb",
+   "name": "Imperative with du: Komm! Mach! Sprich!",
+   "can_do_en": "Can give a friendly instruction to one person with the du-imperative.",
+   "example": "Komm bitte schnell zu mir her!",
+   "example_en": "Please come over to me quickly!",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verbstamm (ohne -st) + bitte ...!  (e → i bleibt: sprich, lies)",
+   "mistakes": [
+    {
+     "wrong": "Kommst bitte schnell zu mir her!",
+     "right": "Komm bitte schnell zu mir her!"
+    },
+    {
+     "wrong": "Sprech bitte etwas langsamer!",
+     "right": "Sprich bitte etwas langsamer!"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Mach bitte die Tür zu!",
+     "en": "Please close the door!"
+    },
+    {
+     "s": "Lies den Text noch einmal.",
+     "en": "Read the text once more."
+    }
+   ]
+  },
+  {
+   "id": "imperative-ihr-form",
+   "level": "A1",
+   "area": "verb",
+   "name": "Imperative with ihr: Macht! Kommt!",
+   "can_do_en": "Can give an instruction to several people with the ihr-imperative.",
+   "example": "Macht bitte vor dem Unterricht die Hausaufgaben!",
+   "example_en": "Please do the homework before class!",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verbstamm + -t (ohne ihr) + ...!",
+   "mistakes": [
+    {
+     "wrong": "Mach bitte leise, liebe Kinder!",
+     "right": "Macht bitte leise, liebe Kinder!"
+    },
+    {
+     "wrong": "Kommen morgen bitte pünktlich, Kinder!",
+     "right": "Kommt morgen bitte pünktlich, Kinder!"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Seid bitte nicht so laut!",
+     "en": "Please do not be so loud!"
+    },
+    {
+     "s": "Schreibt eure Namen auf das Blatt.",
+     "en": "Write your names on the sheet."
+    }
+   ]
+  },
+  {
+   "id": "imperative-sie-form",
+   "level": "A1",
+   "area": "register",
+   "name": "Imperative with Sie: Kommen Sie! Warten Sie!",
+   "can_do_en": "Can give a polite instruction using the Sie-imperative.",
+   "example": "Kommen Sie bitte hier herein!",
+   "example_en": "Please come in here!",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Infinitiv + Sie + ...!",
+   "mistakes": [
+    {
+     "wrong": "Komm Sie bitte hier herein!",
+     "right": "Kommen Sie bitte hier herein!"
+    },
+    {
+     "wrong": "Sie warten bitte einen Moment hier!",
+     "right": "Warten Sie bitte einen Moment hier!"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Nehmen Sie bitte Platz.",
+     "en": "Please take a seat."
+    },
+    {
+     "s": "Sprechen Sie bitte etwas lauter!",
+     "en": "Please speak a little louder!"
+    }
+   ]
+  },
+  {
+   "id": "in-akkusativ-dativ-place",
+   "level": "A1",
+   "area": "prep",
+   "name": "in: wohin? (accusative) vs. wo? (dative)",
+   "can_do_en": "Can use in with accusative for movement and with dative for location.",
+   "example": "Wir gehen heute Nachmittag in den Park.",
+   "example_en": "We are going to the park this afternoon.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "in + Akkusativ (wohin?) / in + Dativ (wo?)",
+   "mistakes": [
+    {
+     "wrong": "Ich gehe heute in dem Park.",
+     "right": "Ich gehe heute in den Park."
+    },
+    {
+     "wrong": "Er ist gerade in die Schule.",
+     "right": "Er ist gerade in der Schule."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Kinder sind schon im Garten.",
+     "en": "The children are already in the garden."
+    },
+    {
+     "s": "Sie fährt morgen in die Stadt.",
+     "en": "She is going into town tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "mit-dative-transport",
+   "level": "A1",
+   "area": "prep",
+   "name": "mit + dative (mit dem Bus, mit meiner Freundin)",
+   "can_do_en": "Can use mit with the dative to say how or with whom something happens.",
+   "example": "Ich fahre jeden Morgen mit dem Bus.",
+   "example_en": "I take the bus every morning.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "mit + dem/der/dem/den + Nomen",
+   "mistakes": [
+    {
+     "wrong": "Ich fahre jeden Morgen mit der Bus.",
+     "right": "Ich fahre jeden Morgen mit dem Bus."
+    },
+    {
+     "wrong": "Sie kommt heute mit ihr Freund.",
+     "right": "Sie kommt heute mit ihrem Freund."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Wir essen heute mit unseren Nachbarn.",
+     "en": "We are eating with our neighbours today."
+    },
+    {
+     "s": "Er schreibt mit einem blauen Stift.",
+     "en": "He writes with a blue pen."
+    }
+   ]
+  },
+  {
+   "id": "nach-zu-direction",
+   "level": "A1",
+   "area": "prep",
+   "name": "nach (cities, countries) vs. zu (people, places)",
+   "can_do_en": "Can choose between nach and zu to say where someone is going.",
+   "example": "Wir fahren morgen nach Italien.",
+   "example_en": "We are travelling to Italy tomorrow.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "nach + Stadt/Land; zu + Person/Ort (zum, zur)",
+   "mistakes": [
+    {
+     "wrong": "Ich fahre morgen zu Berlin.",
+     "right": "Ich fahre morgen nach Berlin."
+    },
+    {
+     "wrong": "Ich gehe heute nach dem Arzt.",
+     "right": "Ich gehe heute zum Arzt."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ich gehe jetzt zur Bäckerei.",
+     "en": "I am going to the bakery now."
+    },
+    {
+     "s": "Nach dem Essen gehen wir spazieren.",
+     "en": "After the meal we go for a walk."
+    }
+   ]
+  },
+  {
+   "id": "bei-aus-von-dative",
+   "level": "A1",
+   "area": "prep",
+   "name": "bei, aus, von + dative",
+   "can_do_en": "Can use bei, aus and von with the dative to say where someone lives, comes from or what belongs to whom.",
+   "example": "Er wohnt noch bei seinen Eltern.",
+   "example_en": "He still lives with his parents.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "bei / aus / von + Dativ",
+   "mistakes": [
+    {
+     "wrong": "Er wohnt noch bei seine Eltern.",
+     "right": "Er wohnt noch bei seinen Eltern."
+    },
+    {
+     "wrong": "Meine Freundin kommt von Spanien.",
+     "right": "Meine Freundin kommt aus Spanien."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sie kommt aus der Türkei.",
+     "en": "She comes from Turkey."
+    },
+    {
+     "s": "Das Geschenk ist von meinem Vater.",
+     "en": "The present is from my father."
+    }
+   ]
+  },
+  {
+   "id": "clock-time-um",
+   "level": "A1",
+   "area": "number",
+   "name": "Telling time: Es ist Viertel nach drei; um acht Uhr",
+   "can_do_en": "Can tell the time and say at what time something happens.",
+   "example": "Es ist jetzt Viertel nach drei.",
+   "example_en": "It is a quarter past three now.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Es ist + Uhrzeit; um + Uhrzeit (Zeitpunkt)",
+   "mistakes": [
+    {
+     "wrong": "Der Film beginnt in acht Uhr.",
+     "right": "Der Film beginnt um acht Uhr."
+    },
+    {
+     "wrong": "Es ist fünf nach zehn Uhr.",
+     "right": "Es ist fünf nach zehn."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Es ist schon halb sechs.",
+     "en": "It is already half past five."
+    },
+    {
+     "s": "Wir treffen uns um zwölf Uhr.",
+     "en": "We are meeting at twelve o'clock."
+    }
+   ]
+  },
+  {
+   "id": "ordinal-numbers-dates",
+   "level": "A1",
+   "area": "number",
+   "name": "Ordinal numbers and dates (am ersten, am dritten Mai)",
+   "can_do_en": "Can say the date using ordinal numbers with am and the ending -en.",
+   "example": "Mein Geburtstag ist am zwölften Mai.",
+   "example_en": "My birthday is on the twelfth of May.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "am + Ordinalzahl + -en + Monat",
+   "mistakes": [
+    {
+     "wrong": "Ich habe am drei Mai Geburtstag.",
+     "right": "Ich habe am dritten Mai Geburtstag."
+    },
+    {
+     "wrong": "Wir fahren am erste Januar weg.",
+     "right": "Wir fahren am ersten Januar weg."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Heute ist der zwanzigste Juli.",
+     "en": "Today is the twentieth of July."
+    },
+    {
+     "s": "Der Kurs beginnt am siebten September.",
+     "en": "The course starts on the seventh of September."
+    }
+   ]
+  },
+  {
+   "id": "days-months-prepositions",
+   "level": "A1",
+   "area": "prep",
+   "name": "Days and months: am Montag, im Juli",
+   "can_do_en": "Can use am with days and im with months to say when something happens.",
+   "example": "Am Montag habe ich Deutschkurs, im Juli Urlaub.",
+   "example_en": "On Monday I have a German class, in July a vacation.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "am + Wochentag; im + Monat",
+   "mistakes": [
+    {
+     "wrong": "Ich habe im Montag Unterricht.",
+     "right": "Ich habe am Montag Unterricht."
+    },
+    {
+     "wrong": "Wir fahren am Juli in Urlaub.",
+     "right": "Wir fahren im Juli in Urlaub."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Am Samstag besuchen wir meine Tante.",
+     "en": "On Saturday we are visiting my aunt."
+    },
+    {
+     "s": "Im Dezember ist es hier sehr kalt.",
+     "en": "In December it is very cold here."
+    }
+   ]
+  },
+  {
+   "id": "cardinal-numbers-spelling",
+   "level": "A1",
+   "area": "number",
+   "name": "Cardinal numbers 1-100 (einundzwanzig, dreißig)",
+   "can_do_en": "Can use numbers up to one hundred for prices, ages and phone numbers.",
+   "example": "Das Buch kostet fünfunddreißig Euro.",
+   "example_en": "The book costs thirty-five euros.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Einer + und + Zehner (einundzwanzig)",
+   "mistakes": [
+    {
+     "wrong": "Das Buch kostet zwanzigeins Euro.",
+     "right": "Das Buch kostet einundzwanzig Euro."
+    },
+    {
+     "wrong": "Mein Onkel ist dreizig Jahre alt.",
+     "right": "Mein Onkel ist dreißig Jahre alt."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Meine Oma ist achtundsiebzig Jahre alt.",
+     "en": "My grandma is seventy-eight years old."
+    },
+    {
+     "s": "Im Kurs sind vierzehn Personen.",
+     "en": "There are fourteen people in the course."
+    }
+   ]
+  },
+  {
+   "id": "conjunctions-und-aber-oder-denn",
+   "level": "A1",
+   "area": "connector",
+   "name": "Conjunctions und, aber, oder, denn (no word order change)",
+   "can_do_en": "Can join two main clauses with und, aber, oder and denn without changing the word order.",
+   "example": "Ich bleibe zu Hause, denn ich bin krank.",
+   "example_en": "I am staying at home because I am ill.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Hauptsatz + , und/aber/oder/denn + Subjekt + Verb ...",
+   "mistakes": [
+    {
+     "wrong": "Ich bleibe zu Hause, denn bin ich krank.",
+     "right": "Ich bleibe zu Hause, denn ich bin krank."
+    },
+    {
+     "wrong": "Er ist müde, aber geht er noch arbeiten.",
+     "right": "Er ist müde, aber er geht noch arbeiten."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Möchtest du Tee, oder trinkst du Kaffee?",
+     "en": "Would you like tea, or are you drinking coffee?"
+    },
+    {
+     "s": "Ich koche, und mein Mann deckt den Tisch.",
+     "en": "I cook, and my husband sets the table."
+    }
+   ]
+  },
+  {
+   "id": "formal-sie-vs-du",
+   "level": "A1",
+   "area": "register",
+   "name": "Formal Sie vs. informal du",
+   "can_do_en": "Can choose between du and Sie depending on whom one is speaking to.",
+   "example": "Wie heißen Sie, und woher kommen Sie?",
+   "example_en": "What is your name, and where do you come from?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Sie + Verb (3. Person Plural, formell) / du + Verb (Freunde, Kinder)",
+   "mistakes": [
+    {
+     "wrong": "Haben du Zeit für mich, Herr Müller?",
+     "right": "Haben Sie Zeit für mich, Herr Müller?"
+    },
+    {
+     "wrong": "Wie heißt Sie, bitte?",
+     "right": "Wie heißen Sie, bitte?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Entschuldigung, können Sie mir helfen?",
+     "en": "Excuse me, can you help me?"
+    },
+    {
+     "s": "Wie geht es dir heute, Lena?",
+     "en": "How are you today, Lena?"
+    }
+   ]
+  },
+  {
+   "id": "gern-lieber-preference",
+   "level": "A1",
+   "area": "adv",
+   "name": "Adverbs gern, lieber: likes and preferences",
+   "can_do_en": "Can say what one likes doing and what one prefers using gern and lieber.",
+   "example": "Ich trinke gern Tee, aber lieber Kaffee.",
+   "example_en": "I like drinking tea, but I prefer coffee.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subjekt + Verb + gern / lieber + Objekt",
+   "mistakes": [
+    {
+     "wrong": "Ich gern esse Fisch zum Abendessen.",
+     "right": "Ich esse gern Fisch zum Abendessen."
+    },
+    {
+     "wrong": "Ich mag gern Pizza mit Käse.",
+     "right": "Ich esse gern Pizza mit Käse."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Meine Schwester tanzt sehr gern.",
+     "en": "My sister loves dancing."
+    },
+    {
+     "s": "Am Wochenende bleibe ich lieber zu Hause.",
+     "en": "At the weekend I prefer staying at home."
+    }
+   ]
+  },
+  {
+   "id": "es-gibt-accusative",
+   "level": "A1",
+   "area": "case",
+   "name": "es gibt + accusative (Es gibt einen Supermarkt)",
+   "can_do_en": "Can use es gibt with the accusative to say what exists in a place.",
+   "example": "In unserer Straße gibt es einen Supermarkt.",
+   "example_en": "There is a supermarket on our street.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Es gibt + Akkusativ (einen/eine/ein/keine ...)",
+   "mistakes": [
+    {
+     "wrong": "In unserer Straße gibt es ein Supermarkt.",
+     "right": "In unserer Straße gibt es einen Supermarkt."
+    },
+    {
+     "wrong": "Hier gibt es nicht ein Café.",
+     "right": "Hier gibt es kein Café."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Im Park gibt es einen kleinen See.",
+     "en": "In the park there is a small lake."
+    },
+    {
+     "s": "Gibt es hier eine Apotheke?",
+     "en": "Is there a pharmacy here?"
+    }
+   ]
+  },
+  {
+   "id": "perfekt-haben-regular",
+   "level": "A2",
+   "area": "tense",
+   "name": "Perfekt with haben, regular verbs (ich habe gespielt)",
+   "can_do_en": "Can talk about finished past actions using haben plus a regular past participle.",
+   "example": "Ich habe gestern lange Fußball gespielt.",
+   "example_en": "Yesterday I played football for a long time.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "haben (Pos. 2) + ... + ge-stem-t (end)",
+   "mistakes": [
+    {
+     "wrong": "Ich habe gestern Fußball spielt.",
+     "right": "Ich habe gestern Fußball gespielt."
+    },
+    {
+     "wrong": "Ich bin gestern Fußball gespielt.",
+     "right": "Ich habe gestern Fußball gespielt."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sie hat den ganzen Abend gekocht.",
+     "en": "She cooked all evening."
+    },
+    {
+     "s": "Wir haben zusammen gelernt.",
+     "en": "We studied together."
+    }
+   ]
+  },
+  {
+   "id": "perfekt-sein-movement",
+   "level": "A2",
+   "area": "tense",
+   "name": "Perfekt with sein (ich bin gefahren)",
+   "can_do_en": "Can use sein in the Perfekt with verbs of movement and change of state.",
+   "example": "Wir sind letzten Sommer nach Italien gefahren.",
+   "example_en": "We went to Italy last summer.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "sein (Pos. 2) + ... + Partizip II (end)",
+   "mistakes": [
+    {
+     "wrong": "Wir haben nach Italien gefahren.",
+     "right": "Wir sind nach Italien gefahren."
+    },
+    {
+     "wrong": "Er hat gestern spät nach Hause gekommen.",
+     "right": "Er ist gestern spät nach Hause gekommen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ich bin heute mit dem Fahrrad gefahren.",
+     "en": "I rode my bike today."
+    },
+    {
+     "s": "Er ist gestern zu Hause geblieben.",
+     "en": "He stayed at home yesterday."
+    }
+   ]
+  },
+  {
+   "id": "perfekt-irregular-participles",
+   "level": "A2",
+   "area": "tense",
+   "name": "Irregular participles (geschrieben, gegessen, getrunken)",
+   "can_do_en": "Can form the participle of common irregular verbs such as schreiben, essen and trinken.",
+   "example": "Er hat mir einen langen Brief geschrieben.",
+   "example_en": "He wrote me a long letter.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "ge-stem-en, often with a vowel change",
+   "mistakes": [
+    {
+     "wrong": "Er hat einen Brief geschreibt.",
+     "right": "Er hat einen Brief geschrieben."
+    },
+    {
+     "wrong": "Wir haben Pizza gegesst.",
+     "right": "Wir haben Pizza gegessen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ich habe das Buch schon gelesen.",
+     "en": "I have already read the book."
+    },
+    {
+     "s": "Sie hat viel Wasser getrunken.",
+     "en": "She drank a lot of water."
+    }
+   ]
+  },
+  {
+   "id": "perfekt-separable-participles",
+   "level": "A2",
+   "area": "separable",
+   "name": "Participles of separable verbs (aufgemacht, angerufen)",
+   "can_do_en": "Can build the Perfekt of separable verbs with ge- placed between prefix and stem.",
+   "example": "Sie hat das Fenster aufgemacht.",
+   "example_en": "She opened the window.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "prefix + ge + stem + t/en",
+   "mistakes": [
+    {
+     "wrong": "Sie hat das Fenster geaufmacht.",
+     "right": "Sie hat das Fenster aufgemacht."
+    },
+    {
+     "wrong": "Er hat die Tür zugegemacht.",
+     "right": "Er hat die Tür zugemacht."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ich habe dich gestern angerufen.",
+     "en": "I called you yesterday."
+    },
+    {
+     "s": "Wir sind heute früh aufgestanden.",
+     "en": "We got up early today."
+    }
+   ]
+  },
+  {
+   "id": "perfekt-inseparable-participles",
+   "level": "A2",
+   "area": "tense",
+   "name": "Participles without ge- (verstanden, bekommen, besucht)",
+   "can_do_en": "Can form the participle of verbs with inseparable prefixes without adding ge-.",
+   "example": "Ich habe den Film nicht verstanden.",
+   "example_en": "I did not understand the film.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "be-/ver-/ent-/er-/zer- verbs: no ge-",
+   "mistakes": [
+    {
+     "wrong": "Ich habe den Film nicht geverstanden.",
+     "right": "Ich habe den Film nicht verstanden."
+    },
+    {
+     "wrong": "Er hat das Buch gebekommen.",
+     "right": "Er hat das Buch bekommen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Wir haben das Museum besucht.",
+     "en": "We visited the museum."
+    },
+    {
+     "s": "Ich habe meinen Schlüssel vergessen.",
+     "en": "I forgot my key."
+    }
+   ]
+  },
+  {
+   "id": "praeteritum-sein-haben",
+   "level": "A2",
+   "area": "tense",
+   "name": "Präteritum of sein and haben (ich war, ich hatte)",
+   "can_do_en": "Can describe past states with the simple past forms of sein and haben.",
+   "example": "Gestern war ich müde und hatte Kopfschmerzen.",
+   "example_en": "Yesterday I was tired and had a headache.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "war/warst/war/waren/wart/waren; hatte/hattest/hatte/hatten/hattet/hatten",
+   "mistakes": [
+    {
+     "wrong": "Gestern wart ich müde.",
+     "right": "Gestern war ich müde."
+    },
+    {
+     "wrong": "Wir hattet viel Zeit.",
+     "right": "Wir hatten viel Zeit."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Letzte Woche waren wir in Dresden.",
+     "en": "Last week we were in Dresden."
+    },
+    {
+     "s": "Sie hatte keine Zeit für Sport.",
+     "en": "She had no time for sport."
+    }
+   ]
+  },
+  {
+   "id": "praeteritum-modal-verbs",
+   "level": "A2",
+   "area": "modal",
+   "name": "Präteritum of modal verbs (ich konnte, musste, wollte)",
+   "can_do_en": "Can talk about past ability, duty and wishes with the simple past of modal verbs.",
+   "example": "Als Kind konnte ich nicht schwimmen.",
+   "example_en": "As a child I could not swim.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Modal-stem + te (no umlaut) + ... + Infinitiv",
+   "mistakes": [
+    {
+     "wrong": "Er mussten gestern arbeiten.",
+     "right": "Er musste gestern arbeiten."
+    },
+    {
+     "wrong": "Ich muss gestern lange arbeiten.",
+     "right": "Ich musste gestern lange arbeiten."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Wir durften nicht draußen spielen.",
+     "en": "We were not allowed to play outside."
+    },
+    {
+     "s": "Sie wollte früher Ärztin werden.",
+     "en": "She used to want to become a doctor."
+    }
+   ]
+  },
+  {
+   "id": "dativ-verbs-gehoeren-helfen",
+   "level": "A2",
+   "area": "case",
+   "name": "Verbs with Dativ (gehören, helfen, gefallen)",
+   "can_do_en": "Can use common verbs that always take a dative object.",
+   "example": "Das Buch gehört mir.",
+   "example_en": "The book belongs to me.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "helfen/gehören/gefallen/schmecken + Dativ",
+   "mistakes": [
+    {
+     "wrong": "Das Buch gehört mich.",
+     "right": "Das Buch gehört mir."
+    },
+    {
+     "wrong": "Ich helfe dich bei den Hausaufgaben.",
+     "right": "Ich helfe dir bei den Hausaufgaben."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Der Mantel gefällt meiner Schwester.",
+     "en": "My sister likes the coat."
+    },
+    {
+     "s": "Das Essen schmeckt uns sehr gut.",
+     "en": "The food tastes very good to us."
+    }
+   ]
+  },
+  {
+   "id": "dativ-personal-pronouns",
+   "level": "A2",
+   "area": "pronoun",
+   "name": "Personal pronouns in the dative (mir, dir, ihm, ihr)",
+   "can_do_en": "Can use the dative personal pronouns mir, dir, ihm, ihr, uns, euch and ihnen.",
+   "example": "Ich gebe ihm morgen das Buch.",
+   "example_en": "I will give him the book tomorrow.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "mir, dir, ihm/ihr/ihm, uns, euch, ihnen/Ihnen",
+   "mistakes": [
+    {
+     "wrong": "Ich gebe er das Buch.",
+     "right": "Ich gebe ihm das Buch."
+    },
+    {
+     "wrong": "Wie geht es dich?",
+     "right": "Wie geht es dir?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sie schreibt uns jede Woche eine Karte.",
+     "en": "She writes us a card every week."
+    },
+    {
+     "s": "Ich zeige euch die Fotos.",
+     "en": "I will show you the photos."
+    }
+   ]
+  },
+  {
+   "id": "dativ-akkusativ-pronoun-order",
+   "level": "A2",
+   "area": "wordorder",
+   "name": "Order of dative and accusative objects (es ihr, es dem Kind)",
+   "can_do_en": "Can order two objects correctly, with a pronoun object coming before a noun object.",
+   "example": "Ich schenke es meiner Mutter.",
+   "example_en": "I am giving it to my mother as a present.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Pronomen vor Nomen; zwei Pronomen: Akkusativ vor Dativ",
+   "mistakes": [
+    {
+     "wrong": "Ich schenke ihr es.",
+     "right": "Ich schenke es ihr."
+    },
+    {
+     "wrong": "Ich gebe dem Kind es.",
+     "right": "Ich gebe es dem Kind."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Er zeigt sie seinem Vater.",
+     "en": "He shows her to his father."
+    },
+    {
+     "s": "Sie bringt dem Gast den Kaffee.",
+     "en": "She brings the guest the coffee."
+    }
+   ]
+  },
+  {
+   "id": "wechselpraep-akkusativ-wohin",
+   "level": "A2",
+   "area": "prep",
+   "name": "Two-way prepositions with Akkusativ for direction (auf den Tisch)",
+   "can_do_en": "Can use two-way prepositions with the accusative to say where something is moving to.",
+   "example": "Ich lege das Buch auf den Tisch.",
+   "example_en": "I put the book on the table.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Wohin? + auf/in/an/unter/vor/hinter/neben/über/zwischen + Akkusativ",
+   "mistakes": [
+    {
+     "wrong": "Ich lege das Buch auf dem Tisch.",
+     "right": "Ich lege das Buch auf den Tisch."
+    },
+    {
+     "wrong": "Er stellt die Flasche auf dem Tisch.",
+     "right": "Er stellt die Flasche auf den Tisch."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Wir hängen das Bild an die Wand.",
+     "en": "We hang the picture on the wall."
+    },
+    {
+     "s": "Ich fahre heute in die Stadt.",
+     "en": "I am going into town today."
+    }
+   ]
+  },
+  {
+   "id": "wechselpraep-dativ-wo",
+   "level": "A2",
+   "area": "prep",
+   "name": "Two-way prepositions with Dativ for location (auf dem Tisch)",
+   "can_do_en": "Can use two-way prepositions with the dative to say where something is.",
+   "example": "Das Buch liegt auf dem Tisch.",
+   "example_en": "The book is lying on the table.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Wo? + auf/in/an/unter/vor/hinter/neben/über/zwischen + Dativ",
+   "mistakes": [
+    {
+     "wrong": "Das Buch liegt auf den Tisch.",
+     "right": "Das Buch liegt auf dem Tisch."
+    },
+    {
+     "wrong": "Ich wohne in die Stadt.",
+     "right": "Ich wohne in der Stadt."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Das Bild hängt an der Wand.",
+     "en": "The picture hangs on the wall."
+    },
+    {
+     "s": "Die Kinder spielen im Garten.",
+     "en": "The children are playing in the garden."
+    }
+   ]
+  },
+  {
+   "id": "dativ-prepositions-mit-bei-nach",
+   "level": "A2",
+   "area": "prep",
+   "name": "Prepositions with Dativ (mit, bei, nach, von, zu, aus)",
+   "can_do_en": "Can use the fixed dative prepositions mit, bei, nach, von, zu and aus.",
+   "example": "Ich fahre mit dem Bus zur Arbeit.",
+   "example_en": "I take the bus to work.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "aus/bei/mit/nach/seit/von/zu + Dativ",
+   "mistakes": [
+    {
+     "wrong": "Ich fahre mit den Bus zur Arbeit.",
+     "right": "Ich fahre mit dem Bus zur Arbeit."
+    },
+    {
+     "wrong": "Sie wohnt bei ihre Eltern.",
+     "right": "Sie wohnt bei ihren Eltern."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Nach dem Unterricht gehen wir zusammen essen.",
+     "en": "After class we go to eat together."
+    },
+    {
+     "s": "Er kommt gerade vom Arzt.",
+     "en": "He is just coming from the doctor."
+    }
+   ]
+  },
+  {
+   "id": "reflexive-verbs-akkusativ",
+   "level": "A2",
+   "area": "reflexive",
+   "name": "Reflexive verbs (ich freue mich, er interessiert sich)",
+   "can_do_en": "Can use common reflexive verbs with the correct reflexive pronoun.",
+   "example": "Ich freue mich auf das Wochenende.",
+   "example_en": "I am looking forward to the weekend.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "mich, dich, sich, uns, euch, sich",
+   "mistakes": [
+    {
+     "wrong": "Ich freue auf das Wochenende.",
+     "right": "Ich freue mich auf das Wochenende."
+    },
+    {
+     "wrong": "Er interessiert für Musik.",
+     "right": "Er interessiert sich für Musik."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Wir treffen uns um acht Uhr.",
+     "en": "We are meeting at eight o'clock."
+    },
+    {
+     "s": "Sie ärgert sich über den Lärm.",
+     "en": "She is annoyed about the noise."
+    }
+   ]
+  },
+  {
+   "id": "reflexive-dative-body-parts",
+   "level": "A2",
+   "area": "reflexive",
+   "name": "Reflexive pronoun in the dative (ich putze mir die Zähne)",
+   "can_do_en": "Can use the dative reflexive pronoun when another object is present, as with body parts.",
+   "example": "Ich putze mir jeden Morgen die Zähne.",
+   "example_en": "I brush my teeth every morning.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "mir, dir, sich, uns, euch, sich + Akkusativobjekt",
+   "mistakes": [
+    {
+     "wrong": "Ich putze mich die Zähne.",
+     "right": "Ich putze mir die Zähne."
+    },
+    {
+     "wrong": "Ich habe mich den Arm gebrochen.",
+     "right": "Ich habe mir den Arm gebrochen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sie wäscht sich die Hände.",
+     "en": "She washes her hands."
+    },
+    {
+     "s": "Ich kaufe mir einen neuen Pullover.",
+     "en": "I am buying myself a new sweater."
+    }
+   ]
+  },
+  {
+   "id": "weil-clause-verb-end",
+   "level": "A2",
+   "area": "clause",
+   "name": "weil-clauses with verb at the end (weil ich krank bin)",
+   "can_do_en": "Can give reasons with weil and place the conjugated verb at the end.",
+   "example": "Ich bleibe zu Hause, weil ich krank bin.",
+   "example_en": "I am staying at home because I am ill.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "..., weil + Subjekt + ... + konjugiertes Verb",
+   "mistakes": [
+    {
+     "wrong": "Ich bleibe zu Hause, weil ich bin krank.",
+     "right": "Ich bleibe zu Hause, weil ich krank bin."
+    },
+    {
+     "wrong": "Ich komme nicht, weil habe ich keine Zeit.",
+     "right": "Ich komme nicht, weil ich keine Zeit habe."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Er lernt Deutsch, weil er in Berlin arbeiten möchte.",
+     "en": "He is learning German because he wants to work in Berlin."
+    },
+    {
+     "s": "Sie ist glücklich, weil die Sonne scheint.",
+     "en": "She is happy because the sun is shining."
+    }
+   ]
+  },
+  {
+   "id": "dass-clause",
+   "level": "A2",
+   "area": "clause",
+   "name": "dass-clauses (Ich glaube, dass er kommt)",
+   "can_do_en": "Can report opinions and facts with dass and a verb-final clause.",
+   "example": "Ich glaube, dass er heute kommt.",
+   "example_en": "I think that he is coming today.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "..., dass + Subjekt + ... + konjugiertes Verb",
+   "mistakes": [
+    {
+     "wrong": "Ich glaube, dass er kommt heute.",
+     "right": "Ich glaube, dass er heute kommt."
+    },
+    {
+     "wrong": "Ich weiß, dass sie hat ein Auto.",
+     "right": "Ich weiß, dass sie ein Auto hat."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Es ist wichtig, dass du pünktlich bist.",
+     "en": "It is important that you are on time."
+    },
+    {
+     "s": "Sie sagt, dass sie müde ist.",
+     "en": "She says that she is tired."
+    }
+   ]
+  },
+  {
+   "id": "wenn-clause-conditions",
+   "level": "A2",
+   "area": "clause",
+   "name": "wenn-clauses (Wenn es regnet, bleiben wir hier)",
+   "can_do_en": "Can express conditions and repeated events with wenn and correct word order in both clauses.",
+   "example": "Wenn es regnet, bleiben wir zu Hause.",
+   "example_en": "If it rains, we stay at home.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Wenn + ... + Verb, Verb + Subjekt ...",
+   "mistakes": [
+    {
+     "wrong": "Wenn es regnet, wir bleiben zu Hause.",
+     "right": "Wenn es regnet, bleiben wir zu Hause."
+    },
+    {
+     "wrong": "Wenn ich Zeit habe, ich rufe dich an.",
+     "right": "Wenn ich Zeit habe, rufe ich dich an."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ich rufe dich an, wenn ich ankomme.",
+     "en": "I will call you when I arrive."
+    },
+    {
+     "s": "Wenn du Hunger hast, koche ich etwas.",
+     "en": "If you are hungry, I will cook something."
+    }
+   ]
+  },
+  {
+   "id": "ob-indirect-question",
+   "level": "A2",
+   "area": "clause",
+   "name": "ob-clauses for yes/no questions (Ich weiß nicht, ob er kommt)",
+   "can_do_en": "Can turn a yes/no question into a subordinate clause with ob.",
+   "example": "Ich weiß nicht, ob er heute Zeit hat.",
+   "example_en": "I do not know whether he has time today.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "..., ob + Subjekt + ... + konjugiertes Verb",
+   "mistakes": [
+    {
+     "wrong": "Ich weiß nicht, ob hat er heute Zeit.",
+     "right": "Ich weiß nicht, ob er heute Zeit hat."
+    },
+    {
+     "wrong": "Sie fragt, wenn du kommst.",
+     "right": "Sie fragt, ob du kommst."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Weißt du, ob der Laden noch offen ist?",
+     "en": "Do you know whether the shop is still open?"
+    },
+    {
+     "s": "Er fragt, ob wir mitkommen.",
+     "en": "He asks whether we are coming along."
+    }
+   ]
+  },
+  {
+   "id": "comparative-aelter-als",
+   "level": "A2",
+   "area": "comparison",
+   "name": "Comparative with als (älter als, größer als)",
+   "can_do_en": "Can compare two things using the comparative and als.",
+   "example": "Mein Bruder ist älter als ich.",
+   "example_en": "My brother is older than I am.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Adjektiv + er (+ Umlaut) + als",
+   "mistakes": [
+    {
+     "wrong": "Mein Bruder ist älter wie ich.",
+     "right": "Mein Bruder ist älter als ich."
+    },
+    {
+     "wrong": "Berlin ist mehr groß als Bonn.",
+     "right": "Berlin ist größer als Bonn."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Heute ist es wärmer als gestern.",
+     "en": "Today it is warmer than yesterday."
+    },
+    {
+     "s": "Dieser Tisch ist teurer als der andere.",
+     "en": "This table is more expensive than the other one."
+    }
+   ]
+  },
+  {
+   "id": "superlative-am-schoensten",
+   "level": "A2",
+   "area": "comparison",
+   "name": "Superlative (am schnellsten, der schönste)",
+   "can_do_en": "Can express the highest degree with am ...-sten and the superlative before nouns.",
+   "example": "Das ist der schönste Park der Stadt.",
+   "example_en": "That is the most beautiful park in the city.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "am + Adjektiv + sten; der/die/das + Adjektiv + ste + Nomen",
+   "mistakes": [
+    {
+     "wrong": "Er läuft am schnellste.",
+     "right": "Er läuft am schnellsten."
+    },
+    {
+     "wrong": "Sie singt am gutesten.",
+     "right": "Sie singt am besten."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Im Sommer ist es hier am schönsten.",
+     "en": "It is most beautiful here in summer."
+    },
+    {
+     "s": "Das ist der beste Kuchen.",
+     "en": "That is the best cake."
+    }
+   ]
+  },
+  {
+   "id": "adj-ending-indefinite-nom-akk",
+   "level": "A2",
+   "area": "adj",
+   "name": "Adjective endings after ein-words (ein neues Auto)",
+   "can_do_en": "Can add the correct adjective ending after ein, kein and mein in nominative and accusative.",
+   "example": "Ich kaufe einen neuen Mantel.",
+   "example_en": "I am buying a new coat.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "ein + -er/-e/-es (Nom.); einen + -en (Akk. m.)",
+   "mistakes": [
+    {
+     "wrong": "Ich kaufe einen neue Mantel.",
+     "right": "Ich kaufe einen neuen Mantel."
+    },
+    {
+     "wrong": "Das ist ein neue Auto.",
+     "right": "Das ist ein neues Auto."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sie hat eine kleine Katze.",
+     "en": "She has a small cat."
+    },
+    {
+     "s": "Er trägt ein rotes Hemd.",
+     "en": "He is wearing a red shirt."
+    }
+   ]
+  },
+  {
+   "id": "adj-ending-definite-article",
+   "level": "A2",
+   "area": "adj",
+   "name": "Adjective endings after der-words (der neue Lehrer)",
+   "can_do_en": "Can add the correct adjective ending after der, die, das in nominative and accusative.",
+   "example": "Der neue Lehrer ist sehr freundlich.",
+   "example_en": "The new teacher is very friendly.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "der/die/das + -e; den + -en; Plural + -en",
+   "mistakes": [
+    {
+     "wrong": "Der neuer Lehrer ist sehr freundlich.",
+     "right": "Der neue Lehrer ist sehr freundlich."
+    },
+    {
+     "wrong": "Ich mag die alte Häuser.",
+     "right": "Ich mag die alten Häuser."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Das große Haus gehört meinem Onkel.",
+     "en": "The big house belongs to my uncle."
+    },
+    {
+     "s": "Ich sehe den kleinen Hund.",
+     "en": "I see the little dog."
+    }
+   ]
+  },
+  {
+   "id": "adj-ending-dative",
+   "level": "A2",
+   "area": "adj",
+   "name": "Adjective endings in the dative (mit dem alten Auto)",
+   "can_do_en": "Can use the ending -en on adjectives in the dative singular and plural.",
+   "example": "Ich wohne in einer kleinen Wohnung.",
+   "example_en": "I live in a small flat.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Dativ: Artikel + Adjektiv + -en + Nomen",
+   "mistakes": [
+    {
+     "wrong": "Ich wohne in einer kleine Wohnung.",
+     "right": "Ich wohne in einer kleinen Wohnung."
+    },
+    {
+     "wrong": "Er spricht mit dem nette Mann.",
+     "right": "Er spricht mit dem netten Mann."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Wir fahren mit dem alten Auto.",
+     "en": "We are driving in the old car."
+    },
+    {
+     "s": "Sie spricht mit ihrer neuen Kollegin.",
+     "en": "She is talking to her new colleague."
+    }
+   ]
+  },
+  {
+   "id": "future-werden",
+   "level": "A2",
+   "area": "tense",
+   "name": "Future with werden (ich werde fahren)",
+   "can_do_en": "Can talk about plans and predictions with werden plus an infinitive.",
+   "example": "Nächste Woche werde ich nach Köln fahren.",
+   "example_en": "Next week I will travel to Cologne.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "werden (Pos. 2) + ... + Infinitiv (end)",
+   "mistakes": [
+    {
+     "wrong": "Nächste Woche werde ich fahren nach Köln.",
+     "right": "Nächste Woche werde ich nach Köln fahren."
+    },
+    {
+     "wrong": "Ich werde morgen ins Kino gehe.",
+     "right": "Ich werde morgen ins Kino gehen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Es wird morgen bestimmt regnen.",
+     "en": "It will certainly rain tomorrow."
+    },
+    {
+     "s": "Wir werden bald umziehen.",
+     "en": "We will move soon."
+    }
+   ]
+  },
+  {
+   "id": "konjunktiv2-wuerde-wishes",
+   "level": "A2",
+   "area": "conditional",
+   "name": "Konjunktiv II with würde (ich würde gern ...)",
+   "can_do_en": "Can express wishes and polite requests with würde plus an infinitive.",
+   "example": "Ich würde gern einen Kaffee trinken.",
+   "example_en": "I would like to have a coffee.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "würde + ... + Infinitiv (end)",
+   "mistakes": [
+    {
+     "wrong": "Ich würde gern einen Kaffee trinke.",
+     "right": "Ich würde gern einen Kaffee trinken."
+    },
+    {
+     "wrong": "Ich würde gern trinken einen Kaffee.",
+     "right": "Ich würde gern einen Kaffee trinken."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ich würde gern öfter reisen.",
+     "en": "I would like to travel more often."
+    },
+    {
+     "s": "Würdest du mir bitte das Salz geben?",
+     "en": "Would you please pass me the salt?"
+    }
+   ]
+  },
+  {
+   "id": "konjunktiv2-haette-waere-koennte",
+   "level": "A2",
+   "area": "conditional",
+   "name": "Konjunktiv II of haben, sein and können (hätte, wäre, könnte)",
+   "can_do_en": "Can use hätte, wäre and könnte for polite wishes and unreal conditions.",
+   "example": "Wenn ich mehr Zeit hätte, würde ich reisen.",
+   "example_en": "If I had more time, I would travel.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "hätte / wäre / könnte (statt würde + Verb)",
+   "mistakes": [
+    {
+     "wrong": "Ich hatte gern ein Eis.",
+     "right": "Ich hätte gern ein Eis."
+    },
+    {
+     "wrong": "Wenn ich reich war, würde ich reisen.",
+     "right": "Wenn ich reich wäre, würde ich reisen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Könnten Sie mir bitte helfen?",
+     "en": "Could you please help me?"
+    },
+    {
+     "s": "Ich wäre gern schon im Urlaub.",
+     "en": "I wish I were already on holiday."
+    }
+   ]
+  },
+  {
+   "id": "zu-infinitiv-basics",
+   "level": "A2",
+   "area": "clause",
+   "name": "zu + Infinitiv (Ich versuche, früh aufzustehen)",
+   "can_do_en": "Can use an infinitive clause with zu, placing zu before the verb or inside a separable verb.",
+   "example": "Ich habe keine Lust, heute zu kochen.",
+   "example_en": "I do not feel like cooking today.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "..., ... + zu + Infinitiv; trennbar: Präfix + zu + Verb",
+   "mistakes": [
+    {
+     "wrong": "Ich habe keine Lust, heute kochen.",
+     "right": "Ich habe keine Lust, heute zu kochen."
+    },
+    {
+     "wrong": "Ich versuche, früh zu aufstehen.",
+     "right": "Ich versuche, früh aufzustehen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Es ist schön, dich zu sehen.",
+     "en": "It is nice to see you."
+    },
+    {
+     "s": "Er hat angefangen, Deutsch zu lernen.",
+     "en": "He has started to learn German."
+    }
+   ]
+  },
+  {
+   "id": "um-zu-purpose",
+   "level": "A2",
+   "area": "clause",
+   "name": "um ... zu for purpose (um Geld abzuheben)",
+   "can_do_en": "Can state a purpose with um ... zu and an infinitive at the end.",
+   "example": "Ich gehe zur Bank, um Geld abzuheben.",
+   "example_en": "I am going to the bank to withdraw money.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "..., um + ... + zu + Infinitiv",
+   "mistakes": [
+    {
+     "wrong": "Ich lerne Deutsch, um in Berlin arbeiten.",
+     "right": "Ich lerne Deutsch, um in Berlin zu arbeiten."
+    },
+    {
+     "wrong": "Ich gehe zur Bank, um Geld zu abheben.",
+     "right": "Ich gehe zur Bank, um Geld abzuheben."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Er fährt nach Köln, um seine Oma zu besuchen.",
+     "en": "He is going to Cologne to visit his grandma."
+    },
+    {
+     "s": "Wir sparen Geld, um ein Auto zu kaufen.",
+     "en": "We are saving money to buy a car."
+    }
+   ]
+  },
+  {
+   "id": "trotzdem-concession",
+   "level": "A2",
+   "area": "connector",
+   "name": "trotzdem as a connecting adverb (trotzdem gehen wir)",
+   "can_do_en": "Can contrast two facts with trotzdem followed by the verb in second position.",
+   "example": "Es regnet, trotzdem gehen wir spazieren.",
+   "example_en": "It is raining, but we are going for a walk anyway.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Hauptsatz, trotzdem + Verb + Subjekt ...",
+   "mistakes": [
+    {
+     "wrong": "Es regnet, trotzdem wir gehen spazieren.",
+     "right": "Es regnet, trotzdem gehen wir spazieren."
+    },
+    {
+     "wrong": "Er ist krank, trotzdem er arbeitet.",
+     "right": "Er ist krank, trotzdem arbeitet er."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Das Wetter war schlecht, trotzdem sind wir gewandert.",
+     "en": "The weather was bad, but we went hiking anyway."
+    },
+    {
+     "s": "Ich bin müde, trotzdem lerne ich weiter.",
+     "en": "I am tired, but I keep studying anyway."
+    }
+   ]
+  },
+  {
+   "id": "deshalb-consequence",
+   "level": "A2",
+   "area": "connector",
+   "name": "deshalb for consequences (deshalb gehe ich)",
+   "can_do_en": "Can state a result with deshalb followed by the verb in second position.",
+   "example": "Ich bin müde, deshalb gehe ich früh ins Bett.",
+   "example_en": "I am tired, so I am going to bed early.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Hauptsatz, deshalb + Verb + Subjekt ...",
+   "mistakes": [
+    {
+     "wrong": "Ich bin müde, deshalb ich gehe früh ins Bett.",
+     "right": "Ich bin müde, deshalb gehe ich früh ins Bett."
+    },
+    {
+     "wrong": "Er hat Hunger, deshalb er kocht.",
+     "right": "Er hat Hunger, deshalb kocht er."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sie ist krank, deshalb bleibt sie zu Hause.",
+     "en": "She is ill, so she is staying at home."
+    },
+    {
+     "s": "Wir haben Zeit, deshalb machen wir einen Ausflug.",
+     "en": "We have time, so we are going on a trip."
+    }
+   ]
+  },
+  {
+   "id": "genitiv-basics-des-mannes",
+   "level": "A2",
+   "area": "case",
+   "name": "Genitiv basics (das Auto meines Vaters)",
+   "can_do_en": "Can show possession with the genitive, adding -s or -es to masculine and neuter nouns.",
+   "example": "Das ist das Auto meines Vaters.",
+   "example_en": "That is my father's car.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "des/eines/meines + Nomen + (e)s; der/einer + Nomen (f.)",
+   "mistakes": [
+    {
+     "wrong": "Das ist das Auto meines Vater.",
+     "right": "Das ist das Auto meines Vaters."
+    },
+    {
+     "wrong": "Das ist das Haus des Lehrer.",
+     "right": "Das ist das Haus des Lehrers."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Tür des Zimmers ist kaputt.",
+     "en": "The door of the room is broken."
+    },
+    {
+     "s": "Das ist die Tasche meiner Schwester.",
+     "en": "That is my sister's bag."
+    }
+   ]
+  },
+  {
+   "id": "indefinite-pronoun-man",
+   "level": "A2",
+   "area": "pronoun",
+   "name": "The pronoun man (man darf nicht rauchen)",
+   "can_do_en": "Can use man with a third-person singular verb for general statements and rules.",
+   "example": "Hier darf man nicht rauchen.",
+   "example_en": "You are not allowed to smoke here.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "man + Verb (3. Person Singular)",
+   "mistakes": [
+    {
+     "wrong": "Hier darf mann nicht parken.",
+     "right": "Hier darf man nicht parken."
+    },
+    {
+     "wrong": "In Deutschland man trinkt viel Kaffee.",
+     "right": "In Deutschland trinkt man viel Kaffee."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Wie schreibt man das Wort?",
+     "en": "How do you spell the word?"
+    },
+    {
+     "s": "Im Zug darf man leise telefonieren.",
+     "en": "On the train you may phone quietly."
+    }
+   ]
+  },
+  {
+   "id": "indefinite-jemand-niemand-etwas",
+   "level": "A2",
+   "area": "pronoun",
+   "name": "jemand, niemand, etwas, nichts",
+   "can_do_en": "Can use jemand, niemand, etwas and nichts and avoid double negation.",
+   "example": "Hat jemand meinen Schlüssel gesehen?",
+   "example_en": "Has anyone seen my key?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "jemand/niemand (Akk. -en); etwas/nichts",
+   "mistakes": [
+    {
+     "wrong": "Ich habe niemand nicht gesehen.",
+     "right": "Ich habe niemanden gesehen."
+    },
+    {
+     "wrong": "Ich möchte jemand fragen.",
+     "right": "Ich möchte jemanden fragen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Es ist niemand zu Hause.",
+     "en": "Nobody is at home."
+    },
+    {
+     "s": "Ich brauche etwas zum Schreiben.",
+     "en": "I need something to write with."
+    }
+   ]
+  },
+  {
+   "id": "time-prepositions-seit-vor-in",
+   "level": "A2",
+   "area": "prep",
+   "name": "Time prepositions seit, vor, in (seit zwei Jahren)",
+   "can_do_en": "Can tell apart seit for duration, vor for the past and in for the future.",
+   "example": "Ich lerne seit zwei Jahren Deutsch.",
+   "example_en": "I have been learning German for two years.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "seit/vor/in + Dativ + Zeitangabe",
+   "mistakes": [
+    {
+     "wrong": "Ich lerne seit zwei Jahre Deutsch.",
+     "right": "Ich lerne seit zwei Jahren Deutsch."
+    },
+    {
+     "wrong": "Wir fahren vor zwei Wochen in Urlaub.",
+     "right": "Wir fahren in zwei Wochen in Urlaub."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Vor drei Tagen habe ich ihn gesehen.",
+     "en": "I saw him three days ago."
+    },
+    {
+     "s": "In einer Stunde beginnt der Film.",
+     "en": "The film starts in one hour."
+    }
+   ]
+  },
+  {
+   "id": "time-prepositions-am-um-bis",
+   "level": "A2",
+   "area": "prep",
+   "name": "Time prepositions am, um, im, bis (am Montag um neun)",
+   "can_do_en": "Can give days, clock times, months and deadlines with am, um, im and bis.",
+   "example": "Der Kurs beginnt am Montag um neun Uhr.",
+   "example_en": "The course starts on Monday at nine o'clock.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "am + Tag; um + Uhrzeit; im + Monat/Jahreszeit; bis + Zeit",
+   "mistakes": [
+    {
+     "wrong": "Der Kurs beginnt im Montag um neun Uhr.",
+     "right": "Der Kurs beginnt am Montag um neun Uhr."
+    },
+    {
+     "wrong": "Ich arbeite von Montag bis am Freitag.",
+     "right": "Ich arbeite von Montag bis Freitag."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Im Winter ist es hier sehr kalt.",
+     "en": "It is very cold here in winter."
+    },
+    {
+     "s": "Bis zum Wochenende bin ich fertig.",
+     "en": "I will be finished by the weekend."
+    }
+   ]
+  },
+  {
+   "id": "ordinal-numbers-date",
+   "level": "A2",
+   "area": "number",
+   "name": "Ordinal numbers and dates (am fünften Mai)",
+   "can_do_en": "Can say dates using ordinal numbers with the correct endings.",
+   "example": "Ich habe am fünften Mai Geburtstag.",
+   "example_en": "My birthday is on the fifth of May.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "der + Zahl + te (bis 19) / ste (ab 20); am + Zahl + ten",
+   "mistakes": [
+    {
+     "wrong": "Ich habe am fünf Mai Geburtstag.",
+     "right": "Ich habe am fünften Mai Geburtstag."
+    },
+    {
+     "wrong": "Heute ist der drittes Mai.",
+     "right": "Heute ist der dritte Mai."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Heute ist der zwanzigste November.",
+     "en": "Today is the twentieth of November."
+    },
+    {
+     "s": "Der Kurs beginnt am ersten Oktober.",
+     "en": "The course begins on the first of October."
+    }
+   ]
+  },
+  {
+   "id": "relative-pronoun-intro",
+   "level": "A2",
+   "area": "clause",
+   "name": "Relative clauses with der, die, das (der Mann, der wohnt)",
+   "can_do_en": "Can add information about a noun with a relative clause that has the verb at the end.",
+   "example": "Das ist der Mann, der neben mir wohnt.",
+   "example_en": "That is the man who lives next to me.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Nomen, der/die/das + ... + Verb (end)",
+   "mistakes": [
+    {
+     "wrong": "Das ist der Mann, der wohnt neben mir.",
+     "right": "Das ist der Mann, der neben mir wohnt."
+    },
+    {
+     "wrong": "Das Buch, die ich lese, ist spannend.",
+     "right": "Das Buch, das ich lese, ist spannend."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Frau, die dort steht, ist meine Lehrerin.",
+     "en": "The woman who is standing there is my teacher."
+    },
+    {
+     "s": "Das Auto, das vor dem Haus steht, gehört mir.",
+     "en": "The car that stands in front of the house is mine."
+    }
+   ]
+  },
+  {
+   "id": "lassen-causative",
+   "level": "A2",
+   "area": "verb",
+   "name": "lassen with an infinitive (ich lasse reparieren)",
+   "can_do_en": "Can use lassen with an infinitive to say that someone else does something for you.",
+   "example": "Ich lasse mein Fahrrad reparieren.",
+   "example_en": "I am having my bike repaired.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "lassen + Objekt + Infinitiv (no zu)",
+   "mistakes": [
+    {
+     "wrong": "Ich lasse mein Fahrrad zu reparieren.",
+     "right": "Ich lasse mein Fahrrad reparieren."
+    },
+    {
+     "wrong": "Ich lasse reparieren mein Fahrrad.",
+     "right": "Ich lasse mein Fahrrad reparieren."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sie lässt sich die Haare schneiden.",
+     "en": "She is getting her hair cut."
+    },
+    {
+     "s": "Lass mich bitte in Ruhe!",
+     "en": "Please leave me alone!"
+    }
+   ]
+  },
+  {
+   "id": "adjectives-as-nouns",
+   "level": "A2",
+   "area": "noun",
+   "name": "Adjectives used as nouns (ein Deutscher, die Kranke)",
+   "can_do_en": "Can use common adjectives as capitalised nouns that keep adjective endings.",
+   "example": "Ich kenne einen Deutschen aus Hamburg.",
+   "example_en": "I know a German man from Hamburg.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "ein + Adjektiv-Nomen + -er/-e/-en; etwas Neues",
+   "mistakes": [
+    {
+     "wrong": "Ich habe einen Bekannte getroffen.",
+     "right": "Ich habe einen Bekannten getroffen."
+    },
+    {
+     "wrong": "Die Kranker liegt im Bett.",
+     "right": "Die Kranke liegt im Bett."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Gibt es etwas Neues?",
+     "en": "Is there anything new?"
+    },
+    {
+     "s": "Die Alten sitzen im Park.",
+     "en": "The old people are sitting in the park."
+    }
+   ]
+  },
+  {
+   "id": "imperativ-separable-verbs",
+   "level": "A2",
+   "area": "separable",
+   "name": "Imperative of separable verbs (Mach das Licht an!)",
+   "can_do_en": "Can give commands with separable verbs, putting the prefix at the end.",
+   "example": "Mach bitte das Licht an!",
+   "example_en": "Please turn on the light!",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Imperativ + ... + Präfix (end)",
+   "mistakes": [
+    {
+     "wrong": "Anmach bitte das Licht!",
+     "right": "Mach bitte das Licht an!"
+    },
+    {
+     "wrong": "Anrufen Sie mich bitte!",
+     "right": "Rufen Sie mich bitte an!"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Steh bitte früh auf!",
+     "en": "Please get up early!"
+    },
+    {
+     "s": "Kommt doch mit!",
+     "en": "Do come along!"
+    }
+   ]
+  },
+  {
+   "id": "wo-wohin-woher",
+   "level": "A2",
+   "area": "question",
+   "name": "Question words wo, wohin, woher",
+   "can_do_en": "Can ask about location, direction and origin with wo, wohin and woher.",
+   "example": "Wohin gehst du heute Abend?",
+   "example_en": "Where are you going this evening?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Wo? = Ort; Wohin? = Richtung; Woher? = Herkunft",
+   "mistakes": [
+    {
+     "wrong": "Wo gehst du heute Abend?",
+     "right": "Wohin gehst du heute Abend?"
+    },
+    {
+     "wrong": "Woher wohnst du?",
+     "right": "Wo wohnst du?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Woher kommt dein Freund?",
+     "en": "Where does your friend come from?"
+    },
+    {
+     "s": "Wo ist der Bahnhof?",
+     "en": "Where is the station?"
+    }
+   ]
+  },
+  {
+   "id": "wissen-vs-kennen",
+   "level": "A2",
+   "area": "verb",
+   "name": "wissen vs. kennen (Ich weiß, ich kenne)",
+   "can_do_en": "Can choose between wissen for facts and kennen for people and places.",
+   "example": "Ich kenne den Mann, aber ich weiß seinen Namen nicht.",
+   "example_en": "I know the man, but I do not know his name.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "kennen + Person/Ort; wissen + Fakt/Nebensatz",
+   "mistakes": [
+    {
+     "wrong": "Ich weiß den Mann nicht.",
+     "right": "Ich kenne den Mann nicht."
+    },
+    {
+     "wrong": "Ich kenne, wo er wohnt.",
+     "right": "Ich weiß, wo er wohnt."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kennst du diese Stadt?",
+     "en": "Do you know this city?"
+    },
+    {
+     "s": "Weißt du, wann der Zug fährt?",
+     "en": "Do you know when the train leaves?"
+    }
+   ]
+  },
+  {
+   "id": "brauchen-nicht-zu",
+   "level": "A2",
+   "area": "modal",
+   "name": "brauchen ... nicht zu + Infinitiv (Du brauchst nicht zu kommen)",
+   "can_do_en": "Can say that something is not necessary with brauchen nicht zu and an infinitive.",
+   "example": "Du brauchst heute nicht zu kommen.",
+   "example_en": "You do not need to come today.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "brauchen + nicht/kein + ... + zu + Infinitiv",
+   "mistakes": [
+    {
+     "wrong": "Du brauchst heute nicht kommen.",
+     "right": "Du brauchst heute nicht zu kommen."
+    },
+    {
+     "wrong": "Sie braucht nicht zu aufstehen.",
+     "right": "Sie braucht nicht aufzustehen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ihr braucht keine Angst zu haben.",
+     "en": "You do not need to be afraid."
+    },
+    {
+     "s": "Wir brauchen heute nicht zu arbeiten.",
+     "en": "We do not have to work today."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-praeteritum-regular-narration",
+   "level": "B1",
+   "area": "tense",
+   "name": "Präteritum of regular verbs (er lachte, sie machte)",
+   "can_do_en": "Can use the Präteritum of regular verbs to narrate past events in a written story.",
+   "example": "Gestern machte sie ihre Hausaufgaben und lernte danach lange.",
+   "example_en": "Yesterday she did her homework and then studied for a long time.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Stamm + -te/-test/-te/-ten/-tet/-ten",
+   "mistakes": [
+    {
+     "wrong": "Er arbeitetete gestern bis spät abends.",
+     "right": "Er arbeitete gestern bis spät abends."
+    },
+    {
+     "wrong": "Wir wartetten lange auf den Bus.",
+     "right": "Wir warteten lange auf den Bus."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Wir wohnten damals in einer kleinen Stadt.",
+     "en": "We lived in a small town back then."
+    },
+    {
+     "s": "Der Lehrer erklärte die Regel noch einmal.",
+     "en": "The teacher explained the rule once more."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-praeteritum-strong-verbs",
+   "level": "B1",
+   "area": "tense",
+   "name": "Präteritum of strong verbs (er ging, sie kam)",
+   "can_do_en": "Can use the Präteritum forms of common strong and irregular verbs when telling a story.",
+   "example": "Wir gingen nach dem Essen noch lange spazieren.",
+   "example_en": "After the meal we went for a long walk.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Stammvokal ändert sich (gehen – ging, kommen – kam)",
+   "mistakes": [
+    {
+     "wrong": "Er gehte gestern früh nach Hause.",
+     "right": "Er ging gestern früh nach Hause."
+    },
+    {
+     "wrong": "Sie kommte erst spät zur Party.",
+     "right": "Sie kam erst spät zur Party."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Der Zug fuhr pünktlich um acht Uhr ab.",
+     "en": "The train left punctually at eight o'clock."
+    },
+    {
+     "s": "Ich las das Buch in einer Woche.",
+     "en": "I read the book in one week."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-praeteritum-sein-haben-modals",
+   "level": "B1",
+   "area": "tense",
+   "name": "Präteritum of sein, haben and modal verbs (war, hatte, konnte)",
+   "can_do_en": "Can use war, hatte and the Präteritum of modal verbs instead of the Perfekt when talking about the past.",
+   "example": "Als Kind wollte ich unbedingt Tierärztin werden.",
+   "example_en": "As a child I absolutely wanted to become a vet.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "war / hatte / konnte / musste / wollte + Satzteil",
+   "mistakes": [
+    {
+     "wrong": "Gestern ich war zu Hause.",
+     "right": "Gestern war ich zu Hause."
+    },
+    {
+     "wrong": "Als Kind ich konnte schon schwimmen.",
+     "right": "Als Kind konnte ich schon schwimmen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Im Urlaub hatten wir jeden Tag schönes Wetter.",
+     "en": "On holiday we had nice weather every day."
+    },
+    {
+     "s": "Ich musste gestern lange auf den Bus warten.",
+     "en": "Yesterday I had to wait a long time for the bus."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-plusquamperfekt",
+   "level": "B1",
+   "area": "tense",
+   "name": "Plusquamperfekt (hatte gemacht, war gegangen)",
+   "can_do_en": "Can use the Plusquamperfekt to say that one past event happened before another.",
+   "example": "Nachdem wir gegessen hatten, gingen wir spazieren.",
+   "example_en": "After we had eaten, we went for a walk.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "hatte/war + Partizip II",
+   "mistakes": [
+    {
+     "wrong": "Wir hatten schon nach Hause gegangen, als es regnete.",
+     "right": "Wir waren schon nach Hause gegangen, als es regnete."
+    },
+    {
+     "wrong": "Sie hatte lange in Köln gewohnt, bevor sie war umgezogen.",
+     "right": "Sie hatte lange in Köln gewohnt, bevor sie umgezogen war."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Als ich ankam, war der Zug schon abgefahren.",
+     "en": "When I arrived, the train had already left."
+    },
+    {
+     "s": "Er hatte den Schlüssel zu Hause vergessen.",
+     "en": "He had forgotten the key at home."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-relative-clauses-nominative",
+   "level": "B1",
+   "area": "clause",
+   "name": "Relative clauses, nominative (der Mann, der ...)",
+   "can_do_en": "Can use relative clauses with a nominative relative pronoun to add information about a person or thing.",
+   "example": "Der Mann, der neben mir wohnt, ist Arzt.",
+   "example_en": "The man who lives next to me is a doctor.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Nomen, der/die/das + ... Verb am Ende",
+   "mistakes": [
+    {
+     "wrong": "Die Frau, der dort steht, ist meine Lehrerin.",
+     "right": "Die Frau, die dort steht, ist meine Lehrerin."
+    },
+    {
+     "wrong": "Das Kind, der weint, ist hungrig.",
+     "right": "Das Kind, das weint, ist hungrig."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Das ist das Café, das gestern eröffnet hat.",
+     "en": "That is the café that opened yesterday."
+    },
+    {
+     "s": "Die Kollegen, die im Büro arbeiten, sind nett.",
+     "en": "The colleagues who work in the office are nice."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-relative-clauses-accusative",
+   "level": "B1",
+   "area": "clause",
+   "name": "Relative clauses, accusative (der Film, den wir ...)",
+   "can_do_en": "Can use relative clauses with an accusative relative pronoun that matches gender and number.",
+   "example": "Der Film, den wir gesehen haben, war sehr spannend.",
+   "example_en": "The film that we watched was very exciting.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Nomen, den/die/das/die + Subjekt ... Verb",
+   "mistakes": [
+    {
+     "wrong": "Der Pullover, der ich gekauft habe, ist zu klein.",
+     "right": "Der Pullover, den ich gekauft habe, ist zu klein."
+    },
+    {
+     "wrong": "Die Frau, den ich gestern getroffen habe, heißt Anna.",
+     "right": "Die Frau, die ich gestern getroffen habe, heißt Anna."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Das Buch, das du mir geliehen hast, gefällt mir.",
+     "en": "I like the book that you lent me."
+    },
+    {
+     "s": "Die Schuhe, die ich suche, gibt es nicht mehr.",
+     "en": "The shoes I am looking for are no longer available."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-relative-clauses-dative",
+   "level": "B1",
+   "area": "clause",
+   "name": "Relative clauses, dative (der Freund, dem ich ...)",
+   "can_do_en": "Can use relative clauses with a dative relative pronoun after verbs that take the dative.",
+   "example": "Der Nachbar, dem ich geholfen habe, hat mir Kuchen gebracht.",
+   "example_en": "The neighbour whom I helped brought me cake.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Nomen, dem/der/dem/denen + ... Verb",
+   "mistakes": [
+    {
+     "wrong": "Die Frau, die ich das Buch gegeben habe, ist weg.",
+     "right": "Die Frau, der ich das Buch gegeben habe, ist weg."
+    },
+    {
+     "wrong": "Das Kind, das ich geholfen habe, lächelt.",
+     "right": "Das Kind, dem ich geholfen habe, lächelt."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Kollegin, der du geschrieben hast, antwortet nicht.",
+     "en": "The colleague you wrote to is not replying."
+    },
+    {
+     "s": "Das ist der Freund, dem ich mein Auto geliehen habe.",
+     "en": "That is the friend to whom I lent my car."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-relative-clauses-genitive",
+   "level": "B1",
+   "area": "clause",
+   "name": "Relative clauses, genitive (dessen, deren)",
+   "can_do_en": "Can use dessen and deren to express possession inside a relative clause.",
+   "example": "Das ist die Frau, deren Auto gestohlen wurde.",
+   "example_en": "That is the woman whose car was stolen.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Nomen, dessen/deren + Nomen ... Verb",
+   "mistakes": [
+    {
+     "wrong": "Der Junge, der Vater Arzt ist, wohnt hier.",
+     "right": "Der Junge, dessen Vater Arzt ist, wohnt hier."
+    },
+    {
+     "wrong": "Die Frau, dessen Kinder hier spielen, ist nett.",
+     "right": "Die Frau, deren Kinder hier spielen, ist nett."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Der Autor, dessen Bücher ich liebe, kommt nach Berlin.",
+     "en": "The author whose books I love is coming to Berlin."
+    },
+    {
+     "s": "Das Kind, dessen Fahrrad kaputt ist, weint.",
+     "en": "The child whose bicycle is broken is crying."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-relative-clauses-with-prepositions",
+   "level": "B1",
+   "area": "clause",
+   "name": "Relative clauses with prepositions (das Haus, in dem ...)",
+   "can_do_en": "Can build relative clauses in which a preposition comes before the relative pronoun.",
+   "example": "Das ist das Haus, in dem ich aufgewachsen bin.",
+   "example_en": "That is the house in which I grew up.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Nomen, Präposition + Relativpronomen im richtigen Kasus",
+   "mistakes": [
+    {
+     "wrong": "Das ist die Stadt, in die ich wohne.",
+     "right": "Das ist die Stadt, in der ich wohne."
+    },
+    {
+     "wrong": "Der Freund, mit den ich reise, heißt Tom.",
+     "right": "Der Freund, mit dem ich reise, heißt Tom."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Kollegin, mit der ich arbeite, kommt aus Polen.",
+     "en": "The colleague with whom I work comes from Poland."
+    },
+    {
+     "s": "Das Thema, über das wir sprachen, war interessant.",
+     "en": "The topic we talked about was interesting."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-passive-present",
+   "level": "B1",
+   "area": "passive",
+   "name": "Passiv Präsens (wird gebaut)",
+   "can_do_en": "Can use the present passive to describe processes when the doer is unimportant.",
+   "example": "In dieser Bäckerei wird jeden Morgen frisches Brot gebacken.",
+   "example_en": "In this bakery fresh bread is baked every morning.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "werden (Präsens) + Partizip II (+ von + Dativ)",
+   "mistakes": [
+    {
+     "wrong": "Das Fenster wird geöffnet von dem Hausmeister.",
+     "right": "Das Fenster wird vom Hausmeister geöffnet."
+    },
+    {
+     "wrong": "Hier werden Deutsch gesprochen.",
+     "right": "Hier wird Deutsch gesprochen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Zimmer werden jeden Tag gereinigt.",
+     "en": "The rooms are cleaned every day."
+    },
+    {
+     "s": "Der Brief wird morgen von der Post geliefert.",
+     "en": "The letter will be delivered by the post office tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-passive-praeteritum",
+   "level": "B1",
+   "area": "passive",
+   "name": "Passiv Präteritum (wurde gebaut)",
+   "can_do_en": "Can use the Präteritum passive to report past events and history.",
+   "example": "Das Rathaus wurde vor hundert Jahren gebaut.",
+   "example_en": "The town hall was built a hundred years ago.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "wurde/wurden + Partizip II",
+   "mistakes": [
+    {
+     "wrong": "Die Brücke war im Jahr 1990 gebaut.",
+     "right": "Die Brücke wurde im Jahr 1990 gebaut."
+    },
+    {
+     "wrong": "Der Dieb worden von der Polizei festgenommen.",
+     "right": "Der Dieb wurde von der Polizei festgenommen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Gäste wurden herzlich begrüßt.",
+     "en": "The guests were warmly welcomed."
+    },
+    {
+     "s": "Im Jahr 1989 wurde die Grenze geöffnet.",
+     "en": "In 1989 the border was opened."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-passive-perfect",
+   "level": "B1",
+   "area": "passive",
+   "name": "Passiv Perfekt (ist gebaut worden)",
+   "can_do_en": "Can form the Perfekt passive with Partizip II plus worden.",
+   "example": "Das Paket ist heute Morgen geliefert worden.",
+   "example_en": "The parcel was delivered this morning.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "sein + Partizip II + worden",
+   "mistakes": [
+    {
+     "wrong": "Das Paket ist geliefert geworden.",
+     "right": "Das Paket ist geliefert worden."
+    },
+    {
+     "wrong": "Die Rechnung hat bezahlt worden.",
+     "right": "Die Rechnung ist bezahlt worden."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Tür ist gestern repariert worden.",
+     "en": "The door was repaired yesterday."
+    },
+    {
+     "s": "Wir sind zur Party eingeladen worden.",
+     "en": "We have been invited to the party."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-passive-with-modal-verbs",
+   "level": "B1",
+   "area": "passive",
+   "name": "Passiv with modal verbs (muss gemacht werden)",
+   "can_do_en": "Can combine a modal verb with the passive infinitive to talk about rules and necessities.",
+   "example": "Die Hausaufgaben müssen bis Freitag abgegeben werden.",
+   "example_en": "The homework has to be handed in by Friday.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Modalverb + Partizip II + werden",
+   "mistakes": [
+    {
+     "wrong": "Das Formular muss ausgefüllt wird.",
+     "right": "Das Formular muss ausgefüllt werden."
+    },
+    {
+     "wrong": "Der Raum darf nicht benutzt.",
+     "right": "Der Raum darf nicht benutzt werden."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Rechnung kann online bezahlt werden.",
+     "en": "The bill can be paid online."
+    },
+    {
+     "s": "Alle Fenster sollten abends geschlossen werden.",
+     "en": "All windows should be closed in the evening."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-vorgangspassiv-vs-zustandspassiv",
+   "level": "B1",
+   "area": "passive",
+   "name": "Vorgangspassiv vs. Zustandspassiv (ist geschlossen)",
+   "can_do_en": "Can tell apart a process (wird geöffnet) from a resulting state (ist geöffnet).",
+   "example": "Das Geschäft ist am Sonntag geschlossen.",
+   "example_en": "The shop is closed on Sunday.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "sein + Partizip II (Zustand) / werden + Partizip II (Vorgang)",
+   "mistakes": [
+    {
+     "wrong": "Der Laden war gestern geschlossen werden.",
+     "right": "Der Laden war gestern geschlossen."
+    },
+    {
+     "wrong": "Die Wohnung ist schon verkauft werden.",
+     "right": "Die Wohnung ist schon verkauft."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Tür wird gerade vom Hausmeister geöffnet.",
+     "en": "The door is just being opened by the caretaker."
+    },
+    {
+     "s": "Leider sind alle Plätze schon besetzt.",
+     "en": "Unfortunately all seats are already taken."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-konjunktiv2-unreal-conditions",
+   "level": "B1",
+   "area": "conditional",
+   "name": "Konjunktiv II unreal conditions (wenn ich ... hätte, würde ich ...)",
+   "can_do_en": "Can express unreal or unlikely present conditions with wenn plus hätte, wäre or würde.",
+   "example": "Wenn ich mehr Zeit hätte, würde ich öfter reisen.",
+   "example_en": "If I had more time, I would travel more often.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Wenn + Konjunktiv II, würde + Infinitiv",
+   "mistakes": [
+    {
+     "wrong": "Wenn ich reich wäre, ich würde ein Haus kaufen.",
+     "right": "Wenn ich reich wäre, würde ich ein Haus kaufen."
+    },
+    {
+     "wrong": "Wenn er mehr Zeit hatte, würde er mitkommen.",
+     "right": "Wenn er mehr Zeit hätte, würde er mitkommen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ich würde gern ein Auto kaufen, wenn ich genug Geld hätte.",
+     "en": "I would gladly buy a car if I had enough money."
+    },
+    {
+     "s": "Wenn das Wetter besser wäre, würden wir grillen.",
+     "en": "If the weather were better, we would barbecue."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-konjunktiv2-wishes",
+   "level": "B1",
+   "area": "conditional",
+   "name": "Konjunktiv II wishes (ich wünschte, ich hätte ...)",
+   "can_do_en": "Can express wishes that are not reality using Konjunktiv II.",
+   "example": "Ich wünschte, ich könnte besser Gitarre spielen.",
+   "example_en": "I wish I could play the guitar better.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Ich wünschte, + Konjunktiv II / Wenn ... doch nur + Konjunktiv II",
+   "mistakes": [
+    {
+     "wrong": "Wenn ich nur mehr Zeit hatte!",
+     "right": "Wenn ich nur mehr Zeit hätte!"
+    },
+    {
+     "wrong": "Ich wünschte, er kommt heute.",
+     "right": "Ich wünschte, er würde heute kommen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Wenn es doch nur nicht so heiß wäre!",
+     "en": "If only it were not so hot!"
+    },
+    {
+     "s": "Ich wünschte, ich hätte mehr Urlaub.",
+     "en": "I wish I had more holiday."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-konjunktiv2-advice-polite",
+   "level": "B1",
+   "area": "conditional",
+   "name": "Konjunktiv II for advice and polite requests (du solltest, könntest du)",
+   "can_do_en": "Can give advice and make polite requests with sollte, könnte and würde.",
+   "example": "An deiner Stelle würde ich einen Arzt anrufen.",
+   "example_en": "In your place I would call a doctor.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "An deiner Stelle würde ich ... / Du solltest ... / Könntest du ...?",
+   "mistakes": [
+    {
+     "wrong": "An deiner Stelle ich würde zum Arzt gehen.",
+     "right": "An deiner Stelle würde ich zum Arzt gehen."
+    },
+    {
+     "wrong": "Du solltest mehr Wasser trinkst.",
+     "right": "Du solltest mehr Wasser trinken."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Du solltest heute früher ins Bett gehen.",
+     "en": "You should go to bed earlier today."
+    },
+    {
+     "s": "Könntest du mir bitte kurz helfen?",
+     "en": "Could you please help me for a moment?"
+    }
+   ]
+  },
+  {
+   "id": "de-b1-konjunktiv2-past",
+   "level": "B1",
+   "area": "conditional",
+   "name": "Konjunktiv II past (hätte gemacht, wäre gegangen)",
+   "can_do_en": "Can talk about unreal past situations with hätte or wäre plus Partizip II.",
+   "example": "Wenn ich früher aufgestanden wäre, hätte ich den Zug erreicht.",
+   "example_en": "If I had got up earlier, I would have caught the train.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Wenn + hätte/wäre + Partizip II, hätte/wäre + Partizip II",
+   "mistakes": [
+    {
+     "wrong": "Wenn wir früher gefahren hätten, wären wir pünktlich gewesen.",
+     "right": "Wenn wir früher gefahren wären, wären wir pünktlich gewesen."
+    },
+    {
+     "wrong": "Wenn ich mehr gelernt wäre, hätte ich bestanden.",
+     "right": "Wenn ich mehr gelernt hätte, hätte ich bestanden."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ich hätte dir gern geholfen, aber ich hatte keine Zeit.",
+     "en": "I would have gladly helped you, but I had no time."
+    },
+    {
+     "s": "Ohne deine Hilfe hätte ich es nicht geschafft.",
+     "en": "Without your help I would not have managed it."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-wenn-falls-conditions",
+   "level": "B1",
+   "area": "clause",
+   "name": "Real conditions with wenn and falls",
+   "can_do_en": "Can express real conditions with wenn and falls and place the verb at the end.",
+   "example": "Falls es morgen regnet, bleiben wir zu Hause.",
+   "example_en": "If it rains tomorrow, we will stay at home.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "wenn/falls + Nebensatz (Verb am Ende), Hauptsatz mit Verb zuerst",
+   "mistakes": [
+    {
+     "wrong": "Wenn es regnet morgen, bleiben wir zu Hause.",
+     "right": "Wenn es morgen regnet, bleiben wir zu Hause."
+    },
+    {
+     "wrong": "Falls du Hunger hast, ich koche etwas.",
+     "right": "Falls du Hunger hast, koche ich etwas."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ruf mich an, falls du Hilfe brauchst.",
+     "en": "Call me in case you need help."
+    },
+    {
+     "s": "Wenn ich Zeit habe, lese ich abends viel.",
+     "en": "When I have time, I read a lot in the evening."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-als-vs-wenn",
+   "level": "B1",
+   "area": "clause",
+   "name": "als vs. wenn (als ich klein war / wenn ich müde bin)",
+   "can_do_en": "Can choose between als for single past events and wenn for repeated or present and future events.",
+   "example": "Als ich klein war, wohnten wir auf dem Land.",
+   "example_en": "When I was small, we lived in the countryside.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "als + einmalig in der Vergangenheit / wenn + wiederholt, Gegenwart, Zukunft",
+   "mistakes": [
+    {
+     "wrong": "Wenn ich gestern nach Hause kam, schlief er schon.",
+     "right": "Als ich gestern nach Hause kam, schlief er schon."
+    },
+    {
+     "wrong": "Als ich müde bin, trinke ich Kaffee.",
+     "right": "Wenn ich müde bin, trinke ich Kaffee."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Immer wenn es schneit, fahren wir Ski.",
+     "en": "Whenever it snows, we go skiing."
+    },
+    {
+     "s": "Als wir ankamen, war das Konzert schon vorbei.",
+     "en": "When we arrived, the concert was already over."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-waehrend-bevor-nachdem",
+   "level": "B1",
+   "area": "clause",
+   "name": "Temporal clauses with während, bevor, nachdem",
+   "can_do_en": "Can order events in time with während, bevor and nachdem.",
+   "example": "Bevor ich schlafen gehe, lese ich noch ein Kapitel.",
+   "example_en": "Before I go to sleep, I read one more chapter.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "während/bevor/nachdem + Nebensatz (Verb am Ende)",
+   "mistakes": [
+    {
+     "wrong": "Bevor ich gehe nach Hause, rufe ich dich an.",
+     "right": "Bevor ich nach Hause gehe, rufe ich dich an."
+    },
+    {
+     "wrong": "Während ich koche, ich höre Musik.",
+     "right": "Während ich koche, höre ich Musik."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Nachdem wir gegessen hatten, spülten wir das Geschirr.",
+     "en": "After we had eaten, we washed the dishes."
+    },
+    {
+     "s": "Während sie arbeitet, spielen die Kinder im Garten.",
+     "en": "While she works, the children play in the garden."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-obwohl-concessive",
+   "level": "B1",
+   "area": "clause",
+   "name": "Concessive clauses with obwohl",
+   "can_do_en": "Can express a contrast with obwohl and keep the verb at the end of the clause.",
+   "example": "Obwohl es stark regnete, gingen wir spazieren.",
+   "example_en": "Although it was raining heavily, we went for a walk.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "obwohl + Nebensatz (Verb am Ende), Hauptsatz",
+   "mistakes": [
+    {
+     "wrong": "Obwohl es regnet, aber wir gehen spazieren.",
+     "right": "Obwohl es regnet, gehen wir spazieren."
+    },
+    {
+     "wrong": "Er ist müde, obwohl hat er viel geschlafen.",
+     "right": "Er ist müde, obwohl er viel geschlafen hat."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sie kam zur Arbeit, obwohl sie Fieber hatte.",
+     "en": "She came to work although she had a fever."
+    },
+    {
+     "s": "Obwohl das Essen teuer war, schmeckte es nicht gut.",
+     "en": "Although the food was expensive, it did not taste good."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-damit-sodass",
+   "level": "B1",
+   "area": "clause",
+   "name": "Purpose and result clauses (damit, sodass)",
+   "can_do_en": "Can state a purpose with damit and a result with sodass.",
+   "example": "Ich spreche langsam, damit du mich gut verstehst.",
+   "example_en": "I speak slowly so that you understand me well.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "damit / sodass + Nebensatz (Verb am Ende)",
+   "mistakes": [
+    {
+     "wrong": "Wir fahren früh los, damit wir kommen pünktlich an.",
+     "right": "Wir fahren früh los, damit wir pünktlich ankommen."
+    },
+    {
+     "wrong": "Ich erkläre es noch einmal, damit du es verstehen.",
+     "right": "Ich erkläre es noch einmal, damit du es verstehst."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Es regnete stark, sodass wir zu Hause blieben.",
+     "en": "It rained heavily, so we stayed at home."
+    },
+    {
+     "s": "Ich schreibe alles auf, damit ich nichts vergesse.",
+     "en": "I write everything down so that I forget nothing."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-indirect-questions",
+   "level": "B1",
+   "area": "question",
+   "name": "Indirect questions (Ich weiß nicht, wo ...)",
+   "can_do_en": "Can turn direct questions into indirect questions with ob or a question word.",
+   "example": "Weißt du, wann der Zug nach Hamburg abfährt?",
+   "example_en": "Do you know when the train to Hamburg leaves?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "..., ob/Fragewort + Subjekt ... Verb am Ende",
+   "mistakes": [
+    {
+     "wrong": "Ich weiß nicht, wo ist der Bahnhof.",
+     "right": "Ich weiß nicht, wo der Bahnhof ist."
+    },
+    {
+     "wrong": "Sie fragt, ob kommst du mit.",
+     "right": "Sie fragt, ob du mitkommst."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kannst du mir sagen, wie spät es ist?",
+     "en": "Can you tell me what time it is?"
+    },
+    {
+     "s": "Er möchte wissen, ob wir morgen Zeit haben.",
+     "en": "He wants to know whether we have time tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-infinitive-um-ohne-statt-zu",
+   "level": "B1",
+   "area": "clause",
+   "name": "Infinitive clauses (um ... zu, ohne ... zu, (an)statt ... zu)",
+   "can_do_en": "Can use um...zu, ohne...zu and (an)statt...zu to express purpose, lack and alternatives.",
+   "example": "Ich gehe zum Markt, um frisches Obst zu kaufen.",
+   "example_en": "I am going to the market to buy fresh fruit.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "um/ohne/(an)statt + ... + zu + Infinitiv",
+   "mistakes": [
+    {
+     "wrong": "Er fährt in die Stadt, um zu einkaufen.",
+     "right": "Er fährt in die Stadt, um einzukaufen."
+    },
+    {
+     "wrong": "Sie ging weg, ohne ein Wort sagen.",
+     "right": "Sie ging weg, ohne ein Wort zu sagen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Statt zu lernen, sah er den ganzen Abend fern.",
+     "en": "Instead of studying, he watched television all evening."
+    },
+    {
+     "s": "Er verließ das Haus, ohne die Tür zu schließen.",
+     "en": "He left the house without closing the door."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-adjective-endings-after-definite-article",
+   "level": "B1",
+   "area": "adj",
+   "name": "Adjective endings after der/die/das",
+   "can_do_en": "Can choose the correct adjective ending after a definite article in all cases.",
+   "example": "Der alte Mann gibt dem kleinen Hund einen Knochen.",
+   "example_en": "The old man gives the small dog a bone.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "der/die/das + Adjektiv-e oder -en",
+   "mistakes": [
+    {
+     "wrong": "Ich mag den neue Lehrer.",
+     "right": "Ich mag den neuen Lehrer."
+    },
+    {
+     "wrong": "Die schöne Blumen stehen auf dem Tisch.",
+     "right": "Die schönen Blumen stehen auf dem Tisch."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Das neue Handy meiner Schwester ist sehr schnell.",
+     "en": "My sister's new phone is very fast."
+    },
+    {
+     "s": "Wir besuchen die berühmte Kirche in der Altstadt.",
+     "en": "We are visiting the famous church in the old town."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-adjective-endings-after-indefinite-article",
+   "level": "B1",
+   "area": "adj",
+   "name": "Adjective endings after ein/kein/mein",
+   "can_do_en": "Can use the mixed adjective declension after ein, kein and possessive words.",
+   "example": "Er hat einen kleinen Garten hinter dem Haus.",
+   "example_en": "He has a small garden behind the house.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "ein + Adjektiv-er/-es/-e/-en",
+   "mistakes": [
+    {
+     "wrong": "Sie hat ein neue Auto gekauft.",
+     "right": "Sie hat ein neues Auto gekauft."
+    },
+    {
+     "wrong": "Das ist ein interessante Buch.",
+     "right": "Das ist ein interessantes Buch."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Meine alte Tante wohnt in einem kleinen Dorf.",
+     "en": "My old aunt lives in a small village."
+    },
+    {
+     "s": "Sie trägt eine rote Jacke und einen blauen Schal.",
+     "en": "She is wearing a red jacket and a blue scarf."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-adjective-endings-without-article",
+   "level": "B1",
+   "area": "adj",
+   "name": "Adjective endings without article (frischer Kaffee)",
+   "can_do_en": "Can decline adjectives that stand alone before a noun without an article.",
+   "example": "Ich trinke gern heißen Tee mit frischer Milch.",
+   "example_en": "I like drinking hot tea with fresh milk.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Adjektiv trägt die Endung des Artikels (-er/-e/-es/-em/-en)",
+   "mistakes": [
+    {
+     "wrong": "Wir essen gern frisch Brot.",
+     "right": "Wir essen gern frisches Brot."
+    },
+    {
+     "wrong": "Sie trinkt jeden Tag kalt Wasser.",
+     "right": "Sie trinkt jeden Tag kaltes Wasser."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Bei schlechtem Wetter bleiben wir lieber zu Hause.",
+     "en": "In bad weather we prefer to stay at home."
+    },
+    {
+     "s": "Sie kocht mit frischen Kräutern und gutem Öl.",
+     "en": "She cooks with fresh herbs and good oil."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-genitive-case-nouns",
+   "level": "B1",
+   "area": "case",
+   "name": "Genitive case (das Auto meines Vaters)",
+   "can_do_en": "Can use the genitive to show possession and belonging with nouns.",
+   "example": "Das Auto meines Vaters steht vor dem Haus.",
+   "example_en": "My father's car is parked in front of the house.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Nomen + des (m/n) -s / der (f/pl) + Nomen",
+   "mistakes": [
+    {
+     "wrong": "Das Buch meine Lehrerin liegt hier.",
+     "right": "Das Buch meiner Lehrerin liegt hier."
+    },
+    {
+     "wrong": "Die Farbe des Auto ist rot.",
+     "right": "Die Farbe des Autos ist rot."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Der Anfang des Films war sehr spannend.",
+     "en": "The beginning of the film was very exciting."
+    },
+    {
+     "s": "Die Tasche der Frau liegt auf dem Stuhl.",
+     "en": "The woman's bag is lying on the chair."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-genitive-prepositions",
+   "level": "B1",
+   "area": "prep",
+   "name": "Genitive prepositions (wegen, trotz, während)",
+   "can_do_en": "Can use wegen, trotz and während with the genitive to give reasons and contrasts.",
+   "example": "Wegen des Regens bleiben wir heute zu Hause.",
+   "example_en": "Because of the rain we are staying at home today.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "wegen/trotz/während + Genitiv",
+   "mistakes": [
+    {
+     "wrong": "Wegen dem Regen bleiben wir heute zu Hause.",
+     "right": "Wegen des Regens bleiben wir heute zu Hause."
+    },
+    {
+     "wrong": "Während den Ferien arbeitet er in einem Café.",
+     "right": "Während der Ferien arbeitet er in einem Café."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Trotz des Verkehrs kam sie pünktlich an.",
+     "en": "Despite the traffic she arrived on time."
+    },
+    {
+     "s": "Während des Unterrichts darf man nicht telefonieren.",
+     "en": "During the lesson one must not make phone calls."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-verbs-with-fixed-prepositions",
+   "level": "B1",
+   "area": "verb",
+   "name": "Verbs with prepositions (warten auf, sich freuen über/auf, denken an)",
+   "can_do_en": "Can use common verbs with their fixed prepositions and the correct case.",
+   "example": "Ich warte seit zehn Minuten auf den Bus.",
+   "example_en": "I have been waiting for the bus for ten minutes.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb + feste Präposition + Akkusativ/Dativ",
+   "mistakes": [
+    {
+     "wrong": "Ich freue mich für das Wochenende.",
+     "right": "Ich freue mich auf das Wochenende."
+    },
+    {
+     "wrong": "Ich interessiere mich an Musik.",
+     "right": "Ich interessiere mich für Musik."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sie freut sich über das Geschenk.",
+     "en": "She is pleased about the present."
+    },
+    {
+     "s": "Er denkt oft an seine Familie.",
+     "en": "He often thinks of his family."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-pronominal-adverbs",
+   "level": "B1",
+   "area": "pronoun",
+   "name": "Pronominal adverbs (darauf, worüber)",
+   "can_do_en": "Can use da- and wo- compounds to refer to things and to ask about them.",
+   "example": "Ich freue mich darauf, dass wir bald Urlaub haben.",
+   "example_en": "I am looking forward to us having a holiday soon.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "da(r) + Präposition / wo(r) + Präposition",
+   "mistakes": [
+    {
+     "wrong": "Ich warte auf es seit Stunden.",
+     "right": "Ich warte schon seit Stunden darauf."
+    },
+    {
+     "wrong": "Über was sprecht ihr gerade?",
+     "right": "Worüber sprecht ihr gerade?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Worüber habt ihr gestern so lange gesprochen?",
+     "en": "What did you talk about for so long yesterday?"
+    },
+    {
+     "s": "Er interessiert sich dafür, wie Computer funktionieren.",
+     "en": "He is interested in how computers work."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-noun-verb-combinations",
+   "level": "B1",
+   "area": "verb",
+   "name": "Nomen-Verb-Verbindungen (eine Entscheidung treffen)",
+   "can_do_en": "Can use common noun-verb combinations such as eine Entscheidung treffen.",
+   "example": "Ich muss noch eine Entscheidung treffen.",
+   "example_en": "I still have to make a decision.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Nomen + festes Verb (Entscheidung treffen, Rat geben)",
+   "mistakes": [
+    {
+     "wrong": "Wir machen morgen eine Entscheidung.",
+     "right": "Wir treffen morgen eine Entscheidung."
+    },
+    {
+     "wrong": "Er nimmt jetzt eine Pause.",
+     "right": "Er macht jetzt eine Pause."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sie hat mir einen guten Rat gegeben.",
+     "en": "She gave me good advice."
+    },
+    {
+     "s": "Wir sollten Rücksicht auf die Nachbarn nehmen.",
+     "en": "We should show consideration for the neighbours."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-reflexive-verbs-dative",
+   "level": "B1",
+   "area": "reflexive",
+   "name": "Reflexive pronouns in the dative (ich putze mir die Zähne)",
+   "can_do_en": "Can use a dative reflexive pronoun when a direct object is also present.",
+   "example": "Ich putze mir jeden Abend die Zähne.",
+   "example_en": "I brush my teeth every evening.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "mir/dir/sich + Akkusativobjekt",
+   "mistakes": [
+    {
+     "wrong": "Ich wasche mich die Hände.",
+     "right": "Ich wasche mir die Hände."
+    },
+    {
+     "wrong": "Ich kaufe mich ein neues Fahrrad.",
+     "right": "Ich kaufe mir ein neues Fahrrad."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sie hat sich den Fuß verletzt.",
+     "en": "She hurt her foot."
+    },
+    {
+     "s": "Ich merke mir die Wörter mit Bildern besser.",
+     "en": "I remember the words better with pictures."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-lassen-uses",
+   "level": "B1",
+   "area": "verb",
+   "name": "lassen (sich die Haare schneiden lassen)",
+   "can_do_en": "Can use lassen to say that someone has something done or lets something happen.",
+   "example": "Ich lasse mir morgen die Haare schneiden.",
+   "example_en": "I am having my hair cut tomorrow.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "lassen + (sich) + Objekt + Infinitiv",
+   "mistakes": [
+    {
+     "wrong": "Ich lasse mein Auto repariere.",
+     "right": "Ich lasse mein Auto reparieren."
+    },
+    {
+     "wrong": "Lass uns gehen jetzt.",
+     "right": "Lass uns jetzt gehen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Lass uns heute Abend ins Kino gehen.",
+     "en": "Let us go to the cinema this evening."
+    },
+    {
+     "s": "Er hat sein Fahrrad reparieren lassen.",
+     "en": "He had his bicycle repaired."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-werden-future-assumption",
+   "level": "B1",
+   "area": "tense",
+   "name": "werden for future and assumptions (er wird wohl ...)",
+   "can_do_en": "Can use werden plus infinitive for future plans and for guesses with wohl.",
+   "example": "Sie wird nächstes Jahr in Wien studieren.",
+   "example_en": "She will study in Vienna next year.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "werden + Infinitiv am Ende (+ wohl/sicher)",
+   "mistakes": [
+    {
+     "wrong": "Ich werde morgen gehe zum Arzt.",
+     "right": "Ich werde morgen zum Arzt gehen."
+    },
+    {
+     "wrong": "Es wird wohl heute regnet.",
+     "right": "Es wird heute wohl regnen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Er wird wohl noch im Büro sein.",
+     "en": "He is probably still at the office."
+    },
+    {
+     "s": "Nächste Woche werden wir umziehen.",
+     "en": "Next week we will move house."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-word-order-tekamolo",
+   "level": "B1",
+   "area": "wordorder",
+   "name": "Word order of adverbials (TeKaMoLo)",
+   "can_do_en": "Can order time, reason, manner and place in a sentence using the TeKaMoLo pattern.",
+   "example": "Ich fahre morgen wegen der Arbeit mit dem Zug nach Berlin.",
+   "example_en": "Tomorrow I am going to Berlin by train for work.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "temporal – kausal – modal – lokal",
+   "mistakes": [
+    {
+     "wrong": "Wir fahren nach Berlin morgen mit dem Auto.",
+     "right": "Wir fahren morgen mit dem Auto nach Berlin."
+    },
+    {
+     "wrong": "Sie arbeitet im Büro heute lange.",
+     "right": "Sie arbeitet heute lange im Büro."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Er ist gestern wegen des Staus zu spät ins Büro gekommen.",
+     "en": "Yesterday he arrived late at the office because of the traffic jam."
+    },
+    {
+     "s": "Wir treffen uns am Samstag mit Freunden im Park.",
+     "en": "We are meeting friends in the park on Saturday."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-participles-as-adjectives",
+   "level": "B1",
+   "area": "adj",
+   "name": "Partizip I and II as adjectives (der schlafende Hund, das gekochte Ei)",
+   "can_do_en": "Can use Partizip I and Partizip II as adjectives with the correct ending.",
+   "example": "Der schlafende Hund liegt vor der geschlossenen Tür.",
+   "example_en": "The sleeping dog is lying in front of the closed door.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Infinitiv + d + Endung / Partizip II + Endung",
+   "mistakes": [
+    {
+     "wrong": "Das kochend Wasser ist sehr heiß.",
+     "right": "Das kochende Wasser ist sehr heiß."
+    },
+    {
+     "wrong": "Ich habe die gekauft Bücher mitgebracht.",
+     "right": "Ich habe die gekauften Bücher mitgebracht."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die wartenden Fahrgäste sind sehr müde.",
+     "en": "The waiting passengers are very tired."
+    },
+    {
+     "s": "Ich lese ein sehr gut geschriebenes Buch.",
+     "en": "I am reading a very well written book."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-particles-doch-mal-ja",
+   "level": "B1",
+   "area": "word",
+   "name": "Modal particles doch, mal, ja",
+   "can_do_en": "Can use the particles doch, mal and ja to soften requests and show shared knowledge.",
+   "example": "Komm doch mal zu uns, wir haben ja Platz!",
+   "example_en": "Do come over to our place, we have room after all!",
+   "tenses": [],
+   "lessons": [],
+   "formula": "doch mal (Aufforderung) / ja (bekannt, Überraschung)",
+   "mistakes": [
+    {
+     "wrong": "Komm mal doch vorbei!",
+     "right": "Komm doch mal vorbei!"
+    },
+    {
+     "wrong": "Das ist doch ja ein tolles Auto!",
+     "right": "Das ist ja ein tolles Auto!"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Das ist ja ein tolles Auto!",
+     "en": "That is a great car!"
+    },
+    {
+     "s": "Hilf mir doch bitte mal kurz.",
+     "en": "Do help me for a moment, please."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-n-declension",
+   "level": "B1",
+   "area": "noun",
+   "name": "n-Deklination (der Student, den Studenten)",
+   "can_do_en": "Can use the weak masculine nouns with -n or -en in all cases except the nominative singular.",
+   "example": "Ich kenne den Studenten schon seit Jahren.",
+   "example_en": "I have known the student for years.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "der Junge – den/dem/des Jungen",
+   "mistakes": [
+    {
+     "wrong": "Ich habe den Student gestern gesehen.",
+     "right": "Ich habe den Studenten gestern gesehen."
+    },
+    {
+     "wrong": "Sie fragt den Junge nach dem Weg.",
+     "right": "Sie fragt den Jungen nach dem Weg."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Der Polizist fragt den Touristen nach dem Ausweis.",
+     "en": "The policeman asks the tourist for his ID."
+    },
+    {
+     "s": "Wir gratulieren dem Kollegen zum Geburtstag.",
+     "en": "We congratulate our colleague on his birthday."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-konjunktiv1-reported-speech",
+   "level": "B1",
+   "area": "reported",
+   "name": "Konjunktiv I for reported speech (er sagt, er habe ...)",
+   "can_do_en": "Can recognise and use basic Konjunktiv I forms such as sei and habe in reported speech.",
+   "example": "Er sagt, er habe heute keine Zeit.",
+   "example_en": "He says he has no time today.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "sagt, er sei / er habe / sie komme",
+   "mistakes": [
+    {
+     "wrong": "Sie sagt, er sein müde.",
+     "right": "Sie sagt, er sei müde."
+    },
+    {
+     "wrong": "Sie sagt, er habe gestern ins Kino gegangen.",
+     "right": "Sie sagt, er sei gestern ins Kino gegangen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Der Sprecher sagte, die Lage sei ruhig.",
+     "en": "The spokesman said the situation was calm."
+    },
+    {
+     "s": "Sie berichtet, sie habe lange auf den Bus gewartet.",
+     "en": "She reports that she waited a long time for the bus."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-je-desto-comparison",
+   "level": "B1",
+   "area": "comparison",
+   "name": "je ... desto (je mehr, desto besser)",
+   "can_do_en": "Can link two comparatives with je ... desto to show that one change depends on another.",
+   "example": "Je mehr du übst, desto besser wirst du.",
+   "example_en": "The more you practise, the better you get.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Je + Komparativ + Nebensatz, desto + Komparativ + Verb + Subjekt",
+   "mistakes": [
+    {
+     "wrong": "Je mehr du übst, desto du wirst besser.",
+     "right": "Je mehr du übst, desto besser wirst du."
+    },
+    {
+     "wrong": "Je mehr du lernst, desto gut wirst du.",
+     "right": "Je mehr du lernst, desto besser wirst du."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Je früher wir losfahren, desto weniger Verkehr gibt es.",
+     "en": "The earlier we set off, the less traffic there is."
+    },
+    {
+     "s": "Je länger ich hier wohne, desto lieber mag ich die Stadt.",
+     "en": "The longer I live here, the more I like the city."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-so-wie-genauso-wie-als",
+   "level": "B1",
+   "area": "comparison",
+   "name": "Equal and unequal comparison (so ... wie, genauso ... wie, ... als)",
+   "can_do_en": "Can compare things as equal with so ... wie and as unequal with a comparative plus als.",
+   "example": "Mein Bruder ist genauso groß wie ich.",
+   "example_en": "My brother is just as tall as I am.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "so/genauso + Adjektiv + wie / Komparativ + als",
+   "mistakes": [
+    {
+     "wrong": "Er ist so groß als ich.",
+     "right": "Er ist so groß wie ich."
+    },
+    {
+     "wrong": "Sie ist größer wie ihr Bruder.",
+     "right": "Sie ist größer als ihr Bruder."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Dieses Hotel ist nicht so teuer wie das andere.",
+     "en": "This hotel is not as expensive as the other one."
+    },
+    {
+     "s": "Sie läuft genauso schnell wie ihr Bruder.",
+     "en": "She runs just as fast as her brother."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-indefinite-pronouns-einige-manche-jeder",
+   "level": "B1",
+   "area": "pronoun",
+   "name": "Indefinite words (einige, manche, jeder)",
+   "can_do_en": "Can use einige, manche and jeder correctly to talk about parts of a group.",
+   "example": "Jeder Teilnehmer bekommt ein kleines Geschenk.",
+   "example_en": "Every participant gets a small present.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "jeder + Singular / einige, manche + Plural",
+   "mistakes": [
+    {
+     "wrong": "Jeder Schüler müssen ein Buch lesen.",
+     "right": "Jeder Schüler muss ein Buch lesen."
+    },
+    {
+     "wrong": "Jede Kinder bekommt ein Geschenk.",
+     "right": "Jedes Kind bekommt ein Geschenk."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Manche Leute essen nie Fleisch.",
+     "en": "Some people never eat meat."
+    },
+    {
+     "s": "Einige Gäste sind schon gegangen.",
+     "en": "Some guests have already left."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-zwar-aber-entweder-oder",
+   "level": "B1",
+   "area": "connector",
+   "name": "zwar ... aber and entweder ... oder",
+   "can_do_en": "Can contrast ideas with zwar ... aber and present alternatives with entweder ... oder.",
+   "example": "Das Hotel ist zwar teuer, aber es ist sehr gemütlich.",
+   "example_en": "The hotel is expensive, but it is very cosy.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "zwar ..., aber ... / entweder ... oder ...",
+   "mistakes": [
+    {
+     "wrong": "Wir fahren entweder nach Hamburg, aber nach Köln.",
+     "right": "Wir fahren entweder nach Hamburg oder nach Köln."
+    },
+    {
+     "wrong": "Entweder du kommst mit, oder bleibst du hier.",
+     "right": "Entweder du kommst mit, oder du bleibst hier."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Wohnung ist zwar klein, aber sie liegt zentral.",
+     "en": "The flat is small, but it is centrally located."
+    },
+    {
+     "s": "Entweder bleiben wir hier, oder wir gehen ins Kino.",
+     "en": "Either we stay here or we go to the cinema."
+    }
+   ]
+  },
+  {
+   "id": "de-b1-sowohl-weder-nicht-nur",
+   "level": "B1",
+   "area": "connector",
+   "name": "sowohl ... als auch, weder ... noch, nicht nur ... sondern auch",
+   "can_do_en": "Can combine items with sowohl ... als auch, weder ... noch and nicht nur ... sondern auch.",
+   "example": "Sie spricht sowohl Deutsch als auch Spanisch.",
+   "example_en": "She speaks both German and Spanish.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "sowohl A als auch B / weder A noch B / nicht nur A, sondern auch B",
+   "mistakes": [
+    {
+     "wrong": "Er mag weder Fisch oder Fleisch.",
+     "right": "Er mag weder Fisch noch Fleisch."
+    },
+    {
+     "wrong": "Sie ist nicht nur klug, aber auch freundlich.",
+     "right": "Sie ist nicht nur klug, sondern auch freundlich."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Er hat weder Zeit noch Lust zu kommen.",
+     "en": "He has neither time nor desire to come."
+    },
+    {
+     "s": "Das Hotel bietet nicht nur Frühstück, sondern auch Abendessen.",
+     "en": "The hotel offers not only breakfast but also dinner."
+    }
+   ]
+  },
+  {
+   "id": "konjunktiv-i-reported-speech",
+   "level": "B2",
+   "area": "reported",
+   "name": "Konjunktiv I in indirect speech (er habe, sie sei)",
+   "can_do_en": "Can report what someone said by using Konjunktiv I in indirect speech.",
+   "example": "Der Minister sagte, er habe die Unterlagen gestern erhalten.",
+   "example_en": "The minister said he had received the documents yesterday.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subj + sagte/erklärte, + Subj + Konjunktiv I (habe/sei/komme)",
+   "mistakes": [
+    {
+     "wrong": "Sie sagte, er habt keine Zeit.",
+     "right": "Sie sagte, er habe keine Zeit."
+    },
+    {
+     "wrong": "Sie sagte, dass er ist krank.",
+     "right": "Sie sagte, dass er krank sei."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Zeugin gab an, sie sei dem Mann nie begegnet.",
+     "en": "The witness stated she had never met the man."
+    },
+    {
+     "s": "Der Trainer erklärte, das Team trainiere jeden Morgen.",
+     "en": "The coach explained that the team trains every morning."
+    }
+   ]
+  },
+  {
+   "id": "konjunktiv-ii-substitute-reported-speech",
+   "level": "B2",
+   "area": "reported",
+   "name": "Konjunktiv II and würde-form as substitute in reported speech",
+   "can_do_en": "Can use Konjunktiv II or würde plus infinitive when the Konjunktiv I form is identical to the indicative.",
+   "example": "Die Kollegen berichteten, sie würden das Angebot ablehnen.",
+   "example_en": "The colleagues reported that they would reject the offer.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Konjunktiv I = Indikativ → hätten / wären / würden + Infinitiv",
+   "mistakes": [
+    {
+     "wrong": "Sie sagten, sie würden das Angebot ablehnten.",
+     "right": "Sie sagten, sie würden das Angebot ablehnen."
+    },
+    {
+     "wrong": "Die Eltern meinten, sie würde mitkommen.",
+     "right": "Die Eltern meinten, sie würden mitkommen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Nachbarn erzählten, sie hätten den Lärm nicht gehört.",
+     "en": "The neighbours said they had not heard the noise."
+    },
+    {
+     "s": "Der Chef sagte, die Mitarbeiter würden mehr Urlaub bekommen.",
+     "en": "The boss said the employees would get more holiday."
+    }
+   ]
+  },
+  {
+   "id": "konjunktiv-ii-past-unreal-conditions",
+   "level": "B2",
+   "area": "conditional",
+   "name": "Konjunktiv II der Vergangenheit (hätte/wäre + Partizip II)",
+   "can_do_en": "Can express unreal past conditions and regrets with hätte or wäre plus past participle.",
+   "example": "Wenn ich früher aufgestanden wäre, hätte ich den Bus nicht verpasst.",
+   "example_en": "If I had got up earlier, I would not have missed the bus.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Wenn + Subj + Partizip II + wäre/hätte, + hätte/wäre + Partizip II",
+   "mistakes": [
+    {
+     "wrong": "Wenn ich früher aufgestanden bin, hätte ich den Bus nicht verpasst.",
+     "right": "Wenn ich früher aufgestanden wäre, hätte ich den Bus nicht verpasst."
+    },
+    {
+     "wrong": "Wenn wir mehr Geld gehabt hätten, haben wir ein Haus gekauft.",
+     "right": "Wenn wir mehr Geld gehabt hätten, hätten wir ein Haus gekauft."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hätte ich nur auf dich gehört, wäre das nie passiert.",
+     "en": "If only I had listened to you, this would never have happened."
+    },
+    {
+     "s": "Ohne deine Hilfe hätten wir es nicht geschafft.",
+     "en": "Without your help we would not have managed it."
+    }
+   ]
+  },
+  {
+   "id": "als-ob-irreal-comparison",
+   "level": "B2",
+   "area": "conditional",
+   "name": "als ob / als + Konjunktiv II (irreal comparison)",
+   "can_do_en": "Can describe an impression or pretence with als ob or als followed by Konjunktiv II.",
+   "example": "Er tut so, als ob er alles besser wüsste.",
+   "example_en": "He acts as if he knew everything better.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "als ob + Subj + ... + Konjunktiv II / als + Konjunktiv II + Subj",
+   "mistakes": [
+    {
+     "wrong": "Sie sieht aus, als ob sie hat nicht geschlafen.",
+     "right": "Sie sieht aus, als ob sie nicht geschlafen hätte."
+    },
+    {
+     "wrong": "Er sprach, als ob er wäre der Chef.",
+     "right": "Er sprach, als ob er der Chef wäre."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Es sieht aus, als würde es gleich regnen.",
+     "en": "It looks as if it were going to rain soon."
+    },
+    {
+     "s": "Sie lächelte, als hätte sie nichts bemerkt.",
+     "en": "She smiled as if she had noticed nothing."
+    }
+   ]
+  },
+  {
+   "id": "passive-substitute-sein-zu",
+   "level": "B2",
+   "area": "passive",
+   "name": "Passive substitute: sein + zu + Infinitiv",
+   "can_do_en": "Can express necessity or possibility in a passive sense with sein plus zu and the infinitive.",
+   "example": "Die Aufgabe ist in einer Stunde zu lösen.",
+   "example_en": "The task can be solved in an hour.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subj + sein + (Angabe) + zu + Infinitiv",
+   "mistakes": [
+    {
+     "wrong": "Das Formular ist bis Freitag zu abgeben.",
+     "right": "Das Formular ist bis Freitag abzugeben."
+    },
+    {
+     "wrong": "Diese Regel ist nicht zu beachtet.",
+     "right": "Diese Regel ist nicht zu beachten."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Bedingungen sind unbedingt einzuhalten.",
+     "en": "The conditions must be strictly observed."
+    },
+    {
+     "s": "Der Fehler war nicht mehr zu beheben.",
+     "en": "The error could no longer be fixed."
+    }
+   ]
+  },
+  {
+   "id": "passive-substitute-lassen-sich-bar",
+   "level": "B2",
+   "area": "passive",
+   "name": "Passive substitute: sich lassen + Infinitiv and -bar adjectives",
+   "can_do_en": "Can express possibility with sich lassen plus infinitive or with adjectives ending in -bar.",
+   "example": "Das Fenster lässt sich nur schwer öffnen.",
+   "example_en": "The window can only be opened with difficulty.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subj + lässt/lassen + sich + Infinitiv / Subj + sein + Verbstamm + -bar",
+   "mistakes": [
+    {
+     "wrong": "Das Fenster lässt öffnen sich schwer.",
+     "right": "Das Fenster lässt sich schwer öffnen."
+    },
+    {
+     "wrong": "Die Aufgabe ist lösenbar.",
+     "right": "Die Aufgabe ist lösbar."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Der Fleck lässt sich leicht entfernen.",
+     "en": "The stain can be removed easily."
+    },
+    {
+     "s": "Das Gerät ist problemlos reparierbar.",
+     "en": "The device can be repaired without any problem."
+    }
+   ]
+  },
+  {
+   "id": "participial-attributes-present-past",
+   "level": "B2",
+   "area": "adj",
+   "name": "Erweiterte Partizipialattribute (Partizip I and II before nouns)",
+   "can_do_en": "Can build extended participle phrases before a noun to condense a relative clause.",
+   "example": "Die auf dem Tisch liegenden Unterlagen müssen unterschrieben werden.",
+   "example_en": "The documents lying on the table must be signed.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Artikel + (Angaben) + Partizip + Adjektivendung + Nomen",
+   "mistakes": [
+    {
+     "wrong": "Die liegenden auf dem Tisch Unterlagen sind wichtig.",
+     "right": "Die auf dem Tisch liegenden Unterlagen sind wichtig."
+    },
+    {
+     "wrong": "Der gestern veröffentlicht Bericht ist interessant.",
+     "right": "Der gestern veröffentlichte Bericht ist interessant."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die seit Jahren bestehende Regelung wird geändert.",
+     "en": "The regulation that has existed for years is being changed."
+    },
+    {
+     "s": "Das von der Firma entwickelte Programm läuft stabil.",
+     "en": "The program developed by the company runs stably."
+    }
+   ]
+  },
+  {
+   "id": "gerundive-zu-partizip-attribute",
+   "level": "B2",
+   "area": "adj",
+   "name": "Gerundivum: zu + Partizip I before nouns",
+   "can_do_en": "Can use zu plus Partizip I as an attribute to express what must or can be done.",
+   "example": "Die zu prüfenden Anträge liegen auf dem Schreibtisch.",
+   "example_en": "The applications to be examined are on the desk.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Artikel + zu + Infinitiv + -d + Adjektivendung + Nomen",
+   "mistakes": [
+    {
+     "wrong": "Die zu prüfende Anträge liegen auf dem Schreibtisch.",
+     "right": "Die zu prüfenden Anträge liegen auf dem Schreibtisch."
+    },
+    {
+     "wrong": "Das zu unterschreiben Dokument liegt bereit.",
+     "right": "Das zu unterschreibende Dokument liegt bereit."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die zu beachtenden Regeln stehen im Anhang.",
+     "en": "The rules to be observed are in the appendix."
+    },
+    {
+     "s": "Das noch zu klärende Problem betrifft alle Abteilungen.",
+     "en": "The problem still to be clarified affects all departments."
+    }
+   ]
+  },
+  {
+   "id": "nominalization-noun-style",
+   "level": "B2",
+   "area": "noun",
+   "name": "Nominalisierung: verb to noun with Genitiv (Nominalstil)",
+   "can_do_en": "Can turn verbs into nouns with a Genitiv attribute to write in a compact nominal style.",
+   "example": "Nach der Ankunft der Gäste wurde das Essen serviert.",
+   "example_en": "After the guests' arrival the meal was served.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Nebensatz → Präposition + Nominalisierung + Genitivattribut",
+   "mistakes": [
+    {
+     "wrong": "Nach der Abreise die Gäste wurde aufgeräumt.",
+     "right": "Nach der Abreise der Gäste wurde aufgeräumt."
+    },
+    {
+     "wrong": "Bei der Entdeckung den Fehler wurde er nervös.",
+     "right": "Bei der Entdeckung des Fehlers wurde er nervös."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Erhöhung der Preise führte zu heftigen Protesten.",
+     "en": "The increase in prices led to fierce protests."
+    },
+    {
+     "s": "Durch den Ausbau des Netzes verbessert sich die Versorgung.",
+     "en": "The expansion of the network improves the supply."
+    }
+   ]
+  },
+  {
+   "id": "verbalization-nominal-to-clause",
+   "level": "B2",
+   "area": "clause",
+   "name": "Verbalisierung: noun phrase to subordinate clause",
+   "can_do_en": "Can rewrite a nominal phrase as a subordinate clause with the correct conjunction.",
+   "example": "Weil die Preise stark gestiegen sind, kaufen weniger Menschen ein.",
+   "example_en": "Because prices have risen sharply, fewer people go shopping.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "wegen + Gen → weil + Subj ... Verb / nach + Dat → nachdem",
+   "mistakes": [
+    {
+     "wrong": "Nachdem der Abreise des Gastes, räumten wir auf.",
+     "right": "Nachdem der Gast abgereist war, räumten wir auf."
+    },
+    {
+     "wrong": "Weil der Zug hatte Verspätung, kamen wir zu spät.",
+     "right": "Weil der Zug Verspätung hatte, kamen wir zu spät."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Als wir ankamen, hatte das Konzert schon begonnen.",
+     "en": "When we arrived, the concert had already begun."
+    },
+    {
+     "s": "Obwohl er sich beeilte, verpasste er den Zug.",
+     "en": "Although he hurried, he missed the train."
+    }
+   ]
+  },
+  {
+   "id": "noun-verb-combinations-accusative",
+   "level": "B2",
+   "area": "verb",
+   "name": "Nomen-Verb-Verbindungen (eine Entscheidung treffen, Kritik üben)",
+   "can_do_en": "Can use fixed noun-verb combinations with the correct light verb in formal speech and writing.",
+   "example": "Der Vorstand hat gestern eine wichtige Entscheidung getroffen.",
+   "example_en": "The board made an important decision yesterday.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Nomen (Akk) + festes Verb: Entscheidung treffen, Kritik üben, Rücksicht nehmen",
+   "mistakes": [
+    {
+     "wrong": "Der Vorstand hat eine Entscheidung gemacht.",
+     "right": "Der Vorstand hat eine Entscheidung getroffen."
+    },
+    {
+     "wrong": "Er macht Kritik am Plan.",
+     "right": "Er übt Kritik am Plan."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Opposition übt scharfe Kritik an der Regierung.",
+     "en": "The opposition sharply criticises the government."
+    },
+    {
+     "s": "Sie nimmt immer Rücksicht auf ihre Kollegen.",
+     "en": "She always shows consideration for her colleagues."
+    }
+   ]
+  },
+  {
+   "id": "funktionsverbgefuege-prepositional",
+   "level": "B2",
+   "area": "verb",
+   "name": "Funktionsverbgefüge with prepositions (zur Verfügung stellen, in Betracht ziehen)",
+   "can_do_en": "Can use prepositional Funktionsverbgefüge such as zur Verfügung stellen and in Kraft treten correctly.",
+   "example": "Die Firma stellt den Mitarbeitern einen Laptop zur Verfügung.",
+   "example_en": "The company provides the employees with a laptop.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Präposition + Nomen (fest) + Funktionsverb: in Kraft treten, in Betracht ziehen",
+   "mistakes": [
+    {
+     "wrong": "Das neue Gesetz tritt im Januar zur Kraft.",
+     "right": "Das neue Gesetz tritt im Januar in Kraft."
+    },
+    {
+     "wrong": "Wir ziehen Betracht mehrere Lösungen.",
+     "right": "Wir ziehen mehrere Lösungen in Betracht."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Das Gesetz tritt am ersten Januar in Kraft.",
+     "en": "The law comes into force on the first of January."
+    },
+    {
+     "s": "Diese Möglichkeit kommt für uns nicht in Frage.",
+     "en": "This option is out of the question for us."
+    }
+   ]
+  },
+  {
+   "id": "indem-modal-clause",
+   "level": "B2",
+   "area": "clause",
+   "name": "Modal clause with indem (means: by doing)",
+   "can_do_en": "Can explain how something is achieved by using a subordinate clause with indem.",
+   "example": "Er löste das Problem, indem er einen Experten um Rat bat.",
+   "example_en": "He solved the problem by asking an expert for advice.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Hauptsatz, indem + Subj + ... + finites Verb",
+   "mistakes": [
+    {
+     "wrong": "Sie sparte Geld, indem sie hat weniger gekauft.",
+     "right": "Sie sparte Geld, indem sie weniger kaufte."
+    },
+    {
+     "wrong": "Man lernt Sprachen, indem man liest viel.",
+     "right": "Man lernt Sprachen, indem man viel liest."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sie verbesserte ihr Deutsch, indem sie täglich Podcasts hörte.",
+     "en": "She improved her German by listening to podcasts daily."
+    },
+    {
+     "s": "Man spart Energie, indem man das Licht ausschaltet.",
+     "en": "You save energy by switching off the light."
+    }
+   ]
+  },
+  {
+   "id": "ohne-dass-anstatt-dass",
+   "level": "B2",
+   "area": "clause",
+   "name": "ohne dass / ohne ... zu and anstatt dass / anstatt ... zu",
+   "can_do_en": "Can express an expected action that did not happen with ohne dass, ohne zu, anstatt dass or anstatt zu.",
+   "example": "Sie verließ den Raum, ohne dass jemand es bemerkte.",
+   "example_en": "She left the room without anybody noticing.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "ohne dass + Nebensatz / ohne ... zu + Infinitiv (gleiches Subjekt)",
+   "mistakes": [
+    {
+     "wrong": "Er ging, ohne dass zu grüßen.",
+     "right": "Er ging, ohne zu grüßen."
+    },
+    {
+     "wrong": "Anstatt dass er lernte, er spielte den ganzen Tag.",
+     "right": "Anstatt dass er lernte, spielte er den ganzen Tag."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Er arbeitete weiter, ohne eine Pause zu machen.",
+     "en": "He kept working without taking a break."
+    },
+    {
+     "s": "Anstatt sich zu entschuldigen, schwieg er einfach.",
+     "en": "Instead of apologising, he simply stayed silent."
+    }
+   ]
+  },
+  {
+   "id": "es-sei-denn-sofern-falls",
+   "level": "B2",
+   "area": "conditional",
+   "name": "Conditional conjunctions es sei denn, sofern, falls",
+   "can_do_en": "Can state exceptions and conditions with es sei denn, sofern and falls.",
+   "example": "Wir wandern am Sonntag, es sei denn, es regnet.",
+   "example_en": "We will hike on Sunday unless it rains.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Hauptsatz, es sei denn, + Hauptsatz / sofern/falls + Nebensatz",
+   "mistakes": [
+    {
+     "wrong": "Ich komme mit, es sei denn, dass ich muss arbeiten.",
+     "right": "Ich komme mit, es sei denn, ich muss arbeiten."
+    },
+    {
+     "wrong": "Sofern du hast Zeit, helfe ich dir.",
+     "right": "Sofern du Zeit hast, helfe ich dir."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sofern keine Einwände bestehen, beginnen wir sofort.",
+     "en": "Provided there are no objections, we will start immediately."
+    },
+    {
+     "s": "Wir melden uns, falls sich etwas ändert.",
+     "en": "We will get in touch in case anything changes."
+    }
+   ]
+  },
+  {
+   "id": "je-nachdem-insofern-als",
+   "level": "B2",
+   "area": "clause",
+   "name": "je nachdem (ob/wie) and insofern als",
+   "can_do_en": "Can express dependence and limited validity with je nachdem and insofern als.",
+   "example": "Je nachdem, wie das Wetter wird, fahren wir ans Meer.",
+   "example_en": "Depending on how the weather turns out, we will go to the seaside.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Je nachdem, + wie/ob + Nebensatz, + Verb + Subj / insofern als + Nebensatz",
+   "mistakes": [
+    {
+     "wrong": "Je nachdem wie das Wetter wird, wir fahren ans Meer.",
+     "right": "Je nachdem, wie das Wetter wird, fahren wir ans Meer."
+    },
+    {
+     "wrong": "Der Plan ist gut, insofern als er ist realistisch.",
+     "right": "Der Plan ist gut, insofern als er realistisch ist."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Der Preis variiert, je nachdem, welches Modell man wählt.",
+     "en": "The price varies depending on which model you choose."
+    },
+    {
+     "s": "Die Kritik ist berechtigt, insofern als der Bericht Lücken hat.",
+     "en": "The criticism is justified insofar as the report has gaps."
+    }
+   ]
+  },
+  {
+   "id": "temporal-solange-sobald-seitdem",
+   "level": "B2",
+   "area": "clause",
+   "name": "Temporal conjunctions solange, sobald, seitdem",
+   "can_do_en": "Can relate events in time precisely with solange, sobald and seitdem.",
+   "example": "Seitdem er in Berlin wohnt, besucht er oft Museen.",
+   "example_en": "Since he has lived in Berlin, he often visits museums.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "solange/sobald/seitdem + Subj ... finites Verb, + Verb + Subj",
+   "mistakes": [
+    {
+     "wrong": "Solange ich war krank, blieb ich zu Hause.",
+     "right": "Solange ich krank war, blieb ich zu Hause."
+    },
+    {
+     "wrong": "Sobald der Zug wird ankommen, rufe ich dich an.",
+     "right": "Sobald der Zug ankommt, rufe ich dich an."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Solange es regnet, bleiben wir im Café.",
+     "en": "As long as it rains, we will stay in the café."
+    },
+    {
+     "s": "Sobald ich Nachricht habe, melde ich mich.",
+     "en": "As soon as I have news, I will get in touch."
+    }
+   ]
+  },
+  {
+   "id": "wohingegen-waehrend-contrast",
+   "level": "B2",
+   "area": "clause",
+   "name": "Contrast clauses with wohingegen and während",
+   "can_do_en": "Can contrast two facts or people with wohingegen or während.",
+   "example": "Mein Bruder liebt die Stadt, wohingegen ich lieber auf dem Land lebe.",
+   "example_en": "My brother loves the city, whereas I prefer living in the country.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Hauptsatz, wohingegen/während + Subj ... finites Verb",
+   "mistakes": [
+    {
+     "wrong": "Er liest gern, wohingegen sie sieht lieber fern.",
+     "right": "Er liest gern, wohingegen sie lieber fernsieht."
+    },
+    {
+     "wrong": "Während er arbeitet viel, ruht sie sich aus.",
+     "right": "Während er viel arbeitet, ruht sie sich aus."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Im Norden regnet es, während im Süden die Sonne scheint.",
+     "en": "It rains in the north while the sun shines in the south."
+    },
+    {
+     "s": "Er ist sehr sparsam, wohingegen seine Schwester gern Geld ausgibt.",
+     "en": "He is very frugal, whereas his sister likes spending money."
+    }
+   ]
+  },
+  {
+   "id": "adverbial-connector-dennoch-trotzdem",
+   "level": "B2",
+   "area": "connector",
+   "name": "Adverbial connectors dennoch, trotzdem (concession)",
+   "can_do_en": "Can contrast two main clauses with dennoch or trotzdem and keep the verb in second position.",
+   "example": "Es regnete stark, dennoch gingen wir spazieren.",
+   "example_en": "It rained heavily, nevertheless we went for a walk.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Hauptsatz 1, dennoch/trotzdem + Verb + Subj ...",
+   "mistakes": [
+    {
+     "wrong": "Er war müde, dennoch er arbeitete weiter.",
+     "right": "Er war müde, dennoch arbeitete er weiter."
+    },
+    {
+     "wrong": "Das Wetter war schlecht, trotzdem wir sind gefahren.",
+     "right": "Das Wetter war schlecht, trotzdem sind wir gefahren."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Aufgabe war schwer; dennoch löste sie alle Teile.",
+     "en": "The task was hard; nevertheless she solved all parts."
+    },
+    {
+     "s": "Er hat kaum geübt, trotzdem bestand er die Prüfung.",
+     "en": "He hardly practised, yet he passed the exam."
+    }
+   ]
+  },
+  {
+   "id": "adverbial-connector-folglich-somit-demnach",
+   "level": "B2",
+   "area": "connector",
+   "name": "Adverbial connectors folglich, somit, demnach (consequence)",
+   "can_do_en": "Can draw logical conclusions with folglich, somit and demnach.",
+   "example": "Die Nachfrage sank, folglich mussten die Preise gesenkt werden.",
+   "example_en": "Demand fell, consequently the prices had to be lowered.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Hauptsatz 1, folglich/somit/demnach + Verb + Subj ...",
+   "mistakes": [
+    {
+     "wrong": "Er hat gewonnen, somit er darf teilnehmen.",
+     "right": "Er hat gewonnen, somit darf er teilnehmen."
+    },
+    {
+     "wrong": "Demnach der Vertrag ist ungültig.",
+     "right": "Demnach ist der Vertrag ungültig."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Alle Zeugen waren sich einig, somit gilt der Fall als geklärt.",
+     "en": "All witnesses agreed, so the case counts as solved."
+    },
+    {
+     "s": "Laut Bericht ist die Brücke marode, demnach muss sie gesperrt werden.",
+     "en": "According to the report the bridge is dilapidated, so it must be closed."
+    }
+   ]
+  },
+  {
+   "id": "adverbial-connector-andernfalls-zudem-dagegen",
+   "level": "B2",
+   "area": "connector",
+   "name": "Adverbial connectors andernfalls, zudem, dagegen",
+   "can_do_en": "Can add, warn and contrast with the connectors andernfalls, zudem and dagegen.",
+   "example": "Bitte melden Sie sich rechtzeitig an, andernfalls verfällt Ihr Platz.",
+   "example_en": "Please register in time, otherwise your place will expire.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Hauptsatz 1, andernfalls/zudem/dagegen + Verb + Subj ...",
+   "mistakes": [
+    {
+     "wrong": "Du musst gehen, andernfalls du kommst zu spät.",
+     "right": "Du musst gehen, andernfalls kommst du zu spät."
+    },
+    {
+     "wrong": "Das Hotel ist günstig, zudem das Frühstück ist gut.",
+     "right": "Das Hotel ist günstig, zudem ist das Frühstück gut."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Das Zimmer ist ruhig, zudem liegt es zentral.",
+     "en": "The room is quiet, and what is more, it is centrally located."
+    },
+    {
+     "s": "Ich mag Tee, dagegen trinkt mein Mann nur Kaffee.",
+     "en": "I like tea, whereas my husband drinks only coffee."
+    }
+   ]
+  },
+  {
+   "id": "double-conjunction-nicht-nur-sowohl",
+   "level": "B2",
+   "area": "connector",
+   "name": "Doppelkonjunktionen nicht nur ... sondern auch, sowohl ... als auch",
+   "can_do_en": "Can combine two elements with nicht nur sondern auch and sowohl als auch.",
+   "example": "Sie spricht nicht nur Französisch, sondern auch fließend Spanisch.",
+   "example_en": "She speaks not only French but also fluent Spanish.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "nicht nur + A, sondern auch + B / sowohl + A + als auch + B",
+   "mistakes": [
+    {
+     "wrong": "Er ist sowohl klug sondern auch freundlich.",
+     "right": "Er ist sowohl klug als auch freundlich."
+    },
+    {
+     "wrong": "Sie ist nicht nur schön, aber auch klug.",
+     "right": "Sie ist nicht nur schön, sondern auch klug."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Das Hotel ist sowohl günstig als auch zentral gelegen.",
+     "en": "The hotel is both cheap and centrally located."
+    },
+    {
+     "s": "Er hilft nicht nur im Haushalt, sondern kümmert sich auch um die Kinder.",
+     "en": "He not only helps around the house but also looks after the children."
+    }
+   ]
+  },
+  {
+   "id": "double-conjunction-weder-entweder-je-desto",
+   "level": "B2",
+   "area": "connector",
+   "name": "Doppelkonjunktionen weder ... noch, entweder ... oder, je ... desto",
+   "can_do_en": "Can use weder noch, entweder oder and je desto to link alternatives and comparisons.",
+   "example": "Je mehr ich übe, desto sicherer spreche ich.",
+   "example_en": "The more I practise, the more confidently I speak.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "je + Komparativ + Nebensatz, desto + Komparativ + Verb + Subj",
+   "mistakes": [
+    {
+     "wrong": "Je mehr ich übe, je besser werde ich.",
+     "right": "Je mehr ich übe, desto besser werde ich."
+    },
+    {
+     "wrong": "Er hat weder Zeit noch keine Lust.",
+     "right": "Er hat weder Zeit noch Lust."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Wir fahren entweder mit dem Zug oder mit dem Bus.",
+     "en": "We travel either by train or by bus."
+    },
+    {
+     "s": "Weder der Chef noch die Kollegen wussten Bescheid.",
+     "en": "Neither the boss nor the colleagues knew."
+    }
+   ]
+  },
+  {
+   "id": "modal-particles-eben-halt-ja-doch",
+   "level": "B2",
+   "area": "word",
+   "name": "Modalpartikeln eben, halt, ja, doch",
+   "can_do_en": "Can use the modal particles eben, halt, ja and doch to express resignation or shared knowledge.",
+   "example": "Das Wetter ist halt unberechenbar, das weißt du doch.",
+   "example_en": "The weather is just unpredictable, you know that.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subj + Verb + (eben/halt/ja/doch) + Angabe ...",
+   "mistakes": [
+    {
+     "wrong": "Dann du musst eben zu Fuß gehen.",
+     "right": "Dann musst du eben zu Fuß gehen."
+    },
+    {
+     "wrong": "Du doch weißt, dass ich keine Zeit habe.",
+     "right": "Du weißt doch, dass ich keine Zeit habe."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Das ist ja großartig, danke für deine Hilfe!",
+     "en": "That is great indeed, thanks for your help!"
+    },
+    {
+     "s": "Dann nimm eben den früheren Zug.",
+     "en": "Then just take the earlier train."
+    }
+   ]
+  },
+  {
+   "id": "modal-particles-wohl-schon-mal",
+   "level": "B2",
+   "area": "word",
+   "name": "Modalpartikeln wohl, schon, mal",
+   "can_do_en": "Can use the particles wohl, schon and mal to express assumption, reassurance and a softened request.",
+   "example": "Er ist wohl schon nach Hause gegangen.",
+   "example_en": "He has probably already gone home.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subj + Verb + (wohl/schon/mal) + Angabe ...",
+   "mistakes": [
+    {
+     "wrong": "Sie wird wohl kommt später.",
+     "right": "Sie kommt wohl später."
+    },
+    {
+     "wrong": "Es wird gut schon gehen.",
+     "right": "Es wird schon gut gehen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Schau mal, wer da kommt!",
+     "en": "Look who is coming there!"
+    },
+    {
+     "s": "Das wird schon klappen, mach dir keine Sorgen.",
+     "en": "It will work out, do not worry."
+    }
+   ]
+  },
+  {
+   "id": "subjective-modal-verbs-present",
+   "level": "B2",
+   "area": "modal",
+   "name": "Subjektiver Gebrauch der Modalverben (soll, dürfte, muss + Infinitiv)",
+   "can_do_en": "Can express assumptions and hearsay about the present with sollen, müssen and dürfte.",
+   "example": "Das Wetter dürfte morgen besser werden.",
+   "example_en": "The weather is likely to get better tomorrow.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subj + soll/dürfte/muss + Infinitiv I",
+   "mistakes": [
+    {
+     "wrong": "Er soll sehr reich ist.",
+     "right": "Er soll sehr reich sein."
+    },
+    {
+     "wrong": "Das Licht brennt, sie muss zu Hause sind.",
+     "right": "Das Licht brennt, sie muss zu Hause sein."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Nachbarn müssen verreist sein, die Rollläden sind unten.",
+     "en": "The neighbours must have gone away, the shutters are down."
+    },
+    {
+     "s": "Der neue Film soll unglaublich spannend sein.",
+     "en": "The new film is said to be incredibly exciting."
+    }
+   ]
+  },
+  {
+   "id": "subjective-modal-verbs-past",
+   "level": "B2",
+   "area": "modal",
+   "name": "Subjektiver Gebrauch der Modalverben in the past (muss ... gewesen sein/haben)",
+   "can_do_en": "Can express assumptions and claims about the past with a modal verb plus Infinitiv Perfekt.",
+   "example": "Sie muss den Zug verpasst haben, sonst wäre sie längst hier.",
+   "example_en": "She must have missed the train, otherwise she would have been here long ago.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subj + muss/soll/will/dürfte + Partizip II + haben/sein",
+   "mistakes": [
+    {
+     "wrong": "Er muss den Zug verpasst.",
+     "right": "Er muss den Zug verpasst haben."
+    },
+    {
+     "wrong": "Der Zeuge will den Täter gesehen zu haben.",
+     "right": "Der Zeuge will den Täter gesehen haben."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Der Dieb soll durch das Fenster eingestiegen sein.",
+     "en": "The thief is said to have climbed in through the window."
+    },
+    {
+     "s": "Sie dürfte die Nachricht schon gelesen haben.",
+     "en": "She has probably already read the message."
+    }
+   ]
+  },
+  {
+   "id": "futur-ii-perfect-future",
+   "level": "B2",
+   "area": "tense",
+   "name": "Futur II (werden + Partizip II + haben/sein)",
+   "can_do_en": "Can use Futur II to express a completed future action or a supposition about the past.",
+   "example": "Bis morgen Abend werde ich den Bericht geschrieben haben.",
+   "example_en": "By tomorrow evening I will have written the report.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subj + werden + Partizip II + haben/sein",
+   "mistakes": [
+    {
+     "wrong": "Bis Freitag werden wir das Projekt abgeschlossen.",
+     "right": "Bis Freitag werden wir das Projekt abgeschlossen haben."
+    },
+    {
+     "wrong": "Er wird den Termin vergessen hat.",
+     "right": "Er wird den Termin wohl vergessen haben."
+    }
+   ],
+   "examples": [
+    {
+     "s": "In einem Jahr wird sie ihr Studium beendet haben.",
+     "en": "In a year she will have finished her studies."
+    },
+    {
+     "s": "Er wird den Brief wohl schon erhalten haben.",
+     "en": "He will probably have received the letter by now."
+    }
+   ]
+  },
+  {
+   "id": "plusquamperfekt-in-subordinate-clauses",
+   "level": "B2",
+   "area": "tense",
+   "name": "Plusquamperfekt in Nebensätzen (nachdem, weil, dass)",
+   "can_do_en": "Can use the Plusquamperfekt in subordinate clauses to mark an earlier past action.",
+   "example": "Nachdem sie gegessen hatten, gingen sie spazieren.",
+   "example_en": "After they had eaten, they went for a walk.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "nachdem + Subj + Partizip II + hatte/war, + Präteritum-Hauptsatz",
+   "mistakes": [
+    {
+     "wrong": "Nachdem er hat gegessen, ging er.",
+     "right": "Nachdem er gegessen hatte, ging er."
+    },
+    {
+     "wrong": "Nachdem er angerufen hat, wartete sie.",
+     "right": "Nachdem er angerufen hatte, wartete sie."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sie wusste, dass er das Geld schon ausgegeben hatte.",
+     "en": "She knew that he had already spent the money."
+    },
+    {
+     "s": "Weil es die ganze Nacht geregnet hatte, war der Weg matschig.",
+     "en": "Because it had rained all night, the path was muddy."
+    }
+   ]
+  },
+  {
+   "id": "relative-clause-was-wo",
+   "level": "B2",
+   "area": "clause",
+   "name": "Relativsätze with was and wo",
+   "can_do_en": "Can connect relative clauses with was after alles, etwas or superlatives and with wo for places.",
+   "example": "Alles, was er mir erzählt hat, war gelogen.",
+   "example_en": "Everything he told me was a lie.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "alles/etwas/nichts/das Beste + , was ... / Ort + , wo ...",
+   "mistakes": [
+    {
+     "wrong": "Alles, das er sagt, ist falsch.",
+     "right": "Alles, was er sagt, ist falsch."
+    },
+    {
+     "wrong": "Das ist die Stadt, was ich aufgewachsen bin.",
+     "right": "Das ist die Stadt, wo ich aufgewachsen bin."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Das Beste, was du tun kannst, ist abwarten.",
+     "en": "The best thing you can do is wait."
+    },
+    {
+     "s": "Wir fahren in das Dorf, wo meine Großeltern wohnen.",
+     "en": "We are driving to the village where my grandparents live."
+    }
+   ]
+  },
+  {
+   "id": "relative-clause-wer-generic",
+   "level": "B2",
+   "area": "clause",
+   "name": "Relativsätze with wer / wem / wen (generic)",
+   "can_do_en": "Can make general statements about people with wer-clauses and the matching demonstrative pronoun.",
+   "example": "Wer rechtzeitig bucht, bekommt einen günstigeren Preis.",
+   "example_en": "Whoever books in time gets a cheaper price.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Wer/Wem/Wen + Nebensatz, + (der/dem/den) + Hauptsatz",
+   "mistakes": [
+    {
+     "wrong": "Wer fleißig lernt, dem besteht die Prüfung.",
+     "right": "Wer fleißig lernt, der besteht die Prüfung."
+    },
+    {
+     "wrong": "Wer rechtzeitig bucht, er bekommt einen besseren Platz.",
+     "right": "Wer rechtzeitig bucht, bekommt einen besseren Platz."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Wem das Angebot nicht gefällt, der kann gern gehen.",
+     "en": "Whoever does not like the offer is welcome to leave."
+    },
+    {
+     "s": "Wer einmal lügt, dem glaubt man nicht.",
+     "en": "Whoever lies once is not believed."
+    }
+   ]
+  },
+  {
+   "id": "genitive-prepositions-aufgrund-infolge-trotz",
+   "level": "B2",
+   "area": "prep",
+   "name": "Prepositions with Genitiv: aufgrund, infolge, trotz, angesichts",
+   "can_do_en": "Can use prepositions that govern the Genitiv to state causes and concessions in formal language.",
+   "example": "Aufgrund des starken Schneefalls wurde der Flug gestrichen.",
+   "example_en": "Because of the heavy snowfall the flight was cancelled.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "aufgrund/infolge/trotz/angesichts + Genitiv",
+   "mistakes": [
+    {
+     "wrong": "Infolge dem Sturm blieben viele Züge stehen.",
+     "right": "Infolge des Sturms blieben viele Züge stehen."
+    },
+    {
+     "wrong": "Trotz das schlechte Wetter gingen wir wandern.",
+     "right": "Trotz des schlechten Wetters gingen wir wandern."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Während des Sommers fahren wir oft ans Meer.",
+     "en": "During the summer we often go to the sea."
+    },
+    {
+     "s": "Angesichts der Lage verschieben wir die Sitzung.",
+     "en": "In view of the situation we are postponing the meeting."
+    }
+   ]
+  },
+  {
+   "id": "genitive-prepositions-anhand-mithilfe",
+   "level": "B2",
+   "area": "prep",
+   "name": "Prepositions anhand, mithilfe, mittels, anstelle with Genitiv",
+   "can_do_en": "Can express means and evidence with anhand, mithilfe, mittels and anstelle plus Genitiv.",
+   "example": "Anhand der Fotos konnte die Polizei den Täter identifizieren.",
+   "example_en": "On the basis of the photos the police could identify the culprit.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "anhand/mithilfe/mittels/anstelle + Genitiv",
+   "mistakes": [
+    {
+     "wrong": "Mithilfe einen Computer berechnete er die Werte.",
+     "right": "Mithilfe eines Computers berechnete er die Werte."
+    },
+    {
+     "wrong": "Anhand die Daten lässt sich der Trend belegen.",
+     "right": "Anhand der Daten lässt sich der Trend belegen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Mithilfe einer App lernt sie täglich neue Wörter.",
+     "en": "With the help of an app she learns new words every day."
+    },
+    {
+     "s": "Anstelle eines Geschenks brachte er einen Blumenstrauß mit.",
+     "en": "Instead of a present he brought a bouquet of flowers."
+    }
+   ]
+  },
+  {
+   "id": "verbs-with-genitive-object",
+   "level": "B2",
+   "area": "case",
+   "name": "Verbs with Genitiv or double objects (beschuldigen, gedenken, sich bedienen)",
+   "can_do_en": "Can use verbs that take a Genitiv object in formal contexts.",
+   "example": "Man beschuldigte den Mann des Diebstahls.",
+   "example_en": "The man was accused of theft.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "jemanden + Verb + Genitiv / Verb + Genitiv (gedenken, sich bedienen)",
+   "mistakes": [
+    {
+     "wrong": "Man beschuldigte den Mann dem Diebstahl.",
+     "right": "Man beschuldigte den Mann des Diebstahls."
+    },
+    {
+     "wrong": "Wir gedenken die Opfer.",
+     "right": "Wir gedenken der Opfer."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Gemeinde gedenkt jedes Jahr der Gefallenen.",
+     "en": "The community commemorates the fallen every year."
+    },
+    {
+     "s": "Sie bediente sich eines einfachen Tricks.",
+     "en": "She made use of a simple trick."
+    }
+   ]
+  },
+  {
+   "id": "adjective-rection-prepositions",
+   "level": "B2",
+   "area": "adj",
+   "name": "Rektion von Adjektiven (stolz auf, abhängig von, dankbar für)",
+   "can_do_en": "Can combine adjectives with the correct fixed prepositions and cases.",
+   "example": "Der Verein ist auf Spenden angewiesen und dankbar für jede Hilfe.",
+   "example_en": "The club depends on donations and is grateful for any help.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Adjektiv + feste Präposition + Kasus: stolz auf + Akk, abhängig von + Dat",
+   "mistakes": [
+    {
+     "wrong": "Er ist abhängig an seinem Handy.",
+     "right": "Er ist abhängig von seinem Handy."
+    },
+    {
+     "wrong": "Sie ist stolz über ihre Leistung.",
+     "right": "Sie ist stolz auf ihre Leistung."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Er ist neidisch auf den Erfolg seines Bruders.",
+     "en": "He is jealous of his brother's success."
+    },
+    {
+     "s": "Wir sind mit dem Ergebnis vollkommen zufrieden.",
+     "en": "We are completely satisfied with the result."
+    }
+   ]
+  },
+  {
+   "id": "prepositional-adverbs-darauf-worauf",
+   "level": "B2",
+   "area": "adv",
+   "name": "Präpositionaladverbien (darauf, womit, woran) and dass-clauses",
+   "can_do_en": "Can use prepositional adverbs such as darauf and womit for things and anticipate dass-clauses.",
+   "example": "Ich freue mich darauf, dass wir bald verreisen.",
+   "example_en": "I am looking forward to us going away soon.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "da(r)/wo(r) + Präposition / Verb + Präp.-Adverb, dass ...",
+   "mistakes": [
+    {
+     "wrong": "Mit dem habe ich nicht gerechnet.",
+     "right": "Damit habe ich nicht gerechnet."
+    },
+    {
+     "wrong": "Ich ärgere mich darüber, dass er kommt zu spät.",
+     "right": "Ich ärgere mich darüber, dass er zu spät kommt."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Woran liegt es, dass der Motor nicht anspringt?",
+     "en": "What is the reason that the engine does not start?"
+    },
+    {
+     "s": "Wir haben uns lange darauf vorbereitet.",
+     "en": "We prepared for it for a long time."
+    }
+   ]
+  },
+  {
+   "id": "vorfeld-nachfeld-satzklammer",
+   "level": "B2",
+   "area": "wordorder",
+   "name": "Vorfeld, Nachfeld and Satzklammer",
+   "can_do_en": "Can structure main clauses using the Vorfeld, the Satzklammer and the Nachfeld.",
+   "example": "Sie hat dem Kollegen ein Buch geschenkt, das sie selbst liebt.",
+   "example_en": "She gave her colleague a book that she herself loves.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Vorfeld + finites Verb + Mittelfeld + Partizip/Infinitiv (Klammer) + Nachfeld",
+   "mistakes": [
+    {
+     "wrong": "Gestern sie hat ihrer Schwester ein Buch geschenkt.",
+     "right": "Gestern hat sie ihrer Schwester ein Buch geschenkt."
+    },
+    {
+     "wrong": "Er hat gelesen das Buch gestern.",
+     "right": "Er hat das Buch gestern gelesen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Dem Kollegen hat sie das Buch gestern gegeben.",
+     "en": "She gave the book to the colleague yesterday."
+    },
+    {
+     "s": "Wir haben lange auf den Bus gewartet, der leider Verspätung hatte.",
+     "en": "We waited a long time for the bus, which unfortunately was late."
+    }
+   ]
+  },
+  {
+   "id": "negation-position-nicht-kein",
+   "level": "B2",
+   "area": "negation",
+   "name": "Stellung der Negation (nicht vor dem negierten Teil, kein)",
+   "can_do_en": "Can place nicht before the negated element and choose kein for indefinite nouns.",
+   "example": "Ich habe nicht heute, sondern erst morgen Zeit.",
+   "example_en": "I do not have time today but only tomorrow.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "nicht + negiertes Satzglied / Satznegation: nicht vor Partizip/Verbzusatz / kein + Nomen",
+   "mistakes": [
+    {
+     "wrong": "Ich habe gesehen nicht den Film.",
+     "right": "Ich habe den Film nicht gesehen."
+    },
+    {
+     "wrong": "Wir haben nicht Zeit für einen Urlaub.",
+     "right": "Wir haben keine Zeit für einen Urlaub."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Das Konzert findet nicht im Park, sondern in der Halle statt.",
+     "en": "The concert does not take place in the park but in the hall."
+    },
+    {
+     "s": "Sie wollte mich nicht stören.",
+     "en": "She did not want to disturb me."
+    }
+   ]
+  },
+  {
+   "id": "focus-particles-sogar-nur-erst-schon",
+   "level": "B2",
+   "area": "adv",
+   "name": "Gradpartikeln sogar, nur, erst, schon, selbst",
+   "can_do_en": "Can use focus particles such as sogar, erst and schon to emphasise or limit an element.",
+   "example": "Sogar der Direktor kam erst um zehn Uhr ins Büro.",
+   "example_en": "Even the director did not come to the office until ten.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Gradpartikel + betontes Satzglied (sogar/nur/erst/schon)",
+   "mistakes": [
+    {
+     "wrong": "Sogar kam der Direktor um zehn Uhr.",
+     "right": "Sogar der Direktor kam um zehn Uhr."
+    },
+    {
+     "wrong": "Er ist schon erst drei Jahre alt.",
+     "right": "Er ist erst drei Jahre alt."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Es ist schon zehn Uhr, und wir haben noch nichts gegessen.",
+     "en": "It is already ten o'clock and we have not eaten anything yet."
+    },
+    {
+     "s": "Nur wenige Gäste sind bis zum Ende geblieben.",
+     "en": "Only a few guests stayed until the end."
+    }
+   ]
+  },
+  {
+   "id": "word-formation-ung-keit-heit",
+   "level": "B2",
+   "area": "word",
+   "name": "Wortbildung: -ung, -keit, -heit and compound nouns",
+   "can_do_en": "Can form abstract nouns with -ung, -keit and -heit and build compound nouns correctly.",
+   "example": "Die Freundlichkeit der Mitarbeiter hat mich wirklich beeindruckt.",
+   "example_en": "The friendliness of the staff really impressed me.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verbstamm + -ung / Adjektiv + -keit/-heit / Bestimmungswort + Grundwort",
+   "mistakes": [
+    {
+     "wrong": "Die Schöne der Landschaft ist atemberaubend.",
+     "right": "Die Schönheit der Landschaft ist atemberaubend."
+    },
+    {
+     "wrong": "Die Entscheidlung wurde gestern getroffen.",
+     "right": "Die Entscheidung wurde gestern getroffen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Die Gesundheit ist wichtiger als der Erfolg.",
+     "en": "Health is more important than success."
+    },
+    {
+     "s": "Die Übersetzung des Textes dauerte drei Stunden.",
+     "en": "The translation of the text took three hours."
+    }
+   ]
+  },
+  {
+   "id": "lassen-perfect-double-infinitive",
+   "level": "B2",
+   "area": "verb",
+   "name": "lassen + Infinitiv in the Perfekt and subordinate clauses (hat ... lassen)",
+   "can_do_en": "Can use lassen with an infinitive in the Perfekt and place the double infinitive correctly.",
+   "example": "Er hat sein Auto reparieren lassen, bevor er in den Urlaub fuhr.",
+   "example_en": "He had his car repaired before he went on holiday.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subj + hat + Infinitiv + lassen / ..., dass + Subj + hat + Infinitiv + lassen",
+   "mistakes": [
+    {
+     "wrong": "Er hat sein Auto reparieren gelassen.",
+     "right": "Er hat sein Auto reparieren lassen."
+    },
+    {
+     "wrong": "Sie sagte, dass sie das Haus hat gebaut lassen.",
+     "right": "Sie sagte, dass sie das Haus hat bauen lassen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ich weiß, dass er sich die Haare hat schneiden lassen.",
+     "en": "I know that he had his hair cut."
+    },
+    {
+     "s": "Wir haben die Kinder nicht allein fahren lassen.",
+     "en": "We did not let the children travel alone."
+    }
+   ]
+  },
+  {
+   "id": "consecutive-final-sodass-damit-um-zu",
+   "level": "B2",
+   "area": "clause",
+   "name": "Consecutive and final clauses: so ... dass, damit, um ... zu",
+   "can_do_en": "Can distinguish consequence with so dass from purpose with damit and um zu.",
+   "example": "Sie sprach so leise, dass niemand sie verstand.",
+   "example_en": "She spoke so quietly that nobody understood her.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "so + Adj, dass + Nebensatz / damit + Nebensatz / um + ... + zu + Infinitiv",
+   "mistakes": [
+    {
+     "wrong": "Ich lerne viel, um dass ich die Prüfung bestehe.",
+     "right": "Ich lerne viel, um die Prüfung zu bestehen."
+    },
+    {
+     "wrong": "Er sprach so schnell, damit niemand ihn verstand.",
+     "right": "Er sprach so schnell, dass niemand ihn verstand."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ich schreibe alles auf, damit ich nichts vergesse.",
+     "en": "I write everything down so that I forget nothing."
+    },
+    {
+     "s": "Sie ging früher los, um den Bus nicht zu verpassen.",
+     "en": "She set off earlier in order not to miss the bus."
+    }
+   ]
+  },
+  {
+   "id": "formal-register-letters-and-emails",
+   "level": "B2",
+   "area": "register",
+   "name": "Formal register: Amtsdeutsch and formal e-mails (Sie, Konjunktiv II politeness)",
+   "can_do_en": "Can write polite formal letters and e-mails with correct address forms and set phrases.",
+   "example": "Hiermit bitte ich Sie höflich, mir die Unterlagen bis Freitag zuzusenden.",
+   "example_en": "I hereby politely ask you to send me the documents by Friday.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Sehr geehrte(r) ... + Sie/Ihr + Konjunktiv II (Ich wäre Ihnen dankbar, wenn ...)",
+   "mistakes": [
+    {
+     "wrong": "Sehr geehrter Herr Müller, ich danke dir für dein Schreiben.",
+     "right": "Sehr geehrter Herr Müller, ich danke Ihnen für Ihr Schreiben."
+    },
+    {
+     "wrong": "Ich wäre Ihnen dankbar, wenn Sie mir bald antwortet.",
+     "right": "Ich wäre Ihnen dankbar, wenn Sie mir bald antworten würden."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Anbei sende ich Ihnen die gewünschten Dokumente zur Durchsicht.",
+     "en": "Enclosed I am sending you the requested documents for review."
+    },
+    {
+     "s": "Für Rückfragen stehe ich Ihnen gerne zur Verfügung.",
+     "en": "I am happy to answer any queries you may have."
+    }
+   ]
+  },
+  {
+   "id": "als-wenn-ob-falls-distinction",
+   "level": "B2",
+   "area": "clause",
+   "name": "Difference between als, wenn, ob and falls",
+   "can_do_en": "Can choose correctly between als, wenn, ob and falls in subordinate clauses.",
+   "example": "Als ich ein Kind war, fuhren wir jeden Sommer ans Meer.",
+   "example_en": "When I was a child we went to the sea every summer.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "als = einmalig in der Vergangenheit / wenn = wiederholt oder Gegenwart/Zukunft / ob = indirekte Frage / falls = Bedingung",
+   "mistakes": [
+    {
+     "wrong": "Wenn ich gestern nach Hause kam, war es dunkel.",
+     "right": "Als ich gestern nach Hause kam, war es dunkel."
+    },
+    {
+     "wrong": "Ich weiß nicht, wenn er kommt.",
+     "right": "Ich weiß nicht, ob er kommt."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Wenn ich Zeit habe, gehe ich jeden Abend schwimmen.",
+     "en": "Whenever I have time, I go swimming every evening."
+    },
+    {
+     "s": "Ich weiß nicht, ob sie morgen kommt.",
+     "en": "I do not know whether she is coming tomorrow."
+    }
+   ]
+  }
+ ]
+}
