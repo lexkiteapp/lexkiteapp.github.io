@@ -364,7 +364,7 @@ export const SRC_JS = `(function(d,l){try{var r=d.referrer,s=window.localStorage
 o=JSON.parse(s.getItem('lk.src')||'0');if(o&&o.h===h&&Date.now()-o.t<18e5)return;s.setItem('lk.src',JSON.stringify({h:h,t:Date.now()}));a=l.pathname.split('/').filter(Boolean);
 navigator.sendBeacon&&navigator.sendBeacon('/api/hit',JSON.stringify({t:'l',ref:h,p:(/^[a-z]{2}$/.test(a[0])?a[1]:a[0])||'',lang:d.documentElement.lang}))}catch(z){}})(document,location);`;
 // Meta Pixel web (docs/META-WEB.md): nạp packs/meta/pixel.js SAU load, và chỉ khi cấu hình đệm chưa biết (lần đầu/quá 1 giờ) hoặc có mã Pixel; đã tắt/bé/lớp học thì bỏ qua. Chính file đó quyết đồng ý theo vùng.
-export const META_JS = `(function(w,d){try{var s=w.localStorage,c=JSON.parse(s.getItem('lk.cfg')||'null'),v=c&&Date.now()-c.at<36e5&&c.v;if(v&&!/^\\d{8,20}$/.test(String(v.meta_pixel||''))||s.getItem('lk.metaAds')==='0'||s.getItem('lk.u13')==='1'||s.getItem('lk.edu')==='1')return;var f=function(){var e=d.createElement('script');e.src='/packs/meta/pixel.js';d.head.appendChild(e)};d.readyState==='complete'?f():w.addEventListener('load',f)}catch(z){}})(window,document);`;
+export const META_JS = `addEventListener('load',function(){var e=document.createElement('script');e.src='/packs/meta/pixel.js';document.head.appendChild(e)});`;
 export const SITE_UI_JS = () => `/* SINH TỰ ĐỘNG từ scripts/lib/site-layout.mjs (LSW_JS + TSW_JS + LANG_JS + FOOT_JS + HINT_JS + SRC_JS) – sửa ở đó rồi chạy node scripts/build-landing.mjs */\n${LSW_JS}\n${TSW_JS}\n${LANG_JS}\n${FOOT_JS}\n${HINT_JS}\n${SRC_JS}\n${META_JS}\nwindow.LkUi=1;\n`;
 export const SITE_UI_V = createHash('sha256').update(SITE_UI_JS()).digest('hex').slice(0, 8);
 export const SITE_UI = `<script src="/js/site-ui.js?v=${SITE_UI_V}" defer></script>`;

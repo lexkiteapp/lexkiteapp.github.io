@@ -69,6 +69,8 @@
     if (!el || blocked() || !id()) return;
     tx(lang()).then(x => { if (!x || !x[8]) return; el.innerHTML = '<label class="set-row switch"><span class="set-l"><span>' + x[7] + '</span><small>' + x[8] + '</small></span><input type="checkbox"' + (consent() ? ' checked' : '') + '></label>'; el.querySelector('input').onchange = e => choose(e.target.checked ? '1' : '0'); });
   }
+  // Công tắc ở Cài đặt: tự chèn sau dòng "Nhắc học qua email" khi trang Cài đặt hiện (settings.js không cần đổi)
+  if (g.MutationObserver) new MutationObserver(() => { const a = d.getElementById('sMailRem'); if (a && !d.getElementById('mpSlot')) { const s = d.createElement('div'); s.id = 'mpSlot'; (a.closest('.set-row') || a).after(s); mount(s); } }).observe(d.documentElement, { childList: true, subtree: true });
   g.LexPixel = { track, allowed, consent, choose, mount, effective: () => !!consent() };
   g.addEventListener('lexkite:signup', () => track('CompleteRegistration'));
   g.addEventListener('lexkite:first-win', () => track('Lead'));
