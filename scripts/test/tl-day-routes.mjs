@@ -3,6 +3,7 @@
 // Thêm ngôn ngữ đích mới có `home` mà quên nối vào hub → đỏ ở đây. Render thật từng route: es-path.mjs / fr-path.mjs (jsdom) + ảnh CI tlpath-shots.yml. 0 mạng.
 import fs from 'node:fs';
 import { DAY_UI } from '../target/path-lib.mjs';
+import { appSrc } from './lib/app-src.mjs';
 let n = 0, fails = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.error('  ✗ ' + m); } };
 const rd = f => fs.readFileSync(f, 'utf8');
 const tgt = rd('web/js/target.js'), ui = rd('web/cpack/es-app/day-ui.js'), bun = rd('web/js/bundles.js'), study = rd('web/js/study.js');
@@ -24,7 +25,7 @@ for (const tl of TLS) {
 ok(!/class="chip[^"]*"[^>]*href="\$\{home\(\)\}\?d=/.test(ui) && /class="tp-ring"|tp-ring/.test(ui) && /details class="tp-w/.test(ui), 'day-ui.js: hub dùng hero vòng tiến độ + tuần <details>, không còn lưới ô cũ');
 ok(/'css\/tlpath\.css'/.test(ui) && fs.existsSync('web/css/tlpath.css'), 'hub tải css/tlpath.css (token --st-* + --sp/--r/--fs)');
 // Khung CHUNG với Hôm nay tiếng Anh (owner 05/12): hub gọi App.todayTL (ux1.js), App.todayTL và home2 gắn qua CÙNG mountToday (không bản song song); lộ trình ngày không phải màn focus; icon design system thay emoji
-const ux = rd('web/js/ux1.js'), app = rd('web/js/app.js');
+const ux = rd('web/js/ux1.js'), app = appSrc();
 ok(/App\.todayTL\(\{/.test(ui) && /App\.need\('u1home'\)/.test(ui), 'day-ui.js: hub vẽ bằng App.todayTL (khung Hôm nay tiếng Anh), nạp gói u1home');
 ok((ux.match(/mountToday\(/g) || []).length === 3 && /const d = Object\.assign\(b, o,[^;]*noEx: 1[^;]*\); tlD = \[tok, d\]; rail\(\);[^\n]*\n\s*return mountToday\(d,/.test(ux) && /App\.todayTL = async/.test(ux) && (ux.match(/ST2\.mount\(view, k, d, null\)/g) || []).length === 1, 'ux1.js: home2 + App.todayTL dùng chung mountToday (một chỗ ST2.mount Hôm nay)');
 ok(/name === 'practice' && \/\^\[a-z\]\{2\}d\$\/\.test\(arg \|\| ''\)\)\) return 'home'/.test(ux), 'ux1.js tabOf: lộ trình ngày (#/practice/<tl>d) là tab Hôm nay (thanh bên/thanh tab sáng Hôm nay, không phải Từ vựng)');

@@ -3,8 +3,9 @@
 // Cổng: header()/draw() chỉ chạy khi khung trang bộ từ còn (không ném lỗi), và onclick không giả định #addAll còn tồn tại.
 //   node scripts/test/topic-leave.mjs
 import fs from 'node:fs';
+import { appSrc } from './lib/app-src.mjs';
 let n = 0, fails = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', m); } };
-const app = fs.readFileSync('web/js/app.js', 'utf8');
+const app = appSrc();
 const hd = app.indexOf("const header = () => {"), hdEnd = app.indexOf('const draw = () => {', hd);
 const head = app.slice(hd, hdEnd);
 ok(hd > 0 && /const m = missing\(\)\.length, tc = \$\('#tCount'\), b = \$\('#addAll'\);\s*\n\s*if \(!tc \|\| !b\) return;/.test(head), 'header(): lấy #tCount/#addAll rồi thoát nếu đã rời trang (không ghi textContent vào null)');
