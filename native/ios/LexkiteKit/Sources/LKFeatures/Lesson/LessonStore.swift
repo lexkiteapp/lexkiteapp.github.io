@@ -59,7 +59,7 @@ public enum LessonStore {
                       let old = try? JSONDecoder().decode(SRSCard.self, from: srsJSON.data) else { continue }
                 let next = SRS(calendar: calendar).review(old, grade: r.grade, now: Int64(ms))
                 guard let data = try? JSONEncoder().encode(next), let j = try? JSON.parse(data) else { continue }
-                card["srs"] = j; card["mod"] = .number(ms)
+                card["srs"] = j; card["rl"] = Vocab.reviewLog(card["rl"], grade: r.grade, now: Int64(ms)); card["mod"] = .number(ms)
                 doc.cards[key] = card
             }
             doc.game = reward(doc.game, xp: xp, spoken: spoken, perfect: perfect, day: day)

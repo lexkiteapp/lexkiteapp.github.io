@@ -4,12 +4,17 @@ import com.lexkite.app.core.RewardRules
 import com.lexkite.app.core.SRS
 import com.lexkite.app.core.sync.Js
 import kotlinx.serialization.json.JsonNull
+import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject
 import java.text.Normalizer
 import kotlin.math.floor
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.random.Random
+
+/** core.js SRS.log – review log (card.rl): seconds*4 + grade, newest 50 */
+internal fun reviewLog(cur: JsonElement?, grade: Int, now: Long): kotlinx.serialization.json.JsonArray =
+    kotlinx.serialization.json.JsonArray((((cur as? kotlinx.serialization.json.JsonArray) ?: emptyList<JsonElement>()) + kotlinx.serialization.json.JsonPrimitive(now / 1000 * 4 + grade)).takeLast(50))
 
 /** #/review: queue building, the grading session (incl. undo) and the typing/listening modes. Port of web/js/study.js (buildQueue/grade/undo/reviewDone) + study-modes.js. */
 object Review {
@@ -62,7 +67,7 @@ object Review {
         val total = queue.size
         var reverse = false
         val finished get() = queue.isEmpty()
-        private class Snap(val key: String, val srs: JsonObject?, val queue: List<String>, val done: Int, val again: Int, val missed: List<String>, val wasNew: Boolean, val g: Int, val xp: Int)
+        private class Snap(val key: String, val srs: JsonObject?, val queue: List<String>, val done: Int, val again: Int, val missed: List<String>, val wasNew: Boolean, val g: Int, val xp: Int, val rl: JsonElement?)
         private var last: Snap? = null
         val canUndo get() = last != null
 
@@ -73,9 +78,9 @@ object Review {
             val s = c.go("srs")
             val wasNew = CardMath.srsOf(c).let { it.gn("reps") == 0.0 && !it.gt("last") }
             val gained = RewardRules.xp("card", isNew = wasNew, again = grade == 0)
-            val snap = Snap(key, s, queue.toList(), done, again, missed.toList(), wasNew, grade, gained)
+            val snap = Snap(key, s, queue.toList(), done, again, missed.toList(), wasNew, grade, gained, c["rl"])
             val ns = CardMath.srsJson(s, engine.review(CardMath.srsCard(s, now), grade, now))
-            cards[key] = c.cp("srs" to ns, "mod" to now)
+            cards[key] = c.cp("srs" to ns, "rl" to reviewLog(c["rl"], grade, now), "mod" to now)
             stats = VStats.logReview(stats, wasNew, now)
             xp += gained; last = snap; g[grade]++
             queue.removeAt(0); done++
@@ -87,7 +92,7 @@ object Review {
         /** Undo the LAST grade, once. Returns what to take back from the game engine ([undoGame]), or null. */
         fun undo(now: Long): Reward? {
             val l = last ?: return null; last = null
-            cards[l.key]?.let { cards[l.key] = it.cp("srs" to (l.srs ?: Absent), "mod" to now) }
+            cards[l.key]?.let { cards[l.key] = it.cp("srs" to (l.srs ?: Absent), "rl" to (l.rl ?: Absent), "mod" to now) }
             queue.clear(); queue.addAll(l.queue); done = l.done; again = l.again; missed.clear(); missed.addAll(l.missed); xp = max(0, xp - l.xp)
             if (g[l.g] > 0) g[l.g]--
             stats = VStats.unlogReview(stats, l.wasNew, now)
