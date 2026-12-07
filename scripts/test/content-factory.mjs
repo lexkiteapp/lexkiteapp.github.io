@@ -156,5 +156,18 @@ const mk = { ...MQ, seeds: () => [mseed] };
   for (const d of new Set(L)) t(fs.existsSync(root + d), `gom lô: git add '${d}' không tồn tại`);
 }
 
+// P1 – bước âm trong luồng: chỉ câu do lô thêm mới tính; workflow có đủ bước (snapshot trước merge, dựng + cổng độ to + chỉ mục + verify trước npm test)
+{
+  const { newlyMissing, missingKeys } = await import('../factory/audio.mjs');
+  t(JSON.stringify(newlyMissing(['a', 'b'], ['a', 'b', 'c', 'd'])) === '["c","d"]', 'audio: câu thiếu sẵn ở main không tính cho lô');
+  t(newlyMissing([], []).length === 0 && newlyMissing(['a'], ['a']).length === 0, 'audio: không câu mới → 0');
+  const jobs = new Map([['k1', { voice: 'v', text: 'x' }], ['k2', { voice: 'v', text: 'y' }]]);
+  t(JSON.stringify(missingKeys({ jobs, have: new Set(['k1']), out: '/nonexistent' })) === '["k2"]', 'audio: khóa đã có trong chỉ mục không thiếu');
+  const wf = fs.readFileSync('.github/workflows/content-factory.yml', 'utf8'), at = k => wf.indexOf(k);
+  const seq = ['audio.mjs snapshot', 'merge.mjs out/factory', 'audio.mjs count', 'audio.mjs render', 'loudness.mjs gate', 'gen-audio.mjs --index-only', 'audio.mjs verify', 'npm ci --no-audit'];
+  t(seq.every(k => at(k) > 0) && seq.every((k, i) => !i || at(k) > at(seq[i - 1])), 'content-factory.yml: thứ tự âm snapshot → merge → count → render → cổng độ to → chỉ mục → verify → npm test');
+  t(/Cổng độ to[^\n]*không nới/.test(wf) || /−16 LUFS/.test(wf), 'content-factory.yml: cổng độ to −16 LUFS');
+}
+
 if (bad) { console.error(`✗ content-factory: ${bad} lỗi`); process.exit(1); }
 console.log('✓ content-factory: lõi + comm/functions + grammar/mcq (pool giả, apply vào thư mục tạm)');
