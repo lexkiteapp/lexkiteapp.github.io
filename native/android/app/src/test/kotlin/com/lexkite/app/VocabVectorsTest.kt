@@ -116,7 +116,7 @@ class VocabVectorsTest {
         WritingData(w.a("ideas").map { it.jsonObject }, w.a("letters").map { it.jsonObject }, w.a("paraphrase").map { it.jsonArray.let { p -> p[0].s() to p[1].s() } }, w.a("models").map { it.jsonObject },
             w.a("prompts").map { it.jsonObject }, w.a("task1").map { it.jsonObject }) } }
     private val usage: Usage by lazy {
-        val files = File(web, "js/usage").listFiles()!!.sortedBy { it.name }.map { it.readText() }
+        val files = File(web, "cpack/usage").listFiles()!!.sortedBy { it.name }.map { it.readText() }
         Usage.fromScripts(files, File(web, "js/usage-index.js").readText(), verbs)
     }
     private val writing: WritingData by lazy {
