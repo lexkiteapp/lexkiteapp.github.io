@@ -1,0 +1,37 @@
+# 🖼️ Ảnh trước/sau màn kết bài D2 (khối "Ngày mai" + xin nhắc). Nhánh artifact-only d2-shots* (không PR). Hermetic. Artifact 7 ngày.
+name: D2 shots
+on:
+  workflow_dispatch:
+  push:
+    branches: ['d2-shots*']
+permissions:
+  contents: read
+  actions: write
+  checks: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
+  cancel-in-progress: false
+jobs:
+  shots:
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: ./.github/actions/playwright-cache
+        with: { browsers: '--with-deps chromium' }
+      - name: Playwright
+        run: |
+          npm i --no-save --no-audit --no-fund playwright@1.48.2
+          bash scripts/ci/pw-install.sh --with-deps chromium
+      - uses: ./.github/actions/apt
+        with: { packages: imagemagick fonts-noto-color-emoji fonts-noto-core }
+      - name: Chụp trước/sau
+        run: |
+          git worktree add -q /tmp/before origin/main
+          node scripts/test/d2-shots.mjs web /tmp/before/web out/d2-shots
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: d2-shots, path: out/d2-shots, retention-days: 7 }
