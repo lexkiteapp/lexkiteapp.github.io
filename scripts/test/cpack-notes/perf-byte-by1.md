@@ -1,0 +1,2 @@
+cpack-extra: 253000
+BY1 (docs/plans/byte-relief.md): web/js/readtest/* (21 tệp, 561.787 B đề Reading IELTS + giải thích) chuyển nguyên văn sang web/cpack/readtest/ (git mv, không đổi nội dung/hành vi; gói `mock` đã tải lười). web/cpack tăng 561.787 B so với mốc main, tổng web/cpack sau gộp main = 21.564.739 B vs mốc bot (20.912.115, chậm vài lần gộp) + 400.000 → vượt 252.624 B (561.787 B của BY1 + ~90.8 KB dữ liệu PR khác đã gộp, mốc sẽ được bot nâng); web/js giảm cùng số byte (totalJs 7.441.000 → 7.028.951 = đo mới 6.878.951 + 150.000). Tổng byte kho không đổi.
