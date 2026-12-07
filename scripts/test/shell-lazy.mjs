@@ -25,6 +25,7 @@ const LAZY = [
   { file: 'js/dict-page.js', bundle: 'dictp', routes: ['dict'] },
   { file: 'js/league.js', bundle: 'league', routes: ['league'] },
   { file: 'js/deck-page.js', bundle: 'deckp', routes: ['deck'] },
+  { file: 'js/library-page.js', bundle: 'libp', routes: ['library', 'topic'] },
   { file: 'js/stats-page.js', bundle: 'statsp', routes: ['stats'] }, // 06/11: Tiến độ & huy hiệu + thời điểm vàng/tuần này/cấp độ nhớ
 ];
 for (const L of LAZY) {
