@@ -8,6 +8,7 @@
 // Nguồn câu = scripts/sentence-audio/corpus.mjs (một nguồn với audio.yml). Độ to −16 LUFS ±1 LU: workflow chạy scripts/audio/loudness.mjs normalize + gate (chuẩn không nới).
 // Câu cũ đang thiếu giọng ở main KHÔNG tính (đó là việc của audio.yml đêm) – chỉ câu do lô này thêm.
 import fs from 'node:fs';
+import { isMain } from '../lib/is-main.mjs';
 import { createRequire } from 'node:module';
 import { execFileSync } from 'node:child_process';
 import { collect } from '../sentence-audio/corpus.mjs';
@@ -22,7 +23,7 @@ export function missingKeys({ jobs = collect().jobs, have = readIndex().have, ou
 export const newlyMissing = (before, now) => { const b = new Set(before); return now.filter(k => !b.has(k)); };
 
 const A = process.argv.slice(2), cmd = A[0], file = A[1], opt = (k, d) => { const i = A.indexOf('--' + k); return i >= 0 ? A[i + 1] : d; };
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (isMain(import.meta.url)) {
   if (!['snapshot', 'count', 'render', 'verify'].includes(cmd) || !file) { console.error('dùng: audio.mjs snapshot|count|render|verify <before.json> [--max N]'); process.exit(2); }
   if (cmd === 'snapshot') { fs.mkdirSync(file.replace(/\/[^/]+$/, '') || '.', { recursive: true }); fs.writeFileSync(file, JSON.stringify(missingKeys())); console.log(`factory/audio: ${JSON.parse(fs.readFileSync(file, 'utf8')).length} câu đang thiếu giọng (không tính cho lô)`); process.exit(0); }
   const before = JSON.parse(fs.readFileSync(file, 'utf8')), { jobs } = collect(), fresh = newlyMissing(before, missingKeys({ jobs }));
