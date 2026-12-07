@@ -35,23 +35,26 @@
   const endRoot = () => document.querySelector('#lsn[data-lesson-done]');
   const whenEnd = () => new Promise(res => { const r = endRoot(); if (r) return res(r); const mo = new MutationObserver(() => { const x = endRoot(); if (x) { mo.disconnect(); res(x); } }); mo.observe(App.view || document.body, { childList: true, subtree: true }); setTimeout(() => { mo.disconnect(); res(null); }, 300e3); });
 
+  // Gọn (≤ ~⅓ chiều cao cũ): 3 việc đã xong = 3 chip một hàng (xuống dòng khi hẹp), "Ngày mai" = tên + 3 từ cùng một hàng, hỏi quyền = 1 dòng + 2 nút
   const S = {
-    card: 'display:flex;flex-direction:column;gap:var(--sp-3,.75rem);padding:var(--sp-4,1rem);border:2px solid var(--line);border-radius:var(--r-lg);background:var(--surface);box-shadow:0 3px 0 0 var(--ledge);color:var(--text)',
-    h: 'margin:0;font-size:12px;line-height:16px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)',
-    li: 'display:flex;align-items:center;gap:.5rem;font-size:15px;line-height:20px;font-weight:700;color:var(--heading)',
-    ic: 'font-size:18px;color:var(--done)',
-    chip: 'display:inline-flex;align-items:center;min-height:32px;padding:0 .75rem;border:1px solid var(--line-2);border-radius:var(--r-pill);background:var(--chip);font-size:14px;font-weight:700;color:var(--done-ink)',
-    btn: 'flex:1;min-height:44px;padding:0 1rem;border-radius:var(--r-md);font:inherit;font-size:15px;font-weight:800;cursor:pointer',
+    card: 'display:flex;flex-direction:column;gap:var(--sp-2,.5rem);padding:var(--sp-3,.75rem);border:2px solid var(--line);border-radius:var(--r-lg);background:var(--surface);box-shadow:0 3px 0 0 var(--ledge);color:var(--text)',
+    h: 'margin:0;font-size:11px;line-height:14px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)',
+    row: 'display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .375rem;margin:0;padding:0;list-style:none',
+    li: 'display:inline-flex;align-items:center;gap:.25rem;min-height:28px;padding-inline:.5rem .625rem;border:1px solid var(--line-2);border-radius:var(--r-pill);font-size:13px;line-height:16px;font-weight:700;color:var(--heading)',
+    ic: 'font-size:16px;color:var(--done)',
+    chip: 'display:inline-flex;align-items:center;min-height:28px;padding:0 .625rem;border:1px solid var(--line-2);border-radius:var(--r-pill);background:var(--chip);font-size:13px;font-weight:700;color:var(--done-ink)',
+    btn: 'flex:1;min-height:44px;padding:0 .75rem;border-radius:var(--r-md);font:inherit;font-size:15px;font-weight:800;cursor:pointer',
   };
   const BTN_Y = S.btn + ';border:0;background:linear-gradient(90deg,var(--cta-2),var(--cta-1));color:var(--cta-ink);box-shadow:0 3px 0 0 var(--cta-lip)', BTN_N = S.btn + ';border:2px solid var(--line-2);background:transparent;color:var(--heading)';
+  const iso = v => '\u2068' + v + '\u2069'; // cô lập hướng chữ (như <bdi>): số/đơn vị không đảo dấu ":" trong câu RTL
 
   // 3 việc đã xong – đọc từ chính màn kết (cùng số, cùng định dạng theo ngôn ngữ)
   const done3 = root => {
     const tile = i => { const e = root.querySelector('.lsn-tiles > div:nth-child(' + i + ')'); return e && !e.hidden ? (e.firstElementChild && e.firstElementChild.textContent || '').trim() : ''; };
     const w = parseInt(tile(4), 10), acc = num('lk.lsn.acc', -1), mins = tile(3), out = [];
-    out.push(w > 0 ? t('Từ mới đã học: {n}', { n: w }) : t('Hoàn thành một bài học'));
-    if (acc >= 0 && acc <= 100) out.push(t('Trả lời đúng: {a}%', { a: acc }));
-    if (mins) out.push(t('Thời gian học: {m}', { m: mins }));
+    out.push(w > 0 ? t('Từ mới đã học: {n}', { n: iso(w) }) : t('Hoàn thành một bài học'));
+    if (acc >= 0 && acc <= 100) out.push(t('Trả lời đúng: {a}%', { a: iso(acc) }));
+    if (mins) out.push(t('Thời gian học: {m}', { m: iso(mins) }));
     return out;
   };
 
@@ -64,15 +67,15 @@
     const cta = root.querySelector('.lsn-cta'); if (!cta || !cta.parentNode) return false;
     const ic = '<span class="material-symbols-outlined" style="' + S.ic + '" aria-hidden="true">check_circle</span>';
     const sec = document.createElement('section'); sec.className = 'lsn-d2'; sec.setAttribute('aria-labelledby', 'd2Tm'); sec.style.cssText = S.card;
-    sec.innerHTML = '<h2 style="' + S.h + '">' + esc(t('Hôm nay bạn đã làm được')) + '</h2><ul style="list-style:none;margin:0;padding:0;display:grid;gap:.375rem">' + done3(root).map(x => '<li style="' + S.li + '">' + ic + '<span>' + esc(x) + '</span></li>').join('') + '</ul>' +
-      '<div style="border-top:1px solid var(--line);padding-top:var(--sp-3,.75rem);display:grid;gap:.5rem"><h2 id="d2Tm" style="' + S.h + '">' + esc(t('Ngày mai')) + '</h2><div style="font-size:18px;line-height:24px;font-weight:800;color:var(--heading)">' + esc(T.name) + '</div>' +
-      '<div style="font-size:13px;color:var(--muted)">' + esc(t('Bạn sẽ gặp các từ:')) + '</div><div style="display:flex;flex-wrap:wrap;gap:.375rem" lang="en">' + T.words.map(w => '<span style="' + S.chip + '">' + esc(w) + '</span>').join('') + '</div></div>';
+    sec.innerHTML = '<h2 style="' + S.h + '">' + esc(t('Hôm nay bạn đã làm được')) + '</h2><ul style="' + S.row + '">' + done3(root).map(x => '<li style="' + S.li + '">' + ic + '<span dir="auto">' + esc(x) + '</span></li>').join('') + '</ul>' +
+      '<div style="border-top:1px solid var(--line);padding-top:var(--sp-2,.5rem);display:grid;gap:.25rem"><h2 id="d2Tm" style="' + S.h + '">' + esc(t('Ngày mai')) + '</h2><div style="display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .5rem"><span style="font-size:16px;line-height:24px;font-weight:800;color:var(--heading)">' + esc(T.name) + '</span>' +
+      '<span style="display:flex;flex-wrap:wrap;gap:.25rem" lang="en" role="group" aria-label="' + esc(t('Bạn sẽ gặp các từ:')) + '">' + T.words.map(w => '<span style="' + S.chip + '">' + esc(w) + '</span>').join('') + '</span></div></div>';
     cta.parentNode.insertBefore(sec, cta);
     // Xin quyền SAU khi khối đã hiện (đếm ask_show đúng lúc người học thấy): null = không hỏi (đã cho phép/chặn, hoặc chưa đến hạn hỏi lại)
     const ask = h && h.ask ? await h.ask().catch(() => null) : null;
     if (ask && sec.isConnected) {
-      const box = document.createElement('div'); box.className = 'lsn-d2a'; box.style.cssText = 'border-top:1px solid var(--line);padding-top:var(--sp-3,.75rem);display:grid;gap:.5rem';
-      box.innerHTML = '<div style="font-size:15px;font-weight:700;color:var(--heading)">' + esc(t('Nhắc bạn quay lại vào ngày mai?')) + '</div><div style="font-size:13px;color:var(--muted)">' + esc(t('Tối đa 1 lần mỗi ngày, tắt bất cứ lúc nào.')) + '</div>' +
+      const box = document.createElement('div'); box.className = 'lsn-d2a'; box.style.cssText = 'border-top:1px solid var(--line);padding-top:var(--sp-2,.5rem);display:grid;gap:.375rem';
+      box.innerHTML = '<div style="font-size:15px;line-height:20px;font-weight:700;color:var(--heading)">' + esc(t('Nhắc bạn quay lại vào ngày mai?')) + ' <span style="font-size:12px;font-weight:600;color:var(--muted)">' + esc(t('Tối đa 1 lần mỗi ngày, tắt bất cứ lúc nào.')) + '</span></div>' +
         '<div style="display:flex;gap:.5rem"><button type="button" id="d2Y" style="' + BTN_Y + '">' + esc(t('Có, nhắc mình')) + '</button><button type="button" id="d2N" style="' + BTN_N + '">' + esc(t('Để sau')) + '</button></div>';
       sec.appendChild(box);
       const close = () => { if (box.isConnected) box.remove(); };
