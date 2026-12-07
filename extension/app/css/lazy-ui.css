@@ -28,7 +28,7 @@
 .stage-lv { opacity: .9; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
 .stage-cando { margin-top: .45rem; padding-top: .45rem; border-top: 1px solid rgba(255,255,255,.22); font-weight: 600; }
 .dp-stage > .stage-rp { margin: .5rem .6rem 0; } .stage-rp { display: inline-flex; align-items: center; min-height: 44px; margin-top: .5rem; background: var(--surface); color: var(--text); text-decoration: none; font-weight: 700; }
-.node-wrap.cur { margin-top: 1.5rem; }
+.node-wrap.cur { margin-top: var(--sp-5); }
 .path-cta { max-width: 640px; margin: .2rem auto 0; }
 .unit-step .us-em { font-size: 1.4rem; width: 44px; height: 44px; flex: none; border-radius: 12px; display: grid; place-items: center; background: var(--surface-2); }
 .tl-lab { font: 700 12px var(--font); fill: var(--text); } .tl-ax { font: 700 10px var(--font); fill: var(--muted); letter-spacing: .06em; } .tl-now { font: 800 11px var(--font); fill: var(--again); }
@@ -59,7 +59,7 @@ body.cbt-mode .view { max-width: none; padding: 0; }
 .ch-map-t { font: 800 14px var(--font); fill: var(--text); } .ch-map-f { fill: var(--surface); stroke: var(--line); }
 .ch-road { fill: var(--surface-3); } .ch-road-t { font: 700 11px var(--font); fill: var(--text); letter-spacing: .04em; }
 .pstep { flex: none; background: var(--surface); border: 2px solid var(--line); border-radius: 12px; padding: .6rem; font-size: .88rem; font-weight: 600; position: relative; }
-.pnum { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--primary); color: var(--primary-ink); font-size: .75rem; margin-right: .3rem; }
+.pnum { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--primary); color: var(--primary-ink); font-size: var(--fs-xs); margin-right: .3rem; }
 .stepdot { flex: 1; min-width: 74px; display: flex; flex-direction: column; align-items: center; gap: .2rem; border: 0; background: transparent; cursor: pointer; color: var(--muted); font-weight: 700; }
 .stepdot span { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--surface-2); font-size: 1.1rem; border: 2px solid var(--line); }
 .stepdot small { font-size: .68rem; line-height: 1.2; max-width: 100%; text-align: center; text-wrap: balance; overflow-wrap: break-word; }
@@ -87,7 +87,7 @@ body.cbt-mode .view { max-width: none; padding: 0; }
 .lplayer { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; position: sticky; top: 64px; z-index: 5; margin: 1rem 0; }
 .lplayer select { border: 1px solid var(--line); border-radius: 10px; padding: .45rem .5rem; background: var(--surface); color: inherit; font: inherit; }
 .lnow { margin-left: auto; }
-.lgrid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+.lgrid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: var(--sp-4); align-items: start; }
 @media (max-width: 900px) { .lgrid { grid-template-columns: minmax(0, 1fr); } .lnow { margin-left: 0; width: 100%; }
 }
 .tl.has-ev { background: rgba(250, 204, 21, .16); }
@@ -352,7 +352,7 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 .exam-opt .em { font-size: var(--fs-lg); }
 .exam-opt small { display: block; color: var(--muted); font-size: var(--fs-sm); margin-top: var(--sp-1); }
 .exam-opt .tick { margin-left: auto; color: var(--primary); font-weight: 800; }
-.v2s-library button.tactile-btn.shrink-0 { min-height: 44px; margin-block: -4px; }
+.v2s-library button.tactile-btn.shrink-0 { min-height: 44px; margin-block: calc(var(--sp-1) * -1); }
 .ltrans { position: sticky; top: 140px; max-height: calc(100vh - 160px); overflow: auto; }
 .hero-main .hero-chip { background: var(--on-hero-bg); color: var(--on-hero); }
 .hero-avatar { width: 72px; height: 72px; font-size: var(--fs-xl); background: var(--on-hero-bg); }
@@ -434,8 +434,8 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 /* Nút chính luôn ở màn đầu: thanh hành động dính đáy (Phòng viết, bài ngữ pháp từng bước) – audit 6/12 cta-fold */
 .gr-nav, .wr-bar { position: sticky; bottom: max(var(--sp-2), env(safe-area-inset-bottom)); z-index: 5; padding: var(--sp-2) 0; background: var(--bg); }
 .wr-bar { background: var(--surface); }
-.deck-row { display: grid; grid-template-columns: 46px 1.1fr 1.7fr auto auto; gap: .9rem; align-items: center; padding: .75rem .2rem; border-bottom: 1px solid var(--line); }
-.deck-row .em { font-size: 1.4rem; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--surface-2); overflow: hidden; }
+.deck-row { display: grid; grid-template-columns: 46px 1.1fr 1.7fr auto auto; gap: .9rem; align-items: center; padding: var(--sp-3) .2rem; border-bottom: 1px solid var(--line); }
+.deck-row .em { font-size: 1.4rem; width: 44px; height: 44px; border-radius: var(--r-sm); display: grid; place-items: center; background: var(--surface-2); overflow: hidden; }
 .deck-row .em img { width: 100%; height: 100%; object-fit: cover; }
 @media (max-width: 900px) {
   .deck-row { grid-template-columns: 40px minmax(0, 1fr) auto; }
