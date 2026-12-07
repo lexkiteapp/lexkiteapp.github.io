@@ -52,8 +52,8 @@ Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['
 14. `functions/api/admin.js` ←19 · adminAudit,adminCors,ghApi,_resetAdminMem…
 15. `scripts/lexicon/expand/lib.mjs` ←17 · LANGS,QUEUE,readQ,TOPIC_CHOICES…
 
-## Routes `#/…` → file xử lý (76)
-- `app.js`: contact home library topic welcome
+## Routes `#/…` → file xử lý (75)
+- `app.js`: contact home welcome
 - `call.js`: call
 - `cambridge.js`: cambridge
 - `cbt.js`: cbt
@@ -124,7 +124,7 @@ Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.tests.filter
 - `scripts/blog-listen/` lib.mjs: REPO,PILOT,VOICE,CANDIDATE,voiceOf… →blog-listen.js ←4 (plan.mjs,prune.mjs,render.mjs)
 - `scripts/cdn/` hosts.mjs: ACCOUNT,YEAR,IMMUTABLE,LIBRARY_CC,TYPES… →media-repos.mjs ←5 (creds.mjs,cutover.mjs,kokoro-model.mjs)
 - `scripts/ci/` gh-api.mjs: FLOOR,REPO,isRateLimited,waitSeconds,ghApi →- ←10 (busy-gate.mjs,flake-tracker.mjs,prwatch.mjs) · zombie.mjs: ZOMBIE_MIN,t0,isZombie,MAX_PAGES,listRuns… →- ←5 (busy-gate.mjs,cron-watch.mjs,dispatch-once.mjs)
-- `scripts/content-qa/` gate.mjs →report.js,lib.mjs,lib.mjs ←0 · lib.mjs: CE,VI,SCRIPT,norm,lvOk… →ai-pool.mjs ←7 (gate.mjs,build.mjs,grammar.mjs)
+- `scripts/content-qa/` lib.mjs: CE,VI,SCRIPT,norm,lvOk… →ai-pool.mjs ←7 (gate.mjs,build.mjs,grammar.mjs)
 - `scripts/dict/` build.mjs: QUALITY_MIN,POOL,loadSources,dictPool,enrich… →content.js,lib.mjs,shards.mjs ←4 (build-seo-pages.mjs,links.mjs,metrics.mjs)
 - `scripts/factory/` lib.mjs: STATE,rd,wj,h8,words… →ai-pool.mjs ←7 (bank-rewrite.mjs,judge-bank.mjs,comm.mjs)
 - `scripts/footage/` lib.mjs: ROOT,DEFAULT_ROOT,MANIFEST_NAME,WANT,mimeOf… →library.mjs ←7 (archive.mjs,fetch.mjs,repo-size.mjs)
@@ -141,7 +141,7 @@ Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.tests.filter
 - `web/` sw.js →ads.js,app.js,audio.js ←1 (world-scorecard.mjs)
 - `web/cpack/es-app/` day-ui.js: esDayMark,tlday,esday,frday,ptday… →dy-ar.js,dy-de.js,dy-en.js ←1 (bundles.js)
 - `web/cpack/mediation/` index.js →m01.js,m02.js,m03.js ←1 (bundles.js)
-- `web/js/` admin-chart.js: AdminChart →- ←6 (admin.html,admin-ads.js,admin-growth.js) · admin-sync.js: AdminSync →- ←6 (admin-accounts.js,admin-clips.js,admin-drive.js) · admin.js: AdminSk,AdminUI →admin-accounts.js,admin-ads.js,admin-backlinks.js ←11 (admin.html,admin-backlinks.js,admin-dist.js) · bundles.js →audio-index-1.js,audio-index-2.js,audio-index-3.js ←5 (shards.mjs,bundles.mjs,fmt-registry.mjs) · core.js →app.js ←9 (content-pack.mjs,gen-lesson.mjs,gen-sync.mjs) · game.js →app.js ←5 (game-rules.mjs,route-skel.mjs,web-ref.mjs) · grammar.js: grammar →ar.js,de.js,es.js ←4 (build-icons.mjs,seo-data.mjs,gen-learn.mjs) · roleplay.js: RP,rp,rpTry,roleplay →app.js,sync.js ←5 (client.mjs,gen-speak.mjs,bundles.js) · speaking.js: SPEAK_MORE,speakBank,speakMerge,cleanup,speaking →app.js ←6 (build-samples-en.mjs,build-samples.mjs,seo-data.mjs) · task1.js: TASK1_MORE,task1,cleanup →app.js,assist.js ←5 (build-samples-en.mjs,seo-data.mjs,gen-vocab.mjs) · ui.js →app.js,human.js ←9 (ipa-audit.mjs,gen-audio.mjs,gen-call.mjs) · ux1.js: Ux1,teacherImg,navOf,crumb,afterRoute… →app.js,league.js,common.js ←7 (build-stitch-css.mjs,app.js,bundles.js) · write.js: WRITE_MORE,WRITE_PROMPTS,cleanup,write →app.js,assist.js ←6 (build-samples-en.mjs,build-samples.mjs,seo-data.mjs)
+- `web/js/` admin-chart.js: AdminChart →- ←6 (admin.html,admin-ads.js,admin-growth.js) · admin-sync.js: AdminSync →- ←6 (admin-accounts.js,admin-clips.js,admin-drive.js) · admin.js: AdminSk,AdminUI →admin-accounts.js,admin-ads.js,admin-backlinks.js ←11 (admin.html,admin-backlinks.js,admin-dist.js) · assist.js: Assist →app.js ←4 (ai.js,bundles.js,task1.js) · bundles.js →audio-index-1.js,audio-index-2.js,audio-index-3.js ←5 (shards.mjs,bundles.mjs,fmt-registry.mjs) · core.js →app.js ←9 (content-pack.mjs,gen-lesson.mjs,gen-sync.mjs) · game.js →app.js ←5 (game-rules.mjs,route-skel.mjs,web-ref.mjs) · grammar.js: grammar →ar.js,de.js,es.js ←4 (build-icons.mjs,seo-data.mjs,gen-learn.mjs) · roleplay.js: RP,rp,rpTry,roleplay →app.js,sync.js ←5 (client.mjs,gen-speak.mjs,bundles.js) · speaking.js: SPEAK_MORE,speakBank,speakMerge,cleanup,speaking →app.js ←6 (build-samples-en.mjs,build-samples.mjs,seo-data.mjs) · task1.js: TASK1_MORE,task1,cleanup →app.js,assist.js ←5 (build-samples-en.mjs,seo-data.mjs,gen-vocab.mjs) · ui.js →app.js,human.js ←9 (ipa-audit.mjs,gen-audio.mjs,gen-call.mjs) · ux1.js: Ux1,teacherImg,navOf,crumb,afterRoute… →app.js,league.js,common.js ←7 (build-stitch-css.mjs,app.js,bundles.js) · write.js: WRITE_MORE,WRITE_PROMPTS,cleanup,write →app.js,assist.js ←6 (build-samples-en.mjs,build-samples.mjs,seo-data.mjs)
 - `web/js/call/` lipsync.js: default →- ←7 (call_cues.mjs,cues_cli.mjs,drawn_frames.mjs)
 - `web/js/lib/` qr.js: LKQR →- ←5 (bundles.js,handoff.js,install-sheet.js)
 - `web/js/speak/` data.js →airport-checkin.js,ask-directions.js,bank.js ←3 (gen-speak.mjs,build.mjs,bundles.js)
