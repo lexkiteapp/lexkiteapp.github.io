@@ -71,7 +71,7 @@
      "은",
      "는",
      "를",
-     "에"
+     "을"
     ],
     "en": "My younger sibling goes to school.",
     "why": "동생 ends in a consonant, so the topic marker is 은."
@@ -91,15 +91,15 @@
     "why": "비 ends in a vowel, so the subject marker is 가."
    },
    {
-    "s": "선생님___ 오세요.",
+    "s": "누가 오세요? 선생님___ 오세요.",
     "a": "이",
     "o": [
      "가",
-     "에",
+     "를",
      "이",
-     "를"
+     "은"
     ],
-    "en": "The teacher is coming.",
+    "en": "Who is coming? The teacher is coming.",
     "why": "선생님 ends in a consonant, so the subject marker is 이."
    },
    {
@@ -182,7 +182,7 @@
     "s": "학교___ 가요.",
     "a": "에",
     "o": [
-     "과",
+     "가",
      "이",
      "에",
      "에서"
