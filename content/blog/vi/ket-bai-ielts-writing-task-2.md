@@ -151,7 +151,7 @@ Anh/chị cũng nên nhớ yêu cầu tối thiểu 250 từ của bài. Đoạn
 
 ## Làm ngay trong Lexkite: viết cả bài rồi kiểm tra đoạn kết
 
-Lexkite là ứng dụng học độc lập, không có tài liệu chính thức của IELTS. Các bước sau dùng phòng viết và phần mục tiêu của app:
+Để luyện phần kết bài, anh/chị có thể dùng phòng viết và mục tiêu trong Lexkite, một ứng dụng học độc lập, không phải tài liệu IELTS chính thức:
 
 1. Vào [phòng Writing](/app/#/write), chọn một đề theo chủ đề, xem gợi ý ý tưởng rồi lập dàn ý ngắn.
 2. Viết xong thân bài mới viết kết bài, một đến ba câu, sau đó so với bài mẫu band 8 có chú thích của cùng dạng đề (thêm bài mẫu ở [trang bài mẫu](/samples/)).
