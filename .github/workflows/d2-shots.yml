@@ -30,6 +30,7 @@ jobs:
         with: { packages: imagemagick fonts-noto-color-emoji fonts-noto-core }
       - name: Chụp trước/sau
         run: |
+          node scripts/i18n-pack.mjs >/dev/null   # gói dịch chạy KHÔNG commit trong PR → dựng lại từ i18n/ui để ảnh ar/… ra đúng tiếng
           git worktree add -q /tmp/before origin/main
           node scripts/test/d2-shots.mjs web /tmp/before/web out/d2-shots
       - if: always()
