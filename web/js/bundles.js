@@ -102,11 +102,11 @@
     // 📘 Cách dùng từ (dữ liệu theo nhóm, usage.js tự gọi App.need)
     uidx: ['js/usage-index.js'],
     usage: ['js/i18n/en/usage.js', 'js/choice-kit.js', 'js/usage-core.js', 'js/usage.js'],
-    uP: ['js/usage/prep-adj.js', 'js/usage/prep-verb.js', 'js/usage/prep-noun.js'],
-    uV: ['js/usage/verb.js'],
-    uA: ['js/usage/adv.js'],
-    uS: ['js/usage/struct.js'],
-    uC: ['js/usage/pair.js'],
+    uP: ['cpack/usage/prep-adj.js', 'cpack/usage/prep-verb.js', 'cpack/usage/prep-noun.js'],
+    uV: ['cpack/usage/verb.js'],
+    uA: ['cpack/usage/adv.js'],
+    uS: ['cpack/usage/struct.js'],
+    uC: ['cpack/usage/pair.js'],
     esl: ['js/i18n/en/espr.js', 'js/tlpl.js', 'cpack/tl-placement/es.js'], // 🧭 xếp lớp khóa es (tlpl.js, docs/specs/target-placement.md)
     frl: ['js/i18n/en/espr.js', 'js/tlpl.js', 'cpack/tl-placement/fr.js'], // 🧭 xếp lớp khóa fr (tlpl.js, docs/specs/target-placement.md)
     ptl: ['js/i18n/en/espr.js', 'js/tlpl.js', 'cpack/tl-placement/pt.js'], // 🧭 xếp lớp khóa pt (tlpl.js, docs/specs/target-placement.md)

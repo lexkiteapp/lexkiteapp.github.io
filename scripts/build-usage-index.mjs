@@ -1,4 +1,4 @@
-// 📘 Sinh chỉ mục "Cách dùng từ" (web/js/usage-index.js) từ dữ liệu web/js/usage/*.js:
+// 📘 Sinh chỉ mục "Cách dùng từ" (web/js/usage-index.js) từ dữ liệu web/cpack/usage/*.js:
 //   w: từ → các nhóm có dữ liệu (p giới từ · v mẫu động từ · a trạng từ · s cấu trúc · c dễ nhầm)  ·  id: mã cấu trúc/cặp → nhóm
 // Chỉ mục nhỏ (vài KB) được tải ở #/dict, #/verb, #/fix để biết từ nào có trang "Cách dùng" mà không phải tải cả dữ liệu.
 // Dùng: node scripts/build-usage-index.mjs [--check]   (--check: báo lỗi nếu file đang có khác bản sinh mới – chạy trong scripts/test/usage.mjs)
@@ -7,8 +7,8 @@ import vm from 'node:vm';
 const ctx = { self: {} }; ctx.self = ctx; vm.createContext(ctx);
 const run = f => vm.runInContext(fs.readFileSync(f, 'utf8'), ctx, { filename: f });
 run('web/js/usage-core.js');
-const FILES = fs.readdirSync('web/js/usage').filter(f => f.endsWith('.js')).sort();
-FILES.forEach(f => run('web/js/usage/' + f));
+const FILES = fs.readdirSync('web/cpack/usage').filter(f => f.endsWith('.js')).sort();
+FILES.forEach(f => run('web/cpack/usage/' + f));
 const U = ctx.LK_USAGE, w = {}, id = {};
 for (const k of U.KINDS) for (const e of U.load(k)) {
   for (const x of U.words(e)) if (!(w[x] || '').includes(k)) w[x] = (w[x] || '') + k;
@@ -22,7 +22,7 @@ const l = {}, missing = [];
 for (const k of U.KINDS) for (const e of U.load(k)) for (const id of e.lessons) { if (TITLES[id]) l[id] = TITLES[id]; else missing.push(`${k}:${e.key} → ${id}`); }
 if (missing.length) { console.error('✗ bài ngữ pháp không tồn tại: ' + missing.join(', ')); process.exit(1); }
 const sort = o => Object.fromEntries(Object.keys(o).sort().map(k => [k, [...o[k]].sort((a, b) => U.KINDS.indexOf(a) - U.KINDS.indexOf(b)).join('')]));
-const body = `/* 📘 Chỉ mục "Cách dùng từ" – FILE SINH TỰ ĐỘNG bằng scripts/build-usage-index.mjs từ web/js/usage/*.js. Đừng sửa tay. */\n(function (g) { g.LK_USAGE_IDX = ${JSON.stringify({ w: sort(w), id: sort(id), l: Object.fromEntries(Object.keys(l).sort().map(k => [k, l[k]])) })}; })(typeof self !== 'undefined' ? self : this);\n`;
+const body = `/* 📘 Chỉ mục "Cách dùng từ" – FILE SINH TỰ ĐỘNG bằng scripts/build-usage-index.mjs từ web/cpack/usage/*.js. Đừng sửa tay. */\n(function (g) { g.LK_USAGE_IDX = ${JSON.stringify({ w: sort(w), id: sort(id), l: Object.fromEntries(Object.keys(l).sort().map(k => [k, l[k]])) })}; })(typeof self !== 'undefined' ? self : this);\n`;
 const OUT = 'web/js/usage-index.js';
 if (process.argv.includes('--check')) {
   const cur = fs.existsSync(OUT) ? fs.readFileSync(OUT, 'utf8') : '';
