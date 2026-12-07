@@ -91,6 +91,7 @@
     statsp: ['js/stats-page.js'],
     deckp: ['js/deck-page.js'], // 📒 trang Sổ từ #/deck (tách khỏi app.js)
     libp: ['js/library-page.js'], // 📚 trang Thư viện #/library + Chủ đề #/topic (tách khỏi app.js)
+    welcp: ['js/welcome-page.js'], // 🌟 route #/welcome (+ /login, /setup), đăng nhập ở màn chào, finishOnboarding (tách khỏi app.js)
     // 🔤 Chia động từ · ✍️ Sửa ngữ pháp
     vcore: ['js/verbs-core.js'],
     verbs: ['js/verbs.js'],

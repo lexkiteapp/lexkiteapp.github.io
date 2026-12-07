@@ -106,7 +106,6 @@
 'Trộn mọi chủ điểm, chấm ngay': 'All topics mixed, instant scoring',
 'Lịch sử điểm': 'Score history',
 'Chưa có bài thi nào. Làm bài kiểm tra trình độ 5 phút để bắt đầu.': 'No tests yet. Take the 5-minute level test to get started.',
-'Đăng nhập để sao lưu & đồng bộ': 'Sign in to back up & sync',
 'Ứng dụng': 'App',
 'Cách Lexkite giúp bạn nhớ lâu': 'How Lexkite helps you remember',
 'Không tìm thấy trang': 'Page not found',
