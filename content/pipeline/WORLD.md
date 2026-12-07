@@ -2,7 +2,7 @@
 
 Cách đo, nguồn, luật sàn: `docs/WORLD-SCORECARD.md` · trục & mốc Duolingo: `content/pipeline/world.axes.json` · sàn chỉ tăng: `content/pipeline/world.budget.json`.
 
-**Tổng Lexkite: 83.1 / 100** (mọi trục đo được) · **Trên 10 trục chung: Lexkite 82.2 vs Duolingo 29.5**
+**Tổng Lexkite: 82 / 100** (mọi trục đo được) · **Trên 10 trục chung: Lexkite 82.2 vs Duolingo 29.5**
 
 - Lõi (5 trục chung): Lexkite 90.9 vs Duolingo 62.1
 - Lợi thế khác biệt (5 trục chung): Lexkite 75.7 vs Duolingo 5
@@ -16,12 +16,12 @@ Cách đo, nguồn, luật sàn: `docs/WORLD-SCORECARD.md` · trục & mốc Duo
 | Vòng thói quen: chuỗi · nhắc học · mục tiêu ngày · đóng băng chuỗi | lõi | **100** | 100 | 100 | 0 | 100 | ✓chuỗi ✓đóng băng ✓mục tiêu ngày ✓nhắc học |
 | Cá nhân hoá: SRS theo người (FSRS) + lỗi theo tiếng mẹ đẻ | lõi | **60** | 50* | 100 | 40 | 60 | ✓ FSRS theo người · lỗi L1 3/15 ngôn ngữ (≥100 mục) |
 | Học khi mất mạng (SW shell · điều hướng dự phòng · gói từ offline) | lõi | **100** | 33* | 100 | 0 | 100 | ✓shell ✓điều hướng dự phòng ✓gói từ offline |
-| Cỡ tải khung app (KB gz; 100 khi ≤ 300, 0 ở trần 374) | lõi | **0.8** | – | 100 | 99.2 | 10.7 | 336.7 / 337.0 KB gz (đích 300) |
+| Cỡ tải khung app (KB gz; 100 khi ≤ 300, 0 ở trần 374) | lõi | **1.1** | – | 100 | 98.9 | 10.7 | 336.6 / 337.0 KB gz (đích 300) |
 | Tốc độ trang chủ di động (Lighthouse performance) | lõi | **100** | 31 | 98 | -2 | 97 | dist tĩnh, trung vị 5 lần: LCP 1.7 s, CLS 0.014, TBT 0 ms (2026-12-07) |
 | Truy cập (Lighthouse accessibility trang chủ + app) | lõi | **99** | 82 | 100 | 1 | 99 | Lighthouse trang chủ + /app/ (axe/a11y tĩnh chạy trong npm test) |
 | Màn theo Lexkite Kit/Stitch (stitch-coverage) | lõi | **39.2** | – | 100 | 60.8 | 40.8 | 29 Stitch / 74 màn (ref 36, tay 0) |
 | Chất lượng 15 ngôn ngữ giao diện (i18n-qa --strict) | lõi | **100** | – | 100 | 0 | 100 | 0 lỗi, 14 ngôn ngữ ngoài vi |
-| Cổng QA máy xanh trên main (visual-qa, new-ui-qa, mobile-qa, journey-e2e, npm test) | lõi | **66.7** | – | 100 | 33.3 | 68.9 | ✗npm-test ✓visual-qa ∅new-ui-qa ✓mobile-qa ✓journey-e2e ✓stitch-quality-qc ✗ext-e2e ✓native-auth-e2e ✓qa-bot · mobile-qa LCP 2413 ms, CLS 0.0022, INP 176 ms |
+| Cổng QA máy xanh trên main (visual-qa, new-ui-qa, mobile-qa, journey-e2e, npm test) | lõi | **44.4** | – | 100 | 55.6 | 68.9 | ✗npm-test ✗visual-qa ∅new-ui-qa ✓mobile-qa ✓journey-e2e ✓stitch-quality-qc ✗ext-e2e ✗native-auth-e2e ✓qa-bot · mobile-qa LCP 2422 ms, CLS 0.0022, INP 120 ms |
 | Giải thích "vì sao" + lỗi theo tiếng mẹ đẻ (15 ngôn ngữ) | **khác biệt** | **25.2** | 20* | 100 | 74.8 | 25.2 | 1/15 ngôn ngữ đạt đích; có "vì sao" (en 3314, ar 7, de 11, es 12, fr 11, hi 193, id 85, ja 8, ko 7, pt 10, ru 8, th 9, tr 7, vi 179, zh 9; đích 200/ngôn ngữ) |
 | Luyện thi thật IELTS · TOEIC · TOEFL · Cambridge (đề chạy được, mục tiêu 10/kỳ) | **khác biệt** | **77.5** | 0 | 100 | 22.5 | 77.5 | IELTS 10 · TOEIC 10 · TOEFL 11 · Cambridge 1 đề (đích 10/kỳ) |
 | Tra từ ngay trong trình duyệt (add-on: chọn chữ → nghĩa) | **khác biệt** | **100** | 0* | 100 | 0 | 100 | ✓ chọn chữ → nghĩa · ✓ test ext-selection |
@@ -45,9 +45,9 @@ Cách đo, nguồn, luật sàn: `docs/WORLD-SCORECARD.md` · trục & mốc Duo
 | # | Trục | Lexkite → mục tiêu | Tác động | Chi phí | Ưu tiên | Hiện trạng |
 |---|---|---|---|---|---|---|
 | 1 | Giải thích "vì sao" + lỗi theo tiếng mẹ đẻ (15 ngôn ngữ) | 25.2 → 100 | 5 | 3 | 124.7 | 1/15 ngôn ngữ đạt đích; có "vì sao" (en 3314, ar 7, de 11, es 12, fr 11, hi 193, id 85, ja 8, ko 7, pt 10, ru 8, th 9, tr 7, vi 179, zh 9; đích 200/ngôn ngữ) |
-| 2 | Cỡ tải khung app (KB gz; 100 khi ≤ 300, 0 ở trần 374) | 0.8 → 100 | 3 | 3 | 99.2 | 336.7 / 337.0 KB gz (đích 300) |
-| 3 | Cá nhân hoá: SRS theo người (FSRS) + lỗi theo tiếng mẹ đẻ | 60 → 100 | 5 | 3 | 66.7 | ✓ FSRS theo người · lỗi L1 3/15 ngôn ngữ (≥100 mục) |
-| 4 | Cổng QA máy xanh trên main (visual-qa, new-ui-qa, mobile-qa, journey-e2e, npm test) | 66.7 → 100 | 4 | 2 | 66.6 | ✗npm-test ✓visual-qa ∅new-ui-qa ✓mobile-qa ✓journey-e2e ✓stitch-quality-qc ✗ext-e2e ✓native-auth-e2e ✓qa-bot · mobile-qa LCP 2413 ms, CLS 0.0022, INP 176 ms |
+| 2 | Cổng QA máy xanh trên main (visual-qa, new-ui-qa, mobile-qa, journey-e2e, npm test) | 44.4 → 100 | 4 | 2 | 111.2 | ✗npm-test ✗visual-qa ∅new-ui-qa ✓mobile-qa ✓journey-e2e ✓stitch-quality-qc ✗ext-e2e ✗native-auth-e2e ✓qa-bot · mobile-qa LCP 2422 ms, CLS 0.0022, INP 120 ms |
+| 3 | Cỡ tải khung app (KB gz; 100 khi ≤ 300, 0 ở trần 374) | 1.1 → 100 | 3 | 3 | 98.9 | 336.6 / 337.0 KB gz (đích 300) |
+| 4 | Cá nhân hoá: SRS theo người (FSRS) + lỗi theo tiếng mẹ đẻ | 60 → 100 | 5 | 3 | 66.7 | ✓ FSRS theo người · lỗi L1 3/15 ngôn ngữ (≥100 mục) |
 | 5 | Màn theo Lexkite Kit/Stitch (stitch-coverage) | 39.2 → 100 | 3 | 4 | 45.6 | 29 Stitch / 74 màn (ref 36, tay 0) |
 | 6 | Luyện thi thật IELTS · TOEIC · TOEFL · Cambridge (đề chạy được, mục tiêu 10/kỳ) | 77.5 → 100 | 5 | 4 | 28.1 | IELTS 10 · TOEIC 10 · TOEFL 11 · Cambridge 1 đề (đích 10/kỳ) |
 | 7 | Truy cập (Lighthouse accessibility trang chủ + app) | 99 → 100 | 3 | 1 | 3 | Lighthouse trang chủ + /app/ (axe/a11y tĩnh chạy trong npm test) |
