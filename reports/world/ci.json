@@ -1,10 +1,10 @@
 {
- "at": "2026-12-07T01:12:13.247Z",
+ "at": "2026-12-07T02:23:13.117Z",
  "workflows": {
   "npm-test": {
    "conclusion": "failure",
-   "at": "2026-12-07T01:02:04Z",
-   "id": 47726227240
+   "at": "2026-12-07T02:18:22Z",
+   "id": 47734585215
   },
   "visual-qa": {
    "conclusion": "success",
@@ -14,13 +14,13 @@
   "new-ui-qa": null,
   "mobile-qa": {
    "conclusion": "success",
-   "at": "2026-12-07T00:00:52Z",
-   "id": 47717613749
+   "at": "2026-12-07T01:21:53Z",
+   "id": 47726227230
   },
   "journey-e2e": {
    "conclusion": "success",
-   "at": "2026-12-07T00:09:28Z",
-   "id": 47717614096
+   "at": "2026-12-07T01:27:48Z",
+   "id": 47726227040
   },
   "stitch-quality-qc": {
    "conclusion": "success",
@@ -39,15 +39,15 @@
   },
   "qa-bot": {
    "conclusion": "success",
-   "at": "2026-12-07T01:10:57Z",
-   "id": 47725039749
+   "at": "2026-12-07T01:42:09Z",
+   "id": 47727986160
   }
  },
  "mobile": {
   "maxLcp": 2413,
-  "maxCls": 0.0408,
+  "maxCls": 0.0022,
   "maxInp": 176,
-  "maxTbt": 56,
-  "at": "2026-12-06T23:55:15.288Z"
+  "maxTbt": 51,
+  "at": "2026-12-07T01:16:08.668Z"
  }
 }
