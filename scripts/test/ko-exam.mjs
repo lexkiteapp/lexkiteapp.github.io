@@ -1,6 +1,7 @@
 // Test luyện theo định dạng TOPIK (korean-course.md W5): bộ đề đạt cổng, spec không đoán số, cổng bắt được đầu vào hỏng.
 import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module'; import jsdom from 'jsdom';
 import { check, load, stale, D, L15 } from '../target/exam-ko.mjs';
+import { appSrc } from './lib/app-src.mjs';
 let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.error('✗', m); } else console.log('✓', m); };
 
 const e = check(load(), { allLangs: true }); ok(!e.length, 'exam-ko --check --all-langs: 4 bộ' + (e.length ? ' – ' + e.slice(0, 3).join('; ') : ''));
@@ -27,7 +28,7 @@ ok(!stale().length, 'gói web/packs/tl/ko/drill khớp nguồn (exam-ko --write)
 const ui = JSON.parse(fs.readFileSync(D + 'ui.json', 'utf8')), keys = Object.keys(ui.en), ph = s => (s.match(/\{[a-z]\}/g) || []).sort().join();
 ok(L15.every(l => keys.every(k => ui[l]?.[k] && ph(ui[l][k]) === ph(ui.en[k]))), 'ui.json: đủ 15 ngôn ngữ, giữ chỗ giữ');
 ok(/kox: \{[^\n]*App\.esexam\([^\n]*'ko'\)/.test(fs.readFileSync('web/js/study.js', 'utf8')), 'study.js có MODES.kox');
-ok(/Target\.enabled\('ko'\) && !Store\.isExtension \? \[\['kox'/.test(fs.readFileSync('web/js/app.js', 'utf8')), 'ô kox chỉ hiện khi bật khóa ko (không ở add-on)');
+ok(/Target\.enabled\('ko'\) && !Store\.isExtension \? \[\['kox'/.test(appSrc()), 'ô kox chỉ hiện khi bật khóa ko (không ở add-on)');
 // jsdom với gói THẬT: danh sách → Đọc (đáp án + lời giải) → Viết (không chấm, bấm mới hiện bài mẫu); không có phần nghe
 const WEB = 'web', html = fs.readFileSync(path.join(WEB, 'app', 'index.html'), 'utf8'), scripts = [...html.matchAll(/<script(?: defer)? src="([^"]+)"><\/script>/g)].map(m => m[1]);
 const vc = new jsdom.VirtualConsole(), errors = []; vc.on('jsdomError', x => { if (!/Not implemented|Could not parse CSS/.test(x.message)) errors.push(x.message); });

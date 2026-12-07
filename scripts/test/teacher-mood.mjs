@@ -4,6 +4,7 @@
 //  Trình duyệt (CI teacher-bubble.yml): gợi ý khi đứng yên đúng 1 lần/màn, ≤ 3/ngày, ẩn khi chạm, không khi tab ẩn/hộp thoại, CLS 0, tương phản AA sáng/tối.
 import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm'; import { createRequire } from 'node:module'; import { fileURLToPath } from 'node:url';
 import { apiOffline } from './lib/api-offline.mjs';
+import { appSrc } from './lib/app-src.mjs';
 const require = createRequire(import.meta.url);
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..'), W = p => path.join(ROOT, 'web', p), read = p => fs.readFileSync(W(p), 'utf8');
 const STATIC = process.argv.includes('--static'), OUT = process.argv.includes('--out') ? process.argv[process.argv.indexOf('--out') + 1] : 'out/teacher-mood';
@@ -37,7 +38,7 @@ const Chars = ctx.Chars; global.self = ctx; delete require.cache[W('js/teacher-m
   ok(/App\.streak\(\) > L\.s0 \? MOOD\('streak'/.test(u), 'bài học xong mà chuỗi vừa tăng → tư thế chuỗi (laugh)');
   ok(/m\.type === 'idle'/.test(u) && /m\.type === 'calm'\) L\.teacher\.pose\(null\)/.test(u) && /L\.checked\) return/.test(u), 'đứng yên → động viên, chạm lại → về sống; không đè tấm phản hồi');
 }
-{ const x = read('js/ux1.js'), a = read('js/app.js');
+{ const x = read('js/ux1.js'), a = appSrc();
   ok(/lost \? \{ pose: '(\w+)' \}/.test(x) && x.match(/lost \? \{ pose: '(\w+)' \}/)[1] === TM.machine().feed('streakLost').pose, 'Hôm nay lỡ chuỗi: tư thế = TeacherMood streakLost (empathy)');
   ok(/TeacherMood\.emit\('streakLost'/.test(x) && /streak, streakLost, activeDays/.test(a), 'Hôm nay báo trạng thái trung tâm; App.streakLost được xuất');
   const f = a.match(/function streakLost\(\) \{[^\n]*\n/)[0], key = d => d.toISOString().slice(0, 10), day = n => { const d = new Date(); d.setDate(d.getDate() - n); return key(d); };

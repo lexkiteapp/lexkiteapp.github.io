@@ -2,6 +2,7 @@
 // Khung #/path vẽ ngay (scripts/lib/path-skel.mjs sinh từ nguồn; app-loader ghi vào dist/js/path-skel): (1) app-loader ghi đủ 15 tệp; (2) DOM khung dùng đúng class/thuộc tính của DayPath.map (path-day.js);
 // (3) script nạp trong web/app/index.html: người dùng mặc định IELTS/chưa có cài đặt → nạp đúng ngôn ngữ, track khác → không nạp; (4) route() không đè khung bằng khung chờ.
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { execFileSync } from 'node:child_process'; import jsdom from 'jsdom'; import { buildSkeletons } from '../lib/path-skel.mjs'; import { buildRouteSkeletons } from '../lib/route-skel.mjs';
+import { appSrc } from './lib/app-src.mjs';
 const rd = f => fs.readFileSync(f, 'utf8'), bad = [], LANGS = ['vi', 'en', 'ar', 'de', 'es', 'fr', 'hi', 'id', 'ja', 'ko', 'pt', 'ru', 'th', 'tr', 'zh'];
 const SK = { ...buildSkeletons(), ...await buildRouteSkeletons() }; // tệp khung KHÔNG commit: app-loader sinh vào dist/js/path-skel lúc dựng (ngoài ngân sách byte người học)
 { // app-loader ghi tệp khung cạnh js/ của bản dựng (không commit trong web/js)
@@ -46,7 +47,7 @@ if (!m) bad.push('index.html thiếu script nạp khung #/path'); else {
   eq(loads('http://localhost/app/#/path?x=1', {}), ['js/path-skel/en.js'], '#/path?query');
 }
 if (!html.includes('window.__lkSk=1;') || !/__lkSk\)\{try\{new P\(function\(q,o2\)/.test(rd('scripts/app-loader.mjs'))) bad.push('JS khung #/path phải chờ LCP rơi vào #lkPath – app-loader + script nạp + khung');
-if (!/!document\.querySelector\('#lkHero,#lkPath,#lkDict,#lkMe,#lkRv'\)\) skel/.test(rd('web/js/app.js'))) bad.push('route() phải không thay khung #lkPath bằng khung chờ');
+if (!/!document\.querySelector\('#lkHero,#lkPath,#lkDict,#lkMe,#lkRv'\)\) skel/.test(appSrc())) bad.push('route() phải không thay khung #lkPath bằng khung chờ');
 { // khung #/dict: đoạn mô tả đầu trang đúng chuỗi dịch của dict-page.js, 15 ngôn ngữ; chỉ vẽ ở #/dict; script nạp khớp ngôn ngữ; JS khung chờ LCP trong #lkDict
   const SUBK = 'Định nghĩa Oxford Languages · phiên âm UK/US · câu song ngữ · collocation · từ liên quan', seen = new Set();
   const runD = (l, hash = '#/dict/hello') => { const w = new jsdom.JSDOM('<body><main id="view"></main></body>', { url: 'http://localhost/app/' + hash, runScripts: 'outside-only', pretendToBeVisual: true }).window; w.eval(SK[`d-${l}.js`]); w.document.dispatchEvent(new w.Event('DOMContentLoaded')); return w.document; };
