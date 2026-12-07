@@ -4,6 +4,7 @@
 //   --dry: chỉ in tham số sẽ gửi · --wait: chờ lượt chạy xong rồi in PR bot (bot/content-factory-<ngày>-<run id>)
 // Token: GH_TOKEN | GITHUB_TOKEN (quyền actions:write). Không thêm workflow: chỉ gọi workflow_dispatch của content-factory.yml.
 import { AREAS, loadKinds } from './lib.mjs';
+import { isMain } from '../lib/is-main.mjs';
 import { ghFetch } from '../lib/retry5xx.mjs';
 
 const REPO = process.env.GITHUB_REPOSITORY || 'lexkiteapp/lexkiteapp.github.io', WF = 'content-factory.yml';
@@ -41,4 +42,4 @@ async function main() {
   console.log(`ship: lượt chạy ${run.conclusion}${pr ? ` · PR ${pr.html_url}` : ' · không có PR bot (không có thay đổi hoặc lô không đạt)'}`);
   if (run.conclusion !== 'success') process.exitCode = 1;
 }
-if (import.meta.url === `file://${process.argv[1]}`) main().catch(e => { console.error('✗ ship: ' + e.message); process.exit(1); });
+if (isMain(import.meta.url)) main().catch(e => { console.error('✗ ship: ' + e.message); process.exit(1); });
