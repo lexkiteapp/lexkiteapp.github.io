@@ -27,7 +27,9 @@ jobs:
     outputs: { matrix: '${{ steps.p.outputs.matrix }}', parallel: '${{ steps.p.outputs.parallel }}', count: '${{ steps.p.outputs.count }}' }
     steps:
       - uses: actions/checkout@v4
-      - uses: ./.github/actions/gen-if-needed
+      - name: Dựng lại bản sinh nếu PR đổi nguồn (lệnh của gen-if-needed viết thẳng, zizmor self-repository không tăng)
+        env: { BASE_SHA: '${{ github.event.pull_request.base.sha }}' }
+        run: node scripts/ci/regen-generated.mjs --needed
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - id: p
@@ -87,10 +89,48 @@ jobs:
         with: { node-version: 22, cache: npm }
       - uses: actions/download-artifact@v4
         with: { pattern: 'factory-*', path: out/factory, merge-multiple: true }
+      - name: Âm (P1) – ghi câu đang thiếu giọng TRƯỚC khi gom (chỉ câu do lô thêm mới tính)
+        run: node scripts/factory/audio.mjs snapshot out/audio-before.json
       - name: Gom lô → nguồn + lo + content/qa/batches + bảng điểm
         run: node scripts/factory/merge.mjs out/factory --summary out/factory-summary.md
       - name: Chuẩn hóa chính tả Việt do AI sinh (vi-lint --fix)
         run: node scripts/vi-lint.mjs --fix || true   # AI hay ra hoá/khoẻ (kiểu cũ) → sửa tự động; npm test sau đó vẫn chặn lỗi còn lại
+      - name: Âm (P1) – câu đọc to mới của lô
+        id: au
+        run: node scripts/factory/audio.mjs count out/audio-before.json >> "$GITHUB_OUTPUT"
+      - uses: ./.github/actions/setup-ffmpeg
+        if: steps.au.outputs.new != '0'
+      - name: Âm (P1) – cài kokoro-js + đệm mô hình
+        if: steps.au.outputs.new != '0'
+        run: bash scripts/ci/npm-retry.sh i --no-save --no-audit --no-fund --prefix /tmp/kk kokoro-js@1
+      - uses: actions/cache@v4
+        if: steps.au.outputs.new != '0'
+        with:
+          path: /tmp/kk/node_modules/@huggingface/transformers/.cache
+          key: kokoro-82m-v1-q8
+      - name: Âm (P1) – dựng Kokoro cho câu mới (thiếu câu nào → đỏ, lô không ra PR)
+        if: steps.au.outputs.new != '0'
+        run: NODE_PATH=/tmp/kk/node_modules node scripts/factory/audio.mjs render out/audio-before.json
+      - name: Âm (P1) – cổng độ to (−16 LUFS ±1 LU, đỉnh ≤ −1 dBTP, không im lặng; chuẩn không nới) rồi chuẩn hoá
+        if: steps.au.outputs.new != '0'
+        run: |
+          node scripts/audio/loudness.mjs normalize .media-out/audio/l --out "$RUNNER_TEMP/norm"
+          node scripts/audio/loudness.mjs measure "$RUNNER_TEMP/norm" --out "$RUNNER_TEMP/norm.json"
+          node scripts/audio/loudness.mjs gate "$RUNNER_TEMP/norm.json"
+          node scripts/audio/loudness.mjs normalize .media-out/audio/l
+      - name: Âm (P1) – đẩy mp3 lên kho media (không chạy ở lượt thử PR) rồi lập chỉ mục
+        if: steps.au.outputs.new != '0'
+        env: { K: '${{ secrets.MEDIA2_DEPLOY_KEY }}' }
+        run: |
+          if [ "${{ github.event_name }}" != "pull_request" ]; then
+            mkdir -p ~/.ssh && chmod 700 ~/.ssh; ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
+            printf '%s\n' "$K" > ~/.ssh/m2 && chmod 600 ~/.ssh/m2
+            MEDIA_KEY_M2=$HOME/.ssh/m2 node scripts/media/push.mjs --src .media-out --kind audio --msg "audio/l: giọng Kokoro cho lô xưởng (run ${{ github.run_id }})"
+            rm -f ~/.ssh/m2
+          fi
+          node scripts/gen-audio.mjs --index-only
+      - name: Âm (P1) – mọi câu mới phải đã có trong chỉ mục
+        run: node scripts/factory/audio.mjs verify out/audio-before.json
       - name: Đồng bộ add-on (extension/app = web/) – merge.mjs ghi vào web/ nên phải dựng lại, nếu không ext-sync đỏ
         run: bash scripts/build-extension.sh
       - name: Dựng lại dữ liệu native (bài/quiz mới → native/*; nếu không gen.mjs --check đỏ)
