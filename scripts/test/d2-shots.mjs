@@ -50,7 +50,7 @@ for (const [rootName, arm, perm, vps, langs] of RUNS) for (const vp of vps) for 
   try {
     await serve(ctx, ROOT);
     await ctx.addInitScript(([p, a]) => { try { Object.defineProperty(Notification, 'permission', { get: () => p, configurable: true }); } catch (e) { /* không có */ }
-      if (a === 'on' || a === 'on-denied') localStorage.setItem('lk.d2', '1'); else if (a === 'off') localStorage.setItem('lk.d2', '0'); }, [perm, arm]);
+      if (a === 'on' || a === 'on-denied') { localStorage.setItem('lk.d2', '1'); localStorage.setItem('lk.e2e', '1'); /* ASKOFF (remind.js) tắt xin quyền trong sandbox/webdriver trừ khi lk.e2e=1 */ } else if (a === 'off') localStorage.setItem('lk.d2', '0'); }, [perm, arm]);
     const page = await ctx.newPage(), errs = []; page.on('pageerror', e => errs.push(e.message));
     const url = h => `https://lk.test/app/?sandbox=1&hl=${lang}#/${h}`;
     await page.goto(url('home'), { waitUntil: 'load' }); await page.waitForFunction(() => window.App && App.state && App.saveSettings && window.Core, null, { timeout: 30000 }); await page.evaluate(SEED);
