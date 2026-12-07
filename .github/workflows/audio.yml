@@ -118,7 +118,7 @@ jobs:
           CI=1 node scripts/audio/clip-gate.mjs check .sa/todo.json .media-out/audio/l --res $R --fail .sa/fail2.json --suffix -s2
           CI=1 node scripts/audio/clip-gate.mjs prune .sa/todo.json .media-out/audio/l --res $R
           mkdir -p .media-out/.sa && cp $R ".media-out/.sa/res-$SHARD.json"
-      - name: Cổng cấu trúc cho MỌI lượt (kể cả ngôn ngữ đích/Piper – chưa có ASR đa ngữ): câu cắt đầu/đuôi hoặc im lặng > 400 ms bị giữ lại, rồi đóng dấu cổng xong
+      - name: 'Cổng cấu trúc cho MỌI lượt (kể cả ngôn ngữ đích/Piper, chưa có ASR đa ngữ) – câu cắt đầu/đuôi hoặc im lặng > 400 ms bị giữ lại, rồi đóng dấu cổng xong'
         timeout-minutes: 30
         run: |
           [ -d .media-out/audio/l ] && CI=1 node scripts/audio/clip-gate.mjs scan .media-out/audio/l
