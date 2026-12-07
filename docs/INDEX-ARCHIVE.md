@@ -29,6 +29,7 @@
 - [session-5min.md](specs/session-5min.md) — Spec phiên ngày ≤15 bước trên LessonEngine cho cả #/day/go và #/lesson/go, màn kết + ngày mai, chuỗi/XP/nhắc, công thức D1/D7; đọc khi: làm D1–D3 của beat-duolingo-plan
 - [beat-top-ux.md](research/beat-top-ux.md) — Đo bản live + bảng khoảng cách trải nghiệm vs Duolingo/Babbel/ELSA/Cake/Memrise, 5 P0; đọc khi: chọn việc nâng trải nghiệm (onboarding, Hôm nay→bài, CLS/LCP)
 - [ielts-format-coverage-2311.md](research/ielts-format-coverage-2311.md) — Độ phủ định dạng IELTS (Reading/Listening/Writing) so với format công khai, số đề/câu và khoảng trống; đọc khi: bổ sung dạng câu/đề IELTS
+- [plans/ROADMAP.md](plans/ROADMAP.md) — MỘT bảng lộ trình gộp 7 kế hoạch (mã brief, vùng, model, phụ thuộc, phiên nhận, thứ tự chốt theo vùng, đợt 20/12–17/01–06/03); đọc khi: bắt đầu bất kỳ phiên nào
 - [ai-speaking-first.md](specs/ai-speaking-first.md) — Spec-lite 05/11: đưa Nói với AI (Call/Roleplay) lên 1 chạm, phản hồi mỗi lượt (sửa câu · vì sao · câu tự nhiên · phát âm), cổng độ trễ/độ đúng, 9 việc PR; đọc khi sửa lối vào hoặc chấm nói
 - [play-and-speak.md](specs/play-and-speak.md) — Spec-lite (chờ chủ duyệt) vừa học vừa chơi + luyện nói theo tình huống: kiểm kê, so app top, 9 tính năng, P0–P2, kế hoạch 40 tình huống × 12 mẫu câu, $0; đọc khi: làm luyện nói/mini-game nói/nhập vai
 - [plans/beat-duolingo-plan.md](plans/beat-duolingo-plan.md) — Kế hoạch vượt Duolingo: so sánh 3 đối thủ, brief D0–D13 (vòng ngày, giữ chân, giọng, tốc độ, cổng) + P1–P6 (xưởng nội dung một lệnh); đọc khi: chọn việc bài học/giữ chân/nội dung
