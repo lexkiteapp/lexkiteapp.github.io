@@ -4,6 +4,7 @@
 //   --dry: chỉ in tham số sẽ gửi · --wait: chờ lượt chạy xong rồi in PR bot (bot/content-factory-<ngày>-<run id>)
 // Token: GH_TOKEN | GITHUB_TOKEN (quyền actions:write). Không thêm workflow: chỉ gọi workflow_dispatch của content-factory.yml.
 import { AREAS, loadKinds } from './lib.mjs';
+import { ghFetch } from '../lib/retry5xx.mjs';
 
 const REPO = process.env.GITHUB_REPOSITORY || 'lexkiteapp/lexkiteapp.github.io', WF = 'content-factory.yml';
 /** Hàm thuần: tham số dòng lệnh → inputs của workflow (chuỗi) hoặc ném lỗi dễ đọc */
@@ -23,7 +24,7 @@ async function main() {
   console.log(`ship: ${WF}@${ref} ${JSON.stringify(inputs)}`);
   if (A.includes('--dry')) return;
   const tok = process.env.GH_TOKEN || process.env.GITHUB_TOKEN; if (!tok) throw new Error('thiếu GH_TOKEN');
-  const api = async (p, init) => { const r = await fetch(`https://api.github.com/repos/${REPO}/${p}`, { ...init, headers: { authorization: `Bearer ${tok}`, accept: 'application/vnd.github+json', 'content-type': 'application/json' } }); if (!r.ok && r.status !== 204) throw new Error(`${p}: ${r.status} ${(await r.text()).slice(0, 200)}`); return r.status === 204 ? null : r.json(); };
+  const api = async (p, init) => { const r = await ghFetch(`https://api.github.com/repos/${REPO}/${p}`, { ...init, headers: { authorization: `Bearer ${tok}`, accept: 'application/vnd.github+json', 'content-type': 'application/json' } }); if (!r.ok && r.status !== 204) throw new Error(`${p}: ${r.status} ${(await r.text()).slice(0, 200)}`); return r.status === 204 ? null : r.json(); };
   const t0 = Date.now() - 5000;
   await api(`actions/workflows/${WF}/dispatches`, { method: 'POST', body: JSON.stringify({ ref, inputs }) });
   let run = null;
