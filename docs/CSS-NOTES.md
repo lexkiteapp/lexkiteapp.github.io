@@ -185,3 +185,31 @@ Thanh tab Stitch (điện thoại < 1024 px): icon SVG cùng nét với menu tr�
 
 icon-flash: icon chưa có đường SVG (ms-icons.js) → trong suốt, rộng 1em, `font-family:serif` để KHÔNG tải msym*.woff2 (54–72 KB, từng nằm trước LCP #/me, #/review). js/app.js gắn lớp; ms-icons.js gỡ lớp của họ phông chỉ khi gặp tên icon không có đường SVG → phông Material tải làm dự phòng (font-display:block).
 
+
+## §45 – `:is(.tabs > :is(button, a), .chip):is(.on, [aria-pressed="true"], [aria-selected`
+
+CHỌN – MỘT kiểu (docs/specs/chon-cta-khu-b.md): .on = vòng teal 2px (inset → không xê dịch bố cục, thấy rõ ở tối) + nền accent-soft; hover chỉ đổi NỀN; focus-visible = vòng riêng
+
+## §46 – `@media (max-width: 480px)`
+
+kiểm toán 18/11 (lesson-perf): cờ data-has-* do ui.js đặt thay cho :has() gốc html/body – mỗi lần DOM đổi, :has() gốc buộc tính lại style cả cây (~25 % thời gian luồng chính của 1 bài học ở CPU 4×)
+
+## §47 – `@media (max-width: 480px)`
+
+P0 kiểm toán 18/11: hàng nút chép chính tả ở 390 px – Câu trước/Câu sau chia đều dòng sau (nút Nghe chiếm cả dòng ở lazy-ui.css)
+
+## §48 – `:root:not([data-theme=light]) .v2s-day .dk\:bg-\[\#1d2f33\]>.material-symbols-ou`
+
+Ngày học (#/day/N), tối: sao trong viên XP vẽ #10302f trên nền viên #1d2f33 (tương phản 1,01 – vqa icon-invisible); mẫu Stitch giữ nguyên, ghi đè đúng sao đó bằng màu chữ tiêu đề
+
+## §49 – `@media (prefers-reduced-motion: no-preference)`
+
+scroll-perf (22/11): ngọn lửa chuỗi (st-fl, runtime.js) lay bằng transform trên <path> con của SVG = KHÔNG lên lớp ghép (compositor) → mỗi khung hình tính lại bố cục SVG (layout 393 lần/389 khung ở #/train, #/me, #/library… vì ngọn lửa nằm trên thanh trên cố định). Lay cả ngọn (transform trên chính <svg>, phần tử HTML → compositor) thay hai path con: cùng nhịp 1,6 s, cùng biên độ, 0 layout khi cuộn
+
+## §50 – `@media (max-width: 1023px)`
+
+rà soát 23/11 (P0): khung Stitch dùng `fixed bottom-0 w-full` KHÔNG kèm left-0 → ở khổ > 390 px (768) thanh tab đứng ở vị trí tĩnh (lệch phải 189 px, mất tab "Tôi"); neo cả hai mép như #bnav. Nút "Học tiếp" của Phát âm chạm sát hai mép + dính thanh tab: lề 16 px, bo, chừa chỗ cuối trang
+
+## §51 – `.v2s-today-new button.w-full.text-center`
+
+Vùng chạm ≥ 44 px (quality-sweep #53): hộp thật dài ra, lề âm bù lại → bố cục không đổi (stitch-diff khoá pixel). Công tắc: viền trong suốt giữ nguyên viên thuốc 28 px.

@@ -1,11 +1,11 @@
-// Chuỗi hướng dẫn đề Reading (≥ 40 byte) chỉ viết MỘT lần trong web/js/readtest/_i.js (g.RTI[n]); các đề tham chiếu. Chặn trùng tái phát
+// Chuỗi hướng dẫn đề Reading (≥ 40 byte) chỉ viết MỘT lần trong web/cpack/readtest/_i.js (g.RTI[n]); các đề tham chiếu. Chặn trùng tái phát
 // (mỗi lần lặp 3–12 đề tốn byte người học – size-budget), chặn chỉ số hỏng, và khóa thứ tự nạp: _i.js phải đứng trước mọi đề.
 import fs from 'node:fs'; import vm from 'node:vm'; import path from 'node:path';
 import { dataFiles } from '../lib/scan-roots.mjs';
-const D = 'web/js/readtest', TOK = /"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g;
+const D = 'web/cpack/readtest', TOK = /"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g;
 let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.log('✗', m); } };
-// đề có thể nằm ở web/js/readtest hoặc gói tải lười web/cpack/readtest (gt3.js)
-const D2 = 'web/cpack/readtest', files = [D, D2].flatMap(d => fs.existsSync(d) ? fs.readdirSync(d).filter(f => f.endsWith('.js') && f !== '_i.js').map(f => path.join(d, f)) : []).sort((a, b) => path.basename(a) < path.basename(b) ? -1 : 1);
+// BY1 (07/12/2026): toàn bộ đề Reading ở gói tải lười web/cpack/readtest (ngoài ngân sách byte web/js)
+const D2 = D, files = [D].flatMap(d => fs.existsSync(d) ? fs.readdirSync(d).filter(f => f.endsWith('.js') && f !== '_i.js').map(f => path.join(d, f)) : []).sort((a, b) => path.basename(a) < path.basename(b) ? -1 : 1);
 const c = { self: null }; c.self = c; vm.createContext(c); vm.runInContext(fs.readFileSync(path.join(D, '_i.js'), 'utf8'), c);
 const rti = c.RTI; ok(Array.isArray(rti) && rti.length > 0, '_i.js định nghĩa g.RTI');
 ok(fs.readdirSync(D).filter(f => f.endsWith('.js')).sort()[0] === '_i.js', '_i.js đứng đầu khi sắp xếp (loader sort nạp trước)');
@@ -19,11 +19,11 @@ for (const f of files) {
 for (const [k, v] of seen) ok(v.length < 2, `chuỗi dài lặp ${v.length} lần (${[...new Set(v)].join(', ')}): "${k.slice(0, 50)}…" → thêm vào _i.js, dùng g.RTI[n]`);
 rti.forEach((s, i) => ok(used.has(i), `RTI[${i}] không đề nào dùng (thừa)`));
 const app = fs.readFileSync('web/js/bundles.js', 'utf8');
-ok(app.indexOf("'js/readtest/_i.js'") > 0 && app.indexOf("'js/readtest/_i.js'") < app.indexOf("'js/readtest/test1.js'"), 'bundles.js nạp _i.js trước test1.js');
+ok(app.indexOf("'cpack/readtest/_i.js'") > 0 && app.indexOf("'cpack/readtest/_i.js'") < app.indexOf("'cpack/readtest/test1.js'"), 'bundles.js nạp _i.js trước test1.js');
 for (const f of ['scripts/test/explain-check.mjs', 'scripts/gen-explain.mjs', 'scripts/gen-paraphrase.mjs']) ok(/readdirSync\([^;]*\)\.sort\(\)/.test(fs.readFileSync(f, 'utf8')), `${f}: đọc readtest theo thứ tự sort`);
 // gt3.js (GT3–GT5) đã dời sang web/cpack: phải còn trong gói 'mock' của bundles.js (tải lười thật) và vẫn định nghĩa đủ 3 đề GT
-ok(fs.existsSync(D2 + '/gt3.js') && !fs.existsSync(D + '/gt3.js'), 'gt3.js nằm ở web/cpack/readtest, không còn ở web/js');
-ok(app.includes("'cpack/readtest/gt3.js'") && !app.includes("'js/readtest/gt3.js'"), "gói mock của bundles.js nạp 'cpack/readtest/gt3.js'");
+ok(fs.existsSync(D2 + '/gt3.js') && !fs.existsSync('web/js/readtest'), 'đề Reading nằm ở web/cpack/readtest, web/js/readtest không còn');
+ok(app.includes("'cpack/readtest/gt3.js'") && !app.includes("'js/readtest/"), "gói mock của bundles.js nạp 'cpack/readtest/gt3.js'");
 { const cg = { self: null }; cg.self = cg; vm.createContext(cg); vm.runInContext(fs.readFileSync(path.join(D, '_i.js'), 'utf8'), cg); vm.runInContext(fs.readFileSync(D2 + '/gt3.js', 'utf8'), cg); const ids = (cg.READTESTS || []).map(t => t.id); ok(['gt3', 'gt4', 'gt5'].every(i => ids.includes(i)), `gt3.js định nghĩa đề gt3/gt4/gt5 (có: ${ids.join(',')})`); }
 // Họ đề khác (chỉ gom chuỗi mà gom thật sự tiết kiệm byte, tức đủ lặp để bù mục trong bảng): bảng chuỗi dài dùng chung g.<tên> định nghĩa ở đầu tệp đầu tiên (đã sort), các tệp sau tham chiếu – cùng luật chống trùng.
 for (const { sub, re, name, first } of [{ sub: 'toeic', re: /^listening\d+\.js$/, name: 'TQL', first: 'listening1.js' }, { sub: 'toeic', re: /^reading\d+\.js$/, name: 'TQR', first: 'reading1.js' }, { sub: 'listen', re: /^test\d+\.js$/, name: 'LTI', first: 'test1.js' }]) {

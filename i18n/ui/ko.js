@@ -189,6 +189,7 @@
 "Chọn bộ từ":"단어 세트를 선택하세요",
 "Chọn chủ đề muốn học trước":"시작할 주제를 선택하세요.",
 "Chọn câu đáp phù hợp":"가장 좋은 답변을 선택하세요",
+"Chọn mức nhớ – số dưới nút là lần ôn kế tiếp":"얼마나 기억했는지 고르세요. 버튼 아래 시간은 이 카드를 다시 보게 될 때입니다.",
 "Chọn nghĩa đúng":"올바른 의미를 선택하세요",
 "Chọn nguồn khác":"다른 출처 선택",
 "Chọn nguồn từ, rồi chọn cách luyện. Mỗi bài đều cộng XP và tính vào nhiệm vụ ngày.":"단어 소스를 선택한 다음 연습 모드를 선택하세요. 모든 세션은 XP를 획득하고 일일 퀘스트에 반영됩니다.",

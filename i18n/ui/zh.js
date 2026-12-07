@@ -189,6 +189,7 @@
 "Chọn bộ từ":"选择一个单词集",
 "Chọn chủ đề muốn học trước":"选择开始的主题",
 "Chọn câu đáp phù hợp":"选择最佳回复",
+"Chọn mức nhớ – số dưới nút là lần ôn kế tiếp":"选择你记得多牢。按钮下方的时间是这张卡片再次出现的时间。",
 "Chọn nghĩa đúng":"选择正确的意思",
 "Chọn nguồn khác":"选择其他来源",
 "Chọn nguồn từ, rồi chọn cách luyện. Mỗi bài đều cộng XP và tính vào nhiệm vụ ngày.":"选择一个单词来源，然后选择一个练习模式。每次会话均可赚取 XP 并计入您的每日任务。",

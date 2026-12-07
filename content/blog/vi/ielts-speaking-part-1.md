@@ -16,7 +16,7 @@ status: ready
 ---
 *"Do you work or are you a student?"* – câu hỏi đơn giản đến mức nhiều người không chuẩn bị gì. Rồi trong phòng thi, họ trả lời *"I'm a student."* và im lặng. Giám khảo chuyển câu tiếp theo, lại một câu trả lời năm chữ, lại im lặng. Bốn, năm phút trôi qua mà giám khảo gần như không có gì để chấm.
 
-**IELTS Speaking Part 1** là phần khởi động: những câu hỏi quen thuộc về bản thân, công việc, thói quen, sở thích. Nó không khó về nội dung, nhưng lại là nơi tạo ấn tượng đầu tiên. Một câu trả lời tốt ở đây không dài, không cầu kỳ, mà **vừa đủ**: trả lời thẳng, rồi mở rộng thêm một chút.
+**IELTS Speaking Part 1** là phần khởi động: những câu hỏi quen thuộc về bản thân, công việc, thói quen, sở thích. Nó không khó về nội dung, nhưng lại là nơi tạo ấn tượng đầu tiên. Một câu trả lời tốt ở đây không dài, không cầu kỳ, mà **vừa đủ**: trả lời thẳng, rồi mở rộng thêm một chút. Muốn bớt ờ à khi trả lời, anh/chị đọc thêm bài [IELTS Speaking lưu loát](/vi/blog/ielts-speaking-luu-loat-va-ngap-ngung/).
 
 ## IELTS Speaking Part 1 gồm những gì?
 

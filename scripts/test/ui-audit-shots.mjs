@@ -25,12 +25,32 @@ const VPS = { m: { width: 375, height: 812, isMobile: true, hasTouch: true }, d:
 // UIA_VPS='390x844,768x1024' → khổ tùy chọn (chương trình rà soát toàn app 23/11: 390 + 768); UIA_ALL=1 → mọi route trong docs/ui-inventory.json
 if (process.env.UIA_VPS) { for (const k of Object.keys(VPS)) delete VPS[k]; for (const v of process.env.UIA_VPS.split(',')) { const [w, h] = v.split('x').map(Number); VPS['w' + w] = { width: w, height: h, isMobile: w < 700, hasTouch: w < 700 }; } }
 if (process.env.UIA_ALL && process.env.UIA_ALL !== 'cases') { try { const inv = JSON.parse(fs.readFileSync('docs/ui-inventory.json', 'utf8')); for (const r of inv.routes) { const h = r.hash.replace(/^#\//, ''); if (h && !ROUTES.includes(h) && !/^(welcome|lesson)/.test(h)) ROUTES.push(h); } } catch (e) { /* chưa có kiểm kê */ } }
+// UIA_TL=es → chụp hub ngôn ngữ đích (docs/specs/tl-hubs.md) thay bộ route tiếng Anh; UIA_CFG = JSON cấu hình lk.cfg (vd {"v":{"tl_hubs":0}} = ảnh TRƯỚC qua kill switch)
+const TL = /^[a-z]{2}$/.test(process.env.UIA_TL || '') ? process.env.UIA_TL : '';
+if (TL) { ROUTES.splice(1, ROUTES.length, 'practice/' + TL, 'vocab', 'practice/' + TL + '?go=1', 'practice/' + TL + 'd'); STATES.length = 0; }
 // UIA_EXT=1 → chụp add-on Chrome (extension/ nạp unpacked): popup 360, tab mới 1440/390, bảng tra từ content.js chèn lên trang; không chụp web app
 const EXT = !!process.env.UIA_EXT;
 if (EXT) { for (const k of Object.keys(VPS)) delete VPS[k]; Object.assign(VPS, { p: { width: 360, height: 640 }, n: { width: 1440, height: 900 }, t: { width: 390, height: 844, isMobile: true, hasTouch: true }, c: { width: 1280, height: 800 } }); }
 const metrics = [], shots = [];
 const still = '*,*::before,*::after{animation:none!important;transition:none!important}';
 const safe = s => s.replace(/[^a-z0-9]+/gi, '_');
+// UIA_BANNER=1 → chỉ chụp banner đồng ý Meta (docs/META-WEB.md): trang tĩnh /en/ + cấu hình/vùng giả (lk.cfg, lk.rg = eea | us) → nạp js/meta-pixel.js. 390 & 1280 × sáng/tối; fbevents.js bị chặn (không gọi Meta).
+if (process.env.UIA_BANNER) {
+  fs.mkdirSync(`${OUT}/banner`, { recursive: true }); const bb = await chromium.launch(); const out = [];
+  for (const rg of ['eea', 'us']) for (const [w, h] of [[390, 844], [1280, 800]]) for (const scheme of ['light', 'dark']) {
+    const ctx = await bb.newContext({ viewport: { width: w, height: h }, colorScheme: scheme, locale: 'en', reducedMotion: 'reduce' }), pg = await ctx.newPage();
+    await ctx.route(/connect\.facebook\.net|facebook\.com/, r => r.abort()); await noProd(ctx);
+    await pg.addInitScript(() => { Object.defineProperty(navigator, 'webdriver', { get: () => false }); }); // meta-pixel.js tắt khi webdriver (bot) – chỉ để chụp ảnh
+    await pg.addInitScript(([r]) => { try { localStorage.setItem('lk.cfg', JSON.stringify({ at: Date.now(), v: { meta_pixel: '123456789012345' } })); localStorage.setItem('lk.rg', r); localStorage.setItem('lk.rgAt', String(Date.now())); } catch (e) { /* bỏ qua */ } }, [rg]);
+    await pg.goto(`${BASE}/en/`, { waitUntil: 'load' }).catch(() => {});
+    await pg.addScriptTag({ url: '/packs/meta/pixel.js' }).catch(() => {}); await pg.waitForSelector('#lk-mp', { timeout: 9000 }).catch(() => {}); await pg.addStyleTag({ content: still }).catch(() => {});
+    const f = `${rg}-${w}-${scheme}.jpg`, m = await pg.evaluate(() => { const b = document.getElementById('lk-mp'); if (!b) return null; const r = b.getBoundingClientRect(); return { x: r.x, y: r.y, w: r.width, h: r.height, vw: innerWidth, vh: innerHeight, docW: document.documentElement.scrollWidth, btn: [...b.querySelectorAll('button')].map(x => { const q = x.getBoundingClientRect(); return [x.textContent, Math.round(q.width), Math.round(q.height)]; }) }; });
+    await pg.screenshot({ path: `${OUT}/banner/${f}`, type: 'jpeg', quality: 80 }); out.push({ f, banner: !!m, ...(m || {}) }); await ctx.close();
+  }
+  await bb.close(); fs.writeFileSync(`${OUT}/banner/metrics.json`, JSON.stringify(out, null, 1));
+  fs.writeFileSync(`${OUT}/summary.txt`, `Banner Meta: ${out.filter(o => o.banner).length}/${out.length} ảnh có banner; tràn ngang ${out.filter(o => o.docW > o.vw).length}\n`);
+  console.log('✓ banner', out.length, 'ảnh'); process.exit(out.every(o => o.banner) ? 0 : 1);
+}
 // Đo trong trang: chỉ thu số liệu thô; mọi phán xét (ngưỡng, mức) nằm ở audit() để test được không cần trình duyệt.
 async function measure(page, modal) {
   return page.evaluate(modal => {
@@ -176,6 +196,7 @@ if (EXT) await extShots();
 if (!EXT) for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['light', 'dark']) {
   const ctx = await browser.newContext({ viewport: { width: vp.width, height: vp.height }, isMobile: !!vp.isMobile, hasTouch: !!vp.hasTouch, colorScheme: scheme, locale: LANG, reducedMotion: 'reduce' });
   await noProd(ctx);
+  if (TL) await ctx.addInitScript(([tl, cfg]) => { try { localStorage.setItem('lk.' + tl, '1'); localStorage.setItem('lk.tl', tl); if (cfg) localStorage.setItem('lk.cfg', cfg); } catch (e) { /* bỏ qua */ } }, [TL, process.env.UIA_CFG || '']);
   const page = await ctx.newPage(); const errs = [];
   page.on('pageerror', e => errs.push(String(e.message).slice(0, 100)));
   page.on('console', m => { if (m.type() === 'error' && !OFFLINE_RE.test(m.text())) errs.push('console: ' + m.text().slice(0, 100)); });
@@ -218,6 +239,26 @@ if (!EXT) for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['lig
     }
     fs.appendFileSync(`${OUT}/first-lesson.txt`, `${vn} ${scheme}\n${log.join('\n')}\n`);
   } catch (e) { /* ảnh bài đầu là phụ, không chặn */ }
+  // Ôn thẻ (#/review → phiên): mặt trước → mặt sau → cuộn tới đáy, thường + chữ lớn (125%) · chỉ ảnh + đo, ép chế độ 'flip' để có thẻ lật như người học thường gặp
+  try {
+    for (const big of [false, true]) {
+      await page.evaluate(() => { try { window.UI && UI.closeModal && UI.closeModal(); } catch (e) { /* bỏ qua */ } }).catch(() => {}); // modal 'Take Lexkite to your phone' sau bài đầu (máy tính) không che ảnh ôn thẻ
+      await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/review/'); await page.waitForTimeout(300);
+      await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/review'); await page.waitForTimeout(1200);
+      await page.evaluate(() => { try { window.UI && UI.closeModal && UI.closeModal(); } catch (e) { /* bỏ qua */ } }).catch(() => {});
+      const st0 = await page.$('#view a.btn.primary[href="#/review"], #view a[href="#/review"][class*="primary"], #view a[href="#/review"]'); if (st0 && !(await page.$('#flipBtn'))) { await st0.evaluate(e => e.click()); await page.waitForTimeout(1200); }
+      const sel = await page.$('#rmSel'); if (sel) { await sel.selectOption('flip').catch(() => {}); await page.waitForTimeout(500); }
+      const sty = big ? await page.addStyleTag({ content: 'html{font-size:125%!important}' }) : null;
+      const sfx = big ? '_big' : '';
+      const snap = async (nm, full) => { await page.evaluate(() => { try { window.UI && UI.closeModal && UI.closeModal(); } catch (e) { /* bỏ qua */ } }).catch(() => {}); await page.waitForTimeout(200); await page.addStyleTag({ content: still }).catch(() => {}); await page.evaluate(() => { const t = document.getElementById('toast'); if (t) { t.classList.remove('show'); t._msg = null; } }).catch(() => {}); const f = `${OUT}/shots/${vn}-${scheme}-${safe(nm)}.jpg`; await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: nm, f }); metrics.push({ vn, scheme, route: nm, f, ...(await measure(page)), errs: [] }); };
+      await snap('review_card_front' + sfx);
+      const fb = await page.$('#flipBtn'); if (fb) { await fb.evaluate(e => e.click()); await page.waitForTimeout(700); }
+      await snap('review_card_back' + sfx);
+      await page.evaluate(() => scrollTo(0, 1e6)); await page.waitForTimeout(300);
+      await snap('review_card_back_end' + sfx);
+      if (sty) await sty.evaluate(e => e.remove());
+    }
+  } catch (e) { console.warn('⚠ ảnh ôn thẻ lỗi (phụ, không chặn):', e && e.message); }
   const list = [...ROUTES.slice(1).map(r => [r, null]), ...STATES];
   for (const [r, st] of list) {
     errs.length = 0;

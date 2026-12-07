@@ -106,6 +106,28 @@ object SyncMerge {
     }
     private fun assign(vararg xs: JsonElement?): JsonObject { val o = LinkedHashMap<String, JsonElement>(); for (x in xs) o.putAll(spread(Js.or(x, Js.EMPTY))); return JsonObject(o) }
 
+    /** web `mergeCamProg`: `camProg[test:part][cell] = {v,t}`; newer `t` wins per cell (tie → larger stable string), cell `~` = submit/restart marker drops every cell not newer than it. */
+    private fun mergeCamProg(a: JsonElement?, b: JsonElement?): JsonObject {
+        val A = spread(a); val B = spread(b); val o = LinkedHashMap<String, JsonElement>()
+        for (k in LinkedHashSet(A.keys).apply { addAll(B.keys) }) {
+            val x = spread(A[k]); val y = spread(B[k]); val m = LinkedHashMap<String, JsonElement>()
+            for (q in LinkedHashSet(x.keys).apply { addAll(y.keys) }) {
+                val u = x[q]; val v = y[q]
+                if (!truthy(u)) { if (v != null) m[q] = v }
+                else if (!truthy(v)) m[q] = u!!
+                else {
+                    val ut = Js.num(prop(u, "t")); val vt = Js.num(prop(v, "t"))
+                    m[q] = if (vt > ut || (vt == ut && Js.less(Js.stringify(u, true), Js.stringify(v, true)))) v!! else u!!
+                }
+            }
+            val mt = if (truthy(m["~"])) Js.num(prop(m["~"], "t")) else 0.0
+            val cut = if (mt.isNaN()) 0.0 else mt
+            for (q in m.keys.toList()) if (q != "~") { val t = Js.num(prop(m[q], "t")); if ((if (t.isNaN()) 0.0 else t) <= cut) m.remove(q) }
+            if (m.isNotEmpty()) o[k] = JsonObject(m)
+        }
+        return JsonObject(o)
+    }
+
     private fun mergeRet(a: JsonElement?, b: JsonElement?): JsonElement? {
         if (!truthy(b)) return a; if (!truthy(a)) return b
         val ev = LinkedHashMap<String, JsonElement>()
@@ -170,6 +192,8 @@ object SyncMerge {
         if (toeic != null) o["toeicBest"] = toeic else o.remove("toeicBest")
         o["badges"] = assign(prop(b, "badges"), prop(a, "badges")); o["readDone"] = assign(prop(b, "readDone"), prop(a, "readDone")); o["questsDone"] = assign(prop(b, "questsDone"), prop(a, "questsDone"))
         if (truthy(prop(a, "ret")) || truthy(prop(b, "ret"))) mergeRet(prop(a, "ret"), prop(b, "ret"))?.let { o["ret"] = it }
+        if (truthy(prop(a, "camBest")) || truthy(prop(b, "camBest"))) o["camBest"] = maxMerge(prop(a, "camBest"), prop(b, "camBest"))
+        val cp = mergeCamProg(prop(a, "camProg"), prop(b, "camProg")); if (cp.isNotEmpty()) o["camProg"] = cp
         return JsonObject(o)
     }
 
