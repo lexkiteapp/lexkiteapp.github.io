@@ -29,7 +29,7 @@ async function main() {
     const prompt = `Canary ${day}-${i}: explain the English word "${w}" simply for a Vietnamese learner, with one example sentence.`;
     const r = await fetch(`${site}/api/ai`, { method: 'POST', headers: { 'content-type': 'application/json', 'user-agent': 'lexkite-ci-canary' }, body: JSON.stringify({ task: 'explain', prompt }) }).catch(() => null);
     const body = r ? await r.json().catch(() => null) : null, c = r ? classify(r.status, body) : 'bad';
-    rs.push(c); console.log(`canary ${i + 1}/${n}: HTTP ${r ? r.status : 'lỗi mạng'} model=${body && body.model} tier=${body && body.tier} → ${c}`);
+    rs.push(c); console.log(`canary ${i + 1}/${n}: HTTP ${r ? r.status : 'lỗi mạng'} model=${body && body.model} tier=${body && body.tier}${body && body.error ? ` error=${body.error} msg=${String(body.msg || '').slice(0, 80)}` : ''} → ${c}`);
   }
   const v = verdict(rs); console.log(`canary: đo ${v.measured}/${n}, lỗi/yếu ${v.bad} (${Math.round(v.rate * 100)} %, ngưỡng ${MAX_BAD_RATE * 100} %) → ${v.red ? 'ĐỎ' : 'xanh'}`);
   if (repo && tok && !dry) try {   // sổ sách (issue/lượt trước) hỏng KHÔNG được đổi kết quả đo: lỗi API/hạn mức của chính GitHub → bỏ qua, mã thoát chỉ theo canary (R3: ghList ném → exit 1 → đỏ giả, ăn vào luật 2 lượt liền)
