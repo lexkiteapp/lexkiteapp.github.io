@@ -17,11 +17,11 @@ status: ready
 ---
 If you want to know how to learn IELTS vocabulary so that it is still there on test day, the short answer is this: learn 10–15 words a day at your level, learn each one inside a phrase, test yourself instead of rereading, and bring every word back on a spacing schedule until you have used it in your own sentence. Long word lists copied into a notebook feel productive, but most of those words fade within days because they were never retrieved or used.
 
-The rest of this guide turns that answer into seven concrete steps, explains [how to break IELTS plateau](/en/blog/how-to-break-ielts-band-plateau/) when vocabulary gaps stall your band score, and provides a sample 30-minute routine with a short self-check.
+The rest of this guide turns that answer into seven concrete steps, explains [how to break IELTS plateau](/en/blog/how-to-break-ielts-band-plateau/) when vocabulary gaps stall your band score, and provides a sample 30-minute routine with a short self-check. Once you have a method, apply it to a theme such as careers using our [IELTS vocabulary for work](/en/blog/ielts-vocabulary-for-work/) collocations.
 
 ## Why IELTS vocabulary disappears so quickly
 
-Most learners who say "I have a bad memory" actually have a process problem. Three habits cause most of the loss.
+Most learners who say "I have a bad memory" actually have a process problem. Three habits cause most of the loss. For a ready topic list to practise these steps, start with our [IELTS vocabulary for education](/en/blog/ielts-vocabulary-for-education/) words and collocations.
 
 - **Studying words that are too far above your level.** A band 5.5 candidate memorising *quintessential* and *ubiquitous* is spending effort on words they will rarely meet and almost never use correctly. Rare words are also the hardest to remember, because nothing you already know supports them.
 - **Learning a word without its partners.** Knowing that *impact* means "effect" is not enough. You also need *have an impact on*, *a significant impact*, *the impact of X on Y*. Without these, learners produce *impact to* or *make an impact for*, which an examiner notices immediately.

@@ -199,7 +199,7 @@ label.field > span { display: block; font-weight: 600; margin-bottom: .35rem; fo
 [dir="rtl"] .fade-start:not(.fade-end) { -webkit-mask-image: linear-gradient(to left, transparent, #000 1.75rem); mask-image: linear-gradient(to left, transparent, #000 1.75rem); }
 .tabs { display: flex; gap: .35rem; padding: .3rem; background: var(--surface-2); border-radius: 14px; overflow-x: auto; scrollbar-width: none; max-width: 100%; } /* không tràn màn hình hẹp */
 .tabs :is(button, a) { border: 0; text-decoration: none; background: transparent; padding: .5rem .95rem; border-radius: 10px; font-weight: 700; color: var(--muted); cursor: pointer; white-space: nowrap; flex: none; display: inline-flex; align-items: center; gap: var(--sp-1); } /* flex: none → tab không co nhỏ hơn chữ (chữ đè tab bên cạnh @360); hàng tab cuộn ngang */
-/* CHỌN – MỘT kiểu (docs/specs/chon-cta-khu-b.md): .on = vòng teal 2px (inset → không xê dịch bố cục, thấy rõ ở tối) + nền accent-soft; hover chỉ đổi NỀN; focus-visible = vòng riêng */
+/* CHỌN – MỘT kiểu (docs/specs/chon-cta-khu… CSS-NOTES §45 */
 :is(.tabs > :is(button, a), .chip):is(.on, [aria-pressed="true"], [aria-selected="true"]) { background: var(--accent-soft); color: var(--text); box-shadow: inset 0 0 0 2px var(--done); }
 button.chip[aria-pressed] { cursor: pointer; font-weight: 700; min-height: 2.25rem; min-width: 2.25rem; justify-content: center; }
 .chip.on::before, .chip[aria-pressed="true"]::before { content: "✓"; font-weight: 800; color: var(--done); margin-inline-end: var(--sp-1); }
@@ -253,14 +253,6 @@ mark { background: color-mix(in srgb, var(--gold) 32%, transparent); color: inhe
 .pic img { width: 100%; height: 100%; object-fit: cover; }
 
 /* ---------- Library ---------- */
-.topic-card { display: flex; flex-direction: column; gap: .5rem; }
-.topic-card .em { font-size: 1.7rem; width: 52px; height: 52px; border-radius: 15px; display: grid; place-items: center; background: var(--surface-2); }
-.topic-card h3 { margin: .2rem 0 0; }
-.word-row { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; gap: 1rem; align-items: center; padding: .9rem .2rem; border-bottom: 1px solid var(--line); }
-.word-row:last-child { border-bottom: 0; }
-.word-row .em { font-size: 1.6rem; width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: var(--surface-2); }
-.word-row .w { font-weight: 800; font-size: 1.06rem; color: var(--text); }
-@media (hover: hover) { .word-row .w:hover { color: var(--primary); } }
 
 /* ---------- Dictionary ---------- */
 .search { display: flex; gap: .6rem; }
@@ -277,7 +269,7 @@ details summary { cursor: pointer; }
 
 /* ---------- Flashcard ---------- */
 .study-wrap { max-width: 680px; margin: 0 auto; }
-.study-top { display: flex; align-items: center; gap: .8rem; margin-bottom: 1rem; }
+.study-top { display: flex; align-items: center; gap: var(--sp-2); flex-wrap: nowrap; margin-bottom: 1rem; }
 .study-top .progress { flex: 1; }
 .flash { perspective: 1600px; -webkit-perspective: 1600px; }
 .flash-inner { position: relative; min-height: 440px; transition: transform .48s cubic-bezier(.25,.8,.25,1); transform-style: preserve-3d; -webkit-transform-style: preserve-3d; cursor: pointer; will-change: transform; transform: translateZ(0); }
@@ -297,7 +289,7 @@ details summary { cursor: pointer; }
 /* Từ của ngày (trang chủ): liên kết chữ lớn đứng riêng → vùng chạm ≥ 44×44 (quality-sweep touch-target 57×33) */
 .wotd-w { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
 /* Thanh chấm điểm dính đáy màn hình, nằm SAU thẻ trong luồng → cuộn hết vẫn thấy trọn nội dung */
-.grade-bar { position: sticky; bottom: 0; z-index: 6; margin: 1rem -.75rem 0; padding: .65rem .75rem calc(.65rem + env(safe-area-inset-bottom)); background: linear-gradient(to top, var(--bg) 80%, transparent); }
+.grade-bar { position: sticky; bottom: 0; z-index: 6; margin: 1rem -.75rem 0; padding: .65rem .75rem calc(.65rem + env(safe-area-inset-bottom)); background: var(--bg); }
 .grade-bar .grades { margin-top: 0; }
 html[data-has-grade] { scroll-padding-bottom: 6.5rem; }
 /* Nút chấm FSRS: tông nhạt theo nghĩa (đỏ · cam · xanh lá · teal thương hiệu), độ nảy 3D đàn hồi */
@@ -434,9 +426,6 @@ html[data-has-grade] { scroll-padding-bottom: 6.5rem; }
 .legend i { width: 12px; height: 12px; border-radius: 3px; }
 
 /* ---------- Deck ---------- */
-.deck-row { display: grid; grid-template-columns: 46px 1.1fr 1.7fr auto auto; gap: .9rem; align-items: center; padding: .75rem .2rem; border-bottom: 1px solid var(--line); }
-.deck-row .em { font-size: 1.4rem; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--surface-2); overflow: hidden; }
-.deck-row .em img { width: 100%; height: 100%; object-fit: cover; }
 .empty { text-align: center; padding: 3rem 1rem; color: var(--muted); }
 .empty .em { font-size: 3.2rem; margin-bottom: .5rem; }
 .empty a:not(.btn) { text-decoration: underline; text-underline-offset: 2px; } /* link trong câu: không chỉ phân biệt bằng màu (axe link-in-text-block, quality-sweep 1/11) */
@@ -487,10 +476,10 @@ html[data-has-grade] { scroll-padding-bottom: 6.5rem; }
   .pron > span { padding: .2rem .3rem .2rem .55rem; }
   .entry-word { font-size: 1.8rem; }
   .wotd { grid-template-columns: 80px minmax(0, 1fr) !important; }
-  .deck-row { grid-template-columns: 40px minmax(0, 1fr) auto; }
-  .hide-sm { display: none !important; }
   .options.two { grid-template-columns: 1fr; }
   h1 { font-size: 1.45rem; }
+
+
 }
 @media (max-width: 480px) {
   .gsearch input { padding-left: 1.85rem; padding-right: .5rem; font-size: .88rem; text-overflow: ellipsis; }
@@ -1125,8 +1114,6 @@ html.has-banner .main { padding-bottom: calc(60px + env(safe-area-inset-bottom))
 .g-row b { font-weight: 600; }
 .g-test { color: var(--primary); }
 @media (max-width: 640px) { .g-prog { width: 56px; } .g-chap > summary small { display: none; } }
-.clamp2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.6em; }
-.topic-meta { font-weight: 700; margin-top: auto; }
 .resume { margin-top: .8rem; }
 /* Chế độ tối: chữ XP/chuỗi ngày sáng hơn cho dễ đọc trên nền tối */
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pill.xp { color: var(--gold); } :root:not([data-theme="light"]) .pill.fire { color: #fb923c; } }
@@ -1187,8 +1174,8 @@ body.focus .shell, .lk-fo .shell { grid-template-columns: 1fr; }
 @media (max-width:480px){.top-stats .lsw-b{width:var(--tap, 44px);min-width:44px;min-height:44px;padding:0;justify-content:center}.top-stats .lsw-c{display:none}}
 /* Danh sách dài & khối dưới trang: chỉ vẽ khi cuộn tới (Baseline content-visibility) – LCP nhanh & cuộn mượt */
 @supports (overflow-anchor: auto) {
-.word-row, .model-row, .md-item { content-visibility: auto; contain-intrinsic-size: auto 72px; }
   .w-feats, .w-foot { content-visibility: auto; contain-intrinsic-size: auto 400px; }
+
 }
 @media (max-width: 1023px) { body.v2pre .topbar, body.v2pre #bnav { display: none !important; } }
 @media (max-width: 1023px) { body.hbpre .topbar { display: none !important; } } /* hbpre: Từ vựng/Thư viện/Thi thử có thanh hub riêng (ST2.hubbar) → ẩn thanh trên cũ từ đầu, hết nhảy bố cục */
@@ -1254,9 +1241,6 @@ button.avatar { border: 0; padding: 0; cursor: pointer; font: inherit; font-weig
 .gmix-leg span { display: inline-flex; align-items: center; gap: .3rem; }
 .gmix-leg i { width: .7rem; height: .7rem; border-radius: 3px; display: inline-block; }
 .gm-again { background: var(--again); } .gm-hard { background: var(--hard); } .gm-good { background: var(--good); } .gm-easy { background: var(--accent); }
-.lv-filter { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; margin-top: .8rem; }
-.lv-filter .chip { cursor: pointer; min-height: var(--tap, 32px); font: inherit; font-size: .85rem; border: 1px solid var(--line); }
-.lv-filter .chip.on { background: var(--primary); color: var(--primary-ink); border-color: var(--primary); }
 /* Thẻ "hub-hero": nút dài (es/de/ru…) không được ép cột chữ – điện thoại thì nút xuống dòng, rộng hết thẻ */
 .hub-hero { flex-wrap: wrap; }
 .hub-hero .hub-tx { flex: 1 1 14rem; }
@@ -1338,7 +1322,6 @@ a > .i-dir:first-child, button > .i-dir:first-child { margin-inline-end: .2em; }
 /* Trang pháp lý: dùng font hệ thống (văn bản dài, không cần webfont → nhẹ hơn, không đợi tải font) */
 body:has(> main.doc) { --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
 /* 📱 Nút cài app trên thanh trên: vùng chạm ≥ 44×44 ở 360 px (mobile-qa: 38×35) */
-.top-stats #installBtn { min-width: 44px; min-height: 44px; justify-content: center; }
 /* 📕 Thẻ Sổ lỗi sai (#/mistakes): đầu thẻ = câu… CSS-NOTES §35 */
 .card.mb { display: flex; flex-direction: column; gap: var(--sp-3); margin-bottom: var(--sp-3); }
 /* 🔊 Câu + loa dùng chung: chữ chiếm hết dòng, loa cố định ở mép cuối (LTR/RTL), không trôi theo chỗ xuống dòng */
@@ -1448,28 +1431,26 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
 [class*=material-symbols][data-ms]:not(.absolute,.fixed,.sticky){position:relative}
 .msv{position:absolute;inset:0;width:100%;height:100%;fill:currentColor;pointer-events:none}
 
-/* kiểm toán 18/11 (lesson-perf): cờ data-has-* do ui.js đặt thay cho :has() gốc html/body – mỗi lần DOM đổi, :has() gốc buộc tính lại style cả cây (~25 % thời gian luồng chính của 1 bài học ở CPU 4×) */
-/* P0 kiểm toán 18/11: hàng nút chép chính tả ở 390 px – Câu trước/Câu sau chia đều dòng sau (nút Nghe chiếm cả dòng ở lazy-ui.css) */
+/* kiểm toán 18/11 (lesson-perf): cờ data-has-* do ui.js đặt thay cho :has() gốc html/body… CSS-NOTES §46 */
+/* P0 kiểm toán 18/11: hàng nút chép chính tả ở 390 px… CSS-NOTES §47 */
 @media (max-width: 480px) { .q-card .row.center #dPrev, .q-card .row.center #dNext { flex: 1 1 0; min-width: 0; } }
-/* Ngày học (#/day/N), tối: sao trong viên XP vẽ #10302f trên nền viên #1d2f33 (tương phản 1,01 – vqa icon-invisible); mẫu Stitch giữ nguyên, ghi đè đúng sao đó bằng màu chữ tiêu đề */
+/* Ngày học (#/day/N), tối: sao trong viên XP vẽ #10302f trên n… CSS-NOTES §48 */
 :root:not([data-theme=light]) .v2s-day .dk\:bg-\[\#1d2f33\]>.material-symbols-outlined.dk\:text-\[\#10302f\],:root[data-theme=dark] .v2s-day .dk\:bg-\[\#1d2f33\]>.material-symbols-outlined.dk\:text-\[\#10302f\]{color:var(--heading)}
-/* scroll-perf (22/11): ngọn lửa chuỗi (st-fl, runtime.js) lay bằng transform trên <path> con của SVG = KHÔNG lên lớp ghép (compositor) → mỗi khung hình tính lại bố cục SVG (layout 393 lần/389 khung ở #/train, #/me, #/library… vì ngọn lửa nằm trên thanh trên cố định). Lay cả ngọn (transform trên chính <svg>, phần tử HTML → compositor) thay hai path con: cùng nhịp 1,6 s, cùng biên độ, 0 layout khi cuộn */
+/* scroll-perf (22/11): ngọn lửa chuỗi (st-fl, runtime.js) lay… CSS-NOTES §49 */
 @media (prefers-reduced-motion: no-preference) {
   .st-fl[data-fl=active] .fl-mid, .st-fl[data-fl=milestone] .fl-mid, .st-fl[data-fl=active] .fl-core, .st-fl[data-fl=milestone] .fl-core { animation: none !important; }
   .st-fl[data-fl=active], .st-fl[data-fl=milestone] { transform-origin: 50% 100%; animation: stFlAll 1.6s ease-in-out infinite alternate; will-change: transform; }
   @keyframes stFlAll { from { transform: scale(1, 1); } to { transform: scale(.97, 1.04); } }
 }
-/* rà soát 23/11 (P0): khung Stitch dùng `fixed bottom-0 w-full` KHÔNG kèm left-0 → ở khổ > 390 px (768) thanh tab đứng ở vị trí tĩnh (lệch phải 189 px, mất tab "Tôi"); neo cả hai mép như #bnav. Nút "Học tiếp" của Phát âm chạm sát hai mép + dính thanh tab: lề 16 px, bo, chừa chỗ cuối trang */
+/* rà soát 23/11 (P0): khung Stitch dùng `fixed bottom-0 w-full… CSS-NOTES §50 */
 @media (max-width: 1023px) { body.v2on nav.fixed.bottom-0.w-full, body.v2on header.fixed.top-0.w-full { left: 0; right: 0; } }
-@media (max-width: 1023px) { .v2s-pron-hub { padding-bottom: calc(var(--sp-5) * 7 + env(safe-area-inset-bottom, 0px)); } .v2s-pron-hub div.fixed > div { padding-inline: var(--sp-4); padding-bottom: var(--sp-3); } .v2s-pron-hub button[data-href] { border-radius: var(--r-card, 18px); } }
-
-.deck-more { display: contents; } .deck-more > summary { list-style: none; cursor: pointer; } .deck-more > summary::-webkit-details-marker { display: none; } .deck-more[open] { display: block; flex-basis: 100%; } .deck-more > .row { margin-top: var(--sp-2); } /* Bộ thẻ: Học = CTA chính, còn lại gói vào ⋯ Thêm (docs/specs/chon-cta-khu-b.md) */
+@media (max-width: 1023px) { .v2s-pron-hub { padding-bottom: calc(var(--sp-5) * 7 + env(safe-area-inset-bottom, 0px)); } .v2s-pron-hub div.fixed > div { padding-inline: var(--sp-4); padding-bottom: var(--sp-3); } .v2s-pron-hub button[data-href] { border-radius: var(--r-card, 18px); } } /* Bộ thẻ: Học = CTA chính, còn lại gói vào ⋯ Thêm (docs/specs/chon-cta-khu-b.md) */
 /* Luyện tập (Stitch v2): tên ô ~22/30 px màu chữ chính (liên kết bao thẻ không san hô) – đúng mẫu practice */
 .v2s-practice .skill-card h4 { font-size: var(--fs-lg); line-height: 1.43; color: var(--heading); }
 .v2s-practice .skill-card h4 > a { color: inherit; text-decoration: none; }
 .v2s-practice :is(h1, h2, h3, h4, p) { margin: 0; } /* Tailwind preflight của mẫu = lề 0; lề h4/p chung của app làm thẻ cao hơn mẫu ~14 px */
 .v2s-exam-readiness :is(h1, h2, h3, h4, p) { margin: 0; } /* idem Luyện tập: lề h3/p chung của app làm thẻ gợi ý cao hơn mẫu ~12 px */
-/* Vùng chạm ≥ 44 px (quality-sweep #53): hộp thật dài ra, lề âm bù lại → bố cục không đổi (stitch-diff khoá pixel). Công tắc: viền trong suốt giữ nguyên viên thuốc 28 px. */
+/* Vùng chạm ≥ 44 px (quality-sweep #53): hộp thật dài ra, lề â… CSS-NOTES §51 */
 .v2s-today-new button.w-full.text-center { display: flex; align-items: center; justify-content: center; min-height: 44px; margin-block: -10px; }
 .v2s-today-new a[class~="text-[11px]"][class~="font-extrabold"], .v2s-me a[class~="text-[13px]"][class~="leading-[18px]"] { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; margin-block: -13px; }
 .v2s-me button.w-9.h-9 { min-width: 44px; min-height: 44px; margin: -4px; }
@@ -1498,3 +1479,24 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
   .tabs[role="tablist"] { padding-inline-end: var(--sp-6); }
   .tabs[role="tablist"] > * { scroll-snap-align: center; flex: none; }
 }
+
+/* Ôn thẻ 6/12 */
+.study-wrap { padding-top: env(safe-area-inset-top, 0); }
+.study-top > .icon-btn { flex: none; min-width: 44px; min-height: 44px; }
+.study-top > span.small { flex: none; max-width: 7.5rem; line-height: 1.2; text-align: right; white-space: nowrap; }
+.pron2 { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-1) var(--sp-4); }
+.pron-acc { display: inline-grid; grid-template-columns: 2rem auto auto; align-items: center; gap: var(--sp-1); }
+.pron2 .icon-btn.sm { min-width: 44px; min-height: 44px; }
+.pron2 .ipa-st { display: block; line-height: 1.2; }
+.grade-bar::before { content: ""; position: absolute; inset: auto 0 100%; height: var(--sp-5); background: linear-gradient(to top, var(--bg), transparent); pointer-events: none; }
+.grade-hint { margin: 0 0 var(--sp-2); text-align: center; font-size: var(--fs-xs); color: var(--muted); }
+:is(.wi-more, .wi-gen) { margin-top: var(--sp-3); }
+.wi-more .tiny { margin-top: var(--sp-3); }
+:is(.wi-more, .wi-gen) > summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: var(--sp-2); min-height: 44px; padding: var(--sp-2) var(--sp-4); border-radius: var(--r-sm); font-weight: 700; }
+:is(.wi-more, .wi-gen) > summary::-webkit-details-marker { display: none; }
+.wi-more > summary { color: var(--muted); border: 1.5px solid var(--border); }
+.wi-more > summary::before { content: "＋"; }
+.wi-more[open] > summary::before { content: "－"; }
+.wi-gen > summary { color: var(--primary); border: 1.5px dashed color-mix(in srgb, var(--primary) 55%, transparent); background: color-mix(in srgb, var(--primary) 8%, transparent); flex-wrap: wrap; row-gap: 0; }
+.wi-gen > summary .muted { flex-basis: 100%; font-weight: 500; font-size: var(--fs-xs); }
+.wc-hd .wi-pron { justify-content: flex-start; }

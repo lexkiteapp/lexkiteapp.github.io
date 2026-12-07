@@ -4,6 +4,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module'; import jsdom from 'jsdom';
 import { build, buildExam, hasSrc, EX_LV, EXT } from '../target/exam-es-lib.mjs';
 import * as FR from '../target/conj-fr.mjs'; import { coreFiles } from '../target/lib.mjs';
+import { appSrc } from './lib/app-src.mjs';
 const require = createRequire(import.meta.url), WEB = 'web';
 let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.error('✗', m); } else console.log('✓', m); };
 const rd = f => JSON.parse(fs.readFileSync(f, 'utf8'));
@@ -34,7 +35,7 @@ ok(nounCz.every(i => i.o.every(o => o === i.a || (gen[o] && gen[o] !== gen[i.a])
 ok(EXT.es.D === 'content/exams/es/' && EXT.fr.G === 'FRX' && EXT.fr.iso3 === 'fra', 'bảng EXT có es + fr');
 
 // (c) gói thật: chưa có nguồn → không có gói, App.frX trống; có nguồn → App.frX liệt kê đúng các gói
-const frX = (fs.readFileSync(path.join(WEB, 'js/app.js'), 'utf8').match(/^App\.frX = (\{.*?\});/m) || [])[1];
+const frX = (appSrc().match(/^App\.frX = (\{.*?\});/m) || [])[1];
 ok(!!frX, 'app.js có bảng App.frX');
 const X = new Function('return ' + frX)(), real = buildExam('fr'), have = hasSrc('fr');
 ok(Object.keys(X.lv).join() === have.join() && Object.keys(real.files).filter(f => /^x-[A-C]\d\.js$/.test(f)).length === have.length, `App.frX.lv khớp nguồn Tatoeba đã có (${have.length}/${EX_LV.length} cấp)`);

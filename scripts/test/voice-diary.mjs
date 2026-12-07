@@ -8,6 +8,7 @@ import * as CH from '../../functions/api/challenge.js';
 import * as PG from '../../functions/c/[[path]].js';
 import { VD_EV } from '../../functions/api/hit.js';
 import { PUBLIC_KEYS } from '../../functions/api/config.js';
+import { appSrc } from './lib/app-src.mjs';
 
 const errs = []; let n = 0;
 const ok = (c, m) => { n++; if (!c) errs.push(m); };
@@ -164,7 +165,7 @@ ok(idb.data.size === 0 && !A.w.localStorage.getItem('lk.vd') && A.$('#vdgo'), 'x
 // công tắc khẩn
 { const K = await app({ canned: () => spk(1), now: clock, idb: fakeIDB(), off: true }); ok(/tạm nghỉ/.test(K.$('#vd').textContent) && !K.calls.beacon.length && !K.$('#vdgo'), 'vd_kill → báo tạm nghỉ, không đếm, không thu'); }
 // lối vào + gói lười + i18n
-ok(/diary: 'diary'/.test(rd('web/js/app.js')) && /diary: \[[^\]]*'cpack\/diary-app\/diary\.js'\]/.test(rd('web/js/bundles.js')) && /diaryvid: \[[^\]]*'cpack\/diary-app\/diary-video\.js'\]/.test(rd('web/js/bundles.js')), 'route #/diary + gói lười diary/diaryvid (video chỉ nạp khi chia sẻ)');
+ok(/diary: 'diary'/.test(appSrc()) && /diary: \[[^\]]*'cpack\/diary-app\/diary\.js'\]/.test(rd('web/js/bundles.js')) && /diaryvid: \[[^\]]*'cpack\/diary-app\/diary-video\.js'\]/.test(rd('web/js/bundles.js')), 'route #/diary + gói lười diary/diaryvid (video chỉ nạp khi chia sẻ)');
 ok(['web/js/ux1.js', 'web/js/speaking.js', 'web/cpack/score-app/score30.js'].every(f => /#\/diary/.test(rd(f)) && /vdOn/.test(rd(f))), 'lối vào: Luyện › Kỹ năng, kết quả Nói, thẻ điểm 30 s – đều ẩn theo công tắc');
 ok(/\bdiary\b/.test((rd('scripts/build-i18n.sh').match(/^LAZY="([^"]*)"/m) || [])[1]), 'nhóm i18n lười diary');
 const enKeys = Object.keys((() => { const c3 = {}; c3.self = c3; vm.createContext(c3); vm.runInContext(rd('web/js/i18n/en/diary.js'), c3); return c3.I18N_DICT.en; })());

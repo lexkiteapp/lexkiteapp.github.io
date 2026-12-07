@@ -6,8 +6,8 @@ import LKStrings
 public enum ReadingRules {
     /// the keyword chip scrolls to its word, then opens the popup after this
     public static let keywordPopupDelayMs = 350
-    public static let defaultHighlights = "kw"
-    public static let highlightKeys = ["kw", "awl", "link", "mine"]
+    public static let defaultHighlights = "kw mine known"   // web reading.js (#3371)
+    public static let highlightKeys = ["kw", "awl", "link", "mine", "known", "new"]
     /// minutes = max(2, round(words / 140))
     public static let wordsPerMinute = 140.0
 }
@@ -69,9 +69,10 @@ public struct ReaderPage: Sendable {
     public let reading: JSON
     public let passage: [[[Lexis.Piece]]]
     /// Highlight layers, strongest first: a word carries ONE style (the first layer that is on and applies). Words in `highlightCommon` (web cpack/readings/hl.js COMMON) are never painted, except keywords and phrase members.
-    public static let layers = ["mine", "kw", "link", "awl"]
+    public static let layers = ["known", "mine", "kw", "link", "awl", "new"]   // web cpack/readings/hl.js LAYERS
     public static func has(_ cls: String, _ w: String, _ ph: String?, _ l: String) -> Bool {
         let c = Set(cls.split(separator: " ").map(String.init))
+        if l == "new" { return !c.contains("mine") && !c.contains("known") && ph == nil && w.utf16.count > 2 && !SkillsConsts.current.highlightCommon.contains(w) }
         return l == "link" ? (c.contains("link") || c.contains("col")) : c.contains(l) && (l == "kw" || ph != nil || !SkillsConsts.current.highlightCommon.contains(w))
     }
     public func layerOf(_ cls: String, _ w: String, _ ph: String?, on: Set<String>) -> String? { Self.layers.first { on.contains($0) && Self.has(cls, w, ph, $0) } }
@@ -88,9 +89,9 @@ public struct ReaderPage: Sendable {
     public var words: Int { sentences.reduce(0) { $0 + $1.filter(\.isWord).count } }
     public var keywords: [String] { reading.strs("keywords") }
 
-    public init(_ r: JSON, lexis: Lexis, inDeck: (String) -> Bool) {
+    public init(_ r: JSON, lexis: Lexis, inDeck: (String) -> Bool, known: (String) -> Bool = { _ in false }) {
         reading = r
-        passage = lexis.markText(r.s("text"), keywords: Set(r.strs("keywords").map { $0.lowercased() }), mine: inDeck)
+        passage = lexis.markText(r.s("text"), keywords: Set(r.strs("keywords").map { $0.lowercased() }), mine: inDeck, known: known)
     }
     /// the text of a sentence: tokens joined, whitespace collapsed, trimmed (the context saved with a word)
     public static func plain(_ s: [Lexis.Piece]) -> String {
@@ -100,7 +101,7 @@ public struct ReaderPage: Sendable {
     public static func highlights(_ settings: JSON) -> [String] {
         (settings.t("hl") ? settings.s("hl") : ReadingRules.defaultHighlights).split(separator: " ").map(String.init)
     }
-    /// a chip toggled: the new setting (chips on, in the order kw awl link mine)
+    /// a chip toggled: the new setting (chips on, in the order kw awl link mine known new)
     public static func toggled(_ on: [String], _ k: String) -> [String] {
         let s = Set(on); let t = s.contains(k) ? s.subtracting([k]) : s.union([k])
         return ReadingRules.highlightKeys.filter(t.contains)

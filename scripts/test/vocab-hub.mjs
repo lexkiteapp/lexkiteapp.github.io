@@ -1,6 +1,7 @@
 // 📚 Tab Từ vựng: chạy web/js/vocab-hub.js thật với dữ liệu giả – CTA theo số thẻ, đủ mọi lối đi cũ, ô tra từ sang #/dict (mã hoá), mã nằm ở gói lười.
 import fs from 'node:fs'; import vm from 'node:vm'; import assert from 'node:assert/strict';
-const src = fs.readFileSync('web/js/vocab-hub.js', 'utf8'), app = fs.readFileSync('web/js/app.js', 'utf8'), hubs = fs.readFileSync('web/js/hubs.js', 'utf8');
+import { appSrc } from './lib/app-src.mjs';
+const src = fs.readFileSync('web/js/vocab-hub.js', 'utf8'), app = appSrc(), hubs = fs.readFileSync('web/js/hubs.js', 'utf8');
 assert.match(fs.readFileSync('web/js/bundles.js', 'utf8'), /vhub: \['js\/st\/v2\/vocab-hub\.js', 'js\/vocab-hub\.js'\]/); assert.match(app, /ROUTE_BUNDLE = \{[^}]*\bvocab: \['ux1', 'words', 'vhub'\]/); assert.equal(app.slice(app.indexOf('const ROUTE_BUNDLE'), app.indexOf('};', app.indexOf('const ROUTE_BUNDLE'))).match(/\bvocab:/g).length, 1, 'ROUTE_BUNDLE chỉ một khóa vocab (khóa sau đè mất gói)'); assert.doesNotMatch(hubs, /routes\.vocab\s*=/);
 const removed = [];
 const run = (due, exam) => { let d; const el = () => { const o = { value: '', on: {}, addEventListener: (n, fn) => { o.on[n] = fn; }, scrollIntoView() { o.seen = true; } }; return o; }, q = el(), f = el(), loc = { hash: '#/vocab' };
