@@ -840,44 +840,14 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     if (a && !e.defaultPrevented && a.getAttribute('href') === location.hash) { e.preventDefault(); route(); } // đã có bộ nghe khác nhận (vd avatar #/me mở menu tài khoản ngay trên trang Tôi) → không vẽ lại trang (đóng mất menu)
   });
 
-  // ---------- Tìm kiếm toàn cục + gợi ý ----------
+  // ---------- Tìm kiếm toàn cục + gợi ý: mã ở js/idle-page.js (gói lười 'idlep', nạp lúc rảnh hoặc ngay khi chạm ô #gq) ----------
+  const idlep = () => App.need('idlep');
   (function search() {
-    const input = $('#gq'), box = $('#suggest');
+    const input = $('#gq');
     if (input && matchMedia('(max-width: 600px)').matches) { input.setAttribute('data-i18n-placeholder', 'Tra từ…'); input.placeholder = 'Tra từ…'; } // màn hẹp: bỏ gợi ý phím tắt (không có bàn phím) để chữ không bị cắt
     input.setAttribute('data-i18n-aria-label', 'Tra từ'); input.setAttribute('aria-label', 'Tra từ'); // khóa gốc – I18N.apply() dịch khi từ điển sẵn sàng (đừng gọi t() lúc nạp module)
-    let items = [], idx = -1, timer = null, seq = 0;
-    const render = () => {
-      box.hidden = !items.length;
-      box.innerHTML = items.map((it, i) => `<a href="#/dict/${encodeURIComponent(it.word)}" class="${i === idx ? 'on' : ''}">${it.local ? '📗' : '🔎'} <b>${esc(it.word)}</b><span class="vi">${esc(it.vi || '')}</span></a>`).join('');
-    };
-    const go = w => { ++seq; items = []; box.hidden = true; input.value = ''; input.blur(); location.hash = `#/dict/${encodeURIComponent(w)}`; };
-    input.addEventListener('input', () => {
-      const q = input.value.trim().toLowerCase();
-      clearTimeout(timer); idx = -1;
-      if (!q) { items = []; ++seq; return render(); }
-      const my = ++seq; App.typedAt = Date.now();
-      const mine = window.Lex ? Lex.suggest(q, 6).then(r => r.map(x => ({ word: x.word, vi: App.meanOf(x.entry), local: true }))).catch(() => [])
-        : Promise.resolve(Object.keys(INDEX).filter(k => k.startsWith(q)).slice(0, 6).map(k => ({ word: INDEX[k].word, vi: App.meanOf(INDEX[k]), local: true })));
-      mine.then(local => { if (my !== seq) return; items = [...local, ...items.filter(i => !i.local && !local.some(l => l.word === i.word) && i.word.startsWith(q))].slice(0, 8); render(); }); // kết quả cũ về sau không đè
-      timer = setTimeout(async () => {
-        try {
-          const r = await Dict.dm(`sug?s=${encodeURIComponent(q)}&max=8`);
-          if (!r || my !== seq) return;
-          await mine; if (my !== seq) return;
-          const extra = r.map(x => x.word).filter(w => /^[a-z][a-z' -]*$/.test(w) && !items.some(i => i.word === w)).slice(0, 8 - items.length).map(w => ({ word: w, vi: INDEX[w] ? App.meanOf(INDEX[w]) : '' }));
-          items = [...items, ...extra]; render();
-        } catch (e) { /* offline */ }
-      }, 180);
-    });
-    input.addEventListener('focus', () => { if (window.Lex) Lex.warm().catch(() => {}); }, { once: true });
-    input.addEventListener('keydown', e => {
-      if (e.key === 'ArrowDown') { idx = Math.min(items.length - 1, idx + 1); render(); e.preventDefault(); }
-      else if (e.key === 'ArrowUp') { idx = Math.max(-1, idx - 1); render(); e.preventDefault(); }
-      else if (e.key === 'Enter') { const w = idx >= 0 ? items[idx].word : input.value.trim(); if (w) go(w); }
-      else if (e.key === 'Escape') { box.hidden = true; input.blur(); }
-    });
-    input.addEventListener('blur', () => setTimeout(() => { box.hidden = true; }, 150));
-    box.addEventListener('mousedown', e => { const a = e.target.closest('a'); if (a) { e.preventDefault(); go(decodeURIComponent(a.getAttribute('href').split('/').pop())); } });
+    const ld = () => { idlep().catch(() => {}); }; // chạm/focus/gõ lần đầu → nạp ngay; chữ đã gõ được phát lại khi gói tới (idle-page.js)
+    ['focus', 'pointerdown', 'keydown', 'input'].forEach(ev => input.addEventListener(ev, ld, { once: true }));
     document.addEventListener('keydown', e => {
       if (e.key === '/' && !e.target.matches('input, textarea, select')) { e.preventDefault(); input.focus(); }
     });
@@ -1168,44 +1138,15 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   }
   App.bindCommon = bindCommon;
 
-  // ---------- Cài app (PWA) & trạng thái mạng ----------
-  let installEvt = null;
+  // ---------- Cài app (PWA) & trạng thái mạng: nút/gợi ý cài ở js/idle-page.js (gói 'idlep'); ở đây chỉ giữ phần phải đồng bộ ----------
   const isStandalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true || !!(window.VBNative && VBNative.is); // app gốc iOS/Android = đã cài → không mời "Cài app"/"Thêm vào MH chính"
   const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) && !/crios|fxios/i.test(navigator.userAgent);
-  const playKind = () => !!(window.LKGetApp && LKGetApp.kind() === 'play'); // Android có bản Google Play → nút cài mở Play thay vì PWA
-  function showInstallBtn() {
-    if (Store.isExtension || isStandalone() || $('#installBtn')) return;
-    if (!installEvt && !isIOS() && !playKind()) return;
-    const b = document.createElement('button');
-    b.id = 'installBtn'; b.className = 'pill'; b.style.cursor = 'pointer'; b.style.color = 'var(--primary)';
-    b.innerHTML = `📲 <span class="hide-sm">${playKind() ? t('Tải app') : t('Cài app')}</span>`;
-    b.title = playKind() ? t('Tải app') : t('Cài Lexkite lên màn hình chính');
-    b.onclick = async () => {
-      if (playKind()) { LKGetApp.open('top'); return; }
-      if (installEvt) { installEvt.prompt(); const r = await installEvt.userChoice; if (r.outcome === 'accepted') { b.remove(); toast('🎉 ' + t('Đã cài Lexkite!')); } installEvt = null; return; }
-      modal(`<h2>📲 ${t('Cài Lexkite lên iPhone')}</h2><ol style="line-height:2;padding-left:1.2rem"><li>${t('Bấm nút <b>Chia sẻ</b> <span style="font-size:1.2rem">⎋</span> ở thanh dưới của Safari')}</li><li>${t('Chọn <b>“Thêm vào MH chính”</b> (Add to Home Screen)')}</li><li>${t('Bấm <b>Thêm</b> – biểu tượng Lexkite sẽ xuất hiện như một app')}</li></ol><button class="btn primary block" data-close>${t('Đã hiểu')}</button>`);
-    };
-    $('.top-stats').prepend(b);
-  }
-  // Chrome bắn sự kiện này bất kỳ lúc nào: chèn nút ngay sẽ đẩy cả cụm thanh trên sang trái 50 px khi đang đọc (CLS, J8 đỏ ngẫu nhiên) → chèn ở lần chuyển trang kế tiếp
-  window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; window.addEventListener('hashchange', showInstallBtn, { once: true }); setTimeout(() => App.installNudge && App.installNudge(), 25000); });
-  window.addEventListener('appinstalled', () => { const b = $('#installBtn'); if (b) b.remove(); });
-  // Gợi ý cài app đúng lúc (như các app lớn): trên điện thoại, sau khi đã học ≥ 3 ngày, tối đa 1 lần/14 ngày – không làm phiền người mới
-  App.installNudge = () => {
-    try {
-      if (Store.isExtension || isStandalone() || !matchMedia('(max-width: 900px)').matches || (!installEvt && !isIOS())) return;
-      if (!window.LKGetApp) { App.getApp().then(() => App.installNudge()); return; } // có app trên cửa hàng (Play/App Store) → js/install-sheet.js lo lời mời, nudge PWA này chỉ là dự phòng
-      if (/^(play|ios)$/.test(LKGetApp.kind())) return;
-      const active = Object.values(state.game.days || {}).filter(d => d.xp || d.reviews).length, last = +localStorage.getItem('vb.nudgeAt') || 0;
-      if (active < 3 || Date.now() - last < 14 * 864e5 || document.querySelector('.install-nudge')) return;
-      localStorage.setItem('vb.nudgeAt', Date.now());
-      const n = document.createElement('div'); n.className = 'install-nudge card';
-      n.innerHTML = `<div class="row nowrap" style="gap:.7rem"><img src="icons/icon-192.png" alt="" width="44" height="44" style="border-radius:12px"><div style="flex:1;min-width:0"><b>${t('Cài Lexkite như một app')}</b><div class="tiny muted">${t('Mở nhanh từ màn hình chính, toàn màn hình, học được cả khi offline')}</div></div><button class="icon-btn sm" data-x aria-label="${t('Đóng')}">✕</button></div><button class="btn primary block" data-go style="margin-top:.6rem">📲 ${t('Cài ngay – miễn phí')}</button>`;
-      document.body.appendChild(n);
-      n.querySelector('[data-x]').onclick = () => n.remove();
-      n.querySelector('[data-go]').onclick = () => { n.remove(); showInstallBtn(); const b = $('#installBtn'); if (b) b.click(); };
-    } catch (e) { /* bỏ qua */ }
-  };
+  App.isStandalone = isStandalone; App.isIOS = isIOS; // idle-page.js dùng lại
+  // Stub không đệ quy: nút cài chỉ có việc khi có sự kiện cài / iOS / có LKGetApp (bản Play) → mới nạp gói; không thì như cũ: không làm gì
+  const showInstallBtn = () => { if (App.installEvt || isIOS() || window.LKGetApp) idlep().then(() => { if (App.showInstallBtn) App.showInstallBtn(); }).catch(() => {}); };
+  App.installNudge = function stub() { idlep().then(() => { if (App.installNudge !== stub) App.installNudge(); }).catch(() => {}); }; // bản thật do idle-page.js ghi đè
+  App.installEvt = null; // sự kiện beforeinstallprompt chỉ bắn một lần, sớm → bắt ngay; gói idlep đọc lại từ đây
+  window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); App.installEvt = e; if (App.onInstall) App.onInstall(); });
   const netState = () => { document.body.classList.toggle('offline', !navigator.onLine); };
   window.addEventListener('offline', () => { netState(); toast('📴 ' + t('Mất kết nối – vẫn ôn tập được, tra từ mới cần mạng')); });
   window.addEventListener('online', () => { netState(); toast('✅ ' + t('Đã có mạng trở lại')); });
@@ -1246,6 +1187,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     // Bàn phím ảo "resizes-visual" (iOS WKWebView, Chrome Android): --kb = cao bàn phím → html thêm đệm đáy (style.css), ô #ans không bị che
     if (window.visualViewport) { const vv = window.visualViewport, root = document.documentElement, kb = () => { const h = Math.max(0, Math.round(innerHeight - vv.height - vv.offsetTop)); root.style.setProperty('--kb', (h > 80 ? h : 0) + 'px'); }; vv.addEventListener('resize', kb); vv.addEventListener('scroll', kb); }
     netState(); setTimeout(showInstallBtn, 1500);
+    later(() => idlep().catch(() => {})); // ô tìm kiếm + nút cài app: nạp lúc rảnh (hoặc ngay khi chạm #gq)
     document.addEventListener('visibilitychange', async () => { if (!document.hidden) { state.cards = await Cards.mine(); state.stats = await Stats.get(); state.game = await Game.get(); updateChrome(); applyFreeze().catch(() => {}); } });
     setTimeout(() => idle(() => App.isAdmin().catch(() => {})), 3000);
     window.addEventListener('lk:tl', async () => { state.cards = await Cards.mine(); updateChrome(); }); // đổi ngôn ngữ đích (Cài đặt) → Sổ từ/Ôn theo ngôn ngữ mới

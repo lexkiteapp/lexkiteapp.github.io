@@ -459,3 +459,7 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 .lv-filter { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; margin-top: .8rem; }
 .lv-filter .chip { cursor: pointer; min-height: var(--tap, 32px); font: inherit; font-size: .85rem; border: 1px solid var(--line); }
 .lv-filter .chip.on { background: var(--primary); color: var(--primary-ink); border-color: var(--primary); }
+@media (max-width: 900px) {
+  .hide-sm { display: none !important; }
+}
+.top-stats #installBtn { min-width: 44px; min-height: 44px; justify-content: center; }
