@@ -12,7 +12,7 @@ export function usage() {
   if (U) return U;
   globalThis.self = globalThis.self || globalThis;
   require(R('web/js/usage-core.js'));
-  for (const f of fs.readdirSync(R('web/js/usage')).sort()) require(R('web/js/usage/' + f));
+  for (const f of fs.readdirSync(R('web/cpack/usage')).sort()) require(R('web/cpack/usage/' + f));
   return (U = self.LK_USAGE);
 }
 const TYPES = { p: 'dependent preposition / collocation', v: 'verb pattern (to-V / V-ing …)', a: 'adverb form / position', s: 'sentence structure', c: 'confusable word pair' };

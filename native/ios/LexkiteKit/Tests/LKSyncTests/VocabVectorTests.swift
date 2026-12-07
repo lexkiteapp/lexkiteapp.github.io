@@ -7,7 +7,7 @@ import XCTest
 /// M3 vocabulary logic (parity P04/P05): the native port (LKStore/Vocab) against vectors/vocab.json, produced by running the REAL web code
 /// (scripts/native/gen-vocab.mjs; schema docs/specs/native-m2-vectors.md "M3 vectors"). One test per key of the file.
 /// The real records the screens need are carried by the vectors themselves (`data.catalog` = mini word library, `data.writing` = ideas/letters/paraphrase/models/prompts/task1 sets);
-/// the rest comes from the repo: content-pack/starter.json, web/js/usage/*.js, native/shared/gen/verbs.json (conjugation + example tables, VI_TYPO, lemmatizer, grammar forms). Nothing is skipped.
+/// the rest comes from the repo: content-pack/starter.json, web/cpack/usage/*.js, native/shared/gen/verbs.json (conjugation + example tables, VI_TYPO, lemmatizer, grammar forms). Nothing is skipped.
 final class VocabVectorTests: XCTestCase {
     struct R {
         var checked = 0
@@ -514,7 +514,7 @@ final class VocabVectorTests: XCTestCase {
     // MARK: #/usage (data = the web DSL files, read from the repo like the web loads them)
     func loadUsage() throws -> UsageStore {
         var src: [String: String] = [:]
-        let dir = Self.root.appendingPathComponent("web/js/usage")
+        let dir = Self.root.appendingPathComponent("web/cpack/usage")
         for f in try FileManager.default.contentsOfDirectory(atPath: dir.path).sorted() where f.hasSuffix(".js") {
             let text = try String(contentsOf: dir.appendingPathComponent(f), encoding: .utf8)
             for m in Dict.matches(text, "S\\.([a-z]) = \\(S\\.[a-z] \\|\\| ''\\) \\+ `") {

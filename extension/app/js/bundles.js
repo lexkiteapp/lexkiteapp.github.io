@@ -92,6 +92,7 @@
     deckp: ['js/deck-page.js'], // 📒 trang Sổ từ #/deck (tách khỏi app.js)
     libp: ['js/library-page.js'], // 📚 trang Thư viện #/library + Chủ đề #/topic (tách khỏi app.js)
     welcp: ['js/welcome-page.js'], // 🌟 route #/welcome (+ /login, /setup), đăng nhập ở màn chào, finishOnboarding (tách khỏi app.js)
+    idlep: ['js/idle-page.js'], // 🔎📲 ô tìm kiếm toàn cục #gq + nút/gợi ý Cài app: nạp lúc rảnh hoặc khi chạm #gq (tách khỏi app.js)
     // 🔤 Chia động từ · ✍️ Sửa ngữ pháp
     vcore: ['js/verbs-core.js'],
     verbs: ['js/verbs.js'],
@@ -101,11 +102,11 @@
     // 📘 Cách dùng từ (dữ liệu theo nhóm, usage.js tự gọi App.need)
     uidx: ['js/usage-index.js'],
     usage: ['js/i18n/en/usage.js', 'js/choice-kit.js', 'js/usage-core.js', 'js/usage.js'],
-    uP: ['js/usage/prep-adj.js', 'js/usage/prep-verb.js', 'js/usage/prep-noun.js'],
-    uV: ['js/usage/verb.js'],
-    uA: ['js/usage/adv.js'],
-    uS: ['js/usage/struct.js'],
-    uC: ['js/usage/pair.js'],
+    uP: ['cpack/usage/prep-adj.js', 'cpack/usage/prep-verb.js', 'cpack/usage/prep-noun.js'],
+    uV: ['cpack/usage/verb.js'],
+    uA: ['cpack/usage/adv.js'],
+    uS: ['cpack/usage/struct.js'],
+    uC: ['cpack/usage/pair.js'],
     esl: ['js/i18n/en/espr.js', 'js/tlpl.js', 'cpack/tl-placement/es.js'], // 🧭 xếp lớp khóa es (tlpl.js, docs/specs/target-placement.md)
     frl: ['js/i18n/en/espr.js', 'js/tlpl.js', 'cpack/tl-placement/fr.js'], // 🧭 xếp lớp khóa fr (tlpl.js, docs/specs/target-placement.md)
     ptl: ['js/i18n/en/espr.js', 'js/tlpl.js', 'cpack/tl-placement/pt.js'], // 🧭 xếp lớp khóa pt (tlpl.js, docs/specs/target-placement.md)

@@ -27,6 +27,7 @@ const LAZY = [
   { file: 'js/deck-page.js', bundle: 'deckp', routes: ['deck'] },
   { file: 'js/library-page.js', bundle: 'libp', routes: ['library', 'topic'] },
   { file: 'js/welcome-page.js', bundle: 'welcp', routes: ['welcome'] },
+  { file: 'js/idle-page.js', bundle: 'idlep', routes: [] }, // BA4: tìm kiếm toàn cục + cài PWA, nạp lúc rảnh (không có route)
   { file: 'js/stats-page.js', bundle: 'statsp', routes: ['stats'] }, // 06/11: Tiến độ & huy hiệu + thời điểm vàng/tuần này/cấp độ nhớ
 ];
 for (const L of LAZY) {
@@ -38,6 +39,15 @@ for (const L of LAZY) {
     const re = new RegExp(`routes\\.${r} = `);
     ok(re.test(rd('web/' + L.file)) && !re.test(firstSrc), `routes.${r} chỉ định nghĩa trong ${L.file} (không trong khung)`);
   }
+}
+// 1b) BA4: tìm kiếm toàn cục + cài PWA nằm ở idle-page.js; khung chỉ giữ phần đồng bộ (bắt beforeinstallprompt, phím '/', offline) và bộ nạp chạm-là-nạp
+{
+  const ip = rd('web/js/idle-page.js');
+  ok(/\(function search\(\)/.test(ip) && /Dict\.dm\(`sug\?s=/.test(ip) && /function showInstallBtn\(\)/.test(ip) && /App\.installNudge = \(\) => \{/.test(ip), 'idle-page.js chứa tìm kiếm #gq + nút/gợi ý cài app');
+  ok(!/Dict\.dm\(`sug\?s=/.test(firstSrc) && !/function showInstallBtn\(\)/.test(firstSrc) && !/App\.installNudge = \(\) => \{/.test(firstSrc) && !/install-nudge card/.test(firstSrc), 'khung không còn mã gợi ý tìm kiếm / nút cài app');
+  ok(/window\.addEventListener\('beforeinstallprompt', e => \{ e\.preventDefault\(\); App\.installEvt = e;/.test(firstSrc) && /document\.body\.classList\.toggle\('offline'/.test(firstSrc) && /e\.key === '\/'/.test(firstSrc), 'khung giữ đồng bộ: beforeinstallprompt, offline, phím /');
+  ok(/\['focus', 'pointerdown', 'keydown', 'input'\]\.forEach\(ev => input\.addEventListener\(ev, ld, \{ once: true \}\)\)/.test(firstSrc) && /later\(\(\) => idlep\(\)/.test(firstSrc), 'gói idlep nạp khi chạm/gõ vào #gq và lúc rảnh');
+  ok(/input\.dispatchEvent\(new Event\('input'\)\)/.test(ip) && /if \(App\.installEvt\) App\.onInstall\(\)/.test(ip), 'gói phát lại chữ đã gõ và sự kiện cài đến sớm');
 }
 // 2) cầu nối khung → file lười
 for (const k of ['lemmaT', 'lemma', 'cleanText', 'phrasePop', 'savePhraseDialog', 'isPhrase', 'parseHash', 'extCta', 'bindCommon', 'guard'])
