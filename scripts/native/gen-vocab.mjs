@@ -316,8 +316,8 @@ async function mistakeCases() {
 
 // ============================================================ #/deck · #/library · #/topic · word-book ops · #/practice sources (app.js + study.js slices) ============================================================
 /** Evaluate an exact app.js page function (routes.X / editCard) with the closure names it needs. */
-function appFn(E, A, re) {
-  const { app } = A, src = slice(rd('web/js/app.js'), re);
+function appFn(E, A, re, file = 'web/js/app.js') {
+  const { app } = A, src = slice(rd(file), re);
   const ctx = { ankiAll: () => ({ cards: Object.values(app.state.cards), name: 'Sổ từ' }), sharedPreview() {}, importData() {}, shareDeck() {}, packDeck() {} };
   const wrapper = `(function (routes, App, ctx, editCard) { const state = App.state, view = App.view; const { Store, SRS, Cards, todayKey, endOfToday } = Core; const { TOPICS, INDEX, GROUPS } = IELTS_DATA; const { $, $$, esc, highlight, toast, modal, closeModal, speak, pic, levelChip, posChip, ring } = UI; const Sfx_ = Sfx;
     const masteryDots = App.masteryDots, bindCommon = App.bindCommon, origin = App.origin, ORIGINS = App.ORIGINS, forgetting = App.forgetting, inDeck = App.inDeck, masteredCount = App.masteredCount, topicOf = App.topicOf, addWord = App.addWord, personalCollections = App.personalCollections, updateChrome = App.updateChrome;
@@ -363,7 +363,7 @@ async function deckLibraryTopic(decks) {
     for (const sid of ['filterTopic', 'filterFrom', 'filterM']) { // a real <select> reports its <option selected>; the recording DOM must do the same (a test/user assignment wins)
       const el = E.dom.$('#' + sid); let ov; Object.defineProperty(el, 'value', { get() { if (ov !== undefined) return ov; const blk = new RegExp('id="' + sid + '"[\\s\\S]*?</select>').exec(E.dom.view.innerHTML); const m = blk && /<option value="([^"]*)"\s+selected/.exec(blk[0]); return m ? m[1] : ''; }, set(v) { ov = v; } });
     }
-    vm.runInContext(appFn(E, A, /routes\.deck = function \(arg, query\) \{/), E.sb)(A.routes, A.app, {}, null);
+    vm.runInContext(appFn(E, A, /routes\.deck = function \(arg, query\) \{/, 'web/js/deck-page.js'), E.sb)(A.routes, A.app, {}, null);
     await A.routes.deck('', new URLSearchParams(qs)); await settle(3);
     for (const [k, id2] of [['q', '#filterQ'], ['topic', '#filterTopic'], ['from', '#filterFrom'], ['m', '#filterM']]) if (f[k] != null) { E.dom.$(id2).value = f[k]; for (const fn of E.dom.$(id2)._ls.input || []) fn(); }
     const html = E.dom.$('#deckList').innerHTML, rows = html.split('class="deck-row"').slice(1).map(deckRow);
@@ -437,7 +437,7 @@ async function deckLibraryTopic(decks) {
     await step('add-phrase', { entry: 'look forward to' }, () => A.app.addWord({ word: 'look forward to', vi: 'mong đợi', pos: 'phrase', ex: 'I look forward to meeting you.', topic: 'phrases' }, null));
     await step('add-6-contexts', { contexts: 6 }, async () => { for (let i = 0; i < 6; i++) { E.clock.t += 1000; await A.app.addWord(ent, { text: 'ctx number ' + i, source: '' }); } });
     // edit dialog (editCard): save fields, reset progress, delete
-    const editSrc = slice(rd('web/js/app.js'), /function editCard\(word, after\) \{/);
+    const editSrc = slice(rd('web/js/deck-page.js'), /function editCard\(word, after\) \{/);
     const editCard = vm.runInContext(`(function (App) { const state = App.state, routes = App.routes; const { SRS, Cards } = Core; const { $, esc, toast, modal, closeModal } = UI; const updateChrome = App.updateChrome; ${editSrc}\n return editCard; })`, E.sb)(A.app);
     const $e = E.dom.$;
     await step('edit-save', { word: 'curriculum', vi: 'giáo trình', ipa: '/kəˈrɪk/', ex: 'My own example.', note: 'mẹo', image: 'https://example.com/i.png' }, async () => { editCard('curriculum'); Object.assign($e('#eVi'), { value: ' giáo trình ' }); $e('#eIpa').value = '/kəˈrɪk/'; $e('#eEx').value = 'My own example.'; $e('#eNote').value = 'mẹo'; $e('#eImg').value = 'https://example.com/i.png'; await $e('#eSave').onclick(); });

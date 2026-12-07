@@ -173,7 +173,8 @@ const RV = T1.vectorJson, RD = T1.rigJson;
     'web/js/study.js': [[1, 10], [96, 420]],
     'web/js/plan.js': [[10, 69]],
     'web/js/mistake-page.js': [[1, 47]],
-    'web/js/app.js': [["t('Phản xạ 60 giây')", 345]],
+    'web/js/app.js': [["t('Phản xạ 60 giây')", 234]], // 345 → 234: khối sổ từ (#/deck) chuyển sang deck-page.js (B3 BA1), cùng tập khoá
+    'web/js/deck-page.js': [[1, 400]],
     'web/js/dict-page.js': [[1, 220]],
     'web/js/ideas.js': [[1, 30]],
     'web/js/letters.js': [[1, 90]],
