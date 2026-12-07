@@ -365,7 +365,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     verb: ['vcore', 'verbs', 'uidx'],
     vocab: ['ux1', 'words', 'vhub'],
     watch: 'watch',
-    welcome: 'welcome',
+    welcome: ['welcome', 'welcp'],
     write: 'writing',
   };
   const bundleP = {};
@@ -568,7 +568,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     if (STUDY.test(location.hash) && curHash && !STUDY.test(curHash)) backHash = /^#\/welcome/.test(curHash) ? '#/home' : curHash;
     else if (!STUDY.test(location.hash)) backHash = '';
     App.prevHash = curHash; curHash = location.hash;
-    const b = [].concat(ROUTE_BUNDLE[name] || []), ux1 = App.ux1On(), sf = softOf(name, arg, query); if (name === 'welcome' && arg === 'setup') b.length = 0; // thiết lập không cần gói trang giới thiệu
+    const b = [].concat(ROUTE_BUNDLE[name] || []), ux1 = App.ux1On(), sf = softOf(name, arg, query); if (name === 'welcome' && arg === 'setup') b.splice(0, b.length, 'welcp'); // thiết lập không cần gói trang giới thiệu, chỉ gói mã chào/thiết lập (welcp)
     if (sf.length) { sf.forEach(x => { const i = b.indexOf(x); if (i >= 0) b.splice(i, 1); }); if (name === 'practice') b.push('dist'); }
     // Vẽ trước, kho từ sau: Hôm nay/Ôn vẽ bằng dữ liệu cơ bản (data.js + thẻ của người học); gói 'words' (~311 KB nén) nạp sau lần vẽ đầu – LCP khách cũ 5,4 → docs/PERF-SCROLL.md › Tải trang
     const late = PAINT_FIRST.has(name) ? b.filter(x => PAINT_LATE.has(x) && !App.loaded(x)) : [];
@@ -621,7 +621,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
       if (!(name === 'lesson' && arg)) setTimeout(() => { if (my === routeSeq) document.body.classList.remove('v2pre'); }, 1500); // bài học: v2pre thuộc về route (lượt sau tự đặt lại); gỡ trễ co #view 1280→1080 (CLS 0,07)
       if (backY && my === routeSeq) Scroll.restore(backY, () => my === routeSeq);
       if (late.length) App.calm(() => App.need(...late).catch(() => {}), 2500); // sau lần vẽ đầu (kể cả khi đã sang trang khác: gói dùng chung)
-      if (my === routeSeq) { drawn = { tok: my, hash: location.hash }; markActivity(name, arg); a11yRoute(name, preTitle, my); if (App.afterRoute) App.afterRoute(name); if (!name || name === 'home') planAsk(); if (drawnRes) { const r = drawnRes; drawnRes = null; afterPaint(() => { r(); dispatchEvent(new Event('lk:drawn')); }); } }
+      if (my === routeSeq) { drawn = { tok: my, hash: location.hash }; markActivity(name, arg); a11yRoute(name, preTitle, my); if (App.afterRoute) App.afterRoute(name); if ((!name || name === 'home') && state.settings.planAsk) App.need('welcp').then(() => App.planAsk()).catch(() => {}); if (drawnRes) { const r = drawnRes; drawnRes = null; afterPaint(() => { r(); dispatchEvent(new Event('lk:drawn')); }); } }
       if (sf.length) afterPaint(() => (name === 'review' ? later : idle)(() => App.need(...sf).then(() => dispatchEvent(new Event('lk:soft'))).catch(() => {})));
     };
     // Không dùng View Transitions (Chrome vẽ lệch ảnh trang cũ khi Quay lại).
@@ -1121,7 +1121,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     try { ['lk.vimg.adm', 'lk.adm'].forEach(k => ok === '1' ? localStorage.setItem(k, '1') : localStorage.removeItem(k)); } catch (e) { /* bỏ qua */ }
     return ok === '1';
   };
-  // ================= CHÀO MỪNG & THIẾT LẬP BAN ĐẦU =================
+  // ================= CHÀO MỪNG & THIẾT LẬP BAN ĐẦU: route #/welcome, setup, finishOnboarding ở js/welcome-page.js (gói lười 'welcp') =================
   // Bộ chọn ngôn ngữ giao diện: chỉ liệt kê ngôn ngữ đã dịch đầy đủ (tránh giao diện nửa nọ nửa kia)
   // ≤ 3 ngôn ngữ: nút bấm; nhiều hơn: danh sách thả xuống, tên ngôn ngữ viết bằng chính tiếng đó (Español, 日本語…)
   App.langPicker = () => I18N.SUPPORTED.length <= 3
@@ -1129,26 +1129,6 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     : `<select class="input lang-select" data-lang-select aria-label="Language" translate="no">${I18N.SUPPORTED.map(l => `<option value="${l}" lang="${l}" ${I18N.lang() === l ? 'selected' : ''}>${I18N.LANGS[l][1]}</option>`).join('')}</select>`;
   document.addEventListener('change', e => { if (e.target.matches && e.target.matches('[data-lang-select]') && e.target.value !== I18N.lang()) I18N.set(e.target.value); });
   document.addEventListener('click', e => { const b = e.target.closest('[data-lang-pick] [data-v]'); if (b && b.dataset.v !== I18N.lang()) I18N.set(b.dataset.v); });
-  // Trang giới thiệu (js/welcome.js, tải lười) · thiết lập (js/onboard.js). Chuyển hướng người đã có dữ liệu: welcomeGate trong route(), trước khi tải gói. Bảng trạng thái: docs/specs/welcome.md
-  routes.welcome = function (step, query) {
-    document.body.classList.add('bare');
-    App.cleanup = () => document.body.classList.remove('bare');
-    if (step === 'setup') return setup(query);
-    if (!window.Welcome) return errState(true);
-    return Welcome.draw(step === 'login'); // #/welcome/login: nút Đăng nhập nổi bật
-  };
-
-  // Thiết lập lần đầu TỪNG BƯỚC (1 câu hỏi/màn – js/onboard.js, tải lười): mục tiêu → trình độ / kiểm tra đầu vào → điểm mục tiêu → cường độ → vào thẳng Ngày 1 (chưa cần tài khoản)
-  async function setup(query) {
-    const s = query && query.get('s');
-    if (window.Onboard && Onboard.go(s)) return; // đang trong thiết lập (Back/vuốt/Esc): chỉ vẽ lại đúng bước, không khung chờ, không tải lại
-    view.innerHTML = `<div class="onb" style="max-width:600px;margin:0 auto" aria-busy="true"><div class="skel skel-l"></div><div class="skel skel-l"></div><div class="skel skel-l"></div></div>`;
-    await App.need('pathx', 'onb').catch(() => {});
-    if (!window.Onboard) return errState(true);
-    // P1-11 (04/12): KHÔNG còn bài thử 60 giây trước thiết lập – trình độ xong là vào thẳng Bài 1 thật (#/day/go), không chồng 2 bài thử; firstlesson.js giữ cho cứu chuỗi
-    Onboard.run(s, { view, TOPICS, topicOf, inDeck, addWord, saveSettings, finish: finishOnboarding, login: loginOnboard });
-  }
-
   // Có dữ liệu = đã thiết lập, có thẻ hoặc có XP (cùng phép với khởi động). Bảng ai thấy gì: docs/specs/welcome.md
   const hasData = () => !!(state.settings.onboarded || Object.keys(state.cards).length || (state.game && state.game.xp));
   App.hasData = hasData;
@@ -1156,55 +1136,16 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   // location.pathname + search: app có <base href="/">, đường dẫn tương đối "#/x" sẽ ra khỏi /app/
   App.replaceHash = h => location.replace(location.pathname + location.search + h);
   // Người có dữ liệu không thấy lại màn chào; replace để Back không kẹt vòng lặp. #/welcome/login: đã đăng nhập → #/me (lk.acct = gợi ý lúc Firebase chưa trả lời), chưa thì ở lại trang giới thiệu để đăng nhập gộp dữ liệu
-  let setupTo = ''; // finishOnboarding đang lùi về đầu thiết lập → trang đích
+  App.setupTo = ''; // finishOnboarding (welcome-page.js) đang lùi về đầu thiết lập → trang đích
+  App.errState = errState; // welcome-page.js (gói lười welcp)
   function welcomeGate(step, q) {
     if (!hasData()) return false;
-    if (setupTo) { const x = setupTo; setupTo = ''; App.replaceHash(x); return true; }
+    if (App.setupTo) { const x = App.setupTo; App.setupTo = ''; App.replaceHash(x); return true; }
     if (step === 'setup' && state.settings.onboarded && /^(target|pace|ready)$/.test((q && q.get('s')) || '')) return false; // chỉnh kế hoạch (mục tiêu/cường độ) từ thẻ hỏi lại ở Hôm nay
     let acct = state.user; if (!acct) try { acct = !Store.sandbox && localStorage.getItem('lk.acct'); } catch (e) { /* bỏ qua */ }
     if (step === 'login' && !acct) return false;
     App.replaceHash(step === 'login' ? '#/me' : '#/home');
     return true;
-  }
-
-  // Đăng nhập ở màn chào/thiết lập: chờ tài khoản (≤ 6 s, hủy = không đổi gì) rồi chờ gộp xong (≤ 15 s). Tài khoản có dữ liệu → vào app; trống → empty() (ở lại đúng bước / sang thiết lập), KHÔNG đánh dấu đã thiết lập.
-  let loginP = null;
-  function loginOnboard(empty) {
-    return loginP || (loginP = (async () => {
-      if (!window.Sync) await App.need('sync').catch(() => {});
-      if (!window.Sync) return empty && empty();
-      await Sync.signIn();
-      for (let i = 0; i < 30 && !state.user; i++) await new Promise(r => setTimeout(r, 200));
-      if (!state.user) return;
-      const merged = Promise.resolve(Sync.merged && Sync.merged()).then(() => 1, () => 1), done = await Promise.race([merged, new Promise(r => setTimeout(r, 15000))]);
-      if (hasData()) return finishOnboarding();
-      if (empty) empty();
-      if (!done) merged.then(() => { if (hasData() && /^#\/welcome/.test(location.hash)) finishOnboarding(); }); // mạng chậm: dữ liệu về sau → vẫn vào app
-    })().finally(() => { loginP = null; }));
-  }
-  App.loginOnboard = loginOnboard;
-  // Thiết lập bỏ qua mục tiêu/cường độ (onboard.js gắn planAsk) → sau bài đầu (có XP), hỏi lại ĐÚNG 1 lần ở Hôm nay; chỉnh ở luồng mục tiêu → cường độ → tóm tắt
-  function planAsk() {
-    const S = state.settings; if (!S.planAsk || !((state.game || {}).xp > 0)) return;
-    setTimeout(() => { // sau khi Hôm nay vẽ xong; đang có hộp thoại khác (cứu chuỗi, nhắc học…) hoặc đã rời Hôm nay → giữ cờ, hỏi ở lần sau
-    if (!S.planAsk || !$('#modal').hidden || !/^#\/(home)?(\?|$)/.test(location.hash || '#/')) return;
-    delete S.planAsk; saveSettings();
-    const box = modal(`<h2>${t('Chỉnh mục tiêu và cường độ học?')}</h2><p class="muted">${t('Mình đang để mặc định: mục tiêu {t} · {m} phút/ngày. Chỉnh trong 20 giây, hoặc để sau – lúc nào cũng đổi được ở Cài đặt.', { t: esc(S.examTarget || ''), m: { 10: 5, 40: 15 }[S.pace] || 10 })}</p><div class="row center"><button type="button" class="btn ghost" id="paLater">${t('Để sau')}</button><a class="btn primary" id="paGo" href="#/welcome/setup?s=target">${t('Chỉnh ngay')}</a></div>`);
-    box.querySelector('#paLater').onclick = closeModal; box.querySelector('#paGo').onclick = () => closeModal();
-    }, 900);
-  }
-  async function finishOnboarding(celebrate, to = '#/home') {
-    state.settings.onboarded = true;
-    let back = 0;
-    try { if (/^#\/welcome\/setup/.test(location.hash)) back = ((history.state && history.state.n) || 0) + ((JSON.parse(sessionStorage.getItem('lk.onbPick')) || {}).w ? 1 : 0); sessionStorage.removeItem('lk.onbPick'); } catch (e) { /* bỏ qua */ }
-    if (state.settings.plXpDue) { delete state.settings.plXpDue; App.reward({ quizzes: 1, xp: 20 }); } // XP bài đầu vào làm trước khi thiết lập (placement.js)
-    await saveSettings();
-    if (!Store.sandbox) try { localStorage.setItem('lk.onb', '1'); } catch (e) { /* bỏ qua */ } // lk.onb = gợi ý về dữ liệu THẬT (khung chào, trang giới thiệu tự vào app) – phiên ?sandbox=1 không được ghi
-    document.body.classList.remove('bare');
-    // Bỏ mục lịch sử từng bước (+ Welcome): lùi tới mục đầu rồi THAY bằng trang đích; quá 500 ms không tới thì thay tại chỗ
-    if (back) { setupTo = to; history.go(-back); setTimeout(() => { if (setupTo) { const x = setupTo; setupTo = ''; App.replaceHash(x); } }, 500); }
-    else if (/^#\/welcome/.test(location.hash)) App.replaceHash(to); else location.hash = to;
-    if (celebrate === true) { Sfx.win(); confetti(140); toast('🎉 ' + t('Bộ thẻ đã sẵn sàng – bắt đầu bài ôn đầu tiên nhé!'), 3500); }
   }
 
   // Dữ liệu mẫu cho ảnh giới thiệu (?demo=1, chỉ áp dụng khi máy chưa có dữ liệu)
