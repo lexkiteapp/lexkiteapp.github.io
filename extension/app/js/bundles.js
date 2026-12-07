@@ -89,6 +89,7 @@
     // 📖 trang Từ điển #/dict (tách khỏi app.js 01/11)
     dictp: ['js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'js/st/v2/dict.js', 'js/dict-page.js'],
     statsp: ['js/stats-page.js'],
+    deckp: ['js/deck-page.js'], // 📒 trang Sổ từ #/deck (tách khỏi app.js)
     // 🔤 Chia động từ · ✍️ Sửa ngữ pháp
     vcore: ['js/verbs-core.js'],
     verbs: ['js/verbs.js'],
