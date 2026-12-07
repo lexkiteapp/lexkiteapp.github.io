@@ -1,6 +1,7 @@
 // Test (node) hub ngôn ngữ đích trong khung app (docs/specs/tl-hubs.md, PR 1 Từ vựng): Target.hub/tabOf, nối route (study/app/exit-guard/ux1),
 // cpack/es-app/hubs-ui.js với ST2.mount giả: khung vocab-hub, nút chính → bài hiện có (?go=1), chỉ đếm thẻ của ngôn ngữ đích, không emoji, cờ tắt → trang cũ.
 import fs from 'node:fs';
+import { appSrc } from './lib/app-src.mjs';
 let n = 0, fails = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', m); } };
 const store = {}; const ls = { getItem: k => (k in store ? store[k] : null), setItem: (k, v) => { store[k] = String(v); }, removeItem: k => { delete store[k]; } };
 const g = { localStorage: ls, Math };
@@ -16,7 +17,7 @@ store['lk.cfg'] = JSON.stringify({ v: { tl_hubs: 0 } }); ok(T.hub('es', '') === 
 // nối route: một luật cho mọi nơi
 const src = f => fs.readFileSync(f, 'utf8');
 ok(/Target\.hub\(mode, query\)\) return App\.need\('tlhub'\)\.then\(\(\) => App\.tlhub \? App\.tlhub\(mode\) : location\.replace\('#\/practice\/' \+ mode \+ '\?go=1'\)\)/.test(src('web/js/study.js')), 'study.js: hub trước MODES; gói hub nạp lỗi → vào bài ?go=1 (không màn trắng)');
-ok(/!\(window\.Target && Target\.hub\(arg, query\)\)/.test(src('web/js/app.js')), 'app.js: hub không bật body.focus');
+ok(/!\(window\.Target && Target\.hub\(arg, query\)\)/.test(appSrc()), 'app.js: hub không bật body.focus');
 ok(/Target\.hub\(arg, q\)\)\)\) return false/.test(src('web/js/exit-guard.js')), 'exit-guard.js: hub không phải màn học (không nút X)');
 ok(/Target\.tabOf\(arg\); if \(tt === 'vocab' \|\| tt === 'tests' \|\| tt === 'skills'\) return tt/.test(src('web/js/ux1.js')), 'ux1 tabOf: tô đúng tab');
 ok(/tlhub: \['cpack\/es-app\/hubs-ui\.js'\]/.test(src('web/js/bundles.js')), 'bundles.js: gói lười tlhub');
