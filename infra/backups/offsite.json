@@ -5,10 +5,10 @@
   "repo": "mrquyenbkpro/lexkite-backup",
   "files": {
    "d1/lexkite-d1-main.bak.ndjson": {
-    "sha256": "9685c310dc3696704c5b9d236c1ee45654ec71d46124fe3d1eb0d29ee27d8dfe",
-    "size": 4268997,
-    "src": "lexkite-d1-main-20261205.bak.ndjson",
-    "at": "2026-12-05T09:01:34.448Z"
+    "sha256": "7acd1cf7be64dec0af0ff22823931be5551aaf8308f80b0052c2b8a99bf842be",
+    "size": 4580185,
+    "src": "lexkite-d1-main-20261207.bak.ndjson",
+    "at": "2026-12-07T09:44:11.634Z"
    },
    "code/full.bundle": {
     "sha256": "6e3b14cb331780346ec2dd97777ce4c550e6bebba1d524213f91abd40a51aedf",
@@ -17,10 +17,10 @@
     "at": "2026-12-03T21:17:43.656Z"
    },
    "code/main-inc.bundle": {
-    "sha256": "1d8426dc94b62876570e90c8fa4d87d875101372fcd8fd80b56c3943bb11311f",
-    "size": 85750098,
-    "src": "lexkite-main-20261205-0942.inc.bundle",
-    "at": "2026-12-05T10:50:00.431Z"
+    "sha256": "10e98b15477ca547c3c0a006e040710c643a92d630bd6c6e3dc0242c633b6865",
+    "size": 88559118,
+    "src": "lexkite-main-20261206-0005.inc.bundle",
+    "at": "2026-12-07T09:44:26.116Z"
    },
    "releases/ios-ipa/lexkite-1.1-12.ipa": {
     "sha256": "d9fee0e2ba979359b0b795bc2ef0af5d08fe6c9576152ccb9e38d887aa01fd48",
@@ -1137,8 +1137,14 @@
     "size": 130651,
     "src": "2026-11-01-age-be-cover.jpg",
     "at": "2026-12-04T15:30:37.839Z"
+   },
+   "releases/android-aab/lexkite-1.1.0-2462.aab": {
+    "sha256": "1c6f0c7fe62c67e008cd1dde6e8295a05daf0fc01ac7145c621d5b2feb4e8f2e",
+    "size": 86686578,
+    "src": "lexkite-1.1.0-2462.aab",
+    "at": "2026-12-07T09:45:06.507Z"
    }
   }
  },
- "updated": "2026-12-06T08:50:49.282Z"
+ "updated": "2026-12-07T09:45:06.963Z"
 }
