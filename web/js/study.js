@@ -240,7 +240,7 @@
         ${session.last ? `<button class="icon-btn" id="undoBtn" title="${t('Hoàn tác lần chấm vừa rồi (Z)')}" aria-label="${t('Hoàn tác lần chấm vừa rồi (Z)')}" aria-keyshortcuts="Z">↶</button>` : ''}
         <a class="icon-btn" href="#/handsfree/session" title="${t('Chế độ Rảnh tay')}" aria-label="${t('Chế độ Rảnh tay')}">🎧</a>
         <div class="progress" role="progressbar" aria-label="${t('Tiến độ')}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}"><i style="width:${pct}%"></i></div>
-        <span class="small muted" title="✅ ${session.done} · ${t('Thẻ đang ở bước học (1–10 phút) sẽ quay lại trong phiên')}">${t('<b>{n}</b> thẻ còn lại', { n: new Set(session.queue).size })}</span>
+        <span class="small muted" title="${t('Thẻ đang ở bước học (1–10 phút) sẽ quay lại trong phiên')}">${t('<b>{n}</b> thẻ còn lại', { n: new Set(session.queue).size })}</span>
         <div id="studyKit" class="study-kit-mini" role="img" aria-label="Kit"></div>
       </div>
       <div class="row between small" style="margin-bottom:.6rem">
