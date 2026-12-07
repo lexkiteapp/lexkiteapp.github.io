@@ -38,7 +38,7 @@ publishAt: 2027-01-12T12:20:00+05:30
 
 In English composition and formal speech, the passive voice is an indispensable grammatical instrument. Rather than highlighting the individual performing an action, it refocuses the reader's attention onto the recipient, the outcome, or the underlying phenomenon. In competitive examinations like the IELTS, TOEFL, and university academic writing, knowing the **passive voice in english rules** allows candidates to maintain objectivity, vary clause structures, and eliminate informal personal pronouns.
 
-This comprehensive guide breaks down the core mechanics of passive voice transformations across all standard tenses, explores advanced impersonal passive structures, and illustrates best practices for academic essays.
+This comprehensive guide breaks down the core mechanics of passive voice transformations across all standard tenses, explores advanced impersonal passive structures, and illustrates best practices for academic essays. When you want to say that someone else did a job for you, read our [guide to the have something done causative](/en/blog/have-something-done-causative/).
 
 ![Smart dictionary interface showing pronunciation definitions examples and synonyms](media:dict "Look up definitions and collocations in the Lexkite smart dictionary")
 

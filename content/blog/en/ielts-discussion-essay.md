@@ -46,7 +46,7 @@ quiz: [
 ---
 An **IELTS discussion essay** is a Task 2 question that shows you two different views and asks you to deal with both of them. Most prompts end with *Discuss both views and give your opinion*. That one sentence gives you three jobs: explain the first view fairly, explain the second view fairly, and say which one you support. Many candidates do two of the three. They write a balanced discussion and forget the opinion, or they argue only their own side and ignore the other.
 
-This guide shows how to read the prompt, how to plan four paragraphs, where your position belongs, and how to keep both sides balanced. It also includes a full example answer that we wrote ourselves, with notes on what each paragraph does. The example is a teaching model, not an official sample, and it has not been marked by an examiner. IELTS is a registered trademark of its owners; Lexkite is not affiliated with them.
+This guide shows how to read the prompt, how to plan four paragraphs, where your position belongs, and how to keep both sides balanced. It also includes a full example answer that we wrote ourselves, with notes on what each paragraph does. The example is a teaching model, not an official sample, and it has not been marked by an examiner. IELTS is a registered trademark of its owners; Lexkite is not affiliated with them. Whichever way you argue, end the essay well with our [guide to the IELTS Writing Task 2 conclusion](/en/blog/ielts-writing-task-2-conclusion/), which shows model closing paragraphs for every question type.
 
 According to ielts.org (read 6 Dec 2026), Task 2 asks you to write at least 250 words in about 40 minutes, and Task 2 counts for twice as much as Task 1 in your Writing result. That is why this essay deserves its own plan.
 

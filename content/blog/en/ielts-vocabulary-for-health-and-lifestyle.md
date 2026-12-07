@@ -37,7 +37,7 @@ publishAt: 2027-01-06T07:33:00+05:30
 ---
 Health, wellness, and medical policy appear with relentless regularity across IELTS Writing Task 2 and Speaking Part 3. Whether evaluating whether governments should tax sugary beverages, debating the privatization of national hospitals, or exploring the modern epidemic of mental burnout, examiners look for precise academic terminology. Relying on basic expressions like *eat good food, do sports,* or *stay healthy* will anchor your Lexical Resource score at Band 6. Mastering advanced **ielts vocabulary for health** allows you to articulate complex public health arguments with authority and precision.
 
-High-scoring candidates avoid moralizing clichés. Instead, they analyze epidemiological trends, distinguish between preventive healthcare and curative interventions, and examine socio-economic determinants of health.
+High-scoring candidates avoid moralizing clichés. Instead, they analyze epidemiological trends, distinguish between preventive healthcare and curative interventions, and examine socio-economic determinants of health. Another common theme is school and study, covered in our [IELTS vocabulary for education](/en/blog/ielts-vocabulary-for-education/) with topic words and collocations.
 
 ## Why ielts vocabulary for health requires academic precision
 

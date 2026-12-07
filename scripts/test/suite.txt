@@ -429,6 +429,7 @@ node scripts/test/lastmod.mjs
 node scripts/test/sitemap-lastmod.mjs
 node scripts/test/indexnow-wait.mjs
 node scripts/test/sitemap-indexnow.mjs
+node scripts/test/seo-tiers.mjs
 node scripts/test/serp-overrides.mjs
 node scripts/test/outcomes.mjs
 node scripts/test/today-debt.mjs

@@ -66,5 +66,17 @@ let threw = false; try { I.build(root, '2026-11-23', { maps, checked: s.map(x =>
 ok(threw, 'mọi lượt lỗi → đỏ');
 fs.rmSync(root, { recursive: true, force: true });
 
+// Tầng index (docs/specs/seo-index-tiers.md): maps mọi tầng, tỉ lệ theo tầng, mốc tầng A, lượt thêm không làm lệch tỉ lệ nhóm
+{ const tj = { open: 1, n: { A: 2, B: 1 }, files: { 'sitemap-words-en.xml': { A: ['/en/words/a', '/en/words/b'], B: ['/en/words/c'] } } }, T = I.tierMaps(tj);
+  ok(T.maps[0].urls.length === 3 && T.aMaps[0].urls.length === 2 && T.tierOf.get(`${O}/en/words/c`) === 'B', 'tierMaps: họ trang gồm mọi tầng, tầng A riêng, tầng từng URL');
+  ok(I.tierMaps({ ...tj, open: 2 }).aMaps[0].urls.join() === `${O}/en/words/c`, 'tierMaps: đã mở B → lượt thêm dồn cho tầng B (đủ mẫu quyết mở C)');
+  const IX = { verdict: 'PASS', coverageState: 'Submitted and indexed' }, NO = { verdict: 'NEUTRAL', coverageState: 'Crawled - currently not indexed' };
+  const ck = [{ url: `${O}/en/words/a`, tier: 'A', group: 'words-en', result: IX }, { url: `${O}/en/words/b`, tier: 'A', group: 'words-en', result: NO, extra: true }, { url: `${O}/en/words/c`, tier: 'B', group: 'words-en', result: NO }];
+  const ts = I.tierSummary(tj.n, ck); ok(ts.A.sampled === 2 && ts.A.indexed === 1 && ts.A.est === 1 && ts.B.rate === 0, 'tierSummary: tỉ lệ + ước tính theo tầng');
+  ok(I.summarize(T.maps, ck).groups['words-en'].sampled === 2, 'lượt thêm của tầng A không tính vào tỉ lệ nhóm');
+  const s1 = I.indexStatus(null, '2026-12-08', 1, ts, '2026-12-07'), s2 = I.indexStatus(s1, '2026-12-15', 1, { A: { est: 9 } }, '2026-12-07');
+  ok(s1.base.A === 1 && s2.base.A === 1 && s2.base.date === '2026-12-08', 'indexStatus: mốc tầng A giữ từ lần đo đầu sau since');
+  ok(I.indexStatus(null, '2026-12-01', 1, ts, '2026-12-07').base === null, 'indexStatus: trước since chưa có mốc'); }
+
 if (fails) { console.error(`✗ index-coverage: ${fails} lỗi`); process.exit(1); }
 console.log('✓ index-coverage: mẫu, ước tính, máy gác, markdown');
