@@ -27,7 +27,7 @@ jobs:
     outputs: { matrix: '${{ steps.p.outputs.matrix }}', parallel: '${{ steps.p.outputs.parallel }}', count: '${{ steps.p.outputs.count }}' }
     steps:
       - uses: actions/checkout@v4
-      - name: Dựng lại bản sinh nếu PR đổi nguồn (lệnh của gen-if-needed, viết thẳng để tệp này chỉ còn MỘT `uses: ./` – zizmor self-repository không tăng)
+      - name: Dựng lại bản sinh nếu PR đổi nguồn (lệnh của gen-if-needed viết thẳng, zizmor self-repository không tăng)
         env: { BASE_SHA: '${{ github.event.pull_request.base.sha }}' }
         run: node scripts/ci/regen-generated.mjs --needed
       - uses: actions/setup-node@v4
