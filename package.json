@@ -34,6 +34,7 @@
     "test:toeic-read": "node scripts/test/toeic-read-e2e.mjs",
     "test:leak": "node scripts/test/i18n-leak.js web en,es,pt,fr,de,id,th,zh,ja,ko,hi,ar,ru,tr --strict",
     "test:leak-down": "node scripts/test/i18n-leak.js web en,es,pt,fr,de,id,th,zh,ja,ko,hi,ar,ru,tr --strict --gtx-down",
+    "content:ship": "node scripts/factory/ship.mjs",
     "content:queue": "node scripts/content-queue.mjs",
     "content:score": "node scripts/content-score.mjs",
     "content:bank-audit": "node scripts/content-qa/bank-audit.mjs",

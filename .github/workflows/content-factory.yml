@@ -9,6 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       area: { description: 'Mảng (all | comm | grammar)', default: 'all' }
+      kind: { description: 'Chỉ một kind của mảng (trống = mọi kind; cần area cụ thể)', default: '' }
       max: { description: 'Số lô tối đa mỗi kind lượt này', default: '4' }
       n: { description: 'Số hạt giống mỗi lô', default: '25' }
   pull_request:
@@ -36,6 +37,7 @@ jobs:
           LX_IN1: ${{ inputs.area || 'all' }}
           LX_IN2: ${{ inputs.max || '4' }}
           LX_IN3: ${{ inputs.n || '25' }}
+          LX_IN4: ${{ inputs.kind || '' }}
         run: |
           # 21–23/11 đỏ 3 đêm liền: gen đốt quota Gemini/Groq rồi collect đỏ ở size-budget (người học 8,49/8,48 MB, nội dung mới không còn chỗ) → không gộp được gì, quota mất trắng.
           # Ngân sách byte ĐÃ đỏ trên main → không soạn (người dùng giữ quota AI; lượt đêm sau thử lại khi dữ liệu được rà gọn). Ngưỡng không đổi.
@@ -43,7 +45,7 @@ jobs:
           free=$(grep -o 'nền+hi, còn -\?[0-9]* KB' sb.log | grep -o '\-\?[0-9]*' | head -1); free=${free:-999}   # chỗ còn lại của gói người học (KB)
           if [ "$ok" != 1 ] || [ "$free" -lt 50 ]; then echo "::warning title=ngân sách byte đỏ/gần hết (còn ${free} KB)::nội dung mới không có chỗ – bỏ lượt, không đốt quota Gemini/Groq: $(grep -m1 '^✗' sb.log | cut -c1-200)"; echo '{"include":[],"parallel":1}' > plan.json
           else
-          node scripts/factory/run.mjs --plan --area "$LX_IN1" --max "$LX_IN2" --n "$LX_IN3" ${{ github.event_name == 'pull_request' && '--pilot' || '' }} > plan.json
+          node scripts/factory/run.mjs --plan --area "$LX_IN1" --max "$LX_IN2" --n "$LX_IN3" ${LX_IN4:+--kind "$LX_IN4"} ${{ github.event_name == 'pull_request' && '--pilot' || '' }} > plan.json
           fi
           echo "matrix=$(node -e "console.log(JSON.stringify({include:require('./plan.json').include}))")" >> "$GITHUB_OUTPUT"
           echo "parallel=$(node -p "require('./plan.json').parallel")" >> "$GITHUB_OUTPUT"
