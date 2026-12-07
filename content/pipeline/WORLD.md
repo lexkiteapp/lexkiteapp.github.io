@@ -11,7 +11,7 @@ Cách đo, nguồn, luật sàn: `docs/WORLD-SCORECARD.md` · trục & mốc Duo
 |---|---|---|---|---|---|---|---|
 | Độ phủ nội dung (content:score) | lõi | **92** | – | 90 | -2 | 90 | content/pipeline/SCORE.md |
 | Dễ học – dễ nhớ (learnability, LEARN.md) | lõi | **94.5** | – | 90 | -4.5 | 94.3 | content/pipeline/LEARN.md |
-| Tới câu đúng đầu tiên từ màn đầu (giây máy, số chạm) | lõi | **100** | – | 100 | 0 | 72.8 | 4.4 s · 5 chạm (probe 2026-12-07) |
+| Tới câu đúng đầu tiên từ màn đầu (giây máy, số chạm) | lõi | **100** | – | 100 | 0 | 72.8 | 4.5 s · 5 chạm (probe 2026-12-07) |
 | Số chạm từ /app/ tới bài hôm nay (người quay lại) | lõi | **100** | – | 100 | 0 | 100 | 1 chạm |
 | Vòng thói quen: chuỗi · nhắc học · mục tiêu ngày · đóng băng chuỗi | lõi | **100** | 100 | 100 | 0 | 100 | ✓chuỗi ✓đóng băng ✓mục tiêu ngày ✓nhắc học |
 | Cá nhân hoá: SRS theo người (FSRS) + lỗi theo tiếng mẹ đẻ | lõi | **60** | 50* | 100 | 40 | 60 | ✓ FSRS theo người · lỗi L1 3/15 ngôn ngữ (≥100 mục) |

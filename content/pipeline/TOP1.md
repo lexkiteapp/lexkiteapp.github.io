@@ -43,7 +43,7 @@ Gộp từ nguồn đã có, không quét lại – cách đo: [docs/TOP1-SCORE.
 - **ui/màn đã Stitch** 39.2 – 29 Stitch / 74 màn (ref 36, tay 0) ([WORLD.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/content/pipeline/WORLD.md) · 29 Stitch / 74 màn (ref 36, tay 0))
 - **ux/qa-bot (live)** 100 – success 2026-12-07 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/47738245868
 - **ux/journey-e2e** 100 – success 2026-12-07 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/47735122575
-- **ux/lần đầu → câu đầu** 100 – 4.4 s · 5 chạm (probe 2026-12-07) ([WORLD.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/content/pipeline/WORLD.md) · 4.4 s · 5 chạm (probe 2026-12-07))
+- **ux/lần đầu → câu đầu** 100 – 4.5 s · 5 chạm (probe 2026-12-07) ([WORLD.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/content/pipeline/WORLD.md) · 4.5 s · 5 chạm (probe 2026-12-07))
 - **ux/chạm tới bài hôm nay** 100 – 1 chạm ([WORLD.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/content/pipeline/WORLD.md) · 1 chạm)
 - **ux/Thoát/Back + luồng học** 100 – ✓exit-guard.mjs ✓learn-flow.mjs
 - **perf/Lighthouse perf** 98.3 – / 100, /en/ 92, /app/?hl=en 99, /en/vocabulary/ 100, /en/blog/ 99, /en/blog/about/ 100 (quality-sweep › lighthouse (6 trang, điện thoại))
