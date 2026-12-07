@@ -476,9 +476,9 @@ html[data-has-grade] { scroll-padding-bottom: 6.5rem; }
   .pron > span { padding: .2rem .3rem .2rem .55rem; }
   .entry-word { font-size: 1.8rem; }
   .wotd { grid-template-columns: 80px minmax(0, 1fr) !important; }
-  .hide-sm { display: none !important; }
   .options.two { grid-template-columns: 1fr; }
   h1 { font-size: 1.45rem; }
+
 
 }
 @media (max-width: 480px) {
@@ -1322,7 +1322,6 @@ a > .i-dir:first-child, button > .i-dir:first-child { margin-inline-end: .2em; }
 /* Trang pháp lý: dùng font hệ thống (văn bản dài, không cần webfont → nhẹ hơn, không đợi tải font) */
 body:has(> main.doc) { --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
 /* 📱 Nút cài app trên thanh trên: vùng chạm ≥ 44×44 ở 360 px (mobile-qa: 38×35) */
-.top-stats #installBtn { min-width: 44px; min-height: 44px; justify-content: center; }
 /* 📕 Thẻ Sổ lỗi sai (#/mistakes): đầu thẻ = câu… CSS-NOTES §35 */
 .card.mb { display: flex; flex-direction: column; gap: var(--sp-3); margin-bottom: var(--sp-3); }
 /* 🔊 Câu + loa dùng chung: chữ chiếm hết dòng, loa cố định ở mép cuối (LTR/RTL), không trôi theo chỗ xuống dòng */
