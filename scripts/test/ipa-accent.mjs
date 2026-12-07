@@ -67,7 +67,7 @@ assert.match(src('web/js/mistake-page.js'), /UI\.ipaTag\(/, 'sổ lỗi sai');
 assert.match(src('extension/popup.js'), /popPron\(e\)/, 'popup add-on 2 giọng');
 assert.match(src('web/js/settings.js'), /accentPicked = true/, 'chọn giọng ở Cài đặt → thứ tự theo người học');
 
-// 5. Khối 2 giọng (owner 28/10): thứ tự theo giọng đã chọn / kỳ thi; cùng IPA → mỗi giọng nhãn → IPA → loa (6/12); mỗi loa đúng giọng
+// 5. Khối 2 giọng (owner 28/10): thứ tự theo giọng đã chọn / kỳ thi; cùng IPA → 1 IPA + 2 loa; mỗi loa đúng giọng
 const ipaCount = (h, p) => h.split(p).length - 1;
 settings.exam = 'ielts'; delete settings.accentPicked;
 assert.deepEqual([...UI.accOrder()], ['en-GB', 'en-US'], 'IELTS → UK trước');
@@ -81,7 +81,7 @@ assert.ok(wt.indexOf('UK') < wt.indexOf('US'), 'IELTS: UK trước');
 assert.match(wt, /UK<\/b> <span class="ipa" translate="no">\/ˈwɔːtə\/<\/span> <button[^>]*data-accent="en-GB" data-url="https:\/\/x\/water-uk\.mp3"/, 'loa UK phát bản UK, cạnh IPA UK');
 assert.match(wt, /US<\/b> <span class="ipa" translate="no">\/ˈwɔːtər\/<\/span> <button[^>]*data-accent="en-US" data-url="https:\/\/x\/water-us\.mp3"/, 'loa US phát bản US, cạnh IPA US');
 const cat = UI.pronHtml({ word: 'cat', ipa: '/kæt/' });
-assert.equal(ipaCount(cat, '/kæt/'), 2, 'cùng IPA → mỗi giọng một hàng nhãn → IPA → loa (6/12, ôn thẻ)');
+assert.equal(ipaCount(cat, '/kæt/'), 1, 'cùng IPA → hiện 1 lần');
 assert.equal(ipaCount(cat, 'data-speak='), 2, '…với 2 loa');
 assert.match(cat, /data-accent="en-GB"[\s\S]*data-accent="en-US"/);
 const of = UI.pronHtml({ word: 'of', ipa: '/ɒv/', ipaUS: '/ʌv/', pos: 'prep' });

@@ -258,7 +258,7 @@ if (!EXT) for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['lig
       await snap('review_card_back_end' + sfx);
       if (sty) await sty.evaluate(e => e.remove());
     }
-  } catch (e) { /* ảnh ôn thẻ là phụ, không chặn */ }
+  } catch (e) { console.warn('⚠ ảnh ôn thẻ lỗi (phụ, không chặn):', e && e.message); }
   const list = [...ROUTES.slice(1).map(r => [r, null]), ...STATES];
   for (const [r, st] of list) {
     errs.length = 0;
