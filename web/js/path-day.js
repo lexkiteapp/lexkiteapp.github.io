@@ -278,6 +278,18 @@
       a.innerHTML = '<span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg><b></b></span>'; a.querySelector('b').textContent = row.dataset.ok + '/' + row.dataset.of;
       r2.appendChild(a); row.remove(); return;
     }
+    const ts = document.querySelector('.topbar .top-stats'), eb = view.querySelector('.lk-exitbar');
+    const tsOn = ts && ts.offsetParent && getComputedStyle(ts).visibility !== 'hidden' && !document.body.classList.contains('focus'); // màn tập trung: thanh trên ẩn bằng visibility (offsetParent vẫn có)
+    const host = tsOn ? ts : eb;
+    if (host) { // MỘT thanh: chip vào thanh trên (hoặc thanh thoát bài), bỏ hàng riêng ~60 px
+      if (!host.querySelector('.day-chip')) {
+        const c = document.createElement('a'), lab = row.dataset.lab; c.className = 'pill day-chip'; c.href = row.getAttribute('href');
+        c.setAttribute('aria-label', (lab ? lab + ' · ' : '') + t('Ngày {n}', { n: row.dataset.n }));
+        c.innerHTML = '<svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg><span></span>'; c.lastChild.textContent = row.dataset.ok + '/' + row.dataset.of;
+        if (host === ts) { ts.insertBefore(c, ts.querySelector('#streakPill') || ts.firstChild); if (App.onCleanup) App.onCleanup(() => c.remove()); } else { c.style.marginInlineStart = 'auto'; host.appendChild(c); }
+      }
+      row.remove(); return;
+    }
     const hd = document.querySelector('header.fixed'), mn = view.querySelector('main');
     if (hd && mn && !mn.contains(row)) { row.style.margin = '0 var(--sp-4) var(--sp-2)'; mn.prepend(row); }
   }
