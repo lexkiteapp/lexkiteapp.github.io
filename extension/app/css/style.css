@@ -253,14 +253,6 @@ mark { background: color-mix(in srgb, var(--gold) 32%, transparent); color: inhe
 .pic img { width: 100%; height: 100%; object-fit: cover; }
 
 /* ---------- Library ---------- */
-.topic-card { display: flex; flex-direction: column; gap: .5rem; }
-.topic-card .em { font-size: 1.7rem; width: 52px; height: 52px; border-radius: 15px; display: grid; place-items: center; background: var(--surface-2); }
-.topic-card h3 { margin: .2rem 0 0; }
-.word-row { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; gap: 1rem; align-items: center; padding: .9rem .2rem; border-bottom: 1px solid var(--line); }
-.word-row:last-child { border-bottom: 0; }
-.word-row .em { font-size: 1.6rem; width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: var(--surface-2); }
-.word-row .w { font-weight: 800; font-size: 1.06rem; color: var(--text); }
-@media (hover: hover) { .word-row .w:hover { color: var(--primary); } }
 
 /* ---------- Dictionary ---------- */
 .search { display: flex; gap: .6rem; }
@@ -434,9 +426,6 @@ html[data-has-grade] { scroll-padding-bottom: 6.5rem; }
 .legend i { width: 12px; height: 12px; border-radius: 3px; }
 
 /* ---------- Deck ---------- */
-.deck-row { display: grid; grid-template-columns: 46px 1.1fr 1.7fr auto auto; gap: .9rem; align-items: center; padding: .75rem .2rem; border-bottom: 1px solid var(--line); }
-.deck-row .em { font-size: 1.4rem; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--surface-2); overflow: hidden; }
-.deck-row .em img { width: 100%; height: 100%; object-fit: cover; }
 .empty { text-align: center; padding: 3rem 1rem; color: var(--muted); }
 .empty .em { font-size: 3.2rem; margin-bottom: .5rem; }
 .empty a:not(.btn) { text-decoration: underline; text-underline-offset: 2px; } /* link trong câu: không chỉ phân biệt bằng màu (axe link-in-text-block, quality-sweep 1/11) */
@@ -487,10 +476,10 @@ html[data-has-grade] { scroll-padding-bottom: 6.5rem; }
   .pron > span { padding: .2rem .3rem .2rem .55rem; }
   .entry-word { font-size: 1.8rem; }
   .wotd { grid-template-columns: 80px minmax(0, 1fr) !important; }
-  .deck-row { grid-template-columns: 40px minmax(0, 1fr) auto; }
-  .hide-sm { display: none !important; }
   .options.two { grid-template-columns: 1fr; }
   h1 { font-size: 1.45rem; }
+
+
 }
 @media (max-width: 480px) {
   .gsearch input { padding-left: 1.85rem; padding-right: .5rem; font-size: .88rem; text-overflow: ellipsis; }
@@ -1125,8 +1114,6 @@ html.has-banner .main { padding-bottom: calc(60px + env(safe-area-inset-bottom))
 .g-row b { font-weight: 600; }
 .g-test { color: var(--primary); }
 @media (max-width: 640px) { .g-prog { width: 56px; } .g-chap > summary small { display: none; } }
-.clamp2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.6em; }
-.topic-meta { font-weight: 700; margin-top: auto; }
 .resume { margin-top: .8rem; }
 /* Chế độ tối: chữ XP/chuỗi ngày sáng hơn cho dễ đọc trên nền tối */
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pill.xp { color: var(--gold); } :root:not([data-theme="light"]) .pill.fire { color: #fb923c; } }
@@ -1187,8 +1174,8 @@ body.focus .shell, .lk-fo .shell { grid-template-columns: 1fr; }
 @media (max-width:480px){.top-stats .lsw-b{width:var(--tap, 44px);min-width:44px;min-height:44px;padding:0;justify-content:center}.top-stats .lsw-c{display:none}}
 /* Danh sách dài & khối dưới trang: chỉ vẽ khi cuộn tới (Baseline content-visibility) – LCP nhanh & cuộn mượt */
 @supports (overflow-anchor: auto) {
-.word-row, .model-row, .md-item { content-visibility: auto; contain-intrinsic-size: auto 72px; }
   .w-feats, .w-foot { content-visibility: auto; contain-intrinsic-size: auto 400px; }
+
 }
 @media (max-width: 1023px) { body.v2pre .topbar, body.v2pre #bnav { display: none !important; } }
 @media (max-width: 1023px) { body.hbpre .topbar { display: none !important; } } /* hbpre: Từ vựng/Thư viện/Thi thử có thanh hub riêng (ST2.hubbar) → ẩn thanh trên cũ từ đầu, hết nhảy bố cục */
@@ -1254,9 +1241,6 @@ button.avatar { border: 0; padding: 0; cursor: pointer; font: inherit; font-weig
 .gmix-leg span { display: inline-flex; align-items: center; gap: .3rem; }
 .gmix-leg i { width: .7rem; height: .7rem; border-radius: 3px; display: inline-block; }
 .gm-again { background: var(--again); } .gm-hard { background: var(--hard); } .gm-good { background: var(--good); } .gm-easy { background: var(--accent); }
-.lv-filter { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; margin-top: .8rem; }
-.lv-filter .chip { cursor: pointer; min-height: var(--tap, 32px); font: inherit; font-size: .85rem; border: 1px solid var(--line); }
-.lv-filter .chip.on { background: var(--primary); color: var(--primary-ink); border-color: var(--primary); }
 /* Thẻ "hub-hero": nút dài (es/de/ru…) không được ép cột chữ – điện thoại thì nút xuống dòng, rộng hết thẻ */
 .hub-hero { flex-wrap: wrap; }
 .hub-hero .hub-tx { flex: 1 1 14rem; }
@@ -1338,7 +1322,6 @@ a > .i-dir:first-child, button > .i-dir:first-child { margin-inline-end: .2em; }
 /* Trang pháp lý: dùng font hệ thống (văn bản dài, không cần webfont → nhẹ hơn, không đợi tải font) */
 body:has(> main.doc) { --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
 /* 📱 Nút cài app trên thanh trên: vùng chạm ≥ 44×44 ở 360 px (mobile-qa: 38×35) */
-.top-stats #installBtn { min-width: 44px; min-height: 44px; justify-content: center; }
 /* 📕 Thẻ Sổ lỗi sai (#/mistakes): đầu thẻ = câu… CSS-NOTES §35 */
 .card.mb { display: flex; flex-direction: column; gap: var(--sp-3); margin-bottom: var(--sp-3); }
 /* 🔊 Câu + loa dùng chung: chữ chiếm hết dòng, loa cố định ở mép cuối (LTR/RTL), không trôi theo chỗ xuống dòng */
@@ -1461,9 +1444,7 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
 }
 /* rà soát 23/11 (P0): khung Stitch dùng `fixed bottom-0 w-full… CSS-NOTES §50 */
 @media (max-width: 1023px) { body.v2on nav.fixed.bottom-0.w-full, body.v2on header.fixed.top-0.w-full { left: 0; right: 0; } }
-@media (max-width: 1023px) { .v2s-pron-hub { padding-bottom: calc(var(--sp-5) * 7 + env(safe-area-inset-bottom, 0px)); } .v2s-pron-hub div.fixed > div { padding-inline: var(--sp-4); padding-bottom: var(--sp-3); } .v2s-pron-hub button[data-href] { border-radius: var(--r-card, 18px); } }
-
-.deck-more { display: contents; } .deck-more > summary { list-style: none; cursor: pointer; } .deck-more > summary::-webkit-details-marker { display: none; } .deck-more[open] { display: block; flex-basis: 100%; } .deck-more > .row { margin-top: var(--sp-2); } /* Bộ thẻ: Học = CTA chính, còn lại gói vào ⋯ Thêm (docs/specs/chon-cta-khu-b.md) */
+@media (max-width: 1023px) { .v2s-pron-hub { padding-bottom: calc(var(--sp-5) * 7 + env(safe-area-inset-bottom, 0px)); } .v2s-pron-hub div.fixed > div { padding-inline: var(--sp-4); padding-bottom: var(--sp-3); } .v2s-pron-hub button[data-href] { border-radius: var(--r-card, 18px); } } /* Bộ thẻ: Học = CTA chính, còn lại gói vào ⋯ Thêm (docs/specs/chon-cta-khu-b.md) */
 /* Luyện tập (Stitch v2): tên ô ~22/30 px màu chữ chính (liên kết bao thẻ không san hô) – đúng mẫu practice */
 .v2s-practice .skill-card h4 { font-size: var(--fs-lg); line-height: 1.43; color: var(--heading); }
 .v2s-practice .skill-card h4 > a { color: inherit; text-decoration: none; }
