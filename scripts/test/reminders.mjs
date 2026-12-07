@@ -3,6 +3,7 @@
 // service worker (push → thông báo từ kế hoạch đã dịch, bấm → 'open'), câu FCM 15 ngôn ngữ (thiếu → en, không bao giờ vi).
 import fs from 'node:fs';
 import vm from 'node:vm';
+import { appSrc } from './lib/app-src.mjs';
 let fail = 0, n = 0;
 const ok = (c, m) => { n++; if (!c) { fail++; console.error('✗ ' + m); } };
 const load = () => { const g = { self: null }; g.self = g; vm.runInNewContext(fs.readFileSync('web/js/remind.js', 'utf8'), g); return g.Remind; };
@@ -175,7 +176,7 @@ ok(posts.some(b => b.op === 'ev' && b.e[0][0] === 'open' && b.e[0][1] === 'due1'
   ok(!R.askDue({ n: 1, at: late, no: 1 }, d3, late + 6 * DAY) && R.askDue({ n: 1, at: late, no: 1 }, d3, late + 7 * DAY) && !R.askDue({ n: 1, at: late, no: 1 }, { [key(new Date(late + DAY))]: 5 }, late + 20 * DAY), 'hỏi mềm: hỏi lại chỉ sau ≥ 7 ngày VÀ ≥ 3 ngày học mới');
   ok(S.EV.has('ask_show') && S.EV.has('open'), 'máy chủ nhận ask_show (mẫu số tỉ lệ đồng ý) và open');
   const src = f => fs.readFileSync(f, 'utf8');
-  ok(/scheduleReminder\(\{ ask: !!\(o && o\.ask === true/.test(src('web/js/app.js')) && /s\.reminderOn = e\.target\.checked;[^\n]*save\(\{ ask: s\.reminderOn \}\)/.test(src('web/js/settings.js')), 'app gốc: lưu Cài đặt KHÔNG tự xin quyền; chỉ khi người dùng bật "Nhắc học"');
+  ok(/scheduleReminder\(\{ ask: !!\(o && o\.ask === true/.test(appSrc()) && /s\.reminderOn = e\.target\.checked;[^\n]*save\(\{ ask: s\.reminderOn \}\)/.test(src('web/js/settings.js')), 'app gốc: lưu Cài đặt KHÔNG tự xin quyền; chỉ khi người dùng bật "Nhắc học"');
   ok(/localNotificationActionPerformed[^\n]*Remind\.opened\(\)/.test(src('web/js/native.js')), 'app gốc: bấm thông báo → đếm open ngay (kể cả khi app chỉ quay lại từ nền)');
   ok(/pick\(\/\^ask_yes/.test(src('web/js/admin-push.js')), 'Quản trị: tỉ lệ đồng ý cộng cả ask_yes:a1/a2');
 }

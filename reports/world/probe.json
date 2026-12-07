@@ -1,21 +1,17 @@
 {
- "at": "2026-12-05T07:12:57.355Z",
+ "at": "2026-12-07T13:41:00.944Z",
  "lang": "en",
  "device": "Pixel 7",
  "firstRun": {
   "ok": true,
-  "seconds": 6,
-  "taps": 9,
+  "seconds": 4.5,
+  "taps": 5,
   "trail": [
    "[data-cta=start], .ctas a.btn.lg",
    "[data-track]",
    "#obNext",
-   "#obNext",
-   "#obNext",
-   "#obNext",
    "#go",
-   "#view button.btn.primary",
-   ".option[data-k]:not([data-k=\"-1\"])"
+   "#known"
   ]
  },
  "today": {

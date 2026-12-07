@@ -771,6 +771,7 @@
       "status": "Chờ owner tạo app + token kênh (chỉ chạy khi GrabCast lỗi)",
       "match": [
         "graph.facebook.com",
+        "connect.facebook.net",
         "rupload.facebook.com",
         "graph.instagram.com",
         "api.instagram.com",

@@ -430,3 +430,7 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 .cam-sq-b .btn.primary { flex: 1 1 auto; max-width: 14rem; }
 .cam-fold > summary { display: flex; align-items: center; gap: var(--sp-2); cursor: pointer; list-style-position: inside; }
 .cam-fold > summary h3 { margin: 0; }
+.cam-prog { flex: 1 1 6rem; min-width: 4rem; max-width: 12rem; height: 8px; accent-color: var(--primary); }
+/* Nút chính luôn ở màn đầu: thanh hành động dính đáy (Phòng viết, bài ngữ pháp từng bước) – audit 6/12 cta-fold */
+.gr-nav, .wr-bar { position: sticky; bottom: max(var(--sp-2), env(safe-area-inset-bottom)); z-index: 5; padding: var(--sp-2) 0; background: var(--bg); }
+.wr-bar { background: var(--surface); }

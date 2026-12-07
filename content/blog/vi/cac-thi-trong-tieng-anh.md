@@ -47,11 +47,11 @@ quiz: [
 ---
 Muốn nắm **các thì trong tiếng Anh**, anh/chị đừng học 12 công thức rời rạc. Hãy nhớ một bảng gồm ba mốc thời gian (hiện tại, quá khứ, tương lai) nhân với bốn dạng hành động (đơn, tiếp diễn, hoàn thành, hoàn thành tiếp diễn). Hiểu bảng này rồi, mỗi thì chỉ còn là một ô với công thức, cách dùng và vài từ báo hiệu. Bài này đi qua cả 12 thì như thế, thêm bảng chọn thì nhanh, những lỗi người Việt hay mắc vì tiếng Việt không chia động từ, và phần tự kiểm tra cuối bài.
 
-Đây là bài tổng quan, nên chỗ nào cần đào sâu chúng tôi dẫn sang bài riêng. Anh/chị đọc một lượt từ đầu đến cuối, sau đó quay lại các bảng mỗi khi viết.
+Đây là bài tổng quan, nên chỗ nào cần đào sâu chúng tôi dẫn sang bài riêng. Anh/chị đọc một lượt từ đầu đến cuối, sau đó quay lại các bảng mỗi khi viết. Khi đã nắm các thì, anh/chị nên kiểm tra thêm [sự hòa hợp chủ ngữ - động từ](/vi/blog/su-hoa-hop-chu-ngu-dong-tu/) để mỗi động từ chia đúng theo chủ ngữ của nó. Để diễn đạt điều ước và sự tiếc nuối, anh/chị xem thêm [cấu trúc wish và if only](/vi/blog/cau-uoc-wish-va-if-only/) với các quy tắc lùi thì tương ứng. Với hai thì tương lai ít gặp hơn, anh/chị đọc [tương lai hoàn thành và tương lai tiếp diễn](/vi/blog/tuong-lai-hoan-thanh-va-tuong-lai-tiep-dien/) kèm ví dụ phân biệt.
 
 ## Các thì trong tiếng Anh: vì sao người Việt thấy khó
 
-Tiếng Việt không chia động từ. "Ăn" vẫn là "ăn" dù hôm qua, hôm nay hay tuần sau; ta chỉ thêm "đã", "đang", "sẽ" khi cần, và nhiều khi bỏ luôn vì ngữ cảnh đã rõ. Tiếng Anh thì bắt buộc đánh dấu thời gian ngay trên động từ, nên người học thường gặp ba cản trở:
+Tiếng Việt không chia động từ. "Ăn" vẫn là "ăn" dù hôm qua, hôm nay hay tuần sau; ta chỉ thêm "đã", "đang", "sẽ" khi cần, và nhiều khi bỏ luôn vì ngữ cảnh đã rõ. Tiếng Anh thì bắt buộc đánh dấu thời gian ngay trên động từ, nên người học thường gặp ba cản trở: Để thấy cách chọn thì ảnh hưởng đến một cấu trúc rất thông dụng, anh/chị xem bài [câu sai khiến have something done](/vi/blog/cau-su-khien-have-something-done/).
 
 - **Quên biến đổi động từ.** Bỏ -s ở ngôi thứ ba (*he go*), bỏ -ed ở quá khứ (*I walk to school yesterday*).
 - **Dịch từng chữ.** "Đã" không phải lúc nào cũng là quá khứ đơn, "đang" không phải lúc nào cũng là tiếp diễn.

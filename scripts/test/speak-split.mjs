@@ -2,6 +2,7 @@
 // Khóa: ghép lại đúng nguyên bản mọi ngôn ngữ, tệp lười nhỏ, data.js không mang nội dung, trình duyệt chỉ nạp tệp của tình huống + ngôn ngữ đang mở.
 import fs from 'node:fs';
 import { split, build, SPK_fill, LANGS } from '../speak/build.mjs';
+import { appSrc } from './lib/app-src.mjs';
 let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.log('✗', m); } };
 const S = { id: 'x', group: 'g', cefr: 'A2', title: { en: 'Bank', vi: 'Ngân hàng', hi: 'बैंक' }, roles: ['a'], lines: [{ id: 'l1', who: 'a', en: 'Hi', variants: { polite: 'Hello' }, gloss: { en: 'greet', vi: 'chào' }, pitfalls: [{ l1: '*', w: 'hi', hi: 'HI', note: { en: 'n', fr: 'n-fr' } }] }] };
 const { base, tr } = split(S);
@@ -26,7 +27,7 @@ const idx = (0, eval)(`(() => { const self = {}; ${data}; return self; })()`);
 for (const s of all) ok(idx.SPK_IDX[s.id] && idx.SPK_IDX[s.id].l.split(' ').every(l => LANGS.includes(l) && files[`${s.id}.${l}.js`]), `${s.id}: mục lục liệt kê đúng tệp ngôn ngữ`);
 ok(typeof idx.SPK_fill === 'function' && idx.SPK_fill.toString() === SPK_fill.toString(), 'data.js mang đúng SPK_fill đã kiểm');
 // Mã trình duyệt: nạp theo id + ngôn ngữ, không còn gói SPK toàn bộ
-const app = fs.readFileSync('web/js/speak/app.js', 'utf8'), main = fs.readFileSync('web/js/app.js', 'utf8');
+const app = fs.readFileSync('web/js/speak/app.js', 'utf8'), main = appSrc();
 ok(/ld\(SPK_P\[id\]\)/.test(app) && /ld\(\(\(window\.SPK_L \|\| \{\}\)\[id\] \|\| \{\}\)\[lang\]\)/.test(app) && /App\.loadScript \? App\.loadScript\(src\)/.test(app), 'speak/app.js nạp cpack/speak/s/<id>.js + <id>.<lang>.js (gốc qua SPK_P, bản dịch qua SPK_L trong gói gốc) khi mở');
 ok(Object.keys(idx.SPK_P).length === all.length && Object.entries(idx.SPK_P).every(([k, v]) => v === 'cpack/speak/s/' + k + '.js' && files[k + '.js']), 'SPK_P trỏ đúng từng gói gốc (build-cpack băm tên theo chuỗi cpack/… này)');
 // SPK_L (trong gói gốc): đúng các ngôn ngữ có bản dịch, mỗi mục trỏ tệp có thật – data.js không phình theo số ngôn ngữ

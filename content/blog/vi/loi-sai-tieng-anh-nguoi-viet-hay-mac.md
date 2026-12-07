@@ -16,7 +16,7 @@ status: ready
 ---
 Phần lớn lỗi sai tiếng Anh người Việt hay mắc không phải do "kém ngữ pháp", mà do não đang dùng quy tắc tiếng Việt để nói tiếng Anh. Ngôn ngữ học gọi hiện tượng này là **chuyển di tiêu cực** (negative transfer): thói quen của tiếng mẹ đẻ len vào ngôn ngữ thứ hai. Tiếng Việt không chia động từ, cho phép lược chủ ngữ, đặt tính từ sau danh từ và dùng "rất" rất linh hoạt – mỗi đặc điểm này sinh ra một nhóm lỗi tiếng Anh có thể đoán trước.
 
-Tin tốt là khi biết lỗi đến từ đâu, bạn sửa nhanh hơn nhiều so với học thuộc từng câu đúng. Dưới đây là mười nhóm lỗi điển hình, sắp theo nguồn gốc, kèm cách tự phát hiện và bài tập cuối bài.
+Tin tốt là khi biết lỗi đến từ đâu, bạn sửa nhanh hơn nhiều so với học thuộc từng câu đúng. Dưới đây là mười nhóm lỗi điển hình, sắp theo nguồn gốc, kèm cách tự phát hiện và bài tập cuối bài. Lỗi thêm s sau danh từ không đếm được rất phổ biến, nên anh/chị có thể xem bài [danh từ đếm được và không đếm được](/vi/blog/danh-tu-dem-duoc-va-khong-dem-duoc/) để sửa dứt điểm.
 
 ## Vì sao có những lỗi sai tiếng Anh người Việt hay mắc
 

@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
+import { appSrc } from './lib/app-src.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 let fails = 0, n = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', m); } };
 
@@ -159,7 +160,7 @@ ok(r.body && r.why !== 'quota', 'đã hết lượt vẫn được phục vụ b
   ok(!bad.length, 'web/js gọi thẳng translate.googleapis.com / api.dictionaryapi.dev (phải qua /api/dictlookup): ' + bad.join(', '));
   const dj = fs.readFileSync(path.join(ROOT, 'web/js/dictionary.js'), 'utf8');
   ok(/const EXT = !!\(g\.location && \/\^\(chrome\|moz\)-extension:\$\/\.test\(location\.protocol\)\)/.test(dj), 'EXT chỉ đúng trong add-on (chrome-extension:/moz-extension:)');
-  const app = fs.readFileSync(path.join(ROOT, 'web/js/app.js'), 'utf8');
+  const app = appSrc();
   ok(/\$\{Dict\.gtxURL\('vi', to\)\}&dt=t&q=/.test(app) && /x\.ok \? x\.json\(\) : \(x\.body && x\.body\.cancel\(\)\.catch\(\(\) => \{\}\), null\)/.test(app), 'app.js: dịch nội dung qua proxy, phản hồi lỗi → null + hủy thân chưa đọc');
   ok(/\$\{Dict\.gtxURL\('vi', to\)\}[^\n]*signal: AbortSignal\.timeout \? AbortSignal\.timeout\(\d+\) : undefined/.test(app), 'app.js: lô dịch nội dung có giới hạn thời gian (request treo không giữ trang mãi)');
   const nt = fs.readFileSync(path.join(ROOT, 'web/js/notices.js'), 'utf8');

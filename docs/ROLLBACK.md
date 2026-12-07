@@ -144,7 +144,7 @@ sha256sum out/restore/<file>                               # tự đối chiếu
 | `prod-release` (tag + test + smoke) | mỗi push `main` | tag vô hạn | tag `prod-*`, `prod-good`; cảnh báo `deploy` |
 | `d1-backup` | hằng ngày 00:15 | 14 ngày + 8 tuần | `infra/backups/d1-main.json`; `backup_d1` |
 | `code-bundle` | CN 12:00 | 2 tuần | `infra/backups/code-bundle.json`; `backup_code` |
-| `code-mirror` (bundle tăng dần main, docs/BACKUP.md §3) | mỗi lần đẩy main (giãn 60′) + 09:41 | 6 bản | `infra/backups/code-mirror.json`; `backup_code` |
+| `code-mirror` (bundle tăng dần main, docs/BACKUP.md §3) | mỗi lần đẩy main (giãn 60′) + 09:41 | 6 bản | `infra/backups/code-mirror.json` (nhánh `bot-state`); `backup_code` |
 | `release-archive` | sau mỗi build + T7 11:30 | 3 bản/loại | `infra/backups/releases.json`; `backup_rel` |
 | `media-archive` (kho media + asset Release, docs/BACKUP.md) | T4 11:30 | 1 bundle/kho, ota 2 bản | `infra/backups/media.json`; `backup_rel` |
 | `backup-health` (tuổi sổ + diễn tập hằng tháng) | 07:50 hằng ngày; ngày 1 09:20 | – | cờ theo loại + issue `ci-failure` |

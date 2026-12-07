@@ -52,6 +52,9 @@ for (const f of files.filter(f => /\.(js|html)$/.test(f))) {
 for (const f of files.filter(f => f.endsWith('.js') && !f.includes('/app/'))) { // lỗi cú pháp = service worker/content script chết hoàn toàn
   try { execFileSync(process.execPath, ['--check', f], { stdio: 'pipe' }); } catch (e) { errs.push(`${f}: lỗi cú pháp – ${String(e.stderr || e.message).split('\n').find(l => /Error/.test(l)) || ''}`); }
 }
+// 4b. Gói nền thiết kế (extension/ui/): không URL mạng (trừ khai báo xmlns của SVG); font phải mở được từ trang ngoài (Shadow DOM của content.js)
+for (const f of files.filter(f => f.startsWith(`${EXT}/ui/`) && /\.(css|svg|js|html)$/.test(f))) if (/https?:\/\/(?!www\.w3\.org\/)/.test(fs.readFileSync(f, 'utf8'))) errs.push(`${f}: URL mạng trong gói nền (font/CSS phải nằm trong gói)`);
+if (files.some(f => f.startsWith(`${EXT}/ui/fonts/`)) && !(m.web_accessible_resources || []).some(w => (w.resources || []).includes('ui/fonts/*'))) errs.push('web_accessible_resources thiếu ui/fonts/* (font không nạp được trong Shadow DOM trên trang ngoài)');
 const junk = files.filter(f => /\.(map|md|zip|pem|key|env)$|\/\.|\.local\./.test(f));
 if (junk.length) errs.push('file thừa trong extension/: ' + junk.slice(0, 5).join(', '));
 

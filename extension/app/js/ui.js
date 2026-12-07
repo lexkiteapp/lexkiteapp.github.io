@@ -723,7 +723,7 @@
     const same = !h1 || !h2 || h1 === h2;
     // o.pills: mỗi giọng là 1 span con (viên .pron của trang từ điển), không bọc ngoài
     if (o.pills) return same ? `<span>${h1 || h2} ${lab(a1)} ${btn(a1)} ${lab(a2)} ${btn(a2)}</span>${ex ? `<span>${ex}</span>` : ''}` : `<span>${lab(a1)} ${h1} ${btn(a1)}</span><span>${lab(a2)} ${h2} ${btn(a2)}</span>${ex ? `<span>${ex}</span>` : ''}`;
-    const body = same ? `${h1 || h2} ${lab(a1)} ${btn(a1)} ${lab(a2)} ${btn(a2)}` : `<span class="pron-acc">${lab(a1)} ${h1} ${btn(a1)}</span> <span class="muted">·</span> <span class="pron-acc">${lab(a2)} ${h2} ${btn(a2)}</span>`;
+    const body = same ? `${h1 || h2} ${lab(a1)} ${btn(a1)} ${lab(a2)} ${btn(a2)}` : `<span class="pron-acc">${lab(a1)} ${h1} ${btn(a1)}</span> <span class="pron-acc">${lab(a2)} ${h2} ${btn(a2)}</span>`;
     return `<span class="pron2">${body}${ex}</span>`;
   }
   // Bản ghi người thật ĐÚNG giọng (audio có thể là bản -us khi thiếu bản Anh) – sai giọng → '' (speak dùng Kokoro/máy)

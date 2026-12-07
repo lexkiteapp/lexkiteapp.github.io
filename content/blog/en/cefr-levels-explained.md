@@ -46,7 +46,7 @@ publishAt: 2026-12-13T19:20:00+05:30
 ---
 **CEFR levels** are the six-step scale used across the world to describe how well someone uses a foreign language: **A1 and A2** (basic user), **B1 and B2** (independent user), **C1 and C2** (proficient user). The scale comes from the *Common European Framework of Reference for Languages*, published by the Council of Europe in 2001 and updated with a Companion Volume in 2020. Schools, employers, visa systems and exam boards use it because it describes what you can **do** with the language, not just how many grammar rules you know.
 
-This guide explains each level in plain terms, shows how the levels line up with IELTS, TOEFL and Cambridge exams, and helps you find your own level.
+This guide explains each level in plain terms, shows how the levels line up with IELTS, TOEFL and Cambridge exams, and helps you find your own level. Wondering how long each step takes? Our guide on [how long it takes to learn English](/en/blog/how-long-does-it-take-to-learn-english/) estimates study hours for every level.
 
 ## How the CEFR scale works
 

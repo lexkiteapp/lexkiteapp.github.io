@@ -1,5 +1,6 @@
 // Phiên dịch (#/interpret): lõi thuần, câu mẫu đủ 15 ngôn ngữ, nối dây route/gói/CSS/i18n. Nhẹ (không trình duyệt).
 import fs from 'node:fs'; import vm from 'node:vm'; import assert from 'node:assert/strict';
+import { appSrc } from './lib/app-src.mjs';
 const ctx = { self: null, localStorage: (() => { const m = new Map(); return { getItem: k => m.get(k) ?? null, setItem: (k, v) => m.set(k, String(v)), removeItem: k => m.delete(k) }; })(), Intl }; ctx.self = ctx;
 vm.createContext(ctx); for (const f of ['web/cpack/interpret/core.js', 'web/cpack/interpret/phrases.js']) vm.runInContext(fs.readFileSync(f, 'utf8'), ctx, { filename: f });
 const C = ctx.InterpretCore, P = ctx.INTERPRET_PHRASES, LANGS = 'en vi es pt fr de id th zh ja ko hi ar ru tr'.split(' ');
@@ -24,7 +25,7 @@ assert.ok(C.keyWords(['我想要一个房间'], 'zh').length >= 1);
 // nối dây
 const rd = f => fs.readFileSync(f, 'utf8');
 assert.match(rd('web/js/bundles.js'), /interpret: \['js\/i18n\/en\/interpret\.js', 'cpack\/interpret\/core\.js', 'cpack\/interpret\/interpret\.js'\]/);
-assert.match(rd('web/js/app.js'), /interpret: 'interpret',/); assert.match(rd('web/js/app.js'), /interpret: \['css\/interpret\.css'\]/);
+assert.match(appSrc(), /interpret: 'interpret',/); assert.match(appSrc(), /interpret: \['css\/interpret\.css'\]/);
 assert.match(rd('scripts/build-i18n.sh'), /LAZY="interpret /);
 for (const f of ['web/cpack/interpret/interpret.js', 'web/cpack/interpret/core.js']) assert.ok(!/fetch\(['"`]https?:|XMLHttpRequest|openai|api[_-]?key/i.test(rd(f)), f + ': không gọi dịch vụ trả phí');
 console.log('interpret: OK');
