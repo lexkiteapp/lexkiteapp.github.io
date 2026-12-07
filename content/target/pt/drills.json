@@ -1079,7 +1079,7 @@
     "why": "Monday is segunda-feira, the day after domingo."
    },
    {
-    "s": "Meu aniversário é em ___, logo depois de fevereiro.",
+    "s": "Meu aniversário é em ___, mês que vem logo após fevereiro.",
     "a": "março",
     "o": [
      "marcos",
@@ -1087,7 +1087,7 @@
      "marzo",
      "marso"
     ],
-    "en": "My birthday is in March, right after February.",
+    "en": "My birthday is in March, the month right after February.",
     "why": "March is spelled março, with ç."
    },
    {
@@ -1231,7 +1231,7 @@
     "why": "Sou is the eu form of ser."
    },
    {
-    "s": "___ moram aqui perto da escola?",
+    "s": "___ moram aqui na rua da escola?",
     "a": "Vocês",
     "o": [
      "Ele",
@@ -1239,7 +1239,7 @@
      "Ela",
      "Vocês"
     ],
-    "en": "Do you all live here near the school?",
+    "en": "Do you all live here on the school street?",
     "why": "Moram is a plural form, matching vocês."
    },
    {
@@ -2468,15 +2468,15 @@
   ],
   "indefinites": [
    {
-    "s": "Ouvi a campainha, ___ está na porta agora.",
-    "a": "Alguém",
+    "s": "Ouvi a campainha e ___ está na porta agora.",
+    "a": "alguém",
     "o": [
      "Nada",
-     "Alguém",
+     "alguém",
      "Algo",
      "Ninguém"
     ],
-    "en": "I heard the doorbell, someone is at the door now.",
+    "en": "I heard the doorbell and someone is at the door now.",
     "why": "Alguém means someone and fits an affirmative sentence."
    },
    {
@@ -2506,7 +2506,7 @@
   ],
   "relative-que": [
    {
-    "s": "O livro ___ comprei ontem na livraria é muito bom.",
+    "s": "O livro ___ comprei ontem na livraria é excelente.",
     "a": "que",
     "o": [
      "cujo",
@@ -2514,7 +2514,7 @@
      "onde",
      "quem"
     ],
-    "en": "The book that I bought yesterday at the bookstore is very good.",
+    "en": "The book that I bought yesterday at the bookstore is excellent.",
     "why": "Que is the all-purpose relative pronoun for things."
    },
    {
@@ -2530,7 +2530,7 @@
     "why": "Que links the noun casa to the clause as the direct object."
    },
    {
-    "s": "Eu conheço a moça ___ mora aqui perto de casa.",
+    "s": "Eu conheço a moça ___ mora na casa ao lado.",
     "a": "que",
     "o": [
      "quem",
@@ -2538,7 +2538,7 @@
      "onde",
      "que"
     ],
-    "en": "I know the girl who lives near my house.",
+    "en": "I know the girl who lives in the house next door.",
     "why": "Que is the subject relative pronoun for people."
    }
   ],
@@ -3100,7 +3100,7 @@
     "why": "Chegarão is the simple future with eles."
    },
    {
-    "s": "No ano que vem, nós ___ para a Bahia em julho.",
+    "s": "Em dezembro, nós ___ para a Bahia com a família.",
     "a": "viajaremos",
     "o": [
      "viajaremos",
@@ -3108,7 +3108,7 @@
      "viajássemos",
      "viajaram"
     ],
-    "en": "Next year, we will travel to Bahia in July.",
+    "en": "In December, we will travel to Bahia with the family.",
     "why": "Viajaremos is the simple future with nós."
    }
   ],
@@ -4277,7 +4277,7 @@
     "why": "Na minha opinião is the fixed phrase for giving a view."
    },
    {
-    "s": "Eu ___ com você, essa ideia é muito boa.",
+    "s": "Eu ___ com você, essa ideia é excelente.",
     "a": "concordo",
     "o": [
      "concorda",
@@ -4285,7 +4285,7 @@
      "concordar",
      "concordo"
     ],
-    "en": "I agree with you, this idea is very good.",
+    "en": "I agree with you, this idea is excellent.",
     "why": "Eu takes the first person verb: concordo."
    }
   ],
@@ -4417,7 +4417,7 @@
     "why": "Ser describes a lasting trait, and sempre foi assim confirms it."
    },
    {
-    "s": "Hoje ele ___ chato, parece que acordou de mau humor.",
+    "s": "Hoje ele ___ chato, parece que acordou de péssimo humor.",
     "a": "está",
     "o": [
      "era",
@@ -4425,7 +4425,7 @@
      "é",
      "está"
     ],
-    "en": "Today he is being annoying, he seems to have woken up in a bad mood.",
+    "en": "Today he is being annoying, he seems to have woken up in a terrible mood.",
     "why": "Estar describes a temporary state, hinted by hoje."
    },
    {
@@ -4557,7 +4557,7 @@
   ],
   "future-subjunctive-quando": [
    {
-    "s": "Quando eu ___ a Lisboa no ano que vem, visito você.",
+    "s": "Quando eu ___ a Lisboa em dezembro, visito você.",
     "a": "for",
     "o": [
      "fui",
@@ -4565,7 +4565,7 @@
      "fosse",
      "ir"
     ],
-    "en": "When I go to Lisbon next year, I will visit you.",
+    "en": "When I go to Lisbon in December, I will visit you.",
     "why": "Quando about a future event takes the future subjunctive: for."
    },
    {
