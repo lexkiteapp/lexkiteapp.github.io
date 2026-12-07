@@ -119,7 +119,7 @@ export function mkApp(E, { cards = {}, settings = {}, stats, game } = {}) {
   sb.App = new Proxy(app, { get: (a, k) => (k in a ? a[k] : (...x) => ''), set: (a, k, v) => { a[k] = v; return true; } });
   // exact app.js source for the helpers the vocabulary pages share
   const appSrc = rd('web/js/app.js');
-  const sliceMany = [/const ORIGINS = \{/, /function origin\(c\) \{/, /const topicOf = id =>/, /const inDeck = w =>/, /const forgetting = \(\) =>/, /const masteredCount = \(\) =>/, /async function addWord\(entry, context, \{ silent \} = \{\}\) \{/, /function personalCollections\(\) \{/, /function topicCard\(tp, lvf\) \{/].map(re => slice(appSrc, re));
+  const sliceMany = [/const ORIGINS = \{/, /function origin\(c\) \{/, /const topicOf = id =>/, /const inDeck = w =>/, /const forgetting = \(\) =>/, /const masteredCount = \(\) =>/, /async function addWord\(entry, context, \{ silent \} = \{\}\) \{/].map(re => slice(appSrc, re)).concat([/function personalCollections\(\) \{/, /function topicCard\(tp, lvf\) \{/].map(re => slice(rd('web/js/library-page.js'), re)));
   const prelude = `const { Store, SRS, Cards, Stats, Golden, DEFAULT_SETTINGS, todayKey, endOfToday, DAY } = Core; const { TOPICS, INDEX, GROUPS } = IELTS_DATA; const { $, $$, esc, highlight, toast, modal, closeModal, speak, pic, levelChip, posChip, ring } = UI; const state = App.state; let topIx = null; const enrichLater = App.enrichLater, updateChrome = App.updateChrome, masteryDots = App.masteryDots;\n`;
   const fns = vm.runInContext(`(function(){ ${prelude}${sliceMany.join('\n')}\n return { ORIGINS, origin, topicOf, inDeck, forgetting, masteredCount, addWord, personalCollections, topicCard }; })()`, sb, { filename: 'web/js/app.js#slices' });
   Object.assign(app, fns); app.isPhrase = c => /\s/.test(c.word.trim()) || c.pos === 'phrase' || c.topic === 'phrases'; // web/js/phrases.js:262 (loaded in every app session)
@@ -316,8 +316,8 @@ async function mistakeCases() {
 
 // ============================================================ #/deck · #/library · #/topic · word-book ops · #/practice sources (app.js + study.js slices) ============================================================
 /** Evaluate an exact app.js page function (routes.X / editCard) with the closure names it needs. */
-function appFn(E, A, re) {
-  const { app } = A, src = slice(rd('web/js/app.js'), re);
+function appFn(E, A, re, file = 'web/js/app.js') {
+  const { app } = A, src = slice(rd(file), re);
   const ctx = { ankiAll: () => ({ cards: Object.values(app.state.cards), name: 'Sổ từ' }), sharedPreview() {}, importData() {}, shareDeck() {}, packDeck() {} };
   const wrapper = `(function (routes, App, ctx, editCard) { const state = App.state, view = App.view; const { Store, SRS, Cards, todayKey, endOfToday } = Core; const { TOPICS, INDEX, GROUPS } = IELTS_DATA; const { $, $$, esc, highlight, toast, modal, closeModal, speak, pic, levelChip, posChip, ring } = UI; const Sfx_ = Sfx;
     const masteryDots = App.masteryDots, bindCommon = App.bindCommon, origin = App.origin, ORIGINS = App.ORIGINS, forgetting = App.forgetting, inDeck = App.inDeck, masteredCount = App.masteredCount, topicOf = App.topicOf, addWord = App.addWord, personalCollections = App.personalCollections, updateChrome = App.updateChrome;
@@ -363,7 +363,7 @@ async function deckLibraryTopic(decks) {
     for (const sid of ['filterTopic', 'filterFrom', 'filterM']) { // a real <select> reports its <option selected>; the recording DOM must do the same (a test/user assignment wins)
       const el = E.dom.$('#' + sid); let ov; Object.defineProperty(el, 'value', { get() { if (ov !== undefined) return ov; const blk = new RegExp('id="' + sid + '"[\\s\\S]*?</select>').exec(E.dom.view.innerHTML); const m = blk && /<option value="([^"]*)"\s+selected/.exec(blk[0]); return m ? m[1] : ''; }, set(v) { ov = v; } });
     }
-    vm.runInContext(appFn(E, A, /routes\.deck = function \(arg, query\) \{/), E.sb)(A.routes, A.app, {}, null);
+    vm.runInContext(appFn(E, A, /routes\.deck = function \(arg, query\) \{/, 'web/js/deck-page.js'), E.sb)(A.routes, A.app, {}, null);
     await A.routes.deck('', new URLSearchParams(qs)); await settle(3);
     for (const [k, id2] of [['q', '#filterQ'], ['topic', '#filterTopic'], ['from', '#filterFrom'], ['m', '#filterM']]) if (f[k] != null) { E.dom.$(id2).value = f[k]; for (const fn of E.dom.$(id2)._ls.input || []) fn(); }
     const html = E.dom.$('#deckList').innerHTML, rows = html.split('class="deck-row"').slice(1).map(deckRow);
@@ -387,7 +387,7 @@ async function deckLibraryTopic(decks) {
     E.dom.resolveList('#libTabs button', () => { const h = E.dom.view.innerHTML; if (E.__h !== h) { E.__h = h; E.__t = attrs(h, /data-g="(\w+)"/g).map(g => { const b = E.dom.mkEl('b'); b.dataset.g = g; b._tog = (c, f) => { if (c === 'on' && f) E.__on = g; }; return b; }); } return E.__t; });
     E.dom.resolve('#libTabs .on', () => { const e = E.dom.mkEl('on'); e.dataset.g = E.__on ?? (/data-g="(\w+)" class="on"/.exec(E.dom.view.innerHTML) || [])[1]; return e; });
     E.dom.resolveList('[data-lvf]', () => { const h = E.dom.view.innerHTML; if (E.__lh !== h) { E.__lh = h; E.__l = attrs(h, /data-lvf="(\w*)"/g).map(v => { const b = E.dom.mkEl('l'); b.dataset.lvf = v; return b; }); } return E.__l; });
-    vm.runInContext(appFn(E, A, /routes\.library = function \(arg, query\) \{/), E.sb)(A.routes, A.app, {}, null);
+    vm.runInContext(appFn(E, A, /routes\.library = function \(arg, query\) \{/, 'web/js/library-page.js'), E.sb)(A.routes, A.app, {}, null);
     await A.routes.library('', new URLSearchParams(qs));
     const snap = () => { const h = E.dom.$('#libBody').innerHTML; return { tab: E.dom.$('#libTabs .on').dataset.g, sections: h.split('<div class="section-title"').slice(1).map(sec => ({ heading: unesc((/<h2>(.*?)<\/h2>/.exec(sec) || [])[1]) || '', viewAll: ((/data-go-g="(\w+)">(.*?)<\/a>/.exec(sec) || []).slice(1).join('|')) || null, topics: [...sec.matchAll(/href="#\/topic\/([^"?]+)(?:\?lv=(\w+))?"/g)].map(m => m[2] ? m[1] + '?lv=' + m[2] : m[1]), collections: attrs(sec, /href="#\/deck\?from=(\w+)"/g) })), empty: /class="card empty"/.test(h) ? (/<div class="em">(.*?)<\/div>/.exec(h) || [])[1] : null }; };
     const steps = [{ after: 'open', ...snap() }];
@@ -411,7 +411,7 @@ async function deckLibraryTopic(decks) {
     const { E, A } = await open('B', '#/topic/' + tid);
     let libCalled = 0; A.routes.library = () => { libCalled++; };
     E.dom.resolveList('#lvTabs button', () => { const h = E.dom.view.innerHTML; if (E.__h !== h) { E.__h = h; E.__t = attrs(h, /data-lv="(\w*)"/g).map(v => { const b = E.dom.mkEl('b'); b.dataset.lv = v; return b; }); } return E.__t; });
-    vm.runInContext(appFn(E, A, /routes\.topic = function \(id, query(?:, noX)?\) \{/), E.sb)(A.routes, A.app, {}, null);
+    vm.runInContext(appFn(E, A, /routes\.topic = function \(id, query(?:, noX)?\) \{/, 'web/js/library-page.js'), E.sb)(A.routes, A.app, {}, null);
     await A.routes.topic(tid, new URLSearchParams(qs)); await settle(3);
     const snap = () => { const h = E.dom.$('#wordList').innerHTML; return { count: E.dom.$('#tCount').textContent, addAll: { label: E.dom.$('#addAll').textContent, disabled: E.dom.$('#addAll').disabled }, words: h.split('class="word-row"').slice(1).map(r => ({ word: decodeURIComponent((/class="w" href="#\/dict\/([^"]+)"/.exec(r) || [])[1]), inDeck: !/data-add-seed/.test(r) })) }; };
     const pre = libCalled ? { fallbackToLibrary: true } : { title: (/<h1[^>]*>(.*?)<\/h1>/.exec(E.dom.view.innerHTML) || [])[1], back: (/<a href="(#\/library\?g=\w+)"/.exec(E.dom.view.innerHTML) || [])[1], levels: attrs(E.dom.view.innerHTML, /data-lv="(\w*)"/g), links: attrs(E.dom.view.innerHTML, /<a class="btn" href="([^"]+)"/g), ...snap() };
@@ -437,7 +437,7 @@ async function deckLibraryTopic(decks) {
     await step('add-phrase', { entry: 'look forward to' }, () => A.app.addWord({ word: 'look forward to', vi: 'mong đợi', pos: 'phrase', ex: 'I look forward to meeting you.', topic: 'phrases' }, null));
     await step('add-6-contexts', { contexts: 6 }, async () => { for (let i = 0; i < 6; i++) { E.clock.t += 1000; await A.app.addWord(ent, { text: 'ctx number ' + i, source: '' }); } });
     // edit dialog (editCard): save fields, reset progress, delete
-    const editSrc = slice(rd('web/js/app.js'), /function editCard\(word, after\) \{/);
+    const editSrc = slice(rd('web/js/deck-page.js'), /function editCard\(word, after\) \{/);
     const editCard = vm.runInContext(`(function (App) { const state = App.state, routes = App.routes; const { SRS, Cards } = Core; const { $, esc, toast, modal, closeModal } = UI; const updateChrome = App.updateChrome; ${editSrc}\n return editCard; })`, E.sb)(A.app);
     const $e = E.dom.$;
     await step('edit-save', { word: 'curriculum', vi: 'giáo trình', ipa: '/kəˈrɪk/', ex: 'My own example.', note: 'mẹo', image: 'https://example.com/i.png' }, async () => { editCard('curriculum'); Object.assign($e('#eVi'), { value: ' giáo trình ' }); $e('#eIpa').value = '/kəˈrɪk/'; $e('#eEx').value = 'My own example.'; $e('#eNote').value = 'mẹo'; $e('#eImg').value = 'https://example.com/i.png'; await $e('#eSave').onclick(); });
