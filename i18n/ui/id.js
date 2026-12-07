@@ -190,6 +190,7 @@
 "Chọn bộ từ":"Pilih kumpulan kata",
 "Chọn chủ đề muốn học trước":"Pilih topik untuk memulai",
 "Chọn câu đáp phù hợp":"Pilihlah jawaban terbaik",
+"Chọn mức nhớ – số dưới nút là lần ôn kế tiếp":"Pilih seberapa kamu mengingatnya. Waktu di bawah tombol adalah kapan kartu ini muncul lagi.",
 "Chọn nghĩa đúng":"Pilihlah arti yang benar",
 "Chọn nguồn khác":"Pilih sumber lain",
 "Chọn nguồn từ, rồi chọn cách luyện. Mỗi bài đều cộng XP và tính vào nhiệm vụ ngày.":"Pilih sumber kata, lalu mode latihan. Setiap sesi menghasilkan XP dan diperhitungkan dalam misi harian Anda.",

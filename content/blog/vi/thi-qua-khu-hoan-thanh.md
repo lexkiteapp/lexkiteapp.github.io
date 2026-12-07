@@ -47,7 +47,7 @@ quiz: [
 ---
 **Thì quá khứ hoàn thành** (past perfect) khiến nhiều người Việt bối rối vì một lý do rất cụ thể: chữ "đã" trong tiếng Việt dùng cho mọi việc trong quá khứ và không cho biết việc nào xảy ra trước. Khi nói "tôi đã tới thì xe đã chạy", người nghe hiểu thứ tự nhờ ngữ cảnh. Tiếng Anh thì muốn thứ tự ấy nằm ngay trong động từ, và công cụ đó là *had* + V3.
 
-Bài này đi theo đúng thứ tự những câu hỏi người học Việt hay đặt: vì sao "đã" không đủ, quá khứ hoàn thành đúng là để làm gì, khi nào được phép dùng quá khứ đơn thay thế, và các lỗi thường gặp. Nếu anh/chị muốn xem bức tranh chung trước, hãy mở [các thì trong tiếng Anh](/vi/blog/cac-thi-trong-tieng-anh/).
+Bài này đi theo đúng thứ tự những câu hỏi người học Việt hay đặt: vì sao "đã" không đủ, quá khứ hoàn thành đúng là để làm gì, khi nào được phép dùng quá khứ đơn thay thế, và các lỗi thường gặp. Nếu anh/chị muốn xem bức tranh chung trước, hãy mở [các thì trong tiếng Anh](/vi/blog/cac-thi-trong-tieng-anh/). Để học thêm một cấu trúc ngữ pháp hay gặp khi nói về việc nhờ người khác làm giúp, anh/chị xem bài [câu sai khiến have something done](/vi/blog/cau-su-khien-have-something-done/).
 
 ## Vì sao "đã" không giúp anh/chị chọn thì
 

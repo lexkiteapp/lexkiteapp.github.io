@@ -50,7 +50,7 @@ Thông tin về thể thức lấy từ trang định dạng phần Writing củ
 
 ## IELTS Writing Task 2 discuss both views là gì, nhận ra thế nào?
 
-Đề có hai quan điểm đứng cạnh nhau. Dấu hiệu quen thuộc là cặp "Some people believe… Others think…", hoặc "Some say… while others argue…", sau đó là câu lệnh như:
+Đề có hai quan điểm đứng cạnh nhau. Dấu hiệu quen thuộc là cặp "Some people believe… Others think…", hoặc "Some say… while others argue…", sau đó là câu lệnh như: Phần kết cũng cần nhắc lại lập trường rõ ràng, xem thêm bài [kết bài IELTS Writing Task 2](/vi/blog/ket-bai-ielts-writing-task-2/).
 
 - *Discuss both views and give your opinion.*
 - *Discuss both these views.*

@@ -48,7 +48,7 @@ publishAt: 2027-03-11T12:21:00+07:00
 
 ## Công thức câu bị động
 
-Ba bước chuyển một câu chủ động sang bị động:
+Ba bước chuyển một câu chủ động sang bị động: Khi muốn nói ai đó làm việc gì thay mình, anh/chị đọc thêm [cấu trúc have something done](/vi/blog/cau-su-khien-have-something-done/).
 
 1. Đưa **tân ngữ** lên làm chủ ngữ mới.
 2. Chia **be** theo thì của động từ gốc.

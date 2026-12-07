@@ -50,7 +50,7 @@ Bài này đi từ những lỗi người Việt hay mắc nhất ở phần m�
 
 ## Mở bài IELTS Writing Task 2: bốn thói quen dễ mất điểm
 
-Một số bạn học IELTS ở Việt Nam có thể viết mở bài theo thói quen của bài văn nghị luận tiếng Việt: dẫn dắt rộng, rồi mới vào đề. Trong Task 2, thói quen ấy gây ra bốn lỗi hay gặp.
+Một số bạn học IELTS ở Việt Nam có thể viết mở bài theo thói quen của bài văn nghị luận tiếng Việt: dẫn dắt rộng, rồi mới vào đề. Trong Task 2, thói quen ấy gây ra bốn lỗi hay gặp. Khi đã có mở bài rõ ràng, anh/chị hãy khép bài bằng cách đọc [kết bài IELTS Writing Task 2](/vi/blog/ket-bai-ielts-writing-task-2/) với các lỗi thường gặp.
 
 **Lỗi 1: dẫn dắt quá dài.** Ví dụ: *In today's modern society, with the rapid development of science and technology, people's lives are changing in many aspects, and education also plays an important role.* Câu này có thể mở đầu cho hàng trăm đề khác nhau, nên nó không giúp gì cho đề cụ thể anh/chị đang làm. Một câu như thế dễ chiếm gần hết dung lượng của mở bài.
 
