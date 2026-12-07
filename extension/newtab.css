@@ -4,8 +4,8 @@
 @media (prefers-color-scheme: dark) { :root { --glass: rgba(4,14,15,.5); } }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
-body { min-height: 100vh; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; color: var(--ink);
-  background: linear-gradient(160deg, var(--a, #0F3D3E), var(--b, #1F7A72) 55%, var(--c, #E5502F)); background-attachment: fixed; display: grid; place-items: center; }
+body { min-height: 100vh; min-height: 100dvh; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; color: var(--ink);
+  background: linear-gradient(160deg, var(--a, #0F3D3E), var(--b, #1F7A72) 55%, var(--c, #E5502F)); background-attachment: fixed; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; }
 @media (prefers-color-scheme: dark) { body { background: linear-gradient(160deg, #061617, var(--a, #0F3D3E) 55%, color-mix(in srgb, var(--c, #E5502F) 45%, #0b1e2a)); background-attachment: fixed; } }
 button, input { font: inherit; color: inherit; }
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
@@ -106,3 +106,8 @@ button, input { font: inherit; color: inherit; }
 .qz-msg { min-height: 1.4em; margin-top: 8px; color: var(--ink); font-size: .85rem; }
 .qz-skip { min-height: 44px; padding: 0 14px; }
 @media (prefers-reduced-motion: reduce) { .qz-bar i { transition: none; } }
+
+/* vùng chạm ≥44px thật (không dùng ::after vì chồng lên nút kề) */
+.nt-card .btn, .nt-card .spk, .nt-card button:not(.btn) { min-height: 44px; }
+.nt-card button:not(.btn):not(.spk):not(.ex) { display: inline-flex; align-items: center; }
+.nt-foot a, .nt-foot button { display: inline-flex; align-items: center; min-height: 44px; }

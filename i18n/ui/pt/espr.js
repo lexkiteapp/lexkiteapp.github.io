@@ -8,6 +8,7 @@
 "Cẩn thận dấu (é, è, ç…): {a}":"Atenção aos acentos (é, è, ç…): {a}",
 "Không tải được bài. Kiểm tra mạng rồi thử lại.":"Não foi possível carregar a lição. Verifique sua conexão e tente de novo.",
 "Kiểm tra trình độ {lang}":"Teste de nível de {lang}",
+"Luyện tiếng Hàn":"Prática de coreano",
 "Trình độ {lang} ước tính: {cefr}":"Nível de {lang} estimado: {cefr}",
 "{n} câu điền từ từ A1 đến B2. Lexkite xếp bạn vào đúng cấp rồi mở lộ trình {lang} từ cấp đó.":"{n} perguntas de completar lacunas, de A1 a B2. O Lexkite coloca você no nível certo e abre sua trilha de {lang} a partir dele.",
 "Điền từ còn thiếu":"Complete a palavra que falta",

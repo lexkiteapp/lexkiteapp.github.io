@@ -324,14 +324,16 @@ struct WordFlow: View {
         }
         .englishText()
     }
-    /// one style per word, same rule as the web (ReaderPage.layers: mine > kw > link > awl; common words never painted)
+    /// one style per word, same rule as the web (ReaderPage.layers: known > mine > kw > link > awl > new; common words never painted)
     private func mark(_ cls: String, _ w: String, _ ph: String?) -> LKDynamicColor? {
         let on = Set(highlights)
         switch ReaderPage.layers.first(where: { on.contains($0) && ReaderPage.has(cls, w, ph, $0) }) {
         case "kw": return LKColor.primary
         case "link": return LKColor.secondary
         case "awl": return LKColor.tertiary
-        case "mine": return LKColor.success
+        case "known": return LKColor.success
+        case "mine": return LKColor.primaryFixedDim
+        case "new": return LKColor.star
         default: return nil
         }
     }

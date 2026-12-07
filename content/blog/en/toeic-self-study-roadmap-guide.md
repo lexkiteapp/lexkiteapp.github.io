@@ -53,7 +53,7 @@ quiz: [
 
 Many learners stall between 450 and 550 on the TOEIC Listening & Reading test. You follow simple conversations, but Part 3 dialogues go by too fast and the emails and notices in Part 7 use up your working memory before you reach the questions. Closing the gap from 450 to 750 takes a **TOEIC self-study roadmap** that fixes vocabulary and grammar first, then listening, and only then speed.
 
-This guide gives you that roadmap in three phases, a weekly schedule you can run before or after work, and a way to log your mistakes so each practice test teaches you something. The timelines are planning examples, not promises: how fast you move depends on your starting level and how many hours you study.
+This guide gives you that roadmap in three phases, a weekly schedule you can run before or after work, and a way to log your mistakes so each practice test teaches you something. The timelines are planning examples, not promises: how fast you move depends on your starting level and how many hours you study. Before choosing a phase length, decide your target by checking [what is a good TOEIC score](/en/blog/what-is-a-good-toeic-score/) for work, study or visas. Once the grammar is under control, build the business vocabulary Part 5 tests with our [TOEIC vocabulary by topic](/en/blog/toeic-vocabulary-by-topic/) word lists.
 
 ## Understanding the core phases of the TOEIC self-study roadmap
 

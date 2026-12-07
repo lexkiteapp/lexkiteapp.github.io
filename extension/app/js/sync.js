@@ -114,6 +114,22 @@
   }
   // Gộp bảng điểm 2 thiết bị: giữ điểm cao nhất của mỗi bài
   const maxMerge = (x = {}, y = {}) => { const o = { ...(x || {}) }; for (const [k, v] of Object.entries(y || {})) o[k] = typeof v === 'number' && typeof o[k] === 'number' ? Math.max(o[k], v) : (o[k] != null ? o[k] : v); return o; };
+  // Tiến độ làm đề Cambridge (game.camProg[đề:phần][ô] = {v,t}; ô '~' = mốc làm lại/nộp): từng ô thắng theo t mới hơn, hòa → so chuỗi (giao hoán, lũy đẳng); ô cũ hơn mốc bị bỏ
+  function mergeCamProg(a, b) {
+    const o = {}, A = a || {}, B = b || {};
+    for (const k of new Set([...Object.keys(A), ...Object.keys(B)])) {
+      const x = A[k] || {}, y = B[k] || {}, m = {};
+      for (const q of new Set([...Object.keys(x), ...Object.keys(y)])) {
+        const u = x[q], v = y[q];
+        m[q] = !u ? v : !v ? u : (v.t > u.t || (v.t === u.t && JSON.stringify(v) > JSON.stringify(u))) ? v : u;
+      }
+      const cut = m['~'] ? +m['~'].t || 0 : 0;
+      for (const q of Object.keys(m)) if (q !== '~' && (+m[q].t || 0) <= cut) delete m[q];
+      if (Object.keys(m).length) o[k] = m;
+    }
+    return o;
+  }
+  const camProg = (a, b) => { const m = mergeCamProg(a.camProg, b.camProg); return Object.keys(m).length ? m : undefined; };
   const mergeGame = ord(mergeGame0);
   function mergeRet(a, b) {
     if (!b) return a; if (!a) return b;
@@ -132,7 +148,7 @@
     // Lượt đóng băng: lấy theo bản nhiều XP hơn (tiến độ mới hơn); ngày đã đóng băng: hợp 2 bên
     const lead = (b.xp || 0) > (a.xp || 0) ? b : a;
     return { ...b, ...a, xp: Math.max(a.xp || 0, b.xp || 0), days, total, best, unitDone, freezes: lead.freezes || 0, freezeAt: Math.max(a.freezeAt || 0, b.freezeAt || 0), frozen: { ...(b.frozen || {}), ...(a.frozen || {}) },
-      listenDone: maxMerge(a.listenDone, b.listenDone), grammarDone: maxMerge(a.grammarDone, b.grammarDone), pronDone: maxMerge(a.pronDone, b.pronDone), listenBest: maxMerge(a.listenBest, b.listenBest), rtype: (() => { const o = { ...(b.rtype || {}) }; for (const [k, v] of Object.entries(a.rtype || {})) if (!o[k] || v.t > o[k].t) o[k] = v; return o; })(), toeicBest: (a.toeicBest || {}).total >= ((b.toeicBest || {}).total || 0) ? a.toeicBest : b.toeicBest, badges: { ...b.badges, ...a.badges }, readDone: { ...(b.readDone || {}), ...(a.readDone || {}) }, questsDone: { ...(b.questsDone || {}), ...(a.questsDone || {}) }, ...((a.ret || b.ret) ? { ret: mergeRet(a.ret, b.ret) } : {}) };
+      listenDone: maxMerge(a.listenDone, b.listenDone), grammarDone: maxMerge(a.grammarDone, b.grammarDone), pronDone: maxMerge(a.pronDone, b.pronDone), listenBest: maxMerge(a.listenBest, b.listenBest), rtype: (() => { const o = { ...(b.rtype || {}) }; for (const [k, v] of Object.entries(a.rtype || {})) if (!o[k] || v.t > o[k].t) o[k] = v; return o; })(), toeicBest: (a.toeicBest || {}).total >= ((b.toeicBest || {}).total || 0) ? a.toeicBest : b.toeicBest, badges: { ...b.badges, ...a.badges }, readDone: { ...(b.readDone || {}), ...(a.readDone || {}) }, questsDone: { ...(b.questsDone || {}), ...(a.questsDone || {}) }, ...((a.ret || b.ret) ? { ret: mergeRet(a.ret, b.ret) } : {}), ...((a.camBest || b.camBest) ? { camBest: maxMerge(a.camBest, b.camBest) } : {}), ...(camProg(a, b) ? { camProg: camProg(a, b) } : {}) };
   }
 
   const pruneDel = d => { const cut = Date.now() - 90 * 864e5; for (const k of Object.keys(d)) if (d[k] < cut) delete d[k]; return d; };
@@ -500,6 +516,7 @@
       if (apple) { p.addScope('email'); p.addScope('name'); if (window.I18N) p.setCustomParameters({ locale: I18N.lang() }); } else { p.setCustomParameters({ prompt: 'select_account' }); if (driveOn()) p.addScope(DS); } // quyền Drive hỏi 1 lần, ngay ở màn đăng nhập Google
       signing = true;
       const res = await firebase.auth().signInWithPopup(p);
+      if (res?.additionalUserInfo?.isNewUser) dispatchEvent(new Event('lexkite:signup'));
       if (driveOn()) await takeTok(res);
     } catch (e) {
       if (e && e.code === 'auth/popup-blocked') { signing = false; const rp = via === 'apple' && appleOn() ? new firebase.auth.OAuthProvider('apple.com') : new firebase.auth.GoogleAuthProvider(); if (!(via === 'apple' && appleOn())) { rp.setCustomParameters({ prompt: 'select_account' }); if (driveOn()) rp.addScope(DS); } return firebase.auth().signInWithRedirect(rp); }
@@ -635,7 +652,7 @@
     }
   }
   Sync.render = render;
-  Sync._m = { mergeCards, mergeStats, mergeGame, mergeRet, stable, snapHash }; // kiểm thử gộp (scripts/test/sync-drive.mjs)
+  Sync._m = { mergeCamProg, mergeCards, mergeStats, mergeGame, mergeRet, stable, snapHash }; // kiểm thử gộp (scripts/test/sync-drive.mjs)
   window.addEventListener('online', render); window.addEventListener('offline', render);
 
   // Khởi động trễ để không chặn giao diện
