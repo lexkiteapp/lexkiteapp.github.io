@@ -22010,6 +22010,198 @@
    "cluster": "say-tell",
    "role": "pillar",
    "pillar": "say-tell-speak-talk-khac-nhau-the-nao"
+  },
+  {
+   "slug": "have-something-done-causative",
+   "keyword": "have something done",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 6 (07/12/2026): causative have/get + object + past participle: services done for you, vs active have someone do, get vs have, passive-like meaning, bad experiences (had my bike stolen), mistakes. Original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "causative",
+   "cluster": "causative",
+   "role": "pillar",
+   "pillar": "have-something-done-causative"
+  },
+  {
+   "slug": "cau-su-khien-have-something-done",
+   "keyword": "have something done",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 6 (07/12/2026): have/get something done cho người Việt: 'nhờ làm', 'bị' (trải nghiệm xấu), vs have someone do; lỗi hay gặp. Viết riêng, khác bài en.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "causative",
+   "cluster": "causative",
+   "role": "pillar",
+   "pillar": "cau-su-khien-have-something-done"
+  },
+  {
+   "slug": "ielts-writing-task-2-conclusion",
+   "keyword": "ielts writing task 2 conclusion",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "writing"
+   ],
+   "shots": [
+    "write",
+    "goal"
+   ],
+   "routes": [
+    "/#/write",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 6 (07/12/2026): Task 2 conclusion: purpose (restate position + summarise), by essay type, what to avoid (new ideas, copying intro), weak vs improved conclusions with original topics different from the introduction post, hedged, no band promises.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-conclusion",
+   "cluster": "ielts-conclusion",
+   "role": "pillar",
+   "pillar": "ielts-writing-task-2-conclusion"
+  },
+  {
+   "slug": "ket-bai-ielts-writing-task-2",
+   "keyword": "kết bài ielts writing task 2",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "writing"
+   ],
+   "shots": [
+    "write",
+    "goal"
+   ],
+   "routes": [
+    "/#/write",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 6 (07/12/2026): kết bài Task 2: mục đích, theo dạng bài, điều cần tránh, kết bài yếu và kết bài tốt hơn với chủ đề khác bài mở bài, không hứa band. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-conclusion",
+   "cluster": "ielts-conclusion",
+   "role": "pillar",
+   "pillar": "ket-bai-ielts-writing-task-2"
+  },
+  {
+   "slug": "ielts-speaking-fluency-and-hesitation",
+   "keyword": "ielts speaking fluency",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "speaking"
+   ],
+   "shots": [
+    "speaking",
+    "goal"
+   ],
+   "routes": [
+    "/#/speaking",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 6 (07/12/2026): IELTS Speaking fluency and coherence: pauses vs hesitation, fillers, self-correction, discourse markers, thinking time techniques; public band descriptor wording only if verified; practice routine with self-recording; no band promises.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-fluency",
+   "cluster": "ielts-fluency",
+   "role": "pillar",
+   "pillar": "ielts-speaking-fluency-and-hesitation"
+  },
+  {
+   "slug": "ielts-speaking-luu-loat-va-ngap-ngung",
+   "keyword": "ielts speaking lưu loát",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "speaking"
+   ],
+   "shots": [
+    "speaking",
+    "goal"
+   ],
+   "routes": [
+    "/#/speaking",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 6 (07/12/2026): IELTS Speaking lưu loát (fluency): ngập ngừng, từ đệm, tự sửa lỗi, từ nối, cách câu giờ tự nhiên; luyện ghi âm; không hứa band. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-fluency",
+   "cluster": "ielts-fluency",
+   "role": "pillar",
+   "pillar": "ielts-speaking-luu-loat-va-ngap-ngung"
+  },
+  {
+   "slug": "ielts-vocabulary-for-education",
+   "keyword": "ielts vocabulary for education",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "vocabulary"
+   ],
+   "shots": [
+    "phrases",
+    "write"
+   ],
+   "routes": [
+    "/#/phrases",
+    "/#/write"
+   ],
+   "angle": "SEO batch 6 (07/12/2026): IELTS education topic vocabulary (school curriculum, tuition, online learning, university vs vocational, teachers): collocations, use in Speaking and Task 2, original sentences, no copied word lists, hedged, no band promises. Follow the style of the existing ielts-vocabulary-for-* posts without duplicating. English counterpart of the existing vi/tu-vung-ielts-chu-de-education.md (shared translationKey tu-vung-ielts-chu-de-education); do not copy its examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-vocab-edu",
+   "cluster": "ielts-vocab-edu",
+   "role": "pillar",
+   "pillar": "ielts-vocabulary-for-education"
+  },
+  {
+   "slug": "ielts-vocabulary-for-work",
+   "keyword": "ielts vocabulary for work",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "vocabulary"
+   ],
+   "shots": [
+    "phrases",
+    "write"
+   ],
+   "routes": [
+    "/#/phrases",
+    "/#/write"
+   ],
+   "angle": "SEO batch 6 (07/12/2026): IELTS work/careers topic vocabulary (job satisfaction, remote work, work-life balance, unemployment, career change): collocations, use in Speaking Part 1-3 and Task 2, original sentences, hedged. English counterpart of the existing vi/tu-vung-ielts-chu-de-work.md (shared translationKey tu-vung-ielts-chu-de-work); do not copy its examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-vocab-work",
+   "cluster": "ielts-vocab-work",
+   "role": "pillar",
+   "pillar": "ielts-vocabulary-for-work"
   }
  ]
 }
