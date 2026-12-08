@@ -259,19 +259,6 @@ if (!EXT) for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['lig
       if (sty) await sty.evaluate(e => e.remove());
     }
   } catch (e) { console.warn('⚠ ảnh ôn thẻ lỗi (phụ, không chặn):', e && e.message); }
-  // Phiên 5 phút (cờ ses, docs/specs/session-5min.md): #/lesson/go?ses=0 (trước) vs ?ses=1 (sau) – tối đa 24 bước (giới thiệu/ghép/câu hỏi/viết; bấm Tiếp tục hoặc Bỏ qua), chỉ ảnh, lỗi không chặn
-  try {
-    for (const on of [0, 1]) {
-      await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/'); await page.waitForTimeout(300);
-      await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/lesson/go?ses=' + on); await page.waitForTimeout(2500);
-      for (let i = 0; i < 24; i++) {
-        await page.addStyleTag({ content: still }).catch(() => {}); const f = `${OUT}/shots/${vn}-${scheme}-ses${on}_step${i}.jpg`;
-        await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: `ses${on}_step${i}`, f });
-        const b = (await page.$('#lsnGo:not([disabled]), #lsnNext:not([disabled])')) || (await page.locator('#view button').filter({ hasText: /don.t know|show answer|skip|bỏ qua/i }).locator('visible=true').first().elementHandle({ timeout: 600 }).catch(() => null)); if (!b) break; await b.evaluate(e => e.click()).catch(() => {}); await page.waitForTimeout(600);
-      }
-    }
-    await page.evaluate(() => { try { localStorage.removeItem('lk.ses'); } catch (e) {} });
-  } catch (e) { /* ảnh Phiên là phụ, không chặn */ }
   const list = [...ROUTES.slice(1).map(r => [r, null]), ...STATES];
   for (const [r, st] of list) {
     errs.length = 0;
