@@ -33,7 +33,7 @@
   const lite = () => { try { const c = navigator.connection; return !!(c && (c.saveData || /2g/.test(c.effectiveType || ''))); } catch (e) { return false; } };
   // trình duyệt tự động hóa (CI) giữ chữ đứng yên như SayText cũ – cổng riêng bật lại bằng localStorage lk.tb = 1
   const bot = () => { try { return !!navigator.webdriver && store.get('lk.tb') !== '1'; } catch (e) { return false; } };
-  const tr = s => (typeof g.t === 'function' ? g.t(s) : s);
+  const tr = (s, v) => (typeof g.t === 'function' ? g.t(s, v) : s);
 
   const CSS = `.tb-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
 .tb-h{visibility:hidden}
@@ -59,13 +59,13 @@
 
   // ---- giọng: chỉ hứa khi thật sự có giọng NỮ cho ngôn ngữ giao diện ----
   /** → { accent } | null. en: Ama = Kokoro af_heart (en-US) qua UI.tts({who:'ama'}); ngôn ngữ khác: chỉ khi máy có giọng nữ (tên giọng → LKAudio.genderOf) */
-  function voicePlan() {
+  function voicePlan(sex = 'f') { // sex 'm' = giáo viên ảnh James (nhóm tphoto)
     const ui = (g.I18N && g.I18N.lang && g.I18N.lang()) || (D.documentElement.lang || 'en').slice(0, 2);
     if (!g.UI || !g.UI.tts) return null;
     if (ui === 'en') return { accent: 'en-US' };
     const LA = g.LKAudio; if (!LA || !LA.genderOf || !('speechSynthesis' in g)) return null;
-    const vs = (speechSynthesis.getVoices() || []).filter(v => String(v.lang || '').toLowerCase().replace('_', '-').split('-')[0] === ui && LA.genderOf(v.name) === 'f');
-    return vs.length ? { accent: (LA.rank(vs, vs[0].lang, 'f')[0] || vs[0]).lang.replace('_', '-') } : null;
+    const vs = (speechSynthesis.getVoices() || []).filter(v => String(v.lang || '').toLowerCase().replace('_', '-').split('-')[0] === ui && (sex === 'm' ? LA.genderOf(v.name) === 'm' : LA.genderOf(v.name) === 'f'));
+    return vs.length ? { accent: (LA.rank(vs, vs[0].lang, sex)[0] || vs[0]).lang.replace('_', '-') } : null;
   }
 
   // ---- TeacherRig (tải lười, một lần) ----
@@ -85,7 +85,7 @@
     const textEl = o.textEl; if (!textEl || !textEl.isConnected) return null;
     css();
     const who = o.who || 'ama', mood = MOODS[o.mood] ? o.mood : 'plan', text = String(o.text != null ? o.text : textEl.textContent).trim(), key = o.key || 'bubble';
-    const slot = o.slotEl || null, cell = slot && (slot.closest('[data-tch]') || slot.parentElement), bubble = o.bubbleEl || (textEl.parentElement && (textEl.parentElement.closest('.relative') || textEl.parentElement));
+    const slot = o.slotEl || null, ph = slot && slot.querySelector('.tph') ? (slot.querySelector('.tph-j') ? 'james' : 'emma') : '', cell = slot && (slot.closest('[data-tch]') || slot.parentElement), bubble = o.bubbleEl || (textEl.parentElement && (textEl.parentElement.closest('.relative') || textEl.parentElement));
     const G = graphemes(text, D.documentElement.lang), offs = []; { let n = 0; for (const x of G) { n += x.length; offs.push(n); } }
     const stats = { typed: false, shown: 0, graphemes: G.length, frames: 0, voice: false, idle: 0 };
     const typing = !bot() && !rm() && !lite() && !seen(key, text);
@@ -99,8 +99,9 @@
     if (!textEl.hasAttribute('dir')) textEl.dir = 'auto'; const sr = D.createElement('span'); sr.className = 'tb-sr sr-only'; sr.dir = 'auto'; sr.setAttribute('role', 'status'); sr.setAttribute('aria-live', 'polite'); (textEl.parentNode).insertBefore(sr, textEl.nextSibling);
     const announce = setTimeout(() => { if (!dead) sr.textContent = text; }, 60);
     const btn = D.createElement('button'); btn.type = 'button'; btn.className = 'tb-snd'; btn.hidden = true; btn.innerHTML = ICON; btn.setAttribute('aria-pressed', 'false'); textEl.appendChild(btn); // cùng bề rộng với chỗ giữ .tb-snd-slot (TeacherBubble.SLOT) mà trang chèn trước khi nạp → gắn không xô bố cục
-    const label = () => { const s = tr(playing ? 'Dừng Ama đọc' : 'Nghe Ama đọc'); btn.setAttribute('aria-label', s); btn.title = s; };
-    const plan = () => { const p = voicePlan(); btn.hidden = !p; return p; };
+    const VO = ph === 'james' ? { who: 'carlos', gender: 'm' } : { who: 'ama', gender: 'f' }; // giọng theo người trong ô (ảnh James → Carlos nam)
+    const label = () => { const s = ph ? tr(playing ? 'Dừng {n} đọc' : 'Nghe {n} đọc', { n: ph === 'james' ? 'James' : 'Emma' }) : tr(playing ? 'Dừng Ama đọc' : 'Nghe Ama đọc'); btn.setAttribute('aria-label', s); btn.title = s; };
+    const plan = () => { const p = voicePlan(ph === 'james' ? 'm' : 'f'); btn.hidden = !p; return p; };
     plan(); label();
     if ('speechSynthesis' in g && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', plan);
     if (cell) cell.classList.add('tb-on'); if (bubble) bubble.classList.add('tb-b');
@@ -118,7 +119,7 @@
     g.addEventListener('resize', replace);
 
     // --- rig: vòng nghỉ + miệng + biểu cảm ---
-    const useRig = slot && !bot() && !rm() && !lite();
+    const useRig = slot && !ph && !bot() && !rm() && !lite();
     if (slot && useRig) { slot.removeAttribute('data-clip'); slot.removeAttribute('data-webm'); } // rig thay clip nghỉ (clip + rig = hai vòng lặp chồng) – gỡ trước khi teacher-slot nạp clip
     const ensureRig = () => rigP || (slot ? (rigP = loadRig().then(() => {
       if (dead) return null;
@@ -174,7 +175,7 @@
       setPlaying(true); ensureRig();
       restore = capture(el => { got = vSeq + 'a'; speakLip(el, null, pend); });
       const my = ++vSeq;
-      g.UI.tts(clean, p.accent, undefined, { who: 'ama', gender: 'f',
+      g.UI.tts(clean, p.accent, undefined, { who: VO.who, gender: VO.gender,
         onSentence: (i, s) => { pend = s || clean; got = 0; clearTimeout(vTimer); vTimer = setTimeout(() => { if (my === vSeq && !got) { const c = pageClock(Math.max(0.6, String(pend).length * 0.065)); if (lastEl && lastEl.end) lastEl.end(); speakLip(c, null, pend); } }, 90); },
         onEnd: () => { if (my === vSeq) endVoice(); }, onErr: () => { if (my === vSeq) endVoice(); } });
       vSafe = setTimeout(() => { if (my === vSeq) { if (g.UI.stopSpeak) g.UI.stopSpeak(); endVoice(); } }, 90000);

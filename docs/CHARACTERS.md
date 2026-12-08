@@ -1,6 +1,7 @@
 # Nhân vật Lexkite – 1 bộ duy nhất (chủ 28/10/2026)
 
 > TL;DR: chỉ **2 giáo viên 2D** Ama (cô) + Carlos (thầy), trang phục 1, cho MỌI bề mặt: app web, add-on, landing/blog/OG, mẫu social, end card, video.
+> **Chuyển dần (chủ duyệt 8/12/2026)**: giáo viên CHÍNH THỨC mới = **Emma Carter / James Miller** (ảnh minh họa AI, mục "Giáo viên ảnh" dưới). Ama/Carlos 2D là bản cũ ĐANG CHẠY, giữ tới khi cờ `tphoto` lên 100% (không đổi một lần).
 > Không 3D, không trộn, không nhân vật khác (Mia/Jake/Leo/Diane/Daniel/Mei/Kai/Ruth). Đọc khi: thêm/sửa bất cứ chỗ nào hiện giáo viên.
 
 - **Nguồn duy nhất**: `web/teach/characters.json` (người, tư thế → clip phông xanh nguồn, khung, sha256). Web/add-on: `web/js/characters.js` → `Chars.poster/avatar/clip/img`.
@@ -64,3 +65,13 @@ Ghi chú cho `web/js/teacher-slot.js` (`.tslot-fig`, `.tslot-img`, `.tslot-ledge
 | Vệt/khung đen | H.264 không gắn dải màu; nhiễu alpha 1–3/255; `mediump` lấy mẫu qua đường nối | Shader tự đo mức đen, cắt nhiễu, cắt cứng alpha < 9/255, highp; `build.py`/`idle.py` gắn BT.709 tv | `teacher-quality.mjs` (Chromium + WebKit) |
 | Lag | Tải texture mỗi rAF (60/s) cả 2 video; đầu 1108 px thu nhỏ mỗi khung; video giải mã ở tab ẩn | rVFC + `texSubImage2D`, chỉ video đang hiện; thu nhỏ đầu 1 lần; dừng khi tab ẩn; máy không GPU/CPU yếu (tải khung > 12 ms trung bình) → ảnh tĩnh thở CSS (`lkSlow`) | `teacher-quality.mjs` (CPU 4×) |
 - Cổng khung vung tay (`teacher-motion.yml` job `clips`, `scripts/teach/motion_smear.py`): clip commit từ trước pipeline vẫn còn nét đen da tay → `scripts/teach/refine_clips.py` (workflow `teach-refine.yml`, chạy tay) làm sạch đúng bước build.py rồi ghi sha; cổng chạy khi `web/teach/**` đổi + hằng ngày; hồi quy đo: `scripts/test/motion-smear-selftest.py`.
+
+## Giáo viên ảnh (nhóm thử `tphoto`, 8/12/2026 – chủ cấp 20 ảnh)
+
+- **Ảnh**: Emma Carter, James Miller = **hình minh họa do AI tạo**, KHÔNG phải người thật (ghi ở Cài đặt, `credits` 15 ngôn ngữ, alt `tphoto` qua `t()`). WebP nền trong suốt `web/cpack/teacher/<emma|james>/<biểu cảm>-<320|640>.webp` (≤ 29 KB khổ nhỏ), dựng bằng `scripts/teach/photo-build.sh` (PNG gốc 2 MB không commit; cắt chung mỗi người để đầu không nhảy khi đổi biểu cảm). Gói lười: không vào khung app, `size-budget` không đổi; preload đúng 1 ảnh (neutral nhỏ) ở màn đầu, biểu cảm khác tải khi cần.
+- **Cờ**: `web/cpack/teacher/photo.js` (`TPhoto`) – 50/50 y mẫu d2/d4 (`lk.tphotob`; cfg `tphoto='0'` TẮT KHẨN → về 2D ngay · `'1'` bật cho mọi người · `tphoto_pct`; `?tphoto=0|1`). Đo D1/D7 theo nhóm: `web/js/d0.js flags()` thêm `tphoto_on|off`.
+- **Chỗ thay (chỉ màn bài học)**: Hôm nay (hero + cột desktop, `ux1.js`), thẻ lộ trình/CTA (`ux1.js`), trang buổi học (`path-day.js`), phản hồi đúng/sai + tóm tắt bài + ghép thẻ (`ST.tStill/tFace`, `espr.js`), bài học (`LessonTeacher.mount` trong `#lsn`: câu hỏi, `lsn-end`, `lsn-levelup`). Call, hub, nhắc, onboarding giữ 2D. Gắn bằng `Chars.slot(w, { tp: 1 })` hoặc hộp trong `#lsn`.
+- **Biểu cảm theo trạng thái**: neutral/attentive = đang học · warm = chào, đúng · thumbs (James: fist) = đúng liên tiếp ≥ 3 · fist = hoàn thành bài · surprise = mốc/kỷ lục · think = sai/giải thích · speak = đang nói. Emma ↔ giọng Ama, James ↔ giọng Carlos.
+- **Clip idle (footage Muse FT001/FT021, 8/12)**: `web/cpack/teacher/motion/<emma|james>-idle-<light|dark>.mp4` (≤ 230 KB, H.264 câm, faststart) + poster WebP = khung 0. OPAQUE ghép sẵn trên nền bài học (#FBF7F1 / #091416, mép mờ CSS) vì alpha chưa đạt cổng (viền tóc/vest); căn đúng khung ảnh neutral → đổi ảnh ↔ clip không nhảy. Dựng: CI `ft-pilot.yml` (nhánh artifact) = `scripts/video/ft_pilot.py` prep/app + `matte_pro.py` (magenta qua ảnh đảo, `--spill-zone all`). Chỉ trạng thái neutral; tắt khẩn cfg `tmotion='0'` (ép `lk.tmotion`), tiết kiệm dữ liệu/2g/giảm chuyển động → ảnh tĩnh; nạp khi thấy + rảnh, 1 decoder/trang, dừng khi ẩn tab. Bản gốc 100 clip: Kho Drive (manifest `~/.config/lexkite/muse170`), không git/R2.
+- **Pose còn thiếu (nhờ ChatGPT, PNG trong suốt, cùng khung/cỡ đầu)**: James thumbs-up (đang dùng fist thay); cả hai: concern/empathy, clap, laugh (hiện dùng warm/radiant/think thay).
+- **Chọn người**: Cài đặt › Giao diện › "Giáo viên trong bài học" (Emma mặc định, `lk.tpw`, cục bộ). Mất ảnh → ảnh 2D cũ (slot) hoặc ẩn giáo viên (bài học vẫn chạy).
