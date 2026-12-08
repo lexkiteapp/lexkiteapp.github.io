@@ -1,5 +1,5 @@
 /* Khung bài tập có hình (Ghép cặp, Xếp câu…): cpack/lesson/ex.js. Tải cùng gói lesson (js/app.js BCSS). */
-.lsn-xframe{margin-inline:auto}.lsn-xframe .lsn-qchips{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--sp-1)}
+.lsn-xframe{margin-inline:auto;min-width:0;max-width:100%}.lsn-xframe>*,.lsn-xframe #lsnBody,.lsn-xframe .lsn-qcard{min-width:0;max-width:100%}.lsn-xframe p,.lsn-xframe small{overflow-wrap:anywhere}.lsn-xframe .lsn-qchips{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--sp-1)}
 /* sân khấu chuẩn: cột nội dung có gap 16 px nên thẻ đề đè hông kém 4 px so với lesson-question (cần ≥ 28) → kéo thẻ lên 8 px */
 .lsn-xframe .ex-seat+.lsn-qcard{margin-top:calc(-1*var(--sp-2))}
 .lsn-xcombo{color:var(--gold-text);font-size:calc(var(--fs-xs)*.84);font-weight:800}.lsn-xcombo:empty{display:none}
