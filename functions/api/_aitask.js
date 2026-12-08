@@ -34,6 +34,8 @@ Rules: stay in character; speak natural spoken English at ${lv} level (${RP_STYL
 Return JSON only.`;
 }
 export const coachSys = kind => `You are a strict but encouraging ${kind === 'everyday' ? 'everyday' : 'business'} English coach. Be accurate: very short or off-topic answers get low scores. Return JSON only.`;
+// CU4: schemaNote/lược đồ kết quả ở functions/api/_aischema.js
+export { schemaNote } from './_aischema.js';
 export const TASKS = ['grade', 'explain', 'rp', 'rpcoach', 'import'];
 const lang = b => (LANGS.includes(b.lang) ? b.lang : 'Vietnamese');
 // Máy khách roleplay cũ: lấy lại các trường từ khuôn sysOf (khuôn không khớp → null → khung chung legacyRp)
