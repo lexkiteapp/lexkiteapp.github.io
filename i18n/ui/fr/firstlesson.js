@@ -5,5 +5,6 @@
 "Làm bài 5 câu để cứu chuỗi":"Faites une leçon de 5 questions pour sauver votre série",
 "Nghe và chọn hình đúng":"Écoutez et choisissez la bonne image",
 "Viết một câu với “{w}”":"Écrivez une phrase avec « {w} »",
+"Viết một câu với “{w}” và “{v}”":"Écrivez une phrase avec « {w} » et « {v} »",
 });
 })(typeof self !== 'undefined' ? self : this);

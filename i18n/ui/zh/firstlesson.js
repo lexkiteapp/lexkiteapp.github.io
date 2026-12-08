@@ -5,5 +5,6 @@
 "Làm bài 5 câu để cứu chuỗi":"完成 5 道题的小课，挽回连续学习",
 "Nghe và chọn hình đúng":"听一听,选择正确的图片",
 "Viết một câu với “{w}”":"用“{w}”造一个句子",
+"Viết một câu với “{w}” và “{v}”":"用“{w}”和“{v}”造一个句子",
 });
 })(typeof self !== 'undefined' ? self : this);

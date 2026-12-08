@@ -145,11 +145,13 @@
     }
     if (!story && !XS && redo < 0 && node.kind !== 'listen') sesTrack('seen');
     const SES = !story && !XS && redo < 0 && node.kind !== 'listen' && sesOn();
-    const items = story ? E.storyItems(story, meanLang(), n + 1) : SES ? E.session(cards, { seed: demo ? 7 + n : Date.now(), pool: pool0, near: nearW, level: lvlS, hasImg: (w, p) => !!imgUrl(w, p), off: offNow(), lpic: true, mpic: true, dict: true, gold: w => (self.LESSON_GOLD || {})[String(w || '').toLowerCase().trim()], calm: ux, gloss: sentGloss, mean: nativeMean, vi: nativeLang() === 'vi', starter: STARTER() }).items : E.build(picks, { seed: demo ? 7 + n : Date.now(), pool: pool0, near: nearW, level: lvlS, hasImg: (w, p) => !!imgUrl(w, p), off: offNow(), lpic: true, mpic: true, dict: true, gold: w => (self.LESSON_GOLD || {})[String(w || '').toLowerCase().trim()], only: node.kind === 'listen' ? E.KIND.listen.concat('lpic', 'dict') : E.KIND[node.kind], calm: ux, gloss: sentGloss, mean: nativeMean, vi: nativeLang() === 'vi' });
+    let sesMeta = null;
+    const items = story ? E.storyItems(story, meanLang(), n + 1) : SES ? (r => (sesMeta = r.meta, r.items))(E.session(cards, { seed: demo ? 7 + n : Date.now(), pool: pool0, near: nearW, level: lvlS, hasImg: (w, p) => !!imgUrl(w, p), off: offNow(), lpic: true, mpic: true, dict: true, gold: w => (self.LESSON_GOLD || {})[String(w || '').toLowerCase().trim()], calm: ux, gloss: sentGloss, mean: nativeMean, vi: nativeLang() === 'vi', starter: STARTER() })) : E.build(picks, { seed: demo ? 7 + n : Date.now(), pool: pool0, near: nearW, level: lvlS, hasImg: (w, p) => !!imgUrl(w, p), off: offNow(), lpic: true, mpic: true, dict: true, gold: w => (self.LESSON_GOLD || {})[String(w || '').toLowerCase().trim()], only: node.kind === 'listen' ? E.KIND.listen.concat('lpic', 'dict') : E.KIND[node.kind], calm: ux, gloss: sentGloss, mean: nativeMean, vi: nativeLang() === 'vi' });
     if (!story && lvOn()) items.unshift({ id: 0, type: 'video', free: true, word: '#video', card: null, retry: 0, words: picks.map(p => p.word) }); // 🎞️ demo video nhúng (cờ lv_embed)
     const prev = ls.get('lk.lsn.who'), V2 = !story && v2On(), DUO = !!story && duoOn(), who = V2 ? 'ama' : prev === 'ama' ? 'carlos' : 'ama'; if (!V2) ls.set('lk.lsn.who', who); // xen kẽ Ama / Carlos mỗi bài
     if (cardOn()) setTimeout(cardReady, 800);
     L = { v2: V2, duo: DUO, demo, items, sess: new E.Session(items, { ease: ux }), picks, pool: pool0, who: story ? 'ama' : who, t0: Date.now(), spoken: 0, kind: node.kind, story, SK, xs: !!XS || redo >= 0, s0: App.streak ? App.streak() : 0 };
+    if (SES && sesMeta) L.sess.tm = sesMeta; // 🕔 thích nghi Phiên (Session.tune) – dòng riêng, không nối vào dòng L = {…}
     if (window.TeacherMood) moodSub(); else if (App.loadScript) App.loadScript('js/teacher-mood.js').then(moodSub).catch(() => {});
     if (window.LKAudio && LKAudio.offline.on()) LKAudio.offline.lesson(story || items, (state.settings || {}).accent); // 📥 gói offline đang bật → cất audio bài đang học
     if (demo || /[?&]sandbox=1/.test(location.search)) App._lsn = L; // bài thử / sandbox: gác bố cục CI
@@ -249,7 +251,7 @@
   const TNAME = w => (w === 'carlos' ? 'Carlos' : 'Ama');
   const TITLE = it => ({
     gap: t('Chọn từ còn thiếu'),
-    intro: t('Từ mới'), write: t('Viết một câu với “{w}”', { w: it.word }),
+    intro: t('Từ mới'), write: it.word2 ? t('Viết một câu với “{w}” và “{v}”', { w: it.word, v: it.word2 }) : t('Viết một câu với “{w}”', { w: it.word }),
     build: it.prompt ? t('Xếp câu tiếng Anh') : t('Nghe rồi xếp thành câu'),
     say: t('Nói câu này'),
     pic: it.choice ? t('Đây là gì?') : t('Nói tên hình'),
@@ -292,6 +294,7 @@
     L.cardIt = null;
     bar(L.sess.cur);
     if (L.teacher && L.teacher.pose) L.teacher.pose(null); // ra khỏi tư thế phản hồi (cheer/concern) → lại nghe/nói sống
+    if (L.sess.tune) L.sess.tune(); // 🕔 Phiên: thích nghi giữa bài (spec §3)
     const it = L.sess.cur;
     if (!it) return finish();
     L.pick = null; L.tiles = []; L.checked = false; L.gone = []; L.hinted = false;
@@ -299,7 +302,7 @@
     if (it.type === 'q' && L.frame === 'duo') return qDuo(it);
     const bub = $('#lsnBub'), body = $('#lsnBody');
     const tag = it.retry ? ST.lsnTag('↺ ' + t('Lỗi cũ')) : (it.own && (it.type === 'gap' || it.type === 'build') ? ST.lsnTag('🔎 ' + t('Từ bạn đã tra'), true) : '');
-    const lv = view.querySelector('#lsn'); if (lv) lv.classList.remove('st-dim');
+    const lv = view.querySelector('#lsn'); if (lv) lv.classList.remove('st-dim', 'ses-i', 'ses-w');
     let sub = '';
     if (it.type === 'tr') sub = it.prompt;
     else if (it.type === 'mean') sub = meanOf(it.card);
@@ -427,20 +430,21 @@
   }
 
   // 🎞️ Bước xem video: gói lvideo + manifest chỉ tải khi bước này mở
+  const lv0 = () => view.querySelector('#lsn');
   const deco = it => { if (L.v2 && window.LessonEx && L.sh) LessonEx.decorate(it, { title: TITLE(it), short: L.sh.short, img: imgUrl }); }; // chip + tiêu đề thẻ theo bước (không để chữ của câu trước)
   function intro(it) { // 🕔 giới thiệu 1 từ (không chấm): từ + nghĩa trong thẻ đề, câu mẫu bên dưới → Tiếp tục
     const c = it.card, m = nativeMean(c) || meanOf(c);
     $('#lsnBub').innerHTML = esc(c.word) + (m ? ST.lsnSub(m, '') : '');
-    deco(it);
-    $('#lsnBody').innerHTML = c.ex ? ST.lsnSent(esc(c.ex)) : '';
+    deco(it); if (lv0()) lv0().classList.add('ses-i'); // thẻ giới thiệu: 1 nút nghe (nghe từ) – bỏ nút chậm cho cột chữ đủ rộng ở 320
+    $('#lsnBody').className = FLOW; $('#lsnBody').innerHTML = c.ex ? ST.lsnSent(esc(c.ex)) : ''; // FLOW: đừng thừa lớp lưới 2 cột của câu trước (tràn 320 RTL)
     const foot = $('#lsnFoot'); foot.className = 'lsn-foot';
-    foot.innerHTML = `<div><button class="btn lg" id="lsnPl" type="button" aria-label="${esc(t('Nghe'))}">🔊</button><span class="grow"></span><button class="btn primary lg" id="lsnGo">${t('Tiếp tục')}</button></div>`;
-    $('#lsnPl').onclick = () => say(c.word, false);
+    foot.innerHTML = `<div><span class="grow"></span><button class="btn primary lg" id="lsnGo">${t('Tiếp tục')}</button></div>`;
+    const pl = $('#lsnPlay'); if (pl) pl.onclick = () => say(c.word, false);
     $('#lsnGo').onclick = () => { if (!L || L.dead || L.sess.cur !== it) return; L.sess.answer(true); next(); };
   }
   function write(it) { // 🕔 Viết 1 câu với từ vừa học: bỏ qua được, không trừ điểm
-    $('#lsnBub').textContent = TITLE(it); deco(it);
-    $('#lsnBody').innerHTML = ST.lsnIn(t('Câu của bạn')) + (it.sent ? `<p class="small">${esc(it.sent)}</p>` : '');
+    $('#lsnBub').textContent = TITLE(it); deco(it); if (lv0()) lv0().classList.add('ses-w');
+    $('#lsnBody').className = FLOW; $('#lsnBody').innerHTML = ST.lsnIn(t('Câu của bạn')) + (it.sent ? `<p class="small">${esc(it.sent)}</p>` : '');
     const foot = $('#lsnFoot'); foot.className = 'lsn-foot';
     foot.innerHTML = `<div><button class="btn lg" id="lsnSk" type="button">${t('Bỏ qua')}</button><span class="grow"></span><button class="btn primary lg" id="lsnGo">${t('Xong')}</button></div>`;
     const go = () => { if (!L || L.dead || L.sess.cur !== it) return; it.free = true; L.sess.answer(true); next(); };
