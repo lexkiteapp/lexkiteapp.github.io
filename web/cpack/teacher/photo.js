@@ -1,0 +1,108 @@
+/* TPhoto – giáo viên ẢNH THẬT (hình minh họa do AI tạo: Emma Carter, James Miller) thay giáo viên 2D ở các màn BÀI HỌC (docs/CHARACTERS.md §Giáo viên ảnh).
+ * Gói lười (web/cpack/teacher): KHÔNG nằm trong khung app. Ảnh WebP 320/640 w, nền trong suốt, 9 biểu cảm/người: web/cpack/teacher/<emma|james>/<biểu cảm>-<320|640>.webp (scripts/teach/photo-build.sh).
+ * Nhóm thử 50/50 như D2/D4: lk.tphotob ∈ [0,100): [0,p) = on, [50,50+p) = đối chứng (p = cfg tphoto_pct, mặc định 50); cfg tphoto='0' tắt khẩn (về 2D ngay) · '1' bật cho mọi người (không đo)
+ * · lk.tphoto / ?tphoto=0|1 ép tay. Demo / sandbox / trình duyệt tự động không bao giờ vào nhóm. Đo D1/D7 theo nhóm: App.tpArm() → web/js/d0.js flags() (cờ "tphoto_on|off").
+ * Người học chọn Emma/James trong Cài đặt (lk.tpw, cục bộ, mặc định Emma). Giọng đọc đi theo người: Emma = giọng Ama, James = giọng Carlos (Chars.voice).
+ * Gắn vào: Chars.slot(w, { tp: 1 }) (Hôm nay, lộ trình, ST.tStill/tFace của bài học) + LessonTeacher.mount khi hộp nằm trong #lsn (bài học, kết bài). Màn khác (Call, hub, nhắc) giữ 2D. */
+(function (g) {
+  if (g.TPhoto) return;
+  const D = g.document, ls = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* bỏ qua */ } } };
+  const OFF = () => /[?&](sandbox|demo)=/.test(location.search + location.hash) || !!(navigator && navigator.webdriver);
+  const cfg = () => { try { return (JSON.parse(ls.get('lk.cfg') || '{}') || {}).v || {}; } catch (e) { return {}; } };
+  /** Nhóm thử: 'on' | 'off' (đối chứng) | '' (ngoài thử nghiệm). */
+  const arm = () => { try { if (OFF()) return ''; const c = cfg(), p = c.tphoto_pct == null ? 50 : +c.tphoto_pct; if (c.tphoto === '0' || c.tphoto === '1' || !(p > 0 && p <= 50)) return ''; let b = ls.get('lk.tphotob'); if (b == null || isNaN(+b) || +b < 0 || +b > 99) { b = String(Math.floor(Math.random() * 100)); ls.set('lk.tphotob', b); } return +b < p ? 'on' : +b >= 50 && +b < 50 + p ? 'off' : ''; } catch (e) { return ''; } };
+  const on = () => { try { const q = /[?&]tphoto=([01])\b/.exec(location.search + location.hash); if (q) ls.set('lk.tphoto', q[1]); const f = ls.get('lk.tphoto'); if (f === '1' || f === '0') return f === '1'; const c = cfg(); return OFF() || c.tphoto === '0' ? false : c.tphoto === '1' || arm() === 'on'; } catch (e) { return false; } };
+  const who = () => (ls.get('lk.tpw') === 'james' ? 'james' : 'emma');
+  const setWho = w => { ls.set('lk.tpw', w === 'james' ? 'james' : 'emma'); try { g.dispatchEvent(new Event('lexkite:tpw')); } catch (e) { /* bỏ qua */ } };
+  // Vai (ama/carlos của mã cũ) → người ảnh: người học chọn Emma → ama = Emma, carlos = James; chọn James → đổi chỗ (truyện hai người vẫn đủ hai người, giọng theo người)
+  const person = w => ((g.Chars ? g.Chars.id(w) : w) === 'carlos') === (who() === 'emma') ? 'james' : 'emma';
+  const voiceOf = p => (p === 'james' ? 'carlos' : 'ama');
+  const NAME = { emma: 'Emma Carter', james: 'James Miller' }, SIZE = { emma: [1080, 1397], james: [1122, 1397] }; // cỡ gốc (cắt chung mỗi người – photo-build.sh)
+  const FALLBACK = { james: { thumbs: 'fist' } }; // James không có ảnh ngón cái → nắm tay vui
+  const EXPR = ['neutral', 'attentive', 'speak', 'warm', 'radiant', 'think', 'surprise', 'thumbs', 'fist'];
+  // tư thế 2D cũ → biểu cảm ảnh. Đang học = neutral/attentive · chào/đúng = warm · đúng liên tiếp/hoàn thành = thumbs/fist · kỷ lục = surprise · sai/giải thích = think
+  const POSE = { talk: 'warm', wave: 'warm', happy: 'warm', listen: 'attentive', point: 'attentive', explain: 'speak', encourage: 'radiant', laugh: 'radiant', cheer: 'warm', clap: 'thumbs', thumbs_up: 'thumbs', concern: 'think', thinking: 'think', empathy: 'attentive', surprise: 'surprise', hold_card: 'neutral', count: 'neutral' };
+  const ex = (p, e) => { e = (FALLBACK[p] && FALLBACK[p][e]) || e; return EXPR.includes(e) ? e : 'neutral'; };
+  const url = (p, e, w) => `cpack/teacher/${p}/${ex(p, e)}-${w}.webp`;
+  const alt = p => { try { return g.t('{n}, giáo viên tiếng Anh (hình minh họa do AI tạo)', { n: NAME[p] }); } catch (e) { return NAME[p]; } };
+  /** <img> ảnh giáo viên: 320 w (1×) + 640 w (2×); lỗi tải → ảnh dự phòng (src gốc 2D) nếu có. */
+  const img = (p, e, o = {}) => { const [w, h] = SIZE[p]; return `<img class="${o.cls || ''} tph tph-${p === 'james' ? 'j' : 'e'}" src="${url(p, e, 320)}" srcset="${url(p, e, 320)} 1x, ${url(p, e, 640)} 2x" alt="${o.alt == null ? alt(p) : o.alt}" width="${w}" height="${h}" decoding="async"${o.lazy ? ' loading="lazy"' : ''}${o.fb ? ` data-fb="${o.fb}" onerror="if(this.dataset.fb){this.removeAttribute('srcset');this.src=this.dataset.fb;this.removeAttribute('data-fb')}"` : ''}>`; };
+  // tải trước đúng 1 ảnh (màn đầu: neutral nhỏ của người đang chọn); biểu cảm khác tải lười khi cần (đệm trong bộ nhớ, giải mã xong mới đổi → không nháy)
+  const saveData = () => { try { const c = navigator.connection; return !!(c && (c.saveData || /2g/.test(c.effectiveType || ''))); } catch (e) { return false; } };
+  const cache = {}, fetchImg = (p, e) => { const k = p + '/' + ex(p, e); if (cache[k]) return cache[k]; const n = new Image(); n.decoding = 'async'; n.srcset = `${url(p, e, 320)} 1x, ${url(p, e, 640)} 2x`; n.src = url(p, e, 320); return (cache[k] = new Promise(r => { n.onload = n.onerror = () => r(n); if (n.decode) n.decode().then(() => r(n), () => {}); })); };
+  const warm = p => { if (!saveData()) (g.requestIdleCallback || setTimeout)(() => ['warm', 'think'].forEach(e => fetchImg(p, e))); };
+  const CSS = 'img.tslot-img.tph-e{aspect-ratio:1080/1397}img.tslot-img.tph-j{aspect-ratio:1122/1397}';
+  let css = 0, pre = 0;
+  const init = () => { if (!css && D && D.head) { css = 1; D.head.insertAdjacentHTML('beforeend', `<style id="tph-css">${CSS}</style>`); } };
+  const preload = p => { if (pre || !D || !D.head) return; pre = 1; D.head.insertAdjacentHTML('beforeend', `<link rel="preload" as="image" href="${url(p, 'neutral', 320)}" imagesrcset="${url(p, 'neutral', 320)} 1x, ${url(p, 'neutral', 640)} 2x">`); };
+  const swap = (im, p, e, tok) => fetchImg(p, e).then(n => { if (!im.isConnected || im.dataset.tok !== tok) return; im.srcset = n.srcset; im.src = n.src; });
+
+  // ── Chars.slot (khoảng đứng sau bệ – teacher-slot.js): chỉ khi nơi gọi xin tp:1 và đang trong nhóm on ──
+  const hookSlot = () => {
+    const C = g.Chars; if (!C || !C.slot || C.slot.__tph) return; const slot0 = C.slot;
+    C.slot = (w, o = {}) => {
+      if (!o.tp || !on()) return slot0(w, o);
+      init(); const p = person(w), big = /^(m|l|xl)$/.test(o.size || 'm'), a = o.alt != null ? o.alt : big ? alt(p) : '';
+      preload(p); if (big) warm(p);
+      const html = slot0(w, Object.assign({}, o, { clip: false, idle: false, loop: false, alt: a })); // khung/bệ/hình học giữ nguyên, chỉ đổi ruột ảnh
+      return html.replace(/<img [^>]*>/, m => img(p, POSE[o.pose] || 'warm', { cls: 'tslot-img', alt: a, lazy: o.lazy !== false, fb: (/ src="([^"]+)"/.exec(m) || [])[1] }));
+    };
+    C.slot.__tph = 1;
+  };
+
+  // ── LessonTeacher.mount (bài học, kết bài): ảnh đổi biểu cảm theo tư thế/trạng thái, tiếng nói vẫn chạy (Kokoro CI → giọng máy), không clip/khớp miệng ──
+  const mountPhoto = (el, who0, mo) => {
+    const C = g.Chars, p = person(who0), vw = voiceOf(p), V = g.LessonTeacher.VOICE[vw], kind = el.closest('.lsn-lvl') ? 'lvl' : el.closest('.lsn-end') ? 'end' : '';
+    init(); preload(p); warm(p);
+    el.classList.add('tch'); el.innerHTML = `<div class="tch-rig tph-rig">${img(p, 'neutral', { cls: 'tch-poster' })}</div>`;
+    const rig = el.firstChild, im = rig.firstChild; im.onerror = () => { el.style.display = 'none'; }; // thiếu tài sản → ẩn giáo viên, bài vẫn chạy (như bản 2D)
+    const sg = el.parentElement && el.parentElement.classList.contains('tstage') ? el.parentElement : null, bub = sg && sg.querySelector('.tstage-bub'), btx = bub && bub.firstChild;
+    if (sg) sg.dataset.who = vw;
+    const line = s => { if (!bub) return null; const v = String(s == null ? '' : s); if (btx.textContent === v && !bub.hidden) return btx; btx.textContent = v; bub.hidden = !/[\p{L}\p{N}]/u.test(v); bub.classList.remove('in'); void bub.offsetWidth; bub.classList.add('in'); return btx; };
+    let held = '', tmp = '', talk = false, hear = false, cur = 'neutral', run = 0, dead = false, hq = null, capNow = null, streak = 0, tm = 0, tok = 0;
+    const calm = () => { try { return g.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } };
+    const draw = () => { if (dead) return; const e = tmp || held || (talk && !calm() ? 'speak' : hear ? 'attentive' : 'neutral'), n = ex(p, e); if (n === cur) return; cur = n; im.dataset.tok = String(++tok); swap(im, p, n, im.dataset.tok); rig.dataset.pose = n; };
+    const flash = (e, ms) => { clearTimeout(tm); tmp = e; draw(); tm = setTimeout(() => { tmp = ''; draw(); }, ms); };
+    const talking = on_ => { if (dead) return; talk = on_; el.classList.toggle('speaking', on_); draw(); };
+    const PM = c => { if (c === 'cheer') { streak++; return kind === 'lvl' ? 'surprise' : kind === 'end' ? 'fist' : streak >= 3 ? 'thumbs' : 'warm'; } streak = 0; return c === 'laugh' ? 'thumbs' : POSE[c] || 'neutral'; }; // đúng liền ≥ 3 → ngón cái · kết bài → nắm tay · mốc → ngạc nhiên · sai/giải thích → băn khoăn
+    const api = {
+      who: C.id(who0), lip: () => null, line,
+      listen(v) { hear = !!v; draw(); },
+      gesture(nm) { if (/^(thumbs_up|clap)$/.test(nm)) flash('thumbs', 1600); return null; },
+      react(emo, ms) { const e = /^(happy|praise)$/.test(emo) ? 'warm' : /^(sad|thinking)$/.test(emo) ? 'think' : emo === 'encourage' ? 'radiant' : ''; if (e) flash(e, ms || 1800); },
+      pose(c) { clearTimeout(tm); tmp = ''; held = c ? PM(c) : ''; draw(); },
+      say(text, o = {}) {
+        const my = ++run, rate = o.rate || 0.95; let back = null;
+        if (bub && o.show !== false) { back = o.show != null ? btx.textContent : null; const tx = line(o.show != null ? o.show : text); if (!o.caption && o.show == null && g.SayText && g.SayText.prep) o = Object.assign({}, o, { caption: g.SayText.prep(tx) }); }
+        if (capNow && capNow !== o.caption) capNow.all(); const cap = capNow = o.caption || null;
+        let ended = false; const end = () => { if (ended) return; ended = true; if (cap) cap.all(); if (back !== null && btx.textContent === o.show) line(back); if (my === run) { run++; talking(false); } if (o.onEnd) o.onEnd(); };
+        talking(true);
+        const voice = V || o.voice; // giọng theo NGƯỜI trên ảnh (Emma = Ama, James = Carlos), không theo lời gọi cũ
+        const tts = () => {
+          if (my !== run) return; const dur = o.dur || Math.max(0.6, String(text || '').length * 0.065 / rate); if (cap) cap.clock(dur * 1000);
+          const kv = g.LKAudio && g.LKAudio.kokoro(voice);
+          if (g.UI && g.UI.tts) { const t0 = Date.now(); g.UI.tts(text, o.accent || (kv && kv.accent) || 'en-US', rate, { voice, onEnd: () => { const used = Date.now() - t0; if (used < 300 && my === run) setTimeout(end, Math.max(0, dur * 1000 - used)); else end(); } }); } else setTimeout(end, dur * 1000);
+        };
+        if (hq) { hq.stop(); hq = null; }
+        const key = voice && g.KVoice ? g.KVoice.lineKey(voice, text) : '';
+        if (!key || !g.audioUrls || !g.LKAudio || (g.LISTEN_AUDIO && !g.LISTEN_AUDIO.has(key))) return tts();
+        let h = null;
+        h = hq = g.LKAudio.play(g.audioUrls(key), { rate: rate < 0.9 ? 0.75 : 1, onEl: a => { if (h !== null && hq !== h) return; if (cap) cap.audio(a, null); }, onBase: () => g.audioFail && g.audioFail(), onEnd: end,
+          onFail: why => { if (hq !== h) return; hq = null; g.LKAudio.note('tts', why + ' ' + voice); tts(); } });
+      },
+      stop() { if (capNow) capNow.all(); run++; talking(false); if (hq) { hq.stop(); hq = null; } try { if (g.UI && g.UI.stopSpeak) g.UI.stopSpeak(); } catch (e) { /* bỏ qua */ } },
+      destroy() { if (capNow) capNow.all(); dead = true; run++; clearTimeout(tm); if (hq) { hq.stop(); hq = null; } el.innerHTML = ''; },
+    };
+    return api;
+  };
+  // LessonTeacher có thể nạp TRƯỚC hoặc SAU gói này (gói 'call' / 'lesson') → bọc lúc gán, không phụ thuộc thứ tự nạp
+  const wrapLT = lt => {
+    if (!lt || !lt.mount || lt.mount.__tph) return lt; const m0 = lt.mount;
+    lt.mount = (el, w, mo) => (on() && el && el.closest && el.closest('#lsn') ? mountPhoto(el, w, mo) : m0(el, w, mo)); lt.mount.__tph = 1; return lt;
+  };
+  let LT = g.LessonTeacher;
+  try { Object.defineProperty(g, 'LessonTeacher', { configurable: true, get: () => LT, set: v => { LT = wrapLT(v); } }); wrapLT(LT); } catch (e) { /* trình duyệt không cho: bài học giữ 2D */ }
+  hookSlot(); if (!g.Chars) addEventListener('DOMContentLoaded', hookSlot);
+  if (g.App) g.App.tpArm = arm;
+  g.TPhoto = { on, arm, who, setWho, person, EXPR, url, NAME, expr: p => POSE[p] || 'neutral' };
+})(typeof self !== 'undefined' ? self : this);

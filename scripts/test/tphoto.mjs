@@ -1,0 +1,66 @@
+// 🧑‍🏫 Giáo viên ảnh (nhóm tphoto, docs/CHARACTERS.md §Giáo viên ảnh): tài sản WebP + cờ 50/50 + gắn Chars.slot / LessonTeacher + chữ 15 ngôn ngữ + ghi chú "do AI tạo".
+// Chạy trong npm test: node scripts/test/tphoto.mjs (không trình duyệt: vm với DOM tối thiểu).
+import fs from 'node:fs'; import vm from 'node:vm'; import path from 'node:path';
+const errs = [], ok = (c, m) => { if (!c) errs.push(m); };
+const EXPR = ['neutral', 'attentive', 'speak', 'warm', 'radiant', 'think', 'surprise', 'thumbs', 'fist'], PEOPLE = { emma: EXPR, james: EXPR.filter(e => e !== 'thumbs') };
+// 1) tài sản: đủ biểu cảm × 2 khổ, WebP có alpha, khổ nhỏ ≤ 40 KB, khổ lớn ≤ 150 KB, không PNG gốc
+for (const [p, ex] of Object.entries(PEOPLE)) {
+  for (const e of ex) for (const [w, max] of [[320, 40e3], [640, 150e3]]) {
+    const f = `web/cpack/teacher/${p}/${e}-${w}.webp`; if (!fs.existsSync(f)) { errs.push(`thiếu ${f}`); continue; }
+    const b = fs.readFileSync(f), s = fs.statSync(f).size;
+    ok(b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP', `${f} không phải WebP`);
+    ok(/ALPH|VP8X/.test(b.toString('latin1', 12, 40)), `${f} mất kênh alpha (nền phải trong suốt)`);
+    ok(s <= max, `${f} ${s} B > ${max} B`);
+  }
+  const have = fs.readdirSync(`web/cpack/teacher/${p}`); ok(have.length === ex.length * 2, `web/cpack/teacher/${p}: tệp lạ/thiếu (${have.length})`);
+}
+for (const d of fs.readdirSync('web/cpack/teacher', { withFileTypes: true })) ok(d.isDirectory() ? PEOPLE[d.name] : d.name === 'photo.js', `web/cpack/teacher/${d.name} lạ`);
+const pngs = []; const walk = d => fs.readdirSync(d, { withFileTypes: true }).forEach(e => e.isDirectory() ? walk(path.join(d, e.name)) : /teacher/.test(d) && e.name.endsWith('.png') && pngs.push(e.name)); walk('web/cpack/teacher'); ok(!pngs.length, 'không commit PNG gốc vào web/cpack/teacher');
+// 2) chạy photo.js trong vm
+const mk = (cfgv, hash = '#/', store = {}) => {
+  const ls = { getItem: k => (k in store ? store[k] : null), setItem: (k, v) => { store[k] = String(v); } };
+  if (cfgv) store['lk.cfg'] = JSON.stringify({ v: cfgv });
+  const slot0 = (w, o) => `<span class="tslot"><span class="tslot-fig"><img class="tslot-img" src="teach/${w}/still-${o.pose || 'talk'}.webp" alt="${o.alt || ''}"></span></span>`;
+  const g = { document: { head: { insertAdjacentHTML() {} } }, localStorage: ls, location: { search: '', hash }, navigator: {}, Event: class {}, dispatchEvent() {}, addEventListener() {}, setTimeout: () => 0, clearTimeout() {}, Image: class { set src(v) { this.u = v; } }, matchMedia: () => ({ matches: false }),
+    Chars: { id: w => (w === 'carlos' ? 'carlos' : 'ama'), slot: slot0 }, t: (k, v) => k.replace('{n}', v && v.n), App: {} };
+  g.self = g; vm.createContext(g); vm.runInContext(fs.readFileSync('web/cpack/teacher/photo.js', 'utf8'), g); return { g, store };
+};
+{
+  const a = mk({ tphoto: '1' }).g; ok(a.TPhoto.on(), "cfg tphoto='1' phải bật");
+  ok(!mk({ tphoto: '0' }).g.TPhoto.on(), "cfg tphoto='0' phải TẮT khẩn");
+  { const { g, store } = mk({ tphoto: '0' }); g.location.hash = '#/x?tphoto=1'; ok(g.TPhoto.on() && store['lk.tphoto'] === '1', 'ép ?tphoto=1 thắng cfg và ghi lk.tphoto'); g.location.hash = '#/x?tphoto=0'; ok(!g.TPhoto.on(), 'ép ?tphoto=0 tắt'); }
+  let on = 0, off = 0, none = 0; for (let b = 0; b < 100; b++) { const { g } = mk({}, '#/', { 'lk.tphotob': String(b) }); const r = g.TPhoto.arm(); r === 'on' ? on++ : r === 'off' ? off++ : none++; }
+  ok(on === 50 && off === 50 && none === 0, `chia 50/50: on ${on} off ${off} ngoài ${none}`);
+  ok(mk({ tphoto_pct: 10 }, '#/', { 'lk.tphotob': '5' }).g.TPhoto.arm() === 'on' && mk({ tphoto_pct: 10 }, '#/', { 'lk.tphotob': '55' }).g.TPhoto.arm() === 'off' && mk({ tphoto_pct: 10 }, '#/', { 'lk.tphotob': '30' }).g.TPhoto.arm() === '', 'tphoto_pct=10 → [0,10) on, [50,60) đối chứng');
+  ok(mk({ tphoto: '1' }).g.TPhoto.arm() === '', "cfg '1' = bật cho mọi người, không đo nhóm");
+  { const w = mk({ tphoto: '1' }).g; w.navigator.webdriver = true; ok(!w.TPhoto.on() && w.TPhoto.arm() === '', 'trình duyệt tự động không vào nhóm'); }
+  // Chars.slot: không tp → nguyên 2D; tp → ảnh thật, có alt (cỡ l) hoặc để trang trí (xs); Emma mặc định, James đổi chỗ
+  const s2 = a.Chars.slot('ama', { pose: 'happy', size: 'm' }), s1 = a.Chars.slot('ama', { pose: 'happy', size: 'm', tp: 1 });
+  ok(/teach\/ama\/still-happy/.test(s2) && !/cpack\/teacher/.test(s2), 'không xin tp → vẫn 2D');
+  ok(/cpack\/teacher\/emma\/warm-320\.webp/.test(s1) && /warm-640\.webp 2x/.test(s1) && /Emma Carter/.test(s1), 'tp:1 → Emma warm 320/640 + alt');
+  ok(/data-fb="teach\/ama\/still-happy\.webp"/.test(s1), 'ảnh lỗi → dự phòng 2D');
+  ok(/cpack\/teacher\/james\/neutral/.test(a.Chars.slot('carlos', { pose: 'hold_card', size: 'xs', tp: 1 })) && /alt=""/.test(a.Chars.slot('ama', { size: 'xs', tp: 1 })), 'carlos → James; cỡ xs trang trí alt rỗng');
+  a.TPhoto.setWho('james'); ok(a.TPhoto.person('ama') === 'james' && a.TPhoto.person('carlos') === 'emma', 'chọn James → ama = James, carlos = Emma');
+  ok(/james\/fist-320/.test(a.Chars.slot('ama', { pose: 'clap', size: 'l', tp: 1 })), 'James không có ngón cái → nắm tay');
+  const off1 = mk({ tphoto: '0' }).g; ok(/teach\/ama/.test(off1.Chars.slot('ama', { pose: 'happy', size: 'm', tp: 1 })), 'tắt khẩn → 2D dù tp:1');
+  // LessonTeacher: bọc dù nạp trước hay sau gói; ngoài #lsn giữ 2D
+  const g3 = mk({ tphoto: '1' }).g; let used = '';
+  g3.LessonTeacher = { mount: () => { used = '2d'; return {}; }, VOICE: { ama: 'af_heart', carlos: 'am_michael' } };
+  g3.LessonTeacher.mount({ closest: () => null }, 'ama'); ok(used === '2d', 'mount ngoài #lsn phải là 2D (Call giữ 2D)');
+  ok(typeof g3.LessonTeacher.mount.__tph !== 'undefined', 'LessonTeacher gán sau gói vẫn được bọc');
+}
+// 3) chữ 15 ngôn ngữ (en + 13 gói nguồn) + credits + bundle + d0
+const KEYS = ['{n}, giáo viên tiếng Anh (hình minh họa do AI tạo)', 'Giáo viên trong bài học', 'Hình minh họa do AI tạo, không phải người thật.'];
+for (const l of ['en', ...fs.readFileSync('scripts/i18n-langs.txt', 'utf8').split('\n').filter(x => /^[a-z]{2}$/.test(x.trim()))]) {
+  const f = l === 'en' ? 'web/js/i18n/en/tphoto.js' : `i18n/ui/${l}/tphoto.js`; if (!fs.existsSync(f)) { errs.push(`thiếu ${f}`); continue; }
+  const s = fs.readFileSync(f, 'utf8'); for (const k of KEYS) ok(s.includes(JSON.stringify(k)), `${f} thiếu khoá ${k}`);
+  if (l !== 'en') for (const m of s.matchAll(/^"(.+?)":"(.*)",$/gm)) ok(m[2] !== m[1] && !/[\u1EA0-\u1EF9ăđơư]/i.test(m[2]), `${f}: bản dịch rỗng/còn tiếng Việt: ${m[2]}`);
+}
+for (const l of fs.readFileSync('scripts/i18n-langs.txt', 'utf8').split('\n').filter(x => /^[a-z]{2}$/.test(x.trim()))) ok(/id="teachers"/.test(fs.readFileSync(`web/${l}/credits.html`, 'utf8')), `web/${l}/credits.html thiếu mục giáo viên (AI tạo)`);
+ok(/id="teachers"/.test(fs.readFileSync('web/en/credits.html', 'utf8')) && /AI-generated/.test(fs.readFileSync('web/en/credits.html', 'utf8')), 'credits en phải nói rõ AI tạo, không phải người thật');
+const B = fs.readFileSync('web/js/bundles.js', 'utf8');
+for (const n of ['ux1', 'lesson', 'espr', 'dayv2', 'settings', 'd0']) ok(new RegExp(`\\n\\s+${n}: \\['js/i18n/en/tphoto\\.js', 'cpack/teacher/photo\\.js'`).test(B), `bundle ${n} thiếu photo.js đứng đầu`);
+ok(/tphoto/.test(fs.readFileSync('web/js/d0.js', 'utf8')), 'd0.js flags() phải có tphoto (đo D1/D7 theo nhóm)');
+ok(/\btphoto\b/.test(fs.readFileSync('scripts/build-i18n.sh', 'utf8')), 'build-i18n.sh LAZY thiếu tphoto');
+if (errs.length) { console.error('✗ tphoto:\n  - ' + errs.join('\n  - ')); process.exit(1); }
+console.log('✓ tphoto: 17 ảnh × 2 khổ, cờ 50/50 + tắt khẩn, slot/mount, 15 ngôn ngữ, credits AI');
