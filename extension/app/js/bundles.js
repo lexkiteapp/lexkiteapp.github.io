@@ -66,6 +66,7 @@
     // 🏫 Lớp học (giáo viên/học sinh)
     nxs: ['js/i18n/en/nextstep.js', 'js/next-step.js'],
     league: ['js/league.js'],
+    d0: ['js/d0.js'], // 📏 đo D1/D7/phút·ngày theo nhóm cờ (docs/specs/funnel.md §D0) – nạp cùng 'sync'
     sync: ['js/firebase-config.js', 'js/sync.js'], // tài khoản & đồng bộ: ngoài khung app, nạp ngay sau lần vẽ đầu (đã đăng nhập) hoặc lúc rảnh (khách) – docs/specs/byte-diet.md
     classroom: ['js/i18n/en/classroom.js', 'js/classroom.js'],
     criteria: ['js/i18n/en/criteria.js', 'js/criteria.js'],

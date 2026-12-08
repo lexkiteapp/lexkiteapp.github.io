@@ -128,3 +128,45 @@ export function shareData(rows, list = []) {
   const out = o.send + o.dl + o.inv;
   return { ...o, byKind: by, ...back, sendPct: pct(out, o.open), backPct: pct(back.views, out) };
 }
+
+/* ---------- D0 · Đo theo nhóm cờ (docs/specs/funnel.md §D0) ----------
+ * Beacon t:'d0' từ web/js/d0.js (tải lười, chỉ máy trong mẫu hit_rate): chỉ SỐ ĐẾM gộp trong bảng d0_day (day, dim) – không vid, không IP, không nội dung trả lời.
+ *   e:'r' máy mới (1 lần/máy)             → r0 ở ngày nhóm c
+ *   e:'a' câu được chấm đầu tiên của ngày d → u (máy·ngày học) ở ngày d; a<n> ở ngày nhóm c khi n = d − c ∈ {0, 1, 7} (a0 kéo theo r0 nếu beacon r bị mất: b.r = 1)
+ *   e:'s' giây học của phiên (gộp ở máy, ≤ 1 lần/5 phút + lúc rời trang), n:1 = lần đầu của phiên trong ngày → s (phiên) + m (giây)
+ * c, d = ngày ĐỊA PHƯƠNG của máy (Core.todayKey); d lệch ngày VN ≤ 1, c ∈ [d − 60, d]. Máy có lịch sử trước D0: c = 'old' → chỉ u/s/m.
+ * Chiều: all · p:<nền tảng> · l:<ngôn ngữ> · w:<tuần ISO của c> · f:<cờ>_<on|off> (≤ 4). Cờ của chỉ số NHÓM (r0, a<n>) = fc (chốt lúc vào nhóm), của u/s/m = f (hiện tại).
+ * s/m chỉ ghi chiều all · p · f. Mỗi (ngày, chiều) = 1 dòng (UPSERT cộng cột) → ≤ 8 dòng ghi/beacon a, ≤ 6 dòng/beacon s. */
+export const D0_PLAT = ['web', 'pwa', 'ext', 'ios', 'android', 'app'], D0_LANG = ['vi', 'en', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'], D0_N = [0, 1, 7];
+export const D0_COLS = ['r0', 'a0', 'a1', 'a7', 'u', 's', 'm'];
+export const D0_DDL = 'CREATE TABLE IF NOT EXISTS d0_day (day TEXT NOT NULL, dim TEXT NOT NULL, r0 INTEGER NOT NULL DEFAULT 0, a0 INTEGER NOT NULL DEFAULT 0, a1 INTEGER NOT NULL DEFAULT 0, a7 INTEGER NOT NULL DEFAULT 0, u INTEGER NOT NULL DEFAULT 0, s INTEGER NOT NULL DEFAULT 0, m INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, dim)) WITHOUT ROWID';
+export const D0_UPSERT = `INSERT INTO d0_day (day, dim, ${D0_COLS.join(', ')}) VALUES (?1, ?2, ${D0_COLS.map((_, i) => '?' + (i + 3)).join(', ')}) ON CONFLICT (day, dim) DO UPDATE SET ${D0_COLS.map(c => `${c} = ${c} + excluded.${c}`).join(', ')}`;
+const FLAG_RE = /^[a-z0-9]{1,12}_(on|off)$/;
+/** Tuần ISO (YYYY-Www) của ngày YYYY-MM-DD */
+export function isoWeek(d) {
+  const t = new Date(d + 'T00:00:00Z'), wd = (t.getUTCDay() + 6) % 7; t.setUTCDate(t.getUTCDate() - wd + 3);
+  const y = t.getUTCFullYear(), w1 = new Date(Date.UTC(y, 0, 4)), n = 1 + Math.round(((t - w1) / DAY - 3 + ((w1.getUTCDay() + 6) % 7)) / 7);
+  return `${y}-W${String(n).padStart(2, '0')}`;
+}
+const flagDims = f => [...new Set(Array.isArray(f) ? f.filter(x => typeof x === 'string' && FLAG_RE.test(x)) : [])].slice(0, 4).map(x => 'f:' + x);
+/** Beacon d0 → [[ngày, chiều, {cột: số}]] (rỗng nếu sai). vnDay = ngày VN lúc nhận (hit.js dayOf). */
+export function d0Rows(b, vnDay) {
+  if (!b || !['r', 'a', 's'].includes(b.e)) return [];
+  const d = okLd(b.d, vnDay); if (!d) return [];
+  const old = b.c === 'old', c = old ? '' : (DAY_RE.test(b.c || '') && b.c <= d && b.c >= dAdd(d, -60) ? b.c : null);
+  if (c === null) return [];
+  const base = ['all', ...(D0_PLAT.includes(b.p) ? ['p:' + b.p] : [])], lw = [...(D0_LANG.includes(b.l) ? ['l:' + b.l] : []), 'w:' + (old ? 'old' : isoWeek(c))];
+  const cohortDims = [...base, ...lw, ...flagDims(b.fc || b.f)], dayDims = [...base, ...lw, ...flagDims(b.f)], sDims = [...base, ...flagDims(b.f)];
+  const out = new Map(), put = (day, dims, col, n) => { for (const x of dims) { const k = day + '|' + x; if (!out.has(k)) out.set(k, [day, x, {}]); const o = out.get(k)[2]; o[col] = (o[col] || 0) + n; } };
+  if (b.e === 'r') { if (old || c !== d) return []; put(c, cohortDims, 'r0', 1); }
+  if (b.e === 'a') {
+    put(d, dayDims, 'u', 1);
+    const n = old ? -1 : Math.round((Date.parse(d) - Date.parse(c)) / DAY);
+    if (D0_N.includes(n)) put(c, cohortDims, 'a' + n, 1);
+    if (n === 0 && b.r) put(c, cohortDims, 'r0', 1); // beacon r chưa chắc tới: gửi kèm a0 (máy khách đặt r:1 khi chưa ghi nhận r)
+  }
+  if (b.e === 's') { const m = Math.min(Math.max(Math.round(+b.m || 0), 0), 4 * 3600); if (!m) return []; if (b.n) put(d, sDims, 's', 1); put(d, sDims, 'm', m); }
+  return [...out.values()];
+}
+/** Lệnh UPSERT cho các dòng d0Rows */
+export const d0Stmts = (db, rows) => rows.map(([day, dim, o]) => db.prepare(D0_UPSERT).bind(day, dim, ...D0_COLS.map(c => o[c] || 0)));
