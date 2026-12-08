@@ -46,7 +46,7 @@ quiz: [
 ---
 Từ vựng IELTS chủ đề truyền thông quảng cáo có thể xuất hiện ở Writing Task 2, với các đề như quảng cáo nhắm vào trẻ em có nên bị cấm không, mạng xã hội có lợi cho xã hội không, hay người đọc có nên tin tin tức trực tuyến không. Ở Speaking, chủ đề này hay nằm ở Part 3 khi giám khảo hỏi về ảnh hưởng của quảng cáo đến thói quen mua sắm. Bài này không liệt kê thật dài để học thuộc, mà chọn những cụm dùng được ngay và chỉ ra chỗ người Việt hay trượt.
 
-IELTS là nhãn hiệu của các chủ sở hữu tương ứng. Lexkite độc lập và không liên kết với đơn vị tổ chức kỳ thi.
+Tên IELTS thuộc về các chủ sở hữu của kỳ thi. Lexkite là sản phẩm độc lập, không thuộc đơn vị tổ chức kỳ thi.
 
 ## Vì sao chủ đề này dễ "lệch nghĩa" với người Việt
 
@@ -217,4 +217,4 @@ Nêu cả một lợi ích lẫn một hạn chế, dùng từ giảm nhẹ như
 
 ### Mỗi tuần nên học bao nhiêu cụm của chủ đề này?
 
-Khoảng năm đến mười cụm là hợp lý, miễn là anh/chị dùng được chúng trong một đoạn văn hoặc một câu trả lời nói trước khi chuyển sang nhóm kế tiếp.
+Mỗi lượt chỉ nên lấy chừng năm đến mười cụm, và hãy dùng thử từng cụm trong một đoạn viết hoặc một lượt nói rồi mới sang nhóm khác.
