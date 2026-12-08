@@ -50,7 +50,7 @@ const mk = (cfgv, hash = '#/', store = {}) => {
   ok(typeof g3.LessonTeacher.mount.__tph !== 'undefined', 'LessonTeacher gán sau gói vẫn được bọc');
 }
 // 3) chữ 15 ngôn ngữ (en + 13 gói nguồn) + credits + bundle + d0
-const KEYS = ['{n}, giáo viên tiếng Anh (hình minh họa do AI tạo)', 'Giáo viên trong bài học', 'Hình minh họa do AI tạo, không phải người thật.'];
+const KEYS = ['{n}, giáo viên tiếng Anh (hình minh họa do AI tạo)', 'Giáo viên trong bài học', 'Hình minh họa do AI tạo, không phải người thật.', 'Nghe {n} đọc', 'Dừng {n} đọc'];
 for (const l of ['en', ...fs.readFileSync('scripts/i18n-langs.txt', 'utf8').split('\n').filter(x => /^[a-z]{2}$/.test(x.trim()))]) {
   const f = l === 'en' ? 'web/js/i18n/en/tphoto.js' : `i18n/ui/${l}/tphoto.js`; if (!fs.existsSync(f)) { errs.push(`thiếu ${f}`); continue; }
   const s = fs.readFileSync(f, 'utf8'); for (const k of KEYS) ok(s.includes(JSON.stringify(k)), `${f} thiếu khoá ${k}`);
@@ -59,7 +59,7 @@ for (const l of ['en', ...fs.readFileSync('scripts/i18n-langs.txt', 'utf8').spli
 for (const l of fs.readFileSync('scripts/i18n-langs.txt', 'utf8').split('\n').filter(x => /^[a-z]{2}$/.test(x.trim()))) ok(/id="teachers"/.test(fs.readFileSync(`web/${l}/credits.html`, 'utf8')), `web/${l}/credits.html thiếu mục giáo viên (AI tạo)`);
 ok(/id="teachers"/.test(fs.readFileSync('web/en/credits.html', 'utf8')) && /AI-generated/.test(fs.readFileSync('web/en/credits.html', 'utf8')), 'credits en phải nói rõ AI tạo, không phải người thật');
 const B = fs.readFileSync('web/js/bundles.js', 'utf8');
-for (const n of ['ux1', 'lesson', 'espr', 'dayv2', 'settings', 'd0']) ok(new RegExp(`\\n\\s+${n}: \\['js/i18n/en/tphoto\\.js', 'cpack/teacher/photo\\.js'`).test(B), `bundle ${n} thiếu photo.js đứng đầu`);
+for (const n of ['u1home', 'lesson', 'espr', 'dayv2', 'settings', 'd0']) ok(new RegExp(`\\n\\s+${n}: \\['js/i18n/en/tphoto\\.js', 'cpack/teacher/photo\\.js'`).test(B), `bundle ${n} thiếu photo.js đứng đầu`);
 ok(/tphoto/.test(fs.readFileSync('web/js/d0.js', 'utf8')), 'd0.js flags() phải có tphoto (đo D1/D7 theo nhóm)');
 ok(/\btphoto\b/.test(fs.readFileSync('scripts/build-i18n.sh', 'utf8')), 'build-i18n.sh LAZY thiếu tphoto');
 if (errs.length) { console.error('✗ tphoto:\n  - ' + errs.join('\n  - ')); process.exit(1); }

@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/ru/tphoto.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.ru=Object.assign(D.ru||{},{_pfdo:"Остановить чтение {n}",_gu4z:"Преподаватель в уроках",_jn46:"Иллюстрация, созданная ИИ, а не реальный человек.",_7jbe:"Послушать, как читает {n}",_udqi:"{n}, преподаватель английского (иллюстрация, созданная ИИ)"});})(typeof self!=='undefined'?self:this);
