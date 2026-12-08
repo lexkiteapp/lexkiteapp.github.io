@@ -22,6 +22,7 @@ const loadDict = l => {
   const g = {};
   new Function('self', rd(`i18n/ui/${l}.js`))(g); // nguồn khóa nguyên câu (web/js/i18n/<lang>.js là gói khóa băm)
   try { new Function('self', rd(`i18n/ui/${l}/extpanel.js`))(g); } catch (e) {}
+  try { new Function('self', rd(`i18n/ui/${l}/ext.js`))(g); } catch (e) {} // B3-E3: nhóm ext ra khỏi <lang>.js (add-on đọc <lang>/ext.js qua REMX)
   return g.I18N_DICT[l];
 };
 
@@ -175,7 +176,7 @@ for (const [code, re, retry] of [['QUOTA_DAY', /Daily free AI limit reached – 
 }
 // 15 ngôn ngữ: mọi chữ mới của bảng dịch có bản dịch thật ở từng ngôn ngữ (không lộ tiếng Việt / tiếng Anh)
 {
-  const cs = rd('extension/content.js'), EN = (() => { const g = {}; for (const f of ['en.js', 'en/extpanel.js']) new Function('self', rd('web/js/i18n/' + f))(g); return g.I18N_DICT.en; })(); // extpanel: nhóm tải lười, chỉ add-on dùng
+  const cs = rd('extension/content.js'), EN = (() => { const g = {}; for (const f of ['en.js', 'en/extpanel.js', 'en/ext.js']) new Function('self', rd('web/js/i18n/' + f))(g); return g.I18N_DICT.en; })(); // extpanel/ext: nhóm tải lười, chỉ add-on dùng
   const NEW = ['Hết lượt AI miễn phí hôm nay – thử lại vào ngày mai.', 'AI đang bận – thử lại sau ít phút.', 'AI không dùng được khi ngoại tuyến – kết nối mạng rồi thử lại.', '⚡ Bật AI trên máy (miễn phí, riêng tư)', 'Chrome tải AI trên máy một lần (~2 GB) – sau đó dùng được cả khi ngoại tuyến.', '⬇️ Đang tải AI trên máy… {pct}%', '✓ AI trên máy đã sẵn sàng', 'Không bật được AI trên máy – thử lại sau.', '💻 AI trên máy – riêng tư, không gửi đi đâu', '🎁 Còn {n} lượt AI miễn phí hôm nay', 'Ngôn ngữ nhận diện → ngôn ngữ dịch', 'Chép bản dịch', 'Đoạn này đã là tiếng Anh – nghe, tra từng từ hoặc xem giải thích sâu bên dưới.', 'Đoạn này đã ở ngôn ngữ của bạn nên được dịch sang tiếng Anh.', 'Thử lại', 'Nghe cả câu', 'Nghe chậm'];
   for (const k of NEW) ok(cs.includes(`'${k}'`) && EN[k], `"${k.slice(0, 40)}": có trong bảng EN của content.js và web en.js / en/extpanel.js`);
   for (const l of LANGS) { const D = loadDict(l); const miss = NEW.filter(k => !D[k] || /[ạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹđ]/i.test(D[k])); ok(!miss.length, `[${l}] đủ bản dịch chữ mới (thiếu: ${miss.slice(0, 3).join(' | ')})`); }

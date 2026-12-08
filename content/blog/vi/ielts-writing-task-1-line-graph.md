@@ -22,6 +22,8 @@ Nhắc lại khung thời gian: Task 1 yêu cầu ít nhất 150 từ, gợi ý 
 
 Trước khi viết chữ nào, hãy trả lời 5 câu hỏi sau trên nháp:
 
+Khi đề cho các phần của một tổng thể thay vì xu hướng, cách làm nằm trong bài [biểu đồ tròn Task 1](/vi/blog/ielts-writing-task-1-bieu-do-tron/).
+
 1. **Biểu đồ đo cái gì, đơn vị là gì?** (%, triệu người, tấn, đô la…)
 2. **Khoảng thời gian nào?** Quá khứ hoàn toàn hay có dự báo tương lai?
 3. **Có bao nhiêu đường?** Đường nào cao nhất, thấp nhất?

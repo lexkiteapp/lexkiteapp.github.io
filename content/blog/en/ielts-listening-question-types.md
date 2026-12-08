@@ -78,6 +78,8 @@ A method:
 
 When there are several answers to choose, the order of the options usually does not match the order they are heard.
 
+Three-option questions have their own traps, so a dedicated walkthrough of [IELTS Listening multiple choice questions](/en/blog/ielts-listening-multiple-choice-questions/) is worth your time.
+
 ### A worked multiple-choice example
 
 Read this original recording script: "Most people choose the morning tour because it is cheaper, but I'd recommend the afternoon one. It's a bit longer, and the guide takes you inside the old library, which the morning group doesn't see." The question asks: *Why does the speaker recommend the afternoon tour?* The options are A it is cheaper, B it is shorter, C it includes the library, D it has a better guide. The words *cheaper* and *guide* both appear, which is the trap. Option A belongs to the morning tour, B contradicts *a bit longer*, and D uses *guide* in a different role. Only C matches what the speaker says.
@@ -97,6 +99,8 @@ Useful language to know: *opposite*, *next to*, *beside*, *in front of*, *behind
 ## Sentence completion and short answers
 
 These tasks ask for facts. Predict the word type, then listen for the answer near the key words of the question. Take care with plurals (*machine* versus *machines*) and with singular versus plural agreement. Check the word limit again before you move on.
+
+Our dedicated page on [IELTS Listening sentence completion](/en/blog/ielts-listening-sentence-completion/) breaks this type down with a step-by-step routine.
 
 ## Common traps across all types
 

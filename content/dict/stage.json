@@ -3,7 +3,7 @@
  "stage": "S1",
  "index": "",
  "n": 200,
- "since": "2026-12-01",
+ "since": "2026-12-08",
  "history": [
   {
    "at": "2026-10-26",
@@ -13,6 +13,12 @@
   },
   {
    "at": "2026-12-01",
+   "from": "S1",
+   "to": "S1",
+   "why": "hiển thị toàn site -98 % → về noindex, giữ bậc để người xem"
+  },
+  {
+   "at": "2026-12-08",
    "from": "S1",
    "to": "S1",
    "why": "hiển thị toàn site -98 % → về noindex, giữ bậc để người xem"
