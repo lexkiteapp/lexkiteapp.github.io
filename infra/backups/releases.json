@@ -134,6 +134,27 @@
   ],
   "addon-zip": [
    {
+    "run": 48014945929,
+    "run_number": 21,
+    "version": "2.7.1443",
+    "build": 21,
+    "name": "lexkite-addon-2.7.1443-run21.zip",
+    "sha256": "d961e22e84230d980deb02843e00b0c9ab14bbb63c34ee68b8e0845b03525359",
+    "size": 21948509,
+    "commit": "649b94c26c3154bfed135a7d8f8acf90d2a9c478",
+    "at": "2026-12-08T07:57:41Z",
+    "copies": [
+     {
+      "driveId": 22,
+      "fileId": "1A9JRHdCOIOBUMCBLbp-ELRMHEoFaxOZP"
+     },
+     {
+      "driveId": 12,
+      "fileId": "11HAiqYbaUaBZzGA2PtNIh7M367KY4wOX"
+     }
+    ]
+   },
+   {
     "run": 47329575058,
     "run_number": 19,
     "version": "2.7.1330",
@@ -174,29 +195,8 @@
       "fileId": "140KxNFQSQGryZUgW5LD88FM82b8gfVwa"
      }
     ]
-   },
-   {
-    "run": 44976482613,
-    "run_number": 14,
-    "version": "2.7.1085",
-    "build": 14,
-    "name": "lexkite-addon-2.7.1085-run14.zip",
-    "sha256": "5ba2e733ddd56b9df391dce222c0c3eb2d7875d139d818b246b72c1c8f549eea",
-    "size": 18550933,
-    "commit": "2a444eadc1781911cd8e4bae4ccdf01492523715",
-    "at": "2026-11-22T02:41:39Z",
-    "copies": [
-     {
-      "driveId": 37,
-      "fileId": "18OjxPoJMuzpQaiowmOmDR-G-i0WDIx0S"
-     },
-     {
-      "driveId": 28,
-      "fileId": "1Mt9puNYj2qkAyBy0NRQBv06SBtsHIXfs"
-     }
-    ]
    }
   ]
  },
- "updated": "2026-12-08T07:10:20.324Z"
+ "updated": "2026-12-08T08:00:26.285Z"
 }
