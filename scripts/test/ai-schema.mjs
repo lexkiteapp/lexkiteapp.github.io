@@ -48,6 +48,11 @@ for (const c of SC) {
   ok(none && none.out && 'pronunciation_score' in none.out, 'không có fit (grade/explain…): hành vi cũ không đổi');
 }
 // ---------- 4) ai.js: no-model → quota.busy (client rơi về kịch bản); hạn mức 'rp' đi qua 'chat', không đổi ----------
+{ // ai.js / _aichain.js phải biên dịch được (lỗi cũ: chú thích cuối dòng nuốt dấu đóng try) – chép ra .mjs rồi node --check
+  const { spawnSync } = await import('node:child_process'), os = await import('node:os'), path = await import('node:path'), dir = fs.mkdtempSync(path.join(os.tmpdir(), 'aisch-'));
+  for (const f of ['ai', '_aichain', '_aischema', '_aitask']) { const t = path.join(dir, f + '.mjs'); fs.writeFileSync(t, rd(`functions/api/${f}.js`)); const r = spawnSync(process.execPath, ['--check', t], { encoding: 'utf8' }); ok(r.status === 0, `${f}.js biên dịch được ${String(r.stderr).split('\n').find(l => /Error/.test(l)) || ''}`); }
+  fs.rmSync(dir, { recursive: true, force: true });
+}
 { const ai = rd('functions/api/ai.js'), q = rd('functions/api/_quota.js'), rp = rd('web/js/roleplay.js');
   ok(/rp \? 'chat'/.test(ai) && /fit: fitFor\(pick\.task, body\.rp\)/.test(ai) && /if \(e\.message !== 'no-model'\) throw e;[\s\S]{0,300}q\.busy\(\)/.test(ai), 'ai.js: rp → hạn mức chat · fit gắn vào runChain · no-model → q.busy()');
   ok(/chat:\s+\{ anon: \[10, 20\],\s+free: \[20, 60\],\s+ipx: 3,\s+store: 'd1',\s+providers: \['ai', 'gemini', 'groq'\], cost: 8 \}/.test(q), '_quota.js: hạn mức chat không đổi (10/20 · 20/60 · ipx 3 · cost 8)');
