@@ -230,7 +230,11 @@ def app(a):
     Sm = cv2.resize(Sa, (OW, OH), interpolation=cv2.INTER_AREA)
     # the loop is seamless -> rotate it so frame 0 (= poster, first frame after the still) is the frame closest to the still (eyes open, same pose)
     Sg = cv2.resize(S[..., :3].astype(np.float32) * Sa[..., None], (OW, OH), interpolation=cv2.INTER_AREA) + 128 * (1 - Sm[..., None])
-    d = [float(np.abs(fp + 128 * (1 - aw[..., None]) - Sg)[: OH // 2].mean()) for fp, aw in W0]; k0 = int(np.argmin(d)) if a.play in ('LOOP', 'PING') else 0
+    # + eye band x3 (rows 15-27 %, middle 30-70 % of the still canvas): a blink frame must never become the poster (r3 lô 2: James listening f0 eyes shut)
+    ey0, ey1, ex0, ex1 = int(OH * .15), int(OH * .27), int(OW * .3), int(OW * .7)
+    def dist(fp, aw):
+        D_ = np.abs(fp + 128 * (1 - aw[..., None]) - Sg); return float(D_[: OH // 2].mean() + 3 * D_[ey0:ey1, ex0:ex1].mean())
+    d = [dist(fp, aw) for fp, aw in W0]; k0 = int(np.argmin(d)) if a.play in ('LOOP', 'PING') else 0
     W0 = W0[k0:] + W0[:k0]; a0 = W0[0][1]
     iou = float(((a0 > 0.5) & (Sm > 0.5)).sum() / max(1, ((a0 > 0.5) | (Sm > 0.5)).sum()))
     os.makedirs(a.out, exist_ok=True); res = dict(id=a.id, person=a.person, state=a.state, still=os.path.basename(a.still), start_frame=k0, still_mae=round(d[k0], 2), align=how, inliers=inl, scale=round(scale, 4), iou_vs_still=round(iou, 4), frames=N, size=[OW, OH], themes={})
