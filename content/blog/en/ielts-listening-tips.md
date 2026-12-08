@@ -56,6 +56,8 @@ The first day you hear is wrong. Listen for correction signals such as *actually
 
 The question says *cost*; the speaker says *it'll set you back*. The question says *most popular*; the speaker says *the one people go for most*. Before the recording starts, think of one or two ways each key word might be expressed. A wide vocabulary helps directly here; the free [topic vocabulary lists](/en/vocabulary/) cover the settings Parts 1 and 2 love (accommodation, travel, health, work). It is also why a regular routine like the one in [how to learn IELTS vocabulary](/en/blog/how-to-learn-ielts-vocabulary/) pays off in Listening too.
 
+Paraphrase is the main reason wrong options look tempting, and [IELTS Listening multiple choice questions](/en/blog/ielts-listening-multiple-choice-questions/) shows how to sort distractors from the real answer.
+
 ### 4. Train numbers and spelled names separately
 
 Part 1 almost always contains spelled names, addresses, phone numbers or prices. These are easy marks if you have practised and painful losses if you have not.

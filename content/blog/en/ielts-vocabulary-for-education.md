@@ -165,6 +165,8 @@ Some pairs cause repeated errors. Check yourself against these.
 
 **Mark or grade.** British English often says *mark* (*a good mark*), while American English says *grade*. Either is fine; do not mix them in one answer.
 
+Another common Task 2 topic with its own word set is covered in [IELTS vocabulary for crime and law](/en/blog/ielts-vocabulary-for-crime-and-law/).
+
 ## Using the words in IELTS Speaking
 
 **Part 1** questions are short and personal. Keep answers natural and use one useful chunk.

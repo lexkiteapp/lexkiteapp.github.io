@@ -127,6 +127,8 @@ Người học Việt hay lạm dụng quá khứ hoàn thành, vì thấy "vi�
 
 Nếu anh/chị còn lẫn quá khứ đơn với hiện tại hoàn thành, [phân biệt hiện tại hoàn thành và quá khứ đơn](/vi/blog/phan-biet-hien-tai-hoan-thanh-va-qua-khu-don/) giải thích bằng trục thời gian tương tự.
 
+Khi cần đoán một việc đã xảy ra trước đó mà không có bằng chứng chắc chắn, cấu trúc phù hợp lại là [suy đoán với must have, might have, can't have](/vi/blog/suy-doan-voi-must-have-might-have-cant-have/).
+
 ## Quá khứ hoàn thành trong câu tường thuật và câu điều kiện loại 3
 
 Hai cấu trúc này gần như luôn cần quá khứ hoàn thành.

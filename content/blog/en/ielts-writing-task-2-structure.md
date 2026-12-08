@@ -75,6 +75,8 @@ Example (Body 1):
 
 That is about 70 words. Notice that every sentence serves the topic sentence (safety); air quality waits for Body 2. A second explaining sentence or a more detailed example takes it to the 90–100 range.
 
+To build each middle paragraph step by step, with weak and strong versions side by side, see [IELTS Writing Task 2 body paragraphs](/en/blog/ielts-writing-task-2-body-paragraphs/).
+
 ### Conclusion: answer again, add nothing new
 
 The conclusion repeats your answer in fresh words and reminds the reader of the main reasons. New arguments, new examples or a sudden change of opinion at this point damage coherence. Two sentences are plenty:

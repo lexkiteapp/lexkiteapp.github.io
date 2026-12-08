@@ -69,6 +69,8 @@ Ví dụ thân bài 1 (tự viết):
 
 Không có số liệu bịa, không có "nghiên cứu cho thấy" mơ hồ. Ví dụ giả định nhưng hợp lý là đủ. Để ý câu thứ hai và thứ ba của đoạn đều là câu phức có mệnh đề phụ; nếu chưa tự tin, xem bài [câu phức và mệnh đề trong IELTS](/vi/blog/ngu-phap-ielts-cau-phuc/).
 
+Để viết từng đoạn thân bài kỹ hơn, kèm bản yếu và bản tốt để so sánh, anh/chị xem bài [đoạn thân bài IELTS Writing Task 2](/vi/blog/doan-than-bai-ielts-writing-task-2/).
+
 ### Kết bài: đừng thêm ý mới
 
 > *In conclusion, I believe that the benefits of starting a foreign language early, particularly in pronunciation and cultural openness, make it a worthwhile policy for primary schools.*

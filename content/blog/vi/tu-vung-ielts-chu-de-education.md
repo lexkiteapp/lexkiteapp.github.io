@@ -128,6 +128,8 @@ Gợi ý ý: người đó dạy môn gì, phong cách dạy khác biệt ra sao
 
 Ghi riêng những lỗi này vào một chỗ và ôn lại định kỳ sẽ hiệu quả hơn đọc lại cả bài nhiều lần.
 
+Một chủ đề Task 2 khác cũng hay gặp là pháp luật, với bộ từ riêng trong bài [từ vựng IELTS chủ đề tội phạm và pháp luật](/vi/blog/tu-vung-ielts-chu-de-toi-pham-va-phap-luat/).
+
 ## Làm ngay trong Lexkite: biến danh sách này thành vốn từ thật
 
 Đọc xong mà không ôn thì vài ngày sau bạn sẽ quên gần hết. Dưới đây là cách dùng Lexkite để những từ trên ở lại lâu hơn:

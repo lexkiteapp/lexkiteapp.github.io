@@ -114,6 +114,8 @@ When an agreement goes wrong, a different set of words takes over.
 
 Courtroom English is very formal, but the verbs are often simple: *file* a claim, *bring* a case, *win* or *lose* a case, *appeal* a decision, *dismiss* a claim.
 
+If you are preparing for IELTS rather than contracts, the exam-oriented list in [IELTS vocabulary for crime and law](/en/blog/ielts-vocabulary-for-crime-and-law/) is a better match.
+
 ## Formal words and phrases in legal drafting
 
 You don't need to write like a lawyer, but you do need to read like one. These are the words that make contracts feel foreign:
