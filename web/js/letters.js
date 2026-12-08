@@ -1,5 +1,5 @@
 /* IELTS General Training – Writing Task 1 (viết thư): chọn đề theo giọng văn, viết có đếm từ & đồng hồ,
- * tự kiểm lời chào/kết thư đúng giọng, đủ 3 ý, xem bài mẫu có chú thích, chấm AI (nếu có). Đề & bài mẫu: js/write/gt-letters.js */
+ * tự kiểm lời chào/kết thư đúng giọng, đủ 3 ý, xem bài mẫu có chú thích, chấm AI (nếu có). Đề & bài mẫu: cpack/write/gt-letters.js */
 (function () {
   const { $, $$, esc, toast } = UI;
   const App = window.App, { routes } = App, view = App.view, Store = Core.Store;

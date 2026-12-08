@@ -173,7 +173,7 @@ const cnt = (k, idx) => nL[k][idx ? 0 : 1]++;
 
 // ---- Grammar ----
 {
-  lm = gitDate('web/js/grammar', 'content/seo-en/grammar.json');
+  lm = gitDate('web/js/grammar', 'web/cpack/grammar', 'content/seo-en/grammar.json');
   const { G, UNITS } = loadGrammar(), [T, M0] = [null, null];
   const MAP = enMap('content/seo-en/grammar.json');
   const UN = { foundation: 'Foundations', tenses: 'Verb tenses', verbs: 'Verb patterns', words: 'Word classes & phrases', sentences: 'Complex sentences', academic: 'Advanced academic grammar' };

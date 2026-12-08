@@ -1,4 +1,4 @@
-// Sinh web/js/lib/paraphrase-data.js (cặp [cụm câu hỏi, cách bài đọc diễn đạt lại]) từ lời giải đề Reading – để #/paraphrase
+// Sinh web/cpack/lib/paraphrase-data.js (cặp [cụm câu hỏi, cách bài đọc diễn đạt lại]) từ lời giải đề Reading – để #/paraphrase
 // chỉ tải vài chục KB thay vì cả bộ đề (~700 KB). Bỏ câu đáp án FALSE/NO/NOT GIVEN (mâu thuẫn/không có, không phải đồng nghĩa).
 import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), g = {};
@@ -10,5 +10,5 @@ for (const [tid, qs] of Object.entries(g.READ_EXPLAIN || {})) for (const [n, e] 
   if (NEG.test(String((ans[tid] || {})[n] || ''))) continue;
   for (const [q, p] of e.keys || []) { const k = String(q).toLowerCase() + '|' + String(p).toLowerCase(); if (q && p && !seen.has(k) && q.toLowerCase() !== p.toLowerCase()) { seen.add(k); out.push([q, p]); } }
 }
-fs.writeFileSync(path.join(ROOT, 'web/js/lib/paraphrase-data.js'), `/* SINH TỰ ĐỘNG bởi scripts/gen-paraphrase.mjs – đừng sửa tay */\nself.PARAPHRASE = ${JSON.stringify(out)};\n`);
+fs.writeFileSync(path.join(ROOT, 'web/cpack/lib/paraphrase-data.js'), `/* SINH TỰ ĐỘNG bởi scripts/gen-paraphrase.mjs – đừng sửa tay */\nself.PARAPHRASE = ${JSON.stringify(out)};\n`);
 console.log(`✓ paraphrase: ${out.length} cặp`);

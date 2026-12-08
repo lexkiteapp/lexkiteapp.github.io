@@ -4,5 +4,6 @@
 "Làm bài 5 câu (khoảng 1 phút) để khôi phục chuỗi 🔥 {n} ngày!":"Machen Sie eine Lektion mit 5 Fragen (ca. 1 Minute), um Ihre {n}-Tage-Serie zurückzuholen 🔥",
 "Làm bài 5 câu để cứu chuỗi":"Machen Sie eine Lektion mit 5 Fragen, um Ihre Serie zu retten",
 "Nghe và chọn hình đúng":"Hören Sie zu und wählen Sie das richtige Bild",
+"Viết một câu với “{w}”":"Schreibe einen Satz mit „{w}“",
 });
 })(typeof self !== 'undefined' ? self : this);
