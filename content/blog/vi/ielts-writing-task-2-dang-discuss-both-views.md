@@ -102,6 +102,8 @@ Cân bằng không có nghĩa là mỗi vế đúng 50 từ. Nó có nghĩa là 
 - Tránh dùng cùng khuôn ở hai đoạn: nếu đoạn 1 là "nguyên nhân, hệ quả, ví dụ" thì đoạn 2 có thể là "ví dụ, giải thích, hệ quả" cho tự nhiên.
 - Đặt vế mình nghiêng về ở đoạn thứ hai, vì đoạn cuối trước kết bài để lại ấn tượng mạnh hơn.
 
+Để mỗi vế đủ sức thuyết phục, hãy xem cách triển khai ý trong bài [đoạn thân bài IELTS Writing Task 2](/vi/blog/doan-than-bai-ielts-writing-task-2/).
+
 ## Liên kết ý trong bài
 
 Điểm Coherence and cohesion, theo ielts.org, xét việc sắp ý theo trật tự hợp lý và dùng đa dạng phương tiện liên kết một cách phù hợp. Hãy dùng ít nhưng đúng:

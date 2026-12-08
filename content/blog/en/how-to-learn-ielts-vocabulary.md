@@ -50,6 +50,8 @@ Write every new word inside a phrase and an example sentence you made yourself. 
 
 The strong entry gives you the preposition, a natural adjective and a ready sentence frame. For a deeper look at word partnerships, read the guide to [IELTS collocations](/en/blog/ielts-collocations/). Learning these chunks directly also trains [how to think in English without translating](/en/blog/how-to-think-in-english-without-translating/), preventing speech hesitation. If a new word has a near-twin that you keep mixing up, study the pair together, as shown in [commonly confused words](/en/blog/commonly-confused-words-in-english/).
 
+You can apply this chunk method to a ready-made topic list such as [IELTS vocabulary for crime and law](/en/blog/ielts-vocabulary-for-crime-and-law/).
+
 ### Step 4: Say every word out loud
 
 A word you cannot pronounce is a word you will not recognise in Listening and will avoid in Speaking. Check the stress and say the phrase, not just the word, three times: *a SIGnificant DROP*, *enVIronmental proTECtion*. Pay special attention to words whose stress moves between forms, such as *PHOtograph* and *phoTOgraphy*.

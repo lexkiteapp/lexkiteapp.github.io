@@ -51,6 +51,8 @@ Người nói trong IELTS rất hay sửa lại thông tin vừa nói. Ví dụ 
 
 Câu hỏi viết *"inexpensive"*, người nói lại nói *"it won't cost you much"*. Với câu chọn đáp án, cả ba phương án thường đều được nhắc tới trong bài nghe – chỉ một phương án khớp đúng nghĩa. Đừng chọn vì "nghe thấy từ đó". Nguyên tắc này cũng giúp ích khi bạn phân biệt [False và Not Given ở phần Reading](/vi/blog/ielts-reading-true-false-not-given/).
 
+Cách phân biệt đáp án thật với phương án gây nhiễu được hướng dẫn kỹ trong bài [IELTS Listening câu hỏi trắc nghiệm](/vi/blog/ielts-listening-cau-hoi-trac-nghiem/).
+
 ### 4. Đánh vần và số: luyện riêng, đừng xem nhẹ
 
 Phần 1 thường có tên người, tên đường được đánh vần. Hãy chắc chắn bạn phân biệt được:

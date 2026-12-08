@@ -137,6 +137,8 @@ Chú ý cách đoạn văn không lặp *job* liên tục: *employers, switching
 
 ![Phòng viết IELTS Task 2 trong Lexkite: chọn đề theo chủ đề, gợi ý ý tưởng, từ vựng gợi ý, khung viết và bài mẫu band 8 có chú thích](media:write "Chọn một đề về công việc, đọc gợi ý ý tưởng rồi tự viết đoạn thân bài")
 
+Nếu đề bài xoay quanh hình phạt hay an ninh xã hội, hãy tham khảo [từ vựng IELTS chủ đề tội phạm và pháp luật](/vi/blog/tu-vung-ielts-chu-de-toi-pham-va-phap-luat/).
+
 ## Trả lời Speaking tự nhiên
 
 Speaking cần tự nhiên: từ mức B2 cộng chi tiết cá nhân là đủ ghi điểm.

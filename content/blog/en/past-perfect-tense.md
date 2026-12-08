@@ -151,6 +151,8 @@ Choose the simple past perfect when the action is complete or you count it (*I h
 
 State verbs (*know, be, have, like*) can take the past perfect to give a duration up to a past moment: *I had known her for years.* Event verbs (*arrive, finish, leave*) more often show completion: *I had arrived by nine*. If a state simply continues through the story, the past simple is enough: *She was a teacher, and she loved her job*.
 
+When you guess about earlier events rather than report them, the pattern changes to modal plus have plus past participle, as explained in [modals of deduction](/en/blog/modals-of-deduction/).
+
 ## Common mistakes with the past perfect
 
 1. **Using it for every past event.** *Yesterday I had gone to the market* is wrong if nothing later in the text needs a reference. Use *went*.
