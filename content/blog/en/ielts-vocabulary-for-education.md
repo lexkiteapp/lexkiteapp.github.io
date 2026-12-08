@@ -157,6 +157,8 @@ You can browse further topic words and example sentences on the [Lexkite vocabul
 
 Some pairs cause repeated errors. Check yourself against these.
 
+Debates about children and screens or school ads also appear in exams, so see [IELTS vocabulary for media and advertising](/en/blog/ielts-vocabulary-for-media-and-advertising/) for the matching phrases.
+
 **Lecture, seminar, tutorial, class, course.** A *lecture* is a talk to a large group. A *seminar* is a smaller discussion group, and a *tutorial* is a meeting with a tutor, alone or in a very small group. A *class* is one session or the group of students, and a *course* is the whole programme (see the table below).
 
 {{diagram: d2 | Typical verbs differ: you attend a lecture, skip a class and enrol on a course.}}

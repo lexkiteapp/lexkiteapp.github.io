@@ -22,6 +22,8 @@ Bài này đi qua 5 dạng đề phổ biến, một bố cục 4 đoạn dùng 
 
 Trước khi viết, bạn phải nhận diện đúng đề đang hỏi gì. Viết lạc dạng đề là lỗi khiến tiêu chí Task Response bị kéo xuống ngay.
 
+Với đề có hai câu hỏi riêng, hãy xem cách lập dàn ý ở bài về [dạng hai câu hỏi trong Task 2](/vi/blog/ielts-writing-task-2-dang-hai-cau-hoi/).
+
 | Dạng đề | Dấu hiệu trong câu hỏi | Bạn cần làm |
 |---|---|---|
 | Opinion (Agree/Disagree) | *To what extent do you agree or disagree?* | Nêu rõ quan điểm và giữ nhất quán |

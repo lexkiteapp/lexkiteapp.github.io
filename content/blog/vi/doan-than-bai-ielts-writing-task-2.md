@@ -120,6 +120,8 @@ Bốn kiểu ví dụ an toàn:
 
 Task 2 yêu cầu tối thiểu 250 từ. Mở bài và kết bài mỗi phần khoảng 40 chữ, nên mỗi đoạn thân bài thường nằm trong khoảng 80 đến 110 chữ, tức năm đến bảy câu.
 
+Khi đề hỏi hai ý khác nhau, mỗi đoạn thân bài nên trả lời một ý, như bài [dạng hai câu hỏi](/vi/blog/ielts-writing-task-2-dang-hai-cau-hoi/) đã hướng dẫn.
+
 - **Hai đoạn cân nhau.** Đoạn đầu 120 chữ mà đoạn sau 40 chữ sẽ khiến ý thứ hai trông dở dang.
 - **Không quá khoảng 130 chữ.** Đoạn quá dài thường chứa hai ý.
 - **Đếm ý, đừng đếm chữ.** Một ý trọn vẹn hơn ba ý nửa vời.

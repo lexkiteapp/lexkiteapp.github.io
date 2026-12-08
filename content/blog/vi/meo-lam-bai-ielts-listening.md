@@ -66,6 +66,8 @@ Phần 1 thường có tên người, tên đường được đánh vần. Hãy
 
 Viết sai chính tả thì câu đó không được tính. Những từ hay sai: *accommodation, environment, government, library, February, necessary, Wednesday*. Hãy lập danh sách riêng và chép lại vài lần mỗi tuần. Đưa những từ này vào [quy trình học từ vựng IELTS bảy bước](/vi/blog/cach-hoc-tu-vung-ielts-hieu-qua/) sẽ giúp bạn nhớ cả nghĩa lẫn mặt chữ.
 
+Lỗi chính tả hay xuất hiện khi điền từ vào câu, nên hãy luyện thêm với bài [điền vào câu trong Listening](/vi/blog/ielts-listening-dien-vao-cau/).
+
 ### 6. Số ít, số nhiều và đuôi -s
 
 Nếu người nói nói *"two bedrooms"* mà bạn viết *"bedroom"*, đáp án bị sai. Tai người Việt thường bỏ qua âm cuối, nên hãy luyện nghe phụ âm cuối kỹ (xem thêm bài [luyện phát âm tiếng Anh](/vi/blog/luyen-phat-am-tieng-anh/) – nói được âm cuối thì nghe cũng rõ hơn).

@@ -98,6 +98,8 @@ Third conditionals frequently serve in formal evaluations, historical analyses, 
 
 Real life does not always fit neatly into fixed timeframes. What happened in the past often dictates how you live today, and a permanent personality trait can influence past actions. This is where **mixed conditionals** become indispensable.
 
+For a closer look at when to mix the two time frames, see our [guide to mixed conditionals](/en/blog/mixed-conditionals/), which tests each pattern against everyday situations.
+
 ### Type A: Past condition with a present result
 - **Formula:** If + Past Perfect, would + base verb
 - **Meaning:** A past event or choice created an enduring current state.

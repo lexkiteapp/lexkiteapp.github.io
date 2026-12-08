@@ -93,6 +93,8 @@ Dạng đảo như Had I known còn được giải thích kỹ hơn trong bài 
 
 Trong thực tế giao tiếp và các bài thi IELTS band cao, thời gian của điều kiện và kết quả không phải lúc nào cũng nằm cùng một khung thời gian. Đó là lúc chúng ta sử dụng câu điều kiện hỗn hợp.
 
+Muốn xem thêm tình huống và cách chọn dạng phù hợp, anh/chị có thể đọc bài riêng về [câu điều kiện hỗn hợp](/vi/blog/cau-dieu-kien-hon-hop/).
+
 ### Hỗn hợp 1: Điều kiện trong quá khứ dẫn đến kết quả ở hiện tại (Type 3 + Type 2)
 
 Giả định một hành động không xảy ra trong quá khứ (mệnh đề If loại 3), nhưng hậu quả của nó vẫn còn kéo dài đến tận hiện tại (mệnh đề chính loại 2).

@@ -118,6 +118,8 @@ Từ vựng cần nắm: *opposite*, *next to*, *beside*, *in front of*, *behind
 
 Các dạng này hỏi về sự kiện. Hãy đoán loại từ cần điền rồi nghe thông tin ở gần từ khóa của câu hỏi. Chú ý số nhiều (*machine* và *machines*) và sự hòa hợp chủ vị. Trước khi đi tiếp, kiểm tra lại giới hạn số từ.
 
+Bài [IELTS Listening điền vào câu](/vi/blog/ielts-listening-dien-vao-cau/) phân tích kỹ dạng này, từ giới hạn số từ đến bẫy diễn đạt lại.
+
 ## Các bẫy chung cho mọi dạng
 
 | Bẫy | Điều xảy ra | Cách sửa |

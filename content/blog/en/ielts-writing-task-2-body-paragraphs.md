@@ -121,6 +121,8 @@ Avoid statistics you cannot verify. Writing *80% of people agree* is risky becau
 
 A Task 2 answer needs at least 250 words, and most strong answers run a little longer. With an introduction and conclusion of roughly 40 words each, that leaves about 170 words or more for the body. Two body paragraphs of 80 to 110 words each is a comfortable target. That is usually five to seven sentences.
 
+When the prompt has two questions, each body paragraph should answer one of them, as explained in our [two-part questions guide](/en/blog/ielts-writing-task-2-two-part-questions/).
+
 Some practical guidelines follow.
 
 - **Balance the paragraphs.** If the first is 120 words and the second is 40, the second idea will feel unfinished. Aim for similar lengths.
