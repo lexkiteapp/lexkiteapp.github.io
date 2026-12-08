@@ -434,7 +434,7 @@
     const c = it.card, m = nativeMean(c) || meanOf(c);
     $('#lsnBub').innerHTML = esc(c.word) + (m ? ST.lsnSub(m, '') : '');
     deco(it);
-    $('#lsnBody').innerHTML = c.ex ? ST.lsnSent(esc(c.ex)) : '';
+    $('#lsnBody').className = FLOW; $('#lsnBody').innerHTML = c.ex ? ST.lsnSent(esc(c.ex)) : ''; // FLOW: đừng thừa lớp lưới 2 cột của câu trước (tràn 320 RTL)
     const foot = $('#lsnFoot'); foot.className = 'lsn-foot';
     foot.innerHTML = `<div><button class="btn lg" id="lsnPl" type="button" aria-label="${esc(t('Nghe'))}">🔊</button><span class="grow"></span><button class="btn primary lg" id="lsnGo">${t('Tiếp tục')}</button></div>`;
     $('#lsnPl').onclick = () => say(c.word, false);
@@ -442,7 +442,7 @@
   }
   function write(it) { // 🕔 Viết 1 câu với từ vừa học: bỏ qua được, không trừ điểm
     $('#lsnBub').textContent = TITLE(it); deco(it);
-    $('#lsnBody').innerHTML = ST.lsnIn(t('Câu của bạn')) + (it.sent ? `<p class="small">${esc(it.sent)}</p>` : '');
+    $('#lsnBody').className = FLOW; $('#lsnBody').innerHTML = ST.lsnIn(t('Câu của bạn')) + (it.sent ? `<p class="small">${esc(it.sent)}</p>` : '');
     const foot = $('#lsnFoot'); foot.className = 'lsn-foot';
     foot.innerHTML = `<div><button class="btn lg" id="lsnSk" type="button">${t('Bỏ qua')}</button><span class="grow"></span><button class="btn primary lg" id="lsnGo">${t('Xong')}</button></div>`;
     const go = () => { if (!L || L.dead || L.sess.cur !== it) return; it.free = true; L.sess.answer(true); next(); };
