@@ -9,7 +9,7 @@ public actor WordCatalogRemote {
     public static let shared = WordCatalogRemote()
     /// load order of the web app
     static let libs = ["topics-more", "skills", "awl", "ngsl", "ngsl2", "office", "tsl-a", "tsl-b", "domain-a", "domain-b", "exam-vocab", "exam-vocab2", "exam-vocab3", "nawl", "bsl"]
-    static let moved: Set<String> = ["topics-more", "office", "domain-a", "domain-b", "exam-vocab", "exam-vocab2", "exam-vocab3"]
+    static let moved: Set<String> = ["domain-a", "domain-b", "exam-vocab", "exam-vocab2", "exam-vocab3"]
     private let source: LessonTextSource
     private var memo: TopicCatalog?
 
