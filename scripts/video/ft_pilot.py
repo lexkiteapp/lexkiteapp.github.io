@@ -55,10 +55,13 @@ def prep(a):
         seam, i0, n = best
     elif a.play == 'PING':
         # ping-pong loop (F + reversed F): seam = two adjacent frames -> no crossfade ghost even when the head moves a lot (r1 lô 2: LOOP seam 11-17 MAE ghosted).
-        # export half the loop; pick the half-window that stays closest to the clip's rest pose (median small frame) so the bounce looks like calm motion.
-        n = min(avail, want // 2 + 1); med = np.median(np.stack(S[lead:]), axis=0)
-        sc = [float(np.mean([np.abs(S[i + j] - med).mean() for j in range(0, n, 4)])) for i in range(lead, N - n + 1)]
-        i0 = lead + int(np.argmin(sc)); seam = 0.0
+        # export half the loop. The window must START near the rest pose (median small frame: poster/still side of the bounce) and still CARRY the clip's
+        # action (r2 lô 2: "closest to rest over the whole window" kept only calm smiling and lost the thinking look-up) -> among starts within 30 % of the
+        # best rest distance, take the window with the most motion away from its start; it bounces back at the action's peak.
+        n = min(avail, want // 2 + 1); med = np.median(np.stack(S[lead:]), axis=0); I = list(range(lead, N - n + 1))
+        r0 = [float(np.abs(S[i] - med).mean()) for i in I]; lim = min(r0) * 1.3 + 0.5
+        mo = [float(np.mean([np.abs(S[i + j] - S[i]).mean() for j in range(0, n, 3)])) if r <= lim else -1 for i, r in zip(I, r0)]
+        i0 = I[int(np.argmax(mo))]; seam = 0.0
     else:
         i0, n = lead, min(want, avail); seam = None
     os.makedirs(f'{a.work}/anchor/tools/dl24', exist_ok=True); os.makedirs(f'{a.work}/anchor/green', exist_ok=True)
@@ -198,8 +201,14 @@ def app(a):
     if d1 is not None and d2 is not None:
         mt = sorted(cv2.BFMatcher(cv2.NORM_HAMMING, crossCheck=True).match(d1, d2), key=lambda m: m.distance)[:800]
         if len(mt) >= 12:
-            M, ok = cv2.estimateAffinePartial2D(np.float32([k1[m.queryIdx].pt for m in mt]), np.float32([k2[m.trainIdx].pt for m in mt]), method=cv2.RANSAC, ransacReprojThreshold=2.5)
+            P1, P2 = np.float32([k1[m.queryIdx].pt for m in mt]), np.float32([k2[m.trainIdx].pt for m in mt])
+            M, ok = cv2.estimateAffinePartial2D(P1, P2, method=cv2.RANSAC, ransacReprojThreshold=2.5)
             inl = int(ok.sum()) if ok is not None else 0
+            if M is not None and inl:
+                # static camera -> keep the frame UPRIGHT: drop rotation (a head tilt in frame 0 rotated the whole body + padded corners, lô 2 r2 James),
+                # keep the similarity scale, refit translation on the inliers
+                sc_ = float(np.hypot(M[0, 0], M[1, 0])); k_ = ok.ravel().astype(bool); t_ = (P2[k_] - sc_ * P1[k_]).mean(0)
+                M = np.float32([[sc_, 0, t_[0]], [0, sc_, t_[1]]])
     def bbox_fit(al):   # fallback: head top + shoulder width
         ys, xs = np.where(al > 0.5); y0 = ys.min(); yy = y0 + int(0.62 * (ys.max() - y0)); row = np.where(al[yy] > 0.5)[0]
         return y0, row.min(), row.max()
