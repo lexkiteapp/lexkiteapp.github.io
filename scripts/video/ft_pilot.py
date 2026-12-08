@@ -29,7 +29,13 @@ def decode(p, pix='rgb24'):
     return np.frombuffer(raw, np.uint8).reshape((-1, H, W) if c == 1 else (-1, H, W, 3))
 
 
-def small(f): return cv2.resize(cv2.cvtColor(f, cv2.COLOR_RGB2GRAY), (104, 130), interpolation=cv2.INTER_AREA).astype(np.float32)
+def small(f):
+    g = cv2.resize(cv2.cvtColor(f, cv2.COLOR_RGB2GRAY), (208, 260), interpolation=cv2.INTER_AREA).astype(np.float32)
+    g[:130] *= 2.0   # top half (face: blinks, mouth) weighs double so the loop overlap never pairs open with closed eyes
+    return g
+
+
+XF = 10   # crossfade frames at the loop seam (8-12)
 
 
 def prep(a):
@@ -39,11 +45,13 @@ def prep(a):
     want = int(round(a.app_s * 24)); avail = N - lead
     S = [small(f) for f in R]
     if a.play == 'LOOP':
-        best = None
-        for n in range(max(24, want - 12), min(avail, want + 12) + 1):
-            for i in range(lead, N - n + 1):
-                d = float(np.abs(S[i] - S[i + n - 1]).mean()) if n > 1 else 0.0
-                if best is None or d < best[0]: best = (d, i, n)
+        # export want + XF frames: post crossfades the last XF into the first XF -> delivered loop = want frames, seam = adjacent-frame motion.
+        # pick the window whose overlap pairs (i+j, i+want+j) look most alike (face-weighted), so the blend never ghosts.
+        best = None; n = min(avail, want + XF)
+        for m in range(max(24, n - 12), n + 1):
+            for i in range(lead, N - m + 1):
+                d = float(np.mean([np.abs(S[i + j] - S[i + m - XF + j]).mean() for j in range(XF)]))
+                if best is None or d < best[0]: best = (d, i, m)
         seam, i0, n = best
     else:
         i0, n = lead, min(want, avail); seam = None
@@ -54,7 +62,7 @@ def prep(a):
                           '-an', '-c:v', 'libx264', '-preset', 'slow', '-crf', '4', '-pix_fmt', 'yuv444p', out], stdin=subprocess.PIPE)
     p.stdin.write(np.ascontiguousarray(R[i0:i0 + n]).tobytes()); p.stdin.close(); p.wait()
     adj = float(np.mean([np.abs(S[k] - S[k + 1]).mean() for k in range(i0, i0 + n - 1)]))
-    info = dict(id=a.id, src_frames=N, lead_ref_frames=lead, start=i0, frames=n, secs=round(n / 24, 3), play=a.play, size=[W, H],
+    info = dict(xfade=XF if a.play == 'LOOP' else 0, id=a.id, src_frames=N, lead_ref_frames=lead, start=i0, frames=n, secs=round(n / 24, 3), play=a.play, size=[W, H],
                 seam_mae=None if seam is None else round(seam, 3), adjacent_mae=round(adj, 3))
     json.dump(info, open(f'{a.work}/{a.id}.prep.json', 'w'), indent=1); print(json.dumps(info))
 
@@ -71,14 +79,26 @@ def post(a):
     G = f'{a.work}/anchor/green'; col, msk = f'{G}/kfull_pro/{a.id}.mp4', f'{G}/kmask_pro/{a.id}.mkv'
     os.makedirs(a.out, exist_ok=True)
     F = decode(col); A = decode(msk, 'gray').astype(np.float32) / 255; N = min(len(F), len(A)); H, W = F.shape[1:3]
+    if a.play == 'LOOP' and N > 3 * XF:   # crossfade (premultiplied) last XF frames into the first XF: out = F[XF:N-XF] + blend
+        Fp = F.astype(np.float32) * A[..., None]; body = list(range(XF, N - XF)); oF, oA = [], []
+        for k in body: oF.append(Fp[k]); oA.append(A[k])
+        for j in range(XF):
+            w = (j + 1) / (XF + 1); oF.append(Fp[N - XF + j] * (1 - w) + Fp[j] * w); oA.append(A[N - XF + j] * (1 - w) + A[j] * w)
+        A = np.stack(oA); F = (np.stack(oF) / np.maximum(A, 1e-4)[..., None]).clip(0, 255).astype(np.uint8); N = len(F)
+    # lossless intermediates of exactly what ships (colour FFV1 rgb24, alpha FFV1 gray)
+    col, msk = f'{a.work}/{a.id}-ship.mkv', f'{a.work}/{a.id}-ship-a.mkv'
+    for path_, fmt, data in ((col, 'rgb24', F), (msk, 'gray', (A * 255 + .5).astype(np.uint8))):
+        p = subprocess.Popen(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', fmt, '-s', f'{W}x{H}', '-r', '24', '-i', '-',
+                              '-c:v', 'ffv1', '-level', '3', '-pix_fmt', fmt if fmt == 'gray' else 'bgr0', path_], stdin=subprocess.PIPE)
+        p.stdin.write(np.ascontiguousarray(data).tobytes()); p.stdin.close(); p.wait()
     sc = f'scale={a.w}:{a.h}:flags=lanczos'
-    # alpha WebM (VP9 needs -auto-alt-ref 0 with alpha), 2-pass at target bitrate
-    wb = f'{a.out}/{a.id}.webm'; lg = f'{a.out}/{a.id}-vp9'
-    vf = f'[0:v][1:v]alphamerge,{sc},format=yuva420p'
-    base = ['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', col, '-i', msk, '-filter_complex', vf, '-an', '-c:v', 'libvpx-vp9', '-b:v', f'{a.kbps}k',
-            '-maxrate', f'{int(a.kbps * 1.5)}k', '-bufsize', f'{a.kbps * 2}k', '-auto-alt-ref', '0', '-row-mt', '1', '-deadline', 'good', '-cpu-used', '1',
-            '-g', '240', '-passlogfile', lg]
-    sh(*base, '-pass', '1', '-f', 'webm', '/dev/null'); sh(*base, '-pass', '2', '-metadata:s:v:0', 'alpha_mode=1', wb)
+    # alpha WebM: VP9 constant quality (alpha plane coded too) - lowest CRF whose file is <= --max-kb (target size, not bitrate)
+    wb = f'{a.out}/{a.id}.webm'; vf = f'[0:v][1:v]alphamerge,{sc},format=yuva420p'; crf_used = None
+    for crf in (30, 33, 36, 39, 42, 45):
+        sh('ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', col, '-i', msk, '-filter_complex', vf, '-an', '-c:v', 'libvpx-vp9', '-crf', str(crf), '-b:v', '0',
+           '-auto-alt-ref', '0', '-row-mt', '1', '-deadline', 'good', '-cpu-used', '1', '-g', '240', '-metadata:s:v:0', 'alpha_mode=1', wb)
+        crf_used = crf
+        if os.path.getsize(wb) <= a.max_kb * 1000: break
     # opaque H.264 fallbacks on the app lesson backgrounds (light / dark)
     mp = {}
     for nm, bg in (('light', '0xFFFFFF'), ('dark', '0x0F1A1A')):
@@ -129,16 +149,16 @@ def post(a):
                           '-of', 'json', p, text=True).stdout)
         return dict(kb=round(int(j['format']['size']) / 1000, 1), kbps=round(int(j['format'].get('bit_rate', 0)) / 1000), dur=float(j['format']['duration']),
                     codec=j['streams'][0]['codec_name'], wh=[j['streams'][0]['width'], j['streams'][0]['height']])
-    res = dict(id=a.id, frames=N, webm=pr(wb), mp4_light=pr(mp['light']), mp4_dark=pr(mp['dark']), poster_kb=round(os.path.getsize(po) / 1000, 1),
+    res = dict(id=a.id, frames=N, webm_crf=crf_used, xfade=XF if a.play == 'LOOP' else 0, webm=pr(wb), mp4_light=pr(mp['light']), mp4_dark=pr(mp['dark']), poster_kb=round(os.path.getsize(po) / 1000, 1),
                webm_alpha_decoded=dict(corner_alpha=int(d0[:8, :8, 3].max()), centre_alpha=int(d0[a.h // 2, a.w // 2, 3])),
-               seam_mae_red=round(seam, 3), adjacent_mae_red=round(adj, 3), loop_ok=(a.play != 'LOOP') or seam <= max(2.0, 2.5 * adj))
-    json.dump(res, open(f'{a.out}/{a.id}.json', 'w'), indent=1); print(json.dumps(res))
+               seam_mae_red=round(seam, 3), adjacent_mae_red=round(adj, 3), loop_ok=(a.play != 'LOOP') or seam <= 1.0)
+    json.dump(res, open(f'{a.out}/{a.id}.web.json', 'w'), indent=1); print(json.dumps(res))
 
 
 ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
 p1 = sp.add_parser('prep'); p1.add_argument('src'); p1.add_argument('work'); p1.add_argument('--id', required=True)
 p1.add_argument('--app-s', type=float, required=True); p1.add_argument('--play', default='LOOP')
 p2 = sp.add_parser('post'); p2.add_argument('work'); p2.add_argument('out'); p2.add_argument('--id', required=True); p2.add_argument('--play', default='LOOP')
-p2.add_argument('--w', type=int, default=480); p2.add_argument('--h', type=int, default=600); p2.add_argument('--kbps', type=int, default=450)
+p2.add_argument('--w', type=int, default=480); p2.add_argument('--h', type=int, default=600); p2.add_argument('--kbps', type=int, default=450); p2.add_argument('--max-kb', type=int, default=450)
 a = ap.parse_args()
 prep(a) if a.cmd == 'prep' else post(a)

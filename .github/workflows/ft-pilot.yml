@@ -40,7 +40,7 @@ jobs:
         run: python3 scripts/video/ft_pilot.py prep "ft-pilot/src/$ID.mp4" work --id "$ID" --app-s "$APP" --play "$PLAY"
       - name: Matte (ViTMatte)
         env: { ID: '${{ matrix.c.id }}' }
-        run: python3 scripts/video/matte_pro.py "work/anchor/tools/dl24/$ID.mp4" work/anchor/green --id "$ID" --engine vitmatte
+        run: python3 scripts/video/matte_pro.py "work/anchor/tools/dl24/$ID.mp4" work/anchor/green --id "$ID" --engine vitmatte --spill-hair 14 --edge-pull 0.7
       - name: Edge QA (matte_qa, info)
         env: { ID: '${{ matrix.c.id }}' }
         run: python3 scripts/video/matte_qa.py layer work/anchor/green "$ID" | tee "work/$ID.qa.json" || true
@@ -62,6 +62,8 @@ jobs:
         with: { persist-credentials: false }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }   # r1: runner python had no pillow 11 wheel -> source build failed
       - uses: ./.github/actions/playwright-cache
         with: { browsers: '--with-deps chromium' }
       - name: Playwright
@@ -73,7 +75,7 @@ jobs:
       - name: Alpha in Chromium
         run: |
           node scripts/video/ft_pilot_browser.mjs out
-          pip install -q pillow==11.0.0
+          python3 -m pip install -q pillow==11.0.0
           python3 - <<'PY'
           import json, glob
           from PIL import Image

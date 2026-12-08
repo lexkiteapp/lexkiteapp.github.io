@@ -33,6 +33,7 @@ ap.add_argument('--frames', default='')
 ap.add_argument('--band', type=int, default=6, help='unknown half-width (px) on the body')
 ap.add_argument('--hair-band', type=int, default=12, help='unknown half-width (px) in the hair zone')
 ap.add_argument('--edge-pull', type=float, default=0.0, help='0..1: blend edge-band colour (alpha<0.95) toward the host colour 3-7 px inside (dark knit edges: navy sweater gc8_* failed edge_de 6.2 -> 0.7 fixes, recon unchanged)')
+ap.add_argument('--spill-hair', type=int, default=0, help='px: also despill hair-zone pixels within this distance of the background (key colour seen through curls where alpha ~1; Muse FT001 magenta / FT021 green 8/12)')
 ap.add_argument('--tile', type=int, default=512)
 ap.add_argument('--threads', type=int, default=4)
 ap.add_argument('--crf', type=int, default=6)
@@ -196,6 +197,8 @@ for t in range(N):
     F = np.zeros((H, W, 3), np.float32)
     F[y0:y1, x0:x1] = estimate_foreground_ml(img[y0:y1, x0:x1].astype(np.float64) / 255, al[y0:y1, x0:x1].astype(np.float64)) * 255
     edge = (al > 0.004) & (al < 0.996); band = cv2.dilate(edge.astype(np.uint8), disk(3)) > 0
+    if a.spill_hair > 0:   # hair gaps: key colour shows through curls with alpha ~1 (outside the edge band); Keylight leaves natural hair/skin untouched
+        band |= TRI[t][1] & (cv2.dilate((al < 0.5).astype(np.uint8), disk(a.spill_hair)) > 0) & (al > 0.004)
     F = KV(MR.keylight_spill(KV(F), al, band=band.astype(np.float32)))
     if a.edge_pull > 0:   # 22/10 Part B: dark knit edges keep a lighter/greener rim after ML foreground + Keylight luma add-back
         import matte_qa as MQ
