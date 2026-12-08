@@ -261,6 +261,7 @@ if (!EXT) for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['lig
   } catch (e) { console.warn('⚠ ảnh ôn thẻ lỗi (phụ, không chặn):', e && e.message); }
   // Phiên 5 phút (cờ ses, docs/specs/session-5min.md): #/lesson/go?ses=0 (trước) vs ?ses=1 (sau) – tối đa 24 bước (giới thiệu/ghép/câu hỏi/viết; bấm Tiếp tục hoặc Bỏ qua), chỉ ảnh, lỗi không chặn
   try {
+    const sesErr = e => fs.appendFileSync(`${OUT}/first-lesson.txt`, `PAGEERR ${vn} ${scheme}: ${String(e && (e.stack || e.message) || e).slice(0, 400)}\n`); page.on('pageerror', sesErr);
     for (const on of [0, 1]) {
       await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/'); await page.waitForTimeout(300);
       await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/lesson/go?ses=' + on); await page.waitForTimeout(2500);
@@ -275,6 +276,7 @@ if (!EXT) for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['lig
       }
     }
     await page.evaluate(() => { try { localStorage.removeItem('lk.ses'); } catch (e) {} });
+    page.off('pageerror', sesErr);
   } catch (e) { /* ảnh Phiên là phụ, không chặn */ }
   const list = [...ROUTES.slice(1).map(r => [r, null]), ...STATES];
   for (const [r, st] of list) {
