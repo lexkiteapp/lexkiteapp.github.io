@@ -40,7 +40,7 @@ Bài này gom hơn 30 cặp phổ biến nhất với người học Việt, m�
 
 ## Vì sao có các cặp từ dễ nhầm lẫn trong tiếng Anh
 
-Tiếng Anh vay mượn rất nhiều từ tiếng Latin và tiếng Pháp qua nhiều thời kỳ, nên có những "họ từ" mà các thành viên chỉ khác nhau một hậu tố nhưng đã tách nghĩa (*historic/historical*). Bên cạnh đó, nhiều cặp động từ cổ trong tiếng Anh vốn là một cặp "tự xảy ra" và "làm cho xảy ra" (*rise/raise*, *lie/lay*), và người học dễ trộn chúng vì nghĩa gần nhau.
+Tiếng Anh vay mượn rất nhiều từ tiếng Latin và tiếng Pháp qua nhiều thời kỳ, nên có những "họ từ" mà các thành viên chỉ khác nhau một hậu tố nhưng đã tách nghĩa (*historic/historical*). Bên cạnh đó, nhiều cặp động từ cổ trong tiếng Anh vốn là một cặp "tự xảy ra" và "làm cho xảy ra" (*rise/raise*, *lie/lay*), và người học dễ trộn chúng vì nghĩa gần nhau. Ba từ chỉ số lượng *either*, *neither*, *both* cũng hay bị lẫn, nên anh/chị có thể xem bài [either neither both khác nhau thế nào](/vi/blog/either-neither-both-khac-nhau-the-nao/).
 
 Với người Việt, còn một nguyên nhân nữa: ta thường học từ qua nghĩa tiếng Việt. "Mượn" dịch được cả *borrow* lẫn *lend*; "nói" dịch được *say, tell, speak, talk*; "làm" dịch được cả *make* lẫn *do* ([phân biệt make và do](/vi/blog/phan-biet-make-va-do/)). Khi hai từ tiếng Anh dùng chung một nghĩa tiếng Việt trong sổ tay, não không có lý do gì để phân biệt chúng. Giải pháp là học từ kèm **cấu trúc câu** và **ví dụ**, không chỉ kèm nghĩa. Với các từ chỉ cảm xúc, nhầm lẫn còn nằm ở mức độ mạnh yếu, xem [từ vựng tiếng Anh về cảm xúc](/vi/blog/tu-vung-tieng-anh-ve-cam-xuc/).
 

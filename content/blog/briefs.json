@@ -22202,6 +22202,198 @@
    "cluster": "ielts-vocab-work",
    "role": "pillar",
    "pillar": "ielts-vocabulary-for-work"
+  },
+  {
+   "slug": "participle-clauses",
+   "keyword": "participle clauses",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 7 (08/12/2026): -ing and -ed participle clauses: same-subject rule, time/reason/result use, reduced relative clauses, perfect participle, dangling participle mistakes, formal writing/IELTS use. Original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "participle",
+   "cluster": "participle",
+   "role": "pillar",
+   "pillar": "participle-clauses"
+  },
+  {
+   "slug": "menh-de-phan-tu-ing-ed",
+   "keyword": "mệnh đề phân từ",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 7 (08/12/2026): mệnh đề phân từ (V-ing/V-ed) cho người Việt: rút gọn mệnh đề, cùng chủ ngữ, lỗi phân từ treo; viết riêng, khác bài en.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "participle",
+   "cluster": "participle",
+   "role": "pillar",
+   "pillar": "menh-de-phan-tu-ing-ed"
+  },
+  {
+   "slug": "ielts-reading-multiple-choice-questions",
+   "keyword": "ielts reading multiple choice",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "reading"
+   ],
+   "shots": [
+    "reading",
+    "goal"
+   ],
+   "routes": [
+    "/#/reading",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 7 (08/12/2026): IELTS Reading multiple choice: single vs multi-answer, distractor types (too extreme, partly true, not mentioned), locating evidence, time per question hedged, original practice passage snippet written by you; no band promises; not copying Cambridge materials.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-reading-mc",
+   "cluster": "ielts-reading-mc",
+   "role": "pillar",
+   "pillar": "ielts-reading-multiple-choice-questions"
+  },
+  {
+   "slug": "ielts-reading-cau-hoi-trac-nghiem",
+   "keyword": "ielts reading trắc nghiệm",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "reading"
+   ],
+   "shots": [
+    "reading",
+    "goal"
+   ],
+   "routes": [
+    "/#/reading",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 7 (08/12/2026): IELTS Reading dạng trắc nghiệm (multiple choice): dạng đáp án, bẫy hay gặp, tìm bằng chứng, quản lý thời gian (hedge), đoạn mẫu tự viết; không hứa band. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-reading-mc",
+   "cluster": "ielts-reading-mc",
+   "role": "pillar",
+   "pillar": "ielts-reading-cau-hoi-trac-nghiem"
+  },
+  {
+   "slug": "ielts-vocabulary-for-travel-and-tourism",
+   "keyword": "ielts vocabulary for travel and tourism",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "vocabulary"
+   ],
+   "shots": [
+    "phrases",
+    "write"
+   ],
+   "routes": [
+    "/#/phrases",
+    "/#/write"
+   ],
+   "angle": "SEO batch 7 (08/12/2026): IELTS travel and tourism topic vocabulary: collocations for Speaking Part 1-3 and Task 2 (mass tourism, impact on culture, budget travel), original sentences, traps (trip/journey/travel, tour/excursion), no copied word lists, no band promises.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-vocab-travel",
+   "cluster": "ielts-vocab-travel",
+   "role": "pillar",
+   "pillar": "ielts-vocabulary-for-travel-and-tourism"
+  },
+  {
+   "slug": "tu-vung-ielts-chu-de-du-lich",
+   "keyword": "từ vựng ielts chủ đề du lịch",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "tu-vung"
+   ],
+   "shots": [
+    "phrases",
+    "write"
+   ],
+   "routes": [
+    "/#/phrases",
+    "/#/write"
+   ],
+   "angle": "SEO batch 7 (08/12/2026): từ vựng IELTS chủ đề du lịch: cụm từ cho Speaking và Task 2, câu mẫu tự viết, bẫy trip/journey/travel, không chép danh sách, không hứa band. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-vocab-travel",
+   "cluster": "ielts-vocab-travel",
+   "role": "pillar",
+   "pillar": "tu-vung-ielts-chu-de-du-lich"
+  },
+  {
+   "slug": "either-neither-both-none",
+   "keyword": "either neither both",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 7 (08/12/2026): either/neither/both/none/all: agreement with verbs, either...or / neither...nor / both...and, of + pronoun, double negatives, mistakes. Do not duplicate subject-verb-agreement deeply (link it). Original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "either-neither",
+   "cluster": "either-neither",
+   "role": "pillar",
+   "pillar": "either-neither-both-none"
+  },
+  {
+   "slug": "either-neither-both-khac-nhau-the-nao",
+   "keyword": "either neither both khác nhau",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 7 (08/12/2026): either/neither/both cho người Việt: 'cả hai', 'không cái nào', 'một trong hai' dễ lẫn; cấu trúc, phủ định kép, lỗi hay gặp. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "either-neither",
+   "cluster": "either-neither",
+   "role": "pillar",
+   "pillar": "either-neither-both-khac-nhau-the-nao"
   }
  ]
 }

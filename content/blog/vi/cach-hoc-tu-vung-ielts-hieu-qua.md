@@ -24,7 +24,7 @@ Trước khi vào các bước, hãy nhìn ba nguyên nhân phổ biến nhất 
 - **Học từ trần trụi.** Biết *impact* nghĩa là "tác động" nhưng không biết nói *have an impact on*, nên khi viết lại thành *impact to* hay *make impact*.
 - **Không có lịch ôn.** Não người quên rất nhanh trong vài ngày đầu. Không ôn đúng lúc thì công học coi như mất.
 
-Ba lỗi này gợi ý luôn lời giải: chọn từ vừa sức, học theo cụm và ngữ cảnh, ôn có hệ thống. Bảy bước dưới đây chỉ là cách sắp xếp ba nguyên tắc đó thành thói quen hằng ngày. Với những từ nghe giống nhau hoặc nghĩa gần nhau, hãy tách riêng thành từng cặp, như trong bài [các cặp từ dễ nhầm lẫn](/vi/blog/cac-cap-tu-de-nham-lan-trong-tieng-anh/). Với những từ nghe giống nhau hoặc nghĩa gần nhau, hãy tách riêng thành từng cặp, như trong bài [các cặp từ dễ nhầm lẫn](/vi/blog/cac-cap-tu-de-nham-lan-trong-tieng-anh/).
+Ba lỗi này gợi ý luôn lời giải: chọn từ vừa sức, học theo cụm và ngữ cảnh, ôn có hệ thống. Bảy bước dưới đây chỉ là cách sắp xếp ba nguyên tắc đó thành thói quen hằng ngày. Với những từ nghe giống nhau hoặc nghĩa gần nhau, hãy tách riêng thành từng cặp, như trong bài [các cặp từ dễ nhầm lẫn](/vi/blog/cac-cap-tu-de-nham-lan-trong-tieng-anh/). Với những từ nghe giống nhau hoặc nghĩa gần nhau, hãy tách riêng thành từng cặp, như trong bài [các cặp từ dễ nhầm lẫn](/vi/blog/cac-cap-tu-de-nham-lan-trong-tieng-anh/). Muốn áp dụng ngay vào một chủ đề, hãy thử [từ vựng IELTS chủ đề du lịch](/vi/blog/tu-vung-ielts-chu-de-du-lich/) cho Speaking và Task 2.
 
 ## Cách học từ vựng IELTS theo 7 bước
 

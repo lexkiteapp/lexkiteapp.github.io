@@ -51,7 +51,7 @@ Nếu chỉ nhớ một điều về **các dạng câu hỏi IELTS Reading**, h
 
 {{diagram: d1 | Gom các dạng theo kỹ năng; cách làm dạng này thường dùng được cho dạng bên cạnh}}
 
-Academic và General Training dùng cùng các kiểu nhiệm vụ, chỉ khác bài đọc. Trong một nhóm câu hỏi, thứ tự câu thường đi theo thứ tự thông tin trong bài, trừ Matching Headings và một vài dạng nối, nơi thứ tự có thể khác.
+Academic và General Training dùng cùng các kiểu nhiệm vụ, chỉ khác bài đọc. Trong một nhóm câu hỏi, thứ tự câu thường đi theo thứ tự thông tin trong bài, trừ Matching Headings và một vài dạng nối, nơi thứ tự có thể khác. Riêng nhóm chọn đáp án, anh/chị nên xem cách loại phương án nhiễu trong bài [IELTS Reading trắc nghiệm](/vi/blog/ielts-reading-cau-hoi-trac-nghiem/).
 
 ## Đọc yêu cầu trước khi đọc bài
 
