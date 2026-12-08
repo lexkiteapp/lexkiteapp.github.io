@@ -264,10 +264,7 @@
     ls('daySess', d.id);
     if (nx.tap) { mark(d.key, nx.k); finishIf(find(d.id)); }
     else if (nx.ext) ls('dayExt', JSON.stringify({ id: d.key, k: nx.k, c: nx.ext, base: today()[nx.ext] || 0, day: Core.todayKey() }));
-    if (!(first && d.n === 1 && nx.k === 'learn')) return App.replaceHash(nx.href); // d.n = 1: đứng ở đầu lộ trình (đã kiểm tra trình độ xếp cao hơn → bài thường)
-    App.flFirst = d.id;
-    // bài đầu 3 phút: nạp gói firstlesson trước (lỗi mạng → bài thường)
-    const tok = App.routeToken(); App.need('firstlesson').catch(() => {}).then(() => { if (!App.routeStale(tok)) App.replaceHash(nx.href); });
+    App.replaceHash(nx.href);
   }
 
   // Hàng "Ngày n · a/b" nằm trên main nên bị đầu trang dính che (audit 6/12 "Day 1 · 1/6" bị che ở Từ của tôi/Thống kê/Lỗi sai): trang có thanh hub → nhập thành chip của hàng chip
