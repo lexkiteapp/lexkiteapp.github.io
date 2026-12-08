@@ -32,6 +32,7 @@ Mục lục mọi tài liệu: `docs/README.md`. Lịch sử/chi tiết cũ: `do
 - Antigravity nhận/trả việc qua `docs/agents/BOARD.md`; phiên chính nghiệm thu (diff, test, chạy thật, soi alt) rồi cherry-pick/gộp TAY (không merge nhánh cũ – xem §8).
 - Báo cáo của agent khác chỉ là báo cáo → tự kiểm (diff, test, live). Dừng thật: `stop_session`. Hết hạn mức giữa chừng: nhắn agent làm tiếp, không chạy lại từ đầu.
 - Grep tính năng cũ trong `web/js` trước khi viết mới (Streak Freeze từng bị viết trùng).
+- **Đỏ lặp (8/12, `plans/ci-repeat-fail.md`)**: cùng một cổng đỏ lần 2 trên cùng PR → dừng push. Lần sửa thứ 3 do model mạnh hơn một bậc làm (Haiku → Sonnet → Opus → Fable): đọc log gốc, ghi nguyên nhân một dòng vào PR, chạy preflight xanh rồi mới push. Không sửa bằng cách nới cổng.
 
 ## 2. Repo, remote, ship
 - **Ruleset main (26316463):** gộp khi `required-gate` xanh; cấm force-push/xoá; bot đẩy qua khoá deploy + `[skip ci]` – `docs/CI-RUNNERS.md` › required-gate.
@@ -47,6 +48,7 @@ Mục lục mọi tài liệu: `docs/README.md`. Lịch sử/chi tiết cũ: `do
 - Trước ship: `npm test` (= `scripts/test/suite.txt`, test mới thêm 1 dòng ở đó; hoặc test liên quan khi có file dở của luồng khác) + `node scripts/test/infra-check.mjs` (mọi dịch vụ/host/Worker/kho mới ở `infra/resources.json`).
 - Bản xấu / mất dữ liệu: `docs/ROLLBACK.md` mục 0 (`bash scripts/ops/rollback-pages.sh` → `git revert`; D1 Time Travel; bản mã hoá trên Kho Drive). Mỗi push `main` được gắn tag `prod-…` + smoke tự động (prod-release.yml); KHÔNG tự rollback – cần chủ OK.
 - **Trước MỖI lần push: `npm run prepush`** (tự dựng lại required-gate, path-mix, confidence, extension/app + kiểm vi-lint, docs-budget, infra, ext-sync) rồi commit file được dựng lại. 26/10 Prod release đỏ 5 lần vì quên đúng các bước này.
+- **`npm run preflight`** (khi có – brief PF1 ở `plans/ci-repeat-fail.md`): kiểm chỉ-đọc ≤ 90 s theo tệp đã đổi (nhánh cũ so main, YAML workflow, zizmor, size-budget, test liên quan). Chưa xanh thì không push.
 - Sau ship: kiểm LIVE (lexkite.com, API 403 với người lạ…). Báo anh ngắn gọn bằng tiếng Việt.
 - Bản sinh NATIVE (`scripts/native/gen.mjs`: native/shared/gen, native/ios|android generated, web/data/*-pack*.json): trên PR `gen.mjs --check` + `native-m2-vectors` DỰNG LẠI từ nguồn PR rồi kiểm nội dung (thiếu bản dịch, schema, sanity), KHÔNG so byte với bản commit → PR không cần commit chúng; bot `gen-sync` commit sau gộp, trên main/push so byte nghiêm ngặt (`--strict` ép trên PR). Tệp rác `*.json-e`/`.bak`: `scripts/test/stray-files.mjs` (dùng `sed -i.bak … && rm`, không `sed -i -e`).
 - `extension/app` + gói dịch `web/js/i18n`/`pn-*` KHÔNG commit trong PR (bot `gen-sync`; `regen-conflicts.mjs --strip`). `node scripts/test/ext-dict-i18n.mjs all` vẽ #/dict/<từ> bằng add-on thật ở 14 ngôn ngữ (Google trả tiếng Việt + bộ nhớ đệm cũ) và chặn mọi chữ Việt; nghĩa từ điển cho người dùng không-vi luôn theo chuỗi giao diện → en (dictionary.js: `wantVi`/`forLang`, bộ nhớ đệm `_ml`).
