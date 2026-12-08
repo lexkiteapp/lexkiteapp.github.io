@@ -234,10 +234,15 @@ def app(a):
     ey0, ey1, ex0, ex1 = int(OH * .15), int(OH * .27), int(OW * .3), int(OW * .7)
     def dist(fp, aw):
         D_ = np.abs(fp + 128 * (1 - aw[..., None]) - Sg); return float(D_[: OH // 2].mean() + 3 * D_[ey0:ey1, ex0:ex1].mean())
-    d = [dist(fp, aw) for fp, aw in W0]; k0 = int(np.argmin(d)) if a.play in ('LOOP', 'PING') else 0
+    d = [dist(fp, aw) for fp, aw in W0]
+    # eyes OPEN test on the frame itself (r4: distance alone still chose a shut-eye frame): contrast (std of luma) in the eye band; candidates = top 40 %
+    def eye_open(fp, aw):
+        g_ = (fp + 128 * (1 - aw[..., None]))[ey0:ey1, ex0:ex1].mean(2); return float(g_.std())
+    eo = np.array([eye_open(fp, aw) for fp, aw in W0]); okk = eo >= np.percentile(eo, 60)
+    k0 = int(np.argmin([x if o else 1e9 for x, o in zip(d, okk)])) if a.play in ('LOOP', 'PING') else 0
     W0 = W0[k0:] + W0[:k0]; a0 = W0[0][1]
     iou = float(((a0 > 0.5) & (Sm > 0.5)).sum() / max(1, ((a0 > 0.5) | (Sm > 0.5)).sum()))
-    os.makedirs(a.out, exist_ok=True); res = dict(id=a.id, person=a.person, state=a.state, still=os.path.basename(a.still), start_frame=k0, still_mae=round(d[k0], 2), align=how, inliers=inl, scale=round(scale, 4), iou_vs_still=round(iou, 4), frames=N, size=[OW, OH], themes={})
+    os.makedirs(a.out, exist_ok=True); res = dict(id=a.id, person=a.person, state=a.state, still=os.path.basename(a.still), start_frame=k0, still_mae=round(d[k0], 2), eye_open=round(float(eo[k0]), 2), eye_open_p50=round(float(np.median(eo)), 2), align=how, inliers=inl, scale=round(scale, 4), iou_vs_still=round(iou, 4), frames=N, size=[OW, OH], themes={})
     Sp = cv2.resize(S[..., :3].astype(np.float32) * Sa[..., None], (OW, OH), interpolation=cv2.INTER_AREA)
     for th, hx in (('light', a.light), ('dark', a.dark)):
         B = hexrgb(hx)
