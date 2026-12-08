@@ -1,7 +1,7 @@
 /* 📘 Cách dùng từ – #/usage (trang chính + chuyên mục ?c=prep|verb|adv|struct|pair) và #/usage/<từ hoặc mã cấu trúc>.
  * Mỗi từ: từ loại & họ từ · giới từ đi kèm · mẫu động từ · trạng từ (dạng, vị trí) · cấu trúc câu · từ dễ nhầm · collocation · văn phong ·
  * lỗi hay gặp ❌/✅ · bài ngữ pháp liên quan · luyện nhanh 3–5 câu (ChoiceKit) · lưu cụm vào sổ · nghe (TTS). Từ chưa có dữ liệu → trang dự phòng.
- * Bộ máy & dữ liệu: web/js/usage-core.js (LK_USAGE), web/js/usage/*.js (tải theo nhóm, App.need('uP'…)), chỉ mục web/js/usage-index.js.
+ * Bộ máy & dữ liệu: web/js/usage-core.js (LK_USAGE), web/cpack/usage/*.js (tải theo nhóm, App.need('uP'…)), chỉ mục web/js/usage-index.js.
  * Ghi chú soạn tiếng Việt + tiếng Anh: giao diện tiếng Việt/tiếng Anh hiện đúng bản; ngôn ngữ khác → bản tiếng Việt qua contentTranslate
  * (cụm tiếng Anh bọc translate="no" nên không bị dịch), chưa dịch xong thì ẩn, quá 3,5 s thì hiện bản tiếng Anh – không bao giờ lộ tiếng Việt. */
 (function () {

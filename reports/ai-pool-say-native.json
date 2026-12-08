@@ -1,10 +1,10 @@
 {
  "job": "say-native",
- "at": "2026-12-06T21:59:24.950Z",
+ "at": "2026-12-07T22:04:35.305Z",
  "used": {
   "lexai": 0,
   "gc": 0,
-  "cf2": 240,
+  "cf2": 242,
   "cfLeak": 0,
   "cf2Dead": [],
   "gem": 0,
@@ -27,7 +27,7 @@
    "bad": 0
   },
   "cf2|@cf/meta/llama-3.3-70b-instruct-fp8-fast": {
-   "ok": 3,
+   "ok": 4,
    "fail": 0,
    "bad": 0
   }

@@ -17,8 +17,8 @@ let n = 0, fails = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log
 const ctx = { self: {} }; ctx.self = ctx; vm.createContext(ctx);
 const run = f => vm.runInContext(fs.readFileSync(f, 'utf8'), ctx, { filename: f });
 run('web/js/verbs-core.js'); run('web/js/usage-core.js');
-const FILES = fs.readdirSync('web/js/usage').filter(f => f.endsWith('.js')).sort();
-FILES.forEach(f => run('web/js/usage/' + f));
+const FILES = fs.readdirSync('web/cpack/usage').filter(f => f.endsWith('.js')).sort();
+FILES.forEach(f => run('web/cpack/usage/' + f));
 const U = ctx.LK_USAGE, V = ctx.LK_VERBS;
 const VI = /[àáạảãâầấậẩẫăằắặẳẵèẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i;
 const errs = [];

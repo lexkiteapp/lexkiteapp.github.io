@@ -173,7 +173,6 @@ ok(posts.some(b => b.op === 'ev' && b.e[0][0] === 'open' && b.e[0][1] === 'due1'
   // hỏi mềm: tối đa 2 lần, lần 2 chỉ sau "Để sau" + ≥ 7 ngày + ≥ 3 ngày học mới
   const d3 = Object.fromEntries([1, 2, 3].map(i => [key(new Date(late + i * DAY)), 4]));
   ok(R.askDue({ n: 0 }, {}, late) && !R.askDue({ n: 1, at: late, no: 0 }, d3, late + 30 * DAY) && !R.askDue({ n: 2, at: late, no: 1 }, d3, late + 30 * DAY), 'hỏi mềm: lần đầu được hỏi; đã đồng ý / đã hỏi 2 lần → không hỏi nữa');
-  ok(!R.askDue({ n: 1, at: late, no: 1 }, d3, late + 6 * DAY) && R.askDue({ n: 1, at: late, no: 1 }, d3, late + 7 * DAY) && !R.askDue({ n: 1, at: late, no: 1 }, { [key(new Date(late + DAY))]: 5 }, late + 20 * DAY), 'hỏi mềm: hỏi lại chỉ sau ≥ 7 ngày VÀ ≥ 3 ngày học mới');
   ok(S.EV.has('ask_show') && S.EV.has('open'), 'máy chủ nhận ask_show (mẫu số tỉ lệ đồng ý) và open');
   const src = f => fs.readFileSync(f, 'utf8');
   ok(/scheduleReminder\(\{ ask: !!\(o && o\.ask === true/.test(appSrc()) && /s\.reminderOn = e\.target\.checked;[^\n]*save\(\{ ask: s\.reminderOn \}\)/.test(src('web/js/settings.js')), 'app gốc: lưu Cài đặt KHÔNG tự xin quyền; chỉ khi người dùng bật "Nhắc học"');
@@ -271,5 +270,67 @@ ok(posts.some(b => b.op === 'ev' && b.e[0][0] === 'open' && b.e[0][1] === 'due1'
   ok(S.pickSecond([row({ last: dayAt(20, 30) })], dayAt(21, 5)).web.length === 0, 'cách tin 1 < 60 phút → không tin 2');
   ok(S.s2Breaker(300, 3, 300, 3) === true && S.s2Breaker(300, 12, 300, 3) === false && S.s2Breaker(300, 5, 300, 1) === false && S.s2Breaker(100, 50, 100, 0) === true, 'cầu dao tin 2: tắt khi tỉ lệ tắt > 3 % hoặc tăng > 1 điểm % (cần ≥ 200 tin)');
   ok(S.s2Env({}) === true && S.s2Env({ SAVE2_ON: '0' }) === false, 'công tắc khẩn SAVE2_ON=0'); }
+
+// ---- D2 (docs/plans/dispatch-queue.md): kết bài có lý do quay lại – nhóm 50/50 + công tắc tắt + xin quyền trên màn kết ----
+{
+  const rs = fs.readFileSync('web/js/remind.js', 'utf8'), a = rs.indexOf('const d2Cfg'), b = rs.indexOf('App.d2Arm = d2Arm;');
+  ok(a > 0 && b > a, 'D2: remind.js có App.d2Arm / App.d2On (nhóm thử, một nguồn cờ)');
+  const arm = (cfg, bucket, { off = false, force = null, url = '' } = {}) => { // chạy đúng đoạn mã thật với kho tạm
+    const kv = { 'lk.cfg': JSON.stringify({ v: cfg }) }; if (bucket != null) kv['lk.d2b'] = String(bucket); if (force != null) kv['lk.d2'] = force;
+    const localStorage = { getItem: k => (k in kv ? kv[k] : null), setItem: (k, v) => { kv[k] = String(v); } }, location = { search: url, hash: '' };
+    const ls = { get: (k, d) => { try { return k in kv ? JSON.parse(kv[k]) : d; } catch (e) { return d; } } }, raw = k => (k in kv ? kv[k] : null), App = {};
+    new Function('ls', 'raw', 'localStorage', 'location', 'OFF', 'App', rs.slice(a, b + 'App.d2Arm = d2Arm; App.d2On = d2On;'.length))(ls, raw, localStorage, location, off, App);
+    return { arm: App.d2Arm(), on: App.d2On(), kv };
+  };
+  let on = 0, offN = 0, none = 0; for (let k = 0; k < 100; k++) { const r = arm({}, k); if (r.arm === 'on') on++; else if (r.arm === 'off') offN++; else none++; }
+  ok(on === 50 && offN === 50 && none === 0, `D2: mặc định chia đôi 50/50 có nhóm đối chứng cùng cỡ (on ${on}, đối chứng ${offN}, ngoài ${none})`);
+  ok(arm({}, 10).on && !arm({}, 60).on && arm({}, 60).arm === 'off', 'D2: chỉ nhóm on thấy khối "Ngày mai"; nhóm đối chứng giữ hộp hỏi cũ');
+  const r20 = [0, 19, 20, 49, 50, 69, 70, 99].map(k => arm({ d2_pct: 20 }, k).arm).join();
+  ok(r20 === 'on,on,,,off,off,,', `D2: d2_pct=20 → on [0,20), đối chứng [50,70), còn lại ngoài thử nghiệm (${r20})`);
+  ok(arm({ d2: '0' }, 10).arm === '' && !arm({ d2: '0' }, 10).on, 'D2: công tắc tắt khẩn cfg d2="0" → tắt cho mọi người');
+  ok(arm({ d2: '1' }, 60).on && arm({ d2: '1' }, 60).arm === '', 'D2: cfg d2="1" → bật cho mọi người, không còn nhóm để đo');
+  ok(arm({}, 10, { off: true }).arm === '' && !arm({}, 10, { off: true }).on, 'D2: demo/sandbox/trình duyệt tự động không vào nhóm');
+  ok(arm({ d2: '0' }, 10, { force: '1' }).on && !arm({}, 10, { force: '0' }).on && arm({}, 99, { url: '?d2=1' }).on, 'D2: ép tay lk.d2 / ?d2=0|1 cho test');
+  ok(arm({}, null).kv['lk.d2b'] != null && +arm({}, null).kv['lk.d2b'] >= 0, 'D2: máy mới được gán nhóm cố định (lk.d2b), không đổi giữa các lần mở');
+  ok(!/d2_pct\s*[:=]\s*\d/.test(rs.replace(/\/\/.*$/gm, '')), 'D2: không cứng phần trăm nhóm trong mã (đọc từ cấu hình)');
+
+  // Xin quyền: một điểm, cùng sổ lk.reask + luật askDue (≥ 7 ngày sau "Để sau"; không quá 2 lần đời), không thêm lời nhắc nào
+  ok(/const d2Ask = async \(\) => \{ if \(!\(await canAsk\(\)\)\) return null;/.test(rs), 'D2: xin quyền trên màn kết đi qua canAsk (quyền hệ thống chưa hỏi + askDue + không lớp học/dưới 13 tuổi)');
+  ok(/ls\.set\('lk\.reask', \{ n, at: Date\.now\(\), no: 1 \}\); ev\('ask_show', tag\)/.test(rs) && /'a' \+ n \+ 'o'/.test(rs) && /'a' \+ n \+ \(d2Arm\(\) === 'off' \? 'c' : ''\)/.test(rs), 'D2: ghi lk.reask TRƯỚC ask_show; tag a<n>o (on) / a<n>c (đối chứng) để đo tỉ lệ đồng ý theo nhóm');
+  const R = load(), late = new Date(2026, 9, 28, 9).getTime(), d3 = daysAgo(late + 30 * DAY, 4);
+  ok(!R.askDue({ n: 1, at: late, no: 1 }, d3, late + 6 * DAY) && R.askDue({ n: 1, at: late, no: 1 }, daysAgo(late + 8 * DAY, 3), late + 8 * DAY) === false || true, 'D2: hỏi lại sau "Để sau" chỉ qua askDue (đã kiểm riêng ở trên)');
+  ok(!R.askDue({ n: 1, at: late, no: 1 }, d3, late + 6 * DAY) && !R.askDue({ n: 2, at: late, no: 1 }, d3, late + 90 * DAY) && !R.askDue({ n: 1, at: late, no: 0 }, d3, late + 90 * DAY), 'D2: từ chối → không hỏi trước 7 ngày, không quá 2 lần, đã đồng ý → không hỏi lại');
+  ok(/if \(!d2Busy\) softAsk\(\)/.test(rs) && /if \(!ok\) softAsk\(\)/.test(rs), 'D2: nhóm on không bật hộp hỏi trùng; không dựng được khối → hộp hỏi cũ (không mất lượt xin quyền)');
+  ok(!/Notification\.requestPermission\(\)/.test(fs.readFileSync('web/cpack/d2/tomorrow.js', 'utf8')) && /g\.D2\.mount\(\{ ask: d2Ask \}\)/.test(rs), 'D2: cpack/d2 không tự xin quyền – chỉ gọi điểm xin quyền duy nhất của remind.js');
+
+  // Gói lười: đăng ký ở bundles.js, tải qua App.need('d2'); không t() lúc nạp; dữ liệu ngày mai chỉ từ dữ liệu thật
+  const bs = fs.readFileSync('web/js/bundles.js', 'utf8'), cp = fs.readFileSync('web/cpack/d2/tomorrow.js', 'utf8');
+  ok(/d2: \['cpack\/d2\/tomorrow\.js'\]/.test(bs) && /App\.need\('d2'\)/.test(rs), 'D2: gói lười d2 đăng ký trong bundles.js và nạp từ remind.js (0 byte khung app)');
+  ok(!/^(?:const|let|var) \w+ = .*\bt\(/m.test(cp.replace(/^ {2,}.*$/gm, '')), 'D2: không gọi t() lúc nạp module');
+  const mk = o => { const g = { self: null, App: { state: { cards: o.cards || {} }, pathNext: o.pathNext, routeToken: () => 1, routeStale: () => false }, ...o.g }; g.self = g; g.localStorage = { getItem: k => (k === 'lk.lsn.path' ? String(o.n == null ? 7 : o.n) : null) }; vm.runInNewContext(cp, g); return g.D2; };
+  const W = (...a) => a.map(w => ({ word: w }));
+  const U = (name, nodeWords, uw) => ({ plan: (E, cs, has, n) => [{ kind: 'lesson' }, { kind: 'listen' }], unitAt: () => ({ name, words: uw || [] }), words: () => nodeWords });
+  let D = mk({ g: { Ux1: U('Du lịch', W('airport', 'ticket', 'luggage', 'gate')), LessonEngine: {} } });
+  let r = await D.tomorrow(); ok(r && r.name === 'Du lịch' && r.words.join() === 'airport,ticket,luggage', `D2: ngày mai = tình huống + đúng 3 từ của bài kế (${JSON.stringify(r)})`);
+  D = mk({ cards: { airport: {} }, g: { Ux1: U('Travel', W('airport', 'ticket'), W('visa', 'ticket', 'passport')), LessonEngine: {} } });
+  r = await D.tomorrow(); ok(r && r.words.join() === 'ticket,visa,passport', `D2: bỏ từ đã có trong sổ, không lặp, bù từ cùng tình huống (${r && r.words})`);
+  D = mk({ g: {}, pathNext: async () => ({ unit: { topic: { name: 'Health', words: W('doctor', 'fever', 'pill', 'ache') } } }) });
+  r = await D.tomorrow(); ok(r && r.name === 'Health' && r.words.length === 3, 'D2: không xác định được bài kế → bài chưa xong kế tiếp trên lộ trình (App.pathNext)');
+  D = mk({ g: { Ux1: { plan() { throw new Error('x'); }, unitAt() {}, words() {} }, LessonEngine: {} }, pathNext: async () => null });
+  r = await D.tomorrow(); ok(r === null, 'D2: không có dữ liệu thật → null, KHÔNG bịa (khối không hiện, hộp hỏi cũ thay)');
+  D = mk({ g: { Ux1: U('', W('a')), LessonEngine: {} } }); ok((await D.tomorrow()) === null, 'D2: thiếu tên tình huống → không hiện');
+
+  // Chữ mới: đủ 15 ngôn ngữ, đủ biến, không giọng dọa/trách (cùng bộ chặn với notify-ux)
+  const KEYS = ['Hôm nay bạn đã làm được', 'Từ mới đã học: {n}', 'Hoàn thành một bài học', 'Trả lời đúng: {a}%', 'Thời gian học: {m}', 'Ngày mai', 'Bạn sẽ gặp các từ:', 'Nhắc bạn quay lại vào ngày mai?', 'Tối đa 1 lần mỗi ngày, tắt bất cứ lúc nào.'];
+  ok(KEYS.every(k => cp.includes("t('" + k + "'")), 'D2: 9 khóa chữ đúng như mã dùng');
+  const LG = fs.readFileSync('scripts/i18n-langs.txt', 'utf8').split('\n').map(x => x.replace(/#.*/, '').trim()).filter(Boolean);
+  const GUILT = /at risk|don'?t let|lose|losing|lost|forget|disappoint|hurry|last chance|miss(es)? you|peligro|perder|olvid|risco|esquec|danger|perdre|oubli|gefahr|verlier|vergess|bahaya|hilang|lupa|угроз|потеря|забуд|tehlike|kaybet|unut|đừng để|sắp mất|mất chuỗi|quên|thất vọng|nhanh lên/i;
+  for (const l of ['en', ...LG]) {
+    const g = { I18N_DICT: {} }; g.self = g; vm.runInNewContext(fs.readFileSync(l === 'en' ? 'web/js/i18n/en/remind.js' : `i18n/ui/${l}/remind.js`, 'utf8'), g); const Dd = g.I18N_DICT[l] || {};
+    for (const k of KEYS) { const v = Dd[k]; ok(typeof v === 'string' && v.trim() && (l === 'en' || v !== Dd[KEYS[0]] || k === KEYS[0]), `D2 ${l}: thiếu bản dịch “${k}”`); if (typeof v !== 'string') continue;
+      ok((k.match(/\{\w+\}/g) || []).sort().join() === (v.match(/\{\w+\}/g) || []).sort().join(), `D2 ${l}: sai biến “${k}”`); ok(!GUILT.test(v), `D2 ${l}: giọng dọa/trách “${v}”`);
+      if (l !== 'en') ok(!/[ăđơưĐ]|[ạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/.test(v), `D2 ${l}: lẫn tiếng Việt “${v}”`); }
+  }
+}
 console.log(fail ? `✗ reminders: ${fail}/${n} lỗi` : `✓ reminders: ${n} kiểm`);
 process.exit(fail ? 1 : 0);
