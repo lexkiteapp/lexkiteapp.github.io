@@ -429,7 +429,7 @@
   // 🎞️ Bước xem video: gói lvideo + manifest chỉ tải khi bước này mở
   const deco = it => { if (L.v2 && window.LessonEx && L.sh) LessonEx.decorate(it, { title: TITLE(it), short: L.sh.short, img: imgUrl }); }; // chip + tiêu đề thẻ theo bước (không để chữ của câu trước)
   function intro(it) { // 🕔 giới thiệu 1 từ (không chấm): từ + nghĩa trong thẻ đề, câu mẫu bên dưới → Tiếp tục
-    const c = it.card, m = nativeMean(c) || c.vi || '';
+    const c = it.card, m = nativeMean(c) || meanOf(c);
     $('#lsnBub').innerHTML = esc(c.word) + (m ? ST.lsnSub(m, '') : '');
     deco(it);
     $('#lsnBody').innerHTML = c.ex ? ST.lsnSent(esc(c.ex)) : '';
