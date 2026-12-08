@@ -20,7 +20,7 @@ concurrency: { group: video-web, cancel-in-progress: false }
 jobs:
   web:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'cancelled'
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}   # faster-whisper (cổng CU1) chung nhóm runner với Playwright – ci-policy luật 14
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
