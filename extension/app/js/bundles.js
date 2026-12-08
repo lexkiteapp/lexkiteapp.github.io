@@ -160,7 +160,7 @@
     lfx: ['js/i18n/en/lfx.js', 'js/choice-kit.js', 'js/lesson-fx.js'],
     adoffer: ['js/i18n/en/adoffer.js', 'js/ad-offers.js'], // 🎁 Cơ hội 2 · x2 XP ở thẻ kết quả (docs/ADS.md §1c)
     i18nx: ['structs', 'toefl', 'league', 'call', 'handoff'].map(n => `js/i18n/en/${n}.js`), // chuỗi giao diện trang tải lười (xem App.need)
-    i18nl: ['verbs', 'exams', 'skills', 'lazyui'].map(n => `js/i18n/en/${n}.js`), // chuỗi Chia động từ/Sửa ngữ pháp, đề thi, Ngữ pháp/Speaking/Phát âm (ra khỏi en.js 27/10; add-on không cần nên tách khỏi i18nx)
+    i18nl: ['verbs', 'exams', 'skills', 'lazyui', 'writecheck'].map(n => `js/i18n/en/${n}.js`), // chuỗi Chia động từ/Sửa ngữ pháp, đề thi, Ngữ pháp/Speaking/Phát âm (ra khỏi en.js 27/10; add-on không cần nên tách khỏi i18nx)
     readingv2: ['js/i18n/en/lazyui.js', 'js/st/v2/reading-list.js', 'js/reading-hub.js'], // 📖 Bài đọc IELTS (Stitch v2), nạp khi vào #/reading
     roleplayv2: ['js/i18n/en/lazyui.js', 'js/st/v2/roleplay-list.js', 'js/st/v2/roleplay-brief.js', 'js/roleplay-hub.js'], // 🎭 Hội thoại đóng vai (Stitch v2: danh sách + brief), nạp khi vào #/roleplay
     listenv2: ['js/i18n/en/lazyui.js', 'js/st/v2/listen-hub.js', 'js/listen-hub.js'], // 🎧 Luyện nghe IELTS (Stitch v2), nạp khi vào #/listening
