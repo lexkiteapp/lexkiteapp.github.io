@@ -91,6 +91,10 @@ Diễn cảnh (paused): `lesson5.py`, `qa5.py`, `gen_lessons.py`, … – `docs/
 - Giao diện `web/js/admin-clips.js`: lưới ảo hóa (thẻ cao cố định, < 300 nút DOM), chọn nhiều O(1), thanh thao tác sticky, tác vụ dang dở tiếp tục được (localStorage). Ngân sách hiệu năng: `scripts/test/clips-perf.mjs` (CI `clips-perf.yml`); logic: `scripts/test/clip-bulk.mjs`.
 - Phân phối nhiều kênh (22/10/2026): `/api/distribution` + `_distribution.js` (định tuyến luật đầu tiên thắng + dự phòng, hạn mức/ngày, giãn cách, khung giờ theo múi giờ kênh, jitter ±20 phút, chống trùng tiêu đề/bìa, không lặp mẫu liền kề), D1 `yt_chan_cfg` / `yt_rules` / `yt_plan`; gói đăng hiện kênh + giờ; sync báo `wrong-channel`; kênh tự tạm dừng khi sync gặp forbidden/revoked hoặc ≥ 5 lần tải lỗi (cảnh báo ở status.alerts). Phân loại: `_taxonomy.js` (một nguồn), loại nội dung short/long/podcast ở `_clip_logic.js`. Chưa làm: giao diện tab "Kênh & phân phối", vai trò embed/social + metadata viral, facade nhúng nhẹ.
 
+## Soát lô manifest + gỡ xuất bản (CU2, 08/12/2026)
+- `node scripts/video/web-manifest.mjs check <lô.json>` (chỉ đọc; lỗi → thoát 1): schema, id/slug trùng `web/data/videos.json`, URL ngoài `media.lexkite.com`, score < 90, trần lô (> 10 mục khi mới < 10 mục thật; tổng > 50). `apply <lô.json>` cùng kiểm rồi ghi, chỉ chạy khi `$CI`.
+- `unpublish <id> --reason "…"` bỏ mục khỏi `videos.json` và ghi `content/video/web/retired.json` (media giữ nguyên, `updated` không đổi); `restore <id>` đưa về đúng chỗ cũ, byte như trước. Test: `scripts/test/video-manifest.mjs`.
+
 ## 9. Luật dựng, QA, tách nền, Kling (chuyển nguyên văn từ METHODS 27/10)
 - Mọi lớp chữ phải có hộp bố cục & bị QA kiểm; điểm tự chấm cao ≠ khung đúng → luôn soi khung/tờ ảnh ghép.
 - ffmpeg: luôn `-nostdin`; `alimiter level=0`; tone −60 dB ở 0 s.
