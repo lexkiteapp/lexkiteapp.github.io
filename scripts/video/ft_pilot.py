@@ -213,12 +213,12 @@ def app(a):
     d = [float(np.abs(fp + 128 * (1 - aw[..., None]) - Sg)[: OH // 2].mean()) for fp, aw in W0]; k0 = int(np.argmin(d)) if a.play == 'LOOP' else 0
     W0 = W0[k0:] + W0[:k0]; a0 = W0[0][1]
     iou = float(((a0 > 0.5) & (Sm > 0.5)).sum() / max(1, ((a0 > 0.5) | (Sm > 0.5)).sum()))
-    os.makedirs(a.out, exist_ok=True); res = dict(id=a.id, person=a.person, start_frame=k0, still_mae=round(d[k0], 2), align=how, inliers=inl, scale=round(scale, 4), iou_vs_still=round(iou, 4), frames=N, size=[OW, OH], themes={})
+    os.makedirs(a.out, exist_ok=True); res = dict(id=a.id, person=a.person, state=a.state, still=os.path.basename(a.still), start_frame=k0, still_mae=round(d[k0], 2), align=how, inliers=inl, scale=round(scale, 4), iou_vs_still=round(iou, 4), frames=N, size=[OW, OH], themes={})
     Sp = cv2.resize(S[..., :3].astype(np.float32) * Sa[..., None], (OW, OH), interpolation=cv2.INTER_AREA)
     for th, hx in (('light', a.light), ('dark', a.dark)):
         B = hexrgb(hx)
         fr = [(fp + B * (1 - aw[..., None])).clip(0, 255).astype(np.uint8) for fp, aw in W0]
-        mp = f'{a.out}/{a.person}-idle-{th}.mp4'; crf_used = None
+        mp = f'{a.out}/{a.person}-{a.state}-{th}.mp4'; crf_used = None
         for crf in (22, 24, 26, 28, 30, 32):
             p = subprocess.Popen(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{OW}x{OH}', '-r', '24', '-i', '-',
                                   '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-an', '-c:v', 'libx264', '-preset', 'veryslow', '-crf', str(crf),
@@ -226,7 +226,7 @@ def app(a):
                                   '-movflags', '+faststart', mp], stdin=subprocess.PIPE)
             p.stdin.write(np.ascontiguousarray(np.stack(fr)).tobytes()); p.stdin.close(); p.wait(); crf_used = crf
             if os.path.getsize(mp) <= a.max_kb * 1000: break
-        po = f'{a.out}/{a.person}-idle-{th}.webp'
+        po = f'{a.out}/{a.person}-{a.state}-{th}.webp'
         cv2.imwrite(po, cv2.cvtColor(fr[0], cv2.COLOR_RGB2BGR), [cv2.IMWRITE_WEBP_QUALITY, 84])
         dec = sh('ffmpeg', '-nostdin', '-v', 'error', '-i', mp, '-frames:v', '1', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-').stdout
         d0 = np.frombuffer(dec, np.uint8).reshape(OH, OW, 3).astype(np.float32)
@@ -241,8 +241,8 @@ def app(a):
         ed = fr[0].copy(); e = cv2.Canny((Sm > 0.5).astype(np.uint8) * 255, 50, 150) > 0; ed[e] = [255, 0, 0]
         strip = np.hstack([fr[k] for k in np.linspace(0, N - 1, 6).astype(int)])
         top = np.hstack([st, fr[0], bl, ed]); strip = cv2.resize(strip, (top.shape[1], int(strip.shape[0] * top.shape[1] / strip.shape[1])))
-        cv2.imwrite(f'{a.out}/{a.person}-align-{th}.png', cv2.cvtColor(np.vstack([top, strip]), cv2.COLOR_RGB2BGR))
-    json.dump(res, open(f'{a.out}/{a.person}-idle.json', 'w'), indent=1); print(json.dumps(res))
+        cv2.imwrite(f'{a.out}/{a.person}-{a.state}-align-{th}.png', cv2.cvtColor(np.vstack([top, strip]), cv2.COLOR_RGB2BGR))
+    json.dump(res, open(f'{a.out}/{a.person}-{a.state}.json', 'w'), indent=1); print(json.dumps(res))
 
 
 ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
@@ -252,6 +252,6 @@ p2 = sp.add_parser('post'); p2.add_argument('work'); p2.add_argument('out'); p2.
 p2.add_argument('--w', type=int, default=480); p2.add_argument('--h', type=int, default=600); p2.add_argument('--kbps', type=int, default=450); p2.add_argument('--max-kb', type=int, default=450)
 p3 = sp.add_parser('app'); p3.add_argument('work'); p3.add_argument('out'); p3.add_argument('--id', required=True); p3.add_argument('--person', required=True)
 p3.add_argument('--still', required=True); p3.add_argument('--play', default='LOOP'); p3.add_argument('--ow', type=int, default=360); p3.add_argument('--max-kb', type=int, default=230)
-p3.add_argument('--light', default='#FBF7F1'); p3.add_argument('--dark', default='#091416')
+p3.add_argument('--state', default='idle'); p3.add_argument('--light', default='#FBF7F1'); p3.add_argument('--dark', default='#091416')
 a = ap.parse_args()
 {'prep': prep, 'post': post, 'app': app}[a.cmd](a)
