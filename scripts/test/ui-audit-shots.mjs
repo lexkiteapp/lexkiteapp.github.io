@@ -262,7 +262,7 @@ if (!EXT) for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['lig
   // Phiên 5 phút (cờ ses, docs/specs/session-5min.md): #/lesson/go?ses=0 (trước) vs ?ses=1 (sau) – tối đa 24 bước (giới thiệu/ghép/câu hỏi/viết; bấm Tiếp tục hoặc Bỏ qua), chỉ ảnh, lỗi không chặn
   try {
     const sesErr = e => fs.appendFileSync(`${OUT}/first-lesson.txt`, `PAGEERR ${vn} ${scheme}: ${String(e && (e.stack || e.message) || e).slice(0, 400)}\n`); page.on('pageerror', sesErr);
-    for (const [on, solve] of [[0, false], [1, true]]) { // ses=1: tự giải ghép cặp (chụp match_done) rồi đi tiếp tới Giới thiệu/Viết
+    for (const [on, solve] of [[1, true], [0, false]]) { // ses=1 TRƯỚC: lượt đầu xong bài sẽ đẩy lộ trình sang nút kế (có thể là 'listen' – Phiên không áp dụng); ses=1 tự giải ghép cặp (match_done) rồi đi tiếp tới Giới thiệu/Viết
       await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/'); await page.waitForTimeout(300);
       await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/lesson/go?ses=' + on); await page.waitForTimeout(2500);
       let same = 0, prevTxt = '';
