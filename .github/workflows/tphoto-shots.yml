@@ -1,0 +1,38 @@
+# 🖼️ Ảnh trước/sau giáo viên ảnh (Hôm nay, bài học, buổi học, Cài đặt). Nhánh artifact-only tphoto-shots* (không PR). Hermetic. Artifact 7 ngày.
+name: tphoto shots
+on:
+  workflow_dispatch:
+  push:
+    branches: ['tphoto-shots*']
+permissions:
+  contents: read
+  actions: write
+  checks: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
+  cancel-in-progress: false
+jobs:
+  shots:
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: ./.github/actions/playwright-cache
+        with: { browsers: '--with-deps chromium' }
+      - name: Playwright
+        run: |
+          npm i --no-save --no-audit --no-fund playwright@1.48.2
+          bash scripts/ci/pw-install.sh --with-deps chromium
+      - uses: ./.github/actions/apt
+        with: { packages: imagemagick fonts-noto-color-emoji fonts-noto-core }
+      - name: Chụp trước/sau
+        run: |
+          node scripts/i18n-pack.mjs >/dev/null   # gói dịch chạy KHÔNG commit trong PR → dựng lại từ i18n/ui để ảnh ar/… ra đúng tiếng
+          git worktree add -q /tmp/before origin/main
+          node scripts/test/tphoto-shots.mjs web /tmp/before/web out/tphoto-shots
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: tphoto-shots, path: out/tphoto-shots, retention-days: 7 }
