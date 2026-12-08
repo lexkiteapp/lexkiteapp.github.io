@@ -5,5 +5,6 @@
 "Làm bài 5 câu để cứu chuỗi":"5問のレッスンで連続記録を救おう",
 "Nghe và chọn hình đúng":"音声を聞いて正しい絵を選んでください",
 "Viết một câu với “{w}”":"「{w}」を使って1文書こう",
+"Viết một câu với “{w}” và “{v}”":"「{w}」と「{v}」を使って1文書こう",
 });
 })(typeof self !== 'undefined' ? self : this);

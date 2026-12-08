@@ -5,5 +5,6 @@
 "Làm bài 5 câu để cứu chuỗi":"Kerjakan pelajaran 5 soal untuk menyelamatkan streak",
 "Nghe và chọn hình đúng":"Dengarkan dan pilih gambar yang benar",
 "Viết một câu với “{w}”":"Tulis satu kalimat dengan “{w}”",
+"Viết một câu với “{w}” và “{v}”":"Tulis satu kalimat dengan “{w}” dan “{v}”",
 });
 })(typeof self !== 'undefined' ? self : this);
