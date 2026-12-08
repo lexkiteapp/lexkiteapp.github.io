@@ -35,6 +35,8 @@ These questions are not testing what you know about the topic. They test whether
 
 When you are stuck between False and Not Given, ask:
 
+The Yes/No version asks about the writer's opinion rather than facts, and it is covered in [IELTS Reading Yes/No/Not Given](/en/blog/ielts-reading-yes-no-not-given/).
+
 > **"Can I point to words in the passage that make this statement impossible?"**
 
 - If you can underline a phrase that contradicts it, the answer is **False**.

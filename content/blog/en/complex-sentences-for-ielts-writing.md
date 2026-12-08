@@ -53,6 +53,8 @@ Notice the crucial difference: a compound sentence balances two equally weighted
 
 Examiners look for a versatile repertoire of clause architectures. Relying exclusively on *"Although X, Y"* or *"Because X, Y"* throughout an essay demonstrates limited range. Rotate across the following four primary architectures.
 
+Once these four types feel natural, [inversion in English](/en/blog/inversion-in-english/) adds a formal pattern that suits a few carefully chosen sentences.
+
 | Complex Structure | Primary Subordinating Mechanism | Exemplary Academic Application |
 |---|---|---|
 | **1. Adverbial Clauses** | Concession (*although, whereas*), condition (*if, provided that*), reason (*since, as*) | *While urban density presents logistical hurdles, it facilitates efficient public transit.* |
@@ -64,6 +66,8 @@ Examiners look for a versatile repertoire of clause architectures. Relying exclu
 Concessive sentences are essential for balanced argumentative essays because they allow you to acknowledge an opposing viewpoint before establishing your own counter-argument:
 - *Although opponents argue that space exploration is a frivolous expenditure, satellite telemetry provides indispensable climate data.*
 - *Whereas traditional classroom instruction requires physical attendance, digital learning platforms offer temporal and geographic flexibility.*
+
+The grammar and punctuation of these concession words is explained step by step in [although, despite, in spite of and however](/en/blog/although-despite-in-spite-of-however/).
 
 Punctuation rule: When the dependent adverbial clause begins the sentence, place a comma after it. When the dependent clause follows the main clause, no comma is usually required (*Satellite telemetry provides indispensable data although opponents argue space exploration is frivolous*).
 
