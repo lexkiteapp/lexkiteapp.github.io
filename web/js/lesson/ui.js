@@ -427,9 +427,11 @@
   }
 
   // 🎞️ Bước xem video: gói lvideo + manifest chỉ tải khi bước này mở
+  const deco = it => { if (L.v2 && window.LessonEx && L.sh) LessonEx.decorate(it, { title: TITLE(it), short: L.sh.short, img: imgUrl }); }; // chip + tiêu đề thẻ theo bước (không để chữ của câu trước)
   function intro(it) { // 🕔 giới thiệu 1 từ (không chấm): từ + nghĩa trong thẻ đề, câu mẫu bên dưới → Tiếp tục
     const c = it.card, m = nativeMean(c) || c.vi || '';
     $('#lsnBub').innerHTML = esc(c.word) + (m ? ST.lsnSub(m, '') : '');
+    deco(it);
     $('#lsnBody').innerHTML = c.ex ? ST.lsnSent(esc(c.ex)) : '';
     const foot = $('#lsnFoot'); foot.className = 'lsn-foot';
     foot.innerHTML = `<div><button class="btn lg" id="lsnPl" type="button" aria-label="${esc(t('Nghe'))}">🔊</button><span class="grow"></span><button class="btn primary lg" id="lsnGo">${t('Tiếp tục')}</button></div>`;
@@ -437,7 +439,7 @@
     $('#lsnGo').onclick = () => { if (!L || L.dead || L.sess.cur !== it) return; L.sess.answer(true); next(); };
   }
   function write(it) { // 🕔 Viết 1 câu với từ vừa học: bỏ qua được, không trừ điểm
-    $('#lsnBub').textContent = TITLE(it);
+    $('#lsnBub').textContent = TITLE(it); deco(it);
     $('#lsnBody').innerHTML = ST.lsnIn(t('Câu của bạn')) + (it.sent ? `<p class="small">${esc(it.sent)}</p>` : '');
     const foot = $('#lsnFoot'); foot.className = 'lsn-foot';
     foot.innerHTML = `<div><button class="btn lg" id="lsnSk" type="button">${t('Bỏ qua')}</button><span class="grow"></span><button class="btn primary lg" id="lsnGo">${t('Xong')}</button></div>`;
