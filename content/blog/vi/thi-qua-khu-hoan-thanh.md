@@ -133,6 +133,8 @@ Khi cần đoán một việc đã xảy ra trước đó mà không có bằng 
 
 Hai cấu trúc này gần như luôn cần quá khứ hoàn thành.
 
+Từ loại 3, anh/chị có thể đi tiếp sang [câu điều kiện hỗn hợp](/vi/blog/cau-dieu-kien-hon-hop/), nơi mệnh đề if ở quá khứ còn kết quả ở hiện tại.
+
 **Câu tường thuật.** Khi động từ tường thuật ở quá khứ, câu trực tiếp ở quá khứ đơn hoặc hiện tại hoàn thành thường được lùi một thì:
 
 - *"I have never ridden a motorbike."* → *He said he had never ridden a motorbike.*

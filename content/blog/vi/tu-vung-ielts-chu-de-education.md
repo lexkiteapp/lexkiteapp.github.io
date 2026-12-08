@@ -82,6 +82,8 @@ Câu mẫu: *In rural areas, a teacher shortage often means one underpaid teache
 
 Có từ rồi, bạn cần ý để gắn từ vào. Dưới đây là bốn tình huống đề hay gặp, mỗi tình huống có hai hướng lập luận ngắn gọn. Hãy dùng chúng như "khung xương" và tự đắp thêm ví dụ.
 
+Đề về trẻ em và màn hình hay quảng cáo trong trường học dùng nhóm từ ở bài [truyền thông và quảng cáo](/vi/blog/tu-vung-ielts-chu-de-truyen-thong-quang-cao/).
+
 **1. Đại học có nên miễn phí?**
 - Ủng hộ: mở rộng cơ hội cho học sinh nghèo, tăng nguồn nhân lực trình độ cao, giảm gánh nặng nợ vay. *Free tuition would widen access to tertiary education for talented students from low-income families.*
 - Phản đối: tốn ngân sách, có thể làm giảm chất lượng nếu trường quá tải. *Without extra funding, universities might become overcrowded and teaching quality could decline.*

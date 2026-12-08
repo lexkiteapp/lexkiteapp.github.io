@@ -127,6 +127,8 @@ If you are still unsure about the relation between the past simple and the prese
 
 Two grammar patterns rely on the past perfect, and both show up often in exams and emails.
 
+If you want the next step after the third conditional, [mixed conditionals](/en/blog/mixed-conditionals/) show how a past event can change a present result.
+
 **Reported speech.** When a past simple or present perfect statement is reported after a past reporting verb, the tense usually moves back one step:
 
 - *"I have never seen the sea."* → *She said she had never seen the sea.*

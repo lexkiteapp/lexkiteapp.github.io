@@ -91,6 +91,8 @@ The conclusion repeats your answer in fresh words and reminds the reader of the 
 - **Problem–solution:** Body 1 for problems (or causes), Body 2 for solutions that answer those problems one by one.
 - **Two-part:** Body 1 answers question one, Body 2 answers question two.
 
+Questions that ask two separate things need their own plan, which we cover in [how to answer two-part questions in Task 2](/en/blog/ielts-writing-task-2-two-part-questions/).
+
 ## How to plan in five minutes
 
 Five minutes of planning feels expensive when the clock is running, yet it usually saves more time than it costs, because you never stop mid-essay wondering what to say next.

@@ -100,6 +100,8 @@ Useful language to know: *opposite*, *next to*, *beside*, *in front of*, *behind
 
 These tasks ask for facts. Predict the word type, then listen for the answer near the key words of the question. Take care with plurals (*machine* versus *machines*) and with singular versus plural agreement. Check the word limit again before you move on.
 
+Our dedicated page on [IELTS Listening sentence completion](/en/blog/ielts-listening-sentence-completion/) breaks this type down with a step-by-step routine.
+
 ## Common traps across all types
 
 | Trap | What happens | Fix |

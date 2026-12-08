@@ -75,6 +75,8 @@ A correctly heard answer spelled wrongly is marked wrong. Common losses include 
 
 Many learners hear *two bag* or *the main cause* and write exactly that, missing an *-s* that is barely audible. If the grammar of the sentence or the context requires a plural, check it. This is particularly important for speakers of languages without plural endings, such as Chinese, Japanese, Thai or Vietnamese. Short final sounds are often swallowed in fast speech; the guide to [connected speech](/en/blog/connected-speech-in-english/) explains why.
 
+Endings matter most when you fill a gap in a sentence, a skill we practise in [sentence completion](/en/blog/ielts-listening-sentence-completion/).
+
 ### 7. If you miss one, let it go immediately
 
 Each question has its own place in the recording. Spending ten seconds worrying about question 14 is how you miss 15 and 16 as well. Leave a mark, follow the next question, and make a sensible guess at the end. There is no penalty for a wrong answer, so never leave a gap.

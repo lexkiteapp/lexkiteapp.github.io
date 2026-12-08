@@ -124,6 +124,8 @@ Gạch nhẹ các đáp án đã loại ngay trên đề để khỏi phải đ�
 
 Ai cũng có lúc lỡ. Điều quan trọng là bảo vệ câu kế tiếp. Nếu thấy người nói đã chuyển sang ý mới, hãy khoanh đáp án đoán tốt nhất cho câu vừa lỡ rồi nhìn thẳng sang câu sau, vì băng không dừng chờ ai.
 
+Với dạng cần tự viết đáp án, cách xử lý được nói ở bài [điền vào câu](/vi/blog/ielts-listening-dien-vao-cau/).
+
 Đoán là chấp nhận được, bởi thông thường không bị trừ điểm khi sai, còn để trống thì chắc chắn không có điểm. Ở bài thi trên giấy, cuối bài có ít phút chép đáp án, độ dài ghi rõ trong hướng dẫn hôm thi. Hãy dùng thời gian đó để kiểm tra mỗi đáp án trắc nghiệm là một chữ cái rõ ràng.
 
 Kỹ năng đọc nhanh để tìm ý cũng được rèn ở dạng khác, ví dụ [IELTS Reading Yes/No/Not Given](/vi/blog/ielts-reading-yes-no-not-given-meo-lam-bai/). Hai thói quen giúp ích. Một là liếc câu kế tiếp trong lúc người nói kết thúc chủ đề trước. Hai là giữ tay luôn động: ghi nhanh từ viết tắt như *5.30* bên lề, rồi đổi thành chữ cái sau.

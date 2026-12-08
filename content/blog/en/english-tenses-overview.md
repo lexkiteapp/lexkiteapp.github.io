@@ -75,6 +75,8 @@ Three habits will save you a lot of trouble. Check the **subject** (third person
 
 **Past simple: V2 (or V-ed).** Use it for finished actions at a finished time. *We moved house in March.* *She called me twice yesterday.* *I didn't see the message.* Signals: yesterday, last week, in 2019, two days ago, when I was a child.
 
+Once these past forms feel secure, you can try [mixed conditionals](/en/blog/mixed-conditionals/), where a past tense and a present result share one sentence.
+
 **Past continuous: was/were + V-ing.** Use it for an action in progress at a past moment, or for the background to a shorter event. *At eight o'clock I was cooking.* *The phone rang while we were having dinner.* Signals: while, as, at that time, all morning.
 
 **Past perfect: had + V3.** Use it for the earlier of two past events. *When we arrived, the film had already started.* *She was tired because she hadn't slept.* Signals: already, just, before, by the time, after.

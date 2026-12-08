@@ -22778,6 +22778,198 @@
    "cluster": "ielts-crime",
    "role": "pillar",
    "pillar": "ielts-vocabulary-for-crime-and-law"
+  },
+  {
+   "slug": "mixed-conditionals",
+   "keyword": "mixed conditionals",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 10 (08/12/2026): Mixed conditionals: past condition/present result and present condition/past result, forms, time-mixing logic, 'if I were you' contrast, common errors, original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "mixed-cond",
+   "cluster": "mixed-cond",
+   "role": "pillar",
+   "pillar": "mixed-conditionals"
+  },
+  {
+   "slug": "cau-dieu-kien-hon-hop",
+   "keyword": "câu điều kiện hỗn hợp",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 10 (08/12/2026): Viết riêng cho người Việt: câu điều kiện hỗn hợp, nối quá khứ với hiện tại, công thức, lỗi hay gặp; ví dụ tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "mixed-cond",
+   "cluster": "mixed-cond",
+   "role": "pillar",
+   "pillar": "mixed-conditionals"
+  },
+  {
+   "slug": "ielts-writing-task-2-two-part-questions",
+   "keyword": "ielts writing task 2 two part questions",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "writing"
+   ],
+   "shots": [
+    "write",
+    "goal"
+   ],
+   "routes": [
+    "/#/write",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 10 (08/12/2026): IELTS Writing Task 2 two-question prompts: reading the two questions, planning one body paragraph per question, thesis answering both, original sample prompt and outline; no band promises.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-two-part",
+   "cluster": "ielts-two-part",
+   "role": "pillar",
+   "pillar": "ielts-writing-task-2-two-part-questions"
+  },
+  {
+   "slug": "ielts-writing-task-2-dang-hai-cau-hoi",
+   "keyword": "ielts writing task 2 dạng hai câu hỏi",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "writing"
+   ],
+   "shots": [
+    "write",
+    "goal"
+   ],
+   "routes": [
+    "/#/write",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 10 (08/12/2026): Viết riêng cho người Việt: Task 2 dạng hai câu hỏi, đọc đề, lập dàn ý mỗi câu một đoạn, luận điểm trả lời cả hai; đề và dàn ý mẫu tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-two-part",
+   "cluster": "ielts-two-part",
+   "role": "pillar",
+   "pillar": "ielts-writing-task-2-two-part-questions"
+  },
+  {
+   "slug": "ielts-listening-sentence-completion",
+   "keyword": "ielts listening sentence completion",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "listening"
+   ],
+   "shots": [
+    "listening",
+    "goal"
+   ],
+   "routes": [
+    "/#/listening",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 10 (08/12/2026): IELTS Listening sentence completion: predicting word type, word limit, spelling and plurals, paraphrase signals, own short script; no band promises; no copied Cambridge.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-listening-sc",
+   "cluster": "ielts-listening-sc",
+   "role": "pillar",
+   "pillar": "ielts-listening-sentence-completion"
+  },
+  {
+   "slug": "ielts-listening-dien-vao-cau",
+   "keyword": "ielts listening hoàn thành câu",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "listening"
+   ],
+   "shots": [
+    "listening",
+    "goal"
+   ],
+   "routes": [
+    "/#/listening",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 10 (08/12/2026): Viết riêng cho người Việt: Listening điền vào câu, đoán loại từ, giới hạn số từ, chính tả và số nhiều, tín hiệu diễn đạt lại; script mẫu tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-listening-sc",
+   "cluster": "ielts-listening-sc",
+   "role": "pillar",
+   "pillar": "ielts-listening-sentence-completion"
+  },
+  {
+   "slug": "ielts-vocabulary-for-media-and-advertising",
+   "keyword": "ielts vocabulary for media and advertising",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "vocabulary"
+   ],
+   "shots": [
+    "goal",
+    "reading"
+   ],
+   "routes": [
+    "/#/goal",
+    "/#/reading"
+   ],
+   "angle": "SEO batch 10 (08/12/2026): IELTS vocabulary for media and advertising: collocations (target audience, mass media), pros/cons phrasing, word families, original sample sentences, no band promises.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-media",
+   "cluster": "ielts-media",
+   "role": "pillar",
+   "pillar": "ielts-vocabulary-for-media-and-advertising"
+  },
+  {
+   "slug": "tu-vung-ielts-chu-de-truyen-thong-quang-cao",
+   "keyword": "từ vựng ielts chủ đề truyền thông quảng cáo",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "vocabulary"
+   ],
+   "shots": [
+    "goal",
+    "reading"
+   ],
+   "routes": [
+    "/#/goal",
+    "/#/reading"
+   ],
+   "angle": "SEO batch 10 (08/12/2026): Viết riêng cho người Việt: từ vựng IELTS chủ đề truyền thông và quảng cáo, collocation, họ từ, câu mẫu tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-media",
+   "cluster": "ielts-media",
+   "role": "pillar",
+   "pillar": "ielts-vocabulary-for-media-and-advertising"
   }
  ]
 }
