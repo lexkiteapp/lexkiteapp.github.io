@@ -75,6 +75,8 @@ Three habits will save you a lot of trouble. Check the **subject** (third person
 
 **Past simple: V2 (or V-ed).** Use it for finished actions at a finished time. *We moved house in March.* *She called me twice yesterday.* *I didn't see the message.* Signals: yesterday, last week, in 2019, two days ago, when I was a child.
 
+Once these past forms feel secure, you can try [mixed conditionals](/en/blog/mixed-conditionals/), where a past tense and a present result share one sentence.
+
 **Past continuous: was/were + V-ing.** Use it for an action in progress at a past moment, or for the background to a shorter event. *At eight o'clock I was cooking.* *The phone rang while we were having dinner.* Signals: while, as, at that time, all morning.
 
 **Past perfect: had + V3.** Use it for the earlier of two past events. *When we arrived, the film had already started.* *She was tired because she hadn't slept.* Signals: already, just, before, by the time, after.
@@ -140,6 +142,8 @@ If events are told in the order they happened, the past simple is enough: *She o
 ## Tenses in other structures
 
 Tenses do not live alone. The passive uses the same tenses with *be* plus V3: *The report was finished yesterday; the bridge is being repaired.* Our guide to [the passive voice](/en/blog/passive-voice-in-english/) shows each one. Questions and negatives need the right auxiliary (*do, does, did, have, will*), covered in [how to form questions in English](/en/blog/how-to-form-questions-in-english/). Modal verbs add meaning on top of the base verb: [modal verbs such as can, could, should and must](/en/blog/modal-verbs-can-could-should-must/) rarely change with tense, but their perfect forms look back: *you should have called.* Verbs that follow other verbs choose between -ing and to: see [gerunds and infinitives](/en/blog/gerunds-and-infinitives/).
+
+Speculating about the past without a tense of its own is a separate skill, covered in [modals of deduction](/en/blog/modals-of-deduction/).
 
 ## Common mistakes in one list
 

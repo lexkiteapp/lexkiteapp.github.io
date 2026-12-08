@@ -93,6 +93,8 @@ Trong thực tế, phương án nhiễu thường rơi vào vài mẫu dưới �
 | Đúng một nửa | Vế đầu khớp, vế sau thêm ý lạ | Cả hai vế đều có trong bài? | Đọc hết phương án rồi mới chốt |
 | Lạc câu hỏi | Khớp bài nhưng trả lời việc khác | Câu hỏi hỏi lý do, kết quả hay thái độ? | Đối chiếu lại với câu hỏi |
 
+Dạng trắc nghiệm ở phần nghe có bẫy khác hẳn, được phân tích trong bài [IELTS Listening câu hỏi trắc nghiệm](/vi/blog/ielts-listening-cau-hoi-trac-nghiem/).
+
 ## Ví dụ: một đoạn văn, hai câu hỏi
 
 Đoạn văn dưới đây do chúng tôi viết cho bài này. Đọc một lần, tự làm hai câu rồi hãy xem phân tích.

@@ -126,6 +126,8 @@ Lưu ý: phủ định của *must* khi suy đoán là ***can't***, không phả
 
 Nhóm này kết hợp rất tốt với câu điều kiện loại 3. Ôn lại trong [bài câu điều kiện](/vi/blog/cau-dieu-kien-trong-tieng-anh/).
 
+Muốn luyện sâu cách chọn giữa must have, might have và can't have, anh/chị xem bài [suy đoán với must have, might have, can't have](/vi/blog/suy-doan-voi-must-have-might-have-cant-have/).
+
 ## Động từ khuyết thiếu trong IELTS
 
 Trong Writing Task 2, động từ khuyết thiếu giúp bạn nêu ý kiến thận trọng, một đặc điểm của văn học thuật: *This policy **may** reduce traffic, but it **could** also hurt small businesses.* Đây là kỹ thuật hedging, có phân tích chi tiết trong [bài hedging trong academic writing](/vi/blog/hedging-trong-academic-writing/).

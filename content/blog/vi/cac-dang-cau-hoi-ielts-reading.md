@@ -79,6 +79,8 @@ Bạn chọn một hoặc nhiều đáp án trong danh sách. Đáp án sai thư
 
 Hai dạng này kiểm tra khả năng so sánh ý chính xác. Ranh giới quan trọng nhất là False (bài nói ngược lại) và Not Given (bài không đề cập). Phương pháp đầy đủ có trong bài [True False Not Given: cách phân biệt False và Not Given](/vi/blog/ielts-reading-true-false-not-given/). Yes/No/Not Given làm tương tự nhưng hỏi về quan điểm và nhận định của tác giả, không phải sự kiện.
 
+Chiến thuật chi tiết cho phiên bản hỏi ý kiến nằm trong bài [mẹo làm Yes/No/Not Given](/vi/blog/ielts-reading-yes-no-not-given-meo-lam-bai/).
+
 ## Matching Headings
 
 Với dạng này, bạn chọn tiêu đề phù hợp nhất cho mỗi đoạn. Đọc câu đầu và câu cuối để lấy ý chính, rồi so với danh sách. Có tiêu đề quá hẹp, có tiêu đề quá rộng, và vài tiêu đề dùng chung một từ với bài nhưng lệch ý. Bài [Matching Headings](/vi/blog/ielts-reading-matching-headings/) hướng dẫn cách tránh bẫy chi tiết.

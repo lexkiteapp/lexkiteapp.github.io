@@ -56,6 +56,8 @@ The first day you hear is wrong. Listen for correction signals such as *actually
 
 The question says *cost*; the speaker says *it'll set you back*. The question says *most popular*; the speaker says *the one people go for most*. Before the recording starts, think of one or two ways each key word might be expressed. A wide vocabulary helps directly here; the free [topic vocabulary lists](/en/vocabulary/) cover the settings Parts 1 and 2 love (accommodation, travel, health, work). It is also why a regular routine like the one in [how to learn IELTS vocabulary](/en/blog/how-to-learn-ielts-vocabulary/) pays off in Listening too.
 
+Paraphrase is the main reason wrong options look tempting, and [IELTS Listening multiple choice questions](/en/blog/ielts-listening-multiple-choice-questions/) shows how to sort distractors from the real answer.
+
 ### 4. Train numbers and spelled names separately
 
 Part 1 almost always contains spelled names, addresses, phone numbers or prices. These are easy marks if you have practised and painful losses if you have not.
@@ -72,6 +74,8 @@ A correctly heard answer spelled wrongly is marked wrong. Common losses include 
 ### 6. Watch plurals and word endings
 
 Many learners hear *two bag* or *the main cause* and write exactly that, missing an *-s* that is barely audible. If the grammar of the sentence or the context requires a plural, check it. This is particularly important for speakers of languages without plural endings, such as Chinese, Japanese, Thai or Vietnamese. Short final sounds are often swallowed in fast speech; the guide to [connected speech](/en/blog/connected-speech-in-english/) explains why.
+
+Endings matter most when you fill a gap in a sentence, a skill we practise in [sentence completion](/en/blog/ielts-listening-sentence-completion/).
 
 ### 7. If you miss one, let it go immediately
 

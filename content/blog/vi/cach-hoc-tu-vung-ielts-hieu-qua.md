@@ -48,6 +48,8 @@ Với mỗi từ, ghi ít nhất ba thứ: nghĩa, một câu ví dụ, và mộ
 
 Khi tự đặt câu, bạn buộc não xử lý từ ở mức sâu hơn so với chỉ đọc nghĩa. Đây cũng là lý do câu ví dụ do chính bạn viết thường dễ nhớ hơn câu chép sẵn. Khi tự đặt câu cho nhóm từ chỉ cảm xúc, [thang cường độ từ vựng về cảm xúc](/vi/blog/tu-vung-tieng-anh-ve-cam-xuc/) giúp bạn chọn đúng mức độ. Khi tự đặt câu cho nhóm từ chỉ cảm xúc, [thang cường độ từ vựng về cảm xúc](/vi/blog/tu-vung-tieng-anh-ve-cam-xuc/) giúp bạn chọn đúng mức độ.
 
+Anh/chị có thể thử phương pháp này ngay với danh sách [từ vựng IELTS chủ đề tội phạm và pháp luật](/vi/blog/tu-vung-ielts-chu-de-toi-pham-va-phap-luat/).
+
 ### Bước 4: Nghe và nói từ thành tiếng
 
 Một từ bạn không phát âm được sẽ khó nhận ra trong Listening. Hãy nghe phát âm, xem phiên âm, rồi đọc to hai, ba lần. Chú ý trọng âm: *ecoNOmic* khác *eCOnomy*. Lỗi trọng âm là thứ khiến người Việt nghe được trên giấy nhưng không nhận ra trong băng.

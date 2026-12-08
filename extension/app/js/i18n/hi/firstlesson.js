@@ -1,2 +1,2 @@
 /* SINH từ i18n/ui/hi/firstlesson.js – đừng sửa tay (scripts/i18n-pack.mjs) */
-(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.hi=Object.assign(D.hi||{},{_u946:"शब्द से मेल खाती तस्वीर चुनें",_qwrl:"5 सवालों का पाठ (लगभग 1 मिनट) करके अपनी {n}-दिन की स्ट्रीक वापस पाएँ 🔥",_i8gn:"स्ट्रीक बचाने के लिए 5 सवालों का पाठ करें",_vaup:"सुनें और सही तस्वीर चुनें"});})(typeof self!=='undefined'?self:this);
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.hi=Object.assign(D.hi||{},{_u946:"शब्द से मेल खाती तस्वीर चुनें",_qwrl:"5 सवालों का पाठ (लगभग 1 मिनट) करके अपनी {n}-दिन की स्ट्रीक वापस पाएँ 🔥",_i8gn:"स्ट्रीक बचाने के लिए 5 सवालों का पाठ करें",_vaup:"सुनें और सही तस्वीर चुनें",_dfw7:"“{w}” से एक वाक्य लिखें"});})(typeof self!=='undefined'?self:this);
