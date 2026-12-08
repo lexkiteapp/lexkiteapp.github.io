@@ -249,6 +249,7 @@
   const TNAME = w => (w === 'carlos' ? 'Carlos' : 'Ama');
   const TITLE = it => ({
     gap: t('Chọn từ còn thiếu'),
+    intro: t('Từ mới'), write: t('Viết một câu với “{w}”', { w: it.word }),
     build: it.prompt ? t('Xếp câu tiếng Anh') : t('Nghe rồi xếp thành câu'),
     say: t('Nói câu này'),
     pic: it.choice ? t('Đây là gì?') : t('Nói tên hình'),
@@ -426,18 +427,18 @@
   }
 
   // 🎞️ Bước xem video: gói lvideo + manifest chỉ tải khi bước này mở
-  function intro(it) { // 🕔 giới thiệu 1 từ (không chấm): từ · phiên âm · nghĩa · câu mẫu → Tiếp tục
-    const c = it.card, m = nativeMean(c) || c.vi || '', ex = c.ex || '';
-    $('#lsnBub').textContent = t('Từ mới');
-    $('#lsnBody').innerHTML = `<div class="lsn-intro"><b class="lsn-iw">${esc(c.word)}</b>${m ? `<p>${esc(m)}</p>` : ''}${ex ? `<p class="small">${esc(ex)}</p>` : ''}</div>`;
+  function intro(it) { // 🕔 giới thiệu 1 từ (không chấm): từ + nghĩa trong thẻ đề, câu mẫu bên dưới → Tiếp tục
+    const c = it.card, m = nativeMean(c) || c.vi || '';
+    $('#lsnBub').innerHTML = esc(c.word) + (m ? ST.lsnSub(m, '') : '');
+    $('#lsnBody').innerHTML = c.ex ? ST.lsnSent(esc(c.ex)) : '';
     const foot = $('#lsnFoot'); foot.className = 'lsn-foot';
     foot.innerHTML = `<div><button class="btn lg" id="lsnPl" type="button" aria-label="${esc(t('Nghe'))}">🔊</button><span class="grow"></span><button class="btn primary lg" id="lsnGo">${t('Tiếp tục')}</button></div>`;
     $('#lsnPl').onclick = () => say(c.word, false);
     $('#lsnGo').onclick = () => { if (!L || L.dead || L.sess.cur !== it) return; L.sess.answer(true); next(); };
   }
   function write(it) { // 🕔 Viết 1 câu với từ vừa học: bỏ qua được, không trừ điểm
-    $('#lsnBub').textContent = t('Viết một câu với “{w}”', { w: it.word });
-    $('#lsnBody').innerHTML = `<textarea id="lsnW" class="lsn-in" rows="2" lang="en" aria-label="${esc(t('Câu của bạn'))}"></textarea>${it.sent ? `<p class="small">${esc(it.sent)}</p>` : ''}`;
+    $('#lsnBub').textContent = TITLE(it);
+    $('#lsnBody').innerHTML = ST.lsnIn(t('Câu của bạn')) + (it.sent ? `<p class="small">${esc(it.sent)}</p>` : '');
     const foot = $('#lsnFoot'); foot.className = 'lsn-foot';
     foot.innerHTML = `<div><button class="btn lg" id="lsnSk" type="button">${t('Bỏ qua')}</button><span class="grow"></span><button class="btn primary lg" id="lsnGo">${t('Xong')}</button></div>`;
     const go = () => { if (!L || L.dead || L.sess.cur !== it) return; it.free = true; L.sess.answer(true); next(); };
