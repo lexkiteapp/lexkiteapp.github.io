@@ -11,6 +11,21 @@ import { judgeStored } from '../factory/judge-stored.mjs';
 
 let bad = 0;
 const t = (ok, msg) => { if (!ok) { bad++; console.error('✗ ' + msg); } };
+
+// P5 – một lệnh content:ship (scripts/factory/ship.mjs): kiểm tham số, workflow nhận kind, package.json có lệnh
+{
+  const { buildInputs } = await import('../factory/ship.mjs'), thr = f => { try { f(); return null; } catch (e) { return e.message; } };
+  t(JSON.stringify(buildInputs(['--area', 'comm'])) === '{"area":"comm","kind":"","max":"4","n":"25"}', 'ship: mặc định max 4, n 25');
+  t(JSON.stringify(buildInputs(['--area', 'grammar', '--kind', 'mcq', '--max', '2', '--n', '10'])) === '{"area":"grammar","kind":"mcq","max":"2","n":"10"}', 'ship: nhận kind/max/n');
+  t(/thiếu --area/.test(thr(() => buildInputs([]))), 'ship: thiếu --area → lỗi');
+  t(/không có/.test(thr(() => buildInputs(['--area', 'zzz']))), 'ship: area lạ → lỗi');
+  t(/--kind cần/.test(thr(() => buildInputs(['--area', 'all', '--kind', 'mcq']))), 'ship: kind với area=all → lỗi');
+  t(/số nguyên dương/.test(thr(() => buildInputs(['--area', 'comm', '--max', '0']))), 'ship: max 0 → lỗi');
+  const wf = fs.readFileSync('.github/workflows/content-factory.yml', 'utf8'), pk = JSON.parse(fs.readFileSync('package.json', 'utf8'));
+  t(/workflow_dispatch:[\s\S]*kind:/.test(wf) && /--kind "\$LX_IN4"/.test(wf), 'content-factory.yml: input kind chuyển vào run.mjs --plan');
+  t(pk.scripts['content:ship'] === 'node scripts/factory/ship.mjs', 'package.json: npm run content:ship');
+  t(fs.readdirSync('.github/workflows').filter(f => /factory|ship/.test(f)).join() === 'content-factory.yml', 'ship: không thêm workflow');
+}
 { const f = (id, j) => ({ id, name: id, level: 'B1', situations: [], qa: { gen: 'x', ...(j ? { j } : {}) } }), S = { functions: [f('a'), f('b'), f('c'), f('d', { m: 5 })] };
   const out = { a: { s: 5 }, b: { s: 3 } }, AI = { judgePair: async () => ({ a: { model: 'm1', out }, b: { model: 'm2', out } }) };
   const r = await judgeStored(S, AI, () => {});
@@ -154,6 +169,19 @@ const mk = { ...MQ, seeds: () => [mseed] };
   const L = [...src.matchAll(/(?:git add -A|push-main\.sh "[^"]*") ([a-z0-9 /_-]+)/g)].flatMap(x => x[1].trim().split(/ +/));
   t(L.length >= 8, 'gom lô: không đọc được danh sách git add');
   for (const d of new Set(L)) t(fs.existsSync(root + d), `gom lô: git add '${d}' không tồn tại`);
+}
+
+// P1 – bước âm trong luồng: chỉ câu do lô thêm mới tính; workflow có đủ bước (snapshot trước merge, dựng + cổng độ to + chỉ mục + verify trước npm test)
+{
+  const { newlyMissing, missingKeys } = await import('../factory/audio.mjs');
+  t(JSON.stringify(newlyMissing(['a', 'b'], ['a', 'b', 'c', 'd'])) === '["c","d"]', 'audio: câu thiếu sẵn ở main không tính cho lô');
+  t(newlyMissing([], []).length === 0 && newlyMissing(['a'], ['a']).length === 0, 'audio: không câu mới → 0');
+  const jobs = new Map([['k1', { voice: 'v', text: 'x' }], ['k2', { voice: 'v', text: 'y' }]]);
+  t(JSON.stringify(missingKeys({ jobs, have: new Set(['k1']), out: '/nonexistent' })) === '["k2"]', 'audio: khóa đã có trong chỉ mục không thiếu');
+  const wf = fs.readFileSync('.github/workflows/content-factory.yml', 'utf8'), at = k => wf.indexOf(k);
+  const seq = ['audio.mjs snapshot', 'merge.mjs out/factory', 'audio.mjs count', 'audio.mjs render', 'loudness.mjs gate', 'gen-audio.mjs --index-only', 'audio.mjs verify', 'npm ci --no-audit'];
+  t(seq.every(k => at(k) > 0) && seq.every((k, i) => !i || at(k) > at(seq[i - 1])), 'content-factory.yml: thứ tự âm snapshot → merge → count → render → cổng độ to → chỉ mục → verify → npm test');
+  t(/Cổng độ to[^\n]*không nới/.test(wf) || /−16 LUFS/.test(wf), 'content-factory.yml: cổng độ to −16 LUFS');
 }
 
 if (bad) { console.error(`✗ content-factory: ${bad} lỗi`); process.exit(1); }

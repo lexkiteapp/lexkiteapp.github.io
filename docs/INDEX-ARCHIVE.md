@@ -27,6 +27,7 @@
 - [pron-phoneme-plan.md](research/pron-phoneme-plan.md) — Kế hoạch R&D chấm phát âm từng âm vị kiểu ELSA, 100% miễn phí (wav2vec2 ONNX trên máy, GOP, P0–P3 + ước lượng token); đọc khi: làm chấm phát âm
 - [plans/b3-split-plan.md](plans/b3-split-plan.md) — Kế hoạch B3 tách en.js → app.js → sync.js: số đo, nguyên tắc chuyển nguyên văn, bảng PR E1–E5/A0–A6/S1–S2, rủi ro và cổng; đọc khi: nhận việc giảm byte khung
 - [lesson-qa-1511.md](research/lesson-qa-1511.md) — Soát lỗi nội dung người học 15/11: chấm mù 574 mục, tỉ lệ lỗi theo loại/nguồn/ngôn ngữ, gốc lỗi (dịch máy dịch luôn ví dụ Anh, gói nghĩa cờ 0/1) và cổng chặn; đọc khi: sửa generator dịch, thêm nội dung đa ngôn ngữ
+- [research/target-quality-0612.md](research/target-quality-0612.md) — Rubric chất lượng nội dung ngôn ngữ đích, chấm tay 225 mục es/fr/pt/ja/ko + thống kê máy, 9 lỗi hệ thống, brief Q1–Q7; đọc khi: viết/sửa/duyệt content/target
 - [session-5min.md](specs/session-5min.md) — Spec phiên ngày ≤15 bước trên LessonEngine cho cả #/day/go và #/lesson/go, màn kết + ngày mai, chuỗi/XP/nhắc, công thức D1/D7; đọc khi: làm D1–D3 của beat-duolingo-plan
 - [beat-top-ux.md](research/beat-top-ux.md) — Đo bản live + bảng khoảng cách trải nghiệm vs Duolingo/Babbel/ELSA/Cake/Memrise, 5 P0; đọc khi: chọn việc nâng trải nghiệm (onboarding, Hôm nay→bài, CLS/LCP)
 - [ielts-format-coverage-2311.md](research/ielts-format-coverage-2311.md) — Độ phủ định dạng IELTS (Reading/Listening/Writing) so với format công khai, số đề/câu và khoảng trống; đọc khi: bổ sung dạng câu/đề IELTS
@@ -91,6 +92,7 @@
 - [specs/report-scale.md](specs/report-scale.md) — Báo lỗi quy mô triệu người: cụm lỗi (chữ ký ngữ cảnh + embedding), trần AI riêng, Turnstile/hạn mức/chế độ bão/low-signal, repro Playwright + resolve/mở lại sau…; đọc khi: sửa gom trùng, AI phân loại, chống spam, workflow repro báo lỗi
 - [plans/byte-relief.md](plans/byte-relief.md) — Giải toả totalJs: chuyển dữ liệu lười web/js → web/cpack (BY1–BY5), số đo + thứ tự PR; đọc khi: size-budget sắp đỏ
 - [blog-listen](specs/blog-listen.md) — 🎧 Nghe bài viết (blog): Kokoro dựng trên CI → Release, mốc câu, trình phát, e2e 3 máy; đọc khi mở rộng sang ngôn ngữ/bài khác
+- [plans/ci-repeat-fail.md](plans/ci-repeat-fail.md) — Chặn đỏ lặp CI: cổng → lệnh cục bộ, brief preflight PF1, luật đỏ lần 2; đọc khi: PR đỏ cùng cổng hai lần
 - [chon-cta-khu-b](specs/chon-cta-khu-b.md) — Một kiểu chọn (.on) + một CTA chính/màn (khu B rà soát 23/11); đọc khi: sửa chip/tab/thẻ chọn hoặc nút chính
 - [japanese-reading](specs/japanese-reading.md) — 読解 đọc hiểu JLPT N5→N1 (N2–N1 trước): schema, cổng, gói, nguồn mở (spec đã duyệt #3361); đọc khi làm 読解
 - [korean-reading](specs/korean-reading.md) — 읽기 đọc hiểu đoạn văn TOPIK II: cùng engine `reading-lib.mjs` với 読解, nguồn ko.wikipedia/Wikisource (coordinator duyệt 6/12); đọc khi làm 읽기

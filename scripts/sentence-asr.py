@@ -2,6 +2,7 @@
 # Tiêu chí KHÔNG được nới: sau chuẩn hoá Whisper (EnglishTextNormalizer: chữ thường, bỏ dấu câu, số/tiền tệ/chính tả Anh–Mỹ về một dạng),
 #   WER(chữ gốc, chữ Whisper nghe) ≤ WER_MAX. Từ/cụm ≤ 3 chữ: đạt thêm nếu đúng tiêu chí từ đơn (asr_lib.heard_ok – đồng âm thật trong HOMO).
 #  --todo .sa/todo.json: tải file đang phục vụ (audio.lexkite.com/audio/l/<khóa>.mp3) và nghe → --res {"khóa": "ok" | "pending: …"}; trượt → .sa/fail.json
+#  --local DIR: (với --todo) nghe <DIR>/<khóa>.mp3 vừa render thay vì tải từ CDN – cổng TRƯỚC xuất bản (audio.yml, D11a); trượt → .sa/fail.json như thường
 #  --cands .sa/cands.json (render.mjs): mỗi câu chọn bản thử đầu tiên đạt → .media-out/audio/l/<khóa>-s2.mp3 (mono 24 kHz 64 kbps), res "s2";
 #     không bản nào đạt → res = lý do (câu giữ bản cũ, vào web/audio/l/asr-fail.tsv).
 import argparse, json, os, re, shutil, subprocess, sys, tempfile, time
@@ -44,7 +45,7 @@ if '--selftest' in sys.argv:
 ap = argparse.ArgumentParser()
 ap.add_argument('--todo', default=''); ap.add_argument('--cands', default=''); ap.add_argument('--res', default='.sa/res.json')
 ap.add_argument('--minutes', type=float, default=1e6); ap.add_argument('--base', default=ORIGINS_L)
-ap.add_argument('--out', default='.media-out/audio/l')
+ap.add_argument('--out', default='.media-out/audio/l'); ap.add_argument('--local', default='')
 a = ap.parse_args(); t0 = time.time(); tmp = tempfile.mkdtemp(); out = []
 res = json.load(open(a.res)) if os.path.exists(a.res) else {}
 save = lambda: (os.makedirs(os.path.dirname(a.res) or '.', exist_ok=True), json.dump(res, open(a.res, 'w'), ensure_ascii=False, indent=0))
@@ -53,8 +54,9 @@ if a.todo and os.path.exists(a.todo):
     rows = json.load(open(a.todo)); fail, n, n_ok, ws = [], 0, 0, []
     for r in rows:
         if late(): break
-        f = os.path.join(tmp, 'old.mp3')
-        if not fetch(a.base + r['key'] + '.mp3', f): continue  # tải lỗi (mạng) → lượt sau
+        f = os.path.join(a.local, r['key'] + '.mp3') if a.local else os.path.join(tmp, 'old.mp3')
+        if a.local and not os.path.exists(f): continue
+        if not a.local and not fetch(a.base + r['key'] + '.mp3', f): continue  # tải lỗi (mạng) → lượt sau
         ok, t, w = judge(r['text'], f); n += 1; ws.append(w)
         if ok: res[r['key']] = 'ok'; n_ok += 1
         else: res[r['key']] = f'pending: bản cũ "{t}" WER {w:.2f}'; fail.append(r)

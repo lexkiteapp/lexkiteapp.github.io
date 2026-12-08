@@ -2,6 +2,7 @@
 //   node scripts/test/backup-health.mjs
 import fs from 'fs';
 import { staleness, STALE } from '../ops/backup-health.mjs';
+import { pausedStale } from '../ops/lib.mjs';
 
 let n = 0, bad = 0;
 const ok = (c, m) => { n++; if (!c) { bad++; console.error('✗ ' + m); } };
@@ -20,6 +21,7 @@ ok(STALE.every(s => ['backup_code', 'backup_d1', 'backup_rel'].includes(s.kind))
 ok(STALE.every(s => fs.existsSync(s.file) || s.grace), 'sổ chưa tồn tại phải có hạn ân hạn');
 { const gl = { ...led, 'infra/backups/code-mirror.json': { items: [{ at: ago(0.2) }], gitlab: { at: ago(2) } } };
   ok(staleness(f => gl[f], now).filter(x => !x.ok).map(x => x.label).join() === 'Gương GitLab private (mỗi lần main đổi)', 'gương GitLab trễ 2 ngày (hạn 1) → đỏ, riêng dòng GitLab'); }
+ok(pausedStale('x', ago(3), 8, now) === '' && pausedStale('x', ago(9), 8, now).startsWith('::error') && pausedStale('x', undefined, 8, now).startsWith('::error'), 'pausedStale: trong hạn → im; quá tuổi/chưa có → ::error::');
 const backups = fs.readdirSync('infra/backups').filter(f => f.endsWith('.json'));
 ok(backups.every(f => STALE.some(s => s.file === 'infra/backups/' + f)), 'mọi sổ infra/backups/*.json đều được gác tuổi');
 const y = fs.readFileSync('.github/workflows/backup-health.yml', 'utf8');
