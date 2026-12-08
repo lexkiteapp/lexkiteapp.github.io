@@ -33,7 +33,7 @@ Learners from different backgrounds lose marks in slightly different places. Spe
 
 ### Step 1: Check your base before chasing "IELTS words"
 
-IELTS texts are built on everyday high-frequency words. If those are shaky, academic words will not save you, because you will still misunderstand the sentences around them. A quick way to check: read a short article on a familiar topic and underline every word you could not explain to a friend. If more than one word in twenty is underlined, spend a few weeks on core vocabulary first. The free [IELTS vocabulary lists by topic](/en/vocabulary/) are a useful map of what comes next.
+IELTS texts are built on everyday high-frequency words. If those are shaky, academic words will not save you, because you will still misunderstand the sentences around them. A quick way to check: read a short article on a familiar topic and underline every word you could not explain to a friend. If more than one word in twenty is underlined, spend a few weeks on core vocabulary first. The free [IELTS vocabulary lists by topic](/en/vocabulary/) are a useful map of what comes next. When you are ready to practise a theme, [IELTS vocabulary for travel and tourism](/en/blog/ielts-vocabulary-for-travel-and-tourism/) is a friendly place to start with words you probably already need.
 
 ### Step 2: Choose 10–15 words a day, not 50
 

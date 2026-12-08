@@ -45,7 +45,7 @@ publishAt: 2026-12-09T21:01:00+05:30
 ---
 **Relative clauses** let you add information about a noun without starting a new sentence: *the teacher **who** marked my essay*, *the app **that** I use every day*. They are short clauses that begin with a relative word (*who, which, that, whose, where, when*) and sit right after the noun they describe. Get them right and your writing sounds connected and mature; get them wrong and examiners notice at once, because the errors (a missing comma, a doubled pronoun, *that* after a comma) are easy to spot.
 
-This guide covers the five relative words you need, the difference between defining and non-defining clauses, when you can drop the pronoun, and the mistakes that learners make most often.
+This guide covers the five relative words you need, the difference between defining and non-defining clauses, when you can drop the pronoun, and the mistakes that learners make most often. Once these basics feel secure, you can shorten many clauses further; our guide to [participle clauses](/en/blog/participle-clauses/) shows how *the man who is waiting* becomes *the man waiting*.
 
 ## What is a relative clause?
 

@@ -46,7 +46,7 @@ quiz: [
 ---
 Tiếng Việt chưa bao giờ bắt anh/chị chia danh từ thành hai loại. Ta nói "một cái bàn", "hai cái ghế", nhưng cũng nói "một chút nước", "một ít thông tin", và câu vẫn trọn nghĩa. Tiếng Anh thì khác: **danh từ đếm được và không đếm được** là hai nhóm tách bạch, quyết định có dùng a/an hay không, có thêm -s hay không, đi với many hay much, và động từ là is hay are. Đây là một lý do khiến những dạng như informations, advices, furnitures lọt vào bài viết của rất nhiều người học tiếng Việt, kể cả người đã học nhiều năm.
 
-Bài này đi theo thứ tự các câu mà người Việt hay hỏi: vì sao lại có lỗi này, danh từ nào hay bị đếm nhầm, muốn đếm thì làm sao, khi nào dùng much hay many, và một vài từ khó vì "vừa đếm được vừa không". Cuối bài có bài tập tự kiểm tra kèm đáp án.
+Bài này đi theo thứ tự các câu mà người Việt hay hỏi: vì sao lại có lỗi này, danh từ nào hay bị đếm nhầm, muốn đếm thì làm sao, khi nào dùng much hay many, và một vài từ khó vì "vừa đếm được vừa không". Cuối bài có bài tập tự kiểm tra kèm đáp án. Với các từ chỉ số lượng đi kèm, bài [either neither both khác nhau thế nào](/vi/blog/either-neither-both-khac-nhau-the-nao/) giải thích cách chọn đúng.
 
 ## Vì sao người Việt hay đếm nhầm?
 
