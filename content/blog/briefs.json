@@ -22394,6 +22394,198 @@
    "cluster": "either-neither",
    "role": "pillar",
    "pillar": "either-neither-both-khac-nhau-the-nao"
+  },
+  {
+   "slug": "ielts-writing-task-1-pie-chart",
+   "keyword": "ielts writing task 1 pie chart",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "writing"
+   ],
+   "shots": [
+    "write",
+    "goal"
+   ],
+   "routes": [
+    "/#/write",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 8 (08/12/2026): IELTS Writing Task 1 pie charts: overview, proportions language (a quarter, the majority), comparing two pies, rounding, tense by date, original sample data described by you; no band promises.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-pie",
+   "cluster": "ielts-pie",
+   "role": "pillar",
+   "pillar": "ielts-writing-task-1-pie-chart"
+  },
+  {
+   "slug": "ielts-writing-task-1-bieu-do-tron",
+   "keyword": "ielts writing task 1 biểu đồ tròn",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "writing"
+   ],
+   "shots": [
+    "write",
+    "goal"
+   ],
+   "routes": [
+    "/#/write",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 8 (08/12/2026): Viết riêng cho người Việt: biểu đồ tròn IELTS Task 1, overview, cách nói tỷ lệ, so sánh hai biểu đồ, lỗi hay gặp, số liệu mẫu tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-pie",
+   "cluster": "ielts-pie",
+   "role": "pillar",
+   "pillar": "ielts-writing-task-1-pie-chart"
+  },
+  {
+   "slug": "inversion-in-english",
+   "keyword": "inversion in english",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 8 (08/12/2026): Inversion after negative adverbs (never, rarely, not only, no sooner), conditionals (Had I known), so/such, formal writing and IELTS use; original examples; common mistakes.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "inversion",
+   "cluster": "inversion",
+   "role": "pillar",
+   "pillar": "inversion-in-english"
+  },
+  {
+   "slug": "dao-ngu-trong-tieng-anh",
+   "keyword": "đảo ngữ trong tiếng anh",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 8 (08/12/2026): Viết riêng cho người Việt: đảo ngữ với never/rarely/not only/no sooner, đảo ngữ câu điều kiện, so/such; khi nào dùng, lỗi hay gặp; ví dụ tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "inversion",
+   "cluster": "inversion",
+   "role": "pillar",
+   "pillar": "inversion-in-english"
+  },
+  {
+   "slug": "although-despite-in-spite-of-however",
+   "keyword": "although despite in spite of however",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 8 (08/12/2026): Contrast linkers: although/though/even though vs despite/in spite of vs however/nevertheless/whereas; grammar after each, punctuation, while vs whereas, mistakes like despite of; IELTS writing use.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "contrast-linkers",
+   "cluster": "contrast-linkers",
+   "role": "pillar",
+   "pillar": "although-despite-in-spite-of-however"
+  },
+  {
+   "slug": "although-despite-however-khac-nhau-the-nao",
+   "keyword": "although despite however khác nhau",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 8 (08/12/2026): Viết riêng cho người Việt: although/despite/in spite of/however khác nhau thế nào, theo sau là gì, dấu câu, lỗi 'despite of', dùng trong IELTS Writing.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "contrast-linkers",
+   "cluster": "contrast-linkers",
+   "role": "pillar",
+   "pillar": "although-despite-in-spite-of-however"
+  },
+  {
+   "slug": "ielts-reading-yes-no-not-given",
+   "keyword": "ielts reading yes no not given",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "reading"
+   ],
+   "shots": [
+    "reading",
+    "goal"
+   ],
+   "routes": [
+    "/#/reading",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 8 (08/12/2026): IELTS Reading Yes/No/Not Given: writer's views/claims vs facts, difference from True/False/Not Given, trap types, original short passage snippet by you; no band promises; not copying Cambridge.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-ynng",
+   "cluster": "ielts-ynng",
+   "role": "pillar",
+   "pillar": "ielts-reading-yes-no-not-given"
+  },
+  {
+   "slug": "ielts-reading-yes-no-not-given-meo-lam-bai",
+   "keyword": "ielts reading yes no not given mẹo",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "reading"
+   ],
+   "shots": [
+    "reading",
+    "goal"
+   ],
+   "routes": [
+    "/#/reading",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 8 (08/12/2026): Viết riêng cho người Việt: Yes/No/Not Given khác True/False/Not Given ở đâu, quan điểm tác giả, bẫy thường gặp, đoạn văn mẫu tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-ynng",
+   "cluster": "ielts-ynng",
+   "role": "pillar",
+   "pillar": "ielts-reading-yes-no-not-given"
   }
  ]
 }
