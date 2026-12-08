@@ -66,7 +66,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | cuộc gọi Ama/Carlos | 60 / 60 | 100% | 20 |
 | roleplay | 60 / 60 | 100% | 20 |
 | tình huống Play & Speak | 40 / 40 | 100% | 20 |
-| mục gold (giải thích cách dùng) | 1193 / 1000 | 100% | 20 |
+| mục gold (giải thích cách dùng) | 1291 / 1000 | 100% | 20 |
 | sổ mẫu câu theo chức năng (chưa làm) | 100 / 100 | 100% | 20 |
 
 ## 4 kỹ năng
@@ -135,7 +135,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | Ngữ pháp | 97.3 / 100 | 97% | 25 |
 | Bài lộ trình | 100 / 100 | 100% | 25 |
-| Bộ từ | 84 / 100 | 84% | 25 |
+| Bộ từ | 84.1 / 100 | 84% | 25 |
 | Kỹ năng | 96.7 / 100 | 97% | 25 |
 
 ## i18n
