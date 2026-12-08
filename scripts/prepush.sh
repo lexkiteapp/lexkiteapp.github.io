@@ -24,14 +24,13 @@ node scripts/lesson/build-path-nodes.mjs   # sửa content/lesson/path-nodes.jso
 node scripts/build-install-links.mjs      # infra/install-links.json → web/js/ext-config.js, functions/api/_install_data.js
 # extension/app + gói dịch web/js/i18n KHÔNG commit trong PR (CI dựng lại, bot gen-sync commit; scripts/test/gen-pr-clean.mjs) → không dựng/kiểm ở đây
 node scripts/vi-lint.mjs
-node scripts/test/docs-budget.mjs
 node scripts/test/infra-check.mjs
 node scripts/test/no-url-pathname.mjs
 node scripts/test/ci-triage.mjs
-node scripts/test/ci-policy.mjs          # mọi workflow: timeout + concurrency + phạm vi (2/11)
-node scripts/content-qa/gate.mjs     # thư mục content/ mới → content/qa/sources.json
 node scripts/jobs/gen.mjs --write >/dev/null && node scripts/jobs/gen.mjs && node scripts/test/jobs-check.mjs   # workflow có lịch → infra/jobs.json
 git checkout -q -- docs/JOBS.md functions/api/_jobs_reg.js 2>/dev/null || true   # 2 tệp này là bản sinh: CI dựng + bot gen-sync commit, PR không commit (gen-pr-clean)
+# preflight (CHỈ ĐỌC, ≤ 90 s, docs/plans/ci-repeat-fail.md): docs-budget, ci-policy, content-qa gate, size-budget, zizmor… theo tệp đã đổi so với main; test liên quan ngay dưới nên bỏ affected-tests
+node scripts/preflight.mjs --skip affected-tests
 # Test liên quan file đã đổi (vài giây – bắt lỗi trước push thay vì chờ CI 30–40 phút). Worktree thiếu node_modules → mượn của checkout chính.
 [[ -d node_modules ]] || { M="$(git worktree list --porcelain | sed -n 's/^worktree //p' | head -1)"; [[ -d "$M/node_modules" ]] && ln -s "$M/node_modules" node_modules; }
 node scripts/test/run-suite.mjs --affected

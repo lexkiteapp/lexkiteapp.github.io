@@ -32,7 +32,7 @@ Mục lục mọi tài liệu: `docs/README.md`. Lịch sử/chi tiết cũ: `do
 - Antigravity nhận/trả việc qua `docs/agents/BOARD.md`; phiên chính nghiệm thu (diff, test, chạy thật, soi alt) rồi cherry-pick/gộp TAY (không merge nhánh cũ – xem §8).
 - Báo cáo của agent khác chỉ là báo cáo → tự kiểm (diff, test, live). Dừng thật: `stop_session`. Hết hạn mức giữa chừng: nhắn agent làm tiếp, không chạy lại từ đầu.
 - Grep tính năng cũ trong `web/js` trước khi viết mới (Streak Freeze từng bị viết trùng).
-- **Đỏ lặp (8/12, `plans/ci-repeat-fail.md`)**: cùng cổng đỏ lần 2 trên một PR → dừng push; lần 3 do model mạnh hơn một bậc sửa (đọc log gốc, ghi nguyên nhân 1 dòng vào PR, chạy cổng đó cục bộ – `npm run preflight` khi có – xanh). Không nới cổng.
+- **Đỏ lặp (8/12, `plans/ci-repeat-fail.md`)**: cùng cổng đỏ lần 2 trên một PR → dừng push; lần 3 do model mạnh hơn một bậc sửa (đọc log gốc, ghi nguyên nhân 1 dòng vào PR, chạy cổng đó cục bộ – `npm run preflight` – xanh). Không nới cổng.
 
 ## 2. Repo, remote, ship
 - **Ruleset main (26316463):** gộp khi `required-gate` xanh; cấm force-push/xoá; bot đẩy qua khoá deploy + `[skip ci]` – `docs/CI-RUNNERS.md` › required-gate.
