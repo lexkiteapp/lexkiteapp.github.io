@@ -67,5 +67,14 @@
     if (c.noShield) { const y = box.querySelector('#rsYes'); if (y) y.remove(); const p = box.querySelector('p.muted'); if (p) p.textContent = T('Làm bài 5 câu (khoảng 1 phút) để khôi phục chuỗi 🔥 {n} ngày!', { n: c.prev }); }
     b.onclick = () => { c.close(); run(g.App.view, () => { if (g.location.hash === '#/home') g.dispatchEvent(new Event('hashchange')); else g.location.hash = '#/home'; }, { repair: true, onWin: () => c.save() }); };
   }
-  g.FirstLesson = { run, enabled, canRepair, repairBtn };
+  // bài đầu 3 phút: docs/specs/first-lesson-3min.md
+  const FN = new Set('a an and be the to of in is it you that he was for on are as with his they at have this from or one had by but not what all were we when your can there which she do how their if will up'.split(' '));
+  function plan(src, list, st, picOk, shuf) {
+    if (!/^topic:.+~1$/.test(src || '') || st.settings.flDone || g.App.flFirst !== src.slice(6) || (g.Target && !g.Target.isEn(g.Target.accent(st.settings.accent))) || Object.values(st.cards || {}).some(c => c.srs && c.srs.reps > 0)) return null;
+    const ok = w => w && w.word && !/\s/.test(w.word.trim()) && !FN.has(w.word.toLowerCase()) && !/^(det|prep|conj|pron|aux|modal)/i.test(w.pos || '');
+    let c = list.filter(ok); if (c.length < 4) c = c.concat(((g.App.topicOf('food') || {}).words || []).filter(ok));
+    const pk = c.filter(picOk), it = shuf(pk.length >= 4 ? pk : c).slice(0, 4);
+    return it.length >= 4 ? { items: it, stages: ['mcq-vi', 'type-listen'] } : null;
+  }
+  g.FirstLesson = { run, enabled, canRepair, repairBtn, plan };
 })(window);
