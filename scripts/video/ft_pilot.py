@@ -199,14 +199,19 @@ def app(a):
     scale = float(np.hypot(M[0, 0], M[1, 0]))
     OW = a.ow; OH = int(round(OW * Hs / Ws / 2)) * 2
     def warp(f, al):
-        fp = cv2.warpAffine(f.astype(np.float32) * al[..., None], M, (Ws, Hs), flags=cv2.INTER_CUBIC, borderValue=0)
-        aw = cv2.warpAffine(al, M, (Ws, Hs), flags=cv2.INTER_CUBIC, borderValue=0).clip(0, 1)
+        # REPLICATE: the clip ends a few px above the still's bottom edge -> extend the cut torso down (sides/top are background = alpha 0 anyway)
+        fp = cv2.warpAffine(f.astype(np.float32) * al[..., None], M, (Ws, Hs), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+        aw = cv2.warpAffine(al, M, (Ws, Hs), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE).clip(0, 1)
         fp = cv2.resize(fp, (OW, OH), interpolation=cv2.INTER_AREA); aw = cv2.resize(aw, (OW, OH), interpolation=cv2.INTER_AREA)
         return fp, aw   # premultiplied colour, alpha
     W0 = [warp(F[i], A[i]) for i in range(N)]
-    Sm = cv2.resize(Sa, (OW, OH), interpolation=cv2.INTER_AREA); a0 = W0[0][1]
+    Sm = cv2.resize(Sa, (OW, OH), interpolation=cv2.INTER_AREA)
+    # the loop is seamless -> rotate it so frame 0 (= poster, first frame after the still) is the frame closest to the still (eyes open, same pose)
+    Sg = cv2.resize(S[..., :3].astype(np.float32) * Sa[..., None], (OW, OH), interpolation=cv2.INTER_AREA) + 128 * (1 - Sm[..., None])
+    d = [float(np.abs(fp + 128 * (1 - aw[..., None]) - Sg)[: OH // 2].mean()) for fp, aw in W0]; k0 = int(np.argmin(d)) if a.play == 'LOOP' else 0
+    W0 = W0[k0:] + W0[:k0]; a0 = W0[0][1]
     iou = float(((a0 > 0.5) & (Sm > 0.5)).sum() / max(1, ((a0 > 0.5) | (Sm > 0.5)).sum()))
-    os.makedirs(a.out, exist_ok=True); res = dict(id=a.id, person=a.person, align=how, inliers=inl, scale=round(scale, 4), iou_vs_still=round(iou, 4), frames=N, size=[OW, OH], themes={})
+    os.makedirs(a.out, exist_ok=True); res = dict(id=a.id, person=a.person, start_frame=k0, still_mae=round(d[k0], 2), align=how, inliers=inl, scale=round(scale, 4), iou_vs_still=round(iou, 4), frames=N, size=[OW, OH], themes={})
     Sp = cv2.resize(S[..., :3].astype(np.float32) * Sa[..., None], (OW, OH), interpolation=cv2.INTER_AREA)
     for th, hx in (('light', a.light), ('dark', a.dark)):
         B = hexrgb(hx)

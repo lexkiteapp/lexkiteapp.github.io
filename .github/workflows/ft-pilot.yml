@@ -40,7 +40,7 @@ jobs:
         run: python3 scripts/video/ft_pilot.py prep "ft-pilot/src/$ID.mp4" work --id "$ID" --app-s "$APP" --play "$PLAY"
       - name: Matte (ViTMatte)
         env: { ID: '${{ matrix.c.id }}' }
-        run: python3 scripts/video/matte_pro.py "work/anchor/tools/dl24/$ID.mp4" work/anchor/green --id "$ID" --engine vitmatte --spill-hair 14 --spill-zone all --edge-pull 0.7
+        run: python3 scripts/video/matte_pro.py "work/anchor/tools/dl24/$ID.mp4" work/anchor/green --id "$ID" --engine vitmatte --spill-hair 40 --spill-zone all --edge-pull 0.7
       - name: Edge QA (matte_qa, info)
         env: { ID: '${{ matrix.c.id }}' }
         run: python3 scripts/video/matte_qa.py layer work/anchor/green "$ID" | tee "work/$ID.qa.json" || true
@@ -53,6 +53,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'ft-${{ matrix.c.id }}', path: out/, retention-days: 7 }
+      - uses: actions/upload-artifact@v4
+        with: { name: 'matte-${{ matrix.c.id }}', path: 'work/anchor/green/k*_pro/', retention-days: 7 }   # lossless layers: re-render renditions without re-matting
   browser:
     needs: clip
     if: always()
