@@ -7,7 +7,7 @@
 (function (g) {
   if (g.TPhoto) return;
   const D = g.document, ls = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* bỏ qua */ } } };
-  const OFF = () => /[?&](sandbox|demo)=/.test(location.search + location.hash) || !!(navigator && navigator.webdriver);
+  const OFF = () => /[?&](sandbox|demo)=/.test(location.search + location.hash) || !!(navigator && (navigator.webdriver || /jsdom/i.test(navigator.userAgent || '')));
   const cfg = () => { try { return (JSON.parse(ls.get('lk.cfg') || '{}') || {}).v || {}; } catch (e) { return {}; } };
   /** Nhóm thử: 'on' | 'off' (đối chứng) | '' (ngoài thử nghiệm). */
   const arm = () => { try { if (OFF()) return ''; const c = cfg(), p = c.tphoto_pct == null ? 50 : +c.tphoto_pct; if (c.tphoto === '0' || c.tphoto === '1' || !(p > 0 && p <= 50)) return ''; let b = ls.get('lk.tphotob'); if (b == null || isNaN(+b) || +b < 0 || +b > 99) { b = String(Math.floor(Math.random() * 100)); ls.set('lk.tphotob', b); } return +b < p ? 'on' : +b >= 50 && +b < 50 + p ? 'off' : ''; } catch (e) { return ''; } };
@@ -53,10 +53,10 @@
     };
     const re = () => { if (v && th !== (dark() ? 'dark' : 'light')) { rig.classList.remove('mv'); src(); } };
     D.addEventListener('visibilitychange', show);
-    try { mo = new MutationObserver(re); mo.observe(D.documentElement, { attributes: true, attributeFilter: ['data-theme'] }); mq = g.matchMedia('(prefers-color-scheme: dark)'); mq.addEventListener('change', re); } catch (e) { /* bỏ qua */ }
+    try { mo = new MutationObserver(re); mo.observe(D.documentElement, { attributes: true, attributeFilter: ['data-theme'] }); mq = g.matchMedia('(prefers-color-scheme: dark)'); if (mq.addEventListener) mq.addEventListener('change', re); else if (mq.addListener) mq.addListener(re); } catch (e) { /* bỏ qua */ }
     const go = () => (g.requestIdleCallback ? g.requestIdleCallback(load, { timeout: 1500 }) : setTimeout(load, 300));
     if (g.IntersectionObserver) { io = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { io.disconnect(); go(); } }); io.observe(el); } else go();
-    return { want(x) { want = !!x; show(); }, kill() { drop(); if (ro) ro.disconnect(); if (io) io.disconnect(); if (mo) mo.disconnect(); if (mq) mq.removeEventListener('change', re); D.removeEventListener('visibilitychange', show); } };
+    return { want(x) { want = !!x; show(); }, kill() { drop(); if (ro) ro.disconnect(); if (io) io.disconnect(); if (mo) mo.disconnect(); if (mq) { try { if (mq.removeEventListener) mq.removeEventListener('change', re); else if (mq.removeListener) mq.removeListener(re); } catch (e) { /* Safari cũ */ } } D.removeEventListener('visibilitychange', show); } };
   };
   const warm = p => { if (!saveData()) (g.requestIdleCallback || setTimeout)(() => ['warm', 'think'].forEach(e => fetchImg(p, e))); };
   const CSS = 'img.tslot-img.tph-e{aspect-ratio:1080/1397}img.tslot-img.tph-j{aspect-ratio:1122/1397}' +
