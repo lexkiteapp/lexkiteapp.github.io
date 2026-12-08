@@ -680,23 +680,23 @@
 
   // ---------- Học thông minh (kiểu Quizlet Learn) ----------
   function runLearn(src) {
-    const list = pool(src);
+    const fl = window.FirstLesson && FirstLesson.plan(src, pool(src), state, picOk, shuffle), list = fl ? fl.items : pool(src);
     // Ưu tiên từ chưa thuộc
     const rank = w => { const c = state.cards[w.word.toLowerCase()]; return c ? SRS.mastery(c.srs) : -1; };
-    const items = shuffle(list).sort((a, b) => rank(a) - rank(b)).slice(0, Math.min(8, list.length));
+    const items = fl ? list : shuffle(list).sort((a, b) => rank(a) - rank(b)).slice(0, Math.min(8, list.length));
     if (!items.length) return emptySource(src);
     const stage = new Map(items.map(w => [w.word, 0])); // 0: chọn nghĩa, 1: chọn từ, 2: gõ từ, 3: xong
-    const STAGES = ['mcq-vi', 'type-listen', 'type-spell']; // nhận diện → nghe & viết lại → tự nhớ ra cách viết
+    const STAGES = fl ? fl.stages : ['mcq-vi', 'type-listen', 'type-spell'], TOP = STAGES.length; // nhận diện → nghe & viết lại → tự nhớ ra cách viết
     let queue = shuffle(items), mistakes = 0, answered = 0;
     const missBy = new Map(); // từ → số lần sai trong phiên; sai lần 2 → đóng từ này (đã hiện đáp án đúng), không bắt lặp mãi
     const introduced = new Set(), knownSkip = new Set();
     const title = `🧠 ${t('Học thông minh')} · ${esc(srcName(src))}`;
     const next = () => {
-      queue = queue.filter(w => stage.get(w.word) < 3);
+      queue = queue.filter(w => stage.get(w.word) < TOP);
       if (!queue.length) return finish();
       const w = queue.shift();
       const doneSteps = [...stage.values()].reduce((a, b) => a + b, 0);
-      view.innerHTML = `<div class="study-wrap">${head(title, doneSteps, items.length * 3, `🎯 ${t('{done}/{total} từ', { done: [...stage.values()].filter(v => v === 3).length, total: items.length })}`)}<div id="qbox"></div></div>`;
+      view.innerHTML = `<div class="study-wrap">${head(title, doneSteps, items.length * TOP, `🎯 ${t('{done}/{total} từ', { done: [...stage.values()].filter(v => v === TOP).length, total: items.length })}`)}<div id="qbox"></div></div>`;
       guardExit(() => answered > 0 || introduced.size > 1);
       const st = stage.get(w.word);
       // Lần đầu gặp từ chưa thuộc → giới thiệu từ (hình, âm, nghĩa, ví dụ) trước khi kiểm tra
@@ -737,7 +737,7 @@
         // Đã biết → bỏ khỏi phiên học, lưu thẻ với lịch ôn xa (FSRS: độ ổn định ~30 ngày)
         $('#known').onclick = async () => {
           if (went) return; went = true;
-          stage.set(w.word, 3); knownSkip.add(w.word);
+          stage.set(w.word, TOP); knownSkip.add(w.word);
           const entry = INDEX[w.word.toLowerCase()] || w;
           if (!App.inDeck(w.word)) await App.addWord(entry, null, { silent: true });
           const now = Date.now();
@@ -752,8 +752,8 @@
       renderQuestion($('#qbox'), { type: STAGES[st], w, list }, (ok, el) => {
         answered++;
         if (ok) { stage.set(w.word, st + 1); App.reward({ xp: Game.xpFor('step') }, el); }
-        else { mistakes++; stage.set(w.word, Math.max(0, st - 1)); const m = (missBy.get(w.word) || 0) + 1; missBy.set(w.word, m); if (m >= 2) stage.set(w.word, 3); }
-        if (stage.get(w.word) < 3) queue.splice(Math.min(queue.length, 2 + Math.floor(Math.random() * 2)), 0, w);
+        else { mistakes++; stage.set(w.word, Math.max(0, st - 1)); const m = (missBy.get(w.word) || 0) + 1; missBy.set(w.word, m); if (m >= 2) stage.set(w.word, TOP); }
+        if (stage.get(w.word) < TOP) queue.splice(Math.min(queue.length, 2 + Math.floor(Math.random() * 2)), 0, w);
         next();
       });
     };
@@ -770,6 +770,7 @@
         <div class="row center" style="margin-top:.6rem"><button class="btn" id="again">${t('Học 8 từ tiếp theo')}</button><a class="btn" href="#/practice/match?src=${encodeURIComponent(src)}">⚡ ${t('Ghép thẻ')}</a></div>
       </div></div>`;
       $('#again').onclick = () => runLearn(src);
+      if (fl) { state.settings.flDone = 1; App.saveSettings(); }
       practiceDone({ mode: 'learn', src, items });
       const al = $('#addLearned');
       if (al) al.onclick = async () => { for (const w of notIn) await App.addWord(INDEX[w.word.toLowerCase()] || w, null, { silent: true }); al.disabled = true; al.textContent = '✓ ' + t('Đã thêm'); Sfx.win(); };

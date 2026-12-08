@@ -241,12 +241,12 @@
   class Session {
     constructor(items, opts = {}) {
       this.q = items.slice(); this.total = items.length; this.solved = 0; this.combo = 0; this.best = 0; this.n = 0; this.ok1 = 0;
-      this.wrong = new Map(); this.firstOk = new Set(); this.maxRetry = opts.maxRetry == null ? 2 : opts.maxRetry; this.log = []; this.ease = !!opts.ease; this.miss = 0;
+      this.wrong = new Map(); this.firstOk = new Set(); this.soft = new Set(); this.maxRetry = opts.maxRetry == null ? 2 : opts.maxRetry; this.log = []; this.ease = !!opts.ease; this.miss = 0;
     }
     get cur() { return this.q[0] || null; }
     get done() { return !this.q.length; }
     get progress() { return this.total ? Math.min(1, this.solved / this.total) : 1; }
-    answer(ok) {
+    answer(ok, meta) { // meta { ms, hint } (tùy chọn, D4): đúng nhưng < 400 ms hoặc sau gợi ý → results() chấm Khó, không bao giờ Nhớ
       const it = this.q.shift(); if (!it) return null;
       if (it.free) { this.solved++; return { ok: true, combo: this.combo, free: true }; } // câu thoại của truyện: chỉ tiến độ, không chấm
       this.n++;
@@ -255,7 +255,7 @@
       this.miss = ok ? 0 : this.miss + 1;
       // chống nản (ease): sai 2 câu liền → câu kế tiếp là dạng dễ (chọn đáp án) nếu còn trong hàng
       if (!ok && this.ease && this.miss >= 2 && this.q.length > 1 && HARD(this.q[0])) { const j = this.q.findIndex(x => !HARD(x) && !x.free); if (j > 0) { const [e] = this.q.splice(j, 1); this.q.unshift(e); } }
-      if (ok) { this.solved++; this.combo++; this.best = Math.max(this.best, this.combo); if (!it.retry) { this.ok1++; if (!this.wrong.has(k)) this.firstOk.add(k); } return { ok, combo: this.combo }; }
+      if (ok) { this.solved++; this.combo++; this.best = Math.max(this.best, this.combo); if (!it.retry) { this.ok1++; if (!this.wrong.has(k)) { this.firstOk.add(k); if (meta && (meta.hint || meta.ms < 400)) this.soft.add(k); } } return { ok, combo: this.combo }; }
       this.combo = 0; this.wrong.set(k, (this.wrong.get(k) || 0) + 1); this.firstOk.delete(k);
       // Lỗi cũ có giãn cách (LX-1015 "too much same question"): không bao giờ hỏi lại NGAY câu vừa sai (cùng đề liền nhau), không đặt cạnh bài cùng từ,
       // và mỗi từ gặp tối đa SEEN_MAX lần cả bài (gồm cả bài gốc còn trong hàng). Không còn chỗ giãn → từ vẫn ghi Quên (FSRS ôn lại sau), bài đi tiếp.
@@ -270,7 +270,7 @@
     get accuracy() { return this.n ? Math.round(this.ok1 * 100 / Math.max(1, this.n - this.log.filter(x => x.retry).length)) : 0; }
   }
 
-  /** Kết quả → FSRS: sai ≥ 1 lần → grade 0 (vào hàng ôn); đến hạn + đúng ngay → grade 2; còn lại không đổi lịch.
+  /** Kết quả → FSRS: sai ≥ 1 lần → grade 0 (vào hàng ôn); đến hạn + đúng ngay → grade 2 (Khó = 1 nếu đúng < 400 ms / sau gợi ý); còn lại không đổi lịch.
    *  → [{ word, grade, card|null, add: bool (chưa có thẻ → App.addWord) }] */
   function results(sess, items, cards, now = Date.now()) {
     const map = {}; Object.values(cards || {}).forEach(c => { if (c && c.word) map[norm(c.word)] = c; });
@@ -279,7 +279,7 @@
     words.forEach((card, k) => {
       const c = map[k] || null;
       if (sess.wrong.has(k)) out.push({ word: card.word, grade: 0, card: c, add: !c, entry: card });
-      else if (c && sess.firstOk.has(k) && isDue(c, now)) out.push({ word: card.word, grade: 2, card: c, add: false });
+      else if (c && sess.firstOk.has(k) && isDue(c, now)) out.push({ word: card.word, grade: sess.soft && sess.soft.has(k) ? 1 : 2, card: c, add: false });
     });
     return out;
   }
