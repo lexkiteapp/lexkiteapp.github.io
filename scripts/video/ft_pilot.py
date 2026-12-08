@@ -53,6 +53,12 @@ def prep(a):
                 d = float(np.mean([np.abs(S[i + j] - S[i + m - XF + j]).mean() for j in range(XF)]))
                 if best is None or d < best[0]: best = (d, i, m)
         seam, i0, n = best
+    elif a.play == 'PING':
+        # ping-pong loop (F + reversed F): seam = two adjacent frames -> no crossfade ghost even when the head moves a lot (r1 lô 2: LOOP seam 11-17 MAE ghosted).
+        # export half the loop; pick the half-window that stays closest to the clip's rest pose (median small frame) so the bounce looks like calm motion.
+        n = min(avail, want // 2 + 1); med = np.median(np.stack(S[lead:]), axis=0)
+        sc = [float(np.mean([np.abs(S[i + j] - med).mean() for j in range(0, n, 4)])) for i in range(lead, N - n + 1)]
+        i0 = lead + int(np.argmin(sc)); seam = 0.0
     else:
         i0, n = lead, min(want, avail); seam = None
     os.makedirs(f'{a.work}/anchor/tools/dl24', exist_ok=True); os.makedirs(f'{a.work}/anchor/green', exist_ok=True)
@@ -79,6 +85,7 @@ def post(a):
     G = f'{a.work}/anchor/green'; col, msk = f'{G}/kfull_pro/{a.id}.mp4', f'{G}/kmask_pro/{a.id}.mkv'
     os.makedirs(a.out, exist_ok=True)
     F = decode(col); A = decode(msk, 'gray').astype(np.float32) / 255; N = min(len(F), len(A)); H, W = F.shape[1:3]
+    if a.play == 'PING': F, A = bounce(F, A); N = len(F)
     if a.play == 'LOOP' and N > 3 * XF:   # crossfade (premultiplied) last XF frames into the first XF: out = F[XF:N-XF] + blend
         Fp = F.astype(np.float32) * A[..., None]; body = list(range(XF, N - XF)); oF, oA = [], []
         for k in body: oF.append(Fp[k]); oA.append(A[k])
@@ -155,6 +162,10 @@ def post(a):
     json.dump(res, open(f'{a.out}/{a.id}.web.json', 'w'), indent=1); print(json.dumps(res))
 
 
+def bounce(F, A):
+    """ping-pong loop: F[0..n-1] + F[n-2..1] -> 2n-2 frames, every step (seam included) is one source frame apart"""
+    k = list(range(len(F))) + list(range(len(F) - 2, 0, -1)); return F[k], A[k]
+
 def xfade(F, A):
     """loop seam: crossfade (premultiplied) the last XF frames into the first XF -> F[XF:N-XF] + blend"""
     N = len(F)
@@ -173,7 +184,7 @@ def app(a):
     swap still <-> video without a jump), composited OPAQUE on each lesson background, H.264 <= --max-kb, opaque WebP poster = frame 0."""
     G = f'{a.work}/anchor/green'
     F = decode(f'{G}/kfull_pro/{a.id}.mp4'); A = decode(f'{G}/kmask_pro/{a.id}.mkv', 'gray').astype(np.float32) / 255
-    n = min(len(F), len(A)); F, A = xfade(F[:n], A[:n]) if a.play == 'LOOP' else (F[:n], A[:n]); N = len(F)
+    n = min(len(F), len(A)); F, A = xfade(F[:n], A[:n]) if a.play == 'LOOP' else bounce(F[:n], A[:n]) if a.play == 'PING' else (F[:n], A[:n]); N = len(F)
     S = cv2.cvtColor(cv2.imread(a.still, cv2.IMREAD_UNCHANGED), cv2.COLOR_BGRA2RGBA); Hs, Ws = S.shape[:2]; Sa = S[..., 3].astype(np.float32) / 255
     def gray_on(rgb, al):   # same neutral backdrop for both -> features only from the person
         return cv2.cvtColor((rgb.astype(np.float32) * al[..., None] + 128 * (1 - al[..., None])).astype(np.uint8), cv2.COLOR_RGB2GRAY)
@@ -210,7 +221,7 @@ def app(a):
     Sm = cv2.resize(Sa, (OW, OH), interpolation=cv2.INTER_AREA)
     # the loop is seamless -> rotate it so frame 0 (= poster, first frame after the still) is the frame closest to the still (eyes open, same pose)
     Sg = cv2.resize(S[..., :3].astype(np.float32) * Sa[..., None], (OW, OH), interpolation=cv2.INTER_AREA) + 128 * (1 - Sm[..., None])
-    d = [float(np.abs(fp + 128 * (1 - aw[..., None]) - Sg)[: OH // 2].mean()) for fp, aw in W0]; k0 = int(np.argmin(d)) if a.play == 'LOOP' else 0
+    d = [float(np.abs(fp + 128 * (1 - aw[..., None]) - Sg)[: OH // 2].mean()) for fp, aw in W0]; k0 = int(np.argmin(d)) if a.play in ('LOOP', 'PING') else 0
     W0 = W0[k0:] + W0[:k0]; a0 = W0[0][1]
     iou = float(((a0 > 0.5) & (Sm > 0.5)).sum() / max(1, ((a0 > 0.5) | (Sm > 0.5)).sum()))
     os.makedirs(a.out, exist_ok=True); res = dict(id=a.id, person=a.person, state=a.state, still=os.path.basename(a.still), start_frame=k0, still_mae=round(d[k0], 2), align=how, inliers=inl, scale=round(scale, 4), iou_vs_still=round(iou, 4), frames=N, size=[OW, OH], themes={})

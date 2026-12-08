@@ -54,10 +54,10 @@ jobs:
         env: { ID: '${{ matrix.c.id }}' }
         run: python3 scripts/video/matte_qa.py layer work/anchor/green "$ID" | tee "work/$ID.qa.json" || true
       - name: Web renditions + sheets
-        env: { ID: '${{ matrix.c.id }}', PLAY: '${{ matrix.c.play }}', WHO: '${{ matrix.c.person }}', ST: '${{ matrix.c.still }}' }
+        env: { ID: '${{ matrix.c.id }}', PLAY: '${{ matrix.c.play }}', WHO: '${{ matrix.c.person }}', ST: '${{ matrix.c.still }}', AL: '${{ matrix.c.align || matrix.c.still }}' }
         run: |
           python3 scripts/video/ft_pilot.py post work out --id "$ID" --play "$PLAY"
-          python3 scripts/video/ft_pilot.py app work out --id "$ID" --person "$WHO" --still "ft-pilot/ref/$WHO-$ST-640.webp" --state "$ST" --play "$PLAY"
+          python3 scripts/video/ft_pilot.py app work out --id "$ID" --person "$WHO" --still "ft-pilot/ref/$WHO-$AL-640.webp" --state "$ST" --play "$PLAY"
           cp "work/$ID.prep.json" "work/$ID.qa.json" work/anchor/green/kmask_pro/*.json out/ 2>/dev/null || true
       - uses: actions/upload-artifact@v4
         if: always()
