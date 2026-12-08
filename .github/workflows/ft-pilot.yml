@@ -4,7 +4,7 @@ name: ft pilot
 on:
   push:
     branches: ['ft-pilot*']
-permissions: { contents: read }
+permissions: { contents: read, actions: read }
 concurrency: { group: 'ft-pilot-${{ github.ref }}', cancel-in-progress: true }
 jobs:
   plan:
@@ -35,10 +35,19 @@ jobs:
         run: |
           pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.5.1
           pip install -q transformers==4.46.3 pymatting==1.1.13 opencv-python-headless==4.10.0.84 numpy==2.1.3 scipy==1.14.1 pillow==11.0.0
+      - name: Reuse matte layers (ft-pilot/from_run)
+        id: reuse
+        if: hashFiles('ft-pilot/from_run') != ''
+        env: { GH_TOKEN: '${{ github.token }}', ID: '${{ matrix.c.id }}', REPO: '${{ github.repository }}' }
+        run: |
+          RUN=$(tr -dc 0-9 < ft-pilot/from_run); mkdir -p work/anchor/green
+          gh run download "$RUN" -R "$REPO" -n "matte-$ID" -D work/anchor/green && echo hit=1 >> "$GITHUB_OUTPUT"
       - name: Prep (lead frame, loop window)
+        if: steps.reuse.outputs.hit != '1'
         env: { ID: '${{ matrix.c.id }}', APP: '${{ matrix.c.app_s }}', PLAY: '${{ matrix.c.play }}' }
         run: python3 scripts/video/ft_pilot.py prep "ft-pilot/src/$ID.mp4" work --id "$ID" --app-s "$APP" --play "$PLAY"
       - name: Matte (ViTMatte)
+        if: steps.reuse.outputs.hit != '1'
         env: { ID: '${{ matrix.c.id }}' }
         run: python3 scripts/video/matte_pro.py "work/anchor/tools/dl24/$ID.mp4" work/anchor/green --id "$ID" --engine vitmatte --spill-hair 40 --spill-zone all --edge-pull 0.7
       - name: Edge QA (matte_qa, info)

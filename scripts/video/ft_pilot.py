@@ -199,9 +199,11 @@ def app(a):
     scale = float(np.hypot(M[0, 0], M[1, 0]))
     OW = a.ow; OH = int(round(OW * Hs / Ws / 2)) * 2
     def warp(f, al):
-        # REPLICATE: the clip ends a few px above the still's bottom edge -> extend the cut torso down (sides/top are background = alpha 0 anyway)
-        fp = cv2.warpAffine(f.astype(np.float32) * al[..., None], M, (Ws, Hs), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
-        aw = cv2.warpAffine(al, M, (Ws, Hs), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE).clip(0, 1)
+        # the clip ends a few px above the still's bottom edge -> extend ONLY downward (pad source bottom by replicating its last row; r4 replicate on all
+        # sides smeared the torso sideways), everything else outside the source = background (alpha 0)
+        pad = 160; fpm = cv2.copyMakeBorder(f.astype(np.float32) * al[..., None], 0, pad, 0, 0, cv2.BORDER_REPLICATE); alm = cv2.copyMakeBorder(al, 0, pad, 0, 0, cv2.BORDER_REPLICATE)
+        fp = cv2.warpAffine(fpm, M, (Ws, Hs), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_CONSTANT, borderValue=0)
+        aw = cv2.warpAffine(alm, M, (Ws, Hs), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_CONSTANT, borderValue=0).clip(0, 1)
         fp = cv2.resize(fp, (OW, OH), interpolation=cv2.INTER_AREA); aw = cv2.resize(aw, (OW, OH), interpolation=cv2.INTER_AREA)
         return fp, aw   # premultiplied colour, alpha
     W0 = [warp(F[i], A[i]) for i in range(N)]
