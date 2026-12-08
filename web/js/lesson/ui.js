@@ -113,6 +113,7 @@
   const lvOn = () => {
     try { const m = /[?&]lvembed=([01])\b/.exec(location.href); if (m) ls.set('lk.lv_embed', m[1]); const f = ls.get('lk.lv_embed'); if (f === '1' || f === '0') return f === '1'; const c = JSON.parse(ls.get('lk.cfg') || 'null'), v = c && c.v && c.v.lv_embed; return v === true || v === '1' || v === 'true'; } catch (e) { return false; }
   };
+  const sesOn = () => { try { const m = /[?&]ses=([01])\b/.exec(location.href); if (m) ls.set('lk.ses', m[1]); const c = JSON.parse(ls.get('lk.cfg') || 'null'), v = c && c.v || {}, p = +v.ses_pct || 0; if (v.ses_kill === '1' || v.ses_kill === true) return false; const o = ls.get('lk.ses'); if (o === '1' || o === '0') return o === '1'; return v.ses === true || v.ses === '1' || (p > 0 && (+ls.get('lk.ub') || 0) % 100 < p); } catch (e) { return false; } }; // 🕔 cờ ses: Phiên 5 phút (docs/specs/session-5min.md)
   routes.lesson = async function (arg) {
     css(); cleanup();
     // mặt vẽ + mốc nạp theo Ý ĐỊNH (bản đồ bài cũng là trang chủ khi lesson_mix → không nạp sẵn ở đó): vào bài, hoặc vừa chạm/focus nút vào bài → câu đầu kịp mốc CI (pre)
@@ -139,7 +140,8 @@
       pool0 = cards.concat(nearW); if (new Set(pool0.map(c => c.word)).size < 10) pool0 = pool0.concat(STARTER());
       const stg = state.settings || {}; lvlS = E.sentLevel(window.Ux1 && Ux1.level ? Ux1.level() : 2, App.exam ? App.exam() : '', (stg.goalPick || {}).target || stg.examTarget);
     }
-    const items = story ? E.storyItems(story, meanLang(), n + 1) : E.build(picks, { seed: demo ? 7 + n : Date.now(), pool: pool0, near: nearW, level: lvlS, hasImg: (w, p) => !!imgUrl(w, p), off: offNow(), lpic: true, mpic: true, dict: true, gold: w => (self.LESSON_GOLD || {})[String(w || '').toLowerCase().trim()], only: node.kind === 'listen' ? E.KIND.listen.concat('lpic', 'dict') : E.KIND[node.kind], calm: ux, gloss: sentGloss, mean: nativeMean, vi: nativeLang() === 'vi' });
+    const SES = !story && !XS && redo < 0 && node.kind !== 'listen' && sesOn();
+    const items = story ? E.storyItems(story, meanLang(), n + 1) : SES ? E.session(cards, { seed: demo ? 7 + n : Date.now(), pool: pool0, near: nearW, level: lvlS, hasImg: (w, p) => !!imgUrl(w, p), off: offNow(), lpic: true, mpic: true, dict: true, gold: w => (self.LESSON_GOLD || {})[String(w || '').toLowerCase().trim()], calm: ux, gloss: sentGloss, mean: nativeMean, vi: nativeLang() === 'vi', starter: STARTER() }).items : E.build(picks, { seed: demo ? 7 + n : Date.now(), pool: pool0, near: nearW, level: lvlS, hasImg: (w, p) => !!imgUrl(w, p), off: offNow(), lpic: true, mpic: true, dict: true, gold: w => (self.LESSON_GOLD || {})[String(w || '').toLowerCase().trim()], only: node.kind === 'listen' ? E.KIND.listen.concat('lpic', 'dict') : E.KIND[node.kind], calm: ux, gloss: sentGloss, mean: nativeMean, vi: nativeLang() === 'vi' });
     if (!story && lvOn()) items.unshift({ id: 0, type: 'video', free: true, word: '#video', card: null, retry: 0, words: picks.map(p => p.word) }); // 🎞️ demo video nhúng (cờ lv_embed)
     const prev = ls.get('lk.lsn.who'), V2 = !story && v2On(), DUO = !!story && duoOn(), who = V2 ? 'ama' : prev === 'ama' ? 'carlos' : 'ama'; if (!V2) ls.set('lk.lsn.who', who); // xen kẽ Ama / Carlos mỗi bài
     if (cardOn()) setTimeout(cardReady, 800);
@@ -306,6 +308,8 @@
     const audioText = it.type === 'gap' || it.type === 'build' ? it.sent : it.answer;
     if (it.type === 'line') return L.frame === 'duo' ? lineDuo(it) : line(it);
     if (it.type === 'video') return video(it);
+    if (it.type === 'intro') return intro(it);
+    if (it.type === 'write') return write(it);
     const chat = $('#lsnChat'); if (chat) chat.hidden = true; // bài kiểm giữa truyện: ẩn lời thoại
     if (it.type === 'q') {
       bub.innerHTML = tag + (L.v2 && L.teacher && L.teacher.line ? `<span class="sr-only">${esc(TITLE(it))}</span>` : esc(TITLE(it))) + ST.lsnSub(it.prompt, 'en');
@@ -418,6 +422,24 @@
   }
 
   // 🎞️ Bước xem video: gói lvideo + manifest chỉ tải khi bước này mở
+  function intro(it) { // 🕔 giới thiệu 1 từ (không chấm): từ · phiên âm · nghĩa · câu mẫu → Tiếp tục
+    const c = it.card, m = nativeMean(c) || c.vi || '', ex = c.ex || '';
+    $('#lsnBub').textContent = t('Từ mới');
+    $('#lsnBody').innerHTML = `<div class="lsn-intro"><b class="lsn-iw">${esc(c.word)}</b>${m ? `<p>${esc(m)}</p>` : ''}${ex ? `<p class="small">${esc(ex)}</p>` : ''}</div>`;
+    const foot = $('#lsnFoot'); foot.className = 'lsn-foot';
+    foot.innerHTML = `<div><button class="btn lg" id="lsnPl" type="button" aria-label="${esc(t('Nghe'))}">🔊</button><span class="grow"></span><button class="btn primary lg" id="lsnGo">${t('Tiếp tục')}</button></div>`;
+    $('#lsnPl').onclick = () => say(c.word, false);
+    $('#lsnGo').onclick = () => { if (!L || L.dead || L.sess.cur !== it) return; L.sess.answer(true); next(); };
+  }
+  function write(it) { // 🕔 Viết 1 câu với từ vừa học: bỏ qua được, không trừ điểm
+    $('#lsnBub').textContent = t('Viết một câu với “{w}”', { w: it.word });
+    $('#lsnBody').innerHTML = `<textarea id="lsnW" class="lsn-in" rows="2" lang="en" aria-label="${esc(t('Câu của bạn'))}"></textarea>${it.sent ? `<p class="small">${esc(it.sent)}</p>` : ''}`;
+    const foot = $('#lsnFoot'); foot.className = 'lsn-foot';
+    foot.innerHTML = `<div><button class="btn lg" id="lsnSk" type="button">${t('Bỏ qua')}</button><span class="grow"></span><button class="btn primary lg" id="lsnGo">${t('Xong')}</button></div>`;
+    const go = () => { if (!L || L.dead || L.sess.cur !== it) return; it.free = true; L.sess.answer(true); next(); };
+    $('#lsnGo').onclick = $('#lsnSk').onclick = go;
+  }
+
   function video(it) {
     $('#lsnBub').textContent = t('Xem video bài học');
     $('#lsnBody').innerHTML = '<div class="lsn-vid" id="lsnVid"></div>';
