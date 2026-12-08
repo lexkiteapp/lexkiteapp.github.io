@@ -222,6 +222,7 @@ node scripts/test/motion-core.mjs
 node scripts/test/tpl1b-pipeline.mjs
 node scripts/test/video-layout.mjs
 node scripts/test/video-web.mjs
+node scripts/test/video-manifest.mjs
 node scripts/test/qa-classify.mjs
 node scripts/test/shorts-scale.mjs
 node scripts/test/yt-manual.mjs
