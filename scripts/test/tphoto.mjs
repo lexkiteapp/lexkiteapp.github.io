@@ -80,4 +80,4 @@ for (const n of ['u1home', 'lesson', 'espr', 'dayv2', 'settings', 'd0']) ok(new 
 ok(/tphoto/.test(fs.readFileSync('web/js/d0.js', 'utf8')), 'd0.js flags() phải có tphoto (đo D1/D7 theo nhóm)');
 ok(/\btphoto\b/.test(fs.readFileSync('scripts/build-i18n.sh', 'utf8')), 'build-i18n.sh LAZY thiếu tphoto');
 if (errs.length) { console.error('✗ tphoto:\n  - ' + errs.join('\n  - ')); process.exit(1); }
-console.log('✓ tphoto: 17 ảnh × 2 khổ, cờ 50/50 + tắt khẩn, slot/mount, 15 ngôn ngữ, credits AI');
+console.log('✓ tphoto: 17 ảnh × 2 khổ + clip idle 2 người × sáng/tối, cờ 50/50 + tắt khẩn, slot/mount, 15 ngôn ngữ, credits AI');
