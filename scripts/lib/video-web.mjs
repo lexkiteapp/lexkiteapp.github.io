@@ -11,6 +11,7 @@ export const MANIFEST = 'web/data/videos.json';
 export const CAPTIONS_DIR = 'content/video/web/captions';
 export const APPROVED = 'content/video/web/approved.json';
 export const CDN = 'https://media.lexkite.com/video/';
+export const WORDS_QA = 'content/video/web/words-qa.json';   // sổ cổng timing từ: { <id>: { rev, ok, n, median, p95 } } – scripts/video/caption_words_qa.py ghi
 export const MIN_SCORE = 90;
 export const TEMPLATES = ['three', 'fix', 'ab', 'ways', 'pov'];
 const SKILL = { three: 'speaking', fix: 'grammar', ab: 'grammar', ways: 'speaking', pov: 'listening' };
@@ -60,6 +61,38 @@ export function sentences(timeline, text) {
   return out;
 }
 /** Tiếng Anh: cắt câu thành cụm ≤ 42 ký tự theo mốc từng từ (dễ đọc trên khung dọc). */
+// ---- Timing từ cho bản web (CU1): content/video/web/captions/<id>.words.json = [{ w, s, e }] (ms từ đầu video), khớp token với transcript đã soát
+export const wordTokens = text => String(text || '').split(/\s+/).filter(Boolean);
+/** Từ các câu của sentences(): mốc từng token; thiếu mốc ở BẤT KỲ câu nào (hoặc lệch số token) → null (không có karaoke, vẫn phụ đề theo câu). */
+export function wordsOf(sents) {
+  const out = [];
+  for (const x of sents || []) {
+    const t = wordTokens(x.text); if (!Array.isArray(x.words) || x.words.length !== t.length) return null;
+    t.forEach((w, i) => out.push({ w, s: Math.round(x.words[i][0] * 1000), e: Math.round(x.words[i][1] * 1000) }));
+  }
+  for (let i = 0; i < out.length; i++) { if (out[i + 1]) out[i].e = Math.min(out[i].e, out[i + 1].s); out[i].e = Math.max(out[i].e, out[i].s); }
+  return out.length ? out : null;
+}
+/** Lỗi của một tệp words.json: đơn điệu, không chồng, trong thời lượng (+0,25 s), số token và chữ = transcript. */
+export function validateWords(words, tokens, durationSec) {
+  const err = [];
+  if (!Array.isArray(words) || !words.length) return ['words: cần mảng [{w,s,e}] không rỗng'];
+  if (words.length !== tokens.length) err.push(`words: ${words.length} từ ≠ ${tokens.length} token của transcript`);
+  const end = durationSec > 0 ? Math.round(durationSec * 1000) + 250 : Infinity;
+  for (let i = 0; i < words.length; i++) {
+    const x = words[i], p = `words[${i}]`;
+    if (!x || typeof x.w !== 'string' || !Number.isInteger(x.s) || !Number.isInteger(x.e)) { err.push(`${p}: cần { w: chuỗi, s, e: số nguyên ms }`); break; }
+    if (tokens[i] !== undefined && x.w !== tokens[i]) { err.push(`${p}: "${x.w}" ≠ token "${tokens[i]}"`); break; }
+    if (x.s < 0 || x.e < x.s) { err.push(`${p}: mốc không hợp lệ (${x.s}–${x.e})`); break; }
+    if (x.e > end) { err.push(`${p}: ${x.e} ms vượt thời lượng ${Math.round(durationSec * 1000)} ms`); break; }
+    if (i && x.s < words[i - 1].s) { err.push(`${p}: không đơn điệu (${x.s} < ${words[i - 1].s})`); break; }
+    if (i && x.s < words[i - 1].e) { err.push(`${p}: chồng từ trước (${x.s} < ${words[i - 1].e})`); break; }
+  }
+  return err;
+}
+/** Sổ cổng timing từ: bản dựng (rev) đã đo và ĐỎ → không qua eligible(); chưa đo → dựng lại. */
+export const wordsFailed = (ledger, id, rev) => !!(ledger && ledger[id] && ledger[id].rev === rev && ledger[id].ok === false);
+export const wordsPending = (ledger, id, rev) => !(ledger && ledger[id] && ledger[id].rev === rev);
 export function enCues(sents, max = 42) {
   const cues = [];
   for (const x of sents) {
@@ -157,6 +190,7 @@ export function validateManifest(m) {
     if (!(it.duration > 3 && it.duration < 120)) bad('duration');
     for (const k of ['src', 'poster']) if (!/^https:\/\/media\.lexkite\.com\/video\/[a-z0-9_]+\/[a-z0-9_.-]+$/.test(it[k] || '')) bad(k);
     if (!/^https:\/\/media\.lexkite\.com\/video\/[a-z0-9_]+\/en-[0-9a-f]{8}\.vtt$/.test(it.vtt_en || '')) bad('vtt_en');
+    if ('words_en' in it && !/^https:\/\/media\.lexkite\.com\/video\/[a-z0-9_]+\/words-[0-9a-f]{8}\.json$/.test(it.words_en || '')) bad('words_en');
     if ('vtt' in it) bad('vtt: chỉ phụ đề tiếng Anh (vtt_en), không phụ đề dịch');
     const q = it.quiz;
     if (q && (!S(q.q, 300) || !Array.isArray(q.options) || q.options.length < 2 || !(q.answer >= 0 && q.answer < q.options.length))) bad('quiz');
@@ -235,7 +269,7 @@ export function assetVerdict(status, acao) {
  *  → { bad: [{id,url,verdict,status}], down: [...] } – bad = lỗi thật (chặn publish), down = máy chủ chưa phục vụ (hoãn mục). */
 export async function verifyAssets(items, { fetchImpl = fetch, tries = 3, waitMs = 5000 } = {}) {
   const bad = [], down = [];
-  for (const it of items) for (const url of [it.src, it.poster, it.vtt_en].filter(Boolean)) {
+  for (const it of items) for (const url of [it.src, it.poster, it.vtt_en, it.words_en].filter(Boolean)) {
     let v = 'down', st = 0;
     for (let i = 0; i < tries && v === 'down'; i++) {
       if (i) await new Promise(r => setTimeout(r, waitMs * i));
