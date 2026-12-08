@@ -205,7 +205,9 @@ class WordEnv(
         val v = verbs()
         return lock.withLock {
             usageV ?: run {
-                val files = USAGE_FILES.map { script("js/usage/$it") }
+                // 07/12: dữ liệu dời sang cpack/usage (tên theo mã băm → cpack/manifest.json)
+                val man = runCatching { kotlinx.serialization.json.Json.parseToJsonElement(script("cpack/manifest.json")) as? JsonObject }.getOrNull()
+                val files = USAGE_FILES.map { script((man?.get("cpack/usage/$it") as? JsonPrimitive)?.content ?: "cpack/usage/$it") }
                 Usage.fromScripts(files, script("js/usage-index.js").ifEmpty { "LK_USAGE_IDX = {};" }, v).also { if (files.any { it.isNotEmpty() }) usageV = it }
             }
         }

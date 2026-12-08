@@ -119,7 +119,7 @@ export function mkApp(E, { cards = {}, settings = {}, stats, game } = {}) {
   sb.App = new Proxy(app, { get: (a, k) => (k in a ? a[k] : (...x) => ''), set: (a, k, v) => { a[k] = v; return true; } });
   // exact app.js source for the helpers the vocabulary pages share
   const appSrc = rd('web/js/app.js');
-  const sliceMany = [/const ORIGINS = \{/, /function origin\(c\) \{/, /const topicOf = id =>/, /const inDeck = w =>/, /const forgetting = \(\) =>/, /const masteredCount = \(\) =>/, /async function addWord\(entry, context, \{ silent \} = \{\}\) \{/, /function personalCollections\(\) \{/, /function topicCard\(tp, lvf\) \{/].map(re => slice(appSrc, re));
+  const sliceMany = [/const ORIGINS = \{/, /function origin\(c\) \{/, /const topicOf = id =>/, /const inDeck = w =>/, /const forgetting = \(\) =>/, /const masteredCount = \(\) =>/, /async function addWord\(entry, context, \{ silent \} = \{\}\) \{/].map(re => slice(appSrc, re)).concat([/function personalCollections\(\) \{/, /function topicCard\(tp, lvf\) \{/].map(re => slice(rd('web/js/library-page.js'), re)));
   const prelude = `const { Store, SRS, Cards, Stats, Golden, DEFAULT_SETTINGS, todayKey, endOfToday, DAY } = Core; const { TOPICS, INDEX, GROUPS } = IELTS_DATA; const { $, $$, esc, highlight, toast, modal, closeModal, speak, pic, levelChip, posChip, ring } = UI; const state = App.state; let topIx = null; const enrichLater = App.enrichLater, updateChrome = App.updateChrome, masteryDots = App.masteryDots;\n`;
   const fns = vm.runInContext(`(function(){ ${prelude}${sliceMany.join('\n')}\n return { ORIGINS, origin, topicOf, inDeck, forgetting, masteredCount, addWord, personalCollections, topicCard }; })()`, sb, { filename: 'web/js/app.js#slices' });
   Object.assign(app, fns); app.isPhrase = c => /\s/.test(c.word.trim()) || c.pos === 'phrase' || c.topic === 'phrases'; // web/js/phrases.js:262 (loaded in every app session)
@@ -316,8 +316,8 @@ async function mistakeCases() {
 
 // ============================================================ #/deck · #/library · #/topic · word-book ops · #/practice sources (app.js + study.js slices) ============================================================
 /** Evaluate an exact app.js page function (routes.X / editCard) with the closure names it needs. */
-function appFn(E, A, re) {
-  const { app } = A, src = slice(rd('web/js/app.js'), re);
+function appFn(E, A, re, file = 'web/js/app.js') {
+  const { app } = A, src = slice(rd(file), re);
   const ctx = { ankiAll: () => ({ cards: Object.values(app.state.cards), name: 'Sổ từ' }), sharedPreview() {}, importData() {}, shareDeck() {}, packDeck() {} };
   const wrapper = `(function (routes, App, ctx, editCard) { const state = App.state, view = App.view; const { Store, SRS, Cards, todayKey, endOfToday } = Core; const { TOPICS, INDEX, GROUPS } = IELTS_DATA; const { $, $$, esc, highlight, toast, modal, closeModal, speak, pic, levelChip, posChip, ring } = UI; const Sfx_ = Sfx;
     const masteryDots = App.masteryDots, bindCommon = App.bindCommon, origin = App.origin, ORIGINS = App.ORIGINS, forgetting = App.forgetting, inDeck = App.inDeck, masteredCount = App.masteredCount, topicOf = App.topicOf, addWord = App.addWord, personalCollections = App.personalCollections, updateChrome = App.updateChrome;
@@ -363,7 +363,7 @@ async function deckLibraryTopic(decks) {
     for (const sid of ['filterTopic', 'filterFrom', 'filterM']) { // a real <select> reports its <option selected>; the recording DOM must do the same (a test/user assignment wins)
       const el = E.dom.$('#' + sid); let ov; Object.defineProperty(el, 'value', { get() { if (ov !== undefined) return ov; const blk = new RegExp('id="' + sid + '"[\\s\\S]*?</select>').exec(E.dom.view.innerHTML); const m = blk && /<option value="([^"]*)"\s+selected/.exec(blk[0]); return m ? m[1] : ''; }, set(v) { ov = v; } });
     }
-    vm.runInContext(appFn(E, A, /routes\.deck = function \(arg, query\) \{/), E.sb)(A.routes, A.app, {}, null);
+    vm.runInContext(appFn(E, A, /routes\.deck = function \(arg, query\) \{/, 'web/js/deck-page.js'), E.sb)(A.routes, A.app, {}, null);
     await A.routes.deck('', new URLSearchParams(qs)); await settle(3);
     for (const [k, id2] of [['q', '#filterQ'], ['topic', '#filterTopic'], ['from', '#filterFrom'], ['m', '#filterM']]) if (f[k] != null) { E.dom.$(id2).value = f[k]; for (const fn of E.dom.$(id2)._ls.input || []) fn(); }
     const html = E.dom.$('#deckList').innerHTML, rows = html.split('class="deck-row"').slice(1).map(deckRow);
@@ -387,7 +387,7 @@ async function deckLibraryTopic(decks) {
     E.dom.resolveList('#libTabs button', () => { const h = E.dom.view.innerHTML; if (E.__h !== h) { E.__h = h; E.__t = attrs(h, /data-g="(\w+)"/g).map(g => { const b = E.dom.mkEl('b'); b.dataset.g = g; b._tog = (c, f) => { if (c === 'on' && f) E.__on = g; }; return b; }); } return E.__t; });
     E.dom.resolve('#libTabs .on', () => { const e = E.dom.mkEl('on'); e.dataset.g = E.__on ?? (/data-g="(\w+)" class="on"/.exec(E.dom.view.innerHTML) || [])[1]; return e; });
     E.dom.resolveList('[data-lvf]', () => { const h = E.dom.view.innerHTML; if (E.__lh !== h) { E.__lh = h; E.__l = attrs(h, /data-lvf="(\w*)"/g).map(v => { const b = E.dom.mkEl('l'); b.dataset.lvf = v; return b; }); } return E.__l; });
-    vm.runInContext(appFn(E, A, /routes\.library = function \(arg, query\) \{/), E.sb)(A.routes, A.app, {}, null);
+    vm.runInContext(appFn(E, A, /routes\.library = function \(arg, query\) \{/, 'web/js/library-page.js'), E.sb)(A.routes, A.app, {}, null);
     await A.routes.library('', new URLSearchParams(qs));
     const snap = () => { const h = E.dom.$('#libBody').innerHTML; return { tab: E.dom.$('#libTabs .on').dataset.g, sections: h.split('<div class="section-title"').slice(1).map(sec => ({ heading: unesc((/<h2>(.*?)<\/h2>/.exec(sec) || [])[1]) || '', viewAll: ((/data-go-g="(\w+)">(.*?)<\/a>/.exec(sec) || []).slice(1).join('|')) || null, topics: [...sec.matchAll(/href="#\/topic\/([^"?]+)(?:\?lv=(\w+))?"/g)].map(m => m[2] ? m[1] + '?lv=' + m[2] : m[1]), collections: attrs(sec, /href="#\/deck\?from=(\w+)"/g) })), empty: /class="card empty"/.test(h) ? (/<div class="em">(.*?)<\/div>/.exec(h) || [])[1] : null }; };
     const steps = [{ after: 'open', ...snap() }];
@@ -411,7 +411,7 @@ async function deckLibraryTopic(decks) {
     const { E, A } = await open('B', '#/topic/' + tid);
     let libCalled = 0; A.routes.library = () => { libCalled++; };
     E.dom.resolveList('#lvTabs button', () => { const h = E.dom.view.innerHTML; if (E.__h !== h) { E.__h = h; E.__t = attrs(h, /data-lv="(\w*)"/g).map(v => { const b = E.dom.mkEl('b'); b.dataset.lv = v; return b; }); } return E.__t; });
-    vm.runInContext(appFn(E, A, /routes\.topic = function \(id, query(?:, noX)?\) \{/), E.sb)(A.routes, A.app, {}, null);
+    vm.runInContext(appFn(E, A, /routes\.topic = function \(id, query(?:, noX)?\) \{/, 'web/js/library-page.js'), E.sb)(A.routes, A.app, {}, null);
     await A.routes.topic(tid, new URLSearchParams(qs)); await settle(3);
     const snap = () => { const h = E.dom.$('#wordList').innerHTML; return { count: E.dom.$('#tCount').textContent, addAll: { label: E.dom.$('#addAll').textContent, disabled: E.dom.$('#addAll').disabled }, words: h.split('class="word-row"').slice(1).map(r => ({ word: decodeURIComponent((/class="w" href="#\/dict\/([^"]+)"/.exec(r) || [])[1]), inDeck: !/data-add-seed/.test(r) })) }; };
     const pre = libCalled ? { fallbackToLibrary: true } : { title: (/<h1[^>]*>(.*?)<\/h1>/.exec(E.dom.view.innerHTML) || [])[1], back: (/<a href="(#\/library\?g=\w+)"/.exec(E.dom.view.innerHTML) || [])[1], levels: attrs(E.dom.view.innerHTML, /data-lv="(\w*)"/g), links: attrs(E.dom.view.innerHTML, /<a class="btn" href="([^"]+)"/g), ...snap() };
@@ -437,7 +437,7 @@ async function deckLibraryTopic(decks) {
     await step('add-phrase', { entry: 'look forward to' }, () => A.app.addWord({ word: 'look forward to', vi: 'mong đợi', pos: 'phrase', ex: 'I look forward to meeting you.', topic: 'phrases' }, null));
     await step('add-6-contexts', { contexts: 6 }, async () => { for (let i = 0; i < 6; i++) { E.clock.t += 1000; await A.app.addWord(ent, { text: 'ctx number ' + i, source: '' }); } });
     // edit dialog (editCard): save fields, reset progress, delete
-    const editSrc = slice(rd('web/js/app.js'), /function editCard\(word, after\) \{/);
+    const editSrc = slice(rd('web/js/deck-page.js'), /function editCard\(word, after\) \{/);
     const editCard = vm.runInContext(`(function (App) { const state = App.state, routes = App.routes; const { SRS, Cards } = Core; const { $, esc, toast, modal, closeModal } = UI; const updateChrome = App.updateChrome; ${editSrc}\n return editCard; })`, E.sb)(A.app);
     const $e = E.dom.$;
     await step('edit-save', { word: 'curriculum', vi: 'giáo trình', ipa: '/kəˈrɪk/', ex: 'My own example.', note: 'mẹo', image: 'https://example.com/i.png' }, async () => { editCard('curriculum'); Object.assign($e('#eVi'), { value: ' giáo trình ' }); $e('#eIpa').value = '/kəˈrɪk/'; $e('#eEx').value = 'My own example.'; $e('#eNote').value = 'mẹo'; $e('#eImg').value = 'https://example.com/i.png'; await $e('#eSave').onclick(); });
@@ -715,7 +715,7 @@ async function writingCases() {
 async function usageVerbCases() {
   const out = { usage: {}, verb: {} };
   const sb = { console, Math, JSON, t, Date, localStorage: memStorage(), sessionStorage: memStorage(), location: { hash: '' } }; sb.self = sb; sb.window = sb; sb.globalThis = sb; vm.createContext(sb);
-  for (const f of ['web/js/verbs-core.js', 'web/js/usage-index.js', ...fs.readdirSync(R('web/js/usage')).sort().map(f => 'web/js/usage/' + f), 'web/js/usage-core.js']) vm.runInContext(rd(f), sb, { filename: f });
+  for (const f of ['web/js/verbs-core.js', 'web/js/usage-index.js', ...fs.readdirSync(R('web/cpack/usage')).sort().map(f => 'web/cpack/usage/' + f), 'web/js/usage-core.js']) vm.runInContext(rd(f), sb, { filename: f });
   const U = sb.LK_USAGE, V = sb.LK_VERBS, IDX = sb.LK_USAGE_IDX;
   const brief = e => ({ kind: e.kind, sub: e.sub, key: e.key, items: e.items.map(i => ({ h: i.h, vi: i.vi, en: i.en, ex: i.ex })), ex: e.ex, notes: e.notes, mis: e.mis, col: e.col, lessons: e.lessons, reg: e.reg, quiz: e.quiz, k: e.k, pos: e.pos, rel: e.rel, f: e.f });
   const sample = '@a interested\n+ in | quan tâm | wanting to know | She is interested [in] art.\nx Are you interested [in] jazz?\n# ghi chú | note\n! interested about => interested in | sai | wrong\n= highly interested, genuinely interested\n> adjectives-prepositions\n~ neutral | trung tính | neutral\n? He is good [at|in|on] maths.\n';
@@ -725,12 +725,12 @@ async function usageVerbCases() {
   out.usage.suggest = ['inter', 'dep', 'on', 'affe', 'zz', ''].map(x => ({ input: x, n: 8, out: U.suggest(x, 8), why: 'suggest(): resolved key first, then keys starting with q (shortest first), then keys containing q' }));
   out.usage.near = ['intrested', 'dependd', 'adbice', 'xyzxyz'].map(x => ({ input: x, out: U.near(x, 6), why: 'near(): edit distance ≤ 2 (Levenshtein, length diff ≤ 2), closest first, max 6' }));
   out.usage.lookup = ['interested', 'affect', 'stop', 'hardly', 'zzzz'].map(k => { const r = U.lookup(k); return { input: k, out: { key: r.key, count: r.count, ...Object.fromEntries(['p', 'v', 'a', 's', 'c'].map(x => [x, r[x].map(e => e.key)])) }, why: 'lookup(): entries of every kind whose key or covered words (words(e)) include the key' }; });
-  out.usage.entries = ['interested', 'stop', 'hardly', 'affect'].map(k => { const e = [['p', k], ['v', k], ['a', k], ['c', k]].map(([kind, key]) => U.byId(kind, key)).find(Boolean); return e && { input: k, out: brief(e), why: 'one full parsed entry (data file web/js/usage/<group>.js → LK_USAGE_SRC[kind] string → parse)' }; }).filter(Boolean);
+  out.usage.entries = ['interested', 'stop', 'hardly', 'affect'].map(k => { const e = [['p', k], ['v', k], ['a', k], ['c', k]].map(([kind, key]) => U.byId(kind, key)).find(Boolean); return e && { input: k, out: brief(e), why: 'one full parsed entry (data file web/cpack/usage/<group>.js → LK_USAGE_SRC[kind] string → parse)' }; }).filter(Boolean);
   const stopE = U.byId('v', 'stop') || U.load('v')[0], intE = U.byId('p', 'interested');
   out.usage.quizItems = [intE, stopE].filter(Boolean).map(e => ({ input: { kind: e.kind, key: e.key }, out: U.quizItems(e), why: 'quizItems(): per example with [answer|alts] use alts; preposition entries get QUIZ_PREPS distractors (not their own preps); verb patterns get verbAlts via LK_VERBS unless the pattern is ambiguous (to/ing/bare/…); xid(q) = kind|key|item.h or @answer' }));
   out.usage.quiz = [{ seed: 1, n: 5 }, { seed: 42, n: 3 }].map(a => ({ input: { entries: ['p:interested', 'v:stop'], ...a }, out: U.quiz([intE, stopE].filter(Boolean), a.n, a.seed).map(q => ({ ...q, xid: U.xid(q) })), why: 'quiz(entries, n, seed): LCG rng x = (x*1664525 + 1013904223) >>> 0 / 2^32; shuffle; one question per entry per round; choices = answer + 3 shuffled distractors, then shuffled' }));
   out.usage.counts = { counts: U.counts(), index: { words: Object.keys(IDX.w).length, ids: Object.keys(IDX.id).length }, chunksOf: ['interested', 'affect'].map(k => ({ key: k, chunks: U.chunksOf(k) })), why: 'counts() = entries/items per kind; index LK_USAGE_IDX.w[word] = letters of the kinds that cover the word (p v a s c)' };
-  out.usage.categories = { kinds: U.KINDS, subs: U.SUBS, preps: U.PREPS, vcodes: U.VCODES, list: Object.fromEntries(U.KINDS.map(k => [k, U.list(k).length])), shape: 'LK_USAGE_SRC[kind] = template string per group; files web/js/usage/{prep-adj,prep-verb,prep-noun → p, verb → v, adv → a, struct → s, pair → c}.js; index web/js/usage-index.js' };
+  out.usage.categories = { kinds: U.KINDS, subs: U.SUBS, preps: U.PREPS, vcodes: U.VCODES, list: Object.fromEntries(U.KINDS.map(k => [k, U.list(k).length])), shape: 'LK_USAGE_SRC[kind] = template string per group; files web/cpack/usage/{prep-adj,prep-verb,prep-noun → p, verb → v, adv → a, struct → s, pair → c}.js; index web/js/usage-index.js' };
   // ---- verbs ----
   const fm = o => JSON.parse(JSON.stringify(o));
   out.verb.resolve = ['go', 'went', 'gone', 'going', 'goes', 'studies', 'studied', 'looking up', 'gave up', 'can', 'ought to', 'Be', 'was', 'zorbling', 'x', '', 'to run', 'ran', 'lay', 'lain', 'lies'].map(x => ({ input: x, out: fm(V.resolve(x)), why: 'resolve(): irregular forms → base + from (past/pp/ing/s), regular endings, modal verbs, phrasal tail, alts for ambiguous forms; unknown/guess flags' }));

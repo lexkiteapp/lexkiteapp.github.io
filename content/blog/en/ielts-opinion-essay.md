@@ -29,7 +29,7 @@ An **IELTS opinion essay** asks one thing: do you agree or disagree with a state
 
 ## What the question is really asking
 
-An agree/disagree prompt contains a statement, often with a strong word such as *should*, *always*, *must* or *only*. Underline it. Your job is to decide how far you accept the statement, and to say so clearly. If the instruction says *to what extent*, a partly agree position is allowed, but it must still be specific: say where you agree and where you do not.
+An agree/disagree prompt contains a statement, often with a strong word such as *should*, *always*, *must* or *only*. Underline it. Your job is to decide how far you accept the statement, and to say so clearly. If the instruction says *to what extent*, a partly agree position is allowed, but it must still be specific: say where you agree and where you do not. Your opening sentences should state that position clearly, and the [guide to writing a Task 2 introduction](/en/blog/ielts-writing-task-2-introduction/) gives templates and examples that avoid copying the question. To finish a strong argument cleanly, use the model closing paragraphs in our [guide to the IELTS Writing Task 2 conclusion](/en/blog/ielts-writing-task-2-conclusion/).
 
 Opinion questions are one of five common Task 2 types, described in [IELTS Writing Task 2 structure](/en/blog/ielts-writing-task-2-structure/). The main difference from a discussion question is that you do not need to give both views equal space; you need to defend yours.
 

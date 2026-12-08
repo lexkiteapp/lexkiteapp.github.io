@@ -25,6 +25,7 @@ import com.lexkite.app.core.skills.SkillsContent
 import com.lexkite.app.core.skills.WordPopup
 import com.lexkite.app.core.skills.WordPort
 import com.lexkite.app.core.sync.Js
+import com.lexkite.app.core.vocab.CardMath
 import com.lexkite.app.feature.vocab.StudyReward
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -271,16 +272,18 @@ class ReaderVm(private val env: SkillsEnv, private val id: String) : ViewModel()
     var ui by mutableStateOf<ReaderUi?>(null); private set
     var missing by mutableStateOf(false); private set
     private lateinit var content: SkillsContent; private lateinit var r: com.lexkite.app.core.skills.Reading; private lateinit var port: WordPort
-    private var mine = emptySet<String>(); private var reading: Job? = null
+    private var mine = emptySet<String>(); private var known = emptySet<String>(); private var reading: Job? = null
+    /** The deck's words (reader layer `mine`) and those mastered (SRS mastery 3, layer `known`). */
+    private suspend fun loadMine() { val cs = env.word.cards(); mine = cs.keys.map { it.lowercase() }.toSet(); known = cs.filter { CardMath.mastery(it.value["srs"] as? JsonObject) == 3 }.keys.map { it.lowercase() }.toSet() }
     init { viewModelScope.launch {
         content = env.content() ?: return@launch run { missing = true }
         r = content.reading(id) ?: return@launch run { missing = true }
-        port = env.port(); mine = env.word.cards().keys.map { it.lowercase() }.toSet()
+        port = env.port(); loadMine()
         val st = env.vocab.load().settings
         ui = ReaderUi(r, if (env.learnLang == "vi" || r.summaryEn.isEmpty()) r.summaryVi else r.summaryEn, passage(), Reader.highlights(st.settingStr("hl")).toSet())
     } }
     override fun onCleared() { env.vocab.audio.stop() }
-    private fun passage() = Reader.passage(r, content.lexis) { it.lowercase() in mine }
+    private fun passage() = Reader.passage(r, content.lexis, known = { it.lowercase() in known }, inDeck = { it.lowercase() in mine })
 
     fun toggle(k: String) { val u = ui ?: return; val (on, s) = Reader.toggle(u.on, k); ui = u.copy(on = on); viewModelScope.launch { env.setSetting("hl", JsonPrimitive(s)) } }
     fun word(w: String, sentence: String) {
@@ -294,7 +297,7 @@ class ReaderVm(private val env: SkillsEnv, private val id: String) : ViewModel()
         viewModelScope.launch { WordPopup.save(port, e, p.sentence, "Bài đọc: ${r.title}", env.learnLang); mine = mine + p.word.lowercase(); ui = ui?.copy(popup = p.copy(done = true), passage = passage()) }
     }
     fun speakWord() { ui?.popup?.entry?.let { e -> viewModelScope.launch { env.word.speakWord((e["word"] as? JsonPrimitive)?.content ?: return@launch, env.word.region()) } } }
-    fun saveAll() { val u = ui ?: return; viewModelScope.launch { WordPopup.saveKeywords(port, r, u.passage); mine = env.word.cards().keys.map { it.lowercase() }.toSet(); ui = ui?.copy(saved = true, passage = passage()) } }
+    fun saveAll() { val u = ui ?: return; viewModelScope.launch { WordPopup.saveKeywords(port, r, u.passage); loadMine(); ui = ui?.copy(saved = true, passage = passage()) } }
     fun readAloud() {
         val u = ui ?: return
         if (u.playing) { env.vocab.audio.stop(); ui = u.copy(playing = false, reading = -1); return }

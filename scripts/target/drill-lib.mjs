@@ -8,6 +8,7 @@ const { form, conjugate, TENSES } = ES;
 import { buildPx } from './px-lib.mjs';
 import { buildExam } from './exam-es-lib.mjs';
 import { buildPath } from './path-lib.mjs';
+import { pack as koExam } from './exam-ko.mjs';
 
 export const D = 'content/target/es/', LV = ['A1', 'A2', 'B1'];
 // Cấp mở cho người học: A1–B1 luôn có; B2 (và các cấp sau) mở khi MỌI điểm ngữ pháp của cấp đó đã có câu điền từ (drills.json) – dữ liệu tl nào sẵn sàng thì cấp đó tự hiện (khung chung, không cờ riêng)
@@ -39,6 +40,8 @@ export const TLP = {
   pt: { tl: 'pt', path: true, px: true, noCl: true, D: 'content/target/pt/', OUT: 'web/packs/tl/pt/drill/', G: 'PTX', C: {}, n: 6, VERBAL: new Set(), VERBS: {}, TN: {}, PRON: () => '', IMPP: [], exam: true },
   // ja (japanese-course.md W2b-2/W4b): câu điền từ tự soạn (không sinh bài chia: VERBAL rỗng – đáp án chia nằm trong drills.json), gói ra web/packs/tl/ja (dr/gx/dy, ngoài cpack như px/cl) + web/packs/ja; đề luyện định dạng JLPT W5 (gói x-N<k>.js, nguồn exam-ja.mjs)
   ja: { tl: 'ja', path: true, D: 'content/target/ja/', OUT: 'web/packs/tl/ja/drill/', G: 'JAX', C: { ...JA, TENSES: JA.FORMS }, n: 1, px: true, VERBAL: new Set(), VERBS: {}, TN: {}, PRON: () => '', IMPP: [], noCl: true, exam: true },
+  // ko (korean-ui-shell.md A0): câu điền từ + nhãn lộ trình (dr/dy ở web/packs/tl/ko/drill), khung bài 3a–3c (shell); gói ngoài cpack. Còn chờ PR sau (cờ noGx/noWd tắt khi dữ liệu vào): gx-<ngôn ngữ> (A4–A9), wd/cd ở web/packs/ko (A1). Đề TOPIK x-* do exam-ko.mjs (kox); cuộc gọi cl.js do calls-pack.mjs; chưa có px.
+  ko: { tl: 'ko', path: true, shell: true, D: 'content/target/ko/', OUT: 'web/packs/tl/ko/drill/', G: 'KOX', C: {}, n: 1, VERBAL: new Set(), VERBS: {}, TN: {}, PRON: () => '', IMPP: [], noCl: true, noGx: true, noWd: true, kox: true },
 };
 
 function conjItems(pts, T = TLP.es, lvs = LV) {
@@ -69,7 +72,7 @@ export function build(tl = 'es') {
   const far = lvs.filter(l => (T.split || []).includes(l)), pick = ls => Object.fromEntries(ls.map(l => [l, dr[l]]));
   files['dr.js'] = `self.${X}=self.${X}||{};${X}.dr=${JSON.stringify(pick(lvs.filter(l => !far.includes(l))))};\n`;
   if (far.length) files['@packs/dr2.js'] = `self.${X}=self.${X}||{};Object.assign(${X}.dr=${X}.dr||{},${JSON.stringify(pick(far))});\n`;
-  for (const l of GX_LANGS) {
+  for (const l of T.noGx ? [] : GX_LANGS) {
     const src = readJSON(`${D}gx/${l}.json`);
     for (const [name, key, inFar] of [[`gx-${l}.js`, 'gx', false], ...(far.length ? [[`@packs/gx2-${l}.js`, 'gx2', true]] : [])]) {
       const o = {};
@@ -81,8 +84,30 @@ export function build(tl = 'es') {
   if (px && !T.noCl) Object.assign(files, px.files); // ja: px đã có ở web/packs/tl/ja (px-pack), không ghi trùng
   if (T.extra || T.exam) Object.assign(files, buildExam(tl).files); // W5: es DELE/SIELE · fr DELF/DALF (fr chỉ có gói khi nguồn Tatoeba đã dựng)
   if (T.path) Object.assign(files, buildPath(pts, px ? px.topics : [], T).files); // W4: lộ trình ngày (wd/dy/cl + bản dịch 15 ngôn ngữ) – cùng buildPath cho mọi tl
+  if (T.noWd) for (const f of Object.keys(files)) if (f.startsWith('@packs/')) delete files[f]; // wd/cd (web/packs/<tl>) vào ở PR sau
+  if (T.kox) Object.assign(files, koExam()); // đề TOPIK: cùng thư mục OUT, không mồ côi
   return { files, dr, pts, cloze, lvs };
 }
 
 // Câu đọc to của một câu hỏi (đáp án điền sẵn; bài chia động từ: bỏ phần "(động từ)") – js/espr.js dùng đúng phép biến đổi này
 export const sayText = it => it[2].replace('___', it[3]).replace(/\s*\([^)]*\)/, '');
+
+// ---------- Cổng chất lượng câu điền từ (docs/research/target-quality-0612.md Q2/Q6): ratchet theo ngôn ngữ, chỉ được giảm ----------
+// a: câu có phương án lệch số từ so với đáp án · b: tỉ lệ % vị trí đáp án chiếm nhiều nhất (ngưỡng 30; màn luyện xáo phương án mỗi lượt – web/js/espr.js – nên chỉ là chỉ số dữ liệu)
+// c: `en` là lời giải thích (means / is used / dấu ngoặc kép) thay cho bản dịch – lời giải thích để ở trường `why` · d: câu đã điền < 5 từ (es/fr/pt từ A2) · e: câu trùng
+export const QUALITY_KEYS = ['a', 'b', 'c', 'd', 'e'], QUALITY_MAX_POS = 30;
+const wc = s => String(s).trim().split(/\s+/).filter(Boolean).length, EXPLAIN = /\bmeans\b|\bis used\b|"/;
+export const qualityOf = tl => qualityItems(tl, readJSON(`content/target/${tl}/drills.json`).cloze, new Map(readJSON(`content/target/${tl}/grammar-inventory.json`).points.map(p => [p.id, p.level])));
+export function qualityItems(tl, cloze, lv) {
+  const q = { a: 0, b: 0, c: 0, d: 0, e: 0 }, pos = {}, seen = new Set(); let n = 0;
+  for (const [id, items] of Object.entries(cloze)) for (const it of items) {
+    n++; const full = it.s.replace('___', it.a);
+    if (it.o.some(o => wc(o) !== wc(it.a))) q.a++;
+    const k = it.o.indexOf(it.a); pos[k] = (pos[k] || 0) + 1;
+    if (EXPLAIN.test(it.en || '')) q.c++;
+    if (['es', 'fr', 'pt'].includes(tl) && lv.get(id) !== 'A1' && wc(full) < 5) q.d++;
+    if (seen.has(full)) q.e++; else seen.add(full);
+  }
+  q.b = n ? Math.round(1000 * Math.max(...Object.values(pos)) / n) / 10 : 0;
+  return { n, ...q };
+}

@@ -244,7 +244,7 @@
     },
     "game": {
       "type": "object",
-      "description": "Game.get() shape (EMPTY() + stored); merged by mergeGame0 (xp/days/total max, badges union, best.match min, unitDone max, freezes from higher-xp side, ret by mergeRet). questsDone is sent empty.",
+      "description": "Game.get() shape (EMPTY() + stored); merged by mergeGame0 (xp/days/total max, badges union, best.match min, unitDone max, freezes from higher-xp side, ret by mergeRet, camBest max, camProg per-cell last-write-wins with '~' submit marker). questsDone is sent empty.",
       "properties": {
         "xp": {
           "type": "integer"

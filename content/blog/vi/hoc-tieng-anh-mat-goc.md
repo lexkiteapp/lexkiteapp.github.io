@@ -18,7 +18,7 @@ Người mất gốc không cần học "nhiều hơn", mà cần học **đúng
 
 ## "Mất gốc" thực ra là mất gì?
 
-Hầu hết người tự nhận mất gốc đã học tiếng Anh nhiều năm ở trường. Họ không trắng tay hoàn toàn: vẫn nhận ra *apple, school, beautiful*, vẫn nhớ lờ mờ "thì hiện tại đơn thêm s". Cái mất là ba thứ nền tảng:
+Hầu hết người tự nhận mất gốc đã học tiếng Anh nhiều năm ở trường. Họ không trắng tay hoàn toàn: vẫn nhận ra *apple, school, beautiful*, vẫn nhớ lờ mờ "thì hiện tại đơn thêm s". Cái mất là ba thứ nền tảng: Muốn biết cả hành trình cần bao lâu, anh/chị xem thêm bài [học tiếng Anh mất bao lâu](/vi/blog/hoc-tieng-anh-mat-bao-lau/) với số giờ học theo từng trình độ.
 
 1. **Âm thanh.** Biết mặt chữ nhưng không biết đọc, nên nghe không nhận ra chính từ mình đã biết.
 2. **Phản xạ cấu trúc câu.** Biết quy tắc trên giấy nhưng không tự ghép được *I don't like…* mà không phải nghĩ lâu.

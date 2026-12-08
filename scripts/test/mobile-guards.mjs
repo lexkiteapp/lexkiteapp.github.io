@@ -1,16 +1,17 @@
 // 📱 Chặn tái phát lỗi web mobile tìm được bởi mobile-qa.yml (scripts/test/mobile-qa.mjs) – kiểm tĩnh, chạy trong npm test.
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { appSrc as appSrcAll } from './lib/app-src.mjs';
 const R = fileURLToPath(new URL('../../', import.meta.url)), rd = f => fs.readFileSync(R + f, 'utf8');
 let fail = 0; const ok = (c, m) => { console.log(`${c ? '✓' : '✗'} mobile-guards: ${m}`); if (!c) fail++; };
-const app = rd('web/js/app.js'), dict = rd('web/js/dict-page.js'); // trang #/dict tách khỏi app.js (gói lười dictp) 01/11
+const app = appSrcAll(), dict = rd('web/js/dict-page.js'); // trang #/dict tách khỏi app.js (gói lười dictp) 01/11
 const pf = (app.match(/App\.prefetchAll = [^\n]+/) || [''])[0];
 ok(/let inflight = 0/.test(app) && /inflight\+\+/.test(app) && /finally\(\(\) => \{ inflight--; \}\)/.test(app), 'đếm số gói đang tải (need1)');
 ok(/inflight \|\| document\.readyState !== 'complete'/.test(pf), 'tải sẵn chỉ bắt đầu khi trang đã load và không còn gói đang tải (không giành băng thông 4G với trang đang mở → LCP)');
 ok(/l\.onload = l\.onerror = next/.test(pf) && /for \(let i = 0; i < 3; i\+\+\) next\(\)/.test(pf) && !/\.forEach\(f => \{ const l = document\.createElement\('link'\)/.test(pf), 'tải sẵn xếp hàng 3 file một lúc (không đổ 200+ <link prefetch> cùng lúc)');
 const css = rd('web/css/style.css') + rd('web/css/lazy-ui.css'); // luật trang lười ở lazy-ui.css (scripts/test/css-lazy.mjs)
 ok(/\.top-stats #installBtn \{[^}]*min-width: 44px[^}]*min-height: 44px/.test(css), 'nút cài app ở thanh trên ≥ 44×44 (360 px từng là 38×35)');
-const appSrc = fs.readFileSync('web/js/app.js', 'utf8'), bip = appSrc.slice(appSrc.indexOf("addEventListener('beforeinstallprompt'")).split('\n')[0];
+const appSrc = appSrcAll(), bip = appSrc.slice(appSrc.indexOf('App.onInstall = ')).split('\n')[0]; // BA4: bộ nghe ở khung chỉ lưu sự kiện, gói idlep (idle-page.js) hẹn chèn nút ở lần chuyển trang kế
 ok(/addEventListener\('hashchange', showInstallBtn, \{ once: true \}\)/.test(bip) && !/\bshowInstallBtn\(\)/.test(bip), 'beforeinstallprompt không chèn nút ngay: thanh trên không xê dịch khi đang đọc (CLS, J8)');
 ok(/\[data-go\]'\)\.onclick = \(\) => \{ n\.remove\(\); showInstallBtn\(\);/.test(appSrc), 'gợi ý cài app vẫn mở được khi nút chưa được chèn');
 const rt = app.slice(app.indexOf('const b = [].concat(ROUTE_BUNDLE[name]'), app.indexOf('await App.need(...b)'));
@@ -37,7 +38,7 @@ ok(/notesMem\.get\(w\)/.test(app) && /await Promise\.race\(\[App\.notesReady\(fu
   ok(/^html \{ scroll-padding-top: calc\(72px \+ env\(safe-area-inset-top, 0px\)\); \}/m.test(css), 'focus/anchor/scrollIntoView dừng dưới thanh trên dính (tiêu đề thẻ không bị che)'); }
 // Màn Stitch v2 (ux1 train): đầu trang dính có vùng an toàn (pt-safe/pb-safe phải được định nghĩa) + ::after mở vùng chạm có min ≥ 44 px (cổng mobile-qa đo min-width/min-height)
 { const sv = rd('web/css/st-v2-ux1-pre.css'), sh = rd('web/js/st/v2/shell.js'); // tiền tố chung gói ux1 (build-stitch-css SHARED) – practice.css trỏ về nó
-  ok(/tiền tố chung: css\/st-v2-ux1-pre\.css/.test(rd('web/css/st-v2-practice.css')) && /ux1: \['css\/st-v2-ux1-pre\.css', 'css\/st-home\.css'\]/.test(rd('web/js/app.js')) && /u1home: \['css\/st-v2-path\.css'/.test(rd('web/js/app.js')) && /b\.unshift\('ux1', \.\.\.scr\)/.test(rd('web/js/app.js')), 'gói ux1 nạp tiền tố chung st-v2-ux1-pre.css trước các màn v2');
+  ok(/tiền tố chung: css\/st-v2-ux1-pre\.css/.test(rd('web/css/st-v2-practice.css')) && /ux1: \['css\/st-v2-ux1-pre\.css', 'css\/st-home\.css'\]/.test(appSrcAll()) && /u1home: \['css\/st-v2-path\.css'/.test(appSrcAll()) && /b\.unshift\('ux1', \.\.\.scr\)/.test(appSrcAll()), 'gói ux1 nạp tiền tố chung st-v2-ux1-pre.css trước các màn v2');
   ok(!/pt-safe/.test(sh) || /\.st \.pt-safe\{padding-top:env\(safe-area-inset-top/.test(sv), 'lớp pt-safe của đầu trang Stitch có luật env(safe-area-inset-top)');
   ok(/\.st \.pb-safe\{padding-bottom:env\(safe-area-inset-bottom/.test(sv), 'lớp pb-safe có luật env(safe-area-inset-bottom)');
   { const st = rd('web/css/style.css'), sy = rd('web/js/say.js');

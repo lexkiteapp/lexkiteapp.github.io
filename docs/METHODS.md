@@ -32,6 +32,7 @@ Mục lục mọi tài liệu: `docs/README.md`. Lịch sử/chi tiết cũ: `do
 - Antigravity nhận/trả việc qua `docs/agents/BOARD.md`; phiên chính nghiệm thu (diff, test, chạy thật, soi alt) rồi cherry-pick/gộp TAY (không merge nhánh cũ – xem §8).
 - Báo cáo của agent khác chỉ là báo cáo → tự kiểm (diff, test, live). Dừng thật: `stop_session`. Hết hạn mức giữa chừng: nhắn agent làm tiếp, không chạy lại từ đầu.
 - Grep tính năng cũ trong `web/js` trước khi viết mới (Streak Freeze từng bị viết trùng).
+- **Đỏ lặp (8/12, `plans/ci-repeat-fail.md`)**: cùng cổng đỏ lần 2 trên một PR → dừng push; lần 3 do model mạnh hơn một bậc sửa (đọc log gốc, ghi nguyên nhân 1 dòng vào PR, chạy cổng đó cục bộ – `npm run preflight` – xanh). Không nới cổng.
 
 ## 2. Repo, remote, ship
 - **Ruleset main (26316463):** gộp khi `required-gate` xanh; cấm force-push/xoá; bot đẩy qua khoá deploy + `[skip ci]` – `docs/CI-RUNNERS.md` › required-gate.
@@ -113,9 +114,6 @@ Mục lục mọi tài liệu: `docs/README.md`. Lịch sử/chi tiết cũ: `do
 
 ---
 Lịch sử đầy đủ (bài học 17–26/10, Kling, chroma key, kho, video, D1, điều phối): `docs/archive/METHODS-HISTORY.md`.
-
-## Bài học hạ tầng – luật cô đọng (video/footage: `docs/VIDEO.md` §9; toàn văn: `docs/archive/METHODS-HISTORY.md` § "Chuyển từ METHODS 26/10")
-- CI giọng, D1 quota-guard, `infra/jobs.json` + lease, `ci-triage.yml`: toàn văn ở `docs/archive/METHODS-HISTORY.md` § "Bài học hạ tầng – 4 luật chuyển từ METHODS 18/11".
 
 ## Làm đúng 1 lần (anh chủ 24/10 – không sửa đi sửa lại)
 Mọi việc mới (tính năng, pipeline, job nền, nội dung hàng loạt) đi qua 5 bước, ghi ngắn trong brief/PR:

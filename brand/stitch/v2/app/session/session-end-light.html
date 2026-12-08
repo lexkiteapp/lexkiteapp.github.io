@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lexkite — Session Complete</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary-fixed-dim": "#ffb4a6",
+            "surface-container-high": "#202c2f",
+            "on-primary-container": "#00322e",
+            "tertiary-fixed": "#ffdf9e",
+            "on-background": "#d8e5e9",
+            "on-primary-fixed": "#00201e",
+            "on-surface": "#d8e5e9",
+            "on-tertiary-container": "#392900",
+            "outline": "#879391",
+            "on-tertiary-fixed-variant": "#5b4300",
+            "outline-variant": "#3d4947",
+            "on-error-container": "#ffdad6",
+            "on-primary-fixed-variant": "#00504b",
+            "primary": "#6bd8ce",
+            "inverse-on-surface": "#263236",
+            "error": "#ffb4ab",
+            "primary-fixed-dim": "#6bd8ce",
+            "on-surface-variant": "#bcc9c7",
+            "on-secondary": "#660800",
+            "on-secondary-fixed-variant": "#900f00",
+            "on-tertiary-fixed": "#261a00",
+            "on-secondary-container": "#ffa493",
+            "surface-container": "#162125",
+            "secondary-fixed": "#ffdad3",
+            "background": "#091518",
+            "secondary-container": "#981201",
+            "surface-tint": "#6bd8ce",
+            "surface": "#091518",
+            "surface-container-lowest": "#051013",
+            "tertiary": "#f4bf40",
+            "primary-fixed": "#88f5ea",
+            "surface-container-low": "#121d20",
+            "surface-container-highest": "#2b373a",
+            "primary-container": "#2ba39a",
+            "inverse-primary": "#006a64",
+            "surface-bright": "#2f3b3e",
+            "on-tertiary": "#402e00",
+            "secondary": "#ffb4a6",
+            "on-primary": "#003733",
+            "surface-variant": "#2b373a",
+            "inverse-surface": "#d8e5e9",
+            "error-container": "#93000a",
+            "tertiary-container": "#ba8b00",
+            "surface-dim": "#091518",
+            "on-error": "#690005",
+            "tertiary-fixed-dim": "#f4bf40",
+            "on-secondary-fixed": "#3f0300"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {},
+          "fontFamily": {
+            "headline": [
+              "Plus Jakarta Sans"
+            ],
+            "display": [
+              "Plus Jakarta Sans"
+            ],
+            "body": [
+              "Plus Jakarta Sans"
+            ],
+            "label": [
+              "Plus Jakarta Sans"
+            ]
+          },
+          "fontSize": {}
+        },
+      },
+    }
+  </script>
+<style>
+    :root {
+      --bg-cream: #fff8f5;
+      --card-white: #ffffff;
+      --ink-dark: #1a0d00;
+      --ink-muted: #4a3f38;
+      --teal-deep: #00504b;
+      --teal-tint: #e6f4f2;
+      --border-subtle: #e5dcd6;
+      --ledge-subtle: #d6cbc3;
+      --cta-start: #ff7a4d;
+      --cta-end: #ff7a4d;
+      --cta-ledge: #b53a22;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--ink-dark);
+      margin: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .tactile-card {
+      background-color: var(--card-white);
+      border: 2px solid var(--border-subtle);
+      box-shadow: 0 5px 0 var(--ledge-subtle);
+      border-radius: 16px;
+    }
+
+    .tactile-chip {
+      background-color: var(--card-white);
+      border: 2px solid var(--border-subtle);
+      box-shadow: 0 3px 0 var(--ledge-subtle);
+      border-radius: 12px;
+    }
+
+    .tactile-cta {
+      background: #FF7A4D;
+      color: #1A0E0B;
+      border-radius: 16px;
+      box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.45), 0 6px 0 var(--cta-ledge);
+      transition: transform 100ms ease, box-shadow 100ms ease;
+    }
+
+    .tactile-cta:active {
+      transform: translateY(4px);
+      box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.3), 0 2px 0 var(--cta-ledge);
+    }
+
+    .speech-bubble {
+      position: relative;
+      background-color: var(--card-white);
+      border: 2px solid var(--border-subtle);
+      box-shadow: 0 4px 0 var(--ledge-subtle);
+      border-radius: 16px;
+    }
+
+    .speech-bubble::before {
+      content: "";
+      position: absolute;
+      left: -10px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 0;
+      height: 0;
+      border-top: 8px solid transparent;
+      border-bottom: 8px solid transparent;
+      border-right: 10px solid var(--border-subtle);
+    }
+
+    .speech-bubble::after {
+      content: "";
+      position: absolute;
+      left: -7px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 0;
+      height: 0;
+      border-top: 6px solid transparent;
+      border-bottom: 6px solid transparent;
+      border-right: 8px solid var(--card-white);
+    }
+
+    .teacher-slot {
+      border: 2px dashed #b8aba2;
+      background-color: #f7efe9;
+      border-radius: 16px;
+    }
+
+    .toggle-track {
+      transition: background-color 180ms ease;
+    }
+
+    .toggle-thumb {
+      transition: transform 180ms ease;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .tactile-cta,
+      .toggle-track,
+      .toggle-thumb {
+        transition: none;
+      }
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex justify-center">
+<div class="w-full max-w-[390px] min-h-screen flex flex-col justify-between">
+<!-- TopAppBar (Focus variant) -->
+<header class="sticky top-0 z-20 flex items-center justify-between w-full px-4 h-14" style="background-color: var(--bg-cream);">
+<button aria-label="Close" class="w-11 h-11 -ml-2 flex items-center justify-center rounded-full active:translate-y-0.5 transition-transform duration-150" style="color: var(--ink-dark);" type="button">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+<div class="flex-1 ml-2 mr-1">
+<div class="w-full h-3 rounded-full overflow-hidden" style="background-color: var(--border-subtle);">
+<div class="h-full w-full rounded-full" style="background-color: var(--teal-deep);"></div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-4 pt-2 pb-6 flex flex-col gap-5">
+<!-- 1. Teacher Slot & Speech Bubble -->
+<section class="flex items-center gap-3">
+<div aria-hidden="true" class="teacher-slot w-16 h-16 shrink-0"></div>
+<div class="speech-bubble px-4 py-3 flex-1 min-w-0">
+<p class="text-base font-bold leading-snug break-words" style="color: var(--ink-dark);">Nice work today</p>
+</div>
+</section>
+<!-- 2. Big friendly heading -->
+<h1 class="text-2xl font-extrabold leading-tight tracking-tight break-words" style="color: var(--ink-dark);">
+        Today you learned
+      </h1>
+<!-- 3. Tactile summary card -->
+<section class="tactile-card p-4 flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-xl shrink-0" style="color: var(--teal-deep); font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-base font-semibold leading-snug break-words" style="color: var(--ink-dark);">4 new words</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-xl shrink-0" style="color: var(--teal-deep); font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-base font-semibold leading-snug break-words" style="color: var(--ink-dark);">1 sentence built</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-xl shrink-0" style="color: var(--teal-deep); font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-base font-semibold leading-snug break-words" style="color: var(--ink-dark);">6 cards reviewed</span>
+</div>
+</section>
+<!-- 4. Row of three small stat chips -->
+<section class="grid grid-cols-3 gap-2">
+<div class="tactile-chip px-2 py-2.5 flex items-center justify-center gap-1 min-w-0">
+<span class="material-symbols-outlined text-lg shrink-0" style="color: #b53a22; font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="text-xs font-extrabold leading-tight text-center break-words" style="color: var(--ink-dark);">3 days</span>
+</div>
+<div class="tactile-chip px-2 py-2.5 flex items-center justify-center min-w-0">
+<span class="text-xs font-extrabold leading-tight text-center break-words" style="color: var(--teal-deep);">+40 XP</span>
+</div>
+<div class="tactile-chip px-2 py-2.5 flex items-center justify-center min-w-0">
+<span class="text-xs font-extrabold leading-tight text-center break-words" style="color: var(--ink-dark);">Goal 100%</span>
+</div>
+</section>
+<!-- 5. Calm card titled "Tomorrow" -->
+<section class="tactile-card p-4 flex flex-col gap-3">
+<h2 class="text-sm font-extrabold uppercase tracking-wider" style="color: var(--teal-deep);">Tomorrow</h2>
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-lg shrink-0" style="color: var(--ink-muted);">schedule</span>
+<p class="text-sm font-semibold leading-snug break-words" style="color: var(--ink-dark);">Order a drink · 3 minutes</p>
+</div>
+<div class="pt-1 flex items-center justify-between gap-3">
+<span class="text-sm font-semibold leading-snug break-words" style="color: var(--ink-muted);">Remind me at 8:00 pm</span>
+<button aria-checked="true" aria-label="Remind me at 8:00 pm" class="min-w-[44px] min-h-[44px] flex items-center justify-end cursor-pointer" id="reminder-toggle" role="switch" type="button">
+<span class="toggle-track w-12 h-7 rounded-full p-1 flex items-center" style="background-color: var(--teal-deep);">
+<span class="toggle-thumb w-5 h-5 rounded-full bg-white shadow-sm translate-x-5"></span>
+</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Sticky bottom area -->
+<footer class="sticky bottom-0 z-20 px-4 pt-2 pb-5 flex flex-col items-center gap-2" style="background-color: var(--bg-cream);">
+<button class="tactile-cta w-full min-h-[56px] px-6 text-base font-extrabold tracking-wide flex items-center justify-center" type="button">
+        Done
+      </button>
+<a class="min-h-[44px] min-w-[44px] px-4 flex items-center justify-center text-sm font-bold underline-offset-4 hover:underline" href="#keep-going" style="color: var(--teal-deep);">
+        Keep going
+      </a>
+</footer>
+</div>
+<script>
+    const toggleBtn = document.getElementById('reminder-toggle');
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', () => {
+        const isChecked = toggleBtn.getAttribute('aria-checked') === 'true';
+        const nextState = !isChecked;
+        toggleBtn.setAttribute('aria-checked', String(nextState));
+        const track = toggleBtn.querySelector('.toggle-track');
+        const thumb = toggleBtn.querySelector('.toggle-thumb');
+        if (nextState) {
+          track.style.backgroundColor = 'var(--teal-deep)';
+          thumb.classList.add('translate-x-5');
+          thumb.classList.remove('translate-x-0');
+        } else {
+          track.style.backgroundColor = 'var(--ledge-subtle)';
+          thumb.classList.remove('translate-x-5');
+          thumb.classList.add('translate-x-0');
+        }
+      });
+    }
+  </script>
+</body></html>

@@ -16,7 +16,7 @@ status: ready
 ---
 Tháng Giêng nào cũng có hàng nghìn người viết vào sổ: "Năm nay phải giỏi tiếng Anh". Đến tháng Ba, cuốn sổ nằm im trong ngăn kéo. Vấn đề hiếm khi nằm ở ý chí. Vấn đề nằm ở chỗ "giỏi tiếng Anh" không phải là mục tiêu học tiếng Anh, mà là một mong ước. Mong ước không cho bạn biết sáng mai phải làm gì, tuần này đã đủ chưa, và lúc nào nên thay đổi cách học.
 
-Bài viết hướng dẫn biến mong ước thành mục tiêu cụ thể theo khung SMART, chia nhỏ thành chỉ tiêu mỗi tuần, và theo dõi tiến độ sao cho bạn biết sớm khi mình đi chệch hướng.
+Bài viết hướng dẫn biến mong ước thành mục tiêu cụ thể theo khung SMART, chia nhỏ thành chỉ tiêu mỗi tuần, và theo dõi tiến độ sao cho bạn biết sớm khi mình đi chệch hướng. Để đặt mốc thời gian thực tế, hãy tham khảo bài [học tiếng Anh mất bao lâu](/vi/blog/hoc-tieng-anh-mat-bao-lau/) ước tính số giờ cần cho từng cấp độ.
 
 ## Vì sao mục tiêu mơ hồ khiến bạn bỏ cuộc
 

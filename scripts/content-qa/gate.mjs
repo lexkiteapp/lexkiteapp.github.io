@@ -72,7 +72,7 @@ for (const r of K.READINGS || []) {
 
 // ---------- Cách dùng từ: cặp ✗/✓ + đối chiếu kho từ + độ phủ ghi chú ----------
 { const g = { console }; g.self = g; g.window = g; vm.createContext(g);
-  for (const f of fs.readdirSync(P('web/js/usage'))) vm.runInContext(fs.readFileSync(P('web/js/usage', f), 'utf8'), g);
+  for (const f of fs.readdirSync(P('web/cpack/usage'))) vm.runInContext(fs.readFileSync(P('web/cpack/usage', f), 'utf8'), g);
   vm.runInContext(fs.readFileSync(P('web/js/usage-core.js'), 'utf8'), g);
   let n = 0, noted = 0;
   for (const [k, src] of Object.entries(g.LK_USAGE_SRC || {})) {

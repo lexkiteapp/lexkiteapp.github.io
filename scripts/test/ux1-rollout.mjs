@@ -2,8 +2,9 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
+import { appSrc } from './lib/app-src.mjs';
 
-const rd = f => fs.readFileSync(f, 'utf8'), app = rd('web/js/app.js');
+const rd = f => fs.readFileSync(f, 'utf8'), app = appSrc();
 let pass = 0; const ok = (c, m) => { assert.ok(c, m); pass++; };
 const lines = app.split('\n'), from = lines.findIndex(l => l.includes('const ux1Cfg = ')), to = lines.findIndex(l => l.includes('App.ux1Track = '));
 ok(from > 0 && to > from, 'tìm thấy khối cờ ux1 trong app.js');

@@ -14,7 +14,9 @@ final class SkillsContext {
     let lexis: Lexis
     let lang: String
     let defaults: UserDefaults
-    private(set) var bundle = VocabBundle()
+    private(set) var bundle = VocabBundle() { didSet { deckKeys = Set(bundle.cards.map { Vocab.cardKey($0) }); knownKeys = Set(bundle.cards.filter { Vocab.mastery($0) == 3 }.map { Vocab.cardKey($0) }) } }
+    /// the deck's card keys and the mastered ones, rebuilt once per load (the reader asks per word)
+    private var deckKeys = Set<String>(), knownKeys = Set<String>()
     /// the full pack once fetched, else the bundled 2 tests + 6 readings
     static var content: SkillsData { SkillsContentStore.current }
     static var sharedLexis: Lexis { SkillsContentStore.lexis }
@@ -27,7 +29,9 @@ final class SkillsContext {
     var game: JSON { bundle.game }
     var settings: JSON { bundle.settings }
     var now: Int64 { core.now() }
-    func inDeck(_ w: String) -> Bool { let k = Vocab.keyOf(w); return bundle.cards.contains { Vocab.cardKey($0) == k } }
+    func inDeck(_ w: String) -> Bool { deckKeys.contains(Vocab.keyOf(w)) }
+    /// saved AND mastered (SRS mastery 3: interval ≥ 21 days) – the reader's "Đã thuộc" layer
+    func isKnown(_ w: String) -> Bool { knownKeys.contains(Vocab.keyOf(w)) }
 
     /// One write of what a screen changed. `reward` is the `App.reward` argument: its XP and day counters go into the game on top of the screen's own change.
     func commit(game: JSON? = nil, mistakes: [JSON]? = nil, settings: JSON? = nil, reward: [String: Int]? = nil, src: String? = nil) async {

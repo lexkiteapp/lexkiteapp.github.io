@@ -6,6 +6,7 @@
 //  5) trang noindex không nằm trong sitemap; dist < 18.000 file (trần Cloudflare Pages 20.000)
 //  6) chuỗi trang tĩnh đủ 15 ngôn ngữ (scripts/lib/seo-pages-i18n.mjs)
 //  7) độ dày trang từ /<lang>/words/<slug> index được ≥ DEPTH_MIN (scripts/lib/word-depth.mjs – docs/specs/seo-words-depth.md); FAQPage = đúng chữ <details> trên trang
+//  9) mục lục /<lang>/words/: link tới trang noindex mang rel=nofollow, link không nofollow chỉ tới trang index được (lượt bò dồn vào trang index được)
 //  8) hộp "từ trong bài" của blog (scripts/lib/blog-words.mjs, 13 ngôn ngữ): mọi link → /<lang>/words/<slug> tới trang CÓ THẬT, KHÔNG noindex; blog 13 ngôn ngữ có ≥ 1 bài có hộp (chống mất tính năng)
 //  9) BreadcrumbList không trỏ `/` (302 theo nước/ngôn ngữ – SEO-ARCH §10): trang chủ của crumb = /<lang>/ của chính trang
 // Dùng: node scripts/test/seo-pages.mjs [dist]
@@ -66,6 +67,9 @@ for (const f of files) {
   if (lang === 'en' || lang === 'vi') for (const bx of h.matchAll(/<aside class="tool-links dict-links"[\s\S]*?<\/aside>/g)) for (const m of bx[0].matchAll(/href="(\/(?:en|vi)\/words\/[^"]+)"/g)) blogWordLinks.push([rel, norm(m[1])]);
   for (const m of h.matchAll(/<a\s[^>]*href=["']([^"'#][^"']*)["']/gi)) { const t = norm(m[1]); if (t && t !== u) inbound.set(t, (inbound.get(t) || 0) + 1); }
 }
+// 9) mục lục /<lang>/words/: nofollow ⇔ đích noindex
+for (const l of LANGS) { const f = path.join(D, l, 'words', 'index.html'); if (!fs.existsSync(f)) continue;
+  for (const m of fs.readFileSync(f, 'utf8').matchAll(/<li><a href="(\/[a-z]{2}\/words\/[^"]+)"( rel="nofollow")?/g)) { const q = pages.get(norm(m[1])); if (!q) continue; if (q.noindex && !m[2]) B(`/${l}/words/: link tới trang noindex thiếu rel=nofollow → ${q.f}`); else if (!q.noindex && m[2]) B(`/${l}/words/: trang index được bị nofollow → ${q.f}`); } }
 for (const [f, t] of blogWordLinks) { const q = pages.get(t); if (!q) B(`${f}: hộp từ link tới trang không có → ${t}`); else if (q.noindex) B(`${f}: hộp từ link tới trang noindex → ${q.f}`); }
 for (const p of pages.values()) if (BLOG_WORDS_LANGS.includes(p.lang) && new RegExp(`^/${p.lang}/blog/`).test(p.f)) blogLangs.add(p.lang);
 // Có hộp hay không tuỳ bài đã đăng có từ nhấn trùng trang /words/ (3/11: 10/13 ngôn ngữ có) → cổng chống mất cả tính năng: blog 13 ngôn ngữ có ≥ 1 bài có hộp

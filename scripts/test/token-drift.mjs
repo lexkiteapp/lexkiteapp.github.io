@@ -19,7 +19,7 @@ const SKIP = /(^|\/)(st-|home-|admin|adm\.|social)/;
 /** Danh sách file CSS giao diện (tương đối ROOT). */
 export function files() {
   const out = [];
-  for (const d of ['web/css', 'extension']) for (const f of fs.readdirSync(path.join(ROOT, d))) if (f.endsWith('.css') && !SKIP.test(f)) out.push(`${d}/${f}`);
+  for (const d of ['web/css', 'extension', 'extension/ui']) if (fs.existsSync(path.join(ROOT, d))) for (const f of fs.readdirSync(path.join(ROOT, d))) if (f.endsWith('.css') && !SKIP.test(f)) out.push(`${d}/${f}`);
   return out.sort();
 }
 

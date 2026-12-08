@@ -3,6 +3,7 @@
 import { rateFor } from './lib/perf-calibrate.mjs';
 import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module';
 import { apiOffline } from './lib/api-offline.mjs';
+import { appSrc } from './lib/app-src.mjs';
 const FPS_MIN = 50; // ngưỡng fps – KHÔNG hạ (scripts/test/ci-policy.mjs chặn); phép đo bền hơn thay vì nới ngưỡng
 const A = process.argv.slice(2), BROWSER = A.includes('--browser'), OUT = A.includes('--out') ? A[A.indexOf('--out') + 1] : 'out/story-stage';
 const errs = [], rd = f => fs.readFileSync(f, 'utf8'), ok = (c, m) => { if (!c) errs.push(m); };
@@ -10,7 +11,7 @@ const errs = [], rd = f => fs.readFileSync(f, 'utf8'), ok = (c, m) => { if (!c) 
 const lum = h => { const v = [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255).map(c => (c <= .03928 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4)); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; };
 export const ratio = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
 // ---------- 1) tĩnh ----------
-const css = rd('web/css/story-stage.css'), js = rd('web/js/lesson/story-stage.js'), ui = rd('web/js/lesson/ui.js'), tj = rd('web/js/lesson/teacher.js'), app = rd('web/js/app.js'), sw = rd('web/sw.js');
+const css = rd('web/css/story-stage.css'), js = rd('web/js/lesson/story-stage.js'), ui = rd('web/js/lesson/ui.js'), tj = rd('web/js/lesson/teacher.js'), app = appSrc(), sw = rd('web/sw.js');
 for (const f of ['lesson/story-stage.js', 'lesson/ui.js', 'lesson/teacher.js']) ok(rd('web/js/' + f) === rd('extension/app/js/' + f), `bản sao add-on lệch: ${f}`);
 ok(rd('web/css/story-stage.css') === rd('extension/app/css/story-stage.css'), 'bản sao add-on lệch: css/story-stage.css');
 // tải lười: không vào khung app / SW SHELL / gói bài học

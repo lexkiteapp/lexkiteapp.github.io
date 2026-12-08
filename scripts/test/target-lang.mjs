@@ -7,6 +7,7 @@ import { execFileSync } from 'node:child_process';
 import os from 'node:os';
 import path from 'node:path';
 import { validate, readJSON, seedPath, imgKeys, MEAN_LANGS, TL_RULES, coreFiles, nextCoreFile, reportFile, readReport, writeReport } from '../target/lib.mjs';
+import { appSrc } from './lib/app-src.mjs';
 
 let n = 0, fails = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', m); } };
 const rd = f => fs.readFileSync(f, 'utf8');
@@ -69,7 +70,7 @@ const load = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
   cfg({ es_course: '0' }); ok(T.enabled('es'), 'quản trị thấy es kể cả cờ es_course=0');
   cfg({ es_kill: '1' }); ok(!T.enabled('es') && T.enabled('fr'), 'es_kill=1 vẫn tắt es cho quản trị (công tắc khẩn)');
   ls.delete('lk.adm'); ok(!T.enabled('fr'), 'bỏ lk.adm → fr tắt lại');
-  ok(/lk\.adm/.test(rd('web/js/app.js')) && /TLPick\.exam/.test(rd('web/js/hubs.js')) && /data-xtl/.test(rd('web/cpack/tl-app/tl-pick.js')), 'App.isAdmin ghi lk.adm + chip kỳ thi (TLPick.exam) có bộ chọn ngôn ngữ đích, ngôn ngữ đứng trước kỳ thi');
+  ok(/lk\.adm/.test(appSrc()) && /TLPick\.exam/.test(rd('web/js/hubs.js')) && /data-xtl/.test(rd('web/cpack/tl-app/tl-pick.js')), 'App.isAdmin ghi lk.adm + chip kỳ thi (TLPick.exam) có bộ chọn ngôn ngữ đích, ngôn ngữ đứng trước kỳ thi');
   // nút cờ đầu thanh trên (#tlBtn): có trong HTML, bấm mở App.tlMenu; chọn khóa → Target.set + về trang chủ khóa (es ↔ en)
   ok(/id="tlBtn"/.test(rd('web/app/index.html')) && /#tlBtn/.test(rd('web/js/hubs.js')) && /App\.tlMenu = /.test(rd('web/js/settings.js')), 'nút chọn khóa học ở đầu thanh trên + menu tải lười');
   ok(/Target\.set\(b\.dataset\.tl\)[^}]*location\.hash = Target\.homeOf\(b\.dataset\.tl\) \|\| '#\/home'/.test(rd('web/js/settings.js')), 'chọn khóa học → vào trang chủ khóa đó');
@@ -528,6 +529,14 @@ for (const [tl, variant] of [['zh', 'zh-CN'], ['fi', 'fi-FI']]) {
   fail = 99; const e = await ltErrors('u3', 'fr', 'moi', 1).then(() => null, x => x.message);
   ok(e === 'LanguageTool 503' && calls === 9, 'LT: tối đa 5 lượt rồi đỏ, không bỏ cổng');
   globalThis.fetch = real; if (was === undefined) delete process.env.LT_CACHE; else process.env.LT_CACHE = was; }
+
+// 4g. cổng chất lượng câu điền từ (drill-lib qualityItems; docs/research/target-quality-0612.md Q2): đếm đúng a–e, bản thật không vượt sổ ratchet
+{ const { qualityItems, qualityOf } = await import('../target/drill-lib.mjs'), lv = new Map([['x', 'A2']]), it = (s, a, o, en = 'T.') => ({ s, a, o, en });
+  const q = qualityItems('es', { x: [it('Ella ___ muy bien.', 'habla', ['habla', 'habla bien', 'hablo']), it('Ella ___ muy bien.', 'habla', ['habla', 'hablas', 'hablo']), it('Yo ___.', 'voy', ['hablo', 'voy', 'ir'], 'Ir "means" go.')] }, lv);
+  ok(q.a === 1 && q.c === 1 && q.d === 3 && q.e === 1 && q.n === 3, `qualityItems: ${JSON.stringify(q)}`);
+  ok(qualityItems('es', { x: [it('a ___ b c d e.', 'x', ['x', 'y', 'z']), it('b ___ b c d e.', 'x', ['y', 'x', 'z']), it('c ___ b c d e.', 'x', ['y', 'z', 'x'])] }, lv).b === 33.3, 'vị trí đáp án: tỉ lệ lớn nhất');
+  const base = readJSON('content/pipeline/target-quality-baseline.json');
+  for (const t of Object.keys(base)) { const c = qualityOf(t); ok(['a', 'b', 'c', 'd', 'e'].every(k => c[k] <= base[t][k]), `${t}: chất lượng câu điền từ vượt sổ ratchet ${JSON.stringify(c)}`); } }
 
 console.log(fails ? `✗ target-lang: ${fails}/${n} lỗi` : `✓ target-lang: ${n}/${n} đạt`);
 process.exit(fails ? 1 : 0);
