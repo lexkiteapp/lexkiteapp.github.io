@@ -30,8 +30,34 @@
   // tải trước đúng 1 ảnh (màn đầu: neutral nhỏ của người đang chọn); biểu cảm khác tải lười khi cần (đệm trong bộ nhớ, giải mã xong mới đổi → không nháy)
   const saveData = () => { try { const c = navigator.connection; return !!(c && (c.saveData || /2g/.test(c.effectiveType || ''))); } catch (e) { return false; } };
   const cache = {}, fetchImg = (p, e) => { const k = p + '/' + ex(p, e); if (cache[k]) return cache[k]; const n = new Image(); n.decoding = 'async'; n.srcset = `${url(p, e, 320)} 1x, ${url(p, e, 640)} 2x`; n.src = url(p, e, 320); return (cache[k] = new Promise(r => { n.onload = n.onerror = () => r(n); if (n.decode) n.decode().then(() => r(n), () => {}); })); };
+  // ── clip idle (FT001 Emma / FT021 James, CI ft-pilot): MP4 opaque ghép sẵn trên nền bài học sáng/tối, căn đúng khung ảnh neutral → đổi ảnh ↔ clip không nhảy.
+  //    Chỉ khi: cờ tphoto on + cfg tmotion≠'0' (tắt khẩn; lk.tmotion '0'/'1' ép) + không tiết kiệm dữ liệu/2g + không giảm chuyển động. Nạp lười (thấy + rảnh), 1 decoder/trang, dừng khi ẩn tab.
+  const MOT = { emma: 1, james: 1 };
+  const calm = () => { try { return g.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } };
+  const dark = () => { const t = D.documentElement.getAttribute('data-theme'); try { return t === 'dark' || (!t && g.matchMedia('(prefers-color-scheme: dark)').matches); } catch (e) { return t === 'dark'; } };
+  const motion = p => { try { const f = ls.get('lk.tmotion'); if (f === '0' || !MOT[p] || saveData() || calm()) return false; return f === '1' || (!OFF() && cfg().tmotion !== '0'); } catch (e) { return false; } };
+  let live = null;
+  const idleVid = (el, rig, p) => {
+    let v = null, want = true, ready = false, th = '', io = null, mo = null, mq = null;
+    const base = () => `cpack/teacher/motion/${p}-idle-${(th = dark() ? 'dark' : 'light')}`;
+    const show = () => { const s = want && ready && !D.hidden; rig.classList.toggle('mv', s); if (!v) return; if (!s) { v.pause(); return; } const pr = v.play(); if (pr && pr.catch) pr.catch(() => { ready = false; rig.classList.remove('mv'); }); }; // tự phát bị chặn → giữ ảnh tĩnh
+    const drop = () => { rig.classList.remove('mv'); ready = false; if (!v) return; v.pause(); v.removeAttribute('src'); try { v.load(); } catch (e) { /* bỏ qua */ } v.remove(); if (live === v) live = null; v = null; };
+    const src = () => { const b = base(); ready = false; v.poster = b + '.webp'; v.src = b + '.mp4'; v.addEventListener('canplaythrough', () => { ready = true; show(); }, { once: true }); };
+    const load = () => {
+      if (v || live || !el.isConnected) return;
+      live = v = D.createElement('video'); v.className = 'tph-vid'; v.muted = v.defaultMuted = v.loop = v.playsInline = true; v.preload = 'auto'; v.disablePictureInPicture = true;
+      v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true'); v.addEventListener('error', drop); rig.appendChild(v); src();
+    };
+    const re = () => { if (v && th !== (dark() ? 'dark' : 'light')) { rig.classList.remove('mv'); src(); } };
+    D.addEventListener('visibilitychange', show);
+    try { mo = new MutationObserver(re); mo.observe(D.documentElement, { attributes: true, attributeFilter: ['data-theme'] }); mq = g.matchMedia('(prefers-color-scheme: dark)'); mq.addEventListener('change', re); } catch (e) { /* bỏ qua */ }
+    const go = () => (g.requestIdleCallback ? g.requestIdleCallback(load, { timeout: 1500 }) : setTimeout(load, 300));
+    if (g.IntersectionObserver) { io = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { io.disconnect(); go(); } }); io.observe(el); } else go();
+    return { want(x) { want = !!x; show(); }, kill() { drop(); if (io) io.disconnect(); if (mo) mo.disconnect(); if (mq) mq.removeEventListener('change', re); D.removeEventListener('visibilitychange', show); } };
+  };
   const warm = p => { if (!saveData()) (g.requestIdleCallback || setTimeout)(() => ['warm', 'think'].forEach(e => fetchImg(p, e))); };
-  const CSS = 'img.tslot-img.tph-e{aspect-ratio:1080/1397}img.tslot-img.tph-j{aspect-ratio:1122/1397}';
+  const CSS = 'img.tslot-img.tph-e{aspect-ratio:1080/1397}img.tslot-img.tph-j{aspect-ratio:1122/1397}' +
+    '.tph-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 100%;opacity:0;transition:opacity .25s;pointer-events:none;-webkit-mask:linear-gradient(90deg,#0000,#000 9%,#000 91%,#0000),linear-gradient(#0000,#000 7%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 9%,#000 91%,#0000),linear-gradient(#0000,#000 7%);mask-composite:intersect}.tph-rig.mv .tph-vid{opacity:1}.tph-rig.mv{filter:none}'; // mép clip mờ dần → lệch màu nền ±2 của bộ giải mã không thành khung
   let css = 0, pre = 0;
   const init = () => { if (!css && D && D.head) { css = 1; D.head.insertAdjacentHTML('beforeend', `<style id="tph-css">${CSS}</style>`); } };
   const preload = p => { if (pre || !D || !D.head) return; pre = 1; D.head.insertAdjacentHTML('beforeend', `<link rel="preload" as="image" href="${url(p, 'neutral', 320)}" imagesrcset="${url(p, 'neutral', 320)} 1x, ${url(p, 'neutral', 640)} 2x">`); };
@@ -56,12 +82,12 @@
     init(); preload(p); warm(p);
     el.classList.add('tch'); el.innerHTML = `<div class="tch-rig tph-rig">${img(p, 'neutral', { cls: 'tch-poster' })}</div>`;
     const rig = el.firstChild, im = rig.firstChild; im.onerror = () => { el.style.display = 'none'; }; // thiếu tài sản → ẩn giáo viên, bài vẫn chạy (như bản 2D)
+    const mv = motion(p) ? idleVid(el, rig, p) : null; // clip idle chỉ ở trạng thái neutral; biểu cảm khác = ảnh tĩnh
     const sg = el.parentElement && el.parentElement.classList.contains('tstage') ? el.parentElement : null, bub = sg && sg.querySelector('.tstage-bub'), btx = bub && bub.firstChild;
     if (sg) sg.dataset.who = vw;
     const line = s => { if (!bub) return null; const v = String(s == null ? '' : s); if (btx.textContent === v && !bub.hidden) return btx; btx.textContent = v; bub.hidden = !/[\p{L}\p{N}]/u.test(v); bub.classList.remove('in'); void bub.offsetWidth; bub.classList.add('in'); return btx; };
     let held = '', tmp = '', talk = false, hear = false, cur = 'neutral', run = 0, dead = false, hq = null, capNow = null, streak = 0, tm = 0, tok = 0;
-    const calm = () => { try { return g.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } };
-    const draw = () => { if (dead) return; const e = tmp || held || (talk && !calm() ? 'speak' : hear ? 'attentive' : 'neutral'), n = ex(p, e); if (n === cur) return; cur = n; im.dataset.tok = String(++tok); swap(im, p, n, im.dataset.tok); rig.dataset.pose = n; };
+    const draw = () => { if (dead) return; const e = tmp || held || (talk && !calm() ? 'speak' : hear ? 'attentive' : 'neutral'), n = ex(p, e); if (mv) mv.want(n === 'neutral'); if (n === cur) return; cur = n; im.dataset.tok = String(++tok); swap(im, p, n, im.dataset.tok); rig.dataset.pose = n; };
     const flash = (e, ms) => { clearTimeout(tm); tmp = e; draw(); tm = setTimeout(() => { tmp = ''; draw(); }, ms); };
     const talking = on_ => { if (dead) return; talk = on_; el.classList.toggle('speaking', on_); draw(); };
     const PM = c => { if (c === 'cheer') { streak++; return kind === 'lvl' ? 'surprise' : kind === 'end' ? 'fist' : streak >= 3 ? 'thumbs' : 'warm'; } streak = 0; return c === 'laugh' ? 'thumbs' : POSE[c] || 'neutral'; }; // đúng liền ≥ 3 → ngón cái · kết bài → nắm tay · mốc → ngạc nhiên · sai/giải thích → băn khoăn
@@ -91,7 +117,7 @@
           onFail: why => { if (hq !== h) return; hq = null; g.LKAudio.note('tts', why + ' ' + voice); tts(); } });
       },
       stop() { if (capNow) capNow.all(); run++; talking(false); if (hq) { hq.stop(); hq = null; } try { if (g.UI && g.UI.stopSpeak) g.UI.stopSpeak(); } catch (e) { /* bỏ qua */ } },
-      destroy() { if (capNow) capNow.all(); dead = true; run++; clearTimeout(tm); if (hq) { hq.stop(); hq = null; } el.innerHTML = ''; },
+      destroy() { if (mv) mv.kill(); if (capNow) capNow.all(); dead = true; run++; clearTimeout(tm); if (hq) { hq.stop(); hq = null; } el.innerHTML = ''; },
     };
     return api;
   };
@@ -104,5 +130,5 @@
   try { Object.defineProperty(g, 'LessonTeacher', { configurable: true, get: () => LT, set: v => { LT = wrapLT(v); } }); wrapLT(LT); } catch (e) { /* trình duyệt không cho: bài học giữ 2D */ }
   hookSlot(); if (!g.Chars) addEventListener('DOMContentLoaded', hookSlot);
   if (g.App) g.App.tpArm = arm;
-  g.TPhoto = { on, arm, who, setWho, person, EXPR, url, NAME, expr: p => POSE[p] || 'neutral' };
+  g.TPhoto = { on, arm, who, setWho, person, EXPR, url, NAME, motion, expr: p => POSE[p] || 'neutral' };
 })(typeof self !== 'undefined' ? self : this);
