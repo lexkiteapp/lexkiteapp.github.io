@@ -289,6 +289,7 @@ node scripts/test/home-logic.mjs
 node scripts/test/vocab-hub.mjs
 node scripts/test/grammar-hub.mjs
 node scripts/test/roleplay-level.mjs
+node scripts/test/roleplay-graph.mjs
 node scripts/test/pron-hub.mjs
 node scripts/test/dict-hub.mjs
 node scripts/test/inline-box.mjs
