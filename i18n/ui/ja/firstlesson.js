@@ -4,5 +4,6 @@
 "Làm bài 5 câu (khoảng 1 phút) để khôi phục chuỗi 🔥 {n} ngày!":"5問のレッスン（約1分）で{n}日の連続記録を取り戻そう 🔥",
 "Làm bài 5 câu để cứu chuỗi":"5問のレッスンで連続記録を救おう",
 "Nghe và chọn hình đúng":"音声を聞いて正しい絵を選んでください",
+"Viết một câu với “{w}”":"「{w}」を使って1文書こう",
 });
 })(typeof self !== 'undefined' ? self : this);

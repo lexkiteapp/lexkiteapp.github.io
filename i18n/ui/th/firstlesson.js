@@ -4,5 +4,6 @@
 "Làm bài 5 câu (khoảng 1 phút) để khôi phục chuỗi 🔥 {n} ngày!":"ทำบทเรียน 5 ข้อ (ประมาณ 1 นาที) เพื่อกู้สตรีค {n} วัน 🔥",
 "Làm bài 5 câu để cứu chuỗi":"ทำบทเรียน 5 ข้อเพื่อกู้สตรีค",
 "Nghe và chọn hình đúng":"ฟังแล้วเลือกภาพที่ถูกต้อง",
+"Viết một câu với “{w}”":"เขียนประโยคด้วยคำว่า “{w}”",
 });
 })(typeof self !== 'undefined' ? self : this);
