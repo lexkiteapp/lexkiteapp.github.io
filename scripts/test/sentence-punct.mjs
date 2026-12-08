@@ -34,7 +34,7 @@ for (const s of J('content/lesson/stories.json').items) { s.lines.forEach(l => a
 for (const L of Object.values(JSON.parse(fs.readFileSync('web/cpack/lesson/gold.js', 'utf8').replace(/^[\s\S]*?self\.LESSON_GOLD = /, '').replace(/;\s*$/, '')))) for (const g2 of L) { (g2.ex || []).forEach(x => add('gold', x)); if (g2.r && !/^[A-Za-z]+(-[A-Za-z]+)+$/.test(g2.r)) add('gold', g2.r); } // r dạng "ad-ver-TISE-ment" = cách nhấn âm, không phải câu
 // 4) Ngữ pháp: mọi ví dụ/câu xếp (GRAMMAR.*.blocks)
 { const ctx = { self: {}, t: s => s }; ctx.globalThis = ctx.self; vm.createContext(ctx);
-  for (const f of fs.readdirSync('web/js/grammar').filter(f => /\.js$/.test(f))) { try { vm.runInContext(fs.readFileSync('web/js/grammar/' + f, 'utf8'), ctx); } catch (e) { /* tệp phụ thuộc */ } }
+  for (const d of ['web/js/grammar', 'web/cpack/grammar']) for (const f of fs.readdirSync(d).filter(f => /\.js$/.test(f) && !/^lazy-/.test(f))) { try { vm.runInContext(fs.readFileSync(d + '/' + f, 'utf8'), ctx); } catch (e) { /* tệp phụ thuộc */ } }
   const walk = (o, k) => { if (typeof o === 'string') { if (/^(ex|en|s|sent|right|correct|good|sentence)$/.test(k || '') && /\s/.test(o) && /^[A-Za-z"“]/.test(o) && !/[À-ỹ]/.test(o) && !/[_+…/→]|\b(S|V|Ving|V-ing)\b/.test(o)) add('grammar', o); return; } if (Array.isArray(o)) o.forEach(x => walk(x, k)); else if (o && typeof o === 'object') Object.entries(o).forEach(([a, b]) => { if (!(a === 'en' && o.title)) walk(b, a); }); }; // en cạnh title = tên bài, không phải câu
   walk(ctx.self.GRAMMAR || [], ''); }
 // 5) Giao tiếp tự tin + kho mẫu câu thẻ kết quả

@@ -23,6 +23,8 @@ gz=$(cd dist && cat $FILES | gzip -9 | wc -c)
 echo "✓ dist/: JS+CSS $((before/1024))KB → $((after/1024))KB (gzip ~$((gz/1024))KB tổng; trang đầu chỉ tải phần lõi)"
 # Tương thích bản native ĐÃ CÀI (iOS 1.0 / Android 1.0.x tải js/usage/*.js theo đường dẫn cũ, không qua manifest): giữ bản sao không băm ở dist/js/usage (chỉ dist; web/js đã gọn). Bỏ khi bản native tối thiểu đã đọc cpack/manifest.json.
 mkdir -p dist/js/usage && cp web/cpack/usage/*.js dist/js/usage/
+# BY3 (cùng lý do): kho từ + dữ liệu viết bản native cũ tải theo js/lib, js/write
+mkdir -p dist/js/lib dist/js/write && cp web/cpack/lib/topics-more.js web/cpack/lib/office.js web/cpack/lib/paraphrase-data.js dist/js/lib/ && cp web/cpack/write/gt-letters.js web/cpack/write/task1-more2.js dist/js/write/
 node scripts/build-cpack.mjs dist  # gói nội dung /cpack: đặt tên theo mã băm + sửa tham chiếu trong js (sau minify, TRƯỚC mã băm khung app)
 node scripts/build-hash.mjs dist  # JS/CSS: bản sao /h/<tên>.<băm>.<đuôi> (immutable 1 năm, web/_headers) + trỏ tham chiếu; file gốc giữ nguyên – docs/PERF-SCROLL.md › Tải trang
 H=$(node scripts/lib/sw-version.mjs web --stamp dist/sw.js)  # hash nội dung khung app (nguồn duy nhất, các bộ canh deploy dùng chung); web/sw.js giữ CACHE cố định – không bump tay

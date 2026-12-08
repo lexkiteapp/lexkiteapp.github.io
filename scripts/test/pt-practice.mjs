@@ -38,7 +38,7 @@ for (const lv of ['A1', 'B2']) {
   await App.espr(lv, undefined, 'pt'); await tick(60);
   ok(w.PTX && w.PTX.dr && w.PTX.dr[lv] && $('#lsn.lsn-v2') && $('#lsnBub') && $('#lsnCheck'), `${lv}: gói câu pt + khung Stitch lesson-question`);
   // khớp CẢ câu (vế trước rồi vế sau ___) + đúng bộ phương án đang hiện: có câu khuyết ở đầu/cuối (vế rỗng khớp mọi câu) và câu cùng khung khác đáp án ("São ___ horas.")
-  const DR = w.PTX.dr[lv], sq = x => x.replace(/\s+/g, ''), find = () => { const txt = sq($('#lsnBub').textContent), shown = $$('#lsnBody .lsn-opt').map(o => o.dataset.o).sort().join('|'); return DR.find(it => { const [a, b] = it[2].split('___'), i = txt.indexOf(sq(a)); return i >= 0 && txt.indexOf(sq(b), i + sq(a).length) >= 0 && [...it[4]].sort().join('|') === shown; }); };
+  const DR = w.PTX.dr[lv], sq = x => x.replace(/\s+/g, ''), find = () => { const txt = sq($('#lsnBub').textContent), shown = $$('#lsnBody .lsn-opt').map(o => o.dataset.o).sort().join('|'); const all = DR.filter(it => { const [a, b] = it[2].split('___'), i = txt.indexOf(sq(a)); return i >= 0 && txt.indexOf(sq(b), i + sq(a).length) >= 0 && [...it[4]].sort().join('|') === shown; }), opts = [...w.document.querySelectorAll('#lsnBody .lsn-opt')].map(o => o.dataset.o); return (opts.length ? all.find(it => opts.includes(it[3])) : null) || all[0]; }; // cùng khung câu có thể khớp nhiều mục → chọn mục có đáp án trong phương án
   let wrongSeen = false, whySeen = false, built = 0;
   for (let q = 0; q < 10; q++) {
     const wrong = q === 3;
