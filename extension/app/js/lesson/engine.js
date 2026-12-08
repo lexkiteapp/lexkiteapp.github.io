@@ -221,7 +221,7 @@
     const now = opts.now || Date.now(), seed = opts.seed || 1, list = (Array.isArray(cards) ? cards : Object.values(cards || {})).filter(c => c && c.word && (c.vi || c.def));
     const due = list.filter(c => isDue(c, now)).sort((a, b) => a.srs.due - b.srs.due).slice(0, 3);
     const dueK = new Set(due.map(c => norm(c.word))), nNew = Math.max(1, Math.min(4, opts.nNew || 4));
-    const fresh = pickWords(list.filter(c => !dueK.has(norm(c.word)) && !FNRE.test(c.word.trim())), { n: nNew, now, starter: (opts.starter || []).filter(c => c && !FNRE.test(String(c.word).trim())), fixed: opts.fixed }).filter(p => !dueK.has(norm(p.card.word)));
+    const fresh = pickWords(list.filter(c => !dueK.has(norm(c.word)) && !FNRE.test(c.word.trim()) && !isPat(c)), { n: nNew, now, starter: (opts.starter || []).filter(c => c && !FNRE.test(String(c.word).trim()) && !isPat(c)), fixed: opts.fixed }).filter(p => !dueK.has(norm(p.card.word)));
     const bo = Object.assign({}, opts, { match: false, calm: false, perWord: 1 }), mk = (ps, only, k) => (ps.length ? build(ps, Object.assign({}, bo, { only, seed: seed + k })) : []);
     const dp = due.map(c => ({ card: c, why: 'due' })), items = [], id0 = () => 900 + items.length;
     const A = mk(dp, ['gap', 'type'], 1); items.push(...A);
