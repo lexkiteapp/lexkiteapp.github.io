@@ -283,7 +283,7 @@
     const host = tsOn ? ts : eb;
     if (host) { // MỘT thanh: chip vào thanh trên (hoặc thanh thoát bài), bỏ hàng riêng ~60 px
       if (!host.querySelector('.day-chip')) {
-        const c = document.createElement('a'), lab = row.dataset.lab; c.className = 'pill day-chip'; c.href = row.getAttribute('href');
+        const c = document.createElement('a'), lab = row.dataset.lab; c.className = 'pill day-chip'; c.href = row.getAttribute('href'); c.style.minHeight = '44px'; c.style.display = 'inline-flex'; c.style.alignItems = 'center'; // vùng chạm ≥44
         c.setAttribute('aria-label', (lab ? lab + ' · ' : '') + t('Ngày {n}', { n: row.dataset.n }));
         c.innerHTML = '<svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg><span></span>'; c.lastChild.textContent = row.dataset.ok + '/' + row.dataset.of;
         if (host === ts) { ts.insertBefore(c, ts.querySelector('#streakPill') || ts.firstChild); if (App.onCleanup) App.onCleanup(() => c.remove()); } else { c.style.marginInlineStart = 'auto'; host.appendChild(c); }
