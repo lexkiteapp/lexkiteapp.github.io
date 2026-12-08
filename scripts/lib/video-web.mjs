@@ -10,6 +10,7 @@ export const LANGS = ['vi', 'en', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja'
 export const MANIFEST = 'web/data/videos.json';
 export const CAPTIONS_DIR = 'content/video/web/captions';
 export const APPROVED = 'content/video/web/approved.json';
+export const RETIRED = 'content/video/web/retired.json';
 export const CDN = 'https://media.lexkite.com/video/';
 export const WORDS_QA = 'content/video/web/words-qa.json';   // sổ cổng timing từ: { <id>: { rev, ok, n, median, p95 } } – scripts/video/caption_words_qa.py ghi
 export const MIN_SCORE = 90;
@@ -228,6 +229,49 @@ export function validateEmbeds(list) {
     }
   }
   return err;
+}
+
+// ---------- Soát lô + gỡ xuất bản (CU2; CLI: scripts/video/web-manifest.mjs) – hàm thuần, không đọc/ghi tệp ----------
+export const BATCH_MAX_FIRST = 10, MANIFEST_MAX = 50;
+/** Định dạng ghi manifest: giống web-rendition.mjs (indent 1 + xuống dòng cuối) → diff gọn, khôi phục đúng byte. */
+export const stringifyManifest = m => JSON.stringify(m, null, 1) + '\n';
+const OWN_URL = /^https:\/\/media\.lexkite\.com\//;
+const urlsOf = (v, out = []) => { if (typeof v === 'string') { if (/^[a-z][a-z0-9+.-]*:\/\//i.test(v)) out.push(v); } else if (Array.isArray(v)) v.forEach(x => urlsOf(x, out)); else if (v && typeof v === 'object') Object.values(v).forEach(x => urlsOf(x, out)); return out; };
+/** Soát 1 lô (cùng dạng videos.json) với manifest hiện có → { errors, added, byCefr, byTemplate, total }. errors rỗng = qua. */
+export function checkBatch(batch, current) {
+  const cur = (current && current.items) || [], errors = validateManifest(batch).slice();
+  const ids = new Set(cur.map(x => x.id)), slugs = new Set(cur.map(x => x.slug));
+  const items = Array.isArray(batch && batch.items) ? batch.items : [];
+  for (const it of items) {
+    if (!it) continue;
+    if (ids.has(it.id)) errors.push(`${it.id}: id đã có trong ${MANIFEST}`);
+    if (slugs.has(it.slug)) errors.push(`${it.id}: slug "${it.slug}" đã có trong ${MANIFEST}`);
+    for (const u of urlsOf(it)) if (!OWN_URL.test(u)) errors.push(`${it.id}: URL ngoài media.lexkite.com (${u.slice(0, 80)})`);
+  }
+  const real = cur.filter(x => x.test !== true).length, total = cur.length + items.length;
+  if (items.length > BATCH_MAX_FIRST && real < BATCH_MAX_FIRST) errors.push(`lô ${items.length} mục > ${BATCH_MAX_FIRST} khi ${MANIFEST} mới có ${real} mục thật (< ${BATCH_MAX_FIRST}) – chia lô nhỏ`);
+  if (total > MANIFEST_MAX) errors.push(`sau lô sẽ có ${total} mục > trần ${MANIFEST_MAX}`);
+  const count = k => items.reduce((o, it) => { const v = k(it) || '-'; o[v] = (o[v] || 0) + 1; return o; }, {});
+  return { errors, added: items.map(x => x && x.id).filter(Boolean), byCefr: count(it => it.tags && it.tags.cefr), byTemplate: count(it => it.template), total };
+}
+/** Manifest sau khi thêm lô (không kiểm – gọi checkBatch trước). `now` ISO giây. */
+export const applyBatch = (current, batch, now) => ({ ...current, updated: now, items: [...current.items, ...batch.items] });
+/** Gỡ mục khỏi manifest, ghi vào sổ gỡ kèm lý do + vị trí cũ (không xoá media). `updated` giữ nguyên để unpublish → restore trả đúng byte. */
+export function unpublishItem(manifest, retired, id, reason, now) {
+  const i = manifest.items.findIndex(x => x.id === id);
+  if (i < 0) throw new Error(`không có mục ${id} trong ${MANIFEST}`);
+  if (!String(reason || '').trim()) throw new Error('cần --reason "<lý do>"');
+  const item = manifest.items[i], rest = { ...retired, items: [...(retired.items || [])] };
+  rest.items.push({ id, reason: String(reason).trim(), at: now, index: i, item });
+  return { manifest: { ...manifest, items: manifest.items.filter((_, j) => j !== i) }, retired: rest };
+}
+/** Đưa mục từ sổ gỡ về đúng vị trí cũ. Mục bị gỡ nhiều lần: lấy lần gần nhất. */
+export function restoreItem(manifest, retired, id) {
+  const list = (retired && retired.items) || [], k = list.map(x => x.id).lastIndexOf(id);
+  if (k < 0) throw new Error(`không có mục ${id} trong ${RETIRED}`);
+  if (manifest.items.some(x => x.id === id)) throw new Error(`mục ${id} đang có trong ${MANIFEST}`);
+  const e = list[k], items = manifest.items.slice(); items.splice(Math.min(e.index, items.length), 0, e.item);
+  return { manifest: { ...manifest, items }, retired: { ...retired, items: list.filter((_, j) => j !== k) } };
 }
 
 // ---------- Khối video trong bài blog (tĩnh, không JS) ----------
