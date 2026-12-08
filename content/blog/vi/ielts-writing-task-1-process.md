@@ -72,6 +72,8 @@ Bạn không cần giải thích nguyên lý khoa học. Sơ đồ ghi *fired* t
 
 Overview là một đến hai câu nói về cả quy trình: có bao nhiêu công đoạn, bắt đầu từ đâu, kết thúc ở đâu. Không đưa chi tiết vào đây. Ví dụ tự đặt: *Overall, the production of bricks involves six main stages, from the extraction of raw clay to the delivery of the finished bricks.*
 
+Cách viết overview cho dữ liệu phần trăm khác một chút, được giải thích trong bài [biểu đồ tròn IELTS Writing Task 1](/vi/blog/ielts-writing-task-1-bieu-do-tron/).
+
 Đây là phần nhiều bạn bỏ quên. Thiếu overview, tiêu chí Task Achievement sẽ bị kéo xuống ở mọi dạng Task 1, không riêng gì Process. Bạn có thể xem cách viết overview ở dạng biểu đồ trong bài [IELTS Writing Task 1 line graph](/vi/blog/ielts-writing-task-1-line-graph/) để thấy cùng một nguyên tắc.
 
 ## Một quy trình tự đặt để luyện

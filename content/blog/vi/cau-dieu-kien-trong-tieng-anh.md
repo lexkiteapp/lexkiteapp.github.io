@@ -75,6 +75,8 @@ Loại 2 dùng để giả định một điều không có thật hoặc không
 
 Loại 3 diễn tả một hành động, sự việc đã không diễn ra trong quá khứ và kết quả giả định của nó cũng nằm trong quá khứ. Đây là cấu trúc điển hình để bộc lộ sự tiếc nuối hoặc suy đoán nguyên nhân của một kết quả đã an bài.
 
+Dạng đảo như Had I known còn được giải thích kỹ hơn trong bài [đảo ngữ trong tiếng Anh](/vi/blog/dao-ngu-trong-tieng-anh/).
+
 - **Công thức:** `If + S + had + V3/ed (quá khứ hoàn thành), S + would / could / might + have + V3/ed`
 - **Ví dụ:** *If Sarah had checked the train schedule carefully, she would not have missed the interview.* (Nếu Sarah kiểm tra lịch tàu cẩn thận thì cô ấy đã không lỡ buổi phỏng vấn – trên thực tế cô ấy đã không kiểm tra kỹ và đã lỡ hẹn.)
 
