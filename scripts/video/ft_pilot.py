@@ -239,10 +239,21 @@ def app(a):
     def eye_open(fp, aw):
         g_ = (fp + 128 * (1 - aw[..., None]))[ey0:ey1, ex0:ex1].mean(2); return float(g_.std())
     eo = np.array([eye_open(fp, aw) for fp, aw in W0]); okk = eo >= np.percentile(eo, 60)
+    # r5: contrast still picked shut eyes (eyebrows/hair dominate the band) -> Haar eye detector on the FULL-RES source frame, face = top 40 % of the
+    # person's alpha bbox; >= 2 eyes found = open. Candidates = open frames (fallback: contrast set above when the detector finds none).
+    cas = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_eye.xml')
+    def n_eyes(i):
+        al = A[i]; ys, xs = np.where(al > 0.5)
+        if not len(ys): return 0
+        y0, y1 = ys.min(), ys.min() + int(0.4 * (ys.max() - ys.min())); x0, x1 = xs.min(), xs.max()
+        g_ = cv2.cvtColor((F[i][y0:y1, x0:x1].astype(np.float32) * al[y0:y1, x0:x1, None] + 128 * (1 - al[y0:y1, x0:x1, None])).astype(np.uint8), cv2.COLOR_RGB2GRAY)
+        return len(cas.detectMultiScale(cv2.equalizeHist(g_), scaleFactor=1.08, minNeighbors=6, minSize=(18, 18)))
+    ne = np.array([n_eyes(i) for i in range(N)])
+    if (ne >= 2).sum() >= 3: okk = ne >= 2
     k0 = int(np.argmin([x if o else 1e9 for x, o in zip(d, okk)])) if a.play in ('LOOP', 'PING') else 0
     W0 = W0[k0:] + W0[:k0]; a0 = W0[0][1]
     iou = float(((a0 > 0.5) & (Sm > 0.5)).sum() / max(1, ((a0 > 0.5) | (Sm > 0.5)).sum()))
-    os.makedirs(a.out, exist_ok=True); res = dict(id=a.id, person=a.person, state=a.state, still=os.path.basename(a.still), start_frame=k0, still_mae=round(d[k0], 2), eye_open=round(float(eo[k0]), 2), eye_open_p50=round(float(np.median(eo)), 2), align=how, inliers=inl, scale=round(scale, 4), iou_vs_still=round(iou, 4), frames=N, size=[OW, OH], themes={})
+    os.makedirs(a.out, exist_ok=True); res = dict(id=a.id, person=a.person, state=a.state, still=os.path.basename(a.still), start_frame=k0, still_mae=round(d[k0], 2), eye_open=round(float(eo[k0]), 2), eyes_found=int(ne[k0]), open_frames=int((ne >= 2).sum()), eye_open_p50=round(float(np.median(eo)), 2), align=how, inliers=inl, scale=round(scale, 4), iou_vs_still=round(iou, 4), frames=N, size=[OW, OH], themes={})
     Sp = cv2.resize(S[..., :3].astype(np.float32) * Sa[..., None], (OW, OH), interpolation=cv2.INTER_AREA)
     for th, hx in (('light', a.light), ('dark', a.dark)):
         B = hexrgb(hx)
