@@ -4,6 +4,7 @@
  * Người thật: lượt cài app (vid_attr) bỏ máy tự động (sessions.bot: ci · ci-app · ua · bot · dc); lượt xem/bấm trang /go chỉ là bộ đếm theo kênh nên không tách được. */
 import { channelData, sourceFunnel } from './_funnel.js';
 import { guardBackground } from './_d1guard.js';
+import { d0Data } from './_retention.js';
 import { limit } from './sync.js';
 
 const json = (status, data) => new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
@@ -18,12 +19,13 @@ export async function digest(db, now = Date.now()) {
   const day2 = new Date(Date.parse(s.day + 'T00:00:00Z') - 864e5).toISOString().slice(0, 10);
   const wk0 = new Date(Date.parse(s.day + 'T00:00:00Z') - 6 * 864e5).toISOString().slice(0, 10); // 7 ngày kết thúc hôm qua (khớp channelData 7)
   const botsWk = async () => { try { const r = await db.prepare('SELECT COUNT(*) AS n FROM vid_attr WHERE day >= ?1 AND vid IN (SELECT vid FROM sessions WHERE day >= ?1 AND bot IS NOT NULL)').bind(wk0).first(); return (r && r.n) || 0; } catch (e) { return 0; } };
-  const [b1, b2, bw, src] = await Promise.all([bots(s.day), bots(day2), botsWk(), sourceFunnel(db, s.day).catch(() => null)]), t = c.total || {};
+  const [b1, b2, bw, src] = await Promise.all([bots(s.day), bots(day2), botsWk(), sourceFunnel(db, s.day).catch(() => null)]), t = c.total || {}, d0 = await d0Data(db, now).catch(() => null);
   return {
     day: s.day, views: s.views, prevViews: s.prevViews, ctas: s.ctas, prevCtas: s.prevCtas,
     app: Math.max(0, s.app - b1), prevApp: Math.max(0, s.prevApp - b2), fl: s.fl, prevFl: s.prevFl,
     week: { from: wk0, views: t.go_view || 0, starts: t.go_start || 0, dones: t.go_done || 0, ctas: t.go_cta || 0, app: Math.max(0, (t.app || 0) - bw), fl: t.fl || 0 },
     src, // phễu theo nguồn mọi máy mới (W1-1): máy mới → câu đầu → xong bài 1 → chia sẻ · D1 (nhóm hôm trước) · D7+ (nhóm 7 ngày trước)
+    d0, // D0: D1/D7/phút·ngày/phiên·ngày theo tuần nhóm · nền tảng · ngôn ngữ · cờ bật/đối chứng (_retention.js d0Data)
     install: c.install, share: c.share, top: c.rows.slice(0, 5).map(r => ({ src: r.src, camp: r.camp, code: r.code, views: r.go_view, app: r.app, fl: r.fl })),
   };
 }

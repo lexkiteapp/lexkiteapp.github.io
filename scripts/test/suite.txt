@@ -255,6 +255,7 @@ node scripts/test/gsc.mjs
 node scripts/audio-cdn-check.mjs --local
 node scripts/test/word-audio-s2.mjs
 node scripts/test/audio-loudness.mjs
+node scripts/test/audio-clip-gate.mjs
 node scripts/test/klocal.mjs
 node scripts/test/blog-listen.mjs
 node scripts/test/listen-player.mjs
@@ -540,6 +541,7 @@ node scripts/test/play-rhythm.mjs
 node scripts/test/play-rhythm-run.mjs
 node scripts/test/funnel.mjs
 node scripts/test/funnel-source.mjs
+node scripts/test/d0.mjs
 node scripts/test/share-link.mjs
 node scripts/test/stitch-theme-lint.mjs
 node scripts/test/round-clip.mjs
@@ -630,3 +632,4 @@ node scripts/test/level-fit.mjs
 node scripts/test/cefrj-grammar.mjs
 node scripts/test/sync-algebra.mjs
 node scripts/test/srs-property.mjs
+node scripts/test/preflight.mjs

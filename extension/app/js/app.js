@@ -1177,9 +1177,9 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     App.offerRescue = offerRescue; applyFreeze().then(() => setTimeout(() => offerRescue().catch(() => {}), 1500)).catch(() => {});
     later(() => App.need('install').catch(() => {})); // 📲 mời cài app (chỉ sau khi đã học, js/install-sheet.js)
     later(() => App.need('remind').then(() => Remind.start()).catch(() => {})); // ⏰ nhắc học (js/remind.js, docs/REMINDERS.md)
-    // Tài khoản & đồng bộ (js/sync.js) ngoài khung: đã đăng nhập → nạp ngay sau lần vẽ đầu; khách → lúc rảnh. Bấm [data-acct] trước khi nạp xong → chờ rồi bấm lại
+    // sync+d0 lười: có tài khoản → ngay, khách → rảnh; bấm [data-acct] sớm → chờ
     let acct = null; try { acct = localStorage.getItem('lk.acct'); } catch (e) { /* bỏ qua */ }
-    const syncUp = () => App.need('sync').then(() => updateChrome()).catch(() => {});
+    const syncUp = () => (App.need('d0').catch(() => {}), App.need('sync').then(() => updateChrome()).catch(() => {}));
     if (acct) setTimeout(syncUp, 0); else idle(syncUp);
     document.addEventListener('click', e => { const el = !window.Sync && e.target.closest && e.target.closest('[data-acct]'); if (!el) return; e.preventDefault(); e.stopPropagation(); syncUp().then(() => window.Sync && el.isConnected && el.click()); }, true);
     // Add-on: lấy sẵn vé người thật cho service worker (khách; docs/HUMAN.md)

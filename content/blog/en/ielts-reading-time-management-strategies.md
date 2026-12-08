@@ -68,7 +68,7 @@ Academic and General Training both give you 60 minutes, 40 questions and one mar
 
 ## Why equal thirds (20-20-20) is a weak default
 
-Splitting the hour into three equal parts looks fair, but it ignores two facts. First, passages are not equally demanding for every candidate. Many people find a descriptive text about a process or a person quicker than a text built on a long argument, and Cambridge notes that at least one Academic text contains detailed logical argument. Second, the answer sheet has to be filled within the same 60 minutes, so every minute you give to the first passage is taken from the last.
+Splitting the hour into three equal parts looks fair, but it ignores two facts. First, passages are not equally demanding for every candidate. Many people find a descriptive text about a process or a person quicker than a text built on a long argument, and Cambridge notes that at least one Academic text contains detailed logical argument. Second, the answer sheet has to be filled within the same 60 minutes, so every minute you give to the first passage is taken from the last. Multiple choice items often take longer than they look, so it helps to learn a fast elimination routine from our [IELTS Reading multiple choice method](/en/blog/ielts-reading-multiple-choice-questions/).
 
 Use a plan that gives the passage you expect to be hardest more time, then check it against your own practice results:
 

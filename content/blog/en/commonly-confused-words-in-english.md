@@ -26,7 +26,7 @@ Most confusion has one of four causes:
 3. **Different grammar.** *Rise* and *raise* share a meaning, but one takes an object and one does not.
 4. **One translation, two English words.** Many languages use a single verb for *make* and *do*, or for *say* and *tell*, so learners pick at random.
 
-Knowing the cause tells you what to check. For group 1, check spelling; for group 2, check the precise meaning; for group 3, check the sentence pattern; for group 4, check collocations. Choosing between reporting verbs is a common stumbling block, so compare them in our [guide to say, tell, speak and talk](/en/blog/say-tell-speak-talk/) with patterns and examples.
+Knowing the cause tells you what to check. For group 1, check spelling; for group 2, check the precise meaning; for group 3, check the sentence pattern; for group 4, check collocations. Choosing between reporting verbs is a common stumbling block, so compare them in our [guide to say, tell, speak and talk](/en/blog/say-tell-speak-talk/) with patterns and examples. Small quantity words cause similar slips, and [either, neither, both and none](/en/blog/either-neither-both-none/) explains how to tell them apart in a sentence.
 
 ## Group 1: similar spelling or sound (12 pairs)
 

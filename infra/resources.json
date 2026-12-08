@@ -27,7 +27,7 @@
       "kind": "db",
       "purpose": "Đồng bộ học tập, người dùng, thống kê, tin nhắn, cấu hình, nhật ký quản trị · hạn mức chống lạm dụng (bảng quota_count, quota_config, quota_allow, quota_block, quota_flag, quota_audit – docs/QUOTAS.md); biến môi trường Pages: ADMIN_EMAILS, UNLIMITED_EMAILS (danh sách email không giới hạn, không phải khóa bí mật)",
       "console": "https://dash.cloudflare.com/e34e14b7ab35eaf2b3d9d84fcce011f7/workers/d1",
-      "free": "Workers Paid từ 03/11/2026 (~13:40Z, tài khoản chính e34e14b7…, 5 USD/tháng): đã gồm 25 tỷ dòng đọc + 50 triệu dòng ghi/THÁNG, 5 GB/DB (tối đa 10 GB); vượt: 0,001 USD/triệu dòng đọc, 1 USD/triệu dòng ghi. (Gói Free cũ: 5 triệu đọc + 100.000 ghi/ngày.)",
+      "free": "Workers Paid từ 03/11/2026 (~13:40Z, tài khoản chính e34e14b7…, 5 USD/tháng): đã gồm 25 tỷ dòng đọc + 50 triệu dòng ghi/THÁNG, 5 GB/DB (tối đa 10 GB); vượt: 0,001 USD/triệu dòng đọc, 1 USD/triệu dòng ghi. (Gói Free cũ: 5 triệu đọc + 100.000 ghi/ngày.) Thống kê D0 (bảng d0_day, docs/specs/funnel.md §D0): ≈ 13 dòng ghi/máy·ngày học trong mẫu hit_rate (≤ 8/beacon) → giữ ≤ 3.000 máy·ngày trong mẫu (≈ 40k dòng/ngày) để vừa trần Free; ≥ 50 % hạn mức → hit.js tự bỏ ghi. Phễu theo nguồn (vid_attr): ≤ 6 dòng/máy cả đời.",
       "upgrade": "Đã Paid. Trần chi tiêu tự canh: dự báo tháng ≥ 50/75 % phần đã gồm → thư; ≥ 85 % → Quản trị/thông báo chỉ đọc đệm; ≥ 100 % → thư 'sắp tốn tiền' mỗi ngày (functions/api/_d1watch.js, docs/CAPACITY.md §6)",
       "status": "Trả phí (Workers Paid)",
       "match": [

@@ -48,7 +48,7 @@ The **passive voice** puts the *receiver* of an action at the start of the sente
 
 ## How to form the passive voice
 
-The formula never changes: **a form of *be* + past participle (V3)**. The tense is carried by *be*; the main verb is always the past participle. A close relative of the passive is the causative, as in *I had my hair cut*, explained in our [guide to have something done](/en/blog/have-something-done-causative/).
+The formula never changes: **a form of *be* + past participle (V3)**. The tense is carried by *be*; the main verb is always the past participle. A close relative of the passive is the causative, as in *I had my hair cut*, explained in our [guide to have something done](/en/blog/have-something-done-causative/). The past participle also opens reduced clauses such as *Written in 1990, the report...*, which we explain in [participle clauses](/en/blog/participle-clauses/).
 
 {{diagram: d1 | The object of the active sentence becomes the subject; the doer moves to an optional by-phrase}}
 

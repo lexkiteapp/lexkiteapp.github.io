@@ -18,12 +18,23 @@ export function srcTable(f) {
   const line = r => `| ${r.src} | ${r.new} | ${c(r.fa, r.new)} | ${c(r.l1, r.new)} | ${c(r.d1, r.n1)} / ${r.n1} | ${c(r.d7, r.n7)} / ${r.n7} | ${c(r.sh, r.new)} |`;
   return ['', `Phễu theo nguồn – máy mới ${f.day} (D1: nhóm ${f.c1} · D7+: nhóm ${f.c7}):`, '', '| Nguồn | Máy mới | Câu đầu | Xong bài 1 | D1 | D7+ | Chia sẻ |', '|---|--:|--:|--:|--:|--:|--:|', ...f.rows.map(line), line({ ...f.total, src: '**Tổng**' })];
 }
+/** Bảng D0 (docs/specs/funnel.md §D0): Dn = máy học ở ngày nhóm + n ÷ máy mới ngày đó (nhóm đủ tuổi, 28 ngày) · phút/phiên mỗi ngày học (7 ngày). Ngày địa phương. */
+export function d0Table(x) {
+  if (!x || !x.all) return [];
+  const v = (p, n) => (p == null ? '–' : `${p}%`) + ` / ${n}`, f = a => (a == null ? '–' : a);
+  const line = (k, r) => `| ${k} | ${r.new} | ${v(r.d1, r.n1)} | ${v(r.d7, r.n7)} | ${f(r.mins)} | ${f(r.spd)} | ${r.act} |`;
+  const sec = (arr, pre) => (arr && arr.length ? arr.map(r => line(pre + r.k, r)) : []);
+  return ['', `D0 – theo nhóm (máy, ngày địa phương; D1/D7 nhóm đủ tuổi trong 28 ngày tới ${x.yesterday}, phút/phiên 7 ngày):`, '',
+    '| Nhóm | Máy mới 7 ngày | D1 / nhóm | D7 / nhóm | Phút chấm bài/ngày | Phiên/ngày học | Máy·ngày học |', '|---|--:|--:|--:|--:|--:|--:|',
+    line('**Tất cả**', x.all), ...sec(x.w, 'tuần '), ...sec(x.p, 'nền tảng '), ...sec(x.l, 'ngôn ngữ '), ...sec(x.f, 'cờ '), '', '_D7 ở bảng này = học đúng ngày thứ 7 (bảng nguồn: D7+ = mở lại từ ngày 7). Phút chấm bài chỉ cộng khoảng giữa hai lần chấm ≤ 90 s – không so thẳng với đích "phiên 5 phút"._'];
+}
 export function format(d) {
   const L = [`**Phễu ${d.day}** (người thật, so với hôm trước)`, '',
     `- Xem trang /go: **${d.views}** ${arrow(d.views, d.prevViews)} · bấm tải: **${d.ctas}** ${arrow(d.ctas, d.prevCtas)} (${pct(d.ctas, d.views)})`,
     `- Mở app từ link kênh: **${d.app}** ${arrow(d.app, d.prevApp)} · xong bài đầu: **${d.fl}** ${arrow(d.fl, d.prevFl)} (${pct(d.fl, d.app)})`];
   if (d.week) L.push(weekLine(d.week));
   L.push(...srcTable(d.src));
+  L.push(...d0Table(d.d0));
   if (d.install && d.install.length) L.push('', '| Cài app | xem lời mời | bấm | tỷ lệ | nút Tải |', '|---|--:|--:|--:|--:|', ...d.install.map(r => `| ${r.plat} | ${r.seen} | ${r.click} | ${r.clickPct == null ? '–' : r.clickPct + '%'} | ${r.btn} |`));
   if (d.share && d.share.open) L.push('', `Chia sẻ (7 ngày): mở thẻ **${d.share.open}** → gửi **${d.share.send}** (${d.share.sendPct == null ? '–' : d.share.sendPct + '%'}) · tải ảnh ${d.share.dl} · mời ${d.share.inv} · về /go từ share/QR/mời **${d.share.views}** → app ${d.share.app} → xong bài đầu ${d.share.fl}`);
   if (d.top && d.top.length) L.push('', 'Kênh/mã đứng đầu (7 ngày): ' + d.top.map(r => `${r.src || '?'}/${r.code || r.camp || '-'} (${r.views}→${r.app}→${r.fl})`).join(' · '));
