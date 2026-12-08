@@ -19,29 +19,29 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Đích fr | **100** | 100 | 100% | 100% | 0 |
 | Đích ja | **100** | 100 | 100% | 100% | 0 |
 | Đích ko | **99** | 99 | 99% | 100% | 0 |
-| Đích de | **0.3** | 0.3 | 0.3% | 100% | 0 |
+| Đích de | **40.1** | 0.3 | 40.1% | 100% | 0 |
 | Đích zh | **0.3** | – | 0.3% | 100% | 0 |
 | Đích fi | **0.3** | – | 0.3% | 100% | 0 |
 | Đích pt | **100** | 100 | 100% | 100% | 0 |
-| Ngang EN es | **46.4** | 40.1 | 46.4% | 100% | 0 |
-| Ngang EN fr | **46.4** | 46.4 | 46.4% | 100% | 0 |
+| Ngang EN es | **51.8** | 40.1 | 51.8% | 100% | 0 |
+| Ngang EN fr | **50.4** | 46.4 | 50.4% | 100% | 0 |
 | Ngang EN ja | **51.3** | 49.7 | 51.3% | 100% | 0 |
 | Ngang EN ko | **37.7** | 34.8 | 37.7% | 100% | 0 |
 | Ngang EN pt | **40** | 40 | 40% | 100% | 0 |
 | Ngôn ngữ đích | **99.8** | 99.8 | 0% | 100% | 0 |
-| Đích ngang tiếng Anh | **44.4** | 42.2 | 0% | 100% | 0 |
+| Đích ngang tiếng Anh | **46.2** | 42.2 | 0% | 100% | 0 |
 
 ## Kho từ
 
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
-| từ#loại duy nhất | 10687 / 13000 | 82% | 25 |
-| IPA·nghĩa·định nghĩa·ví dụ·CEFR | 10687 / 10687 | 100% | 20 |
-| collocation | 10630 / 13000 | 82% | 12 |
+| từ#loại duy nhất | 10688 / 13000 | 82% | 25 |
+| IPA·nghĩa·định nghĩa·ví dụ·CEFR | 10688 / 10688 | 100% | 20 |
+| collocation | 10631 / 13000 | 82% | 12 |
 | đồng nghĩa | 8419 / 13000 | 65% | 8 |
-| IPA Mỹ | 10674 / 13000 | 82% | 5 |
+| IPA Mỹ | 10675 / 13000 | 82% | 5 |
 | ảnh theo nghĩa | 9493 / 13000 | 73% | 15 |
-| C2 | 1359 / 1000 | 100% | 10 |
+| C2 | 1360 / 1000 | 100% | 10 |
 | A1 | 872 / 1000 | 87% | 5 |
 
 ## Ngữ pháp
@@ -66,7 +66,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | cuộc gọi Ama/Carlos | 60 / 60 | 100% | 20 |
 | roleplay | 60 / 60 | 100% | 20 |
 | tình huống Play & Speak | 40 / 40 | 100% | 20 |
-| mục gold (giải thích cách dùng) | 1000 / 1000 | 100% | 20 |
+| mục gold (giải thích cách dùng) | 1193 / 1000 | 100% | 20 |
 | sổ mẫu câu theo chức năng (chưa làm) | 100 / 100 | 100% | 20 |
 
 ## 4 kỹ năng
@@ -103,6 +103,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | TOEFL Writing | 212 / 200 | 100% | 5 |
 | TOEFL Speaking | 300 / 300 | 100% | 5 |
 | JLPT 読解 | 30 / 150 | 20% | 0 |
+| TOPIK II 읽기 | 10 / 60 | 17% | 0 |
 | Cambridge A2 (chưa làm) | 6 / 6 | 100% | 8 |
 | Cambridge B1 (chưa làm) | 6 / 6 | 100% | 8 |
 | Cambridge B2 (chưa làm) | 6 / 6 | 100% | 8 |
@@ -125,7 +126,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | mục tiêu LKF tự soạn | 585 / 600 | 98% | 25 |
 | ô kỹ năng × cấp đủ ≥ 15 | 36 / 36 | 100% | 15 |
-| nội dung có lo hợp lệ | 12421 / 12421 | 100% | 35 |
+| nội dung có lo hợp lệ | 12422 / 12422 | 100% | 35 |
 | mục tiêu đã có nội dung luyện | 205 / 600 | 34% | 25 |
 
 ## Dễ học – dễ nhớ
@@ -134,7 +135,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | Ngữ pháp | 97.3 / 100 | 97% | 25 |
 | Bài lộ trình | 100 / 100 | 100% | 25 |
-| Bộ từ | 83.8 / 100 | 84% | 25 |
+| Bộ từ | 84 / 100 | 84% | 25 |
 | Kỹ năng | 96.7 / 100 | 97% | 25 |
 
 ## i18n
@@ -152,7 +153,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 3068 / 3000 | 100% | 30 |
 | điểm ngữ pháp A1–B2 (chưa làm) | 165 / 165 | 100% | 10 |
-| câu điền từ (3/điểm) (chưa làm) | 1565 / 495 | 100% | 15 |
+| câu điền từ (3/điểm) (chưa làm) | 2300 / 495 | 100% | 15 |
 | mục Can-do (15 ngôn ngữ) (chưa làm) | 230 / 150 | 100% | 10 |
 | cuộc gọi AI A1→B2+ (chưa làm) | 29 / 24 | 100% | 10 |
 | chủ đề phát âm (chưa làm) | 8 / 8 | 100% | 5 |
@@ -164,7 +165,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 3063 / 3000 | 100% | 30 |
 | điểm ngữ pháp A1–B2 (chưa làm) | 168 / 165 | 100% | 10 |
-| câu điền từ (3/điểm) (chưa làm) | 699 / 495 | 100% | 15 |
+| câu điền từ (3/điểm) (chưa làm) | 1259 / 495 | 100% | 15 |
 | mục Can-do (15 ngôn ngữ) (chưa làm) | 233 / 150 | 100% | 10 |
 | cuộc gọi AI A1→B2+ (chưa làm) | 51 / 24 | 100% | 10 |
 | chủ đề phát âm (chưa làm) | 12 / 8 | 100% | 5 |
@@ -199,9 +200,9 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Thành phần | Có / chuẩn | % | Trọng số |
 |---|---|---|---|
 | từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 30 / 3000 | 1% | 30 |
-| điểm ngữ pháp A1–B2 (chưa làm) | 0 / 165 | 0% | 10 |
-| câu điền từ (3/điểm) (chưa làm) | 0 / 495 | 0% | 15 |
-| mục Can-do (15 ngôn ngữ) (chưa làm) | 0 / 150 | 0% | 10 |
+| điểm ngữ pháp A1–B2 (chưa làm) | 176 / 165 | 100% | 10 |
+| câu điền từ (3/điểm) (chưa làm) | 528 / 495 | 100% | 15 |
+| mục Can-do (15 ngôn ngữ) (chưa làm) | 176 / 150 | 100% | 10 |
 | cuộc gọi AI A1→B2+ (chưa làm) | 0 / 24 | 0% | 10 |
 | chủ đề phát âm (chưa làm) | 0 / 8 | 0% | 5 |
 | kiểm tra cấp độ trong khóa (chưa làm) | 0 / 40 | 0% | 8 |
@@ -248,7 +249,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | từ qua cổng (C1) | 3068 / 5000 | 61% | 15 |
 | điểm ngữ pháp A1–C2 | 230 / 230 | 100% | 8 |
-| bài tập ngữ pháp (10/điểm) | 1565 / 2300 | 68% | 15 |
+| bài tập ngữ pháp (10/điểm) | 2300 / 2300 | 100% | 15 |
 | giải thích ngữ pháp sâu (≥ 400 ký tự) (chưa làm) | 0 / 230 | 0% | 12 |
 | câu ví dụ dịch 15 ngôn ngữ (chưa làm) | 0 / 5000 | 0% | 10 |
 | truyện ngắn có câu hỏi (chưa làm) | 0 / 30 | 0% | 10 |
@@ -263,7 +264,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | từ qua cổng (C1) | 3063 / 5000 | 61% | 15 |
 | điểm ngữ pháp A1–C2 | 233 / 230 | 100% | 8 |
-| bài tập ngữ pháp (10/điểm) | 699 / 2300 | 30% | 15 |
+| bài tập ngữ pháp (10/điểm) | 1259 / 2300 | 55% | 15 |
 | giải thích ngữ pháp sâu (≥ 400 ký tự) (chưa làm) | 0 / 230 | 0% | 12 |
 | câu ví dụ dịch 15 ngôn ngữ (chưa làm) | 0 / 5000 | 0% | 10 |
 | truyện ngắn có câu hỏi (chưa làm) | 0 / 30 | 0% | 10 |

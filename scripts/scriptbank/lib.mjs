@@ -1,6 +1,6 @@
 import { fileURLToPath } from 'node:url';
 // Kho kịch bản video ngắn (chỉ CHỮ – không dựng, không credit, không tự đăng). docs/VIDEO-SCALE-PLAN.md §16.
-// Nguồn sự thật DUY NHẤT của điểm học: lexicon (web/js/data.js + web/js/lib/*.js), Cách dùng từ (web/js/usage/*.js: cặp dễ nhầm, giới từ,
+// Nguồn sự thật DUY NHẤT của điểm học: lexicon (web/js/data.js + web/js/lib/*.js), Cách dùng từ (web/cpack/usage/*.js: cặp dễ nhầm, giới từ,
 // mẫu động từ, trạng từ, cấu trúc + lỗi hay gặp), ngữ pháp (web/js/grammar/*.js, câu đố cuối bài) và bảng tình huống nhỏ dưới đây.
 // Lược đồ kịch bản (không phụ thuộc template – template nào cũng dựng được từ các trường này):
 //   { id, pid, src, type, cefr, diff, topic, hook_type, point, hook, wrong, right, why, ex[2], memory, quiz{q,options,answer,explain},
@@ -67,7 +67,7 @@ let SRC = null;
 export function sources() {
   if (SRC) return SRC;
   globalThis.self = globalThis.self || globalThis;
-  require(R('web/js/usage-core.js')); for (const f of fs.readdirSync(R('web/js/usage')).sort()) require(R('web/js/usage/' + f));
+  require(R('web/js/usage-core.js')); for (const f of fs.readdirSync(R('web/cpack/usage')).sort()) require(R('web/cpack/usage/' + f));
   for (const f of ['tenses', 'verbs', 'sentences', 'foundation', 'starter', 'starter2', 'academic', 'mastery', 'chapters', 'book2', 'c1plus', 'c1plus2', 'drills-a', 'drills-b', 'drills-c', 'drills-own', 'bank-gen', 'check']) require(R(/^(drills-own|drills-c|starter|starter2|mastery|academic|book2|c1plus|c1plus2|tenses|verbs|sentences|foundation|chapters|check)$/.test(f) ? `web/cpack/grammar/${f}.js` : `web/js/grammar/${f}.js`));
   const lex = new Map(); for (const e of [...loadAll(), ...expandRows()]) { const k = lexKey(e.row); if (!lex.has(k)) lex.set(k, e.row); }
   const byWord = new Map(); for (const r of lex.values()) { const w = r[0].toLowerCase(); if (!byWord.has(w)) byWord.set(w, r); }

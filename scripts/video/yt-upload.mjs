@@ -21,6 +21,8 @@ export async function ytApi(op, body = {}, { fetcher = fetch, key = driveCliKey(
   return j;
 }
 
+// Link kênh → trang đáp /go/<lang>/ qua /api/go (đếm click + UTM youtube/social/bio → go_view trong funnel-digest; functions/api/_first_comment.js goTarget)
+export const goBio = (l = 'en') => `https://lexkite.com/api/go/yt/bio?l=${/^[a-z]{2}$/.test(l) ? l : 'en'}`;
 const AREA_TAG = { toeic: 'toeic', ielts: 'ielts', travel: 'travelenglish', work: 'businessenglish', daily: 'dailyenglish', grammar: 'englishgrammar' };
 /** English metadata from the lesson script: hook title, lesson + deep link, #shorts + topic hashtags, tags. */
 export function metaFor(spec, lines = {}) {
@@ -36,7 +38,7 @@ export function metaFor(spec, lines = {}) {
     '',
     `Today's lesson: ${String(spec.point || '').trim()}`,
     `▶ Full lesson + quick quiz: ${url}`,
-    'Learn English free with Lexkite: https://lexkite.com/',
+    `Learn English free with Lexkite: ${goBio(spec.lang)}`,
     '',
     'The hosts and voices in this video are AI-generated.',
     '',
@@ -50,7 +52,7 @@ export function metaFromItem(it) {
   const pub = (it && it.publish) || {}, title = String(pub.title || (it && it.title) || '').replace(/\s+/g, ' ').trim().slice(0, 100); if (!title) return null;
   const tagsIn = [...(Array.isArray(pub.hashtags) ? pub.hashtags : []), ...(Array.isArray(it.hashtags) ? it.hashtags : [])].map(h => String(h).replace(/^#/, '').toLowerCase()).filter(h => /^[a-z0-9]+$/.test(h));
   const hashtags = [...new Set(['shorts', ...tagsIn])].slice(0, 6).map(h => '#' + h), kw = String(pub.keyword || it.point || '').trim();
-  const description = [String(pub.value || it.description || '').trim(), '', `Full lesson + quick quiz: ${String(it.link || 'https://lexkite.com/')}`, 'Learn English free with Lexkite: https://lexkite.com/', '', 'The hosts and voices in this video are AI-generated.', '', hashtags.join(' ')].filter((x, i, a) => x !== '' || a[i - 1] !== '').join('\n').trim();
+  const description = [String(pub.value || it.description || '').trim(), '', `Full lesson + quick quiz: ${String(it.link || 'https://lexkite.com/')}`, `Learn English free with Lexkite: ${goBio(String(it.lang || 'en').toLowerCase())}`, '', 'The hosts and voices in this video are AI-generated.', '', hashtags.join(' ')].filter((x, i, a) => x !== '' || a[i - 1] !== '').join('\n').trim();
   return { title, description, tags: [...new Set([kw.toLowerCase(), 'learn english', 'english lesson', 'english shorts'].filter(Boolean))], lang: String(it.lang || 'en').toLowerCase() };
 }
 

@@ -54,7 +54,7 @@ Every conditional has two parts:
 - the **if-clause** (the condition): *If it rains…*
 - the **main clause** (the result): *…we'll stay inside.*
 
-Either part can come first. When the if-clause comes first, put a comma after it: *If it rains, we'll stay inside.* When the main clause comes first, no comma is needed: *We'll stay inside if it rains.*
+Either part can come first. When the if-clause comes first, put a comma after it: *If it rains, we'll stay inside.* When the main clause comes first, no comma is needed: *We'll stay inside if it rains.* Third conditional sentences rely on the past perfect, which our [guide to the past perfect tense](/en/blog/past-perfect-tense/) explains with timelines. For regrets and unreal present wishes, see our [guide to wish and if only](/en/blog/wish-and-if-only/), which shows how the same tense shifts work after wish.
 
 {{diagram: d1 | Four conditional types, each defined by how real the situation is and when it happens}}
 

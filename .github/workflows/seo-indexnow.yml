@@ -6,7 +6,7 @@ name: SEO IndexNow
 on:
   push:
     branches: [main]
-    paths: ['web/js/data.js', 'web/js/lib/**', 'web/cpack/lib/**', 'web/packs/**', 'web/js/notes/**', 'content/confidence/**', 'scripts/build-seo-pages.mjs', 'scripts/build-samples-en.mjs', 'content/seo-en/**', 'web/js/grammar/**', 'web/js/pron/**', 'web/cpack/pron/**', 'scripts/lib/seo-pages-i18n.mjs', 'scripts/lib/seo-words.mjs', 'web/js/usage/**', 'content/dict/**', 'content/seo/serp-overrides.json', 'web/cpack/write/models.js', 'web/cpack/speak/samples.js', 'scripts/lib/word-depth.mjs', 'scripts/dict/build.mjs']
+    paths: ['web/js/data.js', 'web/js/lib/**', 'web/cpack/lib/**', 'web/packs/**', 'web/js/notes/**', 'content/confidence/**', 'scripts/build-seo-pages.mjs', 'scripts/build-samples-en.mjs', 'content/seo-en/**', 'web/js/grammar/**', 'web/js/pron/**', 'web/cpack/pron/**', 'scripts/lib/seo-pages-i18n.mjs', 'scripts/lib/seo-words.mjs', 'web/cpack/usage/**', 'content/dict/**', 'content/seo/serp-overrides.json', 'web/cpack/write/models.js', 'web/cpack/speak/samples.js', 'scripts/lib/word-depth.mjs', 'scripts/dict/build.mjs', 'content/blog/**', 'content/tools/**', 'content/authority/**', 'content/landing/**', 'content/go/**', 'scripts/build-blog.mjs', 'scripts/build-tools.mjs', 'scripts/build-authority.mjs', 'scripts/build-landing.mjs', 'scripts/build-sitemap-index.mjs']
   schedule:
     - cron: '50 */3 * * *'   # 27 phút sau pages-deploy (cron '23 */3') – báo URL mà lượt push chưa báo được vì bản mới chưa lên site
   workflow_dispatch:
@@ -28,7 +28,7 @@ jobs:
       - name: Sổ lastmod trang bài học tĩnh (ngữ pháp, phát âm, IELTS Writing – build-samples-en.mjs; sitemap-index chỉ đọc sổ này)
         run: mkdir -p dist && cp web/sitemap.xml dist/ && node scripts/build-samples.mjs && LASTMOD_WRITE=1 node scripts/build-samples-en.mjs
       - name: Sổ lastmod cho trang tĩnh còn lại (/vi/tu-vung, ngu-phap, phat-am, viet-thu, trang chủ, privacy…) – build đầy đủ + sitemap-index ghi sổ
-        run: LASTMOD_WRITE=1 bash scripts/build-web.sh >/dev/null   # build-sitemap-index.mjs là nơi duy nhất băm các trang này; trước đây không chạy ở đây nên ~450 URL không bao giờ vào sổ (sitemap bỏ lastmod)
+        run: LASTMOD_WRITE=1 bash scripts/build-web.sh >/dev/null && awk '!s[$1]++' "$RUNNER_TEMP/now.txt" .seo-urls-static.txt > "$RUNNER_TEMP/all.txt" && mv "$RUNNER_TEMP/all.txt" "$RUNNER_TEMP/now.txt" && wc -l < "$RUNNER_TEMP/now.txt"   # + mọi URL sitemap (.seo-urls-static.txt, build-sitemap-index.mjs) vào danh sách IndexNow; build-sitemap-index.mjs là nơi duy nhất băm các trang này; trước đây không chạy ở đây nên ~450 URL không bao giờ vào sổ (sitemap bỏ lastmod)
       - name: Ghi sổ lastmod (ngày sửa nội dung thật theo URL – scripts/lib/lastmod.mjs)
         run: |
           git diff --quiet -- content/seo/lastmod.json 2>/dev/null && [ -z "$(git status --porcelain content/seo)" ] && { echo "sổ lastmod không đổi"; exit 0; }

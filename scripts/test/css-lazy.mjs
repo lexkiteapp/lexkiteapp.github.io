@@ -11,6 +11,7 @@ import { readBundles } from '../lib/bundles.mjs';
 import fs from 'fs';
 import path from 'path';
 import { firstLoadFiles, gzSize } from '../lib/gz-canon.mjs';
+import { appSrc } from './lib/app-src.mjs';
 
 const STYLE = 'web/css/style.css', LAZY_CSS = 'web/css/lazy-ui.css';
 const rd = f => fs.readFileSync(f, 'utf8');
@@ -91,7 +92,7 @@ if (isMain(import.meta.url)) {
   const back = notLazy(li);
   ok(!back.length, `lazy-ui.css chỉ có luật của module lười${back.length ? ` – khung nay dùng (${back.length}): ${back.slice(0, 8).join(' | ')} → trả về style.css` : ''}`);
   // 3) cách nạp
-  const first = firstLoadFiles(), app = rd('web/js/app.js');
+  const first = firstLoadFiles(), app = appSrc();
   ok(!first.includes('/css/lazy-ui.css'), 'lazy-ui.css KHÔNG nằm trong file nạp ngay (SHELL ∪ web/app/index.html)');
   ok(/const LZCSS = n => \/\^\(ux1\|u1\\w\+\|i18nx\|i18nl\)\$\/\.test\(n\) \? \[\] : \['css\/lazy-ui\.css'\]/.test(app) && /need1 = [^\n]*LZCSS\(n\)[^\n]*map\(loadCss\)/.test(app), 'need1 nạp + chờ lazy-ui.css cho mọi gói lười (trừ ux1/u1*/i18n)');
   ok(/App\.loadScript = src => Promise\.all\(\[loadScript\(src\), loadCss\('css\/lazy-ui\.css'\)\]\)/.test(app), 'App.loadScript (file lười lẻ) cũng chờ lazy-ui.css');

@@ -2,6 +2,7 @@
 import fs from 'fs';
 import vm from 'vm';
 import assert from 'assert';
+import { appSrc } from './lib/app-src.mjs';
 const SRC = fs.readFileSync('web/js/ai-local.js', 'utf8');
 const load = (extra = {}) => {
   const g = { setTimeout, clearTimeout, Promise, JSON, Math, Date, Object, Array, String, Number, Map, Error, navigator: { deviceMemory: 8, userActivation: { isActive: false }, connection: {} }, ...extra };
@@ -62,7 +63,7 @@ let n = 0; const ok = m => { n++; console.log('  ✓ ' + m); };
   ok('chặn tải ngầm, dữ liệu di động, máy yếu, Save-Data, cài đặt tắt'); }
 
 // 5) Khung app: ai-local.js không nằm trong SHELL; tính năng gọi qua App.need('ailocal'); đường máy chủ vẫn còn
-{ const sw = fs.readFileSync('web/sw.js', 'utf8'), app = fs.readFileSync('web/js/app.js', 'utf8'), ai = fs.readFileSync('web/js/ai.js', 'utf8');
+{ const sw = fs.readFileSync('web/sw.js', 'utf8'), app = appSrc(), ai = fs.readFileSync('web/js/ai.js', 'utf8');
   assert(!/const SHELL = \[[^\]]*ai-local/.test(sw), 'ai-local.js không được vào khung app');
   assert(/ailocal: \['js\/ai-local\.js'\]/.test(fs.readFileSync('web/js/bundles.js', 'utf8')));
   assert(/localAI\(kind, body, text\)\) \|\| await call\(body\)/.test(ai), 'chấm bài: trên máy trước, máy chủ sau');

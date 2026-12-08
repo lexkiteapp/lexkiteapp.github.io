@@ -11,7 +11,8 @@
   // Viên số đầu trang: kỳ thi · chuỗi ngày · XP · mục tiêu thẻ hôm nay (cùng nguồn với cột phải ux1.rail)
   S.hdr = () => { const st = App.state || {}, g = st.game || {}, se = st.settings || {}, X = (App.EXAMS || {})[se.exam || 'ielts'] || { short: 'IELTS' };
     const k = window.Core && Core.todayKey ? Core.todayKey() : '', rv = ((st.stats || {}).days || {})[k] || 0, goal = se.dailyGoal || 20;
-    return { exam: X.short, streak: App.streak ? App.streak() : 0, xp: (g.xp || 0).toLocaleString(I18N.lang()), goal: `${Math.min(rv, goal)}/${goal}` }; };
+    const tl = self.Target && Target.cur(); let lv; if (tl && tl !== 'en') { try { lv = localStorage.getItem('lk.' + tl + '.lv'); } catch (e) { /* bỏ qua */ } lv = /^[ABC][12]$/.test(lv) ? lv : 'A1'; } // tl: cấp thay kỳ thi
+    return { exam: lv || X.short, streak: App.streak ? App.streak() : 0, xp: (g.xp || 0).toLocaleString(I18N.lang()), goal: `${Math.min(rv, goal)}/${goal}` }; };
   // 🔥 Ngọn lửa chuỗi (Stitch 30/10 "Tactile Flame", brand/stitch/v2/streak-light.html #streakFlame – path y nguyên, test streak-ui kiểm khớp).
   // Trạng thái chỉ đổi màu (brand/tokens.json); lửa lay nhẹ, tắt khi giảm chuyển động.
   const FL = 'M56 10C56 10 74 34 72 54C75 48 80 44 87 40C87 40 98 56 98 78C98 94 92 108 82 118C75 125 66 128 58 128C44 128 26 120 20 102C14 84 22 62 34 46C35 55 42 61 46 59C51 57 53 43 53 32C53 22 56 10 56 10Z';
@@ -66,7 +67,7 @@
       + `<a class="hb-b hb-av" href="#/me" aria-label="${esc(t('Tài khoản'))}"><i>${av}</i></a></div>`
       + (chips ? `<div class="hb-r hb-r2">${chip('exam', '#/goal', 'graduation-cap', h.exam, t('Mức sẵn sàng thi'))}${chip('streak', '#/streak', '', h.streak, t('Chuỗi ngày học'), S.flame(S.flameState(h.streak), 18))}${chip('xp', '#/league', 'zap', h.xp, t('Tổng XP'))}${chip('goal', '#/stats', 'goal', h.goal, t('Mục tiêu hôm nay'))}</div>` : '') + `</header>`; };
   // Nối nút cho màn không tự nối (Hôm nay đã nối trong ux1.js).
-  S.hubWire = root => { const h = root.querySelector('.hb'); if (!h) return; if (self.Target && Target.LANGS.length > 1) App.need('tlpick').then(() => TLPick.head(h)).catch(() => {}); // cờ tl: mọi màn
+  S.hubWire = root => { const h = root.querySelector('.hb'); if (!h) return; self.PathDay && PathDay.place && PathDay.place(root); if (self.Target && Target.LANGS.length > 1) App.need('tlpick').then(() => TLPick.head(h)).catch(() => {}); // cờ tl: mọi màn
     if (window.Ux1 && Ux1.headBtns) Ux1.headBtns(h); else h.querySelectorAll('[data-act="search"]').forEach(b => b.addEventListener('click', () => { location.hash = '#/dict'; }));
     h.querySelectorAll('[data-act="lang"]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); UI.modal(`<div class="ux1-lang"><h2>${t('Chọn ngôn ngữ giao diện')}</h2><p>${App.langPicker ? App.langPicker() : ''}</p></div>`); })); };
   // Trang cũ (Thi): gắn thanh hub vào đầu #view + ẩn thanh trên cũ

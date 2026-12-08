@@ -73,7 +73,7 @@ class WordSnapshotTest {
 
     private val verbs: Verbs by lazy { Verbs(VerbData.parse(File(gen, "verbs.json").readText())) }
     private val usage: Usage by lazy {
-        val files = File(web, "js/usage").listFiles()!!.sortedBy { it.name }.map { it.readText() }
+        val files = File(web, "cpack/usage").listFiles()!!.sortedBy { it.name }.map { it.readText() }
         Usage.fromScripts(files, text("js/usage-index.js"), verbs)
     }
     private val writing: WritingData by lazy {

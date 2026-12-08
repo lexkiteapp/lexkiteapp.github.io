@@ -4,6 +4,7 @@
 // Chạy: node scripts/test/analytics.mjs
 import { webcrypto } from 'node:crypto';
 import { DatabaseSync } from 'node:sqlite';
+import { appSrc as appSrcAll } from './lib/app-src.mjs';
 let fails = 0, n = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', m); } };
 
 const store = new Map();
@@ -87,7 +88,7 @@ ok(sql.prepare("SELECT COUNT(*) AS n FROM errors WHERE msg LIKE 'prod %'").get()
 // 04/12 (P1-11 review-errors): lỗi JS mang ver = nền tảng:mã băm bản dựng → bảng errors tách lỗi bản cũ (bộ nhớ đệm/app chưa cập nhật) với bản live
 await hit({ t: 'e', msg: 'verx', src: 'x.js', ver: 'web:0123abcd45' }, { headers: { Origin: 'https://lexkite.com' } });
 ok((sql.prepare("SELECT ver FROM errors WHERE msg = 'verx'").get() || {}).ver === 'web:0123abcd45', 'lỗi JS: ghi cột ver (nền tảng + mã băm bản dựng)');
-{ const appS = (await import('node:fs')).readFileSync(new URL('../../web/js/app.js', import.meta.url), 'utf8'), { hashedName } = await import('../build-hash.mjs');
+{ const appS = appSrcAll(), { hashedName } = await import('../build-hash.mjs');
   const re = /find\(x => \/(.+?)\/\.test\(x\)\)/.exec(appS.slice(appS.indexOf('const verOf')));
   ok(/ver: ver \|\| \(ver = verOf\(\)\)/.test(appS) && re && new RegExp(re[1]).test('/' + hashedName('js/app.js', '0123abcd45')), 'app.js gửi ver; mẫu nhận tên app.js theo mã băm khớp build-hash.mjs (hashedName)'); }
 await hit({ t: 'x', vid: 'extciaaaaaa', ev: { install: 1 } }, { asn: 8075 }); ok(!sql.prepare("SELECT 1 FROM ext_events WHERE kind = 'install'").get(), 'add-on cài trên CI không tính lượt cài');
@@ -163,7 +164,7 @@ await hit({ t: 'l', ref: 'google.com', p: '', lang: 'en' }, { ip: '7.7.7.5', hea
 // Mã máy khách thật: trang tĩnh (site-ui.js) ghi nguồn + đếm 1 lần/nguồn/30 phút; app đọc lại khi referrer là chính mình
 { const vm = await import('node:vm'), fs = await import('node:fs');
   const { SRC_JS } = await import(new URL('../lib/site-layout.mjs', import.meta.url));
-  const appSrc = fs.readFileSync(new URL('../../web/js/app.js', import.meta.url), 'utf8'), appRef = /const ref = (\(\(\) => \{.*\}\)\(\));\n/.exec(appSrc);
+  const appSrc = appSrcAll(), appRef = /const ref = (\(\(\) => \{.*\}\)\(\));\n/.exec(appSrc);
   ok(appRef && /cur: cur\(\), ref, lang:/.test(appSrc), 'app gửi ref đã xử lý, không gửi thẳng document.referrer');
   const page = ({ referrer = '', href = 'https://lexkite.com/de/words/haus/', store = {}, webdriver = false }) => { const sent = [], l = new URL(href);
     const c = { document: { referrer, documentElement: { lang: 'de' } }, location: l, URL, JSON, Date, window: { localStorage: { getItem: k => (k in store ? store[k] : null), setItem: (k, v) => { store[k] = v; } } }, localStorage: { getItem: k => (k in store ? store[k] : null) }, navigator: { webdriver, sendBeacon: (u, b) => { sent.push(JSON.parse(b)); return true; } } };

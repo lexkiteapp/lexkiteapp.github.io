@@ -5,7 +5,7 @@
 import fs from 'fs';
 import path from 'path';
 import { execFileSync } from 'child_process';
-import { arg, loadJson, saveJson, summary, isoWeek, stamp, sha256File, uploadTwoCopies, pruneOld, alert, downloadCopy, QUOTA } from './lib.mjs';
+import { arg, loadJson, saveJson, summary, isoWeek, stamp, sha256File, uploadTwoCopies, pruneOld, alert, downloadCopy, QUOTA, pausedStale } from './lib.mjs';
 
 const git = (args, o = {}) => execFileSync('git', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 1 << 28, ...o }).trim();
 export const refMap = dir => Object.fromEntries(git(['-C', dir, 'for-each-ref', '--format=%(refname) %(objectname)', 'refs/heads', 'refs/tags']).split('\n').filter(Boolean).map(l => l.split(' ')));
@@ -52,7 +52,7 @@ async function main() {
     summary(`✓ code-bundle: ${copies.length} bản / ${new Set(copies.map(x => x.driveId)).size} Drive · tải lại + verify OK · giữ ${man.items.length} (bỏ ${dropped.length})`);
     return 0;
   } catch (e) {
-    if (QUOTA.test(String(e.code))) { summary('⏸ code-bundle: cầu dao D1 – chạy lại tuần sau/chạy tay'); return 0; }
+    if (QUOTA.test(String(e.code))) { summary('⏸ code-bundle: cầu dao D1 – chạy lại tuần sau/chạy tay'); const w = pausedStale('code-bundle', man.items[0] && man.items[0].at, 8); if (w) console.log(w); return 0; }
     if (e.code === 'pool-low' || e.code === 'few-drives') return fail(e.message + ' – nối thêm Drive hoặc giảm --keep');
     return fail(e.message);
   } finally { fs.rmSync(OUT, { recursive: true, force: true }); }

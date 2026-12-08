@@ -5,6 +5,7 @@ import vm from 'vm';
 import assert from 'assert/strict';
 import { checkImg, seoPic } from '../lexicon/img.mjs';
 import { promptFor, STYLE, fnv } from '../vocab-img/style.mjs';
+import { appSrc } from './lib/app-src.mjs';
 
 const rd = p => fs.readFileSync(p, 'utf8'), J = p => JSON.parse(rd(p));
 let n = 0; const ok = (c, m) => { assert.ok(c, m); n++; };
@@ -99,7 +100,7 @@ const index = { v: 2, base, sv: 's1', m: { 'apple#n': H, 'kiss#v': H2, 'red#adj'
   ok(V.key('Tea', 'danh từ') === 'tea#n' && V.key('run', 'Verb') === 'run#v', 'khoá từ#loại chuẩn hoá như normPos'); }
 
 // 3. shell +0 byte: khung app không nạp module/chỉ mục (chỉ bó tải lười khi cờ bật); bề mặt dùng VImg; SW LRU 800; trang /words/ y nguyên khi chưa duyệt
-const html = rd('web/app/index.html'), appjs = rd('web/js/app.js'), sw = rd('web/sw.js');
+const html = rd('web/app/index.html'), appjs = appSrc(), sw = rd('web/sw.js');
 ok(!/vocab-img|lexicon-img/.test(html), 'app/index.html không nạp vocab-img / chỉ mục');
 ok(!/lexicon-img\.json/.test(appjs) && !/<script[^>]*vocab-img/.test(appjs), 'app.js không nạp tĩnh module/chỉ mục');
 { const bj = rd('web/js/bundles.js'); ok(!/vocab-img\.js/.test(appjs) && (bj.match(/vocab-img\.js/g) || []).length === 1 && /vimg: \['js\/vocab-img\.js'\]/.test(bj), 'chỉ bundles.js nhắc vocab-img.js (bó tải lười BUNDLES.vimg), app.js không');}
@@ -174,7 +175,7 @@ ok(/const VIMG = 'lk-vimg'/.test(sw), 'SW: cache tên lk-vimg');
   ok(si.includes(`${base}${H3}.avif`) && !/vcred/.test(si) && seoPic(IM, 'run#v', 'run', 'Foto', V.pic) === '', '/words/: không photo → h, không ghi công; không mục → rỗng');
   ok(/ph: 'Ảnh'/.test(rd('scripts/lib/seo-pages-i18n.mjs')) && (rd('scripts/lib/seo-pages-i18n.mjs').match(/ ph: '/g) || []).length === 15, 'nhãn "Ảnh" của dòng ghi công đủ 15 ngôn ngữ');
   for (const f of ['web/js/study.js', 'extension/newtab.js']) ok(!/photo/.test(rd(f)), 'thẻ học / tab mới không dùng ảnh Wikimedia/ảnh chụp: ' + f);
-  { const ap = rd('web/js/app.js') + rd('web/js/dict-page.js'); ok((ap.match(/photo: true/g) || []).length === 1 && /photo: true/.test(rd('web/js/dict-page.js')) && !/\.photo\b/.test(ap), 'app: ảnh Wikimedia CHỈ ở trang tra từ (1 chỗ photo: true, js/dict-page.js)'); }
+  { const ap = appSrc() + rd('web/js/dict-page.js'); ok((ap.match(/photo: true/g) || []).length === 1 && /photo: true/.test(rd('web/js/dict-page.js')) && !/\.photo\b/.test(ap), 'app: ảnh Wikimedia CHỈ ở trang tra từ (1 chỗ photo: true, js/dict-page.js)'); }
   ok(/o\.photo \? idx\.p\[k\] : ''/.test(rd('web/js/vocab-img.js')) && !/\.photo\b(?!\s*\?)/.test(rd('web/js/vocab-img.js').replace(/o\.photo \?/g, '')), 'VImg: p chỉ dùng khi bề mặt xin {photo:true}');
   ok(/IMG\.style\.approved === true && Object\.keys\(IMG\.items \|\| \{\}\)\.length/.test(rd('scripts/lib/seo-words.mjs')), 'img.json chưa duyệt HOẶC chưa có mục → /words/ không đổi (đã duyệt s1 24/10)'); }
 

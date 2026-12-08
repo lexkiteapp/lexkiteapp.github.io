@@ -8,7 +8,7 @@
   const d = document, URL_ = 'https://lexkite.com';
   const C = { teal: '#0F3D3E', teal2: '#17595A', coral: '#E5502F', orange: '#FFB054', gold: '#FFC94A', cream: '#FFF7EA', green: '#2FBF71' };
   const T = (k, v) => g.t(k, v);
-  const ev = (a, k) => { try { navigator.sendBeacon('/api/hit', JSON.stringify({ t: 'q', ev: 'share_' + a + '_' + k })); } catch (e) { /* bỏ qua */ } }; // đếm ẩn danh: mở · gửi · tải · mời theo loại thẻ
+  const ev = (a, k) => { try { if (a !== 'open') localStorage.setItem('lk.shr', '1'); navigator.sendBeacon('/api/hit', JSON.stringify({ t: 'q', ev: 'share_' + a + '_' + k })); } catch (e) { /* bỏ qua */ } }; // đếm ẩn danh: mở · gửi · tải · mời theo loại thẻ; gửi/tải/mời → lk.shr (app.js ax gửi cờ sh 1 lần → phễu theo nguồn)
   const XP_IN = 50, XP_OUT = 100; // thưởng: người được mời / người mời (mỗi bạn)
   // Liên kết đo được (docs/specs/funnel.md): trang đích /go/<ngôn ngữ>/ + UTM (nguồn share · phương tiện qr|link · chiến dịch = loại thẻ); không dữ liệu cá nhân
   const kindOf = S => (S.streak >= 3 ? 'streak' : S.acc ? 'result' : S.today >= S.goal ? 'goal' : 'day');
