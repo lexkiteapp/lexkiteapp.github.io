@@ -64,7 +64,7 @@
     if (!g.UI || !g.UI.tts) return null;
     if (ui === 'en') return { accent: 'en-US' };
     const LA = g.LKAudio; if (!LA || !LA.genderOf || !('speechSynthesis' in g)) return null;
-    const vs = (speechSynthesis.getVoices() || []).filter(v => String(v.lang || '').toLowerCase().replace('_', '-').split('-')[0] === ui && LA.genderOf(v.name) === sex);
+    const vs = (speechSynthesis.getVoices() || []).filter(v => String(v.lang || '').toLowerCase().replace('_', '-').split('-')[0] === ui && (sex === 'm' ? LA.genderOf(v.name) === 'm' : LA.genderOf(v.name) === 'f'));
     return vs.length ? { accent: (LA.rank(vs, vs[0].lang, sex)[0] || vs[0]).lang.replace('_', '-') } : null;
   }
 
@@ -99,6 +99,7 @@
     if (!textEl.hasAttribute('dir')) textEl.dir = 'auto'; const sr = D.createElement('span'); sr.className = 'tb-sr sr-only'; sr.dir = 'auto'; sr.setAttribute('role', 'status'); sr.setAttribute('aria-live', 'polite'); (textEl.parentNode).insertBefore(sr, textEl.nextSibling);
     const announce = setTimeout(() => { if (!dead) sr.textContent = text; }, 60);
     const btn = D.createElement('button'); btn.type = 'button'; btn.className = 'tb-snd'; btn.hidden = true; btn.innerHTML = ICON; btn.setAttribute('aria-pressed', 'false'); textEl.appendChild(btn); // cùng bề rộng với chỗ giữ .tb-snd-slot (TeacherBubble.SLOT) mà trang chèn trước khi nạp → gắn không xô bố cục
+    const VO = ph === 'james' ? { who: 'carlos', gender: 'm' } : { who: 'ama', gender: 'f' }; // giọng theo người trong ô (ảnh James → Carlos nam)
     const label = () => { const s = ph ? tr(playing ? 'Dừng {n} đọc' : 'Nghe {n} đọc', { n: ph === 'james' ? 'James' : 'Emma' }) : tr(playing ? 'Dừng Ama đọc' : 'Nghe Ama đọc'); btn.setAttribute('aria-label', s); btn.title = s; };
     const plan = () => { const p = voicePlan(ph === 'james' ? 'm' : 'f'); btn.hidden = !p; return p; };
     plan(); label();
@@ -174,7 +175,7 @@
       setPlaying(true); ensureRig();
       restore = capture(el => { got = vSeq + 'a'; speakLip(el, null, pend); });
       const my = ++vSeq;
-      g.UI.tts(clean, p.accent, undefined, { who: ph === 'james' ? 'carlos' : 'ama', gender: ph === 'james' ? 'm' : 'f',
+      g.UI.tts(clean, p.accent, undefined, { who: VO.who, gender: VO.gender,
         onSentence: (i, s) => { pend = s || clean; got = 0; clearTimeout(vTimer); vTimer = setTimeout(() => { if (my === vSeq && !got) { const c = pageClock(Math.max(0.6, String(pend).length * 0.065)); if (lastEl && lastEl.end) lastEl.end(); speakLip(c, null, pend); } }, 90); },
         onEnd: () => { if (my === vSeq) endVoice(); }, onErr: () => { if (my === vSeq) endVoice(); } });
       vSafe = setTimeout(() => { if (my === vSeq) { if (g.UI.stopSpeak) g.UI.stopSpeak(); endVoice(); } }, 90000);
