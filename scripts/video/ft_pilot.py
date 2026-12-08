@@ -155,10 +155,96 @@ def post(a):
     json.dump(res, open(f'{a.out}/{a.id}.web.json', 'w'), indent=1); print(json.dumps(res))
 
 
+def xfade(F, A):
+    """loop seam: crossfade (premultiplied) the last XF frames into the first XF -> F[XF:N-XF] + blend"""
+    N = len(F)
+    if N <= 3 * XF: return F, A
+    Fp = F.astype(np.float32) * A[..., None]; oF = [Fp[k] for k in range(XF, N - XF)]; oA = [A[k] for k in range(XF, N - XF)]
+    for j in range(XF):
+        w = (j + 1) / (XF + 1); oF.append(Fp[N - XF + j] * (1 - w) + Fp[j] * w); oA.append(A[N - XF + j] * (1 - w) + A[j] * w)
+    A2 = np.stack(oA); return (np.stack(oF) / np.maximum(A2, 1e-4)[..., None]).clip(0, 255).astype(np.uint8), A2
+
+
+def hexrgb(h): h = h.lstrip('#'); return np.array([int(h[i:i + 2], 16) for i in (0, 2, 4)], np.float32)
+
+
+def app(a):
+    """lesson renditions: video registered onto the still's frame (same canvas/aspect as cpack/teacher/<p>/neutral-640.webp, so the app can
+    swap still <-> video without a jump), composited OPAQUE on each lesson background, H.264 <= --max-kb, opaque WebP poster = frame 0."""
+    G = f'{a.work}/anchor/green'
+    F = decode(f'{G}/kfull_pro/{a.id}.mp4'); A = decode(f'{G}/kmask_pro/{a.id}.mkv', 'gray').astype(np.float32) / 255
+    n = min(len(F), len(A)); F, A = xfade(F[:n], A[:n]) if a.play == 'LOOP' else (F[:n], A[:n]); N = len(F)
+    S = cv2.cvtColor(cv2.imread(a.still, cv2.IMREAD_UNCHANGED), cv2.COLOR_BGRA2RGBA); Hs, Ws = S.shape[:2]; Sa = S[..., 3].astype(np.float32) / 255
+    def gray_on(rgb, al):   # same neutral backdrop for both -> features only from the person
+        return cv2.cvtColor((rgb.astype(np.float32) * al[..., None] + 128 * (1 - al[..., None])).astype(np.uint8), cv2.COLOR_RGB2GRAY)
+    def face_mask(al):
+        m = (al > 0.5).astype(np.uint8); ys = np.where(m.any(1))[0]; out = np.zeros_like(m)
+        if len(ys): out[ys[0]: ys[0] + int(0.55 * (ys[-1] - ys[0]))] = 255
+        return out & (m * 255)
+    orb = cv2.ORB_create(6000); g1, g2 = gray_on(F[0], A[0]), gray_on(S[..., :3], Sa)
+    k1, d1 = orb.detectAndCompute(g1, face_mask(A[0])); k2, d2 = orb.detectAndCompute(g2, face_mask(Sa))
+    M = None; inl = 0
+    if d1 is not None and d2 is not None:
+        mt = sorted(cv2.BFMatcher(cv2.NORM_HAMMING, crossCheck=True).match(d1, d2), key=lambda m: m.distance)[:800]
+        if len(mt) >= 12:
+            M, ok = cv2.estimateAffinePartial2D(np.float32([k1[m.queryIdx].pt for m in mt]), np.float32([k2[m.trainIdx].pt for m in mt]), method=cv2.RANSAC, ransacReprojThreshold=2.5)
+            inl = int(ok.sum()) if ok is not None else 0
+    def bbox_fit(al):   # fallback: head top + shoulder width
+        ys, xs = np.where(al > 0.5); y0 = ys.min(); yy = y0 + int(0.62 * (ys.max() - y0)); row = np.where(al[yy] > 0.5)[0]
+        return y0, row.min(), row.max()
+    if M is None or inl < 25:
+        (vy, vl, vr), (sy, sl, sr) = bbox_fit(A[0]), bbox_fit(Sa); sc = (sr - sl) / max(1, vr - vl)
+        M = np.float32([[sc, 0, (sl + sr) / 2 - sc * (vl + vr) / 2], [0, sc, sy - sc * vy]]); how = 'bbox'
+    else: how = 'orb'
+    scale = float(np.hypot(M[0, 0], M[1, 0]))
+    OW = a.ow; OH = int(round(OW * Hs / Ws / 2)) * 2
+    def warp(f, al):
+        fp = cv2.warpAffine(f.astype(np.float32) * al[..., None], M, (Ws, Hs), flags=cv2.INTER_CUBIC, borderValue=0)
+        aw = cv2.warpAffine(al, M, (Ws, Hs), flags=cv2.INTER_CUBIC, borderValue=0).clip(0, 1)
+        fp = cv2.resize(fp, (OW, OH), interpolation=cv2.INTER_AREA); aw = cv2.resize(aw, (OW, OH), interpolation=cv2.INTER_AREA)
+        return fp, aw   # premultiplied colour, alpha
+    W0 = [warp(F[i], A[i]) for i in range(N)]
+    Sm = cv2.resize(Sa, (OW, OH), interpolation=cv2.INTER_AREA); a0 = W0[0][1]
+    iou = float(((a0 > 0.5) & (Sm > 0.5)).sum() / max(1, ((a0 > 0.5) | (Sm > 0.5)).sum()))
+    os.makedirs(a.out, exist_ok=True); res = dict(id=a.id, person=a.person, align=how, inliers=inl, scale=round(scale, 4), iou_vs_still=round(iou, 4), frames=N, size=[OW, OH], themes={})
+    Sp = cv2.resize(S[..., :3].astype(np.float32) * Sa[..., None], (OW, OH), interpolation=cv2.INTER_AREA)
+    for th, hx in (('light', a.light), ('dark', a.dark)):
+        B = hexrgb(hx)
+        fr = [(fp + B * (1 - aw[..., None])).clip(0, 255).astype(np.uint8) for fp, aw in W0]
+        mp = f'{a.out}/{a.person}-idle-{th}.mp4'; crf_used = None
+        for crf in (22, 24, 26, 28, 30, 32):
+            p = subprocess.Popen(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{OW}x{OH}', '-r', '24', '-i', '-',
+                                  '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-an', '-c:v', 'libx264', '-preset', 'veryslow', '-crf', str(crf),
+                                  '-profile:v', 'high', '-g', '48', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
+                                  '-movflags', '+faststart', mp], stdin=subprocess.PIPE)
+            p.stdin.write(np.ascontiguousarray(np.stack(fr)).tobytes()); p.stdin.close(); p.wait(); crf_used = crf
+            if os.path.getsize(mp) <= a.max_kb * 1000: break
+        po = f'{a.out}/{a.person}-idle-{th}.webp'
+        cv2.imwrite(po, cv2.cvtColor(fr[0], cv2.COLOR_RGB2BGR), [cv2.IMWRITE_WEBP_QUALITY, 84])
+        dec = sh('ffmpeg', '-nostdin', '-v', 'error', '-i', mp, '-frames:v', '1', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-').stdout
+        d0 = np.frombuffer(dec, np.uint8).reshape(OH, OW, 3).astype(np.float32)
+        corner = d0[2:12, 2:12].reshape(-1, 3).mean(0)
+        seam = float(np.abs(fr[0].astype(np.float32) - fr[-1]).mean()); adj = float(np.mean([np.abs(fr[k].astype(np.float32) - fr[k + 1]).mean() for k in range(0, N - 1, 6)]))
+        res['themes'][th] = dict(bg=hx, crf=crf_used, kb=round(os.path.getsize(mp) / 1000, 1), poster_kb=round(os.path.getsize(po) / 1000, 1),
+                                 decoded_corner=[round(float(v), 1) for v in corner], corner_delta=round(float(np.abs(corner - B).max()), 2),
+                                 seam_mae=round(seam, 3), adjacent_mae=round(adj, 3))
+        # alignment sheet: still | video f0 | 50/50 blend | still alpha edge (red) on video f0 ; plus 6 frames strip
+        st = (Sp + B * (1 - Sm[..., None])).clip(0, 255).astype(np.uint8)
+        bl = ((st.astype(np.float32) + fr[0]) / 2).astype(np.uint8)
+        ed = fr[0].copy(); e = cv2.Canny((Sm > 0.5).astype(np.uint8) * 255, 50, 150) > 0; ed[e] = [255, 0, 0]
+        strip = np.hstack([fr[k] for k in np.linspace(0, N - 1, 6).astype(int)])
+        top = np.hstack([st, fr[0], bl, ed]); strip = cv2.resize(strip, (top.shape[1], int(strip.shape[0] * top.shape[1] / strip.shape[1])))
+        cv2.imwrite(f'{a.out}/{a.person}-align-{th}.png', cv2.cvtColor(np.vstack([top, strip]), cv2.COLOR_RGB2BGR))
+    json.dump(res, open(f'{a.out}/{a.person}-idle.json', 'w'), indent=1); print(json.dumps(res))
+
+
 ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
 p1 = sp.add_parser('prep'); p1.add_argument('src'); p1.add_argument('work'); p1.add_argument('--id', required=True)
 p1.add_argument('--app-s', type=float, required=True); p1.add_argument('--play', default='LOOP')
 p2 = sp.add_parser('post'); p2.add_argument('work'); p2.add_argument('out'); p2.add_argument('--id', required=True); p2.add_argument('--play', default='LOOP')
 p2.add_argument('--w', type=int, default=480); p2.add_argument('--h', type=int, default=600); p2.add_argument('--kbps', type=int, default=450); p2.add_argument('--max-kb', type=int, default=450)
+p3 = sp.add_parser('app'); p3.add_argument('work'); p3.add_argument('out'); p3.add_argument('--id', required=True); p3.add_argument('--person', required=True)
+p3.add_argument('--still', required=True); p3.add_argument('--play', default='LOOP'); p3.add_argument('--ow', type=int, default=360); p3.add_argument('--max-kb', type=int, default=230)
+p3.add_argument('--light', default='#FBF7F1'); p3.add_argument('--dark', default='#091416')
 a = ap.parse_args()
-prep(a) if a.cmd == 'prep' else post(a)
+{'prep': prep, 'post': post, 'app': app}[a.cmd](a)
