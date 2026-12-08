@@ -4,5 +4,6 @@
 "Làm bài 5 câu (khoảng 1 phút) để khôi phục chuỗi 🔥 {n} ngày!":"{n} günlük serini geri almak için 5 soruluk bir ders yap (≈1 dakika) 🔥",
 "Làm bài 5 câu để cứu chuỗi":"Serini kurtarmak için 5 soruluk bir ders yap",
 "Nghe và chọn hình đúng":"Dinle ve doğru resmi seç",
+"Viết một câu với “{w}”":"“{w}” ile bir cümle yaz",
 });
 })(typeof self !== 'undefined' ? self : this);

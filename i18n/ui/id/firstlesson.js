@@ -4,5 +4,6 @@
 "Làm bài 5 câu (khoảng 1 phút) để khôi phục chuỗi 🔥 {n} ngày!":"Kerjakan pelajaran 5 soal (±1 menit) untuk memulihkan streak {n} hari 🔥",
 "Làm bài 5 câu để cứu chuỗi":"Kerjakan pelajaran 5 soal untuk menyelamatkan streak",
 "Nghe và chọn hình đúng":"Dengarkan dan pilih gambar yang benar",
+"Viết một câu với “{w}”":"Tulis satu kalimat dengan “{w}”",
 });
 })(typeof self !== 'undefined' ? self : this);
