@@ -47,7 +47,7 @@ quiz: [
 ---
 Tiếng Việt nói "tôi đi", "anh ấy đi", "họ đi" mà động từ không đổi một chữ nào. Vì thế khi sang tiếng Anh, rất nhiều người học vẫn viết *He go to work* hoặc *My sister work in a bank*, dù biết quy tắc rõ ràng. **Sự hòa hợp chủ ngữ và động từ** (subject-verb agreement) là yêu cầu động từ khớp với chủ ngữ về số: chủ ngữ số ít đi với động từ số ít, số nhiều đi với số nhiều. Phần khó không nằm ở quy tắc mà ở chỗ xác định đúng đâu là chủ ngữ thật.
 
-Bài này viết cho người học Việt: đi từ lý do ta hay quên *-s*, rồi đến những câu hỏi thường gặp nhất như "each of" đi với số ít hay nhiều, "neither… nor" chia theo vế nào, "there is" hay "there are". Cuối bài có bài tự kiểm tra kèm đáp án. Bài dùng tiếng Anh chuẩn; chỗ nào Anh và Mỹ khác nhau, bài sẽ nói thẳng.
+Bài này viết cho người học Việt: đi từ lý do ta hay quên *-s*, rồi đến những câu hỏi thường gặp nhất như "each of" đi với số ít hay nhiều, "neither… nor" chia theo vế nào, "there is" hay "there are". Cuối bài có bài tự kiểm tra kèm đáp án. Bài dùng tiếng Anh chuẩn; chỗ nào Anh và Mỹ khác nhau, bài sẽ nói thẳng. Riêng ba cặp hay gây nhầm này được so sánh chi tiết trong bài [either, neither, both khác nhau thế nào](/vi/blog/either-neither-both-khac-nhau-the-nao/).
 
 ## Vì sao người Việt hay quên -s
 

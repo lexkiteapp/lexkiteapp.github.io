@@ -20,7 +20,7 @@ Hãy đọc hai đoạn sau và đoán xem đoạn nào được điểm ngữ p
 
 *Đoạn B:* *As cities continue to grow, housing has become so expensive that many young people, who often earn modest salaries, can only afford to rent small flats.*
 
-Cả hai đều không có lỗi. Nhưng đoạn B cho thấy người viết điều khiển được nhiều loại mệnh đề trong một câu, và đó chính là thứ giám khảo tìm kiếm. **Câu phức trong IELTS** là chìa khóa của tiêu chí Grammatical Range & Accuracy, một trong bốn tiêu chí chấm Writing và Speaking.
+Cả hai đều không có lỗi. Nhưng đoạn B cho thấy người viết điều khiển được nhiều loại mệnh đề trong một câu, và đó chính là thứ giám khảo tìm kiếm. **Câu phức trong IELTS** là chìa khóa của tiêu chí Grammatical Range & Accuracy, một trong bốn tiêu chí chấm Writing và Speaking. Ngoài các mệnh đề đầy đủ, anh/chị còn có thể viết câu gọn hơn nhờ [mệnh đề phân từ V-ing và V-ed](/vi/blog/menh-de-phan-tu-ing-ed/).
 
 ## Grammatical Range & Accuracy chấm gì?
 
