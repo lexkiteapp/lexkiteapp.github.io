@@ -274,6 +274,6 @@ ${filterBox('vi')}
 ${catNav(tones.map(([k, xs]) => [k, TONE[k], xs.length, toneCls(k), toneArt(k)]), made.length, 'vi', U.tones, esc)}
 ${tones.map(([k, xs]) => group2(k, TONE[k], `${xs.length} ${L.items}`, xs.map(lCard), toneCls(k), toneArt(k))).join('\n')}</div>`, undefined, undefined,
     { smp: 1, ld: [itemList('IELTS General Training Writing Task 1', made.map(([x]) => `${SITE}viet-thu/${x.id}`))] }));
-  addSm([`${SITE}viet-thu/`, ...made.map(([x]) => `${SITE}viet-thu/${x.id}`)], 'web/js/write/gt-letters.js');
+  addSm([`${SITE}viet-thu/`, ...made.map(([x]) => `${SITE}viet-thu/${x.id}`)], 'web/cpack/write/gt-letters.js');
   console.log(`✓ SEO: ${made.length} trang thư mẫu IELTS General + mục lục`);
 }

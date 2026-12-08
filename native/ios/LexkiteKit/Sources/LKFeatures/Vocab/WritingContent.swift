@@ -29,10 +29,17 @@ public actor WritingRemoteContent: WritingContentSource {
 
     private func scripts(_ paths: [String]) async -> [String] {
         var out: [String] = []
-        for p in paths { if let s = await source.text(p) { out.append(s) } }
+        for p in paths { if let s = await source.text(await resolve(p)) { out.append(s) } }
         return out
     }
-    private func text(_ path: String) async -> String { await source.text(path) ?? "" }
+    private var cpackMan: [String: String]?
+    /// cpack/* files are served under content-hash names (cpack/manifest.json); resolve through it, fall back to the plain name.
+    private func resolve(_ path: String) async -> String {
+        guard path.hasPrefix("cpack/"), path != "cpack/manifest.json" else { return path }
+        if cpackMan == nil { cpackMan = await source.text("cpack/manifest.json").flatMap { try? JSONSerialization.jsonObject(with: Data($0.utf8)) as? [String: String] } ?? [:] }
+        return cpackMan?[path] ?? path
+    }
+    private func text(_ path: String) async -> String { await source.text(await resolve(path)) ?? "" }
     private func cached(_ key: String, _ build: () async -> [JSON]) async -> [JSON] {
         if let m = memo[key] { return m }
         let v = await build()
@@ -41,7 +48,7 @@ public actor WritingRemoteContent: WritingContentSource {
     }
     /// every script that defines or extends MODELS / GT_LETTERS, in the order the web loads them
     private static let modelFiles = ["cpack/write/models.js", "cpack/write/models2.js", "cpack/write/models3.js", "cpack/write/models4.js", "cpack/write/models5.js",
-                                     "js/write/gt-letters.js", "cpack/write/task2-more.js", "cpack/write/task1-more.js", "js/write/task1-more2.js"]
+                                     "cpack/write/gt-letters.js", "cpack/write/task2-more.js", "cpack/write/task1-more.js", "cpack/write/task1-more2.js"]
     private func concat(_ name: String) async -> [JSON] {
         var out: [JSON] = []
         for t in await scripts(Self.modelFiles) { out = WritingData.concatInto(name, cur: out, text: t) }
@@ -49,14 +56,14 @@ public actor WritingRemoteContent: WritingContentSource {
     }
     public func ideas() async -> [JSON] { await cached("ideas") { WritingData.ideas(await text("cpack/write/ideas.js")) } }
     public func letters() async -> [JSON] { await cached("letters") { await concat("GT_LETTERS") } }
-    public func paraphrase() async -> [JSON] { await cached("para") { WritingData.paraphrase(await text("js/lib/paraphrase-data.js")) } }
+    public func paraphrase() async -> [JSON] { await cached("para") { WritingData.paraphrase(await text("cpack/lib/paraphrase-data.js")) } }
     public func models() async -> [JSON] { await cached("models") { await concat("MODELS") } }
     /// Task 2 prompts: the literal `T('id', 'type', 'topic', 'text')` rows of write.js + `WRITE_MORE`
     public func prompts() async -> [JSON] {
         await cached("prompts") { WritingData.prompts(writeJs: await text("js/write.js"), more: await scripts(["cpack/write/task2-more.js"])) }
     }
     public func task1() async -> [JSON] {
-        await cached("task1") { WritingData.task1(task1Js: await text("js/task1.js"), more: await scripts(["cpack/write/task1-more.js", "js/write/task1-more2.js"])) }
+        await cached("task1") { WritingData.task1(task1Js: await text("js/task1.js"), more: await scripts(["cpack/write/task1-more.js", "cpack/write/task1-more2.js"])) }
     }
     public func usage() async -> UsageStore? {
         if let u = usageMemo { return u }

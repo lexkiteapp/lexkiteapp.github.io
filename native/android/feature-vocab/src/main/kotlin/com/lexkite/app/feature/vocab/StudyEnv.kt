@@ -121,7 +121,7 @@ object StudyReward {
 /** The web word library (IELTS_DATA topics + groups): the same scripts the web loads, cached on disk; offline falls back to the cache. */
 object StudyWords {
     private val LIBS = listOf("topics-more", "skills", "awl", "ngsl", "ngsl2", "office", "tsl-a", "tsl-b", "domain-a", "domain-b", "exam-vocab", "exam-vocab2", "exam-vocab3", "nawl", "bsl")
-    private val MOVED = setOf("domain-a", "domain-b", "exam-vocab", "exam-vocab2", "exam-vocab3")
+    private val MOVED = setOf("topics-more", "office", "domain-a", "domain-b", "exam-vocab", "exam-vocab2", "exam-vocab3")
     @Volatile private var memo: WebWords? = null
 
     suspend fun load(http: Http, cacheDir: File, base: String = "https://lexkite.com/js/"): WebWords? {

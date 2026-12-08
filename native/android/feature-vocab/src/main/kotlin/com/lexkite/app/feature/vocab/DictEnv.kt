@@ -198,7 +198,14 @@ class WordEnv(
         }
     }
 
-    private suspend fun script(path: String): String = runCatching { http.send(Http.Req("GET", "$base/$path")).let { if (it.ok) it.text else "" } }.getOrDefault("")
+    private suspend fun raw(path: String): String = runCatching { http.send(Http.Req("GET", "$base/$path")).let { if (it.ok) it.text else "" } }.getOrDefault("")
+    @Volatile private var cpackMan: JsonObject? = null
+    /** cpack/* files are served under content-hash names (cpack/manifest.json); resolve through it, fall back to the plain name. */
+    private suspend fun script(path: String): String {
+        if (!path.startsWith("cpack/") || path == "cpack/manifest.json") return raw(path)
+        val man = cpackMan ?: runCatching { kotlinx.serialization.json.Json.parseToJsonElement(raw("cpack/manifest.json")) as? JsonObject }.getOrNull()?.also { cpackMan = it }
+        return raw((man?.get(path) as? JsonPrimitive)?.content ?: path)
+    }
 
     /** Usage data = the line-DSL scripts of the web (7 files) + the word index. Empty when offline and never cached. */
     suspend fun usage(): Usage {
@@ -206,8 +213,7 @@ class WordEnv(
         return lock.withLock {
             usageV ?: run {
                 // 07/12: dữ liệu dời sang cpack/usage (tên theo mã băm → cpack/manifest.json)
-                val man = runCatching { kotlinx.serialization.json.Json.parseToJsonElement(script("cpack/manifest.json")) as? JsonObject }.getOrNull()
-                val files = USAGE_FILES.map { script((man?.get("cpack/usage/$it") as? JsonPrimitive)?.content ?: "cpack/usage/$it") }
+                val files = USAGE_FILES.map { script("cpack/usage/$it") }
                 Usage.fromScripts(files, script("js/usage-index.js").ifEmpty { "LK_USAGE_IDX = {};" }, v).also { if (files.any { it.isNotEmpty() }) usageV = it }
             }
         }
@@ -216,10 +222,10 @@ class WordEnv(
     /** Ideas, letters, paraphrase pairs, annotated models, prompts, Task 1 sets: the writing scripts of the web, read as data. */
     suspend fun writing(): WritingData = lock.withLock {
         writingV ?: run {
-            val m = listOf("cpack/write/models.js", "cpack/write/models2.js", "cpack/write/models3.js", "cpack/write/models4.js", "cpack/write/models5.js", "js/write/gt-letters.js", "cpack/write/task2-more.js", "cpack/write/task1-more.js", "js/write/task1-more2.js").map { script(it) }
+            val m = listOf("cpack/write/models.js", "cpack/write/models2.js", "cpack/write/models3.js", "cpack/write/models4.js", "cpack/write/models5.js", "cpack/write/gt-letters.js", "cpack/write/task2-more.js", "cpack/write/task1-more.js", "cpack/write/task1-more2.js").map { script(it) }
             val w = WritingData.fromScripts(
-                script("cpack/write/ideas.js"), script("js/lib/paraphrase-data.js"), m, script("js/write.js"), listOf(script("cpack/write/task2-more.js")),
-                script("js/task1.js"), listOf(script("cpack/write/task1-more.js"), script("js/write/task1-more2.js")),
+                script("cpack/write/ideas.js"), script("cpack/lib/paraphrase-data.js"), m, script("js/write.js"), listOf(script("cpack/write/task2-more.js")),
+                script("js/task1.js"), listOf(script("cpack/write/task1-more.js"), script("cpack/write/task1-more2.js")),
             )
             if (w.models.isNotEmpty() || w.ideas.isNotEmpty()) writingV = w
             w

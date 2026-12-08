@@ -556,17 +556,17 @@ const SIMILARITY = vm.runInNewContext(`(function(){ ${slice(rd('web/js/ui.js'), 
 async function writingCases() {
   const out = { ideas: [], letters: [], paraphrase: {}, models: [], model: [], phrases: [], annotated: [] };
   // ---- the web content the page scripts read, plus the REDUCED copy the ports get in vocab.json (data.writing): the same real records, a few of them ----
-  const MODF = ['web/cpack/write/models.js', 'web/cpack/write/models2.js', 'web/cpack/write/models3.js', 'web/cpack/write/models4.js', 'web/cpack/write/models5.js', 'web/js/write/gt-letters.js', 'web/cpack/write/task2-more.js'];
+  const MODF = ['web/cpack/write/models.js', 'web/cpack/write/models2.js', 'web/cpack/write/models3.js', 'web/cpack/write/models4.js', 'web/cpack/write/models5.js', 'web/cpack/write/gt-letters.js', 'web/cpack/write/task2-more.js'];
   const applyMini = (P, W) => { const sb = P.E.sb; sb.MODELS = clone(W.models); sb.WRITE_PROMPTS = clone(W.prompts); const S = P.A.app.task1 && P.A.app.task1.SETS; if (S) S.splice(0, S.length, ...clone(W.task1)); };
   const base = async (hash, W) => { // the model pages on the MINI library (word index = data.catalog) with the real phrases.js lemmatizer
     const P = await pageEnv(hash, MODF, {}, true);
     const L = lemmaTables(P.E.sb.IELTS_DATA); P.A.app.lemma = L.lemma; P.A.app.lemmaT = { PAST: L.PAST, PP: L.PP, BASE: L.BASE, KNOWN: L.KNOWN };
     P.A.app.cleanText = el => ''; P.A.app.phrasePop = () => {}; P.A.app.savePhraseDialog = () => {}; P.A.app.saveSettings = () => {};
-    for (const f of ['web/cpack/write/task1-more.js', 'web/js/write/task1-more2.js', 'web/js/write.js', 'web/js/task1.js']) P.E.load(f);
+    for (const f of ['web/cpack/write/task1-more.js', 'web/cpack/write/task1-more2.js', 'web/js/write.js', 'web/js/task1.js']) P.E.load(f);
     P.E.load('web/js/phrases-model.js'); if (W) applyMini(P, W);
     return P;
   };
-  const FULL = await base('#/models'); FULL.E.load('web/cpack/write/ideas.js'); FULL.E.load('web/js/lib/paraphrase-data.js');
+  const FULL = await base('#/models'); FULL.E.load('web/cpack/write/ideas.js'); FULL.E.load('web/cpack/lib/paraphrase-data.js');
   const sbF = FULL.E.sb, KEEP_TOPICS = ['education', 'sport'];
   const kept = [1, 2, 'gt'].flatMap(k => sbF.MODELS.filter(m => m.task === k).slice(0, 2)), refs = new Set(kept.map(m => m.ref));
   const MW = clone({ ideas: sbF.IDEAS.filter(x => KEEP_TOPICS.includes(x.topic)), letters: sbF.GT_LETTERS, paraphrase: sbF.PARAPHRASE.slice(0, 60), models: kept,
@@ -586,7 +586,7 @@ async function writingCases() {
   }
   { const { E } = await pageEnv('#/ideas', ['web/cpack/write/ideas.js']); out.ideasData = { topics: E.sb.IDEAS.map(x => ({ topic: x.topic, title: x.title, emoji: x.emoji, issues: x.issues.length, vocab: (x.vocab || []).length, exampleIssue: x.topic === 'education' ? { q: x.issues[0].q, for: x.issues[0].for[0], against: x.issues[0].against[0] } : undefined })).map(x => x), shape: '{topic,title,emoji,issues:[{q,for:[{idea,vi,ex,chunks:["en|vi",…]}],against:[…]}],vocab:[[en,vi],…]}' }; out.ideasData.topics = out.ideasData.topics.map(x => (x.exampleIssue ? x : { ...x })); }
   // ---- letters ----
-  const LET = ['web/js/write/gt-letters.js'];
+  const LET = ['web/cpack/write/gt-letters.js'];
   for (const [id, why, qs, drafts] of [['all', '#/letters: all prompts, tone tabs with counts, draft chips (✍️ n từ) from Store letterDrafts', '', { gt1: 'Dear Sir or Madam, hello world one two three' }], ['formal', '?tone=formal filters; unknown tone → all', 'tone=formal', {}], ['bad-tone', 'unknown tone → all', 'tone=zzz', {}]]) {
     const { E, A } = await pageEnv('#/letters', LET); await E.Core.Store.set('letterDrafts', drafts); E.load('web/js/letters.js');
     await A.routes.letters('', new URLSearchParams(qs)); await settle(3); const h = E.dom.view.innerHTML;
@@ -602,11 +602,11 @@ async function writingCases() {
     out.letters.push({ id: `check-${lid}-${text.length}`, why: 'practice page: live word count (regex [A-Za-z0-9\'’-]+) + "Kiểm tra" rows: ≥150 words · greeting starts like the prompt\'s open · closing phrase present (if the prompt has one) · ≥4 non-empty paragraphs · formal letters: no contractions. Draft saved to Store letterDrafts after typing', input: { letter: lid, open: L.open, close: L.close, tone: L.tone, text }, out: { wordChip: E.dom.$('#ltWc').textContent, wordChipOk: E.dom.$('#ltWc').className, rows: [...html.matchAll(/<div class="small">(✅|⚠️) (.*?)<\/div>/g)].map(m => ({ ok: m[1] === '✅', msg: m[2] })), draftSaved: (await E.Core.Store.get('letterDrafts', {}))[lid] === text ? true : (await E.Core.Store.get('letterDrafts', {}))[lid] ?? null } });
   }
   // ---- paraphrase ----
-  { const { E, A } = await pageEnv('#/paraphrase', ['web/js/lib/paraphrase-data.js']); const rewards = []; A.app.reward = r => rewards.push(r); E.load('web/js/paraphrase.js');
+  { const { E, A } = await pageEnv('#/paraphrase', ['web/cpack/lib/paraphrase-data.js']); const rewards = []; A.app.reward = r => rewards.push(r); E.load('web/js/paraphrase.js');
     const src = rd('web/js/paraphrase.js'), rules = [slice(src, /const STOP = /), slice(src, /const keyw = /), slice(src, /const usable = /)].join('\n');
     const U = vm.runInContext(`(function () { ${rules}\n return { usable, keyw }; })()`, E.sb);
     const all = E.sb.PARAPHRASE, okFull = all.filter(([q, p]) => U.usable(q, p));
-    out.paraphrase.data = { total: all.length, usable: okFull.length, shape: 'self.PARAPHRASE = [[phraseInQuestion, phraseInPassage], …] (web/js/lib/paraphrase-data.js)' };
+    out.paraphrase.data = { total: all.length, usable: okFull.length, shape: 'self.PARAPHRASE = [[phraseInQuestion, phraseInPassage], …] (web/cpack/lib/paraphrase-data.js)' };
     all.splice(0, all.length, ...clone(MW.paraphrase)); const ok = all.filter(([q, p]) => U.usable(q, p)); // from here on: the reduced list (data.writing.paraphrase)
     out.paraphrase.usable = [...all.slice(0, 6), ['the ___ of', 'x'], ['a / b', 'c'], ['same words here today', 'same words here today'], ['abc', 'x'.repeat(95)], ['hello world', 'greeting people']].map(([q, p]) => ({ input: [q, p], out: U.usable(q, p) }));
     E.dom.resolveList('[data-o]', () => { const h = E.dom.view.innerHTML; if (E.__h !== h) { E.__h = h; E.__o = [...h.matchAll(/data-o="([^"]*)"/g)].map(m => { const b = E.dom.mkEl('o'); b.dataset.o = m[1]; return b; }); } return E.__o; });

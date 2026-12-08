@@ -7,7 +7,7 @@ on:
   pull_request:
     paths:
       - 'web/js/task1.js'
-      - 'web/js/write/task1-more*.js'
+      - 'web/cpack/write/task1-more*.js'
       - 'web/cpack/write/task1-more.js'
       - 'web/css/style.css'
       - 'web/css/lazy-ui.css'
@@ -19,7 +19,7 @@ on:
     branches: [main]
     paths:
       - 'web/js/task1.js'
-      - 'web/js/write/task1-more*.js'
+      - 'web/cpack/write/task1-more*.js'
       - 'web/cpack/write/task1-more.js'
       - 'web/css/style.css'
       - 'web/css/lazy-ui.css'
