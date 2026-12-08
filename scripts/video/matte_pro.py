@@ -62,12 +62,18 @@ def key_color(img):
 
 
 KC = np.median([key_color(f) for f in RGB[:: max(1, N // 6)]], axis=0)
+# magenta plate (Muse footage 8/12): every green rule below runs on the INVERTED image (255 - magenta = green), so
+# 'G > max(R,B)' becomes 'G < min(R,B)' (magenta dominance) and the Keylight clamp neutralises magenta spill; ViTMatte + ML
+# foreground still see the original colours.
+INVK = bool(KC[1] < min(KC[0], KC[2]) - 60)
+KV = (lambda x: 255 - x) if INVK else (lambda x: x)
+print(f'  key {[int(v) for v in KC]} magenta={INVK}', flush=True)
 
 # 1. coarse matte (same rules as chroma_key.py) + temporal median 3 + hard green
-CO = [MR.coarse_matte(f, KC) for f in RGB]
+CO = [MR.coarse_matte(KV(f), KV(KC)) for f in RGB]
 W3 = lambda i, n: slice(max(0, min(i - 1, n - 3)), max(0, min(i - 1, n - 3)) + 3)
 CO = [np.median(np.stack(CO[W3(i, N)]), axis=0) if N >= 3 else CO[i] for i in range(N)]
-CO = [np.where(MR.hard_bg(f), 0.0, c).astype(np.float32) for f, c in zip(RGB, CO)]
+CO = [np.where(MR.hard_bg(KV(f)), 0.0, c).astype(np.float32) for f, c in zip(RGB, CO)]
 
 
 # 2. trimap
@@ -190,7 +196,7 @@ for t in range(N):
     F = np.zeros((H, W, 3), np.float32)
     F[y0:y1, x0:x1] = estimate_foreground_ml(img[y0:y1, x0:x1].astype(np.float64) / 255, al[y0:y1, x0:x1].astype(np.float64)) * 255
     edge = (al > 0.004) & (al < 0.996); band = cv2.dilate(edge.astype(np.uint8), disk(3)) > 0
-    F = MR.keylight_spill(F, al, band=band.astype(np.float32))
+    F = KV(MR.keylight_spill(KV(F), al, band=band.astype(np.float32)))
     if a.edge_pull > 0:   # 22/10 Part B: dark knit edges keep a lighter/greener rim after ML foreground + Keylight luma add-back
         import matte_qa as MQ
         Fi, okm = MQ._inner_mean(F, al); w = np.clip((0.95 - al) / 0.85, 0, 1) * a.edge_pull * ((al > 0.004) & okm)
@@ -199,9 +205,9 @@ for t in range(N):
     a8 = (al * 255 + 0.5).astype(np.uint8)
     EC.stdin.write(np.ascontiguousarray(F[..., ::-1]).clip(0, 255).astype(np.uint8).tobytes()); EM.stdin.write(a8.tobytes())
     e = (a8 > 0) & (a8 < 255); st['frac'].append(float(e.sum()))
-    st['spill'].append(float(np.clip(F[..., 1] - np.maximum(F[..., 0], F[..., 2]), 0, None)[edge].mean() / 255) if edge.any() else 0.0)
+    Fk = KV(F); st['spill'].append(float(np.clip(Fk[..., 1] - np.maximum(Fk[..., 0], Fk[..., 2]), 0, None)[edge].mean() / 255) if edge.any() else 0.0)
 EC.stdin.close(); EM.stdin.close(); EC.wait(); EM.wait()
-out = dict(id=a.id, engine=a.engine, edge_pull=a.edge_pull, model=a.model if a.engine == 'vitmatte' else 'pymatting-cf', frames=N, size=[W, H], key=[int(v) for v in KC],
+out = dict(id=a.id, engine=a.engine, edge_pull=a.edge_pull, model=a.model if a.engine == 'vitmatte' else 'pymatting-cf', frames=N, size=[W, H], key=[int(v) for v in KC], magenta=INVK,
            tiles_per_frame=round(NT / max(1, N), 1), edge_px_mean=round(float(np.mean(st['frac'])), 0), spill_mean=round(float(np.mean(st['spill'])), 5),
            secs=round(time.time() - t0, 1), colour=os.path.relpath(oc, a.green), alpha=os.path.relpath(om, a.green),
            mb=[round(os.path.getsize(oc) / 1e6, 1), round(os.path.getsize(om) / 1e6, 1)])
