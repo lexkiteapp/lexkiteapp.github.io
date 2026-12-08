@@ -301,7 +301,7 @@
     if (it.type === 'q' && L.frame === 'duo') return qDuo(it);
     const bub = $('#lsnBub'), body = $('#lsnBody');
     const tag = it.retry ? ST.lsnTag('↺ ' + t('Lỗi cũ')) : (it.own && (it.type === 'gap' || it.type === 'build') ? ST.lsnTag('🔎 ' + t('Từ bạn đã tra'), true) : '');
-    const lv = view.querySelector('#lsn'); if (lv) lv.classList.remove('st-dim');
+    const lv = view.querySelector('#lsn'); if (lv) lv.classList.remove('st-dim', 'ses-i', 'ses-w');
     let sub = '';
     if (it.type === 'tr') sub = it.prompt;
     else if (it.type === 'mean') sub = meanOf(it.card);
@@ -429,19 +429,20 @@
   }
 
   // 🎞️ Bước xem video: gói lvideo + manifest chỉ tải khi bước này mở
+  const lv0 = () => view.querySelector('#lsn');
   const deco = it => { if (L.v2 && window.LessonEx && L.sh) LessonEx.decorate(it, { title: TITLE(it), short: L.sh.short, img: imgUrl }); }; // chip + tiêu đề thẻ theo bước (không để chữ của câu trước)
   function intro(it) { // 🕔 giới thiệu 1 từ (không chấm): từ + nghĩa trong thẻ đề, câu mẫu bên dưới → Tiếp tục
     const c = it.card, m = nativeMean(c) || meanOf(c);
     $('#lsnBub').innerHTML = esc(c.word) + (m ? ST.lsnSub(m, '') : '');
-    deco(it);
+    deco(it); if (lv0()) lv0().classList.add('ses-i'); // thẻ giới thiệu: 1 nút nghe (nghe từ) – bỏ nút chậm cho cột chữ đủ rộng ở 320
     $('#lsnBody').className = FLOW; $('#lsnBody').innerHTML = c.ex ? ST.lsnSent(esc(c.ex)) : ''; // FLOW: đừng thừa lớp lưới 2 cột của câu trước (tràn 320 RTL)
     const foot = $('#lsnFoot'); foot.className = 'lsn-foot';
-    foot.innerHTML = `<div><button class="btn lg" id="lsnPl" type="button" aria-label="${esc(t('Nghe'))}">🔊</button><span class="grow"></span><button class="btn primary lg" id="lsnGo">${t('Tiếp tục')}</button></div>`;
-    $('#lsnPl').onclick = () => say(c.word, false);
+    foot.innerHTML = `<div><span class="grow"></span><button class="btn primary lg" id="lsnGo">${t('Tiếp tục')}</button></div>`;
+    const pl = $('#lsnPlay'); if (pl) pl.onclick = () => say(c.word, false);
     $('#lsnGo').onclick = () => { if (!L || L.dead || L.sess.cur !== it) return; L.sess.answer(true); next(); };
   }
   function write(it) { // 🕔 Viết 1 câu với từ vừa học: bỏ qua được, không trừ điểm
-    $('#lsnBub').textContent = TITLE(it); deco(it);
+    $('#lsnBub').textContent = TITLE(it); deco(it); if (lv0()) lv0().classList.add('ses-w');
     $('#lsnBody').className = FLOW; $('#lsnBody').innerHTML = ST.lsnIn(t('Câu của bạn')) + (it.sent ? `<p class="small">${esc(it.sent)}</p>` : '');
     const foot = $('#lsnFoot'); foot.className = 'lsn-foot';
     foot.innerHTML = `<div><button class="btn lg" id="lsnSk" type="button">${t('Bỏ qua')}</button><span class="grow"></span><button class="btn primary lg" id="lsnGo">${t('Xong')}</button></div>`;
