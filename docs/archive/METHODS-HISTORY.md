@@ -198,3 +198,7 @@ Lịch sử đầy đủ (bài học 17–22/10, Kling, chroma key, kho, video):
 - D1: việc nền qua `_d1guard.js` (429 `quota-guard` ≥ 50 %), truy vấn theo khoá (EXPLAIN chặn quét bảng), không thăm dò API bằng vòng lặp; dữ liệu nội bộ ở D1 `lexkite-internal` (tài khoản CF thứ 2).
 - Mọi việc nền khai báo `infra/jobs.json` + lease (fail-closed); neuron Workers AI tài khoản chính dành cho người dùng, nền dùng tài khoản 2.
 - CI đỏ: `ci-triage.yml` quét 10 phút; job gọi API bọc `quota-skip.mjs`; workflow mới qua `ci-policy.mjs`.
+
+## Chuyển từ METHODS 8/12 (nguyên văn, nhường chỗ cho luật "Đỏ lặp")
+## Bài học hạ tầng – luật cô đọng (video/footage: `docs/VIDEO.md` §9; toàn văn: `docs/archive/METHODS-HISTORY.md` § "Chuyển từ METHODS 26/10")
+- CI giọng, D1 quota-guard, `infra/jobs.json` + lease, `ci-triage.yml`: toàn văn ở `docs/archive/METHODS-HISTORY.md` § "Bài học hạ tầng – 4 luật chuyển từ METHODS 18/11".
