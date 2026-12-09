@@ -9695,6 +9695,42 @@
     ],
     "en": "I have to leave very early tomorrow morning.",
     "why": "After il faut que the verb is in the subjunctive."
+   },
+   {
+    "s": "Il faut que vous ___ attention aux marches en sortant.",
+    "a": "fassiez",
+    "o": [
+     "faisiez",
+     "fassiez",
+     "faites",
+     "ferez"
+    ],
+    "en": "You need to watch the steps as you leave.",
+    "why": "Il faut que is followed by the subjunctive, so faire becomes fassiez."
+   },
+   {
+    "s": "Il faut qu'elle ___ son dossier avant lundi matin.",
+    "a": "envoie",
+    "o": [
+     "envoya",
+     "enverra",
+     "envoyait",
+     "envoie"
+    ],
+    "en": "She has to send her file before Monday morning.",
+    "why": "Il faut que takes the subjunctive, not the future or an indicative past tense."
+   },
+   {
+    "s": "Il faut que les élèves ___ la leçon par cœur demain.",
+    "a": "sachent",
+    "o": [
+     "sauront",
+     "savaient",
+     "savent",
+     "sachent"
+    ],
+    "en": "The pupils must know the lesson by heart tomorrow.",
+    "why": "After il faut que use the subjunctive of savoir: que ils sachent."
    }
   ],
   "subj-vouloir-que": [
@@ -9733,6 +9769,42 @@
     ],
     "en": "My parents want me to become a doctor.",
     "why": "Vouloir que requires the subjunctive, so the verb after que takes subjunctive endings."
+   },
+   {
+    "s": "Le professeur veut que les élèves ___ attentifs pendant le cours.",
+    "a": "soient",
+    "o": [
+     "étaient",
+     "soient",
+     "seront",
+     "sont"
+    ],
+    "en": "The teacher wants the pupils to be attentive during the lesson.",
+    "why": "Vouloir que requires the subjunctive, so être takes soient."
+   },
+   {
+    "s": "Je veux que tu me ___ la vérité tout de suite.",
+    "a": "dises",
+    "o": [
+     "dises",
+     "dis",
+     "diras",
+     "disais"
+    ],
+    "en": "I want you to tell me the truth right away.",
+    "why": "Vouloir que requires the subjunctive, so dire takes dises."
+   },
+   {
+    "s": "Le chef veut que nous ___ ce travail avant midi.",
+    "a": "fassions",
+    "o": [
+     "ferons",
+     "ferions",
+     "faisons",
+     "fassions"
+    ],
+    "en": "The boss wants us to do this work before noon.",
+    "why": "Vouloir que requires the subjunctive, so faire takes fassions."
    }
   ],
   "subj-irreguliers": [
@@ -9771,6 +9843,42 @@
     ],
     "en": "We have to pay attention when crossing the street.",
     "why": "Il faut que requires the subjunctive, and faire gives que nous fassions."
+   },
+   {
+    "s": "Il faut que tu ___ patient avec les enfants.",
+    "a": "sois",
+    "o": [
+     "seras",
+     "es",
+     "étais",
+     "sois"
+    ],
+    "en": "You have to be patient with the children.",
+    "why": "Il faut que requires the subjunctive, and être gives que tu sois."
+   },
+   {
+    "s": "Je voudrais que vous ___ avec moi au cinéma ce soir.",
+    "a": "alliez",
+    "o": [
+     "irez",
+     "allions",
+     "allez",
+     "alliez"
+    ],
+    "en": "I would like you to go to the cinema with me tonight.",
+    "why": "Vouloir que requires the subjunctive, and aller gives que vous alliez."
+   },
+   {
+    "s": "Nous sommes contents que vous ___ une belle maison.",
+    "a": "ayez",
+    "o": [
+     "avez",
+     "aurez",
+     "aviez",
+     "ayez"
+    ],
+    "en": "We are happy that you have a beautiful house.",
+    "why": "An emotion followed by que requires the subjunctive, and avoir gives que vous ayez."
    }
   ],
   "subj-emotions": [
@@ -9809,6 +9917,42 @@
     ],
     "en": "We are happy that the weather is nice for the wedding.",
     "why": "Heureux que takes the subjunctive: il fasse."
+   },
+   {
+    "s": "Ma mère est triste que son fils n'___ pas de vacances cette année.",
+    "a": "ait",
+    "o": [
+     "aura",
+     "ait",
+     "a",
+     "avait"
+    ],
+    "en": "My mother is sad that her son has no holidays this year.",
+    "why": "Expressions of sadness with que take the subjunctive: il ait."
+   },
+   {
+    "s": "Je suis désolée que tu ne ___ pas venir à ma fête samedi.",
+    "a": "puisses",
+    "o": [
+     "puisses",
+     "pouvais",
+     "pourras",
+     "peux"
+    ],
+    "en": "I am sorry that you cannot come to my party on Saturday.",
+    "why": "Être désolé que triggers the subjunctive: tu puisses."
+   },
+   {
+    "s": "Ils sont fiers que leur fille ___ son diplôme avec mention.",
+    "a": "obtienne",
+    "o": [
+     "obtienne",
+     "obtient",
+     "obtiendra",
+     "obtenait"
+    ],
+    "en": "They are proud that their daughter is getting her degree with honours.",
+    "why": "Fier que expresses a feeling and takes the subjunctive: elle obtienne."
    }
   ],
   "subj-vs-indic": [
@@ -9847,6 +9991,40 @@
     ],
     "en": "I know that you are tired, so rest.",
     "why": "Savoir que takes the indicative, so tu es."
+   },
+   {
+    "s": "Je suis sûr que Paul ___ à l'heure demain matin.",
+    "a": "viendra",
+    "o": [
+     "vienne",
+     "viendra",
+     "venait"
+    ],
+    "en": "I am sure that Paul will come on time tomorrow morning.",
+    "why": "Être sûr que in a positive sentence takes the indicative: viendra."
+   },
+   {
+    "s": "Il faut que nous ___ ce travail avant midi.",
+    "a": "finissions",
+    "o": [
+     "finirons",
+     "finissions",
+     "finissons"
+    ],
+    "en": "We must finish this work before noon.",
+    "why": "Il faut que requires the subjunctive: nous finissions."
+   },
+   {
+    "s": "Bien qu'il ___ très froid ce soir, nous sortons quand même.",
+    "a": "fasse",
+    "o": [
+     "fasse",
+     "fait",
+     "fera",
+     "faisait"
+    ],
+    "en": "Although it is very cold tonight, we are going out anyway.",
+    "why": "Bien que always takes the subjunctive: fasse."
    }
   ],
   "subj-conjonctions": [
@@ -9885,6 +10063,42 @@
     ],
     "en": "Call me before you leave.",
     "why": "Avant que is followed by the subjunctive."
+   },
+   {
+    "s": "Il restera ici jusqu'à ce que tu ___ ton travail.",
+    "a": "finisses",
+    "o": [
+     "finissais",
+     "finiras",
+     "finis",
+     "finisses"
+    ],
+    "en": "He will stay here until you finish your work.",
+    "why": "Jusqu'à ce que is followed by the subjunctive."
+   },
+   {
+    "s": "Nous sortirons à moins qu'il ___ ce soir.",
+    "a": "pleuve",
+    "o": [
+     "pleuvra",
+     "pleuvait",
+     "pleut",
+     "pleuve"
+    ],
+    "en": "We will go out unless it rains tonight.",
+    "why": "À moins que is followed by the subjunctive."
+   },
+   {
+    "s": "Elle travaille beaucoup afin que ses enfants ___ heureux.",
+    "a": "soient",
+    "o": [
+     "seront",
+     "étaient",
+     "sont",
+     "soient"
+    ],
+    "en": "She works a lot so that her children are happy.",
+    "why": "Afin que expresses purpose and is followed by the subjunctive."
    }
   ],
   "si-imparfait-cond": [
@@ -9923,6 +10137,42 @@
     ],
     "en": "If you were rich, what would you do?",
     "why": "Si plus imparfait: the verb in the si clause takes the imparfait, étais."
+   },
+   {
+    "s": "Si elle habitait à Paris, elle ___ plus souvent au théâtre.",
+    "a": "irait",
+    "o": [
+     "irais",
+     "irions",
+     "ira",
+     "irait"
+    ],
+    "en": "If she lived in Paris, she would go to the theatre more often.",
+    "why": "After si + imparfait, the main clause takes the conditional."
+   },
+   {
+    "s": "Si vous ___ plus tôt, vous attraperiez le train de huit heures.",
+    "a": "partiez",
+    "o": [
+     "partirez",
+     "partez",
+     "partiez",
+     "partiriez"
+    ],
+    "en": "If you left earlier, you would catch the eight o'clock train.",
+    "why": "Si is followed by the imparfait, never the conditional, for an unlikely condition."
+   },
+   {
+    "s": "Si mes parents ___ à la campagne, j'aurais un grand jardin.",
+    "a": "vivaient",
+    "o": [
+     "vivront",
+     "vivaient",
+     "vivraient",
+     "vivent"
+    ],
+    "en": "If my parents lived in the countryside, I would have a big garden.",
+    "why": "In a hypothetical si clause the verb is in the imparfait."
    }
   ],
   "cond-usage": [
@@ -9961,6 +10211,41 @@
     ],
     "en": "My brother would like a dog, but our apartment is too small.",
     "why": "The conditional with il expresses a wish: voudrait."
+   },
+   {
+    "s": "Si j'étais à ta place, je ___ plus tôt pour éviter les embouteillages.",
+    "a": "partirais",
+    "o": [
+     "partirais",
+     "partirions",
+     "partirai",
+     "partais"
+    ],
+    "en": "If I were you, I would leave earlier to avoid the traffic jams.",
+    "why": "After si plus the imperfect, the main clause takes the conditional: je partirais."
+   },
+   {
+    "s": "Si nous gagnions au loto, nous ___ une grande maison près de la mer.",
+    "a": "achèterions",
+    "o": [
+     "achèterons",
+     "achetions",
+     "achetons",
+     "achèterions"
+    ],
+    "en": "If we won the lottery, we would buy a big house by the sea.",
+    "why": "A hypothesis with si plus the imperfect needs the conditional: nous achèterions."
+   },
+   {
+    "s": "Elles ___ bien rester dîner, mais leur train part à vingt heures.",
+    "a": "voudraient",
+    "o": [
+     "voudraient",
+     "voudrait",
+     "voudrions"
+    ],
+    "en": "They would like to stay for dinner, but their train leaves at eight.",
+    "why": "The conditional of vouloir expresses a polite wish, and elles takes voudraient."
    }
   ],
   "cond-passe-regret": [
@@ -9999,6 +10284,42 @@
     ],
     "en": "If we had had time, we would have visited Rome.",
     "why": "Visiter takes avoir, so the past conditional with nous is aurions visité."
+   },
+   {
+    "s": "Si elle avait pris un taxi, elle ___ arrivée à l'heure.",
+    "a": "serait",
+    "o": [
+     "serait",
+     "aurait",
+     "était",
+     "sera"
+    ],
+    "en": "If she had taken a taxi, she would have arrived on time.",
+    "why": "Arriver takes être, so the past conditional is elle serait arrivée."
+   },
+   {
+    "s": "Si vous aviez écouté mes conseils, vous ___ gardé votre argent.",
+    "a": "auriez",
+    "o": [
+     "avez",
+     "auriez",
+     "aviez",
+     "aurez"
+    ],
+    "en": "If you had listened to my advice, you would have kept your money.",
+    "why": "The result clause takes the past conditional: auriez plus participle."
+   },
+   {
+    "s": "Si les enfants étaient restés calmes, la maîtresse ne les ___ pas punis.",
+    "a": "aurait",
+    "o": [
+     "avait",
+     "aura",
+     "aurait",
+     "a"
+    ],
+    "en": "If the children had stayed calm, the teacher would not have punished them.",
+    "why": "Si plus pluperfect calls for the past conditional: la maîtresse n'aurait pas puni."
    }
   ],
   "plus-que-parfait-forme": [
@@ -10037,6 +10358,42 @@
     ],
     "en": "Before the meeting, they had finished their work.",
     "why": "After avaient, the past participle fini stays invariable as the object follows."
+   },
+   {
+    "s": "Le professeur a puni l'élève, car il n'___ pas fait ses devoirs.",
+    "a": "avait",
+    "o": [
+     "avions",
+     "avaient",
+     "avais",
+     "avait"
+    ],
+    "en": "The teacher punished the pupil because he had not done his homework.",
+    "why": "The pluperfect is the imperfect of avoir plus the participle, and avoir agrees with il."
+   },
+   {
+    "s": "Quand nous sommes arrivés à la gare, le train ___ déjà parti.",
+    "a": "était",
+    "o": [
+     "avait",
+     "étais",
+     "étaient",
+     "était"
+    ],
+    "en": "When we arrived at the station, the train had already left.",
+    "why": "Partir takes être in compound tenses, so the pluperfect uses the imperfect of être."
+   },
+   {
+    "s": "Avant le dîner, elle avait ___ la table pour six personnes.",
+    "a": "mis",
+    "o": [
+     "mise",
+     "mit",
+     "mis",
+     "mettre"
+    ],
+    "en": "Before dinner, she had set the table for six people.",
+    "why": "After avoir the participle does not agree with a direct object placed after the verb."
    }
   ],
   "plus-que-parfait-usage": [
@@ -10075,6 +10432,42 @@
     ],
     "en": "When we arrived, the train had already left.",
     "why": "Partir takes être and the participle agrees with le train, masculine singular."
+   },
+   {
+    "s": "Nous ne pouvions pas entrer parce que nous ___ oublié les clés.",
+    "a": "avions",
+    "o": [
+     "avions",
+     "aurons",
+     "aurions",
+     "étions"
+    ],
+    "en": "We could not get in because we had forgotten the keys.",
+    "why": "The plus-que-parfait uses the imperfect of avoir plus a participle for an earlier action."
+   },
+   {
+    "s": "Quand je suis rentré, mes parents ___ déjà dîné.",
+    "a": "avaient",
+    "o": [
+     "auraient",
+     "avons",
+     "auront",
+     "avaient"
+    ],
+    "en": "When I got home, my parents had already eaten dinner.",
+    "why": "Use avoir in the imperfect, matching a plural subject, for an action completed before another past one."
+   },
+   {
+    "s": "Lucie a su qu'on avait ___ sa voiture pendant la nuit.",
+    "a": "volé",
+    "o": [
+     "volés",
+     "volé",
+     "volée",
+     "voler"
+    ],
+    "en": "Lucie learned that someone had stolen her car during the night.",
+    "why": "After avait the plus-que-parfait needs a past participle, and it stays invariable with a later object."
    }
   ],
   "di-present": [
@@ -10113,6 +10506,42 @@
     ],
     "en": "She answers that she doesn't know where he lives.",
     "why": "The verb agrees with elle, so savoir takes sait."
+   },
+   {
+    "s": "Ma sœur dit qu'elle ___ très fatiguée ce soir.",
+    "a": "est",
+    "o": [
+     "es",
+     "sont",
+     "est",
+     "suis"
+    ],
+    "en": "My sister says she is very tired tonight.",
+    "why": "The verb after que agrees with elle, so être takes est."
+   },
+   {
+    "s": "Le médecin affirme que vous ___ vous reposer davantage.",
+    "a": "devez",
+    "o": [
+     "devez",
+     "devons",
+     "dois",
+     "doivent"
+    ],
+    "en": "The doctor states that you must rest more.",
+    "why": "The reported verb agrees with vous, so devoir takes devez."
+   },
+   {
+    "s": "Nous répondons que nous ___ d'accord avec cette idée.",
+    "a": "sommes",
+    "o": [
+     "suis",
+     "sont",
+     "êtes",
+     "sommes"
+    ],
+    "en": "We answer that we agree with this idea.",
+    "why": "The reported verb agrees with nous, so être takes sommes."
    }
   ],
   "di-questions": [
@@ -10150,6 +10579,41 @@
     ],
     "en": "He wants to know what you do at the weekend.",
     "why": "In an indirect question, ce que replaces qu'est-ce que for a direct object."
+   },
+   {
+    "s": "Dis-moi ___ tu t'es rendu à la gare, en bus ou à pied.",
+    "a": "comment",
+    "o": [
+     "quand",
+     "pourquoi",
+     "combien",
+     "comment"
+    ],
+    "en": "Tell me how you got to the station, by bus or on foot.",
+    "why": "Comment introduces an indirect question about the manner of an action."
+   },
+   {
+    "s": "Elle ne comprend pas ___ se passe dans cette histoire.",
+    "a": "ce qui",
+    "o": [
+     "ce que",
+     "ce qui",
+     "ce dont"
+    ],
+    "en": "She does not understand what is happening in this story.",
+    "why": "Ce qui replaces qu'est-ce qui when the unknown element is the subject."
+   },
+   {
+    "s": "Le professeur voulait savoir ___ nous avions rendu le devoir, lundi ou mardi.",
+    "a": "quand",
+    "o": [
+     "où",
+     "pourquoi",
+     "quand",
+     "si"
+    ],
+    "en": "The teacher wanted to know when we had handed in the homework, Monday or Tuesday.",
+    "why": "Quand introduces an indirect question about the time of an action."
    }
   ],
   "di-passe": [
@@ -10188,6 +10652,42 @@
     ],
     "en": "We told the boss that we were late because of the train.",
     "why": "After a past reporting verb, the present becomes the imparfait: nous étions."
+   },
+   {
+    "s": "Paul m'a expliqué qu'il ___ un nouvel appartement la semaine précédente.",
+    "a": "avait acheté",
+    "o": [
+     "aurait acheté",
+     "ayant acheté",
+     "aura acheté",
+     "avait acheté"
+    ],
+    "en": "Paul explained to me that he had bought a new flat the week before.",
+    "why": "After a past reporting verb, the passé composé becomes the plus-que-parfait: avait acheté."
+   },
+   {
+    "s": "Les voisins ont annoncé qu'ils ___ en Italie le mois suivant.",
+    "a": "partiraient",
+    "o": [
+     "partent",
+     "partiront",
+     "partiraient",
+     "partirait"
+    ],
+    "en": "The neighbours announced that they would leave for Italy the following month.",
+    "why": "In reported speech in the past, the future becomes the conditional: partiraient."
+   },
+   {
+    "s": "Ma sœur m'a demandé si tu ___ libre ce soir-là.",
+    "a": "étais",
+    "o": [
+     "suis",
+     "seras",
+     "étais",
+     "serais"
+    ],
+    "en": "My sister asked me whether you were free that evening.",
+    "why": "In past reported questions the present becomes the imparfait, and si never takes the conditional: étais."
    }
   ],
   "gerondif-formation": [
@@ -10226,6 +10726,42 @@
     ],
     "en": "Children learn better by playing together.",
     "why": "The gérondif is en plus the nous stem and ant: en jouant."
+   },
+   {
+    "s": "Il s'est blessé en ___ du vélo dans la forêt.",
+    "a": "faisant",
+    "o": [
+     "fait",
+     "fais",
+     "faire",
+     "faisant"
+    ],
+    "en": "He hurt himself while cycling in the forest.",
+    "why": "The gérondif is en plus the present participle: en faisant."
+   },
+   {
+    "s": "Elle a appris l'italien en ___ à Rome pendant un an.",
+    "a": "vivant",
+    "o": [
+     "vivre",
+     "vivant",
+     "vécu",
+     "vit"
+    ],
+    "en": "She learned Italian by living in Rome for a year.",
+    "why": "The gérondif is en plus the present participle: en vivant."
+   },
+   {
+    "s": "Tu perds du temps en ___ ton téléphone toutes les cinq minutes.",
+    "a": "vérifiant",
+    "o": [
+     "vérifié",
+     "vérifier",
+     "vérifies",
+     "vérifiant"
+    ],
+    "en": "You waste time by checking your phone every five minutes.",
+    "why": "The gérondif is en plus the present participle: en vérifiant."
    }
   ],
   "gerondif-usage": [
@@ -10264,6 +10800,42 @@
     ],
     "en": "If you turn left, you will see the post office.",
     "why": "En plus the present participle, tournant, expresses a condition."
+   },
+   {
+    "s": "Elle chante toujours en ___ la vaisselle.",
+    "a": "faisant",
+    "o": [
+     "fait",
+     "fais",
+     "faire",
+     "faisant"
+    ],
+    "en": "She always sings while doing the dishes.",
+    "why": "En plus the present participle expresses two simultaneous actions."
+   },
+   {
+    "s": "Tu gagneras du temps en ___ le train.",
+    "a": "prenant",
+    "o": [
+     "pris",
+     "prenant",
+     "prend",
+     "prendre"
+    ],
+    "en": "You will save time if you take the train.",
+    "why": "En plus the present participle can express a condition or a way of doing something."
+   },
+   {
+    "s": "Il est tombé en ___ de l'échelle.",
+    "a": "descendant",
+    "o": [
+     "descendant",
+     "descendre",
+     "descend",
+     "descendu"
+    ],
+    "en": "He fell while coming down the ladder.",
+    "why": "En plus the present participle, descendant, expresses simultaneity."
    }
   ],
   "rel-dont": [
@@ -10302,6 +10874,42 @@
     ],
     "en": "Here is a film I really want to see.",
     "why": "Dont replaces de after avoir envie de: un film dont j'ai envie."
+   },
+   {
+    "s": "Le médecin ___ je t'ai donné le numéro travaille à l'hôpital.",
+    "a": "dont",
+    "o": [
+     "dont",
+     "que",
+     "qui",
+     "où"
+    ],
+    "en": "The doctor whose number I gave you works at the hospital.",
+    "why": "Dont replaces de + noun and shows possession: le numéro du médecin."
+   },
+   {
+    "s": "C'est un sujet ___ les élèves parlent souvent en classe.",
+    "a": "dont",
+    "o": [
+     "qui",
+     "que",
+     "où",
+     "dont"
+    ],
+    "en": "It is a subject the students often talk about in class.",
+    "why": "Parler de takes dont as the relative pronoun."
+   },
+   {
+    "s": "La maison ___ le toit est rouge appartient à mes grands-parents.",
+    "a": "dont",
+    "o": [
+     "dont",
+     "qui",
+     "que",
+     "où"
+    ],
+    "en": "The house whose roof is red belongs to my grandparents.",
+    "why": "Dont links a noun to its possessed noun without an article change: le toit de la maison."
    }
   ],
   "rel-ce-qui-ce-que": [
@@ -10337,6 +10945,39 @@
     ],
     "en": "That is exactly what I need for this job.",
     "why": "Avoir besoin de requires dont, so ce dont."
+   },
+   {
+    "s": "Elle m'a raconté ___ lui était arrivé pendant son voyage en Inde.",
+    "a": "ce qui",
+    "o": [
+     "ce qui",
+     "ce dont",
+     "ce que"
+    ],
+    "en": "She told me what had happened to her during her trip to India.",
+    "why": "Ce qui is the subject of était arrivé, so it is the right relative here."
+   },
+   {
+    "s": "Je ne sais pas ___ elle parle, mais cela semble très important.",
+    "a": "ce dont",
+    "o": [
+     "ce que",
+     "ce dont",
+     "ce qui"
+    ],
+    "en": "I don't know what she is talking about, but it seems very important.",
+    "why": "Parler de requires de, so the relative pronoun is ce dont."
+   },
+   {
+    "s": "___ je préfère dans cette ville, c'est la rivière.",
+    "a": "Ce que",
+    "o": [
+     "Ce dont",
+     "Ce que",
+     "Ce qui"
+    ],
+    "en": "What I like best in this city is the river.",
+    "why": "Ce que stands for the direct object of préfère, and je is the subject."
    }
   ],
   "pronoms-ordre": [
@@ -10375,6 +11016,42 @@
     ],
     "en": "Will you lend me your pen? Yes, I'll lend it to you.",
     "why": "Le replaces the masculine singular stylo and follows te: je te le prête."
+   },
+   {
+    "s": "Tu as montré ces photos à tes parents ? Oui, je les ___ ai montrées.",
+    "a": "leur",
+    "o": [
+     "y",
+     "leur",
+     "les",
+     "lui"
+    ],
+    "en": "Did you show these photos to your parents? Yes, I showed them to them.",
+    "why": "Plural indirect object leur follows the direct object les: je les leur ai montrées."
+   },
+   {
+    "s": "Vous allez nous expliquer la règle ? Oui, je vais vous ___expliquer demain.",
+    "a": "l'",
+    "o": [
+     "lui",
+     "l'",
+     "les",
+     "y"
+    ],
+    "en": "Are you going to explain the rule to us? Yes, I will explain it to you tomorrow.",
+    "why": "The singular direct object la becomes l' and follows vous: je vais vous l'expliquer."
+   },
+   {
+    "s": "Il rend les copies aux élèves ? Oui, il ___ rend demain.",
+    "a": "les leur",
+    "o": [
+     "les lui",
+     "le leur",
+     "leur les",
+     "les leur"
+    ],
+    "en": "Is he giving the papers back to the students? Yes, he gives them back tomorrow.",
+    "why": "The direct object les comes before the indirect object leur: il les leur rend."
    }
   ],
   "y-en-ensemble": [
@@ -10413,6 +11090,42 @@
     ],
     "en": "Free seats? There are still two.",
     "why": "The pronoun en replaces the noun after a number, giving il y en a."
+   },
+   {
+    "s": "Des idées ? Oui, nous ___ avons beaucoup pour ce projet.",
+    "a": "en",
+    "o": [
+     "y",
+     "leur",
+     "les",
+     "en"
+    ],
+    "en": "Ideas? Yes, we have lots of them for this project.",
+    "why": "En replaces a noun introduced by des, and it stays before the verb with a quantity."
+   },
+   {
+    "s": "Tu vas à la poste ? Oui, nous ___ allons tout de suite.",
+    "a": "y",
+    "o": [
+     "y",
+     "le",
+     "lui",
+     "les"
+    ],
+    "en": "Are you going to the post office? Yes, we are going there right away.",
+    "why": "Y replaces a place introduced by à and goes before the verb."
+   },
+   {
+    "s": "Combien de chambres ? Il y ___ a trois, toutes avec vue sur le jardin.",
+    "a": "en",
+    "o": [
+     "en",
+     "y",
+     "le",
+     "les"
+    ],
+    "en": "How many bedrooms? There are three, all with a view of the garden.",
+    "why": "Il y en a counts things already mentioned, with en standing for the noun."
    }
   ],
   "imperatif-ordre-pronoms": [
@@ -10451,6 +11164,42 @@
     ],
     "en": "You are kind, but don't give it to me, I don't want any more!",
     "why": "In a negative command me comes before le."
+   },
+   {
+    "s": "Ces clés sont à Paul : rends-___-lui tout de suite.",
+    "a": "les",
+    "o": [
+     "lui",
+     "y",
+     "les",
+     "leur"
+    ],
+    "en": "Those keys belong to Paul: give them back to him right away.",
+    "why": "In the affirmative imperative the direct object pronoun comes before the indirect one: rends-les-lui."
+   },
+   {
+    "s": "Marc n'a plus de sel : ne ___ en demande pas.",
+    "a": "lui",
+    "o": [
+     "leur",
+     "moi",
+     "te",
+     "lui"
+    ],
+    "en": "Marc has no more salt: do not ask him for any.",
+    "why": "In the negative imperative the indirect pronoun lui comes before en."
+   },
+   {
+    "s": "Tu connais la réponse : dis-___-nous maintenant.",
+    "a": "la",
+    "o": [
+     "lui",
+     "y",
+     "le",
+     "la"
+    ],
+    "en": "You know the answer: tell it to us now.",
+    "why": "In the affirmative imperative the direct object pronoun precedes nous, and la agrees with réponse."
    }
   ],
   "pronoms-possessifs": [
@@ -10486,6 +11235,42 @@
     ],
     "en": "Our children are small, but yours are already grown up.",
     "why": "The pronoun replaces a plural noun, so the plural les vôtres is required."
+   },
+   {
+    "s": "Paul dit à Marie : mon train part à huit heures, mais ___ part à neuf heures.",
+    "a": "le tien",
+    "o": [
+     "le mien",
+     "le leur",
+     "le tien",
+     "le sien"
+    ],
+    "en": "Paul tells Marie: my train leaves at eight, but yours leaves at nine.",
+    "why": "Speaking to Marie, yours is le tien, agreeing with the masculine noun train."
+   },
+   {
+    "s": "Paul a retrouvé ses clés, mais Léa cherche encore ___.",
+    "a": "les siennes",
+    "o": [
+     "les miennes",
+     "la sienne",
+     "les siennes",
+     "les siens"
+    ],
+    "en": "Paul found his keys, but Léa is still looking for hers.",
+    "why": "The pronoun agrees with clés, feminine plural, and the owner is Léa, giving les siennes."
+   },
+   {
+    "s": "Leur chien est calme, mais ___, à nous, aboie toute la nuit.",
+    "a": "le nôtre",
+    "o": [
+     "le leur",
+     "la nôtre",
+     "le nôtre",
+     "le vôtre"
+    ],
+    "en": "Their dog is calm, but ours barks all night.",
+    "why": "The pronoun agrees with chien, masculine singular, and the owner is nous, giving le nôtre."
    }
   ],
   "pronoms-demonstratifs": [
@@ -10524,6 +11309,42 @@
     ],
     "en": "Which pen do you prefer? The one on the right.",
     "why": "Celui replaces a masculine singular noun, here stylo."
+   },
+   {
+    "s": "Ces chaussures sont jolies, mais ___ que j'ai achetées hier sont plus confortables.",
+    "a": "celles",
+    "o": [
+     "ceux",
+     "celui",
+     "celle",
+     "celles"
+    ],
+    "en": "These shoes are pretty, but the ones I bought yesterday are more comfortable.",
+    "why": "Celles replaces a feminine plural noun, here chaussures, and is followed by qui or que."
+   },
+   {
+    "s": "Mon appartement est plus petit que ___ de mes parents.",
+    "a": "celui",
+    "o": [
+     "celle",
+     "celles",
+     "ceux",
+     "celui"
+    ],
+    "en": "My flat is smaller than my parents' one.",
+    "why": "Celui replaces a masculine singular noun, here appartement, before de."
+   },
+   {
+    "s": "Tu connais cette dame ? C'est ___ qui habite au troisième étage.",
+    "a": "celle",
+    "o": [
+     "celui",
+     "celle",
+     "ceux",
+     "celles"
+    ],
+    "en": "Do you know that lady? She is the one who lives on the third floor.",
+    "why": "Celle replaces a feminine singular noun, here dame, before the relative pronoun qui."
    }
   ],
   "pronoms-indefinis": [
@@ -10561,6 +11382,41 @@
     ],
     "en": "In my class, each one has their own vocabulary notebook.",
     "why": "Chacun is a singular pronoun meaning each person, taking a singular verb."
+   },
+   {
+    "s": "Il n'y a ___ dans le frigo, alors nous devons faire les courses.",
+    "a": "rien",
+    "o": [
+     "plusieurs",
+     "chacun",
+     "quelqu'un",
+     "rien"
+    ],
+    "en": "There is nothing in the fridge, so we have to go shopping.",
+    "why": "Rien is the negative indefinite pronoun used with ne for things."
+   },
+   {
+    "s": "Je cherche ___ qui parle bien espagnol pour m'aider.",
+    "a": "quelqu'un",
+    "o": [
+     "rien",
+     "chacun",
+     "quelqu'un",
+     "plusieurs"
+    ],
+    "en": "I am looking for someone who speaks Spanish well to help me.",
+    "why": "Quelqu'un is the singular indefinite pronoun for an unspecified person."
+   },
+   {
+    "s": "Elle a oublié ___ d'important dans le taxi hier soir.",
+    "a": "quelque chose",
+    "o": [
+     "quelques choses",
+     "quelque chose",
+     "quelque part"
+    ],
+    "en": "She left something important in the taxi last night.",
+    "why": "Quelque chose is invariable and takes de plus an adjective."
    }
   ],
   "adj-indefinis": [
@@ -10599,6 +11455,42 @@
     ],
     "en": "She works all day without ever stopping.",
     "why": "Journée is feminine singular, so tout agrees as toute."
+   },
+   {
+    "s": "Je téléphone à ma grand-mère ___ dimanche soir.",
+    "a": "chaque",
+    "o": [
+     "quelques",
+     "tous",
+     "chaque",
+     "plusieurs"
+    ],
+    "en": "I phone my grandmother every Sunday evening.",
+    "why": "Chaque goes before a singular noun and stands for each or every."
+   },
+   {
+    "s": "Nous avons rencontré ___ voisins pendant la fête, mais pas tous.",
+    "a": "quelques",
+    "o": [
+     "chaque",
+     "quelques",
+     "toute",
+     "tout"
+    ],
+    "en": "We met a few neighbours during the party, but not all of them.",
+    "why": "Quelques goes before a plural noun to show a small number."
+   },
+   {
+    "s": "Ils ont attendu ___ les invités avant de commencer le repas.",
+    "a": "tous",
+    "o": [
+     "tous",
+     "chaque",
+     "toute",
+     "plusieurs"
+    ],
+    "en": "They waited for all the guests before starting the meal.",
+    "why": "Invités is masculine plural, so tout agrees as tous before les."
    }
   ],
   "pc-accord-cod": [
@@ -10637,6 +11529,42 @@
     ],
     "en": "Where are my keys? I saw them yesterday.",
     "why": "The COD les refers to feminine plural clés, so the participle is vues."
+   },
+   {
+    "s": "Voici les photos que nous avons ___ en vacances.",
+    "a": "prises",
+    "o": [
+     "prises",
+     "prise",
+     "prendre",
+     "pris"
+    ],
+    "en": "Here are the photos we took on holiday.",
+    "why": "The COD que refers to feminine plural photos, so the participle is prises."
+   },
+   {
+    "s": "Quelle chanson as-tu ___ hier soir ?",
+    "a": "entendue",
+    "o": [
+     "entendus",
+     "entendues",
+     "entendu",
+     "entendue"
+    ],
+    "en": "Which song did you hear last night?",
+    "why": "The COD quelle chanson comes first and is feminine singular: entendue."
+   },
+   {
+    "s": "Mes amis, je les ai ___ à la gare.",
+    "a": "accompagnés",
+    "o": [
+     "accompagnés",
+     "accompagnées",
+     "accompagnée",
+     "accompagné"
+    ],
+    "en": "My friends, I went with them to the station.",
+    "why": "The COD les refers to masculine plural amis, so the participle is accompagnés."
    }
   ],
   "passif-forme": [
@@ -10675,6 +11603,42 @@
     ],
     "en": "The door is opened by the caretaker.",
     "why": "The past participle agrees with the feminine porte: ouverte."
+   },
+   {
+    "s": "La réunion a été ___ par la directrice hier soir.",
+    "a": "annulée",
+    "o": [
+     "annulée",
+     "annulé",
+     "annulées",
+     "annuler"
+    ],
+    "en": "The meeting was cancelled by the director last night.",
+    "why": "The participle agrees with the subject: la réunion is feminine singular."
+   },
+   {
+    "s": "Ces tableaux seront ___ dans un musée l'année prochaine.",
+    "a": "exposés",
+    "o": [
+     "exposé",
+     "exposés",
+     "exposer",
+     "exposée"
+    ],
+    "en": "These paintings will be exhibited in a museum next year.",
+    "why": "In the passive, the participle agrees with the subject: tableaux is masculine plural."
+   },
+   {
+    "s": "Mes amis ont été ___ à la fête par Sophie.",
+    "a": "invités",
+    "o": [
+     "inviter",
+     "invités",
+     "invité",
+     "invitée"
+    ],
+    "en": "My friends were invited to the party by Sophie.",
+    "why": "The participle after été agrees with the subject: amis is masculine plural."
    }
   ],
   "se-passif": [
@@ -10713,6 +11677,40 @@
     ],
     "en": "Fruit is sold at the market on Saturday mornings.",
     "why": "With a plural third-person subject, se vendent gives a passive meaning."
+   },
+   {
+    "s": "En Belgique, le français ___ parle surtout dans le sud du pays.",
+    "a": "se",
+    "o": [
+     "nous",
+     "me",
+     "te",
+     "se"
+    ],
+    "en": "In Belgium, French is spoken mainly in the south of the country.",
+    "why": "A reflexive passive with a third-person subject uses se: le français se parle."
+   },
+   {
+    "s": "Cette porte ne s'___ qu'avec une clé spéciale.",
+    "a": "ouvre",
+    "o": [
+     "ouvrir",
+     "ouvres",
+     "ouvre"
+    ],
+    "en": "This door can only be opened with a special key.",
+    "why": "With a thing as subject, se plus the verb gives a passive sense: elle s'ouvre."
+   },
+   {
+    "s": "Ce mot ___écrit avec deux r en français.",
+    "a": "s'",
+    "o": [
+     "m'",
+     "t'",
+     "s'"
+    ],
+    "en": "This word is spelled with two r's in French.",
+    "why": "Before a vowel se becomes s', and the reflexive passive describes how a word is written."
    }
   ],
   "etre-en-train-de": [
@@ -10751,6 +11749,42 @@
     ],
     "en": "Don't disturb us: we are watching a film.",
     "why": "The structure uses the verb être, so nous takes sommes."
+   },
+   {
+    "s": "Ne téléphone pas maintenant : les enfants sont en train de ___ dans leur chambre.",
+    "a": "dormir",
+    "o": [
+     "dort",
+     "dormir",
+     "dormi",
+     "dormant"
+    ],
+    "en": "Do not call now: the children are sleeping in their room.",
+    "why": "En train de must be followed by an infinitive such as dormir."
+   },
+   {
+    "s": "Quand tu as appelé, j'étais en train de ___ la vaisselle.",
+    "a": "faire",
+    "o": [
+     "fait",
+     "faisant",
+     "fais",
+     "faire"
+    ],
+    "en": "When you called, I was doing the dishes.",
+    "why": "The expression takes de plus the infinitive faire, whatever the tense of être."
+   },
+   {
+    "s": "Regarde : le chat ___ en train de chasser une souris dans le jardin.",
+    "a": "est",
+    "o": [
+     "vient",
+     "est",
+     "va",
+     "a"
+    ],
+    "en": "Look: the cat is chasing a mouse in the garden.",
+    "why": "The progressive structure is built with être: le chat est en train de."
    }
   ],
   "pc-avoir-transitif": [
@@ -10789,6 +11823,42 @@
     ],
     "en": "Last summer we spent our holidays at the seaside.",
     "why": "After avons, the participle passé stays invariable because the object follows."
+   },
+   {
+    "s": "Hier soir, nous ___ descendu les poubelles avant de dîner.",
+    "a": "avons",
+    "o": [
+     "sommes",
+     "ont",
+     "avons",
+     "êtes"
+    ],
+    "en": "Last night we took the bins down before having dinner.",
+    "why": "Descendre takes avoir in the passé composé when it has a direct object."
+   },
+   {
+    "s": "Le facteur ___ retourné la lettre à l'expéditeur hier matin.",
+    "a": "a",
+    "o": [
+     "ont",
+     "sont",
+     "est",
+     "a"
+    ],
+    "en": "The postman returned the letter to the sender yesterday morning.",
+    "why": "Retourner with a direct object forms its passé composé with avoir, not être."
+   },
+   {
+    "s": "Pendant le week-end, elle a ___ la voiture dans le garage.",
+    "a": "rentré",
+    "o": [
+     "rentré",
+     "rentrée",
+     "rentrer",
+     "rentrés"
+    ],
+    "en": "Over the weekend she put the car in the garage.",
+    "why": "With avoir the participle stays invariable when the object comes after the verb."
    }
   ],
   "futur-anterieur": [
@@ -10827,6 +11897,42 @@
     ],
     "en": "By noon tomorrow, he will already have left for Rome.",
     "why": "Partir takes être, and the futur antérieur needs sera for il."
+   },
+   {
+    "s": "Dans une heure, tu ___ rangé ta chambre et tu pourras sortir.",
+    "a": "auras",
+    "o": [
+     "as",
+     "aurais",
+     "avais",
+     "auras"
+    ],
+    "en": "In an hour you will have tidied your room and you will be able to go out.",
+    "why": "The futur antérieur is the future of avoir plus a participle: tu auras rangé."
+   },
+   {
+    "s": "Dès que les enfants ___ couchés, je te rappellerai.",
+    "a": "seront",
+    "o": [
+     "étaient",
+     "seraient",
+     "avaient",
+     "seront"
+    ],
+    "en": "As soon as the children are in bed, I will call you back.",
+    "why": "After dès que, an action finished before a future one takes the futur antérieur: seront couchés."
+   },
+   {
+    "s": "L'an prochain, mes parents ___ vendu leur maison.",
+    "a": "auront",
+    "o": [
+     "avaient",
+     "auront",
+     "auraient",
+     "ont"
+    ],
+    "en": "Next year my parents will have sold their house.",
+    "why": "A completed future action uses the future of avoir plus the participle: auront vendu."
    }
   ],
   "quand-futur": [
@@ -10865,6 +11971,42 @@
     ],
     "en": "When you are in Paris next week, call me.",
     "why": "After lorsque, French uses the future when the action is still to come."
+   },
+   {
+    "s": "Dès que tu ___ ton diplôme, nous fêterons ça ensemble.",
+    "a": "auras",
+    "o": [
+     "avais",
+     "auras",
+     "aies",
+     "aurais"
+    ],
+    "en": "As soon as you have your diploma, we will celebrate together.",
+    "why": "After dès que, French uses the future when the main clause is in the future."
+   },
+   {
+    "s": "Quand nous ___ en vacances, nous visiterons le Portugal.",
+    "a": "serons",
+    "o": [
+     "étions",
+     "soyons",
+     "serions",
+     "serons"
+    ],
+    "en": "When we are on holiday, we will visit Portugal.",
+    "why": "After quand, French uses the future when the main clause is in the future."
+   },
+   {
+    "s": "Aussitôt que Marie ___ son travail, elle te rappellera.",
+    "a": "finira",
+    "o": [
+     "finirait",
+     "finira",
+     "finisse",
+     "finissait"
+    ],
+    "en": "As soon as Marie finishes her work, she will call you back.",
+    "why": "After aussitôt que, French uses the future when the main clause is in the future."
    }
   ],
   "connecteurs-cause-consequence": [
@@ -10902,6 +12044,42 @@
     ],
     "en": "As it is raining this morning, we are taking an umbrella.",
     "why": "Comme at the start of a sentence introduces the cause."
+   },
+   {
+    "s": "___ tu es déjà là, aide-moi à préparer le dîner.",
+    "a": "Puisque",
+    "o": [
+     "Pourtant",
+     "Ainsi",
+     "Puisque",
+     "Cependant"
+    ],
+    "en": "Since you are already here, help me prepare dinner.",
+    "why": "Puisque introduces a reason that the listener already knows or can see."
+   },
+   {
+    "s": "Il y a une grève des trains, ___ nous prendrons la voiture demain.",
+    "a": "c'est pourquoi",
+    "o": [
+     "c'est pourquoi",
+     "afin que",
+     "parce que",
+     "bien que"
+    ],
+    "en": "There is a train strike, which is why we will take the car tomorrow.",
+    "why": "C'est pourquoi introduces the consequence of what has just been stated."
+   },
+   {
+    "s": "Il n'a pas répondu à ton message ___ son téléphone est cassé.",
+    "a": "parce que",
+    "o": [
+     "parce que",
+     "bien que",
+     "c'est pourquoi",
+     "afin que"
+    ],
+    "en": "He did not reply to your message because his phone is broken.",
+    "why": "Parce que introduces the real cause of the main action and takes the indicative."
    }
   ],
   "connecteurs-opposition": [
@@ -10940,6 +12118,42 @@
     ],
     "en": "Despite the rain, we went out for a long walk.",
     "why": "Malgré is a preposition followed by a noun to express opposition."
+   },
+   {
+    "s": "Ce restaurant est très bon, ___ il est assez cher.",
+    "a": "cependant",
+    "o": [
+     "donc",
+     "puisque",
+     "ainsi",
+     "cependant"
+    ],
+    "en": "This restaurant is very good, but it is rather expensive.",
+    "why": "Cependant introduces a contrast or restriction with the previous clause."
+   },
+   {
+    "s": "___ Marc soit fatigué, il continue à travailler ce soir.",
+    "a": "Bien que",
+    "o": [
+     "Parce que",
+     "Bien que",
+     "Pour que",
+     "Dès que"
+    ],
+    "en": "Although Marc is tired, he keeps working tonight.",
+    "why": "Bien que expresses concession and takes the subjunctive: soit."
+   },
+   {
+    "s": "Il n'avait presque pas révisé ; ___, il a obtenu une excellente note.",
+    "a": "néanmoins",
+    "o": [
+     "car",
+     "puisque",
+     "donc",
+     "néanmoins"
+    ],
+    "en": "He had hardly studied; nevertheless, he got an excellent grade.",
+    "why": "Néanmoins introduces a result that contrasts with what was expected."
    }
   ],
   "but-pour-afin-de": [
@@ -10978,6 +12192,42 @@
     ],
     "en": "She explains slowly so that we understand.",
     "why": "Pour que takes the subjunctive, so nous comprenions."
+   },
+   {
+    "s": "Je prends des notes ___ ne rien oublier.",
+    "a": "pour",
+    "o": [
+     "pour",
+     "afin",
+     "donc",
+     "avec"
+    ],
+    "en": "I take notes so as not to forget anything.",
+    "why": "Pour plus an infinitive expresses purpose when the subject is the same."
+   },
+   {
+    "s": "Le professeur répète pour que tout le monde ___ bien.",
+    "a": "comprenne",
+    "o": [
+     "comprendra",
+     "comprend",
+     "comprenne",
+     "comprendre"
+    ],
+    "en": "The teacher repeats things so that everyone understands well.",
+    "why": "Pour que takes the subjunctive: comprenne."
+   },
+   {
+    "s": "Elle court tous les matins ___ rester en bonne santé.",
+    "a": "afin de",
+    "o": [
+     "afin de",
+     "pour que",
+     "afin que",
+     "avant de"
+    ],
+    "en": "She runs every morning in order to stay healthy.",
+    "why": "Afin de plus an infinitive expresses purpose with one subject."
    }
   ],
   "neg-ne-que-ni": [
@@ -11016,6 +12266,42 @@
     ],
     "en": "She only has two friends, but she is happy.",
     "why": "Ne plus que expresses a restriction meaning only."
+   },
+   {
+    "s": "Ni mon frère ___ ma sœur ne sont venus à la fête.",
+    "a": "ni",
+    "o": [
+     "ni",
+     "pas",
+     "ou",
+     "et"
+    ],
+    "en": "Neither my brother nor my sister came to the party.",
+    "why": "Ni must be repeated before each element of the negation."
+   },
+   {
+    "s": "Je ne bois ___ de l'eau pendant les repas.",
+    "a": "que",
+    "o": [
+     "que",
+     "jamais",
+     "pas",
+     "rien"
+    ],
+    "en": "I only drink water during meals.",
+    "why": "Ne plus que expresses a restriction meaning only."
+   },
+   {
+    "s": "Il n'y a ___ dans le frigo, il est complètement vide.",
+    "a": "rien",
+    "o": [
+     "aucun",
+     "pas",
+     "jamais",
+     "rien"
+    ],
+    "en": "There is nothing in the fridge, it is completely empty.",
+    "why": "Ne plus rien is the negation of something, meaning nothing."
    }
   ],
   "neg-infinitif": [
@@ -11054,6 +12340,42 @@
     ],
     "en": "He decided not to work on Sundays anymore.",
     "why": "In a negative infinitive, ne and plus both stand before the verb."
+   },
+   {
+    "s": "Il a promis de ne ___ dire à personne.",
+    "a": "rien",
+    "o": [
+     "pas",
+     "rien",
+     "ni",
+     "non"
+    ],
+    "en": "He promised not to tell anyone anything.",
+    "why": "With an infinitive, both negation words surround it only when ne comes first: ne rien dire."
+   },
+   {
+    "s": "Il a promis de ne téléphoner à ___ d'autre.",
+    "a": "personne",
+    "o": [
+     "personne",
+     "jamais",
+     "non",
+     "pas"
+    ],
+    "en": "He promised to phone no one else.",
+    "why": "Personne goes after the infinitive when it is the object: ne téléphoner à personne."
+   },
+   {
+    "s": "Pour ne ___ être en retard, elle a pris un taxi.",
+    "a": "pas",
+    "o": [
+     "non",
+     "que",
+     "sans",
+     "pas"
+    ],
+    "en": "So as not to be late, she took a taxi.",
+    "why": "A negative infinitive keeps ne and pas together before the verb: ne pas être."
    }
   ],
   "q-lequel": [
@@ -11092,6 +12414,41 @@
     ],
     "en": "You have gloves and hats: which ones do you take?",
     "why": "Lesquels replaces masculine plural nouns."
+   },
+   {
+    "s": "J'ai trois cousines : ___ habite à Lyon ?",
+    "a": "laquelle",
+    "o": [
+     "lequel",
+     "laquelle",
+     "lesquelles",
+     "quelle"
+    ],
+    "en": "I have three cousins: which one lives in Lyon?",
+    "why": "Laquelle replaces a feminine singular noun, here one of the cousines."
+   },
+   {
+    "s": "Voici plusieurs recettes : ___ comptes-tu essayer ce week-end, toutes ou seulement quelques-unes ?",
+    "a": "lesquelles",
+    "o": [
+     "lesquelles",
+     "lesquels",
+     "laquelle",
+     "lequel"
+    ],
+    "en": "Here are several recipes: which ones do you plan to try this weekend, all or only a few?",
+    "why": "Lesquelles replaces a feminine plural noun, recettes."
+   },
+   {
+    "s": "Voici mes deux dictionnaires : ___ est le plus récent ?",
+    "a": "lequel",
+    "o": [
+     "laquelle",
+     "lesquels",
+     "lequel"
+    ],
+    "en": "Here are my two dictionaries: which one is the most recent?",
+    "why": "Lequel replaces a masculine singular noun, dictionnaire, with the singular verb est."
    }
   ],
   "exclamations": [
@@ -11130,6 +12487,42 @@
     ],
     "en": "Look at this dress: how pretty it is!",
     "why": "Que introduces an exclamation about an adjective followed by a clause."
+   },
+   {
+    "s": "___ idée géniale tu as eue !",
+    "a": "Quelle",
+    "o": [
+     "Quelle",
+     "Que",
+     "Quel",
+     "Quelles"
+    ],
+    "en": "What a brilliant idea you had!",
+    "why": "Quel agrees with the noun, and idée is feminine singular, so quelle."
+   },
+   {
+    "s": "___ ce bébé est mignon, quand il sourit !",
+    "a": "Comme",
+    "o": [
+     "Quelle",
+     "Quel",
+     "Comme",
+     "Qui"
+    ],
+    "en": "How cute this baby is when he smiles!",
+    "why": "Comme introduces an exclamation about a quality, followed by a full clause."
+   },
+   {
+    "s": "___ de monde il y avait au concert !",
+    "a": "Que",
+    "o": [
+     "Comme",
+     "Quel",
+     "Que",
+     "Quelle"
+    ],
+    "en": "How many people there were at the concert!",
+    "why": "Que de plus a noun expresses a large quantity in an exclamation."
    }
   ],
   "adv-place-pc": [
@@ -11168,6 +12561,42 @@
     ],
     "en": "When we were young, we often went to Morocco.",
     "why": "Short adverbs such as souvent sit between the auxiliary and the participle."
+   },
+   {
+    "s": "Les enfants ont ___ joué dans le jardin pendant toute l'après-midi.",
+    "a": "beaucoup",
+    "o": [
+     "si",
+     "tout",
+     "beaucoup",
+     "très"
+    ],
+    "en": "The children played a lot in the garden all afternoon.",
+    "why": "Short adverbs like beaucoup go between the auxiliary and the past participle."
+   },
+   {
+    "s": "Ils ont ___ compris qu'il fallait partir.",
+    "a": "vite",
+    "o": [
+     "si",
+     "très",
+     "tout",
+     "vite"
+    ],
+    "en": "They quickly understood that they had to leave.",
+    "why": "Short manner adverbs such as vite sit between avoir and the participle."
+   },
+   {
+    "s": "Ce soir, le chat a ___ mangé : il n'avait pas faim.",
+    "a": "peu",
+    "o": [
+     "très",
+     "si",
+     "tant",
+     "peu"
+    ],
+    "en": "This evening the cat ate little: it was not hungry.",
+    "why": "Peu is placed between the auxiliary and the participle in compound tenses."
    }
   ],
   "comparatifs-avances": [
@@ -11206,6 +12635,42 @@
     ],
     "en": "She has as many books as me: we each have ten.",
     "why": "Autant de plus que expresses equal quantity."
+   },
+   {
+    "s": "Depuis la nouvelle route, il y a ___ de voitures qu'avant, donc le village est plus calme.",
+    "a": "moins",
+    "o": [
+     "plus",
+     "aussi",
+     "autant",
+     "moins"
+    ],
+    "en": "Since the new road there are fewer cars than before, so the village is calmer.",
+    "why": "Use moins de plus a noun to express a smaller quantity: moins de voitures que."
+   },
+   {
+    "s": "Mes amis déménagent un à un : je reçois ___ d'invitations.",
+    "a": "de moins en moins",
+    "o": [
+     "de moins en moins",
+     "de plus en moins",
+     "de plus en plus",
+     "de moins en plus"
+    ],
+    "en": "My friends are moving away one by one: I get fewer and fewer invitations.",
+    "why": "De moins en moins de plus a noun shows a steady decrease in quantity."
+   },
+   {
+    "s": "Plus nous marchions, ___ le sac me semblait lourd.",
+    "a": "plus",
+    "o": [
+     "moins",
+     "aussi",
+     "si",
+     "plus"
+    ],
+    "en": "The more we walked, the heavier the bag felt to me.",
+    "why": "The pattern plus ... plus links two quantities that increase together."
    }
   ],
   "prep-verbes": [
@@ -11244,6 +12709,42 @@
     ],
     "en": "She has been interested in classical music since childhood.",
     "why": "S'intéresser takes the preposition à."
+   },
+   {
+    "s": "Mon frère s'est mis ___ apprendre le chinois.",
+    "a": "à",
+    "o": [
+     "en",
+     "à",
+     "de",
+     "pour"
+    ],
+    "en": "My brother started learning Chinese.",
+    "why": "Se mettre takes the preposition à before an infinitive."
+   },
+   {
+    "s": "Je me souviens très bien ___ ton premier jour ici.",
+    "a": "de",
+    "o": [
+     "sur",
+     "à",
+     "de",
+     "en"
+    ],
+    "en": "I remember your first day here very well.",
+    "why": "Se souvenir takes the preposition de."
+   },
+   {
+    "s": "Nous avons réussi ___ finir avant la nuit.",
+    "a": "à",
+    "o": [
+     "en",
+     "de",
+     "pour",
+     "à"
+    ],
+    "en": "We managed to finish before nightfall.",
+    "why": "Réussir takes the preposition à before an infinitive."
    }
   ],
   "prep-temps-en-dans": [
@@ -11282,6 +12783,42 @@
     ],
     "en": "My brother was born in 1998, in Lyon.",
     "why": "Years are introduced by en."
+   },
+   {
+    "s": "Le médecin pourra vous recevoir ___ trois jours, pas avant.",
+    "a": "dans",
+    "o": [
+     "dans",
+     "depuis",
+     "pendant",
+     "en"
+    ],
+    "en": "The doctor will be able to see you in three days, not before.",
+    "why": "Dans plus a duration gives the moment in the future when something will happen."
+   },
+   {
+    "s": "Ma sœur a préparé tout le repas ___ vingt minutes : elle est très rapide !",
+    "a": "en",
+    "o": [
+     "depuis",
+     "en",
+     "dans",
+     "avant"
+    ],
+    "en": "My sister prepared the whole meal in twenty minutes: she is very fast!",
+    "why": "En plus a duration shows how long it took to complete an action."
+   },
+   {
+    "s": "Nous partons en vacances ___ juillet avec toute la famille.",
+    "a": "en",
+    "o": [
+     "depuis",
+     "dans",
+     "pendant",
+     "en"
+    ],
+    "en": "We are going on holiday in July with the whole family.",
+    "why": "Months are introduced by en, never by dans without an article."
    }
   ],
   "inf-apres-prepositions": [
@@ -11320,6 +12857,42 @@
     ],
     "en": "She left the room without saying goodbye to anyone.",
     "why": "Sans is followed by the infinitive."
+   },
+   {
+    "s": "Je prends toujours un café avant d'___ au bureau le matin.",
+    "a": "aller",
+    "o": [
+     "allant",
+     "allez",
+     "allé",
+     "aller"
+    ],
+    "en": "I always have a coffee before going to the office in the morning.",
+    "why": "Avant de is followed by the infinitive: aller."
+   },
+   {
+    "s": "Après ___ arrivés à la gare, ils ont acheté leurs billets.",
+    "a": "être",
+    "o": [
+     "avoir",
+     "être",
+     "été",
+     "étant"
+    ],
+    "en": "After arriving at the station, they bought their tickets.",
+    "why": "Après takes the past infinitive; arriver uses être: après être arrivés."
+   },
+   {
+    "s": "Il a traversé la rue sans ___ à droite ni à gauche.",
+    "a": "regarder",
+    "o": [
+     "regardé",
+     "regarder",
+     "regardant",
+     "regarde"
+    ],
+    "en": "He crossed the street without looking right or left.",
+    "why": "Sans is followed by the infinitive: regarder."
    }
   ],
   "faire-causatif": [
@@ -11358,6 +12931,42 @@
     ],
     "en": "For his birthday, we are having a cake made at the baker's.",
     "why": "Faire causatif is followed by an infinitive: faisons faire."
+   },
+   {
+    "s": "Le professeur ___ réciter le poème à tous les élèves.",
+    "a": "fait",
+    "o": [
+     "a",
+     "fait",
+     "dit",
+     "met"
+    ],
+    "en": "The teacher makes all the pupils recite the poem.",
+    "why": "Faire plus an infinitive shows that the subject makes someone do something."
+   },
+   {
+    "s": "Ce film triste m'a fait ___ pendant toute la soirée.",
+    "a": "pleurer",
+    "o": [
+     "pleurant",
+     "pleuré",
+     "pleurer",
+     "pleure"
+    ],
+    "en": "This sad film made me cry all evening.",
+    "why": "Faire is followed by an infinitive: m'a fait pleurer."
+   },
+   {
+    "s": "Il s'est fait ___ les cheveux hier chez le coiffeur.",
+    "a": "couper",
+    "o": [
+     "coupé",
+     "coupant",
+     "coupe",
+     "couper"
+    ],
+    "en": "He had his hair cut yesterday at the hairdresser's.",
+    "why": "Se faire plus an infinitive shows an action done by someone else: se faire couper."
    }
   ],
   "verbes-perception": [
@@ -11396,6 +13005,42 @@
     ],
     "en": "She watches the children play in the playground.",
     "why": "After regarder plus the object, the verb stays in the infinitive."
+   },
+   {
+    "s": "J'ai vu mon voisin ___ sa voiture ce matin.",
+    "a": "laver",
+    "o": [
+     "laver",
+     "lavait",
+     "lave",
+     "lavé"
+    ],
+    "en": "I saw my neighbour washing his car this morning.",
+    "why": "After voir plus the object, the second verb stays in the infinitive."
+   },
+   {
+    "s": "Tu entends les oiseaux ___ dans le jardin ?",
+    "a": "chanter",
+    "o": [
+     "chanté",
+     "chanter",
+     "chantés",
+     "chantent"
+    ],
+    "en": "Do you hear the birds singing in the garden?",
+    "why": "After entendre plus the object, the second verb stays in the infinitive."
+   },
+   {
+    "s": "Marie a regardé le soleil ___ derrière la montagne.",
+    "a": "disparaître",
+    "o": [
+     "disparu",
+     "disparaître",
+     "disparaissait",
+     "disparaît"
+    ],
+    "en": "Marie watched the sun disappear behind the mountain.",
+    "why": "After regarder plus the object, the second verb stays in the infinitive."
    }
   ],
   "voyelle-liaison-ecrite": [
@@ -11434,6 +13079,42 @@
     ],
     "en": "In autumn, it's a beautiful tree.",
     "why": "Before a masculine noun starting with a vowel, beau becomes bel."
+   },
+   {
+    "s": "Ma sœur a acheté ___ ancienne maison près de la mer.",
+    "a": "cette",
+    "o": [
+     "cet",
+     "cette",
+     "ces",
+     "ce"
+    ],
+    "en": "My sister bought this old house near the sea.",
+    "why": "Cette stays feminine before a vowel; only masculine ce becomes cet."
+   },
+   {
+    "s": "Mon frère habite dans un ___ appartement depuis janvier.",
+    "a": "nouvel",
+    "o": [
+     "nouvelles",
+     "nouvelle",
+     "nouveau",
+     "nouvel"
+    ],
+    "en": "My brother has lived in a new flat since January.",
+    "why": "Before a masculine noun starting with a vowel, nouveau becomes nouvel."
+   },
+   {
+    "s": "Elle a mis ___ écharpe rouge parce qu'il faisait froid.",
+    "a": "son",
+    "o": [
+     "son",
+     "cet",
+     "sa",
+     "ses"
+    ],
+    "en": "She put on her red scarf because it was cold.",
+    "why": "Before a feminine noun starting with a vowel, sa becomes son."
    }
   ],
   "tout-tous-toutes": [
@@ -11472,6 +13153,42 @@
     ],
     "en": "After my explanation, she understood everything without any difficulty.",
     "why": "Tout is invariable when it means everything."
+   },
+   {
+    "s": "Mes cousins sont ___ venus à mon mariage, et ils ont dansé toute la nuit.",
+    "a": "tous",
+    "o": [
+     "toutes",
+     "toute",
+     "tout",
+     "tous"
+    ],
+    "en": "My cousins all came to my wedding, and they danced all night.",
+    "why": "Tous agrees with the masculine plural subject cousins."
+   },
+   {
+    "s": "Ces fleurs sont ___ pour toi, ma chérie, et elles viennent de mon jardin.",
+    "a": "toutes",
+    "o": [
+     "tous",
+     "toute",
+     "toutes",
+     "tout"
+    ],
+    "en": "These flowers are all for you, darling, and they come from my garden.",
+    "why": "Toutes agrees with the feminine plural fleurs."
+   },
+   {
+    "s": "Elle a ___ mangé, même le dessert, et elle n'a rien laissé dans son assiette.",
+    "a": "tout",
+    "o": [
+     "toute",
+     "tous",
+     "tout",
+     "toutes"
+    ],
+    "en": "She ate everything, even the dessert, and left nothing on her plate.",
+    "why": "Tout is invariable as a pronoun meaning everything."
    }
   ],
   "subj-after-bien-que": [
@@ -11510,6 +13227,42 @@
     ],
     "en": "Although she has a lot of experience, she was not selected.",
     "why": "Bien que requires the subjunctive, and avoir becomes ait."
+   },
+   {
+    "s": "Bien qu'il ___ froid, nous sommes sortis sans manteau.",
+    "a": "fasse",
+    "o": [
+     "fasse",
+     "faisait",
+     "fera",
+     "fait"
+    ],
+    "en": "Although it was cold, we went out without a coat.",
+    "why": "Bien que requires the subjunctive, so faire becomes fasse."
+   },
+   {
+    "s": "Quoique tu ___ raison sur ce point, il faut rester prudent.",
+    "a": "aies",
+    "o": [
+     "auras",
+     "aies",
+     "as",
+     "avais"
+    ],
+    "en": "Although you are right on this point, we must stay careful.",
+    "why": "Quoique takes the subjunctive, and avoir with tu becomes aies."
+   },
+   {
+    "s": "Bien que mes parents ___ en vacances, ils m'appellent tous les jours.",
+    "a": "soient",
+    "o": [
+     "étaient",
+     "sont",
+     "seront",
+     "soient"
+    ],
+    "en": "Although my parents are on holiday, they call me every day.",
+    "why": "Bien que is followed by the subjunctive, so être with ils becomes soient."
    }
   ],
   "subj-after-pour-que": [
@@ -11548,6 +13301,42 @@
     ],
     "en": "The school runs workshops so that the pupils make progress.",
     "why": "Afin que is followed by the subjunctive, here fassent."
+   },
+   {
+    "s": "Je vous donne les clés pour que vous ___ chez vous ce soir.",
+    "a": "soyez",
+    "o": [
+     "soyez",
+     "serez",
+     "étiez",
+     "êtes"
+    ],
+    "en": "I am giving you the keys so that you can be at home tonight.",
+    "why": "Pour que always takes the subjunctive, and the subjunctive of être here is soyez."
+   },
+   {
+    "s": "Je t'écris cette lettre afin que tu ___ la vérité avant demain.",
+    "a": "saches",
+    "o": [
+     "sais",
+     "savais",
+     "saches",
+     "sauras"
+    ],
+    "en": "I am writing you this letter so that you know the truth before tomorrow.",
+    "why": "Afin que requires the subjunctive, so savoir becomes saches."
+   },
+   {
+    "s": "Le professeur distribue des fiches afin que tous les élèves ___ le même texte.",
+    "a": "aient",
+    "o": [
+     "ont",
+     "aient",
+     "avaient",
+     "auront"
+    ],
+    "en": "The teacher hands out sheets so that all the pupils have the same text.",
+    "why": "Afin que is followed by the subjunctive, here aient from avoir."
    }
   ],
   "subj-after-avant-que": [
@@ -11586,6 +13375,42 @@
     ],
     "en": "Stay in bed until you are completely better.",
     "why": "Avant que and jusqu'à ce que take the subjunctive."
+   },
+   {
+    "s": "Prends un parapluie avant que la pluie ne ___ à tomber.",
+    "a": "commence",
+    "o": [
+     "commença",
+     "commence",
+     "commencera",
+     "commençait"
+    ],
+    "en": "Take an umbrella before the rain starts to fall.",
+    "why": "Avant que always takes the subjunctive, so commencer becomes commence."
+   },
+   {
+    "s": "Nous attendrons ici jusqu'à ce que le médecin ___ nous recevoir.",
+    "a": "puisse",
+    "o": [
+     "pouvait",
+     "puisse",
+     "peut",
+     "pourra"
+    ],
+    "en": "We will wait here until the doctor is able to see us.",
+    "why": "Jusqu'à ce que takes the subjunctive: que le médecin puisse."
+   },
+   {
+    "s": "Elle a fini son rapport avant que ses collègues ne ___ du déjeuner.",
+    "a": "reviennent",
+    "o": [
+     "revenaient",
+     "revinrent",
+     "reviennent",
+     "reviendront"
+    ],
+    "en": "She finished her report before her colleagues came back from lunch.",
+    "why": "Avant que is followed by the subjunctive, so revenir becomes reviennent."
    }
   ],
   "subj-a-moins-que-ne": [
@@ -11624,6 +13449,42 @@
     ],
     "en": "We will sign tomorrow, unless you have a better idea.",
     "why": "After à moins que the verb goes in the subjunctive, usually with an optional expletive ne."
+   },
+   {
+    "s": "Nous resterons à la maison, à moins que vous ne ___ sortir ce soir.",
+    "a": "veuillez",
+    "o": [
+     "voudrez",
+     "voulez",
+     "veuillez",
+     "vouliez"
+    ],
+    "en": "We will stay at home, unless you want to go out tonight.",
+    "why": "After à moins que the verb goes in the subjunctive, so vouloir takes veuillez."
+   },
+   {
+    "s": "J'irai à la plage demain, à moins qu'il ne ___ mauvais.",
+    "a": "fasse",
+    "o": [
+     "ferait",
+     "fera",
+     "fasse",
+     "fait"
+    ],
+    "en": "I will go to the beach tomorrow, unless the weather is bad.",
+    "why": "After à moins que the verb goes in the subjunctive, so faire takes fasse."
+   },
+   {
+    "s": "Le projet sera terminé vendredi, à moins que nous n'___ un problème.",
+    "a": "ayons",
+    "o": [
+     "aurons",
+     "avions",
+     "avons",
+     "ayons"
+    ],
+    "en": "The project will be finished on Friday, unless we run into a problem.",
+    "why": "After à moins que the verb goes in the subjunctive, so avoir takes ayons."
    }
   ],
   "subj-a-condition-que": [
@@ -11662,6 +13523,42 @@
     ],
     "en": "Provided the weather is nice tomorrow, the party will take place outside.",
     "why": "Pourvu que requires the subjunctive, and faire gives qu'il fasse."
+   },
+   {
+    "s": "Nous partirons demain, pourvu que vous ___ finir le travail ce soir.",
+    "a": "puissiez",
+    "o": [
+     "pouviez",
+     "pourrez",
+     "pouvez",
+     "puissiez"
+    ],
+    "en": "We will leave tomorrow, provided that you can finish the work tonight.",
+    "why": "Pourvu que requires the subjunctive, and pouvoir gives que vous puissiez."
+   },
+   {
+    "s": "Il accepte de nous aider à condition que nous ___ un peu de patience.",
+    "a": "ayons",
+    "o": [
+     "avions",
+     "ayons",
+     "avons",
+     "aurons"
+    ],
+    "en": "He agrees to help us provided that we have a little patience.",
+    "why": "A condition que requires the subjunctive, and avoir gives que nous ayons."
+   },
+   {
+    "s": "Je signerai ce contrat pourvu que vous me ___ la vérité sur ce projet.",
+    "a": "disiez",
+    "o": [
+     "dites",
+     "diriez",
+     "direz",
+     "disiez"
+    ],
+    "en": "I will sign this contract provided that you tell me the truth about this project.",
+    "why": "Pourvu que requires the subjunctive, and dire gives que vous disiez."
    }
   ],
   "subj-vs-ind-opinion": [
@@ -11700,6 +13597,41 @@
     ],
     "en": "He does not think she can come to the party tomorrow.",
     "why": "Ne pas croire que takes the subjunctive: elle puisse."
+   },
+   {
+    "s": "Je suis convaincu que cette méthode ___ efficace.",
+    "a": "est",
+    "o": [
+     "sois",
+     "soient",
+     "est",
+     "soit"
+    ],
+    "en": "I am convinced that this method is effective.",
+    "why": "Certainty verbs like être convaincu que take the indicative: est."
+   },
+   {
+    "s": "Je doute qu'ils ___ à temps pour le début du film.",
+    "a": "arrivent",
+    "o": [
+     "arriveront",
+     "arrivent",
+     "arrivaient"
+    ],
+    "en": "I doubt that they will arrive in time for the start of the film.",
+    "why": "Douter que expresses doubt and takes the subjunctive: ils arrivent."
+   },
+   {
+    "s": "Nous ne pensons pas que cette réforme ___ vraiment du bien aux élèves.",
+    "a": "fasse",
+    "o": [
+     "fasse",
+     "fait",
+     "faisait",
+     "fera"
+    ],
+    "en": "We do not think this reform really does the pupils any good.",
+    "why": "Ne pas penser que takes the subjunctive: elle fasse."
    }
   ],
   "subj-emotion-doubt": [
@@ -11738,6 +13670,42 @@
     ],
     "en": "I doubt that Marc has the courage to talk to her.",
     "why": "Douter que takes the subjunctive: ait."
+   },
+   {
+    "s": "Je suis content que vous ___ venir à notre fête samedi.",
+    "a": "puissiez",
+    "o": [
+     "pouviez",
+     "puissiez",
+     "pouvez",
+     "pourrez"
+    ],
+    "en": "I am glad that you can come to our party on Saturday.",
+    "why": "Emotion after content que takes the subjunctive: puissiez."
+   },
+   {
+    "s": "Il est essentiel que les élèves ___ leurs devoirs chaque soir.",
+    "a": "fassent",
+    "o": [
+     "feront",
+     "font",
+     "faisaient",
+     "fassent"
+    ],
+    "en": "It is essential that the pupils do their homework every evening.",
+    "why": "Il est essentiel que takes the subjunctive: fassent."
+   },
+   {
+    "s": "Nous regrettons que la réunion ___ annulée à la dernière minute.",
+    "a": "soit",
+    "o": [
+     "était",
+     "sera",
+     "est",
+     "soit"
+    ],
+    "en": "We regret that the meeting was cancelled at the last minute.",
+    "why": "Regretter que expresses a feeling and takes the subjunctive: soit."
    }
   ],
   "subj-irregular-forms": [
@@ -11776,6 +13744,42 @@
     ],
     "en": "It is essential that you know the truth.",
     "why": "Il est essentiel que takes the subjunctive; savoir gives que vous sachiez."
+   },
+   {
+    "s": "Il faut que je ___ ce rapport avant lundi.",
+    "a": "fasse",
+    "o": [
+     "fasse",
+     "fais",
+     "faisais",
+     "ferai"
+    ],
+    "en": "I have to do this report before Monday.",
+    "why": "Il faut que takes the subjunctive; faire gives que je fasse."
+   },
+   {
+    "s": "Il est possible que nous ___ venir demain.",
+    "a": "puissions",
+    "o": [
+     "puissions",
+     "pourrons",
+     "pouvions",
+     "pouvons"
+    ],
+    "en": "It is possible that we can come tomorrow.",
+    "why": "Il est possible que takes the subjunctive; pouvoir gives que nous puissions."
+   },
+   {
+    "s": "Il est temps que les enfants ___ au lit.",
+    "a": "aillent",
+    "o": [
+     "aillent",
+     "iront",
+     "allaient",
+     "vont"
+    ],
+    "en": "It is time for the children to go to bed.",
+    "why": "Il est temps que takes the subjunctive; aller gives qu'ils aillent."
    }
   ],
   "subj-passe": [
@@ -11814,6 +13818,42 @@
     ],
     "en": "It is possible that they received the message yesterday.",
     "why": "Il est possible que triggers the subjunctive: aient plus participle."
+   },
+   {
+    "s": "Je doute qu'ils ___ compris les consignes avant l'examen.",
+    "a": "aient",
+    "o": [
+     "avaient",
+     "soient",
+     "aient",
+     "ont"
+    ],
+    "en": "I doubt that they understood the instructions before the exam.",
+    "why": "Douter que takes the past subjunctive: aient + participle."
+   },
+   {
+    "s": "Nous regrettons que le directeur ne soit pas ___ à la réunion hier.",
+    "a": "venu",
+    "o": [
+     "venant",
+     "venir",
+     "vienne",
+     "venu"
+    ],
+    "en": "We regret that the director did not come to the meeting yesterday.",
+    "why": "The past subjunctive of venir is soit venu: subjunctive of être + participle."
+   },
+   {
+    "s": "Quoiqu'elle ___ partie sans prévenir, personne ne lui en veut.",
+    "a": "soit",
+    "o": [
+     "était",
+     "soit",
+     "est",
+     "sera"
+    ],
+    "en": "Although she left without warning, nobody holds it against her.",
+    "why": "Quoique requires the subjunctive; partir uses être, so soit partie."
    }
   ],
   "subj-vs-infinitive": [
@@ -11852,6 +13892,42 @@
     ],
     "en": "My mother hopes that I will become a doctor one day.",
     "why": "Souhaiter que with a different subject takes the subjunctive: devienne."
+   },
+   {
+    "s": "Nous voulons ___ à la mer cet été avec toute la famille.",
+    "a": "aller",
+    "o": [
+     "aller",
+     "irons",
+     "allons",
+     "allions"
+    ],
+    "en": "We want to go to the seaside this summer with the whole family.",
+    "why": "With the same subject, vouloir takes an infinitive: nous voulons aller."
+   },
+   {
+    "s": "Il faut que tu ___ ton passeport avant de partir à l'étranger.",
+    "a": "renouvelles",
+    "o": [
+     "renouvelles",
+     "renouveler",
+     "renouvelais",
+     "renouvelleras"
+    ],
+    "en": "You must renew your passport before going abroad.",
+    "why": "Il faut que is followed by the subjunctive: que tu renouvelles."
+   },
+   {
+    "s": "Elle est contente que son fils ___ enfin son permis de conduire.",
+    "a": "obtienne",
+    "o": [
+     "obtienne",
+     "obtiendra",
+     "obtenir",
+     "obtient"
+    ],
+    "en": "She is pleased that her son is finally getting his driving licence.",
+    "why": "Expressions of feeling plus que with a new subject take the subjunctive: obtienne."
    }
   ],
   "subj-superlative-relative": [
@@ -11890,6 +13966,42 @@
     ],
     "en": "He is the first athlete from his country to win this medal.",
     "why": "After le premier the relative clause takes the subjunctive: qui obtienne."
+   },
+   {
+    "s": "C'est le plus beau film que j'___ jamais vu.",
+    "a": "aie",
+    "o": [
+     "aie",
+     "ait",
+     "aurai",
+     "aurais"
+    ],
+    "en": "It is the most beautiful film I have ever seen.",
+    "why": "After a superlative the relative clause takes the subjunctive: que j'aie vu."
+   },
+   {
+    "s": "C'est la plus belle ville que nous ___ visitée.",
+    "a": "ayons",
+    "o": [
+     "avons",
+     "avions",
+     "aurons",
+     "ayons"
+    ],
+    "en": "It is the most beautiful city we have visited.",
+    "why": "After a superlative the relative clause takes the subjunctive: que nous ayons."
+   },
+   {
+    "s": "Voilà le meilleur gâteau que j'___ jamais mangé.",
+    "a": "aie",
+    "o": [
+     "aurai",
+     "avais",
+     "ai",
+     "aie"
+    ],
+    "en": "This is the best cake I have ever eaten.",
+    "why": "After a superlative the relative clause takes the subjunctive: que j'aie."
    }
   ],
   "subj-relative-search": [
@@ -11928,6 +14040,42 @@
     ],
     "en": "She would like to find a house that has a big garden.",
     "why": "A relative clause describing something sought takes the subjunctive, here ait."
+   },
+   {
+    "s": "Il n'y a personne dans ce bureau qui ___ ce logiciel.",
+    "a": "connaisse",
+    "o": [
+     "connaissant",
+     "connaissait",
+     "connaître",
+     "connaisse"
+    ],
+    "en": "There is nobody in this office who knows this software.",
+    "why": "After a negative antecedent like personne, the relative clause takes the subjunctive."
+   },
+   {
+    "s": "Elle cherche un appartement qui ___ calme et proche du métro.",
+    "a": "soit",
+    "o": [
+     "sera",
+     "était",
+     "est",
+     "soit"
+    ],
+    "en": "She is looking for a flat that is quiet and close to the metro.",
+    "why": "A sought-after, not yet found thing calls for the subjunctive in the relative clause."
+   },
+   {
+    "s": "Je ne connais aucun boulanger qui ___ du pain aussi bon.",
+    "a": "fasse",
+    "o": [
+     "faisait",
+     "faire",
+     "fasse",
+     "faisant"
+    ],
+    "en": "I do not know any baker who makes such good bread.",
+    "why": "Aucun in a negative sentence triggers the subjunctive in the relative clause."
    }
   ],
   "cond-passe-news": [
@@ -11966,6 +14114,42 @@
     ],
     "en": "According to the radio, two people were reportedly injured last night in the accident.",
     "why": "The conditional seraient with a plural subject reports unconfirmed news."
+   },
+   {
+    "s": "Selon certains témoins, le suspect ___ pris la fuite en voiture.",
+    "a": "aurait",
+    "o": [
+     "ait",
+     "aurait",
+     "auraient",
+     "aurais"
+    ],
+    "en": "According to some witnesses, the suspect reportedly fled by car.",
+    "why": "The past conditional with aurait reports unconfirmed facts: aurait pris."
+   },
+   {
+    "s": "Selon des informations non confirmées, le président ___ arrivé hier soir à Pékin.",
+    "a": "serait",
+    "o": [
+     "soit",
+     "sera",
+     "seraient",
+     "serait"
+    ],
+    "en": "According to unconfirmed reports, the president reportedly arrived in Beijing last night.",
+    "why": "The past conditional with serait presents news as unverified, with a verb of movement."
+   },
+   {
+    "s": "Selon la presse, les deux pays ___ signé un accord secret hier soir.",
+    "a": "auraient",
+    "o": [
+     "aient",
+     "auraient",
+     "aurait",
+     "auront"
+    ],
+    "en": "According to the press, the two countries reportedly signed a secret agreement last night.",
+    "why": "The auxiliary agrees with the plural subject: auraient signé reports an unconfirmed fact."
    }
   ],
   "si-plus-que-parfait": [
@@ -12004,6 +14188,42 @@
     ],
     "en": "If you had followed my advice, you would not have made this mistake.",
     "why": "In an unreal past condition, si takes the plus-que-parfait and the main clause takes the conditionnel passé."
+   },
+   {
+    "s": "Si elle avait su la vérité, elle ___ partie plus tôt.",
+    "a": "serait",
+    "o": [
+     "serais",
+     "sera",
+     "était",
+     "serait"
+    ],
+    "en": "If she had known the truth, she would have left earlier.",
+    "why": "In an unreal past condition, the main clause takes the conditionnel passé, here serait partie."
+   },
+   {
+    "s": "Si j'___ eu plus de temps, j'aurais visité le musée.",
+    "a": "avais",
+    "o": [
+     "avais",
+     "aurais",
+     "aie",
+     "ai"
+    ],
+    "en": "If I had had more time, I would have visited the museum.",
+    "why": "In an unreal past condition, si takes the plus-que-parfait, so avoir takes avais."
+   },
+   {
+    "s": "Si les ouvriers avaient travaillé plus vite, ils ___ fini avant l'hiver.",
+    "a": "auraient",
+    "o": [
+     "auraient",
+     "ont",
+     "auront",
+     "avaient"
+    ],
+    "en": "If the workers had worked faster, they would have finished before winter.",
+    "why": "In an unreal past condition, the main clause takes the conditionnel passé, here auraient fini."
    }
   ],
   "si-mixed-conditions": [
@@ -12042,6 +14262,42 @@
     ],
     "en": "If we had saved better, we could buy a house now.",
     "why": "The unreal past condition with a present result takes the conditional: nous pourrions."
+   },
+   {
+    "s": "Si elle parlait mieux anglais, elle ___ ce poste l'année dernière.",
+    "a": "aurait obtenu",
+    "o": [
+     "avait obtenu",
+     "aurait obtenu",
+     "serait obtenu",
+     "a obtenu"
+    ],
+    "en": "If she spoke better English, she would have got this job last year.",
+    "why": "A present condition with a past result takes the past conditional: aurait obtenu."
+   },
+   {
+    "s": "Si je n'étais pas aussi timide, je lui ___ la vérité hier soir.",
+    "a": "aurais dit",
+    "o": [
+     "aurais dit",
+     "serais dit",
+     "avais dit",
+     "ai dit"
+    ],
+    "en": "If I were not so shy, I would have told him the truth last night.",
+    "why": "Si plus the imperfect with a past result takes the past conditional: aurais dit."
+   },
+   {
+    "s": "Si tu avais écouté le médecin, tu ___ en pleine forme aujourd'hui.",
+    "a": "serais",
+    "o": [
+     "serais",
+     "serions",
+     "seras",
+     "étais"
+    ],
+    "en": "If you had listened to the doctor, you would be in top shape today.",
+    "why": "A past condition with a present result takes the present conditional: tu serais."
    }
   ],
   "hypothese-au-cas-ou": [
@@ -12080,6 +14336,42 @@
     ],
     "en": "In case tomorrow's flight is cancelled, call us.",
     "why": "Au cas où is followed by the conditional: serait."
+   },
+   {
+    "s": "Je viendrai à la fête, à condition que tu ___ me chercher à la gare.",
+    "a": "viennes",
+    "o": [
+     "viennes",
+     "venais",
+     "viens",
+     "viendras"
+    ],
+    "en": "I will come to the party, provided you come and pick me up at the station.",
+    "why": "À condition que takes the subjunctive: tu viennes."
+   },
+   {
+    "s": "Nous irons au marché dimanche, à moins qu'il ne ___ à verse.",
+    "a": "pleuve",
+    "o": [
+     "pleut",
+     "pleuvra",
+     "pleuvait",
+     "pleuve"
+    ],
+    "en": "We will go to the market on Sunday unless it pours with rain.",
+    "why": "À moins que takes the subjunctive: il pleuve."
+   },
+   {
+    "s": "Dans l'hypothèse où nous ___ le contrat, il faudrait embaucher dix personnes.",
+    "a": "signerions",
+    "o": [
+     "signons",
+     "signiez",
+     "signassions",
+     "signerions"
+    ],
+    "en": "If we were to sign the contract, we would need to hire ten people.",
+    "why": "Dans l'hypothèse où is followed by the conditional: nous signerions."
    }
   ],
   "apres-que-indicatif": [
@@ -12118,6 +14410,42 @@
     ],
     "en": "After she finished the report, she sent the email.",
     "why": "Après que takes the indicative, so she has finished: a fini."
+   },
+   {
+    "s": "Après que nous ___ dîné, nous sommes allés au cinéma.",
+    "a": "avons",
+    "o": [
+     "avons",
+     "aurons",
+     "ayons",
+     "aurions"
+    ],
+    "en": "After we had dined, we went to the cinema.",
+    "why": "Après que takes the indicative, here the passé composé: avons dîné."
+   },
+   {
+    "s": "Après que la pluie ___ cessé, les enfants sont sortis jouer.",
+    "a": "a",
+    "o": [
+     "a",
+     "aura",
+     "aurait",
+     "ait"
+    ],
+    "en": "After the rain stopped, the children went out to play.",
+    "why": "Après que takes the indicative, so the rain has stopped: a cessé."
+   },
+   {
+    "s": "Après que tu ___ arrivé, nous commencerons la réunion.",
+    "a": "seras",
+    "o": [
+     "sois",
+     "serais",
+     "étais",
+     "seras"
+    ],
+    "en": "After you have arrived, we will start the meeting.",
+    "why": "Après que takes the indicative, here the futur antérieur: seras arrivé."
    }
   ],
   "concordance-des-temps": [
@@ -12156,6 +14484,42 @@
     ],
     "en": "She hoped we had not taken the wrong road.",
     "why": "After a past main verb, the earlier action takes the plus-que-parfait or imparfait."
+   },
+   {
+    "s": "Elle m'a promis qu'elle ___ me voir le lendemain.",
+    "a": "viendrait",
+    "o": [
+     "viendrais",
+     "vient",
+     "viendrait",
+     "viendra"
+    ],
+    "en": "She promised me that she would come and see me the next day.",
+    "why": "After a past main verb, a future in the past takes the conditionnel."
+   },
+   {
+    "s": "Hier, j'ai appris que mon cousin ___ son travail la semaine précédente.",
+    "a": "avait perdu",
+    "o": [
+     "a perdu",
+     "avait perdu",
+     "aura perdu",
+     "ait perdu"
+    ],
+    "en": "Yesterday I learned that my cousin had lost his job the week before.",
+    "why": "After a past main verb, an earlier action takes the plus-que-parfait."
+   },
+   {
+    "s": "Elle a compris que son frère lui ___ depuis des années.",
+    "a": "mentait",
+    "o": [
+     "ment",
+     "mentait",
+     "mentira",
+     "mente"
+    ],
+    "en": "She realised that her brother had been lying to her for years.",
+    "why": "After a past main verb, an ongoing situation takes the imparfait."
    }
   ],
   "discours-indirect-passe": [
@@ -12193,6 +14557,42 @@
     ],
     "en": "He answered that he had never lied to his parents before that day.",
     "why": "After a past reporting verb, the passé composé becomes the plus-que-parfait."
+   },
+   {
+    "s": "Elle m'a avoué qu'elle ___ peur du noir quand elle était petite.",
+    "a": "avait",
+    "o": [
+     "avait",
+     "ait",
+     "aura",
+     "a"
+    ],
+    "en": "She admitted to me that she was afraid of the dark when she was little.",
+    "why": "After a past reporting verb, the present becomes the imparfait: avait."
+   },
+   {
+    "s": "Mon père m'a dit qu'il ___ me chercher à la gare le soir même.",
+    "a": "viendrait",
+    "o": [
+     "vient",
+     "viendrais",
+     "viendra",
+     "viendrait"
+    ],
+    "en": "My father told me he would come and pick me up at the station that same evening.",
+    "why": "In reported speech in the past, the future becomes the conditional: viendrait."
+   },
+   {
+    "s": "Il m'a assuré qu'il ___ ma lettre la veille.",
+    "a": "avait reçu",
+    "o": [
+     "a reçu",
+     "aurait reçu",
+     "avait reçu",
+     "aura reçu"
+    ],
+    "en": "He assured me that he had received my letter the day before.",
+    "why": "A past action reported in the past uses the plus-que-parfait: avait reçu."
    }
   ],
   "discours-indirect-questions": [
@@ -12228,6 +14628,41 @@
     ],
     "en": "The teacher asked us whether we had understood the lesson.",
     "why": "A yes/no question in indirect speech is introduced by si."
+   },
+   {
+    "s": "Elle voulait savoir ___ avait pris son stylo sur le bureau.",
+    "a": "qui",
+    "o": [
+     "quoi",
+     "qui",
+     "où",
+     "que"
+    ],
+    "en": "She wanted to know who had taken her pen from the desk.",
+    "why": "Qui stays qui in indirect speech when it is the subject asking about a person."
+   },
+   {
+    "s": "Mon père m'a demandé ___ j'étais rentré si tard hier soir.",
+    "a": "pourquoi",
+    "o": [
+     "quoi",
+     "qui",
+     "pourquoi",
+     "que"
+    ],
+    "en": "My father asked me why I had come home so late last night.",
+    "why": "Interrogative adverbs such as pourquoi stay unchanged in indirect questions."
+   },
+   {
+    "s": "Le policier a demandé au témoin ___ le voisin avait vu cette nuit-là.",
+    "a": "ce que",
+    "o": [
+     "ce dont",
+     "ce qui",
+     "ce que"
+    ],
+    "en": "The policeman asked the witness what the neighbour had seen that night.",
+    "why": "Ce que replaces a direct object in indirect speech, and le voisin is the subject."
    }
   ],
   "discours-indirect-ordres": [
@@ -12266,6 +14701,42 @@
     ],
     "en": "Before leaving, he told us not to touch the cables.",
     "why": "A negative reported command uses de ne pas plus infinitive."
+   },
+   {
+    "s": "Le professeur a ordonné aux élèves ___ se taire.",
+    "a": "de",
+    "o": [
+     "de",
+     "à",
+     "pour",
+     "que"
+    ],
+    "en": "The teacher ordered the pupils to be quiet.",
+    "why": "Ordonner à quelqu'un de plus infinitive reports a command."
+   },
+   {
+    "s": "Le directeur a exigé que nous ___ le rapport avant lundi.",
+    "a": "rendions",
+    "o": [
+     "rendions",
+     "rendrions",
+     "rendrons",
+     "rendons"
+    ],
+    "en": "The director demanded that we hand in the report before Monday.",
+    "why": "Exiger que requires the subjunctive, so rendre with nous becomes rendions."
+   },
+   {
+    "s": "Le médecin m'a conseillé de ___ reposer davantage.",
+    "a": "me",
+    "o": [
+     "te",
+     "se",
+     "nous",
+     "me"
+    ],
+    "en": "The doctor advised me to rest more.",
+    "why": "The reflexive pronoun must match the person reported, here me for je."
    }
   ],
   "accord-participe-cod-avant": [
@@ -12304,6 +14775,42 @@
     ],
     "en": "The mistakes he made are not serious.",
     "why": "The participle agrees with the preceding object que, here feminine plural."
+   },
+   {
+    "s": "Les fleurs que tu m'as ___ sont magnifiques.",
+    "a": "offertes",
+    "o": [
+     "offerts",
+     "offert",
+     "offerte",
+     "offertes"
+    ],
+    "en": "The flowers you gave me are magnificent.",
+    "why": "The participle agrees with the preceding direct object les fleurs, feminine plural."
+   },
+   {
+    "s": "Voici la clé que j'ai ___ dans le tiroir de la cuisine.",
+    "a": "trouvée",
+    "o": [
+     "trouvés",
+     "trouvée",
+     "trouvé",
+     "trouvées"
+    ],
+    "en": "Here is the key that I found in the kitchen drawer.",
+    "why": "The relative que stands for la clé, so the participle takes feminine singular."
+   },
+   {
+    "s": "Combien de photos as-tu ___ pendant ton voyage en Italie ?",
+    "a": "prises",
+    "o": [
+     "prendre",
+     "pris",
+     "prise",
+     "prises"
+    ],
+    "en": "How many photos did you take during your trip to Italy?",
+    "why": "The preceding direct object combien de photos makes the participle feminine plural."
    }
   ],
   "accord-participe-pronominaux": [
@@ -12342,6 +14849,42 @@
     ],
     "en": "They sent each other messages all evening.",
     "why": "Se is an indirect object and des messages follows, so the participle stays invariable."
+   },
+   {
+    "s": "Marie et Sophie se sont ___ la main avant la réunion.",
+    "a": "serré",
+    "o": [
+     "serré",
+     "serrées",
+     "serrés",
+     "serrée"
+    ],
+    "en": "Marie and Sophie shook hands before the meeting.",
+    "why": "The participle stays invariable because the direct object la main follows the verb."
+   },
+   {
+    "s": "Ma sœur s'est ___ en tombant du vélo hier après-midi.",
+    "a": "blessée",
+    "o": [
+     "blessées",
+     "blessée",
+     "blessés",
+     "blessé"
+    ],
+    "en": "My sister hurt herself falling off her bike yesterday afternoon.",
+    "why": "The reflexive pronoun is the direct object, so the participle agrees with the feminine subject."
+   },
+   {
+    "s": "Les petits garçons se sont ___ au bord de la rivière jusqu'à la nuit.",
+    "a": "amusés",
+    "o": [
+     "amusées",
+     "amusé",
+     "amusée",
+     "amusés"
+    ],
+    "en": "The little boys had fun by the river until nightfall.",
+    "why": "With s'amuser the pronoun is a direct object, so the participle agrees with the masculine plural subject."
    }
   ],
   "participe-present-gerondif": [
@@ -12379,6 +14922,42 @@
      "jouant"
     ],
     "en": "The children playing in the garden found a treasure.",
+    "why": "The invariable present participle replaces a relative clause and ends in -ant."
+   },
+   {
+    "s": "Nous avons appris la nouvelle en ___ la radio ce matin.",
+    "a": "écoutant",
+    "o": [
+     "écoute",
+     "écoutant",
+     "écouter",
+     "écouté"
+    ],
+    "en": "We heard the news while listening to the radio this morning.",
+    "why": "The gerund is en plus the present participle, ending in -ant."
+   },
+   {
+    "s": "C'est une histoire ___ qui fait pleurer tous les spectateurs.",
+    "a": "touchante",
+    "o": [
+     "touchant",
+     "touchantes",
+     "touchante",
+     "touchants"
+    ],
+    "en": "It is a touching story that makes all the spectators cry.",
+    "why": "The verbal adjective agrees with histoire, feminine singular, giving touchante."
+   },
+   {
+    "s": "Les gens ___ près de la gare entendent les trains toute la nuit.",
+    "a": "habitant",
+    "o": [
+     "habiter",
+     "habitants",
+     "habitant",
+     "habitent"
+    ],
+    "en": "People living near the station hear the trains all night.",
     "why": "The invariable present participle replaces a relative clause and ends in -ant."
    }
   ],
@@ -12418,6 +14997,42 @@
     ],
     "en": "The results were announced by the jury last week.",
     "why": "The passive is être plus the participle, which agrees with les résultats."
+   },
+   {
+    "s": "Ce modèle ___ très bien dans les magasins depuis un mois.",
+    "a": "se vend",
+    "o": [
+     "se vend",
+     "se vendait",
+     "se vendent",
+     "s'est vendu"
+    ],
+    "en": "This model has been selling very well in the shops for a month.",
+    "why": "The pronominal form se vendre expresses what normally happens to a product in place of the passive."
+   },
+   {
+    "s": "La porte ___ par un courant d'air pendant la nuit.",
+    "a": "a été fermée",
+    "o": [
+     "a été fermé",
+     "ont été fermée",
+     "a été fermée",
+     "est été fermée"
+    ],
+    "en": "The door was shut by a draught during the night.",
+    "why": "The passive is être plus the participle, which agrees with la porte, so fermée."
+   },
+   {
+    "s": "En Espagne, les repas ___ souvent après vingt et une heures.",
+    "a": "se prennent",
+    "o": [
+     "s'est pris",
+     "se prennent",
+     "se prenait",
+     "se prend"
+    ],
+    "en": "In Spain, meals are often eaten after nine in the evening.",
+    "why": "The pronominal verb agrees with its plural subject les repas and replaces the passive."
    }
   ],
   "causatif-faire-laisser": [
@@ -12456,6 +15071,42 @@
     ],
     "en": "This sad film made me cry for an hour.",
     "why": "The passé composé of faire plus an infinitive is a fait pleurer."
+   },
+   {
+    "s": "Elle s'est fait ___ un beau manteau par un tailleur de Lyon.",
+    "a": "faire",
+    "o": [
+     "faire",
+     "faite",
+     "fait",
+     "faisant"
+    ],
+    "en": "She had a beautiful coat made by a tailor in Lyon.",
+    "why": "Se faire plus an infinitive expresses having something done: se faire faire."
+   },
+   {
+    "s": "Nous allons faire ___ un plombier pour réparer la fuite.",
+    "a": "venir",
+    "o": [
+     "venu",
+     "venir",
+     "venue",
+     "venant"
+    ],
+    "en": "We are going to send for a plumber to repair the leak.",
+    "why": "Faire is followed directly by an infinitive: faire venir."
+   },
+   {
+    "s": "Laisse-moi ___ ma phrase, s'il te plaît !",
+    "a": "finir",
+    "o": [
+     "finie",
+     "finissant",
+     "finir",
+     "fini"
+    ],
+    "en": "Let me finish my sentence, please!",
+    "why": "Laisser is followed directly by an infinitive: laisse-moi finir."
    }
   ],
   "pronoms-relatifs-composes": [
@@ -12494,6 +15145,42 @@
     ],
     "en": "It is a problem to which I have not yet found a solution.",
     "why": "Solution à calls for à plus lequel, contracted to auquel."
+   },
+   {
+    "s": "Le stylo avec ___ elle écrit coûte très cher.",
+    "a": "lequel",
+    "o": [
+     "lesquelles",
+     "lequel",
+     "lesquels",
+     "laquelle"
+    ],
+    "en": "The pen with which she writes is very expensive.",
+    "why": "After avec and a masculine singular noun, take lequel."
+   },
+   {
+    "s": "Ce sont des raisons pour ___ je refuse cette offre.",
+    "a": "lesquelles",
+    "o": [
+     "lequel",
+     "lesquels",
+     "laquelle",
+     "lesquelles"
+    ],
+    "en": "These are the reasons for which I refuse this offer.",
+    "why": "After pour and a feminine plural noun, take lesquelles."
+   },
+   {
+    "s": "Voici la réunion à ___ tout le monde doit assister demain.",
+    "a": "laquelle",
+    "o": [
+     "laquelle",
+     "lesquelles",
+     "duquel",
+     "lequel"
+    ],
+    "en": "Here is the meeting that everyone must attend tomorrow.",
+    "why": "Assister à plus a feminine noun calls for à laquelle."
    }
   ],
   "pronom-relatif-dont": [
@@ -12532,6 +15219,42 @@
     ],
     "en": "She has three children, two of whom live abroad.",
     "why": "Dont expresses a part of a group, with deux as the partitive."
+   },
+   {
+    "s": "Voici le livre ___ je t'ai parlé hier.",
+    "a": "dont",
+    "o": [
+     "lequel",
+     "où",
+     "que",
+     "dont"
+    ],
+    "en": "Here is the book I told you about yesterday.",
+    "why": "Parler de requires dont as the relative pronoun."
+   },
+   {
+    "s": "Il y a plusieurs raisons, ___ la plus importante est le prix.",
+    "a": "dont",
+    "o": [
+     "lesquelles",
+     "que",
+     "dont",
+     "qui"
+    ],
+    "en": "There are several reasons, the most important of which is the price.",
+    "why": "Dont introduces the whole group from which one part is singled out."
+   },
+   {
+    "s": "Le film ___ elle se souvient s'appelle Casablanca.",
+    "a": "dont",
+    "o": [
+     "où",
+     "dont",
+     "qui",
+     "que"
+    ],
+    "en": "The film she remembers is called Casablanca.",
+    "why": "Se souvenir de requires dont as the relative pronoun."
    }
   ],
   "ce-qui-ce-que-ce-dont": [
@@ -12568,6 +15291,39 @@
     ],
     "en": "I do not know what he is really interested in.",
     "why": "S'intéresser takes à, so the pronoun is ce à quoi."
+   },
+   {
+    "s": "Raconte-moi ___ tu as vu pendant ton voyage en Italie.",
+    "a": "ce que",
+    "o": [
+     "ce dont",
+     "ce qui",
+     "ce que"
+    ],
+    "en": "Tell me what you saw during your trip to Italy.",
+    "why": "Ce que introduces a direct object: tu as vu quelque chose."
+   },
+   {
+    "s": "Je comprends mal ___ s'est passé hier soir dans le bureau.",
+    "a": "ce qui",
+    "o": [
+     "ce que",
+     "ce qui",
+     "ce dont"
+    ],
+    "en": "I do not really understand what happened last night in the office.",
+    "why": "Ce qui is the subject of the clause: quelque chose s'est passé."
+   },
+   {
+    "s": "Voilà ___ nous avons absolument besoin pour finir ce travail.",
+    "a": "ce dont",
+    "o": [
+     "ce dont",
+     "ce que",
+     "ce qui"
+    ],
+    "en": "That is what we absolutely need to finish this work.",
+    "why": "Avoir besoin de requires ce dont as the relative pronoun."
    }
   ],
   "pronoms-doubles-ordre": [
@@ -12605,6 +15361,41 @@
     ],
     "en": "Did you talk to Paul about your project? Yes, I talked to him about it.",
     "why": "Lui precedes en, and lui replaces à Paul."
+   },
+   {
+    "s": "Ces fleurs ? Je ___ ai offertes à ma mère hier.",
+    "a": "les lui",
+    "o": [
+     "leur les",
+     "les leur",
+     "les lui",
+     "lui les"
+    ],
+    "en": "These flowers? I gave them to my mother yesterday.",
+    "why": "The direct pronoun les comes before the indirect lui in the third person."
+   },
+   {
+    "s": "Ces photos ? Montre-___ aux invités, ils seront ravis.",
+    "a": "les-leur",
+    "o": [
+     "leur-les",
+     "les-lui",
+     "les-leur"
+    ],
+    "en": "These photos? Show them to the guests, they will be delighted.",
+    "why": "In a positive command the direct pronoun comes first, and leur stands for plural people."
+   },
+   {
+    "s": "Des bonbons ? Je ___ donne trois chaque dimanche à mes neveux.",
+    "a": "leur en",
+    "o": [
+     "lui en",
+     "leur y",
+     "en leur",
+     "leur en"
+    ],
+    "en": "Sweets? I give them three every Sunday, my nephews.",
+    "why": "Leur replaces plural people and goes before en, which stands for the sweets."
    }
   ],
   "pronoms-y-en-avances": [
@@ -12643,6 +15434,42 @@
     ],
     "en": "Do you want some cherries? Yes, give me a kilo of them.",
     "why": "En replaces des cerises and attaches after the imperative: donnez-m'en."
+   },
+   {
+    "s": "Il y a du pain ? Oui, il y ___ a encore.",
+    "a": "en",
+    "o": [
+     "en",
+     "lui",
+     "y",
+     "le"
+    ],
+    "en": "Is there any bread? Yes, there is still some.",
+    "why": "En replaces a partitive noun, and it comes right before the verb: il y en a."
+   },
+   {
+    "s": "Tu es déjà allé en Italie ? Oui, j'___ suis allé deux fois.",
+    "a": "y",
+    "o": [
+     "en",
+     "y",
+     "lui",
+     "la"
+    ],
+    "en": "Have you already been to Italy? Yes, I have been there twice.",
+    "why": "Y replaces a place, so en Italie becomes j'y suis allé."
+   },
+   {
+    "s": "Tu as besoin de ces documents ? Oui, j'___ ai besoin pour demain.",
+    "a": "en",
+    "o": [
+     "lui",
+     "y",
+     "les",
+     "en"
+    ],
+    "en": "Do you need these documents? Yes, I need them by tomorrow.",
+    "why": "Avoir besoin de takes en to replace de plus a thing."
    }
   ],
   "mise-en-relief": [
@@ -12681,6 +15508,42 @@
     ],
     "en": "It is my neighbours that I invited.",
     "why": "Que introduces an emphasised direct object in a cleft sentence."
+   },
+   {
+    "s": "C'est ton frère ___ m'a téléphoné ce matin.",
+    "a": "qui",
+    "o": [
+     "dont",
+     "qui",
+     "où",
+     "que"
+    ],
+    "en": "It is your brother who phoned me this morning.",
+    "why": "C'est ... qui highlights the subject of the verb that follows."
+   },
+   {
+    "s": "C'est grâce à ton aide ___ j'ai réussi mon examen.",
+    "a": "que",
+    "o": [
+     "où",
+     "que",
+     "qui",
+     "dont"
+    ],
+    "en": "It is thanks to your help that I passed my exam.",
+    "why": "C'est ... que highlights a complement that is not the subject."
+   },
+   {
+    "s": "C'est en été ___ ces villages sont les plus animés.",
+    "a": "que",
+    "o": [
+     "qui",
+     "dont",
+     "où",
+     "que"
+    ],
+    "en": "It is in summer that these villages are liveliest.",
+    "why": "A highlighted time expression is followed by que, not où."
    }
   ],
   "inversion-peut-etre": [
@@ -12719,6 +15582,42 @@
     ],
     "en": "She missed the train. So she arrived late.",
     "why": "Aussi meaning therefore at the start of a clause triggers inversion."
+   },
+   {
+    "s": "Il a beaucoup travaillé. Aussi ___ sa promotion.",
+    "a": "mérite-t-il",
+    "o": [
+     "méritez-vous",
+     "mérite-t-il",
+     "mérite-t-elle",
+     "méritent-ils"
+    ],
+    "en": "He worked very hard. So he deserves his promotion.",
+    "why": "Aussi at the start of a sentence, meaning so, triggers inversion of the subject pronoun."
+   },
+   {
+    "s": "Ma sœur est malade. Sans doute ___ au lit aujourd'hui.",
+    "a": "reste-t-elle",
+    "o": [
+     "reste-t-elle",
+     "reste-t-il",
+     "restent-elles",
+     "restes-tu"
+    ],
+    "en": "My sister is ill. She is probably staying in bed today.",
+    "why": "Sans doute at the start of a sentence is followed by inversion with the matching pronoun."
+   },
+   {
+    "s": "Nous avons raté le dernier bus. Peut-être ___ un taxi.",
+    "a": "prendrons-nous",
+    "o": [
+     "prendront-ils",
+     "prendrez-vous",
+     "prendrons-nous",
+     "prendrai-je"
+    ],
+    "en": "We missed the last bus. Perhaps we will take a taxi.",
+    "why": "Peut-être opening a sentence calls for inversion, and the pronoun must match the subject nous."
    }
   ],
   "ne-expletif": [
@@ -12756,6 +15655,42 @@
      "pas"
     ],
     "en": "This restaurant is better than I thought.",
+    "why": "After a comparative of inequality the expletive ne is placed before the verb."
+   },
+   {
+    "s": "Elle a peur que son frère ___ se perde en route.",
+    "a": "ne",
+    "o": [
+     "pas",
+     "ne",
+     "jamais",
+     "plus"
+    ],
+    "en": "She is afraid that her brother may get lost on the way.",
+    "why": "After verbs of fear a literary expletive ne appears before the subjunctive verb."
+   },
+   {
+    "s": "Il faut empêcher que ce problème ___ se reproduise.",
+    "a": "ne",
+    "o": [
+     "rien",
+     "jamais",
+     "pas",
+     "ne"
+    ],
+    "en": "We must prevent this problem from happening again.",
+    "why": "After empêcher que the expletive ne often appears before the subjunctive."
+   },
+   {
+    "s": "Ce film est plus drôle que nous ___ l'avions imaginé.",
+    "a": "ne",
+    "o": [
+     "ne",
+     "pas",
+     "jamais",
+     "plus"
+    ],
+    "en": "This film is funnier than we had imagined.",
     "why": "After a comparative of inequality the expletive ne is placed before the verb."
    }
   ],
@@ -12795,6 +15730,42 @@
     ],
     "en": "The first film was slow; on the other hand, the second is fast-paced.",
     "why": "En revanche introduces a contrast between two separate sentences."
+   },
+   {
+    "s": "___il soit très fatigué, il a terminé le rapport avant midi.",
+    "a": "Bien qu'",
+    "o": [
+     "Bien qu'",
+     "Parce qu'",
+     "Pour qu'",
+     "Alors qu'"
+    ],
+    "en": "Although he is very tired, he finished the report before noon.",
+    "why": "Bien que expresses concession and requires the subjunctive, here soit."
+   },
+   {
+    "s": "Elle a étudié toute la nuit ; ___, elle a échoué à l'examen.",
+    "a": "pourtant",
+    "o": [
+     "donc",
+     "pourtant",
+     "puisque",
+     "car"
+    ],
+    "en": "She studied all night; yet she failed the exam.",
+    "why": "Pourtant introduces a result that goes against what one would expect."
+   },
+   {
+    "s": "Mon frère adore les films d'action, ___ moi, je préfère les comédies.",
+    "a": "tandis que",
+    "o": [
+     "parce que",
+     "afin que",
+     "pour que",
+     "tandis que"
+    ],
+    "en": "My brother loves action films, whereas I prefer comedies.",
+    "why": "Tandis que contrasts two different people or situations."
    }
   ],
   "nominalisation": [
@@ -12833,6 +15804,42 @@
     ],
     "en": "His late arrival at the meeting surprised everyone.",
     "why": "The noun arrivée comes after the possessive son."
+   },
+   {
+    "s": "La ___ de ce bâtiment a duré presque deux ans.",
+    "a": "construction",
+    "o": [
+     "construction",
+     "constructeur",
+     "construit",
+     "construire"
+    ],
+    "en": "The construction of this building lasted almost two years.",
+    "why": "Construire becomes the feminine noun construction after the article la."
+   },
+   {
+    "s": "Sa ___ de quitter l'entreprise a étonné tous ses collègues.",
+    "a": "décision",
+    "o": [
+     "décision",
+     "décidé",
+     "décider",
+     "décidant"
+    ],
+    "en": "His decision to leave the company surprised all his colleagues.",
+    "why": "Décider becomes the noun décision after the possessive sa."
+   },
+   {
+    "s": "La ___ des meubles est prévue pour mardi matin.",
+    "a": "livraison",
+    "o": [
+     "livrer",
+     "livrant",
+     "livré",
+     "livraison"
+    ],
+    "en": "The delivery of the furniture is scheduled for Tuesday morning.",
+    "why": "Livrer becomes the noun livraison after the article la."
    }
   ],
   "tout-accord": [
@@ -12871,6 +15878,42 @@
     ],
     "en": "In this village, all the shops are closed on Sundays.",
     "why": "Magasins is masculine plural, so the determiner is tous."
+   },
+   {
+    "s": "Ma sœur est ___ à fait d'accord avec toi.",
+    "a": "tout",
+    "o": [
+     "tout",
+     "toutes",
+     "tous",
+     "toute"
+    ],
+    "en": "My sister completely agrees with you.",
+    "why": "Tout à fait is a fixed adverbial phrase and stays invariable."
+   },
+   {
+    "s": "Il a mangé ___ le gâteau avant l'arrivée des invités.",
+    "a": "tout",
+    "o": [
+     "toutes",
+     "tous",
+     "toute",
+     "tout"
+    ],
+    "en": "He ate the whole cake before the guests arrived.",
+    "why": "Gâteau is masculine singular, so the determiner is tout."
+   },
+   {
+    "s": "Nous avons visité ___ les villes de la région en été.",
+    "a": "toutes",
+    "o": [
+     "tous",
+     "toute",
+     "toutes",
+     "tout"
+    ],
+    "en": "We visited all the towns in the region in summer.",
+    "why": "Villes is feminine plural, so the determiner is toutes."
    }
   ],
   "prepositions-apres-verbes": [
@@ -12909,6 +15952,42 @@
     ],
     "en": "He distrusts his neighbours.",
     "why": "Se méfier takes the preposition de."
+   },
+   {
+    "s": "Il a renoncé ___ voyager à cause de la crise.",
+    "a": "à",
+    "o": [
+     "à",
+     "de",
+     "en",
+     "pour"
+    ],
+    "en": "He gave up travelling because of the crisis.",
+    "why": "Renoncer takes the preposition à before an infinitive."
+   },
+   {
+    "s": "Nous comptons ___ vous pour organiser la fête.",
+    "a": "sur",
+    "o": [
+     "pour",
+     "à",
+     "de",
+     "sur"
+    ],
+    "en": "We are counting on you to organise the party.",
+    "why": "Compter takes the preposition sur when it stands for relying on someone."
+   },
+   {
+    "s": "Elle rêve ___ devenir pilote depuis son enfance.",
+    "a": "de",
+    "o": [
+     "de",
+     "à",
+     "pour",
+     "en"
+    ],
+    "en": "She has dreamed of becoming a pilot since childhood.",
+    "why": "Rêver takes the preposition de before an infinitive."
    }
   ],
   "infinitif-passe": [
@@ -12947,6 +16026,42 @@
     ],
     "en": "After resting, we set off again.",
     "why": "Après être plus participle for reflexive verbs: nous reposés."
+   },
+   {
+    "s": "Après avoir ___ son café, il est parti travailler.",
+    "a": "bu",
+    "o": [
+     "bu",
+     "boire",
+     "buvant",
+     "bue"
+    ],
+    "en": "After drinking his coffee, he left for work.",
+    "why": "The past infinitive is avoir + past participle: avoir bu."
+   },
+   {
+    "s": "Elle s'est excusée après ___ répondu trop vite.",
+    "a": "avoir",
+    "o": [
+     "avait",
+     "être",
+     "avoir",
+     "ayant"
+    ],
+    "en": "She apologised after answering too quickly.",
+    "why": "Répondre takes avoir, so the past infinitive is avoir répondu."
+   },
+   {
+    "s": "Après ___ tombé dans l'escalier, le vieil homme a appelé les secours.",
+    "a": "être",
+    "o": [
+     "étant",
+     "avoir",
+     "étais",
+     "être"
+    ],
+    "en": "After falling down the stairs, the old man called for help.",
+    "why": "Tomber takes être, so the past infinitive is être tombé."
    }
   ],
   "a-regard-pronoms-lequel": [
@@ -12985,6 +16100,42 @@
     ],
     "en": "Which of these clients did you phone?",
     "why": "Téléphoner takes à, so lequel contracts to auquel."
+   },
+   {
+    "s": "Avec ___ de tes collègues travailles-tu le plus souvent ?",
+    "a": "lequel",
+    "o": [
+     "quel",
+     "lesquelles",
+     "laquelle",
+     "lequel"
+    ],
+    "en": "Which of your colleagues do you work with most often?",
+    "why": "Lequel stands for one masculine singular colleague after the preposition avec."
+   },
+   {
+    "s": "___ de ces romans parle-t-on dans cet article ?",
+    "a": "Duquel",
+    "o": [
+     "Quel",
+     "Auquel",
+     "Duquel",
+     "Lequel"
+    ],
+    "en": "Which of these novels is this article talking about?",
+    "why": "Parler de contracts with lequel into duquel, which agrees with the masculine singular."
+   },
+   {
+    "s": "À ___ de ces deux avocates as-tu confié ton dossier ?",
+    "a": "laquelle",
+    "o": [
+     "laquelle",
+     "lesquelles",
+     "lequel",
+     "quelle"
+    ],
+    "en": "Which of these two lawyers did you entrust your file to?",
+    "why": "After à, laquelle agrees with the feminine singular avocate and does not contract."
    }
   ],
   "subj-imparfait-recognition": [
@@ -13023,6 +16174,42 @@
     ],
     "en": "Although he was rich, he lived very simply.",
     "why": "Bien que takes the subjunctive, and literary past use gives fût."
+   },
+   {
+    "s": "Il fallait que nous ___ avant la nuit.",
+    "a": "partissions",
+    "o": [
+     "partissions",
+     "partiriez",
+     "partirions",
+     "partîmes"
+    ],
+    "en": "We had to leave before nightfall.",
+    "why": "Il fallait que in literary style takes the imperfect subjunctive: partissions."
+   },
+   {
+    "s": "Le maître voulait que l'élève ___ sa leçon.",
+    "a": "récitât",
+    "o": [
+     "récitât",
+     "récitait",
+     "récitera",
+     "récita"
+    ],
+    "en": "The teacher wanted the pupil to recite his lesson.",
+    "why": "Vouloir que after a past verb takes the literary imperfect subjunctive: récitât."
+   },
+   {
+    "s": "Elle craignait que les voisins n'___ la police.",
+    "a": "appelassent",
+    "o": [
+     "appelleront",
+     "appelassent",
+     "appelaient",
+     "appelèrent"
+    ],
+    "en": "She feared that the neighbours might call the police.",
+    "why": "Craindre que takes the subjunctive, here imperfect: appelassent."
    }
   ],
   "subj-concordance-temps": [
@@ -13061,6 +16248,42 @@
     ],
     "en": "I don't think she read that novel last summer.",
     "why": "Ne pas croire que takes the subjunctive, and the past form ait lu shows a past action."
+   },
+   {
+    "s": "Il est dommage que vous ___ le début du concert hier soir.",
+    "a": "ayez manqué",
+    "o": [
+     "avez manqué",
+     "aurez manqué",
+     "ayez manqué",
+     "aviez manqué"
+    ],
+    "en": "It is a pity that you missed the start of the concert last night.",
+    "why": "An earlier action after an expression of feeling needs the past subjunctive."
+   },
+   {
+    "s": "Bien qu'il ___ travaillé toute la nuit, il n'a pas fini son rapport.",
+    "a": "ait",
+    "o": [
+     "aura",
+     "ait",
+     "avait",
+     "a"
+    ],
+    "en": "Although he worked all night, he did not finish his report.",
+    "why": "Bien que takes the subjunctive, here the past subjunctive ait travaillé."
+   },
+   {
+    "s": "Elle aimerait que tu ___ à son mariage le mois prochain.",
+    "a": "viennes",
+    "o": [
+     "viens",
+     "viennes",
+     "viendras",
+     "venais"
+    ],
+    "en": "She would like you to come to her wedding next month.",
+    "why": "Verbs of wishing take the subjunctive, with a present form for a future event."
    }
   ],
   "subj-apres-superlatifs-seul": [
@@ -13099,6 +16322,42 @@
     ],
     "en": "He is the first candidate who has answered all the questions.",
     "why": "After le premier qui the subjunctive ait is used for a singular subject."
+   },
+   {
+    "s": "Il est le seul élève de la classe qui ___ lire le grec ancien.",
+    "a": "sache",
+    "o": [
+     "sachant",
+     "savoir",
+     "sache",
+     "saches"
+    ],
+    "en": "He is the only pupil in the class who can read ancient Greek.",
+    "why": "After le seul and a relative clause expressing a limit, the subjunctive sache follows."
+   },
+   {
+    "s": "C'est le plus beau paysage que nous ___ jamais vu.",
+    "a": "ayons",
+    "o": [
+     "ayons",
+     "avoir",
+     "ayant",
+     "ayez"
+    ],
+    "en": "It is the most beautiful landscape we have ever seen.",
+    "why": "A superlative followed by a relative clause calls for the subjunctive: que nous ayons vu."
+   },
+   {
+    "s": "C'est le dernier endroit où je ___ aller en vacances.",
+    "a": "veuille",
+    "o": [
+     "voulant",
+     "veuilles",
+     "veuille",
+     "vouloir"
+    ],
+    "en": "It is the last place I would want to go on holiday.",
+    "why": "Le dernier, like a superlative, triggers the subjunctive in the relative clause: où je veuille."
    }
   ],
   "subj-soit-que": [
@@ -13137,6 +16396,42 @@
     ],
     "en": "Either the train is late or they made a mistake, but they are not here.",
     "why": "Soit que is followed by the subjunctive, so avoir takes ait."
+   },
+   {
+    "s": "Soit que tu ___ raison, soit que je me trompe, nous verrons demain.",
+    "a": "aies",
+    "o": [
+     "as",
+     "avais",
+     "auras",
+     "aies"
+    ],
+    "en": "Whether you are right or I am wrong, we will see tomorrow.",
+    "why": "Soit que is followed by the subjunctive, so avoir takes aies."
+   },
+   {
+    "s": "Soit qu'il ___ très froid, soit qu'il pleuve, la plage reste vide.",
+    "a": "fasse",
+    "o": [
+     "fera",
+     "fasse",
+     "fait",
+     "faisait"
+    ],
+    "en": "Whether it is very cold or it rains, the beach stays empty.",
+    "why": "Soit que is followed by the subjunctive, so faire takes fasse."
+   },
+   {
+    "s": "Il n'a pas répondu, soit qu'il ne ___ pas la réponse, soit qu'il ait préféré se taire.",
+    "a": "sache",
+    "o": [
+     "sache",
+     "saura",
+     "savait",
+     "sait"
+    ],
+    "en": "He did not answer, either because he did not know the answer or because he preferred to keep quiet.",
+    "why": "Soit que is followed by the subjunctive, so savoir takes sache."
    }
   ],
   "subj-quelque-quel-que": [
@@ -13175,6 +16470,42 @@
     ],
     "en": "However skilful he may be, he will not succeed alone.",
     "why": "Si ... que with this concessive meaning takes the subjunctive."
+   },
+   {
+    "s": "___ que soit la raison de son départ, nous respectons sa décision.",
+    "a": "Quelle",
+    "o": [
+     "Quelles",
+     "Quel",
+     "Quelque",
+     "Quelle"
+    ],
+    "en": "Whatever the reason for his departure, we respect his decision.",
+    "why": "Quel que agrees with the subject raison, which is feminine singular."
+   },
+   {
+    "s": "Quelque ___ que soient ces épreuves, elle les surmonte avec courage.",
+    "a": "difficiles",
+    "o": [
+     "difficilement",
+     "difficile",
+     "difficultés",
+     "difficiles"
+    ],
+    "en": "However difficult these trials may be, she overcomes them with courage.",
+    "why": "Quelque followed by an adjective and que takes the subjunctive, and the adjective agrees with the subject."
+   },
+   {
+    "s": "Quels que ___ vos choix, nous les respecterons toujours.",
+    "a": "soient",
+    "o": [
+     "soient",
+     "sont",
+     "seraient",
+     "seront"
+    ],
+    "en": "Whatever your choices are, we will always respect them.",
+    "why": "Quel que is followed by the subjunctive of être, and soient agrees with the plural choix."
    }
   ],
   "subj-en-attendant-que": [
@@ -13213,6 +16544,42 @@
     ],
     "en": "She left the school without anyone seeing her at all.",
     "why": "Sans que takes the subjunctive: personne la voie."
+   },
+   {
+    "s": "Les enfants jouent dehors en attendant que le repas ___ prêt.",
+    "a": "soit",
+    "o": [
+     "est",
+     "sera",
+     "était",
+     "soit"
+    ],
+    "en": "The children are playing outside until the meal is ready.",
+    "why": "En attendant que takes the subjunctive: le repas soit."
+   },
+   {
+    "s": "Ferme la fenêtre de crainte que le bébé ne ___ froid.",
+    "a": "prenne",
+    "o": [
+     "prendra",
+     "prenne",
+     "prenait",
+     "prend"
+    ],
+    "en": "Close the window for fear that the baby will catch a cold.",
+    "why": "De crainte que takes the subjunctive: le bébé prenne."
+   },
+   {
+    "s": "Termine ton rapport avant que le directeur ne ___ de sa réunion.",
+    "a": "sorte",
+    "o": [
+     "sortira",
+     "sorte",
+     "sort",
+     "sortait"
+    ],
+    "en": "Finish your report before the director comes out of his meeting.",
+    "why": "Avant que takes the subjunctive: il sorte."
    }
   ],
   "subj-independent-souhait": [
@@ -13251,6 +16618,42 @@
     ],
     "en": "Let him come to see me in my office at once!",
     "why": "Qu'il plus the subjunctive gives a third-person order: vienne."
+   },
+   {
+    "s": "Que Dieu vous ___ dans toutes vos épreuves !",
+    "a": "garde",
+    "o": [
+     "garde",
+     "gardera",
+     "gardait",
+     "gardé"
+    ],
+    "en": "May God protect you in all your trials!",
+    "why": "A wish introduced by que takes the subjunctive: garde."
+   },
+   {
+    "s": "Qu'elle ___ sa valise et qu'elle parte tout de suite !",
+    "a": "fasse",
+    "o": [
+     "fait",
+     "fera",
+     "fasse",
+     "faisait"
+    ],
+    "en": "Let her pack her suitcase and leave right away!",
+    "why": "Qu'elle plus the subjunctive gives a third-person order: fasse."
+   },
+   {
+    "s": "___ cette nouvelle année vous apporter beaucoup de bonheur !",
+    "a": "Puisse",
+    "o": [
+     "Pourra",
+     "Peut",
+     "Puisse",
+     "Pouvait"
+    ],
+    "en": "May this new year bring you great happiness!",
+    "why": "Puisse plus a subject expresses a wish in the subjunctive."
    }
   ],
   "plus-que-parfait-valeurs": [
@@ -13289,6 +16692,42 @@
     ],
     "en": "He explained to me that he had lost his keys the day before.",
     "why": "In indirect speech, the plus-que-parfait expresses an action before the main verb."
+   },
+   {
+    "s": "Si j'___ su plus tôt, je serais venu.",
+    "a": "avais",
+    "o": [
+     "ai",
+     "aurai",
+     "aurais",
+     "avais"
+    ],
+    "en": "If I had known sooner, I would have come.",
+    "why": "Si plus the plus-que-parfait expresses an unreal condition in the past."
+   },
+   {
+    "s": "Elle m'a avoué qu'elle ___ menti à ses parents la veille.",
+    "a": "avait",
+    "o": [
+     "avait",
+     "aura",
+     "a",
+     "aurait"
+    ],
+    "en": "She admitted to me that she had lied to her parents the day before.",
+    "why": "In indirect speech, the plus-que-parfait expresses an action before the main verb."
+   },
+   {
+    "s": "Le train ___ déjà parti quand nous sommes arrivés à la gare.",
+    "a": "était",
+    "o": [
+     "était",
+     "a",
+     "soit",
+     "sera"
+    ],
+    "en": "The train had already left when we arrived at the station.",
+    "why": "Partir takes être, so the plus-que-parfait is était parti."
    }
   ],
   "cond-valeurs-nuances": [
@@ -13327,6 +16766,42 @@
     ],
     "en": "If I were you, I would read this contract carefully.",
     "why": "The conditional expresses advice: à votre place, je lirais."
+   },
+   {
+    "s": "Selon un témoin, le suspect ___ quitté la ville avant l'aube, mais rien n'est confirmé.",
+    "a": "aurait",
+    "o": [
+     "aurions",
+     "aurais",
+     "aurait",
+     "ait"
+    ],
+    "en": "According to a witness, the suspect reportedly left town before dawn, but nothing is confirmed.",
+    "why": "The conditional passé reports an unverified fact in the press or in rumours."
+   },
+   {
+    "s": "Au cas où vous ___ en retard, prévenez-moi par téléphone.",
+    "a": "seriez",
+    "o": [
+     "soyez",
+     "seriez",
+     "êtes",
+     "serez"
+    ],
+    "en": "In case you are late, let me know by phone.",
+    "why": "Au cas où is followed by the conditional to express a possible event."
+   },
+   {
+    "s": "Si j'avais su, je ___ venu te chercher à la gare.",
+    "a": "serais",
+    "o": [
+     "suis",
+     "étais",
+     "sois",
+     "serais"
+    ],
+    "en": "If I had known, I would have come to pick you up at the station.",
+    "why": "The conditional passé expresses regret about an unreal past action: serais venu."
    }
   ],
   "si-variantes-hypothese": [
@@ -13365,6 +16840,41 @@
     ],
     "en": "In case of fire, do not use the lift.",
     "why": "En cas de plus a noun is the set phrase for in case of."
+   },
+   {
+    "s": "À condition ___ vous soyez ponctuel, nous partirons à huit heures.",
+    "a": "que",
+    "o": [
+     "si",
+     "que",
+     "de",
+     "qu'"
+    ],
+    "en": "Provided that you are on time, we will leave at eight.",
+    "why": "À condition que introduces a condition and takes the subjunctive: soyez."
+   },
+   {
+    "s": "Au cas où il ___ demain, nous resterons à la maison.",
+    "a": "pleuvrait",
+    "o": [
+     "pleuvrait",
+     "pleuvait",
+     "pleuvra",
+     "pleut"
+    ],
+    "en": "In case it rains tomorrow, we will stay at home.",
+    "why": "Au cas où is followed by the conditional: il pleuvrait."
+   },
+   {
+    "s": "Dans l'hypothèse ___ elle refuserait, nous chercherions un autre candidat.",
+    "a": "où",
+    "o": [
+     "si",
+     "que",
+     "où"
+    ],
+    "en": "In the event that she refused, we would look for another candidate.",
+    "why": "Dans l'hypothèse où takes the conditional and expresses a possible scenario."
    }
   ],
   "passe-simple-reconnaissance": [
@@ -13403,6 +16913,42 @@
     ],
     "en": "Suddenly he heard a loud noise in the courtyard.",
     "why": "Soudain signals a sudden past event in narration, so the passé simple entendit fits."
+   },
+   {
+    "s": "Cette nuit-là, les ennemis ___ la rivière et attaquèrent le fort.",
+    "a": "traversèrent",
+    "o": [
+     "traversèrent",
+     "traversent",
+     "traverser",
+     "traversera"
+    ],
+    "en": "That night, the enemy crossed the river and attacked the fort.",
+    "why": "A sequence of narrative events uses the passé simple, third person plural -èrent."
+   },
+   {
+    "s": "Le roi ___ son armée vers le nord en 1450.",
+    "a": "conduisit",
+    "o": [
+     "conduisant",
+     "conduire",
+     "conduisît",
+     "conduisit"
+    ],
+    "en": "The king led his army north in 1450.",
+    "why": "A dated historical event takes the passé simple: conduisit."
+   },
+   {
+    "s": "Elle ___ la lettre, pâlit, puis sortit sans un mot.",
+    "a": "lut",
+    "o": [
+     "lut",
+     "lire",
+     "lisant",
+     "lu"
+    ],
+    "en": "She read the letter, turned pale, then left without a word.",
+    "why": "Successive narrative actions take the passé simple, here lut from lire."
    }
   ],
   "passe-anterieur": [
@@ -13441,6 +16987,42 @@
     ],
     "en": "As soon as we had finished the meal, we went out.",
     "why": "The past anterior uses the passé simple of avoir, eûmes, after aussitôt que."
+   },
+   {
+    "s": "Quand j'___ compris la situation, je quittai la pièce.",
+    "a": "eus",
+    "o": [
+     "eus",
+     "ai",
+     "aurai",
+     "eusse"
+    ],
+    "en": "When I had understood the situation, I left the room.",
+    "why": "The past anterior is the passé simple of avoir plus the participle, here j'eus."
+   },
+   {
+    "s": "Quand tu ___ sorti, nous commençâmes à rire.",
+    "a": "fus",
+    "o": [
+     "fusses",
+     "es",
+     "seras",
+     "fus"
+    ],
+    "en": "When you had gone out, we began to laugh.",
+    "why": "Sortir takes être, and the past anterior uses its passé simple, so tu fus."
+   },
+   {
+    "s": "Aussitôt qu'ils ___ fini leur travail, les ouvriers rentrèrent chez eux.",
+    "a": "eurent",
+    "o": [
+     "eussent",
+     "eurent",
+     "ont",
+     "auront"
+    ],
+    "en": "As soon as they had finished their work, the workers went home.",
+    "why": "After aussitôt que, a passé simple main verb pairs with the past anterior eurent."
    }
   ],
   "participe-compose-absolu": [
@@ -13479,6 +17061,42 @@
     ],
     "en": "The guests having arrived, dinner began.",
     "why": "Arriver takes être, so the participle agrees with feminine plural invitées."
+   },
+   {
+    "s": "Ses enfants ayant ___ l'école, elle a repris le travail à plein temps.",
+    "a": "quitté",
+    "o": [
+     "quittée",
+     "quitté",
+     "quittés",
+     "quitter"
+    ],
+    "en": "Her children having left school, she went back to full-time work.",
+    "why": "In the compound participle with ayant the past participle stays invariable before its object."
+   },
+   {
+    "s": "___ arrivée la première au bureau, elle a ouvert les fenêtres.",
+    "a": "Étant",
+    "o": [
+     "Ayant",
+     "Être",
+     "Étant",
+     "Était"
+    ],
+    "en": "Having arrived first at the office, she opened the windows.",
+    "why": "Arriver takes être, so the compound participle is étant arrivée, agreeing with the subject."
+   },
+   {
+    "s": "Les travaux ayant ___ plus longtemps que prévu, la route est restée fermée.",
+    "a": "duré",
+    "o": [
+     "durer",
+     "durés",
+     "duré",
+     "durée"
+    ],
+    "en": "The works having lasted longer than planned, the road stayed closed.",
+    "why": "In an absolute construction with ayant, durer gives the invariable participle duré."
    }
   ],
   "adjectif-verbal-participe": [
@@ -13517,6 +17135,42 @@
     ],
     "en": "The two versions, which differ on several points, will be compared.",
     "why": "The invariable participle différant replaces a relative clause."
+   },
+   {
+    "s": "Elle a présenté des arguments ___ pour défendre son projet.",
+    "a": "convaincants",
+    "o": [
+     "convaincant",
+     "convaincante",
+     "convaincants",
+     "convainquant"
+    ],
+    "en": "She presented convincing arguments to defend her project.",
+    "why": "The adjective convaincant agrees with arguments, masculine plural."
+   },
+   {
+    "s": "Le conducteur, ___ les panneaux, a provoqué un accident.",
+    "a": "négligeant",
+    "o": [
+     "négligents",
+     "négligent",
+     "négligente",
+     "négligeant"
+    ],
+    "en": "The driver, neglecting the road signs, caused an accident.",
+    "why": "The invariable participle négligeant takes a direct object and is spelled with -ge-."
+   },
+   {
+    "s": "Ces chiffres sont ___ : la crise est vraiment grave.",
+    "a": "alarmants",
+    "o": [
+     "alarmant",
+     "alarment",
+     "alarmantes",
+     "alarmants"
+    ],
+    "en": "These figures are alarming: the crisis is really serious.",
+    "why": "The adjective alarmant agrees with chiffres, masculine plural."
    }
   ],
   "passif-se-voir-se-faire": [
@@ -13555,6 +17209,42 @@
     ],
     "en": "He let himself be persuaded by his friends.",
     "why": "Se laisser is followed by an infinitive: se laisser convaincre."
+   },
+   {
+    "s": "Le directeur s'est vu ___ une promotion après vingt ans de service.",
+    "a": "offrir",
+    "o": [
+     "offre",
+     "offrir",
+     "offrant",
+     "offert"
+    ],
+    "en": "The director was offered a promotion after twenty years of service.",
+    "why": "Se voir is followed by an infinitive to express a passive meaning: se voir offrir."
+   },
+   {
+    "s": "Ils se sont fait ___ par un chauffeur pressé en traversant la rue.",
+    "a": "renverser",
+    "o": [
+     "renverser",
+     "renversant",
+     "renversés",
+     "renversé"
+    ],
+    "en": "They were knocked down by a hurried driver while crossing the street.",
+    "why": "Se faire is followed by an infinitive to express something undergone: se faire renverser."
+   },
+   {
+    "s": "Après ce scandale, il s'est fait ___ de son entreprise.",
+    "a": "renvoyer",
+    "o": [
+     "renvoyer",
+     "renvoyé",
+     "renvoyant",
+     "renvoyée"
+    ],
+    "en": "After this scandal, he got himself fired from his company.",
+    "why": "Se faire plus infinitive expresses an unpleasant event; the verb stays in the infinitive."
    }
   ],
   "relatives-prepositions-lequel": [
@@ -13593,6 +17283,42 @@
     ],
     "en": "The park next to which I live is magnificent.",
     "why": "À côté de plus masculine singular parc gives duquel."
+   },
+   {
+    "s": "Le sujet ___ elle s'intéresse est très complexe.",
+    "a": "auquel",
+    "o": [
+     "duquel",
+     "laquelle",
+     "lequel",
+     "auquel"
+    ],
+    "en": "The subject she is interested in is very complex.",
+    "why": "S'intéresser à plus masculine singular sujet gives auquel."
+   },
+   {
+    "s": "Voici les raisons pour ___ nous avons refusé cette offre.",
+    "a": "lesquelles",
+    "o": [
+     "lesquels",
+     "laquelle",
+     "lesquelles",
+     "quoi"
+    ],
+    "en": "Here are the reasons for which we turned down this offer.",
+    "why": "Raisons is feminine plural, so lequel becomes lesquelles after pour."
+   },
+   {
+    "s": "Le tunnel à travers ___ nous sommes passés est très long.",
+    "a": "lequel",
+    "o": [
+     "quoi",
+     "laquelle",
+     "lesquels",
+     "lequel"
+    ],
+    "en": "The tunnel through which we passed is very long.",
+    "why": "Tunnel is masculine singular, so the relative after à travers is lequel."
    }
   ],
   "relatif-ce-a-quoi": [
@@ -13628,6 +17354,41 @@
     ],
     "en": "Take everything that seems useful to you.",
     "why": "Ce qui is the subject of vous semble utile."
+   },
+   {
+    "s": "Elle a réussi, ___ elle ne croyait plus.",
+    "a": "ce à quoi",
+    "o": [
+     "ce pour quoi",
+     "ce par quoi",
+     "ce sur quoi",
+     "ce à quoi"
+    ],
+    "en": "She succeeded, which she no longer believed in.",
+    "why": "Croire à takes à quoi, so ce à quoi refers to the whole clause."
+   },
+   {
+    "s": "Dites-moi ___ vous avez peur.",
+    "a": "ce dont",
+    "o": [
+     "ce qui",
+     "ce que",
+     "ce dont"
+    ],
+    "en": "Tell me what you are afraid of.",
+    "why": "Avoir peur de takes dont, so ce dont."
+   },
+   {
+    "s": "Voilà ___ repose toute notre théorie.",
+    "a": "ce sur quoi",
+    "o": [
+     "ce pour quoi",
+     "ce à quoi",
+     "ce par quoi",
+     "ce sur quoi"
+    ],
+    "en": "That is what our whole theory rests on.",
+    "why": "Reposer sur takes sur quoi, so ce sur quoi."
    }
   ],
   "mise-en-relief-ce-qui": [
@@ -13663,6 +17424,40 @@
     ],
     "en": "What we dream of is a house in the country.",
     "why": "Rêver de requires ce dont as the relative construction."
+   },
+   {
+    "s": "___ me plaît dans cette ville, c'est son calme.",
+    "a": "Ce qui",
+    "o": [
+     "Ce dont",
+     "Ce qui",
+     "Ce que"
+    ],
+    "en": "What I like about this town is its calm.",
+    "why": "Ce qui stands for the missing subject of the clause."
+   },
+   {
+    "s": "___ j'ai besoin, c'est de repos.",
+    "a": "Ce dont",
+    "o": [
+     "Ce que",
+     "Ce dont",
+     "Ce qui"
+    ],
+    "en": "What I need is rest.",
+    "why": "Avoir besoin de requires ce dont as the relative construction."
+   },
+   {
+    "s": "___ je pense, c'est à mes prochaines vacances.",
+    "a": "Ce à quoi",
+    "o": [
+     "Ce avec quoi",
+     "Ce par quoi",
+     "Ce sur quoi",
+     "Ce à quoi"
+    ],
+    "en": "What I am thinking about is my next holiday.",
+    "why": "Penser à requires ce à quoi as the relative construction."
    }
   ],
   "detachement-reprise": [
@@ -13701,6 +17496,42 @@
     ],
     "en": "As for problems, he already has enough of them.",
     "why": "A quantity with an indefinite plural is taken up by en: il en a."
+   },
+   {
+    "s": "Ce livre, je ___ lirai pendant les vacances.",
+    "a": "le",
+    "o": [
+     "en",
+     "le",
+     "lui",
+     "la"
+    ],
+    "en": "That book, I will read it during the holidays.",
+    "why": "A fronted direct object is repeated by the pronoun le, la or les."
+   },
+   {
+    "s": "Au directeur, personne n'ose ___ dire la vérité.",
+    "a": "lui",
+    "o": [
+     "lui",
+     "le",
+     "en",
+     "y"
+    ],
+    "en": "To the director, nobody dares to tell the truth.",
+    "why": "A fronted indirect object for a person is repeated by lui or leur."
+   },
+   {
+    "s": "De cette affaire, personne ne veut plus ___ parler.",
+    "a": "en",
+    "o": [
+     "lui",
+     "la",
+     "en",
+     "y"
+    ],
+    "en": "About this matter, nobody wants to talk any more.",
+    "why": "A fronted de + noun is repeated by the pronoun en."
    }
   ],
   "inversion-stylistique": [
@@ -13737,6 +17568,41 @@
     ],
     "en": "The painting this artist signed is worth a fortune.",
     "why": "With a singular subject ce peintre the verb is a signé, not ont signé."
+   },
+   {
+    "s": "Voilà les résultats qu'___ nos étudiants cette année.",
+    "a": "ont obtenus",
+    "o": [
+     "a obtenus",
+     "ont obtenus",
+     "ont obtenu"
+    ],
+    "en": "Here are the results our students achieved this year.",
+    "why": "The verb agrees with the plural subject, and the participle agrees with the preceding object résultats."
+   },
+   {
+    "s": "Aujourd'hui encore, sur la place du village se ___ un vieux tilleul centenaire.",
+    "a": "dresse",
+    "o": [
+     "dresse",
+     "dresser",
+     "dressent",
+     "dressant"
+    ],
+    "en": "Even today, an old hundred-year-old lime tree stands in the village square.",
+    "why": "With inversion the verb agrees with the singular subject un vieux tilleul: se dresse."
+   },
+   {
+    "s": "Telle est la question que se ___ depuis longtemps les chercheurs.",
+    "a": "posent",
+    "o": [
+     "posait",
+     "posent",
+     "pose",
+     "poser"
+    ],
+    "en": "That is the question researchers have been asking themselves for a long time.",
+    "why": "After inversion the verb still agrees with the plural subject les chercheurs: posent."
    }
   ],
   "ne-seul-litteraire": [
@@ -13775,6 +17641,42 @@
     ],
     "en": "In the room, nobody dared contradict her.",
     "why": "Ne ... personne needs a conjugated verb, here the imperfect osait."
+   },
+   {
+    "s": "Il n'a ___ cesse que son fils soit libéré.",
+    "a": "de",
+    "o": [
+     "pas",
+     "de",
+     "aucune",
+     "plus"
+    ],
+    "en": "He will not rest until his son is freed.",
+    "why": "The literary phrase n'avoir de cesse que expresses keeping on until a goal is reached."
+   },
+   {
+    "s": "Je ne ___ vous dire combien je suis heureux.",
+    "a": "puis",
+    "o": [
+     "pouvoir",
+     "pus",
+     "puis",
+     "pouvant"
+    ],
+    "en": "I cannot tell you how happy I am.",
+    "why": "Ne puis without pas is a formal first person singular present of pouvoir."
+   },
+   {
+    "s": "Il ne reste ___une pomme dans le panier de fruits.",
+    "a": "qu'",
+    "o": [
+     "qu'",
+     "que",
+     "quoi",
+     "qui"
+    ],
+    "en": "Only one apple is left in the fruit basket.",
+    "why": "Ne ... que means only, and que elides to qu' before a vowel: qu'une."
    }
   ],
   "negation-restrictive-ne-que": [
@@ -13813,6 +17715,42 @@
     ],
     "en": "In the morning she only drinks green tea.",
     "why": "After ne que, the partitive article du is kept before an uncountable masculine noun."
+   },
+   {
+    "s": "Au marché, elle n'achète que ___ fruits de saison.",
+    "a": "des",
+    "o": [
+     "de",
+     "du",
+     "des",
+     "la"
+    ],
+    "en": "At the market she only buys seasonal fruit.",
+    "why": "After ne ... que the partitive article stays, so des is kept rather than de."
+   },
+   {
+    "s": "Elle n'a ___ dix euros dans son porte-monnaie : ça ne suffira pas.",
+    "a": "que",
+    "o": [
+     "que",
+     "aucun",
+     "personne",
+     "rien"
+    ],
+    "en": "She only has ten euros in her purse: that will not be enough.",
+    "why": "Ne ... que expresses a limit: only."
+   },
+   {
+    "s": "Il ne fait ___ chaud en juillet dans cette région du nord.",
+    "a": "guère",
+    "o": [
+     "personne",
+     "rien",
+     "guère",
+     "aucun"
+    ],
+    "en": "It is hardly ever hot in July in this northern region.",
+    "why": "Ne ... guère expresses a weak negation, scarcely or hardly."
    }
   ],
   "adjectif-sens-position": [
@@ -13851,6 +17789,42 @@
     ],
     "en": "Victor Hugo was a great man, though he was not two metres tall.",
     "why": "Grand before the noun means great, while after it means tall."
+   },
+   {
+    "s": "Il vit sans famille ni amis : c'est un ___.",
+    "a": "homme seul",
+    "o": [
+     "seul homme",
+     "seuls hommes",
+     "hommes seuls",
+     "homme seul"
+    ],
+    "en": "He lives with no family or friends: he is a lonely man.",
+    "why": "After the noun, seul stands for lonely; before it, un seul homme is only one man."
+   },
+   {
+    "s": "Cette montre a coûté une fortune : c'est un ___.",
+    "a": "objet cher",
+    "o": [
+     "cher objet",
+     "objet cher",
+     "chers objets",
+     "objets chers"
+    ],
+    "en": "This watch cost a fortune: it is an expensive item.",
+    "why": "After the noun, cher is expensive; before it, cher is dear or beloved."
+   },
+   {
+    "s": "Il pose toujours mille questions sur tout : c'est un ___.",
+    "a": "garçon curieux",
+    "o": [
+     "curieux garçon",
+     "curieux garçons",
+     "garçon curieux",
+     "garçons curieux"
+    ],
+    "en": "He always asks a thousand questions about everything: he is an inquisitive boy.",
+    "why": "After the noun, curieux is inquisitive; before it, un curieux garçon is a strange boy."
    }
   ],
   "articles-omission": [
@@ -13889,6 +17863,42 @@
     ],
     "en": "Men, women, children, old people: all fled.",
     "why": "In a list of nouns the article is dropped and each noun stays plural."
+   },
+   {
+    "s": "Ma sœur est ___ dans un grand hôpital de Lyon.",
+    "a": "infirmière",
+    "o": [
+     "d'infirmière",
+     "infirmier",
+     "infirmières",
+     "infirmière"
+    ],
+    "en": "My sister is a nurse in a large hospital in Lyon.",
+    "why": "After être, a profession given without a modifier takes no article."
+   },
+   {
+    "s": "Il n'y a plus ___ lait dans le frigo ce matin.",
+    "a": "de",
+    "o": [
+     "de",
+     "du",
+     "le",
+     "un"
+    ],
+    "en": "There is no more milk in the fridge this morning.",
+    "why": "After a negation the partitive article is reduced to de."
+   },
+   {
+    "s": "Il a agi par ___ : il voulait vraiment t'aider.",
+    "a": "amitié",
+    "o": [
+     "l'amitié",
+     "d'amitié",
+     "amitiés",
+     "amitié"
+    ],
+    "en": "He acted out of friendship: he really wanted to help you.",
+    "why": "Par followed by an abstract noun of motive usually takes no article."
    }
   ],
   "indefinis-n-importe": [
@@ -13927,6 +17937,42 @@
     ],
     "en": "It's easy: anyone can do it.",
     "why": "N'importe qui stands for any person as the subject."
+   },
+   {
+    "s": "Quand il est nerveux, il raconte ___ pour gagner du temps.",
+    "a": "n'importe quoi",
+    "o": [
+     "n'importe qui",
+     "n'importe quand",
+     "n'importe quoi",
+     "n'importe où"
+    ],
+    "en": "When he is nervous, he says anything to buy time.",
+    "why": "N'importe quoi stands for any thing at all, here the object of raconter."
+   },
+   {
+    "s": "Appelle-moi ___ ; je suis disponible toute la journée.",
+    "a": "n'importe quand",
+    "o": [
+     "n'importe quel",
+     "n'importe quoi",
+     "n'importe quand",
+     "n'importe qui"
+    ],
+    "en": "Call me any time; I am available all day.",
+    "why": "N'importe quand is an adverb of time meaning at any moment whatsoever."
+   },
+   {
+    "s": "Ces stylos sont tous bons : prends ___, je n'ai pas de préférence.",
+    "a": "n'importe lequel",
+    "o": [
+     "n'importe quel",
+     "n'importe où",
+     "n'importe qui",
+     "n'importe lequel"
+    ],
+    "en": "These pens are all good: take any one, I have no preference.",
+    "why": "N'importe lequel replaces a noun already mentioned and stands alone, without a following noun."
    }
   ],
   "pronoms-indefinis-quiconque": [
@@ -13964,6 +18010,42 @@
     ],
     "en": "Freedom ends where that of others begins.",
     "why": "Autrui is the fixed pronoun for other people, used after de."
+   },
+   {
+    "s": "___ pensent que cette réforme est inutile, mais d'autres l'approuvent.",
+    "a": "Certains",
+    "o": [
+     "Quiconque",
+     "Chacun",
+     "Certains",
+     "Nul"
+    ],
+    "en": "Some think this reform is useless, but others approve of it.",
+    "why": "Certains is a plural indefinite pronoun contrasting with d'autres."
+   },
+   {
+    "s": "J'ai invité vingt amis, mais seuls ___ sont venus.",
+    "a": "quelques-uns",
+    "o": [
+     "quelqu'un",
+     "chacun",
+     "quelques-uns",
+     "quiconque"
+    ],
+    "en": "I invited twenty friends, but only a few came.",
+    "why": "Quelques-uns is the plural pronoun for a small number out of a group."
+   },
+   {
+    "s": "Les invités sont arrivés, et ___ a pris sa place à table.",
+    "a": "chacun",
+    "o": [
+     "autrui",
+     "certains",
+     "quiconque",
+     "chacun"
+    ],
+    "en": "The guests arrived, and each one took a seat at the table.",
+    "why": "Chacun is singular and refers to each member of a group, with sa."
    }
   ],
   "articulateurs-argumentation": [
@@ -14001,6 +18083,42 @@
     ],
     "en": "The north is getting richer; the south, by contrast, is getting poorer.",
     "why": "En revanche introduces a contrast with the first clause."
+   },
+   {
+    "s": "Il est très compétent ; ___, il manque parfois de rigueur.",
+    "a": "toutefois",
+    "o": [
+     "toutefois",
+     "donc",
+     "ainsi",
+     "car"
+    ],
+    "en": "He is very competent; however, he sometimes lacks rigour.",
+    "why": "Toutefois introduces a restriction on the previous statement."
+   },
+   {
+    "s": "Pour commencer, il faut définir le sujet ; ___, nous étudierons ses causes.",
+    "a": "ensuite",
+    "o": [
+     "pourtant",
+     "car",
+     "cependant",
+     "ensuite"
+    ],
+    "en": "First we must define the subject; then we will study its causes.",
+    "why": "Ensuite marks the next step after pour commencer."
+   },
+   {
+    "s": "Tout le monde est d'accord ; ___, personne ne veut payer.",
+    "a": "pourtant",
+    "o": [
+     "notamment",
+     "pourtant",
+     "ainsi",
+     "puisque"
+    ],
+    "en": "Everyone agrees; yet nobody wants to pay.",
+    "why": "Pourtant introduces a surprising contrast with the first clause."
    }
   ],
   "lettre-formelle": [
@@ -14039,6 +18157,42 @@
     ],
     "en": "Please find my CV attached.",
     "why": "Ci-joint is invariable before a noun without article."
+   },
+   {
+    "s": "Je me permets de vous ___ afin de solliciter un entretien.",
+    "a": "écrire",
+    "o": [
+     "écrivant",
+     "écrivez",
+     "écrire",
+     "écrit"
+    ],
+    "en": "I am writing to you to request an interview.",
+    "why": "After de, the verb stays in the infinitive: écrire."
+   },
+   {
+    "s": "Suite à notre entretien téléphonique de ce matin, je vous ___ de confirmer mon rendez-vous.",
+    "a": "prie",
+    "o": [
+     "prier",
+     "priez",
+     "prie",
+     "pris"
+    ],
+    "en": "Following our phone call this morning, I ask you to confirm my appointment.",
+    "why": "Je vous prie de plus an infinitive is a polite formal request."
+   },
+   {
+    "s": "Madame la Directrice, ___ reçu votre lettre du 5 mai, je vous réponds sans délai.",
+    "a": "ayant",
+    "o": [
+     "ayons",
+     "ayant",
+     "ayez",
+     "avoir"
+    ],
+    "en": "Madam Director, having received your letter of 5 May, I am replying without delay.",
+    "why": "Ayant plus the past participle forms a perfect participle clause."
    }
   ],
   "registre-courant-soutenu": [
@@ -14077,6 +18231,42 @@
     ],
     "en": "Formal register: 'Would you like to receive a confirmation?'",
     "why": "Formal questions use inversion with the vous form: souhaitez-vous."
+   },
+   {
+    "s": "Je vous prie d'agréer, Monsieur, l'expression de mes sentiments ___.",
+    "a": "distingués",
+    "o": [
+     "distinguer",
+     "distingué",
+     "distinguées",
+     "distingués"
+    ],
+    "en": "Yours sincerely, Sir.",
+    "why": "Formal letter closings use the fixed formula with sentiments distingués in the masculine plural."
+   },
+   {
+    "s": "Il importe que vous ___ tous présents à la cérémonie de clôture.",
+    "a": "soyez",
+    "o": [
+     "serez",
+     "êtes",
+     "soyez",
+     "étiez"
+    ],
+    "en": "It is important that you are all present at the closing ceremony.",
+    "why": "Formal impersonal expressions like il importe que require the subjunctive."
+   },
+   {
+    "s": "Peut-___ imaginer plus belle conclusion à cette cérémonie ?",
+    "a": "on",
+    "o": [
+     "il",
+     "ce",
+     "on",
+     "y"
+    ],
+    "en": "Can one imagine a finer conclusion to this ceremony?",
+    "why": "Formal register prefers inversion of the subject over est-ce que: peut-on."
    }
   ],
   "euphonie": [
@@ -14115,6 +18305,42 @@
     ],
     "en": "My friend Claire lives in Nantes.",
     "why": "Before a vowel, the feminine noun takes mon for euphony."
+   },
+   {
+    "s": "Pourquoi ___ si souvent au cinéma ?",
+    "a": "va-t-elle",
+    "o": [
+     "va-t'elle",
+     "va-t-elle",
+     "vas-t-elle",
+     "va-elle"
+    ],
+    "en": "Why does she go to the cinema so often?",
+    "why": "A -t- is inserted between a verb ending in a vowel and elle in inversion."
+   },
+   {
+    "s": "Un ___ homme traversait la rue avec sa canne.",
+    "a": "vieil",
+    "o": [
+     "vieille",
+     "vieux",
+     "vieil",
+     "vieilles"
+    ],
+    "en": "An old man was crossing the street with his cane.",
+    "why": "Before a masculine noun starting with a vowel, vieux becomes vieil."
+   },
+   {
+    "s": "Y ___ de la place dans la voiture ?",
+    "a": "a-t-il",
+    "o": [
+     "a-t-il",
+     "a-t'il",
+     "as-t-il",
+     "a-il"
+    ],
+    "en": "Is there room in the car?",
+    "why": "A -t- separates a and il in the inversion y a-t-il."
    }
   ],
   "concession-quoique-malgre": [
@@ -14153,6 +18379,42 @@
     ],
     "en": "In spite of everyone's efforts, the project failed.",
     "why": "The preposition en dépit is followed by de, which combines with les into des."
+   },
+   {
+    "s": "___ le ciel soit couvert, nous irons nous promener.",
+    "a": "Bien que",
+    "o": [
+     "Parce que",
+     "Bien que",
+     "Depuis que",
+     "Même si"
+    ],
+    "en": "Although the sky is overcast, we will go for a walk.",
+    "why": "Bien que introduces a concession and takes the subjunctive, here soit."
+   },
+   {
+    "s": "Il est sorti sans manteau, ___ le froid intense.",
+    "a": "malgré",
+    "o": [
+     "puisque",
+     "lorsque",
+     "malgré",
+     "quoique"
+    ],
+    "en": "He went out without a coat despite the intense cold.",
+    "why": "Malgré is a preposition followed by a noun group, while quoique needs a verb."
+   },
+   {
+    "s": "Il a réussi son permis ___ ses nombreux échecs précédents.",
+    "a": "en dépit de",
+    "o": [
+     "au lieu de",
+     "à force de",
+     "à cause de",
+     "en dépit de"
+    ],
+    "en": "He passed his driving test despite his many earlier failures.",
+    "why": "En dépit de is a preposition of concession, followed by a noun group."
    }
   ],
   "but-cause-gerundif-participe": [
@@ -14191,6 +18453,42 @@
     ],
     "en": "While acknowledging that he is right, I remain cautious.",
     "why": "Tout en plus a present participle expresses an action happening alongside, with a concessive sense."
+   },
+   {
+    "s": "En ___ chaque jour, vous finirez par progresser en français.",
+    "a": "lisant",
+    "o": [
+     "lisant",
+     "lire",
+     "lis",
+     "lu"
+    ],
+    "en": "By reading every day, you will end up making progress in French.",
+    "why": "The gerund en plus the present participle gives the manner or way."
+   },
+   {
+    "s": "___ perdu ses clés, il a dû attendre sa femme dehors.",
+    "a": "Ayant",
+    "o": [
+     "Aies",
+     "Ayant",
+     "Eu",
+     "Ayez"
+    ],
+    "en": "Having lost his keys, he had to wait for his wife outside.",
+    "why": "The compound participle ayant plus a participle states a prior cause."
+   },
+   {
+    "s": "Elle est tombée ___ descendant l'escalier trop vite.",
+    "a": "en",
+    "o": [
+     "par",
+     "à",
+     "dans",
+     "en"
+    ],
+    "en": "She fell while going down the stairs too fast.",
+    "why": "The gerund is introduced by en, giving the circumstance of the action."
    }
   ],
   "proportion-plus-moins": [
@@ -14228,6 +18526,42 @@
     ],
     "en": "I am all the more surprised because he had promised to come.",
     "why": "D'autant plus is followed by que to give the reason."
+   },
+   {
+    "s": "Moins elle mange, ___ elle a d'énergie pour travailler.",
+    "a": "moins",
+    "o": [
+     "très",
+     "aussi",
+     "moins",
+     "si"
+    ],
+    "en": "The less she eats, the less energy she has to work.",
+    "why": "The pattern moins ... moins links two quantities that decrease together."
+   },
+   {
+    "s": "Il est d'autant ___ fatigué qu'il a mal dormi cette nuit.",
+    "a": "plus",
+    "o": [
+     "moins",
+     "plus",
+     "très",
+     "aussi"
+    ],
+    "en": "He is all the more tired because he slept badly last night.",
+    "why": "D'autant plus que adds a cause that strengthens the main statement."
+   },
+   {
+    "s": "Plus nous marchons, ___ nous avons faim.",
+    "a": "plus",
+    "o": [
+     "si",
+     "aussi",
+     "plus",
+     "très"
+    ],
+    "en": "The more we walk, the hungrier we get.",
+    "why": "Plus ... plus links two parallel changes of degree."
    }
   ],
   "hypotheses-discours-indirect": [
@@ -14266,6 +18600,40 @@
     ],
     "en": "The mayor announced that he would build a new school the following year.",
     "why": "A future in the past is expressed with the conditionnel after a past verb."
+   },
+   {
+    "s": "Il a avoué qu'il ___ supprimé le message sans le lire.",
+    "a": "avait",
+    "o": [
+     "ayant",
+     "avoir",
+     "avait"
+    ],
+    "en": "He admitted that he had deleted the message without reading it.",
+    "why": "Reported speech after a past verb needs the plus-que-parfait, so avait supprimé."
+   },
+   {
+    "s": "Elle a promis qu'elle me ___ le lendemain matin.",
+    "a": "rappellerait",
+    "o": [
+     "rappelle",
+     "rappelait",
+     "rappellera",
+     "rappellerait"
+    ],
+    "en": "She promised that she would call me back the next morning.",
+    "why": "A future in the past is expressed with the conditionnel after a past verb."
+   },
+   {
+    "s": "Le guide a demandé si nous ___ prêts à partir.",
+    "a": "étions",
+    "o": [
+     "étions",
+     "étant",
+     "être"
+    ],
+    "en": "The guide asked whether we were ready to leave.",
+    "why": "After a past verb, an indirect question takes the imparfait, so être takes étions."
    }
   ],
   "passe-simple-subjonctif-imparfait": [
@@ -14304,6 +18672,42 @@
     ],
     "en": "She waited until he had finished speaking.",
     "why": "After attendre que in the past, the pluperfect subjunctive takes eût."
+   },
+   {
+    "s": "Il craignait qu'on ne ___ sa lettre avant son départ.",
+    "a": "lût",
+    "o": [
+     "lira",
+     "lut",
+     "lisant",
+     "lût"
+    ],
+    "en": "He feared that someone would read his letter before his departure.",
+    "why": "After a past verb of fear, literary French uses the imperfect subjunctive: lût."
+   },
+   {
+    "s": "Elle exigea qu'il ___ lui parler seul à seule.",
+    "a": "pût",
+    "o": [
+     "pouvant",
+     "peut",
+     "put",
+     "pût"
+    ],
+    "en": "She demanded that he be able to speak to her alone.",
+    "why": "After a past verb of demand, literary French uses the imperfect subjunctive: pût."
+   },
+   {
+    "s": "Elle souhaitait que son père ___ la paix avec lui.",
+    "a": "fît",
+    "o": [
+     "fît",
+     "fait",
+     "fit",
+     "faisant"
+    ],
+    "en": "She wished that her father would make peace with him.",
+    "why": "After a past verb of wish, literary French uses the imperfect subjunctive: fît."
    }
   ],
   "conditionnel-passe-2e-forme": [
@@ -14342,6 +18746,42 @@
     ],
     "en": "Had she known the truth, she would not have left.",
     "why": "The literary conditional perfect of être is fût, with the circumflex."
+   },
+   {
+    "s": "Les soldats ___ gagné la bataille s'ils avaient reçu des renforts.",
+    "a": "eussent",
+    "o": [
+     "eussent",
+     "aient",
+     "eurent",
+     "auront"
+    ],
+    "en": "The soldiers would have won the battle had they received reinforcements.",
+    "why": "The literary conditional perfect uses the pluperfect subjunctive: ils eussent gagné."
+   },
+   {
+    "s": "Si vous aviez su la vérité, vous ___ agi autrement.",
+    "a": "eussiez",
+    "o": [
+     "ayez",
+     "eûtes",
+     "aurez",
+     "eussiez"
+    ],
+    "en": "Had you known the truth, you would have acted differently.",
+    "why": "The literary conditional perfect uses eussiez with vous."
+   },
+   {
+    "s": "Sans l'orage, nous ___ restés dehors toute la nuit.",
+    "a": "fussions",
+    "o": [
+     "fûmes",
+     "serons",
+     "soyons",
+     "fussions"
+    ],
+    "en": "Without the storm, we would have stayed outside all night.",
+    "why": "The literary conditional perfect of être uses the pluperfect subjunctive: nous fussions restés."
    }
   ],
   "inversion-hypothese-litteraire": [
@@ -14380,6 +18820,42 @@
     ],
     "en": "Even if he were a hundred times right, nobody would listen to him.",
     "why": "Eût-il is the imperfect subjunctive of avoir with inversion."
+   },
+   {
+    "s": "___-elle y laisser sa fortune, elle ne céderait pas.",
+    "a": "Dût",
+    "o": [
+     "Devant",
+     "Doit",
+     "Dû",
+     "Dût"
+    ],
+    "en": "Even if it cost her her fortune, she would not give in.",
+    "why": "Literary hypothesis uses the imperfect subjunctive with inversion: dût-elle."
+   },
+   {
+    "s": "___-il parlé plus tôt, nous aurions évité ce malheur.",
+    "a": "Eût",
+    "o": [
+     "Eût",
+     "Eut",
+     "Aurait",
+     "Ayant"
+    ],
+    "en": "Had he spoken sooner, we would have avoided this misfortune.",
+    "why": "Eût-il parlé is the pluperfect subjunctive with inversion, meaning if he had."
+   },
+   {
+    "s": "___-nous riches, nous ne changerions pas notre mode de vie.",
+    "a": "Fussions",
+    "o": [
+     "Fussions",
+     "Étions",
+     "Soyons",
+     "Serions"
+    ],
+    "en": "Even if we were rich, we would not change our way of life.",
+    "why": "Fussions-nous is the imperfect subjunctive of être with inversion."
    }
   ],
   "subj-valeurs-hypothese-sans-si": [
@@ -14418,6 +18894,42 @@
     ],
     "en": "He is probably already aware of it.",
     "why": "Sans doute que takes the indicative in everyday French."
+   },
+   {
+    "s": "Quoi qu'il en ___, nous devons partir demain.",
+    "a": "soit",
+    "o": [
+     "est",
+     "était",
+     "sera",
+     "soit"
+    ],
+    "en": "Be that as it may, we must leave tomorrow.",
+    "why": "Quoi qu'il en soit is a fixed concessive phrase with the subjunctive."
+   },
+   {
+    "s": "Pour peu qu'il ___ un peu de courage, il réussira.",
+    "a": "ait",
+    "o": [
+     "a",
+     "avait",
+     "aura",
+     "ait"
+    ],
+    "en": "If he has even a little courage, he will succeed.",
+    "why": "Pour peu que is followed by the subjunctive."
+   },
+   {
+    "s": "Où que vous ___, n'oubliez pas vos amis.",
+    "a": "alliez",
+    "o": [
+     "alliez",
+     "irez",
+     "allions",
+     "allez"
+    ],
+    "en": "Wherever you go, do not forget your friends.",
+    "why": "Où que is followed by the subjunctive to express concession."
    }
   ],
   "ps-succession-recits": [
@@ -14456,6 +18968,42 @@
     ],
     "en": "She got up, opened the window and let out a cry.",
     "why": "The passé simple marks a sequence of completed actions: poussa."
+   },
+   {
+    "s": "Il pleuvait à verse lorsque la diligence ___ devant l'auberge.",
+    "a": "s'arrêta",
+    "o": [
+     "s'arrêtait",
+     "s'arrêtera",
+     "s'arrête",
+     "s'arrêta"
+    ],
+    "en": "It was pouring with rain when the coach stopped in front of the inn.",
+    "why": "The passé simple marks a punctual event that interrupts the imparfait background."
+   },
+   {
+    "s": "Tandis que les enfants ___ dans le jardin, le facteur déposa une lettre.",
+    "a": "jouaient",
+    "o": [
+     "jouèrent",
+     "jouent",
+     "joueront",
+     "jouaient"
+    ],
+    "en": "While the children were playing in the garden, the postman left a letter.",
+    "why": "The imparfait describes the ongoing background; the passé simple gives the main event."
+   },
+   {
+    "s": "Le soir venu, il ferma les volets, ___ la lampe et se coucha.",
+    "a": "éteignit",
+    "o": [
+     "éteignait",
+     "éteindra",
+     "éteint",
+     "éteignit"
+    ],
+    "en": "When evening came, he closed the shutters, put out the lamp and went to bed.",
+    "why": "A chain of completed actions in a narrative uses the passé simple throughout."
    }
   ],
   "present-historique": [
@@ -14494,6 +19042,42 @@
     ],
     "en": "The young painter arrives in Paris; he does not yet know that he will stay there all his life.",
     "why": "The future simple restera follows the present narrative."
+   },
+   {
+    "s": "En 1492, Christophe Colomb ___ en Amérique et croit être en Asie.",
+    "a": "arrive",
+    "o": [
+     "arriver",
+     "arrivait",
+     "arrivant",
+     "arrive"
+    ],
+    "en": "In 1492, Christopher Columbus arrives in America and thinks he is in Asia.",
+    "why": "The historical present narrates past events, matching the verb croit."
+   },
+   {
+    "s": "Le 14 juillet 1789, la foule ___ sur la Bastille et libère les prisonniers.",
+    "a": "marche",
+    "o": [
+     "marche",
+     "marchant",
+     "marcher",
+     "marchait"
+    ],
+    "en": "On 14 July 1789, the crowd marches on the Bastille and frees the prisoners.",
+    "why": "The historical present is kept throughout the narration, matching libère."
+   },
+   {
+    "s": "Marie Curie découvre le radium en 1898 ; quelques années plus tard, elle ___ le prix Nobel.",
+    "a": "reçoit",
+    "o": [
+     "recevoir",
+     "recevant",
+     "reçoive",
+     "reçoit"
+    ],
+    "en": "Marie Curie discovers radium in 1898; a few years later she receives the Nobel Prize.",
+    "why": "The narrative continues in the historical present: elle reçoit."
    }
   ],
   "futur-valeurs-modales": [
@@ -14532,6 +19116,42 @@
     ],
     "en": "Someone is knocking: it will be the neighbour, no doubt.",
     "why": "The future of être expresses a guess about the present: ce sera."
+   },
+   {
+    "s": "Tu ne ___ point, dit le commandement.",
+    "a": "tueras",
+    "o": [
+     "tues",
+     "tueras",
+     "tuais",
+     "tuerais"
+    ],
+    "en": "Thou shalt not kill, says the commandment.",
+    "why": "The future with tu expresses a solemn command, as in tu ne tueras point."
+   },
+   {
+    "s": "Il ___ beau protester, personne ne l'écoutera.",
+    "a": "aura",
+    "o": [
+     "avait",
+     "aurait",
+     "aura",
+     "ait"
+    ],
+    "en": "However much he protests, nobody will listen to him.",
+    "why": "The phrase avoir beau takes the future here to match the future clause: il aura beau."
+   },
+   {
+    "s": "Je ne sais où est Marc ; il ___ sans doute rentré chez lui.",
+    "a": "sera",
+    "o": [
+     "fut",
+     "sera",
+     "soit",
+     "aura"
+    ],
+    "en": "I do not know where Marc is; he has probably gone home.",
+    "why": "The future perfect sera rentré expresses a supposition about a past event."
    }
   ],
   "imparfait-valeurs-stylistiques": [
@@ -14569,6 +19189,42 @@
     ],
     "en": "It is nice weather. How about going to the cinema tonight?",
     "why": "Si plus the imparfait makes a friendly suggestion, here allions."
+   },
+   {
+    "s": "Et si on ___ une partie de cartes en attendant le dîner ?",
+    "a": "faisait",
+    "o": [
+     "fasse",
+     "faisait",
+     "fera",
+     "ferait"
+    ],
+    "en": "How about playing a game of cards while waiting for dinner?",
+    "why": "Et si followed by the imperfect makes a polite suggestion."
+   },
+   {
+    "s": "Dix minutes de plus et le feu ___ toute la forêt.",
+    "a": "ravageait",
+    "o": [
+     "ravageant",
+     "ravagera",
+     "ravagé",
+     "ravageait"
+    ],
+    "en": "Ten more minutes and the fire would have ravaged the whole forest.",
+    "why": "The imperfect can replace a conditional perfect to dramatise an event that nearly happened."
+   },
+   {
+    "s": "Un pas de plus et il ___ dans le vide.",
+    "a": "tombait",
+    "o": [
+     "tomber",
+     "tombant",
+     "tombé",
+     "tombait"
+    ],
+    "en": "One more step and he would have fallen into the void.",
+    "why": "The imperfect after a phrase like un pas de plus shows a narrowly avoided event."
    }
   ],
   "infinitif-narration-exclamation": [
@@ -14606,6 +19262,42 @@
     ],
     "en": "To think that ten years ago none of this existed!",
     "why": "The exclamatory infinitive Dire que expresses surprise."
+   },
+   {
+    "s": "Le facteur passa, et le chien ___ à tue-tête.",
+    "a": "d'aboyer",
+    "o": [
+     "d'aboyer",
+     "aboyé",
+     "aboyer",
+     "aboyant"
+    ],
+    "en": "The postman went by, and the dog started barking at the top of its voice.",
+    "why": "The infinitive of narration uses de plus an infinitive to give a lively sequence of events."
+   },
+   {
+    "s": "La porte s'ouvrit, et lui ___ sans un mot.",
+    "a": "d'entrer",
+    "o": [
+     "entrer",
+     "entrant",
+     "entré",
+     "d'entrer"
+    ],
+    "en": "The door opened, and he walked in without a word.",
+    "why": "De plus the infinitive replaces a conjugated verb to make a past narrative more vivid."
+   },
+   {
+    "s": "Elle, ___ un secret ? Jamais de la vie !",
+    "a": "trahir",
+    "o": [
+     "trahi",
+     "trahit",
+     "trahissant",
+     "trahir"
+    ],
+    "en": "Her, betray a secret? Never in her life!",
+    "why": "A bare infinitive expresses indignant disbelief in an exclamation or rhetorical question."
    }
   ],
   "apposition-detachement": [
@@ -14643,6 +19335,42 @@
     ],
     "en": "Lyon, capital of gastronomy, welcomes many visitors.",
     "why": "A noun in apposition is set off by commas and takes no article."
+   },
+   {
+    "s": "___ de ses amis, Paul a pleuré en quittant la ville.",
+    "a": "Séparé",
+    "o": [
+     "Séparé",
+     "Séparée",
+     "Séparer",
+     "Séparés"
+    ],
+    "en": "Separated from his friends, Paul cried as he left the town.",
+    "why": "A detached participle agrees with its noun, here Paul, masculine singular."
+   },
+   {
+    "s": "Madame Durand, ___ de l'école, a pris la parole devant les parents.",
+    "a": "directrice",
+    "o": [
+     "direction",
+     "directrices",
+     "directrice",
+     "dirigée"
+    ],
+    "en": "Madame Durand, headmistress of the school, spoke to the parents.",
+    "why": "A noun in apposition is set off by commas, takes no article and agrees with Madame Durand."
+   },
+   {
+    "s": "___ et fatiguées, les randonneuses sont arrivées au refuge à minuit.",
+    "a": "Trempées",
+    "o": [
+     "Trempées",
+     "Trempés",
+     "Tremper",
+     "Trempée"
+    ],
+    "en": "Soaked and tired, the hikers reached the hut at midnight.",
+    "why": "A detached participle agrees with les randonneuses, feminine plural."
    }
   ],
   "phrases-nominales": [
@@ -14681,6 +19409,42 @@
     ],
     "en": "Sign: 'The shop closes at eight p.m.'",
     "why": "Signs use a noun for the event, here fermeture, with no conjugated verb."
+   },
+   {
+    "s": "Faire-part : « ___ de notre fille Léa, le 3 mars »",
+    "a": "Naissance",
+    "o": [
+     "Naissant",
+     "Naître",
+     "Naissance",
+     "Naît"
+    ],
+    "en": "Announcement: 'Birth of our daughter Léa, on 3 March'",
+    "why": "Announcements use a noun phrase with no conjugated verb, so a noun like naissance fits."
+   },
+   {
+    "s": "Le soir tombait. Un silence lourd, puis un ___ au loin.",
+    "a": "aboiement",
+    "o": [
+     "aboyer",
+     "aboiement",
+     "aboyant",
+     "aboyait"
+    ],
+    "en": "Evening was falling. A heavy silence, then a bark in the distance.",
+    "why": "A nominal sentence has no conjugated verb, so un takes a noun."
+   },
+   {
+    "s": "Quelle belle journée ! Ciel dégagé, plage ___, mer calme.",
+    "a": "déserte",
+    "o": [
+     "désertes",
+     "désertons",
+     "déserte",
+     "désert"
+    ],
+    "en": "What a beautiful day! Clear sky, deserted beach, calm sea.",
+    "why": "In a verbless phrase, the adjective agrees with the noun, here feminine singular plage."
    }
   ],
   "chiasme-parallelisme": [
@@ -14719,6 +19483,42 @@
     ],
     "en": "Some laugh without knowing why; others know why without being able to laugh.",
     "why": "Les autres is plural, so the verb is savent."
+   },
+   {
+    "s": "Autant de têtes, autant d'___, disait toujours ma grand-mère.",
+    "a": "avis",
+    "o": [
+     "aviser",
+     "avise",
+     "avis",
+     "avisé"
+    ],
+    "en": "As many heads, as many opinions, my grandmother always said.",
+    "why": "The parallel autant de ... autant de requires a noun: avis."
+   },
+   {
+    "s": "Plus il parlait, moins les gens l'___.",
+    "a": "écoutaient",
+    "o": [
+     "écoutons",
+     "écouter",
+     "écoutaient",
+     "écoutait"
+    ],
+    "en": "The more he talked, the less people listened to him.",
+    "why": "In the plus ... moins parallel, the verb agrees with the plural subject les gens."
+   },
+   {
+    "s": "Elle écrivait comme elle parlait, et parlait comme elle ___.",
+    "a": "écrivait",
+    "o": [
+     "écrivions",
+     "écrivais",
+     "écrivaient",
+     "écrivait"
+    ],
+    "en": "She wrote as she spoke, and spoke as she wrote.",
+    "why": "The mirrored clause repeats the imparfait with the same subject: elle écrivait."
    }
   ],
   "concession-litteraire-si-que": [
@@ -14757,6 +19557,42 @@
     ],
     "en": "Careful as she is, she was caught by surprise.",
     "why": "Toute agrees with the feminine adjective prudente."
+   },
+   {
+    "s": "Si difficile que la tâche ___, nous la terminerons.",
+    "a": "soit",
+    "o": [
+     "être",
+     "serait",
+     "soit",
+     "sera"
+    ],
+    "en": "However difficult the task may be, we will finish it.",
+    "why": "Si adjectif que takes the subjunctive: soit."
+   },
+   {
+    "s": "___ belle qu'elle est, cette actrice reste très simple.",
+    "a": "Toute",
+    "o": [
+     "Tous",
+     "Toutes",
+     "Tout",
+     "Toute"
+    ],
+    "en": "As beautiful as she is, this actress stays very simple.",
+    "why": "Tout before a feminine adjective beginning with a consonant agrees: toute belle que."
+   },
+   {
+    "s": "Quelque habile que tu ___, tu ne peux pas tout prévoir.",
+    "a": "sois",
+    "o": [
+     "étais",
+     "seras",
+     "es",
+     "sois"
+    ],
+    "en": "However skilful you may be, you cannot foresee everything.",
+    "why": "Quelque adjectif que takes the subjunctive: sois."
    }
   ],
   "proposition-participiale": [
@@ -14795,6 +19631,42 @@
     ],
     "en": "Night having come, we lit the lamps.",
     "why": "Étant venue agrees with la nuit in the participial clause."
+   },
+   {
+    "s": "Le temps ___ beau, nous irons à la plage demain.",
+    "a": "étant",
+    "o": [
+     "ayant",
+     "être",
+     "fut",
+     "étant"
+    ],
+    "en": "The weather being nice, we will go to the beach tomorrow.",
+    "why": "Étant plus an adjective forms a participial clause with its own subject."
+   },
+   {
+    "s": "Tous les invités ___, le dîner a pu commencer.",
+    "a": "arrivés",
+    "o": [
+     "arrivées",
+     "arrivé",
+     "arrivés",
+     "arrivée"
+    ],
+    "en": "With all the guests having arrived, dinner could begin.",
+    "why": "The participle agrees with its own subject, invités, masculine plural."
+   },
+   {
+    "s": "Ces précautions ___, vous pouvez commencer l'expérience.",
+    "a": "prises",
+    "o": [
+     "pris",
+     "prises",
+     "prise",
+     "prendre"
+    ],
+    "en": "With these precautions taken, you can begin the experiment.",
+    "why": "The participle agrees with its own subject, précautions, feminine plural."
    }
   ],
   "pronoms-demonstratifs-litteraires": [
@@ -14833,6 +19705,42 @@
     ],
     "en": "Of all the songs, the one I like best is the first.",
     "why": "Celle replaces the feminine chanson before a relative clause."
+   },
+   {
+    "s": "Ses idées sont plus audacieuses que ___ de son frère.",
+    "a": "celles",
+    "o": [
+     "ceux",
+     "celles",
+     "celle",
+     "celui"
+    ],
+    "en": "His ideas are bolder than his brother's.",
+    "why": "Celles replaces a feminine plural noun (idées) before de."
+   },
+   {
+    "s": "Je préfère mon ancien appartement à ___ où j'habite aujourd'hui.",
+    "a": "celui",
+    "o": [
+     "celui",
+     "celle",
+     "ce",
+     "ceux"
+    ],
+    "en": "I prefer my old flat to the one where I live today.",
+    "why": "Celui stands for a masculine singular noun and is followed by a relative clause."
+   },
+   {
+    "s": "___ qui sont revenus du front n'en parlent jamais.",
+    "a": "Ceux",
+    "o": [
+     "Ceux",
+     "Celui",
+     "Ce",
+     "Celles"
+    ],
+    "en": "Those who came back from the front never talk about it.",
+    "why": "Ceux qui stands for those who; the participle revenus shows a masculine plural."
    }
   ],
   "pronom-neutre-le-attribut": [
@@ -14869,6 +19777,40 @@
     ],
     "en": "Your brother is more patient than I thought.",
     "why": "The neutral pronoun le replaces the adjective attribute."
+   },
+   {
+    "s": "Ils sont tous déçus par le résultat, et nous ___ sommes aussi.",
+    "a": "le",
+    "o": [
+     "le",
+     "lui",
+     "les"
+    ],
+    "en": "They are all disappointed by the result, and so are we.",
+    "why": "The neutral pronoun le replaces the adjective attribute déçus and stays invariable."
+   },
+   {
+    "s": "Pauline n'est pas riche, mais elle ___a été autrefois.",
+    "a": "l'",
+    "o": [
+     "l'",
+     "s'",
+     "t'"
+    ],
+    "en": "Pauline isn't rich, but she used to be.",
+    "why": "The neutral pronoun le becomes l' before a vowel and replaces the attribute riche."
+   },
+   {
+    "s": "Elle paraissait épuisée et elle ___était vraiment, après dix heures de route.",
+    "a": "l'",
+    "o": [
+     "l'",
+     "t'",
+     "m'",
+     "s'"
+    ],
+    "en": "She looked exhausted and she really was, after ten hours on the road.",
+    "why": "The neutral pronoun l' stands for the adjective épuisée and does not agree in gender."
    }
   ],
   "possessif-article-parties-corps": [
@@ -14907,6 +19849,42 @@
     ],
     "en": "They washed their hands before the meal.",
     "why": "The object les mains comes after, so the participle stays invariable."
+   },
+   {
+    "s": "Le petit garçon a mal ___ dents depuis hier soir.",
+    "a": "aux",
+    "o": [
+     "ses",
+     "les",
+     "des",
+     "aux"
+    ],
+    "en": "The little boy has had a toothache since last night.",
+    "why": "Avoir mal à plus a body part takes the definite article, so aux dents."
+   },
+   {
+    "s": "Je me suis foulé ___ cheville en descendant l'escalier.",
+    "a": "la",
+    "o": [
+     "la",
+     "ma",
+     "sa",
+     "une"
+    ],
+    "en": "I sprained my ankle going down the stairs.",
+    "why": "With reflexive verbs the body part takes the definite article, not a possessive."
+   },
+   {
+    "s": "Elle a mal ___ tête depuis ce matin.",
+    "a": "à la",
+    "o": [
+     "de la",
+     "à ta",
+     "à la",
+     "à sa"
+    ],
+    "en": "She has had a headache since this morning.",
+    "why": "Avoir mal à la tête uses the definite article, not a possessive adjective."
    }
   ],
   "accord-participe-fait-laisse": [
@@ -14945,6 +19923,42 @@
     ],
     "en": "What storms there have been this winter!",
     "why": "The participle eu in il y a eu is invariable because the construction is impersonal."
+   },
+   {
+    "s": "Elle s'est ___ couper les cheveux hier matin au salon.",
+    "a": "fait",
+    "o": [
+     "faites",
+     "faite",
+     "fait",
+     "faits"
+    ],
+    "en": "She had her hair cut at the salon yesterday morning.",
+    "why": "Se faire plus an infinitive keeps fait invariable."
+   },
+   {
+    "s": "Les enfants que j'ai ___ jouer dans la cour sont partis.",
+    "a": "vus",
+    "o": [
+     "vue",
+     "vus",
+     "vues",
+     "vu"
+    ],
+    "en": "The children I saw playing in the yard have left.",
+    "why": "With voir plus infinitive, it agrees when the object performs the action of the infinitive."
+   },
+   {
+    "s": "Les enfants que j'ai ___ jouer dans la rue étaient bruyants.",
+    "a": "vus",
+    "o": [
+     "vu",
+     "vus",
+     "vues",
+     "vue"
+    ],
+    "en": "The children I saw playing in the street were noisy.",
+    "why": "The object is the doer of the infinitive, so the participle agrees: vus."
    }
   ],
   "accord-participe-coute-vecu": [
@@ -14983,6 +19997,42 @@
     ],
     "en": "The two years the building work lasted were hard.",
     "why": "Durer with a duration is invariable in the past participle."
+   },
+   {
+    "s": "Les compliments que son discours lui a ___ l'ont touché.",
+    "a": "valus",
+    "o": [
+     "valus",
+     "valu",
+     "values",
+     "value"
+    ],
+    "en": "The compliments his speech earned him touched him.",
+    "why": "Valoir in a figurative sense agrees with its preceding direct object, here valus."
+   },
+   {
+    "s": "Les risques qu'ils ont ___ pendant l'expédition étaient énormes.",
+    "a": "courus",
+    "o": [
+     "courus",
+     "couru",
+     "courues",
+     "courue"
+    ],
+    "en": "The risks they ran during the expedition were enormous.",
+    "why": "Courir in a figurative sense takes a direct object, so the participle agrees: courus."
+   },
+   {
+    "s": "Les vingt euros que ce livre m'a ___ sont bien dépensés.",
+    "a": "coûté",
+    "o": [
+     "coûté",
+     "coûtées",
+     "coûtés",
+     "coûtée"
+    ],
+    "en": "The twenty euros this book cost me are well spent.",
+    "why": "Coûter with a price is intransitive here, so the participle stays invariable."
    }
   ],
   "accord-adjectifs-couleur": [
@@ -15021,6 +20071,42 @@
     ],
     "en": "He bought brown curtains for the living room.",
     "why": "Marron is a noun used as a colour, so it stays invariable."
+   },
+   {
+    "s": "Elle a acheté une robe ___ pour la soirée.",
+    "a": "vert foncé",
+    "o": [
+     "vert foncée",
+     "vert foncé",
+     "verte foncée",
+     "verte foncé"
+    ],
+    "en": "She bought a dark green dress for the evening.",
+    "why": "Compound colour adjectives such as vert foncé stay invariable."
+   },
+   {
+    "s": "Le train part à midi et ___, ne soyez pas en retard.",
+    "a": "demi",
+    "o": [
+     "demi",
+     "demie",
+     "demies",
+     "demis"
+    ],
+    "en": "The train leaves at half past twelve, so do not be late.",
+    "why": "After et, demi agrees with the masculine noun midi, so it takes no e."
+   },
+   {
+    "s": "Il a mis des gants ___ pour la cérémonie de remise des prix.",
+    "a": "gris perle",
+    "o": [
+     "grises perle",
+     "gris perles",
+     "gris perle",
+     "grises perles"
+    ],
+    "en": "He wore pearl grey gloves for the award ceremony.",
+    "why": "Compound colour adjectives such as gris perle stay invariable."
    }
   ],
   "accord-sujet-collectif": [
@@ -15059,6 +20145,42 @@
     ],
     "en": "Less than two months have passed since he left.",
     "why": "Moins de deux mois is plural, so passer takes sont with être."
+   },
+   {
+    "s": "Un grand nombre de personnes ___ venues à la réunion.",
+    "a": "sont",
+    "o": [
+     "est",
+     "a",
+     "ont",
+     "sont"
+    ],
+    "en": "A large number of people came to the meeting.",
+    "why": "Un grand nombre de takes a plural verb, and venir uses être, so sont."
+   },
+   {
+    "s": "Beaucoup de gens ___ que ce film est excellent.",
+    "a": "disent",
+    "o": [
+     "disent",
+     "dis",
+     "disons",
+     "dit"
+    ],
+    "en": "Many people say that this film is excellent.",
+    "why": "Beaucoup de followed by a plural noun takes a plural verb: disent."
+   },
+   {
+    "s": "La moitié des invités ___ déjà partis quand le gâteau est arrivé.",
+    "a": "étaient",
+    "o": [
+     "avaient",
+     "avait",
+     "était",
+     "étaient"
+    ],
+    "en": "Half of the guests had already left when the cake arrived.",
+    "why": "La moitié des plus a plural noun takes a plural verb, and the participle partis confirms it."
    }
   ],
   "quelque-quel-que-orthographe": [
@@ -15097,6 +20219,42 @@
     ],
     "en": "A few seats are left in the front row.",
     "why": "Quelques before a plural noun means a few."
+   },
+   {
+    "s": "___ que soient vos raisons, vous devez respecter le règlement.",
+    "a": "Quelles",
+    "o": [
+     "Quelles",
+     "Quel",
+     "Quelle",
+     "Quelques"
+    ],
+    "en": "Whatever your reasons are, you must follow the rules.",
+    "why": "Quel que agrees with the plural subject raisons: quelles que soient."
+   },
+   {
+    "s": "___ intelligents qu'ils soient, ils n'ont pas résolu ce problème.",
+    "a": "Quelque",
+    "o": [
+     "Quelle",
+     "Quelque",
+     "Quels",
+     "Quelques"
+    ],
+    "en": "However intelligent they may be, they have not solved this problem.",
+    "why": "Quelque before an adjective and que is an invariable adverb."
+   },
+   {
+    "s": "Il faut le faire, ___ que soit le prix.",
+    "a": "quel",
+    "o": [
+     "quel",
+     "quelle",
+     "quels",
+     "quelque"
+    ],
+    "en": "It has to be done, whatever the price.",
+    "why": "Quel que agrees with prix, masculine singular: quel que soit."
    }
   ],
   "registre-litteraire-vocabulaire": [
@@ -15133,6 +20291,39 @@
     ],
     "en": "The thesis is attractive; it nevertheless remains debatable.",
     "why": "Néanmoins marks a concession and a limit to what came before."
+   },
+   {
+    "s": "Le directeur a ___ aux accusations avec beaucoup de calme.",
+    "a": "répondu",
+    "o": [
+     "répondu",
+     "répandu",
+     "réponde"
+    ],
+    "en": "The director replied to the accusations very calmly.",
+    "why": "Répondre à is to reply to; répandu comes from répandre, to spread."
+   },
+   {
+    "s": "Un orage ___ menace la vallée ; rentrons vite.",
+    "a": "imminent",
+    "o": [
+     "immanent",
+     "imminent",
+     "éminent"
+    ],
+    "en": "An imminent storm threatens the valley; let us go home quickly.",
+    "why": "Imminent describes something about to happen; éminent describes a distinguished person."
+   },
+   {
+    "s": "Le gouvernement a ___ cette loi devenue obsolète.",
+    "a": "abrogé",
+    "o": [
+     "arrogé",
+     "abdiqué",
+     "abrogé"
+    ],
+    "en": "The government repealed this law, which had become obsolete.",
+    "why": "Abroger is the formal verb for repealing a law."
    }
   ],
   "ironie-litote": [
@@ -15171,6 +20362,42 @@
     ],
     "en": "He knocked everything over and I tell him ironically: What skill! Bravo!",
     "why": "Ironic praise expresses the opposite of what is true."
+   },
+   {
+    "s": "Ce restaurant n'est pas ___ : c'est même le meilleur de la ville.",
+    "a": "mal",
+    "o": [
+     "vilain",
+     "mal",
+     "pire",
+     "bien"
+    ],
+    "en": "This restaurant is not bad: it is even the best in town.",
+    "why": "A litote states little to suggest much: pas mal is rather good."
+   },
+   {
+    "s": "Cette réponse n'est pas ___ : c'est exactement ce que j'attendais.",
+    "a": "mauvaise",
+    "o": [
+     "meilleure",
+     "bonne",
+     "mauvaise",
+     "parfaite"
+    ],
+    "en": "This answer is not bad: it is exactly what I expected.",
+    "why": "A litote denies the opposite to say more gently that something is good: pas mauvaise."
+   },
+   {
+    "s": "Pour éviter de dire qu'il est âgé, on dit qu'il n'est plus tout ___.",
+    "a": "jeune",
+    "o": [
+     "grand",
+     "âgé",
+     "jeune",
+     "vieux"
+    ],
+    "en": "To avoid saying he is old, we say he is no longer so young.",
+    "why": "A euphemism softens a blunt fact: plus tout jeune is rather old."
    }
   ],
   "cohesion-anaphores": [
@@ -15208,6 +20435,42 @@
     ],
     "en": "The minister said: 'Young people are lazy.' These remarks shocked the public.",
     "why": "Ces propos refers back to the minister's words quoted before."
+   },
+   {
+    "s": "Le gouvernement a supprimé plusieurs lignes de train. Cette ___ a provoqué la colère des habitants.",
+    "a": "décision",
+    "o": [
+     "découverte",
+     "hausse",
+     "saison",
+     "décision"
+    ],
+    "en": "The government cut several train lines. This decision angered the residents.",
+    "why": "A noun phrase with a demonstrative sums up the previous sentence and avoids repetition."
+   },
+   {
+    "s": "Un incendie a ravagé le quartier ancien. Ce ___ a laissé de nombreuses familles sans toit.",
+    "a": "sinistre",
+    "o": [
+     "progrès",
+     "sinistre",
+     "projet",
+     "voyage"
+    ],
+    "en": "A fire ravaged the old district. This disaster left many families homeless.",
+    "why": "A nominal resumption such as ce sinistre names the earlier event in other words."
+   },
+   {
+    "s": "Plusieurs voisins ont raconté la scène. Ces ___ concordent parfaitement.",
+    "a": "témoignages",
+    "o": [
+     "bâtiments",
+     "voyages",
+     "témoignages",
+     "retards"
+    ],
+    "en": "Several neighbours described the scene. These accounts match perfectly.",
+    "why": "Ces plus a noun resumes the previous sentence with a more abstract term."
    }
   ],
   "prepositions-locutions-formelles": [
@@ -15246,6 +20509,42 @@
     ],
     "en": "For lack of evidence, the accused was released.",
     "why": "Faute de is the formal phrase for for lack of."
+   },
+   {
+    "s": "Eu ___ à la gravité de la situation, le gouvernement a réagi vite.",
+    "a": "égard",
+    "o": [
+     "égards",
+     "égard",
+     "regard",
+     "regards"
+    ],
+    "en": "Given the seriousness of the situation, the government reacted quickly.",
+    "why": "Eu égard à is the formal phrase for in view of."
+   },
+   {
+    "s": "Il a travaillé jour et nuit, au détriment ___ sa santé.",
+    "a": "de",
+    "o": [
+     "à",
+     "de",
+     "pour",
+     "sur"
+    ],
+    "en": "He worked day and night, to the detriment of his health.",
+    "why": "Au détriment de is the fixed formal phrase for to the detriment of."
+   },
+   {
+    "s": "À l'issue ___ réunion, le directeur a annoncé la fermeture du site.",
+    "a": "de la",
+    "o": [
+     "de le",
+     "de la",
+     "dans la",
+     "à la"
+    ],
+    "en": "At the end of the meeting, the director announced the closure of the site.",
+    "why": "À l'issue de is the formal phrase for at the end of, followed by the noun."
    }
   ],
   "de-vs-des-pluriel": [
@@ -15284,6 +20583,42 @@
     ],
     "en": "She planted red roses near the wall.",
     "why": "An adjective after the noun keeps the plural indefinite article des."
+   },
+   {
+    "s": "Elle a acheté ___ beaux livres anciens chez le libraire.",
+    "a": "de",
+    "o": [
+     "de",
+     "en",
+     "au",
+     "du"
+    ],
+    "en": "She bought some fine old books at the bookshop.",
+    "why": "Des becomes de before a plural adjective placed before the noun."
+   },
+   {
+    "s": "Il a acheté ___ pommes vertes au marché ce matin.",
+    "a": "des",
+    "o": [
+     "du",
+     "des",
+     "de",
+     "d'"
+    ],
+    "en": "He bought some green apples at the market this morning.",
+    "why": "When the adjective follows the noun, the plural indefinite article stays des."
+   },
+   {
+    "s": "Il n'y a pas ___ solutions faciles à ce problème.",
+    "a": "de",
+    "o": [
+     "les",
+     "de",
+     "aux",
+     "des"
+    ],
+    "en": "There are no easy solutions to this problem.",
+    "why": "After a negation the indefinite article becomes de, even before a plural noun."
    }
   ],
   "pronom-on-valeurs": [
@@ -15322,6 +20657,42 @@
     ],
     "en": "Someone rang at the door, but I don't know who.",
     "why": "On with a third person singular verb stands for an unknown person."
+   },
+   {
+    "s": "Ma femme et moi, on s'est ___ sur la plage de Biarritz.",
+    "a": "retrouvés",
+    "o": [
+     "retrouver",
+     "retrouvés",
+     "retrouvé",
+     "retrouvées"
+    ],
+    "en": "My wife and I met up on the beach at Biarritz.",
+    "why": "On meaning nous makes the participle agree with the people, here masculine plural."
+   },
+   {
+    "s": "Dans ce village, on ___ encore les vieilles traditions.",
+    "a": "respecte",
+    "o": [
+     "respectez",
+     "respectons",
+     "respecte",
+     "respectent"
+    ],
+    "en": "In this village the old traditions are still respected.",
+    "why": "Generic on takes a third person singular verb."
+   },
+   {
+    "s": "Nous, les filles, on est toujours ___ de se retrouver le samedi.",
+    "a": "contentes",
+    "o": [
+     "contentes",
+     "contents",
+     "content",
+     "contente"
+    ],
+    "en": "We girls are always happy to get together on Saturdays.",
+    "why": "On meaning nous allows the adjective to agree with the real group, feminine plural."
    }
   ],
   "emphase-pronoms-toniques": [
@@ -15360,6 +20731,42 @@
     ],
     "en": "My neighbours, for their part, refused to sign the petition.",
     "why": "Eux is the stressed pronoun used for emphasis."
+   },
+   {
+    "s": "Vous êtes plus nombreux que ___, alors vous gagnerez.",
+    "a": "nous",
+    "o": [
+     "notre",
+     "nous",
+     "nos",
+     "on"
+    ],
+    "en": "You are more numerous than we are, so you will win.",
+    "why": "After que in a comparison use a stressed pronoun: que nous."
+   },
+   {
+    "s": "C'est ___ qui avez cassé la fenêtre, pas les enfants.",
+    "a": "vous",
+    "o": [
+     "tu",
+     "vous",
+     "vos",
+     "votre"
+    ],
+    "en": "It was you who broke the window, not the children.",
+    "why": "After c'est use a stressed pronoun, and the verb agrees with it: c'est vous qui avez."
+   },
+   {
+    "s": "Dans la famille, c'est ___ qui ne ment jamais, contrairement à son frère.",
+    "a": "lui",
+    "o": [
+     "son",
+     "lui",
+     "il",
+     "le"
+    ],
+    "en": "In the family, he is the one who never lies, unlike his brother.",
+    "why": "The stressed pronoun lui follows c'est to single out a person for emphasis."
    }
   ],
   "question-inversion-complexe": [
@@ -15398,6 +20805,42 @@
     ],
     "en": "Since when has this rule been in force?",
     "why": "The pronoun after the verb matches règle, feminine singular, giving est-elle."
+   },
+   {
+    "s": "Où vos parents ___ depuis leur retraite ?",
+    "a": "habitent-ils",
+    "o": [
+     "habite-t-il",
+     "habitent-ils",
+     "habitez-vous",
+     "habitent-elles"
+    ],
+    "en": "Where have your parents been living since their retirement?",
+    "why": "With a plural subject the repeated pronoun must match it, so habitent-ils."
+   },
+   {
+    "s": "Pourquoi le ministre n'a-t-___ pas démissionné après ce scandale ?",
+    "a": "il",
+    "o": [
+     "il",
+     "ils",
+     "elle",
+     "on"
+    ],
+    "en": "Why did the minister not resign after this scandal?",
+    "why": "The pronoun after the verb repeats le ministre, masculine singular, giving il."
+   },
+   {
+    "s": "À quelle heure le concert ___ ce soir ?",
+    "a": "commence-t-il",
+    "o": [
+     "commence-il",
+     "commencent-ils",
+     "commence-t-elle",
+     "commence-t-il"
+    ],
+    "en": "At what time does the concert start tonight?",
+    "why": "A -t- is added between a verb ending in a vowel and il, giving commence-t-il."
    }
   ],
   "style-direct-libre": [
@@ -15436,6 +20879,41 @@
     ],
     "en": "He reread the message. How could he have been so naive?",
     "why": "The narrator reports his thoughts in the third person, so the inverted subject is il."
+   },
+   {
+    "s": "Marie regarda la lettre. Dans une heure, elle ___ la vérité.",
+    "a": "saurait",
+    "o": [
+     "saura",
+     "saurions",
+     "saurait"
+    ],
+    "en": "Marie looked at the letter. In an hour, she would know the truth.",
+    "why": "Free indirect speech in the past takes the conditional for the future: saurait."
+   },
+   {
+    "s": "Elle sortit de la salle. Pourquoi ___-elle donc si nerveuse depuis ce matin ?",
+    "a": "était",
+    "o": [
+     "était",
+     "sera",
+     "serons",
+     "serait"
+    ],
+    "en": "She left the room. Why was she so nervous since this morning?",
+    "why": "Free indirect speech in the past takes the imperfect for a present state: était-elle."
+   },
+   {
+    "s": "Anne referma le livre. Jamais plus elle ne ___ cette histoire pour la première fois.",
+    "a": "lirait",
+    "o": [
+     "lirait",
+     "lira",
+     "lisait",
+     "lit"
+    ],
+    "en": "Anne closed the book. Never again would she read this story for the first time.",
+    "why": "Free indirect speech in the past uses the conditional to look forward: lirait."
    }
   ]
  }
