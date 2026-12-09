@@ -25,6 +25,7 @@ const LAZY = [
   { file: 'js/dict-page.js', bundle: 'dictp', routes: ['dict'] },
   { file: 'js/league.js', bundle: 'league', routes: ['league'] },
   { file: 'js/deck-page.js', bundle: 'deckp', routes: ['deck'] },
+  { file: 'js/contact-page.js', bundle: 'contp', routes: ['contact'] },
   { file: 'js/library-page.js', bundle: 'libp', routes: ['library', 'topic'] },
   { file: 'js/welcome-page.js', bundle: 'welcp', routes: ['welcome'] },
   { file: 'js/idle-page.js', bundle: 'idlep', routes: [] }, // BA4: tìm kiếm toàn cục + cài PWA, nạp lúc rảnh (không có route)

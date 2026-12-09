@@ -95,6 +95,7 @@
     // 📖 trang Từ điển #/dict (tách khỏi app.js 01/11)
     dictp: ['js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'js/st/v2/dict.js', 'js/dict-page.js'],
     statsp: ['js/stats-page.js'],
+    contp: ['js/contact-page.js'], // ✉️ trang Liên hệ #/contact (tách khỏi app.js – BA8)
     deckp: ['js/deck-page.js'], // 📒 trang Sổ từ #/deck (tách khỏi app.js)
     libp: ['js/library-page.js'], // 📚 trang Thư viện #/library + Chủ đề #/topic (tách khỏi app.js)
     welcp: ['js/welcome-page.js'], // 🌟 route #/welcome (+ /login, /setup), đăng nhập ở màn chào, finishOnboarding (tách khỏi app.js)
