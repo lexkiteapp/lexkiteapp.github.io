@@ -6,4 +6,4 @@ self.KOX=self.KOX||{};KOX.dy={"g":["copula-ida","topic-eun-neun","subject-i-ga",
   const call = i % 5 === 4 ? D.c[ci] : D.x && D.x[i];
   if (call) r.push(call);
   return r;
-};KOX.wdv="d816b60493";
+};KOX.wdv="c647b0a0f2";

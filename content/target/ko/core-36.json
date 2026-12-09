@@ -65,7 +65,7 @@
         "fr": "canard",
         "de": "Ente",
         "vi": "vịt",
-        "id": "bebek bebek",
+        "id": "bebek",
         "th": "เป็ด",
         "zh": "鸭子",
         "ja": "アヒル",
@@ -238,7 +238,7 @@
         "id": "dalam puncak",
         "th": "อยู่ในช่วงที่เต็มที่",
         "zh": "正值高潮",
-        "ja": "絶頂に",
+        "ja": "真っ最中",
         "ko": "한창",
         "hi": "पूर्ण गति में",
         "ar": "في ذروة",
@@ -413,7 +413,7 @@
         "ko": "경사",
         "hi": "ढाल",
         "ar": "منحدر",
-        "ru": "склон",
+        "ru": "уклон",
         "tr": "eğim"
       },
       "ex": {
@@ -706,19 +706,19 @@
       "gl": {
         "vi": "mong đợi",
         "en": "to expect; to look forward to",
-        "es": "esperando",
-        "pt": "esperando",
-        "fr": "en attente",
-        "de": "erwartend",
+        "es": "esperar con ilusión",
+        "pt": "esperar com expectativa",
+        "fr": "attendre avec impatience",
+        "de": "erwarten",
         "id": "mengharapkan",
         "th": "คาดหวัง",
-        "zh": "期待的",
+        "zh": "期待",
         "ja": "期待する",
         "ko": "기대하는",
         "hi": "उम्मीद करना",
         "ar": "يتوقع",
-        "ru": "ожидающий",
-        "tr": "bekleyen"
+        "ru": "ожидать",
+        "tr": "beklemek"
       },
       "ex": {
         "ko": "저는 이번 여행을 많이 기대하고 있어요.",
@@ -886,11 +886,11 @@
         "de": "blockieren",
         "id": "menghalangi",
         "th": "บล็อก",
-        "zh": "阻止",
-        "ja": "阻む",
+        "zh": "堵住",
+        "ja": "ふさぐ",
         "ko": "막다",
         "hi": "रोकना",
-        "ar": "يمنع",
+        "ar": "يسدّ",
         "ru": "блокировать",
         "tr": "engellemek"
       },
@@ -934,7 +934,7 @@
         "ko": "대중",
         "hi": "जनता",
         "ar": "العامة",
-        "ru": "массовый",
+        "ru": "публика",
         "tr": "kitle"
       },
       "ex": {
@@ -1196,7 +1196,7 @@
         "ko": "엄지",
         "hi": "अंगूठा",
         "ar": "الإبهام",
-        "ru": "палец большого руки",
+        "ru": "большой палец",
         "tr": "başparmak"
       },
       "ex": {
@@ -1238,7 +1238,7 @@
         "ja": "飲み込む",
         "ko": "삼키다",
         "hi": "निगलना",
-        "ar": "بلع",
+        "ar": "يبتلع",
         "ru": "глотать",
         "tr": "yutmak"
       },

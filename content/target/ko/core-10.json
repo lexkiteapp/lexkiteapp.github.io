@@ -105,12 +105,12 @@
     "en": "baby, offspring",
     "es": "cría",
     "pt": "filhote",
-    "fr": "bébé",
+    "fr": "petit",
     "de": "Junges",
     "id": "anak",
     "th": "ลูก",
     "zh": "幼崽",
-    "ja": "子供",
+    "ja": "子",
     "ko": "새끼",
     "hi": "बच्चा",
     "ar": "صغار",
@@ -616,7 +616,7 @@
    "conj": "reg",
    "ipa": "idʑʌbʌɾida",
    "gl": {
-    "ko": "잊어버려",
+    "ko": "잊어버리다",
     "en": "to forget",
     "es": "olvidar",
     "pt": "esquecer",
@@ -663,7 +663,7 @@
    "gl": {
     "vi": "dừng",
     "en": "stop",
-    "es": "parada",
+    "es": "detención",
     "pt": "parada",
     "fr": "arrêt",
     "de": "Stopp",
@@ -672,10 +672,10 @@
     "zh": "停止",
     "ja": "停止",
     "ko": "정지",
-    "hi": "रोकना",
+    "hi": "ठहराव",
     "ar": "توقف",
     "ru": "остановка",
-    "tr": "dur"
+    "tr": "durma"
    },
    "ex": {
     "ko": "버스가 정지했어요.",
@@ -706,7 +706,7 @@
    "gl": {
     "vi": "cỏ",
     "en": "grass",
-    "es": "césped",
+    "es": "hierba",
     "pt": "grama",
     "fr": "herbe",
     "de": "Gras",
@@ -718,7 +718,7 @@
     "hi": "घास",
     "ar": "عشب",
     "ru": "трава",
-    "tr": "çim"
+    "tr": "çimen"
    },
    "ex": {
     "ko": "정원에 풀이 많이 있어요.",
@@ -758,7 +758,7 @@
     "ja": "勤務",
     "ko": "근무",
     "hi": "ड्यूटी",
-    "ar": "واجب",
+    "ar": "دوام",
     "ru": "служба",
     "tr": "görev"
    },
@@ -1140,7 +1140,7 @@
     "vi": "sự chú ý",
     "id": "perhatian",
     "th": "ความสนใจ",
-    "zh": "注目",
+    "zh": "关注",
     "ja": "注目",
     "ko": "주목",
     "hi": "ध्यान",
@@ -1446,7 +1446,7 @@
     "th": "ยอดเยี่ยม",
     "zh": "精彩的",
     "ja": "素晴らしい",
-    "ko": "근사한",
+    "ko": "근사하다",
     "hi": "शानदार",
     "ar": "رائع",
     "ru": "великолепный",
@@ -1524,7 +1524,7 @@
    "conj": "reg",
    "ipa": "nɯk͈ida",
    "gl": {
-    "vi": "cảm",
+    "vi": "cảm thấy",
     "en": "to feel",
     "es": "sentir",
     "pt": "sentir",
@@ -1532,7 +1532,7 @@
     "de": "fühlen",
     "id": "merasakan",
     "th": "รู้สึก",
-    "zh": "感覺",
+    "zh": "感觉",
     "ja": "感じる",
     "ko": "느끼다",
     "hi": "महसूस करना",
@@ -1971,8 +1971,8 @@
     "ko": "실행",
     "hi": "कार्यान्वयन",
     "ar": "تنفيذ",
-    "ru": "исполнение",
-    "tr": "uygulama"
+    "ru": "выполнение",
+    "tr": "çalıştırma"
    },
    "ex": {
     "ko": "프로그램을 실행해요.",
@@ -2007,7 +2007,7 @@
     "es": "niño pequeño",
     "pt": "criança pequena",
     "fr": "petit enfant",
-    "de": "kleines Kind",
+    "de": "Knirps",
     "id": "anak kecil",
     "th": "เด็กเล็ก",
     "zh": "小孩",
@@ -2093,19 +2093,19 @@
    "gl": {
     "vi": "đi qua; trôi qua",
     "en": "to pass by",
-    "es": "pasado",
-    "pt": "passado",
-    "fr": "passé",
-    "de": "vorbei gegangen",
+    "es": "pasar",
+    "pt": "passar",
+    "fr": "passer",
+    "de": "vorbeigehen",
     "id": "lewat",
     "th": "ผ่านไป",
-    "zh": "过去的",
-    "ja": "過ぎた",
+    "zh": "经过",
+    "ja": "通り過ぎる",
     "ko": "지나가다",
-    "hi": "गुज़र गया",
-    "ar": "مرّ",
-    "ru": "прошел",
-    "tr": "geçti"
+    "hi": "गुज़रना",
+    "ar": "يمر",
+    "ru": "проходить",
+    "tr": "geçmek"
    },
    "ex": {
     "ko": "그는 지나간 사람을 기억했어요.",
@@ -2135,18 +2135,18 @@
    "ipa": "hant͈ɛ",
    "gl": {
     "en": "once; at one time",
-    "es": "una vez; en aquel tiempo",
-    "pt": "uma vez; naquele tempo",
-    "fr": "une fois; à un moment donné",
+    "es": "antes; en otro tiempo",
+    "pt": "outrora; antigamente",
+    "fr": "autrefois",
     "de": "einmal; zu jener Zeit",
-    "vi": "một lần; vào thời gian đó",
-    "id": "sekali; pada waktu itu",
+    "vi": "từng; có thời",
+    "id": "pernah; dahulu",
     "th": "ครั้งหนึ่ง; ในเวลานั้น",
     "zh": "曾经；那时",
     "ja": "かつて",
     "ko": "한때",
-    "hi": "एक बार; उस समय",
-    "ar": "مرة واحدة؛ في ذلك الوقت",
+    "hi": "एक समय; कभी",
+    "ar": "ذات يوم؛ في وقت ما",
     "ru": "однажды; тогда",
     "tr": "bir zamanlar"
    },
@@ -2183,7 +2183,7 @@
     "fr": "diamant",
     "de": "Diamant",
     "vi": "kim cương",
-    "id": "intan",
+    "id": "berlian",
     "th": "เพชร",
     "zh": "钻石",
     "ja": "ダイヤモンド",
@@ -2531,7 +2531,7 @@
     "ar": "ترجمة خاطئة",
     "ru": "неправильный перевод",
     "tr": "yanlış çeviri",
-    "vi": "dịch sai"
+    "vi": "lỗi dịch"
    },
    "ex": {
     "ko": "그 책의 오역이 많아요.",
@@ -2783,7 +2783,7 @@
     "th": "น่าขยะแขยง",
     "zh": "令人厌恶的",
     "ja": "嫌な",
-    "ko": "역겨운",
+    "ko": "역겹다",
     "hi": "घिनौना",
     "ar": "مقزز",
     "ru": "отвратительный",
@@ -2818,7 +2818,7 @@
    "ipa": "ɕilmaŋɕikʰida",
    "gl": {
     "vi": "làm thất vọng",
-    "en": "disappoint",
+    "en": "to disappoint",
     "es": "decepcionar",
     "pt": "desapontar",
     "fr": "décevoir",
@@ -2867,7 +2867,7 @@
     "pt": "desprezo",
     "fr": "mépris",
     "de": "Missachtung",
-    "id": "mengabaikan",
+    "id": "pengabaian",
     "th": "ละเลย",
     "zh": "无视",
     "ja": "無視",
@@ -2918,7 +2918,7 @@
     "ko": "데려가다",
     "hi": "ले जाना",
     "ar": "أخذ (شخص)",
-    "ru": "везти",
+    "ru": "брать с собой",
     "tr": "birini götürmek"
    },
    "ex": {
@@ -3037,12 +3037,12 @@
    "ipa": "t͈ɥida",
    "gl": {
     "vi": "chạy",
-    "en": "run",
+    "en": "to run",
     "es": "correr",
     "pt": "correr",
     "fr": "courir",
     "de": "laufen",
-    "id": "lari",
+    "id": "berlari",
     "th": "วิ่ง",
     "zh": "跑",
     "ja": "走る",
@@ -3221,7 +3221,7 @@
     "hi": "ऑडिशन",
     "ar": "اختبار أداء",
     "ru": "прослушивание",
-    "tr": "seçme"
+    "tr": "seçmeler"
    },
    "ex": {
     "ko": "오디션에 가요.",
@@ -3306,7 +3306,7 @@
     "hi": "सवारी देना; ले जाना",
     "ar": "يقلّ (بالسيارة)",
     "ru": "везти; перевозить",
-    "tr": "taşıma (araçla)",
+    "tr": "bindirmek; taşımak",
     "vi": "đưa người đi"
    },
    "ex": {
@@ -3345,12 +3345,12 @@
     "pt": "amar",
     "fr": "aimer",
     "de": "lieben",
-    "id": "cinta",
+    "id": "mencintai",
     "th": "รัก",
     "zh": "爱",
     "ja": "愛する",
     "hi": "प्यार करना",
-    "ar": "حب",
+    "ar": "يحب",
     "ru": "любить",
     "tr": "sevmek"
    },
@@ -3516,13 +3516,13 @@
     "de": "für immer",
     "id": "selamanya",
     "th": "ตลอดไป",
-    "zh": "永永",
+    "zh": "永远",
     "ja": "永遠に",
     "ko": "영영",
     "hi": "सदैव",
     "ar": "إلى الأبد",
     "ru": "вечно",
-    "tr": "sonsuz"
+    "tr": "sonsuza dek"
    },
    "ex": {
     "ko": "그는 영영 안 갈 거예요.",
@@ -3556,7 +3556,7 @@
     "pt": "declaração",
     "fr": "déclaration",
     "de": "Aussage",
-    "vi": "phát biểu",
+    "vi": "lời khai",
     "id": "pernyataan",
     "th": "คำแถลง",
     "zh": "陈述",
