@@ -64,7 +64,7 @@ if (LTL && process.env.LT_URL) { await ltPrefetch(process.env.LT_URL, LTL, [...p
 else if (LTL && process.env.CI) E(`thiếu LT_URL – cổng LanguageTool bắt buộc cho ${TL}`);
 else if (LTL) console.log(`(bỏ qua LanguageTool – chưa có LT_URL; CI chạy đủ)`);
 // Q3 (dispatch-queue): ngôn ngữ đã viết lại "Can do" → không đuôi (4 từ cuối) nào lặp ≥ 3 lần; thêm ngôn ngữ vào danh sách khi xong Q3 của nó
-const CANDO_TAIL = new Set(['pt']);
+const CANDO_TAIL = new Set(['pt', 'ko']);
 if (TL && CANDO_TAIL.has(TL)) {
   const tails = new Map();
   for (const p of pts.values()) { const t = String(p.can_do_en || '').toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, '').split(/\s+/).filter(Boolean).slice(-4).join(' '); tails.set(t, [...(tails.get(t) || []), p.id]); }
