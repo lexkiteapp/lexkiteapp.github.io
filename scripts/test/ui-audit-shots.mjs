@@ -253,33 +253,45 @@ if (!EXT) for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['lig
     }
     await page.evaluate(() => { try { localStorage.removeItem('lk.wi'); localStorage.removeItem('lk.ses'); } catch (e) {} });
   } catch (e) { /* ảnh thẻ wi là phụ, không chặn */ }
-  // D7 nói/viết có phản hồi (cờ sw): Phiên ?ses=1 với sw=0 (trước) và sw=1 (sau) → bước nói (sau: dựng phản hồi từng từ bằng lời giả – máy CI không có micro) + bước viết (câu có lỗi → câu đã sửa) · chỉ ảnh
+  // D7 nói/viết có phản hồi (cờ sw): Phiên ?ses=1 với sw=0 (trước, nhóm đối chứng) và sw=1 (sau) · bước nói: lời giả (máy CI không có micro) → sau: chấm từng từ + Nghe mẫu/Nghe lại mình,
+  // trước: dòng "Bạn nói: …" như bản cũ · bước viết (#lsn.ses-w, KHÔNG nhầm ô gõ từ): gõ câu sai → sau: bấm Kiểm tra, chờ khối câu đã sửa + Vì sao; trước: nhóm đối chứng không có Kiểm tra (nút Xong đi tiếp) nên chụp ô đã gõ + câu mẫu
+  // đo: cuộn ngang, nút < 44 px, khối phản hồi che nút chân → ghi first-lesson.txt (SWM …) · chỉ ảnh, lỗi không chặn
   try {
+    if (VPS[vn] && VPS[vn].width) await page.setViewportSize(vn === 'm' ? { width: 390, height: 844 } : { width: 1280, height: 800 }); // brief D7: ảnh 390 + 1280
     const BTN = ['#nextQ:not([disabled])', '#gotIt:not([disabled])', '#lsnGo:not([disabled])', '#lsnNext:not([disabled])', '#lsnSk', '#lsnIdk:not([disabled])'];
-    const step = async () => { for (const q of BTN) { const b = await page.$(q); if (b) { await b.evaluate(e => e.click()).catch(() => {}); await page.waitForTimeout(700); return true; } } return false; };
+    const step = async () => { for (const q of BTN) { const b = await page.$(q); if (b) { await b.evaluate(e => e.click()).catch(() => {}); await page.waitForTimeout(600); return true; } } return false; };
+    const WR = '#lsn.ses-w #lsnBody .lsn-in', SAY = '#lsnMic';
+    const measure = async nm => fs.appendFileSync(`${OUT}/first-lesson.txt`, `SWM ${vn} ${scheme} ${nm}: ` + await page.evaluate(() => {
+      const de = document.documentElement, hs = de.scrollWidth > de.clientWidth + 1 ? `cuộn ngang ${de.scrollWidth}>${de.clientWidth}` : 'không cuộn ngang';
+      const bs = [...document.querySelectorAll('.sw-ab .btn, #lsnGo, #lsnSk, #lsnMic')].filter(b => b.offsetParent), small = bs.filter(b => b.getBoundingClientRect().height < 44).map(b => b.id || b.dataset.sw || b.className);
+      const fb = document.querySelector('.sw-spk, .sw-wr, .sw-tip'), r = fb && fb.getBoundingClientRect(), cover = r ? bs.filter(b => { const q = b.getBoundingClientRect(); return !fb.contains(b) && q.top < r.bottom && q.bottom > r.top && q.left < r.right && q.right > r.left; }).map(b => b.id) : [];
+      return `${hs} · nút <44px: ${small.join(',') || 'không'} · khối che nút: ${cover.join(',') || 'không'}`; }) + '\n');
     for (const sw of ['0', '1']) {
       const tag = sw === '1' ? '' : '_before';
       await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/'); await page.waitForTimeout(300);
       await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, `#/lesson/go?ses=1&sw=${sw}`); await page.waitForTimeout(2500);
-      for (let i = 0; i < 24 && !(await page.$('#lsnMic')) && !(await page.$('#lsnBody .lsn-in')); i++) if (!(await step())) break;
-      if (await page.$('#lsnMic')) {
-        if (sw === '1') await page.evaluate(() => { const it = window.LessonUI && LessonUI.cur ? LessonUI.cur() : null, el = document.getElementById('lsnHeard'), b = document.querySelector('#lsnBody b'), tgt = (it && it.answer) || (b && b.textContent) || 'I drink coffee every morning'; const w = tgt.split(/\s+/); if (el && window.SpeakWrite) SpeakWrite.speak(el, { target: tgt, heard: w.filter((x, i) => i !== Math.min(1, w.length - 1)).join(' '), audio: 'blob:demo', say: () => {}, note: '' }); });
+      for (let i = 0; i < 60 && !(await page.$(SAY)) && !(await page.$(WR)); i++) if (!(await step())) break;
+      const sayAt = !!(await page.$(SAY));
+      if (sayAt) {
+        await page.evaluate(on => { const el = document.getElementById('lsnHeard'), b = document.querySelector('#lsnBody b, #lsnBody [lang="en"], #lsnBub b'), tgt = ((b && b.textContent) || 'I drink coffee every morning').trim(), w = tgt.split(/\s+/), heard = w.filter((x, i) => w.length < 2 || i !== 1).join(' ');
+          if (!el) return; if (on && window.SpeakWrite) SpeakWrite.speak(el, { target: tgt, heard, audio: 'blob:demo', say: () => {}, note: '' }); else el.textContent = (window.t ? t('Bạn nói: {s}', { s: heard }) : 'You said: ' + heard); el.scrollIntoView({ block: 'center' }); }, sw === '1');
         await page.waitForTimeout(400); await page.addStyleTag({ content: still }).catch(() => {});
-        const f = `${OUT}/shots/${vn}-${scheme}-sw_say${tag}.jpg`; await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: 'sw_say' + tag, f });
+        const f = `${OUT}/shots/${vn}-${scheme}-sw_say${tag}.jpg`; await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: 'sw_say' + tag, f }); await measure('sw_say' + tag);
       }
-      for (let i = 0; i < 12 && !(await page.$('#lsnBody .lsn-in')); i++) if (!(await step())) break;
-      const inp = await page.$('#lsnBody .lsn-in');
+      for (let i = 0; i < 30 && !(await page.$(WR)); i++) if (!(await step())) break;
+      const inp = await page.$(WR); let fbk = false;
       if (inp) {
-        const w = await page.evaluate(() => { const m = /[“"]([^”"]+)[”"]/.exec((document.getElementById('lsnBub') || {}).textContent || ''); return m ? m[1] : 'coffee'; });
+        const w = await page.evaluate(() => { const m = /[“"«„]([^”"»“]+)[”"»“]/.exec((document.getElementById('lsnBub') || {}).textContent || ''); return m ? m[1] : 'coffee'; });
         await inp.fill(`i could of used ${w} yesterday`).catch(() => {});
-        if (sw === '1') { const go = await page.$('#lsnGo'); if (go) { await go.evaluate(e => e.click()); await page.waitForTimeout(1500); } }
-        await page.addStyleTag({ content: still }).catch(() => {});
-        const f = `${OUT}/shots/${vn}-${scheme}-sw_write${tag}.jpg`; await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: 'sw_write' + tag, f });
+        if (sw === '1') { const go = await page.$('#lsnGo'); if (go) { await go.evaluate(e => e.click()); await page.waitForSelector('#swWr .sw-wr, #swWr .sw-tip', { timeout: 8000 }).catch(() => {}); } fbk = !!(await page.$('#swWr .sw-wr, #swWr .sw-tip')); }
+        await page.evaluate(() => { const x = document.getElementById('swWr') || document.querySelector('#lsnBody .lsn-in'); if (x) x.scrollIntoView({ block: 'center' }); });
+        await page.waitForTimeout(300); await page.addStyleTag({ content: still }).catch(() => {});
+        const f = `${OUT}/shots/${vn}-${scheme}-sw_write${tag}.jpg`; await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: 'sw_write' + tag, f }); await measure('sw_write' + tag);
       }
-      fs.appendFileSync(`${OUT}/first-lesson.txt`, `SW ${vn} ${scheme} sw=${sw}: ${inp ? 'tới bước viết' : 'KHÔNG tới bước viết'}${sw === '1' && (await page.$('#swWr .sw-wr, #swWr .sw-tip')) ? ' · có phản hồi viết' : ''}\n`);
+      fs.appendFileSync(`${OUT}/first-lesson.txt`, `SW ${vn} ${scheme} sw=${sw}: ${sayAt ? 'tới bước nói' : 'KHÔNG tới bước nói'} · ${inp ? 'tới bước viết' : 'KHÔNG tới bước viết'}${sw === '1' ? (fbk ? ' · có phản hồi viết' : ' · KHÔNG có phản hồi viết') : ''}\n`);
     }
     await page.evaluate(() => { try { localStorage.removeItem('lk.sw'); localStorage.removeItem('lk.ses'); } catch (e) {} });
-  } catch (e) { /* ảnh D7 là phụ, không chặn */ }
+  } catch (e) { /* ảnh D7 là phụ, không chặn */ } finally { if (VPS[vn] && VPS[vn].width) await page.setViewportSize({ width: VPS[vn].width, height: VPS[vn].height }).catch(() => {}); }
   // Ôn thẻ (#/review → phiên): mặt trước → mặt sau → cuộn tới đáy, thường + chữ lớn (125%) · chỉ ảnh + đo, ép chế độ 'flip' để có thẻ lật như người học thường gặp
   try {
     for (const big of [false, true]) {
