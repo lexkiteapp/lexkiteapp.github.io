@@ -63,6 +63,13 @@ const LTL = TL && TL_GEN[TL]?.lt;
 if (LTL && process.env.LT_URL) { await ltPrefetch(process.env.LT_URL, LTL, [...pts.values()].map(p => p.example)); for (const p of pts.values()) if (p.example) for (const m of await ltErrors(process.env.LT_URL, LTL, p.example)) E(`điểm ${p.id}: LanguageTool – ${m}`); }
 else if (LTL && process.env.CI) E(`thiếu LT_URL – cổng LanguageTool bắt buộc cho ${TL}`);
 else if (LTL) console.log(`(bỏ qua LanguageTool – chưa có LT_URL; CI chạy đủ)`);
+// Q3 (dispatch-queue): ngôn ngữ đã viết lại "Can do" → không đuôi (4 từ cuối) nào lặp ≥ 3 lần; thêm ngôn ngữ vào danh sách khi xong Q3 của nó
+const CANDO_TAIL = new Set(['pt']);
+if (TL && CANDO_TAIL.has(TL)) {
+  const tails = new Map();
+  for (const p of pts.values()) { const t = String(p.can_do_en || '').toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, '').split(/\s+/).filter(Boolean).slice(-4).join(' '); tails.set(t, [...(tails.get(t) || []), p.id]); }
+  for (const [t, ids] of tails) if (ids.length >= 3) E(`can_do_en: đuôi "${t}" lặp ${ids.length} lần (${ids.slice(0, 4).join(', ')}…) – mỗi đuôi tối đa 2`);
+}
 if (TL && pts.size < MIN_TL) E(`kho ${TL}: ${pts.size} điểm < ${MIN_TL} (spec ≈ 220, không cắt)`);
 // mọi bài ↔ ≥ 1 điểm
 const lessonPts = new Map([...lessons.keys()].map(id => [id, []]));
