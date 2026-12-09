@@ -32,8 +32,14 @@
   const seenSay = new Set(); let sayEl = null, sayT = 0;
   // Neo ở góc dưới-trái ngay trên thanh dưới (gần nút giáo viên), KHÔNG che tiêu đề/thanh trên; cả khối không chặn chạm trừ nút 🔊/✕ (≥ 44 px); tự tắt sau 5 s (dừng khi đang focus nút)
   function place() {
-    const bn = D.getElementById('bnav'), br = bn && bn.offsetParent !== null ? bn.getBoundingClientRect() : null, vw = D.getElementById('view'), vr = vw ? vw.getBoundingClientRect() : { left: 0 };
-    sayEl.style.left = Math.max(12, Math.round(vr.left) + 12) + 'px'; sayEl.style.bottom = (br && br.height ? Math.round(g.innerHeight - br.top) + 12 : 16) + 'px';
+    // Cao hơn MỌI phần tử cố định ở đáy (thanh dưới thật – Stitch hoặc cũ, nút giáo viên…) + 8 px; bỏ thanh bên (cao hơn 40 % khung) và chính bong bóng
+    const H = g.innerHeight, vw = D.getElementById('view'), vr = vw ? vw.getBoundingClientRect() : { left: 0 }, left = Math.max(12, Math.round(vr.left) + 12); let top = H;
+    for (const x of D.body.querySelectorAll(':scope > *, :scope > * > *')) {
+      if (x === sayEl || !x.offsetParent && g.getComputedStyle(x).position !== 'fixed') continue; const cs = g.getComputedStyle(x); if (cs.position !== 'fixed' || cs.display === 'none' || cs.visibility === 'hidden') continue;
+      const r = x.getBoundingClientRect(); if (!r.width || !r.height || r.top < H * 0.6 || r.bottom < H - 2 && r.bottom < H * 0.75 || r.left > left + 360) continue; top = Math.min(top, r.top);
+    }
+    const sa = parseFloat(g.getComputedStyle(D.documentElement).getPropertyValue('--sab')) || 0;
+    sayEl.style.left = left + 'px'; sayEl.style.bottom = Math.round(H - top + 8 + (top >= H ? sa + 8 : 0)) + 'px';
   }
   const hideSay = () => { clearTimeout(sayT); if (sayEl) sayEl.hidden = true; };
   function showSay(text, who) {
