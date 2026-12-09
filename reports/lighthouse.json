@@ -1,7 +1,7 @@
 {
  "home": {
   "url": "https://lexkite.com/en/",
-  "at": "2026-12-02T05:25:15.405Z",
+  "at": "2026-12-09T00:15:59.693Z",
   "scores": {
    "performance": 98,
    "accessibility": 100,
@@ -9,14 +9,14 @@
    "seo": 100
   },
   "metrics": {
-   "first-contentful-paint": "1.8 s",
-   "largest-contentful-paint": "2.0 s",
+   "first-contentful-paint": "1.9 s",
+   "largest-contentful-paint": "1.9 s",
    "total-blocking-time": "0 ms",
    "cumulative-layout-shift": "0.014",
-   "speed-index": "1.8 s"
+   "speed-index": "1.9 s"
   },
   "fails": [
-   "First Contentful Paint – 1.8 s",
+   "First Contentful Paint – 1.9 s",
    "Serve static assets with an efficient cache policy – 1 resource found",
    "Properly size images – Potential savings of 8 KiB"
   ],
@@ -28,53 +28,54 @@
     "div.oh > div.ra > span.zb > img.uf <img class=\"uf ra af\" src=\"/teach/ama/idle-poster.webp\" alt=\"Ama\" width=\"260\" height=\"225\" decoding=\"async\" fetchpriority=\"high\">"
    ]
   },
-  "lcp": "largest-contentful-paint=\"2.0 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
+  "lcp": "largest-contentful-paint=\"1.9 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
  },
  "vi/blog/": {
   "url": "https://lexkite.com/vi/blog/",
-  "at": "2026-12-02T05:27:41.694Z",
+  "at": "2026-12-09T00:17:52.152Z",
   "scores": {
-   "performance": 98,
+   "performance": 97,
    "accessibility": 100,
    "best-practices": 100,
    "seo": 100
   },
   "metrics": {
-   "first-contentful-paint": "1.6 s",
-   "largest-contentful-paint": "2.2 s",
+   "first-contentful-paint": "1.7 s",
+   "largest-contentful-paint": "2.3 s",
    "total-blocking-time": "0 ms",
    "cumulative-layout-shift": "0",
-   "speed-index": "1.6 s"
+   "speed-index": "1.7 s"
   },
   "fails": [
-   "Serve static assets with an efficient cache policy – 1 resource found",
-   "Properly size images – Potential savings of 70 KiB"
+   "Serve static assets with an efficient cache policy – 2 resources found",
+   "Properly size images – Potential savings of 55 KiB"
   ],
   "failItems": {
    "uses-long-cache-ttl": [
-    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://lexkite.com/packs/meta/pixel.js"
    ],
    "uses-responsive-images": [
-    "a.ti > div.pic > picture > img <img src=\"https://media.lexkite.com/blog/reading-91dfd59ff9-960.avif\" alt=\"Màn hình chọn bài đọc của Lexkite với các chủ đề như làm việc bốn ngày một…\" width=\"1920\" height=\"1200\" fetchprior",
-    "a.ti > div.pic > picture > img <img src=\"https://media.lexkite.com/blog/mock-8e7cf27c36-960.avif\" alt=\"Trang thi thử IELTS bốn kỹ năng trong Lexkite với cấu trúc bài thi và lịch…\" width=\"1920\" height=\"1200\" loading=\"lazy",
-    "a.ti > div.pic > picture > img <img src=\"https://media.lexkite.com/blog/task1-7bceafebf0-960.avif\" alt=\"Mục Writing Task 1 Academic của Lexkite: biểu đồ đường, cột, tròn, bảng, q…\" width=\"1920\" height=\"1200\" fetchpriorit",
-    "a.ti > div.pic > picture > img <img src=\"https://media.lexkite.com/blog/phrases-036e2ff97d-960.avif\" alt=\"Sổ cụm từ &amp; cấu trúc trong Lexkite: thêm cụm hay và câu hay, bài mẫu có ch…\" width=\"1920\" height=\"1200\" loadin"
+    "a.ti > div.pic > picture > img <img src=\"https://media.lexkite.com/blog/reading-91dfd59ff9-960.avif\" alt=\"Danh sách bài đọc IELTS theo cấp độ A2–C1 trong Lexkite, như “The Rise of …\" width=\"1920\" height=\"1200\" fetchprior",
+    "a.ti > div.pic > picture > img <img src=\"https://media.lexkite.com/blog/task1-7bceafebf0-960.avif\" alt=\"Mục Writing Task 1 Academic của Lexkite: biểu đồ đường, cột, tròn, bảng, q…\" width=\"1920\" height=\"1200\" loading=\"laz",
+    "a.ti > div.pic > picture > img <img src=\"https://media.lexkite.com/blog/phrases-036e2ff97d-960.avif\" alt=\"Màn hình “Phrases &amp; structures” cho phép lưu cụm từ và đối chiếu với bài m…\" width=\"1920\" height=\"1200\" loadin",
+    "a.ti > div.pic > picture > img <img src=\"https://media.lexkite.com/blog/speaking-73984533e9-960.avif\" alt=\"Phòng luyện Speaking của Lexkite với Part 1, 2, 3 theo chủ đề, câu hỏi mẫu…\" width=\"1920\" height=\"1200\" loading=\""
    ]
   },
-  "lcp": "largest-contentful-paint=\"2.2 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
+  "lcp": "largest-contentful-paint=\"2.3 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
  },
  "en/": {
   "url": "https://lexkite.com/en/",
-  "at": "2026-12-02T05:25:40.601Z",
+  "at": "2026-12-09T00:16:22.874Z",
   "scores": {
-   "performance": 98,
+   "performance": 99,
    "accessibility": 100,
    "best-practices": 100,
    "seo": 100
   },
   "metrics": {
    "first-contentful-paint": "1.8 s",
-   "largest-contentful-paint": "2.0 s",
+   "largest-contentful-paint": "1.9 s",
    "total-blocking-time": "0 ms",
    "cumulative-layout-shift": "0.014",
    "speed-index": "1.8 s"
@@ -91,45 +92,44 @@
     "div.oh > div.ra > span.zb > img.uf <img class=\"uf ra af\" src=\"/teach/ama/idle-poster.webp\" alt=\"Ama\" width=\"260\" height=\"225\" decoding=\"async\" fetchpriority=\"high\">"
    ]
   },
-  "lcp": "largest-contentful-paint=\"2.0 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
+  "lcp": "largest-contentful-paint=\"1.9 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
  },
  "app/": {
   "url": "https://lexkite.com/app/#/welcome",
-  "at": "2026-12-02T05:26:38.344Z",
+  "at": "2026-12-09T00:17:22.576Z",
   "scores": {
    "performance": 97,
    "accessibility": 98,
    "best-practices": 100,
-   "seo": 92
+   "seo": 100
   },
   "metrics": {
-   "first-contentful-paint": "1.9 s",
-   "largest-contentful-paint": "2.0 s",
-   "total-blocking-time": "90 ms",
+   "first-contentful-paint": "2.0 s",
+   "largest-contentful-paint": "2.2 s",
+   "total-blocking-time": "10 ms",
    "cumulative-layout-shift": "0",
-   "speed-index": "2.0 s"
+   "speed-index": "2.4 s"
   },
   "fails": [
-   "First Contentful Paint – 1.9 s",
-   "Time to Interactive – 8.9 s",
-   "Minimize main-thread work – 3.1 s",
+   "First Contentful Paint – 2.0 s",
+   "Time to Interactive – 8.2 s",
+   "Minimize main-thread work – 2.5 s",
    "Heading elements are not in a sequentially-descending order",
    "Elements with visible text labels do not have matching accessible names.",
    "Serve static assets with an efficient cache policy – 2 resources found",
-   "Reduce unused CSS – Potential savings of 26 KiB",
-   "Reduce unused JavaScript – Potential savings of 51 KiB",
+   "Reduce unused CSS – Potential savings of 35 KiB",
+   "Reduce unused JavaScript – Potential savings of 26 KiB",
    "Properly size images – Potential savings of 27 KiB",
    "Remove duplicate modules in JavaScript bundles – Potential savings of 2 KiB",
    "Avoid serving legacy JavaScript to modern browsers – Potential savings of 9 KiB",
-   "Avoid an excessive DOM size – 848 elements",
-   "Document does not have a valid `rel=canonical`"
+   "Avoid an excessive DOM size – 847 elements"
   ],
   "failItems": {
    "mainthread-work-breakdown": [
-    "{\"group\":\"scriptEvaluation\",\"groupLabel\":\"Script Evaluation\",\"duration\":1012.8479999999951}",
-    "{\"group\":\"other\",\"groupLabel\":\"Other\",\"duration\":874.3599999999892}",
-    "{\"group\":\"styleLayout\",\"groupLabel\":\"Style & Layout\",\"duration\":871.4240000000005}",
-    "{\"group\":\"scriptParseCompile\",\"groupLabel\":\"Script Parsing & Compilation\",\"duration\":141.904}"
+    "{\"group\":\"other\",\"groupLabel\":\"Other\",\"duration\":865.54799999999}",
+    "{\"group\":\"scriptEvaluation\",\"groupLabel\":\"Script Evaluation\",\"duration\":835.6400000000035}",
+    "{\"group\":\"styleLayout\",\"groupLabel\":\"Style & Layout\",\"duration\":564.4040000000006}",
+    "{\"group\":\"scriptParseCompile\",\"groupLabel\":\"Script Parsing & Compilation\",\"duration\":92.692}"
    ],
    "heading-order": [
     "div.[border-radius:16px] > div.p-3 > div.flex > h4.text-sm <h4 class=\"text-sm font-bold leading-snug lt:text-[#162124] dk:text-[#EAF2F2]\">"
@@ -142,11 +142,11 @@
     "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
    ],
    "unused-css-rules": [
-    "https://lexkite.com/h/css/style.61b1a791a7.css"
+    "https://lexkite.com/h/css/style.10b8083fa4.css",
+    "https://lexkite.com/h/css/lazy-ui.46f3e0650a.css"
    ],
    "unused-javascript": [
-    "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js",
-    "https://lexkite.com/h/js/app.7eafc668bc.js"
+    "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"
    ],
    "uses-responsive-images": [
     "div#wKit > span.tslot > span.tslot-fig > img.tslot-img <img class=\"tslot-img\" src=\"https://lexkite.com/teach/ama/still-happy.webp\" alt=\"\" width=\"152\" height=\"132\" decoding=\"async\" loading=\"lazy\">"
@@ -158,16 +158,16 @@
     "https://apis.google.com/_/scs/abc-static/_/js/k=gapi.lb.en.smUXTMp7CeY.O/m=gapi_iframes/rt=j/sv=1/d=1/ed=1/rs=AHpOoo_-UMASGI-dbLvJPxfO6N46l3l46A/cb=gapi.loaded_0?le=scs"
    ],
    "dom-size": [
-    "{\"statistic\":\"Total DOM Elements\",\"value\":{\"type\":\"numeric\",\"granularity\":1,\"value\":848}}",
+    "{\"statistic\":\"Total DOM Elements\",\"value\":{\"type\":\"numeric\",\"granularity\":1,\"value\":847}}",
     "div.w-9 > span.material-symbols-rounded > svg.msv > path <path d=\"M411-320 634-463Q643-469 643-480Q643-491 634-497L411-640Q401-647 390-641Q3…\">",
     "body.ux1 > svg#lk-sprite <svg id=\"lk-sprite\" width=\"0\" height=\"0\" style=\"position:absolute\" aria-hidden=\"true\" focusable=\"false\">"
    ]
   },
-  "lcp": "largest-contentful-paint=\"2.0 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
+  "lcp": "largest-contentful-paint=\"2.2 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
  },
  "es/words/acquire": {
   "url": "https://lexkite.com/es/words/acquire",
-  "at": "2026-12-02T05:29:45.224Z",
+  "at": "2026-12-09T00:20:09.364Z",
   "scores": {
    "performance": 97,
    "accessibility": 100,
@@ -175,25 +175,80 @@
    "seo": 100
   },
   "metrics": {
-   "first-contentful-paint": "1.8 s",
+   "first-contentful-paint": "1.7 s",
    "largest-contentful-paint": "2.4 s",
    "total-blocking-time": "0 ms",
    "cumulative-layout-shift": "0",
-   "speed-index": "1.8 s"
+   "speed-index": "1.7 s"
   },
   "fails": [
-   "Serve static assets with an efficient cache policy – 1 resource found"
+   "Serve static assets with an efficient cache policy – 2 resources found"
   ],
   "failItems": {
    "uses-long-cache-ttl": [
-    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://lexkite.com/packs/meta/pixel.js"
    ]
   },
   "lcp": "largest-contentful-paint=\"2.4 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
  },
  "en/conversations/cafe": {
   "url": "https://lexkite.com/en/conversations/cafe",
-  "at": "2026-12-02T05:30:20.544Z",
+  "at": "2026-12-09T00:20:20.151Z",
+  "scores": {
+   "performance": 99,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "metrics": {
+   "first-contentful-paint": "1.7 s",
+   "largest-contentful-paint": "1.7 s",
+   "total-blocking-time": "0 ms",
+   "cumulative-layout-shift": "0",
+   "speed-index": "1.7 s"
+  },
+  "fails": [
+   "Serve static assets with an efficient cache policy – 2 resources found"
+  ],
+  "failItems": {
+   "uses-long-cache-ttl": [
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://lexkite.com/packs/meta/pixel.js"
+   ]
+  },
+  "lcp": "largest-contentful-paint=\"1.7 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
+ },
+ "en/grammar/past-continuous": {
+  "url": "https://lexkite.com/en/grammar/past-continuous",
+  "at": "2026-12-09T00:20:59.773Z",
+  "scores": {
+   "performance": 99,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 100
+  },
+  "metrics": {
+   "first-contentful-paint": "1.8 s",
+   "largest-contentful-paint": "1.9 s",
+   "total-blocking-time": "0 ms",
+   "cumulative-layout-shift": "0",
+   "speed-index": "1.8 s"
+  },
+  "fails": [
+   "Serve static assets with an efficient cache policy – 2 resources found"
+  ],
+  "failItems": {
+   "uses-long-cache-ttl": [
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://lexkite.com/packs/meta/pixel.js"
+   ]
+  },
+  "lcp": "largest-contentful-paint=\"1.9 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
+ },
+ "en/pronunciation/long-ee-sound": {
+  "url": "https://lexkite.com/en/pronunciation/long-ee-sound",
+  "at": "2026-12-09T00:21:21.522Z",
   "scores": {
    "performance": 99,
    "accessibility": 100,
@@ -208,71 +263,19 @@
    "speed-index": "1.8 s"
   },
   "fails": [
-   "Serve static assets with an efficient cache policy – 1 resource found"
+   "Serve static assets with an efficient cache policy – 2 resources found"
   ],
   "failItems": {
    "uses-long-cache-ttl": [
-    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://lexkite.com/packs/meta/pixel.js"
    ]
   },
   "lcp": "largest-contentful-paint=\"1.8 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
  },
- "en/grammar/past-continuous": {
-  "url": "https://lexkite.com/en/grammar/past-continuous",
-  "at": "2026-12-02T05:31:07.830Z",
-  "scores": {
-   "performance": 98,
-   "accessibility": 100,
-   "best-practices": 100,
-   "seo": 100
-  },
-  "metrics": {
-   "first-contentful-paint": "1.8 s",
-   "largest-contentful-paint": "1.9 s",
-   "total-blocking-time": "0 ms",
-   "cumulative-layout-shift": "0",
-   "speed-index": "1.8 s"
-  },
-  "fails": [
-   "Serve static assets with an efficient cache policy – 1 resource found"
-  ],
-  "failItems": {
-   "uses-long-cache-ttl": [
-    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
-   ]
-  },
-  "lcp": "largest-contentful-paint=\"1.9 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
- },
- "en/pronunciation/long-ee-sound": {
-  "url": "https://lexkite.com/en/pronunciation/long-ee-sound",
-  "at": "2026-12-02T05:31:32.251Z",
-  "scores": {
-   "performance": 98,
-   "accessibility": 100,
-   "best-practices": 100,
-   "seo": 100
-  },
-  "metrics": {
-   "first-contentful-paint": "1.8 s",
-   "largest-contentful-paint": "2.0 s",
-   "total-blocking-time": "0 ms",
-   "cumulative-layout-shift": "0",
-   "speed-index": "1.8 s"
-  },
-  "fails": [
-   "First Contentful Paint – 1.8 s",
-   "Serve static assets with an efficient cache policy – 1 resource found"
-  ],
-  "failItems": {
-   "uses-long-cache-ttl": [
-    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
-   ]
-  },
-  "lcp": "largest-contentful-paint=\"2.0 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
- },
  "vi/blog/gerund-va-to-infinitive/": {
   "url": "https://lexkite.com/vi/blog/gerund-va-to-infinitive/",
-  "at": "2026-12-02T05:27:53.589Z",
+  "at": "2026-12-09T00:18:36.135Z",
   "scores": {
    "performance": 98,
    "accessibility": 100,
@@ -280,67 +283,69 @@
    "seo": 100
   },
   "metrics": {
-   "first-contentful-paint": "1.8 s",
+   "first-contentful-paint": "1.9 s",
    "largest-contentful-paint": "2.1 s",
    "total-blocking-time": "0 ms",
    "cumulative-layout-shift": "0",
-   "speed-index": "1.8 s"
+   "speed-index": "1.9 s"
   },
   "fails": [
-   "First Contentful Paint – 1.8 s",
-   "Serve static assets with an efficient cache policy – 1 resource found"
+   "First Contentful Paint – 1.9 s",
+   "Serve static assets with an efficient cache policy – 2 resources found"
   ],
   "failItems": {
    "uses-long-cache-ttl": [
-    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://lexkite.com/packs/meta/pixel.js"
    ]
   },
   "lcp": "largest-contentful-paint=\"2.1 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
  },
  "vi/words/": {
   "url": "https://lexkite.com/vi/words/",
-  "at": "2026-12-02T05:28:51.494Z",
+  "at": "2026-12-09T00:18:47.152Z",
   "scores": {
-   "performance": 96,
+   "performance": 93,
    "accessibility": 100,
    "best-practices": 100,
    "seo": 100
   },
   "metrics": {
-   "first-contentful-paint": "2.1 s",
-   "largest-contentful-paint": "2.2 s",
-   "total-blocking-time": "140 ms",
+   "first-contentful-paint": "2.3 s",
+   "largest-contentful-paint": "2.5 s",
+   "total-blocking-time": "150 ms",
    "cumulative-layout-shift": "0",
-   "speed-index": "2.1 s"
+   "speed-index": "2.3 s"
   },
   "fails": [
-   "First Contentful Paint – 2.1 s",
-   "Max Potential First Input Delay – 330 ms",
+   "First Contentful Paint – 2.3 s",
+   "Max Potential First Input Delay – 430 ms",
    "Minimize main-thread work – 2.3 s",
-   "Serve static assets with an efficient cache policy – 1 resource found",
-   "Avoid an excessive DOM size – 11,539 elements"
+   "Serve static assets with an efficient cache policy – 2 resources found",
+   "Avoid an excessive DOM size – 20,543 elements"
   ],
   "failItems": {
    "mainthread-work-breakdown": [
-    "{\"group\":\"styleLayout\",\"groupLabel\":\"Style & Layout\",\"duration\":1275.2}",
-    "{\"group\":\"other\",\"groupLabel\":\"Other\",\"duration\":597.6959999999789}",
-    "{\"group\":\"parseHTML\",\"groupLabel\":\"Parse HTML & CSS\",\"duration\":149.89600000000002}",
-    "{\"group\":\"paintCompositeRender\",\"groupLabel\":\"Rendering\",\"duration\":145.58399999999997}"
+    "{\"group\":\"styleLayout\",\"groupLabel\":\"Style & Layout\",\"duration\":1355.4799999999987}",
+    "{\"group\":\"other\",\"groupLabel\":\"Other\",\"duration\":535.7279999999997}",
+    "{\"group\":\"paintCompositeRender\",\"groupLabel\":\"Rendering\",\"duration\":198.94400000000002}",
+    "{\"group\":\"parseHTML\",\"groupLabel\":\"Parse HTML & CSS\",\"duration\":100.356}"
    ],
    "uses-long-cache-ttl": [
-    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://lexkite.com/packs/meta/pixel.js"
    ],
    "dom-size": [
-    "{\"statistic\":\"Total DOM Elements\",\"value\":{\"type\":\"numeric\",\"granularity\":1,\"value\":11539}}",
+    "{\"statistic\":\"Total DOM Elements\",\"value\":{\"type\":\"numeric\",\"granularity\":1,\"value\":20543}}",
     "div.fbtns > a.fbtn > svg > rect <rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"2.5\">",
     "main#nd > article.page > section > ul.az <ul class=\"az\">"
    ]
   },
-  "lcp": "largest-contentful-paint=\"2.2 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
+  "lcp": "largest-contentful-paint=\"2.5 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
  },
  "desktop:home": {
   "url": "https://lexkite.com/en/",
-  "at": "2026-12-02T05:32:08.949Z",
+  "at": "2026-12-09T00:22:05.313Z",
   "scores": {
    "performance": 100,
    "accessibility": 100,
@@ -348,11 +353,11 @@
    "seo": 100
   },
   "metrics": {
-   "first-contentful-paint": "0.6 s",
-   "largest-contentful-paint": "0.7 s",
+   "first-contentful-paint": "0.5 s",
+   "largest-contentful-paint": "0.6 s",
    "total-blocking-time": "0 ms",
    "cumulative-layout-shift": "0",
-   "speed-index": "0.6 s"
+   "speed-index": "0.5 s"
   },
   "fails": [
    "Serve static assets with an efficient cache policy – 1 resource found",
@@ -367,19 +372,19 @@
     "div.oh > div.ra > span.zb > img.uf <img class=\"uf ra af\" src=\"/teach/ama/idle-poster.webp\" alt=\"Ama\" width=\"260\" height=\"225\" decoding=\"async\" fetchpriority=\"high\">"
    ]
   },
-  "lcp": "largest-contentful-paint=\"0.7 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
+  "lcp": "largest-contentful-paint=\"0.6 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
  },
  "desktop:app/": {
   "url": "https://lexkite.com/app/#/welcome",
-  "at": "2026-12-02T05:32:34.658Z",
+  "at": "2026-12-09T00:22:41.164Z",
   "scores": {
    "performance": 86,
    "accessibility": 98,
    "best-practices": 100,
-   "seo": 92
+   "seo": 100
   },
   "metrics": {
-   "first-contentful-paint": "0.6 s",
+   "first-contentful-paint": "0.5 s",
    "largest-contentful-paint": "2.5 s",
    "total-blocking-time": "0 ms",
    "cumulative-layout-shift": "0",
@@ -391,12 +396,11 @@
    "Heading elements are not in a sequentially-descending order",
    "Elements with visible text labels do not have matching accessible names.",
    "Serve static assets with an efficient cache policy – 1 resource found",
-   "Reduce unused CSS – Potential savings of 26 KiB",
-   "Reduce unused JavaScript – Potential savings of 52 KiB",
+   "Reduce unused CSS – Potential savings of 36 KiB",
+   "Reduce unused JavaScript – Potential savings of 27 KiB",
    "Properly size images – Potential savings of 29 KiB",
    "Remove duplicate modules in JavaScript bundles – Potential savings of 2 KiB",
-   "Avoid an excessive DOM size – 1,019 elements",
-   "Document does not have a valid `rel=canonical`"
+   "Avoid an excessive DOM size – 1,018 elements"
   ],
   "failItems": {
    "heading-order": [
@@ -409,11 +413,11 @@
     "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
    ],
    "unused-css-rules": [
-    "https://lexkite.com/h/css/style.61b1a791a7.css"
+    "https://lexkite.com/h/css/style.10b8083fa4.css",
+    "https://lexkite.com/h/css/lazy-ui.46f3e0650a.css"
    ],
    "unused-javascript": [
-    "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js",
-    "https://lexkite.com/h/js/app.7eafc668bc.js"
+    "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"
    ],
    "uses-responsive-images": [
     "div#wKit > span.tslot > span.tslot-fig > img.tslot-img <img class=\"tslot-img\" src=\"https://lexkite.com/teach/ama/still-happy.webp\" alt=\"\" width=\"208\" height=\"181\" decoding=\"async\" loading=\"lazy\">"
@@ -422,7 +426,7 @@
     "{\"source\":\"Other\",\"wastedBytes\":1908,\"url\":\"\",\"totalBytes\":0,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"url\":\"https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js\"},{\"url\":\"https://www.gstatic.com/firebasejs/1"
    ],
    "dom-size": [
-    "{\"statistic\":\"Total DOM Elements\",\"value\":{\"type\":\"numeric\",\"granularity\":1,\"value\":1019}}",
+    "{\"statistic\":\"Total DOM Elements\",\"value\":{\"type\":\"numeric\",\"granularity\":1,\"value\":1018}}",
     "button#wSay > span.material-symbols-rounded > svg.msv > path <path d=\"M760-481Q760-564 716-632Q672-701 598-735Q583-742 576-756Q569-771 574-786Q5…\">",
     "body.ux1 > svg#lk-sprite <svg id=\"lk-sprite\" width=\"0\" height=\"0\" style=\"position:absolute\" aria-hidden=\"true\" focusable=\"false\">"
    ]
@@ -431,7 +435,7 @@
  },
  "desktop:vi/blog/gerund-va-to-infinitive/": {
   "url": "https://lexkite.com/vi/blog/gerund-va-to-infinitive/",
-  "at": "2026-12-02T05:33:29.535Z",
+  "at": "2026-12-09T00:23:15.334Z",
   "scores": {
    "performance": 100,
    "accessibility": 100,
@@ -439,25 +443,26 @@
    "seo": 100
   },
   "metrics": {
-   "first-contentful-paint": "0.5 s",
-   "largest-contentful-paint": "0.5 s",
+   "first-contentful-paint": "0.6 s",
+   "largest-contentful-paint": "0.7 s",
    "total-blocking-time": "0 ms",
    "cumulative-layout-shift": "0",
-   "speed-index": "0.5 s"
+   "speed-index": "0.6 s"
   },
   "fails": [
-   "Serve static assets with an efficient cache policy – 1 resource found"
+   "Serve static assets with an efficient cache policy – 2 resources found"
   ],
   "failItems": {
    "uses-long-cache-ttl": [
-    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://lexkite.com/packs/meta/pixel.js"
    ]
   },
-  "lcp": "largest-contentful-paint=\"0.5 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
+  "lcp": "largest-contentful-paint=\"0.7 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
  },
  "desktop:es/words/acquire": {
   "url": "https://lexkite.com/es/words/acquire",
-  "at": "2026-12-02T05:34:05.626Z",
+  "at": "2026-12-09T00:23:47.781Z",
   "scores": {
    "performance": 100,
    "accessibility": 100,
@@ -465,20 +470,21 @@
    "seo": 100
   },
   "metrics": {
-   "first-contentful-paint": "0.5 s",
-   "largest-contentful-paint": "0.5 s",
+   "first-contentful-paint": "0.6 s",
+   "largest-contentful-paint": "0.7 s",
    "total-blocking-time": "0 ms",
    "cumulative-layout-shift": "0",
-   "speed-index": "0.5 s"
+   "speed-index": "0.6 s"
   },
   "fails": [
-   "Serve static assets with an efficient cache policy – 1 resource found"
+   "Serve static assets with an efficient cache policy – 2 resources found"
   ],
   "failItems": {
    "uses-long-cache-ttl": [
-    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "https://lexkite.com/packs/meta/pixel.js"
    ]
   },
-  "lcp": "largest-contentful-paint=\"0.5 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
+  "lcp": "largest-contentful-paint=\"0.7 s\" || largest-contentful-paint-element=\"\" || lcp-lazy-loaded=\"\" || prioritize-lcp-image=\"\" || render-blocking-resources=\"\""
  }
 }
