@@ -58,7 +58,8 @@
       armed = true; if (v || live || !want || !el.isConnected) return; // trạng thái hiện tại không có clip → chưa tạo decoder, chờ want()
       live = v = D.createElement('video'); v.className = 'tph-vid'; v.muted = v.defaultMuted = v.loop = v.playsInline = true; v.preload = 'auto'; v.disablePictureInPicture = true;
       v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true'); v.addEventListener('error', drop);
-      v.addEventListener('playing', () => { if (v && v.currentSrc.indexOf(`-${st}-`) > 0) go1 = true; }); v.addEventListener('ended', () => { if (ONCE[st]) fin = true; }); // ONCE: hết clip → khung cuối đứng yên, không phát lại rig.appendChild(v); fit(); src();
+      v.addEventListener('playing', () => { if (v && v.currentSrc.indexOf(`-${st}-`) > 0) go1 = true; }); v.addEventListener('ended', () => { if (ONCE[st]) fin = true; }); // ONCE: hết clip → khung cuối đứng yên, không phát lại
+      rig.appendChild(v); fit(); src();
       if (g.ResizeObserver) { ro = new ResizeObserver(fit); ro.observe(rig); }
     };
     const re = () => { if (v && th !== (dark() ? 'dark' : 'light')) { rig.classList.remove('mv'); src(); } };
