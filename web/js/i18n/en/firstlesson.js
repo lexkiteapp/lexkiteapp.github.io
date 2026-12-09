@@ -6,4 +6,6 @@
   "Làm bài 5 câu (khoảng 1 phút) để khôi phục chuỗi 🔥 {n} ngày!": "Do a 5-question lesson (about 1 minute) to restore your {n}-day streak 🔥!",
   "Viết một câu với “{w}”": "Write a sentence with “{w}”",
   "Viết một câu với “{w}” và “{v}”": "Write a sentence with “{w}” and “{v}”",
+  "Từ mới {a}/{b}": "New word {a} of {b}",
+  "Nghe rồi nói theo": "Listen, then say it",
 }); })(typeof self !== 'undefined' ? self : this);
