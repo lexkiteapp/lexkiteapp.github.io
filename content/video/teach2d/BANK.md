@@ -1776,7 +1776,7 @@
 | t2s_meme | 100.0 | 100.0 | banked | 48213776016 |
 | t2s_mid | 100.0 | 100.0 | banked | 46555003439 |
 | t2s_mixedsignals | 100.0 | 100.0 | banked | 48227101651 |
-| t2s_mood | – | – | red ×1: short: no render; wide: no render | 48238802804 |
+| t2s_mood | – | – | red ×2: short: no render; wide: no render | 48238802804 |
 | t2s_mybad | 100.0 | 100.0 | banked | 46548010011 |
 | t2s_myfault | 100.0 | 100.0 | banked | 46810590831 |
 | t2s_myplateisfull | 100.0 | 100.0 | banked | 46816745209 |
@@ -1829,11 +1829,11 @@
 | t2s_skipclass | 100.0 | 100.0 | banked | 48198907981 |
 | t2s_slay | 100.0 | 100.0 | banked | 48213776016 |
 | t2s_slipup | 100.0 | 100.0 | banked | 47125646454 |
-| t2s_smh | – | – | red ×2: short: no render; wide: no render | 48238802804 |
+| t2s_smh | – | – | red ×3: short: no render; wide: no render | 48238802804 |
 | t2s_soundslikeaplan | 100.0 | 100.0 | banked | 48213776016 |
 | t2s_spillthetea | 100.0 | 100.0 | banked | 46816745209 |
 | t2s_splurge | 100.0 | 100.0 | banked | 47125646454 |
-| t2s_spoiler | – | – | red ×1: short: no render; wide: no render | 48238802804 |
+| t2s_spoiler | – | – | red ×2: short: no render; wide: no render | 48238802804 |
 | t2s_stellar | 100.0 | 100.0 | banked | 48220517175 |
 | t2s_sus | – | – | red ×2: short: no render; wide: no render | 48227101651 |
 | t2s_sweatingbuckets | – | – | red ×3: short: no render; wide: no render | 46565500662 |
