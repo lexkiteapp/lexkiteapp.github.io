@@ -8,7 +8,7 @@
 
   const state = { cards: {}, settings: { ...DEFAULT_SETTINGS }, stats: { days: {}, newToday: { day: '', n: 0 } }, game: null, user: null };
   const allWords = () => TOPICS.flatMap(t => t.words);
-  // Tra bộ từ theo id bằng Map (bản đồ lộ trình gọi hàng nghìn… APP-NOTES §1
+  // Tra bộ từ theo id bằng Map (bản đồ lộ trình gọi hàng nghìn lần/lần vẽ – TOPICS.find tuyến tính từng là tác vụ dài #/path); TOPICS chỉ được push thêm → dựng lại khi đổi độ dài, bản đầu tiên thắng như find()
   let topIx = null;
   const topicOf = id => { if (!topIx || topIx.n !== TOPICS.length) { const m = new Map(); for (const t of TOPICS) if (!m.has(t.id)) m.set(t.id, t); topIx = { n: TOPICS.length, m }; } return topIx.m.get(id) || (App.subTopic && App.subTopic(id)); }; // + bài con lộ trình (path.js)
   const inDeck = w => !!state.cards[String(w).toLowerCase()];
@@ -58,8 +58,8 @@
 
   // Ngày có học = có ôn thẻ hoặc có XP
   function activeDays() { return Core.Streak.active(state.stats, state.game); } // khóa ngày địa phương; ngày "đóng băng" vẫn tính vào chuỗi
-  // 🧊 Đóng băng chuỗi: lỡ 1–2 ngày liền mà còn đủ lượt → tự… APP-NOTES §2
-  // Chạy lúc mở app, khi quay lại app (PWA để nền qua đêm không… APP-NOTES §3
+  // 🧊 Đóng băng chuỗi: lỡ 1–2 ngày liền mà còn đủ lượt → tự dùng (1 lượt/ngày); 7 ngày liên tiếp +1 lượt, bài đầu tiên +1 lượt (một lần đời) – trần 2.
+  // Chạy lúc mở app, khi quay lại app (PWA để nền qua đêm không nạp lại), sau mỗi lần gộp đồng bộ (máy này có thể còn dữ liệu cũ lúc mở)
   // và trước lần thưởng đầu tiên của mỗi ngày (tab để mở qua nửa đêm) – lũy đẳng: đã đóng băng thì hôm qua đã "có học".
   let freezeChecked = '';
   async function applyFreeze() {
@@ -73,7 +73,7 @@
     }
   }
   // 🛟 Cứu chuỗi: lỡ đúng 1 ngày và đã hết lượt đóng băng → Kit hỏi một lần trong ngày.
-  // App (có quảng cáo): xem quảng cáo có thưởng; web: khiên… APP-NOTES §4
+  // App (có quảng cáo): xem quảng cáo có thưởng; web: khiên miễn phí 1 lần/tháng. Chuỗi 0–1 ngày không hỏi – trừ tuần đầu học (chuỗi 1 ngày vẫn hỏi, P1-11).
   async function offerRescue() {
     const g = state.game, days = activeDays(), d = new Date(), today = todayKey(d); d.setDate(d.getDate() - 1);
     const y = todayKey(d); d.setDate(d.getDate() - 1);
@@ -106,7 +106,7 @@
   function streakLost() { const days = activeDays(), d = new Date(); if (days.has(todayKey(d))) return 0; d.setDate(d.getDate() - 1); if (days.has(todayKey(d))) return 0; let n = 0; d.setDate(d.getDate() - 1); while (days.has(todayKey(d))) { n++; d.setDate(d.getDate() - 1); } return n >= 2 ? n : 0; }
   const masteredCount = () => Object.values(state.cards).filter(c => SRS.mastery(c.srs) === 3).length;
 
-  // Số < 1000 không có dấu phân nhóm → khỏi khởi tạo Intl/ICU… APP-NOTES §5
+  // Số < 1000 không có dấu phân nhóm → khỏi khởi tạo Intl/ICU (lần đầu ~70 ms ở CPU mobile, tác vụ dài lúc khởi động – TBT). 'ar' dùng chữ số Ả Rập-Ấn → luôn qua Intl.
   const fmtInt = n => (Number.isInteger(n) && n >= 0 && n < 1000 && I18N.lang() !== 'ar' ? String(n) : n.toLocaleString(I18N.lang()));
   function updateChrome() {
     if (!state.game) return; // gọi sớm trước khi nạp xong dữ liệu (vd. đăng nhập gốc trả phiên lúc mở app) – nạp xong sẽ gọi lại
@@ -132,8 +132,8 @@
   const avatarHtml = () => `<span class="avatar">${avatarInner()}</span>`;
 
   // ---------- Theme ----------
-  // Một lựa chọn chung app ↔ trang ngoài (landing, blog, pháp… APP-NOTES §6
-  // trong <head> (scripts/lib/site-layout.mjs THEME_HEAD →… APP-NOTES §7
+  // Một lựa chọn chung app ↔ trang ngoài (landing, blog, pháp lý…): localStorage 'lk.theme' (+ mốc 'lk.themeAt'), cùng mã chống nháy
+  // trong <head> (scripts/lib/site-layout.mjs THEME_HEAD → lkT()); đổi ở tab khác → sự kiện storage. Thanh trình duyệt (meta theme-color) theo --bg.
   const fadeTheme = () => { const r = document.documentElement; if (!fadeTheme.on || matchMedia('(prefers-reduced-motion: reduce)').matches) return; r.classList.add('lk-theming'); clearTimeout(fadeTheme.tm); fadeTheme.tm = setTimeout(() => r.classList.remove('lk-theming'), 240); };
   function applyTheme(o) {
     const t = state.settings.theme, r = document.documentElement, F = t === 'light' || t === 'dark';
@@ -235,20 +235,20 @@
   const routes = {};
   const App = { enrichLater, ORIGINS, origin, forgetting, state, routes, load, reward, addWord, inDeck, allWords, topicOf, updateChrome, saveSettings, streak, streakLost, activeDays, applyFreeze, masteredCount, masteryDots, view, avatarInner }; // avatarInner: stats-page.js (gói lười statsp)
   window.App = App;
-  // Menu tài khoản MỘT bản (đầu trang Stitch điện thoại +… APP-NOTES §8
+  // Menu tài khoản MỘT bản (đầu trang Stitch điện thoại + avatar thanh trên): đủ mục mà thanh trên hẹp phải ẩn (sáng/tối, kỳ thi, XP) – không mất chức năng ở bất kỳ độ rộng/zoom nào
   App.accountMenu = () => {
     const X = (App.EXAMS || {})[App.exam ? App.exam() : 'ielts'] || {}, sh = String(X.short || '').replace(/[&<>"']/g, '');
     UI.modal(`<div class="ux1-menu"><h2>${t('Tài khoản')}</h2><p class="muted" data-m-xp>${UI.icon('star')} ${t('Tổng XP')}: <b>${fmtInt(state.game.xp)}</b></p><a class="btn" data-m="x" href="#/me">${t('Tài khoản')}</a><button type="button" class="btn ghost" data-m="exam">${t('Kỳ thi')}${sh ? ': ' + sh : ''}</button><button type="button" class="btn ghost" data-m="theme">${t('Đổi giao diện sáng/tối')}</button>${!state.user && window.Sync && Sync.gBtn ? Sync.gBtn() : ''}</div>`); // chưa đăng nhập: nút đăng nhập (avatar thanh trên lúc này mở menu) – sync.js xử lý data-acct
     const m = document.querySelector('.ux1-menu'); if (!m) return;
     m.addEventListener('click', e => { const w = e.target.closest('[data-m]'); if (!w) return; const v = w.dataset.m, c = UI.closeModal || window.closeModal; if (c) c(); if (v === 'exam' && App.examPicker) App.examPicker(); if (v === 'theme') $('#themeBtn').onclick(); });
   };
-  // Avatar thanh trên: khi nút sáng/tối bị ẩn vì thiếu chỗ (≤… APP-NOTES §9
-  // Ủy quyền trên document (pha bắt): sync.js vẽ lại #avatarBtn… APP-NOTES §10
+  // Avatar thanh trên: khi nút sáng/tối bị ẩn vì thiếu chỗ (≤ 900 px, 1024–1279 px, zoom lớn) → mở menu tài khoản thay vì sang #/me
+  //   Ủy quyền trên document (pha bắt): sync.js vẽ lại #avatarBtn bằng outerHTML (nút đăng nhập / ảnh tài khoản) → bộ nghe gắn thẳng vào nút sẽ mất
   document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('#avatarBtn'), b = $('#themeBtn'); if (!a || !b || b.getClientRects().length || e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); e.stopPropagation(); App.accountMenu(); }, true);
   // Avatar đầu trang Stitch (< 1024 px, không có nút sáng/tối) → cùng menu tài khoản (mục "Tài khoản" vẫn sang #/me)
   document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('.v2 header a[href="#/me"]'); if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); App.accountMenu(); }, true); // pha bắt: bộ chặn liên kết "#…" của index.html (<base>) đã preventDefault ở pha nổi trước bộ này
-  // 🔥 Cờ lớp giữ thói quen (docs/RETENTION.md §5): ?ret=1/0… APP-NOTES §11
-  // Đo D7: App.retArm() = 'on' (nhóm bật) | 'off' (đối chứng… APP-NOTES §12
+  // 🔥 Cờ lớp giữ thói quen (docs/RETENTION.md §5): ?ret=1/0 (thử máy này) > config ret '0' tắt khẩn / '1' bật hết > ret_pct: nhóm lk.rb (0–99, ngẫu nhiên, cố định theo máy) < ret_pct
+  // Đo D7: App.retArm() = 'on' (nhóm bật) | 'off' (đối chứng cùng cỡ: lk.rb ∈ [50, 50+pct)) | '' → retTrack gửi 1 lần/máy 'seen' và 1 lần khi chuỗi chạm 7 (functions/api/hit.js RET_EV)
   const retCfg = () => { try { return JSON.parse(localStorage.getItem('lk.cfg') || '{}').v || {}; } catch (e) { return {}; } };
   const retB = () => { try { let b = localStorage.getItem('lk.rb'); if (b == null || isNaN(+b)) { b = String(Math.floor(Math.random() * 100)); localStorage.setItem('lk.rb', b); } return +b; } catch (e) { return 99; } };
   App.retArm = () => { const c = retCfg(), p = +c.ret_pct; if (c.ret === '0' || c.ret === '1' || !(p > 0 && p <= 50)) return ''; const b = retB(); return b < p ? 'on' : b >= 50 && b < 50 + p ? 'off' : ''; };
@@ -267,27 +267,27 @@
   const manifest = () => manP || (manP = loadScript('js/bundles.js').then(() => {
     const B = window.LK_BUNDLES; if (!B) { manP = null; throw new Error('bundles'); }
     BUNDLES = B; if (Store.isExtension) EXT_NO.forEach(n => { BUNDLES[n] = []; }); return B; }));
-  const EXT_NO = ['callja', 'japr', 'jakana', 'koday', 'kopr', 'callko']; // add-on không có web/packs/tl/ja|ko (pt có… APP-NOTES §13
+  const EXT_NO = ['callja', 'japr', 'jakana', 'koday', 'kopr', 'callko']; // add-on không có web/packs/tl/ja|ko (pt có: build-extension.sh chép web/packs/tl/pt) (áp ở manifest() khi nạp js/bundles.js)  gói mà build-extension.sh loại khỏi add-on (CWS cấm mã tải từ xa; klocal đã chạy được qua khung lexkite.com/kl.html) → không nạp, khỏi 404 + nạp lại. Test: ext-bundles
   const PAINT_FIRST = new Set(['home', 'review']), PAINT_LATE = new Set(['words']); // route vẽ trước khi có kho từ (mọi chỗ dùng kho đều có dự phòng: study.js libNorm/distractors, ux1 units = data.js)
 App.pathnPack = { es: 'cpack/lesson/pn-es.js', pt: 'cpack/lesson/pn-pt.js', fr: 'cpack/lesson/pn-fr.js', de: 'cpack/lesson/pn-de.js', id: 'cpack/lesson/pn-id.js', th: 'cpack/lesson/pn-th.js', zh: 'cpack/lesson/pn-zh.js', ja: 'cpack/lesson/pn-ja.js', ko: 'cpack/lesson/pn-ko.js', hi: 'cpack/lesson/pn-hi.js', ar: 'cpack/lesson/pn-ar.js', ru: 'cpack/lesson/pn-ru.js', tr: 'cpack/lesson/pn-tr.js' }; // bản dịch nội dung nút Lộ trình (nhóm i18n pathn, scripts/lib/i18n-pack.mjs), nạp cùng dữ liệu nút
-App.cpackI18n = { criteria: { es: 'cpack/i18n/criteria-es.js', pt: 'cpack/i18n/criteria-pt.js', fr: 'cpack/i18n/criteria-fr.js', de: 'cpack/i18n/criteria-de.js', id: 'cpack/i18n/criteria-id.js', th: 'cpack/i18n/criteria-th.js', zh: 'cpack/i18n/criteria-zh.js', ja: 'cpack/i18n/criteria-ja.js', ko: 'cpack/i18n/criteria-ko.js', hi: 'cpack/i18n/criteria-hi.js', ar: 'cpack/i18n/criteria-ar.js', ru: 'cpack/i18n/criteria-ru.js', tr: 'cpack/i18n/criteria-tr.js' }, confidence: { es: 'cpack/i18n/confidence-es.js', pt: 'cpack/i18n/confidence-pt.js', fr: 'cpack/i18n/confidence-fr.js', de: 'cpack/i18n/confidence-de.js', id: 'cpack/i18n/confidence-id.js', th: 'cpack/i18n/confidence-th.js', zh: 'cpack/i18n/confidence-zh.js', ja: 'cpack/i18n/confidence-ja.js', ko: 'cpack/i18n/confidence-ko.js', hi: 'cpack/i18n/confidence-hi.js', ar: 'cpack/i18n/confidence-ar.js', ru: 'cpack/i18n/confidence-ru.js', tr: 'cpack/i18n/confidence-tr.js' } }; // bản dịch nhóm criteria/confidence nằm ở web/cpack… APP-NOTES §14
+App.cpackI18n = { criteria: { es: 'cpack/i18n/criteria-es.js', pt: 'cpack/i18n/criteria-pt.js', fr: 'cpack/i18n/criteria-fr.js', de: 'cpack/i18n/criteria-de.js', id: 'cpack/i18n/criteria-id.js', th: 'cpack/i18n/criteria-th.js', zh: 'cpack/i18n/criteria-zh.js', ja: 'cpack/i18n/criteria-ja.js', ko: 'cpack/i18n/criteria-ko.js', hi: 'cpack/i18n/criteria-hi.js', ar: 'cpack/i18n/criteria-ar.js', ru: 'cpack/i18n/criteria-ru.js', tr: 'cpack/i18n/criteria-tr.js' }, confidence: { es: 'cpack/i18n/confidence-es.js', pt: 'cpack/i18n/confidence-pt.js', fr: 'cpack/i18n/confidence-fr.js', de: 'cpack/i18n/confidence-de.js', id: 'cpack/i18n/confidence-id.js', th: 'cpack/i18n/confidence-th.js', zh: 'cpack/i18n/confidence-zh.js', ja: 'cpack/i18n/confidence-ja.js', ko: 'cpack/i18n/confidence-ko.js', hi: 'cpack/i18n/confidence-hi.js', ar: 'cpack/i18n/confidence-ar.js', ru: 'cpack/i18n/confidence-ru.js', tr: 'cpack/i18n/confidence-tr.js' } }; // bản dịch nhóm criteria/confidence nằm ở web/cpack (scripts/lib/i18n-pack.mjs CPACK_I18N); build-cpack chỉ băm đường dẫn viết đủ chữ
 App.cpackI18n.rhythm = { es: 'cpack/i18n/rhythm-es.js', pt: 'cpack/i18n/rhythm-pt.js', fr: 'cpack/i18n/rhythm-fr.js', de: 'cpack/i18n/rhythm-de.js', id: 'cpack/i18n/rhythm-id.js', th: 'cpack/i18n/rhythm-th.js', zh: 'cpack/i18n/rhythm-zh.js', ja: 'cpack/i18n/rhythm-ja.js', ko: 'cpack/i18n/rhythm-ko.js', hi: 'cpack/i18n/rhythm-hi.js', ar: 'cpack/i18n/rhythm-ar.js', ru: 'cpack/i18n/rhythm-ru.js', tr: 'cpack/i18n/rhythm-tr.js' }; // game Nhịp điệu (cpack/i18n/rhythm-<lang>.js, tải theo route)
-App.cpackI18n.qtips = { es: 'cpack/i18n/qtips-es.js', pt: 'cpack/i18n/qtips-pt.js', fr: 'cpack/i18n/qtips-fr.js', de: 'cpack/i18n/qtips-de.js', id: 'cpack/i18n/qtips-id.js', th: 'cpack/i18n/qtips-th.js', zh: 'cpack/i18n/qtips-zh.js', ja: 'cpack/i18n/qtips-ja.js', ko: 'cpack/i18n/qtips-ko.js', hi: 'cpack/i18n/qtips-hi.js', ar: 'cpack/i18n/qtips-ar.js', ru: 'cpack/i18n/qtips-ru.js', tr: 'cpack/i18n/qtips-tr.js' }; // mẹo làm bài thi (cpack/i18n/qtips-<lang>.js, tải cùng gói… APP-NOTES §15
+App.cpackI18n.qtips = { es: 'cpack/i18n/qtips-es.js', pt: 'cpack/i18n/qtips-pt.js', fr: 'cpack/i18n/qtips-fr.js', de: 'cpack/i18n/qtips-de.js', id: 'cpack/i18n/qtips-id.js', th: 'cpack/i18n/qtips-th.js', zh: 'cpack/i18n/qtips-zh.js', ja: 'cpack/i18n/qtips-ja.js', ko: 'cpack/i18n/qtips-ko.js', hi: 'cpack/i18n/qtips-hi.js', ar: 'cpack/i18n/qtips-ar.js', ru: 'cpack/i18n/qtips-ru.js', tr: 'cpack/i18n/qtips-tr.js' }; // mẹo làm bài thi (cpack/i18n/qtips-<lang>.js, tải cùng gói màn thi/nghe/đọc; dời khỏi web/js để nhường chỗ ngân sách người học)
 App.cpackI18n.tlui = { es: 'cpack/i18n/tlui-es.js', pt: 'cpack/i18n/tlui-pt.js', fr: 'cpack/i18n/tlui-fr.js', de: 'cpack/i18n/tlui-de.js', id: 'cpack/i18n/tlui-id.js', th: 'cpack/i18n/tlui-th.js', zh: 'cpack/i18n/tlui-zh.js', ja: 'cpack/i18n/tlui-ja.js', ko: 'cpack/i18n/tlui-ko.js', ru: 'cpack/i18n/tlui-ru.js', tr: 'cpack/i18n/tlui-tr.js', ar: 'cpack/i18n/tlui-ar.js', hi: 'cpack/i18n/tlui-hi.js' };
-App.cpackI18n.lcardui = { es: 'cpack/i18n/lcardui-es.js', pt: 'cpack/i18n/lcardui-pt.js', fr: 'cpack/i18n/lcardui-fr.js', de: 'cpack/i18n/lcardui-de.js', id: 'cpack/i18n/lcardui-id.js', th: 'cpack/i18n/lcardui-th.js', zh: 'cpack/i18n/lcardui-zh.js', ja: 'cpack/i18n/lcardui-ja.js', ko: 'cpack/i18n/lcardui-ko.js', hi: 'cpack/i18n/lcardui-hi.js', ar: 'cpack/i18n/lcardui-ar.js', ru: 'cpack/i18n/lcardui-ru.js', tr: 'cpack/i18n/lcardui-tr.js' }; // mẹo làm bài thi (cpack/i18n/lcardui-<lang>.js, tải cùng gói… APP-NOTES §16
+App.cpackI18n.lcardui = { es: 'cpack/i18n/lcardui-es.js', pt: 'cpack/i18n/lcardui-pt.js', fr: 'cpack/i18n/lcardui-fr.js', de: 'cpack/i18n/lcardui-de.js', id: 'cpack/i18n/lcardui-id.js', th: 'cpack/i18n/lcardui-th.js', zh: 'cpack/i18n/lcardui-zh.js', ja: 'cpack/i18n/lcardui-ja.js', ko: 'cpack/i18n/lcardui-ko.js', hi: 'cpack/i18n/lcardui-hi.js', ar: 'cpack/i18n/lcardui-ar.js', ru: 'cpack/i18n/lcardui-ru.js', tr: 'cpack/i18n/lcardui-tr.js' }; // mẹo làm bài thi (cpack/i18n/lcardui-<lang>.js, tải cùng gói màn thi/nghe/đọc; dời khỏi web/js để nhường chỗ ngân sách người học)
 App.cpackI18n.diary = { es: 'cpack/i18n/diary-es.js', pt: 'cpack/i18n/diary-pt.js', fr: 'cpack/i18n/diary-fr.js', de: 'cpack/i18n/diary-de.js', id: 'cpack/i18n/diary-id.js', th: 'cpack/i18n/diary-th.js', zh: 'cpack/i18n/diary-zh.js', ja: 'cpack/i18n/diary-ja.js', ko: 'cpack/i18n/diary-ko.js', hi: 'cpack/i18n/diary-hi.js', ar: 'cpack/i18n/diary-ar.js', ru: 'cpack/i18n/diary-ru.js', tr: 'cpack/i18n/diary-tr.js' }; // 🎙️ Nhật ký giọng nói (cpack/i18n/diary-<lang>.js, tải cùng gói diary; ngoài byte người học)
 App.esGx = { en: 'cpack/es/gx-en.js', vi: 'cpack/es/gx-vi.js', es: 'cpack/es/gx-es.js', pt: 'cpack/es/gx-pt.js', fr: 'cpack/es/gx-fr.js', de: 'cpack/es/gx-de.js', id: 'cpack/es/gx-id.js', th: 'cpack/es/gx-th.js', zh: 'cpack/es/gx-zh.js', ja: 'cpack/es/gx-ja.js', ko: 'cpack/es/gx-ko.js', hi: 'cpack/es/gx-hi.js', ar: 'cpack/es/gx-ar.js', ru: 'cpack/es/gx-ru.js', tr: 'cpack/es/gx-tr.js' }; // giải thích ngữ pháp TBN theo ngôn ngữ người học, tải lười 1 gói (js/espr.js)
 App.frGx = { en: 'cpack/fr/gx-en.js', vi: 'cpack/fr/gx-vi.js', es: 'cpack/fr/gx-es.js', pt: 'cpack/fr/gx-pt.js', fr: 'cpack/fr/gx-fr.js', de: 'cpack/fr/gx-de.js', id: 'cpack/fr/gx-id.js', th: 'cpack/fr/gx-th.js', zh: 'cpack/fr/gx-zh.js', ja: 'cpack/fr/gx-ja.js', ko: 'cpack/fr/gx-ko.js', hi: 'cpack/fr/gx-hi.js', ar: 'cpack/fr/gx-ar.js', ru: 'cpack/fr/gx-ru.js', tr: 'cpack/fr/gx-tr.js' }; // giải thích ngữ pháp tiếng Pháp theo ngôn ngữ người học (js/espr.js TLC.fr, french-course.md W2)
 App.esX = { lv: { A1: 'cpack/es/x-A1.js', A2: 'cpack/es/x-A2.js', B1: 'cpack/es/x-B1.js' }, ui: { en: 'cpack/es/x-ui-en.js', vi: 'cpack/es/x-ui-vi.js', es: 'cpack/es/x-ui-es.js', pt: 'cpack/es/x-ui-pt.js', fr: 'cpack/es/x-ui-fr.js', de: 'cpack/es/x-ui-de.js', id: 'cpack/es/x-ui-id.js', th: 'cpack/es/x-ui-th.js', zh: 'cpack/es/x-ui-zh.js', ja: 'cpack/es/x-ui-ja.js', ko: 'cpack/es/x-ui-ko.js', hi: 'cpack/es/x-ui-hi.js', ar: 'cpack/es/x-ui-ar.js', ru: 'cpack/es/x-ui-ru.js', tr: 'cpack/es/x-ui-tr.js' } }; // luyện định dạng DELE/SIELE W5 (cpack/es-app/exam-ui.js): đề theo cấp + nhãn theo ngôn ngữ người học, tải lười
-App.frX = { lv: { A1: 'cpack/fr/x-A1.js', A2: 'cpack/fr/x-A2.js', B1: 'cpack/fr/x-B1.js', B2: 'cpack/fr/x-B2.js', C1: 'cpack/fr/x-C1.js', C2: 'cpack/fr/x-C2.js' }, ui: { en: 'cpack/fr/x-ui-en.js', vi: 'cpack/fr/x-ui-vi.js', es: 'cpack/fr/x-ui-es.js', pt: 'cpack/fr/x-ui-pt.js', fr: 'cpack/fr/x-ui-fr.js', de: 'cpack/fr/x-ui-de.js', id: 'cpack/fr/x-ui-id.js', th: 'cpack/fr/x-ui-th.js', zh: 'cpack/fr/x-ui-zh.js', ja: 'cpack/fr/x-ui-ja.js', ko: 'cpack/fr/x-ui-ko.js', hi: 'cpack/fr/x-ui-hi.js', ar: 'cpack/fr/x-ui-ar.js', ru: 'cpack/fr/x-ui-ru.js', tr: 'cpack/fr/x-ui-tr.js' } }; // luyện định dạng DELF/DALF W5 (cpack/es-app/exam-ui.js… APP-NOTES §17
+App.frX = { lv: { A1: 'cpack/fr/x-A1.js', A2: 'cpack/fr/x-A2.js', B1: 'cpack/fr/x-B1.js', B2: 'cpack/fr/x-B2.js', C1: 'cpack/fr/x-C1.js', C2: 'cpack/fr/x-C2.js' }, ui: { en: 'cpack/fr/x-ui-en.js', vi: 'cpack/fr/x-ui-vi.js', es: 'cpack/fr/x-ui-es.js', pt: 'cpack/fr/x-ui-pt.js', fr: 'cpack/fr/x-ui-fr.js', de: 'cpack/fr/x-ui-de.js', id: 'cpack/fr/x-ui-id.js', th: 'cpack/fr/x-ui-th.js', zh: 'cpack/fr/x-ui-zh.js', ja: 'cpack/fr/x-ui-ja.js', ko: 'cpack/fr/x-ui-ko.js', hi: 'cpack/fr/x-ui-hi.js', ar: 'cpack/fr/x-ui-ar.js', ru: 'cpack/fr/x-ui-ru.js', tr: 'cpack/fr/x-ui-tr.js' } }; // luyện định dạng DELF/DALF W5 (cpack/es-app/exam-ui.js TX.fr): đề theo cấp (nguồn Tatoeba dựng trên CI, exam-es-build tl=fr) + nhãn theo ngôn ngữ người học, tải lười
 App.jaKana = 'packs/tl/ja/kana.js'; // nét KanjiVG + romaji/IPA của 92 kana (scripts/target/ja-kanji.mjs), tải lười ở packs/tl/ja/kana-ui.js
 App.jaX = { lv: { N5: 'packs/tl/ja/drill/x-N5.js', N4: 'packs/tl/ja/drill/x-N4.js', N3: 'packs/tl/ja/drill/x-N3.js', N2: 'packs/tl/ja/drill/x-N2.js', N1: 'packs/tl/ja/drill/x-N1.js' }, ui: {} }; // luyện theo định dạng JLPT N5–N1 (cpack/es-app/exam-ui.js, TX.ja; japanese-exam-w5.md)
-App.ptX = { lv: { A1: 'packs/tl/pt/drill/x-A1.js', A2: 'packs/tl/pt/drill/x-A2.js', B1: 'packs/tl/pt/drill/x-B1.js', B2: 'packs/tl/pt/drill/x-B2.js', C1: 'packs/tl/pt/drill/x-C1.js', C2: 'packs/tl/pt/drill/x-C2.js' }, ui: { en: 'packs/tl/pt/drill/x-ui-en.js', vi: 'packs/tl/pt/drill/x-ui-vi.js', es: 'packs/tl/pt/drill/x-ui-es.js', pt: 'packs/tl/pt/drill/x-ui-pt.js', fr: 'packs/tl/pt/drill/x-ui-fr.js', de: 'packs/tl/pt/drill/x-ui-de.js', id: 'packs/tl/pt/drill/x-ui-id.js', th: 'packs/tl/pt/drill/x-ui-th.js', zh: 'packs/tl/pt/drill/x-ui-zh.js', ja: 'packs/tl/pt/drill/x-ui-ja.js', ko: 'packs/tl/pt/drill/x-ui-ko.js', hi: 'packs/tl/pt/drill/x-ui-hi.js', ar: 'packs/tl/pt/drill/x-ui-ar.js', ru: 'packs/tl/pt/drill/x-ui-ru.js', tr: 'packs/tl/pt/drill/x-ui-tr.js' } }; // đề luyện định dạng Celpe-Bras pt-BR (portuguese-course.md… APP-NOTES §18
+App.ptX = { lv: { A1: 'packs/tl/pt/drill/x-A1.js', A2: 'packs/tl/pt/drill/x-A2.js', B1: 'packs/tl/pt/drill/x-B1.js', B2: 'packs/tl/pt/drill/x-B2.js', C1: 'packs/tl/pt/drill/x-C1.js', C2: 'packs/tl/pt/drill/x-C2.js' }, ui: { en: 'packs/tl/pt/drill/x-ui-en.js', vi: 'packs/tl/pt/drill/x-ui-vi.js', es: 'packs/tl/pt/drill/x-ui-es.js', pt: 'packs/tl/pt/drill/x-ui-pt.js', fr: 'packs/tl/pt/drill/x-ui-fr.js', de: 'packs/tl/pt/drill/x-ui-de.js', id: 'packs/tl/pt/drill/x-ui-id.js', th: 'packs/tl/pt/drill/x-ui-th.js', zh: 'packs/tl/pt/drill/x-ui-zh.js', ja: 'packs/tl/pt/drill/x-ui-ja.js', ko: 'packs/tl/pt/drill/x-ui-ko.js', hi: 'packs/tl/pt/drill/x-ui-hi.js', ar: 'packs/tl/pt/drill/x-ui-ar.js', ru: 'packs/tl/pt/drill/x-ui-ru.js', tr: 'packs/tl/pt/drill/x-ui-tr.js' } }; // đề luyện định dạng Celpe-Bras pt-BR (portuguese-course.md W5/W7): gói ở web/packs/tl/pt/drill (ngoài cpack, ngân sách byte), exam-ui.js TX.pt
 App.esPx = { en: 'cpack/es/px-en.js', vi: 'cpack/es/px-vi.js', es: 'cpack/es/px-es.js', pt: 'cpack/es/px-pt.js', fr: 'cpack/es/px-fr.js', de: 'cpack/es/px-de.js', id: 'cpack/es/px-id.js', th: 'cpack/es/px-th.js', zh: 'cpack/es/px-zh.js', ja: 'cpack/es/px-ja.js', ko: 'cpack/es/px-ko.js', hi: 'cpack/es/px-hi.js', ar: 'cpack/es/px-ar.js', ru: 'cpack/es/px-ru.js', tr: 'cpack/es/px-tr.js' }; // gói phát âm TBN W3 theo ngôn ngữ người học (js/espr-pron.js): nhãn giao diện + giải thích 8 chủ đề
   const ROUTE_UX1 = { library: 'libv2', topic: 'utopic', deck: 'udeck', mistakes: 'umist', stats: 'ustat' };
-App.frPx = { en: 'cpack/fr/px-en.js', vi: 'cpack/fr/px-vi.js', es: 'cpack/fr/px-es.js', pt: 'cpack/fr/px-pt.js', fr: 'cpack/fr/px-fr.js', de: 'cpack/fr/px-de.js', id: 'cpack/fr/px-id.js', th: 'cpack/fr/px-th.js', zh: 'cpack/fr/px-zh.js', ja: 'cpack/fr/px-ja.js', ko: 'cpack/fr/px-ko.js', hi: 'cpack/fr/px-hi.js', ar: 'cpack/fr/px-ar.js', ru: 'cpack/fr/px-ru.js', tr: 'cpack/fr/px-tr.js' }; // gói phát âm tiếng Pháp W3 theo ngôn ngữ người học… APP-NOTES §19
+App.frPx = { en: 'cpack/fr/px-en.js', vi: 'cpack/fr/px-vi.js', es: 'cpack/fr/px-es.js', pt: 'cpack/fr/px-pt.js', fr: 'cpack/fr/px-fr.js', de: 'cpack/fr/px-de.js', id: 'cpack/fr/px-id.js', th: 'cpack/fr/px-th.js', zh: 'cpack/fr/px-zh.js', ja: 'cpack/fr/px-ja.js', ko: 'cpack/fr/px-ko.js', hi: 'cpack/fr/px-hi.js', ar: 'cpack/fr/px-ar.js', ru: 'cpack/fr/px-ru.js', tr: 'cpack/fr/px-tr.js' }; // gói phát âm tiếng Pháp W3 theo ngôn ngữ người học (cpack/es-app/pron-ui.js, bảng TLX): nhãn giao diện + giải thích 8 chủ đề
 App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en vi es pt fr de id th zh ja ko hi ar ru tr'.split(' ')) { App.jaGx[l] = `packs/tl/ja/drill/gx-${l}.js`; App.jaX.ui[l] = `packs/tl/ja/drill/x-ui-${l}.js`; App.koGx[l] = `packs/tl/ko/drill/gx-${l}.js`; App.ptGx[l] = `packs/tl/pt/drill/gx-${l}.js`; App.ptPx[l] = `packs/tl/pt/px-${l}.js`; } // giải thích ngữ pháp ja/ko/pt + nhãn đề JLPT + phát âm pt, ngoài cpack (packs/tl/*, không băm tên)
-  // Màn Stitch (gói u1*) theo trang: ST2.<màn> được dò ở đúng… APP-NOTES §20
+  // Màn Stitch (gói u1*) theo trang: ST2.<màn> được dò ở đúng trang đó; trang không có trong bảng (lesson, study, league, goal…) nạp đủ UX1_ALL như trước
   const UX1_ALL = ['u1home', 'u1rev', 'u1prac', 'u1lg', 'u1ex', 'u1me'], UX1_SCR = { home: ['u1home'], path: [], review: ['u1rev'], practice: ['u1prac'], me: ['u1me'], dict: [], placement: [] }; // path = bản đồ NGÀY (path-day.js, không dùng khung ST2.path của trang chủ)
   const ROUTE_BUNDLE = {
     call: 'call',
@@ -391,7 +391,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     if (m && window.I18N) { const l = I18N.lang(); if (l !== 'en' && l !== 'vi') await loadOne(m[1] === 'pathn' ? App.pathnPack[l] : App.cpackI18n[m[1]] ? App.cpackI18n[m[1]][l] : `js/i18n/${l}/${m[1]}.js`); }
   };
   // Tải song song nhưng chạy đúng thứ tự (async=false); file thiếu được bỏ qua
-  // i18nx: chuỗi giao diện của các trang tải lười (TOEFL, Giải… APP-NOTES §21
+  // i18nx: chuỗi giao diện của các trang tải lười (TOEFL, Giải đấu, Call Ama & Carlos, Chuyển dữ liệu, Cấu trúc câu) – ra khỏi en.js (khung app),
   // nạp kèm (song song) gói đầu tiên được mở → module luôn vẽ khi đã có bản dịch; tiếng Việt (ngôn ngữ gốc) không cần
   let inflight = 0; // số gói đang tải – tải sẵn (prefetchAll) chờ về 0 để không giành băng thông với trang đang mở
   // CSS riêng của gói (ngoài khung app): nạp song song với JS, chờ xong (tối đa 1,5 s) → không nháy bố cục
@@ -435,7 +435,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   }, cssP = {}; // st-*.css: màn Stitch biên dịch sẵn (scripts/build-stitch-css.mjs)
   const loadCss = h => cssP[h] || (cssP[h] = new Promise(res => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = h; l.onload = () => res(); l.onerror = () => { const p = h.replace(UNHASH, '$1$2'); if (p !== h && l.getAttribute('href') === h) l.href = p; else res(); }; setTimeout(res, 1500); document.head.appendChild(l); }));
   App.loadCss = loadCss; App.lean = () => lean(); // ST2.mount: CSS màn v2 tải theo màn (st/v2/runtime.js LZ)
-  // gói ux1: Hôm nay mở đầu → chỉ CSS Lộ trình + Hôm nay… APP-NOTES §22
+  // gói ux1: Hôm nay mở đầu → chỉ CSS Lộ trình + Hôm nay (size-budget routeGz.ux1); trang đầu là tab khác / máy tính / người mới → nạp luôn CSS màn đó
   //   cùng gói (được chờ trước khi vẽ: không nháy, không ẩn khung). Màn còn lại: st/v2/runtime.js tải theo màn + nạp lúc rảnh.
   const UX1X = () => { if (n0x) return []; n0x = 1; const home = /^#?\/?(home|today|learn|dashboard|lesson)?([?/]|$)/.test(location.hash), x = [];
     if (!home) x.push('review', 'practice', 'leagues', 'me', 'streak', 'exam-readiness'); if (matchMedia('(min-width: 1024px)').matches) x.push('today-desk', 'today-rail');
@@ -445,8 +445,8 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   const need1 = n => bundleP[n] || (inflight++, bundleP[n] = manifest().then(() => Promise.all(BUNDLES[n].map(loadScript).concat([].concat(BCSS[n] || [], n === 'ux1' ? UX1X() : [], LZCSS(n)).map(loadCss)))).catch(e => { delete bundleP[n]; throw e; }).finally(() => { inflight--; }));
   App.need = (...names) => Promise.all([...(window.I18N && I18N.lang() !== 'vi' ? ['i18nx', 'i18nl'].map(need1) : []), ...names.map(need1)]);
   App.loaded = n => !!bundleP[n];
-  // 17/11 (mục 4 ngân sách khung, chừa chỗ ≥ 3 %): ai.js KHÔNG… APP-NOTES §23
-  // hàm đồng bộ trả giá trị an toàn khi chưa tải (chỉ gọi sau… APP-NOTES §24
+  // 17/11 (mục 4 ngân sách khung, chừa chỗ ≥ 3 %): ai.js KHÔNG còn trong khung. window.AI là shim: hàm bất đồng bộ tải gói 'ai' rồi gọi bản thật (ai.js tự ghi đè window.AI);
+  // hàm đồng bộ trả giá trị an toàn khi chưa tải (chỉ gọi sau một lần gọi AI nên bản thật đã có). `window.AI &&` ở mọi nơi vẫn đúng như trước. Test: scripts/test/ai-shim.mjs
   { const real = m => (...a) => App.need('ai').then(() => { if (window.AI._shim) throw new Error('AI_LOAD'); return window.AI[m](...a); });
     window.AI = { _shim: true, ask: real('ask'), askLocal: real('askLocal'), explain: real('explain'), localGrade: real('localGrade'), grade: real('grade'), getKey: real('getKey'), nanoStatus: real('nanoStatus'), keyDialog: real('keyDialog'),
       settingsHtml: real('settingsHtml'), bindSettings: real('bindSettings'), onNanoProgress: f => { real('onNanoProgress')(f).catch(() => {}); },
@@ -461,7 +461,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-share]'); if (b) { e.preventDefault(); lazyUI(['share'], () => ShareCard.open(b.dataset.share)); } });
   // Rảnh thì tải trước các module còn lại → chuyển trang tức thì, dùng offline được
   const idle = cb => ('requestIdleCallback' in window ? requestIdleCallback(cb, { timeout: 4000 }) : setTimeout(cb, 2500));
-  // Việc phụ tải mạng (nhắc học, mời cài, chọn khóa, kho từ của… APP-NOTES §25
+  // Việc phụ tải mạng (nhắc học, mời cài, chọn khóa, kho từ của phiên ôn): chờ lần vẽ đầu + 2,5 s rồi mới rảnh-chạy → không giành băng thông với nội dung trang sâu (mobile-qa LCP #/review 6,8 → 4,9 s, 21/11)
   const later = cb => App.painted.then(() => setTimeout(() => idle(cb), 2500));
   // Tải sẵn lúc rảnh – bỏ qua khi tiết kiệm dữ liệu, mạng chậm, máy yếu
   const lean = () => { const c = navigator.connection || {}; return !!c.saveData || /(^|-)2g|3g/.test(c.effectiveType || '') || (navigator.deviceMemory && navigator.deviceMemory <= 2); };
@@ -470,7 +470,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   const afterPaint = cb => { let d = 0; const f = () => { if (!d) { d = 1; cb(); } }; requestAnimationFrame(() => setTimeout(f, 0)); setTimeout(f, 1000); };
   // Tải sẵn mọi gói vào bộ đệm trình duyệt KHÔNG thực thi (<link rel=prefetch>, ưu tiên thấp) → trang đầu không bị khựng,
   // vào trang khác thì gói đã có sẵn, chỉ còn bước thực thi.
-  // Chỉ bắt đầu khi trang đã tải xong (load) và không còn gói… APP-NOTES §26
+  // Chỉ bắt đầu khi trang đã tải xong (load) và không còn gói nào đang tải; xếp hàng 3 file một lúc (200+ file cùng lúc làm 4G chậm nghẽn gói của trang kế tiếp – mobile-qa LCP)
   App.prefetchAll = () => { if (!Store.isExtension && lean()) return; const go = () => (inflight || document.readyState !== 'complete' ? setTimeout(go, 700) : idle(() => manifest().then(() => { const have = new Set([...document.querySelectorAll('script[src],link[rel=prefetch]')].map(x => x.getAttribute('src') || x.getAttribute('href'))); const q = [...new Set(Object.values(BUNDLES).flat())].filter(f => typeof f === 'string' && /\.js$/.test(f) && !have.has(f) && !/grammar\/(starter2|mastery)|grammar-l1/.test(f)); const next = () => { if (inflight) return setTimeout(next, 700); const f = q.shift(); if (!f) return; const l = document.createElement('link'); l.rel = 'prefetch'; l.as = 'script'; l.href = f; l.onload = l.onerror = next; document.head.appendChild(l); }; for (let i = 0; i < 3; i++) next(); }).catch(() => {}))); App.painted.then(() => setTimeout(go, 2500)); };
 
 
@@ -503,15 +503,15 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   let curHash = '';
   // Đổi trang lúc dữ liệu đầu đang nạp → chờ nạp xong mới vẽ (state.game = null)
   let dataReady; const dataReadyP = new Promise(r => { dataReady = r; });
-  // Token điều hướng: mỗi lần route() tăng 1 NGAY khi vào hàm… APP-NOTES §27
-  // so token của mình với App.routeToken(); cũ hơn = đã có lượt… APP-NOTES §28
+  // Token điều hướng: mỗi lần route() tăng 1 NGAY khi vào hàm (trước mọi await). Mọi bước bất đồng bộ (nạp gói lười, fetch, vẽ muộn)
+  // so token của mình với App.routeToken(); cũ hơn = đã có lượt điều hướng mới → bỏ, không vẽ đè trang mới / phiên học đang chạy.
   let scope = { id: 0, ac: new AbortController() };
   App.routeToken = () => routeSeq;
   App.routeStale = tok => tok !== routeSeq;
   // Lượt vẽ gần nhất đã xong (token + hash): test/công cụ chờ trang ổn định bằng tín hiệu thật thay vì đoán thời gian
   let drawn = { tok: 0, hash: '' };
   App.drawn = () => drawn;
-  // Trang đang có phiên làm dở (vd. 🧭 kiểm tra đầu vào đã bấm… APP-NOTES §29
+  // Trang đang có phiên làm dở (vd. 🧭 kiểm tra đầu vào đã bấm Bắt đầu) gọi App.holdRoute() → lần vẽ lại lúc khởi động xong (boot) không xóa tiến độ.
   // Mỗi lượt route() mới tự bỏ cờ (người học tự điều hướng = rời phiên).
   let held = false;
   App.holdRoute = () => { held = true; };
@@ -519,9 +519,9 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   App.signal = () => scope.ac.signal; // AbortSignal của trang hiện tại: fetch(url, { signal: App.signal() }) → tự hủy khi đổi trang
   // Nạp gói lười cho trang đang mở: đã sang trang khác → lời hứa treo, không vẽ đè
   App.lazy = (...names) => { const tok = routeSeq, pending = new Promise(() => {}); return App.need(...names).then(v => (tok !== routeSeq ? pending : v), e => (tok !== routeSeq ? pending : Promise.reject(e))); };
-  // Bọc một tác vụ bất đồng bộ của trang: kết quả về muộn… APP-NOTES §30
+  // Bọc một tác vụ bất đồng bộ của trang: kết quả về muộn (trang đã đổi) → bỏ. const tok = App.routeToken(); … if (App.routeStale(tok)) return;
   App.live = p => { const tok = routeSeq, pending = new Promise(() => {}); return Promise.resolve(p).then(v => (tok !== routeSeq ? pending : v), e => (tok !== routeSeq ? pending : Promise.reject(e))); };
-  // App.guard(fn): bọc MỘT LẦN cho trang bất đồng bộ. Trong fn… APP-NOTES §31
+  // App.guard(fn): bọc MỘT LẦN cho trang bất đồng bộ. Trong fn: const w = App.W (đọc ngay đầu hàm, trước await đầu tiên); await w(lời_hứa) → trang đã đổi thì lời hứa không bao giờ
   // hoàn tất (không vẽ đè); w.signal cho fetch; w.stale() kiểm tra trước khi ghi DOM.
   App.guard = fn => function (...a) {
     const tok = routeSeq, w = p => Promise.resolve(p).then(v => (tok !== routeSeq ? new Promise(() => {}) : v), e => (tok !== routeSeq ? new Promise(() => {}) : Promise.reject(e)));
@@ -536,9 +536,9 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     return (m ? tp && tp.words && tp.words.length : /^(deck|due|weak|forgetting|phrases)$/.test(src)) ? ['words', 'tsl'] : [];
   };
   const V2_ROUTES = new Set(['train', 'skills', 'me', 'say', 'goal']);
-  // #/speak khi cờ tắt chuyển sang #/skills (màn v2 tràn… APP-NOTES §32
+  // #/speak khi cờ tắt chuyển sang #/skills (màn v2 tràn khung): giữ v2pre ngay từ lúc chạm, không thì thanh trên hiện rồi ẩn (CLS 0,158 bản ar, quality-sweep #53). Cùng luật App.speakOn (speak/app.js) – chưa nạp gói nên không gọi được
   const speakFlag = () => { try { const f = localStorage.getItem('lk.speak'); if (f === '1' || f === '0') return f === '1'; const c = JSON.parse(localStorage.getItem('lk.cfg') || 'null'), v = c && c.v && c.v.speak_pack; return v === true || v === '1' || v === 'true'; } catch (e) { return false; } };
-  const HB_ROUTES = new Set(['vocab', 'library', 'tests', 'topic', 'deck', 'mistakes', 'stats']); // trang gắn thanh hub Stitch (ST2.hubbar/hubPage) lúc dựng… APP-NOTES §33
+  const HB_ROUTES = new Set(['vocab', 'library', 'tests', 'topic', 'deck', 'mistakes', 'stats']); // trang gắn thanh hub Stitch (ST2.hubbar/hubPage) lúc dựng xong: thanh trên cũ phải ẩn NGAY lúc chạm (class hbpre), không thì #view nhảy lên 56 px khi trang dựng (CLS 0,066 #/vocab #/tests #/library)
   // 🧈 Cuộn: docs/PERF-SCROLL.md
   const Scroll = (() => {
     const de = document.documentElement, pos = new Map(); let off = 0, seq = 0, cur = '', inputAt = 0, movedAt = 0;
@@ -570,17 +570,17 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     App.prevHash = curHash; curHash = location.hash;
     const b = [].concat(ROUTE_BUNDLE[name] || []), ux1 = App.ux1On(), sf = softOf(name, arg, query); if (name === 'welcome' && arg === 'setup') b.splice(0, b.length, 'welcp'); // thiết lập không cần gói trang giới thiệu, chỉ gói mã chào/thiết lập (welcp)
     if (sf.length) { sf.forEach(x => { const i = b.indexOf(x); if (i >= 0) b.splice(i, 1); }); if (name === 'practice') b.push('dist'); }
-    // Vẽ trước, kho từ sau: Hôm nay/Ôn vẽ bằng dữ liệu cơ bản… APP-NOTES §34
+    // Vẽ trước, kho từ sau: Hôm nay/Ôn vẽ bằng dữ liệu cơ bản (data.js + thẻ của người học); gói 'words' (~311 KB nén) nạp sau lần vẽ đầu – LCP khách cũ 5,4 → docs/PERF-SCROLL.md › Tải trang
     const late = PAINT_FIRST.has(name) ? b.filter(x => PAINT_LATE.has(x) && !App.loaded(x)) : [];
     if (late.length) b.splice(0, b.length, ...b.filter(x => !late.includes(x)));
-    if (ux1) { // 🧭 cờ ux1: 5 tab + bản đồ – lõi nạp trước mọi trang (lần… APP-NOTES §35
+    if (ux1) { // 🧭 cờ ux1: 5 tab + bản đồ – lõi nạp trước mọi trang (lần sau tức thì); màn Stitch chỉ nạp cùng trang cần nó, phần còn lại sau lần vẽ đầu
       const scr = UX1_SCR[name] || UX1_ALL; b.unshift('ux1', ...scr);
       if (scr !== UX1_ALL) App.calm(() => App.need(...UX1_ALL.filter(x => !App.loaded(x))).catch(() => {}), 2500);
     }
     // Khung màn đặt NGAY lúc chạm: docs/PERF-SCROLL.md
     const reviewHub = ux1 && name === 'review' && query.get('hub') === '1';
-    document.body.classList.toggle('focus', !reviewHub && (name === 'review' || (name === 'lesson' && !(ux1 && arg !== 'go')) || (name === 'practice' && !!arg && !/^[a-z]{2}d$/.test(arg) && !(window.Target && Target.hub(arg, query))) || !!(window.ExitGuard && ExitGuard.focusFor(name, arg, query.toString())))); document.documentElement.classList.remove('lk-fo'); // #/practice/<tl>d (lộ trình ngày) + hub Target.hub = trang… APP-NOTES §36
-    // v2pre = #view không đệm (màn Stitch tràn khung). Đang hiện… APP-NOTES §37
+    document.body.classList.toggle('focus', !reviewHub && (name === 'review' || (name === 'lesson' && !(ux1 && arg !== 'go')) || (name === 'practice' && !!arg && !/^[a-z]{2}d$/.test(arg) && !(window.Target && Target.hub(arg, query))) || !!(window.ExitGuard && ExitGuard.focusFor(name, arg, query.toString())))); document.documentElement.classList.remove('lk-fo'); // #/practice/<tl>d (lộ trình ngày) + hub Target.hub = trang có khung app, không phải màn học (exit-guard.js cùng luật). Màn học mở thẳng: gỡ lớp ẩn khung (data-lkf) khi đã đặt focus
+    // v2pre = #view không đệm (màn Stitch tràn khung). Đang hiện màn v2 mà đi sang trang thường: GIỮ v2pre tới khi nội dung mới thay vào, không thì màn cũ dịch ~26 px lúc đệm quay lại (CLS sweep #/speak)
     const preNow = ux1 && (reviewHub || V2_ROUTES.has(name) || (name === 'speak' && !speakFlag()) || (name === 'lesson' && !!arg) || (name === 'league' && !!state.user)), holdPre = !preNow && document.body.classList.contains('v2pre'), first0 = view.firstElementChild;
     if (!holdPre) document.body.classList.toggle('v2pre', preNow);
     document.body.classList.toggle('hbpre', ux1 && HB_ROUTES.has(name));
@@ -626,14 +626,14 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     };
     // Không dùng View Transitions (Chrome vẽ lệch ảnh trang cũ khi Quay lại).
     // Chỉ hiệu ứng mờ-trồi nhẹ bằng CSS trên #view – mượt, không bao giờ vẽ sai.
-    // khởi động lại hiệu ứng mờ-trồi KHÔNG ép layout đồng bộ… APP-NOTES §38
+    // khởi động lại hiệu ứng mờ-trồi KHÔNG ép layout đồng bộ (void offsetWidth = tính lại bố cục cả trang cũ ở mỗi lần đổi route): bỏ animation, vẽ, trả animation ở khung kế
     view.style.animation = 'none';
     render();
     requestAnimationFrame(() => { view.style.animation = ''; });
   }
   App.route = route;
-  // Đổi trang (SPA) cho trình đọc màn hình: tiêu đề tab theo h1… APP-NOTES §39
-  // (không cướp focus của hộp thoại/ô nhập; lần mở đầu tiên giữ… APP-NOTES §40
+  // Đổi trang (SPA) cho trình đọc màn hình: tiêu đề tab theo h1 của trang + đưa focus về vùng nội dung khi bấm từ thanh điều hướng
+  // (không cướp focus của hộp thoại/ô nhập; lần mở đầu tiên giữ nguyên). Kiểu Babbel/Duolingo web: Tab tiếp theo vào thẳng nội dung trang.
   let titleBase = '', routedOnce = false;
   function a11yRoute(name, preTitle, my) {
     try {
@@ -642,7 +642,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
       const txt = h ? h.textContent.replace(/^[\p{Extended_Pictographic}\uFE0F\u200d\s]+/u, '').replace(/\s+/g, ' ').trim().slice(0, 70) : '';
       if (txt) { if (!titleBase) titleBase = document.title; document.title = txt + ' – Lexkite'; } else if (titleBase) document.title = titleBase;
       }
-      // focus() buộc tính style+bố cục NGAY trong tác vụ vẽ trang… APP-NOTES §41
+      // focus() buộc tính style+bố cục NGAY trong tác vụ vẽ trang (hồ sơ CPU quality-sweep #53: focus 77–82 ms, RunTask 102–108 ms) → dời sang khung hình kế: trình duyệt tính bố cục một lần trong bước vẽ, tác vụ JS ngắn lại
       const focusView = () => { const a = document.activeElement, modalOpen = !!document.querySelector('#modal:not([hidden])'); if (!modalOpen && (!a || a === document.body || (a.closest && a.closest('#bnav, #nav, .side-foot, .crumb')))) view.focus({ preventScroll: true }); };
       if (routedOnce) requestAnimationFrame(() => { if (my === routeSeq) focusView(); });
       routedOnce = true;
@@ -655,7 +655,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     const w = b.dataset.speak || b.dataset.saysent || b.dataset.say || b.dataset.speakText || b.dataset.slow || '';
     b.setAttribute('aria-label', (b.dataset.slow ? t('Nghe chậm') : t('Nghe')) + (w ? ': ' + w.slice(0, 80) : ''));
   });
-  // RTL (ar): mũi tên chỉ hướng ở ĐẦU/CUỐI nút & liên kết ("Bắt… APP-NOTES §42
+  // RTL (ar): mũi tên chỉ hướng ở ĐẦU/CUỐI nút & liên kết ("Bắt đầu →", "← Quay lại") lật theo hướng đọc; mũi tên giữa câu (en → vi) giữ nguyên
   const rtlArrows = root => {
     if (document.documentElement.dir !== 'rtl' || !root.querySelectorAll) return;
     const els = root.matches && root.matches('a, button') ? [root] : root.querySelectorAll('a, button');
@@ -671,12 +671,12 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     try { localStorage.setItem('vb.lastActivity', JSON.stringify({ em: RESUME[name], title, href: location.hash, at: Date.now(), lang: I18N.lang() })); } catch (e) { /* bỏ qua */ }
   }
   App.lastActivity = () => { try { const a = JSON.parse(localStorage.getItem('vb.lastActivity') || 'null'); return a && Date.now() - a.at < 4 * DAY && (a.lang || 'vi') === I18N.lang() ? a : null; /* tiêu đề lưu theo ngôn ngữ lúc học → đổi ngôn ngữ thì không hiện chữ cũ */ } catch (e) { return null; } };
-  // Bí danh/gõ nhầm hay gặp → chuyển thẳng (không hiện trang… APP-NOTES §43
+  // Bí danh/gõ nhầm hay gặp → chuyển thẳng (không hiện trang lỗi). Tên khác lạ → trang "Không tìm thấy" kèm gợi ý gần đúng nhất.
   const ROUTE_ALIAS = { wellcom: 'welcome', welcom: 'welcome', wellcome: 'welcome', welcomme: 'welcome', start: 'welcome', setup: 'welcome', onboarding: 'welcome', signup: 'welcome', login: 'me', signin: 'me', account: 'me', profile: 'me', hom: 'home', homepage: 'home', today: 'home', dashboard: 'home', learn: 'home', app: 'home', index: 'home', reveiw: 'review', reivew: 'review', revew: 'review', revise: 'review', flashcards: 'review', flashcard: 'review', dictionary: 'dict', lookup: 'dict', search: 'dict', test: 'tests', exam: 'tests', exams: 'tests', setting: 'settings', vocabulary: 'vocab', words: 'vocab', stat: 'stats', progress: 'stats', mistake: 'mistakes', leagues: 'league', grammer: 'grammar', pronunciation: 'pron', contacts: 'contact' };
   const lev = (a, b) => { const d = Array.from({ length: b.length + 1 }, (_, i) => i); for (let i = 1; i <= a.length; i++) { let p = d[0]; d[0] = i; for (let j = 1; j <= b.length; j++) { const q = d[j]; d[j] = Math.min(d[j] + 1, d[j - 1] + 1, p + (a[i - 1] === b[j - 1] ? 0 : 1)); p = q; } } return d[b.length]; };
   App.ROUTE_ALIAS = ROUTE_ALIAS;
-  // Trang không tải được (mất mạng / gói lỗi / hàm vẽ lỗi)… APP-NOTES §44
-  // reload: Thử lại = tải lại trang (file gói thiếu không tải… APP-NOTES §45
+  // Trang không tải được (mất mạng / gói lỗi / hàm vẽ lỗi): thông báo thân thiện + nút chính "Thử lại" + lối về Hôm nay, thay cho màn trống hoặc khung chờ treo
+  // reload: Thử lại = tải lại trang (file gói thiếu không tải lại được bằng route; bộ định tuyến chưa chạy) · dead: app chưa khởi động xong → không có lối về
   function errState(reload, dead) {
     const off = !navigator.onLine;
     view.innerHTML = `<div class="card err-state" role="alert"><span class="err-ic">${UI.icon(off ? 'globe' : 'compass')}</span><h1>${t('Không tải được – thử lại sau')}</h1>${off ? `<p class="muted">${t('Mất kết nối – vẫn ôn tập được, tra từ mới cần mạng')}</p>` : ''}<div class="row center"><button class="btn primary" data-retry>${t('Thử lại')}</button>${dead ? '' : `<a class="btn" href="#/home">${t('Hôm nay')}</a>`}</div></div>`;
@@ -696,17 +696,17 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   // Chia theo chữ cái đầu (js/notes/a.json…) → chỉ tải phần cần; chỗ hiển thị là ô trống được điền khi dữ liệu về.
   const notesCache = {};
   const notesFile = w => { const c = /^[a-z]/.test(w) ? w[0] : '_'; return notesCache[c] || (notesCache[c] = fetch(`js/notes/${c}.json`).then(r => r.ok ? r.json() : {}).catch(() => { delete notesCache[c]; return {}; })); };
-  // 🧩 Bài học trộn (cờ lesson_mix: config công khai… APP-NOTES §46
-  // 🧭 UX1 "Một app duy nhất" (cờ ux1, mặc định TẮT… APP-NOTES §47
-  // Bật dần (như ret, docs/LEARNING-PATH.md §Phát hành): ux1… APP-NOTES §48
-  // Đo D1/D7: App.ux1Arm() 'on' | 'off' (đối chứng cùng cỡ… APP-NOTES §49
+  // 🧩 Bài học trộn (cờ lesson_mix: config công khai true/false; thử: localStorage lk.lesson=1; demo #/lesson?demo=1 luôn mở – docs/LESSON-ENGINE.md)
+  // 🧭 UX1 "Một app duy nhất" (cờ ux1, mặc định TẮT – docs/LEARNING-PATH.md): 5 tab, trang chủ = bản đồ, Luyện gom mọi tính năng. Thử: localStorage lk.ux1=1 · xem trước 1 phiên: #/home?ux1=1
+  // Bật dần (như ret, docs/LEARNING-PATH.md §Phát hành): ux1 "0" tắt / "1" bật hết / nhóm lk.ub < ux1_pct; chốt 1 lần/lượt tải
+  // Đo D1/D7: App.ux1Arm() 'on' | 'off' (đối chứng cùng cỡ: lk.ub ∈ [50, 50+pct)) | '' → ux1Track gửi 1 lần/máy seen, d1 (chuỗi ≥ 2), d7 (chuỗi ≥ 7) → ext_events 'ux1:ux1_<arm>_<ev>' (functions/api/hit.js UX1_EV)
   const ux1Cfg = () => { try { return JSON.parse(localStorage.getItem('lk.cfg') || '{}').v || {}; } catch (e) { return {}; } };
   App.vdOn = () => String(ux1Cfg().vd_kill) !== '1'; // 🎙️ Nhật ký giọng nói: công tắc khẩn /api/config vd_kill='1' ẩn mọi lối vào (docs/specs/voice-diary.md)
   const ux1B = () => { try { let b = localStorage.getItem('lk.ub'); if (b == null || isNaN(+b) || +b < 0 || +b > 99) { b = String(Math.floor(Math.random() * 100)); localStorage.setItem('lk.ub', b); } return +b; } catch (e) { return 99; } };
   const ux1All = v => v === true || v === '1' || v === 'true', ux1Off = v => v === false || v === '0' || v === 'false';
   App.ux1Arm = () => { const c = ux1Cfg(), p = +c.ux1_pct; if (ux1All(c.ux1) || ux1Off(c.ux1) || !(p > 0 && p <= 50)) return ''; const b = ux1B(); return b < p ? 'on' : b >= 50 && b < 50 + p ? 'off' : ''; };
   let ux1R = null; // kết quả cờ từ config, chốt theo lượt tải trang
-  // Máy CHƯA từng tải config (lần mở đầu, lk.cfg trống) → theo… APP-NOTES §50
+  // Máy CHƯA từng tải config (lần mở đầu, lk.cfg trống) → theo trạng thái phát hành UX1_SHIPPED (ux1 đang bật 100 %): trước đây = tắt → phiên đầu của mọi máy mới (và mọi E2E/Simulator) là v1 + thanh trên cũ, lần sau mới v2 (chủ 21/11 "mỗi màn một kiểu").
   // Config đã về: ux1 '0' tắt khẩn / không đặt = tắt như cũ.
   const UX1_SHIPPED = true, ux1Never = () => { try { return localStorage.getItem('lk.cfg') == null; } catch (e) { return false; } };
   const ux1Remote = () => { if (ux1R == null) { const c = ux1Cfg(), p = +c.ux1_pct; ux1R = ux1Never() ? UX1_SHIPPED : ux1Off(c.ux1) ? false : ux1All(c.ux1) ? true : p > 0 && ux1B() < p; } return ux1R; };
@@ -714,17 +714,17 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   App.ux1Track = st => { try { if (/[?&](sandbox|demo)=/.test(location.search) || navigator.webdriver) return; /* demo/sandbox/trình duyệt tự động không đo (tránh beacon 503 trong ext-e2e) */ const a = App.ux1Arm(); if (!a || localStorage.getItem('lk.noTrack') === '1') return; const go = (k, ev) => { if (localStorage.getItem(k)) return; localStorage.setItem(k, '1'); const u = (/(^|\.)lexkite\.(com|pages\.dev)$/.test(location.hostname) ? '' : 'https://lexkite.com') + '/api/hit', d = JSON.stringify({ t: 'q', ev }); navigator.sendBeacon ? navigator.sendBeacon(u, d) : fetch(u, { method: 'POST', body: d, keepalive: true, mode: 'no-cors' }).catch(() => {}); }; go('lk.ux', 'ux1_' + a + '_seen'); if (st >= 2) go('lk.ud1', 'ux1_' + a + '_d1'); if (st >= 7) go('lk.ud7', 'ux1_' + a + '_d7'); } catch (e) { /* bỏ qua */ } };
   App.updateChrome = () => updateChrome();
   App.lessonOn = () => { if (App.ux1On()) return true; try { const f = localStorage.getItem('lk.lesson'); if (f === '1' || f === '0') return f === '1'; const c = JSON.parse(localStorage.getItem('lk.cfg') || 'null'), v = c && c.v && c.v.lesson_mix; return v === true || v === '1' || v === 'true'; } catch (e) { return false; } };
-  // 🖼️ Ảnh minh họa theo nghĩa (cờ vocab_img: true/false ghi… APP-NOTES §51
-  // Bật → tải trước module + chỉ mục lúc mở app; App.vimg()… APP-NOTES §52
-  const vimgOn = () => { try { const f = localStorage.getItem('lk.vimg'); if (f === '1' || f === '0') return f === '1'; const c = JSON.parse(localStorage.getItem('lk.cfg') || 'null'), v = c && c.v && c.v.vocab_img; if (v === false || v === '0' || v === 'false') return false; if (localStorage.getItem('lk.vimg.adm') === '1' || v === '1' || v === true) return true; const p = c && c.v && c.v.vocab_img_pct, pct = p != null && p !== '' && !isNaN(+p) ? +p : 10, b = localStorage.getItem('lk.vb'); return b == null || +b < pct; } catch (e) { return false; } };   // bật dần: nhóm lk.vb < vocab_img_pct (mặc định 10 %)… APP-NOTES §53
+  // 🖼️ Ảnh minh họa theo nghĩa (cờ vocab_img: true/false ghi đè, chưa đặt = TỰ ĐỘNG bật khi chỉ mục có ≥ 150 ảnh đã chấm; thử: localStorage lk.vimg=1 – docs/LEXICON.md § Ảnh minh họa). Tắt → không tải gì, không hộp.
+  // Bật → tải trước module + chỉ mục lúc mở app; App.vimg() đồng bộ chỉ trả hộp cố định khi chỉ mục đã về và nghĩa có ảnh (CLS 0).
+  const vimgOn = () => { try { const f = localStorage.getItem('lk.vimg'); if (f === '1' || f === '0') return f === '1'; const c = JSON.parse(localStorage.getItem('lk.cfg') || 'null'), v = c && c.v && c.v.vocab_img; if (v === false || v === '0' || v === 'false') return false; if (localStorage.getItem('lk.vimg.adm') === '1' || v === '1' || v === true) return true; const p = c && c.v && c.v.vocab_img_pct, pct = p != null && p !== '' && !isNaN(+p) ? +p : 10, b = localStorage.getItem('lk.vb'); return b == null || +b < pct; } catch (e) { return false; } };   // bật dần: nhóm lk.vb < vocab_img_pct (mặc định 10 %) – module tự quyết lần đầu (tạo lk.vb)   // chưa đặt = tự động: module + chỉ mục nhỏ tự quyết (on ≥ 150 ảnh)
   App.vimgReady = list => (vimgOn() ? App.need('vimg').then(() => window.VImg && VImg.ready(list)).catch(() => null) : Promise.resolve(null));
   App.vimg = (word, pos, gloss, w, ex) => (window.VImg ? VImg.slot(word, pos, gloss, w, ex) : ''); // w = vai (card|back|quiz|dict|words) hoặc px; ex = câu ví dụ (ảnh cảnh)
-  // Màn đầu (chào/trang chủ, lần tải lạnh): hoãn nạp module+chỉ… APP-NOTES §54
+  // Màn đầu (chào/trang chủ, lần tải lạnh): hoãn nạp module+chỉ mục ảnh tới SAU lần vẽ đầu + 2,5 s rảnh (later; idle thôi vẫn rơi vào cửa sổ TBT của Lighthouse ~98 ms) – chạy lúc khởi động nó chặn luồng chính ~100 ms (TBT mobile). Màn khác (học/ôn/tra từ): nạp ngay như cũ để thẻ đầu đã có ảnh.
   /^#?\/?(welcome|home)?\/?(\?|$)/.test(location.hash) ? later(() => App.vimgReady()) : App.vimgReady();
   if (window.Target && Target.LANGS.length > 1) later(() => App.need('tlpick').then(() => window.TLPick && TLPick.boot()).catch(() => {}));
-  // thẻ ngôn ngữ đích khác: chỉ ảnh có khóa tiếng Anh từ#loại… APP-NOTES §55
+  // thẻ ngôn ngữ đích khác: chỉ ảnh có khóa tiếng Anh từ#loại khớp ĐÚNG nghĩa (trường img, content/target/<tl>/) – không có → không ảnh
   App.imgKey = c => (c.tl ? String(c.img || '').split('#') : [c.word, c.pos]); // [từ, loại] để gọi App.vimg; thẻ tl không có img → người gọi bỏ ảnh
-  // Khối "Hiểu sâu": HTML đã dựng nhớ theo từ → lần vẽ lại (từ… APP-NOTES §56
+  // Khối "Hiểu sâu": HTML đã dựng nhớ theo từ → lần vẽ lại (từ điển: bản nhanh → bản đủ) vẽ luôn trong cùng lần, không chèn muộn đẩy nội dung bên dưới (CLS 0,66 #/dict @360)
   const notesMem = new Map(), notesP = {};
   App.notesReady = word => { const w = String(word || '').toLowerCase(); if (notesMem.has(w)) return Promise.resolve(notesMem.get(w)); return notesP[w] || (notesP[w] = Promise.all([notesFile(w), App.need('wordcard').then(() => window.WordCard && WordCard.ready)]).then(([m]) => { const n = Object.hasOwn(m, w) && m[w], h = n && window.WordCard ? WordCard.notes(n, w) : ''; notesMem.set(w, h); return h; }).catch(() => { delete notesP[w]; return ''; })); };
   App.notesHtml = word => { const w = String(word || '').toLowerCase(), h = notesMem.get(w); return h != null ? `<div class="wn-slot" data-notes="${esc(w)}" data-done="1">${h}</div>` : `<div class="wn-slot" data-notes="${esc(w)}"></div>`; };
@@ -773,16 +773,16 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   };
   setTimeout(() => App.loadPack(), 1500);
   // Nội dung bài học viết bằng tiếng Việt → tự dịch sang ngôn ngữ người học khi giao diện không phải tiếng Việt.
-  // Dịch theo lô (Google Translate miễn phí), lưu bộ nhớ đệm… APP-NOTES §57
+  // Dịch theo lô (Google Translate miễn phí), lưu bộ nhớ đệm trên máy → lần sau hiện ngay. Không dịch nghĩa từ (.vi) và dữ liệu người học nhập.
   (function contentTranslate() {
     const to = I18N.learnLang(); if (to === 'vi' || !window.MutationObserver) return;
     const VI = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i;
-    // Không dịch vùng học & làm bài (phương án trắc nghiệm, thẻ… APP-NOTES §58
+    // Không dịch vùng học & làm bài (phương án trắc nghiệm, thẻ, câu hỏi) – tránh lộ đáp án; tên ngôn ngữ giữ nguyên tiếng gốc (translate="no")
     const SKIP = '.vi, .svi, .ctxvi, .gap-vi, [data-keep-vi], input, textarea, script, style, code, .entry-word, .study-wrap, .options, .option, .flash, .lq-group, .toeic-u, .mk-qs, .sheet, [translate="no"]';
     const KEY = 'vb.cx.' + to; let mem = {}; try { mem = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { mem = {}; }
     const save = () => { try { const ks = Object.keys(mem); if (ks.length > 4000) ks.slice(0, ks.length - 4000).forEach(k => delete mem[k]); localStorage.setItem(KEY, JSON.stringify(mem)); } catch (e) { /* đầy bộ nhớ */ } };
     let timer = 0, busy = false, again = false;
-    // Bản dịch SẴN do CI tạo (scripts/gen-content-i18n.mjs, CDN)… APP-NOTES §59
+    // Bản dịch SẴN do CI tạo (scripts/gen-content-i18n.mjs, CDN) → hiện ngay đúng ngôn ngữ; chỉ câu chưa có mới dịch máy lúc chạy
     let pre = null; const preP = fetch((/(^|\.)lexkite\.(com|pages\.dev)$/.test(location.hostname) || (window.VBNative && VBNative.is) ? '' : 'https://lexkite.com') + '/i18n/content/' + to + '.json') // app gốc: file nằm sẵn trong gói (www/i18n/content) → dùng được khi offline
       .then(r => (r.ok ? r.json() : {})).catch(() => ({})).then(j => { pre = j || {}; setTimeout(pass, 0); }); // về muộn (> 1,5 s, mạng chậm) → dịch lại trang đang mở
     const got = k => mem[k] || (pre && pre[k]) || ''; // bản dịch sẵn không ghi vào localStorage (giữ bộ nhớ máy nhẹ)
@@ -821,7 +821,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
           batch.forEach((s, k) => { if (out[k] && out[k].trim()) mem[s] = out[k].trim(); });
         }
         if (need.length) { save(); nodes.forEach(put); attrs.forEach(([el, a, v]) => { if (got(v)) el.setAttribute(a, got(v)); }); }
-        // Ghi chú học từ (soạn tiếng Việt): chỉ hiện khi đã dịch hết… APP-NOTES §60
+        // Ghi chú học từ (soạn tiếng Việt): chỉ hiện khi đã dịch hết sang ngôn ngữ người học – không lộ tiếng Việt khi dịch chậm/lỗi
         unwait(view);
         // dịch hỏng → tiếng Anh viết tay (data-en)
         if (to !== 'en' && nodes.some(x => x.isConnected && VI.test(x.nodeValue))) App.need('cxfb').then(() => CXFB.run(nodes, view)).catch(() => {});
@@ -829,7 +829,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
         view.querySelectorAll('.an-ch:not([data-gl])').forEach(ch => { const g = ch.querySelector('.an-gl'); if (g && !g.classList.contains('tr-wait')) ch.dataset.gl = g.textContent; });
       } finally { busy = false; if (again) { again = false; setTimeout(pass, 0); } }
     }
-    // Gom thay đổi DOM ≤ 120 ms rồi dịch – hẹn giờ KHÔNG dời lại… APP-NOTES §61
+    // Gom thay đổi DOM ≤ 120 ms rồi dịch – hẹn giờ KHÔNG dời lại theo mỗi thay đổi: trang vẽ dần/đổi liên tục (khối điền muộn, hoạt ảnh)
     // từng làm lượt dịch bị hoãn mãi, chữ tiếng Việt (hoặc ô .tr-wait trống) nằm đó lâu hơn hẳn 120 ms
     new MutationObserver(ms => { for (const m of ms) m.addedNodes.forEach(apply); if (!timer) timer = setTimeout(() => { timer = 0; pass(); }, 120); }).observe(view, { childList: true, subtree: true, characterData: false });
   })();
@@ -840,7 +840,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     if (a && !e.defaultPrevented && a.getAttribute('href') === location.hash) { e.preventDefault(); route(); } // đã có bộ nghe khác nhận (vd avatar #/me mở menu tài khoản ngay trên trang Tôi) → không vẽ lại trang (đóng mất menu)
   });
 
-  // ---------- Tìm kiếm toàn cục + gợi ý: mã ở js/idle-page.js… APP-NOTES §62
+  // ---------- Tìm kiếm toàn cục + gợi ý: mã ở js/idle-page.js (gói lười 'idlep', nạp lúc rảnh hoặc ngay khi chạm ô #gq) ----------
   const idlep = () => App.need('idlep');
   (function search() {
     const input = $('#gq');
@@ -859,7 +859,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
         <div style="font-size:2.4rem">${r.emoji}</div>
         <div class="grow"><div class="row"><h3 style="margin:0">${esc(r.title)}</h3>${levelChip(r.level)}</div><div class="muted small">${App.viHtml(r.summaryVi, r.summaryEn)}</div></div>
         <span class="btn sm">${t('Đọc →')}</span></a>` : '';
-  // ================= HÔM NAY: 4 khối – chào + mục tiêu · kế… APP-NOTES §63
+  // ================= HÔM NAY: 4 khối – chào + mục tiêu · kế hoạch hôm nay (1 nút chính) · từ của ngày · quảng cáo =================
   // ⭕ 3 vòng mục tiêu ngày (kiểu Activity Rings): ôn FSRS · từ mới · luyện nói. Đủ 3 vòng → pháo hoa + 50 XP (1 lần/ngày)
   function ringsData() {
     const k = todayKey(), gd = (state.game && state.game.days && state.game.days[k]) || {}, st = state.settings;
@@ -944,7 +944,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
         const ks = $('#kitSay'); if (ks) ks.textContent = t('Xong mục tiêu hôm nay rồi! Giỏi quá 🎉');
         return;
       }
-      // Kiểu Duolingo/Busuu: 1 thẻ "Học tiếp" duy nhất nổi bật – 1… APP-NOTES §64
+      // Kiểu Duolingo/Busuu: 1 thẻ "Học tiếp" duy nhất nổi bật – 1 nút chính; danh sách việc + bài đang học dở gọn bên dưới (không cạnh tranh nút chính)
       el.innerHTML = `<div class="row between nowrap"><div class="grow"><div class="home-hero-k">${t('Học tiếp')}</div><h2 class="home-hero-t">${esc(next.t)}</h2><div class="muted small">${esc(next.sub || '')}</div></div>${ring(Math.round(n / tasks.length * 100), n + '/' + tasks.length, 'var(--primary)')}</div>
         <a class="btn primary lg block today-cta" href="${next.href}">${next.day ? (next.started ? t('Tiếp tục Ngày {n}', { n: next.day }) : t('Bắt đầu Ngày {n}', { n: next.day })) + (next.track ? ' · ' + esc(next.track) : '') + ' · ≈ ' + t('{m} phút', { m: next.mins }) : n ? t('Tiếp tục: {step}', { step: esc(next.t) }) : t('Bắt đầu: {step}', { step: esc(next.t) })} →</a>${next.sw || ''}${resume}
         <details class="plan-more"><summary>${t('Kế hoạch hôm nay')} · ${t('{a}/{b} việc', { a: n, b: tasks.length })}${mins ? ' · ≈ ' + t('{m} phút', { m: mins }) : ''}</summary>
@@ -983,10 +983,10 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   }
   App.modeTiles = modeTiles;
 
-  // ================= THƯ VIỆN + CHỦ ĐỀ: trang #/library… APP-NOTES §65
+  // ================= THƯ VIỆN + CHỦ ĐỀ: trang #/library, #/topic ở js/library-page.js (gói lười 'libp', tách khỏi khung app) =================
 
-  // ================= TỪ ĐIỂN: trang #/dict ở js/dict-page.js… APP-NOTES §66
-  // Trang pháp lý đúng ngôn ngữ giao diện… APP-NOTES §67
+  // ================= TỪ ĐIỂN: trang #/dict ở js/dict-page.js (gói lười 'dictp', tách khỏi khung app 01/11) =================
+  // Trang pháp lý đúng ngôn ngữ giao diện (web/<lang>/privacy.html sinh bởi scripts/build-legal.mjs); trong add-on/app trỏ về lexkite.com
   App.legalUrl = name => (/(^|\.)lexkite\.(com|pages\.dev)$/.test(location.hostname) ? '' : 'https://lexkite.com') + '/' + I18N.lang() + '/' + name;
 
   routes.contact = function () {
@@ -1006,7 +1006,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
       <p class="small muted" style="margin-top:1rem">${t('Hoặc email trực tiếp')}: <a href="mailto:support@lexkite.com">support@lexkite.com</a></p>`;
     // Cloudflare Turnstile: tải ngầm khi mở form liên hệ (bảo vệ chống bot)
     const siteKey = window.TURNSTILE_SITE_KEY || '0x4AAAAAAAMmZ7O1jJgQv8iY';
-    const noTs = !!(window.VBNative && VBNative.is); // app gốc (capacitor://localhost): Turnstile báo lỗi 400020 &… APP-NOTES §68
+    const noTs = !!(window.VBNative && VBNative.is); // app gốc (capacitor://localhost): Turnstile báo lỗi 400020 & hiện khung lỗi → bỏ widget; gửi bằng vé người thật (js/human.js)
     if (!noTs && !window.turnstile && !document.getElementById('cf-turnstile-script')) {
       const s = document.createElement('script'); s.id = 'cf-turnstile-script';
       s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
@@ -1049,11 +1049,11 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     };
   };
 
-  // Lời mời cài add-on (chỉ Chromium máy tính, chưa cài… APP-NOTES §69
+  // Lời mời cài add-on (chỉ Chromium máy tính, chưa cài – web/js/ext-cta.js quyết định), nạp lười; URL cửa hàng: js/ext-config.js
   let extP = null;
   const extCta = () => Store.isExtension ? Promise.resolve(null) : (extP || (extP = loadScript('js/ext-config.js').then(() => loadScript('js/ext-cta.js')).catch(() => {}))).then(() => { if (window.LKExt) LKExt.scan(view); return window.LKExt || null; });
   App.extCta = extCta; // trang Từ điển (dict-page.js, tải lười) gọi lời mời cài add-on
-  // Nút "Tải app" (menu bên + trang Tôi + nút cài trên… APP-NOTES §70
+  // Nút "Tải app" (menu bên + trang Tôi + nút cài trên Android): js/get-app.js chọn CWS / Google Play / hướng dẫn cài theo nền tảng, nạp lười sau add-on
   let gaP = null;
   window.LK_GETAPP_T = () => ({ iph: [t('Cài Lexkite lên iPhone'), t('Bấm nút <b>Chia sẻ</b> <span style="font-size:1.2rem">⎋</span> ở thanh dưới của Safari'), t('Chọn <b>“Thêm vào MH chính”</b> (Add to Home Screen)'), t('Bấm <b>Thêm</b> – biểu tượng Lexkite sẽ xuất hiện như một app')],
     crios: [t('Bấm nút <b>Chia sẻ</b> <span style="font-size:1.2rem">⎋</span> ở thanh địa chỉ của Chrome')],
@@ -1074,7 +1074,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     } catch (err) { toast(t('File không hợp lệ')); }
   }
   // ================= TIẾN ĐỘ & HUY HIỆU =================
-  // ================= TIẾN ĐỘ: trang #/stats ở js/stats-page.js… APP-NOTES §71
+  // ================= TIẾN ĐỘ: trang #/stats ở js/stats-page.js (gói lười 'statsp', tách khỏi khung app 06/11) =================
 
 
   // ================= PHƯƠNG PHÁP HỌC =================
@@ -1082,7 +1082,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
 
   // ================= CÀI ĐẶT =================
 
-  // Quyền quản trị: máy chủ xác nhận email nằm trong… APP-NOTES §72
+  // Quyền quản trị: máy chủ xác nhận email nằm trong ADMIN_EMAILS (/api/admin ping) – đệm theo phiên, người khác không bao giờ thấy mục quản trị
   App.adminUrl = (tab = '') => (/^https?:/.test(location.protocol) ? '/admin' : 'https://lexkite.com/admin') + (tab ? '#' + tab : '');
   App.isAdmin = async () => {
     const u = window.Sync && Sync.user; if (!u) return false;
@@ -1091,7 +1091,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     try { ['lk.vimg.adm', 'lk.adm'].forEach(k => ok === '1' ? localStorage.setItem(k, '1') : localStorage.removeItem(k)); } catch (e) { /* bỏ qua */ }
     return ok === '1';
   };
-  // ================= CHÀO MỪNG & THIẾT LẬP BAN ĐẦU: route… APP-NOTES §73
+  // ================= CHÀO MỪNG & THIẾT LẬP BAN ĐẦU: route #/welcome, setup, finishOnboarding ở js/welcome-page.js (gói lười 'welcp') =================
   // Bộ chọn ngôn ngữ giao diện: chỉ liệt kê ngôn ngữ đã dịch đầy đủ (tránh giao diện nửa nọ nửa kia)
   // ≤ 3 ngôn ngữ: nút bấm; nhiều hơn: danh sách thả xuống, tên ngôn ngữ viết bằng chính tiếng đó (Español, 日本語…)
   App.langPicker = () => I18N.SUPPORTED.length <= 3
@@ -1105,7 +1105,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   App.homeHref = () => (hasData() ? '#/home' : '#/welcome'); // nút thoát của trang mở từ màn chào: người mới về lại màn chào
   // location.pathname + search: app có <base href="/">, đường dẫn tương đối "#/x" sẽ ra khỏi /app/
   App.replaceHash = h => location.replace(location.pathname + location.search + h);
-  // Người có dữ liệu không thấy lại màn chào; replace để Back… APP-NOTES §74
+  // Người có dữ liệu không thấy lại màn chào; replace để Back không kẹt vòng lặp. #/welcome/login: đã đăng nhập → #/me (lk.acct = gợi ý lúc Firebase chưa trả lời), chưa thì ở lại trang giới thiệu để đăng nhập gộp dữ liệu
   App.setupTo = ''; // finishOnboarding (welcome-page.js) đang lùi về đầu thiết lập → trang đích
   App.errState = errState; // welcome-page.js (gói lười welcp)
   function welcomeGate(step, q) {
@@ -1138,11 +1138,11 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   }
   App.bindCommon = bindCommon;
 
-  // ---------- Cài app (PWA) & trạng thái mạng: nút/gợi ý cài ở… APP-NOTES §75
+  // ---------- Cài app (PWA) & trạng thái mạng: nút/gợi ý cài ở js/idle-page.js (gói 'idlep'); ở đây chỉ giữ phần phải đồng bộ ----------
   const isStandalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true || !!(window.VBNative && VBNative.is); // app gốc iOS/Android = đã cài → không mời "Cài app"/"Thêm vào MH chính"
   const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) && !/crios|fxios/i.test(navigator.userAgent);
   App.isStandalone = isStandalone; App.isIOS = isIOS; // idle-page.js dùng lại
-  // Stub không đệ quy: nút cài chỉ có việc khi có sự kiện cài /… APP-NOTES §76
+  // Stub không đệ quy: nút cài chỉ có việc khi có sự kiện cài / iOS / có LKGetApp (bản Play) → mới nạp gói; không thì như cũ: không làm gì
   const showInstallBtn = () => { if (App.installEvt || isIOS() || window.LKGetApp) idlep().then(() => { if (App.showInstallBtn) App.showInstallBtn(); }).catch(() => {}); };
   App.installNudge = function stub() { idlep().then(() => { if (App.installNudge !== stub) App.installNudge(); }).catch(() => {}); }; // bản thật do idle-page.js ghi đè
   App.installEvt = null; // sự kiện beforeinstallprompt chỉ bắn một lần, sớm → bắt ngay; gói idlep đọc lại từ đây
@@ -1152,18 +1152,18 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   window.addEventListener('online', () => { netState(); toast('✅ ' + t('Đã có mạng trở lại')); });
 
   // ---------- Khởi động ----------
-  // Thanh cuộn ngang còn mục bị khuất → mờ mép tương ứng… APP-NOTES §77
+  // Thanh cuộn ngang còn mục bị khuất → mờ mép tương ứng (.fade-start/.fade-end); theo dõi #view vì nội dung vẽ lười/đổi theo bước
   const edgeFade = () => $$('#view .tabs, #view .steps, #view .set-nav').forEach(s => {
     const f = () => { const o = s.scrollWidth - s.clientWidth, x = Math.abs(s.scrollLeft); s.classList.toggle('fade-end', o > 2 && x < o - 2); s.classList.toggle('fade-start', o > 2 && x > 2); };
     f(); if (!s.efOn) { s.efOn = 1; s.addEventListener('scroll', f, { passive: true }); }
   });
   { let q = 0; const kick = () => { if (q) return; q = 1; requestAnimationFrame(() => { q = 0; edgeFade(); }); }; const v = document.getElementById('view'); if (v && window.MutationObserver) new MutationObserver(kick).observe(v, { childList: true, subtree: true }); addEventListener('resize', kick, { passive: true }); }
-  // 🐕 Canh khởi động (thấy trên live 4/11: indexedDB.open treo… APP-NOTES §78
-  // Dữ liệu treo thì khung chào #lkHero cũng là trang chết (bấm… APP-NOTES §79
+  // 🐕 Canh khởi động (thấy trên live 4/11: indexedDB.open treo → App.ready không xong, #view trắng vĩnh viễn): 8 s chưa vẽ → thẻ lỗi, Thử lại = tải lại trang. KHÔNG đọc dữ liệu giả (sẽ ghi đè dữ liệu thật).
+  // Dữ liệu treo thì khung chào #lkHero cũng là trang chết (bấm không đi đâu) → thay luôn; dữ liệu đã về mà còn chờ bản dịch thì giữ khung chào.
   const bootDog = setTimeout(() => { if (state.game && routeSeq) return; if (!view.children.length || view.querySelector('[data-lkph]') || (!state.game && view.querySelector('#lkHero'))) errState(true, true); }, 8000); // khung chờ màn học (index.html data-lkph) = chưa vẽ
   App.ready = (async function init() {
     if (/[?&]demo=1/.test(location.search)) { await App.need('demo'); await App.seedDemo(); }
-    if (Store.sandbox) setTimeout(() => toast('🧪 Sandbox'), 800); /* ngắn: thông báo dài (~14 000 px²) lớn hơn đoạn mô tả đầu… APP-NOTES §80 */
+    if (Store.sandbox) setTimeout(() => toast('🧪 Sandbox'), 800); /* ngắn: thông báo dài (~14 000 px²) lớn hơn đoạn mô tả đầu trang từ điển nên chiếm LCP đo ở CI (?sandbox=1) = 7,5 s dù người dùng thật không bao giờ thấy nó; bản ngắn nhỏ hơn mọi khối nội dung → LCP = nội dung thật */
     try { await load(); } finally { if (!state.game) state.game = await Game.get().catch(() => null); dataReady(); }
     document.addEventListener('error', e => {
       const img = e.target;
@@ -1172,8 +1172,8 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     if (Store.isExtension && chrome.storage.onChanged) {
       chrome.storage.onChanged.addListener(ch => { if (ch.cards) { state.cards = Cards.view(Object.assign(Object.create(null), ch.cards.newValue || {})); updateChrome(); } });
     }
-    if (!Store.isExtension && !(window.VBNative && VBNative.is) && 'serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('/sw.js', { scope: '/app/' }).catch(() => {}); // app ở /app/ (trang / là trang giới thiệu tĩnh) – sw.js gốc… APP-NOTES §81
-    later(() => manifest().then(() => Promise.all(BUNDLES.voice.map(f => fetch(f).catch(() => {})))).then(() => App.calm(() => { App.need('voice').catch(() => {}); App.need('klocal').catch(() => {}); })).catch(() => {})); /* giọng Kokoro cho phát âm từ ở mọi trang: SAU lần vẽ đầu… APP-NOTES §82 */
+    if (!Store.isExtension && !(window.VBNative && VBNative.is) && 'serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('/sw.js', { scope: '/app/' }).catch(() => {}); // app ở /app/ (trang / là trang giới thiệu tĩnh) – sw.js gốc tự chuyển bản cài cũ (phạm vi /) sang chế độ chuyển tiếp, xem web/sw.js. Đăng ký lúc này = sau lần vẽ đầu (JS khung nạp sau khung hình đầu – scripts/app-loader.mjs) nên không làm chậm màn đầu
+    later(() => manifest().then(() => Promise.all(BUNDLES.voice.map(f => fetch(f).catch(() => {})))).then(() => App.calm(() => { App.need('voice').catch(() => {}); App.need('klocal').catch(() => {}); })).catch(() => {})); /* giọng Kokoro cho phát âm từ ở mọi trang: SAU lần vẽ đầu (+2,5 s, rảnh) – trước đây hẹn 4 s từ lúc mở app nên trang sâu (#/path, #/dict) còn đang vẽ thì tải + chạy audio-index (~100 ms chặn luồng, LCP 8,3 s > 7,5 s, 22/11) */
     App.offerRescue = offerRescue; applyFreeze().then(() => setTimeout(() => offerRescue().catch(() => {}), 1500)).catch(() => {});
     later(() => App.need('install').catch(() => {})); // 📲 mời cài app (chỉ sau khi đã học, js/install-sheet.js)
     later(() => App.need('remind').then(() => Remind.start()).catch(() => {})); // ⏰ nhắc học (js/remind.js, docs/REMINDERS.md)
@@ -1184,7 +1184,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     document.addEventListener('click', e => { const el = !window.Sync && e.target.closest && e.target.closest('[data-acct]'); if (!el) return; e.preventDefault(); e.stopPropagation(); syncUp().then(() => window.Sync && el.isConnected && el.click()); }, true);
     // Add-on: lấy sẵn vé người thật cho service worker (khách; docs/HUMAN.md)
     if (Store.isExtension) setTimeout(() => idle(() => { if (!(window.Sync && Sync.user)) UI.human().then(H => H && H.ticket()).catch(() => {}); }), 8000);
-    // Bàn phím ảo "resizes-visual" (iOS WKWebView, Chrome… APP-NOTES §83
+    // Bàn phím ảo "resizes-visual" (iOS WKWebView, Chrome Android): --kb = cao bàn phím → html thêm đệm đáy (style.css), ô #ans không bị che
     if (window.visualViewport) { const vv = window.visualViewport, root = document.documentElement, kb = () => { const h = Math.max(0, Math.round(innerHeight - vv.height - vv.offsetTop)); root.style.setProperty('--kb', (h > 80 ? h : 0) + 'px'); }; vv.addEventListener('resize', kb); vv.addEventListener('scroll', kb); }
     netState(); setTimeout(showInstallBtn, 1500);
     later(() => idlep().catch(() => {})); // ô tìm kiếm + nút cài app: nạp lúc rảnh (hoặc ngay khi chạm #gq)
@@ -1199,7 +1199,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     clearTimeout(bootDog);
     updateChrome(); // vẽ lại thanh bên/đầu trang: lần vẽ trong load() có thể diễn ra trước khi từ điển nạp xong
     const fresh = !hasData();
-    if (!Store.sandbox) try { fresh ? localStorage.removeItem('lk.onb') : localStorage.setItem('lk.onb', '1'); } catch (e) { /* bỏ qua */ } // sandbox: dữ liệu thử tách riêng → không ghi gợi ý (lk.onb… APP-NOTES §84
+    if (!Store.sandbox) try { fresh ? localStorage.removeItem('lk.onb') : localStorage.setItem('lk.onb', '1'); } catch (e) { /* bỏ qua */ } // sandbox: dữ liệu thử tách riêng → không ghi gợi ý (lk.onb sai làm trang giới thiệu chuyển vào app, bỏ khung chào → nhảy bố cục CLS 0,7 trên máy tính) // khung dựng sẵn trong index.html chỉ hiện cho người mới
     if (!fresh) document.body.classList.remove('bare');
     if (fresh && /^(#\/?(home)?)?$/.test(location.hash)) { App.replaceHash('#/welcome'); addEventListener('pointerdown', App.prefetchAll, { once: true }); return; }
     // Đang trong phiên học → vẽ lại sẽ mất phiên (App.routeHeld)
@@ -1221,7 +1221,8 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     if (isIOS()) setTimeout(() => App.installNudge && App.installNudge(), 25000);
     if (!Store.isExtension && !isStandalone()) setTimeout(() => idle(() => App.getApp().then(() => showInstallBtn())), 3000); // menu "Tải app" + nút cài Android → Google Play
   };
-  /* Thống kê ẩn danh + báo lỗi tự động (functions/api/hit.js)… APP-NOTES §85 */
+  /* Thống kê ẩn danh + báo lỗi tự động (functions/api/hit.js) và thông báo đầu trang do quản trị đặt (functions/api/config.js).
+   * Không cookie, không lưu IP: vid là mã ngẫu nhiên trên máy; 1 bản ghi mỗi phiên. Tắt khi ?sandbox / ?demo / trình duyệt tự động. */
   (() => {
     if (/[?&](sandbox|demo)=/.test(location.search) || navigator.webdriver) return;
     const BASE = /(^|\.)lexkite\.(com|pages\.dev)$/.test(location.hostname) ? '' : 'https://lexkite.com';
@@ -1232,7 +1233,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     // Nền tảng: app Capacitor tách iOS / Android (dòng cũ 'app' vẫn đọc được trong Quản trị)
     const cap = window.Capacitor, capP = cap && cap.getPlatform ? cap.getPlatform() : '';
     const plat = /^chrome-extension:/.test(location.protocol) ? 'ext' : capP === 'ios' || capP === 'android' ? capP : /^capacitor:/.test(location.protocol) || cap ? 'app' : matchMedia('(display-mode: standalone)').matches ? 'pwa' : 'web';
-    // Add-on: dùng chung mã khách với service worker… APP-NOTES §86
+    // Add-on: dùng chung mã khách với service worker (chrome.storage 'lk.vid') để thống kê add-on & phễu khớp nhau (áp dụng từ phiên sau)
     if (plat === 'ext' && window.chrome && chrome.storage) try { chrome.storage.local.get('lk.vid').then(o => { const x = o['lk.vid']; if (!x) chrome.storage.local.set({ 'lk.vid': vid }); else if (x !== vid) localStorage.setItem('lk.vid', x); }).catch(() => {}); } catch (e) { /* bỏ qua */ }
     const dev = innerWidth < 768 ? 'mobile' : innerWidth < 1100 ? 'tablet' : 'desktop';
     let pages = 1, dur = 0, since = document.visibilityState === 'visible' ? Date.now() : 0, errs = 0;
@@ -1241,19 +1242,19 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') hid = Math.min(hid, performance.now()); }, true);
     try { new PerformanceObserver(l => { const e = l.getEntries().pop(); if (e && e.startTime < hid) lcp = Math.round(e.startTime); }).observe({ type: 'largest-contentful-paint', buffered: true }); } catch (e) { /* trình duyệt không hỗ trợ */ } // LCP thật của người dùng (Core Web Vitals)
     const send = d => { try { navigator.sendBeacon ? navigator.sendBeacon(BASE + '/api/hit', JSON.stringify(d)) : fetch(BASE + '/api/hit', { method: 'POST', body: JSON.stringify(d), keepalive: true, mode: 'no-cors' }); } catch (e) { /* bỏ qua */ } };
-    // Quy mô lớn: chỉ một tỉ lệ người dùng gửi thống kê phiên… APP-NOTES §87
+    // Quy mô lớn: chỉ một tỉ lệ người dùng gửi thống kê phiên (hit_rate do quản trị đặt, ổn định theo vid) – giữ D1/Functions trong gói miễn phí
     let rate = 1; try { rate = Math.min(1, Math.max(0.01, +localStorage.getItem('lk.hr') || 1)); } catch (e) { /* bỏ qua */ }
-    // lk.noTrack = máy của quản trị (admin.js tự đặt khi mở trang… APP-NOTES §88
+    // lk.noTrack = máy của quản trị (admin.js tự đặt khi mở trang Quản trị) → không gửi phiên (vẫn báo lỗi JS & nhận thông báo)
     let noTrack = false; try { noTrack = localStorage.getItem('lk.noTrack') === '1'; } catch (e) { /* bỏ qua */ }
     const inSample = !noTrack && (parseInt(vid.slice(0, 6), 36) % 1000) < rate * 1000;
-    // INP + CLS thật: web-vitals (Apache-2.0) tự host, chỉ máy… APP-NOTES §89
+    // INP + CLS thật: web-vitals (Apache-2.0) tự host, chỉ máy trong mẫu nạp sau khi trang tải xong; số đi chung beacon phiên (0 request, 0 lượt ghi D1 thêm)
     let inp, cls; const wv = () => setTimeout(() => { const s = document.createElement('script'); s.src = 'js/vendor/web-vitals.js'; s.onload = () => { const w = window.webVitals, o = { reportAllChanges: true }; cls = 0; w.onINP(m => { inp = Math.round(m.value); }, o); w.onCLS(m => { cls = Math.round(m.value * 1e3); }, o); }; document.head.appendChild(s); }, 2e3);
     if (inSample) document.readyState === 'complete' ? wv() : addEventListener('load', wv);
-    // Gửi bù: /api chết (01/11 hạn mức Workers cạn → 7,9 giờ… APP-NOTES §90
-    // → giữ phiên (theo sid, cộng dồn pv) trong lk.hitq; lần gửi… APP-NOTES §91
+    // Gửi bù: /api chết (01/11 hạn mức Workers cạn → 7,9 giờ không ghi được phiên nào) → web cùng nguồn đọc được mã lỗi: 429/5xx/mất mạng
+    // → giữ phiên (theo sid, cộng dồn pv) trong lk.hitq; lần gửi thành công sau đó gửi lại với late:1 + t0 (máy chủ ghi vào ngày gốc, ≤ 36 giờ).
     // App/add-on (khác nguồn, phản hồi opaque) vẫn dùng sendBeacon như cũ.
     const Q = 'lk.hitq', qGet = () => { try { return JSON.parse(localStorage.getItem(Q) || '{}') || {}; } catch (e) { return {}; } }, qSet = q => { try { if (Object.keys(q).length) localStorage.setItem(Q, JSON.stringify(q)); else localStorage.removeItem(Q); } catch (e) { /* bỏ qua */ } };
-    // hb không xóa pv trong bộ nhớ (lần gửi sau mang lại) → không… APP-NOTES §92
+    // hb không xóa pv trong bộ nhớ (lần gửi sau mang lại) → không cộng; bản gửi bù hỏng lần nữa → thay, không cộng lại chính nó
     const park = d => { const q = qGet(), o = !d.late && q[d.sid], p = { ...(o && o.pv) }; if (!d.hb) for (const [k, v] of Object.entries(d.pv || {})) p[k] = (p[k] || 0) + v; q[d.sid] = { ...d, hb: undefined, pv: Object.keys(p).length ? p : undefined, late: 1 }; for (const k of Object.keys(q).filter(k => !(q[k].t0 > Date.now() - 35 * 3600e3)).concat(Object.keys(q).slice(0, -20))) delete q[k]; qSet(q); };
     let replayed = false;
     const sendS = d => {
@@ -1264,7 +1265,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
         if (!replayed) { replayed = true; for (const [k, v] of Object.entries(qGet())) if (k !== sid) sendS(v); }
       }).catch(() => park(d));
     };
-    // Nguồn thật (referrer của /app/ là chính mình): nguồn ngoài… APP-NOTES §93
+    // Nguồn thật (referrer của /app/ là chính mình): nguồn ngoài trực tiếp → lk.src ≤ 30 phút (site-layout SRC_JS) → site:<đường dẫn> (_cpm.js normRef)
     const ref = (() => { try { const r = document.referrer, u = r && new URL(r); if (u && u.hostname !== location.hostname) return r; const o = JSON.parse(localStorage.getItem('lk.src') || '0'); if (o && o.h && Date.now() - o.t < 18e5) return 'https://' + o.h; if (u) { const a = u.pathname.split('/').filter(Boolean); return 'site:' + ((/^[a-z]{2}$/.test(a[0]) ? a[1] : a[0]) || ''); } } catch (e) { /* bỏ qua */ } return ''; })();
     // Phễu: docs/specs/funnel.md §W1-1
     let atSent = 0; const at = (() => { try { const q = new URLSearchParams(location.search), o = {}, g = (k, j) => { const v = q.get(k); if (/^[\w.~-]{1,40}$/.test(v || '')) o[j] = v; }; g('utm_source', 's'); g('utm_medium', 'm'); g('utm_campaign', 'c'); g('c', 'k'); if (o.s || o.k) localStorage.setItem('lk.at', JSON.stringify(o)); return JSON.parse(localStorage.getItem('lk.at') || 'null') || undefined; } catch (e) { /* bỏ qua */ } })();
@@ -1277,14 +1278,14 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
       (document.visibilityState === 'visible' ? sendS : send)({ t: 's', sid, vid, ret, path, cur: cur(), ref, lang: window.I18N ? I18N.lang() : '', dev, plat, dur: Math.round(dur), pages, lcp, inp, cls, pv: Object.keys(d).length ? d : undefined, hb, t0, ...ax() });
     };
     addEventListener('hashchange', () => { pages++; const r = cur(); if (r in pv || Object.keys(pv).length < 20) pv[r] = (pv[r] || 0) + 1; });
-    // "Đang online": 15 giây rồi nhịp 3 phút khi tab hiển thị VÀ… APP-NOTES §94
+    // "Đang online": 15 giây rồi nhịp 3 phút khi tab hiển thị VÀ có thao tác 3 phút qua (tab để đó → không gửi; dur vẫn đủ lúc rời – docs/FREE-AT-SCALE.md §4)
     let act = Date.now(); for (const e of ['pointerdown', 'keydown', 'wheel', 'touchstart', 'scroll']) addEventListener(e, () => { act = Date.now(); }, { passive: true, capture: true });
     if (inSample) { setTimeout(() => document.visibilityState === 'visible' && flush(true), 15000); setInterval(() => { if (document.visibilityState === 'visible' && Date.now() - act < 180000) flush(true, 1); }, 180000); }
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flush(); else since = Date.now(); });
     addEventListener('pagehide', () => flush(true));
-    // Bỏ nhiễu ngoài tầm sửa: add-on trình duyệt… APP-NOTES §95
-    // ver = nền tảng + mã băm bản dựng của app.js… APP-NOTES §96
-    // (bộ nhớ đệm, app di động chưa cập nhật) với bản đang live… APP-NOTES §97
+    // Bỏ nhiễu ngoài tầm sửa: add-on trình duyệt (chrome-extension://…), lỗi nội bộ Firebase Auth (popup 'Pending promise', IndexedDB getAll của bộ lưu phiên trên Safari)
+    // ver = nền tảng + mã băm bản dựng của app.js (/h/js/app.<băm>.js – build-hash.mjs; app gốc/add-on không băm → 'src'): bảng errors tách được lỗi của BẢN CŨ còn chạy
+    // (bộ nhớ đệm, app di động chưa cập nhật) với bản đang live – 04/12: lỗi #/review sau bản sửa #2882 đều từ mã cũ nhưng cột ver trống nên không chứng minh được
     let ver = ''; const verOf = () => { const u = [...document.scripts].map(x => x.src || '').find(x => /\/h\/js\/app\.[0-9a-f]{6,}\.js/.test(x)) || ''; return (plat + ':' + ((u.match(/app\.([0-9a-f]{6,})\.js/) || [])[1] || 'src')).slice(0, 30); };
     const err = (msg, src, line) => { if (!msg || /ResizeObserver loop|^Script error\.?$|^INTERNAL ASSERTION FAILED: Pending promise|records from database without an in-progress/.test(msg) || /-extension:\/\//.test(src) || ++errs > 5) return; send({ t: 'e', msg: String(msg), src: String(src || '').replace(location.origin, ''), line, path: (location.hash.match(/^#\/([a-z-]+)/) || [, ''])[1], ver: ver || (ver = verOf()) }); };
     addEventListener('error', e => err(e.message, e.filename, e.lineno));
