@@ -86,7 +86,7 @@
     ],
   });
   const t = (k, p) => (g.t ? g.t(k, p) : k);
-  const CTX = Object.keys(LINES());
+  const CTX = ['back3', 'back7', 'back14', 'ms', 'twoWrong', 'threeRight', 'lost', 'morning', 'evening', 'late']; // hằng tên ngữ cảnh (không gọi t() lúc nạp module)
   /** pick(ctx, { n, seed, last }) → { ctx, i, text } | null. seed: số ổn định theo ngày; last: chỉ số câu vừa nói (tránh lặp liền) */
   function pick(ctx, o) {
     o = o || {}; const a = LINES()[ctx]; if (!a) return null;
