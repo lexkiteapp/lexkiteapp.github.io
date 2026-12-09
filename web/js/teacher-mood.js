@@ -59,7 +59,8 @@
     if (!ds.has(dkey(now))) {
       let gap = 0; const d = new Date(now); for (let i = 1; i <= 800; i++) { d.setDate(d.getDate() - 1); if (ds.has(dkey(d))) { gap = i; break; } }
       const ep = LS.get('lk.d10gap'), key = dkey(new Date(now.getTime() - gap * 864e5));
-      if (gap >= 3 && ep !== key) { LS.set('lk.d10gap', key); return { ctx: A.streakLost && A.streakLost() ? 'lost' : gap >= 14 ? 'back14' : gap >= 7 ? 'back7' : 'back3' }; }
+      const lost = gap >= 2 && A.streakLost && A.streakLost(); // lỡ chuỗi: hôm nay + hôm qua trống, trước đó ≥ 2 ngày học → gap = 2 (câu an ủi, không nêu số)
+      if ((lost || gap >= 3) && ep !== key) { LS.set('lk.d10gap', key); return { ctx: lost ? 'lost' : gap >= 14 ? 'back14' : gap >= 7 ? 'back7' : 'back3' }; }
     }
     const h = now.getHours(); return { ctx: h >= 22 || h < 4 ? 'late' : h < 11 ? 'morning' : h >= 18 ? 'evening' : null };
   }
