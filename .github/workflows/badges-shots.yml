@@ -3,6 +3,8 @@
 name: Badges shots
 on:
   workflow_dispatch:
+  push:
+    branches: ['badges-shots-*']
 permissions:
   contents: read
 jobs:
