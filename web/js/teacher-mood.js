@@ -30,13 +30,21 @@
   const MS = [3, 7, 14, 30, 50, 100, 180, 365], dkey = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   const dstate = () => { try { const v = JSON.parse(LS.get('lk.d10') || '{}'); return v.d === day() ? v : { d: day(), n: 0, last: v.last || {} }; } catch (e) { return { d: day(), n: 0, last: {} }; } };
   const seenSay = new Set(); let sayEl = null, sayT = 0;
+  // Neo ở góc dưới-trái ngay trên thanh dưới (gần nút giáo viên), KHÔNG che tiêu đề/thanh trên; cả khối không chặn chạm trừ nút 🔊/✕ (≥ 44 px); tự tắt sau 5 s (dừng khi đang focus nút)
+  function place() {
+    const bn = D.getElementById('bnav'), br = bn && bn.offsetParent !== null ? bn.getBoundingClientRect() : null, vw = D.getElementById('view'), vr = vw ? vw.getBoundingClientRect() : { left: 0 };
+    sayEl.style.left = Math.max(12, Math.round(vr.left) + 12) + 'px'; sayEl.style.bottom = (br && br.height ? Math.round(g.innerHeight - br.top) + 12 : 16) + 'px';
+  }
+  const hideSay = () => { clearTimeout(sayT); if (sayEl) sayEl.hidden = true; };
   function showSay(text, who) {
     if (!sayEl) { sayEl = D.createElement('div'); sayEl.className = 'tm-say'; sayEl.setAttribute('role', 'status'); sayEl.setAttribute('aria-live', 'polite'); D.body.appendChild(sayEl);
-      D.head.insertAdjacentHTML('beforeend', '<style>.tm-say{position:fixed;z-index:60;left:50%;top:calc(env(safe-area-inset-top,0px) + 72px);transform:translateX(-50%);display:flex;align-items:center;gap:8px;max-width:min(92vw,420px);padding:10px 16px;border-radius:16px;background:var(--surface-2);color:var(--text);border:1px solid var(--line-2);box-shadow:0 6px 20px rgb(0 0 0/.16);font:600 14px/1.4 inherit;text-align:center}.tm-say[hidden]{display:none}.tm-say button{flex:none;min-width:44px;min-height:44px;border:0;background:none;font-size:18px;cursor:pointer}</style>'); }
+      D.head.insertAdjacentHTML('beforeend', '<style>.tm-say{position:fixed;z-index:60;left:12px;bottom:16px;display:flex;align-items:center;gap:2px;max-width:min(calc(100vw - 24px),360px);padding:4px 4px 4px 14px;border-radius:16px;background:var(--surface-2);color:var(--text);border:1px solid var(--line-2);box-shadow:0 6px 20px rgb(0 0 0/.16);font:600 14px/1.4 inherit;pointer-events:none}.tm-say[hidden]{display:none}.tm-say button{pointer-events:auto;flex:none;min-width:44px;min-height:44px;border:0;background:none;color:inherit;font-size:18px;cursor:pointer}</style>'); }
     const sp = g.TeachLines && g.TeachLines.canSpeak(); // giọng Kokoro đúng nhân vật chỉ có ở tiếng Anh; chỉ phát khi người học bấm (TeachLines.speak)
-    sayEl.innerHTML = ''; const s = D.createElement('span'); s.textContent = '💬 ' + text; sayEl.appendChild(s);
-    if (sp) { const b = D.createElement('button'); b.type = 'button'; b.textContent = '🔊'; b.setAttribute('aria-label', g.t ? g.t('Nghe') : ''); b.onclick = () => g.TeachLines.speak(text, who); sayEl.appendChild(b); }
-    sayEl.hidden = false; clearTimeout(sayT); sayT = setTimeout(() => { sayEl.hidden = true; }, 9000);
+    sayEl.innerHTML = ''; const s = D.createElement('span'); s.style.padding = '6px 0'; s.textContent = '💬 ' + text; sayEl.appendChild(s);
+    const btn = (ic, label, fn) => { const b = D.createElement('button'); b.type = 'button'; b.textContent = ic; b.setAttribute('aria-label', label); b.onclick = fn; b.onfocus = () => clearTimeout(sayT); sayEl.appendChild(b); };
+    if (sp) btn('🔊', g.t ? g.t('Nghe') : '', () => g.TeachLines.speak(text, who));
+    btn('✕', g.t ? g.t('Đóng') : '', hideSay);
+    place(); sayEl.hidden = false; clearTimeout(sayT); sayT = setTimeout(hideSay, 5000);
   }
   api.say = (ctx, o) => {
     try {
@@ -59,13 +67,15 @@
     if (!ds.has(dkey(now))) {
       let gap = 0; const d = new Date(now); for (let i = 1; i <= 800; i++) { d.setDate(d.getDate() - 1); if (ds.has(dkey(d))) { gap = i; break; } }
       const ep = LS.get('lk.d10gap'), key = dkey(new Date(now.getTime() - gap * 864e5));
-      const lost = gap >= 2 && A.streakLost && A.streakLost(); // lỡ chuỗi: hôm nay + hôm qua trống, trước đó ≥ 2 ngày học → gap = 2 (câu an ủi, không nêu số)
+      let prior = 0; if (gap === 2) { const e = new Date(now); e.setDate(e.getDate() - 2); while (ds.has(dkey(e)) && prior < 400) { prior++; e.setDate(e.getDate() - 1); } }
+      const lost = gap === 2 && prior >= 2; // lỡ chuỗi: hôm nay + hôm qua trống, trước đó ≥ 2 ngày học liền (tính tại chỗ, không phụ thuộc App.streakLost)
       if ((lost || gap >= 3) && ep !== key) { LS.set('lk.d10gap', key); return { ctx: lost ? 'lost' : gap >= 14 ? 'back14' : gap >= 7 ? 'back7' : 'back3' }; }
     }
     const h = now.getHours(); return { ctx: h >= 22 || h < 4 ? 'late' : h < 11 ? 'morning' : h >= 18 ? 'evening' : null };
   }
   const homeLike = k => /^#?\/?(home)?$/.test(k) || /^#\/(home|lesson)(\/|$)/.test(k);
   const routeSay = () => { const k = (g.location.hash || '#/').split('?')[0]; if (homeLike(k)) return; setTimeout(() => { const c = tmOn() && context(); if (c && c.ctx) api.say(c.ctx, c); }, 1200); };
+  api.context = context; api.busy = () => !!busy(); // gỡ lỗi ảnh (scripts/test/d10-shots.mjs)
   g.addEventListener('hashchange', routeSay); if (tmOn()) routeSay();
   const arm = () => { clearTimeout(tm); hide(); if (!D.hidden) tm = setTimeout(fire, api.IDLE); };
   for (const e of ['pointerdown', 'keydown', 'wheel', 'touchstart', 'input']) g.addEventListener(e, arm, { capture: true, passive: true });
