@@ -3,7 +3,9 @@
 "Chọn hình đúng với từ":"Kelimeye uyan resmi seç",
 "Làm bài 5 câu (khoảng 1 phút) để khôi phục chuỗi 🔥 {n} ngày!":"{n} günlük serini geri almak için 5 soruluk bir ders yap (≈1 dakika) 🔥",
 "Làm bài 5 câu để cứu chuỗi":"Serini kurtarmak için 5 soruluk bir ders yap",
+"Nghe rồi nói theo":"Dinle, sonra tekrar et",
 "Nghe và chọn hình đúng":"Dinle ve doğru resmi seç",
+"Từ mới {a}/{b}":"Yeni kelime {a}/{b}",
 "Viết một câu với “{w}”":"“{w}” ile bir cümle yaz",
 "Viết một câu với “{w}” và “{v}”":"“{w}” ve “{v}” ile bir cümle yaz",
 });

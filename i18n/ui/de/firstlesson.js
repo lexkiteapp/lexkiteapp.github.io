@@ -3,7 +3,9 @@
 "Chọn hình đúng với từ":"Wählen Sie das Bild, das zum Wort passt",
 "Làm bài 5 câu (khoảng 1 phút) để khôi phục chuỗi 🔥 {n} ngày!":"Machen Sie eine Lektion mit 5 Fragen (ca. 1 Minute), um Ihre {n}-Tage-Serie zurückzuholen 🔥",
 "Làm bài 5 câu để cứu chuỗi":"Machen Sie eine Lektion mit 5 Fragen, um Ihre Serie zu retten",
+"Nghe rồi nói theo":"Zuhören, dann nachsprechen",
 "Nghe và chọn hình đúng":"Hören Sie zu und wählen Sie das richtige Bild",
+"Từ mới {a}/{b}":"Neues Wort {a} von {b}",
 "Viết một câu với “{w}”":"Schreibe einen Satz mit „{w}“",
 "Viết một câu với “{w}” và “{v}”":"Schreibe einen Satz mit „{w}“ und „{v}“",
 });
