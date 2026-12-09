@@ -71,6 +71,7 @@ const V2DATA = {
   'vocab-hub': ['web/js/vocab-hub.js'],
   welcome: ['web/js/welcome.js'],
   'welcome-desk': ['web/js/welcome.js'],
+  'word-intro': ['web/cpack/wordintro/wi.js'],
 }; // file JS dựng dữ liệu d cho khung (class viết nguyên văn trong đó cũng được biên dịch)
 for (const k of V2) GROUPS['v2-' + k] = ['web/js/st/v2/runtime.js', 'web/js/st/v2/shell.js', V2OUT[k] || v2file(k), ...(V2DATA[k] || [])].filter(f => fs.existsSync(f));
 GROUPS['v2-irregular'] = ['web/js/st/v2/runtime.js', 'web/js/st/v2/shell.js', 'web/cpack/irregular/table.js']; // 🔤 Động từ bất quy tắc: giao diện port tay từ Stitch brand/stitch/v2/irv-*
