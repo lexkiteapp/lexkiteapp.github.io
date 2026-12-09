@@ -272,27 +272,33 @@
 
   // Hàng "Ngày n · a/b" nằm trên main nên bị đầu trang dính che (audit 6/12 "Day 1 · 1/6" bị che ở Từ của tôi/Thống kê/Lỗi sai): trang có thanh hub → nhập thành chip của hàng chip
   // (chip, không thêm hàng); trang Stitch có đầu trang cố định (đã đủ 4 viên số) → đưa hàng xuống dưới phần đệm đầu trang của main. Hợp nhất với .topbar cũ: việc U3 (docs/plans/top1-master-plan.md).
+  let lastDay = null;
   function place(view) {
-    const row = view.querySelector('.day-bar:not(.day-chip)'); if (!row) return;
+    const row = view.querySelector('.day-bar:not(.day-chip)');
+    // Trang bài tập vẽ lại (thanh thoát bài dựng lại) sau khi chip đã nhập → hàng đã bị gỡ: dựng lại chip từ dữ liệu lượt này (cùng hash)
+    if (row) lastDay = { hash: location.hash, href: row.getAttribute('href'), n: row.dataset.n, ok: row.dataset.ok, of: row.dataset.of, lab: row.dataset.lab };
+    else if (!lastDay || lastDay.hash !== location.hash) return;
+    const dd = lastDay;
     const r2 = view.querySelector('.hb-r2');
     if (r2 && !r2.querySelector('.day-chip')) { // chip thứ 5 của hàng chip hub (không thêm hàng)
-      const a = document.createElement('a'), lab = row.dataset.lab;
-      a.className = 'hb-c day-chip day-bar'; a.href = row.getAttribute('href'); a.setAttribute('aria-label', (lab ? lab + ' · ' : '') + t('Ngày {n}', { n: row.dataset.n }));
-      a.innerHTML = '<span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg><b></b></span>'; a.querySelector('b').textContent = row.dataset.ok + '/' + row.dataset.of;
-      r2.appendChild(a); row.remove(); return;
+      const a = document.createElement('a'), lab = dd.lab;
+      a.className = 'hb-c day-chip day-bar'; a.href = dd.href; a.setAttribute('aria-label', (lab ? lab + ' · ' : '') + t('Ngày {n}', { n: dd.n }));
+      a.innerHTML = '<span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg><b></b></span>'; a.querySelector('b').textContent = dd.ok + '/' + dd.of;
+      r2.appendChild(a); if (row) row.remove(); return;
     }
     const ts = document.querySelector('.topbar .top-stats'), eb = view.querySelector('.lk-exitbar');
     const tsOn = ts && ts.offsetParent && getComputedStyle(ts).visibility !== 'hidden' && !document.body.classList.contains('focus'); // màn tập trung: thanh trên ẩn bằng visibility (offsetParent vẫn có)
     const host = tsOn ? ts : eb;
     if (host) { // MỘT thanh: chip vào thanh trên (hoặc thanh thoát bài), bỏ hàng riêng ~60 px
       if (!host.querySelector('.day-chip')) {
-        const c = document.createElement('a'), lab = row.dataset.lab; c.className = 'pill day-chip day-bar'; /* day-bar: móc cho test/đọc màn hình – thanh tiến độ buổi học nay là chip trong thanh trên/thanh thoát */ c.href = row.getAttribute('href'); c.style.minHeight = '44px'; c.style.display = 'inline-flex'; c.style.alignItems = 'center'; // vùng chạm ≥44
-        c.setAttribute('aria-label', (lab ? lab + ' · ' : '') + t('Ngày {n}', { n: row.dataset.n }));
-        c.innerHTML = '<svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg><span></span>'; c.lastChild.textContent = row.dataset.ok + '/' + row.dataset.of;
+        const c = document.createElement('a'), lab = dd.lab; c.className = 'pill day-chip day-bar'; /* day-bar: móc cho test/đọc màn hình – thanh tiến độ buổi học nay là chip trong thanh trên/thanh thoát */ c.href = dd.href; c.style.minHeight = '44px'; c.style.display = 'inline-flex'; c.style.alignItems = 'center'; // vùng chạm ≥44
+        c.setAttribute('aria-label', (lab ? lab + ' · ' : '') + t('Ngày {n}', { n: dd.n }));
+        c.innerHTML = '<svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg><span></span>'; c.lastChild.textContent = dd.ok + '/' + dd.of;
         if (host === ts) { ts.insertBefore(c, ts.querySelector('#streakPill') || ts.firstChild); if (App.onCleanup) App.onCleanup(() => c.remove()); } else { c.style.marginInlineStart = 'auto'; host.appendChild(c); }
       }
-      row.remove(); return;
+      if (row) row.remove(); return;
     }
+    if (!row) return;
     const hd = document.querySelector('header.fixed'), mn = view.querySelector('main');
     if (hd && mn && !mn.contains(row)) { row.style.margin = '0 var(--sp-4) var(--sp-2)'; mn.prepend(row); }
   }
