@@ -337,6 +337,7 @@ ${Object.keys(FRAMES).map(k => `.rf-${k}{background:${FRAMES[k]}}`).join("")}
   }
   function v2Page() {
     const root = g.ST2.mount(view(), 'streak', v2Data({}), null);
+    { const fl = root.querySelector('.st-fl'); if (fl && /^(active|milestone)$/.test(fl.dataset.fl)) { const ms = fl.dataset.fl === 'milestone'; App.need('badges').then(() => { if (fl.isConnected && g.LKBadge) fl.outerHTML = g.LKBadge.svg(ms ? 'streak_milestone' : 'streak_start', { size: 64, label: t('Chuỗi ngày học') }); }, () => {}); } } // huy hiệu SVG thay ngọn lửa khi chuỗi đang sống (mất/đóng băng giữ ngọn lửa mờ)
     bindNext(view()); bindGoals(view()); bindMonth();
     const c = document.getElementById('retChest'); if (c) c.onclick = openChest;
     const coll = document.getElementById('retColl'); if (coll) coll.onclick = e => { e.preventDefault(); bindWear(UI.modal(collHtml())); };
