@@ -437,7 +437,7 @@
     $('#lsnBub').innerHTML = esc(c.word) + (m ? ST.lsnSub(m, '') : '');
     if (window.WordIntro && WordIntro.usable() && WordIntro.on() && lv0()) { // D6 cờ wi: thẻ âm–hình–câu (mẫu Stitch word-intro, web/cpack/wordintro/wi.js); không vẽ được → thẻ cũ bên dưới
       const ins = L.items.filter(x => x.type === 'intro'); deco(it); lv0().classList.add('wi-on'); $('#lsnBody').className = FLOW;
-      if (WordIntro.mount(c, { body: $('#lsnBody'), foot: $('#lsnFoot'), mean: m, n: ins.indexOf(it) + 1, total: ins.length, who: L.who, say: (w, slow) => say(w, slow), cur: () => !!L && !L.dead && L.sess.cur === it, done: () => { L.sess.answer(true); next(); } })) return;
+      if (WordIntro.mount(c, { body: $('#lsnBody'), foot: $('#lsnFoot'), mean: m, hide: [...[$('#lsnSay'), $('#lsnBub')].map(e => e && e.closest('section')), lv0().querySelector('.lsn-tchw')].filter(x => x && !x.contains($('#lsnBody'))), n: ins.indexOf(it) + 1, total: ins.length, who: L.who, say: (w, slow) => say(w, slow), cur: () => !!L && !L.dead && L.sess.cur === it, done: () => { L.sess.answer(true); next(); } })) return;
       lv0().classList.remove('wi-on');
     }
     if (window.WordIntro) WordIntro.mark(c); // D6 đo: nhóm đối chứng (thẻ cũ) cũng đánh dấu để so "đúng lần ôn đầu sau 1 ngày"

@@ -29,13 +29,14 @@
       if (g.App.habTrack) g.App.habTrack('wi_' + a + '_r1' + ((s.lapses || 0) > (l0 || 0) ? 'bad' : 'ok')); delete m[k]; ch = 1; }
     if (ch) ls.set(INT, JSON.stringify(m)); };
 
+  let cssP = null; const loadCss = () => cssP || (cssP = g.App && g.App.loadCss ? Promise.resolve(g.App.loadCss('css/st-v2-word-intro.css')).catch(() => 0) : Promise.resolve());
   const P = () => g.ST2 && g.ST2.P && g.ST2.P['word-intro'] ? g.ST2.P['word-intro'](g.t, g.ST.esc) : null;
   const usable = () => !!P();
   const tidy = h => h.replace(/>\s+/g, '>').replace(/\s+</g, '<');
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const POSI = { n: 'category', v: 'bolt', adj: 'palette', adv: 'speed', phrv: 'link' };
   const posKey = p => (g.VImg ? g.VImg.pos(p) : String(p || '').toLowerCase().replace(/^noun$/, 'n').replace(/^verb$/, 'v'));
-  const icon = pos => `<span class="material-symbols-outlined text-[48px] wi-ic" aria-hidden="true">${POSI[posKey(pos)] || 'text_fields'}</span>`;
+  const icon = pos => `<span class="material-symbols-outlined text-[40px] wi-ic" aria-hidden="true">${POSI[posKey(pos)] || 'text_fields'}</span>`;
   const wordRe = w => (g.UI && g.UI.wordRegex ? g.UI.wordRegex(w) : new RegExp('\\b' + String(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i'));
   // câu ví dụ: từ đang học in đậm (đúng khuôn mẫu: <strong class=…>) – mọi chữ khác thoát HTML
   const exHtml = (ex, w, strong) => { const s = String(ex || ''), m = wordRe(w).exec(s); if (!m) return esc(s); return esc(s.slice(0, m.index)) + strong.replace('></strong>', '>' + esc(m[0]) + '</strong>') + esc(s.slice(m.index + m[0].length)); };
@@ -47,18 +48,21 @@
     const strong = (/<strong[^>]*><\/strong>/.exec(tidy(p.card({ pic: '', w: '', ipa: '', m: '', ex: '<strong class="font-extrabold"></strong>' }))) || ['<strong class="font-extrabold"></strong>'])[0];
     const ipa = c.ipaUS || c.ipa || '', ipaS = ipa ? (/^\/.*\/$/.test(ipa) ? ipa : '/' + ipa.replace(/^\/|\/$/g, '') + '/') : '';
     const tch = g.Chars ? g.Chars.img(o.who || 'ama', { kind: 'still', pose: 'talk', size: 56, alt: '', cls: 'w-full h-full object-contain object-bottom select-none' }) : '';
-    o.body.innerHTML = tidy(p.lbl({ t: g.t('Từ mới {a}/{b}', { a: o.n || 1, b: o.total || 1 }) }) + p.card({ pic: icon(c.pos), w: c.word, ipa: ipaS, m: o.mean || '', ex: '\u0001' }) + p.coach({ tch })).replace('\u0001', c.ex ? exHtml(c.ex, c.word, strong) : ''); // câu ví dụ chèn SAU tidy: giữ khoảng trắng quanh chữ in đậm
+    // CSS mẫu scope theo .v2s-word-intro (build-stitch-css) → bọc thân + chân thẻ; ẩn sân khấu giáo viên/thẻ đề của khung ex (thẻ tự mang giáo viên nhỏ) – không đè nhau
+    for (const h of o.hide || []) if (h) h.classList.add('wi-hide');
+    const css = loadCss(); o.body.style.visibility = 'hidden'; Promise.race([css, new Promise(r => setTimeout(r, 1500))]).then(() => { o.body.style.visibility = ''; });
+    o.body.innerHTML = '<div class="v2s-word-intro wi-wrap">' + tidy(p.lbl({ t: g.t('Từ mới {a}/{b}', { a: o.n || 1, b: o.total || 1 }) }) + p.card({ pic: icon(c.pos), w: c.word, ipa: ipaS, m: o.mean || '', ex: '\u0001' }) + p.coach({ tch })).replace('\u0001', c.ex ? exHtml(c.ex, c.word, strong) : '') + '</div>'; // câu ví dụ chèn SAU tidy: giữ khoảng trắng quanh chữ in đậm
     const $ = id => o.body.querySelector('#' + id);
     if (!ipaS && $('wiIpa')) $('wiIpa').hidden = true;
     if (!o.mean && $('wiMean')) $('wiMean').hidden = true;
     if (!c.ex && $('wiEx')) $('wiEx').hidden = true;
-    const box = o.body.querySelector('.wi-pic');
-    if (box && g.App && g.App.vimgReady) g.App.vimgReady([c.word]).then(api => { if (!api || !box.isConnected || (o.cur && !o.cur())) return; const h = g.App.vimg(c.word, c.pos, o.mean || '', { w: 144, capt: false }, c.ex || ''); if (h) { box.innerHTML = h; box.classList.add('wi-img'); } }).catch(() => {});
+    const box = o.body.querySelector('.wi-pic'); if (box) box.classList.add('wi-noimg'); // thiếu ảnh: ô gọn cỡ icon (không chừa lỗ 144 px); có ảnh → ô đầy đủ
+    if (box && g.App && g.App.vimgReady) g.App.vimgReady([c.word]).then(api => { if (!api || !box.isConnected || (o.cur && !o.cur())) return; const h = g.App.vimg(c.word, c.pos, o.mean || '', { w: 144, capt: false }, c.ex || ''); if (h) { box.innerHTML = h; box.classList.remove('wi-noimg'); box.classList.add('wi-img'); } }).catch(() => {});
     const sayW = slow => o.say && o.say(c.word, slow), sayEx = () => o.say && c.ex && o.say(c.ex, false);
     if ($('wiPlay')) $('wiPlay').onclick = () => sayW(false);
     if ($('wiSlow')) $('wiSlow').onclick = () => sayW(true);
     const ex = $('wiEx'); if (ex) { ex.onclick = sayEx; ex.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sayEx(); } }; }
-    if (o.foot) { o.foot.className = 'lsn-foot wi-foot'; o.foot.innerHTML = tidy(p.cta({})); const go = o.foot.querySelector('#lsnGo'); if (go) { go.type = 'button'; go.onclick = () => { if (!o.cur || o.cur()) o.done && o.done(); }; } }
+    if (o.foot) { o.foot.className = 'lsn-foot wi-foot'; o.foot.innerHTML = '<div class="v2s-word-intro">' + tidy(p.cta({})) + '</div>'; const go = o.foot.querySelector('#lsnGo'); if (go) { go.type = 'button'; go.onclick = () => { if (!o.cur || o.cur()) o.done && o.done(); }; } }
     track('seen'); mark(c);
     if (!muted()) setTimeout(() => { if (!o.cur || o.cur()) sayW(false); }, 250); // tự phát MỘT lần
     return true;
@@ -75,5 +79,5 @@
   g.WordIntro = { on, arm, usable, mount, save, mark, sweep, _muted: muted };
   setTimeout(() => { try { sweep(); } catch (e) { /* đo không làm hỏng bài */ } }, 3000);
   if (g.App) g.App.wiArm = arm; // d0.js flags: nhóm thử/đối chứng vào bảng D0
-  try { if (g.App && g.App.loadCss && on()) g.App.loadCss('css/st-v2-word-intro.css'); } catch (e) { /* thiếu CSS: thẻ vẫn dùng được */ } // tải sẵn lúc nạp gói (trước bước giới thiệu) – nhóm đối chứng không tải
+  try { if (on()) loadCss(); } catch (e) { /* thiếu CSS: thẻ vẫn dùng được */ } // tải sẵn lúc nạp gói (trước bước giới thiệu) – nhóm đối chứng không tải
 })(typeof window !== 'undefined' ? window : globalThis);

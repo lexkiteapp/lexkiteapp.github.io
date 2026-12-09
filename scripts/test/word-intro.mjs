@@ -7,7 +7,7 @@ let n = 0, fails = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log
 const SRC = ['web/cpack/st/v2/word-intro.js', 'web/cpack/wordintro/wi.js'].map(f => fs.readFileSync(f, 'utf8'));
 const wait = ms => new Promise(r => setTimeout(r, ms));
 function boot({ url = 'https://lk.test/app/#/lesson/go', cfg, wib, settings = { autoSpeak: true }, off } = {}) {
-  const dom = new JSDOM('<!doctype html><div id="b"></div><div id="f"></div>', { url, runScripts: 'outside-only' });
+  const dom = new JSDOM('<!doctype html><div class="lsn-tchw" id="seat"></div><div id="b"></div><div id="f"></div>', { url, runScripts: 'outside-only' });
   const g = dom.window, said = [], added = [];
   Object.defineProperty(g.navigator, 'userAgent', { get: () => 'Mozilla/5.0 (Macintosh) Test' }); // jsdom bỏ qua tùy chọn userAgent; người thật không có 'jsdom' trong UA
   if (cfg) g.localStorage.setItem('lk.cfg', JSON.stringify({ v: cfg })); if (wib != null) g.localStorage.setItem('lk.wib', String(wib));
@@ -33,11 +33,14 @@ function boot({ url = 'https://lk.test/app/#/lesson/go', cfg, wib, settings = { 
 const card = { word: 'coffee', pos: 'noun', ipa: 'ˈkɒfi', ex: 'I drink coffee every morning.' };
 async function draw(env, c = card, mean = 'cà phê') {
   const { g, said } = env, b = g.document.getElementById('b'), f = g.document.getElementById('f'); let done = 0;
-  const r = env.W.mount(c, { body: b, foot: f, mean, n: 2, total: 4, who: 'ama', say: (w, slow) => said.push([w, !!slow]), cur: () => true, done: () => done++ });
+  const r = env.W.mount(c, { body: b, foot: f, hide: [g.document.getElementById('seat'), null], mean, n: 2, total: 4, who: 'ama', say: (w, slow) => said.push([w, !!slow]), cur: () => true, done: () => done++ });
   await wait(400); return { r, b, f, done: () => done };
 }
 { const env = boot({ wib: 10 }), { r, b, f, done } = await draw(env);
   ok(r === true && env.W.usable(), 'mount vẽ được bằng khuôn Stitch');
+  ok(b.firstElementChild.classList.contains('v2s-word-intro') && f.querySelector('.v2s-word-intro #lsnGo'), 'thân + chân thẻ bọc .v2s-word-intro (CSS mẫu scope theo lớp này)');
+  ok(env.g.document.getElementById('seat').classList.contains('wi-hide'), 'ẩn sân khấu giáo viên của khung ex (không đè nhãn)');
+  ok(b.querySelector('.wi-pic').classList.contains('wi-noimg'), 'thiếu ảnh → ô gọn wi-noimg');
   ok(/Từ mới 2\/4/.test(b.querySelector('.wi-lbl').textContent), 'nhãn "Từ mới 2/4"');
   ok(b.querySelector('#wiW').textContent.trim() === 'coffee' && b.querySelector('#wiW').getAttribute('lang') === 'en', 'từ + lang=en');
   ok(b.querySelector('#wiIpa').textContent.trim() === '/ˈkɒfi/', 'IPA bọc /…/');
@@ -55,7 +58,7 @@ async function draw(env, c = card, mean = 'cà phê') {
 { const env = boot({ wib: 10, settings: { autoSpeak: false } }); await draw(env); ok(env.said.length === 0, 'tắt tự phát âm → không tự phát'); }
 { const env = boot({ wib: 10, off: { listen: Date.now() + 36e5 } }); await draw(env); ok(env.said.length === 0, '"không nghe được" (listen off) → không tự phát'); }
 { const env = boot({ wib: 10 }); env.g.App.vimgReady = () => Promise.resolve({}); env.g.App.vimg = (w, p) => (w === 'coffee' && p === 'noun' ? '<span class="vimg"><img src="x.webp" alt="coffee – cà phê"></span>' : '');
-  const { b } = await draw(env); ok(b.querySelector('.wi-pic img') && !b.querySelector('.wi-pic .wi-ic'), 'có ảnh đúng word#pos → thay icon'); }
+  const { b } = await draw(env); ok(b.querySelector('.wi-pic img') && !b.querySelector('.wi-pic .wi-ic') && !b.querySelector('.wi-pic').classList.contains('wi-noimg'), 'có ảnh đúng word#pos → thay icon, ô đầy đủ'); }
 { const env = boot({ wib: 10 }); env.g.App.vimgReady = () => Promise.resolve({}); env.g.App.vimg = () => ''; const { b } = await draw(env); ok(b.querySelector('.wi-pic .wi-ic') && !b.querySelector('.wi-pic img'), 'không có ảnh đúng nghĩa → giữ icon (không ảnh loại từ khác)'); }
 // ---- bước Viết: câu có từ → lưu vào ngữ cảnh thẻ; thiếu từ / rỗng → không lưu ----
 { const env = boot({ wib: 10 });
