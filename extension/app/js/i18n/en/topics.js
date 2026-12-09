@@ -1,14 +1,14 @@
-/* English UI strings – tên & mô tả bộ từ trong js/lib/*.js (qua IELTS_DATA.add) */
+/* English UI strings – tên & mô tả bộ từ của cpack/lib/*.js (qua IELTS_DATA.add) – nhóm tải lười từ BE4: nạp cùng gói words/tsl (tên bộ chỉ có sau khi dữ liệu nạp); khóa khung cần ngay ở en/topicscore.js */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D.en = Object.assign(D.en || {}, {
 'Văn hóa & Nghệ thuật': 'Culture & Arts', 'Culture & Arts – bảo tàng, nghệ thuật, truyền thống': 'Museums, the arts and traditions',
-'Thể thao & Giải trí': 'Sport & Leisure', 'Sport & Leisure – thể thao, sở thích, thời gian rảnh': 'Sports, hobbies and free time',
-'Khoa học & Nghiên cứu': 'Science & Research', 'Science & Research – thí nghiệm, phát minh, đạo đức khoa học': 'Experiments, inventions and research ethics',
+'Sport & Leisure – thể thao, sở thích, thời gian rảnh': 'Sports, hobbies and free time',
+'Science & Research – thí nghiệm, phát minh, đạo đức khoa học': 'Experiments, inventions and research ethics',
 'Chính phủ & Chính trị': 'Government & Politics', 'Government & Politics – chính sách, bầu cử, thuế': 'Policy, elections and taxation',
 'Kinh tế & Tài chính': 'Economy & Finance', 'Economy & Finance – lạm phát, đầu tư, thương mại': 'Inflation, investment and trade',
-'Năng lượng': 'Energy', 'Energy – nhiên liệu hóa thạch, năng lượng sạch, tiết kiệm điện': 'Fossil fuels, clean energy and saving power',
+'Energy – nhiên liệu hóa thạch, năng lượng sạch, tiết kiệm điện': 'Fossil fuels, clean energy and saving power',
 'Động vật & Thiên nhiên': 'Animals & Nature', 'Animals & Nature – loài, hệ sinh thái, sở thú, săn bắt': 'Species, ecosystems, zoos and hunting',
 'Nhà ở & Kiến trúc': 'Housing & Architecture', 'Housing & Architecture – nhà cửa, xây dựng, thuê nhà': 'Homes, construction and renting',
-'Mua sắm': 'Shopping', // Speaking + confidence (i18n-extra)
+// Speaking + confidence (i18n-extra)
 'Mua sắm & Tiêu dùng': 'Shopping & Consumerism', 'Shopping & Consumerism – thói quen mua sắm, thương mại điện tử': 'Shopping habits and e-commerce',
 'Khám phá vũ trụ': 'Space Exploration', 'Space Exploration – du hành vũ trụ, vệ tinh, chi phí khám phá': 'Space travel, satellites and the cost of exploration',
 'Ngôn ngữ & Giao tiếp': 'Language & Communication', 'Language & Communication – học ngoại ngữ, giao tiếp, phương ngữ': 'Learning languages, communication and dialects',
@@ -66,8 +66,6 @@
 'Từ học thuật cấp C2 cho IELTS 8+ / TOEFL 110+: lập luận, đánh giá, mô tả xu hướng – tự biên soạn; phiên âm theo Wiktionary (CC BY-SA)': 'C2 academic words for IELTS 8+ / TOEFL 110+: argument, evaluation, describing trends – written in-house; IPA from Wiktionary (CC BY-SA)',
 }); })(typeof self !== 'undefined' ? self : this);
 (function (g) { Object.assign(g.I18N_DICT.en, {
-'Từ vựng theo kỳ thi': 'Exam vocabulary',
-'1.459 từ & cụm hay gặp theo từng kỳ thi: IELTS Listening · Reading · Writing · Speaking, TOEFL iBT, TOEIC Listening & Reading': '1,459 high-frequency words & phrases by exam: IELTS Listening · Reading · Writing · Speaking, TOEFL iBT, TOEIC Listening & Reading',
 'IELTS Listening – Section 1–4 hay gặp': 'IELTS Listening – Sections 1–4 essentials',
 'Điền form (đánh vần, số, mã), nhà ở, đi lại – bản đồ, tiện ích, thảo luận & bài giảng học thuật': 'Form filling (spelling, numbers, codes), housing, travel & maps, facilities, academic discussions & lectures',
 'IELTS Reading – từ học thuật & paraphrase': 'IELTS Reading – academic words & paraphrase',
