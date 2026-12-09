@@ -96,8 +96,18 @@
 'Part 1–3, ghi âm, chấm từ vựng': 'Parts 1–3, record yourself, vocabulary scoring',
 
 // ---- Library & topics ----
+'Thư viện từ vựng': 'Vocabulary library',
+'{n} từ & cụm từ trong {k} bộ – phiên âm Anh–Anh, cấp độ CEFR, collocation và câu ví dụ IELTS.': '{n} words & phrases in {k} sets, with British IPA, CEFR levels, collocations and IELTS example sentences.',
+'Lọc bộ từ…': 'Filter sets…',
 'Tất cả': 'All',
 'Đang học': 'Learning',
+'Bộ từ đang học': 'Sets in progress',
+'Bạn chưa lưu từ nào. Tra từ, đọc bài hoặc dùng add-on khi xem YouTube để bắt đầu.': "You haven't saved any words yet. Look up words, read articles, or use the add-on on YouTube to get started.",
+'Bộ từ IELTS đang học': 'IELTS sets in progress',
+'Không tìm thấy bộ từ phù hợp.': 'No matching word sets.',
+'Thư viện của tôi': 'My library',
+'Tự động phân loại theo nơi bạn gặp từ': 'Sorted automatically by where you found each word',
+'{n} cần ôn': '{n} due',
 'Học': 'Learn',
 'Kiểm tra': 'Test',
 '{n} đã thêm': '{n} added',
@@ -118,6 +128,7 @@
 
 // ---- My words (deck) ----
 'Sổ từ của bạn': 'Your words',
+'{n} từ · {k} đã thuộc': '{n} words · {k} mastered',
 'Xuất': 'Export',
 'Nhập': 'Import',
 'Xuất sang Anki': 'Export to Anki',
@@ -141,11 +152,18 @@
 'Sổ từ đang trống. Hãy thêm từ từ <a href="#/library">thư viện</a> hoặc <a href="#/dict">tra từ</a>.': 'No words yet. Add some from the <a href="#/library">library</a> or <a href="#/dict">look up a word</a>.',
 'Đã nhập {n} thẻ': 'Imported {n} cards',
 'File không hợp lệ': 'Invalid file',
+'Sửa “{w}”': 'Edit “{w}”',
 'Nghĩa tiếng Việt': 'Meaning',
 'Phiên âm': 'IPA',
 'Câu ví dụ': 'Example sentence',
+'Ghi chú / mẹo nhớ': 'Notes / memory tip',
+'VD: liên tưởng, từ gốc, cách dùng trong Writing…': 'E.g. associations, word roots, how to use it in Writing…',
+'URL hình minh họa (để trống để dùng emoji {e})': 'Image URL (leave blank to use the {e} emoji)',
 'Xóa': 'Delete',
+'Học lại từ đầu': 'Start learning again from scratch',
 'Học lại': 'Relearn',
+'Thẻ sẽ được học lại như từ mới': 'This card will be relearned as a new word',
+'Xóa “{w}” khỏi sổ từ?': 'Remove “{w}” from your words?',
 
 // ---- Progress & badges ----
 'Tổng {xp} XP': '{xp} XP total',
@@ -187,10 +205,13 @@
 'Bắt đầu miễn phí →': 'Start for free →',
 'Tôi đã có tài khoản': 'I already have an account',
 'Chọn chủ đề muốn học trước': 'Pick topics to start with',
+'Bộ thẻ đã sẵn sàng – bắt đầu bài ôn đầu tiên nhé!': 'Your deck is ready. Time for your first review!',
 'Đã thêm “{w}” vào flashcard': 'Added “{w}” to flashcards',
 
 // ---- Install app, network ----
 'Cài app': 'Install app',
+'Cài Lexkite lên màn hình chính': 'Install Lexkite on your home screen',
+'Đã cài Lexkite!': 'Lexkite installed!',
 'Cài Lexkite lên iPhone': 'Install Lexkite on iPhone',
 'Bấm nút <b>Chia sẻ</b> <span style="font-size:1.2rem">⎋</span> ở thanh dưới của Safari': 'Tap the <b>Share</b> button <span style="font-size:1.2rem">⎋</span> in Safari’s bottom bar',
 'Chọn <b>“Thêm vào MH chính”</b> (Add to Home Screen)': 'Choose <b>“Add to Home Screen”</b>',
@@ -213,7 +234,7 @@
 (function (g) { Object.assign(g.I18N_DICT.en, { }); })(typeof self !== 'undefined' ? self : this);
 (function (g) { Object.assign(g.I18N_DICT.en, { 'Nghĩa theo từ loại': 'Meanings by part of speech', }); })(typeof self !== 'undefined' ? self : this);
 (function (g) { Object.assign(g.I18N_DICT.en, { 'Lượt ôn': 'Reviews', 'Bài luyện': 'Quizzes', 'Ngày học': 'Days active' }); })(typeof self !== 'undefined' ? self : this);
-(function (g) { Object.assign(g.I18N_DICT.en, { 'Đóng': 'Close' }); })(typeof self !== 'undefined' ? self : this);
+(function (g) { Object.assign(g.I18N_DICT.en, { 'Cài Lexkite như một app': 'Install Lexkite as an app', 'Mở nhanh từ màn hình chính, toàn màn hình, học được cả khi offline': 'Open from your home screen, full screen, works offline', 'Cài ngay – miễn phí': 'Install now – free', 'Đóng': 'Close' }); })(typeof self !== 'undefined' ? self : this);
 (function (g) { Object.assign(g.I18N_DICT.en, {
 'Giọng hiện tại chưa tự nhiên. Mở Lexkite bằng <b>Microsoft Edge</b> để dùng giọng <b>Natural</b> (rất giống người thật, miễn phí).': 'This voice sounds robotic. Open Lexkite in <b>Microsoft Edge</b> to use its free <b>Natural</b> voices (very human-like).',
 'Tải giọng chất lượng cao miễn phí: <b>Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → English</b> → chọn giọng có chữ <b>Nâng cao/Premium</b>, rồi mở lại Lexkite.': 'Get free high-quality voices: <b>Settings → Accessibility → Spoken Content → Voices → English</b> → pick an <b>Enhanced/Premium</b> voice, then reopen Lexkite.',
@@ -249,7 +270,20 @@
 "Tắt thẻ ở tab mới": "Turn off new-tab card",
 "Thẻ từ vựng ở tab mới": "Vocabulary card on new tab",
 "Chia sẻ bộ thẻ": "Share deck",
+"Chưa có từ nào để chia sẻ": "No words to share yet",
 "Trình duyệt chưa hỗ trợ – hãy cập nhật trình duyệt": "Your browser does not support this – please update it",
+"Bộ thẻ từ vựng trên Lexkite: {n}": "Vocabulary deck on Lexkite: {n}",
+"{n} từ · người nhận mở link là xem trước và thêm vào lịch ôn của họ.": "{n} words · recipients can preview and add them to their review schedule.",
+"Sao chép link": "Copy link",
+"Đã sao chép link": "Link copied",
+"Đang mở bộ thẻ…": "Opening deck…",
+"Link bộ thẻ không hợp lệ": "Invalid deck link",
+"Về Sổ từ": "Back to My words",
+"Bộ thẻ được chia sẻ": "Shared deck",
+"{n} từ · {k} từ mới với bạn": "{n} words · {k} new to you",
+"Thêm vào lộ trình ôn FSRS của tôi": "Add to my FSRS review plan",
+"Đang thêm…": "Adding…",
+"Đã thêm {n} từ vào lịch ôn": "Added {n} words to your reviews",
 "Bộ từ của {n}": "{n}'s word list",
 "Từ học thuật – bấm để tra": "Academic word – click to look up",
 "Gạch chân từ học thuật B2–C2": "Underline B2–C2 academic words",
@@ -282,6 +316,6 @@
 /* Nhật ký giọng nói ngày 1 vs ngày 30 (lối vào ở Luyện/thẻ điểm 30 s/kết quả Nói; màn: web/cpack/diary-app) */
 (function (g) { Object.assign(g.I18N_DICT.en, {"Nhật ký giọng nói": "Voice diary"}); })(typeof self !== 'undefined' ? self : this);
 /* Thiết lập P1-11: hỏi lại mục tiêu + cường độ 1 lần ở Hôm nay sau bài đầu (app.js planAsk) */
-(function (g) { Object.assign(g.I18N_DICT.en, {}); })(typeof self !== 'undefined' ? self : this);
+(function (g) { Object.assign(g.I18N_DICT.en, {"Chỉnh mục tiêu và cường độ học?": "Adjust your goal and study pace?", "Mình đang để mặc định: mục tiêu {t} · {m} phút/ngày. Chỉnh trong 20 giây, hoặc để sau – lúc nào cũng đổi được ở Cài đặt.": "We picked defaults for you: target {t} · {m} min/day. Adjust them in 20 seconds or later – you can always change them in Settings.", "Chỉnh ngay": "Adjust now"}); })(typeof self !== 'undefined' ? self : this);
 /* Chuỗi P1-11: quà đóng băng bài đầu + tự đóng băng 2 ngày (app.js applyFreeze/reward, streak-ui) */
 (function (g) { Object.assign(g.I18N_DICT.en, {"Quà bài học đầu tiên: 1 lượt đóng băng – lỡ học 1 ngày, chuỗi vẫn được giữ.": "First-lesson gift: 1 streak freeze – miss a day and your streak stays safe.", "Bạn lỡ học {d} ngày, nhưng Lexkite đã tự động dùng {d} lượt đóng băng để giữ chuỗi 🔥{n} ngày của bạn!": "You missed {d} days, but Lexkite automatically used {d} streak freezes to keep your 🔥{n}-day streak!"}); })(typeof self !== 'undefined' ? self : this);

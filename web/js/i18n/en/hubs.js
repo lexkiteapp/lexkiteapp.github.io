@@ -141,6 +141,7 @@
 'Viết thư': 'Letter',
 '{n} bài': '{n} answers',
 'Blog học tiếng Anh': 'English learning blog',
+'Xem cả {n} bộ': 'See all {n} sets',
 'Chủ đề': 'Topic',
 'Tiếp tục bài đang học': 'Pick up where you left off',
 'Mở lại': 'Continue',
