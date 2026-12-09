@@ -268,6 +268,7 @@
   const HINTABLE = it => it.type === 'gap' || it.type === 'mean' || it.type === 'q' || it.type === 'build' || it.type === 'tr' || it.type === 'type' || it.type === 'lpic' || it.type === 'fix' || (it.type === 'pic' && !!it.choice);
   const LISTENS = it => !it.noAudio && (it.type === 'gap' || it.type === 'build' || it.type === 'say' || it.type === 'type' || it.type === 'lpic' || it.type === 'dict');
   const SPEAKS = it => it.type === 'say' || (it.type === 'pic' && !it.choice);
+  const SW = () => !!(window.SpeakWrite && SpeakWrite.on()); // 🎙️✍️ D7 cờ sw: phản hồi nói/viết trong phiên (cpack/speakwrite/sw.js)
 
   function bar(cur) { // cur = câu đang hiện trên màn (sau khi chấm vẫn là câu VỪA làm, không nhảy sang nhãn câu kế)
     const s = L.sess, b = $('.lsn-bar'); if (!b) return;
@@ -297,7 +298,7 @@
     if (L.sess.tune) L.sess.tune(); // 🕔 Phiên: thích nghi giữa bài (spec §3)
     const it = L.sess.cur;
     if (!it) return finish();
-    L.pick = null; L.tiles = []; L.checked = false; L.gone = []; L.hinted = false;
+    L.pick = null; L.tiles = []; L.checked = false; L.gone = []; L.hinted = false; L.swSpk = null;
     if (it.type === 'line' && L.frame === 'duo') return lineDuo(it);
     if (it.type === 'q' && L.frame === 'duo') return qDuo(it);
     const bub = $('#lsnBub'), body = $('#lsnBody');
@@ -353,6 +354,7 @@
     if (V) v2foot(it, foot); else foot.innerHTML = ST.lsnFoot({ skips: [LISTENS(it) ? ['lsnNoL', t('Không nghe được lúc này')] : null, SPEAKS(it) ? ['lsnNoS', t('Không nói được lúc này')] : null].filter(Boolean), check: SPEAKS(it) ? '' : t('Kiểm tra') });
     const slot = $('#lsnSndSlot'), sn = body.querySelector('.lsn-snd'); if (slot) { slot.innerHTML = ''; if (sn) slot.appendChild(sn); } // mẫu v2: 2 nút loa nằm trong bong bóng lời
     if (V && window.LessonEx) LessonEx.decorate(it, { title: TITLE(it), short: L.sh.short, img: imgUrl });
+    if (it.type === 'say' && window.SpeakWrite) SpeakWrite.track('seen'); // D7 đo cả hai nhóm: gặp bước nói
     bindItem(it, audioText);
     if (LISTENS(it)) setTimeout(() => say(audioText, false, it.who), 250);
   }
@@ -455,7 +457,27 @@
     foot.innerHTML = `<div><button class="btn lg" id="lsnSk" type="button">${t('Bỏ qua')}</button><span class="grow"></span><button class="btn primary lg" id="lsnGo">${t('Xong')}</button></div>`;
     const go = () => { if (!L || L.dead || L.sess.cur !== it) return; it.free = true; L.sess.answer(true); next(); };
     $('#lsnGo').onclick = $('#lsnSk').onclick = go;
-    if (window.WordIntro && WordIntro.on()) $('#lsnGo').onclick = () => { const v = ($('#lsnBody .lsn-in') || {}).value; if (it.card && v) WordIntro.save(it.card, v); go(); }; // D6: câu của mình (có từ) → ngữ cảnh thẻ
+    const keep = v => { if (window.WordIntro && WordIntro.on() && it.card && v) WordIntro.save(it.card, v); }; // D6: câu của mình (có từ) → ngữ cảnh thẻ
+    $('#lsnGo').onclick = () => { keep(($('#lsnBody .lsn-in') || {}).value); go(); };
+    if (!SW()) return;
+    // D7: Kiểm tra → câu đã sửa + "Vì sao" một dòng (luật trên máy; AI trên máy chỉ khi đã có mô hình); câu mẫu chỉ hiện sau khi viết để so
+    const smp = $('#lsnBody p.small'); if (smp) smp.remove();
+    $('#lsnBody').insertAdjacentHTML('beforeend', '<div id="swWr" aria-live="polite"></div>');
+    const gk = $('#lsnGo'); gk.textContent = t('Kiểm tra'); $('#lsnSk').onclick = () => { SpeakWrite.track('skip'); go(); };
+    let done = null, busy = false;
+    gk.onclick = () => {
+      if (done) { keep(done); return go(); }
+      const inp = $('#lsnBody .lsn-in'), v = ((inp || {}).value || '').trim(); if (busy || !L || L.dead || L.sess.cur !== it) return;
+      if (!v) { if (inp) inp.focus(); return; }
+      busy = true; gk.disabled = true; gk.setAttribute('aria-busy', 'true');
+      SpeakWrite.fix(v, it.word, { E }).then(r => {
+        busy = false; gk.disabled = false; gk.removeAttribute('aria-busy'); if (!L || L.dead || L.sess.cur !== it) return;
+        SpeakWrite.writeFb($('#swWr'), r, { text: v, word: it.word, sample: it.sent });
+        if (r.state === 'noword' || r.state === 'short') { gk.textContent = t('Kiểm tra'); if (inp) inp.focus(); return; }
+        SpeakWrite.track('wrote'); if (r.state === 'fixed') SpeakWrite.track('fixed');
+        done = r.fixed; if (inp) inp.readOnly = true; gk.textContent = t('Tiếp tục'); gk.focus();
+      });
+    };
   }
 
   function video(it) {
@@ -474,7 +496,7 @@
     const on = (id, fn) => { const b = $('#' + id); if (b) b.onclick = fn; };
     on('lsnPlay', () => say(audioText, false, it.who)); on('lsnSlow', () => say(audioText, true, it.who));
     on('lsnNoL', () => { setOff('listen'); L.sess.replace(x => E.adapt(x, offNow())); next(); });
-    on('lsnIdk', () => submit(null, undefined, true));
+    on('lsnIdk', () => { if (it.type === 'say' && SW()) { SpeakWrite.track('skip'); L.sess.skip(); return next(); } submit(null, undefined, true); }); // D7: bỏ bước nói = không trừ điểm
     on('lsnHint', () => hint(it)); // 💡 Gợi ý (−1 XP mỗi lần): bỏ 1 đáp án sai · hiện từ kế tiếp · chữ đầu + số ký tự
     on('lsnNoS', () => { setOff('speak'); L.sess.replace(x => E.adapt(x, offNow())); next(); });
     if (L.enterH) { document.removeEventListener('keydown', L.enterH); L.enterH = null; }
@@ -524,9 +546,13 @@
       let fin = false; // mỗi lần chạm micro luôn kết thúc bằng câu trả lời hoặc lời nhắn rõ ràng + nút Thử lại
       mic.disabled = true; out.textContent = t('Đang nghe bạn nói…');
       L.rec = UI.recognize(it.answer, 'en-US', {
-        result: ({ heard, score }) => { fin = true; mic.disabled = false; out.textContent = t('Bạn nói: {s}', { s: heard || '…' }); L.spoken++; L.micErr = 0; if (score >= 70) submit(score / 100, heard); else { L.tries = (L.tries || 0) + 1; if (L.tries >= 2) { L.tries = 0; submit(score / 100, heard); } else { out.textContent += ' · ' + t('Chưa rõ – thử lại nhé'); if (lab) lab.textContent = t('Thử lại'); } } },
+        result: ({ heard, score, audio }) => { fin = true; mic.disabled = false; out.textContent = t('Bạn nói: {s}', { s: heard || '…' }); L.spoken++; L.micErr = 0; if (window.SpeakWrite) SpeakWrite.track('said');
+          const fb = note => { if (SW()) { L.swSpk = { target: it.answer, heard, audio, say: s => say(s, false, it.who) }; SpeakWrite.speak(out, Object.assign({ note }, L.swSpk)); } }; // D7: từng từ đúng/sai + nghe lại mình ↔ mẫu
+          if (score >= 70) { fb(''); submit(score / 100, heard); } else { L.tries = (L.tries || 0) + 1; if (L.tries >= 2) { L.tries = 0; fb(''); submit(score / 100, heard); } else { out.textContent += ' · ' + t('Chưa rõ – thử lại nhé'); fb(t('Chưa rõ – thử lại nhé')); if (lab) lab.textContent = t('Thử lại'); } } },
         error: code => {
           fin = true; mic.disabled = false;
+          const nb = SW() && /^(not-allowed|audio-capture|unsupported)$/.test(code) ? SpeakWrite.toBuild(it, E) : null; // D7: micro bị từ chối / không có → xếp câu cùng câu
+          if (nb) { out.textContent = SpeakWrite.micNote(); SpeakWrite.track('mic'); L.sess.replace(x => (x === it ? nb : x)); setTimeout(() => { if (L && !L.dead && L.sess.cur === nb) next(); }, 900); return; }
           if (code === 'unsupported') { out.textContent = t('Thiết bị này chưa nhận được giọng nói.'); setOff('speak'); L.sess.replace(x => E.adapt(x, offNow())); setTimeout(next, 900); return; }
           L.micErr = code === 'no-speech' ? L.micErr || 0 : (L.micErr || 0) + 1; // micro/quyền/mạng hỏng 2 lần → chỉ lối học tiếp
           retry(UI.recErrorText(code) + (L.micErr >= 2 ? ' ' + t('Hoặc chọn “Không nói được lúc này” để học tiếp.') : ''));
@@ -565,6 +591,7 @@
     bar(it);
     react(ok, r.combo); try { Sfx.verdict(ok, it.type === 'match' ? '' : it.answer); } catch (e) { /* bỏ qua */ } // aria-live đúng/sai + đáp án
     feedback(it, ok, heard);
+    if (it.type === 'say' && L.swSpk && SW()) SpeakWrite.sheet($('#lsnFoot'), L.swSpk); // D7: phản hồi nói cũng nằm trên tấm (thân bài mờ đi)
   }
 
   // 🎮 Phản hồi kiểu game: âm + rung (Sfx dùng chung, tắt theo Cài đặt › Hiệu ứng âm thanh / giảm chuyển động) + giáo viên phản ứng mỗi câu

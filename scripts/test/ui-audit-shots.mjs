@@ -253,6 +253,33 @@ if (!EXT) for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['lig
     }
     await page.evaluate(() => { try { localStorage.removeItem('lk.wi'); localStorage.removeItem('lk.ses'); } catch (e) {} });
   } catch (e) { /* ảnh thẻ wi là phụ, không chặn */ }
+  // D7 nói/viết có phản hồi (cờ sw): Phiên ?ses=1 với sw=0 (trước) và sw=1 (sau) → bước nói (sau: dựng phản hồi từng từ bằng lời giả – máy CI không có micro) + bước viết (câu có lỗi → câu đã sửa) · chỉ ảnh
+  try {
+    const BTN = ['#nextQ:not([disabled])', '#gotIt:not([disabled])', '#lsnGo:not([disabled])', '#lsnNext:not([disabled])', '#lsnSk', '#lsnIdk:not([disabled])'];
+    const step = async () => { for (const q of BTN) { const b = await page.$(q); if (b) { await b.evaluate(e => e.click()).catch(() => {}); await page.waitForTimeout(700); return true; } } return false; };
+    for (const sw of ['0', '1']) {
+      const tag = sw === '1' ? '' : '_before';
+      await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/'); await page.waitForTimeout(300);
+      await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, `#/lesson/go?ses=1&sw=${sw}`); await page.waitForTimeout(2500);
+      for (let i = 0; i < 24 && !(await page.$('#lsnMic')) && !(await page.$('#lsnBody .lsn-in')); i++) if (!(await step())) break;
+      if (await page.$('#lsnMic')) {
+        if (sw === '1') await page.evaluate(() => { const it = window.LessonUI && LessonUI.cur ? LessonUI.cur() : null, el = document.getElementById('lsnHeard'), b = document.querySelector('#lsnBody b'), tgt = (it && it.answer) || (b && b.textContent) || 'I drink coffee every morning'; const w = tgt.split(/\s+/); if (el && window.SpeakWrite) SpeakWrite.speak(el, { target: tgt, heard: w.filter((x, i) => i !== Math.min(1, w.length - 1)).join(' '), audio: 'blob:demo', say: () => {}, note: '' }); });
+        await page.waitForTimeout(400); await page.addStyleTag({ content: still }).catch(() => {});
+        const f = `${OUT}/shots/${vn}-${scheme}-sw_say${tag}.jpg`; await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: 'sw_say' + tag, f });
+      }
+      for (let i = 0; i < 12 && !(await page.$('#lsnBody .lsn-in')); i++) if (!(await step())) break;
+      const inp = await page.$('#lsnBody .lsn-in');
+      if (inp) {
+        const w = await page.evaluate(() => { const m = /[“"]([^”"]+)[”"]/.exec((document.getElementById('lsnBub') || {}).textContent || ''); return m ? m[1] : 'coffee'; });
+        await inp.fill(`i could of used ${w} yesterday`).catch(() => {});
+        if (sw === '1') { const go = await page.$('#lsnGo'); if (go) { await go.evaluate(e => e.click()); await page.waitForTimeout(1500); } }
+        await page.addStyleTag({ content: still }).catch(() => {});
+        const f = `${OUT}/shots/${vn}-${scheme}-sw_write${tag}.jpg`; await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: 'sw_write' + tag, f });
+      }
+      fs.appendFileSync(`${OUT}/first-lesson.txt`, `SW ${vn} ${scheme} sw=${sw}: ${inp ? 'tới bước viết' : 'KHÔNG tới bước viết'}${sw === '1' && (await page.$('#swWr .sw-wr, #swWr .sw-tip')) ? ' · có phản hồi viết' : ''}\n`);
+    }
+    await page.evaluate(() => { try { localStorage.removeItem('lk.sw'); localStorage.removeItem('lk.ses'); } catch (e) {} });
+  } catch (e) { /* ảnh D7 là phụ, không chặn */ }
   // Ôn thẻ (#/review → phiên): mặt trước → mặt sau → cuộn tới đáy, thường + chữ lớn (125%) · chỉ ảnh + đo, ép chế độ 'flip' để có thẻ lật như người học thường gặp
   try {
     for (const big of [false, true]) {
