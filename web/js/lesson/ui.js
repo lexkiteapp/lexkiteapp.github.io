@@ -725,6 +725,7 @@
     if (L.teacher) { try { L.teacher.destroy(); } catch (e) { /* bỏ qua */ } L.teacher = null; }
     const root = ST2.mount(view, 'lsn-levelup', d, null); root.id = 'lsn'; root.classList.add('lsn-v2', 'lsn-end', 'st-end', 'lsn-lvl');
     try { window.scrollTo(0, 0); } catch (e) { /* bỏ qua */ }
+    App.need('badges').then(() => { const ex = root.isConnected && [...root.querySelectorAll('.material-symbols-outlined')].find(x => x.textContent === 'explore'); if (ex && window.LKBadge) { ex.outerHTML = LKBadge.svg('level_up', { size: 48, label: t('Chặng học {n}', { n: v.b }) }); } }, () => {});
     const c = $('#lsnLvGo'); if (c) { c.onclick = go; c.focus({ preventScroll: true }); }
     const sh = $('#lsnLvShare'); if (sh) sh.onclick = async () => { const text = t('Chặng học {n}', { n: v.b }) + ' · +' + xp + ' XP · Lexkite'; try { if (navigator.share) await navigator.share({ title: 'Lexkite', text, url: location.origin + '/' }); else if (navigator.clipboard) { await navigator.clipboard.writeText(text); UI.toast(t('Đã sao chép')); } } catch (e) { /* người dùng hủy */ } };
   }
@@ -785,6 +786,7 @@
     try { L.teacher = window.LessonTeacher ? LessonTeacher.mount($('#lsnTch'), 'ama') : null; if (L.teacher) { if (L.teacher.pose) L.teacher.pose(App.streak && App.streak() > L.s0 ? MOOD('streak', {}, 'cheer') : 'cheer'); L.teacher.say(cheer, { rate: 1, voice: VOICE('ama') }); } } catch (e) { L.teacher = null; }
     if (window.Feel && Feel.on) { const x = root.querySelector('.lsn-xp > span'); if (x && Feel.count) Feel.count(x, xp, { prefix: '+', suffix: ' XP', from: 0 }); const b = root.querySelector('[role=progressbar]'); if (b && Feel.fill) Feel.fill(b, 100); }
     if (s.accuracy >= 80 && !navigator.webdriver && typeof window.confetti === 'function') try { window.confetti(90); } catch (e) { /* bỏ qua */ } // ăn mừng 1 lần khi vào màn: pháo giấy dùng chung (game.js; reduced-motion → Kit đứng yên, không chặn chạm)
+    App.need('badges').then(() => { const r = root.isConnected && root.querySelector('.lsn-ring'); if (r && window.LKBadge) { r.style.width = r.style.height = '48px'; LKBadge.put(r, s.accuracy >= 100 ? 'perfect_lesson' : 'lesson_complete', { size: 48, label: t('Hoàn thành bài học!') }); } }, () => {}); // huy hiệu SVG thay vòng nhỏ (gói lười, lỗi mạng → giữ vòng cũ)
     const sh = $('#lsnShare'); if (sh) sh.onclick = async () => { const text = t('Mình vừa hoàn thành một bài học Lexkite: {a}% đúng, +{x} XP', { a: s.accuracy, x: xp }); try { if (navigator.share) await navigator.share({ title: 'Lexkite', text, url: location.origin + '/' }); else if (navigator.clipboard) { await navigator.clipboard.writeText(text); UI.toast(t('Đã sao chép')); } } catch (e) { /* người dùng hủy */ } };
     $('#lsnAgain').onclick = againGo(L.xs, L.demo);
     $('#lsnAgain').focus({ preventScroll: true });
