@@ -536,6 +536,8 @@ node scripts/test/install-sheet.mjs
 node scripts/build-go.mjs --check
 node scripts/test/go-landing.mjs
 node scripts/test/mistake-variant.mjs
+node scripts/test/ux1-mistakes-variant.mjs
+node scripts/test/mistakes-d5.mjs
 node scripts/test/review-log.mjs
 node scripts/test/adsense-hygiene.mjs
 node scripts/test/play-duel.mjs
