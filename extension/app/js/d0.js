@@ -16,7 +16,7 @@
   const cap = window.Capacitor, capP = cap && cap.getPlatform ? cap.getPlatform() : '';
   const plat = /^chrome-extension:/.test(location.protocol) ? 'ext' : capP === 'ios' || capP === 'android' ? capP : /^capacitor:/.test(location.protocol) || cap ? 'app' : matchMedia('(display-mode: standalone)').matches ? 'pwa' : 'web';
   // Nhóm cờ đang thử (bật/đối chứng cùng cỡ): thêm cờ mới = thêm một dòng [tên, App.<cờ>Arm]
-  const flags = () => [['ret', App.retArm], ['ux1', App.ux1Arm], ['tphoto', () => window.TPhoto && TPhoto.arm()], ['wi', App.wiArm]].map(([n, f]) => { try { const a = f && f(); return a ? n + '_' + a : ''; } catch (e) { return ''; } }).filter(Boolean);
+  const flags = () => [['ret', App.retArm], ['ux1', App.ux1Arm], ['wk5', App.wk5Arm], ['tphoto', () => window.TPhoto && TPhoto.arm()], ['wi', App.wiArm]].map(([n, f]) => { try { const a = f && f(); return a ? n + '_' + a : ''; } catch (e) { return ''; } }).filter(Boolean);
   const fc = () => { try { return JSON.parse(L.getItem('lk.d0f') || '[]'); } catch (e) { return []; } };
   const body = x => JSON.stringify({ t: 'd0', p: plat, l: window.I18N ? I18N.lang() : '', f: flags(), fc: fc(), ...x });
   const send = x => { try { const b = body(x); navigator.sendBeacon ? navigator.sendBeacon(BASE + '/api/hit', b) : fetch(BASE + '/api/hit', { method: 'POST', body: b, keepalive: true, mode: 'no-cors' }).catch(() => {}); } catch (e) { /* thống kê không làm hỏng app */ } };

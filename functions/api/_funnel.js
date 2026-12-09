@@ -142,13 +142,15 @@ export const D0_COLS = ['r0', 'a0', 'a1', 'a7', 'u', 's', 'm'];
 export const D0_DDL = 'CREATE TABLE IF NOT EXISTS d0_day (day TEXT NOT NULL, dim TEXT NOT NULL, r0 INTEGER NOT NULL DEFAULT 0, a0 INTEGER NOT NULL DEFAULT 0, a1 INTEGER NOT NULL DEFAULT 0, a7 INTEGER NOT NULL DEFAULT 0, u INTEGER NOT NULL DEFAULT 0, s INTEGER NOT NULL DEFAULT 0, m INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, dim)) WITHOUT ROWID';
 export const D0_UPSERT = `INSERT INTO d0_day (day, dim, ${D0_COLS.join(', ')}) VALUES (?1, ?2, ${D0_COLS.map((_, i) => '?' + (i + 3)).join(', ')}) ON CONFLICT (day, dim) DO UPDATE SET ${D0_COLS.map(c => `${c} = ${c} + excluded.${c}`).join(', ')}`;
 const FLAG_RE = /^[a-z0-9]{1,12}_(on|off)$/;
+/** Trần số cờ mỗi beacon (chống rác) – cao hơn hẳn số cờ thật của web/js/d0.js flags(); scripts/test/d0.mjs đọc d0.js và đòi số cờ ≤ trần này (cờ thứ 5+ trước đây bị .slice(0, 4) cắt mất khỏi phễu). */
+export const D0_FLAG_MAX = 12;
 /** Tuần ISO (YYYY-Www) của ngày YYYY-MM-DD */
 export function isoWeek(d) {
   const t = new Date(d + 'T00:00:00Z'), wd = (t.getUTCDay() + 6) % 7; t.setUTCDate(t.getUTCDate() - wd + 3);
   const y = t.getUTCFullYear(), w1 = new Date(Date.UTC(y, 0, 4)), n = 1 + Math.round(((t - w1) / DAY - 3 + ((w1.getUTCDay() + 6) % 7)) / 7);
   return `${y}-W${String(n).padStart(2, '0')}`;
 }
-const flagDims = f => [...new Set(Array.isArray(f) ? f.filter(x => typeof x === 'string' && FLAG_RE.test(x)) : [])].slice(0, 4).map(x => 'f:' + x);
+const flagDims = f => [...new Set(Array.isArray(f) ? f.filter(x => typeof x === 'string' && FLAG_RE.test(x)) : [])].slice(0, D0_FLAG_MAX).map(x => 'f:' + x);
 /** Beacon d0 → [[ngày, chiều, {cột: số}]] (rỗng nếu sai). vnDay = ngày VN lúc nhận (hit.js dayOf). */
 export function d0Rows(b, vnDay) {
   if (!b || !['r', 'a', 's'].includes(b.e)) return [];

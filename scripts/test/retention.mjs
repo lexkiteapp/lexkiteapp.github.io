@@ -23,6 +23,17 @@ ok(C.streak(new Set([ago(1), ago(2)])) === 2, 'hôm nay chưa học vẫn giữ 
 ok(C.pending({}, 7) === 7 && C.pending({ ms: { 3: 1, 7: 1 } }, 9) === 0, 'mốc chưa chúc mừng');
 ok(C.pending({}, 40) === 30, 'nhảy nhiều mốc (đồng bộ) → chỉ 1 màn mốc cao nhất');
 ok(C.next(7) === 14 && C.next(365) === 400, 'mốc tiếp theo');
+{ // chuỗi tuần 5/7 (cờ wk5): mốc = thứ Tư 2026-12-09 để tuần cố định
+  const now = new Date(2026, 11, 9, 10).getTime(), D = (y, m, d) => key(new Date(y, m, d));
+  const wk = (...ds) => new Set(ds.map(([m, d]) => D(2026, m, d)));
+  const thisWk = wk([11, 7], [11, 8], [11, 9]); // T2–T4 (7–9/12): 3 ngày, chưa đạt
+  let w = C.weeks(thisWk, now); ok(w.cur === 3 && !w.ok && w.run === 0, 'tuần này 3/5: chưa đạt, chưa tính');
+  const prev = []; for (let d = 30; d <= 34; d++) prev.push([10, d]); // 30/11 → 4/12 (T2–T6 tuần trước) – tháng 10 = tháng 11 (0-based) tự cuộn ngày
+  w = C.weeks(new Set([...wk(...prev), ...thisWk]), now); ok(w.run === 1 && !w.ok, 'tuần trước đạt 5/7 (nghỉ 2 ngày vẫn giữ), tuần này chưa đủ → không đứt');
+  const cur5 = wk([11, 7], [11, 8], [11, 9], [11, 10], [11, 11]); w = C.weeks(new Set([...wk(...prev), ...cur5]), now); ok(w.ok && w.run === 2, 'tuần này đủ 5 → 2 tuần đạt liên tiếp');
+  const gap = []; for (let d = 16; d <= 20; d++) gap.push([10, d]); w = C.weeks(new Set([...wk(...gap), ...cur5]), now); ok(w.ok && w.run === 1, 'cách một tuần trống → chuỗi tuần về 1');
+  w = C.weeks(new Set(), now); ok(w.cur === 0 && w.run === 0, 'không học → 0');
+}
 // Quay lại sau khi nghỉ: gap = số ngày từ ngày học cuối; bậc 3/7/14; học hôm nay hoặc chưa từng học → không hiện
 ok(C.gap(new Set([ago(0)])) === null && C.gap(new Set()) === null, 'đã học hôm nay / chưa từng học → không có gap');
 ok(C.gap(new Set([ago(1)])) === 1 && C.gap(new Set([ago(9), ago(30)])) === 9, 'gap tính từ ngày học gần nhất');
