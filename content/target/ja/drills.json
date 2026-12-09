@@ -397,15 +397,15 @@
     "why": "Also or too after the added topic or subject is marked with も, which replaces は, が or を."
    },
    {
-    "s": "私は紅茶を飲みます。弟___紅茶を飲みます。",
+    "s": "私は紅茶を飲みます。コーヒー___飲みます。",
     "a": "も",
     "o": [
+     "が",
      "に",
-     "で",
      "を",
      "も"
     ],
-    "en": "I drink tea. My brother drinks tea too.",
+    "en": "I drink tea. I drink coffee too.",
     "why": "Also or too after the added topic or subject is marked with も, which replaces は, が or を."
    },
    {
@@ -794,10 +794,10 @@
     "s": "週末、海___行きたいです。",
     "a": "へ",
     "o": [
-     "の",
-     "と",
+     "で",
      "が",
-     "へ"
+     "へ",
+     "を"
     ],
     "en": "I want to go to the sea this weekend.",
     "why": "A destination of movement verbs such as 行く, 来る and 帰る is marked with へ or に."
@@ -833,9 +833,9 @@
     "a": "で",
     "o": [
      "へ",
-     "で",
+     "は",
      "を",
-     "が"
+     "で"
     ],
     "en": "I eat lunch at a restaurant with my friend.",
     "why": "で marks the location of an action such as eating."
