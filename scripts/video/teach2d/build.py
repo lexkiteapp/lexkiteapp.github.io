@@ -313,7 +313,7 @@ def end_card():
         c.add(dict(type='cta', lines=[cta['say']], size=S['body'], box=[PAD, 0, PAD + c.inner, 0], **{'in': cue(t_url)}), 118)
         q = 220 if OPENER else 200; c.add(dict(type='img', src='qr.png', radius=24, box=[PAD + (c.inner - q) / 2, 0, PAD + (c.inner + q) / 2, 0], **{'in': cue(t_url)}), q, gap=14)
         c.text([['lexkite.com', 'muted']], S['sub'], t_url, align='c')
-        c.text([['+ Follow for real-life English' if OPENER else '+ Follow for more English', 'primary']], S['sub'], t_url, align='c')   # every short (qc.py follow_cta); English in L1 too
+        c.text([['+ Follow for real-life English' if OPENER else '+ Follow for English you can use', 'primary']], S['sub'], t_url, align='c')   # every short (qc.py follow_cta); English in L1 too
     c.place(t_in, None, 'a')
 
 
