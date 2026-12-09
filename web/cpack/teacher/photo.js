@@ -36,13 +36,22 @@
   //    (mắt mở) tới khi trạng thái đổi; không bắt đầu được trong 0,7 s (chưa tải) → lần này giữ ảnh tĩnh, file vẫn vào bộ đệm cho lần sau; biểu cảm khác = ảnh tĩnh.
   //    lô chào – hello = vẫy chào MỘT LẦN khi vào bài (FT009 Emma greeting / FT029 James wave): thay idle/nói/nghe lúc mở bài; hết clip, trễ 0,7 s
   //    hoặc có phản hồi đúng/sai → về trạng thái thường; ≤ 1 lần / 10 phút; không ở màn mốc/kết bài.
+  //    lô 3 – speak = đang nói (LOOP, FT003/FT023) · attentive James = đang nghe (LOOP, FT034 gật đầu nghe; thay FT022) · ONCE: surprise = mốc (FT007/FT027),
+  //    thumbs = đúng liền ≥ 3 / vỗ tay (FT019/FT039), fist = kết bài (FT020/FT040 vỗ tay khen; FT008/FT028 cười nhắm mắt tới hết – không đạt).
+  //    Mọi khung của clip lặp + khung đầu/cuối của clip một lần đều mở mắt (cắt/ping-pong đoạn mở mắt).
   //    Chỉ khi: cờ tphoto on + cfg tmotion≠'0' (tắt khẩn; lk.tmotion '0'/'1' ép) + không tiết kiệm dữ liệu/2g + không giảm chuyển động.
   //    Nạp lười (thấy + rảnh), MỘT <video>/trang (đổi src theo trạng thái), clip chỉ tải khi trạng thái đó xuất hiện + tối đa 1 clip đoán trước (attentive) khi mạng 4g; dừng khi ẩn tab.
-  const MOT = { // mỗi người một dòng (gen-guard: không nối dài registry một dòng)
-    emma: { neutral: 'idle', attentive: 'attentive', think: 'think', warm: 'correct', radiant: 'try', hello: 'hello' },
-    james: { neutral: 'idle', think: 'think', warm: 'correct', radiant: 'try', hello: 'hello' },
+  const MOT = { // mỗi người một khối, nhóm trạng thái theo lô (gen-guard: không nối dài registry một dòng)
+    emma: {
+      neutral: 'idle', attentive: 'attentive', think: 'think', warm: 'correct', radiant: 'try', hello: 'hello',
+      speak: 'speak', surprise: 'surprise', thumbs: 'thumbs', fist: 'fist',
+    },
+    james: {
+      neutral: 'idle', think: 'think', warm: 'correct', radiant: 'try', hello: 'hello',
+      attentive: 'attentive', speak: 'speak', surprise: 'surprise', thumbs: 'thumbs', fist: 'fist',
+    },
   };
-  const ONCE = { correct: 1, try: 1, hello: 1 }, LATE = 700, HI_GAP = 6e5; // chào: tối đa 1 lần / 10 phút (khung bài dựng lại theo dạng câu → không chào lại)
+  const ONCE = { correct: 1, try: 1, hello: 1, surprise: 1, thumbs: 1, fist: 1 }, LATE = 700, HI_GAP = 6e5; // chào: tối đa 1 lần / 10 phút (khung bài dựng lại theo dạng câu → không chào lại)
   let hiAt = -1e9;
   const fast = () => { try { const c = navigator.connection; return !!(c && c.effectiveType === '4g' && !c.saveData); } catch (e) { return false; } };
   const calm = () => { try { return g.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } };
