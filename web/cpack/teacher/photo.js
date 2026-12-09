@@ -34,19 +34,22 @@
   //    neutral = idle (FT001/FT021) · attentive = đang nghe (Emma FT002; James FT022 không đạt – mở đầu mắt nhắm – giữ ảnh tĩnh) · think = suy nghĩ/giải thích (FT006/FT026);
   //    lô 2B – clip MỘT LẦN (ONCE): warm = trả lời đúng (FT004/FT024) · radiant = khích lệ thử lại khi sai liền ≥ 2 (FT005/FT025): phát một lần rồi GIỮ khung cuối
   //    (mắt mở) tới khi trạng thái đổi; không bắt đầu được trong 0,7 s (chưa tải) → lần này giữ ảnh tĩnh, file vẫn vào bộ đệm cho lần sau; biểu cảm khác = ảnh tĩnh.
+  //    lô chào – hello = vẫy chào MỘT LẦN khi vào bài (FT009 Emma greeting / FT029 James wave): thay idle/nói/nghe lúc mở bài; hết clip, trễ 0,7 s
+  //    hoặc có phản hồi đúng/sai → về trạng thái thường; ≤ 1 lần / 10 phút; không ở màn mốc/kết bài.
   //    Chỉ khi: cờ tphoto on + cfg tmotion≠'0' (tắt khẩn; lk.tmotion '0'/'1' ép) + không tiết kiệm dữ liệu/2g + không giảm chuyển động.
   //    Nạp lười (thấy + rảnh), MỘT <video>/trang (đổi src theo trạng thái), clip chỉ tải khi trạng thái đó xuất hiện + tối đa 1 clip đoán trước (attentive) khi mạng 4g; dừng khi ẩn tab.
   const MOT = { // mỗi người một dòng (gen-guard: không nối dài registry một dòng)
-    emma: { neutral: 'idle', attentive: 'attentive', think: 'think', warm: 'correct', radiant: 'try' },
-    james: { neutral: 'idle', think: 'think', warm: 'correct', radiant: 'try' },
+    emma: { neutral: 'idle', attentive: 'attentive', think: 'think', warm: 'correct', radiant: 'try', hello: 'hello' },
+    james: { neutral: 'idle', think: 'think', warm: 'correct', radiant: 'try', hello: 'hello' },
   };
-  const ONCE = { correct: 1, try: 1 }, LATE = 700;
+  const ONCE = { correct: 1, try: 1, hello: 1 }, LATE = 700, HI_GAP = 6e5; // chào: tối đa 1 lần / 10 phút (khung bài dựng lại theo dạng câu → không chào lại)
+  let hiAt = -1e9;
   const fast = () => { try { const c = navigator.connection; return !!(c && c.effectiveType === '4g' && !c.saveData); } catch (e) { return false; } };
   const calm = () => { try { return g.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } };
   const dark = () => { const t = D.documentElement.getAttribute('data-theme'); try { return t === 'dark' || (!t && g.matchMedia('(prefers-color-scheme: dark)').matches); } catch (e) { return t === 'dark'; } };
   const motion = p => { try { const f = ls.get('lk.tmotion'); if (f === '0' || !MOT[p] || saveData() || calm()) return false; return f === '1' || (!OFF() && cfg().tmotion !== '0'); } catch (e) { return false; } };
   let live = null;
-  const stateVid = (el, rig, p, im) => {
+  const stateVid = (el, rig, p, im, done) => { // done(): clip chào hết/trễ → người gắn bỏ yêu cầu chào
     let v = null, st = 'idle', want = true, ready = false, th = '', io = null, mo = null, mq = null, ro = null, pre = 0, armed = false, pok = false, last = '', fin = false, late = false, go1 = false, lt = 0;
     // hình học = đúng ảnh tĩnh của ngữ cảnh (sân khấu: contain đáy · .lsn-ask/.lsn-duo: rộng 172 %, top -2 %…) → clip trùng khít ảnh, không phải chép từng bộ chọn CSS
     const fit = () => { if (!v) return; const c = g.getComputedStyle(im); for (const k of ['left', 'top', 'width', 'height', 'objectFit', 'objectPosition', 'transform']) v.style[k] = c[k]; v.style.right = v.style.bottom = 'auto'; };
@@ -61,7 +64,7 @@
       armed = true; if (v || live || !want || !el.isConnected) return; // trạng thái hiện tại không có clip → chưa tạo decoder, chờ want()
       live = v = D.createElement('video'); v.className = 'tph-vid'; v.muted = v.defaultMuted = v.loop = v.playsInline = true; v.preload = 'auto'; v.disablePictureInPicture = true;
       v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true'); v.addEventListener('error', drop);
-      v.addEventListener('playing', () => { if (v && v.currentSrc.indexOf(`-${st}-`) > 0) go1 = true; }); v.addEventListener('ended', () => { if (ONCE[st]) fin = true; }); // ONCE: hết clip → khung cuối đứng yên, không phát lại
+      v.addEventListener('playing', () => { if (v && v.currentSrc.indexOf(`-${st}-`) > 0) go1 = true; }); v.addEventListener('ended', () => { if (!ONCE[st]) return; fin = true; if (st === 'hello' && done) done(); }); // ONCE: hết clip → khung cuối đứng yên, không phát lại
       rig.appendChild(v); fit(); src();
       if (g.ResizeObserver) { ro = new ResizeObserver(fit); ro.observe(rig); }
     };
@@ -72,7 +75,7 @@
     if (g.IntersectionObserver) { io = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { io.disconnect(); go(); } }); io.observe(el); } else go();
     // want(biểu cảm đang vẽ): có clip cho biểu cảm đó → phát (đổi src nếu khác, ảnh tĩnh giữ chỗ tới khi clip sẵn sàng); không có → ẩn clip, về ảnh tĩnh
     // ONCE: mỗi lần VÀO trạng thái (biểu cảm đổi) → phát lại từ đầu; chưa phát được sau LATE ms → bỏ lượt này (ảnh tĩnh), không giật giữa chừng
-    const once = s => { fin = late = go1 = false; clearTimeout(lt); if (v && st === s) { try { v.currentTime = 0; } catch (e) { /* chưa có dữ liệu */ } } lt = setTimeout(() => { if (ONCE[st] && !go1) { late = true; show(); } }, LATE); };
+    const once = s => { fin = late = go1 = false; clearTimeout(lt); if (v && st === s) { try { v.currentTime = 0; } catch (e) { /* chưa có dữ liệu */ } } lt = setTimeout(() => { if (ONCE[st] && !go1) { late = true; show(); if (st === 'hello' && done) done(); } }, LATE); };
     return { want(n) { const s = MOT[p][n], fresh = n !== last; last = n; want = !!s; if (fresh) { clearTimeout(lt); fin = late = false; if (s && ONCE[s]) once(s); } if (s && s !== st) { st = s; rig.classList.remove('mv'); if (v) src(); } if (s && !v && armed) load(); show(); }, kill() { clearTimeout(lt); drop(); if (ro) ro.disconnect(); if (io) io.disconnect(); if (mo) mo.disconnect(); if (mq) { try { if (mq.removeEventListener) mq.removeEventListener('change', re); else if (mq.removeListener) mq.removeListener(re); } catch (e) { /* Safari cũ */ } } D.removeEventListener('visibilitychange', show); } };
   };
   const warm = p => { if (!saveData()) (g.requestIdleCallback || setTimeout)(() => ['warm', 'think'].forEach(e => fetchImg(p, e))); };
@@ -102,12 +105,14 @@
     init(); preload(p); warm(p);
     el.classList.add('tch'); el.innerHTML = `<div class="tch-rig tph-rig">${img(p, 'neutral', { cls: 'tch-poster' })}</div>`;
     const rig = el.firstChild, im = rig.firstChild; im.onerror = () => { el.style.display = 'none'; }; // thiếu tài sản → ẩn giáo viên, bài vẫn chạy (như bản 2D)
-    const mv = motion(p) ? stateVid(el, rig, p, im) : null; // clip theo trạng thái (neutral/attentive/think); biểu cảm khác = ảnh tĩnh
+    let hi = !kind && !!MOT[p] && Date.now() - hiAt > HI_GAP; // chào khi vào bài (sân khấu bài học, không phải mốc/kết bài)
+    const mv = motion(p) ? stateVid(el, rig, p, im, () => { hi = false; draw(); }) : null; // clip theo trạng thái; biểu cảm không có clip = ảnh tĩnh
+    if (!mv) hi = false; else if (hi) hiAt = Date.now();
     const sg = el.parentElement && el.parentElement.classList.contains('tstage') ? el.parentElement : null, bub = sg && sg.querySelector('.tstage-bub'), btx = bub && bub.firstChild;
     if (sg) sg.dataset.who = vw;
     const line = s => { if (!bub) return null; const v = String(s == null ? '' : s); if (btx.textContent === v && !bub.hidden) return btx; btx.textContent = v; bub.hidden = !/[\p{L}\p{N}]/u.test(v); bub.classList.remove('in'); void bub.offsetWidth; bub.classList.add('in'); return btx; };
     let held = '', tmp = '', talk = false, hear = false, cur = 'neutral', run = 0, dead = false, hq = null, capNow = null, streak = 0, tm = 0, tok = 0;
-    const draw = () => { if (dead) return; const e = tmp || held || (talk && !calm() ? 'speak' : hear ? 'attentive' : 'neutral'), n = ex(p, e); if (mv) mv.want(n); if (n === cur) return; cur = n; im.dataset.tok = String(++tok); swap(im, p, n, im.dataset.tok); rig.dataset.pose = n; };
+    const draw = () => { if (dead) return; const e = tmp || held || (talk && !calm() ? 'speak' : hear ? 'attentive' : 'neutral'), n = ex(p, e); if (hi && !/^(neutral|speak|attentive)$/.test(n)) hi = false; if (mv) mv.want(hi ? 'hello' : n); if (n === cur) return; cur = n; im.dataset.tok = String(++tok); swap(im, p, n, im.dataset.tok); rig.dataset.pose = n; };
     const flash = (e, ms) => { clearTimeout(tm); tmp = e; draw(); tm = setTimeout(() => { tmp = ''; draw(); }, ms); };
     const talking = on_ => { if (dead) return; talk = on_; el.classList.toggle('speaking', on_); draw(); };
     const PM = c => { if (c === 'cheer') { streak++; return kind === 'lvl' ? 'surprise' : kind === 'end' ? 'fist' : streak >= 3 ? 'thumbs' : 'warm'; } streak = 0; return c === 'laugh' ? 'thumbs' : POSE[c] || 'neutral'; }; // đúng liền ≥ 3 → ngón cái · kết bài → nắm tay · mốc → ngạc nhiên · sai/giải thích → băn khoăn
