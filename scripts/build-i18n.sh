@@ -4,12 +4,13 @@ cd "$(dirname "$0")/../web/js/i18n" || exit 1
 # Nhóm tải lười: KHÔNG gộp vào en.js (khung app có ngân sách dung lượng) – module tự nạp js/i18n/en/<nhóm>.js khi mở.
 # structs cambridge toefl league call handoff: chuỗi của trang tải lười → nạp qua gói i18nx (App.need luôn nạp trước mọi gói, js/app.js).
 # verbs exams skills: chuỗi trang Chia động từ/Sửa ngữ pháp, đề thi, Ngữ pháp/Speaking/Phát âm → gói i18nl (App.need); khóa khung app/add-on cần ngay ở en/xcore.js.
+# writecheck: chuỗi soát lỗi viết → nạp cùng gói fixer/outcome (bundles.js); add-on vẫn đọc thẳng en/writecheck.js + <lang>/writecheck.js (extension/background.js).
 # lazyui: chuỗi CHỈ module tải lười dùng, chuyển khỏi en.js 28/10 (khung app có chỗ trống) → gói i18nl. Báo khóa nên chuyển: node scripts/test/shell-size.mjs.
 # i18n-missing.mjs / i18n-qa.mjs đọc danh sách này để kiểm cả các nhóm đó.
-LAZY="interpret stories mediate outcomes arrange watch ux1 ux1b v2 v2b speak goal lesson ret adoffer report anki usage explain account extpanel share export criteria rhythm notices pathx pathn lcardui rpbasic resources qtips tlui quick lfx wfeed classroom lvideo confidence rmodes nextstep ads remind d4 install structs cambridge toefl league call handoff pron ota speakt ideast verbs exams skills say score30 lazyui v2web espr storenotes diary firstlesson"
+LAZY="interpret stories mediate outcomes arrange watch ux1 ux1b v2 v2b speak goal lesson ret adoffer report anki usage explain account extpanel share export criteria rhythm notices pathx pathn lcardui rpbasic resources qtips tlui quick lfx wfeed classroom lvideo confidence rmodes nextstep ads remind d4 install structs cambridge toefl league call handoff pron ota speakt ideast verbs exams skills say score30 lazyui v2web espr storenotes diary firstlesson writecheck"
 {
   echo '/* English UI – FILE SINH TỰ ĐỘNG từ js/i18n/en/*.js bằng scripts/build-i18n.sh. Đừng sửa tay. */'
-  for f in core topics writing xcore study shell ext hubs writecheck roleplay streak; do cat "en/$f.js"; echo; done
+  for f in core topics writing xcore study shell ext hubs roleplay streak; do cat "en/$f.js"; echo; done
   cat <<'X'
 /* Thống nhất thuật ngữ khi nhiều nhóm dùng chung 1 khóa */
 (function (g) { Object.assign(g.I18N_DICT.en, {
