@@ -302,7 +302,7 @@
     if (it.type === 'q' && L.frame === 'duo') return qDuo(it);
     const bub = $('#lsnBub'), body = $('#lsnBody');
     const tag = it.retry ? ST.lsnTag('↺ ' + t('Lỗi cũ')) : (it.own && (it.type === 'gap' || it.type === 'build') ? ST.lsnTag('🔎 ' + t('Từ bạn đã tra'), true) : '');
-    const lv = view.querySelector('#lsn'); if (lv) lv.classList.remove('st-dim', 'ses-i', 'ses-w');
+    const lv = view.querySelector('#lsn'); if (lv) lv.classList.remove('st-dim', 'ses-i', 'ses-w', 'wi-on');
     let sub = '';
     if (it.type === 'tr') sub = it.prompt;
     else if (it.type === 'mean') sub = meanOf(it.card);
@@ -435,6 +435,12 @@
   function intro(it) { // 🕔 giới thiệu 1 từ (không chấm): từ + nghĩa trong thẻ đề, câu mẫu bên dưới → Tiếp tục
     const c = it.card, m = nativeMean(c) || meanOf(c);
     $('#lsnBub').innerHTML = esc(c.word) + (m ? ST.lsnSub(m, '') : '');
+    if (window.WordIntro && WordIntro.usable() && WordIntro.on() && lv0()) { // D6 cờ wi: thẻ âm–hình–câu (mẫu Stitch word-intro, web/cpack/wordintro/wi.js); không vẽ được → thẻ cũ bên dưới
+      const ins = L.items.filter(x => x.type === 'intro'); deco(it); lv0().classList.add('wi-on'); $('#lsnBody').className = FLOW;
+      if (WordIntro.mount(c, { body: $('#lsnBody'), foot: $('#lsnFoot'), mean: m, hide: [...[$('#lsnSay'), $('#lsnBub')].map(e => e && e.closest('section')), lv0().querySelector('.lsn-tchw')].filter(x => x && !x.contains($('#lsnBody'))), n: ins.indexOf(it) + 1, total: ins.length, who: L.who, say: (w, slow) => say(w, slow), cur: () => !!L && !L.dead && L.sess.cur === it, done: () => { L.sess.answer(true); next(); } })) return;
+      lv0().classList.remove('wi-on');
+    }
+    if (window.WordIntro) WordIntro.mark(c); // D6 đo: nhóm đối chứng (thẻ cũ) cũng đánh dấu để so "đúng lần ôn đầu sau 1 ngày"
     deco(it); if (lv0()) lv0().classList.add('ses-i'); // thẻ giới thiệu: 1 nút nghe (nghe từ) – bỏ nút chậm cho cột chữ đủ rộng ở 320
     $('#lsnBody').className = FLOW; $('#lsnBody').innerHTML = c.ex ? ST.lsnSent(esc(c.ex)) : ''; // FLOW: đừng thừa lớp lưới 2 cột của câu trước (tràn 320 RTL)
     const foot = $('#lsnFoot'); foot.className = 'lsn-foot';
@@ -449,6 +455,7 @@
     foot.innerHTML = `<div><button class="btn lg" id="lsnSk" type="button">${t('Bỏ qua')}</button><span class="grow"></span><button class="btn primary lg" id="lsnGo">${t('Xong')}</button></div>`;
     const go = () => { if (!L || L.dead || L.sess.cur !== it) return; it.free = true; L.sess.answer(true); next(); };
     $('#lsnGo').onclick = $('#lsnSk').onclick = go;
+    if (window.WordIntro && WordIntro.on()) $('#lsnGo').onclick = () => { const v = ($('#lsnBody .lsn-in') || {}).value; if (it.card && v) WordIntro.save(it.card, v); go(); }; // D6: câu của mình (có từ) → ngữ cảnh thẻ
   }
 
   function video(it) {
