@@ -1,4 +1,4 @@
-// D5 (lỗi sai quay lại đúng lúc): ảnh khối "Vì sao:" sau khi trả lời SAI một câu Mini-test biến thể (#/mistakes?variant=1), cờ d5 bật (?d5=1) vs tắt (?d5=0).
+// D5 (lỗi sai quay lại đúng lúc): ảnh khối "Vì sao:" sau khi trả lời SAI một câu Mini-test biến thể (MVar.run, tương đương #/mistakes?variant=1 khi cờ ux1 tắt), cờ d5 bật (?d5=1) vs tắt (?d5=0).
 // Chạy trên CI (workflow d5-shots.yml), KHÔNG chạy trên Mac. Gieo 4 lỗi từ vựng đến hạn → bật: tối đa 2 câu (1/2), tắt: 4 câu (1/4).
 // Khối chỉ hiện sau khi làm sai nên kịch bản bấm phương án sai (tải lại + thử lại tới khi sai). Chạy: node scripts/test/d5-shots.mjs <web> [out]
 import fs from 'node:fs'; import path from 'node:path';
@@ -23,9 +23,12 @@ for (const arm of ['on', 'off']) for (const vp of Object.keys(VPS)) for (const s
     const page = await ctx.newPage(), errs = []; page.on('pageerror', e => errs.push(e.message));
     const url = h => `https://lk.test/app/?hl=en#/${h}`;
     await page.goto(url('home'), { waitUntil: 'load' }); await page.waitForFunction(() => window.App && App.state && App.saveSettings && window.Core && window.IELTS_DATA, null, { timeout: 30000 }); await page.evaluate(SEED); rec.seeded = await page.evaluate(MIST);
+    const dbg = async tag => { fs.writeFileSync(path.join(OUT, `${name}-${tag}.html`), (await page.content()).slice(0, 200000)); await page.screenshot({ path: path.join(OUT, `${name}-${tag}.png`) }).catch(() => {}); rec[tag] = await page.evaluate(() => ({ hash: location.hash, mvar: typeof window.MVar, d5: typeof window.D5, d5on: window.D5 && D5.on(), mist: Core.Store.get('mistakes', []).then(l => l.length), view: (document.querySelector('#view') || document.body).innerText.slice(0, 200) })).then(async r => ({ ...r, mist: await r.mist })).catch(e => String(e)); };
     for (let t = 0; t < 8 && !rec.wrong; t++) {
-      await page.goto(url('mistakes?variant=1'), { waitUntil: 'load' }); await page.reload({ waitUntil: 'load' });
-      await page.waitForSelector('.option', { timeout: 20000 });
+      // #/mistakes?variant=1 với cờ ux1 bật được trang Stitch bao (không biết ?variant) → mở thẳng MVar.run() sau khi nạp gói 'mvar'
+      await page.goto(url('mistakes'), { waitUntil: 'load' }); await page.reload({ waitUntil: 'load' }); await page.waitForTimeout(800);
+      await page.evaluate(async () => { await App.need('mvar'); window.__run = MVar.run(); });
+      await page.waitForSelector('.option', { timeout: 20000 }).catch(async e => { await dbg('debug'); throw e; });
       if (!t) { await page.waitForTimeout(600); await page.screenshot({ path: path.join(OUT, `${name}-question.png`) }); }
       await page.locator('.option').nth(t % 4).click(); await page.waitForSelector('#fb .card', { timeout: 5000 }); await page.waitForTimeout(500);
       Object.assign(rec, await page.evaluate(INFO)); // khi bấm trúng đáp án → tải lại, câu/vị trí được xáo lại
