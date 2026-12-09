@@ -23,7 +23,7 @@
   const still = () => { try { return matchMedia('(prefers-reduced-motion:reduce)').matches || !!(navigator.connection && navigator.connection.saveData) || navigator.deviceMemory <= 2 || navigator.hardwareConcurrency <= 2; } catch (e) { return false; } };
   const css = () => {
     if (document.getElementById('lkBdCss')) return; const s = document.createElement('style'); s.id = 'lkBdCss';
-    s.textContent = '.lkbd-w{display:flex;justify-content:center}.lkbd{--bd-ring:#FFDCBC;--bd-sh:#E5DACB;display:block;overflow:visible}[data-theme=dark] .lkbd{--bd-ring:#33463F;--bd-sh:#04090A}'
+    s.textContent = '.lkbd{--bd-ring:#FFDCBC;--bd-sh:#E5DACB;display:block;overflow:visible}[data-theme=dark] .lkbd{--bd-ring:#33463F;--bd-sh:#04090A}'
       + '.lkbd .sh{fill:var(--bd-sh)}.lkbd .bg{fill:#fff}[data-theme=dark] .lkbd .bg{fill:#10191B}.lkbd .rg{fill:var(--bd-ring)}'
       + '.lkbd-a{animation:lkbdPop .7s cubic-bezier(.2,1.4,.4,1) 1 both}.lkbd-a .rg{transform-origin:60px 60px;animation:lkbdRing 1.4s ease-out 1 both}.lkbd-a .ic{transform-origin:60px 62px;animation:lkbdIc .6s .25s ease-out 1 both}'
       + '@keyframes lkbdPop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}@keyframes lkbdRing{to{transform:scale(1.18);opacity:0}}@keyframes lkbdIc{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}'
@@ -35,5 +35,5 @@
     const n = Math.max(16, Math.min(256, +o.size || 96)), c = (o.tone || (GOLD[id] ? 'gold' : 'teal')) === 'gold' ? ['#f59e0b', '#b45309'] : ['#136b66', '#00514d'], a = o.label ? `role="img" aria-label="${String(o.label).replace(/[&<>"]/g, ch => '&#' + ch.charCodeAt(0) + ';')}"` : 'aria-hidden="true" focusable="false"';
     return `<svg viewBox="0 0 120 120" width="${n}" height="${n}" class="lkbd${still() ? '' : ' lkbd-a'}" data-bd="${id}" ${a}><circle class="sh" cx="60" cy="64" r="52"/><circle class="bg" cx="60" cy="60" r="52"/><circle class="rg" cx="60" cy="60" r="52"/><circle cx="60" cy="60" r="42" fill="${c[0]}"/><path d="M18 60a42 42 0 0 1 84 0z" fill="#fff" opacity=".08"/><circle cx="60" cy="60" r="42" fill="none" stroke="${c[1]}" stroke-width="3"/><g class="ic">${ic}</g></svg>`;
   };
-  g.LKBadge = { svg, ids: Object.keys(I), hydrate: root => { (root || document).querySelectorAll('[data-lkbd]').forEach(e => { const id = e.dataset.lkbd; if (I[id]) { e.innerHTML = svg(id, { size: +e.dataset.s || 64 }); e.classList.add('lkbd-w'); } }); }, put: (el, id, o) => { if (el) el.innerHTML = svg(id, o); return el; } };
+  g.LKBadge = { svg, ids: Object.keys(I), put: (el, id, o) => { if (el) el.innerHTML = svg(id, o); return el; } };
 })(self);
