@@ -31,8 +31,8 @@ gate('voice_teacher', T['voice'] == REG['people'][T['teacher']]['voice']['video'
 # pace
 L = T['lines']; nw = sum(len(v['words']) for v in L.values()); span = max(v['words'][-1]['e'] for v in L.values()) - min(v['words'][0]['s'] for v in L.values())
 lw = {k: P.rate(v['words']) for k, v in L.items() if len(v['words']) >= 5}
-gate('pace', 60 * nw / span <= 150 and max(lw.values()) <= P.MAX, 2,   # brief: <= 150 wpm over the episode; per line <= 5 syllables/s (short-word lines inflate wpm)
-     wpm=round(60 * nw / span), line_syl_per_s_max=max(lw.values()), fastest=max(lw, key=lw.get))
+gate('pace', 60 * nw / span <= 150 and max(lw.values(), default=0) <= P.MAX, 2,   # brief: <= 150 wpm over the episode; per line <= 5 syllables/s (short-word lines inflate wpm)
+     wpm=round(60 * nw / span), line_syl_per_s_max=max(lw.values(), default=0), fastest=max(lw, key=lw.get, default=None))  # default: tập toàn dòng < 5 từ → không còn ValueError (9/12 #3655), cổng wpm tập vẫn áp
 # caption == script == whisper
 bad = []
 for k, v in L.items():
