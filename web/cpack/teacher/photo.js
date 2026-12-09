@@ -56,17 +56,18 @@
   const fast = () => { try { const c = navigator.connection; return !!(c && c.effectiveType === '4g' && !c.saveData); } catch (e) { return false; } };
   const calm = () => { try { return g.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } };
   const dark = () => { const t = D.documentElement.getAttribute('data-theme'); try { return t === 'dark' || (!t && g.matchMedia('(prefers-color-scheme: dark)').matches); } catch (e) { return t === 'dark'; } };
+  const CDN = () => { try { return g.Capacitor && g.Capacitor.isNativePlatform && g.Capacitor.isNativePlatform() ? 'https://lexkite.com/' : ''; } catch (e) { return ''; } }; // app gốc: clip không đóng trong .aab/.ipa (build-mobile.sh) → tải từ web; lỗi → drop() giữ ảnh tĩnh
   const motion = p => { try { const f = ls.get('lk.tmotion'); if (f === '0' || !MOT[p] || saveData() || calm()) return false; return f === '1' || (!OFF() && cfg().tmotion !== '0'); } catch (e) { return false; } };
   let live = null;
   const stateVid = (el, rig, p, im, done) => { // done(): clip chào hết/trễ → người gắn bỏ yêu cầu chào
     let v = null, st = 'idle', want = true, ready = false, th = '', io = null, mo = null, mq = null, ro = null, pre = 0, armed = false, pok = false, last = '', fin = false, late = false, go1 = false, lt = 0;
     // hình học = đúng ảnh tĩnh của ngữ cảnh (sân khấu: contain đáy · .lsn-ask/.lsn-duo: rộng 172 %, top -2 %…) → clip trùng khít ảnh, không phải chép từng bộ chọn CSS
     const fit = () => { if (!v) return; const c = g.getComputedStyle(im); for (const k of ['left', 'top', 'width', 'height', 'objectFit', 'objectPosition', 'transform']) v.style[k] = c[k]; v.style.right = v.style.bottom = 'auto'; };
-    const base = () => `cpack/teacher/motion/${p}-${st}-${(th = dark() ? 'dark' : 'light')}`;
+    const base = () => `${CDN()}cpack/teacher/motion/${p}-${st}-${(th = dark() ? 'dark' : 'light')}`;
     const show = () => { const s = want && !late && (ready || pok) && !D.hidden; if (s) fit(); rig.classList.toggle('mv', s); if (!v) return; if (!s) { v.pause(); return; } if (fin) return; const pr = v.play(); if (pr && pr.catch) pr.catch(() => { ready = pok = false; rig.classList.remove('mv'); }); }; // tự phát bị chặn → giữ ảnh tĩnh
     const drop = () => { rig.classList.remove('mv'); ready = pok = false; if (!v) return; v.pause(); v.removeAttribute('src'); try { v.load(); } catch (e) { /* bỏ qua */ } v.remove(); if (live === v) live = null; v = null; };
     // đoán trước đúng 1 clip (attentive – trạng thái kế hay gặp nhất sau idle) khi mạng 4g: <link rel=prefetch> ưu tiên thấp, bộ đệm HTTP; không bao giờ khi tiết kiệm dữ liệu
-    const guess = () => { if (pre || st !== 'idle' || !MOT[p].attentive || !fast()) return; pre = 1; try { const l = D.createElement('link'); l.rel = 'prefetch'; l.as = 'video'; l.href = `cpack/teacher/motion/${p}-attentive-${th}.mp4`; D.head.appendChild(l); } catch (e) { /* bỏ qua */ } };
+    const guess = () => { if (pre || st !== 'idle' || !MOT[p].attentive || !fast()) return; pre = 1; try { const l = D.createElement('link'); l.rel = 'prefetch'; l.as = 'video'; l.href = `${CDN()}cpack/teacher/motion/${p}-attentive-${th}.mp4`; D.head.appendChild(l); } catch (e) { /* bỏ qua */ } };
     // poster (khung 0 của clip, căn theo ảnh neutral) hiện NGAY khi giải mã xong → trạng thái có clip không bao giờ lộ ảnh tĩnh khác tư thế (think tĩnh có tay, clip thì không)
     const src = () => { const b = base(), my = v; ready = pok = false; v.loop = !ONCE[st]; const pi = new Image(); pi.onload = () => { if (v === my && v.poster.endsWith(b + '.webp')) { pok = true; show(); } }; pi.src = b + '.webp'; v.poster = b + '.webp'; v.src = b + '.mp4'; v.addEventListener('canplaythrough', () => { if (v !== my || !v.src.endsWith(b + '.mp4')) return; ready = true; show(); guess(); }, { once: true }); };
     const load = () => {
