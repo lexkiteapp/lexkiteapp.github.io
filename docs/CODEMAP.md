@@ -6,8 +6,8 @@
 Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['web/js/app.js'])"` · `g.routes` · `g.workflows` · `g.tests` · `g.god`. Mỗi node: exports, imports, importedBy.
 
 ## Khu vực
-- `web/` (4339 file): App (SPA) + landing: shell web/app/index.html nạp web/js/*.js bằng <script> (toàn cục App/UI/Chars, KHÔNG import); lazy: BUNDLES ở web/js/bundles.js; css web/css; trang tĩnh sinh bởi scripts/build-*.mjs → dist
-- `extension/` (3024 file): Add-on Chrome/Edge (background/content/popup/newtab). extension/app là BẢN SAO dựng từ web/ (scripts/build-extension.sh) – KHÔNG sửa tay, bị bỏ khỏi map
+- `web/` (4340 file): App (SPA) + landing: shell web/app/index.html nạp web/js/*.js bằng <script> (toàn cục App/UI/Chars, KHÔNG import); lazy: BUNDLES ở web/js/bundles.js; css web/css; trang tĩnh sinh bởi scripts/build-*.mjs → dist
+- `extension/` (3025 file): Add-on Chrome/Edge (background/content/popup/newtab). extension/app là BẢN SAO dựng từ web/ (scripts/build-extension.sh) – KHÔNG sửa tay, bị bỏ khỏi map
 - `functions/` (124 file): Cloudflare Pages Functions = backend /api/* (file _*.js là helper dùng chung)
 - `workers/` (19 file): Cloudflare Workers riêng: audio, dict, gemini (AI), mail, media; workers/lib dùng chung
 - `scripts/` (1904 file): Công cụ build/gen/ops (mjs); scripts/test = chuỗi `npm test`; thư mục con theo mảng (video, lexicon, dict, ops, jobs, ci, social, seo…)
@@ -36,7 +36,7 @@ Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['
 - **CI / việc nền**: infra/jobs.json → docs/JOBS.md (node scripts/jobs/gen.mjs); lease scripts/jobs/lease.mjs; chuỗi test = scripts/test/suite.txt (npm test → run-suite.mjs); scripts/prepush.sh; docs/CI-RUNNERS.md
 
 ## God nodes (15 module được import/nạp nhiều nhất; không tính test)
-1. `web/js/app.js` ←125 · App,AI,LK_GETAPP_T,accountMenu…
+1. `web/js/app.js` ←126 · App,AI,LK_GETAPP_T,accountMenu…
 2. `web/js/st/common.js` ←64 · ST
 3. `functions/api/_body.js` ←41 · BodyError,readBytes,readText,readJSON…
 4. `functions/api/sync.js` ←40 · SHRINK_MIN,cors,json,claims…
@@ -53,12 +53,13 @@ Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['
 15. `scripts/lexicon/expand/lib.mjs` ←17 · LANGS,QUEUE,readQ,TOPIC_CHOICES…
 
 ## Routes `#/…` → file xử lý (76)
-- `app.js`: contact home
+- `app.js`: home
 - `call.js`: call
 - `cambridge.js`: cambridge
 - `cbt.js`: cbt
 - `classroom.js`: class
 - `confidence.js`: confidence
+- `contact-page.js`: contact
 - `courses.js`: course courses
 - `criteria.js`: criteria
 - `deck-page.js`: deck
@@ -120,7 +121,7 @@ Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.workflows.fi
 Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.tests.filter(t=>/regex|vùng/.test(t.test+t.area)).map(t=>t.file+' → '+t.targets).join('\n'))"`
 `web/js` 170 · `(không rõ)` 114 · `functions/api` 84 · `scripts` 56 · `scripts/ci` 41 · `web/cpack` 38 · `scripts/lib` 16 · `web` 14 · `scripts/target` 12 · `scripts/quality` 11 · `brand/stitch` 10 · `scripts/video` 10 · `web/css` 10 · `content/video` 9 · `extension` 9 · `extension/app` 7 · `scripts/native` 7 · `content/seo` 6 · `scripts/content-qa` 6 · `scripts/vocab-img` 5 · `brand` 4 · `content/blog` 4 · `content/target` 4 · `scripts/ops` 4 · `web/app` 4 · `web/packs` 4 · `infra` 3 · `infra/backups` 3 · `mobile/android` 3 · `scripts/test` 3 · `.github/workflows` 2 · `content/dict` 2 · `content/exams` 2 · `content/framework` 2 · `content/legal` 2 · `content/lexicon` 2 · `content/situations` 2 · `mobile/ios` 2 · `scripts/audio` 2 · `scripts/cine` 2 · `scripts/lexicon` 2 · `scripts/pron` 2 · `scripts/seo` 2 · `scripts/social` 2 · `scripts/store` 2 · `scripts/teach` 2 · `content` 1 · `content/i18n` 1 · `content/lesson` 1 · `content/protection` 1 · `content/qa` 1 · `content/stories` 1 · `content/topic-depth` 1 · `mobile` 1 · `scripts/ai-golden` 1 · `scripts/blog-listen` 1 · `scripts/cdn` 1 · `scripts/cinema` 1 · `scripts/dict` 1 · `scripts/explain` 1 · `scripts/factory` 1 · `scripts/free-tier` 1 · `scripts/grammar` 1 · `scripts/jobs` 1 · `scripts/lesson` 1 · `scripts/lipsync` 1 · `scripts/media` 1 · `scripts/ota` 1 · `scripts/scriptbank` 1 · `scripts/sentence-audio` 1 · `scripts/sfx` 1 · `scripts/top1` 1 · `web/blog` 1 · `web/data` 1 · `web/fonts` 1 · `web/go` 1 · `workers/cronkick` 1 · `workers/dict` 1 · `workers/mail` 1 · `workers/push` 1
 
-## Mô-đun JS chính (104/3031, ngoài god nodes; phần còn lại trong json) – tên: export →nạp/import ←số nơi dùng
+## Mô-đun JS chính (104/3032, ngoài god nodes; phần còn lại trong json) – tên: export →nạp/import ←số nơi dùng
 - `functions/api/` _abuse.js: abuse,isAbusive,mask,links,riskyLinks… →- ←6 (_cm.js,_triage.js,class.js) · _ads.js: PLATS,PLACES,EVS,COH,CM… →- ←5 (_meta_capi.js,admin.js,ads-report.js) · _clip_logic.js: STATUS,SORTS,CTYPES,SECTIONS,TEXT_KEYS… →_taxonomy.js ←5 (_social_auto.js,_social_mgr.js,admin-clips.js) · _cpm.js: HIGH_CPM,PRIORITY_LANGS,CPM_W,tierOf,tierShare… →- ←5 (admin.js,hit.js,seo-visits.js) · _d1b.js: D1B_DEFAULT_DB,d1bMode,d1bReady,REST_TIMEOUT_MS,restDb… →- ←8 (_jobs.js,admin-shared.js,drive.js) · _distribution.js: SOCIAL_DAY_MAX,MAIN_DAY,PEAK_WINDOWS,peakOk,isMainLang… →- ←8 (_social_audit.js,_social_auto.js,_social_cover.js) · _first_comment.js: SITE,FC_MODE,FC_CODE,CODE_PLAT,FC_MAX… →- ←5 (_role_meta.js,_social_auto.js,_social_preview.js) · _human.js: HUMAN_HDR,TICKET_MS,DEV_RE,humanOn,siteverify… →- ←5 (ai.js,challenge.js,contact.js) · _install_links.js: INSTALL,liveChannels,trackUrl,shortUrl,ctaLabel… →_install_data.js ←9 (_role_meta.js,_social_mgr.js,build-landing.mjs) · _jobs_reg.js: REG →- ←5 (_d1guard.js,_jobs.js,push.js) · _keys.js: ALERT_MIN,MAIL_GAP,PROVIDERS,PROVIDER_IDS,cleanKey… →_aimix.js,_quota.js,_schema.js ←12 (_aichain.js,_meta_oauth.js,_meta_tokens.js) · _role_meta.js: SITE,PLATFORMS,fit,keywordOf,lessonUrl… →_first_comment.js,_install_links.js ←4 (_social_mgr.js,_social_preview.js,distribution.js) · _schema.js: once,_resetSchema →- ←16 (_keys.js,_meta_oauth.js,_quota.js) · _social_auto.js: AUTO_PLATS,AUTO_DEFAULT,PROVIDERS,POLICY,ownerPolicy… →_clip_logic.js,_distribution.js,_drive_state.js ←4 (social-auto.js,social.js,callback.js) · _social_mgr.js: STATES,PLAT,platOf,healthOf,contentKey… →_clip_logic.js,_distribution.js,_install_links.js ←4 (_social_auto.js,_social_preview.js,social.js) · admin-shorts.js: MANIFEST,okPath,signedPack,videoBytes,signed… →_body.js,_d1guard.js,_shorts_data.js ←7 (_social_auto.js,_social_mgr.js,admin-clips.js) · ai.js: gemFetch,geminiKeys,resetGeminiCache,isCooling,gemDiag… →_aichain.js,_aimix.js,_aitask.js ←3 (_social_mgr.js,admin.js,studio.js) · distribution.js: avatarUrl,AV_HOST,fetchAvatar,setupDist,clipOf… →_body.js,_clip_logic.js,_d1guard.js ←3 (_social_auto.js,social-auto.js,dryrun.mjs) · drive.js: isFootageRow,isBackupRow,isShortsRow,shortsCapacity,sha256Hex… →_backup.js,_body.js,_d1b.js ←9 (admin-shorts.js,capacity.js,callback.js) · hit.js: VD_EV,VO_KEYS,voRows,vmRows,aeReadable… →_ads.js,_body.js,_cpm.js ←7 (_retention.js,admin.js,[[path]].js) · report.js: STATUSES,CATS,AREAS,LIM,tid… →_abuse.js,_body.js,_d1b.js ←2 (report-shot.js,gate.mjs) · youtube.js: REDIRECT,SCOPE_UP,SCOPE_MANAGE,SCOPE,canManage… →_body.js,_d1guard.js,_d1limit.js ←4 (_social_auto.js,admin-clips.js,distribution.js)
 - `scripts/` build-blog.mjs: toApp,_LK_QZ_S →blog-check.mjs,lib.mjs,links.mjs ←1 (surfaces.mjs) · build-landing.mjs: storeHref,LANGS,copyOf,pageUrl,ROUTE_JS… →home.js,_geo.gen.js,_install_links.js ←3 (build-seo.mjs,build-stitch-css.mjs,content-registry.mjs) · build-lexicon.mjs →lib.mjs,img.mjs,ipa.mjs ←4 (content-score.mjs,publish-free.mjs,publish.mjs) · build-stitch-css.mjs: default,logical →chrome.js,build-landing.mjs,samples-ui.mjs ←2 (fmt-registry.mjs,pr-unconflict.mjs) · content-score.mjs →build-lexicon.mjs,bank-audit.mjs,grammar-map-check.mjs ←2 (merge.mjs,promote.mjs) · i18n-english.mjs: VI_ALL,has,isEnglishKey,englishSegments,missingSegments… →- ←6 (build.mjs,gen-i18n.mjs,i18n-qa.mjs) · pr-unconflict.mjs: TAKE_MAIN,LEGAL_PAGE,NATIVE_GEN,REGEN,UNION… →build-legal.mjs,build-stitch-css.mjs,build-tokens.mjs ←2 (autopilot.mjs,regen-conflicts.mjs) · world-scorecard.mjs: offlineNav,AXES,UXB,NOISE,parseTotal… →content.js,i18n-qa.mjs,floor-seen.mjs ←2 (score.mjs,duolingo-lh.mjs)
 - `scripts/blog-listen/` lib.mjs: REPO,PILOT,VOICE,CANDIDATE,voiceOf… →blog-listen.js ←4 (plan.mjs,prune.mjs,render.mjs)
@@ -143,7 +144,7 @@ Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.tests.filter
 - `web/` sw.js →ads.js,app.js,audio.js ←1 (world-scorecard.mjs)
 - `web/cpack/es-app/` day-ui.js: esDayMark,tlday,esday,frday,ptday… →dy-ar.js,dy-de.js,dy-en.js ←1 (bundles.js)
 - `web/cpack/mediation/` index.js →m01.js,m02.js,m03.js ←1 (bundles.js)
-- `web/cpack/speak/s/` airport-checkin.js →airport-checkin.ar.js,airport-checkin.de.js,airport-checkin.es.js ←1 (data.js)
+- `web/cpack/speak/s/` bank.js →bank.ar.js,bank.de.js,bank.es.js ←1 (data.js)
 - `web/js/` admin-chart.js: AdminChart →- ←6 (admin.html,admin-ads.js,admin-growth.js) · admin-sync.js: AdminSync →- ←6 (admin-accounts.js,admin-clips.js,admin-drive.js) · admin.js: AdminSk,AdminUI →admin-accounts.js,admin-ads.js,admin-backlinks.js ←11 (admin.html,admin-backlinks.js,admin-dist.js) · bundles.js →audio-index-1.js,audio-index-2.js,audio-index-3.js ←5 (shards.mjs,bundles.mjs,fmt-registry.mjs) · core.js →app.js ←9 (content-pack.mjs,gen-lesson.mjs,gen-sync.mjs) · game.js →app.js ←5 (game-rules.mjs,route-skel.mjs,web-ref.mjs) · grammar.js: grammar →ar.js,de.js,es.js ←4 (build-icons.mjs,seo-data.mjs,gen-learn.mjs) · roleplay.js: RP,rp,rpTry,roleplay →app.js,sync.js ←5 (client.mjs,gen-speak.mjs,bundles.js) · speaking.js: SPEAK_MORE,speakBank,speakMerge,cleanup,speaking →app.js ←6 (build-samples-en.mjs,build-samples.mjs,seo-data.mjs) · task1.js: TASK1_MORE,task1,cleanup →app.js,assist.js ←5 (build-samples-en.mjs,seo-data.mjs,gen-vocab.mjs) · ui.js →app.js,human.js ←9 (ipa-audit.mjs,gen-audio.mjs,gen-call.mjs) · ux1.js: Ux1,teacherImg,navOf,crumb,afterRoute… →app.js,league.js,common.js ←7 (build-stitch-css.mjs,app.js,bundles.js) · write.js: WRITE_MORE,WRITE_PROMPTS,cleanup,write →app.js,assist.js ←6 (build-samples-en.mjs,build-samples.mjs,seo-data.mjs)
 - `web/js/call/` lipsync.js: default →- ←7 (call_cues.mjs,cues_cli.mjs,drawn_frames.mjs)
 - `web/js/lib/` qr.js: LKQR →- ←5 (bundles.js,handoff.js,install-sheet.js)
