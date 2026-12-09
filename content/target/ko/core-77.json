@@ -31,7 +31,7 @@
         "ja": "変わる",
         "hi": "बदलना",
         "ar": "يتغير",
-        "ru": "изменять",
+        "ru": "изменяться",
         "tr": "değişmek"
       },
       "ex": {
@@ -67,7 +67,7 @@
         "es": "color negro",
         "pt": "cor preta",
         "fr": "couleur noire",
-        "de": "schwarze Farbe",
+        "de": "Schwarz",
         "id": "warna hitam",
         "th": "สีดำ",
         "zh": "黑色",
@@ -422,7 +422,7 @@
         "hi": "मिर्च",
         "ar": "فلفل حار",
         "ru": "перец чили",
-        "tr": "biber"
+        "tr": "acı biber"
       },
       "ex": {
         "ko": "찌개에 고추를 넣었어요.",
@@ -466,7 +466,7 @@
         "hi": "सरल",
         "ar": "بسيط",
         "ru": "простой",
-        "tr": "basit"
+        "tr": "sade"
       },
       "ex": {
         "ko": "그녀는 소박한 생활을 해요.",
@@ -590,7 +590,7 @@
         "de": "aufsteigen",
         "id": "naik",
         "th": "ขึ้น",
-        "zh": "上升",
+        "zh": "上去",
         "ja": "上がる",
         "ko": "올라가다",
         "hi": "ऊपर जाना",
@@ -675,9 +675,9 @@
         "pt": "faixa de cabeça",
         "fr": "bandeau",
         "de": "Stirnband",
-        "id": "bandana kepala",
-        "th": "ผ้าพันศีรษะ",
-        "zh": "头带",
+        "id": "bando",
+        "th": "ที่คาดผม",
+        "zh": "发带",
         "ja": "ヘッドバンド",
         "ko": "머리띠",
         "hi": "हेडबैंड",
@@ -930,19 +930,19 @@
       "gl": {
         "en": "by chance",
         "ko": "어쩌다",
-        "es": "intentar hacer",
-        "fr": "essayer de faire",
-        "de": "versuchen zu tun",
-        "pt": "tentar fazer",
+        "es": "por casualidad",
+        "fr": "par hasard",
+        "de": "zufällig",
+        "pt": "por acaso",
         "vi": "tình cờ, ngẫu nhiên",
-        "id": "mencoba melakukan",
-        "th": "พยายามทำ",
-        "zh": "试图做",
-        "ja": "しようとする",
-        "hi": "करने की कोशिश करना",
-        "ar": "يحاول أن يفعل",
-        "ru": "пытаться сделать",
-        "tr": "yapmaya çalışmak"
+        "id": "kebetulan",
+        "th": "บังเอิญ",
+        "zh": "偶然",
+        "ja": "たまたま",
+        "hi": "संयोग से",
+        "ar": "صدفة",
+        "ru": "случайно",
+        "tr": "tesadüfen"
       },
       "ex": {
         "ko": "어쩌다 그 사람을 만났어요.",
@@ -1019,16 +1019,16 @@
         "en": "tip-off, report",
         "es": "denuncia, pista",
         "pt": "denúncia, dica",
-        "fr": "rapport, indice",
+        "fr": "signalement, information",
         "de": "Meldung, Hinweis",
         "id": "laporan, petunjuk",
-        "th": "รายงาน, เคล็ดลับ",
-        "zh": "报告",
+        "th": "การแจ้งเบาะแส",
+        "zh": "举报",
         "ja": "通報",
         "ko": "제보",
         "hi": "रिपोर्ट",
-        "ar": "تقرير",
-        "ru": "сообщение",
+        "ar": "بلاغ",
+        "ru": "сигнал, наводка",
         "tr": "ihbar"
       },
       "ex": {
