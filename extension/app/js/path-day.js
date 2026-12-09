@@ -120,7 +120,7 @@
 .dp-unit .progress{width:84px;flex:none}.dp-stage>summary{list-style:none}.dp-stage>summary::-webkit-details-marker{display:none}.dp-unit .btn{min-height:40px}
 .node.skip span{background:var(--surface-2)}.node .dn{font-weight:800;font-size:1.15rem;color:var(--text)}.node.current .dn{color:#fff}.node.done .dn{color:#5b3a00}
 /* sao XP bước (Stitch dark: #10302f trên chip #1d2f33 → tương phản 1,0, icon tàng hình – visual-qa icon-invisible) → teal accent #2ba39a của chính bản tối */:root[data-theme=dark] .dayv2-steps span[class~="dk:text-[#10302f]"]{color:#2ba39a}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .dayv2-steps span[class~="dk:text-[#10302f]"]{color:#2ba39a}}
-.day-bar{display:flex;align-items:center;gap:.6rem;padding:.45rem .8rem;margin:0 0 .8rem;border-radius:999px;background:var(--surface-2);color:var(--text);text-decoration:none;font-weight:700;font-size:.9rem;min-height:44px}
+.day-bar:not(.day-chip){display:flex;align-items:center;gap:.6rem;padding:.45rem .8rem;margin:0 0 .8rem;border-radius:999px;background:var(--surface-2);color:var(--text);text-decoration:none;font-weight:700;font-size:.9rem;min-height:44px}
 .day-bar .progress{flex:1;height:8px}.day-steps{list-style:none;margin:1rem 0;padding:0;display:grid;gap:.5rem}
 .day-steps a{display:flex;gap:.7rem;align-items:center;min-height:56px;padding:.6rem .8rem;border:1px solid var(--line);border-radius:14px;color:var(--text);text-decoration:none;background:var(--surface)}
 .day-steps a.ok{border-color:var(--good)}.day-steps a.next{border:2px solid var(--primary);box-shadow:0 3px 0 color-mix(in srgb,var(--primary) 40%,transparent)}
@@ -270,13 +270,25 @@
   // Hàng "Ngày n · a/b" nằm trên main nên bị đầu trang dính che (audit 6/12 "Day 1 · 1/6" bị che ở Từ của tôi/Thống kê/Lỗi sai): trang có thanh hub → nhập thành chip của hàng chip
   // (chip, không thêm hàng); trang Stitch có đầu trang cố định (đã đủ 4 viên số) → đưa hàng xuống dưới phần đệm đầu trang của main. Hợp nhất với .topbar cũ: việc U3 (docs/plans/top1-master-plan.md).
   function place(view) {
-    const row = view.querySelector('.day-bar'); if (!row) return;
+    const row = view.querySelector('.day-bar:not(.day-chip)'); if (!row) return;
     const r2 = view.querySelector('.hb-r2');
     if (r2 && !r2.querySelector('.day-chip')) { // chip thứ 5 của hàng chip hub (không thêm hàng)
       const a = document.createElement('a'), lab = row.dataset.lab;
       a.className = 'hb-c day-chip'; a.href = row.getAttribute('href'); a.setAttribute('aria-label', (lab ? lab + ' · ' : '') + t('Ngày {n}', { n: row.dataset.n }));
       a.innerHTML = '<span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg><b></b></span>'; a.querySelector('b').textContent = row.dataset.ok + '/' + row.dataset.of;
       r2.appendChild(a); row.remove(); return;
+    }
+    const ts = document.querySelector('.topbar .top-stats'), eb = view.querySelector('.lk-exitbar');
+    const tsOn = ts && ts.offsetParent && getComputedStyle(ts).visibility !== 'hidden' && !document.body.classList.contains('focus'); // màn tập trung: thanh trên ẩn bằng visibility (offsetParent vẫn có)
+    const host = tsOn ? ts : eb;
+    if (host) { // MỘT thanh: chip vào thanh trên (hoặc thanh thoát bài), bỏ hàng riêng ~60 px
+      if (!host.querySelector('.day-chip')) {
+        const c = document.createElement('a'), lab = row.dataset.lab; c.className = 'pill day-chip day-bar'; /* day-bar: móc cho test/đọc màn hình – thanh tiến độ buổi học nay là chip trong thanh trên/thanh thoát */ c.href = row.getAttribute('href'); c.style.minHeight = '44px'; c.style.display = 'inline-flex'; c.style.alignItems = 'center'; // vùng chạm ≥44
+        c.setAttribute('aria-label', (lab ? lab + ' · ' : '') + t('Ngày {n}', { n: row.dataset.n }));
+        c.innerHTML = '<svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg><span></span>'; c.lastChild.textContent = row.dataset.ok + '/' + row.dataset.of;
+        if (host === ts) { ts.insertBefore(c, ts.querySelector('#streakPill') || ts.firstChild); if (App.onCleanup) App.onCleanup(() => c.remove()); } else { c.style.marginInlineStart = 'auto'; host.appendChild(c); }
+      }
+      row.remove(); return;
     }
     const hd = document.querySelector('header.fixed'), mn = view.querySelector('main');
     if (hd && mn && !mn.contains(row)) { row.style.margin = '0 var(--sp-4) var(--sp-2)'; mn.prepend(row); }
