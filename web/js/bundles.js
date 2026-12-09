@@ -91,6 +91,7 @@
     badges: ['cpack/badges/svg.js'], // 🏅 15 huy hiệu SVG phẳng (LKBadge.svg) – kết bài, chuỗi ngày, lên chặng
     streak: ['js/streak-ui.js'],
     ret: ['js/i18n/en/ret.js', 'js/retention.js'],
+    tlines: ['js/i18n/en/tlines.js', 'cpack/teach/lines/lines.js'], // 💬 câu giáo viên theo ngữ cảnh (D10, cờ tmem; teacher-mood.js say)
     // 📖 trang Từ điển #/dict (tách khỏi app.js 01/11)
     dictp: ['js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'js/st/v2/dict.js', 'js/dict-page.js'],
     statsp: ['js/stats-page.js'],
