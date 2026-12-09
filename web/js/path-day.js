@@ -277,7 +277,7 @@
     const r2 = view.querySelector('.hb-r2');
     if (r2 && !r2.querySelector('.day-chip')) { // chip thứ 5 của hàng chip hub (không thêm hàng)
       const a = document.createElement('a'), lab = row.dataset.lab;
-      a.className = 'hb-c day-chip'; a.href = row.getAttribute('href'); a.setAttribute('aria-label', (lab ? lab + ' · ' : '') + t('Ngày {n}', { n: row.dataset.n }));
+      a.className = 'hb-c day-chip day-bar'; a.href = row.getAttribute('href'); a.setAttribute('aria-label', (lab ? lab + ' · ' : '') + t('Ngày {n}', { n: row.dataset.n }));
       a.innerHTML = '<span><svg class="i" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg><b></b></span>'; a.querySelector('b').textContent = row.dataset.ok + '/' + row.dataset.of;
       r2.appendChild(a); row.remove(); return;
     }
