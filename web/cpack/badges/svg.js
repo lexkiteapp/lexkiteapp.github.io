@@ -20,7 +20,7 @@
     welcome_back: `<circle cx="60" cy="62" r="14" ${G}/><path d="M60 36v8M60 80v8M34 62h8M78 62h8M42 44l6 6M72 74l6 6M78 44l-6 6M48 74l-6 6" ${G}/>`,
   };
   const GOLD = { streak_start: 1, streak_milestone: 1, xp_gain: 1, perfect_lesson: 1, retry_gentle: 1, level_up: 1, new_badge: 1, weekly_goal: 1, speaking_success: 1, review_complete: 1, world_unlock: 1, welcome_back: 1 };
-  const still = () => { try { return matchMedia('(prefers-reduced-motion:reduce)').matches || !!(navigator.connection && navigator.connection.saveData); } catch (e) { return false; } };
+  const still = () => { try { return matchMedia('(prefers-reduced-motion:reduce)').matches || !!(navigator.connection && navigator.connection.saveData) || navigator.deviceMemory <= 2 || navigator.hardwareConcurrency <= 2; } catch (e) { return false; } };
   const css = () => {
     if (document.getElementById('lkBdCss')) return; const s = document.createElement('style'); s.id = 'lkBdCss';
     s.textContent = '.lkbd{--bd-ring:#FFDCBC;--bd-sh:#E5DACB;display:block;overflow:visible}[data-theme=dark] .lkbd{--bd-ring:#33463F;--bd-sh:#04090A}'
@@ -32,7 +32,7 @@
   };
   const svg = (id, o) => {
     o = o || {}; const ic = I[id]; if (!ic) return ''; css();
-    const n = o.size || 96, c = (o.tone || (GOLD[id] ? 'gold' : 'teal')) === 'gold' ? ['#f59e0b', '#b45309'] : ['#136b66', '#00514d'], a = o.label ? `role="img" aria-label="${String(o.label).replace(/[&<>"]/g, ch => '&#' + ch.charCodeAt(0) + ';')}"` : 'aria-hidden="true" focusable="false"';
+    const n = Math.max(16, Math.min(256, +o.size || 96)), c = (o.tone || (GOLD[id] ? 'gold' : 'teal')) === 'gold' ? ['#f59e0b', '#b45309'] : ['#136b66', '#00514d'], a = o.label ? `role="img" aria-label="${String(o.label).replace(/[&<>"]/g, ch => '&#' + ch.charCodeAt(0) + ';')}"` : 'aria-hidden="true" focusable="false"';
     return `<svg viewBox="0 0 120 120" width="${n}" height="${n}" class="lkbd${still() ? '' : ' lkbd-a'}" data-bd="${id}" ${a}><circle class="sh" cx="60" cy="64" r="52"/><circle class="bg" cx="60" cy="60" r="52"/><circle class="rg" cx="60" cy="60" r="52"/><circle cx="60" cy="60" r="42" fill="${c[0]}"/><path d="M18 60a42 42 0 0 1 84 0z" fill="#fff" opacity=".08"/><circle cx="60" cy="60" r="42" fill="none" stroke="${c[1]}" stroke-width="3"/><g class="ic">${ic}</g></svg>`;
   };
   g.LKBadge = { svg, ids: Object.keys(I), put: (el, id, o) => { if (el) el.innerHTML = svg(id, o); return el; } };
