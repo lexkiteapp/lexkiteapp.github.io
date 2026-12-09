@@ -2,16 +2,16 @@
 
 Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipeline/score.budget.json` · kế hoạch `docs/CONTENT-WORLD-PLAN.md` §3.5. Điểm = độ phủ so với chuẩn × tỉ lệ qua cổng.
 
-**Tổng: 92 / 100**
+**Tổng: 92.1 / 100**
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
 | Kho từ | **85** | 85 | 85% | 100% | 0 |
-| Ngữ pháp | **86.1** | 86.1 | 86.1% | 100% | 0 |
+| Ngữ pháp | **86.4** | 86.1 | 86.4% | 100% | 0 |
 | Giao tiếp | **100** | 100 | 100% | 100% | 0 |
 | 4 kỹ năng | **99.8** | 99.8 | 99.8% | 100% | 0 |
 | Đề thi | **100** | 100 | 100% | 100% | 0 |
-| Chất lượng đề | **96.6** | 96.6 | 96.6% | 100% | 0 |
+| Chất lượng đề | **96.7** | 96.6 | 96.7% | 100% | 0 |
 | Khung Can-do | **82.9** | 82.9 | 82.9% | 100% | 0 |
 | Dễ học – dễ nhớ | **94.5** | 94.5 | 94.5% | 100% | 0 |
 | i18n | **83.2** | 83.2 | 83.2% | 100% | 0 |
@@ -54,7 +54,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | bài B2 | 27 / 27 | 100% | 8 |
 | bài C1 | 15 / 15 | 100% | 8 |
 | bài C2 (chưa làm) | 10 / 10 | 100% | 8 |
-| trắc nghiệm | 2072 / 3000 | 69% | 20 |
+| trắc nghiệm | 2107 / 3000 | 70% | 20 |
 | tự luận | 2075 / 3000 | 69% | 20 |
 | kho điểm ngữ pháp | 300 / 300 | 100% | 12 |
 | điểm đã có bài đúng cấp | 221 / 300 | 74% | 12 |
@@ -117,7 +117,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | đáp án cân bằng vị trí (lệch ≤ 3 %) | 100 / 100 | 100% | 15 |
 | đáp án đúng không lộ qua độ dài (≤ 10 %) | 100 / 100 | 100% | 20 |
 | lời giải riêng từng câu (rập khuôn ≤ 2 %) | 96.2 / 100 | 96% | 15 |
-| không trùng câu / đáp án nhiễu trùng | 94.6 / 100 | 95% | 15 |
+| không trùng câu / đáp án nhiễu trùng | 94.5 / 100 | 95% | 15 |
 | qua giám khảo LLM (mẫu ≥ 1.500) (chưa làm) | 94.4 / 100 | 94% | 35 |
 
 ## Khung Can-do

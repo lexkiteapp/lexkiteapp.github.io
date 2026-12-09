@@ -277,6 +277,374 @@
     }
    }
   ],
+  "conditionals-nuance-c2": [
+   {
+    "q": "If you ___ wait here for just a moment, I will inform the director of your arrival.",
+    "options": [
+     "would",
+     "might",
+     "should have",
+     "were to have"
+    ],
+    "answer": 0,
+    "explain": "Trong văn phong trang trọng, 'would' được dùng trong mệnh đề 'if' để diễn đạt lời yêu cầu lịch sự.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   },
+   {
+    "q": "___ to his own devices, the child would spend the entire day playing computer games.",
+    "options": [
+     "Leaving",
+     "Left",
+     "To leave",
+     "Having left"
+    ],
+    "answer": 1,
+    "explain": "Phân từ quá khứ 'Left to his own devices' đóng vai trò điều kiện ngụ ý (rút gọn từ 'If he were left...').",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   },
+   {
+    "q": "One more outburst like that, ___ you will be asked to leave the courtroom immediately.",
+    "options": [
+     "or",
+     "unless",
+     "and",
+     "otherwise"
+    ],
+    "answer": 2,
+    "explain": "Cấu trúc '[Danh từ/Cụm từ] + and + mệnh đề' được dùng để diễn đạt điều kiện mang tính cảnh báo hoặc hệ quả chắc chắn.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   },
+   {
+    "q": "If by any chance you ___ run into Marcus at the conference, please give him my regards.",
+    "options": [
+     "happen to",
+     "are to",
+     "will",
+     "ought to"
+    ],
+    "answer": 0,
+    "explain": "Cụm 'happen to' trong mệnh đề điều kiện nhấn mạnh khả năng sự việc xảy ra là rất tình cờ, ngẫu nhiên.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   },
+   {
+    "q": "___ the severe lack of resources, the research team still managed to complete the study.",
+    "options": [
+     "Supposing",
+     "Provided",
+     "Given",
+     "Conditioned"
+    ],
+    "answer": 2,
+    "explain": "'Given' được dùng như một giới từ chỉ điều kiện hoàn cảnh thực tế ('xét đến / căn cứ vào').",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   }
+  ],
+  "do-does-a1": [
+   {
+    "q": "My sister ___ drink coffee in the evening.",
+    "options": [
+     "don't",
+     "isn't",
+     "doesn't",
+     "aren't"
+    ],
+    "answer": 2,
+    "explain": "Chủ ngữ số ít 'My sister' đi với trợ động từ phủ định 'doesn't' trong thì hiện tại đơn.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   },
+   {
+    "q": "___ your parents work on Saturdays?",
+    "options": [
+     "Do",
+     "Does",
+     "Are",
+     "Is"
+    ],
+    "answer": 0,
+    "explain": "Chủ ngữ 'your parents' là danh từ số nhiều nên dùng trợ động từ 'Do' cho câu hỏi hiện tại đơn.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   },
+   {
+    "q": "Does your father ___ French at the local school?",
+    "options": [
+     "teaches",
+     "teach",
+     "to teach",
+     "teaching"
+    ],
+    "answer": 1,
+    "explain": "Sau trợ động từ 'Does' trong câu hỏi nghi vấn, động từ chính luôn ở dạng nguyên mẫu không 'to'.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   },
+   {
+    "q": "\"Does Tom like spicy food?\" \"No, he ___.\"",
+    "options": [
+     "don't",
+     "isn't",
+     "doesn't",
+     "not"
+    ],
+    "answer": 2,
+    "explain": "Câu trả lời ngắn phủ định cho câu hỏi bắt đầu bằng 'Does he...?' là 'No, he doesn't'.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   },
+   {
+    "q": "We ___ watch television very often during the week.",
+    "options": [
+     "aren't",
+     "doesn't",
+     "not",
+     "don't"
+    ],
+    "answer": 3,
+    "explain": "Chủ ngữ ngôi thứ nhất số nhiều 'We' đi với trợ động từ phủ định 'don't' trong thì hiện tại đơn.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   }
+  ],
+  "information-packaging-c2": [
+   {
+    "q": "___ shocked the public most was the sheer hypocrisy of the politicians involved.",
+    "options": [
+     "That",
+     "Which",
+     "What",
+     "It"
+    ],
+    "answer": 2,
+    "explain": "Cấu trúc câu chẻ wh-cleft bắt đầu bằng 'What' làm chủ ngữ để nhấn mạnh thành phần thông tin mới đứng sau.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   },
+   {
+    "q": "It is widely believed ___ the newly appointed CEO will restructure the entire organization.",
+    "options": [
+     "that",
+     "what",
+     "how",
+     "whether"
+    ],
+    "answer": 0,
+    "explain": "Cấu trúc ngoại vị (it-extraposition) chuyển mệnh đề danh từ 'that...' về cuối câu để tạo nhịp điệu end-weight cân đối.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   },
+   {
+    "q": "A generous research grant is ___ the department desperately needs to proceed.",
+    "options": [
+     "that",
+     "what",
+     "which",
+     "it"
+    ],
+    "answer": 1,
+    "explain": "Câu chẻ đảo (reversed wh-cleft) dùng 'what' dẫn mệnh đề vị ngữ để dồn thông tin trọng tâm.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   },
+   {
+    "q": "It was precisely because of her profound dedication ___ the community chose her as their representative.",
+    "options": [
+     "which",
+     "whom",
+     "that",
+     "whose"
+    ],
+    "answer": 2,
+    "explain": "Cấu trúc câu chẻ nhấn mạnh 'It is/was + cụm từ + that' dùng liên từ 'that' bất kể thành phần được nhấn mạnh là gì.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   },
+   {
+    "q": "The committee made it clear ___ no further extensions would be granted under any circumstances.",
+    "options": [
+     "if",
+     "that",
+     "whether",
+     "what"
+    ],
+    "answer": 1,
+    "explain": "'Make it clear that...' là cấu trúc ngoại vị tân ngữ giả ('it'), đưa mệnh đề 'that' chứa nhiều thông tin nặng về cuối câu.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   }
+  ],
+  "nominal-style-c2": [
+   {
+    "q": "The committee's unexpected ___ of the funding proposal triggered widespread criticism among faculty members.",
+    "options": [
+     "rejection",
+     "rejecting",
+     "rejected",
+     "reject"
+    ],
+    "answer": 0,
+    "explain": "Trong phong cách danh từ hóa (nominal style), danh từ 'rejection' được dùng kết hợp với sở hữu cách để nén mệnh đề hành động thành cụm danh từ trang trọng.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   },
+   {
+    "q": "A thorough investigation was launched immediately; the final conclusions, however, ___ until all witnesses had testified.",
+    "options": [
+     "were not disclosed",
+     "did not disclose",
+     "not being disclosed",
+     "had not disclosed"
+    ],
+    "answer": 0,
+    "explain": "Thể bị động 'were not disclosed' được dùng để duy trì mạch thông tin tập trung vào tân ngữ 'the final conclusions' và lược bỏ tác nhân không cần thiết.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   },
+   {
+    "q": "Public outrage intensified following the sudden ___ of essential medical supplies across regional hospitals.",
+    "options": [
+     "shorten",
+     "shortly",
+     "shortage",
+     "shortened"
+    ],
+    "answer": 2,
+    "explain": "Danh từ 'shortage' biến ý tưởng miêu tả 'supplies are short' thành một cụm danh từ cô đọng, phù hợp với văn phong học thuật C2.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   },
+   {
+    "q": "The unprecedented ___ of greenhouse gas emissions remains the central focus of the new environmental treaty.",
+    "options": [
+     "curtailed",
+     "curtailing",
+     "curtailment",
+     "curtail"
+    ],
+    "answer": 2,
+    "explain": "'Curtailment' là danh từ phái sinh mang tính trang trọng cao, thay thế cho mệnh đề hành động để tạo nên cấu trúc danh từ nén (nominalization).",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   },
+   {
+    "q": "Several minor anomalies were identified during the audit, but full responsibility ___ by the senior management board.",
+    "options": [
+     "has assumed",
+     "was assumed",
+     "assuming",
+     "assumes"
+    ],
+    "answer": 1,
+    "explain": "Cấu trúc bị động 'was assumed by...' giúp đưa thông tin tác nhân mới (senior management board) về cuối câu theo nguyên tắc thông tin mới (end-weight).",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 5
+     }
+    }
+   }
+  ],
   "question-tags-short-answers": [
    {
     "q": "You have finished your report ___?",
@@ -369,6 +737,98 @@
     }
    }
   ],
+  "reference-substitution": [
+   {
+    "q": "Local residents demanded a reduction in traffic noise, and the city council agreed to ___ within six months.",
+    "options": [
+     "do so",
+     "do that",
+     "make it",
+     "take such"
+    ],
+    "answer": 0,
+    "explain": "Cụm 'do so' được dùng để thay thế cho một hành động đã được nhắc đến trước đó ('reduce traffic noise') nhằm tránh lặp lại cụm động từ.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 4
+     }
+    }
+   },
+   {
+    "q": "The company launched an aggressive marketing campaign, and ___ measures quickly boosted total revenue.",
+    "options": [
+     "so",
+     "such",
+     "that",
+     "the same"
+    ],
+    "answer": 1,
+    "explain": "'Such' kết hợp với danh từ số nhiều ('such measures') mang nghĩa 'những biện pháp như vậy', dùng để liên kết với ý đã nêu ở câu trước.",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 4
+     }
+    }
+   },
+   {
+    "q": "Applicants can submit their documents online, but ___ who prefer paper forms may visit the office.",
+    "options": [
+     "this",
+     "that",
+     "those",
+     "them"
+    ],
+    "answer": 2,
+    "explain": "Đại từ 'those' được dùng thay cho danh từ số nhiều chỉ người ('applicants') khi đi kèm mệnh đề quan hệ theo sau ('who prefer...').",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 4
+     }
+    }
+   },
+   {
+    "q": "Renewable energy and fossil fuels were discussed; ___ produces fewer emissions, while the latter is still cheaper.",
+    "options": [
+     "the former",
+     "the one",
+     "the earlier",
+     "the previous"
+    ],
+    "answer": 0,
+    "explain": "'The former' được dùng để chỉ đối tượng thứ nhất trong hai đối tượng vừa được nhắc đến (ở đây là 'renewable energy').",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 4
+     }
+    }
+   },
+   {
+    "q": "Older monitors consume too much electricity, so the firm replaced them with modern ___.",
+    "options": [
+     "one",
+     "ones",
+     "those",
+     "them"
+    ],
+    "answer": 1,
+    "explain": "Đại từ thay thế 'ones' được dùng để thay cho danh từ số nhiều đếm được đã nhắc trước đó ('monitors') sau một tính từ ('modern').",
+    "qa": {
+     "gen": "gemini-3.8-flash",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 4
+     }
+    }
+   }
+  ],
   "sentence-types": [
    {
     "q": "I finished my work, ___ I went home.",
@@ -456,6 +916,190 @@
      "gen": "openai/gpt-oss-120b",
      "j": {
       "qwen:qwen/qwen3.8-27b": 4,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 4
+     }
+    }
+   }
+  ],
+  "stative-dynamic": [
+   {
+    "q": "I ___ the answer.",
+    "options": [
+     "know",
+     "knowing",
+     "knew",
+     "knows"
+    ],
+    "answer": 0,
+    "explain": "Động từ trạng thái \"know\" không dùng dạng tiếp diễn, dùng dạng nguyên thể hiện tại đơn.",
+    "qa": {
+     "gen": "@cf/openai/gpt-oss-120b",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 4
+     }
+    }
+   },
+   {
+    "q": "She ___ chocolate.",
+    "options": [
+     "loving",
+     "love",
+     "loves",
+     "loved"
+    ],
+    "answer": 2,
+    "explain": "\"Love\" ở đây là trạng thái sở thích, dùng dạng hiện tại đơn \"loves\" cho ngôi thứ ba số ít.",
+    "qa": {
+     "gen": "@cf/openai/gpt-oss-120b",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 4
+     }
+    }
+   },
+   {
+    "q": "I ___ he is right.",
+    "options": [
+     "believe",
+     "believing",
+     "believed",
+     "am believing"
+    ],
+    "answer": 0,
+    "explain": "\"Believe\" là động từ trạng thái, không dùng dạng \"am believing\".",
+    "qa": {
+     "gen": "@cf/openai/gpt-oss-120b",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 4
+     }
+    }
+   },
+   {
+    "q": "The soup ___ delicious.",
+    "options": [
+     "taste",
+     "tasting",
+     "tastes",
+     "is tasting"
+    ],
+    "answer": 2,
+    "explain": "Cảm giác vị là trạng thái, dùng dạng hiện tại đơn \"tastes\" chứ không dùng \"is tasting\".",
+    "qa": {
+     "gen": "@cf/openai/gpt-oss-120b",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 4
+     }
+    }
+   },
+   {
+    "q": "She ___ a car.",
+    "options": [
+     "owns",
+     "owning",
+     "owned",
+     "is owning"
+    ],
+    "answer": 0,
+    "explain": "\"Own\" là động từ trạng thái, không dùng dạng tiếp diễn; dùng \"owns\" cho ngôi thứ ba số ít.",
+    "qa": {
+     "gen": "@cf/openai/gpt-oss-120b",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 4
+     }
+    }
+   }
+  ],
+  "wh-questions-a1": [
+   {
+    "q": "___ do you live?",
+    "options": [
+     "Where",
+     "What",
+     "When",
+     "Who"
+    ],
+    "answer": 0,
+    "explain": "Đặt \"where\" lên đầu câu để hỏi địa điểm, sau đó là trợ động từ \"do\" và chủ ngữ.",
+    "qa": {
+     "gen": "@cf/openai/gpt-oss-120b",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 4
+     }
+    }
+   },
+   {
+    "q": "___ is your birthday?",
+    "options": [
+     "What",
+     "When",
+     "Why",
+     "How"
+    ],
+    "answer": 1,
+    "explain": "Để hỏi thời gian, dùng \"when\" ở vị trí đầu câu, sau đó là động từ \"is\".",
+    "qa": {
+     "gen": "@cf/openai/gpt-oss-120b",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 4
+     }
+    }
+   },
+   {
+    "q": "___ did you buy this book?",
+    "options": [
+     "Who",
+     "What",
+     "Why",
+     "How"
+    ],
+    "answer": 2,
+    "explain": "\"Why\" đặt trước trợ động từ \"did\" để hỏi lý do mua sách.",
+    "qa": {
+     "gen": "@cf/openai/gpt-oss-120b",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 4
+     }
+    }
+   },
+   {
+    "q": "___ apples do you need?",
+    "options": [
+     "How",
+     "How many",
+     "How much",
+     "What"
+    ],
+    "answer": 1,
+    "explain": "Với danh từ đếm được, dùng \"how many\" trước danh từ để hỏi số lượng.",
+    "qa": {
+     "gen": "@cf/openai/gpt-oss-120b",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
+      "llama:llama-3.3-70b-instruct-fp8-fast": 4
+     }
+    }
+   },
+   {
+    "q": "___ do you go to school?",
+    "options": [
+     "Why",
+     "When",
+     "How",
+     "What"
+    ],
+    "answer": 2,
+    "explain": "\"How\" hỏi cách thức, đặt trước trợ động từ \"do\" và sau là chủ ngữ.",
+    "qa": {
+     "gen": "@cf/openai/gpt-oss-120b",
+     "j": {
+      "gpt-oss:gpt-oss-120b": 5,
       "llama:llama-3.3-70b-instruct-fp8-fast": 4
      }
     }
