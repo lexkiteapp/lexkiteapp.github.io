@@ -85,5 +85,10 @@
 "Đã đạt mục tiêu hôm nay":"毎日の目標を達成しました",
 "Đêm":"夜",
 "Đóng băng giữ chuỗi":"連続記録を保護",
+"Tuần này {a}/5 ngày":"今週：5日中{a}日",
+"Chuỗi tuần: {n}":"週の連続記録：{n}",
+"Tuần này đã đạt mục tiêu 5/7 ngày!":"今週の5日間の目標を達成しました！",
+"Không sao cả! Một bài nhỏ là bạn đã trở lại nhịp học rồi.":"大丈夫です！短いレッスンを1つやれば、リズムが戻ります。",
+"Bắt đầu một bài nhỏ":"短いレッスンを始める",
 });
 })(typeof self !== 'undefined' ? self : this);

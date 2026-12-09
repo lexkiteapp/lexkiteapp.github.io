@@ -85,5 +85,10 @@
 "Đã đạt mục tiêu hôm nay":"Sasaran harian tercapai",
 "Đêm":"Malam",
 "Đóng băng giữ chuỗi":"Runtutan dilindungi",
+"Tuần này {a}/5 ngày":"Minggu ini: {a} dari 5 hari",
+"Chuỗi tuần: {n}":"Rangkaian mingguan: {n}",
+"Tuần này đã đạt mục tiêu 5/7 ngày!":"Kamu mencapai target 5 hari minggu ini!",
+"Không sao cả! Một bài nhỏ là bạn đã trở lại nhịp học rồi.":"Tidak apa-apa! Satu pelajaran singkat dan kamu kembali ke ritme belajar.",
+"Bắt đầu một bài nhỏ":"Mulai satu pelajaran singkat",
 });
 })(typeof self !== 'undefined' ? self : this);

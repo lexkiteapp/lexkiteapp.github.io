@@ -85,5 +85,10 @@
 "Đã đạt mục tiêu hôm nay":"Günlük hedefe ulaşıldı",
 "Đêm":"Gece",
 "Đóng băng giữ chuỗi":"Seri korundu",
+"Tuần này {a}/5 ngày":"Bu hafta: 5 günün {a} günü",
+"Chuỗi tuần: {n}":"Haftalık seri: {n}",
+"Tuần này đã đạt mục tiêu 5/7 ngày!":"Bu haftaki 5 günlük hedefe ulaştın!",
+"Không sao cả! Một bài nhỏ là bạn đã trở lại nhịp học rồi.":"Sorun değil! Küçük bir ders ve yeniden ritmine kavuşursun.",
+"Bắt đầu một bài nhỏ":"Kısa bir derse başla",
 });
 })(typeof self !== 'undefined' ? self : this);

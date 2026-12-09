@@ -85,5 +85,10 @@
 "Đã đạt mục tiêu hôm nay":"Objectif quotidien atteint",
 "Đêm":"Nuit",
 "Đóng băng giữ chuỗi":"Série protégée",
+"Tuần này {a}/5 ngày":"Cette semaine : {a} jours sur 5",
+"Chuỗi tuần: {n}":"Série hebdomadaire : {n}",
+"Tuần này đã đạt mục tiêu 5/7 ngày!":"Vous avez atteint l'objectif de 5 jours cette semaine !",
+"Không sao cả! Một bài nhỏ là bạn đã trở lại nhịp học rồi.":"Pas de souci ! Une petite leçon et vous retrouvez votre rythme.",
+"Bắt đầu một bài nhỏ":"Commencer une courte leçon",
 });
 })(typeof self !== 'undefined' ? self : this);

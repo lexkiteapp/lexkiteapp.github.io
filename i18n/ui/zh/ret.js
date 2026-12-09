@@ -85,5 +85,10 @@
 "Đã đạt mục tiêu hôm nay":"每日目标达成",
 "Đêm":"夜空",
 "Đóng băng giữ chuỗi":"连胜已被冻结保护",
+"Tuần này {a}/5 ngày":"本周：{a}/5 天",
+"Chuỗi tuần: {n}":"每周连续：{n}",
+"Tuần này đã đạt mục tiêu 5/7 ngày!":"你已达成本周 5 天的目标！",
+"Không sao cả! Một bài nhỏ là bạn đã trở lại nhịp học rồi.":"没关系！学一节小课，就能找回学习节奏。",
+"Bắt đầu một bài nhỏ":"开始一节小课",
 });
 })(typeof self !== 'undefined' ? self : this);
