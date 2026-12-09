@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import assert from 'node:assert';
 import { parseBundles } from '../lib/bundles.mjs';
+import { appSrc } from './lib/app-src.mjs';
 
 /** Đăng ký gói (js/bundles.js, chạy như trình duyệt: giữ cả tên ghép bằng ...map()) → object thật. Bản add-on: áp thêm EXT_NO của app.js như lúc chạy (manifest()). */
 export function bundlesOf(appSrc, bundlesSrc, isExtension) {
@@ -18,7 +19,7 @@ const missing = [];
 for (const [name, files] of Object.entries(B)) for (const f of files) if (!fs.existsSync(`extension/app/${f.split('?')[0]}`)) missing.push(`${name}: ${f}`);
 assert.deepStrictEqual(missing, [], 'gói lười trỏ tới file không có trong add-on (build-extension.sh loại) → cho nhánh Store.isExtension trả [] hoặc đừng loại file:\n' + missing.join('\n'));
 // Bản web vẫn phải nạp klocal: chặn cách sửa sai là bỏ tính năng khỏi web
-assert.deepStrictEqual(bundlesOf(fs.readFileSync('web/js/app.js', 'utf8'), fs.readFileSync('web/js/bundles.js', 'utf8'), false).klocal, ['js/klocal.js'], 'web vẫn nạp Kokoro trên máy');
+assert.deepStrictEqual(bundlesOf(appSrc(), fs.readFileSync('web/js/bundles.js', 'utf8'), false).klocal, ['js/klocal.js'], 'web vẫn nạp Kokoro trên máy');
 console.log(`✓ ext-bundles: ${Object.keys(B).length} gói, mọi file có trong extension/app`);
 // Add-on ngang web cho pt: gói ngữ pháp/phát âm/đề luyện có trong extension/app/packs/tl/pt và không bị EXT_NO tắt
 for (const n of ['ptpr', 'ptpx', 'ptday', 'callpt']) assert.ok(B[n] && B[n].length && B[n].every(f => fs.existsSync(`extension/app/${f}`)), `add-on có gói ${n} (web/packs/tl/pt)`);

@@ -14,6 +14,7 @@ import { execFileSync } from 'child_process';
 import { cpackBytes, cpackFiles, cpackCeiling, readFloor, noteExtra, ALLOWANCE } from '../lib/cpack-floor.mjs';
 import { lowHeadroom, TOTALJS_MAX_FREE_B } from '../lib/headroom.mjs';
 import { learnerBytes } from '../lib/js-budget.mjs'; // byte người học tải: bỏ mã chỉ quản trị + nguồn dựng en.js (đã gộp vào en.js)
+import { appSrc } from './lib/app-src.mjs';
 const B = 'scripts/test/budget.json', budget = JSON.parse(fs.readFileSync(B, 'utf8'));
 const gz = f => gzSize(fs.readFileSync(f)), kb = n => (n / 1024).toFixed(0) + ' KB';
 const errs = [];
@@ -47,7 +48,7 @@ if (LB.total > budget.totalAll) errs.push(`Tổng cả kho web/js ${LB.total} B 
 const SLACK = 200 * 1024;
 if (budget.totalJs - total >= SLACK) errs.push(`Tổng web/js ${total} B thấp hơn trần ${budget.totalJs} B ≥ 200 KB – hạ "totalJs" trong ${B} về ≤ ${total + 50000} (trần chỉ đi xuống)`);
 // 3c) Tải lần đầu theo route (người dùng thật, gzip chuẩn): JS gói + CSS gói (web/js/bundles.js + app.js BCSS) không vượt mốc main – chỉ số chính, tổng trên đĩa là phụ
-const APP = fs.readFileSync('web/js/app.js', 'utf8');
+const APP = appSrc();
 const BUNDLES = readBundles(); // đăng ký gói tải lười: web/js/bundles.js (ngoài khung)
 const list = (obj, k) => { if (obj === 'BUNDLES') return BUNDLES[k] || null; const m = APP.match(new RegExp(`\\b${obj} = \\{[\\s\\S]*?\\b${k}: *(\\[[^\\]]*\\])`)); return m ? [...m[1].matchAll(/'([^']+)'/g)].map(x => x[1]) : null; };
 const routes = [];
