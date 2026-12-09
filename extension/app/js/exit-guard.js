@@ -56,6 +56,7 @@
     b.className = 'study-top lk-exitbar';
     b.innerHTML = `<button type="button" class="icon-btn lk-exit-x" data-exit aria-label="${t('Thoát bài học')}">${g.UI && UI.icon ? UI.icon('x') : '✕'}</button><div class="progress" aria-hidden="true"><i style="width:0%"></i></div><button type="button" id="lkTheme" class="icon-btn lk-exit-x" aria-label="${t('Đổi giao diện sáng/tối')}"><span class="material-symbols-outlined">light_mode</span></button>`; /* desktop: header mẫu bị ẩn → thanh thoát thay header, mang nút sáng/tối (hành vi gắn ở app.js focusTheme) */
     v.prepend(b);
+    if (g.PathDay && g.PathDay.place) g.PathDay.place(v); // chip "Ngày n" nhập vào thanh này (không thêm hàng)
     return b;
   }
   const syncBar = () => { if (!bar || !bar.isConnected) return; const p = progressOf(view()), i = bar.querySelector('.progress i'); if (i) i.style.width = Math.round((p || 0) * 100) + '%'; bar.querySelector('.progress').hidden = p == null; };
