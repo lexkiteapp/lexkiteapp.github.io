@@ -3,6 +3,7 @@ self.JAX=self.JAX||{};JAX.dy={"g":["desu-identity","desu-negative","desu-past","
   for (const [l, c] of D.l) if (!lv) { if (k < c) lv = l; else k -= c; }
   const per = Math.min(D.k || 1e9, D.n / G); // D.k = trần từ mới/ngày (WORDS_MAX)
   const r = [Math.round(i * per), Math.round((i + 1) * per), D.g[i], lv, tp[0], i % 3 === 0 && tp[1] ? 'pp' : i % 2 ? 'sy' : 'dc'];
-  if (i % 5 === 4 && ci < D.c.length) r.push(D.c[ci]);
+  const call = i % 5 === 4 ? D.c[ci] : D.x && D.x[i];
+  if (call) r.push(call);
   return r;
-};JAX.wdv="fcf76756f6";
+};JAX.wdv="b8e1940d13";
