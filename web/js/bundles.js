@@ -82,6 +82,7 @@
     // ⚙️ Cài đặt (tách khỏi khung 23/10)
     remind: ['js/i18n/en/remind.js', 'js/remind.js'],
     d4: ['js/i18n/en/d4.js', 'cpack/d4/d4.js'], // 🎮 Ôn 3 phút bằng trò chơi: nhóm thử D4 (App.d4Arm/d4On), lối vào Hôm nay, chấm FSRS cho Ghép thẻ + Phản xạ
+    d5: ['js/i18n/en/d5.js', 'cpack/d5/d5.js'], // 🔁 lỗi sai quay lại đúng lúc: loại lỗi + "Vì sao" + đóng sau 2 lần cách ≥ 1 ngày (nhóm thử D5; nạp từ mistake-variant.js)
     d2: ['cpack/d2/tomorrow.js'], // 🌙 kết bài có lý do quay lại: "Ngày mai" + xin quyền nhắc (nhóm thử D2; nạp từ remind.js)
     mail: ['cpack/mail-app/mail.js'], // email nhắc học (remind.js mailSync)
     install: ['js/i18n/en/install.js', 'js/install-sheet.js'], // 📲 mời cài app ở khoảnh khắc giá trị (docs/INSTALL-GROWTH.md)
