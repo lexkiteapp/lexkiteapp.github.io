@@ -65,6 +65,7 @@ const card = { word: 'coffee' };
   ok(r.state === 'fixed' && r.fixed === 'I drink coffee every morning' && r.src === 'rules', 'luật trên máy sửa "i" → "I"');
   ok(/Viết hoa/.test(r.why), 'Vì sao = tên luật (một dòng)'); ok(needs.includes('fixer') && needs.includes('ailocal'), 'nạp lười gói fixer + ailocal'); }
 { const { S } = boot({ swb: 10 }), r = await S.fix('I could of bought coffee', 'coffee'); ok(r.fixed === 'I could have bought coffee', '“could of” → “could have”'); }
+{ const { S } = boot({ swb: 10 }), r = await S.fix('i could of used coffee yesterday', 'coffee'); ok(r.fixed === 'I could have used coffee yesterday', 'sửa cả viết hoa lẫn could of'); ok(/could have/.test(r.why) && !/Viết hoa/.test(r.why), 'Vì sao = lỗi ngữ pháp (could have), không phải viết hoa “I”: ' + r.why); }
 { const { S } = boot({ swb: 10 }), r = await S.fix('I drink coffee every morning.', 'coffee'); ok(r.state === 'ok', 'câu đúng → ok'); }
 { const calls = [], ai = { proofread: (txt, o) => { calls.push(o); return Promise.resolve({ corrected: 'She drinks coffee every day.' }); } };
   const { S } = boot({ swb: 10, ai }), r = await S.fix('She drink coffee every day.', 'coffee');

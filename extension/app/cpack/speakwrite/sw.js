@@ -71,6 +71,7 @@
     while (j < B.length) { if (i < A.length && A[i] === B[j]) { out.push(esc(B[j])); i++; j++; } else if (i < A.length && L[i + 1][j] >= L[i][j + 1]) i++; else { out.push(`<mark class="sw-fix">${esc(B[j])}</mark>`); j++; } }
     return out.join(' ');
   }
+  const SEV = { grammar: 0, spelling: 1, punct: 2 }, sev = x => (x.type in SEV ? SEV[x.type] : 3);
   const need = n => (g.App && g.App.need ? Promise.resolve(g.App.need(n)).catch(() => 0) : Promise.resolve());
   /** Chấm + sửa một câu. → Promise<{ state: 'noword'|'short'|'ok'|'fixed', fixed, why, src: 'rules'|'ai'|'' }> */
   async function fix(text, word, o = {}) {
@@ -82,7 +83,7 @@
     if (g.LK_WRITE) {
       const iss = g.LK_WRITE.check(s).filter(x => x && x.type !== 'style' && x.reps && x.reps[0] != null && x.e > x.s).sort((x, y) => y.s - x.s);
       let last = Infinity; for (const x of iss) { if (x.e > last) continue; out = out.slice(0, x.s) + x.reps[0] + out.slice(x.e); last = x.s; }
-      if (iss.length) { const f = iss[iss.length - 1]; why = t(f.title) + (f.why ? ' – ' + t(f.why) : ''); src = 'rules'; }
+      if (iss.length) { const f = iss.slice().sort((x, y) => sev(x) - sev(y) || x.s - y.s)[0]; why = t(f.title) + (f.why ? ' – ' + t(f.why) : ''); src = 'rules'; } // Vì sao = lỗi nặng nhất (ngữ pháp > chính tả > dấu câu/viết hoa), cùng mức thì lỗi đầu câu
     }
     if (o.ai !== false) {
       if (!g.AILocal) await need('ailocal');
