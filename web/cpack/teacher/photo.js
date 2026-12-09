@@ -32,30 +32,33 @@
   const cache = {}, fetchImg = (p, e) => { const k = p + '/' + ex(p, e); if (cache[k]) return cache[k]; const n = new Image(); n.decoding = 'async'; n.srcset = `${url(p, e, 320)} 1x, ${url(p, e, 640)} 2x`; n.src = url(p, e, 320); return (cache[k] = new Promise(r => { n.onload = n.onerror = () => r(n); if (n.decode) n.decode().then(() => r(n), () => {}); })); };
   // ── clip trạng thái (CI ft-pilot, footage Muse): MP4 opaque ghép sẵn trên nền bài học sáng/tối, căn đúng khung ảnh tĩnh CÙNG biểu cảm → đổi ảnh ↔ clip không nhảy.
   //    neutral = idle (FT001/FT021) · attentive = đang nghe (Emma FT002; James FT022 không đạt – mở đầu mắt nhắm – giữ ảnh tĩnh) · think = suy nghĩ/giải thích (FT006/FT026);
-//    biểu cảm khác = ảnh tĩnh.
+  //    lô 2B – clip MỘT LẦN (ONCE): warm = trả lời đúng (FT004/FT024) · radiant = khích lệ thử lại khi sai liền ≥ 2 (FT005/FT025): phát một lần rồi GIỮ khung cuối
+  //    (mắt mở) tới khi trạng thái đổi; không bắt đầu được trong 0,7 s (chưa tải) → lần này giữ ảnh tĩnh, file vẫn vào bộ đệm cho lần sau; biểu cảm khác = ảnh tĩnh.
   //    Chỉ khi: cờ tphoto on + cfg tmotion≠'0' (tắt khẩn; lk.tmotion '0'/'1' ép) + không tiết kiệm dữ liệu/2g + không giảm chuyển động.
   //    Nạp lười (thấy + rảnh), MỘT <video>/trang (đổi src theo trạng thái), clip chỉ tải khi trạng thái đó xuất hiện + tối đa 1 clip đoán trước (attentive) khi mạng 4g; dừng khi ẩn tab.
-  const MOT = { emma: { neutral: 'idle', attentive: 'attentive', think: 'think' }, james: { neutral: 'idle', think: 'think' } };
+  const MOT = { emma: { neutral: 'idle', attentive: 'attentive', think: 'think', warm: 'correct', radiant: 'try' }, james: { neutral: 'idle', think: 'think', warm: 'correct', radiant: 'try' } };
+  const ONCE = { correct: 1, try: 1 }, LATE = 700;
   const fast = () => { try { const c = navigator.connection; return !!(c && c.effectiveType === '4g' && !c.saveData); } catch (e) { return false; } };
   const calm = () => { try { return g.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } };
   const dark = () => { const t = D.documentElement.getAttribute('data-theme'); try { return t === 'dark' || (!t && g.matchMedia('(prefers-color-scheme: dark)').matches); } catch (e) { return t === 'dark'; } };
   const motion = p => { try { const f = ls.get('lk.tmotion'); if (f === '0' || !MOT[p] || saveData() || calm()) return false; return f === '1' || (!OFF() && cfg().tmotion !== '0'); } catch (e) { return false; } };
   let live = null;
   const stateVid = (el, rig, p, im) => {
-    let v = null, st = 'idle', want = true, ready = false, th = '', io = null, mo = null, mq = null, ro = null, pre = 0, armed = false, pok = false;
+    let v = null, st = 'idle', want = true, ready = false, th = '', io = null, mo = null, mq = null, ro = null, pre = 0, armed = false, pok = false, last = '', fin = false, late = false, go1 = false, lt = 0;
     // hình học = đúng ảnh tĩnh của ngữ cảnh (sân khấu: contain đáy · .lsn-ask/.lsn-duo: rộng 172 %, top -2 %…) → clip trùng khít ảnh, không phải chép từng bộ chọn CSS
     const fit = () => { if (!v) return; const c = g.getComputedStyle(im); for (const k of ['left', 'top', 'width', 'height', 'objectFit', 'objectPosition', 'transform']) v.style[k] = c[k]; v.style.right = v.style.bottom = 'auto'; };
     const base = () => `cpack/teacher/motion/${p}-${st}-${(th = dark() ? 'dark' : 'light')}`;
-    const show = () => { const s = want && (ready || pok) && !D.hidden; if (s) fit(); rig.classList.toggle('mv', s); if (!v) return; if (!s) { v.pause(); return; } const pr = v.play(); if (pr && pr.catch) pr.catch(() => { ready = pok = false; rig.classList.remove('mv'); }); }; // tự phát bị chặn → giữ ảnh tĩnh
+    const show = () => { const s = want && !late && (ready || pok) && !D.hidden; if (s) fit(); rig.classList.toggle('mv', s); if (!v) return; if (!s) { v.pause(); return; } if (fin) return; const pr = v.play(); if (pr && pr.catch) pr.catch(() => { ready = pok = false; rig.classList.remove('mv'); }); }; // tự phát bị chặn → giữ ảnh tĩnh
     const drop = () => { rig.classList.remove('mv'); ready = pok = false; if (!v) return; v.pause(); v.removeAttribute('src'); try { v.load(); } catch (e) { /* bỏ qua */ } v.remove(); if (live === v) live = null; v = null; };
     // đoán trước đúng 1 clip (attentive – trạng thái kế hay gặp nhất sau idle) khi mạng 4g: <link rel=prefetch> ưu tiên thấp, bộ đệm HTTP; không bao giờ khi tiết kiệm dữ liệu
     const guess = () => { if (pre || st !== 'idle' || !MOT[p].attentive || !fast()) return; pre = 1; try { const l = D.createElement('link'); l.rel = 'prefetch'; l.as = 'video'; l.href = `cpack/teacher/motion/${p}-attentive-${th}.mp4`; D.head.appendChild(l); } catch (e) { /* bỏ qua */ } };
     // poster (khung 0 của clip, căn theo ảnh neutral) hiện NGAY khi giải mã xong → trạng thái có clip không bao giờ lộ ảnh tĩnh khác tư thế (think tĩnh có tay, clip thì không)
-    const src = () => { const b = base(), my = v; ready = pok = false; const pi = new Image(); pi.onload = () => { if (v === my && v.poster.endsWith(b + '.webp')) { pok = true; show(); } }; pi.src = b + '.webp'; v.poster = b + '.webp'; v.src = b + '.mp4'; v.addEventListener('canplaythrough', () => { if (v !== my || !v.src.endsWith(b + '.mp4')) return; ready = true; show(); guess(); }, { once: true }); };
+    const src = () => { const b = base(), my = v; ready = pok = false; v.loop = !ONCE[st]; const pi = new Image(); pi.onload = () => { if (v === my && v.poster.endsWith(b + '.webp')) { pok = true; show(); } }; pi.src = b + '.webp'; v.poster = b + '.webp'; v.src = b + '.mp4'; v.addEventListener('canplaythrough', () => { if (v !== my || !v.src.endsWith(b + '.mp4')) return; ready = true; show(); guess(); }, { once: true }); };
     const load = () => {
       armed = true; if (v || live || !want || !el.isConnected) return; // trạng thái hiện tại không có clip → chưa tạo decoder, chờ want()
       live = v = D.createElement('video'); v.className = 'tph-vid'; v.muted = v.defaultMuted = v.loop = v.playsInline = true; v.preload = 'auto'; v.disablePictureInPicture = true;
-      v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true'); v.addEventListener('error', drop); rig.appendChild(v); fit(); src();
+      v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true'); v.addEventListener('error', drop);
+      v.addEventListener('playing', () => { if (v && v.currentSrc.indexOf(`-${st}-`) > 0) go1 = true; }); v.addEventListener('ended', () => { if (ONCE[st]) fin = true; }); // ONCE: hết clip → khung cuối đứng yên, không phát lại rig.appendChild(v); fit(); src();
       if (g.ResizeObserver) { ro = new ResizeObserver(fit); ro.observe(rig); }
     };
     const re = () => { if (v && th !== (dark() ? 'dark' : 'light')) { rig.classList.remove('mv'); src(); } };
@@ -64,7 +67,9 @@
     const go = () => (g.requestIdleCallback ? g.requestIdleCallback(load, { timeout: 1500 }) : setTimeout(load, 300));
     if (g.IntersectionObserver) { io = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { io.disconnect(); go(); } }); io.observe(el); } else go();
     // want(biểu cảm đang vẽ): có clip cho biểu cảm đó → phát (đổi src nếu khác, ảnh tĩnh giữ chỗ tới khi clip sẵn sàng); không có → ẩn clip, về ảnh tĩnh
-    return { want(n) { const s = MOT[p][n]; want = !!s; if (s && s !== st) { st = s; rig.classList.remove('mv'); if (v) src(); } if (s && !v && armed) load(); show(); }, kill() { drop(); if (ro) ro.disconnect(); if (io) io.disconnect(); if (mo) mo.disconnect(); if (mq) { try { if (mq.removeEventListener) mq.removeEventListener('change', re); else if (mq.removeListener) mq.removeListener(re); } catch (e) { /* Safari cũ */ } } D.removeEventListener('visibilitychange', show); } };
+    // ONCE: mỗi lần VÀO trạng thái (biểu cảm đổi) → phát lại từ đầu; chưa phát được sau LATE ms → bỏ lượt này (ảnh tĩnh), không giật giữa chừng
+    const once = s => { fin = late = go1 = false; clearTimeout(lt); if (v && st === s) { try { v.currentTime = 0; } catch (e) { /* chưa có dữ liệu */ } } lt = setTimeout(() => { if (ONCE[st] && !go1) { late = true; show(); } }, LATE); };
+    return { want(n) { const s = MOT[p][n], fresh = n !== last; last = n; want = !!s; if (fresh) { clearTimeout(lt); fin = late = false; if (s && ONCE[s]) once(s); } if (s && s !== st) { st = s; rig.classList.remove('mv'); if (v) src(); } if (s && !v && armed) load(); show(); }, kill() { clearTimeout(lt); drop(); if (ro) ro.disconnect(); if (io) io.disconnect(); if (mo) mo.disconnect(); if (mq) { try { if (mq.removeEventListener) mq.removeEventListener('change', re); else if (mq.removeListener) mq.removeListener(re); } catch (e) { /* Safari cũ */ } } D.removeEventListener('visibilitychange', show); } };
   };
   const warm = p => { if (!saveData()) (g.requestIdleCallback || setTimeout)(() => ['warm', 'think'].forEach(e => fetchImg(p, e))); };
   const CSS = 'img.tslot-img.tph-e{aspect-ratio:1080/1397}img.tslot-img.tph-j{aspect-ratio:1122/1397}' +
