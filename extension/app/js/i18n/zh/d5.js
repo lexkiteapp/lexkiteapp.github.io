@@ -1,0 +1,2 @@
+/* SINH từ i18n/ui/zh/d5.js – đừng sửa tay (scripts/i18n-pack.mjs) */
+(function(g){const D=g.I18N_DICT=g.I18N_DICT||{};D.zh=Object.assign(D.zh||{},{_80:"这道题你跳过了 – 先试着回答吧,猜错也能帮你记得更久。",_6yza:"容易和意思相近的词混淆 – 比较两个词义后再选一次。",_84s7:"差一点 – 只差一两个字母,仔细看看拼写。",_g1pc:"规则还不牢 – 选择前先在句中找线索(时态、主语)。",_nyr7:"耳朵还不习惯这个发音 – 放慢重听,逐个音输入。",_tyon:"这个词意思对,但用错了位置 – 看看句子里和它搭配的词。",_drhs:"为什么:",_zjl2:"答案就在文中 – 先找到包含它的句子再选。"});})(typeof self!=='undefined'?self:this);
