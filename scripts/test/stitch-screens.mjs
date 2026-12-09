@@ -94,7 +94,7 @@ export const SCREENS = {
   'vocab-hub': 'vocab',
   welcome: 'welcome',
   'welcome-desk': 'welcome',
-  'word-intro': 'lesson/go?ses=1&wi=1', // D6 thẻ âm–hình–câu: Phiên 5 phút (ses) + cờ wi ghim máy này → DRIVE tới thẻ giới thiệu từ đầu tiên
+  'word-intro': 'lesson/go?ses=1&wi=1&demo=1', // D6 thẻ âm–hình–câu: Phiên 5 phút (ses) + cờ wi ghim máy này; demo=1 = bài thử (không bị chuyển về #/home mời kiểm trình độ, và ui.js mới gán App._lsn cho DRIVE) → DRIVE tới thẻ giới thiệu từ đầu tiên
 }; // home = Hôm nay v2 (người đang học, lộ trình đầy đủ trong khối Your path) · today-new = người mới (DRIVE đặt về trạng thái chưa học)
 // Mẫu so sánh: ảnh vẽ từ HTML Stitch v2 (scripts/test/stitch-render.mjs, cùng job CI → out/stitch-v2/png) theo tên màn v2; chưa có thì JPG cũ brand/stitch/
 export const V2REF = {
@@ -167,8 +167,7 @@ export const DRIVE = async k => { const nz = v => String(v).trim().replace(/[.,!
       await w(150); if (q('#lsnCheck') && !q('#lsnCheck').disabled) q('#lsnCheck').click(); await w(500); if (q('#lsnNext')) q('#lsnNext').click(); await w(500); }
     const sc = App._lsn && App._lsn.sess.cur, bx = qa('#lsnBody .lsn-opt').find(b => sc && b.dataset.o === String(sc.answer)) || qa('#lsnBody .lsn-opt')[0]; if (bx) bx.click(); await w(200); if (document.activeElement) document.activeElement.blur(); scrollTo(0, 0); return; }
   if (k === 'word-intro') { // D6: trả lời đúng các bước ôn đầu Phiên (khối A) tới thẻ giới thiệu từ (mẫu word-intro); không tới được → READY đỏ
-    // hồ sơ mẫu = người chọn IELTS chưa kiểm trình độ → lesson/go chuyển về #/home + mời kiểm (ui.js needLevel); bỏ qua kiểm rồi vào lại Phiên (9/12 #3693: .wi-card=0 · hash #/home)
-    App.state.settings.plSkip = true; await App.saveSettings(); { const m = document.getElementById('modal'); if (m) m.hidden = true; } location.hash = '#/home'; await w(300); location.hash = '#/lesson/go?ses=1&wi=1'; await w(1500);
+    await w(1500); // trang đã mở thẳng ở route Phiên (SCREENS); 9/12 #3693: không demo → ui.js chuyển về #/home và không gán App._lsn → vòng lái thoát ngay (.wi-card=0)
     for (let n = 0; n < 30 && !q('.wi-card'); n++) { const it = App._lsn && App._lsn.sess.cur; if (!it) break;
       if (q('#lsnGo')) { q('#lsnGo').click(); await w(300); continue; }
       if (q('.lsn-opts .lsn-opt')) pick(it);
