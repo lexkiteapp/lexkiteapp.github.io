@@ -15,16 +15,18 @@ for (const [p, ex] of Object.entries(PEOPLE)) {
   const have = fs.readdirSync(`web/cpack/teacher/${p}`); ok(have.length === ex.length * 2, `web/cpack/teacher/${p}: tệp lạ/thiếu (${have.length})`);
 }
 for (const d of fs.readdirSync('web/cpack/teacher', { withFileTypes: true })) ok(d.isDirectory() ? PEOPLE[d.name] || d.name === 'motion' : d.name === 'photo.js', `web/cpack/teacher/${d.name} lạ`);
-// 1b) clip idle (CI ft-pilot: matte_pro → căn khung ảnh neutral → ghép OPAQUE trên nền bài học): MP4 H.264 không tiếng ≤ 230 KB + poster WebP ≤ 80 KB mỗi người × sáng/tối
-for (const p of Object.keys(PEOPLE)) for (const th of ['light', 'dark']) {
-  const m = `web/cpack/teacher/motion/${p}-idle-${th}.mp4`, w = `web/cpack/teacher/motion/${p}-idle-${th}.webp`;
+// 1b) clip trạng thái (CI ft-pilot: matte_pro → căn khung ảnh tĩnh cùng biểu cảm → ghép OPAQUE trên nền bài học): idle · attentive · think,
+//     MP4 H.264 không tiếng ≤ 230 KB + poster WebP ≤ 80 KB mỗi người × trạng thái × sáng/tối
+const MST = { emma: ['idle', 'attentive', 'think'], james: ['idle', 'think'] }; // James attentive (FT022) không đạt khung đầu mở mắt → ảnh tĩnh
+for (const p of Object.keys(PEOPLE)) for (const st of MST[p]) for (const th of ['light', 'dark']) {
+  const m = `web/cpack/teacher/motion/${p}-${st}-${th}.mp4`, w = `web/cpack/teacher/motion/${p}-${st}-${th}.webp`;
   if (!fs.existsSync(m) || !fs.existsSync(w)) { errs.push(`thiếu ${m} / ${w}`); continue; }
   const b = fs.readFileSync(m); ok(b.toString('ascii', 4, 8) === 'ftyp' && b.includes('avc1'), `${m} không phải MP4 H.264`);
-  ok(!b.includes('soun'), `${m} còn track âm thanh (clip idle phải câm)`); ok(b.length <= 230e3, `${m} ${b.length} B > 230 KB`);
+  ok(!b.includes('soun'), `${m} còn track âm thanh (clip phải câm)`); ok(b.length <= 230e3, `${m} ${b.length} B > 230 KB`);
   ok(b.indexOf('moov') < b.indexOf('mdat'), `${m} thiếu faststart (moov phải trước mdat)`);
   ok(fs.statSync(w).size <= 80e3, `${w} > 80 KB`);
 }
-ok(fs.readdirSync('web/cpack/teacher/motion').length === Object.keys(PEOPLE).length * 4, 'web/cpack/teacher/motion: tệp lạ/thiếu');
+ok(fs.readdirSync('web/cpack/teacher/motion').length === Object.values(MST).flat().length * 4, 'web/cpack/teacher/motion: tệp lạ/thiếu');
 const pngs = []; const walk = d => fs.readdirSync(d, { withFileTypes: true }).forEach(e => e.isDirectory() ? walk(path.join(d, e.name)) : /teacher/.test(d) && e.name.endsWith('.png') && pngs.push(e.name)); walk('web/cpack/teacher'); ok(!pngs.length, 'không commit PNG gốc vào web/cpack/teacher');
 // 2) chạy photo.js trong vm
 const mk = (cfgv, hash = '#/', store = {}) => {
@@ -64,7 +66,9 @@ const mk = (cfgv, hash = '#/', store = {}) => {
   { const w = mk({ tphoto: '1' }).g; w.navigator.connection = { saveData: true }; ok(!w.TPhoto.motion('emma'), 'tiết kiệm dữ liệu → ảnh tĩnh'); w.navigator.connection = { effectiveType: 'slow-2g' }; ok(!w.TPhoto.motion('james'), '2g → ảnh tĩnh'); }
   { const w = mk({ tphoto: '1' }).g; w.matchMedia = q => ({ matches: /reduce/.test(q) }); ok(!w.TPhoto.motion('emma'), 'giảm chuyển động → ảnh tĩnh'); }
   { const w = mk({ tphoto: '1' }, '#/', { 'lk.tmotion': '1' }).g; w.navigator.webdriver = true; ok(w.TPhoto.motion('emma'), 'lk.tmotion=1 ép bật (ảnh chụp CI)'); ok(!mk({ tphoto: '1' }, '#/', { 'lk.tmotion': '0' }).g.TPhoto.motion('emma'), 'lk.tmotion=0 ép tắt'); }
-  { const src = fs.readFileSync('web/cpack/teacher/photo.js', 'utf8'); ok(/IntersectionObserver/.test(src) && /visibilitychange/.test(src) && /live = v = /.test(src) && /removeAttribute\('src'\)/.test(src), 'clip: nạp khi thấy, dừng khi ẩn tab, 1 decoder/trang, giải phóng khi rời'); ok(!/autoplay/.test(src) && !/preload="auto"/.test(src), 'không autoplay/preload sẵn trong HTML'); }
+  { const src = fs.readFileSync('web/cpack/teacher/photo.js', 'utf8'); ok(/IntersectionObserver/.test(src) && /visibilitychange/.test(src) && /live = v = /.test(src) && /removeAttribute\('src'\)/.test(src), 'clip: nạp khi thấy, dừng khi ẩn tab, 1 decoder/trang, giải phóng khi rời');
+    ok(/MOT = \{ emma: \{ neutral: 'idle', attentive: 'attentive', think: 'think' \}, james: \{ neutral: 'idle', think: 'think' \} \}/.test(src) && /if \(s && s !== st\) \{ st = s;[^}]*if \(v\) src\(\)/.test(src), 'clip theo trạng thái: neutral/attentive/think, đổi src trên CÙNG một <video>');
+    ok(/const guess = \(\) => \{ if \(pre \|\| st !== 'idle' \|\| !MOT\[p\]\.attentive \|\| !fast\(\)\) return; pre = 1;/.test(src) && /c\.effectiveType === '4g' && !c\.saveData/.test(src), 'đoán trước tối đa 1 clip (attentive), chỉ khi mạng 4g, không khi tiết kiệm dữ liệu'); ok(!/autoplay/.test(src) && !/preload="auto"/.test(src), 'không autoplay/preload sẵn trong HTML'); }
 }
 // 3) chữ 15 ngôn ngữ (en + 13 gói nguồn) + credits + bundle + d0
 const KEYS = ['{n}, giáo viên tiếng Anh (hình minh họa do AI tạo)', 'Giáo viên trong bài học', 'Hình minh họa do AI tạo, không phải người thật.', 'Nghe {n} đọc', 'Dừng {n} đọc'];
@@ -80,4 +84,4 @@ for (const n of ['u1home', 'lesson', 'espr', 'dayv2', 'settings', 'd0']) ok(new 
 ok(/tphoto/.test(fs.readFileSync('web/js/d0.js', 'utf8')), 'd0.js flags() phải có tphoto (đo D1/D7 theo nhóm)');
 ok(/\btphoto\b/.test(fs.readFileSync('scripts/build-i18n.sh', 'utf8')), 'build-i18n.sh LAZY thiếu tphoto');
 if (errs.length) { console.error('✗ tphoto:\n  - ' + errs.join('\n  - ')); process.exit(1); }
-console.log('✓ tphoto: 17 ảnh × 2 khổ + clip idle 2 người × sáng/tối, cờ 50/50 + tắt khẩn, slot/mount, 15 ngôn ngữ, credits AI');
+console.log('✓ tphoto: 17 ảnh × 2 khổ + clip idle/attentive/think 2 người × sáng/tối, cờ 50/50 + tắt khẩn, slot/mount, 15 ngôn ngữ, credits AI');
