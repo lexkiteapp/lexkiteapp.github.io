@@ -629,6 +629,7 @@ node scripts/test/first-lesson.mjs
 node scripts/test/first-lesson-words.mjs
 node scripts/test/lesson-session.mjs
 node scripts/test/word-intro.mjs
+node scripts/test/speak-write.mjs
 node scripts/test/cf-paid-deny.mjs
 node scripts/test/learn-counters.mjs
 node scripts/test/streak-tz.mjs
