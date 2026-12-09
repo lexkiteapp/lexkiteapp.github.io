@@ -239,6 +239,20 @@ if (!EXT) for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['lig
     }
     fs.appendFileSync(`${OUT}/first-lesson.txt`, `${vn} ${scheme}\n${log.join('\n')}\n`);
   } catch (e) { /* ảnh bài đầu là phụ, không chặn */ }
+  // D6 thẻ âm–hình–câu (cờ wi): Phiên 5 phút ghim ?ses=1&wi=1 → thẻ giới thiệu từ đầu tiên · 2 ảnh: như thật (có ảnh nếu từ có) + ép thiếu ảnh (icon lớp từ) · chỉ ảnh, lỗi không chặn
+  try {
+    for (const noimg of [false, true]) {
+      await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/'); await page.waitForTimeout(300);
+      await page.evaluate(n => { if (n && window.App && !window.__wiVr) { window.__wiVr = App.vimgReady; App.vimgReady = () => Promise.resolve(null); } }, noimg);
+      await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/lesson/go?ses=1&wi=1'); await page.waitForTimeout(2500);
+      for (let i = 0; i < 14 && !(await page.$('.wi-card')); i++) { let b = null; for (const q of ['#nextQ:not([disabled])', '#gotIt:not([disabled])', '#lsnGo:not([disabled])', '#lsnNext:not([disabled])', '#lsnSk', '#lsnIdk:not([disabled])']) { b = await page.$(q); if (b) break; } if (!b) break; await b.evaluate(e => e.click()).catch(() => {}); await page.waitForTimeout(900); }
+      await page.waitForTimeout(900); await page.addStyleTag({ content: still }).catch(() => {});
+      const nm = 'wi_card' + (noimg ? '_noimg' : ''), f = `${OUT}/shots/${vn}-${scheme}-${nm}.jpg`; await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: nm, f });
+      fs.appendFileSync(`${OUT}/first-lesson.txt`, `WI ${vn} ${scheme} ${nm}: ${(await page.$('.wi-card')) ? 'thẻ wi' : 'KHÔNG tới thẻ wi'}\n`);
+      await page.evaluate(() => { if (window.__wiVr) { App.vimgReady = window.__wiVr; delete window.__wiVr; } });
+    }
+    await page.evaluate(() => { try { localStorage.removeItem('lk.wi'); localStorage.removeItem('lk.ses'); } catch (e) {} });
+  } catch (e) { /* ảnh thẻ wi là phụ, không chặn */ }
   // Ôn thẻ (#/review → phiên): mặt trước → mặt sau → cuộn tới đáy, thường + chữ lớn (125%) · chỉ ảnh + đo, ép chế độ 'flip' để có thẻ lật như người học thường gặp
   try {
     for (const big of [false, true]) {
