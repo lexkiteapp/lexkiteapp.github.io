@@ -4,7 +4,7 @@
 import fs from 'node:fs'; import vm from 'node:vm';
 import { sqliteD1 } from '../capacity/meter.mjs';
 import { setup } from '../../functions/api/hit.js';
-import { d0Rows, d0Stmts, isoWeek } from '../../functions/api/_funnel.js';
+import { d0Rows, d0Stmts, isoWeek, D0_FLAG_MAX } from '../../functions/api/_funnel.js';
 import { d0Data, d0Shape } from '../../functions/api/_retention.js';
 import { d0Table } from '../growth/funnel-digest.mjs';
 
@@ -23,8 +23,15 @@ ok(d0Rows({ e: 'x', c: '2026-12-01', d: '2026-12-01' }, '2026-12-01').length ===
 ok(d0Rows({ e: 'a', c: '2026-12-01', d: '2026-12-09' }, '2026-12-01').length === 0, 'ngày d lệch ngày VN > 1 → 0 dòng');
 ok(d0Rows({ e: 'a', c: '2026-09-01', d: '2026-12-01' }, '2026-12-01').length === 0 && d0Rows({ e: 'a', c: '2026-12-02', d: '2026-12-01' }, '2026-12-01').length === 0, 'ngày nhóm ngoài [d−60, d] → 0 dòng');
 ok(d0Rows({ e: 'r', c: '2026-11-30', d: '2026-12-01' }, '2026-12-01').length === 0, 'r chỉ hợp lệ ở ngày nhóm');
-const junk = d0Rows({ e: 'a', c: '2026-12-01', d: '2026-12-01', p: 'evil', l: 'xx', f: ['ret_on', 'ret_on', 'bad flag', 'a_maybe', ...'abcdefgh'.split('').map(x => x + '_on')], vid: 'abc', email: 'a@b.c' }, '2026-12-01');
-ok(junk.every(([, k]) => /^(all|w:2026-W49|f:[a-z0-9]+_(on|off))$/.test(k)) && junk.filter(([, k]) => k.startsWith('f:')).length === 4, 'nền tảng/ngôn ngữ lạ bị bỏ, cờ ≤ 4 & đúng mẫu: ' + junk.map(r => r[1]).join(','));
+const junk = d0Rows({ e: 'a', c: '2026-12-01', d: '2026-12-01', p: 'evil', l: 'xx', f: ['ret_on', 'ret_on', 'bad flag', 'a_maybe', ...'abcdefghijklmnopqrst'.split('').map(x => x + '_on')], vid: 'abc', email: 'a@b.c' }, '2026-12-01');
+ok(junk.every(([, k]) => /^(all|w:2026-W49|f:[a-z0-9]+_(on|off))$/.test(k)) && junk.filter(([, k]) => k.startsWith('f:')).length === D0_FLAG_MAX, `nền tảng/ngôn ngữ lạ bị bỏ, cờ ≤ ${D0_FLAG_MAX} & đúng mẫu: ` + junk.map(r => r[1]).join(','));
+// Hồi quy .slice(0, 4): mọi cờ thật của web/js/d0.js flags() (nguồn duy nhất) đều vào phễu, kể cả cờ thứ 5, 6… – thêm cờ mới vượt trần → đỏ ở đây
+{ const src = fs.readFileSync('web/js/d0.js', 'utf8'), m = /const flags = \(\) => \[(.*?)\]\.map\(/.exec(src), names = m ? [...m[1].matchAll(/\['([a-z0-9]+)',/g)].map(x => x[1]) : [];
+  ok(names.length >= 5, 'đọc được danh sách cờ của d0.js: ' + names.join(','));
+  ok(names.length <= D0_FLAG_MAX - 2, `số cờ d0.js (${names.length}) còn chỗ dưới trần D0_FLAG_MAX ${D0_FLAG_MAX} (chừa 2 cờ mới)`);
+  const all = [...names, 'x5_on', 'x6_off'].map((n, i) => n.includes('_') ? n : n + (i % 2 ? '_off' : '_on')); // ≥ 6 cờ, mọi cờ thật + 2 cờ giả định
+  for (const k of ['f', 'fc']) { const rows = d0Rows({ e: 'a', c: '2026-12-01', d: '2026-12-01', p: 'web', l: 'vi', f: all, fc: k === 'fc' ? all : undefined }, '2026-12-01'), got = new Set(rows.map(r => r[1]).filter(x => x.startsWith('f:')).map(x => x.slice(2)));
+    ok(all.length >= 6 && all.every(x => got.has(x)), `beacon ${k} với ${all.length} cờ: không cờ nào bị cắt (thiếu: ${all.filter(x => !got.has(x)).join(',') || 'không'})`); } }
 ok(!JSON.stringify(junk).includes('abc') && !JSON.stringify(junk).includes('@'), 'không vid/PII trong dòng ghi');
 const big = d0Rows({ e: 'a', c: '2026-11-30', d: '2026-12-01', p: 'web', l: 'vi', f: ['a_on', 'b_on', 'c_off', 'd_on'], fc: ['a_on', 'b_on', 'c_off', 'd_on'] }, '2026-12-01');
 ok(big.length <= 16 && d0Rows({ e: 'a', c: '2026-12-01', d: '2026-12-01', p: 'web', l: 'vi', f: ['ux1_on'], fc: ['ux1_on'], r: 1 }, '2026-12-01').length === 5, 'beacon a: 1 dòng/chiều (u + a0 + r0 cùng dòng) – ' + big.length);
