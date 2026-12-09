@@ -1800,7 +1800,7 @@
 | t2s_noworries | 100.0 | 100.0 | banked | 46873636249 |
 | t2s_npc | – | 100.0 | red ×3: short: no render | 47217604216 |
 | t2s_offtherecord | 100.0 | 100.0 | banked | 46865066774 |
-| t2s_og | – | – | red ×2: short: no render; wide: no render | 48260380879 |
+| t2s_og | – | – | red ×3: short: no render; wide: no render | 48260380879 |
 | t2s_onmylastlegs | 100.0 | 100.0 | banked | 48192714090 |
 | t2s_onpoint | 100.0 | 100.0 | banked | 48198907981 |
 | t2s_onthefence | 100.0 | 100.0 | banked | 46873636249 |
@@ -1863,7 +1863,7 @@
 | t2s_toxic | 100.0 | 100.0 | banked | 47217604216 |
 | t2s_tryhard | 100.0 | 100.0 | banked | 46882152201 |
 | t2s_underrated | 100.0 | 100.0 | banked | 48238802804 |
-| t2s_understoodtheassignment | – | – | red ×2: short: no render; wide: no render | 48260380879 |
+| t2s_understoodtheassignment | – | – | red ×3: short: no render; wide: no render | 48260380879 |
 | t2s_undertheweather | – | – | red ×2: short: no render; wide: no render | 46816745209 |
 | t2s_unpopularopinion | 100.0 | 100.0 | banked | 47217604216 |
 | t2s_upintheair | 100.0 | 100.0 | banked | 48232216175 |
