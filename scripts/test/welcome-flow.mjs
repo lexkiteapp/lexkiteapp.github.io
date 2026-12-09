@@ -6,7 +6,7 @@ import path from 'node:path';
 import { createRequire } from 'node:module';
 import jsdom from 'jsdom';
 import { firstLoadFiles } from '../lib/gz-canon.mjs';
-import { appSrc } from './lib/app-src.mjs';
+import { appSrc, appParts } from './lib/app-src.mjs';
 const require = createRequire(import.meta.url);
 const { JSDOM } = jsdom, WEB = 'web';
 let n = 0, fails = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', m); } };
@@ -15,7 +15,7 @@ const rd = f => fs.readFileSync(f, 'utf8');
 // ---- 1. tĩnh: tách khung, canh khởi động, lưu không dấu + ----
 const app = appSrc() + rd('web/js/bundles.js'), onb = rd('web/js/onboard.js'), wl = rd('web/js/welcome.js') + rd('web/js/st/v2/welcome.js') + rd('web/js/st/v2/welcome-desk.js'), pl = rd('web/js/placement.js'), frames = ['goal', 'level', 'target', 'pace', 'ready'].map(k => rd(`web/js/st/v2/onb-${k}.js`));
 ok(!firstLoadFiles().includes('/js/welcome.js') && /welcome: \[[^\]]*'js\/welcome\.js'\]/.test(app) && /ROUTE_BUNDLE = \{[^}]*\bwelcome: \['welcome', 'welcp'\],/.test(app), 'welcome.js là gói lười, route nạp đúng gói');
-ok(!firstLoadFiles().includes('/js/welcome-page.js') && /welcp: \['js\/welcome-page\.js'\]/.test(app) && /b\.splice\(0, b\.length, 'welcp'\)/.test(app) && ['routes.welcome = ', 'async function finishOnboarding', 'function loginOnboard', 'function planAsk', 'async function setup'].every(k => rd('web/js/welcome-page.js').includes(k)) && !/routes\.welcome = |function finishOnboarding|function loginOnboard/.test(rd('web/js/app.js')), 'B3 BA3: route chào/thiết lập + finishOnboarding + loginOnboard + planAsk ở welcome-page.js (gói welcp; #/welcome/setup chỉ nạp welcp), không còn trong app.js');
+ok(!firstLoadFiles().includes('/js/welcome-page.js') && /welcp: \['js\/welcome-page\.js'\]/.test(app) && /b\.splice\(0, b\.length, 'welcp'\)/.test(app) && ['routes.welcome = ', 'async function finishOnboarding', 'function loginOnboard', 'function planAsk', 'async function setup'].every(k => rd('web/js/welcome-page.js').includes(k)) && !/routes\.welcome = |function finishOnboarding|function loginOnboard/.test(rd(appParts()[0])), 'B3 BA3: route chào/thiết lập + finishOnboarding + loginOnboard + planAsk ở welcome-page.js (gói welcp; #/welcome/setup chỉ nạp welcp), không còn trong app.js');
 ok(!/id="wCard"|id="wFeats"|data-wg=/.test(app) && /wCard/.test(wl) && /wFeats/.test(wl) && /#loginH/.test(wl) && /data-wjump/.test(wl), 'markup trang giới thiệu chỉ còn ở welcome.js');
 ok(/!document\.querySelector\('#lkHero,[^']*'\)\) skel = setTimeout/.test(app), 'khung chờ không thay khung chào #lkHero'); // cùng chỗ: khung tĩnh #lkPath/#lkDict/#lkMe/#lkRv
 ok(/const bootDog = setTimeout\([\s\S]{0,200}errState\(true, true\); \}, 8000\)/.test(app) && /clearTimeout\(bootDog\)/.test(app) && /reload === true \? location\.reload\(\)/.test(app), 'canh khởi động 8 s: thẻ lỗi, Thử lại = tải lại, boot chạy thì hủy');

@@ -7,8 +7,9 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { parseBundles, readBundles, bundlesSrc, bundleFiles } from '../lib/bundles.mjs';
 import { firstLoadFiles, gzSize } from '../lib/gz-canon.mjs';
+import { appSrc, appParts } from './lib/app-src.mjs';
 
-const app = fs.readFileSync('web/js/app.js', 'utf8'), src = bundlesSrc();
+const app = appSrc(), src = bundlesSrc();
 assert.ok(!/BUNDLES = \{\n/.test(app) && !/const G = 'js\/grammar\/'/.test(app), 'app.js còn khối BUNDLES – đăng ký gói thuộc web/js/bundles.js');
 assert.equal((app.match(/loadScript\('js\/bundles\.js'\)/g) || []).length, 1, 'app.js nạp js/bundles.js đúng 1 chỗ (manifest())');
 assert.ok(/const need1 = n => bundleP\[n\] \|\| \(inflight\+\+, bundleP\[n\] = manifest\(\)\.then\(/.test(app), 'need1 phải đợi manifest()');
@@ -35,9 +36,13 @@ assert.notEqual(edited, src); assert.deepEqual(parseBundles(edited).zzNew, ['cpa
 const after = firstLoadFiles().filter(u => /\.js$/.test(u)).map(u => gzSize(fs.readFileSync('web' + u))).reduce((a, b) => a + b, 0);
 assert.equal(after, before, 'khung (gz tệp nạp ngay) không phụ thuộc bundles.js');
 assert.throws(() => parseBundles('window.x = 1;'), /LK_BUNDLES/, 'tệp thiếu LK_BUNDLES báo lỗi rõ');
-console.log(`✓ bundles-manifest: ${Object.keys(B).length} gói ở web/js/bundles.js (nạp lười, ngoài khung), app.js ${(gzSize(fs.readFileSync('web/js/app.js')) / 1024).toFixed(1)} KB gz`);
+console.log(`✓ bundles-manifest: ${Object.keys(B).length} gói ở web/js/bundles.js (nạp lười, ngoài khung), app.js ${(gzSize(fs.readFileSync(appParts()[0])) / 1024).toFixed(1)} KB gz`);
 
 // preload tuyệt đối /js/bundles.js: phải được băm thành /h/js/bundles.<băm>.js và bản add-on/di động bỏ khối lkpre
 { const { plan } = await import('./../build-hash.mjs'); const r = plan(new Map([['js/bundles.js', 'x']]), new Map([['app/index.html', fs.readFileSync('web/app/index.html', 'utf8')]]));
   assert.match(r.out.get('app/index.html'), /<link rel="preload" as="script" href="\/h\/js\/bundles\.[0-9a-f]{10}\.js">/, 'preload bundles.js tuyệt đối → /h/js/bundles.<băm>.js');
   assert.ok(!/<!--lkpre-->/.test(fs.readFileSync('web/app/index.html', 'utf8').replace(/<!--lkpre-->.*?<!--\/lkpre-->/s, '')), 'bản add-on bỏ khối lkpre'); }
+
+// BA0: test đọc MÃ app.js phải qua appSrc() (app.js + tệp tách, scripts/test/lib/app-parts.json) – đọc thẳng web/js/app.js sẽ xanh rỗng khi B3 dời khối sang tệp khác
+{ const bad = fs.readdirSync('scripts/test').filter(f => f.endsWith('.mjs') && /(readFileSync|\brd|\bR|\bSRC)\(\s*['"]web\/js\/app\.js['"]/.test(fs.readFileSync(`scripts/test/${f}`, 'utf8')));
+  assert.deepEqual(bad, [], `đọc thẳng web/js/app.js – dùng appSrc() (mã) hoặc appParts()[0] (đo kích thước): ${bad.join(', ')}`); }

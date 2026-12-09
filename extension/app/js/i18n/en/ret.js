@@ -4,6 +4,11 @@
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D.en = Object.assign(D.en || {}, {
 'Chuỗi {n} ngày!': '{n} day streak!',
 'Đã học {a}/7 ngày': '{a} of 7 completed',
+'Tuần này {a}/5 ngày': 'This week: {a} of 5 days',
+'Chuỗi tuần: {n}': 'Weekly streak: {n}',
+'Tuần này đã đạt mục tiêu 5/7 ngày!': 'You reached this week\'s goal of 5 days!',
+'Không sao cả! Một bài nhỏ là bạn đã trở lại nhịp học rồi.': 'No worries! One small lesson and you are back in rhythm.',
+'Bắt đầu một bài nhỏ': 'Start one small lesson',
 'Đã đạt mục tiêu hôm nay': 'Daily goal reached',
 'Còn {n} {u} hôm nay': '{n} {u} left today',
 'Mục tiêu mỗi ngày': 'Daily goal',
