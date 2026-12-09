@@ -1,0 +1,15 @@
+{
+ "id": "cf-mcq-2026-12-09-s1",
+ "source": "content-factory",
+ "kind": "mcq",
+ "n": 9,
+ "checked": [
+  {
+   "id": "inversion-range-c2#1",
+   "ok": false,
+   "note": "qs[0]: wrong answer · qs[1]: wrong answer",
+   "by": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+  }
+ ],
+ "status": "rejected"
+}
