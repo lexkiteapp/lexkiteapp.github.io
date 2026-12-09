@@ -36,7 +36,10 @@
   //    (mắt mở) tới khi trạng thái đổi; không bắt đầu được trong 0,7 s (chưa tải) → lần này giữ ảnh tĩnh, file vẫn vào bộ đệm cho lần sau; biểu cảm khác = ảnh tĩnh.
   //    Chỉ khi: cờ tphoto on + cfg tmotion≠'0' (tắt khẩn; lk.tmotion '0'/'1' ép) + không tiết kiệm dữ liệu/2g + không giảm chuyển động.
   //    Nạp lười (thấy + rảnh), MỘT <video>/trang (đổi src theo trạng thái), clip chỉ tải khi trạng thái đó xuất hiện + tối đa 1 clip đoán trước (attentive) khi mạng 4g; dừng khi ẩn tab.
-  const MOT = { emma: { neutral: 'idle', attentive: 'attentive', think: 'think', warm: 'correct', radiant: 'try' }, james: { neutral: 'idle', think: 'think', warm: 'correct', radiant: 'try' } };
+  const MOT = { // mỗi người một dòng (gen-guard: không nối dài registry một dòng)
+    emma: { neutral: 'idle', attentive: 'attentive', think: 'think', warm: 'correct', radiant: 'try' },
+    james: { neutral: 'idle', think: 'think', warm: 'correct', radiant: 'try' },
+  };
   const ONCE = { correct: 1, try: 1 }, LATE = 700;
   const fast = () => { try { const c = navigator.connection; return !!(c && c.effectiveType === '4g' && !c.saveData); } catch (e) { return false; } };
   const calm = () => { try { return g.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } };
