@@ -251,9 +251,15 @@ def app(a):
     ne = np.array([n_eyes(i) for i in range(N)])
     if (ne >= 2).sum() >= 3: okk = ne >= 2
     k0 = int(np.argmin([x if o else 1e9 for x, o in zip(d, okk)])) if a.play in ('LOOP', 'PING') else 0
+    once = None
+    if a.play == 'ONCE':
+        # lô 2B: ONCE plays once and the app HOLDS its last frame -> first frame (= poster) and last frame must both have open eyes (Haar >= 2):
+        # start = first open frame in the first 12, end = last open frame in the final 24 (no detection -> keep the edge frame, reported)
+        s0 = next((i for i in range(min(12, N)) if ne[i] >= 2), 0); e0 = next((i for i in range(N - 1, max(s0, N - 24) - 1, -1) if ne[i] >= 2), N - 1)
+        W0 = W0[s0:e0 + 1]; once = dict(start=s0, end=e0, eyes_first=int(ne[s0]), eyes_last=int(ne[e0])); N = len(W0)
     W0 = W0[k0:] + W0[:k0]; a0 = W0[0][1]
     iou = float(((a0 > 0.5) & (Sm > 0.5)).sum() / max(1, ((a0 > 0.5) | (Sm > 0.5)).sum()))
-    os.makedirs(a.out, exist_ok=True); res = dict(id=a.id, person=a.person, state=a.state, still=os.path.basename(a.still), start_frame=k0, still_mae=round(d[k0], 2), eye_open=round(float(eo[k0]), 2), eyes_found=int(ne[k0]), open_frames=int((ne >= 2).sum()), eye_open_p50=round(float(np.median(eo)), 2), align=how, inliers=inl, scale=round(scale, 4), iou_vs_still=round(iou, 4), frames=N, size=[OW, OH], themes={})
+    os.makedirs(a.out, exist_ok=True); res = dict(id=a.id, person=a.person, state=a.state, still=os.path.basename(a.still), start_frame=k0, still_mae=round(d[k0], 2), eye_open=round(float(eo[k0]), 2), eyes_found=int(ne[k0]), open_frames=int((ne >= 2).sum()), eye_open_p50=round(float(np.median(eo)), 2), align=how, inliers=inl, scale=round(scale, 4), iou_vs_still=round(iou, 4), frames=N, size=[OW, OH], once=once, themes={})
     Sp = cv2.resize(S[..., :3].astype(np.float32) * Sa[..., None], (OW, OH), interpolation=cv2.INTER_AREA)
     for th, hx in (('light', a.light), ('dark', a.dark)):
         B = hexrgb(hx)
