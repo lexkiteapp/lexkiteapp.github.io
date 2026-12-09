@@ -82,6 +82,8 @@ Câu mẫu: *In rural areas, a teacher shortage often means one underpaid teache
 
 Có từ rồi, bạn cần ý để gắn từ vào. Dưới đây là bốn tình huống đề hay gặp, mỗi tình huống có hai hướng lập luận ngắn gọn. Hãy dùng chúng như "khung xương" và tự đắp thêm ví dụ.
 
+Đề về trẻ em và màn hình hay quảng cáo trong trường học dùng nhóm từ ở bài [truyền thông và quảng cáo](/vi/blog/tu-vung-ielts-chu-de-truyen-thong-quang-cao/).
+
 **1. Đại học có nên miễn phí?**
 - Ủng hộ: mở rộng cơ hội cho học sinh nghèo, tăng nguồn nhân lực trình độ cao, giảm gánh nặng nợ vay. *Free tuition would widen access to tertiary education for talented students from low-income families.*
 - Phản đối: tốn ngân sách, có thể làm giảm chất lượng nếu trường quá tải. *Without extra funding, universities might become overcrowded and teaching quality could decline.*
@@ -127,6 +129,8 @@ Gợi ý ý: người đó dạy môn gì, phong cách dạy khác biệt ra sao
 - **"Raise" và "rise" với học phí.** *The government raised tuition fees* (ngoại động từ) nhưng *Tuition fees rose sharply* (nội động từ).
 
 Ghi riêng những lỗi này vào một chỗ và ôn lại định kỳ sẽ hiệu quả hơn đọc lại cả bài nhiều lần.
+
+Một chủ đề Task 2 khác cũng hay gặp là pháp luật, với bộ từ riêng trong bài [từ vựng IELTS chủ đề tội phạm và pháp luật](/vi/blog/tu-vung-ielts-chu-de-toi-pham-va-phap-luat/).
 
 ## Làm ngay trong Lexkite: biến danh sách này thành vốn từ thật
 

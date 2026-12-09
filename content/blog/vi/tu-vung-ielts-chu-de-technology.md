@@ -85,6 +85,8 @@ Câu mẫu: *Smartphones have become so user-friendly that even young children c
 
 Từ vựng chỉ phát huy khi gắn vào lập luận. Thử áp dụng cách "một ý – một hậu quả – một ví dụ" cho mỗi đoạn thân bài.
 
+Đề về mạng xã hội và quảng cáo trực tuyến thường nối với chủ đề này, nên danh sách [từ vựng truyền thông và quảng cáo](/vi/blog/tu-vung-ielts-chu-de-truyen-thong-quang-cao/) sẽ hữu ích.
+
 **Đề ví dụ (tự đặt):** *Some people believe that children should not be allowed to own smartphones until they are teenagers. To what extent do you agree or disagree?*
 
 - **Ý 1 (đồng ý):** Thời gian màn hình quá nhiều ảnh hưởng đến giấc ngủ và khả năng tập trung.

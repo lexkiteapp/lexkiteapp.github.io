@@ -30,6 +30,10 @@ export function shardsFor(entry, free) {
   if (entry.shards_input) { const n = Math.min(entry.max_shards || 1, free); return n >= (entry.min_shards || 1) ? n : 0; }
   const j = entry.jobs || 1; return j <= free ? j : 0;
 }
+/** 09/12: CHỈ lấp khi runner THỰC SỰ rảnh (thuần): busy < 24 (fillerAllowed) VÀ không có việc thật đang chờ – job xếp hàng ≤ STUCK_MS hoặc lượt queued chưa quá hạn zombie.
+ *  Job kẹt > STUCK_MS và lượt zombie đã bị loại khỏi `queued`/`queuedRuns` nên không chặn mãi; hàng chờ thật (dù ít) → nhường, không chiếm runner. Chặt hơn capacity (không nới ngưỡng nào). */
+export const realWorkWaiting = ({ queued = 0, queuedRuns = 0, prQueued = 0, starved = 0 }) => queued > 0 || queuedRuns > 0 || prQueued > 0 || starved > 0;
+export const reallyIdle = m => fillerAllowed(m.busy) && !realWorkWaiting(m);
 export const eligible = e => e.eligible !== false && e.cpu_bound === true && e.quota_bound !== true;
 const ACTIVE = new Set(['queued', 'in_progress', 'waiting', 'pending', 'requested']);
 /** Chặn trùng (thuần): tập file workflow đang có lượt chưa xong. */
@@ -138,7 +142,7 @@ const output = (k, v) => { if (process.env.GITHUB_OUTPUT) fs.appendFileSync(proc
 async function main(mode) {
   const reg = loadRegistry(), lim = { total: reg.total_runners, reserve: reg.reserve };
   if (mode === 'report') return summary(report(await readLog()).md);
-  const m = await measure(), free = fillerAllowed(m.busy) && !m.yielding ? capacity(m, lim) : 0,   /* 23/11: chỉ chạy khi < 24 job đang chạy; nhường PR nhãn main-red-fix/ui */ ts = new Date().toISOString().slice(0, 16) + 'Z';
+  const m = await measure(), free = reallyIdle(m) && !m.yielding ? capacity(m, lim) : 0,   /* 23/11: chỉ chạy khi < 24 job đang chạy; nhường PR nhãn main-red-fix/ui */ ts = new Date().toISOString().slice(0, 16) + 'Z';
   const alert = queueAlert({ running: m.busy, queued: m.queued }); if (alert) console.log('::warning::ci-filler: ' + alert);
   const entries = reg.entries.filter(eligible), running = entries.filter(e => isActive(e, m.active)).length;
   const head = `${alert ? '⚠ ' + alert + '\n' : ''}${m.yielding ? 'nhường PR main-red-fix/ui · ' : ''}busy ${m.busy}/${lim.total} · queued ${m.queued} (lượt chờ ${m.queuedRuns}, đói ${m.starved}, check PR chờ ${m.prQueued}) · chỗ cho việc nền ${free} · mục đang chạy ${running}`;

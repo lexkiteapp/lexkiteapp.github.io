@@ -56,7 +56,7 @@ A countable noun passes three tests. You can put **a number** before it, it has 
 - an idea, three ideas
 - one student, five students
 
-An uncountable noun fails all three. You cannot say "two musics" or "an advice", and the noun takes a singular verb.
+An uncountable noun fails all three. You cannot say "two musics" or "an advice", and the noun takes a singular verb. Quantity words such as *none of* work with both groups, as the guide to [either, neither, both and none](/en/blog/either-neither-both-none/) shows with short examples.
 
 - Music helps me concentrate. (not "Musics help")
 - The water is cold.

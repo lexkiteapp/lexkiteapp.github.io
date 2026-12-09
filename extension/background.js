@@ -25,7 +25,7 @@ function imgUrlOk(u) {
 let UI_LANG = pickLang(chrome.i18n && chrome.i18n.getUILanguage ? chrome.i18n.getUILanguage() : navigator.language) || 'en';
 const uiDicts = {};
 const I18NX = ['structs', 'toefl', 'league', 'call', 'handoff'];
-const REMX = ['remind']; // văn bản nhắc học dùng chung với web (Remind.plan) – chỉ add-on nạp, nên tách khỏi I18NX // = BUNDLES.i18nx trong web/js/app.js (test ext-selection.mjs so khớp)
+const REMX = ['remind', 'writecheck', 'ext']; // văn bản nhắc học dùng chung với web (Remind.plan) – chỉ add-on nạp, nên tách khỏi I18NX // = BUNDLES.i18nx trong web/js/app.js (test ext-selection.mjs so khớp)
 // en: chỉ bảng tên cấu trúc ngữ pháp (chữ EN khác có sẵn trong từng file); ngôn ngữ khác: từ điển web đầy đủ
 async function uiDict(lang) {
   if (!lang || lang === 'vi') return {};

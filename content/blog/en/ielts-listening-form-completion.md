@@ -118,6 +118,10 @@ For paper-based tests you have extra time to transfer answers; for the computer-
 | Losing place | missing one answer, then another | Skip and jump to the next gap |
 | Different spelling | *Cheryl* vs *Sheryl* | Write exactly what is spelt |
 
+Gap-fill sentences set similar traps with paraphrase and word limits, so read [how to handle sentence completion](/en/blog/ielts-listening-sentence-completion/) as well.
+
+Once you can handle gap-fill tasks, switch to [IELTS Listening multiple choice questions](/en/blog/ielts-listening-multiple-choice-questions/), where the speaker often mentions every option.
+
 ## How to practise
 
 - **Dictation:** write short audio exactly as you hear it. This trains accuracy in names, numbers and spelling. See our [English dictation practice guide](/en/blog/english-dictation-practice-guide/).

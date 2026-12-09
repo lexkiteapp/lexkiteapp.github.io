@@ -47,7 +47,7 @@ quiz: [
 ---
 **Subject verb agreement** means the verb in a sentence matches its subject in number: a singular subject takes a singular verb, and a plural subject takes a plural verb. In the present simple that usually shows up as one tiny letter, the *-s* on *he works*, and as the choice between *is* and *are*, *has* and *have*, *was* and *were*. The rule itself fits in one line. The difficulty is deciding what the subject really is when other words get in the way.
 
-This guide gives you the core rule, then walks through the cases that cause most mistakes in writing and in exams: phrases between subject and verb, *each* and *every*, *either … or*, collective nouns, *there is / there are*, quantity expressions and *who / which* clauses. It ends with a self-check and answers. It covers standard English; a few points differ slightly between British and American usage, and we say so where it matters.
+This guide gives you the core rule, then walks through the cases that cause most mistakes in writing and in exams: phrases between subject and verb, *each* and *every*, *either … or*, collective nouns, *there is / there are*, quantity expressions and *who / which* clauses. It ends with a self-check and answers. It covers standard English; a few points differ slightly between British and American usage, and we say so where it matters. If you want a closer look at the pairs themselves, our page on [either, neither, both and none](/en/blog/either-neither-both-none/) compares their meaning and verb forms side by side.
 
 ## The core rule of subject verb agreement
 

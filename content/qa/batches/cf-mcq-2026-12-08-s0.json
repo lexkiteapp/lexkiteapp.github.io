@@ -1,0 +1,15 @@
+{
+ "id": "cf-mcq-2026-12-08-s0",
+ "source": "content-factory",
+ "kind": "mcq",
+ "n": 3,
+ "checked": [
+  {
+   "id": "modal-nuance-c1#0",
+   "ok": false,
+   "note": "explain: 'stands to do something' is not a fixed phrase. The correct phrase is 'stand to' (without 'do something').",
+   "by": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+  }
+ ],
+ "status": "rejected"
+}

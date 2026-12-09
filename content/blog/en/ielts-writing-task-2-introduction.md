@@ -159,6 +159,8 @@ A good introduction is a promise. Write it after a one-minute plan, so you know 
 
 For topic words, browse the [vocabulary pages](/en/vocabulary/) and collect synonyms that you can use naturally. For linking sentences between paragraphs, see [linking words for IELTS writing](/en/blog/linking-words-for-ielts-writing/).
 
+After the introduction comes the longest part of the essay, which is covered in [IELTS Writing Task 2 body paragraphs](/en/blog/ielts-writing-task-2-body-paragraphs/).
+
 ## Practise the introduction in Lexkite
 
 Lexkite is an independent learning app and does not contain official IELTS materials. These steps use its writing room and goal planner.

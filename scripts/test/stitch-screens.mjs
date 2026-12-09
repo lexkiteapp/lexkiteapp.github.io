@@ -94,6 +94,7 @@ export const SCREENS = {
   'vocab-hub': 'vocab',
   welcome: 'welcome',
   'welcome-desk': 'welcome',
+  'word-intro': 'lesson/go?ses=1&wi=1', // D6 thẻ âm–hình–câu: Phiên 5 phút (ses) + cờ wi ghim máy này → DRIVE tới thẻ giới thiệu từ đầu tiên
 }; // home = Hôm nay v2 (người đang học, lộ trình đầy đủ trong khối Your path) · today-new = người mới (DRIVE đặt về trạng thái chưa học)
 // Mẫu so sánh: ảnh vẽ từ HTML Stitch v2 (scripts/test/stitch-render.mjs, cùng job CI → out/stitch-v2/png) theo tên màn v2; chưa có thì JPG cũ brand/stitch/
 export const V2REF = {
@@ -142,10 +143,11 @@ export const V2REF = {
   'vocab-hub': 'vocab-hub',
   welcome: 'welcome',
   'welcome-desk': 'welcome-desk',
+  'word-intro': 'app/session/word-intro',
 };
 // Bài thử: trả lời ĐÚNG (App._lsn) tới câu trắc nghiệm đầu tiên – giống bối cảnh mẫu Stitch (câu 3/5, đã chọn đáp án đúng); feedback = bấm Kiểm tra
 // màn cần lái tới trạng thái (bài học/phản hồi/kết quả/truyện/cuộc gọi) – stitch-diff và final-qc dùng CHUNG (từng chỉ lái lesson/feedback → chụp nhầm câu đầu)
-export const DRIVEN = /^(lesson|lsn-levelup|feedback|complete|story|call|today-new|onb-|welcome)/;
+export const DRIVEN = /^(lesson|lsn-levelup|feedback|complete|story|call|today-new|onb-|welcome|word-intro)/;
 export const DRIVE = async k => { const nz = v => String(v).trim().replace(/[.,!?;:]+$/, '').toLowerCase(), q = s => document.querySelector(s), qa = s => [...document.querySelectorAll(s)], w = ms => new Promise(r => setTimeout(r, ms));
   if (/^(lesson|lsn-levelup|feedback|complete)/.test(k) && window.PathTrail) { PathTrail.wordsOf = () => null; await App.routes.lesson('go'); await w(1200); } // ĐỀ QC như story bên dưới: giữ bộ từ thử mà mẫu Stitch vẽ để so như-với-như (nút Lộ trình có từ riêng; bố cục câu dài do ux1-guard + 360 px canh)
   if (/^(onb-|welcome)/.test(k)) { const S = App.state, sel = k === 'welcome' || k === 'welcome-desk' ? ':is(.v2s-welcome, .v2s-welcome-desk)' : '.v2s-' + k; S.settings.onboarded = false; S.cards = {}; S.game.xp = 0; location.hash = /^welcome/.test(k) ? '#/welcome' : '#/welcome/setup?s=' + k.slice(4); for (let i = 0; i < 60 && !q(sel); i++) await w(100); return; } // người có dữ liệu bị chuyển về Hôm nay (docs/specs/welcome.md) → người mới, chỉ trong bộ nhớ
@@ -164,6 +166,17 @@ export const DRIVE = async k => { const nz = v => String(v).trim().replace(/[.,!
       else if (q('.lsn-match')) { for (const a of qa('.lsn-match [data-s="w"]')) { a.click(); const b = q(`.lsn-match [data-s="m"][data-m="${a.dataset.m}"]`); if (b) b.click(); await w(60); } }
       await w(150); if (q('#lsnCheck') && !q('#lsnCheck').disabled) q('#lsnCheck').click(); await w(500); if (q('#lsnNext')) q('#lsnNext').click(); await w(500); }
     const sc = App._lsn && App._lsn.sess.cur, bx = qa('#lsnBody .lsn-opt').find(b => sc && b.dataset.o === String(sc.answer)) || qa('#lsnBody .lsn-opt')[0]; if (bx) bx.click(); await w(200); if (document.activeElement) document.activeElement.blur(); scrollTo(0, 0); return; }
+  if (k === 'word-intro') { // D6: trả lời đúng các bước ôn đầu Phiên (khối A) tới thẻ giới thiệu từ (mẫu word-intro); không tới được → READY đỏ
+    // hồ sơ mẫu = người chọn IELTS chưa kiểm trình độ → lesson/go chuyển về #/home + mời kiểm (ui.js needLevel); bỏ qua kiểm rồi vào lại Phiên (9/12 #3693: .wi-card=0 · hash #/home)
+    App.state.settings.plSkip = true; await App.saveSettings(); { const m = document.getElementById('modal'); if (m) m.hidden = true; } location.hash = '#/home'; await w(300); location.hash = '#/lesson/go?ses=1&wi=1'; await w(1500);
+    for (let n = 0; n < 30 && !q('.wi-card'); n++) { const it = App._lsn && App._lsn.sess.cur; if (!it) break;
+      if (q('#lsnGo')) { q('#lsnGo').click(); await w(300); continue; }
+      if (q('.lsn-opts .lsn-opt')) pick(it);
+      else if (q('#lsnBank')) { const used = new Set(); for (const x of String(it.answer).split(/\s+/)) { const b = qa('#lsnBank .lsn-tile').find(t => !used.has(t) && nz(t.textContent) === nz(x)); if (b) { used.add(b); b.click(); } } }
+      else if (q('#lsnIn')) { q('#lsnIn').value = it.answer; q('#lsnIn').dispatchEvent(new Event('input')); }
+      else if (q('#lsnNoS')) { q('#lsnNoS').click(); await w(300); continue; }
+      await w(150); if (q('#lsnCheck') && !q('#lsnCheck').disabled) q('#lsnCheck').click(); await w(500); if (q('#lsnNext')) q('#lsnNext').click(); await w(500); }
+    if (window.UI && UI.stopSpeak) UI.stopSpeak(); if (document.activeElement) document.activeElement.blur(); scrollTo(0, 0); return; }
   if (k === 'complete' || k === 'lsn-levelup') { // bài thử: trả lời ĐÚNG mọi câu (chọn / xếp / gõ / ghép) tới khi hiện màn kết quả
     for (let n = 0; n < 40 && !q('.lsn-end'); n++) { const it = App._lsn && App._lsn.sess.cur; if (!it) break;
       if (q('#lsnGo')) { q('#lsnGo').click(); await w(300); continue; }
@@ -207,5 +220,6 @@ export const FINAL = [
   { stitch: 'deck', k: 'deck', teacher: null }, { stitch: 'mistakes', k: 'mistakes', teacher: ['thinking'] },
 ];
 export const READY = Object.fromEntries(FINAL.filter(f => f.k && f.ready).map(f => [f.k, f.ready]));
+READY['word-intro'] = '.wi-card'; // D6 (ngoài 13 màn FINAL): chụp khi chưa tới thẻ giới thiệu = đỏ
 Object.assign(READY, { diary: '.vd .txt', score: '.s30 .txt', 'speak-sit': '.v2s-pas-sit', 'speak-drill': '.v2s-pas-drill', 'onb-goal': '.v2s-onb-goal', 'onb-level': '.v2s-onb-level', 'onb-target': '.v2s-onb-target', 'onb-pace': '.v2s-onb-pace', 'onb-ready': '.v2s-onb-ready', welcome: ':is(.v2s-welcome, .v2s-welcome-desk)', 'welcome-desk': ':is(.v2s-welcome, .v2s-welcome-desk)' }); // welcome: điện thoại/máy tính cùng route, chọn khung theo độ rộng // 2 màn Nói (cờ lk.speak=1): trang lỗi/không tải gói = ĐỎ, không xanh giả
 

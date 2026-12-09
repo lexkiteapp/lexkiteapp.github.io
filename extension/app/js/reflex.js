@@ -10,7 +10,7 @@
   const ytOf = src => { try { const u = new URL(src); const id = /youtu\.be$/.test(u.hostname) ? u.pathname.slice(1) : u.searchParams.get('v'); const t = parseInt(String(u.searchParams.get('t') || '0').replace(/s$/, ''), 10) || 0; return id && /^[\w-]{6,15}$/.test(id) ? { id, t } : null; } catch (e) { return null; } };
   const kKey = text => (window.KVoice && window.LISTEN_AUDIO ? (k => (LISTEN_AUDIO.has(k) ? k : ''))(KVoice.lineKey('bf_emma', String(text).trim())) : '');
 
-  function pool() {
+  function pool(dw) {
     const out = [];
     for (const c of Object.values(state.cards || {})) for (const x of c.contexts || []) {
       const y = x.source && ytOf(x.source), n = norm(x.text).split(' ').length;
@@ -20,7 +20,7 @@
     for (const tp of D.TOPICS) for (const w of tp.words) if (w.ex) { const n = norm(w.ex).split(' ').length, k = n >= 4 && n <= 14 ? kKey(w.ex) : ''; if (k) out.push({ kind: 'audio', text: w.ex, key: k, word: w.word }); }
     // Câu trong 30 bài đọc (đã có giọng Kokoro sẵn) – nguồn dự phòng phong phú
     if (out.length < 40 && window.KVoice) for (const r of window.READINGS || []) for (const sen of KVoice.split(r.text || '')) { const n = norm(sen).split(' ').length, k = n >= 5 && n <= 14 ? kKey(sen) : ''; if (k) out.push({ kind: 'audio', text: sen, key: k }); }
-    return UI.shuffle(out).slice(0, 40);
+    return UI.shuffle(dw ? out.filter(it => it.word && dw.has(norm(it.word))) : out).slice(0, 40); // dw: D4 – chỉ câu của thẻ đến hạn
   }
 
   // Tô từng từ: xanh nếu người học nói được (theo thứ tự, cho phép lệch), đỏ nếu thiếu
@@ -37,13 +37,15 @@
   }
 
   routes.reflex = function () {
-    const items = pool().filter(it => it.kind === 'yt' || !window.audioHas || audioHas(it.key)); // bỏ câu chưa có giọng đọc
+    let items = pool().filter(it => it.kind === 'yt' || !window.audioHas || audioHas(it.key)); // bỏ câu chưa có giọng đọc
     view.innerHTML = `
       <div class="page-head"><div><h1>⚡ ${t('Phản xạ 60 giây')}</h1><p class="muted">${t('Nghe một câu ngắn rồi nhại lại ngay – luyện phản xạ nghe nói như người bản xứ.')}</p></div><div class="rx-timer" id="rxT">60</div></div>
       <div class="card rx-stage" id="rxStage" aria-live="polite"></div>
       <div class="row center" style="gap:.6rem;margin-top:1rem"><button class="btn primary lg" id="rxGo" data-lk-primary>▶ ${t('Bắt đầu')}</button><button class="btn" id="rxNext" data-lk-primary hidden>${t('Câu tiếp')} →</button></div>
       <p class="tiny muted center" style="margin-top:.8rem">${t('Mẹo: lưu câu trong video YouTube bằng add-on Lexkite (bấm vào từ trong phụ đề) để luyện đúng những gì bạn đang xem.')}</p>`;
     if (!items.length) { $('#rxStage').innerHTML = `<p class="muted center">${t('Chưa có câu để luyện – hãy lưu vài câu từ YouTube hoặc quay lại sau khi kho giọng đọc cập nhật.')}</p>`; $('#rxGo').hidden = true; return; }
+    let d4 = null; // D4 (#/reflex?src=due, nhóm on): câu của thẻ đến hạn, kết quả về FSRS – chấm theo % từ nói đúng (≥ 80 Nhớ · ≥ 50 Khó · còn lại Quên; < 400 ms → Khó)
+    if (/[?&]src=due\b/.test(location.hash)) App.need('d4').then(() => { const D = window.D4; if (!D || !D.on()) return; const dw = new Set(D.due().map(c => norm(c.word))), own = pool(dw).filter(it => it.kind === 'yt' || !window.audioHas || audioHas(it.key)); if (own.length >= 3) { items = own; d4 = D.round(); } }).catch(() => {});
     let i = 0, left = 60, tick = 0, score = 0, done = 0, audio = null, rec = null, ytTimer = 0, dead = false, miss = 0;
     const alive = () => !dead && document.body.contains($('#rxStage') || document.createElement('i')); // rời trang → bỏ mọi callback muộn (mic, âm thanh, hẹn giờ)
     const stopAll = () => { clearTimeout(ytTimer); if (audio) { audio.pause(); audio = null; } if (rec && rec.stop) try { rec.stop(); } catch (e) { /* bỏ qua */ } const f = $('#rxYT'); if (f) f.remove(); };
@@ -51,15 +53,17 @@
       if (!alive()) return; stopAll(); clearInterval(tick);
       $('#rxStage').innerHTML = `<div class="center" data-lesson-done><div style="font-size:2.4rem">🏁</div><h2>${t('Hết giờ!')}</h2><p>${t('{n} câu · trung bình {p}%', { n: done, p: done ? Math.round(score / done) : 0 })}</p></div>`;
       $('#rxNext').hidden = true; $('#rxGo').hidden = false; $('#rxGo').textContent = '↻ ' + t('Chơi lại');
-      if (done) App.reward({ spoken: done, xp: Game.xpFor('talk', { right: done }) });
+      if (done) App.reward(Object.assign({ spoken: done, xp: Game.xpFor('talk', { right: done }) }, d4 && d4.finish(60000) ? { quizzes: 1 } : {})); // một ván = một lượt nhiệm vụ ngày
     };
     const listen = it => {
       if (!alive()) return;
       $('#rxStage').insertAdjacentHTML('beforeend', `<div class="rx-mic" id="rxMic">🎙️ ${t('Nhại lại câu vừa nghe…')}</div>`);
+      const t0 = Date.now();
       rec = UI.recognize(it.text, state.settings.accent || 'en-GB', {
         result: ({ heard }) => {
           if (!alive()) return;
           const c = colorize(it.text, heard); score += c.pct; done++;
+          if (d4 && it.word) window.D4.record(it.word, window.D4.speakGrade(c.pct, Date.now() - t0)).catch(() => {});
           $('#rxStage').innerHTML = `<div class="rx-sent">${c.html}</div><div class="small muted" style="margin-top:.4rem">${t('Bạn nói')}: “${esc(heard || '…')}” · <b>${c.pct}%</b></div>`;
           Sfx.answer(c.pct >= 80);
           $('#rxNext').hidden = false;
@@ -82,6 +86,7 @@
       }
     };
     $('#rxGo').onclick = () => {
+      if (d4) d4 = window.D4.round();
       i = 0; left = 60; score = 0; done = 0; $('#rxGo').hidden = true; $('#rxT').textContent = left;
       clearInterval(tick); tick = setInterval(() => { if (!alive()) return clearInterval(tick); left--; $('#rxT').textContent = left; if (left <= 0) finish(); }, 1000);
       play();

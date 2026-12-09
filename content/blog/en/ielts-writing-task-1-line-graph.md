@@ -29,6 +29,8 @@ Line graphs, like all charts, belong to Academic Task 1 only. General Training c
 
 Before writing a word, study the chart with these questions:
 
+If the data comes as slices of one whole instead of trends, switch to the approach in [the pie chart guide for Task 1](/en/blog/ielts-writing-task-1-pie-chart/).
+
 1. **What is measured, and in what unit?** Thousands, millions, percentages, tonnes? Copying the unit wrongly is an expensive slip.
 2. **What is the time span?** Past years mean past tenses. Future projections need forms such as *is expected to* or *is predicted to*.
 3. **What is the general direction of each line?** Up, down, stable, or fluctuating.

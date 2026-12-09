@@ -222,6 +222,7 @@ node scripts/test/motion-core.mjs
 node scripts/test/tpl1b-pipeline.mjs
 node scripts/test/video-layout.mjs
 node scripts/test/video-web.mjs
+node scripts/test/video-manifest.mjs
 node scripts/test/qa-classify.mjs
 node scripts/test/shorts-scale.mjs
 node scripts/test/yt-manual.mjs
@@ -288,6 +289,7 @@ node scripts/test/home-logic.mjs
 node scripts/test/vocab-hub.mjs
 node scripts/test/grammar-hub.mjs
 node scripts/test/roleplay-level.mjs
+node scripts/test/roleplay-graph.mjs
 node scripts/test/pron-hub.mjs
 node scripts/test/dict-hub.mjs
 node scripts/test/inline-box.mjs
@@ -484,6 +486,7 @@ node scripts/test/origin-fetch.mjs
 node scripts/test/story-stage.mjs
 node scripts/test/teacher-bubble.mjs --static
 node scripts/test/teacher-mood.mjs --static
+node scripts/test/teach-lines.mjs
 node scripts/test/voice-source.mjs
 node scripts/test/side-menu.mjs
 node scripts/test/site-footer.mjs
@@ -534,6 +537,8 @@ node scripts/test/install-sheet.mjs
 node scripts/build-go.mjs --check
 node scripts/test/go-landing.mjs
 node scripts/test/mistake-variant.mjs
+node scripts/test/ux1-mistakes-variant.mjs
+node scripts/test/mistakes-d5.mjs
 node scripts/test/review-log.mjs
 node scripts/test/adsense-hygiene.mjs
 node scripts/test/play-duel.mjs
@@ -621,6 +626,10 @@ node scripts/test/seo-word-images.mjs
 node scripts/test/social-reliability.mjs
 node scripts/test/social-import-token.mjs
 node scripts/test/first-lesson.mjs
+node scripts/test/first-lesson-words.mjs
+node scripts/test/lesson-session.mjs
+node scripts/test/word-intro.mjs
+node scripts/test/speak-write.mjs
 node scripts/test/cf-paid-deny.mjs
 node scripts/test/learn-counters.mjs
 node scripts/test/streak-tz.mjs
@@ -633,3 +642,5 @@ node scripts/test/cefrj-grammar.mjs
 node scripts/test/sync-algebra.mjs
 node scripts/test/srs-property.mjs
 node scripts/test/preflight.mjs
+node scripts/test/tphoto.mjs
+node scripts/test/cinema-bg.mjs

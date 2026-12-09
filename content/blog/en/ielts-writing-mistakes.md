@@ -51,6 +51,8 @@ Writing is marked on task achievement or response, coherence and cohesion, lexic
 
 **7. Mechanical linking.** *Firstly... Secondly... Moreover... In addition... Furthermore...* in every sentence makes writing sound like a list. Wrong: *Cars are expensive. Moreover, they pollute. Furthermore, they cause traffic. In addition, they are dangerous.* Better: *Cars are expensive to run and, because they add to congestion and pollution, they impose costs on everyone.* For correct use, see [linking words for IELTS writing](/en/blog/linking-words-for-ielts-writing/).
 
+A common slip here is mixing up contrast words, which the lesson on [although, despite, in spite of and however](/en/blog/although-despite-in-spite-of-however/) clears up.
+
 **8. Overusing "However".** Use contrast words where there is a real contrast.
 
 **9. Paragraphs that do not match their topic sentence.** Check that each sentence in a body paragraph supports the first sentence.

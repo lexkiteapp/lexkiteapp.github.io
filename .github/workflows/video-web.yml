@@ -20,7 +20,7 @@ concurrency: { group: video-web, cancel-in-progress: false }
 jobs:
   web:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'cancelled'
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}   # faster-whisper (cổng CU1) chung nhóm runner với Playwright – ci-policy luật 14
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -57,6 +57,12 @@ jobs:
         if: steps.plan.outputs.todo != '0'
         env: { LEXKITE_DRIVE_CLI_KEY: '${{ secrets.LEXKITE_DRIVE_CLI_KEY }}' }   # recipe-first: master from the Drive pool
         run: node scripts/video/web-rendition.mjs build shorts-repo
+      - name: Cổng timing từ (CU1) – lệch đầu từ so với whisper trên âm thanh bản web (median ≤ 100 ms, p95 ≤ 250 ms); đỏ → bản dựng không qua eligible()
+        if: steps.plan.outputs.todo != '0'
+        run: |
+          pip install -q 'faster-whisper==1.0.3' 'numpy==2.1.3'
+          python3 scripts/video/caption_words_qa.py
+          node scripts/video/web-rendition.mjs words
       - name: Đẩy lên R2 (top ~3.000 clip) / GitHub Release dự phòng (CDN media.lexkite.com/video/)
         if: steps.plan.outputs.todo != '0'
         env: { GITHUB_TOKEN: '${{ github.token }}', R2_ACCESS_KEY_ID: '${{ secrets.R2_ACCESS_KEY_ID }}', R2_SECRET_ACCESS_KEY: '${{ secrets.R2_SECRET_ACCESS_KEY }}' }
@@ -73,8 +79,8 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           unset GIT_SSH_COMMAND   # khoá shorts (GITHUB_ENV ở bước trên) đè core.sshCommand của checkout → đẩy main phải bằng BOT_DEPLOY_KEY
-          [ -n "$(git status --porcelain web/data/videos.json content/video/web/captions)" ] || { echo "không có thay đổi"; exit 0; }
-          bash scripts/ci/push-main.sh "video-web: cập nhật bản web của short bản tin" web/data/videos.json content/video/web/captions
+          [ -n "$(git status --porcelain web/data/videos.json content/video/web/captions content/video/web/words-qa.json)" ] || { echo "không có thay đổi"; exit 0; }
+          bash scripts/ci/push-main.sh "video-web: cập nhật bản web của short bản tin" web/data/videos.json content/video/web/captions content/video/web/words-qa.json
           # có URL mới cần IndexNow → gấp (1 build); chỉ cập nhật bản cũ → gom (pages-deploy chờ yên + giãn cách)
           if [ -s .webvid/new-urls.txt ]; then u=true; q=0; else u=false; q=15; fi
           bash scripts/ci/gh-retry.sh gh workflow run pages-deploy.yml --ref main -f urgent=$u -f quiet=$q -f reason="video-web" && echo "đã yêu cầu deploy" || echo "::warning::không gọi được pages-deploy"
@@ -86,6 +92,7 @@ jobs:
           path: |
             .webvid/*/meta.json
             .webvid/*/*.vtt
+            .webvid/*/words.json
             .webvid/plan.json
           retention-days: 14
           if-no-files-found: ignore

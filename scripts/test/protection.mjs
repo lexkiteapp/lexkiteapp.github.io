@@ -14,6 +14,7 @@ import { manifest as zManifest, metadata as zMeta } from '../zenodo-deposit.mjs'
 import { cdxFirst, USES as TM_USES } from '../tm-evidence.mjs';
 import { evidenceReport } from '../lib/evidence.mjs';
 import { recordEvidence } from '../lib/content-registry.mjs';
+import { appSrc } from './lib/app-src.mjs';
 
 let fails = 0, n = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', m); } };
 const throws = (f, m) => { try { f(); ok(false, m); } catch { ok(true, m); } };
@@ -174,7 +175,7 @@ const tdm = JSON.parse(fs.readFileSync('web/.well-known/tdmrep.json', 'utf8'));
 ok(Array.isArray(tdm) && tdm.some(r => r.location === '/*' && r['tdm-reservation'] === 1), 'TDMRep: bảo lưu quyền khai thác văn bản/dữ liệu toàn site');
 ok(/tdm-reservation" content="1"/.test(IP_META) && !/noindex|nofollow|robots/.test(IP_META), 'meta bảo lưu TDM không đụng chỉ mục');
 { const h = themeHead('<head><meta charset="utf-8"><title>t</title></head>'); ok(h.split('tdm-reservation').length === 2 && themeHead(h) === h, 'themeHead chèn meta quyền nội dung 1 lần (idempotent)'); }
-for (const f of ['web/app/index.html', 'web/index.html', 'web/en/terms.html']) { const h = fs.readFileSync(f, 'utf8'); ok(h.includes(IP_META) && /©/.test(h + (f.includes('/app/') ? fs.readFileSync('web/js/app.js', 'utf8') : '')), `${f}: có meta tdm-reservation + dòng ©`); }
+for (const f of ['web/app/index.html', 'web/index.html', 'web/en/terms.html']) { const h = fs.readFileSync(f, 'utf8'); ok(h.includes(IP_META) && /©/.test(h + (f.includes('/app/') ? appSrc() : '')), `${f}: có meta tdm-reservation + dòng ©`); }
 
 // ---------- LICENSE / NOTICE: mã + nội dung © Lexkite, all rights reserved ----------
 const lic = fs.readFileSync('LICENSE', 'utf8'), notice = fs.readFileSync('NOTICE', 'utf8');

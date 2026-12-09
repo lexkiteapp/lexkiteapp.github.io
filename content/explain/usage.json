@@ -380,6 +380,8 @@
 "sc":{}},
 "c|fit-suit-match|match (v)":{"sig":"Your bag ___ your shoes.#matches#suits","m":"gemini-3.6-flash","p":"sth [matches] sth else","ex":["Does this tie match my shirt?","Her scarf matches her gloves."],"en":{"why":"Use *match* when two objects share similar colors, patterns, or styles and go well together.","hook":"Shoes match a bag; clothes suit a person.","wrong":{"suits":"*Suit* means an item looks good on a person, not between two objects."}},
 "sc":{}},
+"c|fit-suit-match|suit (v)":{"sig":"Red really ___ you.#suits#fits","m":"gemini-3.5-flash","p":"sth [suits] sb","ex":["That short haircut really suits you.","Dark green suits her complexion well."],"en":{"why":"Use *suit* when clothing or a colour looks attractive on someone.","hook":"*Suit* = looks good; *fit* = right size.","wrong":{"fits":"*Fit* means being the right size or shape for someone."}},
+"sc":{}},
 "c|fun-funny|fun (adj/n)":{"sig":"The party was really ___.#fun#funny","m":"gemini-3.5-flash","p":"[fun] = enjoyable","ex":["We had a very fun time at the beach.","Board games are always fun to play."],"en":{"why":"Use *fun* to describe an event or activity that is pleasant and enjoyable.","hook":"*Fun* = enjoyable; *funny* = makes you laugh.","wrong":{"funny":"*Funny* means making you laugh or feeling strange, not enjoyable."}},
 "sc":{}},
 "c|fun-funny|funny (adj)":{"sig":"He told a ___ joke.#funny#fun","m":"gemini-3.5-flash","p":"[funny] + joke / story","ex":["That comedian told some really funny stories.","She wore a funny hat to school."],"en":{"why":"Use *funny* to describe something that causes laughter or amusement.","hook":"*Funny* joke = makes laugh; *fun* party = enjoyable.","wrong":{"fun":"*Fun* describes enjoyable activities, not things that cause laughter."}},

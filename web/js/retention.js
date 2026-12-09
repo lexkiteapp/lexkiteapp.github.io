@@ -38,6 +38,14 @@
       while (days.has(keyOf(d))) { n++; d.setDate(d.getDate() - 1); }
       return n;
     },
+    /** Chuỗi tuần 5/7 (cờ wk5): tuần T2→CN có ≥ need ngày tính chuỗi = "tuần đạt"; nghỉ ≤ 7−need ngày không mất tuần. Tuần này chưa đạt thì chưa tính, cũng chưa làm đứt. → { cur: số ngày tuần này, ok: tuần này đã đạt, run: số tuần đạt liên tiếp } */
+    weeks(days, now, need) {
+      need = need || 5; const d = new Date(now || Date.now()); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() - (d.getDay() + 6) % 7);
+      const cnt = () => { let c = 0; const e = new Date(d); for (let i = 0; i < 7; i++) { if (days.has(keyOf(e))) c++; e.setDate(e.getDate() + 1); } return c; };
+      const cur = cnt(), ok = cur >= need; let run = ok ? 1 : 0;
+      for (let i = 0; i < 104; i++) { d.setDate(d.getDate() - 7); if (cnt() < need) break; run++; }
+      return { cur, ok, run };
+    },
     /** Lịch tuần Thứ 2 → CN: done | frozen | miss | today | future */
     week(days, frozen, now) {
       const d = new Date(now || Date.now()), today = keyOf(d); d.setDate(d.getDate() - (d.getDay() + 6) % 7);
@@ -87,6 +95,11 @@
   const streakN = () => (App.streak ? App.streak() : Core.streak(days()));
   const today = () => keyOf(new Date());
   const lsGet = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  // Cờ wk5 (chuỗi tuần 5/7): chỉ trong nhóm đang dùng lớp `ret`. ?wk5=1/0 thử máy này > config wk5 '0' tắt khẩn / '1' bật hết > wk5_pct (≤ 50): nhóm lk.wb < pct bật, [50, 50+pct) đối chứng cùng cỡ
+  const wkCfg = () => { try { return JSON.parse(lsGet('lk.cfg') || '{}').v || {}; } catch (e) { return {}; } };
+  const wkB = () => { let b = lsGet('lk.wb'); if (b == null || isNaN(+b)) { b = String(Math.floor(Math.random() * 100)); try { localStorage.setItem('lk.wb', b); } catch (e) { return 99; } } return +b; };
+  App.wk5Arm = () => { const c = wkCfg(), p = +c.wk5_pct; if (c.wk5 === '0' || c.wk5 === '1' || !(p > 0 && p <= 50)) return ''; const b = wkB(); return b < p ? 'on' : b >= 50 && b < 50 + p ? 'off' : ''; };
+  App.wk5On = () => { try { const q = /[?&]wk5=([01])/.exec(location.search); if (q) localStorage.setItem('lk.wk5', q[1]); const f = lsGet('lk.wk5'); if (f === '1' || f === '0') return f === '1'; const c = wkCfg(); if (c.wk5 === '0') return false; if (c.wk5 === '1') return true; const p = +c.wk5_pct; return p > 0 && wkB() < p; } catch (e) { return false; } };
   const reduce = () => g.matchMedia && g.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const teacherFor = n => (MILESTONES.indexOf(n) % 2 ? 'carlos' : 'ama');
   const teachImg = (who, size, pose) => Chars.slot(who, { pose: pose || 'encourage', size: size >= 128 ? 'm' : 's', cls: 'ret-teach', lazy: true }); // nhân vật: chỉ qua Chars (web/js/characters.js)
@@ -303,7 +316,7 @@ ${Object.keys(FRAMES).map(k => `.rf-${k}{background:${FRAMES[k]}}`).join("")}
     // Lời động viên theo trạng thái thật – mừng việc đã đến, không dọa mất chuỗi (notifications-ux: không gây áp lực)
     const say = o.say || (!n ? t('Bắt đầu chuỗi hôm nay – một bài nhỏ là đủ.') : doneToday ? t('Hôm nay bạn đã giữ chuỗi. Tuyệt lắm!') : g.ST2.flameState(n) === 'frozen' ? t('Băng đã giữ chuỗi cho bạn. Một bài nhỏ là học tiếp được.') : t('Nhịp đều lắm – một bài nhỏ là giữ được chuỗi.'));
     return { n, fl: g.ST2.flameState(n, o), unit1: t('ngày liên tiếp'), say, back: '#/home', teachName: who === 'ama' ? 'Ama' : 'Carlos',
-      teach: Chars.slot(who, { pose: 'encourage', size: 'm', lazy: true }), wk: t('Đã học {a}/7 ngày', { a: got }), week,
+      teach: Chars.slot(who, { pose: 'encourage', size: 'm', lazy: true }), wk: App.wk5On && App.wk5On() ? (() => { const w = Core.weeks(act, Date.now()); return w.run > 1 || (w.run && !w.ok) ? t('Tuần này {a}/5 ngày', { a: Math.min(w.cur, 5) }) + ' · ' + t('Chuỗi tuần: {n}', { n: w.run }) : w.ok ? t('Tuần này đã đạt mục tiêu 5/7 ngày!') : t('Tuần này {a}/5 ngày', { a: Math.min(w.cur, 5) }); })() : t('Đã học {a}/7 ngày', { a: got }), week,
       dows: L, mon: { title: mTitle, cells, al: t('Lịch {m}: đã giữ chuỗi {n} ngày', { m: mTitle, n: mo.learned }), off: mOff },
       fz: { lab: t('{a}/{b} lượt sẵn sàng', { a: fi.left, b: fi.max }), slots: Array.from({ length: fi.max }, (_, i) => ({ v: i < fi.left ? 'on' : 'off' })) },
       ms: { next: nx, pct: Math.min(100, Math.round(n / nx * 100)), title: t('Chuỗi {n} ngày', { n: nx }), got: t('Đã giữ {n} ngày', { n }), left: t('Còn {n} ngày', { n: nx - n }) },

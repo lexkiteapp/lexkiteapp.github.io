@@ -77,6 +77,8 @@ Keep one or two minutes at the end for the conclusion and a quick check; if you 
 
 The wording changes with the question, but the test is always the same: does the reader see that you answered every part?
 
+A two-question prompt deserves a conclusion that answers both parts, and [this walkthrough of two-part questions](/en/blog/ielts-writing-task-2-two-part-questions/) shows how.
+
 {{diagram: d2 | If your conclusion does not touch the item in the right-hand column, a part of the question may look unanswered.}}
 
 Full guides to each type are available in our articles on the [opinion essay](/en/blog/ielts-opinion-essay/), the [discussion essay](/en/blog/ielts-discussion-essay/), the [advantages and disadvantages essay](/en/blog/ielts-advantages-disadvantages-essay/) and the [problem-solution essay](/en/blog/ielts-problem-solution-essay/). Here we look at the ending only.

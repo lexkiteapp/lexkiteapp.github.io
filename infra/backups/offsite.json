@@ -5,16 +5,16 @@
   "repo": "mrquyenbkpro/lexkite-backup",
   "files": {
    "d1/lexkite-d1-main.bak.ndjson": {
-    "sha256": "7acd1cf7be64dec0af0ff22823931be5551aaf8308f80b0052c2b8a99bf842be",
-    "size": 4580185,
-    "src": "lexkite-d1-main-20261207.bak.ndjson",
-    "at": "2026-12-07T09:44:11.634Z"
+    "sha256": "e81f49c38e7576c6eafe1cda4fce2be53f7c7b0bcd444a1656ef27a5ba2bbd76",
+    "size": 4972307,
+    "src": "lexkite-d1-main-20261209.bak.ndjson",
+    "at": "2026-12-09T12:39:58.178Z"
    },
    "code/full.bundle": {
-    "sha256": "6e3b14cb331780346ec2dd97777ce4c550e6bebba1d524213f91abd40a51aedf",
-    "size": 1666301836,
-    "src": "lexkite-repo-20261129.bundle",
-    "at": "2026-12-03T21:17:43.656Z"
+    "sha256": "148d3c2bb4b3a9fa08ae4759511d8ecf06cc058d71877a9ff0f19ac0c6084705",
+    "size": 1769697514,
+    "src": "lexkite-repo-20261208.bundle",
+    "at": "2026-12-08T11:49:50.465Z"
    },
    "code/main-inc.bundle": {
     "sha256": "10e98b15477ca547c3c0a006e040710c643a92d630bd6c6e3dc0242c633b6865",
@@ -27,12 +27,6 @@
     "size": 45895816,
     "src": "lexkite-1.1-12.ipa",
     "at": "2026-12-03T21:19:15.837Z"
-   },
-   "releases/addon-zip/lexkite-addon-2.7.1330-run19.zip": {
-    "sha256": "1212ad07208a290414c09e99943f9767803ee67cb0f9d3dca904be67970f230c",
-    "size": 20955332,
-    "src": "lexkite-addon-2.7.1330-run19.zip",
-    "at": "2026-12-04T15:17:22.163Z"
    },
    "media/m1.bundle": {
     "sha256": "f86fb94ead3abf647d57b416fd946297fe0c3d6163ce7758984268c46e8c8597",
@@ -1138,13 +1132,19 @@
     "src": "2026-11-01-age-be-cover.jpg",
     "at": "2026-12-04T15:30:37.839Z"
    },
-   "releases/android-aab/lexkite-1.1.0-2462.aab": {
-    "sha256": "1c6f0c7fe62c67e008cd1dde6e8295a05daf0fc01ac7145c621d5b2feb4e8f2e",
-    "size": 86686578,
-    "src": "lexkite-1.1.0-2462.aab",
-    "at": "2026-12-07T09:45:06.507Z"
+   "releases/addon-zip/lexkite-addon-2.7.1443-run21.zip": {
+    "sha256": "d961e22e84230d980deb02843e00b0c9ab14bbb63c34ee68b8e0845b03525359",
+    "size": 21948509,
+    "src": "lexkite-addon-2.7.1443-run21.zip",
+    "at": "2026-12-08T11:51:06.266Z"
+   },
+   "releases/android-aab/lexkite-1.1.0-2487.aab": {
+    "sha256": "c7f028898e86c3264867368cf535ff66c1e46c9ee66434cb64d91452a75392f3",
+    "size": 90165618,
+    "src": "lexkite-1.1.0-2487.aab",
+    "at": "2026-12-09T12:41:11.564Z"
    }
   }
  },
- "updated": "2026-12-07T09:45:06.963Z"
+ "updated": "2026-12-09T12:41:42.884Z"
 }

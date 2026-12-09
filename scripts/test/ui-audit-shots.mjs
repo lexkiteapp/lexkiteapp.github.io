@@ -239,6 +239,67 @@ if (!EXT) for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['lig
     }
     fs.appendFileSync(`${OUT}/first-lesson.txt`, `${vn} ${scheme}\n${log.join('\n')}\n`);
   } catch (e) { /* ảnh bài đầu là phụ, không chặn */ }
+  // D6 thẻ âm–hình–câu (cờ wi): Phiên 5 phút ghim ?ses=1&wi=1 → thẻ giới thiệu từ đầu tiên · 2 ảnh: như thật (có ảnh nếu từ có) + ép thiếu ảnh (icon lớp từ) · chỉ ảnh, lỗi không chặn
+  try {
+    for (const noimg of [false, true]) {
+      await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/'); await page.waitForTimeout(300);
+      await page.evaluate(n => { if (n && window.App && !window.__wiVr) { window.__wiVr = App.vimgReady; App.vimgReady = () => Promise.resolve(null); } }, noimg);
+      await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/lesson/go?ses=1&wi=1'); await page.waitForTimeout(2500);
+      for (let i = 0; i < 14 && !(await page.$('.wi-card')); i++) { let b = null; for (const q of ['#nextQ:not([disabled])', '#gotIt:not([disabled])', '#lsnGo:not([disabled])', '#lsnNext:not([disabled])', '#lsnSk', '#lsnIdk:not([disabled])']) { b = await page.$(q); if (b) break; } if (!b) break; await b.evaluate(e => e.click()).catch(() => {}); await page.waitForTimeout(900); }
+      await page.waitForTimeout(900); await page.addStyleTag({ content: still }).catch(() => {});
+      const nm = 'wi_card' + (noimg ? '_noimg' : ''), f = `${OUT}/shots/${vn}-${scheme}-${nm}.jpg`; await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: nm, f });
+      fs.appendFileSync(`${OUT}/first-lesson.txt`, `WI ${vn} ${scheme} ${nm}: ${(await page.$('.wi-card')) ? 'thẻ wi' : 'KHÔNG tới thẻ wi'}\n`);
+      await page.evaluate(() => { if (window.__wiVr) { App.vimgReady = window.__wiVr; delete window.__wiVr; } });
+    }
+    await page.evaluate(() => { try { localStorage.removeItem('lk.wi'); localStorage.removeItem('lk.ses'); } catch (e) {} });
+  } catch (e) { /* ảnh thẻ wi là phụ, không chặn */ }
+  // D7 nói/viết có phản hồi (cờ sw): Phiên ?ses=1 với sw=0 (trước, nhóm đối chứng) và sw=1 (sau) · bước nói: lời giả (máy CI không có micro) → sau: chấm từng từ + Nghe mẫu/Nghe lại mình,
+  // trước: dòng "Bạn nói: …" như bản cũ · bước viết (#lsn.ses-w, KHÔNG nhầm ô gõ từ): gõ câu sai → sau: bấm Kiểm tra, chờ khối câu đã sửa + Vì sao; trước: nhóm đối chứng không có Kiểm tra (nút Xong đi tiếp) nên chụp ô đã gõ + câu mẫu
+  // đo: cuộn ngang, nút < 44 px, khối phản hồi che nút chân → ghi first-lesson.txt (SWM …) · chỉ ảnh, lỗi không chặn
+  try {
+    if (VPS[vn] && VPS[vn].width) await page.setViewportSize(vn === 'm' ? { width: 390, height: 844 } : { width: 1280, height: 800 }); // brief D7: ảnh 390 + 1280
+    const BTN = ['#nextQ:not([disabled])', '#gotIt:not([disabled])', '#lsnGo:not([disabled])', '#lsnNext:not([disabled])', '#lsnSk', '#lsnIdk:not([disabled])'];
+    const step = async () => { for (const q of BTN) { const b = await page.$(q); if (b) { await b.evaluate(e => e.click()).catch(() => {}); await page.waitForTimeout(600); return true; } } return false; };
+    const WR = '#lsn.ses-w #lsnBody .lsn-in', SAY = '#lsnMic';
+    const measure = async nm => fs.appendFileSync(`${OUT}/first-lesson.txt`, `SWM ${vn} ${scheme} ${nm}: ` + await page.evaluate(() => {
+      const de = document.documentElement, hs = de.scrollWidth > de.clientWidth + 1 ? `cuộn ngang ${de.scrollWidth}>${de.clientWidth}` : 'không cuộn ngang';
+      const bs = [...document.querySelectorAll('.sw-ab .btn, #lsnGo, #lsnSk, #lsnMic')].filter(b => b.offsetParent), small = bs.filter(b => b.getBoundingClientRect().height < 44).map(b => b.id || b.dataset.sw || b.className);
+      const fb = document.querySelector('.sw-spk, .sw-wr, .sw-tip'), r = fb && fb.getBoundingClientRect(), cover = r ? bs.filter(b => { const q = b.getBoundingClientRect(); return !fb.contains(b) && q.top < r.bottom && q.bottom > r.top && q.left < r.right && q.right > r.left; }).map(b => b.id) : [];
+      return `${hs} · nút <44px: ${small.join(',') || 'không'} · khối che nút: ${cover.join(',') || 'không'}`; }) + '\n');
+    for (const sw of ['0', '1']) {
+      const tag = sw === '1' ? '' : '_before';
+      await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/'); await page.waitForTimeout(300);
+      const off0 = await page.evaluate(() => { let v = ''; try { v = localStorage.getItem('lk.lsn.off') || ''; localStorage.removeItem('lk.lsn.off'); } catch (e) {} return v; }); // các khối chụp trước có thể đã bấm "Không nói được" (tắt nói 1 giờ) → Phiên đổi bước nói thành chọn nghĩa
+      if (off0) fs.appendFileSync(`${OUT}/first-lesson.txt`, `SW ${vn} ${scheme}: gỡ lk.lsn.off=${off0}\n`);
+      await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, `#/lesson/go?ses=1&sw=${sw}`); await page.waitForTimeout(2500);
+      // "chống nản" của Session (sai 2 câu liền → đưa bài dễ lên trước) có thể đẩy bước viết lên TRƯỚC bước nói → gặp bước nào chụp bước đó, bỏ qua (không trừ điểm) rồi đi tiếp tới bước còn lại
+      let sayAt = false, inp = null, fbk = false;
+      for (let i = 0; i < 80 && !(sayAt && inp); i++) {
+        if (!sayAt && await page.$(SAY)) {
+          sayAt = true;
+          await page.evaluate(on => { const el = document.getElementById('lsnHeard'), b = document.querySelector('#lsnBody b, #lsnBody [lang="en"], #lsnBub b'), tgt = ((b && b.textContent) || 'I drink coffee every morning').trim(), w = tgt.split(/\s+/), heard = w.filter((x, i) => w.length < 2 || i !== 1).join(' ');
+            if (!el) return; if (on && window.SpeakWrite) SpeakWrite.speak(el, { target: tgt, heard, audio: 'blob:demo', say: () => {}, note: '' }); else el.textContent = (window.t ? t('Bạn nói: {s}', { s: heard }) : 'You said: ' + heard); el.scrollIntoView({ block: 'center' }); }, sw === '1');
+          await page.waitForTimeout(400); await page.addStyleTag({ content: still }).catch(() => {});
+          const f = `${OUT}/shots/${vn}-${scheme}-sw_say${tag}.jpg`; await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: 'sw_say' + tag, f }); await measure('sw_say' + tag);
+          if (!(await step())) break; continue;
+        }
+        const wr = !inp && await page.$(WR);
+        if (wr) {
+          inp = wr;
+          const w = await page.evaluate(() => { const m = /[“"«„]([^”"»“]+)[”"»“]/.exec((document.getElementById('lsnBub') || {}).textContent || ''); return m ? m[1] : 'coffee'; });
+          await wr.fill(`i could of used ${w} yesterday`).catch(() => {});
+          if (sw === '1') { const go = await page.$('#lsnGo'); if (go) { await go.evaluate(e => e.click()); await page.waitForSelector('#swWr .sw-wr, #swWr .sw-tip', { timeout: 8000 }).catch(() => {}); } fbk = !!(await page.$('#swWr .sw-wr, #swWr .sw-tip')); }
+          await page.evaluate(() => { const x = document.getElementById('swWr') || document.querySelector('#lsnBody .lsn-in'); if (x) x.scrollIntoView({ block: 'center' }); });
+          await page.waitForTimeout(300); await page.addStyleTag({ content: still }).catch(() => {});
+          const f = `${OUT}/shots/${vn}-${scheme}-sw_write${tag}.jpg`; await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: 'sw_write' + tag, f }); await measure('sw_write' + tag);
+          const sk = await page.$('#lsnSk'); if (sk) { await sk.evaluate(e => e.click()); await page.waitForTimeout(600); continue; }
+        }
+        if (!(await step())) break;
+      }
+      fs.appendFileSync(`${OUT}/first-lesson.txt`, `SW ${vn} ${scheme} sw=${sw}: ${sayAt ? 'tới bước nói' : 'KHÔNG tới bước nói'} · ${inp ? 'tới bước viết' : 'KHÔNG tới bước viết'}${sw === '1' ? (fbk ? ' · có phản hồi viết' : ' · KHÔNG có phản hồi viết') : ''}\n`);
+    }
+    await page.evaluate(() => { try { localStorage.removeItem('lk.sw'); localStorage.removeItem('lk.ses'); } catch (e) {} });
+  } catch (e) { /* ảnh D7 là phụ, không chặn */ } finally { if (VPS[vn] && VPS[vn].width) await page.setViewportSize({ width: VPS[vn].width, height: VPS[vn].height }).catch(() => {}); }
   // Ôn thẻ (#/review → phiên): mặt trước → mặt sau → cuộn tới đáy, thường + chữ lớn (125%) · chỉ ảnh + đo, ép chế độ 'flip' để có thẻ lật như người học thường gặp
   try {
     for (const big of [false, true]) {
@@ -259,6 +320,27 @@ if (!EXT) for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['lig
       if (sty) await sty.evaluate(e => e.remove());
     }
   } catch (e) { console.warn('⚠ ảnh ôn thẻ lỗi (phụ, không chặn):', e && e.message); }
+  // Phiên 5 phút (cờ ses, docs/specs/session-5min.md): #/lesson/go?ses=0 (trước) vs ?ses=1 (sau) – tối đa 24 bước (giới thiệu/ghép/câu hỏi/viết; bấm Tiếp tục hoặc Bỏ qua), chỉ ảnh, lỗi không chặn
+  try {
+    const sesErr = e => fs.appendFileSync(`${OUT}/first-lesson.txt`, `PAGEERR ${vn} ${scheme}: ${String(e && (e.stack || e.message) || e).slice(0, 400)}\n`); page.on('pageerror', sesErr);
+    for (const [on, solve] of [[1, true], [0, false]]) { // ses=1 TRƯỚC: lượt đầu xong bài sẽ đẩy lộ trình sang nút kế (có thể là 'listen' – Phiên không áp dụng); ses=1 tự giải ghép cặp (match_done) rồi đi tiếp tới Giới thiệu/Viết
+      await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/'); await page.waitForTimeout(300);
+      await page.evaluate(h => { location.hash = h; scrollTo(0, 0); }, '#/lesson/go?ses=' + on); await page.waitForTimeout(2500);
+      let same = 0, prevTxt = '';
+      for (let i = 0; i < 24; i++) {
+        await page.addStyleTag({ content: still }).catch(() => {}); const f = `${OUT}/shots/${vn}-${scheme}-ses${on}${solve ? 'm' : ''}_step${i}.jpg`;
+        await page.screenshot({ path: f, type: 'jpeg', quality: 70 }).catch(() => {}); shots.push({ vn, scheme, name: `ses${on}_step${i}`, f });
+        { const ov = await page.evaluate(() => { const W = innerWidth; let w = null; for (const e of document.querySelectorAll('#view *')) { const r = e.getBoundingClientRect(); if (r.width && (r.right > W + 1 || r.left < -1) && (!w || r.width > w.r.width)) w = { e, r }; } const ch = []; for (let e = w && w.e; e && e.id !== 'view' && ch.length < 6; e = e.parentElement) { const r = e.getBoundingClientRect(); ch.push(e.tagName + '.' + String(e.className).slice(0, 40) + '#' + e.id + ' ' + Math.round(r.left) + '..' + Math.round(r.right)); } return w ? ch.join(' < ') + ' /' + W : ''; }).catch(() => ''); if (ov) fs.appendFileSync(`${OUT}/first-lesson.txt`, `OVERFLOW ${vn} ${scheme} ses${on} step${i}: ${ov}\n`); }
+        if (solve && (await page.$('.lsn-match [data-s=w][data-m]:not([disabled])'))) { await page.evaluate(async () => { const ms = [...new Set([...document.querySelectorAll('.lsn-match [data-s=w][data-m]')].map(e => e.dataset.m))]; for (const m of ms) { for (const sd of ['w', 'm']) { const e = document.querySelector(`.lsn-match [data-s=${sd}][data-m="${m}"]`); if (e) e.click(); await new Promise(r => setTimeout(r, 120)); } } }).catch(() => {}); await page.waitForTimeout(900); await page.addStyleTag({ content: still }).catch(() => {}); await page.screenshot({ path: `${OUT}/shots/${vn}-${scheme}-ses${on}_match_done.jpg`, type: 'jpeg', quality: 70 }).catch(() => {}); } // ghép cặp: tự giải (bấm từ rồi nghĩa cùng data-m) để audit đi tiếp, đặc biệt AR/RTL
+        { const tx = await page.evaluate(() => (document.getElementById('view') || document.body).innerText.slice(0, 400)).catch(() => ''); same = tx === prevTxt ? same + 1 : 0; prevTxt = tx; if (same >= 2) { fs.appendFileSync(`${OUT}/first-lesson.txt`, `STUCK ${vn} ${scheme} ses${on} step${i}: màn không đổi sau 3 lần bấm (hồi quy: kẹt sau ghép cặp AR)\n`); break; } }
+        if (await page.$('#lsnNext')) await page.waitForTimeout(800); // nút Tiếp tục khoá ~0,5 s sau chấm
+        let b = null; for (const q of ['#nextQ:not([disabled])', '#gotIt:not([disabled])', '#lsnGo:not([disabled])', '#lsnNext:not([disabled])', '#lsnSk', '#lsnIdk:not([disabled])']) { b = await page.$(q); if (b) break; } // theo THỨ TỰ ưu tiên: page.$('a, b') lấy phần tử đầu theo DOM – #lsnIdk (đứng trước #lsnNext) bị bấm thay Tiếp tục → kẹt sau ghép cặp (AR)
+        b = b || (await page.locator('#view button').filter({ hasText: /don.t know|show answer|skip|bỏ qua/i }).locator('visible=true').first().elementHandle({ timeout: 600 }).catch(() => null)); if (!b) break; await b.evaluate(e => e.click()).catch(() => {}); await page.waitForTimeout(600);
+      }
+    }
+    await page.evaluate(() => { try { localStorage.removeItem('lk.ses'); } catch (e) {} });
+    page.off('pageerror', sesErr);
+  } catch (e) { /* ảnh Phiên là phụ, không chặn */ }
   const list = [...ROUTES.slice(1).map(r => [r, null]), ...STATES];
   for (const [r, st] of list) {
     errs.length = 0;

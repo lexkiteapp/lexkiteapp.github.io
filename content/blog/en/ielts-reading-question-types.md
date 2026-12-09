@@ -57,6 +57,8 @@ You choose one or more answers from a list. Wrong options are usually partly rig
 
 These tasks test whether you can compare meaning exactly. The key distinction is False (the text contradicts the statement) versus Not Given (the text does not address it). A full method is in [True False Not Given: how to tell False from Not Given](/en/blog/ielts-reading-true-false-not-given/). Yes/No/Not Given works the same way but asks about the writer's views and claims.
 
+For the opinion-based variant, read the full strategy for [Yes/No/Not Given questions](/en/blog/ielts-reading-yes-no-not-given/).
+
 ## Matching headings
 
 For matching headings you choose the best title for each paragraph. Read the first and last sentences of the paragraph for the main idea, then compare with the list; some headings are too narrow or too broad, and several can share a word with the text. The dedicated guide to [matching headings](/en/blog/ielts-reading-matching-headings/) shows how to avoid detail traps.

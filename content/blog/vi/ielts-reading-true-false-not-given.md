@@ -36,7 +36,7 @@ quiz: [
 ---
 Có một kiểu câu hỏi khiến rất nhiều bạn đọc hiểu bài khá tốt mà vẫn mất điểm: **True False Not Given**. Bạn đọc đoạn văn, thấy câu phát biểu "nghe có vẻ sai", chọn False – rồi đáp án lại là Not Given. Lý do không nằm ở vốn từ, mà ở chỗ ta chưa nắm luật chơi. Dạng bài này không hỏi bạn nghĩ gì về thế giới, nó chỉ hỏi: **bài đọc nói gì**. Khi hiểu đúng điều đó, tỉ lệ đúng tăng lên rõ rệt mà không cần học thêm từ nào.
 
-Bài này đi từ định nghĩa, qua ranh giới khó nhất giữa False và Not Given, đến một quy trình 4 bước bạn có thể dùng ngay trong bài thi 60 phút.
+Bài này đi từ định nghĩa, qua ranh giới khó nhất giữa False và Not Given, đến một quy trình 4 bước bạn có thể dùng ngay trong bài thi 60 phút. Dạng chọn một trong bốn đáp án có bẫy khác hẳn, được phân tích trong bài [câu hỏi trắc nghiệm IELTS Reading](/vi/blog/ielts-reading-cau-hoi-trac-nghiem/).
 
 ## True False Not Given là gì và vì sao dễ nhầm?
 
@@ -59,6 +59,8 @@ Lý do người học hay nhầm:
 ## Ranh giới False và Not Given: câu hỏi kiểm tra duy nhất
 
 Hãy tự hỏi đúng một câu: **"Bài đọc có câu nào mâu thuẫn trực tiếp với câu phát biểu không?"**
+
+Dạng hỏi quan điểm tác giả có cách làm riêng, xem bài [IELTS Reading Yes/No/Not Given](/vi/blog/ielts-reading-yes-no-not-given-meo-lam-bai/).
 
 - Có câu mâu thuẫn → **False**.
 - Không có câu nào xác nhận, cũng không có câu nào mâu thuẫn → **Not Given**.

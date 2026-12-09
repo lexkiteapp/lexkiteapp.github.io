@@ -31,6 +31,8 @@ The public band descriptors draw a clear line. At band 6, cohesive devices are u
 
 Group connectors by what they do, not alphabetically. Notice the grammar column: some words join two clauses inside one sentence; others start a new sentence.
 
+Contrast words are often confused, so check [although, despite, in spite of and however](/en/blog/although-despite-in-spite-of-however/) before you use them.
+
 | Function | Joins clauses in one sentence | Starts or links a new sentence | Followed by a noun phrase |
 |---|---|---|---|
 | Addition | *and*, *not only … but also* | *Moreover,* *In addition,* *Furthermore,* | *in addition to*, *as well as* |

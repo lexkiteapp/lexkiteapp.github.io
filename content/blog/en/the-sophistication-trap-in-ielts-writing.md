@@ -68,6 +68,8 @@ Academic examiners immediately penalize absolute claims because they lack intell
 
 To escape the sophistication trap, inspect the official Band 8 descriptors for Lexical Resource:
 
+Structures such as [inversion in English](/en/blog/inversion-in-english/) can also sound forced when they are not needed, so learn when to use them.
+
 > *"Uses a wide range of vocabulary fluently and flexibly to convey precise meanings; skillfully uses uncommon lexical items, but there may be occasional inaccuracies in word choice and collocation; produces rare errors in spelling and/or word formation."*
 
 Notice the critical phrase: **to convey precise meanings**. "Uncommon" in IELTS does not mean archaic 18th-century vocabulary; it means topic-specific collocations.

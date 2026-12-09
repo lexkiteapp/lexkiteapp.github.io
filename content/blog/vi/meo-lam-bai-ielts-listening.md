@@ -51,6 +51,8 @@ Người nói trong IELTS rất hay sửa lại thông tin vừa nói. Ví dụ 
 
 Câu hỏi viết *"inexpensive"*, người nói lại nói *"it won't cost you much"*. Với câu chọn đáp án, cả ba phương án thường đều được nhắc tới trong bài nghe – chỉ một phương án khớp đúng nghĩa. Đừng chọn vì "nghe thấy từ đó". Nguyên tắc này cũng giúp ích khi bạn phân biệt [False và Not Given ở phần Reading](/vi/blog/ielts-reading-true-false-not-given/).
 
+Cách phân biệt đáp án thật với phương án gây nhiễu được hướng dẫn kỹ trong bài [IELTS Listening câu hỏi trắc nghiệm](/vi/blog/ielts-listening-cau-hoi-trac-nghiem/).
+
 ### 4. Đánh vần và số: luyện riêng, đừng xem nhẹ
 
 Phần 1 thường có tên người, tên đường được đánh vần. Hãy chắc chắn bạn phân biệt được:
@@ -63,6 +65,8 @@ Phần 1 thường có tên người, tên đường được đánh vần. Hãy
 ### 5. Chính tả là điểm, không phải chi tiết phụ
 
 Viết sai chính tả thì câu đó không được tính. Những từ hay sai: *accommodation, environment, government, library, February, necessary, Wednesday*. Hãy lập danh sách riêng và chép lại vài lần mỗi tuần. Đưa những từ này vào [quy trình học từ vựng IELTS bảy bước](/vi/blog/cach-hoc-tu-vung-ielts-hieu-qua/) sẽ giúp bạn nhớ cả nghĩa lẫn mặt chữ.
+
+Lỗi chính tả hay xuất hiện khi điền từ vào câu, nên hãy luyện thêm với bài [điền vào câu trong Listening](/vi/blog/ielts-listening-dien-vao-cau/).
 
 ### 6. Số ít, số nhiều và đuôi -s
 

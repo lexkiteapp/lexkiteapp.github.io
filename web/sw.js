@@ -93,6 +93,7 @@ self.addEventListener('fetch', e => {
   }
   if (e.request.method !== 'GET' || url.origin !== location.origin) return; // API từ điển luôn đi mạng
   if (url.pathname.startsWith('/data/lex/')) return; // mảnh kho từ: immutable + IndexedDB (lex.js)
+  if (url.pathname.endsWith('.mp4')) return; // clip (giáo viên ảnh): trình duyệt cần Range/206 – SW không cache/không trả 200 thay 206 (Safari vỡ phát)
   // JS/CSS theo mã băm (/h/…, scripts/build-hash.mjs): nội dung không bao giờ đổi → cache-first, không hỏi lại máy chủ. Trang cũ (cache) trỏ tên băm
   // đã gỡ ở lần deploy mới → 404/trang HTML → lấy file gốc cùng đường dẫn (bản mới nhất) thay vì vỡ trang; mất mạng → bản gốc trong cache.
   if (HASHED.test(url.pathname)) {

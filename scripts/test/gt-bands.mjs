@@ -9,7 +9,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '.
 const sb = { MODELS: [] };
 sb.self = sb;
 vm.createContext(sb);
-for (const f of ['web/js/write/gt-letters.js', 'web/cpack/write/gt-bands.js']) vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), sb, { filename: f });
+for (const f of ['web/cpack/write/gt-letters.js', 'web/cpack/write/gt-bands.js']) vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), sb, { filename: f });
 
 const fails = [];
 const bad = (m) => fails.push(m);

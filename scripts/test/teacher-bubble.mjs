@@ -36,6 +36,7 @@ ok(!/tick\.(mp3|wav)|typing-?sound|sfx\/(?!pop)/i.test(src) && !fs.existsSync(W(
   ok(tts.length === 1 && tts[0] > a && tts[0] < b, 'UI.tts chỉ gọi 1 lần, bên trong startVoice (nút 🔊) – attach không bao giờ tự đọc'); void calls;
   ok(/who: 'ama', gender: 'f'/.test(src), "giọng yêu cầu = Ama nữ (who:'ama', gender:'f' → Kokoro af_heart / giọng máy nữ)");
   ok(/btn\.hidden = !p/.test(src) && /genderOf\(v\.name\) === 'f'/.test(src), 'nút 🔊 ẩn khi không có giọng nữ cho ngôn ngữ giao diện (không giả)');
+  ok(/ph === 'james' \? \{ who: 'carlos', gender: 'm' \}/.test(src) && /LA\.genderOf\(v\.name\) === 'm'/.test(src), 'giáo viên ảnh James (tphoto): giọng Carlos nam, nút 🔊 chỉ khi có giọng nam');
 }
 { const ux = read('js/ux1.js'); const f = ux.slice(ux.indexOf('function sayIn'), ux.indexOf('// ---------- CSS')); ok(/TeacherBubble\.attach/.test(f) && !/SayText/.test(f), 'Hôm nay (ux1.js sayIn) dùng TeacherBubble, không còn SayText'); ok(!/tts\(|speak\(/.test(f), 'sayIn không tự đọc'); }
 ok(/Chars\.slot\('ama', Object\.assign\([^;]*hip: true/.test(read('js/ux1.js')), 'Hôm nay/Welcome: chỗ giáo viên hip:true (lộ tới hông như mẫu streak) – trang thử dựng y như vậy');

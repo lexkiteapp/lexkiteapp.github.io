@@ -1,7 +1,8 @@
 // 🎬 Video bài học trên web (docs/VIDEO-SCALE-PLAN.md §10): schema manifest + xếp hạng + chọn clip + phụ đề + câu đố + gắn thẻ.
 //   node scripts/test/video-web.mjs [--schema-only]
 import fs from 'node:fs'; import { createRequire } from 'node:module';
-import { validateManifest, eligible, webScore, sentences, enCues, vtt, quizFor, tagLesson, titleOf, slugOf, blogMatch, MANIFEST, readJSON, assetVerdict, verifyAssets } from '../lib/video-web.mjs';
+import { spawnSync } from 'node:child_process';
+import { validateManifest, eligible, webScore, sentences, enCues, vtt, wordsOf, wordTokens, validateWords, wordsFailed, wordsPending, WORDS_QA, CAPTIONS_DIR, quizFor, tagLesson, titleOf, slugOf, blogMatch, MANIFEST, readJSON, assetVerdict, verifyAssets } from '../lib/video-web.mjs';
 import { appSrc } from './lib/app-src.mjs';
 const require = createRequire(import.meta.url);
 let fail = 0; const ok = (c, m) => { if (!c) { fail++; console.error('✗ ' + m); } };
@@ -67,6 +68,34 @@ const tl = { shots: [{ t0: 0, lines: [{ id: 'n_x_1', words: text.n_x_1.split(' '
 const ss = sentences(tl, text); ok(ss.length === 2 && ss[0].s === 1 && ss[1].s === 6.2 && ss[0].e < ss[1].s, 'sentences: ' + JSON.stringify(ss.map(x => [x.s, x.e])));
 const cs = enCues(ss); ok(cs.length >= 3 && cs.every(c => c.text.length <= 42 && c.e > c.s), 'enCues ≤ 42 ký tự');
 const v = vtt(cs); ok(/^WEBVTT\n\n1\n00:00:01\.000 --> /.test(v) && !/-->.*-->/.test(v.split('\n').find(l => l.includes('-->'))) , 'vtt');
+
+// 5b) timing từ (CU1): words.json = [{w,s,e}] ms, khớp token transcript; cổng đo lệch ở caption_words_qa.py (CI)
+const text2 = { n_x_1: text.n_x_1, n_x_2: 'Of course, sir.' };
+const tl2 = { shots: [{ t0: 0, lines: [{ id: 'n_x_1', words: text.n_x_1.split(' ').map((w, i) => [1 + i * 0.3, 1.25 + i * 0.3, 0]) }] }, { t0: 6, lines: [{ id: 'n_x_2', words: [[6.2, 6.5, 0], [6.55, 6.9, 0], [7, 7.3, 0]] }] }] };
+const s2 = sentences(tl2, text2), wd = wordsOf(s2), tok = s2.flatMap(x => wordTokens(x.text));
+ok(wd && wd.length === tok.length && wd[0].w === 'Could' && wd[0].s === 1000 && wd.at(-1).w === 'sir.', 'wordsOf: ' + JSON.stringify(wd && wd.slice(-2)));
+ok(!validateWords(wd, tok, 8).length, 'validateWords: mẫu đúng hợp lệ: ' + validateWords(wd, tok, 8));
+ok(wordsOf(ss) === null, 'wordsOf: thiếu mốc từ ở một câu → null (không karaoke)');
+const mut = f => { const b = JSON.parse(JSON.stringify(wd)); f(b); return validateWords(b, tok, 8); };
+ok(mut(b => { b[3].s = b[2].s - 10; }).some(x => /đơn điệu|chồng/.test(x)), 'validateWords bắt không đơn điệu');
+ok(mut(b => { b[2].e = b[3].s + 50; }).some(x => /chồng/.test(x)), 'validateWords bắt từ chồng nhau');
+ok(mut(b => { b.at(-1).e = 9000; }).some(x => /vượt thời lượng/.test(x)), 'validateWords bắt vượt thời lượng');
+ok(mut(b => { b.pop(); }).some(x => /≠/.test(x)), 'validateWords bắt thiếu token');
+ok(mut(b => { b[1].w = 'extra'; }).some(x => /token/.test(x)), 'validateWords bắt sai chữ');
+ok(mut(b => { b[0].s = 1.5; }).some(x => /số nguyên/.test(x)), 'validateWords bắt mốc không phải số nguyên ms');
+ok(validateManifest({ version: 1, items: [{ ...good, words_en: 'https://media.lexkite.com/video/news_bank_three_15d51e/words-0123abcd.json' }] }).length === 0, 'manifest nhận words_en hợp lệ');
+ok(validateManifest({ version: 1, items: [{ ...good, words_en: 'https://evil.example/words.json' }] }).length > 0, 'manifest bắt words_en lạ');
+ok(wordsFailed({ a: { rev: 'r1', ok: false } }, 'a', 'r1') && !wordsFailed({ a: { rev: 'r1', ok: false } }, 'a', 'r2') && !wordsFailed({ a: { rev: 'r1', ok: true } }, 'a', 'r1'), 'sổ cổng: chỉ bản dựng ĐÚNG rev và ok=false bị loại');
+ok(wordsPending({}, 'a', 'r1') && wordsPending({ a: { rev: 'r0', ok: true } }, 'a', 'r1') && !wordsPending({ a: { rev: 'r1', ok: false } }, 'a', 'r1'), 'sổ cổng: chưa đo / đổi rev → dựng lại; đã đo (kể cả đỏ) → không dựng lại mỗi ngày');
+const led = readJSON(WORDS_QA, {}); ok(Object.values(led).every(e => typeof e.rev === 'string' && typeof e.ok === 'boolean'), 'sổ words-qa.json đúng dạng');
+for (const f of fs.existsSync(CAPTIONS_DIR) ? fs.readdirSync(CAPTIONS_DIR).filter(f => /\.words\.json$/.test(f)) : []) {   // tệp thật đã vào kho: khớp transcript + thời lượng, và sổ ghi ok
+  const id = f.replace(/\.words\.json$/, ''), cap = readJSON(`${CAPTIONS_DIR}/${id}.json`), it = man.items.find(x => x.id === id);
+  ok(cap && it, `${f}: thiếu captions/${id}.json hoặc mục manifest`); if (!cap || !it) continue;
+  const e = validateWords(readJSON(`${CAPTIONS_DIR}/${f}`), cap.transcript.flatMap(x => wordTokens(x.text)), it.duration); ok(!e.length, `${f}: ${e.join('; ')}`);
+  ok(led[id] && led[id].ok === true, `${f}: sổ words-qa.json phải ghi ok cho ${id}`);
+}
+const py = spawnSync('python3', ['scripts/video/caption_words_qa.py', '--self-test'], { encoding: 'utf8' });
+if (py.error) console.log('⚠ video-web: không có python3 – bỏ qua self-test cổng timing từ'); else ok(py.status === 0, 'caption_words_qa.py --self-test (lệch 300 ms phải làm cổng đỏ): ' + (py.stdout + py.stderr).slice(-300));
 
 // 6) câu đố + thẻ trên kịch bản thật (content/video/cine/news)
 const lines = Object.fromEntries((readJSON('content/video/cine/news/lines.json', {}).lines || []).map(l => [l.id, l.text]));

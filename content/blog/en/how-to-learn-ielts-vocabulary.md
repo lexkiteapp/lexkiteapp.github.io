@@ -33,7 +33,7 @@ Learners from different backgrounds lose marks in slightly different places. Spe
 
 ### Step 1: Check your base before chasing "IELTS words"
 
-IELTS texts are built on everyday high-frequency words. If those are shaky, academic words will not save you, because you will still misunderstand the sentences around them. A quick way to check: read a short article on a familiar topic and underline every word you could not explain to a friend. If more than one word in twenty is underlined, spend a few weeks on core vocabulary first. The free [IELTS vocabulary lists by topic](/en/vocabulary/) are a useful map of what comes next.
+IELTS texts are built on everyday high-frequency words. If those are shaky, academic words will not save you, because you will still misunderstand the sentences around them. A quick way to check: read a short article on a familiar topic and underline every word you could not explain to a friend. If more than one word in twenty is underlined, spend a few weeks on core vocabulary first. The free [IELTS vocabulary lists by topic](/en/vocabulary/) are a useful map of what comes next. When you are ready to practise a theme, [IELTS vocabulary for travel and tourism](/en/blog/ielts-vocabulary-for-travel-and-tourism/) is a friendly place to start with words you probably already need.
 
 ### Step 2: Choose 10–15 words a day, not 50
 
@@ -49,6 +49,8 @@ Write every new word inside a phrase and an example sentence you made yourself. 
 | *tackle* = deal with | *tackle a problem / tackle unemployment*; "Governments need long-term plans to tackle youth unemployment." |
 
 The strong entry gives you the preposition, a natural adjective and a ready sentence frame. For a deeper look at word partnerships, read the guide to [IELTS collocations](/en/blog/ielts-collocations/). Learning these chunks directly also trains [how to think in English without translating](/en/blog/how-to-think-in-english-without-translating/), preventing speech hesitation. If a new word has a near-twin that you keep mixing up, study the pair together, as shown in [commonly confused words](/en/blog/commonly-confused-words-in-english/).
+
+You can apply this chunk method to a ready-made topic list such as [IELTS vocabulary for crime and law](/en/blog/ielts-vocabulary-for-crime-and-law/).
 
 ### Step 4: Say every word out loud
 

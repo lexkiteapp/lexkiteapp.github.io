@@ -122,6 +122,8 @@ public enum L10nKey: String, CaseIterable, Sendable {
     case syncSynced = "sync.synced"
     case syncSyncing = "sync.syncing"
     case syncBackedUp = "sync.backedUp"
+    case lessonWriteWith2 = "lesson.writeWith2"
+    case lessonWriteWith = "lesson.writeWith"
     case lessonCoreRange = "lesson.coreRange"
     case onbLangTitle = "onb.lang.title"
     case onbLangSub = "onb.lang.sub"

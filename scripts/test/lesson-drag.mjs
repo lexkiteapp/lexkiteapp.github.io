@@ -2,6 +2,7 @@
 // Chạy: node scripts/test/lesson-drag.mjs
 import fs from 'node:fs';
 import jsdom from 'jsdom';
+import { appSrc } from './lib/app-src.mjs';
 
 let total = 0, fails = 0;
 const ok = (c, m) => { total++; if (!c) { fails++; console.error('✗', m); } else console.log('✓', m); };
@@ -105,7 +106,7 @@ ans.style.direction = '';
 // F. Chỉ còn một component xếp câu: mọi màn dùng WordArrange, app nạp đúng gói
 const SRC = f => fs.readFileSync(f, 'utf8');
 ok(['web/js/lesson/ui.js', 'web/js/grammar.js', 'web/js/toefl.js'].every(f => /WordArrange\.bind\(/.test(SRC(f))), 'bài học, ngữ pháp, TOEFL đều dùng WordArrange.bind');
-ok(!/ChoiceKit\.tiles|TileDrag|lesson\/drag\.js/.test(SRC('web/js/app.js') + SRC('web/js/lesson/ui.js')) && !fs.existsSync('web/js/lesson/drag.js'), 'không còn bản kéo-thả riêng');
+ok(!/ChoiceKit\.tiles|TileDrag|lesson\/drag\.js/.test(appSrc() + SRC('web/js/lesson/ui.js')) && !fs.existsSync('web/js/lesson/drag.js'), 'không còn bản kéo-thả riêng');
 const app = SRC('web/js/bundles.js'); // gói tải lười đăng ký ở bundles.js
 ok(['lesson', 'grammar', 'toefl'].every(k => new RegExp(`\\b${k}: \\[[^\\]]*'js/word-arrange\\.js'`).test(app)), 'gói lesson/grammar/toefl nạp word-arrange.js');
 

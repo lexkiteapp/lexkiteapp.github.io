@@ -345,7 +345,7 @@
           <div class="card league-result-banner banner-up" id="leagueLastBanner">
             <div class="row between nowrap" style="align-items:flex-start;gap:.75rem">
               <div>
-                <div style="font-size:1.15rem;font-weight:800;color:var(--good-text)">🎉 ${t('Chúc mừng! Bạn đã thăng hạng!')}</div>
+                <div style="font-size:1.15rem;font-weight:800;color:var(--good-text);display:flex;align-items:center;gap:.5rem"><span data-lkbd="new_badge" data-s="40" aria-hidden="true">🎉</span> ${t('Chúc mừng! Bạn đã thăng hạng!')}</div>
                 <div class="small" style="margin-top:.2rem">
                   ${t('Tuần trước bạn đứng hạng #{rank}/{of} với {xp} XP và đã thăng hạng lên {tier}!', { rank: last.rank, of: last.of, xp: (last.xp || 0).toLocaleString(), tier: lastTierObj.name() })}
                 </div>
@@ -486,6 +486,7 @@
       </details>`;
 
     body.innerHTML = lastBanner + heroCard + boardHtml + rulesBox;
+    if (lastBanner) App.need('badges').then(() => window.LKBadge && LKBadge.hydrate(body), () => {});
 
     // Gắn sự kiện nút bỏ thông báo tuần trước
     const dismissBtn = $('#btnDismissLast');

@@ -71,6 +71,12 @@ Diễn cảnh (paused): `lesson5.py`, `qa5.py`, `gen_lessons.py`, … – `docs/
   3. Đổi hai workflow đó sang `restore.mjs --match <đường dẫn cảnh>` (cần `LEXKITE_DRIVE_CLI_KEY`), chạy 1 lượt render thử so kết quả.
   4. Sau bước 3 xanh: commit xoá binary khỏi đầu nhánh (lịch sử vẫn ~3,3 GiB — chỉ thu nhỏ khi chủ đồng ý tạo repo mới `lexkite-footage-2` chỉ chứa manifest, rồi lưu trữ repo cũ).
 
+## 5c. Cảnh nền vòng 9:16 (cinema, vòng 9: FT126–FT155 trừ FT148, 9/12/2026)
+- **Master** (704–720×1248–1280, 10 s, có audio, 1,4–12 MB) NGOÀI git/R2: Kho Drive pool 2 bản/2 Drive (`node scripts/footage/archive.mjs --root <thư mục nguồn> --manifest <sổ>`, như `muse170`); sha256 master ghi trong `web/cinema/bg/manifest.json` (`master`).
+- **Bản web** `web/cinema/bg/<id>-<slug>.mp4|.webp` + `manifest.json` (id, file, kb, poster, loop=true, w/h, `seamPsnr`, `encPsnr`, `sha256`, `master`): bỏ audio · H.264 main 540×960 ≤ **450 KB** · poster WebP ≤ **40 KB** · chỗ nối: khung cuối→đầu PSNR < 30 dB thì mờ chồng N khung (12–36, chọn đoạn cảnh chậm nhất) rồi vòng khớp. Không nằm trong `web/teach/` (cổng `characters-gate` cấm tệp lạ; add-on không đóng gói).
+- **Dựng lại**: `node scripts/cinema/bg-build.mjs --src <thư mục master> [--only FT134] [--force]` (ffmpeg 2 luồng, nice, từng clip; bỏ qua clip đã đúng sha master). Cổng: `scripts/test/cinema-bg.mjs` (đủ 29 cảnh, kích thước, không audio, ffprobe/ffmpeg đo lại).
+- **Cổng PSNR ≥ 30 dB đo SAU XỬ LÝ (trước nén)** = chỗ nối thật. Sau nén cảnh nhiều chi tiết (FT134/137/140/141/150) chỉ đạt 24–27 dB ở ≤ 450 KB vì mỗi khung chỉ giống nguồn ~27 dB (đã thử hqdn3d, QP cố định ở khung nối, hạ cỡ: không đáng); sàn sau nén = 23 dB, chênh khung kề trong cùng tệp ~33 dB nên không có cú giật.
+
 ## 6. Kho tài sản (bank)
 - `brand/library/cine/anchor/green/` – clip phông xanh host (Ama `ga2_*`, Carlos `gc_*`; chuỗi interp24 → `chroma_key.py` → asset_check → expand → bank.py).
   - **PRO matte (22/10)**: `green/kfull_pro/<id>.mp4` (H.264 4:4:4 CRF 6) + `green/kmask_pro/<id>.mkv` (alpha FFV1 lossless) từ `scripts/video/matte_pro.py` (trimap chroma → ViTMatte-S → `estimate_foreground_ml` → spill Keylight ở dải mép → alpha ổn định theo DIS flow). Chạy CI `matte-pro.yml` (inputs `clips`, `sheet`, `video`), kéo artifact về `green/`, rồi `footage-backup.sh`. Cổng: `scripts/video/matte_qa.py gate <green> <clips>` (recon, edge dE, spill, dark/light, flicker, hair_frac). Bật trong news: `NEWS_MATTE=pro` + `MR.layer_paths/mask_levels(lossless)/finish_host`.
@@ -90,6 +96,10 @@ Diễn cảnh (paused): `lesson5.py`, `qa5.py`, `gen_lessons.py`, … – `docs/
 - Trạng thái duyệt/loại/tạm dừng/lịch/kênh/web nằm ở D1 `clip_review` (lớp phủ trên manifest). Mục: Chờ duyệt · Đã duyệt · Đã đăng · Lỗi QA · Lưu trữ (loại/tạm dừng – mặc định ẩn khỏi các mục khác).
 - Giao diện `web/js/admin-clips.js`: lưới ảo hóa (thẻ cao cố định, < 300 nút DOM), chọn nhiều O(1), thanh thao tác sticky, tác vụ dang dở tiếp tục được (localStorage). Ngân sách hiệu năng: `scripts/test/clips-perf.mjs` (CI `clips-perf.yml`); logic: `scripts/test/clip-bulk.mjs`.
 - Phân phối nhiều kênh (22/10/2026): `/api/distribution` + `_distribution.js` (định tuyến luật đầu tiên thắng + dự phòng, hạn mức/ngày, giãn cách, khung giờ theo múi giờ kênh, jitter ±20 phút, chống trùng tiêu đề/bìa, không lặp mẫu liền kề), D1 `yt_chan_cfg` / `yt_rules` / `yt_plan`; gói đăng hiện kênh + giờ; sync báo `wrong-channel`; kênh tự tạm dừng khi sync gặp forbidden/revoked hoặc ≥ 5 lần tải lỗi (cảnh báo ở status.alerts). Phân loại: `_taxonomy.js` (một nguồn), loại nội dung short/long/podcast ở `_clip_logic.js`. Chưa làm: giao diện tab "Kênh & phân phối", vai trò embed/social + metadata viral, facade nhúng nhẹ.
+
+## Soát lô manifest + gỡ xuất bản (CU2, 08/12/2026)
+- `node scripts/video/web-manifest.mjs check <lô.json>` (chỉ đọc; lỗi → thoát 1): schema, id/slug trùng `web/data/videos.json`, URL ngoài `media.lexkite.com`, score < 90, trần lô (> 10 mục khi mới < 10 mục thật; tổng > 50). `apply <lô.json>` cùng kiểm rồi ghi, chỉ chạy khi `$CI`.
+- `unpublish <id> --reason "…"` bỏ mục khỏi `videos.json` và ghi `content/video/web/retired.json` (media giữ nguyên, `updated` không đổi); `restore <id>` đưa về đúng chỗ cũ, byte như trước. Test: `scripts/test/video-manifest.mjs`.
 
 ## 9. Luật dựng, QA, tách nền, Kling (chuyển nguyên văn từ METHODS 27/10)
 - Mọi lớp chữ phải có hộp bố cục & bị QA kiểm; điểm tự chấm cao ≠ khung đúng → luôn soi khung/tờ ảnh ghép.

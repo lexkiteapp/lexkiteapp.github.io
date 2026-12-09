@@ -431,9 +431,9 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 .cam-fold > summary { display: flex; align-items: center; gap: var(--sp-2); cursor: pointer; list-style-position: inside; }
 .cam-fold > summary h3 { margin: 0; }
 .cam-prog { flex: 1 1 6rem; min-width: 4rem; max-width: 12rem; height: 8px; accent-color: var(--primary); }
-/* Nút chính luôn ở màn đầu: thanh hành động dính đáy (Phòng viết, bài ngữ pháp từng bước) – audit 6/12 cta-fold */
-.gr-nav, .wr-bar { position: sticky; bottom: max(var(--sp-2), env(safe-area-inset-bottom)); z-index: 5; padding: var(--sp-2) 0; background: var(--bg); }
-.wr-bar { background: var(--surface); }
+/* Nút chính luôn ở màn đầu: thanh hành động dính đáy (bài ngữ pháp từng bước) – audit 6/12 cta-fold */
+.gr-nav { position: sticky; bottom: max(var(--sp-2), env(safe-area-inset-bottom)); z-index: 5; padding: var(--sp-2) 0; background: var(--bg); }
+.wr-bar { padding: var(--sp-2) 0 var(--sp-4); } /* Phòng viết: nút chính nằm trong luồng cuối form (cùng các màn học; cổng frame-consistency cta.position), chừa đệm đáy */
 .deck-row { display: grid; grid-template-columns: 46px 1.1fr 1.7fr auto auto; gap: .9rem; align-items: center; padding: var(--sp-3) .2rem; border-bottom: 1px solid var(--line); }
 .deck-row .em { font-size: 1.4rem; width: 44px; height: 44px; border-radius: var(--r-sm); display: grid; place-items: center; background: var(--surface-2); overflow: hidden; }
 .deck-row .em img { width: 100%; height: 100%; object-fit: cover; }

@@ -79,7 +79,7 @@ h: ['Yes, please. When can he come?', 'Yes, please. When is the earliest he can 
 br: [['when|time|today|tomorrow|slot', 'Let me check the diary.'], ['wait|clear|no|not', 'Okay, we can wait and see.']] },
 { a: ['He can come tomorrow morning. Is that OK?', 'He can come tomorrow between nine and twelve. Is that all right?', 'The earliest slot is tomorrow between nine and twelve. If the fault clears earlier, I\'ll cancel the visit automatically. Does that suit you?'],
 h: ['Yes, that is good. Thank you.', 'Yes, that\'s fine. Can I have a reference number, please?', 'That works for me. Could you also give me a reference number, and will I get compensation for the days without internet?'], tip: 'Chấp nhận lịch và xin mã tham chiếu',
-br: [['reference|number', 'Of course. I\'ll read it to you.'], ['compensation|refund|credit|discount|pay', 'You can ask for a credit once it\'s fixed.']] },
+br: [['reference|number', 'Of course. I\'ll read it to you.'], ['compensation|refund|credit|discount|pay', 'You can ask for a credit once it\'s fixed.'], ['yes|fine|good|works|thank', 'Great.']] },
 ],
 end: ['Your reference number is on the screen. Thank you for calling. Bye!', 'Your reference number will arrive by text in a minute. Thanks for your patience. Goodbye!', 'You\'ll get a text with your reference number in a minute, and you can claim a credit for the outage once the line is fixed. Thank you for your patience – have a good day.'],
 });

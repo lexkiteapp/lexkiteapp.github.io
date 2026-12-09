@@ -224,11 +224,12 @@
       const avg = Object.values(R.shadow), sh = avg.length ? Math.round(avg.reduce((a, c) => a + c, 0) / avg.length) : null;
       P.done[u.id] = { at: Date.now(), sh, rp: R.rp && R.rp.avg }; save(P);
       const nx = D().units.find(x => !P.done[x.id]);
-      b.innerHTML = `<div class="cf-hero">${window.Kit ? Kit.svg('win', 72, true) : '🎉'}<div class="grow"><h2 style="margin:0">${t('Bạn đã hoàn thành bài này!')}</h2><p class="muted" style="margin:.2rem 0">${t('Mỗi lần nói là một lần tự tin hơn.')}</p></div></div>
+      b.innerHTML = `<div class="cf-hero"><span data-lkbd="speaking_success" data-s="72" aria-hidden="true">${window.Kit ? Kit.svg('win', 72, true) : '🎉'}</span><div class="grow"><h2 style="margin:0">${t('Bạn đã hoàn thành bài này!')}</h2><p class="muted" style="margin:.2rem 0">${t('Mỗi lần nói là một lần tự tin hơn.')}</p></div></div>
         <div class="cf-stats"><div><b>${u.phrases.length}</b><span class="tiny muted">${t('Cụm câu')}</span></div><div><b>${sh != null ? sh + '%' : '–'}</b><span class="tiny muted">${t('Nói theo')}</span></div><div><b>${R.rp && R.rp.avg != null ? R.rp.avg : '–'}</b><span class="tiny muted">${t('Hội thoại')}</span></div></div>
         <p id="cfSaved" class="small" aria-live="polite">⏳ ${t('Đang lưu cụm câu vào thẻ ôn…')}</p>
         <ul class="small">${u.phrases.map(p => `<li><b lang="en">${esc(p.say)}</b> – ${esc(t(p.mean))}</li>`).join('')}</ul>
         <div class="cf-bar">${nx ? `<a class="btn primary" href="#/confidence/${nx.id}">${ci(nx.em)} ${t('Bài tiếp theo')}: ${esc(t(nx.title))}</a>` : ''}<a class="btn" href="#/confidence/daily">⏱️ ${t('Thử thách 2 phút hôm nay')}</a><a class="btn" href="#/confidence">${t('Về lộ trình')}</a></div>`;
+      App.need('badges').then(() => window.LKBadge && LKBadge.hydrate(b), () => {});
       $('#cfNext').hidden = true;
       let n = 0;
       for (const p of u.phrases) {

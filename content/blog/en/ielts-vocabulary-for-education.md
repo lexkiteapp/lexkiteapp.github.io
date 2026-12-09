@@ -157,6 +157,8 @@ You can browse further topic words and example sentences on the [Lexkite vocabul
 
 Some pairs cause repeated errors. Check yourself against these.
 
+Debates about children and screens or school ads also appear in exams, so see [IELTS vocabulary for media and advertising](/en/blog/ielts-vocabulary-for-media-and-advertising/) for the matching phrases.
+
 **Lecture, seminar, tutorial, class, course.** A *lecture* is a talk to a large group. A *seminar* is a smaller discussion group, and a *tutorial* is a meeting with a tutor, alone or in a very small group. A *class* is one session or the group of students, and a *course* is the whole programme (see the table below).
 
 {{diagram: d2 | Typical verbs differ: you attend a lecture, skip a class and enrol on a course.}}
@@ -164,6 +166,8 @@ Some pairs cause repeated errors. Check yourself against these.
 **Degree, diploma, certificate.** A *degree* comes from a university (*a degree in law*). A *diploma* or *certificate* is usually shorter and more practical. *Qualification* covers all of them, so it is a safe general word.
 
 **Mark or grade.** British English often says *mark* (*a good mark*), while American English says *grade*. Either is fine; do not mix them in one answer.
+
+Another common Task 2 topic with its own word set is covered in [IELTS vocabulary for crime and law](/en/blog/ielts-vocabulary-for-crime-and-law/).
 
 ## Using the words in IELTS Speaking
 

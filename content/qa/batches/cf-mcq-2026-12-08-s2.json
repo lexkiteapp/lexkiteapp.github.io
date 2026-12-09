@@ -1,0 +1,15 @@
+{
+ "id": "cf-mcq-2026-12-08-s2",
+ "source": "content-factory",
+ "kind": "mcq",
+ "n": 4,
+ "checked": [
+  {
+   "id": "future-in-past#0",
+   "ok": false,
+   "note": "explain: 'was going to' is not a plan that was not realized, but a plan that was not completed. The explanation should be corrected.",
+   "by": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+  }
+ ],
+ "status": "rejected"
+}

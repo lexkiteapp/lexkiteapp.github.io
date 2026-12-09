@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07T16:22:00Z",
+ "updated": "2026-12-09T18:29:27Z",
  "items": [
   {
    "id": "news_bookstore_fix_a59145",
@@ -12,7 +12,8 @@
    "tags": {
     "lex": [
      "book#n",
-     "exit#n"
+     "exit#n",
+     "book#v"
     ],
     "words": [
      "book",
@@ -40,10 +41,10 @@
    "test": true,
    "rev": "279f2274",
    "created": "2026-10-22T05:28:09Z",
-   "bytes": 3115824,
-   "src": "https://media.lexkite.com/video/news_bookstore_fix_a59145/v-3622a32e.mp4",
-   "poster": "https://media.lexkite.com/video/news_bookstore_fix_a59145/p-1b5bc7af.webp",
-   "vtt_en": "https://media.lexkite.com/video/news_bookstore_fix_a59145/en-f4266437.vtt"
+   "bytes": 3136614,
+   "src": "https://media.lexkite.com/video/news_bookstore_fix_a59145/v-9fee6662.mp4",
+   "poster": "https://media.lexkite.com/video/news_bookstore_fix_a59145/p-052d16f5.webp",
+   "vtt_en": "https://media.lexkite.com/video/news_bookstore_fix_a59145/en-45df93e1.vtt"
   },
   {
    "id": "news_waiting_room_ways_7b5d0d",
@@ -58,7 +59,8 @@
      "doctor#n",
      "soft#adj",
      "appointment#n",
-     "booking#n"
+     "booking#n",
+     "phone#v"
     ],
     "words": [
      "phone",
@@ -89,10 +91,10 @@
    "test": true,
    "rev": "afe6dc10",
    "created": "2026-10-22T05:28:09Z",
-   "bytes": 3252702,
-   "src": "https://media.lexkite.com/video/news_waiting_room_ways_7b5d0d/v-a026b387.mp4",
-   "poster": "https://media.lexkite.com/video/news_waiting_room_ways_7b5d0d/p-e18e19ec.webp",
-   "vtt_en": "https://media.lexkite.com/video/news_waiting_room_ways_7b5d0d/en-2c4c8c5e.vtt"
+   "bytes": 3242287,
+   "src": "https://media.lexkite.com/video/news_waiting_room_ways_7b5d0d/v-f697cfd3.mp4",
+   "poster": "https://media.lexkite.com/video/news_waiting_room_ways_7b5d0d/p-157def40.webp",
+   "vtt_en": "https://media.lexkite.com/video/news_waiting_room_ways_7b5d0d/en-e7868614.vtt"
   },
   {
    "id": "news_pharmacy_three_974c28",
@@ -109,7 +111,8 @@
      "prescription#n",
      "pharmacy#n",
      "headache#n",
-     "dose#n"
+     "dose#n",
+     "cough#n"
     ],
     "words": [
      "medicine",
@@ -140,9 +143,9 @@
    "test": true,
    "rev": "3f6f7210",
    "created": "2026-10-22T02:09:02Z",
-   "bytes": 2780989,
-   "src": "https://media.lexkite.com/video/news_pharmacy_three_974c28/v-f10eef93.mp4",
-   "poster": "https://media.lexkite.com/video/news_pharmacy_three_974c28/p-11aae25e.webp",
+   "bytes": 2780432,
+   "src": "https://media.lexkite.com/video/news_pharmacy_three_974c28/v-694ebc6a.mp4",
+   "poster": "https://media.lexkite.com/video/news_pharmacy_three_974c28/p-162d0034.webp",
    "vtt_en": "https://media.lexkite.com/video/news_pharmacy_three_974c28/en-6f3dde53.vtt"
   }
  ],

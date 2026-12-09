@@ -172,7 +172,8 @@
     const ROUND = 20;
     const finish = () => {
       setPlay(false); $('#hfPos').textContent = `${i + 1}/${words.length}`;
-      $('#hfCard').innerHTML = `<div data-lesson-done><div class="hf-word" aria-hidden="true">🎉</div><h2>${t('Tuyệt vời!')}</h2><div class="small muted">${i === 0 ? words.length : i}/${words.length}</div></div>`;
+      $('#hfCard').innerHTML = `<div data-lesson-done><div class="hf-word" aria-hidden="true" data-lkbd="review_complete" data-s="72">🎉</div><h2>${t('Tuyệt vời!')}</h2><div class="small muted">${i === 0 ? words.length : i}/${words.length}</div></div>`;
+      App.need('badges').then(() => window.LKBadge && LKBadge.hydrate($('#hfCard')), () => {}); // huy hiệu SVG thay emoji; lỗi nạp → giữ emoji
       App.lazy('nxs').then(() => NextStep.render($('#hfCard [data-lesson-done]'), 'listen', '')).catch(() => {});
     };
     const next = auto => {

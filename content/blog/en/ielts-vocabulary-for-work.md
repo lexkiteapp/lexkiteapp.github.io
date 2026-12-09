@@ -50,7 +50,9 @@ IELTS is a trademark of its respective owners. Lexkite is independent and is not
 
 ## Why IELTS vocabulary for work needs care
 
-The topic looks easy because everyone has a job or knows someone who does. The risk is that learners lean on a few general words (*good job, hard work, make money*) and repeat them. Varying and combining words accurately is part of what the Lexical Resource criterion describes; see our article on [Lexical Resource in IELTS](/en/blog/lexical-resource-ielts/) for the details.
+The topic looks easy because everyone has a job or knows someone who does. The risk is that learners lean on a few general words (*good job, hard work, make money*) and repeat them. Varying and combining words accurately is part of what the Lexical Resource criterion describes; see our article on [Lexical Resource in IELTS](/en/blog/lexical-resource-ielts/) for the details. Work and travel often meet in Speaking, for example business trips, so compare this list with [travel and tourism vocabulary for IELTS](/en/blog/ielts-vocabulary-for-travel-and-tourism/).
+
+Questions about careers often move on to marketing and brands, and for that you can borrow words from [media and advertising vocabulary](/en/blog/ielts-vocabulary-for-media-and-advertising/).
 
 Collocations are the practical tool. A phrase such as *earn a living* or *meet a deadline* is stored as one chunk, so you do not need to build it word by word under pressure. For a wider look, read [IELTS collocations](/en/blog/ielts-collocations/).
 

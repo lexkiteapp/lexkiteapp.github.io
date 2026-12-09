@@ -1,0 +1,15 @@
+{
+ "id": "cf-mcq-2026-12-09-s2",
+ "source": "content-factory",
+ "kind": "mcq",
+ "n": 9,
+ "checked": [
+  {
+   "id": "sentence-types#1",
+   "ok": false,
+   "note": "qs[0]: wrong answer, 'What a' is for singular countable nouns, but 'performance' is uncountable · qs[1]: wrong answer, 'yet' is not a conjunction",
+   "by": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+  }
+ ],
+ "status": "rejected"
+}

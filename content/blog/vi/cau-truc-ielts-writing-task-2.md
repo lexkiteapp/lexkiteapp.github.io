@@ -22,6 +22,8 @@ Bài này đi qua 5 dạng đề phổ biến, một bố cục 4 đoạn dùng 
 
 Trước khi viết, bạn phải nhận diện đúng đề đang hỏi gì. Viết lạc dạng đề là lỗi khiến tiêu chí Task Response bị kéo xuống ngay.
 
+Với đề có hai câu hỏi riêng, hãy xem cách lập dàn ý ở bài về [dạng hai câu hỏi trong Task 2](/vi/blog/ielts-writing-task-2-dang-hai-cau-hoi/).
+
 | Dạng đề | Dấu hiệu trong câu hỏi | Bạn cần làm |
 |---|---|---|
 | Opinion (Agree/Disagree) | *To what extent do you agree or disagree?* | Nêu rõ quan điểm và giữ nhất quán |
@@ -68,6 +70,8 @@ Ví dụ thân bài 1 (tự viết):
 > *The main advantage of an early start is pronunciation. Children who hear a new language before the age of ten often imitate sounds without the self-consciousness that many adults feel. For instance, a seven-year-old repeating a song in English is usually focused on having fun rather than on making mistakes, which allows them to practise far more freely.*
 
 Không có số liệu bịa, không có "nghiên cứu cho thấy" mơ hồ. Ví dụ giả định nhưng hợp lý là đủ. Để ý câu thứ hai và thứ ba của đoạn đều là câu phức có mệnh đề phụ; nếu chưa tự tin, xem bài [câu phức và mệnh đề trong IELTS](/vi/blog/ngu-phap-ielts-cau-phuc/).
+
+Để viết từng đoạn thân bài kỹ hơn, kèm bản yếu và bản tốt để so sánh, anh/chị xem bài [đoạn thân bài IELTS Writing Task 2](/vi/blog/doan-than-bai-ielts-writing-task-2/).
 
 ### Kết bài: đừng thêm ý mới
 

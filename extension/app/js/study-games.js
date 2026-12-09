@@ -18,6 +18,7 @@
     const tiles = shuffle([...items.map(w => ({ id: w.word, label: w.word, kind: 'en' })), ...items.map(w => ({ id: w.word, label: mean(w), kind: 'vi' }))]);
     const t0 = performance.now();
     let sel = null, left = items.length, misses = 0, timer;
+    const d4p = src === 'due' ? App.need('d4').catch(() => 0) : null, wrongW = new Set(), lat = {}; let tDone = performance.now(); // D4: ván từ thẻ đến hạn → chấm FSRS (gói lười d4, chỉ nhóm on)
     view.innerHTML = `<div class="study-wrap" style="max-width:820px">
       <div class="study-top"><a class="icon-btn" href="${App.backHref()}" title="${t('Thoát')}">✕</a><div class="grow small muted">⚡ ${t('Ghép từ với nghĩa đúng')} · ${esc(srcName(src))}</div><span class="timer" id="timer">0.0s</span></div>
       <div class="match-grid">${tiles.map((tl, i) => `<button class="tile" data-i="${i}">${esc(tl.label)}</button>`).join('')}</div>
@@ -32,10 +33,10 @@
       if (sel === b) { b.classList.remove('sel'); sel = null; return; }
       const a = tiles[+sel.dataset.i];
       if (a.id === t.id && a.kind !== t.kind) {
-        Sfx.answer(true, { el: b }); sel.classList.add('gone'); b.classList.add('gone'); sel = null; left--;
+        lat[t.id] = Math.round(performance.now() - tDone); tDone = performance.now(); Sfx.answer(true, { el: b }); sel.classList.add('gone'); b.classList.add('gone'); sel = null; left--;
         if (!left) done();
       } else {
-        Sfx.answer(false, { el: b }); misses++; const s = sel; s.classList.remove('sel'); s.classList.add('bad'); b.classList.add('bad');
+        wrongW.add(a.id); wrongW.add(t.id); Sfx.answer(false, { el: b }); misses++; const s = sel; s.classList.remove('sel'); s.classList.add('bad'); b.classList.add('bad');
         setTimeout(() => { s.classList.remove('bad'); b.classList.remove('bad'); }, 400); sel = null;
       }
     });
@@ -45,6 +46,8 @@
       const best = state.game.best.match;
       const xp = Game.xpFor('game', { right: items.length - Math.min(misses, items.length), total: items.length }); // không thưởng tốc độ – kỷ lục giờ vẫn có huy hiệu Tia chớp
       await App.reward({ matches: 1, quizzes: 1, perfect: misses === 0 ? 1 : 0, matchTime: time, xp });
+      let d4n = 0;
+      if (d4p) { await d4p; const D = window.D4; if (D && D.on()) { const R = D.round(); d4n = await D.recordAll(D.matchGrades(items, wrongW, lat)); R.finish(time * 1000); if (d4n) toast(t('Đã cập nhật lịch ôn cho {n} thẻ', { n: d4n })); } } // Quên nếu từng ghép nhầm · Khó nếu < 400 ms · còn lại Nhớ
       const h0 = location.hash, rec = !best || time < best, pct = Math.round(items.length / (items.length + misses) * 100);
       await App.need('gend').catch(() => {});
       if (location.hash === h0 && window.GameEnd) GameEnd.show(view, { icon: '⚡', chip: t('Ghép thẻ'), head: rec ? '🏅 ' + t('Kỷ lục mới!') : t('Kỷ lục của bạn: {best}s', { best }), acc: pct, xp, good: 0,

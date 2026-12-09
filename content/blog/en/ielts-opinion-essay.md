@@ -77,6 +77,8 @@ The essay is about 270 words.
 
 If you want to know how this essay would map to band descriptors, see [IELTS band scores explained](/en/blog/ielts-band-scores-explained/); for a fully annotated model of a discussion question, see the [Task 2 sample answer](/en/blog/ielts-writing-task-2-sample-answer/).
 
+Your two reasons live or die in the middle of the essay, so check the method in [IELTS Writing Task 2 body paragraphs](/en/blog/ielts-writing-task-2-body-paragraphs/).
+
 ## Useful language for opinions
 
 | Purpose | Examples |

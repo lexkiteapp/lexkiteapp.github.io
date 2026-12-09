@@ -17,7 +17,7 @@ status: ready
 ---
 IELTS collocations are combinations of words that native speakers naturally use together, such as *heavy traffic*, *make a decision* or *pose a threat*. Examiners notice them because the Lexical Resource criterion rewards natural, precise word choice, and even a correct word in the wrong partnership (*strong rain*, *do a mistake*) sounds foreign at once. The fastest way to improve is to stop learning single words and start learning the phrases they live in.
 
-This guide explains the main types of collocation, gives 45 useful pairs grouped by common IELTS topics, shows the errors that learners from different language backgrounds make most often, and ends with a short correction exercise. Education is a frequent topic, and our [IELTS vocabulary for education](/en/blog/ielts-vocabulary-for-education/) page lists topic words with the collocations that go with them.
+This guide explains the main types of collocation, gives 45 useful pairs grouped by common IELTS topics, shows the errors that learners from different language backgrounds make most often, and ends with a short correction exercise. Education is a frequent topic, and our [IELTS vocabulary for education](/en/blog/ielts-vocabulary-for-education/) page lists topic words with the collocations that go with them. Travel is another reliable topic for collocation practice, and [IELTS vocabulary for travel and tourism](/en/blog/ielts-vocabulary-for-travel-and-tourism/) groups useful phrases around trips, transport and tourism.
 
 ## What is a collocation?
 

@@ -31,6 +31,8 @@ An **IELTS Writing Task 1 bar chart** asks you to describe data in at least 150 
 
 Task 1 in the Academic test is marked on four criteria: task achievement, coherence and cohesion, lexical resource, and grammatical range and accuracy. For a chart, task achievement means three things: you describe the most important features, you include an overview, and you report the numbers correctly. Writing Task 1 is worth one third of the Writing score, Task 2 two thirds, so keep to the time limit. If you also practise line graphs, the guide to [IELTS line graph writing](/en/blog/ielts-writing-task-1-line-graph/) covers trends over time.
 
+Pie charts follow the same logic with shares instead of bars, as shown in our guide to [IELTS Writing Task 1 pie charts](/en/blog/ielts-writing-task-1-pie-chart/).
+
 ## The four-step method for an IELTS Writing Task 1 bar chart
 
 {{diagram: d1 | Plan the report as four short paragraphs}}

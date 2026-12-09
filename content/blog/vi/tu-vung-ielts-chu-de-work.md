@@ -19,7 +19,9 @@ Muốn nói và viết tốt về công việc trong IELTS, bạn cần ít từ
 
 ## Vì sao chủ đề công việc khó hơn vẻ ngoài
 
-Công việc là đề tài quen thuộc đến mức nhiều bạn chủ quan. Ai cũng biết *job*, *work*, *salary*. Vấn đề nằm ở chỗ tiếng Việt dùng một chữ "việc" cho rất nhiều thứ, còn tiếng Anh tách thành nhiều từ với ngữ pháp khác nhau. Khi dịch thẳng "tôi tìm được một công việc tốt", người học dễ viết *I found a good work* – sai vì *work* ở nghĩa này không đếm được.
+Công việc là đề tài quen thuộc đến mức nhiều bạn chủ quan. Ai cũng biết *job*, *work*, *salary*. Vấn đề nằm ở chỗ tiếng Việt dùng một chữ "việc" cho rất nhiều thứ, còn tiếng Anh tách thành nhiều từ với ngữ pháp khác nhau. Khi dịch thẳng "tôi tìm được một công việc tốt", người học dễ viết *I found a good work* – sai vì *work* ở nghĩa này không đếm được. Nếu muốn mở rộng sang một chủ đề liền kề như công tác và đi lại, hãy xem [từ vựng IELTS chủ đề du lịch](/vi/blog/tu-vung-ielts-chu-de-du-lich/).
+
+Khi đề chuyển sang tiếp thị và thương hiệu, hãy tham khảo [từ vựng IELTS về truyền thông và quảng cáo](/vi/blog/tu-vung-ielts-chu-de-truyen-thong-quang-cao/).
 
 Ở Writing Task 2, đề công việc thường hỏi: làm từ xa có lợi hơn làm ở văn phòng không, lương cao có quan trọng hơn sự hài lòng trong công việc, người trẻ nên ở lại một công ty lâu hay đổi việc thường xuyên, tự động hóa sẽ ảnh hưởng thế nào tới thị trường lao động. Ở Speaking, Part 1 gần như chắc chắn có câu "Do you work or are you a student?", Part 2 có thể yêu cầu mô tả một công việc mơ ước, Part 3 hỏi về xu hướng việc làm của cả xã hội.
 
@@ -136,6 +138,8 @@ Khung ý gợi ý theo [cấu trúc Writing Task 2](/vi/blog/cau-truc-ielts-writ
 Chú ý cách đoạn văn không lặp *job* liên tục: *employers, switching jobs, new employers, route to a higher salary*. Kỹ thuật thay từ này được phân tích kỹ trong bài [cách paraphrase trong IELTS](/vi/blog/cach-paraphrase-trong-ielts/).
 
 ![Phòng viết IELTS Task 2 trong Lexkite: chọn đề theo chủ đề, gợi ý ý tưởng, từ vựng gợi ý, khung viết và bài mẫu band 8 có chú thích](media:write "Chọn một đề về công việc, đọc gợi ý ý tưởng rồi tự viết đoạn thân bài")
+
+Nếu đề bài xoay quanh hình phạt hay an ninh xã hội, hãy tham khảo [từ vựng IELTS chủ đề tội phạm và pháp luật](/vi/blog/tu-vung-ielts-chu-de-toi-pham-va-phap-luat/).
 
 ## Trả lời Speaking tự nhiên
 

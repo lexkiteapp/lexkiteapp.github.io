@@ -51,7 +51,7 @@
     const list = all.filter(u => u.kind === kind);
     let i = 0;
     const show = () => {
-      if (i >= list.length) { view.innerHTML = `<div class="study-wrap"><div class="card celebrate empty"><div class="em">🎉</div><h2>${t('Đã làm hết dạng “{k}”', { k: esc(KIND()[kind][1]) })}</h2><div class="row center"><a class="btn primary" href="#/rtype">${t('Chọn dạng khác')}</a><a class="btn" href="#/mock">${t('Thi thử đầy đủ')}</a></div></div></div>`; return; }
+      if (i >= list.length) { view.innerHTML = `<div class="study-wrap"><div class="card celebrate empty"><div class="em" data-lkbd="perfect_lesson" data-s="72" aria-hidden="true">🎉</div><h2>${t('Đã làm hết dạng “{k}”', { k: esc(KIND()[kind][1]) })}</h2><div class="row center"><a class="btn primary" href="#/rtype">${t('Chọn dạng khác')}</a><a class="btn" href="#/mock">${t('Thi thử đầy đủ')}</a></div></div></div>`; App.need('badges').then(() => window.LKBadge && LKBadge.hydrate(view), () => {}); return; }
       const u = list[i], ex = (window.READ_EXPLAIN || {})[u.t.id] || {};
       view.innerHTML = `<a href="#/rtype" class="small">← ${t('Các dạng câu hỏi')}</a>
         <div class="row between" style="margin:.5rem 0"><h2 style="margin:0">${KIND()[kind][0]} ${esc(KIND()[kind][1])}</h2><span class="chip">${t('Nhóm {i}/{n}', { i: i + 1, n: list.length })}</span></div>

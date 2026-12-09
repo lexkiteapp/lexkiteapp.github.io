@@ -46,7 +46,7 @@ quiz: [
 ---
 **Mệnh đề quan hệ** (relative clause) là một mệnh đề nhỏ đứng ngay sau danh từ để nói rõ hơn về danh từ đó, mở đầu bằng *who, which, that, whose, whom, where, when*. Ví dụ: *the teacher **who taught me to swim***, *the laptop **that I bought last year***. Quy tắc cốt lõi chỉ có bốn điều: chọn đúng từ theo danh từ (người dùng *who*, vật dùng *which*), không lặp lại chủ ngữ sau đại từ, phân biệt mệnh đề **xác định** (không phẩy) và **không xác định** (có phẩy, không dùng *that*), và biết khi nào được **rút gọn**.
 
-Người Việt hay sai mệnh đề quan hệ không phải vì nó khó, mà vì tiếng Việt chỉ có một chữ "mà" (hoặc chẳng cần chữ nào) cho tất cả các trường hợp. Bài này giải thích từ gốc lỗi đó, rồi đi qua từng quy tắc với cặp câu đúng/sai và bài tập có đáp án.
+Người Việt hay sai mệnh đề quan hệ không phải vì nó khó, mà vì tiếng Việt chỉ có một chữ "mà" (hoặc chẳng cần chữ nào) cho tất cả các trường hợp. Bài này giải thích từ gốc lỗi đó, rồi đi qua từng quy tắc với cặp câu đúng/sai và bài tập có đáp án. Khi đã vững phần này, anh/chị có thể rút gọn mệnh đề bằng V-ing hoặc V-ed, như trong bài [mệnh đề phân từ](/vi/blog/menh-de-phan-tu-ing-ed/).
 
 ## Mệnh đề quan hệ tiếng Anh là gì và vì sao người Việt hay sai
 

@@ -22202,6 +22202,774 @@
    "cluster": "ielts-vocab-work",
    "role": "pillar",
    "pillar": "ielts-vocabulary-for-work"
+  },
+  {
+   "slug": "participle-clauses",
+   "keyword": "participle clauses",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 7 (08/12/2026): -ing and -ed participle clauses: same-subject rule, time/reason/result use, reduced relative clauses, perfect participle, dangling participle mistakes, formal writing/IELTS use. Original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "participle",
+   "cluster": "participle",
+   "role": "pillar",
+   "pillar": "participle-clauses"
+  },
+  {
+   "slug": "menh-de-phan-tu-ing-ed",
+   "keyword": "mệnh đề phân từ",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 7 (08/12/2026): mệnh đề phân từ (V-ing/V-ed) cho người Việt: rút gọn mệnh đề, cùng chủ ngữ, lỗi phân từ treo; viết riêng, khác bài en.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "participle",
+   "cluster": "participle",
+   "role": "pillar",
+   "pillar": "menh-de-phan-tu-ing-ed"
+  },
+  {
+   "slug": "ielts-reading-multiple-choice-questions",
+   "keyword": "ielts reading multiple choice",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "reading"
+   ],
+   "shots": [
+    "reading",
+    "goal"
+   ],
+   "routes": [
+    "/#/reading",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 7 (08/12/2026): IELTS Reading multiple choice: single vs multi-answer, distractor types (too extreme, partly true, not mentioned), locating evidence, time per question hedged, original practice passage snippet written by you; no band promises; not copying Cambridge materials.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-reading-mc",
+   "cluster": "ielts-reading-mc",
+   "role": "pillar",
+   "pillar": "ielts-reading-multiple-choice-questions"
+  },
+  {
+   "slug": "ielts-reading-cau-hoi-trac-nghiem",
+   "keyword": "ielts reading trắc nghiệm",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "reading"
+   ],
+   "shots": [
+    "reading",
+    "goal"
+   ],
+   "routes": [
+    "/#/reading",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 7 (08/12/2026): IELTS Reading dạng trắc nghiệm (multiple choice): dạng đáp án, bẫy hay gặp, tìm bằng chứng, quản lý thời gian (hedge), đoạn mẫu tự viết; không hứa band. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-reading-mc",
+   "cluster": "ielts-reading-mc",
+   "role": "pillar",
+   "pillar": "ielts-reading-cau-hoi-trac-nghiem"
+  },
+  {
+   "slug": "ielts-vocabulary-for-travel-and-tourism",
+   "keyword": "ielts vocabulary for travel and tourism",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "vocabulary"
+   ],
+   "shots": [
+    "phrases",
+    "write"
+   ],
+   "routes": [
+    "/#/phrases",
+    "/#/write"
+   ],
+   "angle": "SEO batch 7 (08/12/2026): IELTS travel and tourism topic vocabulary: collocations for Speaking Part 1-3 and Task 2 (mass tourism, impact on culture, budget travel), original sentences, traps (trip/journey/travel, tour/excursion), no copied word lists, no band promises.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-vocab-travel",
+   "cluster": "ielts-vocab-travel",
+   "role": "pillar",
+   "pillar": "ielts-vocabulary-for-travel-and-tourism"
+  },
+  {
+   "slug": "tu-vung-ielts-chu-de-du-lich",
+   "keyword": "từ vựng ielts chủ đề du lịch",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "tu-vung"
+   ],
+   "shots": [
+    "phrases",
+    "write"
+   ],
+   "routes": [
+    "/#/phrases",
+    "/#/write"
+   ],
+   "angle": "SEO batch 7 (08/12/2026): từ vựng IELTS chủ đề du lịch: cụm từ cho Speaking và Task 2, câu mẫu tự viết, bẫy trip/journey/travel, không chép danh sách, không hứa band. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-vocab-travel",
+   "cluster": "ielts-vocab-travel",
+   "role": "pillar",
+   "pillar": "tu-vung-ielts-chu-de-du-lich"
+  },
+  {
+   "slug": "either-neither-both-none",
+   "keyword": "either neither both",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 7 (08/12/2026): either/neither/both/none/all: agreement with verbs, either...or / neither...nor / both...and, of + pronoun, double negatives, mistakes. Do not duplicate subject-verb-agreement deeply (link it). Original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "either-neither",
+   "cluster": "either-neither",
+   "role": "pillar",
+   "pillar": "either-neither-both-none"
+  },
+  {
+   "slug": "either-neither-both-khac-nhau-the-nao",
+   "keyword": "either neither both khác nhau",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 7 (08/12/2026): either/neither/both cho người Việt: 'cả hai', 'không cái nào', 'một trong hai' dễ lẫn; cấu trúc, phủ định kép, lỗi hay gặp. Viết riêng.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "either-neither",
+   "cluster": "either-neither",
+   "role": "pillar",
+   "pillar": "either-neither-both-khac-nhau-the-nao"
+  },
+  {
+   "slug": "ielts-writing-task-1-pie-chart",
+   "keyword": "ielts writing task 1 pie chart",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "writing"
+   ],
+   "shots": [
+    "write",
+    "goal"
+   ],
+   "routes": [
+    "/#/write",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 8 (08/12/2026): IELTS Writing Task 1 pie charts: overview, proportions language (a quarter, the majority), comparing two pies, rounding, tense by date, original sample data described by you; no band promises.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-pie",
+   "cluster": "ielts-pie",
+   "role": "pillar",
+   "pillar": "ielts-writing-task-1-pie-chart"
+  },
+  {
+   "slug": "ielts-writing-task-1-bieu-do-tron",
+   "keyword": "ielts writing task 1 biểu đồ tròn",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "writing"
+   ],
+   "shots": [
+    "write",
+    "goal"
+   ],
+   "routes": [
+    "/#/write",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 8 (08/12/2026): Viết riêng cho người Việt: biểu đồ tròn IELTS Task 1, overview, cách nói tỷ lệ, so sánh hai biểu đồ, lỗi hay gặp, số liệu mẫu tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-pie",
+   "cluster": "ielts-pie",
+   "role": "pillar",
+   "pillar": "ielts-writing-task-1-pie-chart"
+  },
+  {
+   "slug": "inversion-in-english",
+   "keyword": "inversion in english",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 8 (08/12/2026): Inversion after negative adverbs (never, rarely, not only, no sooner), conditionals (Had I known), so/such, formal writing and IELTS use; original examples; common mistakes.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "inversion",
+   "cluster": "inversion",
+   "role": "pillar",
+   "pillar": "inversion-in-english"
+  },
+  {
+   "slug": "dao-ngu-trong-tieng-anh",
+   "keyword": "đảo ngữ trong tiếng anh",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 8 (08/12/2026): Viết riêng cho người Việt: đảo ngữ với never/rarely/not only/no sooner, đảo ngữ câu điều kiện, so/such; khi nào dùng, lỗi hay gặp; ví dụ tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "inversion",
+   "cluster": "inversion",
+   "role": "pillar",
+   "pillar": "inversion-in-english"
+  },
+  {
+   "slug": "although-despite-in-spite-of-however",
+   "keyword": "although despite in spite of however",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 8 (08/12/2026): Contrast linkers: although/though/even though vs despite/in spite of vs however/nevertheless/whereas; grammar after each, punctuation, while vs whereas, mistakes like despite of; IELTS writing use.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "contrast-linkers",
+   "cluster": "contrast-linkers",
+   "role": "pillar",
+   "pillar": "although-despite-in-spite-of-however"
+  },
+  {
+   "slug": "although-despite-however-khac-nhau-the-nao",
+   "keyword": "although despite however khác nhau",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 8 (08/12/2026): Viết riêng cho người Việt: although/despite/in spite of/however khác nhau thế nào, theo sau là gì, dấu câu, lỗi 'despite of', dùng trong IELTS Writing.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "contrast-linkers",
+   "cluster": "contrast-linkers",
+   "role": "pillar",
+   "pillar": "although-despite-in-spite-of-however"
+  },
+  {
+   "slug": "ielts-reading-yes-no-not-given",
+   "keyword": "ielts reading yes no not given",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "reading"
+   ],
+   "shots": [
+    "reading",
+    "goal"
+   ],
+   "routes": [
+    "/#/reading",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 8 (08/12/2026): IELTS Reading Yes/No/Not Given: writer's views/claims vs facts, difference from True/False/Not Given, trap types, original short passage snippet by you; no band promises; not copying Cambridge.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-ynng",
+   "cluster": "ielts-ynng",
+   "role": "pillar",
+   "pillar": "ielts-reading-yes-no-not-given"
+  },
+  {
+   "slug": "ielts-reading-yes-no-not-given-meo-lam-bai",
+   "keyword": "ielts reading yes no not given mẹo",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "reading"
+   ],
+   "shots": [
+    "reading",
+    "goal"
+   ],
+   "routes": [
+    "/#/reading",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 8 (08/12/2026): Viết riêng cho người Việt: Yes/No/Not Given khác True/False/Not Given ở đâu, quan điểm tác giả, bẫy thường gặp, đoạn văn mẫu tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-ynng",
+   "cluster": "ielts-ynng",
+   "role": "pillar",
+   "pillar": "ielts-reading-yes-no-not-given"
+  },
+  {
+   "slug": "modals-of-deduction",
+   "keyword": "modals of deduction must have can't have",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 9 (08/12/2026): Modals of deduction: must/might/may/could/can't + be and + have been; certainty scale, present vs past deduction, continuous forms, can't vs mustn't mistake; original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "deduction",
+   "cluster": "deduction",
+   "role": "pillar",
+   "pillar": "modals-of-deduction"
+  },
+  {
+   "slug": "suy-doan-voi-must-have-might-have-cant-have",
+   "keyword": "suy đoán với must have might have can't have",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 9 (08/12/2026): Viết riêng cho người Việt: suy đoán hiện tại và quá khứ, thang chắc chắn, must have/might have/can't have, lỗi mustn't và can't; ví dụ tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "deduction",
+   "cluster": "deduction",
+   "role": "pillar",
+   "pillar": "modals-of-deduction"
+  },
+  {
+   "slug": "ielts-listening-multiple-choice-questions",
+   "keyword": "ielts listening multiple choice",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "listening"
+   ],
+   "shots": [
+    "listening",
+    "goal"
+   ],
+   "routes": [
+    "/#/listening",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 9 (08/12/2026): IELTS Listening multiple choice: reading options before audio, paraphrase and distractor traps, correction/change-of-mind, single vs multi-answer, hedged timing; own practice script snippet; no band promises; no copied Cambridge.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-listening-mc",
+   "cluster": "ielts-listening-mc",
+   "role": "pillar",
+   "pillar": "ielts-listening-multiple-choice-questions"
+  },
+  {
+   "slug": "ielts-listening-cau-hoi-trac-nghiem",
+   "keyword": "ielts listening trắc nghiệm",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "listening"
+   ],
+   "shots": [
+    "listening",
+    "goal"
+   ],
+   "routes": [
+    "/#/listening",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 9 (08/12/2026): Viết riêng cho người Việt: IELTS Listening trắc nghiệm, đọc lướt đáp án trước, bẫy diễn đạt lại và đổi ý, đoạn script mẫu tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-listening-mc",
+   "cluster": "ielts-listening-mc",
+   "role": "pillar",
+   "pillar": "ielts-listening-multiple-choice-questions"
+  },
+  {
+   "slug": "ielts-writing-task-2-body-paragraphs",
+   "keyword": "ielts writing task 2 body paragraphs",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "writing"
+   ],
+   "shots": [
+    "write",
+    "goal"
+   ],
+   "routes": [
+    "/#/write",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 9 (08/12/2026): IELTS Writing Task 2 body paragraphs: topic sentence, explain, example, link-back (PEEL-style), paragraph length, avoiding vague examples, original sample paragraph; no band promises.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-body",
+   "cluster": "ielts-body",
+   "role": "pillar",
+   "pillar": "ielts-writing-task-2-body-paragraphs"
+  },
+  {
+   "slug": "doan-than-bai-ielts-writing-task-2",
+   "keyword": "đoạn thân bài ielts writing task 2",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "writing"
+   ],
+   "shots": [
+    "write",
+    "goal"
+   ],
+   "routes": [
+    "/#/write",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 9 (08/12/2026): Viết riêng cho người Việt: viết đoạn thân bài Task 2, câu chủ đề, giải thích, ví dụ, câu chốt, lỗi ví dụ mơ hồ; đoạn mẫu tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-body",
+   "cluster": "ielts-body",
+   "role": "pillar",
+   "pillar": "ielts-writing-task-2-body-paragraphs"
+  },
+  {
+   "slug": "ielts-vocabulary-for-crime-and-law",
+   "keyword": "ielts vocabulary for crime and law",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "vocabulary"
+   ],
+   "shots": [
+    "goal",
+    "reading"
+   ],
+   "routes": [
+    "/#/goal",
+    "/#/reading"
+   ],
+   "angle": "SEO batch 9 (08/12/2026): IELTS vocabulary for crime and law: collocations (commit a crime, serve a sentence), punishment vs rehabilitation arguments, word families, band-appropriate phrasing, original sample sentences.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-crime",
+   "cluster": "ielts-crime",
+   "role": "pillar",
+   "pillar": "ielts-vocabulary-for-crime-and-law"
+  },
+  {
+   "slug": "tu-vung-ielts-chu-de-toi-pham-va-phap-luat",
+   "keyword": "từ vựng ielts chủ đề tội phạm pháp luật",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "vocabulary"
+   ],
+   "shots": [
+    "goal",
+    "reading"
+   ],
+   "routes": [
+    "/#/goal",
+    "/#/reading"
+   ],
+   "angle": "SEO batch 9 (08/12/2026): Viết riêng cho người Việt: từ vựng IELTS chủ đề tội phạm và pháp luật, collocation, họ từ, câu mẫu cho Writing/Speaking tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-crime",
+   "cluster": "ielts-crime",
+   "role": "pillar",
+   "pillar": "ielts-vocabulary-for-crime-and-law"
+  },
+  {
+   "slug": "mixed-conditionals",
+   "keyword": "mixed conditionals",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 10 (08/12/2026): Mixed conditionals: past condition/present result and present condition/past result, forms, time-mixing logic, 'if I were you' contrast, common errors, original examples.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "mixed-cond",
+   "cluster": "mixed-cond",
+   "role": "pillar",
+   "pillar": "mixed-conditionals"
+  },
+  {
+   "slug": "cau-dieu-kien-hon-hop",
+   "keyword": "câu điều kiện hỗn hợp",
+   "category": "ngu-phap",
+   "tags": [
+    "ngu-phap",
+    "thi"
+   ],
+   "shots": [
+    "grammar",
+    "practice-test"
+   ],
+   "routes": [
+    "/#/grammar",
+    "/ngu-phap/"
+   ],
+   "angle": "SEO batch 10 (08/12/2026): Viết riêng cho người Việt: câu điều kiện hỗn hợp, nối quá khứ với hiện tại, công thức, lỗi hay gặp; ví dụ tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "mixed-cond",
+   "cluster": "mixed-cond",
+   "role": "pillar",
+   "pillar": "mixed-conditionals"
+  },
+  {
+   "slug": "ielts-writing-task-2-two-part-questions",
+   "keyword": "ielts writing task 2 two part questions",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "writing"
+   ],
+   "shots": [
+    "write",
+    "goal"
+   ],
+   "routes": [
+    "/#/write",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 10 (08/12/2026): IELTS Writing Task 2 two-question prompts: reading the two questions, planning one body paragraph per question, thesis answering both, original sample prompt and outline; no band promises.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-two-part",
+   "cluster": "ielts-two-part",
+   "role": "pillar",
+   "pillar": "ielts-writing-task-2-two-part-questions"
+  },
+  {
+   "slug": "ielts-writing-task-2-dang-hai-cau-hoi",
+   "keyword": "ielts writing task 2 dạng hai câu hỏi",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "writing"
+   ],
+   "shots": [
+    "write",
+    "goal"
+   ],
+   "routes": [
+    "/#/write",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 10 (08/12/2026): Viết riêng cho người Việt: Task 2 dạng hai câu hỏi, đọc đề, lập dàn ý mỗi câu một đoạn, luận điểm trả lời cả hai; đề và dàn ý mẫu tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-two-part",
+   "cluster": "ielts-two-part",
+   "role": "pillar",
+   "pillar": "ielts-writing-task-2-two-part-questions"
+  },
+  {
+   "slug": "ielts-listening-sentence-completion",
+   "keyword": "ielts listening sentence completion",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "listening"
+   ],
+   "shots": [
+    "listening",
+    "goal"
+   ],
+   "routes": [
+    "/#/listening",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 10 (08/12/2026): IELTS Listening sentence completion: predicting word type, word limit, spelling and plurals, paraphrase signals, own short script; no band promises; no copied Cambridge.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-listening-sc",
+   "cluster": "ielts-listening-sc",
+   "role": "pillar",
+   "pillar": "ielts-listening-sentence-completion"
+  },
+  {
+   "slug": "ielts-listening-dien-vao-cau",
+   "keyword": "ielts listening hoàn thành câu",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "listening"
+   ],
+   "shots": [
+    "listening",
+    "goal"
+   ],
+   "routes": [
+    "/#/listening",
+    "/#/goal"
+   ],
+   "angle": "SEO batch 10 (08/12/2026): Viết riêng cho người Việt: Listening điền vào câu, đoán loại từ, giới hạn số từ, chính tả và số nhiều, tín hiệu diễn đạt lại; script mẫu tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-listening-sc",
+   "cluster": "ielts-listening-sc",
+   "role": "pillar",
+   "pillar": "ielts-listening-sentence-completion"
+  },
+  {
+   "slug": "ielts-vocabulary-for-media-and-advertising",
+   "keyword": "ielts vocabulary for media and advertising",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "vocabulary"
+   ],
+   "shots": [
+    "goal",
+    "reading"
+   ],
+   "routes": [
+    "/#/goal",
+    "/#/reading"
+   ],
+   "angle": "SEO batch 10 (08/12/2026): IELTS vocabulary for media and advertising: collocations (target audience, mass media), pros/cons phrasing, word families, original sample sentences, no band promises.",
+   "intent": "informational",
+   "lang": "en",
+   "source": "ielts-media",
+   "cluster": "ielts-media",
+   "role": "pillar",
+   "pillar": "ielts-vocabulary-for-media-and-advertising"
+  },
+  {
+   "slug": "tu-vung-ielts-chu-de-truyen-thong-quang-cao",
+   "keyword": "từ vựng ielts chủ đề truyền thông quảng cáo",
+   "category": "ielts",
+   "tags": [
+    "ielts",
+    "vocabulary"
+   ],
+   "shots": [
+    "goal",
+    "reading"
+   ],
+   "routes": [
+    "/#/goal",
+    "/#/reading"
+   ],
+   "angle": "SEO batch 10 (08/12/2026): Viết riêng cho người Việt: từ vựng IELTS chủ đề truyền thông và quảng cáo, collocation, họ từ, câu mẫu tự soạn.",
+   "intent": "informational",
+   "lang": "vi",
+   "source": "ielts-media",
+   "cluster": "ielts-media",
+   "role": "pillar",
+   "pillar": "ielts-vocabulary-for-media-and-advertising"
   }
  ]
 }

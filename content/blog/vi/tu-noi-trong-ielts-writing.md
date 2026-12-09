@@ -31,6 +31,8 @@ Mô tả band ở mức cao nhấn mạnh việc dùng công cụ liên kết sa
 
 Đừng học từ nối như một danh sách dài. Học theo **chức năng**: bạn muốn câu sau làm gì với câu trước?
 
+Nhóm từ chỉ sự tương phản dễ dùng sai, nên xem bài [although, despite và however khác nhau thế nào](/vi/blog/although-despite-however-khac-nhau-the-nao/).
+
 | Chức năng | Từ nối | Lưu ý |
 |---|---|---|
 | Thêm ý | *In addition*, *Moreover*, *Also*, *What is more* | *Moreover* mang nghĩa "hơn nữa", ý sau nên mạnh hơn |

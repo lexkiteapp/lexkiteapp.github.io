@@ -1,5 +1,5 @@
 /* IELTS General Training – Writing Task 1: thư mẫu Band 7 và Band 6 cho 24 đề (tự biên soạn), kèm nhận xét 4 tiêu chí (TA/CC/LR/GRA) và chỉ ra lỗi cần sửa để lên band trên.
- * Gắn vào bài mẫu band 8 có sẵn (g.MODELS id gt-gtN) dưới dạng m.band7 / m.band6 – trang #/model đọc sẵn hai trường này. Nạp sau js/write/gt-letters.js. */
+ * Gắn vào bài mẫu band 8 có sẵn (g.MODELS id gt-gtN) dưới dạng m.band7 / m.band6 – trang #/model đọc sẵn hai trường này. Nạp sau cpack/write/gt-letters.js. */
 (function (g) {
   const BANDS = [
     { id: 'gt-gt1', band7: { words: 178,

@@ -9,7 +9,7 @@
 // Dùng: node scripts/stitch-v2-convert.mjs [màn…] [--check] [--web]    (cần jsdom – devDependency)
 import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm'; import { JSDOM, VirtualConsole } from 'jsdom'; const VC = new VirtualConsole(); // im tiếng lỗi CSS @layer của jsdom (vô hại)
 const A = process.argv.slice(2), WEB = A.includes('--web'), CHECK = A.includes('--check'); // --web: trang web tĩnh (lexkite.com) – cùng phép, nguồn/đích riêng, dựng lúc build (Node) bằng scripts/lib/st-web.mjs
-const CPACK = new Set(['ex-frame', 'ex-match']); // khung bài tập chung: sinh vào web/cpack/st/v2 (js/app.js BUNDLES lesson/espr)
+const CPACK = new Set(['ex-frame', 'ex-match', 'word-intro']); // khung bài tập chung: sinh vào web/cpack/st/v2 (js/app.js BUNDLES lesson/espr)
 const SRC = WEB ? 'brand/stitch/web' : 'brand/stitch/v2', OUT = WEB ? 'brand/stitch/web/gen' : 'web/js/st/v2', EN = WEB ? 'web/js/i18n/en/v2web.js' : 'web/js/i18n/en/v2.js';
 const ALL = fs.readdirSync(path.join(SRC, 'bind')).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5));
 const ONLY = A.filter(a => !a.startsWith('--')), SCREENS = ALL; // luôn chạy MỌI màn (nhanh) để en/v2.js đủ khóa; chỉ GHI file màn được nêu (ONLY)
@@ -25,7 +25,7 @@ function cfgOf(html, f) { const m = html.match(/tailwind\.config\s*=\s*(\{[\s\S]
   ext.colors = col; ext.css = cssOf(html); return ext; } // css chỉ dùng khi bind có "pageCss": true (màn cũ giữ nguyên khung đã duyệt)
 // <style> riêng của file Stitch: class tự đặt (.btn-teal{…} .word-card:active{…} .no-scrollbar::-webkit-scrollbar{…}) → class thuộc tính tuỳ ý [prop:val] (+ biến thể active:/hover:/focus:, [&::x]:)
 function cssOf(html) { const out = {}; for (const [, css] of html.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/g)) for (const [, sel, body] of css.replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/([^{}]+)\{([^{}]*)\}/g))
-  for (const one of sel.split(',').map(x => x.trim())) { const m = one.match(/^\.([\w-]+)(::?[\w-]+)?$/); if (!m) continue;
+  for (const one of sel.split(',').map(x => x.trim())) { const m = one.match(/^\.([\w-]+)(::?[\w-]+)?$/); if (!m || /^material-symbols-/.test(m[1])) continue; // class icon giữ nguyên (phông icon dựng theo tên class, build-stitch-css icons())
     const pv = !m[2] ? '' : /^:(active|hover|focus|focus-visible|disabled)$/.test(m[2]) ? m[2].slice(1) + ':' : m[2].startsWith('::') ? `[&${m[2]}]:` : null; if (pv == null) continue;
     for (const d of body.split(';').map(x => x.trim()).filter(Boolean)) { const i = d.indexOf(':'); if (i < 0) continue; const imp = /!important/.test(d) ? '!' : '';
       (out[m[1]] = out[m[1]] || []).push(`${pv}${imp}[${d.slice(0, i).trim().toLowerCase()}:${arb(d.slice(i + 1).replace(/!important/, ''))}]`); } }

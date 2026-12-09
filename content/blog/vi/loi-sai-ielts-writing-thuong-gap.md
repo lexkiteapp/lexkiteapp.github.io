@@ -71,6 +71,8 @@ Writing được chấm theo Task Achievement (Task 1) hoặc Task Response (Tas
 
 **7. Từ nối dùng như máy.** *Firstly... Secondly... Moreover... In addition... Furthermore...* ở mỗi câu khiến bài đọc như một danh sách. Sai: *Cars are expensive. Moreover, they pollute. Furthermore, they cause traffic. In addition, they are dangerous.* Tốt hơn: *Cars are expensive to run and, because they add to congestion and pollution, they impose costs on everyone.* Cách dùng đúng ở [từ nối trong IELTS Writing](/vi/blog/tu-noi-trong-ielts-writing/).
 
+Nhầm although với despite là lỗi rất hay gặp, xem cách phân biệt trong bài [although, despite và however](/vi/blog/although-despite-however-khac-nhau-the-nao/).
+
 **8. Lạm dụng "However".** Chỉ dùng từ chỉ sự tương phản khi thật sự có tương phản.
 
 **9. Đoạn văn không bám câu chủ đề.** Kiểm tra từng câu trong đoạn có hỗ trợ cho câu đầu hay không.

@@ -27,7 +27,7 @@
   const say = (b, a) => { const s = String(b.getAttribute(a) || '').trim(); b.removeAttribute(a); if (!s) { b.remove(); return; } b.setAttribute(s.split(/\s+/).length > 3 || /[.!?]$/.test(s) ? 'data-speak-text' : 'data-speak', s); };
 
   routes.mistakes = App.guard(async function (arg, query) {
-    if (!on()) return old.apply(this, arguments);
+    if (!on() || (query && query.get && query.get('variant'))) return old.apply(this, arguments); // ?variant=1 = Mini-test biến thể (mistake-variant.js, lối vào trên Hôm nay) → trang cũ lo, không phải danh sách Stitch
     const w = App.W, retry = !!(query && query.get && query.get('retry'));
     const open = await App.mistakesOpen(w), view = App.view, K = KIND();
     let k = '';

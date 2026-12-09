@@ -93,6 +93,7 @@
 - [plans/byte-relief.md](plans/byte-relief.md) — Giải toả totalJs: chuyển dữ liệu lười web/js → web/cpack (BY1–BY5), số đo + thứ tự PR; đọc khi: size-budget sắp đỏ
 - [blog-listen](specs/blog-listen.md) — 🎧 Nghe bài viết (blog): Kokoro dựng trên CI → Release, mốc câu, trình phát, e2e 3 máy; đọc khi mở rộng sang ngôn ngữ/bài khác
 - [plans/ci-repeat-fail.md](plans/ci-repeat-fail.md) — Chặn đỏ lặp CI: cổng → lệnh cục bộ, brief preflight PF1, luật đỏ lần 2; đọc khi: PR đỏ cùng cổng hai lần
+- [plans/cinema-upgrade.md](plans/cinema-upgrade.md) — Đối chiếu kế hoạch ngoài "Cinema" với repo: đã có/thiếu/trùng, 9 PR CU1–CU9 (karaoke từ, soát lô, đồ thị roleplay, lược đồ AI, quiz chuyển giao), phần loại; đọc trước khi giao việc video-học
 - [chon-cta-khu-b](specs/chon-cta-khu-b.md) — Một kiểu chọn (.on) + một CTA chính/màn (khu B rà soát 23/11); đọc khi: sửa chip/tab/thẻ chọn hoặc nút chính
 - [japanese-reading](specs/japanese-reading.md) — 読解 đọc hiểu JLPT N5→N1 (N2–N1 trước): schema, cổng, gói, nguồn mở (spec đã duyệt #3361); đọc khi làm 読解
 - [korean-reading](specs/korean-reading.md) — 읽기 đọc hiểu đoạn văn TOPIK II: cùng engine `reading-lib.mjs` với 読解, nguồn ko.wikipedia/Wikisource (coordinator duyệt 6/12); đọc khi làm 읽기

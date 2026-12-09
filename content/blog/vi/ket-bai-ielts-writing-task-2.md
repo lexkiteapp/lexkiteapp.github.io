@@ -99,6 +99,8 @@ Cách diễn đạt lại ở bước 3 cũng chính là kỹ năng được gi�
 
 Cách kết đổi theo dạng đề, vì câu cuối phải cho người chấm thấy anh/chị đã trả lời mọi phần của câu hỏi.
 
+Đề hai câu hỏi cần kết bài trả lời đủ cả hai phần, và bài về [dạng hai câu hỏi trong Task 2](/vi/blog/ielts-writing-task-2-dang-hai-cau-hoi/) có ví dụ cụ thể.
+
 {{diagram: d2 | Nếu kết bài không chạm tới nội dung ở cột bên phải, một phần của đề có thể trông như chưa được trả lời.}}
 
 ### Đồng ý hay không đồng ý

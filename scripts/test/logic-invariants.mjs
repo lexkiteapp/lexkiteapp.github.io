@@ -73,7 +73,63 @@ export function run({ Core, ctx }, { seed = 20261103, cases = 400 } = {}) {
     const k = todayKey(new Date(t)); ok(/^\d{4}-\d{2}-\d{2}$/.test(k) && k >= prev, `todayKey lùi/sai dạng: ${prev} → ${k}`); prev = k; seen.add(k);
   }
   ok(seen.size === 365, `todayKey: ${seen.size} ngày trong 2026 (≠ 365)`);
+  d4Checks(Core, ctx, ok);
   return { pass: checks.n - fails.length, fail: fails.length, checks: checks.n, fails };
+}
+
+/** D4 (Ôn bằng trò chơi): chọn thẻ đến hạn · < 400 ms / gợi ý → Khó · ngưỡng ≥ 6 · một ván = một nhiệm vụ · chia nhóm 50/50 (web/cpack/d4/d4.js chạy thật trong vm, không trình duyệt). */
+function d4Checks(Core, ctx, ok) {
+  const mem = {}, loc = { search: '', hash: '' }, tracked = [];
+  const sb = { Core, self: null, location: loc, navigator: {}, localStorage: { getItem: k => (k in mem ? mem[k] : null), setItem: (k, v) => { mem[k] = String(v); } }, UI: { icon: () => '' }, t: x => x, Date, Math, JSON, Set, isNaN, isFinite, setTimeout, addEventListener: () => {},
+    App: { state: { cards: {}, stats: { days: {} } }, habTrack: e => tracked.push(e) } };
+  sb.self = sb; vm.createContext(sb); vm.runInContext(fs.readFileSync(path.join(ROOT, 'web/cpack/d4/d4.js'), 'utf8'), sb);
+  const D = sb.D4, { SRS, DAY } = Core, now = Date.now();
+  // chấm: Quên / Khó / Nhớ
+  ok(D.FAST_MS === 400 && D.MIN_DUE === 6, 'D4: ngưỡng 400 ms và ≥ 6 thẻ đến hạn');
+  ok(D.rate(false, 5000, false) === 0 && D.rate(false, 100, true) === 0, 'D4: sai → Quên (0) dù nhanh/gợi ý');
+  ok(D.rate(true, 399, false) === 1 && D.rate(true, 0, false) === 1, 'D4: đúng < 400 ms → Khó (1), không Nhớ');
+  ok(D.rate(true, 5000, true) === 1 && D.rate(true, 400, true) === 1, 'D4: đúng sau gợi ý → Khó (1), không Nhớ');
+  ok(D.rate(true, 400, false) === 2 && D.rate(true, 1800, false) === 2 && D.rate(true, undefined, false) === 2, 'D4: đúng, ≥ 400 ms, không gợi ý → Nhớ (2)');
+  for (let ms = 0; ms < 3000; ms += 37) for (const hint of [false, true]) ok(D.rate(true, ms, hint) !== 2 || (ms >= 400 && !hint), `D4: Nhớ chỉ khi ≥ 400 ms và không gợi ý (ms=${ms}, hint=${hint})`);
+  ok(D.speakGrade(95, 3000) === 2 && D.speakGrade(95, 200) === 1 && D.speakGrade(60, 3000) === 1 && D.speakGrade(30, 3000) === 0, 'D4: Phản xạ ≥ 80 Nhớ · 50–79 Khó · < 50 Quên · < 400 ms Khó');
+  // Ghép thẻ: ghép nhầm → Quên; nhanh → Khó; còn lại Nhớ
+  const items = [{ word: 'a' }, { word: 'b' }, { word: 'c' }], mg = D.matchGrades(items, new Set(['a']), { a: 9000, b: 100, c: 2500 });
+  ok(mg[0].grade === 0 && mg[1].grade === 1 && mg[2].grade === 2, 'D4: Ghép thẻ → [Quên (nhầm), Khó (100 ms), Nhớ]');
+  // chọn thẻ đến hạn: đúng định nghĩa Cards.dueList (đã học, hạn ≤ cuối hôm nay, có nghĩa) – thẻ mới / chưa đến hạn không vào ván
+  const mk = (w, due, reps, vi) => ({ word: w, vi, srs: { ...SRS.newState(), due, reps, last: reps ? now - DAY : 0 } });
+  sb.App.state.cards = { due1: mk('due1', now - DAY, 3, 'x'), due2: mk('due2', now - 1, 1, 'x'), later: mk('later', now + 5 * DAY, 3, 'x'), fresh: mk('fresh', now, 0, 'x'), novi: mk('novi', now - DAY, 3, '') };
+  const sel = D.due().map(c => c.word).sort().join();
+  ok(sel === 'due1,due2', `D4: chỉ thẻ đến hạn có nghĩa vào ván (${sel})`);
+  // ≥ 6 thẻ đến hạn mới hiện lối vào
+  const root = { html: '', querySelector() { return { querySelector: () => null, insertAdjacentHTML: (_, h) => { root.html += h; } }; } };
+  mem['lk.d4'] = '1'; mem['lk.cfg'] = ''; D.today(root); ok(root.html === '', 'D4: 2 thẻ đến hạn (< 6) → không hiện lối "Ôn 3 phút bằng trò chơi"');
+  for (let i = 0; i < 3; i++) sb.App.state.cards['x' + i] = mk('x' + i, now - DAY, 2, 'x');
+  D.today(root); ok(root.html === '', 'D4: 5 thẻ đến hạn (< 6) → không hiện lối vào');
+  sb.App.state.cards.x9 = mk('x9', now - DAY, 2, 'x'); sb.localStorage.setItem('lk.d4b', '10'); delete mem['lk.d4'];
+  D.today(root); ok(/data-d4/.test(root.html) && /src=due/.test(root.html), 'D4: đủ 6 thẻ đến hạn, nhóm on → có lối vào Ghép thẻ từ thẻ đến hạn (src=due)');
+  // một ván = một nhiệm vụ ngày: finish() chỉ true đúng một lần
+  const R = D.round(); ok(R.finish(1000) === true && R.finish(1000) === false && R.finish() === false, 'D4: một ván = một lượt nhiệm vụ (finish idempotent)');
+  // chia nhóm 50/50 như D2
+  const arm = (cfg, b, extra = {}) => { for (const k of Object.keys(mem)) delete mem[k]; mem['lk.cfg'] = JSON.stringify({ v: cfg }); if (b != null) mem['lk.d4b'] = String(b); if (extra.force) mem['lk.d4'] = extra.force; loc.search = extra.url || ''; return { arm: D.arm(), on: D.on() }; };
+  const sp = [0, 25, 49, 50, 75, 99].map(b => arm({}, b).arm).join();
+  ok(sp === 'on,on,on,off,off,off', `D4: mặc định 50/50 → [0,50) on · [50,100) đối chứng (${sp})`);
+  ok(arm({ d4_pct: 20 }, 60).arm === 'off' && arm({ d4_pct: 20 }, 30).arm === '' && arm({ d4_pct: 20 }, 10).on, 'D4: d4_pct=20 → on [0,20), đối chứng [50,70)');
+  ok(!arm({ d4: '0' }, 10).on && arm({ d4: '0' }, 10).arm === '', 'D4: công tắc tắt khẩn cfg d4="0"');
+  ok(arm({ d4: '1' }, 90).on && arm({ d4: '1' }, 90).arm === '', 'D4: cfg d4="1" → bật cho mọi người, không đo');
+  ok(!arm({}, 70).on && arm({}, 10).on, 'D4: nhóm đối chứng không bật tính năng, nhóm on bật');
+  ok(arm({}, 10, { url: '?d4=0' }).on === false && arm({}, 90, { url: '?d4=1' }).on === true, 'D4: ?d4=0|1 ép tay');
+  sb.navigator.webdriver = true; ok(arm({}, 10).arm === '' && !arm({}, 10).on, 'D4: trình duyệt tự động không bao giờ vào nhóm'); sb.navigator.webdriver = false;
+  ok(arm({}, 10, { url: '?demo=1' }).arm === '', 'D4: demo/sandbox không vào nhóm');
+  ok(arm({}, null).arm !== undefined && mem['lk.d4b'] != null, 'D4: máy mới được gán nhóm cố định (lk.d4b)');
+  // đo theo nhóm: sự kiện gắn d4_on_* / d4_c_*
+  arm({}, 10); tracked.length = 0; D.track('seen'); arm({}, 90); D.track('seen'); ok(tracked.join() === 'd4_on_seen,d4_c_seen', `D4: sự kiện đo gắn nhóm (${tracked})`);
+  // mã nguồn: ván dùng đúng thẻ đến hạn & chỉ ghi FSRS khi nhóm on; không tự đặt XP; một lệnh thưởng mỗi ván
+  const rd = f => fs.readFileSync(path.join(ROOT, f), 'utf8'), sg = rd('web/js/study-games.js'), rf = rd('web/js/reflex.js'), en = rd('web/js/lesson/engine.js');
+  ok(/src === 'due' \? App\.need\('d4'\)/.test(sg) && /D\.on\(\)/.test(sg) && /D\.recordAll\(D\.matchGrades\(/.test(sg), 'D4: Ghép thẻ lấy src=due và ghi FSRS qua D4.recordAll chỉ khi D4.on()');
+  ok((sg.match(/App\.reward\(\{ matches: 1/g) || []).length === 1, 'D4: Ghép thẻ: một ván = một App.reward (một lượt nhiệm vụ ngày)');
+  ok(/src=due/.test(rf) && /d4\.finish\(60000\)/.test(rf) && /D4\.record\(it\.word/.test(rf), 'D4: Phản xạ lấy câu của thẻ đến hạn, ghi FSRS, một ván một lượt');
+  ok(/meta\.hint \|\| meta\.ms < 400/.test(en) && /sess\.soft\.has\(k\) \? 1 : 2/.test(en), 'D4: engine.results: đúng < 400 ms / sau gợi ý → Khó (1), không Nhớ (2)');
+  ok(!/xp:\s*\d/.test(rd('web/cpack/d4/d4.js')) && !/Game\.xp|App\.reward/.test(rd('web/cpack/d4/d4.js')), 'D4: cpack/d4 không tự đặt XP / không gọi reward');
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

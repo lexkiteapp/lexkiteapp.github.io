@@ -17,7 +17,7 @@ status: ready
 ---
 In IELTS Reading True False Not Given questions, choose **True** if the passage confirms the statement, **False** if the passage says the opposite, and **Not Given** if the passage does not give enough information to decide either way. The hardest part is separating False from Not Given, and one question settles it: *does the passage contain information that contradicts the statement?* If yes, it is False. If the passage is simply silent, or only partly covers the idea, it is Not Given.
 
-That rule is easy to state and surprisingly hard to apply under time pressure. This guide shows why, gives a four-step method, walks through examples from an original passage, and finishes with a short practice set.
+That rule is easy to state and surprisingly hard to apply under time pressure. This guide shows why, gives a four-step method, walks through examples from an original passage, and finishes with a short practice set. Multiple choice works differently, because each wrong option is built to tempt you; see our guide to [IELTS Reading multiple choice distractors](/en/blog/ielts-reading-multiple-choice-questions/) for the common traps.
 
 ## What True False Not Given tests and why it is tricky
 
@@ -34,6 +34,8 @@ These questions are not testing what you know about the topic. They test whether
 ## The False vs Not Given test: one question to ask
 
 When you are stuck between False and Not Given, ask:
+
+The Yes/No version asks about the writer's opinion rather than facts, and it is covered in [IELTS Reading Yes/No/Not Given](/en/blog/ielts-reading-yes-no-not-given/).
 
 > **"Can I point to words in the passage that make this statement impossible?"**
 

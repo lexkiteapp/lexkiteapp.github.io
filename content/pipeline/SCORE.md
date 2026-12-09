@@ -2,34 +2,34 @@
 
 Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipeline/score.budget.json` · kế hoạch `docs/CONTENT-WORLD-PLAN.md` §3.5. Điểm = độ phủ so với chuẩn × tỉ lệ qua cổng.
 
-**Tổng: 92 / 100**
+**Tổng: 92.1 / 100**
 
 | Mảng | Điểm | Sàn | Độ phủ | Qua cổng | Lỗi |
 |---|---|---|---|---|---|
 | Kho từ | **85** | 85 | 85% | 100% | 0 |
-| Ngữ pháp | **86.1** | 86.1 | 86.1% | 100% | 0 |
-| Giao tiếp | **100** | 93.4 | 100% | 100% | 0 |
+| Ngữ pháp | **86.4** | 86.4 | 86.4% | 100% | 0 |
+| Giao tiếp | **100** | 100 | 100% | 100% | 0 |
 | 4 kỹ năng | **99.8** | 99.8 | 99.8% | 100% | 0 |
 | Đề thi | **100** | 100 | 100% | 100% | 0 |
-| Chất lượng đề | **96.6** | 96.6 | 96.6% | 100% | 0 |
+| Chất lượng đề | **96.7** | 96.7 | 96.7% | 100% | 0 |
 | Khung Can-do | **82.9** | 82.9 | 82.9% | 100% | 0 |
-| Dễ học – dễ nhớ | **94.5** | 94.4 | 94.5% | 100% | 0 |
+| Dễ học – dễ nhớ | **94.5** | 94.5 | 94.5% | 100% | 0 |
 | i18n | **83.2** | 83.2 | 83.2% | 100% | 0 |
 | Đích es | **100** | 100 | 100% | 100% | 0 |
 | Đích fr | **100** | 100 | 100% | 100% | 0 |
 | Đích ja | **100** | 100 | 100% | 100% | 0 |
 | Đích ko | **99** | 99 | 99% | 100% | 0 |
-| Đích de | **40.1** | 0.3 | 40.1% | 100% | 0 |
-| Đích zh | **0.3** | – | 0.3% | 100% | 0 |
-| Đích fi | **0.3** | – | 0.3% | 100% | 0 |
+| Đích de | **40.1** | 40.1 | 40.1% | 100% | 0 |
+| Đích zh | **0.3** | 0.3 | 0.3% | 100% | 0 |
+| Đích fi | **0.3** | 0.3 | 0.3% | 100% | 0 |
 | Đích pt | **100** | 100 | 100% | 100% | 0 |
-| Ngang EN es | **51.8** | 40.1 | 51.8% | 100% | 0 |
-| Ngang EN fr | **50.4** | 46.4 | 50.4% | 100% | 0 |
-| Ngang EN ja | **51.3** | 49.7 | 51.3% | 100% | 0 |
-| Ngang EN ko | **37.7** | 34.8 | 37.7% | 100% | 0 |
+| Ngang EN es | **51.8** | 51.8 | 51.8% | 100% | 0 |
+| Ngang EN fr | **50.4** | 50.4 | 50.4% | 100% | 0 |
+| Ngang EN ja | **51.3** | 51.3 | 51.3% | 100% | 0 |
+| Ngang EN ko | **37.7** | 37.7 | 37.7% | 100% | 0 |
 | Ngang EN pt | **40** | 40 | 40% | 100% | 0 |
 | Ngôn ngữ đích | **99.8** | 99.8 | 0% | 100% | 0 |
-| Đích ngang tiếng Anh | **46.2** | 42.2 | 0% | 100% | 0 |
+| Đích ngang tiếng Anh | **46.2** | 46.2 | 0% | 100% | 0 |
 
 ## Kho từ
 
@@ -54,7 +54,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | bài B2 | 27 / 27 | 100% | 8 |
 | bài C1 | 15 / 15 | 100% | 8 |
 | bài C2 (chưa làm) | 10 / 10 | 100% | 8 |
-| trắc nghiệm | 2072 / 3000 | 69% | 20 |
+| trắc nghiệm | 2107 / 3000 | 70% | 20 |
 | tự luận | 2075 / 3000 | 69% | 20 |
 | kho điểm ngữ pháp | 300 / 300 | 100% | 12 |
 | điểm đã có bài đúng cấp | 221 / 300 | 74% | 12 |
@@ -66,7 +66,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | cuộc gọi Ama/Carlos | 60 / 60 | 100% | 20 |
 | roleplay | 60 / 60 | 100% | 20 |
 | tình huống Play & Speak | 40 / 40 | 100% | 20 |
-| mục gold (giải thích cách dùng) | 1193 / 1000 | 100% | 20 |
+| mục gold (giải thích cách dùng) | 1291 / 1000 | 100% | 20 |
 | sổ mẫu câu theo chức năng (chưa làm) | 100 / 100 | 100% | 20 |
 
 ## 4 kỹ năng
@@ -117,7 +117,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | đáp án cân bằng vị trí (lệch ≤ 3 %) | 100 / 100 | 100% | 15 |
 | đáp án đúng không lộ qua độ dài (≤ 10 %) | 100 / 100 | 100% | 20 |
 | lời giải riêng từng câu (rập khuôn ≤ 2 %) | 96.2 / 100 | 96% | 15 |
-| không trùng câu / đáp án nhiễu trùng | 94.6 / 100 | 95% | 15 |
+| không trùng câu / đáp án nhiễu trùng | 94.5 / 100 | 95% | 15 |
 | qua giám khảo LLM (mẫu ≥ 1.500) (chưa làm) | 94.4 / 100 | 94% | 35 |
 
 ## Khung Can-do
@@ -135,7 +135,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | Ngữ pháp | 97.3 / 100 | 97% | 25 |
 | Bài lộ trình | 100 / 100 | 100% | 25 |
-| Bộ từ | 84 / 100 | 84% | 25 |
+| Bộ từ | 84.1 / 100 | 84% | 25 |
 | Kỹ năng | 96.7 / 100 | 97% | 25 |
 
 ## i18n

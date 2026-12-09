@@ -30,7 +30,7 @@ function webPlacement() {
 
 function webWords() {
   const sb = { console, Math, JSON, t: s => s }; sb.self = sb; sb.globalThis = sb; sb.window = sb; vm.createContext(sb);
-  for (const f of ['data.js', 'lib/topics-more.js', '../cpack/lib/skills.js', '../cpack/lib/awl.js', '../cpack/lib/ngsl.js', '../cpack/lib/ngsl2.js', 'lib/office.js', '../cpack/lib/tsl-a.js', '../cpack/lib/tsl-b.js', '../cpack/lib/domain-a.js', '../cpack/lib/domain-b.js', '../cpack/lib/exam-vocab.js', '../cpack/lib/exam-vocab2.js', '../cpack/lib/exam-vocab3.js', '../cpack/lib/nawl.js', '../cpack/lib/bsl.js'])
+  for (const f of ['data.js', '../cpack/lib/topics-more.js', '../cpack/lib/skills.js', '../cpack/lib/awl.js', '../cpack/lib/ngsl.js', '../cpack/lib/ngsl2.js', '../cpack/lib/office.js', '../cpack/lib/tsl-a.js', '../cpack/lib/tsl-b.js', '../cpack/lib/domain-a.js', '../cpack/lib/domain-b.js', '../cpack/lib/exam-vocab.js', '../cpack/lib/exam-vocab2.js', '../cpack/lib/exam-vocab3.js', '../cpack/lib/nawl.js', '../cpack/lib/bsl.js'])
     vm.runInContext(fs.readFileSync(R('web/js/' + f), 'utf8'), sb, { filename: 'web/js/' + f });
   vm.runInContext(fs.readFileSync(R('web/js/distract.js'), 'utf8'), sb, { filename: 'web/js/distract.js' });
   return { topics: sb.IELTS_DATA.TOPICS, D: sb.Distract };
