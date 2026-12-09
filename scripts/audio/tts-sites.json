@@ -3,6 +3,7 @@
  "sites": {
   "web/js/ui.js": { "engine": "UI.tts/UI.speak + nút data-saysent (đường đọc chung, ưu tiên Kokoro)" },
   "web/js/audio.js": { "engine": "LKAudio: phát file, mở khóa âm thanh iOS bằng câu rỗng" },
+  "web/cpack/teach/lines/lines.js": { "groups": [], "dynamic": "câu giáo viên theo ngữ cảnh (D10, docs/plans/dispatch-queue.md): 60 câu viết bằng ngôn ngữ giao diện, chỉ đọc khi người học bấm 🔊 qua UI.tts giọng Kokoro đúng nhân vật (Chars.voice) và CHỈ ở tiếng Anh; chưa dựng sẵn file Kokoro cho 60 câu (cần lượt render CI riêng + thêm vào corpus.mjs), chưa có file thì engine đọc động; ngôn ngữ khác ẩn nút" },
   "web/js/firstlesson.js": { "groups": [], "dynamic": "bài đầu 60 giây: 10 từ đơn cố định (apple, book, water…) đọc qua UI.speak khi chạm/nghe; engine đọc chung (Kokoro tiếng Anh), chưa cần file dựng sẵn riêng" },
   "web/js/blog-listen.js": { "groups": [], "dynamic": "Nghe bài viết (blog, docs/specs/blog-listen.md): phát tệp Kokoro dựng sẵn cả bài (.m4a, Release listen-<lang>); tệp lỗi → CHỈ giọng tự nhiên của máy (Natural/Neural/Premium/Enhanced) đọc chữ bài, không có → \"Audio coming soon\"" },
   "web/cpack/topic/ui.js": { "groups": [], "dynamic": "chủ đề sâu (docs/specs/topic-depth.md): từ, cụm và hội thoại (web/cpack/topic/*.js) bấm 🔊 qua data-speak/UI.tts (Kokoro cho tiếng Anh); chưa có file dựng sẵn riêng cho kho chủ đề nên rơi về engine đọc động" },
