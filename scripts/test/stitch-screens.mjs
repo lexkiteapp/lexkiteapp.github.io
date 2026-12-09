@@ -167,6 +167,8 @@ export const DRIVE = async k => { const nz = v => String(v).trim().replace(/[.,!
       await w(150); if (q('#lsnCheck') && !q('#lsnCheck').disabled) q('#lsnCheck').click(); await w(500); if (q('#lsnNext')) q('#lsnNext').click(); await w(500); }
     const sc = App._lsn && App._lsn.sess.cur, bx = qa('#lsnBody .lsn-opt').find(b => sc && b.dataset.o === String(sc.answer)) || qa('#lsnBody .lsn-opt')[0]; if (bx) bx.click(); await w(200); if (document.activeElement) document.activeElement.blur(); scrollTo(0, 0); return; }
   if (k === 'word-intro') { // D6: trả lời đúng các bước ôn đầu Phiên (khối A) tới thẻ giới thiệu từ (mẫu word-intro); không tới được → READY đỏ
+    // hồ sơ mẫu = người chọn IELTS chưa kiểm trình độ → lesson/go chuyển về #/home + mời kiểm (ui.js needLevel); bỏ qua kiểm rồi vào lại Phiên (9/12 #3693: .wi-card=0 · hash #/home)
+    App.state.settings.plSkip = true; await App.saveSettings(); { const m = document.getElementById('modal'); if (m) m.hidden = true; } location.hash = '#/home'; await w(300); location.hash = '#/lesson/go?ses=1&wi=1'; await w(1500);
     for (let n = 0; n < 30 && !q('.wi-card'); n++) { const it = App._lsn && App._lsn.sess.cur; if (!it) break;
       if (q('#lsnGo')) { q('#lsnGo').click(); await w(300); continue; }
       if (q('.lsn-opts .lsn-opt')) pick(it);
