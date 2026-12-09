@@ -41,17 +41,19 @@
   }
 
   // Chấm một lỗi: FSRS của lỗi (khởi tạo như thẻ vừa học xong) + thẻ flashcard cùng từ; hẹn lại không sớm hơn sáng mai; 2 lượt đúng liên tiếp → đã nắm.
-  function grade(x, ok, now = Date.now()) {
+  function grade(x, ok, now = Date.now(), d5) {
     const s0 = x.vs ? x.vs.srs : { ...SRS.newState(), reps: 1, S: 1, D: 6, last: x.at || now };
     const s = SRS.review(s0, ok ? 2 : 0, now);
     s.due = Math.max(s.due, tomorrow(now));
+    if (d5) { const r = d5.step(x, ok, now); s.due = Math.max(s.due, r.due); x.vs = { srs: s, at: now }; if (r.fixed) x.fixed = true; return x; } // D5 (nhóm on): đóng khi đúng 2 lần cách ≥ 1 ngày
     x.vs = { srs: s, at: now };
     if (ok && s.reps >= 3) x.fixed = true;
     return x;
   }
+  const D5 = () => (window.D5 && window.D5.on() ? window.D5 : null); // D5: gói lười cpack/d5 (nhóm thử); null = hành vi cũ
   const settle = async (x, ok, w) => {
-    const all = await Store.get('mistakes', []), it = all.find(y => y.key === x.key);
-    if (it) { grade(it, ok); await Store.set('mistakes', all); }
+    const all = await Store.get('mistakes', []), it = all.find(y => y.key === x.key), d5 = D5();
+    if (it) { grade(it, ok, Date.now(), d5); await Store.set('mistakes', all); if (d5 && it.fixed) d5.closed(it); }
     if (x.kind !== 'vocab') return;
     const k = nrm(x.ref), c = App.state.cards[k];
     if (c) { c.srs = SRS.review(c.srs, ok ? 2 : 0); SRS.log(c, ok ? 2 : 0); await Cards.update(c); if (window.Sync) Sync.schedule(); } // thẻ flashcard cùng từ: cùng một lịch FSRS
@@ -67,19 +69,25 @@
 
   async function run() {
     const view = App.view, tok = App.routeToken();
-    const list = due(await Store.get('mistakes', []));
+    await Promise.resolve(App.need && App.need('d5')).catch(() => {});
+    const d5 = D5(), all = await Store.get('mistakes', []);
+    if (d5 && d5.stamp(all)) await Store.set('mistakes', all);
+    const list = due(all);
     if (list.some(x => x.kind === 'grammar')) { // bài ngữ pháp rút gọn (x.lazy) → nạp gói đủ
       await App.need('grammar').catch(() => {});
       await Promise.all([...new Set((window.GRAMMAR || []).filter(g => g.lazy && list.some(x => x.ref === g.id)).map(g => g.lazy))].map(k => App.need(k).catch(() => {})));
     }
     const E = env(), qs = [];
-    for (const x of list) { if (qs.length >= MAX) break; const q = make(x, E); if (q) qs.push({ x, ...q }); }
+    const cap = d5 ? d5.CAP : MAX; // D5: ≤ 2 lỗi cũ mỗi phiên
+    for (const x of list) { if (qs.length >= cap) break; const q = make(x, E); if (q) qs.push({ x, ...q }); }
     if (App.routeStale(tok)) return;
     const back = `<a class="btn primary" href="#/mistakes">${UI.icon('book-x')} ${t('Về Sổ lỗi sai')}</a>`;
     if (!qs.length) { view.innerHTML = `<div class="study-wrap"><div class="card empty"><div class="em">${UI.icon('party-popper')}</div><h2>${t('Hôm nay chưa có câu biến thể nào')}</h2><p class="muted">${t('Khi có lỗi cũ đến lúc ôn, câu hỏi mới sẽ xuất hiện ở đây.')}</p><div class="row center">${back}</div></div></div>`; return; }
+    if (qs.length) window.D5 && window.D5.track('seen');
     let i = 0, right = 0;
     const next = () => {
       if (i >= qs.length) {
+        if (d5) d5.track('done');
         App.reward({ quizzes: 1, xp: Game.xpFor('set', { right, total: qs.length }) });
         view.innerHTML = `<div class="study-wrap"><div class="card empty celebrate"><div class="em">${UI.icon('party-popper')}</div><h2>${t('{score}/{total} câu đúng', { score: right, total: qs.length })}</h2><p class="muted">${t('Mình sẽ hỏi lại những câu này vào đúng lúc để bạn nhớ lâu.')}</p><div class="row center">${back}</div></div></div>`;
         return;
@@ -92,7 +100,7 @@
         if ($('#fb').innerHTML) return;
         const ok = +b.dataset.k === q.answer; $$('.option')[q.answer].classList.add('right'); if (!ok) b.classList.add('wrong');
         if (ok) right++; Sfx.answer(ok, { el: b, answer: q.options[q.answer] });
-        $('#fb').innerHTML = `<div class="card mb ${ok ? 'ok' : 'no'}"><p>${ok ? t('Chính xác!') : t('Chưa đúng · Đáp án: {answer}', { answer: esc(q.options[q.answer]) })}</p>${q.explain ? `<p class="mb-tip">${UI.icon('lightbulb')}<span>${esc(q.explain)}</span></p>` : ''}<button class="btn primary" id="mvNext">${t('Tiếp tục')}</button></div>`;
+        $('#fb').innerHTML = `<div class="card mb ${ok ? 'ok' : 'no'}"><p>${ok ? t('Chính xác!') : t('Chưa đúng · Đáp án: {answer}', { answer: esc(q.options[q.answer]) })}</p>${(d5 && !ok ? d5.line(q.x, q.explain) : q.explain) ? `<p class="mb-tip">${UI.icon('lightbulb')}<span>${d5 && !ok ? `<b>${t('Vì sao:')}</b> ` : ''}${esc(d5 && !ok ? d5.line(q.x, q.explain) : q.explain)}</span></p>` : ''}<button class="btn primary" id="mvNext">${t('Tiếp tục')}</button></div>`;
         $('#mvNext').onclick = () => { i++; next(); }; $('#mvNext').focus();
         settle(q.x, ok, q.x.kind === 'vocab' ? E.word(q.x.ref) : null).catch(() => toast(t('Không lưu được')));
       });
@@ -102,8 +110,10 @@
 
   // Gợi ý trên Hôm nay: 1 việc, giọng nhẹ nhàng (notifications-ux) – hết hạn thì tự biến mất, không thông báo đẩy.
   async function todayTask() {
-    const n = due(await Store.get('mistakes', [])).length;
-    return n ? { em: '🧩', t: t('Mini-test biến thể'), sub: t('{n} câu ngắn về chỗ hay nhầm, hỏi theo cách mới', { n: Math.min(n, MAX) }), href: '#/mistakes?variant=1', mins: 2, done: false } : null;
+    await Promise.resolve(App.need && App.need('d5')).catch(() => {});
+    const d5 = D5(), n = due(await Store.get('mistakes', [])).length;
+    if (n && window.D5) window.D5.track('seen');
+    return n ? { em: '🧩', t: t('Mini-test biến thể'), sub: t('{n} câu ngắn về chỗ hay nhầm, hỏi theo cách mới', { n: Math.min(n, d5 ? d5.CAP : MAX) }), href: '#/mistakes?variant=1', mins: 2, done: false } : null;
   }
 
   window.MVar = { run, due, make, grade, todayTask };
