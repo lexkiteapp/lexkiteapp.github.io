@@ -29,6 +29,7 @@ const LAZY = [
   { file: 'js/library-page.js', bundle: 'libp', routes: ['library', 'topic'] },
   { file: 'js/welcome-page.js', bundle: 'welcp', routes: ['welcome'] },
   { file: 'js/idle-page.js', bundle: 'idlep', routes: [] }, // BA4: tìm kiếm toàn cục + cài PWA, nạp lúc rảnh (không có route)
+  { file: 'js/rare-actions.js', bundle: 'idlep', routes: [] }, // BA9: cứu chuỗi + nhập JSON, nạp cùng idlep
   { file: 'js/stats-page.js', bundle: 'statsp', routes: ['stats'] }, // 06/11: Tiến độ & huy hiệu + thời điểm vàng/tuần này/cấp độ nhớ
 ];
 for (const L of LAZY) {
@@ -49,6 +50,13 @@ for (const L of LAZY) {
   ok(/window\.addEventListener\('beforeinstallprompt', e => \{ e\.preventDefault\(\); App\.installEvt = e;/.test(firstSrc) && /document\.body\.classList\.toggle\('offline'/.test(firstSrc) && /e\.key === '\/'/.test(firstSrc), 'khung giữ đồng bộ: beforeinstallprompt, offline, phím /');
   ok(/\['focus', 'pointerdown', 'keydown', 'input'\]\.forEach\(ev => input\.addEventListener\(ev, ld, \{ once: true \}\)\)/.test(firstSrc) && /later\(\(\) => idlep\(\)/.test(firstSrc), 'gói idlep nạp khi chạm/gõ vào #gq và lúc rảnh');
   ok(/input\.dispatchEvent\(new Event\('input'\)\)/.test(ip) && /if \(App\.installEvt\) App\.onInstall\(\)/.test(ip), 'gói phát lại chữ đã gõ và sự kiện cài đến sớm');
+}
+// 1c) BA9: cứu chuỗi + nhập JSON ở rare-actions.js; khung gọi qua idlep (không đệ quy, không await lúc mở app)
+{
+  const ra = rd('web/js/rare-actions.js');
+  ok(/async function offerRescue\(\)/.test(ra) && /async function importData\(e\)/.test(ra) && /App\.offerRescue = offerRescue;/.test(ra) && /App\.importData = importData;/.test(ra), 'rare-actions.js chứa offerRescue + importData');
+  ok(!/function offerRescue\(/.test(firstSrc) && !/function importData\(/.test(firstSrc), 'khung không còn offerRescue / importData');
+  ok(/setTimeout\(\(\) => idlep\(\)\.then\(\(\) => App\.offerRescue\(\)\)/.test(firstSrc) && /const importData = e => idlep\(\)\.then\(\(\) => App\.importData\(e\)\)/.test(firstSrc), 'khung gọi bản thật qua gói idlep');
 }
 // 2) cầu nối khung → file lười
 for (const k of ['lemmaT', 'lemma', 'cleanText', 'phrasePop', 'savePhraseDialog', 'isPhrase', 'parseHash', 'extCta', 'bindCommon', 'guard'])

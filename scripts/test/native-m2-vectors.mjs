@@ -173,7 +173,8 @@ const RV = T1.vectorJson, RD = T1.rigJson;
     'web/js/study.js': [[1, 10], [96, 420]],
     'web/js/plan.js': [[10, 69]],
     'web/js/mistake-page.js': [[1, 47]],
-    'web/js/app.js': [["t('Phản xạ 60 giây')", 101]], // 345 → 234 → 101: khối sổ từ (#/deck) sang deck-page.js (B3 BA1), thư viện + chủ đề sang library-page.js (BA2), cùng tập khoá
+    'web/js/app.js': [["t('Phản xạ 60 giây')", 90]], // 345 → 234 → 101 → 90: khối sổ từ (#/deck) sang deck-page.js (B3 BA1), thư viện + chủ đề sang library-page.js (BA2), importData sang rare-actions.js (BA9), cùng tập khoá
+    'web/js/rare-actions.js': [["async function importData(e)", 11]], // BA9: importData (Cài đặt/Sổ từ) – cùng khoá như khi còn trong app.js
     'web/js/deck-page.js': [[1, 400]],
     'web/js/library-page.js': [[1, 145]],
     'web/js/dict-page.js': [[1, 220]],

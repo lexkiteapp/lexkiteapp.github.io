@@ -44,5 +44,5 @@ console.log(`✓ bundles-manifest: ${Object.keys(B).length} gói ở web/js/bund
   assert.ok(!/<!--lkpre-->/.test(fs.readFileSync('web/app/index.html', 'utf8').replace(/<!--lkpre-->.*?<!--\/lkpre-->/s, '')), 'bản add-on bỏ khối lkpre'); }
 
 // BA0: test đọc MÃ app.js phải qua appSrc() (app.js + tệp tách, scripts/test/lib/app-parts.json) – đọc thẳng web/js/app.js sẽ xanh rỗng khi B3 dời khối sang tệp khác
-{ const bad = fs.readdirSync('scripts/test').filter(f => f.endsWith('.mjs') && /(readFileSync|\brd|\bR|\bSRC)\(\s*['"]web\/js\/app\.js['"]/.test(fs.readFileSync(`scripts/test/${f}`, 'utf8')));
+{ const bad = fs.readdirSync('scripts/test').filter(f => f.endsWith('.mjs') && /(readFileSync|\brd|\bR|\bSRC|new URL)\(\s*['"]web\/js\/app\.js['"]/.test(fs.readFileSync(`scripts/test/${f}`, 'utf8')));
   assert.deepEqual(bad, [], `đọc thẳng web/js/app.js – dùng appSrc() (mã) hoặc appParts()[0] (đo kích thước): ${bad.join(', ')}`); }
