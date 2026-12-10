@@ -56,13 +56,13 @@
       <div class="grid g2">
         <div class="card hero-main">
           <h2 style="margin:0">🆕 ${t('Định dạng mới từ 21/01/2026')}</h2>
-          <ul style="margin:.5rem 0 0;padding-left:1.1rem;line-height:1.7" class="small">
+          <a class="btn primary lg block" style="margin-top:1rem" href="#/toefl-p/${SECTIONS[0].tasks[0]}">🎯 ${t('Luyện tập')}</a><!-- CTA chính duy nhất ở màn đầu -->
+          <a class="btn lg block" style="margin-top:.5rem" href="#/toefl/mock">⏱️ ${t('Thi thử TOEFL iBT đầy đủ 4 kỹ năng')}</a>
+          <ul style="margin:1rem 0 0;padding-left:1.1rem;line-height:1.7" class="small">
             <li>${t('Bài thi ngắn hơn (khoảng 1,5 giờ làm bài); Reading và Listening <b>thích ứng</b>: độ khó thay đổi theo câu trả lời của bạn.')}</li>
             <li>${t('Điểm mỗi kỹ năng và điểm tổng theo <b>thang band 1–6</b> (bước 0,5); điểm tổng là trung bình 4 kỹ năng, làm tròn tới 0,5 gần nhất.')}</li>
             <li>${t('Trong 2 năm đầu (tới tháng 1/2028), phiếu điểm ghi thêm điểm tương đương <b>thang 0–120</b>.')}</li>
           </ul>
-          <a class="btn primary lg block" style="margin-top:1rem" href="#/toefl-p/${SECTIONS[0].tasks[0]}">🎯 ${t('Luyện tập')}</a><!-- CTA chính duy nhất ở màn đầu -->
-          <a class="btn lg block" style="margin-top:.5rem" href="#/toefl/mock">⏱️ ${t('Thi thử TOEFL iBT đầy đủ 4 kỹ năng')}</a>
         </div>
         <div class="card">
           <h3 style="margin-top:0">🗂️ ${t('Cấu trúc đề')}</h3>
@@ -231,7 +231,7 @@
     }
     return [...Array(len).keys()].reverse();
   };
-  function practiceSentence({ task, units, body }) {
+  function practiceSentence({ task, units, body, query }) {
     const items = units.flatMap(u => u.items);
     body.innerHTML = `<div class="card"><div class="lq-instr"><i>${esc(units[0].instr || '')}</i><br><span class="tiny">${t('Bấm cụm từ để đưa vào câu, bấm lại để bỏ ra; kéo để chèn vào giữa hoặc đổi chỗ.')}</span></div>
       ${items.map(it => `<div class="lq-item" data-bs="${it.n}" style="margin-bottom:.6rem"><div><span class="qn">${it.n}</span> <i>“${esc(it.prompt)}”</i></div>
