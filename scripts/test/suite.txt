@@ -267,6 +267,7 @@ node scripts/test/ext-bundles.mjs
 node scripts/test/img-api.mjs
 node scripts/test/ios-driver-watchdog.mjs
 node scripts/test/audio-coverage.mjs
+node scripts/test/audio-drill-note.mjs
 node scripts/test/audio-pr-branch.mjs
 node scripts/test/audio-shard-equiv.mjs
 node scripts/test/pages-lag.mjs
