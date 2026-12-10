@@ -5,7 +5,7 @@ import fs from 'node:fs'; import vm from 'node:vm';
 import { dataFiles } from '../lib/scan-roots.mjs';
 import { lexFiles } from '../lib/lex-files.mjs';
 // `ex` của bài tập tự luận {t, q|parts|start} là LỜI GIẢI (grammar.js chỉ hiện chữ, không đọc). Viết bằng tiếng Việt thì TTS tiếng Anh không đọc được → không thu; ex tiếng Anh giữ nguyên.
-const VI = /[ăđơưảạấầẩẫậắằẳẵặẻẽẹếềểễệỉĩịỏọốồổỗộớờởỡợủũụứừửữựỳỷỹỵ]/i;
+const VI = /[âêôàèìòùăđơưảạấầẩẫậắằẳẵặẻẽẹếềểễệỉĩịỏọốồổỗộớờởỡợủũụứừửữựỳỷỹỵ]/i;
 export const drillNote = (o, v) => typeof o.t === 'string' && ('q' in o || 'parts' in o || 'start' in o) && typeof v === 'string' && VI.test(v.normalize('NFC'));
 export function collect() {
   const groups = new Map(), tag = (g, key) => { if (!groups.has(g)) groups.set(g, new Set()); groups.get(g).add(key); };
