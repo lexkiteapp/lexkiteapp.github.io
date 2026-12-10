@@ -18,11 +18,16 @@ def norm(s):
     # EnglishTextNormalizer XOÁ chữ trong (…) / […] (coi là chú thích), nhưng Kokoro đọc to: "(D) A man…" → gốc mất "D", WER 0,17 dù đọc đúng
     # (129/450 câu trượt 1/11 là nhãn đáp án TOEIC). Bỏ dấu ngoặc, giữ chữ – áp cho cả hai bên, ngưỡng giữ nguyên.
     s = re.sub(r'[()\[\]{}]', ' ', s)
+    # Ký hiệu không phải lời: "…", "=", "→", "–" còn sót thành "chữ" trong chữ gốc → WER 0,2 dù đọc đúng (10/12). "°C" đọc là "degrees C". Áp cả hai bên.
+    s = re.sub(r'…|\.\.\.|[=→⇒–—/]', ' ', s.replace('°', ' degrees '))
     return ' '.join(CANON.get(w, w) for w in _N(s).split()).split()
 # Chuẩn hoá ĐỐI XỨNG (áp cho cả chữ gốc lẫn chữ nghe) các cách viết cùng một lời đọc – lượt thử 31/10: "Web site"/"website", "OK"/"Okay",
 # "any more"/"anymore", đáp án "C."/"See", adviser/advisor. Không phải nới: hai bên cùng đổi về một dạng, ngưỡng WER giữ nguyên.
 CANON = {'website': 'web site', 'websites': 'web sites', 'okay': 'ok', 'anymore': 'any more', 'alright': 'all right', 'cannot': 'can not',
-         'advisor': 'adviser', 'advisors': 'advisers', 'see': 'c', 'sea': 'c', 'bee': 'b', 'be': 'b'}
+         'advisor': 'adviser', 'advisors': 'advisers', 'see': 'c', 'sea': 'c', 'bee': 'b', 'be': 'b',
+         # cùng một lời đọc, khác cách viết (từ ghép, chính tả Anh/Mỹ, tên riêng đồng âm) – 10/12
+         'everyday': 'every day', 'healthcare': 'health care', 'fivefold': '5 fold', 'hometown': 'home town', 'danang': 'da nang',
+         'mum': 'mom', 'fuelled': 'fueled', 'hugh': 'hue'}
 def wer(ref, hyp):
     r, h = norm(ref), norm(hyp)
     if not r: return 0.0 if not h else 1.0
@@ -40,6 +45,11 @@ if '--selftest' in sys.argv:
     for ref, hyp, want in [('(D) A man is closing a door.', 'D. A man is closing a door.', True), ('(B) Two men are looking at a laptop together.', 'B. Two men are looking at a laptop together.', True),
                            ('[A] The office opens at 9.', 'A. The office opens at nine.', True), ('The OK website is open.', 'The okay web site is open.', True),
                            ('(C) She is reading.', 'He is reading.', False), ('A man is closing a door.', 'A man is closing the floor.', False)]:
+        w = wer(ref, hyp); assert (w <= WER_MAX) == want, f'selftest: {ref!r} vs {hyp!r} WER {w:.2f}'
+    for ref, hyp, want in [('If water reaches 100°C, it boils.', 'If water reaches 100 degrees C, it boils.', True), ('It is conceivable that…', 'It is conceivable that...', True),
+                           ('= I have left.', 'I have left.', True), ('Cooking every day at my home town in Da Nang.', 'Cooking everyday at my hometown in Danang.', True),
+                           ('A fivefold rise in health care.', 'A five-fold rise in healthcare.', True), ('My mum visited Hue.', 'My mom visited Hugh.', True),
+                           ('The figure remained stable.', 'The figure remains stable.', False)]:
         w = wer(ref, hyp); assert (w <= WER_MAX) == want, f'selftest: {ref!r} vs {hyp!r} WER {w:.2f}'
     print('✓ sentence-asr selftest'); sys.exit(0)
 ap = argparse.ArgumentParser()

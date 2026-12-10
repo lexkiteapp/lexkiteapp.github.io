@@ -58,7 +58,7 @@
   function paper(T, p) {
     if (!PAPERS[p]) p = 'rw';
     const tabs = `<div class="tabs" role="tablist" style="margin-bottom:.8rem">${Object.entries(PAPERS).map(([k, [ic, nm]]) => `<a role="tab" aria-selected="${k === p}" class="${k === p ? 'on' : ''}" href="#/cambridge/${T.id}?p=${k}">${ic} ${PN(nm)}</a>`).join('')}</div>`;
-    view.innerHTML = head(`🎓 ${esc(T.title)}`, `<a href="#/cambridge">← Cambridge English</a>`) + tabs + '<div id="camBody"></div>';
+    view.innerHTML = head(`🎓 ${esc(T.title)}`, `<a href="#/cambridge" style="display:inline-block;padding:13px 0;margin:-6px 0">← Cambridge English</a>`) + tabs + '<div id="camBody"></div>';
     const body = $('#camBody');
     tabsIntoView();
     if (p === 'speaking') return speaking(T, body);
@@ -91,7 +91,7 @@
       <p class="small"><b>${esc(x.prompt)}</b> <span class="muted">${t('Viết {n} từ trở lên.', { n: x.min_words })}</span></p>
       <textarea class="input" data-w="${k}" style="min-height:160px;line-height:1.6" spellcheck="false" aria-label="Part ${x.n}"></textarea><div class="tiny muted" data-wc="${k}">${t('{n} từ', { n: 0 })}</div><div data-wfb="${k}"></div>`;
     if (p === 'listening') return x.units.map((u, j) => { const g = groupOf(u.options ? { ...x, options: u.options } : x, u.items); groups.push([k, j, g]);
-      return `<div class="toeic-u" data-u="${k}-${j}">${u.title ? `<b>${esc(u.title)}</b>` : ''}<div class="row nowrap" style="margin:.4rem 0"><button class="btn sm" data-play="${k}-${j}">▶ ${t('Nghe')}</button><span class="tiny muted" data-now="${k}-${j}"></span><progress class="cam-prog" data-prog="${k}-${j}" max="100" value="0" aria-label="${esc(t('Tiến độ nghe'))}"></progress></div>
+      return `<div class="toeic-u" data-u="${k}-${j}">${u.title ? `<b>${esc(u.title)}</b>` : ''}<div class="row nowrap" style="margin:.4rem 0"><button class="btn sm${k || j ? '' : ' primary'}" data-play="${k}-${j}">▶ ${t('Nghe')}</button><span class="tiny muted" data-now="${k}-${j}"></span><progress class="cam-prog" data-prog="${k}-${j}" max="100" value="0" aria-label="${esc(t('Tiến độ nghe'))}"></progress></div>
         ${x.type === 'matching' && (u.options || j === 0) && !(g.options || []).some(o => QE.label(o)) ? `<div class="lq-box">${(u.options || x.options).map(o => `<span>${esc(o)}</span>`).join('')}</div>` : ''}<div class="lq-wrap" data-g="${k}-${j}">${QE.questionsHtml({ groups: [g] })}</div>
         <details data-tr="${k}-${j}" hidden><summary class="small"><b>📜 ${t('Lời thoại (transcript)')}</b></summary>${u.script.filter(l => l.t).map(l => `<div class="small"><b>${esc((u.speakers[l.s] || {}).name || l.s)}:</b> ${esc(l.t)}</div>`).join('')}</details></div>`; }).join('');
     const lead = x.texts ? x.texts.map(y => `<div class="card" style="margin:.4rem 0"><b>${y.code} · ${esc(y.title)}</b>${passage(y.text)}</div>`).join('')
