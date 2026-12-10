@@ -9,7 +9,7 @@
   'use strict';
   const App = g.App, K = App && App.verbKit; if (!K) return;
   const { $, $$, esc } = UI, V = K.V;
-  const ROOT = 'st v2 v2-verb antialiased', COL = 'w-full flex flex-col relative pb-8 lg:max-w-3xl lg:mx-auto';
+  const ROOT = 'st v2 v2-verb antialiased', COL = 'w-full flex flex-col relative px-4 pb-8 lg:max-w-3xl lg:mx-auto';
   const BTN = 'w-11 h-11 shrink-0 rounded-2xl border-2 flex items-center justify-center active:translate-y-[2px] transition-all lt:bg-[#ffffff] lt:border-[#EDE3D8] lt:shadow-[0_3px_0_0_#E2D5C7] lt:text-[#141819] dk:bg-[#10252B] dk:border-[var(--line-2)] dk:shadow-[0_3px_0_0_#051013] dk:text-[#E2E8F0]';
   const CARD = 'rounded-2xl border-2 lt:bg-[#ffffff] lt:border-[#EDE3D8] lt:shadow-[0_3px_0_0_#E2D5C7] dk:bg-[#10252B] dk:border-[var(--line)] dk:shadow-[0_3px_0_0_#051013]';
   const SOFT = 'rounded-xl border lt:bg-[#FBF7F1] lt:border-[#EDE3D8] dk:bg-[#0E1E22] dk:border-[var(--line)]';
@@ -35,6 +35,7 @@
   // dữ liệu phụ động từ bất quy tắc (IPA UK/US, CEFR, mẫu) – cùng file với #/irregular, nạp 1 lần
   let irvP = null; const irv = () => irvP || (irvP = fetch('js/irv/core.json').then(r => r.ok ? r.json() : { rows: [] }).then(d => { const m = {}; for (const c of d.rows || []) m[c[0]] = { cef: c[1], pat: c[3], ipa: c[4] }; return m; }).catch(() => ({})));
   const PATS = [['AAA', 'cut/cut/cut'], ['ABB', 'buy/bought/bought'], ['ABA', 'run/ran/run'], ['ABC', 'go/went/gone']];
+  const slash = x => esc(x).replace(/\//g, '/<wbr>');
   const patOf = (b, p, q) => (p === b && q === b ? 'AAA' : p === q ? 'ABB' : q === b ? 'ABA' : 'ABC');
 
   // ---- khung chung: đầu trang (Back + tên + UK/US) + ô tìm ----
@@ -53,8 +54,14 @@
         ${o.notice || ''}</section>
       <div class="pt-2 space-y-4">${o.body}</div></div></div></div>`;
   }
+  // Hàng "Ngày n a/b" (path-day.js chèn vào đầu #view, có thể sau khi trang vẽ): #view của trang Stitch không có lề → đưa vào cột có lề 16 px
+  function dayRow(view) {
+    const fit = () => { const row = view.querySelector(':scope > .day-bar:not(.day-chip)'), col = view.querySelector('[data-vb2] > div'); if (row && col) col.insertBefore(row, col.children[1] || null); };
+    fit(); if (!g.MutationObserver) return; const mo = new MutationObserver(fit); mo.observe(view, { childList: true });
+    const stop = () => mo.disconnect(); setTimeout(stop, 8000); App.onCleanup && App.onCleanup(stop);
+  }
   function mount(view, html, arg, query, after) {
-    view.innerHTML = html; bodyOn(); K.bindSearch(); K.bindSay();
+    view.innerHTML = html; bodyOn(); K.bindSearch(); K.bindSay(); dayRow(view);
     $$('#vbReg button').forEach(b => b.onclick = () => { K.setRegion(b.dataset.r); App.verbV2(arg, query); });
     if (after) after();
   }
@@ -103,10 +110,10 @@
     const ending = { ed: f.ed ? f.ed.ipa : '', s: f.sz ? f.sz.ipa : '' };
     const rows = [[t('V1 · Nguyên mẫu'), [{ w: r.base }], '', ipaB, false], [t('V2 · Quá khứ'), f.past, f.rules.ed, f.past.map(x => ipa(x.w)).filter(Boolean).join(' · ') || ending.ed, f.irregular],
       [t('V3 · Quá khứ phân từ'), f.pp, f.rules.ed, f.pp.map(x => ipa(x.w)).filter(Boolean).join(' · ') || ending.ed, f.irregular], ['V-ing', f.ing, f.rules.ing, '', false], [t('V-s/es · Ngôi 3 số ít'), f.s, f.rules.s, ending.s, false]];
-    const formRow = ([lb, list, rule, ip, hot]) => `<div class="vb-form grid grid-cols-12 gap-1.5 items-center px-3 py-2.5">
+    const formRow = ([lb, list, rule, ip, hot]) => `<div class="vb-form grid grid-cols-12 gap-1.5 items-center ps-3 pe-1 py-1.5">
       <div class="col-span-4 text-[12px] font-bold leading-tight ${hot ? RED : MUTED}">${esc(lb)}</div>
-      <div class="col-span-5 min-w-0"><span class="block text-sm font-black leading-snug break-words ${hot ? RED : INK}">${list.map(x => `${EN(x.w + tl)}${x.tag ? ` <small class="text-[10px] font-bold ${MUTED}">${esc(x.tag)}</small>` : ''}`).join('<br>')}</span>${ip ? `<span class="block text-[11px] ${MUTED}" dir="ltr" translate="no">${esc(ip)}</span>` : ''}</div>
-      <div class="col-span-3 flex items-center justify-end gap-1">${rule && R[rule] ? `<span class="vb-rc ${TAG_N} text-[10px] text-end" title="${esc(R[rule][1])}">${esc(R[rule][0])}</span>` : ''}${vsay(list.map(x => x.w + tl).join(', '), t('Nghe'), 'w-11 h-11 shrink-0 rounded-full flex items-center justify-center ' + TEAL)}</div></div>`;
+      <div class="col-span-6 min-w-0"><span class="block text-sm font-black leading-snug break-words ${hot ? RED : INK}">${list.map(x => `${EN(x.w + tl)}${x.tag ? ` <small class="text-[10px] font-bold ${MUTED}">${esc(x.tag)}</small>` : ''}`).join('<br>')}</span>${ip ? `<span class="block text-[11px] ${MUTED}" dir="ltr" translate="no">${esc(ip)}</span>` : ''}${rule && R[rule] ? `<span class="vb-rc ${TAG_N} text-[10px] mt-0.5" title="${esc(R[rule][1])}">${esc(R[rule][0])}</span>` : ''}</div>
+      <div class="col-span-2 flex justify-end">${vsay(list.map(x => x.w + tl).join(', '), t('Nghe'), 'w-11 h-11 shrink-0 rounded-full flex items-center justify-center ' + TEAL)}</div></div>`;
     const badges = [f.irregular ? `<span class="vb-b irr ${TAG_IRR}">${esc(t('Bất quy tắc'))}</span>` : `<span class="vb-b reg ${TAG_REG}">${esc(t('Có quy tắc'))}</span>`, f.partial ? `<span class="vb-b ${TAG_N}">${esc(t('Có cả dạng -ed'))}</span>` : '',
       f.stative ? `<span class="vb-b ${TAG_N}">${esc(t('Động từ trạng thái'))}</span>` : '', f.transitive ? '' : `<span class="vb-b ${TAG_N}">${esc(t('Nội động từ'))}</span>`, iv && iv.cef ? `<span class="vb-b ${TAG_N}">CEFR ${esc(iv.cef)}</span>` : '',
       r.unknown || r.guess ? `<span class="vb-b warn ${TAG_W}">${esc(t('Chưa có trong danh sách – chia theo quy tắc'))}</span>` : ''].join('');
@@ -124,8 +131,8 @@
     // mẫu A-B-C (chỉ bất quy tắc)
     const pat = f.irregular && f.past[0] && f.pp[0] ? (iv && iv.pat) || patOf(r.base, f.past[0].w, f.pp[0].w) : '';
     const patH = pat ? `<section class="${CARD} p-4"><div class="flex items-center justify-between gap-2 mb-2.5"><h2 class="${H3}">${ms('schema', 'text-lg ' + TEAL)}<span lang="en" translate="no">A-B-C</span> · ${esc(t('Động từ bất quy tắc'))}</h2><span class="${TAG_IRR}" lang="en" translate="no">${pat}</span></div>
-      <div class="grid grid-cols-4 gap-1.5 text-center">${PATS.map(([k, ex]) => k === pat ? `<a href="#/irregular" class="p-2 rounded-xl border-2 min-h-[44px] lt:bg-[#E6F4F2] lt:border-[#2BA39A] dk:bg-[#123A3A] dk:border-[#5EEAD4]"><span class="flex items-center justify-center gap-0.5 font-black text-[11px] ${TEAL}" lang="en" translate="no">${k}${ms('check', 'text-xs')}</span><span class="block text-[10px] font-semibold break-words ${TEAL}" lang="en" translate="no">${esc(r.base + '/' + f.past[0].w + '/' + f.pp[0].w)}</span></a>`
-        : `<a href="#/irregular" class="p-2 rounded-xl border min-h-[44px] lt:border-[#EDE3D8] dk:border-[var(--line)]"><span class="block font-extrabold text-[11px] ${MUTED}" lang="en" translate="no">${k}</span><span class="block text-[10px] break-words ${MUTED}" lang="en" translate="no">${ex}</span></a>`).join('')}</div></section>` : '';
+      <div class="grid grid-cols-4 gap-1.5 text-center">${PATS.map(([k, ex]) => k === pat ? `<a href="#/irregular" class="p-2 rounded-xl border-2 min-h-[44px] lt:bg-[#E6F4F2] lt:border-[#2BA39A] dk:bg-[#123A3A] dk:border-[#5EEAD4]"><span class="flex items-center justify-center gap-0.5 font-black text-[11px] ${TEAL}" lang="en" translate="no">${k}${ms('check', 'text-xs')}</span><span class="block text-[10px] font-semibold break-normal ${TEAL}" lang="en" translate="no">${slash(r.base + '/' + f.past[0].w + '/' + f.pp[0].w)}</span></a>`
+        : `<a href="#/irregular" class="p-2 rounded-xl border min-h-[44px] lt:border-[#EDE3D8] dk:border-[var(--line)]"><span class="block font-extrabold text-[11px] ${MUTED}" lang="en" translate="no">${k}</span><span class="block text-[10px] break-normal ${MUTED}" lang="en" translate="no">${slash(ex)}</span></a>`).join('')}</div></section>` : '';
     // quy tắc chính tả + cách đọc đuôi (thẻ "Tense notes" của mẫu)
     const rules = [...new Set([f.rules.ed, f.rules.ing, f.rules.s].filter(k => R[k]))];
     const notes = `<section class="vb-grid2 ${CARD} p-4 space-y-3"><div><h2 class="${H3} mb-1.5">${ms('edit_note', 'text-lg ' + TEAL)}${esc(t('Quy tắc chính tả'))}</h2>${rules.length ? `<ul class="space-y-1 text-[13px] leading-snug ${INK}">${rules.map(k => `<li><b>${esc(R[k][0])}:</b> ${esc(R[k][1])}</li>`).join('')}</ul>` : `<p class="text-[13px] leading-snug ${INK}">${esc(f.irregular && !f.partial ? t('Động từ bất quy tắc: V2 và V3 cần học thuộc. Dạng -ing và -s vẫn theo quy tắc chung.') : t('Thêm -ed, -ing, -s bình thường – không đổi chính tả.'))}</p>`}</div>
