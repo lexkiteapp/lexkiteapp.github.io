@@ -1,6 +1,0 @@
-{
-  "entry": ["scripts/**/*.{js,mjs,cjs}", "functions/**/*.{js,mjs}"],
-  "project": ["scripts/**/*.{js,mjs,cjs}", "functions/**/*.{js,mjs}"],
-  "ignoreDependencies": [".*"],
-  "ignoreBinaries": [".*"]
-}

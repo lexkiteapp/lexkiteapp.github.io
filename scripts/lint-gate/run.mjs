@@ -30,7 +30,7 @@ function jscpd() {
   return { counts: { lines: r.statistics.total.duplicatedLines }, list: r.duplicates.map(d => ({ lines: d.lines, a: `${d.firstFile.name}:${d.firstFile.start}`, b: `${d.secondFile.name}:${d.secondFile.start}` })) };
 }
 function knip() {
-  const r = JSON.parse(run(bin('knip'), ['-c', `${DIR}/knip.json`, '--include', 'files,exports,unlisted,unresolved,duplicates', '--reporter', 'json', '--no-progress']));
+  const r = JSON.parse(run(bin('knip'), ['-c', `${DIR}/knip.mjs`, '--include', 'files,exports,unlisted,unresolved,duplicates', '--reporter', 'json', '--no-progress']));
   const counts = {}, list = [];
   for (const f of r.files || []) { bump(counts, `files ${f}`); list.push({ type: 'files', file: f }); }
   for (const i of r.issues || []) for (const [type, v] of Object.entries(i)) {
