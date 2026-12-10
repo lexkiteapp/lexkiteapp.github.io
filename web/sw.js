@@ -9,7 +9,7 @@ const APP = '/app/';
 const LEGACY = new URL(self.registration.scope).pathname === '/';
 // Chỉ phần lõi (các file trong app/index.html) – phần nặng tải khi cần từ CDN và được lưu lại lúc dùng
 const SHELL = ['/app/', '/css/style.css', '/js/heal.js', '/js/ads.js', '/js/kit.js', '/js/characters.js', '/js/teacher-slot.js', '/js/audio.js', '/js/i18n.js', '/js/data.js', '/js/target.js', '/js/core.js', '/js/dictionary.js', '/js/game.js', '/js/ui.js', '/js/exit-guard.js', '/js/app.js', '/js/study.js', '/js/path.js', '/js/plan.js', '/js/hubs.js', '/js/phrases.js', '/manifest.webmanifest', '/icons/icon.svg', '/icons/icon-192.png'];
-const KEEP = k => k === CACHE || k === 'lk-meta' || k === AUDIO || k === VIMG || k === OFFLINE; // dữ liệu người dùng & cache dùng chung – không bao giờ xóa khi dọn
+const KEEP = k => k === CACHE || k === 'lk-meta' || k === AUDIO || k === VIMG || k === OFFLINE || k === SESS; // dữ liệu người dùng & cache dùng chung – không bao giờ xóa khi dọn
 
 self.addEventListener('install', e => {
   if (LEGACY) { e.waitUntil(self.skipWaiting()); return; } // bản cũ: thay ngay, không cache gì
@@ -164,9 +164,33 @@ async function offAdd(urls) {
   while (m.lesson.length > OFF_LESSON) { const [u, n] = m.lesson.shift(); await c.delete(u); m.bytes -= n; }
   await offSave(c, m);
 }
+// 🌙 Phiên học ngoại tuyến (D13): trang gửi danh sách file của phiên HÔM NAY + NGÀY MAI (web/js/audio-offline.js LKOffline.session – chỉ khi
+// không dùng mạng di động/tiết kiệm dữ liệu, còn chỗ lưu, 1 lần/ngày): JS/CSS màn ôn + luyện → audio từ đến hạn → ảnh từ vựng. Cache riêng 'lk-sess'
+// (caches.match ở nhánh fetch tìm mọi cache → trúng khi offline), thay mới mỗi lượt (file không còn trong danh sách bị xóa), trần SESS_MB.
+// Ảnh vào lk-vimg (nhánh ảnh chỉ đọc cache đó; LRU 800). File đã có ở cache khác → chép, không gọi mạng. Test: scripts/test/sw-session.mjs
+const SESS = 'lk-sess', SESS_MB = 6;
+const sessKind = u => { try { const x = new URL(u, location.origin); if (x.origin === location.origin && /\.(js|css)$/.test(x.pathname) && !x.pathname.startsWith('/data/')) return 's'; if (/^https:\/\/(audio\.lexkite\.com|lexkiteapp\.github\.io)\/.*\.mp3$/.test(x.href)) return 's'; if (x.hostname === 'media.lexkite.com' && VIMG_RE.test(x.pathname)) return 'v'; } catch (e) { /* bỏ qua */ } return ''; };
+async function sessRun(urls) {
+  const c = await caches.open(SESS), v = await caches.open(VIMG), want = new Set(), max = SESS_MB * 1048576; let bytes = 0, n = 0, fail = 0;
+  for (const u0 of (Array.isArray(urls) ? urls : []).slice(0, 1500)) {
+    const k = typeof u0 === 'string' && sessKind(u0); if (!k || bytes >= max) continue;
+    const u = new URL(u0, location.origin).href, box = k === 'v' ? v : c; want.add(u);
+    try {
+      let r = await box.match(u); if (r) { bytes += (await r.blob()).size; n++; continue; }
+      r = (await cmatch(u, { ignoreSearch: true })) || (await fetch(u, k === 's' && !u.startsWith(location.origin) ? { mode: 'cors' } : undefined));
+      if (!r || !r.ok) { fail++; continue; }
+      const sz = (await r.clone().blob()).size; if (bytes + sz > max) continue;
+      await box.put(u, r); bytes += sz; n++;
+    } catch (e) { fail++; }
+  }
+  for (const q of await c.keys()) if (!want.has(q.url)) await c.delete(q);
+  await trimVimg();
+  return { n, bytes, fail, maxMb: SESS_MB };
+}
 self.addEventListener('message', e => {
   const d = e.data || {}, port = e.ports && e.ports[0], reply = x => { try { port && port.postMessage(x); } catch (er) { /* bỏ qua */ } };
   if (d.type !== 'lk-offline' || LEGACY) return;
+  if (d.op === 'session') { e.waitUntil(sessRun(d.urls).then(reply, () => reply(null))); return; }
   const status = () => caches.has(OFFLINE).then(h => (h ? caches.open(OFFLINE).then(offMeta) : null)).then(m => reply(Object.assign({ running: !!offJob && !!(m && !m.complete && !m.full), maxMb: OFF_MAX_MB }, m || { off: true })));
   if (d.op === 'start') { const p = offStart(d); e.waitUntil(p.catch(() => {})); return status(); }
   if (d.op === 'add') { e.waitUntil(offAdd(d.urls || []).catch(() => {}).then(status)); return; }
