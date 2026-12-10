@@ -5,10 +5,10 @@
   "repo": "mrquyenbkpro/lexkite-backup",
   "files": {
    "d1/lexkite-d1-main.bak.ndjson": {
-    "sha256": "e81f49c38e7576c6eafe1cda4fce2be53f7c7b0bcd444a1656ef27a5ba2bbd76",
-    "size": 4972307,
-    "src": "lexkite-d1-main-20261209.bak.ndjson",
-    "at": "2026-12-09T12:39:58.178Z"
+    "sha256": "849698f6e786072deb7d438c3aa752324a1e424343b10a57ccad8d96d7e49ad5",
+    "size": 5048702,
+    "src": "lexkite-d1-main-20261210.bak.ndjson",
+    "at": "2026-12-10T15:18:49.788Z"
    },
    "code/full.bundle": {
     "sha256": "148d3c2bb4b3a9fa08ae4759511d8ecf06cc058d71877a9ff0f19ac0c6084705",
@@ -29,52 +29,28 @@
     "at": "2026-12-03T21:19:15.837Z"
    },
    "media/m1.bundle": {
-    "sha256": "f86fb94ead3abf647d57b416fd946297fe0c3d6163ce7758984268c46e8c8597",
-    "size": 1796193375,
-    "src": "lexkite-media-20261203.bundle",
-    "at": "2026-12-04T15:18:31.652Z"
+    "sha256": "59024cf211aef4d5cb8352ec5396cb98ffdcefdf0b0d34e301096845b867f4b7",
+    "size": 1833480640,
+    "src": "lexkite-media-20261210.bundle",
+    "at": "2026-12-10T15:20:59.690Z"
    },
    "media/m2.bundle": {
-    "sha256": "e96f05694a9282b8d11cdd547bbce708fd67a99b8b6917ce289ef2980e615449",
-    "size": 2225404050,
-    "src": "lexkite-media-2-20261204.bundle",
-    "at": "2026-12-04T15:20:00.463Z"
+    "sha256": "8541cc0f336f0a3c014365b3726011a75caba129279caf59e9260ff17224f574",
+    "size": 2328948852,
+    "src": "lexkite-media-2-20261210.bundle",
+    "at": "2026-12-10T15:23:01.989Z"
    },
    "media/m4.bundle": {
-    "sha256": "29b9cd39ed89f1828a657b195d7a716311e267dc87ec6cba9a209fd46c0aa4d3",
-    "size": 147318629,
-    "src": "lexkite-media-4-20261203.bundle",
-    "at": "2026-12-04T15:20:08.819Z"
+    "sha256": "c2e429b1337bf7fbaa1f23117a7042e29f6b8ae4cb7255f5bfd064bf58f10cd5",
+    "size": 158314851,
+    "src": "lexkite-media-4-20261210.bundle",
+    "at": "2026-12-10T15:23:19.271Z"
    },
    "releases/gh/ota-manifest/latest.json": {
-    "sha256": "cf4334810488aa87f0a259a635994d89383075441926f0cd26ee579a9d08094c",
+    "sha256": "979b281131ec5278b06d28f23252e719d4c3c7098ff9d555d383542b67db0495",
     "size": 382,
     "src": "latest.json",
-    "at": "2026-12-04T15:20:11.618Z"
-   },
-   "releases/gh/ota-1.1.0-ota.202612032135.c01f2a2/manifest.json": {
-    "sha256": "cf4334810488aa87f0a259a635994d89383075441926f0cd26ee579a9d08094c",
-    "size": 382,
-    "src": "manifest.json",
-    "at": "2026-12-04T15:20:16.520Z"
-   },
-   "releases/gh/ota-1.1.0-ota.202612032135.c01f2a2/bundle.zip": {
-    "sha256": "6462f634e744812ef22d10a658247a6e927d670ce70d75eec333bcfa86e400d1",
-    "size": 46712283,
-    "src": "bundle.zip",
-    "at": "2026-12-04T15:20:48.332Z"
-   },
-   "releases/gh/ota-1.1.0-ota.202612032107.9624a61/manifest.json": {
-    "sha256": "451d044e7e1826d9af06babe2e7f5f6743fd4c50c0a30f5d7b41bbe389799d6d",
-    "size": 382,
-    "src": "manifest.json",
-    "at": "2026-12-04T15:20:50.287Z"
-   },
-   "releases/gh/ota-1.1.0-ota.202612032107.9624a61/bundle.zip": {
-    "sha256": "64adcc07dadece7ea113ff7301fd2e98fb30b46aea0955e09da7a217255962e1",
-    "size": 46712268,
-    "src": "bundle.zip",
-    "at": "2026-12-04T15:21:22.459Z"
+    "at": "2026-12-10T15:23:25.718Z"
    },
    "releases/gh/pron-model-s-20261028-1141/vocab.json": {
     "sha256": "9094ed55b7cddf98bc77f3d0d32e8a9844b1ef440ad19a2b7291260d5f4f412a",
@@ -1138,13 +1114,49 @@
     "src": "lexkite-addon-2.7.1443-run21.zip",
     "at": "2026-12-08T11:51:06.266Z"
    },
-   "releases/android-aab/lexkite-1.1.0-2487.aab": {
-    "sha256": "c7f028898e86c3264867368cf535ff66c1e46c9ee66434cb64d91452a75392f3",
-    "size": 90165618,
-    "src": "lexkite-1.1.0-2487.aab",
-    "at": "2026-12-09T12:41:11.564Z"
+   "releases/android-aab/lexkite-1.1.0-2535.aab": {
+    "sha256": "3ee8232a494cb7127f182e829823ec363e325d188d4b7bd27c424f1baaa6731c",
+    "size": 88904602,
+    "src": "lexkite-1.1.0-2535.aab",
+    "at": "2026-12-10T15:19:33.668Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-48438986601.zip": {
+    "sha256": "10e8e6c24f1c68961a8ef29e20f789e7a59550cc671d2f9b4f156bb9f4263318",
+    "size": 1556658,
+    "src": "vimg-masters-48438986601.zip",
+    "at": "2026-12-10T15:23:35.563Z"
+   },
+   "releases/gh/vimg-masters/vimg-masters-47259756120.zip": {
+    "sha256": "ec8f5f4ca585d2a177db3132c8d474e5da58157f5b11cc45694e43b352a5b025",
+    "size": 15512656,
+    "src": "vimg-masters-47259756120.zip",
+    "at": "2026-12-10T15:23:42.632Z"
+   },
+   "releases/gh/ota-1.1.0-ota.202612100038.50a5101/manifest.json": {
+    "sha256": "979b281131ec5278b06d28f23252e719d4c3c7098ff9d555d383542b67db0495",
+    "size": 382,
+    "src": "manifest.json",
+    "at": "2026-12-10T15:23:45.185Z"
+   },
+   "releases/gh/ota-1.1.0-ota.202612100038.50a5101/bundle.zip": {
+    "sha256": "5d9e3b309c7db220bb1f66fd4178b078e7f1abe45cf3d1266f077970d8bcdfce",
+    "size": 49414739,
+    "src": "bundle.zip",
+    "at": "2026-12-10T15:24:24.927Z"
+   },
+   "releases/gh/ota-1.1.0-ota.202612092327.8121e22/manifest.json": {
+    "sha256": "fddb95bb8d2fde56d9d9f522e50dddb4b5cd98478d472d997e1ec7090a1aad6c",
+    "size": 382,
+    "src": "manifest.json",
+    "at": "2026-12-10T15:24:29.304Z"
+   },
+   "releases/gh/ota-1.1.0-ota.202612092327.8121e22/bundle.zip": {
+    "sha256": "f3a8ff60992351734ca1960df76b4a69a66e22c10532cf7186c6d1a33c755dc3",
+    "size": 49413383,
+    "src": "bundle.zip",
+    "at": "2026-12-10T15:25:13.479Z"
    }
   }
  },
- "updated": "2026-12-09T12:41:42.884Z"
+ "updated": "2026-12-10T15:26:06.291Z"
 }

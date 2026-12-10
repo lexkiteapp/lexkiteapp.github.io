@@ -34,6 +34,8 @@ Mục lục mọi tài liệu: `docs/README.md`. Lịch sử/chi tiết cũ: `do
 - Grep tính năng cũ trong `web/js` trước khi viết mới (Streak Freeze từng bị viết trùng).
 - **Đỏ lặp (8/12, `plans/ci-repeat-fail.md`)**: cùng cổng đỏ lần 2 trên một PR → dừng push; lần 3 do model mạnh hơn một bậc sửa (đọc log gốc, ghi nguyên nhân 1 dòng vào PR, chạy cổng đó cục bộ – `npm run preflight` – xanh). Không nới cổng.
 
+- **Rà soát mã**: `scripts/lint-gate/FINDINGS.md`.
+
 ## 2. Repo, remote, ship
 - **Ruleset main (26316463):** gộp khi `required-gate` xanh; cấm force-push/xoá; bot đẩy qua khoá deploy + `[skip ci]` – `docs/CI-RUNNERS.md` › required-gate.
 - Remote THẬT: `https://github.com/lexkiteapp/lexkiteapp.github.io` (nhánh `main`). `origin` cục bộ là repo cũ – KHÔNG dùng.
