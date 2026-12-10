@@ -1485,7 +1485,7 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
 /* Ôn thẻ 6/12 */
 .study-wrap { padding-top: env(safe-area-inset-top, 0); }
 .study-top > .icon-btn { flex: none; min-width: 44px; min-height: 44px; }
-.study-top > span.small { flex: none; max-width: 7.5rem; line-height: 1.2; text-align: right; white-space: nowrap; }
+.study-top > span.small { flex: none; line-height: 1.2; text-align: right; white-space: nowrap; }
 .pron2 { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-1) var(--sp-4); }
 .pron-acc { display: inline-grid; grid-template-columns: 2rem auto auto; align-items: center; gap: var(--sp-1); }
 .pron2 .icon-btn.sm { min-width: 44px; min-height: 44px; }
