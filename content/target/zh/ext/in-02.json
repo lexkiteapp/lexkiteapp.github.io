@@ -1,0 +1,3732 @@
+{
+ "drafts": {
+  "这样": {
+   "word": "这样",
+   "pos": "pron",
+   "pinyin": "zhèyàng",
+   "ipa": "ʈʂɤ˥˩ jɑŋ˥˩",
+   "gl": {
+    "vi": "như thế này",
+    "en": "like this; this way",
+    "es": "así; de esta manera",
+    "pt": "assim; deste jeito",
+    "fr": "comme ça ; de cette façon",
+    "de": "so; auf diese Weise",
+    "id": "seperti ini",
+    "th": "แบบนี้",
+    "zh": "这样",
+    "ja": "このように",
+    "ko": "이렇게",
+    "hi": "इस तरह",
+    "ar": "هكذا",
+    "ru": "так; таким образом",
+    "tr": "böyle; bu şekilde"
+   },
+   "ex": {
+    "zh": "你这样写很好。",
+    "en": "It's good that you write it this way."
+   }
+  },
+  "个": {
+   "word": "个",
+   "pos": "det",
+   "pinyin": "gè",
+   "ipa": "kɤ˥˩",
+   "gl": {
+    "vi": "cái, con, người (lượng từ chung)",
+    "en": "general measure word",
+    "es": "clasificador general (unidad)",
+    "pt": "classificador geral (unidade)",
+    "fr": "classificateur général (unité)",
+    "de": "allgemeines Zählwort (Stück)",
+    "id": "kata penggolong umum (buah)",
+    "th": "อัน (ลักษณนามทั่วไป)",
+    "zh": "个",
+    "ja": "〜個（汎用の量詞）",
+    "ko": "개 (일반 양사)",
+    "hi": "सामान्य गणक शब्द (नग)",
+    "ar": "أداة عدّ عامة (وحدة)",
+    "ru": "штука (общее счётное слово)",
+    "tr": "tane (genel sayma sözcüğü)"
+   },
+   "ex": {
+    "zh": "我有三个朋友。",
+    "en": "I have three friends."
+   }
+  },
+  "看": {
+   "word": "看",
+   "pos": "v",
+   "pinyin": "kàn",
+   "ipa": "kʰan˥˩",
+   "gl": {
+    "vi": "nhìn, xem",
+    "en": "to look; to watch",
+    "es": "mirar; ver",
+    "pt": "olhar; ver",
+    "fr": "regarder",
+    "de": "sehen; anschauen",
+    "id": "melihat; menonton",
+    "th": "ดู",
+    "zh": "看",
+    "ja": "見る",
+    "ko": "보다",
+    "hi": "देखना",
+    "ar": "ينظر؛ يشاهد",
+    "ru": "смотреть",
+    "tr": "bakmak; izlemek"
+   },
+   "ex": {
+    "zh": "晚上我们看电视。",
+    "en": "We watch TV in the evening."
+   }
+  },
+  "事": {
+   "word": "事",
+   "pos": "n",
+   "pinyin": "shì",
+   "ipa": "ʂɻ̩˥˩",
+   "gl": {
+    "vi": "việc, chuyện",
+    "en": "matter; thing to do",
+    "es": "asunto; cosa",
+    "pt": "assunto; coisa",
+    "fr": "affaire ; chose à faire",
+    "de": "Sache; Angelegenheit",
+    "id": "urusan; hal",
+    "th": "เรื่อง; ธุระ",
+    "zh": "事",
+    "ja": "事；用事",
+    "ko": "일",
+    "hi": "बात; काम",
+    "ar": "أمر؛ شأن",
+    "ru": "дело",
+    "tr": "iş; mesele"
+   },
+   "ex": {
+    "zh": "我今天有很多事。",
+    "en": "I have a lot of things to do today."
+   }
+  },
+  "to": {
+   "skip": "not Chinese (English word)"
+  },
+  "自己": {
+   "word": "自己",
+   "pos": "pron",
+   "pinyin": "zìjǐ",
+   "ipa": "tsɹ̩˥˩ tɕi˨˩˦",
+   "gl": {
+    "vi": "bản thân, tự mình",
+    "en": "oneself",
+    "es": "uno mismo",
+    "pt": "si mesmo",
+    "fr": "soi-même",
+    "de": "selbst",
+    "id": "diri sendiri",
+    "th": "ตัวเอง",
+    "zh": "自己",
+    "ja": "自分",
+    "ko": "자기; 자신",
+    "hi": "स्वयं; खुद",
+    "ar": "النفس؛ بنفسه",
+    "ru": "сам; себя",
+    "tr": "kendisi"
+   },
+   "ex": {
+    "zh": "我自己做饭。",
+    "en": "I cook for myself."
+   }
+  },
+  "着": {
+   "word": "着",
+   "pos": "adv",
+   "pinyin": "zhe",
+   "ipa": "ʈʂə",
+   "gl": {
+    "vi": "đang (trợ từ chỉ trạng thái tiếp diễn)",
+    "en": "particle for an ongoing state",
+    "es": "partícula de estado continuo",
+    "pt": "partícula de estado contínuo",
+    "fr": "particule d'état qui dure",
+    "de": "Partikel für einen andauernden Zustand",
+    "id": "partikel keadaan yang berlangsung",
+    "th": "อยู่ (คำบอกสภาพต่อเนื่อง)",
+    "zh": "着",
+    "ja": "〜ている（持続を表す助詞）",
+    "ko": "~고 있다 (지속 조사)",
+    "hi": "जारी अवस्था का सूचक निपात",
+    "ar": "أداة تدل على استمرار الحالة",
+    "ru": "частица длящегося состояния",
+    "tr": "süren durum eki"
+   },
+   "ex": {
+    "zh": "门开着。",
+    "en": "The door is open."
+   }
+  },
+  "谁": {
+   "word": "谁",
+   "pos": "pron",
+   "pinyin": "shéi",
+   "ipa": "ʂei˧˥",
+   "gl": {
+    "vi": "ai",
+    "en": "who",
+    "es": "quién",
+    "pt": "quem",
+    "fr": "qui",
+    "de": "wer",
+    "id": "siapa",
+    "th": "ใคร",
+    "zh": "谁",
+    "ja": "誰",
+    "ko": "누구",
+    "hi": "कौन",
+    "ar": "مَن",
+    "ru": "кто",
+    "tr": "kim"
+   },
+   "ex": {
+    "zh": "他是谁？",
+    "en": "Who is he?"
+   }
+  },
+  "过": {
+   "word": "过",
+   "pos": "adv",
+   "pinyin": "guo",
+   "ipa": "kwo",
+   "gl": {
+    "vi": "đã từng (trợ từ chỉ trải nghiệm)",
+    "en": "particle for past experience",
+    "es": "partícula de experiencia pasada",
+    "pt": "partícula de experiência passada",
+    "fr": "particule d'expérience passée",
+    "de": "Partikel für frühere Erfahrung",
+    "id": "pernah (partikel pengalaman)",
+    "th": "เคย",
+    "zh": "过",
+    "ja": "〜したことがある",
+    "ko": "~ㄴ 적이 있다",
+    "hi": "पहले कभी (अनुभव-सूचक निपात)",
+    "ar": "أداة تدل على تجربة سابقة",
+    "ru": "частица прошлого опыта",
+    "tr": "hiç …-mişliği olmak (deneyim eki)"
+   },
+   "ex": {
+    "zh": "我去过北京。",
+    "en": "I have been to Beijing."
+   }
+  },
+  "不会": {
+   "word": "不会",
+   "pos": "v",
+   "pinyin": "búhuì",
+   "ipa": "pu˧˥ xwei˥˩",
+   "gl": {
+    "vi": "không biết (làm); sẽ không",
+    "en": "can't (don't know how); won't",
+    "es": "no saber (hacer algo)",
+    "pt": "não saber (fazer algo)",
+    "fr": "ne pas savoir (faire)",
+    "de": "nicht können (nicht gelernt haben)",
+    "id": "tidak bisa (belum belajar)",
+    "th": "ทำไม่เป็น",
+    "zh": "不会",
+    "ja": "（技能的に）できない",
+    "ko": "할 줄 모르다",
+    "hi": "(करना) न आना",
+    "ar": "لا يعرف كيف",
+    "ru": "не уметь",
+    "tr": "(yapmayı) bilmemek"
+   },
+   "ex": {
+    "zh": "我不会开车。",
+    "en": "I can't drive."
+   }
+  },
+  "告诉": {
+   "word": "告诉",
+   "pos": "v",
+   "pinyin": "gàosu",
+   "ipa": "kɑʊ˥˩ su",
+   "gl": {
+    "vi": "nói cho biết, bảo",
+    "en": "to tell",
+    "es": "decir; contar",
+    "pt": "contar; dizer",
+    "fr": "dire à ; informer",
+    "de": "sagen; mitteilen",
+    "id": "memberi tahu",
+    "th": "บอก",
+    "zh": "告诉",
+    "ja": "告げる；教える",
+    "ko": "알려 주다",
+    "hi": "बताना",
+    "ar": "يخبر",
+    "ru": "сообщать; говорить",
+    "tr": "söylemek; anlatmak"
+   },
+   "ex": {
+    "zh": "请告诉我你的名字。",
+    "en": "Please tell me your name."
+   }
+  },
+  "为什么": {
+   "word": "为什么",
+   "pos": "adv",
+   "pinyin": "wèishénme",
+   "ipa": "wei˥˩ ʂən˧˥ mə",
+   "gl": {
+    "vi": "tại sao",
+    "en": "why",
+    "es": "por qué",
+    "pt": "por que",
+    "fr": "pourquoi",
+    "de": "warum",
+    "id": "mengapa",
+    "th": "ทำไม",
+    "zh": "为什么",
+    "ja": "なぜ",
+    "ko": "왜",
+    "hi": "क्यों",
+    "ar": "لماذا",
+    "ru": "почему",
+    "tr": "neden"
+   },
+   "ex": {
+    "zh": "你为什么学中文？",
+    "en": "Why are you learning Chinese?"
+   }
+  },
+  "不能": {
+   "word": "不能",
+   "pos": "v",
+   "pinyin": "bùnéng",
+   "ipa": "pu˥˩ nəŋ˧˥",
+   "gl": {
+    "vi": "không thể, không được",
+    "en": "cannot; must not",
+    "es": "no poder",
+    "pt": "não poder",
+    "fr": "ne pas pouvoir",
+    "de": "nicht können; nicht dürfen",
+    "id": "tidak boleh; tidak dapat",
+    "th": "ไม่ได้; ไม่สามารถ",
+    "zh": "不能",
+    "ja": "できない；してはいけない",
+    "ko": "할 수 없다; 하면 안 된다",
+    "hi": "नहीं कर सकना",
+    "ar": "لا يستطيع؛ لا يجوز",
+    "ru": "не мочь; нельзя",
+    "tr": "-ememek"
+   },
+   "ex": {
+    "zh": "这里不能打电话。",
+    "en": "You can't make phone calls here."
+   }
+  },
+  "真的": {
+   "word": "真的",
+   "pos": "adv",
+   "pinyin": "zhēnde",
+   "ipa": "ʈʂən˥ tə",
+   "gl": {
+    "vi": "thật sự",
+    "en": "really; truly",
+    "es": "de verdad",
+    "pt": "de verdade",
+    "fr": "vraiment",
+    "de": "wirklich",
+    "id": "benar-benar; sungguh",
+    "th": "จริง ๆ",
+    "zh": "真的",
+    "ja": "本当に",
+    "ko": "정말",
+    "hi": "सचमुच",
+    "ar": "حقًّا",
+    "ru": "правда; действительно",
+    "tr": "gerçekten"
+   },
+   "ex": {
+    "zh": "我真的很喜欢你。",
+    "en": "I really like you."
+   }
+  },
+  "先生": {
+   "word": "先生",
+   "pos": "n",
+   "pinyin": "xiānsheng",
+   "ipa": "ɕjɛn˥ ʂəŋ",
+   "gl": {
+    "vi": "ông, ngài",
+    "en": "Mr.; sir",
+    "es": "señor",
+    "pt": "senhor",
+    "fr": "monsieur",
+    "de": "Herr",
+    "id": "tuan; bapak",
+    "th": "คุณ (ผู้ชาย)",
+    "zh": "先生",
+    "ja": "〜さん（男性への敬称）",
+    "ko": "선생; 씨 (남성)",
+    "hi": "श्रीमान",
+    "ar": "السيد",
+    "ru": "господин",
+    "tr": "bey; beyefendi"
+   },
+   "ex": {
+    "zh": "王先生在家吗？",
+    "en": "Is Mr. Wang at home?"
+   }
+  },
+  "只是": {
+   "word": "只是",
+   "pos": "adv",
+   "pinyin": "zhǐshì",
+   "ipa": "ʈʂɻ̩˨˩˦ ʂɻ̩˥˩",
+   "gl": {
+    "vi": "chỉ là",
+    "en": "just; merely",
+    "es": "solo; simplemente",
+    "pt": "só; apenas",
+    "fr": "seulement ; juste",
+    "de": "nur; bloß",
+    "id": "hanya",
+    "th": "แค่; เพียง",
+    "zh": "只是",
+    "ja": "ただ〜だけ",
+    "ko": "단지; 그냥",
+    "hi": "बस; केवल",
+    "ar": "مجرد؛ فقط",
+    "ru": "просто; всего лишь",
+    "tr": "sadece"
+   },
+   "ex": {
+    "zh": "我只是想看看。",
+    "en": "I just want to have a look."
+   }
+  },
+  "不要": {
+   "word": "不要",
+   "pos": "adv",
+   "pinyin": "búyào",
+   "ipa": "pu˧˥ jɑʊ˥˩",
+   "gl": {
+    "vi": "đừng",
+    "en": "don't",
+    "es": "no (prohibición)",
+    "pt": "não (faça)",
+    "fr": "ne… pas (défense)",
+    "de": "nicht (Verbot)",
+    "id": "jangan",
+    "th": "อย่า",
+    "zh": "不要",
+    "ja": "〜しないで",
+    "ko": "~지 마",
+    "hi": "मत",
+    "ar": "لا (للنهي)",
+    "ru": "не надо; не (запрет)",
+    "tr": "-me (yasaklama)"
+   },
+   "ex": {
+    "zh": "请不要说话。",
+    "en": "Please don't talk."
+   }
+  },
+  "这是": {
+   "skip": "phrase (这 + 是), not a headword"
+  },
+  "已经": {
+   "word": "已经",
+   "pos": "adv",
+   "pinyin": "yǐjīng",
+   "ipa": "i˨˩˦ tɕiŋ˥",
+   "gl": {
+    "vi": "đã, rồi",
+    "en": "already",
+    "es": "ya",
+    "pt": "já",
+    "fr": "déjà",
+    "de": "schon; bereits",
+    "id": "sudah",
+    "th": "แล้ว",
+    "zh": "已经",
+    "ja": "もう；すでに",
+    "ko": "이미; 벌써",
+    "hi": "पहले ही",
+    "ar": "قد؛ بالفعل",
+    "ru": "уже",
+    "tr": "çoktan; zaten"
+   },
+   "ex": {
+    "zh": "他已经走了。",
+    "en": "He has already left."
+   }
+  },
+  "再": {
+   "word": "再",
+   "pos": "adv",
+   "pinyin": "zài",
+   "ipa": "tsaɪ˥˩",
+   "gl": {
+    "vi": "lại, nữa",
+    "en": "again",
+    "es": "otra vez",
+    "pt": "de novo",
+    "fr": "encore ; à nouveau",
+    "de": "noch einmal; wieder",
+    "id": "lagi",
+    "th": "อีก",
+    "zh": "再",
+    "ja": "また；もう一度",
+    "ko": "다시",
+    "hi": "फिर से",
+    "ar": "مرة أخرى",
+    "ru": "снова; ещё раз",
+    "tr": "tekrar"
+   },
+   "ex": {
+    "zh": "请再说一次。",
+    "en": "Please say it again."
+   }
+  },
+  "哦": {
+   "word": "哦",
+   "pos": "interj",
+   "pinyin": "ò",
+   "ipa": "ɔ˥˩",
+   "gl": {
+    "vi": "ồ, à",
+    "en": "oh (I see)",
+    "es": "ah; ya veo",
+    "pt": "ah; entendi",
+    "fr": "ah ; je vois",
+    "de": "ach so",
+    "id": "oh",
+    "th": "อ๋อ",
+    "zh": "哦",
+    "ja": "ああ（なるほど）",
+    "ko": "아, 그렇구나",
+    "hi": "अच्छा; ओह",
+    "ar": "آه (فهمت)",
+    "ru": "а, понятно",
+    "tr": "ha, anladım"
+   },
+   "ex": {
+    "zh": "哦，我知道了。",
+    "en": "Oh, I see."
+   }
+  },
+  "需要": {
+   "word": "需要",
+   "pos": "v",
+   "pinyin": "xūyào",
+   "ipa": "ɕy˥ jɑʊ˥˩",
+   "gl": {
+    "vi": "cần",
+    "en": "to need",
+    "es": "necesitar",
+    "pt": "precisar",
+    "fr": "avoir besoin de",
+    "de": "brauchen",
+    "id": "membutuhkan",
+    "th": "ต้องการ; จำเป็น",
+    "zh": "需要",
+    "ja": "必要とする",
+    "ko": "필요하다",
+    "hi": "ज़रूरत होना",
+    "ar": "يحتاج",
+    "ru": "нуждаться",
+    "tr": "ihtiyaç duymak"
+   },
+   "ex": {
+    "zh": "你需要帮忙吗？",
+    "en": "Do you need help?"
+   }
+  },
+  "it": {
+   "skip": "not Chinese (English word)"
+  },
+  "因为": {
+   "word": "因为",
+   "pos": "conj",
+   "pinyin": "yīnwèi",
+   "ipa": "in˥ wei˥˩",
+   "gl": {
+    "vi": "bởi vì",
+    "en": "because",
+    "es": "porque",
+    "pt": "porque",
+    "fr": "parce que",
+    "de": "weil",
+    "id": "karena",
+    "th": "เพราะ",
+    "zh": "因为",
+    "ja": "なぜなら；〜ので",
+    "ko": "왜냐하면; ~때문에",
+    "hi": "क्योंकि",
+    "ar": "لأن",
+    "ru": "потому что",
+    "tr": "çünkü"
+   },
+   "ex": {
+    "zh": "因为下雨，我没去。",
+    "en": "I didn't go because it was raining."
+   }
+  },
+  "谢谢": {
+   "word": "谢谢",
+   "pos": "v",
+   "pinyin": "xièxie",
+   "ipa": "ɕjɛ˥˩ ɕjɛ",
+   "gl": {
+    "vi": "cảm ơn",
+    "en": "to thank; thanks",
+    "es": "gracias; agradecer",
+    "pt": "obrigado; agradecer",
+    "fr": "merci ; remercier",
+    "de": "danke; danken",
+    "id": "terima kasih",
+    "th": "ขอบคุณ",
+    "zh": "谢谢",
+    "ja": "ありがとう",
+    "ko": "고맙다; 감사합니다",
+    "hi": "धन्यवाद",
+    "ar": "شكرًا",
+    "ru": "спасибо; благодарить",
+    "tr": "teşekkür etmek"
+   },
+   "ex": {
+    "zh": "谢谢你的帮助。",
+    "en": "Thank you for your help."
+   }
+  },
+  "像": {
+   "word": "像",
+   "pos": "v",
+   "pinyin": "xiàng",
+   "ipa": "ɕjɑŋ˥˩",
+   "gl": {
+    "vi": "giống",
+    "en": "to be like; to resemble",
+    "es": "parecerse a",
+    "pt": "parecer-se com",
+    "fr": "ressembler à",
+    "de": "ähneln; aussehen wie",
+    "id": "mirip",
+    "th": "เหมือน",
+    "zh": "像",
+    "ja": "似ている",
+    "ko": "닮다",
+    "hi": "जैसा होना",
+    "ar": "يشبه",
+    "ru": "быть похожим",
+    "tr": "benzemek"
+   },
+   "ex": {
+    "zh": "他很像他爸爸。",
+    "en": "He looks a lot like his father."
+   }
+  },
+  "这么": {
+   "word": "这么",
+   "pos": "adv",
+   "pinyin": "zhème",
+   "ipa": "ʈʂɤ˥˩ mə",
+   "gl": {
+    "vi": "như thế này, đến thế",
+    "en": "so; this (much)",
+    "es": "tan",
+    "pt": "tão",
+    "fr": "si ; tellement",
+    "de": "so",
+    "id": "begini; sebegitu",
+    "th": "ขนาดนี้",
+    "zh": "这么",
+    "ja": "こんなに",
+    "ko": "이렇게",
+    "hi": "इतना",
+    "ar": "إلى هذا الحد",
+    "ru": "так; настолько",
+    "tr": "bu kadar"
+   },
+   "ex": {
+    "zh": "今天怎么这么热？",
+    "en": "Why is it so hot today?"
+   }
+  },
+  "可能": {
+   "word": "可能",
+   "pos": "adv",
+   "pinyin": "kěnéng",
+   "ipa": "kʰɤ˨˩˦ nəŋ˧˥",
+   "gl": {
+    "vi": "có lẽ, có thể",
+    "en": "maybe; possibly",
+    "es": "quizá; posiblemente",
+    "pt": "talvez; possivelmente",
+    "fr": "peut-être",
+    "de": "vielleicht; möglicherweise",
+    "id": "mungkin",
+    "th": "อาจจะ",
+    "zh": "可能",
+    "ja": "〜かもしれない",
+    "ko": "아마; ~일지도 모른다",
+    "hi": "शायद",
+    "ar": "ربما",
+    "ru": "возможно",
+    "tr": "belki; muhtemelen"
+   },
+   "ex": {
+    "zh": "明天可能下雨。",
+    "en": "It may rain tomorrow."
+   }
+  },
+  "但是": {
+   "word": "但是",
+   "pos": "conj",
+   "pinyin": "dànshì",
+   "ipa": "tan˥˩ ʂɻ̩˥˩",
+   "gl": {
+    "vi": "nhưng",
+    "en": "but",
+    "es": "pero",
+    "pt": "mas",
+    "fr": "mais",
+    "de": "aber",
+    "id": "tetapi",
+    "th": "แต่",
+    "zh": "但是",
+    "ja": "しかし",
+    "ko": "그러나; 하지만",
+    "hi": "लेकिन",
+    "ar": "لكن",
+    "ru": "но",
+    "tr": "ama"
+   },
+   "ex": {
+    "zh": "我想去，但是没有时间。",
+    "en": "I want to go, but I don't have time."
+   }
+  },
+  "那个": {
+   "word": "那个",
+   "pos": "pron",
+   "pinyin": "nàge",
+   "ipa": "na˥˩ kə",
+   "gl": {
+    "vi": "cái đó, người đó",
+    "en": "that (one)",
+    "es": "ese; aquel",
+    "pt": "aquele; esse",
+    "fr": "celui-là ; ce… -là",
+    "de": "jener; der da",
+    "id": "yang itu",
+    "th": "อันนั้น",
+    "zh": "那个",
+    "ja": "あれ；その",
+    "ko": "그것; 저것",
+    "hi": "वह (वाला)",
+    "ar": "ذلك",
+    "ru": "тот; та",
+    "tr": "şu; o"
+   },
+   "ex": {
+    "zh": "那个人是我的老师。",
+    "en": "That person is my teacher."
+   }
+  },
+  "所以": {
+   "word": "所以",
+   "pos": "conj",
+   "pinyin": "suǒyǐ",
+   "ipa": "swo˨˩˦ i˨˩˦",
+   "gl": {
+    "vi": "cho nên",
+    "en": "so; therefore",
+    "es": "por eso",
+    "pt": "por isso",
+    "fr": "donc",
+    "de": "deshalb; also",
+    "id": "jadi; oleh karena itu",
+    "th": "ดังนั้น",
+    "zh": "所以",
+    "ja": "だから",
+    "ko": "그래서",
+    "hi": "इसलिए",
+    "ar": "لذلك",
+    "ru": "поэтому",
+    "tr": "bu yüzden"
+   },
+   "ex": {
+    "zh": "天很冷，所以我没出去。",
+    "en": "It was cold, so I didn't go out."
+   }
+  },
+  "喜欢": {
+   "word": "喜欢",
+   "pos": "v",
+   "pinyin": "xǐhuan",
+   "ipa": "ɕi˨˩˦ xwan",
+   "gl": {
+    "vi": "thích",
+    "en": "to like",
+    "es": "gustar",
+    "pt": "gostar de",
+    "fr": "aimer",
+    "de": "mögen",
+    "id": "suka",
+    "th": "ชอบ",
+    "zh": "喜欢",
+    "ja": "好む；好きだ",
+    "ko": "좋아하다",
+    "hi": "पसंद करना",
+    "ar": "يحب",
+    "ru": "нравиться; любить",
+    "tr": "sevmek; hoşlanmak"
+   },
+   "ex": {
+    "zh": "我喜欢喝茶。",
+    "en": "I like drinking tea."
+   }
+  },
+  "又": {
+   "word": "又",
+   "pos": "adv",
+   "pinyin": "yòu",
+   "ipa": "joʊ˥˩",
+   "gl": {
+    "vi": "lại (đã lặp lại)",
+    "en": "again (has happened again)",
+    "es": "otra vez (ya ocurrido)",
+    "pt": "outra vez (já ocorrido)",
+    "fr": "encore (de nouveau)",
+    "de": "schon wieder",
+    "id": "lagi (sudah terulang)",
+    "th": "อีกแล้ว",
+    "zh": "又",
+    "ja": "また",
+    "ko": "또",
+    "hi": "फिर (दोबारा हुआ)",
+    "ar": "مجددًا",
+    "ru": "опять",
+    "tr": "yine"
+   },
+   "ex": {
+    "zh": "他今天又来了。",
+    "en": "He came again today."
+   }
+  },
+  "叫": {
+   "word": "叫",
+   "pos": "v",
+   "pinyin": "jiào",
+   "ipa": "tɕjɑʊ˥˩",
+   "gl": {
+    "vi": "tên là, gọi là",
+    "en": "to be called",
+    "es": "llamarse",
+    "pt": "chamar-se",
+    "fr": "s'appeler",
+    "de": "heißen",
+    "id": "bernama",
+    "th": "ชื่อว่า",
+    "zh": "叫",
+    "ja": "（名前は）〜という",
+    "ko": "~라고 부르다",
+    "hi": "नाम होना",
+    "ar": "يُدعى",
+    "ru": "называться; звать",
+    "tr": "adı olmak"
+   },
+   "ex": {
+    "zh": "我叫小明。",
+    "en": "My name is Xiaoming."
+   }
+  },
+  "快": {
+   "word": "快",
+   "pos": "adj",
+   "pinyin": "kuài",
+   "ipa": "kʰwaɪ˥˩",
+   "gl": {
+    "vi": "nhanh",
+    "en": "fast; quick",
+    "es": "rápido",
+    "pt": "rápido",
+    "fr": "rapide",
+    "de": "schnell",
+    "id": "cepat",
+    "th": "เร็ว",
+    "zh": "快",
+    "ja": "速い",
+    "ko": "빠르다",
+    "hi": "तेज़",
+    "ar": "سريع",
+    "ru": "быстрый",
+    "tr": "hızlı"
+   },
+   "ex": {
+    "zh": "他跑得很快。",
+    "en": "He runs very fast."
+   }
+  },
+  "我要": {
+   "skip": "phrase (我 + 要), not a headword"
+  },
+  "觉得": {
+   "word": "觉得",
+   "pos": "v",
+   "pinyin": "juéde",
+   "ipa": "tɕɥɛ˧˥ tə",
+   "gl": {
+    "vi": "cảm thấy, thấy rằng",
+    "en": "to think; to feel",
+    "es": "creer; sentir",
+    "pt": "achar; sentir",
+    "fr": "trouver ; penser",
+    "de": "finden; sich fühlen",
+    "id": "merasa; berpendapat",
+    "th": "รู้สึก; คิดว่า",
+    "zh": "觉得",
+    "ja": "思う；感じる",
+    "ko": "~라고 생각하다; 느끼다",
+    "hi": "लगना; महसूस करना",
+    "ar": "يرى؛ يشعر",
+    "ru": "считать; чувствовать",
+    "tr": "düşünmek; hissetmek"
+   },
+   "ex": {
+    "zh": "我觉得很好。",
+    "en": "I think it's very good."
+   }
+  },
+  "别": {
+   "word": "别",
+   "pos": "adv",
+   "pinyin": "bié",
+   "ipa": "pjɛ˧˥",
+   "gl": {
+    "vi": "đừng",
+    "en": "don't",
+    "es": "no (hagas)",
+    "pt": "não (faça)",
+    "fr": "ne… pas (impératif)",
+    "de": "nicht (Aufforderung)",
+    "id": "jangan",
+    "th": "อย่า",
+    "zh": "别",
+    "ja": "〜するな",
+    "ko": "~지 마",
+    "hi": "मत",
+    "ar": "لا (للنهي)",
+    "ru": "не (запрет)",
+    "tr": "-me (emir)"
+   },
+   "ex": {
+    "zh": "别说话了。",
+    "en": "Stop talking."
+   }
+  },
+  "听": {
+   "word": "听",
+   "pos": "v",
+   "pinyin": "tīng",
+   "ipa": "tʰiŋ˥",
+   "gl": {
+    "vi": "nghe",
+    "en": "to listen; to hear",
+    "es": "escuchar; oír",
+    "pt": "ouvir; escutar",
+    "fr": "écouter",
+    "de": "hören",
+    "id": "mendengar",
+    "th": "ฟัง",
+    "zh": "听",
+    "ja": "聞く",
+    "ko": "듣다",
+    "hi": "सुनना",
+    "ar": "يستمع",
+    "ru": "слушать",
+    "tr": "dinlemek"
+   },
+   "ex": {
+    "zh": "我喜欢听音乐。",
+    "en": "I like listening to music."
+   }
+  },
+  "找": {
+   "word": "找",
+   "pos": "v",
+   "pinyin": "zhǎo",
+   "ipa": "ʈʂɑʊ˨˩˦",
+   "gl": {
+    "vi": "tìm",
+    "en": "to look for",
+    "es": "buscar",
+    "pt": "procurar",
+    "fr": "chercher",
+    "de": "suchen",
+    "id": "mencari",
+    "th": "หา",
+    "zh": "找",
+    "ja": "探す",
+    "ko": "찾다",
+    "hi": "ढूँढना",
+    "ar": "يبحث عن",
+    "ru": "искать",
+    "tr": "aramak"
+   },
+   "ex": {
+    "zh": "你在找什么？",
+    "en": "What are you looking for?"
+   }
+  },
+  "里": {
+   "word": "里",
+   "pos": "n",
+   "pinyin": "lǐ",
+   "ipa": "li˨˩˦",
+   "gl": {
+    "vi": "bên trong",
+    "en": "inside; in",
+    "es": "dentro; en",
+    "pt": "dentro; em",
+    "fr": "dedans ; dans",
+    "de": "innen; in",
+    "id": "di dalam",
+    "th": "ข้างใน",
+    "zh": "里",
+    "ja": "中；内側",
+    "ko": "안; 속",
+    "hi": "अंदर",
+    "ar": "داخل",
+    "ru": "внутри",
+    "tr": "içinde; iç"
+   },
+   "ex": {
+    "zh": "书包里有两本书。",
+    "en": "There are two books in the schoolbag."
+   }
+  },
+  "还有": {
+   "word": "还有",
+   "pos": "conj",
+   "pinyin": "háiyǒu",
+   "ipa": "xaɪ˧˥ joʊ˨˩˦",
+   "gl": {
+    "vi": "còn nữa, ngoài ra",
+    "en": "also; and in addition",
+    "es": "además",
+    "pt": "além disso",
+    "fr": "et aussi ; en plus",
+    "de": "außerdem",
+    "id": "selain itu; dan juga",
+    "th": "อีกอย่าง; และยัง",
+    "zh": "还有",
+    "ja": "それから；あと",
+    "ko": "그리고; 또한",
+    "hi": "इसके अलावा",
+    "ar": "وأيضًا",
+    "ru": "а ещё; кроме того",
+    "tr": "ayrıca; bir de"
+   },
+   "ex": {
+    "zh": "我买了米饭，还有水果。",
+    "en": "I bought rice, and also fruit."
+   }
+  },
+  "时候": {
+   "word": "时候",
+   "pos": "n",
+   "pinyin": "shíhou",
+   "ipa": "ʂɻ̩˧˥ xoʊ",
+   "gl": {
+    "vi": "lúc, khi",
+    "en": "time; moment when",
+    "es": "momento; cuando",
+    "pt": "momento; hora",
+    "fr": "moment",
+    "de": "Zeitpunkt; Zeit",
+    "id": "waktu; saat",
+    "th": "เวลา; ตอน",
+    "zh": "时候",
+    "ja": "時",
+    "ko": "때",
+    "hi": "समय; वक़्त",
+    "ar": "وقت",
+    "ru": "время; момент",
+    "tr": "zaman; an"
+   },
+   "ex": {
+    "zh": "你什么时候回家？",
+    "en": "When are you going home?"
+   }
+  },
+  "东西": {
+   "word": "东西",
+   "pos": "n",
+   "pinyin": "dōngxi",
+   "ipa": "tʊŋ˥ ɕi",
+   "gl": {
+    "vi": "đồ vật, thứ",
+    "en": "thing; stuff",
+    "es": "cosa",
+    "pt": "coisa",
+    "fr": "chose ; objet",
+    "de": "Ding; Sache",
+    "id": "barang; benda",
+    "th": "สิ่งของ",
+    "zh": "东西",
+    "ja": "物",
+    "ko": "물건",
+    "hi": "चीज़",
+    "ar": "شيء",
+    "ru": "вещь",
+    "tr": "şey; eşya"
+   },
+   "ex": {
+    "zh": "我去商店买东西。",
+    "en": "I'm going to the store to buy things."
+   }
+  },
+  "等": {
+   "word": "等",
+   "pos": "v",
+   "pinyin": "děng",
+   "ipa": "təŋ˨˩˦",
+   "gl": {
+    "vi": "đợi, chờ",
+    "en": "to wait",
+    "es": "esperar",
+    "pt": "esperar",
+    "fr": "attendre",
+    "de": "warten",
+    "id": "menunggu",
+    "th": "รอ",
+    "zh": "等",
+    "ja": "待つ",
+    "ko": "기다리다",
+    "hi": "इंतज़ार करना",
+    "ar": "ينتظر",
+    "ru": "ждать",
+    "tr": "beklemek"
+   },
+   "ex": {
+    "zh": "请等一下。",
+    "en": "Please wait a moment."
+   }
+  },
+  "死": {
+   "word": "死",
+   "pos": "v",
+   "pinyin": "sǐ",
+   "ipa": "sɹ̩˨˩˦",
+   "gl": {
+    "vi": "chết",
+    "en": "to die",
+    "es": "morir",
+    "pt": "morrer",
+    "fr": "mourir",
+    "de": "sterben",
+    "id": "mati; meninggal",
+    "th": "ตาย",
+    "zh": "死",
+    "ja": "死ぬ",
+    "ko": "죽다",
+    "hi": "मरना",
+    "ar": "يموت",
+    "ru": "умирать",
+    "tr": "ölmek"
+   },
+   "ex": {
+    "zh": "我的小鱼死了。",
+    "en": "My little fish died."
+   }
+  },
+  "多": {
+   "word": "多",
+   "pos": "adj",
+   "pinyin": "duō",
+   "ipa": "two˥",
+   "gl": {
+    "vi": "nhiều",
+    "en": "many; much",
+    "es": "mucho",
+    "pt": "muito",
+    "fr": "beaucoup ; nombreux",
+    "de": "viel",
+    "id": "banyak",
+    "th": "มาก; เยอะ",
+    "zh": "多",
+    "ja": "多い",
+    "ko": "많다",
+    "hi": "बहुत; अधिक",
+    "ar": "كثير",
+    "ru": "много",
+    "tr": "çok"
+   },
+   "ex": {
+    "zh": "这里的人很多。",
+    "en": "There are a lot of people here."
+   }
+  },
+  "从": {
+   "word": "从",
+   "pos": "prep",
+   "pinyin": "cóng",
+   "ipa": "tsʰʊŋ˧˥",
+   "gl": {
+    "vi": "từ",
+    "en": "from",
+    "es": "desde; de",
+    "pt": "de; desde",
+    "fr": "de ; depuis",
+    "de": "von; aus",
+    "id": "dari",
+    "th": "จาก",
+    "zh": "从",
+    "ja": "〜から",
+    "ko": "~에서; ~부터",
+    "hi": "से",
+    "ar": "مِن",
+    "ru": "из; от; с",
+    "tr": "-den; -dan"
+   },
+   "ex": {
+    "zh": "我从学校回家。",
+    "en": "I go home from school."
+   }
+  },
+  "我会": {
+   "skip": "phrase (我 + 会), not a headword"
+  },
+  "一起": {
+   "word": "一起",
+   "pos": "adv",
+   "pinyin": "yìqǐ",
+   "ipa": "i˥˩ tɕʰi˨˩˦",
+   "gl": {
+    "vi": "cùng nhau",
+    "en": "together",
+    "es": "juntos",
+    "pt": "juntos",
+    "fr": "ensemble",
+    "de": "zusammen",
+    "id": "bersama",
+    "th": "ด้วยกัน",
+    "zh": "一起",
+    "ja": "一緒に",
+    "ko": "함께",
+    "hi": "साथ-साथ",
+    "ar": "معًا",
+    "ru": "вместе",
+    "tr": "birlikte"
+   },
+   "ex": {
+    "zh": "我们一起吃饭吧。",
+    "en": "Let's eat together."
+   }
+  },
+  "and": {
+   "skip": "not Chinese (English word)"
+  },
+  "应该": {
+   "word": "应该",
+   "pos": "v",
+   "pinyin": "yīnggāi",
+   "ipa": "iŋ˥ kaɪ˥",
+   "gl": {
+    "vi": "nên",
+    "en": "should; ought to",
+    "es": "deber",
+    "pt": "dever",
+    "fr": "devoir (conseil)",
+    "de": "sollen",
+    "id": "seharusnya",
+    "th": "ควร",
+    "zh": "应该",
+    "ja": "〜すべきだ",
+    "ko": "~해야 한다",
+    "hi": "चाहिए",
+    "ar": "ينبغي",
+    "ru": "следует; должен",
+    "tr": "-meli, -malı"
+   },
+   "ex": {
+    "zh": "你应该早点儿睡觉。",
+    "en": "You should go to bed earlier."
+   }
+  },
+  "我們": {
+   "skip": "traditional characters, not zh-CN"
+  },
+  "这些": {
+   "word": "这些",
+   "pos": "pron",
+   "pinyin": "zhèxiē",
+   "ipa": "ʈʂɤ˥˩ ɕjɛ˥",
+   "gl": {
+    "vi": "những cái này",
+    "en": "these",
+    "es": "estos",
+    "pt": "estes",
+    "fr": "ces ; ceux-ci",
+    "de": "diese",
+    "id": "ini semua; yang ini (jamak)",
+    "th": "เหล่านี้",
+    "zh": "这些",
+    "ja": "これら",
+    "ko": "이것들",
+    "hi": "ये",
+    "ar": "هؤلاء؛ هذه",
+    "ru": "эти",
+    "tr": "bunlar"
+   },
+   "ex": {
+    "zh": "这些书都是我的。",
+    "en": "These books are all mine."
+   }
+  },
+  "that": {
+   "skip": "not Chinese (English word)"
+  },
+  "请": {
+   "word": "请",
+   "pos": "v",
+   "pinyin": "qǐng",
+   "ipa": "tɕʰiŋ˨˩˦",
+   "gl": {
+    "vi": "xin mời, làm ơn",
+    "en": "please (polite request)",
+    "es": "por favor",
+    "pt": "por favor",
+    "fr": "veuillez ; s'il vous plaît",
+    "de": "bitte",
+    "id": "silakan; tolong",
+    "th": "กรุณา; เชิญ",
+    "zh": "请",
+    "ja": "どうぞ〜してください",
+    "ko": "~해 주세요",
+    "hi": "कृपया",
+    "ar": "من فضلك",
+    "ru": "пожалуйста; просить",
+    "tr": "lütfen"
+   },
+   "ex": {
+    "zh": "请坐。",
+    "en": "Please sit down."
+   }
+  },
+  "看到": {
+   "word": "看到",
+   "pos": "v",
+   "pinyin": "kàndào",
+   "ipa": "kʰan˥˩ tɑʊ˥˩",
+   "gl": {
+    "vi": "nhìn thấy",
+    "en": "to see; to catch sight of",
+    "es": "ver (percibir)",
+    "pt": "ver; avistar",
+    "fr": "voir ; apercevoir",
+    "de": "sehen; erblicken",
+    "id": "melihat (sampai tampak)",
+    "th": "มองเห็น",
+    "zh": "看到",
+    "ja": "見える；目にする",
+    "ko": "보게 되다",
+    "hi": "दिखाई देना; देख लेना",
+    "ar": "يرى",
+    "ru": "увидеть",
+    "tr": "görmek"
+   },
+   "ex": {
+    "zh": "我看到他了。",
+    "en": "I saw him."
+   }
+  },
+  "一下": {
+   "word": "一下",
+   "pos": "adv",
+   "pinyin": "yíxià",
+   "ipa": "i˧˥ ɕja˥˩",
+   "gl": {
+    "vi": "một chút (làm thử, làm nhanh)",
+    "en": "briefly; a bit (after a verb)",
+    "es": "un momento; un poco",
+    "pt": "um pouco; rapidinho",
+    "fr": "un peu ; un instant",
+    "de": "kurz; mal",
+    "id": "sebentar",
+    "th": "สักครู่; หน่อย",
+    "zh": "一下",
+    "ja": "ちょっと",
+    "ko": "좀; 한번",
+    "hi": "ज़रा",
+    "ar": "قليلًا (لفعل سريع)",
+    "ru": "немного; разок",
+    "tr": "bir (kısaca)"
+   },
+   "ex": {
+    "zh": "你来看一下。",
+    "en": "Come and take a look."
+   }
+  },
+  "那么": {
+   "word": "那么",
+   "pos": "adv",
+   "pinyin": "nàme",
+   "ipa": "na˥˩ mə",
+   "gl": {
+    "vi": "đến thế, như vậy",
+    "en": "so; that (much)",
+    "es": "tan; así de",
+    "pt": "tão",
+    "fr": "aussi ; tellement",
+    "de": "so",
+    "id": "sebegitu",
+    "th": "ขนาดนั้น",
+    "zh": "那么",
+    "ja": "そんなに",
+    "ko": "그렇게",
+    "hi": "उतना",
+    "ar": "إلى ذلك الحد",
+    "ru": "так; настолько",
+    "tr": "o kadar"
+   },
+   "ex": {
+    "zh": "你别走那么快。",
+    "en": "Don't walk so fast."
+   }
+  },
+  "为": {
+   "word": "为",
+   "pos": "prep",
+   "pinyin": "wèi",
+   "ipa": "wei˥˩",
+   "gl": {
+    "vi": "vì, cho",
+    "en": "for (the benefit of)",
+    "es": "para; por",
+    "pt": "para; por",
+    "fr": "pour",
+    "de": "für",
+    "id": "untuk; demi",
+    "th": "เพื่อ",
+    "zh": "为",
+    "ja": "〜のために",
+    "ko": "~을 위해",
+    "hi": "के लिए",
+    "ar": "من أجل",
+    "ru": "для; ради",
+    "tr": "için"
+   },
+   "ex": {
+    "zh": "我为你高兴。",
+    "en": "I'm happy for you."
+   }
+  }
+ },
+ "auditA": {
+  "这样": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "个": {
+   "ok": false,
+   "score": 3,
+   "why": "Part of speech wrong: 个 is a measure word (classifier), not a determiner."
+  },
+  "看": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "事": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "自己": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "着": {
+   "ok": false,
+   "score": 3,
+   "why": "Part of speech wrong: aspect particle, not adverb."
+  },
+  "谁": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "过": {
+   "ok": false,
+   "score": 3,
+   "why": "Part of speech wrong: aspect particle, not adverb."
+  },
+  "不会": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "告诉": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "为什么": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "不能": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "真的": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "先生": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "只是": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "不要": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "已经": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "再": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "哦": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "需要": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "因为": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "谢谢": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "像": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "这么": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "可能": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "但是": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "那个": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "所以": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "喜欢": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "又": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "叫": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "快": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "觉得": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "别": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "听": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "找": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "里": {
+   "ok": true,
+   "score": 4,
+   "why": "Acceptable as a locative noun; usually neutral tone after a noun, as in the example."
+  },
+  "还有": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "时候": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "东西": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "等": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "死": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "多": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "从": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "一起": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "应该": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "这些": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "请": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "看到": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "一下": {
+   "ok": true,
+   "score": 4,
+   "why": "Acceptable adverbial use of a numeral-measure compound."
+  },
+  "那么": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  },
+  "为": {
+   "ok": true,
+   "score": 5,
+   "why": "Accurate."
+  }
+ },
+ "auditB": {
+  "这样": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct pinyin, IPA, glosses, natural example"
+  },
+  "个": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct; classifier labeled det is imprecise but acceptable"
+  },
+  "看": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "事": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "自己": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct; 'for myself' slightly loose for 'by myself'"
+  },
+  "着": {
+   "ok": false,
+   "score": 2,
+   "why": "POS wrong: aspect particle labeled adv"
+  },
+  "谁": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct shéi and example"
+  },
+  "过": {
+   "ok": false,
+   "score": 2,
+   "why": "POS wrong: experiential aspect particle labeled adv"
+  },
+  "不会": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct sandhi pinyin and example"
+  },
+  "告诉": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "为什么": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "不能": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "真的": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "先生": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "只是": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "不要": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct prohibitive, natural"
+  },
+  "已经": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "再": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "哦": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "需要": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "因为": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "谢谢": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "像": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "这么": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "可能": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "但是": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "那个": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "所以": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "喜欢": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "又": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "叫": {
+   "ok": true,
+   "score": 4,
+   "why": "Correct; ko gloss leans to 'to call' but acceptable"
+  },
+  "快": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "觉得": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "别": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "听": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "找": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "里": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct localizer sense, natural example"
+  },
+  "还有": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "时候": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "东西": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct neutral tone and example"
+  },
+  "等": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "死": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "多": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "从": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "一起": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct sandhi pinyin and example"
+  },
+  "应该": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "这些": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "请": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "看到": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "一下": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "那么": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  },
+  "为": {
+   "ok": true,
+   "score": 5,
+   "why": "Correct and natural"
+  }
+ },
+ "bt": {
+  "这样": {
+   "bt": {
+    "vi": "like this",
+    "es": "so; this way",
+    "pt": "so; this way",
+    "fr": "like that; this way",
+    "de": "so; in this way",
+    "id": "like this",
+    "th": "like this",
+    "zh": "like this",
+    "ja": "in this way",
+    "ko": "like this",
+    "hi": "this way",
+    "ar": "thus",
+    "ru": "so; in this way",
+    "tr": "like this"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "个": {
+   "bt": {
+    "vi": "piece, animal, person (general classifier)",
+    "es": "general classifier (unit)",
+    "pt": "general classifier (unit)",
+    "fr": "general classifier (unit)",
+    "de": "general counting word (piece)",
+    "id": "general classifier (item)",
+    "th": "piece (general classifier)",
+    "zh": "general measure word",
+    "ja": "~ pieces (all-purpose counter)",
+    "ko": "piece (general classifier)",
+    "hi": "general counting word (piece)",
+    "ar": "general counting particle (unit)",
+    "ru": "piece (general counting word)",
+    "tr": "piece (general counting word)"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "看": {
+   "bt": {
+    "vi": "to look, to watch",
+    "es": "to look; to see",
+    "pt": "to look; to see",
+    "fr": "to look",
+    "de": "to see; to look at",
+    "id": "to see; to watch",
+    "th": "to look",
+    "zh": "to look",
+    "ja": "to see",
+    "ko": "to see",
+    "hi": "to see",
+    "ar": "looks; watches",
+    "ru": "to watch",
+    "tr": "to look; to watch"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "事": {
+   "bt": {
+    "vi": "matter, affair",
+    "es": "matter; thing",
+    "pt": "matter; thing",
+    "fr": "affair; thing to do",
+    "de": "thing; matter",
+    "id": "affair; matter",
+    "th": "matter; errand",
+    "zh": "matter",
+    "ja": "matter; errand",
+    "ko": "matter, work",
+    "hi": "matter; work",
+    "ar": "matter; affair",
+    "ru": "affair, business",
+    "tr": "work; matter"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "自己": {
+   "bt": {
+    "vi": "oneself",
+    "es": "oneself",
+    "pt": "oneself",
+    "fr": "oneself",
+    "de": "self",
+    "id": "oneself",
+    "th": "oneself",
+    "zh": "oneself",
+    "ja": "oneself",
+    "ko": "self; oneself",
+    "hi": "oneself",
+    "ar": "the self; by himself",
+    "ru": "oneself",
+    "tr": "himself/oneself"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "着": {
+   "bt": {
+    "vi": "-ing (particle for continuing state)",
+    "es": "particle of continuous state",
+    "pt": "particle of continuous state",
+    "fr": "particle of a lasting state",
+    "de": "particle for a continuing state",
+    "id": "particle for an ongoing state",
+    "th": "-ing (continuing state word)",
+    "zh": "ongoing-state particle",
+    "ja": "-ing (particle of continuation)",
+    "ko": "is ~ing (continuous particle)",
+    "hi": "particle marking ongoing state",
+    "ar": "particle indicating a continuing state",
+    "ru": "particle of a lasting state",
+    "tr": "ongoing state suffix"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "谁": {
+   "bt": {
+    "vi": "who",
+    "es": "who",
+    "pt": "who",
+    "fr": "who",
+    "de": "who",
+    "id": "who",
+    "th": "who",
+    "zh": "who",
+    "ja": "who",
+    "ko": "who",
+    "hi": "who",
+    "ar": "who",
+    "ru": "who",
+    "tr": "who"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "过": {
+   "bt": {
+    "vi": "have ever (experience particle)",
+    "es": "particle of past experience",
+    "pt": "particle of past experience",
+    "fr": "particle of past experience",
+    "de": "particle for earlier experience",
+    "id": "ever (experience particle)",
+    "th": "ever",
+    "zh": "experiential particle",
+    "ja": "have done before",
+    "ko": "have ever done",
+    "hi": "ever before (experience particle)",
+    "ar": "particle indicating previous experience",
+    "ru": "particle of past experience",
+    "tr": "to have ever (experience suffix)"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "不会": {
+   "bt": {
+    "vi": "not know how; will not",
+    "es": "not to know how (to do something)",
+    "pt": "not to know how (to do something)",
+    "fr": "not to know how (to do)",
+    "de": "cannot (have not learned)",
+    "id": "cannot (not yet learned)",
+    "th": "not know how to do",
+    "zh": "can't / won't",
+    "ja": "unable (in skill)",
+    "ko": "not know how to",
+    "hi": "not know how (to do)",
+    "ar": "does not know how",
+    "ru": "not know how",
+    "tr": "not know how (to do)"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "告诉": {
+   "bt": {
+    "vi": "to let know, to tell",
+    "es": "to say; to tell",
+    "pt": "to tell; to say",
+    "fr": "to tell; to inform",
+    "de": "to say; to inform",
+    "id": "to inform",
+    "th": "to tell",
+    "zh": "to tell",
+    "ja": "to tell; to inform",
+    "ko": "to let know",
+    "hi": "to tell",
+    "ar": "informs",
+    "ru": "to inform; to say",
+    "tr": "to say; to tell"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "为什么": {
+   "bt": {
+    "vi": "why",
+    "es": "why",
+    "pt": "why",
+    "fr": "why",
+    "de": "why",
+    "id": "why",
+    "th": "why",
+    "zh": "why",
+    "ja": "why",
+    "ko": "why",
+    "hi": "why",
+    "ar": "why",
+    "ru": "why",
+    "tr": "why"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "不能": {
+   "bt": {
+    "vi": "cannot, not allowed",
+    "es": "not to be able",
+    "pt": "not to be able",
+    "fr": "not to be able",
+    "de": "cannot; must not",
+    "id": "must not; cannot",
+    "th": "not allowed; unable",
+    "zh": "cannot",
+    "ja": "cannot; must not",
+    "ko": "cannot; must not",
+    "hi": "unable to do",
+    "ar": "cannot; is not permitted",
+    "ru": "unable; not allowed",
+    "tr": "to be unable"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "真的": {
+   "bt": {
+    "vi": "truly",
+    "es": "truly",
+    "pt": "truly",
+    "fr": "really",
+    "de": "really",
+    "id": "truly; really",
+    "th": "really",
+    "zh": "really",
+    "ja": "truly",
+    "ko": "really",
+    "hi": "truly",
+    "ar": "truly",
+    "ru": "truly; really",
+    "tr": "really"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "先生": {
+   "bt": {
+    "vi": "Mr., sir",
+    "es": "sir, Mr.",
+    "pt": "sir, Mr.",
+    "fr": "Mr., sir",
+    "de": "Mr.",
+    "id": "sir",
+    "th": "Mr. (male)",
+    "zh": "Mr.",
+    "ja": "Mr. (honorific for men)",
+    "ko": "sir/teacher; Mr. (male)",
+    "hi": "Mr.",
+    "ar": "Mr.",
+    "ru": "mister",
+    "tr": "Mr.; sir"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "只是": {
+   "bt": {
+    "vi": "only is",
+    "es": "only; simply",
+    "pt": "only; just",
+    "fr": "only; just",
+    "de": "only; merely",
+    "id": "only",
+    "th": "just; only",
+    "zh": "just",
+    "ja": "merely",
+    "ko": "only; just",
+    "hi": "just; only",
+    "ar": "merely; only",
+    "ru": "simply; just",
+    "tr": "only"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "不要": {
+   "bt": {
+    "vi": "don't",
+    "es": "no (prohibition)",
+    "pt": "don't (do)",
+    "fr": "don't (prohibition)",
+    "de": "not (prohibition)",
+    "id": "don't",
+    "th": "don't",
+    "zh": "don't",
+    "ja": "please don't",
+    "ko": "don't",
+    "hi": "don't",
+    "ar": "no (prohibitive)",
+    "ru": "no need; don't (ban)",
+    "tr": "don't (prohibition)"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "已经": {
+   "bt": {
+    "vi": "already",
+    "es": "already",
+    "pt": "already",
+    "fr": "already",
+    "de": "already",
+    "id": "already",
+    "th": "already",
+    "zh": "already",
+    "ja": "already",
+    "ko": "already",
+    "hi": "already",
+    "ar": "already",
+    "ru": "already",
+    "tr": "already"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "再": {
+   "bt": {
+    "vi": "again, more",
+    "es": "again",
+    "pt": "again",
+    "fr": "again",
+    "de": "once more; again",
+    "id": "again",
+    "th": "again, more",
+    "zh": "again",
+    "ja": "again; once more",
+    "ko": "again",
+    "hi": "again",
+    "ar": "once again",
+    "ru": "again; once more",
+    "tr": "again"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "哦": {
+   "bt": {
+    "vi": "oh, ah",
+    "es": "ah; I see",
+    "pt": "ah; I understood",
+    "fr": "ah; I see",
+    "de": "oh I see",
+    "id": "oh",
+    "th": "oh I see",
+    "zh": "oh",
+    "ja": "ah (I see)",
+    "ko": "ah, so that's it",
+    "hi": "okay; oh",
+    "ar": "ah (I understood)",
+    "ru": "ah, I see",
+    "tr": "ha, I got it"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "需要": {
+   "bt": {
+    "vi": "to need",
+    "es": "to need",
+    "pt": "to need",
+    "fr": "to need",
+    "de": "to need",
+    "id": "to need",
+    "th": "to want/require; necessary",
+    "zh": "to need",
+    "ja": "to require",
+    "ko": "to be necessary",
+    "hi": "to be needed",
+    "ar": "needs",
+    "ru": "to be in need",
+    "tr": "to feel a need"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "因为": {
+   "bt": {
+    "vi": "because",
+    "es": "because",
+    "pt": "because",
+    "fr": "because",
+    "de": "because",
+    "id": "because",
+    "th": "because",
+    "zh": "because",
+    "ja": "because; since",
+    "ko": "because",
+    "hi": "because",
+    "ar": "because",
+    "ru": "because",
+    "tr": "because"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "谢谢": {
+   "bt": {
+    "vi": "thank you",
+    "es": "thanks; to thank",
+    "pt": "thank you; to thank",
+    "fr": "thanks; to thank",
+    "de": "thanks; to thank",
+    "id": "thank you",
+    "th": "thank you",
+    "zh": "thanks",
+    "ja": "thank you",
+    "ko": "to be thankful; thank you",
+    "hi": "thank you",
+    "ar": "thanks",
+    "ru": "thanks; to thank",
+    "tr": "to thank"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "像": {
+   "bt": {
+    "vi": "similar, alike",
+    "es": "to resemble",
+    "pt": "to resemble",
+    "fr": "to resemble",
+    "de": "to resemble; to look like",
+    "id": "similar",
+    "th": "like, same as",
+    "zh": "to be like",
+    "ja": "to resemble",
+    "ko": "to resemble",
+    "hi": "to be like",
+    "ar": "resembles",
+    "ru": "to be similar",
+    "tr": "to resemble"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "这么": {
+   "bt": {
+    "vi": "like this, to this degree",
+    "es": "so",
+    "pt": "so",
+    "fr": "so; so much",
+    "de": "so",
+    "id": "like this; this much",
+    "th": "to this extent",
+    "zh": "so",
+    "ja": "this much",
+    "ko": "like this",
+    "hi": "this much",
+    "ar": "to this extent",
+    "ru": "so; to such a degree",
+    "tr": "this much"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "可能": {
+   "bt": {
+    "vi": "perhaps, may",
+    "es": "perhaps; possibly",
+    "pt": "perhaps; possibly",
+    "fr": "maybe",
+    "de": "perhaps; possibly",
+    "id": "maybe",
+    "th": "may",
+    "zh": "possibly",
+    "ja": "might",
+    "ko": "probably; may",
+    "hi": "perhaps",
+    "ar": "perhaps",
+    "ru": "possibly",
+    "tr": "maybe; probably"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "但是": {
+   "bt": {
+    "vi": "but",
+    "es": "but",
+    "pt": "but",
+    "fr": "but",
+    "de": "but",
+    "id": "but",
+    "th": "but",
+    "zh": "but",
+    "ja": "however",
+    "ko": "however; but",
+    "hi": "but",
+    "ar": "but",
+    "ru": "but",
+    "tr": "but"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "那个": {
+   "bt": {
+    "vi": "that thing, that person",
+    "es": "that; that over there",
+    "pt": "that over there; that",
+    "fr": "that one; that...",
+    "de": "that one; that one there",
+    "id": "that one",
+    "th": "that one",
+    "zh": "that",
+    "ja": "that over there; that",
+    "ko": "that thing; that one over there",
+    "hi": "that (one)",
+    "ar": "that",
+    "ru": "that (m.); that (f.)",
+    "tr": "that; that/it"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "所以": {
+   "bt": {
+    "vi": "so",
+    "es": "that's why",
+    "pt": "that's why",
+    "fr": "therefore",
+    "de": "therefore; so",
+    "id": "so; therefore",
+    "th": "therefore",
+    "zh": "so",
+    "ja": "so",
+    "ko": "so",
+    "hi": "therefore",
+    "ar": "therefore",
+    "ru": "therefore",
+    "tr": "for this reason"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "喜欢": {
+   "bt": {
+    "vi": "to like",
+    "es": "to be pleasing (to like)",
+    "pt": "to like",
+    "fr": "to like/love",
+    "de": "to like",
+    "id": "to like",
+    "th": "to like",
+    "zh": "to like",
+    "ja": "to like; fond of",
+    "ko": "to like",
+    "hi": "to like",
+    "ar": "likes, loves",
+    "ru": "to be pleasing; to love",
+    "tr": "to love; to like"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "又": {
+   "bt": {
+    "vi": "again (repeated)",
+    "es": "again (already happened)",
+    "pt": "once again (already happened)",
+    "fr": "again (once more)",
+    "de": "yet again",
+    "id": "again (has repeated)",
+    "th": "again already",
+    "zh": "again",
+    "ja": "again",
+    "ko": "again",
+    "hi": "again (happened once more)",
+    "ar": "anew",
+    "ru": "again",
+    "tr": "again"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "叫": {
+   "bt": {
+    "vi": "named, called",
+    "es": "to be called",
+    "pt": "to be called",
+    "fr": "to be called",
+    "de": "to be called",
+    "id": "to be named",
+    "th": "named",
+    "zh": "to call / be called",
+    "ja": "(name) is called ~",
+    "ko": "to call (it) ~",
+    "hi": "to be named",
+    "ar": "is called",
+    "ru": "to be called; to call",
+    "tr": "to be named"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": false,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "快": {
+   "bt": {
+    "vi": "fast",
+    "es": "fast",
+    "pt": "fast",
+    "fr": "fast",
+    "de": "fast",
+    "id": "fast",
+    "th": "fast",
+    "zh": "fast",
+    "ja": "fast",
+    "ko": "to be fast",
+    "hi": "fast",
+    "ar": "fast",
+    "ru": "fast",
+    "tr": "fast"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "觉得": {
+   "bt": {
+    "vi": "to feel, to find that",
+    "es": "to believe; to feel",
+    "pt": "to think; to feel",
+    "fr": "to find; to think",
+    "de": "to find; to feel",
+    "id": "to feel; to hold the opinion",
+    "th": "to feel; to think that",
+    "zh": "to think/feel",
+    "ja": "to think; to feel",
+    "ko": "to think that; to feel",
+    "hi": "to seem; to feel",
+    "ar": "views; feels",
+    "ru": "to consider; to feel",
+    "tr": "to think; to feel"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "别": {
+   "bt": {
+    "vi": "don't",
+    "es": "don't (do)",
+    "pt": "don't (do)",
+    "fr": "don't (imperative)",
+    "de": "not (command)",
+    "id": "don't",
+    "th": "don't",
+    "zh": "don't",
+    "ja": "don't",
+    "ko": "don't",
+    "hi": "don't",
+    "ar": "no (prohibitive)",
+    "ru": "don't (ban)",
+    "tr": "don't (imperative)"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "听": {
+   "bt": {
+    "vi": "to hear, listen",
+    "es": "to listen; to hear",
+    "pt": "to hear; to listen",
+    "fr": "to listen",
+    "de": "to hear",
+    "id": "to hear",
+    "th": "to listen",
+    "zh": "to listen",
+    "ja": "to hear, listen",
+    "ko": "to hear",
+    "hi": "to hear",
+    "ar": "listens",
+    "ru": "to listen",
+    "tr": "to listen"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "找": {
+   "bt": {
+    "vi": "to search",
+    "es": "to search",
+    "pt": "to look for",
+    "fr": "to look for",
+    "de": "to search",
+    "id": "to search",
+    "th": "to look for",
+    "zh": "to look for",
+    "ja": "to search",
+    "ko": "to look for",
+    "hi": "to search",
+    "ar": "searches for",
+    "ru": "to search",
+    "tr": "to search"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "里": {
+   "bt": {
+    "vi": "inside",
+    "es": "inside; in",
+    "pt": "inside; in",
+    "fr": "inside; in",
+    "de": "inside; in",
+    "id": "inside",
+    "th": "inside",
+    "zh": "inside",
+    "ja": "inside",
+    "ko": "inside; within",
+    "hi": "inside",
+    "ar": "inside",
+    "ru": "inside",
+    "tr": "inside; interior"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "还有": {
+   "bt": {
+    "vi": "also, besides",
+    "es": "besides",
+    "pt": "besides",
+    "fr": "and also; in addition",
+    "de": "besides",
+    "id": "besides; and also",
+    "th": "another thing; and also",
+    "zh": "also",
+    "ja": "and then; also",
+    "ko": "and; also",
+    "hi": "besides this",
+    "ar": "and also",
+    "ru": "and also; besides",
+    "tr": "also; and one more"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "时候": {
+   "bt": {
+    "vi": "time, when",
+    "es": "moment; when",
+    "pt": "moment; time",
+    "fr": "moment",
+    "de": "point in time; time",
+    "id": "time; moment",
+    "th": "time; when",
+    "zh": "time",
+    "ja": "time",
+    "ko": "time/when",
+    "hi": "time",
+    "ar": "time",
+    "ru": "time; moment",
+    "tr": "time; moment"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "东西": {
+   "bt": {
+    "vi": "object, thing",
+    "es": "thing",
+    "pt": "thing",
+    "fr": "thing; object",
+    "de": "thing; item",
+    "id": "goods; object",
+    "th": "things",
+    "zh": "thing",
+    "ja": "thing",
+    "ko": "object",
+    "hi": "thing",
+    "ar": "thing",
+    "ru": "thing",
+    "tr": "thing; item"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "等": {
+   "bt": {
+    "vi": "to wait",
+    "es": "to wait",
+    "pt": "to wait",
+    "fr": "to wait",
+    "de": "to wait",
+    "id": "to wait",
+    "th": "to wait",
+    "zh": "to wait",
+    "ja": "to wait",
+    "ko": "to wait",
+    "hi": "to wait",
+    "ar": "waits",
+    "ru": "to wait",
+    "tr": "to wait"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "死": {
+   "bt": {
+    "vi": "to die",
+    "es": "to die",
+    "pt": "to die",
+    "fr": "to die",
+    "de": "to die",
+    "id": "dead; to pass away",
+    "th": "to die",
+    "zh": "to die",
+    "ja": "to die",
+    "ko": "to die",
+    "hi": "to die",
+    "ar": "dies",
+    "ru": "to die",
+    "tr": "to die"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "多": {
+   "bt": {
+    "vi": "many",
+    "es": "much",
+    "pt": "much",
+    "fr": "a lot; numerous",
+    "de": "much",
+    "id": "many",
+    "th": "much; a lot",
+    "zh": "many",
+    "ja": "numerous",
+    "ko": "to be many",
+    "hi": "much; more",
+    "ar": "much/many",
+    "ru": "many",
+    "tr": "many; much"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "从": {
+   "bt": {
+    "vi": "from",
+    "es": "since/from; of",
+    "pt": "from; since",
+    "fr": "from; since",
+    "de": "from; out of",
+    "id": "from",
+    "th": "from",
+    "zh": "from",
+    "ja": "from",
+    "ko": "from",
+    "hi": "from",
+    "ar": "from",
+    "ru": "out of; from; since",
+    "tr": "from"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "一起": {
+   "bt": {
+    "vi": "together",
+    "es": "together",
+    "pt": "together",
+    "fr": "together",
+    "de": "together",
+    "id": "together",
+    "th": "together",
+    "zh": "together",
+    "ja": "together",
+    "ko": "together",
+    "hi": "together",
+    "ar": "together",
+    "ru": "together",
+    "tr": "together"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "应该": {
+   "bt": {
+    "vi": "should",
+    "es": "ought to",
+    "pt": "ought to",
+    "fr": "should (advice)",
+    "de": "should",
+    "id": "ought to",
+    "th": "should",
+    "zh": "should",
+    "ja": "should",
+    "ko": "must/should",
+    "hi": "should",
+    "ar": "ought",
+    "ru": "should; must",
+    "tr": "should"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "这些": {
+   "bt": {
+    "vi": "these things",
+    "es": "these",
+    "pt": "these",
+    "fr": "these; these ones",
+    "de": "these",
+    "id": "all these; these (plural)",
+    "th": "these",
+    "zh": "these",
+    "ja": "these",
+    "ko": "these things",
+    "hi": "these",
+    "ar": "these",
+    "ru": "these",
+    "tr": "these"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "请": {
+   "bt": {
+    "vi": "please, kindly",
+    "es": "please",
+    "pt": "please",
+    "fr": "kindly; please",
+    "de": "please",
+    "id": "please go ahead; please help",
+    "th": "please; invite",
+    "zh": "please",
+    "ja": "please do",
+    "ko": "please do",
+    "hi": "please",
+    "ar": "please",
+    "ru": "please; to ask",
+    "tr": "please"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "看到": {
+   "bt": {
+    "vi": "to see",
+    "es": "to see (perceive)",
+    "pt": "to see; to sight",
+    "fr": "to see; to glimpse",
+    "de": "to see; to catch sight of",
+    "id": "to see (so it comes into view)",
+    "th": "to see",
+    "zh": "to see",
+    "ja": "to be visible; to see",
+    "ko": "to come to see",
+    "hi": "to be visible; to catch sight",
+    "ar": "sees",
+    "ru": "to catch sight of",
+    "tr": "to see"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "一下": {
+   "bt": {
+    "vi": "a little (try, do quickly)",
+    "es": "a moment; a little",
+    "pt": "a little; real quick",
+    "fr": "a little; a moment",
+    "de": "briefly; just",
+    "id": "a moment",
+    "th": "a moment; a bit",
+    "zh": "a bit",
+    "ja": "a little",
+    "ko": "a bit; once",
+    "hi": "just a bit",
+    "ar": "a little (for a quick action)",
+    "ru": "a little; once",
+    "tr": "once (briefly)"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "那么": {
+   "bt": {
+    "vi": "to that degree, like that",
+    "es": "so; so very",
+    "pt": "so",
+    "fr": "as; so much",
+    "de": "so",
+    "id": "that much",
+    "th": "to that extent",
+    "zh": "so",
+    "ja": "that much",
+    "ko": "like that",
+    "hi": "that much",
+    "ar": "to that extent",
+    "ru": "so; to such a degree",
+    "tr": "that much"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "为": {
+   "bt": {
+    "vi": "for",
+    "es": "for; for the sake of",
+    "pt": "for; for the sake of",
+    "fr": "for",
+    "de": "for",
+    "id": "for; for the sake of",
+    "th": "for",
+    "zh": "for",
+    "ja": "for the sake of",
+    "ko": "for",
+    "hi": "for",
+    "ar": "for the sake of",
+    "ru": "for; for the sake of",
+    "tr": "for"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  }
+ },
+ "models": {
+  "gen": "claude-sonnet-5-5",
+  "A": "claude-sonnet-5-5",
+  "B": "claude-opus-5-5",
+  "bt": "claude-sonnet-5-5"
+ }
+}
