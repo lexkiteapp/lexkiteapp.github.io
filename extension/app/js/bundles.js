@@ -8,7 +8,7 @@
     demo: ['js/app-demo.js'],
     cxfb: ['js/cx-fallback.js'], // dịch nội dung hỏng ở ngôn ngữ ≠ vi/en → rơi về en, không về vi (contentTranslate, app.js)
     mvar: ['js/mistake-variant.js'], // Mini-test biến thể từ Sổ lỗi sai (#/mistakes?variant=1 + gợi ý trên Hôm nay)
-    grammar: ['js/i18n/en/arrange.js', 'js/word-arrange.js', 'js/structures.js', ...['cpack/grammar/tenses.js', 'cpack/grammar/verbs.js', 'cpack/grammar/sentences.js', 'cpack/grammar/foundation.js', 'cpack/grammar/starter.js', 'cpack/grammar/lazy-a1.js', 'cpack/grammar/academic.js', 'cpack/grammar/lazy-c2.js', 'cpack/grammar/chapters.js', 'cpack/grammar/book2.js', 'cpack/grammar/c1plus.js', 'cpack/grammar/c1plus2.js', 'cpack/grammar/drills-a.js', 'cpack/grammar/drills-b.js', 'cpack/grammar/drills-c.js', 'cpack/grammar/drills-own.js', 'cpack/grammar/drills-d.js', 'cpack/grammar/toeic-mc.js', 'cpack/grammar/toeic-mc2.js', 'cpack/grammar/xbank-g1.js', 'bank-gen', 'cpack/grammar/check.js'].map(f => f.startsWith('cpack/') ? f : G + f + '.js'), 'js/grammar.js'],
+    grammar: ['js/i18n/en/arrange.js', 'js/word-arrange.js', 'js/structures.js', ...['cpack/grammar/tenses.js', 'cpack/grammar/verbs.js', 'cpack/grammar/sentences.js', 'cpack/grammar/foundation.js', 'cpack/grammar/starter.js', 'cpack/grammar/lazy-a1.js', 'cpack/grammar/academic.js', 'cpack/grammar/lazy-c2.js', 'cpack/grammar/chapters.js', 'cpack/grammar/book2.js', 'cpack/grammar/c1plus.js', 'cpack/grammar/c1plus2.js', 'cpack/grammar/drills-a.js', 'cpack/grammar/drills-b.js', 'cpack/grammar/drills-c.js', 'cpack/grammar/drills-own.js', 'cpack/grammar/drills-d.js', 'cpack/grammar/toeic-mc.js', 'cpack/grammar/toeic-mc2.js', 'cpack/grammar/xbank-g1.js', 'cpack/grammar/xbank-g2.js', 'bank-gen', 'cpack/grammar/check.js'].map(f => f.startsWith('cpack/') ? f : G + f + '.js'), 'js/grammar.js'],
     // 12 bài A1 / 10 bài C2 (~29 KB nén mỗi gói): chỉ tải khi mở bài của cấp đó; gói 'grammar' mang mục lục gọn lazy-a1/c2.js (scripts/grammar/build-lazy-idx.mjs)
     grammarA1: ['cpack/grammar/starter2.js'],
     grammarC2: ['cpack/grammar/mastery.js'],
@@ -192,6 +192,7 @@
     trfast: ['cpack/tr-fast.js'], // dịch câu (phrases.js nạp)
     dayv2: ['js/i18n/en/tphoto.js', 'cpack/teacher/photo.js', 'js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'js/st/v2/day.js', 'js/characters.js'], // 📅 Khung Stitch v2 của trang buổi học #/day/N (path-day.js page)
     libv2: ['js/i18n/en/v2.js', 'js/i18n/en/watch.js', 'js/st/v2/runtime.js', 'js/st/v2/library.js', 'js/ux1-lib.js'], // 📚 Thư viện (khung Stitch v2 sau cờ ux1; bọc routes.library)
+    turbo: ['js/i18n/en/turbo.js', 'cpack/turbo/turbo.js'], // ⚡ Học từ siêu tốc (#/vocab?fast=1)
     vhub: ['js/st/v2/vocab-hub.js', 'js/vocab-hub.js'], // 📚 Tab Từ vựng
     ghub: ['js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'js/st/v2/grammar.js'], // 📐 Hub Ngữ pháp (khung Stitch v2 grammar; mã dựng dữ liệu nằm trong gói grammar)
     confidence: ['js/i18n/en/confidence.js', 'cpack/confidence/data.js', 'js/speech-session.js', 'js/confidence.js'], // 🔥 Nhịp buổi học: chuỗi đúng liền, lỗi chính tả nhỏ, Giải thích, thẻ số liệu cuối lượt, tạm tắt nghe/nói, chế độ khó

@@ -9,7 +9,7 @@ cd "$(dirname "$0")/../web/js/i18n" || exit 1
 # topics: tên & mô tả bộ từ của cpack/lib → nạp cùng gói words/tsl (bundles.js); khóa khung dùng ngay ở en/topicscore.js (BE4).
 # lazyui: chuỗi CHỈ module tải lười dùng, chuyển khỏi en.js 28/10 (khung app có chỗ trống) → gói i18nl. Báo khóa nên chuyển: node scripts/test/shell-size.mjs.
 # i18n-missing.mjs / i18n-qa.mjs đọc danh sách này để kiểm cả các nhóm đó.
-LAZY="ext interpret stories mediate outcomes arrange watch ux1 ux1b v2 v2b speak goal lesson ret adoffer report anki usage explain account extpanel share export criteria rhythm notices pathx pathn lcardui rpbasic resources qtips tlui quick lfx wfeed classroom lvideo confidence rmodes nextstep ads remind d4 d5 install structs cambridge toefl league call handoff pron ota speakt ideast verbs exams skills say score30 lazyui v2web espr storenotes diary firstlesson writecheck tphoto topics tlines"
+LAZY="ext interpret stories mediate outcomes arrange watch ux1 ux1b v2 v2b speak goal lesson ret adoffer report anki usage explain account extpanel share export criteria rhythm notices pathx pathn lcardui rpbasic resources qtips tlui quick lfx wfeed classroom lvideo confidence rmodes nextstep ads remind d4 turbo d5 install structs cambridge toefl league call handoff pron ota speakt ideast verbs exams skills say score30 lazyui v2web espr storenotes diary firstlesson writecheck tphoto topics tlines"
 {
   echo '/* English UI – FILE SINH TỰ ĐỘNG từ js/i18n/en/*.js bằng scripts/build-i18n.sh. Đừng sửa tay. */'
   for f in core topicscore writing xcore study shell hubs roleplay streak; do cat "en/$f.js"; echo; done

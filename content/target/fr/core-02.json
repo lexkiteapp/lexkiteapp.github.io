@@ -640,7 +640,7 @@
         "zh": "妈妈",
         "ja": "ママ",
         "ko": "엄마",
-        "hi": "मम्मा",
+        "hi": "मम्मी",
         "ar": "ماما",
         "ru": "мама",
         "tr": "anne"
@@ -879,7 +879,7 @@
       "ipa": "kɔ̃pʁɑ̃dʁ",
       "gl": {
         "vi": "hiểu",
-        "en": "understand",
+        "en": "to understand",
         "es": "entender",
         "pt": "entender",
         "fr": "comprendre",
@@ -890,7 +890,7 @@
         "ja": "理解する",
         "ko": "이해하다",
         "hi": "समझना",
-        "ar": "يفهم",
+        "ar": "فهم",
         "ru": "понимать",
         "tr": "anlamak"
       },
@@ -1169,7 +1169,7 @@
       "ipa": "ʒwe",
       "gl": {
         "vi": "chơi",
-        "en": "play",
+        "en": "to play",
         "es": "jugar",
         "pt": "jogar",
         "fr": "jouer",
@@ -1180,7 +1180,7 @@
         "ja": "遊ぶ",
         "ko": "놀다",
         "hi": "खेलना",
-        "ar": "يلعب",
+        "ar": "لعب",
         "ru": "играть",
         "tr": "oynamak"
       },
@@ -1541,7 +1541,7 @@
       "plural": "moyens",
       "ipa": "mwajɛ̃",
       "gl": {
-        "vi": "phương tiện",
+        "vi": "cách, phương pháp",
         "en": "means, way",
         "es": "medio",
         "pt": "meio",
@@ -1710,19 +1710,19 @@
       "gl": {
         "vi": "mối liên hệ",
         "en": "connection, relation",
-        "es": "informe, relación",
-        "pt": "relatório, relação",
+        "es": "relación",
+        "pt": "relação",
         "fr": "rapport",
-        "de": "Bericht, Verhältnis",
-        "id": "laporan, hubungan",
-        "th": "รายงาน, ความสัมพันธ์",
-        "zh": "报告, 关系",
-        "ja": "報告, 関係",
-        "ko": "보고서, 관계",
-        "hi": "रिपोर्ट, संबंध",
-        "ar": "تقرير, علاقة",
-        "ru": "отчет, связь",
-        "tr": "rapor, ilişki"
+        "de": "Zusammenhang",
+        "id": "hubungan",
+        "th": "ความสัมพันธ์",
+        "zh": "关系",
+        "ja": "関係",
+        "ko": "관계",
+        "hi": "संबंध",
+        "ar": "علاقة",
+        "ru": "связь",
+        "tr": "ilişki"
       },
       "ex": {
         "fr": "Quel est le rapport entre ces deux idées ?",
@@ -1761,7 +1761,7 @@
         "ko": "~해야 하다",
         "hi": "होना (चाहिए)",
         "ar": "وجب",
-        "ru": "долженствовать",
+        "ru": "быть должным",
         "tr": "zorunda olmak"
       },
       "ex": {
@@ -1840,7 +1840,7 @@
         "id": "mendengarkan",
         "th": "ฟัง",
         "zh": "听",
-        "ja": "闻く",
+        "ja": "聞く",
         "ko": "듣다",
         "hi": "सुनना",
         "ar": "استمع",
@@ -2049,7 +2049,7 @@
         "ja": "知っている",
         "ko": "알다",
         "hi": "जानना",
-        "ar": "يعرف",
+        "ar": "عرف",
         "ru": "знать",
         "tr": "tanımak"
       },
@@ -2162,7 +2162,7 @@
       "ipa": "pɔʁte",
       "gl": {
         "vi": "mang",
-        "en": "carry",
+        "en": "to carry",
         "es": "llevar",
         "pt": "carregar",
         "fr": "porter",
@@ -2170,10 +2170,10 @@
         "id": "membawa",
         "th": "ถือ",
         "zh": "携带",
-        "ja": "持つの",
+        "ja": "運ぶ",
         "ko": "들다",
         "hi": "ले जाना",
-        "ar": "يحمل",
+        "ar": "حمل",
         "ru": "носить",
         "tr": "taşımak"
       },
@@ -2409,19 +2409,19 @@
       "ipa": "ɑ̃vwaje",
       "gl": {
         "vi": "gửi",
-        "en": "send",
+        "en": "to send",
         "es": "enviar",
         "pt": "enviar",
         "fr": "envoyer",
         "de": "senden",
-        "id": "kirim",
+        "id": "mengirim",
         "th": "ส่ง",
         "zh": "发送",
         "ja": "送る",
         "ko": "보내다",
         "hi": "भेजना",
         "ar": "أرسل",
-        "ru": "отправить",
+        "ru": "отправлять",
         "tr": "göndermek"
       },
       "ex": {
