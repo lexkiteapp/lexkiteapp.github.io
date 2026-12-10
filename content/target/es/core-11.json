@@ -35,6 +35,7 @@
     "en": "This gift is for you."
    },
    "rank": 20,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -74,6 +75,7 @@
     "en": "I study Spanish."
    },
    "rank": 30,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -113,6 +115,7 @@
     "en": "I already ate."
    },
    "rank": 40,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -152,6 +155,7 @@
     "en": "This book is mine."
    },
    "rank": 60,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -191,6 +195,7 @@
     "en": "I have neither time nor money."
    },
    "rank": 132,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -230,6 +235,7 @@
     "en": "We go to the cinema."
    },
    "rank": 143,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -271,6 +277,7 @@
     "en": "The world is big."
    },
    "rank": 165,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -312,6 +319,7 @@
     "en": "My mother cooks well."
    },
    "rank": 175,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -351,6 +359,7 @@
     "en": "I bought a new car yesterday."
    },
    "rank": 185,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -390,6 +399,7 @@
     "en": "First we eat and then we go out."
    },
    "rank": 197,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -430,6 +440,7 @@
     "en": "Are you all going to the party today?"
    },
    "rank": 258,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -470,6 +481,7 @@
    },
    "exForm": "muchas",
    "rank": 298,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -512,6 +524,7 @@
     "en": "There is an easy way to do it."
    },
    "rank": 308,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -552,6 +565,7 @@
    },
    "exForm": "entiendo",
    "rank": 318,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -592,6 +606,7 @@
    },
    "exForm": "espero",
    "rank": 329,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -632,6 +647,7 @@
     "en": "I have five siblings."
    },
    "rank": 374,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -672,6 +688,7 @@
     "en": "The exam was quite difficult."
    },
    "rank": 385,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [

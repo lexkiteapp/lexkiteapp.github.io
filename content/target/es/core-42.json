@@ -35,6 +35,7 @@
     "en": "Personally, I think it's a good idea."
    },
    "rank": 2432,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -74,6 +75,7 @@
     "en": "My brother is very selfish."
    },
    "rank": 3785,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -115,6 +117,7 @@
     "en": "I need a new device to work."
    },
    "rank": 3806,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -158,6 +161,7 @@
     "en": "The recognition of his work was unexpected."
    },
    "rank": 4425,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -199,6 +203,7 @@
     "en": "I have a complaint about the service."
    },
    "rank": 4751,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -240,6 +245,7 @@
     "en": "The firefighter put out the fire quickly."
    },
    "rank": 4769,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -279,6 +285,7 @@
     "en": "I cannot deny the truth."
    },
    "rank": 4826,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -320,6 +327,7 @@
     "en": "The surgeon operated on the patient."
    },
    "rank": 4875,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -361,6 +369,7 @@
     "en": "The country's economy is growing."
    },
    "rank": 4927,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -400,6 +409,7 @@
     "en": "The result is direct."
    },
    "rank": 4809,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -440,6 +450,7 @@
     "en": "The team managed to take first place."
    },
    "rank": 4850,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -482,6 +493,7 @@
     "en": "The admiral commanded the fleet."
    },
    "rank": 4901,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -522,6 +534,7 @@
     "en": "It is a habitual behavior."
    },
    "rank": 4935,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -563,6 +576,7 @@
     "en": "Torture is prohibited."
    },
    "rank": 4952,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -603,6 +617,7 @@
     "en": "The government will deport the immigrant."
    },
    "rank": 4960,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -643,6 +658,7 @@
     "en": "I don't want to threaten anyone."
    },
    "rank": 5009,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -682,6 +698,7 @@
     "en": "It is an unusual case."
    },
    "rank": 5041,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -723,6 +740,7 @@
     "en": "From my perspective, the situation is different."
    },
    "rank": 5073,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -764,6 +782,7 @@
     "en": "In autumn, the leaves change color."
    },
    "rank": 5113,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -803,6 +822,7 @@
     "en": "Can you turn on the light, please?"
    },
    "rank": 5129,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -842,6 +862,7 @@
     "en": "The message is hidden in the book."
    },
    "rank": 5218,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -883,6 +904,7 @@
     "en": "The probability of rain is high."
    },
    "rank": 5367,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -925,6 +947,7 @@
     "en": "He waited in the hotel lobby."
    },
    "rank": 5375,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -968,6 +991,7 @@
     "en": "The glass is made of glass."
    },
    "rank": 5407,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1011,6 +1035,7 @@
     "en": "The bird sang on the branch."
    },
    "rank": 5416,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1050,6 +1075,7 @@
     "en": "The smell was repugnant."
    },
    "rank": 5474,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1091,6 +1117,7 @@
     "en": "Your performance was stellar."
    },
    "rank": 5458,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1133,6 +1160,7 @@
     "en": "He took a deep breath."
    },
    "rank": 5483,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1175,6 +1203,7 @@
     "en": "They bought a wooden coffin."
    },
    "rank": 5542,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1193,7 +1222,7 @@
    "word": "privacidad",
    "pos": "n",
    "gender": "f",
-   "plural": "privacidades",
+   "unc": true,
    "ipa": "pɾiβasiˈðad",
    "gl": {
     "es": "condición de ser privado",
@@ -1217,6 +1246,7 @@
     "en": "Privacy is important on the internet."
    },
    "rank": 5558,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1257,6 +1287,7 @@
     "en": "The argument is based on real facts."
    },
    "rank": 5567,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1296,6 +1327,7 @@
     "en": "I am going to greet my friends."
    },
    "rank": 5575,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1337,6 +1369,7 @@
     "en": "One euro costs more than a dollar."
    },
    "rank": 5534,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1380,6 +1413,7 @@
     "en": "I wrote a sentence on the sheet."
    },
    "rank": 5624,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1421,6 +1455,7 @@
     "en": "The building's rehabilitation took two years."
    },
    "rank": 5649,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1463,6 +1498,7 @@
     "en": "The hemorrhage was severe."
    },
    "rank": 5690,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1505,6 +1541,7 @@
     "en": "The soccer championship starts tomorrow."
    },
    "rank": 5730,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1546,6 +1583,7 @@
     "en": "The restaurant's menu has many options."
    },
    "rank": 5786,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1585,6 +1623,7 @@
     "en": "The doctor will medicate the patient."
    },
    "rank": 5834,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1626,6 +1665,7 @@
     "en": "Mrs. María lives in the city."
    },
    "rank": 5778,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1668,6 +1708,7 @@
     "en": "The car's steering wheel is dirty."
    },
    "rank": 5802,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1710,6 +1751,7 @@
     "en": "He paid the traffic fine."
    },
    "rank": 6032,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1751,6 +1793,7 @@
     "en": "The depth of the lake is great."
    },
    "rank": 6058,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1793,6 +1836,7 @@
     "en": "The rebel was arrested."
    },
    "rank": 5984,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1837,6 +1881,7 @@
     "en": "The tournament starts tomorrow."
    },
    "rank": 6238,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1854,7 +1899,7 @@
    "word": "febrero",
    "pos": "n",
    "gender": "m",
-   "plural": "febreros",
+   "unc": true,
    "ipa": "feˈβɾeɾo",
    "gl": {
     "es": "febrero",
@@ -1878,6 +1923,7 @@
     "en": "My birthday is in February."
    },
    "rank": 6326,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1917,6 +1963,7 @@
     "en": "I need to repair the bicycle."
    },
    "rank": 6342,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1960,6 +2007,7 @@
     "en": "The study period lasts two years."
    },
    "rank": 6398,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2002,6 +2050,7 @@
     "en": "This is an important novelty."
    },
    "rank": 6454,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2042,6 +2091,7 @@
     "en": "The weather was dreadful."
    },
    "rank": 6496,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2081,6 +2131,7 @@
     "en": "The police officer managed to capture the thief."
    },
    "rank": 6390,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2125,6 +2176,7 @@
     "en": "A dust particle fell to the floor."
    },
    "rank": 6528,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2165,6 +2217,7 @@
     "en": "It was a tremendous day."
    },
    "rank": 6576,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2206,6 +2259,7 @@
     "en": "I am in sixth grade."
    },
    "rank": 6707,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2247,6 +2301,7 @@
     "en": "The essence of the perfume is floral."
    },
    "rank": 6733,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2289,6 +2344,7 @@
     "en": "Thanks for your suggestion."
    },
    "rank": 6749,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2329,6 +2385,7 @@
     "en": "We must preserve the environment."
    },
    "rank": 6773,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2370,6 +2427,7 @@
     "en": "My income increased this year."
    },
    "rank": 6667,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2413,6 +2471,7 @@
     "en": "The Nazi was defeated in 1945."
    },
    "rank": 6725,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2453,6 +2512,7 @@
     "en": "The lake is calm at dawn."
    },
    "rank": 6912,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2494,6 +2554,7 @@
     "en": "I like watching ballet at the theater."
    },
    "rank": 6928,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2535,6 +2596,7 @@
    },
    "exForm": "entrevisto",
    "rank": 6831,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2577,6 +2639,7 @@
     "en": "The bodyguard protects the president."
    },
    "rank": 6839,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2619,6 +2682,7 @@
     "en": "You must warn the children about the dangers."
    },
    "rank": 6847,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2662,6 +2726,7 @@
     "en": "The animals live in the jungle."
    },
    "rank": 6952,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2702,6 +2767,7 @@
     "en": "The soldiers are going to surround the city."
    },
    "rank": 6984,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2744,6 +2810,7 @@
     "en": "The doctor made a quick diagnosis."
    },
    "rank": 7026,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2788,6 +2855,7 @@
     "en": "He wore a blue vest at the meeting."
    },
    "rank": 7051,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2830,6 +2898,7 @@
     "en": "The water cycle is important."
    },
    "rank": 7093,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2870,6 +2939,7 @@
     "en": "The flavor of the dessert is divine."
    },
    "rank": 7192,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -2909,6 +2979,7 @@
     "en": "Be careful, the glass is fragile."
    },
    "rank": 7224,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -2950,6 +3021,7 @@
     "en": "The caravan arrived at the desert."
    },
    "rank": 7248,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2989,6 +3061,7 @@
     "en": "I need a concrete example."
    },
    "rank": 7272,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3028,6 +3101,7 @@
     "en": "I like to entertain my friends."
    },
    "rank": 7280,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3070,6 +3144,7 @@
     "en": "The team's follower shouts."
    },
    "rank": 7354,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3111,6 +3186,7 @@
     "en": "The painter works in his studio."
    },
    "rank": 7370,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3152,6 +3228,7 @@
     "en": "I need a knife to cut the rope."
    },
    "rank": 7515,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3193,6 +3270,7 @@
     "en": "The detective drew his revolver."
    },
    "rank": 7547,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3234,6 +3312,7 @@
     "en": "The barrier blocked the way."
    },
    "rank": 7563,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3276,6 +3355,7 @@
     "en": "His alias is 'The Cat'."
    },
    "rank": 7612,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3317,6 +3397,7 @@
     "en": "I need a towel to dry myself."
    },
    "rank": 7620,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3359,6 +3440,7 @@
     "en": "The blue whale is the largest animal on the planet."
    },
    "rank": 7628,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3401,6 +3483,7 @@
     "en": "Store the food in an airtight container."
    },
    "rank": 7663,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3444,6 +3527,7 @@
     "en": "I felt great satisfaction when finishing the project."
    },
    "rank": 7671,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3484,6 +3568,7 @@
     "en": "It is a lamentable situation."
    },
    "rank": 7973,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3524,6 +3609,7 @@
    },
    "exForm": "surgió",
    "rank": 7917,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3564,6 +3650,7 @@
     "en": "The TV is turned on."
    },
    "rank": 7933,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3607,6 +3694,7 @@
     "en": "The tree's trunk is thick."
    },
    "rank": 8054,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3648,6 +3736,7 @@
     "en": "The peasant works in the field."
    },
    "rank": 8062,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3689,6 +3778,7 @@
     "en": "We watched a documentary about the jungle."
    },
    "rank": 8111,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3730,6 +3820,7 @@
     "en": "The team scored a goal."
    },
    "rank": 8119,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3771,6 +3862,7 @@
     "en": "The banquet was very elegant."
    },
    "rank": 8136,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3813,6 +3905,7 @@
     "en": "The doctor's intervention saved the patient."
    },
    "rank": 8153,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3854,6 +3947,7 @@
     "en": "The chapel is at the end of the hallway."
    },
    "rank": 8161,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3894,6 +3988,7 @@
     "en": "The banana is ripe."
    },
    "rank": 8046,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3938,6 +4033,7 @@
     "en": "Patience is a virtue."
    },
    "rank": 8193,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3980,6 +4076,7 @@
     "en": "The congresswoman spoke in the session."
    },
    "rank": 8201,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4019,6 +4116,7 @@
     "en": "I want to experiment with cooking."
    },
    "rank": 8267,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

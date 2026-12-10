@@ -9,7 +9,7 @@
 // Chạy: node scripts/target/gen.mjs --tl es --n 300 [--dry]   (--dry: chỉ dựng danh sách ứng viên, không gọi AI)
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, MEAN_LANGS, validate, readJSON, seedPath, coreFiles, nextCoreFile, ltErrors as ltErr, kaikki, lemmaFromEntries, lemmaCap, FIELDS, derive, TL_RULES, viUntranslated, readReport, writeReport } from './lib.mjs';
+import { CEFR_TLS, cefrOfRank, ROOT, MEAN_LANGS, validate, readJSON, seedPath, coreFiles, nextCoreFile, ltErrors as ltErr, kaikki, lemmaFromEntries, lemmaCap, FIELDS, derive, TL_RULES, viUntranslated, readReport, writeReport } from './lib.mjs';
 import { TL_GEN } from './tl-gen.mjs';
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
@@ -107,7 +107,7 @@ const cut = p => Promise.race([p, new Promise(z => setTimeout(() => z(null), Mat
 async function patient(fn, what) { for (let t = 0; ; t++) { const r = await fn(); if (r || t >= WAITS.length || Date.now() - T0 + WAITS[t] * 1000 > MAX_MS) return r; const w = Math.min(Math.max(WAITS[t] * 1000, AI.nextReadyMs ? AI.nextReadyMs() + 1000 : 0), 35 * 60e3); /* lùi theo cầu dao/Retry-After thật (≤ 35 phút), không chờ mù */ console.log(`ai-pool: thiếu tuyến ${what} → chờ ${Math.round(w / 1000)} s rồi thử lại (${t + 1}/${WAITS.length})`); await new Promise(z => setTimeout(z, w)); } }
 // lấy trường người soạn trả theo bảng: es/fr/pt giữ đúng hình cũ (gender + plural chỉ danh từ, h); trường riêng tl (ja kana…, ko conj/topik/hanja/pronX) theo FIELDS;
 // trường SINH từ chữ (ko pron/romaja/ipa) do derive() ghi đè – lệch giữ ở qa.<trường>Ai
-const NOG = (TL_RULES[TL] || {}).noGender, XTRA = FIELDS.filter(k => !['word', 'pos', 'gender', 'plural', 'h', 'ipa', 'emoji', 'img', 'gl', 'ex', 'exForm', 'rank', 'qa'].includes(k));
+const NOG = (TL_RULES[TL] || {}).noGender, XTRA = FIELDS.filter(k => !['word', 'pos', 'gender', 'plural', 'h', 'ipa', 'emoji', 'img', 'gl', 'ex', 'exForm', 'rank', 'cefr', 'qa'].includes(k));
 const pick = (e, hint) => { const o = derive({ word: e.word, pos: e.pos, ...(e.pos === 'n' && !NOG ? { gender: e.gender } : {}), ...(e.pos === 'n' && (!NOG || (TL_RULES[TL] || {}).plural) && e.plural ? { plural: e.plural } : {}), ...(e.h ? { h: e.h } : {}),
   ...Object.fromEntries(XTRA.filter(k => e[k] !== undefined && e[k] !== null && !(k === 'conj' && e.pos !== 'v' && e.pos !== 'adj') && !(k === 'vclass' && e.pos !== 'v') && !(k === 'aclass' && e.pos !== 'adj') && !(k === 'hanja' && !e[k])).map(k => [k, e[k]])), ipa: e.ipa, gl: e.gl, ex: e.ex, ...(e.exForm ? { exForm: e.exForm } : {}) }, TL); return R.derive ? R.derive(o, hint) : o; }; // R.derive (ja): romaji/IPA từ kana + cách đọc/cấp JLPT theo danh sách nguồn
 for (let i = 0; accepted.length - prev.length < N; i += BATCH) {
@@ -117,7 +117,7 @@ for (let i = 0; accepted.length - prev.length < N; i += BATCH) {
   if (!EXT && gemUsed() >= GEM_MAX) { poolStop = 'phần Gemini'; console.log(`ai-pool: đã dùng ${gemUsed()}/${GEM_MAX} lượt Gemini phần es → ghi lô (chừa hạn mức cho fr/ja)`); break; }
   const g = EXT ? { out: EXT.drafts, model: EXT.models.gen, fam: 'claude' } : await cut(patient(() => AI.gen({ mode: 'lxgen', items }, { chain: GEN_CHAIN }), 'soạn')); if (!g) { poolStop = 'soạn'; console.log('ai-pool: hết tuyến soạn sau khi chờ → dừng (lượt sau làm tiếp)'); break; }
   const draft = items.map(it => ({ it, e: g.out[it.k] })).filter(({ it, e }) => { if (!e || e.skip) { rejected.push({ form: it.form, why: e ? 'skip: ' + e.skip : 'không trả' }); return false; } return true; })
-    .map(({ it, e }) => ({ k: it.k, hint: it.hint, e: { ...pick(e, it.hint), rank: it.rank } }));
+    .map(({ it, e }) => ({ k: it.k, hint: it.hint, e: { ...pick(e, it.hint), rank: it.rank, ...(CEFR_TLS.has(TL) ? { cefr: cefrOfRank(it.rank) } : {}) } }));
   for (const it of items) tried.add(it.form.toLowerCase());
   for (let x = draft.length - 1; x >= 0; x--) if (seen.has(String(draft[x].e.word || '').toLowerCase())) { rejected.push({ form: draft[x].k, word: draft[x].e.word, why: ['trùng lemma'] }); draft.splice(x, 1); } // trước giám khảo: không tốn lượt
   // Chấm ĐỦ cổng (LanguageTool 0 lỗi → 2 giám khảo khác họ → dịch ngược → validate). null = ai-pool thiếu giám khảo (dừng lượt, không xuất mục chưa chấm).
@@ -156,7 +156,7 @@ for (let i = 0; accepted.length - prev.length < N; i += BATCH) {
   for (const x of r1.bad) if (!fixable.includes(x)) { rejected.push({ form: x.d.k, word: x.d.e.word, why: x.why }); if (x.why.some(w => /không trả/.test(w))) tried.delete(x.d.k.toLowerCase()); } // không trả = chưa chấm → lượt sau thử lại
   if (fixable.length) {
     const f = await cut(AI.gen({ mode: 'lxgen', sys: SYS.lxfix, items: fixable.map(x => ({ k: x.d.k, entry: x.d.e, problems: x.why, ...(x.bt ? { backTranslations: x.bt } : {}) })) }, { chain: GEN_CHAIN }));
-    const fixed = f ? fixable.map(x => { const e = f.out[x.d.k]; return e && !e.skip && e.word ? { k: x.d.k, e: { ...pick(e, x.d.hint), rank: x.d.e.rank } } : null; }).filter(Boolean) : [];
+    const fixed = f ? fixable.map(x => { const e = f.out[x.d.k]; return e && !e.skip && e.word ? { k: x.d.k, e: { ...pick(e, x.d.hint), rank: x.d.e.rank, ...(CEFR_TLS.has(TL) ? { cefr: cefrOfRank(x.d.e.rank) } : {}) } } : null; }).filter(Boolean) : [];
     if (f) fams.push(f.fam);
     const r2 = fixed.length ? await cut(patient(() => grade(fixed.map(x => ({ k: x.k, e: x.e, hint: fixable.find(y => y.d.k === x.k).d.hint }))), 'giám khảo bản sửa')) : { ok: [], bad: [] };
     take((r2 || { ok: [] }).ok, { fixed: f && f.model });

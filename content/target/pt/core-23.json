@@ -36,6 +36,7 @@
     "en": "The school hall is empty."
    },
    "rank": 2739,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -76,6 +77,7 @@
     "en": "The music has a fast rhythm."
    },
    "rank": 2992,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -116,6 +118,7 @@
     "en": "He is a good buddy."
    },
    "rank": 3114,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -133,7 +136,7 @@
    "word": "consulta",
    "pos": "n",
    "gender": "f",
-   "ipa": "kõˈsulta",
+   "ipa": "kõˈsuwtɐ",
    "gl": {
     "vi": "khám bệnh",
     "en": "consultation",
@@ -156,6 +159,7 @@
     "en": "I scheduled a doctor's appointment."
    },
    "rank": 4649,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -173,7 +177,7 @@
    "word": "quebra",
    "pos": "n",
    "gender": "f",
-   "ipa": "ˈkebɾa",
+   "ipa": "ˈkɛbɾɐ",
    "gl": {
     "vi": "vỡ",
     "en": "break",
@@ -196,6 +200,7 @@
     "en": "The breaking of the vase was accidental."
    },
    "rank": 4762,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -236,6 +241,7 @@
     "en": "He found a hideout in the forest."
    },
    "rank": 4838,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -254,7 +260,7 @@
    "word": "cirurgião",
    "pos": "n",
    "gender": "m",
-   "ipa": "siɾuʒiˈɐ̃w̃",
+   "ipa": "siɾuʁʒiˈɐ̃w̃",
    "gl": {
     "vi": "bác sĩ phẫu thuật",
     "en": "surgeon",
@@ -277,6 +283,7 @@
     "en": "The surgeon operated on the patient yesterday."
    },
    "rank": 4905,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -294,7 +301,7 @@
    "word": "bacon",
    "pos": "n",
    "gender": "m",
-   "ipa": "ˈbekɐ̃w̃",
+   "ipa": "ˈbejkõ",
    "gl": {
     "vi": "thịt xông khói",
     "en": "bacon",
@@ -317,6 +324,7 @@
     "en": "I like to eat bacon for breakfast."
    },
    "rank": 5046,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -334,7 +342,7 @@
    "word": "gordura",
    "pos": "n",
    "gender": "f",
-   "ipa": "ɡuɾˈduɾa",
+   "ipa": "ɡoʁˈduɾɐ",
    "gl": {
     "vi": "mỡ",
     "en": "fat",
@@ -357,6 +365,7 @@
     "en": "The cheese's fat is melting."
    },
    "rank": 5113,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -397,6 +406,7 @@
     "en": "The bird left the nest."
    },
    "rank": 5175,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -436,6 +446,7 @@
     "en": "I'm going to put the book on the table."
    },
    "rank": 5207,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -476,6 +487,7 @@
     "en": "There is a stain on your shirt."
    },
    "rank": 5225,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -493,7 +505,7 @@
   {
    "word": "inferior",
    "pos": "adj",
-   "ipa": "ĩfeˈʁiɔʁ",
+   "ipa": "ĩfeɾiˈoʁ",
    "gl": {
     "vi": "thấp hơn",
     "en": "lower",
@@ -516,6 +528,7 @@
     "en": "This price is lower than the other."
    },
    "rank": 5331,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -556,6 +569,7 @@
     "en": "He showed a lot of affection to the dog."
    },
    "rank": 5351,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -596,6 +610,7 @@
     "en": "The workshop closes at 6 p.m."
    },
    "rank": 5436,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -613,7 +628,7 @@
    "word": "greve",
    "pos": "n",
    "gender": "f",
-   "ipa": "ˈɡɾevi",
+   "ipa": "ˈɡɾɛvi",
    "gl": {
     "vi": "đợt đình công",
     "en": "strike",
@@ -636,6 +651,7 @@
     "en": "The workers went on strike yesterday."
    },
    "rank": 5454,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -652,7 +668,7 @@
   {
    "word": "simpático",
    "pos": "adj",
-   "ipa": "si̯mˈpatʃiku",
+   "ipa": "sĩˈpatʃiku",
    "gl": {
     "vi": "thân thiện",
     "en": "friendly",
@@ -675,6 +691,7 @@
     "en": "He is very friendly."
    },
    "rank": 5288,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -716,6 +733,7 @@
     "en": "The eagle flew high in the sky."
    },
    "rank": 5472,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -734,7 +752,7 @@
    "word": "dentista",
    "pos": "n",
    "gender": "mf",
-   "ipa": "dẽtʃiˈsta",
+   "ipa": "dẽˈtʃistɐ",
    "gl": {
     "vi": "nha sĩ răng",
     "en": "dentist",
@@ -757,6 +775,7 @@
     "en": "The dentist will arrive at eight o'clock."
    },
    "rank": 5528,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -797,6 +816,7 @@
     "en": "Concentration is important for studying."
    },
    "rank": 5624,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -837,6 +857,7 @@
     "en": "The fighter trains every day."
    },
    "rank": 5491,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -852,45 +873,36 @@
    }
   },
   {
-   "word": "vagabunda",
+   "word": "mochila",
    "pos": "n",
-   "gender": "f",
-   "ipa": "vagaˈbũda",
+   "ipa": "moˈʃilɐ",
    "gl": {
-    "vi": "đàn bà lang thang",
-    "en": "female vagabond",
-    "es": "vagabunda",
-    "pt": "vagabunda",
-    "fr": "vagabonde",
-    "de": "Vagabundin",
-    "id": "gadis pengembara",
-    "th": "หญิงเร่ร่อน",
-    "zh": "流浪女",
-    "ja": "放浪女",
-    "ko": "방랑녀",
-    "hi": "आवारा महिला",
-    "ar": "متشردة",
-    "ru": "бродяжка",
-    "tr": "serseri kadın"
+    "vi": "ba lô",
+    "en": "backpack",
+    "es": "mochila",
+    "pt": "mochila",
+    "fr": "sac à dos",
+    "de": "Rucksack",
+    "id": "ransel",
+    "th": "เป้สะพายหลัง",
+    "zh": "背包",
+    "ja": "リュックサック",
+    "ko": "배낭",
+    "hi": "बस्ता",
+    "ar": "حقيبة ظهر",
+    "ru": "рюкзак",
+    "tr": "sırt çantası"
    },
    "ex": {
-    "pt": "Ela é uma vagabunda que não trabalha.",
-    "en": "She is a vagabond who does not work."
+    "pt": "Coloquei os livros na mochila.",
+    "en": "I put the books in the backpack."
    },
    "rank": 5546,
+   "gender": "f",
+   "cefr": "B2",
    "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "fixed": "openai/gpt-oss-120b",
-    "spot": true
+    "gen": "claude-sonnet-5-5",
+    "replaced": "vagabunda"
    }
   },
   {
@@ -919,6 +931,7 @@
     "en": "We need to establish clear rules."
    },
    "rank": 5645,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -937,7 +950,7 @@
    "word": "quartel",
    "pos": "n",
    "gender": "m",
-   "ipa": "kwaʁˈtɛɫ",
+   "ipa": "kwaʁˈtɛw",
    "gl": {
     "vi": "trại quân",
     "en": "barracks",
@@ -960,6 +973,7 @@
     "en": "The soldier went to the barracks."
    },
    "rank": 5664,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1001,6 +1015,7 @@
     "en": "He received the dismissal yesterday."
    },
    "rank": 5683,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1019,7 +1034,7 @@
    "word": "envelope",
    "pos": "n",
    "gender": "m",
-   "ipa": "ẽˈvɛlɔpʃi",
+   "ipa": "ẽveˈlɔpi",
    "gl": {
     "vi": "phong bì",
     "en": "envelope",
@@ -1042,6 +1057,7 @@
     "en": "Put the letter in the envelope."
    },
    "rank": 5810,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1081,6 +1097,7 @@
     "en": "He stayed calm before the judge."
    },
    "rank": 5834,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1098,7 +1115,7 @@
    "word": "calcinha",
    "pos": "n",
    "gender": "f",
-   "ipa": "kɐlˈsiɲɐ",
+   "ipa": "kawˈsiɲɐ",
    "gl": {
     "vi": "quần lót",
     "en": "panties",
@@ -1121,6 +1138,7 @@
     "en": "She bought new panties."
    },
    "rank": 5908,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1138,7 +1156,7 @@
    "word": "escudo",
    "pos": "n",
    "gender": "m",
-   "ipa": "esˈkuðu",
+   "ipa": "esˈkudu",
    "gl": {
     "vi": "khiên",
     "en": "shield",
@@ -1161,6 +1179,7 @@
     "en": "The knight raised his shield."
    },
    "rank": 5926,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1178,7 +1197,7 @@
    "word": "hemorragia",
    "pos": "n",
    "gender": "f",
-   "ipa": "emeɾaˈʒiɐ",
+   "ipa": "emoʁaˈʒiɐ",
    "gl": {
     "vi": "chảy máu",
     "en": "hemorrhage",
@@ -1201,6 +1220,7 @@
     "en": "The hemorrhage was quickly controlled."
    },
    "rank": 5961,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1241,6 +1261,7 @@
     "en": "The frog jumped into the lake."
    },
    "rank": 5747,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1282,6 +1303,7 @@
     "en": "The outbound trip was smooth."
    },
    "rank": 6028,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -1322,6 +1344,7 @@
     "en": "The engine's power is high."
    },
    "rank": 6084,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -1362,6 +1385,7 @@
     "en": "The hill has a beautiful view."
    },
    "rank": 6122,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -1379,7 +1403,7 @@
   {
    "word": "falecido",
    "pos": "adj",
-   "ipa": "faleˈsedu",
+   "ipa": "faleˈsidu",
    "gl": {
     "vi": "người đã mất",
     "en": "deceased",
@@ -1402,6 +1426,7 @@
     "en": "The deceased grandfather was very beloved."
    },
    "rank": 6389,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1443,6 +1468,7 @@
     "en": "The doctor made the diagnosis quickly."
    },
    "rank": 6431,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1484,6 +1510,7 @@
     "en": "I need an eraser to erase the mistake."
    },
    "rank": 6448,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1525,6 +1552,7 @@
     "en": "He suffered a knee injury."
    },
    "rank": 6557,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1565,6 +1593,7 @@
     "en": "The bird has a long beak."
    },
    "rank": 6542,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1606,6 +1635,7 @@
     "en": "This word belongs to the category of verbs."
    },
    "rank": 6654,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1647,6 +1677,7 @@
     "en": "He kept the purchase receipt."
    },
    "rank": 6676,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

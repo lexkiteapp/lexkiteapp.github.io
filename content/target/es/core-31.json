@@ -37,6 +37,7 @@
     "en": "The court issued the sentence."
    },
    "rank": 2046,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -78,6 +79,7 @@
     "en": "They found the corpse in the forest."
    },
    "rank": 2090,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -119,6 +121,7 @@
     "en": "The rainy season starts in June."
    },
    "rank": 2095,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -160,6 +163,7 @@
     "en": "I bought a rose for my mother."
    },
    "rank": 2131,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -200,6 +204,7 @@
    },
    "exForm": "saca",
    "rank": 2138,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -242,6 +247,7 @@
     "en": "The birth register is at the town hall."
    },
    "rank": 2143,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

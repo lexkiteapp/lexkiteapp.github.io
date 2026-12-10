@@ -79,7 +79,10 @@ function deriveJa(e, hint) {
 const VCLASS = { ichidan: /[いきしちにひみりぎじびぴえけせてでねへめれげぜべぺ]る$/u, godan: /[うくぐすつぬぶむる]$/u, irregular: /^(する|くる)$|する$/u };
 
 // trường hợp lệ của một mục (mọi tl; trường riêng bị chặn theo bảng trong validate) – gen.mjs lấy đúng các trường này từ người soạn
-export const FIELDS = ['word', 'pos', 'gender', 'plural', 'h', 'kana', 'romaji', 'pitch', 'jlpt', 'vclass', 'aclass', 'pron', 'romaja', 'topik', 'conj', 'hanja', 'pronX', 'pinyin', 'ipa', 'emoji', 'img', 'gl', 'ex', 'exForm', 'rank', 'qa'];
+// cấp CEFR của từ lõi es/fr/pt suy từ hạng tần suất rank (không gõ tay)
+export const CEFR_TLS = new Set(['es', 'fr', 'pt']);
+export const cefrOfRank = r => r <= 800 ? 'A1' : r <= 1800 ? 'A2' : r <= 4000 ? 'B1' : r <= 8000 ? 'B2' : r <= 14000 ? 'C1' : 'C2';
+export const FIELDS = ['word', 'pos', 'gender', 'plural', 'unc', 'h', 'kana', 'romaji', 'pitch', 'jlpt', 'vclass', 'aclass', 'pron', 'romaja', 'topik', 'conj', 'hanja', 'pronX', 'pinyin', 'ipa', 'emoji', 'img', 'gl', 'ex', 'exForm', 'rank', 'cefr', 'qa'];
 /** Trường SINH từ chữ theo bảng (một quy ước, không tin người soạn): hangul (ko) → pron/romaja/ipa bằng ko-hangul.mjs (giữ pronX hợp lệ của người soạn).
  *  Giá trị người soạn lệch → qa.<trường>Ai (gắn cờ, giám khảo/soát tay xem). Trả mục mới; chữ không hợp lệ → giữ nguyên để validate() báo lỗi. */
 export function derive(e, tl) {
@@ -113,7 +116,9 @@ export function validate(deck, o = {}) {
     else if (w.pos === 'n' && !(R.genders || ['m', 'f', 'mf']).includes(w.gender)) bad(`danh từ thiếu giống (gender ${(R.genders || ['m', 'f', 'mf']).join('/')})`);
     if (w.pos !== 'n' && w.gender !== undefined) bad('gender chỉ cho danh từ');
     // số nhiều (bảng TL_RULES): bắt buộc cho danh từ, chỉ cho danh từ
-    if (R.plural && w.pos === 'n' && !/^\p{L}[\p{L}' -]*$/u.test(w.plural || '')) bad('danh từ thiếu số nhiều (plural)');
+    if (CEFR_TLS.has(deck.tl) && (w.rank !== undefined || w.cefr !== undefined) && w.cefr !== cefrOfRank(w.rank)) bad('cefr phải suy từ rank: ' + cefrOfRank(w.rank));
+    if (w.unc !== undefined && (w.unc !== true || w.pos !== 'n' || w.plural !== undefined)) bad('unc (không đếm được) chỉ cho danh từ và không kèm plural');
+    if (R.plural && w.pos === 'n' && !w.unc && !/^\p{L}[\p{L}' -]*$/u.test(w.plural || '')) bad('danh từ thiếu số nhiều (plural)');
     if (w.pos !== 'n' && w.plural !== undefined) bad('plural chỉ cho danh từ');
     // h muet / h aspiré (fr): từ mở đầu bằng h phải có cờ; từ khác không được có
     if (w.h !== undefined && !['muet', 'aspire'].includes(w.h)) bad('h phải là muet|aspire');

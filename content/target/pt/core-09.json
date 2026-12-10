@@ -35,6 +35,7 @@
     "en": "The minimum temperature today is 15 degrees."
    },
    "rank": 3137,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -51,7 +52,7 @@
   {
    "word": "anterior",
    "pos": "adj",
-   "ipa": "ɐ̃tɨˈɾioʁ",
+   "ipa": "ɐ̃teɾiˈoʁ",
    "gl": {
     "vi": "trước",
     "en": "previous",
@@ -74,6 +75,7 @@
     "en": "The previous page is blank."
    },
    "rank": 3212,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -114,6 +116,7 @@
     "en": "The result was negative."
    },
    "rank": 3252,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -130,7 +133,7 @@
   {
    "word": "comercial",
    "pos": "adj",
-   "ipa": "komeɾˈsjal",
+   "ipa": "komeʁsiˈaw",
    "gl": {
     "vi": "thương mại",
     "en": "commercial",
@@ -153,6 +156,7 @@
     "en": "He works in a commercial company."
    },
    "rank": 3494,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -169,7 +173,7 @@
   {
    "word": "julgar",
    "pos": "v",
-   "ipa": "ʒuˈɡaʁ",
+   "ipa": "ʒuwˈɡaʁ",
    "gl": {
     "vi": "phán xét",
     "en": "to judge",
@@ -192,6 +196,7 @@
     "en": "We should not judge people."
    },
    "rank": 3868,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -208,7 +213,7 @@
   {
    "word": "experimentar",
    "pos": "v",
-   "ipa": "eʃpeɾiˈmẽtaʁ",
+   "ipa": "espeɾimẽˈtaʁ",
    "gl": {
     "vi": "thử",
     "en": "to try",
@@ -231,6 +236,7 @@
     "en": "I want to try the typical dish."
    },
    "rank": 3335,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -271,6 +277,7 @@
     "en": "We need to equip the team with new computers."
    },
    "rank": 4589,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -287,7 +294,7 @@
   {
    "word": "global",
    "pos": "adj",
-   "ipa": "ɡloˈβaw",
+   "ipa": "ɡloˈbaw",
    "gl": {
     "vi": "toàn cầu",
     "en": "global",
@@ -310,6 +317,7 @@
     "en": "The global crisis affects all countries."
    },
    "rank": 4705,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -349,6 +357,7 @@
     "en": "He has a private car."
    },
    "rank": 4721,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -388,6 +397,7 @@
     "en": "He did an extraordinary work."
    },
    "rank": 4738,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -427,6 +437,7 @@
     "en": "He is a very sought man."
    },
    "rank": 4784,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -467,6 +478,7 @@
    },
    "exForm": "ousa",
    "rank": 4824,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -508,6 +520,7 @@
    },
    "exForm": "ameaçou",
    "rank": 4833,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -525,7 +538,7 @@
   {
    "word": "abandonado",
    "pos": "adj",
-   "ipa": "abanɔˈnadu",
+   "ipa": "abɐ̃doˈnadu",
    "gl": {
     "vi": "bị bỏ rơi",
     "en": "abandoned",
@@ -548,6 +561,7 @@
     "en": "The building is abandoned."
    },
    "rank": 4858,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -565,7 +579,7 @@
   {
    "word": "elétrico",
    "pos": "adj",
-   "ipa": "eˈleʁtʃiku",
+   "ipa": "eˈlɛtɾiku",
    "gl": {
     "vi": "điện",
     "en": "electric",
@@ -588,6 +602,7 @@
     "en": "The car is electric."
    },
    "rank": 4866,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -628,6 +643,7 @@
     "en": "He is male."
    },
    "rank": 4935,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -667,6 +683,7 @@
     "en": "He is generous with his friends."
    },
    "rank": 4964,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -683,7 +700,7 @@
   {
    "word": "amigável",
    "pos": "adj",
-   "ipa": "amiˈɡavel",
+   "ipa": "amiˈɡavew",
    "gl": {
     "vi": "thân thiện",
     "en": "friendly",
@@ -706,6 +723,7 @@
     "en": "He has a friendly smile."
    },
    "rank": 5069,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -745,6 +763,7 @@
     "en": "It is necessary to remove the book's cover."
    },
    "rank": 5028,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -786,6 +805,7 @@
     "en": "He is used to waking up early."
    },
    "rank": 5145,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
