@@ -4,6 +4,7 @@
 //  2) 7 ngày mở 1500 file khác nhau (đồng thời) → cache runtime ≤ RT_MAX, khung SHELL không bao giờ bị đẩy ra
 //  3) LRU thật: file vừa dùng lại (trúng cache) sống sót, file cũ nhất không dùng bị xóa; âm thanh + ảnh từ vựng cũng LRU, đúng trần
 //  4) không cất phản hồi lỗi (404) vào cache
+//  5) từ điển giao diện js/i18n/<ngôn ngữ>.js: không cài sẵn trong SHELL (D12-2, người dùng vi không tải), nạp 1 lần → ghim, LRU không đẩy ra (offline ≠ vi)
 import fs from 'node:fs';
 import vm from 'node:vm';
 
@@ -14,6 +15,9 @@ const num = k => +(new RegExp(k + ' = (\\d+)').exec(SW) || [])[1];
 const RT_MAX = num('RT_MAX'), AUDIO_MAX = num('AUDIO_MAX'), VIMG_MAX = num('VIMG_MAX');
 const CUR = (/const CACHE = '([^']+)'/.exec(SW) || [])[1];
 const SHELL = JSON.parse((/const SHELL = (\[[^\]]+\])/.exec(SW) || [])[1].replace(/'/g, '"'));
+ok(!SHELL.some(u => /^\/js\/i18n\//.test(u)), 'SHELL không cài sẵn từ điển giao diện js/i18n/* (chỉ máy ≠ vi tải – D12-2)');
+const I18 = fs.readFileSync('web/js/i18n.js', 'utf8');
+ok(/sw\.addEventListener\('controllerchange', \(\) => files\.forEach\(f => fetch\(f\)/.test(I18) && /files = \['js\/i18n\/en\.js'/.test(I18), 'i18n.js: lần mở đầu (chưa có SW) nạp lại file ngôn ngữ qua SW vừa nắm trang → vào cache');
 ok(RT_MAX > SHELL.length && RT_MAX <= 600 && AUDIO_MAX <= 2000 && VIMG_MAX <= 800, `trần: runtime ${RT_MAX} mục (> khung ${SHELL.length}), âm thanh ${AUDIO_MAX}, ảnh ${VIMG_MAX} (chỉ siết)`);
 
 const tick = () => new Promise(r => setImmediate(r));
@@ -58,6 +62,8 @@ function boot(seed = {}) {
 
 { // 2) + 3) 7 ngày học: 1500 file runtime khác nhau, mở đồng thời từng loạt; 1 file dùng mỗi ngày
   const S = boot(); await S.fire('install'); await S.fire('activate');
+  const LANGF = ['/js/i18n/en.js', '/js/i18n/fr.js']; for (const u of LANGF) await S.get(u); await S.settle();
+  ok(LANGF.every(u => S.has(CUR, u)), 'từ điển giao diện (en + fr) vào cache runtime khi nạp');
   const daily = '/h/js/lesson.0123456789.js';
   const kinds = i => [`/h/js/m${i}.abcdef0123.js`, `/img/p${i}.webp`, `/cpack/c${i}.0123456789.js`, `/css/x${i}.css`][i % 4];
   let i = 0;
@@ -66,10 +72,11 @@ function boot(seed = {}) {
     const batch = []; for (let j = 0; j < 215; j++) batch.push(S.get(kinds(i++))); // mở app: hàng chục request cùng lúc
     await Promise.all(batch); await S.settle();
   }
-  const n = S.n(CUR), rt = n - SHELL.length;
+  const n = S.n(CUR), rt = n - SHELL.length - LANGF.length;
   ok(rt <= RT_MAX, `7 ngày, ${i} file runtime → cache runtime ${rt} mục ≤ trần ${RT_MAX} (trước: không trần)`);
   ok(rt >= RT_MAX - 5, `trần dùng hết (${rt}) – không xóa thừa`);
   ok(SHELL.every(u => S.has(CUR, u)), 'khung SHELL không bao giờ bị đẩy ra (app vẫn mở offline)');
+  ok(LANGF.every(u => S.has(CUR, u)), `từ điển giao diện được ghim: sau ${i} file runtime vẫn còn (giao diện ≠ vi mở offline)`);
   ok(S.has(CUR, daily), 'LRU: file dùng mỗi ngày (trúng cache) vẫn còn dù đã ghi > trần file mới sau nó');
   ok(!S.has(CUR, kinds(0)) && S.has(CUR, kinds(i - 1)), 'LRU: file cũ nhất không dùng lại bị xóa, file mới nhất còn');
   const before = S.net.n; await S.get(daily); ok(S.net.n === before, 'file còn trong cache → không gọi mạng');

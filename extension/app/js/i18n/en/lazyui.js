@@ -1140,4 +1140,6 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
   "Chỉnh ngay": "Adjust now",
   // ← en/hubs.js
   'Xem cả {n} bộ': 'See all {n} sets',
+"Học từ siêu tốc": "Turbo words",
+"10 từ: xem ảnh, nghe, nói, chọn tranh": "10 words: see the picture, listen, say it, pick it",
 }); })(typeof self !== 'undefined' ? self : this);

@@ -2,7 +2,13 @@
 (function () {
   const App = window.App, { state, routes } = App, view = App.view;
   const row = (href, title, sub) => ({ href, t: title, s: sub }), pill = (href, title) => ({ href, t: title });
-  routes.vocab = function () {
+  // ⚡ Học từ siêu tốc (#/vocab?fast=1, cpack/turbo): cfg turbo='0' tắt khẩn · lk.turbo / ?turbo=0|1 ép máy
+  const turboOn = () => { try { const q = /[?&]turbo=([01])\b/.exec(location.search + location.hash); if (q) localStorage.setItem('lk.turbo', q[1]); const f = localStorage.getItem('lk.turbo'); if (f === '1' || f === '0') return f === '1'; const c = JSON.parse(localStorage.getItem('lk.cfg') || '{}'); return String(c && c.v && c.v.turbo) !== '0'; } catch (e) { return true; } };
+  routes.vocab = function (arg, query) {
+    if (turboOn() && query && query.get && query.get('fast')) {
+      const tok = App.routeToken();
+      return ['words', 'voice', 'vimg', 'turbo'].reduce((p, k) => p.then(() => App.need(k)), Promise.resolve()).then(() => (App.routeStale(tok) ? null : window.Turbo.run())).catch(() => { if (!App.routeStale(tok)) location.hash = '#/vocab'; });
+    }
     const { total } = Core.Cards.dueCount(state.cards, state.settings, state.stats);
     const deck = Object.values(state.cards), mastered = deck.filter(c => c.srs && c.srs.interval >= 21).length;
     const lib = '#/library' + (App.exam() === 'toeic' ? '?g=toeic' : '');
@@ -17,6 +23,10 @@
     }, null);
     document.body.classList.remove('st', 'v2on'); // ST2.mount bật st + v2on (ẩn thanh trên chung < 1024 px, #view mất lề): tab này dùng thanh trên, #bnav và lề #view chung như Kỹ năng/Thi
     const f = root.querySelector('[data-vh=search]'), q = root.querySelector('[data-vh=q]');
+    // ⚡ thẻ lối vào ngay DƯỚI thẻ ôn (thấy được ở màn đầu): tìm khối chứa nút ôn, là con trực tiếp cùng cấp ô tra từ
+    const box = f.parentElement; let due = box && turboOn() ? root.querySelector(`a[href^="#/review"]`) : null;
+    while (due && due.parentElement !== box) due = due.parentElement;
+    if (due) due.insertAdjacentHTML('afterend', `<a class="btn" data-turbo-entry href="#/vocab?fast=1" style="display:flex;flex-direction:column;gap:2px;white-space:normal;text-align:center;min-height:56px;width:100%;margin:0 0 24px"><b>${UI.icon('zap')} ${t('Học từ siêu tốc')}</b><span class="small muted">${t('10 từ: xem ảnh, nghe, nói, chọn tranh')}</span></a>`);
     // Bàn phím ảo: đưa ô nhập lên vùng nhìn thấy sau khi bàn phím mở xong
     q.addEventListener('focus', () => setTimeout(() => q.scrollIntoView({ block: 'center', behavior: 'smooth' }), 300));
     f.addEventListener('submit', e => { e.preventDefault(); const w = q.value.trim(); location.hash = '#/dict' + (w ? '/' + encodeURIComponent(w) : ''); });

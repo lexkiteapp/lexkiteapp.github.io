@@ -93,12 +93,17 @@ async function measure(page, modal) {
 // UIA_ALL=cases (input "all" của workflow) → CHỈ chụp các ca này (vài giây), bỏ lượt toàn app.
 // ko 읽기 TOPIK II đề 1 (korean-reading.md, #3412): kiểm xuống dòng/cỡ chữ Hàn của đoạn văn trong khung cuộn, 390px.
 const CASES = EXT ? [] : [{ name: 'ko-doc-TOPIK2-e1', tl: 'ko', hash: '#/practice/kox?lv=TOPIK2&e=1&p=dk', wait: '#lsnBub p[lang="ko"]', vp: { width: 390, height: 844, isMobile: true, hasTouch: true } }];
+// Màn học → Stitch (#3700+): trước = cờ ux1 tắt (khung cũ), sau = ux1 bật (Stitch) · 390 + 1280 · sáng/tối. ls = localStorage ghim trước khi tải.
+const VP_M = { width: 390, height: 844, isMobile: true, hasTouch: true }, VP_D = { width: 1280, height: 800, isMobile: false, hasTouch: false };
+if (!EXT) for (const [nm, hash, wait] of [['verb-went', '#/verb/went', '#vbW'], ['verb', '#/verb', '#vbQ']]) for (const [st, ux1] of [['before', '0'], ['after', '1']]) for (const vp of [VP_M, VP_D])
+  CASES.push({ name: `${nm}-${st}`, hash, wait: ux1 === '1' ? '[data-vb2] ' + wait : wait, vp, ls: { 'lk.ux1': ux1 } });
 const browser = await chromium.launch();
 fs.mkdirSync(`${OUT}/cases`, { recursive: true });
 for (const c of CASES) for (const scheme of ['light', 'dark']) {
   const ctx = await browser.newContext({ viewport: { width: c.vp.width, height: c.vp.height }, isMobile: c.vp.isMobile, hasTouch: c.vp.hasTouch, colorScheme: scheme, locale: LANG, reducedMotion: 'reduce' });
   await noProd(ctx);
-  await ctx.addInitScript(tl => { try { localStorage.setItem('lk.' + tl, '1'); localStorage.setItem('lk.tl', tl); } catch (e) { /* riêng tư */ } }, c.tl); // bật + chọn ngôn ngữ đích như người học beta
+  if (c.tl) await ctx.addInitScript(tl => { try { localStorage.setItem('lk.' + tl, '1'); localStorage.setItem('lk.tl', tl); } catch (e) { /* riêng tư */ } }, c.tl); // bật + chọn ngôn ngữ đích như người học beta
+  if (c.ls) await ctx.addInitScript(ls => { try { for (const [k, v] of Object.entries(ls)) localStorage.setItem(k, v); } catch (e) { /* riêng tư */ } }, c.ls);
   const page = await ctx.newPage(), errs = [], name = `${c.name}@${c.vp.width}`;
   page.on('pageerror', e => errs.push(String(e.message).slice(0, 100)));
   page.on('console', m => { if (m.type() === 'error' && !OFFLINE_RE.test(m.text())) errs.push('console: ' + m.text().slice(0, 100)); });
