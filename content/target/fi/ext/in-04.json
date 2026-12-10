@@ -1,0 +1,7266 @@
+{
+ "items": [
+  {
+   "k": "tee",
+   "form": "tee",
+   "rank": 142,
+   "seenAs": "teet"
+  },
+  {
+   "k": "tuli",
+   "form": "tuli",
+   "rank": 177
+  },
+  {
+   "k": "kota",
+   "form": "kota",
+   "rank": 183,
+   "seenAs": "kotiin"
+  },
+  {
+   "k": "muuttaa",
+   "form": "muuttaa",
+   "rank": 185,
+   "seenAs": "muuta"
+  },
+  {
+   "k": "vuosi",
+   "form": "vuosi",
+   "rank": 188,
+   "seenAs": "vuotta"
+  },
+  {
+   "k": "jotka",
+   "form": "jotka",
+   "rank": 198
+  },
+  {
+   "k": "tähän",
+   "form": "tähän",
+   "rank": 203
+  },
+  {
+   "k": "oleva",
+   "form": "oleva",
+   "rank": 230,
+   "seenAs": "olevan"
+  },
+  {
+   "k": "sano",
+   "form": "sano",
+   "rank": 247
+  },
+  {
+   "k": "ajan",
+   "form": "ajan",
+   "rank": 265
+  },
+  {
+   "k": "tuota",
+   "form": "tuota",
+   "rank": 299
+  },
+  {
+   "k": "mikin",
+   "form": "mikin",
+   "rank": 328,
+   "seenAs": "minäkin"
+  },
+  {
+   "k": "etten",
+   "form": "etten",
+   "rank": 330
+  },
+  {
+   "k": "silti",
+   "form": "silti",
+   "rank": 333
+  },
+  {
+   "k": "viedä",
+   "form": "viedä",
+   "rank": 336,
+   "seenAs": "vie"
+  },
+  {
+   "k": "jota",
+   "form": "jota",
+   "rank": 337
+  },
+  {
+   "k": "osa",
+   "form": "osa",
+   "rank": 338,
+   "seenAs": "osaa"
+  },
+  {
+   "k": "viime",
+   "form": "viime",
+   "rank": 339
+  },
+  {
+   "k": "alas",
+   "form": "alas",
+   "rank": 340
+  },
+  {
+   "k": "paikka",
+   "form": "paikka",
+   "rank": 341
+  },
+  {
+   "k": "tein",
+   "form": "tein",
+   "rank": 342
+  },
+  {
+   "k": "kuulua",
+   "form": "kuulua",
+   "rank": 343,
+   "seenAs": "kuuluu"
+  },
+  {
+   "k": "ketään",
+   "form": "ketään",
+   "rank": 347
+  },
+  {
+   "k": "ajatella",
+   "form": "ajatella",
+   "rank": 348,
+   "seenAs": "ajattelin"
+  },
+  {
+   "k": "ylös",
+   "form": "ylös",
+   "rank": 349
+  },
+  {
+   "k": "okei",
+   "form": "okei",
+   "rank": 350
+  },
+  {
+   "k": "alkaa",
+   "form": "alkaa",
+   "rank": 352
+  },
+  {
+   "k": "ymmärtää",
+   "form": "ymmärtää",
+   "rank": 354,
+   "seenAs": "ymmärrän"
+  },
+  {
+   "k": "hetki",
+   "form": "hetki",
+   "rank": 355
+  },
+  {
+   "k": "ohi",
+   "form": "ohi",
+   "rank": 356
+  },
+  {
+   "k": "sama",
+   "form": "sama",
+   "rank": 358
+  },
+  {
+   "k": "hieman",
+   "form": "hieman",
+   "rank": 359
+  },
+  {
+   "k": "yli",
+   "form": "yli",
+   "rank": 360
+  },
+  {
+   "k": "muistaa",
+   "form": "muistaa",
+   "rank": 361,
+   "seenAs": "muista"
+  },
+  {
+   "k": "yrittää",
+   "form": "yrittää",
+   "rank": 362,
+   "seenAs": "yritän"
+  },
+  {
+   "k": "kuunnella",
+   "form": "kuunnella",
+   "rank": 363,
+   "seenAs": "kuuntele"
+  },
+  {
+   "k": "sir",
+   "form": "sir",
+   "rank": 365
+  },
+  {
+   "k": "oikea",
+   "form": "oikea",
+   "rank": 368
+  },
+  {
+   "k": "riittää",
+   "form": "riittää",
+   "rank": 369
+  },
+  {
+   "k": "neiti",
+   "form": "neiti",
+   "rank": 377
+  },
+  {
+   "k": "toivottavasti",
+   "form": "toivottavasti",
+   "rank": 379
+  },
+  {
+   "k": "tarkoittaa",
+   "form": "tarkoittaa",
+   "rank": 380
+  },
+  {
+   "k": "vanha",
+   "form": "vanha",
+   "rank": 381
+  },
+  {
+   "k": "kuolla",
+   "form": "kuolla",
+   "rank": 382,
+   "seenAs": "kuoli"
+  },
+  {
+   "k": "poissa",
+   "form": "poissa",
+   "rank": 383
+  },
+  {
+   "k": "läpi",
+   "form": "läpi",
+   "rank": 384
+  },
+  {
+   "k": "voinen",
+   "form": "voinen",
+   "rank": 385,
+   "seenAs": "voisin"
+  },
+  {
+   "k": "muuten",
+   "form": "muuten",
+   "rank": 386
+  },
+  {
+   "k": "soittaa",
+   "form": "soittaa",
+   "rank": 387
+  },
+  {
+   "k": "pyytää",
+   "form": "pyytää",
+   "rank": 392,
+   "seenAs": "pyydän"
+  },
+  {
+   "k": "nopeasti",
+   "form": "nopeasti",
+   "rank": 395
+  },
+  {
+   "k": "oikeasti",
+   "form": "oikeasti",
+   "rank": 396
+  },
+  {
+   "k": "täysin",
+   "form": "täysin",
+   "rank": 399
+  },
+  {
+   "k": "nimi",
+   "form": "nimi",
+   "rank": 400
+  },
+  {
+   "k": "kunnes",
+   "form": "kunnes",
+   "rank": 401
+  },
+  {
+   "k": "löytää",
+   "form": "löytää",
+   "rank": 403
+  },
+  {
+   "k": "vasta",
+   "form": "vasta",
+   "rank": 404
+  },
+  {
+   "k": "tarpeeksi",
+   "form": "tarpeeksi",
+   "rank": 405
+  },
+  {
+   "k": "työ",
+   "form": "työ",
+   "rank": 407,
+   "seenAs": "töitä"
+  },
+  {
+   "k": "käyttää",
+   "form": "käyttää",
+   "rank": 409
+  },
+  {
+   "k": "poliisi",
+   "form": "poliisi",
+   "rank": 410
+  },
+  {
+   "k": "asti",
+   "form": "asti",
+   "rank": 411
+  },
+  {
+   "k": "viisi",
+   "form": "viisi",
+   "rank": 413
+  },
+  {
+   "k": "ettet",
+   "form": "ettet",
+   "rank": 414
+  },
+  {
+   "k": "irti",
+   "form": "irti",
+   "rank": 415
+  },
+  {
+   "k": "kohta",
+   "form": "kohta",
+   "rank": 416
+  },
+  {
+   "k": "kuulostaa",
+   "form": "kuulostaa",
+   "rank": 417
+  },
+  {
+   "k": "kuitenkin",
+   "form": "kuitenkin",
+   "rank": 419
+  },
+  {
+   "k": "tahansa",
+   "form": "tahansa",
+   "rank": 420
+  },
+  {
+   "k": "kiltti",
+   "form": "kiltti",
+   "rank": 422
+  },
+  {
+   "k": "tulo",
+   "form": "tulo",
+   "rank": 424,
+   "seenAs": "tulossa"
+  },
+  {
+   "k": "kiva",
+   "form": "kiva",
+   "rank": 427
+  },
+  {
+   "k": "ainakin",
+   "form": "ainakin",
+   "rank": 428
+  },
+  {
+   "k": "hiljaa",
+   "form": "hiljaa",
+   "rank": 430
+  },
+  {
+   "k": "mukana",
+   "form": "mukana",
+   "rank": 431
+  },
+  {
+   "k": "eli",
+   "form": "eli",
+   "rank": 432
+  },
+  {
+   "k": "sellainen",
+   "form": "sellainen",
+   "rank": 433,
+   "seenAs": "sellaista"
+  },
+  {
+   "k": "pakko",
+   "form": "pakko",
+   "rank": 435
+  },
+  {
+   "k": "ensimmäinen",
+   "form": "ensimmäinen",
+   "rank": 436
+  },
+  {
+   "k": "eilen",
+   "form": "eilen",
+   "rank": 437
+  },
+  {
+   "k": "neljä",
+   "form": "neljä",
+   "rank": 438
+  },
+  {
+   "k": "kaunis",
+   "form": "kaunis",
+   "rank": 440
+  },
+  {
+   "k": "pysyä",
+   "form": "pysyä",
+   "rank": 441,
+   "seenAs": "pysy"
+  },
+  {
+   "k": "kello",
+   "form": "kello",
+   "rank": 442
+  },
+  {
+   "k": "liikaa",
+   "form": "liikaa",
+   "rank": 443
+  },
+  {
+   "k": "kuulla",
+   "form": "kuulla",
+   "rank": 444,
+   "seenAs": "kuulin"
+  },
+  {
+   "k": "tuntea",
+   "form": "tuntea",
+   "rank": 445,
+   "seenAs": "tunnen"
+  },
+  {
+   "k": "senkin",
+   "form": "senkin",
+   "rank": 446
+  },
+  {
+   "k": "mieli",
+   "form": "mieli",
+   "rank": 447,
+   "seenAs": "mieltä"
+  },
+  {
+   "k": "varten",
+   "form": "varten",
+   "rank": 448
+  },
+  {
+   "k": "mukava",
+   "form": "mukava",
+   "rank": 450
+  },
+  {
+   "k": "dollari",
+   "form": "dollari",
+   "rank": 452,
+   "seenAs": "dollaria"
+  },
+  {
+   "k": "hitto",
+   "form": "hitto",
+   "rank": 453
+  },
+  {
+   "k": "kerto",
+   "form": "kerto",
+   "rank": 455,
+   "seenAs": "kerron"
+  },
+  {
+   "k": "kotona",
+   "form": "kotona",
+   "rank": 456
+  },
+  {
+   "k": "niistää",
+   "form": "niistää",
+   "rank": 459,
+   "seenAs": "niistä"
+  },
+  {
+   "k": "melkein",
+   "form": "melkein",
+   "rank": 460
+  },
+  {
+   "k": "näkyä",
+   "form": "näkyä",
+   "rank": 462,
+   "seenAs": "näytä"
+  },
+  {
+   "k": "meistää",
+   "form": "meistää",
+   "rank": 465,
+   "seenAs": "meistä"
+  },
+  {
+   "k": "tunne",
+   "form": "tunne",
+   "rank": 468
+  }
+ ],
+ "drafts": {
+  "tee": {
+   "word": "tehdä",
+   "pos": "v",
+   "ipa": "ˈtehdæ",
+   "gl": {
+    "vi": "làm",
+    "en": "to do, to make",
+    "es": "hacer",
+    "pt": "fazer",
+    "fr": "faire",
+    "de": "machen, tun",
+    "id": "melakukan, membuat",
+    "th": "ทำ",
+    "zh": "做",
+    "ja": "する",
+    "ko": "하다",
+    "hi": "करना",
+    "ar": "يفعل، يصنع",
+    "ru": "делать",
+    "tr": "yapmak"
+   },
+   "ex": {
+    "fi": "Tee läksyt nyt.",
+    "en": "Do your homework now."
+   },
+   "exForm": "Tee"
+  },
+  "tuli": {
+   "word": "tulla",
+   "pos": "v",
+   "ipa": "ˈtulːɑ",
+   "gl": {
+    "vi": "đến",
+    "en": "to come",
+    "es": "venir",
+    "pt": "vir",
+    "fr": "venir",
+    "de": "kommen",
+    "id": "datang",
+    "th": "มา",
+    "zh": "来",
+    "ja": "来る",
+    "ko": "오다",
+    "hi": "आना",
+    "ar": "يأتي",
+    "ru": "приходить",
+    "tr": "gelmek"
+   },
+   "ex": {
+    "fi": "Bussi tuli myöhässä.",
+    "en": "The bus came late."
+   },
+   "exForm": "tuli"
+  },
+  "kota": {
+   "word": "koti",
+   "pos": "n",
+   "plural": "kodit",
+   "ipa": "ˈkoti",
+   "gl": {
+    "vi": "nhà, tổ ấm",
+    "en": "home",
+    "es": "hogar, casa",
+    "pt": "lar, casa",
+    "fr": "foyer, maison",
+    "de": "Zuhause, Heim",
+    "id": "rumah",
+    "th": "บ้าน",
+    "zh": "家",
+    "ja": "家, 自宅",
+    "ko": "집",
+    "hi": "घर",
+    "ar": "بيت",
+    "ru": "дом",
+    "tr": "ev, yuva"
+   },
+   "ex": {
+    "fi": "Menen kotiin.",
+    "en": "I am going home."
+   },
+   "exForm": "kotiin"
+  },
+  "muuttaa": {
+   "word": "muuttaa",
+   "pos": "v",
+   "ipa": "ˈmuːtːɑː",
+   "gl": {
+    "vi": "chuyển nhà",
+    "en": "to move (house)",
+    "es": "mudarse",
+    "pt": "mudar-se",
+    "fr": "déménager",
+    "de": "umziehen",
+    "id": "pindah rumah",
+    "th": "ย้ายบ้าน",
+    "zh": "搬家",
+    "ja": "引っ越す",
+    "ko": "이사하다",
+    "hi": "घर बदलना",
+    "ar": "ينتقل (للسكن)",
+    "ru": "переезжать",
+    "tr": "taşınmak"
+   },
+   "ex": {
+    "fi": "Me muutamme Helsinkiin.",
+    "en": "We are moving to Helsinki."
+   },
+   "exForm": "muutamme"
+  },
+  "vuosi": {
+   "word": "vuosi",
+   "pos": "n",
+   "plural": "vuodet",
+   "ipa": "ˈʋuosi",
+   "gl": {
+    "vi": "năm",
+    "en": "year",
+    "es": "año",
+    "pt": "ano",
+    "fr": "année, an",
+    "de": "Jahr",
+    "id": "tahun",
+    "th": "ปี",
+    "zh": "年",
+    "ja": "年",
+    "ko": "해, 년",
+    "hi": "साल",
+    "ar": "سنة",
+    "ru": "год",
+    "tr": "yıl"
+   },
+   "ex": {
+    "fi": "Olen asunut täällä vuoden.",
+    "en": "I have lived here for a year."
+   },
+   "exForm": "vuoden"
+  },
+  "jotka": {
+   "word": "joka",
+   "pos": "pron",
+   "ipa": "ˈjokɑ",
+   "gl": {
+    "vi": "người mà, cái mà",
+    "en": "who, which, that",
+    "es": "que, quien",
+    "pt": "que, quem",
+    "fr": "qui",
+    "de": "der, die, das",
+    "id": "yang",
+    "th": "ที่, ซึ่ง",
+    "zh": "…的（关系代词）",
+    "ja": "～する(人・もの)（関係代名詞）",
+    "ko": "~하는(관계대명사)",
+    "hi": "जो",
+    "ar": "الذي",
+    "ru": "который",
+    "tr": "ki o, -en"
+   },
+   "ex": {
+    "fi": "Lapset, jotka leikkivät pihalla, ovat iloisia.",
+    "en": "The children who are playing in the yard are happy."
+   },
+   "exForm": "jotka"
+  },
+  "tähän": {
+   "word": "tämä",
+   "pos": "pron",
+   "ipa": "ˈtæmæ",
+   "gl": {
+    "vi": "này, cái này",
+    "en": "this",
+    "es": "este, esto",
+    "pt": "este, isto",
+    "fr": "ce, ceci",
+    "de": "dieser, dies",
+    "id": "ini",
+    "th": "นี้",
+    "zh": "这, 这个",
+    "ja": "これ, この",
+    "ko": "이, 이것",
+    "hi": "यह",
+    "ar": "هذا",
+    "ru": "этот",
+    "tr": "bu"
+   },
+   "ex": {
+    "fi": "Istu tähän.",
+    "en": "Sit here."
+   },
+   "exForm": "tähän"
+  },
+  "oleva": {
+   "word": "oleva",
+   "pos": "adj",
+   "ipa": "ˈoleʋɑ",
+   "gl": {
+    "vi": "đang ở, hiện có",
+    "en": "being, located",
+    "es": "que está, existente",
+    "pt": "que está, existente",
+    "fr": "qui est, existant",
+    "de": "befindlich, seiend",
+    "id": "yang berada, yang ada",
+    "th": "ที่อยู่, ที่มีอยู่",
+    "zh": "处于…的, 现有的",
+    "ja": "～にある",
+    "ko": "~에 있는",
+    "hi": "स्थित, मौजूद",
+    "ar": "الموجود",
+    "ru": "находящийся, имеющийся",
+    "tr": "bulunan, mevcut"
+   },
+   "ex": {
+    "fi": "Pöydällä oleva kirja on minun.",
+    "en": "The book that is on the table is mine."
+   }
+  },
+  "sano": {
+   "word": "sanoa",
+   "pos": "v",
+   "ipa": "ˈsɑnoɑ",
+   "gl": {
+    "vi": "nói",
+    "en": "to say",
+    "es": "decir",
+    "pt": "dizer",
+    "fr": "dire",
+    "de": "sagen",
+    "id": "mengatakan",
+    "th": "พูด, บอก",
+    "zh": "说",
+    "ja": "言う",
+    "ko": "말하다",
+    "hi": "कहना",
+    "ar": "يقول",
+    "ru": "сказать",
+    "tr": "söylemek"
+   },
+   "ex": {
+    "fi": "Sano se uudestaan.",
+    "en": "Say it again."
+   },
+   "exForm": "Sano"
+  },
+  "ajan": {
+   "word": "aika",
+   "pos": "n",
+   "plural": "ajat",
+   "ipa": "ˈɑikɑ",
+   "gl": {
+    "vi": "thời gian",
+    "en": "time",
+    "es": "tiempo",
+    "pt": "tempo",
+    "fr": "temps",
+    "de": "Zeit",
+    "id": "waktu",
+    "th": "เวลา",
+    "zh": "时间",
+    "ja": "時間",
+    "ko": "시간",
+    "hi": "समय",
+    "ar": "وقت",
+    "ru": "время",
+    "tr": "zaman"
+   },
+   "ex": {
+    "fi": "Minulla ei ole aikaa.",
+    "en": "I do not have time."
+   },
+   "exForm": "aikaa"
+  },
+  "tuota": {
+   "word": "tuo",
+   "pos": "pron",
+   "ipa": "ˈtuo",
+   "gl": {
+    "vi": "kia, đó",
+    "en": "that",
+    "es": "ese, aquel",
+    "pt": "esse, aquele",
+    "fr": "ce, cela",
+    "de": "jener, der da",
+    "id": "itu",
+    "th": "นั้น, โน้น",
+    "zh": "那, 那个",
+    "ja": "あれ, あの",
+    "ko": "저, 저것",
+    "hi": "वह",
+    "ar": "ذلك",
+    "ru": "тот",
+    "tr": "şu, o"
+   },
+   "ex": {
+    "fi": "Haluatko tuota kakkua?",
+    "en": "Would you like some of that cake?"
+   },
+   "exForm": "tuota"
+  },
+  "mikin": {
+   "skip": "mistagged or clitic form (lemmatised from minäkin), ambiguous"
+  },
+  "etten": {
+   "skip": "fused conjunction and negative verb (että + en)"
+  },
+  "silti": {
+   "word": "silti",
+   "pos": "adv",
+   "ipa": "ˈsilti",
+   "gl": {
+    "vi": "vẫn, tuy vậy",
+    "en": "still, nevertheless",
+    "es": "aun así",
+    "pt": "mesmo assim",
+    "fr": "quand même",
+    "de": "trotzdem",
+    "id": "tetap saja",
+    "th": "ถึงอย่างนั้นก็",
+    "zh": "仍然, 还是",
+    "ja": "それでも",
+    "ko": "그래도",
+    "hi": "फिर भी",
+    "ar": "مع ذلك",
+    "ru": "всё равно",
+    "tr": "yine de"
+   },
+   "ex": {
+    "fi": "Sataa, mutta menen silti ulos.",
+    "en": "It is raining, but I am still going out."
+   }
+  },
+  "viedä": {
+   "word": "viedä",
+   "pos": "v",
+   "ipa": "ˈʋiedæ",
+   "gl": {
+    "vi": "mang đi, đưa đi",
+    "en": "to take (somewhere)",
+    "es": "llevar",
+    "pt": "levar",
+    "fr": "emporter, emmener",
+    "de": "bringen, wegbringen",
+    "id": "membawa pergi",
+    "th": "เอาไป, พาไป",
+    "zh": "带去, 拿走",
+    "ja": "持って行く, 連れて行く",
+    "ko": "가져가다, 데려가다",
+    "hi": "ले जाना",
+    "ar": "يأخذ إلى",
+    "ru": "относить, отвозить",
+    "tr": "götürmek"
+   },
+   "ex": {
+    "fi": "Voitko viedä roskat ulos?",
+    "en": "Can you take the rubbish out?"
+   }
+  },
+  "jota": {
+   "word": "joka",
+   "pos": "pron",
+   "ipa": "ˈjokɑ",
+   "gl": {
+    "vi": "người mà, cái mà",
+    "en": "who, which, that",
+    "es": "que, quien",
+    "pt": "que, quem",
+    "fr": "qui, que",
+    "de": "der, die, das",
+    "id": "yang",
+    "th": "ที่, ซึ่ง",
+    "zh": "…的（关系代词）",
+    "ja": "～する(人・もの)（関係代名詞）",
+    "ko": "~하는(관계대명사)",
+    "hi": "जो",
+    "ar": "الذي",
+    "ru": "который",
+    "tr": "ki o, -en"
+   },
+   "ex": {
+    "fi": "Tämä on kirja, jota luen.",
+    "en": "This is the book that I am reading."
+   },
+   "exForm": "jota"
+  },
+  "osa": {
+   "word": "osa",
+   "pos": "n",
+   "plural": "osat",
+   "ipa": "ˈosɑ",
+   "gl": {
+    "vi": "phần",
+    "en": "part",
+    "es": "parte",
+    "pt": "parte",
+    "fr": "partie",
+    "de": "Teil",
+    "id": "bagian",
+    "th": "ส่วน",
+    "zh": "部分",
+    "ja": "部分",
+    "ko": "부분",
+    "hi": "भाग",
+    "ar": "جزء",
+    "ru": "часть",
+    "tr": "parça, bölüm"
+   },
+   "ex": {
+    "fi": "Tämä on kirjan ensimmäinen osa.",
+    "en": "This is the first part of the book."
+   }
+  },
+  "viime": {
+   "word": "viime",
+   "pos": "adj",
+   "ipa": "ˈʋiːme",
+   "gl": {
+    "vi": "trước, vừa qua",
+    "en": "last, previous",
+    "es": "pasado",
+    "pt": "passado",
+    "fr": "dernier, passé",
+    "de": "letzt, vergangen",
+    "id": "lalu",
+    "th": "ที่แล้ว",
+    "zh": "上一个, 刚过去的",
+    "ja": "この前の, 昨～",
+    "ko": "지난",
+    "hi": "पिछला",
+    "ar": "الماضي",
+    "ru": "прошлый",
+    "tr": "geçen"
+   },
+   "ex": {
+    "fi": "Viime viikolla olin sairas.",
+    "en": "Last week I was ill."
+   }
+  },
+  "alas": {
+   "word": "alas",
+   "pos": "adv",
+   "ipa": "ˈɑlɑs",
+   "gl": {
+    "vi": "xuống",
+    "en": "down",
+    "es": "abajo",
+    "pt": "para baixo",
+    "fr": "en bas, vers le bas",
+    "de": "hinunter, herunter",
+    "id": "ke bawah",
+    "th": "ลง",
+    "zh": "向下",
+    "ja": "下へ",
+    "ko": "아래로",
+    "hi": "नीचे",
+    "ar": "إلى الأسفل",
+    "ru": "вниз",
+    "tr": "aşağı"
+   },
+   "ex": {
+    "fi": "Tule alas!",
+    "en": "Come down!"
+   }
+  },
+  "paikka": {
+   "word": "paikka",
+   "pos": "n",
+   "plural": "paikat",
+   "ipa": "ˈpɑikːɑ",
+   "gl": {
+    "vi": "chỗ, nơi",
+    "en": "place",
+    "es": "lugar, sitio",
+    "pt": "lugar",
+    "fr": "endroit, place",
+    "de": "Ort, Platz",
+    "id": "tempat",
+    "th": "สถานที่",
+    "zh": "地方",
+    "ja": "場所",
+    "ko": "장소, 곳",
+    "hi": "जगह",
+    "ar": "مكان",
+    "ru": "место",
+    "tr": "yer"
+   },
+   "ex": {
+    "fi": "Tämä on kiva paikka.",
+    "en": "This is a nice place."
+   }
+  },
+  "tein": {
+   "word": "tehdä",
+   "pos": "v",
+   "ipa": "ˈtehdæ",
+   "gl": {
+    "vi": "làm",
+    "en": "to do, to make",
+    "es": "hacer",
+    "pt": "fazer",
+    "fr": "faire",
+    "de": "machen, tun",
+    "id": "melakukan, membuat",
+    "th": "ทำ",
+    "zh": "做",
+    "ja": "する",
+    "ko": "하다",
+    "hi": "करना",
+    "ar": "يفعل، يصنع",
+    "ru": "делать",
+    "tr": "yapmak"
+   },
+   "ex": {
+    "fi": "Tein ruokaa perheelle.",
+    "en": "I made food for the family."
+   },
+   "exForm": "Tein"
+  },
+  "kuulua": {
+   "word": "kuulua",
+   "pos": "v",
+   "ipa": "ˈkuːluɑ",
+   "gl": {
+    "vi": "thuộc về",
+    "en": "to belong",
+    "es": "pertenecer",
+    "pt": "pertencer",
+    "fr": "appartenir",
+    "de": "gehören",
+    "id": "menjadi milik",
+    "th": "เป็นของ",
+    "zh": "属于",
+    "ja": "属する, ～のものである",
+    "ko": "속하다",
+    "hi": "का होना",
+    "ar": "ينتمي إلى",
+    "ru": "принадлежать",
+    "tr": "ait olmak"
+   },
+   "ex": {
+    "fi": "Tämä laukku kuuluu minulle.",
+    "en": "This bag belongs to me."
+   },
+   "exForm": "kuuluu"
+  },
+  "ketään": {
+   "word": "kukaan",
+   "pos": "pron",
+   "ipa": "ˈkukɑːn",
+   "gl": {
+    "vi": "ai, không ai (câu phủ định)",
+    "en": "anyone, no one",
+    "es": "nadie",
+    "pt": "ninguém",
+    "fr": "personne",
+    "de": "niemand, irgendjemand",
+    "id": "siapa pun",
+    "th": "ใคร (ในประโยคปฏิเสธ)",
+    "zh": "任何人（用于否定）",
+    "ja": "誰も（否定）",
+    "ko": "아무도",
+    "hi": "कोई भी",
+    "ar": "أحد",
+    "ru": "никто",
+    "tr": "kimse"
+   },
+   "ex": {
+    "fi": "En näe ketään.",
+    "en": "I do not see anyone."
+   },
+   "exForm": "ketään"
+  },
+  "ajatella": {
+   "word": "ajatella",
+   "pos": "v",
+   "ipa": "ˈɑjɑtelːɑ",
+   "gl": {
+    "vi": "nghĩ",
+    "en": "to think",
+    "es": "pensar",
+    "pt": "pensar",
+    "fr": "penser",
+    "de": "denken",
+    "id": "berpikir",
+    "th": "คิด",
+    "zh": "想, 思考",
+    "ja": "考える, 思う",
+    "ko": "생각하다",
+    "hi": "सोचना",
+    "ar": "يفكر",
+    "ru": "думать",
+    "tr": "düşünmek"
+   },
+   "ex": {
+    "fi": "Ajattelen sinua usein.",
+    "en": "I often think about you."
+   },
+   "exForm": "Ajattelen"
+  },
+  "ylös": {
+   "word": "ylös",
+   "pos": "adv",
+   "ipa": "ˈyløs",
+   "gl": {
+    "vi": "lên, dậy",
+    "en": "up",
+    "es": "arriba",
+    "pt": "para cima",
+    "fr": "en haut, debout",
+    "de": "hinauf, auf",
+    "id": "ke atas, bangun",
+    "th": "ขึ้น",
+    "zh": "向上, 起来",
+    "ja": "上へ",
+    "ko": "위로",
+    "hi": "ऊपर",
+    "ar": "إلى الأعلى",
+    "ru": "вверх",
+    "tr": "yukarı"
+   },
+   "ex": {
+    "fi": "Nouse ylös, kello on jo paljon.",
+    "en": "Get up, it is already late."
+   }
+  },
+  "okei": {
+   "word": "okei",
+   "pos": "interj",
+   "ipa": "ˈokei",
+   "gl": {
+    "vi": "được, ô kê",
+    "en": "okay",
+    "es": "vale",
+    "pt": "tá bem",
+    "fr": "d'accord",
+    "de": "okay",
+    "id": "oke",
+    "th": "โอเค",
+    "zh": "好的",
+    "ja": "オーケー",
+    "ko": "오케이, 좋아",
+    "hi": "ठीक है",
+    "ar": "حسنًا",
+    "ru": "ладно, окей",
+    "tr": "tamam"
+   },
+   "ex": {
+    "fi": "Okei, nähdään huomenna.",
+    "en": "Okay, see you tomorrow."
+   }
+  },
+  "alkaa": {
+   "word": "alkaa",
+   "pos": "v",
+   "ipa": "ˈɑlkɑː",
+   "gl": {
+    "vi": "bắt đầu",
+    "en": "to begin, to start",
+    "es": "empezar",
+    "pt": "começar",
+    "fr": "commencer",
+    "de": "anfangen, beginnen",
+    "id": "mulai",
+    "th": "เริ่ม",
+    "zh": "开始",
+    "ja": "始まる",
+    "ko": "시작하다",
+    "hi": "शुरू होना",
+    "ar": "يبدأ",
+    "ru": "начинаться",
+    "tr": "başlamak"
+   },
+   "ex": {
+    "fi": "Elokuva alkaa kello seitsemän.",
+    "en": "The film starts at seven."
+   }
+  },
+  "ymmärtää": {
+   "word": "ymmärtää",
+   "pos": "v",
+   "ipa": "ˈymːærtæː",
+   "gl": {
+    "vi": "hiểu",
+    "en": "to understand",
+    "es": "entender",
+    "pt": "entender",
+    "fr": "comprendre",
+    "de": "verstehen",
+    "id": "mengerti",
+    "th": "เข้าใจ",
+    "zh": "理解, 明白",
+    "ja": "理解する",
+    "ko": "이해하다",
+    "hi": "समझना",
+    "ar": "يفهم",
+    "ru": "понимать",
+    "tr": "anlamak"
+   },
+   "ex": {
+    "fi": "En ymmärrä tätä sanaa.",
+    "en": "I do not understand this word."
+   },
+   "exForm": "ymmärrä"
+  },
+  "hetki": {
+   "word": "hetki",
+   "pos": "n",
+   "plural": "hetket",
+   "ipa": "ˈhetki",
+   "gl": {
+    "vi": "khoảnh khắc, lát",
+    "en": "moment",
+    "es": "momento",
+    "pt": "momento",
+    "fr": "moment, instant",
+    "de": "Moment, Augenblick",
+    "id": "saat, sebentar",
+    "th": "ครู่หนึ่ง",
+    "zh": "片刻",
+    "ja": "瞬間, ちょっとの間",
+    "ko": "순간, 잠깐",
+    "hi": "पल",
+    "ar": "لحظة",
+    "ru": "момент, минутка",
+    "tr": "an"
+   },
+   "ex": {
+    "fi": "Odota hetki.",
+    "en": "Wait a moment."
+   }
+  },
+  "ohi": {
+   "word": "ohi",
+   "pos": "adv",
+   "ipa": "ˈohi",
+   "gl": {
+    "vi": "qua, hết",
+    "en": "past, over",
+    "es": "pasado, terminado",
+    "pt": "passado, acabado",
+    "fr": "passé, fini",
+    "de": "vorbei",
+    "id": "lewat, selesai",
+    "th": "ผ่านไป, จบแล้ว",
+    "zh": "过去, 结束",
+    "ja": "過ぎて, 終わって",
+    "ko": "지나서, 끝난",
+    "hi": "बीत चुका, खत्म",
+    "ar": "انتهى، مضى",
+    "ru": "мимо, позади",
+    "tr": "geçmiş, bitmiş"
+   },
+   "ex": {
+    "fi": "Talvi on pian ohi.",
+    "en": "Winter will soon be over."
+   }
+  },
+  "sama": {
+   "word": "sama",
+   "pos": "adj",
+   "ipa": "ˈsɑmɑ",
+   "gl": {
+    "vi": "cùng, giống",
+    "en": "same",
+    "es": "mismo",
+    "pt": "mesmo",
+    "fr": "même",
+    "de": "gleich, derselbe",
+    "id": "sama",
+    "th": "เดียวกัน",
+    "zh": "相同的",
+    "ja": "同じ",
+    "ko": "같은",
+    "hi": "वही, एक ही",
+    "ar": "نفس",
+    "ru": "тот же, одинаковый",
+    "tr": "aynı"
+   },
+   "ex": {
+    "fi": "Meillä on sama opettaja.",
+    "en": "We have the same teacher."
+   }
+  },
+  "hieman": {
+   "word": "hieman",
+   "pos": "adv",
+   "ipa": "ˈhiemɑn",
+   "gl": {
+    "vi": "hơi, một chút",
+    "en": "slightly, a little",
+    "es": "un poco",
+    "pt": "um pouco",
+    "fr": "un peu, légèrement",
+    "de": "ein wenig, etwas",
+    "id": "sedikit",
+    "th": "เล็กน้อย",
+    "zh": "稍微",
+    "ja": "少し",
+    "ko": "약간",
+    "hi": "थोड़ा",
+    "ar": "قليلًا",
+    "ru": "немного",
+    "tr": "biraz"
+   },
+   "ex": {
+    "fi": "Olen hieman väsynyt.",
+    "en": "I am a little tired."
+   }
+  },
+  "yli": {
+   "word": "yli",
+   "pos": "prep",
+   "ipa": "ˈyli",
+   "gl": {
+    "vi": "qua, trên",
+    "en": "over, across",
+    "es": "sobre, a través de",
+    "pt": "por cima de, através de",
+    "fr": "par-dessus, à travers",
+    "de": "über",
+    "id": "melewati, di atas",
+    "th": "ข้าม, เหนือ",
+    "zh": "越过, 超过",
+    "ja": "～を越えて",
+    "ko": "~을 넘어, ~위로",
+    "hi": "के पार, ऊपर",
+    "ar": "فوق، عبر",
+    "ru": "через, над",
+    "tr": "üzerinden, karşıya"
+   },
+   "ex": {
+    "fi": "Kävelen kadun yli.",
+    "en": "I walk across the street."
+   }
+  },
+  "muistaa": {
+   "word": "muistaa",
+   "pos": "v",
+   "ipa": "ˈmuistɑː",
+   "gl": {
+    "vi": "nhớ",
+    "en": "to remember",
+    "es": "recordar",
+    "pt": "lembrar",
+    "fr": "se souvenir, se rappeler",
+    "de": "sich erinnern, daran denken",
+    "id": "ingat",
+    "th": "จำได้",
+    "zh": "记得",
+    "ja": "覚えている",
+    "ko": "기억하다",
+    "hi": "याद रखना",
+    "ar": "يتذكر",
+    "ru": "помнить",
+    "tr": "hatırlamak"
+   },
+   "ex": {
+    "fi": "Muista sulkea ovi.",
+    "en": "Remember to close the door."
+   },
+   "exForm": "Muista"
+  },
+  "yrittää": {
+   "word": "yrittää",
+   "pos": "v",
+   "ipa": "ˈyritːæː",
+   "gl": {
+    "vi": "cố gắng, thử",
+    "en": "to try",
+    "es": "intentar",
+    "pt": "tentar",
+    "fr": "essayer",
+    "de": "versuchen",
+    "id": "mencoba",
+    "th": "พยายาม",
+    "zh": "尝试, 努力",
+    "ja": "試みる",
+    "ko": "노력하다, 시도하다",
+    "hi": "कोशिश करना",
+    "ar": "يحاول",
+    "ru": "пытаться",
+    "tr": "denemek, çalışmak"
+   },
+   "ex": {
+    "fi": "Yritän oppia suomea.",
+    "en": "I am trying to learn Finnish."
+   },
+   "exForm": "Yritän"
+  },
+  "kuunnella": {
+   "word": "kuunnella",
+   "pos": "v",
+   "ipa": "ˈkuːnːelːɑ",
+   "gl": {
+    "vi": "nghe (chăm chú)",
+    "en": "to listen",
+    "es": "escuchar",
+    "pt": "escutar, ouvir",
+    "fr": "écouter",
+    "de": "zuhören, anhören",
+    "id": "mendengarkan",
+    "th": "ฟัง",
+    "zh": "听",
+    "ja": "聴く",
+    "ko": "듣다, 귀 기울이다",
+    "hi": "सुनना",
+    "ar": "يستمع",
+    "ru": "слушать",
+    "tr": "dinlemek"
+   },
+   "ex": {
+    "fi": "Kuuntele tarkasti.",
+    "en": "Listen carefully."
+   },
+   "exForm": "Kuuntele"
+  },
+  "sir": {
+   "skip": "English word, not standard Finnish"
+  },
+  "oikea": {
+   "word": "oikea",
+   "pos": "adj",
+   "ipa": "ˈoikeɑ",
+   "gl": {
+    "vi": "đúng",
+    "en": "right, correct",
+    "es": "correcto",
+    "pt": "certo, correto",
+    "fr": "juste, correct",
+    "de": "richtig",
+    "id": "benar",
+    "th": "ถูกต้อง",
+    "zh": "正确的",
+    "ja": "正しい",
+    "ko": "맞는, 올바른",
+    "hi": "सही",
+    "ar": "صحيح",
+    "ru": "правильный",
+    "tr": "doğru"
+   },
+   "ex": {
+    "fi": "Tämä on oikea vastaus.",
+    "en": "This is the right answer."
+   }
+  },
+  "riittää": {
+   "word": "riittää",
+   "pos": "v",
+   "ipa": "ˈriːtːæː",
+   "gl": {
+    "vi": "đủ",
+    "en": "to be enough",
+    "es": "bastar",
+    "pt": "bastar",
+    "fr": "suffire",
+    "de": "reichen, genügen",
+    "id": "cukup",
+    "th": "เพียงพอ",
+    "zh": "足够",
+    "ja": "足りる",
+    "ko": "충분하다",
+    "hi": "काफी होना",
+    "ar": "يكفي",
+    "ru": "хватать, быть достаточным",
+    "tr": "yetmek"
+   },
+   "ex": {
+    "fi": "Kymmenen euroa riittää.",
+    "en": "Ten euros is enough."
+   }
+  },
+  "neiti": {
+   "word": "neiti",
+   "pos": "n",
+   "plural": "neidit",
+   "ipa": "ˈneiti",
+   "gl": {
+    "vi": "cô, tiểu thư",
+    "en": "miss, young lady",
+    "es": "señorita",
+    "pt": "senhorita",
+    "fr": "mademoiselle",
+    "de": "Fräulein",
+    "id": "nona",
+    "th": "นางสาว, คุณหนู",
+    "zh": "小姐",
+    "ja": "お嬢さん",
+    "ko": "아가씨, 양",
+    "hi": "कुमारी",
+    "ar": "آنسة",
+    "ru": "барышня, мисс",
+    "tr": "hanımefendi, küçük hanım"
+   },
+   "ex": {
+    "fi": "Anteeksi, neiti, tämä on teidän.",
+    "en": "Excuse me, miss, this is yours."
+   }
+  },
+  "toivottavasti": {
+   "word": "toivottavasti",
+   "pos": "adv",
+   "ipa": "ˈtoiʋotːɑʋɑsti",
+   "gl": {
+    "vi": "hy vọng là",
+    "en": "hopefully",
+    "es": "ojalá",
+    "pt": "tomara, espero que",
+    "fr": "j'espère, avec un peu de chance",
+    "de": "hoffentlich",
+    "id": "semoga",
+    "th": "หวังว่า",
+    "zh": "希望, 但愿",
+    "ja": "願わくば, ～だといいが",
+    "ko": "바라건대",
+    "hi": "उम्मीद है",
+    "ar": "نأمل أن",
+    "ru": "надеюсь",
+    "tr": "umarım"
+   },
+   "ex": {
+    "fi": "Toivottavasti huomenna on aurinkoista.",
+    "en": "Hopefully it will be sunny tomorrow."
+   }
+  },
+  "tarkoittaa": {
+   "word": "tarkoittaa",
+   "pos": "v",
+   "ipa": "ˈtɑrkoitːɑː",
+   "gl": {
+    "vi": "có nghĩa là",
+    "en": "to mean",
+    "es": "significar",
+    "pt": "significar",
+    "fr": "signifier, vouloir dire",
+    "de": "bedeuten, meinen",
+    "id": "berarti",
+    "th": "หมายความว่า",
+    "zh": "意思是",
+    "ja": "意味する",
+    "ko": "뜻하다",
+    "hi": "मतलब होना",
+    "ar": "يعني",
+    "ru": "означать",
+    "tr": "anlamına gelmek"
+   },
+   "ex": {
+    "fi": "Mitä tämä sana tarkoittaa?",
+    "en": "What does this word mean?"
+   }
+  },
+  "vanha": {
+   "word": "vanha",
+   "pos": "adj",
+   "ipa": "ˈʋɑnhɑ",
+   "gl": {
+    "vi": "cũ, già",
+    "en": "old",
+    "es": "viejo",
+    "pt": "velho",
+    "fr": "vieux, ancien",
+    "de": "alt",
+    "id": "tua, lama",
+    "th": "แก่, เก่า",
+    "zh": "老的, 旧的",
+    "ja": "古い, 年取った",
+    "ko": "늙은, 오래된",
+    "hi": "पुराना, बूढ़ा",
+    "ar": "قديم، كبير السن",
+    "ru": "старый",
+    "tr": "eski, yaşlı"
+   },
+   "ex": {
+    "fi": "Meillä on vanha auto.",
+    "en": "We have an old car."
+   }
+  },
+  "kuolla": {
+   "word": "kuolla",
+   "pos": "v",
+   "ipa": "ˈkuolːɑ",
+   "gl": {
+    "vi": "chết",
+    "en": "to die",
+    "es": "morir",
+    "pt": "morrer",
+    "fr": "mourir",
+    "de": "sterben",
+    "id": "mati, meninggal",
+    "th": "ตาย",
+    "zh": "死",
+    "ja": "死ぬ",
+    "ko": "죽다",
+    "hi": "मरना",
+    "ar": "يموت",
+    "ru": "умирать",
+    "tr": "ölmek"
+   },
+   "ex": {
+    "fi": "Vanha puu kuoli talvella.",
+    "en": "The old tree died in the winter."
+   },
+   "exForm": "kuoli"
+  },
+  "poissa": {
+   "word": "poissa",
+   "pos": "adv",
+   "ipa": "ˈpoisːɑ",
+   "gl": {
+    "vi": "vắng mặt",
+    "en": "away, absent",
+    "es": "ausente, fuera",
+    "pt": "ausente, fora",
+    "fr": "absent",
+    "de": "weg, abwesend",
+    "id": "tidak hadir, pergi",
+    "th": "ไม่อยู่, ขาด",
+    "zh": "不在",
+    "ja": "不在で, 欠席で",
+    "ko": "자리에 없는, 결석한",
+    "hi": "अनुपस्थित",
+    "ar": "غائب",
+    "ru": "отсутствующий, нет на месте",
+    "tr": "yok, uzakta"
+   },
+   "ex": {
+    "fi": "Opettaja on tänään poissa.",
+    "en": "The teacher is away today."
+   }
+  },
+  "läpi": {
+   "word": "läpi",
+   "pos": "prep",
+   "ipa": "ˈlæpi",
+   "gl": {
+    "vi": "xuyên qua",
+    "en": "through",
+    "es": "a través de, por",
+    "pt": "através de, por",
+    "fr": "à travers",
+    "de": "durch",
+    "id": "menembus, melalui",
+    "th": "ทะลุ, ผ่าน",
+    "zh": "穿过",
+    "ja": "～を通り抜けて",
+    "ko": "~을 통과하여",
+    "hi": "के आर-पार",
+    "ar": "عبر، خلال",
+    "ru": "сквозь, через",
+    "tr": "içinden"
+   },
+   "ex": {
+    "fi": "Kävelimme metsän läpi.",
+    "en": "We walked through the forest."
+   }
+  },
+  "voinen": {
+   "word": "voida",
+   "pos": "v",
+   "ipa": "ˈʋoidɑ",
+   "gl": {
+    "vi": "có thể",
+    "en": "can, to be able",
+    "es": "poder",
+    "pt": "poder",
+    "fr": "pouvoir",
+    "de": "können",
+    "id": "bisa, dapat",
+    "th": "สามารถ, ได้",
+    "zh": "能, 可以",
+    "ja": "できる",
+    "ko": "할 수 있다",
+    "hi": "सकना",
+    "ar": "يستطيع",
+    "ru": "мочь",
+    "tr": "-ebilmek"
+   },
+   "ex": {
+    "fi": "Voisinko saada kahvia?",
+    "en": "Could I have some coffee?"
+   },
+   "exForm": "Voisinko"
+  },
+  "muuten": {
+   "word": "muuten",
+   "pos": "adv",
+   "ipa": "ˈmuːten",
+   "gl": {
+    "vi": "nhân tiện",
+    "en": "by the way, otherwise",
+    "es": "por cierto",
+    "pt": "aliás, a propósito",
+    "fr": "au fait, d'ailleurs",
+    "de": "übrigens",
+    "id": "ngomong-ngomong",
+    "th": "ว่าแต่",
+    "zh": "顺便问一下",
+    "ja": "ところで",
+    "ko": "그런데, 참",
+    "hi": "वैसे",
+    "ar": "بالمناسبة",
+    "ru": "кстати",
+    "tr": "bu arada"
+   },
+   "ex": {
+    "fi": "Muuten, missä sinä asut?",
+    "en": "By the way, where do you live?"
+   }
+  },
+  "soittaa": {
+   "word": "soittaa",
+   "pos": "v",
+   "ipa": "ˈsoitːɑː",
+   "gl": {
+    "vi": "gọi điện",
+    "en": "to call, to phone",
+    "es": "llamar por teléfono",
+    "pt": "ligar, telefonar",
+    "fr": "appeler, téléphoner",
+    "de": "anrufen",
+    "id": "menelepon",
+    "th": "โทรหา",
+    "zh": "打电话",
+    "ja": "電話する",
+    "ko": "전화하다",
+    "hi": "फ़ोन करना",
+    "ar": "يتصل هاتفيًا",
+    "ru": "звонить",
+    "tr": "telefon etmek"
+   },
+   "ex": {
+    "fi": "Soitan sinulle illalla.",
+    "en": "I will call you in the evening."
+   },
+   "exForm": "Soitan"
+  },
+  "pyytää": {
+   "word": "pyytää",
+   "pos": "v",
+   "ipa": "ˈpyːtæː",
+   "gl": {
+    "vi": "xin, yêu cầu",
+    "en": "to ask for, to request",
+    "es": "pedir",
+    "pt": "pedir",
+    "fr": "demander",
+    "de": "bitten",
+    "id": "meminta",
+    "th": "ขอ",
+    "zh": "请求",
+    "ja": "頼む",
+    "ko": "부탁하다",
+    "hi": "माँगना",
+    "ar": "يطلب",
+    "ru": "просить",
+    "tr": "rica etmek, istemek"
+   },
+   "ex": {
+    "fi": "Pyydän apua naapurilta.",
+    "en": "I ask my neighbour for help."
+   },
+   "exForm": "Pyydän"
+  },
+  "nopeasti": {
+   "word": "nopeasti",
+   "pos": "adv",
+   "ipa": "ˈnopeɑsti",
+   "gl": {
+    "vi": "nhanh",
+    "en": "quickly, fast",
+    "es": "rápido, rápidamente",
+    "pt": "depressa, rapidamente",
+    "fr": "vite, rapidement",
+    "de": "schnell",
+    "id": "dengan cepat",
+    "th": "อย่างรวดเร็ว",
+    "zh": "快, 迅速地",
+    "ja": "速く",
+    "ko": "빨리",
+    "hi": "तेज़ी से",
+    "ar": "بسرعة",
+    "ru": "быстро",
+    "tr": "hızlıca"
+   },
+   "ex": {
+    "fi": "Hän juoksee nopeasti.",
+    "en": "He runs fast."
+   }
+  },
+  "oikeasti": {
+   "word": "oikeasti",
+   "pos": "adv",
+   "ipa": "ˈoikeɑsti",
+   "gl": {
+    "vi": "thật sự",
+    "en": "really, actually",
+    "es": "de verdad, realmente",
+    "pt": "de verdade, realmente",
+    "fr": "vraiment",
+    "de": "wirklich, echt",
+    "id": "sungguh, benar-benar",
+    "th": "จริง ๆ",
+    "zh": "真的, 实际上",
+    "ja": "本当に",
+    "ko": "정말로",
+    "hi": "सचमुच",
+    "ar": "حقًا",
+    "ru": "на самом деле",
+    "tr": "gerçekten"
+   },
+   "ex": {
+    "fi": "Oletko oikeasti suomalainen?",
+    "en": "Are you really Finnish?"
+   }
+  },
+  "täysin": {
+   "word": "täysin",
+   "pos": "adv",
+   "ipa": "ˈtæysin",
+   "gl": {
+    "vi": "hoàn toàn",
+    "en": "completely",
+    "es": "completamente",
+    "pt": "completamente",
+    "fr": "complètement",
+    "de": "völlig",
+    "id": "sepenuhnya",
+    "th": "อย่างสิ้นเชิง",
+    "zh": "完全",
+    "ja": "完全に",
+    "ko": "완전히",
+    "hi": "पूरी तरह",
+    "ar": "تمامًا",
+    "ru": "полностью",
+    "tr": "tamamen"
+   },
+   "ex": {
+    "fi": "Olen täysin samaa mieltä.",
+    "en": "I completely agree."
+   }
+  },
+  "nimi": {
+   "word": "nimi",
+   "pos": "n",
+   "plural": "nimet",
+   "ipa": "ˈnimi",
+   "gl": {
+    "vi": "tên",
+    "en": "name",
+    "es": "nombre",
+    "pt": "nome",
+    "fr": "nom",
+    "de": "Name",
+    "id": "nama",
+    "th": "ชื่อ",
+    "zh": "名字",
+    "ja": "名前",
+    "ko": "이름",
+    "hi": "नाम",
+    "ar": "اسم",
+    "ru": "имя, название",
+    "tr": "ad, isim"
+   },
+   "ex": {
+    "fi": "Mikä sinun nimesi on?",
+    "en": "What is your name?"
+   },
+   "exForm": "nimesi"
+  },
+  "kunnes": {
+   "word": "kunnes",
+   "pos": "conj",
+   "ipa": "ˈkunːes",
+   "gl": {
+    "vi": "cho đến khi",
+    "en": "until",
+    "es": "hasta que",
+    "pt": "até que",
+    "fr": "jusqu'à ce que",
+    "de": "bis",
+    "id": "sampai",
+    "th": "จนกระทั่ง",
+    "zh": "直到",
+    "ja": "～まで",
+    "ko": "~할 때까지",
+    "hi": "जब तक",
+    "ar": "حتى",
+    "ru": "пока не",
+    "tr": "-ene kadar"
+   },
+   "ex": {
+    "fi": "Odotan, kunnes tulet.",
+    "en": "I will wait until you come."
+   }
+  },
+  "löytää": {
+   "word": "löytää",
+   "pos": "v",
+   "ipa": "ˈløytæː",
+   "gl": {
+    "vi": "tìm thấy",
+    "en": "to find",
+    "es": "encontrar",
+    "pt": "encontrar, achar",
+    "fr": "trouver",
+    "de": "finden",
+    "id": "menemukan",
+    "th": "หาเจอ",
+    "zh": "找到",
+    "ja": "見つける",
+    "ko": "찾다, 발견하다",
+    "hi": "ढूँढ पाना",
+    "ar": "يجد",
+    "ru": "находить",
+    "tr": "bulmak"
+   },
+   "ex": {
+    "fi": "En löydä avaimiani.",
+    "en": "I cannot find my keys."
+   },
+   "exForm": "löydä"
+  },
+  "vasta": {
+   "word": "vasta",
+   "pos": "adv",
+   "ipa": "ˈʋɑstɑ",
+   "gl": {
+    "vi": "mãi mới, chỉ mới",
+    "en": "not until, only",
+    "es": "no hasta, apenas",
+    "pt": "só, apenas",
+    "fr": "seulement, pas avant",
+    "de": "erst",
+    "id": "baru",
+    "th": "เพิ่งจะ, กว่าจะ",
+    "zh": "才",
+    "ja": "やっと, ～になって初めて",
+    "ko": "~에야, 겨우",
+    "hi": "तब जाकर, अभी ही",
+    "ar": "لم ... إلا",
+    "ru": "только, лишь",
+    "tr": "ancak, daha yeni"
+   },
+   "ex": {
+    "fi": "Hän tuli vasta illalla.",
+    "en": "He did not come until the evening."
+   }
+  },
+  "tarpeeksi": {
+   "word": "tarpeeksi",
+   "pos": "adv",
+   "ipa": "ˈtɑrpeːksi",
+   "gl": {
+    "vi": "đủ",
+    "en": "enough",
+    "es": "suficiente, bastante",
+    "pt": "suficiente, bastante",
+    "fr": "assez",
+    "de": "genug",
+    "id": "cukup",
+    "th": "พอ",
+    "zh": "足够",
+    "ja": "十分に",
+    "ko": "충분히",
+    "hi": "काफी, पर्याप्त",
+    "ar": "بما يكفي",
+    "ru": "достаточно",
+    "tr": "yeterince"
+   },
+   "ex": {
+    "fi": "Meillä on tarpeeksi ruokaa.",
+    "en": "We have enough food."
+   }
+  },
+  "työ": {
+   "word": "työ",
+   "pos": "n",
+   "plural": "työt",
+   "ipa": "ˈtyø",
+   "gl": {
+    "vi": "công việc",
+    "en": "work, job",
+    "es": "trabajo",
+    "pt": "trabalho",
+    "fr": "travail",
+    "de": "Arbeit",
+    "id": "pekerjaan",
+    "th": "งาน",
+    "zh": "工作",
+    "ja": "仕事",
+    "ko": "일",
+    "hi": "काम",
+    "ar": "عمل",
+    "ru": "работа",
+    "tr": "iş"
+   },
+   "ex": {
+    "fi": "Hän etsii töitä.",
+    "en": "She is looking for work."
+   },
+   "exForm": "töitä"
+  },
+  "käyttää": {
+   "word": "käyttää",
+   "pos": "v",
+   "ipa": "ˈkæytːæː",
+   "gl": {
+    "vi": "dùng, sử dụng",
+    "en": "to use",
+    "es": "usar",
+    "pt": "usar",
+    "fr": "utiliser",
+    "de": "benutzen, verwenden",
+    "id": "menggunakan",
+    "th": "ใช้",
+    "zh": "使用",
+    "ja": "使う",
+    "ko": "사용하다",
+    "hi": "इस्तेमाल करना",
+    "ar": "يستخدم",
+    "ru": "использовать",
+    "tr": "kullanmak"
+   },
+   "ex": {
+    "fi": "Käytän tietokonetta joka päivä.",
+    "en": "I use a computer every day."
+   },
+   "exForm": "Käytän"
+  },
+  "poliisi": {
+   "word": "poliisi",
+   "pos": "n",
+   "plural": "poliisit",
+   "ipa": "ˈpoliːsi",
+   "gl": {
+    "vi": "cảnh sát",
+    "en": "police, police officer",
+    "es": "policía",
+    "pt": "polícia",
+    "fr": "police, policier",
+    "de": "Polizei, Polizist",
+    "id": "polisi",
+    "th": "ตำรวจ",
+    "zh": "警察",
+    "ja": "警察, 警官",
+    "ko": "경찰",
+    "hi": "पुलिस",
+    "ar": "شرطة",
+    "ru": "полиция, полицейский",
+    "tr": "polis"
+   },
+   "ex": {
+    "fi": "Soita poliisi!",
+    "en": "Call the police!"
+   }
+  },
+  "asti": {
+   "word": "asti",
+   "pos": "prep",
+   "ipa": "ˈɑsti",
+   "gl": {
+    "vi": "cho đến",
+    "en": "until, up to",
+    "es": "hasta",
+    "pt": "até",
+    "fr": "jusqu'à",
+    "de": "bis",
+    "id": "sampai, hingga",
+    "th": "จนถึง",
+    "zh": "到…为止",
+    "ja": "～まで",
+    "ko": "~까지",
+    "hi": "तक",
+    "ar": "حتى",
+    "ru": "до",
+    "tr": "kadar"
+   },
+   "ex": {
+    "fi": "Olen töissä viiteen asti.",
+    "en": "I am at work until five."
+   }
+  },
+  "viisi": {
+   "word": "viisi",
+   "pos": "num",
+   "ipa": "ˈʋiːsi",
+   "gl": {
+    "vi": "năm (5)",
+    "en": "five",
+    "es": "cinco",
+    "pt": "cinco",
+    "fr": "cinq",
+    "de": "fünf",
+    "id": "lima",
+    "th": "ห้า",
+    "zh": "五",
+    "ja": "五",
+    "ko": "다섯, 오",
+    "hi": "पाँच",
+    "ar": "خمسة",
+    "ru": "пять",
+    "tr": "beş"
+   },
+   "ex": {
+    "fi": "Minulla on viisi euroa.",
+    "en": "I have five euros."
+   }
+  },
+  "ettet": {
+   "skip": "fused conjunction and negative verb (että + et)"
+  },
+  "irti": {
+   "word": "irti",
+   "pos": "adv",
+   "ipa": "ˈirti",
+   "gl": {
+    "vi": "rời ra, tuột ra",
+    "en": "loose, off",
+    "es": "suelto",
+    "pt": "solto",
+    "fr": "détaché, lâché",
+    "de": "los, ab",
+    "id": "lepas",
+    "th": "หลุด, ปล่อย",
+    "zh": "松开, 脱离",
+    "ja": "離れて, 外れて",
+    "ko": "떨어져, 놓아",
+    "hi": "अलग, ढीला",
+    "ar": "منفصل، فكّ",
+    "ru": "прочь, отдельно",
+    "tr": "ayrık, serbest"
+   },
+   "ex": {
+    "fi": "Päästä irti!",
+    "en": "Let go!"
+   }
+  },
+  "kohta": {
+   "word": "kohta",
+   "pos": "adv",
+   "ipa": "ˈkohtɑ",
+   "gl": {
+    "vi": "sắp, lát nữa",
+    "en": "soon",
+    "es": "pronto, en seguida",
+    "pt": "daqui a pouco, logo",
+    "fr": "bientôt",
+    "de": "gleich, bald",
+    "id": "sebentar lagi",
+    "th": "อีกสักครู่",
+    "zh": "马上, 很快",
+    "ja": "もうすぐ",
+    "ko": "곧",
+    "hi": "जल्द ही",
+    "ar": "قريبًا",
+    "ru": "скоро",
+    "tr": "birazdan"
+   },
+   "ex": {
+    "fi": "Ruoka on kohta valmista.",
+    "en": "The food will be ready soon."
+   }
+  },
+  "kuulostaa": {
+   "word": "kuulostaa",
+   "pos": "v",
+   "ipa": "ˈkuːlostɑː",
+   "gl": {
+    "vi": "nghe có vẻ",
+    "en": "to sound",
+    "es": "sonar, parecer",
+    "pt": "soar, parecer",
+    "fr": "sembler, avoir l'air",
+    "de": "klingen",
+    "id": "terdengar",
+    "th": "ฟังดู",
+    "zh": "听起来",
+    "ja": "～に聞こえる",
+    "ko": "~하게 들리다",
+    "hi": "सुनाई देना, लगना",
+    "ar": "يبدو (عند السماع)",
+    "ru": "звучать",
+    "tr": "kulağa gelmek"
+   },
+   "ex": {
+    "fi": "Se kuulostaa hyvältä.",
+    "en": "That sounds good."
+   }
+  },
+  "kuitenkin": {
+   "word": "kuitenkin",
+   "pos": "adv",
+   "ipa": "ˈkuiteŋkin",
+   "gl": {
+    "vi": "tuy nhiên, dù sao",
+    "en": "however, anyway",
+    "es": "sin embargo",
+    "pt": "no entanto",
+    "fr": "cependant, quand même",
+    "de": "jedoch, trotzdem",
+    "id": "namun, bagaimanapun",
+    "th": "อย่างไรก็ตาม",
+    "zh": "然而, 还是",
+    "ja": "しかしながら, それでも",
+    "ko": "그러나, 그래도",
+    "hi": "फिर भी, हालाँकि",
+    "ar": "مع ذلك",
+    "ru": "однако, всё же",
+    "tr": "yine de, ancak"
+   },
+   "ex": {
+    "fi": "Olin väsynyt, mutta lähdin kuitenkin.",
+    "en": "I was tired, but I left anyway."
+   }
+  },
+  "tahansa": {
+   "word": "tahansa",
+   "pos": "pron",
+   "ipa": "ˈtɑhɑnsɑ",
+   "gl": {
+    "vi": "bất cứ (ai, gì, lúc nào)",
+    "en": "any, -ever",
+    "es": "cualquiera",
+    "pt": "qualquer",
+    "fr": "n'importe",
+    "de": "beliebig, egal (wer, was, wann)",
+    "id": "apa pun, kapan pun",
+    "th": "ใดก็ได้",
+    "zh": "无论, 任何",
+    "ja": "どんな～でも",
+    "ko": "아무~나",
+    "hi": "कोई भी",
+    "ar": "أيّ ... كان",
+    "ru": "угодно, любой",
+    "tr": "herhangi"
+   },
+   "ex": {
+    "fi": "Voit tulla milloin tahansa.",
+    "en": "You can come any time."
+   }
+  },
+  "kiltti": {
+   "word": "kiltti",
+   "pos": "adj",
+   "ipa": "ˈkiltːi",
+   "gl": {
+    "vi": "ngoan, hiền",
+    "en": "kind, well-behaved",
+    "es": "bueno, amable",
+    "pt": "bonzinho, amável",
+    "fr": "gentil, sage",
+    "de": "lieb, brav",
+    "id": "baik, penurut",
+    "th": "ใจดี, ว่าง่าย",
+    "zh": "乖, 和善",
+    "ja": "優しい, おとなしい",
+    "ko": "착한",
+    "hi": "भला, आज्ञाकारी",
+    "ar": "لطيف، مطيع",
+    "ru": "добрый, послушный",
+    "tr": "uslu, iyi huylu"
+   },
+   "ex": {
+    "fi": "Meidän koira on hyvin kiltti.",
+    "en": "Our dog is very good and gentle."
+   }
+  },
+  "tulo": {
+   "word": "tulo",
+   "pos": "n",
+   "plural": "tulot",
+   "ipa": "ˈtulo",
+   "gl": {
+    "vi": "sự đến",
+    "en": "arrival, coming",
+    "es": "llegada",
+    "pt": "chegada, vinda",
+    "fr": "arrivée, venue",
+    "de": "Ankunft, Kommen",
+    "id": "kedatangan",
+    "th": "การมาถึง",
+    "zh": "到来",
+    "ja": "到来",
+    "ko": "도착, 옴",
+    "hi": "आगमन",
+    "ar": "وصول",
+    "ru": "приход, прибытие",
+    "tr": "geliş"
+   },
+   "ex": {
+    "fi": "Kevät on jo tulossa.",
+    "en": "Spring is already on its way."
+   },
+   "exForm": "tulossa"
+  },
+  "kiva": {
+   "word": "kiva",
+   "pos": "adj",
+   "ipa": "ˈkiʋɑ",
+   "gl": {
+    "vi": "vui, hay, dễ thương",
+    "en": "nice, fun",
+    "es": "agradable, majo",
+    "pt": "legal, agradável",
+    "fr": "sympa, chouette",
+    "de": "nett, schön",
+    "id": "menyenangkan",
+    "th": "ดี, น่าสนุก",
+    "zh": "不错的, 愉快的",
+    "ja": "すてきな, 楽しい",
+    "ko": "좋은, 즐거운",
+    "hi": "अच्छा, मज़ेदार",
+    "ar": "لطيف",
+    "ru": "приятный, классный",
+    "tr": "hoş, güzel"
+   },
+   "ex": {
+    "fi": "Meillä oli kiva ilta.",
+    "en": "We had a nice evening."
+   }
+  },
+  "ainakin": {
+   "word": "ainakin",
+   "pos": "adv",
+   "ipa": "ˈɑinɑkin",
+   "gl": {
+    "vi": "ít nhất",
+    "en": "at least",
+    "es": "al menos",
+    "pt": "pelo menos",
+    "fr": "au moins",
+    "de": "wenigstens, mindestens",
+    "id": "setidaknya",
+    "th": "อย่างน้อย",
+    "zh": "至少",
+    "ja": "少なくとも",
+    "ko": "적어도",
+    "hi": "कम से कम",
+    "ar": "على الأقل",
+    "ru": "по крайней мере",
+    "tr": "en azından"
+   },
+   "ex": {
+    "fi": "Odota ainakin viisi minuuttia.",
+    "en": "Wait at least five minutes."
+   }
+  },
+  "hiljaa": {
+   "word": "hiljaa",
+   "pos": "adv",
+   "ipa": "ˈhiljɑː",
+   "gl": {
+    "vi": "khẽ, yên lặng",
+    "en": "quietly, slowly",
+    "es": "en voz baja, en silencio",
+    "pt": "baixinho, em silêncio",
+    "fr": "doucement, en silence",
+    "de": "leise",
+    "id": "pelan, diam",
+    "th": "เบา ๆ, เงียบ ๆ",
+    "zh": "小声地, 安静地",
+    "ja": "静かに",
+    "ko": "조용히",
+    "hi": "धीरे, चुपचाप",
+    "ar": "بهدوء",
+    "ru": "тихо",
+    "tr": "sessizce, yavaşça"
+   },
+   "ex": {
+    "fi": "Puhu hiljaa, vauva nukkuu.",
+    "en": "Speak quietly, the baby is sleeping."
+   }
+  },
+  "mukana": {
+   "word": "mukana",
+   "pos": "adv",
+   "ipa": "ˈmukɑnɑ",
+   "gl": {
+    "vi": "mang theo, đi cùng",
+    "en": "with, along",
+    "es": "consigo, encima",
+    "pt": "consigo, junto",
+    "fr": "avec soi",
+    "de": "dabei",
+    "id": "ikut, dibawa",
+    "th": "ติดตัว, ร่วมด้วย",
+    "zh": "带在身上, 一起",
+    "ja": "一緒に, 持って",
+    "ko": "지니고, 함께",
+    "hi": "साथ में",
+    "ar": "معك، برفقة",
+    "ru": "с собой, вместе",
+    "tr": "yanında, beraber"
+   },
+   "ex": {
+    "fi": "Onko sinulla passi mukana?",
+    "en": "Do you have your passport with you?"
+   }
+  },
+  "eli": {
+   "word": "eli",
+   "pos": "conj",
+   "ipa": "ˈeli",
+   "gl": {
+    "vi": "tức là, hay",
+    "en": "or, in other words",
+    "es": "o sea, es decir",
+    "pt": "ou seja",
+    "fr": "c'est-à-dire",
+    "de": "also, beziehungsweise",
+    "id": "yaitu, atau",
+    "th": "หรือก็คือ",
+    "zh": "也就是",
+    "ja": "つまり",
+    "ko": "즉",
+    "hi": "यानी",
+    "ar": "أي",
+    "ru": "то есть",
+    "tr": "yani"
+   },
+   "ex": {
+    "fi": "Hän on lääkäri eli tohtori.",
+    "en": "She is a physician, in other words a doctor."
+   }
+  },
+  "sellainen": {
+   "word": "sellainen",
+   "pos": "pron",
+   "ipa": "ˈselːɑinen",
+   "gl": {
+    "vi": "như thế, loại đó",
+    "en": "such, like that",
+    "es": "tal, así",
+    "pt": "tal, assim",
+    "fr": "tel, comme ça",
+    "de": "so ein, solch",
+    "id": "seperti itu",
+    "th": "แบบนั้น",
+    "zh": "那样的",
+    "ja": "そのような",
+    "ko": "그런",
+    "hi": "ऐसा, वैसा",
+    "ar": "مثل هذا",
+    "ru": "такой",
+    "tr": "öyle, böyle"
+   },
+   "ex": {
+    "fi": "Haluan sellaisen takin.",
+    "en": "I want a jacket like that."
+   },
+   "exForm": "sellaisen"
+  },
+  "pakko": {
+   "word": "pakko",
+   "pos": "n",
+   "plural": "pakot",
+   "ipa": "ˈpɑkːo",
+   "gl": {
+    "vi": "sự bắt buộc",
+    "en": "necessity, compulsion",
+    "es": "obligación, necesidad",
+    "pt": "obrigação, necessidade",
+    "fr": "obligation, contrainte",
+    "de": "Zwang, Muss",
+    "id": "keharusan",
+    "th": "ความจำเป็น",
+    "zh": "必须, 强迫",
+    "ja": "必要, 強制",
+    "ko": "어쩔 수 없음, 강제",
+    "hi": "मजबूरी",
+    "ar": "اضطرار",
+    "ru": "необходимость, принуждение",
+    "tr": "zorunluluk"
+   },
+   "ex": {
+    "fi": "Minun on pakko lähteä.",
+    "en": "I have to leave."
+   }
+  },
+  "ensimmäinen": {
+   "word": "ensimmäinen",
+   "pos": "num",
+   "ipa": "ˈensimːæinen",
+   "gl": {
+    "vi": "đầu tiên",
+    "en": "first",
+    "es": "primero",
+    "pt": "primeiro",
+    "fr": "premier",
+    "de": "erste",
+    "id": "pertama",
+    "th": "ที่หนึ่ง, แรก",
+    "zh": "第一",
+    "ja": "最初の, 一番目の",
+    "ko": "첫 번째",
+    "hi": "पहला",
+    "ar": "الأول",
+    "ru": "первый",
+    "tr": "birinci, ilk"
+   },
+   "ex": {
+    "fi": "Tämä on ensimmäinen päiväni täällä.",
+    "en": "This is my first day here."
+   }
+  },
+  "eilen": {
+   "word": "eilen",
+   "pos": "adv",
+   "ipa": "ˈeilen",
+   "gl": {
+    "vi": "hôm qua",
+    "en": "yesterday",
+    "es": "ayer",
+    "pt": "ontem",
+    "fr": "hier",
+    "de": "gestern",
+    "id": "kemarin",
+    "th": "เมื่อวาน",
+    "zh": "昨天",
+    "ja": "昨日",
+    "ko": "어제",
+    "hi": "कल (बीता हुआ)",
+    "ar": "أمس",
+    "ru": "вчера",
+    "tr": "dün"
+   },
+   "ex": {
+    "fi": "Eilen satoi lunta.",
+    "en": "It snowed yesterday."
+   }
+  },
+  "neljä": {
+   "word": "neljä",
+   "pos": "num",
+   "ipa": "ˈneljæ",
+   "gl": {
+    "vi": "bốn",
+    "en": "four",
+    "es": "cuatro",
+    "pt": "quatro",
+    "fr": "quatre",
+    "de": "vier",
+    "id": "empat",
+    "th": "สี่",
+    "zh": "四",
+    "ja": "四",
+    "ko": "넷, 사",
+    "hi": "चार",
+    "ar": "أربعة",
+    "ru": "четыре",
+    "tr": "dört"
+   },
+   "ex": {
+    "fi": "Perheessä on neljä lasta.",
+    "en": "There are four children in the family."
+   }
+  },
+  "kaunis": {
+   "word": "kaunis",
+   "pos": "adj",
+   "ipa": "ˈkɑunis",
+   "gl": {
+    "vi": "đẹp",
+    "en": "beautiful",
+    "es": "bonito, hermoso",
+    "pt": "bonito, belo",
+    "fr": "beau",
+    "de": "schön",
+    "id": "indah, cantik",
+    "th": "สวยงาม",
+    "zh": "美丽的",
+    "ja": "美しい",
+    "ko": "아름다운",
+    "hi": "सुंदर",
+    "ar": "جميل",
+    "ru": "красивый",
+    "tr": "güzel"
+   },
+   "ex": {
+    "fi": "Tänään on kaunis päivä.",
+    "en": "It is a beautiful day today."
+   }
+  },
+  "pysyä": {
+   "word": "pysyä",
+   "pos": "v",
+   "ipa": "ˈpysyæ",
+   "gl": {
+    "vi": "ở lại, giữ nguyên",
+    "en": "to stay, to remain",
+    "es": "quedarse, permanecer",
+    "pt": "ficar, permanecer",
+    "fr": "rester",
+    "de": "bleiben",
+    "id": "tetap tinggal",
+    "th": "อยู่, คงอยู่",
+    "zh": "停留, 保持",
+    "ja": "とどまる",
+    "ko": "머무르다, 유지하다",
+    "hi": "रहना, बने रहना",
+    "ar": "يبقى",
+    "ru": "оставаться",
+    "tr": "kalmak"
+   },
+   "ex": {
+    "fi": "Pysy täällä.",
+    "en": "Stay here."
+   },
+   "exForm": "Pysy"
+  },
+  "kello": {
+   "word": "kello",
+   "pos": "n",
+   "plural": "kellot",
+   "ipa": "ˈkelːo",
+   "gl": {
+    "vi": "đồng hồ",
+    "en": "clock, watch",
+    "es": "reloj",
+    "pt": "relógio",
+    "fr": "horloge, montre",
+    "de": "Uhr",
+    "id": "jam",
+    "th": "นาฬิกา",
+    "zh": "钟, 表",
+    "ja": "時計",
+    "ko": "시계",
+    "hi": "घड़ी",
+    "ar": "ساعة",
+    "ru": "часы",
+    "tr": "saat"
+   },
+   "ex": {
+    "fi": "Seinällä on suuri kello.",
+    "en": "There is a big clock on the wall."
+   }
+  },
+  "liikaa": {
+   "word": "liikaa",
+   "pos": "adv",
+   "ipa": "ˈliːkɑː",
+   "gl": {
+    "vi": "quá nhiều",
+    "en": "too much",
+    "es": "demasiado",
+    "pt": "demais",
+    "fr": "trop",
+    "de": "zu viel",
+    "id": "terlalu banyak",
+    "th": "มากเกินไป",
+    "zh": "太多",
+    "ja": "～すぎる, 過度に",
+    "ko": "너무 많이",
+    "hi": "बहुत ज़्यादा",
+    "ar": "أكثر من اللازم",
+    "ru": "слишком много",
+    "tr": "fazla"
+   },
+   "ex": {
+    "fi": "Söin liikaa.",
+    "en": "I ate too much."
+   }
+  },
+  "kuulla": {
+   "word": "kuulla",
+   "pos": "v",
+   "ipa": "ˈkuːlːɑ",
+   "gl": {
+    "vi": "nghe thấy",
+    "en": "to hear",
+    "es": "oír",
+    "pt": "ouvir",
+    "fr": "entendre",
+    "de": "hören",
+    "id": "mendengar",
+    "th": "ได้ยิน",
+    "zh": "听见",
+    "ja": "聞こえる, 聞く",
+    "ko": "듣다",
+    "hi": "सुनाई देना, सुनना",
+    "ar": "يسمع",
+    "ru": "слышать",
+    "tr": "duymak"
+   },
+   "ex": {
+    "fi": "En kuule sinua.",
+    "en": "I cannot hear you."
+   },
+   "exForm": "kuule"
+  },
+  "tuntea": {
+   "word": "tuntea",
+   "pos": "v",
+   "ipa": "ˈtunteɑ",
+   "gl": {
+    "vi": "biết (ai), cảm thấy",
+    "en": "to know (someone), to feel",
+    "es": "conocer, sentir",
+    "pt": "conhecer, sentir",
+    "fr": "connaître, sentir",
+    "de": "kennen, fühlen",
+    "id": "mengenal, merasakan",
+    "th": "รู้จัก, รู้สึก",
+    "zh": "认识, 感觉",
+    "ja": "知っている, 感じる",
+    "ko": "알다, 느끼다",
+    "hi": "जानना, महसूस करना",
+    "ar": "يعرف، يشعر",
+    "ru": "знать (кого-то), чувствовать",
+    "tr": "tanımak, hissetmek"
+   },
+   "ex": {
+    "fi": "Tunnen hänet hyvin.",
+    "en": "I know him well."
+   },
+   "exForm": "Tunnen"
+  },
+  "senkin": {
+   "skip": "clitic form (se + -kin), also an intensifier used in insults"
+  },
+  "mieli": {
+   "word": "mieli",
+   "pos": "n",
+   "plural": "mielet",
+   "ipa": "ˈmieli",
+   "gl": {
+    "vi": "tâm trí, ý kiến",
+    "en": "mind, opinion",
+    "es": "mente, opinión",
+    "pt": "mente, opinião",
+    "fr": "esprit, avis",
+    "de": "Sinn, Meinung",
+    "id": "pikiran, pendapat",
+    "th": "จิตใจ, ความคิดเห็น",
+    "zh": "心思, 看法",
+    "ja": "心, 意見",
+    "ko": "마음, 의견",
+    "hi": "मन, राय",
+    "ar": "ذهن، رأي",
+    "ru": "ум, мнение",
+    "tr": "akıl, fikir"
+   },
+   "ex": {
+    "fi": "Mitä mieltä olet?",
+    "en": "What do you think?"
+   },
+   "exForm": "mieltä"
+  },
+  "varten": {
+   "word": "varten",
+   "pos": "prep",
+   "ipa": "ˈʋɑrten",
+   "gl": {
+    "vi": "dành cho, để",
+    "en": "for",
+    "es": "para",
+    "pt": "para",
+    "fr": "pour",
+    "de": "für",
+    "id": "untuk",
+    "th": "สำหรับ",
+    "zh": "为了",
+    "ja": "～のために",
+    "ko": "~을 위해",
+    "hi": "के लिए",
+    "ar": "من أجل",
+    "ru": "для",
+    "tr": "için"
+   },
+   "ex": {
+    "fi": "Tämä lahja on sinua varten.",
+    "en": "This present is for you."
+   }
+  },
+  "mukava": {
+   "word": "mukava",
+   "pos": "adj",
+   "ipa": "ˈmukɑʋɑ",
+   "gl": {
+    "vi": "dễ chịu, tử tế",
+    "en": "nice, comfortable",
+    "es": "agradable, cómodo",
+    "pt": "agradável, confortável",
+    "fr": "agréable, sympathique",
+    "de": "nett, bequem",
+    "id": "ramah, nyaman",
+    "th": "ใจดี, สบาย",
+    "zh": "和气的, 舒适的",
+    "ja": "感じのいい, 快適な",
+    "ko": "친절한, 편안한",
+    "hi": "अच्छा, आरामदायक",
+    "ar": "لطيف، مريح",
+    "ru": "приятный, удобный",
+    "tr": "hoş, rahat"
+   },
+   "ex": {
+    "fi": "Naapurimme on todella mukava.",
+    "en": "Our neighbour is really nice."
+   }
+  },
+  "dollari": {
+   "word": "dollari",
+   "pos": "n",
+   "plural": "dollarit",
+   "ipa": "ˈdolːɑri",
+   "gl": {
+    "vi": "đô la",
+    "en": "dollar",
+    "es": "dólar",
+    "pt": "dólar",
+    "fr": "dollar",
+    "de": "Dollar",
+    "id": "dolar",
+    "th": "ดอลลาร์",
+    "zh": "美元",
+    "ja": "ドル",
+    "ko": "달러",
+    "hi": "डॉलर",
+    "ar": "دولار",
+    "ru": "доллар",
+    "tr": "dolar"
+   },
+   "ex": {
+    "fi": "Se maksaa kymmenen dollaria.",
+    "en": "It costs ten dollars."
+   },
+   "exForm": "dollaria"
+  },
+  "hitto": {
+   "word": "hitto",
+   "pos": "interj",
+   "ipa": "ˈhitːo",
+   "gl": {
+    "vi": "chết tiệt",
+    "en": "darn, damn",
+    "es": "caray, diablos",
+    "pt": "droga",
+    "fr": "zut",
+    "de": "Mist, verflixt",
+    "id": "sial",
+    "th": "บ้าจริง",
+    "zh": "该死, 糟了",
+    "ja": "ちくしょう",
+    "ko": "제기랄, 이런",
+    "hi": "धत् तेरे की",
+    "ar": "تبًّا",
+    "ru": "чёрт",
+    "tr": "kahretsin"
+   },
+   "ex": {
+    "fi": "Voi hitto, unohdin avaimet!",
+    "en": "Oh darn, I forgot the keys!"
+   }
+  },
+  "kerto": {
+   "word": "kertoa",
+   "pos": "v",
+   "ipa": "ˈkertoɑ",
+   "gl": {
+    "vi": "kể",
+    "en": "to tell",
+    "es": "contar",
+    "pt": "contar",
+    "fr": "raconter",
+    "de": "erzählen",
+    "id": "menceritakan",
+    "th": "เล่า, บอก",
+    "zh": "讲, 告诉",
+    "ja": "話す, 伝える",
+    "ko": "이야기하다, 말해 주다",
+    "hi": "बताना",
+    "ar": "يخبر",
+    "ru": "рассказывать",
+    "tr": "anlatmak"
+   },
+   "ex": {
+    "fi": "Kerron sinulle tarinan.",
+    "en": "I will tell you a story."
+   },
+   "exForm": "Kerron"
+  },
+  "kotona": {
+   "word": "kotona",
+   "pos": "adv",
+   "ipa": "ˈkotonɑ",
+   "gl": {
+    "vi": "ở nhà",
+    "en": "at home",
+    "es": "en casa",
+    "pt": "em casa",
+    "fr": "à la maison, chez soi",
+    "de": "zu Hause",
+    "id": "di rumah",
+    "th": "ที่บ้าน",
+    "zh": "在家",
+    "ja": "家で, 家に",
+    "ko": "집에",
+    "hi": "घर पर",
+    "ar": "في البيت",
+    "ru": "дома",
+    "tr": "evde"
+   },
+   "ex": {
+    "fi": "Olen tänään kotona.",
+    "en": "I am at home today."
+   }
+  },
+  "niistää": {
+   "word": "ne",
+   "pos": "pron",
+   "ipa": "ˈne",
+   "gl": {
+    "vi": "chúng, những cái đó",
+    "en": "they, those",
+    "es": "ellos, esos",
+    "pt": "eles, esses",
+    "fr": "ils, ceux-là",
+    "de": "sie, die",
+    "id": "mereka, itu",
+    "th": "พวกมัน, เหล่านั้น",
+    "zh": "它们, 那些",
+    "ja": "それら",
+    "ko": "그것들",
+    "hi": "वे",
+    "ar": "هم، تلك",
+    "ru": "они, те",
+    "tr": "onlar"
+   },
+   "ex": {
+    "fi": "Pidätkö niistä?",
+    "en": "Do you like them?"
+   },
+   "exForm": "niistä"
+  },
+  "melkein": {
+   "word": "melkein",
+   "pos": "adv",
+   "ipa": "ˈmelkein",
+   "gl": {
+    "vi": "gần như",
+    "en": "almost",
+    "es": "casi",
+    "pt": "quase",
+    "fr": "presque",
+    "de": "fast, beinahe",
+    "id": "hampir",
+    "th": "เกือบ",
+    "zh": "几乎",
+    "ja": "ほとんど",
+    "ko": "거의",
+    "hi": "लगभग",
+    "ar": "تقريبًا",
+    "ru": "почти",
+    "tr": "neredeyse"
+   },
+   "ex": {
+    "fi": "Olen melkein valmis.",
+    "en": "I am almost ready."
+   }
+  },
+  "näkyä": {
+   "word": "näyttää",
+   "pos": "v",
+   "ipa": "ˈnæytːæː",
+   "gl": {
+    "vi": "cho xem, trông có vẻ",
+    "en": "to show, to seem",
+    "es": "mostrar, parecer",
+    "pt": "mostrar, parecer",
+    "fr": "montrer, sembler",
+    "de": "zeigen, aussehen",
+    "id": "menunjukkan, tampak",
+    "th": "แสดง, ดูเหมือน",
+    "zh": "给…看, 看起来",
+    "ja": "見せる, ～に見える",
+    "ko": "보여 주다, ~처럼 보이다",
+    "hi": "दिखाना, लगना",
+    "ar": "يُري، يبدو",
+    "ru": "показывать, выглядеть",
+    "tr": "göstermek, görünmek"
+   },
+   "ex": {
+    "fi": "Näytä minulle kuva.",
+    "en": "Show me the picture."
+   },
+   "exForm": "Näytä"
+  },
+  "meistää": {
+   "word": "me",
+   "pos": "pron",
+   "ipa": "ˈme",
+   "gl": {
+    "vi": "chúng tôi, chúng ta",
+    "en": "we, us",
+    "es": "nosotros",
+    "pt": "nós",
+    "fr": "nous",
+    "de": "wir, uns",
+    "id": "kami, kita",
+    "th": "พวกเรา",
+    "zh": "我们",
+    "ja": "私たち",
+    "ko": "우리",
+    "hi": "हम",
+    "ar": "نحن",
+    "ru": "мы",
+    "tr": "biz"
+   },
+   "ex": {
+    "fi": "Pidätkö meistä?",
+    "en": "Do you like us?"
+   },
+   "exForm": "meistä"
+  },
+  "tunne": {
+   "word": "tunne",
+   "pos": "n",
+   "plural": "tunteet",
+   "ipa": "ˈtunːe",
+   "gl": {
+    "vi": "cảm giác, cảm xúc",
+    "en": "feeling, emotion",
+    "es": "sentimiento, sensación",
+    "pt": "sentimento, sensação",
+    "fr": "sentiment, sensation",
+    "de": "Gefühl",
+    "id": "perasaan",
+    "th": "ความรู้สึก",
+    "zh": "感觉, 情感",
+    "ja": "気持ち, 感情",
+    "ko": "느낌, 감정",
+    "hi": "भावना",
+    "ar": "شعور",
+    "ru": "чувство",
+    "tr": "duygu, his"
+   },
+   "ex": {
+    "fi": "Se on hyvä tunne.",
+    "en": "It is a good feeling."
+   }
+  }
+ },
+ "auditA": {
+  "tee": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "tuli": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "kota": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "muuttaa": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "vuosi": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "jotka": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "tähän": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "oleva": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "sano": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "ajan": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "tuota": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "silti": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "viedä": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "jota": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "osa": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "viime": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "alas": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "paikka": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "tein": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "kuulua": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "ketään": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "ajatella": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "ylös": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "okei": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "alkaa": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "ymmärtää": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "hetki": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "ohi": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "sama": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "hieman": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "yli": {
+   "ok": true,
+   "score": 4,
+   "why": "Used postpositionally though labelled prep; acceptable"
+  },
+  "muistaa": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "yrittää": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "kuunnella": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "oikea": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "riittää": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "neiti": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "toivottavasti": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "tarkoittaa": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "vanha": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "kuolla": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "poissa": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "läpi": {
+   "ok": true,
+   "score": 4,
+   "why": "Used postpositionally though labelled prep; acceptable"
+  },
+  "voinen": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "muuten": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "soittaa": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "pyytää": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "nopeasti": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "oikeasti": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "täysin": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "nimi": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "kunnes": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "löytää": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "vasta": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "tarpeeksi": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "työ": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "käyttää": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "poliisi": {
+   "ok": true,
+   "score": 4,
+   "why": "'Soita poliisi' is common but 'Soita poliisille' is more formal"
+  },
+  "asti": {
+   "ok": true,
+   "score": 4,
+   "why": "Postposition labelled prep; acceptable"
+  },
+  "viisi": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "irti": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "kohta": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "kuulostaa": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "kuitenkin": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "tahansa": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "kiltti": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "tulo": {
+   "ok": true,
+   "score": 4,
+   "why": "Example uses lexicalized 'tulossa' (coming), a slightly indirect use of the noun"
+  },
+  "kiva": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "ainakin": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "hiljaa": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "mukana": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "eli": {
+   "ok": false,
+   "score": 2,
+   "why": "Example unnatural: 'lääkäri eli tohtori' equates physician with doctorate title; tautological, misleading usage of eli"
+  },
+  "sellainen": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "pakko": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "ensimmäinen": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "eilen": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "neljä": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "kaunis": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "pysyä": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "kello": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "liikaa": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "kuulla": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "tuntea": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "mieli": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "varten": {
+   "ok": true,
+   "score": 4,
+   "why": "Postposition labelled prep; acceptable"
+  },
+  "mukava": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "dollari": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "hitto": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "kerto": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "kotona": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "niistää": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "melkein": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "näkyä": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "meistää": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  },
+  "tunne": {
+   "ok": true,
+   "score": 5,
+   "why": "accurate and natural"
+  }
+ },
+ "auditB": {
+  "tee": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "tuli": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "kota": {
+   "ok": true,
+   "score": 5,
+   "why": "koti entry correct; illative kotiin fine"
+  },
+  "muuttaa": {
+   "ok": true,
+   "score": 5,
+   "why": "correct (move house sense)"
+  },
+  "vuosi": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "jotka": {
+   "ok": true,
+   "score": 4,
+   "why": "correct; tr gloss slightly clumsy"
+  },
+  "tähän": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "oleva": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "sano": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "ajan": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "tuota": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "silti": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "viedä": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "jota": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "osa": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "viime": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "alas": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "paikka": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "tein": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "kuulua": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "ketään": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "ajatella": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "ylös": {
+   "ok": true,
+   "score": 5,
+   "why": "correct; idiom 'kello on jo paljon' well rendered"
+  },
+  "okei": {
+   "ok": true,
+   "score": 4,
+   "why": "informal but standard-accepted interjection"
+  },
+  "alkaa": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "ymmärtää": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "hetki": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "ohi": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "sama": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "hieman": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "yli": {
+   "ok": true,
+   "score": 4,
+   "why": "adposition (postposition) tagged prep; acceptable"
+  },
+  "muistaa": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "yrittää": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "kuunnella": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "oikea": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "riittää": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "neiti": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "toivottavasti": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "tarkoittaa": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "vanha": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "kuolla": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "poissa": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "läpi": {
+   "ok": true,
+   "score": 4,
+   "why": "postposition tagged prep; acceptable"
+  },
+  "voinen": {
+   "ok": true,
+   "score": 5,
+   "why": "voida entry correct"
+  },
+  "muuten": {
+   "ok": true,
+   "score": 4,
+   "why": "zh gloss 顺便问一下 over-specific but not wrong"
+  },
+  "soittaa": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "pyytää": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "nopeasti": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "oikeasti": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "täysin": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "nimi": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "kunnes": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "löytää": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "vasta": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "tarpeeksi": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "työ": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "käyttää": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "poliisi": {
+   "ok": false,
+   "score": 2,
+   "why": "'Soita poliisi!' nonstandard; kirjakieli 'Soita poliisille!'"
+  },
+  "asti": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "viisi": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "irti": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "kohta": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "kuulostaa": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "kuitenkin": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "tahansa": {
+   "ok": false,
+   "score": 3,
+   "why": "POS wrong: tahansa is a particle, not a pronoun"
+  },
+  "kiltti": {
+   "ok": false,
+   "score": 3,
+   "why": "'Meidän koira' is puhekieli; standard 'Meidän koiramme'"
+  },
+  "tulo": {
+   "ok": true,
+   "score": 4,
+   "why": "correct; 'tulossa' lexicalized use"
+  },
+  "kiva": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "ainakin": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "hiljaa": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "mukana": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "eli": {
+   "ok": false,
+   "score": 2,
+   "why": "example equates lääkäri with tohtori (inaccurate); 'or' gloss misleading for 'i.e.'"
+  },
+  "sellainen": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "pakko": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "ensimmäinen": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "eilen": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "neljä": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "kaunis": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "pysyä": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "kello": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "liikaa": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "kuulla": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "tuntea": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "mieli": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "varten": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "mukava": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "dollari": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "hitto": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "kerto": {
+   "ok": true,
+   "score": 5,
+   "why": "kertoa entry correct"
+  },
+  "kotona": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "niistää": {
+   "ok": true,
+   "score": 5,
+   "why": "ne entry correct"
+  },
+  "melkein": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  },
+  "näkyä": {
+   "ok": true,
+   "score": 4,
+   "why": "näyttää entry correct and consistent"
+  },
+  "meistää": {
+   "ok": true,
+   "score": 5,
+   "why": "me entry correct"
+  },
+  "tunne": {
+   "ok": true,
+   "score": 5,
+   "why": "correct"
+  }
+ },
+ "bt": {
+  "tee": {
+   "bt": {
+    "vi": "to do",
+    "es": "to do/make",
+    "pt": "to do/make",
+    "fr": "to do/make",
+    "de": "to make, to do",
+    "id": "to do, to make",
+    "th": "to do",
+    "zh": "to do",
+    "ja": "to do",
+    "ko": "to do",
+    "hi": "to do",
+    "ar": "does, makes",
+    "ru": "to do",
+    "tr": "to do/make"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "tuli": {
+   "bt": {
+    "vi": "to arrive, come",
+    "es": "to come",
+    "pt": "to come",
+    "fr": "to come",
+    "de": "to come",
+    "id": "to come",
+    "th": "to come",
+    "zh": "to come",
+    "ja": "to come",
+    "ko": "to come",
+    "hi": "to come",
+    "ar": "comes",
+    "ru": "to come, arrive",
+    "tr": "to come"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "kota": {
+   "bt": {
+    "vi": "house, nest",
+    "es": "home, house",
+    "pt": "home, house",
+    "fr": "home, house",
+    "de": "home",
+    "id": "house, home",
+    "th": "home, house",
+    "zh": "home",
+    "ja": "house, own home",
+    "ko": "house, home",
+    "hi": "home, house",
+    "ar": "house, home",
+    "ru": "house, home",
+    "tr": "house, nest"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "muuttaa": {
+   "bt": {
+    "vi": "to move house",
+    "es": "to move house",
+    "pt": "to move house",
+    "fr": "to move house",
+    "de": "to move house",
+    "id": "to move house",
+    "th": "to move house",
+    "zh": "to move house",
+    "ja": "to move house",
+    "ko": "to move house",
+    "hi": "to change house",
+    "ar": "moves (residence)",
+    "ru": "to move",
+    "tr": "to move house"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "vuosi": {
+   "bt": {
+    "vi": "year",
+    "es": "year",
+    "pt": "year",
+    "fr": "year",
+    "de": "year",
+    "id": "year",
+    "th": "year",
+    "zh": "year",
+    "ja": "year",
+    "ko": "year",
+    "hi": "year",
+    "ar": "year",
+    "ru": "year",
+    "tr": "year"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "jotka": {
+   "bt": {
+    "vi": "the person who, the thing that",
+    "es": "that, who",
+    "pt": "that, who",
+    "fr": "who",
+    "de": "who, which, that",
+    "id": "which, who",
+    "th": "that, which",
+    "zh": "... which (relative pronoun)",
+    "ja": "(person/thing) who does (relative pronoun)",
+    "ko": "who does (relative pronoun)",
+    "hi": "who, which",
+    "ar": "who, which",
+    "ru": "which, who",
+    "tr": "who, that ...-ing"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "tähän": {
+   "bt": {
+    "vi": "this, this one",
+    "es": "this",
+    "pt": "this",
+    "fr": "this",
+    "de": "this",
+    "id": "this",
+    "th": "this",
+    "zh": "this, this one",
+    "ja": "this one, this",
+    "ko": "this, this thing",
+    "hi": "this",
+    "ar": "this",
+    "ru": "this",
+    "tr": "this"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "oleva": {
+   "bt": {
+    "vi": "being at, existing",
+    "es": "that is, existing",
+    "pt": "that is, existing",
+    "fr": "that is, existing",
+    "de": "located, being",
+    "id": "that is located, that exists",
+    "th": "that is at, that exists",
+    "zh": "located in..., existing",
+    "ja": "located in/at",
+    "ko": "located at",
+    "hi": "situated, present",
+    "ar": "the existing",
+    "ru": "located, available",
+    "tr": "located, existing"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "sano": {
+   "bt": {
+    "vi": "to say",
+    "es": "to say",
+    "pt": "to say",
+    "fr": "to say",
+    "de": "to say",
+    "id": "to say",
+    "th": "to speak, tell",
+    "zh": "to say",
+    "ja": "to say",
+    "ko": "to speak, say",
+    "hi": "to say",
+    "ar": "says",
+    "ru": "to say",
+    "tr": "to say"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "ajan": {
+   "bt": {
+    "vi": "time",
+    "es": "time",
+    "pt": "time",
+    "fr": "time",
+    "de": "time",
+    "id": "time",
+    "th": "time",
+    "zh": "time",
+    "ja": "time",
+    "ko": "time",
+    "hi": "time",
+    "ar": "time",
+    "ru": "time",
+    "tr": "time"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "tuota": {
+   "bt": {
+    "vi": "that over there, that",
+    "es": "that, that over there",
+    "pt": "that, that over there",
+    "fr": "this/that",
+    "de": "that one, that one there",
+    "id": "that",
+    "th": "that, that over there",
+    "zh": "that, that one",
+    "ja": "that one, that (over there)",
+    "ko": "that, that thing (over there)",
+    "hi": "that",
+    "ar": "that",
+    "ru": "that",
+    "tr": "that"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "silti": {
+   "bt": {
+    "vi": "still, even so",
+    "es": "even so",
+    "pt": "even so",
+    "fr": "all the same",
+    "de": "nevertheless",
+    "id": "still",
+    "th": "even so",
+    "zh": "still",
+    "ja": "even so",
+    "ko": "even so",
+    "hi": "still, even then",
+    "ar": "nevertheless",
+    "ru": "all the same",
+    "tr": "still"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "viedä": {
+   "bt": {
+    "vi": "to carry off, take away",
+    "es": "to take, carry",
+    "pt": "to take, carry",
+    "fr": "to take (thing/person) away",
+    "de": "to bring, take away",
+    "id": "to take away",
+    "th": "to take (thing), take (person)",
+    "zh": "to take to, take away",
+    "ja": "to take (thing/person)",
+    "ko": "to take (thing/person)",
+    "hi": "to take away",
+    "ar": "takes to",
+    "ru": "to carry, drive somewhere",
+    "tr": "to take (somewhere)"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "jota": {
+   "bt": {
+    "vi": "the person who, the thing that",
+    "es": "that, who",
+    "pt": "that, who",
+    "fr": "who, that",
+    "de": "who, which, that",
+    "id": "which, who",
+    "th": "that, which",
+    "zh": "... which (relative pronoun)",
+    "ja": "(person/thing) who does (relative pronoun)",
+    "ko": "who does (relative pronoun)",
+    "hi": "who, which",
+    "ar": "who, which",
+    "ru": "which, who",
+    "tr": "who, that ...-ing"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "osa": {
+   "bt": {
+    "vi": "part",
+    "es": "part",
+    "pt": "part",
+    "fr": "part",
+    "de": "part",
+    "id": "part",
+    "th": "part",
+    "zh": "part",
+    "ja": "part",
+    "ko": "part",
+    "hi": "part",
+    "ar": "part",
+    "ru": "part",
+    "tr": "piece, section"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "viime": {
+   "bt": {
+    "vi": "previous, just past",
+    "es": "past, last",
+    "pt": "past, last",
+    "fr": "last, past",
+    "de": "last, past",
+    "id": "last, ago",
+    "th": "last",
+    "zh": "previous, just past",
+    "ja": "the previous, last",
+    "ko": "last",
+    "hi": "previous",
+    "ar": "past, last",
+    "ru": "last, past",
+    "tr": "last, past"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "alas": {
+   "bt": {
+    "vi": "down",
+    "es": "down",
+    "pt": "downward",
+    "fr": "down below, downward",
+    "de": "down",
+    "id": "downward",
+    "th": "down",
+    "zh": "downward",
+    "ja": "downward",
+    "ko": "downward",
+    "hi": "down",
+    "ar": "downward",
+    "ru": "down",
+    "tr": "down"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "paikka": {
+   "bt": {
+    "vi": "spot, place",
+    "es": "place, spot",
+    "pt": "place",
+    "fr": "place, spot",
+    "de": "place, spot",
+    "id": "place",
+    "th": "place",
+    "zh": "place",
+    "ja": "place",
+    "ko": "place, spot",
+    "hi": "place",
+    "ar": "place",
+    "ru": "place",
+    "tr": "place"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "tein": {
+   "bt": {
+    "vi": "to do",
+    "es": "to do/make",
+    "pt": "to do/make",
+    "fr": "to do/make",
+    "de": "to make, to do",
+    "id": "to do, to make",
+    "th": "to do",
+    "zh": "to do",
+    "ja": "to do",
+    "ko": "to do",
+    "hi": "to do",
+    "ar": "does, makes",
+    "ru": "to do",
+    "tr": "to do/make"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "kuulua": {
+   "bt": {
+    "vi": "to belong to",
+    "es": "to belong",
+    "pt": "to belong",
+    "fr": "to belong",
+    "de": "to belong",
+    "id": "to be the property of",
+    "th": "to be the property of",
+    "zh": "to belong to",
+    "ja": "to belong, to be ...'s",
+    "ko": "to belong",
+    "hi": "to be of (someone)",
+    "ar": "belongs to",
+    "ru": "to belong",
+    "tr": "to belong"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "ketään": {
+   "bt": {
+    "vi": "anyone, no one (negative sentence)",
+    "es": "nobody",
+    "pt": "nobody",
+    "fr": "nobody",
+    "de": "nobody, anyone",
+    "id": "anyone",
+    "th": "who/anyone (in negative sentence)",
+    "zh": "anyone (used in negation)",
+    "ja": "nobody (negative)",
+    "ko": "nobody",
+    "hi": "anyone",
+    "ar": "anyone",
+    "ru": "nobody",
+    "tr": "nobody"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "ajatella": {
+   "bt": {
+    "vi": "to think",
+    "es": "to think",
+    "pt": "to think",
+    "fr": "to think",
+    "de": "to think",
+    "id": "to think",
+    "th": "to think",
+    "zh": "to think, ponder",
+    "ja": "to consider, think",
+    "ko": "to think",
+    "hi": "to think",
+    "ar": "thinks",
+    "ru": "to think",
+    "tr": "to think"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "ylös": {
+   "bt": {
+    "vi": "up, get up",
+    "es": "up",
+    "pt": "upward",
+    "fr": "up above, standing",
+    "de": "up, up onto",
+    "id": "upward, get up",
+    "th": "up",
+    "zh": "upward, up (rise)",
+    "ja": "upward",
+    "ko": "upward",
+    "hi": "up, above",
+    "ar": "upward",
+    "ru": "upward",
+    "tr": "upward"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "okei": {
+   "bt": {
+    "vi": "all right, okay",
+    "es": "okay",
+    "pt": "all right",
+    "fr": "agreed",
+    "de": "okay",
+    "id": "okay",
+    "th": "okay",
+    "zh": "okay",
+    "ja": "okay",
+    "ko": "okay, good",
+    "hi": "all right",
+    "ar": "fine, okay",
+    "ru": "all right, okay",
+    "tr": "okay"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "alkaa": {
+   "bt": {
+    "vi": "to begin",
+    "es": "to start",
+    "pt": "to start",
+    "fr": "to start",
+    "de": "to start, begin",
+    "id": "to start",
+    "th": "to start",
+    "zh": "to start",
+    "ja": "to begin",
+    "ko": "to start",
+    "hi": "to begin",
+    "ar": "begins",
+    "ru": "to begin",
+    "tr": "to start"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "ymmärtää": {
+   "bt": {
+    "vi": "to understand",
+    "es": "to understand",
+    "pt": "to understand",
+    "fr": "to understand",
+    "de": "to understand",
+    "id": "to understand",
+    "th": "to understand",
+    "zh": "to understand",
+    "ja": "to understand",
+    "ko": "to understand",
+    "hi": "to understand",
+    "ar": "understands",
+    "ru": "to understand",
+    "tr": "to understand"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "hetki": {
+   "bt": {
+    "vi": "moment, short while",
+    "es": "moment",
+    "pt": "moment",
+    "fr": "moment, instant",
+    "de": "moment, instant",
+    "id": "moment, a little while",
+    "th": "a moment",
+    "zh": "a brief moment",
+    "ja": "instant, short while",
+    "ko": "instant, a moment",
+    "hi": "moment",
+    "ar": "moment",
+    "ru": "moment, a minute",
+    "tr": "moment"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "ohi": {
+   "bt": {
+    "vi": "past, over",
+    "es": "past, finished",
+    "pt": "past, finished",
+    "fr": "past, finished",
+    "de": "over, past",
+    "id": "past, finished",
+    "th": "passed, finished",
+    "zh": "past, ended",
+    "ja": "passed, ended",
+    "ko": "past, finished",
+    "hi": "passed, ended",
+    "ar": "ended, passed",
+    "ru": "past, behind",
+    "tr": "past, finished"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "sama": {
+   "bt": {
+    "vi": "same, alike",
+    "es": "same",
+    "pt": "same",
+    "fr": "same",
+    "de": "same",
+    "id": "same",
+    "th": "the same",
+    "zh": "identical",
+    "ja": "same",
+    "ko": "same",
+    "hi": "the very same, one and the same",
+    "ar": "same",
+    "ru": "the same, identical",
+    "tr": "same"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "hieman": {
+   "bt": {
+    "vi": "slightly, a bit",
+    "es": "a little",
+    "pt": "a little",
+    "fr": "a little, slightly",
+    "de": "a little, somewhat",
+    "id": "a little",
+    "th": "slightly",
+    "zh": "slightly",
+    "ja": "a little",
+    "ko": "slightly",
+    "hi": "a little",
+    "ar": "slightly",
+    "ru": "a little",
+    "tr": "a bit"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "yli": {
+   "bt": {
+    "vi": "across, over",
+    "es": "over, across",
+    "pt": "over the top of, across",
+    "fr": "over, across",
+    "de": "over",
+    "id": "passing over, above",
+    "th": "across, above",
+    "zh": "cross over, exceed",
+    "ja": "going over",
+    "ko": "beyond, over",
+    "hi": "across, above",
+    "ar": "above, across",
+    "ru": "across, above",
+    "tr": "over, to the other side"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "muistaa": {
+   "bt": {
+    "vi": "to remember",
+    "es": "to remember",
+    "pt": "to remember",
+    "fr": "to remember",
+    "de": "to remember, keep in mind",
+    "id": "to remember",
+    "th": "to remember",
+    "zh": "to remember",
+    "ja": "to remember",
+    "ko": "to remember",
+    "hi": "to keep in mind",
+    "ar": "remembers",
+    "ru": "to remember",
+    "tr": "to remember"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "yrittää": {
+   "bt": {
+    "vi": "to strive, try",
+    "es": "to try",
+    "pt": "to try",
+    "fr": "to try",
+    "de": "to try",
+    "id": "to try",
+    "th": "to try hard",
+    "zh": "to attempt, strive",
+    "ja": "to attempt",
+    "ko": "to strive, attempt",
+    "hi": "to try",
+    "ar": "tries",
+    "ru": "to try",
+    "tr": "to try, work at"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "kuunnella": {
+   "bt": {
+    "vi": "to listen (attentively)",
+    "es": "to listen",
+    "pt": "to listen, hear",
+    "fr": "to listen",
+    "de": "to listen",
+    "id": "to listen",
+    "th": "to listen",
+    "zh": "to listen",
+    "ja": "to listen",
+    "ko": "to hear, listen closely",
+    "hi": "to listen",
+    "ar": "listens",
+    "ru": "to listen",
+    "tr": "to listen"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "oikea": {
+   "bt": {
+    "vi": "correct",
+    "es": "correct",
+    "pt": "right, correct",
+    "fr": "right, correct",
+    "de": "correct",
+    "id": "correct, true",
+    "th": "correct",
+    "zh": "correct",
+    "ja": "correct",
+    "ko": "right, proper",
+    "hi": "correct",
+    "ar": "correct",
+    "ru": "correct",
+    "tr": "correct"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "riittää": {
+   "bt": {
+    "vi": "enough",
+    "es": "to suffice",
+    "pt": "to suffice",
+    "fr": "to suffice",
+    "de": "to be enough",
+    "id": "enough",
+    "th": "sufficient",
+    "zh": "enough",
+    "ja": "to be enough",
+    "ko": "to be sufficient",
+    "hi": "to be enough",
+    "ar": "suffices",
+    "ru": "to suffice, be enough",
+    "tr": "to suffice"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "neiti": {
+   "bt": {
+    "vi": "miss, young lady",
+    "es": "miss",
+    "pt": "miss",
+    "fr": "miss",
+    "de": "miss",
+    "id": "miss",
+    "th": "Miss, young lady",
+    "zh": "miss, young lady",
+    "ja": "young lady",
+    "ko": "young lady, miss",
+    "hi": "miss, maiden",
+    "ar": "miss",
+    "ru": "young lady, miss",
+    "tr": "lady, little lady"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "toivottavasti": {
+   "bt": {
+    "vi": "hopefully",
+    "es": "hopefully",
+    "pt": "hopefully, I hope that",
+    "fr": "I hope, with a bit of luck",
+    "de": "hopefully",
+    "id": "may it be, hopefully",
+    "th": "hoping that",
+    "zh": "hope, if only",
+    "ja": "it is to be hoped, I hope",
+    "ko": "it is hoped",
+    "hi": "it is hoped",
+    "ar": "we hope that",
+    "ru": "I hope",
+    "tr": "I hope"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "tarkoittaa": {
+   "bt": {
+    "vi": "to mean",
+    "es": "to mean",
+    "pt": "to mean",
+    "fr": "to signify, mean",
+    "de": "to signify, mean",
+    "id": "to mean",
+    "th": "to mean that",
+    "zh": "meaning is",
+    "ja": "to mean",
+    "ko": "to mean",
+    "hi": "to mean",
+    "ar": "means",
+    "ru": "to signify",
+    "tr": "to mean"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "vanha": {
+   "bt": {
+    "vi": "old (thing), old (person)",
+    "es": "old",
+    "pt": "old",
+    "fr": "old, ancient",
+    "de": "old",
+    "id": "old (age), old (long-standing)",
+    "th": "old (person), old (thing)",
+    "zh": "old (person), old (thing)",
+    "ja": "old, aged",
+    "ko": "old, long-standing",
+    "hi": "old, elderly",
+    "ar": "old, elderly",
+    "ru": "old",
+    "tr": "old, elderly"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "kuolla": {
+   "bt": {
+    "vi": "to die",
+    "es": "to die",
+    "pt": "to die",
+    "fr": "to die",
+    "de": "to die",
+    "id": "to die, pass away",
+    "th": "to die",
+    "zh": "to die",
+    "ja": "to die",
+    "ko": "to die",
+    "hi": "to die",
+    "ar": "dies",
+    "ru": "to die",
+    "tr": "to die"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "poissa": {
+   "bt": {
+    "vi": "absent",
+    "es": "absent, out",
+    "pt": "absent, out",
+    "fr": "absent",
+    "de": "gone, absent",
+    "id": "not present, gone",
+    "th": "not there, absent",
+    "zh": "not here",
+    "ja": "absent",
+    "ko": "not at one's seat, absent",
+    "hi": "absent",
+    "ar": "absent",
+    "ru": "absent, not in",
+    "tr": "not there, far away"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "läpi": {
+   "bt": {
+    "vi": "through",
+    "es": "through",
+    "pt": "through",
+    "fr": "through",
+    "de": "through",
+    "id": "penetrating, through",
+    "th": "through, past",
+    "zh": "pass through",
+    "ja": "passing through",
+    "ko": "passing through",
+    "hi": "through and through",
+    "ar": "across, through",
+    "ru": "through",
+    "tr": "through the inside"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "voinen": {
+   "bt": {
+    "vi": "can",
+    "es": "can",
+    "pt": "can",
+    "fr": "can",
+    "de": "can",
+    "id": "can, able",
+    "th": "able, can",
+    "zh": "can, may",
+    "ja": "can",
+    "ko": "can",
+    "hi": "can",
+    "ar": "is able",
+    "ru": "can",
+    "tr": "to be able"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "muuten": {
+   "bt": {
+    "vi": "by the way",
+    "es": "by the way",
+    "pt": "by the way",
+    "fr": "by the way, besides",
+    "de": "by the way",
+    "id": "by the way",
+    "th": "by the way",
+    "zh": "asking by the way",
+    "ja": "by the way",
+    "ko": "by the way",
+    "hi": "by the way",
+    "ar": "by the way",
+    "ru": "by the way",
+    "tr": "meanwhile, by the way"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "soittaa": {
+   "bt": {
+    "vi": "to phone",
+    "es": "to call by phone",
+    "pt": "to call, phone",
+    "fr": "to call, phone",
+    "de": "to phone",
+    "id": "to phone",
+    "th": "to call (someone)",
+    "zh": "to make a phone call",
+    "ja": "to phone",
+    "ko": "to phone",
+    "hi": "to phone",
+    "ar": "calls by phone",
+    "ru": "to call",
+    "tr": "to phone"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "pyytää": {
+   "bt": {
+    "vi": "to ask, request",
+    "es": "to ask for",
+    "pt": "to ask for",
+    "fr": "to ask",
+    "de": "to ask, request",
+    "id": "to ask for",
+    "th": "to ask for",
+    "zh": "to request",
+    "ja": "to ask, request",
+    "ko": "to ask a favor",
+    "hi": "to ask for",
+    "ar": "requests",
+    "ru": "to ask",
+    "tr": "to request, want"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "nopeasti": {
+   "bt": {
+    "vi": "fast",
+    "es": "fast, quickly",
+    "pt": "quickly",
+    "fr": "fast, quickly",
+    "de": "fast",
+    "id": "quickly",
+    "th": "quickly",
+    "zh": "fast, swiftly",
+    "ja": "fast",
+    "ko": "quickly",
+    "hi": "quickly",
+    "ar": "quickly",
+    "ru": "quickly",
+    "tr": "quickly"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "oikeasti": {
+   "bt": {
+    "vi": "truly",
+    "es": "truly, really",
+    "pt": "truly, really",
+    "fr": "really",
+    "de": "really",
+    "id": "truly",
+    "th": "really",
+    "zh": "really, actually",
+    "ja": "really",
+    "ko": "really",
+    "hi": "truly",
+    "ar": "truly",
+    "ru": "actually",
+    "tr": "really"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "täysin": {
+   "bt": {
+    "vi": "completely",
+    "es": "completely",
+    "pt": "completely",
+    "fr": "completely",
+    "de": "completely",
+    "id": "fully",
+    "th": "utterly",
+    "zh": "completely",
+    "ja": "completely",
+    "ko": "completely",
+    "hi": "completely",
+    "ar": "completely",
+    "ru": "fully",
+    "tr": "completely"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "nimi": {
+   "bt": {
+    "vi": "name",
+    "es": "name",
+    "pt": "name",
+    "fr": "name",
+    "de": "name",
+    "id": "name",
+    "th": "name",
+    "zh": "name",
+    "ja": "name",
+    "ko": "name",
+    "hi": "name",
+    "ar": "name",
+    "ru": "name, title",
+    "tr": "name"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "kunnes": {
+   "bt": {
+    "vi": "until",
+    "es": "until",
+    "pt": "until",
+    "fr": "until",
+    "de": "until",
+    "id": "until",
+    "th": "until",
+    "zh": "until",
+    "ja": "until",
+    "ko": "until",
+    "hi": "until",
+    "ar": "until",
+    "ru": "until",
+    "tr": "until"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "löytää": {
+   "bt": {
+    "vi": "to find",
+    "es": "to find",
+    "pt": "to find",
+    "fr": "to find",
+    "de": "to find",
+    "id": "to find",
+    "th": "to find",
+    "zh": "to find",
+    "ja": "to find",
+    "ko": "to find, discover",
+    "hi": "to manage to find",
+    "ar": "finds",
+    "ru": "to find",
+    "tr": "to find"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "vasta": {
+   "bt": {
+    "vi": "only after long, only just",
+    "es": "not until, barely",
+    "pt": "only, barely",
+    "fr": "only, not before",
+    "de": "only, not until",
+    "id": "only just, only then",
+    "th": "only just, not until",
+    "zh": "only then, only",
+    "ja": "finally, not until",
+    "ko": "only at, barely",
+    "hi": "only then, just now",
+    "ar": "not ... except",
+    "ru": "only, merely",
+    "tr": "only, just recently"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "tarpeeksi": {
+   "bt": {
+    "vi": "enough",
+    "es": "sufficient, enough",
+    "pt": "sufficient, enough",
+    "fr": "enough",
+    "de": "enough",
+    "id": "enough",
+    "th": "enough",
+    "zh": "enough",
+    "ja": "sufficiently",
+    "ko": "sufficiently",
+    "hi": "enough, sufficient",
+    "ar": "enough",
+    "ru": "enough",
+    "tr": "sufficiently"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "työ": {
+   "bt": {
+    "vi": "work",
+    "es": "work",
+    "pt": "work",
+    "fr": "work",
+    "de": "work",
+    "id": "job",
+    "th": "work",
+    "zh": "work, job",
+    "ja": "work, job",
+    "ko": "work",
+    "hi": "work",
+    "ar": "work",
+    "ru": "work",
+    "tr": "work, job"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "käyttää": {
+   "bt": {
+    "vi": "to use",
+    "es": "to use",
+    "pt": "to use",
+    "fr": "to use",
+    "de": "to use",
+    "id": "to use",
+    "th": "to use",
+    "zh": "to use",
+    "ja": "to use",
+    "ko": "to use",
+    "hi": "to use",
+    "ar": "uses",
+    "ru": "to use",
+    "tr": "to use"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "poliisi": {
+   "bt": {
+    "vi": "police",
+    "es": "police",
+    "pt": "police",
+    "fr": "police, police officer",
+    "de": "police, police officer",
+    "id": "police",
+    "th": "police",
+    "zh": "police",
+    "ja": "police, police officer",
+    "ko": "police",
+    "hi": "police",
+    "ar": "police",
+    "ru": "police, police officer",
+    "tr": "police"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "asti": {
+   "bt": {
+    "vi": "until",
+    "es": "until, up to",
+    "pt": "until, up to",
+    "fr": "up to",
+    "de": "until, up to",
+    "id": "until",
+    "th": "up to",
+    "zh": "up until",
+    "ja": "until",
+    "ko": "until, up to",
+    "hi": "up to",
+    "ar": "until",
+    "ru": "up to",
+    "tr": "up to"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "viisi": {
+   "bt": {
+    "vi": "five",
+    "es": "five",
+    "pt": "five",
+    "fr": "five",
+    "de": "five",
+    "id": "five",
+    "th": "five",
+    "zh": "five",
+    "ja": "five",
+    "ko": "five",
+    "hi": "five",
+    "ar": "five",
+    "ru": "five",
+    "tr": "five"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "irti": {
+   "bt": {
+    "vi": "come loose, slip off",
+    "es": "loose",
+    "pt": "loose",
+    "fr": "detached, let go",
+    "de": "loose, off",
+    "id": "come off, loose",
+    "th": "come loose, let go",
+    "zh": "loosen, detach",
+    "ja": "apart, come off",
+    "ko": "come off, let go",
+    "hi": "separate, loose",
+    "ar": "detached, untie",
+    "ru": "away, separately",
+    "tr": "separate, free"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "kohta": {
+   "bt": {
+    "vi": "about to, in a while",
+    "es": "soon, right away",
+    "pt": "in a little while, soon",
+    "fr": "soon",
+    "de": "shortly, soon",
+    "id": "in a moment",
+    "th": "in a little while",
+    "zh": "right away, very soon",
+    "ja": "very soon",
+    "ko": "soon",
+    "hi": "very soon",
+    "ar": "soon",
+    "ru": "soon",
+    "tr": "in a little while"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "kuulostaa": {
+   "bt": {
+    "vi": "sounds like",
+    "es": "to sound, seem",
+    "pt": "to sound, seem",
+    "fr": "to seem",
+    "de": "to sound",
+    "id": "to sound",
+    "th": "sounds",
+    "zh": "sounds like",
+    "ja": "to sound like",
+    "ko": "to sound like",
+    "hi": "to be heard, seem",
+    "ar": "seems (on hearing)",
+    "ru": "to sound",
+    "tr": "to sound"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "kuitenkin": {
+   "bt": {
+    "vi": "however, anyway",
+    "es": "however",
+    "pt": "however",
+    "fr": "however, all the same",
+    "de": "however, nevertheless",
+    "id": "however, anyhow",
+    "th": "however",
+    "zh": "however, still",
+    "ja": "however, even so",
+    "ko": "but, even so",
+    "hi": "still, although",
+    "ar": "nevertheless",
+    "ru": "however, still",
+    "tr": "still, however"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "tahansa": {
+   "bt": {
+    "vi": "any (who, what, when)",
+    "es": "any",
+    "pt": "any",
+    "fr": "no matter, any",
+    "de": "any, no matter (who, what, when)",
+    "id": "whatever, whenever",
+    "th": "any at all",
+    "zh": "no matter, any",
+    "ja": "any ... at all",
+    "ko": "just any",
+    "hi": "any",
+    "ar": "any ... whatsoever",
+    "ru": "-ever, any",
+    "tr": "any"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "kiltti": {
+   "bt": {
+    "vi": "well-behaved, gentle",
+    "es": "good, kind",
+    "pt": "good, kind",
+    "fr": "kind, well-behaved",
+    "de": "sweet, well-behaved",
+    "id": "good, obedient",
+    "th": "kind, obedient",
+    "zh": "well-behaved, kindly",
+    "ja": "kind, quiet",
+    "ko": "good-natured",
+    "hi": "good, obedient",
+    "ar": "kind, obedient",
+    "ru": "kind, obedient",
+    "tr": "well-behaved, good-natured"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "tulo": {
+   "bt": {
+    "vi": "the coming",
+    "es": "arrival",
+    "pt": "arrival, coming",
+    "fr": "arrival, coming",
+    "de": "arrival, coming",
+    "id": "arrival",
+    "th": "the arrival",
+    "zh": "arrival",
+    "ja": "arrival",
+    "ko": "arrival, coming",
+    "hi": "arrival",
+    "ar": "arrival",
+    "ru": "coming, arrival",
+    "tr": "coming"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "kiva": {
+   "bt": {
+    "vi": "fun, nice, cute",
+    "es": "pleasant, nice",
+    "pt": "cool, pleasant",
+    "fr": "nice, great",
+    "de": "nice, lovely",
+    "id": "enjoyable",
+    "th": "good, fun",
+    "zh": "nice, pleasant",
+    "ja": "lovely, fun",
+    "ko": "good, enjoyable",
+    "hi": "good, fun",
+    "ar": "nice",
+    "ru": "pleasant, cool",
+    "tr": "pleasant, nice"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "ainakin": {
+   "bt": {
+    "vi": "at least",
+    "es": "at least",
+    "pt": "at least",
+    "fr": "at least",
+    "de": "at least",
+    "id": "at least",
+    "th": "at least",
+    "zh": "at least",
+    "ja": "at least",
+    "ko": "at least",
+    "hi": "at least",
+    "ar": "at least",
+    "ru": "at least",
+    "tr": "at least"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "hiljaa": {
+   "bt": {
+    "vi": "softly, silently",
+    "es": "in a low voice, in silence",
+    "pt": "softly, in silence",
+    "fr": "softly, in silence",
+    "de": "quietly",
+    "id": "slowly/softly, silent",
+    "th": "softly, quietly",
+    "zh": "in a small voice, quietly",
+    "ja": "quietly",
+    "ko": "quietly",
+    "hi": "slowly, silently",
+    "ar": "quietly",
+    "ru": "quietly",
+    "tr": "silently, slowly"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "mukana": {
+   "bt": {
+    "vi": "carried along, going with",
+    "es": "with oneself, on one",
+    "pt": "with oneself, together",
+    "fr": "with oneself",
+    "de": "there with, along",
+    "id": "joining, brought",
+    "th": "on one's person, joining",
+    "zh": "carried on one, together",
+    "ja": "together, carrying",
+    "ko": "carrying, together",
+    "hi": "along with",
+    "ar": "with you, accompanying",
+    "ru": "with oneself, together",
+    "tr": "with one, together"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "eli": {
+   "bt": {
+    "vi": "that is, or",
+    "es": "that is",
+    "pt": "that is",
+    "fr": "that is to say",
+    "de": "so, or rather",
+    "id": "namely, or",
+    "th": "or in other words",
+    "zh": "that is",
+    "ja": "in short, that is",
+    "ko": "namely",
+    "hi": "that is",
+    "ar": "that is",
+    "ru": "that is",
+    "tr": "that is"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "sellainen": {
+   "bt": {
+    "vi": "like that, that kind",
+    "es": "such, so",
+    "pt": "such, so",
+    "fr": "such, like that",
+    "de": "such a",
+    "id": "like that",
+    "th": "that kind",
+    "zh": "that kind of",
+    "ja": "such",
+    "ko": "such",
+    "hi": "like this, like that",
+    "ar": "like this",
+    "ru": "such",
+    "tr": "like that, like this"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "pakko": {
+   "bt": {
+    "vi": "compulsion",
+    "es": "obligation, necessity",
+    "pt": "obligation, necessity",
+    "fr": "obligation, constraint",
+    "de": "compulsion, a must",
+    "id": "obligation",
+    "th": "necessity",
+    "zh": "must, force",
+    "ja": "necessity, compulsion",
+    "ko": "having no choice, compulsion",
+    "hi": "compulsion",
+    "ar": "compulsion, necessity",
+    "ru": "necessity, compulsion",
+    "tr": "obligation"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "ensimmäinen": {
+   "bt": {
+    "vi": "first",
+    "es": "first",
+    "pt": "first",
+    "fr": "first",
+    "de": "first",
+    "id": "first",
+    "th": "first",
+    "zh": "first",
+    "ja": "first",
+    "ko": "first",
+    "hi": "first",
+    "ar": "the first",
+    "ru": "first",
+    "tr": "first"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "eilen": {
+   "bt": {
+    "vi": "yesterday",
+    "es": "yesterday",
+    "pt": "yesterday",
+    "fr": "yesterday",
+    "de": "yesterday",
+    "id": "yesterday",
+    "th": "yesterday",
+    "zh": "yesterday",
+    "ja": "yesterday",
+    "ko": "yesterday",
+    "hi": "yesterday (past 'kal')",
+    "ar": "yesterday",
+    "ru": "yesterday",
+    "tr": "yesterday"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "neljä": {
+   "bt": {
+    "vi": "four",
+    "es": "four",
+    "pt": "four",
+    "fr": "four",
+    "de": "four",
+    "id": "four",
+    "th": "four",
+    "zh": "four",
+    "ja": "four",
+    "ko": "four",
+    "hi": "four",
+    "ar": "four",
+    "ru": "four",
+    "tr": "four"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "kaunis": {
+   "bt": {
+    "vi": "beautiful",
+    "es": "pretty, beautiful",
+    "pt": "pretty, beautiful",
+    "fr": "beautiful",
+    "de": "beautiful",
+    "id": "beautiful, pretty",
+    "th": "beautiful",
+    "zh": "beautiful",
+    "ja": "beautiful",
+    "ko": "beautiful",
+    "hi": "beautiful",
+    "ar": "beautiful",
+    "ru": "beautiful",
+    "tr": "beautiful"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "pysyä": {
+   "bt": {
+    "vi": "to stay, remain unchanged",
+    "es": "to stay, remain",
+    "pt": "to stay, remain",
+    "fr": "to stay",
+    "de": "to stay",
+    "id": "to keep staying",
+    "th": "to be, remain",
+    "zh": "to stay, keep",
+    "ja": "to remain",
+    "ko": "to stay, maintain",
+    "hi": "to stay, remain",
+    "ar": "stays",
+    "ru": "to remain",
+    "tr": "to stay"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "kello": {
+   "bt": {
+    "vi": "clock, watch",
+    "es": "watch, clock",
+    "pt": "watch, clock",
+    "fr": "clock, watch",
+    "de": "clock, watch",
+    "id": "clock, watch",
+    "th": "clock, watch",
+    "zh": "clock, watch",
+    "ja": "clock, watch",
+    "ko": "clock, watch",
+    "hi": "watch, clock",
+    "ar": "clock, watch",
+    "ru": "clock, watch",
+    "tr": "clock, watch"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "liikaa": {
+   "bt": {
+    "vi": "too much",
+    "es": "too much",
+    "pt": "too much",
+    "fr": "too much",
+    "de": "too much",
+    "id": "too much",
+    "th": "too much",
+    "zh": "too much",
+    "ja": "too, excessively",
+    "ko": "too much",
+    "hi": "very much too much",
+    "ar": "more than necessary",
+    "ru": "too much",
+    "tr": "too much, excess"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "kuulla": {
+   "bt": {
+    "vi": "to hear",
+    "es": "to hear",
+    "pt": "to hear",
+    "fr": "to hear",
+    "de": "to hear",
+    "id": "to hear",
+    "th": "to hear",
+    "zh": "to hear",
+    "ja": "to be audible, to hear",
+    "ko": "to hear",
+    "hi": "to be heard, to hear",
+    "ar": "hears",
+    "ru": "to hear",
+    "tr": "to hear"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "tuntea": {
+   "bt": {
+    "vi": "to know (someone), to feel",
+    "es": "to know, to feel",
+    "pt": "to know, to feel",
+    "fr": "to know, to feel",
+    "de": "to know, to feel",
+    "id": "to know, to feel",
+    "th": "to know (someone), to feel",
+    "zh": "to know (someone), to feel",
+    "ja": "to know, to feel",
+    "ko": "to know, to feel",
+    "hi": "to know, to feel",
+    "ar": "knows, feels",
+    "ru": "to know (someone), to feel",
+    "tr": "to know, to feel"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "mieli": {
+   "bt": {
+    "vi": "mind, opinion",
+    "es": "mind, opinion",
+    "pt": "mind, opinion",
+    "fr": "mind, opinion",
+    "de": "mind/sense, opinion",
+    "id": "mind, opinion",
+    "th": "mind, opinion",
+    "zh": "thoughts, view",
+    "ja": "heart, opinion",
+    "ko": "mind, opinion",
+    "hi": "mind, opinion",
+    "ar": "mind, opinion",
+    "ru": "mind, opinion",
+    "tr": "mind, idea"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "varten": {
+   "bt": {
+    "vi": "meant for, in order to",
+    "es": "for",
+    "pt": "for",
+    "fr": "for",
+    "de": "for",
+    "id": "for",
+    "th": "for",
+    "zh": "for the sake of",
+    "ja": "for the sake of",
+    "ko": "for",
+    "hi": "for",
+    "ar": "for the sake of",
+    "ru": "for",
+    "tr": "for"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "mukava": {
+   "bt": {
+    "vi": "pleasant, kind",
+    "es": "pleasant, comfortable",
+    "pt": "pleasant, comfortable",
+    "fr": "pleasant, likeable",
+    "de": "nice, comfortable",
+    "id": "friendly, comfortable",
+    "th": "kind, comfortable",
+    "zh": "amiable, comfortable",
+    "ja": "likeable, comfortable",
+    "ko": "kind, comfortable",
+    "hi": "good, comfortable",
+    "ar": "nice, comfortable",
+    "ru": "pleasant, convenient/comfortable",
+    "tr": "pleasant, comfortable"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "dollari": {
+   "bt": {
+    "vi": "dollar",
+    "es": "dollar",
+    "pt": "dollar",
+    "fr": "dollar",
+    "de": "dollar",
+    "id": "dollar",
+    "th": "dollar",
+    "zh": "US dollar",
+    "ja": "dollar",
+    "ko": "dollar",
+    "hi": "dollar",
+    "ar": "dollar",
+    "ru": "dollar",
+    "tr": "dollar"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "hitto": {
+   "bt": {
+    "vi": "damn",
+    "es": "gosh, the devil",
+    "pt": "darn",
+    "fr": "darn",
+    "de": "crap, darn",
+    "id": "damn",
+    "th": "darn it",
+    "zh": "damn, oh no",
+    "ja": "damn it",
+    "ko": "damn, oh dear",
+    "hi": "darn",
+    "ar": "damn",
+    "ru": "damn (devil)",
+    "tr": "damn it"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "kerto": {
+   "bt": {
+    "vi": "to recount, tell",
+    "es": "to tell",
+    "pt": "to tell",
+    "fr": "to recount",
+    "de": "to narrate, tell",
+    "id": "to recount",
+    "th": "to relate, tell",
+    "zh": "to tell",
+    "ja": "to speak, convey",
+    "ko": "to tell a story, tell",
+    "hi": "to tell",
+    "ar": "informs, tells",
+    "ru": "to tell",
+    "tr": "to tell, explain"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "kotona": {
+   "bt": {
+    "vi": "at home",
+    "es": "at home",
+    "pt": "at home",
+    "fr": "at home",
+    "de": "at home",
+    "id": "at home",
+    "th": "at home",
+    "zh": "at home",
+    "ja": "at home",
+    "ko": "at home",
+    "hi": "at home",
+    "ar": "at home",
+    "ru": "at home",
+    "tr": "at home"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "niistää": {
+   "bt": {
+    "vi": "they, those things",
+    "es": "they, those",
+    "pt": "they, those",
+    "fr": "they, those ones",
+    "de": "they, those",
+    "id": "they, that",
+    "th": "they (things), those",
+    "zh": "they (things), those",
+    "ja": "those",
+    "ko": "those things",
+    "hi": "they, those",
+    "ar": "they, those",
+    "ru": "they, those",
+    "tr": "they"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "melkein": {
+   "bt": {
+    "vi": "nearly",
+    "es": "almost",
+    "pt": "almost",
+    "fr": "almost",
+    "de": "almost",
+    "id": "almost",
+    "th": "almost",
+    "zh": "almost",
+    "ja": "almost",
+    "ko": "almost",
+    "hi": "almost",
+    "ar": "approximately, almost",
+    "ru": "almost",
+    "tr": "almost"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "näkyä": {
+   "bt": {
+    "vi": "to let see, to look like",
+    "es": "to show, seem",
+    "pt": "to show, seem",
+    "fr": "to show, seem",
+    "de": "to show, look",
+    "id": "to show, appear",
+    "th": "to show, seem",
+    "zh": "show to, look",
+    "ja": "to show, look like",
+    "ko": "to show, look like",
+    "hi": "to show, seem",
+    "ar": "shows, seems",
+    "ru": "to show, look",
+    "tr": "to show, appear"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "meistää": {
+   "bt": {
+    "vi": "we (exclusive), we (inclusive)",
+    "es": "we",
+    "pt": "we",
+    "fr": "we",
+    "de": "we, us",
+    "id": "we (excl.), we (incl.)",
+    "th": "we",
+    "zh": "we",
+    "ja": "we",
+    "ko": "we",
+    "hi": "we",
+    "ar": "we",
+    "ru": "we",
+    "tr": "we"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  },
+  "tunne": {
+   "bt": {
+    "vi": "feeling, emotion",
+    "es": "feeling, sensation",
+    "pt": "feeling, sensation",
+    "fr": "feeling, sensation",
+    "de": "feeling",
+    "id": "feeling",
+    "th": "feeling",
+    "zh": "feeling, emotion",
+    "ja": "feeling, emotion",
+    "ko": "feeling, emotion",
+    "hi": "emotion",
+    "ar": "feeling",
+    "ru": "feeling",
+    "tr": "emotion, feeling"
+   },
+   "same": {
+    "vi": true,
+    "es": true,
+    "pt": true,
+    "fr": true,
+    "de": true,
+    "id": true,
+    "th": true,
+    "zh": true,
+    "ja": true,
+    "ko": true,
+    "hi": true,
+    "ar": true,
+    "ru": true,
+    "tr": true
+   }
+  }
+ },
+ "models": {
+  "gen": "claude-sonnet-5-5",
+  "A": "claude-sonnet-5-5",
+  "B": "claude-opus-5-5",
+  "bt": "claude-sonnet-5-5"
+ }
+}
