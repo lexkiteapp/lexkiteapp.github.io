@@ -20,7 +20,10 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Cài công cụ (ghim bản, thư mục riêng)
-        run: npm i --prefix "$RUNNER_TEMP/lint" --no-audit --no-fund --ignore-scripts eslint@10.16.0 globals@17.15.0 jscpd@4.0.5 knip@6.55.0 typescript@5.6.3 @types/node@22.10.2
+        run: |
+          mkdir -p "$RUNNER_TEMP/lint"
+          cp scripts/lint-gate/package.json scripts/lint-gate/package-lock.json "$RUNNER_TEMP/lint/"
+          npm ci --prefix "$RUNNER_TEMP/lint" --no-audit --no-fund --ignore-scripts
       - name: Ratchet
         run: |
           args=; [ -f scripts/lint-gate/baseline.json ] || args=--write
