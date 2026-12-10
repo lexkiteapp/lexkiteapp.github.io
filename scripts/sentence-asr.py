@@ -20,6 +20,7 @@ def norm(s):
     s = re.sub(r'[()\[\]{}]', ' ', s)
     # Ký hiệu không phải lời: "…", "=", "→", "–" còn sót thành "chữ" trong chữ gốc → WER 0,2 dù đọc đúng (10/12). "°C" đọc là "degrees C". Áp cả hai bên.
     s = re.sub(r'…|\.\.\.|[=→⇒–—/]', ' ', s.replace('°', ' degrees '))
+    s = re.sub(r'(?i)\b7[- ]?ish\b', 'sevenish', s)  # bộ chuẩn hoá tách "7ish" thành hai chữ nên đổi trước nó
     s = re.sub(r'(?i)\bused to\b', 'use to', s)  # "did you use(d) to" đọc y hệt nhau
     return ' '.join(CANON.get(w, w) for w in _N(s).split()).split()
 # Chuẩn hoá ĐỐI XỨNG (áp cho cả chữ gốc lẫn chữ nghe) các cách viết cùng một lời đọc – lượt thử 31/10: "Web site"/"website", "OK"/"Okay",
@@ -30,7 +31,7 @@ CANON = {'website': 'web site', 'websites': 'web sites', 'okay': 'ok', 'anymore'
          'everyday': 'every day', 'healthcare': 'health care', 'fivefold': '5 fold', 'hometown': 'home town', 'danang': 'da nang',
          'mum': 'mom', 'fuelled': 'fueled', 'hugh': 'hue',
          # đồng âm hoàn toàn (nghe không phân biệt được), gồm tên Việt – 11/12
-         'pseudoscientific': 'pseudo scientific', '7ish': 'sevenish', 'hai': 'hi', 'kiem': 'keem', 'minh': 'min', 'whether': 'weather', 'rota': 'rotor'}
+         'pseudoscientific': 'pseudo scientific', 'hai': 'hi', 'kiem': 'keem', 'minh': 'min', 'whether': 'weather', 'rota': 'rotor'}
 def wer(ref, hyp):
     r, h = norm(ref), norm(hyp)
     if not r: return 0.0 if not h else 1.0
