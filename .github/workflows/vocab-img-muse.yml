@@ -25,7 +25,7 @@ jobs:
       LIMIT: ${{ github.event.inputs.limit }}
     steps:
       - uses: actions/checkout@v4
-        with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}' }   # đẩy main qua SSH khoá deploy (ruleset) – docs/CI-RUNNERS.md › required-gate
+        with: { persist-credentials: false }   # zizmor artipacked: job có upload-artifact; khoá deploy chỉ nạp ở bước đẩy
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - uses: actions/setup-python@v5
@@ -55,6 +55,7 @@ jobs:
         env:
           K: '${{ secrets.MEDIA4_DEPLOY_KEY }}'
           LEX_CDN_CHECK: '0'
+          BOT_KEY: '${{ secrets.BOT_DEPLOY_KEY }}'   # đẩy main qua SSH khoá deploy (ruleset) – docs/CI-RUNNERS.md › required-gate
         run: |
           node scripts/vocab-img/scene-publish.mjs --dir m --stage .media-out
           if [ -n "$(ls .media-out/vimg 2>/dev/null)" ]; then
@@ -64,6 +65,10 @@ jobs:
           fi
           REGEN="node scripts/vocab-img/muse.mjs report --dir m && node scripts/vocab-img/scene-publish.mjs --dir m --index >/dev/null && { node scripts/build-lexicon.mjs --write >/dev/null || [ -s dist/lexicon.json ]; }"
           eval "$REGEN"
+          install -m 600 /dev/null $RUNNER_TEMP/botkey && printf '%s\n' "$BOT_KEY" > $RUNNER_TEMP/botkey
+          curl -fsS https://api.github.com/meta | node -e 'let d="";process.stdin.on("data",c=>d+=c).on("end",()=>JSON.parse(d).ssh_keys.forEach(k=>console.log("github.com "+k)))' > $RUNNER_TEMP/known_hosts
+          export GIT_SSH_COMMAND="ssh -i $RUNNER_TEMP/botkey -o IdentitiesOnly=yes -o UserKnownHostsFile=$RUNNER_TEMP/known_hosts"
+          git remote set-url origin "git@github.com:$GITHUB_REPOSITORY.git"
           bash scripts/ci/commit-regen.sh "Ảnh từ vựng (Muse): lượt ${{ github.run_id }}" "$REGEN" content/lexicon/vimg-muse.json content/lexicon/img.json content/lexicon/vimg-scenes.json content/lexicon/vimg-scene-queue.json web/js/lexicon-img.json extension/app/js/lexicon-img.json web/js/vimg extension/app/js/vimg
           { echo '### Ảnh cần tạo lại'; echo '```'; cat m/tao-lai.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
