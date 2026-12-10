@@ -43,7 +43,7 @@
   // Đầu trang: nút Quay lại + dòng nhỏ (kicker) + tiêu đề + vùng phải (đồng hồ, UK/US…)
   K.header = o => `<header class="w-full min-h-14 py-2 flex items-center justify-between gap-2 border-b border-[var(--line)]">
       <button type="button" data-href="${esc(o.back || '#/home')}" aria-label="${esc(t('Quay lại'))}" class="${K.BTN}">${K.ms('arrow_back', 'text-[22px] rtl:-scale-x-100')}</button>
-      <div class="flex-1 min-w-0 flex flex-col">${o.kicker ? `<span class="text-[11px] font-bold uppercase tracking-wider ${K.MUTED}">${esc(o.kicker)}</span>` : ''}<h1 class="tk-display text-lg lg:text-[22px] font-extrabold leading-tight break-words m-0 ${K.INK}">${esc(o.title)}</h1></div>
+      <div class="flex-1 min-w-0 flex flex-col">${o.kicker ? `<span class="text-[11px] font-bold uppercase tracking-wider ${K.MUTED}">${esc(o.kicker)}</span>` : ''}<h1 class="tk-display text-lg lg:text-[22px] font-extrabold leading-tight break-words line-clamp-2 m-0 ${K.INK}" title="${esc(o.title)}">${esc(o.title)}</h1></div>
       ${o.right || ''}</header>`;
   // Khung trang: o.css = tên file CSS màn (usage|letters|path); data-lv2="<màn>" là móc cho test/ảnh; skin = lớp áo cho phần khung cũ còn lại bên trong
   K.frame = o => `<div class="v2s-learn-${o.css}"><div class="${K.ROOT}" data-lv2="${esc(o.id)}"><div class="${K.COL} ${o.skin || ''}">${K.header(o)}${o.sub ? `<p class="mt-2 mb-0 text-[13px] leading-snug ${K.MUTED}">${o.sub}</p>` : ''}<div class="pt-3 flex flex-col gap-4 min-w-0">${o.body}</div></div></div></div>`;
