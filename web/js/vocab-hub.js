@@ -18,11 +18,15 @@
       stats: deck.length ? t('{n} từ · {m} từ đã thuộc', { n: deck.length, m: mastered }) : '', cta: total ? t('Ôn ngay') : t('Học từ mới'),
       href: '#/review' + (App.ux1On() ? '?hub=1' : ''),
       teacher: Chars.slot('ama', { pose: total ? 'point' : 'happy', size: 's', lazy: false }),
-      r: [row('#/path', t('Lộ trình từ vựng'), t('Từng chặng nhỏ, mở khóa dần theo trình độ')), row(lib, t('Thư viện từ'), t('Bộ từ theo chủ đề, kỳ thi và trình độ')), row('#/deck', t('Sổ từ của tôi'), deck.length ? t('{n} từ · {m} từ đã thuộc', { n: deck.length, m: mastered }) : ''), row('#/practice', t('Trò chơi từ vựng'), t('Ghép thẻ, gõ từ, nghe – gõ, trắc nghiệm')), ...(turboOn() ? [row('#/vocab?fast=1', t('Học từ siêu tốc'), t('10 từ: xem ảnh, nghe, nói, chọn tranh'))] : [])],
+      r: [row('#/path', t('Lộ trình từ vựng'), t('Từng chặng nhỏ, mở khóa dần theo trình độ')), row(lib, t('Thư viện từ'), t('Bộ từ theo chủ đề, kỳ thi và trình độ')), row('#/deck', t('Sổ từ của tôi'), deck.length ? t('{n} từ · {m} từ đã thuộc', { n: deck.length, m: mastered }) : ''), row('#/practice', t('Trò chơi từ vựng'), t('Ghép thẻ, gõ từ, nghe – gõ, trắc nghiệm'))],
       p: [pill('#/verb', t('Chia động từ')), pill('#/irregular', t('Động từ bất quy tắc')), pill('#/usage', t('Cách dùng từ')), pill('#/phrases', t('Cụm từ & cấu trúc'))],
     }, null);
     document.body.classList.remove('st', 'v2on'); // ST2.mount bật st + v2on (ẩn thanh trên chung < 1024 px, #view mất lề): tab này dùng thanh trên, #bnav và lề #view chung như Kỹ năng/Thi
     const f = root.querySelector('[data-vh=search]'), q = root.querySelector('[data-vh=q]');
+    // ⚡ thẻ lối vào ngay DƯỚI thẻ ôn (thấy được ở màn đầu): tìm khối chứa nút ôn, là con trực tiếp cùng cấp ô tra từ
+    const box = f.parentElement; let due = box && turboOn() ? root.querySelector(`a[href^="#/review"]`) : null;
+    while (due && due.parentElement !== box) due = due.parentElement;
+    if (due) due.insertAdjacentHTML('afterend', `<a class="btn" data-turbo-entry href="#/vocab?fast=1" style="display:flex;flex-direction:column;gap:2px;white-space:normal;text-align:center;min-height:56px;width:100%;margin:0 0 24px"><b>${UI.icon('zap')} ${t('Học từ siêu tốc')}</b><span class="small muted">${t('10 từ: xem ảnh, nghe, nói, chọn tranh')}</span></a>`);
     // Bàn phím ảo: đưa ô nhập lên vùng nhìn thấy sau khi bàn phím mở xong
     q.addEventListener('focus', () => setTimeout(() => q.scrollIntoView({ block: 'center', behavior: 'smooth' }), 300));
     f.addEventListener('submit', e => { e.preventDefault(); const w = q.value.trim(); location.hash = '#/dict' + (w ? '/' + encodeURIComponent(w) : ''); });

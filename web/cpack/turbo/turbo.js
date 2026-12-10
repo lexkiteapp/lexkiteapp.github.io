@@ -65,16 +65,19 @@
     const t0 = Date.now(), res = [];
     let i = 0, ctl = null, next = null;
     const stop = () => { if (ctl) { ctl.stop(); ctl = null; } };
+    // điện thoại: màn thẻ cao đúng phần còn lại để cụm nút neo đáy, ngay trên thanh tab
+    const fit = () => { const w = view.querySelector('.study-wrap'); if (!w || !matchMedia('(max-width: 1023px)').matches) return; const nav = document.getElementById('bnav'), pad = Math.max(parseFloat(getComputedStyle(view).paddingBottom) || 0, ((nav && nav.offsetHeight) || 0) + 12);
+      w.style.minHeight = `${Math.max(0, innerHeight - w.getBoundingClientRect().top - scrollY - pad)}px`; };
     const head = () => `<div class="study-top"><a class="icon-btn" href="#/vocab" aria-label="${t('Đóng')}">✕</a><div class="progress"><i style="width:${i / list.length * 100}%"></i></div><span class="small muted">${i + 1}/${list.length}</span></div>`;
 
     const show = () => {
       const w = list[i]; let done = false;
       UI.clearRecs(); // bản ghi giọng chỉ ở bộ nhớ, bỏ khi sang từ mới
-      view.innerHTML = `<div class="study-wrap" data-turbo="show">${head()}<div class="card q-card" style="text-align:center">${pic(w, 280)}
+      view.innerHTML = `<div class="study-wrap" data-turbo="show" style="display:flex;flex-direction:column">${head()}<div class="card q-card" style="text-align:center">${pic(w, 280)}
         <div lang="en" style="font-size:2rem;font-weight:800;margin-top:.5rem">${esc(w.word)}</div><div class="ipa" lang="en">${esc(w.ipa || '')}</div><div class="muted">${esc(App.meanOf(w))}</div></div>
-        <div class="row" style="justify-content:center;gap:.5rem"><button class="btn" data-play>${ic('volume-2')} ${t('Nghe mẫu')}</button><button class="btn primary" data-mic>${ic('mic')} ${t('Nói lại từ này')}</button></div>
-        <div id="fb" role="status" aria-live="polite" style="text-align:center"></div>
-        <div style="text-align:center;margin-top:.5rem"><button class="btn ghost" data-skip>${t('Bỏ qua phần nói')}</button></div></div>`;
+        <div id="fb" role="status" aria-live="polite" style="text-align:center;margin-top:12px"></div>
+        <div style="display:flex;flex-direction:column;gap:8px;margin-top:auto;padding-top:12px"><button class="btn" data-play style="min-height:48px">${ic('volume-2')} ${t('Nghe mẫu')}</button><button class="btn primary" data-mic style="min-height:56px">${ic('mic')} ${t('Nói lại từ này')}</button><button class="btn ghost" data-skip style="min-height:44px">${t('Bỏ qua phần nói')}</button></div></div>`;
+      fit();
       speak(w.word); next = preload(list[i + 1]);
       const fb = view.querySelector('#fb'), go = () => { if (done) return; done = true; stop(); pickStage(); };
       view.querySelector('[data-play]').onclick = () => speak(w.word);
@@ -125,7 +128,7 @@
       App.reward({ quizzes: 1, xp: Game.xpFor('set', { right, total: res.length }) });
       view.innerHTML = `<div class="study-wrap" data-turbo="done"><div class="card empty celebrate"><div class="em">${ic('party-popper')}</div><h2>${t('Bạn đã học {n} từ trong {time}', { n: res.length, time: `${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}` })}</h2>
         <p class="muted">${t('Đúng {ok}/{n} lượt chọn tranh', { ok: right, n: res.length })}</p><p>${t('Các từ này sẽ được ôn lại vào ngày mai.')}</p>
-        <div class="row" style="justify-content:center;gap:.5rem"><button class="btn primary" data-again>${t('Học thêm {n} từ', { n: N })}</button><a class="btn" href="#/vocab">${t('Từ vựng')}</a></div></div></div>`;
+        <div style="display:flex;flex-direction:column;gap:12px;width:100%;margin-top:20px"><button class="btn primary" data-again style="min-height:52px">${t('Học thêm {n} từ', { n: N })}</button><a class="btn" href="#/vocab" style="min-height:48px">${t('Từ vựng')}</a></div></div></div>`;
       view.querySelector('[data-again]').onclick = run;
     }
     const advance = () => { stop(); i++; if (i >= list.length) finish(); else show(); };

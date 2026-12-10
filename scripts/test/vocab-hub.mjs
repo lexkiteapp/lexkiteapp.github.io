@@ -8,8 +8,8 @@ const run = (due, exam) => { let d; const el = () => { const o = { value: '', on
   const root = { querySelector: s => (s.includes('search') ? f : q) }; const c = { window: { App: { state: { cards: { a: { srs: { interval: 30 } }, b: {} }, settings: {}, stats: {} }, routes: {}, view: {}, exam: () => exam, ux1On: () => true } }, Core: { Cards: { dueCount: () => ({ total: due }) } }, I18N: { lang: () => 'en' }, Chars: { slot: () => '<i></i>' }, ST2: { mount: (v, k, x, tab) => { assert.equal(k, 'vocab-hub'); assert.equal(tab, null, 'không dựng đầu trang/tab Stitch: dùng thanh chung'); d = x; return root; } }, t: (s, v) => s + (v ? JSON.stringify(v) : ''), location: loc, setTimeout: x => x(), document: { body: { classList: { remove: (...n) => { removed.push(...n); } } } } };
   vm.runInNewContext(src, c); c.window.App.routes.vocab(); return { d, loc, q, f }; };
 const a = run(18, 'toeic'); assert.equal(a.d.count, '18'); assert.equal(a.d.href, '#/review?hub=1'); assert.equal(a.d.r[1].href, '#/library?g=toeic');
-assert.deepEqual([...a.d.r, ...a.d.p].map(x => x.href.split('?')[0]), ['#/path', '#/library', '#/deck', '#/practice', '#/vocab', '#/verb', '#/irregular', '#/usage', '#/phrases']);
-assert.ok(a.d.r.some(x => x.href === '#/vocab?fast=1'), 'lối vào Học từ siêu tốc (mặc định bật)');
+assert.deepEqual([...a.d.r, ...a.d.p].map(x => x.href.split('?')[0]), ['#/path', '#/library', '#/deck', '#/practice', '#/verb', '#/irregular', '#/usage', '#/phrases']);
+assert.match(src, /insertAdjacentHTML\('afterend', `<a class="btn" data-turbo-entry href="#\/vocab\?fast=1"/, 'thẻ Học từ siêu tốc ngay dưới thẻ ôn');
 assert.match(src, /String\(c && c\.v && c\.v\.turbo\) !== '0'/, 'cfg turbo=0 ẩn lối vào');
 const b = run(0, 'ielts'); assert.equal(b.d.count, ''); assert.equal(b.d.href, '#/review?hub=1'); assert.equal(b.d.r[1].href, '#/library');
 const c = run(1, 'ielts'); c.q.value = ' a/b c '; c.f.on.submit({ preventDefault() {} }); assert.equal(c.loc.hash, '#/dict/a%2Fb%20c'); c.q.on.focus(); assert.ok(c.q.seen, 'ô nhập cuộn vào vùng nhìn thấy khi bàn phím mở');
