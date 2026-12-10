@@ -210,7 +210,7 @@ await go('#/usage?c=pair', 300);
 ok(rows() >= 60 && /↔/.test(txt('#usRows')), 'từ dễ nhầm: danh sách cặp');
 
 // Liên kết từ công cụ khác
-await go('#/verb/stop', 200); for (let i = 0; i < 40 && !$('#vbW'); i++) await tick(100); // bản Stitch v2 (cờ ux1, gói verbv2) chờ CSS màn
+await go('#/verb/stop', 200);
 ok($('a[href="#/usage/stop"]'), 'Chia động từ → “Cách dùng & mẫu câu”');
 await go('#/fix', 200);
 { const ta = $('#fxT'); ta.value = 'I am interested about politics and it depends of the weather.'; ta.dispatchEvent(new w.Event('input')); await tick(450);

@@ -35,7 +35,7 @@ await tick(300); await go('#/welcome/setup'); for (let i = 0; i < 60 && !$('#go'
 ok(w.LK_VERBS && w.LK_WRITE, 'nạp 2 bộ máy: LK_VERBS, LK_WRITE');
 
 // ================= 🔤 Chia động từ =================
-await go('#/verb/went'); for (let i = 0; i < 40 && !$('#vbW'); i++) await tick(100); // bản Stitch v2 (cờ ux1, gói lười verbv2) chờ CSS màn trước khi vẽ
+await go('#/verb/went');
 ok(txt('#vbW') === 'go', 'gõ “went” → mở trang “go”');
 ok(/went/.test(txt('.vb-note')) && /go/.test(txt('.vb-note')), 'báo “went” là quá khứ của “go”');
 ok(/went/.test(txt('.vb-forms')) && /gone/.test(txt('.vb-forms')) && /going/.test(txt('.vb-forms')) && /goes/.test(txt('.vb-forms')), '5 dạng: go/went/gone/going/goes');
@@ -59,7 +59,7 @@ await go('#/verb/get');
 click($('#vbReg [data-r=US]')); await tick(80);
 ok(/he has gotten/.test(txt('#vbTs')), 'UK/US: chọn US → has gotten');
 click($('#vbReg [data-r=UK]')); await tick(80);
-ok($$('#vbTs td span, #vbTs [data-cell]').some(s => s.textContent === 'he has got'), 'UK/US: chọn UK → has got');
+ok($$('#vbTs td span').some(s => s.textContent === 'he has got'), 'UK/US: chọn UK → has got');
 await go('#/verb/studies');
 ok(txt('#vbW') === 'study' && /-y → -i/.test(txt('.vb-forms')) && /studied/.test(txt('.vb-forms')), 'studies → study, nhãn quy tắc -y → -i');
 ok(/\/d\//.test(txt('.vb-grid2')) && /\/z\//.test(txt('.vb-grid2')), 'cách đọc: studied /d/, studies /z/');
@@ -69,7 +69,7 @@ await go('#/verb/know');
 click($('#vbt-present')); await tick();
 ok(/I am knowing/.test(txt('#vbTs')), 'know: cảnh báo động từ trạng thái ở thì tiếp diễn');
 await go('#/verb/lay');
-ok(txt('#vbW') === 'lay' && $$('a.chip[href="#/verb/lie"], a[data-alt][href="#/verb/lie"]').length >= 1, 'lay → gợi ý thêm “lie”');
+ok(txt('#vbW') === 'lay' && $$('a.chip[href="#/verb/lie"]').length === 1, 'lay → gợi ý thêm “lie”');
 await go('#/verb/can');
 ok(/can't/.test(txt('.vb-modal')) && /could/.test(txt('.vb-modal')) && /be able to/.test(txt('.vb-modal')), 'modal can: can’t, could, be able to');
 ok(!$('#vbTs'), 'modal: không có bảng chia theo ngôi');
