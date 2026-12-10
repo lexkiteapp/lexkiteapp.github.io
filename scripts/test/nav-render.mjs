@@ -3,7 +3,9 @@
 //  (1) có nội dung, (2) đứng yên (2 ảnh chụp cách 400 ms giống hệt), (3) không còn hiệu ứng View Transition treo,
 //  (4) điểm lấy mẫu trong vùng nội dung trúng phần tử thuộc #view (không phải nền trống / mảnh trang cũ).
 // Dùng: node scripts/test/nav-render.mjs [base]   (CI: nav-render.yml)
+import fs from 'node:fs';
 import { chromium, webkit, firefox } from 'playwright';
+const OUT = 'out/nav-render'; fs.mkdirSync(OUT, { recursive: true }); // ảnh 2 khung của lỗi "còn nhảy" – chẩn từ bằng chứng
 const BASE = process.argv[2] || 'https://lexkite.com/app/';
 const ROUTES = ['home', 'vocab', 'skills', 'tests', 'me', 'grammar', 'library', 'stats', 'settings', 'models'];
 const VIEWS = { desktop: { viewport: { width: 1366, height: 860 } }, mobile: { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true } };
@@ -29,6 +31,7 @@ async function settle(page, where) {
   const a = await page.screenshot({ type: 'png' }); await page.waitForTimeout(400); const b = await page.screenshot({ type: 'png' });
   let why = '';
   if (!a.equals(b)) why = await page.evaluate(() => { window.__mo.disconnect(); const run = document.getAnimations().filter(x => x.playState === 'running').map(x => String(x.effect && x.effect.target && (x.effect.target.id || x.effect.target.className) || '').slice(0, 30) + ':' + (x.animationName || x.transitionProperty || '?')); const img = [...document.images].filter(i => !i.complete).map(i => (i.currentSrc || i.src).slice(-40)); return ` · DOM ${[...new Set(window.__mlog)].slice(0, 8).join(', ') || '–'} · anim ${run.slice(0, 5).join(', ') || '–'} · ảnh đang tải ${img.slice(0, 3).join(', ') || '–'} · cuộn ${scrollY}`; }).catch(() => '');
+  if (!a.equals(b)) for (const [k, img] of [['a', a], ['b', b]]) fs.writeFileSync(`${OUT}/${where.replace(/[^a-z0-9]+/gi, '-')}-${k}.png`, img);
   ok(a.equals(b), `${where}: màn hình còn nhảy/chưa ổn định sau 1,1 s${why}`);
 }
 for (const [bn, bt] of Object.entries({ chromium, webkit, firefox })) {
@@ -37,7 +40,7 @@ for (const [bn, bt] of Object.entries({ chromium, webkit, firefox })) {
     if (bn === 'firefox' && vn === 'mobile') continue; // Firefox không hỗ trợ isMobile
     const ctx = await browser.newContext({ bypassCSP: true, ...vp, locale: 'vi' }); const page = await ctx.newPage();
     const tag = `${bn}/${vn}`;
-    page.on('pageerror', e => { const m = String(e.message); if (/access control checks/.test(m) && !/lexkite\.com/.test(m)) return; fails.push(`${tag}: lỗi JS ${m.slice(0, 140)}`); }); // WebKit báo CORS của dịch vụ ngoài (app đã bắt lỗi) như lỗi trang
+    page.on('pageerror', e => { const m = String(e.message); if (/access control checks/.test(m) && !/lexkite\.com/.test(m)) return; fails.push(`${tag}: lỗi JS ${m.slice(0, 140)} @ ${page.url().split('#')[1] || ''} · ${String(e.stack || '').split('\n').slice(0, 4).join(' | ').slice(0, 500)}`); }); // WebKit báo CORS của dịch vụ ngoài (app đã bắt lỗi) như lỗi trang
     await page.goto(BASE + '?sandbox=1&hl=vi#/welcome/setup', { waitUntil: 'networkidle' }).catch(() => {});
     await page.waitForSelector('#obNext, #go', { timeout: 8000 }).catch(() => {}); for (let i = 0; i < 8 && !(await page.$('#go')) && (await page.$('#obNext')); i++) { await page.click('#obNext').catch(() => {}); await page.waitForTimeout(150); } const go = await page.$('#go'); if (go) { await go.click().catch(() => {}); await page.waitForTimeout(2000); await page.waitForFunction(() => !document.querySelector('body>canvas') && !document.querySelector('#toast.show'), null, { timeout: 8000 }).catch(() => {}); await page.evaluate(() => document.activeElement && document.activeElement.blur && document.activeElement.blur()); } // chờ pháo giấy mừng cài đặt rơi xong // thiết lập từng bước (onboard.js): Tiếp tục tới màn cuối rồi Bắt đầu
     for (const r of ROUTES) {

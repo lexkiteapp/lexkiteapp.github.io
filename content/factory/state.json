@@ -79,8 +79,8 @@
   "mcq:conditionals-0-1#1": 2,
   "mcq:present-perfect#1": 2,
   "mcq:hedging#1": 2,
-  "mcq:as-if-unreal-past#2": 2,
-  "mcq:future-continuous-perfect#2": 2,
+  "mcq:as-if-unreal-past#2": 3,
+  "mcq:future-continuous-perfect#2": 3,
   "mcq:reporting-stance-c1#0": 3,
   "mcq:future-in-past#1": 3,
   "mcq:have-got-there-is#1": 3,
@@ -145,21 +145,24 @@
   "mcq:past-perfect#1": 2,
   "mcq:modal-aspect-c2#1": 1,
   "mcq:modals-ability-permission#1": 1,
-  "mcq:nominal-style-c2#1": 2,
-  "mcq:imperatives-suggestions#1": 1,
-  "mcq:inversion-range-c2#1": 1,
+  "mcq:nominal-style-c2#1": 3,
+  "mcq:imperatives-suggestions#1": 2,
+  "mcq:inversion-range-c2#1": 2,
   "mcq:sentence-types#1": 1,
-  "mcq:past-perfect#2": 1,
-  "mcq:preference-advice#2": 1,
-  "mcq:articles#2": 1,
-  "mcq:modals-ability-permission#2": 1,
-  "mcq:subjunctive-formal-c2#2": 1,
-  "mcq:future-in-past#2": 1,
-  "mcq:imperatives-lets-a1#2": 1,
-  "mcq:passive-reporting-causative#2": 1,
-  "mcq:pronouns-a1#2": 1,
-  "mcq:nouns#1": 1,
-  "mcq:abstract-articles-c1#1": 1
+  "mcq:past-perfect#2": 2,
+  "mcq:preference-advice#2": 2,
+  "mcq:articles#2": 2,
+  "mcq:modals-ability-permission#2": 2,
+  "mcq:subjunctive-formal-c2#2": 2,
+  "mcq:future-in-past#2": 2,
+  "mcq:imperatives-lets-a1#2": 2,
+  "mcq:passive-reporting-causative#2": 2,
+  "mcq:pronouns-a1#2": 2,
+  "mcq:nouns#1": 2,
+  "mcq:abstract-articles-c1#1": 1,
+  "mcq:the-some-any-a1#1": 1,
+  "mcq:verb-types#1": 1,
+  "mcq:stative-dynamic#1": 1
  },
  "done": {
   "functions:greeting-hello": 1,
@@ -240,6 +243,12 @@
    "at": "2026-12-09",
    "accepted": {
     "grammar/mcq": 7
+   }
+  },
+  {
+   "at": "2026-12-10",
+   "accepted": {
+    "grammar/mcq": 0
    }
   },
   {
