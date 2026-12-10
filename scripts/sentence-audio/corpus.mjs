@@ -24,7 +24,7 @@ export function collect() {
     for (const l of p.script || []) {
       const text = l.say || l.t; if (!text || l.pause != null) continue;
       const voice = l.say ? v._narrator : (v[l.s] || v._narrator), key = c.KVoice.lineKey(voice, text);
-      jobs.set(key, { voice, text: String(text).trim() }); tag(p._g || 'listening', key);
+      jobs.set(key, { voice, text: c.KVoice.plain(text).trim() }); tag(p._g || 'listening', key);
     }
   }
   // Truyện + Radio của #/lesson (docs/LESSON-ENGINE.md §2c): mỗi câu thoại 1 file theo giọng nhân vật (khớp LessonTeacher.VOICE)
@@ -47,7 +47,7 @@ export function collect() {
   }
   // Câu đọc đơn (UI.tts): giọng chung theo accent – câu hỏi giám khảo Speaking (Anh & Mỹ), TOEFL Listen & Repeat / Interview
   const GEN = { 'en-GB': 'bf_emma', 'en-US': 'af_heart' };
-  const addOne = (voice, text, g) => { if (!text || !String(text).trim()) return; const key = c.KVoice.lineKey(voice, text); jobs.set(key, { voice, text: String(text).trim() }); if (g) tag(g, key); };
+  const addOne = (voice, text, g) => { if (!text || !String(text).trim()) return; const key = c.KVoice.lineKey(voice, text); jobs.set(key, { voice, text: c.KVoice.plain(text).trim() }); if (g) tag(g, key); };
   // câu đọc theo accent người học (state.settings.accent): cả 2 giọng; đọc dài → tách câu giống hệt UI.tts (KVoice.split)
   const both = (text, g) => { for (const v of Object.values(GEN)) addOne(v, text, g); };
   const oneSplit = (v, text, g) => { if (!text) return; const whole = c.KVoice.lineKey(v, text); if (jobs.has(whole)) { tag(g, whole); return; } for (const sen of c.KVoice.split(text)) addOne(v, sen, g); };
