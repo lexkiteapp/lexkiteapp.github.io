@@ -78,10 +78,9 @@ BA1 sổ từ `#/deck` → `js/deck-page.js` (−12 KB). BA2 thư viện `#/libr
 | BA8 | `routes.contact` → `js/contact-page.js`, gói lười `contp` (khuôn `deckp`), stub + `routeStale` | −4,5 KB | thấp |
 | BA9 | Mảnh chỉ trang lười dùng: `importData` + `ankiAll` → tệp chung gói Cài đặt/Sổ từ; `offerRescue` → nạp trong `setTimeout` 1,5 s sẵn có; `LK_GETAPP_T` → `get-app.js` | ~−5 KB | thấp: kiểm `settings.js`, `deck-page.js`, `get-app-guide.js` |
 | BA10 | Thống kê + báo lỗi (IIFE cuối) → `js/hit.js` nạp `defer` ngay sau app.js (báo lỗi khởi động phải sớm → KHÔNG nạp lười) | −10,7 KB | thấp; khung ≈ trung tính (+≤ 0,3 KB gz, trong biên 1 %) – chỉ làm nếu BA7–BA9 chưa đủ |
-**Kết quả 10/12:** BA7–BA9 live, app.js 139,7 KB. **BA10 không đẩy**: đo thật khung +1,0 KB gz (bản rút gọn +0,6 KB gz) + 1 request, ngược D12 (commit tham khảo nhánh local `perf/ba10`).
 BA7 + BA8 + BA9 ≈ −20 KB → app.js ≈ 138 KB (đích ≤ 140). Lưu ý: bản phát hành đã rút gọn bằng esbuild nên BA7 không giảm byte người dùng tải; giảm thật cho người dùng là BA8, BA9.
 
-**D12 · Nhẹ và mượt có ngân sách** (Sonnet) — sau BA6. **D12-1 (10/12):** `lexis.js` rời khung → đầu 5 gói dùng Lexis; App.need chạy `words` trước → khung −3,2 KB gz, đồng thời sửa lỗi ngầm AWL rỗng trên web (Lexis dựng trước gói words → tô AWL/điểm từ học thuật = 0, lệch vectors native).
+**D12 · Nhẹ và mượt có ngân sách** (Sonnet) — sau BA6.
 Ngân sách: khung ≤ 345 KB gz, LCP màn sâu ≤ 2,5 s p75 di động, INP ≤ 200 ms, bước bài học phản hồi ≤ 100 ms, không tác vụ dài > 200 ms khi chuyển bước. Việc: tải trước gói của bước kế lúc người học đang trả lời (`App.lazy`, hàng đợi rảnh); mô hình WASM/WebGPU chỉ tải khi rảnh sau phiên 1, một host, có kiểm băm. Được đụng: `web/js/bundles.js`, `web/js/app.js` chỉ `App.lazy`/`App.need`, `web/js/klocal.js`, `ai-local.js`. Cấm: tải trước khi bật tiết kiệm dữ liệu. Cổng: `size-budget`, `lesson-perf`, `scroll-perf`, Mobile QA. Xong khi: INP p75 và tỉ lệ rời bài giữa chừng có số trước/sau.
 
 **D13 · Chạy không cần mạng** (Sonnet) — sau D12.

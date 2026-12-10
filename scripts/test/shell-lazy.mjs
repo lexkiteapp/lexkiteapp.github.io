@@ -30,7 +30,6 @@ const LAZY = [
   { file: 'js/welcome-page.js', bundle: 'welcp', routes: ['welcome'] },
   { file: 'js/idle-page.js', bundle: 'idlep', routes: [] }, // BA4: tìm kiếm toàn cục + cài PWA, nạp lúc rảnh (không có route)
   { file: 'js/rare-actions.js', bundle: 'idlep', routes: [] }, // BA9: cứu chuỗi + nhập JSON, nạp cùng idlep
-  { file: 'js/lexis.js', bundle: 'writing', routes: [] }, // D12: Lexis (AWL/từ nối) – chỉ trang viết/đọc/nghe/nói/thi thử dùng
   { file: 'js/stats-page.js', bundle: 'statsp', routes: ['stats'] }, // 06/11: Tiến độ & huy hiệu + thời điểm vàng/tuần này/cấp độ nhớ
 ];
 for (const L of LAZY) {
@@ -58,14 +57,6 @@ for (const L of LAZY) {
   ok(/async function offerRescue\(\)/.test(ra) && /async function importData\(e\)/.test(ra) && /App\.offerRescue = offerRescue;/.test(ra) && /App\.importData = importData;/.test(ra), 'rare-actions.js chứa offerRescue + importData');
   ok(!/function offerRescue\(/.test(firstSrc) && !/function importData\(/.test(firstSrc), 'khung không còn offerRescue / importData');
   ok(/setTimeout\(\(\) => idlep\(\)\.then\(\(\) => App\.offerRescue\(\)\)/.test(firstSrc) && /const importData = e => idlep\(\)\.then\(\(\) => App\.importData\(e\)\)/.test(firstSrc), 'khung gọi bản thật qua gói idlep');
-}
-// 1d) D12: lexis.js đứng ĐẦU 5 gói dùng Lexis (cpack/readings/hl.js đọc Lexis.STOP lúc nạp); App.need chạy 'words' trước các gói đó → AWL/từ nối đủ như vectors native
-{
-  const LX = ['readings', 'listening', 'writing', 'speak', 'mock'];
-  ok(LX.every(b => BUNDLES[b][0] === 'js/lexis.js') && Object.entries(BUNDLES).every(([b, fs]) => LX.includes(b) || !fs.includes('js/lexis.js')), 'lexis.js đứng đầu đúng 5 gói readings/listening/writing/speak/mock');
-  const m = /const LEXB = \/\^\(([a-z|]+)\)\$\/;/.exec(app);
-  ok(m && m[1].split('|').sort().join() === [...LX].sort().join() && /names\.flatMap\(n => LEXB\.test\(n\) \? \[need1\('words'\), need1\(n\)\]/.test(app), "App.need nạp 'words' trước mọi gói có lexis.js");
-  ok(/^\(function \(g\) \{\n {2}if \(g\.Lexis\) return;/m.test(rd('web/js/lexis.js')), 'lexis.js chạy 1 lần dù nhiều gói cùng chứa');
 }
 // 2) cầu nối khung → file lười
 for (const k of ['lemmaT', 'lemma', 'cleanText', 'phrasePop', 'savePhraseDialog', 'isPhrase', 'parseHash', 'extCta', 'bindCommon', 'guard'])

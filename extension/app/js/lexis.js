@@ -1,6 +1,5 @@
 /* Lexis: nhận diện từ học thuật (AWL), từ nối, collocation, từ chủ đề trong văn bản → tô sáng & phân tích bài viết. */
 (function (g) {
-  if (g.Lexis) return; // nạp lười trong 5 gói (readings, listening, writing, speak, mock; App.need chạy words trước) → chỉ dựng 1 lần
   const { TOPICS, INDEX } = g.IELTS_DATA;
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
