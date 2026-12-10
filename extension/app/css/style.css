@@ -1230,6 +1230,9 @@ button.avatar { border: 0; padding: 0; cursor: pointer; font: inherit; font-weig
 }
 @media (max-width: 480px) { .top-stats .gsi { width: 36px; padding: 0; } 
 } /* 375 px: không đủ chỗ cho chữ → nút G tròn (biến thể biểu tượng của Google), tên đọc qua aria-label */
+/* chip "Ngày n" (U3) nằm trên thanh trên: ≤480 px thu gọn viên để nút tài khoản không tràn; nút cài đặt app nhường chỗ lượt đó (visual-qa clipped #avatarBtn) */
+@media (max-width: 480px) { body .topbar .top-stats:has(.day-chip) { gap: .15rem; } body .topbar .top-stats:has(.day-chip) .pill { padding-inline: .3rem; gap: .15rem; } body .topbar .top-stats:has(.day-chip) #installBtn { display: none; } }
+@media (max-width: 370px) { body .topbar .top-stats .day-chip svg { display: none; } }
 /* Chữ màu ngữ nghĩa đặt inline trong chuỗi dịch (không đổi được khoá i18n) → dùng màu chữ đạt tương phản */
 [style*="color:var(--again)"], [style*="color: var(--again)"] { color: var(--again-text) !important; }
 [style*="color:var(--good)"], [style*="color: var(--good)"] { color: var(--good-text) !important; }
@@ -1485,7 +1488,7 @@ html.ic-wait-o .material-symbols-outlined:not([data-ms]),html.ic-wait-r .materia
 /* Ôn thẻ 6/12 */
 .study-wrap { padding-top: env(safe-area-inset-top, 0); }
 .study-top > .icon-btn { flex: none; min-width: 44px; min-height: 44px; }
-.study-top > span.small { flex: none; max-width: 7.5rem; line-height: 1.2; text-align: right; white-space: nowrap; }
+.study-top > span.small { flex: none; line-height: 1.2; text-align: right; white-space: nowrap; }
 .pron2 { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-1) var(--sp-4); }
 .pron-acc { display: inline-grid; grid-template-columns: 2rem auto auto; align-items: center; gap: var(--sp-1); }
 .pron2 .icon-btn.sm { min-width: 44px; min-height: 44px; }
