@@ -56,4 +56,12 @@ assert.ok(/turbo: \['js\/i18n\/en\/turbo\.js', 'cpack\/turbo\/turbo\.js'\]/.test
 assert.ok(/String\(c && c\.v && c\.v\.turbo\) !== '0'/.test(hub) && /turboOn\(\) && query/.test(hub), 'cfg turbo=0 tắt cả lối vào lẫn màn');
 assert.ok(!/turbo/.test(appSrc()), 'không thêm route/mã vào khung app.js');
 assert.ok(/if \(off1\(v\)\) return 0;\n\s*if \(api\.forced\) return 1;/.test(vimg), 'ép ảnh chỉ sau các công tắc tắt');
+// 6. Nhẹ: nạp mảnh ảnh theo đợt (đủ nhóm thì dừng), chỉ tải trước thẻ kế, bản ghi giọng chỉ trong bộ nhớ và bỏ khi xong, không gửi đi
+{ const asked = [], V = { ready: async l => asked.push(l.length), has: () => true, slot: () => '<img loading="lazy">' };
+  win.VImg = V; App.meanOf = w => w.vi;
+  const got = await Turbo.withPics(V, Array.from({ length: 144 }, (_, i) => W('w' + i, 'A1')));
+  assert.ok(got.length >= 24 && asked.length === 1 && asked[0] === 24, 'một đợt đủ nhóm thì không nạp thêm'); }
+assert.ok(/preload\(list\[i \+ 1\]\)/.test(src), 'chỉ tải trước thẻ kế tiếp'); assert.ok((src.match(/UI\.clearRecs\(\)/g) || []).length >= 2, 'bỏ bản ghi giọng');
+assert.ok(!/fetch\(|XMLHttpRequest|sendBeacon|localStorage|Store\.set|indexedDB/.test(src), 'không lưu / không gửi bản ghi');
+assert.ok(/VIMG_MAX = 800/.test(rd('web/sw.js')), 'cache ảnh của SW có trần');
 console.log('✓ turbo-words: chọn từ theo CEFR/chưa thuộc · 4 tranh khác nghĩa · lịch ôn hôm sau · cờ + công tắc · gói lười');

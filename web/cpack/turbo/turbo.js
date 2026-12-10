@@ -3,7 +3,7 @@
  * Cờ + công tắc tắt nằm ở lối vào (js/vocab-hub.js): cfg turbo='0' tắt khẩn · lk.turbo / ?turbo=0|1 ép máy. */
 (function (g) {
   const App = g.App, { state } = App;
-  const N = 10, MASTERED = 21, LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+  const N = 10, MASTERED = 21, BATCH = 24, POOL = 24, LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   const nrm = s => String(s || '').toLowerCase().trim();
   const shuffle = (a, rnd = Math.random) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const level = () => { const p = (state.settings || {}).placement, c = p && (p.vCefr || p.gCefr); return Math.max(0, LV.indexOf(String(c || 'A2').toUpperCase().slice(0, 2))); };
@@ -36,7 +36,19 @@
     SRS.log(c, ok ? 2 : 0); state.cards[k] = c; await Cards.update(c); return true;
   }
 
-  const pic = (w, size) => g.VImg.slot(w.word, w.pos, App.meanOf(w), size);
+  // ảnh của thẻ đang hiện tải ngay (eager); ô ảnh cỡ cố định do VImg dựng (không nhảy bố cục)
+  const pic = (w, size) => g.VImg.slot(w.word, w.pos, App.meanOf(w), size).replace('loading="lazy"', 'loading="eager"');
+  /** Tải trước ảnh của ĐÚNG thẻ kế tiếp: dựng <picture> rời (trình duyệt tự chọn AVIF/WebP như lúc hiện, không tải đúp). */
+  const preload = w => { if (!w) return null; const d = document.createElement('div'); d.innerHTML = pic(w, 280); return d; };
+  /** Nạp chỉ mục ảnh theo đợt, dừng khi đủ nhóm (không tải mọi mảnh). */
+  async function withPics(V, cand, enough = POOL) {
+    const out = [];
+    for (let i = 0; i < cand.length && out.length < enough; i += BATCH) {
+      const part = cand.slice(i, i + BATCH); await V.ready(part.map(w => [w.word, w.pos]));
+      out.push(...part.filter(w => V.has(w.word, w.pos) && pic(w, 128)));
+    }
+    return out;
+  }
   const speak = word => UI.speak(word, state.settings && state.settings.accent);
 
   async function run() {
@@ -46,25 +58,24 @@
     const V = g.VImg; if (!V) return fail();
     V.forced = true; // màn này cần ảnh: bật trong phiên dù ngoài nhóm bật dần (lk.vimg=0 / cfg false / tiết kiệm dữ liệu vẫn tắt)
     const lv = level(), all = App.allWords().filter(w => w.word && w.pos && App.meanOf(w));
-    const cand = order(all, state.cards, lv).slice(0, 160);
-    await V.ready(cand.map(w => [w.word, w.pos]));
+    const pool = await withPics(V, order(all, state.cards, lv).slice(0, 144));
     if (stale()) return;
-    const pool = cand.filter(w => V.has(w.word, w.pos) && pic(w, 128));
     const list = pool.slice(0, N);
     if (list.length < 4 || pool.length < 4) return fail();
     const t0 = Date.now(), res = [];
-    let i = 0, ctl = null;
+    let i = 0, ctl = null, next = null;
     const stop = () => { if (ctl) { ctl.stop(); ctl = null; } };
     const head = () => `<div class="study-top"><a class="icon-btn" href="#/vocab" aria-label="${t('Đóng')}">✕</a><div class="progress"><i style="width:${i / list.length * 100}%"></i></div><span class="small muted">${i + 1}/${list.length}</span></div>`;
 
     const show = () => {
       const w = list[i]; let done = false;
+      UI.clearRecs(); // bản ghi giọng chỉ ở bộ nhớ, bỏ khi sang từ mới
       view.innerHTML = `<div class="study-wrap" data-turbo="show">${head()}<div class="card q-card" style="text-align:center">${pic(w, 280)}
         <div lang="en" style="font-size:2rem;font-weight:800;margin-top:.5rem">${esc(w.word)}</div><div class="ipa" lang="en">${esc(w.ipa || '')}</div><div class="muted">${esc(App.meanOf(w))}</div></div>
         <div class="row" style="justify-content:center;gap:.5rem"><button class="btn" data-play>${ic('volume-2')} ${t('Nghe mẫu')}</button><button class="btn primary" data-mic>${ic('mic')} ${t('Nói lại từ này')}</button></div>
         <div id="fb" role="status" aria-live="polite" style="text-align:center"></div>
         <div style="text-align:center;margin-top:.5rem"><button class="btn ghost" data-skip>${t('Bỏ qua phần nói')}</button></div></div>`;
-      speak(w.word);
+      speak(w.word); next = preload(list[i + 1]);
       const fb = view.querySelector('#fb'), go = () => { if (done) return; done = true; stop(); pickStage(); };
       view.querySelector('[data-play]').onclick = () => speak(w.word);
       view.querySelector('[data-skip]').onclick = go;
@@ -106,6 +117,7 @@
     };
 
     async function finish() {
+      UI.clearRecs(); next = null;
       const secs = Math.round((Date.now() - t0) / 1000), right = res.filter(r => r.ok).length;
       for (const r of res) await schedule(r.w, r.ok).catch(() => false);
       if (window.Sync) Sync.schedule();
@@ -120,5 +132,5 @@
     show();
   }
 
-  g.Turbo = { N, run, order, choices, schedule, level, tomorrow };
+  g.Turbo = { N, run, withPics, order, choices, schedule, level, tomorrow };
 })(typeof self !== 'undefined' ? self : this);
