@@ -92,3 +92,8 @@ reports/lexicon-us-same.json
 native/ios/LexkiteKit/Tests/LKSnapshotTests/__Snapshots__/
 native/android/app/src/test/snapshots/
 .lt-cache/
+
+# ảnh chụp Stitch để xem: lưu ở kho media (brand/stitch/ARCHIVED.md)
+brand/stitch/say/*.png
+brand/stitch/web/landing-v3/*.png
+brand/stitch/v2q/**/*.png
