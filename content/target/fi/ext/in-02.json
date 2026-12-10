@@ -1,4 +1,311 @@
 {
+ "items": [
+  {
+   "k": "pois",
+   "form": "pois",
+   "rank": 92
+  },
+  {
+   "k": "ennen",
+   "form": "ennen",
+   "rank": 93
+  },
+  {
+   "k": "täytyä",
+   "form": "täytyä",
+   "rank": 95,
+   "seenAs": "täytyy"
+  },
+  {
+   "k": "aina",
+   "form": "aina",
+   "rank": 96
+  },
+  {
+   "k": "siinä",
+   "form": "siinä",
+   "rank": 98
+  },
+  {
+   "k": "enää",
+   "form": "enää",
+   "rank": 99
+  },
+  {
+   "k": "takaisin",
+   "form": "takaisin",
+   "rank": 101
+  },
+  {
+   "k": "herra",
+   "form": "herra",
+   "rank": 102
+  },
+  {
+   "k": "mistä",
+   "form": "mistä",
+   "rank": 103
+  },
+  {
+   "k": "selvä",
+   "form": "selvä",
+   "rank": 104
+  },
+  {
+   "k": "yksi",
+   "form": "yksi",
+   "rank": 105
+  },
+  {
+   "k": "te",
+   "form": "te",
+   "rank": 106
+  },
+  {
+   "k": "juuri",
+   "form": "juuri",
+   "rank": 107
+  },
+  {
+   "k": "näin",
+   "form": "näin",
+   "rank": 108
+  },
+  {
+   "k": "halu",
+   "form": "halu",
+   "rank": 109,
+   "seenAs": "halua"
+  },
+  {
+   "k": "kuinka",
+   "form": "kuinka",
+   "rank": 111
+  },
+  {
+   "k": "vai",
+   "form": "vai",
+   "rank": 112
+  },
+  {
+   "k": "koko",
+   "form": "koko",
+   "rank": 113
+  },
+  {
+   "k": "joku",
+   "form": "joku",
+   "rank": 114
+  },
+  {
+   "k": "kaksi",
+   "form": "kaksi",
+   "rank": 117
+  },
+  {
+   "k": "mennä",
+   "form": "mennä",
+   "rank": 119
+  },
+  {
+   "k": "koskaan",
+   "form": "koskaan",
+   "rank": 120
+  },
+  {
+   "k": "tästä",
+   "form": "tästä",
+   "rank": 121
+  },
+  {
+   "k": "kai",
+   "form": "kai",
+   "rank": 123
+  },
+  {
+   "k": "mies",
+   "form": "mies",
+   "rank": 124
+  },
+  {
+   "k": "joten",
+   "form": "joten",
+   "rank": 125
+  },
+  {
+   "k": "aivan",
+   "form": "aivan",
+   "rank": 126
+  },
+  {
+   "k": "voin",
+   "form": "voin",
+   "rank": 127
+  },
+  {
+   "k": "ihan",
+   "form": "ihan",
+   "rank": 128
+  },
+  {
+   "k": "no",
+   "form": "no",
+   "rank": 129
+  },
+  {
+   "k": "siis",
+   "form": "siis",
+   "rank": 130
+  },
+  {
+   "k": "totta",
+   "form": "totta",
+   "rank": 131
+  },
+  {
+   "k": "isä",
+   "form": "isä",
+   "rank": 132
+  },
+  {
+   "k": "entä",
+   "form": "entä",
+   "rank": 133
+  },
+  {
+   "k": "aika",
+   "form": "aika",
+   "rank": 134
+  },
+  {
+   "k": "siihen",
+   "form": "siihen",
+   "rank": 135
+  },
+  {
+   "k": "oikein",
+   "form": "oikein",
+   "rank": 137
+  },
+  {
+   "k": "kuten",
+   "form": "kuten",
+   "rank": 138
+  },
+  {
+   "k": "vähän",
+   "form": "vähän",
+   "rank": 139
+  },
+  {
+   "k": "edes",
+   "form": "edes",
+   "rank": 141
+  },
+  {
+   "k": "tee",
+   "form": "tee",
+   "rank": 142,
+   "seenAs": "teet"
+  },
+  {
+   "k": "äiti",
+   "form": "äiti",
+   "rank": 143
+  },
+  {
+   "k": "eikä",
+   "form": "eikä",
+   "rank": 144
+  },
+  {
+   "k": "todella",
+   "form": "todella",
+   "rank": 145
+  },
+  {
+   "k": "voit",
+   "form": "voit",
+   "rank": 147
+  },
+  {
+   "k": "kukaan",
+   "form": "kukaan",
+   "rank": 149
+  },
+  {
+   "k": "mukaan",
+   "form": "mukaan",
+   "rank": 151
+  },
+  {
+   "k": "kunnossa",
+   "form": "kunnossa",
+   "rank": 152
+  },
+  {
+   "k": "itse",
+   "form": "itse",
+   "rank": 154
+  },
+  {
+   "k": "myös",
+   "form": "myös",
+   "rank": 155
+  },
+  {
+   "k": "vaan",
+   "form": "vaan",
+   "rank": 156
+  },
+  {
+   "k": "sanoa",
+   "form": "sanoa",
+   "rank": 157,
+   "seenAs": "sanoi"
+  },
+  {
+   "k": "sillä",
+   "form": "sillä",
+   "rank": 158
+  },
+  {
+   "k": "ettei",
+   "form": "ettei",
+   "rank": 160
+  },
+  {
+   "k": "noin",
+   "form": "noin",
+   "rank": 161
+  },
+  {
+   "k": "ulos",
+   "form": "ulos",
+   "rank": 162
+  },
+  {
+   "k": "auttaa",
+   "form": "auttaa",
+   "rank": 164
+  },
+  {
+   "k": "taas",
+   "form": "taas",
+   "rank": 165
+  },
+  {
+   "k": "jälkeen",
+   "form": "jälkeen",
+   "rank": 166
+  },
+  {
+   "k": "katsoa",
+   "form": "katsoa",
+   "rank": 168,
+   "seenAs": "katso"
+  }
+ ],
  "drafts": {
   "pois": {
    "word": "pois",
