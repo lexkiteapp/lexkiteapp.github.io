@@ -1,7 +1,7 @@
 // 🔥 Chuỗi ngày học qua nửa đêm ở nhiều múi giờ (web/js/core.js Core.Streak + app.js + sync.js gộp + functions/api/_streak.js admin).
 // Tiến trình chính tự chạy lại chính nó với TZ = UTC+8 / UTC-5 / UTC+14 / UTC-11 / UTC / Asia/Kolkata (lệch nửa giờ) – mỗi tiến trình con kiểm phần phụ thuộc giờ máy.
 // Dữ liệu giả, không tài khoản thật. Chạy: node scripts/test/streak-tz.mjs
-import fs from 'node:fs'; import vm from 'node:vm'; import { spawnSync } from 'node:child_process'; import { fileURLToPath } from 'node:url';
+import fs from 'node:fs'; import vm from 'node:vm'; import { spawnSync } from 'node:child_process'; import { fileURLToPath } from 'node:url'; import { appSrc } from './lib/app-src.mjs';
 const SELF = fileURLToPath(import.meta.url), ROOT = new URL('../../', import.meta.url);
 let fails = 0, n = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', `[${process.env.TZ || 'host'}]`, m); } };
 const TZS = ['Asia/Shanghai', 'America/New_York', 'Pacific/Kiritimati', 'Pacific/Pago_Pago', 'UTC', 'Asia/Kolkata'];
@@ -36,7 +36,7 @@ if (!process.env.STREAK_TZ_CHILD) {
   const adm = fs.readFileSync(new URL('functions/api/admin.js', ROOT), 'utf8');
   ok(/learnSummary\(d\)/.test(adm) && !/toISOString\(\)\.slice\(0, 10\)\)\) t\.setUTCDate/.test(adm), 'admin.js dùng learnSummary (không còn chuỗi theo ngày UTC)');
   // App + đồng bộ: gọi đúng chỗ
-  const app = fs.readFileSync(new URL('web/js/app.js', ROOT), 'utf8'), sync = fs.readFileSync(new URL('web/js/sync.js', ROOT), 'utf8');
+  const app = appSrc(), sync = fs.readFileSync(new URL('web/js/sync.js', ROOT), 'utf8');
   ok(/Core\.Streak\.active\(state\.stats, state\.game\)/.test(app) && /Core\.Streak\.count\(activeDays\(\)\)/.test(app), 'app.js: chuỗi = Core.Streak (một nguồn)');
   ok(/Core\.Streak\.grantDue\(state\.game, st\)/.test(app) && /gs\.freezeOn = todayKey\(\)/.test(app), 'app.js: tặng lượt đóng băng theo freezeOn');
   ok(/visibilitychange[^\n]*applyFreeze\(\)/.test(app), 'app.js: quay lại app (PWA nền qua đêm) → tự đóng băng');
