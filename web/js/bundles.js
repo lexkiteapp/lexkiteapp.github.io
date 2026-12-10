@@ -4,6 +4,8 @@
   const G = 'js/grammar/';
   // Gói giải thích bổ sung của cấp phát hành ngoài cpack (drill-lib TLP.split): <tiền tố><ngôn ngữ>.js, tải cạnh gói gx gốc (espr.js, day-ui.js)
   g.LK_GX2 = { fr: 'packs/fr/gx2-' };
+  // 🧩 Màn học → Stitch lô A2 (#/usage · #/letters · #/path · #/tracks, gói learnv2): theo cờ ux1; công tắc khẩn /api/config lv2_kill='1' → cả 4 màn về khung cũ (không cần phát hành)
+  g.LK_LV2 = () => { try { return !!(g.App && App.ux1On && App.ux1On()) && String((JSON.parse(localStorage.getItem('lk.cfg') || '{}').v || {}).lv2_kill) !== '1'; } catch (e) { return false; } };
   g.LK_BUNDLES = {
     demo: ['js/app-demo.js'],
     cxfb: ['js/cx-fallback.js'], // dịch nội dung hỏng ở ngôn ngữ ≠ vi/en → rơi về en, không về vi (contentTranslate, app.js)
@@ -109,6 +111,7 @@
     fixer: ['js/writecheck-rules.js', 'js/fixer.js'],
     // 📘 Cách dùng từ (dữ liệu theo nhóm, usage.js tự gọi App.need)
     uidx: ['js/usage-index.js'],
+    learnv2: ['cpack/learn/kit.js', 'cpack/learn/usage.js', 'cpack/learn/letters.js', 'cpack/learn/path.js'], // 🧩 khung Stitch Kit màn học lô A2 (g.LK_LV2): usage.js/letters.js/path-day.js/tracks.js gọi khi cờ bật; CSS css/st-v2-learn-<màn>.css tải theo màn
     usage: ['js/i18n/en/usage.js', 'js/choice-kit.js', 'js/usage-core.js', 'js/usage.js'],
     uP: ['cpack/usage/prep-adj.js', 'cpack/usage/prep-verb.js', 'cpack/usage/prep-noun.js'],
     uV: ['cpack/usage/verb.js'],
