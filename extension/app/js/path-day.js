@@ -293,8 +293,12 @@
       if (!host.querySelector('.day-chip')) {
         const c = document.createElement('a'), lab = dd.lab; c.className = 'pill day-chip day-bar'; /* day-bar: móc cho test/đọc màn hình – thanh tiến độ buổi học nay là chip trong thanh trên/thanh thoát */ c.href = dd.href; c.style.minHeight = '44px'; c.style.display = 'inline-flex'; c.style.alignItems = 'center'; // vùng chạm ≥44
         c.setAttribute('aria-label', (lab ? lab + ' · ' : '') + t('Ngày {n}', { n: dd.n }));
-        c.innerHTML = '<svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg><span></span>'; c.lastChild.textContent = dd.ok + '/' + dd.of;
-        if (host === ts) { ts.insertBefore(c, ts.querySelector('#streakPill') || ts.firstChild); if (App.onCleanup) App.onCleanup(() => c.remove()); } else { c.style.marginInlineStart = 'auto'; host.appendChild(c); }
+        c.textContent = dd.ok + '/' + dd.of; c.style.cssText = 'min-width:44px;min-height:44px;padding:0 .3rem;display:inline-flex;align-items:center;justify-content:center'; // chỉ "a/b": 375 px không đẩy nút ra ngoài màn
+        if (host === ts) {
+          ts.insertBefore(c, ts.querySelector('#streakPill') || ts.firstChild);
+          if (ts.lastElementChild.getBoundingClientRect().right > document.documentElement.clientWidth || ts.firstElementChild.getBoundingClientRect().left < 0) { c.remove(); return; } // vẫn không đủ chỗ → giữ hàng riêng
+          if (App.onCleanup) App.onCleanup(() => c.remove());
+        } else { c.style.marginInlineStart = 'auto'; host.appendChild(c); }
       }
       if (row) row.remove(); return;
     }
