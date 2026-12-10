@@ -103,6 +103,7 @@
     // 🔤 Chia động từ · ✍️ Sửa ngữ pháp
     vcore: ['js/verbs-core.js'],
     verbs: ['js/verbs.js'],
+    verbv2: ['cpack/verbs/page.js'], // 🔤 Chia động từ (Stitch v2, cờ ux1): verbs.js gọi App.verbV2 khi có gói, CSS css/st-v2-verb.css tải theo màn
     irregular: ['js/i18n/en/v2.js', 'js/characters.js', 'js/st/v2/runtime.js', 'js/st/v2/shell.js', 'cpack/irregular/table.js'],
     irvdrill: ['cpack/irregular/drill.js'],
     fixer: ['js/writecheck-rules.js', 'js/fixer.js'],

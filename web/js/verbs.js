@@ -237,5 +237,10 @@
   }
   function bindSay() { view.onclick = e => { const b = e.target.closest && e.target.closest('[data-vsay]'); if (b) { e.preventDefault(); say(b.dataset.vsay); } }; App.cleanups.push(() => { view.onclick = null; }); }
 
-  routes.verb = function (arg, query) { style(); return arg ? verbPage(arg, query) : landing(); };
+  // Stitch v2 (cờ ux1, gói lười verbv2 = web/cpack/verbs/page.js): cùng dữ liệu + chữ qua App.verbKit; thiếu gói → bản cũ
+  App.verbKit = { V, GN, TN, USE, RULE, ED_WHY, S_WHY, MIS, FROM, PAIRS, region, meaning, bindSearch, bindSay, ss, setRegion: r => ss('vb.region', r) };
+  routes.verb = function (arg, query) {
+    if (App.ux1On && App.ux1On()) { if (App.verbV2) return App.verbV2(arg, query); if (!App.verbTry) { App.verbTry = 1; return App.need('verbv2').catch(() => 0).then(() => routes.verb(arg, query)); } }
+    style(); return arg ? verbPage(arg, query) : landing();
+  };
 })();
