@@ -1,0 +1,15 @@
+{
+ "id": "cf-mcq-2026-12-10-s1",
+ "source": "content-factory",
+ "kind": "mcq",
+ "n": 4,
+ "checked": [
+  {
+   "id": "stative-dynamic#1",
+   "ok": false,
+   "note": "qs[0]: wrong level. This is A2 grammar. · qs[1]: wrong level. This is A2 grammar.",
+   "by": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+  }
+ ],
+ "status": "rejected"
+}
