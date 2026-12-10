@@ -134,4 +134,4 @@ Gốc: lượt fill 41205453283 vẽ 1.469 ảnh, nhận 145 (9,9 %). Trượt �
 - **Giữ chỗ kho cho pilot (#400):** biến repo `CF_POOL_HOLD="<n>@<hạn ISO Z>"` → fill/lexicon-expand/giám khảo fill bỏ n tài khoản cuối; job `CF_POOL_ROLE=pilot` dùng; hết hạn tự trả. Sàn pilot `pool=tail` = `pilotFloor` (cf-direct.mjs) theo nghĩa × biến thể.
 
 ## Nạp ảnh tự tạo (Muse)
-Tên tệp `<từ>__<loại>.png` (vuông, ≥ 384 px). `bash scripts/vocab-img/muse-upload.sh "<thư mục>"` đẩy vào release nháp `vimg-muse-inbox` rồi chạy `vocab-img-muse.yml` (cổng ảnh cảnh của lượt fill, `src.by = Muse`). Ảnh trượt: `content/lexicon/vimg-muse.json`  + bảng ở Summary của lượt chạy; thay tệp cùng tên rồi chạy lại.
+Tên tệp `<từ>__<loại>.png` (vuông, ≥ 384 px). `bash scripts/vocab-img/muse-upload.sh "<thư mục>"` đẩy vào release nháp `vimg-muse-inbox` rồi chạy `vocab-img-scene.yml` mode `muse` (giám khảo + job đăng của lượt fill, `src.by = Muse`). Ảnh trượt: `content/lexicon/vimg-muse.json`  + bảng ở Summary của lượt chạy; thay tệp cùng tên rồi chạy lại.
