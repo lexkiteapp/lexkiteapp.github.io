@@ -1,0 +1,2616 @@
+{
+ "v": 1,
+ "tl": "zh",
+ "variant": "zh-CN",
+ "status": "pending-review",
+ "source": {
+  "name": "FrequencyWords (hermitdave) – OpenSubtitles 2018 zh_cn_50k",
+  "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/zh_cn/zh_cn_50k.txt",
+  "license": "CC BY-SA 4.0 (dữ liệu) – chỉ dùng thứ hạng để chọn từ; ghi công trong spec"
+ },
+ "words": [
+  {
+   "word": "看看",
+   "pos": "v",
+   "pinyin": "kànkan",
+   "ipa": "kʰan˥˩ kʰan˩",
+   "gl": {
+    "vi": "xem thử",
+    "en": "take a look",
+    "es": "echar un vistazo",
+    "pt": "dar uma olhada",
+    "fr": "jeter un coup d'œil",
+    "de": "mal ansehen",
+    "id": "lihat-lihat",
+    "th": "ลองดู",
+    "zh": "看看",
+    "ja": "ちょっと見る",
+    "ko": "한번 보다",
+    "hi": "ज़रा देखना",
+    "ar": "يلقي نظرة",
+    "ru": "посмотреть",
+    "tr": "bir bakmak"
+   },
+   "ex": {
+    "zh": "让我看看你的书。",
+    "en": "Let me take a look at your book."
+   },
+   "rank": 149,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "过来",
+   "pos": "v",
+   "pinyin": "guòlái",
+   "ipa": "kwo˥˩ laɪ˧˥",
+   "gl": {
+    "vi": "lại đây",
+    "en": "come over",
+    "es": "venir aquí",
+    "pt": "vir cá",
+    "fr": "venir ici",
+    "de": "herüberkommen",
+    "id": "kemari",
+    "th": "มาทางนี้",
+    "zh": "过来",
+    "ja": "こっちに来る",
+    "ko": "이리 오다",
+    "hi": "इधर आना",
+    "ar": "يأتي إلى هنا",
+    "ru": "подойти",
+    "tr": "buraya gelmek"
+   },
+   "ex": {
+    "zh": "请你过来一下。",
+    "en": "Please come over here for a moment."
+   },
+   "rank": 235,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại v ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "比",
+   "pos": "prep",
+   "pinyin": "bǐ",
+   "ipa": "pi˨˩˦",
+   "gl": {
+    "vi": "so với, hơn",
+    "en": "than",
+    "es": "que (comparación)",
+    "pt": "do que",
+    "fr": "que (comparaison)",
+    "de": "als (Vergleich)",
+    "id": "daripada",
+    "th": "กว่า",
+    "zh": "比",
+    "ja": "〜より",
+    "ko": "~보다",
+    "hi": "की तुलना में",
+    "ar": "من (للمقارنة)",
+    "ru": "чем",
+    "tr": "-den daha"
+   },
+   "ex": {
+    "zh": "今天比昨天热。",
+    "en": "Today is hotter than yesterday."
+   },
+   "rank": 236,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true,
+    "wikt": "từ loại prep ↔ character"
+   }
+  },
+  {
+   "word": "一次",
+   "pos": "num",
+   "pinyin": "yīcì",
+   "ipa": "i˧˥ tsʰɹ̩˥˩",
+   "gl": {
+    "vi": "một lần",
+    "en": "once, one time",
+    "es": "una vez",
+    "pt": "uma vez",
+    "fr": "une fois",
+    "de": "einmal",
+    "id": "satu kali",
+    "th": "หนึ่งครั้ง",
+    "zh": "一次",
+    "ja": "一回",
+    "ko": "한 번",
+    "hi": "एक बार",
+    "ar": "مرة واحدة",
+    "ru": "один раз",
+    "tr": "bir kez"
+   },
+   "ex": {
+    "zh": "我去过一次北京。",
+    "en": "I have been to Beijing once."
+   },
+   "rank": 237,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     4,
+     4
+    ],
+    "spot": true,
+    "wikt": "từ loại num ↔ noun/adj"
+   }
+  },
+  {
+   "word": "得到",
+   "pos": "v",
+   "pinyin": "dédào",
+   "ipa": "tɤ˧˥ taʊ˥˩",
+   "gl": {
+    "vi": "nhận được",
+    "en": "get, obtain",
+    "es": "obtener",
+    "pt": "obter",
+    "fr": "obtenir",
+    "de": "bekommen",
+    "id": "mendapat",
+    "th": "ได้รับ",
+    "zh": "得到",
+    "ja": "手に入れる",
+    "ko": "얻다",
+    "hi": "पाना",
+    "ar": "يحصل على",
+    "ru": "получить",
+    "tr": "elde etmek"
+   },
+   "ex": {
+    "zh": "他得到了一份好工作。",
+    "en": "He got a good job."
+   },
+   "rank": 238,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "很多",
+   "pos": "adj",
+   "pinyin": "hěn duō",
+   "ipa": "xən˨˩ two˥",
+   "gl": {
+    "vi": "nhiều",
+    "en": "many, a lot",
+    "es": "muchos",
+    "pt": "muitos",
+    "fr": "beaucoup",
+    "de": "viele",
+    "id": "banyak",
+    "th": "มาก",
+    "zh": "很多",
+    "ja": "たくさん",
+    "ko": "많은",
+    "hi": "बहुत",
+    "ar": "كثير",
+    "ru": "много",
+    "tr": "çok"
+   },
+   "ex": {
+    "zh": "我有很多朋友。",
+    "en": "I have many friends."
+   },
+   "rank": 240,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "任何",
+   "pos": "det",
+   "pinyin": "rènhé",
+   "ipa": "ɻən˥˩ xɤ˧˥",
+   "gl": {
+    "vi": "bất kỳ",
+    "en": "any",
+    "es": "cualquier",
+    "pt": "qualquer",
+    "fr": "n'importe quel",
+    "de": "jeder beliebige",
+    "id": "apa pun",
+    "th": "ใดๆ",
+    "zh": "任何",
+    "ja": "いかなる",
+    "ko": "어떤 ~라도",
+    "hi": "कोई भी",
+    "ar": "أي",
+    "ru": "любой",
+    "tr": "herhangi bir"
+   },
+   "ex": {
+    "zh": "你有任何问题都可以问我。",
+    "en": "You can ask me any question you have."
+   },
+   "rank": 242,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại det ↔ adj"
+   }
+  },
+  {
+   "word": "怎么样",
+   "pos": "pron",
+   "pinyin": "zěnmeyàng",
+   "ipa": "tsən˨˩ mə˧ jɑŋ˥˩",
+   "gl": {
+    "vi": "thế nào",
+    "en": "how about, how is it",
+    "es": "qué tal",
+    "pt": "que tal",
+    "fr": "comment (c'est)",
+    "de": "wie",
+    "id": "bagaimana",
+    "th": "เป็นอย่างไร",
+    "zh": "怎么样",
+    "ja": "どうですか",
+    "ko": "어때",
+    "hi": "कैसा",
+    "ar": "كيف الحال",
+    "ru": "как",
+    "tr": "nasıl"
+   },
+   "ex": {
+    "zh": "今天天气怎么样？",
+    "en": "How is the weather today?"
+   },
+   "rank": 246,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     4
+    ],
+    "wikt": "từ loại pron ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "感觉",
+   "pos": "v",
+   "pinyin": "gǎnjué",
+   "ipa": "kan˨˩ tɕɥɛ˧˥",
+   "gl": {
+    "vi": "cảm thấy",
+    "en": "feel",
+    "es": "sentir",
+    "pt": "sentir",
+    "fr": "sentir",
+    "de": "fühlen",
+    "id": "merasa",
+    "th": "รู้สึก",
+    "zh": "感觉",
+    "ja": "感じる",
+    "ko": "느끼다",
+    "hi": "महसूस करना",
+    "ar": "يشعر",
+    "ru": "чувствовать",
+    "tr": "hissetmek"
+   },
+   "ex": {
+    "zh": "我感觉有点冷。",
+    "en": "I feel a bit cold."
+   },
+   "rank": 248,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại v ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "年",
+   "pos": "n",
+   "pinyin": "nián",
+   "ipa": "njɛn˧˥",
+   "gl": {
+    "vi": "năm",
+    "en": "year",
+    "es": "año",
+    "pt": "ano",
+    "fr": "année",
+    "de": "Jahr",
+    "id": "tahun",
+    "th": "ปี",
+    "zh": "年",
+    "ja": "年",
+    "ko": "해, 년",
+    "hi": "साल",
+    "ar": "سنة",
+    "ru": "год",
+    "tr": "yıl"
+   },
+   "ex": {
+    "zh": "我在中国住了三年。",
+    "en": "I lived in China for three years."
+   },
+   "rank": 249,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại n ↔ character"
+   }
+  },
+  {
+   "word": "以为",
+   "pos": "v",
+   "pinyin": "yǐwéi",
+   "ipa": "i˨˩ weɪ˧˥",
+   "gl": {
+    "vi": "tưởng là",
+    "en": "think (mistakenly)",
+    "es": "creer (erróneamente)",
+    "pt": "achar (por engano)",
+    "fr": "croire (à tort)",
+    "de": "(fälschlich) glauben",
+    "id": "mengira",
+    "th": "นึกว่า",
+    "zh": "以为",
+    "ja": "〜と思い込む",
+    "ko": "~인 줄 알다",
+    "hi": "(ग़लती से) समझना",
+    "ar": "يظن (خطأً)",
+    "ru": "думать (ошибочно)",
+    "tr": "sanmak"
+   },
+   "ex": {
+    "zh": "我以为今天是星期六。",
+    "en": "I thought today was Saturday."
+   },
+   "rank": 251,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại v ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "而且",
+   "pos": "conj",
+   "pinyin": "érqiě",
+   "ipa": "ɑɻ˧˥ tɕʰjɛ˨˩˦",
+   "gl": {
+    "vi": "hơn nữa",
+    "en": "and also, moreover",
+    "es": "además",
+    "pt": "além disso",
+    "fr": "de plus",
+    "de": "außerdem",
+    "id": "lagi pula",
+    "th": "และยัง",
+    "zh": "而且",
+    "ja": "しかも",
+    "ko": "게다가",
+    "hi": "इसके अलावा",
+    "ar": "علاوة على ذلك",
+    "ru": "к тому же",
+    "tr": "üstelik"
+   },
+   "ex": {
+    "zh": "这个菜很好吃，而且很便宜。",
+    "en": "This dish is tasty, and cheap too."
+   },
+   "rank": 253,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "前",
+   "pos": "n",
+   "pinyin": "qián",
+   "ipa": "tɕʰjɛn˧˥",
+   "gl": {
+    "vi": "phía trước",
+    "en": "front, before",
+    "es": "delante",
+    "pt": "frente",
+    "fr": "devant",
+    "de": "vorn",
+    "id": "depan",
+    "th": "ข้างหน้า",
+    "zh": "前",
+    "ja": "前",
+    "ko": "앞",
+    "hi": "आगे",
+    "ar": "أمام",
+    "ru": "перёд",
+    "tr": "ön"
+   },
+   "ex": {
+    "zh": "请往前走。",
+    "en": "Please walk forward."
+   },
+   "rank": 256,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     4
+    ],
+    "wikt": "từ loại n ↔ character/soft-redirect"
+   }
+  },
+  {
+   "word": "生活",
+   "pos": "n",
+   "pinyin": "shēnghuó",
+   "ipa": "ʂəŋ˥ xwo˧˥",
+   "gl": {
+    "vi": "cuộc sống",
+    "en": "life, daily living",
+    "es": "vida",
+    "pt": "vida",
+    "fr": "vie",
+    "de": "Leben",
+    "id": "kehidupan",
+    "th": "ชีวิต",
+    "zh": "生活",
+    "ja": "生活",
+    "ko": "생활",
+    "hi": "जीवन",
+    "ar": "حياة",
+    "ru": "жизнь",
+    "tr": "yaşam"
+   },
+   "ex": {
+    "zh": "我喜欢这里的生活。",
+    "en": "I like life here."
+   },
+   "rank": 257,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "男人",
+   "pos": "n",
+   "pinyin": "nánrén",
+   "ipa": "nan˧˥ ɻən˧˥",
+   "gl": {
+    "vi": "đàn ông",
+    "en": "man",
+    "es": "hombre",
+    "pt": "homem",
+    "fr": "homme",
+    "de": "Mann",
+    "id": "laki-laki",
+    "th": "ผู้ชาย",
+    "zh": "男人",
+    "ja": "男の人",
+    "ko": "남자",
+    "hi": "आदमी",
+    "ar": "رجل",
+    "ru": "мужчина",
+    "tr": "adam"
+   },
+   "ex": {
+    "zh": "那个男人是我的老师。",
+    "en": "That man is my teacher."
+   },
+   "rank": 258,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "之前",
+   "pos": "n",
+   "pinyin": "zhīqián",
+   "ipa": "ʈʂɻ̩˥ tɕʰjɛn˧˥",
+   "gl": {
+    "vi": "trước khi",
+    "en": "before",
+    "es": "antes de",
+    "pt": "antes de",
+    "fr": "avant",
+    "de": "vorher, vor",
+    "id": "sebelum",
+    "th": "ก่อน",
+    "zh": "之前",
+    "ja": "〜の前",
+    "ko": "~ 전에",
+    "hi": "से पहले",
+    "ar": "قبل",
+    "ru": "до, перед",
+    "tr": "önce"
+   },
+   "ex": {
+    "zh": "睡觉之前，我喜欢看书。",
+    "en": "I like reading before going to bed."
+   },
+   "rank": 259,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "喂",
+   "pos": "interj",
+   "pinyin": "wéi",
+   "ipa": "weɪ˧˥",
+   "gl": {
+    "vi": "a lô",
+    "en": "hello (on the phone)",
+    "es": "diga (al teléfono)",
+    "pt": "alô",
+    "fr": "allô",
+    "de": "hallo (am Telefon)",
+    "id": "halo",
+    "th": "ฮัลโหล",
+    "zh": "喂",
+    "ja": "もしもし",
+    "ko": "여보세요",
+    "hi": "हैलो",
+    "ar": "ألو",
+    "ru": "алло",
+    "tr": "alo"
+   },
+   "ex": {
+    "zh": "喂，请问是王老师吗？",
+    "en": "Hello, is this Teacher Wang?"
+   },
+   "rank": 260,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "问",
+   "pos": "v",
+   "pinyin": "wèn",
+   "ipa": "wən˥˩",
+   "gl": {
+    "vi": "hỏi",
+    "en": "ask",
+    "es": "preguntar",
+    "pt": "perguntar",
+    "fr": "demander",
+    "de": "fragen",
+    "id": "bertanya",
+    "th": "ถาม",
+    "zh": "问",
+    "ja": "尋ねる",
+    "ko": "묻다",
+    "hi": "पूछना",
+    "ar": "يسأل",
+    "ru": "спрашивать",
+    "tr": "sormak"
+   },
+   "ex": {
+    "zh": "我想问你一个问题。",
+    "en": "I want to ask you a question."
+   },
+   "rank": 261,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại v ↔ character"
+   }
+  },
+  {
+   "word": "发现",
+   "pos": "v",
+   "pinyin": "fāxiàn",
+   "ipa": "fa˥ ɕjɛn˥˩",
+   "gl": {
+    "vi": "phát hiện",
+    "en": "discover, find",
+    "es": "descubrir",
+    "pt": "descobrir",
+    "fr": "découvrir",
+    "de": "entdecken",
+    "id": "menemukan",
+    "th": "พบ",
+    "zh": "发现",
+    "ja": "気づく、発見する",
+    "ko": "발견하다",
+    "hi": "पता चलना",
+    "ar": "يكتشف",
+    "ru": "обнаружить",
+    "tr": "fark etmek"
+   },
+   "ex": {
+    "zh": "我发现我的手机不见了。",
+    "en": "I found that my phone was gone."
+   },
+   "rank": 262,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại v ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "可是",
+   "pos": "conj",
+   "pinyin": "kěshì",
+   "ipa": "kʰɤ˨˩ ʂɻ̩˥˩",
+   "gl": {
+    "vi": "nhưng",
+    "en": "but",
+    "es": "pero",
+    "pt": "mas",
+    "fr": "mais",
+    "de": "aber",
+    "id": "tetapi",
+    "th": "แต่",
+    "zh": "可是",
+    "ja": "しかし",
+    "ko": "그러나",
+    "hi": "लेकिन",
+    "ar": "لكن",
+    "ru": "но",
+    "tr": "ama"
+   },
+   "ex": {
+    "zh": "我想去，可是没有时间。",
+    "en": "I want to go, but I have no time."
+   },
+   "rank": 264,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "快点",
+   "pos": "adv",
+   "pinyin": "kuài diǎn",
+   "ipa": "kʰwaɪ˥˩ tjɛn˨˩˦",
+   "gl": {
+    "vi": "nhanh lên",
+    "en": "hurry up",
+    "es": "date prisa",
+    "pt": "depressa",
+    "fr": "dépêche-toi",
+    "de": "beeil dich",
+    "id": "cepatlah",
+    "th": "เร็วเข้า",
+    "zh": "快点",
+    "ja": "早くして",
+    "ko": "빨리",
+    "hi": "जल्दी करो",
+    "ar": "أسرع",
+    "ru": "поскорее",
+    "tr": "çabuk ol"
+   },
+   "ex": {
+    "zh": "快点，我们要迟到了！",
+    "en": "Hurry up, we're going to be late!"
+   },
+   "rank": 265,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại adv ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "嗨",
+   "pos": "interj",
+   "pinyin": "hāi",
+   "ipa": "xaɪ˥",
+   "gl": {
+    "vi": "chào",
+    "en": "hi",
+    "es": "hola",
+    "pt": "oi",
+    "fr": "salut",
+    "de": "hi",
+    "id": "hai",
+    "th": "หวัดดี",
+    "zh": "嗨",
+    "ja": "やあ",
+    "ko": "안녕",
+    "hi": "हाय",
+    "ar": "مرحبًا",
+    "ru": "привет",
+    "tr": "selam"
+   },
+   "ex": {
+    "zh": "嗨，你好吗？",
+    "en": "Hi, how are you?"
+   },
+   "rank": 266,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại interj ↔ character"
+   }
+  },
+  {
+   "word": "妈",
+   "pos": "n",
+   "pinyin": "mā",
+   "ipa": "ma˥",
+   "gl": {
+    "vi": "mẹ",
+    "en": "mom",
+    "es": "mamá",
+    "pt": "mãe",
+    "fr": "maman",
+    "de": "Mama",
+    "id": "ibu",
+    "th": "แม่",
+    "zh": "妈",
+    "ja": "お母さん",
+    "ko": "엄마",
+    "hi": "माँ",
+    "ar": "ماما",
+    "ru": "мама",
+    "tr": "anne"
+   },
+   "ex": {
+    "zh": "妈，我回来了。",
+    "en": "Mom, I'm back."
+   },
+   "rank": 267,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại n ↔ character"
+   }
+  },
+  {
+   "word": "不用",
+   "pos": "adv",
+   "pinyin": "bùyòng",
+   "ipa": "pu˧˥ jʊŋ˥˩",
+   "gl": {
+    "vi": "không cần",
+    "en": "no need to",
+    "es": "no hace falta",
+    "pt": "não precisa",
+    "fr": "pas besoin de",
+    "de": "nicht nötig",
+    "id": "tidak perlu",
+    "th": "ไม่ต้อง",
+    "zh": "不用",
+    "ja": "〜しなくていい",
+    "ko": "~할 필요 없다",
+    "hi": "ज़रूरत नहीं",
+    "ar": "لا داعي",
+    "ru": "не нужно",
+    "tr": "gerek yok"
+   },
+   "ex": {
+    "zh": "不用谢。",
+    "en": "No need to thank me."
+   },
+   "rank": 269,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "向",
+   "pos": "prep",
+   "pinyin": "xiàng",
+   "ipa": "ɕjɑŋ˥˩",
+   "gl": {
+    "vi": "về phía",
+    "en": "toward",
+    "es": "hacia",
+    "pt": "em direção a",
+    "fr": "vers",
+    "de": "in Richtung",
+    "id": "ke arah",
+    "th": "ไปทาง",
+    "zh": "向",
+    "ja": "〜に向かって",
+    "ko": "~을 향해",
+    "hi": "की ओर",
+    "ar": "نحو",
+    "ru": "к, в сторону",
+    "tr": "-e doğru"
+   },
+   "ex": {
+    "zh": "向前走，就是学校。",
+    "en": "Walk straight ahead and you'll reach the school."
+   },
+   "rank": 272,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại prep ↔ character"
+   }
+  },
+  {
+   "word": "名字",
+   "pos": "n",
+   "pinyin": "míngzi",
+   "ipa": "miŋ˧˥ tsɹ̩˩",
+   "gl": {
+    "vi": "tên",
+    "en": "name",
+    "es": "nombre",
+    "pt": "nome",
+    "fr": "nom",
+    "de": "Name",
+    "id": "nama",
+    "th": "ชื่อ",
+    "zh": "名字",
+    "ja": "名前",
+    "ko": "이름",
+    "hi": "नाम",
+    "ar": "اسم",
+    "ru": "имя",
+    "tr": "isim"
+   },
+   "ex": {
+    "zh": "你叫什么名字？",
+    "en": "What is your name?"
+   },
+   "rank": 273,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "没错",
+   "pos": "adj",
+   "pinyin": "méi cuò",
+   "ipa": "meɪ˧˥ tsʰwo˥˩",
+   "gl": {
+    "vi": "đúng vậy",
+    "en": "that's right",
+    "es": "así es",
+    "pt": "isso mesmo",
+    "fr": "c'est exact",
+    "de": "stimmt",
+    "id": "betul",
+    "th": "ถูกต้อง",
+    "zh": "没错",
+    "ja": "その通り",
+    "ko": "맞아",
+    "hi": "बिल्कुल सही",
+    "ar": "هذا صحيح",
+    "ru": "верно",
+    "tr": "doğru"
+   },
+   "ex": {
+    "zh": "没错，他是我哥哥。",
+    "en": "That's right, he is my older brother."
+   },
+   "rank": 275,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại adj ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "见",
+   "pos": "v",
+   "pinyin": "jiàn",
+   "ipa": "tɕjɛn˥˩",
+   "gl": {
+    "vi": "gặp",
+    "en": "see, meet",
+    "es": "ver, reunirse",
+    "pt": "ver, encontrar",
+    "fr": "voir, rencontrer",
+    "de": "sehen, treffen",
+    "id": "bertemu",
+    "th": "พบ",
+    "zh": "见",
+    "ja": "会う",
+    "ko": "만나다",
+    "hi": "मिलना",
+    "ar": "يقابل",
+    "ru": "видеться",
+    "tr": "görüşmek"
+   },
+   "ex": {
+    "zh": "明天见！",
+    "en": "See you tomorrow!"
+   },
+   "rank": 278,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại v ↔ character"
+   }
+  },
+  {
+   "word": "世界",
+   "pos": "n",
+   "pinyin": "shìjiè",
+   "ipa": "ʂɻ̩˥˩ tɕjɛ˥˩",
+   "gl": {
+    "vi": "thế giới",
+    "en": "world",
+    "es": "mundo",
+    "pt": "mundo",
+    "fr": "monde",
+    "de": "Welt",
+    "id": "dunia",
+    "th": "โลก",
+    "zh": "世界",
+    "ja": "世界",
+    "ko": "세계",
+    "hi": "दुनिया",
+    "ar": "عالم",
+    "ru": "мир",
+    "tr": "dünya"
+   },
+   "ex": {
+    "zh": "世界很大。",
+    "en": "The world is big."
+   },
+   "rank": 280,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "记得",
+   "pos": "v",
+   "pinyin": "jìde",
+   "ipa": "tɕi˥˩ tə˩",
+   "gl": {
+    "vi": "nhớ",
+    "en": "remember",
+    "es": "recordar",
+    "pt": "lembrar",
+    "fr": "se souvenir",
+    "de": "sich erinnern",
+    "id": "ingat",
+    "th": "จำได้",
+    "zh": "记得",
+    "ja": "覚えている",
+    "ko": "기억하다",
+    "hi": "याद होना",
+    "ar": "يتذكر",
+    "ru": "помнить",
+    "tr": "hatırlamak"
+   },
+   "ex": {
+    "zh": "你记得我吗？",
+    "en": "Do you remember me?"
+   },
+   "rank": 282,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại v ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "住",
+   "pos": "v",
+   "pinyin": "zhù",
+   "ipa": "ʈʂu˥˩",
+   "gl": {
+    "vi": "sống, ở",
+    "en": "live, stay",
+    "es": "vivir",
+    "pt": "morar",
+    "fr": "habiter",
+    "de": "wohnen",
+    "id": "tinggal",
+    "th": "อาศัย",
+    "zh": "住",
+    "ja": "住む",
+    "ko": "살다",
+    "hi": "रहना",
+    "ar": "يسكن",
+    "ru": "жить",
+    "tr": "oturmak"
+   },
+   "ex": {
+    "zh": "你住在哪儿？",
+    "en": "Where do you live?"
+   },
+   "rank": 283,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại v ↔ character"
+   }
+  },
+  {
+   "word": "新",
+   "pos": "adj",
+   "pinyin": "xīn",
+   "ipa": "ɕin˥",
+   "gl": {
+    "vi": "mới",
+    "en": "new",
+    "es": "nuevo",
+    "pt": "novo",
+    "fr": "nouveau",
+    "de": "neu",
+    "id": "baru",
+    "th": "ใหม่",
+    "zh": "新",
+    "ja": "新しい",
+    "ko": "새로운",
+    "hi": "नया",
+    "ar": "جديد",
+    "ru": "новый",
+    "tr": "yeni"
+   },
+   "ex": {
+    "zh": "这是我的新衣服。",
+    "en": "These are my new clothes."
+   },
+   "rank": 284,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại adj ↔ character"
+   }
+  },
+  {
+   "word": "肯定",
+   "pos": "adv",
+   "pinyin": "kěndìng",
+   "ipa": "kʰən˨˩ tiŋ˥˩",
+   "gl": {
+    "vi": "chắc chắn",
+    "en": "definitely",
+    "es": "seguro",
+    "pt": "com certeza",
+    "fr": "certainement",
+    "de": "bestimmt",
+    "id": "pasti",
+    "th": "แน่นอน",
+    "zh": "肯定",
+    "ja": "きっと",
+    "ko": "틀림없이",
+    "hi": "निश्चित रूप से",
+    "ar": "بالتأكيد",
+    "ru": "наверняка",
+    "tr": "kesinlikle"
+   },
+   "ex": {
+    "zh": "他今天肯定不来了。",
+    "en": "He definitely won't come today."
+   },
+   "rank": 287,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "最好",
+   "pos": "adv",
+   "pinyin": "zuìhǎo",
+   "ipa": "tsweɪ˥˩ xaʊ˨˩˦",
+   "gl": {
+    "vi": "tốt nhất là",
+    "en": "had better",
+    "es": "lo mejor es",
+    "pt": "é melhor",
+    "fr": "il vaut mieux",
+    "de": "am besten",
+    "id": "sebaiknya",
+    "th": "ทางที่ดี",
+    "zh": "最好",
+    "ja": "〜したほうがいい",
+    "ko": "~하는 게 제일 좋다",
+    "hi": "बेहतर होगा",
+    "ar": "من الأفضل",
+    "ru": "лучше всего",
+    "tr": "en iyisi"
+   },
+   "ex": {
+    "zh": "你最好早点去。",
+    "en": "You had better go early."
+   },
+   "rank": 288,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true
+   }
+  },
+  {
+   "word": "等等",
+   "pos": "v",
+   "pinyin": "děngdeng",
+   "ipa": "təŋ˨˩˦ təŋ˩",
+   "gl": {
+    "vi": "đợi một chút",
+    "en": "wait a moment",
+    "es": "espera un momento",
+    "pt": "espere um pouco",
+    "fr": "attends un instant",
+    "de": "warte kurz",
+    "id": "tunggu sebentar",
+    "th": "รอสักครู่",
+    "zh": "等等",
+    "ja": "ちょっと待つ",
+    "ko": "잠깐 기다리다",
+    "hi": "ज़रा रुको",
+    "ar": "انتظر قليلًا",
+    "ru": "подожди",
+    "tr": "biraz bekle"
+   },
+   "ex": {
+    "zh": "等等，我还没好。",
+    "en": "Wait a moment, I'm not ready yet."
+   },
+   "rank": 291,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại v ↔ adv/intj"
+   }
+  },
+  {
+   "word": "出去",
+   "pos": "v",
+   "pinyin": "chūqù",
+   "ipa": "ʈʂʰu˥ tɕʰy˩",
+   "gl": {
+    "vi": "đi ra ngoài",
+    "en": "go out",
+    "es": "salir",
+    "pt": "sair",
+    "fr": "sortir",
+    "de": "hinausgehen",
+    "id": "keluar",
+    "th": "ออกไป",
+    "zh": "出去",
+    "ja": "出かける",
+    "ko": "나가다",
+    "hi": "बाहर जाना",
+    "ar": "يخرج",
+    "ru": "выходить",
+    "tr": "dışarı çıkmak"
+   },
+   "ex": {
+    "zh": "我想出去走走。",
+    "en": "I want to go out for a walk."
+   },
+   "rank": 293,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "word": "先",
+   "pos": "adv",
+   "pinyin": "xiān",
+   "ipa": "ɕjɛn˥",
+   "gl": {
+    "vi": "trước",
+    "en": "first",
+    "es": "primero",
+    "pt": "primeiro",
+    "fr": "d'abord",
+    "de": "zuerst",
+    "id": "dulu",
+    "th": "ก่อน",
+    "zh": "先",
+    "ja": "先に",
+    "ko": "먼저",
+    "hi": "पहले",
+    "ar": "أولًا",
+    "ru": "сначала",
+    "tr": "önce"
+   },
+   "ex": {
+    "zh": "你先吃吧。",
+    "en": "You eat first."
+   },
+   "rank": 295,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại adv ↔ character"
+   }
+  },
+  {
+   "word": "亲爱",
+   "pos": "adj",
+   "pinyin": "qīn'ài",
+   "ipa": "tɕʰin˥ aɪ˥˩",
+   "gl": {
+    "vi": "thân yêu",
+    "en": "dear, beloved",
+    "es": "querido",
+    "pt": "querido",
+    "fr": "cher",
+    "de": "lieb",
+    "id": "tersayang",
+    "th": "ที่รัก",
+    "zh": "亲爱",
+    "ja": "親愛なる",
+    "ko": "친애하는",
+    "hi": "प्रिय",
+    "ar": "عزيز",
+    "ru": "дорогой",
+    "tr": "sevgili"
+   },
+   "ex": {
+    "zh": "亲爱的妈妈，生日快乐！",
+    "en": "Dear Mom, happy birthday!"
+   },
+   "rank": 297,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại adj ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "或",
+   "pos": "conj",
+   "pinyin": "huò",
+   "ipa": "xwo˥˩",
+   "gl": {
+    "vi": "hoặc",
+    "en": "or",
+    "es": "o",
+    "pt": "ou",
+    "fr": "ou",
+    "de": "oder",
+    "id": "atau",
+    "th": "หรือ",
+    "zh": "或",
+    "ja": "または",
+    "ko": "또는",
+    "hi": "या",
+    "ar": "أو",
+    "ru": "или",
+    "tr": "veya"
+   },
+   "ex": {
+    "zh": "你可以今天或明天来。",
+    "en": "You can come today or tomorrow."
+   },
+   "rank": 298,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại conj ↔ character"
+   }
+  },
+  {
+   "word": "担心",
+   "pos": "v",
+   "pinyin": "dānxīn",
+   "ipa": "tan˥ ɕin˥",
+   "gl": {
+    "vi": "lo lắng",
+    "en": "worry",
+    "es": "preocuparse",
+    "pt": "preocupar-se",
+    "fr": "s'inquiéter",
+    "de": "sich Sorgen machen",
+    "id": "khawatir",
+    "th": "กังวล",
+    "zh": "担心",
+    "ja": "心配する",
+    "ko": "걱정하다",
+    "hi": "चिंता करना",
+    "ar": "يقلق",
+    "ru": "беспокоиться",
+    "tr": "endişelenmek"
+   },
+   "ex": {
+    "zh": "别担心，我很好。",
+    "en": "Don't worry, I'm fine."
+   },
+   "rank": 303,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "spot": true,
+    "wikt": "từ loại v ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "如何",
+   "pos": "pron",
+   "pinyin": "rúhé",
+   "ipa": "ɻu˧˥ xɤ˧˥",
+   "gl": {
+    "vi": "làm thế nào",
+    "en": "how",
+    "es": "cómo",
+    "pt": "como",
+    "fr": "comment",
+    "de": "wie",
+    "id": "bagaimana",
+    "th": "อย่างไร",
+    "zh": "如何",
+    "ja": "どのように",
+    "ko": "어떻게",
+    "hi": "कैसे",
+    "ar": "كيف",
+    "ru": "как",
+    "tr": "nasıl"
+   },
+   "ex": {
+    "zh": "你知道如何学好中文吗？",
+    "en": "Do you know how to learn Chinese well?"
+   },
+   "rank": 304,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại pron ↔ adv"
+   }
+  },
+  {
+   "word": "到底",
+   "pos": "adv",
+   "pinyin": "dàodǐ",
+   "ipa": "taʊ˥˩ ti˨˩˦",
+   "gl": {
+    "vi": "rốt cuộc",
+    "en": "after all, on earth",
+    "es": "al fin y al cabo",
+    "pt": "afinal",
+    "fr": "au juste",
+    "de": "eigentlich, überhaupt",
+    "id": "sebenarnya",
+    "th": "ตกลงแล้ว",
+    "zh": "到底",
+    "ja": "いったい",
+    "ko": "도대체",
+    "hi": "आख़िर",
+    "ar": "يا ترى",
+    "ru": "всё-таки, наконец",
+    "tr": "acaba, sahiden"
+   },
+   "ex": {
+    "zh": "你到底去不去？",
+    "en": "Are you going or not, after all?"
+   },
+   "rank": 305,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "有点",
+   "pos": "adv",
+   "pinyin": "yǒudiǎn",
+   "ipa": "joʊ˧˥ tjɛn˨˩˦",
+   "gl": {
+    "vi": "hơi",
+    "en": "a bit, somewhat",
+    "es": "un poco",
+    "pt": "um pouco",
+    "fr": "un peu",
+    "de": "ein bisschen",
+    "id": "agak",
+    "th": "นิดหน่อย",
+    "zh": "有点",
+    "ja": "少し",
+    "ko": "좀",
+    "hi": "थोड़ा",
+    "ar": "قليلًا",
+    "ru": "немного",
+    "tr": "biraz"
+   },
+   "ex": {
+    "zh": "我今天有点累。",
+    "en": "I'm a bit tired today."
+   },
+   "rank": 306,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại adv ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "最后",
+   "pos": "adv",
+   "pinyin": "zuìhòu",
+   "ipa": "tsweɪ˥˩ xoʊ˥˩",
+   "gl": {
+    "vi": "cuối cùng",
+    "en": "finally, last",
+    "es": "finalmente",
+    "pt": "por último",
+    "fr": "enfin",
+    "de": "zuletzt",
+    "id": "akhirnya",
+    "th": "สุดท้าย",
+    "zh": "最后",
+    "ja": "最後に",
+    "ko": "마지막으로",
+    "hi": "आख़िर में",
+    "ar": "أخيرًا",
+    "ru": "в конце концов",
+    "tr": "sonunda"
+   },
+   "ex": {
+    "zh": "他最后一个到学校。",
+    "en": "He was the last to arrive at school."
+   },
+   "rank": 307,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại adv ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "小姐",
+   "pos": "n",
+   "pinyin": "xiǎojiě",
+   "ipa": "ɕjaʊ˧˥ tɕjɛ˨˩˦",
+   "gl": {
+    "vi": "cô (tiểu thư)",
+    "en": "miss, young lady",
+    "es": "señorita",
+    "pt": "senhorita",
+    "fr": "mademoiselle",
+    "de": "Fräulein",
+    "id": "nona",
+    "th": "คุณผู้หญิง",
+    "zh": "小姐",
+    "ja": "お嬢さん",
+    "ko": "아가씨",
+    "hi": "कुमारी",
+    "ar": "آنسة",
+    "ru": "барышня",
+    "tr": "hanımefendi"
+   },
+   "ex": {
+    "zh": "王小姐，你好！",
+    "en": "Hello, Miss Wang!"
+   },
+   "rank": 308,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "上帝",
+   "pos": "n",
+   "pinyin": "shàngdì",
+   "ipa": "ʂɑŋ˥˩ ti˥˩",
+   "gl": {
+    "vi": "Chúa, Thượng đế",
+    "en": "God",
+    "es": "Dios",
+    "pt": "Deus",
+    "fr": "Dieu",
+    "de": "Gott",
+    "id": "Tuhan",
+    "th": "พระเจ้า",
+    "zh": "上帝",
+    "ja": "神",
+    "ko": "하느님",
+    "hi": "भगवान",
+    "ar": "الله",
+    "ru": "Бог",
+    "tr": "Tanrı"
+   },
+   "ex": {
+    "zh": "他相信上帝。",
+    "en": "He believes in God."
+   },
+   "rank": 309,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "认识",
+   "pos": "v",
+   "pinyin": "rènshi",
+   "ipa": "ɻən˥˩ ʂɻ̩˩",
+   "gl": {
+    "vi": "quen biết",
+    "en": "know, be acquainted with",
+    "es": "conocer",
+    "pt": "conhecer",
+    "fr": "connaître",
+    "de": "kennen",
+    "id": "kenal",
+    "th": "รู้จัก",
+    "zh": "认识",
+    "ja": "知り合う",
+    "ko": "알다",
+    "hi": "जानना-पहचानना",
+    "ar": "يعرف",
+    "ru": "быть знакомым",
+    "tr": "tanımak"
+   },
+   "ex": {
+    "zh": "认识你很高兴。",
+    "en": "Nice to meet you."
+   },
+   "rank": 310,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại v ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "正在",
+   "pos": "adv",
+   "pinyin": "zhèngzài",
+   "ipa": "ʈʂəŋ˥˩ tsaɪ˥˩",
+   "gl": {
+    "vi": "đang",
+    "en": "in the middle of (doing)",
+    "es": "estar (haciendo)",
+    "pt": "estar (fazendo)",
+    "fr": "en train de",
+    "de": "gerade",
+    "id": "sedang",
+    "th": "กำลัง",
+    "zh": "正在",
+    "ja": "〜しているところ",
+    "ko": "~하는 중",
+    "hi": "(कर) रहा",
+    "ar": "حاليًا (يفعل)",
+    "ru": "как раз (сейчас)",
+    "tr": "şu anda (-yor)"
+   },
+   "ex": {
+    "zh": "我正在看电视。",
+    "en": "I'm watching TV."
+   },
+   "rank": 313,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "那样",
+   "pos": "pron",
+   "pinyin": "nàyàng",
+   "ipa": "na˥˩ jɑŋ˥˩",
+   "gl": {
+    "vi": "như thế",
+    "en": "like that",
+    "es": "así",
+    "pt": "daquele jeito",
+    "fr": "comme ça",
+    "de": "so",
+    "id": "seperti itu",
+    "th": "แบบนั้น",
+    "zh": "那样",
+    "ja": "あんなふうに",
+    "ko": "그렇게",
+    "hi": "वैसा",
+    "ar": "هكذا",
+    "ru": "так",
+    "tr": "öyle"
+   },
+   "ex": {
+    "zh": "请不要那样说。",
+    "en": "Please don't talk like that."
+   },
+   "rank": 314,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại pron ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "父亲",
+   "pos": "n",
+   "pinyin": "fùqīn",
+   "ipa": "fu˥˩ tɕʰin˩",
+   "gl": {
+    "vi": "cha",
+    "en": "father",
+    "es": "padre",
+    "pt": "pai",
+    "fr": "père",
+    "de": "Vater",
+    "id": "ayah",
+    "th": "พ่อ",
+    "zh": "父亲",
+    "ja": "父",
+    "ko": "아버지",
+    "hi": "पिता",
+    "ar": "أب",
+    "ru": "отец",
+    "tr": "baba"
+   },
+   "ex": {
+    "zh": "我父亲是医生。",
+    "en": "My father is a doctor."
+   },
+   "rank": 315,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     4,
+     5
+    ],
+    "wikt": "từ loại n ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "明天",
+   "pos": "n",
+   "pinyin": "míngtiān",
+   "ipa": "miŋ˧˥ tʰjɛn˥",
+   "gl": {
+    "vi": "ngày mai",
+    "en": "tomorrow",
+    "es": "mañana",
+    "pt": "amanhã",
+    "fr": "demain",
+    "de": "morgen",
+    "id": "besok",
+    "th": "พรุ่งนี้",
+    "zh": "明天",
+    "ja": "明日",
+    "ko": "내일",
+    "hi": "कल (आने वाला)",
+    "ar": "غدًا",
+    "ru": "завтра",
+    "tr": "yarın"
+   },
+   "ex": {
+    "zh": "明天我们去公园。",
+    "en": "Tomorrow we'll go to the park."
+   },
+   "rank": 317,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "重要",
+   "pos": "adj",
+   "pinyin": "zhòngyào",
+   "ipa": "ʈʂʊŋ˥˩ jaʊ˥˩",
+   "gl": {
+    "vi": "quan trọng",
+    "en": "important",
+    "es": "importante",
+    "pt": "importante",
+    "fr": "important",
+    "de": "wichtig",
+    "id": "penting",
+    "th": "สำคัญ",
+    "zh": "重要",
+    "ja": "重要な",
+    "ko": "중요하다",
+    "hi": "महत्वपूर्ण",
+    "ar": "مهم",
+    "ru": "важный",
+    "tr": "önemli"
+   },
+   "ex": {
+    "zh": "身体很重要。",
+    "en": "Health is very important."
+   },
+   "rank": 318,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "跑",
+   "pos": "v",
+   "pinyin": "pǎo",
+   "ipa": "pʰaʊ˨˩˦",
+   "gl": {
+    "vi": "chạy",
+    "en": "run",
+    "es": "correr",
+    "pt": "correr",
+    "fr": "courir",
+    "de": "laufen",
+    "id": "berlari",
+    "th": "วิ่ง",
+    "zh": "跑",
+    "ja": "走る",
+    "ko": "달리다",
+    "hi": "दौड़ना",
+    "ar": "يركض",
+    "ru": "бежать",
+    "tr": "koşmak"
+   },
+   "ex": {
+    "zh": "他跑得很快。",
+    "en": "He runs very fast."
+   },
+   "rank": 319,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại v ↔ character"
+   }
+  },
+  {
+   "word": "警察",
+   "pos": "n",
+   "pinyin": "jǐngchá",
+   "ipa": "tɕiŋ˨˩ ʈʂʰa˧˥",
+   "gl": {
+    "vi": "cảnh sát",
+    "en": "police officer",
+    "es": "policía",
+    "pt": "policial",
+    "fr": "policier",
+    "de": "Polizist",
+    "id": "polisi",
+    "th": "ตำรวจ",
+    "zh": "警察",
+    "ja": "警察官",
+    "ko": "경찰",
+    "hi": "पुलिस",
+    "ar": "شرطي",
+    "ru": "полицейский",
+    "tr": "polis"
+   },
+   "ex": {
+    "zh": "我爸爸是警察。",
+    "en": "My dad is a police officer."
+   },
+   "rank": 320,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "只要",
+   "pos": "conj",
+   "pinyin": "zhǐyào",
+   "ipa": "ʈʂɻ̩˨˩ jaʊ˥˩",
+   "gl": {
+    "vi": "chỉ cần",
+    "en": "as long as",
+    "es": "con tal de que",
+    "pt": "desde que",
+    "fr": "pourvu que",
+    "de": "solange, sofern",
+    "id": "asalkan",
+    "th": "ขอแค่",
+    "zh": "只要",
+    "ja": "〜さえすれば",
+    "ko": "~하기만 하면",
+    "hi": "बशर्ते",
+    "ar": "طالما",
+    "ru": "лишь бы",
+    "tr": "yeter ki"
+   },
+   "ex": {
+    "zh": "只要你喜欢，我就买。",
+    "en": "As long as you like it, I'll buy it."
+   },
+   "rank": 321,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "好像",
+   "pos": "adv",
+   "pinyin": "hǎoxiàng",
+   "ipa": "xaʊ˨˩ ɕjɑŋ˥˩",
+   "gl": {
+    "vi": "hình như",
+    "en": "seem, as if",
+    "es": "parece que",
+    "pt": "parece que",
+    "fr": "on dirait que",
+    "de": "anscheinend",
+    "id": "sepertinya",
+    "th": "เหมือนจะ",
+    "zh": "好像",
+    "ja": "〜のようだ",
+    "ko": "~인 것 같다",
+    "hi": "लगता है",
+    "ar": "يبدو أن",
+    "ru": "кажется",
+    "tr": "galiba"
+   },
+   "ex": {
+    "zh": "外面好像下雨了。",
+    "en": "It seems to be raining outside."
+   },
+   "rank": 323,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại adv ↔ verb"
+   }
+  },
+  {
+   "word": "再见",
+   "pos": "interj",
+   "pinyin": "zàijiàn",
+   "ipa": "tsaɪ˥˩ tɕjɛn˥˩",
+   "gl": {
+    "vi": "tạm biệt",
+    "en": "goodbye",
+    "es": "adiós",
+    "pt": "tchau",
+    "fr": "au revoir",
+    "de": "auf Wiedersehen",
+    "id": "sampai jumpa",
+    "th": "ลาก่อน",
+    "zh": "再见",
+    "ja": "さようなら",
+    "ko": "안녕히 가세요",
+    "hi": "अलविदा",
+    "ar": "مع السلامة",
+    "ru": "до свидания",
+    "tr": "hoşça kal"
+   },
+   "ex": {
+    "zh": "老师，再见！",
+    "en": "Goodbye, teacher!"
+   },
+   "rank": 324,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại interj ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "月",
+   "pos": "n",
+   "pinyin": "yuè",
+   "ipa": "ɥɛ˥˩",
+   "gl": {
+    "vi": "tháng",
+    "en": "month",
+    "es": "mes",
+    "pt": "mês",
+    "fr": "mois",
+    "de": "Monat",
+    "id": "bulan",
+    "th": "เดือน",
+    "zh": "月",
+    "ja": "月（つき）",
+    "ko": "달, 월",
+    "hi": "महीना",
+    "ar": "شهر",
+    "ru": "месяц",
+    "tr": "ay"
+   },
+   "ex": {
+    "zh": "一年有十二个月。",
+    "en": "There are twelve months in a year."
+   },
+   "rank": 325,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     4
+    ],
+    "wikt": "từ loại n ↔ character"
+   }
+  },
+  {
+   "word": "继续",
+   "pos": "v",
+   "pinyin": "jìxù",
+   "ipa": "tɕi˥˩ ɕy˥˩",
+   "gl": {
+    "vi": "tiếp tục",
+    "en": "continue",
+    "es": "continuar",
+    "pt": "continuar",
+    "fr": "continuer",
+    "de": "fortsetzen",
+    "id": "melanjutkan",
+    "th": "ทำต่อ",
+    "zh": "继续",
+    "ja": "続ける",
+    "ko": "계속하다",
+    "hi": "जारी रखना",
+    "ar": "يواصل",
+    "ru": "продолжать",
+    "tr": "devam etmek"
+   },
+   "ex": {
+    "zh": "我们休息一下，再继续学习。",
+    "en": "Let's rest a bit, then continue studying."
+   },
+   "rank": 327,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại v ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "出",
+   "pos": "v",
+   "pinyin": "chū",
+   "ipa": "ʈʂʰu˥",
+   "gl": {
+    "vi": "ra",
+    "en": "go out, come out",
+    "es": "salir",
+    "pt": "sair",
+    "fr": "sortir",
+    "de": "hinausgehen",
+    "id": "keluar",
+    "th": "ออก",
+    "zh": "出",
+    "ja": "出る",
+    "ko": "나가다",
+    "hi": "निकलना",
+    "ar": "يخرج",
+    "ru": "выходить",
+    "tr": "çıkmak"
+   },
+   "ex": {
+    "zh": "他早上七点出门。",
+    "en": "He leaves home at seven in the morning."
+   },
+   "rank": 328,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     4,
+     5
+    ],
+    "wikt": "từ loại v ↔ character/soft-redirect"
+   }
+  },
+  {
+   "word": "今晚",
+   "pos": "n",
+   "pinyin": "jīnwǎn",
+   "ipa": "tɕin˥ wan˨˩˦",
+   "gl": {
+    "vi": "tối nay",
+    "en": "tonight",
+    "es": "esta noche",
+    "pt": "esta noite",
+    "fr": "ce soir",
+    "de": "heute Abend",
+    "id": "malam ini",
+    "th": "คืนนี้",
+    "zh": "今晚",
+    "ja": "今晩",
+    "ko": "오늘 밤",
+    "hi": "आज रात",
+    "ar": "الليلة",
+    "ru": "сегодня вечером",
+    "tr": "bu akşam"
+   },
+   "ex": {
+    "zh": "你今晚有时间吗？",
+    "en": "Are you free tonight?"
+   },
+   "rank": 329,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "回家",
+   "pos": "v",
+   "pinyin": "huí jiā",
+   "ipa": "xweɪ˧˥ tɕja˥",
+   "gl": {
+    "vi": "về nhà",
+    "en": "go home",
+    "es": "volver a casa",
+    "pt": "voltar para casa",
+    "fr": "rentrer à la maison",
+    "de": "nach Hause gehen",
+    "id": "pulang",
+    "th": "กลับบ้าน",
+    "zh": "回家",
+    "ja": "家に帰る",
+    "ko": "집에 가다",
+    "hi": "घर लौटना",
+    "ar": "يعود إلى البيت",
+    "ru": "идти домой",
+    "tr": "eve gitmek"
+   },
+   "ex": {
+    "zh": "我下午五点回家。",
+    "en": "I go home at five in the afternoon."
+   },
+   "rank": 333,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "word": "它们",
+   "pos": "pron",
+   "pinyin": "tāmen",
+   "ipa": "tʰa˥ mən˩",
+   "gl": {
+    "vi": "chúng nó (vật, con vật)",
+    "en": "they, them (things, animals)",
+    "es": "ellos (cosas, animales)",
+    "pt": "eles (coisas, animais)",
+    "fr": "ils, elles (choses, animaux)",
+    "de": "sie (Dinge, Tiere)",
+    "id": "mereka (benda, hewan)",
+    "th": "พวกมัน",
+    "zh": "它们",
+    "ja": "それら",
+    "ko": "그것들",
+    "hi": "वे (वस्तुएँ, जानवर)",
+    "ar": "هي (للأشياء والحيوانات)",
+    "ru": "они (о предметах, животных)",
+    "tr": "onlar (nesne, hayvan)"
+   },
+   "ex": {
+    "zh": "我有两只猫，它们很可爱。",
+    "en": "I have two cats; they are very cute."
+   },
+   "rank": 334,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại pron ↔ soft-redirect"
+   }
+  },
+  {
+   "word": "多少",
+   "pos": "pron",
+   "pinyin": "duōshao",
+   "ipa": "two˥ ʂaʊ˩",
+   "gl": {
+    "vi": "bao nhiêu",
+    "en": "how many, how much",
+    "es": "cuánto",
+    "pt": "quanto",
+    "fr": "combien",
+    "de": "wie viel",
+    "id": "berapa",
+    "th": "เท่าไร",
+    "zh": "多少",
+    "ja": "いくつ、いくら",
+    "ko": "얼마",
+    "hi": "कितना",
+    "ar": "كم",
+    "ru": "сколько",
+    "tr": "kaç, ne kadar"
+   },
+   "ex": {
+    "zh": "这个多少钱？",
+    "en": "How much is this?"
+   },
+   "rank": 335,
+   "qa": {
+    "gen": "claude-sonnet-5-5",
+    "judges": [
+     "claude-sonnet-5-5",
+     "claude-opus-5-5"
+    ],
+    "bt": "claude-sonnet-5-5",
+    "scores": [
+     5,
+     5
+    ],
+    "wikt": "từ loại pron ↔ adj/noun/adv"
+   }
+  }
+ ]
+}
