@@ -5,6 +5,7 @@
 # Chế độ: pilot (60 trừu tượng + 20 hư từ + 74 ảnh bài học, KHÔNG đăng) · calibrate (chỉ hiệu chỉnh ngưỡng) ·
 #   fill (BẬT 24/10, 4 lượt/ngày): nghĩa CẢNH chưa có ảnh → thẻ cảnh → tới `variants` biến thể/nghĩa, nhận biến thể ĐẦU qua giám khảo cảnh
 #   (ngưỡng độ chính xác cao vimg-judge-scene.json: cảnh 100 % @ recall 16 %) → kho m4 (deploy key MEDIA4_DEPLOY_KEY) → img.json; trượt hết → vimg-scene-queue.json.
+#   muse: NẠP ảnh tự tạo từ release nháp vimg-muse-inbox (docs/VOCAB-IMG-STYLE.md § Nạp ảnh tự tạo) – không vẽ; cùng giám khảo, cùng job đăng với fill.
 # Không ghi gì vào Pages, không ghi D1 (sổ ảnh = git/manifest), không đụng tệp của việc khác (vocab-img giữ img.json / vimg-cards.json).
 name: Ảnh mọi nghĩa (cảnh + khái niệm)
 on:
@@ -12,7 +13,7 @@ on:
     - cron: '40 2,4,7,10,13,16,19,22 * * *'   # fill 8 lượt/ngày (chủ 26/10: vắt hết kho CF; lượt tự dừng khi mọi tài khoản báo 4006) – infra/jobs.json vocab-img-scene
   workflow_dispatch:
     inputs:
-      mode: { description: 'pilot | calibrate | fill | rejudge (chấm lại lượt lab_run bằng giám khảo kép, xuất tờ soát)', default: 'pilot' }
+      mode: { description: 'pilot | calibrate | fill | muse (nạp ảnh tự tạo, max_gc = số ảnh chấm) | rejudge (chấm lại lượt lab_run bằng giám khảo kép, xuất tờ soát)', default: 'pilot' }
       shards: { description: 'Số việc song song (1–10)', default: '1' }
       max_gc: { description: 'Trần ảnh GrabCast CẢ lượt (chia đều cho các việc; fill mặc định 6000)', default: '' }
       variants: { description: 'fill: số biến thể tối đa mỗi nghĩa (1–6), nhận biến thể đầu qua giám khảo · pilot: 1 = không vẽ lại ảnh trượt (thay input retry cũ)', default: '4' }
@@ -98,7 +99,7 @@ jobs:
           echo "per=$(( G / n ))" >> $GITHUB_OUTPUT
   prep:
     needs: plan
-    if: needs.plan.outputs.skip != '1' && github.event_name != 'schedule' && github.event.inputs.mode != 'fill' && github.event.inputs.mode != 'rejudge'
+    if: needs.plan.outputs.skip != '1' && github.event_name != 'schedule' && github.event.inputs.mode != 'fill' && github.event.inputs.mode != 'muse' && github.event.inputs.mode != 'rejudge'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
@@ -184,7 +185,7 @@ jobs:
         run: node scripts/jobs/lease.mjs release vocab-img-scene --status "${{ job.status }}"
   shard:
     needs: [plan, prep]
-    if: needs.plan.outputs.skip != '1' && github.event.inputs.mode != 'calibrate' && github.event.inputs.mode != 'fill' && github.event_name != 'schedule' && github.event.inputs.mode != 'rejudge'
+    if: needs.plan.outputs.skip != '1' && github.event.inputs.mode != 'calibrate' && github.event.inputs.mode != 'fill' && github.event.inputs.mode != 'muse' && github.event_name != 'schedule' && github.event.inputs.mode != 'rejudge'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -406,6 +407,52 @@ jobs:
       - name: Trả thuê
         if: always() && steps.lease.outputs.skip != '1'
         run: node scripts/jobs/lease.mjs release vocab-img-scene --status "${{ job.status }}"
+  muse:   # NẠP ảnh tự tạo: không vẽ, không giữ khoá đẩy; artifact cùng bố cục vimg-fill-* để job fillpub gộp/đăng
+    needs: plan
+    if: needs.plan.outputs.skip != '1' && github.event.inputs.mode == 'muse'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions: { contents: write, actions: read, id-token: write }   # contents: write = đọc được release NHÁP
+    env:
+      CF_POOL: ${{ secrets.CF_POOL }}
+      GROQ_POOL: ${{ secrets.GROQ_POOL }}
+      GEMINI_POOL: ${{ secrets.GEMINI_POOL }}
+      VIMG_POOL_SKIP: '0'
+      VIMG_CONSENSUS: '1'
+      AI_POOL_CF2_NEURONS: '150000'
+      VIMG_MAX_MAIN: '0'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      LIMIT: ${{ github.event.inputs.max_gc || '200' }}
+      OUT: out/vimg-fill
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/cache@v4
+        with: { path: '~/.cache/huggingface', key: vimg-judge-models-v1 }
+      - run: bash scripts/ci/apt-install.sh tesseract-ocr librsvg2-bin fonts-dejavu-core
+        timeout-minutes: 15
+      - name: Cài giám khảo cục bộ (CPU)
+        timeout-minutes: 12
+        run: |
+          pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.4.1 torchvision==0.19.1
+          pip install -q open_clip_torch==2.26.1 transformers==4.51.3 sentence-transformers==3.4.1 num2words==0.5.14 imagehash==4.3.1 pytesseract==0.3.13 pillow-avif-plugin==1.4.6 'numpy<2'
+      - name: Lấy ảnh từ hộp nháp → khớp khoá + thẻ cảnh + chấm
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          mkdir -p in && gh release download vimg-muse-inbox -R "$GITHUB_REPOSITORY" -D in
+          { node scripts/build-lexicon.mjs --write >/dev/null || { [ -s dist/lexicon.json ] && echo "::warning::cổng kho từ đỏ – vẫn dùng dist/lexicon.json đã ghi"; }; }
+          node scripts/vocab-img/muse.mjs plan --src in --dir $OUT --limit "$LIMIT"
+          cp $OUT/keys.json keys.json
+          node scripts/vocab-img/scene.mjs --cards --keys keys.json --write --stats $OUT/cardstats.s0.json
+          cp content/lexicon/vimg-scenes.json $OUT/cards.s0.json
+          node scripts/vocab-img/muse.mjs targets --src in --dir $OUT
+          python3 -u scripts/vocab-img/local_judge.py --dir $OUT --attempt 1 --budget-min 80 2>&1 | awk 'NR%20==1||/giám khảo cục bộ|⏱/' | cut -c1-220
+      - uses: actions/upload-artifact@v4
+        with: { name: vimg-fill-0muse, retention-days: 14, path: "out/vimg-fill/\nkeys.json" }
   rejudge:
     # 26/10: soát giám khảo KÉP đối chứng trên ảnh lượt cũ (lab_run, danh sách phẩy) – không vẽ, không đăng
     needs: plan
@@ -450,8 +497,8 @@ jobs:
         if: always()
         with: { name: vimg-rejudge, retention-days: 14, path: "rj/cons-*.jpg\nrj/*/judge.local.a1.json" }
   fillpub:
-    needs: [plan, fill]
-    if: always() && needs.plan.outputs.skip != '1' && (github.event_name == 'schedule' || github.event.inputs.mode == 'fill')
+    needs: [plan, fill, muse]
+    if: always() && needs.plan.outputs.skip != '1' && (github.event_name == 'schedule' || github.event.inputs.mode == 'fill' || github.event.inputs.mode == 'muse')
     runs-on: ubuntu-latest
     timeout-minutes: 40
     permissions: { contents: write, actions: write }   # actions: write = tự nối lượt (workflow_dispatch)
@@ -472,7 +519,8 @@ jobs:
       - name: Gộp + mã hoá ≤ 6 KB + tờ ảnh 40 ảnh nhận
         run: |
           mkdir -p m/raw m/svg
-          for d in parts/*/; do cp -n $d/out/vimg-fill/raw/* m/raw/ 2>/dev/null || true; cp -n $d/out/vimg-fill/svg/* m/svg/ 2>/dev/null || true; cp $d/out/vimg-fill/gen-stats.*.json $d/out/vimg-fill/speed.*.json $d/out/vimg-fill/cards.*.json $d/out/vimg-fill/judge-api.*.json $d/out/vimg-fill/cardstats.*.json m/ 2>/dev/null || true
+          [ ! -d parts/out ] || { mkdir -p parts/one && mv parts/out parts/one/; }   # chỉ 1 artifact → download-artifact giải nén thẳng vào parts/
+          for d in parts/*/; do cp $d/out/vimg-fill/plan.json $d/out/vimg-fill/precheck.json m/ 2>/dev/null || true; cp -n $d/out/vimg-fill/raw/* m/raw/ 2>/dev/null || true; cp -n $d/out/vimg-fill/svg/* m/svg/ 2>/dev/null || true; cp $d/out/vimg-fill/gen-stats.*.json $d/out/vimg-fill/speed.*.json $d/out/vimg-fill/cards.*.json $d/out/vimg-fill/judge-api.*.json $d/out/vimg-fill/cardstats.*.json m/ 2>/dev/null || true
             for f in $d/out/vimg-fill/judge.local.a*.json $d/out/vimg-fill/targets.json; do [ ! -f "$f" ] || python3 -c "import json,sys,os;o='m/'+os.path.basename(sys.argv[1]);a=json.load(open(o)) if os.path.exists(o) else {};a.update(json.load(open(sys.argv[1])));json.dump(a,open(o,'w'))" $f; done; done
           [ -f m/targets.json ] || { echo "::warning::không có việc nào chạy (thuê bị từ chối?)"; exit 0; }
           python3 scripts/vocab-img/scene_final.py --dir m --sheet m/fill-sheet.jpg --sheet-max 40 | tail -2
@@ -481,6 +529,7 @@ jobs:
           K: '${{ secrets.MEDIA4_DEPLOY_KEY }}'
           LEX_CDN_CHECK: '0'
           LX_IN1: ${{ github.event.inputs.variants || '6' }}
+          VIMG_SRC_BY: ${{ github.event.inputs.mode == 'muse' && 'Muse' || '' }}
         run: |
           [ -f m/result.json ] || exit 0
           node scripts/vocab-img/scene-publish.mjs --dir m --stage .media-out
@@ -497,8 +546,11 @@ jobs:
           cp m/fill-report.json "$RUNNER_TEMP/fill-report.json" 2>/dev/null || true
           # img.json/scenes/queue là chỉ mục dùng chung → sinh lại trên main mới nhất (scene-publish --index bỏ qua ảnh đã có) – scripts/ci/commit-regen.sh
           # 17/11 health-board: khai SẢN LƯỢNG (ảnh đạt) trong lệnh sinh → mỗi lần thử rebase ghi lại 1 bản trên main mới (docs/HEALTH-BOARD.md)
-          REGEN="node scripts/ci/record-yield.mjs vocab-img-scene $ACC --unit 'ảnh đạt' >/dev/null && node scripts/vocab-img/scene-publish.mjs --dir m --index --variants $LX_IN1 >/dev/null && { node scripts/build-lexicon.mjs --write >/dev/null || [ -s dist/lexicon.json ]; } && { cp \"$RUNNER_TEMP/fill-report.json\" m/fill-report.json 2>/dev/null || true; }"
-          bash scripts/ci/commit-regen.sh "Ảnh cảnh theo nghĩa: lượt fill ${{ github.run_id }} ($ACC ảnh)" "$REGEN" reports/yield/vocab-img-scene.json content/lexicon/img.json content/lexicon/vimg-scenes.json content/lexicon/vimg-scene-queue.json web/js/lexicon-img.json extension/app/js/lexicon-img.json web/js/vimg extension/app/js/vimg
+          YIELD="node scripts/ci/record-yield.mjs vocab-img-scene $ACC --unit 'ảnh đạt'"
+          if [ -f m/plan.json ]; then YIELD="node scripts/vocab-img/muse.mjs report --dir m"; fi   # ảnh Muse: ghi sổ, không tính sản lượng lượt vẽ
+          REGEN="$YIELD >/dev/null && node scripts/vocab-img/scene-publish.mjs --dir m --index --variants $LX_IN1 >/dev/null && { node scripts/build-lexicon.mjs --write >/dev/null || [ -s dist/lexicon.json ]; } && { cp \"$RUNNER_TEMP/fill-report.json\" m/fill-report.json 2>/dev/null || true; }"
+          bash scripts/ci/commit-regen.sh "Ảnh cảnh theo nghĩa: lượt fill ${{ github.run_id }} ($ACC ảnh)" "$REGEN" reports/yield/vocab-img-scene.json content/lexicon/img.json content/lexicon/vimg-scenes.json content/lexicon/vimg-scene-queue.json content/lexicon/vimg-muse.json web/js/lexicon-img.json extension/app/js/lexicon-img.json web/js/vimg extension/app/js/vimg
+          if [ -f m/tao-lai.txt ]; then { echo '### Ảnh cần tạo lại'; echo '```'; cat m/tao-lai.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"; fi
       - name: Kho ảnh gốc cho video (GitHub Release 'vimg-masters' – miễn phí, không vào Pages/kho media)
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
@@ -510,6 +562,7 @@ jobs:
         if: always()
         with: { name: vimg-fill-final, retention-days: 14, path: "m/result.json\nm/fill-report.json\nm/fill-sheet.jpg\nm/gen-stats.*.json\nm/judge-api.*.json\nm/speed.*.json\nm/final/" }
       - name: Tự nối lượt (vắt hết kho CF trong ngày – cron GitHub hay trễ/bỏ lượt)
+        if: github.event.inputs.mode != 'muse'
         env:
           GH_TOKEN: '${{ github.token }}'
           CHAIN: '${{ vars.VIMG_CHAIN }}'
@@ -592,7 +645,7 @@ jobs:
         run: node scripts/jobs/lease.mjs release vocab-img-scene --status "${{ job.status }}"
   final:
     needs: [plan, shard]
-    if: always() && (needs.plan.outputs.skip != '1' || github.event.inputs.from_run != '') && github.event.inputs.mode != 'calibrate' && github.event.inputs.mode != 'fill' && github.event_name != 'schedule' && github.event.inputs.mode != 'rejudge'
+    if: always() && (needs.plan.outputs.skip != '1' || github.event.inputs.from_run != '') && github.event.inputs.mode != 'calibrate' && github.event.inputs.mode != 'fill' && github.event.inputs.mode != 'muse' && github.event_name != 'schedule' && github.event.inputs.mode != 'rejudge'
     runs-on: ubuntu-latest
     timeout-minutes: 60   # ci-policy 2/11 (mặc định GitHub 360 giữ runner nếu treo)
     permissions: { contents: read, actions: read }
