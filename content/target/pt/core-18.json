@@ -13,7 +13,7 @@
    "word": "sensor",
    "pos": "n",
    "gender": "m",
-   "ipa": "ˈsẽsoʁ",
+   "ipa": "sẽˈsoʁ",
    "gl": {
     "vi": "cảm biến",
     "en": "sensor",
@@ -36,6 +36,7 @@
     "en": "The sensor measures the temperature."
    },
    "rank": 5323,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -77,6 +78,7 @@
     "en": "We are going to the casino at the weekend."
    },
    "rank": 5340,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -116,6 +118,7 @@
     "en": "It is important to respect the teachers."
    },
    "rank": 5361,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -156,6 +159,7 @@
     "en": "The campus has many green areas."
    },
    "rank": 5465,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -196,6 +200,7 @@
     "en": "I saw an advertisement on TV."
    },
    "rank": 5498,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -236,6 +241,7 @@
     "en": "He did an internship at the company."
    },
    "rank": 5539,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -275,6 +281,7 @@
     "en": "The initial number is five."
    },
    "rank": 5739,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -314,6 +321,7 @@
     "en": "It is convenient to arrive early."
    },
    "rank": 5801,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -354,6 +362,7 @@
     "en": "He went diving in the sea."
    },
    "rank": 5878,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -394,6 +403,7 @@
     "en": "He felt ashamed."
    },
    "rank": 5919,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -435,6 +445,7 @@
     "en": "He took a pill for his headache."
    },
    "rank": 5996,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -476,6 +487,7 @@
     "en": "The child's innocence is precious."
    },
    "rank": 6041,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -518,6 +530,7 @@
     "en": "She is a cutie who always helps her friends."
    },
    "rank": 6132,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -559,6 +572,7 @@
     "en": "The lava flowed down the mountain slopes."
    },
    "rank": 6175,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -574,43 +588,35 @@
    }
   },
   {
-   "word": "fodido",
+   "word": "encharcado",
    "pos": "adj",
-   "ipa": "foˈdʒidu",
+   "ipa": "ẽʃaʁˈkadu",
    "gl": {
-    "vi": "đéo may",
-    "en": "screwed, messed up",
-    "es": "jodido",
-    "pt": "fodido",
-    "fr": "merdé",
-    "de": "verpissado",
-    "id": "sialan",
-    "th": "ลำบาก",
-    "zh": "倒霉的",
-    "ja": "めちゃくちゃ",
-    "ko": "엉망인",
-    "hi": "बिलकुल बर्बाद",
-    "ar": "محبط",
-    "ru": "в отвале",
-    "tr": "berbat"
+    "vi": "ướt sũng",
+    "en": "soaked",
+    "es": "empapado",
+    "pt": "encharcado",
+    "fr": "trempé",
+    "de": "durchnässt",
+    "id": "basah kuyup",
+    "th": "เปียกโชก",
+    "zh": "湿透的",
+    "ja": "びしょ濡れの",
+    "ko": "흠뻑 젖은",
+    "hi": "तर-बतर",
+    "ar": "مبلّل تماماً",
+    "ru": "промокший",
+    "tr": "sırılsıklam"
    },
    "ex": {
-    "pt": "Ele está fodido com o prazo de entrega.",
-    "en": "He is screwed with the delivery deadline."
+    "pt": "Cheguei em casa encharcado por causa da chuva.",
+    "en": "I got home soaked because of the rain."
    },
    "rank": 6194,
+   "cefr": "B2",
    "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "fixed": "@cf/openai/gpt-oss-120b"
+    "gen": "claude-sonnet-5-5",
+    "replaced": "fodido"
    }
   },
   {
@@ -640,6 +646,7 @@
     "en": "The car's rear door is locked."
    },
    "rank": 6215,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -681,6 +688,7 @@
     "en": "He used a hook to hang the coat."
    },
    "rank": 6307,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -721,6 +729,7 @@
     "en": "We are going to the bowling alley on Saturday."
    },
    "rank": 6327,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -761,6 +770,7 @@
     "en": "He is a handsome guy."
    },
    "rank": 6381,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -801,6 +811,7 @@
     "en": "The anxiety before the exam was great."
    },
    "rank": 6494,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -842,6 +853,7 @@
     "en": "We booked a suite at the hotel."
    },
    "rank": 6535,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -860,7 +872,7 @@
    "word": "genética",
    "pos": "n",
    "gender": "f",
-   "ipa": "ʒeneˈtʃika",
+   "ipa": "ʒeˈnɛtʃikɐ",
    "gl": {
     "vi": "di truyền học",
     "en": "genetics",
@@ -883,6 +895,7 @@
     "en": "Genetics studies genes."
    },
    "rank": 6836,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -923,6 +936,7 @@
     "en": "The beach landscape is beautiful."
    },
    "rank": 6929,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -963,6 +977,7 @@
     "en": "Your understanding helps everyone."
    },
    "rank": 7037,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1003,6 +1018,7 @@
     "en": "We are going to the stadium to watch the game."
    },
    "rank": 6910,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1021,7 +1037,7 @@
    "word": "raposa",
    "pos": "n",
    "gender": "f",
-   "ipa": "ɾaˈpɔza",
+   "ipa": "ʁaˈpozɐ",
    "gl": {
     "vi": "cáo",
     "en": "fox",
@@ -1044,6 +1060,7 @@
     "en": "The fox ran to the forest."
    },
    "rank": 7062,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

@@ -35,6 +35,7 @@
     "en": "This gift is for you."
    },
    "rank": 11,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -74,6 +75,7 @@
     "en": "He lives in São Paulo."
    },
    "rank": 19,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -113,6 +115,7 @@
     "en": "How are you?"
    },
    "rank": 23,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -152,6 +155,7 @@
     "en": "Here is your book."
    },
    "rank": 31,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -191,6 +195,7 @@
     "en": "Your car is blue."
    },
    "rank": 35,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -231,6 +236,7 @@
     "en": "Everything is fine."
    },
    "rank": 43,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -270,6 +276,7 @@
     "en": "Do you like music?"
    },
    "rank": 7,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -310,6 +317,7 @@
     "en": "I will go with you."
    },
    "rank": 15,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -350,6 +358,7 @@
     "en": "When do you arrive?"
    },
    "rank": 51,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -389,6 +398,7 @@
     "en": "We are going to the park."
    },
    "rank": 55,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -429,6 +439,7 @@
     "en": "He lives there."
    },
    "rank": 71,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -445,7 +456,7 @@
   {
    "word": "mesmo",
    "pos": "adj",
-   "ipa": "ˈmeʒmu",
+   "ipa": "ˈmezmu",
    "gl": {
     "vi": "cùng",
     "en": "same",
@@ -468,6 +479,7 @@
     "en": "He arrived on the same day."
    },
    "rank": 84,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -508,6 +520,7 @@
     "en": "I want something to eat."
    },
    "rank": 88,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -547,6 +560,7 @@
     "en": "I have never been to Brazil."
    },
    "rank": 92,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -563,7 +577,7 @@
   {
    "word": "obrigado",
    "pos": "adj",
-   "ipa": "oβɾiˈɡadu",
+   "ipa": "obɾiˈɡadu",
    "gl": {
     "vi": "cảm ơn",
     "en": "thank you",
@@ -586,6 +600,7 @@
     "en": "Thank you for the help."
    },
    "rank": 112,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -625,6 +640,7 @@
     "en": "I always study."
    },
    "rank": 125,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -665,6 +681,7 @@
     "en": "Your books are on the table."
    },
    "rank": 129,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -704,6 +721,7 @@
     "en": "Oh, what a surprise!"
    },
    "rank": 133,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -743,6 +761,7 @@
     "en": "Hey, come here!"
    },
    "rank": 168,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -783,6 +802,7 @@
     "en": "I start to sweat when I run."
    },
    "rank": 181,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -799,7 +819,7 @@
   {
    "word": "qualquer",
    "pos": "adj",
-   "ipa": "kwaˈleʁ",
+   "ipa": "kwawˈkɛʁ",
    "gl": {
     "vi": "bất kỳ",
     "en": "any",
@@ -822,6 +842,7 @@
     "en": "Any person can enter."
    },
    "rank": 185,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -862,6 +883,7 @@
     "en": "I gave him a present."
    },
    "rank": 189,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -901,6 +923,7 @@
     "en": "I am going to leave now."
    },
    "rank": 201,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -940,6 +963,7 @@
     "en": "Thank you for the help."
    },
    "rank": 205,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -979,6 +1003,7 @@
     "en": "Tomorrow we will go to the park."
    },
    "rank": 277,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1018,6 +1043,7 @@
     "en": "I will arrive soon."
    },
    "rank": 285,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1034,7 +1060,7 @@
   {
    "word": "rápido",
    "pos": "adj",
-   "ipa": "ˈʁapiku",
+   "ipa": "ˈʁapidu",
    "gl": {
     "vi": "nhanh",
     "en": "fast",
@@ -1057,6 +1083,7 @@
     "en": "A fast car."
    },
    "rank": 293,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1097,6 +1124,7 @@
     "en": "He arrived late."
    },
    "rank": 264,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1137,6 +1165,7 @@
     "en": "The result is wrong."
    },
    "rank": 305,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1154,7 +1183,7 @@
   {
    "word": "elas",
    "pos": "pron",
-   "ipa": "ˈelas",
+   "ipa": "ˈɛlas",
    "gl": {
     "vi": "họ (nữ)",
     "en": "they (feminine)",
@@ -1177,6 +1206,7 @@
     "en": "They are friends."
    },
    "rank": 337,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1216,6 +1246,7 @@
     "en": "He can do it by himself."
    },
    "rank": 392,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1258,6 +1289,7 @@
     "en": "He is old."
    },
    "rank": 442,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1297,6 +1329,7 @@
     "en": "This exercise is easy."
    },
    "rank": 459,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1336,6 +1369,7 @@
     "en": "I have five books."
    },
    "rank": 471,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1352,7 +1386,7 @@
   {
    "word": "lembrar",
    "pos": "v",
-   "ipa": "lẽbɾaˈʁ",
+   "ipa": "lẽˈbɾaʁ",
    "gl": {
     "vi": "nhớ",
     "en": "to remember",
@@ -1376,6 +1410,7 @@
    },
    "exForm": "lembro",
    "rank": 483,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1415,6 +1450,7 @@
     "en": "I have four books."
    },
    "rank": 491,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1454,6 +1490,7 @@
     "en": "The movie was bad."
    },
    "rank": 509,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1494,6 +1531,7 @@
     "en": "This shirt is different."
    },
    "rank": 522,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1534,6 +1572,7 @@
    },
    "exForm": "procura",
    "rank": 526,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1574,6 +1613,7 @@
     "en": "We will talk tomorrow."
    },
    "rank": 554,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1590,7 +1630,7 @@
   {
    "word": "trazer",
    "pos": "v",
-   "ipa": "tɾeˈzeʁ",
+   "ipa": "tɾaˈzeʁ",
    "gl": {
     "en": "to bring",
     "pt": "trazer",
@@ -1614,6 +1654,7 @@
    },
    "exForm": "trouxe",
    "rank": 563,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1653,6 +1694,7 @@
     "en": "Bye, see you tomorrow!"
    },
    "rank": 571,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1669,7 +1711,7 @@
   {
    "word": "nele",
    "pos": "pron",
-   "ipa": "neˈle",
+   "ipa": "ˈneli",
    "gl": {
     "en": "in him/it",
     "pt": "nele",
@@ -1692,6 +1734,7 @@
     "en": "He thinks about him."
    },
    "rank": 575,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1732,6 +1775,7 @@
     "en": "Come here, please."
    },
    "rank": 583,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1771,6 +1815,7 @@
     "en": "He has a bad habit."
    },
    "rank": 592,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1810,6 +1855,7 @@
     "en": "The cat is under the table."
    },
    "rank": 600,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1849,6 +1895,7 @@
     "en": "I am six years old."
    },
    "rank": 626,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1866,7 +1913,7 @@
   {
    "word": "especial",
    "pos": "adj",
-   "ipa": "eʃpeˈsiaw",
+   "ipa": "espesiˈaw",
    "gl": {
     "en": "special",
     "es": "especial",
@@ -1889,6 +1936,7 @@
     "en": "This book is special."
    },
    "rank": 634,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1929,6 +1977,7 @@
     "en": "Where are you going?"
    },
    "rank": 654,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1969,6 +2018,7 @@
     "en": "Finally, I arrived home."
    },
    "rank": 662,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2009,6 +2059,7 @@
     "en": "The result was perfect."
    },
    "rank": 690,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2048,6 +2099,7 @@
     "en": "He is free to choose."
    },
    "rank": 694,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2087,6 +2139,7 @@
     "en": "Use your own notebook."
    },
    "rank": 699,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2126,6 +2179,7 @@
     "en": "We will walk in the park."
    },
    "rank": 715,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2143,7 +2197,7 @@
   {
    "word": "leve",
    "pos": "adj",
-   "ipa": "ˈlevɨ",
+   "ipa": "ˈlɛvi",
    "gl": {
     "vi": "nhẹ",
     "en": "light",
@@ -2166,6 +2220,7 @@
     "en": "This box is light."
    },
    "rank": 723,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2205,6 +2260,7 @@
     "en": "He left, then it started to rain."
    },
    "rank": 731,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2222,7 +2278,7 @@
   {
    "word": "simples",
    "pos": "adj",
-   "ipa": "ˈsĩpliʃ",
+   "ipa": "ˈsĩplis",
    "gl": {
     "vi": "đơn giản",
     "en": "simple",
@@ -2245,6 +2301,7 @@
     "en": "It is a simple sentence."
    },
    "rank": 747,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2284,6 +2341,7 @@
     "en": "Come with us to the park."
    },
    "rank": 759,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2324,6 +2382,7 @@
     "en": "Congratulations on your success!"
    },
    "rank": 837,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2364,6 +2423,7 @@
     "en": "They will fight for justice."
    },
    "rank": 865,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2403,6 +2463,7 @@
     "en": "I will have a coffee."
    },
    "rank": 869,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2442,6 +2503,7 @@
     "en": "She will take the picture."
    },
    "rank": 881,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2481,6 +2543,7 @@
     "en": "He will arrive, certainly."
    },
    "rank": 901,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2520,6 +2583,7 @@
     "en": "She is capable of winning."
    },
    "rank": 905,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2536,7 +2600,7 @@
   {
    "word": "triste",
    "pos": "adj",
-   "ipa": "ˈtɾiʃt͡ʃi",
+   "ipa": "ˈtɾistʃi",
    "gl": {
     "vi": "buồn",
     "en": "sad",
@@ -2559,6 +2623,7 @@
     "en": "He is sad."
    },
    "rank": 913,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2575,7 +2640,7 @@
   {
    "word": "impossível",
    "pos": "adj",
-   "ipa": "ĩpɔˈsivɛw",
+   "ipa": "ĩpoˈsivew",
    "gl": {
     "vi": "không thể",
     "en": "impossible",
@@ -2598,6 +2663,7 @@
     "en": "It is impossible to finish today."
    },
    "rank": 945,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2614,7 +2680,7 @@
   {
    "word": "terrível",
    "pos": "adj",
-   "ipa": "teˈʁivɛw",
+   "ipa": "teˈʁivew",
    "gl": {
     "vi": "khủng khiếp",
     "en": "terrible",
@@ -2637,6 +2703,7 @@
     "en": "The movie was terrible."
    },
    "rank": 949,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2676,6 +2743,7 @@
     "en": "This book is yours."
    },
    "rank": 1033,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2715,6 +2783,7 @@
     "en": "The cat is under the table."
    },
    "rank": 1038,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2754,6 +2823,7 @@
     "en": "I want to learn Portuguese."
    },
    "rank": 1066,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2770,7 +2840,7 @@
   {
    "word": "igual",
    "pos": "adj",
-   "ipa": "iˈɡwal",
+   "ipa": "iˈɡwaw",
    "gl": {
     "vi": "bằng nhau",
     "en": "same",
@@ -2793,6 +2863,7 @@
     "en": "This number is equal to the other."
    },
    "rank": 1046,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2833,6 +2904,7 @@
     "en": "It's important to know how to apologize."
    },
    "rank": 1078,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2872,6 +2944,7 @@
     "en": "The road is dangerous."
    },
    "rank": 1130,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2911,6 +2984,7 @@
     "en": "I am eight years old."
    },
    "rank": 1134,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2951,6 +3025,7 @@
    },
    "exForm": "aceito",
    "rank": 1154,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2990,6 +3065,7 @@
     "en": "He appeared suddenly."
    },
    "rank": 1178,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3030,6 +3106,7 @@
     "en": "I want to sell my car."
    },
    "rank": 1182,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3069,6 +3146,7 @@
     "en": "I will pass the book to you."
    },
    "rank": 1190,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3085,7 +3163,7 @@
   {
    "word": "ora",
    "pos": "adv",
-   "ipa": "ˈoɾa",
+   "ipa": "ˈɔɾɐ",
    "gl": {
     "vi": "bây giờ",
     "en": "now",
@@ -3108,6 +3186,7 @@
     "en": "Now, let's start the class."
    },
    "rank": 1198,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3147,6 +3226,7 @@
     "en": "The human being is curious."
    },
    "rank": 1206,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3187,6 +3267,7 @@
     "en": "I would never do that."
    },
    "rank": 1218,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3226,6 +3307,7 @@
     "en": "He will swallow the medicine."
    },
    "rank": 1242,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3242,7 +3324,7 @@
   {
    "word": "excelente",
    "pos": "adj",
-   "ipa": "eɡzeˈlẽtʃi",
+   "ipa": "eseˈlẽtʃi",
    "gl": {
     "vi": "tuyệt vời",
     "en": "excellent",
@@ -3265,6 +3347,7 @@
     "en": "The movie was excellent."
    },
    "rank": 1246,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3281,7 +3364,7 @@
   {
    "word": "esconder",
    "pos": "v",
-   "ipa": "eskoˈdeʁ",
+   "ipa": "eskõˈdeʁ",
    "gl": {
     "vi": "giấu",
     "en": "hide",
@@ -3304,6 +3387,7 @@
     "en": "He will hide the present."
    },
    "rank": 1258,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3320,7 +3404,7 @@
   {
    "word": "jovem",
    "pos": "adj",
-   "ipa": "ˈʒovẽ",
+   "ipa": "ˈʒɔvẽj",
    "gl": {
     "vi": "trẻ",
     "en": "young",
@@ -3343,6 +3427,7 @@
     "en": "The girl is young."
    },
    "rank": 1262,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3383,6 +3468,7 @@
     "en": "The next step is easy."
    },
    "rank": 1279,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3400,7 +3486,7 @@
   {
    "word": "enorme",
    "pos": "adj",
-   "ipa": "eˈnoɾmi",
+   "ipa": "eˈnɔʁmi",
    "gl": {
     "vi": "to lớn",
     "en": "huge",
@@ -3423,6 +3509,7 @@
     "en": "The house is huge."
    },
    "rank": 1327,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3462,6 +3549,7 @@
     "en": "He has black hair."
    },
    "rank": 1315,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3479,7 +3567,7 @@
   {
    "word": "limpar",
    "pos": "v",
-   "ipa": "limˈpaʁ",
+   "ipa": "lĩˈpaʁ",
    "gl": {
     "vi": "dọn dẹp",
     "en": "to clean",
@@ -3502,6 +3590,7 @@
     "en": "I need to clean the room."
    },
    "rank": 1413,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3541,6 +3630,7 @@
     "en": "The room is clean."
    },
    "rank": 1453,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3580,6 +3670,7 @@
     "en": "He is a brave man."
    },
    "rank": 1461,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3619,6 +3710,7 @@
     "en": "I will go with you to the cinema."
    },
    "rank": 1481,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3636,7 +3728,7 @@
   {
    "word": "afinal",
    "pos": "adv",
-   "ipa": "afiˈnaɫ",
+   "ipa": "afiˈnaw",
    "gl": {
     "vi": "rốt cuộc",
     "en": "after all",
@@ -3659,6 +3751,7 @@
     "en": "After all, he arrived early."
    },
    "rank": 1485,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3698,6 +3791,7 @@
     "en": "The number nine is odd."
    },
    "rank": 1558,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3714,7 +3808,7 @@
   {
    "word": "quieto",
    "pos": "adj",
-   "ipa": "kiˈetu",
+   "ipa": "kiˈɛtu",
    "gl": {
     "vi": "yên tĩnh",
     "en": "quiet",
@@ -3737,6 +3831,7 @@
     "en": "The cat is quiet."
    },
    "rank": 1562,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3753,7 +3848,7 @@
   {
    "word": "vencer",
    "pos": "v",
-   "ipa": "viˈseʁ",
+   "ipa": "vẽˈseʁ",
    "gl": {
     "vi": "chiến thắng",
     "en": "to win",
@@ -3776,6 +3871,7 @@
     "en": "We will win the game."
    },
    "rank": 1546,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3793,7 +3889,7 @@
   {
    "word": "sobreviver",
    "pos": "v",
-   "ipa": "sobɾeviˈɾe",
+   "ipa": "sobɾeviˈveʁ",
    "gl": {
     "vi": "sống sót",
     "en": "survive",
@@ -3816,6 +3912,7 @@
     "en": "He managed to survive the accident."
    },
    "rank": 1658,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3855,6 +3952,7 @@
     "en": "It was a wonderful day."
    },
    "rank": 1686,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3894,6 +3992,7 @@
     "en": "The cat is under the table."
    },
    "rank": 1698,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3933,6 +4032,7 @@
     "en": "The result is correct."
    },
    "rank": 1706,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3973,6 +4073,7 @@
     "en": "He has a black car."
    },
    "rank": 1770,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3989,7 +4090,7 @@
   {
    "word": "profissional",
    "pos": "adj",
-   "ipa": "pɾofisioˈnal",
+   "ipa": "pɾofisjoˈnaw",
    "gl": {
     "vi": "chuyên nghiệp",
     "en": "professional",
@@ -4012,6 +4113,7 @@
     "en": "He is a professional doctor."
    },
    "rank": 1774,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4052,6 +4154,7 @@
     "en": "He went crazy with joy."
    },
    "rank": 1786,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4092,6 +4195,7 @@
     "en": "I need to check the data."
    },
    "rank": 1803,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4132,6 +4236,7 @@
     "en": "I will teach Portuguese."
    },
    "rank": 1867,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4171,6 +4276,7 @@
     "en": "It's a general idea."
    },
    "rank": 1883,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4211,6 +4317,7 @@
    },
    "exForm": "Segure",
    "rank": 1904,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4250,6 +4357,7 @@
     "en": "They will build a new house."
    },
    "rank": 1920,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4289,6 +4397,7 @@
     "en": "He will attack the target."
    },
    "rank": 1960,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4329,6 +4438,7 @@
     "en": "I like rock."
    },
    "rank": 1976,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4346,7 +4456,7 @@
   {
    "word": "exato",
    "pos": "adj",
-   "ipa": "eˈzaktu",
+   "ipa": "eˈzatu",
    "gl": {
     "vi": "chính xác",
     "en": "exact",
@@ -4369,6 +4479,7 @@
     "en": "The result was exact."
    },
    "rank": 1992,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4408,6 +4519,7 @@
     "en": "He will recover the money."
    },
    "rank": 2016,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4447,6 +4559,7 @@
     "en": "We are going to play soccer."
    },
    "rank": 2112,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4486,6 +4599,7 @@
     "en": "He explained the problem clearly."
    },
    "rank": 2120,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4525,6 +4639,7 @@
     "en": "He is a powerful man."
    },
    "rank": 2124,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4564,6 +4679,7 @@
     "en": "I am twenty years old."
    },
    "rank": 2128,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4603,6 +4719,7 @@
     "en": "It is important to breathe deeply."
    },
    "rank": 2132,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4642,6 +4759,7 @@
     "en": "He started shouting with joy."
    },
    "rank": 2104,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4682,6 +4800,7 @@
     "en": "He has an active social life."
    },
    "rank": 2148,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4721,6 +4840,7 @@
     "en": "The attendant will attend to the customer now."
    },
    "rank": 2152,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4737,7 +4857,7 @@
   {
    "word": "confortável",
    "pos": "adj",
-   "ipa": "kõfoʁˈtavɛw",
+   "ipa": "kõfoʁˈtavew",
    "gl": {
     "vi": "thoải mái",
     "en": "comfortable",
@@ -4760,6 +4880,7 @@
     "en": "This chair is very comfortable."
    },
    "rank": 2164,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4799,6 +4920,7 @@
     "en": "We will test the new app tomorrow."
    },
    "rank": 2172,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4838,6 +4960,7 @@
     "en": "I usually wake up at seven o'clock."
    },
    "rank": 2180,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4878,6 +5001,7 @@
     "en": "He is nervous before the exam."
    },
    "rank": 2208,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4893,43 +5017,35 @@
    }
   },
   {
-   "word": "transar",
+   "word": "cochilar",
    "pos": "v",
-   "ipa": "tɾɐ̃ˈsaʁ",
+   "ipa": "koʃiˈlaʁ",
    "gl": {
-    "vi": "quan hệ tình dục",
-    "en": "to have sex",
-    "es": "tener sexo",
-    "pt": "transar",
-    "fr": "baiser",
-    "de": "sexen",
-    "id": "berhubungan intim",
-    "th": "มีเพศสัมพันธ์",
-    "zh": "性交",
-    "ja": "セックスする",
-    "ko": "성관계하다",
-    "hi": "सेक्स करना",
-    "ar": "ممارسة الجنس",
-    "ru": "заниматься сексом",
-    "tr": "seks yapmak"
+    "vi": "ngủ chợp mắt",
+    "en": "to nap",
+    "es": "dormitar",
+    "pt": "cochilar",
+    "fr": "somnoler",
+    "de": "dösen",
+    "id": "tidur sebentar",
+    "th": "งีบหลับ",
+    "zh": "打盹",
+    "ja": "うたた寝する",
+    "ko": "졸다",
+    "hi": "झपकी लेना",
+    "ar": "يغفو",
+    "ru": "дремать",
+    "tr": "kestirmek"
    },
    "ex": {
-    "pt": "Eles decidiram transar depois do jantar.",
-    "en": "They decided to have sex after dinner."
+    "pt": "Gosto de cochilar depois do almoço.",
+    "en": "I like to nap after lunch."
    },
    "rank": 2212,
+   "cefr": "B1",
    "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "fixed": "openai/gpt-oss-120b"
+    "gen": "claude-sonnet-5-5",
+    "replaced": "transar"
    }
   },
   {
@@ -4958,6 +5074,7 @@
     "en": "The police will arrest the suspect."
    },
    "rank": 2216,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -4975,7 +5092,7 @@
   {
    "word": "envolver",
    "pos": "v",
-   "ipa": "ẽvoɾˈveʁ",
+   "ipa": "ẽvowˈveʁ",
    "gl": {
     "vi": "liên quan",
     "en": "to involve",
@@ -4998,6 +5115,7 @@
     "en": "The project will involve many students."
    },
    "rank": 2224,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5038,6 +5156,7 @@
     "en": "I am busy now."
    },
    "rank": 2264,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -5077,6 +5196,7 @@
     "en": "I will open the door."
    },
    "rank": 2276,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

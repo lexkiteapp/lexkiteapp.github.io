@@ -11,14 +11,19 @@ import { itemsOf, mediaKinds } from './fetch-backup.mjs';
 
 /** Kế hoạch (thuần): mục mới nhất mỗi loại → đường dẫn cố định trên HF. root = thư mục chứa infra/backups. */
 export function plan(root = '.') {
-  const out = [], add = (kind, idx, p) => { const it = itemsOf(kind, root)[idx]; if (it && it.sha256) out.push({ kind, index: idx, path: p(it), name: it.name, sha256: it.sha256, size: it.size }); };
+  const out = [], add = (kind, idx, p, list = itemsOf(kind, root)) => { const it = list[idx]; if (it && it.sha256) out.push({ kind, index: idx, path: p(it), name: it.name, sha256: it.sha256, size: it.size }); };
   add('d1', 0, () => 'd1/lexkite-d1-main.bak.ndjson');
   add('code', 0, () => 'code/full.bundle');
   add('code-inc', 0, () => 'code/main-inc.bundle');
   for (const k of ['android-aab', 'ios-ipa', 'addon-zip']) add(k, 0, it => `releases/${k}/${it.name}`);
   for (const k of mediaKinds(root)) {
     if (k.startsWith('media-')) add(k, 0, () => `media/${k.slice(6)}.bundle`);
-    else itemsOf(k, root).forEach((it, i) => add(k, i, x => `releases/gh/${k.slice(3)}/${x.name}`));
+    else {
+      // Asset tải đè trên GitHub (id mới, cùng tên) → sổ giữ cả hai: bản mới nhất ở đường dẫn cố định, bản cũ hơn vẫn sao lưu ở prev/<sha>.
+      const list = itemsOf(k, root), newest = {}, when = x => Date.parse(x.updated || x.at) || 0;
+      for (const x of list) if (!newest[x.name] || when(x) > when(newest[x.name])) newest[x.name] = x;
+      list.forEach((it, i) => add(k, i, x => `releases/gh/${k.slice(3)}/${x === newest[x.name] ? '' : `prev/${x.sha256.slice(0, 12)}/`}${x.name}`, list));
+    }
   }
   return out;
 }

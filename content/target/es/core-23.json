@@ -37,6 +37,7 @@
     "en": "My heart beats fast."
    },
    "rank": 355,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -76,6 +77,7 @@
     "en": "My brother is older than me."
    },
    "rank": 482,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -94,7 +96,7 @@
    "word": "seguridad",
    "pos": "n",
    "gender": "f",
-   "plural": "seguridades",
+   "unc": true,
    "ipa": "seɣuɾiˈðad",
    "gl": {
     "vi": "an ninh",
@@ -118,6 +120,7 @@
     "en": "Safety is important."
    },
    "rank": 530,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -158,6 +161,7 @@
     "en": "We talk about the book."
    },
    "rank": 549,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -200,6 +204,7 @@
     "en": "The king lives in a big castle."
    },
    "rank": 585,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -242,6 +247,7 @@
     "en": "He got a new position at the company."
    },
    "rank": 625,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -283,6 +289,7 @@
     "en": "I saved the rest of the food."
    },
    "rank": 645,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -326,6 +333,7 @@
     "en": "The travel agent helped me a lot."
    },
    "rank": 655,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -368,6 +376,7 @@
     "en": "The rain caused a lot of damage to the house."
    },
    "rank": 697,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -410,6 +419,7 @@
     "en": "I made a mistake on the exam."
    },
    "rank": 707,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -451,6 +461,7 @@
     "en": "Where is the bathroom?"
    },
    "rank": 715,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -492,6 +503,7 @@
     "en": "She has a lot of strength in her arms."
    },
    "rank": 724,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -533,6 +545,7 @@
     "en": "Open your mind to new ideas."
    },
    "rank": 758,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -573,6 +586,7 @@
     "en": "This place is very calm."
    },
    "rank": 804,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -615,6 +629,7 @@
     "en": "The hotel has a beautiful sea view."
    },
    "rank": 810,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -656,6 +671,7 @@
     "en": "Let's walk around downtown."
    },
    "rank": 820,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -696,6 +712,7 @@
     "en": "It was a silly mistake."
    },
    "rank": 825,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -737,6 +754,7 @@
     "en": "My boyfriend's name is Carlos."
    },
    "rank": 836,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -778,6 +796,7 @@
     "en": "It is a pleasure to meet you."
    },
    "rank": 846,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -819,6 +838,7 @@
     "en": "That young man works with us."
    },
    "rank": 854,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -858,6 +878,7 @@
     "en": "I want to finish the homework early."
    },
    "rank": 909,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -897,6 +918,7 @@
     "en": "This fruit is very sweet."
    },
    "rank": 920,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -936,6 +958,7 @@
     "en": "I have eight dollars in my pocket."
    },
    "rank": 928,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -977,6 +1000,7 @@
     "en": "I need a sheet of paper to write."
    },
    "rank": 935,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [

@@ -35,6 +35,7 @@
     "en": "I want to go, but it's raining."
    },
    "rank": 23,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -75,6 +76,7 @@
     "en": "I want more water."
    },
    "rank": 36,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -116,6 +118,7 @@
     "en": "I like that kind of music."
    },
    "rank": 191,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -155,6 +158,7 @@
     "en": "Today I feel very bad."
    },
    "rank": 219,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.7-flash",
     "judges": [
@@ -194,6 +198,7 @@
     "en": "That blue car is mine."
    },
    "rank": 224,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.7-flash",
     "judges": [
@@ -235,6 +240,7 @@
     "en": "You are totally right."
    },
    "rank": 233,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.7-flash",
     "judges": [
@@ -276,6 +282,7 @@
     "en": "There is no problem with that."
    },
    "rank": 244,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.7-flash",
     "judges": [
@@ -315,6 +322,7 @@
     "en": "The bank is between the store and the park."
    },
    "rank": 251,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.7-flash",
     "judges": [
@@ -357,6 +365,7 @@
     "en": "My family lives in a big house."
    },
    "rank": 254,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.7-flash",
     "judges": [
@@ -398,6 +407,7 @@
     "en": "My older brother lives in Mexico."
    },
    "rank": 271,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.7-flash",
     "judges": [
@@ -439,6 +449,7 @@
     "en": "My head hurts a lot today."
    },
    "rank": 274,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.7-flash",
     "judges": [
@@ -478,6 +489,7 @@
     "en": "We played a match against the other team."
    },
    "rank": 304,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.7-flash",
     "judges": [
@@ -519,6 +531,7 @@
     "en": "Thank you very much for all your help."
    },
    "rank": 313,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.7-flash",
     "judges": [
@@ -558,6 +571,7 @@
     "en": "We walk towards the store."
    },
    "rank": 327,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -597,6 +611,7 @@
     "en": "See you soon."
    },
    "rank": 333,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -636,6 +651,7 @@
     "en": "How much does this cost?"
    },
    "rank": 343,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -675,6 +691,7 @@
     "en": "I have an important exam tomorrow."
    },
    "rank": 353,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -717,6 +734,7 @@
     "en": "My boss is very friendly."
    },
    "rank": 357,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -758,6 +776,7 @@
     "en": "The war ended."
    },
    "rank": 422,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -799,6 +818,7 @@
     "en": "The game is fun."
    },
    "rank": 433,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -838,6 +858,7 @@
     "en": "I am going to enter."
    },
    "rank": 438,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -879,6 +900,7 @@
     "en": "This is a good opportunity."
    },
    "rank": 442,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -919,6 +941,7 @@
     "en": "I am ready to leave."
    },
    "rank": 446,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
