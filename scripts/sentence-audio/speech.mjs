@@ -2,8 +2,8 @@
 /** Ký hiệu trình bày không đọc thành lời (Kokoro đọc "→" = "right arrow", "/" đầu câu = "slash"). */
 export const spoken = t => String(t)
   .replace(/^\s*\/\s*/, '')
-  .replace(/^\s*(?:→|⇒)\s*/, '')
-  .replace(/\s*(?:→|⇒)\s*/g, ', ')
+  .replace(/^\s*(?:→|⇒|=)\s*/, '')
+  .replace(/\s*(?:→|⇒)\s*|\s+=\s+/g, ', ')
   .replace(/\s+\/\s+/g, ', ')
   .trim();
 // Quãng nghỉ ở dấu phẩy của Kokoro hay dài 0,40–0,51 s (cổng cấu trúc: ≤ 0,4 s) → rút còn KEEP_S. Ngưỡng lặng cao hơn cổng (−45 dB) 3 dB để trừ hao nén mp3.

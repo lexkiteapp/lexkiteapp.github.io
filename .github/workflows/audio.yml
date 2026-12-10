@@ -109,6 +109,7 @@ jobs:
         env: { SHARD: '${{ matrix.shard }}' }
         run: |
           [ -d .media-out/audio/l ] || { echo "shard không có file mới"; exit 0; }
+          python3 scripts/sentence-asr.py --selftest
           R=.sa/res-pre.json
           node scripts/sentence-audio/todo.mjs --fresh .media-out/audio/l --limit 100000 --out .sa/todo.json
           python3 scripts/sentence-asr.py --todo .sa/todo.json --local .media-out/audio/l --res $R --minutes 45

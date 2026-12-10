@@ -5,6 +5,7 @@ import { GAP_MAX } from '../audio/clip-gate.mjs';
 assert.equal(spoken("/ I'd say not."), "I'd say not.");
 assert.equal(spoken('→ The rise led to crime.'), 'The rise led to crime.');
 assert.equal(spoken('employed → unemployed;'), 'employed, unemployed;');
+assert.equal(spoken('= I have left.'), 'I have left.');
 assert.equal(spoken('in / on / at'), 'in, on, at');
 assert.equal(spoken('and/or 24/7'), 'and/or 24/7');
 assert.ok(KEEP_S < GAP_MAX);
