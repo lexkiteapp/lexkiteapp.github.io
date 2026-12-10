@@ -13,7 +13,7 @@
    "word": "primavera",
    "pos": "n",
    "gender": "f",
-   "ipa": "pɾimaˈveɾa",
+   "ipa": "pɾimaˈvɛɾɐ",
    "gl": {
     "vi": "mùa xuân",
     "en": "spring",
@@ -36,6 +36,7 @@
     "en": "Spring arrives in September in Brazil."
    },
    "rank": 2996,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -77,6 +78,7 @@
     "en": "The duke arrived at the palace."
    },
    "rank": 5502,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -117,6 +119,7 @@
     "en": "She studies engineering at the university."
    },
    "rank": 5678,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -157,6 +160,7 @@
     "en": "He hit his chin on the door."
    },
    "rank": 5913,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -196,6 +200,7 @@
     "en": "He is very shy."
    },
    "rank": 6070,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -236,6 +241,7 @@
     "en": "He bought a new overcoat."
    },
    "rank": 6173,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -277,6 +283,7 @@
     "en": "The pot's lid is hot."
    },
    "rank": 6322,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -317,6 +324,7 @@
     "en": "The voting started at eight o'clock."
    },
    "rank": 4569,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -335,7 +343,7 @@
    "word": "culto",
    "pos": "n",
    "gender": "m",
-   "ipa": "ˈkuɫtu",
+   "ipa": "ˈkuwtu",
    "gl": {
     "vi": "dịch vụ tôn giáo",
     "en": "religious service",
@@ -358,6 +366,7 @@
     "en": "The service starts at eight o'clock."
    },
    "rank": 6919,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -397,6 +406,7 @@
     "en": "He has been missing for days."
    },
    "rank": 6992,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -414,7 +424,7 @@
    "word": "gol",
    "pos": "n",
    "gender": "m",
-   "ipa": "ɡɔw",
+   "ipa": "ˈɡow",
    "gl": {
     "vi": "bàn thắng",
     "en": "goal",
@@ -437,6 +447,7 @@
     "en": "Brazil scored a goal."
    },
    "rank": 7054,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -477,6 +488,7 @@
     "en": "The definition of the word is in the dictionary."
    },
    "rank": 7114,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -516,6 +528,7 @@
     "en": "Smoking can harm health."
    },
    "rank": 7180,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -556,6 +569,7 @@
     "en": "The wine is in the barrel."
    },
    "rank": 7228,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -570,44 +584,36 @@
    }
   },
   {
-   "word": "transa",
+   "word": "torneira",
    "pos": "n",
-   "gender": "f",
-   "ipa": "ˈtɾɐ̃sɐ",
+   "ipa": "toʁˈnejɾɐ",
    "gl": {
-    "vi": "giao hợp",
-    "en": "sexual intercourse (slang)",
-    "es": "relación sexual",
-    "pt": "transa",
-    "fr": "rapport sexuel",
-    "de": "Sex",
-    "id": "hubungan seksual",
-    "th": "การมีเพศสัมพันธ์",
-    "zh": "性行为",
-    "ja": "セックス",
-    "ko": "성관계",
-    "hi": "सेक्स",
-    "ar": "علاقة جنسية",
-    "ru": "половой акт",
-    "tr": "cinsel ilişki"
+    "vi": "vòi nước",
+    "en": "tap, faucet",
+    "es": "grifo",
+    "pt": "torneira",
+    "fr": "robinet",
+    "de": "Wasserhahn",
+    "id": "keran",
+    "th": "ก๊อกน้ำ",
+    "zh": "水龙头",
+    "ja": "蛇口",
+    "ko": "수도꼭지",
+    "hi": "नल",
+    "ar": "صنبور",
+    "ru": "кран",
+    "tr": "musluk"
    },
    "ex": {
-    "pt": "Eles tiveram uma transa.",
-    "en": "They had sex."
+    "pt": "Feche a torneira para economizar água.",
+    "en": "Turn off the tap to save water."
    },
    "rank": 7332,
+   "gender": "f",
+   "cefr": "B2",
    "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "fixed": "openai/gpt-oss-120b"
+    "gen": "claude-sonnet-5-5",
+    "replaced": "transa"
    }
   },
   {
@@ -637,6 +643,7 @@
     "en": "The nun prayed in the chapel."
    },
    "rank": 8031,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -677,6 +684,7 @@
     "en": "The prophecy was written centuries ago."
    },
    "rank": 8103,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -716,6 +724,7 @@
     "en": "That detail is irrelevant."
    },
    "rank": 8172,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -755,6 +764,7 @@
     "en": "The material is very explosive."
    },
    "rank": 8192,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -795,6 +805,7 @@
     "en": "He trusted his intuition."
    },
    "rank": 8238,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -835,6 +846,7 @@
     "en": "I bought flour to make bread."
    },
    "rank": 8483,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -875,6 +887,7 @@
     "en": "Her generosity helped many people."
    },
    "rank": 8503,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -915,6 +928,7 @@
     "en": "I like to enjoy the summer at the beach."
    },
    "rank": 8520,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

@@ -35,6 +35,7 @@
     "en": "I go to the store."
    },
    "rank": 4,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -74,6 +75,7 @@
     "en": "I’ll call you tomorrow."
    },
    "rank": 18,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -113,6 +115,7 @@
     "en": "Yes, I understand."
    },
    "rank": 24,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -153,6 +156,7 @@
     "en": "His/Her house is big."
    },
    "rank": 28,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -193,6 +197,7 @@
     "en": "Your book is here."
    },
    "rank": 34,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -232,6 +237,7 @@
     "en": "This is easy."
    },
    "rank": 38,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -271,6 +277,7 @@
     "en": "There is nothing."
    },
    "rank": 58,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -311,6 +318,7 @@
    },
    "exForm": "Creo",
    "rank": 79,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -350,6 +358,7 @@
     "en": "That car is very nice."
    },
    "rank": 85,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -389,6 +398,7 @@
     "en": "He lives alone in the city."
    },
    "rank": 89,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -430,6 +440,7 @@
     "en": "The night is very cold."
    },
    "rank": 136,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -471,6 +482,7 @@
     "en": "We reached a good agreement."
    },
    "rank": 141,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -512,6 +524,7 @@
     "en": "My father works at a school."
    },
    "rank": 147,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -553,6 +566,7 @@
     "en": "The car is in good condition."
    },
    "rank": 170,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [

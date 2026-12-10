@@ -37,6 +37,7 @@
     "en": "The children go to school in the morning."
    },
    "rank": 1539,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -77,6 +78,7 @@
     "en": "The city has more than one million people."
    },
    "rank": 1550,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -120,6 +122,7 @@
     "en": "The president spoke with the press today."
    },
    "rank": 1556,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -162,6 +165,7 @@
     "en": "This seat is reserved for you."
    },
    "rank": 1568,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -204,6 +208,7 @@
     "en": "We are working on a new school project."
    },
    "rank": 1573,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -243,6 +248,7 @@
     "en": "My brother is going to fix the car."
    },
    "rank": 1583,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -284,6 +290,7 @@
     "en": "The party was a total disaster."
    },
    "rank": 1598,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -323,6 +330,7 @@
     "en": "You can't force anyone to do it."
    },
    "rank": 1618,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -363,6 +371,7 @@
     "en": "The damage is total."
    },
    "rank": 1623,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -404,6 +413,7 @@
     "en": "There was a theft in the store."
    },
    "rank": 1644,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -445,6 +455,7 @@
     "en": "I need your support."
    },
    "rank": 1665,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -486,6 +497,7 @@
     "en": "We crossed the bridge."
    },
    "rank": 1670,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -526,6 +538,7 @@
     "en": "We shouldn't fight."
    },
    "rank": 1675,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -565,6 +578,7 @@
     "en": "I am proud of you."
    },
    "rank": 1681,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -607,6 +621,7 @@
     "en": "The bus arrives at eight."
    },
    "rank": 1702,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -625,7 +640,7 @@
    "word": "belleza",
    "pos": "n",
    "gender": "f",
-   "plural": "bellezas",
+   "unc": true,
    "ipa": "beˈʝesa",
    "gl": {
     "vi": "vẻ đẹp",
@@ -649,6 +664,7 @@
     "en": "The beauty of the landscape is incredible."
    },
    "rank": 1712,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -689,6 +705,7 @@
     "en": "He cannot drive because he is drunk."
    },
    "rank": 1721,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -730,6 +747,7 @@
     "en": "I talked to my ex yesterday on the phone."
    },
    "rank": 1731,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -771,6 +789,7 @@
     "en": "I bought this book because it was on sale."
    },
    "rank": 1746,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -811,6 +830,7 @@
    },
    "exForm": "data",
    "rank": 1750,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -851,6 +871,7 @@
    },
    "exForm": "robó",
    "rank": 1755,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -893,6 +914,7 @@
     "en": "He has a small wound on his arm."
    },
    "rank": 1759,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -932,6 +954,7 @@
     "en": "I am going to go directly to my house."
    },
    "rank": 1763,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -973,6 +996,7 @@
     "en": "The pig eats on the farm."
    },
    "rank": 1768,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -1013,6 +1037,7 @@
     "en": "The police are looking for the missing boy."
    },
    "rank": 1777,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -1054,6 +1079,7 @@
     "en": "There is a large stone in the road."
    },
    "rank": 1781,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -1094,6 +1120,7 @@
    },
    "exForm": "dura",
    "rank": 1790,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -1111,7 +1138,7 @@
    "word": "oscuridad",
    "pos": "n",
    "gender": "f",
-   "plural": "oscuridades",
+   "unc": true,
    "ipa": "oskuɾiˈðad",
    "gl": {
     "vi": "bóng tối",
@@ -1135,6 +1162,7 @@
     "en": "I am afraid of the dark."
    },
    "rank": 1812,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -1177,6 +1205,7 @@
     "en": "The shop is closed."
    },
    "rank": 1882,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1217,6 +1246,7 @@
    },
    "exForm": "cuesta",
    "rank": 1832,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1258,6 +1288,7 @@
    },
    "exForm": "mereces",
    "rank": 1846,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1299,6 +1330,7 @@
    },
    "exForm": "imagino",
    "rank": 1851,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1339,6 +1371,7 @@
     "en": "He did it perfectly."
    },
    "rank": 1878,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1381,6 +1414,7 @@
     "en": "He has a lot of responsibility."
    },
    "rank": 1887,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1422,6 +1456,7 @@
     "en": "You can choose the color you like most."
    },
    "rank": 1895,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1463,6 +1498,7 @@
     "en": "The beginning of the movie is very exciting."
    },
    "rank": 1917,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1481,7 +1517,7 @@
    "word": "polvo",
    "pos": "n",
    "gender": "m",
-   "plural": "polvos",
+   "unc": true,
    "ipa": "ˈpolβo",
    "gl": {
     "en": "dust",
@@ -1505,6 +1541,7 @@
     "en": "There is dust on the shelf."
    },
    "rank": 1921,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1546,6 +1583,7 @@
     "en": "That house is his/her property."
    },
    "rank": 1933,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1586,6 +1624,7 @@
     "en": "I need to rest after work."
    },
    "rank": 1937,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1627,6 +1666,7 @@
     "en": "The angel sang a sweet song."
    },
    "rank": 1941,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

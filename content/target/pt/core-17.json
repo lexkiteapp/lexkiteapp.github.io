@@ -36,6 +36,7 @@
     "en": "The countries formed an alliance."
    },
    "rank": 2658,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -76,6 +77,7 @@
     "en": "The actor won an award."
    },
    "rank": 3028,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -116,6 +118,7 @@
     "en": "The warehouse is near the main street."
    },
    "rank": 4714,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -133,7 +136,7 @@
    "word": "cobre",
    "pos": "n",
    "gender": "m",
-   "ipa": "ˈkobɾi",
+   "ipa": "ˈkɔbɾi",
    "gl": {
     "vi": "đồng",
     "en": "copper",
@@ -156,6 +159,7 @@
     "en": "Copper is a reddish metal."
    },
    "rank": 4783,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -173,7 +177,7 @@
    "word": "promotoria",
    "pos": "n",
    "gender": "f",
-   "ipa": "pɾomoˈtoɾiɐ",
+   "ipa": "pɾomotoˈɾiɐ",
    "gl": {
     "vi": "văn phòng công tố",
     "en": "public prosecutor's office",
@@ -196,6 +200,7 @@
     "en": "The prosecutor's office opened an inquiry."
    },
    "rank": 4816,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -213,7 +218,7 @@
    "word": "munição",
    "pos": "n",
    "gender": "f",
-   "ipa": "muˈnisɐ̃w̃",
+   "ipa": "muniˈsɐ̃w̃",
    "gl": {
     "vi": "đạn dược",
     "en": "ammunition",
@@ -236,6 +241,7 @@
     "en": "The police bought ammunition for the gun."
    },
    "rank": 4851,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -277,6 +283,7 @@
     "en": "I felt relief after finishing the exam."
    },
    "rank": 4925,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -294,7 +301,7 @@
    "word": "método",
    "pos": "n",
    "gender": "m",
-   "ipa": "ˈmetodu",
+   "ipa": "ˈmɛtodu",
    "gl": {
     "vi": "phương pháp",
     "en": "method",
@@ -317,6 +324,7 @@
     "en": "This method is easy to learn."
    },
    "rank": 4982,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -334,7 +342,7 @@
    "word": "elemento",
    "pos": "n",
    "gender": "m",
-   "ipa": "eˈlẽtʃi",
+   "ipa": "eleˈmẽtu",
    "gl": {
     "vi": "phần tử",
     "en": "element",
@@ -357,6 +365,7 @@
     "en": "Oxygen is an essential element."
    },
    "rank": 5057,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -374,7 +383,7 @@
    "word": "proprietário",
    "pos": "n",
    "gender": "m",
-   "ipa": "pɾopɾiɐˈtɐɾju",
+   "ipa": "pɾopɾieˈtaɾju",
    "gl": {
     "vi": "chủ sở hữu",
     "en": "owner",
@@ -397,6 +406,7 @@
     "en": "The owner sold the house."
    },
    "rank": 5123,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -437,6 +447,7 @@
     "en": "He works in the clothing trade."
    },
    "rank": 5192,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -477,6 +488,7 @@
     "en": "He is very tough."
    },
    "rank": 5237,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -517,6 +529,7 @@
     "en": "She broke the crystal goblet."
    },
    "rank": 5339,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -534,7 +547,7 @@
    "word": "fluxo",
    "pos": "n",
    "gender": "m",
-   "ipa": "ˈfluksi",
+   "ipa": "ˈfluksu",
    "gl": {
     "vi": "luồng",
     "en": "flow",
@@ -557,6 +570,7 @@
     "en": "The water flow is strong."
    },
    "rank": 5360,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -597,6 +611,7 @@
     "en": "He is a bum."
    },
    "rank": 5384,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -637,6 +652,7 @@
     "en": "My nickname is Léo."
    },
    "rank": 5409,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -677,6 +693,7 @@
     "en": "I bought a blue T‑shirt."
    },
    "rank": 5218,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -718,6 +735,7 @@
     "en": "I eat a banana every day."
    },
    "rank": 5497,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -757,6 +775,7 @@
     "en": "He has a distinctive style."
    },
    "rank": 5519,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -774,7 +793,7 @@
    "word": "colônia",
    "pos": "n",
    "gender": "f",
-   "ipa": "koˈlɔɲɐ",
+   "ipa": "koˈlonjɐ",
    "gl": {
     "vi": "thuộc địa",
     "en": "colony",
@@ -797,6 +816,7 @@
     "en": "The colony was founded in the 17th century."
    },
    "rank": 5537,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -837,6 +857,7 @@
     "en": "His absence was noticed."
    },
    "rank": 5614,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -851,43 +872,36 @@
    }
   },
   {
-   "word": "otário",
+   "word": "apontador",
    "pos": "n",
-   "gender": "m",
-   "ipa": "oˈtaɾiu",
+   "ipa": "apõtaˈdoʁ",
    "gl": {
-    "vi": "đồ ngốc",
-    "en": "fool",
-    "es": "tonto",
-    "pt": "otário",
-    "fr": "imbécile",
-    "de": "Trottel",
-    "id": "bodoh",
-    "th": "คนโง่",
-    "zh": "傻瓜",
-    "ja": "バカ",
-    "ko": "바보",
-    "hi": "मूर्ख",
-    "ar": "أحمق",
-    "ru": "дурак",
-    "tr": "aptal"
+    "vi": "đồ gọt bút chì",
+    "en": "pencil sharpener",
+    "es": "sacapuntas",
+    "pt": "apontador",
+    "fr": "taille-crayon",
+    "de": "Anspitzer",
+    "id": "rautan pensil",
+    "th": "กบเหลาดินสอ",
+    "zh": "卷笔刀",
+    "ja": "鉛筆削り",
+    "ko": "연필깎이",
+    "hi": "पेंसिल शार्पनर",
+    "ar": "مبراة",
+    "ru": "точилка",
+    "tr": "kalemtıraş"
    },
    "ex": {
-    "pt": "Não seja otário, leia o contrato antes de assinar.",
-    "en": "Don't be a fool, read the contract before signing."
+    "pt": "Você pode me emprestar o apontador?",
+    "en": "Can you lend me the pencil sharpener?"
    },
    "rank": 5693,
+   "gender": "m",
+   "cefr": "B2",
    "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
+    "gen": "claude-sonnet-5-5",
+    "replaced": "otário"
    }
   },
   {
@@ -917,6 +931,7 @@
     "en": "The disappearance of the plane still intrigues investigators."
    },
    "rank": 5714,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -934,7 +949,7 @@
    "word": "bloqueio",
    "pos": "n",
    "gender": "m",
-   "ipa": "boˈkɾeju",
+   "ipa": "bloˈkeju",
    "gl": {
     "vi": "đóng băng",
     "en": "blockage",
@@ -957,6 +972,7 @@
     "en": "The road blockage caused a lot of traffic."
    },
    "rank": 5738,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -997,6 +1013,7 @@
     "en": "The merger of the two companies created a sector giant."
    },
    "rank": 5759,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1014,7 +1031,7 @@
    "word": "disposição",
    "pos": "n",
    "gender": "f",
-   "ipa": "dispuziˈsɐ̃w",
+   "ipa": "dʒispoziˈsɐ̃w̃",
    "gl": {
     "vi": "tâm trạng",
     "en": "disposition",
@@ -1037,6 +1054,7 @@
     "en": "He has a good disposition to work."
    },
    "rank": 5779,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1053,7 +1071,7 @@
   {
    "word": "insubstituível",
    "pos": "adj",
-   "ipa": "ĩsuβstiˈtɐvɛw",
+   "ipa": "ĩsubistʃituˈivew",
    "gl": {
     "vi": "không thể thay thế",
     "en": "irreplaceable",
@@ -1076,6 +1094,7 @@
     "en": "He is irreplaceable on the team."
    },
    "rank": 5800,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1116,6 +1135,7 @@
     "en": "The accountant reviewed the company's finances."
    },
    "rank": 5900,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

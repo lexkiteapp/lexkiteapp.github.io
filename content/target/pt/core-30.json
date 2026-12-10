@@ -36,6 +36,7 @@
     "en": "I always eat dessert after lunch."
    },
    "rank": 4298,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -54,7 +55,7 @@
    "word": "caminhonete",
    "pos": "n",
    "gender": "f",
-   "ipa": "kamiɲoˈnetʃi",
+   "ipa": "kamiɲoˈnɛtʃi",
    "gl": {
     "vi": "xe tải",
     "en": "pickup truck",
@@ -77,6 +78,7 @@
     "en": "He bought a new pickup truck."
    },
    "rank": 5219,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -118,6 +120,7 @@
     "en": "The institute offers language courses."
    },
    "rank": 5495,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -158,6 +161,7 @@
     "en": "The family's clan is very close."
    },
    "rank": 5672,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -175,7 +179,7 @@
    "word": "fevereiro",
    "pos": "n",
    "gender": "m",
-   "ipa": "feveˈɾeju",
+   "ipa": "feveˈɾejɾu",
    "gl": {
     "vi": "tháng Hai",
     "en": "February",
@@ -198,6 +202,7 @@
     "en": "My birthday is in February."
    },
    "rank": 5774,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -238,6 +243,7 @@
     "en": "The bishop celebrated the mass at the cathedral."
    },
    "rank": 5972,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -278,6 +284,7 @@
     "en": "The pastor gave an inspiring sermon."
    },
    "rank": 6470,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -318,6 +325,7 @@
     "en": "The pizza topping has a lot of cheese."
    },
    "rank": 2791,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -358,6 +366,7 @@
     "en": "He has thin hair."
    },
    "rank": 7224,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -397,6 +406,7 @@
     "en": "I need to adjust the clock."
    },
    "rank": 7329,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -437,6 +447,7 @@
     "en": "The next stage of the project starts tomorrow."
    },
    "rank": 7534,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -477,6 +488,7 @@
     "en": "The aberration in the painting caught attention."
    },
    "rank": 6851,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -517,6 +529,7 @@
     "en": "Dusk is beautiful at the beach."
    },
    "rank": 7616,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -556,6 +569,7 @@
     "en": "The painting was left exposed to the sun."
    },
    "rank": 7643,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -597,6 +611,7 @@
     "en": "The room's decoration is beautiful."
    },
    "rank": 7850,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -614,7 +629,7 @@
    "word": "queimada",
    "pos": "n",
    "gender": "f",
-   "ipa": "keˈjɐ̃dɐ",
+   "ipa": "kejˈmadɐ",
    "gl": {
     "vi": "đám cháy",
     "en": "burned area, fire",
@@ -637,6 +652,7 @@
     "en": "The forest suffered a fire."
    },
    "rank": 7894,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -651,44 +667,36 @@
    }
   },
   {
-   "word": "tesão",
+   "word": "capacho",
    "pos": "n",
-   "gender": "m",
-   "ipa": "teˈsɐ̃w̃",
+   "ipa": "kaˈpaʃu",
    "gl": {
-    "vi": "cảm giác kích thích",
-    "en": "arousal, excitement",
-    "es": "excitación",
-    "pt": "tesão",
-    "fr": "excitation",
-    "de": "Erregung",
-    "id": "gairah",
-    "th": "ความตื่นเต้น",
-    "zh": "性冲动",
-    "ja": "興奮",
-    "ko": "흥분",
-    "hi": "उत्तेजना",
-    "ar": "إثارة",
-    "ru": "возбуждение",
-    "tr": "heyecan"
+    "vi": "thảm chùi chân",
+    "en": "doormat",
+    "es": "felpudo",
+    "pt": "capacho",
+    "fr": "paillasson",
+    "de": "Fußmatte",
+    "id": "keset",
+    "th": "พรมเช็ดเท้า",
+    "zh": "门垫",
+    "ja": "玄関マット",
+    "ko": "현관 매트",
+    "hi": "पायदान",
+    "ar": "ممسحة الأرجل",
+    "ru": "коврик у двери",
+    "tr": "paspas"
    },
    "ex": {
-    "pt": "Ele sente tesão ao ouvir rock.",
-    "en": "He feels excitement when listening to rock."
+    "pt": "Limpe os pés no capacho antes de entrar.",
+    "en": "Wipe your feet on the doormat before coming in."
    },
    "rank": 7760,
+   "gender": "m",
+   "cefr": "B2",
    "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ],
-    "fixed": "openai/gpt-oss-120b"
+    "gen": "claude-sonnet-5-5",
+    "replaced": "tesão"
    }
   },
   {
@@ -718,6 +726,7 @@
     "en": "The convent is located in the city."
    },
    "rank": 8006,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -757,6 +766,7 @@
     "en": "He became naked on the beach."
    },
    "rank": 8054,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -797,6 +807,7 @@
     "en": "The risk factor is high."
    },
    "rank": 8076,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -813,7 +824,7 @@
   {
    "word": "quadrar",
    "pos": "v",
-   "ipa": "kɾɐˈdaʁ",
+   "ipa": "kwaˈdɾaʁ",
    "gl": {
     "vi": "điều chỉnh",
     "en": "to settle, align",
@@ -836,6 +847,7 @@
     "en": "Let's settle the bill."
    },
    "rank": 8263,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -854,7 +866,7 @@
    "word": "participação",
    "pos": "n",
    "gender": "f",
-   "ipa": "paɾtɪsɪpaˈsɐ̃w̃",
+   "ipa": "paʁtʃisipaˈsɐ̃w̃",
    "gl": {
     "vi": "sự tham gia",
     "en": "participation",
@@ -877,6 +889,7 @@
     "en": "Her participation was important."
    },
    "rank": 8288,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -894,7 +907,7 @@
    "word": "libertação",
    "pos": "n",
    "gender": "f",
-   "ipa": "libɛʁtaˈsɐ̃w̃",
+   "ipa": "libeʁtaˈsɐ̃w",
    "gl": {
     "vi": "sự giải phóng",
     "en": "liberation",
@@ -917,6 +930,7 @@
     "en": "The prisoners' liberation was celebrated."
    },
    "rank": 8313,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -956,6 +970,7 @@
     "en": "He will rub the table."
    },
    "rank": 8358,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -995,6 +1010,7 @@
     "en": "The municipal service is free."
    },
    "rank": 8403,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1035,6 +1051,7 @@
     "en": "I need rest."
    },
    "rank": 8822,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1074,6 +1091,7 @@
     "en": "I can't tolerate the noise."
    },
    "rank": 8735,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1115,6 +1133,7 @@
     "en": "The visitor arrived early."
    },
    "rank": 8758,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1132,7 +1151,7 @@
   {
    "word": "formidável",
    "pos": "adj",
-   "ipa": "foɾmiˈdaveʎ",
+   "ipa": "foʁmiˈdavew",
    "gl": {
     "vi": "khủng khiếp",
     "en": "formidable",
@@ -1155,6 +1174,7 @@
     "en": "He is formidable at soccer."
    },
    "rank": 8782,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1195,6 +1215,7 @@
     "en": "They are going to get divorced."
    },
    "rank": 8911,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1237,6 +1258,7 @@
     "en": "Espionage can cause problems."
    },
    "rank": 8979,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1277,6 +1299,7 @@
     "en": "She bought a new earring."
    },
    "rank": 9004,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1317,6 +1340,7 @@
     "en": "The seminar starts at eight o'clock."
    },
    "rank": 9199,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1357,6 +1381,7 @@
     "en": "The navigation on the website is easy."
    },
    "rank": 9312,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1373,7 +1398,7 @@
   {
    "word": "lamentável",
    "pos": "adj",
-   "ipa": "lamẽˈtavel",
+   "ipa": "lamẽˈtavew",
    "gl": {
     "vi": "đáng tiếc",
     "en": "lamentable",
@@ -1396,6 +1421,7 @@
     "en": "It is lamentable that he lied."
    },
    "rank": 9356,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1435,6 +1461,7 @@
     "en": "He tried to justify the delay."
    },
    "rank": 9399,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1475,6 +1502,7 @@
     "en": "The sewing of the dress turned out perfect."
    },
    "rank": 9421,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1515,6 +1543,7 @@
     "en": "The extinction of the dinosaurs happened millions of years ago."
    },
    "rank": 9466,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1554,6 +1583,7 @@
     "en": "The subway is an underground system."
    },
    "rank": 9591,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1593,6 +1623,7 @@
     "en": "This car is suitable for the city."
    },
    "rank": 10213,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1610,7 +1641,7 @@
    "word": "catedral",
    "pos": "n",
    "gender": "f",
-   "ipa": "kateˈdal",
+   "ipa": "kateˈdɾaw",
    "gl": {
     "vi": "nhà thờ lớn",
     "en": "cathedral",
@@ -1633,6 +1664,7 @@
     "en": "The cathedral is in the city center."
    },
    "rank": 10279,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1650,7 +1682,7 @@
    "word": "sela",
    "pos": "n",
    "gender": "f",
-   "ipa": "ˈsela",
+   "ipa": "ˈsɛlɐ",
    "gl": {
     "vi": "yên ngựa",
     "en": "saddle",
@@ -1673,6 +1705,7 @@
     "en": "The saddle is in the shop."
    },
    "rank": 10382,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1712,6 +1745,7 @@
     "en": "The movie was very bloody."
    },
    "rank": 10403,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1752,6 +1786,7 @@
     "en": "The wedding was a traditional marriage."
    },
    "rank": 10427,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1791,6 +1826,7 @@
     "en": "He is an admirable student."
    },
    "rank": 10511,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1807,7 +1843,7 @@
   {
    "word": "invencível",
    "pos": "adj",
-   "ipa": "ivẽˈsivew",
+   "ipa": "ĩvẽˈsivew",
    "gl": {
     "vi": "không thể bị đánh bại",
     "en": "invincible",
@@ -1830,6 +1866,7 @@
     "en": "He is an invincible hero."
    },
    "rank": 10616,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1870,6 +1907,7 @@
     "en": "The phone's vibration is loud."
    },
    "rank": 10696,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1887,7 +1925,7 @@
    "word": "representação",
    "pos": "n",
    "gender": "f",
-   "ipa": "ʁepɾezẽˈtasɐ̃w",
+   "ipa": "ʁepɾezẽtaˈsɐ̃w̃",
    "gl": {
     "vi": "sự đại diện",
     "en": "representation",
@@ -1910,6 +1948,7 @@
     "en": "The play's representation was excellent."
    },
    "rank": 10732,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1924,42 +1963,35 @@
    }
   },
   {
-   "word": "tarado",
+   "word": "guloso",
    "pos": "adj",
-   "ipa": "taˈɾadu",
+   "ipa": "ɡuˈlozu",
    "gl": {
-    "vi": "điên rồ",
-    "en": "crazy",
-    "es": "loco",
-    "pt": "tarado",
-    "fr": "fou",
-    "de": "verrückt",
-    "id": "gila",
-    "th": "บ้า",
-    "zh": "疯狂的",
-    "ja": "狂った",
-    "ko": "미친",
-    "hi": "पागल",
-    "ar": "مجنون",
-    "ru": "сумасшедший",
-    "tr": "çılgın"
+    "vi": "háu ăn, ham ăn",
+    "en": "fond of food, greedy for sweets",
+    "es": "goloso",
+    "pt": "guloso",
+    "fr": "gourmand",
+    "de": "naschhaft",
+    "id": "rakus",
+    "th": "ตะกละ",
+    "zh": "嘴馋的",
+    "ja": "食いしん坊の",
+    "ko": "먹보인",
+    "hi": "पेटू",
+    "ar": "شره",
+    "ru": "прожорливый",
+    "tr": "obur"
    },
    "ex": {
-    "pt": "Ele ficou tarado de vontade de ganhar.",
-    "en": "He went crazy wanting to win."
+    "pt": "Meu cachorro é muito guloso.",
+    "en": "My dog is very greedy for food."
    },
    "rank": 10893,
+   "cefr": "C1",
    "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     4,
-     5
-    ]
+    "gen": "claude-sonnet-5-5",
+    "replaced": "tarado"
    }
   },
   {
@@ -1989,6 +2021,7 @@
     "en": "It is a privilege to travel."
    },
    "rank": 10912,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2029,6 +2062,7 @@
     "en": "Shall we make dinner today?"
    },
    "rank": 10949,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2046,7 +2080,7 @@
    "word": "filtro",
    "pos": "n",
    "gender": "m",
-   "ipa": "ˈfiʎtɾu",
+   "ipa": "ˈfiwtɾu",
    "gl": {
     "vi": "bộ lọc",
     "en": "filter",
@@ -2069,6 +2103,7 @@
     "en": "The water filter is dirty."
    },
    "rank": 10987,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2108,6 +2143,7 @@
     "en": "He has a close friend."
    },
    "rank": 10849,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2148,6 +2184,7 @@
     "en": "The judge can condemn the defendant to prison."
    },
    "rank": 11009,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2166,7 +2203,7 @@
    "word": "rival",
    "pos": "n",
    "gender": "m",
-   "ipa": "ʁiˈvaɫ",
+   "ipa": "ʁiˈvaw",
    "gl": {
     "vi": "đối thủ",
     "en": "rival",
@@ -2189,6 +2226,7 @@
     "en": "The team's rival scored the goal."
    },
    "rank": 11385,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2229,6 +2267,7 @@
     "en": "The government gave an incentive to companies."
    },
    "rank": 11427,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2268,6 +2307,7 @@
     "en": "The fruits will mature soon."
    },
    "rank": 11467,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2308,6 +2348,7 @@
     "en": "The delivery person arrived early."
    },
    "rank": 11678,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2347,6 +2388,7 @@
     "en": "The president will appoint a new minister."
    },
    "rank": 11638,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2387,6 +2429,7 @@
     "en": "I need to spell my name for the attendant."
    },
    "rank": 11658,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2427,6 +2470,7 @@
     "en": "He needs to urinate before the trip."
    },
    "rank": 12147,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2467,6 +2511,7 @@
     "en": "The army laid siege to the city."
    },
    "rank": 12228,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2506,6 +2551,7 @@
     "en": "He will progress in his studies."
    },
    "rank": 12269,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2545,6 +2591,7 @@
     "en": "Latin culture is rich."
    },
    "rank": 12290,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2585,6 +2632,7 @@
     "en": "I like to eat sauce with potatoes."
    },
    "rank": 12332,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2624,6 +2672,7 @@
     "en": "Are you going to the market?"
    },
    "rank": 12413,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2663,6 +2712,7 @@
     "en": "He is fast."
    },
    "rank": 12432,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2703,6 +2753,7 @@
     "en": "He used sarcasm."
    },
    "rank": 12492,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2742,6 +2793,7 @@
     "en": "I need to find out the problem."
    },
    "rank": 12590,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2782,6 +2834,7 @@
     "en": "The door lock is broken."
    },
    "rank": 12610,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2821,6 +2874,7 @@
     "en": "His behavior was very barbaric."
    },
    "rank": 12650,
+   "cefr": "C1",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -2861,6 +2915,7 @@
     "en": "The jacket's zipper is stuck."
    },
    "rank": 12710,
+   "cefr": "C1",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -2901,6 +2956,7 @@
     "en": "Animal reproduction is important for nature."
    },
    "rank": 12731,
+   "cefr": "C1",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -2941,6 +2997,7 @@
     "en": "I use soap to wash my hands."
    },
    "rank": 12751,
+   "cefr": "C1",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -2981,6 +3038,7 @@
     "en": "The movie has a lot of suspense."
    },
    "rank": 12840,
+   "cefr": "C1",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -3020,6 +3078,7 @@
     "en": "The insect was so tiny that I almost didn't see it."
    },
    "rank": 12796,
+   "cefr": "C1",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -3060,6 +3119,7 @@
     "en": "He is immune to the virus."
    },
    "rank": 12880,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3078,7 +3138,7 @@
    "word": "auxílio",
    "pos": "n",
    "gender": "m",
-   "ipa": "awˈzilu",
+   "ipa": "awˈsilju",
    "gl": {
     "vi": "hỗ trợ",
     "en": "aid",
@@ -3101,6 +3161,7 @@
     "en": "He received aid from the government."
    },
    "rank": 12921,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3142,6 +3203,7 @@
    },
    "exForm": "espalhados",
    "rank": 12944,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3160,7 +3222,7 @@
    "word": "acessório",
    "pos": "n",
    "gender": "m",
-   "ipa": "aseˈsoɾju",
+   "ipa": "aseˈsɔɾju",
    "gl": {
     "vi": "phụ kiện",
     "en": "accessory",
@@ -3183,6 +3245,7 @@
     "en": "I bought a new accessory for the phone."
    },
    "rank": 12966,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3223,6 +3286,7 @@
     "en": "He likes to chew gum."
    },
    "rank": 13007,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3240,7 +3304,7 @@
   {
    "word": "homossexual",
    "pos": "adj",
-   "ipa": "omoseʃuˈaw",
+   "ipa": "omosekˈswaw",
    "gl": {
     "vi": "đồng tính",
     "en": "homosexual",
@@ -3263,6 +3327,7 @@
     "en": "He is homosexual."
    },
    "rank": 13110,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3303,6 +3368,7 @@
     "en": "The coffee is heated."
    },
    "rank": 13153,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3344,6 +3410,7 @@
     "en": "He is a stamp collector."
    },
    "rank": 13174,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3361,7 +3428,7 @@
   {
    "word": "problemático",
    "pos": "adj",
-   "ipa": "pɾobelaˈtʃiku",
+   "ipa": "pɾobleˈmatʃiku",
    "gl": {
     "vi": "gây vấn đề",
     "en": "problematic",
@@ -3384,6 +3451,7 @@
     "en": "This topic is problematic."
    },
    "rank": 13195,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3424,6 +3492,7 @@
     "en": "The water is clear."
    },
    "rank": 13279,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3464,6 +3533,7 @@
     "en": "The family signed the house deed."
    },
    "rank": 13321,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3503,6 +3573,7 @@
     "en": "He is clumsy when dancing."
    },
    "rank": 13386,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -3542,6 +3613,7 @@
     "en": "Access to the file is restricted."
    },
    "rank": 13486,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

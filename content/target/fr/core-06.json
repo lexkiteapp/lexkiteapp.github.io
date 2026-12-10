@@ -35,6 +35,7 @@
         "en": "I know that you are there."
       },
       "rank": 6,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.8-flash",
         "judges": [
@@ -75,6 +76,7 @@
         "en": "This gift is for you."
       },
       "rank": 27,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.8-flash",
         "judges": [
@@ -114,6 +116,7 @@
         "en": "I just want a coffee, please."
       },
       "rank": 96,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.8-flash",
         "judges": [
@@ -153,6 +156,7 @@
         "en": "He always arrives on time."
       },
       "rank": 120,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.8-flash",
         "judges": [
@@ -195,6 +199,7 @@
       },
       "exForm": "ans",
       "rank": 164,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.8-flash",
         "judges": [
@@ -235,6 +240,7 @@
       },
       "exForm": "morte",
       "rank": 173,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.8-flash",
         "judges": [
@@ -276,6 +282,7 @@
         "en": "Good night everyone!"
       },
       "rank": 207,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -315,6 +322,7 @@
         "en": "He lives alone in this house."
       },
       "rank": 215,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -355,6 +363,7 @@
       },
       "exForm": "plaît",
       "rank": 240,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -396,6 +405,7 @@
       },
       "exForm": "donné",
       "rank": 357,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -436,6 +446,7 @@
       },
       "exForm": "demandé",
       "rank": 385,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -476,6 +487,7 @@
       },
       "exForm": "belle",
       "rank": 402,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -518,6 +530,7 @@
         "en": "Hello, madam, what would you like?"
       },
       "rank": 411,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -559,6 +572,7 @@
         "en": "I work in a large office."
       },
       "rank": 419,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -600,6 +614,7 @@
         "en": "The truth is important."
       },
       "rank": 436,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -641,6 +656,7 @@
         "en": "I had a good day."
       },
       "rank": 445,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -682,6 +698,7 @@
         "en": "The war lasted a long time."
       },
       "rank": 463,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -723,6 +740,7 @@
         "en": "Their marriage has lasted twenty years."
       },
       "rank": 479,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -764,6 +782,7 @@
         "en": "The view from the mountain is magnificent."
       },
       "rank": 487,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -805,6 +824,7 @@
         "en": "A soldier is on guard in front of the castle."
       },
       "rank": 495,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -846,6 +866,7 @@
         "en": "I have a plan for this weekend."
       },
       "rank": 512,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -889,6 +910,7 @@
       },
       "exForm": "problèmes",
       "rank": 605,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -931,6 +953,7 @@
         "en": "He works at the downtown hospital."
       },
       "rank": 622,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -972,6 +995,7 @@
         "en": "Keep this idea in mind."
       },
       "rank": 630,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1012,6 +1036,7 @@
       },
       "exForm": "changé",
       "rank": 639,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1051,6 +1076,7 @@
         "en": "I looked for my keys everywhere."
       },
       "rank": 655,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1092,6 +1118,7 @@
         "en": "The king lives in a big castle."
       },
       "rank": 664,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1131,6 +1158,7 @@
         "en": "He wants to become a doctor."
       },
       "rank": 692,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -1173,6 +1201,7 @@
         "en": "The room is big."
       },
       "rank": 701,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -1212,6 +1241,7 @@
         "en": "This information is false."
       },
       "rank": 709,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -1251,6 +1281,7 @@
         "en": "It's a general problem."
       },
       "rank": 743,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -1290,6 +1321,7 @@
         "en": "It's an incredible story."
       },
       "rank": 767,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -1307,7 +1339,7 @@
       "word": "paix",
       "pos": "n",
       "gender": "f",
-      "plural": "paix",
+      "unc": true,
       "ipa": "pɛ",
       "gl": {
         "vi": "hòa bình",
@@ -1331,6 +1363,7 @@
         "en": "They want to live in peace."
       },
       "rank": 792,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1372,6 +1405,7 @@
         "en": "I bought a gift for her birthday."
       },
       "rank": 859,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1413,6 +1447,7 @@
         "en": "Turn off the light before leaving."
       },
       "rank": 877,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1454,6 +1489,7 @@
       },
       "exForm": "vraie",
       "rank": 886,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1494,6 +1530,7 @@
       },
       "exForm": "ignore",
       "rank": 896,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1534,6 +1571,7 @@
         "en": "Speak softly, please."
       },
       "rank": 912,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1574,6 +1612,7 @@
       },
       "exForm": "laquelle",
       "rank": 920,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1615,6 +1654,7 @@
         "en": "Parliament voted on a new law."
       },
       "rank": 929,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1656,6 +1696,7 @@
         "en": "We'll meet at the local bar."
       },
       "rank": 938,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1696,6 +1737,7 @@
       },
       "exForm": "quitté",
       "rank": 1126,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1735,6 +1777,7 @@
         "en": "I can drive you back home tonight."
       },
       "rank": 1151,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1776,6 +1819,7 @@
         "en": "Call emergency services quickly!"
       },
       "rank": 1159,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1817,6 +1861,7 @@
         "en": "The bank is closed on Sundays."
       },
       "rank": 1192,
+      "cefr": "A2",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -1858,6 +1903,7 @@
         "en": "My income increases each year."
       },
       "rank": 1208,
+      "cefr": "A2",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -1899,6 +1945,7 @@
         "en": "The church is closed on Sunday."
       },
       "rank": 1234,
+      "cefr": "A2",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -1940,6 +1987,7 @@
         "en": "The ground is wet after the rain."
       },
       "rank": 1242,
+      "cefr": "A2",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -1981,6 +2029,7 @@
         "en": "My aunt lives in Paris."
       },
       "rank": 1259,
+      "cefr": "A2",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -2020,6 +2069,7 @@
         "en": "The school is close to my house."
       },
       "rank": 1267,
+      "cefr": "A2",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -2059,6 +2109,7 @@
         "en": "I am delighted to meet you."
       },
       "rank": 1275,
+      "cefr": "A2",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [

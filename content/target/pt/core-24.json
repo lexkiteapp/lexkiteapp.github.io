@@ -36,6 +36,7 @@
     "en": "He has a twin brother."
    },
    "rank": 4908,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -53,7 +54,7 @@
    "word": "poesia",
    "pos": "n",
    "gender": "f",
-   "ipa": "poˈezia",
+   "ipa": "poeˈziɐ",
    "gl": {
     "vi": "thơ",
     "en": "poetry",
@@ -76,6 +77,7 @@
     "en": "She likes to read poetry."
    },
    "rank": 5025,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -116,6 +118,7 @@
     "en": "I need the car's manual."
    },
    "rank": 5072,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -156,6 +159,7 @@
     "en": "The crosswalk stripe is wet."
    },
    "rank": 5135,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -173,7 +177,7 @@
    "word": "orçamento",
    "pos": "n",
    "gender": "m",
-   "ipa": "oʁseˈmãtu",
+   "ipa": "oʁsaˈmẽtu",
    "gl": {
     "vi": "ngân sách",
     "en": "budget",
@@ -196,6 +200,7 @@
     "en": "The government approved the budget."
    },
    "rank": 4996,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -213,7 +218,7 @@
   {
    "word": "falsar",
    "pos": "v",
-   "ipa": "falˈsaʁ",
+   "ipa": "fawˈsaʁ",
    "gl": {
     "vi": "giả mạo",
     "en": "to falsify",
@@ -236,6 +241,7 @@
     "en": "He will falsify the document."
    },
    "rank": 5226,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -276,6 +282,7 @@
     "en": "The angle is right."
    },
    "rank": 5268,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -316,6 +323,7 @@
     "en": "The bell rings at eight."
    },
    "rank": 5290,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -356,6 +364,7 @@
    },
    "exForm": "internado",
    "rank": 5373,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -396,6 +405,7 @@
     "en": "The flashlight is on the table."
    },
    "rank": 5398,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -413,7 +423,7 @@
    "word": "boate",
    "pos": "n",
    "gender": "f",
-   "ipa": "ˈboate",
+   "ipa": "boˈatʃi",
    "gl": {
     "vi": "câu lạc bộ đêm",
     "en": "nightclub",
@@ -436,6 +446,7 @@
     "en": "We are going to the nightclub tomorrow."
    },
    "rank": 5208,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -476,6 +487,7 @@
     "en": "He arrived precisely at eight o'clock."
    },
    "rank": 5438,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -517,6 +529,7 @@
     "en": "Rehabilitation helps people recover."
    },
    "rank": 5474,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -557,6 +570,7 @@
     "en": "He has a lot of wealth."
    },
    "rank": 5492,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -597,6 +611,7 @@
     "en": "The wound has pus."
    },
    "rank": 5547,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -614,7 +629,7 @@
    "word": "investimento",
    "pos": "n",
    "gender": "m",
-   "ipa": "ĩveʃtʃiˈmẽtu",
+   "ipa": "ĩvestʃiˈmẽtu",
    "gl": {
     "vi": "đầu tư",
     "en": "investment",
@@ -637,6 +652,7 @@
     "en": "He made an investment in stocks."
    },
    "rank": 5586,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -676,6 +692,7 @@
     "en": "That size is suitable for you."
    },
    "rank": 5625,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -716,6 +733,7 @@
     "en": "She used a handkerchief to wipe her nose."
    },
    "rank": 5507,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -757,6 +775,7 @@
     "en": "The editor revised the text."
    },
    "rank": 5565,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -775,7 +794,7 @@
    "word": "impulso",
    "pos": "n",
    "gender": "m",
-   "ipa": "ĩˈpulsu",
+   "ipa": "ĩˈpuwsu",
    "gl": {
     "vi": "xung động",
     "en": "impulse",
@@ -798,6 +817,7 @@
     "en": "He felt an impulse to run."
    },
    "rank": 5647,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -839,6 +859,7 @@
     "en": "The moon follows an orbit around the Earth."
    },
    "rank": 5703,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -879,6 +900,7 @@
     "en": "She is lesbian and proud to be who she is."
    },
    "rank": 5771,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -920,6 +942,7 @@
     "en": "He filled the bucket with water."
    },
    "rank": 5791,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -961,6 +984,7 @@
     "en": "He received the teacher's approval."
    },
    "rank": 5855,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1002,6 +1026,7 @@
     "en": "He has a very big ego."
    },
    "rank": 5871,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1043,6 +1068,7 @@
     "en": "He studies philosophy at the university."
    },
    "rank": 5889,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1084,6 +1110,7 @@
     "en": "The dress is made of silk."
    },
    "rank": 6206,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1124,6 +1151,7 @@
     "en": "I like to draw landscapes."
    },
    "rank": 6225,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1163,6 +1191,7 @@
     "en": "He is forty years old."
    },
    "rank": 6296,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1203,6 +1232,7 @@
     "en": "God is the creator of the universe."
    },
    "rank": 6391,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1244,6 +1274,7 @@
     "en": "Africa is a continent."
    },
    "rank": 6467,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1284,6 +1315,7 @@
     "en": "The villain was arrested."
    },
    "rank": 6525,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1301,7 +1333,7 @@
    "word": "bote",
    "pos": "n",
    "gender": "m",
-   "ipa": "ˈbotʃi",
+   "ipa": "ˈbɔtʃi",
    "gl": {
     "vi": "thuyền nhỏ",
     "en": "boat",
@@ -1324,6 +1356,7 @@
     "en": "He put the fish in the boat."
    },
    "rank": 6559,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1364,6 +1397,7 @@
     "en": "I bought a lottery ticket."
    },
    "rank": 6657,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1381,7 +1415,7 @@
    "word": "gole",
    "pos": "n",
    "gender": "m",
-   "ipa": "ˈɡoli",
+   "ipa": "ˈɡɔli",
    "gl": {
     "vi": "ngụm",
     "en": "sip",
@@ -1404,6 +1438,7 @@
     "en": "He took a sip of water."
    },
    "rank": 6697,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1443,6 +1478,7 @@
     "en": "The movie was very brutal."
    },
    "rank": 6719,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1483,6 +1519,7 @@
     "en": "He has an obsession with cars."
    },
    "rank": 6827,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1523,6 +1560,7 @@
     "en": "The cooperation between the teams was essential."
    },
    "rank": 6884,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1563,6 +1601,7 @@
     "en": "The tide is high today."
    },
    "rank": 6745,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1604,6 +1643,7 @@
     "en": "The sewage comes out onto the street."
    },
    "rank": 7365,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
