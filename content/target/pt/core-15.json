@@ -35,6 +35,7 @@
     "en": "He will force the door."
    },
    "rank": 4847,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -75,6 +76,7 @@
     "en": "The city's development is fast."
    },
    "rank": 4977,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -116,6 +118,7 @@
     "en": "Autumn starts in March in Brazil."
    },
    "rank": 5000,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -133,7 +136,7 @@
    "word": "ministério",
    "pos": "n",
    "gender": "m",
-   "ipa": "minisˈteɾiu",
+   "ipa": "minisˈtɛɾju",
    "gl": {
     "vi": "bộ",
     "en": "ministry",
@@ -156,6 +159,7 @@
     "en": "The health ministry announced new measures."
    },
    "rank": 5053,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -196,6 +200,7 @@
     "en": "The mansion is on the hill."
    },
    "rank": 5095,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -236,6 +241,7 @@
     "en": "She bought a new blouse."
    },
    "rank": 5120,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

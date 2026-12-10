@@ -37,6 +37,7 @@
     "en": "The sound of water is relaxing."
    },
    "rank": 1540,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -78,6 +79,7 @@
     "en": "The picture of the painting is very colorful."
    },
    "rank": 1545,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -117,6 +119,7 @@
     "en": "I want to avenge my brother."
    },
    "rank": 1558,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -159,6 +162,7 @@
     "en": "The wall is painted blue."
    },
    "rank": 1574,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -201,6 +205,7 @@
     "en": "The chair is comfortable."
    },
    "rank": 1579,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -243,6 +248,7 @@
     "en": "I like to eat baked potato."
    },
    "rank": 1594,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -284,6 +290,7 @@
     "en": "I work with my colleague on this project."
    },
    "rank": 1609,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -325,6 +332,7 @@
     "en": "We like to go to the beach in summer."
    },
    "rank": 1619,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -366,6 +374,7 @@
     "en": "She has long, black hair."
    },
    "rank": 1624,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -409,6 +418,7 @@
     "en": "We are studying the first unit of the book."
    },
    "rank": 1629,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -450,6 +460,7 @@
    },
    "exForm": "permite",
    "rank": 1645,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -491,6 +502,7 @@
     "en": "The police found a bullet at the scene."
    },
    "rank": 1666,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -531,6 +543,7 @@
    },
    "exForm": "olvídalo",
    "rank": 1671,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -570,6 +583,7 @@
     "en": "I am going to throw the trash into the bin."
    },
    "rank": 1677,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -611,6 +625,7 @@
     "en": "After eating, we took a walk through the park."
    },
    "rank": 1709,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -650,6 +665,7 @@
     "en": "The shop is open."
    },
    "rank": 1714,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -691,6 +707,7 @@
     "en": "The minister announced new measures."
    },
    "rank": 1718,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -732,6 +749,7 @@
     "en": "The truck's load is heavy."
    },
    "rank": 1738,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -771,6 +789,7 @@
     "en": "I am present at the meeting."
    },
    "rank": 1742,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -811,6 +830,7 @@
     "en": "Please speak more slowly."
    },
    "rank": 1760,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -850,6 +870,7 @@
     "en": "She is a very professional doctor."
    },
    "rank": 1765,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -892,6 +913,7 @@
     "en": "The jury made a quick decision."
    },
    "rank": 1773,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -933,6 +955,7 @@
     "en": "He wants to lose weight."
    },
    "rank": 1800,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -972,6 +995,7 @@
     "en": "The main office is in the city."
    },
    "rank": 1805,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1011,6 +1035,7 @@
     "en": "I am very happy with my new job."
    },
    "rank": 1809,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1052,6 +1077,7 @@
    },
    "exForm": "huele",
    "rank": 1897,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1093,6 +1119,7 @@
     "en": "We ate a chocolate cake."
    },
    "rank": 1905,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1132,6 +1159,7 @@
     "en": "The supermarket is closed today."
    },
    "rank": 1914,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1172,6 +1200,7 @@
    },
    "exForm": "bella",
    "rank": 1922,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1212,6 +1241,7 @@
     "en": "He feels weak after the illness."
    },
    "rank": 1954,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1251,6 +1281,7 @@
     "en": "I also want to go."
    },
    "rank": 1958,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1293,6 +1324,7 @@
     "en": "Mom, come here!"
    },
    "rank": 1975,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1334,6 +1366,7 @@
     "en": "I like to read a story before sleeping."
    },
    "rank": 1930,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1377,6 +1410,7 @@
     "en": "There is a hole in the wall."
    },
    "rank": 1934,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1417,6 +1451,7 @@
     "en": "I bought a stolen car."
    },
    "rank": 1983,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
