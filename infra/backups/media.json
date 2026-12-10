@@ -4,22 +4,22 @@
  "repos": {
   "m1": [
    {
-    "name": "lexkite-media-20261203.bundle",
+    "name": "lexkite-media-20261210.bundle",
     "repo": "lexkiteapp/lexkite-media",
-    "at": "2026-12-03T22:51:22.616Z",
-    "head": "457516d4959204d6dfbc33fb2c75cd16a56e4174",
-    "tree": "88cd58d0a72a407ace659da50983f9baf9738a65",
-    "files": 15401,
-    "sha256": "f86fb94ead3abf647d57b416fd946297fe0c3d6163ce7758984268c46e8c8597",
-    "size": 1796193375,
+    "at": "2026-12-10T01:52:42.132Z",
+    "head": "f3747c171719dc039c0a712aee54eb75390fcbfe",
+    "tree": "e47de71b02bd70f67a318d32c8d6ed812c472836",
+    "files": 16811,
+    "sha256": "59024cf211aef4d5cb8352ec5396cb98ffdcefdf0b0d34e301096845b867f4b7",
+    "size": 1833480640,
     "copies": [
      {
-      "driveId": 44,
-      "fileId": "1oPzwokPUnMVjy0tDcz5kl6O3vZEug-H0"
+      "driveId": 19,
+      "fileId": "1Bc5D4yJi2zvx5oSmf1X02SrXcj9tIVjI"
      },
      {
-      "driveId": 10,
-      "fileId": "1EnPmHVltdKa-R0y5Tkiq9EFVzr3eu0Ti"
+      "driveId": 12,
+      "fileId": "17uKE3yJJ_ZejgeV83JD0DvCe2ejaaYAg"
      }
     ],
     "drill": "ok"
@@ -27,22 +27,22 @@
   ],
   "m2": [
    {
-    "name": "lexkite-media-2-20261204.bundle",
+    "name": "lexkite-media-2-20261210.bundle",
     "repo": "lexkiteapp/lexkite-media-2",
-    "at": "2026-12-04T04:11:03.410Z",
-    "head": "2b20d982179821e1aa58ee9c52272bec0c5a164c",
-    "tree": "660baa65908e27411814b6afe2eb788cd75918fa",
-    "files": 97598,
-    "sha256": "e96f05694a9282b8d11cdd547bbce708fd67a99b8b6917ce289ef2980e615449",
-    "size": 2225404050,
+    "at": "2026-12-10T01:57:48.342Z",
+    "head": "1098c12886be5895d0a526bdd87a8670b89af41d",
+    "tree": "bf0921435650add78a085eccde116c2766f1d407",
+    "files": 104375,
+    "sha256": "8541cc0f336f0a3c014365b3726011a75caba129279caf59e9260ff17224f574",
+    "size": 2328948852,
     "copies": [
      {
-      "driveId": 49,
-      "fileId": "1PE8LHO960QSrJAdEP1WcWFkEseHhIrSf"
+      "driveId": 15,
+      "fileId": "1ogRAsS0TZSzZwGPxlJWmLpGUasSkVFzy"
      },
      {
-      "driveId": 24,
-      "fileId": "1wXOP0ZezJQJswduzTvZMoOMvApYfGzMh"
+      "driveId": 17,
+      "fileId": "17ZUY3yfT47OgfNALzEOB4nT8yem73XyE"
      }
     ],
     "drill": "ok"
@@ -50,22 +50,22 @@
   ],
   "m4": [
    {
-    "name": "lexkite-media-4-20261203.bundle",
+    "name": "lexkite-media-4-20261210.bundle",
     "repo": "lexkiteapp/lexkite-media-4",
-    "at": "2026-12-03T22:56:22.088Z",
-    "head": "15603b36eb671e0690ed979f6992e90ce9e39a80",
-    "tree": "9516c226f666ef692d4530d02f41c0c3cd98e212",
-    "files": 24775,
-    "sha256": "29b9cd39ed89f1828a657b195d7a716311e267dc87ec6cba9a209fd46c0aa4d3",
-    "size": 147318629,
+    "at": "2026-12-10T01:58:43.270Z",
+    "head": "dbae53f5d8e950ce83be0714f1ba7a12c8d8d5bd",
+    "tree": "5eef86a51265e6a36a85da0fff6cb6481ed0c8ae",
+    "files": 26831,
+    "sha256": "c2e429b1337bf7fbaa1f23117a7042e29f6b8ae4cb7255f5bfd064bf58f10cd5",
+    "size": 158314851,
     "copies": [
      {
-      "driveId": 35,
-      "fileId": "11TKco26Beok2ziOA3XLp5NbajiRUi8kG"
+      "driveId": 16,
+      "fileId": "1lOdPSYpvyN73WiGHU2PDcQZpxGwRzyOm"
      },
      {
-      "driveId": 37,
-      "fileId": "14EiZMTwugFNiZIdo6NBD913D2LPibJzL"
+      "driveId": 23,
+      "fileId": "1AMv5tAnf72vB9zxoTyICWSBPJGzZYCDd"
      }
     ],
     "drill": "ok"
@@ -74,6 +74,25 @@
  },
  "releases": {
   "ota-manifest": [
+   {
+    "id": 857961179,
+    "name": "latest.json",
+    "tag": "ota-manifest",
+    "at": "2026-12-10T01:59:10.490Z",
+    "updated": "2026-12-10T00:39:02Z",
+    "sha256": "979b281131ec5278b06d28f23252e719d4c3c7098ff9d555d383542b67db0495",
+    "size": 382,
+    "copies": [
+     {
+      "driveId": 21,
+      "fileId": "1Bl6zRFnAtYmMQ1eSum8sKnhEqEpfidh0"
+     },
+     {
+      "driveId": 22,
+      "fileId": "17SMx4GSY6pQOMQgtKVNx6hl45KxMaLxu"
+     }
+    ]
+   },
    {
     "id": 829162052,
     "name": "latest.json",
@@ -90,86 +109,6 @@
      {
       "driveId": 5,
       "fileId": "1pnZ5FmXQptx9Bo75ew0zdMo-dTPaLSt9"
-     }
-    ]
-   }
-  ],
-  "ota-1.1.0-ota.202612032135.c01f2a2": [
-   {
-    "id": 829161869,
-    "name": "manifest.json",
-    "tag": "ota-1.1.0-ota.202612032135.c01f2a2",
-    "at": "2026-12-03T22:57:09.047Z",
-    "updated": "2026-12-03T21:35:50Z",
-    "sha256": "cf4334810488aa87f0a259a635994d89383075441926f0cd26ee579a9d08094c",
-    "size": 382,
-    "copies": [
-     {
-      "driveId": 40,
-      "fileId": "1cHxXBRGaIuuhUZuh9OqfgXfQuMkcWA8B"
-     },
-     {
-      "driveId": 5,
-      "fileId": "1pnZ5FmXQptx9Bo75ew0zdMo-dTPaLSt9"
-     }
-    ]
-   },
-   {
-    "id": 829161868,
-    "name": "bundle.zip",
-    "tag": "ota-1.1.0-ota.202612032135.c01f2a2",
-    "at": "2026-12-03T22:57:06.963Z",
-    "updated": "2026-12-03T21:35:51Z",
-    "sha256": "6462f634e744812ef22d10a658247a6e927d670ce70d75eec333bcfa86e400d1",
-    "size": 46712283,
-    "copies": [
-     {
-      "driveId": 40,
-      "fileId": "1wQJVvfv6ie6rONmWl5jNm96Hr6pi4chJ"
-     },
-     {
-      "driveId": 25,
-      "fileId": "1f9SkZwvn03qraS_V-O8SbAzUeZSA4ws2"
-     }
-    ]
-   }
-  ],
-  "ota-1.1.0-ota.202612032107.9624a61": [
-   {
-    "id": 829050152,
-    "name": "manifest.json",
-    "tag": "ota-1.1.0-ota.202612032107.9624a61",
-    "at": "2026-12-03T22:57:50.820Z",
-    "updated": "2026-12-03T21:07:21Z",
-    "sha256": "451d044e7e1826d9af06babe2e7f5f6743fd4c50c0a30f5d7b41bbe389799d6d",
-    "size": 382,
-    "copies": [
-     {
-      "driveId": 43,
-      "fileId": "1wEkZw7Eq6ozThBclv_FcinDwWUvPQaNw"
-     },
-     {
-      "driveId": 5,
-      "fileId": "1c1WEm9ilqZVPWbMiMkMh7N2EYIutSAY5"
-     }
-    ]
-   },
-   {
-    "id": 829050150,
-    "name": "bundle.zip",
-    "tag": "ota-1.1.0-ota.202612032107.9624a61",
-    "at": "2026-12-03T22:57:34.313Z",
-    "updated": "2026-12-03T21:07:22Z",
-    "sha256": "64adcc07dadece7ea113ff7301fd2e98fb30b46aea0955e09da7a217255962e1",
-    "size": 46712268,
-    "copies": [
-     {
-      "driveId": 26,
-      "fileId": "1tF9LoP-ttmgeKCpR1Je18NCAODNZhsc0"
-     },
-     {
-      "driveId": 50,
-      "fileId": "1eVdL7ctUCXriAzjbDRPjdO6d0fd66uPN"
      }
     ]
    }
@@ -407,6 +346,44 @@
    }
   ],
   "vimg-masters": [
+   {
+    "id": 858192295,
+    "name": "vimg-masters-48438986601.zip",
+    "tag": "vimg-masters",
+    "at": "2026-12-10T02:00:30.758Z",
+    "updated": "2026-12-10T01:54:24Z",
+    "sha256": "10e8e6c24f1c68961a8ef29e20f789e7a59550cc671d2f9b4f156bb9f4263318",
+    "size": 1556658,
+    "copies": [
+     {
+      "driveId": 24,
+      "fileId": "1clwn2Pc3l8VnDjtUqifp-yvqU4t6phyS"
+     },
+     {
+      "driveId": 22,
+      "fileId": "1IoQYsEVu0LEiDDJvpt8Uoeza_x3WksBn"
+     }
+    ]
+   },
+   {
+    "id": 831049249,
+    "name": "vimg-masters-47259756120.zip",
+    "tag": "vimg-masters",
+    "at": "2026-12-10T02:00:18.186Z",
+    "updated": "2026-12-04T07:42:56Z",
+    "sha256": "ec8f5f4ca585d2a177db3132c8d474e5da58157f5b11cc45694e43b352a5b025",
+    "size": 15512656,
+    "copies": [
+     {
+      "driveId": 24,
+      "fileId": "1gTvktFp4htJYrfkhz4aoL8OsJ7-e9ww_"
+     },
+     {
+      "driveId": 21,
+      "fileId": "1XFN0BvOl3bWLKpUsH_nv6Y_rEQDUbvZ6"
+     }
+    ]
+   },
    {
     "id": 824825104,
     "name": "vimg-masters-47000139198.zip",
@@ -3533,7 +3510,87 @@
      }
     ]
    }
+  ],
+  "ota-1.1.0-ota.202612100038.50a5101": [
+   {
+    "id": 857960855,
+    "name": "manifest.json",
+    "tag": "ota-1.1.0-ota.202612100038.50a5101",
+    "at": "2026-12-10T01:59:32.332Z",
+    "updated": "2026-12-10T00:38:57Z",
+    "sha256": "979b281131ec5278b06d28f23252e719d4c3c7098ff9d555d383542b67db0495",
+    "size": 382,
+    "copies": [
+     {
+      "driveId": 21,
+      "fileId": "1Bl6zRFnAtYmMQ1eSum8sKnhEqEpfidh0"
+     },
+     {
+      "driveId": 22,
+      "fileId": "17SMx4GSY6pQOMQgtKVNx6hl45KxMaLxu"
+     }
+    ]
+   },
+   {
+    "id": 857960856,
+    "name": "bundle.zip",
+    "tag": "ota-1.1.0-ota.202612100038.50a5101",
+    "at": "2026-12-10T01:59:29.226Z",
+    "updated": "2026-12-10T00:38:59Z",
+    "sha256": "5d9e3b309c7db220bb1f66fd4178b078e7f1abe45cf3d1266f077970d8bcdfce",
+    "size": 49414739,
+    "copies": [
+     {
+      "driveId": 18,
+      "fileId": "1FWshn7lstdp1eycpRjNxN4G5j3rxPVDA"
+     },
+     {
+      "driveId": 22,
+      "fileId": "1rJycglCYPMZV65sIQfSCJ0soOaGS3gCv"
+     }
+    ]
+   }
+  ],
+  "ota-1.1.0-ota.202612092327.8121e22": [
+   {
+    "id": 857737068,
+    "name": "manifest.json",
+    "tag": "ota-1.1.0-ota.202612092327.8121e22",
+    "at": "2026-12-10T02:00:03.577Z",
+    "updated": "2026-12-09T23:28:00Z",
+    "sha256": "fddb95bb8d2fde56d9d9f522e50dddb4b5cd98478d472d997e1ec7090a1aad6c",
+    "size": 382,
+    "copies": [
+     {
+      "driveId": 24,
+      "fileId": "1O2NzF1kXAGZs5ZZd0vz6ayKq1IMEgN9J"
+     },
+     {
+      "driveId": 22,
+      "fileId": "1XDtTIf1lSMSLmRrCS7q-35ixKHYLQ9xM"
+     }
+    ]
+   },
+   {
+    "id": 857737070,
+    "name": "bundle.zip",
+    "tag": "ota-1.1.0-ota.202612092327.8121e22",
+    "at": "2026-12-10T01:59:48.076Z",
+    "updated": "2026-12-09T23:28:02Z",
+    "sha256": "f3a8ff60992351734ca1960df76b4a69a66e22c10532cf7186c6d1a33c755dc3",
+    "size": 49413383,
+    "copies": [
+     {
+      "driveId": 21,
+      "fileId": "11CTksczg3maVtPd-FWeUMI-xU1NTblTm"
+     },
+     {
+      "driveId": 25,
+      "fileId": "1VjDP1YEyC5oj5_fmuTqMvpAm0UA6DC81"
+     }
+    ]
+   }
   ]
  },
- "updated": "2026-12-04T04:11:03.888Z"
+ "updated": "2026-12-10T02:00:49.976Z"
 }
