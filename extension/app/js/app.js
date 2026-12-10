@@ -72,35 +72,6 @@
       if (!window.StreakUI) setTimeout(() => toast(`🧊 ${ys.length > 1 ? t('Bạn lỡ học {d} ngày, nhưng Lexkite đã tự động dùng {d} lượt đóng băng để giữ chuỗi 🔥{n} ngày của bạn!', { d: ys.length, n: streak() }) : t('Hôm qua bạn lỡ học – đã tự dùng 1 lượt đóng băng, chuỗi 🔥{n} ngày vẫn được giữ!', { n: streak() })}`, 4500), 1200); // có streak-ui → màn "đã cứu chuỗi" thay toast
     }
   }
-  // 🛟 Cứu chuỗi: lỡ đúng 1 ngày và đã hết lượt đóng băng → Kit hỏi một lần trong ngày.
-  // App (có quảng cáo): xem quảng cáo có thưởng; web: khiên… APP-NOTES §4
-  async function offerRescue() {
-    const g = state.game, days = activeDays(), d = new Date(), today = todayKey(d); d.setDate(d.getDate() - 1);
-    const y = todayKey(d); d.setDate(d.getDate() - 1);
-    if (days.has(y) || g.rescueAsked === today) return;
-    let prev = 0; while (days.has(todayKey(d))) { prev++; d.setDate(d.getDate() - 1); }
-    if (prev < (Core.Streak.firstWeek(days) ? 1 : 2)) return;
-    state.game = await Game.mutate(gs => { gs.rescueAsked = today; });
-    const month = today.slice(0, 7), native = !!(window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform());
-    const freeLeft = state.game.rescueMonth !== month;
-    // video thưởng (nếu có) → khiên miễn phí (web 1 lần/tháng) → bài 5 câu (firstlesson.js)
-    const viaAd = window.Ads ? await Ads.rewarded('streak', 1).catch(() => false) : false;
-    const rp = await App.need('firstlesson').then(() => window.FirstLesson && FirstLesson.canRepair(state.game), () => 0), noShield = !viaAd && !native && !freeLeft;
-    if (noShield && !rp) return;
-    const box = modal(`<div class="center">${window.Kit ? Kit.svg('sad', 84, true) : '🥺'}
-      <h2 style="margin:.4rem 0">${t('Bạn lỡ quên 1 ngày?')}</h2>
-      <p class="muted">${viaAd ? t('Xem 1 video ngắn để khôi phục chuỗi 🔥 {n} ngày!', { n: prev }) : t('Dùng khiên miễn phí (1 lần mỗi tháng) để khôi phục chuỗi 🔥 {n} ngày!', { n: prev })}</p>
-      <div class="row center" style="gap:.6rem;margin-top:1rem;flex-wrap:wrap"><button class="btn primary" id="rsYes">${viaAd ? '▶ ' + t('Xem video để cứu chuỗi') : '🛟 ' + t('Dùng khiên cứu chuỗi')}</button><button class="btn ghost" id="rsNo">${t('Chấp nhận bắt đầu lại')}</button></div></div>`);
-    $('#rsNo', box).onclick = () => closeModal();
-    if (rp) FirstLesson.repairBtn(box, { y, prev, gs: state.game, noShield, close: closeModal, save: async () => { state.game = await Game.mutate(gs => { gs.frozen = { ...(gs.frozen || {}), [y]: 1 }; gs.repairAt = new Date().toISOString(); }); App.updateChrome(); toast(`🎉 ${t('Chuỗi ngày học đã được giải cứu thành công!')}`, 4000); } });
-    ($('#rsYes', box) || {}).onclick = async () => {
-      const ok = viaAd ? await Ads.rewarded('streak').catch(() => false) : true;
-      if (!ok) { toast(t('Chưa xem hết video – chuỗi chưa được khôi phục')); return; }
-      state.game = await Game.mutate(gs => { gs.frozen = { ...(gs.frozen || {}), [y]: 1 }; if (!viaAd && !native) gs.rescueMonth = month; });
-      closeModal(); Sfx.win(); confetti(140); App.updateChrome && App.updateChrome();
-      toast(`🎉 ${t('Chuỗi ngày học đã được giải cứu thành công!')}`, 4000);
-    };
-  }
   function streak() { return Core.Streak.count(activeDays()); }
   // lỡ chuỗi (hôm nay + hôm qua trống, trước đó ≥ 2 ngày) → số ngày cũ, không thì 0 – giáo viên an ủi (TeacherMood)
   function streakLost() { const days = activeDays(), d = new Date(); if (days.has(todayKey(d))) return 0; d.setDate(d.getDate() - 1); if (days.has(todayKey(d))) return 0; let n = 0; d.setDate(d.getDate() - 1); while (days.has(todayKey(d))) { n++; d.setDate(d.getDate() - 1); } return n >= 2 ? n : 0; }
@@ -456,6 +427,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   App.loadScript = src => Promise.all([loadScript(src), loadCss('css/lazy-ui.css')]).then(() => {}); // 1 tệp lười theo nhu cầu (vd. tình huống Play & Speak)
   App.anki = async (tab, opts) => { try { await App.need('anki'); if (!window.AnkiUI) throw new Error('anki'); await AnkiUI.open(tab, opts || {}); } catch (e) { toast(t('Không tải được – thử lại sau')); } };
   const ankiAll = () => ({ cards: Object.values(state.cards), name: t('Sổ từ') });
+  const importData = e => idlep().then(() => App.importData(e)); // bản thật: js/rare-actions.js (gói idlep, BA9)
   App.settingsDeps = { applyTheme, importData, ankiAll, extCta: () => extCta() }; // trang Cài đặt (js/settings.js, tải lười) dùng lại
   const lazyUI = (b, f) => App.need(...b).then(f).catch(() => toast(t('Không tải được – thử lại sau')));
   App.xport = o => lazyUI(['anki', 'xport'], () => Export.open(o));
@@ -1005,17 +977,6 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   App.getApp = root => Store.isExtension ? Promise.resolve(null) : (gaP || (gaP = extCta().then(() => loadScript('js/get-app.js')).catch(() => {}))).then(() => { if (window.LKGetApp) LKGetApp.scan(root || document); return window.LKGetApp || null; });
 
   // ================= SỔ TỪ: trang #/deck ở js/deck-page.js (gói lười 'deckp', tách khỏi khung app) =================
-  async function importData(e) {
-    const f = e.target.files[0]; if (!f) return;
-    try {
-      const data = JSON.parse(await f.text());
-      if (!data.cards) throw new Error();
-      await Cards.save({ ...(await Cards.all()), ...data.cards }); // kho đầy đủ: state.cards chỉ là thẻ của ngôn ngữ đích đang học
-      if (data.stats) { const s = state.stats; for (const [k, v] of Object.entries(data.stats.days || {})) s.days[k] = Math.max(s.days[k] || 0, v); await Store.set('stats', s); }
-      if (data.game && data.game.xp > state.game.xp) await Store.set('game', data.game);
-      await load(); toast(t('Đã nhập {n} thẻ', { n: Object.keys(data.cards).length })); route();
-    } catch (err) { toast(t('File không hợp lệ')); }
-  }
   // ================= TIẾN ĐỘ & HUY HIỆU =================
   // ================= TIẾN ĐỘ: trang #/stats ở js/stats-page.js… APP-NOTES §71
 
@@ -1117,7 +1078,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     }
     if (!Store.isExtension && !(window.VBNative && VBNative.is) && 'serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('/sw.js', { scope: '/app/' }).catch(() => {}); // app ở /app/ (trang / là trang giới thiệu tĩnh) – sw.js gốc… APP-NOTES §81
     later(() => manifest().then(() => Promise.all(BUNDLES.voice.map(f => fetch(f).catch(() => {})))).then(() => App.calm(() => { App.need('voice').catch(() => {}); App.need('klocal').catch(() => {}); })).catch(() => {})); /* giọng Kokoro cho phát âm từ ở mọi trang: SAU lần vẽ đầu… APP-NOTES §82 */
-    App.offerRescue = offerRescue; applyFreeze().then(() => setTimeout(() => offerRescue().catch(() => {}), 1500)).catch(() => {});
+    applyFreeze().then(() => setTimeout(() => idlep().then(() => App.offerRescue()).catch(() => {}), 1500)).catch(() => {}); // cứu chuỗi: js/rare-actions.js (gói idlep, BA9)
     later(() => App.need('install').catch(() => {})); // 📲 mời cài app (chỉ sau khi đã học, js/install-sheet.js)
     later(() => App.need('remind').then(() => Remind.start()).catch(() => {})); // ⏰ nhắc học (js/remind.js, docs/REMINDERS.md)
     // sync+d0 lười: có tài khoản → ngay, khách → rảnh; bấm [data-acct] sớm → chờ
