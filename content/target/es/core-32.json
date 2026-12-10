@@ -35,6 +35,7 @@
     "en": "The driver is not injured after the accident."
    },
    "rank": 1570,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -75,6 +76,7 @@
     "en": "This is a conversation in a private place."
    },
    "rank": 1818,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -116,6 +118,7 @@
     "en": "You must take the medicine after eating."
    },
    "rank": 1838,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -157,6 +160,7 @@
     "en": "She won a prize for her excellent work."
    },
    "rank": 2002,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -198,6 +202,7 @@
     "en": "The thief took the money from the store."
    },
    "rank": 2022,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -239,6 +244,7 @@
     "en": "The boy thought he saw a ghost in his room."
    },
    "rank": 1852,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -279,6 +285,8 @@
     "en": "She lives in the third house on the street."
    },
    "rank": 2010,
+   "exForm": "tercera",
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -292,8 +300,7 @@
     ],
     "fixed": "gemini-3.8-flash",
     "ipaEs": "teɾˈseɾa"
-   },
-   "exForm": "tercera"
+   }
   },
   {
    "word": "modelo",
@@ -323,6 +330,7 @@
     "en": "This model is very popular."
    },
    "rank": 2034,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -363,6 +371,8 @@
     "en": "The surface is smooth."
    },
    "rank": 2107,
+   "exForm": "lisa",
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -375,8 +385,7 @@
      5
     ],
     "ipaEs": "ˈlisa"
-   },
-   "exForm": "lisa"
+   }
   },
   {
    "word": "criminal",
@@ -406,6 +415,7 @@
     "en": "The criminal was arrested."
    },
    "rank": 2118,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -445,6 +455,7 @@
     "en": "They managed to survive the accident."
    },
    "rank": 2134,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -487,6 +498,7 @@
     "en": "I am taking a Spanish course."
    },
    "rank": 2186,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -528,6 +540,7 @@
     "en": "The water in the lake is very cold."
    },
    "rank": 2191,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -545,7 +558,7 @@
    "word": "efectivo",
    "pos": "n",
    "gender": "m",
-   "plural": "efectivos",
+   "unc": true,
    "ipa": "efekˈtiβo",
    "gl": {
     "vi": "tiền mặt",
@@ -569,6 +582,7 @@
     "en": "I am going to pay in cash."
    },
    "rank": 2203,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -610,6 +624,7 @@
     "en": "Many people went to the funeral."
    },
    "rank": 2210,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -649,6 +664,7 @@
     "en": "Put that box aside, please."
    },
    "rank": 2235,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -690,6 +706,7 @@
     "en": "I have a lot of homework for tomorrow."
    },
    "rank": 2242,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -729,6 +746,7 @@
     "en": "The glass is empty."
    },
    "rank": 2247,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -770,6 +788,7 @@
     "en": "We found a good solution to the problem."
    },
    "rank": 2255,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -811,6 +830,7 @@
     "en": "Juan is looking for a new job."
    },
    "rank": 2337,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -851,6 +871,7 @@
     "en": "The dog is angry today."
    },
    "rank": 2345,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -892,6 +913,7 @@
     "en": "I like the rhythm of this song."
    },
    "rank": 2373,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -933,6 +955,7 @@
     "en": "Open the book to page ten."
    },
    "rank": 2381,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -974,6 +997,7 @@
     "en": "A package arrived for you today."
    },
    "rank": 2389,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1014,6 +1038,7 @@
    },
    "exForm": "rara",
    "rank": 2325,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1056,6 +1081,7 @@
     "en": "I live in a very quiet neighborhood."
    },
    "rank": 2329,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1099,6 +1125,7 @@
     "en": "The soldier survived the battle."
    },
    "rank": 2393,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1140,6 +1167,7 @@
     "en": "She has a very pretty smile."
    },
    "rank": 2479,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1181,6 +1209,7 @@
    },
    "exForm": "sorprende",
    "rank": 2512,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1222,6 +1251,7 @@
     "en": "It is a miracle that you are okay."
    },
    "rank": 2514,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1264,6 +1294,7 @@
     "en": "The boss is in his office."
    },
    "rank": 2520,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1306,6 +1337,7 @@
     "en": "I want a glass of water, please."
    },
    "rank": 2522,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1347,6 +1379,7 @@
     "en": "The dog has a metal chain."
    },
    "rank": 2531,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1387,6 +1420,7 @@
     "en": "I am going to put the clothes in the suitcase."
    },
    "rank": 2534,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1426,6 +1460,7 @@
     "en": "Smoking is not allowed here."
    },
    "rank": 2539,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1467,6 +1502,7 @@
     "en": "The doctor gave me a treatment for the cough."
    },
    "rank": 2546,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1507,6 +1543,7 @@
     "en": "I lived in another city the previous year."
    },
    "rank": 2549,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1548,6 +1585,7 @@
     "en": "We ate a cheese pizza last night."
    },
    "rank": 2551,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1589,6 +1627,7 @@
    },
    "exForm": "aleja",
    "rank": 2559,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1628,6 +1667,7 @@
     "en": "I bought a used car in good condition."
    },
    "rank": 2565,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1645,7 +1685,7 @@
    "word": "educación",
    "pos": "n",
    "gender": "f",
-   "plural": "educaciones",
+   "unc": true,
    "ipa": "eðukaˈsjon",
    "gl": {
     "vi": "giáo dục",
@@ -1669,6 +1709,7 @@
     "en": "Education is important for everyone."
    },
    "rank": 2537,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1709,6 +1750,7 @@
     "en": "It is important to breathe fresh air."
    },
    "rank": 2573,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1750,6 +1792,7 @@
     "en": "The clothes are inside the closet."
    },
    "rank": 2595,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1789,6 +1832,7 @@
     "en": "Certainly, you are right."
    },
    "rank": 2598,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1828,6 +1872,7 @@
     "en": "That smell is disgusting."
    },
    "rank": 2607,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1867,6 +1912,7 @@
     "en": "He carries the keys with him."
    },
    "rank": 2610,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1909,6 +1955,7 @@
     "en": "The bus driver is friendly."
    },
    "rank": 2613,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1948,6 +1995,7 @@
     "en": "Basically, that is the main idea."
    },
    "rank": 2583,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1966,7 +2014,7 @@
    "word": "arena",
    "pos": "n",
    "gender": "f",
-   "plural": "arenas",
+   "unc": true,
    "ipa": "aˈɾena",
    "gl": {
     "vi": "cát",
@@ -1990,6 +2038,7 @@
     "en": "The children play in the beach sand."
    },
    "rank": 2615,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2031,6 +2080,7 @@
     "en": "I look at myself in the mirror before leaving."
    },
    "rank": 2621,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2072,6 +2122,7 @@
     "en": "It is a big coincidence meeting you here."
    },
    "rank": 2627,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2114,6 +2165,7 @@
     "en": "This is a special occasion to celebrate."
    },
    "rank": 2637,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2153,6 +2205,7 @@
     "en": "I am going to check my email."
    },
    "rank": 2639,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2194,6 +2247,7 @@
     "en": "Last night I had a bad nightmare."
    },
    "rank": 2647,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2234,6 +2288,7 @@
     "en": "The dog can jump very high."
    },
    "rank": 2649,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2275,6 +2330,7 @@
     "en": "I have a clear conscience."
    },
    "rank": 2645,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2318,6 +2374,7 @@
     "en": "The divorce was a long process for the family."
    },
    "rank": 2656,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2335,7 +2392,7 @@
    "word": "miel",
    "pos": "n",
    "gender": "f",
-   "plural": "mieles",
+   "unc": true,
    "ipa": "ˈmjel",
    "gl": {
     "vi": "mật ong",
@@ -2359,6 +2416,7 @@
     "en": "I like to put honey in my hot tea."
    },
    "rank": 2667,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2398,6 +2456,7 @@
     "en": "That book has a very distinctive style."
    },
    "rank": 2675,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2439,6 +2498,7 @@
     "en": "Knowing English is a big advantage at work."
    },
    "rank": 2678,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2481,6 +2541,7 @@
     "en": "The children swim in the pool every day."
    },
    "rank": 2680,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2523,6 +2584,7 @@
     "en": "I bought a fashion magazine at the store."
    },
    "rank": 2686,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2564,6 +2626,7 @@
     "en": "Which channel is going to show the soccer game?"
    },
    "rank": 2691,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2605,6 +2668,7 @@
     "en": "It is very hot in the desert during the day."
    },
    "rank": 2702,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2646,6 +2710,7 @@
     "en": "We need a strong rope to tie the boxes."
    },
    "rank": 2704,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2686,6 +2751,7 @@
     "en": "They come to eat at this restaurant very often."
    },
    "rank": 2707,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2727,6 +2793,7 @@
     "en": "The governor gave an important speech today."
    },
    "rank": 2712,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2768,6 +2835,7 @@
     "en": "I am very curious to know what is in the box."
    },
    "rank": 2720,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2810,6 +2878,7 @@
     "en": "The goldfish is swimming in the fishbowl."
    },
    "rank": 2724,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2851,6 +2920,7 @@
     "en": "That tower is the tallest building in the city."
    },
    "rank": 2727,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2892,6 +2962,7 @@
     "en": "This route is very fast to get to downtown."
    },
    "rank": 2736,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2931,6 +3002,8 @@
     "en": "Can you pour me some water?"
    },
    "rank": 2751,
+   "exForm": "sirves",
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2942,8 +3015,7 @@
      5,
      5
     ]
-   },
-   "exForm": "sirves"
+   }
   },
   {
    "word": "alarma",
@@ -2973,6 +3045,7 @@
     "en": "The house alarm goes off when someone comes in."
    },
    "rank": 2753,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -3014,6 +3087,7 @@
     "en": "They put a notice on the office door."
    },
    "rank": 2756,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -3053,6 +3127,7 @@
     "en": "My brother is angry with me."
    },
    "rank": 2777,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -3094,6 +3169,7 @@
     "en": "The maximum allowed weight is twenty kilos."
    },
    "rank": 2788,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -3135,6 +3211,7 @@
     "en": "The firefighters put out the fire quickly."
    },
    "rank": 2796,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -3177,6 +3254,7 @@
     "en": "Meeting him on the street was a big coincidence."
    },
    "rank": 2801,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -3219,6 +3297,7 @@
     "en": "There is a cross on the top of the mountain."
    },
    "rank": 2804,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -3258,6 +3337,7 @@
     "en": "This armchair is very comfortable for reading."
    },
    "rank": 2807,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -3299,6 +3379,7 @@
     "en": "We sat on the sofa to watch a movie."
    },
    "rank": 2809,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -3340,6 +3421,7 @@
     "en": "I put the computer on the desk."
    },
    "rank": 2817,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -3379,6 +3461,7 @@
     "en": "We saw a giant tree in the park."
    },
    "rank": 2820,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -3420,6 +3503,7 @@
     "en": "She has a very positive attitude."
    },
    "rank": 2829,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -3459,6 +3543,7 @@
     "en": "This is a very large shopping center."
    },
    "rank": 2843,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -3500,6 +3585,7 @@
     "en": "The tribe lives near the river."
    },
    "rank": 2845,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -3541,6 +3627,7 @@
     "en": "The senator spoke at the meeting."
    },
    "rank": 2864,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -3583,6 +3670,7 @@
     "en": "My brother is the tennis champion."
    },
    "rank": 2866,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -3624,6 +3712,7 @@
     "en": "A huge beast appears in the story."
    },
    "rank": 2874,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -3665,6 +3754,7 @@
     "en": "Yesterday I watched the first episode of the series."
    },
    "rank": 2877,
+   "cefr": "B1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [

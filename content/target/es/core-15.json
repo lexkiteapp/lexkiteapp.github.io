@@ -35,6 +35,7 @@
     "en": "I don't want to eat now."
    },
    "rank": 3,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -74,6 +75,7 @@
     "en": "My house is here."
    },
    "rank": 33,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -113,6 +115,7 @@
     "en": "You are my friend."
    },
    "rank": 56,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -152,6 +155,7 @@
     "en": "I spoke to them on the phone yesterday."
    },
    "rank": 168,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -191,6 +195,7 @@
     "en": "I am sure about this answer."
    },
    "rank": 180,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -230,6 +235,7 @@
     "en": "Today it is less cold than yesterday."
    },
    "rank": 190,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -271,6 +277,7 @@
     "en": "My dad works downtown."
    },
    "rank": 198,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -310,6 +317,7 @@
     "en": "There is still time left."
    },
    "rank": 223,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -349,6 +357,7 @@
     "en": "He is a serious man."
    },
    "rank": 239,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -390,6 +399,7 @@
     "en": "The girl is tall."
    },
    "rank": 259,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -429,6 +439,7 @@
     "en": "I listen to music while I study."
    },
    "rank": 284,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -471,6 +482,7 @@
     "en": "The boy plays in the park."
    },
    "rank": 293,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -510,6 +522,7 @@
     "en": "Maybe I will go to the movies tonight."
    },
    "rank": 303,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -549,6 +562,7 @@
     "en": "Which is your favorite book?"
    },
    "rank": 312,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -590,6 +604,7 @@
     "en": "Open the door, please."
    },
    "rank": 321,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -630,6 +645,7 @@
    },
    "exForm": "significa",
    "rank": 325,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -648,7 +664,7 @@
    "word": "suerte",
    "pos": "n",
    "gender": "f",
-   "plural": "suertes",
+   "unc": true,
    "ipa": "ˈsweɾte",
    "gl": {
     "vi": "may mắn",
@@ -672,6 +688,7 @@
     "en": "Good luck on your exam!"
    },
    "rank": 335,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -712,6 +729,7 @@
    },
    "exForm": "gusta",
    "rank": 341,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -754,6 +772,7 @@
     "en": "Death is part of life."
    },
    "rank": 346,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -796,6 +815,7 @@
    },
    "exForm": "horas",
    "rank": 361,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -839,6 +859,7 @@
    },
    "exForm": "ojos",
    "rank": 370,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -879,6 +900,7 @@
    },
    "exForm": "ninguna",
    "rank": 376,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -918,6 +940,7 @@
     "en": "The dog sleeps under the table."
    },
    "rank": 380,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -958,6 +981,7 @@
    },
    "exForm": "misma",
    "rank": 389,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1000,6 +1024,7 @@
     "en": "Write a period at the end of the sentence."
    },
    "rank": 393,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1040,6 +1065,7 @@
    },
    "exForm": "necesita",
    "rank": 399,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1079,6 +1105,7 @@
     "en": "Do you have any of these books?"
    },
    "rank": 402,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1120,6 +1147,7 @@
    },
    "exForm": "primer",
    "rank": 407,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1161,6 +1189,7 @@
     "en": "The plant needs water and good soil."
    },
    "rank": 421,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1201,6 +1230,7 @@
     "en": "We bought fruits and figs at the market."
    },
    "rank": 436,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1242,6 +1272,7 @@
     "en": "The end of the movie was very sad."
    },
    "rank": 445,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1281,6 +1312,7 @@
     "en": "It is possible to arrive on time if we leave now."
    },
    "rank": 455,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1320,6 +1352,7 @@
     "en": "That is exactly what I want."
    },
    "rank": 460,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1359,6 +1392,7 @@
     "en": "I don't want to talk about it now."
    },
    "rank": 469,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1401,6 +1435,7 @@
     "en": "Mexican food is delicious."
    },
    "rank": 483,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1440,6 +1475,7 @@
     "en": "This Spanish exam is very easy."
    },
    "rank": 487,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1481,6 +1517,7 @@
     "en": "My room has a big bed."
    },
    "rank": 496,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1520,6 +1557,7 @@
     "en": "I'm not hungry and I'm not thirsty either."
    },
    "rank": 504,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1559,6 +1597,7 @@
     "en": "My brother is very tall."
    },
    "rank": 525,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1600,6 +1639,7 @@
     "en": "I like sleeping in a comfortable bed."
    },
    "rank": 540,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1641,6 +1681,7 @@
     "en": "I have a good memory of that trip."
    },
    "rank": 547,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1682,6 +1723,7 @@
     "en": "Please turn on the light in the room."
    },
    "rank": 551,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1721,6 +1763,7 @@
     "en": "I want to get a good job this year."
    },
    "rank": 560,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1761,6 +1804,7 @@
     "en": "The fish is still alive."
    },
    "rank": 571,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1803,6 +1847,7 @@
     "en": "Take a step forward, please."
    },
    "rank": 575,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1844,6 +1889,7 @@
     "en": "My country is very large and beautiful."
    },
    "rank": 583,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1884,6 +1930,7 @@
     "en": "The dog is lost in the park."
    },
    "rank": 591,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1923,6 +1970,7 @@
     "en": "I want to bring food to the party."
    },
    "rank": 602,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1962,6 +2010,7 @@
     "en": "You can put the books on the table."
    },
    "rank": 606,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2001,6 +2050,7 @@
     "en": "The bread is very hard today."
    },
    "rank": 618,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2042,6 +2092,7 @@
     "en": "My room is very big and bright."
    },
    "rank": 628,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2083,6 +2134,7 @@
     "en": "I have an important call."
    },
    "rank": 644,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2100,7 +2152,7 @@
    "word": "ropa",
    "pos": "n",
    "gender": "f",
-   "plural": "ropas",
+   "unc": true,
    "ipa": "ˈropa",
    "gl": {
     "vi": "quần áo",
@@ -2124,6 +2176,7 @@
     "en": "I am going to buy new clothes."
    },
    "rank": 652,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2166,6 +2219,7 @@
    },
    "exForm": "palabras",
    "rank": 656,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2208,6 +2262,7 @@
     "en": "There is an easy way to do this."
    },
    "rank": 669,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2247,6 +2302,7 @@
     "en": "The rest of the students arrived early."
    },
    "rank": 672,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2289,6 +2345,7 @@
     "en": "The police caught the murderer."
    },
    "rank": 676,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2330,6 +2387,7 @@
     "en": "She has a wound on her forehead."
    },
    "rank": 680,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2371,6 +2429,7 @@
     "en": "I want to change my phone number."
    },
    "rank": 699,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2412,6 +2471,7 @@
     "en": "Don't tell anyone the secret."
    },
    "rank": 714,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -2451,6 +2511,7 @@
     "en": "It is a personal opinion."
    },
    "rank": 778,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2491,6 +2552,7 @@
    },
    "exForm": "recuerda",
    "rank": 782,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2533,6 +2595,7 @@
     "en": "I work in a large company."
    },
    "rank": 790,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -2574,6 +2637,7 @@
     "en": "Dinner is ready."
    },
    "rank": 797,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [

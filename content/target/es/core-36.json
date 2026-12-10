@@ -37,6 +37,7 @@
     "en": "The hotel hall is decorated with flowers."
    },
    "rank": 2163,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -78,6 +79,7 @@
     "en": "The store has a big clothing sale."
    },
    "rank": 2416,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -120,6 +122,7 @@
     "en": "The table is made of wood."
    },
    "rank": 2543,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -159,6 +162,7 @@
     "en": "I have to keep my promise."
    },
    "rank": 2555,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -200,6 +204,7 @@
     "en": "I'm going to the police station to report the robbery."
    },
    "rank": 3381,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
