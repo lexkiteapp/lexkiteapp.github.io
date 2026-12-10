@@ -28,13 +28,13 @@ expect('bản thật xanh', run(INV, TGT), true);
 { const i = clone(INV); for (const p of i.points) p.lessons = p.lessons.filter(l => l !== 'idioms-style'); const t = clone(TGT);
   for (const p of i.points) if (p.level === 'B2' && !p.lessons.length && !t['Ngữ pháp – bài B2'].points.includes(p.id)) t['Ngữ pháp – bài B2'].points.push(p.id);
   expect('bài không có điểm', run(i, t), false, /bài idioms-style: chưa gắn điểm/); }
-{ const k = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map(l => `Ngữ pháp – bài ${l}`).find(k => TGT[k]?.points?.length), q = TGT[k].points[0], t = clone(TGT); // điểm đầu hàng chờ của cấp thấp nhất còn điểm chờ (A1 đã hết từ lô 3) – không gắn cứng id đã dạy
-  t[k].points = t[k].points.filter(id => id !== q); expect('điểm chưa dạy không vào hàng chờ', run(INV, t), false, new RegExp(`thiếu điểm chưa dạy "${q}"`)); }
+{ const i = clone(INV); pt(i, 'cleft-intro').lessons = pt(i, 'cleft-intro').lessons.filter(l => l !== 'cleft-sentences-b2'); // hàng chờ đã hết từ lô 4: gỡ bài B2 duy nhất khỏi điểm → điểm phải đòi vào hàng chờ
+  expect('điểm chưa dạy không vào hàng chờ', run(i, TGT), false, /thiếu điểm chưa dạy "cleft-intro"/); }
 { const i = clone(INV); pt(i, 'be-present').lessons = pt(i, 'be-present').lessons.filter(l => l !== 'be-am-is-are'); expect('gỡ bài A1 khỏi điểm → điểm phải về hàng chờ', run(i, TGT), false, /thiếu điểm chưa dạy "be-present"/); }
 { const t = clone(TGT); t['Ngữ pháp – bài B1'].points.push('present-perfect-unfinished'); expect('hàng chờ chứa điểm đã dạy', run(INV, t), false, /đã có bài cùng cấp/); }
 { const t = clone(TGT); t['Ngữ pháp – bài C2'].points.push('khong-co-diem'); expect('hàng chờ chứa điểm lạ', run(INV, t), false, /không có trong kho/); }
 { const t = clone(TGT); t['Ngữ pháp – bài C1'].have = 99; expect('have lệch số bài thật', run(INV, t), false, /have = 99 nhưng thực có/); }
-{ const t = clone(TGT); delete t['Ngữ pháp – bài C2']; expect('thiếu hàng chờ cả cấp', run(INV, t), false, /thiếu hàng chờ "Ngữ pháp – bài C2"/); }
+{ const t = clone(TGT), i = clone(INV); delete t['Ngữ pháp – bài C2']; pt(i, 'genre-grammar').lessons = pt(i, 'genre-grammar').lessons.filter(l => l !== 'precision-genre-c2'); expect('thiếu hàng chờ cả cấp', run(i, t), false, /thiếu hàng chờ "Ngữ pháp – bài C2"/); }
 { const i = clone(INV); i.points.push(clone(i.points[0])); expect('id trùng', run(i, TGT), false, /id trùng/); }
 { const i = clone(INV); i.points[0].example = 'Tôi là Lan.'; expect('ví dụ không phải tiếng Anh', run(i, TGT), false, /ví dụ phải là tiếng Anh/); }
 { const i = clone(INV); i.points[1].can_do_en = i.points[0].can_do_en; expect('can_do_en trùng', run(i, TGT), false, /trùng can_do_en/); }
