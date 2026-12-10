@@ -1,6 +1,7 @@
 {
  "note": "Mọi file có chỗ đọc to (UI.tts/UI.speak/UI.sayBtn, data-saysent/data-speak-text, giáo viên .say, speechSynthesis trực tiếp) → nhóm Kokoro dựng sẵn (scripts/sentence-audio/corpus.mjs, đo ở scripts/audio/coverage.mjs) và/hoặc lý do 'dynamic' (chữ chỉ có lúc chạy → engine đọc động). File mới có chỗ đọc mà chưa khai ở đây → npm test đỏ (scripts/test/tts-sites.mjs). docs/WORD-AUDIO.md § Chỗ gọi.",
  "sites": {
+  "web/cpack/turbo/turbo.js": { "groups": ["words-uk", "words-us"] },
   "web/js/ui.js": { "engine": "UI.tts/UI.speak + nút data-saysent (đường đọc chung, ưu tiên Kokoro)" },
   "web/js/audio.js": { "engine": "LKAudio: phát file, mở khóa âm thanh iOS bằng câu rỗng" },
   "web/cpack/teach/lines/lines.js": { "groups": [], "dynamic": "câu giáo viên theo ngữ cảnh (D10, docs/plans/dispatch-queue.md): 60 câu viết bằng ngôn ngữ giao diện, chỉ đọc khi người học bấm 🔊 qua UI.tts giọng Kokoro đúng nhân vật (Chars.voice) và CHỈ ở tiếng Anh; chưa dựng sẵn file Kokoro cho 60 câu (cần lượt render CI riêng + thêm vào corpus.mjs), chưa có file thì engine đọc động; ngôn ngữ khác ẩn nút" },

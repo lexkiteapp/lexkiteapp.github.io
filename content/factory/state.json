@@ -79,8 +79,8 @@
   "mcq:conditionals-0-1#1": 2,
   "mcq:present-perfect#1": 2,
   "mcq:hedging#1": 2,
-  "mcq:as-if-unreal-past#2": 1,
-  "mcq:future-continuous-perfect#2": 1,
+  "mcq:as-if-unreal-past#2": 2,
+  "mcq:future-continuous-perfect#2": 2,
   "mcq:reporting-stance-c1#0": 3,
   "mcq:future-in-past#1": 3,
   "mcq:have-got-there-is#1": 3,
@@ -142,13 +142,24 @@
   "mcq:a-an-plurals#0": 2,
   "mcq:abstract-articles-c1#0": 1,
   "mcq:paraphrase-ielts#1": 1,
-  "mcq:past-perfect#1": 1,
+  "mcq:past-perfect#1": 2,
   "mcq:modal-aspect-c2#1": 1,
   "mcq:modals-ability-permission#1": 1,
-  "mcq:nominal-style-c2#1": 1,
+  "mcq:nominal-style-c2#1": 2,
   "mcq:imperatives-suggestions#1": 1,
   "mcq:inversion-range-c2#1": 1,
-  "mcq:sentence-types#1": 1
+  "mcq:sentence-types#1": 1,
+  "mcq:past-perfect#2": 1,
+  "mcq:preference-advice#2": 1,
+  "mcq:articles#2": 1,
+  "mcq:modals-ability-permission#2": 1,
+  "mcq:subjunctive-formal-c2#2": 1,
+  "mcq:future-in-past#2": 1,
+  "mcq:imperatives-lets-a1#2": 1,
+  "mcq:passive-reporting-causative#2": 1,
+  "mcq:pronouns-a1#2": 1,
+  "mcq:nouns#1": 1,
+  "mcq:abstract-articles-c1#1": 1
  },
  "done": {
   "functions:greeting-hello": 1,
@@ -229,6 +240,12 @@
    "at": "2026-12-09",
    "accepted": {
     "grammar/mcq": 7
+   }
+  },
+  {
+   "at": "2026-12-10",
+   "accepted": {
+    "grammar/mcq": 0
    }
   }
  ]
