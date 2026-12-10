@@ -309,6 +309,7 @@ node scripts/test/landing-v3.mjs
 node scripts/test/landing-fonts.mjs
 node scripts/test/sw-cache-fixed.mjs
 node scripts/test/sw-storage.mjs
+node scripts/test/sw-session.mjs
 node scripts/test/api-nocache.mjs
 node scripts/test/get-app.mjs
 node scripts/test/install-links.mjs
