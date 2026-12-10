@@ -3,7 +3,7 @@
 // Câu (> 3 chữ): đọc trọn câu ở tốc độ 1,0 → 0,92 → 1,08. Từ/cụm ≤ 3 chữ: các phương án từ đơn (scripts/word-audio/kokoro.mjs METHODS,
 // bản cut_* được scripts/word-audio/asr_lib.py cắt). Bản thử → .sa/cand/*.wav; scripts/sentence-asr.py --cands nghe lại, chọn bản đầu tiên đạt.
 import fs from 'node:fs'; import { createRequire } from 'node:module';
-import { loadKokoro, METHODS } from '../word-audio/kokoro.mjs'; import { isShort } from './lib.mjs';
+import { loadKokoro, METHODS } from '../word-audio/kokoro.mjs'; import { isShort } from './lib.mjs'; import { spoken, squeeze } from './speech.mjs';
 import { espeakOf } from '../word-audio/ipa.mjs'; import { loadAllPlus } from '../lexicon/lib.mjs';
 const [inF = '.sa/fail.json', outF = '.sa/cands.json'] = process.argv.slice(2), CAND = '.sa/cand';
 const rows = fs.existsSync(inF) ? JSON.parse(fs.readFileSync(inF, 'utf8')) : [];
@@ -19,8 +19,8 @@ if (rows.length) {
   for (const r of rows) {
     if (Date.now() > DEADLINE) break; // hết giờ: câu chưa render → không có kết quả cuối → lượt sau làm lại
     const ph = isShort(r.text) ? phOf(r.text, r.voice) : '';
-    const cands = [], meth = isShort(r.text) ? [...Object.entries(METHODS).map(([m, f]) => [m, () => f(k, r.text, r.voice, null)]), ...(ph ? PH_METHODS.map(m => [`${m}_ipa`, () => METHODS[m](k, r.text, r.voice, ph)]) : [])]
-      : Object.entries(SPEEDS).map(([m, sp]) => [m, async () => (await k.tts.generate(r.text, { voice: r.voice, speed: sp })).audio]);
+    const cands = [], meth = isShort(r.text) ? [...Object.entries(METHODS).map(([m, f]) => [m, () => f(k, spoken(r.text), r.voice, null)]), ...(ph ? PH_METHODS.map(m => [`${m}_ipa`, () => METHODS[m](k, spoken(r.text), r.voice, ph)]) : [])]
+      : Object.entries(SPEEDS).map(([m, sp]) => [m, async () => squeeze((await k.tts.generate(spoken(r.text), { voice: r.voice, speed: sp })).audio)]);
     for (const [m, f] of meth) {
       try { const pcm = await f(); if (!pcm || !pcm.length) continue; const fn = `${CAND}/${r.key}.${m}.wav`; k.wav(fn, pcm); cands.push({ m, f: fn }); }
       catch (e) { console.error(`${r.key} ${m}: ${e.message}`); }
