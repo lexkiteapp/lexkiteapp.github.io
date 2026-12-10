@@ -167,6 +167,11 @@
    "via": "dist/lexicon.json",
    "job": "vocab-img-scene"
   },
+  "scripts/vocab-img/muse.mjs": {
+   "what": "nạp ảnh Muse theo nghĩa",
+   "via": "dist/lexicon.json",
+   "job": "vocab-img-muse"
+  },
   "scripts/vocab-img/scene-gen.mjs": {
    "what": "vẽ ảnh nghĩa",
    "via": "dist/lexicon.json",

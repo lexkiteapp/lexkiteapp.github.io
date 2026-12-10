@@ -64,9 +64,6 @@ Cấp độ do người soạn; `content/wordlists/cefr-oxford.json` chỉ có c
 - **MỘT khuôn AI cho mọi nghĩa (chủ 24/10, GrabCast 115k/ngày)**: vật/hành động → tranh s1, trừu tượng → cảnh câu ví dụ, hư từ → ô khái niệm SVG. Cùng bảng màu, nét, ánh sáng, khung (chủ thể giữa, lề ~10 % – cổng `framing` trong local_judge.py), nền kem hoặc trong suốt, không chữ; cổng phong cách = khoảng cách CLIP tới tâm ảnh đã duyệt (`style_min`). Icon Noto (263) + ảnh Wikimedia (92) chỉ là DỰ PHÒNG TẠM: ảnh AI của nghĩa đó qua cổng → thay ngay, gỡ dự phòng khỏi nghĩa (trang ghi công chỉ giữ thứ còn hiện). Mở rộng vẫn giữ BẬT DẦN 10 % (`vocab_img_pct`).
 - **Cổng chất lượng như cũ**: không bao giờ đăng ảnh chưa chấm; kiểm mẫu tuần 5 % (`spot.mjs`, tác tử Sonnet rẻ, thứ Hai); lô sai > 2 % → gỡ cả lô. `fill` bị chặn ở bước plan + job `paused` tới khi chủ duyệt tờ ảnh pilot.
 
-## Nạp ảnh tự tạo (Muse)
-Tên tệp `<từ>__<loại>.png` (vuông, ≥ 384 px). `bash scripts/vocab-img/muse-upload.sh "<thư mục>"` đẩy vào release nháp `vimg-muse-inbox` rồi chạy `vocab-img-muse.yml` (cổng ảnh cảnh của lượt fill, `src.by = Muse`). Ảnh trượt: `content/lexicon/vimg-muse.json` + `tao-lai.txt` (artifact); thay tệp cùng tên rồi chạy lại.
-
 ## Quy tắc tích hợp hình (mọi bề mặt – kiểm trước khi mở rộng)
 - **Một vai + một cỡ mỗi bề mặt** (`VImg.SIZE`): thẻ học `card` 120 · mặt sau ôn `back` 128 · phản hồi câu đố `quiz` 64 · tra từ `dict` 160 · trang /words/ `words` 256 (tab mới add-on giữ 144). Hộp vuông cố định, bo góc `--radius-sm`, cùng vị trí so với từ.
 - **Đúng nghĩa**: khoá `từ#loại` (sense id) – không bao giờ hiện ảnh của nghĩa/loại từ khác. Ảnh cảnh (`s` trong chỉ mục) luôn kèm câu ví dụ dưới ảnh (trang từ điển `capt:false`: câu ở khối Ví dụ của cột nội dung; ảnh ẩn/lỗi → câu chú thích ẩn theo); bề mặt không có câu → không hộp.

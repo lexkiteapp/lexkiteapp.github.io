@@ -1,4 +1,4 @@
-# NẠP ảnh tự tạo (Muse) cho nghĩa chưa có ảnh (docs/LEXICON.md § Nạp ảnh tự tạo). Ảnh nằm ở release NHÁP 'vimg-muse-inbox' (scripts/vocab-img/muse-upload.sh).
+# NẠP ảnh tự tạo (Muse) cho nghĩa chưa có ảnh (docs/VOCAB-IMG-STYLE.md § Nạp ảnh tự tạo). Ảnh nằm ở release NHÁP 'vimg-muse-inbox' (scripts/vocab-img/muse-upload.sh).
 # Cùng cổng ảnh cảnh của lượt fill (vocab-img-scene.yml): local_judge.py → scene_final.py → scene-publish.mjs; không ngưỡng riêng, không vẽ.
 name: Ảnh từ vựng (nạp ảnh Muse)
 on:
@@ -32,8 +32,8 @@ jobs:
         with: { python-version: '3.12', cache: pip, cache-dependency-path: .github/workflows/vocab-img-muse.yml }
       - uses: actions/cache@v4
         with: { path: '~/.cache/huggingface', key: vimg-judge-models-v1 }
-      - uses: ./.github/actions/apt
-        with: { packages: tesseract-ocr librsvg2-bin fonts-dejavu-core }
+      - run: bash scripts/ci/apt-install.sh tesseract-ocr librsvg2-bin fonts-dejavu-core
+        timeout-minutes: 15
       - name: Cài giám khảo cục bộ (CPU)
         timeout-minutes: 12
         run: |
