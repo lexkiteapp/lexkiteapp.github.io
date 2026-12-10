@@ -8,7 +8,7 @@ const CACHE = 'lexkite-0'; // CỐ ĐỊNH – đừng bump tay: build (scripts/
 const APP = '/app/';
 const LEGACY = new URL(self.registration.scope).pathname === '/';
 // Chỉ phần lõi (các file trong app/index.html) – phần nặng tải khi cần từ CDN và được lưu lại lúc dùng
-const SHELL = ['/app/', '/css/style.css', '/js/heal.js', '/js/ads.js', '/js/kit.js', '/js/characters.js', '/js/teacher-slot.js', '/js/audio.js', '/js/i18n.js', '/js/data.js', '/js/target.js', '/js/core.js', '/js/dictionary.js', '/js/game.js', '/js/ui.js', '/js/exit-guard.js', '/js/app.js', '/js/study.js', '/js/path.js', '/js/plan.js', '/js/hubs.js', '/js/phrases.js', '/js/i18n/en.js', '/manifest.webmanifest', '/icons/icon.svg', '/icons/icon-192.png'];
+const SHELL = ['/app/', '/css/style.css', '/js/heal.js', '/js/ads.js', '/js/kit.js', '/js/characters.js', '/js/teacher-slot.js', '/js/audio.js', '/js/i18n.js', '/js/data.js', '/js/target.js', '/js/core.js', '/js/dictionary.js', '/js/game.js', '/js/ui.js', '/js/exit-guard.js', '/js/app.js', '/js/study.js', '/js/path.js', '/js/plan.js', '/js/hubs.js', '/js/phrases.js', '/manifest.webmanifest', '/icons/icon.svg', '/icons/icon-192.png'];
 const KEEP = k => k === CACHE || k === 'lk-meta' || k === AUDIO || k === VIMG || k === OFFLINE; // dữ liệu người dùng & cache dùng chung – không bao giờ xóa khi dọn
 
 self.addEventListener('install', e => {
@@ -53,7 +53,10 @@ const vimgFetch = e => caches.open(VIMG).then(c => c.match(e.request).catch(() =
 // Trước: không trần – mọi file từng mở nằm lại tới lần đổi phiên bản (đo 7 ngày học: scripts/test/storage-audit.mjs, docs/PERF-SCROLL.md › Lưu trữ).
 // Đổi phiên bản → activate xóa cả cache cũ (KEEP chỉ giữ CACHE hiện hành + dữ liệu người dùng). Test: scripts/test/sw-storage.mjs
 const RT_MAX = 400, SHELL_SET = new Set(SHELL.map(u => new URL(u, location.origin).href));
-const trimRt = cap(CACHE, RT_MAX, k => SHELL_SET.has(k.url));
+// Từ điển giao diện (js/i18n/<ngôn ngữ>.js): KHÔNG nằm trong SHELL (người dùng vi không bao giờ tải – trước đây en.js 28 KB gz cài sẵn cho mọi máy, D12-2);
+// i18n.js tự nạp lại khi SW vừa nắm trang lần đầu → vào cache runtime và GHIM ở đây (không bị LRU đẩy ra) → giao diện ≠ vi mở offline được, kể cả fr/ja… (trước chỉ en). Test: sw-storage.
+const I18N_CORE = /\/js\/i18n\/[\w-]+\.js$/;
+const trimRt = cap(CACHE, RT_MAX, k => SHELL_SET.has(k.url) || I18N_CORE.test(new URL(k.url).pathname));
 const putRt = (e, res) => bg(e, caches.open(CACHE).then(x => x.put(e.request, res)).then(trimRt).catch(() => {}));
 // Safari/WebKit: Cache Storage đôi khi lỗi nội bộ ("Cache API operation failed: Internal error") → coi như chưa có trong cache, đi mạng; không để respondWith nhận promise bị từ chối (trang hỏng tải)
 const cmatch = (r, o) => caches.match(r, o).catch(() => undefined);

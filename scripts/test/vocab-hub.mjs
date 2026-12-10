@@ -9,6 +9,8 @@ const run = (due, exam) => { let d; const el = () => { const o = { value: '', on
   vm.runInNewContext(src, c); c.window.App.routes.vocab(); return { d, loc, q, f }; };
 const a = run(18, 'toeic'); assert.equal(a.d.count, '18'); assert.equal(a.d.href, '#/review?hub=1'); assert.equal(a.d.r[1].href, '#/library?g=toeic');
 assert.deepEqual([...a.d.r, ...a.d.p].map(x => x.href.split('?')[0]), ['#/path', '#/library', '#/deck', '#/practice', '#/verb', '#/irregular', '#/usage', '#/phrases']);
+assert.match(src, /insertAdjacentHTML\('afterend', `<a class="btn" data-turbo-entry href="#\/vocab\?fast=1"/, 'thẻ Học từ siêu tốc ngay dưới thẻ ôn');
+assert.match(src, /String\(c && c\.v && c\.v\.turbo\) !== '0'/, 'cfg turbo=0 ẩn lối vào');
 const b = run(0, 'ielts'); assert.equal(b.d.count, ''); assert.equal(b.d.href, '#/review?hub=1'); assert.equal(b.d.r[1].href, '#/library');
 const c = run(1, 'ielts'); c.q.value = ' a/b c '; c.f.on.submit({ preventDefault() {} }); assert.equal(c.loc.hash, '#/dict/a%2Fb%20c'); c.q.on.focus(); assert.ok(c.q.seen, 'ô nhập cuộn vào vùng nhìn thấy khi bàn phím mở');
 assert.ok(removed.includes('v2on') && removed.includes('st'), 'bỏ st + v2on để giữ thanh trên và lề #view chung');
