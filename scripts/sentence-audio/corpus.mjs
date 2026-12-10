@@ -4,6 +4,9 @@
 import fs from 'node:fs'; import vm from 'node:vm';
 import { dataFiles } from '../lib/scan-roots.mjs';
 import { lexFiles } from '../lib/lex-files.mjs';
+// `ex` của bài tập tự luận {t, q|parts|start} là LỜI GIẢI (grammar.js chỉ hiện chữ, không đọc). Viết bằng tiếng Việt thì TTS tiếng Anh không đọc được → không thu; ex tiếng Anh giữ nguyên.
+const VI = /[ăđơưảạấầẩẫậắằẳẵặẻẽẹếềểễệỉĩịỏọốồổỗộớờởỡợủũụứừửữựỳỷỹỵ]/i;
+export const drillNote = (o, v) => typeof o.t === 'string' && ('q' in o || 'parts' in o || 'start' in o) && typeof v === 'string' && VI.test(v.normalize('NFC'));
 export function collect() {
   const groups = new Map(), tag = (g, key) => { if (!groups.has(g)) groups.set(g, new Set()); groups.get(g).add(key); };
   const c = { self: {} }; c.self = c; vm.createContext(c);
@@ -139,7 +142,7 @@ export function collect() {
       // thứ tự nạp như app: web/js/grammar rồi web/cpack/grammar, drills-a/b/c (đều ở cpack) nạp trước, như khi drills-a/b còn ở web/js
       const gj = ls('web/js/grammar'), gc = ls('web/cpack/grammar'), dc = gc.filter(f => /\/drills-c\.js$/.test(f)), da = gc.filter(f => /\/drills-[ab]\.js$/.test(f));
       for (const f of [...da, ...dc, ...gj, ...gc.filter(f => !dc.includes(f) && !da.includes(f))]) L(x, f);
-      const seen = new Set(), walk = o => { if (!o || typeof o !== 'object' || seen.has(o)) return; seen.add(o); for (const [k, v] of Object.entries(o)) { if (k === 'ex') for (const t of strs(v)) bothSplit(t, 'grammar'); else walk(v); } };
+      const seen = new Set(), walk = o => { if (!o || typeof o !== 'object' || seen.has(o)) return; seen.add(o); for (const [k, v] of Object.entries(o)) { if (k === 'ex') { if (!drillNote(o, v)) for (const t of strs(v)) bothSplit(t, 'grammar'); } else walk(v); } };
       walk(x.GRAMMAR); walk(x.GRAMMAR_CHECK); }
   }
   // Từ vựng (giọng Anh bf_emma): mọi lần phát âm từ trong app tự dùng Kokoro, và chế độ Học rảnh tay phát được khi khóa màn hình.
