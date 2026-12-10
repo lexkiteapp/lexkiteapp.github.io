@@ -203,14 +203,14 @@
     const q = query && query.get ? query : new URLSearchParams('');
     const u = q.get('use');
     if (u && TR[u]) { await use(u); location.hash = q.get('to') === 'home' ? '#/home' : '#/path'; return; }
-    await App.need('words').catch(() => {});
+    await Promise.all([App.need('words').catch(() => {}), App.pathV2Prep && App.pathV2Prep()]); // bản Stitch (cờ ux1 + lv2_kill): khung web/cpack/learn/path.js
     const c = cfg(); css();
     await Promise.all(c.on.map(id => ready(TR[id])));
     const info = {};
     for (const id of c.on) { const ds = await g.DayPath.daysOf(TR[id]), k = ds.find(d => d.status === 'current'); info[id] = { k, n: ds.filter(d => d.done).length, of: ds.length }; }
     const view = App.view;
-    view.innerHTML = `<div class="page-head"><div><h1>🧭 ${t('Gói học')}</h1><p class="muted">${t('Mỗi gói giữ tiến độ riêng – XP và chuỗi ngày dùng chung.')}</p></div></div>
-      <div class="trk-list">${IDS.map(id => { const x = TR[id], on = c.on.includes(id), me = id === c.cur, f = info[id], sid = start(x);
+    const V = g.LK_LV2 && LK_LV2() && App.pathV2 && App.pathV2.ready ? App.pathV2 : null;
+    const html = `<div class="trk-list">${IDS.map(id => { const x = TR[id], on = c.on.includes(id), me = id === c.cur, f = info[id], sid = start(x);
         return `<section class="trk-card${me ? ' on' : ''}" aria-labelledby="trk-${id}"><div class="trk-h"><span class="trk-em" aria-hidden="true">${x.em}</span><div><b id="trk-${id}">${esc(x.name)}</b><span class="small">${esc(x.benefit)}</span>
           ${f ? `<span class="small" style="display:block;margin-top:.3rem">${f.k ? t('Ngày {n}', { n: f.k.n }) + ' · ' : ''}${t('{a}/{b} ngày', { a: f.n, b: f.of })}</span>` : ''}</div></div>
           ${on && x.vs ? `<div data-for="${id}">${vsBtns(x, variant(x))}</div>` : ''}
@@ -218,6 +218,7 @@
           <div class="row">${me ? `<a class="btn primary" href="#/path">${f && f.k ? t('Bắt đầu Ngày {n}', { n: f.k.n }) : t('Gói học')} →</a>` : `<a class="btn" href="#/tracks?use=${id}">${on ? t('Học gói này') : '＋ ' + t('Theo dõi thêm')}</a>`}
           ${on && !me && c.on.length > 1 ? `<button type="button" class="btn ghost sm" data-unf="${id}">${t('Bỏ theo dõi')}</button>` : ''}</div></section>`; }).join('')}</div>
       <p class="small muted" style="margin-top:1rem"><a href="#/placement">🧭 ${t('Làm bài kiểm tra đầu vào')}</a> · <a href="#/goal">🚩 ${t('Mục tiêu & kế hoạch')}</a></p>`;
+    if (V) V.tracks(view, html); else view.innerHTML = `<div class="page-head"><div><h1>🧭 ${t('Gói học')}</h1><p class="muted">${t('Mỗi gói giữ tiến độ riêng – XP và chuỗi ngày dùng chung.')}</p></div></div>` + html;
     view.querySelectorAll('[data-unf]').forEach(b => b.onclick = async () => { await unfollow(b.dataset.unf); page(); });
     view.querySelectorAll('[data-lvsel]').forEach(s => s.onchange = async () => { await setLevel(s.dataset.lvsel, s.value); page(); });
     view.querySelectorAll('[data-for] [data-tv]').forEach(b => b.onclick = async () => { const id = b.closest('[data-for]').dataset.for, c2 = cfg(); c2.v[id] = b.dataset.tv;

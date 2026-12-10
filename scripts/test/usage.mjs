@@ -219,6 +219,20 @@ await go('#/fix', 200);
 await go('#/hubs', 50); await go('#/vocab', 200);
 ok($('a.hub-card[href="#/usage"]'), 'Từ vựng › Tra cứu: thẻ “Cách dùng từ”');
 
+// Bản Stitch Kit (cờ ux1 + công tắc khẩn lv2_kill – window.LK_LV2 ở bundles.js; khung web/cpack/learn, gói learnv2): cùng nội dung + bộ gắn, khung mới
+w.eval(fs.readFileSync(path.join(WEB, 'js/bundles.js'), 'utf8')); w.localStorage.setItem('lk.ux1', '1');
+const v2 = async (h, sel) => { await go(h, 200); for (let i = 0; i < 40 && !$('[data-lv2] ' + sel); i++) await tick(100); return $('[data-lv2] ' + sel); }; // CSS màn chờ ≤ 1,5 s trong jsdom
+ok(w.LK_LV2() && await v2('#/usage', '#usQ') && $$('[data-us-tabs] a').length === 5 && $$('.us-cat').length === 5 && /Cách dùng từ/.test(txt('[data-lv2] h1')), 'Stitch: trang chính – đầu trang, 5 tab chuyên mục, ô tìm, 5 thẻ chuyên mục');
+ok(await v2('#/usage?c=prep', '#usRows a') && ($('[data-us-tabs] a[aria-current="page"]') || { getAttribute: () => '' }).getAttribute('href') === '#/usage?c=prep', 'Stitch: chuyên mục giới từ – tab đang mở + danh sách');
+ok(await v2('#/usage/depend', '#usW') && txt('#usW') === 'depend' && $('#us-prep') && $$('[data-lv2] .us-sec').length >= 2, 'Stitch: trang “depend” – thẻ từ + giới từ đi kèm + các mục');
+{ const q = $('#usQ'); q.value = 'interes'; q.dispatchEvent(new w.Event('input')); await tick(200); ok(!$('#usList').hidden, 'Stitch: ô tìm vẫn gợi ý'); }
+ok(await v2('#/letters', 'a[href="#/letters/gt1"]') && $$('[data-lt-card]').length >= 10 && $$('[data-lv2] nav a').length === 4, 'Stitch: Viết thư – 4 tab giọng văn + danh sách đề');
+if (await v2('#/letters/gt1', '#lt')) { const ta = $('#lt'); ta.value = 'Dear Sir or Madam,\n\nI am writing.\n\nYours faithfully,'; ta.dispatchEvent(new w.Event('input')); click($('#ltCheck')); await tick(80);
+  ok(/\d/.test(txt('#ltWc')) && $$('#ltRes .small').length >= 4 && txt('#ltTimer [data-tm]') === '20:00', 'Stitch: luyện viết – đếm từ, Kiểm tra (≥ 4 dòng), đồng hồ'); } else ok(false, 'Stitch: luyện viết #/letters/gt1 không vẽ');
+w.localStorage.setItem('lk.cfg', JSON.stringify({ v: { lv2_kill: '1' } }));
+await go('#/usage', 300); ok(!$('[data-lv2]') && $('#usQ'), 'công tắc khẩn lv2_kill=1 → bản cũ');
+w.localStorage.setItem('lk.cfg', '{}'); w.localStorage.setItem('lk.ux1', '0');
+
 ok(!errors.length, 'không lỗi JS: ' + errors.slice(0, 5).join(' | '));
 ok(!net.slice(net0).some(u => /(translate\.googleapis|\/api\/dictlookup\?src=gtx)[^ ]*sl=vi|generativelanguage/.test(u)), 'giao diện tiếng Việt: không dịch máy nội dung, không gọi AI');
 
