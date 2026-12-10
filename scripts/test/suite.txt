@@ -649,3 +649,4 @@ node scripts/test/preflight.mjs
 node scripts/test/tphoto.mjs
 node scripts/test/cinema-bg.mjs
 node scripts/lint-gate/run.mjs --self
+node scripts/test/page-undeclared.mjs
