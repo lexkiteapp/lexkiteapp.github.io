@@ -52,7 +52,7 @@
         <label class="field"><span>${t('Câu ví dụ / ngữ cảnh')}</span><textarea class="input" id="pEx">${esc(sentence)}</textarea></label>
       </div>
       <div class="row between" style="margin-top:1rem"><button class="btn" data-close>${t('Hủy')}</button><button class="btn primary" id="pSave">${t('Lưu vào Sổ cụm từ')}</button></div>`);
-    const tr = async () => { const ph = $('#pPh').value.trim(); if (!ph) return; $('#pVi').placeholder = t('Đang dịch…'); const v = await translateSafe(ph); if (!$('#pVi')) return; if (!$('#pVi').value) $('#pVi').value = v; $('#pVi').placeholder = v ? t('Nghĩa tiếng Việt của cả cụm') : t('Không dịch được – thử lại sau'); };
+    const tr = async () => { const ph = $('#pPh').value.trim(); if (!ph) return; $('#pVi').placeholder = t('Đang dịch…'); const v = await App.translateSafe(ph); if (!$('#pVi')) return; if (!$('#pVi').value) $('#pVi').value = v; $('#pVi').placeholder = v ? t('Nghĩa tiếng Việt của cả cụm') : t('Không dịch được – thử lại sau'); };
     $('#pTr').onclick = tr;
     if (!vi) tr();
     $('#pSave').onclick = async () => {
