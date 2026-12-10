@@ -31,6 +31,7 @@
     let v, pct = PCT;
     try { const c = JSON.parse(localStorage.getItem('lk.cfg') || 'null'); v = c && c.v && c.v.vocab_img; const p = c && c.v && c.v.vocab_img_pct; if (p !== undefined && p !== null && p !== '' && !isNaN(+p)) pct = Math.max(0, Math.min(100, +p)); } catch (e) { /* bỏ qua */ }
     if (off1(v)) return 0;
+    if (api.forced) return 1;   // màn cần ảnh (cpack/turbo) bật trong phiên; vẫn tôn trọng lk.vimg=0, cfg false, tiết kiệm dữ liệu
     try { if (localStorage.getItem('lk.vimg.adm') === '1') return 1; } catch (e) { /* bỏ qua */ }
     if (on1(v)) return 1;
     return bucket() < pct ? -1 : 0;   // trong nhóm bật dần → TỰ ĐỘNG theo chỉ mục (on ≥ 150 ảnh đã chấm)
