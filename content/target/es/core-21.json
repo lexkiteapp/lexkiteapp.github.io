@@ -37,6 +37,7 @@
     "en": "The street is full of people."
    },
    "rank": 607,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -79,6 +80,7 @@
     "en": "I like to drink coffee in the morning."
    },
    "rank": 617,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -120,6 +122,7 @@
     "en": "Our trip to Mexico was unforgettable."
    },
    "rank": 626,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -160,6 +163,7 @@
     "en": "The children like to play in the park."
    },
    "rank": 639,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -177,7 +181,7 @@
    "word": "información",
    "pos": "n",
    "gender": "f",
-   "plural": "informaciones",
+   "unc": true,
    "ipa": "infoɾmaˈsjon",
    "gl": {
     "vi": "thông tin",
@@ -201,6 +205,7 @@
     "en": "I need more information about the course."
    },
    "rank": 657,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -241,6 +246,7 @@
     "en": "The exam was perfect."
    },
    "rank": 667,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -280,6 +286,7 @@
     "en": "The book is on top of the table."
    },
    "rank": 692,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -319,6 +326,7 @@
     "en": "I don't want water, but juice."
    },
    "rank": 701,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -358,6 +366,7 @@
     "en": "The way home is very long."
    },
    "rank": 709,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -375,7 +384,7 @@
    "word": "aire",
    "pos": "n",
    "gender": "m",
-   "plural": "aires",
+   "unc": true,
    "ipa": "ˈajɾe",
    "gl": {
     "vi": "không khí",
@@ -399,6 +408,7 @@
     "en": "I like breathing fresh air in the morning."
    },
    "rank": 742,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -440,6 +450,7 @@
    },
    "exForm": "próxima",
    "rank": 772,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -479,6 +490,7 @@
     "en": "It is official news."
    },
    "rank": 788,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -520,6 +532,7 @@
     "en": "There was an accident on the highway."
    },
    "rank": 800,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -562,6 +575,7 @@
     "en": "I bought bread at the store."
    },
    "rank": 817,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -602,6 +616,7 @@
     "en": "Everyone came to the party, except María."
    },
    "rank": 821,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -644,6 +659,7 @@
     "en": "I don't know the correct answer."
    },
    "rank": 829,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -685,6 +701,7 @@
     "en": "The teacher explains the lesson."
    },
    "rank": 852,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -726,6 +743,7 @@
     "en": "I have a work meeting today."
    },
    "rank": 855,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -768,6 +786,7 @@
     "en": "They are running in tomorrow's race."
    },
    "rank": 862,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -809,6 +828,7 @@
     "en": "The witch cast a curse."
    },
    "rank": 903,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -850,6 +870,7 @@
     "en": "She is capable of doing this job."
    },
    "rank": 906,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -890,6 +911,7 @@
    },
    "exForm": "temo",
    "rank": 910,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -932,6 +954,7 @@
     "en": "I bought a new camera."
    },
    "rank": 914,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -973,6 +996,7 @@
     "en": "I have a gift for you."
    },
    "rank": 918,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1013,6 +1037,7 @@
    },
    "exForm": "muertos",
    "rank": 921,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1055,6 +1080,7 @@
     "en": "Merry Christmas to everyone."
    },
    "rank": 925,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1097,6 +1123,7 @@
     "en": "The airplane leaves at eight."
    },
    "rank": 929,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1136,6 +1163,7 @@
     "en": "It is important to stay calm."
    },
    "rank": 933,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1178,6 +1206,7 @@
    },
    "exForm": "partes",
    "rank": 936,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1220,6 +1249,7 @@
     "en": "I liked the beginning of the movie."
    },
    "rank": 940,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1260,6 +1290,7 @@
    },
    "exForm": "anda",
    "rank": 960,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1302,6 +1333,7 @@
     "en": "Doing that is madness."
    },
    "rank": 964,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1343,6 +1375,7 @@
     "en": "The school principal spoke today."
    },
    "rank": 967,
+   "cefr": "A2",
    "qa": {
     "gen": "gemini-3.6-flash",
     "judges": [
@@ -1384,6 +1417,7 @@
     "en": "Wait a while before leaving."
    },
    "rank": 979,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1423,6 +1457,7 @@
     "en": "I feel sad today."
    },
    "rank": 987,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1462,6 +1497,7 @@
     "en": "According to the report, the temperature rose."
    },
    "rank": 991,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1503,6 +1539,7 @@
     "en": "My aunt lives in Mexico."
    },
    "rank": 995,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1542,6 +1579,7 @@
     "en": "Before the judge, the defendant spoke."
    },
    "rank": 999,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1583,6 +1621,7 @@
     "en": "The majority of the students passed the exam."
    },
    "rank": 1002,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1624,6 +1663,7 @@
     "en": "The scene in the book is very exciting."
    },
    "rank": 1006,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1666,6 +1706,7 @@
    },
    "exForm": "parecía",
    "rank": 1033,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -1707,6 +1748,7 @@
     "en": "I have an important mission."
    },
    "rank": 1048,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

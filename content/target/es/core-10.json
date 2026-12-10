@@ -35,6 +35,7 @@
     "en": "The book is on the table."
    },
    "rank": 9,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -74,6 +75,7 @@
     "en": "I go with my friend to the cinema."
    },
    "rank": 19,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -113,6 +115,7 @@
     "en": "I work all day."
    },
    "rank": 39,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -153,6 +156,7 @@
     "en": "How are you?"
    },
    "rank": 59,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -194,6 +198,7 @@
     "en": "The truth is important."
    },
    "rank": 90,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -236,6 +241,7 @@
     "en": "I have a lot of work today."
    },
    "rank": 142,
+   "cefr": "A1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

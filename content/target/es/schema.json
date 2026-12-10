@@ -62,10 +62,11 @@
       ],
       "description": "bắt buộc khi pos = n"
      },
+     "unc": { "const": true, "description": "danh từ không đếm được: không dạy số nhiều (không kèm plural)" },
      "plural": {
       "type": "string",
       "pattern": "^\\p{L}[\\p{L}' -]*$",
-      "description": "số nhiều – bắt buộc khi pos = n (es)"
+      "description": "số nhiều – bắt buộc khi pos = n trừ khi unc (es)"
      },
      "ipa": {
       "type": "string",
@@ -181,6 +182,7 @@
       "type": "string",
       "description": "dạng chia của từ xuất hiện trong ex.pt khi khác từ gốc"
      },
+     "cefr": { "enum": ["A1", "A2", "B1", "B2", "C1", "C2"], "description": "suy từ rank (cefrOfRank)" },
      "rank": {
       "type": "integer",
       "description": "thứ hạng tần suất (bộ lõi do scripts/target/gen.mjs sinh)"

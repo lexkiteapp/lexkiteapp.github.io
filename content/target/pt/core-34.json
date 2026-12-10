@@ -36,6 +36,7 @@
     "en": "He stayed home because of the flu."
    },
    "rank": 5931,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -77,6 +78,7 @@
     "en": "The watchman warns when the bus arrives."
    },
    "rank": 6521,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -117,6 +119,7 @@
     "en": "The benefit of the plan is cheap."
    },
    "rank": 6871,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -134,7 +137,7 @@
    "word": "elenco",
    "pos": "n",
    "gender": "m",
-   "ipa": "eˈlẽsu",
+   "ipa": "eˈlẽku",
    "gl": {
     "vi": "dàn diễn viên",
     "en": "cast",
@@ -157,6 +160,7 @@
     "en": "The film's cast is famous."
    },
    "rank": 7191,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -197,6 +201,7 @@
     "en": "The caretaker cleans the building."
    },
    "rank": 7238,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -237,6 +242,7 @@
     "en": "I bought popcorn for the movie."
    },
    "rank": 7408,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -276,6 +282,7 @@
     "en": "We will go camping on the weekend."
    },
    "rank": 7743,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -316,6 +323,7 @@
     "en": "He visited his grandfather's tomb."
    },
    "rank": 7777,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -356,6 +364,7 @@
     "en": "The firefighter put out the fire."
    },
    "rank": 7966,
+   "cefr": "B2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -396,6 +405,7 @@
     "en": "She dances ballet at school."
    },
    "rank": 8129,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -410,43 +420,36 @@
    }
   },
   {
-   "word": "sacanagem",
+   "word": "lancheira",
    "pos": "n",
-   "gender": "f",
-   "ipa": "sakanaˈʒẽj̃",
+   "ipa": "lɐ̃ˈʃejɾɐ",
    "gl": {
-    "vi": "trò đùa",
-    "en": "prank",
-    "es": "broma",
-    "pt": "sacanagem",
-    "fr": "farce",
-    "de": "Streich",
-    "id": "lelucon",
-    "th": "การล้อเล่น",
-    "zh": "恶作剧",
-    "ja": "いたずら",
-    "ko": "장난",
-    "hi": "शरारत",
-    "ar": "مزحة",
-    "ru": "шутка",
-    "tr": "şaka"
+    "vi": "hộp đựng đồ ăn",
+    "en": "lunch box",
+    "es": "lonchera",
+    "pt": "lancheira",
+    "fr": "boîte à goûter",
+    "de": "Brotdose",
+    "id": "kotak bekal",
+    "th": "กล่องข้าว",
+    "zh": "午餐盒",
+    "ja": "お弁当箱",
+    "ko": "도시락 가방",
+    "hi": "टिफ़िन बॉक्स",
+    "ar": "صندوق الغداء",
+    "ru": "ланчбокс",
+    "tr": "beslenme çantası"
    },
    "ex": {
-    "pt": "Foi só uma sacanagem.",
-    "en": "It was just a prank."
+    "pt": "A criança levou fruta na lancheira.",
+    "en": "The child took fruit in the lunch box."
    },
    "rank": 8176,
+   "gender": "f",
+   "cefr": "C1",
    "qa": {
-    "gen": "openai/gpt-oss-120b",
-    "judges": [
-     "qwen/qwen3.8-27b",
-     "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-    ],
-    "bt": "qwen/qwen3.8-27b",
-    "scores": [
-     5,
-     5
-    ]
+    "gen": "claude-sonnet-5-5",
+    "replaced": "sacanagem"
    }
   },
   {
@@ -476,6 +479,7 @@
     "en": "The incident was unexpected."
    },
    "rank": 8197,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -516,6 +520,7 @@
     "en": "Throw the trash in the trash can."
    },
    "rank": 8220,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -556,6 +561,7 @@
     "en": "The iris of the flower is red."
    },
    "rank": 8450,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -597,6 +603,7 @@
     "en": "The audio of the video is clear."
    },
    "rank": 8470,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -637,6 +644,7 @@
     "en": "The evacuation of the building was quick."
    },
    "rank": 8507,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -676,6 +684,7 @@
     "en": "We will freeze the water."
    },
    "rank": 8808,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -716,6 +725,7 @@
     "en": "The butcher cuts the meat."
    },
    "rank": 9095,
+   "cefr": "C1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [

@@ -35,6 +35,7 @@
     "en": "Wow, what a beautiful view!"
    },
    "rank": 1211,
+   "cefr": "A2",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -74,6 +75,7 @@
     "en": "The interior part of the house is big."
    },
    "rank": 2173,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -113,6 +115,7 @@
     "en": "I will sign the contract."
    },
    "rank": 2217,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -152,6 +155,7 @@
     "en": "The movie is very lively."
    },
    "rank": 3163,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -192,6 +196,7 @@
     "en": "He tried to move the dog away."
    },
    "rank": 3200,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -231,6 +236,7 @@
     "en": "He is lonely."
    },
    "rank": 3502,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -248,7 +254,7 @@
   {
    "word": "resistir",
    "pos": "v",
-   "ipa": "ʁeziʃˈtiʁ",
+   "ipa": "ʁezisˈtʃiʁ",
    "gl": {
     "vi": "chống lại",
     "en": "to resist",
@@ -271,6 +277,7 @@
     "en": "He tried to resist the cold."
    },
    "rank": 3876,
+   "cefr": "B1",
    "qa": {
     "gen": "openai/gpt-oss-120b",
     "judges": [
@@ -288,7 +295,7 @@
   {
    "word": "substituir",
    "pos": "v",
-   "ipa": "substiˈtʃiʁ",
+   "ipa": "substʃituˈiʁ",
    "gl": {
     "vi": "thay thế",
     "en": "to replace",
@@ -311,6 +318,7 @@
     "en": "I will replace the teacher today."
    },
    "rank": 4722,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -350,6 +358,7 @@
     "en": "You may go out, provided that you come back early."
    },
    "rank": 4734,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
@@ -390,6 +399,7 @@
     "en": "We should not presume anything."
    },
    "rank": 4756,
+   "cefr": "B2",
    "qa": {
     "gen": "@cf/openai/gpt-oss-120b",
     "judges": [
