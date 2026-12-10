@@ -35,6 +35,7 @@
         "en": "I don't know."
       },
       "rank": 4,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -75,6 +76,7 @@
         "en": "He likes chocolate and vanilla."
       },
       "rank": 13,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -114,6 +116,7 @@
         "en": "We are going to the cinema."
       },
       "rank": 34,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -153,6 +156,7 @@
         "en": "No, I don't want to."
       },
       "rank": 42,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -192,6 +196,7 @@
         "en": "What are you thinking about?"
       },
       "rank": 61,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -231,6 +236,7 @@
         "en": "It's for you."
       },
       "rank": 69,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -270,6 +276,7 @@
         "en": "This book is really interesting."
       },
       "rank": 102,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.8-flash",
         "judges": [
@@ -310,6 +317,7 @@
         "en": "He has lived here for some time."
       },
       "rank": 118,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.8-flash",
         "judges": [
@@ -352,6 +360,7 @@
         "en": "We agree with your proposal."
       },
       "rank": 126,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.8-flash",
         "judges": [
@@ -391,6 +400,7 @@
         "en": "He takes his tea without sugar."
       },
       "rank": 135,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.8-flash",
         "judges": [
@@ -431,6 +441,7 @@
       },
       "exForm": "vos",
       "rank": 171,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.8-flash",
         "judges": [
@@ -473,6 +484,7 @@
         "en": "The girl reads a book."
       },
       "rank": 179,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -514,6 +526,8 @@
         "en": "There are seven days in a week."
       },
       "rank": 197,
+      "exForm": "jours",
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -525,14 +539,13 @@
           5,
           5
         ]
-      },
-      "exForm": "jours"
+      }
     },
     {
       "word": "argent",
       "pos": "n",
       "gender": "m",
-      "plural": "argents",
+      "unc": true,
       "ipa": "aʁʒɑ̃",
       "gl": {
         "vi": "tiền",
@@ -556,6 +569,7 @@
         "en": "He has a lot of money."
       },
       "rank": 205,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -597,6 +611,7 @@
         "en": "Wait a moment, please."
       },
       "rank": 213,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -639,6 +654,7 @@
         "en": "My son plays football."
       },
       "rank": 229,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -679,6 +695,7 @@
         "en": "It rained all night."
       },
       "rank": 262,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -718,6 +735,7 @@
         "en": "I have so many things to do today."
       },
       "rank": 281,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -757,6 +775,7 @@
         "en": "That's a great idea!"
       },
       "rank": 289,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -796,6 +815,7 @@
         "en": "We are going to the cinema together tonight."
       },
       "rank": 297,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -835,6 +855,7 @@
         "en": "I only have five minutes."
       },
       "rank": 321,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -875,6 +896,7 @@
         "en": "I am going on holiday with them."
       },
       "rank": 329,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [

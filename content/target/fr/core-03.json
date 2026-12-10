@@ -36,6 +36,7 @@
       },
       "exForm": "est",
       "rank": 3,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -75,6 +76,7 @@
         "en": "The book is on the table."
       },
       "rank": 60,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -116,6 +118,7 @@
         "en": "I don't have time today."
       },
       "rank": 117,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.7-flash",
         "judges": [
@@ -155,6 +158,7 @@
         "en": "I think, therefore I am."
       },
       "rank": 134,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.7-flash",
         "judges": [
@@ -196,6 +200,7 @@
         "en": "She is a very kind person."
       },
       "rank": 144,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.7-flash",
         "judges": [
@@ -235,6 +240,7 @@
         "en": "Thank you very much for your help."
       },
       "rank": 170,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.7-flash",
         "judges": [
@@ -274,6 +280,7 @@
         "en": "Here is the book."
       },
       "rank": 186,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -315,6 +322,7 @@
       },
       "exForm": "passe",
       "rank": 220,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -356,6 +364,7 @@
       },
       "exForm": "trouvé",
       "rank": 228,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -397,6 +406,7 @@
         "en": "I have a headache."
       },
       "rank": 245,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -436,6 +446,7 @@
         "en": "He runs quickly."
       },
       "rank": 253,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [

@@ -35,6 +35,7 @@
     "en": "I have a white dog."
    },
    "rank": 11,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -74,6 +75,7 @@
     "en": "We go to the park if it doesn't rain."
    },
    "rank": 25,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -113,6 +115,7 @@
     "en": "The neighbor's dog barks a lot."
    },
    "rank": 31,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [
@@ -154,6 +157,7 @@
     "en": "Tomorrow I am going to the market."
    },
    "rank": 35,
+   "cefr": "A1",
    "qa": {
     "gen": "gemini-3.8-flash",
     "judges": [

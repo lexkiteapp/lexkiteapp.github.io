@@ -35,6 +35,7 @@
         "en": "You speak French very well."
       },
       "rank": 8,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -74,6 +75,7 @@
         "en": "If you want, we can go out."
       },
       "rank": 38,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -114,6 +116,7 @@
       },
       "exForm": "as",
       "rank": 57,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -154,6 +157,7 @@
         "en": "The train goes through Paris."
       },
       "rank": 90,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -193,6 +197,7 @@
         "en": "This book is less expensive than the other."
       },
       "rank": 209,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -234,6 +239,7 @@
         "en": "He goes to work at eight o'clock."
       },
       "rank": 242,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -275,6 +281,7 @@
         "en": "This sentence makes sense."
       },
       "rank": 285,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -292,7 +299,7 @@
       "word": "sang",
       "pos": "n",
       "gender": "m",
-      "plural": "sangs",
+      "unc": true,
       "ipa": "sɑ̃",
       "gl": {
         "vi": "máu",
@@ -316,6 +323,7 @@
         "en": "The doctor is taking a blood test."
       },
       "rank": 301,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -355,6 +363,7 @@
         "en": "This is the book I told you about."
       },
       "rank": 361,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -396,6 +405,7 @@
         "en": "I am drinking coffee this morning."
       },
       "rank": 378,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -435,6 +445,7 @@
         "en": "He is waiting in front of the station."
       },
       "rank": 387,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -474,6 +485,7 @@
         "en": "Go straight ahead, please."
       },
       "rank": 395,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -513,6 +525,7 @@
         "en": "There is a big dog in the garden."
       },
       "rank": 413,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -553,6 +566,7 @@
         "en": "Yesterday, I went to the cinema."
       },
       "rank": 421,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -594,6 +608,7 @@
         "en": "The captain is speaking to the crew."
       },
       "rank": 481,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -633,6 +648,7 @@
         "en": "The train will arrive soon."
       },
       "rank": 497,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -677,6 +693,7 @@
         "en": "Welcome back home!"
       },
       "rank": 506,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -718,6 +735,7 @@
         "en": "His heart is beating very fast."
       },
       "rank": 607,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -759,6 +777,7 @@
         "en": "The police are investigating a murder."
       },
       "rank": 624,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -800,6 +819,7 @@
         "en": "The train is ten minutes late."
       },
       "rank": 666,
+      "cefr": "A1",
       "qa": {
         "gen": "gemini-3.6-flash",
         "judges": [
@@ -841,6 +861,7 @@
         "en": "The group speaks French."
       },
       "rank": 711,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -882,6 +903,7 @@
         "en": "This effect is surprising."
       },
       "rank": 729,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -899,7 +921,7 @@
       "word": "Noël",
       "pos": "n",
       "gender": "m",
-      "plural": "Noëls",
+      "unc": true,
       "ipa": "nɔɛl",
       "gl": {
         "vi": "Giáng sinh",
@@ -923,6 +945,7 @@
         "en": "We decorate the tree for Christmas."
       },
       "rank": 737,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -962,6 +985,7 @@
         "en": "The road is long."
       },
       "rank": 745,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -1003,6 +1027,7 @@
         "en": "The word order is important."
       },
       "rank": 761,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
@@ -1043,6 +1068,7 @@
         "en": "He lives elsewhere."
       },
       "rank": 769,
+      "cefr": "A1",
       "qa": {
         "gen": "openai/gpt-oss-120b",
         "judges": [
