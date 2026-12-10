@@ -28,8 +28,8 @@ expect('bản thật xanh', run(INV, TGT), true);
 { const i = clone(INV); for (const p of i.points) p.lessons = p.lessons.filter(l => l !== 'idioms-style'); const t = clone(TGT);
   for (const p of i.points) if (p.level === 'B2' && !p.lessons.length && !t['Ngữ pháp – bài B2'].points.includes(p.id)) t['Ngữ pháp – bài B2'].points.push(p.id);
   expect('bài không có điểm', run(i, t), false, /bài idioms-style: chưa gắn điểm/); }
-{ const k = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map(l => `Ngữ pháp – bài ${l}`).find(k => TGT[k]?.points?.length), q = TGT[k].points[0], t = clone(TGT); // điểm đầu hàng chờ của cấp thấp nhất còn điểm chờ (A1 đã hết từ lô 3) – không gắn cứng id đã dạy
-  t[k].points = t[k].points.filter(id => id !== q); expect('điểm chưa dạy không vào hàng chờ', run(INV, t), false, new RegExp(`thiếu điểm chưa dạy "${q}"`)); }
+{ const q = TGT['Ngữ pháp – bài A1'].points[0], t = clone(TGT); // điểm A1 đầu hàng chờ (đổi dần khi viết bài mới) – không gắn cứng id đã dạy
+  t['Ngữ pháp – bài A1'].points = t['Ngữ pháp – bài A1'].points.filter(id => id !== q); expect('điểm chưa dạy không vào hàng chờ', run(INV, t), false, new RegExp(`thiếu điểm chưa dạy "${q}"`)); }
 { const i = clone(INV); pt(i, 'be-present').lessons = pt(i, 'be-present').lessons.filter(l => l !== 'be-am-is-are'); expect('gỡ bài A1 khỏi điểm → điểm phải về hàng chờ', run(i, TGT), false, /thiếu điểm chưa dạy "be-present"/); }
 { const t = clone(TGT); t['Ngữ pháp – bài B1'].points.push('present-perfect-unfinished'); expect('hàng chờ chứa điểm đã dạy', run(INV, t), false, /đã có bài cùng cấp/); }
 { const t = clone(TGT); t['Ngữ pháp – bài C2'].points.push('khong-co-diem'); expect('hàng chờ chứa điểm lạ', run(INV, t), false, /không có trong kho/); }
