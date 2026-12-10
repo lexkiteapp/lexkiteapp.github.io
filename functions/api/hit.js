@@ -16,7 +16,7 @@
  *   { t:'q', ev:'inst_<first|streak|words>_<v|c|x>_<play|ios|desk>' }       → lời mời cài app ở khoảnh khắc giá trị (web/js/install-sheet.js; v xem · c bấm · x để sau): kind 'cta:<ev>'
  *   { t:'q', ev:'share_<open|send|dl|inv>_<streak|result|goal|day>' }   → thẻ chia sẻ (web/js/share-card.js): kind 'cta:<ev>'
  *   { t:'q', ev:'ret_<on|off>_<seen|d7>' }                              → thử nghiệm cờ ret: ext_events kind 'ret:<ev>' (1 lượt/máy/sự kiện)
- *   { t:'q', ev:'plan_seen'|'plan_start'|'plan_done'|'resume_seen'|'resume_click' } → vòng thói quen trang chủ: ext_events kind 'hab:<ev>' (1 lượt/máy/ngày)
+ *   { t:'q', ev:'plan_seen'|'plan_start'|'plan_done'|'off_pre'|'off_done'|'resume_seen'|'resume_click' } → vòng thói quen trang chủ: ext_events kind 'hab:<ev>' (1 lượt/máy/ngày)
  *   { t:'d0', e:'r'|'a'|'s', c, d, p, l, f, fc, m, n, r }               → D0 đo theo nhóm cờ (web/js/d0.js): bảng d0_day (day, chiều) – _funnel.js d0Rows, chỉ đếm
  *   { t:'q', ev:'quiz_view'|'quiz_done'|'quiz_cta' }                     → mini-quiz cuối bài blog: ext_events kind 'blog:<ev>' (chỉ đếm, không lưu bài/IP; 30 lượt/giờ/IP)
  * Quốc gia lấy từ Cloudflare (request.cf.country). vid = mã ngẫu nhiên trên máy người dùng, không gắn danh tính.
@@ -38,7 +38,7 @@ const QUIZ_EV = ['quiz_view', 'quiz_done', 'quiz_cta'];
 const ONB_EV = ['onb_welcome', ...['lang', 'goal', 'level', 'target', 'pace', 'ready'].map(k => 'onb_s_' + k), 'onb_done', 'first_win', 'fw_d1', 'fw_d7'];
 const RET_EV = ['ret_on_seen', 'ret_off_seen', 'ret_on_d7', 'ret_off_d7']; // thử nghiệm cờ ret (web/js/app.js retTrack): nhóm bật/đối chứng – đã thấy / chuỗi chạm 7 → kind 'ret:<ev>' (D7 = d7/seen)
 const UX1_EV = ['on', 'off'].flatMap(a => ['seen', 'd1', 'd7'].map(e => `ux1_${a}_${e}`)); // thử nghiệm cờ ux1 (web/js/app.js ux1Track) → kind 'ux1:<ev>' (D1 = d1/seen, D7 = d7/seen)
-const HAB_EV = ['plan_seen', 'plan_start', 'plan_done', 'resume_seen', 'resume_click', 'back_seen', 'back_go', 'recap_seen', 'recap_go', ...ONB_EV]; // vòng thói quen trang chủ (web/js/plan.js App.habTrack, 1 lượt/máy/ngày/sự kiện) → kind 'hab:<ev>' – chỉ số đếm, không định danh
+const HAB_EV = ['plan_seen', 'plan_start', 'plan_done', 'off_pre', 'off_done', 'resume_seen', 'resume_click', 'back_seen', 'back_go', 'recap_seen', 'recap_go', ...ONB_EV]; // vòng thói quen trang chủ (web/js/plan.js App.habTrack, 1 lượt/máy/ngày/sự kiện) → kind 'hab:<ev>' – chỉ số đếm, không định danh
 const VID_EV = ['view', 'done', 'quiz_ok', 'quiz_no', 'yt_fallback']; // t:'v' – video bài học (lesson-video.js)
 const CTA_EV = ['ext_land', 'ext_feat', 'ext_blog', 'ext_app', 'ext_set', 'ext_nudge',
   ...['head', 'foot', 'menu', 'me', 'top', 'rail', 'inst', 'get'].flatMap(p => ['cws', 'play', 'ios', 'edge', 'firefox', 'a2hs', 'dock', 'web'].map(k => `app_${p}_${k}`))]; // bấm "Thêm vào Chrome" (web/js/ext-cta.js) → kind 'cta:<ev>'
