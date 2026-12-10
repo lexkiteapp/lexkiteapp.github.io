@@ -132,99 +132,54 @@
   "points": []
  },
  "Ngữ pháp – bài A2": {
-  "target": 25,
+  "target": 27,
   "unit": "bài",
   "batch": 3,
   "file": "web/js/grammar/*.js",
   "priority": 3,
-  "have": 25,
+  "have": 27,
   "focus": "điểm A2 hiện chỉ dạy ở bài B1 (quá khứ tiếp diễn bối cảnh, hiện tại hoàn thành trải nghiệm, will/going to…) – bài A2 nhẹ hơn (điểm chờ: content/framework/grammar-inventory.json – kiểm grammar-map-check)",
-  "points": [
-   "tag-intonation-basic",
-   "data-basic"
-  ]
+  "points": []
  },
  "Ngữ pháp – bài B1": {
-  "target": 33,
+  "target": 37,
   "unit": "bài",
   "batch": 3,
   "file": "web/js/grammar/*.js",
   "priority": 3,
-  "have": 33,
+  "have": 37,
   "focus": "bổ sung điểm B1 chưa có bài riêng (be able to, unless/in case, câu hỏi gián tiếp…) (điểm chờ: content/framework/grammar-inventory.json – kiểm grammar-map-check)",
-  "points": [
-   "past-perfect-continuous-intro",
-   "must-cant-deduction-present",
-   "articles-unique-places",
-   "reflexive-each-other",
-   "indirect-questions"
-  ]
+  "points": []
  },
  "Ngữ pháp – bài B2": {
-  "target": 29,
+  "target": 31,
   "unit": "bài",
   "batch": 3,
   "file": "web/js/grammar/*.js",
   "priority": 3,
-  "have": 28,
+  "have": 30,
   "focus": "bổ sung điểm B2 chưa có bài riêng (điểm chờ: content/framework/grammar-inventory.json – kiểm grammar-map-check)",
-  "points": [
-   "gerund-infinitive-meaning",
-   "cleft-intro"
-  ]
+  "points": []
  },
  "Ngữ pháp – bài C1": {
-  "target": 15,
+  "target": 20,
   "unit": "bài",
   "batch": 3,
   "file": "web/js/grammar/*.js",
   "priority": 2,
-  "have": 15,
+  "have": 20,
   "focus": "nâng C1 từ 6 lên 15 bài: bị động nâng cao, động từ tường thuật thể hiện quan điểm, mệnh đề quan hệ với lượng từ, nhượng bộ nâng cao… (điểm chờ: content/framework/grammar-inventory.json – kiểm grammar-map-check)",
-  "points": [
-   "future-perfect-continuous",
-   "tense-for-distance",
-   "phrasal-verbs-register",
-   "quantifiers-advanced",
-   "adjective-complementation",
-   "comparison-c1",
-   "ellipsis-substitution-advanced",
-   "punctuation-advanced",
-   "idiomatic-collocation",
-   "noun-clause-advanced",
-   "paraphrase-c1",
-   "reported-speech-summary",
-   "unreal-past-advanced",
-   "parallelism-advanced"
-  ]
+  "points": []
  },
  "Ngữ pháp – bài C2": {
-  "target": 10,
+  "target": 16,
   "unit": "bài",
   "batch": 3,
   "file": "web/js/grammar/*.js",
   "priority": 2,
-  "have": 10,
+  "have": 16,
   "focus": "cấp chưa có bài nào: đảo ngữ đầy đủ, điều kiện ngầm, giả định trang trọng, end-weight, ngữ pháp thể loại… (điểm chờ: content/framework/grammar-inventory.json – kiểm grammar-map-check)",
-  "points": [
-   "historic-present",
-   "generic-reference",
-   "proper-noun-articles",
-   "free-indirect-speech",
-   "participle-literary",
-   "relative-literary",
-   "comparative-correlatives",
-   "rhetorical-structures",
-   "conversion-creative",
-   "affixation-advanced",
-   "adjective-nuance",
-   "comparison-c2",
-   "precise-quantification",
-   "punctuation-style",
-   "phrasal-prepositional-idiom",
-   "genre-grammar",
-   "ambiguity-control"
-  ]
+  "points": []
  },
  "Dễ học – lô": {
   "_note": "Hàng sửa P0-H (docs/specs/learnability.md): 25 bài yếu nhất của mảng điểm thấp nhất; sửa theo thang tầng 0 → 1 → 2, qua cổng QA, rồi chạy lại learnability.",
