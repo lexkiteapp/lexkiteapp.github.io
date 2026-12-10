@@ -97,9 +97,6 @@ const CASES = EXT ? [] : [{ name: 'ko-doc-TOPIK2-e1', tl: 'ko', hash: '#/practic
 const VP_M = { width: 390, height: 844, isMobile: true, hasTouch: true }, VP_D = { width: 1280, height: 800, isMobile: false, hasTouch: false };
 if (!EXT) for (const [nm, hash, wait] of [['verb-went', '#/verb/went', '#vbW'], ['verb', '#/verb', '#vbQ']]) for (const [st, ux1] of [['before', '0'], ['after', '1']]) for (const vp of [VP_M, VP_D])
   CASES.push({ name: `${nm}-${st}`, hash, wait: ux1 === '1' ? '[data-vb2] ' + wait : wait, vp, ls: { 'lk.ux1': ux1 } });
-// Màn học → Stitch lô A2 (cpack/learn, gói learnv2): Cách dùng từ (chính · chuyên mục · trang từ), Viết thư (danh sách · luyện viết), Lộ trình, Gói học – cùng khung trước/sau
-if (!EXT) for (const [nm, hash, wait] of [['usage', '#/usage', '#usQ'], ['usage-prep', '#/usage?c=prep', '#usRows a'], ['usage-depend', '#/usage/depend', '#usW'], ['letters', '#/letters', 'a[href="#/letters/gt1"]'], ['letter-gt1', '#/letters/gt1', '#lt'], ['path', '#/path', '[data-day]'], ['tracks', '#/tracks', 'select[data-lvsel]']]) for (const [st, ux1] of [['before', '0'], ['after', '1']]) for (const vp of [VP_M, VP_D])
-  CASES.push({ name: `${nm}-${st}`, hash, wait: ux1 === '1' ? '[data-lv2] ' + wait : wait, vp, ls: { 'lk.ux1': ux1 } });
 const browser = await chromium.launch();
 fs.mkdirSync(`${OUT}/cases`, { recursive: true });
 for (const c of CASES) for (const scheme of ['light', 'dark']) {

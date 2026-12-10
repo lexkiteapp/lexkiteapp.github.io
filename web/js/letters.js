@@ -14,8 +14,6 @@
   const tab = (k, label, cur, n) => `<a class="${k === cur ? 'on' : ''}" href="#/letters?tone=${k}" style="padding:.45rem .8rem;border-radius:10px;font-weight:700;text-decoration:none;color:inherit;${k === cur ? 'background:var(--surface);box-shadow:var(--shadow-sm)' : ''}">${label} <span class="tiny muted">${n}</span></a>`;
 
   routes.letters = App.guard(async function (arg, query) {
-    // Stitch Kit (cờ ux1 + công tắc khẩn lv2_kill: window.LK_LV2 ở js/bundles.js; gói lười learnv2 = web/cpack/learn/letters.js): cùng dữ liệu + bộ gắn qua App.lettersKit; thiếu gói → bản cũ
-    if (window.LK_LV2 && LK_LV2()) { if (App.lettersV2) return App.lettersV2(arg, query); if (!App.lettersTry) { App.lettersTry = 1; return App.need('learnv2').catch(() => 0).then(() => routes.letters(arg, query)); } }
     const w = App.W;
     if (arg) return practice(arg);
     let tone = (query && query.get && query.get('tone')) || 'all';
@@ -52,23 +50,16 @@
           <div class="row"><a class="btn sm" href="#/model/gt-${x.id}">📄 ${t('Xem bài mẫu')}</a><button class="btn sm primary" id="ltCheck" data-lk-primary>✅ ${t('Kiểm tra')}</button></div></div>
         <div id="ltRes" style="margin-top:.8rem"></div>
       </div>`;
-    wire(x, id);
-  }
-
-  // Gắn đếm từ · lưu nháp · đồng hồ 20 phút · Kiểm tra (dùng chung bản cũ và bản Stitch – cùng id #lt/#ltWc/#ltTimer/#ltCheck/#ltRes)
-  function wire(x, id) {
     const ta = $('#lt');
     App.lazy('nxs').catch(() => {}); // tải sẵn: màn kết có bước tiếp ngay khi bấm Kiểm tra
     let saveT = null, timer = null;
-    const count = () => { const n = wc(ta.value); $('#ltWc').textContent = t('{n} từ', { n }); $('#ltWc').classList.toggle('ok', n >= 150); };
+    const count = () => { const n = wc(ta.value); $('#ltWc').textContent = t('{n} từ', { n }); $('#ltWc').className = 'chip ' + (n >= 150 ? 'ok' : ''); };
     ta.oninput = () => { count(); clearTimeout(saveT); saveT = setTimeout(async () => { const d = await Store.get('letterDrafts', {}); d[id] = ta.value; Store.set('letterDrafts', d); }, 600); };
     count();
-    const tm = v => { const b = $('#ltTimer'); if (!b) return false; const d = b.querySelector('[data-tm]'); if (d) d.textContent = v; else b.textContent = '⏱ ' + v; b.setAttribute('aria-pressed', String(!!timer)); return true; }; // bản Stitch: icon riêng, chữ số ở [data-tm]
     $('#ltTimer').onclick = () => {
-      if (timer) { clearInterval(timer); timer = null; tm('20:00'); return; }
+      if (timer) { clearInterval(timer); timer = null; $('#ltTimer').textContent = '⏱ 20:00'; return; }
       const end = Date.now() + 20 * 60e3;
-      timer = setInterval(() => { const s = Math.max(0, Math.round((end - Date.now()) / 1000)); if (!tm(`${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`)) return clearInterval(timer); if (!s) { clearInterval(timer); toast(t('Hết giờ!')); } }, 1000);
-      tm('20:00');
+      timer = setInterval(() => { const b = $('#ltTimer'); if (!b) return clearInterval(timer); const s = Math.max(0, Math.round((end - Date.now()) / 1000)); b.textContent = `⏱ ${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`; if (!s) { clearInterval(timer); toast(t('Hết giờ!')); } }, 1000);
     };
     $('#ltCheck').onclick = () => {
       const s = ta.value.trim(), n = wc(s), first = s.split('\n')[0] || '', low = s.toLowerCase();
@@ -86,5 +77,4 @@
       if (window.AI && n >= 50) AI.attach($('#ltAi'), () => ({ kind: 'task1', task: `IELTS General Training Task 1 letter (${x.tone}). ${x.situation} Bullet points: ${x.bullets.join('; ')}`, text: s }));
     };
   }
-  App.lettersKit = { L, TONE, TONE_TIP, wc, wire, drafts: () => App.W(Store.get('letterDrafts', {})) };
 })();

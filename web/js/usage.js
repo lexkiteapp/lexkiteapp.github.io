@@ -190,10 +190,7 @@
     $('#usForm').onsubmit = e => { e.preventDefault(); go(inp.value); };
   }
   const head = () => `<div class="page-head"><div><h1>📘 ${t('Cách dùng từ')}</h1><p class="muted">${t('Giới từ đi kèm, mẫu động từ, vị trí trạng từ, cấu trúc câu và từ dễ nhầm – có ví dụ, lỗi hay gặp và bài luyện nhanh.')}</p></div></div>`;
-  const back = () => (V2() ? '' : `<p class="small" style="margin:.6rem 0 0"><a href="#/usage" style="color:var(--primary-text)">‹ ${t('Mọi chuyên mục')}</a></p>`);
-  // Stitch Kit (cờ ux1 + công tắc khẩn lv2_kill – window.LK_LV2 ở js/bundles.js; khung web/cpack/learn/usage.js, gói learnv2): đầu trang + tab chuyên mục mới, nội dung bên dưới giữ nguyên
-  const V2 = () => (window.LK_LV2 && LK_LV2() && App.usageV2 && App.usageV2.ready ? App.usageV2 : null);
-  const put = (html, o = {}) => { const v = V2(); if (v) return v.put(view, html, { cats: CATS(), ...o }); view.innerHTML = head() + html; };
+  const back = () => `<p class="small" style="margin:.6rem 0 0"><a href="#/usage" style="color:var(--primary-text)">‹ ${t('Mọi chuyên mục')}</a></p>`;
   const CATS = () => [
     ['prep', '🧷', t('Giới từ đi kèm'), t('Tính từ, động từ, danh từ + giới từ: interested in, depend on, reason for…'), 'p'],
     ['verb', '🧩', t('Động từ + to-V / V-ing'), t('enjoy doing, decide to do, stop/remember/try đổi nghĩa, make sb do…'), 'v'],
@@ -206,14 +203,14 @@
   // ---------- Trang chính ----------
   function landing() {
     const chip = w => `<a href="#/usage/${enc(w)}" lang="en" translate="no">${esc(w)}</a>`;
-    put(searchBox('')
+    view.innerHTML = head() + searchBox('')
       + `<h2 class="set-h hub-h">⭐ ${t('Hay tra nhất')}</h2><div class="us-chips">${'interested depend good arrive responsible stop remember suggest hard late affect despite'.split(' ').map(chip).join('')}</div>
       <h2 class="set-h hub-h">📚 ${t('Chuyên mục')}</h2><div class="us-cats">${CATS().map(([id, ic, n, d, k]) => `<a class="us-cat" href="#/usage?c=${id}"><span class="ic" aria-hidden="true">${ic}</span><b>${esc(n)}</b><small>${esc(d)}</small><span class="n">${t('{n} mục', { n: catCount(k) })} ›</span></a>`).join('')}</div>
       <section class="card us-sec"><h2>💡 ${t('Học cách dùng thế nào cho nhớ?')}</h2><ul style="margin:.3rem 0 0;padding-left:1.1rem;display:grid;gap:.3rem">
         <li>${t('Học cả cụm, không học từ lẻ: “interested in”, không chỉ “interested”.')}</li>
         <li>${t('Đọc to câu ví dụ – tai nhớ giới từ tốt hơn mắt.')}</li>
         <li>${t('Lưu cụm vào sổ để được nhắc ôn đúng lúc sắp quên.')}</li>
-        <li>${t('Làm bài luyện nhanh ở cuối mỗi trang để kiểm tra lại ngay.')}</li></ul></section>`, { sub: t('Giới từ đi kèm, mẫu động từ, vị trí trạng từ, cấu trúc câu và từ dễ nhầm – có ví dụ, lỗi hay gặp và bài luyện nhanh.') });
+        <li>${t('Làm bài luyện nhanh ở cuối mỗi trang để kiểm tra lại ngay.')}</li></ul></section>`;
     bindSearch(); bind();
     const q = $('#usQ'); if (q && !matchMedia('(pointer: coarse)').matches) q.focus();
   }
@@ -222,7 +219,7 @@
   async function category(id) {
     const k = CAT[id]; if (!k) return landing();
     const [, ic, name, desc] = CATS().find(x => x[0] === id);
-    put(`<div class="skel" style="height:240px;border-radius:18px;margin-top:1rem" aria-busy="true"></div>`, { cat: id });
+    view.innerHTML = head() + `<div class="skel" style="height:240px;border-radius:18px;margin-top:1rem" aria-busy="true"></div>`;
     await need(k);
     const my = location.hash;
     if (!/^#\/usage/.test(my)) return;
@@ -238,13 +235,13 @@
     if (!FIL.some(f => f[0] === sub)) sub = '';
     const PR = k === 'p' ? ['in', 'on', 'at', 'for', 'to', 'of', 'with', 'about', 'from'] : [];
     let prep = '';
-    put(back() + `<h2 style="margin:.6rem 0 0">${ic} ${esc(name)}</h2><p class="muted" style="margin:.2rem 0 0">${esc(desc)}</p>`
+    view.innerHTML = head() + back() + `<h2 style="margin:.6rem 0 0">${ic} ${esc(name)}</h2><p class="muted" style="margin:.2rem 0 0">${esc(desc)}</p>`
       + (k === 'a' ? posExplainer() : '')
       + `<div class="us-bar">${FIL.length > 1 ? `<div class="us-seg" role="group" aria-label="${t('Lọc theo nhóm')}" id="usSub">${FIL.map(([v, l]) => `<button type="button" data-v="${esc(v)}" aria-pressed="${v === sub}">${esc(l)}</button>`).join('')}</div>` : ''}
         <input class="input" id="usF" style="max-width:220px" placeholder="${t('Lọc nhanh…')}" aria-label="${t('Lọc danh sách')}" spellcheck="false" autocapitalize="off" lang="en"></div>
       ${PR.length ? `<div class="us-chips" role="group" aria-label="${t('Lọc theo giới từ')}" id="usPr" style="margin-bottom:.6rem">${PR.map(p => `<button type="button" data-p="${p}" aria-pressed="false" lang="en" translate="no">${p}</button>`).join('')}</div>` : ''}
       <p class="small muted" id="usCnt" aria-live="polite"></p><div id="usRows"></div>
-      <section class="card us-sec" id="usQz" aria-labelledby="usQzH"></section>`, { cat: id });
+      <section class="card us-sec" id="usQz" aria-labelledby="usQzH"></section>`;
     const codes = e => new Set(e.items.map(x => x.h));
     const keep = e => {
       if (k === 'p' && sub && e.sub !== sub) return false;
@@ -396,7 +393,7 @@
     const key = U.resolve(arg), raw = U.norm(arg);
     curKey = key || raw;
     if (!key) return fallback(raw);
-    put(searchBox(key) + `<div class="skel" style="height:260px;border-radius:18px;margin-top:1rem" aria-busy="true"></div>`, { word: 1 });
+    view.innerHTML = head() + searchBox(key) + `<div class="skel" style="height:260px;border-radius:18px;margin-top:1rem" aria-busy="true"></div>`;
     await Promise.all([need(U.chunksOf(key)), App.need('wordcard').catch(() => {})]);
     if (curKey !== key || !/^#\/usage\//.test(location.hash)) return;
     const idOnly = IDX().id[key] && !IDX().w[key];
@@ -423,7 +420,7 @@
     if (mis.length) sections.push(['mis', '⚠️', t('Lỗi hay gặp'), t('Lỗi người học hay mắc – nhất là khi dịch từng chữ.'), misHtml(mis)]);
     const lessons = [...new Set(all.flatMap(e => e.lessons))].filter(id => (IDX().l || {})[id]);
     const rel = [...new Set(all.flatMap(e => e.rel))].filter(w => w !== key);
-    put(searchBox(idOnly ? '' : key) + back()
+    view.innerHTML = head() + searchBox(idOnly ? '' : key) + back()
       + `<section class="card us-hero" aria-labelledby="usW"><div class="us-top"><div style="min-width:0">
           <h2 class="us-word" id="usW" lang="en" translate="no">${esc(title)}</h2>
           <div class="us-badges">${pos.map(p => `<span class="us-b p">${esc(posName(p))}</span>`).join('')}${U.KINDS.filter(k => r[k].length).map(k => `<span class="us-b">${esc(KL()[k])}</span>`).join('')}</div>
@@ -434,7 +431,7 @@
       + sections.map(s => sec(...s)).join('')
       + `<div id="usNotes"></div>`
       + (lessons.length || rel.length ? sec('gr', '📐', t('Học tiếp'), '', (lessons.length ? `<div class="us-acts" style="margin:0">${lessons.map(lessonLink).join('')}</div>` : '') + (rel.length ? `<p class="small muted" style="margin:.8rem 0 .4rem">${t('Từ liên quan')}</p><div class="us-chips">${rel.map(w => wordLink(w)).join('')}</div>` : '')) : '')
-      + `<section class="card us-sec" id="usQz" aria-labelledby="usQzH"></section>`, { word: 1 });
+      + `<section class="card us-sec" id="usQz" aria-labelledby="usQzH"></section>`;
     $$('[data-jump]').forEach(a => a.onclick = e => { e.preventDefault(); const el = document.getElementById(a.dataset.jump); if (el) { el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); const h = el.querySelector('h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } } });
     quizBox($('#usQz'), all, t('Luyện nhanh'));
     settle(); bindSearch(); bind();
@@ -449,7 +446,7 @@
     const verb = window.LK_VERBS && /^[a-z]+$/.test(w) && (() => { const r = LK_VERBS.resolve(w); return r && !r.unknown && !r.guess ? r.base : ''; })();
     const draw = () => {
       const lib = window.IELTS_DATA && IELTS_DATA.INDEX[w];
-      put(searchBox(w) + back()
+      view.innerHTML = head() + searchBox(w) + back()
         + `<section class="card us-hero" aria-labelledby="usW"><div class="us-top"><div style="min-width:0"><h2 class="us-word" id="usW" lang="en" translate="no">${esc(w || '—')}</h2>
           ${lib ? `<div class="us-badges">${lib.pos ? UI.posChip(lib.pos) : ''}</div><p class="us-mean">${esc(App.meanOf(lib))}</p>` : ''}</div>
           ${w ? `<div class="us-acts" style="margin:0">${sayBtn(w)}${/^[a-z' -]+$/.test(w) ? saveBtn(w, lib ? lib.vi : '', lib ? lib.def : '', lib && lib.ex ? lib.ex : '', true) : ''}</div>` : ''}</div>
@@ -459,7 +456,7 @@
         + (lib && (lib.col || []).length ? sec('col', '🔗', t('Collocation – cụm hay đi cùng'), t('Bấm để nghe.'), colHtml(lib.col.slice(0, 12))) : '')
         + `<div id="usNotes"></div>`
         + (near.length || sug.length ? sec('near', '🔎', t('Có thể bạn muốn xem'), '', `<div class="us-chips">${[...near, ...sug].map(x => `<a href="#/usage/${enc(x)}" lang="en" translate="no">${esc(x)}</a>`).join('')}</div>`) : '')
-        + `<h2 class="set-h hub-h">📚 ${t('Chuyên mục')}</h2><div class="us-cats">${CATS().map(([id, ic, n]) => `<a class="us-cat" href="#/usage?c=${id}"><span class="ic" aria-hidden="true">${ic}</span><b>${esc(n)}</b></a>`).join('')}</div>`, { word: 1 });
+        + `<h2 class="set-h hub-h">📚 ${t('Chuyên mục')}</h2><div class="us-cats">${CATS().map(([id, ic, n]) => `<a class="us-cat" href="#/usage?c=${id}"><span class="ic" aria-hidden="true">${ic}</span><b>${esc(n)}</b></a>`).join('')}</div>`;
       settle(); bindSearch(); bind();
       if (w) fillNotes(w, { errors: true });
     };
@@ -469,10 +466,6 @@
   }
 
   routes.usage = function (arg, query) {
-    if (window.LK_LV2 && LK_LV2()) { // bản Stitch: nạp khung + CSS màn trước khi vẽ (lỗi mạng → bản cũ)
-      if (!App.usageV2) { if (!App.usageTry) { App.usageTry = 1; return App.need('learnv2').catch(() => 0).then(() => routes.usage(arg, query)); } }
-      else if (!App.usageV2.ready) return App.usageV2.load().then(ok => ok && routes.usage(arg, query));
-    }
     style(); pend = []; saves = []; curKey = '';
     const c = query && query.get('c');
     if (arg) return wordPage(arg);
