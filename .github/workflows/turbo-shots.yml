@@ -1,0 +1,37 @@
+# 🖼️ Ảnh trước/sau Học từ siêu tốc (390/1280 sáng+tối). Nhánh artifact-only turbo-shots* (không PR). Artifact 7 ngày.
+name: Turbo shots
+on:
+  workflow_dispatch:
+  push:
+    branches: ['turbo-shots*']
+permissions:
+  contents: read
+  actions: write
+  checks: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name == 'workflow_dispatch' && github.run_id || github.ref }}
+  cancel-in-progress: false
+jobs:
+  shots:
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: ./.github/actions/playwright-cache
+        with: { browsers: '--with-deps chromium' }
+      - name: Playwright
+        run: |
+          npm i --no-save --no-audit --no-fund playwright@1.48.2
+          bash scripts/ci/pw-install.sh --with-deps chromium
+      - uses: ./.github/actions/apt
+        with: { packages: fonts-noto-color-emoji fonts-noto-core }
+      - name: Chụp
+        run: |
+          node scripts/i18n-pack.mjs >/dev/null   # gói dịch chạy không commit trong PR → dựng lại từ i18n/ui
+          node scripts/test/turbo-shots.mjs web out/turbo-shots
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: turbo-shots, path: out/turbo-shots, retention-days: 7 }
