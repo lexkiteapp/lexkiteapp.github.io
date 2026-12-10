@@ -6,12 +6,13 @@ on:
     inputs:
       limit: { description: 'Số ảnh chấm tối đa lượt này (chạy lại → chấm tiếp)', default: '200' }
 permissions:
-  contents: write
+  contents: read
 concurrency: { group: vocab-img-muse, cancel-in-progress: false }
 jobs:
   ingest:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    permissions: { contents: write }   # đọc release NHÁP cần quyền ghi
     env:
       CF_POOL: ${{ secrets.CF_POOL }}
       GROQ_POOL: ${{ secrets.GROQ_POOL }}
@@ -51,11 +52,26 @@ jobs:
           node scripts/vocab-img/muse.mjs targets --src in --dir m
           python3 -u scripts/vocab-img/local_judge.py --dir m --attempt 1 --budget-min 70 2>&1 | awk 'NR%20==1||/giám khảo cục bộ|⏱/' | cut -c1-220
           python3 scripts/vocab-img/scene_final.py --dir m --sheet m/muse-sheet.jpg --sheet-max 80 | tail -2
+      - uses: actions/upload-artifact@v4
+        with: { name: vimg-muse, retention-days: 14, path: m/ }
+  publish:   # tách job: job chấm có upload-artifact nên không giữ khoá (zizmor artipacked); job này giữ khoá đẩy main, không upload
+    needs: ingest
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions: { contents: write }
+    env:
+      VIMG_SRC_BY: Muse
+    steps:
+      - uses: actions/checkout@v4
+        with: { ssh-key: '${{ secrets.BOT_DEPLOY_KEY }}' }   # đẩy main qua SSH khoá deploy (ruleset) – docs/CI-RUNNERS.md › required-gate
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { name: vimg-muse, path: m }
       - name: Đẩy ảnh đạt lên kho media (m4) → img.json + sổ Muse
         env:
           K: '${{ secrets.MEDIA4_DEPLOY_KEY }}'
           LEX_CDN_CHECK: '0'
-          BOT_KEY: '${{ secrets.BOT_DEPLOY_KEY }}'   # đẩy main qua SSH khoá deploy (ruleset) – docs/CI-RUNNERS.md › required-gate
         run: |
           node scripts/vocab-img/scene-publish.mjs --dir m --stage .media-out
           if [ -n "$(ls .media-out/vimg 2>/dev/null)" ]; then
@@ -65,12 +81,6 @@ jobs:
           fi
           REGEN="node scripts/vocab-img/muse.mjs report --dir m && node scripts/vocab-img/scene-publish.mjs --dir m --index >/dev/null && { node scripts/build-lexicon.mjs --write >/dev/null || [ -s dist/lexicon.json ]; }"
           eval "$REGEN"
-          install -m 600 /dev/null $RUNNER_TEMP/botkey && printf '%s\n' "$BOT_KEY" > $RUNNER_TEMP/botkey
-          curl -fsS https://api.github.com/meta | node -e 'let d="";process.stdin.on("data",c=>d+=c).on("end",()=>JSON.parse(d).ssh_keys.forEach(k=>console.log("github.com "+k)))' > $RUNNER_TEMP/known_hosts
-          export GIT_SSH_COMMAND="ssh -i $RUNNER_TEMP/botkey -o IdentitiesOnly=yes -o UserKnownHostsFile=$RUNNER_TEMP/known_hosts"
-          git remote set-url origin "git@github.com:$GITHUB_REPOSITORY.git"
+          unset GIT_SSH_COMMAND   # khoá kho media không được còn hiệu lực lúc đẩy main
           bash scripts/ci/commit-regen.sh "Ảnh từ vựng (Muse): lượt ${{ github.run_id }}" "$REGEN" content/lexicon/vimg-muse.json content/lexicon/img.json content/lexicon/vimg-scenes.json content/lexicon/vimg-scene-queue.json web/js/lexicon-img.json extension/app/js/lexicon-img.json web/js/vimg extension/app/js/vimg
           { echo '### Ảnh cần tạo lại'; echo '```'; cat m/tao-lai.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with: { name: vimg-muse, retention-days: 14, path: "m/tao-lai.txt\nm/muse-sheet.jpg\nm/result.json\nm/plan.json" }
