@@ -597,9 +597,11 @@ async function writingCases() {
   for (const [lid, text] of checks) {
     const { E, A } = await pageEnv('#/letters/' + lid, LET); await E.Core.Store.set('letterDrafts', {}); E.load('web/js/letters.js');
     await A.routes.letters(lid, new URLSearchParams('')); await settle(3);
+    // letters.js bật/tắt lớp 'ok' bằng classList.toggle (DOM giả không giữ class) → bắt qua _tog
+    let wcOk = false; E.dom.$('#ltWc')._tog = (c, f) => { if (c === 'ok') wcOk = !!f; };
     const ta = E.dom.$('#lt'); ta.value = text; ta.oninput(); E.dom.$('#ltCheck').onclick(); await settle(4);
     const html = E.dom.$('#ltRes').innerHTML, L = E.sb.GT_LETTERS.find(x => x.id === lid);
-    out.letters.push({ id: `check-${lid}-${text.length}`, why: 'practice page: live word count (regex [A-Za-z0-9\'’-]+) + "Kiểm tra" rows: ≥150 words · greeting starts like the prompt\'s open · closing phrase present (if the prompt has one) · ≥4 non-empty paragraphs · formal letters: no contractions. Draft saved to Store letterDrafts after typing', input: { letter: lid, open: L.open, close: L.close, tone: L.tone, text }, out: { wordChip: E.dom.$('#ltWc').textContent, wordChipOk: E.dom.$('#ltWc').className, rows: [...html.matchAll(/<div class="small">(✅|⚠️) (.*?)<\/div>/g)].map(m => ({ ok: m[1] === '✅', msg: m[2] })), draftSaved: (await E.Core.Store.get('letterDrafts', {}))[lid] === text ? true : (await E.Core.Store.get('letterDrafts', {}))[lid] ?? null } });
+    out.letters.push({ id: `check-${lid}-${text.length}`, why: 'practice page: live word count (regex [A-Za-z0-9\'’-]+) + "Kiểm tra" rows: ≥150 words · greeting starts like the prompt\'s open · closing phrase present (if the prompt has one) · ≥4 non-empty paragraphs · formal letters: no contractions. Draft saved to Store letterDrafts after typing', input: { letter: lid, open: L.open, close: L.close, tone: L.tone, text }, out: { wordChip: E.dom.$('#ltWc').textContent, wordChipOk: 'chip ' + (wcOk ? 'ok' : ''), rows: [...html.matchAll(/<div class="small">(✅|⚠️) (.*?)<\/div>/g)].map(m => ({ ok: m[1] === '✅', msg: m[2] })), draftSaved: (await E.Core.Store.get('letterDrafts', {}))[lid] === text ? true : (await E.Core.Store.get('letterDrafts', {}))[lid] ?? null } });
   }
   // ---- paraphrase ----
   { const { E, A } = await pageEnv('#/paraphrase', ['web/cpack/lib/paraphrase-data.js']); const rewards = []; A.app.reward = r => rewards.push(r); E.load('web/js/paraphrase.js');
