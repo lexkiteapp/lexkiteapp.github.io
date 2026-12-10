@@ -30,7 +30,7 @@ button, input { font: inherit; color: inherit; }
 .nt-keys { cursor: help; opacity: .7; font-size: .9rem; }
 
 /* thẻ kính */
-.nt-card { background: var(--glass); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid var(--line); border-radius: 18px; padding: 10px 15px 8px; box-shadow: 0 18px 44px rgba(0,0,0,.22); text-align: center; }
+.nt-card { background: var(--glass); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid var(--line); border-radius: 18px; padding: 8px 15px 6px; box-shadow: 0 18px 44px rgba(0,0,0,.22); text-align: center; }
 .nt-head { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 10px; }
 .nt-word { font-size: 35px; font-weight: 700; letter-spacing: -.01em; line-height: 1.1; margin: 0; overflow-wrap: anywhere; }
 .nt-chips { display: inline-flex; flex-wrap: wrap; gap: 4px; align-items: center; }
