@@ -7,7 +7,8 @@ export const spoken = t => String(t)
   .replace(/\s+\/\s+/g, ', ')
   .trim();
 // Quãng nghỉ ở dấu phẩy của Kokoro hay dài 0,40–0,51 s (cổng cấu trúc: ≤ 0,4 s) → rút còn KEEP_S. Ngưỡng lặng cao hơn cổng (−45 dB) 3 dB để trừ hao nén mp3.
-export const KEEP_S = 0.3, QUIET = 10 ** (-42 / 20);
+export const KEEP_S = 0.3;
+const QUIET = 10 ** (-42 / 20);
 /** pcm Float32 → bản rút quãng lặng GIỮA câu (lặng đầu/cuối giữ nguyên). */
 export function squeeze(pcm, sr = 24000) {
   const keep = Math.round(KEEP_S * sr), half = keep >> 1, cuts = [];
