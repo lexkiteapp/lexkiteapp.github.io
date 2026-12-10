@@ -22,3 +22,8 @@ Không đổi nội dung kho đề (do E1–E5), không tạo ảnh mới (chỉ
 
 ## Xong khi
 Mỗi dạng xuất hiện trong bài trộn ≥1 lần/bài khi đủ dữ liệu, chấm + XP + sổ lỗi đúng, âm thanh/ảnh đủ, ảnh QC sáng/tối × en/vi/ar/de qua CI, i18n 15 ngôn ngữ, mọi gate xanh.
+
+## Học từ siêu tốc (10/12, `#/vocab?fast=1`, gói lười `cpack/turbo`)
+10 từ/lượt: ảnh lớn + giọng mẫu → nói lại (bỏ qua được, nghe mẫu / giọng mình cạnh nhau) → chọn đúng tranh trong 4 → tổng kết số từ, thời gian.
+Từ: chỉ có ảnh đúng `từ#loại`; CEFR xếp lớp (mặc định A2) hoặc bậc trên, bỏ từ đã thuộc, chưa có thẻ lên trước. Lịch: Cards + FSRS sẵn có, hạn ≥ sáng mai, thẻ chưa đến hạn giữ nguyên.
+Cờ: mặc định bật; tắt `turbo='0'` / `lk.turbo` / `?turbo=0|1`. Ép ảnh (`VImg.forced`) vẫn tôn trọng `lk.vimg=0`, `vocab_img=false`, tiết kiệm dữ liệu. Chưa làm: sóng âm, thẻ ở Hôm nay.
