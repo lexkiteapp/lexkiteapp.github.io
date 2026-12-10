@@ -415,7 +415,8 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
   let n0x = 0;
   const LZCSS = n => /^(ux1|u1\w+|i18nx|i18nl)$/.test(n) ? [] : ['css/lazy-ui.css']; // CSS trang lười tách khỏi style.css (scripts/test/css-lazy.mjs) – ux1 vẽ ngay nên không chờ
   const need1 = n => bundleP[n] || (inflight++, bundleP[n] = manifest().then(() => Promise.all(BUNDLES[n].map(loadScript).concat([].concat(BCSS[n] || [], n === 'ux1' ? UX1X() : [], LZCSS(n)).map(loadCss)))).catch(e => { delete bundleP[n]; throw e; }).finally(() => { inflight--; }));
-  App.need = (...names) => Promise.all([...(window.I18N && I18N.lang() !== 'vi' ? ['i18nx', 'i18nl'].map(need1) : []), ...names.map(need1)]);
+  const LEXB = /^(readings|listening|writing|speak|mock)$/; // gói có js/lexis.js: kho từ (words) chạy TRƯỚC → Lexis dựng AWL/từ nối đủ (khớp vectors native skills/speak/write)
+  App.need = (...names) => Promise.all([...(window.I18N && I18N.lang() !== 'vi' ? ['i18nx', 'i18nl'].map(need1) : []), ...names.flatMap(n => LEXB.test(n) ? [need1('words'), need1(n)] : [need1(n)])]);
   App.loaded = n => !!bundleP[n];
   // 17/11 (mục 4 ngân sách khung, chừa chỗ ≥ 3 %): ai.js KHÔNG… APP-NOTES §23
   // hàm đồng bộ trả giá trị an toàn khi chưa tải (chỉ gọi sau… APP-NOTES §24
