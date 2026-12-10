@@ -139,7 +139,7 @@ for (let L = 0; L < LESSONS; L++) {
   const worstTaps = [...P.taps].sort((a, b) => b.ms - a.ms).slice(0, 6);
   const lazy = reqs.slice(r0).filter(x => /\.(js|css)$/.test(x.p)).length;
   res.lessons.push({
-    play, ev: { n: P.ev.length, inp: Math.max(0, ...P.ev.map(e => e.d)), p95: pct(P.ev.map(e => e.d), 95), worst: [...P.ev].sort((a, b) => b.d - a.d).slice(0, 6) }, ev: { n: P.ev.length, inp: Math.max(0, ...P.ev.map(e => e.d)), p95: pct(P.ev.map(e => e.d), 95), worst: [...P.ev].sort((a, b) => b.d - a.d).slice(0, 6) }, wallMs: wall, tap: { n: taps.length, p50: pct(taps, 50), p95: pct(taps, 95), max: Math.max(0, ...taps) }, worstTaps,
+    play, ev: { n: P.ev.length, inp: Math.max(0, ...P.ev.map(e => e.d)), p95: pct(P.ev.map(e => e.d), 95), worst: [...P.ev].sort((a, b) => b.d - a.d).slice(0, 6) }, wallMs: wall, tap: { n: taps.length, p50: pct(taps, 50), p95: pct(taps, 95), max: Math.max(0, ...taps) }, worstTaps,
     long: { n: P.long.length, max: Math.max(0, ...P.long.map(l => l.d)), sum: P.long.reduce((a, l) => a + l.d, 0), inTransMax: Math.max(0, ...longT.map(l => l.d)), inTransN: longT.length },
     loaf: { n: P.loaf.length, max: Math.max(0, ...P.loaf.map(l => l.d)), blocking: P.loaf.reduce((a, l) => a + l.b, 0), forcedLayoutMs: P.loaf.reduce((a, l) => a + l.sc.reduce((x, s) => x + s.fl, 0), 0) },
     frames: { n: dts.length, fps: fps(dts), p95dt: pct(dts, 95), over50: dts.filter(d => d > 50).length, trN: trFrames.length, trFps: fps(trFrames), trP95dt: pct(trFrames, 95) },

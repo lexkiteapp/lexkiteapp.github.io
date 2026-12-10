@@ -22,7 +22,9 @@ jobs:
       - name: Cài công cụ (ghim bản, thư mục riêng)
         run: npm i --prefix "$RUNNER_TEMP/lint" --no-audit --no-fund --ignore-scripts eslint@10.16.0 globals@17.15.0 jscpd@4.0.5 knip@6.55.0 typescript@5.6.3 @types/node@22.10.2
       - name: Ratchet
-        run: LINT_DEPS="$RUNNER_TEMP/lint" node scripts/lint-gate/run.mjs ${{ hashFiles('scripts/lint-gate/baseline.json') == '' && '--write' || '' }}
+        run: |
+          args=; [ -f scripts/lint-gate/baseline.json ] || args=--write
+          LINT_DEPS="$RUNNER_TEMP/lint" node scripts/lint-gate/run.mjs $args
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: lint-gate, path: out/lint-gate/, retention-days: 14, if-no-files-found: ignore }
@@ -33,10 +35,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }
-      - uses: github/codeql-action/init@v3
+      - uses: github/codeql-action/init@bd1677e6543e453c6fa94c1e3b3227af5a7d69d6 # v3
         with:
           languages: javascript-typescript
           build-mode: none
           config: |
             paths-ignore: [extension/app, web/cpack, web/packs, web/js/vendor, web/js/i18n, content, brand, '**/*.min.js']
-      - uses: github/codeql-action/analyze@v3
+      - uses: github/codeql-action/analyze@bd1677e6543e453c6fa94c1e3b3227af5a7d69d6 # v3

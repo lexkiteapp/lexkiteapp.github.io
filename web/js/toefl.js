@@ -231,7 +231,7 @@
     }
     return [...Array(len).keys()].reverse();
   };
-  function practiceSentence({ task, units, body }) {
+  function practiceSentence({ task, units, body, query }) {
     const items = units.flatMap(u => u.items);
     body.innerHTML = `<div class="card"><div class="lq-instr"><i>${esc(units[0].instr || '')}</i><br><span class="tiny">${t('Bấm cụm từ để đưa vào câu, bấm lại để bỏ ra; kéo để chèn vào giữa hoặc đổi chỗ.')}</span></div>
       ${items.map(it => `<div class="lq-item" data-bs="${it.n}" style="margin-bottom:.6rem"><div><span class="qn">${it.n}</span> <i>“${esc(it.prompt)}”</i></div>

@@ -41,13 +41,13 @@ RULES['no-unused-vars'] = ['error', { args: 'none', caughtErrors: 'none', vars: 
 
 const lang = (sourceType, ...sets) => ({ ecmaVersion: 'latest', sourceType, globals: Object.assign({}, ...sets) });
 export default [
-  { ignores: ['**/node_modules/**', '**/vendor/**', '**/*.min.js', 'extension/app/**', 'web/cpack/**', 'web/packs/**', 'web/js/i18n/**', 'i18n/**', 'content/**', 'brand/**', 'native/**', 'mobile/**', 'dist*/**', 'out/**'] },
+  { ignores: ['**/node_modules/**', '**/vendor/**', '**/*.min.js', '**/*.min.cjs', 'extension/app/**', 'web/cpack/**', 'web/packs/**', 'web/js/i18n/**', 'i18n/**', 'content/**', 'brand/**', 'native/**', 'mobile/**', 'dist*/**', 'out/**'] },
   { linterOptions: { reportUnusedDisableDirectives: 'off' } },
   { files: ['**/*.{js,cjs}'], languageOptions: lang('script', globals.node, globals.browser), rules: RULES },
   { files: ['**/*.mjs'], languageOptions: lang('module', globals.node, globals.browser), rules: RULES }, // browser: callback page.evaluate()
   // script trình duyệt: global dùng chung; biến cấp cao nhất được file khác dùng nên chỉ xét biến cục bộ
-  { files: ['web/**/*.js', 'extension/**/*.js'], languageOptions: lang('script', globals.browser, globals.serviceworker, globals.webextensions, { module: 'readonly' }, shared), rules: { ...RULES, 'no-unused-vars': ['error', { args: 'none', caughtErrors: 'none', vars: 'local' }] } },
-  { files: ['functions/**/*.js', 'workers/**/*.{js,mjs}'], languageOptions: lang('module', globals.serviceworker, globals.node), rules: RULES },
+  { files: ['web/**/*.js', 'extension/**/*.js'], languageOptions: lang('script', globals.browser, globals.serviceworker, globals.webextensions, { module: 'readonly', firebase: 'readonly', Capacitor: 'readonly', MetaAttr: 'readonly' }, shared), rules: { ...RULES, 'no-unused-vars': ['error', { args: 'none', caughtErrors: 'none', vars: 'local' }] } },
+  { files: ['functions/**/*.js', 'workers/**/*.{js,mjs}'], languageOptions: lang('module', globals.serviceworker, globals.node, { FixedLengthStream: 'readonly' }), rules: RULES },
   ...(inPage.length ? [{ files: inPage, languageOptions: { globals: shared } }] : []),
   ...(esm.length ? [{ files: esm, languageOptions: { sourceType: 'module' } }] : []),
 ];
