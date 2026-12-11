@@ -33,7 +33,10 @@ const pngs = []; const walk = d => fs.readdirSync(d, { withFileTypes: true }).fo
 const mk = (cfgv, hash = '#/', store = {}) => {
   const ls = { getItem: k => (k in store ? store[k] : null), setItem: (k, v) => { store[k] = String(v); } };
   if (cfgv) store['lk.cfg'] = JSON.stringify({ v: cfgv });
-  const g = { document: { head: { insertAdjacentHTML() {}, appendChild() {} }, createElement: () => ({}), querySelector: () => null }, localStorage: ls, location: { search: '', hash }, navigator: {}, Event: class {}, dispatchEvent() {}, addEventListener() {}, setTimeout: () => 0, clearTimeout() {}, Image: class { set src(v) { this.u = v; } }, matchMedia: () => ({ matches: false }),
+  const g = {
+    document: { head: { insertAdjacentHTML() {}, appendChild() {} }, createElement: () => ({}), querySelector: () => null },
+    localStorage: ls, location: { search: '', hash },
+    navigator: {}, Event: class {}, dispatchEvent() {}, addEventListener() {}, setTimeout: () => 0, clearTimeout() {}, Image: class { set src(v) { this.u = v; } }, matchMedia: () => ({ matches: false }),
     t: (k, v) => k.replace('{n}', v && v.n), App: {} };
   g.self = g; vm.createContext(g); g.window = g; for (const f of ['js/characters.js', 'js/teacher-slot.js', 'cpack/teacher/photo.js', 'cpack/teacher/live.js']) vm.runInContext(fs.readFileSync('web/' + f, 'utf8'), g); return { g, store };
 };
