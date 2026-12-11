@@ -112,23 +112,6 @@
       if (i < pool.length) await give();
     }
   }
-  // Từ ngữ pháp thuần (mạo từ, liên từ, giới từ rỗng nghĩa, trợ động từ): dạy trong câu, KHÔNG thành thẻ ôn / ô ghép "and – và"
-  const GRAM = new Set('a an the and or but of to in on at by for from with as be am is are was were will would shall that than'.split(' '));
-  const isFunc = w => GRAM.has(fold(w && w.word != null ? w.word : w));
-  // Bộ từ để LUYỆN: bỏ từ ngữ pháp ("and – và" không phải câu hỏi) rồi bù đủ số từ bằng more() = từ vừa học + từ cùng bộ lớn; không đủ 4 → giữ bộ gốc
-  function drill(list, more) {
-    const out = list.filter(w => !isFunc(w)); if (out.length === list.length) return list;
-    const has = new Set(out.map(w => fold(w.word)));
-    for (const w of more()) { if (out.length >= list.length) break; const k = fold(w.word); if (!has.has(k) && !isFunc(w)) { has.add(k); out.push(w); } }
-    return out.length >= 4 ? out : list;
-  }
-  // n từ đôi một khác nghĩa rõ (ghép từ/ghép tranh: "no – không" cạnh "not – không" là hai đáp án đúng); thiếu thì nới cho nghĩa gần nhau, KHÔNG bao giờ nhận nhãn trùng chữ
-  function distinct(list, n, opt = {}) {
-    const mean = memoMean(opt.mean || DEF_MEAN), out = [], L = list || [];
-    const same = (a, b) => fold(a.word) === fold(b.word) || fold(mean(a)) === fold(mean(b));
-    for (const near of [(a, b) => nearSynonym(a, b, mean), same]) for (const x of L) { if (out.length >= n) break; if (x && x.word && mean(x) && !out.includes(x) && !out.some(o => same(o, x) || near(o, x))) out.push(x); }
-    return out;
-  }
   // Trộn tất định theo seed (Fisher–Yates)
   function shuffle(arr, seed) { const a = arr.slice(), r = rng(hash(String(seed))); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
@@ -136,5 +119,5 @@
   // (🏃 run, 👂 hear, 🤔 think). Emoji đồ vật/nơi chốn cho từ trừu tượng (live 🏠, keep 🔒, provide 📦) dễ hiểu sai → ẩn.
   const HUMAN = /^(?:[\u{1F600}-\u{1F64F}\u{1F440}-\u{1F450}\u{1F466}-\u{1F487}\u{1F4AA}\u{1F590}-\u{1F596}\u{1F90C}-\u{1F93E}\u{1F970}-\u{1F97A}\u{1F9D0}-\u{1F9E0}\u{1F3C3}-\u{1F3CC}\u{1F6B4}-\u{1F6B6}\u{261D}\u{263A}\u{2639}\u{270A}-\u{270D}\u{1F483}\u{1F57A}\u{1FAE0}-\u{1FAF8}])/u;
   const picOk = w => !!w && (!!w.image || (!!w.emoji && w.emoji !== '📘' && (!w.pos || posOf(w.pos) === 'n' || HUMAN.test(w.emoji))));
-  g.Distract = { drill, isFunc, distinct, pick, pickAsync, warm, picOk, shuffle, nearSynonym, sameFamily, overlap, posOf, rng, hash };
+  g.Distract = { pick, pickAsync, warm, picOk, shuffle, nearSynonym, sameFamily, overlap, posOf, rng, hash };
 })(typeof window !== 'undefined' ? window : globalThis);

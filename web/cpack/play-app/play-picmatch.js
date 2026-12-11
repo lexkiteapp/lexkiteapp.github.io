@@ -9,7 +9,7 @@
     if (location.hash !== hash0) return;
     if (!ready) { try { g.UI.toast(t('Ảnh minh họa đang mở dần – thử chế độ khác nhé')); } catch (e) { /* bỏ qua */ } location.hash = '#/practice'; return; }
     const url = w => (g.VImg ? g.VImg.quizUrl(...App.imgKey(w)) : '');
-    const items = (g.Distract ? g.Distract.distinct(shuffle(cand.filter(url)), N, { mean }) : shuffle(cand.filter(url)).slice(0, N)).map(w => ({ w, url: url(w), miss: 0, hint: 0, ok: false }));
+    const items = shuffle(cand.filter(url)).slice(0, N).map(w => ({ w, url: url(w), miss: 0, hint: 0, ok: false }));
     if (items.length < 4) return emptySource(src);
     const M = items.length, t0 = Date.now();
     let order = shuffle(items.map((_, i) => i)), sel = -1, hints = 0, matched = 0, misses = 0, bad = -1, over = false, T = null, root;
@@ -44,7 +44,7 @@
     }
     async function grade(it) {
       const k = key(it.w.word), c = state.cards[k];
-      if (it.miss) g.PlayBlitz.miss(it.w);
+      if (it.miss && App.logMistake) App.logMistake({ kind: 'vocab', q: g.I18N.tk('Nghĩa của “{word}”?', { word: it.w.word }), a: it.w.word });
       if (!B || !B.isDue(c, endOfToday())) return;
       c.srs = SRS.review(c.srs, it.miss || it.hint ? 1 : 2); state.cards[k] = c;
       try { await Cards.update(c); state.stats = await Stats.logReview(false); } catch (e) { /* lưu lỗi: lần sau chấm lại */ }

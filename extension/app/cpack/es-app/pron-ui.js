@@ -25,9 +25,6 @@
   const rnd = a => a.map(v => [Math.random(), v]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
   const href = (tp, m) => `#/practice/${C().route}?tp=${tp}&m=${m}`;
   let S = null;
-  // Từ tiếng Tây Ban Nha đồng âm hoàn toàn (b = v · h câm · seseo): chính tả một từ rời không có ngữ cảnh để phân biệt
-  const HOMO = ['casa caza', 'vaca baca', 'coser cocer', 'hola ola', 'hecho echo', 'hay ay', 'tubo tuvo', 'votar botar', 'cierra sierra', 'abrazar abrasar'].map(x => x.split(' '));
-  const twin = (a, b) => TL === 'es' && HOMO.some(p => p.includes(noAcc(a).trim()) && p.includes(noAcc(b).trim()));
 
   // Danh sách chủ đề: giải thích (ngôn ngữ người học) + từ mẫu bấm nghe + 3 lối vào bài
   function hub() {
@@ -110,8 +107,7 @@
   function check() {
     if (S.checked) return; const it = S.items[S.i];
     if (it.k === 'pp') return grade(S.pick === it.a);
-    const given = ($('#lsnIn') || {}).value || '', ok = QE.gradeGap({ a: [it.a], tl: 1 }, 0, given).ok;
-    if (!ok && twin(it.a, given)) return grade(true, given, `${it.a} = ${given.trim()} 🔊`); // đồng âm (vaca/baca, hola/ola): nghe không phân biệt được → đúng, kèm nhắc cách viết của từ này
+    const given = ($('#lsnIn') || {}).value || '', ok = QE.gradeGap({ a: [it.a] }, 0, given).ok;
     if (!ok && noAcc(given) === noAcc(it.a)) return grade(true, given, C().acc(it.a)); // thiếu dấu (tilde es · é è ç fr) vẫn đúng kèm nhắc
     grade(ok, given);
   }

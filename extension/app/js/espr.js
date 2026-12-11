@@ -31,8 +31,7 @@
   function wordItems(wo) {
     const W = wo.words.filter(x => x && x.w && x.g), rnd = a => a.map(v => [Math.random(), v]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
     return rnd(W.map((x, k) => {
-      const oth = rnd(W.filter(y => y.w !== x.w && y.g !== x.g)).filter((y, i, a) => a.findIndex(z => z.g === y.g || z.w === y.w) === i).slice(0, 3); // hai từ cùng nghĩa trong ngày → không hai ô giống nhau
-      if (oth.length < 2) return null;
+      const oth = rnd(W.filter(y => y.w !== x.w && y.g !== x.g)).slice(0, 3); if (oth.length < 2) return null;
       const m = x.ex && new RegExp('(^|[^\\p{L}])' + reEsc(x.w) + '(?![\\p{L}])', 'u').exec(x.ex); // đúng chữ hoa/thường: đáp án không lộ vì viết hoa đầu câu
       if (m && k % 2) return ['v', '', x.ex.slice(0, m.index + m[1].length) + '___' + x.ex.slice(m.index + m[0].length), x.w, rnd([x.w].concat(oth.map(y => y.w))), x.g];
       return ['m', '', x.w, x.g, rnd([x.g].concat(oth.map(y => y.g))), x.w];
@@ -194,7 +193,7 @@
     let ok, note = '', given = build ? S.tiles.map(i => it[4][i]).join(' ') : typed ? ($('#lsnIn') || {}).value || '' : S.pick;
     if (build) ok = given === ans; // thẻ = đúng các chữ của câu → so nguyên văn
     else if (typed) {
-      ok = QE.gradeGap({ a: [ans], tl: 1 }, 0, given).ok;
+      ok = QE.gradeGap({ a: [ans] }, 0, given).ok;
       if (!ok && noAcc(given).trim() === noAcc(ans)) { ok = true; note = C().acc(ans); }
     } else ok = given === ans;
     if (window.SkillAcc && !S.wo) SkillAcc.rec(typed || build ? 'type' : 'mcq', ok, 0, TL); // năng lực theo ngôn ngữ đích cho phiên kế (pick)

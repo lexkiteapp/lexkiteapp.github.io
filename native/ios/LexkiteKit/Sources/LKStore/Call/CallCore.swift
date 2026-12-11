@@ -603,8 +603,8 @@ public struct CallSummary: Sendable {
     /// answers that were neither tapped nor typed
     public let voiced: Int
     public let xp: Int
-    /// `App.reward({ spoken, talks, xp })`
-    public var reward: [String: Int] { ["spoken": voiced, "talks": recap.turns.count - voiced, "xp": xp] }
+    /// `App.reward({ spoken, xp })`
+    public var reward: [String: Int] { ["spoken": voiced, "xp": xp] }
 
     public static func make(script: CallScript, log: [CallLogEntry], secs: Int, engine: CallEngine) -> CallSummary {
         let r = engine.recap(script, log), R = engine.rules

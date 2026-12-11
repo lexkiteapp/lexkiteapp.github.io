@@ -24,20 +24,11 @@ object Qe {
 object ChoiceKit {
     private val CONTR = listOf("\\bcan't\\b" to "cannot", "\\bcan not\\b" to "cannot", "\\bwon't\\b" to "will not", "\\bshan't\\b" to "shall not", "\\bain't\\b" to "is not", "n't\\b" to " not",
         "\\bi'm\\b" to "i am", "'re\\b" to " are", "'ve\\b" to " have", "'ll\\b" to " will", "\\blet's\\b" to "let us", "\\b(it|he|she|that|there|what|who|where|here)'s\\b" to "$1 is", "'d\\b" to " would").map { Regex(it.first) to it.second }
-    /** UK → US spelling, sure stems only (choice-kit.js us). */
-    private val US = listOf("^(un|dis|mis)?(col|fav|hon|lab|neighb|behavi|flav|hum|rum|harb|arm|vap|vig|od|splend|endeav|parl|sav|tum|glam)our" to "$1$2or",
-        "^(\\w*(?:cent|theat|met|lit|fib|meag|spect|calib|somb))re(s?)$" to "$1er$2",
-        "^(\\w*(?:organ|real|recogn|apolog|critic|emphas|minim|maxim|summar|util|special|general|modern|standard|priorit|memor|civil|visual|final))is(e[drs]?|ing|ations?)$" to "$1iz$2",
-        "^(\\w*(?:anal|paral|catal))ys(e[drs]?|ing)$" to "$1yz$2",
-        "^(trave|cance|labe|mode|leve|counse|jewe|marve)ll(ed|ing|ers?)$" to "$1l$2",
-        "^(\\w*(?:dial|catal|anal))ogue(s?)$" to "$1og$2",
-        "^grey" to "gray").map { Regex(it.first) to it.second }
     fun canon(s: String?): String {
         var x = WS_RUN.replace(Normalizer.normalize(s ?: "", Normalizer.Form.NFC).lowercase().replace(Regex("[’‘`´]"), "'").replace(Regex("[“”]"), "\""), " ").jsTrim()
         x = x.replace(Regex("^[\"'(]+|[\"')]+\\z"), "").replace(Regex("[.!?,;:…]+\\z"), "").replace(Regex("\\s+([.,!?;:])"), "$1").jsTrim()
         for ((re, to) in CONTR) x = re.replace(x, to)
-        x = Normalizer.normalize(Normalizer.normalize(x, Normalizer.Form.NFD).replace(Regex("[\u0300-\u0302\u0308\u0327]"), ""), Normalizer.Form.NFC).replace(Regex("[-‐‑–]+"), " ")
-        return WS_RUN.replace(x, " ").jsTrim().split(" ").joinToString(" ") { w -> US.fold(w) { a, (re, to) -> re.replace(a, to) } }
+        return WS_RUN.replace(x, " ").jsTrim()
     }
     /** Damerau-style edit distance capped at 2 (a swap of two neighbours is one slip). */
     private fun lev(a: String, b: String): Int {
@@ -118,7 +109,7 @@ object Practice {
     /** pool(src): normalized words `{word,ipa,vi,ex,def,pos,emoji,image,audio,level,topic}`. `shuffle` null keeps order (tests). */
     fun pool(src: String?, cards: Map<String, JsonObject>, words: WebWords?, now: Long, shuffle: Random? = Random.Default, meanOf: (JsonObject) -> String = CardMath::meanOf): List<JsonObject> {
         val all = cards.values
-        val withVi = all.filter { CardMath.hasMean(it) }
+        val withVi = all.filter { it.gt("vi") }
         var list: List<JsonObject> = when {
             src == "due" -> CardMath.dueList(all, now, practicable = true)
             src == "weak" -> withVi.filter { c -> val s = CardMath.srsOf(c); s.gn("lapses") > 0 || (if (s["D"] != null && s["D"] !is kotlinx.serialization.json.JsonNull) s.gn("D") >= 7 else (s.gt("ef") && s.gn("ef") < 2.3)) }

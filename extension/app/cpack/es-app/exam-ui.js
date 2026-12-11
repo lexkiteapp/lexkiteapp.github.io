@@ -98,7 +98,7 @@
     if (S.checked) return; const it = S.items[S.i], mc = S.p === 'dk' || (S.p === 'rd' && C.mc), cl = mc || S.p === 'rd', ans = mc ? it[2][it[3]] : cl ? it[1] : it[0], given = cl ? S.pick : ($('#lsnIn') || {}).value || '';
     let ok, note = '';
     if (cl) ok = given === ans;
-    else { ok = QE.gradeGap({ a: [ans], tl: 1 }, 0, given).ok; if (!ok && fold(given).replace(C.dict, ' ').replace(/\s+/g, ' ').trim() === fold(ans).replace(C.dict, ' ').replace(/\s+/g, ' ').trim()) { ok = true; note = C.note(ans); } }
+    else { ok = QE.gradeGap({ a: [ans] }, 0, given).ok; if (!ok && fold(given).replace(C.dict, ' ').replace(/\s+/g, ' ').trim() === fold(ans).replace(C.dict, ' ').replace(/\s+/g, ' ').trim()) { ok = true; note = C.note(ans); } }
     S.checked = true; if (ok) S.ok++; S.run = ok ? S.run + 1 : 0; S.best = Math.max(S.best, S.run);
     document.querySelectorAll('#lsnBody button, #lsnIn').forEach(x => { x.disabled = true; });
     try { if (window.Sfx) { (ok ? Sfx.correct : Sfx.wrong)(); Sfx.verdict(ok, ans); } } catch (e) { /* bỏ qua */ } // âm + aria-live đúng/sai

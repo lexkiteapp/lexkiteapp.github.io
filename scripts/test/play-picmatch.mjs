@@ -53,7 +53,7 @@ for (let i = 1; i < 6; i++) { const cs = $$('#pmCards [data-c]')[i]; if (cs.disa
 for (let k = 0; k < 8 && !$('#lsn.gend'); k++) await tick();
 assert.ok($('#lsn.gend'), 'ghép hết → màn kết GameEnd');
 assert.equal(rewards.length, 1); assert.equal(rewards[0].picmatch, 1); assert.ok(rewards[0].xp >= 5 && rewards[0].xp <= 40, 'XP theo luật game (trần 40)');
-assert.ok(mistakes.some(m => m.ref === w0 && m.answer), 'từ ghép sai vào sổ lỗi kèm ref + đáp án'); assert.equal(done[0].mode, 'picmatch');
+assert.ok(mistakes.some(m => m.a === w0), 'từ ghép sai vào sổ lỗi'); assert.equal(done[0].mode, 'picmatch');
 assert.ok($('#lsnAgain'), 'nút chính Chơi lại');
 // ảnh tắt (cờ vocab_img) → toast + về Luyện tập, không vào game trống
 imgOn = false; w.location.hash = '#/practice/picmatch'; await w.PlayPicmatch.run(H, 'deck');

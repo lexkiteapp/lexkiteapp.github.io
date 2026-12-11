@@ -56,10 +56,9 @@
 
   const unitsFlat = () => STAGES.flatMap(s => s.units.map(u => ({ stage: s, topic: App.topicOf(u) })).filter(x => x.topic));
   const doneMap = () => { const d = state.game.unitDone || {}; return new Proxy(d, { get: (o, k) => o[k] || o[parentOf(k)] }); };
-  const isFunc = w => !!(window.Distract && Distract.isFunc(w));
   function learnedPct(t) {
-    const ws = t.words.filter(w => !isFunc(w)); // and/of/the không có thẻ
-    return ws.length ? ws.filter(w => { const c = state.cards[w.word.toLowerCase()]; return c && c.srs.last; }).length / ws.length : 0;
+    const n = t.words.filter(w => { const c = state.cards[w.word.toLowerCase()]; return c && c.srs.last; }).length;
+    return n / t.words.length;
   }
   function unitState(S, stg) { // S/stg: chặng + chặng bắt đầu của gói học khác (tracks.js); mặc định lộ trình IELTS gốc
     const list = S ? S.flatMap(s => s.units.map(u => ({ stage: s, topic: App.topicOf(u) })).filter(x => x.topic)) : unitsFlat();
@@ -110,7 +109,7 @@
     if (!prev && pct >= 80) {
       // Thêm từ của bài vào flashcard để hệ thống nhắc ôn đúng thời điểm vàng
       const t = App.topicOf(id);
-      if (t) for (const w of t.words) if (!App.inDeck(w.word) && !isFunc(w)) await App.addWord(w, null, { silent: true });
+      if (t) for (const w of t.words) if (!App.inDeck(w.word)) await App.addWord(w, null, { silent: true });
       return true;
     }
     return false;

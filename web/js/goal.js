@@ -155,7 +155,7 @@
     $('#gExam').onchange = e => { const ex = e.target.value, t2 = $('#gTarget'), [, mn, mx, df] = SCALE[ex], v = +t2.value >= mn && +t2.value <= mx && (ex === 'general') === (t2.tagName === 'SELECT') ? +t2.value : df; t2.outerHTML = targetField(ex, v, t2.className); };
     $('#gSave').onclick = async () => {
       const exam = $('#gExam').value, target = +$('#gTarget').value, date = $('#gDate').value;
-      if (!date || date <= Core.todayKey()) return toast(t('Chọn ngày thi trong tương lai'));
+      if (!date || new Date(date) < Date.now()) return toast(t('Chọn ngày thi trong tương lai'));
       const [, mn, mx] = SCALE[exam];
       if (!(target >= mn && target <= mx)) return toast(t('Điểm {exam} từ {a} đến {b}', { exam: NAME[exam], a: App.goalLabel({ exam, target: mn }), b: App.goalLabel({ exam, target: mx }) }));
       state.settings.goal = { exam, target, date, at: Date.now() }; state.settings.exam = exam; state.settings.examTarget = App.goalLabel({ exam, target }); await App.saveSettings();

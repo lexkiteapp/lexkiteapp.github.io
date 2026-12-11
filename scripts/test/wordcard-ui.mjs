@@ -4,13 +4,38 @@
 // nút chấm có tên trợ năng + phím tắt 1–4. Chạy: node scripts/test/wordcard-ui.mjs
 import fs from 'node:fs';
 import path from 'node:path';
-import { bootApp } from './lib/app-dom.mjs';
+import { createRequire } from 'node:module';
+import jsdom from 'jsdom';
+const require = createRequire(import.meta.url);
+const { JSDOM } = jsdom;
 const WEB = 'web';
 let n = 0, fails = 0; const ok = (c, m) => { n++; if (!c) { fails++; console.log('✗', m); } };
+const html = fs.readFileSync(path.join(WEB, 'app', 'index.html'), 'utf8');
+const scripts = [...html.matchAll(/<script(?: defer)? src="([^"]+)"><\/script>/g)].map(m => m[1]);
 const css = (fs.readFileSync(path.join(WEB, 'css/style.css'), 'utf8') + fs.readFileSync(path.join(WEB, 'css/lazy-ui.css'), 'utf8'));
-const NOTE = { curriculum: JSON.parse(fs.readFileSync(path.join(WEB, 'js/notes/c.json'), 'utf8')).curriculum }, said = [];
-const { w, errors, tick, $, $$, go, until, click } = await bootApp({ css, said, fetch: u => (/js\/notes\/c\.json/.test(u) ? NOTE : null) });
+const vc = new jsdom.VirtualConsole(); vc.on('jsdomError', e => { if (!/Not implemented|Could not parse CSS/.test(e.message)) console.error(e.message); });
+const dom = new JSDOM(html.replace(/<!--hero-->[\s\S]*?<!--\/hero-->/, '').replace(/<script(?: defer)? src="[^"]+"><\/script>/g, '').replace(/<link[^>]+>/g, '').replace('</head>', `<style>${css}</style></head>`), { url: 'http://localhost/app/#/home', runScripts: 'outside-only', pretendToBeVisual: true, virtualConsole: vc });
+const w = dom.window, errors = [];
+w.addEventListener('error', e => errors.push(e.message));
+w.console.error = (...a) => errors.push(a.join(' '));
+w.scrollTo = () => {}; w.HTMLElement.prototype.scrollIntoView = () => {}; w.matchMedia = () => ({ matches: false, addEventListener() {} });
+w.CSS = { escape: s => s };
+const NOTE = { curriculum: JSON.parse(fs.readFileSync(path.join(WEB, 'js/notes/c.json'), 'utf8')).curriculum };
+w.fetch = async url => /js\/notes\/c\.json/.test(String(url)) ? { ok: true, status: 200, json: async () => NOTE, text: async () => JSON.stringify(NOTE) } : { ok: false, status: 404, json: async () => ({}), text: async () => '' };
+for (const f of scripts) { try { w.eval(fs.readFileSync(path.join(WEB, f), 'utf8')); } catch (e) { errors.push(f + ': ' + e.message); } }
+require('./lazyfix.js')(w, fs, path, WEB, errors);
+const tick = (ms = 40) => new Promise(r => setTimeout(r, ms));
+const $ = (s, r = w.document) => r.querySelector(s), $$ = (s, r = w.document) => [...r.querySelectorAll(s)];
+const go = async (h, ms = 150) => { w.location.hash = h; await tick(ms); };
 const txt = s => ($(s) || {}).textContent || '';
+const click = el => el && el.dispatchEvent(new w.MouseEvent('click', { bubbles: true, cancelable: true }));
+const until = async (f, ms = 3000) => { const t0 = Date.now(); while (!f() && Date.now() - t0 < ms) await tick(30); return f(); };
+const said = []; w.UI.speak = (...a) => { said.push(a[0]); }; // app.js giữ tham chiếu speak lúc nạp → chặn ở tầng TTS
+if (w.speechSynthesis) w.speechSynthesis.speak = u => said.push(u.text); else w.speechSynthesis = { speak: u => said.push(u.text), cancel() {}, getVoices: () => [], pause() {}, resume() {} };
+w.SpeechSynthesisUtterance = w.SpeechSynthesisUtterance || function (t) { this.text = t; };
+w.Audio = function () { return { play: async () => { said.push('audio'); }, pause() {}, addEventListener() {} }; };
+
+await tick(300); await go('#/welcome/setup'); for (let i = 0; i < 60 && !$('#go'); i++) { if ($('#obNext')) $('#obNext').click(); await tick(100); } if ($('#go')) $('#go').click(); await tick(1500); // thiết lập từng bước (onboard.js): bấm Tiếp tục tới màn cuối rồi Bắt đầu
 ok(w.WordCard && typeof w.WordCard.parseErrors === 'function', 'nạp module wordcard (bundle lười)');
 
 // ===== Bộ tách dữ liệu =====

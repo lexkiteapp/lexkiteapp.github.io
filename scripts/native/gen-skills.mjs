@@ -94,7 +94,7 @@ export async function mk(o = {}) {
   app.inDeck = w => !!state.cards[String(w).toLowerCase()];
   app.viHtml = vm.runInContext(`(function(esc, I18N){ return ${VIHTML}; })`, sb)(sb.UI.esc, sb.I18N);
   const dict = o.dict || {};
-  sb.Dict = { asForm: e => e, quick: async w => { calls.dict.push(['quick', w]); return dict.quick === undefined ? null : typeof dict.quick === 'function' ? dict.quick(w) : dict.quick; },
+  sb.Dict = { quick: async w => { calls.dict.push(['quick', w]); return dict.quick === undefined ? null : typeof dict.quick === 'function' ? dict.quick(w) : dict.quick; },
     lookup: async (w, op) => { calls.dict.push(['lookup', w, clone(op)]); return dict.lookup === undefined ? null : typeof dict.lookup === 'function' ? dict.lookup(w) : dict.lookup; },
     translateVi: async s => { calls.dict.push(['translateVi', s]); return 'VI:' + s; }, translateTo: async (s, L) => { calls.dict.push(['translateTo', s, L]); return L.toUpperCase() + ':' + s; } };
   for (const f of ['web/js/plan.js']) E.load(f);

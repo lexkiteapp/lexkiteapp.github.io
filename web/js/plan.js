@@ -23,9 +23,7 @@
     }
     return null;
   };
-  // lỗi game cũ thiếu ref/answer (chỉ có a)
-  const heal = x => { if (!x.a || x.ref) return 0; const k = String(x.a).toLowerCase(), w = state.cards[k] || (window.IELTS_DATA && IELTS_DATA.INDEX[k]), m = w && App.meanOf(w); if (!m) return 0; x.ref = x.a; x.answer = m; delete x.a; return 1; };
-  const migrate = list => { let ch = 0; for (const x of list) ch += heal(x); for (const x of list) for (const f of LZ) if (typeof x[f] === 'string' && !x[f + 'K']) { const o = unkey(x[f]); if (o) { x[f + 'K'] = o; ch++; } } return ch; };
+  const migrate = list => { let ch = 0; for (const x of list) for (const f of LZ) if (typeof x[f] === 'string' && !x[f + 'K']) { const o = unkey(x[f]); if (o) { x[f + 'K'] = o; ch++; } } return ch; };
   App.logMistake = m => (mLock = mLock.then(async () => {
     const list = await Store.get('mistakes', []);
     m = { ...m }; for (const f of LZ) if (m[f] && typeof m[f] === 'object') { m[f + 'K'] = m[f]; m[f] = t(m[f].k, m[f].v); }

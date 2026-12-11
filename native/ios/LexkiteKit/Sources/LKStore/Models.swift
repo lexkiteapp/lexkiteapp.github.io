@@ -16,7 +16,7 @@ public final class CardModel {
     public var reps: Int
     /// `activity(c)` – last activity used by the merge
     public var activity: Double
-    /// has a meaning (`vi`, `def` or `gl`) – practicable for the 'due' source
+    /// has a meaning (`vi`) – practicable for the 'due' source
     public var hasMeaning: Bool
     /// slim card JSON (sync.js slim()), lossless
     public var payload: Data
@@ -32,7 +32,7 @@ public final class CardModel {
         last = srs?["last"]?.int64
         reps = Int(JSON.orZero(srs?["reps"]))
         activity = SyncMerge.activity(card)
-        hasMeaning = JSON.truthy(card["vi"]) || JSON.truthy(card["def"]) || JSON.truthy(card["gl"])
+        hasMeaning = JSON.truthy(card["vi"])
         payload = card.data
     }
     public var json: JSON { (try? JSON.parse(payload)) ?? .object([:]) }
