@@ -75,16 +75,16 @@
       <a href="#/pron" class="small">← ${t('Thư viện phát âm')}</a>
       <div class="grid" style="grid-template-columns:minmax(0,1fr) 220px;align-items:center;margin:.7rem 0 1rem" id="pHead">
         <div class="card hero-main" style="min-height:100%">
-          <div class="row nowrap"><div class="ipa-big">${esc(x.ipa)}</div><div><h1 style="margin:0;color:#fff">${esc(x.title)}</h1>
+          <div class="row nowrap"><div class="ipa-big">${esc(x.ipa)}</div><div><h1 style="margin:0;color:#fff">${esc(L(x, 'title'))}</h1>
             <div class="row" style="margin-top:.4rem">${m.voiced != null ? `<span class="chip" style="background:rgba(255,255,255,.2);color:#fff">${m.voiced ? t('hữu thanh (rung cổ)') : t('vô thanh (không rung)')}</span>` : ''}${m.long && !m.to ? `<span class="chip" style="background:rgba(255,255,255,.2);color:#fff">${t('âm dài ː')}</span>` : ''}${m.to ? `<span class="chip" style="background:rgba(255,255,255,.2);color:#fff">${t('nguyên âm đôi')}</span>` : ''}${m.place ? `<span class="chip" style="background:rgba(255,255,255,.2);color:#fff">${placeVi(m.place) || m.place}</span><span class="chip" style="background:rgba(255,255,255,.2);color:#fff">${mannerVi(m.manner, m.lateral) || m.manner || ''}</span>${m.aspirated ? `<span class="chip" style="background:rgba(255,255,255,.2);color:#fff">${t('bật hơi đầu từ')}</span>` : ''}` : ''}</div></div></div>
-          <p style="margin:.8rem 0 0;opacity:.95">${esc(x.how)}</p>
+          <p style="margin:.8rem 0 0;opacity:.95">${esc(L(x, 'how'))}</p>
         </div>
         <div class="card" style="text-align:center">${mouthSvg(m) || `<div style="font-size:3.5rem">${x.emoji}</div>`}</div>
       </div>
       ${x.rules ? `<div class="card"><h3>📋 ${t('Quy tắc')}</h3><div class="grid g3">${x.rules.map(r => `<div class="sortbox"><b style="font-size:1.2rem">${esc(r.label)}</b><div class="small muted">${esc(r.when)}</div><div class="row center" style="margin-top:.4rem">${(r.ex || []).map(w => `<button class="chip" data-speak="${esc(w)}" style="border:0;cursor:pointer">🔊 ${esc(w)}</button>`).join('')}</div></div>`).join('')}</div></div>` : ''}
       <div class="grid g2" style="margin-top:1rem">
         <div class="g-mistake"><b>🇻🇳 ${t('Lỗi hay gặp')}</b><div class="small" style="margin-top:.3rem">${esc(x.vn)}</div></div>
-        <div class="g-tip">💡 ${esc(x.tip)}</div>
+        <div class="g-tip">💡 ${esc(L(x, 'tip'))}</div>
       </div>
 
       <div class="card" style="margin-top:1rem"><div class="row between"><h3 style="margin:0">🗣️ ${t('Luyện từ ({n})', { n: x.words.length })}</h3><span class="small muted">${t('Bấm 🔊 nghe mẫu → 🎙️ nói → xem điểm')}</span><button class="btn sm ghost" id="pNoS" data-lk-skip>${t('Bỏ qua')}</button></div>
