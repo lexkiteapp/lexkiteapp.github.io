@@ -73,7 +73,7 @@ for (const vp of VPS) for (const scheme of vp.schemes) {
   await open();
   for (const route of ROUTES) {
     if (only && !only.includes(route)) continue;
-    if (Date.now() > DEADLINE) { rows.push({ tag, route, bad: [], warn: [{ rule: 'skipped', el: 'hết ngân sách thời gian' }] }); continue; }
+    if (Date.now() > DEADLINE) { rows.push({ tag, route, bad: [{ rule: 'budget', el: 'hết 22 phút – route chưa đo' }], warn: [] }); continue; }
     try {
     await page.evaluate(h => { document.getElementById('saSim')?.remove(); location.hash = '#/' + h; scrollTo(0, 0); }, route);
     await page.waitForTimeout(900);
