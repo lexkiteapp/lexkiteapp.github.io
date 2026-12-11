@@ -16,6 +16,8 @@ object TeacherPhoto {
 
     /** Display name (web `Chars.name`). */
     fun name(who: String): String { val p = people[who] ?: return who.replaceFirstChar { it.titlecase() }; return if (enabled) p.name else p.flatName }
+    /** "{a}" / "{b}" in a text from the content data → the two names. */
+    fun fill(s: String): String = s.replace("{a}", name("ama")).replace("{b}", name("carlos"))
     fun expression(who: String, pose: String): String = person(who).poses[pose] ?: "neutral"
 
     /** Expression while no pose is held: speaking / listening / at rest. */

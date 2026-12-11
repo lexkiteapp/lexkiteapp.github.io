@@ -108,7 +108,7 @@ fun SkillsHubRoute(open: (String) -> Unit) {
                 // M4 P09: writing (screens in :feature-vocab, WORD_ROUTES)
                 Triple("write", "✍️", "Phòng viết"), Triple("task1", "📈", "Writing Task 1"), Triple("criteria", "📊", "Tiêu chí chấm IELTS"), Triple("qstats", "📊", "Tiến bộ theo kỹ năng và dạng câu hỏi")))
             {
-                val label = tr.src(key).replace("{a}", com.lexkite.app.core.generated.TeacherPhoto.name("ama")).replace("{b}", com.lexkite.app.core.generated.TeacherPhoto.name("carlos"))
+                val label = com.lexkite.app.core.generated.TeacherPhoto.fill(tr.src(key))
                 LKCard(onClick = { open(r) }, label = label) { Body(emoji + " " + label, style = LKType.titlePill) }
             }
         }

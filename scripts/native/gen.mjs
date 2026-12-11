@@ -302,7 +302,9 @@ for (const a of teachBundle()) {
   const { people, files } = (await import('./chars.mjs')).teacherPhotos(), W = Object.keys(people), src = 'web/cpack/teacher/photo.js (scripts/native/chars.mjs)';
   for (const f of files) { putBin(`${SHARED}/${f.rel}`, f.bytes); putBin(`${IOS}/Sources/LKDesign/Resources/${f.rel}`, f.bytes); }
   const DOC = 'Photo teachers: role "ama" = Emma, "carlos" = James (AI-generated illustrations). Same pose → expression map as the web; files are bundled at teach/photo/<id>/<expression>.webp.';
-  put(`${IOS}/Sources/LKCore/Generated/TeacherPhoto.swift`, HEAD(src) + `/// ${DOC}
+  put(`${IOS}/Sources/LKCore/Generated/TeacherPhoto.swift`, HEAD(src) + `import Foundation
+
+/// ${DOC}
 public enum TeacherPhoto {
     public struct Person: Sendable { public let id: String, name: String, flatName: String; public let width: Double, height: Double; /// head + shoulders square (web avatar): left edge and side, as a share of the width
         public let cropX: Double, cropSide: Double; public let poses: [String: String] }
@@ -314,6 +316,8 @@ ${W.map(k => { const x = people[k]; return `        "${k}": Person(id: "${x.id}"
     public static func person(_ who: String) -> Person { people[who] ?? people["ama"]! }
     /// Display name (web \`Chars.name\`).
     public static func name(_ who: String) -> String { guard let p = people[who] else { return who.prefix(1).uppercased() + who.dropFirst() }; return enabled ? p.name : p.flatName }
+    /// "{a}" / "{b}" in a text from the content data → the two names.
+    public static func fill(_ s: String) -> String { s.replacingOccurrences(of: "{a}", with: name("ama")).replacingOccurrences(of: "{b}", with: name("carlos")) }
     public static func expression(_ who: String, pose: String) -> String { person(who).poses[pose] ?? "neutral" }
     /// Expression while no pose is held: speaking / listening / at rest.
     public static func base(speaking: Bool, emotion: String) -> String { speaking ? "speak" : emotion == "listen" ? "attentive" : "neutral" }
@@ -337,6 +341,8 @@ ${W.map(k => { const x = people[k]; return `        "${k}" to Person("${x.id}", 
 
     /** Display name (web \`Chars.name\`). */
     fun name(who: String): String { val p = people[who] ?: return who.replaceFirstChar { it.titlecase() }; return if (enabled) p.name else p.flatName }
+    /** "{a}" / "{b}" in a text from the content data → the two names. */
+    fun fill(s: String): String = s.replace("{a}", name("ama")).replace("{b}", name("carlos"))
     fun expression(who: String, pose: String): String = person(who).poses[pose] ?: "neutral"
 
     /** Expression while no pose is held: speaking / listening / at rest. */
