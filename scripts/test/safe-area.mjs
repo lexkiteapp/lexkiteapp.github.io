@@ -48,10 +48,11 @@ const measure = ([sat, sab]) => {
 
 const guard = (p, ms) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('treo > ' + ms / 1000 + 's')), ms))]);
 const DEADLINE = Date.now() + 22 * 60e3; // CI cho 30 phút: quá 22 phút thì ghi báo cáo phần đã đo, không để job bị huỷ mất ảnh
-const browser = await chromium.launch(), rows = []; let shots = 0;
+const LOG = []; // lỗi console của trang hiện tại (in khi sập để biết nguyên nhân)
+const browser = await chromium.launch({ args: ['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream'] }), rows = []; // micro/camera giả như máy thật đã cấp quyền (màn gọi, nói) let shots = 0;
 for (const vp of VPS) for (const scheme of vp.schemes) {
   const ins = INSETS[vp.os], tag = `${vp.os}${vp.w}-${scheme}`;
-  const ctx = await browser.newContext({ viewport: { width: vp.w, height: vp.h }, isMobile: true, hasTouch: true, colorScheme: scheme, locale: 'vi', reducedMotion: 'reduce' });
+  const ctx = await browser.newContext({ viewport: { width: vp.w, height: vp.h }, permissions: ['microphone', 'camera'], isMobile: true, hasTouch: true, colorScheme: scheme, locale: 'vi', reducedMotion: 'reduce' });
   await noProd(ctx);
   await ctx.addInitScript(os => {
     try { localStorage.setItem('lk.es', '1'); } catch (e) { /* riêng tư */ }
@@ -61,7 +62,9 @@ for (const vp of VPS) for (const scheme of vp.schemes) {
   }, vp.os);
   let page;
   const open = async (sim = true, nat = true) => {
-  page = await ctx.newPage(); const ev = page.evaluate.bind(page); page.evaluate = (...a) => guard(ev(...a), 25e3); const cdp = await ctx.newCDPSession(page);
+  page = await ctx.newPage(); LOG.length = 0;
+  page.on('console', m => { if (m.type() === 'error') LOG.push(m.text().slice(0, 140)); }); page.on('pageerror', e => LOG.push('pageerror ' + String(e.message).slice(0, 140))); page.on('crash', () => LOG.push('renderer-crash'));
+  const ev = page.evaluate.bind(page); page.evaluate = (...a) => guard(ev(...a), 25e3); const cdp = await ctx.newCDPSession(page);
   if (sim) await cdp.send('Emulation.setSafeAreaInsetsOverride', { insets: { top: ins.top, bottom: ins.bottom, left: 0, right: 0 } });
   await page.goto(`${BASE}/app/?sandbox=1&hl=vi${nat ? '' : '&sanative=0'}#/welcome/setup`, { waitUntil: 'networkidle' }).catch(() => {});
   await page.waitForSelector('#obNext, #go', { timeout: 8000 }).catch(() => {});
@@ -96,10 +99,11 @@ for (const vp of VPS) for (const scheme of vp.schemes) {
       await page.screenshot({ path: `${OUT}/shots/${tag}-${route.replace(/[^a-z0-9]+/gi, '_')}.jpg`, type: 'jpeg', quality: 60 }).catch(() => {}); shots++;
     }
     } catch (e) { // trang sập/treo: thử lại route đó KHÔNG giả lập inset – còn sập = lỗi app (đỏ), chạy được = giới hạn của bộ giả lập Chromium (cảnh báo)
+      const why = LOG.slice(0, 4).join(' ‖ '); if (why) console.log('log trước khi sập:', tag, route, why);
       const probe = async (sim, nat) => { await guard(page.close(), 5e3).catch(() => {}); await open(sim, nat);
         return page.evaluate(h => { location.hash = '#/' + h; return new Promise(r => setTimeout(() => r(!!document.getElementById('view').innerText.trim()), 2500)); }, route).catch(() => false); };
       const alive = await probe(false, true), aliveNoNative = alive ? null : await probe(false, false);
-      const hit = { rule: alive ? 'crash-sim' : 'crash', el: String(e.message).split('\n')[0].slice(0, 60) + (alive ? '' : ` · không-native: ${aliveNoNative ? 'chạy được' : 'cũng sập'}`) };
+      const hit = { rule: alive ? 'crash-sim' : 'crash', el: String(e.message).split('\n')[0].slice(0, 60) + (why ? ' · log: ' + why.slice(0, 160) : '') + (alive ? '' : ` · không-native: ${aliveNoNative ? 'chạy được' : 'cũng sập'}`) };
       rows.push({ tag, route, bad: alive ? [] : [hit], warn: alive ? [hit] : [] }); console.log(hit.rule, tag, route, hit.el);
       await page.close().catch(() => {}); await open();
     }
