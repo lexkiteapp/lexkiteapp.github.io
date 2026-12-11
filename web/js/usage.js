@@ -455,8 +455,8 @@
     const ref = [
       only('verb', rs => rSec('verb', 'tune', t('Mẫu động từ'), cnt(rs.reduce((n, e) => n + e.items.length, 0)), patRef(rs))),
       only('adv', rs => rSec('adv', 'bolt', t('Trạng từ: dạng & vị trí'), '', tileRef(rs))),
-      only('struct', rs => rSec('struct', 'account_tree', t('Cấu trúc câu'), '', stRef(rs))),
-      only('pair', rs => rSec('pair', 'compare_arrows', idOnly ? t('So sánh') : t('Dễ nhầm với'), '', pairRef(rs))),
+      only('struct', rs => rSec('struct', 'schema', t('Cấu trúc câu'), '', stRef(rs))),
+      only('pair', rs => rSec('pair', 'shuffle', idOnly ? t('So sánh') : t('Dễ nhầm với'), '', pairRef(rs))),
       only('reg', () => rSec('reg', 'menu_book', t('Văn phong & IELTS'), '', regHtml(regs), 'us-dash'))].filter(Boolean);
     const pj = sections.findIndex(x => x[0] === 'prep'), coveredByRule = pj >= 0 && r.p.length === 1 && r.p[0].items.length <= 2 && !idOnly;
     if (coveredByRule) sections.splice(pj, 1);
