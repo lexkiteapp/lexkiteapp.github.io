@@ -1,6 +1,6 @@
 # Nhân vật Lexkite – 1 bộ duy nhất (chủ 28/10/2026)
 
-> TL;DR: **2 vai**: `ama` (cô) và `carlos` (thầy). App web, add-on, trang giới thiệu hiện vai bằng ảnh Emma/James; video, mẫu social và app native vẫn dùng bộ 2D Ama/Carlos, trang phục 1.
+> TL;DR: **2 vai**: `ama` (cô) và `carlos` (thầy). App web, add-on, trang giới thiệu hiện vai bằng ảnh Emma/James; app native cũng vậy; video, mẫu social vẫn dùng bộ 2D Ama/Carlos, trang phục 1.
 > **App + website = giáo viên ảnh (chủ 11/12/2026)**: mọi màn hiện **Emma Carter / James Miller** (ảnh minh họa AI, mục "Giáo viên ảnh" dưới). Không nơi gọi nào phải xin: `Chars.*` tự trả ảnh. Bộ 2D chỉ còn là dự phòng khi đặt `tphoto='0'`.
 > Không 3D, không trộn, không nhân vật khác (Mia/Jake/Leo/Diane/Daniel/Mei/Kai/Ruth). Đọc khi: thêm/sửa bất cứ chỗ nào hiện giáo viên.
 
@@ -72,7 +72,8 @@ Ghi chú cho `web/js/teacher-slot.js` (`.tslot-fig`, `.tslot-img`, `.tslot-ledge
 - **Vai và tên**: `ama` = Emma, `carlos` = James, cố định ở chỗ có hai người (Call, nhập vai, thẻ nói). Giáo viên dẫn (Hôm nay, bài học) theo lựa chọn trong Cài đặt. Tên trên giao diện lấy từ `Chars.name(vai)`, hoặc `Chars.name(vai, 1)` cho giáo viên dẫn; không viết cứng.
 - **Trang tĩnh** (`/`, `/<lang>/`, `/go/<lang>/`, trang bài mẫu): `scripts/lib/st-web.mjs` chạy đúng `photo.js` lúc dựng. Tắt ở đây = `DEFAULTS.tphoto='0'` rồi dựng lại; công tắc trong Quản trị không đổi được HTML dựng sẵn.
 - **Cổng chặn 2D**: `scripts/test/tphoto.mjs` mục 4: gói hiện giáo viên mà thiếu `photo.js`, đường dẫn `teach/ama|carlos` viết tay, tên Ama/Carlos viết cứng, trang tĩnh còn ảnh 2D → đỏ.
-- **Chưa thay**: Call không nhép miệng (ảnh chỉ đổi biểu cảm; cần clip nói nền trong suốt) · tên "Ama/Carlos" trong truyện, hội thoại bài học và câu Call đã thu âm (đổi phải dựng lại âm thanh) · app native iOS/Android · video và mẫu social.
+- **Chưa thay**: Call không nhép miệng (ảnh chỉ đổi biểu cảm; cần clip nói nền trong suốt) · tên "Ama/Carlos" trong truyện, hội thoại bài học và câu Call đã thu âm (đổi phải dựng lại âm thanh) · video và mẫu social.
+- **App native iOS/Android**: cùng ảnh, cùng bản đồ tư thế → biểu cảm, sinh từ `photo.js` (`scripts/native/chars.mjs` → `TeacherPhoto.swift` / `TeacherPhoto.kt` + `teach/photo/`, có sẵn trong app nên chạy khi mất mạng). Ô ≤ 76 pt/dp hiện khung đầu + vai. Ảnh nền đổi theo nghỉ / nói / nghe, không nhép miệng. Cờ từ xa `teacher_photo_enabled` (mặc định bật); tắt → bộ 2D + tên Ama/Carlos từ lần mở app sau.
 
 - **Ảnh**: Emma Carter, James Miller = **hình minh họa do AI tạo**, KHÔNG phải người thật (ghi ở Cài đặt, `credits` 15 ngôn ngữ, alt `tphoto` qua `t()`). WebP nền trong suốt `web/cpack/teacher/<emma|james>/<biểu cảm>-<320|640>.webp` (≤ 29 KB khổ nhỏ), dựng bằng `scripts/teach/photo-build.sh` (PNG gốc 2 MB không commit; cắt chung mỗi người để đầu không nhảy khi đổi biểu cảm). Gói lười: không vào khung app, `size-budget` không đổi; preload đúng 1 ảnh (neutral nhỏ) ở màn đầu, biểu cảm khác tải khi cần.
 - **Cờ**: `web/cpack/teacher/photo.js` (`TPhoto`) – 50/50 y mẫu d2/d4 (`lk.tphotob`; cfg `tphoto='0'` TẮT KHẨN → về 2D ngay · `'1'` bật cho mọi người · `tphoto_pct`; `?tphoto=0|1`). Đo D1/D7 theo nhóm: `web/js/d0.js flags()` thêm `tphoto_on|off`.
