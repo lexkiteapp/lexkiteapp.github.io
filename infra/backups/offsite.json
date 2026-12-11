@@ -1395,8 +1395,224 @@
     "size": 153997,
     "src": "s02-scripts.zip",
     "at": "2026-12-11T06:14:01.863Z"
+   },
+   "originals/city-s04-originals/E01_001-050_v2_part1.zip": {
+    "sha256": "fc5e23d8fd8cd6f04207576e3cb09ae9838a2180bbdc70d9165ba726b431ef52",
+    "size": 66023122,
+    "src": "E01_001-050_v2_part1.zip",
+    "at": "2026-12-11T09:29:39.005Z"
+   },
+   "originals/city-s04-originals/E01_001-050_v2_part2.zip": {
+    "sha256": "5f697dce139e293812c08f13fe116e60af7e96e9d150cc00530e5b77fb3b7c6f",
+    "size": 63301809,
+    "src": "E01_001-050_v2_part2.zip",
+    "at": "2026-12-11T09:29:44.015Z"
+   },
+   "originals/city-s04-originals/E02_051-099_v2_part1_cover-c1.zip": {
+    "sha256": "a5b8e8017dcde3c371ba7fe9c27813c1e071bed8570b6b5bd804d798e2b13a99",
+    "size": 41287449,
+    "src": "E02_051-099_v2_part1_cover-c1.zip",
+    "at": "2026-12-11T09:29:48.637Z"
+   },
+   "originals/city-s04-originals/E02_051-099_v2_part2_c2-c3a.zip": {
+    "sha256": "90a0cd1acfe6030b88704117ff217b1e4b776e182673bb402ae18942d320033c",
+    "size": 60721059,
+    "src": "E02_051-099_v2_part2_c2-c3a.zip",
+    "at": "2026-12-11T09:29:53.690Z"
+   },
+   "originals/city-s04-originals/E02_051-099_v2_part3_c3b-c4.zip": {
+    "sha256": "dd3a03b5131cd37b0dd8b44c53a6b7e3e0f740a7b127fcba2576350ea303fe93",
+    "size": 49864830,
+    "src": "E02_051-099_v2_part3_c3b-c4.zip",
+    "at": "2026-12-11T09:29:58.495Z"
+   },
+   "originals/city-s04-originals/E03_100-148_v2_part1_cover_c1.zip": {
+    "sha256": "c9c36ada29cdf82ece9e1db71a6574e45765420cc833694d83fe098b361a25c4",
+    "size": 40566525,
+    "src": "E03_100-148_v2_part1_cover_c1.zip",
+    "at": "2026-12-11T09:30:02.256Z"
+   },
+   "originals/city-s04-originals/E03_100-148_v2_part2_c2_c3p01-08.zip": {
+    "sha256": "9fb1a8d6c703db37ce3c2a9b6a9fca26e32731cd1d6825f110675dbeefebf6e8",
+    "size": 61729339,
+    "src": "E03_100-148_v2_part2_c2_c3p01-08.zip",
+    "at": "2026-12-11T09:30:07.400Z"
+   },
+   "originals/city-s04-originals/E03_100-148_v2_part3_c3p09-12_c4.zip": {
+    "sha256": "d22782c542c00687658ecbd51d360d65030cc25fdfbfed49321f002f6ab17318",
+    "size": 43913399,
+    "src": "E03_100-148_v2_part3_c3p09-12_c4.zip",
+    "at": "2026-12-11T09:30:12.610Z"
+   },
+   "originals/city-s04-originals/E04_149-197_v2_part1_cover-c1.zip": {
+    "sha256": "097fe198379dcaf229d924ca798130d31ab1d969ca83a19a2c4e8f1b2f5117d0",
+    "size": 37400963,
+    "src": "E04_149-197_v2_part1_cover-c1.zip",
+    "at": "2026-12-11T09:30:16.814Z"
+   },
+   "originals/city-s04-originals/E04_149-197_v2_part2_c2-c3p01-p08.zip": {
+    "sha256": "c310b152d252d593b9c6aedb9d628cb70cff7474125d76263ab805996d2aad88",
+    "size": 56477819,
+    "src": "E04_149-197_v2_part2_c2-c3p01-p08.zip",
+    "at": "2026-12-11T09:30:22.211Z"
+   },
+   "originals/city-s04-originals/E04_149-197_v2_part3_c3p09-p12-c4.zip": {
+    "sha256": "f979e129c1518fa45dbe50563b875ed7923c2a04aa52e66dcecb4490a4812808",
+    "size": 44454083,
+    "src": "E04_149-197_v2_part3_c3p09-p12-c4.zip",
+    "at": "2026-12-11T09:30:27.292Z"
+   },
+   "originals/city-s04-originals/E05_198-246_v2_part1_cover_c1.zip": {
+    "sha256": "01d110232d7b803e34adf0494e8eb0716dc40b61ec426038bedc8ae914e55b7c",
+    "size": 37430849,
+    "src": "E05_198-246_v2_part1_cover_c1.zip",
+    "at": "2026-12-11T09:30:31.684Z"
+   },
+   "originals/city-s04-originals/E05_198-246_v2_part2_c2_c3p01-08.zip": {
+    "sha256": "bdfaf1317b3a836054b536b8695642bdfd75d2677847aa51298877295ae96313",
+    "size": 57053700,
+    "src": "E05_198-246_v2_part2_c2_c3p01-08.zip",
+    "at": "2026-12-11T09:30:37.304Z"
+   },
+   "originals/city-s04-originals/E05_198-246_v2_part3_c3p09-12_c4.zip": {
+    "sha256": "3ad4ff0c76ac59e321b9fd5b735abace9ed4f2f6982b3b7ffaf79b36b1e15987",
+    "size": 46753172,
+    "src": "E05_198-246_v2_part3_c3p09-12_c4.zip",
+    "at": "2026-12-11T09:30:42.707Z"
+   },
+   "originals/city-s04-originals/E06_247-295_v2_part1_cover_c1.zip": {
+    "sha256": "76efc3ecf18e439f1309ad8921fb35b40fb3d88015b47a4148f289d279cc08fb",
+    "size": 30325392,
+    "src": "E06_247-295_v2_part1_cover_c1.zip",
+    "at": "2026-12-11T09:30:47.103Z"
+   },
+   "originals/city-s04-originals/E06_247-295_v2_part2_c2_c3p01-08.zip": {
+    "sha256": "99f69af7d1bddaf5ae8b9de62487454e552bbf3ef8ca30841c4c9863afbe8560",
+    "size": 48145950,
+    "src": "E06_247-295_v2_part2_c2_c3p01-08.zip",
+    "at": "2026-12-11T09:30:51.888Z"
+   },
+   "originals/city-s04-originals/E06_247-295_v2_part3_c3p09-12_c4.zip": {
+    "sha256": "dfc41c788956c622104409db1140a617744b84bcb44ee749a2aba1b6ff399781",
+    "size": 39359342,
+    "src": "E06_247-295_v2_part3_c3p09-12_c4.zip",
+    "at": "2026-12-11T09:30:56.328Z"
+   },
+   "originals/city-s04-originals/E07_296-344_v2_part1_cover-c1.zip": {
+    "sha256": "b30648e234b922025fafefd1243e6846f52e4f418b92606fa2a19f0b47a62178",
+    "size": 39979864,
+    "src": "E07_296-344_v2_part1_cover-c1.zip",
+    "at": "2026-12-11T09:31:01.747Z"
+   },
+   "originals/city-s04-originals/E07_296-344_v2_part2_c2-c3p01-p08.zip": {
+    "sha256": "8fc6aa7d95c971d6fe6d0a25a69c76d7eb9f2a15fd70fbc50b60c23334cd1879",
+    "size": 62853759,
+    "src": "E07_296-344_v2_part2_c2-c3p01-p08.zip",
+    "at": "2026-12-11T09:31:07.653Z"
+   },
+   "originals/city-s04-originals/E07_296-344_v2_part3_c3p09-p12-c4.zip": {
+    "sha256": "bb292820425f21b3919338efbc4301ea0240491dffe45ffbab18ac09e6a6165a",
+    "size": 42063189,
+    "src": "E07_296-344_v2_part3_c3p09-p12-c4.zip",
+    "at": "2026-12-11T09:31:11.838Z"
+   },
+   "originals/city-s04-originals/E08_345-393_v2_part1_cover-c1_13_images.zip": {
+    "sha256": "04dd701965eea8b4f174ccbd48421d714849eeb4d1324a4b2443c57266245695",
+    "size": 35262427,
+    "src": "E08_345-393_v2_part1_cover-c1_13_images.zip",
+    "at": "2026-12-11T09:31:16.213Z"
+   },
+   "originals/city-s04-originals/E08_345-393_v2_part2_c2-c3-p01-p08_20_images.zip": {
+    "sha256": "d321c1238cfa2ed0390063d2be00bfbfe1eebb932fa5d304a7e053615104a95d",
+    "size": 52312341,
+    "src": "E08_345-393_v2_part2_c2-c3-p01-p08_20_images.zip",
+    "at": "2026-12-11T09:31:22.212Z"
+   },
+   "originals/city-s04-originals/E08_345-393_v2_part3_c3-p09-p12-c4_16_images.zip": {
+    "sha256": "0edad18e2956507de78bbb24aef24eac2eae6303cd18ea95b5f19231627fbdb5",
+    "size": 42082630,
+    "src": "E08_345-393_v2_part3_c3-p09-p12-c4_16_images.zip",
+    "at": "2026-12-11T09:31:27.307Z"
+   },
+   "originals/city-s04-originals/E09_394-442_v2_part1_cover-c1_13_images.zip": {
+    "sha256": "f7a1da6b2dcbfee0aa0db0905ebf7783814926d5e02c9f30d81a5d27be6a03ec",
+    "size": 33191474,
+    "src": "E09_394-442_v2_part1_cover-c1_13_images.zip",
+    "at": "2026-12-11T09:31:31.814Z"
+   },
+   "originals/city-s04-originals/E09_394-442_v2_part2_c2-c3-p01-p08_20_images.zip": {
+    "sha256": "db20d835452988760e0212d8c030fb52ef893dea5ed2e054dbb78d712b027ad3",
+    "size": 51005331,
+    "src": "E09_394-442_v2_part2_c2-c3-p01-p08_20_images.zip",
+    "at": "2026-12-11T09:31:36.253Z"
+   },
+   "originals/city-s04-originals/E09_394-442_v2_part3_c3-p09-p12-c4_16_images.zip": {
+    "sha256": "a28ad69b6e2b6cd079b333e5456dd53a55d8a18db1b5bed0a2a5c35a4bb96eef",
+    "size": 39939129,
+    "src": "E09_394-442_v2_part3_c3-p09-p12-c4_16_images.zip",
+    "at": "2026-12-11T09:31:40.450Z"
+   },
+   "originals/city-s04-originals/E10_443-491_v2_part1_cover-c1_13_images.zip": {
+    "sha256": "71081d86843726dc4890edc675cfd2c075e7fb1b6f3a98f45561a617c207d683",
+    "size": 35106814,
+    "src": "E10_443-491_v2_part1_cover-c1_13_images.zip",
+    "at": "2026-12-11T09:31:44.422Z"
+   },
+   "originals/city-s04-originals/E10_443-491_v2_part2_c2-c3-p01-p08_20_images.zip": {
+    "sha256": "a6c5501b3e6ab6f67d005b70846ed1f1190a2e4dbeb0bc5230e7870d4a30cfe4",
+    "size": 58310841,
+    "src": "E10_443-491_v2_part2_c2-c3-p01-p08_20_images.zip",
+    "at": "2026-12-11T09:31:49.222Z"
+   },
+   "originals/city-s04-originals/E10_443-491_v2_part3_c3-p09-p12-c4_16_images.zip": {
+    "sha256": "d366449f80e653451894bfef4158b1208173599757c23d8df7e02cbb4291d6a5",
+    "size": 43380824,
+    "src": "E10_443-491_v2_part3_c3-p09-p12-c4_16_images.zip",
+    "at": "2026-12-11T09:31:53.028Z"
+   },
+   "originals/city-s04-originals/E11_492-540_v2_part1_cover-c1_13_images.zip": {
+    "sha256": "c881ed2273e49582f17733dac39e112167081d84d438ddee5ac706540428db20",
+    "size": 32786072,
+    "src": "E11_492-540_v2_part1_cover-c1_13_images.zip",
+    "at": "2026-12-11T09:31:57.087Z"
+   },
+   "originals/city-s04-originals/E11_492-540_v2_part2_c2-c3-p01-p08_20_images.zip": {
+    "sha256": "898938eb948c74da021f55041d5f9ee2e71fa48bb18c6272bf04e721695a57d4",
+    "size": 49793085,
+    "src": "E11_492-540_v2_part2_c2-c3-p01-p08_20_images.zip",
+    "at": "2026-12-11T09:32:01.828Z"
+   },
+   "originals/city-s04-originals/E11_492-540_v2_part3_c3-p09-p12-c4_16_images.zip": {
+    "sha256": "c566dfa7b399c5fbcc44830145953a984784f49d4e55a952bbed519aed33129f",
+    "size": 39377457,
+    "src": "E11_492-540_v2_part3_c3-p09-p12-c4_16_images.zip",
+    "at": "2026-12-11T09:32:06.689Z"
+   },
+   "originals/city-s04-originals/E12_541-589_v2_part1_cover-c1_13_images.zip": {
+    "sha256": "7dd90ed1d492cb15ed9e85ab639a74f3608655ce5e9d4138cceb13a65cefedb0",
+    "size": 34467673,
+    "src": "E12_541-589_v2_part1_cover-c1_13_images.zip",
+    "at": "2026-12-11T09:32:11.650Z"
+   },
+   "originals/city-s04-originals/E12_541-589_v2_part2_c2-c3-p01-p08_20_images.zip": {
+    "sha256": "6f8ae4d2e4261ddd3e93121f36fa35c0e9b5080f2da24839763ffce1382f6d3a",
+    "size": 52921852,
+    "src": "E12_541-589_v2_part2_c2-c3-p01-p08_20_images.zip",
+    "at": "2026-12-11T09:32:17.415Z"
+   },
+   "originals/city-s04-originals/E12_541-589_v2_part3_c3-p09-p12-c4_16_images.zip": {
+    "sha256": "e8ad6d87964fa2354d803eec182ac0332b9adfccc8b557d6a005a131db8ef4ec",
+    "size": 44219698,
+    "src": "E12_541-589_v2_part3_c3-p09-p12-c4_16_images.zip",
+    "at": "2026-12-11T09:32:21.560Z"
+   },
+   "originals/city-s04-originals/s04-scripts.zip": {
+    "sha256": "11c16fb4ef39d6d5ac0f29f24479c02716c0af4553cf8ae96bbc7a3c7a132168",
+    "size": 95641,
+    "src": "s04-scripts.zip",
+    "at": "2026-12-11T09:32:24.300Z"
    }
   }
  },
- "updated": "2026-12-11T06:14:02.315Z"
+ "updated": "2026-12-11T09:32:24.301Z"
 }
