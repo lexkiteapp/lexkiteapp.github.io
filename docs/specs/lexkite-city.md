@@ -1,8 +1,8 @@
 # 🏙️ LexKite City – truyện tranh học tiếng Anh (S01 "The Last Envelope")
 
-> TL;DR: 12 tập truyện tranh A1→B1 đọc từng khung trong `#/stories/city`; dùng lại lõi/quiz/thẻ từ của Stories, ảnh ở kho media, sau cờ `city` (mặc định TẮT).
+> TL;DR: 12 tập truyện tranh A1→B1 đọc từng khung trong `#/stories/city`; dùng lại lõi/quiz/thẻ từ của Stories, ảnh ở kho media, cờ `city` (mặc định BẬT 100% từ 11/12/2026, `DEFAULTS` ở functions/api/config.js).
 
-Nguồn: 12 tập A1→B1, mỗi tập 4 chương × 12 khung + 1 bìa (owner đưa 11/12/2026). Trạng thái: **sau cờ, mặc định TẮT**, chờ duyệt ảnh chụp.
+Nguồn: 12 tập A1→B1, mỗi tập 4 chương × 12 khung + 1 bìa (owner đưa 11/12/2026). Trạng thái: **đã bật 100%** (owner duyệt 11/12/2026); tắt: `city='0'` hoặc `city_kill='1'`.
 
 ## Người học thấy gì
 1. `#/stories` → thẻ **LexKite City** (chỉ khi cờ bật) → `#/stories/city`: lưới 12 tập, nút Đọc tiếp.

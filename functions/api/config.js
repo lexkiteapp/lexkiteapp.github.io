@@ -8,10 +8,13 @@ export const PUBLIC_KEYS = ['banner', 'banner_url', 'banner_level', 'hit_rate', 
 // vd_kill: '1' = tắt khẩn Nhật ký giọng nói (web/cpack/diary-app/diary.js – ẩn lối vào, bản ghi trên máy giữ nguyên; docs/specs/voice-diary.md). Cờ mới nối ở đây (dòng riêng) để không đụng dòng PUBLIC_KEYS mà nhiều PR cùng sửa.
 PUBLIC_KEYS.push('vd_kill');
 PUBLIC_KEYS.push('city', 'city_pct', 'city_kill'); // 🏙️ truyện tranh LexKite City (docs/specs/lexkite-city.md): bật/phần trăm/công tắc khẩn – trống = TẮT
+PUBLIC_KEYS.push('tphoto', 'tphoto_pct', 'tmotion'); // 👩‍🏫 giáo viên ảnh (web/cpack/teacher/photo.js): tphoto 0 = tắt khẩn · 1 = mọi người; tmotion 0 = tắt clip
 PUBLIC_KEYS.push('ses', 'ses_pct', 'ses_kill'); // 🕔 Phiên 5 phút (docs/specs/session-5min.md): bật/phần trăm/công tắc khẩn
 PUBLIC_KEYS.push('lv2_kill'); // 🧩 '1' = công tắc khẩn màn học Stitch lô A2 (#/usage · #/letters · #/path · #/tracks → bản cũ; window.LK_LV2 ở web/js/bundles.js)
 PUBLIC_KEYS.push('sw_kill', 'wi_kill'); // '1' = công tắc khẩn Nói/viết câu (web/cpack/speakwrite/sw.js) · Giới thiệu từ (web/cpack/wordintro/wi.js). Gác mọi *_kill: scripts/test/kill-keys.mjs
 PUBLIC_KEYS.push('meta_pixel'); // mã Meta Pixel web (công khai vốn có trong mã trang); trống = không nạp pixel, không gửi CAPI (docs/META-WEB.md)
+// Mặc định khi Quản trị CHƯA đặt (owner duyệt bật 100% 11/12/2026): truyện LexKite City + giáo viên ảnh. Đặt '0' ở Quản trị (hoặc city_kill='1') là tắt.
+export const DEFAULTS = { city: '1', tphoto: '1' };
 export const TTL = 300;
 const KEY = 'https://cache.lexkite.internal/config/v1';
 const etagOf = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return '"c' + (h >>> 0).toString(36) + s.length.toString(36) + '"'; };
@@ -20,7 +23,7 @@ export async function onRequestGet({ request, env }) {
   let body = null;
   try { const hit = await /** @type {any} */ (caches).default.match(new Request(KEY)); if (hit) body = await hit.text(); } catch (e) { body = null; }
   if (body == null) {
-    const out = {};
+    const out = { ...DEFAULTS };
     try {
       const { results } = await env.DB.prepare(`SELECT k, v FROM config WHERE k IN (${PUBLIC_KEYS.map(() => '?').join(',')})`).bind(...PUBLIC_KEYS).all();
       for (const r of results || []) out[r.k] = r.v;
