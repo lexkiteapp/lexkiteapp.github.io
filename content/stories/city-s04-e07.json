@@ -1,0 +1,554 @@
+{
+ "id": "city-s04-e07",
+ "kind": "comic",
+ "series": "city-s04",
+ "no": 7,
+ "level": "A2",
+ "title": "The Small Gift",
+ "summary": "Iris looks for a small gift for Maya and finds a familiar wooden star.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S04 - The Midnight Café"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 4 cover art",
+  "img": "cover-776882fe",
+  "h": 702
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Iris": "ama",
+  "Leo": "carlos",
+  "Emma": "ama",
+  "James": "carlos",
+  "Maya": "ama"
+ },
+ "chapters": [
+  {
+   "title": "A Difficult Choice",
+   "sentences": [
+    {
+     "who": "Iris",
+     "text": "I need a gift for Maya.",
+     "img": "c1-p01-1f191780",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "This shop has something special for everyone.",
+     "img": "c1-p02-a66e122e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What would you like to choose?",
+     "img": "c1-p03-27ad4f2e",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "I cannot decide between these two gifts.",
+     "img": "c1-p04-4459924a",
+     "h": 674
+    },
+    {
+     "who": "James",
+     "text": "What is your budget for the gift?",
+     "img": "c1-p05-323dc050",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "My budget is quite small today.",
+     "img": "c1-p06-ba6cf877",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "A handmade gift can be very simple.",
+     "img": "c1-p07-cbb1da3f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This cup has a lovely shape.",
+     "img": "c1-p08-8c3334d4",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "I want something more personal than a cup.",
+     "img": "c1-p09-c054fd9e",
+     "h": 676
+    },
+    {
+     "who": "James",
+     "text": "You could choose something made of wood.",
+     "img": "c1-p10-a6ba4d79",
+     "h": 681
+    },
+    {
+     "who": "Leo",
+     "text": "Look at this wooden star.",
+     "img": "c1-p11-99cf504b",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Why does that star look so familiar?",
+     "img": "c1-p12-7e02b1bf",
+     "h": 683
+    }
+   ],
+   "words": [
+    "gift",
+    "special",
+    "choose",
+    "budget",
+    "shape",
+    "personal"
+   ],
+   "quiz": [
+    {
+     "q": "Who is the gift for?",
+     "options": [
+      "Leo",
+      "Maya",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "Iris says, \"I need a gift for Maya.\""
+    },
+    {
+     "q": "What is small?",
+     "options": [
+      "The shop",
+      "The shelf",
+      "Iris's budget"
+     ],
+     "answer": 2,
+     "explain": "Iris says, \"My budget is quite small today.\""
+    },
+    {
+     "q": "What looks familiar?",
+     "options": [
+      "A wooden star",
+      "A box",
+      "A cup"
+     ],
+     "answer": 0,
+     "explain": "Iris says, \"Why does that star look so familiar?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the wooden star."
+   },
+   "say": {
+    "q": "Ask for help choosing a gift.",
+    "a": [
+     "Could you help me choose a gift?",
+     "What would you recommend?"
+    ]
+   }
+  },
+  {
+   "title": "The Wooden Star",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "It is handmade, just like your ticket charm.",
+     "img": "c2-p01-890073a5",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Could you show me the other wooden stars?",
+     "img": "c2-p02-8633ce9e",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "You can choose a different shape here.",
+     "img": "c2-p03-cf7981cc",
+     "h": 675
+    },
+    {
+     "who": "Emma",
+     "text": "This shape matches the charm on your ticket.",
+     "img": "c2-p04-81fd0162",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "It has a special meaning for me.",
+     "img": "c2-p05-ea8785d0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Would you like to check the price?",
+     "img": "c2-p06-f9a740a5",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Is the price within my budget?",
+     "img": "c2-p07-71a54a75",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, you can afford this one.",
+     "img": "c2-p08-1dbe7203",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "A personal gift does not need to cost much.",
+     "img": "c2-p09-0ddd286e",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "I want to thank Maya for her kindness.",
+     "img": "c2-p10-cf998c18",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Shall we wrap it in paper?",
+     "img": "c2-p11-41b3b32a",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Wait, there is a tiny hole underneath.",
+     "img": "c2-p12-2c9f381b",
+     "h": 744
+    }
+   ],
+   "words": [
+    "choose",
+    "shape",
+    "special",
+    "price",
+    "budget",
+    "gift",
+    "personal",
+    "thank",
+    "wrap",
+    "charm",
+    "underneath"
+   ],
+   "quiz": [
+    {
+     "q": "What matches the star?",
+     "options": [
+      "A cup",
+      "A purse",
+      "The ticket charm"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"This shape matches the charm on your ticket.\""
+    },
+    {
+     "q": "Can Iris afford it?",
+     "options": [
+      "Yes",
+      "She does not know",
+      "No"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"Yes, you can afford this one.\""
+    },
+    {
+     "q": "What does Leo find?",
+     "options": [
+      "A crack",
+      "A tiny hole",
+      "A coin"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"Wait, there is a tiny hole underneath.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the star in his hand."
+   },
+   "say": {
+    "q": "Ask to see another item.",
+    "a": [
+     "Could you show me another one?",
+     "Could I see the other stars?"
+    ]
+   }
+  },
+  {
+   "title": "A Personal Touch",
+   "sentences": [
+    {
+     "who": "Iris",
+     "text": "Could we add a ribbon through the hole?",
+     "img": "c3-p01-84a9dfeb",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "A ribbon would make it easy to hang.",
+     "img": "c3-p02-568eb0a4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Which color would you prefer?",
+     "img": "c3-p03-b2feca5c",
+     "h": 695
+    },
+    {
+     "who": "Iris",
+     "text": "I prefer gold because Maya loves warm colors.",
+     "img": "c3-p04-e57f18f2",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We can wrap the star in this paper.",
+     "img": "c3-p05-af59b71b",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Please leave the ribbon outside the paper.",
+     "img": "c3-p06-2508ca3f",
+     "h": 659
+    },
+    {
+     "who": "Leo",
+     "text": "The price includes this little box.",
+     "img": "c3-p07-7f18974d",
+     "h": 693
+    },
+    {
+     "who": "Emma",
+     "text": "That box makes the gift feel special.",
+     "img": "c3-p08-2239da1a",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "It is a personal way to say thanks.",
+     "img": "c3-p09-ea171d00",
+     "h": 724
+    },
+    {
+     "who": "James",
+     "text": "Would you prefer a bag or a box?",
+     "img": "c3-p10-0c9e8885",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Please wrap the box for Maya.",
+     "img": "c3-p11-8f76d5d6",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Look, this old photo shows the same star.",
+     "img": "c3-p12-5bcfead7",
+     "h": 667
+    }
+   ],
+   "words": [
+    "prefer",
+    "wrap",
+    "price",
+    "gift",
+    "special",
+    "personal"
+   ],
+   "quiz": [
+    {
+     "q": "Which ribbon does Iris prefer?",
+     "options": [
+      "Gold",
+      "Pink",
+      "Teal"
+     ],
+     "answer": 0,
+     "explain": "Iris says, \"I prefer gold because Maya loves warm colors.\""
+    },
+    {
+     "q": "What holds the gift?",
+     "options": [
+      "A cup",
+      "A box",
+      "A basket"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"The price includes this little box.\""
+    },
+    {
+     "q": "What is in the photo?",
+     "options": [
+      "A bus",
+      "A cake",
+      "A star beside a piano"
+     ],
+     "answer": 2,
+     "explain": "The old photo shows the same star beside a piano."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the star in the photo."
+   },
+   "say": {
+    "q": "Say which color you like.",
+    "a": [
+     "I prefer gold.",
+     "I would prefer the golden ribbon."
+    ]
+   }
+  },
+  {
+   "title": "A Gift for Maya",
+   "sentences": [
+    {
+     "who": "Iris",
+     "text": "Did someone make that star by hand too?",
+     "img": "c4-p01-1d119c13",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, every handmade star has its own story.",
+     "img": "c4-p02-689ddb47",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should take your gift to the café.",
+     "img": "c4-p03-e9beeb2d",
+     "h": 675
+    },
+    {
+     "who": "Iris",
+     "text": "I hope Maya likes the ribbon.",
+     "img": "c4-p04-e119bcdd",
+     "h": 664
+    },
+    {
+     "who": "James",
+     "text": "I can carry the bag if you like.",
+     "img": "c4-p05-5ecfd068",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Thank you, but I can carry it.",
+     "img": "c4-p06-2adf31d7",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "What a lovely surprise to see you!",
+     "img": "c4-p07-d762dfb6",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "I want to thank you for everything.",
+     "img": "c4-p08-aabb1b8b",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Thank you, this means so much to me.",
+     "img": "c4-p09-ef695568",
+     "h": 675
+    },
+    {
+     "who": "Iris",
+     "text": "The shop had a photo of this shape.",
+     "img": "c4-p10-5f5786f7",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We used to hang stars beside our piano.",
+     "img": "c4-p11-85be455a",
+     "h": 656
+    },
+    {
+     "who": "Maya",
+     "text": "Would you like to hear our old piano tomorrow?",
+     "img": "c4-p12-97c36b33",
+     "h": 646
+    }
+   ],
+   "words": [
+    "gift",
+    "thank",
+    "shape",
+    "beside",
+    "lovely",
+    "surprise"
+   ],
+   "quiz": [
+    {
+     "q": "Who receives the gift?",
+     "options": [
+      "Emma",
+      "Maya",
+      "Leo"
+     ],
+     "answer": 1,
+     "explain": "Iris gives the box to Maya, and Maya thanks her."
+    },
+    {
+     "q": "Where did they hang stars?",
+     "options": [
+      "At the station",
+      "In the bakery",
+      "Beside the piano"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"We used to hang stars beside our piano.\""
+    },
+    {
+     "q": "What does Maya offer?",
+     "options": [
+      "To hear the piano",
+      "To bake bread",
+      "To buy a ticket"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"Would you like to hear our old piano tomorrow?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the key."
+   },
+   "say": {
+    "q": "Thank someone for their kindness.",
+    "a": [
+     "Thank you for everything.",
+     "Thank you for your kindness."
+    ]
+   }
+  }
+ ]
+}

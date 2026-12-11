@@ -29,7 +29,7 @@ export function plan(root = '.') {
   return out;
 }
 /** Release NHÁP giữ ảnh GỐC (không dựng lại được): chép thẳng từ GitHub (không qua Kho Drive – hàng GB), không bao giờ xoá trên HF. */
-export const ORIGINALS = ['city-s01-originals', 'city-s02-originals', 'vimg-muse-originals'];
+export const ORIGINALS = ['city-s01-originals', 'city-s02-originals', 'city-s04-originals', 'vimg-muse-originals'];
 export const originals = (releases, tags = ORIGINALS) => releases.filter(r => tags.includes(r.tag_name)).flatMap(r => r.assets.map(a => ({
   kind: 'originals', path: `originals/${r.tag_name}/${a.name}`, name: a.name, size: a.size, url: a.url, sha256: (/^sha256:([0-9a-f]{64})$/.exec(a.digest || '') || [])[1] })));
 const GH = () => ({ Authorization: 'Bearer ' + (process.env.GITHUB_TOKEN || ''), 'User-Agent': 'lexkite-offsite-hf', Accept: 'application/vnd.github+json' });

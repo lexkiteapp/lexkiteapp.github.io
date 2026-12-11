@@ -68,6 +68,7 @@ button.chip.st-lvb[aria-checked="true"], button.chip.st-lvb[aria-checked="true"]
 .cm-ep .st-bar { margin: auto var(--sp-3) var(--sp-3); }
 .cm-go { width: 100%; min-height: 48px; justify-content: center; margin-top: var(--sp-3); }
 .cm-lib .st-ttl h1 { margin: 0; font-size: var(--fs-lg); }
+.cm-ses { flex-wrap: wrap; }
 .cm-entry { margin: var(--sp-3) 0; }
 .cm-reader { max-width: 640px; margin-inline: auto; }
 .cm-n { margin-inline-start: auto; padding-inline: var(--sp-2); }

@@ -1,22 +1,27 @@
-# 🏙️ LexKite City – truyện tranh học tiếng Anh (S01 "The Last Envelope")
+# 🏙️ LexKite City – truyện tranh học tiếng Anh
 
-> TL;DR: 12 tập truyện tranh A1→B1 đọc từng khung trong `#/stories/city`; dùng lại lõi/quiz/thẻ từ của Stories, ảnh ở kho media, cờ `city` (mặc định BẬT 100% từ 11/12/2026, `DEFAULTS` ở functions/api/config.js).
+> TL;DR: mỗi seri 12 tập truyện tranh A1→B1 đọc từng khung trong `#/stories/city`; dùng lại lõi/quiz/thẻ từ của Stories, ảnh ở kho media, cờ `city` (mặc định BẬT 100% từ 11/12/2026, `DEFAULTS` ở functions/api/config.js).
 
-Nguồn: 12 tập A1→B1, mỗi tập 4 chương × 12 khung + 1 bìa (owner đưa 11/12/2026). Trạng thái: **đã bật 100%** (owner duyệt 11/12/2026); tắt: `city='0'` hoặc `city_kill='1'`.
+| Seri | Tên | Trạng thái |
+|---|---|---|
+| S01 | The Last Envelope | **bật 100%** (owner duyệt 11/12/2026); tắt: `city='0'` hoặc `city_kill='1'` |
+| S04 | The Midnight Café | chờ owner duyệt ảnh chụp; công tắc riêng `city_s04`, mặc định TẮT |
+
+Mỗi seri 12 tập A1→B1, mỗi tập 4 chương × 12 khung + 1 bìa. Thêm seri: nội dung `city-sNN-*` → một dòng trong `CITY` (`stories/ui.js`, có `key` tới khi owner duyệt) → một gói trong `bundles.js` → khoá trong `config.js` + `admin.js` → một dòng `PACK` ở test.
 
 ## Người học thấy gì
-1. `#/stories` → thẻ **LexKite City** (chỉ khi cờ bật) → `#/stories/city`: lưới 12 tập, nút Đọc tiếp.
-2. `#/stories/city-s01-eNN/<chương>/<khung>`: mỗi lần một khung. Chữ HTML nằm trên dải giấy phía trên ảnh; chạm từ → thẻ nghĩa / Đã biết / Học (dùng lại của Stories). Lật bằng nút, vuốt, phím ←→.
+1. `#/stories` → thẻ **LexKite City** (chỉ khi cờ bật) → `#/stories/city[/sNN]`: nút chọn seri (khi có ≥ 2 seri đang bật), lưới 12 tập, nút Đọc tiếp. Mở lại thì về seri vừa đọc.
+2. `#/stories/city-sNN-eNN/<chương>/<khung>`: mỗi lần một khung. Chữ HTML nằm trên dải giấy phía trên ảnh; chạm từ → thẻ nghĩa / Đã biết / Học (dùng lại của Stories). Lật bằng nút, vuốt, phím ←→.
 3. **Nghe**: đọc khung hiện tại rồi tự lật tới hết chương. Có mp3 + mốc câu thì dùng (stories-audio.yml dựng sau khi vào main), chưa có thì `UI.tts` từng câu. Nhân vật nữ = giọng Ama, nam = giọng Carlos.
 4. Hết 12 khung: câu nói mẫu → quiz 3 câu có lời giải → tổng kết, chương/tập tiếp.
 
 ## Dữ liệu
-- Nguồn: `content/stories/city-s01-eNN.json`, `kind: "comic"` – đi qua cùng cổng với Stories (cấp từ, ngữ pháp, quiz, giọng ≤ 150 wpm). Thêm `sentences[].img/h`, `clue`, `say`.
-- `build-lib.mjs` tách ra `web/cpack/stories/city.js` (gói lười `city`): người không mở truyện tranh không tải byte nào.
+- Nguồn: `content/stories/city-sNN-eNN.json`, `kind: "comic"` – đi qua cùng cổng với Stories (cấp từ, ngữ pháp, quiz, giọng ≤ 150 wpm). Thêm `sentences[].img/h`, `clue`, `say`.
+- `build-lib.mjs` tách mỗi seri một gói lười (`city1` = `city.js`, `city4` = `city-s04.js`); mã đọc chung ở gói `city`. Người không mở không tải byte nào; mở seri nào chỉ tải dữ liệu seri đó.
 - Tiến độ chương: `game.story` (đồng bộ như Stories). Khung đang đọc: `lk.st.cp` (trên máy).
 
 ## Ảnh
-- Mỗi khung hai cỡ WebP: `<tên>-720.webp` (q72, ~50 KB, điện thoại) và `<tên>.webp` (≤ 1280, q76, ~116 KB, màn lớn), chọn bằng `srcset`; bìa một cỡ 640. Cả bộ ≤ 100 MB. Tên băm, ở kho **lexkite-media-4** `city/s01/eNN/`; không có tệp ảnh nào trong repo này.
+- Mỗi khung hai cỡ WebP: `<tên>-720.webp` (q72, ~50 KB, điện thoại) và `<tên>.webp` (≤ 1280, q76, ~116 KB, màn lớn), chọn bằng `srcset`; bìa một cỡ 640. Mỗi seri ≤ 100 MB. Tên băm, ở kho **lexkite-media-4** `city/sNN/eNN/`; không có tệp ảnh nào trong repo này.
 - Chỉ ~1/3 khung gốc có dải kem đầy đủ → cắt dải có sẵn, dựng dải bằng HTML cho **mọi** khung để đồng nhất và không che mặt nhân vật.
 - Phục vụ từ GitHub Pages của m4, lỗi thì raw.githubusercontent.com (jsDelivr từ chối kho > 50 MB), vẫn lỗi thì giữ chỗ + nút Thử lại, có mạng thì tự nạp lại (chữ vẫn đọc được). Không đẩy lên R2: guard $0 đang đóng băng R2. Khi R2 mở lại, thêm nhánh `city/` vào `scripts/cdn/hosts.mjs` và đổi `HOSTS` trong `comic.js`.
 - Chỉ nạp khung hiện tại + 2 khung kế (bật tiết kiệm dữ liệu: không đón trước). Service worker không precache, không lưu ảnh.
@@ -27,7 +32,8 @@ Nguồn: 12 tập A1→B1, mỗi tập 4 chương × 12 khung + 1 bìa (owner đ
 |---|---|
 | `city` | `1` bật cho mọi người, `0` tắt |
 | `city_pct` | % thiết bị khi `city` trống |
-| `city_kill` | `1` tắt khẩn, thắng mọi cờ và cả ghim máy |
+| `city_kill` | `1` tắt khẩn mọi seri, thắng mọi cờ và cả ghim máy |
+| `city_s04` | `1` mở seri 04; trống hoặc `0` = ẩn (không nút chọn, link sâu không mở). Thử một máy: `?city_s04=1` |
 
 Thử trên một máy: `?city=1` (bỏ ghim: `?city=0`).
 

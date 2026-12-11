@@ -1,0 +1,568 @@
+{
+ "id": "city-s04-e10",
+ "kind": "comic",
+ "series": "city-s04",
+ "no": 10,
+ "level": "B1",
+ "title": "The Broken Clock",
+ "summary": "The midnight clock has stopped, and there is an old promise hidden inside it.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S04 - The Midnight Café"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 4 cover art",
+  "img": "cover-bc758380",
+  "h": 690
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Maya": "ama",
+  "Emma": "ama",
+  "James": "carlos",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "A Clock Without a Voice",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "Could we repair the clock before midnight?",
+     "img": "c1-p01-698cdacd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should inspect it before moving anything.",
+     "img": "c1-p02-d59beeff",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is no visible damage to the glass.",
+     "img": "c1-p03-b52837b8",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The founder made a promise to welcome late guests.",
+     "img": "c1-p04-3572f3de",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The mechanism may simply need cleaning.",
+     "img": "c1-p05-5cfe8765",
+     "h": 655
+    },
+    {
+     "who": "Emma",
+     "text": "Could a broken spring stop the hands?",
+     "img": "c1-p06-13f7c90f",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "A worn gear could cause the same problem.",
+     "img": "c1-p07-1291cf5c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We need a steady grip before lifting it.",
+     "img": "c1-p08-bb96ea03",
+     "h": 675
+    },
+    {
+     "who": "Victor",
+     "text": "We should replace nothing until we know the cause.",
+     "img": "c1-p09-f75b399a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you adjust the hands without opening it?",
+     "img": "c1-p10-025dca71",
+     "h": 686
+    },
+    {
+     "who": "Victor",
+     "text": "An accurate clock needs more than moving hands.",
+     "img": "c1-p11-02f0f46b",
+     "h": 675
+    },
+    {
+     "who": "Maya",
+     "text": "Please restore it if you can; this star belongs inside.",
+     "img": "c1-p12-f72c625d",
+     "h": 740
+    }
+   ],
+   "words": [
+    "repair",
+    "inspect",
+    "damage",
+    "promise",
+    "mechanism",
+    "spring",
+    "gear",
+    "steady",
+    "replace",
+    "adjust",
+    "accurate",
+    "restore",
+    "grip"
+   ],
+   "quiz": [
+    {
+     "q": "What stopped moving?",
+     "options": [
+      "The café door",
+      "The clock hands",
+      "The piano keys"
+     ],
+     "answer": 1,
+     "explain": "Emma asks if a broken spring could stop the hands."
+    },
+    {
+     "q": "What does Victor suggest checking?",
+     "options": [
+      "The cup",
+      "The photograph",
+      "The mechanism"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"The mechanism may simply need cleaning.\""
+    },
+    {
+     "q": "What is behind the bracket?",
+     "options": [
+      "A wooden star",
+      "A coin",
+      "A key"
+     ],
+     "answer": 0,
+     "explain": "Maya finds a small wooden star behind the wall bracket."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the star behind the clock."
+   },
+   "say": {
+    "q": "Suggest checking a broken object.",
+    "a": [
+     "We should inspect it first.",
+     "Could we inspect it first?"
+    ]
+   }
+  },
+  {
+   "title": "Inside the Workshop",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "Let's inspect the back under a brighter lamp.",
+     "img": "c2-p01-0b467214",
+     "h": 664
+    },
+    {
+     "who": "James",
+     "text": "The mechanism looks surprisingly complicated.",
+     "img": "c2-p02-dcd0b924",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "This spring has lost its tension.",
+     "img": "c2-p03-e952017c",
+     "h": 674
+    },
+    {
+     "who": "Emma",
+     "text": "Is that gear supposed to lean sideways?",
+     "img": "c2-p04-7aa5777d",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "We can repair the loose support first.",
+     "img": "c2-p05-13494b2d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could we replace the spring with this spare?",
+     "img": "c2-p06-5119faf3",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "There is some damage around the old mounting point.",
+     "img": "c2-p07-b6d5abeb",
+     "h": 694
+    },
+    {
+     "who": "Emma",
+     "text": "I'll keep the lamp steady while you work.",
+     "img": "c2-p08-cae32e66",
+     "h": 626
+    },
+    {
+     "who": "Victor",
+     "text": "Now we can adjust the position of the wheel.",
+     "img": "c2-p09-fefd933b",
+     "h": 694
+    },
+    {
+     "who": "James",
+     "text": "How will we know whether it is accurate?",
+     "img": "c2-p10-7a4d162c",
+     "h": 638
+    },
+    {
+     "who": "Victor",
+     "text": "We can restore the movement, then compare both clocks.",
+     "img": "c2-p11-d472c193",
+     "h": 727
+    },
+    {
+     "who": "Emma",
+     "text": "Someone kept a promise inside this little pocket.",
+     "img": "c2-p12-df5e28fe",
+     "h": 715
+    }
+   ],
+   "words": [
+    "inspect",
+    "mechanism",
+    "spring",
+    "gear",
+    "repair",
+    "replace",
+    "damage",
+    "steady",
+    "adjust",
+    "accurate",
+    "restore",
+    "promise"
+   ],
+   "quiz": [
+    {
+     "q": "Where do they work?",
+     "options": [
+      "A bakery",
+      "A library",
+      "A repair shop"
+     ],
+     "answer": 2,
+     "explain": "Victor opens the clock on a bench in his repair shop."
+    },
+    {
+     "q": "Which part lost tension?",
+     "options": [
+      "The spring",
+      "The glass",
+      "The dial"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"This spring has lost its tension.\""
+    },
+    {
+     "q": "What is in the pocket?",
+     "options": [
+      "A ticket",
+      "Folded paper",
+      "A spoon"
+     ],
+     "answer": 1,
+     "explain": "Emma finds a folded paper in a little pocket inside the clock."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the folded paper."
+   },
+   "say": {
+    "q": "Ask about replacing a part.",
+    "a": [
+     "Could we replace the spring?",
+     "Can we replace this part?"
+    ]
+   }
+  },
+  {
+   "title": "The Hidden Promise",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "Let's finish the repair before opening that paper.",
+     "img": "c3-p01-35d0e695",
+     "h": 664
+    },
+    {
+     "who": "Emma",
+     "text": "I'll inspect the case for anything else.",
+     "img": "c3-p02-ce343582",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is no further damage that I can see.",
+     "img": "c3-p03-c516d8aa",
+     "h": 646
+    },
+    {
+     "who": "Victor",
+     "text": "The mechanism is moving again at last.",
+     "img": "c3-p04-d78103af",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The new spring seems to fit perfectly.",
+     "img": "c3-p05-54562a4c",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Each gear must turn freely against the next one.",
+     "img": "c3-p06-0c6358cd",
+     "h": 714
+    },
+    {
+     "who": "James",
+     "text": "Did we need to replace any other parts?",
+     "img": "c3-p07-4a3c826b",
+     "h": 676
+    },
+    {
+     "who": "Victor",
+     "text": "No, just adjust this tiny screw a little.",
+     "img": "c3-p08-199c8b07",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The ticking sounds much more steady now.",
+     "img": "c3-p09-c36af06e",
+     "h": 674
+    },
+    {
+     "who": "James",
+     "text": "We need an accurate reading after several minutes.",
+     "img": "c3-p10-13e193d4",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "We managed to restore something worth keeping.",
+     "img": "c3-p11-23845760",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This promise seems to belong to the whole neighborhood.",
+     "img": "c3-p12-16fad5da",
+     "h": 762
+    }
+   ],
+   "words": [
+    "repair",
+    "inspect",
+    "damage",
+    "mechanism",
+    "spring",
+    "gear",
+    "replace",
+    "adjust",
+    "steady",
+    "accurate",
+    "restore",
+    "promise"
+   ],
+   "quiz": [
+    {
+     "q": "What is moving again?",
+     "options": [
+      "The mechanism",
+      "The lamp",
+      "The tray"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"The mechanism is moving again at last.\""
+    },
+    {
+     "q": "What does James compare?",
+     "options": [
+      "Two photographs",
+      "Two clocks",
+      "Two cups"
+     ],
+     "answer": 1,
+     "explain": "James compares his own watch with the clock."
+    },
+    {
+     "q": "What marks the folded paper?",
+     "options": [
+      "A ribbon",
+      "A flower",
+      "A wooden-star seal"
+     ],
+     "answer": 2,
+     "explain": "The old paper has a star seal on it."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the star on the paper."
+   },
+   "say": {
+    "q": "Suggest checking the time.",
+    "a": [
+     "We should compare both clocks.",
+     "Could we check the time?"
+    ]
+   }
+  },
+  {
+   "title": "Midnight Again",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "You brought our midnight clock back to life!",
+     "img": "c4-p01-62189379",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The repair was easier with two extra pairs of hands.",
+     "img": "c4-p02-27b99268",
+     "h": 669
+    },
+    {
+     "who": "James",
+     "text": "Let's hang it where everyone can see it.",
+     "img": "c4-p03-7205acf7",
+     "h": 686
+    },
+    {
+     "who": "Emma",
+     "text": "The blue cup is waiting in its usual place.",
+     "img": "c4-p04-6bed52ca",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The founder believed nobody should face the night alone.",
+     "img": "c4-p05-f09ffff2",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "That promise matters more than the clock itself.",
+     "img": "c4-p06-0a70ab82",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We could keep the paper with the photograph.",
+     "img": "c4-p07-f39621b0",
+     "h": 644
+    },
+    {
+     "who": "James",
+     "text": "The hands are moving, and midnight is almost here.",
+     "img": "c4-p08-4b5171d2",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Listen, it still has the same beautiful sound.",
+     "img": "c4-p09-ceb0fd05",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Why does that envelope look so official?",
+     "img": "c4-p10-2d462355",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Our lease ends soon, and renewal is still uncertain.",
+     "img": "c4-p11-53a9fff7",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Then let's find a way to keep this light on.",
+     "img": "c4-p12-0e09c923",
+     "h": 810
+    }
+   ],
+   "words": [
+    "repair",
+    "promise",
+    "midnight",
+    "founder",
+    "official",
+    "lease",
+    "uncertain"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the clock returned?",
+     "options": [
+      "The station",
+      "The café",
+      "The library"
+     ],
+     "answer": 1,
+     "explain": "Victor carries the clock back into the café."
+    },
+    {
+     "q": "What is uncertain?",
+     "options": [
+      "The recipe",
+      "The clock repair",
+      "The lease renewal"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"Our lease ends soon, and renewal is still uncertain.\""
+    },
+    {
+     "q": "What does Emma want to keep on?",
+     "options": [
+      "The café light",
+      "The oven",
+      "The scanner"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Then let's find a way to keep this light on.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the letter."
+   },
+   "say": {
+    "q": "Suggest helping the café.",
+    "a": [
+     "We could help keep the café open.",
+     "Let's find a way to help."
+    ]
+   }
+  }
+ ]
+}

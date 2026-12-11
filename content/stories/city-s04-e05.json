@@ -1,0 +1,555 @@
+{
+ "id": "city-s04-e05",
+ "kind": "comic",
+ "series": "city-s04",
+ "no": 5,
+ "level": "A2",
+ "title": "The Lost Recipe",
+ "summary": "A recipe page is missing, and Nora must remember how to bake the midnight cake.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S04 - The Midnight Café"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 4 cover art",
+  "img": "cover-d9ab5fe4",
+  "h": 644
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Maya": "ama",
+  "James": "carlos",
+  "Nora": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Missing Page",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The recipe page is missing from this book.",
+     "img": "c1-p01-4b702820",
+     "h": 685
+    },
+    {
+     "who": "Maya",
+     "text": "We need to prepare our midnight cake.",
+     "img": "c1-p02-f0105df7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Which ingredients do we need?",
+     "img": "c1-p03-e7636bf9",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I remember the flour and butter.",
+     "img": "c1-p04-ddb3b8cc",
+     "h": 692
+    },
+    {
+     "who": "Emma",
+     "text": "How much sugar should we use?",
+     "img": "c1-p05-aae63ed8",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I cannot remember the exact amount.",
+     "img": "c1-p06-2fdf9747",
+     "h": 674
+    },
+    {
+     "who": "James",
+     "text": "Perhaps Nora knows the recipe.",
+     "img": "c1-p07-359fb199",
+     "h": 704
+    },
+    {
+     "who": "Emma",
+     "text": "We should ask her before we mix anything.",
+     "img": "c1-p08-1aa186a1",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The oven is ready, at least.",
+     "img": "c1-p09-7990350b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can we bake something else instead?",
+     "img": "c1-p10-fa737f17",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "This cake is special to our guests.",
+     "img": "c1-p11-6cca5df4",
+     "h": 683
+    },
+    {
+     "who": "Emma",
+     "text": "Look, a flower shape on the old tin.",
+     "img": "c1-p12-6432e03f",
+     "h": 810
+    }
+   ],
+   "words": [
+    "recipe",
+    "prepare",
+    "flour",
+    "butter",
+    "sugar",
+    "mix",
+    "oven",
+    "bake",
+    "ingredient"
+   ],
+   "quiz": [
+    {
+     "q": "What is missing?",
+     "options": [
+      "A plate",
+      "A spoon",
+      "A recipe page"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"The recipe page is missing from this book.\""
+    },
+    {
+     "q": "Who might know the recipe?",
+     "options": [
+      "Nora",
+      "Leo",
+      "Victor"
+     ],
+     "answer": 0,
+     "explain": "James says, \"Perhaps Nora knows the recipe.\""
+    },
+    {
+     "q": "What shape is on the tin?",
+     "options": [
+      "A moon",
+      "A sunflower",
+      "A heart"
+     ],
+     "answer": 1,
+     "explain": "The flower shape on the old tin is a sunflower."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the flower on the tin."
+   },
+   "say": {
+    "q": "Ask about ingredients.",
+    "a": [
+     "Which ingredients do we need?",
+     "What ingredients do we need?"
+    ]
+   }
+  },
+  {
+   "title": "Nora Remembers",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "I remember that old recipe very well.",
+     "img": "c2-p01-ac535a59",
+     "h": 729
+    },
+    {
+     "who": "Emma",
+     "text": "Could you help us prepare the cake?",
+     "img": "c2-p02-557586b9",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "First, measure two cups of flour.",
+     "img": "c2-p03-ab183ea6",
+     "h": 683
+    },
+    {
+     "who": "James",
+     "text": "How much butter goes into the bowl?",
+     "img": "c2-p04-692dfbfb",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Measure half a cup of soft butter.",
+     "img": "c2-p05-2444875b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Should I add the sugar now?",
+     "img": "c2-p06-6c2c929a",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, then mix it with the butter.",
+     "img": "c2-p07-4349b5a6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Are these all the ingredients?",
+     "img": "c2-p08-5699d8b8",
+     "h": 693
+    },
+    {
+     "who": "Nora",
+     "text": "Add the eggs and milk slowly.",
+     "img": "c2-p09-b8931eeb",
+     "h": 693
+    },
+    {
+     "who": "Emma",
+     "text": "Now we can mix everything together.",
+     "img": "c2-p10-3c1664a7",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Wait, we need one more thing.",
+     "img": "c2-p11-03a2a957",
+     "h": 703
+    },
+    {
+     "who": "Nora",
+     "text": "The secret is a little cinnamon.",
+     "img": "c2-p12-a2b23738",
+     "h": 810
+    }
+   ],
+   "words": [
+    "recipe",
+    "prepare",
+    "flour",
+    "measure",
+    "butter",
+    "sugar",
+    "mix",
+    "ingredient"
+   ],
+   "quiz": [
+    {
+     "q": "How much flour?",
+     "options": [
+      "Two cups",
+      "One cup",
+      "Three cups"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"First, measure two cups of flour.\""
+    },
+    {
+     "q": "What is mixed with butter?",
+     "options": [
+      "Salt",
+      "Sugar",
+      "Water"
+     ],
+     "answer": 1,
+     "explain": "Nora says, \"Yes, then mix it with the butter.\""
+    },
+    {
+     "q": "What is the secret ingredient?",
+     "options": [
+      "Lemon",
+      "Pepper",
+      "Cinnamon"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"The secret is a little cinnamon.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the star on the jar."
+   },
+   "say": {
+    "q": "Ask how much butter to use.",
+    "a": [
+     "How much butter should we use?",
+     "How much butter do we need?"
+    ]
+   }
+  },
+  {
+   "title": "A Cake for Everyone",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Does cinnamon change the taste much?",
+     "img": "c3-p01-86847902",
+     "h": 700
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, but measure it carefully.",
+     "img": "c3-p02-51ffcfe6",
+     "h": 693
+    },
+    {
+     "who": "Emma",
+     "text": "I can prepare the tin now.",
+     "img": "c3-p03-ffed54fa",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Pour the mixture into the tin.",
+     "img": "c3-p04-ac49bd4d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "How long should we bake it?",
+     "img": "c3-p05-c4d56b52",
+     "h": 721
+    },
+    {
+     "who": "Emma",
+     "text": "Nora says about thirty minutes.",
+     "img": "c3-p06-731b139c",
+     "h": 700
+    },
+    {
+     "who": "Nora",
+     "text": "Put it in the oven carefully.",
+     "img": "c3-p07-83e8c143",
+     "h": 646
+    },
+    {
+     "who": "James",
+     "text": "The oven makes this kitchen warm.",
+     "img": "c3-p08-9531b672",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we share the cake tonight?",
+     "img": "c3-p09-d4cfec71",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Of course, everyone can have a slice.",
+     "img": "c3-p10-755678bc",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "It smells ready to taste!",
+     "img": "c3-p11-96204529",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Look at the flower on top.",
+     "img": "c3-p12-71be0982",
+     "h": 810
+    }
+   ],
+   "words": [
+    "taste",
+    "measure",
+    "prepare",
+    "bake",
+    "oven",
+    "share"
+   ],
+   "quiz": [
+    {
+     "q": "How long does the cake bake?",
+     "options": [
+      "Five minutes",
+      "About thirty minutes",
+      "Two hours"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Nora says about thirty minutes.\""
+    },
+    {
+     "q": "Who puts the tin in the oven?",
+     "options": [
+      "Maya",
+      "Emma",
+      "James"
+     ],
+     "answer": 2,
+     "explain": "Nora watches while James puts the tin in the oven."
+    },
+    {
+     "q": "What is on the baked cake?",
+     "options": [
+      "A sunflower pattern",
+      "A star pattern",
+      "A heart pattern"
+     ],
+     "answer": 0,
+     "explain": "The cake has a sunflower on top, just like the tin."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the flower on the cake."
+   },
+   "say": {
+    "q": "Ask about baking time.",
+    "a": [
+     "How long should we bake it?",
+     "How long does it take to bake?"
+    ]
+   }
+  },
+  {
+   "title": "The Star on the Tin",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "You helped us bake our special cake.",
+     "img": "c4-p01-a603f5ec",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "We used simple ingredients and a little patience.",
+     "img": "c4-p02-34197001",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Would you like to taste a slice?",
+     "img": "c4-p03-b5f6f269",
+     "h": 683
+    },
+    {
+     "who": "James",
+     "text": "Yes, but we must share it.",
+     "img": "c4-p04-325abb72",
+     "h": 693
+    },
+    {
+     "who": "Maya",
+     "text": "We can share it with late guests.",
+     "img": "c4-p05-fc837935",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I'll copy the recipe into the notebook.",
+     "img": "c4-p06-d6746201",
+     "h": 712
+    },
+    {
+     "who": "Nora",
+     "text": "Please include the flour and sugar amounts.",
+     "img": "c4-p07-03c2dc5a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "What does this star on the tin mean?",
+     "img": "c4-p08-6d259917",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Someone gave it to the café years ago.",
+     "img": "c4-p09-c48540f1",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We should save a slice for Leo.",
+     "img": "c4-p10-4e8ef3b1",
+     "h": 676
+    },
+    {
+     "who": "Emma",
+     "text": "Is he still at the station?",
+     "img": "c4-p11-6370aab4",
+     "h": 682
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, his night bus is late again.",
+     "img": "c4-p12-4291053e",
+     "h": 695
+    }
+   ],
+   "words": [
+    "bake",
+    "taste",
+    "share",
+    "recipe",
+    "flour",
+    "sugar",
+    "ingredient",
+    "patience"
+   ],
+   "quiz": [
+    {
+     "q": "Who copies the recipe?",
+     "options": [
+      "Maya",
+      "James",
+      "Emma"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"I'll copy the recipe into the notebook.\""
+    },
+    {
+     "q": "Who gets a saved slice?",
+     "options": [
+      "Leo",
+      "Victor",
+      "Iris"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"We should save a slice for Leo.\""
+    },
+    {
+     "q": "Why is Leo late?",
+     "options": [
+      "He lost his coat",
+      "His bus is late",
+      "He is baking"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"Yes, his night bus is late again.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the bus."
+   },
+   "say": {
+    "q": "Offer someone cake.",
+    "a": [
+     "Would you like to taste a slice?",
+     "Would you like some cake?"
+    ]
+   }
+  }
+ ]
+}

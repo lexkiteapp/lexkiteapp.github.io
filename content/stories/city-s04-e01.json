@@ -1,0 +1,561 @@
+{
+ "id": "city-s04-e01",
+ "kind": "comic",
+ "series": "city-s04",
+ "no": 1,
+ "level": "A1",
+ "title": "The Blue Cup",
+ "summary": "Emma and James find a café that opens at midnight and a blue cup that nobody may use.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S04 - The Midnight Café"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 4 cover art",
+  "img": "cover-99cd2bbe",
+  "h": 675
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Maya": "ama",
+  "Leo": "carlos",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "A Light at Midnight",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is the café open at night?",
+     "img": "c1-p01-46b1a860",
+     "h": 656
+    },
+    {
+     "who": "James",
+     "text": "I can see a table inside.",
+     "img": "c1-p02-f87bcd89",
+     "h": 674
+    },
+    {
+     "who": "Emma",
+     "text": "There is a chair by the door.",
+     "img": "c1-p03-f109583e",
+     "h": 647
+    },
+    {
+     "who": "Maya",
+     "text": "We open at midnight.",
+     "img": "c1-p04-036b9996",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I have a menu?",
+     "img": "c1-p05-7553d100",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Here is the menu.",
+     "img": "c1-p06-9a0b2a3d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I have coffee?",
+     "img": "c1-p07-5b7984cb",
+     "h": 656
+    },
+    {
+     "who": "Emma",
+     "text": "I would like tea.",
+     "img": "c1-p08-c9d95f3b",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Do you want milk?",
+     "img": "c1-p09-9dfb0081",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is there any sugar?",
+     "img": "c1-p10-2c5e99d9",
+     "h": 665
+    },
+    {
+     "who": "Emma",
+     "text": "That cake looks good.",
+     "img": "c1-p11-1695cb47",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "This cup is for someone else.",
+     "img": "c1-p12-39aead56",
+     "h": 810
+    }
+   ],
+   "words": [
+    "open",
+    "night",
+    "table",
+    "chair",
+    "menu",
+    "coffee",
+    "tea",
+    "milk",
+    "sugar",
+    "cake",
+    "cup"
+   ],
+   "quiz": [
+    {
+     "q": "When does the café open?",
+     "options": [
+      "At noon",
+      "At midnight",
+      "At sunrise"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"We open at midnight.\""
+    },
+    {
+     "q": "What does Emma want?",
+     "options": [
+      "Soup",
+      "Juice",
+      "Tea"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"I would like tea.\""
+    },
+    {
+     "q": "What is for someone else?",
+     "options": [
+      "A blue cup",
+      "A plate",
+      "A fork"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"This cup is for someone else.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the blue cup."
+   },
+   "say": {
+    "q": "Order a hot drink.",
+    "a": [
+     "Can I have coffee?",
+     "Can I have tea?"
+    ]
+   }
+  },
+  {
+   "title": "The Empty Chair",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Where is the water?",
+     "img": "c2-p01-421758fe",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Here is your water.",
+     "img": "c2-p02-e810af82",
+     "h": 669
+    },
+    {
+     "who": "Emma",
+     "text": "Is this my tea?",
+     "img": "c2-p03-2030f537",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, and here is your cup.",
+     "img": "c2-p04-4380a626",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "My coffee smells great.",
+     "img": "c2-p05-f40ad4f7",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "You have milk on your nose.",
+     "img": "c2-p06-f7c7f8bc",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I need a little sugar.",
+     "img": "c2-p07-ce32a6d8",
+     "h": 615
+    },
+    {
+     "who": "Emma",
+     "text": "Can we share the cake?",
+     "img": "c2-p08-fc01d8e7",
+     "h": 591
+    },
+    {
+     "who": "Maya",
+     "text": "Please use this table.",
+     "img": "c2-p09-fb2b0d7c",
+     "h": 567
+    },
+    {
+     "who": "James",
+     "text": "That chair is still empty.",
+     "img": "c2-p10-3fd04cd1",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Who comes here at night?",
+     "img": "c2-p11-e48cf437",
+     "h": 669
+    },
+    {
+     "who": "Maya",
+     "text": "Look under the blue cup.",
+     "img": "c2-p12-310d86de",
+     "h": 693
+    }
+   ],
+   "words": [
+    "water",
+    "tea",
+    "cup",
+    "coffee",
+    "milk",
+    "sugar",
+    "cake",
+    "table",
+    "chair",
+    "night"
+   ],
+   "quiz": [
+    {
+     "q": "What is on James's nose?",
+     "options": [
+      "Sugar",
+      "Cake",
+      "Milk"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"You have milk on your nose.\""
+    },
+    {
+     "q": "What is under the cup?",
+     "options": [
+      "A wooden star",
+      "A coin",
+      "A key"
+     ],
+     "answer": 0,
+     "explain": "Maya lifts the blue cup, and there is a wooden star."
+    },
+    {
+     "q": "Which seat is empty?",
+     "options": [
+      "The counter stool",
+      "The spare chair",
+      "The outdoor bench"
+     ],
+     "answer": 1,
+     "explain": "James says, \"That chair is still empty.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the wooden star."
+   },
+   "say": {
+    "q": "Ask for water.",
+    "a": [
+     "Where is the water?",
+     "Can I have water?"
+    ]
+   }
+  },
+  {
+   "title": "A Tired Visitor",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is this star for a guest?",
+     "img": "c3-p01-bf7404c3",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, he likes this chair.",
+     "img": "c3-p02-42f5f60e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The door is still open.",
+     "img": "c3-p03-a70fa0d0",
+     "h": 675
+    },
+    {
+     "who": "Leo",
+     "text": "Can I have some water?",
+     "img": "c3-p04-3f24783f",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Here is the water.",
+     "img": "c3-p05-df8557eb",
+     "h": 675
+    },
+    {
+     "who": "Leo",
+     "text": "Is there any cake left?",
+     "img": "c3-p06-f258cf5a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please take my cake.",
+     "img": "c3-p07-f6040399",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Thank you for the cake.",
+     "img": "c3-p08-6321ebf8",
+     "h": 675
+    },
+    {
+     "who": "James",
+     "text": "Would you like some coffee?",
+     "img": "c3-p09-f2e84460",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "No, tea is fine.",
+     "img": "c3-p10-9c8bb95d",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Here is some milk.",
+     "img": "c3-p11-7ab68cb1",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The star is not mine.",
+     "img": "c3-p12-9d9d0385",
+     "h": 683
+    }
+   ],
+   "words": [
+    "chair",
+    "open",
+    "water",
+    "cake",
+    "coffee",
+    "tea",
+    "milk"
+   ],
+   "quiz": [
+    {
+     "q": "Who enters?",
+     "options": [
+      "Leo",
+      "Victor",
+      "Nora"
+     ],
+     "answer": 0,
+     "explain": "Leo comes in with an empty bottle."
+    },
+    {
+     "q": "What does Emma share?",
+     "options": [
+      "Tea",
+      "Cake",
+      "Milk"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Please take my cake.\""
+    },
+    {
+     "q": "Does the star belong to Leo?",
+     "options": [
+      "He made it",
+      "Yes",
+      "No"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"The star is not mine.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the wooden star."
+   },
+   "say": {
+    "q": "Offer a friend cake.",
+    "a": [
+     "Please take my cake.",
+     "Would you like some cake?"
+    ]
+   }
+  },
+  {
+   "title": "The Box of Stars",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Where is the guest tonight?",
+     "img": "c4-p01-8fce2d0a",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "He works late at night.",
+     "img": "c4-p02-d1d6edc3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I see the menu again?",
+     "img": "c4-p03-f4220f31",
+     "h": 643
+    },
+    {
+     "who": "Maya",
+     "text": "Here is the menu.",
+     "img": "c4-p04-2d9da4e7",
+     "h": 695
+    },
+    {
+     "who": "James",
+     "text": "Let's leave some sugar for him.",
+     "img": "c4-p05-80d3b5b0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "And a glass of water.",
+     "img": "c4-p06-1c19b20a",
+     "h": 664
+    },
+    {
+     "who": "Leo",
+     "text": "This table feels like home.",
+     "img": "c4-p07-8b80d465",
+     "h": 646
+    },
+    {
+     "who": "Victor",
+     "text": "Is the café still open?",
+     "img": "c4-p08-fcb6d219",
+     "h": 724
+    },
+    {
+     "who": "Maya",
+     "text": "Your cup is ready.",
+     "img": "c4-p09-0d258280",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Thank you for the coffee.",
+     "img": "c4-p10-5ca6306f",
+     "h": 712
+    },
+    {
+     "who": "Victor",
+     "text": "I have something for you.",
+     "img": "c4-p11-3c606893",
+     "h": 692
+    },
+    {
+     "who": "Emma",
+     "text": "Why are there more stars?",
+     "img": "c4-p12-8ac10ca9",
+     "h": 810
+    }
+   ],
+   "words": [
+    "night",
+    "menu",
+    "sugar",
+    "water",
+    "table",
+    "open",
+    "cup",
+    "coffee"
+   ],
+   "quiz": [
+    {
+     "q": "Who arrives last?",
+     "options": [
+      "Leo",
+      "Victor",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "Victor comes last and asks, \"Is the café still open?\""
+    },
+    {
+     "q": "What does Victor carry?",
+     "options": [
+      "A bag",
+      "A book",
+      "A wooden box"
+     ],
+     "answer": 2,
+     "explain": "Victor has a small wooden box."
+    },
+    {
+     "q": "What is inside?",
+     "options": [
+      "Stars",
+      "Keys",
+      "Coins"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Why are there more stars?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the stars in the box."
+   },
+   "say": {
+    "q": "Ask if a café is open.",
+    "a": [
+     "Is the café open?",
+     "Is the café still open?"
+    ]
+   }
+  }
+ ]
+}
