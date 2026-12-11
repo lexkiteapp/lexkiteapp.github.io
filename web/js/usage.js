@@ -97,6 +97,12 @@
 .us-quote{display:flex;gap:.5rem;margin-top:.7rem;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.7rem}.us-quote .material-symbols-rounded{color:var(--primary-text);font-size:20px}.us-quote>div{flex:1;min-width:0}.us-quote .us-ex{margin:0;border:0;background:none;padding:0}
 .us-mis .us-x,.us-mis .us-v{display:flex;align-items:center;gap:.4rem}.us-lb{margin-inline-start:auto;font-style:normal;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}.us-mis .us-x .us-lb{color:var(--again-text)}.us-mis .us-v .us-lb{color:var(--good-text)}
 .us-queue{display:flex;align-items:center;justify-content:space-between;gap:.8rem;border:1.5px solid var(--line-2)}.us-queue b{font-size:15px;color:var(--heading)}
+.us-rt{display:flex;align-items:center;gap:.5rem;margin-bottom:.7rem}.us-rt .material-symbols-rounded{color:var(--primary-text);font-size:22px}.us-rt h2{margin:0;font-size:16px;font-weight:800;color:var(--heading);flex:1}.us-rm{font-size:11px;font-weight:700;color:var(--muted)}
+.us-pat{display:flex;gap:.6rem;border:1px solid var(--line);border-radius:12px;padding:.65rem .75rem;margin-top:.5rem;background:var(--bg)}.us-pat>b{flex:none;width:22px;height:22px;border-radius:6px;background:var(--primary-soft);color:var(--primary-text);display:grid;place-items:center;font-size:12px}.us-pat p{margin:0;font-size:13px;font-weight:700;color:var(--primary-text)}.us-pat em{display:block;margin-top:.2rem;font-size:12px;color:var(--muted)}
+.us-tiles{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}.us-tiles>div{border:1px solid var(--line);border-radius:12px;padding:.6rem .7rem;background:var(--bg)}.us-tiles b{display:block;font-size:13px;color:var(--heading)}.us-tiles small{display:block;margin-top:.15rem;font-size:11px;color:var(--muted)}.us-exn{margin:.6rem 0 0;font-size:12px;font-style:italic;color:var(--muted)}
+.us-sti{border:1px solid var(--line);border-radius:12px;padding:.65rem .75rem;margin-top:.5rem;background:var(--bg)}.us-sti b{font-size:13.5px;color:var(--heading)}.us-sti p{margin:.2rem 0 0;font-size:12px;color:var(--muted)}.us-sti em{display:block;margin-top:.15rem;font-size:12px;color:var(--muted)}
+.us-pr{border:1px solid var(--line);border-radius:12px;padding:.65rem .75rem;margin-top:.5rem;background:var(--bg)}.us-pr b{font-size:13.5px;color:var(--heading)}.us-pr p{margin:.3rem 0 0;font-size:13px;line-height:1.45;color:var(--muted)}
+.us-dash{border-style:dashed}.us-ipa{font-size:.45em;font-weight:600;color:var(--muted);margin-inline-start:.3rem;letter-spacing:0}
 @media (prefers-reduced-motion:reduce){.us-cat,.us-chips a,.us-chips button{transition:none}.us-cat:hover,.us-chips a:hover{transform:none}}`;
     document.head.appendChild(s);
   }
@@ -355,6 +361,13 @@
         <p class="us-im">${mean(x.vi, x.en)}</p>${x.ex.map(exHtml).join('')}</div>`;
     }).join('')}</div>${e.ex.map(exHtml).join('')}`).join('') + notesHtml(es);
   }
+  // ---- Trang từ theo mẫu Stitch: mỗi khối = tiêu đề (icon + tên + số mục) + thân gọn ----
+  const rSec = (id, ic, title, meta, body, cls) => `<section class="card us-sec us-r ${cls || ''}" id="us-${id}" aria-labelledby="us-${id}-h"><div class="us-rt"><span class="material-symbols-rounded" aria-hidden="true">${ic}</span><h2 id="us-${id}-h">${esc(title)}</h2>${meta ? `<span class="us-rm">${esc(meta)}</span>` : ''}</div>${body}</section>`;
+  const cnt = n => t('{n} mục', { n });
+  const patRef = es => es.flatMap(e => e.items).map((x, i) => `<div class="us-pat"><b>${'ABCDEFGH'[i] || i + 1}</b><div><p><span lang="en" translate="no">${fmt(x.en || x.h)}</span></p>${x.ex[0] ? `<em lang="en" translate="no">${esc(exText(x.ex[0]))}</em>` : ''}</div></div>`).join('') + notesHtml(es);
+  const tileRef = es => `<div class="us-tiles">${es.flatMap(e => e.items).map(x => `<div><b lang="en" translate="no">${esc(x.h)}</b><small>${esc(x.en || '')}</small></div>`).join('')}</div>` + es.flatMap(e => e.items).filter(x => x.ex[0]).slice(0, 1).map(x => `<p class="us-exn" lang="en" translate="no">${esc(t('Ví dụ'))}: “${esc(exText(x.ex[0]))}”</p>`).join('');
+  const stRef = es => es.map(e => `<code class="us-formula" translate="no" lang="en">${esc(e.f)}</code>` + e.items.map(x => `<div class="us-sti"><b lang="en" translate="no">${esc(x.h)}</b><p>${mean(x.vi, x.en)}</p>${x.ex[0] ? `<em lang="en" translate="no">${esc(exText(x.ex[0]))}</em>` : ''}</div>`).join('')).join('') + notesHtml(es);
+  const pairRef = es => es.map(e => `<div class="us-pr"><b lang="en" translate="no">${e.items.map(x => esc(String(x.h).replace(/\s*\(.*\)\s*$/, ''))).join(' vs ')}</b>${e.notes.map(n => `<p>${tx(n.vi, n.en)}</p>`).join('')}</div>`).join('');
   function verbHtml(es) {
     const N = VN();
     return es.map(e => `<div class="us-items">${e.items.map(x => `<div class="us-it"><div class="us-ih"><code class="us-f" translate="no" lang="en">${esc(e.key)} ${esc(VF[x.h] || x.h)}</code><span class="small muted">${esc(N[x.h] || '')}</span></div>
@@ -433,6 +446,15 @@
     const rel = [...new Set(all.flatMap(e => e.rel))].filter(w => w !== key);
     // Thứ tự theo mẫu Stitch: mẹo → từ → quy tắc → lỗi hay gặp → các mục chi tiết → học tiếp → lưu vào sổ
     const mi = sections.findIndex(x => x[0] === 'mis'), misSec = mi >= 0 ? sections.splice(mi, 1)[0] : null;
+    const only = (k, f) => { const i = sections.findIndex(x => x[0] === k); if (i < 0) return null; const rs = k === 'verb' ? r.v : k === 'adv' ? r.a : k === 'struct' ? r.s : r.c; sections.splice(i, 1); return f(rs); };
+    const ref = [
+      only('verb', rs => rSec('verb', 'tune', t('Mẫu động từ'), cnt(rs.reduce((n, e) => n + e.items.length, 0)), patRef(rs))),
+      only('adv', rs => rSec('adv', 'bolt', t('Trạng từ: dạng & vị trí'), '', tileRef(rs))),
+      only('struct', rs => rSec('struct', 'account_tree', t('Cấu trúc câu'), '', stRef(rs))),
+      only('pair', rs => rSec('pair', 'compare_arrows', idOnly ? t('So sánh') : t('Dễ nhầm với'), '', pairRef(rs))),
+      only('reg', () => rSec('reg', 'menu_book', t('Văn phong & IELTS'), '', regHtml(regs), 'us-dash'))].filter(Boolean);
+    const pj = sections.findIndex(x => x[0] === 'prep'), coveredByRule = pj >= 0 && r.p.length === 1 && r.p[0].items.length <= 2 && !idOnly;
+    if (coveredByRule) sections.splice(pj, 1);
     const e0 = r.p[0], x0 = e0 && e0.items[0], tagTxt = idOnly ? '' : String(pos[0] || '').toUpperCase();
     const wrongOf = m => { const tk = String(m.w).split(/\s+/), i = tk.findIndex(z => U.norm(z).startsWith(key.slice(0, 4))); return i >= 0 && tk[i + 1] ? tk[i + 1].replace(/[^\w'-]/g, '') : ''; };
     const m0 = mis[0], nv = m0 && wrongOf(m0);
@@ -445,16 +467,16 @@
     const queue = !idOnly ? `<section class="card us-sec us-queue" aria-label="${t('Lưu vào sổ')}"><b lang="en" translate="no">${esc(qPhrase)}</b>${saveBtn(qPhrase, x0 ? x0.vi : lib ? lib.vi : '', x0 ? x0.en : lib ? lib.def : '', x0 && x0.ex[0] ? exText(x0.ex[0]) : '', true)}</section>` : '';
     put(searchBox(idOnly ? '' : key, tagTxt) + (nearW.length ? `<div class="us-near"><span>${t('Từ liên quan')}:</span>${nearW.map(w => wordLink(w)).join('')}</div>` : '') + back() + tip
       + `<section class="card us-hero" aria-labelledby="usW"><div class="us-top"><div style="min-width:0">
-          <h2 class="us-word" id="usW" lang="en" translate="no">${esc(title)}</h2>
+          <h2 class="us-word" id="usW" lang="en" translate="no">${esc(title)}${lib && lib.ipa ? ` <small class="us-ipa">${esc(lib.ipa)}</small>` : ''}</h2>
           <div class="us-badges">${pos.map(p => `<span class="us-b p">${esc(posName(p))}</span>`).join('')}${U.KINDS.filter(k => r[k].length).map(k => `<span class="us-b">${esc(KL()[k])}</span>`).join('')}</div>
           ${meanTxt ? `<p class="us-mean">${esc(meanTxt)}</p>` : ''}</div>
           <div class="us-acts" style="margin:0">${idOnly ? '' : sayBtn(key)}</div></div>
         <div class="us-acts">${idOnly ? '' : `<a class="btn sm" href="#/dict/${enc(key)}">📖 ${t('Tra nghĩa')}</a>`}${isVerb ? `<a class="btn sm" href="#/verb/${enc(isVerb)}">🔤 ${t('Chia động từ')}</a>` : ''}</div></section>`
-      + rule + (misSec ? sec(...misSec) : '')
+      + rule + (misSec ? sec(...misSec) : '') + ref.join('') + queue
       + sections.map(s => sec(...s)).join('')
       + `<div id="usNotes"></div>`
       + (lessons.length || rel.length ? sec('gr', '📐', t('Học tiếp'), '', (lessons.length ? `<div class="us-acts" style="margin:0">${lessons.map(lessonLink).join('')}</div>` : '') + (rel.length ? `<p class="small muted" style="margin:.8rem 0 .4rem">${t('Từ liên quan')}</p><div class="us-chips">${rel.map(w => wordLink(w)).join('')}</div>` : '')) : '')
-      + `<section class="card us-sec" id="usQz" aria-labelledby="usQzH"></section>` + queue, { word: 1 });
+      + `<section class="card us-sec" id="usQz" aria-labelledby="usQzH"></section>`, { word: 1 });
     $$('[data-jump]').forEach(a => a.onclick = e => { e.preventDefault(); const el = document.getElementById(a.dataset.jump); if (el) { el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); const h = el.querySelector('h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } } });
     quizBox($('#usQz'), all, t('Luyện nhanh'));
     settle(); bindSearch(); bind();

@@ -434,4 +434,13 @@
 # *nature* (thiên nhiên) không có *the*; *the environment* (môi trường) luôn có *the*. | *Nature* (the natural world) takes no *the*; *the environment* always takes *the*.
 ! We must protect the nature. => We must protect nature. | Thiên nhiên nói chung → *nature*, không có *the*. | Nature in general → no *the*.
 > articles
+@c depend-rely
++ depend (v) | phụ thuộc, tùy thuộc (điều kiện) | be conditioned by | Prices [depend|rely] on supply.
++ rely (v) | dựa vào, tin cậy (người/vật) | trust someone to help | I [rely|depend] on my assistant.
+# Cả hai đi với *on*. *Rely* nhấn vào nhu cầu thực tế/sự tin cậy; *depend* thường mô tả quan hệ điều kiện – nguyên nhân. | Both take *on*. *Rely* emphasizes practical need or confidence; *depend* often describes conditional causation.
+@c depend-trust
++ depend (v) | tùy thuộc | be conditioned by | It [depends|trusts] on the weather.
++ trust (v) | tin tưởng | believe in someone | I [trust|depend] him.
+# *Trust* là ngoại động từ, không có giới từ: *trust him* (không *trust on him*). | *Trust* takes no preposition: *trust him*, never *trust on him*.
+! I trust on him. => I trust him. | *trust* không đi với *on*. | *trust* takes no preposition.
 `; })(typeof self !== 'undefined' ? self : this);
