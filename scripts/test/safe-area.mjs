@@ -54,7 +54,9 @@ for (const vp of VPS) for (const scheme of vp.schemes) {
     const on = () => document.documentElement.classList.add('native', 'native-' + os);
     if (document.documentElement) on(); document.addEventListener('DOMContentLoaded', on);
   }, vp.os);
-  const page = await ctx.newPage(), cdp = await ctx.newCDPSession(page);
+  let page;
+  const open = async () => {
+  page = await ctx.newPage(); const cdp = await ctx.newCDPSession(page);
   await cdp.send('Emulation.setSafeAreaInsetsOverride', { insets: { top: ins.top, bottom: ins.bottom, left: 0, right: 0 } });
   await page.goto(`${BASE}/app/?sandbox=1&hl=vi#/welcome/setup`, { waitUntil: 'networkidle' }).catch(() => {});
   await page.waitForSelector('#obNext, #go', { timeout: 8000 }).catch(() => {});
@@ -63,8 +65,11 @@ for (const vp of VPS) for (const scheme of vp.schemes) {
   // Mở một Ngày + bước đầu → thanh "Ngày n" đang chạy chuỗi (đúng trạng thái trong ảnh chủ app)
   await page.evaluate(() => { location.hash = '#/day/1'; }); await page.waitForSelector('#view a[href^="#/practice/"]', { timeout: 8000 }).catch(() => {});
   await page.click('#view a[href^="#/practice/"]', { timeout: 3000 }).catch(() => {}); await page.waitForTimeout(1200);
+  };
+  await open();
   for (const route of ROUTES) {
     if (only && !only.includes(route)) continue;
+    try {
     await page.evaluate(h => { document.getElementById('saSim')?.remove(); location.hash = '#/' + h; scrollTo(0, 0); }, route);
     await page.waitForTimeout(900);
     if (PLAY[route]) { await page.click(PLAY[route], { timeout: 2000 }).catch(() => {}); await page.waitForTimeout(900); }
@@ -83,6 +88,10 @@ for (const vp of VPS) for (const scheme of vp.schemes) {
         d.innerHTML = `<div style="position:absolute;inset:0 0 auto;height:${t}px;background:rgba(255,0,0,.18);font:700 16px sans-serif;color:#f33;padding:${Math.max(4, t / 2 - 8)}px 24px">9:41 <span style="float:right">▮▮▮ 80%</span></div><div style="position:absolute;inset:auto 0 0;height:${b}px;background:rgba(255,0,0,.18)"></div>`;
         document.body.appendChild(d); }, [ins.top, ins.bottom]).catch(() => {});
       await page.screenshot({ path: `${OUT}/shots/${tag}-${route.replace(/[^a-z0-9]+/gi, '_')}.jpg`, type: 'jpeg', quality: 60 }).catch(() => {}); shots++;
+    }
+    } catch (e) { // trang sập/treo ở 1 route: ghi lại, mở trang mới, đi tiếp
+      rows.push({ tag, route, bad: [{ rule: 'crash', el: String(e.message).split('\n')[0].slice(0, 80) }], warn: [] }); console.log('crash', tag, route);
+      await page.close().catch(() => {}); await open();
     }
   }
   await ctx.close();
