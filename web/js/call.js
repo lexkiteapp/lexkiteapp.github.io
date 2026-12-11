@@ -152,7 +152,7 @@ body.call-on{overflow:hidden}
   function ring(c) {
     const nm = Chars.name(c.who);
     view.innerHTML = `<div class="page-head"><div><h1>📞 ${esc(nameOf(c))}</h1><p class="muted"><span class="chip lv">${c.lv}</span> <span lang="${TLG}">${esc(c.title)}</span></p></div></div>
-      <div class="card center"><img class="call-rp" data-po src="${poster(c.who)}" alt="${nm}" width="120" height="160"><p><b>${nm}</b> – <span lang="${TLG}">${esc(c.role)}</span></p>
+      <div class="card center"><img class="call-rp" data-po style="border-radius:0 0 50% 50%/0 0 7% 7%" src="${poster(c.who)}" alt="${nm}" width="120" height="160"><p><b>${nm}</b> – <span lang="${TLG}">${esc(c.role)}</span></p>
       <p class="tiny muted" id="callPriv">${PRIV.ask()}</p>
       <div class="row center" style="gap:.6rem;flex-wrap:wrap"><button class="btn primary lg" id="callGo">📞 ${t('Gọi ngay')}</button><a class="btn" href="#/call">${t('Cuộc gọi khác')}</a></div></div>`;
     poFix(view);
