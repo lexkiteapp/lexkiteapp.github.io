@@ -231,6 +231,7 @@ if (await v2('#/letters/gt1', '#lt')) { const ta = $('#lt'); ta.value = 'Dear Si
   ok(/\d/.test(txt('#ltWc')) && $$('#ltRes .small').length >= 4 && txt('#ltTimer [data-tm]') === '20:00', 'Stitch: luyện viết – đếm từ, Kiểm tra (≥ 4 dòng), đồng hồ'); } else ok(false, 'Stitch: luyện viết #/letters/gt1 không vẽ');
 w.localStorage.setItem('lk.cfg', JSON.stringify({ v: { lv2_kill: '1' } }));
 await go('#/usage', 300); ok(!$('[data-lv2]') && $('#usQ'), 'công tắc khẩn lv2_kill=1 → bản cũ');
+{ const { PUBLIC_KEYS } = await import('../../functions/api/config.js'); ok(PUBLIC_KEYS.includes('lv2_kill') && /CONFIG_KEYS\.push\('lv2_kill'\)/.test(fs.readFileSync(new URL('../../functions/api/admin.js', import.meta.url), 'utf8')), 'lv2_kill: /api/config phát ra + Quản trị đặt được (không chỉ đọc ở máy khách)'); }
 w.localStorage.setItem('lk.cfg', '{}'); w.localStorage.setItem('lk.ux1', '0');
 
 ok(!errors.length, 'không lỗi JS: ' + errors.slice(0, 5).join(' | '));
