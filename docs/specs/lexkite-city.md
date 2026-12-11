@@ -5,7 +5,7 @@
 | Seri | Tên | Trạng thái |
 |---|---|---|
 | S01 | The Last Envelope | **bật 100%** (owner duyệt 11/12/2026); tắt: `city='0'` hoặc `city_kill='1'` |
-| S02 | First Week at Work | chờ duyệt ảnh chụp; công tắc riêng `city_s02`, mặc định TẮT |
+| S02 | First Week at Work | 9/12 tập – tập 2, 4, 6 chờ ảnh đúng (`WAIT` trong `stories-city.mjs`), chưa được bật; công tắc riêng `city_s02`, mặc định TẮT |
 | S04 | The Midnight Café | chờ owner duyệt ảnh chụp; công tắc riêng `city_s04`, mặc định TẮT |
 
 Mỗi seri 12 tập A1→B1, mỗi tập 4 chương × 12 khung + 1 bìa. Thêm seri: nội dung `city-sNN-*` → một dòng trong `CITY` (`stories/ui.js`, có `key` tới khi owner duyệt) → một gói trong `bundles.js` → khoá trong `config.js` + `admin.js` → một dòng `PACK` ở test.

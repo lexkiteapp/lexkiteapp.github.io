@@ -7,15 +7,15 @@ let n = 0; const ok = (c, m) => { n++; if (!c) { console.error('✗', m); proces
 const tick = (ms = 20) => new Promise(r => setTimeout(r, ms));
 
 // ---- 1) Nội dung ----
-const PACK = { 'city-s01': 'city', 'city-s02': 'city-s02', 'city-s04': 'city-s04' }, KEYS = ['city_s02', 'city_s04']; // seri → tệp gói; công tắc riêng của seri chưa mở cho mọi người
+const PACK = { 'city-s01': 'city', 'city-s02': 'city-s02', 'city-s04': 'city-s04' }, KEYS = ['city_s02', 'city_s04'], WAIT = { 'city-s02': [2, 4, 6] }; // WAIT: tập còn chờ ảnh đúng – seri đó PHẢI tắt, đủ 12 tập mới được xoá khỏi đây; seri → tệp gói; công tắc riêng của seri chưa mở cho mọi người
 const all = fs.readdirSync(new URL('../../content/stories/', import.meta.url)).filter(f => /^city-/.test(f)).map(f => JSON.parse(rd('content/stories/' + f)));
 ok([...new Set(all.map(x => x.series))].sort().join() === Object.keys(PACK).join() && all.every(x => x.id.startsWith(x.series + '-e')), 'mỗi seri có gói riêng đã khai');
 const c = {}; c.self = c; vm.createContext(c); vm.runInContext(rd('web/cpack/stories/lib.js'), c);
 for (const [se, f] of Object.entries(PACK)) {
-const src = all.filter(x => x.series === se); ok(src.length === 12, `${se}: đủ 12 tập`);
-const before = (c.STORIES_CITY || []).length; vm.runInContext(rd(`web/cpack/stories/${f}.js`), c); const CITY = c.STORIES_CITY.slice(before); ok(before === Object.keys(PACK).indexOf(se) * 12, 'nạp gói seri sau không đè seri trước');
-ok(CITY.map(x => x.no).join() === '1,2,3,4,5,6,7,8,9,10,11,12' && !c.STORIES_LIB.some(x => x.kind === 'comic'), se + ': gói đúng thứ tự tập, lib.js (Truyện & podcast) không mang truyện tranh');
-ok(src.map(x => x.level).join() === 'A1,A1,A1,A1,A2,A2,A2,A2,B1,B1,B1,B1', 'cấp tăng dần A1 → B1');
+const src = all.filter(x => x.series === se); const nos = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter(i => !(WAIT[se] || []).includes(i)); ok(src.length === nos.length, `${se}: đủ ${nos.length} tập`); ok(!WAIT[se] || (KEYS.includes('city_' + se.slice(5)) && !DEFAULTS['city_' + se.slice(5)]), se + ': chưa đủ 12 tập → không được bật');
+const before = (c.STORIES_CITY || []).length; vm.runInContext(rd(`web/cpack/stories/${f}.js`), c); const CITY = c.STORIES_CITY.slice(before); ok(before === all.filter(x => x.series < se).length, 'nạp gói seri sau không đè seri trước');
+ok(CITY.map(x => x.no).join() === nos.join() && !c.STORIES_LIB.some(x => x.kind === 'comic'), se + ': gói đúng thứ tự tập, lib.js (Truyện & podcast) không mang truyện tranh');
+ok(src.map(x => x.level).join() === nos.map(i => ['A1', 'A2', 'B1'][Math.floor((i - 1) / 4)]).join(), 'cấp tăng dần A1 → B1');
 const imgs = new Set();
 for (const x of CITY) {
   ok(x.chapters.length === 4 && x.chapters.every(h => h.sentences.length === 12), `${x.id}: 4 chương × 12 khung`);
@@ -24,7 +24,7 @@ for (const x of CITY) {
     ok(new Set(h.quiz.map(q => q.answer)).size === 3, `${x.id} c${i + 1}: đáp án rải đủ 3 vị trí`);
   }
 }
-ok(imgs.size === 576, se + ': mỗi khung một ảnh riêng (576)');
+ok(imgs.size === nos.length * 48, `${se}: mỗi khung một ảnh riêng (${nos.length * 48})`);
 }
 const src = all.filter(x => x.series === 'city-s01'), CITY = c.STORIES_CITY.filter(x => x.id.startsWith('city-s01-'));
 ok(!fs.readdirSync(new URL('../../web/cpack/stories/', import.meta.url)).some(f => /\.(png|webp|jpe?g|avif)$/.test(f)), 'không có tệp ảnh trong repo');
@@ -34,7 +34,7 @@ ok(!fs.readdirSync(new URL('../../web/cpack/stories/', import.meta.url)).some(f 
   const w = wanted(src), full = new Map(w.map(([p]) => [p, 50 * 1024])); ok(w.length === 576 * 2 + 12 && full.size === w.length, 'cần đúng 576 khung × 2 cỡ + 12 bìa, không trùng tên');
   ok(!audit(w, full).bad.length, 'đủ tệp → xanh'); const miss = new Map(full); miss.delete(w[5][0]); ok(audit(w, miss).bad.length === 1, 'thiếu 1 tệp → đỏ');
   ok(audit(w, new Map(full).set(w[2][0], 150 * 1024)).bad.length === 1 && audit(w, new Map([...full].map(([k]) => [k, 95 * 1024]))).bad.length === 1, 'cỡ 720 quá nặng / một seri > 100 MB → đỏ');
-  const w2 = wanted(all), mb = new Map(w2.map(([p]) => [p, 60 * 1024])); ok(w2.length === all.length / 12 * 1164 && w2.some(([p]) => p.startsWith('city/s04/e07/')) && !audit(w2, mb).bad.length, 'nhiều seri: đúng thư mục, trần 100 MB tính theo từng seri');
+  const w2 = wanted(all), mb = new Map(w2.map(([p]) => [p, 60 * 1024])); ok(w2.length === all.length * 97 && w2.some(([p]) => p.startsWith('city/s04/e07/')) && !audit(w2, mb).bad.length, 'nhiều seri: đúng thư mục, trần 100 MB tính theo từng seri');
   const b = Buffer.alloc(30); b.write('RIFF', 0); b.write('WEBPVP8 ', 8); b.writeUInt16LE(720, 26); b.writeUInt16LE(400, 28); ok(webpSize(b).join() === '720,400' && webpSize(Buffer.from('<html>'.padEnd(40))) === null, 'đọc cỡ WebP; trang HTML → không phải ảnh');
 }
 
