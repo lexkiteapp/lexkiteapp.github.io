@@ -415,6 +415,7 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
 'Chủ đề ngẫu nhiên': 'Random topic',
 '{n} chủ đề': '{n} topics',
 'Chào bạn, mình là Ama! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.': 'Hi, I’m Ama! A few quick questions and I’ll build a plan just for you.',
+'Chào bạn, mình là {n}! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.': 'Hi, I’m {n}! A few quick questions and I’ll build a plan just for you.',
 'Theo bài kiểm tra, bạn bắt đầu từ {lv}. Muốn đổi thì chọn lại nhé.': 'Based on your test, you start at {lv}. Pick another level if you’d like.',
 'Tiếp tục thiết lập lộ trình →': 'Continue setting up your plan →',
 'Điểm TOEIC mục tiêu?': 'Your target TOEIC score?',
@@ -737,6 +738,7 @@ Khóa khung app cần ngay → để ở nhóm gốc hoặc en/xcore.js; scripts
 "Tìm ngôn ngữ": "Search language",
 "Vào bài học đầu tiên": "Start your first lesson",
 "Chào bạn, mình là Ama! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.": "Hi, I’m Ama! A few quick questions and I’ll build a plan just for you.",
+"Chào bạn, mình là {n}! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.": "Hi, I’m {n}! A few quick questions and I’ll build a plan just for you.",
 // ← klocal.js (Cài đặt › Âm thanh: giọng Kokoro trên máy)
 'Giọng đọc chất lượng cao trên máy': 'High-quality on-device voice',
 'Mọi câu đọc cùng một giọng tự nhiên, chạy ngay trên máy và dùng được khi mất mạng. Tải nền một lần (khoảng {mb} MB), chỉ khi có Wi-Fi và máy còn đủ chỗ trống. Văn bản không gửi đi đâu.': 'Every sentence is read in the same natural voice, generated right on your device and available offline. It downloads once in the background (about {mb} MB), only on Wi-Fi and when there is enough free space. Your text is never sent anywhere.',
