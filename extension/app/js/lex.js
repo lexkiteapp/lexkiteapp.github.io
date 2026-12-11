@@ -33,6 +33,27 @@
     if (/'s$/.test(w)) add(w.slice(0, -2));
     return out;
   }
+  // IPA dạng biến đổi suy từ IPA dạng gốc (quy tắc phát âm -s/-es/-ed/-ing chuẩn). Không suy được → '' (thà thiếu còn hơn hiện IPA số ít cho từ số nhiều).
+  function inflectIpa(ipa, base, word) {
+    base = String(base || '').toLowerCase(); word = String(word || '').toLowerCase();
+    if (!ipa || !base || base === word) return ipa || '';
+    const x = String(ipa).trim().replace(/^\/|\/$/g, '').replace(/\(r\)$/, ''), end = s => '/' + s + '/', yi = base.replace(/([^aeiou])y$/, '$1i');
+    if (word === base + 's' || word === base + 'es' || word === yi + 'es') {
+      if (base === 'house') return '/ˈhaʊzɪz/';
+      return end(x + (/(?:[szʃʒ]|tʃ|dʒ)$/.test(x) ? 'ɪz' : /[ptkfθ]$/.test(x) ? 's' : 'z'));
+    }
+    if (/fe?$/.test(base) && word === base.replace(/fe?$/, 'ves')) return end(x.replace(/f$/, 'v') + 'z');
+    const dbl = base + base.slice(-1), e0 = base.replace(/e$/, '');
+    if (word === base + 'ed' || word === base + 'd' || word === dbl + 'ed' || word === yi + 'ed') return end(x + (/[td]$/.test(x) ? 'ɪd' : /[pkfθsʃ]$/.test(x) ? 't' : 'd'));
+    if (word === base + 'ing' || word === e0 + 'ing' || word === dbl + 'ing') return end(x + (/re?$/.test(base) && !/r$/.test(x) ? 'r' : '') + 'ɪŋ'); // r nối: explore → ɪkˈsplɔːrɪŋ
+    return '';
+  }
+  // Google dịch tên đơn vị thành ký hiệu ("kilometres" → "km"): nghĩa phải là từ
+  const UNIT = { km: 'ki-lô-mét', cm: 'xen-ti-mét', mm: 'mi-li-mét', m: 'mét', dm: 'đề-xi-mét', kg: 'ki-lô-gam', g: 'gam', mg: 'mi-li-gam', l: 'lít', ml: 'mi-li-lít', ha: 'héc-ta', kw: 'ki-lô-oát', kb: 'ki-lô-bai', mb: 'mê-ga-bai', gb: 'gi-ga-bai' };
+  const unUnit = (vi, word) => { const k = String(vi || '').trim().toLowerCase(); return typeof UNIT[k] === 'string' && String(word || '').length > k.length + 1 ? `${UNIT[k]} (${String(vi).trim()})` : vi; };
+  // Chính tả Anh ↔ Mỹ: kho chỉ giữ một dạng (kilometer) → kilometre/kilometres vẫn ra đúng mục, không rơi về Google ("km"). Chỉ dùng khi dạng viết ra không có mục riêng.
+  const SPELL = [[/([tb])re$/, '$1er'], [/([tb])er$/, '$1re'], [/our$/, 'or'], [/our(ed|ing|ful|less|able|ite|al)$/, 'or$1'], [/([^o])or$/, '$1our'], [/([iy])s(e[drs]?|ing|ation|ations)$/, '$1z$2'], [/([iy])z(e[drs]?|ing|ation|ations)$/, '$1s$2'], [/ogue$/, 'og'], [/og$/, 'ogue'], [/ence$/, 'ense'], [/ense$/, 'ence'], [/ll(ed|ing|er)$/, 'l$1'], [/l(ed|ing|er)$/, 'll$1']];
+  const variants = w => (w.length < 5 ? [] : SPELL.filter(([re]) => re.test(w)).map(([re, to]) => w.replace(re, to)));
   // dạng quá khứ/phân từ của 1 mục LK_VERBS.irregularList() (chuỗi 'a/b:UK' hoặc mảng { w, tag })
   const formsOf = v => [v.past, v.pp].flatMap(x => (Array.isArray(x) ? x : [x])).flatMap(y => (y && typeof y === 'object' ? [y.w] : String(y || '').split('/'))).map(y => String(y || '').replace(/:.*/, '').trim().toLowerCase()).filter(Boolean);
   const own = (o, k) => (o && Object.prototype.hasOwnProperty.call(o, k) ? o[k] : undefined); // "constructor", "toString"… không lấy nhầm từ prototype
@@ -139,7 +160,8 @@
     }
     const w = e2 || b, parts = w.split(' ');
     if (parts.length === 1) {
-      for (const s of stems(w)) { const r = await L(s); if (r.entry) return { entry: r.entry, key: s, via: 'rule', from: w, sh: r.sh }; }
+      const st = stems(w);
+      for (const s of [...st, ...variants(w), ...st.flatMap(variants)]) { const r = await L(s); if (r.entry) return { entry: r.entry, key: s, via: 'rule', from: w, sh: r.sh }; }
       return null;
     }
     // Cụm động từ: went up → go up · looking it up → look up · gave them back → give back
@@ -197,7 +219,7 @@
     return Object.keys(top.e || {}).length;
   }
   const Lex = {
-    norm, fold, edge, stems, formsOf, get, peek, peekAu, suggest, phrases, warm, resolve,
+    norm, fold, edge, stems, variants, inflectIpa, unUnit, formsOf, get, peek, peekAu, suggest, phrases, warm, resolve,
     ready: () => index().then(() => !!idx), refresh: () => { idxFresh = false; return refresh().catch(() => idx); },
     version: () => (idx ? idx.v : 'local'), stats: () => ({ ...stats, version: idx ? idx.v : 'local', mem: mem.size }),
     // test / môi trường đặc biệt

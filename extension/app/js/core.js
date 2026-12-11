@@ -376,8 +376,9 @@
     // Định nghĩa duy nhất của thẻ đến hạn hôm nay (practicable: chỉ thẻ có nghĩa như nguồn luyện 'due')
     dueList(map, opts) {
       const end = endOfToday(), need = opts && opts.practicable;
-      return Object.values(map).filter(c => (c.srs.reps > 0 || c.srs.last) && c.srs.due <= end && (!need || c.vi));
+      return Object.values(map).filter(c => (c.srs.reps > 0 || c.srs.last) && c.srs.due <= end && (!need || Cards.hasMean(c)));
     },
+    hasMean: c => !!(c.vi || c.def || c.gl),
     dueCount(map, settings, stats) {
       const list = Object.values(map);
       const due = Cards.dueList(map).length;

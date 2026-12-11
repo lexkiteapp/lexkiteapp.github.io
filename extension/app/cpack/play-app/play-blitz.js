@@ -26,10 +26,13 @@
   const xpOf = (right, n) => g.Game.xpFor('game', { right, total: n }); // luật chung game.js
   // Dạng câu: ảnh nếu từ có ảnh đúng nghĩa (xen kẽ), nghe nếu được phát âm, còn lại từ → nghĩa
   function kindOf(w, i, o) { if (o.pic && o.pic(w) && i % 3 === 2) return 'pic'; if (o.audio && i % 3 === 1) return 'listen'; return 'mean'; }
-  // 4 lựa chọn: đáp án + 3 nhiễu khác nhãn (ưu tiên cùng từ loại), nhãn không trùng nhau
+  // 4 lựa chọn: đáp án + 3 nhiễu khác nhãn (ưu tiên cùng từ loại), nhãn không trùng nhau, không đồng nghĩa với đáp án; câu nghe: không đồng âm (their/there)
+  const ipaKey = x => String(x.ipa || '').replace(/[/ˈˌ.\s]/g, '');
   function options(w, kind, cands, label, rnd) {
     const lab = x => (kind === 'mean' ? label(x) : x.word), right = lab(w), used = new Set([key(right)]), out = [];
-    const pool = shuffle(cands.filter(x => x && key(x.word) !== key(w.word) && lab(x)), rnd);
+    const D = g.Distract, ip = ipaKey(w);
+    const twin = x => (kind === 'listen' ? !!ip && ipaKey(x) === ip : !!D && D.nearSynonym(w, x, label));
+    const pool = shuffle(cands.filter(x => x && key(x.word) !== key(w.word) && lab(x) && !twin(x)), rnd);
     for (const pass of [x => w.pos && x.pos === w.pos, () => true]) for (const x of pool) { if (out.length >= 3) break; const l = lab(x); if (pass(x) && !used.has(key(l))) { used.add(key(l)); out.push(l); } }
     return out.length < 3 ? null : shuffle([right, ...out], rnd);
   }
@@ -111,7 +114,7 @@
     async function grade(w, ok, ms) {
       const k = key(w.word), c = state.cards[k];
       if (S.graded.has(k)) return; S.graded.add(k);
-      if (!ok && App.logMistake) App.logMistake({ kind: 'vocab', q: I18N.tk('Nghĩa của “{word}”?', { word: w.word }), a: w.word });
+      if (!ok) miss(w);
       if (!isDue(c, endOfToday())) return; // chỉ thẻ đến hạn được chấm (không đẩy xa giả tạo thẻ chưa đến hạn)
       c.srs = SRS.review(c.srs, gradeOf(ok, ms)); state.cards[k] = c;
       try { await Cards.update(c); state.stats = await Stats.logReview(false); } catch (e) { /* lưu lỗi: lượt sau chấm lại */ }
@@ -165,5 +168,11 @@
     }
     tick(); next();
   }
-  g.PlayBlitz = { core, run };
+  // Ghi một từ sai vào Sổ lỗi sai – dùng chung 60 giây / ghép thẻ / ghép tranh / ô chữ: phải có ref + answer (thiếu → thẻ lỗi trống đáp án, không làm lại được, không vào mini-test biến thể)
+  function miss(w) {
+    const App = g.App; if (!App || !App.logMistake || !w || !w.word) return;
+    const m = (App.meanOf && App.meanOf(w)) || w.vi || '';
+    App.logMistake({ kind: 'vocab', q: g.I18N.tk('Nghĩa của “{word}”?', { word: w.word }), answer: m, explain: `${w.word} ${w.ipa || ''} = ${m}`, ref: w.word });
+  }
+  g.PlayBlitz = { core, run, miss };
 })(typeof self !== 'undefined' ? self : this);
