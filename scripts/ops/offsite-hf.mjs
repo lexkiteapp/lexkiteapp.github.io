@@ -6,7 +6,8 @@
 import fs from 'fs';
 import path from 'path';
 import { execFileSync } from 'child_process';
-import { arg, loadJson, saveJson, summary, alert } from './lib.mjs';
+import { arg, loadJson, saveJson, summary, alert, sha256File } from './lib.mjs';
+import { ghFetch, fetchRetry } from '../lib/retry5xx.mjs';
 import { itemsOf, mediaKinds } from './fetch-backup.mjs';
 
 /** Kế hoạch (thuần): mục mới nhất mỗi loại → đường dẫn cố định trên HF. root = thư mục chứa infra/backups. */
@@ -27,10 +28,30 @@ export function plan(root = '.') {
   }
   return out;
 }
+/** Release NHÁP giữ ảnh GỐC (không dựng lại được): chép thẳng từ GitHub (không qua Kho Drive – hàng GB), không bao giờ xoá trên HF. */
+export const ORIGINALS = ['city-s01-originals', 'vimg-muse-originals'];
+export const originals = (releases, tags = ORIGINALS) => releases.filter(r => tags.includes(r.tag_name)).flatMap(r => r.assets.map(a => ({
+  kind: 'originals', path: `originals/${r.tag_name}/${a.name}`, name: a.name, size: a.size, url: a.url, sha256: (/^sha256:([0-9a-f]{64})$/.exec(a.digest || '') || [])[1] })));
+const GH = () => ({ Authorization: 'Bearer ' + (process.env.GITHUB_TOKEN || ''), 'User-Agent': 'lexkite-offsite-hf', Accept: 'application/vnd.github+json' });
+async function listReleases() {
+  const out = [], repo = process.env.GITHUB_REPOSITORY || 'lexkiteapp/lexkiteapp.github.io';
+  for (let p = 1; p <= 10; p++) {
+    const page = await (await ghFetch(`https://api.github.com/repos/${repo}/releases?per_page=100&page=${p}`, { headers: GH() })).json();
+    if (!Array.isArray(page)) throw new Error('không đọc được danh sách release');
+    out.push(...page); if (page.length < 100) break;
+  }
+  return out;
+}
+async function fetchOriginal(x, file) {
+  if (!x.sha256) throw new Error('GitHub không cho sha256 của asset');
+  const r = await fetchRetry(x.url, { headers: { ...GH(), Accept: 'application/octet-stream' } }); if (!r.ok) throw new Error('tải HTTP ' + r.status);
+  fs.writeFileSync(file, Buffer.from(await r.arrayBuffer()));
+  if (sha256File(file) !== x.sha256) throw new Error('sai sha256 sau khi tải từ GitHub');
+}
 /** Việc cần làm (thuần): tải lên mục có sha khác sổ; xoá đường dẫn không còn trong kế hoạch. */
 export function diff(items, files = {}) {
   const want = new Set(items.map(x => x.path));
-  return { put: items.filter(x => !files[x.path] || files[x.path].sha256 !== x.sha256), rm: Object.keys(files).filter(p => !want.has(p)) };
+  return { put: items.filter(x => !files[x.path] || files[x.path].sha256 !== x.sha256), rm: Object.keys(files).filter(p => !want.has(p) && !p.startsWith('originals/')) };
 }
 
 async function main() {
@@ -39,14 +60,26 @@ async function main() {
   const py = (...a) => execFileSync('python3', ['scripts/ops/hf_put.py', ...a], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'], maxBuffer: 1 << 24 }).trim();
   const man = loadJson(MAN, { version: 1, kind: 'offsite', hf: { repo: null, files: {} } }); man.hf ||= { files: {} }; man.hf.files ||= {};
   const repo = py('repo', arg(A, 'repo', man.hf.repo || '')).split('\n').pop(); man.hf.repo = repo;
-  const items = plan(), d = diff(items, man.hf.files), lines = [];
+  const lines = [], errs = [], items = plan();
+  try {
+    const o = originals(await listReleases()); items.push(...o);
+    for (const t of ORIGINALS) if (!o.some(x => x.path.startsWith(`originals/${t}/`))) errs.push(`không thấy release nháp ${t}`);
+  } catch (e) { errs.push('ảnh gốc: ' + String(e.message).slice(0, 160)); }
+  const d = diff(items, man.hf.files);
   if (A.includes('--dry-run')) { summary(`### offsite-hf (thử) → ${repo}\n` + [...d.put.map(x => `- tải ${x.path} (${(x.size / 1e6).toFixed(1)} MB)`), ...d.rm.map(p => `- xoá ${p}`)].join('\n')); return 0; }
   fs.mkdirSync(OUT, { recursive: true });
-  const errs = [];
+  let drill = d.put.filter(x => x.kind === 'originals').sort((a, b) => a.size - b.size)[0]; // diễn tập: tải LẠI 1 file từ HF, so sha256
   for (const x of d.put) {
     try {
-      execFileSync('node', ['scripts/ops/fetch-backup.mjs', x.kind, '--index', String(x.index), '--out', OUT], { stdio: ['ignore', 'inherit', 'inherit'] }); // tải từ Drive + kiểm sha256
-      const f = path.join(OUT, x.name); py('put', repo, f, x.path); fs.rmSync(f, { force: true });
+      const f = path.join(OUT, x.name);
+      if (x.kind === 'originals') await fetchOriginal(x, f);
+      else execFileSync('node', ['scripts/ops/fetch-backup.mjs', x.kind, '--index', String(x.index), '--out', OUT], { stdio: ['ignore', 'inherit', 'inherit'] }); // tải từ Drive + kiểm sha256
+      py('put', repo, f, x.path); fs.rmSync(f, { force: true });
+      if (x === drill) {
+        const back = py('get', repo, x.path, path.join(OUT, 'drill')).split('\n').pop();
+        if (sha256File(back) !== x.sha256) throw new Error('diễn tập tải lại từ HF sai sha256');
+        lines.push(`- ✓ diễn tập: tải lại ${x.path} từ HF khớp sha256`);
+      }
       man.hf.files[x.path] = { sha256: x.sha256, size: x.size, src: x.name, at: new Date().toISOString() }; saveJson(MAN, man);
       lines.push(`- ✓ ${x.path} ← ${x.name} (${(x.size / 1e6).toFixed(1)} MB)`);
     } catch (e) { errs.push(`${x.path}: ${String(e.message).slice(0, 160)}`); }

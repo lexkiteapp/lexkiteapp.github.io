@@ -71,3 +71,8 @@ dự báo kho 20k (âm thanh/ảnh từ mới, tệp Pages kho từ so với c�
 `git filter-repo --path-glob 'web/audio/**/*.mp3' --path-glob '*.npz' --invert-paths` trên bản clone mới → push `--force` mọi nhánh + tag. Ước giảm ≈ 537 MB (mp3 + npz) → còn ~120 MB nén.
 Rủi ro: (1) đổi SHA mọi commit → mọi clone/worktree/phiên agent phải clone lại, PR mở hỏng diff, tag `prod-*` và `release-archive` phải ghi lại; (2) Cloudflare Pages/Workers ghi commit hash cũ – rollback `scripts/ops/pages-rollback.mjs` theo hash mất tác dụng; (3) GitHub vẫn giữ object cũ qua ref `refs/pull/*` tới khi Support GC → số `size` có thể không giảm ngay (phải mở ticket); (4) sổ bằng chứng tác quyền (`content/protection`) tham chiếu commit → mất dấu thời gian git (OTS/Wayback vẫn còn).
 Thay thế ít rủi ro hơn: repo mới từ ảnh chụp cây (không lịch sử) cho Pages, repo cũ lưu trữ chỉ đọc. Trần 1 GB là **khuyến nghị** (cảnh báo, không chặn push < 100 MB/tệp), nên chưa gấp: tăng hiện tại ≈ 0 sau 24/10.
+
+## 7. Cảnh báo kho media (rà 11/12/2026) – chưa dời
+- GitHub khuyến nghị ≤ 1 GB/kho Pages: **lexkite-media ≈ 1,8 GB, lexkite-media-2 ≈ 2,3 GB** đã vượt (media-4 ≈ 0,2 GB). Chỉ là khuyến nghị; đừng thêm tệp lớn vào m1/m2, mở kho mới trước khi dời.
+- Rà cây tệp m1/m2/m4: không thấy khoá/bí mật; mỗi khoá deploy ghi chỉ thuộc một kho. Nhánh `main` **chưa** chặn force-push/xoá (miễn phí cho repo public, chờ chủ cho phép).
+- Ảnh gốc (release nháp `city-s01-originals`, `vimg-muse-originals`) chép sang Hugging Face private `originals/<tag>/` (`offsite-sync`, không bao giờ xoá; hạn mức private miễn phí 100 GB).
