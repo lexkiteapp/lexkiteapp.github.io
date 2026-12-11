@@ -246,9 +246,9 @@ class CallEngine(consts: JsonObject?, private val contrasts: List<JsonObject>) {
     }
     /** `progress = min(pctMax, round(logged / depth · 100))`, 100 once the call has ended. */
     fun progress(depth: Int, logged: Int, ended: Boolean): Int = if (ended) 100 else minOf(pctMax, jsRound(logged.toDouble() / maxOf(1, depth) * 100))
-    /** `App.reward({ spoken: voiced, xp })`: xp = the one reward rule talk(right: voiced) (turns / used words no longer count). */
+    /** `App.reward({ spoken: voiced, talks: turns - voiced, xp })`: xp = the one reward rule talk(right: voiced) (turns / used words no longer count). */
     @Suppress("UNUSED_PARAMETER")
-    fun reward(turns: Int, voiced: Int, usedWords: Int): Reward = Reward(mapOf("spoken" to voiced), RewardRules.xp("talk", right = voiced))
+    fun reward(turns: Int, voiced: Int, usedWords: Int): Reward = Reward(mapOf("spoken" to voiced, "talks" to turns - voiced), RewardRules.xp("talk", right = voiced))
     /** The summary note as a UI text. */
     fun noteText(n: Note): Tr = when (n.id) {
         "short" -> Tr("Có {n} câu trả lời hơi ngắn – hãy trả lời đầy đủ hơn: thêm một lý do (because…) hoặc một ví dụ (for example…).", mapOf("n" to n.n))

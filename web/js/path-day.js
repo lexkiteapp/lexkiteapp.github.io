@@ -12,6 +12,7 @@
   const load = () => REC ? Promise.resolve(REC) : Core.Store.get('pathDays', {}).then(v => (REC = v || {})).catch(() => (REC = {}));
   const save = () => Core.Store.set('pathDays', REC).catch(() => {});
   const learned = w => { const c = state.cards[w.word.toLowerCase()]; return !!(c && c.srs && c.srs.last); };
+  const allLearned = ws => { const c = g.Distract ? ws.filter(w => !Distract.isFunc(w)) : ws; return (c.length ? c : ws).every(learned); }; // từ ngữ pháp thuần không có thẻ
   const today = () => (state.game.days || {})[Core.todayKey()] || {};
 
   // ---------- Danh sách ngày (thứ tự toàn lộ trình) + trạng thái ----------
@@ -28,7 +29,7 @@
       for (let j = 1; j <= n; j++) {
         const id = u.topic.id + '~' + j, tp = App.topicOf(id); if (!tp) continue;
         const key = TK().key(tr, id), r = REC[key] || (old && REC[id]) || {};
-        out.push({ n: out.length + 1, id, key, tr, j, of: n, unit: u, topic: tp, rec: r, done: u.status === 'done' || !!r.done || (leg && !REC[key] && tp.words.every(learned)) }); // tiến độ cũ: đã học hết từ của ngày (chưa có bản ghi ngày)
+        out.push({ n: out.length + 1, id, key, tr, j, of: n, unit: u, topic: tp, rec: r, done: u.status === 'done' || !!r.done || (leg && !REC[key] && allLearned(tp.words)) }); // tiến độ cũ: đã học hết từ của ngày (chưa có bản ghi ngày)
       }
     }
     // Kiểm tra đầu vào / trình độ chọn → ngày bắt đầu = ngày đầu của chặng gợi ý; ngày trước đó "đã nhảy qua" (vẫn mở để học lại)
@@ -46,8 +47,9 @@
     const X = (k, em, name, sub, mins, href, c) => ({ k, em, name, sub, mins, href, ext: c, tap: !c }); // tap: trang không cộng điểm → xong khi mở
     const ST = P().STEPS(), sub = k => (ST.find(x => x[0] === k) || [])[3];
     const out = [];
-    const due = Core.Cards.dueList(state.cards, { practicable: true }).length;
-    if (d.n > 1 && due > 0 && (due >= 3 || (d.rec.s || []).includes('review'))) out.push({ ...S('review', '🔁', t('Ôn nhanh từ cũ'), t('Lặp lại ngắt quãng – ưu tiên số 1'), 1), href: '#/practice/mcq?src=due', mode: 'mcq', src: 'due' });
+    // không tính từ vừa học hôm nay: "Ôn từ cũ" không tự hiện giữa buổi, mẫu số không nhảy 6 → 7
+    const tk = Core.todayKey(), due = Core.Cards.dueList(state.cards, { practicable: true }).filter(c => c.srs.reps > 0 || !c.srs.last || Core.todayKey(new Date(c.srs.last)) !== tk).length;
+    if (d.n > 1 && (due >= 3 || (d.rec.s || []).includes('review'))) out.push({ ...S('review', '🔁', t('Ôn nhanh từ cũ'), t('Lặp lại ngắt quãng – ưu tiên số 1'), 1), href: '#/practice/mcq?src=due', mode: 'mcq', src: 'due' });
     out.push(S('learn', '🧠', t('Học từ mới'), sub('learn'), 3));
     out.push(S('match', '⚡', t('Ghép thẻ'), sub('match'), 1));
     const early = tier === 0 && d.n <= 3; // 3 ngày đầu cho người mới: chỉ nhận diện (thắng sớm), chưa bắt gõ/nghe chép
@@ -59,8 +61,8 @@
       else out.push(S('cloze', '✍️', t('Điền từ vào câu'), t('Dùng từ trong câu'), 2));
       if (lis && tier === 2) out.push(S('listen', '🎧', t('Nghe & chép'), sub('listen'), 2));
     }
-    // Phần cuối buổi = kỹ năng riêng của gói (hội thoại, dạng câu đề thi, email…); ngày cuối bài: kiểm tra cuối bài thay thế → buổi vẫn ≤ 10 phút
-    const last = d.j === d.of && d.unit.status !== 'done', sk = last ? [] : TK().skill(tr, d, tier, X);
+    // Phần cuối buổi = kỹ năng riêng của gói (hội thoại, dạng câu đề thi, email…); ngày cuối bài: kiểm tra cuối bài thay thế → buổi vẫn ≤ 10 phút (kể cả SAU khi đạt kiểm tra: đổi danh sách bước lúc đó → ngày cuối không bao giờ xong, mất +XP)
+    const last = d.j === d.of, sk = last ? [] : TK().skill(tr, d, tier, X);
     out.push(...mix(d, sk, X)); // 1 bài ngữ pháp + 1 bài phát âm đúng trình độ chặng (nếu có bài khớp)
     out.push(...sk);
     if (last) out.push({ ...S('test', '🏁', t('Kiểm tra bài'), sub('test'), 3), href: P().stepHref(d.unit.topic.id, 'test'), src: 'topic:' + d.unit.topic.id });
@@ -91,9 +93,12 @@
   const minsOf = st => st.filter(s => !s.ok).reduce((a, s) => a + s.mins, 0) || st.reduce((a, s) => a + s.mins, 0);
 
   // Bước ngoài bộ luyện từ (ngữ pháp, hội thoại, cách dùng từ): xong khi bộ đếm hôm nay tăng sau lúc bấm mở (không tính lúc mở)
+  // 'talks' = lượt trả lời trong cuộc gọi bằng gõ/chọn gợi ý (không có micro) – cũng là làm xong bước nói
+  const dayCnt = c => (today()[c] || 0) + (c === 'spoken' ? today().talks || 0 : 0);
   function settleExt() {
     let x = null; try { x = JSON.parse(ls('dayExt') || 'null'); } catch (e) { /* hỏng → bỏ */ }
-    if (!x || x.day !== Core.todayKey() || (today()[x.c] || 0) <= x.base) return false;
+    if (x && x.day !== Core.todayKey()) { const y = new Date(); y.setDate(y.getDate() - 1); if (x.day === Core.todayKey(y)) x.base = 0; else x = null; } // học qua nửa đêm: bộ đếm hôm nay bắt đầu lại từ 0
+    if (!x || dayCnt(x.c) <= x.base) return false;
     ls('dayExt', null); return mark(x.id, x.k);
   }
   function mark(id, k) {
@@ -260,7 +265,7 @@
       ls('daySess', d.id);
       const s = st.find(x => x.k === a.dataset.step);
       if (s && s.tap && !s.ok) { mark(d.key, s.k); finishIf(find(d.id)); }
-      else if (s && s.ext) ls('dayExt', JSON.stringify({ id: d.key, k: s.k, c: s.ext, base: today()[s.ext] || 0, day: Core.todayKey() }));
+      else if (s && s.ext) ls('dayExt', JSON.stringify({ id: d.key, k: s.k, c: s.ext, base: dayCnt(s.ext), day: Core.todayKey() }));
     }));
     App.lazy('lvideo').then(() => g.LessonVideo && LessonVideo.scan(view)).then(() => { const w = view.querySelector('[data-lvwrap]'), sl = w && w.querySelector('.lv-slot'); if (w && sl && !sl.hidden) w.hidden = false; }).catch(() => {}); // 🎬 "Video của ngày": thẻ Stitch chỉ hiện khi có video (facade nhẹ: poster, player chỉ tải khi bấm)
   }
@@ -275,7 +280,7 @@
     if (!nx) return App.replaceHash(d ? '#/day/' + d.n : '#/path');
     ls('daySess', d.id);
     if (nx.tap) { mark(d.key, nx.k); finishIf(find(d.id)); }
-    else if (nx.ext) ls('dayExt', JSON.stringify({ id: d.key, k: nx.k, c: nx.ext, base: today()[nx.ext] || 0, day: Core.todayKey() }));
+    else if (nx.ext) ls('dayExt', JSON.stringify({ id: d.key, k: nx.k, c: nx.ext, base: dayCnt(nx.ext), day: Core.todayKey() }));
     if (!(first && d.n === 1 && nx.k === 'learn')) return App.replaceHash(nx.href); // d.n = 1: đứng ở đầu lộ trình (đã kiểm tra trình độ xếp cao hơn → bài thường)
     App.flFirst = d.id;
     // bài đầu 3 phút: nạp gói firstlesson trước (lỗi mạng → bài thường)
@@ -342,9 +347,11 @@
       if (m && !sid.includes('~') && P().STAGES.some(x => x.units.includes(sid))) return PathReward.done(det, sid, P());
       return;
     }
+    if (det.pct === 0 && /^(mcq|cloze|listen|review)$/.test(s.k)) return; // 0 câu đúng (bấm "Không biết" hết) ≠ xong bước – màn kết giữ nút Làm lượt mới
     if (det.mode === 'learn' && det.items) { // từ vừa học vào flashcard + đánh dấu đã gặp (như path-reward.js)
       const now = Date.now(), IX = (g.IELTS_DATA || {}).INDEX || {};
       for (const w of det.items) {
+        if (g.Distract && Distract.isFunc(w)) continue; // and/of/the: dạy trong bài, không thành thẻ ôn
         if (!App.inDeck(w.word)) await App.addWord(IX[w.word.toLowerCase()] || w, null, { silent: true });
         await Core.Cards.patch(w.word, c => { if (c.srs && !c.srs.last) c.srs = { ...c.srs, last: now, due: now + 6e5 }; }).catch(() => {});
       }
@@ -360,7 +367,7 @@
       title: fin ? '🎉 ' + t('Hoàn thành Ngày {n}!', { n: d.n }) : '' });
     // Nút bước kế tiếp trong buổi: giữ phiên + bộ đếm cho bước ngoài bộ luyện
     const cta = App.view.querySelector('.path-reward .btn.primary');
-    if (cta && nx) cta.addEventListener('click', () => { ls('daySess', d.id); if (nx.tap) mark(d.key, nx.k); else if (nx.ext) ls('dayExt', JSON.stringify({ id: d.key, k: nx.k, c: nx.ext, base: today()[nx.ext] || 0, day: Core.todayKey() })); });
+    if (cta && nx) cta.addEventListener('click', () => { ls('daySess', d.id); if (nx.tap) mark(d.key, nx.k); else if (nx.ext) ls('dayExt', JSON.stringify({ id: d.key, k: nx.k, c: nx.ext, base: dayCnt(nx.ext), day: Core.todayKey() })); });
   }
 
   // ---------- Kế hoạch hôm nay: "Ngày N" là việc chính (plan.js) ----------

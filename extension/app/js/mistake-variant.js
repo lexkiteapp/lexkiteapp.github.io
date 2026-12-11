@@ -29,7 +29,8 @@
     const w = env.word(x.ref); if (!w) return null;
     const mean = env.meanOf(w), same = c => nrm(c.word) === nrm(w.word);
     if (!mean) return null;
-    const others = shuffle(env.pool().filter(c => !same(c) && env.meanOf(c) && nrm(env.meanOf(c)) !== nrm(mean)), rnd).sort((a, b) => (b.pos === w.pos) - (a.pos === w.pos));
+    const D = window.Distract, near = c => !!D && D.nearSynonym(w, c, env.meanOf);
+    const others = shuffle(env.pool().filter(c => !same(c) && env.meanOf(c) && nrm(env.meanOf(c)) !== nrm(mean) && !near(c)), rnd).sort((a, b) => (b.pos === w.pos) - (a.pos === w.pos));
     const pick = f => { const out = [], seen = new Set([nrm(f(w))]); for (const c of others) { const v = f(c); if (v && !seen.has(nrm(v))) { seen.add(nrm(v)); out.push(v); } if (out.length >= 3) break; } return out; };
     const sent = [w.ex].concat((w.sentences || []).map(s => s && s.en)).flat().filter(s => typeof s === 'string' && UI.wordRegex(w.word).test(s) && !nrm(x.q).includes(nrm(s.replace(UI.wordRegex(w.word), '___'))))[0]; // câu đã hỏi ở lỗi gốc (đã che từ) thì không lặp lại
     const useCloze = sent && (x.n || 1) % 2 === 1 || !others.length && sent;

@@ -514,7 +514,7 @@ async function practiceCases(decks) {
   const out = { sources: [], pool: [], accept: [], qeNorm: [], typo: [] };
   const mk = (dk, mini = false) => { const E = mkEnv({ hash: '#/practice', mini }); return E.Core.Store.set('cards', keyed(E, decks(E)[dk])).then(async () => { const A = mkApp(E, { cards: await E.Core.Cards.all() }); return { E, A }; }); };
   const study = rd('web/js/study.js');
-  const slices = ['const mean = x =>', 'const picOk = w =>', 'const norm = w =>', 'function sourceList() {', 'function pool(src) {', 'const srcName = src =>'].map(r => slice(study, new RegExp(r.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))));
+  const slices = ['const mean = x =>', 'const picOk = w =>', 'const norm = w =>', 'function sourceList() {', 'function pool(src, learn) {', 'function pool0(src) {', 'const srcName = src =>'].map(r => slice(study, new RegExp(r.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))));
   const mkPool = (E, A) => vm.runInContext(`(function (App) { const { SRS, Cards, Stats, endOfToday, DAY } = Core; const { TOPICS, INDEX } = IELTS_DATA; const { $, $$, esc, shuffle } = UI; const state = App.state; ${slices.join('\n')}\n return { pool, sourceList, norm, srcName }; })`, E.sb)(A.app);
   for (const [dk, label] of [['P', 'mixed deck (all fixture states)'], ['tiny', 'only 2 cards']]) {
     const { E, A } = await mk(dk), P = mkPool(E, A);

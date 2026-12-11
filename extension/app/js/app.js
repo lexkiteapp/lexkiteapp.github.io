@@ -148,7 +148,7 @@
       let got = 0; state.game = await Game.mutate(gs => { if (gs.freezeWelcome) return; gs.freezeWelcome = todayKey(); gs.freezes = Math.min(2, (gs.freezes || 0) + 1); got = 1; });
       if (got) setTimeout(() => toast(`🧊 ${t('Quà bài học đầu tiên: 1 lượt đóng băng – lỡ học 1 ngày, chuỗi vẫn được giữ.')}`, 4500), 900);
     }
-    if (Core.Streak.grantDue(state.game, st)) {
+    if (activeDays().has(todayKey()) && Core.Streak.grantDue(state.game, st)) { // chưa học hôm nay: st là mốc hôm qua
       state.game = await Game.mutate(gs => { gs.freezes = Math.min(2, (gs.freezes || 0) + 1); gs.freezeAt = st; gs.freezeOn = todayKey(); });
       setTimeout(() => toast(`🧊 ${t('Chuỗi {n} ngày! Bạn nhận 1 lượt đóng băng – lỡ 1 ngày chuỗi vẫn được giữ (đang có {k})', { n: st, k: state.game.freezes })}`, 4500), 900);
     }
@@ -177,7 +177,7 @@
       const w = enrichQueue.shift();
       const c = state.cards[w];
       if (!c || c.tl || !navigator.onLine) continue; // thẻ ngôn ngữ đích khác: từ điển tiếng Anh không dùng được
-      const e = await Dict.lookup(w, { image: c.pos === 'n' && !c.image, examples: !(c.sentences || []).length });
+      const e = Dict.asForm(await Dict.lookup(w, { image: c.pos === 'n' && !c.image, examples: !(c.sentences || []).length }), w);
       if (e && e.found) {
         const cur = await Cards.patch(w, x => {
           if (!x.image && e.image) x.imageCredit = e.imageCredit || null;
@@ -449,7 +449,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
 
 
   // Làm mới phiên âm của thẻ lưu từ bản cũ (trước khi chọn IPA theo từ loại): chạy ngầm lúc rảnh, chậm rãi, mỗi thẻ 1 lần
-  const IPA_V = 6; // 6: IPA Mỹ theo kho
+  const IPA_V = 7; // 7: IPA theo đúng dạng từ (số nhiều)
   App.refreshIPA = () => refreshIPA();
   async function refreshIPA() {
     if (!navigator.onLine || !window.Dict) return;
@@ -461,12 +461,12 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
       let ipa = '', ipaUS = '', fromLib = false;
       if (lib && lib.ipa) { ipa = lib.ipa; ipaUS = lib.ipaUS || ''; fromLib = true; }
       else if (!/\s/.test(w)) {
-        const d = await Dict.quick(w).catch(() => null);
+        const d = Dict.asForm(await Dict.quick(w).catch(() => null), w); // boxes ≠ IPA của box
         // chỉ cập nhật khi cùng từ loại (tránh đổi nhầm từ đồng tự khác âm: record n./v.)
         if (d && d.found && d.ipa && (!card.pos || !d.pos || card.pos === d.pos)) { ipa = d.ipa; ipaUS = d.ipaUS || ''; }
         await new Promise(r => setTimeout(r, 900));
       }
-      await Cards.patch(w, x => { x.ipaV = IPA_V; if (ipa) { x.ipa = ipa; if (ipaUS || fromLib) x.ipaUS = ipaUS; } }, 'en');
+      await Cards.patch(w, x => { x.ipaV = IPA_V; x.vi = Dict.unUnit(x.vi, w); if (ipa) { x.ipa = ipa; if (ipaUS || fromLib) x.ipaUS = ipaUS; } }, 'en');
     }
   }
 
@@ -536,7 +536,7 @@ App.jaGx = {}; App.koGx = {}; App.ptGx = {}; App.ptPx = {}; for (const l of 'en 
     scope.ac.abort(); scope = { id: my, ac: new AbortController() };
     if (!state.game) { await dataReadyP; if (my !== routeSeq) return; }
     const { name, arg, query } = parseHash();
-    const tlr = window.Target && Target.routeFor(name); if (tlr) { location.replace(tlr); return; }
+    const tlr = window.Target && Target.routeFor(name); if (tlr) { location.replace(location.pathname + location.search + tlr); return; } // <base>: '#…' trần = ra landing
     if (name === 'welcome' && welcomeGate(arg, query)) return; // đã có dữ liệu → thay bằng trang đúng, không tải gói trang giới thiệu
     const STUDY = /^#\/(practice\/|review)/;
     if (STUDY.test(location.hash) && curHash && !STUDY.test(curHash)) backHash = /^#\/welcome/.test(curHash) ? '#/home' : curHash;
