@@ -1,7 +1,7 @@
 {
- "mode": "normal",
- "since": "2026-12-11T00:05:25.804Z",
- "level": "warn",
+ "mode": "shed",
+ "since": "2026-12-11T06:03:24.995Z",
+ "level": "alert",
  "day": "2026-12-11",
  "paused": [
   "ci-filler.yml",
