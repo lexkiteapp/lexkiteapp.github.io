@@ -1,0 +1,556 @@
+{
+ "id": "city-s02-e05",
+ "kind": "comic",
+ "series": "city-s02",
+ "no": 5,
+ "level": "A2",
+ "title": "The Missing Slide",
+ "summary": "A slide is missing from Emma's first presentation, and she must tell Helen.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S02 - First Week at Work"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 2 cover art",
+  "img": "cover-ef87e267",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Helen": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The First Presentation",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I have saved the presentation.",
+     "img": "c1-p01-1fb7e894",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could you share the latest version?",
+     "img": "c1-p02-6bf951d6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This design is ready for the meeting.",
+     "img": "c1-p03-8d62d861",
+     "h": 646
+    },
+    {
+     "who": "James",
+     "text": "The title looks good.",
+     "img": "c1-p04-900af285",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I chose this colour yesterday.",
+     "img": "c1-p05-5e80bf15",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The image is very clear.",
+     "img": "c1-p06-8b505592",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should review the final slide.",
+     "img": "c1-p07-10ed453b",
+     "h": 597
+    },
+    {
+     "who": "James",
+     "text": "Where is the slide with the star?",
+     "img": "c1-p08-b692946f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I did not edit that slide.",
+     "img": "c1-p09-2518eb32",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Did you save a copy?",
+     "img": "c1-p10-ea436b42",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I only have this version.",
+     "img": "c1-p11-291017ec",
+     "h": 645
+    },
+    {
+     "who": "Emma",
+     "text": "How can I explain this to Helen?",
+     "img": "c1-p12-cebf122a",
+     "h": 669
+    }
+   ],
+   "words": [
+    "version",
+    "share",
+    "design",
+    "title",
+    "image",
+    "slide",
+    "review",
+    "edit",
+    "save",
+    "explain"
+   ],
+   "quiz": [
+    {
+     "q": "What is missing?",
+     "options": [
+      "A phone",
+      "A chair",
+      "The final slide"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Where is the slide with the star?\""
+    },
+    {
+     "q": "What colour does Emma choose?",
+     "options": [
+      "Teal",
+      "Pink",
+      "Black"
+     ],
+     "answer": 0,
+     "explain": "Emma chose teal for the presentation."
+    },
+    {
+     "q": "Who comes to the door?",
+     "options": [
+      "Ben",
+      "Helen",
+      "Ruth"
+     ],
+     "answer": 1,
+     "explain": "Helen is at the door, and Emma asks, \"How can I explain this to Helen?\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "Find the empty box on the board."
+   },
+   "say": {
+    "q": "Ask for the latest version.",
+    "a": [
+     "Could you share the latest version?",
+     "Can you send me the latest version?"
+    ]
+   }
+  },
+  {
+   "title": "The Missing Slide",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "Could you explain the problem?",
+     "img": "c2-p01-89d80c42",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The last slide is missing.",
+     "img": "c2-p02-55b57436",
+     "h": 666
+    },
+    {
+     "who": "Helen",
+     "text": "Let us review the file together.",
+     "img": "c2-p03-448b6cb2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I changed the layout this morning.",
+     "img": "c2-p04-46f24462",
+     "h": 635
+    },
+    {
+     "who": "Helen",
+     "text": "Did you edit the original design?",
+     "img": "c2-p05-86afff79",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I changed only the title.",
+     "img": "c2-p06-355a497c",
+     "h": 647
+    },
+    {
+     "who": "Helen",
+     "text": "The colour is different here.",
+     "img": "c2-p07-97c01060",
+     "h": 695
+    },
+    {
+     "who": "Emma",
+     "text": "That image came from your folder.",
+     "img": "c2-p08-38190061",
+     "h": 683
+    },
+    {
+     "who": "Helen",
+     "text": "Please share your screen with James.",
+     "img": "c2-p09-af3a0d2c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I can review the older files.",
+     "img": "c2-p10-ea88bb04",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you find an earlier version?",
+     "img": "c2-p11-01dfcea7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look at this tiny golden star.",
+     "img": "c2-p12-58bad849",
+     "h": 810
+    }
+   ],
+   "words": [
+    "explain",
+    "slide",
+    "review",
+    "layout",
+    "design",
+    "edit",
+    "title",
+    "image",
+    "share",
+    "version",
+    "golden"
+   ],
+   "quiz": [
+    {
+     "q": "What did Emma change?",
+     "options": [
+      "The title",
+      "The door",
+      "The chair"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"I changed only the title.\""
+    },
+    {
+     "q": "Who checks older files?",
+     "options": [
+      "Leo",
+      "James",
+      "Ruth"
+     ],
+     "answer": 1,
+     "explain": "James says, \"I can review the older files.\""
+    },
+    {
+     "q": "What is on the older thumbnail?",
+     "options": [
+      "A duck",
+      "A cup",
+      "A golden star"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Look at this tiny golden star.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the golden star on the old photo."
+   },
+   "say": {
+    "q": "Ask someone to find an older file.",
+    "a": [
+     "Could you find an earlier version?",
+     "Can you find an older file?"
+    ]
+   }
+  },
+  {
+   "title": "The Backup File",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "This layout has the missing picture.",
+     "img": "c3-p01-4d1090e8",
+     "h": 703
+    },
+    {
+     "who": "Emma",
+     "text": "Can we save this file separately?",
+     "img": "c3-p02-107272ed",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Yes, but check the design first.",
+     "img": "c3-p03-09f49125",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The title is in the wrong place.",
+     "img": "c3-p04-8e6aa8c6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can edit it without changing the original.",
+     "img": "c3-p05-9edc9a5d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This colour matches the other pages.",
+     "img": "c3-p06-2ad8e69b",
+     "h": 704
+    },
+    {
+     "who": "James",
+     "text": "Move the image a little left.",
+     "img": "c3-p07-a62e2cab",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "It looks much better now.",
+     "img": "c3-p08-e3de2ee4",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should share a copy with Helen.",
+     "img": "c3-p09-4252e15d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I have saved a separate copy.",
+     "img": "c3-p10-681f2f65",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Could you show me that layout?",
+     "img": "c3-p11-da82abc4",
+     "h": 656
+    },
+    {
+     "who": "Emma",
+     "text": "Why is your star on our presentation?",
+     "img": "c3-p12-fe0e0262",
+     "h": 640
+    }
+   ],
+   "words": [
+    "layout",
+    "save",
+    "design",
+    "title",
+    "edit",
+    "image",
+    "share"
+   ],
+   "quiz": [
+    {
+     "q": "What does Emma save?",
+     "options": [
+      "A chair",
+      "A separate copy",
+      "A clock"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"I have saved a separate copy.\""
+    },
+    {
+     "q": "Where should the image move?",
+     "options": [
+      "Right",
+      "Down",
+      "Left"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Move the image a little left.\""
+    },
+    {
+     "q": "Who asks to see the layout?",
+     "options": [
+      "Helen",
+      "Ruth",
+      "Leo"
+     ],
+     "answer": 0,
+     "explain": "Helen says, \"Could you show me that layout?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the golden star on the screen."
+   },
+   "say": {
+    "q": "Suggest sharing a copy.",
+    "a": [
+     "We should share a copy with Helen.",
+     "Let us send Helen a copy."
+    ]
+   }
+  },
+  {
+   "title": "The Unexpected Question",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "I can explain the star later.",
+     "img": "c4-p01-b6a44bae",
+     "h": 674
+    },
+    {
+     "who": "Emma",
+     "text": "Is this for the client meeting?",
+     "img": "c4-p02-caa3957b",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Yes, please save the original too.",
+     "img": "c4-p03-12d71402",
+     "h": 703
+    },
+    {
+     "who": "James",
+     "text": "We should practise before the meeting.",
+     "img": "c4-p04-518539d2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you listen to my introduction?",
+     "img": "c4-p05-6475b1e2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Of course, take your time.",
+     "img": "c4-p06-2f716bb8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This is our new office kit.",
+     "img": "c4-p07-29bee8d4",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Try looking at us, not the screen.",
+     "img": "c4-p08-ae2c9c76",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That feels much easier.",
+     "img": "c4-p09-2d44fc53",
+     "h": 718
+    },
+    {
+     "who": "James",
+     "text": "Your first practice went well.",
+     "img": "c4-p10-88c61503",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "The client wants to see it today.",
+     "img": "c4-p11-ce53378f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Do we have time for another rehearsal?",
+     "img": "c4-p12-d09557d7",
+     "h": 810
+    }
+   ],
+   "words": [
+    "explain",
+    "save",
+    "kit",
+    "rehearsal",
+    "introduction"
+   ],
+   "quiz": [
+    {
+     "q": "What does James suggest?",
+     "options": [
+      "Lunch",
+      "Shopping",
+      "Practice"
+     ],
+     "answer": 2,
+     "explain": "James says, \"We should practise before the meeting.\""
+    },
+    {
+     "q": "Where should Emma look?",
+     "options": [
+      "At her colleagues",
+      "At the floor",
+      "At her shoes"
+     ],
+     "answer": 0,
+     "explain": "Helen says, \"Try looking at us, not the screen.\""
+    },
+    {
+     "q": "When does the client want to see it?",
+     "options": [
+      "Tomorrow",
+      "Today",
+      "Next week"
+     ],
+     "answer": 1,
+     "explain": "Helen says, \"The client wants to see it today.\""
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "Find the blue folder in Helen's hands."
+   },
+   "say": {
+    "q": "Ask for another practice.",
+    "a": [
+     "Do we have time for another rehearsal?",
+     "Can we practise again?"
+    ]
+   }
+  }
+ ]
+}

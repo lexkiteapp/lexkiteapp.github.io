@@ -1,0 +1,569 @@
+{
+ "id": "city-s02-e06",
+ "kind": "comic",
+ "series": "city-s02",
+ "no": 6,
+ "level": "A2",
+ "title": "Coffee for Twelve",
+ "summary": "Leo orders coffee twice, and a cup with a golden star appears.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S02 - First Week at Work"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 2 cover art",
+  "img": "cover-748cbcaa",
+  "h": 586
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Leo": "carlos",
+  "Ruth": "ama",
+  "Ben": "carlos",
+  "Maya": "ama",
+  "Helen": "ama"
+ },
+ "chapters": [
+  {
+   "title": "Twelve Cups",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "We need coffee before the rehearsal.",
+     "img": "c1-p01-4cfc5f4a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Would you like milk in your coffee?",
+     "img": "c1-p02-eacc5b8d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could I have a cup without sugar?",
+     "img": "c1-p03-9d2eba4b",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I placed the order for four people.",
+     "img": "c1-p04-41fc8c47",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "There are twelve cups on this tray.",
+     "img": "c1-p05-d3ec69d8",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "That is enough coffee for a small army.",
+     "img": "c1-p06-b2fed7b0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I see the receipt?",
+     "img": "c1-p07-c2362868",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "The order is on two receipts.",
+     "img": "c1-p08-f5fce0f6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Did you double the order by mistake?",
+     "img": "c1-p09-49f40fbc",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I pressed the button twice.",
+     "img": "c1-p10-90c3110c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should offer the extra drinks to everyone.",
+     "img": "c1-p11-c4fb7554",
+     "h": 636
+    },
+    {
+     "who": "Ruth",
+     "text": "But where is the second tray?",
+     "img": "c1-p12-5ee9c950",
+     "h": 810
+    }
+   ],
+   "words": [
+    "coffee",
+    "milk",
+    "cup",
+    "sugar",
+    "order",
+    "tray",
+    "enough",
+    "receipt",
+    "double",
+    "offer",
+    "extra",
+    "rehearsal"
+   ],
+   "quiz": [
+    {
+     "q": "How many cups arrive?",
+     "options": [
+      "Twelve",
+      "Four",
+      "Two"
+     ],
+     "answer": 0,
+     "explain": "Ruth says, \"There are twelve cups on this tray.\""
+    },
+    {
+     "q": "Who pressed the button twice?",
+     "options": [
+      "Ruth",
+      "Leo",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"I pressed the button twice.\""
+    },
+    {
+     "q": "What is missing?",
+     "options": [
+      "A laptop",
+      "A chair",
+      "The second tray"
+     ],
+     "answer": 2,
+     "explain": "Ruth says, \"But where is the second tray?\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "Find the two matching receipts."
+   },
+   "say": {
+    "q": "Ask for coffee without sugar.",
+    "a": [
+     "Could I have coffee without sugar?",
+     "Coffee without sugar, please."
+    ]
+   }
+  },
+  {
+   "title": "The Welcome Break",
+   "sentences": [
+    {
+     "who": "Ben",
+     "text": "I found this tray beside the printer.",
+     "img": "c2-p01-9137d301",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Did you take a cup of coffee?",
+     "img": "c2-p02-ef11eef4",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "Yes, but I left enough for everyone.",
+     "img": "c2-p03-6dbfce9f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We have an extra cup for Helen.",
+     "img": "c2-p04-4100bd7a",
+     "h": 645
+    },
+    {
+     "who": "James",
+     "text": "Let's take a short break before we practise.",
+     "img": "c2-p05-464e8224",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Would you like sugar with that?",
+     "img": "c2-p06-9f3427aa",
+     "h": 683
+    },
+    {
+     "who": "Ben",
+     "text": "Could I have some more milk instead?",
+     "img": "c2-p07-892db5a2",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "Please keep the receipt for our records.",
+     "img": "c2-p08-9916cb52",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we offer Maya a drink too?",
+     "img": "c2-p09-3f829e4d",
+     "h": 691
+    },
+    {
+     "who": "Leo",
+     "text": "I'll double the size of our welcome party.",
+     "img": "c2-p10-ac87e3b8",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Is this a break or a coffee shop?",
+     "img": "c2-p11-00168cbe",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why does this cup have a golden star?",
+     "img": "c2-p12-d2b770c9",
+     "h": 673
+    }
+   ],
+   "words": [
+    "tray",
+    "coffee",
+    "cup",
+    "enough",
+    "extra",
+    "break",
+    "sugar",
+    "milk",
+    "receipt",
+    "offer",
+    "double",
+    "beside",
+    "golden"
+   ],
+   "quiz": [
+    {
+     "q": "Where was the tray?",
+     "options": [
+      "Outside",
+      "By the printer",
+      "In a car"
+     ],
+     "answer": 1,
+     "explain": "Ben says, \"I found this tray beside the printer.\""
+    },
+    {
+     "q": "What does Ben want?",
+     "options": [
+      "Sugar",
+      "Tea",
+      "More milk"
+     ],
+     "answer": 2,
+     "explain": "Ben says, \"Could I have some more milk instead?\""
+    },
+    {
+     "q": "What is on the reusable cup?",
+     "options": [
+      "A golden star",
+      "A flower",
+      "A duck"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Why does this cup have a golden star?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the golden star on the reusable cup."
+   },
+   "say": {
+    "q": "Offer someone sugar.",
+    "a": [
+     "Would you like sugar?",
+     "Would you like some sugar?"
+    ]
+   }
+  },
+  {
+   "title": "The Star Cup",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "That cup belongs with Helen's blue folder.",
+     "img": "c3-p01-00516feb",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is the star part of her design?",
+     "img": "c3-p02-784ddc81",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "She asked me to save that version.",
+     "img": "c3-p03-fec79780",
+     "h": 656
+    },
+    {
+     "who": "Leo",
+     "text": "We could offer Helen the whole tray.",
+     "img": "c3-p04-1bcbf64e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "One cup should be enough for Helen.",
+     "img": "c3-p05-da87d579",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Does she take milk or sugar?",
+     "img": "c3-p06-e1899f57",
+     "h": 704
+    },
+    {
+     "who": "Maya",
+     "text": "She likes her coffee with just milk.",
+     "img": "c3-p07-fe494eba",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I'll check the receipt before ordering again.",
+     "img": "c3-p08-668cff1d",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "Next time, don't double the order.",
+     "img": "c3-p09-2cf33285",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There are still two extra drinks.",
+     "img": "c3-p10-4ab37ac1",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "We can share them after the break.",
+     "img": "c3-p11-fa6d39ac",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Why is my star cup out here?",
+     "img": "c3-p12-a65a1804",
+     "h": 693
+    }
+   ],
+   "words": [
+    "cup",
+    "tray",
+    "offer",
+    "enough",
+    "milk",
+    "sugar",
+    "coffee",
+    "order",
+    "receipt",
+    "double",
+    "extra",
+    "break"
+   ],
+   "quiz": [
+    {
+     "q": "What matches the star cup?",
+     "options": [
+      "A clock",
+      "A red bag",
+      "The blue folder"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"That cup belongs with Helen's blue folder.\""
+    },
+    {
+     "q": "How does Helen like coffee?",
+     "options": [
+      "With milk",
+      "With sugar",
+      "With lemon"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"She likes her coffee with just milk.\""
+    },
+    {
+     "q": "Who arrives at the end?",
+     "options": [
+      "Ben",
+      "Helen",
+      "Ruth"
+     ],
+     "answer": 1,
+     "explain": "Helen says, \"Why is my star cup out here?\""
+    }
+   ],
+   "clue": {
+    "at": 0,
+    "q": "Find the blue folder beside the star cup."
+   },
+   "say": {
+    "q": "Say there are two spare drinks.",
+    "a": [
+     "There are two extra drinks.",
+     "We have two extra drinks."
+    ]
+   }
+  },
+  {
+   "title": "A Private Word",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Would you like a coffee, Helen?",
+     "img": "c4-p01-490266a4",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Thank you, but I brought my own.",
+     "img": "c4-p02-5f3baa21",
+     "h": 685
+    },
+    {
+     "who": "Leo",
+     "text": "We have enough drinks for tomorrow too.",
+     "img": "c4-p03-6e1a6346",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Let's not save them until tomorrow.",
+     "img": "c4-p04-57473942",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can offer them to the other team.",
+     "img": "c4-p05-8421397b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could I have a quick word about the star?",
+     "img": "c4-p06-5c0496b3",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Of course, but let's finish our break first.",
+     "img": "c4-p07-28a214d0",
+     "h": 655
+    },
+    {
+     "who": "Emma",
+     "text": "I thought the star was on our slide.",
+     "img": "c4-p08-a660d732",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "It belongs to something we are testing.",
+     "img": "c4-p09-0077669a",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Does it come with free coffee?",
+     "img": "c4-p10-e7cf4d6e",
+     "h": 664
+    },
+    {
+     "who": "Helen",
+     "text": "Emma, could we talk in my office?",
+     "img": "c4-p11-b54fc727",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Have I done something wrong?",
+     "img": "c4-p12-9d4387a8",
+     "h": 693
+    }
+   ],
+   "words": [
+    "coffee",
+    "enough",
+    "offer",
+    "break",
+    "slide"
+   ],
+   "quiz": [
+    {
+     "q": "What does Helen bring?",
+     "options": [
+      "A flask",
+      "A tray",
+      "A printer"
+     ],
+     "answer": 0,
+     "explain": "Helen says, \"Thank you, but I brought my own.\""
+    },
+    {
+     "q": "What does Leo joke about?",
+     "options": [
+      "A new chair",
+      "Free coffee",
+      "A holiday"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"Does it come with free coffee?\""
+    },
+    {
+     "q": "Where does Helen want to talk?",
+     "options": [
+      "The lobby",
+      "The kitchen",
+      "Her office"
+     ],
+     "answer": 2,
+     "explain": "Helen says, \"Emma, could we talk in my office?\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "Find the matching star cup and blue folder."
+   },
+   "say": {
+    "q": "Ask to speak privately.",
+    "a": [
+     "Could we talk in your office?",
+     "Could I have a quick word?"
+    ]
+   }
+  }
+ ]
+}

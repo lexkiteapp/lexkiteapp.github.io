@@ -1,0 +1,557 @@
+{
+ "id": "city-s02-e07",
+ "kind": "comic",
+ "series": "city-s02",
+ "no": 7,
+ "level": "A2",
+ "title": "Permission Granted",
+ "summary": "Emma asks Helen for permission to open a private folder.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S02 - First Week at Work"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 2 cover art",
+  "img": "cover-633b7d7e",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Helen": "ama",
+  "Ben": "carlos",
+  "James": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "A Closed Folder",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is this meeting about my coffee order?",
+     "img": "c1-p01-c26ea696",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "No, we need to discuss a project.",
+     "img": "c1-p02-bfb450bc",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is that folder private?",
+     "img": "c1-p03-290e76a7",
+     "h": 674
+    },
+    {
+     "who": "Helen",
+     "text": "Yes, we need permission to share it.",
+     "img": "c1-p04-b5479bb6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "May I request access to the project?",
+     "img": "c1-p05-005a14f7",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Tell me your reason first.",
+     "img": "c1-p06-cf565699",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I want to check the rehearsal schedule.",
+     "img": "c1-p07-3c94697b",
+     "h": 688
+    },
+    {
+     "who": "Helen",
+     "text": "The deadline is getting close.",
+     "img": "c1-p08-5f8ef51d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could we discuss the design together?",
+     "img": "c1-p09-3d6fb73d",
+     "h": 659
+    },
+    {
+     "who": "Helen",
+     "text": "That is a good reason.",
+     "img": "c1-p10-719c79d1",
+     "h": 741
+    },
+    {
+     "who": "Helen",
+     "text": "Please send a request through the computer.",
+     "img": "c1-p11-e78ad4e8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why is my access button grey?",
+     "img": "c1-p12-0033353e",
+     "h": 810
+    }
+   ],
+   "words": [
+    "project",
+    "discuss",
+    "private",
+    "permission",
+    "access",
+    "request",
+    "reason",
+    "schedule",
+    "deadline",
+    "rehearsal"
+   ],
+   "quiz": [
+    {
+     "q": "Why is Emma nervous?",
+     "options": [
+      "She lost her phone",
+      "She thinks the meeting is about coffee",
+      "She missed lunch"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Is this meeting about my coffee order?\""
+    },
+    {
+     "q": "What does Emma want to check?",
+     "options": [
+      "The door key",
+      "The coffee receipt",
+      "The rehearsal schedule"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"I want to check the rehearsal schedule.\""
+    },
+    {
+     "q": "What colour is the access button?",
+     "options": [
+      "Grey",
+      "Orange",
+      "Pink"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Why is my access button grey?\""
+    }
+   ],
+   "clue": {
+    "at": 1,
+    "q": "Find the golden star on the blue folder."
+   },
+   "say": {
+    "q": "Ask for access politely.",
+    "a": [
+     "May I request access to the project?",
+     "Could I have access to the folder?"
+    ]
+   }
+  },
+  {
+   "title": "The Grey Button",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Would it be possible to change my access?",
+     "img": "c2-p01-a1bcf087",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "Only Helen can approve that request.",
+     "img": "c2-p02-4cdf008f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you confirm that my request arrived?",
+     "img": "c2-p03-f15009a8",
+     "h": 645
+    },
+    {
+     "who": "Helen",
+     "text": "I can see it now.",
+     "img": "c2-p04-659ae5a2",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "You need permission for the private folder.",
+     "img": "c2-p05-1ecb1dd3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you approve it before the deadline?",
+     "img": "c2-p06-6c46b974",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Let me check the project schedule first.",
+     "img": "c2-p07-00b0f902",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "We can change the settings later.",
+     "img": "c2-p08-22512490",
+     "h": 703
+    },
+    {
+     "who": "Helen",
+     "text": "I can approve access for this project.",
+     "img": "c2-p09-cd063f09",
+     "h": 670
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you for your permission.",
+     "img": "c2-p10-b356cf74",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "Please confirm that the folder opens.",
+     "img": "c2-p11-03b63c01",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why is there a duck inside?",
+     "img": "c2-p12-2758f292",
+     "h": 810
+    }
+   ],
+   "words": [
+    "access",
+    "change",
+    "request",
+    "approve",
+    "confirm",
+    "permission",
+    "private",
+    "deadline",
+    "project",
+    "schedule"
+   ],
+   "quiz": [
+    {
+     "q": "Who can approve access?",
+     "options": [
+      "James",
+      "Ben",
+      "Helen"
+     ],
+     "answer": 2,
+     "explain": "Ben says, \"Only Helen can approve that request.\""
+    },
+    {
+     "q": "What does Helen check first?",
+     "options": [
+      "The project schedule",
+      "The printer",
+      "The coffee cups"
+     ],
+     "answer": 0,
+     "explain": "Helen says, \"Let me check the project schedule first.\""
+    },
+    {
+     "q": "What appears inside the folder?",
+     "options": [
+      "A train ticket",
+      "A duck illustration",
+      "A hotel key"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Why is there a duck inside?\""
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "Find the lock icon on the laptop."
+   },
+   "say": {
+    "q": "Ask someone to confirm a request.",
+    "a": [
+     "Can you confirm that my request arrived?",
+     "Could you confirm my request?"
+    ]
+   }
+  },
+  {
+   "title": "The Duck Returns",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "This project helps people start work here.",
+     "img": "c3-p01-5c7aa536",
+     "h": 745
+    },
+    {
+     "who": "Emma",
+     "text": "So the duck has a reason?",
+     "img": "c3-p02-5fe1c885",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "It helps us discuss common office mistakes.",
+     "img": "c3-p03-0eb89d1d",
+     "h": 704
+    },
+    {
+     "who": "Emma",
+     "text": "Even my double coffee order?",
+     "img": "c3-p04-ba4d4a02",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "We can change that example too.",
+     "img": "c3-p05-96c3fbee",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "May I add my own ideas?",
+     "img": "c3-p06-80c9c697",
+     "h": 683
+    },
+    {
+     "who": "Helen",
+     "text": "Of course, but keep client details private.",
+     "img": "c3-p07-24a37ad8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could I draw a better meeting room?",
+     "img": "c3-p08-4b5defaf",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "We still have a deadline to meet.",
+     "img": "c3-p09-9700468d",
+     "h": 666
+    },
+    {
+     "who": "Emma",
+     "text": "Can we confirm the schedule with James?",
+     "img": "c3-p10-d6cd6c2c",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "He should be here soon.",
+     "img": "c3-p11-cd562e0d",
+     "h": 665
+    },
+    {
+     "who": "James",
+     "text": "Why is our rehearsal suddenly today?",
+     "img": "c3-p12-42586c0a",
+     "h": 697
+    }
+   ],
+   "words": [
+    "project",
+    "reason",
+    "discuss",
+    "change",
+    "private",
+    "deadline",
+    "schedule",
+    "confirm",
+    "rehearsal"
+   ],
+   "quiz": [
+    {
+     "q": "What is the project for?",
+     "options": [
+      "Helping new workers",
+      "Selling coffee",
+      "Booking holidays"
+     ],
+     "answer": 0,
+     "explain": "Helen says, \"This project helps people start work here.\""
+    },
+    {
+     "q": "What does Emma want to draw?",
+     "options": [
+      "A sandwich",
+      "A meeting room",
+      "A bus"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Could I draw a better meeting room?\""
+    },
+    {
+     "q": "When is the rehearsal now?",
+     "options": [
+      "Next month",
+      "Next year",
+      "Today"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Why is our rehearsal suddenly today?\""
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "Find the two coffee cups."
+   },
+   "say": {
+    "q": "Ask to add an idea.",
+    "a": [
+     "May I add my own ideas?",
+     "Could I suggest an idea?"
+    ]
+   }
+  },
+  {
+   "title": "A New Deadline",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "The client asked for an earlier rehearsal.",
+     "img": "c4-p01-bb7a070f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That explains the change in our schedule.",
+     "img": "c4-p02-bfe41ccb",
+     "h": 656
+    },
+    {
+     "who": "Emma",
+     "text": "Could we practise before lunch?",
+     "img": "c4-p03-4e6ceb98",
+     "h": 582
+    },
+    {
+     "who": "Helen",
+     "text": "Yes, but the room is still busy.",
+     "img": "c4-p04-80645532",
+     "h": 683
+    },
+    {
+     "who": "James",
+     "text": "We could use the phone booth.",
+     "img": "c4-p05-4dfc1691",
+     "h": 589
+    },
+    {
+     "who": "Emma",
+     "text": "There is only room for two people.",
+     "img": "c4-p06-acda687d",
+     "h": 679
+    },
+    {
+     "who": "James",
+     "text": "I'll stand outside with my coffee.",
+     "img": "c4-p07-4f95bafc",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Thank you for staying calm, Emma.",
+     "img": "c4-p08-3229823f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I'm glad I asked for help.",
+     "img": "c4-p09-10b14a75",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The client is already waiting online.",
+     "img": "c4-p10-8cb6bc6d",
+     "h": 653
+    },
+    {
+     "who": "Helen",
+     "text": "Take the headset with you.",
+     "img": "c4-p11-23e76868",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why can't I hear anything through this?",
+     "img": "c4-p12-82bb21b3",
+     "h": 810
+    }
+   ],
+   "words": [
+    "schedule",
+    "change",
+    "rehearsal",
+    "booth"
+   ],
+   "quiz": [
+    {
+     "q": "Where does James suggest practising?",
+     "options": [
+      "The kitchen",
+      "The phone booth",
+      "The lift"
+     ],
+     "answer": 1,
+     "explain": "James says, \"We could use the phone booth.\""
+    },
+    {
+     "q": "What does Helen give Emma?",
+     "options": [
+      "A receipt",
+      "A new chair",
+      "A headset"
+     ],
+     "answer": 2,
+     "explain": "Helen says, \"Take the headset with you.\""
+    },
+    {
+     "q": "What problem appears at the end?",
+     "options": [
+      "Emma cannot hear through the headset",
+      "James spills coffee",
+      "Emma loses her bag"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Why can't I hear anything through this?\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the headset."
+   },
+   "say": {
+    "q": "Suggest a place to practise.",
+    "a": [
+     "We could use the phone booth.",
+     "Could we practise in the phone booth?"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,556 @@
+{
+ "id": "city-s02-e02",
+ "kind": "comic",
+ "series": "city-s02",
+ "no": 2,
+ "level": "A1",
+ "title": "Reply to All",
+ "summary": "Emma sends an email about lunch, and the whole office gets it.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S02 - First Week at Work"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 2 cover art",
+  "img": "cover-b401a6c9",
+  "h": 623
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Helen": "ama",
+  "Leo": "carlos",
+  "James": "carlos",
+  "Maya": "ama",
+  "Ben": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Sandwich Message",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is this your email?",
+     "img": "c1-p01-f6bf1c01",
+     "h": 653
+    },
+    {
+     "who": "Helen",
+     "text": "Please write to the team.",
+     "img": "c1-p02-b9f5207c",
+     "h": 605
+    },
+    {
+     "who": "Emma",
+     "text": "What is the subject?",
+     "img": "c1-p03-0e5fef61",
+     "h": 675
+    },
+    {
+     "who": "Helen",
+     "text": "The subject is lunch.",
+     "img": "c1-p04-6ad00687",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What time is lunch?",
+     "img": "c1-p05-edfdb77e",
+     "h": 682
+    },
+    {
+     "who": "Helen",
+     "text": "Lunch is at twelve.",
+     "img": "c1-p06-48e7d220",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can write the message.",
+     "img": "c1-p07-93c44025",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Please send me a sandwich!",
+     "img": "c1-p08-4861e160",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this your address?",
+     "img": "c1-p09-5ed79965",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, please send it.",
+     "img": "c1-p10-570eddfb",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can send this email.",
+     "img": "c1-p11-e2a88d53",
+     "h": 702
+    },
+    {
+     "who": "Emma",
+     "text": "Why is the whole office here?",
+     "img": "c1-p12-69fc4c08",
+     "h": 664
+    }
+   ],
+   "words": [
+    "email",
+    "write",
+    "subject",
+    "lunch",
+    "time",
+    "message",
+    "send",
+    "address"
+   ],
+   "quiz": [
+    {
+     "q": "What is the email about?",
+     "options": [
+      "A chair",
+      "A trip",
+      "Lunch"
+     ],
+     "answer": 2,
+     "explain": "Helen says, \"The subject is lunch.\""
+    },
+    {
+     "q": "What does Leo want?",
+     "options": [
+      "A sandwich",
+      "A pen",
+      "A bag"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"Please send me a sandwich!\""
+    },
+    {
+     "q": "Who gets the email?",
+     "options": [
+      "Only Leo",
+      "The whole office",
+      "Only Helen"
+     ],
+     "answer": 1,
+     "explain": "Emma asks, \"Why is the whole office here?\" The email went to everyone."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the many recipient portraits."
+   },
+   "say": {
+    "q": "Ask what time lunch is.",
+    "a": [
+     "What time is lunch?",
+     "When is lunch?"
+    ]
+   }
+  },
+  {
+   "title": "Everyone Gets It",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "I have your message.",
+     "img": "c2-p01-9420c055",
+     "h": 611
+    },
+    {
+     "who": "Emma",
+     "text": "Please read it to me.",
+     "img": "c2-p02-30da0a83",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "You want a sandwich meeting!",
+     "img": "c2-p03-9b032cbd",
+     "h": 644
+    },
+    {
+     "who": "Emma",
+     "text": "Oh, that is a mistake.",
+     "img": "c2-p04-22047e8c",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Is this a lunch meeting?",
+     "img": "c2-p05-6993523a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Sorry, there is no meeting.",
+     "img": "c2-p06-73ba7737",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Please reply to the team.",
+     "img": "c2-p07-27e10898",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can reply now.",
+     "img": "c2-p08-851b3ec1",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Read the address first.",
+     "img": "c2-p09-8c049337",
+     "h": 664
+    },
+    {
+     "who": "Emma",
+     "text": "This address is for everyone.",
+     "img": "c2-p10-c333f45c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I am sorry, James.",
+     "img": "c2-p11-8ba9eeba",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Is this your second email?",
+     "img": "c2-p12-97ffe6da",
+     "h": 653
+    }
+   ],
+   "words": [
+    "message",
+    "read",
+    "mistake",
+    "lunch",
+    "sorry",
+    "reply",
+    "address",
+    "email"
+   ],
+   "quiz": [
+    {
+     "q": "What does Leo bring?",
+     "options": [
+      "A notebook and sandwich",
+      "A bag and key",
+      "A cup and pen"
+     ],
+     "answer": 0,
+     "explain": "Leo has a notebook and a sandwich, and he asks, \"Is this a lunch meeting?\""
+    },
+    {
+     "q": "Who helps Emma check the address?",
+     "options": [
+      "Ben",
+      "James",
+      "Ruth"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Read the address first.\""
+    },
+    {
+     "q": "Who arrives at the end?",
+     "options": [
+      "Maya",
+      "Leo",
+      "Helen"
+     ],
+     "answer": 2,
+     "explain": "Helen says, \"Is this your second email?\""
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "Find the group of recipient portraits."
+   },
+   "say": {
+    "q": "Apologise for an email mistake.",
+    "a": [
+     "I am sorry.",
+     "Sorry about my mistake."
+    ]
+   }
+  },
+  {
+   "title": "The Golden Star",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Sorry about my mistake.",
+     "img": "c3-p01-5ddf4669",
+     "h": 645
+    },
+    {
+     "who": "Helen",
+     "text": "We all make a mistake sometimes.",
+     "img": "c3-p02-6110b927",
+     "h": 675
+    },
+    {
+     "who": "Maya",
+     "text": "Please read this draft.",
+     "img": "c3-p03-bd778c75",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can write a new subject.",
+     "img": "c3-p04-40ecbe61",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Please check the time too.",
+     "img": "c3-p05-01a00ca7",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The time is twelve.",
+     "img": "c3-p06-2f1d5311",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Your message looks good now.",
+     "img": "c3-p07-58a68441",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I reply to everyone?",
+     "img": "c3-p08-87f87b16",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, you can.",
+     "img": "c3-p09-9ed4715e",
+     "h": 629
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you for your help.",
+     "img": "c3-p10-16c8cde3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this star for me?",
+     "img": "c3-p11-acadb4bf",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Ask Helen about that star.",
+     "img": "c3-p12-ba820c48",
+     "h": 810
+    }
+   ],
+   "words": [
+    "mistake",
+    "sorry",
+    "read",
+    "subject",
+    "write",
+    "time",
+    "message",
+    "reply",
+    "draft"
+   ],
+   "quiz": [
+    {
+     "q": "Who helps with the draft?",
+     "options": [
+      "Ruth",
+      "Maya",
+      "Ben"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"Please read this draft.\""
+    },
+    {
+     "q": "What time is lunch?",
+     "options": [
+      "Ten",
+      "Three",
+      "Twelve"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"The time is twelve.\""
+    },
+    {
+     "q": "What is on the draft?",
+     "options": [
+      "A star",
+      "A flower",
+      "A duck"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Is this star for me?\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the golden star on the draft."
+   },
+   "say": {
+    "q": "Ask to reply to everyone.",
+    "a": [
+     "Can I reply to everyone?",
+     "May I reply to everyone?"
+    ]
+   }
+  },
+  {
+   "title": "The Printer Wakes",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "Here is your sandwich.",
+     "img": "c4-p01-d908b5d1",
+     "h": 675
+    },
+    {
+     "who": "Emma",
+     "text": "You can have half.",
+     "img": "c4-p02-86c2d4e0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Your name is on my phone.",
+     "img": "c4-p03-2a820d4a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is it good news?",
+     "img": "c4-p04-536bce2a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Everyone knows the plan now.",
+     "img": "c4-p05-ee091284",
+     "h": 693
+    },
+    {
+     "who": "Helen",
+     "text": "Please put this by your desk.",
+     "img": "c4-p06-c9b38e7a",
+     "h": 655
+    },
+    {
+     "who": "Emma",
+     "text": "Can I open it?",
+     "img": "c4-p07-7707db3d",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Not yet, please.",
+     "img": "c4-p08-7fa4ef86",
+     "h": 648
+    },
+    {
+     "who": "Ben",
+     "text": "Can you hear that?",
+     "img": "c4-p09-91fbca5a",
+     "h": 634
+    },
+    {
+     "who": "Emma",
+     "text": "Is that our printer?",
+     "img": "c4-p10-3782dcd1",
+     "h": 659
+    },
+    {
+     "who": "Ben",
+     "text": "I can check it.",
+     "img": "c4-p11-cd7856ba",
+     "h": 665
+    },
+    {
+     "who": "Emma",
+     "text": "Why is there so much paper?",
+     "img": "c4-p12-a9d7f90e",
+     "h": 810
+    }
+   ],
+   "words": [
+    "sandwich",
+    "half",
+    "news",
+    "plan",
+    "paper"
+   ],
+   "quiz": [
+    {
+     "q": "What does Emma share?",
+     "options": [
+      "A phone",
+      "A folder",
+      "A sandwich"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"You can have half.\""
+    },
+    {
+     "q": "Who gives Emma the folder?",
+     "options": [
+      "Helen",
+      "Leo",
+      "James"
+     ],
+     "answer": 0,
+     "explain": "Helen gives Emma the folder and says, \"Please put this by your desk.\""
+    },
+    {
+     "q": "What makes the noise?",
+     "options": [
+      "A phone",
+      "A printer",
+      "A clock"
+     ],
+     "answer": 1,
+     "explain": "Ben hears a noise, and Emma asks, \"Is that our printer?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the paper spilling from the printer."
+   },
+   "say": {
+    "q": "Ask to open the folder.",
+    "a": [
+     "Can I open it?",
+     "May I open the folder?"
+    ]
+   }
+  }
+ ]
+}
