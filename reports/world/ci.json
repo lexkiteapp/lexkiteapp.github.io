@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T13:11:49.480Z",
+ "at": "2026-12-11T13:38:54.117Z",
  "workflows": {
   "npm-test": {
    "conclusion": "success",
@@ -14,13 +14,13 @@
   "new-ui-qa": null,
   "mobile-qa": {
    "conclusion": "success",
-   "at": "2026-12-11T11:55:01Z",
-   "id": 48774415836
+   "at": "2026-12-11T13:14:23Z",
+   "id": 48786379265
   },
   "journey-e2e": {
    "conclusion": "success",
-   "at": "2026-12-11T12:00:27Z",
-   "id": 48774419793
+   "at": "2026-12-11T13:12:45Z",
+   "id": 48786379506
   },
   "stitch-quality-qc": {
    "conclusion": "success",
@@ -39,15 +39,15 @@
   },
   "qa-bot": {
    "conclusion": "success",
-   "at": "2026-12-11T12:09:24Z",
-   "id": 48776563050
+   "at": "2026-12-11T13:28:19Z",
+   "id": 48788916090
   }
  },
  "mobile": {
-  "maxLcp": 2403,
-  "maxCls": 0.0014,
-  "maxInp": 96,
-  "maxTbt": 0,
-  "at": "2026-12-11T11:49:16.914Z"
+  "maxLcp": 2410,
+  "maxCls": 0.0022,
+  "maxInp": 168,
+  "maxTbt": 46,
+  "at": "2026-12-11T13:08:34.952Z"
  }
 }
