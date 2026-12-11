@@ -1,7 +1,7 @@
 // 🏙️ Truyện tranh LexKite City (docs/specs/lexkite-city.md): nội dung từng seri (12 tập × 4 chương × 12 khung), gói tách riêng, cờ + công tắc khẩn, luồng thật trong jsdom (ui.js + comic.js THẬT):
 // thư viện → chọn tập → lật khung → chạm từ → nghe tự lật → nói mẫu → quiz → tổng kết. Chạy: node scripts/test/stories-city.mjs
 import fs from 'node:fs'; import vm from 'node:vm';
-import { PUBLIC_KEYS, DEFAULTS } from '../../functions/api/config.js'; import { wanted, audit, webpSize } from '../stories/check-media.mjs';
+import { PUBLIC_KEYS, DEFAULTS } from '../../functions/api/config.js'; import { wanted, audit, webpSize, coolMs } from '../stories/check-media.mjs';
 const rd = p => fs.readFileSync(new URL('../../' + p, import.meta.url), 'utf8');
 let n = 0; const ok = (c, m) => { n++; if (!c) { console.error('✗', m); process.exit(1); } };
 const tick = (ms = 20) => new Promise(r => setTimeout(r, ms));
@@ -36,6 +36,7 @@ ok(!fs.readdirSync(new URL('../../web/cpack/stories/', import.meta.url)).some(f 
   ok(audit(w, new Map(full).set(w[2][0], 150 * 1024)).bad.length === 1 && audit(w, new Map([...full].map(([k]) => [k, 95 * 1024]))).bad.length === 1, 'cỡ 720 quá nặng / một seri > 100 MB → đỏ');
   const w2 = wanted(all), mb = new Map(w2.map(([p]) => [p, 60 * 1024])); ok(w2.length === all.length * 97 && w2.some(([p]) => p.startsWith('city/s04/e07/')) && !audit(w2, mb).bad.length, 'nhiều seri: đúng thư mục, trần 100 MB tính theo từng seri');
   const b = Buffer.alloc(30); b.write('RIFF', 0); b.write('WEBPVP8 ', 8); b.writeUInt16LE(720, 26); b.writeUInt16LE(400, 28); ok(webpSize(b).join() === '720,400' && webpSize(Buffer.from('<html>'.padEnd(40))) === null, 'đọc cỡ WebP; trang HTML → không phải ảnh');
+  ok(coolMs('45', 1) === 45000 && coolMs(null, 2) === 60000 && coolMs('999', 1) === 120000, '429: nghỉ theo Retry-After, có trần');
 }
 
 // ---- 2) Cờ ở máy chủ ----
