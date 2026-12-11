@@ -141,10 +141,10 @@
   "mcq:mixed-conditionals-wish#1": 1,
   "mcq:a-an-plurals#0": 2,
   "mcq:abstract-articles-c1#0": 1,
-  "mcq:paraphrase-ielts#1": 1,
+  "mcq:paraphrase-ielts#1": 2,
   "mcq:past-perfect#1": 2,
   "mcq:modal-aspect-c2#1": 1,
-  "mcq:modals-ability-permission#1": 1,
+  "mcq:modals-ability-permission#1": 2,
   "mcq:nominal-style-c2#1": 3,
   "mcq:imperatives-suggestions#1": 2,
   "mcq:inversion-range-c2#1": 2,
@@ -160,9 +160,29 @@
   "mcq:pronouns-a1#2": 2,
   "mcq:nouns#1": 2,
   "mcq:abstract-articles-c1#1": 1,
-  "mcq:the-some-any-a1#1": 1,
+  "mcq:the-some-any-a1#1": 2,
   "mcq:verb-types#1": 1,
-  "mcq:stative-dynamic#1": 1
+  "mcq:stative-dynamic#1": 2,
+  "mcq:numbers-dates-times-a1#0": 1,
+  "mcq:sentences-word-order-a1#0": 1,
+  "mcq:unless-wish-b1#0": 1,
+  "mcq:quantity-adjective-comparison-c1#1": 1,
+  "mcq:question-tags-a2#1": 1,
+  "mcq:adjectives-very-a1#1": 1,
+  "mcq:prepositions-movement-time-a2#0": 1,
+  "mcq:ing-ed-too-enough-a2#0": 1,
+  "mcq:must-have-to-should-a2#0": 1,
+  "mcq:will-going-to-a2#0": 1,
+  "mcq:narrative-voice-c2#0": 1,
+  "mcq:rhetoric-style-ambiguity-c2#0": 1,
+  "mcq:the-places-reflexive-b1#0": 1,
+  "mcq:noun-clause-summary-c1#1": 1,
+  "mcq:numbers-data-a2#1": 1,
+  "mcq:the-places-reflexive-b1#1": 1,
+  "mcq:cleft-sentences-b2#0": 1,
+  "mcq:noun-clause-summary-c1#0": 1,
+  "mcq:numbers-data-a2#0": 1,
+  "mcq:deduction-present-b1#0": 1
  },
  "done": {
   "functions:greeting-hello": 1,
@@ -253,6 +273,12 @@
   },
   {
    "at": "2026-12-10",
+   "accepted": {
+    "grammar/mcq": 0
+   }
+  },
+  {
+   "at": "2026-12-11",
    "accepted": {
     "grammar/mcq": 0
    }

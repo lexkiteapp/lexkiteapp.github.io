@@ -1,0 +1,560 @@
+{
+ "id": "city-s02-e01",
+ "kind": "comic",
+ "series": "city-s02",
+ "no": 1,
+ "level": "A1",
+ "title": "The Wrong Desk",
+ "summary": "Emma starts her new job and finds a yellow duck on her desk, but her chair is gone.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S02 - First Week at Work"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 2 cover art",
+  "img": "cover-b394d094",
+  "h": 668
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Ruth": "ama",
+  "James": "carlos",
+  "Leo": "carlos",
+  "Helen": "ama",
+  "Ben": "carlos",
+  "Maya": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Yellow Duck",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is this the office?",
+     "img": "c1-p01-928e09ab",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "Yes, this is our office.",
+     "img": "c1-p02-1350763a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "My name is Emma.",
+     "img": "c1-p03-2b72deae",
+     "h": 652
+    },
+    {
+     "who": "Ruth",
+     "text": "Here is your badge.",
+     "img": "c1-p04-a1b2117e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Where is my desk?",
+     "img": "c1-p05-0cfe8c7a",
+     "h": 676
+    },
+    {
+     "who": "Ruth",
+     "text": "Your desk is on this floor.",
+     "img": "c1-p06-ce68f75b",
+     "h": 645
+    },
+    {
+     "who": "Emma",
+     "text": "Can you help me?",
+     "img": "c1-p07-a036ed8c",
+     "h": 662
+    },
+    {
+     "who": "Ruth",
+     "text": "James can help you.",
+     "img": "c1-p08-b065c1c6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Welcome to the team!",
+     "img": "c1-p09-6aad0b1d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is that my chair?",
+     "img": "c1-p10-df396313",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Put your bag here.",
+     "img": "c1-p11-d6e6b2ae",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why is there a duck?",
+     "img": "c1-p12-fa995576",
+     "h": 810
+    }
+   ],
+   "words": [
+    "office",
+    "name",
+    "badge",
+    "desk",
+    "floor",
+    "help",
+    "team",
+    "chair",
+    "bag"
+   ],
+   "quiz": [
+    {
+     "q": "Who gives Emma a badge?",
+     "options": [
+      "Leo",
+      "Ruth",
+      "Ben"
+     ],
+     "answer": 1,
+     "explain": "Ruth says, \"Here is your badge.\""
+    },
+    {
+     "q": "What does Emma carry?",
+     "options": [
+      "A box",
+      "A cup",
+      "A bag"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Put your bag here.\""
+    },
+    {
+     "q": "What is beside the folder?",
+     "options": [
+      "A duck",
+      "A phone",
+      "A clock"
+     ],
+     "answer": 0,
+     "explain": "There is a yellow duck beside the blue folder on the desk."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the golden star on the blue folder."
+   },
+   "say": {
+    "q": "Ask where your desk is.",
+    "a": [
+     "Where is my desk?",
+     "Can you show me my desk?"
+    ]
+   }
+  },
+  {
+   "title": "The Missing Chair",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "This desk is nice.",
+     "img": "c2-p01-ba410c77",
+     "h": 635
+    },
+    {
+     "who": "Emma",
+     "text": "I have a pen.",
+     "img": "c2-p02-c0cbc02c",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "That is my pen.",
+     "img": "c2-p03-74b6eba2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Oh, my pen is blue.",
+     "img": "c2-p04-b11f8a2c",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Your bag is on my hook.",
+     "img": "c2-p05-09656e57",
+     "h": 735
+    },
+    {
+     "who": "Emma",
+     "text": "Is this your desk?",
+     "img": "c2-p06-ff188c25",
+     "h": 662
+    },
+    {
+     "who": "Leo",
+     "text": "No, I sit near the door.",
+     "img": "c2-p07-ae6e8240",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Who has the blue folder?",
+     "img": "c2-p08-9089013b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is your name on it?",
+     "img": "c2-p09-4d407361",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "No, please give it to me.",
+     "img": "c2-p10-91e89177",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I keep the duck?",
+     "img": "c2-p11-e19a84da",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Where is your chair?",
+     "img": "c2-p12-8f0568ad",
+     "h": 675
+    }
+   ],
+   "words": [
+    "desk",
+    "pen",
+    "bag",
+    "door",
+    "name",
+    "chair",
+    "hook"
+   ],
+   "quiz": [
+    {
+     "q": "What colour is Emma's pen?",
+     "options": [
+      "Orange",
+      "Pink",
+      "Blue"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Oh, my pen is blue.\""
+    },
+    {
+     "q": "Who takes the folder?",
+     "options": [
+      "Helen",
+      "Ruth",
+      "James"
+     ],
+     "answer": 0,
+     "explain": "Helen says, \"No, please give it to me,\" and she takes the blue folder."
+    },
+    {
+     "q": "What is missing?",
+     "options": [
+      "A door",
+      "A chair",
+      "A cup"
+     ],
+     "answer": 1,
+     "explain": "Helen asks, \"Where is your chair?\" There is no chair at the desk."
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "Find the blue folder with a star."
+   },
+   "say": {
+    "q": "Ask to keep the duck.",
+    "a": [
+     "Can I keep the duck?",
+     "May I keep the duck?"
+    ]
+   }
+  },
+  {
+   "title": "A Trail of Ducks",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "My chair is gone!",
+     "img": "c3-p01-36a074b3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look near the door.",
+     "img": "c3-p02-450fb9cd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That chair has a broken wheel.",
+     "img": "c3-p03-ad77f311",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "I can help.",
+     "img": "c3-p04-5de0778b",
+     "h": 704
+    },
+    {
+     "who": "Ben",
+     "text": "This key opens the cupboard.",
+     "img": "c3-p05-921bdc7f",
+     "h": 669
+    },
+    {
+     "who": "Emma",
+     "text": "I have a key too.",
+     "img": "c3-p06-ec1d3961",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "Your key is for your locker.",
+     "img": "c3-p07-e12b9644",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "My bag can go there.",
+     "img": "c3-p08-19bd9d51",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Your badge is upside down.",
+     "img": "c3-p09-510d5b21",
+     "h": 715
+    },
+    {
+     "who": "Emma",
+     "text": "What is your name?",
+     "img": "c3-p10-669e82a4",
+     "h": 703
+    },
+    {
+     "who": "Maya",
+     "text": "I'm Maya, from your team.",
+     "img": "c3-p11-e66edf97",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "Look at the floor!",
+     "img": "c3-p12-254cceea",
+     "h": 697
+    }
+   ],
+   "words": [
+    "chair",
+    "door",
+    "help",
+    "key",
+    "bag",
+    "badge",
+    "name",
+    "team",
+    "floor"
+   ],
+   "quiz": [
+    {
+     "q": "What is broken?",
+     "options": [
+      "A wheel",
+      "A key",
+      "A desk"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"That chair has a broken wheel.\""
+    },
+    {
+     "q": "What does Emma's key open?",
+     "options": [
+      "The door",
+      "Her locker",
+      "The cupboard"
+     ],
+     "answer": 1,
+     "explain": "Ben says, \"Your key is for your locker.\""
+    },
+    {
+     "q": "What is on the floor?",
+     "options": [
+      "Pens",
+      "Bags",
+      "Ducks"
+     ],
+     "answer": 2,
+     "explain": "Ben says, \"Look at the floor!\" There are yellow ducks on it."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the trail of yellow ducks."
+   },
+   "say": {
+    "q": "Ask someone for help.",
+    "a": [
+     "Can you help me?",
+     "Please help me."
+    ]
+   }
+  },
+  {
+   "title": "The Blue Folder",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "The ducks are for new people.",
+     "img": "c4-p01-52deb997",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this my office now?",
+     "img": "c4-p02-616e29f0",
+     "h": 664
+    },
+    {
+     "who": "James",
+     "text": "Yes, we share this floor.",
+     "img": "c4-p03-7299f7ca",
+     "h": 655
+    },
+    {
+     "who": "Maya",
+     "text": "Here is your new chair.",
+     "img": "c4-p04-7e260fcc",
+     "h": 641
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you for your help.",
+     "img": "c4-p05-a8b4e15e",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "Your team has good wheels now.",
+     "img": "c4-p06-ba8d4fdb",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Where is my badge?",
+     "img": "c4-p07-3bc6d251",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "It is by the door.",
+     "img": "c4-p08-330cb99f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I borrow your pen?",
+     "img": "c4-p09-78367b90",
+     "h": 620
+    },
+    {
+     "who": "James",
+     "text": "Of course, take it.",
+     "img": "c4-p10-de52e53e",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Emma, come with me.",
+     "img": "c4-p11-004a10e4",
+     "h": 663
+    },
+    {
+     "who": "Emma",
+     "text": "Is that for our meeting?",
+     "img": "c4-p12-8d1bd72e",
+     "h": 647
+    }
+   ],
+   "words": [
+    "office",
+    "floor",
+    "chair",
+    "help",
+    "team",
+    "badge",
+    "door",
+    "pen"
+   ],
+   "quiz": [
+    {
+     "q": "Who brings the repaired chair?",
+     "options": [
+      "Ruth",
+      "Maya",
+      "Helen"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"Here is your new chair.\""
+    },
+    {
+     "q": "Where is the badge?",
+     "options": [
+      "On the floor",
+      "In the bag",
+      "By the door"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"It is by the door.\""
+    },
+    {
+     "q": "Who asks Emma to come?",
+     "options": [
+      "Helen",
+      "Leo",
+      "Ben"
+     ],
+     "answer": 0,
+     "explain": "Helen says, \"Emma, come with me.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the blue folder in Helen's hand."
+   },
+   "say": {
+    "q": "Ask to borrow a pen.",
+    "a": [
+     "Can I borrow your pen?",
+     "May I borrow a pen?"
+    ]
+   }
+  }
+ ]
+}

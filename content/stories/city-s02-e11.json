@@ -1,0 +1,564 @@
+{
+ "id": "city-s02-e11",
+ "kind": "comic",
+ "series": "city-s02",
+ "no": 11,
+ "level": "B1",
+ "title": "The Real Meeting",
+ "summary": "Emma meets the client and gets a question that she cannot answer yet.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S02 - First Week at Work"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 2 cover art",
+  "img": "cover-91bce04e",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Clara": "ama",
+  "James": "carlos",
+  "Helen": "ama",
+  "Leo": "carlos",
+  "Maya": "ama",
+  "Ben": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Unexpected Question",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Our proposal begins with a simple welcome.",
+     "img": "c1-p01-cf38ef30",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "My client team includes people who work from home.",
+     "img": "c1-p02-c9fa89d4",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "My question is about training those people remotely.",
+     "img": "c1-p03-a5ff052e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I am not sure we have tested that solution.",
+     "img": "c1-p04-70e3edcc",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "An accurate answer matters more than a quick one.",
+     "img": "c1-p05-d1a8198d",
+     "h": 644
+    },
+    {
+     "who": "Clara",
+     "text": "Could you clarify how the remote tasks would work?",
+     "img": "c1-p06-c43cd82a",
+     "h": 623
+    },
+    {
+     "who": "Emma",
+     "text": "I will check our evidence before making a promise.",
+     "img": "c1-p07-28651c22",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "A follow-up would be perfectly reasonable.",
+     "img": "c1-p08-b328b66c",
+     "h": 721
+    },
+    {
+     "who": "Emma",
+     "text": "Could we delay that decision until we check?",
+     "img": "c1-p09-63b1d9ed",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "Of course, but I need a reliable outcome.",
+     "img": "c1-p10-25a85c35",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can adapt the proposal after lunch.",
+     "img": "c1-p11-18455a47",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, why is there a duck inside this laptop bag?",
+     "img": "c1-p12-19d17e31",
+     "h": 810
+    }
+   ],
+   "words": [
+    "proposal",
+    "client",
+    "question",
+    "solution",
+    "answer",
+    "accurate",
+    "clarify",
+    "evidence",
+    "promise",
+    "decision",
+    "outcome"
+   ],
+   "quiz": [
+    {
+     "q": "What does Clara ask about?",
+     "options": [
+      "Office parking",
+      "Coffee orders",
+      "Remote training"
+     ],
+     "answer": 2,
+     "explain": "Clara says, \"My question is about training those people remotely.\""
+    },
+    {
+     "q": "Why does Emma pause?",
+     "options": [
+      "She lacks a tested answer",
+      "She lost her badge",
+      "She wants lunch"
+     ],
+     "answer": 0,
+     "explain": "Emma is not sure they have tested that solution."
+    },
+    {
+     "q": "What is inside the laptop bag?",
+     "options": [
+      "A key",
+      "A duck",
+      "A cup"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Wait, why is there a duck inside this laptop bag?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the yellow duck inside the laptop bag."
+   },
+   "say": {
+    "q": "Respond when you do not know an answer.",
+    "a": [
+     "I will check and get back to you.",
+     "I am not sure, but I can find out."
+    ]
+   }
+  },
+  {
+   "title": "The Duck Test",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "That duck was my audience during yesterday's rehearsal.",
+     "img": "c2-p01-fcda5e8c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Did you test the solution from another room?",
+     "img": "c2-p02-438a9654",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Maya helped me practise through a video call.",
+     "img": "c2-p03-a5be530e",
+     "h": 635
+    },
+    {
+     "who": "Emma",
+     "text": "That might give us some useful evidence.",
+     "img": "c2-p04-02b5db7f",
+     "h": 667
+    },
+    {
+     "who": "Maya",
+     "text": "Let me clarify what we actually tested.",
+     "img": "c2-p05-ff47be82",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The client would need a second set of cards.",
+     "img": "c2-p06-cd874e0f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is our answer accurate for someone without a printer?",
+     "img": "c2-p07-0407cf57",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Good question, because we only tested printed cards.",
+     "img": "c2-p08-900b948f",
+     "h": 723
+    },
+    {
+     "who": "Leo",
+     "text": "I can promise that the duck never complained.",
+     "img": "c2-p09-8eee152e",
+     "h": 617
+    },
+    {
+     "who": "Emma",
+     "text": "Let's keep the follow-up focused on real people.",
+     "img": "c2-p10-938b5319",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Our decision should include a digital option.",
+     "img": "c2-p11-e3970b28",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "But what if the outcome depends on internet access?",
+     "img": "c2-p12-20fb014d",
+     "h": 810
+    }
+   ],
+   "words": [
+    "solution",
+    "evidence",
+    "clarify",
+    "client",
+    "answer",
+    "accurate",
+    "question",
+    "promise",
+    "decision",
+    "outcome"
+   ],
+   "quiz": [
+    {
+     "q": "Who helped Leo test the call?",
+     "options": [
+      "Maya",
+      "Helen",
+      "Clara"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"Maya helped me practise through a video call.\""
+    },
+    {
+     "q": "What did they test?",
+     "options": [
+      "A new printer",
+      "Printed cards",
+      "A coffee machine"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"Good question, because we only tested printed cards.\""
+    },
+    {
+     "q": "What might cause a problem?",
+     "options": [
+      "The door",
+      "The office clock",
+      "Internet access"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"But what if the outcome depends on internet access?\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the laptop screen with the calendar."
+   },
+   "say": {
+    "q": "Ask someone to clarify a test.",
+    "a": [
+     "Could you clarify what you tested?",
+     "Could you explain how you tested it?"
+    ]
+   }
+  },
+  {
+   "title": "The Meaning of the Star",
+   "sentences": [
+    {
+     "who": "Ben",
+     "text": "We can offer a solution that works offline.",
+     "img": "c3-p01-ed3c65f9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you clarify how we save the cards locally?",
+     "img": "c3-p02-9e3a6e78",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "The evidence is here on this spare tablet.",
+     "img": "c3-p03-a55f040b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Based on this test, our proposal needs two options.",
+     "img": "c3-p04-41c607d3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should give the client both choices.",
+     "img": "c3-p05-f2229281",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I want an accurate description of each option.",
+     "img": "c3-p06-f7c1924a",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Your question reminds me why we created this kit.",
+     "img": "c3-p07-4ea09e0e",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "We wanted newcomers to feel safe asking for help.",
+     "img": "c3-p08-d2e63f58",
+     "h": 615
+    },
+    {
+     "who": "Emma",
+     "text": "So the star was never about my performance?",
+     "img": "c3-p09-27a83fc8",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "No, and your confidence has grown since Monday.",
+     "img": "c3-p10-1a47f275",
+     "h": 656
+    },
+    {
+     "who": "Emma",
+     "text": "Then I can answer without pretending to know everything.",
+     "img": "c3-p11-5ec23163",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Clara is waiting for our follow-up now.",
+     "img": "c3-p12-d2292725",
+     "h": 810
+    }
+   ],
+   "words": [
+    "solution",
+    "clarify",
+    "evidence",
+    "proposal",
+    "client",
+    "accurate",
+    "question",
+    "answer"
+   ],
+   "quiz": [
+    {
+     "q": "What does Ben offer?",
+     "options": [
+      "A larger screen",
+      "An offline option",
+      "A new chair"
+     ],
+     "answer": 1,
+     "explain": "Ben says, \"We can offer a solution that works offline.\""
+    },
+    {
+     "q": "Why was the kit created?",
+     "options": [
+      "To sell ducks",
+      "To judge Emma",
+      "To help newcomers"
+     ],
+     "answer": 2,
+     "explain": "Helen says, \"We wanted newcomers to feel safe asking for help.\""
+    },
+    {
+     "q": "Who is waiting?",
+     "options": [
+      "Clara",
+      "Ruth",
+      "Leo"
+     ],
+     "answer": 0,
+     "explain": "Helen says, \"Clara is waiting for our follow-up now.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "Find the card showing two colleagues helping each other."
+   },
+   "say": {
+    "q": "Recommend two options.",
+    "a": [
+     "I recommend offering both formats.",
+     "We could offer printed and digital cards."
+    ]
+   }
+  },
+  {
+   "title": "The Sealed Envelope",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "What we recommend is a choice between two formats.",
+     "img": "c4-p01-da8d393d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We tested both formats, but only with our colleagues.",
+     "img": "c4-p02-8f647fff",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "I appreciate that you didn't promise too much.",
+     "img": "c4-p03-d6375b9a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We still need to test them with remote newcomers.",
+     "img": "c4-p04-495ba390",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "That sounds like a sensible next step.",
+     "img": "c4-p05-27949436",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "We can arrange a small trial next week.",
+     "img": "c4-p06-cf75932f",
+     "h": 681
+    },
+    {
+     "who": "Clara",
+     "text": "I'll make my decision after that trial.",
+     "img": "c4-p07-294b93ef",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Whatever the outcome, that was a strong presentation.",
+     "img": "c4-p08-fb783474",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you for helping me stay calm.",
+     "img": "c4-p09-45a53c0a",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "Before I go, this is for your team.",
+     "img": "c4-p10-1e6edb65",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this another surprise from the training kit?",
+     "img": "c4-p11-0f57117b",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Let's open it together tomorrow morning.",
+     "img": "c4-p12-a7cfed3b",
+     "h": 810
+    }
+   ],
+   "words": [
+    "promise",
+    "decision",
+    "outcome",
+    "recommend",
+    "sensible",
+    "arrange",
+    "trial",
+    "remote"
+   ],
+   "quiz": [
+    {
+     "q": "What does Emma recommend?",
+     "options": [
+      "Only video",
+      "Only paper",
+      "Two formats"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"What we recommend is a choice between two formats.\""
+    },
+    {
+     "q": "When will Clara decide?",
+     "options": [
+      "After the trial",
+      "Before lunch",
+      "Immediately"
+     ],
+     "answer": 0,
+     "explain": "Clara says, \"I'll make my decision after that trial.\""
+    },
+    {
+     "q": "What does Clara leave?",
+     "options": [
+      "A tablet",
+      "An envelope",
+      "A badge"
+     ],
+     "answer": 1,
+     "explain": "Clara says, \"Before I go, this is for your team,\" and leaves an envelope."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the golden star on the wall."
+   },
+   "say": {
+    "q": "Suggest a next step after a meeting.",
+    "a": [
+     "We could arrange a small trial.",
+     "I suggest testing it next week."
+    ]
+   }
+  }
+ ]
+}

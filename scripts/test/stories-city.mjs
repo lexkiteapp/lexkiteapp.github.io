@@ -1,21 +1,22 @@
 // 🏙️ Truyện tranh LexKite City (docs/specs/lexkite-city.md): nội dung từng seri (12 tập × 4 chương × 12 khung), gói tách riêng, cờ + công tắc khẩn, luồng thật trong jsdom (ui.js + comic.js THẬT):
 // thư viện → chọn tập → lật khung → chạm từ → nghe tự lật → nói mẫu → quiz → tổng kết. Chạy: node scripts/test/stories-city.mjs
 import fs from 'node:fs'; import vm from 'node:vm';
-import { PUBLIC_KEYS, DEFAULTS } from '../../functions/api/config.js'; import { wanted, audit, webpSize } from '../stories/check-media.mjs';
+import { PUBLIC_KEYS, DEFAULTS } from '../../functions/api/config.js'; import { wanted, audit, webpSize, coolMs } from '../stories/check-media.mjs';
 const rd = p => fs.readFileSync(new URL('../../' + p, import.meta.url), 'utf8');
 let n = 0; const ok = (c, m) => { n++; if (!c) { console.error('✗', m); process.exit(1); } };
 const tick = (ms = 20) => new Promise(r => setTimeout(r, ms));
 
 // ---- 1) Nội dung ----
-const PACK = { 'city-s01': 'city', 'city-s04': 'city-s04' }, KEYS = ['city_s04']; // seri → tệp gói; công tắc riêng của seri chưa mở cho mọi người
+const PACK = { 'city-s01': 'city', 'city-s02': 'city-s02', 'city-s04': 'city-s04' }, KEYS = { city_s02: undefined, city_s04: '1' }; // seri → tệp gói; công tắc riêng → mặc định ('1' đã mở cho mọi người, undefined chưa mở)
+const WAIT = { 'city-s02': [2, 4, 6] }; // tập còn chờ ảnh đúng – seri đó PHẢI tắt; đủ 12 tập mới được xoá khỏi đây
 const all = fs.readdirSync(new URL('../../content/stories/', import.meta.url)).filter(f => /^city-/.test(f)).map(f => JSON.parse(rd('content/stories/' + f)));
 ok([...new Set(all.map(x => x.series))].sort().join() === Object.keys(PACK).join() && all.every(x => x.id.startsWith(x.series + '-e')), 'mỗi seri có gói riêng đã khai');
 const c = {}; c.self = c; vm.createContext(c); vm.runInContext(rd('web/cpack/stories/lib.js'), c);
 for (const [se, f] of Object.entries(PACK)) {
-const src = all.filter(x => x.series === se); ok(src.length === 12, `${se}: đủ 12 tập`);
-const before = (c.STORIES_CITY || []).length; vm.runInContext(rd(`web/cpack/stories/${f}.js`), c); const CITY = c.STORIES_CITY.slice(before); ok(before === Object.keys(PACK).indexOf(se) * 12, 'nạp gói seri sau không đè seri trước');
-ok(CITY.map(x => x.no).join() === '1,2,3,4,5,6,7,8,9,10,11,12' && !c.STORIES_LIB.some(x => x.kind === 'comic'), se + ': gói đúng thứ tự tập, lib.js (Truyện & podcast) không mang truyện tranh');
-ok(src.map(x => x.level).join() === 'A1,A1,A1,A1,A2,A2,A2,A2,B1,B1,B1,B1', 'cấp tăng dần A1 → B1');
+const src = all.filter(x => x.series === se); const nos = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter(i => !(WAIT[se] || []).includes(i)); ok(src.length === nos.length, `${se}: đủ ${nos.length} tập`); ok(!WAIT[se] || ('city_' + se.slice(5) in KEYS && !DEFAULTS['city_' + se.slice(5)]), se + ': chưa đủ 12 tập → không được bật');
+const before = (c.STORIES_CITY || []).length; vm.runInContext(rd(`web/cpack/stories/${f}.js`), c); const CITY = c.STORIES_CITY.slice(before); ok(before === all.filter(x => x.series < se).length, 'nạp gói seri sau không đè seri trước');
+ok(CITY.map(x => x.no).join() === nos.join() && !c.STORIES_LIB.some(x => x.kind === 'comic'), se + ': gói đúng thứ tự tập, lib.js (Truyện & podcast) không mang truyện tranh');
+ok(src.map(x => x.level).join() === nos.map(i => ['A1', 'A2', 'B1'][Math.floor((i - 1) / 4)]).join(), 'cấp tăng dần A1 → B1');
 const imgs = new Set();
 for (const x of CITY) {
   ok(x.chapters.length === 4 && x.chapters.every(h => h.sentences.length === 12), `${x.id}: 4 chương × 12 khung`);
@@ -24,9 +25,10 @@ for (const x of CITY) {
     ok(new Set(h.quiz.map(q => q.answer)).size === 3, `${x.id} c${i + 1}: đáp án rải đủ 3 vị trí`);
   }
 }
-ok(imgs.size === 576, se + ': mỗi khung một ảnh riêng (576)');
+ok(imgs.size === nos.length * 48, `${se}: mỗi khung một ảnh riêng (${nos.length * 48})`);
 }
 const src = all.filter(x => x.series === 'city-s01'), CITY = c.STORIES_CITY.filter(x => x.id.startsWith('city-s01-'));
+ok(/push-main\.sh .*web\/cpack\/stories\/city\*\.js/.test(rd('.github/workflows/stories-audio.yml')), 'stories-audio lưu chỉ mục giọng của MỌI gói seri (thiếu → seri mới đọc bằng TTS)');
 ok(!fs.readdirSync(new URL('../../web/cpack/stories/', import.meta.url)).some(f => /\.(png|webp|jpe?g|avif)$/.test(f)), 'không có tệp ảnh trong repo');
 
 // Cổng đủ ảnh theo kịch bản (check-media.mjs; bản chạy với kho THẬT: .github/workflows/city-media.yml)
@@ -34,12 +36,13 @@ ok(!fs.readdirSync(new URL('../../web/cpack/stories/', import.meta.url)).some(f 
   const w = wanted(src), full = new Map(w.map(([p]) => [p, 50 * 1024])); ok(w.length === 576 * 2 + 12 && full.size === w.length, 'cần đúng 576 khung × 2 cỡ + 12 bìa, không trùng tên');
   ok(!audit(w, full).bad.length, 'đủ tệp → xanh'); const miss = new Map(full); miss.delete(w[5][0]); ok(audit(w, miss).bad.length === 1, 'thiếu 1 tệp → đỏ');
   ok(audit(w, new Map(full).set(w[2][0], 150 * 1024)).bad.length === 1 && audit(w, new Map([...full].map(([k]) => [k, 95 * 1024]))).bad.length === 1, 'cỡ 720 quá nặng / một seri > 100 MB → đỏ');
-  const w2 = wanted(all), mb = new Map(w2.map(([p]) => [p, 60 * 1024])); ok(w2.length === all.length / 12 * 1164 && w2.some(([p]) => p.startsWith('city/s04/e07/')) && !audit(w2, mb).bad.length, 'nhiều seri: đúng thư mục, trần 100 MB tính theo từng seri');
+  const w2 = wanted(all), mb = new Map(w2.map(([p]) => [p, 60 * 1024])); ok(w2.length === all.length * 97 && w2.some(([p]) => p.startsWith('city/s04/e07/')) && !audit(w2, mb).bad.length, 'nhiều seri: đúng thư mục, trần 100 MB tính theo từng seri');
   const b = Buffer.alloc(30); b.write('RIFF', 0); b.write('WEBPVP8 ', 8); b.writeUInt16LE(720, 26); b.writeUInt16LE(400, 28); ok(webpSize(b).join() === '720,400' && webpSize(Buffer.from('<html>'.padEnd(40))) === null, 'đọc cỡ WebP; trang HTML → không phải ảnh');
+  ok(coolMs('45', 1) === 45000 && coolMs(null, 2) === 60000 && coolMs('999', 1) === 120000, '429: nghỉ theo Retry-After, có trần');
 }
 
 // ---- 2) Cờ ở máy chủ ----
-ok(['city', 'city_pct', 'city_kill', ...KEYS].every(k => PUBLIC_KEYS.includes(k) && /CONFIG_KEYS\.push\('city'.*/.exec(rd('functions/api/admin.js'))[0].includes(`'${k}'`)) && KEYS.every(k => !(k in DEFAULTS)), '/api/config phát cờ + Quản trị đặt được');
+ok(['city', 'city_pct', 'city_kill', ...Object.keys(KEYS)].every(k => PUBLIC_KEYS.includes(k) && /CONFIG_KEYS\.push\('city'.*/.exec(rd('functions/api/admin.js'))[0].includes(`'${k}'`)) && Object.entries(KEYS).every(([k, v]) => DEFAULTS[k] === v), '/api/config phát cờ + Quản trị đặt được');
 
 // ---- 3) Luồng thật ----
 const { JSDOM } = await import('jsdom');
@@ -113,6 +116,7 @@ for (const [cfg, ls, on] of [[{ city: '1', city_s04: '1', city_kill: '1' }, { 'l
 {
   const A = await app({ hash: '#/stories', cfg: { city: '1', city_s04: '1' } }); await A.go(); ok(/24/.test(A.$('.cm-entry').textContent), 'lối vào đếm đủ tập hai seri');
   await A.go('#/stories/city'); ok(A.$$('.cm-ses [role=radio]').length === 2 && A.$('.cm-ses [aria-checked="true"]').textContent === 'The Last Envelope' && A.log.need.join() === 'city,city1', 'hai seri: nút chọn, mở S01 trước, chưa tải S04');
+  { const B = await app({ hash: '#/stories/city-s02-e01/0/0', cfg: { city: '1', city_s02: '1' } }); await B.go(); ok(B.$('#cmStage img').src.includes('/city/s02/e01/c1-p01-') && B.log.need.join() === 'city,city2', 'S02: công tắc riêng, chỉ tải gói S02'); const D = await app({ hash: '#/stories/city-s02-e01/0/0', cfg: { city: '1', city_s04: '1' } }); await D.go(); ok(!D.$('#cmStage'), 'bật S04 không mở S02'); }
   A.$('.cm-ses [data-s="s04"]').click(); ok(A.w.location.hash === '#/stories/city/s04', 'bấm chọn seri → đổi địa chỉ'); await A.go();
   ok(A.log.need.includes('city4') && A.$$('.cm-ep').length === 12 && A.$('.st-ttl .muted').textContent === 'The Midnight Café' && A.$('.cm-ep').getAttribute('href').startsWith('#/stories/city-s04-e01/') && A.$('.cm-ep img').src.includes('/city/s04/e01/cover-'), 'danh sách S04: đúng 12 tập, bìa đúng thư mục');
   await A.go('#/stories/city-s04-e12/3/11'); ok(A.$('.cm-fig p').textContent === c.STORIES_CITY.find(x => x.id === 'city-s04-e12').chapters[3].sentences[11].text && A.$('#cmStage img').src.includes('/city/s04/e12/c4-p12-'), 'đọc S04: khung cuối đúng chữ, đúng ảnh');
