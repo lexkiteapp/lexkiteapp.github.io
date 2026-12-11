@@ -463,3 +463,4 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
   .hide-sm { display: none !important; }
 }
 .top-stats #installBtn { min-width: 44px; min-height: 44px; justify-content: center; }
+html.native #view .sticky.bottom-3 { bottom: calc(var(--sp-3) + env(safe-area-inset-bottom, 0px)); }

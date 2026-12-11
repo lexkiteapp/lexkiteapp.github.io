@@ -846,7 +846,6 @@ html.native body.focus #view:not(:has(.pt-safe)) { padding-top: calc(env(safe-ar
 html.native .study-wrap { padding-top: 0; }
 /* thanh nút đáy của khung Stitch: chừa vạch home */
 html.native .st .fixed.bottom-0:not(.pb-safe) { padding-bottom: calc(var(--sp-3) + env(safe-area-inset-bottom, 0px)); }
-html.native #view .sticky.bottom-3 { bottom: calc(var(--sp-3) + env(safe-area-inset-bottom, 0px)); }
 html.native body.focus .lk-exitbar, html.native body.bare .lk-exitbar { top: env(safe-area-inset-top, 0px); height: 56px; padding-top: var(--sp-2); }
 html.native .topbar { padding-top: max(.6rem, calc(env(safe-area-inset-top, 0px) + .35rem)); }
 /* Khung Stitch màn chào/thiết lập (không có… CSS-NOTES §19 */
