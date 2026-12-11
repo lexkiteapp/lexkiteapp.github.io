@@ -70,7 +70,7 @@ export function teacherIdle(who, { w = 240, cls = '', alt, eager = false } = {})
   const C = chars(), load_ = eager ? ' fetchpriority="high"' : ' loading="lazy"';
   if (PHOTO) { // ảnh nửa người đứng sau "sàn" của mẫu; cùng chiều cao khung 2D cũ (w × 480/554) → không đẩy bố cục, không tải clip
     const ih = Math.round(w * IDLE_H / IDLE_W), p = C.poster(who), sz = who === 'carlos' ? [1122, 1397] : [1080, 1397], iw = Math.round(ih * sz[0] / sz[1]);
-    return `<span class="${cls} inline-block" data-teacher="${who}"><img class="block h-auto mx-auto" style="width:${(iw / w * 100).toFixed(1)}%" src="/${p}" srcset="/${p} 320w, /cpack/teacher/${p.split('/')[2]}/hero-480.webp 480w" sizes="${iw}px" alt="${esc(alt ?? C.name(who))}" width="${iw}" height="${ih}" decoding="async"${load_}></span>`;
+    return `<span class="${cls} inline-block" data-teacher="${who}"><img class="block h-auto mx-auto" style="width:${(iw / w * 100).toFixed(1)}%;border-radius:0 0 50% 50%/0 0 7% 7%" src="/${p}" srcset="/${p} 320w, /cpack/teacher/${p.split('/')[2]}/hero-480.webp 480w" sizes="${iw}px" alt="${esc(alt ?? C.name(who))}" width="${iw}" height="${ih}" decoding="async"${load_}><span aria-hidden="true" class="block" style="height:18px;margin:-9px 6% -9px;border-radius:50%;background:radial-gradient(closest-side,rgb(0 0 0/.32),transparent)"></span></span>`; // đáy bo + bóng tiếp đất: không vệt cắt ngang
   }
   const I = C.idle(who), h = Math.round(w * IDLE_H / IDLE_W), src = x => '/' + x;
   return `<span class="${cls} inline-block" data-idle><img class="block w-full h-auto" src="${src(I.poster)}" alt="${esc(alt ?? C.name(who))}" width="${w}" height="${h}" decoding="async"${eager ? ' fetchpriority="high"' : ' loading="lazy"'}>` +

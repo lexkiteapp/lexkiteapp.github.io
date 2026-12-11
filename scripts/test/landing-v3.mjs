@@ -29,4 +29,4 @@ for (const l of LANGS) {
 const site = fs.readFileSync('web/js/site.js', 'utf8');
 ok(/prefers-reduced-motion/.test(site) && /data-idle/.test(site), 'web/js/site.js: thiếu bật vòng nghỉ giáo viên (tôn trọng giảm chuyển động)');
 if (bad) { console.error(`✗ landing-v3: ${bad} lỗi`); process.exit(1); }
-console.log(`✓ landing-v3: ${LANGS.length} trang đủ nội dung, giáo viên 2D tĩnh→sống tắt tiếng, không lẫn tiếng, ≤ 16 KB gzip`);
+console.log(`✓ landing-v3: ${LANGS.length} trang đủ nội dung, giáo viên ảnh Emma + James, không lẫn tiếng, ≤ 16 KB gzip`);
