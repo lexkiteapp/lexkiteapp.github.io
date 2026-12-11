@@ -95,8 +95,7 @@ export const SCREENS = {
   welcome: 'welcome',
   'welcome-desk': 'welcome',
   'word-intro': 'lesson/go?ses=1&wi=1&demo=1', // D6 thẻ âm–hình–câu: Phiên 5 phút (ses) + cờ wi ghim máy này; demo=1 = bài thử (không bị chuyển về #/home mời kiểm trình độ, và ui.js mới gán App._lsn cho DRIVE) → DRIVE tới thẻ giới thiệu từ đầu tiên
-  usage: 'usage',
-  verbs: 'verb',
+  usage: 'usage/depend', // D7: trang từ (Stitch usage-{light,dark}); đặt CUỐI để không xô lệch shard
 }; // home = Hôm nay v2 (người đang học, lộ trình đầy đủ trong khối Your path) · today-new = người mới (DRIVE đặt về trạng thái chưa học)
 // Mẫu so sánh: ảnh vẽ từ HTML Stitch v2 (scripts/test/stitch-render.mjs, cùng job CI → out/stitch-v2/png) theo tên màn v2; chưa có thì JPG cũ brand/stitch/
 export const V2REF = {
@@ -147,7 +146,6 @@ export const V2REF = {
   'welcome-desk': 'welcome-desk',
   'word-intro': 'app/session/word-intro',
   usage: 'usage',
-  verbs: 'verb',
 };
 // Bài thử: trả lời ĐÚNG (App._lsn) tới câu trắc nghiệm đầu tiên – giống bối cảnh mẫu Stitch (câu 3/5, đã chọn đáp án đúng); feedback = bấm Kiểm tra
 // màn cần lái tới trạng thái (bài học/phản hồi/kết quả/truyện/cuộc gọi) – stitch-diff và final-qc dùng CHUNG (từng chỉ lái lesson/feedback → chụp nhầm câu đầu)
@@ -224,6 +222,6 @@ export const FINAL = [
 ];
 export const READY = Object.fromEntries(FINAL.filter(f => f.k && f.ready).map(f => [f.k, f.ready]));
 READY['word-intro'] = '.wi-card';
-READY.usage = '.v2s-learn-usage'; READY.verbs = '.v2s-verb'; // D6 (ngoài 13 màn FINAL): chụp khi chưa tới thẻ giới thiệu = đỏ
+READY.usage = '.v2s-learn-usage'; // D7: trang từ chưa vẽ xong = đỏ
 Object.assign(READY, { diary: '.vd .txt', score: '.s30 .txt', 'speak-sit': '.v2s-pas-sit', 'speak-drill': '.v2s-pas-drill', 'onb-goal': '.v2s-onb-goal', 'onb-level': '.v2s-onb-level', 'onb-target': '.v2s-onb-target', 'onb-pace': '.v2s-onb-pace', 'onb-ready': '.v2s-onb-ready', welcome: ':is(.v2s-welcome, .v2s-welcome-desk)', 'welcome-desk': ':is(.v2s-welcome, .v2s-welcome-desk)' }); // welcome: điện thoại/máy tính cùng route, chọn khung theo độ rộng // 2 màn Nói (cờ lk.speak=1): trang lỗi/không tải gói = ĐỎ, không xanh giả
 
