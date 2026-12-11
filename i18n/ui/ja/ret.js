@@ -1,7 +1,6 @@
 /* UI ja – ret (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ja"] = Object.assign(D["ja"] || {}, {
 "1 rương sẵn sàng":"宝箱1個 準備OK",
-"Ama: Mỗi ngày một chút!":"Ama：毎日少しずつ！",
 "Bài tiếp theo":"次のレッスン",
 "Băng":"氷",
 "Băng đã giữ chuỗi cho bạn. Một bài nhỏ là học tiếp được.":"フリーズにより連勝記録は維持されました。短いレッスンを 1 回受ければ、すぐに再開できます。",
@@ -12,7 +11,6 @@
 "Bắt đầu chuỗi hôm nay – một bài nhỏ là đủ.":"今日から連続記録を始めましょう – 1 回の短いレッスンで十分です。",
 "Bắt đầu một bài nhỏ":"短いレッスンを始める",
 "Bộ sưu tập":"コレクション",
-"Carlos: Thói quen tuyệt vời!":"Carlos：すばらしい習慣！",
 "Chuỗi học":"連続記録",
 "Chuỗi tuần: {n}":"週の連続記録：{n}",
 "Chuỗi {n} ngày vẫn cháy!":"{n}日連続、まだ燃えてる！",
@@ -79,6 +77,8 @@
 "{n} ngày! 🔥":"{n}日！🔥",
 "{n} phút/ngày":"1日{n}分",
 "{n} rương sẵn sàng":"宝箱{n}個 準備OK",
+"{n}: Mỗi ngày một chút!":"{n}：毎日少しずつ！",
+"{n}: Thói quen tuyệt vời!":"{n}：すばらしい習慣！",
 "Ôn nhanh vài từ":"さっと復習",
 "Đã giữ chuỗi cho bạn 🧊":"連続記録は守られました 🧊",
 "Đã giữ {n} ngày":"{n}日達成",

@@ -19,7 +19,6 @@
 "Cuộc gọi luyện nói":"مكالمة تدريب على المحادثة",
 "Các hoạt động của ngày":"أنشطة اليوم",
 "Câu hỏi kiểu đề thi, có giải thích ngay":"أسئلة على نمط الامتحان مع شرح فوري",
-"Cô Ama":"المعلمة Ama",
 "Dùng từ trong câu":"استخدم الكلمات في جمل",
 "Dùng từ vừa học trong tình huống thật":"استخدم كلماتك الجديدة في موقف واقعي",
 "Dễ trước, khó sau: nhận diện → ghép → nghe → dùng trong câu → nói.":"السهل أولًا ثم الأصعب: تعرّف ← طابق ← استمع ← استخدم في جملة ← تحدّث.",

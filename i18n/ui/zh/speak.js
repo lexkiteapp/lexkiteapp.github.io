@@ -24,6 +24,8 @@
 "Nghe câu mẫu":"播放示范句",
 "Nghe rồi nói theo nhé.":"先听，再跟我说。",
 "Nhiệm vụ tình huống":"情境任务",
+"Nhập vai với Carlos":"与 Carlos 角色扮演",
+"Nhập vai với {n}":"与 {n} 角色扮演",
 "Nhịp {n}/3":"第 {n}/3 拍",
 "Nói cùng nhịp với cô nhé.":"跟我同步一起说。",
 "Nói rất tốt!":"说得太棒了！",

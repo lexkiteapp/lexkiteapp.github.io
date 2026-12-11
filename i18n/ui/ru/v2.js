@@ -73,7 +73,6 @@
 "Nhóm bộ từ":"Группы наборов",
 "Nhập bộ thẻ Anki":"Импорт колоды Anki",
 "Nhập bộ thẻ Anki (.apkg) của bạn thành bộ từ để học và ôn.":"Импортируйте свою колоду Anki (.apkg) как набор для изучения и повторения.",
-"Nhập vai với Carlos":"Ролевая игра с Carlos",
 "Nhớ lâu":"Надолго",
 "Nên luyện tiếp":"Практика дальше",
 "Nên ôn ngay":"РЕКОМЕНДУЕМ СЕЙЧАС",

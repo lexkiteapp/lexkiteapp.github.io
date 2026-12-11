@@ -147,6 +147,7 @@
 "Chuỗi {n} ngày · {xp} XP":"{n} günlük seri · {xp} XP",
 "Chuỗi đã được cứu 🧊":"Seri kurtarıldı 🧊",
 "Chào bạn, mình là Ama! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"Merhaba, ben Ama! Birkaç kısa soru, ardından sana özel bir plan hazırlayacağım.",
+"Chào bạn, mình là {n}! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"Merhaba, ben {n}! Birkaç kısa soru, ardından sana özel bir plan hazırlayacağım.",
 "Chép cả bài":"Kompozisyonun tamamını yazın",
 "Chú ý có chủ đích (Noticing)":"Fark etme (Noticing)",
 "Chúc mừng bạn tốt nghiệp":"Arkadaşı mezuniyetinden dolayı kutlama",

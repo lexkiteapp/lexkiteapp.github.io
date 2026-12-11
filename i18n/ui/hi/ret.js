@@ -1,7 +1,6 @@
 /* UI hi – ret (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["hi"] = Object.assign(D["hi"] || {}, {
 "1 rương sẵn sàng":"1 संदूक तैयार",
-"Ama: Mỗi ngày một chút!":"Ama: रोज़ थोड़ा-थोड़ा!",
 "Bài tiếp theo":"अगला पाठ",
 "Băng":"बर्फ़",
 "Băng đã giữ chuỗi cho bạn. Một bài nhỏ là học tiếp được.":"एक फ्रीज ने आपकी लकीर को बरकरार रखा। एक छोटा सा पाठ आपको फिर से आगे बढ़ने के लिए प्रेरित करता है।",
@@ -12,7 +11,6 @@
 "Bắt đầu chuỗi hôm nay – một bài nhỏ là đủ.":"आज ही अपना सिलसिला शुरू करें - एक छोटा पाठ ही काफी है।",
 "Bắt đầu một bài nhỏ":"एक छोटा पाठ शुरू करें",
 "Bộ sưu tập":"संग्रह",
-"Carlos: Thói quen tuyệt vời!":"Carlos: बढ़िया आदत!",
 "Chuỗi học":"स्ट्रीक",
 "Chuỗi tuần: {n}":"साप्ताहिक स्ट्रीक: {n}",
 "Chuỗi {n} ngày vẫn cháy!":"आपकी {n} दिन की स्ट्रीक जारी है!",
@@ -79,6 +77,8 @@
 "{n} ngày! 🔥":"{n} दिन! 🔥",
 "{n} phút/ngày":"{n} मिनट/दिन",
 "{n} rương sẵn sàng":"{n} संदूक तैयार",
+"{n}: Mỗi ngày một chút!":"{n}: रोज़ थोड़ा-थोड़ा!",
+"{n}: Thói quen tuyệt vời!":"{n}: बढ़िया आदत!",
 "Ôn nhanh vài từ":"त्वरित दोहराव",
 "Đã giữ chuỗi cho bạn 🧊":"आपकी स्ट्रीक सुरक्षित है 🧊",
 "Đã giữ {n} ngày":"{n} दिन पूरे",

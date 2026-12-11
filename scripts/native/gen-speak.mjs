@@ -4,6 +4,7 @@
  * PLATFORM inputs: replaced by a recorder, and what the platform would deliver (heard text, alternatives, errors, elapsed ms) is part of each case's `input`, so scoring runs as real code on recorded input.
  * Vectors keep DATA (rows, scores, writes, event order), never HTML. Determinism: TZ=UTC, clock = skills.now (2026-01-05T09:00:00Z), floats rounded by rigVectorText, random = recorded sequences.
  * Exports speakVectors() → text of vectors/speak.json, speakPack() → web/data/speak-pack.json, speakStarter() → content-pack/speak-starter.json. Spec: docs/specs/native-m4-vectors.md (P07). */
+import { CHARS } from './chars.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
@@ -27,7 +28,7 @@ const SPK_FILES = ['web/js/speak/data.js'];
 const SPEAK_FILES = ['web/cpack/speak/samples.js', 'web/cpack/speak/more2.js', 'web/cpack/speak/more3.js', 'web/js/speak/more.js'];
 const PRON_FILES = ['web/cpack/pron/sounds.js', 'web/cpack/pron/skills.js'];
 const RP_FILES = ['web/js/roleplay/data-everyday.js', 'web/js/roleplay/data-a.js', 'web/js/roleplay/data-b.js', 'web/cpack/roleplay/data-lot1.js', 'web/cpack/roleplay/data-lot2.js'];
-const sbox = (extra = {}) => { const sb = { console, Math, JSON, t: tt, ...extra }; sb.self = sb; sb.window = sb; sb.globalThis = sb; vm.createContext(sb); return sb; };
+const sbox = (extra = {}) => { const sb = { console, Math, JSON, t: tt, Chars: CHARS, ...extra }; sb.self = sb; sb.window = sb; sb.globalThis = sb; vm.createContext(sb); return sb; };
 const run = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
 let CONTENT = null;
 /** The learning content as the web bundles load it (PRON, ROLEPLAY, SPEAK_*, PronPairs/PronCoach data, ui.js WEAK). The speaking BANK lives inside speaking.js: speakBank() reads it from the page. */
@@ -270,7 +271,7 @@ async function pronPage(arg, o = {}) {
 }
 // Hub = ST2.mount('pron-hub', d) (web/js/pron.js): d.groups[].v 'rows' = hàng chủ đề, còn lại = lưới ô IPA; d.pct = % vòng tiến độ, d.count = nhãn "n/tổng"
 const pronHubOut = hd => ({ ring: Math.round(hd.pct), groups: hd.groups.map(g => { const chart = g.v !== 'rows'; return { title: tk(g.name), desc: tk(g.desc), chart, lessons: g.items.map(x => x.id), done: Object.fromEntries(g.items.filter(x => x.done).map(x => [x.id, chart ? true : x.done])), unvoiced: g.items.filter(x => x.unv).map(x => x.id) }; }) });
-const pronStubs = sb => { sb.Chars = { slot: () => '' }; sb.ST2 = { mount: (v, name, d) => { sb._hub = d; v.innerHTML = `<h1>${d.title}</h1>`; return {}; } }; };
+const pronStubs = sb => { sb.Chars = { ...CHARS, slot: () => '' }; sb.ST2 = { mount: (v, name, d) => { sb._hub = d; v.innerHTML = `<h1>${d.title}</h1>`; return {}; } }; };
 async function pronVectors() {
   const C = content(), out = { hub: [], lesson: [], mouth: [], pairGame: [] };
   // ---- hub ----

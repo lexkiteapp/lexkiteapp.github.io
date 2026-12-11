@@ -190,8 +190,8 @@ ${Object.keys(FRAMES).map(k => `.rf-${k}{background:${FRAMES[k]}}`).join("")}
     await mutate(r => { r.ms = r.ms || {}; Core.MILESTONES.filter(x => x <= m).forEach(x => { if (!r.ms[x]) r.ms[x] = Date.now(); }); });
     const who = teacherFor(m), fz = state.game.freezeAt === m ? `<span class="ret-chip" data-noicon>🧊 +1</span>` : '';
     if (v2On()) { // 🎨 Stitch v2: cùng khung màn Chuỗi trong hộp thoại (không đầu trang cố định); thẻ phụ = chip băng + ô rương + chỗ quảng cáo
-      const d = v2Data({ n: m, milestone: true, say: who === 'ama' ? t('Ama: Mỗi ngày một chút!') : t('Carlos: Thói quen tuyệt vời!') });
-      d.teach = teach2(who); d.teachName = who === 'ama' ? 'Ama' : 'Carlos'; // giáo viên của mốc (xen kẽ Ama/Carlos theo mốc)
+      const d = v2Data({ n: m, milestone: true, say: sayOf(who) });
+      d.teach = teach2(who); d.teachName = Chars.name(who, 1); // giáo viên của mốc (xen kẽ Ama/Carlos theo mốc)
       const o = g.ST2.streak(d), sec = v2Secs(o.main), root = o.root.replace(/\s(min-h-screen|pb-28)(?=\s|$)/g, ''); // hộp thoại: bỏ chiều cao toàn màn + chừa thanh tab của trang
       // KHÔNG gắn st/v2on vào <body>: hộp thoại hiện trên mọi trang – v2on sẽ ẩn đầu trang/thanh tab của trang đang mở; khung .v2 tự đủ CSS
       const box = UI.modal(`<div class="v2s-streak"><div class="${root} p-4 gap-4" data-ret-cel><h2 class="text-2xl font-extrabold text-center lt:text-[#0F3D3E] dk:text-[#E8F1F0]">${esc(t('{n} ngày! 🔥', { n: m }))}</h2>${o.hero}${sec.week}${sec.goals}<div class="flex items-center justify-center gap-3 flex-wrap" data-noicon>${fz}${chestTile()}</div>${o.cta}<div id="retAd"></div></div></div>`);
@@ -202,7 +202,7 @@ ${Object.keys(FRAMES).map(k => `.rf-${k}{background:${FRAMES[k]}}`).join("")}
     }
     const box = UI.modal(`<div class="ret-cel">${teachImg(who, 128, 'cheer')}
       <h2 class="ret-h">${t('{n} ngày! 🔥', { n: m })}</h2>
-      <p class="ret-say">${esc(who === 'ama' ? t('Ama: Mỗi ngày một chút!') : t('Carlos: Thói quen tuyệt vời!'))}</p>
+      <p class="ret-say">${esc(sayOf(who))}</p>
       <div class="ret-row">${fz}${chestTile()}</div>${nextBtn()}<div id="retAd"></div></div>`);
     if (g.Sfx && g.Sfx.streak) g.Sfx.streak(); else if (g.Sfx && g.Sfx.win) g.Sfx.win();
     buzz([30, 40, 70]); if (!reduce() && typeof g.confetti === 'function') g.confetti(120);
@@ -281,6 +281,7 @@ ${Object.keys(FRAMES).map(k => `.rf-${k}{background:${FRAMES[k]}}`).join("")}
     on: 'min-h-[44px] py-2 px-1.5 gap-1 rounded-xl border-2 border-[#2BA39A] flex flex-col items-center justify-center text-center relative active:translate-y-0.5 transition-transform lt:bg-[#E6F4F2] lt:shadow-[0_3px_0_0_#D8CFBC] dk:bg-[#18353A] dk:shadow-[0_3px_0_0_#0E1618]',
   };
 
+  const sayOf = who => (who === 'ama' ? t('{n}: Mỗi ngày một chút!', { n: Chars.name(who, 1) }) : t('{n}: Thói quen tuyệt vời!', { n: Chars.name(who, 1) }));
   const teach2 = who => Chars.slot(who, { pose: 'encourage', size: 's', lazy: true }); // giáo viên: chỉ qua Chars (tư thế encourage ở chuỗi), cùng cỡ ô giáo viên của thẻ đầu
   const v2On = () => !!(g.ST2 && g.ST2.streak && App.ux1On && App.ux1On());
   // @icons spa fitness_center whatshot calendar_today local_fire_department ac_unit eco local_florist check
@@ -315,7 +316,7 @@ ${Object.keys(FRAMES).map(k => `.rf-${k}{background:${FRAMES[k]}}`).join("")}
     const ev = Core.event(k), evGot = ev ? ((r.ev || {})[ev.id] || []).length : 0, who = n % 2 ? 'carlos' : 'ama';
     // Lời động viên theo trạng thái thật – mừng việc đã đến, không dọa mất chuỗi (notifications-ux: không gây áp lực)
     const say = o.say || (!n ? t('Bắt đầu chuỗi hôm nay – một bài nhỏ là đủ.') : doneToday ? t('Hôm nay bạn đã giữ chuỗi. Tuyệt lắm!') : g.ST2.flameState(n) === 'frozen' ? t('Băng đã giữ chuỗi cho bạn. Một bài nhỏ là học tiếp được.') : t('Nhịp đều lắm – một bài nhỏ là giữ được chuỗi.'));
-    return { n, fl: g.ST2.flameState(n, o), unit1: t('ngày liên tiếp'), say, back: '#/home', teachName: who === 'ama' ? 'Ama' : 'Carlos',
+    return { n, fl: g.ST2.flameState(n, o), unit1: t('ngày liên tiếp'), say, back: '#/home', teachName: Chars.name(who, 1),
       teach: Chars.slot(who, { pose: 'encourage', size: 'm', lazy: true }), wk: App.wk5On && App.wk5On() ? (() => { const w = Core.weeks(act, Date.now()); return w.run > 1 || (w.run && !w.ok) ? t('Tuần này {a}/5 ngày', { a: Math.min(w.cur, 5) }) + ' · ' + t('Chuỗi tuần: {n}', { n: w.run }) : w.ok ? t('Tuần này đã đạt mục tiêu 5/7 ngày!') : t('Tuần này {a}/5 ngày', { a: Math.min(w.cur, 5) }); })() : t('Đã học {a}/7 ngày', { a: got }), week,
       dows: L, mon: { title: mTitle, cells, al: t('Lịch {m}: đã giữ chuỗi {n} ngày', { m: mTitle, n: mo.learned }), off: mOff },
       fz: { lab: t('{a}/{b} lượt sẵn sàng', { a: fi.left, b: fi.max }), slots: Array.from({ length: fi.max }, (_, i) => ({ v: i < fi.left ? 'on' : 'off' })) },

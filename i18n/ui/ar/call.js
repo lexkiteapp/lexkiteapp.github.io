@@ -28,6 +28,7 @@
 "Dừng nghe":"إيقاف الاستماع",
 "Gõ câu trả lời":"اكتب إجابتك",
 "Gọi cho Ama & Carlos":"اتصل بـ Ama و Carlos",
+"Gọi cho {a} & {b}":"اتصل بـ {a} و {b}",
 "Gọi hỏi thuê căn hộ":"الاتصال بشأن شقة للإيجار",
 "Gọi ngay":"اتصل الآن",
 "Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"اقتراح إضافي من مدقق القواعد على الجهاز (Harper).",

@@ -1,6 +1,6 @@
 // 🧑‍🏫 Giáo viên ảnh (nhóm tphoto, docs/CHARACTERS.md §Giáo viên ảnh): tài sản WebP + clip idle MP4 + cờ 50/50 + gắn Chars.slot / LessonTeacher + chữ 15 ngôn ngữ + ghi chú "do AI tạo".
 // Chạy trong npm test: node scripts/test/tphoto.mjs (không trình duyệt: vm với DOM tối thiểu).
-import fs from 'node:fs'; import vm from 'node:vm'; import path from 'node:path';
+import fs from 'node:fs'; import vm from 'node:vm'; import path from 'node:path'; import { readBundles } from '../lib/bundles.mjs';
 const errs = [], ok = (c, m) => { if (!c) errs.push(m); };
 const EXPR = ['neutral', 'attentive', 'speak', 'warm', 'radiant', 'think', 'surprise', 'thumbs', 'fist'], PEOPLE = { emma: EXPR, james: EXPR.filter(e => e !== 'thumbs') };
 // 1) tài sản: đủ biểu cảm × 2 khổ, WebP có alpha, khổ nhỏ ≤ 40 KB, khổ lớn ≤ 150 KB, không PNG gốc
@@ -12,9 +12,10 @@ for (const [p, ex] of Object.entries(PEOPLE)) {
     ok(/ALPH|VP8X/.test(b.toString('latin1', 12, 40)), `${f} mất kênh alpha (nền phải trong suốt)`);
     ok(s <= max, `${f} ${s} B > ${max} B`);
   }
-  const have = fs.readdirSync(`web/cpack/teacher/${p}`); ok(have.length === ex.length * 2, `web/cpack/teacher/${p}: tệp lạ/thiếu (${have.length})`);
+  for (const [f, max] of [['avatar-192', 12e3], ['avatar-384', 32e3], ['hero-480', 40e3]]) { const q = `web/cpack/teacher/${p}/${f}.webp`; ok(fs.existsSync(q) && fs.statSync(q).size <= max, `${q} thiếu hoặc > ${max} B (scripts/teach/photo-avatar.sh)`); }
+  const have = fs.readdirSync(`web/cpack/teacher/${p}`); ok(have.length === ex.length * 2 + 3, `web/cpack/teacher/${p}: tệp lạ/thiếu (${have.length})`);
 }
-for (const d of fs.readdirSync('web/cpack/teacher', { withFileTypes: true })) ok(d.isDirectory() ? PEOPLE[d.name] || d.name === 'motion' : d.name === 'photo.js', `web/cpack/teacher/${d.name} lạ`);
+for (const d of fs.readdirSync('web/cpack/teacher', { withFileTypes: true }).filter(x => !x.name.startsWith('.'))) ok(d.isDirectory() ? PEOPLE[d.name] || d.name === 'motion' : /^(photo|live)\.js$/.test(d.name), `web/cpack/teacher/${d.name} lạ`);
 // 1b) clip trạng thái (CI ft-pilot: matte_pro → căn khung ảnh tĩnh cùng biểu cảm → ghép OPAQUE trên nền bài học): idle · attentive · think,
 //     MP4 H.264 không tiếng ≤ 230 KB + poster WebP ≤ 80 KB mỗi người × trạng thái × sáng/tối
 const MST = { emma: ['idle', 'attentive', 'think', 'correct', 'try', 'hello', 'speak', 'surprise', 'thumbs', 'fist'], james: ['idle', 'think', 'correct', 'try', 'hello', 'attentive', 'speak', 'surprise', 'thumbs', 'fist'] }; // lô 2B: correct/try = clip một lần · lô chào: hello (FT009/FT029) · lô 3: speak/surprise/thumbs/fist + James attentive từ FT034 (FT022 không đạt)
@@ -32,10 +33,12 @@ const pngs = []; const walk = d => fs.readdirSync(d, { withFileTypes: true }).fo
 const mk = (cfgv, hash = '#/', store = {}) => {
   const ls = { getItem: k => (k in store ? store[k] : null), setItem: (k, v) => { store[k] = String(v); } };
   if (cfgv) store['lk.cfg'] = JSON.stringify({ v: cfgv });
-  const slot0 = (w, o) => `<span class="tslot"><span class="tslot-fig"><img class="tslot-img" src="teach/${w}/still-${o.pose || 'talk'}.webp" alt="${o.alt || ''}"></span></span>`;
-  const g = { document: { head: { insertAdjacentHTML() {} } }, localStorage: ls, location: { search: '', hash }, navigator: {}, Event: class {}, dispatchEvent() {}, addEventListener() {}, setTimeout: () => 0, clearTimeout() {}, Image: class { set src(v) { this.u = v; } }, matchMedia: () => ({ matches: false }),
-    Chars: { id: w => (w === 'carlos' ? 'carlos' : 'ama'), slot: slot0 }, t: (k, v) => k.replace('{n}', v && v.n), App: {} };
-  g.self = g; vm.createContext(g); vm.runInContext(fs.readFileSync('web/cpack/teacher/photo.js', 'utf8'), g); return { g, store };
+  const g = {
+    document: { head: { insertAdjacentHTML() {}, appendChild() {} }, createElement: () => ({}), querySelector: () => null },
+    localStorage: ls, location: { search: '', hash },
+    navigator: {}, Event: class {}, dispatchEvent() {}, addEventListener() {}, setTimeout: () => 0, clearTimeout() {}, Image: class { set src(v) { this.u = v; } }, matchMedia: () => ({ matches: false }),
+    t: (k, v) => k.replace('{n}', v && v.n), App: {} };
+  g.self = g; vm.createContext(g); g.window = g; for (const f of ['js/characters.js', 'js/teacher-slot.js', 'cpack/teacher/photo.js', 'cpack/teacher/live.js']) vm.runInContext(fs.readFileSync('web/' + f, 'utf8'), g); return { g, store };
 };
 {
   const a = mk({ tphoto: '1' }).g; ok(a.TPhoto.on(), "cfg tphoto='1' phải bật");
@@ -46,27 +49,36 @@ const mk = (cfgv, hash = '#/', store = {}) => {
   ok(mk({ tphoto_pct: 10 }, '#/', { 'lk.tphotob': '5' }).g.TPhoto.arm() === 'on' && mk({ tphoto_pct: 10 }, '#/', { 'lk.tphotob': '55' }).g.TPhoto.arm() === 'off' && mk({ tphoto_pct: 10 }, '#/', { 'lk.tphotob': '30' }).g.TPhoto.arm() === '', 'tphoto_pct=10 → [0,10) on, [50,60) đối chứng');
   ok(mk({ tphoto: '1' }).g.TPhoto.arm() === '', "cfg '1' = bật cho mọi người, không đo nhóm");
   { const w = mk({ tphoto: '1' }).g; w.navigator.webdriver = true; ok(!w.TPhoto.on() && w.TPhoto.arm() === '', 'trình duyệt tự động không vào nhóm'); }
-  // Chars.slot: không tp → nguyên 2D; tp → ảnh thật, có alt (cỡ l) hoặc để trang trí (xs); Emma mặc định, James đổi chỗ
-  const s2 = a.Chars.slot('ama', { pose: 'happy', size: 'm' }), s1 = a.Chars.slot('ama', { pose: 'happy', size: 'm', tp: 1 });
-  ok(/teach\/ama\/still-happy/.test(s2) && !/cpack\/teacher/.test(s2), 'không xin tp → vẫn 2D');
-  ok(/cpack\/teacher\/emma\/warm-320\.webp/.test(s1) && /warm-640\.webp 2x/.test(s1) && /Emma Carter/.test(s1), 'tp:1 → Emma warm 320/640 + alt');
+  // MẶC ĐỊNH = ảnh: mọi hàm Chars.* trả ảnh/clip đều là Emma/James, nơi gọi không phải xin; tắt khẩn → nguyên 2D
+  const s1 = a.Chars.slot('ama', { pose: 'happy', size: 'xl' }), sm = a.Chars.slot('ama', { pose: 'happy', size: 's', idle: true });
+  ok(/cpack\/teacher\/emma\/warm-320\.webp/.test(s1) && /warm-640\.webp 2x/.test(s1) && /Emma Carter/.test(s1), 'slot mặc định → Emma warm 320/640 + alt');
+  ok(/emma\/warm-320/.test(sm) && !/640\.webp/.test(sm) && !/data-clip|data-webm/.test(sm), 'slot nhỏ: chỉ tải bản 320, không gắn clip 2D');
   ok(/data-fb="teach\/ama\/still-happy\.webp"/.test(s1), 'ảnh lỗi → dự phòng 2D');
-  ok(/cpack\/teacher\/james\/neutral/.test(a.Chars.slot('carlos', { pose: 'hold_card', size: 'xs', tp: 1 })) && /alt=""/.test(a.Chars.slot('ama', { size: 'xs', tp: 1 })), 'carlos → James; cỡ xs trang trí alt rỗng');
-  a.TPhoto.setWho('james'); ok(a.TPhoto.person('ama') === 'james' && a.TPhoto.person('carlos') === 'emma', 'chọn James → ama = James, carlos = Emma');
-  ok(/james\/fist-320/.test(a.Chars.slot('ama', { pose: 'clap', size: 'l', tp: 1 })), 'James không có ngón cái → nắm tay');
-  const off1 = mk({ tphoto: '0' }).g; ok(/teach\/ama/.test(off1.Chars.slot('ama', { pose: 'happy', size: 'm', tp: 1 })), 'tắt khẩn → 2D dù tp:1');
-  // LessonTeacher: bọc dù nạp trước hay sau gói; ngoài #lsn giữ 2D
-  const g3 = mk({ tphoto: '1' }).g; let used = '';
-  g3.LessonTeacher = { mount: () => { used = '2d'; return {}; }, VOICE: { ama: 'af_heart', carlos: 'am_michael' } };
-  g3.LessonTeacher.mount({ closest: () => null }, 'ama'); ok(used === '2d', 'mount ngoài #lsn phải là 2D (Call giữ 2D)');
-  ok(typeof g3.LessonTeacher.mount.__tph !== 'undefined', 'LessonTeacher gán sau gói vẫn được bọc');
+  const dead = /teach\/(ama|carlos)\//, C = a.Chars;
+  for (const w of ['ama', 'carlos']) for (const p of [...C.poses, ...C.stills(w)]) for (const [n, h] of [['slot', C.slot(w, { pose: p, size: 'm' })], ['slot clip', C.slot(w, { pose: p, size: 'l', clip: true, loop: true })], ['img', C.img(w, { pose: p, size: 64 })], ['still', C.still(w, p)]]) {
+    const u = /cpack\/teacher\/[\w/-]+\.webp/.exec(h); ok(u && fs.existsSync('web/' + u[0]) && !dead.test(h.replace(/ data-fb="[^"]*"/, '')), `Chars.${n}(${w}, ${p}) còn 2D hoặc thiếu tệp: ${h.slice(0, 160)}`);
+  }
+  for (const w of ['ama', 'carlos']) for (const [n, h] of [['poster', C.poster(w)], ['avatar', C.avatar(w)], ['img avatar', C.img(w)], ['img poster', C.img(w, { kind: 'poster', size: 384 })]]) ok(new RegExp(w === 'ama' ? 'teacher/emma/' : 'teacher/james/').test(h) && !dead.test(h.replace(/ data-fb="[^"]*"/, '')), `Chars.${n}(${w}) còn 2D`);
+  ok(C.clip('ama', 'talk') === '' && C.name('ama') === 'Emma' && C.name('carlos') === 'James', 'không clip 2D; tên Emma/James');
+  ok(/cpack\/teacher\/james\/neutral/.test(C.slot('carlos', { pose: 'hold_card', size: 'xs' })) && /alt=""/.test(C.slot('ama', { size: 'xs' })), 'carlos → James; cỡ xs trang trí alt rỗng');
+  vm.runInContext(fs.readFileSync('web/js/characters.js', 'utf8'), a); ok(/emma/.test(a.Chars.img('ama')) && /emma/.test(a.Chars.slot('ama', {})), "gói 'pas' nạp lại characters.js → vẫn là ảnh");
+  a.TPhoto.setWho('james'); ok(a.TPhoto.person('ama') === 'james' && a.TPhoto.person('carlos') === 'emma' && C.name('ama', 1) === 'James' && C.name('ama') === 'Emma' && /emma/.test(C.img('ama')), 'chọn James → giáo viên dẫn đổi; vai cố định (Call, thẻ nói) giữ Emma = ama');
+  ok(/james\/fist-320/.test(C.slot('ama', { pose: 'clap', size: 'l' })), 'James không có ngón cái → nắm tay');
+  { const o = mk({ tphoto: '0' }).g.Chars; ok(/src="teach\/ama\/still-happy/.test(o.slot('ama', { pose: 'happy', size: 'm' })) && /data-clip="teach\/ama/.test(o.slot('ama', { idle: true })) && o.poster('ama') === 'teach/ama/poster.webp' && o.name('carlos') === 'Carlos' && o.clip('ama', 'talk') === 'teach/ama/talk.mp4', 'tắt khẩn → nguyên bộ 2D (ảnh, clip, tên)'); }
+  // LessonTeacher: bọc dù nạp trước hay sau gói; bài học lẫn Call = ảnh; tắt cờ → 2D
+  for (const [v, want] of [['1', 'photo'], ['0', '2d']]) {
+    const g3 = mk({ tphoto: v }).g; let used = 'photo', prep = 0; const el = { closest: () => null, classList: { add() { throw new Error('photo'); } } };
+    g3.LessonTeacher = { mount: () => { used = '2d'; return {}; }, prep: () => { prep++; }, VOICE: { ama: 'af_heart', carlos: 'am_michael' } };
+    try { g3.LessonTeacher.mount(el, 'ama'); } catch (e) { if (e.message !== 'photo') errs.push('mount: ' + e.message); }
+    ok(used === want, `tphoto=${v}: giáo viên ở Call phải là ${want}, đang ${used}`); g3.LessonTeacher.prep(true); ok(prep === (v === '0' ? 1 : 0), 'ảnh bật → không nạp trước mặt vẽ 2D');
+  }
   // clip idle: chỉ khi được phép (tắt khẩn cfg tmotion='0', tiết kiệm dữ liệu/2g, giảm chuyển động, trình duyệt tự động → ảnh tĩnh); lk.tmotion ép
   ok(mk({ tphoto: '1' }).g.TPhoto.motion('emma'), 'clip idle bật mặc định khi trong nhóm');
   ok(!mk({ tphoto: '1', tmotion: '0' }).g.TPhoto.motion('emma'), "cfg tmotion='0' phải TẮT khẩn clip");
   { const w = mk({ tphoto: '1' }).g; w.navigator.connection = { saveData: true }; ok(!w.TPhoto.motion('emma'), 'tiết kiệm dữ liệu → ảnh tĩnh'); w.navigator.connection = { effectiveType: 'slow-2g' }; ok(!w.TPhoto.motion('james'), '2g → ảnh tĩnh'); }
   { const w = mk({ tphoto: '1' }).g; w.matchMedia = q => ({ matches: /reduce/.test(q) }); ok(!w.TPhoto.motion('emma'), 'giảm chuyển động → ảnh tĩnh'); }
   { const w = mk({ tphoto: '1' }, '#/', { 'lk.tmotion': '1' }).g; w.navigator.webdriver = true; ok(w.TPhoto.motion('emma'), 'lk.tmotion=1 ép bật (ảnh chụp CI)'); ok(!mk({ tphoto: '1' }, '#/', { 'lk.tmotion': '0' }).g.TPhoto.motion('emma'), 'lk.tmotion=0 ép tắt'); }
-  { const src = fs.readFileSync('web/cpack/teacher/photo.js', 'utf8'); ok(/IntersectionObserver/.test(src) && /visibilitychange/.test(src) && /live = v = /.test(src) && /removeAttribute\('src'\)/.test(src), 'clip: nạp khi thấy, dừng khi ẩn tab, 1 decoder/trang, giải phóng khi rời');
+  { const src = fs.readFileSync('web/cpack/teacher/live.js', 'utf8'); ok(/IntersectionObserver/.test(src) && /visibilitychange/.test(src) && /live = v = /.test(src) && /removeAttribute\('src'\)/.test(src), 'clip: nạp khi thấy, dừng khi ẩn tab, 1 decoder/trang, giải phóng khi rời');
     { const m = /const MOT = (\{[\s\S]*?\n  \});/.exec(src), MOTv = m ? new Function(`return ${m[1]}`)() : {};
       for (const p of Object.keys(MST)) ok(MOTv[p] && JSON.stringify([...new Set(Object.values(MOTv[p]))].sort()) === JSON.stringify([...MST[p]].sort()), `MOT.${p} ↔ tệp clip (${MST[p].join('/')}) lệch`);
       ok(MOTv.emma && MOTv.emma.neutral === 'idle' && MOTv.emma.warm === 'correct' && MOTv.emma.radiant === 'try' && MOTv.james.attentive === 'attentive' && MOTv.james.fist === 'fist', 'MOT: biểu cảm → clip đúng tên');
@@ -75,7 +87,7 @@ const mk = (cfgv, hash = '#/', store = {}) => {
     ok(/^\s*rig\.appendChild\(v\); fit\(\); src\(\);/m.test(src) && !/\/\/[^\n]*rig\.appendChild/.test(src), '<video> thật sự được gắn vào khung (không lọt vào chú thích)');
     { const dl = (/^\s*const draw = [^\n]*/m.exec(src) || [''])[0]; ok(/if \(n === cur\) return;[^\n]*rig\.dataset\.pose = n; \};$/.test(dl) && !/\/\/|\/\*/.test(dl), 'draw(): một dòng trọn vẹn, không có chú thích nuốt mất phần sau'); }
     ok(/const ONCE = \{ correct: 1, try: 1, hello: 1, surprise: 1, thumbs: 1, fist: 1 \}, LATE = 700, HI_GAP = 6e5;/.test(src) && /v\.loop = !ONCE\[st\]/.test(src) && /addEventListener\('ended', \(\) => \{ if \(!ONCE\[st\]\) return; fin = true;/.test(src) && /if \(fin\) return;/.test(src) && /if \(ONCE\[st\] && !go1\) \{ late = true; show\(\);/.test(src) && /want && !late &&/.test(src), 'clip một lần (đúng/thử lại): không lặp, hết clip giữ khung cuối, không phát lại khi đổi tab; chưa phát được sau 0,7 s → ảnh tĩnh');
-    ok(/let hi = !kind && !!MOT\[p\] && Date\.now\(\) - hiAt > HI_GAP;/.test(src) && /if \(st === 'hello' && done\) done\(\);[^\n]*\}\);/.test(src) && /late = true; show\(\); if \(st === 'hello' && done\) done\(\);/.test(src) && /stateVid\(el, rig, p, im, \(\) => \{ hi = false; draw\(\); \}\)/.test(src) && /if \(hi && !\/\^\(neutral\|speak\|attentive\)\$\/\.test\(n\)\) hi = false; if \(mv\) mv\.want\(hi \? 'hello' : MOT\[p\] && MOT\[p\]\[e\] \? e : n\);/.test(src), 'clip chào: một lần khi vào bài (không ở mốc/kết bài), ≤ 1 lần/10 phút; hết clip/trễ 0,7 s/phản hồi đúng-sai → về trạng thái thường'); }
+    ok(/let hi = less && !kind && !!MOT\[p\] && Date\.now\(\) - hiAt > HI_GAP;/.test(src) && /if \(st === 'hello' && done\) done\(\);[^\n]*\}\);/.test(src) && /late = true; show\(\); if \(st === 'hello' && done\) done\(\);/.test(src) && /stateVid\(el, rig, p, im, \(\) => \{ hi = false; draw\(\); \}\)/.test(src) && /if \(hi && !\/\^\(neutral\|speak\|attentive\)\$\/\.test\(n\)\) hi = false; if \(mv\) mv\.want\(hi \? 'hello' : MOT\[p\] && MOT\[p\]\[e\] \? e : n\);/.test(src), 'clip chào: một lần khi vào bài (không ở mốc/kết bài), ≤ 1 lần/10 phút; hết clip/trễ 0,7 s/phản hồi đúng-sai → về trạng thái thường'); }
 }
 // 3) chữ 15 ngôn ngữ (en + 13 gói nguồn) + credits + bundle + d0
 const KEYS = ['{n}, giáo viên tiếng Anh (hình minh họa do AI tạo)', 'Giáo viên trong bài học', 'Hình minh họa do AI tạo, không phải người thật.', 'Nghe {n} đọc', 'Dừng {n} đọc'];
@@ -86,9 +98,20 @@ for (const l of ['en', ...fs.readFileSync('scripts/i18n-langs.txt', 'utf8').spli
 }
 for (const l of fs.readFileSync('scripts/i18n-langs.txt', 'utf8').split('\n').filter(x => /^[a-z]{2}$/.test(x.trim()))) ok(/id="teachers"/.test(fs.readFileSync(`web/${l}/credits.html`, 'utf8')), `web/${l}/credits.html thiếu mục giáo viên (AI tạo)`);
 ok(/id="teachers"/.test(fs.readFileSync('web/en/credits.html', 'utf8')) && /AI-generated/.test(fs.readFileSync('web/en/credits.html', 'utf8')), 'credits en phải nói rõ AI tạo, không phải người thật');
-const B = fs.readFileSync('web/js/bundles.js', 'utf8');
-for (const n of ['u1home', 'lesson', 'espr', 'dayv2', 'settings', 'd0']) ok(new RegExp(`\\n\\s+${n}: \\['js/i18n/en/tphoto\\.js', 'cpack/teacher/photo\\.js'`).test(B), `bundle ${n} thiếu photo.js đứng đầu`);
+// 4) CHẶN DÙNG LẠI 2D: mọi gói có tệp hiện giáo viên phải nạp photo.js TRƯỚC; không đường dẫn / tên 2D viết tay trong mã giao diện và trang tĩnh
+const BN = readBundles(), PH = 'cpack/teacher/photo.js', LV = 'cpack/teacher/live.js', USE = /\bChars\.(slot|img|still|poster|avatar|clip|idle|head|name)\(|\bt(Still|Face|Img|Clip)\(|\bTPhoto\b/, bare = s => s.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|\s)\/\/ .*$/gm, '');
+const jsOf = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? (/^(i18n|teacher|audio)$/.test(e.name) ? [] : jsOf(path.join(d, e.name))) : e.name.endsWith('.js') ? [path.join(d, e.name)] : []);
+const RAW2D = new Set(['js/characters.js', 'js/teacher-slot.js', 'js/teacher-live.js', 'js/teacher-rig.js', 'js/lesson/teacher.js', 'js/teacher-bubble.js']); // bộ 2D dự phòng (chỉ chạy khi tphoto='0')
+for (const f of [...jsOf('web/js'), ...jsOf('web/cpack')]) {
+  const r = path.relative('web', f).split(path.sep).join('/'), s = bare(fs.readFileSync(f, 'utf8')); if (RAW2D.has(r)) continue;
+  if (USE.test(s)) for (const [k, v] of Object.entries(BN)) if (v.includes(r) && !(k === 'ux1' && BN.u1home.includes(PH))) ok(v.includes(PH) && v.indexOf(PH) < v.indexOf(r), `gói '${k}' có ${r} hiện giáo viên mà chưa nạp photo.js trước → sẽ hiện Ama/Carlos 2D: thêm '${k}' vào TEACH (web/js/bundles.js)`);
+  if (/LessonTeacher\.mount/.test(s)) for (const [k, v] of Object.entries(BN)) if (v.includes(r)) ok(v.includes(LV), `gói '${k}' dựng LessonTeacher mà thiếu live.js → giáo viên 2D`);
+  ok(!/teach\/(ama|carlos)\b|['"`]teach\/['"`]/.test(s), `${r}: đường dẫn giáo viên 2D viết tay – dùng Chars.*`);
+  ok(!/(['"`>])(Cô |Ms )?(Ama|Carlos)(['"`<]|:)/.test(s) || /^cpack\/(stories|lesson|toefl|toeic|call|es|fr|grammar|readtest|listen)\//.test(r), `${r}: tên Ama/Carlos viết cứng trên giao diện – dùng Chars.name(vai, 1)`);
+}
+for (const f of [...fs.readdirSync('scripts').filter(x => /^build-.*\.mjs$/.test(x) && !/social|stitch/.test(x)).map(x => 'scripts/' + x), ...['samples-ui', 'samples-visual', 'st-web', 'site-layout'].map(x => `scripts/lib/${x}.mjs`)]) ok(!/\/teach\/(\$|ama|carlos)/.test(bare(fs.readFileSync(f, 'utf8'))), `${f}: bộ dựng trang ghi thẳng ảnh 2D – dùng teacher()/teacherAvatar() của scripts/lib/st-web.mjs`);
+for (const d of ['web', ...fs.readdirSync('web').filter(x => /^[a-z]{2}$/.test(x)).map(x => 'web/' + x), ...fs.readdirSync('web/go').map(x => 'web/go/' + x)]) { const f = d + '/index.html'; if (fs.existsSync(f)) ok(!/teach\/(ama|carlos)\//.test(fs.readFileSync(f, 'utf8')), `${f}: trang tĩnh còn giáo viên 2D (chạy lại build-landing.mjs / build-go.mjs)`); }
 ok(/tphoto/.test(fs.readFileSync('web/js/d0.js', 'utf8')), 'd0.js flags() phải có tphoto (đo D1/D7 theo nhóm)');
 ok(/\btphoto\b/.test(fs.readFileSync('scripts/build-i18n.sh', 'utf8')), 'build-i18n.sh LAZY thiếu tphoto');
 if (errs.length) { console.error('✗ tphoto:\n  - ' + errs.join('\n  - ')); process.exit(1); }
-console.log('✓ tphoto: 17 ảnh × 2 khổ + clip idle/attentive/think 2 người × sáng/tối, cờ 50/50 + tắt khẩn, slot/mount, 15 ngôn ngữ, credits AI');
+console.log('✓ tphoto: 17 ảnh × 2 khổ + clip idle/attentive/think 2 người × sáng/tối, cờ 50/50 + tắt khẩn, mọi Chars.* + LessonTeacher mặc định là ảnh, không gói/trang nào còn 2D, 15 ngôn ngữ, credits AI');

@@ -73,7 +73,6 @@
 "Nhóm bộ từ":"सेट समूह",
 "Nhập bộ thẻ Anki":"Anki डेक इम्पोर्ट करें",
 "Nhập bộ thẻ Anki (.apkg) của bạn thành bộ từ để học và ôn.":"अपना Anki डेक (.apkg) सेट के रूप में इम्पोर्ट करें और सीखें व दोहराएँ।",
-"Nhập vai với Carlos":"Carlos के साथ रोल-प्ले",
 "Nhớ lâu":"स्थायी स्मृति",
 "Nên luyện tiếp":"अगला अभ्यास",
 "Nên ôn ngay":"अभी अनुशंसित",

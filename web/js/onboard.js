@@ -62,7 +62,7 @@
     // Ama phản hồi theo bước + lựa chọn vừa chạm (pick.said = bước vừa có lựa chọn mới)
     const kitLine = () => {
       const k = STEPS[pick.step], fresh = pick.said === k;
-      const hello = ['happy', t('Chào bạn, mình là Ama! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.')];
+      const hello = ['happy', t('Chào bạn, mình là {n}! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.', { n: g.Chars ? Chars.name('ama', 1) : 'Lexkite' })];
       if (k === 'lang') return hello;
       if (k === 'goal') return fresh ? ['cheer', t('Tuyệt! Mình sẽ chọn bài hợp với mục tiêu {name}.', { name: trName() })] : hello;
       if (k === 'level') return !fresh ? (state.settings.placement && lvName() ? ['happy', t('Theo bài kiểm tra, bạn bắt đầu từ {lv}. Muốn đổi thì chọn lại nhé.', { lv: lvName() })] : ['think', t('Chưa chắc trình độ? Làm bài kiểm tra 5 phút để mình xếp đúng chặng.')])
@@ -83,7 +83,7 @@
       const n = pick.step, S = g.ST2, K = TK(), meta = n === 0 ? `<div class="onb-meta px-5 max-w-xl mx-auto w-full">${canAcct() ? `<button type="button" class="onb-acct" id="setupIn">${t('Đã có tài khoản?')} <b>${t('Đăng nhập')}</b></button>` : '<span></span>'}${App.langPicker ? App.langPicker() : ''}</div>` : '';
       const m = mainEnd(), pl = n >= m, a = pl ? n - m + 1 : n + 1, L = pl ? STEPS.length - m : m; // thanh tiến độ theo đoạn: luồng đầu (… → trình độ) · chỉnh kế hoạch (mục tiêu → cường độ → tóm tắt)
       const d = { step: a, steps: L, stepTxt: `${a} / ${L}`, pct: Math.round(a / L * 100), progAria: t('Tiến độ'), meta, say, foot: t('Miễn phí · Dữ liệu học thuộc về bạn'),
-        kicker: g.Chars ? Chars.name('ama') : '', teacher: g.Chars ? Chars.slot('ama', { pose: pick.said === k ? 'cheer' : 'point', size: k === 'target' ? 'xs' : k === 'goal' ? 'm' : 'l' }) : '' };
+        kicker: g.Chars ? Chars.name('ama', 1) : '', teacher: g.Chars ? Chars.slot('ama', { pose: pick.said === k ? 'cheer' : 'point', size: k === 'target' ? 'xs' : k === 'goal' ? 'm' : 'l' }) : '' };
       const tr = K && K.TR[pick.track], P = paces().find(x => x[0] === pick.pace) || paces()[1];
       if (k === 'lang') { const SUB = { en: t('IELTS, TOEIC và giao tiếp hằng ngày'), pt: t('Tiếng Bồ Đào Nha Brazil'), es: t('Tiếng TBN Mỹ Latinh · DELE/SIELE A1–C2') }, cur = pick.tl || Target.cur();
         Object.assign(d, { foot: t('Chọn 1 ngôn ngữ – đổi được bất cứ lúc nào ở Cài đặt.'), langs: Target.avail().map(id => ({ id, on: id === cur, flag: Target.table(id).em, name: Target.table(id).name, badge: id === 'en' ? t('Phổ biến') : t('Beta'), sub: SUB[id] || '' })) }); }
