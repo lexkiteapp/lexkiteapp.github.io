@@ -316,7 +316,7 @@ html[data-has-grade] { scroll-padding-bottom: 6.5rem; }
 .option:focus { outline: none; } .option:focus-visible { outline: 3px solid color-mix(in srgb, var(--primary) 70%, transparent); outline-offset: 2px; }
 @media (hover: hover) and (pointer: fine) { .option:hover { border-color: var(--primary); } }
 .option.picked { border-color: var(--primary); background: var(--primary-soft); }
-@media (hover: none), (pointer: coarse) { .kbd-hint, .options .kbd { display: none; } }
+@media (hover: none), (pointer: coarse) { .kbd-hint, .options .kbd, .btn .kbd { display: none; } }
 .option:active { transform: translateY(2px); border-bottom-width: 2.5px; box-shadow: 0 1px 0 color-mix(in srgb, var(--line) 75%, #000); }
 .option.right { border-color: var(--good); background: var(--good-soft); box-shadow: 0 3px 0 color-mix(in srgb, var(--good) 70%, #000); animation: popBounce .32s cubic-bezier(.34, 1.56, .64, 1); }
 .option.wrong { border-color: var(--again); background: var(--again-soft); box-shadow: 0 3px 0 color-mix(in srgb, var(--again) 70%, #000); animation: shakeWrong .35s ease-in-out; }

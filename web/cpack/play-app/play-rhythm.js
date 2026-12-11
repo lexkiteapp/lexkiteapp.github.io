@@ -140,7 +140,7 @@
       if (b) { b.classList.add('hit'); setTimeout(() => b.classList.remove('hit'), 90); }
       if (muted) { if (g.Sfx && g.Sfx.haptic) g.Sfx.haptic(ok ? 'correct' : 'wrong'); } else (ok ? g.Sfx.correct : g.Sfx.wrong)(); // âm + rung của Sfx, KHÔNG qua Sfx.answer (nó ghi aria-live từng chạm, đếm chuỗi chung và tải gói lười giữa vòng)
       if (s) { const ch = view.querySelectorAll('#rhW .rh-w')[s.k]; if (ch) { const r = ok ? (Math.abs(s.d) <= PERFECT ? 'perfect' : 'good') : 'wrong'; ch.classList.remove('perfect', 'good', 'wrong'); ch.classList.add(r); const m = ch.querySelector('[data-m]'); if (m) m.textContent = MARK[r]; } } // thấy ngay từ nào vừa chạm (chữ ✓✓/✓/! chứ không chỉ màu)
-      const cue = $('#rhQ'); if (cue) cue.textContent = ok ? (Math.abs(s.d) <= PERFECT ? t('Chuẩn!') : t('Tốt')) : s ? t('Từ này yếu – để im') : t('Lệch nhịp');
+      const cue = $('#rhQ'); if (cue) cue.textContent = (s ? S.plan[s.k].w + ' · ' : '') /* nêu rõ từ vừa chạm: ô đỏ cạnh "Chuẩn!" của từ khác không gây hiểu nhầm */ + (ok ? (Math.abs(s.d) <= PERFECT ? t('Chuẩn!') : t('Tốt')) : s ? t('Từ này yếu – để im') : t('Lệch nhịp'));
     }
     async function grade(x, res) {
       const gr = srsGrade(res, x.k), k = key(x.word), c = k && state.cards[k];

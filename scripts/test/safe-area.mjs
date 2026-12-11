@@ -1,9 +1,11 @@
 // Cổng vùng an toàn app iPhone/Android: giả lập tai thỏ + thanh home thật (CDP Emulation.setSafeAreaInsetsOverride → env(safe-area-inset-*))
 // và lớp html.native của app. Đỏ khi: chữ/nút nằm trong vùng thanh trạng thái (đầu trang và sau khi cuộn), nút cố định nằm trong vùng home, tràn ngang.
 // Cảnh báo (không đỏ): nút bị cắt ngang mép, khoảng trống lớn phía trên nút thoát. Chạy trên CI (safe-area.yml). Dùng: node scripts/test/safe-area.mjs <base> <out>
-import { chromium } from 'playwright';
+import { createRequire } from 'node:module';
 import fs from 'node:fs';
 import { noProd } from './lib/no-prod.mjs';
+// playwright ghim bằng lockfile riêng (scripts/ci/safe-area) – cần bản ≥ 1.55 cho giả lập safe-area
+const { chromium } = createRequire(new URL('../ci/safe-area/package.json', import.meta.url))('playwright');
 
 const BASE = (process.argv[2] || 'http://localhost:8080').replace(/\/$/, ''), OUT = process.argv[3] || 'safearea-out';
 fs.mkdirSync(`${OUT}/shots`, { recursive: true });
