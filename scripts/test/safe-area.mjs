@@ -56,6 +56,8 @@ for (const vp of VPS) for (const scheme of vp.schemes) {
   await noProd(ctx);
   await ctx.addInitScript(os => {
     try { localStorage.setItem('lk.es', '1'); } catch (e) { /* riêng tư */ }
+    // Chromium headless sập renderer khi SpeechRecognition.available({processLocally}) hỏi dịch vụ nhận dạng trên máy (màn #/call) – iPhone thật không có đường này
+    try { if (window.SpeechRecognition && SpeechRecognition.available) SpeechRecognition.available = async () => 'unavailable'; } catch (e) { /* bỏ qua */ }
     if (/[?&]sanative=0/.test(location.search)) return; // lần thử chẩn đoán: bỏ lớp native
     const on = () => document.documentElement.classList.add('native', 'native-' + os);
     if (document.documentElement) on(); document.addEventListener('DOMContentLoaded', on);
