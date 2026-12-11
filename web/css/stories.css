@@ -34,7 +34,7 @@ button.chip.st-lvb[aria-checked="true"], button.chip.st-lvb[aria-checked="true"]
 .st-player { position: sticky; bottom: 4.2rem; margin: var(--sp-4) 0; padding: var(--sp-3) var(--sp-4); z-index: 3; }
 .st-play { min-height: 44px; min-width: 110px; }
 .st-rate { display: flex; gap: var(--sp-1); }
-.st-rb { min-height: 44px; min-width: 52px; justify-content: center; border: 1px solid var(--line); cursor: pointer; }
+.st-rb { min-height: 44px; min-width: 52px; border: 1px solid var(--line); cursor: pointer; }
 .st-rb[aria-checked="true"] { background: var(--primary); color: var(--on-done, #fff); border-color: var(--primary); }
 .st-foot { display: flex; justify-content: center; margin: var(--sp-4) 0; }
 .st-foot .btn { min-height: 48px; width: 100%; }

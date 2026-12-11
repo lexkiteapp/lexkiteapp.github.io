@@ -86,4 +86,4 @@ jobs:
       - name: Lưu chỉ mục vào repo
         run: |
           rm -f ~/.ssh/m2
-          bash scripts/ci/push-main.sh "Truyện & podcast: audio Kokoro + mốc câu (còn ${{ needs.plan.outputs.left }} chương trước lượt này)" scripts/stories/audio-state.json web/cpack/stories/lib.js web/cpack/stories/city*.js
+          bash scripts/ci/push-main.sh "Truyện & podcast: audio Kokoro + mốc câu (còn ${{ needs.plan.outputs.left }} chương trước lượt này)" scripts/stories/audio-state.json web/cpack/stories/lib.js web/cpack/stories/city.js
