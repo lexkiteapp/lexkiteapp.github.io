@@ -10,6 +10,7 @@ PUBLIC_KEYS.push('vd_kill');
 PUBLIC_KEYS.push('city', 'city_pct', 'city_kill'); // 🏙️ truyện tranh LexKite City (docs/specs/lexkite-city.md): bật/phần trăm/công tắc khẩn – trống = TẮT
 PUBLIC_KEYS.push('ses', 'ses_pct', 'ses_kill'); // 🕔 Phiên 5 phút (docs/specs/session-5min.md): bật/phần trăm/công tắc khẩn
 PUBLIC_KEYS.push('lv2_kill'); // 🧩 '1' = công tắc khẩn màn học Stitch lô A2 (#/usage · #/letters · #/path · #/tracks → bản cũ; window.LK_LV2 ở web/js/bundles.js)
+PUBLIC_KEYS.push('sw_kill', 'wi_kill'); // '1' = công tắc khẩn Nói/viết câu (web/cpack/speakwrite/sw.js) · Giới thiệu từ (web/cpack/wordintro/wi.js). Gác mọi *_kill: scripts/test/kill-keys.mjs
 PUBLIC_KEYS.push('meta_pixel'); // mã Meta Pixel web (công khai vốn có trong mã trang); trống = không nạp pixel, không gửi CAPI (docs/META-WEB.md)
 export const TTL = 300;
 const KEY = 'https://cache.lexkite.internal/config/v1';
