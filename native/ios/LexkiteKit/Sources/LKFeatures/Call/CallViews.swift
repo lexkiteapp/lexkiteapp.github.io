@@ -59,7 +59,7 @@ struct CallListView: View {
     @Environment(\.l10n) private var t
     @Environment(\.colorScheme) private var scheme
     var body: some View {
-        StudyPage(title: t(.callUiGoiChoAmaCarlos), onBack: onClose) {
+        StudyPage(title: t(.callUiGoiChoAB, ["a": TeacherPhoto.name("ama"), "b": TeacherPhoto.name("carlos")]), onBack: onClose) {
             SkillCard {
                 Text(verbatim: t(.callUiCuocGoiVideoLuyen)).studyText(LKType.bodyMd, LKColor.onSurfaceVariant).fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: .infinity, alignment: .leading)
