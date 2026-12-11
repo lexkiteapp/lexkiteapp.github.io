@@ -335,7 +335,7 @@ x More and more people are working from home.
 > comparison-special
 @s depending-on
 f Depending on + noun, S + V
-k depend, depends, depending
+k depend
 + That depends. / It depends. | câu đáp tự nhiên khi chưa chắc chắn | natural standalone response when conditions are uncertain | A: Will you come? B: It [depends|depend].
 + Depending on + noun… | mở câu: tùy theo… | sentence starter: depending on … | [Depending on|Depend on] traffic, we may arrive early.
 # Dạng V-ing *depending on* dùng như giới từ ghép, có dấu phẩy sau cụm. | *Depending on* works as a compound preposition; follow it with a comma.

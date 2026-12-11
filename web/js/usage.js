@@ -102,7 +102,7 @@
 .us-tiles{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}.us-tiles>div{border:1px solid var(--line);border-radius:12px;padding:.6rem .7rem;background:var(--bg)}.us-tiles b{display:block;font-size:13px;color:var(--heading)}.us-tiles small{display:block;margin-top:.15rem;font-size:11px;color:var(--muted)}.us-exn{margin:.6rem 0 0;font-size:12px;font-style:italic;color:var(--muted)}
 .us-sti{border:1px solid var(--line);border-radius:12px;padding:.65rem .75rem;margin-top:.5rem;background:var(--bg)}.us-sti b{font-size:13.5px;color:var(--heading)}.us-sti p{margin:.2rem 0 0;font-size:12px;color:var(--muted)}.us-sti em{display:block;margin-top:.15rem;font-size:12px;color:var(--muted)}
 .us-pr{border:1px solid var(--line);border-radius:12px;padding:.65rem .75rem;margin-top:.5rem;background:var(--bg)}.us-pr b{font-size:13.5px;color:var(--heading)}.us-pr p{margin:.3rem 0 0;font-size:13px;line-height:1.45;color:var(--muted)}
-.us-dash{border-style:dashed}.us-ipa{font-size:.45em;font-weight:600;color:var(--muted);margin-inline-start:.3rem;letter-spacing:0}
+.us-wr{display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap}.us-pat .us-pm{font-weight:500;color:var(--muted);font-size:12px;margin-top:.1rem}.us-dash{border-style:dashed}.us-ipa{font-size:.45em;font-weight:600;color:var(--muted);margin-inline-start:.3rem;letter-spacing:0}
 .us-bm{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;border:0;background:none;color:var(--heading);cursor:pointer}
 .us-meta{margin:.35rem 0 0;font-size:13px;font-weight:700;color:var(--primary-text);display:flex;align-items:center;gap:.4rem}.us-meta i{width:6px;height:6px;border-radius:50%;background:var(--primary-text);flex:none}
 .us-hero{padding:1rem}.us-hero .us-mean{font-size:13.5px;margin-top:.6rem}
@@ -369,7 +369,7 @@
   // ---- Trang từ theo mẫu Stitch: mỗi khối = tiêu đề (icon + tên + số mục) + thân gọn ----
   const rSec = (id, ic, title, meta, body, cls) => `<section class="card us-sec us-r ${cls || ''}" id="us-${id}" aria-labelledby="us-${id}-h"><div class="us-rt"><span class="material-symbols-rounded" aria-hidden="true">${ic}</span><h2 id="us-${id}-h">${esc(title)}</h2>${meta ? `<span class="us-rm">${esc(meta)}</span>` : ''}</div>${body}</section>`;
   const cnt = n => t('{n} mục', { n });
-  const patRef = es => es.flatMap(e => e.items).map((x, i) => `<div class="us-pat"><b>${'ABCDEFGH'[i] || i + 1}</b><div><p><span lang="en" translate="no">${fmt(x.en || x.h)}</span></p>${x.ex[0] ? `<em lang="en" translate="no">${esc(exText(x.ex[0]))}</em>` : ''}</div></div>`).join('') + notesHtml(es);
+  const patRef = es => es.flatMap(e => e.items.map(x => [e, x])).map(([e, x], i) => `<div class="us-pat"><b>${'ABCDEFGH'[i] || i + 1}</b><div><p><span lang="en" translate="no">${esc(e.key)} ${esc(VF[x.h] || x.h)}</span></p><p class="us-pm">${mean(x.vi, x.en)}</p>${x.ex[0] ? `<em lang="en" translate="no">${esc(exText(x.ex[0]))}</em>` : ''}</div></div>`).join('') + notesHtml(es);
   const tileRef = es => `<div class="us-tiles">${es.flatMap(e => e.items).map(x => `<div><b lang="en" translate="no">${esc(x.h)}</b><small>${esc(x.en || '')}</small></div>`).join('')}</div>` + es.flatMap(e => e.items).filter(x => x.ex[0]).slice(0, 1).map(x => `<p class="us-exn" lang="en" translate="no">${esc(t('Ví dụ'))}: “${esc(exText(x.ex[0]))}”</p>`).join('');
   const stRef = es => es.map(e => `<code class="us-formula" translate="no" lang="en">${esc(e.f)}</code>` + e.items.map(x => `<div class="us-sti"><b lang="en" translate="no">${esc(x.h)}</b><p>${mean(x.vi, x.en)}</p>${x.ex[0] ? `<em lang="en" translate="no">${esc(exText(x.ex[0]))}</em>` : ''}</div>`).join('')).join('') + notesHtml(es);
   const pairRef = es => es.map(e => `<div class="us-pr"><b lang="en" translate="no">${e.items.map(x => esc(String(x.h).replace(/\s*\(.*\)\s*$/, ''))).join(' vs ')}</b>${e.notes.map(n => `<p>${tx(n.vi, n.en)}</p>`).join('')}</div>`).join('');
@@ -451,15 +451,14 @@
     const rel = [...new Set(all.flatMap(e => e.rel))].filter(w => w !== key);
     // Thứ tự theo mẫu Stitch: mẹo → từ → quy tắc → lỗi hay gặp → các mục chi tiết → học tiếp → lưu vào sổ
     const mi = sections.findIndex(x => x[0] === 'mis'), misSec = mi >= 0 ? sections.splice(mi, 1)[0] : null;
-    const only = (k, f) => { const i = sections.findIndex(x => x[0] === k); if (i < 0) return null; const rs = k === 'verb' ? r.v : k === 'adv' ? r.a : k === 'struct' ? r.s : r.c; sections.splice(i, 1); return f(rs); };
+    const take = k => { const i = sections.findIndex(x => x[0] === k); return i < 0 ? null : sections.splice(i, 1)[0]; };
+    const vS = take('verb'), aS = take('adv'), sS = take('struct'), cS = take('pair'), gS = take('reg'), pS = take('prep');
     const ref = [
-      only('verb', rs => rSec('verb', 'tune', t('Mẫu động từ'), cnt(rs.reduce((n, e) => n + e.items.length, 0)), patRef(rs))),
-      only('adv', rs => rSec('adv', 'bolt', t('Trạng từ: dạng & vị trí'), '', tileRef(rs))),
-      only('struct', rs => rSec('struct', 'schema', t('Cấu trúc câu'), '', stRef(rs))),
-      only('pair', rs => rSec('pair', 'shuffle', idOnly ? t('So sánh') : t('Dễ nhầm với'), '', pairRef(rs))),
-      only('reg', () => rSec('reg', 'menu_book', t('Văn phong & IELTS'), '', regHtml(regs), 'us-dash'))].filter(Boolean);
-    const pj = sections.findIndex(x => x[0] === 'prep'), coveredByRule = pj >= 0 && r.p.length === 1 && r.p[0].items.length <= 2 && !idOnly;
-    if (coveredByRule) sections.splice(pj, 1);
+      vS && rSec('verb', 'tune', vS[2], cnt(r.v.reduce((n, e) => n + e.items.length, 0)), patRef(r.v)),
+      aS && sec(...aS),
+      sS && rSec('struct', 'schema', sS[2], '', stRef(r.s)),
+      cS && sec(...cS),
+      gS && rSec('reg', 'menu_book', gS[2], '', regHtml(regs), 'us-dash')].filter(Boolean);
     const e0 = r.p[0], x0 = e0 && e0.items[0], tagTxt = idOnly ? '' : String(pos[0] || '').toUpperCase();
     const wrongOf = m => { const tk = String(m.w).split(/\s+/), i = tk.findIndex(z => U.norm(z).startsWith(key.slice(0, 4))); return i >= 0 && tk[i + 1] ? tk[i + 1].replace(/[^\w'-]/g, '') : ''; };
     const m0 = mis[0], nv = m0 && wrongOf(m0);
@@ -468,15 +467,17 @@
         <div class="us-form"><div><span lang="en" translate="no">${esc(e0.key)}</span> <b lang="en" translate="no">${e0.items.slice(0, 2).map(x => esc(x.h)).join(' / ').toUpperCase()}</b>${nv ? `<i class="us-nv" lang="en" translate="no">✗ ${esc(nv)}</i>` : ''}</div><p>${mean(x0.vi, x0.en)}</p></div>
         ${x0.ex[0] ? `<div class="us-quote"><span class="material-symbols-rounded" aria-hidden="true">format_quote</span><div>${exHtml(x0.ex[0])}</div></div>` : ''}</section>` : '';
     const nearW = rel.slice(0, 4);
+    const jumpSecs = [...(rule ? [['rl', 'Giới từ đi kèm']] : []), ...[['mis', misSec], ['verb', vS], ['adv', aS], ['struct', sS], ['pair', cS], ['reg', gS], ['prep', pS]].filter(x => x[1]).map(x => [x[0], x[1][2]])];
+    const jump = jumpSecs.length > 2 ? `<nav class="us-jump" aria-label="${t('Đi tới mục')}">${jumpSecs.map(([id, n]) => `<a href="#/usage/${enc(key)}" data-jump="${id === 'rl' ? 'usRl' : 'us-' + id}">${esc(n)}</a>`).join('')}</nav>` : '';
     const qPhrase = e0 && x0 ? e0.key + ' ' + x0.h : key;
     const queue = !idOnly ? `<section class="card us-sec us-queue" aria-label="${t('Lưu vào sổ')}"><b lang="en" translate="no">${esc(qPhrase)}</b>${saveBtn(qPhrase, x0 ? x0.vi : lib ? lib.vi : '', x0 ? x0.en : lib ? lib.def : '', x0 && x0.ex[0] ? exText(x0.ex[0]) : '', true)}</section>` : '';
-    put(searchBox(idOnly ? '' : key, tagTxt) + (nearW.length ? `<div class="us-near"><span>${t('Từ liên quan')}:</span>${nearW.map(w => wordLink(w)).join('')}</div>` : '') + '<!--ustabs-->' + back() + tip
+    put(searchBox(idOnly ? '' : key, tagTxt) + (nearW.length ? `<div class="us-near"><span>${t('Từ liên quan')}:</span>${nearW.map(w => wordLink(w)).join('')}</div>` : '') + '<!--ustabs-->' + jump + back() + tip
       + `<section class="card us-hero" aria-labelledby="usW"><div class="us-top"><div style="min-width:0">
-          <h2 class="us-word" id="usW" lang="en" translate="no">${esc(title)}${lib && lib.ipa ? ` <small class="us-ipa">${esc(lib.ipa)}</small>` : ''}</h2>
+          <div class="us-wr"><h2 class="us-word" id="usW" lang="en" translate="no">${esc(title)}</h2>${lib && lib.ipa ? `<small class="us-ipa" lang="en" translate="no">${esc(lib.ipa)}</small>` : ''}</div>
           <p class="us-meta"><i aria-hidden="true"></i>${[...pos.map(p => esc(posName(p))), ...(lib && lib.level ? [esc(String(lib.level))] : [])].join(' • ')}</p></div>
           <div class="us-acts" style="margin:0">${idOnly ? '' : sayBtn(key)}</div></div>
         ${meanTxt ? `<p class="us-mean">${esc(meanTxt)}</p>` : ''}</section>`
-      + rule + (misSec ? sec(...misSec) : '') + ref.join('') + queue
+      + rule + (misSec ? sec(...misSec) : '') + ref.join('') + queue + (pS ? sec(...pS) : '')
       + sections.map(s => sec(...s)).join('')
       + `<div id="usNotes"></div>`
       + (lessons.length || rel.length || !idOnly ? sec('gr', '📐', t('Học tiếp'), '', `<div class="us-acts" style="margin:0 0 .5rem">${idOnly ? '' : `<a class="btn sm" href="#/dict/${enc(key)}">📖 ${t('Tra nghĩa')}</a>`}${isVerb ? `<a class="btn sm" href="#/verb/${enc(isVerb)}">🔤 ${t('Chia động từ')}</a>` : ''}</div>` + (lessons.length ? `<div class="us-acts" style="margin:0">${lessons.map(lessonLink).join('')}</div>` : '') + (rel.length ? `<p class="small muted" style="margin:.8rem 0 .4rem">${t('Từ liên quan')}</p><div class="us-chips">${rel.map(w => wordLink(w)).join('')}</div>` : '')) : '')
