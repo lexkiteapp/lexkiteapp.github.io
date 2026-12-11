@@ -8,6 +8,7 @@ export const PUBLIC_KEYS = ['banner', 'banner_url', 'banner_level', 'hit_rate', 
 // vd_kill: '1' = tắt khẩn Nhật ký giọng nói (web/cpack/diary-app/diary.js – ẩn lối vào, bản ghi trên máy giữ nguyên; docs/specs/voice-diary.md). Cờ mới nối ở đây (dòng riêng) để không đụng dòng PUBLIC_KEYS mà nhiều PR cùng sửa.
 PUBLIC_KEYS.push('vd_kill');
 PUBLIC_KEYS.push('ses', 'ses_pct', 'ses_kill'); // 🕔 Phiên 5 phút (docs/specs/session-5min.md): bật/phần trăm/công tắc khẩn
+PUBLIC_KEYS.push('lv2_kill'); // 🧩 '1' = công tắc khẩn màn học Stitch lô A2 (#/usage · #/letters · #/path · #/tracks → bản cũ; window.LK_LV2 ở web/js/bundles.js)
 PUBLIC_KEYS.push('meta_pixel'); // mã Meta Pixel web (công khai vốn có trong mã trang); trống = không nạp pixel, không gửi CAPI (docs/META-WEB.md)
 export const TTL = 300;
 const KEY = 'https://cache.lexkite.internal/config/v1';
