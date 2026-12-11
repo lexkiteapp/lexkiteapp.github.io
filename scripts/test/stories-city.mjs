@@ -7,7 +7,7 @@ let n = 0; const ok = (c, m) => { n++; if (!c) { console.error('✗', m); proces
 const tick = (ms = 20) => new Promise(r => setTimeout(r, ms));
 
 // ---- 1) Nội dung ----
-const PACK = { 'city-s01': 'city', 'city-s04': 'city-s04' }, KEYS = ['city_s04']; // seri → tệp gói; công tắc riêng của seri chưa mở cho mọi người
+const PACK = { 'city-s01': 'city', 'city-s04': 'city-s04' }, KEYS = { city_s04: '1' }; // seri → tệp gói; công tắc riêng → mặc định ('1' đã mở cho mọi người, undefined chưa mở)
 const all = fs.readdirSync(new URL('../../content/stories/', import.meta.url)).filter(f => /^city-/.test(f)).map(f => JSON.parse(rd('content/stories/' + f)));
 ok([...new Set(all.map(x => x.series))].sort().join() === Object.keys(PACK).join() && all.every(x => x.id.startsWith(x.series + '-e')), 'mỗi seri có gói riêng đã khai');
 const c = {}; c.self = c; vm.createContext(c); vm.runInContext(rd('web/cpack/stories/lib.js'), c);
@@ -39,7 +39,7 @@ ok(!fs.readdirSync(new URL('../../web/cpack/stories/', import.meta.url)).some(f 
 }
 
 // ---- 2) Cờ ở máy chủ ----
-ok(['city', 'city_pct', 'city_kill', ...KEYS].every(k => PUBLIC_KEYS.includes(k) && /CONFIG_KEYS\.push\('city'.*/.exec(rd('functions/api/admin.js'))[0].includes(`'${k}'`)) && KEYS.every(k => !(k in DEFAULTS)), '/api/config phát cờ + Quản trị đặt được');
+ok(['city', 'city_pct', 'city_kill', ...Object.keys(KEYS)].every(k => PUBLIC_KEYS.includes(k) && /CONFIG_KEYS\.push\('city'.*/.exec(rd('functions/api/admin.js'))[0].includes(`'${k}'`)) && Object.entries(KEYS).every(([k, v]) => DEFAULTS[k] === v), '/api/config phát cờ + Quản trị đặt được');
 
 // ---- 3) Luồng thật ----
 const { JSDOM } = await import('jsdom');

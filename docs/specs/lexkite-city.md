@@ -5,7 +5,7 @@
 | Seri | Tên | Trạng thái |
 |---|---|---|
 | S01 | The Last Envelope | **bật 100%** (owner duyệt 11/12/2026); tắt: `city='0'` hoặc `city_kill='1'` |
-| S04 | The Midnight Café | chờ owner duyệt ảnh chụp; công tắc riêng `city_s04`, mặc định TẮT |
+| S04 | The Midnight Café | **bật 100%** (coordinator duyệt ảnh chụp 11/12/2026); tắt riêng: `city_s04='0'` |
 
 Mỗi seri 12 tập A1→B1, mỗi tập 4 chương × 12 khung + 1 bìa. Thêm seri: nội dung `city-sNN-*` → một dòng trong `CITY` (`stories/ui.js`, có `key` tới khi owner duyệt) → một gói trong `bundles.js` → khoá trong `config.js` + `admin.js` → một dòng `PACK` ở test.
 
@@ -33,7 +33,7 @@ Mỗi seri 12 tập A1→B1, mỗi tập 4 chương × 12 khung + 1 bìa. Thêm 
 | `city` | `1` bật cho mọi người, `0` tắt |
 | `city_pct` | % thiết bị khi `city` trống |
 | `city_kill` | `1` tắt khẩn mọi seri, thắng mọi cờ và cả ghim máy |
-| `city_s04` | `1` mở seri 04; trống hoặc `0` = ẩn (không nút chọn, link sâu không mở). Thử một máy: `?city_s04=1` |
+| `city_s04` | trống hoặc `1` = mở seri 04 (mặc định); `0` = ẩn (không nút chọn, link sâu không mở). Thử một máy: `?city_s04=0` |
 
 Thử trên một máy: `?city=1` (bỏ ghim: `?city=0`).
 
