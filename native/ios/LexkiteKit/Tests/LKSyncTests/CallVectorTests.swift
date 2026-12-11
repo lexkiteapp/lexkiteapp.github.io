@@ -511,7 +511,7 @@ final class CallVectorTests: XCTestCase {
                 if let sm = st["summary"] { if let S = summary { summaryOK(&r, tag, S, sm, names) } else { r.check(false, "\(tag) a summary") } }
                 if let rw = st["rewards"]?.array {
                     r.eq(rw.count, summary == nil ? 0 : 1, "\(tag) rewards")
-                    if let S = summary, let w = rw.first { r.eq(S.reward, ["spoken": w.i("spoken"), "xp": w.i("xp")], "\(tag) reward") }
+                    if let S = summary, let w = rw.first { r.eq(S.reward, ["spoken": w.i("spoken"), "talks": w.i("talks"), "xp": w.i("xp")], "\(tag) reward") }
                 }
                 if !savedCards.isEmpty || st["cards"] != nil {
                     let want = st.list("cards")

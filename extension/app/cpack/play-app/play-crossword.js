@@ -61,7 +61,7 @@
     const del = () => { const e = E[cur], cl = cells(e); if (typed.get(K(...cl[pos])) && !solvedAt(...cl[pos])) typed.delete(K(...cl[pos])); else { pos = Math.max(0, pos - 1); if (!solvedAt(...cl[pos])) typed.delete(K(...cl[pos])); } paint(); };
     async function grade(e, ok, hard) {
       const k = key(e.word), c = state.cards[k];
-      if (!ok && App.logMistake) App.logMistake({ kind: 'vocab', q: g.I18N.tk('Nghĩa của “{word}”?', { word: e.word }), a: e.word });
+      if (!ok) g.PlayBlitz.miss(e.src);
       if (!B || !B.isDue(c, endOfToday())) return;
       c.srs = SRS.review(c.srs, ok ? (hard ? 1 : 2) : 0); state.cards[k] = c;
       try { await Cards.update(c); state.stats = await Stats.logReview(false); } catch (x) { /* lưu lỗi: lần sau chấm lại */ }

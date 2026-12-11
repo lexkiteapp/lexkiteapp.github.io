@@ -16,7 +16,7 @@ store['lk.cfg'] = JSON.stringify({ v: { tl_hubs: 0 } }); ok(T.hub('es', '') === 
 
 // nối route: một luật cho mọi nơi
 const src = f => fs.readFileSync(f, 'utf8');
-ok(/Target\.hub\(mode, query\)\) return App\.need\('tlhub'\)\.then\(\(\) => App\.tlhub \? App\.tlhub\(mode\) : location\.replace\('#\/practice\/' \+ mode \+ '\?go=1'\)\)/.test(src('web/js/study.js')), 'study.js: hub trước MODES; gói hub nạp lỗi → vào bài ?go=1 (không màn trắng)');
+ok(/Target\.hub\(mode, query\)\) return App\.need\('tlhub'\)\.then\(\(\) => App\.tlhub \? App\.tlhub\(mode\) : App\.replaceHash\('#\/practice\/' \+ mode \+ '\?go=1'\)\)/.test(src('web/js/study.js')), 'study.js: hub trước MODES; gói hub nạp lỗi → vào bài ?go=1 (không màn trắng)');
 ok(/!\(window\.Target && Target\.hub\(arg, query\)\)/.test(appSrc()), 'app.js: hub không bật body.focus');
 ok(/Target\.hub\(arg, q\)\)\)\) return false/.test(src('web/js/exit-guard.js')), 'exit-guard.js: hub không phải màn học (không nút X)');
 ok(/Target\.tabOf\(arg\); if \(tt === 'vocab' \|\| tt === 'tests' \|\| tt === 'skills'\) return tt/.test(src('web/js/ux1.js')), 'ux1 tabOf: tô đúng tab');
