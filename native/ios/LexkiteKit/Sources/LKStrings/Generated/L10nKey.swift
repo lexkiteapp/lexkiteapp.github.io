@@ -135,6 +135,7 @@ public enum L10nKey: String, CaseIterable, Sendable {
     case onbWelcomeKicker = "onb.welcome.kicker"
     case onbWelcomeH1a = "onb.welcome.h1a"
     case onbWelcomeH1b = "onb.welcome.h1b"
+    case onbWelcomeHelloN = "onb.welcome.helloN"
     case onbWelcomeHello = "onb.welcome.hello"
     case onbFree = "onb.free"
     case onbGoalQ = "onb.goal.q"

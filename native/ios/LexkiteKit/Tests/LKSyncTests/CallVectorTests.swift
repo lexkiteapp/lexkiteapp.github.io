@@ -245,7 +245,7 @@ final class CallVectorTests: XCTestCase {
             var ls = strings(i["ls"])
             var flt = CallList.filter(stored: ls[CallList.fltKey])
             func shown(_ st: String, _ o: JSON) {
-                r.eq(render(o["title"]), vi(.callUiGoiChoAmaCarlos), "\(id) \(st) title"); r.eq(render(o["intro"]), vi(.callUiCuocGoiVideoLuyen), "\(id) \(st) intro")
+                r.eq(render(o["title"]), vi(.callUiGoiChoAB).replacingOccurrences(of: "{a}", with: TeacherPhoto.name("ama")).replacingOccurrences(of: "{b}", with: TeacherPhoto.name("carlos")), "\(id) \(st) title"); r.eq(render(o["intro"]), vi(.callUiCuocGoiVideoLuyen), "\(id) \(st) intro")
                 r.eq(render(o["filter"]?["label"]), vi(.callUiLocTheoKyThi), "\(id) \(st) filter label")
                 let b = o["filter"]?.list("buttons") ?? []
                 r.eq(b.map { $0.s("group") }, CallList.groups, "\(id) \(st) groups")
@@ -283,7 +283,7 @@ final class CallVectorTests: XCTestCase {
         for c in V["ring"]?.array ?? [] {
             let id = c.s("id"), i = c["input"] ?? .null, o = c["out"] ?? .null
             guard let s = all.first(where: { $0.id == i.s("call") }) else {
-                r.check(o.t("list"), "\(id): an unknown id shows the list"); r.eq(render(o["title"]), vi(.callUiGoiChoAmaCarlos), "\(id) list title"); continue
+                r.check(o.t("list"), "\(id): an unknown id shows the list"); r.eq(render(o["title"]), vi(.callUiGoiChoAB).replacingOccurrences(of: "{a}", with: TeacherPhoto.name("ama")).replacingOccurrences(of: "{b}", with: TeacherPhoto.name("carlos")), "\(id) list title"); continue
             }
             r.eq(render(o["title"]), names[s.id] ?? s.title, "\(id) title"); r.eq(o.strs("lv"), [s.lv, s.title], "\(id) level + title")
             r.eq(o.s("teacher"), s.teacherName, "\(id) teacher"); r.eq(o.s("role"), s.role, "\(id) role")

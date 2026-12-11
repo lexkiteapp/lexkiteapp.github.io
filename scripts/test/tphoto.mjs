@@ -110,6 +110,11 @@ for (const f of [...jsOf('web/js'), ...jsOf('web/cpack')]) {
   ok(!/(['"`>])(Cô |Ms )?(Ama|Carlos)(['"`<]|:)/.test(s) || /^cpack\/(stories|lesson|toefl|toeic|call|es|fr|grammar|readtest|listen)\//.test(r), `${r}: tên Ama/Carlos viết cứng trên giao diện – dùng Chars.name(vai, 1)`);
 }
 for (const f of [...fs.readdirSync('scripts').filter(x => /^build-.*\.mjs$/.test(x) && !/social|stitch/.test(x)).map(x => 'scripts/' + x), ...['samples-ui', 'samples-visual', 'st-web', 'site-layout'].map(x => `scripts/lib/${x}.mjs`)]) ok(!/\/teach\/(\$|ama|carlos)/.test(bare(fs.readFileSync(f, 'utf8'))), `${f}: bộ dựng trang ghi thẳng ảnh 2D – dùng teacher()/teacherAvatar() của scripts/lib/st-web.mjs`);
+{ // app native: tên giáo viên chỉ lấy từ TeacherPhoto.name
+  const src = d => fs.readdirSync(d, { recursive: true }).map(f => `${d}/${f}`).filter(f => /\.(swift|kt)$/.test(f) && /\/(Sources|src\/main)\//.test(f) && !/generated\//i.test(f));
+  const files = ['native/ios/LexkiteKit/Sources', ...fs.readdirSync('native/android').filter(x => /^(app|core|feature-)/.test(x)).map(x => `native/android/${x}/src/main`)].flatMap(d => src(d)); ok(files.length > 100, 'quét được mã native');
+  for (const f of files) ok(!/"[^"\n]*\b(Ama|Carlos)\b[^"\n]*"|GoiChoAmaCarlos|VaiVoiCarlos|onbWelcomeHello\b/.test(fs.readFileSync(f, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|\s)\/\/.*$/gm, '')), `${f}: tên Ama/Carlos viết cứng – dùng TeacherPhoto.name(vai)`);
+}
 for (const d of ['web', ...fs.readdirSync('web').filter(x => /^[a-z]{2}$/.test(x)).map(x => 'web/' + x), ...fs.readdirSync('web/go').map(x => 'web/go/' + x)]) { const f = d + '/index.html'; if (fs.existsSync(f)) ok(!/teach\/(ama|carlos)\//.test(fs.readFileSync(f, 'utf8')), `${f}: trang tĩnh còn giáo viên 2D (chạy lại build-landing.mjs / build-go.mjs)`); }
 ok(/tphoto/.test(fs.readFileSync('web/js/d0.js', 'utf8')), 'd0.js flags() phải có tphoto (đo D1/D7 theo nhóm)');
 ok(/\btphoto\b/.test(fs.readFileSync('scripts/build-i18n.sh', 'utf8')), 'build-i18n.sh LAZY thiếu tphoto');
