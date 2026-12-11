@@ -170,7 +170,7 @@
     else view.innerHTML = ST.lsnShell(Object.assign(sh, { story: story ? ST.lsnStory(story.kind === 'radio' ? '● ON AIR' : '') : '' })); // 🎨 mẫu Stitch "Speaking Micro-Drill" (web/js/st/lesson.js) – dự phòng khi chưa bật cờ ux1
     const foot = document.createElement('div'); foot.className = ST.FOOT; foot.id = 'lsnFoot'; foot.hidden = V2 || DUO; document.body.appendChild(foot); L.foot = foot;
     if (window.ResizeObserver) { footRO = new ResizeObserver(() => view.style.setProperty('--lsn-fh', foot.offsetHeight + 'px')); footRO.observe(foot); }
-    if (!DUO) try { L.teacher = window.LessonTeacher ? LessonTeacher.mount($('#lsnTch'), L.who) : null; if (story && L.teacher) L.teachers = { ama: L.teacher, carlos: LessonTeacher.mount($('#lsnTch2'), 'carlos') }; } catch (e) { L.teacher = null; L.teachers = null; }
+    if (!DUO) try { L.teacher = window.LessonTeacher ? LessonTeacher.mount($('#lsnTch'), L.who, { cast: !!L.story }) : null; if (story && L.teacher) L.teachers = { ama: L.teacher, carlos: LessonTeacher.mount($('#lsnTch2'), 'carlos', { cast: !!L.story }) }; } catch (e) { L.teacher = null; L.teachers = null; }
     next();
   };
 
@@ -248,7 +248,7 @@
   };
   // Chip kỳ thi trên thẻ câu hỏi (Tactile): "IELTS · Mục tiêu 7.5" – lấy từ mục tiêu đã chọn, không có thì ẩn
   const examChip = () => { const s = state.settings || {}, X = (App.EXAMS || {})[App.exam ? App.exam() : ''], tg = s.examTarget; return X ? `<div class="lsn-ex"><span class="tk-chip gold">${esc(X.short)}${tg ? ' · ' + esc(t('Mục tiêu {s}', { s: tg })) : ''}</span></div>` : ''; };
-  const TNAME = w => (w === 'carlos' ? 'Carlos' : 'Ama');
+  const TNAME = w => Chars.name(w === 'carlos' ? w : 'ama', !(L && L.story)); // truyện hai người: tên theo vai; còn lại: tên giáo viên dẫn (Cài đặt)
   const TITLE = it => ({
     gap: t('Chọn từ còn thiếu'),
     intro: t('Từ mới'), write: it.word2 ? t('Viết một câu với “{w}” và “{v}”', { w: it.word, v: it.word2 }) : t('Viết một câu với “{w}”', { w: it.word }),
@@ -367,13 +367,13 @@
     if (L.foot) { L.foot.hidden = true; L.foot.innerHTML = ''; L.foot.className = ST.FOOT; document.body.appendChild(L.foot); } // tấm phản hồi nằm trong khung cũ → đưa về body trước khi dựng khung mới
     if (want === 'duo') return duoMount();
     L.v2 = true; L.who = it.who || 'ama'; v2shell(L.sh);
-    try { L.teacher = window.LessonTeacher ? LessonTeacher.mount($('#lsnTch'), L.who) : null; } catch (e) { L.teacher = null; }
+    try { L.teacher = window.LessonTeacher ? LessonTeacher.mount($('#lsnTch'), L.who, { cast: !!L.story }) : null; } catch (e) { L.teacher = null; }
   }
   function duoMount() {
     L.v2 = false; L.log = L.log || [];
     const row = x => ({ v: x.who === 'carlos' ? 'carlos' : 'ama', name: TNAME(x.who), en: x.radio ? RADIO : x.sent, play: t('Nghe lại') + ' · ' + TNAME(x.who) });
     const box = (id, w) => `<div class="lsn-tchw ss-seat" data-who="${w}" aria-hidden="true"><div id="${id}" class="ss-fig"></div></div>`;
-    const d = { close: L.sh.close, title: L.sh.title, pct: '0%', mid: L.story.kind === 'radio' ? '● ON AIR' : t('Đối thoại'), duo: `${box('lsnTch', 'ama')}${box('lsnTch2', 'carlos')}<i class="ss-floor" aria-hidden="true"></i>`,
+    const d = { close: L.sh.close, title: L.sh.title, pct: '0%', na: TNAME('ama'), nb: TNAME('carlos'), mid: L.story.kind === 'radio' ? '● ON AIR' : t('Đối thoại'), duo: `${box('lsnTch', 'ama')}${box('lsnTch2', 'carlos')}<i class="ss-floor" aria-hidden="true"></i>`,
       log: [{ who: 'ama' }, { who: 'carlos' }].concat(L.log).map(row), qt: '', opts: ['on', 'off', 'off'].map((v, i) => ({ v, o: '', k: LET[i], t: '' })) };
     d.log[0].v = 'ama'; d.log[1].v = 'carlos';
     const root = ST2.mount(view, 'story-duo', d, null); root.id = 'lsn'; root.classList.add('lsn-v2', 'lsn-story');
@@ -383,7 +383,7 @@
     const chat = $('#lsnChat'); L.tl = { ama: chat.children[0], carlos: chat.children[1] }; L.tl.ama.remove(); L.tl.carlos.remove(); // 2 bong bóng mẫu = khuôn cho câu thoại mới
     const og = $('#lsnBody'); L.tplq = { on: og.children[0], off: og.children[1] }; og.textContent = ''; L.qblk = view.querySelector('.lsn-qblk'); L.qfootEl = view.querySelector('.lsn-qfoot'); L.qblk.style.display = og.style.display = 'none'; // khuôn thẻ đáp án (đã chọn / chưa) lấy từ mẫu; khối câu hỏi chỉ hiện ở bước kiểm
     chat.querySelectorAll('.lsn-ln button').forEach((b, i) => { const ln = L.log[i]; if (ln) b.onclick = () => say(ln.sent, false, ln.who); }); // giữ câu lúc gắn: bấm sau khi L.log đổi/L = null từng ném 'n.log[h].sent' undefined
-    const grab = who => { const got = [], ce = document.createElement; document.createElement = function (tg) { const e = ce.apply(this, arguments); if (String(tg).toLowerCase() === 'video') got.push(e); return e; }; try { return [LessonTeacher.mount($(who === 'ama' ? '#lsnTch' : '#lsnTch2'), who), got]; } finally { document.createElement = ce; } };
+    const grab = who => { const got = [], ce = document.createElement; document.createElement = function (tg) { const e = ce.apply(this, arguments); if (String(tg).toLowerCase() === 'video') got.push(e); return e; }; try { return [LessonTeacher.mount($(who === 'ama' ? '#lsnTch' : '#lsnTch2'), who, { cast: !!L.story }), got]; } finally { document.createElement = ce; } };
     try { L.vids = {}; const [ama, va] = window.LessonTeacher ? grab('ama') : [null, []]; L.teacher = ama; if (ama) { const [car, vc] = grab('carlos'); L.teachers = { ama, carlos: car }; L.vids = { ama: va, carlos: vc }; } else L.teachers = null; } catch (e) { L.teacher = null; L.teachers = null; }
   }
   // Khung story-duo có 2 chế độ trên MỘT màn: thoại (khối câu hỏi ẩn, nút = Tiếp tục #lsnGo) / kiểm (khối câu hỏi + thẻ A/B/C hiện, nút = Kiểm tra #lsnCheck)
@@ -419,7 +419,7 @@
   }
   // Một câu thoại của truyện/radio: người nói sáng lên + đọc (giọng Kokoro), truyện hiện chữ (radio chỉ nghe), chạm Tiếp tục
   function line(it) {
-    const name = it.who === 'carlos' ? 'Carlos' : 'Ama';
+    const name = TNAME(it.who);
     $('#lsnBub').innerHTML = `<b>${name}</b>` + (it.radio ? ` <span aria-hidden="true">🔊 · · ·</span>` : ST.lsnSub(it.sent, 'en'));
     const log = $('#lsnChat'); $('#lsnBody').innerHTML = ''; log.hidden = false;
     if (!it.radio) { const li = document.createElement('li'); li.className = 'lsn-ln ' + it.who; li.lang = 'en'; li.innerHTML = `<b>${name}</b> ${esc(it.sent)}`; log.appendChild(li); li.scrollIntoView({ block: 'nearest' }); }

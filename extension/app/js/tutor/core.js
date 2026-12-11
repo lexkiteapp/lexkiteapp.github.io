@@ -129,7 +129,7 @@
   // Lời nhắc giọng gia sư: ưu tiên lỗi hôm qua (cụ thể) → số thẻ đến hạn → lời mời chung. Không bao giờ "chuỗi sắp mất".
   const NUDGE = [['tn1', '{who}: Hôm qua “{w}” hơi khó – thử lại 1 phút nhé?', 'recall'], ['tn2', '{who}: Buổi {m} phút hôm nay đã sẵn sàng.', 'ready'], ['tn3', '{who}: Mình để dành cho bạn {n} thẻ ôn nhanh.', 'due']];
   function nudge(ctx) {
-    const c = ctx || {}, day = dayKey(c.now || Date.now(), c.tz), who = teacher(c.settings, day), Who = who === 'ama' ? 'Ama' : 'Carlos';
+    const c = ctx || {}, day = dayKey(c.now || Date.now(), c.tz), who = teacher(c.settings, day), Who = g.Chars ? g.Chars.name(who) : who[0].toUpperCase() + who.slice(1);
     const row = c.yMistake && c.yMistake.w ? NUDGE[0] : c.due ? NUDGE[2] : NUDGE[1];
     return { id: row[0], kind: row[2], k: row[1], v: { who: Who, w: c.yMistake && c.yMistake.w, n: c.due, m: minutes(c.settings) }, who, route: '#/tutor' };
   }

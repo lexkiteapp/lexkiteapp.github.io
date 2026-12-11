@@ -73,7 +73,6 @@
   "Nhóm bộ từ": "Word set groups",
   "Nhập bộ thẻ Anki (.apkg) của bạn thành bộ từ để học và ôn.": "Import your Anki deck (.apkg) as a set to study and review.",
   "Nhập bộ thẻ Anki": "Import Anki deck",
-  "Nhập vai với Carlos": "Role-play with Carlos",
   "Nhớ lâu": "Permanent",
   "Nên luyện tiếp": "Practise next",
   "Nên ôn ngay": "RECOMMENDED NOW",

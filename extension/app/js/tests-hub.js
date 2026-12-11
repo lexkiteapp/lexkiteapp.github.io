@@ -51,7 +51,7 @@
         title: t('Thi thử'), sub: t('Làm đề đầy đủ có tính giờ để biết mình đang ở đâu.'), examAria: t('Đổi kỳ thi: {x}', { x: X.short }), exams,
         est: est == null ? '—' : ieltsScale ? 'Band ' + fmt(est) : String(est), target: target ? t('Mục tiêu {s}', { s: fmt(target) }) : '—', need, pct, skills,
         note: est == null ? t('Chưa có bài thi nào. Làm bài kiểm tra trình độ 5 phút để bắt đầu.') : target ? t('Mục tiêu {s}', { s: fmt(target) }) : t('Chưa có điểm dự đoán'),
-        teacher, coachName: 'Ama', coachLabel: t('Mẹo làm bài'),
+        teacher, coachName: self.Chars ? Chars.name('ama', 1) : '', coachLabel: t('Mẹo làm bài'),
         coach: weak ? t('Tập trung vào {s} để rút ngắn khoảng cách tới mục tiêu.', { s: t(SKN[weak]) }) : t('Làm đề đầy đủ có tính giờ để biết mình đang ở đâu.'),
         hero: { label: t('Thi thử đầy đủ'), name: ex === 'general' ? hero[0] : t(hero[0]), total: total ? t('{n} phút', { n: total }) : X.short, href: hero[1], cta: t('Bắt đầu') }, mods,
         q: { title: t('Kiểm tra trình độ (5 phút)'), pill: t('{n} phút', { n: 5 }), desc: S.placement ? t('Làm lại để cập nhật trình độ') : t('Biết ngay trình độ để có lộ trình phù hợp'), cta: t('Bắt đầu'), href: '#/placement' },
