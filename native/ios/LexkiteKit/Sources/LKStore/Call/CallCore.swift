@@ -245,7 +245,7 @@ public struct CallScript: Sendable {
     public var teacherName: String { CallTeacher.name(who) }
 }
 public enum CallTeacher {
-    public static func name(_ who: String) -> String { who.isEmpty ? "" : who.prefix(1).uppercased() + who.dropFirst() }
+    public static func name(_ who: String) -> String { TeacherPhoto.name(who) }
 }
 
 // MARK: - rules (everything the pack carries)

@@ -3,6 +3,7 @@ import SwiftUI
 import SnapshotTesting
 @testable import LKFeatures
 import LKDesign
+import LKCore
 
 /// C05 teacher rig (frozen, deterministic machine states) on the page background token, light/dark, framed tight to the rig canvas
 /// (390 × 338 pt = the 1108 × 960 art at column width) – a full-screen device shot was 10× the bytes for the same pixels of the teacher:
@@ -44,6 +45,14 @@ final class TeacherSnapshotTests: XCTestCase {
         }
     }
 
-    func testAma() { shoot("ama") }
-    func testCarlos() { shoot("carlos") }
+    /// the 2D teachers behind the kill switch
+    func flat(_ who: String, testName: String = #function) {
+        TeacherPhoto.enabled = false
+        defer { TeacherPhoto.enabled = true }
+        shoot(who, testName: testName)
+    }
+    func testAma() { flat("ama") }
+    func testCarlos() { flat("carlos") }
+    func testEmma() { shoot("ama") }
+    func testJames() { shoot("carlos") }
 }

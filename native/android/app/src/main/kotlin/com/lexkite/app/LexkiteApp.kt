@@ -59,5 +59,10 @@ class LexkiteApp : Application(), SyncHost {
         }
     }
 
+    override fun onCreate() {
+        super.onCreate()
+        com.lexkite.app.core.generated.TeacherPhoto.enabled = flags.bool(FlagKey.TEACHER_PHOTO_ENABLED) // once per launch, before the first screen
+    }
+
     private val firebase: Boolean by lazy { runCatching { FirebaseApp.getApps(this).isNotEmpty() || FirebaseApp.initializeApp(this) != null }.getOrDefault(false) }
 }

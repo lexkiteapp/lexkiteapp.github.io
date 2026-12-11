@@ -3,11 +3,11 @@
  "cells": 36,
  "cellsOk": 36,
  "minCell": 16,
- "objectivesUsed": 205,
+ "objectivesUsed": 216,
  "coverage": {
   "grammar": {
-   "items": 112,
-   "tagged": 112,
+   "items": 148,
+   "tagged": 148,
    "pct": 100
   },
   "reading": {
@@ -102,8 +102,8 @@
   }
  },
  "total": {
-  "items": 12422,
-  "tagged": 12422,
+  "items": 12458,
+  "tagged": 12458,
   "pct": 100
  },
  "errors": 0

@@ -15,7 +15,9 @@ class RemoteFlags(private val rc: FirebaseRemoteConfig = FirebaseRemoteConfig.ge
         rc.fetch().addOnSuccessListener { /* activated on next start */ }
         rc.activate()
     }
-    override fun bool(k: FlagKey) = rc.getBoolean(k.key)
-    override fun long(k: FlagKey) = Flags.clamp(k, rc.getLong(k.key))
-    override fun string(k: FlagKey): String = rc.getString(k.key)
+    /** setDefaultsAsync is asynchronous: until it has run, Firebase answers false / 0 / "" – use the generated default then. */
+    private fun unset(k: FlagKey) = rc.getValue(k.key).source == FirebaseRemoteConfig.VALUE_SOURCE_STATIC
+    override fun bool(k: FlagKey) = if (unset(k)) Flags.Defaults.bool(k) else rc.getBoolean(k.key)
+    override fun long(k: FlagKey) = if (unset(k)) Flags.Defaults.long(k) else Flags.clamp(k, rc.getLong(k.key))
+    override fun string(k: FlagKey): String = if (unset(k)) Flags.Defaults.string(k) else rc.getString(k.key)
 }
