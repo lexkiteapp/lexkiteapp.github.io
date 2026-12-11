@@ -48,6 +48,7 @@
       </div>
       <div class="card">
         <textarea class="input" id="lt" rows="14" style="font-size:1rem;line-height:1.7" placeholder="${esc(x.open)}">${esc(drafts[id] || '')}</textarea>
+        <div class="progress" role="progressbar" data-lt-bar aria-label="${t('Luyện viết')}" aria-valuemin="0" aria-valuemax="150" aria-valuenow="0" style="margin-top:.5rem"><i style="width:0%"></i></div>
         <div class="row between" style="margin-top:.5rem"><div class="row"><span class="chip" id="ltWc"></span><button class="btn sm" id="ltTimer">⏱ 20:00</button></div>
           <div class="row"><a class="btn sm" href="#/model/gt-${x.id}">📄 ${t('Xem bài mẫu')}</a><button class="btn sm primary" id="ltCheck" data-lk-primary>✅ ${t('Kiểm tra')}</button></div></div>
         <div id="ltRes" style="margin-top:.8rem"></div>
@@ -60,7 +61,7 @@
     const ta = $('#lt');
     App.lazy('nxs').catch(() => {}); // tải sẵn: màn kết có bước tiếp ngay khi bấm Kiểm tra
     let saveT = null, timer = null;
-    const count = () => { const n = wc(ta.value); $('#ltWc').textContent = t('{n} từ', { n }); $('#ltWc').classList.toggle('ok', n >= 150); };
+    const count = () => { const n = wc(ta.value); $('#ltWc').textContent = t('{n} từ', { n }); $('#ltWc').classList.toggle('ok', n >= 150); const b = $('[data-lt-bar]'); if (b && b.firstElementChild) { b.setAttribute('aria-valuenow', Math.min(n, 150)); b.firstElementChild.style.width = Math.min(100, Math.round(n / 1.5)) + '%'; } };
     ta.oninput = () => { count(); clearTimeout(saveT); saveT = setTimeout(async () => { const d = await Store.get('letterDrafts', {}); d[id] = ta.value; Store.set('letterDrafts', d); }, 600); };
     count();
     const tm = v => { const b = $('#ltTimer'); if (!b) return false; const d = b.querySelector('[data-tm]'); if (d) d.textContent = v; else b.textContent = '⏱ ' + v; b.setAttribute('aria-pressed', String(!!timer)); return true; }; // bản Stitch: icon riêng, chữ số ở [data-tm]

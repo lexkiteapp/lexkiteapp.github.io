@@ -55,7 +55,7 @@ public enum PracticeEngine {
     /// pool(src) – `cards` in deck order (web `Object.values(state.cards)`).
     public static func pool(_ src: String?, cards all: [JSON], catalog: TopicCatalog = TopicCatalog(), now: Int64, clock: VocabClock,
                             shuffle: ([JSON]) -> [JSON] = { $0 }) -> [JSON] {
-        let cards = all.filter { $0.t("vi") }
+        let cards = all.filter { $0.t("vi") || $0.t("def") || $0.t("gl") }
         let end = clock.endOfToday(now)
         var list: [JSON]
         switch src ?? "" {
@@ -86,6 +86,14 @@ public enum PracticeEngine {
         ("\\bi'm\\b", "i am"), ("'re\\b", " are"), ("'ve\\b", " have"), ("'ll\\b", " will"), ("\\blet's\\b", "let us"), ("\\b(it|he|she|that|there|what|who|where|here)'s\\b", "$1 is"), ("'d\\b", " would")]
     static func rx(_ s: String, _ pat: String, _ with: String) -> String { s.replacingOccurrences(of: pat, with: with, options: .regularExpression) }
     static func collapse(_ s: String) -> String { s.split(whereSeparator: { $0.isWhitespace }).joined(separator: " ") }
+    /// UK → US spelling, sure stems only (choice-kit.js us)
+    static let usSpelling: [(String, String)] = [("^(un|dis|mis)?(col|fav|hon|lab|neighb|behavi|flav|hum|rum|harb|arm|vap|vig|od|splend|endeav|parl|sav|tum|glam)our", "$1$2or"),
+        ("^(\\w*(?:cent|theat|met|lit|fib|meag|spect|calib|somb))re(s?)$", "$1er$2"),
+        ("^(\\w*(?:organ|real|recogn|apolog|critic|emphas|minim|maxim|summar|util|special|general|modern|standard|priorit|memor|civil|visual|final))is(e[drs]?|ing|ations?)$", "$1iz$2"),
+        ("^(\\w*(?:anal|paral|catal))ys(e[drs]?|ing)$", "$1yz$2"),
+        ("^(trave|cance|labe|mode|leve|counse|jewe|marve)ll(ed|ing|ers?)$", "$1l$2"),
+        ("^(\\w*(?:dial|catal|anal))ogue(s?)$", "$1og$2"),
+        ("^grey", "gray")]
     /// forgiving form of a typed answer: case, curly quotes, outer quotes/brackets, final punctuation, contractions
     public static func canon(_ s: String?) -> String {
         var x = collapse((s ?? "").precomposedStringWithCanonicalMapping.lowercased()
@@ -95,7 +103,9 @@ public enum PracticeEngine {
         x = rx(x, "[.!?,;:\u{2026}]+$", "")
         x = rx(x, "\\s+([.,!?;:])", "$1").trimmingCharacters(in: .whitespacesAndNewlines)
         for (re, to) in contractions { x = rx(x, re, to) }
-        return collapse(x)
+        x = rx(x.decomposedStringWithCanonicalMapping, "[\\u0300-\\u0302\\u0308\\u0327]", "").precomposedStringWithCanonicalMapping
+        x = collapse(rx(x, "[-\\u2010\\u2011\\u2013]+", " "))
+        return x.split(separator: " ").map { w in usSpelling.reduce(String(w)) { rx($0, $1.0, $1.1) } }.joined(separator: " ")
     }
     /// edit distance with adjacent swaps counted once; > 1 apart in length = 2
     static func lev(_ a: String, _ b: String) -> Int {

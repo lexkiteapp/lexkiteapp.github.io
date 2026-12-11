@@ -61,14 +61,17 @@
   // ---------- Chấm ----------
   const plain = s => String(s || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/[£$€]/g, '').replace(/(\d),(\d{3})/g, '$1$2').replace(/[.,!?;:"“”()]/g, ' ').replace(/\s+/g, ' ').trim();
   const norm = s => plain(s).replace(/^(the|a|an) /, '');
-  // Số có dấu ngăn (7.45, 3.50, 10:30, 1/11) tính là MỘT số khi đếm giới hạn từ, như quy ước IELTS
-  const words = s => plain(String(s || '').replace(/(\d)[.:/](\d)/g, '$1$2')).split(' ').filter(Boolean).length;
+  // Số có dấu ngăn (7.45, 3.50, 10:30, 1/11) và số điện thoại viết cách (07896 221 447), a.m./p.m. tính là MỘT từ khi đếm giới hạn từ, như quy ước IELTS
+  const words = s => plain(String(s || '').replace(/(\d)[.:/](\d)/g, '$1$2').replace(/(\d)[ -]+(?=\d)/g, '$1').replace(/\b([ap])\. ?m\b\.?/gi, '$1m')).split(' ').filter(Boolean).length;
   function gradeGap(it, limit, given) {
     if (!given || !given.trim()) return { ok: false, empty: true };
     const over = limit && words(given) > limit;
-    const key = g.QEN ? g.QEN.key : norm; // QEN (cpack/qe/norm.js): Anh/Mỹ, số chữ↔số, gạch nối; thiếu gói → so như cũ
-    return { ok: !over && it.a.some(a => norm(a) === norm(given) || key(a) === key(given)), over };
+    const key0 = g.QEN ? g.QEN.key : norm, pre = it.tl ? 'x ' : '', key = s => key0(pre + s); // QEN (cpack/qe/norm.js): Anh/Mỹ, số chữ↔số, gạch nối; thiếu gói → so như cũ
+    return { ok: !over && it.a.some(a => norm(pre + a) === norm(pre + given) || key(a) === key(given)), over };
   }
+  // Giới hạn theo lời đề: "NO MORE THAN TWO WORDS AND/OR A NUMBER" = 2 từ + 1 số (dữ liệu chỉ ghi limit 2)
+  const limitOf = gr => { const m = /\b(ONE|TWO|THREE) WORDS? AND\/OR A NUMBER/i.exec(`${gr.title || ''} ${gr.instr || ''}`); return gr.limit && m ? Math.max(gr.limit, { one: 2, two: 3, three: 4 }[m[1].toLowerCase()]) : gr.limit; };
+  // gradeGap: it.tl = bài ngôn ngữ khác tiếng Anh (chính tả es/fr/pt): không bỏ "A/The" đầu câu ("A veces…" thiếu A là sai)
   const numsOf = p => p.groups.flatMap(gr => gr.type === 'multi' ? gr.n : gr.items.map(i => i.n));
 
   // Trả về { n: { ok, given, answer, cue, q } } cho mọi câu
@@ -87,7 +90,7 @@
         if (gr.type === 'mcq') { const v = $(`input[name="q${it.n}"]:checked`, root); const given = v ? +v.value : null; res[it.n] = { ok: given === it.a, given: given == null ? '' : L[given], answer: L[it.a] + '. ' + it.options[it.a], cue: it.cue, q: it.q, type: 'mcq', kind, alts: [String(it.a)], stm: gr.photo ? it.options : null }; }
         else if (TF[gr.type]) { const v = $(`input[name="q${it.n}"]:checked`, root); const given = v ? v.value : ''; res[it.n] = { ok: given === it.a, given, answer: it.a, cue: it.cue, q: it.text, type: gr.type, kind, alts: [it.a] }; }
         else if (gr.type === 'match' || gr.type === 'summarybank') { const v = el ? el.value : ''; const opt = gr.bank ? gr.bank[L.indexOf(it.a)] : gr.options.find(o => code(o) === it.a); res[it.n] = { ok: v === it.a, given: v, answer: it.a + (gr.bank ? ' – ' + opt : opt && label(opt) ? ' – ' + label(opt) : ''), type: 'match', cue: it.cue, q: it.text, kind, alts: [it.a] }; }
-        else { const v = el ? el.value.trim() : ''; const r = gradeGap(it, gr.limit, v); res[it.n] = { ok: r.ok, over: r.over, given: v, answer: it.a[0], cue: it.cue, q: it.text || it.q, type: 'gap', kind, alts: it.a, limit: gr.limit }; }
+        else { const v = el ? el.value.trim() : ''; const lim = limitOf(gr), r = gradeGap(it, lim, v); res[it.n] = { ok: r.ok, over: r.over, given: v, answer: it.a[0], cue: it.cue, q: it.text || it.q, type: 'gap', kind, alts: it.a, limit: lim }; }
       });
     });
     return res;
@@ -241,5 +244,5 @@
   const answered = (root, q) => { const el = itemOf(root, q); return !!el && [...el.querySelectorAll('input, select')].some(i => i.type === 'radio' || i.type === 'checkbox' ? i.checked : i.value.trim()); };
   // Lời giải 3 phần chuẩn chữa đề: 📍 đoạn chứa đáp án · 🔁 từ khóa câu hỏi ↔ paraphrase trong bài · 💡 vì sao
   const explainHtml = e => !e ? '' : `<div class="qx">${e.para ? `<div class="qx-r"><span class="qx-l">📍 ${t('Vị trí')}</span><span>${t('Đoạn {p}', { p: esc(e.para) })}</span></div>` : ''}${(e.keys || []).length ? `<div class="qx-r"><span class="qx-l">🔁 ${t('Từ khóa ↔ Paraphrase')}</span><span>${e.keys.map(k2 => `<i>${esc(k2[0])}</i> ≈ <b>${esc(k2[1])}</b>`).join('<br>')}</span></div>` : ''}${e.why ? `<div class="qx-r"><span class="qx-l">💡 ${t('Vì sao')}</span><span translate="${XL === 'vi' || (XT && XT[fnv(e.why)]) ? 'no' : 'yes'}"${XL !== 'vi' && !(XT && XT[fnv(e.why)]) ? ' class="tr-wait"' : ''}>${esc(exT(e.why))}</span></div>` : ''}</div>`;
-  g.QE = { exT, explainHtml, itemOf, answered, norm, words, gradeGap, collect, groupHtml, questionsHtml, bind, flagged, mark, numsOf, bandOf, overall, code, label };
+  g.QE = { exT, explainHtml, itemOf, answered, norm, words, limitOf, gradeGap, collect, groupHtml, questionsHtml, bind, flagged, mark, numsOf, bandOf, overall, code, label };
 })(typeof self !== 'undefined' ? self : this);

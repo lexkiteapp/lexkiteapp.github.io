@@ -34,10 +34,12 @@
     'word-formation': 'form',
   };
   // Nhóm câu theo định dạng QE (qengine.js) – chấm, đánh dấu và "xem chỗ có đáp án" dùng chung với IELTS/TOEIC/TOEFL
+  // Viết lại câu: số từ tối đa theo đúng đề (B2 2–5 · C1 3–6 · C2 3–8)
+  const trMax = p => ({ six: 6, seven: 7, eight: 8 })[(/between \w+ and (\w+) words/i.exec(p.instr || '') || [])[1]] || 5;
   const groupOf = (p, items) => {
     const type = QTYPE[p.type];
     if (type === 'match') return { type, options: p.texts ? p.texts.map(x => `${x.code} ${x.title}`) : p.options, items };
-    if (type === 'form') return { type, limit: ({ 'open-gap': 1, 'word-formation': 1, transformation: 5 })[p.type] || 3, items: items.map(it => ({ ...it, text: it.text || `(${it.n}) ___` })) };
+    if (type === 'form') return { type, limit: ({ 'open-gap': 1, 'word-formation': 1, transformation: trMax(p) })[p.type] || 3, items: items.map(it => ({ ...it, text: it.text || `(${it.n}) ___` })) };
     return { type, items: items.map(it => ({ ...it, q: it.q || `(${it.n})`, options: it.pics ? it.options.map((o, k) => `${it.pics[k]} ${o}`) : it.options })) };
   };
   const head = (title, sub) => `<div class="page-head"><div><h1>${title}</h1>${sub ? `<p class="muted">${sub}</p>` : ''}</div></div>`;

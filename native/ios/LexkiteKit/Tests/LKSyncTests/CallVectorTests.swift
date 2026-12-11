@@ -511,7 +511,7 @@ final class CallVectorTests: XCTestCase {
                 if let sm = st["summary"] { if let S = summary { summaryOK(&r, tag, S, sm, names) } else { r.check(false, "\(tag) a summary") } }
                 if let rw = st["rewards"]?.array {
                     r.eq(rw.count, summary == nil ? 0 : 1, "\(tag) rewards")
-                    if let S = summary, let w = rw.first { r.eq(S.reward, ["spoken": w.i("spoken"), "xp": w.i("xp")], "\(tag) reward") }
+                    if let S = summary, let w = rw.first { r.eq(S.reward, ["spoken": w.i("spoken"), "talks": w.i("talks"), "xp": w.i("xp")], "\(tag) reward") }
                 }
                 if !savedCards.isEmpty || st["cards"] != nil {
                     let want = st.list("cards")
@@ -552,7 +552,7 @@ final class CallVectorTests: XCTestCase {
         for _ in 0..<E.depth(coffee) { session.tapOption(0) }
         rig.flush()
         guard case .summary(let S)? = rig.ended else { return XCTFail("the call ends with its summary") }
-        XCTAssertEqual(S.reward, ["spoken": 0, "xp": 10])
+        XCTAssertEqual(S.reward, ["spoken": 0, "talks": E.depth(coffee), "xp": 10])
         XCTAssertEqual(S.recap.notes, [.speak])
         XCTAssertEqual(S.cards.count, coffee.phrases.count)
         XCTAssertTrue(rig.writes.isEmpty, "a call writes no stored choice by itself")

@@ -5,6 +5,7 @@
   const DAY = 864e5;
   const norm = s => String(s || '').toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9' -]+/g, ' ').replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
   const toks = s => String(s || '').replace(/[“”"]/g, '').split(/\s+/).map(x => x.replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu, '')).filter(Boolean);
+  const tight = s => norm(String(s || '').normalize('NFD').replace(/[\u0300-\u0302\u0308\u0327]/g, '').replace(/([a-z])[-‐‑](?=[a-z])/gi, '$1'));
   const same = (a, b) => norm(a) === norm(b);
   // Bộ sinh ngẫu nhiên có hạt giống (test/demo lặp lại được)
   const rng = seed => { let s = (seed >>> 0) || 1; return () => { s ^= s << 13; s ^= s >>> 17; s ^= s << 5; return ((s >>> 0) % 1e6) / 1e6; }; };
@@ -16,9 +17,9 @@
     const T = toks(sentence), W = toks(word).map(x => x.toLowerCase());
     if (!T.length || !W.length) return null;
     const stem = w => (w.length > 4 ? w.replace(/(e|y)$/, '') : w);
-    const hit = (tok, w, last) => { const x = tok.toLowerCase(); return x === w || (last && x.startsWith(stem(w)) && x.length - w.length <= 3); };
-    for (let i = 0; i + W.length <= T.length; i++) {
-      if (W.every((w, k) => hit(T[i + k], w, k === W.length - 1))) return { i, n: W.length, toks: T, form: T.slice(i, i + W.length).join(' ') };
+    const hit = (tok, w, last, loose) => { const x = tok.toLowerCase(); return x === w || (loose && last && x.startsWith(stem(w)) && x.length - w.length <= 3); };
+    for (const loose of [false, true]) for (let i = 0; i + W.length <= T.length; i++) {
+      if (W.every((w, k) => hit(T[i + k], w, k === W.length - 1, loose))) return { i, n: W.length, toks: T, form: T.slice(i, i + W.length).join(' ') };
     }
     return null;
   }
@@ -256,7 +257,7 @@
     if (it.type === 'build' || it.type === 'tr') return same(Array.isArray(ans) ? ans.join(' ') : ans, it.answer);
     if (it.type === 'match') return ans === true;
     if (it.type === 'write') { const T = toks(ans), has = w => T.some(x => norm(x) === norm(w) || norm(x).startsWith(norm(w).slice(0, 4))); return T.length >= 3 && has(it.answer) && (!it.word2 || has(it.word2)); } // Viết: câu ngắn có từ đích
-    return same(ans, it.answer);
+    return same(ans, it.answer) || (it.type === 'type' && tight(ans) === tight(it.answer)); // gõ: wellbeing = well-being, resume = résumé
   }
 
   /** Phiên: hàng đợi + lỗi cũ (tối đa 2 lần gặp lại/bài) + COMBO + tiến độ (chỉ tăng khi đúng) */

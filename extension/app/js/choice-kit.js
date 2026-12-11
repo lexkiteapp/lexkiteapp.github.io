@@ -104,11 +104,15 @@
   // Sai ≤ 1 ký tự ở từ ≥ 5 chữ (o.typo) → đúng kèm cờ typo để màn gạch chân chỗ sửa. Không đoán nghĩa: chỉ biến thể viết.
   const CONTR = [[/\bcan't\b/g, 'cannot'], [/\bcan not\b/g, 'cannot'], [/\bwon't\b/g, 'will not'], [/\bshan't\b/g, 'shall not'], [/\bain't\b/g, 'is not'], [/n't\b/g, ' not'],
     [/\bi'm\b/g, 'i am'], [/'re\b/g, ' are'], [/'ve\b/g, ' have'], [/'ll\b/g, ' will'], [/\blet's\b/g, 'let us'], [/\b(it|he|she|that|there|what|who|where|here)'s\b/g, '$1 is'], [/'d\b/g, ' would']];
+  // Chính tả Anh → Mỹ (chỉ gốc chắc chắn: four ≠ for, hour giữ nguyên)
+  const us = w => w.replace(/^(un|dis|mis)?(col|fav|hon|lab|neighb|behavi|flav|hum|rum|harb|arm|vap|vig|od|splend|endeav|parl|sav|tum|glam)our/, '$1$2or').replace(/^(\w*(?:cent|theat|met|lit|fib|meag|spect|calib|somb))re(s?)$/, '$1er$2').replace(/^(\w*(?:organ|real|recogn|apolog|critic|emphas|minim|maxim|summar|util|special|general|modern|standard|priorit|memor|civil|visual|final))is(e[drs]?|ing|ations?)$/, '$1iz$2')
+    .replace(/^(\w*(?:anal|paral|catal))ys(e[drs]?|ing)$/, '$1yz$2').replace(/^(trave|cance|labe|mode|leve|counse|jewe|marve)ll(ed|ing|ers?)$/, '$1l$2').replace(/^(\w*(?:dial|catal|anal))ogue(s?)$/, '$1og$2').replace(/^grey/, 'gray');
   const canon = s => {
     let x = String(s == null ? '' : s).normalize('NFC').toLowerCase().replace(/[’‘`´]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ').trim();
     x = x.replace(/^["'(]+|["')]+$/g, '').replace(/[.!?,;:…]+$/, '').replace(/\s+([.,!?;:])/g, '$1').trim();
     for (const [re, to] of CONTR) x = x.replace(re, to);
-    return x.replace(/\s+/g, ' ').trim();
+    // gạch nối = khoảng trắng (well-known), dấu chữ mượn (café, naïve – không bỏ ñ)
+    return x.normalize('NFD').replace(/[\u0300-\u0302\u0308\u0327]/g, '').normalize('NFC').replace(/[-‐‑–]+/g, ' ').replace(/\s+/g, ' ').trim().split(' ').map(us).join(' ');
   };
   // Khoảng cách sửa (Damerau rút gọn: đổi chỗ 2 chữ liền nhau = 1 lỗi, vd. becuase)
   const lev = (a, b) => {

@@ -44,6 +44,7 @@
       if (d.mode === 'learn' && d.items) {
         const now = Date.now(), IX = (g.IELTS_DATA || {}).INDEX || {};
         for (const w of d.items) {
+          if (g.Distract && Distract.isFunc(w)) continue; // and/of/the: dạy trong bài, không thành thẻ ôn
           if (!App.inDeck(w.word)) await App.addWord(IX[w.word.toLowerCase()] || w, null, { silent: true });
           await Core.Cards.patch(w.word, c => { if (c.srs && !c.srs.last) c.srs = { ...c.srs, last: now, due: now + 6e5 }; }).catch(() => {});
         }
