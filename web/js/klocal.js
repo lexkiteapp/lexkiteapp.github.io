@@ -188,8 +188,7 @@
   const ckey = (v, t) => `/__kl/${VER}/${v}/${P.fnv(t)}.wav`; // khóa giả cùng gốc (không bao giờ gọi mạng)
   // Khóa đã có trong cache (đồng bộ cho UI.tts: phát Kokoro từ cache ngay cả khi máy không sinh trực tiếp được)
   const have = new Set(), path = r => { try { return new URL(r.url || r).pathname; } catch (e) { return ''; } };
-  // caches.has trước: máy chưa có kho âm (lần đầu) KHÔNG tạo kho rỗng chỉ để liệt kê – tránh đua với service worker đang cài cache (WebKit: 'Cache API operation failed: Internal error' ở c.keys(), mobile-qa 11/12)
-  if ('caches' in g) caches.has(AUDIO_CACHE).then(h => h && caches.open(AUDIO_CACHE).then(c => c.keys()).then(ks => ks.forEach(k => have.add(path(k))))).catch(() => {});
+  if ('caches' in g) caches.open(AUDIO_CACHE).then(c => c.keys()).then(ks => ks.forEach(k => have.add(path(k)))).catch(() => {});
   const hasAll = (parts, v) => parts.length > 0 && parts.every(t => have.has(ckey(v, t)));
   async function fromCache(v, t) { try { const c = await caches.open(AUDIO_CACHE), r = await c.match(ckey(v, t)); return r ? r.blob() : null; } catch (e) { return null; } }
   async function toCache(v, t, buf) {
