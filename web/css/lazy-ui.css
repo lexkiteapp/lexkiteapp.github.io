@@ -357,7 +357,7 @@ html.native .v2 .w-head { padding-top: env(safe-area-inset-top, 0px); height: au
 .hero-main .hero-chip { background: var(--on-hero-bg); color: var(--on-hero); }
 .hero-avatar { width: 72px; height: 72px; font-size: var(--fs-xl); background: var(--on-hero-bg); }
 /* path: màu chặng s1–s4 = token trộn đen (đủ tương phản chữ trắng cả sáng/tối; frame color.inline-literal) */
-.dp-stage { --stg-s1: color-mix(in srgb, var(--good), black 40%); --stg-s2: color-mix(in srgb, var(--primary), black 40%); --stg-s3: color-mix(in srgb, var(--gold-text), black 35%); --stg-s4: color-mix(in srgb, var(--again-text), black 25%); }
+.dp-stage { --stg-s1: color-mix(in srgb, var(--good), black 40%); --stg-s2: color-mix(in srgb, var(--primary), black 40%); --stg-s3: color-mix(in srgb, var(--gold-text), black 45%); --stg-s4: color-mix(in srgb, var(--again-text), black 35%); }
 .wa-box { margin-top: .8rem; --on-color: #fff; --wa-bad: #e11d48; --wa-ok: #16a34a; --wa-ok-bg: rgba(22, 163, 74, .08); }
 .wa-list { display: grid; gap: var(--sp-2); max-height: 420px; overflow: auto; }
 .wa-it { border: 1px solid var(--line); border-radius: var(--r-sm); padding: .55rem .7rem; background: var(--surface); }
