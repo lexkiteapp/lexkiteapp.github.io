@@ -25,7 +25,7 @@
   // Chặng: <details> (gập/mở, chặng hiện tại mở) – băng màu chặng (--sc, chữ trắng AA) + nội dung lười .dp-body
   P.stage = (st, o) => `<details class="dp-stage group ${K.CARD} overflow-hidden" data-st="${esc(st.id)}"${o.open ? ' open' : ''}>
     <summary class="list-none [&::-webkit-details-marker]:hidden cursor-pointer p-4 flex items-start gap-3 text-[#ffffff] bg-[var(--sc)]" style="--sc:${st.color}">
-      <div class="flex-1 min-w-0"><div class="text-[11px] font-extrabold uppercase tracking-wider opacity-90">${esc(o.lv)}</div><h2 class="tk-display text-lg font-extrabold leading-tight my-0.5 !text-[#ffffff]">${st.name}</h2>
+      <div class="flex-1 min-w-0"><div class="text-[11px] font-extrabold uppercase tracking-wider">${esc(o.lv)}</div><h2 class="tk-display text-lg font-extrabold leading-tight my-0.5 !text-[#ffffff]">${st.name}</h2>
         <div class="text-[13px] leading-snug opacity-95">${st.desc}</div><div class="mt-1.5 text-[12.5px] leading-snug font-semibold opacity-95">🎯 ${st.cando}</div></div>
       <div class="shrink-0 flex flex-col items-end gap-1"><span class="px-2.5 py-1 rounded-lg text-xs font-extrabold tabular-nums bg-[rgba(0,0,0,.18)]">${o.k}/${o.n}</span>${ms('expand_more', 'text-[22px] transition-transform group-open:rotate-180')}</div></summary>
     ${o.rp ? `<a class="${K.CHIP} mx-4 mt-3 stage-rp" href="#/roleplay">🎭 ${esc(t('Luyện nói: tình huống hằng ngày'))}</a>` : ''}<div class="dp-body px-3 pb-4 flex flex-col"></div></details>`;
@@ -34,7 +34,7 @@
   P.unit = (u, k, n, testHref) => `<div class="mt-4 mb-2 mx-1 flex flex-wrap items-center gap-x-3 gap-y-2" data-unit="${esc(u.topic.id)}">
     <span class="text-2xl leading-none" aria-hidden="true">${u.topic.emoji || ''}</span>
     <h3 class="flex-1 min-w-0 m-0 text-[15px] font-extrabold leading-snug ${K.INK}">${esc(u.topic.name)} <span class="text-xs font-bold ${K.MUTED}">· ${esc(t('{a}/{b} ngày', { a: k, b: n }))}</span></h3>
-    ${testHref ? `<a class="${K.CHIP} !min-h-[40px] !text-xs" href="${esc(testHref)}" title="${esc(t('Đã biết các từ này? Đạt ≥ 80% ở bài kiểm tra cuối bài là qua cả bài.'))}">${ms('fast_forward', 'text-[16px]')}${esc(t('Kiểm tra vượt'))}</a>` : ''}
+    ${testHref ? `<a class="${K.CHIP} !text-xs" href="${esc(testHref)}" title="${esc(t('Đã biết các từ này? Đạt ≥ 80% ở bài kiểm tra cuối bài là qua cả bài.'))}">${ms('fast_forward', 'text-[16px]')}${esc(t('Kiểm tra vượt'))}</a>` : ''}
     <div class="basis-full h-2 rounded-full overflow-hidden bg-[var(--surface-2)]" aria-hidden="true"><i class="block h-full rounded-full bg-[#2BA39A]" style="width:${n ? Math.round(k / n * 100) : 0}%"></i></div></div>`;
   P.listOpen = '<ol class="list-none m-0 p-0 flex flex-col" data-days>'; P.listClose = '</ol>';
 
