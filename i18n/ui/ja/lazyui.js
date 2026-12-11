@@ -147,6 +147,7 @@
 "Chuỗi {n} ngày · {xp} XP":"{n} 日の連続記録 · {xp} XP",
 "Chuỗi đã được cứu 🧊":"連続記録を保存しました 🧊",
 "Chào bạn, mình là Ama! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"こんにちは、Amaです！かんたんな質問に答えると、あなた専用のプランを作ります。",
+"Chào bạn, mình là {n}! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"こんにちは、{n}です！かんたんな質問に答えると、あなた専用のプランを作ります。",
 "Chép cả bài":"エッセイ全体を入力します",
 "Chú ý có chủ đích (Noticing)":"気づき（Noticing）",
 "Chúc mừng bạn tốt nghiệp":"友人の卒業を祝う",

@@ -29,7 +29,7 @@ export const t2Key = (id, lang, text) => keys().t2?.[id]?.[lang] || shortOf(text
 // Đề Task 1 "The line graph shows the percentage of…" → "Percentage of…"
 export const t1Key = title => { const s = shortOf(String(title).replace(/^The [a-z ]+? (shows?|illustrates?|compares?|gives?|describes?) (the |how |information about )?/i, ''), 7); return s.charAt(0).toUpperCase() + s.slice(1); };
 
-// Giáo viên trên sàn phần đầu trang (chỉ Ama/Carlos 2D, chạm mép dưới thẻ – không thân mờ)
+// Giáo viên trên sàn phần đầu trang (Chars: Emma/James, chạm mép dưới thẻ – không thân mờ)
 const MOOD = { think: ['ama', 'thinking'], happy: ['carlos', 'happy'], cheer: ['ama', 'cheer'] };
 export const heroTeacher = mood => { const [w, p] = MOOD[mood] || MOOD.happy; return `<span class="vh-t">${teacher(w, p, { size: 220 }).replace(' loading="lazy"', '')}</span>`; };
 
@@ -70,7 +70,7 @@ export const VIS_CSS = `.vart{display:block;flex:none;object-fit:contain}
 .vcn-on::after{content:"×";font-size:20px;line-height:1;color:var(--muted)}.vcn-on[hidden]{display:none}
 .smp .hero2.vh{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;padding:22px 22px 0;background:linear-gradient(160deg,var(--surface) 55%,var(--accent-soft))}
 .vh-c{padding-bottom:22px;min-width:0}
-.vh-t{align-self:end;display:block;width:220px;overflow:hidden;line-height:0}.vh-t img{display:block;width:100%;height:auto;margin-bottom:-13%}
+.vh-t{align-self:end;display:block;width:220px;overflow:hidden;line-height:0}.vh-t img{display:block;width:100%;height:auto;margin-bottom:-13%}.vh-t img.tph{width:70%;margin:0 auto}
 .smp .hero2.vh .stats{margin-top:16px}
 @media (max-width:720px){.smp .hero2.vh{grid-template-columns:minmax(0,1fr) 124px;grid-template-rows:auto auto auto auto;padding:16px 12px 14px 16px;column-gap:4px}.vh-c{display:contents}.vh-c>.kick,.vh-c>h1,.vh-c>.lead{grid-column:1}.vh-t{grid-column:2;grid-row:1/4;width:124px}.smp .hero2.vh .stats{grid-column:1/-1;grid-row:4;margin-top:0;padding-top:12px;border-top:2px solid var(--line);max-width:none;grid-template-columns:repeat(2,minmax(0,1fr))}}
 .stats.vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,108px),1fr));gap:8px;max-width:520px}

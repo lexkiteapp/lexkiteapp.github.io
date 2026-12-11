@@ -24,6 +24,8 @@
 "Nghe câu mẫu":"Örnek cümleyi dinle",
 "Nghe rồi nói theo nhé.":"Dinle, sonra benden sonra tekrar et.",
 "Nhiệm vụ tình huống":"Durum görevi",
+"Nhập vai với Carlos":"Carlos ile rol yapma",
+"Nhập vai với {n}":"{n} ile rol yapma",
 "Nhịp {n}/3":"Vuruş {n}/3",
 "Nói cùng nhịp với cô nhé.":"Benimle aynı tempoda söyle.",
 "Nói rất tốt!":"Harika söyledin!",

@@ -73,7 +73,6 @@
 "Nhóm bộ từ":"Grupos de conjuntos",
 "Nhập bộ thẻ Anki":"Importar baralho do Anki",
 "Nhập bộ thẻ Anki (.apkg) của bạn thành bộ từ để học và ôn.":"Importe seu baralho do Anki (.apkg) como um conjunto para aprender e revisar.",
-"Nhập vai với Carlos":"Role-play com Carlos",
 "Nhớ lâu":"Memória duradoura",
 "Nên luyện tiếp":"Pratique agora",
 "Nên ôn ngay":"RECOMENDADO AGORA",

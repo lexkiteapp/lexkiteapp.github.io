@@ -147,6 +147,7 @@
 "Chuỗi {n} ngày · {xp} XP":"{n}-hari berturut-turut · {xp} XP",
 "Chuỗi đã được cứu 🧊":"Pukulan terselamatkan 🧊",
 "Chào bạn, mình là Ama! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"Halo, aku Ama! Beberapa pertanyaan singkat, lalu aku buatkan rencana khusus untukmu.",
+"Chào bạn, mình là {n}! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"Halo, aku {n}! Beberapa pertanyaan singkat, lalu aku buatkan rencana khusus untukmu.",
 "Chép cả bài":"Ketik seluruh esai",
 "Chú ý có chủ đích (Noticing)":"Memperhatikan (Noticing)",
 "Chúc mừng bạn tốt nghiệp":"Mengucapkan selamat kepada teman atas kelulusannya",

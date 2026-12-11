@@ -147,6 +147,7 @@
 "Chuỗi {n} ngày · {xp} XP":"{n}-दिन का सिलसिला · {xp} एक्सपी",
 "Chuỗi đã được cứu 🧊":"स्ट्रीक सहेजी गई 🧊",
 "Chào bạn, mình là Ama! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"नमस्ते, मैं Ama हूँ! कुछ छोटे सवालों के बाद मैं सिर्फ़ आपके लिए योजना बनाऊँगी।",
+"Chào bạn, mình là {n}! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"नमस्ते, मैं {n} हूँ! कुछ छोटे सवालों के बाद मैं सिर्फ़ आपके लिए योजना बनाऊँगी।",
 "Chép cả bài":"पूरा निबंध टाइप करें",
 "Chú ý có chủ đích (Noticing)":"सचेत ध्यान (Noticing)",
 "Chúc mừng bạn tốt nghiệp":"दोस्त को स्नातक होने पर बधाई",

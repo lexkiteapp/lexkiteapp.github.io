@@ -19,7 +19,6 @@
 "Cuộc gọi luyện nói":"Panggilan latihan bicara",
 "Các hoạt động của ngày":"Aktivitas hari ini",
 "Câu hỏi kiểu đề thi, có giải thích ngay":"Soal gaya ujian dengan penjelasan langsung",
-"Cô Ama":"Bu Ama",
 "Dùng từ trong câu":"Pakai kata dalam kalimat",
 "Dùng từ vừa học trong tình huống thật":"Pakai kata baru dalam situasi nyata",
 "Dễ trước, khó sau: nhận diện → ghép → nghe → dùng trong câu → nói.":"Mudah dulu, lalu lebih sulit: kenali → pasangkan → dengarkan → pakai dalam kalimat → ucapkan.",

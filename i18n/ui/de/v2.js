@@ -73,7 +73,6 @@
 "Nhóm bộ từ":"Set-Gruppen",
 "Nhập bộ thẻ Anki":"Anki-Deck importieren",
 "Nhập bộ thẻ Anki (.apkg) của bạn thành bộ từ để học và ôn.":"Importieren Sie Ihr Anki-Deck (.apkg) als Set zum Lernen und Wiederholen.",
-"Nhập vai với Carlos":"Rollenspiel mit Carlos",
 "Nhớ lâu":"Dauerhaft",
 "Nên luyện tiếp":"Als Nächstes üben",
 "Nên ôn ngay":"JETZT EMPFOHLEN",

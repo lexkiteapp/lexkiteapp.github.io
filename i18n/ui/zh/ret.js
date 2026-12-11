@@ -1,7 +1,6 @@
 /* UI zh – ret (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["zh"] = Object.assign(D["zh"] || {}, {
 "1 rương sẵn sàng":"1 个宝箱可开",
-"Ama: Mỗi ngày một chút!":"Ama：每天一点点！",
 "Bài tiếp theo":"下一课",
 "Băng":"冰",
 "Băng đã giữ chuỗi cho bạn. Một bài nhỏ là học tiếp được.":"冻结让你保持了连胜。一节简短的课程可以让您重新开始。",
@@ -12,7 +11,6 @@
 "Bắt đầu chuỗi hôm nay – một bài nhỏ là đủ.":"从今天开始您的连胜——一节简短的课程就足够了。",
 "Bắt đầu một bài nhỏ":"开始一节小课",
 "Bộ sưu tập":"收藏",
-"Carlos: Thói quen tuyệt vời!":"Carlos：好习惯！",
 "Chuỗi học":"连续学习",
 "Chuỗi tuần: {n}":"每周连续：{n}",
 "Chuỗi {n} ngày vẫn cháy!":"{n} 天连胜仍在燃烧！",
@@ -79,6 +77,8 @@
 "{n} ngày! 🔥":"{n} 天！🔥",
 "{n} phút/ngày":"{n} 分钟/天",
 "{n} rương sẵn sàng":"{n} 个宝箱可开",
+"{n}: Mỗi ngày một chút!":"{n}：每天一点点！",
+"{n}: Thói quen tuyệt vời!":"{n}：好习惯！",
 "Ôn nhanh vài từ":"快速复习",
 "Đã giữ chuỗi cho bạn 🧊":"你的连胜保住了 🧊",
 "Đã giữ {n} ngày":"已坚持 {n} 天",

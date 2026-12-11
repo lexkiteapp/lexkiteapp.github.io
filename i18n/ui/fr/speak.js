@@ -24,6 +24,8 @@
 "Nghe câu mẫu":"Écouter la phrase modèle",
 "Nghe rồi nói theo nhé.":"Écoute, puis répète après moi.",
 "Nhiệm vụ tình huống":"Mission de la scène",
+"Nhập vai với Carlos":"Jeu de rôle avec Carlos",
+"Nhập vai với {n}":"Jeu de rôle avec {n}",
 "Nhịp {n}/3":"Temps {n}/3",
 "Nói cùng nhịp với cô nhé.":"Dis-le en même temps que moi.",
 "Nói rất tốt!":"Très bien dit !",

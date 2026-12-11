@@ -24,6 +24,8 @@
 "Nghe câu mẫu":"Putar kalimat contoh",
 "Nghe rồi nói theo nhé.":"Dengarkan, lalu ikuti ucapanku.",
 "Nhiệm vụ tình huống":"Misi situasi",
+"Nhập vai với Carlos":"Bermain peran dengan Carlos",
+"Nhập vai với {n}":"Bermain peran dengan {n}",
 "Nhịp {n}/3":"Ketukan {n} dari 3",
 "Nói cùng nhịp với cô nhé.":"Ucapkan bersamaku, dengan irama yang sama.",
 "Nói rất tốt!":"Ucapanmu bagus sekali!",

@@ -147,6 +147,7 @@
 "Chuỗi {n} ngày · {xp} XP":"Sequência de {n} dias · {xp} XP",
 "Chuỗi đã được cứu 🧊":"Sequência salva 🧊",
 "Chào bạn, mình là Ama! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"Olá, eu sou a Ama! Algumas perguntas rápidas e monto um plano só para você.",
+"Chào bạn, mình là {n}! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"Olá, eu sou a {n}! Algumas perguntas rápidas e monto um plano só para você.",
 "Chép cả bài":"Digite a redação inteira",
 "Chú ý có chủ đích (Noticing)":"Percepção consciente (Noticing)",
 "Chúc mừng bạn tốt nghiệp":"Parabenizar um amigo pela formatura",

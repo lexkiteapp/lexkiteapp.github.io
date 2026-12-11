@@ -38,7 +38,6 @@ D.en = Object.assign(D.en || {}, {
 "Ngày {n}": "Day {n}",
 "Tiến độ trong ngày": "Today's progress",
 "Các hoạt động của ngày": "Today's activities",
-"Cô Ama": "Ms Ama",
 "+{n} XP": "+{n} XP",
 "≈ {m} phút": "≈ {m} min",
 "Bắt đầu Ngày {n}": "Start Day {n}",

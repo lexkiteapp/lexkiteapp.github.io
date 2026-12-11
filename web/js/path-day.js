@@ -248,7 +248,7 @@
     const done = !nx ? `<div role="status" class="mt-3 rounded-[0.75rem] border p-4 text-center font-bold bg-[color:var(--surface)] border-[color:var(--line)]"><span aria-hidden="true">${UI.icon('party-popper')}</span> ${t('Hoàn thành Ngày {n}!', { n: d.n })}</div>${nextDay ? '' : nextBox(d.tr)}` : '';
     const xpAt = i => { let c = 0; for (let j = 0; j <= i; j++) c += Math.floor(15 / st.length) + (j < 15 % st.length ? 1 : 0); return c; }; // thanh +15 XP của ngày: xong bước i → đạt xpAt(i)/15 (chỉ là tiến tới thưởng; +15 trao 1 lần khi xong cả ngày)
     const root = ST2.mount(view, 'day', {
-      title: t('Ngày {n}', { n: d.n }), sub: d.unit.topic.name, back: t('Quay lại'), lp: t('Tiến độ trong ngày'), la: t('Các hoạt động của ngày'), tn: t('Cô Ama'), teacher: Chars.slot('ama', { pose: 'point', size: 's', lazy: false, tp: 1 }),
+      title: t('Ngày {n}', { n: d.n }), sub: d.unit.topic.name, back: t('Quay lại'), lp: t('Tiến độ trong ngày'), la: t('Các hoạt động của ngày'), tn: Chars.name('ama', 1), teacher: Chars.slot('ama', { pose: 'point', size: 's', lazy: false }),
       n: String(d.n), chip: stage.name, h1: `${t('Ngày {n}', { n: d.n })}: ${d.unit.topic.name}`,
       words: t('{n} từ mới', { n: d.topic.words.length }), dur: t('≈ {m} phút', { m: minsOf(st) }) + (stage.band === '' || !stage.cefr ? '' : ' · CEFR ' + stage.cefr),
       pt: `${cnt} (${pct}%)`, cnt: `${okN}/${st.length} · ${t('+{n} XP', { n: 15 })}`, pct, okN, total: st.length, cta, extra: done,

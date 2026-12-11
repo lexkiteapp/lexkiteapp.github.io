@@ -4,6 +4,7 @@
 // Màu: chỉ token thương hiệu (docs/BRAND-RULES.md, EXTRA_TOKENS) – scripts/test/brand-check.mjs quét cả file này. Nhân vật: chỉ Ama/Carlos 2D (web/teach).
 // Chữ giao diện: S.vi / S.en (các trang này chỉ có 2 bản ngôn ngữ vi + en; x-default = en).
 import { esc } from './site-layout.mjs';
+import { teacherAvatar } from './st-web.mjs';
 import { art, heroTeacher, scrollBtns } from './samples-visual.mjs';
 
 // ---------- Chữ giao diện (vi / en) ----------
@@ -83,7 +84,7 @@ export const phraseCards = rows => `<ol class="phr">${rows.map(([e, v], i) => `<
 export const saveBox = (href, lang) => { const t = S[lang].save; return `<div class="save"><span class="ic" aria-hidden="true">🔖</span><p><strong>${t[0]}</strong><small>${t[1]}</small></p><a class="btn" href="${href}">${t[2]} →</a></div>`; };
 
 // CTA cuối bài có Kit
-export const ctaKit = (href, title, btn, note = '', mood = 'cheer') => `<div class="cta2"><span class="kit"><img src="/teach/${mood === 'happy' ? 'carlos' : 'ama'}/avatar.webp" width="64" height="64" alt="" loading="lazy" decoding="async"></span><p><strong>${title}</strong>${note ? `<small>${note}</small>` : ''}</p><a class="btn" href="${href}">${btn} →</a></div>`;
+export const ctaKit = (href, title, btn, note = '', mood = 'cheer') => `<div class="cta2"><span class="kit"><img src="${teacherAvatar(mood === 'happy' ? 'carlos' : 'ama')}" width="64" height="64" alt="" loading="lazy" decoding="async"></span><p><strong>${title}</strong>${note ? `<small>${note}</small>` : ''}</p><a class="btn" href="${href}">${btn} →</a></div>`;
 
 // Bài trước / bài sau: [href, tiêu đề] | null
 export const pager2 = (prev, next, lang, topic = false) => { const t = S[lang]; if (!prev && !next) return '';

@@ -73,7 +73,6 @@
 "Nhóm bộ từ":"Set grupları",
 "Nhập bộ thẻ Anki":"Anki destesini içe aktar",
 "Nhập bộ thẻ Anki (.apkg) của bạn thành bộ từ để học và ôn.":"Anki destenizi (.apkg) öğrenmek ve tekrar etmek için set olarak içe aktarın.",
-"Nhập vai với Carlos":"Carlos ile rol yapma",
 "Nhớ lâu":"Kalıcı",
 "Nên luyện tiếp":"Sıradaki çalışma",
 "Nên ôn ngay":"ŞİMDİ ÖNERİLİR",

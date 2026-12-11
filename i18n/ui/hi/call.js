@@ -28,6 +28,7 @@
 "Dừng nghe":"सुनना बंद करें",
 "Gõ câu trả lời":"अपना उत्तर लिखें",
 "Gọi cho Ama & Carlos":"Ama और Carlos को कॉल करें",
+"Gọi cho {a} & {b}":"{a} और {b} को कॉल करें",
 "Gọi hỏi thuê căn hộ":"किराए के अपार्टमेंट के लिए कॉल",
 "Gọi ngay":"अभी कॉल करें",
 "Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"डिवाइस पर व्याकरण जाँचकर्ता (Harper) का अतिरिक्त सुझाव।",

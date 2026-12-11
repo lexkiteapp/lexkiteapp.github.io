@@ -41,6 +41,7 @@
 "Kết quả phong cách tiếng Anh":"Hasil gaya bahasa Inggrismu",
 "Luyện TOEIC với từ vựng công sở":"Latihan TOEIC dengan kosakata kantor",
 "Luyện nói & đóng vai tình huống qua cuộc gọi với Ama và Carlos":"Latihan berbicara & bermain peran lewat panggilan video dengan Ama dan Carlos",
+"Luyện nói & đóng vai tình huống qua cuộc gọi với {a} và {b}":"Latihan berbicara & bermain peran lewat panggilan video dengan {a} dan {b}",
 "Luyện phản xạ nghe – nói":"Latihan refleks mendengar & berbicara",
 "Làm thêm lượt nữa":"Main satu ronde lagi",
 "Lướt tìm ý chính, trả lời vừa đủ ý rồi giải quyết việc khác 💼":"Mencari poin penting, membalas secukupnya, lalu lanjut kerja 💼",

@@ -1,7 +1,6 @@
 /* UI ar – ret (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ar"] = Object.assign(D["ar"] || {}, {
 "1 rương sẵn sàng":"صندوق واحد جاهز",
-"Ama: Mỗi ngày một chút!":"Ama: القليل كل يوم!",
 "Bài tiếp theo":"الدرس التالي",
 "Băng":"جليد",
 "Băng đã giữ chuỗi cho bạn. Một bài nhỏ là học tiếp được.":"أبقى التجميد خطك. درس واحد قصير يجعلك تنطلق مرة أخرى.",
@@ -12,7 +11,6 @@
 "Bắt đầu chuỗi hôm nay – một bài nhỏ là đủ.":"ابدأ خطك اليوم - درس واحد قصير يكفي.",
 "Bắt đầu một bài nhỏ":"ابدأ درسًا قصيرًا",
 "Bộ sưu tập":"المجموعة",
-"Carlos: Thói quen tuyệt vời!":"Carlos: عادة رائعة!",
 "Chuỗi học":"السلسلة",
 "Chuỗi tuần: {n}":"سلسلة الأسابيع: {n}",
 "Chuỗi {n} ngày vẫn cháy!":"سلسلة {n} يوم ما زالت مشتعلة!",
@@ -79,6 +77,8 @@
 "{n} ngày! 🔥":"{n} يوم! 🔥",
 "{n} phút/ngày":"{n} د/يوم",
 "{n} rương sẵn sàng":"{n} صناديق جاهزة",
+"{n}: Mỗi ngày một chút!":"{n}: القليل كل يوم!",
+"{n}: Thói quen tuyệt vời!":"{n}: عادة رائعة!",
 "Ôn nhanh vài từ":"مراجعة سريعة",
 "Đã giữ chuỗi cho bạn 🧊":"سلسلتك بأمان 🧊",
 "Đã giữ {n} ngày":"{n} يوم محقق",

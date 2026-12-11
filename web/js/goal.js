@@ -77,7 +77,7 @@
   const FOCUS = () => ({ listening: t('Phần 3–4: bám ý người nói'), reading: t('Đọc lướt tìm ý nhanh'), writing: t('Task 2: liên kết ý'), speaking: t('Trôi chảy & từ nối') });
   // Bố cục bám mẫu Stitch "band_score_exam_readiness" (brand/stitch/readiness-*.jpg, cổng scripts/test/stitch-diff.mjs)
   async function readiness(g, cur, wl, hrs, next) {
-    const ex = g.exam, [, mn, mx] = SCALE[ex], lab = v => App.goalLabel({ exam: ex, target: v }), who = new Date().getDate() % 2 ? 'ama' : 'carlos', WHO = who === 'ama' ? 'Ama' : 'Carlos';
+    const ex = g.exam, [, mn, mx] = SCALE[ex], lab = v => App.goalLabel({ exam: ex, target: v }), who = new Date().getDate() % 2 ? 'ama' : 'carlos', WHO = Chars.name(who);
     const img = w => ST.tImg(w);
     let real = false, bands = null, hist = [];
     if (ex === 'ielts' || ex === 'ieltsgt') { hist = (await Core.Store.get('mocks', [])) || []; const m = hist[0]; if (m && m.overall) { real = true; bands = m.bands || null; } else real = !!(state.settings.placement || {}).band; }

@@ -147,6 +147,7 @@
 "Chuỗi {n} ngày · {xp} XP":"Racha de {n} días · {xp} XP",
 "Chuỗi đã được cứu 🧊":"Racha salvada 🧊",
 "Chào bạn, mình là Ama! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"¡Hola, soy Ama! Unas preguntas rápidas y prepararé un plan solo para ti.",
+"Chào bạn, mình là {n}! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"¡Hola, soy {n}! Unas preguntas rápidas y prepararé un plan solo para ti.",
 "Chép cả bài":"Escribe el ensayo completo",
 "Chú ý có chủ đích (Noticing)":"Atención consciente (Noticing)",
 "Chúc mừng bạn tốt nghiệp":"Felicitar a un amigo por su graduación",

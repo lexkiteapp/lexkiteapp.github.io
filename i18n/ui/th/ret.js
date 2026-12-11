@@ -1,7 +1,6 @@
 /* UI th – ret (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["th"] = Object.assign(D["th"] || {}, {
 "1 rương sẵn sàng":"หีบพร้อม 1 ใบ",
-"Ama: Mỗi ngày một chút!":"Ama: ทีละนิดทุกวัน!",
 "Bài tiếp theo":"บทเรียนถัดไป",
 "Băng":"น้ำแข็ง",
 "Băng đã giữ chuỗi cho bạn. Một bài nhỏ là học tiếp được.":"การแช่แข็งทำให้สตรีคของคุณคงอยู่ บทเรียนสั้น ๆ บทหนึ่งจะทำให้คุณก้าวต่อไปได้อีกครั้ง",
@@ -12,7 +11,6 @@
 "Bắt đầu chuỗi hôm nay – một bài nhỏ là đủ.":"เริ่มต้นเส้นทางของคุณวันนี้ – บทเรียนสั้น ๆ บทเดียวก็เพียงพอแล้ว",
 "Bắt đầu một bài nhỏ":"เริ่มบทเรียนสั้น ๆ",
 "Bộ sưu tập":"คอลเลกชัน",
-"Carlos: Thói quen tuyệt vời!":"Carlos: นิสัยที่ยอดเยี่ยม!",
 "Chuỗi học":"สตรีค",
 "Chuỗi tuần: {n}":"สถิติรายสัปดาห์: {n}",
 "Chuỗi {n} ngày vẫn cháy!":"สตรีค {n} วันยังลุกโชน!",
@@ -79,6 +77,8 @@
 "{n} ngày! 🔥":"{n} วัน! 🔥",
 "{n} phút/ngày":"{n} นาที/วัน",
 "{n} rương sẵn sàng":"หีบพร้อม {n} ใบ",
+"{n}: Mỗi ngày một chút!":"{n}: ทีละนิดทุกวัน!",
+"{n}: Thói quen tuyệt vời!":"{n}: นิสัยที่ยอดเยี่ยม!",
 "Ôn nhanh vài từ":"ทบทวนด่วน",
 "Đã giữ chuỗi cho bạn 🧊":"สตรีคของคุณปลอดภัย 🧊",
 "Đã giữ {n} ngày":"รักษาได้ {n} วัน",
