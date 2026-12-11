@@ -72,7 +72,7 @@
     // 🏫 Lớp học (giáo viên/học sinh)
     nxs: ['js/i18n/en/nextstep.js', 'js/next-step.js'],
     league: ['js/league.js'],
-    d0: ['js/i18n/en/tphoto.js', 'cpack/teacher/photo.js', 'js/d0.js'], // 📏 đo D1/D7/phút·ngày theo nhóm cờ (docs/specs/funnel.md §D0) – nạp cùng 'sync'
+    d0: ['js/d0.js'], // 📏 đo D1/D7/phút·ngày theo nhóm cờ (docs/specs/funnel.md §D0) – nạp cùng 'sync'
     sync: ['js/firebase-config.js', 'js/sync.js'], // tài khoản & đồng bộ: ngoài khung app, nạp ngay sau lần vẽ đầu (đã đăng nhập) hoặc lúc rảnh (khách) – docs/specs/byte-diet.md
     classroom: ['js/i18n/en/classroom.js', 'js/classroom.js'],
     criteria: ['js/i18n/en/criteria.js', 'js/criteria.js'],
@@ -92,7 +92,7 @@
     d2: ['cpack/d2/tomorrow.js'], // 🌙 kết bài có lý do quay lại: "Ngày mai" + xin quyền nhắc (nhóm thử D2; nạp từ remind.js)
     mail: ['cpack/mail-app/mail.js'], // email nhắc học (remind.js mailSync)
     install: ['js/i18n/en/install.js', 'js/install-sheet.js'], // 📲 mời cài app ở khoảnh khắc giá trị (docs/INSTALL-GROWTH.md)
-    settings: ['js/i18n/en/tphoto.js', 'cpack/teacher/photo.js', 'js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'js/st/v2/settings.js', 'js/settings.js'], // ⚙️ khung Stitch v2 (mục lục nhóm hàng) + trang Cài đặt
+    settings: ['js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'js/st/v2/settings.js', 'js/settings.js'], // ⚙️ khung Stitch v2 (mục lục nhóm hàng) + trang Cài đặt
     // 🔥 lớp giữ thói quen – luôn nạp cùng gói 'streak' (mỗi file chỉ thuộc 1 gói) struct: ['js/structures.js'], // 🧩 nhận diện cấu trúc (tải lười, ra khỏi khung app 20/10)
     badges: ['cpack/badges/svg.js'], // 🏅 15 huy hiệu SVG phẳng (LKBadge.svg) – kết bài, chuỗi ngày, lên chặng
     streak: ['js/streak-ui.js'],
@@ -128,7 +128,7 @@
     placement: ['js/placement.js'], // 🧭 Kiểm tra đầu vào thích ứng (ước tính band + khoảng tin cậy)
     outcome: ['js/i18n/en/outcomes.js', 'js/writecheck-rules.js', 'cpack/outcomes/forms.js', 'cpack/outcomes-app/outcomes-core.js', 'cpack/outcomes-app/outcomes.js'],
     // 🇪🇸 Luyện tiếng TBN (spanish-course.md W2b); dữ liệu cpack/es
-    espr: ['js/i18n/en/tphoto.js', 'cpack/teacher/photo.js', 'js/i18n/en/espr.js', 'js/i18n/en/lesson.js', 'js/i18n/en/v2.js', 'js/st/common.js', 'js/st/lesson.js', 'js/st/v2/runtime.js', 'js/st/v2/lesson-question.js', 'cpack/st/v2/ex-frame.js', 'cpack/st/v2/ex-match.js', 'cpack/st/v2/word-intro.js', 'cpack/wordintro/wi.js', 'cpack/speakwrite/sw.js', 'js/st/v2/feedback-correct.js', 'js/st/v2/feedback-wrong.js', 'js/st/v2/lesson-complete.js', 'js/qengine.js', 'js/skill-acc.js', 'js/i18n/en/arrange.js', 'js/i18n/en/lcardui.js', 'js/word-arrange.js', 'cpack/es/dr.js', 'cpack/es/px.js', 'js/espr.js', 'cpack/es-app/pron-ui.js'],
+    espr: ['js/i18n/en/espr.js', 'js/i18n/en/lesson.js', 'js/i18n/en/v2.js', 'js/st/common.js', 'js/st/lesson.js', 'js/st/v2/runtime.js', 'js/st/v2/lesson-question.js', 'cpack/st/v2/ex-frame.js', 'cpack/st/v2/ex-match.js', 'cpack/st/v2/word-intro.js', 'cpack/wordintro/wi.js', 'cpack/speakwrite/sw.js', 'js/st/v2/feedback-correct.js', 'js/st/v2/feedback-wrong.js', 'js/st/v2/lesson-complete.js', 'js/qengine.js', 'js/skill-acc.js', 'js/i18n/en/arrange.js', 'js/i18n/en/lcardui.js', 'js/word-arrange.js', 'cpack/es/dr.js', 'cpack/es/px.js', 'js/espr.js', 'cpack/es-app/pron-ui.js'],
     frpx: ['cpack/fr/px.js'], // chủ đề + cặp tối thiểu + IPA phát âm tiếng Pháp (cpack/es-app/pron-ui.js chung engine es; french-course.md W3)
     ptpx: ['packs/tl/pt/px.js'], // phát âm pt-BR (pron-ui.js bảng TLX; portuguese-course.md W3), ngoài cpack
     ptpr: ['packs/tl/pt/drill/dr.js'], // câu luyện ngữ pháp pt-BR A1–B2 (js/espr.js bảng TLC; portuguese-course.md W2), ngoài cpack
@@ -188,20 +188,23 @@
     ustat: ['js/i18n/en/ux1b.js', 'js/i18n/en/v2b.js', 'cpack/st2/stats.js', 'cpack/ux1/stats.js'],
     // ux1 = lõi chung (mọi trang bật cờ ux1 nạp); mỗi màn Stitch nằm gói riêng u1* và chỉ nạp cùng trang cần nó (app.js UX1_SCR; trang lạ nạp đủ như cũ) – LCP #/path #/review #/dict #/me bớt 25–50 KB
     ux1: ['js/i18n/en/ux1.js', 'js/say-text.js', 'js/i18n/en/v2.js', 'js/st/common.js', 'js/st/home.js', 'js/st/v2/runtime.js', 'js/st/v2/shell.js', 'js/st/v2/streak.js', 'js/ux1.js'],
-    u1home: ['js/i18n/en/tphoto.js', 'cpack/teacher/photo.js', 'js/path-trail.js', 'js/st/v2/path.js', 'js/st/v2/today.js', 'js/st/v2/today-new.js', 'js/st/v2/today-desk.js', 'js/st/v2/today-rail.js', 'cpack/d4/entry.js'], // + D4: bắt Hôm nay dựng xong → nạp gói 'd4' khi ≥ 6 thẻ đến hạn
+    u1home: ['js/path-trail.js', 'js/st/v2/path.js', 'js/st/v2/today.js', 'js/st/v2/today-new.js', 'js/st/v2/today-desk.js', 'js/st/v2/today-rail.js', 'cpack/d4/entry.js'], // + D4: bắt Hôm nay dựng xong → nạp gói 'd4' khi ≥ 6 thẻ đến hạn
     u1rev: ['js/st/v2/review.js'],
     u1prac: ['js/st/v2/practice.js'],
     u1lg: ['js/st/v2/leagues.js'],
     u1ex: ['js/st/v2/exam-readiness.js'],
     u1me: ['js/st/v2/me.js', 'js/ux1-me.js'],
-    lesson: ['js/i18n/en/tphoto.js', 'cpack/teacher/photo.js', 'js/i18n/en/lesson.js', 'js/i18n/en/lcardui.js', 'js/i18n/en/v2.js', 'js/st/common.js', 'js/st/lesson.js', 'js/st/v2/runtime.js', 'js/st/v2/lesson-question.js', 'cpack/st/v2/ex-frame.js', 'cpack/st/v2/ex-match.js', 'cpack/st/v2/word-intro.js', 'cpack/wordintro/wi.js', 'cpack/speakwrite/sw.js', 'js/st/v2/feedback-correct.js', 'js/st/v2/feedback-wrong.js', 'js/st/v2/lesson-complete.js', 'js/st/v2/lsn-levelup.js', 'js/st/v2/story-duo.js', 'js/listen/kvoice.js', 'js/skill-acc.js', 'js/lesson/engine.js', 'js/i18n/en/arrange.js', 'js/word-arrange.js', 'js/lesson/teacher.js', 'cpack/lesson/stories.js', 'cpack/lesson/path-nodes.js', 'cpack/lesson/ex.js', 'js/lesson/ui.js'],
+    lesson: ['js/i18n/en/lesson.js', 'js/i18n/en/lcardui.js', 'js/i18n/en/v2.js', 'js/st/common.js', 'js/st/lesson.js', 'js/st/v2/runtime.js', 'js/st/v2/lesson-question.js', 'cpack/st/v2/ex-frame.js', 'cpack/st/v2/ex-match.js', 'cpack/st/v2/word-intro.js', 'cpack/wordintro/wi.js', 'cpack/speakwrite/sw.js', 'js/st/v2/feedback-correct.js', 'js/st/v2/feedback-wrong.js', 'js/st/v2/lesson-complete.js', 'js/st/v2/lsn-levelup.js', 'js/st/v2/story-duo.js', 'js/listen/kvoice.js', 'js/skill-acc.js', 'js/lesson/engine.js', 'js/i18n/en/arrange.js', 'js/word-arrange.js', 'js/lesson/teacher.js', 'cpack/lesson/stories.js', 'cpack/lesson/path-nodes.js', 'cpack/lesson/ex.js', 'js/lesson/ui.js'],
     lgold: ['cpack/lesson/gold.js'],
     trfast: ['cpack/tr-fast.js'], // dịch câu (phrases.js nạp)
-    dayv2: ['js/i18n/en/tphoto.js', 'cpack/teacher/photo.js', 'js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'js/st/v2/day.js', 'js/characters.js'], // 📅 Khung Stitch v2 của trang buổi học #/day/N (path-day.js page)
+    dayv2: ['js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'js/st/v2/day.js', 'js/characters.js'], // 📅 Khung Stitch v2 của trang buổi học #/day/N (path-day.js page)
     libv2: ['js/i18n/en/v2.js', 'js/i18n/en/watch.js', 'js/st/v2/runtime.js', 'js/st/v2/library.js', 'js/ux1-lib.js'], // 📚 Thư viện (khung Stitch v2 sau cờ ux1; bọc routes.library)
     turbo: ['js/i18n/en/turbo.js', 'cpack/turbo/turbo.js'], // ⚡ Học từ siêu tốc (#/vocab?fast=1)
     vhub: ['js/st/v2/vocab-hub.js', 'js/vocab-hub.js'], // 📚 Tab Từ vựng
     ghub: ['js/i18n/en/v2.js', 'js/st/v2/runtime.js', 'js/st/v2/grammar.js'], // 📐 Hub Ngữ pháp (khung Stitch v2 grammar; mã dựng dữ liệu nằm trong gói grammar)
     confidence: ['js/i18n/en/confidence.js', 'cpack/confidence/data.js', 'js/speech-session.js', 'js/confidence.js'], // 🔥 Nhịp buổi học: chuỗi đúng liền, lỗi chính tả nhỏ, Giải thích, thẻ số liệu cuối lượt, tạm tắt nghe/nói, chế độ khó
   };
+  // 👩‍🏫 Gói có màn hiện giáo viên (Chars.*, ST.tStill/tFace) hoặc đọc cờ TPhoto → ảnh Emma/James nạp TRƯỚC mã của màn. Thêm màn mới → thêm tên gói vào đây (cổng scripts/test/tphoto.mjs đỏ nếu quên). Lõi ux1 không cần: giáo viên của ux1.js chỉ ở Hôm nay = luôn kèm u1home
+  const TEACH = 'u1home d0 settings dayv2 espr lesson call pas goal onb welcome gend placement pathx pron vhub listenv2 readingv2 skillsv2 testsv2 mediate stories say ret remind umist ustat irvdrill diaryvid tlhub esday frday ptday koday quick roleplayv2';
+  for (const k of TEACH.split(' ')) g.LK_BUNDLES[k].unshift('js/i18n/en/tphoto.js', 'cpack/teacher/photo.js', ...(/^(lesson|call)$/.test(k) ? ['cpack/teacher/live.js'] : []));
 })(window);

@@ -41,6 +41,7 @@
 "Kết quả phong cách tiếng Anh":"Результат: ваш стиль английского",
 "Luyện TOEIC với từ vựng công sở":"Подготовка к TOEIC с офисной лексикой",
 "Luyện nói & đóng vai tình huống qua cuộc gọi với Ama và Carlos":"Практикуйте речь и ролевые диалоги в видеозвонке с Ama и Carlos",
+"Luyện nói & đóng vai tình huống qua cuộc gọi với {a} và {b}":"Практикуйте речь и ролевые диалоги в видеозвонке с {a} и {b}",
 "Luyện phản xạ nghe – nói":"Тренировка реакции в аудировании и говорении",
 "Làm thêm lượt nữa":"Сыграть ещё раз",
 "Lướt tìm ý chính, trả lời vừa đủ ý rồi giải quyết việc khác 💼":"Ищу главное, отвечаю по делу и иду дальше 💼",

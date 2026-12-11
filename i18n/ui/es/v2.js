@@ -73,7 +73,6 @@
 "Nhóm bộ từ":"Grupos de sets",
 "Nhập bộ thẻ Anki":"Importar mazo de Anki",
 "Nhập bộ thẻ Anki (.apkg) của bạn thành bộ từ để học và ôn.":"Importa tu mazo de Anki (.apkg) como un set para aprender y repasar.",
-"Nhập vai với Carlos":"Juego de rol con Carlos",
 "Nhớ lâu":"Memoria duradera",
 "Nên luyện tiếp":"Practica ahora",
 "Nên ôn ngay":"RECOMENDADO AHORA",

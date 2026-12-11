@@ -73,7 +73,6 @@
 "Nhóm bộ từ":"مجموعات المجموعات",
 "Nhập bộ thẻ Anki":"استيراد مجموعة Anki",
 "Nhập bộ thẻ Anki (.apkg) của bạn thành bộ từ để học và ôn.":"استورد مجموعة Anki الخاصة بك (.apkg) كمجموعة للتعلّم والمراجعة.",
-"Nhập vai với Carlos":"تقمّص الأدوار مع Carlos",
 "Nhớ lâu":"ذاكرة دائمة",
 "Nên luyện tiếp":"تدرّب تاليًا",
 "Nên ôn ngay":"موصى به الآن",

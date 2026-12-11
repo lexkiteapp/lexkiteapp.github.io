@@ -41,6 +41,7 @@
 "Kết quả phong cách tiếng Anh":"英語スタイル診断の結果",
 "Luyện TOEIC với từ vựng công sở":"ビジネス単語でTOEIC対策",
 "Luyện nói & đóng vai tình huống qua cuộc gọi với Ama và Carlos":"Ama や Carlos とのビデオ通話で、スピーキングとロールプレイを練習",
+"Luyện nói & đóng vai tình huống qua cuộc gọi với {a} và {b}":"{a} や {b} とのビデオ通話で、スピーキングとロールプレイを練習",
 "Luyện phản xạ nghe – nói":"リスニング＆スピーキングの反射トレーニング",
 "Làm thêm lượt nữa":"もう1回プレイ",
 "Lướt tìm ý chính, trả lời vừa đủ ý rồi giải quyết việc khác 💼":"要点を拾い読みして必要なだけ返信し、次の仕事へ 💼",

@@ -147,6 +147,7 @@
 "Chuỗi {n} ngày · {xp} XP":"{n}일 연속 · {xp} XP",
 "Chuỗi đã được cứu 🧊":"연속 저장됨 🧊",
 "Chào bạn, mình là Ama! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"안녕하세요, 저는 Ama예요! 간단한 질문 몇 개에 답하면 나만의 학습 계획을 만들어 드려요.",
+"Chào bạn, mình là {n}! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"안녕하세요, 저는 {n}예요! 간단한 질문 몇 개에 답하면 나만의 학습 계획을 만들어 드려요.",
 "Chép cả bài":"전체 에세이를 입력하세요",
 "Chú ý có chủ đích (Noticing)":"의식적 주목(Noticing)",
 "Chúc mừng bạn tốt nghiệp":"친구의 졸업 축하",

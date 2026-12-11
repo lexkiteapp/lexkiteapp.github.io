@@ -1,7 +1,6 @@
 /* UI id – ret (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["id"] = Object.assign(D["id"] || {}, {
 "1 rương sẵn sàng":"1 peti siap",
-"Ama: Mỗi ngày một chút!":"Ama: Sedikit setiap hari!",
 "Bài tiếp theo":"Pelajaran berikutnya",
 "Băng":"Es",
 "Băng đã giữ chuỗi cho bạn. Một bài nhỏ là học tiếp được.":"Pembekuan mempertahankan pukulan Anda. Satu pelajaran singkat membuat Anda bersemangat lagi.",
@@ -12,7 +11,6 @@
 "Bắt đầu chuỗi hôm nay – một bài nhỏ là đủ.":"Mulailah pukulan Anda hari ini – satu pelajaran singkat sudah cukup.",
 "Bắt đầu một bài nhỏ":"Mulai satu pelajaran singkat",
 "Bộ sưu tập":"Koleksi",
-"Carlos: Thói quen tuyệt vời!":"Carlos: Kebiasaan hebat!",
 "Chuỗi học":"Runtutan",
 "Chuỗi tuần: {n}":"Rangkaian mingguan: {n}",
 "Chuỗi {n} ngày vẫn cháy!":"Runtutan {n} harimu tetap menyala!",
@@ -79,6 +77,8 @@
 "{n} ngày! 🔥":"{n} hari! 🔥",
 "{n} phút/ngày":"{n} mnt/hari",
 "{n} rương sẵn sàng":"{n} peti siap",
+"{n}: Mỗi ngày một chút!":"{n}: Sedikit setiap hari!",
+"{n}: Thói quen tuyệt vời!":"{n}: Kebiasaan hebat!",
 "Ôn nhanh vài từ":"Ulasan cepat",
 "Đã giữ chuỗi cho bạn 🧊":"Runtutanmu aman 🧊",
 "Đã giữ {n} ngày":"{n} hari terjaga",

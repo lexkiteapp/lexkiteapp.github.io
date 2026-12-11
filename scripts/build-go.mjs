@@ -4,6 +4,7 @@
 // UTM (utm_source|medium|campaign|content|term + c = mã kênh/bài) chỉ giữ khi khớp danh sách an toàn, truyền sang /app/ — không dữ liệu cá nhân trong URL.
 // Dùng: node scripts/build-go.mjs [--check]   (--check: không ghi, lỗi nếu web/go chưa dựng lại – chạy trong npm test)
 import fs from 'node:fs';
+import { teacherAvatar } from './lib/st-web.mjs';
 import { LANG_NAMES, esc, themeHead } from './lib/site-layout.mjs';
 
 const R = new URL('../', import.meta.url), SITE = 'https://lexkite.com';
@@ -96,14 +97,14 @@ ${alts}
 <p class="sub">${esc(d.sub)}</p>
 <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
 <section class="card" id="quiz" aria-live="polite">
-<div class="ask"><img src="/teach/ama/avatar.webp" width="56" height="56" alt="" decoding="async"><p>${esc(d.q)}</p></div>
+<div class="ask"><img src="${teacherAvatar('ama')}" width="56" height="56" alt="" decoding="async"><p>${esc(d.q)}</p></div>
 <div class="pic" aria-hidden="true">${QUIZ[0].e}</div>
 <div class="opts">${QUIZ[0].a.map(w => `<button type="button" class="opt" lang="en">${w}</button>`).join('')}</div>
 <div class="fb" role="status"></div>
 <button type="button" class="btn" id="next" hidden>${esc(d.next)}</button>
 </section>
 <section class="card done" id="done" hidden>
-<img src="/teach/ama/avatar.webp" width="72" height="72" alt="" loading="lazy" style="border-radius:50%">
+<img src="${teacherAvatar('ama')}" width="72" height="72" alt="" loading="lazy" style="border-radius:50%">
 <h2>${esc(d.doneH)}</h2><p>${esc(d.doneP)}</p>
 <a class="btn" href="${appBase}" data-app="${appBase}">${esc(d.cta)}</a>
 </section>

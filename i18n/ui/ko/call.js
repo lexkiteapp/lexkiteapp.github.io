@@ -28,6 +28,7 @@
 "Dừng nghe":"듣기 중지",
 "Gõ câu trả lời":"답변 입력",
 "Gọi cho Ama & Carlos":"Ama & Carlos에게 전화",
+"Gọi cho {a} & {b}":"{a} & {b}에게 전화",
 "Gọi hỏi thuê căn hộ":"아파트 임대 문의 전화",
 "Gọi ngay":"지금 전화",
 "Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"기기 내 문법 검사기(Harper)의 추가 제안입니다.",

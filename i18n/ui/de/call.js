@@ -28,6 +28,7 @@
 "Dừng nghe":"Zuhören beenden",
 "Gõ câu trả lời":"Antwort eingeben",
 "Gọi cho Ama & Carlos":"Ama & Carlos anrufen",
+"Gọi cho {a} & {b}":"{a} & {b} anrufen",
 "Gọi hỏi thuê căn hộ":"Wegen einer Mietwohnung anrufen",
 "Gọi ngay":"Jetzt anrufen",
 "Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"Zusätzlicher Vorschlag der Grammatikprüfung auf dem Gerät (Harper).",

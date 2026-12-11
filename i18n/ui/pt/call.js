@@ -28,6 +28,7 @@
 "Dừng nghe":"Parar de ouvir",
 "Gõ câu trả lời":"Digite sua resposta",
 "Gọi cho Ama & Carlos":"Ligue para Ama e Carlos",
+"Gọi cho {a} & {b}":"Ligue para {a} e {b}",
 "Gọi hỏi thuê căn hộ":"Ligar sobre um apartamento para alugar",
 "Gọi ngay":"Ligar agora",
 "Gợi ý thêm từ bộ kiểm tra ngữ pháp trên máy (Harper).":"Sugestão extra do corretor gramatical no dispositivo (Harper).",

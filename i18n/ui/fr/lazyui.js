@@ -147,6 +147,7 @@
 "Chuỗi {n} ngày · {xp} XP":"{n} jours consécutifs · {xp} XP",
 "Chuỗi đã được cứu 🧊":"Série sauvée 🧊",
 "Chào bạn, mình là Ama! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"Bonjour, je suis Ama ! Quelques questions rapides et je prépare un parcours rien que pour toi.",
+"Chào bạn, mình là {n}! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"Bonjour, je suis {n} ! Quelques questions rapides et je prépare un parcours rien que pour vous.",
 "Chép cả bài":"Tapez l'intégralité de l'essai",
 "Chú ý có chủ đích (Noticing)":"Remarquer (Noticing)",
 "Chúc mừng bạn tốt nghiệp":"Féliciter un ami pour son diplôme",

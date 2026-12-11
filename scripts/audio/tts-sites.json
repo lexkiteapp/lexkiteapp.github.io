@@ -11,7 +11,7 @@
   "web/cpack/stories/comic.js": { "groups": [], "dynamic": "lời thoại truyện tranh LexKite City đọc từng khung qua UI.tts theo giọng nhân vật; mp3 Kokoro từng chương + mốc do stories-audio.yml dựng – chưa có file hoặc file lỗi thì rơi về UI.tts" },
   "web/cpack/stories/ui.js": { "groups": [], "dynamic": "câu truyện/podcast (content/stories) đọc từng câu qua UI.tts giọng Ama/Carlos; file Kokoro dựng sẵn từng chương + mốc câu do stories-audio.yml (scripts/stories/render-audio.mjs) – chương chưa có file hoặc file lỗi thì UI.tts rơi về engine đọc động" },
   "web/js/lesson/teacher.js": { "engine": "LessonTeacher.say → UI.tts giọng nhân vật" },
-  "web/cpack/teacher/photo.js": { "engine": "giáo viên ảnh Emma/James (cờ tphoto): say → câu Kokoro dựng sẵn qua LKAudio/KVoice, thiếu file → UI.tts giọng nhân vật (Emma = Ama, James = Carlos)" },
+  "web/cpack/teacher/live.js": { "engine": "giáo viên ảnh Emma/James (cờ tphoto): say → câu Kokoro dựng sẵn qua LKAudio/KVoice, thiếu file → UI.tts giọng nhân vật (Emma = Ama, James = Carlos)" },
   "web/js/grammar.js": { "groups": ["grammar", "gold-examples"] },
   "web/cpack/irregular/table.js": { "groups": ["irregular"], "dynamic": "dạng đơn lẻ (went, gone) đọc qua UI.speak: phần lớn chưa có file riêng, rơi về engine đọc động" },
   "web/cpack/irregular/drill.js": { "groups": ["irregular"] },

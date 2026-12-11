@@ -31,7 +31,7 @@
 "Chào buổi chiều!":"Bon après-midi !",
 "Chào buổi sáng!":"Bonjour !",
 "Chào buổi tối!":"Bonsoir !",
-"Chào bạn, mình là Ama! Cùng sẵn sàng qua 3 bước nhỏ nhé.":"Bonjour, je suis Ama ! Préparons-nous en 3 petites étapes.",
+"Chào bạn, mình là {n}! Cùng sẵn sàng qua 3 bước nhỏ nhé.":"Bonjour, je suis {n} ! Préparons-nous en 3 petites étapes.",
 "Chưa có điểm":"Pas encore de note",
 "Chưa có điểm dự đoán":"Pas encore de score estimé",
 "Chưa luyện":"Pas encore pratiqué",

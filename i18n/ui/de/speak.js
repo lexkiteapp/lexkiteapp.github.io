@@ -24,6 +24,8 @@
 "Nghe câu mẫu":"Mustersatz anhören",
 "Nghe rồi nói theo nhé.":"Hör zu und sprich mir nach.",
 "Nhiệm vụ tình huống":"Szenen-Mission",
+"Nhập vai với Carlos":"Rollenspiel mit Carlos",
+"Nhập vai với {n}":"Rollenspiel mit {n}",
 "Nhịp {n}/3":"Takt {n} von 3",
 "Nói cùng nhịp với cô nhé.":"Sprich es im gleichen Takt mit mir.",
 "Nói rất tốt!":"Super gesprochen!",

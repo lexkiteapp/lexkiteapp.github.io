@@ -147,6 +147,7 @@
 "Chuỗi {n} ngày · {xp} XP":"{n} 天连续 · {xp} XP",
 "Chuỗi đã được cứu 🧊":"连胜已保存🧊",
 "Chào bạn, mình là Ama! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"你好，我是 Ama！回答几个简单的问题，我就为你制定专属学习计划。",
+"Chào bạn, mình là {n}! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"你好，我是 {n}！回答几个简单的问题，我就为你制定专属学习计划。",
 "Chép cả bài":"输入整篇作文",
 "Chú ý có chủ đích (Noticing)":"有意注意（Noticing）",
 "Chúc mừng bạn tốt nghiệp":"祝贺朋友毕业",

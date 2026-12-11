@@ -1,7 +1,6 @@
 /* UI de – ret (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["de"] = Object.assign(D["de"] || {}, {
 "1 rương sẵn sàng":"1 Truhe bereit",
-"Ama: Mỗi ngày một chút!":"Ama: Jeden Tag ein bisschen!",
 "Bài tiếp theo":"Nächste Lektion",
 "Băng":"Eis",
 "Băng đã giữ chuỗi cho bạn. Một bài nhỏ là học tiếp được.":"Ein Serien-Schutz hat Ihre Serie gerettet. Eine kurze Lektion bringt Sie wieder in Schwung.",
@@ -12,7 +11,6 @@
 "Bắt đầu chuỗi hôm nay – một bài nhỏ là đủ.":"Starten Sie Ihre Serie noch heute – eine kurze Lektion reicht.",
 "Bắt đầu một bài nhỏ":"Eine kurze Lektion starten",
 "Bộ sưu tập":"Kollektion",
-"Carlos: Thói quen tuyệt vời!":"Carlos: Tolle Gewohnheit!",
 "Chuỗi học":"Serie",
 "Chuỗi tuần: {n}":"Wochenserie: {n}",
 "Chuỗi {n} ngày vẫn cháy!":"Ihre {n}-Tage-Serie lebt!",
@@ -79,6 +77,8 @@
 "{n} ngày! 🔥":"{n} Tage! 🔥",
 "{n} phút/ngày":"{n} Min./Tag",
 "{n} rương sẵn sàng":"{n} Truhen bereit",
+"{n}: Mỗi ngày một chút!":"{n}: Jeden Tag ein bisschen!",
+"{n}: Thói quen tuyệt vời!":"{n}: Tolle Gewohnheit!",
 "Ôn nhanh vài từ":"Kurz wiederholen",
 "Đã giữ chuỗi cho bạn 🧊":"Ihre Serie ist sicher 🧊",
 "Đã giữ {n} ngày":"{n} Tage geschafft",

@@ -41,6 +41,7 @@
 'Mặc định Lexkite không gửi âm thanh của bạn đi đâu.': 'By default, Lexkite never sends your audio anywhere.',
 'Trả lời bằng cách chạm gợi ý hoặc gõ phím.': 'Answer by tapping a suggestion or typing.',
 'Gọi cho Ama & Carlos': 'Call Ama & Carlos',
+'Gọi cho {a} & {b}': 'Call {a} & {b}',
 'Cuộc gọi video luyện nói: giáo viên hỏi, bạn trả lời bằng giọng nói. Câu hỏi rẽ nhánh theo câu trả lời, lỗi được sửa nhẹ nhàng, cuối cuộc gọi có tổng kết và luyện lại câu yếu.': 'Video-call speaking practice: your teacher asks, you answer out loud. The questions follow your answers, mistakes are corrected gently, and every call ends with a recap and a retry of your weak lines.',
 'Lọc theo kỳ thi': 'Filter by exam',
 'Cuộc gọi với {name}': 'Call with {name}',

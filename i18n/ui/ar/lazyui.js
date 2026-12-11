@@ -147,6 +147,7 @@
 "Chuỗi {n} ngày · {xp} XP":"{n}-خط يوم · {xp} XP",
 "Chuỗi đã được cứu 🧊":"تم حفظ الخط 🧊",
 "Chào bạn, mình là Ama! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"مرحبًا، أنا Ama! بضعة أسئلة سريعة وسأضع خطة خاصة بك.",
+"Chào bạn, mình là {n}! Vài câu hỏi nhanh để mình lên lộ trình riêng cho bạn nhé.":"مرحبًا، أنا {n}! بضعة أسئلة سريعة وسأضع خطة خاصة بك.",
 "Chép cả bài":"اكتب المقال كله",
 "Chú ý có chủ đích (Noticing)":"الملاحظة الواعية (Noticing)",
 "Chúc mừng bạn tốt nghiệp":"تهنئة صديق بالتخرج",

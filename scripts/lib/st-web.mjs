@@ -3,7 +3,7 @@
 //   CSS biên dịch sẵn: web/css/st-w-<trang>.css (node scripts/build-stitch-css.mjs) → nhúng vào <style> (không thêm request, không CDN).
 //   Chữ tĩnh: khóa Việt → web/js/i18n/<lang>/v2web.js (pipeline i18n chung: i18n-fixed.json + i18n-fix.mjs, 15 ngôn ngữ).
 //   1 DOM cho cả sáng/tối (class lt:/dk: = prefers-color-scheme, như app). Giáo viên chỉ qua chars() (web/teach/characters.json – Ama/Carlos 2D).
-import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm'; import { hk } from './i18n-pack.mjs';
+import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm'; import { hk } from './i18n-pack.mjs'; import { DEFAULTS } from '../../functions/api/config.js';
 
 const ROOT = process.cwd(), cache = new Map();
 const load = f => { if (!cache.has(f)) cache.set(f, fs.readFileSync(path.join(ROOT, f), 'utf8')); return cache.get(f); };
@@ -48,18 +48,31 @@ export function protos(k, lang = 'en') { const g = { self: { ST2: {} } }; vm.run
 //   pager { label, links [{ href, label, rel }] } – vào chỗ nút "Load more" (không có link → ẩn)
 //   cta { kicker, h, p, chips [chữ], btn [href, chữ], ext [href, chữ] } – thẻ kêu gọi cuối; ext = nút add-on (data-ext-cta="hub" hidden, ext-cta.js mở trên Chromium máy tính)
 
-// Giáo viên 2D: CHỈ qua Chars.* (web/js/characters.js – nguồn duy nhất, như app) → ảnh tĩnh tư thế, nền trong suốt, không khung/hào quang.
+// Giáo viên: CHỈ qua Chars.* như app. Mặc định = ảnh Emma/James (web/cpack/teacher/photo.js chạy thật trên Chars); DEFAULTS.tphoto = '0' (functions/api/config.js) + dựng lại → về bộ 2D.
 let CH = null;
-const chars = () => { if (!CH) { const g = {}; vm.runInNewContext(load('web/js/characters.js'), { self: g }); CH = g.Chars; } return CH; };
+export const PHOTO = DEFAULTS.tphoto !== '0';
+const chars = () => {
+  if (CH) return CH;
+  const g = { location: { search: '', hash: '' }, localStorage: { getItem: k => (k === 'lk.tphoto' ? (PHOTO ? '1' : '0') : null), setItem() {} } };
+  vm.runInNewContext(load('web/js/characters.js'), { self: g }); if (PHOTO) vm.runInNewContext(load('web/cpack/teacher/photo.js'), { self: g, localStorage: g.localStorage, location: g.location, navigator: {} });
+  return (CH = g.Chars);
+};
+/** Ảnh đại diện vuông (trang /go): src tuyệt đối. */
+export const teacherAvatar = who => '/' + chars().avatar(who);
 export function teacher(who, pose, { size = 240, cls = 'chr', alt } = {}) {
-  const C = chars(); return C.img(who, { pose, size, cls, alt: alt ?? C.name(who), lazy: true }).replace(/src="teach\//g, 'src="/teach/');
+  const C = chars(); return C.img(who, { pose, size, cls, alt: alt ?? C.name(who), lazy: true }).replace(/src="(teach|cpack)\//g, 'src="/$1/').replace(/( srcset="|, )cpack\//g, '$1/cpack/').replace(/ data-fb="[^"]*" onerror="[^"]*"/, ''); // trang tĩnh: không cần dự phòng 2D
 }
 // Giáo viên "sống" (landing): Chars.idle(who) – poster mắt mở (khung 554×480, width/height giữ tỉ lệ → CLS 0) + vòng nghỉ 1–3 s VP9 alpha TẮT TIẾNG.
 //   Video không có src lúc tải (data-src) → không tốn băng thông trước khi trang xong; /js/site.js (IDLE_JS) gắn nguồn sau 'load', chỉ khi trình duyệt
 //   phát được VP9 và người dùng không bật giảm chuyển động; đang phát mới hiện (opacity) → Safari/iOS (mp4 xếp chồng alpha cần WebGL) giữ poster.
 export const IDLE_W = 554, IDLE_H = 480;
 export function teacherIdle(who, { w = 240, cls = '', alt, eager = false } = {}) {
-  const C = chars(), I = C.idle(who), h = Math.round(w * IDLE_H / IDLE_W), src = x => '/' + x;
+  const C = chars(), load_ = eager ? ' fetchpriority="high"' : ' loading="lazy"';
+  if (PHOTO) { // ảnh nửa người đứng sau "sàn" của mẫu; cùng chiều cao khung 2D cũ (w × 480/554) → không đẩy bố cục, không tải clip
+    const ih = Math.round(w * IDLE_H / IDLE_W), p = C.poster(who), sz = who === 'carlos' ? [1122, 1397] : [1080, 1397], iw = Math.round(ih * sz[0] / sz[1]);
+    return `<span class="${cls} inline-block" data-teacher="${who}"><img class="block h-auto mx-auto" style="width:${(iw / w * 100).toFixed(1)}%" src="/${p}" srcset="/${p} 320w, /cpack/teacher/${p.split('/')[2]}/hero-480.webp 480w" sizes="${iw}px" alt="${esc(alt ?? C.name(who))}" width="${iw}" height="${ih}" decoding="async"${load_}></span>`;
+  }
+  const I = C.idle(who), h = Math.round(w * IDLE_H / IDLE_W), src = x => '/' + x;
   return `<span class="${cls} inline-block" data-idle><img class="block w-full h-auto" src="${src(I.poster)}" alt="${esc(alt ?? C.name(who))}" width="${w}" height="${h}" decoding="async"${eager ? ' fetchpriority="high"' : ' loading="lazy"'}>` +
     `<video class="absolute inset-0 w-full h-full opacity-0 transition-opacity" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-src="${src(I.webm)}" width="${w}" height="${h}"></video></span>`;
 }

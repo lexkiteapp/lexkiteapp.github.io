@@ -41,6 +41,7 @@
 "Kết quả phong cách tiếng Anh":"ผลสไตล์ภาษาอังกฤษของคุณ",
 "Luyện TOEIC với từ vựng công sở":"ฝึก TOEIC ด้วยคำศัพท์ที่ทำงาน",
 "Luyện nói & đóng vai tình huống qua cuộc gọi với Ama và Carlos":"ฝึกพูดและเล่นบทบาทสมมติผ่านวิดีโอคอลกับ Ama และ Carlos",
+"Luyện nói & đóng vai tình huống qua cuộc gọi với {a} và {b}":"ฝึกพูดและเล่นบทบาทสมมติผ่านวิดีโอคอลกับ {a} และ {b}",
 "Luyện phản xạ nghe – nói":"ฝึกไหวพริบการฟังและการพูด",
 "Làm thêm lượt nữa":"เล่นอีกรอบ",
 "Lướt tìm ý chính, trả lời vừa đủ ý rồi giải quyết việc khác 💼":"อ่านหาใจความสำคัญ ตอบเท่าที่จำเป็น แล้วทำงานต่อ 💼",

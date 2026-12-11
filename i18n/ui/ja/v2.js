@@ -73,7 +73,6 @@
 "Nhóm bộ từ":"セットのグループ",
 "Nhập bộ thẻ Anki":"Ankiデッキを取り込む",
 "Nhập bộ thẻ Anki (.apkg) của bạn thành bộ từ để học và ôn.":"Ankiデッキ（.apkg）をセットとして取り込み、学習と復習に使えます。",
-"Nhập vai với Carlos":"Carlos とロールプレイ",
 "Nhớ lâu":"長期記憶",
 "Nên luyện tiếp":"次に練習",
 "Nên ôn ngay":"今おすすめ",

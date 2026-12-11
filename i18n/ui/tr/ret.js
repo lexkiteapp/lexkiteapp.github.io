@@ -1,7 +1,6 @@
 /* UI tr – ret (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["tr"] = Object.assign(D["tr"] || {}, {
 "1 rương sẵn sàng":"1 sandık hazır",
-"Ama: Mỗi ngày một chút!":"Ama: Her gün biraz!",
 "Bài tiếp theo":"Sonraki ders",
 "Băng":"Buz",
 "Băng đã giữ chuỗi cho bạn. Một bài nhỏ là học tiếp được.":"Donma serinizi korudu. Kısa bir ders sizi tekrar harekete geçirir.",
@@ -12,7 +11,6 @@
 "Bắt đầu chuỗi hôm nay – một bài nhỏ là đủ.":"Serinize bugün başlayın; kısa bir ders yeterlidir.",
 "Bắt đầu một bài nhỏ":"Kısa bir derse başla",
 "Bộ sưu tập":"Koleksiyon",
-"Carlos: Thói quen tuyệt vời!":"Carlos: Harika alışkanlık!",
 "Chuỗi học":"Seri",
 "Chuỗi tuần: {n}":"Haftalık seri: {n}",
 "Chuỗi {n} ngày vẫn cháy!":"{n} günlük serin devam ediyor!",
@@ -79,6 +77,8 @@
 "{n} ngày! 🔥":"{n} gün! 🔥",
 "{n} phút/ngày":"{n} dk/gün",
 "{n} rương sẵn sàng":"{n} sandık hazır",
+"{n}: Mỗi ngày một chút!":"{n}: Her gün biraz!",
+"{n}: Thói quen tuyệt vời!":"{n}: Harika alışkanlık!",
 "Ôn nhanh vài từ":"Hızlı tekrar",
 "Đã giữ chuỗi cho bạn 🧊":"Serin güvende 🧊",
 "Đã giữ {n} ngày":"{n} gün tamam",

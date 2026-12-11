@@ -1,7 +1,6 @@
 /* UI ko – ret (nhóm tải lười). Nguồn dễ đọc: sửa ở đây rồi chạy node scripts/i18n-pack.mjs. */
 (function (g) { const D = g.I18N_DICT = g.I18N_DICT || {}; D["ko"] = Object.assign(D["ko"] || {}, {
 "1 rương sẵn sàng":"상자 1개 준비됨",
-"Ama: Mỗi ngày một chút!":"Ama: 매일 조금씩!",
 "Bài tiếp theo":"다음 레슨",
 "Băng":"얼음",
 "Băng đã giữ chuỗi cho bạn. Một bài nhỏ là học tiếp được.":"동결로 인해 연속 기록이 유지되었습니다. 짧은 레슨 하나로 다시 시작하게 됩니다.",
@@ -12,7 +11,6 @@
 "Bắt đầu chuỗi hôm nay – một bài nhỏ là đủ.":"오늘부터 연속 학습을 시작하세요. 짧은 레슨 한 번이면 충분합니다.",
 "Bắt đầu một bài nhỏ":"짧은 레슨 시작하기",
 "Bộ sưu tập":"컬렉션",
-"Carlos: Thói quen tuyệt vời!":"Carlos: 멋진 습관이에요!",
 "Chuỗi học":"연속 학습",
 "Chuỗi tuần: {n}":"주간 연속 기록: {n}",
 "Chuỗi {n} ngày vẫn cháy!":"{n}일 연속 기록이 살아 있어요!",
@@ -79,6 +77,8 @@
 "{n} ngày! 🔥":"{n}일! 🔥",
 "{n} phút/ngày":"하루 {n}분",
 "{n} rương sẵn sàng":"상자 {n}개 준비됨",
+"{n}: Mỗi ngày một chút!":"{n}: 매일 조금씩!",
+"{n}: Thói quen tuyệt vời!":"{n}: 멋진 습관이에요!",
 "Ôn nhanh vài từ":"빠른 복습",
 "Đã giữ chuỗi cho bạn 🧊":"연속 기록을 지켰어요 🧊",
 "Đã giữ {n} ngày":"{n}일 유지",
