@@ -1,6 +1,6 @@
 {
- "url": "http://127.0.0.1:38823/en/",
- "at": "2026-12-07T13:41:42.062Z",
+ "url": "http://127.0.0.1:33021/en/",
+ "at": "2026-12-11T09:46:26.737Z",
  "runs": 5,
  "method": "median-of-5 local dist",
  "scores": {
@@ -10,10 +10,10 @@
   "seo": 100
  },
  "metrics": {
-  "first-contentful-paint": "1.4 s",
+  "first-contentful-paint": "1.2 s",
   "largest-contentful-paint": "1.7 s",
   "total-blocking-time": "0 ms",
   "cumulative-layout-shift": "0.014",
-  "speed-index": "1.4 s"
+  "speed-index": "1.2 s"
  }
 }
