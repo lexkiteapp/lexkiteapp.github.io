@@ -204,7 +204,7 @@ fun StyleLayout(ui: StyleUi, a: StyleActions, onExit: () -> Unit) {
                 VText(t.lv("Gợi ý tính năng dành riêng cho bạn:"), LKType.titlePill)
                 w.lArr("recs").forEach { r ->
                     val x = r.lStrs(); val em = x.lastOrNull().orEmpty().substringBefore(' '); val rest = x.lastOrNull().orEmpty().substringAfter(' ', "")
-                    VChip(em + " " + com.lexkite.app.core.generated.TeacherPhoto.fill(t.lv(rest)), { a.open(x.first().removePrefix("#/")) })
+                    VChip(em + " " + t.lv(rest), { a.open(x.first().removePrefix("#/")) })
                 }
             }
             LAction("🚀 " + t.lv("Bắt đầu lộ trình ngay"), { a.open("path") }, primary = true)

@@ -74,7 +74,7 @@ struct SayList: View {
         }
     }
     private func row(_ r: SayCore.Row) -> some View {
-        let name = TeacherPhoto.name(r.teacher)
+        let name = TeacherRigStore.shared.def.people[r.teacher]?.name ?? r.teacher
         return Button { model.openFirst(r) } label: {
             HStack(spacing: LKSpacing.spaceSm) {
                 SpeakStill(who: r.teacher, pose: "happy").frame(width: 64, height: 64)
@@ -256,7 +256,7 @@ struct SayShareImage: View {
     let s: JSON, it: JSON, meaning: String, tall: Bool, l10n: L10n
     var body: some View {
         let size = SayCore.imageSize(tall: tall)
-        let teacher = s.s("teacher"), name = TeacherPhoto.name(teacher)
+        let teacher = s.s("teacher"), name = TeacherRigStore.shared.def.people[teacher]?.name ?? teacher
         ZStack(alignment: .topLeading) {
             LKColor.inverseSurface.resolve(.light)
             VStack(alignment: .leading, spacing: 28) {

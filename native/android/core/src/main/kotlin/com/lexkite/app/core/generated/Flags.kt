@@ -12,7 +12,6 @@ enum class FlagKey(val key: String) {
     SYNC_D1_FALLBACK("sync_d1_fallback"),
     SYNC_DRIVE_ENABLED("sync_drive_enabled"),
     SYNC_PUSH_EVERY_MS("sync_push_every_ms"),
-    TEACHER_PHOTO_ENABLED("teacher_photo_enabled"),
     TEACHER_RIVE_ENABLED("teacher_rive_enabled"),
     TODAY_BANNER_ENABLED("today_banner_enabled"),
     VOCAB_IMG("vocab_img"),
@@ -38,8 +37,6 @@ object FlagDefaults {
     const val SYNC_DRIVE_ENABLED: Boolean = false
     /** Batch interval for background pushes (same cadence as web LK_SYNC) */
     const val SYNC_PUSH_EVERY_MS: Long = 600000L
-    /** Photo teachers Emma / James (same as web tphoto); off → the 2D teachers Ama / Carlos */
-    const val TEACHER_PHOTO_ENABLED: Boolean = true
     /** Animated Rive teacher; off → static 2D pose */
     const val TEACHER_RIVE_ENABLED: Boolean = true
     /** Show signed banners/events on Today */
@@ -52,5 +49,5 @@ object FlagDefaults {
     val SYNC_PUSH_EVERY_MS_RANGE = 60000L..86400000L
     val VOCAB_IMG_PCT_RANGE = 0L..100L
     /** Map for FirebaseRemoteConfig.setDefaultsAsync(). */
-    val ALL: Map<String, Any> = mapOf("ads_enabled" to ADS_ENABLED, "ai_enabled" to AI_ENABLED, "content_max_schema" to CONTENT_MAX_SCHEMA, "content_remote_enabled" to CONTENT_REMOTE_ENABLED, "migration_capacitor_enabled" to MIGRATION_CAPACITOR_ENABLED, "min_supported_app" to MIN_SUPPORTED_APP, "sync_d1_fallback" to SYNC_D1_FALLBACK, "sync_drive_enabled" to SYNC_DRIVE_ENABLED, "sync_push_every_ms" to SYNC_PUSH_EVERY_MS, "teacher_photo_enabled" to TEACHER_PHOTO_ENABLED, "teacher_rive_enabled" to TEACHER_RIVE_ENABLED, "today_banner_enabled" to TODAY_BANNER_ENABLED, "vocab_img" to VOCAB_IMG, "vocab_img_pct" to VOCAB_IMG_PCT)
+    val ALL: Map<String, Any> = mapOf("ads_enabled" to ADS_ENABLED, "ai_enabled" to AI_ENABLED, "content_max_schema" to CONTENT_MAX_SCHEMA, "content_remote_enabled" to CONTENT_REMOTE_ENABLED, "migration_capacitor_enabled" to MIGRATION_CAPACITOR_ENABLED, "min_supported_app" to MIN_SUPPORTED_APP, "sync_d1_fallback" to SYNC_D1_FALLBACK, "sync_drive_enabled" to SYNC_DRIVE_ENABLED, "sync_push_every_ms" to SYNC_PUSH_EVERY_MS, "teacher_rive_enabled" to TEACHER_RIVE_ENABLED, "today_banner_enabled" to TODAY_BANNER_ENABLED, "vocab_img" to VOCAB_IMG, "vocab_img_pct" to VOCAB_IMG_PCT)
 }

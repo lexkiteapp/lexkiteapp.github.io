@@ -372,8 +372,8 @@ async function sayVectors() {
   const out = { list: [], card: [], mic: [], actions: [] };
   const open = async (arg, o = {}) => {
     const mounts = []; let P;
-    P = await pg({ hash: '#/say', ls: o.ls, learnLang: o.learnLang, lang: o.lang, files: [], ui: { tts: (text, accent, rate, opts) => { (P.say ||= []).push({ text, accent, rate: rate ?? null, voice: opts && opts.voice }); }, ...(o.ui || {}) },
-      sets: sb => { sb.Chars = CHARS; sb.fetch = async () => (o.fetchFail ? { ok: false, status: 500 } : { ok: true, status: 200, json: async () => clone(o.data || SAY) }); sb.matchMedia = () => ({ matches: true }); sb.scrollTo = () => {}; sb.document.onkeydown = null; sb.ST = { esc: s => s };
+    P = await pg({ hash: '#/say', ls: o.ls, learnLang: o.learnLang, lang: o.lang, files: ['web/js/characters.js'], ui: { tts: (text, accent, rate, opts) => { (P.say ||= []).push({ text, accent, rate: rate ?? null, voice: opts && opts.voice }); }, ...(o.ui || {}) },
+      sets: sb => { sb.fetch = async () => (o.fetchFail ? { ok: false, status: 500 } : { ok: true, status: 200, json: async () => clone(o.data || SAY) }); sb.matchMedia = () => ({ matches: true }); sb.scrollTo = () => {}; sb.document.onkeydown = null; sb.ST = { esc: s => s };
         const rootEl = () => { const r = P.E.dom.mkEl('.v2'), main = P.E.dom.mkEl('main'); r.main = main; r.querySelector = s => (s === 'main' ? main : s === '#sFlag' ? P.E.dom.mkEl('#sFlag') : P.E.dom.mkEl(s)); return r; };
         sb.ST2 = { mount: (view, name, d) => { const r = rootEl(); mounts.push({ name, d: NOHTML(clone(d)) }); view.querySelector = s => (s === '.v2' ? r : null); P.root = r; return r; }, tabs: id => id, shell: () => ({ nav: '' }), hdr: () => '' };
         sb.LKFile = { save: async () => 'saved' }; sb.App.need = async () => {}; sb.App.onCleanup = fn => (P.cleanups ||= []).push(fn); sb.UI.modal = () => P.E.dom.mkEl('modal'); }, late: ['web/js/say.js'] });
@@ -421,8 +421,8 @@ async function speakRouteVectors() {
   const out = { situation: [], drill: [], fill: [] };
   const open = async (arg, o = {}) => {
     const mounts = []; let P;
-    P = await pg({ hash: '#/speak', ls: { 'lk.speak': '1', ...(o.ls || {}) }, lang: o.lang, cards: o.cards, files: ['web/js/speak/data.js', 'web/js/speak/score.js'], ui: { tts: (text, accent, rate) => { (P.say ||= []).push({ text, accent, rate: rate ?? null }); }, toast: m => { (P.toasts ||= []).push(tk(m)); }, ...(o.ui || {}) },
-      sets: sb => { sb.Chars = CHARS; sb.ST = { esc: s => String(s) }; sb.ST2 = { mount: (view, name, d) => { mounts.push({ name, d: Object.fromEntries(Object.entries(clone(d)).filter(([k]) => !['teacher'].includes(k))) }); return {}; } }; sb.SpeechRecognition = class {}; sb.MediaRecorder = class {}; sb.navigator.mediaDevices = {};
+    P = await pg({ hash: '#/speak', ls: { 'lk.speak': '1', ...(o.ls || {}) }, lang: o.lang, cards: o.cards, files: ['web/js/characters.js', 'web/js/speak/data.js', 'web/js/speak/score.js'], ui: { tts: (text, accent, rate) => { (P.say ||= []).push({ text, accent, rate: rate ?? null }); }, toast: m => { (P.toasts ||= []).push(tk(m)); }, ...(o.ui || {}) },
+      sets: sb => { sb.ST = { esc: s => String(s) }; sb.ST2 = { mount: (view, name, d) => { mounts.push({ name, d: Object.fromEntries(Object.entries(clone(d)).filter(([k]) => !['teacher'].includes(k))) }); return {}; } }; sb.SpeechRecognition = class {}; sb.MediaRecorder = class {}; sb.navigator.mediaDevices = {};
         sb.App.loadScript = async src => { const f = String(src); P.loaded = (P.loaded || []).concat(f); vm.runInContext(rd('web/' + f), sb, { filename: f }); }; sb.App.onCleanup = () => {}; }, late: ['web/js/speak/app.js'] });
     P.mounts = mounts; await P.routes.speak(arg, new URLSearchParams(o.query || '')); await settle(8); return P;
   };

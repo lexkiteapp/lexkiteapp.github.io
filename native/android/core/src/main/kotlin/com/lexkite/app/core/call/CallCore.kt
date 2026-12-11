@@ -48,8 +48,8 @@ class Call(val raw: JsonObject) {
     val phrases: List<Pair<String, String>> = raw.ga("phrases").map { p -> val a = (p as? JsonArray) ?: JsonArray(emptyList()); a.getOrNull(0).s() to a.getOrNull(1).s() }
     val retry = Js.truthy(raw["retry"])
     fun node(id: String?): CNode? = if (id == null) null else nodes[id]
-    /** The teacher's display name (Chars.name): "ama" → "Emma". */
-    val teacher: String get() = com.lexkite.app.core.generated.TeacherPhoto.name(who)
+    /** The teacher's display name (Chars.name): "ama" → "Ama". */
+    val teacher: String get() = who.replaceFirstChar { it.titlecase() }
     /** The graph as JSON (the shape of the vectors' `retry` output). */
     fun json(): JsonObject { val m = LinkedHashMap<String, JsonElement>(raw); m["nodes"] = JsonObject(nodes.mapValues { it.value.j }); if (start != null) m["start"] = JsonPrimitive(start) else m.remove("start"); return JsonObject(m) }
 }

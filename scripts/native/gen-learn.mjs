@@ -24,7 +24,7 @@ const tk = str => {
 };
 const round = n => Math.round(n * 1e9) / 1e9;
 const NOW = Date.UTC(2026, 0, 5, 9, 0, 0);
-const sliceLit = (src, name, end = '\n  };') => { const a = src.indexOf(`const ${name} = `); const b = src.indexOf(end, a); if (a < 0 || b < 0) throw new Error('const ' + name + ' not found'); return vm.runInNewContext('(' + src.slice(a + `const ${name} = `.length, b + end.length - 1) + ')', { t: x => x, Chars: CHARS }); };
+const sliceLit = (src, name, end = '\n  };') => { const a = src.indexOf(`const ${name} = `); const b = src.indexOf(end, a); if (a < 0 || b < 0) throw new Error('const ' + name + ' not found'); return vm.runInNewContext('(' + src.slice(a + `const ${name} = `.length, b + end.length - 1) + ')', { t: (x, v) => Object.entries(v || {}).reduce((o, [k, n]) => o.replaceAll(`{${k}}`, n), x), Chars: CHARS }); };
 const sliceFn = (src, from, to) => { const a = src.indexOf(from), b = src.indexOf(to, a); if (a < 0 || b < 0) throw new Error('slice ' + from); return src.slice(a, b); };
 
 // ================================================================== #/fix ==================================================================

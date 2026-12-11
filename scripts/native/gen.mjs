@@ -297,62 +297,6 @@ for (const a of teachBundle()) {
   putBin(`${SHARED}/teach/${a.who}/${a.name}`, a.bytes);                     // Android: asset path teach/<who>/<file> (same path as the CDN)
   putBin(`${IOS}/Sources/LKDesign/Resources/teach/${a.who}/${a.name}`, a.bytes);
 }
-// Giáo viên ảnh Emma/James (chủ 11/12): ảnh + bản đồ vai → tên, tư thế → biểu cảm, lấy từ web/cpack/teacher/photo.js. Cờ teacher_photo_enabled tắt → bộ 2D ở trên.
-{
-  const { people, files } = (await import('./chars.mjs')).teacherPhotos(), W = Object.keys(people), src = 'web/cpack/teacher/photo.js (scripts/native/chars.mjs)';
-  for (const f of files) { putBin(`${SHARED}/${f.rel}`, f.bytes); putBin(`${IOS}/Sources/LKDesign/Resources/${f.rel}`, f.bytes); }
-  const DOC = 'Photo teachers: role "ama" = Emma, "carlos" = James (AI-generated illustrations). Same pose → expression map as the web; files are bundled at teach/photo/<id>/<expression>.webp.';
-  put(`${IOS}/Sources/LKCore/Generated/TeacherPhoto.swift`, HEAD(src) + `import Foundation
-
-/// ${DOC}
-public enum TeacherPhoto {
-    public struct Person: Sendable { public let id: String, name: String, flatName: String; public let width: Double, height: Double; /// head + shoulders square (web avatar): left edge and side, as a share of the width
-        public let cropX: Double, cropSide: Double; public let poses: [String: String] }
-    /// Remote flag \`teacher_photo_enabled\`, set once at launch; false → the 2D teachers (kill switch).
-    nonisolated(unsafe) public static var enabled = FlagDefaults.teacherPhotoEnabled
-    public static let people: [String: Person] = [
-${W.map(k => { const x = people[k]; return `        "${k}": Person(id: "${x.id}", name: "${x.name}", flatName: "${x.flat}", width: ${x.w}, height: ${x.h}, cropX: ${x.crop[0]}, cropSide: ${x.crop[1]}, poses: [${Object.entries(x.poses).map(([a, b]) => `"${a}": "${b}"`).join(', ')}]),`; }).join('\n')}
-    ]
-    public static func person(_ who: String) -> Person { people[who] ?? people["ama"]! }
-    /// Display name (web \`Chars.name\`).
-    public static func name(_ who: String) -> String { guard let p = people[who] else { return who.prefix(1).uppercased() + who.dropFirst() }; return enabled ? p.name : p.flatName }
-    /// "{a}" / "{b}" in a text from the content data → the two names.
-    public static func fill(_ s: String) -> String { s.replacingOccurrences(of: "{a}", with: name("ama")).replacingOccurrences(of: "{b}", with: name("carlos")) }
-    public static func expression(_ who: String, pose: String) -> String { person(who).poses[pose] ?? "neutral" }
-    /// Expression while no pose is held: speaking / listening / at rest.
-    public static func base(speaking: Bool, emotion: String) -> String { speaking ? "speak" : emotion == "listen" ? "attentive" : "neutral" }
-    /// Bundle-relative path.
-    public static func file(_ who: String, _ expression: String) -> String { "teach/photo/\\(person(who).id)/\\(expression).webp" }
-}
-`);
-  put('native/android/core/src/main/kotlin/com/lexkite/app/core/generated/TeacherPhoto.kt', HEAD(src) + `package com.lexkite.app.core.generated
-
-/** ${DOC} */
-object TeacherPhoto {
-    /** [cropX] / [cropSide]: head + shoulders square (web avatar), left edge and side as a share of the width. */
-    class Person(val id: String, val name: String, val flatName: String, val width: Double, val height: Double, val cropX: Double, val cropSide: Double, val poses: Map<String, String>)
-
-    /** Remote flag \`teacher_photo_enabled\`, set once at launch; false → the 2D teachers (kill switch). */
-    @Volatile var enabled: Boolean = FlagDefaults.TEACHER_PHOTO_ENABLED
-    val people: Map<String, Person> = mapOf(
-${W.map(k => { const x = people[k]; return `        "${k}" to Person("${x.id}", "${x.name}", "${x.flat}", ${x.w}.0, ${x.h}.0, ${x.crop[0]}, ${x.crop[1]}, mapOf(${Object.entries(x.poses).map(([a, b]) => `"${a}" to "${b}"`).join(', ')})),`; }).join('\n')}
-    )
-    fun person(who: String): Person = people[who] ?: people.getValue("ama")
-
-    /** Display name (web \`Chars.name\`). */
-    fun name(who: String): String { val p = people[who] ?: return who.replaceFirstChar { it.titlecase() }; return if (enabled) p.name else p.flatName }
-    /** "{a}" / "{b}" in a text from the content data → the two names. */
-    fun fill(s: String): String = s.replace("{a}", name("ama")).replace("{b}", name("carlos"))
-    fun expression(who: String, pose: String): String = person(who).poses[pose] ?: "neutral"
-
-    /** Expression while no pose is held: speaking / listening / at rest. */
-    fun base(speaking: Boolean, emotion: String): String = if (speaking) "speak" else if (emotion == "listen") "attentive" else "neutral"
-
-    /** Asset path. */
-    fun file(who: String, expression: String): String = "teach/photo/\${person(who).id}/\$expression.webp"
-}
-`);
-}
 const { lessonVectors } = await import('./gen-lesson.mjs');
 put(`${SHARED}/vectors/lesson.json`, lessonVectors());
 const { audioVectors } = await import('./gen-audio.mjs');

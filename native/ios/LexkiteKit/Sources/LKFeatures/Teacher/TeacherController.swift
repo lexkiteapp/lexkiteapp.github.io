@@ -20,9 +20,6 @@ struct TeacherScene {
     var poseW: Double, faceW: Double
     var size: CGSize
     var palette: [UInt32: Color]
-    /// photo teacher: weighted photos (sum = 1) drawn instead of head / parts / pose
-    var who = "ama", breath = 0.0
-    var photos: [(image: Image, weight: Double)] = []
 }
 
 /// Native 2D teacher (Ama / Carlos): web TeacherRig machine (LKCore/Teacher) driven per displayed frame, drawn by `TeacherView`.
@@ -40,7 +37,6 @@ public final class TeacherController {
     @ObservationIgnored var machine: RigMachine
     @ObservationIgnored var moodState: TeacherMood
     let frozenFrame: RigFrame?
-    @ObservationIgnored var baseFade = TeacherPhotoFade()
     /// frame clock (seconds since the controller was made) – shared with wall-clock speech
     let clock = FrameClock()
     let epoch = Date()
@@ -121,24 +117,10 @@ public final class TeacherController {
 
     func scene(at date: Date) -> TeacherScene { scene(frozenFrame ?? step(now: date.timeIntervalSince(epoch))) }
     func scene(_ f: RigFrame) -> TeacherScene {
-        if art.photo { return photoScene(f) }
         let poseImg = f.poseW > 0 ? f.pose.flatMap { art.drawable($0) } : nil
         let poseW = poseImg == nil ? 0 : f.poseW, faceW = poseImg == nil ? 1 : f.faceW
         return TeacherScene(head: art.head, pose: poseImg, parts: faceW > 0 ? LipFace.parts(rig, who: who, f.s) : [], matrix: TeacherRig.matrix(f, rig: rig),
                             poseW: poseW, faceW: faceW, size: CGSize(width: rig.def.canvas.w, height: rig.def.canvas.h), palette: art.palette)
-    }
-
-    /// Photo teacher: the rest / speaking / listening photo instead of the drawn face, the pose's photo cross-faded over it; only the breath moves.
-    func photoScene(_ f: RigFrame) -> TeacherScene {
-        let w = baseFade.update(TeacherPhoto.base(speaking: f.talking || machine.speaking, emotion: f.emo), now: clock.now, fade: rig.def.fade, instant: reduceMotion)
-        let pose = f.poseW > 0 ? f.pose.flatMap { art.pose($0) } : nil, poseW = pose == nil ? 0 : f.poseW
-        var layers: [(image: Image, weight: Double)] = []
-        func add(_ i: Image?, _ k: Double) { if let i, k > 0 { layers.append((i, k)) } }
-        if let p = baseFade.previous { add(art.shot(p), (1 - poseW) * (1 - w)) }
-        add(art.shot(baseFade.current), (1 - poseW) * w)
-        add(pose, poseW)
-        return TeacherScene(head: nil, pose: nil, parts: [], matrix: [1, 0, 0, 1, 0, 0], poseW: poseW, faceW: 1 - poseW,
-                            size: CGSize(width: rig.def.canvas.w, height: rig.def.canvas.h), palette: [:], who: who, breath: f.breath, photos: layers)
     }
 
     // MARK: speech

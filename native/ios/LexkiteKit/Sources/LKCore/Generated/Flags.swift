@@ -10,7 +10,6 @@ public enum FlagKey: String, CaseIterable, Sendable {
     case syncD1Fallback = "sync_d1_fallback"
     case syncDriveEnabled = "sync_drive_enabled"
     case syncPushEveryMs = "sync_push_every_ms"
-    case teacherPhotoEnabled = "teacher_photo_enabled"
     case teacherRiveEnabled = "teacher_rive_enabled"
     case todayBannerEnabled = "today_banner_enabled"
     case vocabImg = "vocab_img"
@@ -36,8 +35,6 @@ public enum FlagDefaults {
     public static let syncDriveEnabled: Bool = false
     /// Batch interval for background pushes (same cadence as web LK_SYNC)
     public static let syncPushEveryMs: Int = 600000
-    /// Photo teachers Emma / James (same as web tphoto); off → the 2D teachers Ama / Carlos
-    public static let teacherPhotoEnabled: Bool = true
     /// Animated Rive teacher; off → static 2D pose
     public static let teacherRiveEnabled: Bool = true
     /// Show signed banners/events on Today
@@ -47,5 +44,5 @@ public enum FlagDefaults {
     /// Staged rollout % for vocabulary pictures when vocab_img is "" (web vocab_img_pct, default PCT = 10); raise only after the web journey-e2e 'images on' gate (docs/LEXICON.md)
     public static let vocabImgPct: Int = 10
     public static let bounds: [FlagKey: ClosedRange<Int>] = [.contentMaxSchema: 1...1000, .syncPushEveryMs: 60000...86400000, .vocabImgPct: 0...100]
-    public static let all: [FlagKey: Any] = [.adsEnabled: adsEnabled, .aiEnabled: aiEnabled, .contentMaxSchema: contentMaxSchema, .contentRemoteEnabled: contentRemoteEnabled, .migrationCapacitorEnabled: migrationCapacitorEnabled, .minSupportedApp: minSupportedApp, .syncD1Fallback: syncD1Fallback, .syncDriveEnabled: syncDriveEnabled, .syncPushEveryMs: syncPushEveryMs, .teacherPhotoEnabled: teacherPhotoEnabled, .teacherRiveEnabled: teacherRiveEnabled, .todayBannerEnabled: todayBannerEnabled, .vocabImg: vocabImg, .vocabImgPct: vocabImgPct]
+    public static let all: [FlagKey: Any] = [.adsEnabled: adsEnabled, .aiEnabled: aiEnabled, .contentMaxSchema: contentMaxSchema, .contentRemoteEnabled: contentRemoteEnabled, .migrationCapacitorEnabled: migrationCapacitorEnabled, .minSupportedApp: minSupportedApp, .syncD1Fallback: syncD1Fallback, .syncDriveEnabled: syncDriveEnabled, .syncPushEveryMs: syncPushEveryMs, .teacherRiveEnabled: teacherRiveEnabled, .todayBannerEnabled: todayBannerEnabled, .vocabImg: vocabImg, .vocabImgPct: vocabImgPct]
 }

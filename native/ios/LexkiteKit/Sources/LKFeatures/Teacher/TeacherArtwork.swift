@@ -28,18 +28,14 @@ public enum TeacherCueStore {
 final class TeacherArtwork {
     private static var cache: [String: TeacherArtwork] = [:]
     static func shared(_ who: String, rig: Rig) -> TeacherArtwork {
-        let key = TeacherPhoto.enabled ? who + "-photo" : who
-        if let a = cache[key] { return a }
-        let a = TeacherArtwork(who: who, rig: rig, photo: TeacherPhoto.enabled)
-        cache[key] = a
+        if let a = cache[who] { return a }
+        let a = TeacherArtwork(who: who, rig: rig)
+        cache[who] = a
         return a
     }
 
     /// decoded 1108×960 RGBA ≈ 4 MB each → keep the head + the few most recent poses
     static let maxPoses = 4
-    /// photo teacher (640 px, ≈ 2 MB decoded each): every expression of one teacher stays in memory once shown
-    static let maxPhotos = 9
-    let photo: Bool
     let who: String
     let rig: Rig
     let head: Image?
@@ -48,10 +44,10 @@ final class TeacherArtwork {
     private var order: [String] = []
     private var waiters: [String: [@MainActor () -> Void]] = [:]
 
-    init(who: String, rig: Rig, photo: Bool = false) {
-        self.who = who; self.rig = rig; self.photo = photo
+    init(who: String, rig: Rig) {
+        self.who = who; self.rig = rig
         let headFile = rig.def.people[who]?.head ?? "teach/\(who)/\(rig.def.bundle.head)"
-        head = photo ? TeacherPhotoArt.image(who: who, expression: "neutral") : Self.bundledImage(headFile)
+        head = Self.bundledImage(headFile)
         var colors: [RigColor] = [LipFace.white]
         let R = rig.face(who), S = rig.style(who)
         colors += [R.skin, R.ink, S.lip, S.lipHi, S.line, S.inner, S.teeth, S.tongue, S.tongueSh]
@@ -83,27 +79,18 @@ final class TeacherArtwork {
     private func remember(_ pose: String, _ img: Image) {
         poses[pose] = img
         order.removeAll { $0 == pose }; order.append(pose)
-        while order.count > (photo ? Self.maxPhotos : Self.maxPoses) { poses[order.removeFirst()] = nil }
+        while order.count > Self.maxPoses { poses[order.removeFirst()] = nil }
     }
 
     /// Ready image for a pose (memory or bundled, synchronous); nil when it still has to come from the network.
     func pose(_ pose: String) -> Image? {
-        if photo { return shot(TeacherPhoto.expression(who, pose: pose)) }
         if let i = poses[pose] { remember(pose, i); return i }
         guard isBundled(pose), let i = Self.bundledImage(stillPath(pose)) else { return nil }
         remember(pose, i)
         return i
     }
-    /// Photo teacher: one bundled expression (always offline, never fetched).
-    func shot(_ expression: String) -> Image? {
-        if expression == "neutral" { return head }
-        if let i = poses[expression] { return i }
-        guard let i = TeacherPhotoArt.image(who: who, expression: expression) else { return head }
-        remember(expression, i)
-        return i
-    }
     /// What to draw for a pose: its image, else the rig fallback pose (offline / not fetched yet).
-    func drawable(_ pose: String) -> Image? { photo ? self.pose(pose) : poses[pose] ?? self.pose(pose) ?? self.pose(rig.def.bundle.fallbackPose) }
+    func drawable(_ pose: String) -> Image? { poses[pose] ?? self.pose(pose) ?? self.pose(rig.def.bundle.fallbackPose) }
 
     /// Loads a pose (bundled → disk → CDN). Calls `done` on the main actor when an image (or the fallback) is ready.
     func load(_ pose: String, done: @escaping @MainActor () -> Void) {

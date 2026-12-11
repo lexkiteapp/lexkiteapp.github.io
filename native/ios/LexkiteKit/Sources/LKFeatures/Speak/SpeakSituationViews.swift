@@ -52,7 +52,7 @@ struct SpeakSituationView: View {
         mastery(h)
         if !h.addon.isEmpty { addon(h) }
         SkillAction(title: t(.speakSpBatDauLuyenNoi), icon: "mic.fill", primary: true) { onRoute(AppRoute("speak", arg: model.id + "/drill")) }
-        SkillAction(title: t(.speakSpNhapVaiVoiN, ["n": TeacherPhoto.name("carlos")]), icon: "person.2.fill") { onRoute(AppRoute("roleplay")) }
+        SkillAction(title: t(.speakSpNhapVaiVoiCarlos), icon: "person.2.fill") { onRoute(AppRoute("roleplay")) }
         if !h.culture.isEmpty {
             Button { model.cultureOpen.toggle() } label: {
                 SkillNote(icon: "info.circle", text: t(.ideasCultureNote)).frame(minHeight: 44, alignment: .leading)
@@ -208,7 +208,7 @@ struct SpeakDrillView: View {
             HStack(alignment: .bottom, spacing: LKSpacing.spaceSm) {
                 SpeakTeacher(controller: model.teacher)
                 VStack(alignment: .leading, spacing: 4) {
-                    Text(t(.speakSpCoN, ["n": TeacherPhoto.name("ama")])).lkText(LKType.labelBadge).textCase(.uppercase).foregroundStyle(LKColor.secondary.resolve(scheme))
+                    Text(t(.speakSpCoN, ["n": "Ama"])).lkText(LKType.labelBadge).textCase(.uppercase).foregroundStyle(LKColor.secondary.resolve(scheme))
                     Text(verbatim: SpeakText.render(.string(d.say.key), t)).studyText(LKType.titlePill).fixedSize(horizontal: false, vertical: true)
                     if !d.gloss.isEmpty { Text(verbatim: d.gloss).studyText(LKType.bodySm, LKColor.onSurfaceVariant).fixedSize(horizontal: false, vertical: true) }
                 }

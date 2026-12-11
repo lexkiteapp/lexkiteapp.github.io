@@ -40,43 +40,7 @@ final class ParityC05Tests: XCTestCase {
         return stride(from: 3, to: buf.count, by: 4).reduce(0) { $0 + (buf[$1] > 16 ? 1 : 0) }
     }
 
-    /// Photo teachers (default): bundled photos for every pose, names + kill switch, placement, base cross-fade, weights, pixels.
-    func testPhotoTeachers() throws {
-        XCTAssertTrue(TeacherPhoto.enabled)
-        XCTAssertEqual(["ama", "carlos", "leo"].map(TeacherPhoto.name), ["Emma", "James", "Leo"])
-        for who in ["ama", "carlos"] {
-            let p = TeacherPhoto.person(who)
-            for e in Set(p.poses.values).union(["neutral", "speak", "attentive"]) { XCTAssertNotNil(TeacherPhotoArt.image(who: who, expression: e), "\(who) \(e)") }
-            let full = TeacherPhotoFit(p, boxW: 220, boxH: 190), face = TeacherPhotoFit(p, boxW: 56, boxH: 68)
-            XCTAssertEqual(full.clipH, 190, accuracy: 1e-9); XCTAssertEqual(full.clipW, 190 * p.width / p.height, accuracy: 1e-9)
-            XCTAssertEqual(face.clipW, 56, accuracy: 1e-9); XCTAssertEqual(face.clipH, 68, accuracy: 1e-9)
-            XCTAssertTrue(face.imageX < 0 && face.imageX + face.imageW > 56 && face.imageY == 0 && face.imageH > 68)
-            for (shape, pose) in [("X", nil), ("D", nil), ("X", "cheer")] as [(String, String?)] {
-                let r = ImageRenderer(content: TeacherView(controller: .frozen(who: who, shape: shape, pose: pose)).frame(width: 390, height: 338))
-                r.scale = 1
-                let cg = try XCTUnwrap(r.cgImage), n = opaquePixels(cg), total = cg.width * cg.height
-                XCTAssertTrue(n > total / 10 && n < total, "\(who) \(shape) \(pose ?? "-"): photo on a transparent background")
-            }
-        }
-        XCTAssertEqual(TeacherPhoto.expression("ama", pose: "no-such-pose"), "neutral")
-        var f = TeacherPhotoFade()
-        XCTAssertEqual(f.update("neutral", now: 0, fade: 0.2, instant: false), 1)
-        XCTAssertEqual(f.update("speak", now: 1, fade: 0.2, instant: false), 0); XCTAssertEqual(f.previous, "neutral")
-        XCTAssertEqual(f.update("speak", now: 1.1, fade: 0.2, instant: false), 0.5, accuracy: 1e-9)
-        XCTAssertEqual(f.update("speak", now: 1.3, fade: 0.2, instant: false), 1); XCTAssertNil(f.previous)
-        // a pose fades over the rest photo, weights always add up to 1
-        let c = TeacherController(who: "ama")
-        var now = 0.0
-        _ = run(c, from: &now, 0.1)
-        c.gesture("cheer")
-        for fr in run(c, from: &now, 0.25) { XCTAssertEqual(c.scene(fr).photos.reduce(0) { $0 + $1.weight }, 1, accuracy: 1e-9) }
-        XCTAssertEqual(c.currentPose, "cheer")
-    }
-
-    /// The 2D teachers behind the kill switch (`teacher_photo_enabled` = false).
     func testParityC05() throws {
-        TeacherPhoto.enabled = false
-        defer { TeacherPhoto.enabled = true }
         // 1. both teachers, rig + bundled offline art (head + 10 poses each)
         XCTAssertEqual(Set(rig.def.people.keys), ["ama", "carlos"])
         XCTAssertEqual(rig.def.bundle.poses.count, 10)

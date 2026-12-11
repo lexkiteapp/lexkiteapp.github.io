@@ -299,7 +299,7 @@ private fun GoalStep(k: Chrome, choice: OnbChoice, fresh: Boolean, teacher: @Com
     val c = LocalLKColors.current
     val t = k.t
     StepFrame(k, footer = { NextButton(t(L10nKey.actionContinue), onNext); Text(t(L10nKey.onbGoalSub), style = LKType.labelBadge.toCompose(), color = c.onSurfaceVariant, textAlign = TextAlign.Center) }) {
-        Coach(t(L10nKey.onbGoalQ), if (fresh) t(L10nKey.onbSayGoalPick, mapOf("name" to choice.trackDef.name(t))) else t(L10nKey.onbWelcomeHelloN, mapOf("n" to com.lexkite.app.core.generated.TeacherPhoto.name("ama"))), teacher, if (fresh) "cheer" else "point")
+        Coach(t(L10nKey.onbGoalQ), if (fresh) t(L10nKey.onbSayGoalPick, mapOf("name" to choice.trackDef.name(t))) else t(L10nKey.onbWelcomeHello), teacher, if (fresh) "cheer" else "point")
         for (tr in OnbTracks.all) {
             val on = tr.id == choice.track
             ChoiceCard(on, "onb-track-${tr.id}", trackIcon(tr.id), tr.name(t), tr.sub(t), { if (!on) onChange(choice.copy(track = tr.id, variant = "", level = "")) })

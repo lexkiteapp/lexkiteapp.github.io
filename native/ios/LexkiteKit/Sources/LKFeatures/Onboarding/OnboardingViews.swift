@@ -1,5 +1,4 @@
 import SwiftUI
-import LKCore
 import LKDesign
 import LKStrings
 
@@ -295,7 +294,7 @@ struct OnbWelcomeStep: View {
                 Text(t(.onbWelcomeKicker)).lkText(LKType.labelBadge).textCase(.uppercase).foregroundStyle(LKColor.secondary.resolve(scheme))
                 Text(t(.onbWelcomeH1a) + "\n" + t(.onbWelcomeH1b)).lkText(LKType.displayHeroMobile).foregroundStyle(LKColor.onSurface.resolve(scheme))
                     .accessibilityAddTraits(.isHeader).fixedSize(horizontal: false, vertical: true)
-                OnbTeacherSay(line: t(.onbWelcomeHelloN, ["n": TeacherPhoto.name("ama")]))
+                OnbTeacherSay(line: t(.onbWelcomeHello))
                 Button { services.signInSheet = true } label: {
                     Text(t(.onbWelcomeHaveAccount)).lkText(LKType.titlePill).foregroundStyle(LKColor.secondary.resolve(scheme))
                         .frame(maxWidth: .infinity, minHeight: LKFrame.shared.minTap)
@@ -343,7 +342,7 @@ struct OnbGoalStep: View {
         let flow = services.onboarding
         OnbFrame(step: .goal, primary: t(.actionContinue), primaryEnabled: flow.pick.track != nil, onPrimary: { flow.next() }) {
             VStack(alignment: .leading, spacing: LKSpacing.spaceMd) {
-                OnbTeacherSay(line: t(.onbWelcomeHelloN, ["n": TeacherPhoto.name("ama")]), pose: "point")
+                OnbTeacherSay(line: t(.onbWelcomeHello), pose: "point")
                 Text(t(.onbGoalQ)).lkText(LKType.headlineLg).foregroundStyle(LKColor.onSurface.resolve(scheme)).accessibilityAddTraits(.isHeader)
                 Text(t(.onbGoalSub)).lkText(LKType.bodyMd).foregroundStyle(LKColor.onSurfaceVariant.resolve(scheme))
                 VStack(spacing: LKSpacing.spaceXs) {

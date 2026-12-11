@@ -141,7 +141,7 @@ struct StyleView: View {
                 ForEach(Array(s.list("recs").enumerated()), id: \.offset) { _, r in
                     let a = r.array?.compactMap(\.string) ?? [], em = (a.last ?? "").split(separator: " ", maxSplits: 1).first.map(String.init) ?? "", rest = (a.last ?? "").split(separator: " ", maxSplits: 1).dropFirst().first.map(String.init) ?? ""
                     Button { if let h = a.first, let ro = AppRoute.parseHash(h) { onRoute(ro) } } label: {
-                        HStack(alignment: .firstTextBaseline, spacing: 8) { Text(verbatim: em); Text(verbatim: TeacherPhoto.fill(t.lv(rest))).lkTextSafe(LKType.bodyMd).multilineTextAlignment(.leading); Spacer(minLength: 0) }
+                        HStack(alignment: .firstTextBaseline, spacing: 8) { Text(verbatim: em); Text(verbatim: t.lv(rest)).lkTextSafe(LKType.bodyMd).multilineTextAlignment(.leading); Spacer(minLength: 0) }
                             .foregroundStyle(LKColor.onSurface.resolve(scheme)).frame(minHeight: LKFrame.shared.minTap).contentShape(Rectangle())
                     }.buttonStyle(.plain)
                 }

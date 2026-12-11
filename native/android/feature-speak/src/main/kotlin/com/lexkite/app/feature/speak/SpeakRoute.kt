@@ -122,7 +122,7 @@ fun SpeakRoute(env: SpeakEnv, slots: SpeakSlots, page: String, arg: String, quer
                     summary != null -> CallSummaryScreen(summary, CallActions(open = { r -> if (r.startsWith("call/")) vm.open(r.removePrefix("call/")) else open(r) }, speak = acts.speak, retry = acts.retry, save = acts.save, back = acts.back, exit = { vm.toList() }))
                     ring != null -> CallRingScreen(ring, CallActions(go = acts.go, back = acts.back, exit = { vm.toList() }))
                     list != null -> CallListScreen(list, CallActions(open = { r -> vm.open(r.removePrefix("call/")) }, filter = acts.filter, changeAsr = acts.changeAsr, exit = exit))
-                    vm.empty -> StudyPage(trs(callTitle()), exit) { com.lexkite.app.feature.vocab.EmptyState("📞", trs(com.lexkite.app.core.speak.Tr("Không tải được – thử lại sau"))) }
+                    vm.empty -> StudyPage(trs(com.lexkite.app.core.speak.Tr("Gọi cho Ama & Carlos")), exit) { com.lexkite.app.feature.vocab.EmptyState("📞", trs(com.lexkite.app.core.speak.Tr("Không tải được – thử lại sau"))) }
                     else -> Loading(exit)
                 }
             }

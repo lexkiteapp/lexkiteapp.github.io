@@ -48,7 +48,7 @@ struct PronCoachCard: View {
             HStack(alignment: .center, spacing: LKSpacing.spaceSm) {
                 SpeakTeacher(controller: controller, size: CGSize(width: 64, height: 76))
                 VStack(alignment: .leading, spacing: 4) {
-                    Text(t(.speakSpCoN, ["n": TeacherPhoto.name("ama")])).lkText(LKType.labelBadge).textCase(.uppercase).foregroundStyle(LKColor.secondary.resolve(scheme))
+                    Text(t(.speakSpCoN, ["n": "Ama"])).lkText(LKType.labelBadge).textCase(.uppercase).foregroundStyle(LKColor.secondary.resolve(scheme))
                     Text(verbatim: text).studyText(LKType.bodySm, LKColor.onSurfaceVariant).fixedSize(horizontal: false, vertical: true)
                 }
                 Spacer(minLength: 0)

@@ -33,8 +33,8 @@ object SayLogic {
     private val REACT = mapOf("polite" to "Khéo lắm! Không ai phật lòng.", "neutral" to "Rõ ràng mà vẫn thân thiện.", "casual" to "Thoải mái – hợp nói với bạn bè.")
     private val WHY = mapOf("blunt" to "Nghe gay gắt", "rude" to "Xúc phạm người nghe", "polite" to "Giữ hòa khí", "neutral" to "Tự nhiên, dễ nghe", "casual" to "Gần gũi")
     fun regLabel(r: String): Tr = Tr(REG[r] ?: r)
-    /** The teacher's display name (Chars.name): "ama" → "Emma". */
-    fun teacherName(id: String) = com.lexkite.app.core.generated.TeacherPhoto.name(id)
+    /** The teacher's display name (Chars.name): "ama" → "Ama". */
+    fun teacherName(id: String) = id.replaceFirstChar { it.titlecase() }
     /** The Kokoro voice of the series teacher (ama = af_heart, carlos = am_michael). */
     fun voiceOf(teacher: String): String? = AudioLogic.voiceOf(teacher)
 
