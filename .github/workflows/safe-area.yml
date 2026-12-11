@@ -12,17 +12,17 @@ permissions:
   contents: read
 concurrency:
   group: safe-area-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name != 'push' }}
 jobs:
   gate:
     if: github.event_name != 'pull_request' || contains(github.event.pull_request.labels.*.name, 'ready-heavy') || contains(github.event.pull_request.labels.*.name, 'ready')
     runs-on: ubuntu-latest
     timeout-minutes: 3
-    permissions: { contents: read, checks: read }
+    permissions: { contents: read, checks: read, actions: read }
     outputs: { go: '${{ steps.g.outputs.go }}' }
     steps:
       - id: g
-        env: { GH_TOKEN: '${{ github.token }}', EV: '${{ github.event_name }}', SHA: '${{ github.event.pull_request.head.sha }}', REPO: '${{ github.repository }}', READY: '${{ contains(github.event.pull_request.labels.*.name, ''ready'') }}', HEAVY: '${{ contains(github.event.pull_request.labels.*.name, ''ready-heavy'') }}' }
+        env: { GH_TOKEN: '${{ github.token }}', EV: '${{ github.event_name }}', SHA: '${{ github.event.pull_request.head.sha }}', REPO: '${{ github.repository }}', READY: '${{ contains(github.event.pull_request.labels.*.name, ''ready'') }}', HEAVY: '${{ contains(github.event.pull_request.labels.*.name, ''ready-heavy'') }}', FIX: '${{ contains(github.event.pull_request.labels.*.name, ''main-red-fix'') }}' }
         run: |
           go=true
           if [ "$EV" = pull_request ] && [ "$READY" != true ]; then
@@ -32,7 +32,14 @@ jobs:
               [ "${n:-1}" -ge 1 ] || go=false
             fi
           fi
+          # máy gác 3/4 (23/11): CÙNG workflow đang ĐỎ trên main → dừng sớm (gate đỏ, 0 job nặng); main-red-retry.mjs chạy lại 1 lần khi main xanh. PR nhãn main-red-fix không bị chặn.
+          wf=$(basename "${GITHUB_WORKFLOW_REF%%@*}"); red=
+          if [ "$go" = true ] && [ "$EV" = pull_request ] && [ "$FIX" != true ]; then
+            m=$(gh api "repos/$REPO/actions/workflows/$wf/runs?branch=main&event=push&status=completed&per_page=5" --jq '[.workflow_runs[] | select(.conclusion != "cancelled" and .conclusion != "skipped")][0].conclusion' 2>/dev/null) || m=
+            if [ "$m" = failure ]; then go=false; red=1; echo "::error title=main đỏ – chờ::$wf đang đỏ trên main – dừng sớm, tự chạy lại 1 lần khi main xanh"; fi
+          fi
           echo "go=$go" >> "$GITHUB_OUTPUT"
+          [ -z "$red" ] || exit 1
   safe-area:
     needs: gate
     if: needs.gate.outputs.go == 'true'
