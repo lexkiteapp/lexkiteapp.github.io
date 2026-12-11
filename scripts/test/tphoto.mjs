@@ -106,6 +106,7 @@ for (const f of [...jsOf('web/js'), ...jsOf('web/cpack')]) {
   ok(!/teach\/(ama|carlos)\b|['"`]teach\/['"`]/.test(s), `${r}: đường dẫn giáo viên 2D viết tay – dùng Chars.*`);
   ok(!/(['"`>])(Cô |Ms )?(Ama|Carlos)(['"`<]|:)/.test(s) || /^cpack\/(stories|lesson|toefl|toeic|call|es|fr|grammar|readtest|listen)\//.test(r), `${r}: tên Ama/Carlos viết cứng trên giao diện – dùng Chars.name(vai, 1)`);
 }
+for (const f of [...fs.readdirSync('scripts').filter(x => /^build-.*\.mjs$/.test(x) && !/social|stitch/.test(x)).map(x => 'scripts/' + x), ...['samples-ui', 'samples-visual', 'st-web', 'site-layout'].map(x => `scripts/lib/${x}.mjs`)]) ok(!/\/teach\/(\$|ama|carlos)/.test(bare(fs.readFileSync(f, 'utf8'))), `${f}: bộ dựng trang ghi thẳng ảnh 2D – dùng teacher()/teacherAvatar() của scripts/lib/st-web.mjs`);
 for (const d of ['web', ...fs.readdirSync('web').filter(x => /^[a-z]{2}$/.test(x)).map(x => 'web/' + x), ...fs.readdirSync('web/go').map(x => 'web/go/' + x)]) { const f = d + '/index.html'; if (fs.existsSync(f)) ok(!/teach\/(ama|carlos)\//.test(fs.readFileSync(f, 'utf8')), `${f}: trang tĩnh còn giáo viên 2D (chạy lại build-landing.mjs / build-go.mjs)`); }
 ok(/tphoto/.test(fs.readFileSync('web/js/d0.js', 'utf8')), 'd0.js flags() phải có tphoto (đo D1/D7 theo nhóm)');
 ok(/\btphoto\b/.test(fs.readFileSync('scripts/build-i18n.sh', 'utf8')), 'build-i18n.sh LAZY thiếu tphoto');

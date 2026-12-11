@@ -4,6 +4,7 @@
  * Outputs: learn.json (vectors) · learn-content.json (bundled: rules, tables, style quiz, confidence units, method texts) · web/data/grammar-pack.json (download: 80 lessons + self-check regexes + L1 notes) ·
  * grammar-starter.json (bundled: lesson index + 3 lessons, offline). t() keeps the Vietnamese KEY ("key⟦{vars}⟧", parse with tk()) exactly as the web passes it.
  * Spec: docs/specs/native-m4-write.md (P09 part 2). Exports learnVectors() · learnContent() · grammarPack() · grammarStarter() · learnStringKeys(). */
+import { CHARS } from './chars.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
@@ -23,7 +24,7 @@ const tk = str => {
 };
 const round = n => Math.round(n * 1e9) / 1e9;
 const NOW = Date.UTC(2026, 0, 5, 9, 0, 0);
-const sliceLit = (src, name, end = '\n  };') => { const a = src.indexOf(`const ${name} = `); const b = src.indexOf(end, a); if (a < 0 || b < 0) throw new Error('const ' + name + ' not found'); return vm.runInNewContext('(' + src.slice(a + `const ${name} = `.length, b + end.length - 1) + ')', { t: x => x }); };
+const sliceLit = (src, name, end = '\n  };') => { const a = src.indexOf(`const ${name} = `); const b = src.indexOf(end, a); if (a < 0 || b < 0) throw new Error('const ' + name + ' not found'); return vm.runInNewContext('(' + src.slice(a + `const ${name} = `.length, b + end.length - 1) + ')', { t: (x, v) => Object.entries(v || {}).reduce((o, [k, n]) => o.replaceAll(`{${k}}`, n), x), Chars: CHARS }); };
 const sliceFn = (src, from, to) => { const a = src.indexOf(from), b = src.indexOf(to, a); if (a < 0 || b < 0) throw new Error('slice ' + from); return src.slice(a, b); };
 
 // ================================================================== #/fix ==================================================================
@@ -78,7 +79,7 @@ async function styleVectors(S) {
     ['tie-last-wins', [0, 0, 0, 1, 1, 1]], ['tie-three-way', [0, 1, 2, 0, 1, 2]], ['tie-four-way', [0, 1, 2, 3, 0, 1]], ['mixed-majority', [1, 1, 2, 1, 3, 0]], ['curious-late', [0, 1, 3, 3, 2, 3]]];
   const out = [];
   for (const [id, picks] of runs) {
-    const P = await mk({ hash: '#/style', files: ['web/js/quick.js'], game: { xp: 1, days: {}, total: {} } }); P.sb.t = RT; P.sb.UI.glyph = x => x;
+    const P = await mk({ hash: '#/style', files: ['web/js/quick.js'], game: { xp: 1, days: {}, total: {} } }); P.sb.t = RT; P.sb.Chars = CHARS; P.sb.UI.glyph = x => x;
     let cur = []; P.E.dom.resolveList('#styOpts .sty-opt', () => (cur = [...P.view.innerHTML.matchAll(/data-style="(\w+)"/g)].map(m => ({ dataset: { style: m[1] }, classList: { add() {} }, onclick: null }))));
     P.routes.style(); await settle();
     const seen = [];

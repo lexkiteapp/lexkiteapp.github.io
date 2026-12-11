@@ -4,6 +4,7 @@
  * the clock are PLATFORM inputs: a recorder replaces them and what the platform would deliver (heard text, score, error code, elapsed ms) is part of each case's `input`, so the scoring/branching code runs as real code on recorded input.
  * Vectors keep DATA (rows, keys, writes, rewards, event order), never HTML. Determinism: TZ=UTC, clock = skills.now (2026-01-05T09:00:00Z), floats rounded by rigVectorText.
  * Exports callVectors() → text of vectors/call.json, callPack() → web/data/call-pack.json, callStarter() → content-pack/call-starter.json, callStringKeys(). Spec: docs/specs/native-m4-vectors.md (P08). */
+import { CHARS } from './chars.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
@@ -23,7 +24,9 @@ const PAIR_FILE = 'web/js/pron/pairs.js', CALL_FILES = ['web/js/call/calls.js', 
 /** t() that keeps the KEY and its variables: "key" or "key⟦{vars}⟧" – parse with tk(). The vectors carry the Vietnamese keys exactly as the web passes them to t(). */
 const RT = (k, v) => (v ? String(k) + '⟦' + JSON.stringify(v) + '⟧' : String(k));
 const tk = str => { const m = /^([\s\S]*?)⟦([\s\S]*)⟧$/.exec(String(str)); if (!m) return { k: unesc(String(str)) }; const v = JSON.parse(m[2]); for (const [a, b] of Object.entries(v)) if (typeof b === 'string') { const u = unesc(b); v[a] = /⟦/.test(u) ? tk(u) : u; } return { k: unesc(m[1]), v }; };
-const sbox = (extra = {}) => { const sb = { console, Math, JSON, t: RT, ...extra }; sb.self = sb; sb.window = sb; sb.globalThis = sb; vm.createContext(sb); return sb; };
+// app native còn dùng khóa 'Gọi cho Ama & Carlos' (call.ui.goiChoAmaCarlos) tới khi native đổi sang Emma/James
+const TT = (k, v) => (k === 'Gọi cho {a} & {b}' ? RT(`Gọi cho ${v.a} & ${v.b}`) : RT(k, v));
+const sbox = (extra = {}) => { const sb = { console, Math, JSON, t: TT, Chars: CHARS, ...extra }; sb.self = sb; sb.window = sb; sb.globalThis = sb; vm.createContext(sb); return sb; };
 const run = (sb, f) => vm.runInContext(rd(f), sb, { filename: f });
 const J = x => JSON.stringify(x);
 
@@ -194,7 +197,7 @@ async function cpg(o = {}) {
     ui: { recognize: (target, accent, cb) => { const h = { target, accent, cb: cb || {}, stopped: false }; rec.recog.push(h); return { stop() { h.stopped = true; } }; }, stopSpeak() { rec.stopSpeak++; }, recErrorText: c => 'recErrorText(' + c + ')', ring: (p, l) => `<div class="ring">${l}</div>`,
       tts: (text, accent, rate, op) => { rec.ttsFallback.push({ text, accent, rate: rate ?? null, voice: op && op.voice }); }, ...(o.ui || {}) },
     sets: sb => {
-      sb.t = RT; sb.window.t = RT; sb.CSS = { escape: s => String(s) };
+      sb.t = TT; sb.window.t = TT; sb.CSS = { escape: s => String(s) };
       sb.App.cleanups = []; sb.App.ux1On = () => true; sb.App.need = async () => {};
       sb.App.addWord = async (entry, ctx, op) => { rec.words.push({ entry: clone(entry), ctx: clone(ctx), opts: clone(op) }); };
       Object.defineProperty(sb.location, 'hash', { get: () => rec.cur || '#/call', set: v => { rec.hash.push(String(v)); rec.cur = String(v); }, configurable: true });
