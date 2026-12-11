@@ -103,6 +103,10 @@
 .us-sti{border:1px solid var(--line);border-radius:12px;padding:.65rem .75rem;margin-top:.5rem;background:var(--bg)}.us-sti b{font-size:13.5px;color:var(--heading)}.us-sti p{margin:.2rem 0 0;font-size:12px;color:var(--muted)}.us-sti em{display:block;margin-top:.15rem;font-size:12px;color:var(--muted)}
 .us-pr{border:1px solid var(--line);border-radius:12px;padding:.65rem .75rem;margin-top:.5rem;background:var(--bg)}.us-pr b{font-size:13.5px;color:var(--heading)}.us-pr p{margin:.3rem 0 0;font-size:13px;line-height:1.45;color:var(--muted)}
 .us-dash{border-style:dashed}.us-ipa{font-size:.45em;font-weight:600;color:var(--muted);margin-inline-start:.3rem;letter-spacing:0}
+.us-bm{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;border:0;background:none;color:var(--heading);cursor:pointer}
+.us-meta{margin:.35rem 0 0;font-size:13px;font-weight:700;color:var(--primary-text);display:flex;align-items:center;gap:.4rem}.us-meta i{width:6px;height:6px;border-radius:50%;background:var(--primary-text);flex:none}
+.us-hero{padding:1rem}.us-hero .us-mean{font-size:13.5px;margin-top:.6rem}
+.us-tipref{background:var(--gold-soft);border-color:var(--gold-text)}.us-tipref p{color:var(--gold-text)}
 @media (prefers-reduced-motion:reduce){.us-cat,.us-chips a,.us-chips button{transition:none}.us-cat:hover,.us-chips a:hover{transform:none}}`;
     document.head.appendChild(s);
   }
@@ -168,7 +172,8 @@
   function bind() {
     view.onclick = e => {
       const s = e.target.closest && e.target.closest('[data-usay]'); if (s) { e.preventDefault(); speak(s.dataset.usay, accent()); return; }
-      const v = e.target.closest && e.target.closest('[data-usave]'); if (v) { e.preventDefault(); doSave(v); }
+      const v = e.target.closest && e.target.closest('[data-usave]'); if (v) { e.preventDefault(); doSave(v); return; }
+      const bm = e.target.closest && e.target.closest('[data-bm]'); if (bm) { e.preventDefault(); const q = view.querySelector('.us-queue [data-usave]'); if (q && !q.disabled) doSave(q); }
     };
     App.onCleanup(() => { view.onclick = null; clearTimeout(settleT); });
   }
@@ -465,18 +470,17 @@
     const nearW = rel.slice(0, 4);
     const qPhrase = e0 && x0 ? e0.key + ' ' + x0.h : key;
     const queue = !idOnly ? `<section class="card us-sec us-queue" aria-label="${t('Lưu vào sổ')}"><b lang="en" translate="no">${esc(qPhrase)}</b>${saveBtn(qPhrase, x0 ? x0.vi : lib ? lib.vi : '', x0 ? x0.en : lib ? lib.def : '', x0 && x0.ex[0] ? exText(x0.ex[0]) : '', true)}</section>` : '';
-    put(searchBox(idOnly ? '' : key, tagTxt) + (nearW.length ? `<div class="us-near"><span>${t('Từ liên quan')}:</span>${nearW.map(w => wordLink(w)).join('')}</div>` : '') + back() + tip
+    put(searchBox(idOnly ? '' : key, tagTxt) + (nearW.length ? `<div class="us-near"><span>${t('Từ liên quan')}:</span>${nearW.map(w => wordLink(w)).join('')}</div>` : '') + '<!--ustabs-->' + back() + tip
       + `<section class="card us-hero" aria-labelledby="usW"><div class="us-top"><div style="min-width:0">
           <h2 class="us-word" id="usW" lang="en" translate="no">${esc(title)}${lib && lib.ipa ? ` <small class="us-ipa">${esc(lib.ipa)}</small>` : ''}</h2>
-          <div class="us-badges">${pos.map(p => `<span class="us-b p">${esc(posName(p))}</span>`).join('')}${U.KINDS.filter(k => r[k].length).map(k => `<span class="us-b">${esc(KL()[k])}</span>`).join('')}</div>
-          ${meanTxt ? `<p class="us-mean">${esc(meanTxt)}</p>` : ''}</div>
+          <p class="us-meta"><i aria-hidden="true"></i>${[...pos.map(p => esc(posName(p))), ...(lib && lib.level ? [esc(String(lib.level))] : [])].join(' • ')}</p></div>
           <div class="us-acts" style="margin:0">${idOnly ? '' : sayBtn(key)}</div></div>
-        <div class="us-acts">${idOnly ? '' : `<a class="btn sm" href="#/dict/${enc(key)}">📖 ${t('Tra nghĩa')}</a>`}${isVerb ? `<a class="btn sm" href="#/verb/${enc(isVerb)}">🔤 ${t('Chia động từ')}</a>` : ''}</div></section>`
+        ${meanTxt ? `<p class="us-mean">${esc(meanTxt)}</p>` : ''}</section>`
       + rule + (misSec ? sec(...misSec) : '') + ref.join('') + queue
       + sections.map(s => sec(...s)).join('')
       + `<div id="usNotes"></div>`
-      + (lessons.length || rel.length ? sec('gr', '📐', t('Học tiếp'), '', (lessons.length ? `<div class="us-acts" style="margin:0">${lessons.map(lessonLink).join('')}</div>` : '') + (rel.length ? `<p class="small muted" style="margin:.8rem 0 .4rem">${t('Từ liên quan')}</p><div class="us-chips">${rel.map(w => wordLink(w)).join('')}</div>` : '')) : '')
-      + `<section class="card us-sec" id="usQz" aria-labelledby="usQzH"></section>`, { word: 1 });
+      + (lessons.length || rel.length || !idOnly ? sec('gr', '📐', t('Học tiếp'), '', `<div class="us-acts" style="margin:0 0 .5rem">${idOnly ? '' : `<a class="btn sm" href="#/dict/${enc(key)}">📖 ${t('Tra nghĩa')}</a>`}${isVerb ? `<a class="btn sm" href="#/verb/${enc(isVerb)}">🔤 ${t('Chia động từ')}</a>` : ''}</div>` + (lessons.length ? `<div class="us-acts" style="margin:0">${lessons.map(lessonLink).join('')}</div>` : '') + (rel.length ? `<p class="small muted" style="margin:.8rem 0 .4rem">${t('Từ liên quan')}</p><div class="us-chips">${rel.map(w => wordLink(w)).join('')}</div>` : '')) : '')
+      + `<section class="card us-sec" id="usQz" aria-labelledby="usQzH"></section>`, { word: 1, mark: !idOnly });
     $$('[data-jump]').forEach(a => a.onclick = e => { e.preventDefault(); const el = document.getElementById(a.dataset.jump); if (el) { el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); const h = el.querySelector('h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } } });
     quizBox($('#usQz'), all, t('Luyện nhanh'));
     settle(); bindSearch(); bind();
