@@ -72,7 +72,7 @@
     const endInv = () => { try { sessionStorage.removeItem(INV); } catch (e) { /* bỏ qua */ } };
     const addLv = async cefr => { // ≤10 từ đúng CEFR, chưa có trong bộ thẻ
       const ks = new Set(), ws = [];
-      for (const id of inv || []) for (const w of ((App.topicOf(id) || {}).words || [])) { const k = String(w.word || '').toLowerCase(); if (ws.length < 10 && k && w.level === cefr && !ks.has(k) && !(D() && D().isFunc(w)) && !App.inDeck(k)) { ks.add(k); ws.push(w); } }
+      for (const id of inv || []) for (const w of ((App.topicOf(id) || {}).words || [])) { const k = String(w.word || '').toLowerCase(); if (ws.length < 10 && k && w.level === cefr && !ks.has(k) && !App.inDeck(k)) { ks.add(k); ws.push(w); } }
       for (const w of ws) await App.addWord(w, null, { silent: true });
       return ws.length;
     };

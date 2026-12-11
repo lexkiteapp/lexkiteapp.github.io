@@ -45,6 +45,11 @@
       "default": false,
       "desc": "Kill switch for ads (off by default; never on in lessons)"
     },
+    "teacher_photo_enabled": {
+      "type": "bool",
+      "default": true,
+      "desc": "Photo teachers Emma / James (same as web tphoto); off → the 2D teachers Ama / Carlos"
+    },
     "teacher_rive_enabled": {
       "type": "bool",
       "default": true,

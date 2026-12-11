@@ -390,9 +390,6 @@
   const LOCAL_F = ['ipa', 'pos', 'vi', 'def', 'ex', 'col', 'syn', 'level', 'emoji', 'topic'];
   const overlay = (e, local) => { if (!e || !local) return e; const o = { ...e }; for (const f of LOCAL_F) if (local[f] != null && local[f] !== '' && !(Array.isArray(local[f]) && !local[f].length)) o[f] = local[f]; o.ipaUS = local.ipaUS || (local.ipa ? '' : o.ipaUS); return o; };
 
-  // bản lưu cũ mang chữ khác mục gốc → bỏ
-  const own = (e, local, from) => (e && from && local && String(e.word).toLowerCase() !== String(local.word).toLowerCase() ? null : e);
-
   // Giữ chữ Latin có dấu (café, naïve)
   const normWord = raw => String(raw || '').normalize('NFC').trim().toLowerCase().replace(/[’]/g, "'").replace(/[×÷]/g, '').replace(/[^a-z\u00c0-\u024f\s'-]/g, '').replace(/\s+/g, ' ').trim();
 
@@ -423,11 +420,6 @@
   }
   // Từ loại PHỤ của kho (mục mở rộng đa từ loại, local.more – docs/LEXICON.md §Mở rộng 20k): nghĩa biên soạn vào ĐÚNG khối từ loại, sau từ loại chính
   const moreOf = local => (local && Array.isArray(local.more) ? local.more.filter(m => m && m.pos && (m.vi || m.def)) : []);
-  // IPA theo dạng từ + tên đơn vị: lex.js (ngoài khung app). Chưa nạp → '' (thà thiếu còn hơn IPA số ít cho số nhiều)
-  const inflectIpa = (ipa, b, w) => (g.Lex && g.Lex.inflectIpa ? g.Lex.inflectIpa(ipa, b, w) : b === w ? ipa : '');
-  const unUnit = (vi, w) => (g.Lex && g.Lex.unUnit ? g.Lex.unUnit(vi, w) : vi);
-  // Mục mang chữ gốc (box) dùng cho dạng khác (boxes)
-  const asForm = (e, word) => { if (!e || !e.word || !word || normWord(e.word) === normWord(word)) return e; const b = normWord(e.word), w = normWord(word); return { ...e, word, ipa: inflectIpa(e.ipa, b, w), ipaUS: inflectIpa(e.ipaUS, b, w), audio: '', audioUS: '' }; };
   function build(word, local, gg, fd, wk, img, sents) {
     if (gg && local) gg = { ...gg, senses: fixSenses(gg.senses, local) };
     if (gg) for (const m of moreOf(local)) { const lp = POS_SENSE[m.pos], had = gg.senses.some(x => (POS_SENSE[String(x.pos).toLowerCase()] || String(x.pos).toLowerCase()) === lp), s2 = fixSenses(gg.senses, m);
@@ -465,7 +457,7 @@
       audio: (fd && fd.audio) || (wk && wk.audioUK) || '',
       audioUS: (fd && fd.audioUS) || (wk && wk.audioUS) || '',
       pos: (local && local.pos) || POS_SHORT[posRaw] || posRaw,
-      vi: (local && local.vi) || (gg && gg.vi && gg.vi.toLowerCase() !== word ? unUnit(gg.vi, word) : '') || senseVi || '',
+      vi: (local && local.vi) || (gg && gg.vi && gg.vi.toLowerCase() !== word ? gg.vi : '') || senseVi || '',
       def: (local && local.def) || (gFirst && gFirst.def) || (fFirst && fFirst.defs[0] && fFirst.defs[0].def) || '',
       ex: (local && local.ex) || (anyEx && anyEx.ex) || (sents && sents[0] && sents[0].en) || '',
       col: local ? (typeof ColX !== 'undefined' ? ColX.of(local) : local.col || []) : [],
@@ -490,7 +482,7 @@
     if (cache.has(word)) return cache.get(word);
     if (quickCache.has(word)) return quickCache.get(word);
     const { local, from } = await localOf(word);
-    const saved = own(await persist.get(word), local, from);
+    const saved = await persist.get(word);
     if (saved && Date.now() - saved._t < FRESH) { const s2 = overlay(saved, local); cache.set(word, s2); return s2; }
     // có trong kho → hiện ngay, không chờ mạng
     if (local) { const e = { ...build(from ? local.word : word, local, null, null, null, '', []), partial: true, from }; quickCache.set(word, e); return e; }
@@ -508,7 +500,7 @@
     if (!word) return null;
     { const hit = cache.get(word); if (hit && !hit.partial && (hit.image || !image || hit._imgTry)) { const h2 = await relang(hit, word, examples); if (h2 !== hit) cache.set(word, h2); return h2; } } // bản thiếu ảnh do lỗi mạng (_imgTry 0) → thử lại
     const { local, from } = await localOf(word);
-    const saved = overlay(own(await persist.get(word), local, from), local);
+    const saved = overlay(await persist.get(word), local);
     if (saved && Date.now() - saved._t < FRESH) {
       // Bản lưu thiếu ảnh (lần tra trước mạng/Openverse chậm) → thử lấy lại ảnh, tối đa 6 giờ/lần, không tra lại cả từ
       if (image && !saved.image && /^n|danh/.test(saved.pos || 'n') && Date.now() - (saved._imgTry || 0) > 6 * 3600e3) {
@@ -531,8 +523,7 @@
     if (image && !img && base) { const ib = await freeImage(base).catch(() => null); if (ib || img === null) img = ib; } // actions → ảnh của action
     if (base && (!fd || (!wk && !(local && local.ipa)))) {
       const [fb, wb] = await Promise.all([fd ? fd : fromFreeDict(base), wk ? wk : wiktIPA(base)]);
-      if (fb && !fd) fb.ipa = inflectIpa(fb.ipa, base, word), fb.ipaUS = inflectIpa(fb.ipaUS, base, word), fb.audio = fb.audioUS = '';
-      fd = fb; wk = wk || !wb ? wb : { ...wb, ipa: inflectIpa(wb.ipa, base, word), ipaUS: inflectIpa(wb.ipaUS, base, word), audioUK: '', audioUS: '', entries: wb.entries && wb.entries.map(e => ({ ...e, ipa: inflectIpa(e.ipa, base, word) })) };
+      fd = fb; wk = wb;
     }
     const hasGoogle = gg && (gg.senses.length || gg.defs.length);
     // Google không có định nghĩa Anh nào (give up) → Wiktionary/WordNet
@@ -584,5 +575,5 @@
     return null;
   }
   const quickL = async (...a) => forLang(await quick(...a)), lookupL = async (...a) => forLang(await lookup(...a));
-  g.Dict = { asForm, unUnit, dm, dapiURL, buildEntry: build, gtxURL, translateTo, translateAuto, myMemory, ipaGuess, lookup: lookupL, quick: quickL, forLang, translateVi, wikiImage, freeImage, sentences, normWord, fixVi, fixDeep };
+  g.Dict = { dm, dapiURL, buildEntry: build, gtxURL, translateTo, translateAuto, myMemory, ipaGuess, lookup: lookupL, quick: quickL, forLang, translateVi, wikiImage, freeImage, sentences, normWord, fixVi, fixDeep };
 })(typeof self !== 'undefined' ? self : this);

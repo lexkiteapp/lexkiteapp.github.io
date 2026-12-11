@@ -61,7 +61,7 @@ final class SpeakSayReflexHandsfreeVectorTests: XCTestCase {
         }
     }
     /// Chars.name: Ama / Carlos (the rig lives in LKFeatures, which this target does not link: the id of the teacher is enough)
-    func teacherName(_ who: String) -> String { who.capitalized }
+    func teacherName(_ who: String) -> String { TeacherPhoto.name(who) }
     /// the Kokoro voice of a teacher as the vector names it: its gender must be the teacher's (ama = af_heart, carlos = am_michael)
     func voiceMatches(_ who: String, _ voice: String) -> Bool { VoiceCore.kokoro(voice)?.gender == VoiceCore.genderFor(who) && voice == (who == "carlos" ? "am_michael" : "af_heart") }
     func suite(_ n: String) -> UserDefaults { let d = UserDefaults(suiteName: "lk.test.say.\(n)")!; d.removePersistentDomain(forName: "lk.test.say.\(n)"); return d }

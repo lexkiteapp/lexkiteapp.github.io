@@ -20,7 +20,7 @@
     const mean = nrm(meanOf(target)), used = new Set([nrm(target.word)]), out = [target];
     for (const w of shuffle(pool, rnd).sort((a, b) => (b.pos === target.pos) - (a.pos === target.pos))) {
       if (out.length === 4) break;
-      if (used.has(nrm(w.word)) || (mean && nrm(meanOf(w)) === mean) || (g.Distract && g.Distract.nearSynonym(target, w, meanOf))) continue;
+      if (used.has(nrm(w.word)) || (mean && nrm(meanOf(w)) === mean)) continue;
       used.add(nrm(w.word)); out.push(w);
     }
     return out.length === 4 ? shuffle(out, rnd) : [];
@@ -131,8 +131,7 @@
         <div style="display:flex;flex-direction:column;gap:12px;width:100%;margin-top:20px"><button class="btn primary" data-again style="min-height:52px">${t('Học thêm {n} từ', { n: N })}</button><a class="btn" href="#/vocab" style="min-height:48px">${t('Từ vựng')}</a></div></div></div>`;
       view.querySelector('[data-again]').onclick = run;
     }
-    let ended = false; // finish() chờ lưu từng thẻ: bấm đúp "Tiếp tục" ở từ cuối không được thưởng 2 lần
-    const advance = () => { if (ended) return; stop(); i++; if (i >= list.length) { ended = true; finish(); } else show(); };
+    const advance = () => { stop(); i++; if (i >= list.length) finish(); else show(); };
     show();
   }
 

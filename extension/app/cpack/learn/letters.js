@@ -56,6 +56,7 @@
         <section class="${K.CARD} p-4 flex flex-col gap-3" data-lt-desk>
           <div class="flex items-center justify-between gap-2"><span class="flex items-center gap-2 text-sm font-black ${K.INK}">${ms('edit_note', 'text-[20px]')}${esc(t('Luyện viết'))}</span>
             <span id="ltWc" role="status" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-extrabold tabular-nums lt:bg-[#F1ECE4] lt:text-[#5A4E45] dk:bg-[#1A2E33] dk:text-[#CBD5E1] [&.ok]:lt:bg-[#DCFCE7] [&.ok]:lt:text-[#166534] [&.ok]:dk:bg-[#14352A] [&.ok]:dk:text-[#86EFAC]"></span></div>
+          <div class="progress" role="progressbar" data-lt-bar aria-label="${esc(t('Luyện viết'))}" aria-valuemin="0" aria-valuemax="150" aria-valuenow="0"><i style="width:0%"></i></div>
           <textarea id="lt" rows="14" lang="en" spellcheck="true" aria-label="${esc(t('Luyện viết'))}" placeholder="${esc(x.open)}" class="w-full rounded-xl border-2 p-3 text-base leading-[1.7] resize-y min-h-[280px] focus:outline-none lt:bg-[#FFFDF9] lt:border-[#EDE3D8] lt:text-[#141819] lt:focus:border-[#2BA39A] dk:bg-[#0E1E22] dk:border-[var(--line-2)] dk:text-[#F0FDFA] dk:focus:border-[#5EEAD4]">${esc(drafts[id] || '')}</textarea>
           <div class="flex items-center gap-2.5 [&>*]:flex-1 [&>*]:basis-0 [&>*]:min-w-0">
             <a class="${K.SEC}" href="#/model/gt-${esc(x.id)}">${ms('description', 'text-[18px] ' + K.AMBER)}<span>${esc(t('Xem bài mẫu'))}</span></a>

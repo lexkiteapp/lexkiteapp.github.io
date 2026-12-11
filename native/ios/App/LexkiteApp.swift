@@ -17,6 +17,7 @@ struct LexkiteApp: App {
         let firebase = FirebaseAuthService.configure()
         let crash: LKCrash? = firebase ? CrashlyticsReporter() : nil
         let remote: LKRemoteConfig = firebase ? FirebaseRemoteFlags() : DefaultRemoteConfig()
+        TeacherPhoto.enabled = remote.bool(.teacherPhotoEnabled) // once per launch, before the first view
         let auth: LKAuth = firebase ? FirebaseAuthService(driveScope: remote.bool(.syncDriveEnabled)) : GuestAuth()
         // signed server content: public key = web/js/ota-key.js (injected into Info.plist at build time by project.yml), CDN base optional
         let info = Bundle.main.infoDictionary ?? [:]

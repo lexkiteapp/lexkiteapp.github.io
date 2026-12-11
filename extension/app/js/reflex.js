@@ -27,12 +27,13 @@
   function colorize(target, heard) {
     const want = norm(target).split(' '), got = norm(heard).split(' ');
     let j = 0, ok = 0;
-    const html = String(target).trim().split(/\s+/).map(tok => { // một chữ hiển thị có thể là 2 từ chuẩn hóa (well-known) hoặc 0 (dấu –)
-      const ws = norm(tok).split(' ').filter(Boolean); let hit = true;
-      for (const w of ws) { let h = false; for (let k = j; k < Math.min(got.length, j + 4); k++) if (got[k] === w) { h = true; j = k + 1; break; } if (h) ok++; else hit = false; }
+    const html = String(target).split(/\s+/).map((tok, i) => {
+      const w = want[i] || ''; let hit = false;
+      for (let k = j; k < Math.min(got.length, j + 4); k++) if (got[k] === w) { hit = true; j = k + 1; break; }
+      if (hit) ok++;
       return `<span class="rx-w ${hit ? 'ok' : 'no'}">${esc(tok)}</span>`;
     }).join(' ');
-    return { html, pct: Math.min(100, Math.round(ok / Math.max(1, want.length) * 100)) };
+    return { html, pct: Math.round(ok / Math.max(1, want.length) * 100) };
   }
 
   routes.reflex = function () {
