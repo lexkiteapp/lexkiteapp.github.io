@@ -27,6 +27,7 @@ for (const x of CITY) {
 ok(imgs.size === 576, se + ': mỗi khung một ảnh riêng (576)');
 }
 const src = all.filter(x => x.series === 'city-s01'), CITY = c.STORIES_CITY.filter(x => x.id.startsWith('city-s01-'));
+ok(/push-main\.sh .*web\/cpack\/stories\/city\*\.js/.test(rd('.github/workflows/stories-audio.yml')), 'stories-audio lưu chỉ mục giọng của MỌI gói seri (thiếu → seri mới đọc bằng TTS)');
 ok(!fs.readdirSync(new URL('../../web/cpack/stories/', import.meta.url)).some(f => /\.(png|webp|jpe?g|avif)$/.test(f)), 'không có tệp ảnh trong repo');
 
 // Cổng đủ ảnh theo kịch bản (check-media.mjs; bản chạy với kho THẬT: .github/workflows/city-media.yml)
