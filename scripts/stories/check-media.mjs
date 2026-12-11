@@ -26,7 +26,11 @@ export const audit = (want, have) => {
   return { bad, sum };
 };
 
-const get = async (u, init, n = 4) => { for (let i = 1; ; i++) { try { const r = await fetch(u, { ...init, signal: AbortSignal.timeout(20000) }); if (r.status < 500 && r.status !== 429 || i >= n) return r; } catch (e) { if (i >= n) throw e; } await new Promise(r => setTimeout(r, 1500 * i)); } };
+/** Chờ bao lâu khi CDN báo 429 (ms): theo Retry-After (giây), không có → 30 s × lần, tối đa 120 s (thuần – test). */
+export const coolMs = (retryAfter, i) => Math.min(120, +retryAfter > 0 ? +retryAfter : 30 * i) * 1000;
+const sleep = ms => new Promise(r => setTimeout(r, ms)); let pauseTo = 0;
+// Nhiều nghìn tệp → GitHub Pages chặn nhịp (429): MỌI luồng cùng nghỉ rồi thử lại; hết 8 lần vẫn 429 thì trả về để báo đỏ.
+const get = async (u, init, n = 4, n429 = 8) => { for (let i = 1, k = 1; ;) { while (Date.now() < pauseTo) await sleep(pauseTo - Date.now()); try { const r = await fetch(u, { ...init, signal: AbortSignal.timeout(20000) }); if (r.status === 429 && k <= n429) { pauseTo = Math.max(pauseTo, Date.now() + coolMs(r.headers.get('retry-after'), k++)); continue; } if (r.status < 500 || i >= n) return r; } catch (e) { if (i >= n) throw e; } await sleep(1500 * i++); } };
 async function main() {
   const list = fs.readdirSync(DIR).filter(f => /^city-s\d\d-e\d\d\.json$/.test(f)).map(f => JSON.parse(fs.readFileSync(new URL(f, DIR), 'utf8'))), want = wanted(list);
   if (!want.length) throw new Error('không thấy nội dung city-*.json');

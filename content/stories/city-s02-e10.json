@@ -1,0 +1,556 @@
+{
+ "id": "city-s02-e10",
+ "kind": "comic",
+ "series": "city-s02",
+ "no": 10,
+ "level": "B1",
+ "title": "The Rehearsal",
+ "summary": "The screen fails before the rehearsal, so the team tries paper cards.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S02 - First Week at Work"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 2 cover art",
+  "img": "cover-d0746e84",
+  "h": 645
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Ben": "carlos",
+  "Helen": "ama",
+  "James": "carlos",
+  "Maya": "ama",
+  "Leo": "carlos",
+  "Clara": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Dark Screen",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The equipment failed just before our rehearsal.",
+     "img": "c1-p01-445e5b83",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "I checked the equipment twice this morning.",
+     "img": "c1-p02-4536e489",
+     "h": 671
+    },
+    {
+     "who": "Helen",
+     "text": "If the screen stays dark, we can try an alternative.",
+     "img": "c1-p03-51316140",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "My entire presentation is on that computer.",
+     "img": "c1-p04-c13c8ffd",
+     "h": 683
+    },
+    {
+     "who": "James",
+     "text": "Could you explain the main idea without it?",
+     "img": "c1-p05-78e2551d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The outline begins with a new employee's first day.",
+     "img": "c1-p06-8e623e58",
+     "h": 664
+    },
+    {
+     "who": "Helen",
+     "text": "Our visitor will join the rehearsal in five minutes.",
+     "img": "c1-p07-e0ef039d",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "The spare equipment is upstairs, unfortunately.",
+     "img": "c1-p08-2d91f349",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I would suggest using paper as an alternative.",
+     "img": "c1-p09-49be664a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I need more confidence before facing an audience.",
+     "img": "c1-p10-4fb25779",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's practise with the rubber duck first.",
+     "img": "c1-p11-7f300c3d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why does my first audience have a beak?",
+     "img": "c1-p12-9223f95d",
+     "h": 810
+    }
+   ],
+   "words": [
+    "rehearsal",
+    "equipment",
+    "alternative",
+    "presentation",
+    "explain",
+    "outline",
+    "audience",
+    "confidence"
+   ],
+   "quiz": [
+    {
+     "q": "What stopped working?",
+     "options": [
+      "The door",
+      "The screen",
+      "The clock"
+     ],
+     "answer": 1,
+     "explain": "Helen says, \"If the screen stays dark, we can try an alternative.\""
+    },
+    {
+     "q": "What does James suggest using?",
+     "options": [
+      "A coffee tray",
+      "A telephone",
+      "Paper cards"
+     ],
+     "answer": 2,
+     "explain": "James says, \"I would suggest using paper as an alternative.\""
+    },
+    {
+     "q": "Who is the first practice audience?",
+     "options": [
+      "A rubber duck",
+      "Ruth",
+      "Clara"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Why does my first audience have a beak?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the yellow rubber duck."
+   },
+   "say": {
+    "q": "Suggest an alternative when a screen fails.",
+    "a": [
+     "We could use paper cards instead.",
+     "I would suggest using printed pictures."
+    ]
+   }
+  },
+  {
+   "title": "The Paper Alternative",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I'll draw the outline on these cards.",
+     "img": "c2-p01-1104bb5b",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "What if we demonstrate each step with a real object?",
+     "img": "c2-p02-f798145f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That would improve the presentation considerably.",
+     "img": "c2-p03-dafe7ef9",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We can explain the first task using this badge.",
+     "img": "c2-p04-5205ea91",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "May I practise being the confused newcomer?",
+     "img": "c2-p05-6f036967",
+     "h": 683
+    },
+    {
+     "who": "Emma",
+     "text": "Please demonstrate how you would find your desk.",
+     "img": "c2-p06-7804d396",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "My confidence disappears whenever I see two identical chairs.",
+     "img": "c2-p07-0bc52520",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Your feedback might help us improve this card.",
+     "img": "c2-p08-af8a9731",
+     "h": 645
+    },
+    {
+     "who": "Emma",
+     "text": "I'll add a duck to make the desk recognisable.",
+     "img": "c2-p09-b1227b58",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Now I can follow the outline without guessing.",
+     "img": "c2-p10-92aa5290",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Our rehearsal already feels more useful than the slides.",
+     "img": "c2-p11-c6bc0bdc",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Helen, why does this box have the same star?",
+     "img": "c2-p12-9c31e91e",
+     "h": 598
+    }
+   ],
+   "words": [
+    "outline",
+    "demonstrate",
+    "presentation",
+    "improve",
+    "explain",
+    "confidence",
+    "feedback",
+    "rehearsal"
+   ],
+   "quiz": [
+    {
+     "q": "What does Leo pretend to be?",
+     "options": [
+      "A customer",
+      "A manager",
+      "A newcomer"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"May I practise being the confused newcomer?\""
+    },
+    {
+     "q": "Why does Emma draw a duck?",
+     "options": [
+      "To identify the desk",
+      "To fix the screen",
+      "To decorate a cup"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"I'll add a duck to make the desk recognisable.\""
+    },
+    {
+     "q": "What does Emma notice on the box?",
+     "options": [
+      "A red circle",
+      "A golden star",
+      "A blue heart"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Helen, why does this box have the same star?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the golden star on the blue box."
+   },
+   "say": {
+    "q": "Ask someone to demonstrate a task.",
+    "a": [
+     "Could you demonstrate the first task?",
+     "Can you show me how it works?"
+    ]
+   }
+  },
+  {
+   "title": "The Star Kit",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "The star identifies materials for the training project.",
+     "img": "c3-p01-403047b3",
+     "h": 674
+    },
+    {
+     "who": "Emma",
+     "text": "So the alternative was here all along?",
+     "img": "c3-p02-c7bc5f31",
+     "h": 685
+    },
+    {
+     "who": "Helen",
+     "text": "We designed these cards to demonstrate tasks anywhere.",
+     "img": "c3-p03-f15d5457",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Even an audience without a screen can follow them.",
+     "img": "c3-p04-1b940714",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we practise the opening once more?",
+     "img": "c3-p05-0dc5a92b",
+     "h": 595
+    },
+    {
+     "who": "Helen",
+     "text": "I'll give feedback after each section.",
+     "img": "c3-p06-f90b27b2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Welcome to our presentation about starting a new job.",
+     "img": "c3-p07-9f0ffab8",
+     "h": 587
+    },
+    {
+     "who": "Leo",
+     "text": "Could you explain where I should leave my bag?",
+     "img": "c3-p08-0685c370",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This picture shows the storage area beside reception.",
+     "img": "c3-p09-0d65c646",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Your confidence is growing with every example.",
+     "img": "c3-p10-cd589cfa",
+     "h": 643
+    },
+    {
+     "who": "James",
+     "text": "We managed to improve the instructions without a computer.",
+     "img": "c3-p11-6ab1c054",
+     "h": 676
+    },
+    {
+     "who": "Clara",
+     "text": "May I join you before the actual meeting?",
+     "img": "c3-p12-c2f3631e",
+     "h": 695
+    }
+   ],
+   "words": [
+    "alternative",
+    "demonstrate",
+    "audience",
+    "feedback",
+    "presentation",
+    "explain",
+    "confidence",
+    "improve",
+    "storage"
+   ],
+   "quiz": [
+    {
+     "q": "What does the star identify?",
+     "options": [
+      "Training materials",
+      "Lunch orders",
+      "Visitor parking"
+     ],
+     "answer": 0,
+     "explain": "Helen says, \"The star identifies materials for the training project.\""
+    },
+    {
+     "q": "Who gives feedback?",
+     "options": [
+      "Ben",
+      "Helen",
+      "Ruth"
+     ],
+     "answer": 1,
+     "explain": "Helen says, \"I'll give feedback after each section.\""
+    },
+    {
+     "q": "Who arrives at the door?",
+     "options": [
+      "Maya",
+      "Ruth",
+      "Clara"
+     ],
+     "answer": 2,
+     "explain": "Clara says, \"May I join you before the actual meeting?\""
+    }
+   ],
+   "clue": {
+    "at": 1,
+    "q": "Find the cards inside the training box."
+   },
+   "say": {
+    "q": "Ask for feedback after practice.",
+    "a": [
+     "Could you give me some feedback?",
+     "How could I improve my presentation?"
+    ]
+   }
+  },
+  {
+   "title": "A Real Test",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Of course, we'd appreciate your feedback on our cards.",
+     "img": "c4-p01-57b2e4b0",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "I remember that star from an earlier visit.",
+     "img": "c4-p02-e1c7b5a2",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "We've been testing ways to support new colleagues.",
+     "img": "c4-p03-fca951ab",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "Could I try the first task myself?",
+     "img": "c4-p04-2dfdb395",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Imagine this is your first day and you've just arrived.",
+     "img": "c4-p05-c7a63342",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "I'd look for someone wearing a matching badge.",
+     "img": "c4-p06-fdf4dd15",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Exactly, and this card helps you find that person.",
+     "img": "c4-p07-2e1e6632",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The duck is our most experienced colleague, apparently.",
+     "img": "c4-p08-e8f7e7f0",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "This feels much clearer than a long set of slides.",
+     "img": "c4-p09-36200147",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "The screen is working again if you need it.",
+     "img": "c4-p10-48b93bc4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I'd rather keep the cards for our real meeting.",
+     "img": "c4-p11-fbddf223",
+     "h": 810
+    },
+    {
+     "who": "Clara",
+     "text": "Could you demonstrate it with a real newcomer this afternoon?",
+     "img": "c4-p12-0966b1fb",
+     "h": 810
+    }
+   ],
+   "words": [
+    "feedback",
+    "demonstrate",
+    "task",
+    "appreciate"
+   ],
+   "quiz": [
+    {
+     "q": "What does Clara try?",
+     "options": [
+      "Repairing a cable",
+      "The first task",
+      "Making coffee"
+     ],
+     "answer": 1,
+     "explain": "Clara says, \"Could I try the first task myself?\""
+    },
+    {
+     "q": "What starts working again?",
+     "options": [
+      "The lift",
+      "The printer",
+      "The screen"
+     ],
+     "answer": 2,
+     "explain": "Ben says, \"The screen is working again if you need it.\""
+    },
+    {
+     "q": "What does Clara request?",
+     "options": [
+      "A real newcomer demonstration",
+      "A lunch break",
+      "A new laptop"
+     ],
+     "answer": 0,
+     "explain": "Clara says, \"Could you demonstrate it with a real newcomer this afternoon?\""
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "Find the working monitor."
+   },
+   "say": {
+    "q": "Invite a visitor to try a task.",
+    "a": [
+     "Would you like to try the first task?",
+     "Could you try this activity?"
+    ]
+   }
+  }
+ ]
+}

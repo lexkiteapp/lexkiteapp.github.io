@@ -1,0 +1,555 @@
+{
+ "id": "city-s02-e03",
+ "kind": "comic",
+ "series": "city-s02",
+ "no": 3,
+ "level": "A1",
+ "title": "The Paper Mountain",
+ "summary": "The printer will not stop, and there is paper everywhere.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S02 - First Week at Work"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 2 cover art",
+  "img": "cover-a1e97690",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Ben": "carlos",
+  "Leo": "carlos",
+  "Helen": "ama",
+  "Ruth": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Paper Flood",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Please stop the printer!",
+     "img": "c1-p01-27de3b97",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "Press the red button.",
+     "img": "c1-p02-85cbcd41",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Which button is red?",
+     "img": "c1-p03-e33eacad",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "That button, near your hand.",
+     "img": "c1-p04-e8fb1f64",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The printer is quiet now.",
+     "img": "c1-p05-2b43c1f0",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "How many copies are here?",
+     "img": "c1-p06-7cdafa32",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I need a box.",
+     "img": "c1-p07-abb0988f",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "This box is too small.",
+     "img": "c1-p08-a61a0e31",
+     "h": 594
+    },
+    {
+     "who": "Ben",
+     "text": "Please wait here.",
+     "img": "c1-p09-b9b12b6b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This paper is on my shoe.",
+     "img": "c1-p10-b609969d",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Is this your file?",
+     "img": "c1-p11-baa5e245",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why is my lunch here?",
+     "img": "c1-p12-c9b69b98",
+     "h": 810
+    }
+   ],
+   "words": [
+    "printer",
+    "stop",
+    "button",
+    "copy",
+    "box",
+    "wait",
+    "paper",
+    "file",
+    "press"
+   ],
+   "quiz": [
+    {
+     "q": "What does Ben point to?",
+     "options": [
+      "A red button",
+      "A bag",
+      "A cup"
+     ],
+     "answer": 0,
+     "explain": "Ben says, \"Press the red button.\""
+    },
+    {
+     "q": "What is too small?",
+     "options": [
+      "A chair",
+      "A box",
+      "A desk"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"This box is too small.\""
+    },
+    {
+     "q": "What is on the screen?",
+     "options": [
+      "A star",
+      "A clock",
+      "A sandwich"
+     ],
+     "answer": 2,
+     "explain": "Emma asks, \"Why is my lunch here?\" Her sandwich is on the screen."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the sandwich picture on the board."
+   },
+   "say": {
+    "q": "Ask someone to stop the printer.",
+    "a": [
+     "Please stop the printer!",
+     "Can you stop the printer?"
+    ]
+   }
+  },
+  {
+   "title": "Two Jobs",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I sent the wrong file.",
+     "img": "c2-p01-f51a4954",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "Please read your email.",
+     "img": "c2-p02-489099ca",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can see my message.",
+     "img": "c2-p03-917d3693",
+     "h": 848
+    },
+    {
+     "who": "Ben",
+     "text": "Do not print this again.",
+     "img": "c2-p04-0817c95a",
+     "h": 692
+    },
+    {
+     "who": "Emma",
+     "text": "I need one copy.",
+     "img": "c2-p05-44375dfe",
+     "h": 646
+    },
+    {
+     "who": "Ben",
+     "text": "There is another copy here.",
+     "img": "c2-p06-7d87faa4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we stop this one?",
+     "img": "c2-p07-6d03351c",
+     "h": 663
+    },
+    {
+     "who": "Ben",
+     "text": "Wait, I can fix it.",
+     "img": "c2-p08-88abeebe",
+     "h": 655
+    },
+    {
+     "who": "Leo",
+     "text": "This page looks like lunch.",
+     "img": "c2-p09-670337eb",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please put the paper here.",
+     "img": "c2-p10-0476a0a0",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "We can start again now.",
+     "img": "c2-p11-88a67be0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why is the star here?",
+     "img": "c2-p12-b6c60337",
+     "h": 810
+    }
+   ],
+   "words": [
+    "file",
+    "print",
+    "copy",
+    "stop",
+    "wait",
+    "page",
+    "paper",
+    "start"
+   ],
+   "quiz": [
+    {
+     "q": "What did Emma send?",
+     "options": [
+      "A chair",
+      "The wrong file",
+      "A box"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"I sent the wrong file.\""
+    },
+    {
+     "q": "How many copies does Emma need?",
+     "options": [
+      "Two",
+      "Ten",
+      "One"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"I need one copy.\""
+    },
+    {
+     "q": "What is on the blue thumbnail?",
+     "options": [
+      "A star",
+      "A cup",
+      "A duck"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Why is the star here?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the gold star on the picture."
+   },
+   "say": {
+    "q": "Ask for one copy.",
+    "a": [
+     "I need one copy.",
+     "One copy, please."
+    ]
+   }
+  },
+  {
+   "title": "The Star Page",
+   "sentences": [
+    {
+     "who": "Ben",
+     "text": "Open the blue file.",
+     "img": "c3-p01-742caf6b",
+     "h": 883
+    },
+    {
+     "who": "Emma",
+     "text": "This page is almost empty.",
+     "img": "c3-p02-a74da2c1",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "Print one page, please.",
+     "img": "c3-p03-53588955",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I start now?",
+     "img": "c3-p04-1c183511",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "Yes, please start.",
+     "img": "c3-p05-bcd9b37f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The printer works again!",
+     "img": "c3-p06-d36d77f9",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Is this a clean copy?",
+     "img": "c3-p07-eaa12d9e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, the paper is clean.",
+     "img": "c3-p08-5efc8b21",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Please stop for a moment.",
+     "img": "c3-p09-305b81d2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I am sorry about lunch.",
+     "img": "c3-p10-dd18360c",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "I need that page.",
+     "img": "c3-p11-888e213f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is the star for me?",
+     "img": "c3-p12-0c674172",
+     "h": 810
+    }
+   ],
+   "words": [
+    "file",
+    "page",
+    "print",
+    "start",
+    "printer",
+    "copy",
+    "clean",
+    "paper",
+    "stop"
+   ],
+   "quiz": [
+    {
+     "q": "What colour is the file?",
+     "options": [
+      "Red",
+      "Pink",
+      "Blue"
+     ],
+     "answer": 2,
+     "explain": "Ben says, \"Open the blue file.\""
+    },
+    {
+     "q": "How many pages does Ben want?",
+     "options": [
+      "One",
+      "Three",
+      "Ten"
+     ],
+     "answer": 0,
+     "explain": "Ben says, \"Print one page, please.\""
+    },
+    {
+     "q": "Who needs the page?",
+     "options": [
+      "Leo",
+      "Helen",
+      "Ruth"
+     ],
+     "answer": 1,
+     "explain": "Helen says, \"I need that page.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the gold star on the paper."
+   },
+   "say": {
+    "q": "Ask to start printing.",
+    "a": [
+     "Can I start now?",
+     "Can I print now?"
+    ]
+   }
+  },
+  {
+   "title": "An Early Visitor",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "Please put it in this box.",
+     "img": "c4-p01-2e05f9a8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can clean the floor.",
+     "img": "c4-p02-7121b3ac",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Your desk is clean too.",
+     "img": "c4-p03-b638013a",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "We can print later.",
+     "img": "c4-p04-e22c8fc6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can I send a reply?",
+     "img": "c4-p05-58abacab",
+     "h": 810
+    },
+    {
+     "who": "Helen",
+     "text": "Yes, send a short message.",
+     "img": "c4-p06-de684d72",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you for your help.",
+     "img": "c4-p07-89bb74b5",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "It is a good day.",
+     "img": "c4-p08-aa40f077",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "Please wait a minute.",
+     "img": "c4-p09-acf36f40",
+     "h": 675
+    },
+    {
+     "who": "Emma",
+     "text": "Is our meeting now?",
+     "img": "c4-p10-ebadcb1f",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "Our visitor is here early.",
+     "img": "c4-p11-3858a26e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Where can we sit?",
+     "img": "c4-p12-71cddb2a",
+     "h": 810
+    }
+   ],
+   "words": [
+    "box",
+    "clean",
+    "print",
+    "wait"
+   ],
+   "quiz": [
+    {
+     "q": "What does Emma clean?",
+     "options": [
+      "The floor",
+      "A window",
+      "A cup"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"I can clean the floor.\""
+    },
+    {
+     "q": "Who does Emma thank?",
+     "options": [
+      "Leo",
+      "Ben",
+      "Ruth"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Thank you for your help,\" and Ben answers her."
+    },
+    {
+     "q": "Who arrives early?",
+     "options": [
+      "A driver",
+      "A teacher",
+      "A visitor"
+     ],
+     "answer": 2,
+     "explain": "Ruth says, \"Our visitor is here early.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the people at the table in the next room."
+   },
+   "say": {
+    "q": "Ask where to sit.",
+    "a": [
+     "Where can we sit?",
+     "Where do we sit?"
+    ]
+   }
+  }
+ ]
+}
