@@ -10,7 +10,7 @@ Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['
 - `extension/` (3053 file): Add-on Chrome/Edge (background/content/popup/newtab). extension/app là BẢN SAO dựng từ web/ (scripts/build-extension.sh) – KHÔNG sửa tay, bị bỏ khỏi map
 - `functions/` (124 file): Cloudflare Pages Functions = backend /api/* (file _*.js là helper dùng chung)
 - `workers/` (19 file): Cloudflare Workers riêng: audio, dict, gemini (AI), mail, media; workers/lib dùng chung
-- `scripts/` (1923 file): Công cụ build/gen/ops (mjs); scripts/test = chuỗi `npm test`; thư mục con theo mảng (video, lexicon, dict, ops, jobs, ci, social, seo…)
+- `scripts/` (1925 file): Công cụ build/gen/ops (mjs); scripts/test = chuỗi `npm test`; thư mục con theo mảng (video, lexicon, dict, ops, jobs, ci, social, seo…)
 - `.github/workflows/` (282 file): CI/CD + việc nền theo lịch (xem mục Workflows)
 - `infra/` (18 file): Sổ hạ tầng JSON: resources, jobs (nguồn của docs/JOBS.md), media-repos, schema.lock
 - `brand/` (1820 file): tokens.json (màu), logo, stitch/ (ref + DTCG), library/ (kho cảnh/clip video)
@@ -19,7 +19,7 @@ Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['
 - `store/` (47 file): Hồ sơ listing Chrome/Edge/Apple/Play
 - `docs/` (345 file): Luật + tài liệu chủ đề (README.md → INDEX.md); cũ: docs/archive
 - API `/api/*` (52): account,admin,admin-accounts,admin-clips,admin-prefs,admin-shared,admin-shorts,ads-report,ads-reward,ai,aiearn,backlinks,capacity,challenge…
-- Thư mục con (số file; js/=web/js, s/=scripts): js/i18n:941 s/test:859 s/video:138 s/stitch:103 s/lib:88 s/ci:69 js/col:64 js/vimg:64 s/cine:54 js/st:52 s/lexicon:44 s/target:40 s/native:35 s/vocab-img:35 js/notes:27 s/content-qa:22 s/ops:21 s/pron:20 js/call:17 s/lesson:16 s/social:15 js/get-app:15 js/irv:15 s/word-audio:14 s/sentence-audio:13 s/teach:13 s/lipsync:12
+- Thư mục con (số file; js/=web/js, s/=scripts): js/i18n:941 s/test:859 s/video:140 s/stitch:103 s/lib:88 s/ci:69 js/col:64 js/vimg:64 s/cine:54 js/st:52 s/lexicon:44 s/target:40 s/native:35 s/vocab-img:35 js/notes:27 s/content-qa:22 s/ops:21 s/pron:20 js/call:17 s/lesson:16 s/social:15 js/get-app:15 js/irv:15 s/word-audio:14 s/sentence-audio:13 s/teach:13 s/lipsync:12
 
 ## Sửa ở đâu (tác vụ → file)
 - **Chuỗi i18n (15 ngôn ngữ)**: Khóa = câu tiếng Việt trong t('…'). Bản dịch web/js/i18n/<lang>.js + web/js/i18n/en/*.js; add-on extension/_locales/<lang>/messages.json. Tool: scripts/i18n-missing.mjs, i18n-qa.mjs, gen-i18n.mjs, i18n-sync.sh. Luật: docs/I18N-PIPELINE.md
@@ -44,8 +44,8 @@ Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['
 6. `scripts/lib/is-main.mjs` ←33 · isMain
 7. `scripts/video/library.mjs` ←28 · ROOT,LIB,CAND,MANIFEST…
 8. `scripts/target/lib.mjs` ←26 · ROOT,MEAN_LANGS,POS,seedPath…
-9. `web/js/sync.js` ←25 · Sync,VBBridge
-10. `scripts/lib/retry5xx.mjs` ←24 · RL_BUDGET_MS,quota,noteQuota,quotaPct…
+9. `scripts/lib/retry5xx.mjs` ←25 · RL_BUDGET_MS,quota,noteQuota,quotaPct…
+10. `web/js/sync.js` ←25 · Sync,VBBridge
 11. `functions/api/_d1guard.js` ←23 · D1_LIMITS,GUARD_PCT,WARN_PCTS,GQL_TIMEOUT_MS…
 12. `web/js/data.js` ←21 · script
 13. `functions/api/_quota.js` ←19 · DEFAULTS,PROVIDERS,BREAKER,STRIKE…
