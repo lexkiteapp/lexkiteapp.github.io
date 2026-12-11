@@ -204,7 +204,8 @@ async function extShots() {
   }
 }
 if (EXT) await extShots();
-if (!EXT) for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['light', 'dark']) {
+// Mỗi khổ × sáng/tối = một context riêng (localStorage riêng): hai khổ chạy song song, sáng → tối lần lượt trong từng khổ (tuần tự cả 4 mất 23–25 phút, chạm trần job)
+const group = async (vn, vp, scheme) => {
   const ctx = await browser.newContext({ viewport: { width: vp.width, height: vp.height }, isMobile: !!vp.isMobile, hasTouch: !!vp.hasTouch, colorScheme: scheme, locale: LANG, reducedMotion: 'reduce' });
   await noProd(ctx);
   if (TL) await ctx.addInitScript(([tl, cfg]) => { try { localStorage.setItem('lk.' + tl, '1'); localStorage.setItem('lk.tl', tl); if (cfg) localStorage.setItem('lk.cfg', cfg); } catch (e) { /* bỏ qua */ } }, [TL, process.env.UIA_CFG || '']);
@@ -369,7 +370,9 @@ if (!EXT) for (const [vn, vp] of Object.entries(VPS)) for (const scheme of ['lig
     } catch (e) { metrics.push({ vn, scheme, route: r, fail: String(e.message).slice(0, 80) }); }
   }
   await ctx.close();
-}
+};
+if (!EXT) await Promise.all(Object.entries(VPS).map(async ([vn, vp]) => { for (const scheme of ['light', 'dark']) await group(vn, vp, scheme); }));
+{ const ord = [...Object.keys(VPS), 'case'], at = m => { const i = ord.indexOf(m.vn); return (i < 0 ? ord.length : i) * 2 + (m.scheme === 'dark' ? 1 : 0); }; metrics.sort((x, y) => at(x) - at(y)); } // giữ báo cáo theo thứ tự cố định
 // ── chấm từng ô, ghi số liệu thô ──
 for (const m of metrics) { m.issues = m.fail ? [{ sev: 'high', rule: 'js', msg: 'không chụp/đo được: ' + m.fail }] : [...audit(m), ...(m.extra || [])]; m.area = areaOf(m.route); }
 fs.writeFileSync(OUT + '/metrics.json', JSON.stringify(metrics.map(({ f, ...m }) => m), null, 1));
