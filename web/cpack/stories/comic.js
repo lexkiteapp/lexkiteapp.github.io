@@ -36,7 +36,8 @@
   function read(x, ci, p0) {
     K.stopAll();
     const ch = x.chapters[ci], N = ch.sentences.length, texts = S.sentencesOf(ch), t0 = Date.now(), wset = new Set(ch.words.map(S.base)), au = x.audio || {}, file = au.files && au.files[ci], mk = file && au.marks && au.marks[ci];
-    let i = Math.min(N, Math.max(0, p0 | 0)), seq = 0, auto = false, audio = null, wait = 0;
+    let i = Math.min(N, Math.max(0, p0 | 0)), seq = 0, auto = false, audio = null, src = 0, dead = false, wait = 0;
+    const urls = !file ? [] : UI.audioUrls ? UI.audioUrls(file) : ['https://audio.lexkite.com/audio/l/' + file + '.mp3'];
     const rate = () => K.LS.get('rate', 1), still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
     view.innerHTML = `<div class="st-reader cm-reader" id="stReader">
       <div class="st-top"><a class="icon-btn" href="#/stories/city" aria-label="${t('Chọn tập')}">${UI.icon('arrow-left')}</a><div class="st-ttl"><b lang="en" dir="ltr">${esc(x.title)}</b><span class="tiny muted">${t('Chương {n}/{m}', { n: ci + 1, m: x.chapters.length })} · <span lang="en" dir="ltr">${esc(ch.title)}</span></span></div><span class="tiny muted cm-n" id="cmN" dir="ltr"></span></div>
@@ -47,18 +48,19 @@
       <p class="tiny muted st-hint">${t('Chạm từ gạch chân để xem nghĩa và lưu vào thẻ ôn.')}</p></div>`;
     const st = $('#cmStage');
     const setPlay = () => { const b = $('#cmPlay'); if (!b) return; b.innerHTML = `${UI.icon(auto ? 'pause' : 'volume-2')} <span>${auto ? t('Dừng') : t('Nghe')}</span>`; b.setAttribute('aria-pressed', String(auto)); };
-    const hush = () => { seq++; clearTimeout(wait); if (audio) { audio.ontimeupdate = audio.onerror = null; audio.pause(); } if (UI.stopSpeak) UI.stopSpeak(); };
+    const hush = () => { seq++; clearTimeout(wait); if (audio) { audio.ontimeupdate = audio.onended = null; audio.pause(); } if (UI.stopSpeak) UI.stopSpeak(); };
     const stop = () => { auto = false; hush(); setPlay(); };
     const mark = tk => { const q = K.mine(), ls = tk.l, key = ls.some(l => wset.has(l)), known = q.known[tk.w] || ls.some(l => q.known[l]); return !key ? '' : App.inDeck(tk.w) ? ' st-mine' : known ? '' : ' st-new'; };
     const speak = done => {
       hush(); const my = seq, k = i, s = ch.sentences[k], end = () => { if (my === seq) done(); };
       const tts = () => UI.tts(s.text, K.accent(), rate(), { who: (x.speakers || {})[s.who], onEnd: end, onErr: () => { if (my === seq) stop(); } });
-      if (!file || !mk) { tts(); return; }
-      // một mp3 cho cả chương: tua tới mốc của khung, dừng ngay trước mốc khung sau
-      if (!audio) { audio = new Audio(UI.audioUrls ? UI.audioUrls(file)[0] : 'https://audio.lexkite.com/audio/l/' + file + '.mp3'); audio.preload = 'auto'; }
-      const to = k + 1 < N ? mk[k + 1] - 0.2 : Infinity, run = () => { if (my !== seq) return; audio.playbackRate = rate(); audio.currentTime = mk[k]; audio.play().catch(() => { if (my === seq) stop(); }); };
-      audio.onerror = () => { if (my === seq) tts(); }; audio.onended = end; audio.ontimeupdate = () => { if (my === seq && audio.currentTime >= to) { audio.pause(); end(); } };
-      if (audio.readyState > 0) run(); else audio.onloadedmetadata = run;
+      if (!file || !mk || dead) { tts(); return; }
+      // một mp3 cho cả chương: tua tới mốc của khung, dừng ngay trước mốc khung sau. Nguồn lỗi → nguồn kế (UI.audioUrls); hết nguồn → cả chương đọc bằng TTS
+      const to = k + 1 < N ? mk[k + 1] - 0.2 : Infinity, run = () => { if (my !== seq) return; audio.playbackRate = rate(); audio.currentTime = mk[k]; const n = src; audio.play().catch(() => { if (my === seq && n === src && !audio.error) tts(); }); }; // đổi nguồn/lỗi tải: để onerror lo, khỏi đọc chồng hai giọng
+      const fresh = !audio; if (fresh) { audio = new Audio(); audio.preload = 'auto'; }
+      audio.onerror = () => { if (++src < urls.length) { audio.src = urls[src]; audio.load(); } else { dead = true; if (my === seq) tts(); } };
+      audio.onended = end; audio.ontimeupdate = () => { if (my === seq && audio.currentTime >= to) { audio.pause(); end(); } };
+      audio.onloadedmetadata = run; if (fresh) { audio.src = urls[0]; audio.load(); } else if (audio.readyState > 0) run(); // load() ngay trong cú chạm: iOS mới cho phát sau khi tải xong
     };
     const play = () => { auto = true; setPlay(); speak(() => { if (!auto) return; wait = setTimeout(() => { if (!auto) return; if (i + 1 >= N) { stop(); return; } show(i + 1); play(); }, 500); }); };
     function show(k) {
