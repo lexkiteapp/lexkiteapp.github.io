@@ -6,6 +6,10 @@
   const byId = id => LIB().find(x => x.id === id) || (g.STORIES_CITY || []).find(x => x.id === id);
   // 🏙️ LexKite City (truyện tranh, gói lười 'city'): mặc định TẮT. /api/config: city='1' bật cho mọi người · city_pct = % thiết bị · city_kill='1' tắt khẩn (thắng mọi cờ). ?city=1|0 ghim máy này để thử (docs/specs/lexkite-city.md)
   const cityOn = () => { try { const v = (JSON.parse(localStorage.getItem('lk.cfg') || '{}') || {}).v || {}; if (String(v.city_kill) === '1' || v.city_kill === true) return false; const m = /[?&]city=([01])\b/.exec(location.href); if (m) localStorage.setItem('lk.city', m[1]); const o = localStorage.getItem('lk.city'); if (o) return o === '1'; if (v.city === '0') return false; if (v.city === '1' || v.city === true) return true; const p = +v.city_pct || 0; if (!(p > 0)) return false; let b = localStorage.getItem('lk.cityb'); if (b == null || isNaN(+b)) { b = String(Math.floor(Math.random() * 100)); localStorage.setItem('lk.cityb', b); } return +b < p; } catch (e) { return false; } };
+  // Các seri: gói dữ liệu riêng từng seri (không đọc thì không tải). Có key = công tắc riêng, mặc định TẮT: /api/config <key>='1' bật · ?<key>=1|0 ghim máy này. city_kill / cờ city tắt thì tắt hết
+  const CITY = [{ id: 'city-s01', pack: 'city1', title: 'The Last Envelope' }, { id: 'city-s04', pack: 'city4', title: 'The Midnight Café', key: 'city_s04' }];
+  const keyOn = k => { try { const m = new RegExp('[?&]' + k + '=([01])\\b').exec(location.href); if (m) localStorage.setItem('lk.' + k, m[1]); const o = localStorage.getItem('lk.' + k); if (o) return o === '1'; const v = ((JSON.parse(localStorage.getItem('lk.cfg') || '{}') || {}).v || {})[k]; return v === '1' || v === true; } catch (e) { return false; } };
+  const seasons = () => (cityOn() ? CITY.filter(s => !s.key || keyOn(s.key)) : []);
   const homeOf = x => (x.kind === 'comic' ? '#/stories/city' : '#/stories');
   const LS = { get: (k, d) => { try { const v = localStorage.getItem('lk.st.' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set: (k, v) => { try { localStorage.setItem('lk.st.' + k, JSON.stringify(v)); } catch (e) { /* đầy / riêng tư */ } } };
   const today = () => new Date().toLocaleDateString('sv');
@@ -35,7 +39,7 @@
 
   // ================= Thư viện =================
   routes.stories = arg => {
-    if (/^city(?:$|[/-])/.test(arg || '')) { stopAll(); if (!cityOn()) { location.replace(location.pathname + location.search + '#/stories'); return; } const h = location.hash; view.innerHTML = `<p class="muted">${UI.icon('hourglass')} ${t('Đang tải…')}</p>`; return App.need('city').then(() => { if (location.hash === h) g.StoriesComic.open(arg); }, () => { if (location.hash === h) view.innerHTML = `<p class="muted">${t('Không tải được bài. Kiểm tra mạng rồi thử lại.')}</p>`; }); }
+    if (/^city(?:$|[/-])/.test(arg || '')) { stopAll(); const on = seasons(), m = /^city[-/](s\d\d)/.exec(arg), se = m ? on.find(s => s.id === 'city-' + m[1]) : on.find(s => s.id === LS.get('cs', '')) || on[0]; if (!se) { location.replace(location.pathname + location.search + (on.length ? '#/stories/city' : '#/stories')); return; } LS.set('cs', se.id); const h = location.hash; view.innerHTML = `<p class="muted">${UI.icon('hourglass')} ${t('Đang tải…')}</p>`; return Promise.all([App.need('city'), App.need(se.pack)]).then(() => { if (location.hash === h) g.StoriesComic.open(arg, se, on); }, () => { if (location.hash === h) view.innerHTML = `<p class="muted">${t('Không tải được bài. Kiểm tra mạng rồi thử lại.')}</p>`; }); }
     if (arg) return reader(arg);
     stopAll();
     const lv = myLevel(), st = mine(), gl = goalNow();
@@ -47,7 +51,7 @@
       <div class="card st-goal"><div class="row between"><b>${t('Hôm nay')}</b><span class="tiny muted" dir="ltr">${gl.min} / ${gl.target} ${t('phút')}</span></div>${bar(gl.pct, t('Hôm nay'))}</div>
       <div class="st-lvs" role="radiogroup" aria-label="${t('Trình độ')}">${S.LEVELS.map(l => `<button type="button" role="radio" class="chip st-lvb" data-lv="${l}" aria-checked="${l === lv}">${l}</button>`).join('')}</div>
       ${cont ? `<a class="card st-cont" href="#/stories/${cont.id}/${nextCh(cont)}">${cover(cont)}<div class="st-info"><span class="tiny muted">${t('Tiếp tục')}</span><b>${esc(cont.title)}</b><span class="tiny muted">${t('Chương {n}/{m}', { n: nextCh(cont) + 1, m: cont.chapters.length })}</span>${bar(Math.round(doneCount(cont) / cont.chapters.length * 100))}</div></a>` : ''}
-      ${cityOn() ? `<a class="card st-card cm-entry" href="#/stories/city"><div class="st-cover" aria-hidden="true">${UI.icon('map')}</div><div class="st-info"><b lang="en" dir="ltr">LexKite City</b><span class="st-meta"><span class="chip">A1–B1</span><span class="chip">${t('Truyện tranh')}</span><span class="tiny muted">${t('{n} tập', { n: 12 })}</span></span></div></a>` : ''}
+      ${cityOn() ? `<a class="card st-card cm-entry" href="#/stories/city"><div class="st-cover" aria-hidden="true">${UI.icon('map')}</div><div class="st-info"><b lang="en" dir="ltr">LexKite City</b><span class="st-meta"><span class="chip">A1–B1</span><span class="chip">${t('Truyện tranh')}</span><span class="tiny muted">${t('{n} tập', { n: 12 * seasons().length })}</span></span></div></a>` : ''}
       <div class="st-list" id="stList">${list.length ? list.map(card).join('') : `<p class="muted">${t('Chưa có nội dung cho cấp này.')}</p>`}</div>
     </div>`;
     $$('.st-lvb').forEach(b => { b.onclick = () => { LS.set('lv', b.dataset.lv); routes.stories(); }; });
@@ -162,7 +166,7 @@
     q();
   }
   async function summary(x, ci, r, t0) {
-    const home = homeOf(x), next = x.kind === 'comic' && ci + 1 >= x.chapters.length ? (g.STORIES_CITY || []).find(y => y.no === x.no + 1) : null;
+    const home = homeOf(x), next = x.kind === 'comic' && ci + 1 >= x.chapters.length ? (g.STORIES_CITY || []).find(y => y.no === x.no + 1 && y.id.slice(0, 8) === x.id.slice(0, 8)) : null;
     const first = !mine().done[x.id + '#' + ci], pod = x.kind === 'podcast';
     await save(s => S.chapterDone(s, x.id, ci, r.score + '/' + r.n));
     if (first) await App.reward({ [pod ? 'listens' : 'readings']: 1, quizzes: 1, perfect: r.score === r.n ? 1 : 0, xp: Game.xpFor('set', { right: r.score, total: r.n }) });
