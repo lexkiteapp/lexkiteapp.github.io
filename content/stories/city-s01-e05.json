@@ -1,0 +1,566 @@
+{
+ "id": "city-s01-e05",
+ "kind": "comic",
+ "series": "city-s01",
+ "no": 5,
+ "level": "A2",
+ "title": "Tomorrow's Receipt",
+ "summary": "Nora visits the pharmacy and finds a bank card with another name on it.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S01 - The Last Envelope"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 1 cover art",
+  "img": "cover-654a2caa",
+  "h": 543
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Nora": "ama",
+  "Pharmacist": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Reminder",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is this the pharmacy on the receipt?",
+     "img": "c1-p01-cbc9bf97",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The pharmacy opens early.",
+     "img": "c1-p02-79219603",
+     "h": 709
+    },
+    {
+     "who": "Nora",
+     "text": "I need to collect my travel kit.",
+     "img": "c1-p03-0c8accf1",
+     "h": 629
+    },
+    {
+     "who": "Pharmacist",
+     "text": "Your travel kit should be ready tomorrow.",
+     "img": "c1-p04-3580a805",
+     "h": 566
+    },
+    {
+     "who": "Emma",
+     "text": "Could you check the date again?",
+     "img": "c1-p05-f8e09767",
+     "h": 810
+    },
+    {
+     "who": "Pharmacist",
+     "text": "This is a reminder, not a receipt.",
+     "img": "c1-p06-e18d8357",
+     "h": 584
+    },
+    {
+     "who": "Nora",
+     "text": "I thought the medicine was ready today.",
+     "img": "c1-p07-0e6fedfc",
+     "h": 720
+    },
+    {
+     "who": "Pharmacist",
+     "text": "We can check the order together.",
+     "img": "c1-p08-b3328da8",
+     "h": 673
+    },
+    {
+     "who": "James",
+     "text": "Should I bring your basket inside?",
+     "img": "c1-p09-32347e84",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Please bring it here beside my bag.",
+     "img": "c1-p10-7f673afb",
+     "h": 594
+    },
+    {
+     "who": "Pharmacist",
+     "text": "There is a packet ready for Nora.",
+     "img": "c1-p11-536b3fcd",
+     "h": 584
+    },
+    {
+     "who": "Emma",
+     "text": "Why does that packet have a different label?",
+     "img": "c1-p12-d8800611",
+     "h": 628
+    }
+   ],
+   "words": [
+    "pharmacy",
+    "collect",
+    "travel",
+    "ready",
+    "check",
+    "medicine",
+    "bring",
+    "packet",
+    "label",
+    "kit",
+    "reminder",
+    "basket",
+    "beside"
+   ],
+   "quiz": [
+    {
+     "q": "What is the slip?",
+     "options": [
+      "A menu",
+      "A bus ticket",
+      "A pickup reminder"
+     ],
+     "answer": 2,
+     "explain": "Pharmacist says, \"This is a reminder, not a receipt.\""
+    },
+    {
+     "q": "When is the kit normally ready?",
+     "options": [
+      "Tomorrow",
+      "Yesterday",
+      "Last week"
+     ],
+     "answer": 0,
+     "explain": "Pharmacist says, \"Your travel kit should be ready tomorrow.\""
+    },
+    {
+     "q": "What looks different on the packet?",
+     "options": [
+      "The handle",
+      "The label",
+      "The ribbon"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Why does that packet have a different label?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the blue circle."
+   },
+   "say": {
+    "q": "Ask the pharmacist to verify the date.",
+    "a": [
+     "Could you check the date?",
+     "Can you check the date again?"
+    ]
+   }
+  },
+  {
+   "title": "The Wrong Packet",
+   "sentences": [
+    {
+     "who": "Pharmacist",
+     "text": "Let me check the label before we continue.",
+     "img": "c2-p01-6f1921fd",
+     "h": 615
+    },
+    {
+     "who": "Nora",
+     "text": "My travel pouch has a yellow flower.",
+     "img": "c2-p02-657a50c8",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "That packet has a blue circle instead.",
+     "img": "c2-p03-4d94aa51",
+     "h": 810
+    },
+    {
+     "who": "Pharmacist",
+     "text": "This medicine belongs to another customer.",
+     "img": "c2-p04-fcc4120a",
+     "h": 687
+    },
+    {
+     "who": "Emma",
+     "text": "Is it safe to open these packets?",
+     "img": "c2-p05-43798ce5",
+     "h": 628
+    },
+    {
+     "who": "Pharmacist",
+     "text": "It is safe to leave them sealed.",
+     "img": "c2-p06-2b115e8a",
+     "h": 486
+    },
+    {
+     "who": "Nora",
+     "text": "Can I collect mine a day early?",
+     "img": "c2-p07-c2d9eaac",
+     "h": 704
+    },
+    {
+     "who": "Pharmacist",
+     "text": "Your appointment is tomorrow, but let me look.",
+     "img": "c2-p08-78a60423",
+     "h": 576
+    },
+    {
+     "who": "James",
+     "text": "We can wait beside the fruit bag.",
+     "img": "c2-p09-4dd6287c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The price of waiting is one more joke.",
+     "img": "c2-p10-7f097eb8",
+     "h": 810
+    },
+    {
+     "who": "Pharmacist",
+     "text": "I have some advice for your journey.",
+     "img": "c2-p11-b6963aef",
+     "h": 642
+    },
+    {
+     "who": "Nora",
+     "text": "Why is my sister's ribbon on that kit?",
+     "img": "c2-p12-52e6c0db",
+     "h": 702
+    }
+   ],
+   "words": [
+    "label",
+    "check",
+    "travel",
+    "packet",
+    "medicine",
+    "safe",
+    "collect",
+    "appointment",
+    "advice",
+    "seal",
+    "beside",
+    "kit"
+   ],
+   "quiz": [
+    {
+     "q": "What is on Nora's pouch?",
+     "options": [
+      "A yellow flower",
+      "A blue circle",
+      "A red heart"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"My travel pouch has a yellow flower.\""
+    },
+    {
+     "q": "Who owns the blue packet?",
+     "options": [
+      "Emma",
+      "Another customer",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "Pharmacist says, \"This medicine belongs to another customer.\""
+    },
+    {
+     "q": "What surprises Nora?",
+     "options": [
+      "A broken chair",
+      "A new basket",
+      "Her sister's ribbon"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"Why is my sister's ribbon on that kit?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the pink ribbon on the kit."
+   },
+   "say": {
+    "q": "Ask to pick up your kit early.",
+    "a": [
+     "Can I collect my kit early?",
+     "Could I collect it today?"
+    ]
+   }
+  },
+  {
+   "title": "The Yellow Flower",
+   "sentences": [
+    {
+     "who": "Pharmacist",
+     "text": "Your sister asked us to bring this out today.",
+     "img": "c3-p01-587382b2",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "She knows I always forget my travel kit.",
+     "img": "c3-p02-ea6e9ffd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Does the label match your pouch now?",
+     "img": "c3-p03-9ab9eba6",
+     "h": 677
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, I can collect this one.",
+     "img": "c3-p04-30af3731",
+     "h": 674
+    },
+    {
+     "who": "Pharmacist",
+     "text": "Please keep your medicine in its original packaging.",
+     "img": "c3-p05-ed4f470d",
+     "h": 627
+    },
+    {
+     "who": "James",
+     "text": "What other advice do you have for Nora?",
+     "img": "c3-p06-9a0de9cb",
+     "h": 720
+    },
+    {
+     "who": "Pharmacist",
+     "text": "Ask us about any medicine before you travel.",
+     "img": "c3-p07-2350d2d9",
+     "h": 650
+    },
+    {
+     "who": "Nora",
+     "text": "Thank you for your advice.",
+     "img": "c3-p08-1af8bb3c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Your bread is safe in the basket.",
+     "img": "c3-p09-a98a9cf6",
+     "h": 622
+    },
+    {
+     "who": "Nora",
+     "text": "My sister always thinks of everything.",
+     "img": "c3-p10-a2b7d73d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "There is a card under the ribbon.",
+     "img": "c3-p11-e7576e72",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "That looks like a bank appointment card.",
+     "img": "c3-p12-fd85e338",
+     "h": 680
+    }
+   ],
+   "words": [
+    "bring",
+    "travel",
+    "label",
+    "collect",
+    "medicine",
+    "advice",
+    "safe",
+    "appointment",
+    "kit",
+    "basket"
+   ],
+   "quiz": [
+    {
+     "q": "Who arranged the early pickup?",
+     "options": [
+      "James",
+      "Nora's sister",
+      "Emma"
+     ],
+     "answer": 1,
+     "explain": "The pharmacist says, \"Your sister asked us to bring this out today.\""
+    },
+    {
+     "q": "What matches the pouch?",
+     "options": [
+      "The silver key",
+      "The blue circle",
+      "The yellow flower"
+     ],
+     "answer": 2,
+     "explain": "The label and the pouch both have a yellow flower."
+    },
+    {
+     "q": "What is under the ribbon?",
+     "options": [
+      "A bank card",
+      "A ticket",
+      "A coin"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"That looks like a bank appointment card.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the small card beside the ribbon."
+   },
+   "say": {
+    "q": "Thank someone for their advice.",
+    "a": [
+     "Thank you for your advice.",
+     "Thanks for the advice."
+    ]
+   }
+  },
+  {
+   "title": "Another Name",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "What should I bring to a bank appointment?",
+     "img": "c4-p01-e36db013",
+     "h": 659
+    },
+    {
+     "who": "Nora",
+     "text": "I will bring my identification and my own key.",
+     "img": "c4-p02-54b339a1",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "That key is different from our brass key.",
+     "img": "c4-p03-201db8ed",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "The pharmacy visit was part of her surprise.",
+     "img": "c4-p04-1fe855c5",
+     "h": 810
+    },
+    {
+     "who": "Pharmacist",
+     "text": "Your kit is ready, and here is your bag.",
+     "img": "c4-p05-f943c6dd",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We should check the bank card before leaving.",
+     "img": "c4-p06-0a6f71b6",
+     "h": 693
+    },
+    {
+     "who": "Nora",
+     "text": "I know the bank on this card.",
+     "img": "c4-p07-38c0cddd",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is your appointment there today?",
+     "img": "c4-p08-676ad0eb",
+     "h": 659
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, we still have enough time.",
+     "img": "c4-p09-d5855425",
+     "h": 744
+    },
+    {
+     "who": "Emma",
+     "text": "Is that your name on the card?",
+     "img": "c4-p10-175d1305",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "I haven't used that name for years.",
+     "img": "c4-p11-0c87a100",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Then who is Nora Green?",
+     "img": "c4-p12-55d9790f",
+     "h": 590
+    }
+   ],
+   "words": [
+    "appointment",
+    "bring",
+    "pharmacy",
+    "ready",
+    "check",
+    "identification",
+    "kit"
+   ],
+   "quiz": [
+    {
+     "q": "What will Nora bring?",
+     "options": [
+      "A menu",
+      "A cup",
+      "Identification and her own key"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"I will bring my identification and my own key.\""
+    },
+    {
+     "q": "Are the two keys identical?",
+     "options": [
+      "No",
+      "Yes",
+      "There is only one key"
+     ],
+     "answer": 0,
+     "explain": "James says, \"That key is different from our brass key.\""
+    },
+    {
+     "q": "What name surprises James?",
+     "options": [
+      "Emma Carter",
+      "Nora Green",
+      "Iris Bell"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Then who is Nora Green?\""
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "Find the two different keys."
+   },
+   "say": {
+    "q": "Ask what to bring to the bank.",
+    "a": [
+     "What should I bring to the bank?",
+     "What do I need to bring?"
+    ]
+   }
+  }
+ ]
+}

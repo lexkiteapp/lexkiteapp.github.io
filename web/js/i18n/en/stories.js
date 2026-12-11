@@ -27,5 +27,16 @@ D.en = Object.assign(D.en || {}, {
 "Đã trong sổ": "Already in your deck",
 "Đọc và nghe truyện theo cấp độ; chạm từ mới để học.": "Read and listen to stories at your level; tap new words to learn them.",
 "{n} từ đã đánh dấu biết": "{n} words marked as known",
+"Một bí ẩn trong thành phố, kể qua {n} tập truyện tranh từ A1 đến B1.": "A city mystery told in {n} comic episodes, from A1 to B1.",
+"Đọc tiếp tập {n}": "Continue episode {n}",
+"Tập {n}": "Episode {n}",
+"Chọn tập": "Choose an episode",
+"Khung trước": "Previous panel",
+"Khung tiếp": "Next panel",
+"Khung {n}/{m}": "Panel {n}/{m}",
+"Đến lượt bạn nói": "Your turn to speak",
+"Truyện tranh": "Comic",
+"{n} tập": "{n} episodes",
+"Tập tiếp theo": "Next episode",
 });
 })(self);

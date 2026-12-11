@@ -47,8 +47,8 @@ button.chip.st-lvb[aria-checked="true"], button.chip.st-lvb[aria-checked="true"]
 .st-q h2 { font-size: var(--fs-md); }
 .st-opts { display: grid; gap: var(--sp-2); margin: var(--sp-3) 0; }
 .st-opt { min-height: 48px; text-align: start; justify-content: flex-start; white-space: normal; }
-.st-opt.st-ok { border-color: var(--primary); background: var(--primary-soft); }
-.st-opt.st-bad { border-color: var(--line); text-decoration: line-through; }
+.btn.st-opt.st-ok[disabled] { border: 2px solid var(--good); background: var(--good-soft); color: var(--text); } /* thắng .btn.btn[disabled]: khoá nút vẫn phải thấy đáp án đúng */
+.btn.st-opt.st-bad[disabled] { text-decoration: line-through; }
 .st-fb { margin: var(--sp-2) 0; }
 .st-score { font-size: var(--fs-2xl); font-weight: 800; color: var(--heading); }
 .st-sum-acts { display: grid; gap: var(--sp-3); margin-top: var(--sp-4); }
@@ -57,3 +57,34 @@ button.chip.st-lvb[aria-checked="true"], button.chip.st-lvb[aria-checked="true"]
 .st-cover .st-cav { position: absolute; inset: 0; width: 100%; height: 100%; display: grid; place-items: end center; }
 .st-cover .st-cav img, .st-cover .st-cav video { width: 100%; height: 100%; object-fit: contain; object-position: bottom; }
 .st-ck { position: absolute; inset-inline-end: 0; bottom: 0; display: grid; place-items: center; padding: var(--sp-1); border-radius: var(--r-md) 0 0 0; background: var(--surface); color: var(--primary-text, var(--heading)); }
+
+/* 🏙️ Truyện tranh LexKite City (stories/comic.js). Dải chữ + khoảng trống phía trên ảnh cùng một nền giấy → ảnh cao thấp khác nhau vẫn một khung. */
+.cm-eps { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--sp-3); margin-top: var(--sp-4); }
+.cm-ep { display: flex; flex-direction: column; padding: 0; overflow: hidden; color: var(--text); }
+.cm-cv { display: block; aspect-ratio: 1; background: var(--surface-3); overflow: hidden; }
+.cm-cv img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display: block; }
+.cm-et { display: grid; gap: var(--sp-1); padding: var(--sp-3); }
+.cm-et b { color: var(--heading); overflow-wrap: anywhere; }
+.cm-ep .st-bar { margin: auto var(--sp-3) var(--sp-3); }
+.cm-go { width: 100%; min-height: 48px; justify-content: center; margin-top: var(--sp-3); }
+.cm-lib .st-ttl h1 { margin: 0; font-size: var(--fs-lg); }
+.cm-entry { margin: var(--sp-3) 0; }
+.cm-reader { max-width: 640px; margin-inline: auto; }
+.cm-n { margin-inline-start: auto; padding-inline: var(--sp-2); }
+.cm-fig { margin: var(--sp-3) 0 0; display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--surface); }
+.cm-fig figcaption { flex: 1; display: grid; align-content: center; gap: var(--sp-1); min-height: 104px; padding: var(--sp-3) var(--sp-4); }
+.cm-fig p { margin: 0; font-size: var(--fs-lg); line-height: 1.5; color: var(--heading); }
+.cm-who { font-size: var(--fs-sm); font-weight: 700; color: var(--primary-text, var(--heading)); }
+.cm-pic { display: block; position: relative; background: var(--surface-3); }
+.cm-pic img { display: block; width: 100%; height: 100%; }
+.cm-re:not([hidden]) { position: absolute; inset: 0; margin: auto; width: max-content; height: max-content; min-height: 48px; }
+.cm-fig img.cm-noimg, .cm-cv img.cm-noimg { visibility: hidden; }
+.cm-clue { display: flex; align-items: center; gap: var(--sp-2); margin: var(--sp-3) 0 0; color: var(--text); }
+.cm-ctl { display: grid; grid-template-columns: 1fr 2fr 1fr; gap: var(--sp-3); margin-top: var(--sp-3); }
+.cm-ctl .btn { min-height: 52px; justify-content: center; }
+[dir="rtl"] .cm-ctl #cmPrev svg, [dir="rtl"] .cm-ctl #cmNext svg { transform: scaleX(-1); }
+.cm-rate { justify-content: center; margin-top: var(--sp-3); }
+.cm-say { display: grid; gap: var(--sp-3); margin-top: var(--sp-3); padding: var(--sp-4); }
+.cm-say p { margin: 0; font-size: var(--fs-md); color: var(--heading); }
+.cm-in { animation: cm-in var(--dur-2) var(--ease-std); }
+@keyframes cm-in { from { opacity: 0; } }

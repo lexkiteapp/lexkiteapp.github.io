@@ -354,6 +354,7 @@ node scripts/test/crashlytics.mjs
 node scripts/test/deep-links.mjs
 node scripts/test/stories.mjs
 node scripts/test/stories-chip.mjs
+node scripts/test/stories-city.mjs
 node scripts/stories/build-lib.mjs --check
 node scripts/content-qa/exam-format-check.mjs
 node scripts/test/ielts-type-coverage.mjs

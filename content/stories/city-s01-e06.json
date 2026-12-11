@@ -1,0 +1,561 @@
+{
+ "id": "city-s01-e06",
+ "kind": "comic",
+ "series": "city-s01",
+ "no": 6,
+ "level": "A2",
+ "title": "Another Name",
+ "summary": "At the bank, Nora explains her old surname and opens her little box.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S01 - The Last Envelope"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 1 cover art",
+  "img": "cover-748cbcaa",
+  "h": 586
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Nora": "ama",
+  "Emma": "ama",
+  "James": "carlos",
+  "Clerk": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Former Name",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "I used to have a different surname.",
+     "img": "c1-p01-889b4bce",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this the bank from your appointment card?",
+     "img": "c1-p02-668b4c25",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I opened my first account at that counter.",
+     "img": "c1-p03-099b46c9",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Did you deposit your first wages here?",
+     "img": "c1-p04-5fb16f9f",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I did, and my sister came with me.",
+     "img": "c1-p05-c1f906a4",
+     "h": 810
+    },
+    {
+     "who": "Clerk",
+     "text": "May I see your identity document, please?",
+     "img": "c1-p06-881858c9",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "My surname was Green when I opened that account.",
+     "img": "c1-p07-9393f12d",
+     "h": 810
+    },
+    {
+     "who": "Clerk",
+     "text": "Every customer needs to confirm their identity.",
+     "img": "c1-p08-a0c46a16",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could I wait beside the counter?",
+     "img": "c1-p09-e2aebe3a",
+     "h": 810
+    },
+    {
+     "who": "Clerk",
+     "text": "With her permission, you can stay here.",
+     "img": "c1-p10-c3cda89f",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, but my account details are private.",
+     "img": "c1-p11-e628f47f",
+     "h": 636
+    },
+    {
+     "who": "Clerk",
+     "text": "This document shows a different signature.",
+     "img": "c1-p12-01c7926e",
+     "h": 810
+    }
+   ],
+   "words": [
+    "surname",
+    "bank",
+    "account",
+    "counter",
+    "deposit",
+    "identity",
+    "document",
+    "customer",
+    "permission",
+    "private",
+    "signature",
+    "wage",
+    "beside"
+   ],
+   "quiz": [
+    {
+     "q": "What was Nora's former surname?",
+     "options": [
+      "Green",
+      "Bell",
+      "Miller"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"My surname was Green when I opened that account.\""
+    },
+    {
+     "q": "What does the clerk request?",
+     "options": [
+      "A cup",
+      "An identity document",
+      "A bus ticket"
+     ],
+     "answer": 1,
+     "explain": "Clerk says, \"May I see your identity document, please?\""
+    },
+    {
+     "q": "What is different on the document?",
+     "options": [
+      "The map",
+      "The price",
+      "The signature"
+     ],
+     "answer": 2,
+     "explain": "Clerk says, \"This document shows a different signature.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the two papers."
+   },
+   "say": {
+    "q": "Ask to see an identity document.",
+    "a": [
+     "May I see your identity document?",
+     "Could I see your identity document, please?"
+    ]
+   }
+  },
+  {
+   "title": "Two Keys",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "My signature changed when I changed my surname.",
+     "img": "c2-p01-9201c433",
+     "h": 810
+    },
+    {
+     "who": "Clerk",
+     "text": "Do you have a document confirming that change?",
+     "img": "c2-p02-eed52efd",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "My pharmacy packet and medicine are in this bag.",
+     "img": "c2-p03-5d32c336",
+     "h": 810
+    },
+    {
+     "who": "Clerk",
+     "text": "Thank you, your identity is confirmed now.",
+     "img": "c2-p04-9a858bd5",
+     "h": 645
+    },
+    {
+     "who": "James",
+     "text": "Could I ask about this brass key?",
+     "img": "c2-p05-7788acbe",
+     "h": 810
+    },
+    {
+     "who": "Clerk",
+     "text": "Another customer's information is private.",
+     "img": "c2-p06-1f620360",
+     "h": 683
+    },
+    {
+     "who": "Nora",
+     "text": "That belongs to my sister, not the bank.",
+     "img": "c2-p07-17d81ea5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Then your silver key must be for something else.",
+     "img": "c2-p08-d82d3799",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I have permission to open my own box.",
+     "img": "c2-p09-b99d7e04",
+     "h": 691
+    },
+    {
+     "who": "Clerk",
+     "text": "Please add your signature to this access form.",
+     "img": "c2-p10-4cd7cdd7",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I used to deposit keepsakes in that box.",
+     "img": "c2-p11-5d924800",
+     "h": 810
+    },
+    {
+     "who": "Clerk",
+     "text": "Your box is ready, but this key looks unusual.",
+     "img": "c2-p12-eee06a4b",
+     "h": 673
+    }
+   ],
+   "words": [
+    "surname",
+    "signature",
+    "document",
+    "identity",
+    "customer",
+    "private",
+    "bank",
+    "permission",
+    "deposit",
+    "pharmacy",
+    "packet"
+   ],
+   "quiz": [
+    {
+     "q": "What confirms the name change?",
+     "options": [
+      "A ribbon",
+      "A document",
+      "A menu"
+     ],
+     "answer": 1,
+     "explain": "Nora needs a document that shows her new surname."
+    },
+    {
+     "q": "Whose information is private?",
+     "options": [
+      "Nobody's",
+      "Only James's",
+      "Every customer's"
+     ],
+     "answer": 2,
+     "explain": "Clerk says, \"Another customer's information is private.\""
+    },
+    {
+     "q": "Which key belongs to Nora?",
+     "options": [
+      "Silver",
+      "Brass",
+      "Both"
+     ],
+     "answer": 0,
+     "explain": "The silver key opens Nora's own box. The brass key is her sister's."
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "Find the silver key."
+   },
+   "say": {
+    "q": "Explain that information is private.",
+    "a": [
+     "That information is private.",
+     "The customer's information is private."
+    ]
+   }
+  },
+  {
+   "title": "The Little Box",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "The bank gave me that key years ago.",
+     "img": "c3-p01-480d5c5f",
+     "h": 810
+    },
+    {
+     "who": "Clerk",
+     "text": "It belongs to an older box design.",
+     "img": "c3-p02-c7b8a385",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I usually withdraw cash, not childhood memories.",
+     "img": "c3-p03-a90c1c08",
+     "h": 656
+    },
+    {
+     "who": "Emma",
+     "text": "Can a customer withdraw cash at this counter?",
+     "img": "c3-p04-c4c1ee47",
+     "h": 810
+    },
+    {
+     "who": "Clerk",
+     "text": "Yes, but Nora has a different appointment today.",
+     "img": "c3-p05-133ae704",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I don't need to withdraw anything from my account.",
+     "img": "c3-p06-ffda731d",
+     "h": 704
+    },
+    {
+     "who": "Clerk",
+     "text": "You may open your box in this private area.",
+     "img": "c3-p07-e86d8cae",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "You both have my permission to join me.",
+     "img": "c3-p08-43a695ce",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Did you deposit this box before moving away?",
+     "img": "c3-p09-fc9e415c",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I kept it here after Iris moved away.",
+     "img": "c3-p10-d9eb2428",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That looks like a library card.",
+     "img": "c3-p11-6662c4b0",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Why did Iris put it inside my box?",
+     "img": "c3-p12-11f24375",
+     "h": 693
+    }
+   ],
+   "words": [
+    "bank",
+    "withdraw",
+    "customer",
+    "counter",
+    "account",
+    "private",
+    "permission",
+    "deposit"
+   ],
+   "quiz": [
+    {
+     "q": "What does James usually withdraw?",
+     "options": [
+      "Keys",
+      "Books",
+      "Cash"
+     ],
+     "answer": 2,
+     "explain": "James says, \"I usually withdraw cash, not childhood memories.\""
+    },
+    {
+     "q": "Where can Nora open her box?",
+     "options": [
+      "A private area",
+      "A bus",
+      "A pharmacy"
+     ],
+     "answer": 0,
+     "explain": "Clerk says, \"You may open your box in this private area.\""
+    },
+    {
+     "q": "What is inside the box?",
+     "options": [
+      "A coffee cup",
+      "A library card",
+      "A ticket"
+     ],
+     "answer": 1,
+     "explain": "James says, \"That looks like a library card.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the card with a book picture."
+   },
+   "say": {
+    "q": "Ask about withdrawing cash.",
+    "a": [
+     "Could I withdraw cash here?",
+     "Can I withdraw cash at this counter?"
+    ]
+   }
+  },
+  {
+   "title": "The Missing Half",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "There is something folded behind the library card.",
+     "img": "c4-p01-ba3a675d",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I remember this paper from our old home.",
+     "img": "c4-p02-405003b0",
+     "h": 685
+    },
+    {
+     "who": "James",
+     "text": "Our envelope contains the other half of that map.",
+     "img": "c4-p03-cfa2be4a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The two edges almost fit together.",
+     "img": "c4-p04-633f759a",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I used to visit that library with Iris.",
+     "img": "c4-p05-b893f012",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Perhaps she left something there for you.",
+     "img": "c4-p06-d5be41dd",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "She always loved leaving little surprises.",
+     "img": "c4-p07-493c7992",
+     "h": 655
+    },
+    {
+     "who": "Emma",
+     "text": "We should take the card with us.",
+     "img": "c4-p08-61da53bd",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I'll keep the silver key in my wallet.",
+     "img": "c4-p09-55cfbb3b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The brass key still has a mystery to solve.",
+     "img": "c4-p10-cb879aef",
+     "h": 664
+    },
+    {
+     "who": "Nora",
+     "text": "We can ask about the card at the library.",
+     "img": "c4-p11-a34fc9f1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why is there a restaurant picture beside the library?",
+     "img": "c4-p12-fe227d42",
+     "h": 693
+    }
+   ],
+   "words": [
+    "edge",
+    "mystery",
+    "envelope",
+    "beside",
+    "surprise"
+   ],
+   "quiz": [
+    {
+     "q": "What is behind the card?",
+     "options": [
+      "A map fragment",
+      "A receipt",
+      "A coin"
+     ],
+     "answer": 0,
+     "explain": "The paper behind the card is the other half of the map."
+    },
+    {
+     "q": "Where did Nora go with Iris?",
+     "options": [
+      "The airport",
+      "The library",
+      "The hotel"
+     ],
+     "answer": 1,
+     "explain": "Nora says, \"I used to visit that library with Iris.\""
+    },
+    {
+     "q": "What picture is beside the library?",
+     "options": [
+      "A bus",
+      "A flower",
+      "A restaurant"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Why is there a restaurant picture beside the library?\""
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "Find the loose pieces of the map."
+   },
+   "say": {
+    "q": "Say where you used to go.",
+    "a": [
+     "I used to visit the library.",
+     "I used to go to the library."
+    ]
+   }
+  }
+ ]
+}

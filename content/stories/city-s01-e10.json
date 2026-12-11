@@ -1,0 +1,555 @@
+{
+ "id": "city-s01-e10",
+ "kind": "comic",
+ "series": "city-s01",
+ "no": 10,
+ "level": "B1",
+ "title": "The Last Parcel",
+ "summary": "A parcel at the post office holds an old photograph and a travel plan.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S01 - The Last Envelope"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 1 cover art",
+  "img": "cover-51939272",
+  "h": 684
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Nora": "ama",
+  "Clerk": "carlos",
+  "Emma": "ama",
+  "James": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Damaged Slip",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "I would like to collect a parcel, please.",
+     "img": "c1-p01-f8593e5d",
+     "h": 720
+    },
+    {
+     "who": "Clerk",
+     "text": "Could you verify the recipient and address for me?",
+     "img": "c1-p02-9c7e9bc6",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "The recipient is Nora Bell, and here is my address.",
+     "img": "c1-p03-55e07849",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can you track the parcel with that damaged slip?",
+     "img": "c1-p04-04e54990",
+     "h": 692
+    },
+    {
+     "who": "Clerk",
+     "text": "The delivery record may help us find the sender.",
+     "img": "c1-p05-640c59ff",
+     "h": 672
+    },
+    {
+     "who": "James",
+     "text": "At least this counter has no queue behind us.",
+     "img": "c1-p06-3bbfed14",
+     "h": 667
+    },
+    {
+     "who": "Clerk",
+     "text": "I need proof of identity before releasing any parcel.",
+     "img": "c1-p07-9c768880",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Will my signature be enough with this card?",
+     "img": "c1-p08-4f65863b",
+     "h": 810
+    },
+    {
+     "who": "Clerk",
+     "text": "Yes, but let me check the postage first.",
+     "img": "c1-p09-ab306a3d",
+     "h": 628
+    },
+    {
+     "who": "Emma",
+     "text": "Did Iris dispatch it before her hotel checkout?",
+     "img": "c1-p10-d285bbc6",
+     "h": 810
+    },
+    {
+     "who": "Clerk",
+     "text": "I found two items with the same delivery date.",
+     "img": "c1-p11-b6f9f0de",
+     "h": 581
+    },
+    {
+     "who": "Nora",
+     "text": "Why does that enormous box have my name?",
+     "img": "c1-p12-ce90d678",
+     "h": 686
+    }
+   ],
+   "words": [
+    "parcel",
+    "collect",
+    "recipient",
+    "address",
+    "track",
+    "sender",
+    "delivery",
+    "counter",
+    "proof",
+    "signature",
+    "postage",
+    "dispatch",
+    "verify"
+   ],
+   "quiz": [
+    {
+     "q": "What is damaged?",
+     "options": [
+      "The photograph",
+      "The collection slip",
+      "The key"
+     ],
+     "answer": 1,
+     "explain": "Emma asks about the damaged slip that Nora brought."
+    },
+    {
+     "q": "What must Nora show?",
+     "options": [
+      "A menu",
+      "A train ticket",
+      "Proof of identity"
+     ],
+     "answer": 2,
+     "explain": "Clerk says, \"I need proof of identity before releasing any parcel.\""
+    },
+    {
+     "q": "How many packages appear?",
+     "options": [
+      "Two",
+      "Three",
+      "One"
+     ],
+     "answer": 0,
+     "explain": "Clerk says, \"I found two items with the same delivery date.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the two packages with different sizes."
+   },
+   "say": {
+    "q": "Ask to collect a parcel.",
+    "a": [
+     "I would like to collect a parcel, please.",
+     "Could I collect my parcel, please?"
+    ]
+   }
+  },
+  {
+   "title": "Two Nora Bells",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Perhaps your sister paid postage for an entire wardrobe.",
+     "img": "c2-p01-047d5429",
+     "h": 720
+    },
+    {
+     "who": "Clerk",
+     "text": "The sender of this large box is a furniture shop.",
+     "img": "c2-p02-373bcb6e",
+     "h": 701
+    },
+    {
+     "who": "Nora",
+     "text": "My sister would never dispatch furniture without warning me.",
+     "img": "c2-p03-41c2abb7",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Could the recipient have a similar name?",
+     "img": "c2-p04-be5a0ffa",
+     "h": 810
+    },
+    {
+     "who": "Clerk",
+     "text": "Exactly, the address belongs to another Nora Bell.",
+     "img": "c2-p05-c8c6faa8",
+     "h": 601
+    },
+    {
+     "who": "James",
+     "text": "That is proof we should never judge by size.",
+     "img": "c2-p06-cc941f39",
+     "h": 810
+    },
+    {
+     "who": "Clerk",
+     "text": "We can track the smaller item through its collection record.",
+     "img": "c2-p07-6f08cbb9",
+     "h": 631
+    },
+    {
+     "who": "Nora",
+     "text": "Can I collect it if the sender is my sister?",
+     "img": "c2-p08-13e02c72",
+     "h": 664
+    },
+    {
+     "who": "Clerk",
+     "text": "Her dispatch record matches your identification perfectly.",
+     "img": "c2-p09-2f390fcf",
+     "h": 694
+    },
+    {
+     "who": "Emma",
+     "text": "Look at the two flowers beside the postage stamp.",
+     "img": "c2-p10-9cd701cc",
+     "h": 679
+    },
+    {
+     "who": "Nora",
+     "text": "I recognise her drawing from our childhood.",
+     "img": "c2-p11-8c4ae0c7",
+     "h": 720
+    },
+    {
+     "who": "Clerk",
+     "text": "Just one signature, and the little mystery is yours.",
+     "img": "c2-p12-da00988c",
+     "h": 730
+    }
+   ],
+   "words": [
+    "postage",
+    "sender",
+    "dispatch",
+    "recipient",
+    "address",
+    "proof",
+    "track",
+    "collect",
+    "signature",
+    "identification"
+   ],
+   "quiz": [
+    {
+     "q": "Who sent the large box?",
+     "options": [
+      "Iris",
+      "Emma",
+      "A furniture shop"
+     ],
+     "answer": 2,
+     "explain": "Clerk says, \"The sender of this large box is a furniture shop.\""
+    },
+    {
+     "q": "Why is it not Nora's box?",
+     "options": [
+      "The address differs",
+      "The postage is missing",
+      "It is empty"
+     ],
+     "answer": 0,
+     "explain": "Clerk says, \"Exactly, the address belongs to another Nora Bell.\""
+    },
+    {
+     "q": "What is on the pink parcel?",
+     "options": [
+      "A blue cup",
+      "Two yellow flowers",
+      "A brass key"
+     ],
+     "answer": 1,
+     "explain": "Emma sees two flowers beside the postage stamp on the parcel."
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "Find the paired yellow flowers."
+   },
+   "say": {
+    "q": "Ask to verify the recipient.",
+    "a": [
+     "Could you verify the recipient?",
+     "Could you check the recipient's name?"
+    ]
+   }
+  },
+  {
+   "title": "The Childhood Photograph",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "Here is my signature, just as you requested.",
+     "img": "c3-p01-207585a0",
+     "h": 810
+    },
+    {
+     "who": "Clerk",
+     "text": "Please keep this receipt as proof of collection.",
+     "img": "c3-p02-b8b9e321",
+     "h": 685
+    },
+    {
+     "who": "Emma",
+     "text": "Shall we open it at the packing counter?",
+     "img": "c3-p03-95baa2a2",
+     "h": 637
+    },
+    {
+     "who": "Nora",
+     "text": "I have waited years for something from Iris.",
+     "img": "c3-p04-4890197c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Take your time, even if we have a train to catch.",
+     "img": "c3-p05-fe780cb0",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Oh, she kept our photograph from the old station.",
+     "img": "c3-p06-4cdd044e",
+     "h": 706
+    },
+    {
+     "who": "Emma",
+     "text": "You both wore those enormous yellow scarves.",
+     "img": "c3-p07-d6765416",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Mother knitted them so we would never lose each other.",
+     "img": "c3-p08-f37566a9",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is something folded behind the photograph.",
+     "img": "c3-p09-e1bed072",
+     "h": 674
+    },
+    {
+     "who": "Emma",
+     "text": "It was sent by Iris, and she planned another journey.",
+     "img": "c3-p10-d0d412e3",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Could she be waiting at our old station?",
+     "img": "c3-p11-87cff195",
+     "h": 638
+    },
+    {
+     "who": "James",
+     "text": "This itinerary suggests her train leaves very soon.",
+     "img": "c3-p12-66d7193f",
+     "h": 810
+    }
+   ],
+   "words": [
+    "signature",
+    "proof",
+    "counter",
+    "itinerary"
+   ],
+   "quiz": [
+    {
+     "q": "What is inside the parcel?",
+     "options": [
+      "A photograph and itinerary",
+      "A sweater",
+      "A hotel key"
+     ],
+     "answer": 0,
+     "explain": "Nora finds an old photograph, and there is an itinerary behind it."
+    },
+    {
+     "q": "Who knitted the scarves?",
+     "options": [
+      "Emma",
+      "Their mother",
+      "The clerk"
+     ],
+     "answer": 1,
+     "explain": "Nora says, \"Mother knitted them so we would never lose each other.\""
+    },
+    {
+     "q": "What is behind the photograph?",
+     "options": [
+      "A coin",
+      "A ribbon",
+      "An itinerary"
+     ],
+     "answer": 2,
+     "explain": "James says, \"This itinerary suggests her train leaves very soon.\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "Find the folded itinerary behind the photograph."
+   },
+   "say": {
+    "q": "Ask permission to open the parcel.",
+    "a": [
+     "May I open the parcel here?",
+     "Could I open it here?"
+    ]
+   }
+  },
+  {
+   "title": "The Station Clock",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "What happens if we miss her train?",
+     "img": "c4-p01-e23bb96f",
+     "h": 692
+    },
+    {
+     "who": "Nora",
+     "text": "Then we must find another way to reach her.",
+     "img": "c4-p02-8d0b99ca",
+     "h": 578
+    },
+    {
+     "who": "James",
+     "text": "Let us ask which station is closest.",
+     "img": "c4-p03-30de41f8",
+     "h": 640
+    },
+    {
+     "who": "Clerk",
+     "text": "The old station is only a short walk away.",
+     "img": "c4-p04-f96e0c07",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can we track her train from the station entrance?",
+     "img": "c4-p05-36a34f1e",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We can check the departure board when we arrive.",
+     "img": "c4-p06-e7e0fb44",
+     "h": 698
+    },
+    {
+     "who": "Nora",
+     "text": "I should collect my things before we leave.",
+     "img": "c4-p07-e96de042",
+     "h": 810
+    },
+    {
+     "who": "Clerk",
+     "text": "Your delivery is complete, and I hope you find her.",
+     "img": "c4-p08-838f919d",
+     "h": 664
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you for your patience at the counter.",
+     "img": "c4-p09-a2a7419a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I wish our luggage could run faster than us.",
+     "img": "c4-p10-a3eb2840",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "The brass key is safe, so let us hurry.",
+     "img": "c4-p11-bde06c60",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is that her train already moving past the station clock?",
+     "img": "c4-p12-42352ece",
+     "h": 810
+    }
+   ],
+   "words": [
+    "track",
+    "collect",
+    "delivery",
+    "counter"
+   ],
+   "quiz": [
+    {
+     "q": "How far is the station?",
+     "options": [
+      "A long drive",
+      "A short walk",
+      "Across the sea"
+     ],
+     "answer": 1,
+     "explain": "Clerk says, \"The old station is only a short walk away.\""
+    },
+    {
+     "q": "What does Nora keep safe?",
+     "options": [
+      "A hotel card",
+      "A blue cup",
+      "The brass key"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"The brass key is safe, so let us hurry.\""
+    },
+    {
+     "q": "What does Emma see at the end?",
+     "options": [
+      "A moving train",
+      "A taxi",
+      "A bus"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Is that her train already moving past the station clock?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the moving train beyond the clock tower."
+   },
+   "say": {
+    "q": "Ask what happens if you miss the train.",
+    "a": [
+     "What happens if we miss the train?",
+     "What if we miss our train?"
+    ]
+   }
+  }
+ ]
+}
