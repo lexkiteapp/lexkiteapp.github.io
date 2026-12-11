@@ -35,19 +35,19 @@ Gộp từ nguồn đã có, không quét lại – cách đo: [docs/TOP1-SCORE.
 
 <details><summary>Chi tiết thành phần</summary>
 
-- **ui/frame-consistency** 100 – success 2026-12-11 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/48808906066
+- **ui/frame-consistency** 100 – success 2026-12-11 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/48825216156
 - **ui/SSIM vs Stitch** 38.6 – SSIM trung bình 0.328 trên 26 màn×chế độ (đích 0.85; ngưỡng ratchet = điểm CI − 0,01) ([stitch-diff.json](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/scripts/test/stitch-diff.json))
 - **ui/màn đã Stitch** 39.2 – 29 Stitch / 74 màn (ref 33, tay 0) ([WORLD.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/content/pipeline/WORLD.md) · 29 Stitch / 74 màn (ref 33, tay 0))
-- **ux/qa-bot (live)** 100 – success 2026-12-11 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/48811947374
-- **ux/journey-e2e** 100 – success 2026-12-11 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/48808907056
+- **ux/qa-bot (live)** 100 – success 2026-12-11 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/48825215962
+- **ux/journey-e2e** 100 – success 2026-12-11 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/48825215881
 - **ux/lần đầu → câu đầu** 100 – 4.4 s · 5 chạm (probe 2026-12-11) ([WORLD.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/content/pipeline/WORLD.md) · 4.4 s · 5 chạm (probe 2026-12-11))
 - **ux/chạm tới bài hôm nay** 100 – 1 chạm ([WORLD.md](https://github.com/lexkiteapp/lexkiteapp.github.io/blob/main/content/pipeline/WORLD.md) · 1 chạm)
 - **ux/Thoát/Back + luồng học** 100 – ✓exit-guard.mjs ✓learn-flow.mjs
 - **perf/Lighthouse perf** 97 – / 90, /en/ 95, /app/?hl=en 97, /en/vocabulary/ 100, /en/blog/ 100, /en/blog/about/ 100 (quality-sweep › lighthouse (6 trang, điện thoại))
-- **perf/LCP máy yếu** 100 – LCP tối đa 2404 ms (tốt ≤ 2500, 0 điểm ≥ 6000) (mobile-qa (máy yếu, 4G chậm) 2026-12-11 – success 2026-12-11 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/48808906979)
-- **perf/INP** 100 – INP tối đa 96 ms (tốt ≤ 200) (mobile-qa (máy yếu, 4G chậm) 2026-12-11 – success 2026-12-11 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/48808906979)
-- **perf/CLS** 100 – CLS tối đa 0.0408 (tốt ≤ 0,1) (mobile-qa (máy yếu, 4G chậm) 2026-12-11 – success 2026-12-11 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/48808906979)
-- **perf/TBT (tác vụ dài)** 100 – TBT tối đa 1 ms (tốt ≤ 200) (mobile-qa (máy yếu, 4G chậm) 2026-12-11 – success 2026-12-11 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/48808906979)
+- **perf/LCP máy yếu** 100 – LCP tối đa 2411 ms (tốt ≤ 2500, 0 điểm ≥ 6000) (mobile-qa (máy yếu, 4G chậm) 2026-12-11 – success 2026-12-11 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/48825215713)
+- **perf/INP** 100 – INP tối đa 184 ms (tốt ≤ 200) (mobile-qa (máy yếu, 4G chậm) 2026-12-11 – success 2026-12-11 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/48825215713)
+- **perf/CLS** 100 – CLS tối đa 0.0022 (tốt ≤ 0,1) (mobile-qa (máy yếu, 4G chậm) 2026-12-11 – success 2026-12-11 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/48825215713)
+- **perf/TBT (tác vụ dài)** 100 – TBT tối đa 45 ms (tốt ≤ 200) (mobile-qa (máy yếu, 4G chậm) 2026-12-11 – success 2026-12-11 https://github.com/lexkiteapp/lexkiteapp.github.io/actions/runs/48825215713)
 - **perf/CLS/long task quét đêm** 92.3 – quality-sweep: cls, layout-shift, longtask, ngân sách Lighthouse
 - **a11y/Lighthouse a11y** 99.7 – / 100, /en/ 100, /app/?hl=en 98, /en/vocabulary/ 100, /en/blog/ 100, /en/blog/about/ 100 (quality-sweep › lighthouse)
 - **a11y/axe AA (mọi route × vi/en/ar × sáng/tối)** 88.7 – quality-sweep: axe serious/critical (gồm tương phản)
