@@ -187,7 +187,7 @@ function engineVectors() {
 
 // ================================================================== page harness (web/js/call.js) ==================================================================
 /** One web "install" for #/call: the real call.js + engine + data + characters.js on the recording DOM. Platform = recorders: recognizer (UI.recognize), teacher rig (LessonTeacher.mount), tts, toasts, timers. */
-const CALL_PAGE_FILES = ['web/js/characters.js', PAIR_FILE, ...CALL_FILES, ENGINE_FILE];
+const CALL_PAGE_FILES = [PAIR_FILE, ...CALL_FILES, ENGINE_FILE];
 async function cpg(o = {}) {
   const rec = { recog: [], stopSpeak: 0, tch: [], words: [], hash: [], ttsFallback: [] }, env = o.env || {};
   let P;
@@ -195,7 +195,7 @@ async function cpg(o = {}) {
     ui: { recognize: (target, accent, cb) => { const h = { target, accent, cb: cb || {}, stopped: false }; rec.recog.push(h); return { stop() { h.stopped = true; } }; }, stopSpeak() { rec.stopSpeak++; }, recErrorText: c => 'recErrorText(' + c + ')', ring: (p, l) => `<div class="ring">${l}</div>`,
       tts: (text, accent, rate, op) => { rec.ttsFallback.push({ text, accent, rate: rate ?? null, voice: op && op.voice }); }, ...(o.ui || {}) },
     sets: sb => {
-      sb.t = RT; sb.window.t = RT; sb.CSS = { escape: s => String(s) };
+      sb.Chars = CHARS; sb.t = RT; sb.window.t = RT; sb.CSS = { escape: s => String(s) };
       sb.App.cleanups = []; sb.App.ux1On = () => true; sb.App.need = async () => {};
       sb.App.addWord = async (entry, ctx, op) => { rec.words.push({ entry: clone(entry), ctx: clone(ctx), opts: clone(op) }); };
       Object.defineProperty(sb.location, 'hash', { get: () => rec.cur || '#/call', set: v => { rec.hash.push(String(v)); rec.cur = String(v); }, configurable: true });
