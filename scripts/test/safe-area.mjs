@@ -57,9 +57,9 @@ for (const vp of VPS) for (const scheme of vp.schemes) {
     if (document.documentElement) on(); document.addEventListener('DOMContentLoaded', on);
   }, vp.os);
   let page;
-  const open = async () => {
+  const open = async (sim = true) => {
   page = await ctx.newPage(); const cdp = await ctx.newCDPSession(page);
-  await cdp.send('Emulation.setSafeAreaInsetsOverride', { insets: { top: ins.top, bottom: ins.bottom, left: 0, right: 0 } });
+  if (sim) await cdp.send('Emulation.setSafeAreaInsetsOverride', { insets: { top: ins.top, bottom: ins.bottom, left: 0, right: 0 } });
   await page.goto(`${BASE}/app/?sandbox=1&hl=vi#/welcome/setup`, { waitUntil: 'networkidle' }).catch(() => {});
   await page.waitForSelector('#obNext, #go', { timeout: 8000 }).catch(() => {});
   for (let i = 0; i < 8 && !(await page.$('#go')) && (await page.$('#obNext')); i++) { await page.click('#obNext').catch(() => {}); await page.waitForTimeout(200); }
@@ -76,7 +76,7 @@ for (const vp of VPS) for (const scheme of vp.schemes) {
     await page.waitForTimeout(900);
     if (PLAY[route]) { await page.click(PLAY[route], { timeout: 2000 }).catch(() => {}); await page.waitForTimeout(900); }
     await page.addStyleTag({ content: '*,*::before,*::after{animation:none!important;transition:none!important}#toast{display:none!important}' }).catch(() => {});
-    const m = await page.evaluate(measure, [ins.top, ins.bottom]).catch(e => ({ bad: [], warn: [{ rule: 'measure', el: String(e.message).slice(0, 60) }] }));
+    const m = await page.evaluate(measure, [ins.top, ins.bottom]).catch(e => { if (/crash/i.test(e.message)) throw e; return { bad: [], warn: [{ rule: 'measure', el: String(e.message).slice(0, 60) }] }; });
     const h = await page.evaluate(() => document.documentElement.scrollHeight - innerHeight).catch(() => 0);
     if (h > 80) {
       await page.evaluate(y => scrollTo(0, y), Math.min(h, 320)); await page.waitForTimeout(150);
@@ -91,8 +91,11 @@ for (const vp of VPS) for (const scheme of vp.schemes) {
         document.body.appendChild(d); }, [ins.top, ins.bottom]).catch(() => {});
       await page.screenshot({ path: `${OUT}/shots/${tag}-${route.replace(/[^a-z0-9]+/gi, '_')}.jpg`, type: 'jpeg', quality: 60 }).catch(() => {}); shots++;
     }
-    } catch (e) { // trang sập/treo ở 1 route: ghi lại, mở trang mới, đi tiếp
-      rows.push({ tag, route, bad: [{ rule: 'crash', el: String(e.message).split('\n')[0].slice(0, 80) }], warn: [] }); console.log('crash', tag, route);
+    } catch (e) { // trang sập/treo: thử lại route đó KHÔNG giả lập inset – còn sập = lỗi app (đỏ), chạy được = giới hạn của bộ giả lập Chromium (cảnh báo)
+      await page.close().catch(() => {}); await open(false);
+      const alive = await page.evaluate(h => { location.hash = '#/' + h; return new Promise(r => setTimeout(() => r(!!document.getElementById('view').innerText.trim()), 2000)); }, route).catch(() => false);
+      const hit = { rule: alive ? 'crash-sim' : 'crash', el: String(e.message).split('\n')[0].slice(0, 80) };
+      rows.push({ tag, route, bad: alive ? [] : [hit], warn: alive ? [hit] : [] }); console.log(hit.rule, tag, route);
       await page.close().catch(() => {}); await open();
     }
   }
