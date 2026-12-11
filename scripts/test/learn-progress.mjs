@@ -3,40 +3,9 @@
 //  qua nửa đêm không mất bước · bấm đúp cuối Turbo chỉ thưởng 1 lần · mốc chuỗi 7 ngày chỉ tặng khiên 1 lần · dữ liệu tạm không lưu theo thẻ
 // Chạy: node scripts/test/learn-progress.mjs
 import fs from 'node:fs';
-import path from 'node:path';
-import { createRequire } from 'node:module';
-const require = createRequire(import.meta.url);
-const jsdom = require('jsdom');
-const { JSDOM } = jsdom;
-const WEB = 'web';
-async function boot() {
-  const html = fs.readFileSync(path.join(WEB, 'app', 'index.html'), 'utf8');
-  const scripts = [...html.matchAll(/<script(?: defer)? src="([^"]+)"><\/script>/g)].map(m => m[1]);
-  const vc = new jsdom.VirtualConsole();
-  const dom = new JSDOM(html.replace(/<!--hero-->[\s\S]*?<!--\/hero-->/, '').replace(/<script(?: defer)? src="[^"]+"><\/script>/g, '').replace(/<link[^>]+>/g, ''), { url: 'http://localhost/app/#/home', runScripts: 'outside-only', pretendToBeVisual: true, virtualConsole: vc });
-  const w = dom.window, errors = [];
-  w.localStorage.setItem('lk.ux1', '0');
-  w.addEventListener('error', e => errors.push(e.message));
-  w.console.error = (...a) => errors.push(a.join(' '));
-  w.scrollTo = () => {}; w.HTMLElement.prototype.scrollIntoView = () => {}; w.matchMedia = () => ({ matches: false, addEventListener() {}, addListener() {} });
-  w.CSS = { escape: s => s };
-  w.fetch = async () => ({ ok: false, status: 404, json: async () => ({}), text: async () => '' });
-  for (const f of scripts) { try { w.eval(fs.readFileSync(path.join(WEB, f), 'utf8')); } catch (e) { errors.push(f + ': ' + e.message); } }
-  require('./lazyfix.js')(w, fs, path, WEB, errors);
-  const tick = (ms = 40) => new Promise(r => setTimeout(r, ms));
-  const $ = (s, r = w.document) => r.querySelector(s), $$ = (s, r = w.document) => [...r.querySelectorAll(s)];
-  const go = async (h, ms = 150) => { w.location.hash = h; await tick(ms); };
-  const until = async (fn, ms = 3000) => { const t = Date.now(); while (!fn() && Date.now() - t < ms) await tick(20); return fn(); };
-  const click = el => el && el.dispatchEvent(new w.MouseEvent('click', { bubbles: true, cancelable: true }));
-  w.UI.speak = () => {}; w.speechSynthesis = { speak() {}, cancel() {}, getVoices: () => [], pause() {}, resume() {} };
-  w.SpeechSynthesisUtterance = function (t) { this.text = t; };
-  w.Audio = function () { return { play: async () => {}, pause() {}, addEventListener() {} }; };
-  await tick(300);
-  await go('#/welcome/setup'); for (let i = 0; i < 60 && !$('#go'); i++) { if ($('#obNext')) $('#obNext').click(); await tick(100); } if ($('#go')) $('#go').click(); await tick(1500);
-  return { w, errors, tick, $, $$, go, until, click };
-}
+import { bootApp } from './lib/app-dom.mjs';
 let n = 0, bad = 0; const ok = (c, m) => { n++; if (!c) { bad++; console.log('✗', m); } };
-const B = await boot(), { w, tick, go, $, $$, click, until } = B, DP = w.DayPath, App = w.App, Core = w.Core;
+const { w, errors, tick, go, $, click, until } = await bootApp({ ls: { 'lk.ux1': '0' } }), DP = w.DayPath, App = w.App, Core = w.Core;
 const ev = detail => w.dispatchEvent(new w.CustomEvent('lexkite:practice-done', { detail }));
 const D = async i => (await DP.days())[i - 1], keys = d => DP.plan(d).map(s => s.k).join(','), xp = () => App.state.game.xp;
 const has = async (i, k) => ((await D(i)).rec.s || []).includes(k), page = async i => { await go('#/path', 100); await go('#/day/' + i, 300); };
@@ -113,5 +82,5 @@ const full = async i => { const log = []; for (let k = 0; k < 14; k++) { const s
   await App.need('lfx').catch(() => {}); const C = w.ChoiceKit; ok(!!C, 'ChoiceKit');
   if (C) for (const [a, b, want] of [['well known', 'well-known', true], ['ice-cream', 'ice cream', true], ['cafe', 'café', true], ['color', 'colour', true], ['organize', 'organise', true], ['for', 'four', false], ['hor', 'hour', false], ['ano', 'año', false], ['ship', 'shop', false]]) ok(C.accept(a, b).ok === want, `điền ${a} cho ${b} → ${want}`);
 }
-const real = B.errors.filter(e => !/404|Not implemented|fetch/i.test(e)); ok(!real.length, 'lỗi JS: ' + real.slice(0, 3).join(' | '));
+const real = errors.filter(e => !/404|Not implemented|fetch/i.test(e)); ok(!real.length, 'lỗi JS: ' + real.slice(0, 3).join(' | '));
 console.log(bad ? `✗ learn-progress: ${bad}/${n} lỗi` : `✓ learn-progress: ${n} kiểm tra`); process.exit(bad ? 1 : 0);
