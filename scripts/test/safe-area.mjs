@@ -49,7 +49,7 @@ const measure = ([sat, sab]) => {
 const guard = (p, ms) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('treo > ' + ms / 1000 + 's')), ms))]);
 const DEADLINE = Date.now() + 22 * 60e3; // CI cho 30 phút: quá 22 phút thì ghi báo cáo phần đã đo, không để job bị huỷ mất ảnh
 const LOG = []; // lỗi console của trang hiện tại (in khi sập để biết nguyên nhân)
-const browser = await chromium.launch({ args: ['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream'] }), rows = []; // micro/camera giả như máy thật đã cấp quyền (màn gọi, nói) let shots = 0;
+const browser = await chromium.launch({ args: ['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream'] }), rows = []; let shots = 0; // micro/camera giả như máy thật đã cấp quyền (màn gọi, nói)
 for (const vp of VPS) for (const scheme of vp.schemes) {
   const ins = INSETS[vp.os], tag = `${vp.os}${vp.w}-${scheme}`;
   const ctx = await browser.newContext({ viewport: { width: vp.w, height: vp.h }, permissions: ['microphone', 'camera'], isMobile: true, hasTouch: true, colorScheme: scheme, locale: 'vi', reducedMotion: 'reduce' });
