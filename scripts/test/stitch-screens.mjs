@@ -91,12 +91,12 @@ export const SCREENS = {
   tests: 'tests',
   'today-new': 'home',
   topic: 'topic/education',
-  usage: 'usage',
-  verbs: 'verb',
   'vocab-hub': 'vocab',
   welcome: 'welcome',
   'welcome-desk': 'welcome',
   'word-intro': 'lesson/go?ses=1&wi=1&demo=1', // D6 thẻ âm–hình–câu: Phiên 5 phút (ses) + cờ wi ghim máy này; demo=1 = bài thử (không bị chuyển về #/home mời kiểm trình độ, và ui.js mới gán App._lsn cho DRIVE) → DRIVE tới thẻ giới thiệu từ đầu tiên
+  usage: 'usage',
+  verbs: 'verb',
 }; // home = Hôm nay v2 (người đang học, lộ trình đầy đủ trong khối Your path) · today-new = người mới (DRIVE đặt về trạng thái chưa học)
 // Mẫu so sánh: ảnh vẽ từ HTML Stitch v2 (scripts/test/stitch-render.mjs, cùng job CI → out/stitch-v2/png) theo tên màn v2; chưa có thì JPG cũ brand/stitch/
 export const V2REF = {
@@ -142,12 +142,12 @@ export const V2REF = {
   tests: 'tests',
   'today-new': 'today-new',
   topic: 'topic',
-  usage: 'usage',
-  verbs: 'verb',
   'vocab-hub': 'vocab-hub',
   welcome: 'welcome',
   'welcome-desk': 'welcome-desk',
   'word-intro': 'app/session/word-intro',
+  usage: 'usage',
+  verbs: 'verb',
 };
 // Bài thử: trả lời ĐÚNG (App._lsn) tới câu trắc nghiệm đầu tiên – giống bối cảnh mẫu Stitch (câu 3/5, đã chọn đáp án đúng); feedback = bấm Kiểm tra
 // màn cần lái tới trạng thái (bài học/phản hồi/kết quả/truyện/cuộc gọi) – stitch-diff và final-qc dùng CHUNG (từng chỉ lái lesson/feedback → chụp nhầm câu đầu)
