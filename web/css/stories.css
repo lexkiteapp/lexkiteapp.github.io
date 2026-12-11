@@ -75,7 +75,9 @@ button.chip.st-lvb[aria-checked="true"], button.chip.st-lvb[aria-checked="true"]
 .cm-fig figcaption { flex: 1; display: grid; align-content: center; gap: var(--sp-1); min-height: 104px; padding: var(--sp-3) var(--sp-4); }
 .cm-fig p { margin: 0; font-size: var(--fs-lg); line-height: 1.5; color: var(--heading); }
 .cm-who { font-size: var(--fs-sm); font-weight: 700; color: var(--primary-text, var(--heading)); }
-.cm-fig img { display: block; width: 100%; height: auto; background: var(--surface-3); }
+.cm-pic { display: block; position: relative; background: var(--surface-3); }
+.cm-pic img { display: block; width: 100%; height: 100%; }
+.cm-re:not([hidden]) { position: absolute; inset: 0; margin: auto; width: max-content; height: max-content; min-height: 48px; }
 .cm-fig img.cm-noimg, .cm-cv img.cm-noimg { visibility: hidden; }
 .cm-clue { display: flex; align-items: center; gap: var(--sp-2); margin: var(--sp-3) 0 0; color: var(--text); }
 .cm-ctl { display: grid; grid-template-columns: 1fr 2fr 1fr; gap: var(--sp-3); margin-top: var(--sp-3); }

@@ -1,0 +1,22 @@
+# Gác ảnh truyện tranh LexKite City: đủ tệp theo kịch bản ở kho media + CDN thật trả 200/206, đúng tỉ lệ khung. Thiếu một ảnh = đỏ. Spec: docs/specs/lexkite-city.md
+name: LexKite City – ảnh trên CDN
+on:
+  pull_request:
+    paths: ['content/stories/city-*.json', 'scripts/stories/check-media.mjs', '.github/workflows/city-media.yml']
+  schedule: [{ cron: '41 3 * * 1' }]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: { group: 'city-media-${{ github.ref }}', cancel-in-progress: true }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Đủ ảnh theo kịch bản, CDN trả 200/206
+        run: node scripts/stories/check-media.mjs
+        env: { GITHUB_TOKEN: '${{ github.token }}' }

@@ -1,7 +1,7 @@
 // 🏙️ Truyện tranh LexKite City (docs/specs/lexkite-city.md): nội dung S01 (12 tập × 4 chương × 12 khung), gói tách riêng, cờ + công tắc khẩn, luồng thật trong jsdom (ui.js + comic.js THẬT):
 // thư viện → chọn tập → lật khung → chạm từ → nghe tự lật → nói mẫu → quiz → tổng kết. Chạy: node scripts/test/stories-city.mjs
 import fs from 'node:fs'; import vm from 'node:vm';
-import { PUBLIC_KEYS } from '../../functions/api/config.js';
+import { PUBLIC_KEYS } from '../../functions/api/config.js'; import { wanted, audit, webpSize } from '../stories/check-media.mjs';
 const rd = p => fs.readFileSync(new URL('../../' + p, import.meta.url), 'utf8');
 let n = 0; const ok = (c, m) => { n++; if (!c) { console.error('✗', m); process.exit(1); } };
 const tick = (ms = 20) => new Promise(r => setTimeout(r, ms));
@@ -24,16 +24,24 @@ for (const x of CITY) {
 ok(imgs.size === 576, 'mỗi khung một ảnh riêng (576)');
 ok(!fs.readdirSync(new URL('../../web/cpack/stories/', import.meta.url)).some(f => /\.(png|webp|jpe?g|avif)$/.test(f)), 'không có tệp ảnh trong repo');
 
+// Cổng đủ ảnh theo kịch bản (check-media.mjs; bản chạy với kho THẬT: .github/workflows/city-media.yml)
+{
+  const w = wanted(src), full = new Map(w.map(([p]) => [p, 50 * 1024])); ok(w.length === 576 * 2 + 12 && full.size === w.length, 'cần đúng 576 khung × 2 cỡ + 12 bìa, không trùng tên');
+  ok(!audit(w, full).bad.length, 'đủ tệp → xanh'); const miss = new Map(full); miss.delete(w[5][0]); ok(audit(w, miss).bad.length === 1, 'thiếu 1 tệp → đỏ');
+  ok(audit(w, new Map(full).set(w[2][0], 150 * 1024)).bad.length === 1 && audit(w, new Map([...full].map(([k]) => [k, 95 * 1024]))).bad.length === 1, 'cỡ 720 quá nặng / cả bộ > 100 MB → đỏ');
+  const b = Buffer.alloc(30); b.write('RIFF', 0); b.write('WEBPVP8 ', 8); b.writeUInt16LE(720, 26); b.writeUInt16LE(400, 28); ok(webpSize(b).join() === '720,400' && webpSize(Buffer.from('<html>'.padEnd(40))) === null, 'đọc cỡ WebP; trang HTML → không phải ảnh');
+}
+
 // ---- 2) Cờ ở máy chủ ----
 ok(['city', 'city_pct', 'city_kill'].every(k => PUBLIC_KEYS.includes(k)) && /CONFIG_KEYS\.push\('city', 'city_pct', 'city_kill'\)/.test(rd('functions/api/admin.js')), '/api/config phát cờ + Quản trị đặt được');
 
 // ---- 3) Luồng thật ----
 const { JSDOM } = await import('jsdom');
 async function app({ hash, cfg, ls = {} }) {
-  const dom = new JSDOM('<!doctype html><base href="/"><main id="view"></main>', { runScripts: 'outside-only', url: 'https://lexkite.com/app/' + hash, pretendToBeVisual: true }), w = dom.window, log = { need: [], tts: [], add: [], reward: [] };
+  const pre = [], dom = new JSDOM('<!doctype html><base href="/"><main id="view"></main>', { runScripts: 'outside-only', url: 'https://lexkite.com/app/' + hash, pretendToBeVisual: true }), w = dom.window, log = { need: [], tts: [], add: [], reward: [] };
   if (cfg) w.localStorage.setItem('lk.cfg', JSON.stringify({ v: cfg }));
   for (const [k, v] of Object.entries(ls)) w.localStorage.setItem(k, v);
-  w.CSS = { escape: x => x }; w.matchMedia = () => ({ matches: true }); w.Element.prototype.scrollIntoView = () => {}; w.t = (k, v) => k.replace(/\{(\w+)\}/g, (m, x) => (v && v[x] != null ? v[x] : m));
+  w.Image = function () { const im = w.document.createElement('img'); pre.push(im); return im; }; w.CSS = { escape: x => x }; w.matchMedia = () => ({ matches: true }); w.Element.prototype.scrollIntoView = () => {}; w.t = (k, v) => k.replace(/\{(\w+)\}/g, (m, x) => (v && v[x] != null ? v[x] : m));
   const d = w.document, esc = x => String(x).replace(/[&<>"]/g, q => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[q])), ends = [];
   w.UI = { $: (q, r) => (r || d).querySelector(q), $$: (q, r) => [...(r || d).querySelectorAll(q)], esc, icon: i => `<svg data-i="${i}"></svg>`, ipaHtml: () => '', tts: (s, a, r, o) => { log.tts.push([s, o && o.who]); if (o && o.onEnd) ends.push(o.onEnd); }, stopSpeak() {} };
   w.Core = {}; w.I18N = { learnLang: () => 'vi' }; w.Dict = { quick: async x => ({ found: true, word: x, vi: 'nghĩa' }), translateVi: async () => 'câu' };
@@ -42,7 +50,7 @@ async function app({ hash, cfg, ls = {} }) {
   w.App = { state, routes, view: d.getElementById('view'), inDeck: () => false, addWord: async e => log.add.push(e.word), reward: async r => log.reward.push(r), need: async g => { log.need.push(g); if (g === 'city' && !w.StoriesComic) { w.eval(rd('web/cpack/stories/city.js')); w.eval(rd('web/cpack/stories/comic.js')); } } };
   for (const f of ['core', 'lib', 'ui']) w.eval(rd(`web/cpack/stories/${f}.js`));
   const go = async h => { if (h) w.location.hash = h; await tick(); routes.stories(w.location.hash.replace(/^#\/stories\/?/, '')); await tick(); };
-  return { w, d, log, go, ends, state, $: q => d.querySelector(q), $$: q => [...d.querySelectorAll(q)] };
+  return { w, d, log, pre, go, ends, state, $: q => d.querySelector(q), $$: q => [...d.querySelectorAll(q)] };
 }
 {
   const A = await app({ hash: '#/stories' }); await A.go();
@@ -61,9 +69,14 @@ for (const [cfg, b, on] of [[{ city_pct: '30' }, '29', true], [{ city_pct: '30' 
   await A.go('#/stories/city-s01-e01/0/0'); const ch = CITY[0].chapters[0], s0 = ch.sentences[0];
   ok(A.$('.cm-fig p').textContent === s0.text && A.$('.cm-who').textContent === 'Emma' && A.$$('#cmStage img').length === 1 && A.$('#cmN').textContent === '1/12', 'khung 1: chữ HTML + đúng 1 ảnh');
   ok(A.$('#cmPrev').disabled && A.$$('.st-w.st-new').length >= 3, 'khung đầu: không lùi được, từ mục tiêu gạch chân');
-  const im = A.$('#cmStage img');
-  im.onerror(); ok(im.src.startsWith('https://raw.githubusercontent.com/'), 'ảnh lỗi → CDN dự phòng');
-  im.onerror(); ok(im.classList.contains('cm-noimg') && A.$('.cm-fig p').textContent === s0.text, 'CDN dự phòng cũng lỗi → ẩn ảnh, chữ còn');
+  const im = A.$('#cmStage img'), box = im.parentNode, re = box.querySelector('.cm-re'), two = (o, f) => `${o}${f}-720.webp 720w, ${o}${f}.webp 1280w`, P = 'https://lexkiteapp.github.io/lexkite-media-4/city/s01/e01/', R = 'https://raw.githubusercontent.com/lexkiteapp/lexkite-media-4/main/city/s01/e01/';
+  ok(im.srcset === two(P, s0.img) && im.sizes && im.src === `${P}${s0.img}-720.webp`, 'khung: srcset 720 + 1280');
+  ok(box.style.aspectRatio.replace(/ /g, '') === `1080/${s0.h}`, 'giữ đúng tỉ lệ khung trước khi ảnh về (không nhảy bố cục)');
+  ok(A.pre.length === 2 && A.pre[0].srcset === two(P, ch.sentences[1].img) && A.pre[1].srcset === two(P, ch.sentences[2].img), 'đón trước đúng 2 khung kế');
+  im.onerror(); ok(im.srcset === two(R, s0.img) && re.hidden, 'ảnh lỗi → kho dự phòng');
+  im.onerror(); ok(im.classList.contains('cm-noimg') && !re.hidden && A.$('.cm-fig p').textContent === s0.text, 'cả hai kho lỗi → chữ còn + nút Thử lại');
+  re.click(); ok(im.srcset === two(P, s0.img) && re.hidden && !im.classList.contains('cm-noimg'), 'Thử lại → nạp lại từ kho chính');
+  im.onerror(); im.onerror(); A.w.dispatchEvent(new A.w.Event('online')); ok(im.srcset === two(P, s0.img) && re.hidden, 'có mạng lại → tự nạp lại');
   A.$('.st-w[data-w="envelope"]').click(); await tick(); ok(A.$('#stSheet [data-learn]'), 'chạm từ → thẻ nghĩa');
   A.$('#stSheet [data-learn]').click(); await tick(); ok(A.log.add[0] === 'envelope' && A.state.game.story.learn.envelope, 'Học → vào sổ + game.story');
   A.$('#cmNext').click(); ok(A.$('#cmN').textContent === '2/12' && !A.$('#stSheet') && A.w.location.hash === '#/stories/city-s01-e01/0/1' && A.w.location.pathname === '/app/', 'lật khung: đóng thẻ từ, link nhớ khung, vẫn ở /app/ dù có <base>');
@@ -81,4 +94,9 @@ for (const [cfg, b, on] of [[{ city_pct: '30' }, '29', true], [{ city_pct: '30' 
   ok(A.$('.st-sum-acts a.primary').getAttribute('href') === '#/stories/city-s01-e01/1', 'tổng kết → chương kế');
   await A.go('#/stories/city-s01-e99/0'); ok(A.w.location.hash === '#/stories/city', 'tập không có → về danh sách');
 }
+{
+  const A = await app({ hash: '#/stories/city-s01-e01/0/0', cfg: { city: '1' } }); Object.defineProperty(A.w.navigator, 'connection', { value: { saveData: true } });
+  await A.go(); ok(A.$('#cmStage img') && !A.pre.length, 'tiết kiệm dữ liệu → không đón trước');
+}
+ok(!/city|comic/.test(rd('web/sw.js').match(/const SHELL[\s\S]*?\];/)?.[0] || 'city'), 'SW không precache gói/ảnh truyện tranh');
 console.log(`✓ stories-city: ${n} kiểm tra (12 tập · 576 khung, gói tách riêng, cờ/công tắc khẩn, e2e chọn tập → đọc → quiz)`); process.exit(0);

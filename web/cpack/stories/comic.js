@@ -3,10 +3,19 @@
 (function (g) {
   const { $, $$, esc } = UI, S = g.Stories, App = g.App, view = App.view, K = g.StoriesUI.kit, ALL = () => g.STORIES_CITY || [];
   const HOSTS = ['https://lexkiteapp.github.io/lexkite-media-4/', 'https://raw.githubusercontent.com/lexkiteapp/lexkite-media-4/main/'];
-  const src = (x, f, h) => `${HOSTS[h || 0]}city/s01/${x.id.slice(-3)}/${f}.webp`;
-  // kho chính lỗi → thử CDN dự phòng một lần, vẫn lỗi → ẩn ảnh, chữ vẫn đọc được
-  const guard = root => $$('img[data-f]', root).forEach(im => { im.onerror = () => { const x = K.byId(im.dataset.ep); if (im.dataset.alt || !x) { im.onerror = null; im.classList.add('cm-noimg'); return; } im.dataset.alt = '1'; im.src = src(x, im.dataset.f, 1); }; });
-  const pic = (x, f, h, w, alt, lazy) => `<img data-f="${f}" data-ep="${x.id}" src="${src(x, f)}" width="${w}" height="${h}" alt="${esc(alt)}" decoding="async"${lazy ? ' loading="lazy"' : ''}>`;
+  const url = (ep, f, h, sz) => `${HOSTS[h]}city/s01/${ep}/${f}${sz}.webp`, isCover = f => f.startsWith('cover'), epOf = x => x.id.slice(-3);
+  // Khung có hai cỡ: 720 (điện thoại, kể cả màn 3×) và 1280 (màn lớn); bìa một cỡ 640. h trong nội dung = chiều cao khi rộng 1080
+  const put = (im, ep, f, h) => { if (isCover(f)) { im.src = url(ep, f, h, ''); return; } im.sizes = '(max-width: 700px) 240px, 640px'; im.srcset = `${url(ep, f, h, '-720')} 720w, ${url(ep, f, h, '')} 1280w`; im.src = url(ep, f, h, '-720'); };
+  const pic = (x, f, h, w, alt, lazy) => `<img data-f="${f}" data-ep="${epOf(x)}" width="${w}" height="${h}" alt="${esc(alt)}" decoding="async"${lazy ? ' loading="lazy"' : ''}>`;
+  // kho chính lỗi → kho dự phòng; vẫn lỗi (mất mạng…) → ẩn ảnh, giữ nguyên chỗ, hiện nút Thử lại (bìa: tự thử lại khi có mạng). Chữ luôn đọc được
+  const load = im => {
+    const { ep, f } = im.dataset, re = im.nextElementSibling, off = v => { im.classList.toggle('cm-noimg', v); if (re) re.hidden = !v; };
+    let h = 0; off(false); if (re) re.onclick = () => load(im);
+    im.onerror = () => { if (++h < HOSTS.length) put(im, ep, f, h); else { im.onerror = null; off(true); } };
+    put(im, ep, f, 0);
+  };
+  const guard = root => $$('img[data-f]', root).forEach(load);
+  addEventListener('online', () => $$('img.cm-noimg', view).forEach(load));
   const pos = () => K.LS.get('cp', {}) || {};
   const at = x => { const p = pos()[x.id]; return p && x.chapters[p[0]] ? p : [K.nextCh(x), 0]; };
   const go = (x, c, p) => `#/stories/${x.id}/${c}/${p}`;
@@ -60,9 +69,9 @@
       $('#cmN').textContent = Math.min(i + 1, N) + '/' + N; $('#cmPrev').disabled = i === 0; $('#cmNext').disabled = i >= N; $('#cmPlay').disabled = i >= N;
       if (i >= N) { finish(); return; }
       const s = ch.sentences[i], clue = ch.clue && ch.clue.at === i ? ch.clue.q : '';
-      st.innerHTML = `<figure class="cm-fig${still() ? '' : ' cm-in'}"><figcaption aria-live="polite"><span class="cm-who" dir="ltr">${esc(s.who)}</span><p lang="en" dir="ltr">${S.tokens(s.text).map(tk => tk.w ? `<button type="button" class="st-w${mark(tk)}" data-w="${esc(tk.w)}">${esc(tk.t)}</button>` : esc(tk.t)).join('')}</p></figcaption>${pic(x, s.img, s.h, 1080, t('Khung {n}/{m}', { n: i + 1, m: N }))}</figure>${clue ? `<p class="cm-clue">${UI.icon('search')} <span lang="en" dir="ltr">${esc(clue)}</span></p>` : ''}`;
+      st.innerHTML = `<figure class="cm-fig${still() ? '' : ' cm-in'}"><figcaption aria-live="polite"><span class="cm-who" dir="ltr">${esc(s.who)}</span><p lang="en" dir="ltr">${S.tokens(s.text).map(tk => tk.w ? `<button type="button" class="st-w${mark(tk)}" data-w="${esc(tk.w)}">${esc(tk.t)}</button>` : esc(tk.t)).join('')}</p></figcaption><span class="cm-pic" style="aspect-ratio:1080/${s.h}">${pic(x, s.img, s.h, 1080, t('Khung {n}/{m}', { n: i + 1, m: N }))}<button type="button" class="btn cm-re" hidden>${UI.icon('refresh-cw')} <span>${t('Thử lại')}</span></button></span></figure>${clue ? `<p class="cm-clue">${UI.icon('search')} <span lang="en" dir="ltr">${esc(clue)}</span></p>` : ''}`;
       guard(st);
-      if (ch.sentences[i + 1]) { const n = new Image(); n.src = src(x, ch.sentences[i + 1].img); } // chỉ nạp trước đúng 1 khung
+      if (!(navigator.connection || {}).saveData) ch.sentences.slice(i + 1, i + 3).forEach(n => put(new Image(), epOf(x), n.img, 0)); // đón trước đúng 2 khung; máy bật tiết kiệm dữ liệu thì không
     }
     function finish() {
       const y = ch.say || { a: [] };
