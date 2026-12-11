@@ -1,0 +1,559 @@
+{
+ "id": "city-s04-e03",
+ "kind": "comic",
+ "series": "city-s04",
+ "no": 3,
+ "level": "A1",
+ "title": "The Wet Coat",
+ "summary": "Leo gets wet in the rain, and the friends find an umbrella that anyone can take.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S04 - The Midnight Café"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 4 cover art",
+  "img": "cover-e51ccedd",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Leo": "carlos",
+  "James": "carlos",
+  "Iris": "ama",
+  "Maya": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Rainy Stop",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Leo, your coat is wet!",
+     "img": "c1-p01-636e89dc",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The rain is very cold.",
+     "img": "c1-p02-c8f89cfc",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Where is your umbrella?",
+     "img": "c1-p03-972e1de0",
+     "h": 676
+    },
+    {
+     "who": "Leo",
+     "text": "My umbrella is at home.",
+     "img": "c1-p04-dc46faf4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you wait here?",
+     "img": "c1-p05-c89c5328",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, the bus is late.",
+     "img": "c1-p06-bfce2103",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can help Leo.",
+     "img": "c1-p07-f3e39680",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I have a dry scarf.",
+     "img": "c1-p08-4e6f229c",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "My hands are cold.",
+     "img": "c1-p09-25081484",
+     "h": 665
+    },
+    {
+     "who": "Emma",
+     "text": "Here, take this scarf.",
+     "img": "c1-p10-ac6bee90",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Keep your coat closed.",
+     "img": "c1-p11-5edaad40",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Look, the bag is wet!",
+     "img": "c1-p12-8ff311af",
+     "h": 644
+    }
+   ],
+   "words": [
+    "coat",
+    "wet",
+    "rain",
+    "cold",
+    "umbrella",
+    "wait",
+    "bus",
+    "help",
+    "dry",
+    "take"
+   ],
+   "quiz": [
+    {
+     "q": "What is wet?",
+     "options": [
+      "Leo's coat",
+      "A book",
+      "A chair"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Leo, your coat is wet!\""
+    },
+    {
+     "q": "What does Emma give Leo?",
+     "options": [
+      "A cup",
+      "A scarf",
+      "A key"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Here, take this scarf.\""
+    },
+    {
+     "q": "What is late?",
+     "options": [
+      "A train",
+      "A car",
+      "The bus"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"Yes, the bus is late.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the wet paper bag."
+   },
+   "say": {
+    "q": "Ask where an umbrella is.",
+    "a": [
+     "Where is your umbrella?",
+     "Where is the umbrella?"
+    ]
+   }
+  },
+  {
+   "title": "Under the Bench",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Is the food dry?",
+     "img": "c2-p01-b9695d32",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, the box is dry.",
+     "img": "c2-p02-da946e5c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I carry the box?",
+     "img": "c2-p03-c7aad28d",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, please help me.",
+     "img": "c2-p04-81982873",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The café is near.",
+     "img": "c2-p05-44dc1eea",
+     "h": 634
+    },
+    {
+     "who": "Emma",
+     "text": "Let's wait for the rain.",
+     "img": "c2-p06-08d4c84b",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I can walk there.",
+     "img": "c2-p07-a420d23d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "No, the road is wet.",
+     "img": "c2-p08-5b4c0948",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is that our bus?",
+     "img": "c2-p09-e0eccce8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "No, that is not our bus.",
+     "img": "c2-p10-84a13c9c",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Look, an umbrella is here.",
+     "img": "c2-p11-223d370a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is a star on it.",
+     "img": "c2-p12-a1a31429",
+     "h": 810
+    }
+   ],
+   "words": [
+    "dry",
+    "carry",
+    "help",
+    "near",
+    "rain",
+    "wait",
+    "wet",
+    "bus",
+    "umbrella"
+   ],
+   "quiz": [
+    {
+     "q": "What is dry?",
+     "options": [
+      "The road",
+      "The food box",
+      "Leo's coat"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"Yes, the box is dry.\""
+    },
+    {
+     "q": "What is under the bench?",
+     "options": [
+      "A cup",
+      "A cake",
+      "An umbrella"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"Look, an umbrella is here.\""
+    },
+    {
+     "q": "What is on its handle?",
+     "options": [
+      "A wooden star",
+      "A bell",
+      "A flower"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"There is a star on it.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the star on the umbrella."
+   },
+   "say": {
+    "q": "Offer to carry a box.",
+    "a": [
+     "Can I carry the box?",
+     "I can carry the box."
+    ]
+   }
+  },
+  {
+   "title": "A Shared Umbrella",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Can we take this umbrella?",
+     "img": "c3-p01-adb5e8ec",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's wait a little.",
+     "img": "c3-p02-f4c9b2fb",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Someone may come back.",
+     "img": "c3-p03-c6f90ff9",
+     "h": 674
+    },
+    {
+     "who": "Iris",
+     "text": "Oh, you look cold!",
+     "img": "c3-p04-f39ff888",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Is this your umbrella?",
+     "img": "c3-p05-0cccd53a",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "No, but I know it.",
+     "img": "c3-p06-84bb08dd",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can you help us?",
+     "img": "c3-p07-0d3b2031",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Yes, take it to Maya.",
+     "img": "c3-p08-c72c3660",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can we walk there now?",
+     "img": "c3-p09-563fb76d",
+     "h": 664
+    },
+    {
+     "who": "Iris",
+     "text": "Yes, the café is near.",
+     "img": "c3-p10-13143913",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Thank you for the help.",
+     "img": "c3-p11-3f972d6c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's carry the food together.",
+     "img": "c3-p12-7e05c436",
+     "h": 810
+    }
+   ],
+   "words": [
+    "umbrella",
+    "take",
+    "wait",
+    "cold",
+    "help",
+    "near",
+    "carry"
+   ],
+   "quiz": [
+    {
+     "q": "Who arrives?",
+     "options": [
+      "Maya",
+      "Nora",
+      "Iris"
+     ],
+     "answer": 2,
+     "explain": "Iris arrives and looks at Leo."
+    },
+    {
+     "q": "Where should they take the umbrella?",
+     "options": [
+      "To Maya",
+      "Home",
+      "To the bakery"
+     ],
+     "answer": 0,
+     "explain": "Iris says, \"Yes, take it to Maya.\""
+    },
+    {
+     "q": "What does James open?",
+     "options": [
+      "A box",
+      "An umbrella",
+      "A door"
+     ],
+     "answer": 1,
+     "explain": "James opens the umbrella for his friends."
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "Find the open umbrella."
+   },
+   "say": {
+    "q": "Ask for help.",
+    "a": [
+     "Can you help us?",
+     "Can you help me?"
+    ]
+   }
+  },
+  {
+   "title": "Back at the Café",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "Your coat is still wet.",
+     "img": "c4-p01-0ff5ce17",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Can I have some tea?",
+     "img": "c4-p02-9bcea0e0",
+     "h": 626
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, sit near the heater.",
+     "img": "c4-p03-4bd7c108",
+     "h": 685
+    },
+    {
+     "who": "Emma",
+     "text": "Here is the food box.",
+     "img": "c4-p04-503680bb",
+     "h": 619
+    },
+    {
+     "who": "James",
+     "text": "Where can I put this?",
+     "img": "c4-p05-81646ed7",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Put it near the door.",
+     "img": "c4-p06-a25ce923",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Can anyone take the umbrella?",
+     "img": "c4-p07-698b2bbe",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, anyone can take it.",
+     "img": "c4-p08-9e97aa9d",
+     "h": 653
+    },
+    {
+     "who": "Emma",
+     "text": "We can carry more food.",
+     "img": "c4-p09-5d5824c3",
+     "h": 636
+    },
+    {
+     "who": "Maya",
+     "text": "You can help tomorrow.",
+     "img": "c4-p10-6ac63ded",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The rain is stopping now.",
+     "img": "c4-p11-3e3369b8",
+     "h": 683
+    },
+    {
+     "who": "Emma",
+     "text": "Why is that cup empty?",
+     "img": "c4-p12-021ffc21",
+     "h": 667
+    }
+   ],
+   "words": [
+    "coat",
+    "wet",
+    "near",
+    "umbrella",
+    "take",
+    "carry",
+    "help",
+    "rain"
+   ],
+   "quiz": [
+    {
+     "q": "Where does Leo sit?",
+     "options": [
+      "Near the heater",
+      "Outside",
+      "On the bus"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"Yes, sit near the heater.\""
+    },
+    {
+     "q": "Who can take the umbrella?",
+     "options": [
+      "Only Maya",
+      "Anyone",
+      "Only James"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"Yes, anyone can take it.\""
+    },
+    {
+     "q": "What is empty?",
+     "options": [
+      "A bag",
+      "A box",
+      "A blue cup"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Why is that cup empty?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the empty blue cup."
+   },
+   "say": {
+    "q": "Ask for tea.",
+    "a": [
+     "Can I have some tea?",
+     "Can I get some tea?"
+    ]
+   }
+  }
+ ]
+}

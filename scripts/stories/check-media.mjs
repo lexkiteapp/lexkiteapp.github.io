@@ -1,5 +1,5 @@
 // Gác ảnh truyện tranh LexKite City trên kho media (docs/specs/lexkite-city.md). Đọc content/stories/city-*.json rồi kiểm với kho THẬT:
-//  1) đủ tệp: mỗi khung hai cỡ (1280 + -720), mỗi tập một bìa; cả bộ ≤ 100 MB, cỡ 720 ≤ 100 KB, cỡ 1280 ≤ 220 KB
+//  1) đủ tệp: mỗi khung hai cỡ (1280 + -720), mỗi tập một bìa; mỗi seri ≤ 100 MB, cỡ 720 ≤ 100 KB, cỡ 1280 ≤ 220 KB
 //  2) CDN: cả hai kho (Pages, raw) trả 200/206 image/webp, đúng đầu tệp WebP, đúng tỉ lệ khung ghi trong nội dung (khỏi nhảy bố cục)
 // Thiếu/sai một tệp = thoát 1. Chạy: node scripts/stories/check-media.mjs [--sample N]  (mặc định kiểm hết ở Pages, mẫu 60 ở raw)
 import fs from 'node:fs';
@@ -9,7 +9,7 @@ const HOSTS = [`https://lexkiteapp.github.io/lexkite-media-4/`, `https://raw.git
 const at = process.argv.indexOf('--sample'), SAMPLE = at > 0 ? +process.argv[at + 1] : 0;
 
 /** Mọi tệp ảnh kịch bản cần: [đường dẫn, tỉ lệ cao/rộng] (thuần – test: stories-city.mjs). */
-export const wanted = list => list.flatMap(x => { const d = `city/s01/${x.id.slice(-3)}/`; return [[`${d}${x.cover.img}.webp`, x.cover.h / 640], ...x.chapters.flatMap(c => c.sentences.flatMap(s => ['', '-720'].map(z => [`${d}${s.img}${z}.webp`, s.h / 1080])))]; });
+export const wanted = list => list.flatMap(x => { const d = `city/${x.id.slice(5).replace('-', '/')}/`; return [[`${d}${x.cover.img}.webp`, x.cover.h / 640], ...x.chapters.flatMap(c => c.sentences.flatMap(s => ['', '-720'].map(z => [`${d}${s.img}${z}.webp`, s.h / 1080])))]; });
 /** Rộng × cao từ 30 byte đầu của WebP (VP8 / VP8L / VP8X), sai định dạng → null. */
 export const webpSize = b => {
   if (b.length < 30 || b.toString('latin1', 0, 4) !== 'RIFF' || b.toString('latin1', 8, 12) !== 'WEBP') return null;
@@ -20,9 +20,9 @@ export const webpSize = b => {
 };
 /** So danh sách cần với danh sách có trong kho (đường dẫn → byte) → mảng lỗi. */
 export const audit = (want, have) => {
-  const bad = []; let sum = 0;
-  for (const [p] of want) { const n = have.get(p); if (n == null) { bad.push(`thiếu ${p}`); continue; } sum += n; const max = (p.endsWith('-720.webp') ? 100 : 220) * 1024; if (n > max) bad.push(`quá nặng ${p}: ${Math.round(n / 1024)} KB`); }
-  if (sum > 100 * 1024 * 1024) bad.push(`cả bộ ${(sum / 1048576).toFixed(1)} MB > 100 MB`);
+  const bad = [], by = {}; let sum = 0;
+  for (const [p] of want) { const n = have.get(p); if (n == null) { bad.push(`thiếu ${p}`); continue; } sum += n; const se = p.split('/')[1]; by[se] = (by[se] || 0) + n; const max = (p.endsWith('-720.webp') ? 100 : 220) * 1024; if (n > max) bad.push(`quá nặng ${p}: ${Math.round(n / 1024)} KB`); }
+  for (const [se, n] of Object.entries(by)) if (n > 100 * 1024 * 1024) bad.push(`seri ${se} ${(n / 1048576).toFixed(1)} MB > 100 MB`);
   return { bad, sum };
 };
 

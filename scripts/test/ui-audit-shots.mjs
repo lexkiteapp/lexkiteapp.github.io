@@ -103,6 +103,9 @@ if (!EXT) for (const [nm, hash, wait] of [['usage', '#/usage', '#usQ'], ['usage-
 // 🏙️ Truyện tranh LexKite City (docs/specs/lexkite-city.md): lối vào, chọn tập, khung đọc, cuối chương · cờ ghim bật
 if (!EXT) for (const [nm, hash, wait] of [['city-entry', '#/stories', '.cm-entry'], ['city-eps', '#/stories/city', '.cm-ep img'], ['city-panel', '#/stories/city-s01-e02/0/2', '.cm-fig img'], ['city-end', '#/stories/city-s01-e02/0/12', '#cmQuiz']]) for (const vp of [VP_M, VP_D])
   CASES.push({ name: nm, hash, wait, vp, ls: { 'lk.city': '1' } });
+// seri có công tắc riêng (đang tắt cho mọi người): ghim máy để chụp
+if (!EXT) for (const [nm, hash, wait] of [['city4-eps', '#/stories/city/s04', '.cm-ses ~ .cm-eps img'], ['city4-panel', '#/stories/city-s04-e01/0/8', '.cm-fig img'], ['city4-b1', '#/stories/city-s04-e10/0/2', '.cm-fig img']]) for (const vp of [VP_M, VP_D])
+  CASES.push({ name: nm, hash, wait, vp, ls: { 'lk.city': '1', 'lk.city_s04': '1' } });
 const browser = await chromium.launch();
 fs.mkdirSync(`${OUT}/cases`, { recursive: true });
 for (const c of CASES) for (const scheme of ['light', 'dark']) {

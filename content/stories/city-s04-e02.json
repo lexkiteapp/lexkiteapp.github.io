@@ -1,0 +1,561 @@
+{
+ "id": "city-s04-e02",
+ "kind": "comic",
+ "series": "city-s04",
+ "no": 2,
+ "level": "A1",
+ "title": "The Last Slice",
+ "summary": "The last slice of cake is gone, and Leo has a paper bag with a star on it.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S04 - The Midnight Café"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 4 cover art",
+  "img": "cover-eb1f7711",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Nora": "ama",
+  "Leo": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Empty Plate",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Can I buy some bread?",
+     "img": "c1-p01-26a414aa",
+     "h": 674
+    },
+    {
+     "who": "James",
+     "text": "There is one slice left.",
+     "img": "c1-p02-c0ddeb05",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "How much is that slice?",
+     "img": "c1-p03-57946013",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "The price is two coins.",
+     "img": "c1-p04-36a6d952",
+     "h": 679
+    },
+    {
+     "who": "James",
+     "text": "Is the bread fresh?",
+     "img": "c1-p05-da276c32",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, I sell fresh bread.",
+     "img": "c1-p06-3a9fba56",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I have a bag?",
+     "img": "c1-p07-13142d17",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Here is your bag.",
+     "img": "c1-p08-a81038d9",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I am hungry tonight.",
+     "img": "c1-p09-bf76bc73",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's share the cake.",
+     "img": "c1-p10-9b6cc86f",
+     "h": 611
+    },
+    {
+     "who": "Nora",
+     "text": "I can take it out.",
+     "img": "c1-p11-34f6ccfe",
+     "h": 675
+    },
+    {
+     "who": "Nora",
+     "text": "Oh, the slice is gone!",
+     "img": "c1-p12-d78dcd17",
+     "h": 667
+    }
+   ],
+   "words": [
+    "bread",
+    "buy",
+    "slice",
+    "left",
+    "price",
+    "fresh",
+    "sell",
+    "bag",
+    "hungry",
+    "share",
+    "take",
+    "coin"
+   ],
+   "quiz": [
+    {
+     "q": "What is missing?",
+     "options": [
+      "A chair",
+      "A cup",
+      "A cake slice"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"Oh, the slice is gone!\""
+    },
+    {
+     "q": "What does Emma get?",
+     "options": [
+      "A bag",
+      "A coat",
+      "A star"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"Here is your bag.\""
+    },
+    {
+     "q": "Who works at the counter?",
+     "options": [
+      "Leo",
+      "Nora",
+      "Victor"
+     ],
+     "answer": 1,
+     "explain": "Nora sells the bread, so she works at the counter."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the empty plate."
+   },
+   "say": {
+    "q": "Ask for a bag.",
+    "a": [
+     "Can I have a bag?",
+     "Can I get a bag?"
+    ]
+   }
+  },
+  {
+   "title": "The Paper Bag",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Do you sell more cake?",
+     "img": "c2-p01-682f0ee2",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "There is no cake left.",
+     "img": "c2-p02-0c419c2f",
+     "h": 675
+    },
+    {
+     "who": "Emma",
+     "text": "Is it in that box?",
+     "img": "c2-p03-05f882b6",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "That box is for bread.",
+     "img": "c2-p04-dc879299",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can we buy those rolls?",
+     "img": "c2-p05-eb6c7830",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "They are fresh, too.",
+     "img": "c2-p06-607e0106",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What is the price?",
+     "img": "c2-p07-b626a2aa",
+     "h": 694
+    },
+    {
+     "who": "Nora",
+     "text": "You can take both.",
+     "img": "c2-p08-c843b5f5",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's share them later.",
+     "img": "c2-p09-c95035e9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is someone hungry outside?",
+     "img": "c2-p10-05917628",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look, Leo has a bag.",
+     "img": "c2-p11-81c5f9f2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why is he here?",
+     "img": "c2-p12-2fb9754a",
+     "h": 810
+    }
+   ],
+   "words": [
+    "sell",
+    "left",
+    "box",
+    "bread",
+    "buy",
+    "fresh",
+    "price",
+    "take",
+    "share",
+    "hungry",
+    "bag",
+    "roll"
+   ],
+   "quiz": [
+    {
+     "q": "What is in the box?",
+     "options": [
+      "Two rolls",
+      "Cake",
+      "Tea"
+     ],
+     "answer": 0,
+     "explain": "Nora opens the box, and there are two rolls inside."
+    },
+    {
+     "q": "Who is outside?",
+     "options": [
+      "Nora",
+      "Leo",
+      "Maya"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Look, Leo has a bag.\""
+    },
+    {
+     "q": "Where is Leo sitting?",
+     "options": [
+      "In a car",
+      "At a table",
+      "On a bench"
+     ],
+     "answer": 2,
+     "explain": "Leo sits on a bench with a paper bag."
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the paper bag."
+   },
+   "say": {
+    "q": "Ask the price.",
+    "a": [
+     "What is the price?",
+     "How much is it?"
+    ]
+   }
+  },
+  {
+   "title": "A Gift for Victor",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Are you hungry, Leo?",
+     "img": "c3-p01-f06ad5bb",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, but this is not mine.",
+     "img": "c3-p02-20a0a234",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "What is in the bag?",
+     "img": "c3-p03-19199dac",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "There is a slice inside.",
+     "img": "c3-p04-2006395c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I buy this slice?",
+     "img": "c3-p05-97ab41da",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "No, I cannot sell it.",
+     "img": "c3-p06-426c6d2b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Who can take it, then?",
+     "img": "c3-p07-132d32be",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Victor is at the café.",
+     "img": "c3-p08-49c036a5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is the cake for Victor?",
+     "img": "c3-p09-25c806ae",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, Nora gives him cake.",
+     "img": "c3-p10-eccad85c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is a star here.",
+     "img": "c3-p11-e86021fe",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Nora has more stars.",
+     "img": "c3-p12-318418a3",
+     "h": 810
+    }
+   ],
+   "words": [
+    "hungry",
+    "bag",
+    "slice",
+    "buy",
+    "sell",
+    "take"
+   ],
+   "quiz": [
+    {
+     "q": "Who is the cake for?",
+     "options": [
+      "Emma",
+      "Victor",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "Emma asks, \"Is the cake for Victor?\" and Leo says yes."
+    },
+    {
+     "q": "What is tied to the bag?",
+     "options": [
+      "A key",
+      "A spoon",
+      "A wooden star"
+     ],
+     "answer": 2,
+     "explain": "James says, \"There is a star here.\""
+    },
+    {
+     "q": "Who gives Victor cake?",
+     "options": [
+      "Nora",
+      "Emma",
+      "Maya"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"Yes, Nora gives him cake.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the star on the bag."
+   },
+   "say": {
+    "q": "Ask what is inside a bag.",
+    "a": [
+     "What is in the bag?",
+     "What is inside the bag?"
+    ]
+   }
+  },
+  {
+   "title": "Food for Everyone",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "I share food every night.",
+     "img": "c4-p01-3caeb0c1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this food left from today?",
+     "img": "c4-p02-d5eb9b1a",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, it is still fresh.",
+     "img": "c4-p03-052ede05",
+     "h": 702
+    },
+    {
+     "who": "James",
+     "text": "Can we take this bread?",
+     "img": "c4-p04-c2df0514",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Put the bread in the box.",
+     "img": "c4-p05-65beb4a9",
+     "h": 625
+    },
+    {
+     "who": "Emma",
+     "text": "How much is all this?",
+     "img": "c4-p06-f3dbd078",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "There is no price tonight.",
+     "img": "c4-p07-76fcd99b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can share this food.",
+     "img": "c4-p08-5fea2c5f",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Please give it to Maya.",
+     "img": "c4-p09-761f782b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What is this star for?",
+     "img": "c4-p10-cadd3d6e",
+     "h": 664
+    },
+    {
+     "who": "Nora",
+     "text": "It is for a kind act.",
+     "img": "c4-p11-b9bb330f",
+     "h": 685
+    },
+    {
+     "who": "James",
+     "text": "Oh, Leo is getting wet!",
+     "img": "c4-p12-c591d076",
+     "h": 693
+    }
+   ],
+   "words": [
+    "share",
+    "left",
+    "fresh",
+    "bread",
+    "take",
+    "box",
+    "price"
+   ],
+   "quiz": [
+    {
+     "q": "Where does the food go?",
+     "options": [
+      "The library",
+      "The station",
+      "The café"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"Please give it to Maya.\" Maya works at the café."
+    },
+    {
+     "q": "What does Nora ask for the food?",
+     "options": [
+      "Nothing",
+      "Two coins",
+      "A ticket"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"There is no price tonight.\""
+    },
+    {
+     "q": "What happens outside?",
+     "options": [
+      "Snow falls",
+      "Rain begins",
+      "The sun rises"
+     ],
+     "answer": 1,
+     "explain": "It starts to rain, and Leo is getting wet."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the rain."
+   },
+   "say": {
+    "q": "Offer to share food.",
+    "a": [
+     "Let's share the food.",
+     "We can share the food."
+    ]
+   }
+  }
+ ]
+}

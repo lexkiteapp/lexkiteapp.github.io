@@ -1,9 +1,9 @@
-/* 🏙️ Truyện tranh LexKite City (#/stories/city · #/stories/city-s01-eNN/<chương>[/<khung>]) – gói lười 'city', chỉ nạp khi cờ bật (StoriesUI.cityOn, công tắc khẩn city_kill).
+/* 🏙️ Truyện tranh LexKite City (#/stories/city[/sNN] · #/stories/city-sNN-eNN/<chương>[/<khung>]) – gói lười 'city', chỉ nạp khi cờ bật (StoriesUI.cityOn, công tắc khẩn city_kill).
  * Chọn tập → lật khung (chữ HTML trong dải chữ phía trên ảnh) → nói thử → quiz/tổng kết dùng lại của stories/ui.js. Ảnh WebP ở kho media, không trong repo. Spec: docs/specs/lexkite-city.md. */
 (function (g) {
-  const { $, $$, esc } = UI, S = g.Stories, App = g.App, view = App.view, K = g.StoriesUI.kit, ALL = () => g.STORIES_CITY || [];
+  const { $, $$, esc } = UI, S = g.Stories, App = g.App, view = App.view, K = g.StoriesUI.kit, ALL = se => (g.STORIES_CITY || []).filter(x => x.id.startsWith(se.id + '-'));
   const HOSTS = ['https://lexkiteapp.github.io/lexkite-media-4/', 'https://raw.githubusercontent.com/lexkiteapp/lexkite-media-4/main/'];
-  const url = (ep, f, h, sz) => `${HOSTS[h]}city/s01/${ep}/${f}${sz}.webp`, isCover = f => f.startsWith('cover'), epOf = x => x.id.slice(-3);
+  const url = (ep, f, h, sz) => `${HOSTS[h]}city/${ep}/${f}${sz}.webp`, isCover = f => f.startsWith('cover'), epOf = x => x.id.slice(5).replace('-', '/'); // city-s01-e02 → s01/e02
   // Khung có hai cỡ: 720 (điện thoại, kể cả màn 3×) và 1280 (màn lớn); bìa một cỡ 640. h trong nội dung = chiều cao khi rộng 1080
   const put = (im, ep, f, h) => { if (isCover(f)) { im.src = url(ep, f, h, ''); return; } im.sizes = '(max-width: 700px) 240px, 640px'; im.srcset = `${url(ep, f, h, '-720')} 720w, ${url(ep, f, h, '')} 1280w`; im.src = url(ep, f, h, '-720'); };
   const pic = (x, f, h, w, alt, lazy) => `<img data-f="${f}" data-ep="${epOf(x)}" width="${w}" height="${h}" alt="${esc(alt)}" decoding="async"${lazy ? ' loading="lazy"' : ''}>`;
@@ -22,13 +22,15 @@
   const pctOf = x => { const n = K.doneCount(x), p = at(x), part = n < x.chapters.length && !K.mine().done[x.id + '#' + p[0]] ? p[1] / x.chapters[p[0]].sentences.length : 0; return Math.round((n + part) / x.chapters.length * 100); };
 
   // ================= Chọn tập =================
-  function list() {
+  function list(se, on) {
     K.stopAll();
-    const L = ALL(), cur = L.find(x => pos()[x.id] && K.doneCount(x) < x.chapters.length);
-    view.innerHTML = `<div class="st-lib cm-lib"><div class="st-top"><a class="icon-btn" href="#/stories" aria-label="${t('Thư viện truyện')}">${UI.icon('arrow-left')}</a><div class="st-ttl"><h1 lang="en" dir="ltr">LexKite City</h1><span class="tiny muted" lang="en" dir="ltr">The Last Envelope</span></div></div>
+    const L = ALL(se), cur = L.find(x => pos()[x.id] && K.doneCount(x) < x.chapters.length);
+    view.innerHTML = `<div class="st-lib cm-lib"><div class="st-top"><a class="icon-btn" href="#/stories" aria-label="${t('Thư viện truyện')}">${UI.icon('arrow-left')}</a><div class="st-ttl"><h1 lang="en" dir="ltr">LexKite City</h1><span class="tiny muted" lang="en" dir="ltr">${esc(se.title)}</span></div></div>
+      ${on.length > 1 ? `<div class="st-lvs cm-ses" role="radiogroup" aria-label="${t('Thư viện truyện')}">${on.map(s => `<button type="button" role="radio" class="chip st-lvb" data-s="${s.id.slice(5)}" aria-checked="${s === se}" lang="en" dir="ltr">${esc(s.title)}</button>`).join('')}</div>` : ''}
       <p class="muted">${t('Một bí ẩn trong thành phố, kể qua {n} tập truyện tranh từ A1 đến B1.', { n: L.length })}</p>
       ${cur ? `<a class="btn primary cm-go" href="${go(cur, ...at(cur))}">${UI.icon('play')} <span>${t('Đọc tiếp tập {n}', { n: cur.no })}</span></a>` : ''}
       <div class="cm-eps">${L.map((x, i) => { const p = pctOf(x), end = K.doneCount(x) >= x.chapters.length; return `<a class="card cm-ep" href="${go(x, ...(end ? [0, 0] : at(x)))}" aria-label="${esc(t('Tập {n}', { n: x.no }) + ': ' + x.title)}"><span class="cm-cv">${pic(x, x.cover.img, x.cover.h, 640, '', i > 3)}</span><span class="cm-et"><span class="st-meta"><span class="chip">${x.level}</span><span class="tiny muted">${t('Tập {n}', { n: x.no })}</span>${end ? `<span class="st-done" aria-label="${t('Đã đọc hết')}">${UI.icon('check')}</span>` : ''}</span><b lang="en" dir="ltr">${esc(x.title)}</b></span>${p && !end ? K.bar(p, t('Tiến độ')) : ''}</a>`; }).join('')}</div></div>`;
+    $$('.cm-ses .st-lvb').forEach(b => { b.onclick = () => { location.hash = '#/stories/city/' + b.dataset.s; }; });
     guard(view);
   }
 
@@ -97,5 +99,5 @@
     setPlay(); show(i);
   }
 
-  g.StoriesComic = { open(arg) { const [id, c, p] = String(arg).split('/'), x = K.byId(id); if (id === 'city') { list(); return; } const ci = Math.max(0, parseInt(c || '0', 10) || 0); if (!x || !x.chapters[ci]) { location.replace(location.pathname + location.search + '#/stories/city'); return; } read(x, ci, parseInt(p || '0', 10) || 0); } };
+  g.StoriesComic = { open(arg, se, on) { const [id, c, p] = String(arg).split('/'), x = K.byId(id); if (id === 'city') { list(se, on); return; } const ci = Math.max(0, parseInt(c || '0', 10) || 0); if (!x || !x.chapters[ci]) { location.replace(location.pathname + location.search + '#/stories/city'); return; } read(x, ci, parseInt(p || '0', 10) || 0); } };
 })(self);
