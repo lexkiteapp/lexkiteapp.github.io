@@ -438,6 +438,7 @@
 + depend (v) | phụ thuộc, tùy thuộc (điều kiện) | be conditioned by | Prices [depend|rely] on supply.
 + rely (v) | dựa vào, tin cậy (người/vật) | trust someone to help | I [rely|depend] on my assistant.
 # Cả hai đi với *on*. *Rely* nhấn vào nhu cầu thực tế/sự tin cậy; *depend* thường mô tả quan hệ điều kiện – nguyên nhân. | Both take *on*. *Rely* emphasizes practical need or confidence; *depend* often describes conditional causation.
+! I rely of my friends. => I rely on my friends. | *rely* luôn đi với *on* (hoặc *upon*), giống *depend*. | *rely* always takes *on* (or *upon*), just like *depend*.
 @c depend vs trust
 + depend (v) | tùy thuộc | be conditioned by | It [depends|trusts] on the weather.
 + trust (v) | tin tưởng | believe in someone | I [trust|depend] him.
