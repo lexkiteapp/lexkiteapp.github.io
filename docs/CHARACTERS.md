@@ -1,7 +1,7 @@
 # Nhân vật Lexkite – 1 bộ duy nhất (chủ 28/10/2026)
 
 > TL;DR: chỉ **2 giáo viên 2D** Ama (cô) + Carlos (thầy), trang phục 1, cho MỌI bề mặt: app web, add-on, landing/blog/OG, mẫu social, end card, video.
-> **Chuyển dần (chủ duyệt 8/12/2026)**: giáo viên CHÍNH THỨC mới = **Emma Carter / James Miller** (ảnh minh họa AI, mục "Giáo viên ảnh" dưới). Ama/Carlos 2D là bản cũ ĐANG CHẠY, giữ tới khi cờ `tphoto` lên 100% (không đổi một lần).
+> **Chuyển dần (chủ duyệt 8/12/2026)**: giáo viên CHÍNH THỨC mới = **Emma Carter / James Miller** (ảnh minh họa AI, mục "Giáo viên ảnh" dưới). Cờ `tphoto` đã lên 100% (owner duyệt 11/12/2026, `DEFAULTS` ở functions/api/config.js); Ama/Carlos 2D là bản dự phòng khi đặt `tphoto='0'`.
 > Không 3D, không trộn, không nhân vật khác (Mia/Jake/Leo/Diane/Daniel/Mei/Kai/Ruth). Đọc khi: thêm/sửa bất cứ chỗ nào hiện giáo viên.
 
 - **Nguồn duy nhất**: `web/teach/characters.json` (người, tư thế → clip phông xanh nguồn, khung, sha256). Web/add-on: `web/js/characters.js` → `Chars.poster/avatar/clip/img`.
