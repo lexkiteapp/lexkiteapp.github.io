@@ -213,10 +213,13 @@
         if (html) { const tmp = document.createElement('div'); tmp.innerHTML = html; bind(tmp); body.append(...tmp.childNodes); }
       };
       put(chunk(Math.min(flat.length, Math.max(10, ciDay + 5))));
+      // Giữ chỗ cho phần chưa vẽ: chiều cao trung bình mỗi ngày của lô đầu × tổng số ngày → trang không dài thêm dần khi đang cuộn (nhảy bố cục)
+      if (pos < flat.length && pos) body.style.minHeight = Math.round(body.offsetHeight / pos * flat.length) + 'px';
       while (pos < flat.length) {
         await nextFrame(); if (!body.isConnected) return;
         put(chunk(Math.min(flat.length, pos + 8)));
       }
+      body.style.minHeight = '';
     };
     $$('.dp-stage').forEach(el => { if (el.open) fill(el); el.addEventListener('toggle', () => el.open && fill(el)); });
     $$('.stage-rp').forEach(a => a.addEventListener('click', e => e.stopPropagation()));
