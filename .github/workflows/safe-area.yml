@@ -1,0 +1,32 @@
+name: safe-area (app iPhone/Android)
+# Cổng: chữ/nút không nằm trong thanh trạng thái hay vùng home, không tràn ngang (scripts/test/safe-area.mjs). Ảnh + report.md trong artifact.
+on:
+  pull_request:
+    paths: ['web/css/**', 'web/js/**', 'web/cpack/**', 'web/app/index.html', 'scripts/test/safe-area.mjs', '.github/workflows/safe-area.yml']
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency:
+  group: safe-area-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  safe-area:
+    if: github.event_name != 'pull_request' || !github.event.pull_request.draft || contains(github.event.pull_request.labels.*.name, 'frozen')
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: ./.github/actions/no-prod
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: ./.github/actions/playwright-cache
+        with: { browsers: '--with-deps chromium' }
+      - name: Giả lập vùng an toàn
+        run: |
+          npm i --no-save --no-audit --no-fund playwright@1.55.0
+          bash scripts/ci/pw-install.sh --with-deps chromium
+          (cd web && python3 -m http.server 8080 >/dev/null 2>&1 &) ; sleep 1
+          node scripts/test/safe-area.mjs http://localhost:8080 safearea-out
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: safe-area, path: safearea-out, retention-days: 5 }
