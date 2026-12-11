@@ -1,0 +1,556 @@
+{
+ "id": "city-s01-e09",
+ "kind": "comic",
+ "series": "city-s01",
+ "no": 9,
+ "level": "B1",
+ "title": "The Empty Room",
+ "summary": "Iris has already left the hotel, but she left an envelope for Nora.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S01 - The Last Envelope"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 1 cover art",
+  "img": "cover-579f5514",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Receptionist": "ama",
+  "Nora": "ama",
+  "James": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Sealed Envelope",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is this the reception for Iris's hotel booking?",
+     "img": "c1-p01-7ebc0a17",
+     "h": 810
+    },
+    {
+     "who": "Receptionist",
+     "text": "I can confirm your own booking, but not another guest's.",
+     "img": "c1-p02-876592ea",
+     "h": 637
+    },
+    {
+     "who": "Nora",
+     "text": "My sister left a message for me.",
+     "img": "c1-p03-0c41c209",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Would you mind checking whether she left her luggage here?",
+     "img": "c1-p04-c57f3001",
+     "h": 810
+    },
+    {
+     "who": "Receptionist",
+     "text": "We cannot confirm a guest's movements without permission.",
+     "img": "c1-p05-9423cba7",
+     "h": 679
+    },
+    {
+     "who": "Nora",
+     "text": "Could you forward my message to her instead?",
+     "img": "c1-p06-99e7afec",
+     "h": 694
+    },
+    {
+     "who": "Receptionist",
+     "text": "I can arrange that through our hotel system.",
+     "img": "c1-p07-6628ae34",
+     "h": 593
+    },
+    {
+     "who": "Emma",
+     "text": "We had a restaurant reservation, but she never came.",
+     "img": "c1-p08-a0cef18e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Perhaps a delay changed her departure plans.",
+     "img": "c1-p09-49912251",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Her luggage was beside the door in this photograph.",
+     "img": "c1-p10-055fdde7",
+     "h": 673
+    },
+    {
+     "who": "Receptionist",
+     "text": "Let me check the message she authorized us to share.",
+     "img": "c1-p11-f26d1d31",
+     "h": 535
+    },
+    {
+     "who": "Receptionist",
+     "text": "There is something unusual about her checkout.",
+     "img": "c1-p12-dae475eb",
+     "h": 661
+    }
+   ],
+   "words": [
+    "reception",
+    "booking",
+    "guest",
+    "confirm",
+    "message",
+    "luggage",
+    "forward",
+    "arrange",
+    "delay",
+    "departure",
+    "checkout"
+   ],
+   "quiz": [
+    {
+     "q": "What does Nora show?",
+     "options": [
+      "A suitcase photograph",
+      "A train ticket",
+      "A book"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"Her luggage was beside the door in this photograph.\""
+    },
+    {
+     "q": "Why is the receptionist careful?",
+     "options": [
+      "A broken clock",
+      "Guest privacy",
+      "A missing meal"
+     ],
+     "answer": 1,
+     "explain": "Receptionist says, \"We cannot confirm a guest's movements without permission.\""
+    },
+    {
+     "q": "What does the receptionist lift?",
+     "options": [
+      "A suitcase",
+      "A cup",
+      "A pink envelope"
+     ],
+     "answer": 2,
+     "explain": "The receptionist finds a pink envelope that Iris left."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the pink envelope."
+   },
+   "say": {
+    "q": "Ask someone to pass on a message.",
+    "a": [
+     "Could you forward my message?",
+     "Could you pass on my message?"
+    ]
+   }
+  },
+  {
+   "title": "Early Checkout",
+   "sentences": [
+    {
+     "who": "Receptionist",
+     "text": "She requested an early checkout before breakfast.",
+     "img": "c2-p01-edd6f16d",
+     "h": 480
+    },
+    {
+     "who": "Nora",
+     "text": "Did she arrange transport to the airport?",
+     "img": "c2-p02-c92cf0b6",
+     "h": 665
+    },
+    {
+     "who": "Receptionist",
+     "text": "She left permission to forward this envelope to you.",
+     "img": "c2-p03-e97d717c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you confirm that it belongs to Nora?",
+     "img": "c2-p04-d18f6d6a",
+     "h": 620
+    },
+    {
+     "who": "Receptionist",
+     "text": "Yes, she described your pink cardigan and round glasses.",
+     "img": "c2-p05-d30d5b11",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "That guest knows me better than I know myself.",
+     "img": "c2-p06-5a78cab3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Your starter was excellent, but this mystery is better.",
+     "img": "c2-p07-7f1912c6",
+     "h": 694
+    },
+    {
+     "who": "Emma",
+     "text": "We were supposed to collect memories, not chase suitcases.",
+     "img": "c2-p08-8a507d98",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I hope her departure is not too soon.",
+     "img": "c2-p09-34cce16f",
+     "h": 695
+    },
+    {
+     "who": "Receptionist",
+     "text": "Please take a seat near reception while you read it.",
+     "img": "c2-p10-509601df",
+     "h": 550
+    },
+    {
+     "who": "Nora",
+     "text": "She wants me to collect something before closing time.",
+     "img": "c2-p11-7d97f28d",
+     "h": 693
+    },
+    {
+     "who": "Emma",
+     "text": "Why does this slip have a tiny yellow flower?",
+     "img": "c2-p12-b6e318eb",
+     "h": 692
+    }
+   ],
+   "words": [
+    "checkout",
+    "arrange",
+    "forward",
+    "confirm",
+    "guest",
+    "collect",
+    "departure",
+    "reception"
+   ],
+   "quiz": [
+    {
+     "q": "When did Iris check out?",
+     "options": [
+      "After dinner",
+      "Before breakfast",
+      "At midnight"
+     ],
+     "answer": 1,
+     "explain": "Receptionist says, \"She requested an early checkout before breakfast.\""
+    },
+    {
+     "q": "What does Nora receive?",
+     "options": [
+      "A coat",
+      "A new key",
+      "A pink envelope"
+     ],
+     "answer": 2,
+     "explain": "Receptionist says, \"She left permission to forward this envelope to you.\""
+    },
+    {
+     "q": "What is on the slip?",
+     "options": [
+      "A yellow flower",
+      "A blue bird",
+      "A red car"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Why does this slip have a tiny yellow flower?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the yellow flower on the slip."
+   },
+   "say": {
+    "q": "Ask whether a parcel is ready.",
+    "a": [
+     "Is the parcel ready?",
+     "Could you check whether the parcel is ready?"
+    ]
+   }
+  },
+  {
+   "title": "Two Flowers",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "The flower matches the one from the pharmacy packet.",
+     "img": "c3-p01-6ee4f7f8",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Her message mentions a parcel at the post office.",
+     "img": "c3-p02-43563fa4",
+     "h": 671
+    },
+    {
+     "who": "Emma",
+     "text": "Could the parcel be the reason for her sudden checkout?",
+     "img": "c3-p03-ea4025ff",
+     "h": 675
+    },
+    {
+     "who": "James",
+     "text": "We should arrange our next stop before we leave.",
+     "img": "c3-p04-e07c4e80",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I wanted to order her favorite meal tonight.",
+     "img": "c3-p05-ed1d7496",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "A delay does not mean the reunion is over.",
+     "img": "c3-p06-45b3dae4",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We can forward your reply once we find a quiet spot.",
+     "img": "c3-p07-34d73923",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "I should confirm the collection deadline with the post office.",
+     "img": "c3-p08-699b8e61",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The departure time matters more than our dinner now.",
+     "img": "c3-p09-69112005",
+     "h": 655
+    },
+    {
+     "who": "James",
+     "text": "Our luggage consists of one map and too much cake.",
+     "img": "c3-p10-e813c124",
+     "h": 692
+    },
+    {
+     "who": "Nora",
+     "text": "I can collect the parcel myself with this slip.",
+     "img": "c3-p11-645aa685",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, there is a second flower on the back.",
+     "img": "c3-p12-002a6831",
+     "h": 550
+    }
+   ],
+   "words": [
+    "message",
+    "checkout",
+    "arrange",
+    "delay",
+    "forward",
+    "confirm",
+    "departure",
+    "luggage",
+    "collect"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the parcel?",
+     "options": [
+      "Library",
+      "Bank",
+      "Post office"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"Her message mentions a parcel at the post office.\""
+    },
+    {
+     "q": "What does James carry?",
+     "options": [
+      "Dessert",
+      "A suitcase",
+      "A bicycle"
+     ],
+     "answer": 0,
+     "explain": "James says, \"Our luggage consists of one map and too much cake.\""
+    },
+    {
+     "q": "What is on the back?",
+     "options": [
+      "A coin",
+      "A second flower",
+      "A photograph"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Wait, there is a second flower on the back.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the yellow flower."
+   },
+   "say": {
+    "q": "Reassure Nora about the delay.",
+    "a": [
+     "The reunion is not over.",
+     "We still have time."
+    ]
+   }
+  },
+  {
+   "title": "Before Closing",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "Iris always drew two flowers when she meant us.",
+     "img": "c4-p01-648d24d4",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Then the parcel is probably meant for both sisters.",
+     "img": "c4-p02-e4126f93",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should ask reception for directions to the post office.",
+     "img": "c4-p03-45fe0b05",
+     "h": 595
+    },
+    {
+     "who": "Receptionist",
+     "text": "Your booking is still valid if you return tonight.",
+     "img": "c4-p04-1fee62c6",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Thank you for helping without sharing another guest's private details.",
+     "img": "c4-p05-bbfeb257",
+     "h": 646
+    },
+    {
+     "who": "Receptionist",
+     "text": "I hope the delay gives you a happy ending.",
+     "img": "c4-p06-a9eec321",
+     "h": 586
+    },
+    {
+     "who": "James",
+     "text": "Would you mind keeping our dessert here until later?",
+     "img": "c4-p07-a9090fdf",
+     "h": 651
+    },
+    {
+     "who": "Receptionist",
+     "text": "Of course, I will put it somewhere cool.",
+     "img": "c4-p08-579d059b",
+     "h": 638
+    },
+    {
+     "who": "Emma",
+     "text": "We can follow the map past the little bridge.",
+     "img": "c4-p09-dad1855d",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "I am ready to see what my sister sent.",
+     "img": "c4-p10-849e188e",
+     "h": 655
+    },
+    {
+     "who": "James",
+     "text": "One step at a time, even when we hurry.",
+     "img": "c4-p11-3b05a739",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What if the post office closes before we arrive?",
+     "img": "c4-p12-1bc3dd0d",
+     "h": 657
+    }
+   ],
+   "words": [
+    "reception",
+    "booking",
+    "guest",
+    "delay"
+   ],
+   "quiz": [
+    {
+     "q": "What do two flowers mean?",
+     "options": [
+      "Both sisters",
+      "Two hotels",
+      "Two trains"
+     ],
+     "answer": 0,
+     "explain": "James says, \"Then the parcel is probably meant for both sisters.\""
+    },
+    {
+     "q": "Who keeps the dessert?",
+     "options": [
+      "Iris",
+      "Receptionist",
+      "Victor"
+     ],
+     "answer": 1,
+     "explain": "Receptionist says, \"Of course, I will put it somewhere cool.\""
+    },
+    {
+     "q": "Where are they going?",
+     "options": [
+      "Restaurant",
+      "Airport",
+      "Post office"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"What if the post office closes before we arrive?\""
+    }
+   ],
+   "clue": {
+    "at": 0,
+    "q": "Find the paired flowers."
+   },
+   "say": {
+    "q": "Ask someone to keep your dessert.",
+    "a": [
+     "Would you mind keeping our dessert?",
+     "Could you keep our dessert here?"
+    ]
+   }
+  }
+ ]
+}

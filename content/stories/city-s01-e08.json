@@ -1,0 +1,557 @@
+{
+ "id": "city-s01-e08",
+ "kind": "comic",
+ "series": "city-s01",
+ "no": 8,
+ "level": "A2",
+ "title": "A Table for Two",
+ "summary": "Nora waits for her sister at the restaurant, but Victor arrives instead.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S01 - The Last Envelope"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 1 cover art",
+  "img": "cover-71ce73e4",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Maya": "ama",
+  "Nora": "ama",
+  "James": "carlos",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Empty Chair",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "We have a reservation for two guests.",
+     "img": "c1-p01-1aa4ab1c",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Your table is ready by the window.",
+     "img": "c1-p02-ae9f7100",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Has our guest arrived?",
+     "img": "c1-p03-3118fd11",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "No, but another table is available for your friends.",
+     "img": "c1-p04-e3a1387b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could we order a starter while we wait?",
+     "img": "c1-p05-1efc2f0d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is the soup available today?",
+     "img": "c1-p06-c60927ed",
+     "h": 683
+    },
+    {
+     "who": "Maya",
+     "text": "The soup is our most popular starter.",
+     "img": "c1-p07-d76dc641",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I hope Iris doesn't cancel our meal.",
+     "img": "c1-p08-9bba1747",
+     "h": 640
+    },
+    {
+     "who": "James",
+     "text": "My main problem is choosing a dessert.",
+     "img": "c1-p09-6bdaec6c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "You haven't even chosen your main course.",
+     "img": "c1-p10-022ad9d1",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I'll bring the bill whenever you're ready.",
+     "img": "c1-p11-b50760b8",
+     "h": 676
+    },
+    {
+     "who": "Nora",
+     "text": "Why is that guest wearing Victor's cardigan?",
+     "img": "c1-p12-e4ce6e6e",
+     "h": 810
+    }
+   ],
+   "words": [
+    "reservation",
+    "table",
+    "guest",
+    "available",
+    "order",
+    "meal",
+    "cancel",
+    "main",
+    "dessert",
+    "bill"
+   ],
+   "quiz": [
+    {
+     "q": "Who has not arrived?",
+     "options": [
+      "Victor",
+      "Maya",
+      "Iris"
+     ],
+     "answer": 2,
+     "explain": "Nora asks, \"Has our guest arrived?\" She is waiting for Iris."
+    },
+    {
+     "q": "What starter is available?",
+     "options": [
+      "Soup",
+      "Cake",
+      "Bread"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"The soup is our most popular starter.\""
+    },
+    {
+     "q": "Who enters at the end?",
+     "options": [
+      "Iris",
+      "Victor",
+      "Clara"
+     ],
+     "answer": 1,
+     "explain": "The guest at the door is wearing Victor's cardigan."
+    }
+   ],
+   "clue": {
+    "at": 1,
+    "q": "Find the two empty plates."
+   },
+   "say": {
+    "q": "Ask for a starter.",
+    "a": [
+     "Could we order a starter?",
+     "May I have the soup?"
+    ]
+   }
+  },
+  {
+   "title": "Victor's Secret",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "Please don't cancel the reservation just yet.",
+     "img": "c2-p01-b8b51d35",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Did you arrange this meal with Iris?",
+     "img": "c2-p02-32dfd513",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, she chose the table herself.",
+     "img": "c2-p03-31033229",
+     "h": 711
+    },
+    {
+     "who": "Nora",
+     "text": "When did she plan to arrive?",
+     "img": "c2-p04-5372966d",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Before the main course, I thought.",
+     "img": "c2-p05-a0e20a58",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We can order something small for now.",
+     "img": "c2-p06-5b7f5ef8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is another starter available for Victor?",
+     "img": "c2-p07-b9b02e7f",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "No, thank you, I've already eaten dessert.",
+     "img": "c2-p08-c6aa9b1c",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Did Iris ask you to cancel anything?",
+     "img": "c2-p09-ac34f97d",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "She asked me to keep the reservation secret.",
+     "img": "c2-p10-be46fbbd",
+     "h": 613
+    },
+    {
+     "who": "Nora",
+     "text": "Then why did you recognize my brass key?",
+     "img": "c2-p11-15ba9330",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Because Iris showed me her little memory box.",
+     "img": "c2-p12-501cad30",
+     "h": 810
+    }
+   ],
+   "words": [
+    "reservation",
+    "cancel",
+    "meal",
+    "table",
+    "arrive",
+    "main",
+    "order",
+    "available",
+    "dessert"
+   ],
+   "quiz": [
+    {
+     "q": "Who chose the table?",
+     "options": [
+      "Iris",
+      "Emma",
+      "James"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"Yes, she chose the table herself.\""
+    },
+    {
+     "q": "What did Victor already eat?",
+     "options": [
+      "Soup",
+      "Dessert",
+      "A sandwich"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"No, thank you, I've already eaten dessert.\""
+    },
+    {
+     "q": "What did Iris show Victor?",
+     "options": [
+      "A bus ticket",
+      "A basket",
+      "A memory box"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"Because Iris showed me her little memory box.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the brass key in Nora's palm."
+   },
+   "say": {
+    "q": "Ask when someone will arrive.",
+    "a": [
+     "When will she arrive?",
+     "What time will she arrive?"
+    ]
+   }
+  },
+  {
+   "title": "The Hotel Card",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Did you bring the envelope to my door?",
+     "img": "c3-p01-4ca3a0e0",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "I mixed up your door and Nora's door.",
+     "img": "c3-p02-dfbe89c3",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "You could have told us at the library.",
+     "img": "c3-p03-cbd57b7b",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I wanted to protect your surprise meal.",
+     "img": "c3-p04-6b8fac91",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "At least our order went to the right table.",
+     "img": "c3-p05-c7f5f086",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Your main course is here.",
+     "img": "c3-p06-183c10e2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could we have the bill after dessert?",
+     "img": "c3-p07-6afeff09",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Of course, I'll bring it when you finish.",
+     "img": "c3-p08-a4094108",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Did Iris borrow a room key from anyone?",
+     "img": "c3-p09-8215d15f",
+     "h": 734
+    },
+    {
+     "who": "Victor",
+     "text": "She has her own hotel booking.",
+     "img": "c3-p10-89afe770",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can we return there with you?",
+     "img": "c3-p11-5508bf5a",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "But why does this card show a suitcase?",
+     "img": "c3-p12-105488c8",
+     "h": 703
+    }
+   ],
+   "words": [
+    "meal",
+    "order",
+    "table",
+    "main",
+    "dessert",
+    "bill",
+    "envelope"
+   ],
+   "quiz": [
+    {
+     "q": "Who delivered the envelope incorrectly?",
+     "options": [
+      "Maya",
+      "Victor",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"I mixed up your door and Nora's door.\""
+    },
+    {
+     "q": "What is James eating?",
+     "options": [
+      "Cake",
+      "Fruit",
+      "Pasta"
+     ],
+     "answer": 2,
+     "explain": "James is eating pasta for his main course."
+    },
+    {
+     "q": "What is on the hotel card?",
+     "options": [
+      "A suitcase",
+      "A bicycle",
+      "A flower"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"But why does this card show a suitcase?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the suitcase pictogram beside the bed."
+   },
+   "say": {
+    "q": "Ask politely for the bill later.",
+    "a": [
+     "Could we have the bill after dessert?",
+     "May we have the bill later?"
+    ]
+   }
+  },
+  {
+   "title": "Before the Hotel",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "Iris planned to leave her luggage at reception.",
+     "img": "c4-p01-c548953d",
+     "h": 694
+    },
+    {
+     "who": "Nora",
+     "text": "Will she arrive here before her flight?",
+     "img": "c4-p02-23abe1e0",
+     "h": 642
+    },
+    {
+     "who": "Emma",
+     "text": "Let's check the hotel before we lose more time.",
+     "img": "c4-p03-30b3af12",
+     "h": 726
+    },
+    {
+     "who": "James",
+     "text": "May we have the bill now?",
+     "img": "c4-p04-59918ea9",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Certainly, I'll pack your dessert for the journey.",
+     "img": "c4-p05-147fcce8",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I'm sorry our guest never came.",
+     "img": "c4-p06-ef459cfb",
+     "h": 734
+    },
+    {
+     "who": "Maya",
+     "text": "You can still enjoy the meal another day.",
+     "img": "c4-p07-bd7e048d",
+     "h": 622
+    },
+    {
+     "who": "Emma",
+     "text": "Clara kept our cookbook on the library shelf.",
+     "img": "c4-p08-74669229",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We should arrive before the hotel gets busy.",
+     "img": "c4-p09-704895f7",
+     "h": 667
+    },
+    {
+     "who": "Victor",
+     "text": "Iris may have changed her travel plans.",
+     "img": "c4-p10-d149eb5e",
+     "h": 577
+    },
+    {
+     "who": "Nora",
+     "text": "Why is her suitcase already beside the door?",
+     "img": "c4-p11-974f6d48",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let's find out before she leaves the city.",
+     "img": "c4-p12-939ff5d1",
+     "h": 704
+    }
+   ],
+   "words": [
+    "arrive",
+    "bill",
+    "dessert",
+    "guest",
+    "meal",
+    "beside"
+   ],
+   "quiz": [
+    {
+     "q": "What does Maya pack?",
+     "options": [
+      "Soup",
+      "A map",
+      "Dessert"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"Certainly, I'll pack your dessert for the journey.\""
+    },
+    {
+     "q": "Where will they go next?",
+     "options": [
+      "The hotel",
+      "The library",
+      "The bank"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Let's check the hotel before we lose more time.\""
+    },
+    {
+     "q": "What appears in the photograph?",
+     "options": [
+      "A bicycle",
+      "A suitcase",
+      "A cookbook"
+     ],
+     "answer": 1,
+     "explain": "Nora says, \"Why is her suitcase already beside the door?\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the teal suitcase in the phone photograph."
+   },
+   "say": {
+    "q": "Suggest checking the hotel.",
+    "a": [
+     "Let's check the hotel.",
+     "Why don't we go to the hotel?"
+    ]
+   }
+  }
+ ]
+}

@@ -25,5 +25,16 @@
 "Đã trong sổ":"Déjà dans votre carnet",
 "Đã đọc hết":"Terminé",
 "Đọc và nghe truyện theo cấp độ; chạm từ mới để học.":"Lisez et écoutez des histoires de votre niveau ; touchez les nouveaux mots pour les apprendre.",
+"Một bí ẩn trong thành phố, kể qua {n} tập truyện tranh từ A1 đến B1.":"Un mystère en ville raconté en {n} épisodes de BD, du niveau A1 au B1.",
+"Đọc tiếp tập {n}":"Reprendre l'épisode {n}",
+"Tập {n}":"Épisode {n}",
+"Chọn tập":"Choisir un épisode",
+"Khung trước":"Case précédente",
+"Khung tiếp":"Case suivante",
+"Khung {n}/{m}":"Case {n}/{m}",
+"Đến lượt bạn nói":"À vous de parler",
+"Truyện tranh":"Bande dessinée",
+"{n} tập":"{n} épisodes",
+"Tập tiếp theo":"Épisode suivant",
 });
 })(typeof self !== 'undefined' ? self : this);

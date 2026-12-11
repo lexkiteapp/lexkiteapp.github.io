@@ -25,5 +25,16 @@
 "Đã trong sổ":"Ya está en tu mazo",
 "Đã đọc hết":"Terminado",
 "Đọc và nghe truyện theo cấp độ; chạm từ mới để học.":"Lee y escucha historias de tu nivel; toca las palabras nuevas para aprenderlas.",
+"Một bí ẩn trong thành phố, kể qua {n} tập truyện tranh từ A1 đến B1.":"Un misterio en la ciudad contado en {n} episodios de cómic, de A1 a B1.",
+"Đọc tiếp tập {n}":"Continuar el episodio {n}",
+"Tập {n}":"Episodio {n}",
+"Chọn tập":"Elige un episodio",
+"Khung trước":"Viñeta anterior",
+"Khung tiếp":"Viñeta siguiente",
+"Khung {n}/{m}":"Viñeta {n}/{m}",
+"Đến lượt bạn nói":"Te toca hablar",
+"Truyện tranh":"Cómic",
+"{n} tập":"{n} episodios",
+"Tập tiếp theo":"Siguiente episodio",
 });
 })(typeof self !== 'undefined' ? self : this);

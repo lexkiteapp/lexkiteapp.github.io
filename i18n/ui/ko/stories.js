@@ -25,5 +25,16 @@
 "Đã trong sổ":"이미 단어장에 있어요",
 "Đã đọc hết":"완독",
 "Đọc và nghe truyện theo cấp độ; chạm từ mới để học.":"내 수준에 맞는 이야기를 읽고 들으며 새 단어를 눌러 배워요.",
+"Một bí ẩn trong thành phố, kể qua {n} tập truyện tranh từ A1 đến B1.":"도시에서 벌어지는 수수께끼를 A1부터 B1까지 {n}편의 만화로 만나 보세요.",
+"Đọc tiếp tập {n}":"{n}화 이어서 읽기",
+"Tập {n}":"{n}화",
+"Chọn tập":"에피소드 선택",
+"Khung trước":"이전 컷",
+"Khung tiếp":"다음 컷",
+"Khung {n}/{m}":"컷 {n}/{m}",
+"Đến lượt bạn nói":"이제 말해 볼 차례예요",
+"Truyện tranh":"만화",
+"{n} tập":"총 {n}화",
+"Tập tiếp theo":"다음 화",
 });
 })(typeof self !== 'undefined' ? self : this);

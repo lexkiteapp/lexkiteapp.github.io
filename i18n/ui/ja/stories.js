@@ -25,5 +25,16 @@
 "Đã trong sổ":"すでに単語帳にあります",
 "Đã đọc hết":"読了",
 "Đọc và nghe truyện theo cấp độ; chạm từ mới để học.":"自分のレベルのストーリーを読んで聞き、新しい単語をタップして学びましょう。",
+"Một bí ẩn trong thành phố, kể qua {n} tập truyện tranh từ A1 đến B1.":"街で起きた謎を、A1からB1までの全{n}話のマンガでたどります。",
+"Đọc tiếp tập {n}":"第{n}話の続きを読む",
+"Tập {n}":"第{n}話",
+"Chọn tập":"エピソードを選ぶ",
+"Khung trước":"前のコマ",
+"Khung tiếp":"次のコマ",
+"Khung {n}/{m}":"コマ {n}/{m}",
+"Đến lượt bạn nói":"あなたが話す番です",
+"Truyện tranh":"マンガ",
+"{n} tập":"全{n}話",
+"Tập tiếp theo":"次のエピソード",
 });
 })(typeof self !== 'undefined' ? self : this);

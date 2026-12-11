@@ -25,5 +25,16 @@
 "Đã trong sổ":"Zaten destede",
 "Đã đọc hết":"Tamamlandı",
 "Đọc và nghe truyện theo cấp độ; chạm từ mới để học.":"Seviyenize uygun hikâyeleri okuyun ve dinleyin; öğrenmek için yeni kelimelere dokunun.",
+"Một bí ẩn trong thành phố, kể qua {n} tập truyện tranh từ A1 đến B1.":"Şehirde geçen bir gizem: A1'den B1'e {n} bölümlük çizgi roman.",
+"Đọc tiếp tập {n}":"{n}. bölüme devam et",
+"Tập {n}":"{n}. bölüm",
+"Chọn tập":"Bölüm seç",
+"Khung trước":"Önceki kare",
+"Khung tiếp":"Sonraki kare",
+"Khung {n}/{m}":"Kare {n}/{m}",
+"Đến lượt bạn nói":"Konuşma sırası sizde",
+"Truyện tranh":"Çizgi roman",
+"{n} tập":"{n} bölüm",
+"Tập tiếp theo":"Sonraki bölüm",
 });
 })(typeof self !== 'undefined' ? self : this);

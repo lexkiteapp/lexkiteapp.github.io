@@ -25,5 +25,16 @@
 "Đã trong sổ":"Sudah ada di buku",
 "Đã đọc hết":"Selesai",
 "Đọc và nghe truyện theo cấp độ; chạm từ mới để học.":"Baca dan dengarkan cerita sesuai level Anda; ketuk kata baru untuk mempelajarinya.",
+"Một bí ẩn trong thành phố, kể qua {n} tập truyện tranh từ A1 đến B1.":"Misteri di sebuah kota dalam {n} episode komik, dari A1 sampai B1.",
+"Đọc tiếp tập {n}":"Lanjutkan episode {n}",
+"Tập {n}":"Episode {n}",
+"Chọn tập":"Pilih episode",
+"Khung trước":"Panel sebelumnya",
+"Khung tiếp":"Panel berikutnya",
+"Khung {n}/{m}":"Panel {n}/{m}",
+"Đến lượt bạn nói":"Giliran Anda berbicara",
+"Truyện tranh":"Komik",
+"{n} tập":"{n} episode",
+"Tập tiếp theo":"Episode berikutnya",
 });
 })(typeof self !== 'undefined' ? self : this);

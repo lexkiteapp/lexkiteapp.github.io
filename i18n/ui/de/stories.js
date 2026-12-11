@@ -25,5 +25,16 @@
 "Đã trong sổ":"Bereits im Kartenset",
 "Đã đọc hết":"Abgeschlossen",
 "Đọc và nghe truyện theo cấp độ; chạm từ mới để học.":"Lesen und hören Sie Geschichten auf Ihrem Niveau; tippen Sie neue Wörter an, um sie zu lernen.",
+"Một bí ẩn trong thành phố, kể qua {n} tập truyện tranh từ A1 đến B1.":"Ein Rätsel in der Stadt, erzählt in {n} Comic-Folgen von A1 bis B1.",
+"Đọc tiếp tập {n}":"Folge {n} weiterlesen",
+"Tập {n}":"Folge {n}",
+"Chọn tập":"Folge auswählen",
+"Khung trước":"Vorheriges Bild",
+"Khung tiếp":"Nächstes Bild",
+"Khung {n}/{m}":"Bild {n}/{m}",
+"Đến lượt bạn nói":"Jetzt sind Sie dran",
+"Truyện tranh":"Comic",
+"{n} tập":"{n} Folgen",
+"Tập tiếp theo":"Nächste Folge",
 });
 })(typeof self !== 'undefined' ? self : this);

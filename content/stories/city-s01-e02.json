@@ -1,0 +1,558 @@
+{
+ "id": "city-s01-e02",
+ "kind": "comic",
+ "series": "city-s01",
+ "no": 2,
+ "level": "A1",
+ "title": "The Blue Cup",
+ "summary": "The map leads Emma and James to a cafe with a blue cup on the wall.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S01 - The Last Envelope"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 1 cover art",
+  "img": "cover-b401a6c9",
+  "h": 623
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Maya": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Blue Tile",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Victor is here, but where is his coffee?",
+     "img": "c1-p01-92ad26d8",
+     "h": 655
+    },
+    {
+     "who": "James",
+     "text": "Can I have a cup of tea?",
+     "img": "c1-p02-96587ce5",
+     "h": 605
+    },
+    {
+     "who": "Maya",
+     "text": "Would you like milk or sugar?",
+     "img": "c1-p03-7fe259a2",
+     "h": 675
+    },
+    {
+     "who": "James",
+     "text": "Milk, please, but no sugar.",
+     "img": "c1-p04-75a2aa77",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Your menu has a blue cup.",
+     "img": "c1-p05-aefdf4be",
+     "h": 682
+    },
+    {
+     "who": "Maya",
+     "text": "That cup is on our wall too.",
+     "img": "c1-p06-6296138c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I have some water?",
+     "img": "c1-p07-77888c83",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Here is your water.",
+     "img": "c1-p08-33843697",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "My tea needs more milk.",
+     "img": "c1-p09-c4cc54a0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look at the map, not the menu.",
+     "img": "c1-p10-72e382a0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The cup on the map is blue.",
+     "img": "c1-p11-6fb74f2e",
+     "h": 704
+    },
+    {
+     "who": "Maya",
+     "text": "Wait, I know that map!",
+     "img": "c1-p12-14f94f31",
+     "h": 664
+    }
+   ],
+   "words": [
+    "coffee",
+    "cup",
+    "tea",
+    "milk",
+    "sugar",
+    "menu",
+    "water",
+    "wait"
+   ],
+   "quiz": [
+    {
+     "q": "What does James order?",
+     "options": [
+      "Coffee",
+      "Juice",
+      "Tea"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Can I have a cup of tea?\""
+    },
+    {
+     "q": "What color is the cup on the map?",
+     "options": [
+      "Blue",
+      "Pink",
+      "Green"
+     ],
+     "answer": 0,
+     "explain": "James says, \"The cup on the map is blue.\""
+    },
+    {
+     "q": "Who knows the map?",
+     "options": [
+      "Victor",
+      "Maya",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"Wait, I know that map!\""
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "Find the blue cup tile."
+   },
+   "say": {
+    "q": "Order tea politely.",
+    "a": [
+     "Can I have a cup of tea?",
+     "A cup of tea, please."
+    ]
+   }
+  },
+  {
+   "title": "The Empty Seat",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "A woman left this coffee cup here.",
+     "img": "c2-p01-b08b3f37",
+     "h": 611
+    },
+    {
+     "who": "Emma",
+     "text": "Do you know her name?",
+     "img": "c2-p02-b63cd615",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "No, but she has a bus ticket.",
+     "img": "c2-p03-dafc2ed2",
+     "h": 644
+    },
+    {
+     "who": "James",
+     "text": "Is that her ticket?",
+     "img": "c2-p04-7cae2440",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, she always takes the bus.",
+     "img": "c2-p05-57210b54",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Where is the bus stop?",
+     "img": "c2-p06-d594a586",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The stop is across the street.",
+     "img": "c2-p07-fd8a0c66",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can we wait here?",
+     "img": "c2-p08-9885a253",
+     "h": 656
+    },
+    {
+     "who": "Maya",
+     "text": "Of course, take a seat.",
+     "img": "c2-p09-1fa181cc",
+     "h": 664
+    },
+    {
+     "who": "Emma",
+     "text": "Victor's seat is empty now.",
+     "img": "c2-p10-b8227aca",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "His coffee is still hot.",
+     "img": "c2-p11-0d16ade0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why is his key here?",
+     "img": "c2-p12-6074669f",
+     "h": 655
+    }
+   ],
+   "words": [
+    "coffee",
+    "cup",
+    "bus",
+    "ticket",
+    "stop",
+    "wait",
+    "seat"
+   ],
+   "quiz": [
+    {
+     "q": "What is under the cup?",
+     "options": [
+      "A ticket",
+      "A key",
+      "A coin"
+     ],
+     "answer": 0,
+     "explain": "Maya finds the bus ticket with the woman's coffee cup."
+    },
+    {
+     "q": "Where is the bus stop?",
+     "options": [
+      "Behind the cafe",
+      "Across the street",
+      "At the station"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"The stop is across the street.\""
+    },
+    {
+     "q": "What is beside Victor's saucer?",
+     "options": [
+      "A bag",
+      "A map",
+      "A key"
+     ],
+     "answer": 2,
+     "explain": "Emma asks, \"Why is his key here?\" The key is next to Victor's cup."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the silver key."
+   },
+   "say": {
+    "q": "Ask where the bus stop is.",
+    "a": [
+     "Where is the bus stop?",
+     "Where is the stop?"
+    ]
+   }
+  },
+  {
+   "title": "A Wet Map",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "That key is for our back door.",
+     "img": "c3-p01-3d0d4ea0",
+     "h": 645
+    },
+    {
+     "who": "Emma",
+     "text": "Is Victor at the bus stop?",
+     "img": "c3-p02-63f6997b",
+     "h": 675
+    },
+    {
+     "who": "Maya",
+     "text": "No, he helps me here.",
+     "img": "c3-p03-d10395d0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I see the menu again?",
+     "img": "c3-p04-99a04170",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why is there a bus here?",
+     "img": "c3-p05-beda0a89",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "That bus is on another tile.",
+     "img": "c3-p06-3ce1d131",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Wait, the tile fits the map!",
+     "img": "c3-p07-6d965766",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "My water is on the map!",
+     "img": "c3-p08-e2b03591",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Here is a cloth.",
+     "img": "c3-p09-c1280538",
+     "h": 629
+    },
+    {
+     "who": "James",
+     "text": "Your tea is safe, at least.",
+     "img": "c3-p10-d17f2c69",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "My coffee can wait.",
+     "img": "c3-p11-be401e07",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The ticket has the same picture!",
+     "img": "c3-p12-6525c782",
+     "h": 810
+    }
+   ],
+   "words": [
+    "bus",
+    "stop",
+    "menu",
+    "wait",
+    "water",
+    "tea",
+    "coffee",
+    "ticket",
+    "tile",
+    "cloth"
+   ],
+   "quiz": [
+    {
+     "q": "What does the silver key open?",
+     "options": [
+      "A box",
+      "The back door",
+      "A car"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"That key is for our back door.\""
+    },
+    {
+     "q": "What spills near the map?",
+     "options": [
+      "Milk",
+      "Coffee",
+      "Water"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"My water is on the map!\""
+    },
+    {
+     "q": "What picture matches the tile?",
+     "options": [
+      "A bus",
+      "A flower",
+      "A cup"
+     ],
+     "answer": 0,
+     "explain": "The bus tile and the ticket have the same picture: a bus."
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "Find the bus tile beside the map."
+   },
+   "say": {
+    "q": "Ask to see the menu again.",
+    "a": [
+     "Can I see the menu again?",
+     "May I see the menu again?"
+    ]
+   }
+  },
+  {
+   "title": "Just in Time",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Can we take this ticket?",
+     "img": "c4-p01-22022d98",
+     "h": 675
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, but leave the cup here.",
+     "img": "c4-p02-651a27e3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "How much is the tea?",
+     "img": "c4-p03-db5b4b55",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The tea is on me.",
+     "img": "c4-p04-00a72f2a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "And my coffee?",
+     "img": "c4-p05-6d6406ca",
+     "h": 693
+    },
+    {
+     "who": "Maya",
+     "text": "Just take some water for later.",
+     "img": "c4-p06-709762fb",
+     "h": 655
+    },
+    {
+     "who": "James",
+     "text": "I still have your sugar.",
+     "img": "c4-p07-3677d850",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Keep the sugar for your next visit.",
+     "img": "c4-p08-c13bea45",
+     "h": 648
+    },
+    {
+     "who": "Emma",
+     "text": "Is there a seat on that bus?",
+     "img": "c4-p09-31a9c1f5",
+     "h": 634
+    },
+    {
+     "who": "James",
+     "text": "The bus stop is right there.",
+     "img": "c4-p10-0d0b227d",
+     "h": 659
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, I need my bag!",
+     "img": "c4-p11-739fc6df",
+     "h": 665
+    },
+    {
+     "who": "James",
+     "text": "The bus leaves now!",
+     "img": "c4-p12-ed28f38b",
+     "h": 810
+    }
+   ],
+   "words": [
+    "ticket",
+    "cup",
+    "tea",
+    "coffee",
+    "water",
+    "sugar",
+    "bus",
+    "seat",
+    "stop",
+    "wait"
+   ],
+   "quiz": [
+    {
+     "q": "Who pays for the tea?",
+     "options": [
+      "Emma",
+      "Victor",
+      "Maya"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"The tea is on me.\""
+    },
+    {
+     "q": "What does Emma almost forget?",
+     "options": [
+      "Her bag",
+      "Her cup",
+      "Her key"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Wait, I need my bag!\""
+    },
+    {
+     "q": "What is leaving?",
+     "options": [
+      "A train",
+      "A bus",
+      "A taxi"
+     ],
+     "answer": 1,
+     "explain": "James says, \"The bus leaves now!\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "Find the bus outside the window."
+   },
+   "say": {
+    "q": "Ask the price of tea.",
+    "a": [
+     "How much is the tea?",
+     "How much does the tea cost?"
+    ]
+   }
+  }
+ ]
+}

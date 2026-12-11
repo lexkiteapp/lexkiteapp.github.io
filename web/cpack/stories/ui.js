@@ -3,7 +3,10 @@
 (function (g) {
   const { $, $$, esc } = UI, S = g.Stories, App = g.App, { state, routes } = App, view = App.view;
   const LIB = () => g.STORIES_LIB || [];
-  const byId = id => LIB().find(x => x.id === id);
+  const byId = id => LIB().find(x => x.id === id) || (g.STORIES_CITY || []).find(x => x.id === id);
+  // 🏙️ LexKite City (truyện tranh, gói lười 'city'): mặc định TẮT. /api/config: city='1' bật cho mọi người · city_pct = % thiết bị · city_kill='1' tắt khẩn (thắng mọi cờ). ?city=1|0 ghim máy này để thử (docs/specs/lexkite-city.md)
+  const cityOn = () => { try { const v = (JSON.parse(localStorage.getItem('lk.cfg') || '{}') || {}).v || {}; if (String(v.city_kill) === '1' || v.city_kill === true) return false; const m = /[?&]city=([01])\b/.exec(location.href); if (m) localStorage.setItem('lk.city', m[1]); const o = localStorage.getItem('lk.city'); if (o) return o === '1'; if (v.city === '0') return false; if (v.city === '1' || v.city === true) return true; const p = +v.city_pct || 0; if (!(p > 0)) return false; let b = localStorage.getItem('lk.cityb'); if (b == null || isNaN(+b)) { b = String(Math.floor(Math.random() * 100)); localStorage.setItem('lk.cityb', b); } return +b < p; } catch (e) { return false; } };
+  const homeOf = x => (x.kind === 'comic' ? '#/stories/city' : '#/stories');
   const LS = { get: (k, d) => { try { const v = localStorage.getItem('lk.st.' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set: (k, v) => { try { localStorage.setItem('lk.st.' + k, JSON.stringify(v)); } catch (e) { /* đầy / riêng tư */ } } };
   const today = () => new Date().toLocaleDateString('sv');
   const mine = () => ({ ...S.empty(), ...((state.game || {}).story || {}) });
@@ -32,6 +35,7 @@
 
   // ================= Thư viện =================
   routes.stories = arg => {
+    if (/^city(?:$|[/-])/.test(arg || '')) { stopAll(); if (!cityOn()) { location.replace(location.pathname + location.search + '#/stories'); return; } const h = location.hash; view.innerHTML = `<p class="muted">${UI.icon('hourglass')} ${t('Đang tải…')}</p>`; return App.need('city').then(() => { if (location.hash === h) g.StoriesComic.open(arg); }, () => { if (location.hash === h) view.innerHTML = `<p class="muted">${t('Không tải được bài. Kiểm tra mạng rồi thử lại.')}</p>`; }); }
     if (arg) return reader(arg);
     stopAll();
     const lv = myLevel(), st = mine(), gl = goalNow();
@@ -43,6 +47,7 @@
       <div class="card st-goal"><div class="row between"><b>${t('Hôm nay')}</b><span class="tiny muted" dir="ltr">${gl.min} / ${gl.target} ${t('phút')}</span></div>${bar(gl.pct, t('Hôm nay'))}</div>
       <div class="st-lvs" role="radiogroup" aria-label="${t('Trình độ')}">${S.LEVELS.map(l => `<button type="button" role="radio" class="chip st-lvb" data-lv="${l}" aria-checked="${l === lv}">${l}</button>`).join('')}</div>
       ${cont ? `<a class="card st-cont" href="#/stories/${cont.id}/${nextCh(cont)}">${cover(cont)}<div class="st-info"><span class="tiny muted">${t('Tiếp tục')}</span><b>${esc(cont.title)}</b><span class="tiny muted">${t('Chương {n}/{m}', { n: nextCh(cont) + 1, m: cont.chapters.length })}</span>${bar(Math.round(doneCount(cont) / cont.chapters.length * 100))}</div></a>` : ''}
+      ${cityOn() ? `<a class="card st-card cm-entry" href="#/stories/city"><div class="st-cover" aria-hidden="true">${UI.icon('map')}</div><div class="st-info"><b lang="en" dir="ltr">LexKite City</b><span class="st-meta"><span class="chip">A1–B1</span><span class="chip">${t('Truyện tranh')}</span><span class="tiny muted">${t('{n} tập', { n: 12 })}</span></span></div></a>` : ''}
       <div class="st-list" id="stList">${list.length ? list.map(card).join('') : `<p class="muted">${t('Chưa có nội dung cho cấp này.')}</p>`}</div>
     </div>`;
     $$('.st-lvb').forEach(b => { b.onclick = () => { LS.set('lv', b.dataset.lv); routes.stories(); }; });
@@ -56,7 +61,7 @@
   function reader(arg) {
     stopAll();
     const [id, c0] = String(arg || '').split('/'), x = byId(id), ci = Math.max(0, parseInt(c0 || '0', 10) || 0);
-    if (!x || !x.chapters[ci]) { location.replace('#/stories'); return; }
+    if (!x || !x.chapters[ci]) { location.replace(location.pathname + location.search + '#/stories'); return; }
     const ch = x.chapters[ci], sents = S.sentencesOf(ch), pod = x.kind === 'podcast', t0 = Date.now();
     const st0 = mine(), inDeck = w => App.inDeck(w), wset = new Set((ch.words || []).map(S.base));
     const isNew = tk => tk.w && tk.l.some(l => wset.has(l)) && !st0.known[tk.w] && !tk.l.some(l => st0.known[l]);
@@ -157,17 +162,18 @@
     q();
   }
   async function summary(x, ci, r, t0) {
+    const home = homeOf(x), next = x.kind === 'comic' && ci + 1 >= x.chapters.length ? (g.STORIES_CITY || []).find(y => y.no === x.no + 1) : null;
     const first = !mine().done[x.id + '#' + ci], pod = x.kind === 'podcast';
     await save(s => S.chapterDone(s, x.id, ci, r.score + '/' + r.n));
     if (first) await App.reward({ [pod ? 'listens' : 'readings']: 1, quizzes: 1, perfect: r.score === r.n ? 1 : 0, xp: Game.xpFor('set', { right: r.score, total: r.n }) });
     rememberNext();
     const gl = goalNow(), cn = S.counter(mine(), t0), nxt = ci + 1 < x.chapters.length;
-    view.innerHTML = `<div class="st-reader" id="stSum"><div class="st-top"><a class="icon-btn" href="#/stories" aria-label="${t('Thư viện truyện')}">${UI.icon('x')}</a><div class="st-ttl"><b>${t('Hoàn thành chương')}</b><span class="tiny muted">${esc(x.title)} · ${esc(chTitle(x, ci))}</span></div></div>
+    view.innerHTML = `<div class="st-reader" id="stSum"><div class="st-top"><a class="icon-btn" href="${home}" aria-label="${t('Thư viện truyện')}">${UI.icon('x')}</a><div class="st-ttl"><b>${t('Hoàn thành chương')}</b><span class="tiny muted">${esc(x.title)} · ${esc(chTitle(x, ci))}</span></div></div>
       <div class="card st-res"><div class="st-score" dir="ltr">${r.score}/${r.n}</div><p>${r.score === r.n ? t('Tuyệt vời! Bạn hiểu toàn bộ chương.') : t('Làm tốt lắm! Đọc lại chương để nắm chắc hơn.')}</p></div>
       <div class="card"><div class="row between"><b>${t('Hôm nay')}</b><span class="tiny muted" dir="ltr">${gl.min} / ${gl.target} ${t('phút')}</span></div>${bar(gl.pct, t('Hôm nay'))}</div>
       <div class="card st-new-n"><b>${t('+{n} từ mới', { n: cn.learned })}</b><span class="tiny muted">${t('{n} từ đã đánh dấu biết', { n: cn.known })}</span></div>
-      <div class="st-sum-acts">${cn.learned ? `<a class="btn" href="#/practice/learn?src=deck">${t('Ôn {n} từ vừa học', { n: cn.learned })}</a>` : ''}${nxt ? `<a class="btn primary" href="#/stories/${x.id}/${ci + 1}">${t('Chương tiếp')}</a>` : `<a class="btn primary" href="#/stories">${t('Về thư viện')}</a>`}</div></div>`;
+      <div class="st-sum-acts">${cn.learned ? `<a class="btn" href="#/practice/learn?src=deck">${t('Ôn {n} từ vừa học', { n: cn.learned })}</a>` : ''}${nxt ? `<a class="btn primary" href="#/stories/${x.id}/${ci + 1}">${t('Chương tiếp')}</a>` : next ? `<a class="btn primary" href="#/stories/${next.id}/0">${t('Tập tiếp theo')}</a>` : `<a class="btn primary" href="${home}">${t('Về thư viện')}</a>`}</div></div>`;
     startClock();
   }
-  g.StoriesUI = { byId, minsOf };
+  g.StoriesUI = { byId, minsOf, cityOn, kit: { byId, LS, mine, bar, accent, doneCount, nextCh, openCard, quiz, startClock, stopAll, setPlayer: p => { P = p; } } }; // kit: phần dùng chung cho stories/comic.js
 })(self);

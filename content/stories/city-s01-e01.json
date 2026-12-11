@@ -1,0 +1,562 @@
+{
+ "id": "city-s01-e01",
+ "kind": "comic",
+ "series": "city-s01",
+ "no": 1,
+ "level": "A1",
+ "title": "The Wrong Door",
+ "summary": "Emma finds an old envelope under her door with a map and a key inside.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S01 - The Last Envelope"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 1 cover art",
+  "img": "cover-72289754",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Wrong Door",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "An old envelope is under my door.",
+     "img": "c1-p01-08284f17",
+     "h": 595
+    },
+    {
+     "who": "Emma",
+     "text": "Look, there is no name!",
+     "img": "c1-p02-ad305542",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this my room?",
+     "img": "c1-p03-edf1f34a",
+     "h": 621
+    },
+    {
+     "who": "James",
+     "text": "Your room is next to mine.",
+     "img": "c1-p04-3f219d19",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I open the envelope?",
+     "img": "c1-p05-921c0712",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The envelope is already open.",
+     "img": "c1-p06-c0733eee",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look at this old map.",
+     "img": "c1-p07-a82f3c46",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "And a small key!",
+     "img": "c1-p08-ddb7a432",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The key is under the map.",
+     "img": "c1-p09-cabfa3ca",
+     "h": 633
+    },
+    {
+     "who": "James",
+     "text": "Put them on the table.",
+     "img": "c1-p10-4159fd19",
+     "h": 704
+    },
+    {
+     "who": "Emma",
+     "text": "This map has a blue cup.",
+     "img": "c1-p11-0baf3d59",
+     "h": 621
+    },
+    {
+     "who": "James",
+     "text": "Someone is at the door.",
+     "img": "c1-p12-d5640683",
+     "h": 720
+    }
+   ],
+   "words": [
+    "envelope",
+    "door",
+    "old",
+    "under",
+    "name",
+    "look",
+    "room",
+    "open",
+    "map",
+    "key",
+    "table"
+   ],
+   "quiz": [
+    {
+     "q": "What is under the door?",
+     "options": [
+      "A shoe",
+      "An envelope",
+      "A cup"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"An old envelope is under my door.\""
+    },
+    {
+     "q": "What is inside?",
+     "options": [
+      "A ticket",
+      "A book",
+      "A map and key"
+     ],
+     "answer": 2,
+     "explain": "Emma finds a map and a small key in the envelope."
+    },
+    {
+     "q": "What color is the cup on the map?",
+     "options": [
+      "Blue",
+      "Cream",
+      "Pink"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"This map has a blue cup.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "Find the blue cup on the map."
+   },
+   "say": {
+    "q": "Ask about the key.",
+    "a": [
+     "Is this your key?",
+     "Is this key yours?"
+    ]
+   }
+  },
+  {
+   "title": "The Visitor",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "Is there an old envelope here?",
+     "img": "c2-p01-3a690334",
+     "h": 636
+    },
+    {
+     "who": "Emma",
+     "text": "What is your name?",
+     "img": "c2-p02-2e21bb9e",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "My name is Victor.",
+     "img": "c2-p03-dbd210f9",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is this your key?",
+     "img": "c2-p04-b5193a52",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "That key opens a small box.",
+     "img": "c2-p05-9644b460",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Where is the box?",
+     "img": "c2-p06-cf64e653",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "The box is not here.",
+     "img": "c2-p07-61d97a0f",
+     "h": 606
+    },
+    {
+     "who": "James",
+     "text": "Please come into the room.",
+     "img": "c2-p08-7b558354",
+     "h": 704
+    },
+    {
+     "who": "Victor",
+     "text": "Look under the blue cup.",
+     "img": "c2-p09-74673d83",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "There is a tiny bus.",
+     "img": "c2-p10-38b4b909",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "I must go now.",
+     "img": "c2-p11-92cd5e3a",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Why does he know the map?",
+     "img": "c2-p12-5fbed87a",
+     "h": 810
+    }
+   ],
+   "words": [
+    "envelope",
+    "old",
+    "name",
+    "key",
+    "box",
+    "room",
+    "look",
+    "under",
+    "map",
+    "tiny"
+   ],
+   "quiz": [
+    {
+     "q": "What is the visitor's name?",
+     "options": [
+      "James",
+      "Leo",
+      "Victor"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"My name is Victor.\""
+    },
+    {
+     "q": "What does the key open?",
+     "options": [
+      "A box",
+      "A window",
+      "A bag"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"That key opens a small box.\""
+    },
+    {
+     "q": "What is under the cup drawing?",
+     "options": [
+      "A shoe",
+      "A bus",
+      "A flower"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"There is a tiny bus.\""
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "Find the tiny bus."
+   },
+   "say": {
+    "q": "Ask where the box is.",
+    "a": [
+     "Where is the box?",
+     "Where is that box?"
+    ]
+   }
+  },
+  {
+   "title": "The Blue Cup",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Let us look at the map.",
+     "img": "c3-p01-906c2687",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The cup is next to a door.",
+     "img": "c3-p02-f49a3a53",
+     "h": 664
+    },
+    {
+     "who": "Emma",
+     "text": "My cup is on the table.",
+     "img": "c3-p03-2dc28b01",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Your cup is not blue.",
+     "img": "c3-p04-ebfc2720",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "This old box is blue.",
+     "img": "c3-p05-35f4f6fb",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you open that box?",
+     "img": "c3-p06-9447e8dc",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "My shoes are in it.",
+     "img": "c3-p07-e35b562d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "A very good home for shoes.",
+     "img": "c3-p08-00cb0b23",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, look under the key.",
+     "img": "c3-p09-4229fcb7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is a little flower.",
+     "img": "c3-p10-c80c6177",
+     "h": 675
+    },
+    {
+     "who": "Emma",
+     "text": "I know that flower.",
+     "img": "c3-p11-7ca023c3",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is it outside your window?",
+     "img": "c3-p12-476e0367",
+     "h": 810
+    }
+   ],
+   "words": [
+    "map",
+    "look",
+    "door",
+    "table",
+    "box",
+    "old",
+    "open",
+    "key",
+    "under"
+   ],
+   "quiz": [
+    {
+     "q": "What is in the blue box?",
+     "options": [
+      "Shoes",
+      "Books",
+      "Cups"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"My shoes are in it.\""
+    },
+    {
+     "q": "What color is Emma's cup?",
+     "options": [
+      "Blue",
+      "Cream",
+      "Pink"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Your cup is not blue.\""
+    },
+    {
+     "q": "What is under the key?",
+     "options": [
+      "A bus",
+      "A door",
+      "A flower"
+     ],
+     "answer": 2,
+     "explain": "The flower picture is next to the key on the table."
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "Find the tiny flower."
+   },
+   "say": {
+    "q": "Ask someone to open the box.",
+    "a": [
+     "Can you open the box?",
+     "Please open the box."
+    ]
+   }
+  },
+  {
+   "title": "Across the Street",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Look at the flower by the door.",
+     "img": "c4-p01-0c095d33",
+     "h": 685
+    },
+    {
+     "who": "James",
+     "text": "There is a blue cup there!",
+     "img": "c4-p02-d9bffdbe",
+     "h": 649
+    },
+    {
+     "who": "Emma",
+     "text": "Let us take the envelope.",
+     "img": "c4-p03-e81b13cc",
+     "h": 664
+    },
+    {
+     "who": "James",
+     "text": "Is the map in your bag?",
+     "img": "c4-p04-2f2d05cf",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you for your help.",
+     "img": "c4-p05-fcc5b39b",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We can find the right name.",
+     "img": "c4-p06-a7dad8f5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is the cafe open?",
+     "img": "c4-p07-bda7565f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Yes, look at the open door.",
+     "img": "c4-p08-92cca755",
+     "h": 647
+    },
+    {
+     "who": "Emma",
+     "text": "My old table feels like home.",
+     "img": "c4-p09-7d5897bf",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Ready to go?",
+     "img": "c4-p10-53fbcb3b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, I have the key.",
+     "img": "c4-p11-be3c3c0f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, Victor is at the cafe!",
+     "img": "c4-p12-82c4c1b6",
+     "h": 720
+    }
+   ],
+   "words": [
+    "door",
+    "look",
+    "envelope",
+    "map",
+    "name",
+    "open",
+    "old",
+    "table",
+    "key"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the blue cup ornament?",
+     "options": [
+      "At the bank",
+      "At the cafe",
+      "In a box"
+     ],
+     "answer": 1,
+     "explain": "James says, \"There is a blue cup there!\""
+    },
+    {
+     "q": "Where does Emma put the envelope?",
+     "options": [
+      "Under the table",
+      "On the sofa",
+      "In her bag"
+     ],
+     "answer": 2,
+     "explain": "Emma takes the envelope with her in her bag."
+    },
+    {
+     "q": "Who is at the cafe?",
+     "options": [
+      "Victor",
+      "Nora",
+      "Leo"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Wait, Victor is at the cafe!\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find Victor across the street."
+   },
+   "say": {
+    "q": "Ask if the cafe is open.",
+    "a": [
+     "Is the cafe open?",
+     "Is the cafe open now?"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,561 @@
+{
+ "id": "city-s01-e12",
+ "kind": "comic",
+ "series": "city-s01",
+ "no": 12,
+ "level": "B1",
+ "title": "Before Goodbye",
+ "summary": "Two sisters meet again at the airport before one of them has to leave.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S01 - The Last Envelope"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 1 cover art",
+  "img": "cover-dab6b2c4",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Nora": "ama",
+  "Agent": "carlos",
+  "Iris": "ama"
+ },
+ "chapters": [
+  {
+   "title": "Two Yellow Clocks",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The terminal has two identical yellow clocks.",
+     "img": "c1-p01-3bbb86f1",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Our arrival was earlier than I expected.",
+     "img": "c1-p02-8f66f9f7",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I hope her flight hasn't started boarding.",
+     "img": "c1-p03-c1cbfd17",
+     "h": 712
+    },
+    {
+     "who": "Emma",
+     "text": "Which gate is closest to this clock?",
+     "img": "c1-p04-7e74ec0f",
+     "h": 720
+    },
+    {
+     "who": "Agent",
+     "text": "That gate is beyond security.",
+     "img": "c1-p05-fd9a2547",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can we reach the other clock without a passport?",
+     "img": "c1-p06-5c73da0f",
+     "h": 556
+    },
+    {
+     "who": "Agent",
+     "text": "Yes, it's beside the departure hall entrance.",
+     "img": "c1-p07-ba9dfd71",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "My suitcase would never fit through that tiny gap.",
+     "img": "c1-p08-41f11b59",
+     "h": 674
+    },
+    {
+     "who": "Emma",
+     "text": "The destination isn't on our map, but this flower is.",
+     "img": "c1-p09-a3e7fb94",
+     "h": 584
+    },
+    {
+     "who": "James",
+     "text": "That terminal clock has a plain metal base.",
+     "img": "c1-p10-fd34d844",
+     "h": 702
+    },
+    {
+     "who": "Nora",
+     "text": "Our reunion must be near the other clock.",
+     "img": "c1-p11-7b028872",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look, there's a flower beneath its face!",
+     "img": "c1-p12-00c917b7",
+     "h": 627
+    }
+   ],
+   "words": [
+    "terminal",
+    "arrival",
+    "flight",
+    "gate",
+    "security",
+    "passport",
+    "departure",
+    "suitcase",
+    "destination",
+    "reunion",
+    "beneath",
+    "board"
+   ],
+   "quiz": [
+    {
+     "q": "What is identical?",
+     "options": [
+      "Two yellow clocks",
+      "Two trains",
+      "Two bags"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"The terminal has two identical yellow clocks.\""
+    },
+    {
+     "q": "Where is the first gate?",
+     "options": [
+      "Outside",
+      "Beyond security",
+      "At the hotel"
+     ],
+     "answer": 1,
+     "explain": "Agent says, \"That gate is beyond security.\""
+    },
+    {
+     "q": "What distinguishes the correct clock?",
+     "options": [
+      "A ribbon",
+      "A key",
+      "A flower"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Look, there's a flower beneath its face!\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the flower beneath the clock."
+   },
+   "say": {
+    "q": "Ask how to reach the other clock.",
+    "a": [
+     "How can we reach the other clock?",
+     "Could you tell us how to get to the other clock?"
+    ]
+   }
+  },
+  {
+   "title": "At Last",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "That suitcase looks exactly like Iris's old one.",
+     "img": "c2-p01-a07e7f41",
+     "h": 593
+    },
+    {
+     "who": "James",
+     "text": "Perhaps our arrival has surprised her too.",
+     "img": "c2-p02-392ce88a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The departure area is getting crowded.",
+     "img": "c2-p03-b497301d",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "I had hoped our reunion would be less dramatic.",
+     "img": "c2-p04-d8f13e20",
+     "h": 629
+    },
+    {
+     "who": "Iris",
+     "text": "Nora, did you bring your passport for this adventure?",
+     "img": "c2-p05-ec89a546",
+     "h": 685
+    },
+    {
+     "who": "Nora",
+     "text": "I only brought my key and a very tired pair of feet.",
+     "img": "c2-p06-ebad4f7d",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "My flight can wait a few more minutes before boarding begins.",
+     "img": "c2-p07-8ded92d5",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Is your destination still the coast?",
+     "img": "c2-p08-52c43df0",
+     "h": 623
+    },
+    {
+     "who": "Iris",
+     "text": "Yes, but this farewell won't last another ten years.",
+     "img": "c2-p09-3e42a04f",
+     "h": 770
+    },
+    {
+     "who": "Emma",
+     "text": "We finally made it through the terminal.",
+     "img": "c2-p10-b9827db3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "At least security didn't have to inspect my imaginary elephant.",
+     "img": "c2-p11-9c86d6b2",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Before I go, there's something inside my suitcase.",
+     "img": "c2-p12-e373a45f",
+     "h": 720
+    }
+   ],
+   "words": [
+    "suitcase",
+    "arrival",
+    "departure",
+    "reunion",
+    "passport",
+    "flight",
+    "destination",
+    "farewell",
+    "terminal",
+    "security",
+    "inspect",
+    "board"
+   ],
+   "quiz": [
+    {
+     "q": "Whose suitcase does Nora recognize?",
+     "options": [
+      "Emma's",
+      "Iris's",
+      "James's"
+     ],
+     "answer": 1,
+     "explain": "Nora says, \"That suitcase looks exactly like Iris's old one.\""
+    },
+    {
+     "q": "Where is Iris going?",
+     "options": [
+      "The bank",
+      "The library",
+      "The coast"
+     ],
+     "answer": 2,
+     "explain": "Iris says, \"Yes, but this farewell won't last another ten years.\""
+    },
+    {
+     "q": "What does Iris open?",
+     "options": [
+      "Her suitcase",
+      "A book",
+      "A door"
+     ],
+     "answer": 0,
+     "explain": "Iris says, \"Before I go, there's something inside my suitcase.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the open suitcase."
+   },
+   "say": {
+    "q": "Tell someone you hoped to meet them.",
+    "a": [
+     "I had hoped to meet you.",
+     "I was hoping to see you."
+    ]
+   }
+  },
+  {
+   "title": "The Little Box",
+   "sentences": [
+    {
+     "who": "Iris",
+     "text": "I carried this box through every airport security check.",
+     "img": "c3-p01-087fdab1",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "The brass key belongs to this lock!",
+     "img": "c3-p02-bd5e09de",
+     "h": 631
+    },
+    {
+     "who": "Iris",
+     "text": "I planned our reunion around places we both remembered.",
+     "img": "c3-p03-a750c76a",
+     "h": 620
+    },
+    {
+     "who": "Nora",
+     "text": "The bank key was mine, but this one was yours.",
+     "img": "c3-p04-d2351571",
+     "h": 609
+    },
+    {
+     "who": "Iris",
+     "text": "Victor was supposed to deliver your envelope.",
+     "img": "c3-p05-0f991699",
+     "h": 626
+    },
+    {
+     "who": "Nora",
+     "text": "If he had found my door, we wouldn't have met Emma.",
+     "img": "c3-p06-a38e7be9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I'm glad that your map led us here.",
+     "img": "c3-p07-277ef27d",
+     "h": 720
+    },
+    {
+     "who": "Iris",
+     "text": "This photograph was always meant for both of us.",
+     "img": "c3-p08-801cf48b",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "We can keep one each until your next arrival.",
+     "img": "c3-p09-cf1bdefe",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "My passport is ready, but my heart isn't.",
+     "img": "c3-p10-47260bed",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "A farewell feels different when you know you'll meet again.",
+     "img": "c3-p11-8585e1f4",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Oh, boarding begins in five minutes!",
+     "img": "c3-p12-e732bfcc",
+     "h": 621
+    }
+   ],
+   "words": [
+    "security",
+    "reunion",
+    "arrival",
+    "passport",
+    "farewell",
+    "board"
+   ],
+   "quiz": [
+    {
+     "q": "What opens the wooden box?",
+     "options": [
+      "The bank key",
+      "A card",
+      "A brass key"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"The brass key belongs to this lock!\""
+    },
+    {
+     "q": "Who delivered the envelope incorrectly?",
+     "options": [
+      "Victor",
+      "James",
+      "Iris"
+     ],
+     "answer": 0,
+     "explain": "Iris says, \"Victor was supposed to deliver your envelope.\""
+    },
+    {
+     "q": "What is inside the box?",
+     "options": [
+      "Money",
+      "A childhood photograph",
+      "Tickets"
+     ],
+     "answer": 1,
+     "explain": "Iris says, \"This photograph was always meant for both of us.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "Find the photograph inside the box."
+   },
+   "say": {
+    "q": "Say you are glad the map helped.",
+    "a": [
+     "I am glad that the map helped.",
+     "I'm glad the map led us here."
+    ]
+   }
+  },
+  {
+   "title": "Before Goodbye",
+   "sentences": [
+    {
+     "who": "Iris",
+     "text": "I'd better head towards the gate now.",
+     "img": "c4-p01-34f4cbb2",
+     "h": 619
+    },
+    {
+     "who": "Nora",
+     "text": "Send me a message when you reach your destination.",
+     "img": "c4-p02-a356a24a",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "I'll call you after my flight lands.",
+     "img": "c4-p03-2078433f",
+     "h": 697
+    },
+    {
+     "who": "Nora",
+     "text": "Have a safe journey, and don't forget our photograph.",
+     "img": "c4-p04-26e1025e",
+     "h": 616
+    },
+    {
+     "who": "Iris",
+     "text": "This is a farewell, not the end of our story.",
+     "img": "c4-p05-718c59ab",
+     "h": 635
+    },
+    {
+     "who": "Emma",
+     "text": "Shall we watch her walk towards security?",
+     "img": "c4-p06-b9e9e474",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Her departure gives us time for a proper cup of tea.",
+     "img": "c4-p07-1d2abb11",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "I have something for you before we leave.",
+     "img": "c4-p08-9cb0b65d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please tell me it isn't another mysterious envelope.",
+     "img": "c4-p09-d826f490",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "It's an invitation to dinner, with no clues this time.",
+     "img": "c4-p10-13afd904",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "After that train transfer, I think we've earned dinner.",
+     "img": "c4-p11-01743474",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I came here alone, but now I feel at home.",
+     "img": "c4-p12-d1053e75",
+     "h": 720
+    }
+   ],
+   "words": [
+    "gate",
+    "destination",
+    "flight",
+    "farewell",
+    "security",
+    "departure"
+   ],
+   "quiz": [
+    {
+     "q": "When will Iris call?",
+     "options": [
+      "After landing",
+      "Before boarding",
+      "Next year"
+     ],
+     "answer": 0,
+     "explain": "Iris says, \"I'll call you after my flight lands.\""
+    },
+    {
+     "q": "What does Nora give Emma?",
+     "options": [
+      "A passport",
+      "A dinner invitation",
+      "A suitcase"
+     ],
+     "answer": 1,
+     "explain": "Nora says, \"It's an invitation to dinner, with no clues this time.\""
+    },
+    {
+     "q": "How does Emma feel?",
+     "options": [
+      "Lost",
+      "Angry",
+      "At home"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"I came here alone, but now I feel at home.\""
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "Find the yellow flower attached to the invitation."
+   },
+   "say": {
+    "q": "Wish someone a safe journey.",
+    "a": [
+     "Have a safe journey.",
+     "I hope you have a safe trip."
+    ]
+   }
+  }
+ ]
+}

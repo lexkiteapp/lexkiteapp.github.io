@@ -100,6 +100,9 @@ if (!EXT) for (const [nm, hash, wait] of [['verb-went', '#/verb/went', '#vbW'], 
 // Màn học → Stitch lô A2 (cpack/learn, gói learnv2): Cách dùng từ (chính · chuyên mục · trang từ), Viết thư (danh sách · luyện viết), Lộ trình, Gói học – cùng khung trước/sau
 if (!EXT) for (const [nm, hash, wait] of [['usage', '#/usage', '#usQ'], ['usage-prep', '#/usage?c=prep', '#usRows a'], ['usage-depend', '#/usage/depend', '#usW'], ['letters', '#/letters', 'a[href="#/letters/gt1"]'], ['letter-gt1', '#/letters/gt1', '#lt'], ['path', '#/path', '[data-day]'], ['tracks', '#/tracks', 'select[data-lvsel]']]) for (const [st, ux1] of [['before', '0'], ['after', '1']]) for (const vp of [VP_M, VP_D])
   CASES.push({ name: `${nm}-${st}`, hash, wait: ux1 === '1' ? '[data-lv2] ' + wait : wait, vp, ls: { 'lk.ux1': ux1 } });
+// 🏙️ Truyện tranh LexKite City (docs/specs/lexkite-city.md): lối vào, chọn tập, khung đọc, cuối chương · cờ ghim bật
+if (!EXT) for (const [nm, hash, wait] of [['city-entry', '#/stories', '.cm-entry'], ['city-eps', '#/stories/city', '.cm-ep img'], ['city-panel', '#/stories/city-s01-e02/0/2', '.cm-fig img'], ['city-end', '#/stories/city-s01-e02/0/12', '#cmQuiz']]) for (const vp of [VP_M, VP_D])
+  CASES.push({ name: nm, hash, wait, vp, ls: { 'lk.city': '1' } });
 const browser = await chromium.launch();
 fs.mkdirSync(`${OUT}/cases`, { recursive: true });
 for (const c of CASES) for (const scheme of ['light', 'dark']) {

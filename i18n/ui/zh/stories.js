@@ -25,5 +25,16 @@
 "Đã trong sổ":"已在词库中",
 "Đã đọc hết":"已读完",
 "Đọc và nghe truyện theo cấp độ; chạm từ mới để học.":"按你的水平阅读和聆听故事，点按生词即可学习。",
+"Một bí ẩn trong thành phố, kể qua {n} tập truyện tranh từ A1 đến B1.":"一个发生在城市里的谜团，用 {n} 集漫画讲述，难度从 A1 到 B1。",
+"Đọc tiếp tập {n}":"继续看第 {n} 集",
+"Tập {n}":"第 {n} 集",
+"Chọn tập":"选择剧集",
+"Khung trước":"上一格",
+"Khung tiếp":"下一格",
+"Khung {n}/{m}":"第 {n}/{m} 格",
+"Đến lượt bạn nói":"轮到你说了",
+"Truyện tranh":"漫画",
+"{n} tập":"共 {n} 集",
+"Tập tiếp theo":"下一集",
 });
 })(typeof self !== 'undefined' ? self : this);

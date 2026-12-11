@@ -1,0 +1,569 @@
+{
+ "id": "city-s01-e03",
+ "kind": "comic",
+ "series": "city-s01",
+ "no": 3,
+ "level": "A1",
+ "title": "The Wrong Bus",
+ "summary": "A wrong bus takes the friends to a basket with a pink ribbon.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S01 - The Last Envelope"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 1 cover art",
+  "img": "cover-48b72be5",
+  "h": 698
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Driver": "carlos",
+  "Leo": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "Wrong Bus",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Wait, can we get on?",
+     "img": "c1-p01-86abeae9",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The driver sees us!",
+     "img": "c1-p02-02ddf84b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this the market route?",
+     "img": "c1-p03-fc73c222",
+     "h": 810
+    },
+    {
+     "who": "Driver",
+     "text": "This route goes near the park.",
+     "img": "c1-p04-1e15e96f",
+     "h": 700
+    },
+    {
+     "who": "James",
+     "text": "The market is not far.",
+     "img": "c1-p05-c73346b4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's sit on the left.",
+     "img": "c1-p06-905279ee",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "My coffee is in my bag.",
+     "img": "c1-p07-89f83f82",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Enjoy the ride, Emma!",
+     "img": "c1-p08-8e9dcf03",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is the market on this road?",
+     "img": "c1-p09-161fa34d",
+     "h": 579
+    },
+    {
+     "who": "Leo",
+     "text": "We get off at the next stop.",
+     "img": "c1-p10-6191a266",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Was that the last stop?",
+     "img": "c1-p11-90c56e40",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Oh, this is the wrong route!",
+     "img": "c1-p12-48bdbee1",
+     "h": 601
+    }
+   ],
+   "words": [
+    "get",
+    "driver",
+    "route",
+    "near",
+    "far",
+    "left",
+    "ride",
+    "road",
+    "next",
+    "off",
+    "last"
+   ],
+   "quiz": [
+    {
+     "q": "Who sees Emma and James?",
+     "options": [
+      "The driver",
+      "Nora",
+      "Maya"
+     ],
+     "answer": 0,
+     "explain": "James says, \"The driver sees us!\""
+    },
+    {
+     "q": "Where does Emma want to sit?",
+     "options": [
+      "On the right",
+      "On the left",
+      "Outside"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Let's sit on the left.\""
+    },
+    {
+     "q": "What is wrong?",
+     "options": [
+      "The map",
+      "The coffee",
+      "The route"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"Oh, this is the wrong route!\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the two different bus pictograms."
+   },
+   "say": {
+    "q": "Ask if the bus goes to the market.",
+    "a": [
+     "Does this bus go to the market?",
+     "Is this the bus to the market?"
+    ]
+   }
+  },
+  {
+   "title": "The Basket",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Can we get off here?",
+     "img": "c2-p01-0f5cd71d",
+     "h": 720
+    },
+    {
+     "who": "Driver",
+     "text": "The next stop is near the bridge.",
+     "img": "c2-p02-9fde1065",
+     "h": 705
+    },
+    {
+     "who": "James",
+     "text": "Our ride is getting longer.",
+     "img": "c2-p03-0a9ad585",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "My last ride was worse.",
+     "img": "c2-p04-77305da9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The road turns left here.",
+     "img": "c2-p05-629d7e3a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "But the market is on the right.",
+     "img": "c2-p06-ef4ecf94",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Is that basket near the market?",
+     "img": "c2-p07-dfb6b7ad",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, but the bridge is far away.",
+     "img": "c2-p08-29967acf",
+     "h": 810
+    },
+    {
+     "who": "Driver",
+     "text": "This road is closed today.",
+     "img": "c2-p09-70cd2262",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Where does this route end?",
+     "img": "c2-p10-542b16eb",
+     "h": 810
+    },
+    {
+     "who": "Driver",
+     "text": "The last stop is the bridge.",
+     "img": "c2-p11-3be5d17e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look, that basket is on the bus!",
+     "img": "c2-p12-2a34c11f",
+     "h": 720
+    }
+   ],
+   "words": [
+    "get",
+    "off",
+    "next",
+    "near",
+    "ride",
+    "last",
+    "road",
+    "left",
+    "right",
+    "far",
+    "route",
+    "basket"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the last stop?",
+     "options": [
+      "The market",
+      "The bridge",
+      "The cafe"
+     ],
+     "answer": 1,
+     "explain": "Driver says, \"The last stop is the bridge.\""
+    },
+    {
+     "q": "Why does the bus change direction?",
+     "options": [
+      "The ticket is old",
+      "The driver is tired",
+      "The road is closed"
+     ],
+     "answer": 2,
+     "explain": "Driver says, \"This road is closed today.\""
+    },
+    {
+     "q": "What does Emma see?",
+     "options": [
+      "A basket",
+      "A cup",
+      "A suitcase"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Look, that basket is on the bus!\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the pink ribbon on the basket."
+   },
+   "say": {
+    "q": "Ask where to get off.",
+    "a": [
+     "Where do we get off?",
+     "Which stop should we get off at?"
+    ]
+   }
+  },
+  {
+   "title": "A Helpful Driver",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Is this your basket?",
+     "img": "c3-p01-02cba8d6",
+     "h": 720
+    },
+    {
+     "who": "Driver",
+     "text": "No, a woman left it here.",
+     "img": "c3-p02-8639952c",
+     "h": 620
+    },
+    {
+     "who": "Leo",
+     "text": "Can we get it for her?",
+     "img": "c3-p03-6ceae5a9",
+     "h": 620
+    },
+    {
+     "who": "Driver",
+     "text": "Yes, she works near the market.",
+     "img": "c3-p04-c7e2d515",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The ribbon is on the left.",
+     "img": "c3-p05-4a081a41",
+     "h": 704
+    },
+    {
+     "who": "Emma",
+     "text": "The map shows the right handle.",
+     "img": "c3-p06-d9fcfbb8",
+     "h": 705
+    },
+    {
+     "who": "Leo",
+     "text": "The ribbon can move.",
+     "img": "c3-p07-80ad2529",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is the market far from here?",
+     "img": "c3-p08-4fb65348",
+     "h": 810
+    },
+    {
+     "who": "Driver",
+     "text": "Get off at the next stop.",
+     "img": "c3-p09-1bc9b635",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Our driver is very kind.",
+     "img": "c3-p10-69ab0715",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "I can carry that.",
+     "img": "c3-p11-7d48546a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, there is something under it!",
+     "img": "c3-p12-625080e1",
+     "h": 674
+    }
+   ],
+   "words": [
+    "left",
+    "get",
+    "near",
+    "right",
+    "far",
+    "next",
+    "off",
+    "driver",
+    "basket",
+    "handle"
+   ],
+   "quiz": [
+    {
+     "q": "Who left the basket?",
+     "options": [
+      "Leo",
+      "James",
+      "A woman"
+     ],
+     "answer": 2,
+     "explain": "Driver says, \"No, a woman left it here.\""
+    },
+    {
+     "q": "Where does the woman work?",
+     "options": [
+      "Near the market",
+      "At the bridge",
+      "At the cafe"
+     ],
+     "answer": 0,
+     "explain": "Driver says, \"Yes, she works near the market.\""
+    },
+    {
+     "q": "What is under the basket lining?",
+     "options": [
+      "A key",
+      "A ribbon",
+      "A ticket"
+     ],
+     "answer": 1,
+     "explain": "Emma looks under the lining and finds a second ribbon."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the second ribbon loop."
+   },
+   "say": {
+    "q": "Thank the driver.",
+    "a": [
+     "Thank you for the ride.",
+     "Thanks for the ride."
+    ]
+   }
+  },
+  {
+   "title": "Two Ribbons",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "It's just another ribbon.",
+     "img": "c4-p01-194695c3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's get off together.",
+     "img": "c4-p02-5f5a08d0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The driver says turn left.",
+     "img": "c4-p03-2288b9ad",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Is this the right road?",
+     "img": "c4-p04-329296c2",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The market is not far now.",
+     "img": "c4-p05-ac57aa97",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Our next ride needs a better map.",
+     "img": "c4-p06-89128111",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "At least we have a basket.",
+     "img": "c4-p07-6e55ed20",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look, the same ribbon!",
+     "img": "c4-p08-706f281a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The last clue is on this street.",
+     "img": "c4-p09-a704647a",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Can we find the woman inside?",
+     "img": "c4-p10-2fb94ebd",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Someone is looking for this basket.",
+     "img": "c4-p11-70bcd43e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Why are there two matching ribbons?",
+     "img": "c4-p12-65c4477e",
+     "h": 664
+    }
+   ],
+   "words": [
+    "get",
+    "off",
+    "driver",
+    "left",
+    "road",
+    "right",
+    "far",
+    "ride",
+    "next",
+    "last",
+    "basket",
+    "clue"
+   ],
+   "quiz": [
+    {
+     "q": "Who carries the basket?",
+     "options": [
+      "Leo",
+      "James",
+      "Emma"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"At least we have a basket.\" He carries it for them."
+    },
+    {
+     "q": "Where do they go?",
+     "options": [
+      "The bank",
+      "The supermarket",
+      "The airport"
+     ],
+     "answer": 1,
+     "explain": "They follow the last clue to the supermarket on this street."
+    },
+    {
+     "q": "What matches the recovered basket?",
+     "options": [
+      "A blue cup",
+      "A ticket",
+      "A display basket"
+     ],
+     "answer": 2,
+     "explain": "The basket in the shop has the same pink ribbon."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Compare the two pink ribbons."
+   },
+   "say": {
+    "q": "Ask whether the market is far.",
+    "a": [
+     "Is the market far?",
+     "Is it far to the market?"
+    ]
+   }
+  }
+ ]
+}

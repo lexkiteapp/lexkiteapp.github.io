@@ -1,0 +1,561 @@
+{
+ "id": "city-s01-e07",
+ "kind": "comic",
+ "series": "city-s01",
+ "no": 7,
+ "level": "A2",
+ "title": "The Missing Page",
+ "summary": "A library book with a missing page hides a card for a restaurant.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S01 - The Last Envelope"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 1 cover art",
+  "img": "cover-ce9c4bb8",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Nora": "ama",
+  "James": "carlos",
+  "Librarian": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Familiar Face",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The library is beside the restaurant on our map.",
+     "img": "c1-p01-760b837c",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I used this card before I changed my surname.",
+     "img": "c1-p02-4cd29cb6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Did the bank confirm your identity and account?",
+     "img": "c1-p03-395e658a",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I am looking for a book about cooking.",
+     "img": "c1-p04-d9b6b848",
+     "h": 720
+    },
+    {
+     "who": "Librarian",
+     "text": "May I see your library card, please?",
+     "img": "c1-p05-9063b039",
+     "h": 631
+    },
+    {
+     "who": "Nora",
+     "text": "Can I still borrow books with this card?",
+     "img": "c1-p06-1151f473",
+     "h": 594
+    },
+    {
+     "who": "Librarian",
+     "text": "Yes, but the cooking section has moved.",
+     "img": "c1-p07-690eeff3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "It used to be on that shelf.",
+     "img": "c1-p08-1702372b",
+     "h": 655
+    },
+    {
+     "who": "Emma",
+     "text": "Let's search the cooking section instead.",
+     "img": "c1-p09-f33d6651",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I can be quiet when I'm hungry.",
+     "img": "c1-p10-b7b0bbb2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Have you seen this author before?",
+     "img": "c1-p11-99bd19ca",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "That book has our mother's picture on the cover.",
+     "img": "c1-p12-89e155c3",
+     "h": 720
+    }
+   ],
+   "words": [
+    "library",
+    "card",
+    "book",
+    "borrow",
+    "section",
+    "shelf",
+    "search",
+    "quiet",
+    "author",
+    "beside"
+   ],
+   "quiz": [
+    {
+     "q": "What has moved?",
+     "options": [
+      "The bank",
+      "The cooking section",
+      "The restaurant"
+     ],
+     "answer": 1,
+     "explain": "Librarian says, \"Yes, but the cooking section has moved.\""
+    },
+    {
+     "q": "What is on the map?",
+     "options": [
+      "A suitcase",
+      "A train",
+      "A saucepan"
+     ],
+     "answer": 2,
+     "explain": "The map shows a small picture of a saucepan."
+    },
+    {
+     "q": "Whose picture is on the cookbook?",
+     "options": [
+      "Nora's mother",
+      "James",
+      "Clara"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"That book has our mother's picture on the cover.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the portrait on the cookbook."
+   },
+   "say": {
+    "q": "Ask where the cooking section is.",
+    "a": [
+     "Where is the cooking section?",
+     "Could you tell me where the cooking section is?"
+    ]
+   }
+  },
+  {
+   "title": "The Torn Recipe",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "My mother was the author of this book.",
+     "img": "c2-p01-b8d6a7cb",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Did Iris borrow this copy recently?",
+     "img": "c2-p02-04119a76",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "I brought it back to the library last week.",
+     "img": "c2-p03-67fb1fb2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Did you return it to the old shelf?",
+     "img": "c2-p04-9dc276ae",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, before they moved the cooking section.",
+     "img": "c2-p05-c81d2dca",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This page has a picture of a yellow flower.",
+     "img": "c2-p06-ab62b396",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Iris always put a flower beside her favorite recipe.",
+     "img": "c2-p07-c7c50547",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's search for the recipe with the flower.",
+     "img": "c2-p08-8fa03634",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please be quiet while I check these pages.",
+     "img": "c2-p09-107eabaa",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "This page is loose at the corner.",
+     "img": "c2-p10-7d57b30a",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I wanted to borrow this copy again today.",
+     "img": "c2-p11-55db5024",
+     "h": 645
+    },
+    {
+     "who": "Emma",
+     "text": "But the next page is missing from the book.",
+     "img": "c2-p12-211e22ea",
+     "h": 720
+    }
+   ],
+   "words": [
+    "author",
+    "book",
+    "borrow",
+    "library",
+    "return",
+    "shelf",
+    "section",
+    "page",
+    "search",
+    "quiet",
+    "beside",
+    "loose"
+   ],
+   "quiz": [
+    {
+     "q": "Who wrote the cookbook?",
+     "options": [
+      "Iris",
+      "Emma",
+      "Nora's mother"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"My mother was the author of this book.\""
+    },
+    {
+     "q": "What is beside the recipe?",
+     "options": [
+      "A yellow flower",
+      "A blue cup",
+      "A key"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"This page has a picture of a yellow flower.\""
+    },
+    {
+     "q": "What is missing?",
+     "options": [
+      "The card",
+      "A page",
+      "The shelf"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"But the next page is missing from the book.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Find the torn paper stub."
+   },
+   "say": {
+    "q": "Ask to borrow the cookbook.",
+    "a": [
+     "Can I borrow this book?",
+     "Could I borrow this cookbook, please?"
+    ]
+   }
+  },
+  {
+   "title": "The Loose Paper",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Have you seen a loose page from this book?",
+     "img": "c3-p01-f2506412",
+     "h": 810
+    },
+    {
+     "who": "Librarian",
+     "text": "We found some papers during the shelf move.",
+     "img": "c3-p02-43a171bf",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Could we search through them together?",
+     "img": "c3-p03-2ec52ecd",
+     "h": 810
+    },
+    {
+     "who": "Librarian",
+     "text": "Please keep this area quiet for other readers.",
+     "img": "c3-p04-fd0b0c7a",
+     "h": 627
+    },
+    {
+     "who": "Nora",
+     "text": "This recipe belongs to a different author.",
+     "img": "c3-p05-39c1a097",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The flower on this paper matches the book.",
+     "img": "c3-p06-fb6827ff",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The torn edges fit just like our map.",
+     "img": "c3-p07-37742553",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "I can return the loose paper with the book.",
+     "img": "c3-p08-655ec166",
+     "h": 705
+    },
+    {
+     "who": "Librarian",
+     "text": "You can borrow it after we repair it.",
+     "img": "c3-p09-c3bf2d7e",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "When is it due if I take it tomorrow?",
+     "img": "c3-p10-3830e781",
+     "h": 810
+    },
+    {
+     "who": "Librarian",
+     "text": "It will be due in three weeks.",
+     "img": "c3-p11-afe4cc8f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Something fell from behind the loose recipe.",
+     "img": "c3-p12-8c29ce2d",
+     "h": 810
+    }
+   ],
+   "words": [
+    "book",
+    "page",
+    "shelf",
+    "search",
+    "quiet",
+    "author",
+    "return",
+    "borrow",
+    "due",
+    "loose"
+   ],
+   "quiz": [
+    {
+     "q": "Where are the loose papers?",
+     "options": [
+      "In a tray",
+      "In a bag",
+      "On the bus"
+     ],
+     "answer": 0,
+     "explain": "The librarian found some loose papers when they moved the shelf."
+    },
+    {
+     "q": "What matches the torn stub?",
+     "options": [
+      "A ticket",
+      "The loose recipe",
+      "A map"
+     ],
+     "answer": 1,
+     "explain": "James says, \"The torn edges fit just like our map.\""
+    },
+    {
+     "q": "What falls out?",
+     "options": [
+      "A coin",
+      "A key",
+      "A reservation card"
+     ],
+     "answer": 2,
+     "explain": "A restaurant card falls out from behind the recipe."
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "Find the matching torn edges."
+   },
+   "say": {
+    "q": "Ask when the book is due.",
+    "a": [
+     "When is it due?",
+     "When do I need to return it?"
+    ]
+   }
+  },
+  {
+   "title": "A Table for Two",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Is this card from the restaurant on our map?",
+     "img": "c4-p01-6021645d",
+     "h": 847
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, I left it inside the cookbook myself.",
+     "img": "c4-p02-ef3ebea1",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Why did you leave it there?",
+     "img": "c4-p03-cca93c5b",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "I was saving a table for Iris and me.",
+     "img": "c4-p04-d4eabd76",
+     "h": 675
+    },
+    {
+     "who": "James",
+     "text": "When are you due at the restaurant?",
+     "img": "c4-p05-436c90ba",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Our table is ready in twenty minutes.",
+     "img": "c4-p06-1de2ac05",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We can return here after your meal.",
+     "img": "c4-p07-f70d2be4",
+     "h": 810
+    },
+    {
+     "who": "Librarian",
+     "text": "I'll keep the cookbook on this shelf for you.",
+     "img": "c4-p08-8ae3de30",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Thank you for helping me find it.",
+     "img": "c4-p09-6bd9f440",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The restaurant section of our map finally makes sense.",
+     "img": "c4-p10-27c71474",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Shall we go and meet your sister?",
+     "img": "c4-p11-f675db64",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "What if Iris doesn't come this time either?",
+     "img": "c4-p12-c87577a8",
+     "h": 810
+    }
+   ],
+   "words": [
+    "card",
+    "due",
+    "return",
+    "shelf",
+    "section"
+   ],
+   "quiz": [
+    {
+     "q": "Who left the card?",
+     "options": [
+      "Clara",
+      "Nora",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "Nora says, \"Yes, I left it inside the cookbook myself.\""
+    },
+    {
+     "q": "When is the table ready?",
+     "options": [
+      "Tomorrow",
+      "In three weeks",
+      "In twenty minutes"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"Our table is ready in twenty minutes.\""
+    },
+    {
+     "q": "What worries Nora?",
+     "options": [
+      "Iris may not come",
+      "The price",
+      "The bus route"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"What if Iris doesn't come this time either?\""
+    }
+   ],
+   "clue": {
+    "at": 0,
+    "q": "Find the reservation card."
+   },
+   "say": {
+    "q": "Invite someone to the restaurant.",
+    "a": [
+     "Shall we go to the restaurant?",
+     "Would you like to go to the restaurant?"
+    ]
+   }
+  }
+ ]
+}

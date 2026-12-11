@@ -1,0 +1,34 @@
+# 🏙️ LexKite City – truyện tranh học tiếng Anh (S01 "The Last Envelope")
+
+> TL;DR: 12 tập truyện tranh A1→B1 đọc từng khung trong `#/stories/city`; dùng lại lõi/quiz/thẻ từ của Stories, ảnh ở kho media, sau cờ `city` (mặc định TẮT).
+
+Nguồn: 12 tập A1→B1, mỗi tập 4 chương × 12 khung + 1 bìa (owner đưa 11/12/2026). Trạng thái: **sau cờ, mặc định TẮT**, chờ duyệt ảnh chụp.
+
+## Người học thấy gì
+1. `#/stories` → thẻ **LexKite City** (chỉ khi cờ bật) → `#/stories/city`: lưới 12 tập, nút Đọc tiếp.
+2. `#/stories/city-s01-eNN/<chương>/<khung>`: mỗi lần một khung. Chữ HTML nằm trên dải giấy phía trên ảnh; chạm từ → thẻ nghĩa / Đã biết / Học (dùng lại của Stories). Lật bằng nút, vuốt, phím ←→.
+3. **Nghe**: đọc khung hiện tại rồi tự lật tới hết chương. Có mp3 + mốc câu thì dùng (stories-audio.yml dựng sau khi vào main), chưa có thì `UI.tts` từng câu. Nhân vật nữ = giọng Ama, nam = giọng Carlos.
+4. Hết 12 khung: câu nói mẫu → quiz 3 câu có lời giải → tổng kết, chương/tập tiếp.
+
+## Dữ liệu
+- Nguồn: `content/stories/city-s01-eNN.json`, `kind: "comic"` – đi qua cùng cổng với Stories (cấp từ, ngữ pháp, quiz, giọng ≤ 150 wpm). Thêm `sentences[].img/h`, `clue`, `say`.
+- `build-lib.mjs` tách ra `web/cpack/stories/city.js` (gói lười `city`): người không mở truyện tranh không tải byte nào.
+- Tiến độ chương: `game.story` (đồng bộ như Stories). Khung đang đọc: `lk.st.cp` (trên máy).
+
+## Ảnh
+- WebP rộng 1080 (bìa 640), tên băm, ở kho **lexkite-media-4** `city/s01/eNN/`; không có tệp ảnh nào trong repo này.
+- Chỉ ~1/3 khung gốc có dải kem đầy đủ → cắt dải có sẵn, dựng dải bằng HTML cho **mọi** khung để đồng nhất và không che mặt nhân vật.
+- Phục vụ từ GitHub Pages của m4, lỗi thì raw.githubusercontent.com (jsDelivr từ chối kho > 50 MB), vẫn lỗi thì ẩn ảnh (chữ vẫn đọc được). Không đẩy lên R2: guard $0 đang đóng băng R2. Khi R2 mở lại, thêm nhánh `city/` vào `scripts/cdn/hosts.mjs` và đổi `HOSTS` trong `comic.js`.
+- Chỉ nạp khung hiện tại + đúng 1 khung kế.
+
+## Cờ (`/api/config`, đặt ở Quản trị)
+| Khoá | Nghĩa |
+|---|---|
+| `city` | `1` bật cho mọi người, `0` tắt |
+| `city_pct` | % thiết bị khi `city` trống |
+| `city_kill` | `1` tắt khẩn, thắng mọi cờ và cả ghim máy |
+
+Thử trên một máy: `?city=1` (bỏ ghim: `?city=0`).
+
+## Xong khi
+Cổng nội dung + i18n 15 ngôn ngữ + ngân sách xanh; test `scripts/test/stories-city.mjs`; owner duyệt ảnh mobile/desktop sáng/tối.
