@@ -46,6 +46,8 @@ const measure = ([sat, sab]) => {
   return { bad: bad.slice(0, 8), warn: warn.slice(0, 6) };
 };
 
+const guard = (p, ms) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('treo > ' + ms / 1000 + 's')), ms))]);
+const DEADLINE = Date.now() + 22 * 60e3; // CI cho 30 phút: quá 22 phút thì ghi báo cáo phần đã đo, không để job bị huỷ mất ảnh
 const browser = await chromium.launch(), rows = []; let shots = 0;
 for (const vp of VPS) for (const scheme of vp.schemes) {
   const ins = INSETS[vp.os], tag = `${vp.os}${vp.w}-${scheme}`;
@@ -58,7 +60,7 @@ for (const vp of VPS) for (const scheme of vp.schemes) {
   }, vp.os);
   let page;
   const open = async (sim = true) => {
-  page = await ctx.newPage(); const cdp = await ctx.newCDPSession(page);
+  page = await ctx.newPage(); const ev = page.evaluate.bind(page); page.evaluate = (...a) => guard(ev(...a), 25e3); const cdp = await ctx.newCDPSession(page);
   if (sim) await cdp.send('Emulation.setSafeAreaInsetsOverride', { insets: { top: ins.top, bottom: ins.bottom, left: 0, right: 0 } });
   await page.goto(`${BASE}/app/?sandbox=1&hl=vi#/welcome/setup`, { waitUntil: 'networkidle' }).catch(() => {});
   await page.waitForSelector('#obNext, #go', { timeout: 8000 }).catch(() => {});
@@ -71,6 +73,7 @@ for (const vp of VPS) for (const scheme of vp.schemes) {
   await open();
   for (const route of ROUTES) {
     if (only && !only.includes(route)) continue;
+    if (Date.now() > DEADLINE) { rows.push({ tag, route, bad: [], warn: [{ rule: 'skipped', el: 'hết ngân sách thời gian' }] }); continue; }
     try {
     await page.evaluate(h => { document.getElementById('saSim')?.remove(); location.hash = '#/' + h; scrollTo(0, 0); }, route);
     await page.waitForTimeout(900);
@@ -92,7 +95,7 @@ for (const vp of VPS) for (const scheme of vp.schemes) {
       await page.screenshot({ path: `${OUT}/shots/${tag}-${route.replace(/[^a-z0-9]+/gi, '_')}.jpg`, type: 'jpeg', quality: 60 }).catch(() => {}); shots++;
     }
     } catch (e) { // trang sập/treo: thử lại route đó KHÔNG giả lập inset – còn sập = lỗi app (đỏ), chạy được = giới hạn của bộ giả lập Chromium (cảnh báo)
-      await page.close().catch(() => {}); await open(false);
+      await guard(page.close(), 5e3).catch(() => {}); await open(false);
       const alive = await page.evaluate(h => { location.hash = '#/' + h; return new Promise(r => setTimeout(() => r(!!document.getElementById('view').innerText.trim()), 2000)); }, route).catch(() => false);
       const hit = { rule: alive ? 'crash-sim' : 'crash', el: String(e.message).split('\n')[0].slice(0, 80) };
       rows.push({ tag, route, bad: alive ? [] : [hit], warn: alive ? [hit] : [] }); console.log(hit.rule, tag, route);
