@@ -66,6 +66,7 @@ for (const [cfg, b, on] of [[{ city_pct: '30' }, '29', true], [{ city_pct: '30' 
   ok(A.$('.cm-entry[href="#/stories/city"]') && !A.log.need.length, 'cờ bật: có lối vào, chưa tải gói cho tới khi mở');
   await A.go('#/stories/city'); ok(A.log.need.join() === 'city' && A.$$('.cm-ep').length === 12, 'chọn tập: 12 tập');
   ok(A.$$('.cm-ep img[loading="lazy"]').length === 8 && A.$('.cm-ep img').src.startsWith('https://lexkiteapp.github.io/lexkite-media-4/city/s01/e01/cover-'), 'bìa tải lười, từ kho media');
+  for (const x of A.w.STORIES_CITY) x.audio = {}; // khối này thử đường TTS, không phụ thuộc mp3 đã dựng hay chưa
   await A.go('#/stories/city-s01-e01/0/0'); const ch = CITY[0].chapters[0], s0 = ch.sentences[0];
   ok(A.$('.cm-fig p').textContent === s0.text && A.$('.cm-who').textContent === 'Emma' && A.$$('#cmStage img').length === 1 && A.$('#cmN').textContent === '1/12', 'khung 1: chữ HTML + đúng 1 ảnh');
   ok(A.$('#cmPrev').disabled && A.$$('.st-w.st-new').length >= 3, 'khung đầu: không lùi được, từ mục tiêu gạch chân');
@@ -99,4 +100,16 @@ for (const [cfg, b, on] of [[{ city_pct: '30' }, '29', true], [{ city_pct: '30' 
   await A.go(); ok(A.$('#cmStage img') && !A.pre.length, 'tiết kiệm dữ liệu → không đón trước');
 }
 ok(!/city|comic/.test(rd('web/sw.js').match(/const SHELL[\s\S]*?\];/)?.[0] || 'city'), 'SW không precache gói/ảnh truyện tranh');
+// mp3 theo chương: nguồn lỗi → nguồn kế; hết nguồn → TTS cho MỌI khung sau (trước đây khung 2 trở đi đứng im)
+{
+  const A = await app({ hash: '#/stories/city-s01-e01/0/0', cfg: { city: '1' } }), au = []; A.w.UI.audioUrls = f => ['a', 'b'].map(h => `https://${h}.test/${f}.mp3`);
+  A.w.Audio = function () { const o = { readyState: 0, currentTime: 0, error: null, loads: 0, plays: 0, load() { this.loads++; }, pause() {}, play() { this.plays++; return Promise.resolve(); } }; au.push(o); return o; };
+  await A.w.App.need('city'); const x = A.w.STORIES_CITY[0], mk = x.chapters[0].sentences.map((_, i) => i * 3); x.audio = { files: ['f1'], marks: [mk] };
+  await A.go(); ok(!au.length, 'giọng đọc chỉ tải khi bấm Nghe');
+  A.$('#cmPlay').click(); const o = au[0]; ok(o.src === 'https://a.test/f1.mp3' && o.loads === 1, 'bấm Nghe → tải nguồn chính ngay trong cú chạm (iOS)');
+  o.onerror(); ok(o.src === 'https://b.test/f1.mp3' && !A.log.tts.length, 'nguồn chính lỗi → nguồn dự phòng'); o.readyState = 1; o.onloadedmetadata(); ok(o.plays === 1 && o.currentTime === 0, 'nguồn dự phòng phát');
+  o.currentTime = 2.9; o.ontimeupdate(); await tick(560); ok(A.$('#cmN').textContent === '2/12' && o.plays === 2 && o.currentTime === 3 && au.length === 1, 'hết khung → lật và tua đúng mốc khung 2, vẫn một file');
+  o.onerror(); ok(A.log.tts.length === 1 && A.log.tts[0][0] === x.chapters[0].sentences[1].text, 'mọi nguồn lỗi → TTS khung đang đọc');
+  A.ends.at(-1)(); await tick(560); ok(A.$('#cmN').textContent === '3/12' && A.log.tts.length === 2, 'khung sau tiếp tục bằng TTS, không đứng im');
+}
 console.log(`✓ stories-city: ${n} kiểm tra (12 tập · 576 khung, gói tách riêng, cờ/công tắc khẩn, e2e chọn tập → đọc → quiz)`); process.exit(0);
