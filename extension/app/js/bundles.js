@@ -36,6 +36,7 @@
     stories: ['js/i18n/en/stories.js', 'js/characters.js', 'js/listen/kvoice.js', 'cpack/audio/audio-index.js', 'cpack/audio/audio-index-1.js', 'cpack/audio/audio-index-2.js', 'cpack/audio/audio-index-3.js', 'cpack/stories/core.js', 'cpack/stories/lib.js', 'cpack/stories/ui.js'], // 📚 Truyện & podcast theo cấp (#/stories, #/story/<id>/<ch>) – docs/STORIES.md
     city: ['cpack/stories/comic.js'], // 🏙️ truyện tranh LexKite City – nạp trong stories/ui.js khi cờ city bật (docs/specs/lexkite-city.md)
     city1: ['cpack/stories/city.js'], // dữ liệu từng seri, chỉ tải seri đang mở
+    city2: ['cpack/stories/city-s02.js'],
     city4: ['cpack/stories/city-s04.js'],
     handoff: ['js/lib/qr.js', 'js/handoff.js'], // 📲 chuyển dữ liệu bằng mã QR, không cần đăng nhập (mã hóa trên máy)
     roleplay: ['js/i18n/en/rpbasic.js', 'js/roleplay/data-everyday.js', 'js/roleplay/data-a.js', 'js/roleplay/data-b.js', 'cpack/roleplay/data-lot1.js', 'cpack/roleplay/data-lot2.js', 'js/roleplay.js'], // Roleplay: 6 tình huống hằng ngày A1–A2 + 10 kịch bản công sở
