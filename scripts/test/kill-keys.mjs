@@ -41,6 +41,11 @@ for (const [k, f] of keys) {
   ok(wrote.has(k), `${k} (đọc ở ${f[0]}): Quản trị KHÔNG ghi được → thêm vào CONFIG_KEYS (functions/api/admin.js)`);
   ok(Config.PUBLIC_KEYS.includes(k) && (pub[k] === '1' || !wrote.has(k)), `${k} (đọc ở ${f[0]}): /api/config KHÔNG phát → thêm vào PUBLIC_KEYS (functions/api/config.js)`);
 }
+// công tắc kiểu giá trị '0' (không đuôi _kill) – giáo viên ảnh
+const SW = ['tphoto', 'tphoto_pct', 'tmotion'];
+await set(Object.fromEntries(SW.map(k => [k, '0'])));
+const pub2 = await (await Config.onRequestGet({ request: new Request('https://lexkite.com/api/config'), env })).json();
+for (const k of SW) ok(pub2[k] === '0', `${k}: đặt ở Quản trị phải tới được máy khách (CONFIG_KEYS + PUBLIC_KEYS)`);
 await set({ la_kill: '1' }); ok(!sql.prepare("SELECT 1 FROM config WHERE k = 'la_kill'").get(), 'khoá lạ bị từ chối');
 if (bad) { console.error(`✗ kill-keys: ${bad} lỗi`); process.exit(1); }
 console.log(`✓ kill-keys: ${n} kiểm tra · ${keys.size} công tắc khẩn (${[...keys.keys()].sort().join(', ')}) đều ghi được ở Quản trị và tới được máy khách`);

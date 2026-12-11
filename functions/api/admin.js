@@ -47,6 +47,7 @@ const QUOTA_WARN = 70, QUOTA_CRIT = 90;
 const FREE = { dbBytes: 500 * 1024 * 1024, writesDay: 100000, readsDay: 5000000, authMau: 50000, aiDay: 400 };
 let ready = false;
 CONFIG_KEYS.push('city', 'city_pct', 'city_kill'); // 🏙️ LexKite City (functions/api/config.js)
+CONFIG_KEYS.push('tphoto', 'tphoto_pct', 'tmotion'); // 👩‍🏫 giáo viên ảnh: công tắc khẩn/phần trăm (functions/api/config.js)
 CONFIG_KEYS.push('ses', 'ses_pct', 'ses_kill'); // 🕔 Phiên 5 phút (functions/api/config.js)
 CONFIG_KEYS.push('lv2_kill'); // 🧩 công tắc khẩn màn học Stitch lô A2 (functions/api/config.js)
 CONFIG_KEYS.push('sw_kill', 'wi_kill'); // công tắc khẩn Nói/viết câu · Giới thiệu từ (functions/api/config.js)
