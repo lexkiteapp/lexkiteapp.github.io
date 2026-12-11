@@ -9,6 +9,7 @@
   const PD_PUBLISHED = 1930, PD_DIED = 1955; // Mỹ: xuất bản ≥ 95 năm; đời tác giả + 70 năm (tính cho năm 2026)
   // Tác phẩm còn bản quyền hay bị nhắc tới – chặn cứng dù ai đó ghi nhầm "public-domain"
   const BLOCK = /animal farm|nineteen eighty|\b1984\b|harry potter|lord of the rings|the hobbit|narnia|little prince|petit prince|charlie and the chocolate|the old man and the sea|of mice and men|great gatsby|to kill a mockingbird|catcher in the rye|brave new world|fahrenheit 451|hunger games/i;
+  const IMG = /^(?:cover|c\d-p\d\d)-[0-9a-f]{8}$/; // tên ảnh băm trong kho media (kind comic, docs/specs/lexkite-city.md)
   const DAY_KEEP = 35, TICK_MAX = 60;
 
   const WORD_RE = /[A-Za-z]+(?:['’][A-Za-z]+)*/g;
@@ -130,7 +131,7 @@
     const x = story || {}, E = [], id = x.id || '?';
     const e = m => E.push(id + ': ' + m);
     if (!/^[a-z0-9-]+$/.test(x.id || '')) e('id chỉ a-z0-9-');
-    if (!['book', 'podcast'].includes(x.kind)) e('kind phải là book|podcast');
+    if (!['book', 'podcast', 'comic'].includes(x.kind)) e('kind phải là book|podcast|comic');
     if (!LEVELS.includes(x.level)) e('level phải trong A1–C1');
     if (!x.title || !x.summary) e('thiếu title/summary');
     if (!x.license) e('thiếu license');
@@ -141,9 +142,11 @@
     if (!c.scene) e('thiếu cover.scene');
     const a = x.audio || {};
     if (!(a.wpm > 0 && a.wpm <= MAX_WPM)) e(`audio.wpm phải ≤ ${MAX_WPM}`);
-    if (x.kind === 'podcast') {
+    const comic = x.kind === 'comic', voiced = comic || x.kind === 'podcast';
+    if (comic && !IMG.test(c.img || '')) e('truyện tranh cần cover.img (tên băm)');
+    if (voiced) {
       const sp = x.speakers || {};
-      if (!Object.keys(sp).length || Object.values(sp).some(k => !CAST.includes(k))) e('podcast cần speakers là nhân vật 2D');
+      if (!Object.keys(sp).length || Object.values(sp).some(k => !CAST.includes(k))) e(x.kind + ' cần speakers là giọng nhân vật 2D');
     }
     const chs = x.chapters || [];
     if (!chs.length) e('cần ≥ 1 chương');
@@ -154,12 +157,15 @@
       if (ss.length < 3) e(where + ' cần ≥ 3 câu');
       ss.forEach((s, si) => {
         if (!textOf(s).trim()) e(`${where} câu ${si + 1} rỗng`);
-        if (x.kind === 'podcast' && !(s && s.who && (x.speakers || {})[s.who])) e(`${where} lượt ${si + 1} thiếu who hợp lệ`);
+        if (voiced && !(s && s.who && (x.speakers || {})[s.who])) e(`${where} lượt ${si + 1} thiếu who hợp lệ`);
+        if (comic && !(IMG.test(s.img || '') && s.h > 300 && s.h <= 1080)) e(`${where} khung ${si + 1} thiếu ảnh/chiều cao`);
         nW += words(textOf(s)).length; nS++;
       });
       const inCh = new Set(sentencesOf(ch).flatMap(words).flatMap(lemmas));
       if (!(ch.words || []).length) e(where + ' cần words (từ tô sáng)');
       for (const w of ch.words || []) if (!inCh.has(base(w))) e(`${where} từ "${w}" không có trong chương`);
+      if (comic && !(ch.clue && ch.clue.q && ss[ch.clue.at])) e(where + ' thiếu clue (câu đố tìm trong khung)');
+      if (comic && !(ch.say && ch.say.q && (ch.say.a || []).length)) e(where + ' thiếu say (câu nói mẫu)');
       const q = ch.quiz || [];
       if (q.length < 2) e(where + ' cần ≥ 2 câu hỏi hiểu bài');
       q.forEach((qq, qi) => {
