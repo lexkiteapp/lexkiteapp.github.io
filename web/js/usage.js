@@ -457,7 +457,7 @@
       sS && rSec('struct', 'schema', sS[2], '', stRef(r.s)),
       cS && sec(...cS),
       gS && rSec('reg', 'menu_book', gS[2], '', regHtml(regs), 'us-dash')].filter(Boolean);
-    const e0 = r.p[0], x0 = e0 && e0.items[0], tagTxt = idOnly ? '' : String(pos[0] || '').toUpperCase();
+    const e0 = r.p[0], x0 = e0 && e0.items[0], tagTxt = idOnly ? '' : posName(pos[0] || '').toUpperCase();
     const wrongOf = m => { const tk = String(m.w).split(/\s+/), i = tk.findIndex(z => U.norm(z).startsWith(key.slice(0, 4))); return i >= 0 && tk[i + 1] ? tk[i + 1].replace(/[^\w'-]/g, '') : ''; };
     const m0 = mis[0], nv = m0 && wrongOf(m0);
     const tip = m0 ? `<div class="us-tipref"><span class="material-symbols-rounded" aria-hidden="true">lightbulb</span><p><b>${t('Lỗi hay gặp')}:</b> <s lang="en" translate="no">${esc(m0.w)}</s> → <b lang="en" translate="no">${esc(m0.r)}</b></p></div>` : '';

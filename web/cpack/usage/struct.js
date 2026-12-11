@@ -333,7 +333,7 @@ k more and more
 x Life in the city is getting [more and more expensive|more expensive and expensive].
 x More and more people are working from home.
 > comparison-special
-@s depending-on
+@s depending on
 f Depending on + noun, S + V
 k depend
 + That depends. / It depends. | câu đáp tự nhiên khi chưa chắc chắn | natural standalone response when conditions are uncertain | A: Will you come? B: It [depends|depend].
