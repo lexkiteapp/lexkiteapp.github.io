@@ -58,6 +58,7 @@ thư mục `backups/code` và `backups/code-inc` trên Drive. Đẩy lại lên 
   thì đẩy đủ lịch sử; project tự tạo PRIVATE khi push lần đầu), kiểm `ls-remote` khớp, ghi `infra/backups/code-mirror.json › gitlab`. Khôi phục: `git clone https://gitlab.com/<user>/lexkite-mirror.git`.
 - **Hugging Face dataset private** `<user>/lexkite-backup`: `offsite-sync.yml` (01:05 hằng ngày) → `scripts/ops/offsite-hf.mjs` chép bản MỚI NHẤT đã kiểm sha256 trên Drive:
   `d1/` (bản MÃ HOÁ), `code/full.bundle` + `code/main-inc.bundle`, `media/<m1|m2|m4>.bundle` (âm thanh, ảnh), `releases/…` (AAB/IPA/zip, asset Release). Đường dẫn cố định,
+  `originals/<tag>/` (ảnh gốc ở release nháp `ORIGINALS`, tải thẳng từ GitHub, kiểm sha256 + diễn tập tải lại 1 tệp; không bao giờ xoá),
   gộp lịch sử sau mỗi lần đổi → dung lượng ≈ 1 ảnh chụp (~6 GB, trong hạn mức miễn phí). Sổ `infra/backups/offsite.json`.
   Khôi phục: `HF_TOKEN=… python3 scripts/ops/hf_put.py get <user>/lexkite-backup media/m2.bundle out/` rồi như §6.
 - **Gác**: `backup-health` – GitLab trễ > 1 ngày, HF > 2 ngày → cờ + đỏ (ân hạn tới 17/12 để chủ thêm token); diễn tập tháng tải lại D1 + mã tăng dần + media m4 từ HF, kiểm sha256.
