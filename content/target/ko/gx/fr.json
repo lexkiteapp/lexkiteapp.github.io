@@ -1320,43 +1320,221 @@
  },
  "only-man": {
   "t": "만 – seulement",
-  "x": "Ajoutez 만 à un nom pour le limiter ; une seule forme. Il remplace généralement 이 / 가 et 을 / 를, mais suit 에 ou 에서 : \"저는 물만 마셔요.\" (Je ne bois que de l'eau.) \"한 시간만 기다려 주세요.\" (Attendez juste une heure.) \"주말에만 요리해요.\" (Je ne cuisine que le week-end.) Le verbe reste affirmatif. 밖에 a le même sens mais exige un verbe négatif et suggère « pas assez » : \"물밖에 없어요.\" (Il n'y a que de l'eau.)"
+  "x": "Ajoutez 만 à un nom pour le limiter ; la particule n'a qu'une forme et ne change pas après une consonne. Elle remplace le plus souvent 이 / 가 et 을 / 를, mais se place après 에 ou 에서 au lieu de les remplacer : \"저는 물만 마셔요.\" (Je bois seulement de l'eau.) \"한 시간만 기다려 주세요.\" (Attendez juste une heure, s'il vous plaît.) \"주말에만 요리해요.\" (Je cuisine seulement le week-end.) Le verbe reste affirmatif. Comparez avec 밖에, de même sens mais suivi d'un verbe négatif, avec l'idée de 'pas assez' : \"물밖에 없어요.\" (Il n'y a que de l'eau.) 만 peut aussi suivre un nombre : \"한 번만 더 해요.\" (Je réessaie juste une fois de plus.)",
+  "mw": [
+   "만 remplace la particule du sujet ou de l'objet, ne la gardez donc pas : 물만, et non 물이만.",
+   "만 se place après 에 sans le remplacer : 주말에만, et non 주말만에."
+  ],
+  "ow": {
+   "에": "에 marque le temps ou le lieu, mais ne signifie pas 'seulement' ; la phrase exige la particule restrictive 만.",
+   "이": "이 est une particule du sujet ; elle ne peut pas limiter le nom à 'seulement', ce que fait 만.",
+   "에서": "에서 marque le lieu où se passe une action ; il ne signifie pas 'seulement', donc 만 est nécessaire.",
+   "을": "을 est une particule de l'objet ; elle marque l'objet et ne signifie pas 'seulement'. 만 est nécessaire.",
+   "를": "를 est une particule de l'objet ; elle marque l'objet et ne signifie pas 'seulement'. 만 est nécessaire.",
+   "로": "로 marque la direction, le moyen ou l'outil ; il ne peut pas exprimer 'seulement', qui demande 만.",
+   "에게": "에게 marque la personne qui reçoit ; il ne signifie pas 'seulement', donc 만 est nécessaire."
+  }
  },
  "every-mada": {
   "t": "마다 – chaque, tous les",
-  "x": "Ajoutez 마다 à un nom, avec ou sans consonne finale, pour dire « chaque » : \"날마다 운동해요.\" (Je fais du sport tous les jours.) \"주말마다 부모님께 전화해요.\" (J'appelle mes parents chaque week-end.) \"사람마다 생각이 달라요.\" (Chacun pense différemment.) 날마다 est proche de 매일. Avec les mots en 매, n'ajoutez pas 마다 : 매주 ou 주마다, pas 매주마다. Il remplace 에 après les mots de temps, bien que 에 puisse suivre dans certaines expressions."
+  "x": "Ajoutez 마다 à un nom, avec ou sans consonne finale, pour dire 'chaque' ou 'tous les' : \"날마다 운동해요.\" (Je fais du sport tous les jours.) \"주말마다 부모님께 전화해요.\" (J'appelle mes parents chaque week-end.) \"사람마다 생각이 달라요.\" (Chaque personne pense différemment.) Après un moment de la journée ou un intervalle, elle exprime une répétition régulière : \"이 버스는 십 분마다 와요.\" (Ce bus passe toutes les dix minutes.) 날마다 est proche de 매일. Avec les mots en 매, n'ajoutez pas 마다 en plus : dites 매주 ou 주마다, pas 매주마다. Elle remplace 에 après les mots de temps, mais 에 peut la suivre dans certaines expressions.",
+  "mw": [
+   "마다 et 매 signifient tous deux 'chaque' ; n'en utilisez qu'un : 매주 ou 주마다, pas 매주마다.",
+   "마다 se place directement après le nom, sans particule du sujet : 사람마다, et non 사람이마다."
+  ],
+  "ow": {
+   "도": "도 signifie 'aussi' ; il ajoute un élément mais ne dit pas 'chaque', ce qu'exprime 마다.",
+   "만": "만 signifie 'seulement' ; il limite le nom et ne dit pas 'chaque', ce qu'exprime 마다.",
+   "부터": "부터 signifie 'à partir de' un point de départ ; il ne répète pas l'action à chaque fois, donc 마다 est nécessaire.",
+   "까지": "까지 signifie 'jusqu'à' ; il marque un point final et non 'chaque', donc 마다 est nécessaire.",
+   "을": "을 est une particule de l'objet ; elle ne peut pas rendre un nom 'chaque', ce qu'exprime 마다.",
+   "에게": "에게 marque la personne qui reçoit ; il ne signifie pas 'chaque', donc 마다 est nécessaire.",
+   "에서": "에서 marque le lieu où se passe une action ; il ne signifie pas 'chaque', donc 마다 est nécessaire.",
+   "한테": "한테 marque la personne qui reçoit à l'oral ; il ne signifie pas 'chaque', donc 마다 est nécessaire.",
+   "보다": "보다 signifie 'que' dans les comparaisons ; il ne signifie pas 'chaque', donc 마다 est nécessaire."
+  }
  },
  "like-cheoreom": {
   "t": "처럼 / 같이 – comme",
-  "x": "Ajoutez 처럼 ou 같이 à un nom pour comparer la manière ou l'apparence ; une seule forme chacun : \"엄마처럼 요리하고 싶어요.\" (Je veux cuisiner comme maman.) \"눈같이 하얘요.\" (C'est blanc comme neige.) \"가수처럼 노래해요.\" (Tu chantes comme un chanteur.) Attaché au nom, 같이 est une particule ; séparé, il signifie « ensemble » : \"친구와 같이 가요.\" (J'y vais avec un ami.) Devant un nom, utilisez 같은 : 가수 같은 목소리."
+  "x": "Ajoutez 처럼 ou 같이 à un nom pour comparer la manière ou l'apparence ; les deux n'ont qu'une forme, sans changement après une consonne : \"엄마처럼 요리하고 싶어요.\" (Je veux cuisiner comme ma mère.) \"눈같이 하얘요.\" (C'est blanc comme neige.) \"가수처럼 노래해요.\" (Vous chantez comme un chanteur.) Collé au nom, 같이 est une particule ; séparé, il signifie 'ensemble' : \"친구와 같이 가요.\" (J'y vais avec un ami.) Devant un nom, employez 같은 : 가수 같은 목소리. 처럼 et 같이 décrivent la manière de faire, donc le verbe ou l'adjectif vient après eux.",
+  "mw": [
+   "처럼 est un seul mot collé au nom, sans 요 de politesse au milieu : 엄마처럼 요리하고, et non 엄마처럼요 요리하고.",
+   "Devant un verbe, employez l'adverbe 처럼 ou 같이 ; 같은 sert seulement à décrire un nom : 가수처럼 노래해요."
+  ],
+  "ow": {
+   "를": "를 est une particule de l'objet ; elle marque ce sur quoi porte l'action et ne signifie pas 'comme', ce qu'exprime 처럼.",
+   "에서": "에서 marque le lieu où se passe une action ; il ne signifie pas 'comme', donc 처럼 ou 같이 est nécessaire.",
+   "에": "에 marque le temps ou le lieu ; il ne signifie pas 'comme', donc 처럼 ou 같이 est nécessaire.",
+   "처럼요": "처럼요 insère le 요 de politesse au milieu de la phrase ; la particule 처럼 doit se relier directement au verbe.",
+   "까지": "까지 signifie 'jusqu'à' ; il ne compare pas, donc 처럼 ou 같이 est nécessaire.",
+   "의": "의 est une particule possessive ('de') ; elle ne signifie pas 'comme', donc 처럼 ou 같이 est nécessaire.",
+   "부터": "부터 signifie 'à partir de' ; il ne compare pas, donc 처럼 ou 같이 est nécessaire.",
+   "같은": "같은 modifie un nom ('semblable à') ; devant un verbe ou un adjectif, la forme adverbiale 처럼 ou 같이 est nécessaire."
+  }
  },
  "lets-biida": {
   "t": "-(으)ㅂ시다 / -자 – faisons",
-  "x": "-(으)ㅂ시다 est une proposition formelle : ㅂ시다 après voyelle (갑시다), 읍시다 après consonne (먹읍시다) ; les radicaux en ㄹ le perdent (만듭시다). -자 est familier et va avec tout radical (가자, 먹자). \"같이 갑시다.\" (Allons-y ensemble.) \"잠깐 쉽시다.\" (Reposons-nous un instant.) \"내일 또 만나자.\" (Revoyons-nous demain.) Pas de -(으)ㅂ시다 à un aîné ou un supérieur ; dites plutôt 같이 가실래요?"
+  "x": "-(으)ㅂ시다 est une proposition formelle : ㅂ시다 après une voyelle (갑시다, 합시다), 읍시다 après une consonne (먹읍시다) ; les radicaux en ㄹ perdent le ㄹ (만들다 → 만듭시다, 쉬다 → 쉽시다). -자 est familier et se met après tout radical (가자, 먹자, 공부하자). \"같이 갑시다.\" (Allons-y ensemble.) \"잠깐 쉽시다.\" (Reposons-nous un moment.) \"내일 또 만나자.\" (On se revoit demain.) N'employez -(으)ㅂ시다 ni -자 avec des aînés ou des supérieurs ; dites plutôt 같이 가실래요?. Ces formes proposent seulement de faire quelque chose ensemble ; ce ne sont pas des questions.",
+  "mw": [
+   "Après une consonne, la proposition formelle est 읍시다, et non ㅂ시다 : 먹읍시다.",
+   "-자 et -(으)ㅂ시다 sont deux terminaisons distinctes ; ne les combinez pas : 공부하자 ou 공부합시다."
+  ],
+  "ow": {
+   "까요": "까요 demande 'si on le faisait ?' ; c'est une terminaison interrogative, alors que la phrase est une simple proposition.",
+   "세요": "세요 est la terminaison polie de demande ou d'affirmation ; elle ne signifie pas 'faisons'.",
+   "어요": "어요 est la terminaison polie ordinaire de l'affirmation ; elle ne signifie pas 'faisons'.",
+   "습니다": "습니다 est la terminaison formelle de l'affirmation ; elle énonce un fait et ne propose rien.",
+   "먹어시다": "먹어시다 n'est pas une vraie forme ; un radical à consonne prend 읍시다 : 먹읍시다.",
+   "먹읍까요": "먹읍까요 combine 읍 et 까요, ce qui n'est pas une vraie forme ; pour proposer, dites 먹읍시다.",
+   "먹읍세요": "먹읍세요 n'est pas une vraie forme ; pour proposer, dites 먹읍시다.",
+   "공부하세요": "공부하세요 demande poliment à l'interlocuteur d'étudier ; il ne propose pas d'étudier ensemble.",
+   "공부합니까": "공부합니까 est une question formelle, pas une proposition ; la phrase suggère d'étudier ensemble.",
+   "공부합니다": "공부합니다 énonce un fait ; il ne propose pas de faire quelque chose ensemble.",
+   "합니까": "합니까 est une question formelle ; la réunion s'ouvre par une proposition, donc 합시다 convient.",
+   "하십니까": "하십니까 est une question honorifique formelle ; ici le locuteur propose, donc 합시다 est nécessaire.",
+   "해서": "해서 signifie 'et donc' ou 'parce que' et relie des propositions ; il ne propose pas.",
+   "쉬세요": "쉬세요 dit poliment à l'interlocuteur de se reposer ; la phrase propose de se reposer ensemble, donc 쉽시다.",
+   "쉬읍시다": "쉬읍시다 ajoute 읍 à un radical à voyelle ; un radical à voyelle prend ㅂ시다 : 쉽시다.",
+   "쉽니까": "쉽니까 est une question formelle ('vous reposez-vous ?'), pas une proposition ; 쉽시다 est nécessaire."
+  }
  },
  "honorific-verbs": {
   "t": "드시다 / 주무시다 / 계시다 – honorifiques",
-  "x": "Certains verbes ont un équivalent respectueux pour le sujet : 먹다 / 마시다 → 드시다, 자다 → 주무시다, 있다 (être quelque part) → 계시다. En langage poli : 드세요, 주무세요, 계세요. \"할아버지는 방에 계세요.\" (Grand-père est dans sa chambre.) \"할머니가 주무세요.\" (Grand-mère dort.) \"많이 드세요.\" (Servez-vous bien.) Jamais pour soi-même. Quand une personne respectée possède quelque chose, c'est 있으시다, pas 계시다."
+  "x": "Certains verbes ont un mot respectueux distinct pour le sujet : 먹다 / 마시다 → 드시다, 자다 → 주무시다, 있다 (se trouver quelque part) → 계시다. En style poli : 드세요, 주무세요, 계세요. \"할아버지는 방에 계세요.\" (Grand-père est dans sa chambre.) \"할머니가 주무세요.\" (Grand-mère dort.) \"많이 드세요.\" (Mangez beaucoup, je vous en prie.) Ne les employez jamais pour vous-même. Quand une personne respectée possède quelque chose, on dit 있으시다, pas 계시다. Au passé, ajoutez 시 avant 었 : 드셨어요, 주무셨어요. La forme formelle est 계십니다. Si vous ajoutez seulement 시 à 먹다, vous obtenez 먹으세요, grammaticalement correct mais moins respectueux.",
+  "mw": [
+   "Pour une personne respectée qui se trouve quelque part, employez 계세요, et non 있어요.",
+   "Pour manger, le mot honorifique est 드세요 ; 먹으세요 est grammatical mais moins respectueux."
+  ],
+  "ow": {
+   "있어요": "있어요 est la forme ordinaire ; pour un grand-père respecté qui se trouve quelque part, employez 계세요.",
+   "있으세요": "있으세요 signifie qu'une personne respectée 'possède' quelque chose ; pour se trouver dans un lieu, on emploie 계세요.",
+   "있다": "있다 est la forme du dictionnaire au registre ordinaire ; une personne respectée qui se trouve quelque part demande 계세요.",
+   "잤어요": "잤어요 est le passé ordinaire ; pour une mère respectée qui dort en ce moment, employez 주무세요.",
+   "잔다": "잔다 est la forme familière ordinaire ; elle ne montre pas de respect envers votre mère, donc on emploie 주무세요.",
+   "자고": "자고 est la forme de liaison ordinaire ; elle ne montre pas de respect, et la phrase exige 주무세요.",
+   "먹었어요": "먹었어요 est le passé ordinaire ; en interrogeant un professeur, employez l'honorifique 드셨어요.",
+   "먹었어": "먹었어 est un passé familier ; il est trop simple pour un professeur, qui demande 드셨어요.",
+   "먹겠어요": "먹겠어요 exprime la volonté ou une supposition et n'est pas respectueux ; à un professeur, dites 드셨어요.",
+   "마셔": "마셔 est la forme familière de 마시다 ; à une grand-mère, employez l'honorifique 드세요.",
+   "먹어": "먹어 est la forme familière de 먹다 ; à une personne respectée, employez 드세요.",
+   "먹어요": "먹어요 est la forme polie ordinaire ; pour une personne respectée, employez l'honorifique 드세요.",
+   "자요": "자요 est la forme polie ordinaire ; pour votre père respecté, employez 주무셨어요 (honorifique passé).",
+   "주무세요": "주무세요 est l'honorifique du présent ; la nuit dernière est au passé, donc 주무셨어요 est nécessaire.",
+   "계셨습니다": "계셨습니다 est l'honorifique passé de 있다 ; la phrase dit 'est au bureau maintenant', ce qui demande 계십니다.",
+   "있습니다": "있습니다 est la forme formelle ordinaire ; pour un président d'entreprise, employez l'honorifique 계십니다.",
+   "있으십니다": "있으십니다 signifie que la personne respectée possède quelque chose ; pour être au bureau, on emploie 계십니다."
+  }
  },
  "humble-deurida": {
   "t": "드리다 / 께 – donner avec humilité",
-  "x": "Pour donner à une personne respectée, employez 드리다 au lieu de 주다 et 께 au lieu de 에게 / 한테. Cela abaisse le donneur et honore le receveur : \"할머니께 선물을 드렸어요.\" (J'ai offert un cadeau à ma grand-mère.) \"선생님께 말씀드렸어요.\" (Je l'ai dit à mon professeur.) \"차 한 잔 드릴게요.\" (Je vous apporte une tasse de thé.) Ne confondez pas 드리다 (donner, humble) et 드시다 (manger, boire, honorifique). Quand la personne respectée vous donne : 주시다."
+  "x": "Quand vous donnez quelque chose à une personne respectée, employez 드리다 au lieu de 주다 et 께 au lieu de 에게 / 한테. Cela abaisse celui qui donne et honore celui qui reçoit : \"할머니께 선물을 드렸어요.\" (J'ai offert un cadeau à ma grand-mère.) \"선생님께 말씀드렸어요.\" (J'en ai parlé à mon professeur.) \"차 한 잔 드릴게요.\" (Je vous apporte une tasse de thé.) Il s'ajoute aussi aux verbes d'aide : 도와 드릴까요? (Puis-je vous aider ?) Ne confondez pas 드리다 (donner, humble) et 드시다 (manger ou boire, honorifique). Quand une personne respectée vous donne quelque chose, dites 주시다.",
+  "mw": [
+   "Pour une personne respectée, employez 께 et 드리다 : 할머니께 드렸어요, et non 할머니에게 줬어요.",
+   "드리다 s'emploie pour votre propre action envers elle ; 주셨어요 ferait d'elle celle qui donne."
+  ],
+  "ow": {
+   "주셨어요": "주셨어요 est l'honorifique de 주다 et signifie que la personne respectée a donné ; ici c'est vous qui donnez, donc 드렸어요.",
+   "줬다": "줬다 est le passé ordinaire de 주다 ; à une grand-mère, il faut l'humble 드렸어요.",
+   "줬어요": "줬어요 est le passé poli de 주다 ; à une personne respectée, il faut l'humble 드렸어요.",
+   "에게": "에게 est la particule ordinaire du destinataire ; pour un professeur ou un parent, employez l'honorifique 께.",
+   "에서": "에서 marque un lieu ou une origine ; il ne marque pas la personne que vous saluez, ce qui demande 께.",
+   "한테": "한테 est la particule familière du destinataire ; pour une personne respectée, employez 께.",
+   "줄게요": "줄게요 promet de donner en langage ordinaire ; à une personne respectée, employez 드릴게요.",
+   "주세요": "주세요 demande à l'interlocuteur de donner ; ici vous proposez de l'aide, donc 드릴게요.",
+   "드리셨어요": "드리셨어요 mêle l'humble 드리다 et l'honorifique 시 ; on ne peut pas s'honorer soi-même, donc 드렸어요.",
+   "께서": "께서 est la particule honorifique du sujet ; ici les parents reçoivent l'appel, donc 께 est nécessaire.",
+   "를": "를 est une particule de l'objet ; les parents sont les destinataires de l'appel, donc l'honorifique 께 est nécessaire.",
+   "주실까요": "주실까요 demande si la personne respectée va donner ; vous proposez de porter le sac, donc 드릴까요.",
+   "줄래": "줄래 est une question familière 'tu me donnes ?' ; à un professeur vous proposez, donc 드릴까요."
+  }
  },
  "informal-banmal": {
   "t": "반말 – le langage familier",
-  "x": "Le 반말 consiste souvent à retirer 요 de la forme polie : 먹어요 → 먹어, 가요 → 가. 이에요 / 예요 devient 이야 / 야, et 저 devient 나. On l'emploie entre amis proches du même âge, avec les plus jeunes et les enfants : \"밥 먹어?\" (Tu manges ?) \"이건 내 가방이야.\" (C'est mon sac.) \"내일 보자.\" (À demain.) Le « oui » familier est 응, pas 네. L'employer sans accord avec un inconnu ou un aîné est impoli."
+  "x": "Le 반말 consiste généralement à retirer 요 de la forme polie : 먹어요 → 먹어, 가요 → 가. 이에요 / 예요 devient 이야 / 야, et 저 devient 나. On l'emploie avec des amis proches du même âge, des plus jeunes et des enfants : \"밥 먹어?\" (Tu manges ?) \"이건 내 가방이야.\" (C'est mon sac.) \"내일 보자.\" (À demain.) Le 'oui' familier est 응, pas 네. Employer le 반말 avec un inconnu ou une personne plus âgée sans accord est impoli. Beaucoup demandent d'abord 말 놓아도 돼요?, alors demandez avant de passer au 반말. Les ordres perdent aussi 요 : 앉아, 와, 해. L'humble 저 et 제 cèdent la place à 나 et 내.",
+  "mw": [
+   "Le 반말 supprime le 요 de politesse : 밥 먹어?, et non 밥 먹어요?.",
+   "En 반말, 'mon' se dit 내, et non l'humble 제 : 내 가방이야."
+  ],
+  "ow": {
+   "세요": "세요 est la terminaison honorifique polie ; le 반말 avec un ami la supprime et utilise la forme simple en -어.",
+   "습니까": "습니까 est une question polie formelle ; le 반말 utilise la forme simple en -어.",
+   "요": "요 est la terminaison polie que le 반말 supprime ; la phrase exige la terminaison simple du verbe.",
+   "옵니다": "옵니다 est une affirmation formelle ; parler familièrement à un petit frère ou une petite sœur demande le simple 와.",
+   "오세요": "오세요 est la demande honorifique polie ; à un cadet, employez le simple 와.",
+   "오십시오": "오십시오 est une demande très formelle ; à un cadet, employez le simple 와.",
+   "갑니다": "갑니다 est une affirmation formelle ; une affirmation familière utilise le simple 가.",
+   "가세요": "가세요 est la forme honorifique polie ; une affirmation familière utilise le simple 가.",
+   "가십시오": "가십시오 est une demande très formelle ; une affirmation familière utilise le simple 가.",
+   "해요": "해요 est la forme polie ; le 반말 supprime 요 et utilise le simple 해.",
+   "하세요": "하세요 est la forme honorifique polie ; à un ami, employez le simple 해.",
+   "합니까": "합니까 est une question formelle ; à un ami, employez le simple 해.",
+   "앉아요": "앉아요 est la forme polie ; à un cadet, le 반말 utilise le simple 앉아.",
+   "앉으십시오": "앉으십시오 est une demande très formelle ; à un cadet, employez le simple 앉아.",
+   "앉으세요": "앉으세요 est la demande honorifique polie ; à un cadet, employez le simple 앉아.",
+   "먹습니다": "먹습니다 est une affirmation formelle ; à un ami proche, le 반말 utilise le simple 먹어.",
+   "먹어요": "먹어요 est la forme polie ; à un ami proche, le 반말 supprime 요 et utilise le simple 먹어.",
+   "드세요": "드세요 est la demande honorifique adressée à quelqu'un d'autre qui mange ; le locuteur parle de son propre repas, donc 먹어."
+  }
  },
  "request-julrae": {
   "t": "-아 / -어 줄래요? – tu veux bien ?",
-  "x": "Mettez le verbe en -아 / -어 et ajoutez 줄래요 pour demander à l'interlocuteur s'il veut bien faire quelque chose pour vous : 닫아 줄래요, 도와 줄래요, 해 줄래요. \"문 좀 닫아 줄래요?\" (Tu veux bien fermer la porte ?) \"이것 좀 도와 줄래요?\" (Pourrais-tu m'aider ?) C'est amical et poli, pour les gens de votre âge ou plus jeunes. Avec les aînés ou les clients, -아 / -어 주시겠어요, plus déférent. 좀 adoucit."
+  "x": "Formez le -아 / -어 puis ajoutez 줄래요 pour demander si l'interlocuteur veut bien faire quelque chose pour vous : 닫아 줄래요, 도와 줄래요, 해 줄래요. \"문 좀 닫아 줄래요?\" (Tu peux fermer la porte ?) \"이것 좀 도와 줄래요?\" (Pourriez-vous m'aider pour ceci ?) C'est amical et poli, adapté aux personnes de votre âge ou plus jeunes. Avec des amis proches, supprimez 요 et dites 줄래 : \"전화 좀 받아 줄래?\" (Tu peux répondre au téléphone ?) Avec des aînés ou des clients, employez -아 / -어 주시겠어요, plus déférent. Ajouter 좀 adoucit la demande. La phrase se termine par une intonation montante, car c'est une question.",
+  "mw": [
+   "Ne combinez pas 주세요 et 줄래요 ; choisissez une seule terminaison : 닫아 줄래요?",
+   "줄게요 propose de faire quelque chose pour l'autre ; pour le lui demander, employez 줄래요."
+  ],
+  "ow": {
+   "주세": "주세 n'est qu'une partie de 주세요 ; pour demander la bonne volonté, la terminaison doit être 줄래요.",
+   "줄게요": "줄게요 signifie 'je le ferai pour vous' ; pour demander à quelqu'un d'autre, il faut 줄래요.",
+   "줘서요": "줘서요 donne une raison ('parce que j'ai donné') ; il ne demande pas de service.",
+   "주러요": "주러요 n'est pas une vraie terminaison ; la forme de la demande est 줄래요.",
+   "줘서": "줘서 signifie 'parce que j'ai donné' ; c'est une proposition de cause et non une demande.",
+   "주러": "주러 signifie 'afin de donner' ; il exprime un but, pas une demande, donc 줄래요 est nécessaire.",
+   "줄게": "줄게 signifie 'je le ferai pour toi' en langage familier ; pour demander à quelqu'un, il faut 줄래."
+  }
  },
  "soft-neunde": {
   "t": "-는데요 / -(으)ㄴ데요 – finale adoucie",
-  "x": "Les verbes, 있다, 없다 et les passés prennent 는데요 ; les adjectifs ㄴ데요 ou 은데요 ; les noms 인데요. La phrase reste ouverte, donne un contexte et attend une réaction : un refus paraît plus doux. \"지금 바쁜데요.\" (C'est que je suis occupé là…) \"저는 잘 모르는데요.\" (Je ne sais pas trop…) \"여보세요, 민수 씨 있는데요.\" (Allô, Minsu est là, mais…) N'écrivez pas 바쁘는데요 : 바쁘다 est un adjectif."
+  "x": "Les verbes, 있다, 없다 et les formes du passé prennent 는데요 ; les adjectifs prennent ㄴ데요 ou 은데요 ; les noms prennent 인데요. La phrase reste ouverte : elle donne le contexte et attend une réaction, ce qui adoucit un refus ou un fait : \"지금 바쁜데요.\" (Je suis occupé en ce moment, mais...) \"저는 잘 모르는데요.\" (Je ne suis pas vraiment sûr...) \"여보세요, 민수 씨 있는데요.\" (Allô, Minsu est là, mais...) N'écrivez pas 바쁘는데요 : 바쁘다 est un adjectif. L'intonation compte : un ton légèrement montant appelle une réponse, et cette terminaison sert souvent à engager la conversation.",
+  "mw": [
+   "바쁘다 est un adjectif, il prend donc ㄴ데요 : 바쁜데요, et non 바쁘는데요.",
+   "Un verbe prend 는데요 avec un 는 complet : 오는데요, et non 온데요."
+  ],
+  "ow": {
+   "서": "서 donne une raison quand il s'ajoute à certains radicaux (-아서) ; la terminaison d'adoucissement ici est 데요.",
+   "다": "다 est la terminaison d'affirmation simple ; la phrase reste ouverte grâce à l'adoucissement 데요.",
+   "요": "요 seul rend la phrase polie, mais n'ajoute pas la nuance d'adoucissement ; 데요 le fait.",
+   "게": "게 transforme un adjectif en adverbe ; la terminaison ouverte et adoucissante ici est 데요.",
+   "데다": "데다 n'est pas une vraie terminaison après un radical d'adjectif ; la terminaison d'adoucissement est 데요.",
+   "데도": "데도 signifie 'même si' et relie deux propositions ; la terminaison d'adoucissement est 데요.",
+   "데서": "데서 signifie 'à un endroit' (par ex. 가는 데서) ; la terminaison d'adoucissement est 데요."
+  }
  },
  "surprise-neyo": {
   "t": "-네요 – constat, surprise",
-  "x": "Ajoutez 네요 à tout radical quand vous venez de remarquer quelque chose et réagissez. Les radicaux en ㄹ le perdent (멀다 → 머네요) ; au passé : -았네요 / -었네요. \"한국어를 잘하시네요.\" (Oh, vous parlez bien coréen !) \"밖에 눈이 오네요.\" (Tiens, il neige.) \"벌써 열두 시네요.\" (Il est déjà midi.) Pour ce que vous percevez à l'instant, pas pour des faits connus de longue date ni pour vos propres projets."
+  "x": "Ajoutez 네요 à n'importe quel radical quand vous venez de remarquer quelque chose et y réagissez. Les radicaux en ㄹ perdent le ㄹ (멀다 → 머네요) ; le passé est -았네요 / -었네요, avec la contraction habituelle (크다 → 컸네요). \"한국어를 잘하시네요.\" (Oh, vous parlez bien coréen !) \"밖에 눈이 오네요.\" (Tiens, il neige.) \"벌써 열두 시네요.\" (Il est déjà midi.) Employez-le pour ce que vous vivez à l'instant, pas pour des faits connus depuis longtemps, ni pour vos propres projets. Le ton est chaleureux et montre souvent de l'admiration ou une légère surprise. Les radicaux n'ont besoin ni de 다 ni de 어 : 덥네요, 맛있네요.",
+  "mw": [
+   "네요 se fixe directement au radical ; n'ajoutez ni 다 ni 어 : 좋네요, et non 좋다요.",
+   "Le passé est le contracté 컸네요, et non 크었네요."
+  ],
+  "ow": {
+   "습니다": "습니다 est une affirmation formelle d'un fait ; il n'exprime pas l'idée de remarquer quelque chose à l'instant.",
+   "다요": "다요 n'est pas une vraie terminaison ; la terminaison de constat 네요 se fixe directement au radical.",
+   "어서": "어서 donne une raison ('parce que') ; il n'exprime pas le fait de remarquer quelque chose.",
+   "아서": "아서 donne une raison ('parce que') ; il n'exprime pas le fait de remarquer quelque chose.",
+   "어요": "어요 est une affirmation polie ordinaire ; il n'exprime pas le fait de remarquer quelque chose.",
+   "덥다요": "덥다요 n'est pas une vraie terminaison ; la terminaison de constat se fixe directement au radical : 덥네요.",
+   "덥아요": "덥아요 ignore l'irrégularité en ㅂ ; 덥다 devient 더워요, et le constat demande 덥네요.",
+   "덥어요": "덥어요 ignore l'irrégularité en ㅂ ; 덥다 devient 더워요, et le constat demande 덥네요.",
+   "오다요": "오다요 n'est pas une vraie terminaison ; la terminaison de constat 네요 se fixe directement au radical : 오네요.",
+   "오아요": "오아요 n'est pas une vraie contraction ; 오다 devient 와요, et le constat demande 오네요.",
+   "컸다요": "컸다요 n'est pas une vraie terminaison ; la forme du constat au passé est 컸네요.",
+   "컸아요": "컸아요 n'est pas une vraie forme ; la forme du constat au passé est 컸네요.",
+   "크었네요": "크었네요 omet la contraction de 크 + 었 ; la forme correcte est 컸네요.",
+   "맛있으네요": "맛있으네요 ajoute 으 là où il n'en faut pas ; 네요 se fixe directement : 맛있네요.",
+   "맛있다요": "맛있다요 n'est pas une vraie terminaison ; la terminaison de constat est 맛있네요.",
+   "맛있아요": "맛있아요 n'est pas une vraie forme ; 맛있다 prend 어요, et le constat demande 맛있네요."
+  }
  },
  "guess-l-geot-gata": {
   "t": "-(으)ㄹ 것 같아요 – sans doute",
