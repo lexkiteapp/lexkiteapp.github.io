@@ -1,239 +1,239 @@
 {
  "etre-present": {
   "t": "Être: olmak",
-  "x": "\"être\" 'olmak' demektir: \"je suis\", \"tu es\", \"il est\", \"nous sommes\", \"vous êtes\", \"ils sont\". Kimlik, köken, meslek ve tarif için kullanılır. Ezberleyin, Fransızcadaki en sık kullanılan fiildir. Örnekler: \"je suis\", \"nous sommes\", \"ils sont\"."
+  "x": "\"être\" 'olmak' demektir: \"je suis\", \"tu es\", \"il est\", \"nous sommes\", \"vous êtes\", \"ils sont\". Özneyi bir isim ya da sıfata bağlar: kimlik, köken, meslek ve tanım için kullanılır: \"elle est médecin\". Yaş ve açlık için kullanılan \"avoir\" ile karıştırmayın. Sık yapılan hata: yaş için être kullanıp 'yirmi yaşındayım' demek; Fransızca \"j'ai vingt ans\" der. Biçimleri ezberleyin, en sık kullanılan fiildir. Örnekler: \"je suis\", \"nous sommes\", \"ils sont\"."
  },
  "avoir-present": {
   "t": "Avoir: sahip olmak",
-  "x": "\"avoir\" 'sahip olmak' demektir: \"j'ai\", \"tu as\", \"il a\", \"nous avons\", \"vous avez\", \"ils ont\". Daha sonra passé composé'yi de kurar. Ünlü sesten önce \"j'ai\" biçimindeki ünlü düşmesine dikkat edin. Örnekler: \"j'ai\", \"elle a\", \"nous avons\"."
+  "x": "\"avoir\" 'sahip olmak' demektir: \"j'ai\", \"tu as\", \"il a\", \"nous avons\", \"vous avez\", \"ils ont\". Sahipliğin yanında yaş, açlık, susuzluk ve korkuyu da anlatır: \"j'ai vingt ans\", \"elle a faim\". Daha sonra passé composé'yi de kurar. Ünlüden önce \"j'ai\" elisyonuna dikkat. Sık yapılan hata: yaş için \"être\" kullanmak; Fransızca kelimesi kelimesine 'yirmi yılım var' der. \"tu as\" sonundaki s'yi atmayın. Örnekler: \"j'ai\", \"elle a\", \"nous avons\"."
  },
  "il-y-a": {
   "t": "Il y a: var",
-  "x": "\"il y a\" var olan bir şeyi tanıtır; tekil de çoğul da olur ve hiç değişmez: \"il y a un livre\", \"il y a des livres\". Olumsuz: \"il n'y a pas de livre\". Soru: \"y a-t-il\" ya da \"est-ce qu'il y a\". Örnekler: \"il y a un café\", \"il n'y a pas de lait\"."
+  "x": "\"il y a\" tekil ya da çoğul bir şeyin var olduğunu bildirir ve hiç değişmez: \"il y a un livre\", \"il y a des livres\". Olumsuz: \"il n'y a pas de livre\". Soru: \"y a-t-il\" ya da \"est-ce qu'il y a\". Bir yerde bir şeyin bulunduğunu söylemek için kullanılır; zaten gösterilen bir şeyi tanıtmak için \"c'est\" kullanılır. Sık yapılan hata: İngilizce 'there are' gibi fiili çoğul yapmak; \"il y a des livres\" deyin. Olumsuzdan sonra \"de\" kalır. Örnekler: \"il y a un café\", \"il n'y a pas de lait\"."
  },
  "art-defini": {
   "t": "Belirli tanımlıklar",
-  "x": "\"le\" (eril), \"la\" (dişil), \"l'\" (ünlüden önce) ve \"les\" (çoğul) 'the' anlamına gelir. Fransızca genel fikirlerde de bunları kullanır: \"j'aime la musique\" 'müzikten hoşlanırım' demektir. Örnekler: \"le café\", \"la pomme\", \"les enfants\"."
+  "x": "\"le\" (eril), \"la\" (dişil), \"l'\" (ünlüden önce) ve \"les\" (çoğul) belirli tanımlıktır. Fransızca bunları genel kavramlar için de kullanır: \"j'aime la musique\" 'müziği severim' demektir. Her iki tarafın bildiği belirli bir şey için ya da sevme fiillerinden sonra tüm bir tür için belirli tanımlık kullanılır; yeni bir şey için \"un\" ya da \"une\". Sık yapılan hata: tanımlığı atmak; \"j'aime les chats\" deyin, 'j'aime chats' demeyin. \"l'\" her iki cins için de geçerlidir. Örnekler: \"le café\", \"la pomme\", \"les enfants\"."
  },
  "art-indefini": {
   "t": "Belirsiz tanımlıklar",
-  "x": "\"un\" (eril), \"une\" (dişil) ve \"des\" (çoğul) 'bir' ya da 'bazı' demektir. Yeni bir şeyi tanıtır: \"j'ai un frère et des cousins\". \"des\" Türkçede çoğu zaman karşılanmaz. Örnekler: \"un frère\", \"une sœur\", \"des amis\"."
+  "x": "\"un\" (eril), \"une\" (dişil) ve \"des\" (çoğul) 'bir' ya da 'bazı' anlamına gelir. Yeni bir şeyi tanıtırlar: \"j'ai un frère et des cousins\". \"des\" çoğu zaman Türkçeye çevrilmez. Şey bilinir olunca \"le\", \"la\" ya da \"les\" kullanın. Sık yapılan hata: çoğul isimlerden önce \"des\" atmak; \"j'ai des amis\" deyin, 'j'ai amis' demeyin. Tanımlığı ismin cinsine göre seçin: \"une\" ile \"sœur\" gider. Örnekler: \"un frère\", \"une sœur\", \"des amis\"."
  },
  "gender-nouns": {
   "t": "Eril mi, dişil mi?",
-  "x": "Her isim ya eril ya dişildir. Sonekler yardımcı olur: \"-tion\", \"-té\", \"-ette\" çoğunlukla dişil; \"-ment\", \"-age\", \"-eau\" çoğunlukla eril. İsmi hep tanımlığıyla öğrenin: \"la ville\", \"le village\". Örnekler: \"le village\", \"la ville\", \"la question\"."
+  "x": "Her isim eril ya da dişildir. Sonekler yardım eder: \"-tion\", \"-té\", \"-ette\" çoğunlukla dişil; \"-ment\", \"-age\", \"-eau\" çoğunlukla eril. İsmi her zaman tanımlığıyla öğrenin: \"la ville\", \"le village\". Sonekler kural değil, eğilimdir: \"la plage\" dişil, \"le musée\" eriltir. Sık yapılan hata: cinsi İngilizceden ya da anlamdan tahmin edip 'le question' yazmak; doğrusu \"la question\". Örnekler: \"le village\", \"la ville\", \"la question\"."
  },
  "plural-regular": {
   "t": "Çoğul: -s ekle",
-  "x": "Çoğu çoğul \"-s\" alır ve bu okunmaz: \"un ami\", \"des amis\". Zaten \"-s\", \"-x\" veya \"-z\" ile biten isimler değişmez: \"un pays\", \"des pays\". Çoğulu yalnızca tanımlık ve liaison belli eder. Örnekler: \"deux sœurs\", \"trois amis\"."
+  "x": "Çoğu çoğul \"-s\" alır ve bu okunmaz: \"un ami\", \"des amis\". Zaten \"-s\", \"-x\" ya da \"-z\" ile bitenler değişmez: \"un pays\", \"des pays\". Dinlerken çoğulu yalnızca tanımlık ve liaison belli eder. Yazıda s'yi isme ve sıfatına da ekleyin. Sık yapılan hata: okunmadığı için yazılı s'yi unutmak, 'trois ami'; \"trois amis\" yazın. \"un nez\" ile \"des nez\" aynı kalır. Örnekler: \"deux sœurs\", \"trois amis\"."
  },
  "plural-irregular": {
   "t": "Düzensiz çoğullar",
-  "x": "\"-al\" ile biten isimler \"-aux\" olur: \"un journal\", \"des journaux\". \"-eau\" ve \"-eu\" ile bitenler \"-x\" alır: \"un bateau\", \"des bateaux\", \"un jeu\", \"des jeux\". \"un festival, des festivals\" gibi az sayıdaki istisnayı öğrenin. Örnekler: \"des journaux\", \"des bateaux\", \"des cheveux\"."
+  "x": "\"-al\" ile biten isimler \"-aux\" olur: \"un journal\", \"des journaux\". \"-eau\" ve \"-eu\" ile bitenler \"-x\" alır: \"un bateau\", \"des bateaux\", \"un jeu\", \"des jeux\". \"un festival, des festivals\" gibi az sayıdaki istisnayı öğrenin. Diğer isimler normal \"-s\" alır. Sık yapılan hata: yalnızca s eklemek, 'des journals' ya da 'des bateaus'; \"des journaux\" ve \"des bateaux\" yazın. Ayrıca \"un cheval\" çoğulda \"des chevaux\" olur. Örnekler: \"des journaux\", \"des bateaux\", \"des cheveux\"."
  },
  "elision-basic": {
   "t": "Ünlüden önce düşme",
-  "x": "\"le\", \"la\", \"je\", \"ne\", \"de\", \"que\", \"se\" gibi kısa sözcükler ünlü veya sessiz h'den önce ünlülerini kaybeder ve kesme işareti alır: \"l'école\", \"j'aime\", \"n'aime pas\", \"qu'elle\". \"les\" ve \"un\" asla düşmez. Örnekler: \"l'école\", \"j'aime\", \"qu'elle\"."
+  "x": "\"le\", \"la\", \"je\", \"ne\", \"de\", \"que\", \"se\" gibi kısa sözcükler ünlüden ya da okunmayan h'den önce ünlülerini düşürür ve kesme işareti alır: \"l'école\", \"j'aime\", \"n'aime pas\", \"qu'elle\". \"les\" ve \"un\" asla düşmez. Ünsüzden önce sözcük tam kalır: \"je parle\". Sık yapılan hata: elisyonu atlamak, 'je aime' ya da 'le hôtel'; \"j'aime\" ve \"l'hôtel\" yazın. Okunmayan h elisyon yapar, okunan h yapmaz: \"le haricot\". Örnekler: \"l'école\", \"j'aime\", \"qu'elle\"."
  },
  "contractions-au-du": {
   "t": "au, aux, du, des",
-  "x": "\"à + le\" \"au\", \"à + les\" \"aux\", \"de + le\" \"du\", \"de + les\" \"des\" olur. \"la\" ve \"l'\" ile bir şey değişmez: \"à la gare\", \"de la gare\". Asla \"à le\" ya da \"de le\" yazmayın. Örnekler: \"au marché\", \"aux voisins\", \"du professeur\"."
+  "x": "\"à + le\" \"au\", \"à + les\" \"aux\", \"de + le\" \"du\", \"de + les\" \"des\" olur. \"la\" ve \"l'\" ile değişen bir şey yoktur: \"à la gare\", \"de la gare\". Hiçbir zaman \"à le\" ya da \"de le\" yazmayın. Kaynaştırma konuşmada da yazıda da her zaman yapılır. Sık yapılan hata: 'nın' anlamındaki \"du\" ile 'biraz' anlamındaki bölme tanımlığını karıştırmak; bağlam belirler, \"du professeur\" 'öğretmenin' demektir. Bir diğer hata: \"à l'école\" değiştirilmez. Örnekler: \"au marché\", \"aux voisins\", \"du professeur\"."
  },
  "partitif": {
   "t": "Bölümlük: biraz",
-  "x": "Sayılamayan bir şeyin miktarını anlatmak için \"du\" (eril), \"de la\" (dişil), \"de l'\" (ünlü) veya \"des\" (çoğul) kullanılır: \"je prends du café\". Türkçede burada çoğu zaman sözcük yoktur, Fransızcada her zaman vardır. Örnekler: \"du pain\", \"de la salade\", \"des légumes\"."
+  "x": "Sayamadığınız bir şeyin miktarını anlatmak için \"du\" (eril), \"de la\" (dişil), \"de l'\" (ünlü) ya da \"des\" (çoğul) kullanın: \"je prends du café\". Türkçede çoğu zaman karşılığı yoktur, Fransızcada her zaman gerekir. Bir maddeden 'biraz' için kullanılır; şeyi genel olarak anlatmak için \"le\", \"la\" ya da \"les\". Sık yapılan hata: atlamak, 'je mange pain'; \"je mange du pain\" deyin. Olumsuzdan sonra \"de\" olur: \"je ne mange pas de pain\". Örnekler: \"du pain\", \"de la salade\", \"des légumes\"."
  },
  "de-negation": {
   "t": "Olumsuzluk + de",
-  "x": "\"ne… pas\", \"jamais\", \"plus\" sonrasında belirsiz veya bölümlük tanımlık \"de\" olur: \"j'ai un chat\" -> \"je n'ai pas de chat\". İstisna: \"être\" sonrasında tanımlık kalır: \"ce n'est pas un chat\". Örnekler: \"pas de voiture\", \"jamais de viande\"."
+  "x": "\"ne… pas\", \"jamais\", \"plus\" sonrasında belirsiz ya da bölme tanımlığı \"de\" olur: \"j'ai un chat\" cümlesi \"je n'ai pas de chat\" olur. İstisna: \"être\" sonrasında tanımlık kalır: \"ce n'est pas un chat\". Ünlüden önce \"de\" \"d'\" olur: \"il n'a pas d'amis\". Sık yapılan hata: tanımlığı korumak, 'je n'ai pas un chat'; \"je n'ai pas de chat\" deyin. Kural belirli tanımlıklara uygulanmaz: \"je n'aime pas le café\". Örnekler: \"pas de voiture\", \"jamais de viande\"."
  },
  "adj-agreement": {
   "t": "Sıfat uyumu",
-  "x": "Sıfatlar isme uyar: dişil için \"-e\", çoğul için \"-s\" eklenir. \"grand\", \"grande\", \"grands\", \"grandes\". \"-e\" ile bitenler dişilde aynı kalır: \"un garçon sympa\", \"une fille sympa\". Örnekler: \"elle est grande\", \"ils sont petits\"."
+  "x": "Sıfatlar isme uyar: dişil için \"-e\", çoğul için \"-s\" eklenir. \"grand\", \"grande\", \"grands\", \"grandes\". Zaten -e ile bitenler dişilde aynı kalır, \"sympa\" ise hiç değişmez: \"un garçon sympa\", \"une fille sympa\". Uyum \"être\" sonrasında da geçerlidir: sıfat özneye uyar. Sık yapılan hata: eril bırakmak, 'elle est grand'; \"elle est grande\" yazın. Örnekler: \"elle est grande\", \"ils sont petits\"."
  },
  "adj-position": {
   "t": "Sıfat nereye gider?",
-  "x": "Çoğu sıfat isimden sonra gelir: \"une robe bleue\". Kısa ve sık birkaçı öne gelir: güzellik, yaş, iyilik, boyut (\"beau, jeune, bon, grand, petit\"): \"un petit chien\". \"beau\"nun \"bel\" ve \"belle\" biçimleri vardır. Örnekler: \"une belle maison\", \"une maison blanche\"."
+  "x": "Çoğu sıfat isimden sonra gelir: \"une robe bleue\". Kısa ve sık kullanılan birkaçı önce gelir: güzellik, yaş, iyilik, boyut (\"beau, jeune, bon, grand, petit\"): \"un petit chien\". \"beau\" için \"bel\" ve \"belle\" biçimleri vardır. Renkler ve uyruklar her zaman sonra gelir: \"un livre français\". Sık yapılan hata: İngilizce sırayı taklit etmek, 'une bleue robe'; \"une robe bleue\" yazın. Ünlüyle başlayan eril isimden önce \"bel\" kullanın: \"un bel arbre\". Örnekler: \"une belle maison\", \"une maison blanche\"."
  },
  "possessifs": {
   "t": "İyelik: mon, ma, mes",
-  "x": "İyelik sözcüğü sahibe değil, sahip olunan şeye uyar: \"mon père\", \"ma mère\", \"mes parents\". Ünlüyle başlayan dişil isimlerden önce \"mon\" gelir: \"mon amie\". Diğerleri: \"notre/nos\", \"votre/vos\", \"leur/leurs\". Örnekler: \"mon père\", \"ma mère\", \"leurs chats\"."
+  "x": "İyelik sözcüğü sahibe değil, sahip olunan şeye uyar: \"mon père\", \"ma mère\", \"mes parents\". Ünlüden önce dişil isimler \"mon\" alır: \"mon amie\". Diğerleri: \"notre/nos\", \"votre/vos\", \"leur/leurs\". Bu yüzden 'onun annesi' hem erkek hem kadın için \"sa mère\" olur. Sık yapılan hata: sahibin cinsine göre seçmek, 'son mère'; \"sa mère\" deyin. tu ile \"ton\" ve \"ta\", vous ile \"votre\" kullanın. Örnekler: \"mon père\", \"ma mère\", \"leurs chats\"."
  },
  "demonstratifs": {
   "t": "Bu, şu: ce, cette, ces",
-  "x": "\"ce\" (eril), \"cet\" (ünlüden önce eril), \"cette\" (dişil) ve \"ces\" (çoğul) 'bu' ya da 'şu' demektir. Karşıtlık için \"-ci\" veya \"-là\" eklenir: \"ce livre-ci\", \"ce livre-là\". Örnekler: \"ce livre\", \"cette veste\", \"ces enfants\"."
+  "x": "\"ce\" (eril), \"cet\" (ünlü ya da okunmayan h öncesi eril), \"cette\" (dişil) ve \"ces\" (çoğul, iki cins) 'bu' ya da 'şu' demektir ve isme uyar. Karşıtlık için \"-ci\" (yakın) ya da \"-là\" (uzak) ekleyin: \"ce livre-ci\", \"ce livre-là\". Örnekler: \"ce livre\", \"cette veste\", \"ces enfants\". Sık yapılan hata: 'ce arbre' ya da 'ce ami' yazmak. Ünlüden önce \"cet arbre\", \"cet ami\"; dişil isim \"cette amie\" alır. \"ces\" (bunlar) ile \"ses\" (onun) karıştırılmasın."
  },
  "pres-er": {
   "t": "Présent: -er fiilleri",
-  "x": "\"-er\" atılır ve \"-e, -es, -e, -ons, -ez, -ent\" eklenir: \"parler\" -> \"je parle\", \"tu parles\", \"il parle\", \"nous parlons\", \"vous parlez\", \"ils parlent\". Fransızca fiillerin yaklaşık yüzde 90'ı bu kalıba uyar. Örnekler: \"je parle\", \"nous parlons\", \"ils parlent\"."
+  "x": "\"-er\" kaldırılır ve \"-e, -es, -e, -ons, -ez, -ent\" eklenir: \"parler\" için \"je parle\", \"tu parles\", \"il parle\", \"nous parlons\", \"vous parlez\", \"ils parlent\". Fransızca fiillerin yaklaşık yüzde 90'ı bu kalıbı izler. -e, -es ve -ent sonları aynı okunur, yalnızca yazım değişir. Sık yapılan hata: mastarı korumak, 'je parler'; \"je parle\" deyin. Ünlüden önce \"je\" \"j'\" olur: \"j'aime\", \"j'habite\". Örnekler: \"je parle\", \"nous parlons\", \"ils parlent\"."
  },
  "pres-ir-re": {
   "t": "Présent: -ir ve -re fiilleri",
-  "x": "Düzenli \"-ir\" fiilleri \"-is, -is, -it, -issons, -issez, -issent\" alır: \"finir\", \"je finis\", \"nous finissons\". \"-re\" fiilleri \"-s, -s, -, -ons, -ez, -ent\" alır: \"vendre\", \"je vends\", \"il vend\". Örnekler: \"je finis\", \"nous finissons\", \"je vends\"."
+  "x": "Düzenli \"-ir\" fiilleri \"-is, -is, -it, -issons, -issez, -issent\" alır: \"finir\", \"je finis\", \"nous finissons\". \"-re\" fiilleri \"-s, -s, -, -ons, -ez, -ent\" alır: \"vendre\", \"je vends\", \"il vend\". \"il vend\" sonunda -t olmadığına dikkat. Sık yapılan hata: çoğulda -iss- atmak, 'nous finons'; doğrusu \"nous finissons\". Diğer örnekler: \"choisir\" için \"elle choisit\", \"attendre\" için \"tu attends\". Örnekler: \"je finis\", \"nous finissons\", \"je vends\"."
  },
  "pres-irreguliers": {
   "t": "Sık düzensiz fiiller",
-  "x": "Şunları öğrenin: \"aller\" (\"je vais, nous allons\"), \"faire\" (\"je fais, vous faites\"), \"prendre\" (\"je prends, ils prennent\") ve \"venir\" (\"je viens, ils viennent\"). \"vous faites\" ve \"ils font\" kalıbı bozar, dikkat. Örnekler: \"je vais\", \"nous faisons\", \"ils prennent\", \"vous venez\"."
+  "x": "\"aller\" (\"je vais, nous allons\"), \"faire\" (\"je fais, vous faites\"), \"prendre\" (\"je prends, ils prennent\") ve \"venir\" (\"je viens, ils viennent\") fiillerini öğrenin. \"vous faites\" ve \"ils font\" kalıbı bozar, dikkat edin. Sık yapılan hata: düzenliymiş gibi çekmek, 'vous faisez' ya da 'ils faisent'; \"vous faites\" ve \"ils font\" deyin. \"aller\" için de \"ils vont\" olur, 'ils allent' değil. Bu dört fiil çok sık geçer, bütün olarak ezberleyin. Örnekler: \"je vais\", \"nous faisons\", \"ils prennent\", \"vous venez\"."
  },
  "tu-vous": {
   "t": "Tu mu, vous mu?",
-  "x": "\"tu\"yu arkadaş, aile, çocuk ve yaşıtlarla kullanın. \"vous\"yu yabancılarla, yaşlılarla, mağazada, işte ve birden fazla kişiye hitap ederken her zaman kullanın. Emin değilseniz \"vous\" ile başlayın. Örnekler: \"tu viens\", \"vous venez\"."
+  "x": "\"tu\" arkadaşlar, aile, çocuklar ve akranlar için kullanılır. \"vous\" yabancılar, yaşlılar, mağazalar ve iş yeri için, ayrıca birden çok kişiye hitapta her zaman kullanılır. Emin değilseniz \"vous\" ile başlayın; karşı taraf sonra \"tu\" önerebilir. Fiil uymalıdır: \"vous\" tek kişiye bile \"-ez\" biçimini alır. Sık yapılan hata: 'vous viens' ya da 'tu venez'. \"tu viens\" ve \"vous venez\" deyin. Kibar rica: \"Vous avez l'heure, s'il vous plaît ?\" Örnekler: \"tu viens\", \"vous venez\"."
  },
  "on-nous": {
   "t": "On = biz",
-  "x": "Günlük Fransızcada \"on\", \"nous\" yerine geçer ama fiil üçüncü tekil kişide kalır: \"on va au cinéma\". \"On\" ayrıca 'insanlar' anlamına da gelir: \"en France, on mange du pain\". Örnekler: \"on va\", \"on mange\"."
+  "x": "Günlük Fransızcada \"on\", \"nous\" yerine geçer, ancak fiil üçüncü tekil kişide kalır: \"on va au cinéma\". \"On\" ayrıca 'insanlar genelde' anlamına gelir: \"en France, on mange du pain\". Resmi yazıda ve vurgu için \"nous\", konuşmada \"on\" kullanın. Sık yapılan hata: \"on\" sonrasında çoğul fiil kullanmak, 'on allons' ya da 'on vont'; doğrusu \"on va\" ve \"on mange\". Bir örnek daha: \"on parle français ici\". Birden çok kişiyi kastetse bile \"on\" her zaman tekildir. Örnekler: \"on va\", \"on mange\"."
  },
  "neg-ne-pas": {
   "t": "Olumsuzluk: ne … pas",
-  "x": "\"ne\" fiilden önce, \"pas\" fiilden sonra gelir: \"je ne parle pas\". Ünlüden önce \"ne\" \"n'\" olur: \"il n'aime pas\". Konuşmada \"ne\" sık atılır, ama doğru Fransızcada yazın. Örnekler: \"je ne parle pas\", \"il n'aime pas\"."
+  "x": "\"ne\" fiilden önce, \"pas\" fiilden sonra gelir: \"je ne parle pas\". Ünlüden önce \"ne\" \"n'\" olur: \"il n'aime pas\". Konuşmada \"ne\" çoğu zaman atılır, ama doğru yazıda kullanın. Sık yapılan hata: \"pas\"ı yanlış yere koymak, 'je ne pas parle'; ikili çekimli fiili çevreler. Önündeki zamir ikilinin içinde kalır: \"je ne le vois pas\". Olumsuzdan sonra \"un\", \"une\" ve \"des\" genellikle \"de\" olur: \"je n'ai pas de frère\". Örnekler: \"je ne parle pas\", \"il n'aime pas\"."
  },
  "q-est-ce-que": {
   "t": "Evet/hayır soruları",
-  "x": "En kolayı: sözcük sırasını koruyup sesi yükseltmek ya da soru işareti koymak: \"tu viens ?\". Daha resmi: başa \"est-ce que\" koymak: \"est-ce que tu viens ?\". Ünlüden önce \"est-ce qu'\" olur: \"est-ce qu'elle vient ?\". Örnekler: \"tu aimes le thé ?\", \"est-ce que vous avez\"."
+  "x": "En kolayı sözcük sırasını koruyup sesi yükseltmek ya da soru işareti koymaktır: \"tu viens ?\". Daha resmi: başa \"est-ce que\" koyun: \"est-ce que tu viens ?\". Ünlüden önce \"est-ce qu'\" olur: \"est-ce qu'elle vient ?\". Resmi yazıda devrik yapı: \"viens-tu ?\". Sık yapılan hata: 'est-ce que il vient'. Elisyon yapın: \"est-ce qu'il vient ?\". Devrik yapıyı \"est-ce que\" ile birleştirmeyin. Örnekler: \"tu aimes le thé ?\", \"est-ce que vous avez\" artı bir isim, \"est-ce que vous avez faim ?\" gibi."
  },
  "q-mots-interrogatifs": {
   "t": "Soru sözcükleri",
-  "x": "\"où\" (nerede), \"quand\" (ne zaman), \"comment\" (nasıl), \"combien\" (ne kadar), \"pourquoi\" (neden), \"qui\" (kim). Başa gelirler: \"où est la gare ?\". \"pourquoi\"ya \"parce que\" ile cevap verilir. Örnekler: \"où\", \"quand\", \"combien\", \"pourquoi\"."
+  "x": "\"où\" (nerede), \"quand\" (ne zaman), \"comment\" (nasıl), \"combien\" (ne kadar), \"pourquoi\" (neden), \"qui\" (kim). Başta yer alırlar: \"où est la gare ?\". Daha tam soru için \"est-ce que\" ekleyin: \"quand est-ce que tu pars ?\". \"pourquoi\" sorusuna \"parce que\" ile yanıt verilir; ünlüden önce \"parce qu'\" olur. Sık yapılan hata: \"ou\" (veya) sözcüğünü \"où\" (nerede) yerine yazmak; aksan önemlidir. 'pourquoi' sorusuna 'pour que' ile de yanıt vermeyin. Örnekler: \"où\", \"quand\", \"combien\", \"pourquoi\"."
  },
  "q-quel": {
   "t": "Quel: hangi, ne",
-  "x": "\"quel\" isme uyar: \"quel\" (eril tekil), \"quelle\" (dişil tekil), \"quels\" (eril çoğul), \"quelles\" (dişil çoğul). \"être\" sonrasında isimden ayrı da gelebilir: \"quel est ton nom ?\" Örnekler: \"quelle heure\", \"quels films\"."
+  "x": "\"quel\" isme uyar: \"quel\" (eril tekil), \"quelle\" (dişil tekil), \"quels\" (eril çoğul), \"quelles\" (dişil çoğul). \"être\" ile isimden sonra da gelebilir: \"quel est ton nom ?\" İsmin önünde 'hangi' ya da 'ne' sormak için \"quel\" kullanın; fiille yalın 'ne' için \"qu'est-ce que\". Sık yapılan hata: uyum yapmamak, 'quel heure'. \"quelle heure est-il ?\" ve \"quelles chaussures\" deyin. \"quels\" ve \"quelles\" sonundaki -s okunmaz, cins ve sayıyı isimden anlarsınız. Örnekler: \"quelle heure\", \"quels films\"."
  },
  "futur-proche": {
   "t": "Yakın gelecek: aller + mastar",
-  "x": "\"aller\" şimdiki zamanda çekilir ve bir mastar eklenir: \"je vais travailler\", \"nous allons manger\". Olumsuz: \"je ne vais pas partir\". Konuşmada planlardan söz etmenin olağan yoludur. Örnekler: \"je vais manger\", \"elle va partir\"."
+  "x": "\"aller\" fiilini şimdiki zamanda çekin ve bir mastar ekleyin: \"je vais travailler\", \"nous allons manger\". Olumsuz: \"je ne vais pas partir\". Konuşmada planlar için olağan yoldur; yalın gelecek (\"je partirai\") daha resmi ya da uzak durur. Sık yapılan hata: ikinci fiili çekmek, 'je vais mangeons' ya da 'nous allons mangeons'. Yalnızca \"aller\" çekilir; ikinci fiil mastar kalır: \"elle ne va pas partir\". Örnekler: \"je vais manger\", \"elle va partir\"."
  },
  "pres-pronominaux": {
   "t": "Dönüşlü fiiller",
-  "x": "Bu fiillerde özneye uyan bir zamir bulunur: \"je me\", \"tu te\", \"il se\", \"nous nous\", \"vous vous\", \"ils se\". Örnekler: \"se lever\", \"se coucher\", \"s'habiller\". Olumsuz: \"je ne me lève pas\". Örnekler: \"je me lève\", \"elle se couche\"."
+  "x": "Bu fiillerde özneye uyan bir zamir bulunur: \"je me\", \"tu te\", \"il se\", \"nous nous\", \"vous vous\", \"ils se\". Örnekler: \"se lever\", \"se coucher\", \"s'habiller\". Olumsuz: \"je ne me lève pas\". Ünlüden önce zamir elisyon yapar: \"je m'habille\", \"tu t'habilles\". Sık yapılan hata: zamiri atmak, 'je lève à sept heures'. Bu 'kaldırırım' demektir; \"je me lève\" deyin. \"je lève la main\" ile \"je me lève\" karşılaştırın. Örnekler: \"je me lève\", \"elle se couche\"."
  },
  "imperatif-present": {
   "t": "Emir kipi",
-  "x": "\"tu\", \"nous\", \"vous\" için şimdiki zaman biçimleri zamirsiz kullanılır: \"tu parles\" -> \"parle !\", \"nous parlons\" -> \"parlons !\", \"vous parlez\" -> \"parlez !\". \"-er\" fiilleri \"tu\" biçiminde son -s'yi atar. Düzensizler: \"sois, soyons, soyez\", \"aie, ayons, ayez\". Örnekler: \"parle !\", \"parlons !\", \"parlez !\"."
+  "x": "\"tu\", \"nous\", \"vous\" için şimdiki zaman biçimlerini zamirsiz kullanın: \"tu parles\" için \"parle !\", \"nous parlons\" için \"parlons !\", \"vous parlez\" için \"parlez !\". \"-er\" fiillerinde \"tu\" biçiminde sondaki -s düşer. Düzensizler: \"sois, soyons, soyez\", \"aie, ayons, ayez\". Sık yapılan hata: -s'yi korumak, 'parles !'; \"parle !\" deyin. Olumsuz: \"ne parle pas !\". Arkadaş için \"tu\", kibarlık ya da grup için \"vous\", 'hadi' için \"nous\": \"mangeons !\". Ayrıca \"aller\" için \"va !\" olur, 'vas !' değil. Örnekler: \"parle !\", \"parlons !\", \"parlez !\"."
  },
  "modaux-pouvoir-vouloir": {
   "t": "vouloir, pouvoir, devoir",
-  "x": "Bu üç fiilden sonra mastar gelir: \"je veux manger\", \"tu peux venir\", \"nous devons partir\". Düzensizdirler: \"je veux, nous voulons\", \"je peux, nous pouvons\", \"je dois, nous devons\". Örnekler: \"je veux partir\", \"tu peux\", \"nous devons\"."
+  "x": "Bu üç fiilden sonra mastar gelir: \"je veux manger\", \"tu peux venir\", \"nous devons partir\". Düzensizdirler: \"je veux, nous voulons\", \"je peux, nous pouvons\", \"je dois, nous devons\". \"vouloir\" istek, \"pouvoir\" yeterlik ya da izin, \"devoir\" zorunluluk içindir. Sık yapılan hata: mastardan önce 'de' ya da 'à' eklemek; \"je veux partir\" deyin. Olumsuz kipi çevreler: \"je ne peux pas venir\". Örnekler: \"je veux partir\", \"tu peux\", \"nous devons\"."
  },
  "prep-lieu": {
   "t": "Nerede?",
-  "x": "Sık yer sözcükleri: \"dans\" (içinde), \"sur\" (üstünde), \"sous\" (altında), \"devant\" (önünde), \"derrière\" (arkasında), \"entre\" (arasında), \"à côté de\" (yanında), \"près de\" (yakınında). \"de\" sonrasında kaynaşmaları unutmayın: \"à côté du parc\". Örnekler: \"sur la table\", \"sous la table\", \"entre la poste et la banque\"."
+  "x": "Sık yer sözcükleri: \"dans\" (içinde), \"sur\" (üstünde), \"sous\" (altında), \"devant\" (önünde), \"derrière\" (arkasında), \"entre\" (arasında), \"à côté de\" (yanında), \"près de\" (yakınında). \"de\" sonrasında kaynaştırmaları unutmayın: \"à côté du parc\". Sık yapılan hata: 'à côté de le parc' ya da 'près de les gares'. \"de le\" \"du\", \"de les\" \"des\" olur: \"près des gares\". Bir kabın içi için \"dans\", yüzey için \"sur\". Örnekler: \"sur la table\", \"sous la table\", \"entre la poste et la banque\"."
  },
  "prep-a-chez-de": {
   "t": "à, chez, de",
-  "x": "\"à\" şehir ve yerlerle gelir: \"je vais à Lyon\". \"chez\" kişilerle veya onların dükkânı ya da evi ile gelir: \"chez le dentiste\", \"chez moi\". \"de\" nereden geldiğinizi söyler: \"je viens de Lyon\". Örnekler: \"chez Marie\", \"à Lyon\", \"de la gare\"."
+  "x": "\"à\" kentler ve yerlerle gider: \"je vais à Lyon\". \"chez\" kişiler ya da onların dükkânı veya evi için kullanılır: \"chez le dentiste\", \"chez moi\". \"de\" nereden geldiğinizi söyler: \"je viens de Lyon\". Yer için \"à\", kişi için \"chez\": \"chez Marie\" 'Marie'nin evinde' demektir. Sık yapılan hata: kişiden önce \"à\" kullanmak; \"chez le dentiste\" deyin, 'à le dentiste' demeyin. \"à le\" \"au\", \"de le\" \"du\" olur. Örnekler: \"chez Marie\", \"à Lyon\", \"de la gare\"."
  },
  "nombres": {
   "t": "Sayılar",
-  "x": "Özel biçimler: \"soixante-dix\" (70), \"quatre-vingts\" (80, -s ile), \"quatre-vingt-dix\" (90). \"et\" 21, 31, 41, 51, 61 ve 71'de görünür; 81 ve 91'de görünmez. Onlukları ve birlikleri tire bağlar. Örnekler: \"vingt et un\", \"soixante-dix\", \"quatre-vingts\"."
+  "x": "Özel biçimler: \"soixante-dix\" (70), \"quatre-vingts\" (80, -s ile), \"quatre-vingt-dix\" (90). \"et\" 21, 31, 41, 51, 61 ve 71'de bulunur, 81 ve 91'de bulunmaz. Tire onlar ile birleri bağlar. \"quatre-vingts\" arkasından başka sayı gelirse -s'sini kaybeder: \"quatre-vingt-trois\". Öğrenenler 81'e sık \"et\" ekler; \"quatre-vingt-un\" deyin. Belçika ve İsviçre'de 'septante' ve 'nonante' kullanılır, ancak Fransa'da gösterildiği gibi 70 ve 90 kullanın. Örnekler: \"vingt et un\", \"soixante-dix\", \"quatre-vingts\"."
  },
  "heure-date": {
   "t": "Saat ve tarih",
-  "x": "\"il est\" + saat kullanın: \"il est trois heures et quart\". \"midi\" ve \"minuit\" \"et demi\", diğer saatler \"et demie\" alır. Tarih: \"le 5 mai\"; yalnızca 1'i sıra sayısıdır: \"le premier mai\". Saat için \"à\" kullanılır: \"à neuf heures\". Örnekler: \"huit heures et demie\", \"le cinq mai\"."
+  "x": "Saat için \"il est\" + saat: \"il est trois heures et quart\". \"midi\" ve \"minuit\" \"et demi\", diğer saatler \"et demie\" alır. Tarihler: \"le 5 mai\", yalnızca 1'i sıra sayıdır: \"le premier mai\". Saat belirtirken \"à\": \"à neuf heures\". Saati söylemek için \"il est\", bir şeyin ne zaman olduğunu söylemek için \"à\": \"le film commence à huit heures\". Sık yapılan hata: 'huit heures et demi'; 'heures' dişildir, bu yüzden \"et demie\" yazın. \"le cinq mai\" deyin, 'le cinquième mai' demeyin. Örnekler: \"huit heures et demie\", \"le cinq mai\"."
  },
  "c-est-ce-sont": {
   "t": "C'est, ce sont",
-  "x": "Tanıtmak veya belirtmek için tekil isimle \"c'est\", çoğul isimle \"ce sont\" kullanın: \"c'est un livre\", \"ce sont des livres\". Konuşmada çoğulla da \"c'est\" yaygındır. Soru: \"qu'est-ce que c'est ?\" Örnekler: \"c'est mon frère\", \"ce sont mes amis\"."
+  "x": "Tanıtmak ya da belirlemek için \"c'est\" + tekil isim ve \"ce sont\" + çoğul isim kullanılır: \"c'est un livre\", \"ce sont des livres\". Konuşmada \"c'est\" çoğullarla da yaygındır. Soru: \"qu'est-ce que c'est ?\" Tanımlıklı isimden önce \"c'est\", tanımlıksız meslekten önce \"il est\": \"il est médecin\". Sık yapılan hata: 'c'est médecin'; \"c'est un médecin\" ya da \"il est médecin\" deyin. Özenli yazıda çoğuldan önce \"ce sont\" kullanın. Örnekler: \"c'est mon frère\", \"ce sont mes amis\"."
  },
  "gouts-aimer": {
   "t": "Sevdikleriniz, sevmedikleriniz",
-  "x": "\"aimer\", \"adorer\", \"détester\" ve \"préférer\" sonrasında bölümlük değil, belirli tanımlık kullanılır: \"j'aime le café\", \"elle adore les chats\". \"beaucoup\" ekleyebilirsiniz: \"j'aime beaucoup la musique\". Örnekler: \"j'aime le chocolat\", \"je déteste les épinards\"."
+  "x": "\"aimer\", \"adorer\", \"détester\" ve \"préférer\" sonrasında bölme değil, belirli tanımlık kullanın: \"j'aime le café\", \"elle adore les chats\". \"beaucoup\" ekleyin: \"j'aime beaucoup la musique\". Tanımlık genel bir zevki, 'genel olarak kahveyi' anlatır. Bölme tanımlığı şu an yiyip içtiğiniz miktar içindir: \"je bois du café\". Sık yapılan hata: İngilizceyi taklit edip 'j'aime du café' demek; \"le café\" kullanın. Ayrıca \"beaucoup\" fiilden sonra gelir, asla önce gelmez. Örnekler: \"j'aime le chocolat\", \"je déteste les épinards\"."
  },
  "adv-intensite": {
   "t": "Ne kadar?",
-  "x": "\"très\" sıfat ve zarflardan önce gelir: \"très bien\". \"beaucoup\" fiillerden sonra gelir: \"il travaille beaucoup\". İsimden önce \"beaucoup de\" kullanılır: \"beaucoup de fruits\". \"un peu\" ve \"trop\" \"beaucoup\" gibi çalışır. Örnekler: \"très grand\", \"il mange beaucoup\", \"un peu\"."
+  "x": "\"très\" sıfat ve zarflardan önce gelir: \"très bien\". \"beaucoup\" fiillerden sonra: \"il travaille beaucoup\". İsimden önce \"beaucoup de\": \"beaucoup de fruits\". \"un peu\" ve \"trop\" \"beaucoup\" gibi çalışır. Sık yapılan hata: fiille \"très\" kullanmak; \"il mange beaucoup\" deyin, 'il mange très' demeyin. \"beaucoup\" sıfatın önünde de kullanılmaz; \"très grand\" kullanın. İsimlerle \"de\" ekleyin: \"un peu de lait\", \"trop de bruit\". Örnekler: \"très grand\", \"il mange beaucoup\", \"un peu\"."
  },
  "avoir-expressions": {
   "t": "avoir ifadeleri",
-  "x": "Fransızca yaş ve birçok bedensel his için \"être\" değil \"avoir\" kullanır: \"j'ai vingt ans\", \"j'ai faim\", \"j'ai soif\", \"j'ai chaud\", \"j'ai froid\", \"j'ai peur\", \"j'ai sommeil\". \"très\" eklenebilir: \"j'ai très faim\". Örnekler: \"j'ai faim\", \"elle a vingt ans\", \"il a froid\"."
+  "x": "Fransızca yaş ve birçok bedensel his için \"avoir\" kullanır, \"être\" kullanmaz: \"j'ai vingt ans\", \"j'ai faim\", \"j'ai soif\", \"j'ai chaud\", \"j'ai froid\", \"j'ai peur\", \"j'ai sommeil\". \"très\" ekleyin: \"j'ai très faim\". Diğer durumlar için \"être\" kullanılır, \"je suis fatigué\" gibi, ama bu sabit kalıplar için \"avoir\". Sık yapılan hata: 'açım'ı \"être\" ile birebir çevirmek; \"j'ai faim\" deyin. Yaş verirken \"ans\" atmayın: \"elle a vingt ans\". Örnekler: \"j'ai faim\", \"elle a vingt ans\", \"il a froid\"."
  },
  "clause-et-mais-parce-que": {
   "t": "Bağlaçlar",
-  "x": "\"et\" ekler, \"ou\" seçenek verir, \"mais\" karşıtlık kurar, \"parce que\" neden bildirir. Ünlüden önce \"parce que\" \"parce qu'\" olur: \"parce qu'il pleut\". \"donc\" sonucu verir. Örnekler: \"et\", \"mais\", \"parce que\"."
+  "x": "\"et\" ekler, \"ou\" seçenek verir, \"mais\" karşıtlık kurar, \"parce que\" neden bildirir. Ünlüden önce \"parce que\" \"parce qu'\" olur: \"parce qu'il pleut\". \"donc\" sonuç verir. \"parce que\" ile \"pourquoi\" sorusuna yanıt verin, sonucu \"donc\" ile bildirin: \"il pleut, donc je reste ici\". Sık yapılan hata: ünlüden önce \"que\"yi korumak; \"parce qu'elle est fatiguée\" yazın, kesme işaretiyle ve boşluksuz. \"ou\" ('veya') ile \"où\" ('nerede') karıştırılmasın. Örnekler: \"et\", \"mais\", \"parce que\"."
  },
  "pc-avoir": {
   "t": "avoir ile passé composé",
-  "x": "Çoğu fiil geçmişi şimdiki zamanda \"avoir\" + geçmiş zaman ortacı ile kurar: \"j'ai mangé\", \"tu as fini\", \"il a vendu\". Ortaçlar: \"-er\" -> \"-é\", \"-ir\" -> \"-i\", \"-re\" -> \"-u\". Örnekler: \"j'ai mangé\", \"nous avons fini\"."
+  "x": "Çoğu fiil geçmişi şimdiki zamanda \"avoir\" + geçmiş zaman ortacı ile kurar: \"j'ai mangé\", \"tu as fini\", \"il a vendu\". Ortaçlar: \"-er\" için \"-é\", \"-ir\" için \"-i\", \"-re\" için \"-u\". Passé composé bitmiş eylemler içindir; imparfait alışkanlık ve arka plan içindir. Sık yapılan hata: yardımcı fiili atmak ya da mastar kullanmak; \"j'ai mangé\" deyin, 'j'ai manger' demeyin. \"avoir\" ile ortaç özneye uymaz: \"elle a vendu sa voiture\". Örnekler: \"j'ai mangé\", \"nous avons fini\"."
  },
  "pc-etre": {
   "t": "être ile passé composé",
-  "x": "Yaklaşık on beş fiil \"être\" alır: \"aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner, passer\" ve tüm dönüşlü fiiller. Ezber için \"DR MRS VANDERTRAMP\" listesi kullanılır. Örnekler: \"je suis allé\", \"elle est partie\"."
+  "x": "Yaklaşık on beş fiil \"être\" alır: \"aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner, passer\" ve tüm dönüşlü fiiller. Bir anımsatıcı \"DR MRS VANDERTRAMP\" adlı listedir. Diğer fiillerin çoğu \"avoir\" alır, bu yüzden listeyi blok olarak öğrenin. Sık yapılan hata: 'j'ai allé'; \"je suis allé\" deyin. Bu fiillerden bazıları doğrudan nesne alınca \"avoir\" alır: \"j'ai sorti le chien\". Örnekler: \"je suis allé\", \"elle est partie\"."
  },
  "pc-accord-etre": {
   "t": "être ile ortaç uyumu",
-  "x": "\"être\" ile ortaç özneye uyar: dişil için \"-e\", çoğul için \"-s\". \"il est parti\", \"elle est partie\", \"ils sont partis\", \"elles sont parties\". Örnekler: \"elle est partie\", \"ils sont venus\", \"elles sont allées\"."
+  "x": "\"être\" ile ortaç özneye uyar: dişil için \"-e\", çoğul için \"-s\" eklenir. \"il est parti\", \"elle est partie\", \"ils sont partis\", \"elles sont parties\". \"avoir\" ile özneye uyum yoktur: \"elle a mangé\". Sık yapılan hata: özne kadınken -e'yi unutmak; \"elle est partie\" yazın, 'elle est parti' değil. Karışık grup eril çoğul alır: \"Marie et Paul sont partis\". Örnekler: \"elle est partie\", \"ils sont venus\", \"elles sont allées\"."
  },
  "pc-pronominaux": {
   "t": "Geçmişte dönüşlü fiiller",
-  "x": "Dönüşlü fiiller \"être\" alır ve zamir onun önünde durur: \"je me suis levé\", \"elle s'est couchée\", \"ils se sont promenés\". Ortaç genellikle özneye uyar. Örnekler: \"je me suis levé\", \"elle s'est couchée\"."
+  "x": "Dönüşlü fiiller \"être\" alır, zamir onun önündedir: \"je me suis levé\", \"elle s'est couchée\", \"ils se sont promenés\". Zamir doğrudan nesne olduğundan ortaç genelde özneye uyar. Ardından doğrudan nesne gelirse uymaz: \"elle s'est lavé les mains\". Sık yapılan hata: \"avoir\" kullanmak; \"je me suis levé\" deyin, 'j'ai me levé' demeyin. Olumsuzda \"ne\" ve \"pas\" zamiri ve yardımcı fiili çevreler: \"elle ne s'est pas couchée\". Örnekler: \"je me suis levé\", \"elle s'est couchée\"."
  },
  "pc-negation": {
   "t": "Olumsuz geçmiş",
-  "x": "\"ne … pas\" ortacı değil, yardımcı fiili sarar: \"je n'ai pas mangé\", \"elle n'est pas venue\". \"jamais\", \"plus\", \"rien\" ile de aynıdır: \"il n'a rien dit\". Örnekler: \"je n'ai pas mangé\", \"il n'est jamais venu\"."
+  "x": "\"ne … pas\" ortacı değil, yardımcı fiili çevreler: \"je n'ai pas mangé\", \"elle n'est pas venue\". \"jamais\", \"plus\", \"rien\" ile de aynıdır: \"il n'a rien dit\". Yani \"ne\" yardımcı fiilden önce, \"pas\" hemen sonra, ortaç en sonda gelir. Sık yapılan hata: \"pas\"ı ortaçtan sonra koymak; \"je n'ai pas fini\" deyin. Yalnızca \"personne\" ortaçtan sonra gelir: \"je n'ai vu personne\". Örnekler: \"je n'ai pas mangé\", \"il n'est jamais venu\"."
  },
  "pc-participes-irreguliers": {
   "t": "Düzensiz ortaçlar",
-  "x": "Mutlaka bilin: \"avoir\" -> \"eu\", \"être\" -> \"été\", \"faire\" -> \"fait\", \"prendre\" -> \"pris\", \"voir\" -> \"vu\", \"dire\" -> \"dit\", \"écrire\" -> \"écrit\", \"mettre\" -> \"mis\", \"pouvoir\" -> \"pu\", \"vouloir\" -> \"voulu\". Örnekler: \"j'ai eu\", \"j'ai été\", \"il a fait\", \"elle a pris\"."
+  "x": "Bilinmesi gereken biçimler: \"avoir\" için \"eu\", \"être\" için \"été\", \"faire\" için \"fait\", \"prendre\" için \"pris\", \"voir\" için \"vu\", \"dire\" için \"dit\", \"écrire\" için \"écrit\", \"mettre\" için \"mis\", \"pouvoir\" için \"pu\", \"vouloir\" için \"voulu\". Bunlar ezberlenmelidir; passé composé'de \"avoir\" alırlar. Sık yapılan hata: düzenli sonek kullanmak, 'j'ai prendu'; \"j'ai pris\" deyin. Örnekler: \"j'ai eu\", \"j'ai été\", \"il a fait\", \"elle a pris\"."
  },
  "imparfait-formation": {
   "t": "Imparfait: biçimler",
-  "x": "Présent'ın \"nous\" biçimini alın, \"-ons\" atın, \"-ais, -ais, -ait, -ions, -iez, -aient\" ekleyin: \"nous parlons\" -> \"je parlais\". Yalnızca \"être\" düzensizdir: \"j'étais, nous étions\". Örnekler: \"je jouais\", \"nous allions\", \"il était\"."
+  "x": "Şimdiki zamanın \"nous\" biçimini alın, \"-ons\"u kaldırın, \"-ais, -ais, -ait, -ions, -iez, -aient\" ekleyin: \"nous parlons\" için \"je parlais\". Yalnızca \"être\" düzensizdir: \"j'étais, nous étions\". Geçmişte alışkanlık, tanım ve arka plan için imparfait, bitmiş olay için passé composé kullanın. Sık yapılan hata: kökü \"je\"den kurmak, \"nous\"dan değil; \"manger\" için \"je mangeais\" yazın, -a'dan önce e kalır. Örnekler: \"je jouais\", \"nous allions\", \"il était\"."
  },
  "imparfait-usage": {
   "t": "Imparfait: ne zaman?",
-  "x": "\"imparfait\" bir hikâyenin fonu için kullanılır: hava, duygular, betimlemeler ve tekrarlanan alışkanlıklar. \"Il faisait beau\", \"j'étais fatigué\", \"chaque été, nous allions à la mer\". Örnekler: \"il faisait beau\", \"je jouais\", \"nous habitions\"."
+  "x": "\"imparfait\"ı bir öykünün arka planı için kullanın: hava, duygular, tanımlar ve tekrarlanan alışkanlıklar. Formül: şimdiki zamanın nous biçimi eksi -ons artı -ais, -ais, -ait, -ions, -iez, -aient. \"Il faisait beau\", \"j'étais fatigué\", \"chaque été, nous allions à la mer\". Kesin başı ya da sonu yoktur; bitmiş tek bir olay ise passé composé alır. Sık yapılan hata: geçmiş alışkanlık için şimdiki zaman, öykü içinde \"chaque été, nous allons à la mer\" gibi. Düzeltme: \"chaque été, nous allions à la mer\". Örnekler: \"il faisait beau\", \"je jouais\", \"nous habitions\"."
  },
  "impf-vs-pc": {
   "t": "Imparfait mı, passé composé mu?",
-  "x": "\"Imparfait\": olup bitmekte olan, ortam. \"Passé composé\": olan şey, hikâyeyi ilerleten tek olay. \"Je lisais quand le téléphone a sonné\": okuma sürüyordu, çalan telefon onu böldü. Örnekler: \"je dormais\", \"le téléphone a sonné\"."
+  "x": "\"Imparfait\": olup bitmekte olan, ortam. \"Passé composé\": olan, öyküyü ilerleten tek olay. \"Je lisais quand le téléphone a sonné\": okuma sürüyordu, çalma onu böldü. Kalıp: süren uzun eylem için imparfait, araya giren kısa eylem için passé composé. Sık yapılan hata: ikisini aynı zamanda kullanmak, \"je lisais quand le téléphone sonnait\". Düzeltme: \"je lisais quand le téléphone a sonné\". 'dün' ya da 'üç kez' gibi net bir zaman sınırı da passé composé'yi gösterir. Örnekler: \"je dormais\", \"le téléphone a sonné\"."
  },
  "futur-simple": {
   "t": "Futur simple",
-  "x": "Mastarı alın (\"-re\" fiillerinde son -e atılır) ve \"-ai, -as, -a, -ons, -ez, -ont\" ekleyin: \"parler\" -> \"je parlerai\", \"prendre\" -> \"je prendrai\". Örnekler: \"je parlerai\", \"nous prendrons\", \"ils finiront\"."
+  "x": "Mastarı alın (\"-re\" fiillerinde sondaki -e düşer) ve \"-ai, -as, -a, -ons, -ez, -ont\" ekleyin: \"parler\" için \"je parlerai\", \"prendre\" için \"je prendrai\". Planlar ve tahminler için kullanılır; çok yakın ve kesin bir olay için \"aller\" artı mastar olağan seçenektir: \"je vais partir\". Sık yapılan hata: -re fiillerinin -e'sini korumak, \"je prendrerai\". Düzeltme: \"je prendrai\". Bir diğer hata: -er fiillerinde sonlardan önce r'yi unutmak. Yarın için \"nous parlerons\" deyin, \"nous parlons\" demeyin. Örnekler: \"je parlerai\", \"nous prendrons\", \"ils finiront\"."
  },
  "futur-irreguliers": {
   "t": "Düzensiz gelecek kökleri",
-  "x": "Ekler aynı kalır ama kök değişir: \"aller\" -> \"ir-\", \"être\" -> \"ser-\", \"avoir\" -> \"aur-\", \"faire\" -> \"fer-\", \"venir\" -> \"viendr-\", \"pouvoir\" -> \"pourr-\", \"voir\" -> \"verr-\", \"vouloir\" -> \"voudr-\". Örnekler: \"j'irai\", \"il fera\", \"ils viendront\"."
+  "x": "Sonlar aynı kalır (-ai, -as, -a, -ons, -ez, -ont) ama kök değişir: \"aller\" için \"ir-\", \"être\" için \"ser-\", \"avoir\" için \"aur-\", \"faire\" için \"fer-\", \"venir\" için \"viendr-\", \"pouvoir\" için \"pourr-\", \"voir\" için \"verr-\", \"vouloir\" için \"voudr-\". Her düzensiz kök -r ile biter, bu yüzden gelecek kolay duyulur. Sık yapılan hata: geleceği mastardan kurmak, \"je faire\" ya da \"j'allerai\". Düzeltme: \"je ferai\" ve \"j'irai\". Örnekler: \"j'irai\", \"il fera\", \"ils viendront\"."
  },
  "conditionnel-politesse": {
   "t": "Nazik conditionnel",
-  "x": "\"conditionnel\" ricaları yumuşatır: \"je voudrais\" (isterdim), \"pourriez-vous\" (yapabilir misiniz), \"j'aimerais\" (çok isterdim). Kuruluş: futur kökü + imparfait ekleri \"-ais, -ais, -ait, -ions, -iez, -aient\". Örnekler: \"je voudrais\", \"pourriez-vous\", \"nous aimerions\"."
+  "x": "\"conditionnel\" istekleri yumuşatır: \"je voudrais\" (isterdim), \"pourriez-vous\" (rica etsem), \"j'aimerais\" (çok isterdim). Yapım: gelecek kökü + imparfait sonları \"-ais, -ais, -ait, -ions, -iez, -aient\". Sert kaçan \"je veux un café\" ile kibar \"je voudrais un café\" karşılaştırın. Sık yapılan hata: gelecek sonlarını kullanmak, \"je voudrai\". Düzeltme: \"je voudrais\", imparfait sonu -ais ile. İki sesi de karıştırmayın: \"je parlerai\" (gelecek) ve \"je parlerais\" (dilek-koşul). Örnekler: \"je voudrais\", \"pourriez-vous\", \"nous aimerions\"."
  },
  "cod-pronoms": {
   "t": "Düz nesne zamirleri",
-  "x": "\"le\", \"la\", \"l'\" ve \"les\" edatsız bir ismin yerini tutar ve fiilden önce gelir: \"je vois Paul\" -> \"je le vois\". Olumsuz: \"je ne le vois pas\". Örnekler: \"je le vois\", \"elle la prend\", \"tu les aimes\"."
+  "x": "\"le\", \"la\", \"l'\" ve \"les\" edatsız bir ismin yerini tutar ve fiilden önce gelir: \"je vois Paul\" için \"je le vois\". Olumsuz: \"je ne le vois pas\". Cins ve sayıya göre seçin: eril için le, dişil için la, ünlüden önce l', çoğul için les. Edatsız fiillerle (voir, prendre, aimer) kullanın. Sık yapılan hata: zamiri fiilden sonra koymak, \"je vois le\". Düzeltme: \"je le vois\". Örnekler: \"je le vois\", \"elle la prend\", \"tu les aimes\"."
  },
  "coi-pronoms": {
   "t": "Dolaylı nesne zamirleri",
-  "x": "\"à\" sonrasındaki kişiler için \"lui\" (ona) ve \"leur\" (onlara) kullanılır: \"je parle à Marie\" -> \"je lui parle\", \"je téléphone à mes parents\" -> \"je leur téléphone\". \"leur\" burada asla -s almaz. Örnekler: \"je lui parle\", \"elle leur écrit\"."
+  "x": "\"à\" sonrasındaki kişiler için \"lui\" (ona) ve \"leur\" (onlara) kullanın: \"je parle à Marie\" için \"je lui parle\", \"je téléphone à mes parents\" için \"je leur téléphone\". \"leur\" burada asla -s almaz. Lui ve leur yalnızca à alan fiillerle (parler à, écrire à, donner à) kullanılır; doğrudan le, la, les à'sız fiiller içindir. Sık yapılan hata: \"je leurs écris\". Düzeltme: \"je leur écris\". Bir diğer hata: kişi için \"je la parle\". Düzeltme: \"je lui parle\". Örnekler: \"je lui parle\", \"elle leur écrit\"."
  },
  "pronoms-me-te-nous-vous": {
   "t": "me, te, nous, vous",
-  "x": "Bu dört zamir hem düz hem dolaylı nesne olur: \"il me voit\", \"il me parle\". Ünlüden önce \"me\" ve \"te\" \"m'\" ve \"t'\" olur: \"je t'aime\", \"il m'écoute\". Örnekler: \"il me voit\", \"elle nous parle\"."
+  "x": "Bu dört zamir hem doğrudan hem dolaylı nesne olarak çalışır: \"il me voit\", \"il me parle\". le, la, lui ve leur'ün aksine fiil yapısına göre değişmezler; yalnızca kişiyi seçersiniz: me, te, nous, vous. Ünlüden önce \"me\" ve \"te\" \"m'\" ve \"t'\" olur: \"je t'aime\", \"il m'écoute\". Sık yapılan hata: elisyonu atlamak, \"je te aime\". Düzeltme: \"je t'aime\". Bir diğer hata: zamiri fiilden sonra koymak: \"il voit me\". Düzeltme: \"il me voit\". Örnekler: \"il me voit\", \"elle nous parle\"."
  },
  "y-pronom": {
   "t": "y zamiri",
-  "x": "\"y\", \"à\" + şey veya bir yerin yerini tutar: \"je vais à Rome\" -> \"j'y vais\". Fiilden önce gelir: \"nous y allons\", \"je n'y vais pas\". Ayrıca \"j'y pense\". Örnekler: \"j'y vais\", \"nous y allons\"."
+  "x": "\"y\" \"à\" + şey ya da yerin yerini tutar: \"je vais à Rome\" için \"j'y vais\". Fiilden önce gelir: \"nous y allons\", \"je n'y vais pas\". Ayrıca \"j'y pense\". y yalnızca şeyler ve yerler içindir. à sonrasındaki kişi için lui ya da leur kullanın: \"je pense à Paul\" için \"je pense à lui\". Sık yapılan hata: yeri tekrarlamak, \"je vais à Rome et j'aime aller à Rome\". Düzeltme: \"j'y vais\". Bir diğer hata: elisyonsuzluk: \"je y vais\" yerine \"j'y vais\". Örnekler: \"j'y vais\", \"nous y allons\"."
  },
  "en-pronom": {
   "t": "en zamiri",
-  "x": "\"en\", \"du, de la, des\" + isim veya \"de\" + isim yerine geçer. Sayı korunur: \"j'ai deux frères\" -> \"j'en ai deux\". Olumsuz: \"je n'en veux pas\". Örnekler: \"j'en veux\", \"nous en avons deux\"."
+  "x": "\"en\" \"du, de la, des\" + isim ya da \"de\" + isim yerine geçer. Sayıyı koruyun: \"j'ai deux frères\" için \"j'en ai deux\". Olumsuz: \"je n'en veux pas\", elisyonla. en; miktarlar, bölme tanımlıklı miktarlar ve de sonrası şeyler (parler de, avoir besoin de) için kullanılır. à + şey yerine geçen y ile karşılaştırın. Sık yapılan hata: sayıyı atmak, \"j'ai deux frères\" yerine \"j'en ai\". Düzeltme: \"j'en ai deux\". Örnekler: \"j'en veux\", \"nous en avons deux\"."
  },
  "pronoms-toniques": {
   "t": "Vurgulu zamirler",
-  "x": "\"moi, toi, lui, elle, nous, vous, eux, elles\" edatlardan sonra (\"avec moi\", \"chez eux\"), vurgu için (\"moi, je\") ve tek başına (\"Qui est là ? Moi !\") kullanılır. \"c'est\" sonrasında da: \"c'est lui\". Örnekler: \"avec moi\", \"chez lui\", \"eux\"."
+  "x": "\"moi, toi, lui, elle, nous, vous, eux, elles\" edatlardan sonra (\"avec moi\", \"chez eux\"), vurgu için (\"moi, je\") ve tek başına (\"Qui est là ? Moi !\") kullanılır. Ayrıca \"c'est\" sonrasında: \"c'est lui\". Fiilden önce tek başına özne yerine kullanmayın. Sık yapılan hata: \"avec je\" ya da \"c'est il\". Düzeltme: \"avec moi\" ve \"c'est lui\". Vurgulu biçim yalnızca kişiler içindir; şeyler için y ya da en. \"eux\" eril çoğul, \"elles\" dişil çoğuldur. Örnekler: \"avec moi\", \"chez lui\", \"eux\"."
  },
  "comparatifs": {
   "t": "Karşılaştırma: plus … que",
-  "x": "Bir sıfat veya zarfın etrafında \"plus … que\" (daha), \"moins … que\" (daha az) ve \"aussi … que\" (kadar) kullanın: \"elle est plus rapide que lui\". İsimlerde \"plus de … que\" kullanılır. Örnekler: \"plus grand que\", \"moins cher que\", \"aussi rapide que\"."
+  "x": "Sıfat ya da zarfın çevresinde \"plus … que\" (daha), \"moins … que\" (daha az) ve \"aussi … que\" (kadar) kullanın: \"elle est plus rapide que lui\". İsimlerle \"plus de … que\". Sıfat karşılaştırılan şeye değil, ilk özneye uyar. Sık yapılan hata: karşılaştırmadan sonra \"comme\" ya da \"de\" kullanmak, \"plus grand de lui\". Düzeltme: \"plus grand que lui\". Bir diğer hata: araya sıfat koymadan \"aussi que\". \"aussi rapide que\" deyin. Örnekler: \"plus grand que\", \"moins cher que\", \"aussi rapide que\"."
  },
  "superlatifs": {
   "t": "Üstünlük derecesi",
-  "x": "\"plus\" veya \"moins\" önüne belirli tanımlık koyun: \"le plus grand\", \"la plus belle\", \"les moins chers\". 'içinde' için \"de\" denir: \"le plus grand de la classe\". Örnekler: \"le plus grand\", \"la plus belle\", \"les moins chers\"."
+  "x": "\"plus\" ya da \"moins\"den önce belirli tanımlık koyun: \"le plus grand\", \"la plus belle\", \"les moins chers\". '-de/-da' anlamı \"de\" ile verilir: \"le plus grand de la classe\". Tanımlık isme uyar: le, la ya da les. Tanımlıksız ve que isteyen \"plus grand\" karşılaştırmasıyla karşılaştırın. Sık yapılan hata: üstünlükten sonra dans kullanmak, \"le plus grand dans la classe\". Düzeltme: \"le plus grand de la classe\". Bir diğer hata: tanımlığı unutmak: \"c'est plus beau\" 'daha güzel' demektir, 'en güzel' değil. Örnekler: \"le plus grand\", \"la plus belle\", \"les moins chers\"."
  },
  "meilleur-mieux": {
   "t": "meilleur mü, mieux mü?",
-  "x": "\"bon\" -> \"meilleur\" (sıfat, uyar): \"une meilleure idée\". \"bien\" -> \"mieux\" (zarf, değişmez): \"elle chante mieux\". Asla \"plus bon\" ya da \"plus bien\" demeyin. Örnekler: \"meilleur\", \"mieux\", \"la meilleure idée\"."
+  "x": "\"bon\" \"meilleur\" olur (sıfat, uyar): \"une meilleure idée\". \"bien\" \"mieux\" olur (zarf, değişmez): \"elle chante mieux\". Asla \"plus bon\" ya da \"plus bien\" demeyin. Sınama: bon ya da bien ile değiştirilebiliyorsa sözcük türüne göre seçin. Yakında isim varsa sıfattır, yani meilleur. Fiil varsa zarftır, yani mieux. Sık yapılan hata: \"elle chante meilleur\". Düzeltme: \"elle chante mieux\". Örnekler: \"meilleur\", \"mieux\", \"la meilleure idée\"."
  },
  "adverbes-ment": {
   "t": "-ment zarfları",

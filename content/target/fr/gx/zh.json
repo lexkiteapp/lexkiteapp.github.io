@@ -1,239 +1,239 @@
 {
  "etre-present": {
   "t": "Être：是",
-  "x": "\"être\" 意思是\"是\"：\"je suis\"、\"tu es\"、\"il est\"、\"nous sommes\"、\"vous êtes\"、\"ils sont\"。用来表示身份、来源、职业和描述。请背熟，它是法语中最常用的动词。例句：\"je suis\", \"nous sommes\", \"ils sont\""
+  "x": "\"être\" 意为'是/在'：\"je suis\"、\"tu es\"、\"il est\"、\"nous sommes\"、\"vous êtes\"、\"ils sont\"。用于表示身份、来源、职业和描述，连接主语与名词或形容词：\"elle est médecin\"。不要与表示年龄和饥饿的 \"avoir\" 混淆。常见错误：用 être 表示年龄，如 'I am twenty'；法语说 \"j'ai vingt ans\"。请背熟各个变位，它是法语中最常用的动词。例如：\"je suis\"、\"nous sommes\"、\"ils sont\"。"
  },
  "avoir-present": {
   "t": "Avoir：有",
-  "x": "\"avoir\" 意思是\"有\"：\"j'ai\"、\"tu as\"、\"il a\"、\"nous avons\"、\"vous avez\"、\"ils ont\"。以后它还用来构成复合过去时。注意元音前的省音：\"j'ai\"。例句：\"j'ai\", \"elle a\", \"nous avons\""
+  "x": "\"avoir\" 意为'有'：\"j'ai\"、\"tu as\"、\"il a\"、\"nous avons\"、\"vous avez\"、\"ils ont\"。除表示所有外，还表示年龄、饥饿、口渴和害怕：\"j'ai vingt ans\"、\"elle a faim\"。它还用来构成复合过去时。注意元音前的省音 \"j'ai\"。常见错误：用 \"être\" 表示年龄，如 'I am twenty'；法语字面是'我有二十年'。不要漏掉 \"tu as\" 末尾的 s。例如：\"j'ai\"、\"elle a\"、\"nous avons\"。"
  },
  "il-y-a": {
   "t": "Il y a：有（存在）",
-  "x": "\"il y a\" 用来引出存在的事物，单复数都可以，形式永远不变：\"il y a un livre\"、\"il y a des livres\"。否定：\"il n'y a pas de livre\"。疑问句用 \"y a-t-il\" 或 \"est-ce qu'il y a\"。例句：\"il y a un café\", \"il n'y a pas de lait\""
+  "x": "\"il y a\" 用来引出存在的事物，单复数皆可，且形式不变：\"il y a un livre\"、\"il y a des livres\"。否定：\"il n'y a pas de livre\"。疑问句是 \"y a-t-il\" 或 \"est-ce qu'il y a\"。用它说明某处有某物；\"c'est\" 则用来指认已指出的事物。常见错误：像英语 'there are' 那样把动词变成复数；应说 \"il y a des livres\"。否定后保留 \"de\"。例如：\"il y a un café\"、\"il n'y a pas de lait\"。"
  },
  "art-defini": {
   "t": "定冠词",
-  "x": "\"le\"（阳性）、\"la\"（阴性）、\"l'\"（元音前）和 \"les\"（复数）表示\"这个、那个\"。法语也用它们表示泛指：\"j'aime la musique\" 意思是\"我喜欢音乐\"。例句：\"le café\", \"la pomme\", \"les enfants\""
+  "x": "\"le\"（阳性）、\"la\"（阴性）、\"l'\"（元音前）和 \"les\"（复数）意为'这/那（定冠词）'。法语也用它们表示泛指：\"j'aime la musique\" 意为'我喜欢音乐'。对双方都熟悉的特定事物，或表示喜好的动词后的整个类别，用定冠词；新事物用 \"un\" 或 \"une\"。常见错误：像英语那样省略冠词；应说 \"j'aime les chats\"，而不是 'j'aime chats'。注意 \"l'\" 阴阳性通用。例如：\"le café\"、\"la pomme\"、\"les enfants\"。"
  },
  "art-indefini": {
   "t": "不定冠词",
-  "x": "\"un\"（阳性）、\"une\"（阴性）和 \"des\"（复数）表示\"一个\"或\"一些\"。用来引入新事物：\"j'ai un frère et des cousins\"。注意：\"des\" 在中文里常常不用翻译。例句：\"un frère\", \"une sœur\", \"des amis\""
+  "x": "\"un\"（阳性）、\"une\"（阴性）和 \"des\"（复数）意为'一个'或'一些'。它们引出新事物：\"j'ai un frère et des cousins\"。\"des\" 在英语中常不翻译。事物已知后，改用 \"le\"、\"la\" 或 \"les\"。常见错误：像英语那样在复数名词前省略 \"des\"；应说 \"j'ai des amis\"，而不是 'j'ai amis'。按名词的性选择冠词，所以 \"une\" 与 \"sœur\" 搭配。例如：\"un frère\"、\"une sœur\"、\"des amis\"。"
  },
  "gender-nouns": {
   "t": "阳性还是阴性？",
-  "x": "每个名词不是阳性就是阴性。词尾有帮助：\"-tion\"、\"-té\"、\"-ette\" 多为阴性，\"-ment\"、\"-age\"、\"-eau\" 多为阳性。学名词时一定要连冠词一起记：\"la ville\"、\"le village\"。例句：\"le village\", \"la ville\", \"la question\""
+  "x": "每个名词不是阳性就是阴性。词尾有帮助：\"-tion\"、\"-té\"、\"-ette\" 多为阴性，\"-ment\"、\"-age\"、\"-eau\" 多为阳性。学名词时务必连冠词一起记：\"la ville\"、\"le village\"。词尾只是倾向，不是定律：\"la plage\" 是阴性，\"le musée\" 是阳性。常见错误：根据英语或词义猜性，然后写成 'le question'；正确形式是 \"la question\"。例如：\"le village\"、\"la ville\"、\"la question\"。"
  },
  "plural-regular": {
   "t": "复数：加 -s",
-  "x": "大多数复数加 \"-s\"，但不发音：\"un ami\"、\"des amis\"。已经以 \"-s\"、\"-x\"、\"-z\" 结尾的名词不变：\"un pays\"、\"des pays\"。只有冠词和连音能让你听出是复数。例句：\"deux sœurs\", \"trois amis\""
+  "x": "大多数名词的复数加 \"-s\"，这个 s 不发音：\"un ami\"、\"des amis\"。已以 \"-s\"、\"-x\" 或 \"-z\" 结尾的名词不变：\"un pays\"、\"des pays\"。听的时候只有冠词和连音能告诉你是复数。书写时，名词和它的形容词都要加 s。常见错误：因为 s 不发音而漏写，如 'trois ami'；应写 \"trois amis\"。对比 \"un nez\" 和 \"des nez\"，形式不变。例如：\"deux sœurs\"、\"trois amis\"。"
  },
  "plural-irregular": {
   "t": "不规则复数",
-  "x": "以 \"-al\" 结尾的名词变成 \"-aux\"：\"un journal\"、\"des journaux\"。以 \"-eau\" 和 \"-eu\" 结尾的加 \"-x\"：\"un bateau\"、\"des bateaux\"、\"un jeu\"、\"des jeux\"。记住少数例外，如 \"un festival, des festivals\"。例句：\"des journaux\", \"des bateaux\", \"des cheveux\""
+  "x": "以 \"-al\" 结尾的名词变为 \"-aux\"：\"un journal\"、\"des journaux\"。以 \"-eau\" 和 \"-eu\" 结尾的名词加 \"-x\"：\"un bateau\"、\"des bateaux\"、\"un jeu\"、\"des jeux\"。要记住少数例外，如 \"un festival, des festivals\"。其余名词一律用规则的 \"-s\"。常见错误：只加 s，如 'des journals' 或 'des bateaus'；应写 \"des journaux\" 和 \"des bateaux\"。另外 \"un cheval\" 的复数是 \"des chevaux\"。例如：\"des journaux\"、\"des bateaux\"、\"des cheveux\"。"
  },
  "elision-basic": {
   "t": "元音前的省音",
-  "x": "短词 \"le\"、\"la\"、\"je\"、\"ne\"、\"de\"、\"que\"、\"se\" 在元音或不发音的 h 前会去掉元音，并加撇号：\"l'école\"、\"j'aime\"、\"n'aime pas\"、\"qu'elle\"。\"les\" 和 \"un\" 从不省音。例句：\"l'école\", \"j'aime\", \"qu'elle\""
+  "x": "短词 \"le\"、\"la\"、\"je\"、\"ne\"、\"de\"、\"que\"、\"se\" 在元音或哑音 h 前省去元音并加撇号：\"l'école\"、\"j'aime\"、\"n'aime pas\"、\"qu'elle\"。\"les\" 和 \"un\" 从不省音。辅音前保留完整形式：\"je parle\"。常见错误：不省音，如 'je aime' 或 'le hôtel'；应写 \"j'aime\" 和 \"l'hôtel\"。哑音 h 要省音，但嘘音 h 不省：\"le haricot\"。例如：\"l'école\"、\"j'aime\"、\"qu'elle\"。"
  },
  "contractions-au-du": {
   "t": "au、aux、du、des",
-  "x": "\"à + le\" 变成 \"au\"，\"à + les\" 变成 \"aux\"，\"de + le\" 变成 \"du\"，\"de + les\" 变成 \"des\"。遇到 \"la\" 和 \"l'\" 则不变：\"à la gare\"、\"de la gare\"。千万别写 \"à le\" 或 \"de le\"。例句：\"au marché\", \"aux voisins\", \"du professeur\""
+  "x": "\"à + le\" 变成 \"au\"，\"à + les\" 变成 \"aux\"，\"de + le\" 变成 \"du\"，\"de + les\" 变成 \"des\"。遇到 \"la\" 和 \"l'\" 则不变：\"à la gare\"、\"de la gare\"。绝不能写 \"à le\" 或 \"de le\"。无论口语还是书面都必须缩合。常见错误：把表示'……的'的 \"du\" 与表示'一些'的部分冠词混淆；要看语境，\"du professeur\" 是'老师的'。另一个失误是改动 \"à l'école\"，它保持原样。例如：\"au marché\"、\"aux voisins\"、\"du professeur\"。"
  },
  "partitif": {
   "t": "部分冠词：一些",
-  "x": "谈到不可数事物的数量时，用 \"du\"（阳性）、\"de la\"（阴性）、\"de l'\"（元音前）或 \"des\"（复数）：\"je prends du café\"。中文里常常没有对应的词，法语里却必须有。例句：\"du pain\", \"de la salade\", \"des légumes\""
+  "x": "谈论不可数事物的量时，用 \"du\"（阳性）、\"de la\"（阴性）、\"de l'\"（元音前）或 \"des\"（复数）：\"je prends du café\"。英语往往没有对应的词，法语则必须有。它表示物质的'一部分'；泛指该事物时则用 \"le\"、\"la\" 或 \"les\"。常见错误：省略它，如 'je mange pain'；应说 \"je mange du pain\"。否定后变成 \"de\"：\"je ne mange pas de pain\"。例如：\"du pain\"、\"de la salade\"、\"des légumes\"。"
  },
  "de-negation": {
   "t": "否定 + de",
-  "x": "在 \"ne… pas\"、\"jamais\"、\"plus\" 之后，不定冠词或部分冠词变成 \"de\"：\"j'ai un chat\" 变成 \"je n'ai pas de chat\"。例外：在 \"être\" 之后保留冠词：\"ce n'est pas un chat\"。例句：\"pas de voiture\", \"jamais de viande\""
+  "x": "在 \"ne… pas\"、\"jamais\"、\"plus\" 之后，不定冠词或部分冠词变成 \"de\"：\"j'ai un chat\" 变为 \"je n'ai pas de chat\"。例外：在 \"être\" 之后保留冠词：\"ce n'est pas un chat\"。元音前 \"de\" 变成 \"d'\"：\"il n'a pas d'amis\"。常见错误：保留冠词，如 'je n'ai pas un chat'；应说 \"je n'ai pas de chat\"。此规则不适用于定冠词：\"je n'aime pas le café\"。例如：\"pas de voiture\"、\"jamais de viande\"。"
  },
  "adj-agreement": {
   "t": "形容词的性数配合",
-  "x": "形容词要与名词配合：阴性加 \"-e\"，复数加 \"-s\"。\"grand\"、\"grande\"、\"grands\"、\"grandes\"。以 -e 结尾的形容词阴性不变：\"un garçon sympa\"、\"une fille sympa\"。例句：\"elle est grande\", \"ils sont petits\""
+  "x": "形容词要与名词一致：阴性加 \"-e\"，复数加 \"-s\"。\"grand\"、\"grande\"、\"grands\"、\"grandes\"。已以 -e 结尾的形容词阴性不变，\"sympa\" 则始终不变：\"un garçon sympa\"、\"une fille sympa\"。在 \"être\" 之后也要一致，形容词与主语相配。常见错误：保持阳性，如 'elle est grand'；应写 \"elle est grande\"。例如：\"elle est grande\"、\"ils sont petits\"。"
  },
  "adj-position": {
   "t": "形容词放在哪里？",
-  "x": "大多数形容词放在名词后面：\"une robe bleue\"。少数短小常用的放在前面，涉及美丑、年龄、好坏、大小（\"beau, jeune, bon, grand, petit\"）：\"un petit chien\"。\"beau\" 有 \"bel\" 和 \"belle\" 两种形式。例句：\"une belle maison\", \"une maison blanche\""
+  "x": "大多数形容词放在名词之后：\"une robe bleue\"。少数短小常用的形容词放在前面：表示美、年龄、好坏、大小（\"beau, jeune, bon, grand, petit\"）：\"un petit chien\"。\"beau\" 有 \"bel\" 和 \"belle\" 形式。颜色和国籍永远放在后面：\"un livre français\"。常见错误：照搬英语语序，如 'une bleue robe'；应写 \"une robe bleue\"。阳性名词以元音开头时用 \"bel\"：\"un bel arbre\"。例如：\"une belle maison\"、\"une maison blanche\"。"
  },
  "possessifs": {
   "t": "物主形容词：mon、ma、mes",
-  "x": "物主形容词与所属的事物配合，而不是与主人配合：\"mon père\"、\"ma mère\"、\"mes parents\"。阴性名词以元音开头时用 \"mon\"：\"mon amie\"。其他：\"notre/nos\"、\"votre/vos\"、\"leur/leurs\"。例句：\"mon père\", \"ma mère\", \"leurs chats\""
+  "x": "物主形容词与所属之物一致，而不是与所有者一致：\"mon père\"、\"ma mère\"、\"mes parents\"。在元音前，阴性名词用 \"mon\"：\"mon amie\"。其他：\"notre/nos\"、\"votre/vos\"、\"leur/leurs\"。所以'他的母亲'和'她的母亲'都是 \"sa mère\"。常见错误：按所有者的性别选择，如 'son mère'；应说 \"sa mère\"。对 tu 用 \"ton\" 和 \"ta\"，对 vous 用 \"votre\"。例如：\"mon père\"、\"ma mère\"、\"leurs chats\"。"
  },
  "demonstratifs": {
   "t": "这、那：ce、cette、ces",
-  "x": "\"ce\"（阳性）、\"cet\"（阳性，元音前）、\"cette\"（阴性）和 \"ces\"（复数）表示\"这\"或\"那\"。加上 \"-ci\" 或 \"-là\" 可作对比：\"ce livre-ci\"、\"ce livre-là\"。例句：\"ce livre\", \"cette veste\", \"ces enfants\""
+  "x": "\"ce\"（阳性）、\"cet\"（阳性，元音或哑音 h 前）、\"cette\"（阴性）和 \"ces\"（复数，两性通用）意为'这个'或'那个'，必须与名词一致。加 \"-ci\"（近）或 \"-là\"（远）作对比：\"ce livre-ci\"、\"ce livre-là\"。例如：\"ce livre\"、\"cette veste\"、\"ces enfants\"。常见错误：写成 'ce arbre' 或 'ce ami'。元音前用 \"cet arbre\"、\"cet ami\"；阴性名词用 \"cette amie\"。不要把 \"ces\"（这些）与 \"ses\"（他的或她的）混淆。"
  },
  "pres-er": {
   "t": "现在时：-er 动词",
-  "x": "去掉 \"-er\"，加上 \"-e, -es, -e, -ons, -ez, -ent\"：\"parler\" 变成 \"je parle\"、\"tu parles\"、\"il parle\"、\"nous parlons\"、\"vous parlez\"、\"ils parlent\"。约 90% 的法语动词遵循这个规律。例句：\"je parle\", \"nous parlons\", \"ils parlent\""
+  "x": "去掉 \"-er\"，加上 \"-e, -es, -e, -ons, -ez, -ent\"：\"parler\" 变为 \"je parle\"、\"tu parles\"、\"il parle\"、\"nous parlons\"、\"vous parlez\"、\"ils parlent\"。约 90% 的法语动词遵循这一模式。词尾 -e、-es 和 -ent 发音相同，只有拼写不同。常见错误：保留不定式，如 'je parler'；应说 \"je parle\"。元音前 \"je\" 变成 \"j'\"：\"j'aime\"、\"j'habite\"。例如：\"je parle\"、\"nous parlons\"、\"ils parlent\"。"
  },
  "pres-ir-re": {
   "t": "现在时：-ir 和 -re 动词",
-  "x": "规则的 \"-ir\" 动词加 \"-is, -is, -it, -issons, -issez, -issent\"：\"finir\"、\"je finis\"、\"nous finissons\"。\"-re\" 动词加 \"-s, -s, -, -ons, -ez, -ent\"：\"vendre\"、\"je vends\"、\"il vend\"。例句：\"je finis\", \"nous finissons\", \"je vends\""
+  "x": "规则的 \"-ir\" 动词加 \"-is, -is, -it, -issons, -issez, -issent\"：\"finir\"、\"je finis\"、\"nous finissons\"。\"-re\" 动词加 \"-s, -s, -, -ons, -ez, -ent\"：\"vendre\"、\"je vends\"、\"il vend\"。注意 \"il vend\" 没有 -t 结尾。常见错误：复数中漏掉 -iss-，如 'nous finons'；正确形式是 \"nous finissons\"。其他例子：\"choisir\" 变为 \"elle choisit\"，\"attendre\" 变为 \"tu attends\"。例如：\"je finis\"、\"nous finissons\"、\"je vends\"。"
  },
  "pres-irreguliers": {
   "t": "常见不规则动词",
-  "x": "请学会 \"aller\"（\"je vais, nous allons\"）、\"faire\"（\"je fais, vous faites\"）、\"prendre\"（\"je prends, ils prennent\"）和 \"venir\"（\"je viens, ils viennent\"）。留意 \"vous faites\" 和 \"ils font\"，它们不遵循规律。例句：\"je vais\", \"nous faisons\", \"ils prennent\", \"vous venez\""
+  "x": "要掌握 \"aller\"（\"je vais, nous allons\"）、\"faire\"（\"je fais, vous faites\"）、\"prendre\"（\"je prends, ils prennent\"）和 \"venir\"（\"je viens, ils viennent\"）。注意 \"vous faites\" 和 \"ils font\"，它们不符合规则。常见错误：按规则变位，如 'vous faisez' 或 'ils faisent'；应说 \"vous faites\" 和 \"ils font\"。\"aller\" 的形式是 \"ils vont\"，不是 'ils allent'。这四个动词极常用，要整体背熟。例如：\"je vais\"、\"nous faisons\"、\"ils prennent\"、\"vous venez\"。"
  },
  "tu-vous": {
   "t": "tu 还是 vous？",
-  "x": "对朋友、家人、孩子和同辈用 \"tu\"。对陌生人、长辈、在商店和工作场合用 \"vous\"，对多个人说话时也一定用 \"vous\"。拿不准时，就先用 \"vous\"。例句：\"tu viens\", \"vous venez\""
+  "x": "对朋友、家人、孩子和同辈用 \"tu\"。对陌生人、长辈、在商店和工作场合用 \"vous\"，对多人说话时一律用此形式。拿不准时先用 \"vous\"，对方之后可能会建议改用 \"tu\"。动词必须相应变化：\"vous\" 即使指一个人也用 \"-ez\" 形式。常见错误：'vous viens' 或 'tu venez'。应说 \"tu viens\" 和 \"vous venez\"。礼貌请求：\"Vous avez l'heure, s'il vous plaît ?\" 例如：\"tu viens\"、\"vous venez\"。"
  },
  "on-nous": {
   "t": "On = 我们",
-  "x": "日常法语中 \"on\" 代替 \"nous\"，但动词仍用第三人称单数：\"on va au cinéma\"。\"On\" 还可以表示\"人们、大家\"：\"en France, on mange du pain\"。例句：\"on va\", \"on mange\""
+  "x": "日常法语中 \"on\" 代替 \"nous\"，但动词仍用第三人称单数：\"on va au cinéma\"。\"On\" 还可表示'一般人'：\"en France, on mange du pain\"。正式书面语和强调时用 \"nous\"，口语中用 \"on\"。常见错误：\"on\" 后用复数动词，如 'on allons' 或 'on vont'；正确形式是 \"on va\" 和 \"on mange\"。再如：\"on parle français ici\"。注意 \"on\" 即使指多个人也始终是单数。例如：\"on va\"、\"on mange\"。"
  },
  "neg-ne-pas": {
   "t": "否定：ne … pas",
-  "x": "把 \"ne\" 放在动词前，\"pas\" 放在动词后：\"je ne parle pas\"。元音前 \"ne\" 变成 \"n'\"：\"il n'aime pas\"。口语中常常省掉 \"ne\"，但书写时要用规范的法语。例句：\"je ne parle pas\", \"il n'aime pas\""
+  "x": "\"ne\" 放在动词前，\"pas\" 放在动词后：\"je ne parle pas\"。元音前 \"ne\" 变成 \"n'\"：\"il n'aime pas\"。口语中常省略 \"ne\"，但书写时要用规范法语。常见错误：\"pas\" 放错位置，如 'je ne pas parle'；这一对词把变位动词夹在中间。前面有代词时，代词位于这一对词之内：\"je ne le vois pas\"。否定后，\"un\"、\"une\" 和 \"des\" 通常变成 \"de\"：\"je n'ai pas de frère\"。例如：\"je ne parle pas\"、\"il n'aime pas\"。"
  },
  "q-est-ce-que": {
   "t": "是非疑问句",
-  "x": "最简单的方式：保持语序并提高语调，或者写上问号：\"tu viens ?\"。更正式的方式：在前面加 \"est-ce que\"：\"est-ce que tu viens ?\"。元音前变成 \"est-ce qu'\"：\"est-ce qu'elle vient ?\"。例句：\"tu aimes le thé ?\", \"est-ce que vous avez\""
+  "x": "最简单的方式：保持语序并提高语调，或写上问号：\"tu viens ?\"。较正式：在前面加 \"est-ce que\"：\"est-ce que tu viens ?\"。元音前变成 \"est-ce qu'\"：\"est-ce qu'elle vient ?\"。正式书面语用倒装：\"viens-tu ?\"。常见错误：'est-ce que il vient'。要省音：\"est-ce qu'il vient ?\"。不要把倒装与 \"est-ce que\" 同时使用。例如：\"tu aimes le thé ?\"，\"est-ce que vous avez\" 后接名词，如 \"est-ce que vous avez faim ?\""
  },
  "q-mots-interrogatifs": {
   "t": "疑问词",
-  "x": "\"où\"（哪里）、\"quand\"（什么时候）、\"comment\"（怎么样）、\"combien\"（多少）、\"pourquoi\"（为什么）、\"qui\"（谁）。它们放在句首：\"où est la gare ?\"。回答 \"pourquoi\" 用 \"parce que\"。例句：\"où\", \"quand\", \"combien\", \"pourquoi\""
+  "x": "\"où\"（哪里）、\"quand\"（何时）、\"comment\"（怎样）、\"combien\"（多少）、\"pourquoi\"（为什么）、\"qui\"（谁）放在句首：\"où est la gare ?\"。加 \"est-ce que\" 可构成更完整的问句：\"quand est-ce que tu pars ?\"。回答 \"pourquoi\" 用 \"parce que\"，元音前变成 \"parce qu'\"。常见错误：把表示'或'的 \"ou\" 写成表示'哪里'的 \"où\"；重音符号很重要。也不要用 'pour que' 回答 'pourquoi'。例如：\"où\"、\"quand\"、\"combien\"、\"pourquoi\"。"
  },
  "q-quel": {
   "t": "Quel：哪个、什么",
-  "x": "\"quel\" 与名词配合：\"quel\"（阳单）、\"quelle\"（阴单）、\"quels\"（阳复）、\"quelles\"（阴复）。在 \"être\" 之后它可以放在名词后面：\"quel est ton nom ?\"。例句：\"quelle heure\", \"quels films\""
+  "x": "\"quel\" 与名词一致：\"quel\"（阳单）、\"quelle\"（阴单）、\"quels\"（阳复）、\"quelles\"（阴复）。在 \"être\" 之后它可以位于名词之前：\"quel est ton nom ?\"。在名词前用 \"quel\" 询问'哪个'或'什么'；单独询问'什么'并接动词时，用 \"qu'est-ce que\"。常见错误：不做一致，如 'quel heure'。应说 \"quelle heure est-il ?\" 和 \"quelles chaussures\"。\"quels\" 和 \"quelles\" 的词尾 -s 不发音，所以要听名词来判断性和数。例如：\"quelle heure\"、\"quels films\"。"
  },
  "futur-proche": {
   "t": "近将来时：aller + 动词原形",
-  "x": "把 \"aller\" 变位成现在时，再加动词原形：\"je vais travailler\"、\"nous allons manger\"。否定：\"je ne vais pas partir\"。这是口语里谈论计划的常用说法。例句：\"je vais manger\", \"elle va partir\""
+  "x": "将 \"aller\" 按现在时变位，再加不定式：\"je vais travailler\"、\"nous allons manger\"。否定：\"je ne vais pas partir\"。这是口语中谈论计划的常用方式；简单将来时（\"je partirai\"）听起来更正式或更遥远。常见错误：把第二个动词也变位，如 'je vais mangeons' 或 'nous allons mangeons'。只有 \"aller\" 变位；第二个动词保持不定式：\"elle ne va pas partir\"。例如：\"je vais manger\"、\"elle va partir\"。"
  },
  "pres-pronominaux": {
   "t": "代词式动词",
-  "x": "这类动词带有一个与主语对应的代词：\"je me\"、\"tu te\"、\"il se\"、\"nous nous\"、\"vous vous\"、\"ils se\"。例子：\"se lever\"、\"se coucher\"、\"s'habiller\"。否定：\"je ne me lève pas\"。例句：\"je me lève\", \"elle se couche\""
+  "x": "这类动词带有与主语相应的代词：\"je me\"、\"tu te\"、\"il se\"、\"nous nous\"、\"vous vous\"、\"ils se\"。例如：\"se lever\"、\"se coucher\"、\"s'habiller\"。否定：\"je ne me lève pas\"。元音前代词要省音：\"je m'habille\"、\"tu t'habilles\"。常见错误：漏掉代词，如 'je lève à sept heures'。那意思是'我举起'；应说 \"je me lève\"。对比 \"je lève la main\" 与 \"je me lève\"。例如：\"je me lève\"、\"elle se couche\"。"
  },
  "imperatif-present": {
   "t": "命令式",
-  "x": "用 \"tu\"、\"nous\"、\"vous\" 的现在时形式，去掉主语代词：\"tu parles\" 变成 \"parle !\"，\"nous parlons\" 变成 \"parlons !\"，\"vous parlez\" 变成 \"parlez !\"。\"-er\" 动词在 \"tu\" 形式中去掉词尾的 -s。不规则：\"sois, soyons, soyez\"、\"aie, ayons, ayez\"。例句：\"parle !\", \"parlons !\", \"parlez !\""
+  "x": "使用 \"tu\"、\"nous\"、\"vous\" 的现在时形式，去掉主语代词：\"tu parles\" 变为 \"parle !\"，\"nous parlons\" 变为 \"parlons !\"，\"vous parlez\" 变为 \"parlez !\"。\"-er\" 动词的 \"tu\" 形式去掉末尾的 -s。不规则：\"sois, soyons, soyez\"、\"aie, ayons, ayez\"。常见错误：保留 -s，如 'parles !'；应说 \"parle !\"。否定：\"ne parle pas !\"。对朋友用 \"tu\" 形式，礼貌或对多人用 \"vous\" 形式，\"nous\" 表示'让我们'：\"mangeons !\"。另外 \"aller\" 是 \"va !\"，不是 'vas !'。例如：\"parle !\"、\"parlons !\"、\"parlez !\""
  },
  "modaux-pouvoir-vouloir": {
   "t": "vouloir、pouvoir、devoir",
-  "x": "这三个动词后面接动词原形：\"je veux manger\"、\"tu peux venir\"、\"nous devons partir\"。它们都是不规则动词：\"je veux, nous voulons\"、\"je peux, nous pouvons\"、\"je dois, nous devons\"。例句：\"je veux partir\", \"tu peux\", \"nous devons\""
+  "x": "这三个动词后接不定式：\"je veux manger\"、\"tu peux venir\"、\"nous devons partir\"。它们都是不规则的：\"je veux, nous voulons\"、\"je peux, nous pouvons\"、\"je dois, nous devons\"。\"vouloir\" 表示愿望，\"pouvoir\" 表示能力或许可，\"devoir\" 表示义务。常见错误：在不定式前加 'de' 或 'à'；应说 \"je veux partir\"。否定把情态动词夹在中间：\"je ne peux pas venir\"。例如：\"je veux partir\"、\"tu peux\"、\"nous devons\"。"
  },
  "prep-lieu": {
   "t": "在哪里？",
-  "x": "常用的方位词：\"dans\"（在……里）、\"sur\"（在……上）、\"sous\"（在……下）、\"devant\"（在……前面）、\"derrière\"（在……后面）、\"entre\"（在……之间）、\"à côté de\"（在……旁边）、\"près de\"（靠近）。\"de\" 之后要记得缩合：\"à côté du parc\"。例句：\"sur la table\", \"sous la table\", \"entre la poste et la banque\""
+  "x": "常用的方位词：\"dans\"（在……里）、\"sur\"（在……上）、\"sous\"（在……下）、\"devant\"（在……前）、\"derrière\"（在……后）、\"entre\"（在……之间）、\"à côté de\"（在……旁边）、\"près de\"（靠近）。在 \"de\" 之后要记住缩合：\"à côté du parc\"。常见错误：'à côté de le parc' 或 'près de les gares'。要把 \"de le\" 合成 \"du\"，\"de les\" 合成 \"des\"：\"près des gares\"。\"dans\" 用于容器内部，\"sur\" 用于表面。例如：\"sur la table\"、\"sous la table\"、\"entre la poste et la banque\"。"
  },
  "prep-a-chez-de": {
   "t": "à、chez、de",
-  "x": "\"à\" 用于城市和地点：\"je vais à Lyon\"。\"chez\" 用于某人或某人的店、家：\"chez le dentiste\"、\"chez moi\"。\"de\" 表示来自哪里：\"je viens de Lyon\"。例句：\"chez Marie\", \"à Lyon\", \"de la gare\""
+  "x": "\"à\" 用于城镇和地点：\"je vais à Lyon\"。\"chez\" 用于人或其店铺、住所：\"chez le dentiste\"、\"chez moi\"。\"de\" 表示来自何处：\"je viens de Lyon\"。地点用 \"à\"，人用 \"chez\"：\"chez Marie\" 意为'在玛丽家'。常见错误是在人前用 \"à\"；应说 \"chez le dentiste\"，而不是 'à le dentiste'。记住 \"à le\" 变成 \"au\"，\"de le\" 变成 \"du\"。例如：\"chez Marie\"、\"à Lyon\"、\"de la gare\"。"
  },
  "nombres": {
   "t": "数字",
-  "x": "特殊形式：\"soixante-dix\"（70）、\"quatre-vingts\"（80，带 -s）、\"quatre-vingt-dix\"（90）。\"et\" 出现在 21、31、41、51、61 和 71 中，但 81 和 91 中没有。连字符连接十位和个位。例句：\"vingt et un\", \"soixante-dix\", \"quatre-vingts\""
+  "x": "特殊形式：\"soixante-dix\"（70）、\"quatre-vingts\"（80，带 -s）、\"quatre-vingt-dix\"（90）。\"et\" 出现在 21、31、41、51、61 和 71 中，但不出现在 81 和 91 中。十位与个位之间用连字符。\"quatre-vingts\" 后面接其他数字时去掉 -s：\"quatre-vingt-trois\"。学习者常在 81 中加 \"et\"；应说 \"quatre-vingt-un\"。比利时和瑞士用 'septante' 和 'nonante'，但在法国要用如上所示的 70 和 90 的说法。例如：\"vingt et un\"、\"soixante-dix\"、\"quatre-vingts\"。"
  },
  "heure-date": {
   "t": "时间和日期",
-  "x": "用 \"il est\" + 钟点：\"il est trois heures et quart\"。\"midi\" 和 \"minuit\" 用 \"et demi\"，其他钟点用 \"et demie\"。日期：\"le 5 mai\"；只有 1 日用序数：\"le premier mai\"。时间点用 \"à\"：\"à neuf heures\"。例句：\"huit heures et demie\", \"le cinq mai\""
+  "x": "报时用 \"il est\" + 小时：\"il est trois heures et quart\"。\"midi\" 和 \"minuit\" 用 \"et demi\"，其他钟点用 \"et demie\"。日期：\"le 5 mai\"，只有 1 日用序数：\"le premier mai\"。时间点用 \"à\"：\"à neuf heures\"。用 \"il est\" 说明现在几点，用 \"à\" 说明事情发生在何时：\"le film commence à huit heures\"。常见错误是 'huit heures et demi'；'heures' 是阴性，所以要写 \"et demie\"。说 \"le cinq mai\"，而不是 'le cinquième mai'。例如：\"huit heures et demie\"、\"le cinq mai\"。"
  },
  "c-est-ce-sont": {
   "t": "C'est、ce sont",
-  "x": "用 \"c'est\" + 单数名词和 \"ce sont\" + 复数名词来介绍或说明：\"c'est un livre\"、\"ce sont des livres\"。口语里 \"c'est\" 也常与复数连用。疑问句：\"qu'est-ce que c'est ?\"。例句：\"c'est mon frère\", \"ce sont mes amis\""
+  "x": "用 \"c'est\" + 单数名词和 \"ce sont\" + 复数名词来介绍或指认：\"c'est un livre\"、\"ce sont des livres\"。口语中 \"c'est\" 也常用于复数。疑问句：\"qu'est-ce que c'est ?\"。\"c'est\" 后接带冠词的名词，而 \"il est\" 后接不带冠词的职业：\"il est médecin\"。常见错误是 'c'est médecin'；应说 \"c'est un médecin\" 或 \"il est médecin\"。在讲究的书面语中，复数前用 \"ce sont\"。例如：\"c'est mon frère\"、\"ce sont mes amis\"。"
  },
  "gouts-aimer": {
   "t": "喜欢与不喜欢",
-  "x": "在 \"aimer\"、\"adorer\"、\"détester\" 和 \"préférer\" 之后用定冠词，不用部分冠词：\"j'aime le café\"、\"elle adore les chats\"。可以加 \"beaucoup\"：\"j'aime beaucoup la musique\"。例句：\"j'aime le chocolat\", \"je déteste les épinards\""
+  "x": "在 \"aimer\"、\"adorer\"、\"détester\" 和 \"préférer\" 之后用定冠词，而不是部分冠词：\"j'aime le café\"、\"elle adore les chats\"。可加 \"beaucoup\"：\"j'aime beaucoup la musique\"。冠词表示泛指的喜好，即'一般意义上的咖啡'。部分冠词则用于此刻吃喝的量：\"je bois du café\"。常见错误是照搬英语而说 'j'aime du café'；应用 \"le café\"。另外 \"beaucoup\" 要放在动词之后，不能放前面。例如：\"j'aime le chocolat\"、\"je déteste les épinards\"。"
  },
  "adv-intensite": {
   "t": "程度有多大？",
-  "x": "\"très\" 放在形容词和副词前：\"très bien\"。\"beaucoup\" 放在动词后：\"il travaille beaucoup\"。名词前用 \"beaucoup de\"：\"beaucoup de fruits\"。\"un peu\" 和 \"trop\" 的用法与 \"beaucoup\" 相同。例句：\"très grand\", \"il mange beaucoup\", \"un peu\""
+  "x": "\"très\" 放在形容词和副词前：\"très bien\"。\"beaucoup\" 放在动词后：\"il travaille beaucoup\"。名词前用 \"beaucoup de\"：\"beaucoup de fruits\"。\"un peu\" 和 \"trop\" 的用法与 \"beaucoup\" 相同。常见错误是对动词用 \"très\"：应说 \"il mange beaucoup\"，而不是 'il mange très'。也不要把 \"beaucoup\" 放在形容词前；用 \"très grand\"。接名词时加 \"de\"：\"un peu de lait\"、\"trop de bruit\"。例如：\"très grand\"、\"il mange beaucoup\"、\"un peu\"。"
  },
  "avoir-expressions": {
   "t": "avoir 的固定表达",
-  "x": "法语表示年龄和许多身体感受时用 \"avoir\"，而不用 \"être\"：\"j'ai vingt ans\"、\"j'ai faim\"、\"j'ai soif\"、\"j'ai chaud\"、\"j'ai froid\"、\"j'ai peur\"、\"j'ai sommeil\"。可加 \"très\"：\"j'ai très faim\"。例句：\"j'ai faim\", \"elle a vingt ans\", \"il a froid\""
+  "x": "法语对年龄和许多身体感受用 \"avoir\"，而不是 \"être\"：\"j'ai vingt ans\"、\"j'ai faim\"、\"j'ai soif\"、\"j'ai chaud\"、\"j'ai froid\"、\"j'ai peur\"、\"j'ai sommeil\"。可加 \"très\"：\"j'ai très faim\"。其他状态用 \"être\"，如 \"je suis fatigué\"，但这些固定表达用 \"avoir\"。常见错误是用 \"être\" 直译 'I am hungry'；应说 \"j'ai faim\"。说年龄时不要漏掉 \"ans\"：\"elle a vingt ans\"。例如：\"j'ai faim\"、\"elle a vingt ans\"、\"il a froid\"。"
  },
  "clause-et-mais-parce-que": {
   "t": "连接词",
-  "x": "\"et\" 表示并列，\"ou\" 表示选择，\"mais\" 表示转折，\"parce que\" 说明原因。元音前 \"parce que\" 变成 \"parce qu'\"：\"parce qu'il pleut\"。\"donc\" 表示结果。例句：\"et\", \"mais\", \"parce que\""
+  "x": "\"et\" 表示追加，\"ou\" 表示选择，\"mais\" 表示转折，\"parce que\" 表示原因。元音前 \"parce que\" 变成 \"parce qu'\"：\"parce qu'il pleut\"。\"donc\" 表示结果。用 \"parce que\" 回答 \"pourquoi\"，表示后果用 \"donc\"：\"il pleut, donc je reste ici\"。常见错误是在元音前保留 \"que\"；应写 \"parce qu'elle est fatiguée\"，带撇号，中间无空格。不要把 \"ou\"（'或'）与 \"où\"（'哪里'）混淆。例如：\"et\"、\"mais\"、\"parce que\"。"
  },
  "pc-avoir": {
   "t": "用 avoir 的复合过去时",
-  "x": "大多数动词用现在时的 \"avoir\" + 过去分词构成过去时：\"j'ai mangé\"、\"tu as fini\"、\"il a vendu\"。过去分词：\"-er\" 变 \"-é\"，\"-ir\" 变 \"-i\"，\"-re\" 变 \"-u\"。例句：\"j'ai mangé\", \"nous avons fini\""
+  "x": "大多数动词用现在时的 \"avoir\" + 过去分词构成过去时：\"j'ai mangé\"、\"tu as fini\"、\"il a vendu\"。过去分词：\"-er\" 变 \"-é\"，\"-ir\" 变 \"-i\"，\"-re\" 变 \"-u\"。已完成的动作用复合过去时；未完成过去时用于习惯和背景。常见错误是漏掉助动词或用不定式；应说 \"j'ai mangé\"，而不是 'j'ai manger'。用 \"avoir\" 时，过去分词不与主语一致：\"elle a vendu sa voiture\"。例如：\"j'ai mangé\"、\"nous avons fini\"。"
  },
  "pc-etre": {
   "t": "用 être 的复合过去时",
-  "x": "大约十五个动词用 \"être\"：\"aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner, passer\"，以及所有代词式动词。有一个记忆口诀叫 \"DR MRS VANDERTRAMP\"。例句：\"je suis allé\", \"elle est partie\""
+  "x": "大约十五个动词用 \"être\"：\"aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner, passer\" 以及所有代词式动词。有一个叫 \"DR MRS VANDERTRAMP\" 的口诀可帮助记忆。其他大多数动词用 \"avoir\"，所以要把这份清单整体记住。常见错误是说 'j'ai allé'；应说 \"je suis allé\"。其中一些动词有直接宾语时用 \"avoir\"：\"j'ai sorti le chien\"。例如：\"je suis allé\"、\"elle est partie\"。"
  },
  "pc-accord-etre": {
   "t": "être 的过去分词配合",
-  "x": "用 \"être\" 时，过去分词与主语配合：阴性加 \"-e\"，复数加 \"-s\"。\"il est parti\"、\"elle est partie\"、\"ils sont partis\"、\"elles sont parties\"。例句：\"elle est partie\", \"ils sont venus\", \"elles sont allées\""
+  "x": "与 \"être\" 连用时，过去分词与主语一致：阴性加 \"-e\"，复数加 \"-s\"。\"il est parti\"、\"elle est partie\"、\"ils sont partis\"、\"elles sont parties\"。与 \"avoir\" 连用时，不与主语一致：\"elle a mangé\"。常见错误是主语为女性时忘记加 -e；应写 \"elle est partie\"，而不是 'elle est parti'。男女混合的群体用阳性复数：\"Marie et Paul sont partis\"。例如：\"elle est partie\"、\"ils sont venus\"、\"elles sont allées\"。"
  },
  "pc-pronominaux": {
   "t": "代词式动词的过去时",
-  "x": "代词式动词用 \"être\"，代词放在前面：\"je me suis levé\"、\"elle s'est couchée\"、\"ils se sont promenés\"。过去分词通常与主语配合。例句：\"je me suis levé\", \"elle s'est couchée\""
+  "x": "代词式动词用 \"être\"，代词放在它前面：\"je me suis levé\"、\"elle s'est couchée\"、\"ils se sont promenés\"。过去分词通常与主语一致，因为代词是直接宾语。若后面跟有直接宾语，则不一致：\"elle s'est lavé les mains\"。常见错误是用 \"avoir\"；应说 \"je me suis levé\"，而不是 'j'ai me levé'。否定时，\"ne\" 和 \"pas\" 夹住代词和助动词：\"elle ne s'est pas couchée\"。例如：\"je me suis levé\"、\"elle s'est couchée\"。"
  },
  "pc-negation": {
   "t": "过去时的否定",
-  "x": "把 \"ne … pas\" 放在助动词两边，而不是过去分词两边：\"je n'ai pas mangé\"、\"elle n'est pas venue\"。\"jamais\"、\"plus\"、\"rien\" 也一样：\"il n'a rien dit\"。例句：\"je n'ai pas mangé\", \"il n'est jamais venu\""
+  "x": "把 \"ne … pas\" 放在助动词两侧，而不是过去分词两侧：\"je n'ai pas mangé\"、\"elle n'est pas venue\"。\"jamais\"、\"plus\"、\"rien\" 也一样：\"il n'a rien dit\"。所以 \"ne\" 在助动词之前，\"pas\" 紧随其后，过去分词在最后。常见错误是把 \"pas\" 放在过去分词后；应说 \"je n'ai pas fini\"。只有 \"personne\" 放在过去分词之后：\"je n'ai vu personne\"。例如：\"je n'ai pas mangé\"、\"il n'est jamais venu\"。"
  },
  "pc-participes-irreguliers": {
   "t": "不规则过去分词",
-  "x": "必须记住的形式：\"avoir\" 变 \"eu\"，\"être\" 变 \"été\"，\"faire\" 变 \"fait\"，\"prendre\" 变 \"pris\"，\"voir\" 变 \"vu\"，\"dire\" 变 \"dit\"，\"écrire\" 变 \"écrit\"，\"mettre\" 变 \"mis\"，\"pouvoir\" 变 \"pu\"，\"vouloir\" 变 \"voulu\"。例句：\"j'ai eu\", \"j'ai été\", \"il a fait\", \"elle a pris\""
+  "x": "必须掌握的形式：\"avoir\" 变 \"eu\"，\"être\" 变 \"été\"，\"faire\" 变 \"fait\"，\"prendre\" 变 \"pris\"，\"voir\" 变 \"vu\"，\"dire\" 变 \"dit\"，\"écrire\" 变 \"écrit\"，\"mettre\" 变 \"mis\"，\"pouvoir\" 变 \"pu\"，\"vouloir\" 变 \"voulu\"。这些必须死记；它们在复合过去时中都用 \"avoir\"。常见错误是用规则词尾，如 'j'ai prendu'；应说 \"j'ai pris\"。例如：\"j'ai eu\"、\"j'ai été\"、\"il a fait\"、\"elle a pris\"。"
  },
  "imparfait-formation": {
   "t": "未完成过去时：构成",
-  "x": "取现在时的 \"nous\" 形式，去掉 \"-ons\"，加上 \"-ais, -ais, -ait, -ions, -iez, -aient\"：\"nous parlons\" 变成 \"je parlais\"。只有 \"être\" 不规则：\"j'étais, nous étions\"。例句：\"je jouais\", \"nous allions\", \"il était\""
+  "x": "取现在时的 \"nous\" 形式，去掉 \"-ons\"，加上 \"-ais, -ais, -ait, -ions, -iez, -aient\"：\"nous parlons\" 得到 \"je parlais\"。只有 \"être\" 是不规则的：\"j'étais, nous étions\"。未完成过去时用于过去的习惯、描写和背景，已完成的事件用复合过去时。常见错误是从 \"je\" 而不是 \"nous\" 构成词干；\"manger\" 应写 \"je mangeais\"，在 -a 前保留 e。例如：\"je jouais\"、\"nous allions\"、\"il était\"。"
  },
  "imparfait-usage": {
   "t": "未完成过去时：何时使用",
-  "x": "用 \"imparfait\" 描写故事的背景：天气、感受、描述和反复发生的习惯。\"Il faisait beau\"、\"j'étais fatigué\"、\"chaque été, nous allions à la mer\"。例句：\"il faisait beau\", \"je jouais\", \"nous habitions\""
+  "x": "用 \"imparfait\" 描写故事的背景：天气、感受、描写和反复的习惯。公式：现在时 nous 形式去掉 -ons，加上 -ais, -ais, -ait, -ions, -iez, -aient。\"Il faisait beau\"、\"j'étais fatigué\"、\"chaque été, nous allions à la mer\"。它没有固定的开始或结束，不同于单次完成的事件，后者用复合过去时。常见错误：用现在时表示过去的习惯，如在故事中说 \"chaque été, nous allons à la mer\"。改正：\"chaque été, nous allions à la mer\"。例如：\"il faisait beau\"、\"je jouais\"、\"nous habitions\"。"
  },
  "impf-vs-pc": {
   "t": "imparfait 还是 passé composé？",
-  "x": "\"Imparfait\"：正在进行的事、背景。\"Passé composé\"：发生了什么，推动故事向前的单个事件。\"Je lisais quand le téléphone a sonné\"：读书在进行中，电话铃声打断了它。例句：\"je dormais\", \"le téléphone a sonné\""
+  "x": "\"Imparfait\"：正在进行的事，背景。\"Passé composé\"：发生了什么，推动故事向前的单次事件。\"Je lisais quand le téléphone a sonné\"，阅读在持续，铃声打断了它。模式：持续的长动作用 imparfait，插入的短动作用 passé composé。常见错误：两者用同一个时态，如 \"je lisais quand le téléphone sonnait\"。改正：\"je lisais quand le téléphone a sonné\"。明确的时间界限，如'昨天'或'三次'，也指向复合过去时。例如：\"je dormais\"、\"le téléphone a sonné\"。"
  },
  "futur-simple": {
   "t": "简单将来时",
-  "x": "取动词原形（\"-re\" 动词去掉词尾的 -e），加上 \"-ai, -as, -a, -ons, -ez, -ont\"：\"parler\" 变成 \"je parlerai\"，\"prendre\" 变成 \"je prendrai\"。例句：\"je parlerai\", \"nous prendrons\", \"ils finiront\""
+  "x": "取不定式（\"-re\" 动词去掉末尾的 -e），加上 \"-ai, -as, -a, -ons, -ez, -ont\"：\"parler\" 变 \"je parlerai\"，\"prendre\" 变 \"je prendrai\"。用于计划和预测；对非常临近、确定的事，通常的替代形式是 \"aller\" 加不定式：\"je vais partir\"。常见错误：保留 -re 动词的 -e，如 \"je prendrerai\"。改正：\"je prendrai\"。另一个失误是 -er 动词在词尾前漏掉 r。说明天的事要用 \"nous parlerons\"，而不是 \"nous parlons\"。例如：\"je parlerai\"、\"nous prendrons\"、\"ils finiront\"。"
  },
  "futur-irreguliers": {
   "t": "不规则的将来时词干",
-  "x": "词尾不变，但词干会变：\"aller\" 变 \"ir-\"，\"être\" 变 \"ser-\"，\"avoir\" 变 \"aur-\"，\"faire\" 变 \"fer-\"，\"venir\" 变 \"viendr-\"，\"pouvoir\" 变 \"pourr-\"，\"voir\" 变 \"verr-\"，\"vouloir\" 变 \"voudr-\"。例句：\"j'irai\", \"il fera\", \"ils viendront\""
+  "x": "词尾保持不变（-ai, -as, -a, -ons, -ez, -ont），但词干变化：\"aller\" 变 \"ir-\"，\"être\" 变 \"ser-\"，\"avoir\" 变 \"aur-\"，\"faire\" 变 \"fer-\"，\"venir\" 变 \"viendr-\"，\"pouvoir\" 变 \"pourr-\"，\"voir\" 变 \"verr-\"，\"vouloir\" 变 \"voudr-\"。每个不规则词干都以 -r 结尾，所以将来时很容易听出来。常见错误：用不定式构成将来时，如 \"je faire\" 或 \"j'allerai\"。改正：\"je ferai\" 和 \"j'irai\"。例如：\"j'irai\"、\"il fera\"、\"ils viendront\"。"
  },
  "conditionnel-politesse": {
   "t": "礼貌的条件式",
-  "x": "\"conditionnel\" 让请求更委婉：\"je voudrais\"（我想要）、\"pourriez-vous\"（您能否）、\"j'aimerais\"（我很想）。构成：将来时词干 + 未完成过去时词尾 \"-ais, -ais, -ait, -ions, -iez, -aient\"。例句：\"je voudrais\", \"pourriez-vous\", \"nous aimerions\""
+  "x": "\"conditionnel\" 使请求更委婉：\"je voudrais\"（我想要）、\"pourriez-vous\"（您能否）、\"j'aimerais\"（我很想）。构成：将来时词干 + 未完成过去时词尾 \"-ais, -ais, -ait, -ions, -iez, -aient\"。对比听起来生硬的 \"je veux un café\" 与礼貌的 \"je voudrais un café\"。常见错误：用了将来时词尾，如 \"je voudrai\"。改正：\"je voudrais\"，用未完成过去时的 -ais 词尾。也不要混淆这两种发音：\"je parlerai\"（将来时）和 \"je parlerais\"（条件式）。例如：\"je voudrais\"、\"pourriez-vous\"、\"nous aimerions\"。"
  },
  "cod-pronoms": {
   "t": "直接宾语代词",
-  "x": "\"le\"、\"la\"、\"l'\" 和 \"les\" 代替不带介词的名词，放在动词前：\"je vois Paul\" 变成 \"je le vois\"。否定：\"je ne le vois pas\"。例句：\"je le vois\", \"elle la prend\", \"tu les aimes\""
+  "x": "\"le\"、\"la\"、\"l'\" 和 \"les\" 代替不带介词的名词，并位于动词之前：\"je vois Paul\" 变为 \"je le vois\"。否定：\"je ne le vois pas\"。按性和数选择：阳性用 le，阴性用 la，元音前用 l'，复数用 les。用于不带介词的动词（voir, prendre, aimer）。常见错误：把代词放在动词后，如 \"je vois le\"。改正：\"je le vois\"。例如：\"je le vois\"、\"elle la prend\"、\"tu les aimes\"。"
  },
  "coi-pronoms": {
   "t": "间接宾语代词",
-  "x": "指\"à\"后面的人时，用 \"lui\"（他或她）和 \"leur\"（他们）：\"je parle à Marie\" 变成 \"je lui parle\"，\"je téléphone à mes parents\" 变成 \"je leur téléphone\"。这里的 \"leur\" 永远不加 -s。例句：\"je lui parle\", \"elle leur écrit\""
+  "x": "指人且在 \"à\" 之后，用 \"lui\"（他或她）和 \"leur\"（他们）：\"je parle à Marie\" 变为 \"je lui parle\"，\"je téléphone à mes parents\" 变为 \"je leur téléphone\"。这里的 \"leur\" 从不加 -s。lui 和 leur 只用于后接 à 的动词（parler à, écrire à, donner à）；直接宾语代词 le, la, les 用于不带 à 的动词。常见错误：\"je leurs écris\"。改正：\"je leur écris\"。另一个失误是对人说 \"je la parle\"。改正：\"je lui parle\"。例如：\"je lui parle\"、\"elle leur écrit\"。"
  },
  "pronoms-me-te-nous-vous": {
   "t": "me、te、nous、vous",
-  "x": "这四个代词既可作直接宾语也可作间接宾语：\"il me voit\"、\"il me parle\"。元音前 \"me\" 和 \"te\" 变成 \"m'\" 和 \"t'\"：\"je t'aime\"、\"il m'écoute\"。例句：\"il me voit\", \"elle nous parle\""
+  "x": "这四个代词既可作直接宾语，也可作间接宾语：\"il me voit\"、\"il me parle\"。与 le、la、lui 和 leur 不同，它们不随动词结构变化，所以只需选择人称：me、te、nous、vous。元音前 \"me\" 和 \"te\" 变成 \"m'\" 和 \"t'\"：\"je t'aime\"、\"il m'écoute\"。常见错误：不省音，如 \"je te aime\"。改正：\"je t'aime\"。另一个失误是把代词放在动词后：\"il voit me\"。改正：\"il me voit\"。例如：\"il me voit\"、\"elle nous parle\"。"
  },
  "y-pronom": {
   "t": "代词 y",
-  "x": "\"y\" 代替 \"à\" + 事物或某个地点：\"je vais à Rome\" 变成 \"j'y vais\"。它放在动词前：\"nous y allons\"、\"je n'y vais pas\"。还有 \"j'y pense\"。例句：\"j'y vais\", \"nous y allons\""
+  "x": "\"y\" 代替 \"à\" + 事物或地点：\"je vais à Rome\" 变为 \"j'y vais\"。它位于动词之前：\"nous y allons\"、\"je n'y vais pas\"。还有 \"j'y pense\"。y 只用于事物和地点。指人且在 à 之后，用 lui 或 leur：\"je pense à Paul\" 变为 \"je pense à lui\"。常见错误：重复地点，如 \"je vais à Rome et j'aime aller à Rome\"。改正：\"j'y vais\"。另一个失误是漏掉省音：\"je y vais\" 应为 \"j'y vais\"。例如：\"j'y vais\"、\"nous y allons\"。"
  },
  "en-pronom": {
   "t": "代词 en",
-  "x": "\"en\" 代替 \"du, de la, des\" + 名词，或 \"de\" + 名词。数量要保留：\"j'ai deux frères\" 变成 \"j'en ai deux\"。否定：\"je n'en veux pas\"。例句：\"j'en veux\", \"nous en avons deux\""
+  "x": "\"en\" 代替 \"du, de la, des\" + 名词，或 \"de\" + 名词。要保留数量：\"j'ai deux frères\" 变为 \"j'en ai deux\"。否定：\"je n'en veux pas\"，带省音。en 用于数量、部分量和 de 之后的事物（parler de, avoir besoin de）。与 y 对比，y 代替 à + 事物。常见错误：漏掉数量，如把 \"j'ai deux frères\" 缩成 \"j'en ai\"。改正：\"j'en ai deux\"。例如：\"j'en veux\"、\"nous en avons deux\"。"
  },
  "pronoms-toniques": {
   "t": "重读人称代词",
-  "x": "在介词后（\"avec moi\"、\"chez eux\"）、表示强调（\"moi, je\"）以及单独使用（\"Qui est là ? Moi !\"）时，用 \"moi, toi, lui, elle, nous, vous, eux, elles\"。\"c'est\" 之后也用：\"c'est lui\"。例句：\"avec moi\", \"chez lui\", \"eux\""
+  "x": "用 \"moi, toi, lui, elle, nous, vous, eux, elles\" 于介词之后（\"avec moi\"、\"chez eux\"）、表示强调（\"moi, je\"）以及单独使用时（\"Qui est là ? Moi !\"）。在 \"c'est\" 之后也用：\"c'est lui\"。不要单独在动词前代替主语。常见错误：\"avec je\" 或 \"c'est il\"。改正：\"avec moi\" 和 \"c'est lui\"。重读形式只用于人；事物用 y 或 en。注意 \"eux\" 是阳性复数，\"elles\" 是阴性复数。例如：\"avec moi\"、\"chez lui\"、\"eux\"。"
  },
  "comparatifs": {
   "t": "比较：plus … que",
-  "x": "在形容词或副词两边用 \"plus … que\"（更）、\"moins … que\"（不如）和 \"aussi … que\"（和……一样）：\"elle est plus rapide que lui\"。比较名词用 \"plus de … que\"。例句：\"plus grand que\", \"moins cher que\", \"aussi rapide que\""
+  "x": "在形容词或副词两侧用 \"plus … que\"（更）、\"moins … que\"（较少）和 \"aussi … que\"（一样）：\"elle est plus rapide que lui\"。名词用 \"plus de … que\"。形容词与第一个主语一致，而不是与被比较的事物一致。常见错误：在比较级后用 \"comme\" 或 \"de\"，如 \"plus grand de lui\"。改正：\"plus grand que lui\"。另一个失误是 \"aussi que\" 中间没有形容词，应说 \"aussi rapide que\"。例如：\"plus grand que\"、\"moins cher que\"、\"aussi rapide que\"。"
  },
  "superlatifs": {
   "t": "最高级",
-  "x": "在 \"plus\" 或 \"moins\" 前加定冠词：\"le plus grand\"、\"la plus belle\"、\"les moins chers\"。表示\"在……中\"用 \"de\"：\"le plus grand de la classe\"。例句：\"le plus grand\", \"la plus belle\", \"les moins chers\""
+  "x": "在 \"plus\" 或 \"moins\" 前加定冠词：\"le plus grand\"、\"la plus belle\"、\"les moins chers\"。表示'在……中'用 \"de\"：\"le plus grand de la classe\"。冠词与名词一致：le、la 或 les。对比比较级 \"plus grand\"，它不带冠词，且需要 que。常见错误：最高级后用 dans，如 \"le plus grand dans la classe\"。改正：\"le plus grand de la classe\"。另一个失误是忘记冠词：\"c'est plus beau\" 意思是'更美'，不是'最美'。例如：\"le plus grand\"、\"la plus belle\"、\"les moins chers\"。"
  },
  "meilleur-mieux": {
   "t": "meilleur 还是 mieux？",
-  "x": "\"bon\" 变成 \"meilleur\"（形容词，需配合）：\"une meilleure idée\"。\"bien\" 变成 \"mieux\"（副词，不变）：\"elle chante mieux\"。永远不要说 \"plus bon\" 或 \"plus bien\"。例句：\"meilleur\", \"mieux\", \"la meilleure idée\""
+  "x": "\"bon\" 变成 \"meilleur\"（形容词，要一致）：\"une meilleure idée\"。\"bien\" 变成 \"mieux\"（副词，不变）：\"elle chante mieux\"。绝不能说 \"plus bon\" 或 \"plus bien\"。检验方法：如果能用 bon 或 bien 替换，就按词性选择。附近有名词，说明是形容词，用 meilleur；有动词，说明是副词，用 mieux。常见错误：\"elle chante meilleur\"。改正：\"elle chante mieux\"。例如：\"meilleur\"、\"mieux\"、\"la meilleure idée\"。"
  },
  "adverbes-ment": {
   "t": "-ment 副词",

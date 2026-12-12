@@ -1,239 +1,239 @@
 {
  "etre-present": {
   "t": "Être : le verbe de l'identité",
-  "x": "\"être\" sert à dire qui on est, d'où on vient, son métier et à décrire : \"je suis\", \"tu es\", \"il est\", \"nous sommes\", \"vous êtes\", \"ils sont\". Apprenez-le par cœur : c'est le verbe le plus fréquent du français. Exemples : \"je suis\", \"nous sommes\", \"ils sont\""
+  "x": "\"être\" est le verbe d'état par excellence : \"je suis\", \"tu es\", \"il est\", \"nous sommes\", \"vous êtes\", \"ils sont\". On l'emploie pour l'identité, l'origine, la profession et la description, en reliant le sujet à un nom ou à un adjectif : \"elle est médecin\". Ne le confondez pas avec \"avoir\", qui sert pour l'âge et la faim. Erreur fréquente : employer être pour l'âge, comme dans 'je suis vingt ans' ; on dit \"j'ai vingt ans\". Apprenez les formes par cœur : c'est le verbe le plus fréquent. Exemples : \"je suis\", \"nous sommes\", \"ils sont\"."
  },
  "avoir-present": {
   "t": "Avoir : la possession",
-  "x": "\"avoir\" exprime la possession : \"j'ai\", \"tu as\", \"il a\", \"nous avons\", \"vous avez\", \"ils ont\". Il sert aussi à former le passé composé. Attention à l'élision \"j'ai\" devant un son voyelle. Exemples : \"j'ai\", \"elle a\", \"nous avons\""
+  "x": "\"avoir\" signifie 'posséder' : \"j'ai\", \"tu as\", \"il a\", \"nous avons\", \"vous avez\", \"ils ont\". Outre la possession, il exprime l'âge, la faim, la soif et la peur : \"j'ai vingt ans\", \"elle a faim\". Il sert aussi d'auxiliaire au passé composé. Notez l'élision \"j'ai\" devant une voyelle. Erreur fréquente : employer \"être\" pour l'âge, comme dans 'je suis vingt ans' ; le français dit littéralement 'avoir vingt ans'. N'omettez pas le s final de \"tu as\". Exemples : \"j'ai\", \"elle a\", \"nous avons\"."
  },
  "il-y-a": {
   "t": "Il y a : l'existence",
-  "x": "\"il y a\" présente ce qui existe, au singulier comme au pluriel, et ne change jamais : \"il y a un livre\", \"il y a des livres\". Négation : \"il n'y a pas de livre\". La question : \"y a-t-il\" ou \"est-ce qu'il y a\". Exemples : \"il y a un café\", \"il n'y a pas de lait\""
+  "x": "\"il y a\" introduit ce qui existe, au singulier comme au pluriel, et reste invariable : \"il y a un livre\", \"il y a des livres\". Négation : \"il n'y a pas de livre\". La question est \"y a-t-il\" ou \"est-ce qu'il y a\". Il signale l'existence de quelque chose dans un lieu ; \"c'est\" sert à identifier ce qu'on montre. Erreur fréquente : accorder le verbe au pluriel ('il y ont des livres') ; on dit \"il y a des livres\". Gardez \"de\" après la négation. Exemples : \"il y a un café\", \"il n'y a pas de lait\"."
  },
  "art-defini": {
   "t": "Les articles définis",
-  "x": "\"le\" (masculin), \"la\" (féminin), \"l'\" (devant une voyelle) et \"les\" (pluriel) désignent une chose connue. On les emploie aussi pour les idées générales : \"j'aime la musique\" signifie qu'on aime la musique en général. Exemples : \"le café\", \"la pomme\", \"les enfants\""
+  "x": "\"le\" (masculin), \"la\" (féminin), \"l'\" (devant voyelle) et \"les\" (pluriel) sont les articles définis. On les emploie aussi pour les idées générales : \"j'aime la musique\". Ils désignent une chose précise connue des deux interlocuteurs, ou une catégorie entière après les verbes de goût ; \"un\" ou \"une\" introduisent du nouveau. Erreur fréquente : omettre l'article comme en anglais ; on dit \"j'aime les chats\", pas 'j'aime chats'. \"l'\" convient aux deux genres. Exemples : \"le café\", \"la pomme\", \"les enfants\"."
  },
  "art-indefini": {
   "t": "Les articles indéfinis",
-  "x": "\"un\" (masculin), \"une\" (féminin) et \"des\" (pluriel) présentent quelque chose de nouveau ou de non précisé : \"j'ai un frère et des cousins\". Au pluriel, \"des\" est obligatoire. Exemples : \"un frère\", \"une sœur\", \"des amis\""
+  "x": "\"un\" (masculin), \"une\" (féminin) et \"des\" (pluriel) sont les articles indéfinis. Ils introduisent quelque chose de nouveau : \"j'ai un frère et des cousins\". \"des\" n'a souvent pas d'équivalent ailleurs. Une fois la chose connue, on passe à \"le\", \"la\" ou \"les\". Erreur fréquente : omettre \"des\" devant un pluriel, comme en anglais ; on dit \"j'ai des amis\", pas 'j'ai amis'. Choisissez l'article selon le genre du nom : \"une\" va avec \"sœur\". Exemples : \"un frère\", \"une sœur\", \"des amis\"."
  },
  "gender-nouns": {
   "t": "Masculin ou féminin ?",
-  "x": "Tout nom est masculin ou féminin. Les terminaisons aident : \"-tion\", \"-té\", \"-ette\" sont le plus souvent féminines ; \"-ment\", \"-age\", \"-eau\" le plus souvent masculines. Apprenez toujours le nom avec son article : \"la ville\", \"le village\". Exemples : \"le village\", \"la ville\", \"la question\""
+  "x": "Tout nom est masculin ou féminin. Les terminaisons aident : \"-tion\", \"-té\", \"-ette\" sont le plus souvent féminines, \"-ment\", \"-age\", \"-eau\" le plus souvent masculines. Apprenez toujours le nom avec son article : \"la ville\", \"le village\". Ce sont des tendances, non des lois : \"la plage\" est féminin et \"le musée\" est masculin. Erreur fréquente : deviner le genre d'après la langue maternelle ou le sens et écrire 'le question' ; la forme correcte est \"la question\". Exemples : \"le village\", \"la ville\", \"la question\"."
  },
  "plural-regular": {
   "t": "Le pluriel en -s",
-  "x": "La plupart des noms prennent \"-s\" au pluriel, qu'on n'entend pas : \"un ami\", \"des amis\". Les noms en \"-s\", \"-x\" ou \"-z\" ne changent pas : \"un pays\", \"des pays\". Seuls l'article et la liaison montrent le pluriel à l'oral. Exemples : \"deux sœurs\", \"trois amis\""
+  "x": "La plupart des pluriels ajoutent \"-s\", qui ne se prononce pas : \"un ami\", \"des amis\". Les noms déjà terminés par \"-s\", \"-x\" ou \"-z\" ne changent pas : \"un pays\", \"des pays\". À l'oral, seuls l'article et la liaison indiquent le pluriel. À l'écrit, mettez le s au nom et aussi à son adjectif. Erreur fréquente : oublier le s écrit parce qu'il est muet, comme dans 'trois ami' ; écrivez \"trois amis\". Comparez \"un nez\" et \"des nez\", identiques. Exemples : \"deux sœurs\", \"trois amis\"."
  },
  "plural-irregular": {
   "t": "Les pluriels irréguliers",
-  "x": "Les noms en \"-al\" font \"-aux\" : \"un journal\", \"des journaux\". Les noms en \"-eau\" et \"-eu\" prennent \"-x\" : \"un bateau\", \"des bateaux\", \"un jeu\", \"des jeux\". Il y a quelques exceptions, comme \"un festival, des festivals\". Exemples : \"des journaux\", \"des bateaux\", \"des cheveux\""
+  "x": "Les noms en \"-al\" font leur pluriel en \"-aux\" : \"un journal\", \"des journaux\". Ceux en \"-eau\" et \"-eu\" prennent \"-x\" : \"un bateau\", \"des bateaux\", \"un jeu\", \"des jeux\". Retenez les rares exceptions comme \"un festival, des festivals\". Tous les autres suivent le \"-s\" régulier. Erreur fréquente : ajouter seulement s, comme dans 'des journals' ou 'des bateaus' ; écrivez \"des journaux\" et \"des bateaux\". De même \"un cheval\" donne \"des chevaux\". Exemples : \"des journaux\", \"des bateaux\", \"des cheveux\"."
  },
  "elision-basic": {
   "t": "L'élision devant une voyelle",
-  "x": "Les petits mots \"le\", \"la\", \"je\", \"ne\", \"de\", \"que\", \"se\" perdent leur voyelle devant une voyelle ou un h muet et prennent une apostrophe : \"l'école\", \"j'aime\", \"n'aime pas\", \"qu'elle\". \"les\" et \"un\" ne s'élident jamais. Exemples : \"l'école\", \"j'aime\", \"qu'elle\""
+  "x": "Les mots courts \"le\", \"la\", \"je\", \"ne\", \"de\", \"que\", \"se\" perdent leur voyelle devant une voyelle ou un h muet et prennent une apostrophe : \"l'école\", \"j'aime\", \"n'aime pas\", \"qu'elle\". \"les\" et \"un\" ne s'élident jamais. Devant une consonne, on garde le mot entier : \"je parle\". Erreur fréquente : oublier l'élision, comme dans 'je aime' ou 'le hôtel' ; écrivez \"j'aime\" et \"l'hôtel\". Le h muet s'élide, le h aspiré non : \"le haricot\". Exemples : \"l'école\", \"j'aime\", \"qu'elle\"."
  },
  "contractions-au-du": {
   "t": "au, aux, du, des",
-  "x": "\"à + le\" devient \"au\", \"à + les\" devient \"aux\", \"de + le\" devient \"du\", \"de + les\" devient \"des\". Avec \"la\" et \"l'\", rien ne change : \"à la gare\", \"de la gare\". On n'écrit jamais \"à le\" ni \"de le\". Exemples : \"au marché\", \"aux voisins\", \"du professeur\""
+  "x": "\"à + le\" devient \"au\", \"à + les\" devient \"aux\", \"de + le\" devient \"du\", \"de + les\" devient \"des\". Avec \"la\" et \"l'\", rien ne change : \"à la gare\", \"de la gare\". N'écrivez jamais \"à le\" ni \"de le\". Faites toujours la contraction, à l'oral comme à l'écrit. Erreur fréquente : confondre \"du\" article contracté ('de le') avec le partitif ; le contexte tranche : \"du professeur\" signifie 'de le professeur'. Autre piège : modifier \"à l'école\", qui reste tel quel. Exemples : \"au marché\", \"aux voisins\", \"du professeur\"."
  },
  "partitif": {
   "t": "Le partitif : une partie de",
-  "x": "Pour parler d'une quantité de quelque chose qu'on ne compte pas, on emploie \"du\" (masculin), \"de la\" (féminin), \"de l'\" (voyelle) ou \"des\" (pluriel) : \"je prends du café\". Le partitif est toujours nécessaire en français. Exemples : \"du pain\", \"de la salade\", \"des légumes\""
+  "x": "Pour parler d'une quantité de ce qu'on ne compte pas, employez \"du\" (masculin), \"de la\" (féminin), \"de l'\" (voyelle) ou \"des\" (pluriel) : \"je prends du café\". Le partitif est obligatoire en français, même quand d'autres langues l'omettent. Il exprime une partie d'un tout ; \"le\", \"la\" ou \"les\" servent pour parler de la chose en général. Erreur fréquente : l'omettre, comme dans 'je mange pain' ; dites \"je mange du pain\". Après une négation, il devient \"de\" : \"je ne mange pas de pain\". Exemples : \"du pain\", \"de la salade\", \"des légumes\"."
  },
  "de-negation": {
   "t": "La négation + de",
-  "x": "Après \"ne… pas\", \"jamais\", \"plus\", l'article indéfini ou partitif devient \"de\" : \"j'ai un chat\" devient \"je n'ai pas de chat\". Exception : après \"être\", on garde l'article : \"ce n'est pas un chat\". Exemples : \"pas de voiture\", \"jamais de viande\""
+  "x": "Après \"ne… pas\", \"jamais\", \"plus\", l'article indéfini ou partitif devient \"de\" : \"j'ai un chat\" donne \"je n'ai pas de chat\". Exception : après \"être\", on garde l'article : \"ce n'est pas un chat\". Devant une voyelle, \"de\" devient \"d'\" : \"il n'a pas d'amis\". Erreur fréquente : garder l'article, comme dans 'je n'ai pas un chat' ; dites \"je n'ai pas de chat\". La règle ne s'applique pas aux articles définis : \"je n'aime pas le café\". Exemples : \"pas de voiture\", \"jamais de viande\"."
  },
  "adj-agreement": {
   "t": "L'accord de l'adjectif",
-  "x": "L'adjectif s'accorde avec le nom : \"-e\" au féminin et \"-s\" au pluriel. \"grand\", \"grande\", \"grands\", \"grandes\". Ceux qui finissent par -e ne changent pas au féminin : \"un garçon sympa\", \"une fille sympa\". Exemples : \"elle est grande\", \"ils sont petits\""
+  "x": "L'adjectif s'accorde avec le nom : on ajoute \"-e\" au féminin et \"-s\" au pluriel. \"grand\", \"grande\", \"grands\", \"grandes\". Ceux qui finissent déjà par -e ne changent pas au féminin, et \"sympa\" est invariable : \"un garçon sympa\", \"une fille sympa\". L'accord vaut aussi après \"être\", où l'adjectif s'accorde avec le sujet. Erreur fréquente : laisser l'adjectif au masculin, comme dans 'elle est grand' ; écrivez \"elle est grande\". Exemples : \"elle est grande\", \"ils sont petits\"."
  },
  "adj-position": {
   "t": "Où place-t-on l'adjectif ?",
-  "x": "La plupart des adjectifs se placent après le nom : \"une robe bleue\". Quelques adjectifs courts se placent avant : beauté, âge, bonté, taille (\"beau, jeune, bon, grand, petit\") : \"un petit chien\". \"beau\" a les formes \"bel\" et \"belle\". Exemples : \"une belle maison\", \"une maison blanche\""
+  "x": "La plupart des adjectifs se placent après le nom : \"une robe bleue\". Quelques adjectifs courts se placent avant : beauté, âge, bonté, taille (\"beau, jeune, bon, grand, petit\") : \"un petit chien\". \"beau\" a les formes \"bel\" et \"belle\". Les couleurs et les nationalités se placent toujours après : \"un livre français\". Erreur fréquente : calquer l'ordre de l'anglais, comme dans 'une bleue robe' ; écrivez \"une robe bleue\". Employez \"bel\" devant un masculin à initiale vocalique : \"un bel arbre\". Exemples : \"une belle maison\", \"une maison blanche\"."
  },
  "possessifs": {
   "t": "Les possessifs : mon, ma, mes",
-  "x": "Le possessif s'accorde avec la chose possédée, pas avec le possesseur : \"mon père\", \"ma mère\", \"mes parents\". Devant une voyelle, les noms féminins prennent \"mon\" : \"mon amie\". Aussi : \"notre/nos\", \"votre/vos\", \"leur/leurs\". Exemples : \"mon père\", \"ma mère\", \"leurs chats\""
+  "x": "Le possessif s'accorde avec la chose possédée, non avec le possesseur : \"mon père\", \"ma mère\", \"mes parents\". Devant une voyelle, les noms féminins prennent \"mon\" : \"mon amie\". Autres formes : \"notre/nos\", \"votre/vos\", \"leur/leurs\". Ainsi 'la mère de lui' et 'la mère d'elle' donnent tous deux \"sa mère\". Erreur fréquente : choisir selon le genre du possesseur, comme dans 'son mère' ; dites \"sa mère\". Employez \"ton\" et \"ta\" avec tu, et \"votre\" avec vous. Exemples : \"mon père\", \"ma mère\", \"leurs chats\"."
  },
  "demonstratifs": {
   "t": "Ce, cette, ces",
-  "x": "\"ce\" (masculin), \"cet\" (masculin devant une voyelle), \"cette\" (féminin) et \"ces\" (pluriel) montrent une personne ou une chose. On ajoute \"-ci\" ou \"-là\" pour comparer : \"ce livre-ci\", \"ce livre-là\". Exemples : \"ce livre\", \"cette veste\", \"ces enfants\""
+  "x": "\"ce\" (masculin), \"cet\" (masculin devant voyelle ou h muet), \"cette\" (féminin) et \"ces\" (pluriel, les deux genres) sont les adjectifs démonstratifs et s'accordent avec le nom. Ajoutez \"-ci\" (proche) ou \"-là\" (loin) pour opposer : \"ce livre-ci\", \"ce livre-là\". Exemples : \"ce livre\", \"cette veste\", \"ces enfants\". Erreur fréquente : écrire 'ce arbre' ou 'ce ami'. Devant une voyelle, dites \"cet arbre\", \"cet ami\" ; le féminin donne \"cette amie\". Ne confondez pas \"ces\" (démonstratif) et \"ses\" (possessif)."
  },
  "pres-er": {
   "t": "Présent : verbes en -er",
-  "x": "On enlève \"-er\" et on ajoute \"-e, -es, -e, -ons, -ez, -ent\" : \"parler\" donne \"je parle\", \"tu parles\", \"il parle\", \"nous parlons\", \"vous parlez\", \"ils parlent\". Environ 90 % des verbes français suivent ce modèle. Exemples : \"je parle\", \"nous parlons\", \"ils parlent\""
+  "x": "Retirez \"-er\" et ajoutez \"-e, -es, -e, -ons, -ez, -ent\" : \"parler\" donne \"je parle\", \"tu parles\", \"il parle\", \"nous parlons\", \"vous parlez\", \"ils parlent\". Environ 90 pour cent des verbes français suivent ce modèle. Les terminaisons -e, -es et -ent se prononcent de la même façon : seule l'orthographe change. Erreur fréquente : garder l'infinitif, comme dans 'je parler' ; dites \"je parle\". Devant une voyelle, \"je\" devient \"j'\" : \"j'aime\", \"j'habite\". Exemples : \"je parle\", \"nous parlons\", \"ils parlent\"."
  },
  "pres-ir-re": {
   "t": "Présent : verbes en -ir et -re",
-  "x": "Les verbes réguliers en \"-ir\" prennent \"-is, -is, -it, -issons, -issez, -issent\" : \"finir\", \"je finis\", \"nous finissons\". Les verbes en \"-re\" prennent \"-s, -s, -, -ons, -ez, -ent\" : \"vendre\", \"je vends\", \"il vend\". Exemples : \"je finis\", \"nous finissons\", \"je vends\""
+  "x": "Les verbes réguliers en \"-ir\" ajoutent \"-is, -is, -it, -issons, -issez, -issent\" : \"finir\", \"je finis\", \"nous finissons\". Les verbes en \"-re\" ajoutent \"-s, -s, -, -ons, -ez, -ent\" : \"vendre\", \"je vends\", \"il vend\". Notez que \"il vend\" n'a pas de -t final. Erreur fréquente : omettre -iss- au pluriel, comme dans 'nous finons' ; la forme correcte est \"nous finissons\". Autres modèles : \"choisir\" donne \"elle choisit\" et \"attendre\" donne \"tu attends\". Exemples : \"je finis\", \"nous finissons\", \"je vends\"."
  },
  "pres-irreguliers": {
   "t": "Les verbes irréguliers courants",
-  "x": "Apprenez \"aller\" (\"je vais, nous allons\"), \"faire\" (\"je fais, vous faites\"), \"prendre\" (\"je prends, ils prennent\") et \"venir\" (\"je viens, ils viennent\"). Attention à \"vous faites\" et \"ils font\" : ils sortent du modèle. Exemples : \"je vais\", \"nous faisons\", \"ils prennent\", \"vous venez\""
+  "x": "Apprenez \"aller\" (\"je vais, nous allons\"), \"faire\" (\"je fais, vous faites\"), \"prendre\" (\"je prends, ils prennent\") et \"venir\" (\"je viens, ils viennent\"). Attention à \"vous faites\" et \"ils font\", qui sortent du modèle. Erreur fréquente : régulariser, comme dans 'vous faisez' ou 'ils faisent' ; dites \"vous faites\" et \"ils font\". De même \"aller\" donne \"ils vont\", non 'ils allent'. Ces quatre verbes sont très fréquents : mémorisez-les en entier. Exemples : \"je vais\", \"nous faisons\", \"ils prennent\", \"vous venez\"."
  },
  "tu-vous": {
   "t": "Tu ou vous ?",
-  "x": "On dit \"tu\" aux amis, à la famille, aux enfants et aux personnes de son âge. On dit \"vous\" aux inconnus, aux personnes plus âgées, dans les magasins, au travail, et toujours quand on parle à plusieurs personnes. En cas de doute, commencez par \"vous\". Exemples : \"tu viens\", \"vous venez\""
+  "x": "Employez \"tu\" avec les amis, la famille, les enfants et vos pairs. Employez \"vous\" avec les inconnus, les personnes plus âgées, dans les commerces et au travail, et toujours à plusieurs personnes. En cas de doute, commencez par \"vous\" ; l'autre pourra proposer \"tu\". Le verbe doit suivre : \"vous\" prend la forme en \"-ez\" même pour une seule personne. Erreur fréquente : 'vous viens' ou 'tu venez'. Dites \"tu viens\" et \"vous venez\". Demande polie : \"Vous avez l'heure, s'il vous plaît ?\" Exemples : \"tu viens\", \"vous venez\"."
  },
  "on-nous": {
   "t": "On = nous",
-  "x": "Dans le français de tous les jours, \"on\" remplace \"nous\", mais le verbe reste à la troisième personne du singulier : \"on va au cinéma\". \"On\" veut aussi dire « les gens en général » : \"en France, on mange du pain\". Exemples : \"on va\", \"on mange\""
+  "x": "Dans le français courant, \"on\" remplace \"nous\", mais le verbe reste à la troisième personne du singulier : \"on va au cinéma\". \"On\" signifie aussi 'les gens en général' : \"en France, on mange du pain\". Employez \"nous\" à l'écrit soutenu et pour insister, \"on\" à l'oral. Erreur fréquente : mettre le verbe au pluriel après \"on\", comme dans 'on allons' ou 'on vont' ; les formes correctes sont \"on va\" et \"on mange\". Autre exemple : \"on parle français ici\". Le pronom \"on\" est toujours singulier, même quand il désigne plusieurs personnes. Exemples : \"on va\", \"on mange\"."
  },
  "neg-ne-pas": {
   "t": "La négation : ne … pas",
-  "x": "On place \"ne\" avant le verbe et \"pas\" après : \"je ne parle pas\". Devant une voyelle, \"ne\" devient \"n'\" : \"il n'aime pas\". À l'oral, on supprime souvent \"ne\", mais à l'écrit on le garde. Exemples : \"je ne parle pas\", \"il n'aime pas\""
+  "x": "Placez \"ne\" avant le verbe et \"pas\" après : \"je ne parle pas\". Devant une voyelle, \"ne\" devient \"n'\" : \"il n'aime pas\". À l'oral, \"ne\" tombe souvent, mais écrivez-le en français correct. Erreur fréquente : mal placer \"pas\", comme dans 'je ne pas parle' ; le couple encadre le verbe conjugué. Un pronom placé devant reste à l'intérieur du couple : \"je ne le vois pas\". Après une négation, \"un\", \"une\" et \"des\" deviennent le plus souvent \"de\" : \"je n'ai pas de frère\". Exemples : \"je ne parle pas\", \"il n'aime pas\"."
  },
  "q-est-ce-que": {
   "t": "Poser une question oui/non",
-  "x": "Le plus simple : garder l'ordre des mots et monter la voix, ou écrire un point d'interrogation : \"tu viens ?\". Plus formel : on place \"est-ce que\" devant : \"est-ce que tu viens ?\". Devant une voyelle, on écrit \"est-ce qu'\" : \"est-ce qu'elle vient ?\". Exemples : \"tu aimes le thé ?\", \"est-ce que vous avez\""
+  "x": "Le plus simple : garder l'ordre des mots et monter la voix, ou écrire un point d'interrogation : \"tu viens ?\". Plus soutenu : placer \"est-ce que\" devant : \"est-ce que tu viens ?\". Devant une voyelle, il devient \"est-ce qu'\" : \"est-ce qu'elle vient ?\". L'écrit soutenu emploie l'inversion : \"viens-tu ?\". Erreur fréquente : 'est-ce que il vient'. Il faut élider : \"est-ce qu'il vient ?\". Ne combinez pas l'inversion avec \"est-ce que\". Exemples : \"tu aimes le thé ?\", \"est-ce que vous avez\" + un nom, comme dans \"est-ce que vous avez faim ?\""
  },
  "q-mots-interrogatifs": {
   "t": "Les mots interrogatifs",
-  "x": "\"où\" (le lieu), \"quand\" (le moment), \"comment\" (la manière), \"combien\" (la quantité), \"pourquoi\" (la cause), \"qui\" (la personne). Ils se placent au début : \"où est la gare ?\". On répond à \"pourquoi\" par \"parce que\". Exemples : \"où\", \"quand\", \"combien\", \"pourquoi\""
+  "x": "\"où\", \"quand\", \"comment\", \"combien\", \"pourquoi\", \"qui\" sont les mots interrogatifs courants. Ils se placent au début : \"où est la gare ?\". Ajoutez \"est-ce que\" pour une question plus complète : \"quand est-ce que tu pars ?\". On répond à \"pourquoi\" par \"parce que\", qui devient \"parce qu'\" devant une voyelle. Erreur fréquente : écrire \"ou\" (alternative) pour \"où\" (lieu) ; l'accent compte. Évitez aussi de répondre à 'pourquoi' par 'pour que'. Exemples : \"où\", \"quand\", \"combien\", \"pourquoi\"."
  },
  "q-quel": {
   "t": "Quel : l'adjectif interrogatif",
-  "x": "\"quel\" s'accorde avec le nom : \"quel\" (m. sing.), \"quelle\" (f. sing.), \"quels\" (m. pl.), \"quelles\" (f. pl.). Il peut suivre le nom après \"être\" : \"quel est ton nom ?\" Exemples : \"quelle heure\", \"quels films\""
+  "x": "\"quel\" s'accorde avec le nom : \"quel\" (m. sg.), \"quelle\" (f. sg.), \"quels\" (m. pl.), \"quelles\" (f. pl.). Il peut suivre le nom après \"être\" : \"quel est ton nom ?\" Employez \"quel\" devant un nom pour demander 'lequel' ou 'quelle sorte de' ; pour un 'que' seul avec un verbe, employez \"qu'est-ce que\". Erreur fréquente : ne pas accorder, comme dans 'quel heure'. Dites \"quelle heure est-il ?\" et \"quelles chaussures\". Le -s final de \"quels\" et \"quelles\" est muet : écoutez le nom pour savoir le genre et le nombre. Exemples : \"quelle heure\", \"quels films\"."
  },
  "futur-proche": {
   "t": "Le futur proche : aller + infinitif",
-  "x": "On conjugue \"aller\" au présent et on ajoute un infinitif : \"je vais travailler\", \"nous allons manger\". Négation : \"je ne vais pas partir\". C'est la façon la plus courante de parler de ses projets à l'oral. Exemples : \"je vais manger\", \"elle va partir\""
+  "x": "Conjuguez \"aller\" au présent et ajoutez un infinitif : \"je vais travailler\", \"nous allons manger\". Négation : \"je ne vais pas partir\". C'est la manière habituelle de parler de projets à l'oral ; le futur simple (\"je partirai\") paraît plus soutenu ou plus lointain. Erreur fréquente : conjuguer le second verbe, comme dans 'je vais mangeons' ou 'nous allons mangeons'. Seul \"aller\" varie ; le second verbe reste à l'infinitif : \"elle ne va pas partir\". Exemples : \"je vais manger\", \"elle va partir\"."
  },
  "pres-pronominaux": {
   "t": "Les verbes pronominaux",
-  "x": "Ces verbes ont un pronom qui correspond au sujet : \"je me\", \"tu te\", \"il se\", \"nous nous\", \"vous vous\", \"ils se\". Exemples : \"se lever\", \"se coucher\", \"s'habiller\". Négation : \"je ne me lève pas\". Exemples : \"je me lève\", \"elle se couche\""
+  "x": "Ces verbes comportent un pronom qui s'accorde avec le sujet : \"je me\", \"tu te\", \"il se\", \"nous nous\", \"vous vous\", \"ils se\". Exemples : \"se lever\", \"se coucher\", \"s'habiller\". Négation : \"je ne me lève pas\". Devant une voyelle, le pronom s'élide : \"je m'habille\", \"tu t'habilles\". Erreur fréquente : omettre le pronom, comme dans 'je lève à sept heures'. Cela voudrait dire 'je soulève' ; dites \"je me lève\". Comparez \"je lève la main\" et \"je me lève\". Exemples : \"je me lève\", \"elle se couche\"."
  },
  "imperatif-present": {
   "t": "L'impératif",
-  "x": "On emploie les formes du présent de \"tu\", \"nous\", \"vous\" sans le pronom : \"tu parles\" donne \"parle !\", \"nous parlons\" donne \"parlons !\", \"vous parlez\" donne \"parlez !\". Les verbes en \"-er\" perdent le -s final à la forme \"tu\". Irréguliers : \"sois, soyons, soyez\", \"aie, ayons, ayez\". Exemples : \"parle !\", \"parlons !\", \"parlez !\""
+  "x": "Employez les formes du présent de \"tu\", \"nous\", \"vous\" sans pronom : \"tu parles\" donne \"parle !\", \"nous parlons\" donne \"parlons !\", \"vous parlez\" donne \"parlez !\". Les verbes en \"-er\" perdent le -s final à la forme \"tu\". Irréguliers : \"sois, soyons, soyez\", \"aie, ayons, ayez\". Erreur fréquente : garder le -s, comme dans 'parles !' ; dites \"parle !\". Négation : \"ne parle pas !\". Forme \"tu\" pour un ami, forme \"vous\" par politesse ou pour un groupe, \"nous\" pour 'allons-y' : \"mangeons !\". De même \"aller\" donne \"va !\", non 'vas !'. Exemples : \"parle !\", \"parlons !\", \"parlez !\"."
  },
  "modaux-pouvoir-vouloir": {
   "t": "vouloir, pouvoir, devoir",
-  "x": "Ces trois verbes sont suivis d'un infinitif : \"je veux manger\", \"tu peux venir\", \"nous devons partir\". Ils sont irréguliers : \"je veux, nous voulons\", \"je peux, nous pouvons\", \"je dois, nous devons\". Exemples : \"je veux partir\", \"tu peux\", \"nous devons\""
+  "x": "Ces trois verbes sont suivis d'un infinitif : \"je veux manger\", \"tu peux venir\", \"nous devons partir\". Ils sont irréguliers : \"je veux, nous voulons\", \"je peux, nous pouvons\", \"je dois, nous devons\". \"vouloir\" exprime le souhait, \"pouvoir\" la capacité ou la permission, \"devoir\" l'obligation. Erreur fréquente : ajouter 'de' ou 'à' devant l'infinitif ; dites \"je veux partir\". La négation encadre le modal : \"je ne peux pas venir\". Exemples : \"je veux partir\", \"tu peux\", \"nous devons\"."
  },
  "prep-lieu": {
   "t": "Dire où est quelque chose",
-  "x": "Mots de lieu courants : \"dans\", \"sur\", \"sous\", \"devant\", \"derrière\", \"entre\", \"à côté de\", \"près de\". Après \"de\", pensez aux contractions : \"à côté du parc\". Exemples : \"sur la table\", \"sous la table\", \"entre la poste et la banque\""
+  "x": "Mots de lieu courants : \"dans\", \"sur\", \"sous\", \"devant\", \"derrière\", \"entre\", \"à côté de\", \"près de\". Après \"de\", pensez aux contractions : \"à côté du parc\". Erreur fréquente : 'à côté de le parc' ou 'près de les gares'. Il faut fusionner \"de le\" en \"du\" et \"de les\" en \"des\" : \"près des gares\". Employez \"dans\" pour l'intérieur d'un contenant, \"sur\" pour une surface. Exemples : \"sur la table\", \"sous la table\", \"entre la poste et la banque\"."
  },
  "prep-a-chez-de": {
   "t": "à, chez, de",
-  "x": "\"à\" s'emploie avec les villes et les lieux : \"je vais à Lyon\". \"chez\" s'emploie avec une personne, sa maison ou son magasin : \"chez le dentiste\", \"chez moi\". \"de\" indique l'origine : \"je viens de Lyon\". Exemples : \"chez Marie\", \"à Lyon\", \"de la gare\""
+  "x": "\"à\" s'emploie avec les villes et les lieux : \"je vais à Lyon\". \"chez\" s'emploie avec les personnes ou leur commerce ou domicile : \"chez le dentiste\", \"chez moi\". \"de\" indique la provenance : \"je viens de Lyon\". Employez \"à\" pour un lieu et \"chez\" pour une personne : \"chez Marie\" signifie 'au domicile de Marie'. Erreur fréquente : mettre \"à\" devant une personne ; dites \"chez le dentiste\", non 'à le dentiste'. Rappel : \"à le\" devient \"au\" et \"de le\" devient \"du\". Exemples : \"chez Marie\", \"à Lyon\", \"de la gare\"."
  },
  "nombres": {
   "t": "Les nombres",
-  "x": "Formes particulières : \"soixante-dix\" (70), \"quatre-vingts\" (80, avec un -s), \"quatre-vingt-dix\" (90). \"et\" apparaît dans 21, 31, 41, 51, 61 et 71, mais pas dans 81 et 91. Les traits d'union relient les dizaines et les unités. Exemples : \"vingt et un\", \"soixante-dix\", \"quatre-vingts\""
+  "x": "Formes particulières : \"soixante-dix\" (70), \"quatre-vingts\" (80, avec -s), \"quatre-vingt-dix\" (90). \"et\" apparaît dans 21, 31, 41, 51, 61 et 71, mais pas dans 81 et 91. Des traits d'union relient dizaines et unités. \"quatre-vingts\" perd son -s quand un autre nombre le suit : \"quatre-vingt-trois\". Les apprenants ajoutent souvent \"et\" à 81 ; dites \"quatre-vingt-un\". La Belgique et la Suisse emploient 'septante' et 'nonante', mais en France on dit 70 et 90 comme ci-dessus. Exemples : \"vingt et un\", \"soixante-dix\", \"quatre-vingts\"."
  },
  "heure-date": {
   "t": "L'heure et la date",
-  "x": "On dit \"il est\" + l'heure : \"il est trois heures et quart\". \"midi\" et \"minuit\" prennent \"et demi\", les autres heures \"et demie\". Dates : \"le 5 mai\" ; seul le premier jour est ordinal : \"le premier mai\". L'heure se construit avec \"à\" : \"à neuf heures\". Exemples : \"huit heures et demie\", \"le cinq mai\""
+  "x": "Employez \"il est\" + heure : \"il est trois heures et quart\". \"midi\" et \"minuit\" prennent \"et demi\", les autres heures \"et demie\". Dates : \"le 5 mai\" ; seul le 1er est ordinal : \"le premier mai\". Pour l'heure, on emploie \"à\" : \"à neuf heures\". \"il est\" donne l'heure et \"à\" indique le moment d'une action : \"le film commence à huit heures\". Erreur fréquente : 'huit heures et demi' ; heure est féminin, écrivez donc \"et demie\". Dites \"le cinq mai\", non 'le cinquième mai'. Exemples : \"huit heures et demie\", \"le cinq mai\"."
  },
  "c-est-ce-sont": {
   "t": "C'est, ce sont",
-  "x": "On emploie \"c'est\" + nom singulier et \"ce sont\" + nom pluriel pour présenter ou identifier : \"c'est un livre\", \"ce sont des livres\". À l'oral, \"c'est\" s'emploie souvent aussi avec un pluriel. Question : \"qu'est-ce que c'est ?\" Exemples : \"c'est mon frère\", \"ce sont mes amis\""
+  "x": "Employez \"c'est\" + nom singulier et \"ce sont\" + nom pluriel pour présenter ou identifier : \"c'est un livre\", \"ce sont des livres\". À l'oral, \"c'est\" est aussi courant avec les pluriels. Question : \"qu'est-ce que c'est ?\" On emploie \"c'est\" devant un nom avec article, mais \"il est\" devant une profession sans article : \"il est médecin\". Erreur fréquente : 'c'est médecin' ; dites \"c'est un médecin\" ou \"il est médecin\". Employez \"ce sont\" à l'écrit soigné devant un pluriel. Exemples : \"c'est mon frère\", \"ce sont mes amis\"."
  },
  "gouts-aimer": {
   "t": "Les goûts",
-  "x": "Après \"aimer\", \"adorer\", \"détester\" et \"préférer\", on emploie l'article défini, pas le partitif : \"j'aime le café\", \"elle adore les chats\". On peut ajouter \"beaucoup\" : \"j'aime beaucoup la musique\". Exemples : \"j'aime le chocolat\", \"je déteste les épinards\""
+  "x": "Après \"aimer\", \"adorer\", \"détester\" et \"préférer\", on emploie l'article défini, non le partitif : \"j'aime le café\", \"elle adore les chats\". Ajoutez \"beaucoup\" : \"j'aime beaucoup la musique\". L'article exprime un goût général, 'le café en général'. Le partitif sert pour une quantité qu'on consomme maintenant : \"je bois du café\". Erreur fréquente : copier l'anglais et dire 'j'aime du café' ; employez \"le café\". Gardez aussi \"beaucoup\" après le verbe, jamais avant. Exemples : \"j'aime le chocolat\", \"je déteste les épinards\"."
  },
  "adv-intensite": {
   "t": "Dire l'intensité",
-  "x": "\"très\" se place devant un adjectif ou un adverbe : \"très bien\". \"beaucoup\" se place après le verbe : \"il travaille beaucoup\". Devant un nom, on dit \"beaucoup de\" : \"beaucoup de fruits\". \"un peu\" et \"trop\" fonctionnent comme \"beaucoup\". Exemples : \"très grand\", \"il mange beaucoup\", \"un peu\""
+  "x": "\"très\" se place devant les adjectifs et les adverbes : \"très bien\". \"beaucoup\" se place après les verbes : \"il travaille beaucoup\". Devant un nom, on emploie \"beaucoup de\" : \"beaucoup de fruits\". \"un peu\" et \"trop\" fonctionnent comme \"beaucoup\". Erreur fréquente : employer \"très\" avec un verbe : dites \"il mange beaucoup\", non 'il mange très'. N'employez pas non plus \"beaucoup\" devant un adjectif ; dites \"très grand\". Avec les noms, ajoutez \"de\" : \"un peu de lait\", \"trop de bruit\". Exemples : \"très grand\", \"il mange beaucoup\", \"un peu\"."
  },
  "avoir-expressions": {
   "t": "Expressions avec avoir",
-  "x": "On emploie \"avoir\", et non \"être\", pour l'âge et pour beaucoup de sensations : \"j'ai vingt ans\", \"j'ai faim\", \"j'ai soif\", \"j'ai chaud\", \"j'ai froid\", \"j'ai peur\", \"j'ai sommeil\". On peut ajouter \"très\" : \"j'ai très faim\". Exemples : \"j'ai faim\", \"elle a vingt ans\", \"il a froid\""
+  "x": "Le français emploie \"avoir\", et non \"être\", pour l'âge et de nombreuses sensations physiques : \"j'ai vingt ans\", \"j'ai faim\", \"j'ai soif\", \"j'ai chaud\", \"j'ai froid\", \"j'ai peur\", \"j'ai sommeil\". Ajoutez \"très\" : \"j'ai très faim\". On emploie \"être\" pour d'autres états, comme \"je suis fatigué\", mais \"avoir\" dans ces expressions figées. Erreur fréquente : une traduction littérale de l'anglais 'I am hungry' avec \"être\" ; dites \"j'ai faim\". N'omettez jamais \"ans\" pour l'âge : \"elle a vingt ans\". Exemples : \"j'ai faim\", \"elle a vingt ans\", \"il a froid\"."
  },
  "clause-et-mais-parce-que": {
   "t": "Les mots de liaison",
-  "x": "\"et\" ajoute, \"ou\" propose un choix, \"mais\" oppose, \"parce que\" donne une raison. Devant une voyelle, \"parce que\" devient \"parce qu'\" : \"parce qu'il pleut\". \"donc\" annonce la conséquence. Exemples : \"et\", \"mais\", \"parce que\""
+  "x": "\"et\" ajoute, \"ou\" propose un choix, \"mais\" oppose, \"parce que\" donne une cause. Devant une voyelle, \"parce que\" devient \"parce qu'\" : \"parce qu'il pleut\". \"donc\" exprime la conséquence. Employez \"parce que\" pour répondre à \"pourquoi\", et \"donc\" pour la conséquence : \"il pleut, donc je reste ici\". Erreur fréquente : garder \"que\" devant une voyelle ; écrivez \"parce qu'elle est fatiguée\", avec apostrophe et sans espace. Ne confondez pas \"ou\" (alternative) et \"où\" (lieu). Exemples : \"et\", \"mais\", \"parce que\"."
  },
  "pc-avoir": {
   "t": "Le passé composé avec avoir",
-  "x": "La plupart des verbes forment le passé avec \"avoir\" au présent + le participe passé : \"j'ai mangé\", \"tu as fini\", \"il a vendu\". Participes : \"-er\" donne \"-é\", \"-ir\" donne \"-i\", \"-re\" donne \"-u\". Exemples : \"j'ai mangé\", \"nous avons fini\""
+  "x": "La plupart des verbes forment le passé avec \"avoir\" au présent + participe passé : \"j'ai mangé\", \"tu as fini\", \"il a vendu\". Participes : \"-er\" donne \"-é\", \"-ir\" donne \"-i\", \"-re\" donne \"-u\". Le passé composé sert pour les actions achevées ; l'imparfait pour les habitudes et le décor. Erreur fréquente : omettre l'auxiliaire ou employer l'infinitif ; dites \"j'ai mangé\", non 'j'ai manger'. Avec \"avoir\", le participe ne s'accorde pas avec le sujet : \"elle a vendu sa voiture\". Exemples : \"j'ai mangé\", \"nous avons fini\"."
  },
  "pc-etre": {
   "t": "Le passé composé avec être",
-  "x": "Une quinzaine de verbes se conjuguent avec \"être\" : \"aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner, passer\" et tous les verbes pronominaux. Pour les retenir, on utilise la liste appelée \"DR MRS VANDERTRAMP\". Exemples : \"je suis allé\", \"elle est partie\""
+  "x": "Une quinzaine de verbes se conjuguent avec \"être\" : \"aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner, passer\" et tous les verbes pronominaux. Un moyen mnémotechnique est la liste \"DR MRS VANDERTRAMP\". La plupart des autres verbes prennent \"avoir\" ; apprenez donc cette liste en bloc. Erreur fréquente : dire 'j'ai allé' ; dites \"je suis allé\". Certains de ces verbes prennent \"avoir\" quand ils ont un COD : \"j'ai sorti le chien\". Exemples : \"je suis allé\", \"elle est partie\"."
  },
  "pc-accord-etre": {
   "t": "L'accord du participe avec être",
-  "x": "Avec \"être\", le participe s'accorde avec le sujet : \"-e\" au féminin et \"-s\" au pluriel. \"il est parti\", \"elle est partie\", \"ils sont partis\", \"elles sont parties\". Exemples : \"elle est partie\", \"ils sont venus\", \"elles sont allées\""
+  "x": "Avec \"être\", le participe s'accorde avec le sujet : on ajoute \"-e\" au féminin et \"-s\" au pluriel. \"il est parti\", \"elle est partie\", \"ils sont partis\", \"elles sont parties\". Avec \"avoir\", il n'y a pas d'accord avec le sujet : \"elle a mangé\". Erreur fréquente : oublier le -e quand le sujet est féminin ; écrivez \"elle est partie\", non 'elle est parti'. Un groupe mixte s'accorde au masculin pluriel : \"Marie et Paul sont partis\". Exemples : \"elle est partie\", \"ils sont venus\", \"elles sont allées\"."
  },
  "pc-pronominaux": {
   "t": "Les pronominaux au passé",
-  "x": "Les verbes pronominaux se conjuguent avec \"être\", et le pronom se place avant : \"je me suis levé\", \"elle s'est couchée\", \"ils se sont promenés\". Le participe s'accorde en général avec le sujet. Exemples : \"je me suis levé\", \"elle s'est couchée\""
+  "x": "Les verbes pronominaux se conjuguent avec \"être\", le pronom se plaçant avant : \"je me suis levé\", \"elle s'est couchée\", \"ils se sont promenés\". Le participe s'accorde en général avec le sujet, car le pronom est COD. Il ne s'accorde pas quand un COD suit : \"elle s'est lavé les mains\". Erreur fréquente : employer \"avoir\" ; dites \"je me suis levé\", non 'j'ai me levé'. À la forme négative, \"ne\" et \"pas\" encadrent le pronom et l'auxiliaire : \"elle ne s'est pas couchée\". Exemples : \"je me suis levé\", \"elle s'est couchée\"."
  },
  "pc-negation": {
   "t": "Le passé composé négatif",
-  "x": "On place \"ne … pas\" autour de l'auxiliaire, pas autour du participe : \"je n'ai pas mangé\", \"elle n'est pas venue\". C'est pareil avec \"jamais\", \"plus\", \"rien\" : \"il n'a rien dit\". Exemples : \"je n'ai pas mangé\", \"il n'est jamais venu\""
+  "x": "Placez \"ne … pas\" autour de l'auxiliaire, non du participe : \"je n'ai pas mangé\", \"elle n'est pas venue\". Même chose avec \"jamais\", \"plus\", \"rien\" : \"il n'a rien dit\". Ainsi \"ne\" précède l'auxiliaire, \"pas\" le suit aussitôt, et le participe vient en dernier. Erreur fréquente : placer \"pas\" après le participe ; dites \"je n'ai pas fini\". Seul \"personne\" se place après le participe : \"je n'ai vu personne\". Exemples : \"je n'ai pas mangé\", \"il n'est jamais venu\"."
  },
  "pc-participes-irreguliers": {
   "t": "Les participes irréguliers",
-  "x": "Formes à connaître : \"avoir\" donne \"eu\", \"être\" donne \"été\", \"faire\" donne \"fait\", \"prendre\" donne \"pris\", \"voir\" donne \"vu\", \"dire\" donne \"dit\", \"écrire\" donne \"écrit\", \"mettre\" donne \"mis\", \"pouvoir\" donne \"pu\", \"vouloir\" donne \"voulu\". Exemples : \"j'ai eu\", \"j'ai été\", \"il a fait\", \"elle a pris\""
+  "x": "Formes à connaître : \"avoir\" donne \"eu\", \"être\" donne \"été\", \"faire\" donne \"fait\", \"prendre\" donne \"pris\", \"voir\" donne \"vu\", \"dire\" donne \"dit\", \"écrire\" donne \"écrit\", \"mettre\" donne \"mis\", \"pouvoir\" donne \"pu\", \"vouloir\" donne \"voulu\". Il faut les apprendre par cœur ; tous prennent \"avoir\" au passé composé. Erreur fréquente : une terminaison régulière comme 'j'ai prendu' ; dites \"j'ai pris\". Exemples : \"j'ai eu\", \"j'ai été\", \"il a fait\", \"elle a pris\"."
  },
  "imparfait-formation": {
   "t": "L'imparfait : la formation",
-  "x": "On prend la forme \"nous\" du présent, on enlève \"-ons\" et on ajoute \"-ais, -ais, -ait, -ions, -iez, -aient\" : \"nous parlons\" donne \"je parlais\". Seul \"être\" est irrégulier : \"j'étais, nous étions\". Exemples : \"je jouais\", \"nous allions\", \"il était\""
+  "x": "Prenez la forme \"nous\" du présent, retirez \"-ons\" et ajoutez \"-ais, -ais, -ait, -ions, -iez, -aient\" : \"nous parlons\" donne \"je parlais\". Seul \"être\" est irrégulier : \"j'étais, nous étions\". L'imparfait sert pour les habitudes, les descriptions et le décor au passé, le passé composé pour un événement achevé. Erreur fréquente : construire le radical à partir de \"je\" et non de \"nous\" ; pour \"manger\", écrivez \"je mangeais\", en gardant le e devant -a. Exemples : \"je jouais\", \"nous allions\", \"il était\"."
  },
  "imparfait-usage": {
   "t": "L'imparfait : quand l'employer",
-  "x": "On emploie l'\"imparfait\" pour le décor d'une histoire : la météo, les sentiments, les descriptions et les habitudes. \"Il faisait beau\", \"j'étais fatigué\", \"chaque été, nous allions à la mer\". Exemples : \"il faisait beau\", \"je jouais\", \"nous habitions\""
+  "x": "Employez l'\"imparfait\" pour le décor d'un récit : météo, sentiments, descriptions et habitudes répétées. Formule : la forme nous du présent sans -ons, plus -ais, -ais, -ait, -ions, -iez, -aient. \"Il faisait beau\", \"j'étais fatigué\", \"chaque été, nous allions à la mer\". Il n'a ni début ni fin fixés, à la différence d'un événement achevé (passé composé). Erreur fréquente : employer le présent pour une habitude passée, comme dans \"chaque été, nous allons à la mer\" dans un récit. Correction : \"chaque été, nous allions à la mer\". Exemples : \"il faisait beau\", \"je jouais\", \"nous habitions\"."
  },
  "impf-vs-pc": {
   "t": "Imparfait ou passé composé ?",
-  "x": "\"Imparfait\" : ce qui était en cours, le décor. \"Passé composé\" : ce qui s'est passé, un événement qui fait avancer l'histoire. \"Je lisais quand le téléphone a sonné\" : la lecture était en cours, la sonnerie l'a interrompue. Exemples : \"je dormais\", \"le téléphone a sonné\""
+  "x": "\"Imparfait\" : ce qui se passait, le décor. \"Passé composé\" : ce qui s'est passé, un événement qui fait avancer le récit. \"Je lisais quand le téléphone a sonné\" : la lecture était en cours, la sonnerie l'a interrompue. Imparfait pour l'action longue, passé composé pour l'action brève qui survient. Erreur fréquente : mettre les deux au même temps, comme dans \"je lisais quand le téléphone sonnait\". Correction : \"je lisais quand le téléphone a sonné\". Une limite nette ('hier', 'trois fois') indique aussi le passé composé. Exemples : \"je dormais\", \"le téléphone a sonné\"."
  },
  "futur-simple": {
   "t": "Le futur simple",
-  "x": "On part de l'infinitif (on enlève le -e final des verbes en \"-re\") et on ajoute \"-ai, -as, -a, -ons, -ez, -ont\" : \"parler\" donne \"je parlerai\", \"prendre\" donne \"je prendrai\". Exemples : \"je parlerai\", \"nous prendrons\", \"ils finiront\""
+  "x": "Prenez l'infinitif (sans le -e final des verbes en \"-re\") et ajoutez \"-ai, -as, -a, -ons, -ez, -ont\" : \"parler\" donne \"je parlerai\", \"prendre\" donne \"je prendrai\". On l'emploie pour les projets et les prévisions ; pour un événement très proche et certain, \"aller\" + infinitif est l'alternative courante : \"je vais partir\". Erreur fréquente : garder le -e des verbes en -re, comme dans \"je prendrerai\". Correction : \"je prendrai\". N'oubliez pas le r des verbes en -er. Dites \"nous parlerons\", non \"nous parlons\" pour demain. Exemples : \"je parlerai\", \"nous prendrons\", \"ils finiront\"."
  },
  "futur-irreguliers": {
   "t": "Les radicaux irréguliers du futur",
-  "x": "Les terminaisons restent les mêmes, mais le radical change : \"aller\" donne \"ir-\", \"être\" donne \"ser-\", \"avoir\" donne \"aur-\", \"faire\" donne \"fer-\", \"venir\" donne \"viendr-\", \"pouvoir\" donne \"pourr-\", \"voir\" donne \"verr-\", \"vouloir\" donne \"voudr-\". Exemples : \"j'irai\", \"il fera\", \"ils viendront\""
+  "x": "Les terminaisons restent les mêmes (-ai, -as, -a, -ons, -ez, -ont) mais le radical change : \"aller\" donne \"ir-\", \"être\" donne \"ser-\", \"avoir\" donne \"aur-\", \"faire\" donne \"fer-\", \"venir\" donne \"viendr-\", \"pouvoir\" donne \"pourr-\", \"voir\" donne \"verr-\", \"vouloir\" donne \"voudr-\". Tout radical irrégulier se termine par -r, ce qui rend le futur facile à entendre. Erreur fréquente : former le futur sur l'infinitif, comme dans \"je faire\" ou \"j'allerai\". Correction : \"je ferai\" et \"j'irai\". Exemples : \"j'irai\", \"il fera\", \"ils viendront\"."
  },
  "conditionnel-politesse": {
   "t": "Le conditionnel de politesse",
-  "x": "Le \"conditionnel\" adoucit une demande : \"je voudrais\" (plus poli que \"je veux\"), \"pourriez-vous\" (plus poli que \"pouvez-vous\"), \"j'aimerais\". Formation : radical du futur + terminaisons de l'imparfait \"-ais, -ais, -ait, -ions, -iez, -aient\". Exemples : \"je voudrais\", \"pourriez-vous\", \"nous aimerions\""
+  "x": "Le \"conditionnel\" adoucit les demandes : \"je voudrais\", \"pourriez-vous\", \"j'aimerais\". Formation : radical du futur + terminaisons de l'imparfait \"-ais, -ais, -ait, -ions, -iez, -aient\". Comparez \"je veux un café\", qui paraît sec, et le poli \"je voudrais un café\". Erreur fréquente : employer les terminaisons du futur, comme dans \"je voudrai\". Correction : \"je voudrais\", avec la terminaison -ais de l'imparfait. Ne confondez pas non plus les deux sons : \"je parlerai\" (futur) et \"je parlerais\" (conditionnel). Exemples : \"je voudrais\", \"pourriez-vous\", \"nous aimerions\"."
  },
  "cod-pronoms": {
   "t": "Les pronoms COD",
-  "x": "\"le\", \"la\", \"l'\" et \"les\" remplacent un nom sans préposition et se placent avant le verbe : \"je vois Paul\" devient \"je le vois\". Négation : \"je ne le vois pas\". Exemples : \"je le vois\", \"elle la prend\", \"tu les aimes\""
+  "x": "\"le\", \"la\", \"l'\" et \"les\" remplacent un nom sans préposition et se placent avant le verbe : \"je vois Paul\" donne \"je le vois\". Négation : \"je ne le vois pas\". Choisissez selon le genre et le nombre : le pour le masculin, la pour le féminin, l' devant une voyelle, les pour le pluriel. On les emploie avec les verbes sans préposition (voir, prendre, aimer). Erreur fréquente : placer le pronom après le verbe, comme dans \"je vois le\". Correction : \"je le vois\". Exemples : \"je le vois\", \"elle la prend\", \"tu les aimes\"."
  },
  "coi-pronoms": {
   "t": "Les pronoms COI",
-  "x": "Pour les personnes après \"à\", on emploie \"lui\" (un seul) et \"leur\" (plusieurs) : \"je parle à Marie\" devient \"je lui parle\", \"je téléphone à mes parents\" devient \"je leur téléphone\". Ici, \"leur\" ne prend jamais de -s. Exemples : \"je lui parle\", \"elle leur écrit\""
+  "x": "Pour les personnes après \"à\", employez \"lui\" (un seul) et \"leur\" (plusieurs) : \"je parle à Marie\" donne \"je lui parle\", \"je téléphone à mes parents\" donne \"je leur téléphone\". \"leur\" ne prend jamais de -s ici. N'employez lui et leur qu'avec les verbes suivis de à (parler à, écrire à, donner à) ; les pronoms le, la, les servent pour les verbes sans à. Erreur fréquente : \"je leurs écris\". Correction : \"je leur écris\". Autre piège : \"je la parle\" pour une personne. Correction : \"je lui parle\". Exemples : \"je lui parle\", \"elle leur écrit\"."
  },
  "pronoms-me-te-nous-vous": {
   "t": "me, te, nous, vous",
-  "x": "Ces quatre pronoms servent pour le COD et le COI : \"il me voit\", \"il me parle\". Devant une voyelle, \"me\" et \"te\" deviennent \"m'\" et \"t'\" : \"je t'aime\", \"il m'écoute\". Exemples : \"il me voit\", \"elle nous parle\""
+  "x": "Ces quatre pronoms servent pour le COD et le COI : \"il me voit\", \"il me parle\". Contrairement à le, la, lui et leur, ils ne changent pas selon la construction du verbe ; il suffit de choisir la personne : me, te, nous, vous. Devant une voyelle, \"me\" et \"te\" deviennent \"m'\" et \"t'\" : \"je t'aime\", \"il m'écoute\". Erreur fréquente : oublier l'élision, comme dans \"je te aime\". Correction : \"je t'aime\". Autre piège : placer le pronom après le verbe : \"il voit me\". Correction : \"il me voit\". Exemples : \"il me voit\", \"elle nous parle\"."
  },
  "y-pronom": {
   "t": "Le pronom y",
-  "x": "\"y\" remplace \"à\" + chose ou un lieu : \"je vais à Rome\" devient \"j'y vais\". Il se place avant le verbe : \"nous y allons\", \"je n'y vais pas\". Aussi : \"j'y pense\". Exemples : \"j'y vais\", \"nous y allons\""
+  "x": "\"y\" remplace \"à\" + chose ou un lieu : \"je vais à Rome\" donne \"j'y vais\". Il se place avant le verbe : \"nous y allons\", \"je n'y vais pas\". Aussi \"j'y pense\". N'employez y que pour des choses et des lieux. Pour une personne après à, employez lui ou leur, ou le pronom tonique : \"je pense à Paul\" donne \"je pense à lui\". Erreur fréquente : répéter le lieu, comme dans \"je vais à Rome et j'aime aller à Rome\". Correction : \"j'y vais\". Autre piège : l'élision oubliée : \"je y vais\" doit être \"j'y vais\". Exemples : \"j'y vais\", \"nous y allons\"."
  },
  "en-pronom": {
   "t": "Le pronom en",
-  "x": "\"en\" remplace \"du, de la, des\" + nom ou \"de\" + nom. On garde le nombre : \"j'ai deux frères\" devient \"j'en ai deux\". Négation : \"je n'en veux pas\". Exemples : \"j'en veux\", \"nous en avons deux\""
+  "x": "\"en\" remplace \"du, de la, des\" + nom ou \"de\" + nom. Gardez le nombre : \"j'ai deux frères\" donne \"j'en ai deux\". Négation : \"je n'en veux pas\", avec élision. Employez en pour les quantités, les partitifs et les compléments introduits par de (parler de, avoir besoin de). Comparez avec y, qui remplace à + chose. Erreur fréquente : omettre le nombre, en réduisant \"j'ai deux frères\" à \"j'en ai\". Correction : \"j'en ai deux\". Exemples : \"j'en veux\", \"nous en avons deux\"."
  },
  "pronoms-toniques": {
   "t": "Les pronoms toniques",
-  "x": "On emploie \"moi, toi, lui, elle, nous, vous, eux, elles\" après une préposition (\"avec moi\", \"chez eux\"), pour insister (\"moi, je\") et seuls (\"Qui est là ? Moi !\"). Aussi après \"c'est\" : \"c'est lui\". Exemples : \"avec moi\", \"chez lui\", \"eux\""
+  "x": "Employez \"moi, toi, lui, elle, nous, vous, eux, elles\" après les prépositions (\"avec moi\", \"chez eux\"), pour insister (\"moi, je\") et seuls (\"Qui est là ? Moi !\"). Aussi après \"c'est\" : \"c'est lui\". Ne les employez pas à la place d'un sujet devant le verbe. Erreur fréquente : \"avec je\" ou \"c'est il\". Correction : \"avec moi\" et \"c'est lui\". Le pronom tonique ne désigne que des personnes ; pour les choses, employez y ou en. Notez que \"eux\" est le masculin pluriel et \"elles\" le féminin pluriel. Exemples : \"avec moi\", \"chez lui\", \"eux\"."
  },
  "comparatifs": {
   "t": "Comparer : plus … que",
-  "x": "On emploie \"plus … que\", \"moins … que\" et \"aussi … que\" autour d'un adjectif ou d'un adverbe : \"elle est plus rapide que lui\". Avec un nom : \"plus de … que\". Exemples : \"plus grand que\", \"moins cher que\", \"aussi rapide que\""
+  "x": "Employez \"plus … que\", \"moins … que\" et \"aussi … que\" autour d'un adjectif ou d'un adverbe : \"elle est plus rapide que lui\". Pour les noms, \"plus de … que\". L'adjectif s'accorde avec le premier sujet, non avec ce qu'on compare. Erreur fréquente : employer \"comme\" ou \"de\" après un comparatif, comme dans \"plus grand de lui\". Correction : \"plus grand que lui\". Autre piège : \"aussi que\" sans l'adjectif au milieu. Dites \"aussi rapide que\". Exemples : \"plus grand que\", \"moins cher que\", \"aussi rapide que\"."
  },
  "superlatifs": {
   "t": "Les superlatifs",
-  "x": "On place l'article défini devant \"plus\" ou \"moins\" : \"le plus grand\", \"la plus belle\", \"les moins chers\". Pour dire « parmi », on emploie \"de\" : \"le plus grand de la classe\". Exemples : \"le plus grand\", \"la plus belle\", \"les moins chers\""
+  "x": "Placez l'article défini devant \"plus\" ou \"moins\" : \"le plus grand\", \"la plus belle\", \"les moins chers\". Le complément s'introduit par \"de\" : \"le plus grand de la classe\". L'article s'accorde avec le nom : le, la ou les. Comparez avec le comparatif \"plus grand\", sans article, qui demande que. Erreur fréquente : employer dans après un superlatif, comme dans \"le plus grand dans la classe\". Correction : \"le plus grand de la classe\". Autre piège : oublier l'article : \"c'est plus beau\" est un comparatif, non un superlatif. Exemples : \"le plus grand\", \"la plus belle\", \"les moins chers\"."
  },
  "meilleur-mieux": {
   "t": "meilleur ou mieux ?",
-  "x": "\"bon\" devient \"meilleur\" (adjectif, il s'accorde) : \"une meilleure idée\". \"bien\" devient \"mieux\" (adverbe, invariable) : \"elle chante mieux\". On ne dit jamais \"plus bon\" ni \"plus bien\". Exemples : \"meilleur\", \"mieux\", \"la meilleure idée\""
+  "x": "\"bon\" devient \"meilleur\" (adjectif, variable) : \"une meilleure idée\". \"bien\" devient \"mieux\" (adverbe, invariable) : \"elle chante mieux\". Ne dites jamais \"plus bon\" ni \"plus bien\". Test : si l'on peut remplacer par bon ou bien, choisissez selon la nature du mot. Un nom à proximité indique un adjectif, donc meilleur. Un verbe indique un adverbe, donc mieux. Erreur fréquente : \"elle chante meilleur\". Correction : \"elle chante mieux\". Exemples : \"meilleur\", \"mieux\", \"la meilleure idée\"."
  },
  "adverbes-ment": {
   "t": "Les adverbes en -ment",

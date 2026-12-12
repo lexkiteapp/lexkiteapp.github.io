@@ -1,239 +1,239 @@
 {
  "etre-present": {
   "t": "Être: होना",
-  "x": "\"être\" का मतलब है 'होना': \"je suis\", \"tu es\", \"il est\", \"nous sommes\", \"vous êtes\", \"ils sont\"। इसे पहचान, मूल देश, पेशे और वर्णन के लिए इस्तेमाल करें। इसे रट लें, यह फ़्रेंच की सबसे ज़्यादा इस्तेमाल होने वाली क्रिया है। उदाहरण: \"je suis\", \"nous sommes\", \"ils sont\"।"
+  "x": "\"être\" का अर्थ 'होना': \"je suis\", \"tu es\", \"il est\", \"nous sommes\", \"vous êtes\", \"ils sont\". पहचान, मूल, पेशा और वर्णन के लिए, कर्ता को संज्ञा या विशेषण से जोड़ते हुए: \"elle est médecin\". \"avoir\" से न मिलाएँ, जो उम्र और भूख बताता है। आम गलती: उम्र के लिए être, जैसे 'I am twenty'; फ़्रेंच में \"j'ai vingt ans\"। रूप याद करें, यह फ़्रेंच की सबसे आम क्रिया है। उदाहरण: \"je suis\", \"nous sommes\", \"ils sont\"."
  },
  "avoir-present": {
   "t": "Avoir: पास होना",
-  "x": "\"avoir\" का मतलब है 'पास होना': \"j'ai\", \"tu as\", \"il a\", \"nous avons\", \"vous avez\", \"ils ont\"। आगे यह passé composé बनाने में भी काम आता है। स्वर की ध्वनि से पहले \"j'ai\" में elision होता है, इसे ध्यान रखें। उदाहरण: \"j'ai\", \"elle a\", \"nous avons\"।"
+  "x": "\"avoir\" का अर्थ 'होना/पास होना': \"j'ai\", \"tu as\", \"il a\", \"nous avons\", \"vous avez\", \"ils ont\". स्वामित्व के अलावा उम्र, भूख, प्यास और डर बताता है: \"j'ai vingt ans\", \"elle a faim\". यह आगे passé composé भी बनाता है। स्वर से पहले elision: \"j'ai\". आम गलती: उम्र के लिए \"être\", जैसे 'I am twenty'; फ़्रेंच में शाब्दिक रूप से 'मेरे बीस साल हैं'। \"tu as\" का अंतिम s न छोड़ें। उदाहरण: \"j'ai\", \"elle a\", \"nous avons\"."
  },
  "il-y-a": {
   "t": "Il y a: है / हैं",
-  "x": "\"il y a\" किसी मौजूद चीज़ को बताता है, एकवचन या बहुवचन, और कभी बदलता नहीं: \"il y a un livre\", \"il y a des livres\"। निषेध: \"il n'y a pas de livre\"। सवाल \"y a-t-il\" या \"est-ce qu'il y a\" से बनता है। उदाहरण: \"il y a un café\", \"il n'y a pas de lait\"।"
+  "x": "\"il y a\" किसी के अस्तित्व को बताता है, एकवचन या बहुवचन, और कभी नहीं बदलता: \"il y a un livre\", \"il y a des livres\". निषेध: \"il n'y a pas de livre\". प्रश्न: \"y a-t-il\" या \"est-ce qu'il y a\". किसी जगह कुछ होने के लिए यही लगाएँ; पहले से दिखाई चीज़ की पहचान के लिए \"c'est\". आम गलती: अंग्रेज़ी 'there are' की तरह क्रिया को बहुवचन करना; कहें \"il y a des livres\". निषेध के बाद \"de\" रखें। उदाहरण: \"il y a un café\", \"il n'y a pas de lait\"."
  },
  "art-defini": {
   "t": "निश्चित उपपद",
-  "x": "\"le\" (पुल्लिंग), \"la\" (स्त्रीलिंग), \"l'\" (स्वर से पहले) और \"les\" (बहुवचन) का मतलब 'the' है। फ़्रेंच इन्हें सामान्य विचारों के लिए भी लगाती है: \"j'aime la musique\" यानी 'मुझे संगीत पसंद है'। उदाहरण: \"le café\", \"la pomme\", \"les enfants\"।"
+  "x": "\"le\" (पुल्लिंग), \"la\" (स्त्रीलिंग), \"l'\" (स्वर से पहले) और \"les\" (बहुवचन) का अर्थ 'the' है। सामान्य विचारों के लिए भी: \"j'aime la musique\" यानी 'मुझे संगीत पसंद है'। जानी-पहचानी चीज़ या पसंद की क्रियाओं के बाद पूरी श्रेणी के लिए definite article लगाएँ; नई चीज़ के लिए \"un\" या \"une\"। आम गलती: अंग्रेज़ी की तरह article छोड़ना; कहें \"j'aime les chats\", 'j'aime chats' नहीं। \"l'\" दोनों लिंगों में चलता है। उदाहरण: \"le café\", \"la pomme\", \"les enfants\"."
  },
  "art-indefini": {
   "t": "अनिश्चित उपपद",
-  "x": "\"un\" (पुल्लिंग), \"une\" (स्त्रीलिंग) और \"des\" (बहुवचन) का मतलब 'एक' या 'कुछ' है। ये किसी नई चीज़ को पेश करते हैं: \"j'ai un frère et des cousins\"। हिंदी में \"des\" का अनुवाद अक्सर नहीं होता। उदाहरण: \"un frère\", \"une sœur\", \"des amis\"।"
+  "x": "\"un\" (पुल्लिंग), \"une\" (स्त्रीलिंग) और \"des\" (बहुवचन) का अर्थ 'एक' या 'कुछ' है। ये नई चीज़ लाते हैं: \"j'ai un frère et des cousins\". \"des\" का अंग्रेज़ी/हिंदी में अक्सर अनुवाद नहीं होता। चीज़ ज्ञात हो जाए तो \"le\", \"la\" या \"les\" लगाएँ। आम गलती: बहुवचन संज्ञा से पहले \"des\" छोड़ना; कहें \"j'ai des amis\", 'j'ai amis' नहीं। संज्ञा के लिंग से article चुनें, इसलिए \"une\" के साथ \"sœur\". उदाहरण: \"un frère\", \"une sœur\", \"des amis\"."
  },
  "gender-nouns": {
   "t": "पुल्लिंग या स्त्रीलिंग?",
-  "x": "हर संज्ञा पुल्लिंग या स्त्रीलिंग होती है। अंत से मदद मिलती है: \"-tion\", \"-té\", \"-ette\" ज़्यादातर स्त्रीलिंग हैं, \"-ment\", \"-age\", \"-eau\" ज़्यादातर पुल्लिंग। संज्ञा को हमेशा उसके उपपद के साथ सीखें: \"la ville\", \"le village\"। उदाहरण: \"le village\", \"la ville\", \"la question\"।"
+  "x": "हर संज्ञा पुल्लिंग या स्त्रीलिंग होती है। अंत से मदद मिलती है: \"-tion\", \"-té\", \"-ette\" अधिकतर स्त्रीलिंग; \"-ment\", \"-age\", \"-eau\" अधिकतर पुल्लिंग। संज्ञा को हमेशा article के साथ सीखें: \"la ville\", \"le village\". अंत नियम नहीं, प्रवृत्ति हैं: \"la plage\" स्त्रीलिंग और \"le musée\" पुल्लिंग है। आम गलती: अंग्रेज़ी या अर्थ से लिंग का अंदाज़ा लगाकर 'le question' लिखना; सही है \"la question\". उदाहरण: \"le village\", \"la ville\", \"la question\"."
  },
  "plural-regular": {
   "t": "बहुवचन: -s जोड़ें",
-  "x": "ज़्यादातर बहुवचन \"-s\" जोड़ते हैं, जो बोला नहीं जाता: \"un ami\", \"des amis\"। जो संज्ञाएँ पहले से \"-s\", \"-x\" या \"-z\" पर खत्म होती हैं, वे नहीं बदलतीं: \"un pays\", \"des pays\"। बहुवचन का पता सिर्फ़ उपपद और liaison से चलता है। उदाहरण: \"deux sœurs\", \"trois amis\"।"
+  "x": "अधिकतर बहुवचन में \"-s\" जुड़ता है, जो उच्चारित नहीं होता: \"un ami\", \"des amis\". जो संज्ञाएँ पहले से \"-s\", \"-x\" या \"-z\" पर खत्म हों, नहीं बदलतीं: \"un pays\", \"des pays\". सुनने में केवल article और liaison से बहुवचन पता चलता है। लिखते समय संज्ञा और विशेषण दोनों में s जोड़ें। आम गलती: s मौन होने से लिखना भूलना, जैसे 'trois ami'; लिखें \"trois amis\". तुलना: \"un nez\" और \"des nez\" वही रहते हैं। उदाहरण: \"deux sœurs\", \"trois amis\"."
  },
  "plural-irregular": {
   "t": "अनियमित बहुवचन",
-  "x": "\"-al\" वाली संज्ञाएँ \"-aux\" बन जाती हैं: \"un journal\", \"des journaux\"। \"-eau\" और \"-eu\" वाली संज्ञाओं में \"-x\" जुड़ता है: \"un bateau\", \"des bateaux\", \"un jeu\", \"des jeux\"। कुछ अपवाद अलग से सीखें, जैसे \"un festival, des festivals\"। उदाहरण: \"des journaux\", \"des bateaux\", \"des cheveux\"।"
+  "x": "\"-al\" वाली संज्ञाएँ \"-aux\" बनती हैं: \"un journal\", \"des journaux\". \"-eau\" और \"-eu\" में \"-x\" जुड़ता है: \"un bateau\", \"des bateaux\", \"un jeu\", \"des jeux\". कुछ अपवाद सीखें, जैसे \"un festival, des festivals\". बाकी संज्ञाएँ सामान्य \"-s\" लेती हैं। आम गलती: केवल s जोड़ना, जैसे 'des journals' या 'des bateaus'; लिखें \"des journaux\" और \"des bateaux\". साथ ही \"un cheval\" का रूप \"des chevaux\". उदाहरण: \"des journaux\", \"des bateaux\", \"des cheveux\"."
  },
  "elision-basic": {
   "t": "स्वर से पहले elision",
-  "x": "छोटे शब्द \"le\", \"la\", \"je\", \"ne\", \"de\", \"que\", \"se\" स्वर या मौन h से पहले अपना स्वर छोड़ देते हैं और apostrophe लगाते हैं: \"l'école\", \"j'aime\", \"n'aime pas\", \"qu'elle\"। \"les\" और \"un\" में elision कभी नहीं होता। उदाहरण: \"l'école\", \"j'aime\", \"qu'elle\"।"
+  "x": "छोटे शब्द \"le\", \"la\", \"je\", \"ne\", \"de\", \"que\", \"se\" स्वर या मौन h से पहले अपना स्वर खोकर apostrophe लेते हैं: \"l'école\", \"j'aime\", \"n'aime pas\", \"qu'elle\". \"les\" और \"un\" कभी elide नहीं होते। व्यंजन से पहले पूरा शब्द रखें: \"je parle\". आम गलती: elision न करना, जैसे 'je aime' या 'le hôtel'; लिखें \"j'aime\" और \"l'hôtel\". मौन h में elision होता है, aspirated h में नहीं: \"le haricot\". उदाहरण: \"l'école\", \"j'aime\", \"qu'elle\"."
  },
  "contractions-au-du": {
   "t": "au, aux, du, des",
-  "x": "\"à + le\" से \"au\" बनता है, \"à + les\" से \"aux\", \"de + le\" से \"du\", \"de + les\" से \"des\"। \"la\" और \"l'\" के साथ कुछ नहीं बदलता: \"à la gare\", \"de la gare\"। \"à le\" या \"de le\" कभी न लिखें। उदाहरण: \"au marché\", \"aux voisins\", \"du professeur\"।"
+  "x": "\"à + le\" का \"au\", \"à + les\" का \"aux\", \"de + le\" का \"du\", \"de + les\" का \"des\" बनता है। \"la\" और \"l'\" के साथ कुछ नहीं बदलता: \"à la gare\", \"de la gare\". \"à le\" या \"de le\" कभी न लिखें। बोलने और लिखने में हर बार संकुचन करें। आम गलती: \"du\" ('का') को partitif 'कुछ' से मिलाना; संदर्भ तय करता है, \"du professeur\" यानी 'शिक्षक का'। एक और चूक: \"à l'école\" बदलना; वह वैसा ही रहता है। उदाहरण: \"au marché\", \"aux voisins\", \"du professeur\"."
  },
  "partitif": {
   "t": "Partitif: कुछ मात्रा",
-  "x": "जिसे गिना न जा सके, उसकी मात्रा बताने के लिए \"du\" (पुल्लिंग), \"de la\" (स्त्रीलिंग), \"de l'\" (स्वर) या \"des\" (बहुवचन) लगाएँ: \"je prends du café\"। हिंदी में यहाँ अक्सर कोई शब्द नहीं होता, फ़्रेंच में हमेशा होता है। उदाहरण: \"du pain\", \"de la salade\", \"des légumes\"।"
+  "x": "न गिनी जा सकने वाली चीज़ की मात्रा के लिए \"du\" (पुल्लिंग), \"de la\" (स्त्रीलिंग), \"de l'\" (स्वर) या \"des\" (बहुवचन) लगाएँ: \"je prends du café\". अंग्रेज़ी में अक्सर यहाँ शब्द नहीं होता, फ़्रेंच में हमेशा होता है। द्रव्य के 'कुछ' के लिए यह; सामान्य रूप से चीज़ की बात के लिए \"le\", \"la\" या \"les\". आम गलती: इसे छोड़ना, जैसे 'je mange pain'; कहें \"je mange du pain\". निषेध के बाद यह \"de\" बनता है: \"je ne mange pas de pain\". उदाहरण: \"du pain\", \"de la salade\", \"des légumes\"."
  },
  "de-negation": {
   "t": "निषेध + de",
-  "x": "\"ne… pas\", \"jamais\", \"plus\" के बाद अनिश्चित या partitif उपपद \"de\" बन जाता है: \"j'ai un chat\" से \"je n'ai pas de chat\"। अपवाद: \"être\" के बाद उपपद बना रहता है: \"ce n'est pas un chat\"। उदाहरण: \"pas de voiture\", \"jamais de viande\"।"
+  "x": "\"ne… pas\", \"jamais\", \"plus\" के बाद indefinite या partitive article \"de\" बन जाता है: \"j'ai un chat\" से \"je n'ai pas de chat\". अपवाद: \"être\" के बाद article रहता है: \"ce n'est pas un chat\". स्वर से पहले \"de\" का \"d'\": \"il n'a pas d'amis\". आम गलती: article रखना, जैसे 'je n'ai pas un chat'; कहें \"je n'ai pas de chat\". यह नियम definite article पर लागू नहीं: \"je n'aime pas le café\". उदाहरण: \"pas de voiture\", \"jamais de viande\"."
  },
  "adj-agreement": {
   "t": "विशेषण का मेल",
-  "x": "विशेषण संज्ञा के अनुसार बदलते हैं: स्त्रीलिंग के लिए \"-e\" और बहुवचन के लिए \"-s\" जोड़ें। \"grand\", \"grande\", \"grands\", \"grandes\"। जो -e पर खत्म होते हैं, वे स्त्रीलिंग में वैसे ही रहते हैं: \"un garçon sympa\", \"une fille sympa\"। उदाहरण: \"elle est grande\", \"ils sont petits\"।"
+  "x": "विशेषण संज्ञा के अनुसार बदलते हैं: स्त्रीलिंग के लिए \"-e\", बहुवचन के लिए \"-s\". \"grand\", \"grande\", \"grands\", \"grandes\". जो पहले से -e पर खत्म हों, स्त्रीलिंग में वही रहते हैं, और \"sympa\" कभी नहीं बदलता: \"un garçon sympa\", \"une fille sympa\". \"être\" के बाद भी विशेषण कर्ता से मेल खाता है। आम गलती: पुल्लिंग छोड़ देना, जैसे 'elle est grand'; लिखें \"elle est grande\". उदाहरण: \"elle est grande\", \"ils sont petits\"."
  },
  "adj-position": {
   "t": "विशेषण कहाँ आते हैं?",
-  "x": "ज़्यादातर विशेषण संज्ञा के बाद आते हैं: \"une robe bleue\"। कुछ छोटे, आम विशेषण पहले आते हैं: सुंदरता, उम्र, अच्छाई, आकार (\"beau, jeune, bon, grand, petit\"): \"un petit chien\"। \"beau\" के रूप \"bel\" और \"belle\" भी हैं। उदाहरण: \"une belle maison\", \"une maison blanche\"।"
+  "x": "अधिकतर विशेषण संज्ञा के बाद आते हैं: \"une robe bleue\". कुछ छोटे, आम विशेषण पहले आते हैं: सुंदरता, उम्र, अच्छाई, आकार (\"beau, jeune, bon, grand, petit\"): \"un petit chien\". \"beau\" के रूप \"bel\" और \"belle\" हैं। रंग और राष्ट्रीयता हमेशा बाद में: \"un livre français\". आम गलती: अंग्रेज़ी क्रम की नकल, जैसे 'une bleue robe'; लिखें \"une robe bleue\". पुल्लिंग स्वर-ध्वनि से पहले \"bel\": \"un bel arbre\". उदाहरण: \"une belle maison\", \"une maison blanche\"."
  },
  "possessifs": {
   "t": "अधिकारवाचक: mon, ma, mes",
-  "x": "अधिकारवाचक शब्द उस चीज़ के अनुसार बदलता है जो किसी की है, मालिक के अनुसार नहीं: \"mon père\", \"ma mère\", \"mes parents\"। स्वर से पहले स्त्रीलिंग संज्ञा के साथ भी \"mon\" आता है: \"mon amie\"। बाकी: \"notre/nos\", \"votre/vos\", \"leur/leurs\"। उदाहरण: \"mon père\", \"ma mère\", \"leurs chats\"।"
+  "x": "अधिकारवाचक शब्द स्वामी से नहीं, स्वामित्व वाली चीज़ से मेल खाता है: \"mon père\", \"ma mère\", \"mes parents\". स्वर से पहले स्त्रीलिंग संज्ञा \"mon\" लेती है: \"mon amie\". अन्य: \"notre/nos\", \"votre/vos\", \"leur/leurs\". इसलिए 'उसकी माँ' (पुरुष या स्त्री की) दोनों \"sa mère\". आम गलती: स्वामी के लिंग से चुनना, जैसे 'son mère'; कहें \"sa mère\". tu के साथ \"ton\" और \"ta\", vous के साथ \"votre\". उदाहरण: \"mon père\", \"ma mère\", \"leurs chats\"."
  },
  "demonstratifs": {
   "t": "यह, वह: ce, cette, ces",
-  "x": "\"ce\" (पुल्लिंग), \"cet\" (स्वर से पहले पुल्लिंग), \"cette\" (स्त्रीलिंग) और \"ces\" (बहुवचन) का मतलब 'यह' या 'वह' है। फ़र्क दिखाने के लिए \"-ci\" या \"-là\" जोड़ें: \"ce livre-ci\", \"ce livre-là\"। उदाहरण: \"ce livre\", \"cette veste\", \"ces enfants\"।"
+  "x": "\"ce\" (पुल्लिंग), \"cet\" (स्वर या मौन h से पहले पुल्लिंग), \"cette\" (स्त्रीलिंग) और \"ces\" (बहुवचन, दोनों लिंग) का अर्थ 'यह' या 'वह' है और संज्ञा से मेल खाना चाहिए। निकट/दूर के भेद के लिए \"-ci\" या \"-là\": \"ce livre-ci\", \"ce livre-là\". उदाहरण: \"ce livre\", \"cette veste\", \"ces enfants\". आम गलती: 'ce arbre' या 'ce ami' लिखना। स्वर-ध्वनि से पहले \"cet arbre\", \"cet ami\"; स्त्रीलिंग में \"cette amie\". \"ces\" ('ये') को \"ses\" ('उसके') से न मिलाएँ।"
  },
  "pres-er": {
   "t": "वर्तमान: -er क्रियाएँ",
-  "x": "\"-er\" हटाकर \"-e, -es, -e, -ons, -ez, -ent\" जोड़ें: \"parler\" से \"je parle\", \"tu parles\", \"il parle\", \"nous parlons\", \"vous parlez\", \"ils parlent\"। करीब 90 प्रतिशत फ़्रेंच क्रियाएँ इसी तरह चलती हैं। उदाहरण: \"je parle\", \"nous parlons\", \"ils parlent\"।"
+  "x": "\"-er\" हटाकर \"-e, -es, -e, -ons, -ez, -ent\" जोड़ें: \"parler\" से \"je parle\", \"tu parles\", \"il parle\", \"nous parlons\", \"vous parlez\", \"ils parlent\". लगभग 90 प्रतिशत फ़्रेंच क्रियाएँ इसी ढर्रे पर हैं। -e, -es और -ent का उच्चारण एक है, केवल वर्तनी बदलती है। आम गलती: infinitive रखना, जैसे 'je parler'; कहें \"je parle\". स्वर से पहले \"je\" का \"j'\": \"j'aime\", \"j'habite\". उदाहरण: \"je parle\", \"nous parlons\", \"ils parlent\"."
  },
  "pres-ir-re": {
   "t": "वर्तमान: -ir और -re क्रियाएँ",
-  "x": "नियमित \"-ir\" क्रियाओं में \"-is, -is, -it, -issons, -issez, -issent\" जुड़ता है: \"finir\", \"je finis\", \"nous finissons\"। \"-re\" क्रियाओं में \"-s, -s, -, -ons, -ez, -ent\" जुड़ता है: \"vendre\", \"je vends\", \"il vend\"। उदाहरण: \"je finis\", \"nous finissons\", \"je vends\"।"
+  "x": "नियमित \"-ir\" क्रियाएँ \"-is, -is, -it, -issons, -issez, -issent\" लेती हैं: \"finir\", \"je finis\", \"nous finissons\". \"-re\" क्रियाएँ \"-s, -s, -, -ons, -ez, -ent\": \"vendre\", \"je vends\", \"il vend\". ध्यान दें \"il vend\" में -t नहीं है। आम गलती: बहुवचन में -iss- छोड़ना, जैसे 'nous finons'; सही है \"nous finissons\". अन्य उदाहरण: \"choisir\" से \"elle choisit\", \"attendre\" से \"tu attends\". उदाहरण: \"je finis\", \"nous finissons\", \"je vends\"."
  },
  "pres-irreguliers": {
   "t": "आम अनियमित क्रियाएँ",
-  "x": "ये सीखें: \"aller\" (\"je vais, nous allons\"), \"faire\" (\"je fais, vous faites\"), \"prendre\" (\"je prends, ils prennent\") और \"venir\" (\"je viens, ils viennent\")। \"vous faites\" और \"ils font\" पर ध्यान दें, ये नियम तोड़ते हैं। उदाहरण: \"je vais\", \"nous faisons\", \"ils prennent\", \"vous venez\"।"
+  "x": "\"aller\" (\"je vais, nous allons\"), \"faire\" (\"je fais, vous faites\"), \"prendre\" (\"je prends, ils prennent\") और \"venir\" (\"je viens, ils viennent\") सीखें। \"vous faites\" और \"ils font\" पर ध्यान दें, ये नियम तोड़ते हैं। आम गलती: नियमित बना देना, जैसे 'vous faisez' या 'ils faisent'; कहें \"vous faites\" और \"ils font\". साथ ही \"aller\" में \"ils vont\" है, 'ils allent' नहीं। ये चार क्रियाएँ बहुत आम हैं, पूरी याद करें। उदाहरण: \"je vais\", \"nous faisons\", \"ils prennent\", \"vous venez\"."
  },
  "tu-vous": {
   "t": "Tu या vous?",
-  "x": "दोस्तों, परिवार, बच्चों और बराबर वालों से \"tu\" बोलें। अजनबियों, बड़ों से, दुकान और काम की जगह पर \"vous\" बोलें, और कई लोगों से बात करते समय हमेशा \"vous\"। शक हो तो \"vous\" से शुरू करें। उदाहरण: \"tu viens\", \"vous venez\"।"
+  "x": "दोस्तों, परिवार, बच्चों और बराबरी वालों से \"tu\" बोलें। अजनबियों, बड़ों से, दुकान और काम में, और कई लोगों से बात करते समय हमेशा \"vous\". शंका हो तो \"vous\" से शुरू करें; सामने वाला \"tu\" सुझा सकता है। क्रिया मेल खाए: एक व्यक्ति के लिए भी \"vous\" के साथ \"-ez\" रूप आता है। आम गलती: 'vous viens' या 'tu venez'। कहें \"tu viens\" और \"vous venez\". विनम्र प्रश्न: \"Vous avez l'heure, s'il vous plaît ?\" उदाहरण: \"tu viens\", \"vous venez\"."
  },
  "on-nous": {
   "t": "On = हम",
-  "x": "रोज़मर्रा की फ़्रेंच में \"on\" \"nous\" की जगह लेता है, पर क्रिया तृतीय पुरुष एकवचन में ही रहती है: \"on va au cinéma\"। \"On\" का मतलब 'लोग आम तौर पर' भी होता है: \"en France, on mange du pain\"। उदाहरण: \"on va\", \"on mange\"।"
+  "x": "रोज़मर्रा की फ़्रेंच में \"on\" \"nous\" की जगह आता है, पर क्रिया तृतीय पुरुष एकवचन में रहती है: \"on va au cinéma\". \"On\" का अर्थ 'लोग (सामान्यतः)' भी है: \"en France, on mange du pain\". औपचारिक लेखन और ज़ोर के लिए \"nous\", बोलचाल में \"on\". आम गलती: \"on\" के बाद बहुवचन क्रिया, जैसे 'on allons' या 'on vont'; सही हैं \"on va\" और \"on mange\". एक और: \"on parle français ici\". \"on\" हमेशा एकवचन है, चाहे कई लोग हों। उदाहरण: \"on va\", \"on mange\"."
  },
  "neg-ne-pas": {
   "t": "निषेध: ne … pas",
-  "x": "क्रिया से पहले \"ne\" और बाद में \"pas\" रखें: \"je ne parle pas\"। स्वर से पहले \"ne\" का \"n'\" हो जाता है: \"il n'aime pas\"। बोलचाल में \"ne\" अक्सर छूट जाता है, पर सही फ़्रेंच में इसे लिखें। उदाहरण: \"je ne parle pas\", \"il n'aime pas\"।"
+  "x": "क्रिया से पहले \"ne\" और बाद में \"pas\" रखें: \"je ne parle pas\". स्वर से पहले \"ne\" का \"n'\": \"il n'aime pas\". बोलचाल में \"ne\" अक्सर छूट जाता है, पर सही फ़्रेंच में लिखें। आम गलती: \"pas\" गलत जगह रखना, जैसे 'je ne pas parle'; यह जोड़ी संयुग्मित क्रिया को घेरती है। आगे सर्वनाम हो तो वह जोड़ी के भीतर रहता है: \"je ne le vois pas\". निषेध के बाद \"un\", \"une\", \"des\" प्रायः \"de\" बनते हैं: \"je n'ai pas de frère\". उदाहरण: \"je ne parle pas\", \"il n'aime pas\"."
  },
  "q-est-ce-que": {
   "t": "हाँ/नहीं वाले सवाल",
-  "x": "सबसे आसान तरीका: शब्द-क्रम वही रखें और आवाज़ ऊपर उठाएँ, या प्रश्नचिह्न लिखें: \"tu viens ?\"। ज़्यादा औपचारिक: आगे \"est-ce que\" लगाएँ: \"est-ce que tu viens ?\"। स्वर से पहले यह \"est-ce qu'\" बन जाता है: \"est-ce qu'elle vient ?\"। उदाहरण: \"tu aimes le thé ?\", \"est-ce que vous avez\"।"
+  "x": "सबसे आसान: शब्द-क्रम वही रखें और स्वर ऊँचा करें, या प्रश्नचिह्न लगाएँ: \"tu viens ?\". अधिक औपचारिक: आगे \"est-ce que\": \"est-ce que tu viens ?\". स्वर से पहले \"est-ce qu'\": \"est-ce qu'elle vient ?\". औपचारिक लेखन में inversion: \"viens-tu ?\". आम गलती: 'est-ce que il vient'। elision करें: \"est-ce qu'il vient ?\". inversion और \"est-ce que\" को एक साथ न मिलाएँ। उदाहरण: \"tu aimes le thé ?\", \"est-ce que vous avez\" के बाद संज्ञा, जैसे \"est-ce que vous avez faim ?\""
  },
  "q-mots-interrogatifs": {
   "t": "प्रश्नवाचक शब्द",
-  "x": "\"où\" (कहाँ), \"quand\" (कब), \"comment\" (कैसे), \"combien\" (कितना), \"pourquoi\" (क्यों), \"qui\" (कौन)। ये वाक्य की शुरुआत में आते हैं: \"où est la gare ?\"। \"pourquoi\" का जवाब \"parce que\" से दें। उदाहरण: \"où\", \"quand\", \"combien\", \"pourquoi\"।"
+  "x": "\"où\" (कहाँ), \"quand\" (कब), \"comment\" (कैसे), \"combien\" (कितना), \"pourquoi\" (क्यों), \"qui\" (कौन)। ये शुरू में आते हैं: \"où est la gare ?\". पूरे प्रश्न के लिए \"est-ce que\" जोड़ें: \"quand est-ce que tu pars ?\". \"pourquoi\" का उत्तर \"parce que\" से दें, जो स्वर से पहले \"parce qu'\" बनता है। आम गलती: \"ou\" (या) लिखना जहाँ \"où\" (कहाँ) चाहिए; accent ज़रूरी है। 'pourquoi' का उत्तर 'pour que' से भी न दें। उदाहरण: \"où\", \"quand\", \"combien\", \"pourquoi\"."
  },
  "q-quel": {
   "t": "Quel: कौन सा, क्या",
-  "x": "\"quel\" संज्ञा के अनुसार बदलता है: \"quel\" (पुल्लिंग एकवचन), \"quelle\" (स्त्रीलिंग एकवचन), \"quels\" (पुल्लिंग बहुवचन), \"quelles\" (स्त्रीलिंग बहुवचन)। \"être\" के बाद यह संज्ञा के बाद भी आ सकता है: \"quel est ton nom ?\" उदाहरण: \"quelle heure\", \"quels films\"।"
+  "x": "\"quel\" संज्ञा से मेल खाता है: \"quel\" (पु. ए.), \"quelle\" (स्त्री. ए.), \"quels\" (पु. ब.), \"quelles\" (स्त्री. ब.)। \"être\" के बाद यह संज्ञा के बाद भी आ सकता है: \"quel est ton nom ?\" संज्ञा से पहले 'कौन सा' या 'क्या' पूछने के लिए \"quel\"; क्रिया के साथ केवल 'क्या' के लिए \"qu'est-ce que\". आम गलती: मेल न करना, जैसे 'quel heure'। कहें \"quelle heure est-il ?\" और \"quelles chaussures\". \"quels\" और \"quelles\" का अंतिम -s मौन है, इसलिए संज्ञा से लिंग-वचन पहचानें। उदाहरण: \"quelle heure\", \"quels films\"."
  },
  "futur-proche": {
   "t": "निकट भविष्य: aller + क्रिया",
-  "x": "\"aller\" को वर्तमान में बदलें और उसके बाद क्रिया का मूल रूप लगाएँ: \"je vais travailler\", \"nous allons manger\"। निषेध: \"je ne vais pas partir\"। बोलचाल में योजनाओं के बारे में बात करने का यही आम तरीका है। उदाहरण: \"je vais manger\", \"elle va partir\"।"
+  "x": "\"aller\" को वर्तमान में संयुग्मित करें और infinitive जोड़ें: \"je vais travailler\", \"nous allons manger\". निषेध: \"je ne vais pas partir\". बोलचाल में योजनाओं के लिए यही सामान्य तरीका है; सरल भविष्य (\"je partirai\") अधिक औपचारिक या दूर का लगता है। आम गलती: दूसरी क्रिया को संयुग्मित करना, जैसे 'je vais mangeons' या 'nous allons mangeons'। केवल \"aller\" बदलता है; दूसरी क्रिया infinitive रहती है: \"elle ne va pas partir\". उदाहरण: \"je vais manger\", \"elle va partir\"."
  },
  "pres-pronominaux": {
   "t": "आत्मवाचक क्रियाएँ",
-  "x": "इन क्रियाओं में कर्ता से मेल खाने वाला सर्वनाम लगता है: \"je me\", \"tu te\", \"il se\", \"nous nous\", \"vous vous\", \"ils se\"। उदाहरण: \"se lever\", \"se coucher\", \"s'habiller\"। निषेध: \"je ne me lève pas\"। उदाहरण: \"je me lève\", \"elle se couche\"।"
+  "x": "इन क्रियाओं में कर्ता से मेल खाता सर्वनाम होता है: \"je me\", \"tu te\", \"il se\", \"nous nous\", \"vous vous\", \"ils se\". उदाहरण: \"se lever\", \"se coucher\", \"s'habiller\". निषेध: \"je ne me lève pas\". स्वर से पहले सर्वनाम elide होता है: \"je m'habille\", \"tu t'habilles\". आम गलती: सर्वनाम छोड़ना, जैसे 'je lève à sept heures'। इसका अर्थ 'मैं उठाता हूँ' होगा; कहें \"je me lève\". तुलना: \"je lève la main\" और \"je me lève\". उदाहरण: \"je me lève\", \"elle se couche\"."
  },
  "imperatif-present": {
   "t": "आज्ञार्थ",
-  "x": "\"tu\", \"nous\", \"vous\" के वर्तमान रूप बिना सर्वनाम के इस्तेमाल करें: \"tu parles\" से \"parle !\", \"nous parlons\" से \"parlons !\", \"vous parlez\" से \"parlez !\"। \"-er\" क्रियाएँ \"tu\" रूप में अंतिम -s छोड़ देती हैं। अनियमित: \"sois, soyons, soyez\", \"aie, ayons, ayez\"। उदाहरण: \"parle !\", \"parlons !\", \"parlez !\"।"
+  "x": "\"tu\", \"nous\", \"vous\" के वर्तमान रूप सर्वनाम के बिना लें: \"tu parles\" से \"parle !\", \"nous parlons\" से \"parlons !\", \"vous parlez\" से \"parlez !\". \"-er\" क्रियाओं में \"tu\" रूप का अंतिम -s हट जाता है। अनियमित: \"sois, soyons, soyez\", \"aie, ayons, ayez\". आम गलती: -s रखना, जैसे 'parles !'; कहें \"parle !\". निषेध: \"ne parle pas !\". मित्र के लिए \"tu\", विनम्रता या समूह के लिए \"vous\", 'चलो...' के लिए \"nous\": \"mangeons !\". साथ ही \"aller\" का \"va !\", 'vas !' नहीं। उदाहरण: \"parle !\", \"parlons !\", \"parlez !\"."
  },
  "modaux-pouvoir-vouloir": {
   "t": "vouloir, pouvoir, devoir",
-  "x": "इन तीनों क्रियाओं के बाद क्रिया का मूल रूप आता है: \"je veux manger\", \"tu peux venir\", \"nous devons partir\"। ये अनियमित हैं: \"je veux, nous voulons\", \"je peux, nous pouvons\", \"je dois, nous devons\"। उदाहरण: \"je veux partir\", \"tu peux\", \"nous devons\"।"
+  "x": "इन तीनों क्रियाओं के बाद infinitive आता है: \"je veux manger\", \"tu peux venir\", \"nous devons partir\". ये अनियमित हैं: \"je veux, nous voulons\", \"je peux, nous pouvons\", \"je dois, nous devons\". इच्छा के लिए \"vouloir\", क्षमता या अनुमति के लिए \"pouvoir\", आवश्यकता के लिए \"devoir\". आम गलती: infinitive से पहले 'de' या 'à' जोड़ना; कहें \"je veux partir\". निषेध modal को घेरता है: \"je ne peux pas venir\". उदाहरण: \"je veux partir\", \"tu peux\", \"nous devons\"."
  },
  "prep-lieu": {
   "t": "यह कहाँ है?",
-  "x": "जगह बताने वाले आम शब्द: \"dans\" (में), \"sur\" (पर), \"sous\" (के नीचे), \"devant\" (के सामने), \"derrière\" (के पीछे), \"entre\" (के बीच), \"à côté de\" (के बगल में), \"près de\" (के पास)। \"de\" के बाद contractions याद रखें: \"à côté du parc\"। उदाहरण: \"sur la table\", \"sous la table\", \"entre la poste et la banque\"।"
+  "x": "स्थान के आम शब्द: \"dans\" (में), \"sur\" (पर), \"sous\" (नीचे), \"devant\" (सामने), \"derrière\" (पीछे), \"entre\" (बीच), \"à côté de\" (बगल में), \"près de\" (पास)। \"de\" के बाद संकुचन याद रखें: \"à côté du parc\". आम गलती: 'à côté de le parc' या 'près de les gares'। \"de le\" को \"du\" और \"de les\" को \"des\" में मिलाएँ: \"près des gares\". किसी पात्र के भीतर के लिए \"dans\", सतह के लिए \"sur\". उदाहरण: \"sur la table\", \"sous la table\", \"entre la poste et la banque\"."
  },
  "prep-a-chez-de": {
   "t": "à, chez, de",
-  "x": "\"à\" शहरों और जगहों के साथ आता है: \"je vais à Lyon\"। \"chez\" लोगों या उनकी दुकान या घर के साथ आता है: \"chez le dentiste\", \"chez moi\"। \"de\" बताता है कि आप कहाँ से आए हैं: \"je viens de Lyon\"। उदाहरण: \"chez Marie\", \"à Lyon\", \"de la gare\"।"
+  "x": "\"à\" शहरों और जगहों के साथ: \"je vais à Lyon\". \"chez\" लोगों या उनकी दुकान/घर के साथ: \"chez le dentiste\", \"chez moi\". \"de\" बताता है कि आप कहाँ से आए हैं: \"je viens de Lyon\". जगह के लिए \"à\", व्यक्ति के लिए \"chez\": \"chez Marie\" यानी 'मारी के यहाँ'। आम गलती: व्यक्ति से पहले \"à\" लगाना; कहें \"chez le dentiste\", 'à le dentiste' नहीं। याद रखें \"à le\" का \"au\" और \"de le\" का \"du\" बनता है। उदाहरण: \"chez Marie\", \"à Lyon\", \"de la gare\"."
  },
  "nombres": {
   "t": "संख्याएँ",
-  "x": "खास रूप: \"soixante-dix\" (70), \"quatre-vingts\" (80, -s के साथ), \"quatre-vingt-dix\" (90)। \"et\" 21, 31, 41, 51, 61 और 71 में आता है, पर 81 और 91 में नहीं। दहाई और इकाई को हाइफ़न से जोड़ते हैं। उदाहरण: \"vingt et un\", \"soixante-dix\", \"quatre-vingts\"।"
+  "x": "विशेष रूप: \"soixante-dix\" (70), \"quatre-vingts\" (80, -s के साथ), \"quatre-vingt-dix\" (90). \"et\" 21, 31, 41, 51, 61 और 71 में आता है, 81 और 91 में नहीं। दहाई और इकाई hyphen से जुड़ती हैं। जब आगे कोई संख्या आए तो \"quatre-vingts\" का -s हट जाता है: \"quatre-vingt-trois\". सीखने वाले अक्सर 81 में \"et\" जोड़ देते हैं; कहें \"quatre-vingt-un\". बेल्जियम और स्विट्ज़रलैंड में 'septante' और 'nonante' चलते हैं, पर फ़्रांस में 70 और 90 ऊपर बताए अनुसार। उदाहरण: \"vingt et un\", \"soixante-dix\", \"quatre-vingts\"."
  },
  "heure-date": {
   "t": "समय और तारीख़ें",
-  "x": "\"il est\" + घंटा इस्तेमाल करें: \"il est trois heures et quart\"। \"midi\" और \"minuit\" के साथ \"et demi\" आता है, बाकी घंटों के साथ \"et demie\"। तारीख़ें: \"le 5 mai\", सिर्फ़ पहली तारीख़ क्रमसूचक होती है: \"le premier mai\"। समय के लिए \"à\": \"à neuf heures\"। उदाहरण: \"huit heures et demie\", \"le cinq mai\"।"
+  "x": "समय के लिए \"il est\" + घंटा: \"il est trois heures et quart\". \"midi\" और \"minuit\" के साथ \"et demi\", अन्य घंटों के साथ \"et demie\". तिथि: \"le 5 mai\", केवल पहली तारीख क्रमसूचक है: \"le premier mai\". समय पर \"à\": \"à neuf heures\". समय बताने के लिए \"il est\", कब कुछ होता है उसके लिए \"à\": \"le film commence à huit heures\". आम गलती: 'huit heures et demi'; 'heures' स्त्रीलिंग है, इसलिए \"et demie\". कहें \"le cinq mai\", 'le cinquième mai' नहीं। उदाहरण: \"huit heures et demie\", \"le cinq mai\"."
  },
  "c-est-ce-sont": {
   "t": "C'est, ce sont",
-  "x": "किसी को पेश करने या पहचानने के लिए एकवचन संज्ञा के साथ \"c'est\" और बहुवचन संज्ञा के साथ \"ce sont\" इस्तेमाल करें: \"c'est un livre\", \"ce sont des livres\"। बोलचाल में बहुवचन के साथ भी \"c'est\" आम है। सवाल: \"qu'est-ce que c'est ?\" उदाहरण: \"c'est mon frère\", \"ce sont mes amis\"।"
+  "x": "परिचय या पहचान के लिए \"c'est\" + एकवचन संज्ञा और \"ce sont\" + बहुवचन संज्ञा: \"c'est un livre\", \"ce sont des livres\". बोलचाल में बहुवचन के साथ भी \"c'est\" आम है। प्रश्न: \"qu'est-ce que c'est ?\" article वाली संज्ञा से पहले \"c'est\", पर बिना article के पेशे से पहले \"il est\": \"il est médecin\". आम गलती: 'c'est médecin'; कहें \"c'est un médecin\" या \"il est médecin\". सावधान लेखन में बहुवचन से पहले \"ce sont\". उदाहरण: \"c'est mon frère\", \"ce sont mes amis\"."
  },
  "gouts-aimer": {
   "t": "पसंद और नापसंद",
-  "x": "\"aimer\", \"adorer\", \"détester\" और \"préférer\" के बाद निश्चित उपपद लगाएँ, partitif नहीं: \"j'aime le café\", \"elle adore les chats\"। \"beaucoup\" जोड़ें: \"j'aime beaucoup la musique\"। उदाहरण: \"j'aime le chocolat\", \"je déteste les épinards\"।"
+  "x": "\"aimer\", \"adorer\", \"détester\" और \"préférer\" के बाद partitive नहीं, definite article लगता है: \"j'aime le café\", \"elle adore les chats\". \"beaucoup\" जोड़ें: \"j'aime beaucoup la musique\". Article सामान्य पसंद दर्शाता है, यानी 'कॉफ़ी सामान्य रूप से'। Partitive उस मात्रा के लिए है जो अभी खाई-पी जाए: \"je bois du café\". आम गलती: अंग्रेज़ी की नकल में 'j'aime du café'; कहें \"le café\". साथ ही \"beaucoup\" क्रिया के बाद रखें, पहले कभी नहीं। उदाहरण: \"j'aime le chocolat\", \"je déteste les épinards\"."
  },
  "adv-intensite": {
   "t": "कितना?",
-  "x": "\"très\" विशेषणों और क्रियाविशेषणों से पहले आता है: \"très bien\"। \"beaucoup\" क्रिया के बाद आता है: \"il travaille beaucoup\"। संज्ञा से पहले \"beaucoup de\" लगाएँ: \"beaucoup de fruits\"। \"un peu\" और \"trop\" भी \"beaucoup\" की तरह चलते हैं। उदाहरण: \"très grand\", \"il mange beaucoup\", \"un peu\"।"
+  "x": "\"très\" विशेषणों और क्रियाविशेषणों से पहले: \"très bien\". \"beaucoup\" क्रिया के बाद: \"il travaille beaucoup\". संज्ञा से पहले \"beaucoup de\": \"beaucoup de fruits\". \"un peu\" और \"trop\" \"beaucoup\" की तरह चलते हैं। आम गलती: क्रिया के साथ \"très\"; कहें \"il mange beaucoup\", 'il mange très' नहीं। विशेषण से पहले भी \"beaucoup\" न लगाएँ; \"très grand\". संज्ञाओं के साथ \"de\": \"un peu de lait\", \"trop de bruit\". उदाहरण: \"très grand\", \"il mange beaucoup\", \"un peu\"."
  },
  "avoir-expressions": {
   "t": "avoir वाले मुहावरे",
-  "x": "उम्र और शरीर की कई अनुभूतियों के लिए फ़्रेंच \"être\" नहीं, \"avoir\" इस्तेमाल करती है: \"j'ai vingt ans\", \"j'ai faim\", \"j'ai soif\", \"j'ai chaud\", \"j'ai froid\", \"j'ai peur\", \"j'ai sommeil\"। \"très\" जोड़ें: \"j'ai très faim\"। उदाहरण: \"j'ai faim\", \"elle a vingt ans\", \"il a froid\"।"
+  "x": "फ़्रेंच उम्र और शरीर की कई अनुभूतियों के लिए \"avoir\" लेती है, \"être\" नहीं: \"j'ai vingt ans\", \"j'ai faim\", \"j'ai soif\", \"j'ai chaud\", \"j'ai froid\", \"j'ai peur\", \"j'ai sommeil\". \"très\" जोड़ें: \"j'ai très faim\". अन्य अवस्थाओं के लिए \"être\", जैसे \"je suis fatigué\", पर इन स्थिर अभिव्यक्तियों के लिए \"avoir\". आम गलती: 'I am hungry' का \"être\" से शाब्दिक अनुवाद; कहें \"j'ai faim\". उम्र बताते समय \"ans\" न छोड़ें: \"elle a vingt ans\". उदाहरण: \"j'ai faim\", \"elle a vingt ans\", \"il a froid\"."
  },
  "clause-et-mais-parce-que": {
   "t": "जोड़ने वाले शब्द",
-  "x": "\"et\" जोड़ता है, \"ou\" विकल्प देता है, \"mais\" विरोध दिखाता है, \"parce que\" कारण बताता है। स्वर से पहले \"parce que\" का \"parce qu'\" हो जाता है: \"parce qu'il pleut\"। \"donc\" नतीजा बताता है। उदाहरण: \"et\", \"mais\", \"parce que\"।"
+  "x": "\"et\" जोड़ता है, \"ou\" विकल्प देता है, \"mais\" विरोध दिखाता है, \"parce que\" कारण बताता है। स्वर से पहले \"parce que\" का \"parce qu'\": \"parce qu'il pleut\". \"donc\" परिणाम बताता है। \"parce que\" से \"pourquoi\" का उत्तर दें और परिणाम के लिए \"donc\": \"il pleut, donc je reste ici\". आम गलती: स्वर से पहले \"que\" रखना; लिखें \"parce qu'elle est fatiguée\", apostrophe के साथ और बिना space के। \"ou\" ('या') को \"où\" ('कहाँ') से न मिलाएँ। उदाहरण: \"et\", \"mais\", \"parce que\"."
  },
  "pc-avoir": {
   "t": "avoir के साथ Passé composé",
-  "x": "ज़्यादातर क्रियाएँ भूतकाल \"avoir\" के वर्तमान रूप + भूतकालिक कृदंत से बनाती हैं: \"j'ai mangé\", \"tu as fini\", \"il a vendu\"। कृदंत: \"-er\" से \"-é\", \"-ir\" से \"-i\", \"-re\" से \"-u\"। उदाहरण: \"j'ai mangé\", \"nous avons fini\"।"
+  "x": "अधिकतर क्रियाएँ वर्तमान \"avoir\" + past participle से भूतकाल बनाती हैं: \"j'ai mangé\", \"tu as fini\", \"il a vendu\". Participle: \"-er\" से \"-é\", \"-ir\" से \"-i\", \"-re\" से \"-u\". पूरी हो चुकी क्रियाओं के लिए passé composé; आदत और पृष्ठभूमि के लिए imparfait. आम गलती: सहायक क्रिया छोड़ना या infinitive लगाना; कहें \"j'ai mangé\", 'j'ai manger' नहीं। \"avoir\" के साथ participle कर्ता से मेल नहीं खाता: \"elle a vendu sa voiture\". उदाहरण: \"j'ai mangé\", \"nous avons fini\"."
  },
  "pc-etre": {
   "t": "être के साथ Passé composé",
-  "x": "करीब पंद्रह क्रियाएँ \"être\" लेती हैं: \"aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner, passer\" और सभी आत्मवाचक क्रियाएँ। याद रखने का एक तरीका \"DR MRS VANDERTRAMP\" नाम की सूची है। उदाहरण: \"je suis allé\", \"elle est partie\"।"
+  "x": "लगभग पंद्रह क्रियाएँ \"être\" लेती हैं: \"aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner, passer\" और सभी pronominal क्रियाएँ। याद रखने का साधन \"DR MRS VANDERTRAMP\" नाम की सूची है। अधिकतर अन्य क्रियाएँ \"avoir\" लेती हैं, इसलिए यह सूची एक साथ सीखें। आम गलती: 'j'ai allé'; कहें \"je suis allé\". इनमें से कुछ क्रियाएँ सीधा कर्म होने पर \"avoir\" लेती हैं: \"j'ai sorti le chien\". उदाहरण: \"je suis allé\", \"elle est partie\"."
  },
  "pc-accord-etre": {
   "t": "être के साथ कृदंत का मेल",
-  "x": "\"être\" के साथ कृदंत कर्ता के अनुसार बदलता है: स्त्रीलिंग के लिए \"-e\" और बहुवचन के लिए \"-s\" जोड़ें। \"il est parti\", \"elle est partie\", \"ils sont partis\", \"elles sont parties\"। उदाहरण: \"elle est partie\", \"ils sont venus\", \"elles sont allées\"।"
+  "x": "\"être\" के साथ participle कर्ता से मेल खाता है: स्त्रीलिंग के लिए \"-e\", बहुवचन के लिए \"-s\". \"il est parti\", \"elle est partie\", \"ils sont partis\", \"elles sont parties\". \"avoir\" के साथ कर्ता से मेल नहीं होता: \"elle a mangé\". आम गलती: कर्ता स्त्री होने पर -e भूलना; लिखें \"elle est partie\", 'elle est parti' नहीं। मिश्रित समूह पुल्लिंग बहुवचन लेता है: \"Marie et Paul sont partis\". उदाहरण: \"elle est partie\", \"ils sont venus\", \"elles sont allées\"."
  },
  "pc-pronominaux": {
   "t": "भूतकाल में आत्मवाचक क्रियाएँ",
-  "x": "आत्मवाचक क्रियाएँ \"être\" लेती हैं, और सर्वनाम उससे पहले आता है: \"je me suis levé\", \"elle s'est couchée\", \"ils se sont promenés\"। कृदंत आम तौर पर कर्ता के अनुसार बदलता है। उदाहरण: \"je me suis levé\", \"elle s'est couchée\"।"
+  "x": "Pronominal क्रियाएँ \"être\" लेती हैं, और सर्वनाम उससे पहले आता है: \"je me suis levé\", \"elle s'est couchée\", \"ils se sont promenés\". Participle प्रायः कर्ता से मेल खाता है, क्योंकि सर्वनाम सीधा कर्म है। जब आगे सीधा कर्म आए तो मेल नहीं होता: \"elle s'est lavé les mains\". आम गलती: \"avoir\" का प्रयोग; कहें \"je me suis levé\", 'j'ai me levé' नहीं। निषेध में \"ne\" और \"pas\" सर्वनाम और सहायक को घेरते हैं: \"elle ne s'est pas couchée\". उदाहरण: \"je me suis levé\", \"elle s'est couchée\"."
  },
  "pc-negation": {
   "t": "भूतकाल का निषेध",
-  "x": "\"ne … pas\" सहायक क्रिया के चारों ओर रखें, कृदंत के नहीं: \"je n'ai pas mangé\", \"elle n'est pas venue\"। \"jamais\", \"plus\", \"rien\" के साथ भी यही नियम है: \"il n'a rien dit\"। उदाहरण: \"je n'ai pas mangé\", \"il n'est jamais venu\"।"
+  "x": "\"ne … pas\" सहायक क्रिया को घेरता है, participle को नहीं: \"je n'ai pas mangé\", \"elle n'est pas venue\". \"jamais\", \"plus\", \"rien\" के साथ भी यही: \"il n'a rien dit\". यानी \"ne\" सहायक से पहले, \"pas\" ठीक उसके बाद, और participle अंत में। आम गलती: \"pas\" को participle के बाद रखना; कहें \"je n'ai pas fini\". केवल \"personne\" participle के बाद जाता है: \"je n'ai vu personne\". उदाहरण: \"je n'ai pas mangé\", \"il n'est jamais venu\"."
  },
  "pc-participes-irreguliers": {
   "t": "अनियमित कृदंत",
-  "x": "ज़रूर याद रखने वाले रूप: \"avoir\" से \"eu\", \"être\" से \"été\", \"faire\" से \"fait\", \"prendre\" से \"pris\", \"voir\" से \"vu\", \"dire\" से \"dit\", \"écrire\" से \"écrit\", \"mettre\" से \"mis\", \"pouvoir\" से \"pu\", \"vouloir\" से \"voulu\"। उदाहरण: \"j'ai eu\", \"j'ai été\", \"il a fait\", \"elle a pris\"।"
+  "x": "ज़रूरी रूप: \"avoir\" से \"eu\", \"être\" से \"été\", \"faire\" से \"fait\", \"prendre\" से \"pris\", \"voir\" से \"vu\", \"dire\" से \"dit\", \"écrire\" से \"écrit\", \"mettre\" से \"mis\", \"pouvoir\" से \"pu\", \"vouloir\" से \"voulu\". इन्हें रटना होगा; passé composé में दोनों \"avoir\" लेते हैं। आम गलती: नियमित अंत लगाना, जैसे 'j'ai prendu'; कहें \"j'ai pris\". उदाहरण: \"j'ai eu\", \"j'ai été\", \"il a fait\", \"elle a pris\"."
  },
  "imparfait-formation": {
   "t": "Imparfait: रूप",
-  "x": "वर्तमान का \"nous\" रूप लें, \"-ons\" हटाएँ और \"-ais, -ais, -ait, -ions, -iez, -aient\" जोड़ें: \"nous parlons\" से \"je parlais\"। सिर्फ़ \"être\" अनियमित है: \"j'étais, nous étions\"। उदाहरण: \"je jouais\", \"nous allions\", \"il était\"।"
+  "x": "वर्तमान का \"nous\" रूप लें, \"-ons\" हटाएँ और \"-ais, -ais, -ait, -ions, -iez, -aient\" जोड़ें: \"nous parlons\" से \"je parlais\". केवल \"être\" अनियमित है: \"j'étais, nous étions\". भूतकाल में आदत, वर्णन और पृष्ठभूमि के लिए imparfait; पूरी हुई घटना के लिए passé composé. आम गलती: stem \"je\" से बनाना, \"nous\" से नहीं; \"manger\" में लिखें \"je mangeais\", -a से पहले e रखते हुए। उदाहरण: \"je jouais\", \"nous allions\", \"il était\"."
  },
  "imparfait-usage": {
   "t": "Imparfait: कब इस्तेमाल करें",
-  "x": "कहानी की पृष्ठभूमि के लिए \"imparfait\" इस्तेमाल करें: मौसम, भावनाएँ, वर्णन और दोहराई जाने वाली आदतें। \"Il faisait beau\", \"j'étais fatigué\", \"chaque été, nous allions à la mer\"। उदाहरण: \"il faisait beau\", \"je jouais\", \"nous habitions\"।"
+  "x": "कहानी की पृष्ठभूमि के लिए \"imparfait\": मौसम, भावनाएँ, वर्णन और दोहराई गई आदतें। सूत्र: वर्तमान का nous रूप minus -ons, plus -ais, -ais, -ait, -ions, -iez, -aient. \"Il faisait beau\", \"j'étais fatigué\", \"chaque été, nous allions à la mer\". इसकी शुरुआत-अंत तय नहीं होती, जबकि एक पूरी हुई घटना passé composé लेती है। आम गलती: कहानी में बीती आदत के लिए वर्तमान, जैसे \"chaque été, nous allons à la mer\". सुधार: \"chaque été, nous allions à la mer\". उदाहरण: \"il faisait beau\", \"je jouais\", \"nous habitions\"."
  },
  "impf-vs-pc": {
   "t": "Imparfait या passé composé?",
-  "x": "\"Imparfait\": क्या चल रहा था, माहौल। \"Passé composé\": क्या हुआ, कोई एक घटना जो कहानी को आगे बढ़ाती है। \"Je lisais quand le téléphone a sonné\": पढ़ना जारी था, घंटी ने उसे बीच में रोका। उदाहरण: \"je dormais\", \"le téléphone a sonné\"।"
+  "x": "\"Imparfait\": क्या हो रहा था, पृष्ठभूमि। \"Passé composé\": क्या हुआ, कहानी आगे बढ़ाने वाली एक घटना। \"Je lisais quand le téléphone a sonné\": पढ़ना जारी था, घंटी ने उसे रोका। ढर्रा: चल रही लंबी क्रिया के लिए imparfait, बीच में आने वाली छोटी क्रिया के लिए passé composé. आम गलती: दोनों को एक ही काल में रखना, जैसे \"je lisais quand le téléphone sonnait\". सुधार: \"je lisais quand le téléphone a sonné\". 'कल' या 'तीन बार' जैसी स्पष्ट सीमा भी passé composé की ओर संकेत करती है। उदाहरण: \"je dormais\", \"le téléphone a sonné\"."
  },
  "futur-simple": {
   "t": "Futur simple",
-  "x": "क्रिया का मूल रूप लें (\"-re\" क्रियाओं का अंतिम -e हटा दें) और \"-ai, -as, -a, -ons, -ez, -ont\" जोड़ें: \"parler\" से \"je parlerai\", \"prendre\" से \"je prendrai\"। उदाहरण: \"je parlerai\", \"nous prendrons\", \"ils finiront\"।"
+  "x": "Infinitive लें (\"-re\" क्रियाओं का अंतिम -e हटाएँ) और \"-ai, -as, -a, -ons, -ez, -ont\" जोड़ें: \"parler\" से \"je parlerai\", \"prendre\" से \"je prendrai\". योजनाओं और पूर्वानुमान के लिए; बहुत निकट, पक्की घटना के लिए \"aller\" + infinitive आम विकल्प है: \"je vais partir\". आम गलती: -re क्रियाओं का -e रखना, जैसे \"je prendrerai\". सुधार: \"je prendrai\". एक और चूक: -er क्रियाओं में अंत से पहले r भूलना। कल के लिए \"nous parlerons\" कहें, \"nous parlons\" नहीं। उदाहरण: \"je parlerai\", \"nous prendrons\", \"ils finiront\"."
  },
  "futur-irreguliers": {
   "t": "अनियमित भविष्य के धातु",
-  "x": "अंत वही रहते हैं पर धातु बदल जाता है: \"aller\" से \"ir-\", \"être\" से \"ser-\", \"avoir\" से \"aur-\", \"faire\" से \"fer-\", \"venir\" से \"viendr-\", \"pouvoir\" से \"pourr-\", \"voir\" से \"verr-\", \"vouloir\" से \"voudr-\"। उदाहरण: \"j'irai\", \"il fera\", \"ils viendront\"।"
+  "x": "अंत वही रहते हैं (-ai, -as, -a, -ons, -ez, -ont), पर stem बदलता है: \"aller\" से \"ir-\", \"être\" से \"ser-\", \"avoir\" से \"aur-\", \"faire\" से \"fer-\", \"venir\" से \"viendr-\", \"pouvoir\" से \"pourr-\", \"voir\" से \"verr-\", \"vouloir\" से \"voudr-\". हर अनियमित stem -r पर खत्म होता है, इसलिए भविष्य सुनकर पहचानना आसान है। आम गलती: infinitive से भविष्य बनाना, जैसे \"je faire\" या \"j'allerai\". सुधार: \"je ferai\" और \"j'irai\". उदाहरण: \"j'irai\", \"il fera\", \"ils viendront\"."
  },
  "conditionnel-politesse": {
   "t": "विनम्र conditionnel",
-  "x": "\"conditionnel\" अनुरोध को नरम बनाता है: \"je voudrais\" (मैं चाहूँगा), \"pourriez-vous\" (क्या आप सकेंगे), \"j'aimerais\" (मुझे बहुत अच्छा लगेगा)। बनावट: futur का धातु + imparfait के अंत \"-ais, -ais, -ait, -ions, -iez, -aient\"। उदाहरण: \"je voudrais\", \"pourriez-vous\", \"nous aimerions\"।"
+  "x": "\"conditionnel\" अनुरोध को नरम बनाता है: \"je voudrais\" (मैं चाहूँगा), \"pourriez-vous\" (क्या आप सकते), \"j'aimerais\" (मुझे पसंद आएगा)। रचना: futur का stem + imperfect के अंत \"-ais, -ais, -ait, -ions, -iez, -aient\". तुलना: \"je veux un café\" रूखा लगता है, विनम्र रूप \"je voudrais un café\". आम गलती: भविष्य के अंत लगाना, जैसे \"je voudrai\". सुधार: \"je voudrais\", imperfect के -ais के साथ। ध्वनियाँ भी न मिलाएँ: \"je parlerai\" (भविष्य) और \"je parlerais\" (conditionnel). उदाहरण: \"je voudrais\", \"pourriez-vous\", \"nous aimerions\"."
  },
  "cod-pronoms": {
   "t": "कर्म सर्वनाम (सीधे)",
-  "x": "\"le\", \"la\", \"l'\" और \"les\" बिना पूर्वसर्ग वाली संज्ञा की जगह लेते हैं और क्रिया से पहले आते हैं: \"je vois Paul\" से \"je le vois\"। निषेध: \"je ne le vois pas\"। उदाहरण: \"je le vois\", \"elle la prend\", \"tu les aimes\"।"
+  "x": "\"le\", \"la\", \"l'\" और \"les\" बिना पूर्वसर्ग वाली संज्ञा की जगह आते हैं और क्रिया से पहले रहते हैं: \"je vois Paul\" से \"je le vois\". निषेध: \"je ne le vois pas\". लिंग-वचन से चुनें: पुल्लिंग के लिए le, स्त्रीलिंग के लिए la, स्वर से पहले l', बहुवचन के लिए les. बिना पूर्वसर्ग वाली क्रियाओं (voir, prendre, aimer) के लिए प्रयोग करें। आम गलती: सर्वनाम क्रिया के बाद रखना, जैसे \"je vois le\". सुधार: \"je le vois\". उदाहरण: \"je le vois\", \"elle la prend\", \"tu les aimes\"."
  },
  "coi-pronoms": {
   "t": "कर्म सर्वनाम (अप्रत्यक्ष)",
-  "x": "\"à\" के बाद आने वाले लोगों के लिए \"lui\" (उसे) और \"leur\" (उन्हें) इस्तेमाल करें: \"je parle à Marie\" से \"je lui parle\", \"je téléphone à mes parents\" से \"je leur téléphone\"। यहाँ \"leur\" में कभी -s नहीं लगता। उदाहरण: \"je lui parle\", \"elle leur écrit\"।"
+  "x": "\"à\" के बाद लोगों के लिए \"lui\" (उसे) और \"leur\" (उन्हें): \"je parle à Marie\" से \"je lui parle\", \"je téléphone à mes parents\" से \"je leur téléphone\". यहाँ \"leur\" में कभी -s नहीं लगता। lui और leur केवल à वाली क्रियाओं (parler à, écrire à, donner à) के लिए हैं; le, la, les बिना à वाली क्रियाओं के लिए। आम गलती: \"je leurs écris\". सुधार: \"je leur écris\". एक और चूक: व्यक्ति के लिए \"je la parle\". सुधार: \"je lui parle\". उदाहरण: \"je lui parle\", \"elle leur écrit\"."
  },
  "pronoms-me-te-nous-vous": {
   "t": "me, te, nous, vous",
-  "x": "ये चारों सर्वनाम सीधे और अप्रत्यक्ष दोनों कर्मों के लिए चलते हैं: \"il me voit\", \"il me parle\"। स्वर से पहले \"me\" और \"te\" का \"m'\" और \"t'\" हो जाता है: \"je t'aime\", \"il m'écoute\"। उदाहरण: \"il me voit\", \"elle nous parle\"।"
+  "x": "ये चार सर्वनाम सीधे और अप्रत्यक्ष दोनों कर्म के लिए चलते हैं: \"il me voit\", \"il me parle\". le, la, lui और leur के विपरीत ये क्रिया की रचना से नहीं बदलते, बस पुरुष चुनना है: me, te, nous, vous. स्वर से पहले \"me\" और \"te\" का \"m'\" और \"t'\": \"je t'aime\", \"il m'écoute\". आम गलती: elision छोड़ना, जैसे \"je te aime\". सुधार: \"je t'aime\". एक और चूक: सर्वनाम क्रिया के बाद रखना: \"il voit me\". सुधार: \"il me voit\". उदाहरण: \"il me voit\", \"elle nous parle\"."
  },
  "y-pronom": {
   "t": "सर्वनाम y",
-  "x": "\"y\" \"à\" + चीज़ या किसी जगह की जगह लेता है: \"je vais à Rome\" से \"j'y vais\"। यह क्रिया से पहले आता है: \"nous y allons\", \"je n'y vais pas\"। साथ ही \"j'y pense\"। उदाहरण: \"j'y vais\", \"nous y allons\"।"
+  "x": "\"y\" \"à\" + चीज़ या जगह की जगह आता है: \"je vais à Rome\" से \"j'y vais\". यह क्रिया से पहले रहता है: \"nous y allons\", \"je n'y vais pas\". साथ ही \"j'y pense\". y केवल चीज़ों और जगहों के लिए। à के बाद व्यक्ति के लिए lui या leur: \"je pense à Paul\" से \"je pense à lui\". आम गलती: जगह दोहराना, जैसे \"je vais à Rome et j'aime aller à Rome\". सुधार: \"j'y vais\". एक और चूक: elision छोड़ना: \"je y vais\" की जगह \"j'y vais\". उदाहरण: \"j'y vais\", \"nous y allons\"."
  },
  "en-pronom": {
   "t": "सर्वनाम en",
-  "x": "\"en\" \"du, de la, des\" + संज्ञा या \"de\" + संज्ञा की जगह लेता है। संख्या बनाए रखें: \"j'ai deux frères\" से \"j'en ai deux\"। निषेध: \"je n'en veux pas\"। उदाहरण: \"j'en veux\", \"nous en avons deux\"।"
+  "x": "\"en\" \"du, de la, des\" + संज्ञा या \"de\" + संज्ञा की जगह आता है। संख्या रखें: \"j'ai deux frères\" से \"j'en ai deux\". निषेध: \"je n'en veux pas\", elision के साथ। मात्रा, partitive मात्रा और de के बाद की चीज़ों (parler de, avoir besoin de) के लिए en. तुलना: y à + चीज़ की जगह आता है। आम गलती: संख्या छोड़ना, जैसे \"j'ai deux frères\" को छोटा करके \"j'en ai\". सुधार: \"j'en ai deux\". उदाहरण: \"j'en veux\", \"nous en avons deux\"."
  },
  "pronoms-toniques": {
   "t": "बलवाचक सर्वनाम",
-  "x": "\"moi, toi, lui, elle, nous, vous, eux, elles\" पूर्वसर्गों के बाद (\"avec moi\", \"chez eux\"), ज़ोर देने के लिए (\"moi, je\") और अकेले (\"Qui est là ? Moi !\") इस्तेमाल करें। \"c'est\" के बाद भी: \"c'est lui\"। उदाहरण: \"avec moi\", \"chez lui\", \"eux\"।"
+  "x": "\"moi, toi, lui, elle, nous, vous, eux, elles\" पूर्वसर्गों के बाद (\"avec moi\", \"chez eux\"), ज़ोर के लिए (\"moi, je\") और अकेले (\"Qui est là ? Moi !\") प्रयोग करें। \"c'est\" के बाद भी: \"c'est lui\". क्रिया से पहले कर्ता की जगह अकेले इनका प्रयोग न करें। आम गलती: \"avec je\" या \"c'est il\". सुधार: \"avec moi\" और \"c'est lui\". Stressed रूप केवल लोगों के लिए चुनें; चीज़ों के लिए y या en. ध्यान दें \"eux\" पुल्लिंग बहुवचन और \"elles\" स्त्रीलिंग बहुवचन है। उदाहरण: \"avec moi\", \"chez lui\", \"eux\"."
  },
  "comparatifs": {
   "t": "तुलना: plus … que",
-  "x": "विशेषण या क्रियाविशेषण के चारों ओर \"plus … que\" (ज़्यादा), \"moins … que\" (कम) और \"aussi … que\" (उतना … जितना) लगाएँ: \"elle est plus rapide que lui\"। संज्ञाओं के लिए \"plus de … que\" इस्तेमाल करें। उदाहरण: \"plus grand que\", \"moins cher que\", \"aussi rapide que\"।"
+  "x": "विशेषण या क्रियाविशेषण के आसपास \"plus … que\" (अधिक), \"moins … que\" (कम) और \"aussi … que\" (जितना) लगाएँ: \"elle est plus rapide que lui\". संज्ञाओं के लिए \"plus de … que\". विशेषण पहले कर्ता से मेल खाता है, तुलना की चीज़ से नहीं। आम गलती: तुलना के बाद \"comme\" या \"de\" लगाना, जैसे \"plus grand de lui\". सुधार: \"plus grand que lui\". एक और चूक: बीच में विशेषण के बिना \"aussi que\". कहें \"aussi rapide que\". उदाहरण: \"plus grand que\", \"moins cher que\", \"aussi rapide que\"."
  },
  "superlatifs": {
   "t": "उत्कृष्टतावाचक",
-  "x": "\"plus\" या \"moins\" से पहले निश्चित उपपद लगाएँ: \"le plus grand\", \"la plus belle\", \"les moins chers\"। 'में' कहने के लिए \"de\" लगाएँ: \"le plus grand de la classe\"। उदाहरण: \"le plus grand\", \"la plus belle\", \"les moins chers\"।"
+  "x": "\"plus\" या \"moins\" से पहले definite article लगाएँ: \"le plus grand\", \"la plus belle\", \"les moins chers\". 'में' के लिए \"de\": \"le plus grand de la classe\". Article संज्ञा से मेल खाता है: le, la या les. तुलना करें comparative \"plus grand\" से, जिसमें article नहीं होता और que चाहिए। आम गलती: superlative के बाद dans, जैसे \"le plus grand dans la classe\". सुधार: \"le plus grand de la classe\". एक और चूक: article भूलना: \"c'est plus beau\" का अर्थ 'अधिक सुंदर' है, 'सबसे सुंदर' नहीं। उदाहरण: \"le plus grand\", \"la plus belle\", \"les moins chers\"."
  },
  "meilleur-mieux": {
   "t": "meilleur या mieux?",
-  "x": "\"bon\" का \"meilleur\" बनता है (विशेषण, मेल खाता है): \"une meilleure idée\"। \"bien\" का \"mieux\" बनता है (क्रियाविशेषण, अपरिवर्तनीय): \"elle chante mieux\"। \"plus bon\" या \"plus bien\" कभी न कहें। उदाहरण: \"meilleur\", \"mieux\", \"la meilleure idée\"।"
+  "x": "\"bon\" का \"meilleur\" बनता है (विशेषण, मेल खाता है): \"une meilleure idée\". \"bien\" का \"mieux\" (क्रियाविशेषण, अपरिवर्तनीय): \"elle chante mieux\". \"plus bon\" या \"plus bien\" कभी न कहें। जाँच: bon या bien से बदल सकें तो शब्द-भेद से चुनें। पास में संज्ञा हो तो विशेषण, यानी meilleur। क्रिया हो तो क्रियाविशेषण, यानी mieux. आम गलती: \"elle chante meilleur\". सुधार: \"elle chante mieux\". उदाहरण: \"meilleur\", \"mieux\", \"la meilleure idée\"."
  },
  "adverbes-ment": {
   "t": "-ment वाले क्रियाविशेषण",
