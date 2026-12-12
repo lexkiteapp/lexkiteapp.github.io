@@ -21009,16 +21009,16 @@
     "why": "O que quer que requires the subjunctive diga."
    },
    {
-    "s": "Quaisquer que ___ os motivos, a regra vale para todos.",
-    "a": "sejam",
+    "s": "Sejam ___ forem os motivos, a regra vale para todos.",
+    "a": "quais",
     "o": [
-     "são",
-     "foram",
-     "serão",
-     "sejam"
+     "quem",
+     "onde",
+     "como",
+     "quais"
     ],
-    "en": "Whatever the reasons may be, the rule applies to everyone.",
-    "why": "Quaisquer que is followed by the plural subjunctive sejam."
+    "en": "Whatever the reasons are, the rule applies to everyone.",
+    "why": "Sejam quais forem is the fixed subjunctive phrase for whatever."
    },
    {
     "s": "Seja ___ for o preço, eu comprarei esta casa.",
@@ -21705,16 +21705,16 @@
     "why": "A menos que requires the present subjunctive vá."
    },
    {
-    "s": "Vamos ao parque, a não ser que ___ amanhã.",
-    "a": "chova",
+    "s": "Vamos ao parque, ___ chova muito amanhã.",
+    "a": "a menos que",
     "o": [
-     "chova",
-     "chove",
-     "choveu",
-     "choverá"
+     "a menos que",
+     "em vez de",
+     "por causa de",
+     "a fim de"
     ],
-    "en": "We will go to the park unless it rains tomorrow.",
-    "why": "A não ser que is followed by the subjunctive chova."
+    "en": "We will go to the park unless it rains a lot tomorrow.",
+    "why": "A menos que is followed by the subjunctive and means unless."
    },
    {
     "s": "Ele passou o dia em casa sem que ninguém o ___.",
@@ -21753,16 +21753,16 @@
     "why": "Sem que is followed by the subjunctive autorize."
    },
    {
-    "s": "Eu pagarei a conta, a não ser que você ___ pagar.",
-    "a": "queira",
+    "s": "Eu pagarei a conta, ___ você queira pagar.",
+    "a": "a menos que",
     "o": [
-     "queira",
-     "quer",
-     "quis",
-     "quiser"
+     "a menos que",
+     "em vez de",
+     "por causa de",
+     "a fim de"
     ],
     "en": "I will pay the bill unless you want to pay.",
-    "why": "A não ser que requires the present subjunctive queira."
+    "why": "A menos que takes the subjunctive queira."
    },
    {
     "s": "Ela saiu da reunião sem que o chefe ___.",
@@ -22791,7 +22791,7 @@
     "why": "Ao + infinitive expresses the moment an action happens."
    },
    {
-    "s": "Ela foi elogiada ___ ter chegado antes de todos.",
+    "s": "Ela foi elogiada ___ chegar sempre no horário.",
     "a": "por",
     "o": [
      "com",
@@ -22799,11 +22799,11 @@
      "sem",
      "até"
     ],
-    "en": "She was praised for having arrived before everyone.",
-    "why": "Por + infinitive gives the cause."
+    "en": "She was praised for always arriving on time.",
+    "why": "Por + infinitive gives the reason in a reduced clause."
    },
    {
-    "s": "Ele pediu perdão ___ ter esquecido o aniversário da amiga.",
+    "s": "Ele pediu perdão ___ esquecer o aniversário da amiga.",
     "a": "por",
     "o": [
      "em",
@@ -22811,11 +22811,11 @@
      "por",
      "com"
     ],
-    "en": "He apologized for forgetting his friend's birthday.",
-    "why": "Por + infinitive states the reason for the apology."
+    "en": "He apologised for forgetting his friend's birthday.",
+    "why": "Por + infinitive gives the reason in a reduced clause."
    },
    {
-    "s": "Agradeço ___ ter ajudado nossa família.",
+    "s": "Agradeço ___ ajudar a nossa família nos momentos difíceis.",
     "a": "por",
     "o": [
      "em",
@@ -22823,8 +22823,8 @@
      "de",
      "por"
     ],
-    "en": "I thank you for having helped our family.",
-    "why": "Agradecer por + infinitive names the reason for the thanks."
+    "en": "I thank you for helping our family in difficult times.",
+    "why": "Agradecer por + infinitive names what we are thankful for."
    },
    {
     "s": "Ela entrou na sala ___ bater à porta.",
@@ -25413,7 +25413,7 @@
     "why": "The verb ser agrees with the singular subject a emoção."
    },
    {
-    "s": "Raramente ___ a imprensa a um evento tão discreto.",
+    "s": "Raramente ___ o prefeito a eventos tão discretos.",
     "a": "comparecia",
     "o": [
      "comparecia",
@@ -25421,8 +25421,8 @@
      "comparecendo",
      "compareciam"
     ],
-    "en": "The press rarely attended such a discreet event.",
-    "why": "The verb agrees in the singular with a imprensa and comes before it."
+    "en": "The mayor rarely attended such low-key events.",
+    "why": "The singular verb agrees with o prefeito, placed after it for emphasis."
    },
    {
     "s": "Em nenhum momento ___ a equipe em desistir.",
@@ -25535,7 +25535,7 @@
     "why": "Precisar de keeps its preposition before the focus."
    },
    {
-    "s": "O que importa ___ o resultado final.",
+    "s": "O que importa ___ o resultado.",
     "a": "é",
     "o": [
      "são",
@@ -25543,8 +25543,8 @@
      "é",
      "sendo"
     ],
-    "en": "What matters is the final result.",
-    "why": "Ser links the clause to the singular focus."
+    "en": "What matters is the result.",
+    "why": "In a pseudo-cleft the verb ser links the focus to the o que clause."
    },
    {
     "s": "Os que mais perderam com a crise ___ os pequenos comerciantes.",
@@ -26059,16 +26059,16 @@
     "why": "The adverb muito has the superlative muitíssimo."
    },
    {
-    "s": "A viagem foi ___ e dormi o dia todo.",
-    "a": "cansativíssima",
+    "s": "Ele era um homem ___ e muito generoso.",
+    "a": "riquíssimo",
     "o": [
-     "cansativíssimo",
-     "cansativíssima",
-     "cansativíssimas",
-     "cansativíssimos"
+     "rico",
+     "riquíssimo",
+     "ricão",
+     "riqueza"
     ],
-    "en": "The trip was extremely tiring and I slept all day.",
-    "why": "Viagem is feminine singular, so cansativíssima."
+    "en": "He was an extremely rich and very generous man.",
+    "why": "The -íssimo form riquíssimo is the absolute superlative of rico."
    }
   ],
   "ironia-eufemismo": [
@@ -26695,16 +26695,16 @@
     "why": "The appositive a diretora agrees with feminine Maria."
    },
    {
-    "s": "Meu irmão, que ___ em Curitiba, visita a gente no Natal.",
-    "a": "mora",
+    "s": "Meu irmão, ___ mora em Curitiba, visita meus pais no Natal.",
+    "a": "que",
     "o": [
-     "morar",
-     "mora",
-     "morando",
-     "moram"
+     "quem",
+     "que",
+     "onde",
+     "cujo"
     ],
-    "en": "My brother, who lives in Curitiba, visits us at Christmas.",
-    "why": "The relative clause needs a verb agreeing with irmão: mora."
+    "en": "My brother, who lives in Curitiba, visits my parents at Christmas.",
+    "why": "A non-restrictive relative clause is set off by commas and uses que."
    },
    {
     "s": "Os alunos, ___ estavam cansados, saíram mais cedo.",
@@ -27171,16 +27171,16 @@
   ],
   "estilo-jornalistico": [
    {
-    "s": "De acordo ___ a polícia, o suspeito foi preso.",
-    "a": "com",
+    "s": "Segundo a polícia, o suspeito ___ preso ontem à noite.",
+    "a": "foi",
     "o": [
-     "com",
-     "de",
-     "em",
-     "por"
+     "foi",
+     "será",
+     "seja",
+     "fosse"
     ],
-    "en": "According to the police, the suspect was arrested.",
-    "why": "The fixed phrase is de acordo com."
+    "en": "According to the police, the suspect was arrested last night.",
+    "why": "The passive foi preso reports a completed past event."
    },
    {
     "s": "O ministro ___ deixado o cargo, segundo fontes do governo.",
@@ -27427,16 +27427,16 @@
     "why": "The subjunctive faça is repeated after ou."
    },
    {
-    "s": "Seja hoje ou ___ amanhã, vou falar com ele.",
-    "a": "seja",
+    "s": "___ ou não fale, ele já tomou a decisão.",
+    "a": "Fale",
     "o": [
-     "é",
-     "seja",
-     "for",
-     "fosse"
+     "Falar",
+     "Fale",
+     "Falou",
+     "Falava"
     ],
-    "en": "Whether today or tomorrow, I will talk to him.",
-    "why": "The pattern repeats the subjunctive seja."
+    "en": "Whether he speaks or not, he has already made the decision.",
+    "why": "The subjunctive is repeated: fale ou não fale."
    },
    {
     "s": "Gostem ou ___, os alunos terão de fazer a prova.",
