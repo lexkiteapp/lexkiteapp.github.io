@@ -3871,7 +3871,28 @@
    "example": "엄마가 아이에게 밥을 먹여요.",
    "example_en": "Mom feeds the child.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 이 · 히 · 리 · 기 · 우 + 다 · 먹다 → 먹이다 · 입다 → 입히다 · 울다 → 울리다 · 웃다 → 웃기다 · 자다 → 재우다",
+   "mistakes": [
+    {
+     "wrong": "엄마가 아이에게 밥을 먹어요.",
+     "right": "엄마가 아이에게 밥을 먹여요."
+    },
+    {
+     "wrong": "아빠가 아기를 자워요.",
+     "right": "아빠가 아기를 재워요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "엄마가 아이에게 밥을 먹여요.",
+     "en": "Mom feeds the child."
+    },
+    {
+     "s": "친구가 저를 웃겼어요.",
+     "en": "My friend made me laugh."
+    }
+   ]
   },
   {
    "id": "irregular-s",
@@ -3882,7 +3903,28 @@
    "example": "감기가 나았어요.",
    "example_en": "My cold got better.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "낫다 → 나아요 · 짓다 → 지어요 · 붓다 → 부어요 · 잇다 → 이어요 · 젓다 → 저어요 · 웃다 · 씻다 · 벗다 (규칙)",
+   "mistakes": [
+    {
+     "wrong": "감기가 낫었어요.",
+     "right": "감기가 나았어요."
+    },
+    {
+     "wrong": "집을 짓았어요.",
+     "right": "집을 지었어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "감기가 나았어요.",
+     "en": "My cold got better."
+    },
+    {
+     "s": "할아버지가 집을 지었어요.",
+     "en": "Grandfather built a house."
+    }
+   ]
   },
   {
    "id": "irregular-h",
@@ -3893,7 +3935,28 @@
    "example": "네, 그래요.",
    "example_en": "Yes, it is so.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "그렇다 → 그래요 · 파랗다 → 파래요 · 까맣다 → 까매요 · 빨갛다 → 빨개요 · 하얗다 → 하얘요 · 어떻다 → 어때요",
+   "mistakes": [
+    {
+     "wrong": "하늘이 파라요.",
+     "right": "하늘이 파래요."
+    },
+    {
+     "wrong": "색이 어떻아요?",
+     "right": "색이 어때요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "네, 그래요.",
+     "en": "Yes, it is so."
+    },
+    {
+     "s": "하늘이 파래요.",
+     "en": "The sky is blue."
+    }
+   ]
   },
   {
    "id": "irregular-l",
@@ -3904,7 +3967,28 @@
    "example": "어디에 사세요?",
    "example_en": "Where do you live?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "ㄹ어간 + ㄴ · ㅂ · ㅅ · 오 → ㄹ 탈락 · 살다 → 사세요 · 삽니다 · 사는 · 만들다 → 만드세요 · 만드는",
+   "mistakes": [
+    {
+     "wrong": "어디에 살세요?",
+     "right": "어디에 사세요?"
+    },
+    {
+     "wrong": "저는 빵을 만들는 사람이에요.",
+     "right": "저는 빵을 만드는 사람이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어디에 사세요?",
+     "en": "Where do you live?"
+    },
+    {
+     "s": "저는 빵을 만드는 사람이에요.",
+     "en": "I am someone who makes bread."
+    }
+   ]
   },
   {
    "id": "tend-to-eun-pyeonida",
@@ -3915,7 +3999,28 @@
    "example": "저는 말이 많은 편이에요.",
    "example_en": "I tend to talk a lot.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "A + (으)ㄴ 편이에요 · V + 는 편이에요 · 잘 · 자주 + V + 는 편이에요",
+   "mistakes": [
+    {
+     "wrong": "저는 말이 많는 편이에요.",
+     "right": "저는 말이 많은 편이에요."
+    },
+    {
+     "wrong": "저는 매운 음식을 잘 먹은 편이에요.",
+     "right": "저는 매운 음식을 잘 먹는 편이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 말이 많은 편이에요.",
+     "en": "I tend to talk a lot."
+    },
+    {
+     "s": "저는 일찍 일어나는 편이에요.",
+     "en": "I tend to get up early."
+    }
+   ]
   },
   {
    "id": "in-the-middle-neun-jung",
@@ -3926,7 +4031,28 @@
    "example": "지금 밥을 먹는 중이에요.",
    "example_en": "I'm in the middle of eating.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 는 중이에요 · N + 중이에요 · 는 중이었어요 (과거)",
+   "mistakes": [
+    {
+     "wrong": "지금 밥을 먹은 중이에요.",
+     "right": "지금 밥을 먹는 중이에요."
+    },
+    {
+     "wrong": "지금 회의하는 중이다요.",
+     "right": "지금 회의하는 중이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "지금 밥을 먹는 중이에요.",
+     "en": "I'm in the middle of eating."
+    },
+    {
+     "s": "집에 가는 중이에요.",
+     "en": "I'm on my way home."
+    }
+   ]
   },
   {
    "id": "sequence-aseo",
@@ -3937,7 +4063,28 @@
    "example": "집에 가서 쉬었어요.",
    "example_en": "I went home and rested.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 아서 / 어서 (순차) · 가서 · 와서 · 만나서 · 시제 없음 · 같은 주어",
+   "mistakes": [
+    {
+     "wrong": "집에 갔어서 쉬었어요.",
+     "right": "집에 가서 쉬었어요."
+    },
+    {
+     "wrong": "손을 씻어서 잤어요.",
+     "right": "손을 씻고 잤어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "집에 가서 쉬었어요.",
+     "en": "I went home and rested."
+    },
+    {
+     "s": "사과를 씻어서 먹어요.",
+     "en": "I wash the apple and eat it."
+    }
+   ]
   },
   {
    "id": "if-you-intend-eulyeomyeon",
@@ -3948,7 +4095,28 @@
    "example": "한국에 가려면 비자가 필요해요.",
    "example_en": "If you want to go to Korea, you need a visa.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×·ㄹ) + 려면 · 어간(받침○) + 으려면 + ...아야 해요 · 필요해요",
+   "mistakes": [
+    {
+     "wrong": "한국에 가으려면 비자가 필요해요.",
+     "right": "한국에 가려면 비자가 필요해요."
+    },
+    {
+     "wrong": "좋은 자리에 앉려면 일찍 가는 게 좋아요.",
+     "right": "좋은 자리에 앉으려면 일찍 가는 게 좋아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "한국에 가려면 비자가 필요해요.",
+     "en": "If you want to go to Korea, you need a visa."
+    },
+    {
+     "s": "표를 사려면 줄을 서야 해요.",
+     "en": "If you want a ticket, you have to queue."
+    }
+   ]
   },
   {
    "id": "worth-eulmanhada",
@@ -3959,7 +4127,28 @@
    "example": "이 영화는 볼 만해요.",
    "example_en": "This movie is worth watching.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ 만하다 · 어간(받침○) + 을 만하다 · 볼 만해요 · 먹을 만해요 · 만한 + N",
+   "mistakes": [
+    {
+     "wrong": "이 영화는 볼 만하다요.",
+     "right": "이 영화는 볼 만해요."
+    },
+    {
+     "wrong": "이 영화는 볼 만에요.",
+     "right": "이 영화는 볼 만해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 영화는 볼 만해요.",
+     "en": "This movie is worth watching."
+    },
+    {
+     "s": "부산은 가 볼 만해요.",
+     "en": "Busan is worth a visit."
+    }
+   ]
   },
   {
    "id": "leave-as-is-eo-nota",
@@ -3970,7 +4159,28 @@
    "example": "창문을 열어 놓았어요.",
    "example_en": "I left the window open.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(타동사) + 아 / 어 + 놓다 · 놓았어요 · 놓으세요 · 두다 · cf. 열려 있다",
+   "mistakes": [
+    {
+     "wrong": "창문을 열고 놓았어요.",
+     "right": "창문을 열어 놓았어요."
+    },
+    {
+     "wrong": "전화번호를 적아 놓으세요.",
+     "right": "전화번호를 적어 놓으세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "창문을 열어 놓았어요.",
+     "en": "I left the window open."
+    },
+    {
+     "s": "저녁을 만들어 놓았어요.",
+     "en": "I've made dinner ahead."
+    }
+   ]
   },
   {
    "id": "because-neun-baram-e",
