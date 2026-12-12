@@ -7,8 +7,8 @@ let n = 0; const ok = (c, m) => { n++; if (!c) { console.error('✗', m); proces
 const tick = (ms = 20) => new Promise(r => setTimeout(r, ms));
 
 // ---- 1) Nội dung ----
-const PACK = { 'city-s01': 'city', 'city-s02': 'city-s02', 'city-s04': 'city-s04' }, KEYS = { city_s02: undefined, city_s04: '1' }; // seri → tệp gói; công tắc riêng → mặc định ('1' đã mở cho mọi người, undefined chưa mở)
-const WAIT = { 'city-s02': [2, 4, 6] }; // tập còn chờ ảnh đúng – seri đó PHẢI tắt; đủ 12 tập mới được xoá khỏi đây
+const PACK = { 'city-s01': 'city', 'city-s02': 'city-s02', 'city-s04': 'city-s04', 'city-s06': 'city-s06' }, KEYS = { city_s02: undefined, city_s04: '1', city_s06: undefined }; // seri → tệp gói; công tắc riêng → mặc định ('1' đã mở cho mọi người, undefined chưa mở)
+const WAIT = { 'city-s02': [2, 4, 6], 'city-s06': [1, 4, 10, 11] }; // tập còn chờ ảnh đúng – seri đó PHẢI tắt; đủ 12 tập mới được xoá khỏi đây
 const all = fs.readdirSync(new URL('../../content/stories/', import.meta.url)).filter(f => /^city-/.test(f)).map(f => JSON.parse(rd('content/stories/' + f)));
 ok([...new Set(all.map(x => x.series))].sort().join() === Object.keys(PACK).join() && all.every(x => x.id.startsWith(x.series + '-e')), 'mỗi seri có gói riêng đã khai');
 const c = {}; c.self = c; vm.createContext(c); vm.runInContext(rd('web/cpack/stories/lib.js'), c);
@@ -117,6 +117,7 @@ for (const [cfg, ls, on] of [[{ city: '1', city_s04: '1', city_kill: '1' }, { 'l
   const A = await app({ hash: '#/stories', cfg: { city: '1', city_s04: '1' } }); await A.go(); ok(/24/.test(A.$('.cm-entry').textContent), 'lối vào đếm đủ tập hai seri');
   await A.go('#/stories/city'); ok(A.$$('.cm-ses [role=radio]').length === 2 && A.$('.cm-ses [aria-checked="true"]').textContent === 'The Last Envelope' && A.log.need.join() === 'city,city1', 'hai seri: nút chọn, mở S01 trước, chưa tải S04');
   { const B = await app({ hash: '#/stories/city-s02-e01/0/0', cfg: { city: '1', city_s02: '1' } }); await B.go(); ok(B.$('#cmStage img').src.includes('/city/s02/e01/c1-p01-') && B.log.need.join() === 'city,city2', 'S02: công tắc riêng, chỉ tải gói S02'); const D = await app({ hash: '#/stories/city-s02-e01/0/0', cfg: { city: '1', city_s04: '1' } }); await D.go(); ok(!D.$('#cmStage'), 'bật S04 không mở S02'); }
+  { const B = await app({ hash: '#/stories/city-s06-e02/0/0', cfg: { city: '1', city_s06: '1' } }); await B.go(); ok(B.$('#cmStage img').src.includes('/city/s06/e02/c1-p01-') && B.log.need.join() === 'city,city6', 'S06: công tắc riêng, chỉ tải gói S06'); const D = await app({ hash: '#/stories/city-s06-e02/0/0', cfg: { city: '1', city_s04: '1' } }); await D.go(); ok(!D.$('#cmStage'), 'chưa bật S06 thì link sâu không mở'); }
   A.$('.cm-ses [data-s="s04"]').click(); ok(A.w.location.hash === '#/stories/city/s04', 'bấm chọn seri → đổi địa chỉ'); await A.go();
   ok(A.log.need.includes('city4') && A.$$('.cm-ep').length === 12 && A.$('.st-ttl .muted').textContent === 'The Midnight Café' && A.$('.cm-ep').getAttribute('href').startsWith('#/stories/city-s04-e01/') && A.$('.cm-ep img').src.includes('/city/s04/e01/cover-'), 'danh sách S04: đúng 12 tập, bìa đúng thư mục');
   await A.go('#/stories/city-s04-e12/3/11'); ok(A.$('.cm-fig p').textContent === c.STORIES_CITY.find(x => x.id === 'city-s04-e12').chapters[3].sentences[11].text && A.$('#cmStage img').src.includes('/city/s04/e12/c4-p12-'), 'đọc S04: khung cuối đúng chữ, đúng ảnh');

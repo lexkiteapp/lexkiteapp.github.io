@@ -1,0 +1,557 @@
+{
+ "id": "city-s06-e05",
+ "kind": "comic",
+ "series": "city-s06",
+ "no": 5,
+ "level": "A2",
+ "title": "The Rainy Walk",
+ "summary": "Caught in the rain, the friends follow a scrap of wet teal fabric until a witness remembers Buddy.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S06 - The Neighbour’s Dog"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 6 cover art",
+  "img": "cover-4b921ad0",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "James": "carlos",
+  "Emma": "ama",
+  "Leo": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "Under the Bench",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "This fabric is wet, but the bench offers shelter.",
+     "img": "c1-p01-08448990",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Could this fabric come from Buddy's collar?",
+     "img": "c1-p02-63f2cd7e",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I notice a straight edge on the fabric.",
+     "img": "c1-p03-96bd7025",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "His collar has a brass tag, remember?",
+     "img": "c1-p04-caa892ed",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The collar looks wider than this strip.",
+     "img": "c1-p05-55600266",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let's keep it dry inside my bag.",
+     "img": "c1-p06-8de9f566",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "My shoes are wet enough to swim.",
+     "img": "c1-p07-2e922598",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We can dry them when we get home.",
+     "img": "c1-p08-23e3911d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Did you notice that muddy footprint?",
+     "img": "c1-p09-e0204fe4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The muddy path leads towards the gate.",
+     "img": "c1-p10-29345d11",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We should follow the path from here.",
+     "img": "c1-p11-4f208b4b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, another footprint is beside the shelter!",
+     "img": "c1-p12-925040f4",
+     "h": 720
+    }
+   ],
+   "words": [
+    "shelter",
+    "fabric",
+    "wet",
+    "notice",
+    "dry",
+    "path",
+    "follow",
+    "bench",
+    "tag",
+    "strip",
+    "beside"
+   ],
+   "quiz": [
+    {
+     "q": "What is under the bench?",
+     "options": [
+      "Teal fabric",
+      "A phone",
+      "A bowl"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Teal fabric\"."
+    },
+    {
+     "q": "What is wet?",
+     "options": [
+      "The bag",
+      "James’s shoes",
+      "The phone"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"James’s shoes\"."
+    },
+    {
+     "q": "What is beside the shelter?",
+     "options": [
+      "A ball",
+      "A tag",
+      "A footprint"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Wait, another footprint is beside the shelter!\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is beside the shelter post?"
+   },
+   "say": {
+    "q": "Ask if the fabric is from the collar.",
+    "a": [
+     "Could this fabric come from Buddy’s collar?",
+     "Is this from his collar?"
+    ]
+   }
+  },
+  {
+   "title": "Along the Wall",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The path is muddy near the wall.",
+     "img": "c2-p01-d1c71965",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Follow me, but watch your feet.",
+     "img": "c2-p02-60353b3e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I recognize that blue bell from Nora's picture.",
+     "img": "c2-p03-3016bfc6",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Did you notice the footprint near the gate?",
+     "img": "c2-p04-7d7afa09",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "It is too small for Buddy.",
+     "img": "c2-p05-d151427a",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Perhaps we should follow the larger prints.",
+     "img": "c2-p06-dd4a53b2",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "My bag is still dry, luckily.",
+     "img": "c2-p07-77d59de0",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The umbrella is doing all the work.",
+     "img": "c2-p08-a6273f72",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "This wet leaf looks like a paw!",
+     "img": "c2-p09-608b3ef9",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Even the trees are helping us search.",
+     "img": "c2-p10-82862165",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Someone is standing near the shelter.",
+     "img": "c2-p11-b8f4150a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Maybe we have found a witness.",
+     "img": "c2-p12-f42dcb62",
+     "h": 810
+    }
+   ],
+   "words": [
+    "path",
+    "follow",
+    "recognize",
+    "notice",
+    "dry",
+    "wet",
+    "shelter",
+    "witness"
+   ],
+   "quiz": [
+    {
+     "q": "What color is the bell?",
+     "options": [
+      "Red",
+      "Blue",
+      "Green"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"I recognize that blue bell from Nora's picture.\""
+    },
+    {
+     "q": "What looks like a paw?",
+     "options": [
+      "A stone",
+      "A shoe",
+      "A leaf"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"This wet leaf looks like a paw!\""
+    },
+    {
+     "q": "Who is near the shelter?",
+     "options": [
+      "Leo",
+      "Nora",
+      "Victor"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Leo\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Who is standing near the shelter?"
+   },
+   "say": {
+    "q": "Ask about a footprint.",
+    "a": [
+     "Did you notice the footprint?",
+     "Can you see the footprint?"
+    ]
+   }
+  },
+  {
+   "title": "A Familiar Face",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "I came here to escape the rain.",
+     "img": "c3-p01-6d269cbf",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Did you notice a golden dog today?",
+     "img": "c3-p02-3311b8a8",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "I recognize that dog from Nora's walks.",
+     "img": "c3-p03-9bff056e",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Were you a witness when he passed here?",
+     "img": "c3-p04-29d2aa40",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, he stopped beside the blue bell.",
+     "img": "c3-p05-5850e908",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Did he still have his collar?",
+     "img": "c3-p06-128a32c9",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "I couldn't see it through the rain.",
+     "img": "c3-p07-6d4af6e3",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Did he follow anyone along the path?",
+     "img": "c3-p08-1cb1e28c",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "He walked alone towards the community center.",
+     "img": "c3-p09-1372c2b6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can you recognize this fabric?",
+     "img": "c3-p10-53e0caa5",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "That looks like part of a garden flag.",
+     "img": "c3-p11-3bc5aa4c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "So our first clue was a tiny flag!",
+     "img": "c3-p12-63e47187",
+     "h": 720
+    }
+   ],
+   "words": [
+    "notice",
+    "recognize",
+    "witness",
+    "path",
+    "follow",
+    "fabric",
+    "golden",
+    "beside"
+   ],
+   "quiz": [
+    {
+     "q": "Where did Buddy stop?",
+     "options": [
+      "At home",
+      "At a shop",
+      "Beside the blue bell"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"Yes, he stopped beside the blue bell.\""
+    },
+    {
+     "q": "Where did Buddy go?",
+     "options": [
+      "Community center",
+      "Airport",
+      "Cafe"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"He walked alone towards the community center.\""
+    },
+    {
+     "q": "What is the fabric from?",
+     "options": [
+      "A collar",
+      "A garden flag",
+      "A coat"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"That looks like part of a garden flag.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is torn on the shelter post?"
+   },
+   "say": {
+    "q": "Ask if someone saw a dog.",
+    "a": [
+     "Did you notice a golden dog today?",
+     "Did you see a golden dog?"
+    ]
+   }
+  },
+  {
+   "title": "The Next Stop",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "At least our witness saw Buddy nearby.",
+     "img": "c4-p01-68322052",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "He seemed calm, just a little wet.",
+     "img": "c4-p02-50bbc99a",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Could you show us the way there?",
+     "img": "c4-p03-ef877f7c",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Take the dry pavement beside the wall.",
+     "img": "c4-p04-83969eeb",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We can avoid the muddy grass now.",
+     "img": "c4-p05-25a068f0",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "That footprint can stay in the mud.",
+     "img": "c4-p06-40e111eb",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "I saw him from this shelter earlier.",
+     "img": "c4-p07-46db3e0c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you for helping us find him.",
+     "img": "c4-p08-617b88a1",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The community center is just ahead.",
+     "img": "c4-p09-3913b2b0",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look, something is shining by the entrance.",
+     "img": "c4-p10-dda408c2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "It looks like a little brass bone.",
+     "img": "c4-p11-1b0d9683",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Could that be Buddy's missing tag?",
+     "img": "c4-p12-70551c7b",
+     "h": 810
+    }
+   ],
+   "words": [
+    "witness",
+    "wet",
+    "dry",
+    "shelter",
+    "nearby",
+    "beside",
+    "tag"
+   ],
+   "quiz": [
+    {
+     "q": "How did Buddy seem?",
+     "options": [
+      "Angry",
+      "Calm",
+      "Asleep"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Calm\"."
+    },
+    {
+     "q": "Which way does Leo suggest?",
+     "options": [
+      "Through grass",
+      "Across mud",
+      "Along pavement"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Along pavement\"."
+    },
+    {
+     "q": "What shines near the entrance?",
+     "options": [
+      "A brass bone-shaped tag",
+      "A coin",
+      "A key"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A brass bone-shaped tag\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What shape is the object beside the planter?"
+   },
+   "say": {
+    "q": "Ask for directions.",
+    "a": [
+     "Could you show us the way there?",
+     "Can you show us the way?"
+    ]
+   }
+  }
+ ]
+}
