@@ -7,14 +7,13 @@ let n = 0; const ok = (c, m) => { n++; if (!c) { console.error('✗', m); proces
 const tick = (ms = 20) => new Promise(r => setTimeout(r, ms));
 
 // ---- 1) Nội dung ----
-const PACK = { 'city-s01': 'city', 'city-s02': 'city-s02', 'city-s04': 'city-s04', 'city-s06': 'city-s06' }, KEYS = { city_s02: undefined, city_s04: '1', city_s06: '1' }; // seri → tệp gói; công tắc riêng → mặc định ('1' đã mở cho mọi người, undefined chưa mở)
-const LIVE_PARTIAL = ['city-s06']; // coordinator duyệt 12/12/2026: bật khi mới 8/12 tập (tập chờ ảnh vẫn khai ở WAIT, ẩn khỏi lưới); seri khác chưa đủ 12 tập vẫn PHẢI tắt
+const PACK = { 'city-s01': 'city', 'city-s02': 'city-s02', 'city-s04': 'city-s04', 'city-s06': 'city-s06' }, KEYS = { city_s02: undefined, city_s04: '1', city_s06: undefined }; // seri → tệp gói; công tắc riêng → mặc định ('1' đã mở cho mọi người, undefined chưa mở)
 const WAIT = { 'city-s02': [2, 4, 6], 'city-s06': [1, 4, 10, 11] }; // tập còn chờ ảnh đúng – seri đó PHẢI tắt; đủ 12 tập mới được xoá khỏi đây
 const all = fs.readdirSync(new URL('../../content/stories/', import.meta.url)).filter(f => /^city-/.test(f)).map(f => JSON.parse(rd('content/stories/' + f)));
 ok([...new Set(all.map(x => x.series))].sort().join() === Object.keys(PACK).join() && all.every(x => x.id.startsWith(x.series + '-e')), 'mỗi seri có gói riêng đã khai');
 const c = {}; c.self = c; vm.createContext(c); vm.runInContext(rd('web/cpack/stories/lib.js'), c);
 for (const [se, f] of Object.entries(PACK)) {
-const src = all.filter(x => x.series === se); const nos = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter(i => !(WAIT[se] || []).includes(i)); ok(src.length === nos.length, `${se}: đủ ${nos.length} tập`); ok(!WAIT[se] || LIVE_PARTIAL.includes(se) || ('city_' + se.slice(5) in KEYS && !DEFAULTS['city_' + se.slice(5)]), se + ': chưa đủ 12 tập → không được bật');
+const src = all.filter(x => x.series === se); const nos = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter(i => !(WAIT[se] || []).includes(i)); ok(src.length === nos.length, `${se}: đủ ${nos.length} tập`); ok(!WAIT[se] || ('city_' + se.slice(5) in KEYS && !DEFAULTS['city_' + se.slice(5)]), se + ': chưa đủ 12 tập → không được bật');
 const before = (c.STORIES_CITY || []).length; vm.runInContext(rd(`web/cpack/stories/${f}.js`), c); const CITY = c.STORIES_CITY.slice(before); ok(before === all.filter(x => x.series < se).length, 'nạp gói seri sau không đè seri trước');
 ok(CITY.map(x => x.no).join() === nos.join() && !c.STORIES_LIB.some(x => x.kind === 'comic'), se + ': gói đúng thứ tự tập, lib.js (Truyện & podcast) không mang truyện tranh');
 ok(src.map(x => x.level).join() === nos.map(i => ['A1', 'A2', 'B1'][Math.floor((i - 1) / 4)]).join(), 'cấp tăng dần A1 → B1');

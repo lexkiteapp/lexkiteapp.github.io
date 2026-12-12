@@ -7,7 +7,7 @@
 | S01 | The Last Envelope | **bật 100%** (owner duyệt 11/12/2026); tắt: `city='0'` hoặc `city_kill='1'` |
 | S02 | First Week at Work | 9/12 tập – tập 2, 4, 6 chờ ảnh đúng (`WAIT` trong `stories-city.mjs`), chưa được bật; công tắc riêng `city_s02`, mặc định TẮT |
 | S04 | The Midnight Café | **bật 100%** (coordinator duyệt ảnh chụp 11/12/2026); tắt riêng: `city_s04='0'` |
-| S06 | The Neighbour’s Dog | 8/12 tập (2, 3, 5, 6, 7, 8, 9, 12) – tập 1, 4, 10, 11 chờ ảnh còn thiếu (`WAIT` trong `stories-city.mjs`), **bật 100%** (coordinator duyệt 12/12/2026, lưới chỉ hiện tập đã có); tắt riêng: `city_s06='0'` |
+| S06 | The Neighbour’s Dog | 8/12 tập (2, 3, 5, 6, 7, 8, 9, 12) – tập 1, 4, 10, 11 chờ ảnh còn thiếu (`WAIT` trong `stories-city.mjs`), chưa được bật; công tắc riêng `city_s06`, mặc định TẮT |
 
 Mỗi seri 12 tập A1→B1, mỗi tập 4 chương × 12 khung + 1 bìa. Thêm seri: nội dung `city-sNN-*` → một dòng trong `CITY` (`stories/ui.js`, có `key` tới khi owner duyệt) → một gói trong `bundles.js` → khoá trong `config.js` + `admin.js` → một dòng `PACK` ở test.
 
@@ -37,7 +37,7 @@ Mỗi seri 12 tập A1→B1, mỗi tập 4 chương × 12 khung + 1 bìa. Thêm 
 | `city_kill` | `1` tắt khẩn mọi seri, thắng mọi cờ và cả ghim máy |
 | `city_s02` | `1` mở seri 02; trống hoặc `0` = ẩn (mặc định). Thử một máy: `?city_s02=1` |
 | `city_s04` | trống hoặc `1` = mở seri 04 (mặc định); `0` = ẩn (không nút chọn, link sâu không mở). Thử một máy: `?city_s04=0` |
-| `city_s06` | trống hoặc `1` = mở seri 06 (mặc định); `0` = ẩn. Thử một máy: `?city_s06=0` |
+| `city_s06` | `1` mở seri 06; trống hoặc `0` = ẩn (mặc định). Thử một máy: `?city_s06=1` |
 
 Thử trên một máy: `?city=1` (bỏ ghim: `?city=0`).
 
