@@ -403,11 +403,4 @@ x He was [badly] injured.
 @man fully
 + fully | đầy đủ, hoàn toàn | completely | The hotel is [fully|fullly] booked.
 # Tận cùng *-ll* chỉ thêm *-y*: full → fully. | *-ll* + *y*: fully.
-@man depend
-k depend
-+ heavily depend on | phụ thuộc chủ yếu | primary reliance | Modern cities [heavily|heavy] depend on reliable clean water grids.
-+ entirely depend | phụ thuộc hoàn toàn | 100% exclusive | Success will [entirely|entire] depend on your effort.
-+ largely depend on | phụ thuộc phần lớn | substantial factor | Prices [largely|large] depend on supply.
-+ critically depend on | phụ thuộc mang tính sống còn | essential condition | Farmers [critically|critical] depend on seasonal rain.
-# Trạng từ mức độ đứng giữa *depend* và *on*: *heavily / largely / entirely / critically depend on*. | Degree adverbs sit before *depend*: heavily / largely / entirely / critically depend on.
 `; })(typeof self !== 'undefined' ? self : this);

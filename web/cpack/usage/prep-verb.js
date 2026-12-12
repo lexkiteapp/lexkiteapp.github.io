@@ -7,7 +7,6 @@ x You can depend [on] me.
 ! It's depend on you. => It depends on you. | *depend* là động từ, không đứng sau *is*. | *depend* is a verb – do not put *is* before it.
 # Câu trả lời an toàn khi phân vân trong IELTS Speaking: *It depends on…* + giải thích. | A safe IELTS Speaking answer: *It depends on…* + explanation.
 = depend heavily on, depend largely on, depend entirely on
-~ academic | Bài viết IELTS Task 2 / TOEFL: thay *depend on* lặp lại bằng *is contingent upon, is determined by, hinges upon*. | In IELTS Writing Task 2 and TOEFL academic essays, elevate repetitive instances of *depend on* with formal synonyms: is contingent upon, is determined by, hinges upon.
 > dependent-prepositions
 & dependent, dependence
 @v rely
