@@ -1,6 +1,6 @@
 // Test luyện ngữ pháp + phát âm pt-BR (portuguese-course.md W2/W3/W7; CÙNG js/espr.js bảng TLC.pt và cpack/es-app/pron-ui.js bảng TLX.pt, gói thật web/packs/tl/pt):
 // (a) bảng App.ptGx/ptPx 15 ngôn ngữ trỏ web/packs (ngoài cpack), bundle ptpr/ptpx, route pt/ptp; (b) jsdom: phiên ngữ pháp A1 + B2 (cấp riêng của pt) trên khung Stitch;
-// (c) phát âm: danh sách 8 chủ đề → cặp tối thiểu (pt-BR, phương án lang=pt) → chính tả thiếu dấu vẫn đúng kèm nhắc; khoá lk.pt.* không đụng es/fr.
+// (c) phát âm: danh sách 12 chủ đề → cặp tối thiểu (pt-BR, phương án lang=pt) → chính tả thiếu dấu vẫn đúng kèm nhắc; khoá lk.pt.* không đụng es/fr.
 import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module'; import jsdom from 'jsdom';
 const require = createRequire(import.meta.url), WEB = 'web', L15 = ['en', 'vi', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'];
 let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.error('✗', m); } else console.log('✓', m); };
@@ -63,7 +63,7 @@ ok(loaded.every(s => s.startsWith('packs/tl/pt/')), 'chỉ tải gói web/packs/
 // (c) phát âm
 await App.espron(undefined, undefined, 'pt'); await tick(60);
 const PX = w.PTX.px, withPairs = PX.filter(p => p.p.length).length;
-ok($$('section.card').length === PX.length && PX.length === 8 && $$('[data-px]')[0].lang === 'pt' && $$('a.btn[href*="/practice/ptp?"][href*="m=pp"]').length === withPairs, `danh sách: 8 chủ đề, từ mẫu lang=pt, ${withPairs} chủ đề có cặp tối thiểu, liên kết #/practice/ptp`);
+ok($$('section.card').length === PX.length && PX.length === 12 && $$('[data-px]')[0].lang === 'pt' && $$('a.btn[href*="/practice/ptp?"][href*="m=pp"]').length === withPairs, `danh sách: 12 chủ đề, từ mẫu lang=pt, ${withPairs} chủ đề có cặp tối thiểu, liên kết #/practice/ptp`);
 accents.length = 0; $('[data-px]').click(); ok(accents[0] === 'pt-BR', 'bấm từ mẫu → giọng pt-BR');
 const tp = PX.find(p => p.p.length).i;
 await App.espron(tp, 'pp', 'pt'); await tick(60); spoken.length = 0;
