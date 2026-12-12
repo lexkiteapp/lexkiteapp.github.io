@@ -91,6 +91,6 @@ ok($('.tp-today a.tp-go[href="#/practice/ptd?d=1"]') && w.PTX.dy.g.length === 23
 await App.ptday('5'); await tick(80);
 const d5 = w.PTX.dyp(4, w.PTX.dy);
 ok($('#ds-g') && $(`a[href^="#/practice/pt?lv=A1&p=${d5[2]}"]`) && $('a[href^="#/practice/ptp?tp="]') && $(`a[href="#/call/${d5[6]}"]`), 'ngày 5: ngữ pháp + phát âm + cuộc gọi ' + d5[6]);
-ok(w.CALLS.filter(c => c.tl === 'pt').length === 29 && w.CallEngine.TLX.pt && w.CallX.UNSAFE_X.pt.test('que merda') && w.CallX.SAFE_SAY.pt, 'gói cl.js: 29 cuộc gọi tl:pt + bảng engine/an toàn pt');
+ok(w.CALLS.filter(c => c.tl === 'pt').length === 48 && w.CallEngine.TLX.pt && w.CallX.UNSAFE_X.pt.test('que merda') && w.CallX.SAFE_SAY.pt, 'gói cl.js: 48 cuộc gọi tl:pt + bảng engine/an toàn pt');
 ok(!errors.length, 'lộ trình pt không lỗi: ' + errors.join(' | '));
 w.close(); process.exit(fails ? 1 : 0);
