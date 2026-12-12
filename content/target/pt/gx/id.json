@@ -1,683 +1,683 @@
 {
  "ser-identity": {
   "t": "Ser: identitas dan profesi",
-  "x": "\"ser\" berarti 'adalah' atau 'menjadi' untuk identitas, profesi, kebangsaan, dan sifat tetap: \"eu sou\", \"você é\", \"nós somos\", \"eles são\". Sebelum profesi tidak ada artikel: \"Ela é médica\", bukan \"uma médica\". Jangan pakai \"estar\" di sini. Contoh: \"Eu sou estudante.\", \"Ela é médica.\""
+  "x": "\"ser\" berarti 'adalah' untuk identitas, profesi, kebangsaan, dan sifat tetap: \"eu sou\", \"você é\", \"nós somos\", \"eles são\". Sebelum profesi tidak ada artikel: \"Ela é médica\", bukan \"uma médica\". Jangan pakai \"estar\" di sini; \"estar\" untuk keadaan dan lokasi. Kesalahan umum: memakai \"estar\" untuk profesi, seperti \"Ela está médica\"; katakan \"Ela é médica\". Tips: \"ser\" juga untuk waktu dan asal. Contoh: \"Eu sou estudante.\", \"Ela é médica.\", \"Nós somos de Hanói.\""
  },
  "ser-origin": {
   "t": "Ser + de: asal",
-  "x": "Pakai \"ser\" + \"de\" untuk menyebut asal seseorang: \"Eu sou do Brasil\", \"Ela é de Lisboa\". \"de\" menyatu dengan artikel negara: \"do Brasil\", \"da Argentina\", \"dos Estados Unidos\". Kota biasanya tanpa artikel. Bertanya dengan \"De onde você é?\". Contoh: \"Eu sou do Brasil.\", \"Eles são da Argentina.\""
+  "x": "Pakai \"ser\" + \"de\" untuk mengatakan asal seseorang: \"Eu sou do Brasil\", \"Ela é de Lisboa\". \"de\" menyatu dengan artikel nama negara: \"do Brasil\", \"da Argentina\", \"dos Estados Unidos\". Kota biasanya tanpa artikel. Bertanya dengan \"De onde você é?\". Kesalahan umum: memakai \"estar\" untuk asal, seperti \"Eu estou do Brasil\"; katakan \"Eu sou do Brasil\", karena asal adalah fakta yang menetap. Tips: kebangsaan juga memakai \"ser\": \"Ela é brasileira\". Contoh: \"Eu sou do Brasil.\", \"Eles são da Argentina.\", \"Você é de São Paulo?\""
  },
  "estar-location": {
   "t": "Estar: lokasi",
-  "x": "\"estar\" menyatakan di mana sesuatu atau seseorang berada saat ini: \"eu estou\", \"você está\", \"nós estamos\", \"eles estão\". Pakai untuk lokasi meskipun sifatnya tetap. Ia bergabung dengan \"em\": \"na mesa\", \"em casa\". Pertanyaan: \"Onde você está?\". Contoh: \"O livro está na mesa.\", \"Meus pais estão em casa.\""
+  "x": "\"estar\" menyatakan di mana sesuatu atau seseorang berada saat ini: \"eu estou\", \"você está\", \"nós estamos\", \"eles estão\". Dipakai untuk lokasi, meski lokasinya tetap. Berpadu dengan \"em\": \"na mesa\", \"em casa\". Pertanyaan: \"Onde você está?\". Kesalahan umum: memakai \"ser\" untuk tempat sebuah benda, seperti \"O livro é na mesa\"; katakan \"O livro está na mesa\". Tips: acara adalah pengecualian dan memakai \"ser\": \"A festa é em casa\". Contoh: \"O livro está na mesa.\", \"Meus pais estão em casa.\", \"Onde você está agora?\""
  },
  "estar-state": {
   "t": "Estar: keadaan dan perasaan",
-  "x": "\"estar\" menggambarkan keadaan dan perasaan sementara: \"Eu estou cansado\", \"Ela está feliz\". Bandingkan dengan \"ser\" untuk sifat yang tetap. Lapar, haus, dingin, dan takut memakai \"estar com\": \"Nós estamos com fome\". Adjektiva menyesuaikan subjek. Contoh: \"Eu estou cansado hoje.\", \"Nós estamos com fome.\""
+  "x": "\"estar\" menggambarkan keadaan sementara dan perasaan: \"Eu estou cansado\", \"Ela está feliz\". Bandingkan \"ser\" untuk sifat tetap: \"Ela é alta\". Lapar, haus, dingin, dan takut memakai \"estar com\": \"Nós estamos com fome\". Kata sifat menyesuaikan subjek: \"Ela está cansada\". Kesalahan umum: melewatkan \"com\", seperti \"Eu estou fome\"; katakan \"Eu estou com fome\". Tips: \"estar com\" juga cocok untuk \"sono\", \"pressa\", dan \"calor\". Contoh: \"Eu estou cansado hoje.\", \"Nós estamos com fome.\", \"Ela está com frio.\""
  },
  "ter-have": {
   "t": "Ter: kepemilikan",
-  "x": "\"ter\" berarti 'punya': \"eu tenho\", \"você tem\", \"nós temos\", \"eles têm\" (bentuk jamak memakai sirkumfleks, bentuk tunggal tidak). Dipakai untuk kepemilikan dan keluarga. Negatif: \"Eu não tenho carro\". Contoh: \"Eu tenho dois irmãos.\", \"Ela tem um carro novo.\""
+  "x": "\"ter\" berarti 'punya': \"eu tenho\", \"você tem\", \"nós temos\", \"eles têm\" (bentuk jamak memakai sirkumfleks, tunggal tidak). Menyatakan kepemilikan dan keluarga. Negatif: \"Eu não tenho carro\". Jangan keliru dengan \"ser\" atau \"estar\", yang tidak pernah menyatakan kepemilikan. Kesalahan umum: menulis jamak tanpa sirkumfleks, seperti \"eles tem\"; katakan \"eles têm\". Tips: \"ter que\" + infinitif menyatakan keharusan: \"Eu tenho que estudar\". Contoh: \"Eu tenho dois irmãos.\", \"Ela tem um carro novo.\", \"Eles têm uma casa grande.\""
  },
  "ter-age": {
   "t": "Ter: umur",
-  "x": "Bahasa Portugis menyatakan umur dengan \"ter\" (punya), tidak pernah dengan \"ser\": \"Meu irmão tem dez anos\". Bertanya \"Quantos anos você tem?\". Kata \"anos\" tetap ada dalam kalimat. 'Saya 25' menjadi 'saya punya 25 tahun'. Contoh: \"Eu tenho vinte e cinco anos.\", \"Quantos anos você tem?\""
+  "x": "Bahasa Portugis menyatakan umur dengan \"ter\" (punya), tidak pernah dengan \"ser\": \"Meu irmão tem dez anos\". Bertanya \"Quantos anos você tem?\". Kata \"anos\" selalu ada, jadi 'Saya 25 tahun' secara harfiah menjadi 'Saya punya 25 tahun'. Kesalahan umum: memakai \"ser\" untuk umur, seperti \"Eu sou vinte e cinco anos\"; katakan \"Eu tenho vinte e cinco anos\". Tips: untuk bayi, hitung bulan: \"Ela tem seis meses\". Contoh: \"Eu tenho vinte e cinco anos.\", \"Quantos anos você tem?\", \"Meu filho tem três anos.\""
  },
  "definite-articles": {
   "t": "Artikel tentu: o, a, os, as",
-  "x": "\"o\" (maskulin), \"a\" (feminin), \"os\" dan \"as\" (jamak) berarti 'si, yang' dan menyesuaikan kata benda. Bahasa Portugis juga memakainya sebelum posesif dan hal umum: \"O meu irmão\", \"Eu gosto da música\". Jangan dihilangkan seperti dalam bahasa Inggris. Contoh: \"O livro está aqui.\", \"As meninas estão na escola.\""
+  "x": "\"o\" (maskulin), \"a\" (feminin), \"os\" dan \"as\" (jamak) berarti 'si, sang, itu' dan menyesuaikan kata benda. Bahasa Portugis juga memakainya sebelum kata kepemilikan dan gagasan umum: \"O meu irmão\", \"Eu gosto da música\". Di Brasil artikel sebelum kata kepemilikan opsional: \"meu irmão\" juga benar. Kesalahan umum: tidak menggabungkan \"de\" + \"a\", seperti \"gosto de a música\"; katakan \"gosto da música\". Tips: kata benda abstrak sebagai subjek memakai artikel: \"A vida é boa\". Contoh: \"O livro está aqui.\", \"As meninas estão na escola.\", \"A vida é boa.\""
  },
  "indefinite-articles": {
   "t": "Artikel tak tentu: um, uma",
-  "x": "\"um\" (maskulin) dan \"uma\" (feminin) berarti 'seorang, sebuah'. Bentuk jamak \"uns\" dan \"umas\" berarti 'beberapa'. Dipakai untuk hal baru: \"Eu tenho um cachorro\". Setelah \"em\" keduanya menyatu: \"num\", \"numa\". Contoh: \"Ela comprou uma bolsa.\", \"Ele mora em uma cidade pequena.\""
+  "x": "\"um\" (maskulin) dan \"uma\" (feminin) berarti 'sebuah' atau 'seorang'. Bentuk jamak \"uns\" dan \"umas\" berarti 'beberapa'. Dipakai untuk memperkenalkan hal baru: \"Eu tenho um cachorro\". Setelah \"em\" keduanya menyatu: \"num\", \"numa\". Kesalahan umum: salah gender, seperti \"um bolsa\"; katakan \"uma bolsa\". Tips: setelah \"ser\" profesi tidak memakai artikel, tetapi kata sifat mengembalikannya: \"Ele é professor\", \"Ele é um professor ótimo\". Contoh: \"Ela comprou uma bolsa.\", \"Ele mora em uma cidade pequena.\", \"Eu tenho uns amigos aqui.\""
  },
  "gender-agreement": {
   "t": "Kesesuaian gender",
-  "x": "Setiap kata benda maskulin atau feminin, dan artikel serta adjektiva harus menyesuaikan. Kata benda berakhiran -o umumnya maskulin dan berakhiran -a feminin: \"o carro novo\", \"a casa bonita\". Adjektiva berakhiran -o berubah menjadi -a; yang berakhiran -e atau -l punya satu bentuk: \"grande\", \"azul\". Waspadai pengecualian seperti \"o mapa\", \"a mão\". Contoh: \"A casa é bonita.\", \"O carro é novo.\""
+  "x": "Setiap kata benda maskulin atau feminin, dan artikel serta kata sifat harus menyesuaikan. Sebagian besar kata benda berakhiran -o maskulin dan berakhiran -a feminin: \"o carro novo\", \"a casa bonita\". Kata sifat berakhiran -o berubah menjadi -a; yang berakhiran -e atau -l hanya punya satu bentuk: \"grande\", \"azul\". Waspadai pengecualian seperti \"o mapa\", \"a mão\". Kesalahan umum: menjadikan \"mapa\" feminin karena -a, seperti \"a mapa\"; katakan \"o mapa\". Tips: kata benda berakhiran -ção dan -dade feminin: \"a lição\", \"a cidade\". Contoh: \"A casa é bonita.\", \"O carro é novo.\", \"O mapa é grande.\""
  },
  "plural-s": {
   "t": "Jamak: -s, -es, -ões",
-  "x": "Tambahkan -s setelah vokal: \"livro, livros\". Tambahkan -es setelah r, z, atau s: \"flor, flores\"; \"lugar, lugares\". Kata berakhiran -ão bervariasi: \"mão, mãos\", \"pão, pães\", \"lição, lições\". Kata berakhiran -l berubah: \"animal, animais\". Artikel dan adjektiva ikut jamak. Contoh: \"Eu tenho dois livros.\", \"Ela comprou três flores.\""
+  "x": "Tambahkan -s setelah vokal: \"livro, livros\". Tambahkan -es setelah r, z, atau s: \"flor, flores\"; \"lugar, lugares\". Kata berakhiran -ão beragam: \"mão, mãos\", \"pão, pães\", \"lição, lições\". Kata berakhiran -l berubah: \"animal, animais\". Artikel dan kata sifat juga dijamakkan. Kesalahan umum: membiarkan kata benda tunggal setelah angka, seperti \"dois livro\"; katakan \"dois livros\". Tips: kata berakhiran -m menjadi -ns: \"homem, homens\". Contoh: \"Eu tenho dois livros.\", \"Ela comprou três flores.\", \"Os homens são altos.\""
  },
  "pres-ar": {
   "t": "Presen: kata kerja -ar",
-  "x": "Buang -ar lalu tambahkan -o, -a, -amos, -am: \"falar\" menjadi \"eu falo\", \"você fala\", \"nós falamos\", \"eles falam\". Dipakai untuk kebiasaan dan fakta. Juga dipakai untuk masa kini yang dekat: \"Ela trabalha num banco\". Contoh: \"Eu falo português.\", \"Nós estudamos à noite.\""
+  "x": "Buang -ar dan tambahkan -o, -a, -amos, -am: \"falar\" menjadi \"eu falo\", \"você fala\", \"nós falamos\", \"eles falam\". Dipakai untuk kebiasaan, fakta, dan hal yang sedang terjadi. Juga untuk masa kini yang dekat: \"Ela trabalha num banco\". Bandingkan akhiran -er \"-emos\", seperti \"nós comemos\". Kesalahan umum: membiarkan infinitif setelah subjek, seperti \"Eu falar português\"; katakan \"Eu falo português\". Tips: \"a gente\" memakai bentuk \"você\": \"a gente fala\". Contoh: \"Eu falo português.\", \"Nós estudamos à noite.\", \"Eles falam inglês.\""
  },
  "pres-er": {
   "t": "Presen: kata kerja -er",
-  "x": "Buang -er lalu tambahkan -o, -e, -emos, -em: \"comer\" menjadi \"eu como\", \"você come\", \"nós comemos\", \"eles comem\". Polanya sama untuk \"beber\", \"aprender\", \"vender\". Jangan keliru antara \"-emos\" dan akhiran -ar \"-amos\". Contoh: \"Eu como arroz todo dia.\", \"Nós aprendemos português.\""
+  "x": "Buang -er dan tambahkan -o, -e, -emos, -em: \"comer\" menjadi \"eu como\", \"você come\", \"nós comemos\", \"eles comem\". Polanya sama untuk \"beber\", \"aprender\", \"vender\". Jangan campur \"-emos\" dengan akhiran -ar \"-amos\". Kesalahan umum: memakai akhiran -ar, seperti \"nós comamos\"; katakan \"nós comemos\". Tips: hanya vokal -e- yang menandai kelompok, jadi \"você come\" dan \"eles comem\" berbeda dari \"você fala\" dan \"eles falam\". Contoh: \"Eu como arroz todo dia.\", \"Nós aprendemos português.\", \"Ela bebe água.\""
  },
  "pres-ir": {
   "t": "Presen: kata kerja -ir",
-  "x": "Buang -ir lalu tambahkan -o, -e, -imos, -em: \"abrir\" menjadi \"eu abro\", \"você abre\", \"nós abrimos\", \"eles abrem\". Hanya bentuk \"nós\" yang berbeda dari kata kerja -er (\"-imos\"). Beberapa kata kerja mengubah batangnya: \"eu durmo\". Contoh: \"Eu abro a janela.\", \"Ela parte cedo.\""
+  "x": "Buang -ir dan tambahkan -o, -e, -imos, -em: \"abrir\" menjadi \"eu abro\", \"você abre\", \"nós abrimos\", \"eles abrem\". Hanya bentuk \"nós\" (\"-imos\") yang berbeda dari verba -er. Beberapa verba mengubah batang: \"eu durmo\". Kesalahan umum: memberi verba -ir akhiran -er, seperti \"nós abremos\"; katakan \"nós abrimos\". Tips: \"dormir\" berubah hanya pada bentuk \"eu\": \"eu durmo\", tetapi \"você dorme\", \"nós dormimos\". Contoh: \"Eu abro a janela.\", \"Ela parte cedo.\", \"Nós dormimos tarde.\""
  },
  "pres-ir-irregular": {
   "t": "Ir: presen",
-  "x": "\"ir\" berarti 'pergi' dan tidak beraturan: \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\". Pakai \"a\" untuk arah: \"vou ao mercado\", \"vai à escola\". Dalam percakapan \"ir\" + \"em\" itu salah; katakan \"ir a\" atau \"ir para\". Contoh: \"Eu vou ao mercado.\", \"Ela vai à escola de ônibus.\""
+  "x": "\"ir\" berarti 'pergi' dan tidak beraturan: \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\". Pakai \"a\" untuk arah: \"vou ao mercado\", \"vai à escola\". Bandingkan \"estar\" untuk lokasi: \"Eu estou em casa\", tetapi \"Eu vou para casa\". Kesalahan umum: dalam tutur yang cermat \"ir\" + \"em\" salah, seperti \"Eu vou em casa\"; katakan \"ir a\" atau \"ir para\". Tips: \"ir\" + infinitif menyatakan masa depan dekat: \"Eu vou estudar\". Contoh: \"Eu vou ao mercado.\", \"Ela vai à escola de ônibus.\""
  },
  "pres-fazer": {
   "t": "Fazer: presen",
-  "x": "\"fazer\" berarti 'melakukan' atau 'membuat': \"eu faço\" (dengan cedila), \"você faz\", \"nós fazemos\", \"eles fazem\". Juga muncul dalam ungkapan cuaca dan waktu: \"faz frio\", \"faz dois anos\". Contoh: \"Eu faço café todas as manhãs.\", \"O que você faz aos domingos?\""
+  "x": "\"fazer\" berarti 'melakukan' atau 'membuat': \"eu faço\" (dengan cedilla), \"você faz\", \"nós fazemos\", \"eles fazem\". Juga muncul dalam ungkapan cuaca dan waktu: \"faz frio\", \"faz dois anos\". Bandingkan manusia, yang merasa dingin dengan \"estar com\": \"Eu estou com frio\". Kesalahan umum: menjadikan orang pertama beraturan, seperti \"eu fazo\"; katakan \"eu faço\". Tips: \"faz\" + waktu + \"que\" menyatakan sudah berapa lama: \"Faz dois anos que moro aqui\". Contoh: \"Eu faço café todas as manhãs.\", \"O que você faz aos domingos?\""
  },
  "pres-poder": {
   "t": "Poder: presen",
-  "x": "\"poder\" berarti 'bisa' atau 'boleh': \"eu posso\", \"você pode\", \"nós podemos\", \"eles podem\". Kata kerja berikutnya tetap berbentuk infinitif: \"Posso entrar?\". Menyatakan kemampuan, izin, dan permintaan sopan. Contoh: \"Eu posso ajudar você.\", \"Nós podemos sair agora.\""
+  "x": "\"poder\" berarti 'bisa' atau 'boleh': \"eu posso\", \"você pode\", \"nós podemos\", \"eles podem\". Verba berikutnya tetap infinitif: \"Posso entrar?\". Menyatakan kemampuan, izin, dan permintaan sopan. Kesalahan umum: mengonjugasi kedua verba, seperti \"Eu posso ajudo\"; katakan \"Eu posso ajudar\", bukan \"Eu posso ajudo\". Tips: untuk permintaan yang lebih halus pakai \"poderia\": \"Você poderia repetir?\". Contoh: \"Eu posso ajudar você.\", \"Nós podemos sair agora.\", \"Vocês podem esperar aqui.\""
  },
  "pres-querer": {
   "t": "Querer: presen",
-  "x": "\"querer\" berarti 'ingin': \"eu quero\", \"você quer\", \"nós queremos\", \"eles querem\". Pakai dengan kata benda atau infinitif: \"Eu quero um copo de água\", \"Ela quer viajar\". Untuk kesopanan pakai \"queria\" (lihat permintaan sopan). Contoh: \"Eu quero um copo de água.\", \"Nós queremos comer pizza.\""
+  "x": "\"querer\" berarti 'ingin': \"eu quero\", \"você quer\", \"nós queremos\", \"eles querem\". Dipakai dengan kata benda atau infinitif: \"Eu quero um copo de água\", \"Ela quer viajar\". Untuk kesopanan pakai \"queria\" (lihat permintaan sopan); terdengar lebih halus daripada 'saya mau'. Kesalahan umum: menambah \"de\" sebelum infinitif, seperti \"Eu quero de viajar\"; katakan \"Eu quero viajar\", bukan \"Eu quero de viajar\". Tips: pertanyaan memakai verba yang sama: \"Você quer café?\". Contoh: \"Eu quero um copo de água.\", \"Nós queremos comer pizza.\""
  },
  "negation-nao": {
   "t": "Negasi: não",
-  "x": "Letakkan \"não\" sebelum kata kerja: \"Eu não gosto de café\". Tidak ada kata kerja bantu seperti 'do' dalam bahasa Inggris. Negasi ganda itu wajar: \"Eu não vi ninguém\", \"Não tem nada\". Jawaban singkat: \"Não, obrigado\". Contoh: \"Ela não trabalha hoje.\", \"Nós não temos tempo.\""
+  "x": "Taruh \"não\" sebelum verba: \"Eu não gosto de café\". Tidak ada kata bantu seperti 'do' dalam bahasa Inggris. Negasi ganda itu wajar: \"Eu não vi ninguém\", \"Não tem nada\". Jawaban singkat: \"Não, obrigado\". Kesalahan umum: menaruh \"não\" setelah verba, seperti \"Eu gosto não\"; katakan \"Eu não gosto\", bukan \"Eu gosto não\". Tips: pronomina objek berada setelah \"não\": \"Eu não te vi\". Contoh: \"Ela não trabalha hoje.\", \"Nós não temos tempo.\", \"Eu não sei.\""
  },
  "yes-no-questions": {
   "t": "Pertanyaan ya/tidak",
-  "x": "Pertahankan urutan kalimat pernyataan dan naikkan intonasi, atau tambahkan \"?\": \"Você fala inglês?\". Tidak perlu inversi dan kata kerja bantu. Dalam percakapan boleh menambahkan \"né?\". Jawab dengan kata kerjanya: \"Falo, sim\" atau \"Não falo\". Contoh: \"Você mora em São Paulo?\", \"Vocês gostam de música?\""
+  "x": "Pertahankan urutan kalimat pernyataan dan naikkan nada suara, atau tambahkan \"?\": \"Você fala inglês?\". Tidak perlu inversi dan kata bantu. Dalam percakapan boleh menambah \"né?\". Jawab dengan verba: \"Falo, sim\" atau \"Não falo\". Kesalahan umum: membalik urutan seperti bahasa Inggris 'Do you speak', sehingga menjadi \"Fala você inglês?\"; katakan \"Você fala inglês?\", bukan \"Fala você inglês?\". Tips: \"Sim\" saja sudah cukup, tetapi mengulang verba terdengar lebih alami. Contoh: \"Você mora em São Paulo?\", \"Vocês gostam de música?\""
  },
  "question-words": {
   "t": "Kata tanya: o que, onde, quem",
-  "x": "\"o que\" berarti 'apa', \"onde\" 'di mana', \"quem\" 'siapa'. Letaknya di awal: \"Onde você mora?\", \"O que você quer comer?\". Di akhir pertanyaan \"o que\" menjadi \"o quê\". \"Quem\" tidak berubah untuk jamak. Contoh: \"Quem é aquele homem?\", \"Onde você está?\""
+  "x": "\"o que\" berarti 'apa', \"onde\" 'di mana', \"quem\" 'siapa'. Letaknya di awal: \"Onde você mora?\", \"O que você quer comer?\". Di akhir pertanyaan \"o que\" menjadi \"o quê\". \"Quem\" tidak berubah untuk jamak. Kesalahan umum: menghilangkan sirkumfleks di akhir, seperti \"Você disse o que?\"; katakan \"Você disse o quê?\", bukan \"Você disse o que?\". Tips: \"onde\" menanyakan tempat, sedangkan \"aonde\" cocok dengan gerakan: \"Aonde você vai?\". Contoh: \"Quem é aquele homem?\", \"Onde você está?\""
  },
  "question-words-2": {
   "t": "Kata tanya: quando, como, por que, quanto",
-  "x": "\"quando\" 'kapan', \"como\" 'bagaimana', \"por que\" 'mengapa', \"quanto\" 'berapa banyak'. \"Quanto\" menyesuaikan kata benda: \"quantas horas\". Tulis \"por que\" dua kata dalam pertanyaan: \"Por que você chora?\". Jawab dengan \"porque\". Contoh: \"Quando é a sua festa?\", \"Como você se chama?\""
+  "x": "\"quando\" 'kapan', \"como\" 'bagaimana', \"por que\" 'mengapa', \"quanto\" 'berapa banyak'. \"Quanto\" menyesuaikan kata benda: \"quantas horas\". Tulis \"por que\" dua kata dalam pertanyaan: \"Por que você chora?\". Jawab dengan \"porque\". Kesalahan umum: menulis \"porque\" dalam pertanyaan, seperti \"Porque você chora?\"; katakan \"Por que você chora?\", bukan \"Porque você chora?\". Tips: di akhir pertanyaan diberi aksen: \"Você saiu, por quê?\". Contoh: \"Quando é a sua festa?\", \"Como você se chama?\""
  },
  "prep-em": {
   "t": "Em, no, na: tempat",
-  "x": "\"em\" berarti 'di' atau 'pada'. Ia menyatu dengan artikel: \"no\" (em + o), \"na\" (em + a), \"nos\", \"nas\". \"Eu moro em São Paulo\" tidak memakai artikel untuk kota. Pakai \"no\" atau \"na\" untuk sebagian besar negara dan tempat: \"no Brasil\". Contoh: \"O gato está no jardim.\", \"Ela trabalha na escola.\""
+  "x": "\"em\" berarti 'di', 'pada', atau 'dalam'. Menyatu dengan artikel: \"no\" (em + o), \"na\" (em + a), \"nos\", \"nas\". \"Eu moro em São Paulo\" tidak memakai artikel untuk kota. Pakai \"no\" atau \"na\" untuk sebagian besar negara dan tempat: \"no Brasil\". Kesalahan umum: tidak menyatukan \"em\", seperti \"em o jardim\"; katakan \"no jardim\", bukan \"em o jardim\". Tips: \"em\" juga untuk bulan dan permukaan: \"em março\", \"na mesa\". Contoh: \"O gato está no jardim.\", \"Ela trabalha na escola.\", \"Nós moramos no Brasil.\""
  },
  "prep-a-ao": {
   "t": "A, ao, à: arah",
-  "x": "Dengan \"ir\" pakai \"a\" untuk tujuan: \"vou a São Paulo\". Sebelum artikel keduanya menyatu: \"ao\" (a + o), \"à\" (a + a, dengan crase), \"aos\", \"às\". Di Brasil \"ir para\" juga umum: \"vou para casa\". Contoh: \"Eu vou ao banco.\", \"Ela vai à praia no sábado.\""
+  "x": "Dengan \"ir\" pakai \"a\" untuk tujuan: \"vou a São Paulo\". Sebelum artikel menyatu: \"ao\" (a + o), \"à\" (a + a, dengan crase), \"aos\", \"às\". Di Brasil \"ir para\" juga umum: \"vou para casa\". Kesalahan umum: lupa crase sebelum kata benda feminin berartikel, seperti \"Ela vai a praia\"; katakan \"Ela vai à praia\", bukan \"Ela vai a praia\". Tips: kata benda maskulin memakai \"ao\", tidak pernah \"à\": \"ao banco\". Contoh: \"Eu vou ao banco.\", \"Ela vai à praia no sábado.\""
  },
  "prep-de-do": {
   "t": "De, do, da: kepemilikan dan asal",
-  "x": "\"de\" menunjukkan kepemilikan dan asal serta menyatu dengan artikel: \"do\", \"da\", \"dos\", \"das\". Tidak ada 's: \"o livro do João\", \"a casa da minha avó\". Sebelum nama tanpa artikel, \"de\" berdiri sendiri: \"o carro de Maria\". Contoh: \"Este é o livro do João.\", \"O carro de Maria é azul.\""
+  "x": "\"de\" menunjukkan kepemilikan dan asal serta menyatu dengan artikel: \"do\", \"da\", \"dos\", \"das\". Tidak ada 's: \"o livro do João\", \"a casa da minha avó\". Sebelum nama tanpa artikel, \"de\" berdiri sendiri: \"o carro de Maria\". Kesalahan umum: meniru urutan kata bahasa Inggris, seperti \"João livro\"; katakan \"o livro do João\", bukan \"João livro\". Tips: asal memakai \"ser de\": \"Nós somos de Hanói\". Contoh: \"Este é o livro do João.\", \"O carro de Maria é azul.\", \"A casa da minha avó é grande.\""
  },
  "possessives": {
   "t": "Posesif: meu, minha, seu",
-  "x": "\"meu\", \"minha\", \"meus\", \"minhas\" menyesuaikan benda yang dimiliki, bukan pemiliknya. Orang Brasil sering memakai artikel: \"o meu livro\". \"Seu\" bisa berarti 'milikmu', 'miliknya (laki-laki)', atau 'miliknya (perempuan)', jadi orang memakai \"dele\" atau \"dela\" agar jelas. Contoh: \"Meu irmão é alto.\", \"Nossos amigos moram aqui.\""
+  "x": "\"meu\", \"minha\", \"meus\", \"minhas\" menyesuaikan benda yang dimiliki, bukan pemiliknya. Orang Brasil sering memakai artikel: \"o meu livro\". \"Seu\" bisa berarti 'milikmu', 'miliknya (laki-laki)', atau 'miliknya (perempuan)', jadi orang memakai \"dele\" atau \"dela\" agar jelas. Kesalahan umum: menyesuaikan dengan pemilik, seperti \"meu irmã\"; katakan \"minha irmã\", bukan \"meu irmã\". Tips: \"nosso\", \"nossa\", \"nossos\", \"nossas\" mengikuti aturan yang sama: \"nossa casa\". Contoh: \"Meu irmão é alto.\", \"Nossos amigos moram aqui.\", \"O carro dela é novo.\""
  },
  "demonstratives": {
   "t": "Demonstratif: este, esse, aquele",
-  "x": "\"este\" dekat dengan pembicara, \"esse\" dekat dengan pendengar, \"aquele\" jauh dari keduanya. Menyesuaikan gender dan jumlah: \"esta\", \"essa\", \"aquela\". Orang Brasil dalam percakapan sering memakai \"esse\" untuk kedua kasus dekat. Contoh: \"Este livro é meu.\", \"Aquele homem é meu pai.\""
+  "x": "\"este\" dekat dengan pembicara, \"esse\" dekat dengan pendengar, \"aquele\" jauh dari keduanya. Menyesuaikan gender dan jumlah: \"esta\", \"essa\", \"aquela\". Dalam tutur, orang Brasil sering memakai \"esse\" untuk kedua kasus dekat. Kesalahan umum: mengabaikan gender, seperti \"este casa\"; katakan \"esta casa\", bukan \"este casa\". Tips: menyatu dengan \"de\" dan \"em\": \"deste\", \"nessa\", \"naquele\". Contoh: \"Este livro é meu.\", \"Aquele homem é meu pai.\", \"Essa casa é bonita.\""
  },
  "numbers-1-20": {
   "t": "Bilangan 1 sampai 20",
-  "x": "\"um/uma, dois/duas, três, quatro, cinco, seis, sete, oito, nove, dez, onze, doze, treze, catorze, quinze, dezesseis, dezessete, dezoito, dezenove\". Hanya 1 dan 2 yang berubah menurut gender: \"uma casa\", \"duas casas\". Ratusan juga menyesuaikan. Contoh: \"Eu tenho três gatos.\", \"Ela tem quinze anos.\""
+  "x": "\"um/uma, dois/duas, três, quatro, cinco, seis, sete, oito, nove, dez, onze, doze, treze, catorze, quinze, dezesseis, dezessete, dezoito, dezenove\". Hanya 1 dan 2 yang berubah menurut gender: \"uma casa\", \"duas casas\". Ratusan juga menyesuaikan. Kesalahan umum: memakai bentuk maskulin dengan kata benda feminin, seperti \"dois casas\"; katakan \"duas casas\", bukan \"dois casas\". Tips: setelah \"dezenove\" datang \"vinte\". Contoh: \"Eu tenho três gatos.\", \"Ela tem quinze anos.\", \"Nós temos duas filhas.\""
  },
  "telling-time": {
   "t": "Menyebut jam",
-  "x": "Bertanya \"Que horas são?\". Jawab dengan \"ser\": \"É uma hora\" (tunggal) tetapi \"São duas horas\" (jamak). Tambahkan \"e meia\" untuk setengah dan \"e quinze\" untuk lewat seperempat. Untuk menyebut waktu pakai \"às\": \"às sete horas\", tetapi \"à uma\". Contoh: \"São duas horas.\", \"Eu acordo às sete horas.\""
+  "x": "Bertanya \"Que horas são?\". Jawab dengan \"ser\": \"É uma hora\" (tunggal), tetapi \"São duas horas\" (jamak). Tambahkan \"e meia\" untuk lewat setengah jam dan \"e quinze\" untuk lewat seperempat. Untuk menyatakan pukul pakai \"às\": \"às sete horas\", tetapi \"à uma\". Kesalahan umum: memakai \"é\" tunggal dengan jam jamak, seperti \"É duas horas\"; katakan \"São duas horas\", bukan \"É duas horas\". Tips: siang tengah hari dan tengah malam tunggal: \"É meio-dia\". Contoh: \"São duas horas.\", \"Eu acordo às sete horas.\""
  },
  "days-months": {
   "t": "Hari dan bulan",
-  "x": "Hari dan bulan ditulis dengan huruf kecil dalam bahasa Portugis: \"segunda-feira\", \"março\". Pakai \"em\" untuk bulan: \"em março\". \"Hoje é segunda-feira\" memakai \"ser\". Nama hari memakai artikel untuk kebiasaan: \"no sábado\", \"aos sábados\". Contoh: \"Hoje é segunda-feira.\", \"Meu aniversário é em março.\""
+  "x": "Hari dan bulan ditulis huruf kecil dalam bahasa Portugis: \"segunda-feira\", \"março\". Pakai \"em\" untuk bulan: \"em março\". \"Hoje é segunda-feira\" memakai \"ser\". Nama hari memakai artikel: \"no sábado\" satu hari, \"aos sábados\" kebiasaan. Kesalahan umum: memakai huruf kapital seperti bahasa Inggris, seperti \"em Março\"; katakan \"em março\", bukan \"em Março\". Tips: \"sábado\" dan \"domingo\" tidak memakai \"-feira\". Contoh: \"Hoje é segunda-feira.\", \"Meu aniversário é em março.\""
  },
  "prices": {
   "t": "Harga: quanto custa?",
-  "x": "Tanyakan \"Quanto custa?\" untuk satu barang dan \"Quanto custam?\" untuk beberapa; \"Quanto é?\" menanyakan total. Mata uangnya \"real\", jamaknya \"reais\": \"cem reais\". Katakan \"custa\" dengan kata benda tunggal dan \"custam\" dengan kata benda jamak. Contoh: \"Quanto custa este café?\", \"Estes sapatos custam cem reais.\""
+  "x": "Tanyakan \"Quanto custa?\" untuk satu barang dan \"Quanto custam?\" untuk beberapa; \"Quanto é?\" menanyakan total. Mata uangnya \"real\", jamak \"reais\": \"cem reais\". Verba menyesuaikan barang yang dibeli: \"custa\" untuk kata benda tunggal dan \"custam\" untuk jamak. Kesalahan umum: memakai \"custa\" untuk jamak, seperti \"Quanto custa estes sapatos?\"; katakan \"Quanto custam estes sapatos?\", bukan \"Quanto custa estes sapatos?\". Tips: harga ditulis \"R$ 10\" dan diucapkan \"dez reais\". Contoh: \"Quanto custa este café?\", \"Estes sapatos custam cem reais.\""
  },
  "adverbs-muito": {
   "t": "Muito, pouco, bastante",
-  "x": "Sebelum kata kerja atau adjektiva, \"muito\" adalah adverbia yang tidak berubah: \"Eu gosto muito\", \"muito bom\". Sebelum kata benda ia adalah adjektiva dan menyesuaikan: \"muita gente\", \"muitos livros\". \"Pouco\" dan \"bastante\" bekerja sama. Contoh: \"Ela fala pouco em aula.\", \"Tem muita gente aqui.\""
+  "x": "\"Muito\" berarti 'banyak' atau 'sangat'. Sebelum verba atau kata sifat, \"muito\" adalah adverbia yang tidak berubah: \"Eu gosto muito\", \"muito bom\". Sebelum kata benda ia menjadi kata sifat dan menyesuaikan gender dan jumlah: \"muita gente\", \"muitos livros\". \"Pouco\" ('sedikit') dan \"bastante\" ('cukup banyak, cukup') bekerja sama. Kesalahan umum: membuat adverbia menyesuaikan kata sifat, seperti \"muita simpática\"; katakan \"muito simpática\". Tips: \"muito\" juga dapat menerangkan adverbia lain: \"muito bem\". Contoh: \"Ela fala pouco em aula.\", \"Tem muita gente aqui.\", \"Ele trabalha bastante.\""
  },
  "gostar-de": {
   "t": "Gostar de: menyukai",
-  "x": "\"gostar\" selalu memakai \"de\": \"Eu gosto de pizza\". Menyatu dengan artikel: \"do filme\", \"da cidade\". Jangan katakan \"gosto pizza\". Tambahkan \"muito\" setelah kata kerja: \"gosto muito de\". Contoh: \"Ela gosta do filme.\", \"Nós gostamos da cidade.\""
+  "x": "\"gostar\" berarti 'suka' dan selalu memakai \"de\" sebelum hal yang disukai: \"Eu gosto de pizza\". Preposisi \"de\" menyatu dengan artikel: \"do filme\", \"da cidade\". Tambahkan \"muito\" setelah verba untuk 'sangat': \"gosto muito de\". Kesalahan umum: membuang preposisi, seperti \"gosto pizza\"; katakan \"gosto de pizza\", bukan \"gosto pizza\". Tips: sebelum verba pakai infinitif (\"gosto de dançar\"), dan sebelum pronomina pakai \"dele\" atau \"dela\" (\"gosto dele\"). Contoh: \"Ela gosta do filme.\", \"Nós gostamos da cidade.\", \"Eu gosto muito de música.\""
  },
  "subject-pronouns": {
   "t": "Pronomina subjek",
-  "x": "\"eu\", \"você\", \"nós\", \"vocês\", \"ele/ela\", \"eles/elas\". Di Brasil \"você\" adalah 'kamu' yang lazim dan memakai bentuk kata kerja \"ele\": \"você fala\". \"Tu\" bersifat regional. Pronomina boleh dihilangkan karena akhiran kata kerja sudah menunjukkan subjek. Contoh: \"Eu sou brasileiro.\", \"Vocês moram aqui?\""
+  "x": "Pronomina subjek adalah \"eu\" ('saya'), \"você\" ('kamu'), \"nós\" ('kami, kita'), \"vocês\" ('kalian'), \"ele/ela\" ('dia, laki-laki/perempuan') dan \"eles/elas\" ('mereka'). Di Brasil \"você\" adalah 'kamu' yang biasa dan memakai bentuk verba \"ele\": \"você fala\". \"Tu\" bersifat regional. Pronomina boleh dihilangkan. Kesalahan umum: memakai akhiran \"eu\" dengan \"você\", seperti \"você falo\"; katakan \"você fala\", bukan \"você falo\". Tips: \"a gente\" sering menggantikan \"nós\" dan memakai bentuk \"ele\": \"a gente fala\". Contoh: \"Eu sou brasileiro.\", \"Vocês moram aqui?\", \"Ela mora em Hanói.\""
  },
  "reflexive-routine": {
   "t": "Kata kerja refleksif: me levanto",
-  "x": "Kata kerja refleksif memakai \"me, te, se, nos, se\": \"Eu me levanto\", \"Ela se chama Ana\". Di Brasil pronomina biasanya diletakkan sebelum kata kerja. Banyak kegiatan rutin harian bersifat refleksif: \"se deitar\", \"se vestir\". Contoh: \"Eu me levanto às sete.\", \"Nós nos encontramos às oito.\""
+  "x": "Verba refleksif memakai \"me, te, se, nos, se\": \"Eu me levanto\", \"Ela se chama Ana\". Di Brasil pronomina biasanya berada sebelum verba. Banyak kegiatan harian bersifat refleksif: \"se deitar\" ('berbaring'), \"se vestir\" ('berpakaian'). Pronomina harus cocok dengan subjek. Kesalahan umum: memakai \"se\" untuk semua orang, seperti \"Eu se levanto\"; katakan \"Eu me levanto\", bukan \"Eu se levanto\". Tips: pakai \"se chamar\" untuk nama: \"Como você se chama?\" Contoh: \"Eu me levanto às sete.\", \"Nós nos encontramos às oito.\", \"Ela se veste rápido.\""
  },
  "imperative-affirmative": {
   "t": "Imperatif positif",
-  "x": "Di Brasil imperatif untuk \"você\" memakai bentuk subjungtif: \"falar\" menjadi \"fale\", \"abrir\" menjadi \"abra\". Untuk \"vocês\" tambahkan -m: \"falem\". Tambahkan \"por favor\" agar sopan. Letakkan pronomina setelah kata kerja: \"Diga-me\". Contoh: \"Abra a porta, por favor.\", \"Fale mais devagar.\""
+  "x": "Di Brasil imperatif untuk \"você\" memakai bentuk subjungtif: \"falar\" menjadi \"fale\", \"abrir\" menjadi \"abra\". Untuk \"vocês\" tambahkan -m: \"falem\". Tambahkan \"por favor\" agar sopan. Dalam tulisan cermat pronomina diletakkan setelah verba: \"Diga-me\"; dalam tutur \"Me diga\" umum. Kesalahan umum: memakai infinitif sebagai perintah, seperti \"Abrir a porta\"; katakan \"Abra a porta\", bukan \"Abrir a porta\". Tips: perintah negatif memakai bentuk yang sama setelah \"não\": \"Não fale\". Contoh: \"Abra a porta, por favor.\", \"Fale mais devagar.\", \"Escrevam seus nomes aqui.\""
  },
  "polite-request": {
   "t": "Queria / gostaria: permintaan sopan",
-  "x": "Pakai imperfeito \"queria\" atau kondisional \"gostaria de\" untuk meminta dengan sopan: \"Eu queria um café\". \"Pode me dar um copo?\" juga sopan. Hindari \"Eu quero\" yang terlalu langsung kepada orang asing. Contoh: \"Eu queria um café, por favor.\", \"Eu gostaria de uma água.\""
+  "x": "Pakai imperfeito \"queria\" atau kondisional \"gostaria de\" untuk meminta dengan sopan: \"Eu queria um café\". \"Pode me dar um copo?\" juga sopan. Hindari \"Eu quero\" yang blak-blakan kepada orang asing, karena terdengar seperti perintah. Kesalahan umum: memakai \"Eu quero\" kepada pelayan atau pegawai toko; katakan \"Eu queria\", bukan \"Eu quero\". Tips: tambahkan \"por favor\" dan pakai \"poderia\" untuk meminta bantuan: \"Você poderia abrir a janela?\" \"queria\" di sini berarti 'saya ingin'. Contoh: \"Eu queria um café, por favor.\", \"Eu gostaria de uma água.\", \"Você poderia me ajudar?\""
  },
  "near-future-ir": {
   "t": "Ir + infinitif: masa depan dekat",
-  "x": "Katakan apa yang akan terjadi dengan \"ir\" bentuk presen + infinitif: \"Eu vou estudar\", \"Ela vai viajar\". Ini masa depan yang lazim dalam percakapan. Jangan menambahkan \"para\" di antara kedua kata kerja. Contoh: \"Amanhã eu vou estudar.\", \"Nós vamos jantar fora.\""
+  "x": "Katakan apa yang akan terjadi dengan \"ir\" bentuk kini + infinitif: \"Eu vou estudar\", \"Ela vai viajar\". Bentuknya \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\". Inilah masa depan yang lazim dalam tutur. Jangan menambah \"para\" di antara kedua verba. Kesalahan umum: menyisipkan preposisi, seperti \"Eu vou para estudar\"; katakan \"Eu vou estudar\". Tips: untuk negatif, taruh \"não\" sebelum \"ir\": \"Não vou viajar\". Kata waktu seperti \"amanhã\" atau \"semana que vem\" memperjelas rencana. Contoh: \"Amanhã eu vou estudar.\", \"Nós vamos jantar fora.\", \"Eles vão chegar tarde.\""
  },
  "pret-ar": {
   "t": "Pretérito perfeito: kata kerja -ar",
-  "x": "Masa lampau sederhana untuk tindakan yang sudah selesai. Akhiran untuk -ar: -ei, -ou, -amos, -aram: \"falei\", \"falou\", \"falamos\", \"falaram\". Bentuk \"nós\" tampak seperti presen tetapi dipakai dengan penanda lampau seperti \"ontem\". Contoh: \"Ontem eu falei com ela.\", \"Ela trabalhou muito ontem.\""
+  "x": "Bentuk lampau sederhana untuk tindakan yang selesai. Akhiran untuk -ar: -ei, -ou, -amos, -aram: \"falei\", \"falou\", \"falamos\", \"falaram\". Bentuk \"nós\" tampak seperti bentuk kini tetapi dipakai dengan penanda lampau seperti \"ontem\". Kesalahan umum: memakai akhiran tunggal dengan subjek jamak, seperti \"Eles falou\"; katakan \"Eles falaram\", bukan \"Eles falou\". Tips: \"ele\", \"ela\", dan \"você\" semuanya memakai \"-ou\", dan orang pertama \"-ei\" ditulis tanpa aksen. Contoh: \"Ontem eu falei com ela.\", \"Ela trabalhou muito ontem.\", \"Eles chegaram cedo.\""
  },
  "gerund-progressive": {
   "t": "Estar + gerundio",
-  "x": "Bahasa Portugis Brasil membentuk progresif dengan \"estar\" + gerundio (-ndo): \"Eu estou falando\". Jangan pakai bentuk Eropa \"estar a falar\". Akhiran gerundio: \"-ando\", \"-endo\", \"-indo\". Contoh: \"Ela está comendo agora.\", \"Nós estamos estudando português.\""
+  "x": "Bahasa Portugis Brasil membentuk progresif dengan \"estar\" + gerúndio (-ndo): \"Eu estou falando\". Jangan pakai bentuk Eropa \"estar a falar\". Akhiran gerúndio: \"-ando\", \"-endo\", \"-indo\". Dipakai untuk tindakan yang sedang terjadi, sering dengan \"agora\". Kesalahan umum: memakai infinitif setelah \"estar\", seperti \"Eu estou falar\"; katakan \"Eu estou falando\", bukan \"Eu estou falar\". Tips: verba -ar memakai \"-ando\", verba -er \"-endo\", dan verba -ir \"-indo\": \"falando\", \"comendo\", \"partindo\". Contoh: \"Ela está comendo agora.\", \"Nós estamos estudando português.\", \"Eles estão dormindo.\""
  },
  "tem-existence": {
   "t": "Tem / há: keberadaan",
-  "x": "Di Brasil \"tem\" adalah cara sehari-hari untuk mengatakan 'ada': \"Tem um banco perto daqui\". Ia tidak pernah berubah untuk jamak. \"Há\" lebih formal. Negatif: \"Não tem ninguém\". Contoh: \"Aqui tem muitas lojas.\", \"Não tem ninguém em casa.\""
+  "x": "Di Brasil \"tem\" adalah cara sehari-hari untuk mengatakan 'ada': \"Tem um banco perto daqui\". Tidak pernah berubah untuk jamak. \"Há\" lebih formal. Negatif: \"Não tem ninguém\". Kesalahan umum: menjamakkan verba, seperti \"Têm muitas lojas\"; katakan \"Tem muitas lojas\", bukan \"Têm muitas lojas\". Tips: untuk lampau pakai \"tinha\" ('dulu ada'): \"Tinha muita gente\". Contoh: \"Aqui tem muitas lojas.\", \"Não tem ninguém em casa.\", \"Tem leite na geladeira.\""
  },
  "conj-e-mas-ou": {
   "t": "E, mas, ou",
-  "x": "\"e\" berarti 'dan', \"mas\" 'tetapi', \"ou\" 'atau'. Jangan keliru antara \"mas\" dan \"mais\" (lebih). \"ou\" tidak memakai aksen. Pakai koma sebelum \"mas\": \"Quero ir, mas não posso\". Contoh: \"Eu gosto de chá e de café.\", \"Você quer café ou chá?\""
+  "x": "\"e\" berarti 'dan', \"mas\" 'tetapi', \"ou\" 'atau'. Jangan keliru \"mas\" dengan \"mais\" ('lebih'). \"ou\" tidak memakai aksen. Pakai koma sebelum \"mas\": \"Quero ir, mas não posso\". Kesalahan umum: menulis \"mais\" untuk 'tetapi', seperti \"Quero ir, mais não posso\"; katakan \"mas\", bukan \"mais\". Tips: \"ou ... ou\" memberi pilihan tegas, 'entah ... entah': \"ou café ou chá\". \"e\" juga tidak pernah memakai aksen, karena \"é\" beraksen adalah verba 'adalah'. Contoh: \"Eu gosto de chá e de café.\", \"Você quer café ou chá?\", \"É caro, mas é bom.\""
  },
  "comparative-mais-que": {
   "t": "Mais ... do que: perbandingan",
-  "x": "Bandingkan dengan \"mais\" atau \"menos\" + adjektiva + \"do que\" (atau cukup \"que\"): \"mais alto do que meu irmão\". Bahasa Inggris '-er than' menjadi \"mais ... do que\". Sebelum angka pakai \"de\": \"mais de dez\". Contoh: \"Este livro é mais caro do que aquele.\", \"Eu sou mais alto do que meu irmão.\""
+  "x": "Bandingkan dengan \"mais\" atau \"menos\" + kata sifat + \"do que\" (atau cukup \"que\"): \"mais alto do que meu irmão\". '-er than' menjadi \"mais ... do que\". Sebelum angka pakai \"de\": \"mais de dez\". Kesalahan umum: memakai \"de\" sebelum kata benda atau pronomina, seperti \"mais alto de meu irmão\"; katakan \"do que\", bukan \"de\". Tips: 'lebih baik' dan 'lebih buruk' tidak beraturan, jadi katakan \"melhor\" dan \"pior\", bukan \"mais bom\" atau \"mais mau\". Pakai \"menos\": \"menos caro\". Contoh: \"Este livro é mais caro do que aquele.\", \"Eu sou mais alto do que meu irmão.\", \"Esta casa é menos cara.\""
  },
  "pret-er-ir": {
   "t": "Pretérito perfeito: kata kerja -er dan -ir",
-  "x": "Akhiran untuk kata kerja -er dan -ir: -i, -eu/-iu, -emos/-imos, -eram/-iram: \"comi\", \"comeu\", \"comemos\", \"comeram\"; \"parti\", \"partiu\", \"partimos\". Hanya \"-eu\" dan \"-iu\" yang berbeda. Contoh: \"Ontem eu comi arroz e feijão.\", \"Ela partiu cedo.\""
+  "x": "Akhiran untuk verba -er dan -ir: -i, -eu/-iu, -emos/-imos, -eram/-iram: \"comi\", \"comeu\", \"comemos\", \"comeram\"; \"parti\", \"partiu\", \"partimos\". Hanya \"-eu\" dan \"-iu\" yang berbeda. Kesalahan umum: memakai akhiran -ar pada verba -er, seperti \"Ela comou\"; katakan \"Ela comeu\". Tips: \"comemos\" dan \"partimos\" tampak seperti bentuk kini untuk \"nós\", jadi penanda seperti \"ontem\" memperjelas kala. Orang ketiga jamak adalah \"comeram\" dan \"partiram\". Contoh: \"Ontem eu comi arroz e feijão.\", \"Ela partiu cedo.\", \"Nós saímos às oito.\""
  },
  "pret-ir-ser": {
   "t": "Pretérito perfeito: ir dan ser",
-  "x": "\"ir\" dan \"ser\" memakai satu bentuk lampau yang sama: \"fui\", \"foi\", \"fomos\", \"foram\". Konteks yang menentukan: \"Eu fui ao cinema\" (pergi) dan \"Ele foi simpático\" (adalah). \"foi\" tidak memakai aksen. Contoh: \"Ontem eu fui ao cinema.\", \"Nós fomos à praia no domingo.\""
+  "x": "\"ir\" dan \"ser\" memakai satu bentuk lampau yang sama: \"fui\", \"foi\", \"fomos\", \"foram\". Konteks yang menentukan: \"Eu fui ao cinema\" (pergi) dan \"Ele foi simpático\" (adalah). \"foi\" tanpa aksen. Kesalahan umum: menambah aksen, seperti \"fói\"; katakan \"foi\", bukan \"fói\". Tips: \"você\", \"ele\", dan \"ela\" semuanya memakai \"foi\", dan untuk perjalanan pakai \"a\": \"fomos à praia\" menggabungkan \"a\" + \"a\" dengan crase, sedangkan sebelum kata benda maskulin pakai \"ao\": \"fui ao mercado\". Contoh: \"Ontem eu fui ao cinema.\", \"Nós fomos à praia no domingo.\", \"Eles foram ao mercado.\""
  },
  "pret-fazer-ter": {
   "t": "Pretérito perfeito: fazer, ter, estar",
-  "x": "Batang tidak beraturan: \"fazer\" menjadi \"fiz, fez, fizemos, fizeram\"; \"ter\" menjadi \"tive, teve, tivemos, tiveram\"; \"estar\" menjadi \"estive, esteve, estivemos\". Semuanya mengikuti pola \"-e\" tanpa aksen pada orang pertama. Contoh: \"Ontem eu fiz o jantar.\", \"Ela teve muito trabalho.\""
+  "x": "Batang tak beraturan: \"fazer\" menjadi \"fiz, fez, fizemos, fizeram\"; \"ter\" menjadi \"tive, teve, tivemos, tiveram\"; \"estar\" menjadi \"estive, esteve, estivemos\". Mengikuti pola \"-e\" tanpa aksen pada orang pertama. Kesalahan umum: memperlakukannya sebagai verba beraturan, seperti \"Eu fazi\" atau \"Eu tivi\"; katakan \"Eu fiz\" dan \"Eu tive\". Tips: pelajari tiap verba sebagai satu blok: \"fiz\", \"tive\", \"estive\". Bentuk \"você\" berakhir \"-e\" atau \"-z\": \"fez\", \"teve\", \"esteve\". Contoh: \"Ontem eu fiz o jantar.\", \"Ela teve muito trabalho.\", \"Nós estivemos em casa.\""
  },
  "imperfect": {
   "t": "Pretérito imperfeito: kebiasaan di masa lalu",
-  "x": "Imperfeito menggambarkan kebiasaan, situasi lampau yang sedang berlangsung, dan deskripsi. Akhiran: -ar: -ava, -ava, -ávamos, -avam; -er/-ir: -ia, -ia, -íamos, -iam. Dalam bahasa Indonesia seperti 'dulu biasa' atau 'sedang ...'. Contoh: \"Meu avô contava histórias todas as noites.\", \"Nós morávamos perto da praia.\""
+  "x": "Imperfeito menggambarkan kebiasaan, situasi yang berlangsung, dan deskripsi di masa lampau. Akhiran: verba -ar memakai -ava, -ava, -ávamos, -avam; verba -er/-ir memakai -ia, -ia, -íamos, -iam. Setara dengan 'dulu biasa ...' atau 'sedang ...' dan tidak menyatakan bahwa tindakan itu berakhir. Kesalahan umum: memakai perfeito untuk kebiasaan, seperti \"Eu brinquei na rua todo dia\"; katakan \"Eu brincava na rua todo dia\". Tips: \"sempre\", \"todos os dias\", dan \"naquela época\" sering menjadi penandanya. Contoh: \"Meu avô contava histórias todas as noites.\", \"Nós morávamos perto da praia.\""
  },
  "imperfect-irregular": {
   "t": "Imperfeito: ser, ter, ir, vir, pôr",
-  "x": "Hanya empat kata kerja yang tidak beraturan dalam imperfeito: \"ser\" (era, éramos), \"ter\" (tinha), \"vir\" (vinha) dan \"pôr\" (punha). \"ir\" beraturan: \"ia, íamos\". Perhatikan aksen pada \"íamos\" dan \"éramos\". Contoh: \"Eu era muito tímido.\", \"Ela tinha um cachorro grande.\""
+  "x": "Hanya empat verba yang tidak beraturan dalam imperfeito: \"ser\" (era, éramos), \"ter\" (tinha), \"vir\" (vinha) dan \"pôr\" (punha). \"ir\" beraturan: \"ia, íamos\". Perhatikan aksen pada \"íamos\" dan \"éramos\": jatuh pada vokal sebelum \"-mos\". Kesalahan umum: membentuknya dari bentuk kini, seperti \"Eu seia\" atau \"Ele tenia\"; katakan \"Eu era\" dan \"Ele tinha\". Tips: orang lain dari \"ser\" adalah \"era\", \"eram\", dan \"éramos\", tidak pernah \"-ia\". Contoh: \"Eu era muito tímido.\", \"Ela tinha um cachorro grande.\", \"Nós íamos à escola a pé.\""
  },
  "preterite-vs-imperfect": {
   "t": "Perfeito dan imperfeito dalam satu kalimat",
-  "x": "Pakai imperfeito untuk latar atau tindakan yang sedang berlangsung, dan perfeito untuk peristiwa selesai yang menyela: \"Eu estava em casa quando você ligou\". Perfeito juga menyebut langkah-langkah yang selesai. Penutur bahasa Inggris sering mencampurnya. Contoh: \"Enquanto ela cozinhava, ele leu o jornal.\", \"Choveu muito, mas nós saímos.\""
+  "x": "Pakai imperfeito untuk latar atau tindakan yang sedang berlangsung, dan perfeito untuk peristiwa yang selesai dan menyela: \"Eu estava em casa quando você ligou\". Pelajar sering mencampurnya. Kesalahan umum: memakai perfeito untuk latar, seperti \"Eu estive em casa quando você ligou\"; katakan \"Eu estava em casa quando você ligou\". Tips: \"enquanto\" biasanya berpasangan dengan imperfeito, dan \"de repente\" dengan perfeito. Contoh: \"Enquanto ela cozinhava, ele leu o jornal.\", \"Choveu muito, mas nós saímos.\", \"Eu dormia quando o telefone tocou.\""
  },
  "ter-que-precisar": {
   "t": "Ter que / precisar de",
-  "x": "\"ter que\" + infinitif menyatakan kewajiban: \"Eu tenho que estudar\". \"Precisar de\" + infinitif atau kata benda berarti 'perlu'. Di Brasil \"ter de\" lebih formal. Jangan menghilangkan \"que\". Contoh: \"Nós temos que sair agora.\", \"Você precisa descansar.\""
+  "x": "\"ter que\" + infinitif menyatakan keharusan: \"Eu tenho que estudar\". \"Precisar de\" + infinitif atau kata benda berarti 'perlu'. Di Brasil \"ter de\" lebih formal. Jangan menghilangkan \"que\". Kesalahan umum: membuang kata penghubung, seperti \"Eu tenho estudar\"; katakan \"Eu tenho que estudar\". Tips: dengan kata benda, \"precisar\" selalu memakai \"de\": \"Eu preciso de ajuda\", dan dengan infinitif juga umum: \"Você precisa descansar\". Contoh: \"Nós temos que sair agora.\", \"Você precisa descansar.\", \"Ele precisa de um dicionário.\""
  },
  "dever-poder": {
   "t": "Dever dan poder",
-  "x": "\"dever\" + infinitif memberi saran atau kemungkinan kuat: \"Você deve beber mais água\", \"Eles devem chegar às oito\". \"Poder\" memberi izin atau kemampuan: \"Posso entrar?\". Jangan keliru dengan \"dever\" yang berarti 'berutang', yang juga ada bersama kata benda. Contoh: \"Você deve beber mais água.\", \"Posso entrar?\""
+  "x": "\"dever\" + infinitif memberi saran atau kemungkinan kuat: \"Você deve beber mais água\", \"Eles devem chegar às oito\". \"Poder\" menyatakan izin atau kemampuan: \"Posso entrar?\". Jangan keliru \"dever\" dengan 'berutang', yang juga ada dengan kata benda. Kesalahan umum: menambah \"de\" atau \"que\" setelah \"dever\", seperti \"Você deve de beber\"; katakan \"Você deve beber\". Tips: untuk permintaan sopan pakai \"poder\" dalam pertanyaan: \"Você pode me ajudar?\". Contoh: \"Você deve beber mais água.\", \"Posso entrar?\", \"Eu devo dinheiro ao meu irmão.\""
  },
  "comparatives-irregular": {
   "t": "Melhor, pior, maior, menor",
-  "x": "Empat adjektiva tidak beraturan: \"bom\" menjadi \"melhor\", \"mau\" menjadi \"pior\", \"grande\" menjadi \"maior\", \"pequeno\" menjadi \"menor\". Jangan katakan \"mais bom\" atau \"mais grande\". Pakai \"do que\" untuk pembanding kedua. Contoh: \"Este restaurante é melhor do que aquele.\", \"Meu irmão é menor do que eu.\""
+  "x": "Empat kata sifat tidak beraturan: \"bom\" menjadi \"melhor\", \"mau\" menjadi \"pior\", \"grande\" menjadi \"maior\", \"pequeno\" menjadi \"menor\". Jangan katakan \"mais bom\" atau \"mais grande\". Pakai \"do que\" untuk pembanding kedua. Kesalahan umum: \"mais bom que\"; katakan \"melhor do que\". Tips: \"melhor\" dan \"pior\" juga membandingkan adverbia, seperti \"Ela canta melhor do que eu\", dan jamaknya cukup menambah \"-es\": \"melhores\", \"piores\", \"maiores\", \"menores\". Contoh: \"Este restaurante é melhor do que aquele.\", \"Meu irmão é menor do que eu.\", \"Hoje o trânsito está pior.\""
  },
  "superlative": {
   "t": "Paling dan paling tidak",
-  "x": "Pakai artikel + \"mais/menos\" + adjektiva: \"a mais inteligente\". \"De\" memperkenalkan kelompoknya: \"da turma\". Dengan bentuk tidak beraturan, tetap \"o melhor\", \"o pior\". Jangan mengulang \"mais\" setelah artikel. Contoh: \"Ela é a mais inteligente da turma.\", \"Este é o melhor filme do ano.\""
+  "x": "Pakai artikel + \"mais/menos\" + kata sifat: \"a mais inteligente\". \"De\" memperkenalkan kelompoknya: \"da turma\". Dengan bentuk tak beraturan tetap \"o melhor\", \"o pior\". Jangan ulangi \"mais\" setelah artikel. Kesalahan umum: memakai \"em\" untuk kelompok, seperti \"a mais inteligente na turma\"; katakan \"a mais inteligente da turma\". Tips: artikel menyesuaikan gender dan jumlah kata benda, dan kata sifat juga: \"as mais caras\". Contoh: \"Ela é a mais inteligente da turma.\", \"Este é o melhor filme do ano.\", \"Eles são os menos cansados.\""
  },
  "direct-object-pronouns": {
   "t": "Pronomina objek: me, te, nos",
-  "x": "\"me\", \"te\", dan \"nos\" menggantikan objek langsung untuk 'saya', 'kamu', dan 'kita/kami' dan di Brasil biasanya diletakkan sebelum kata kerja: \"Eu te amo\". Dengan \"você\" banyak orang Brasil memakai \"te\" atau, lebih formal, \"o/a\". Contoh: \"Ela me viu no mercado.\", \"Você nos ajudou muito.\""
+  "x": "\"me\", \"te\", dan \"nos\" menggantikan objek langsung untuk 'saya', 'kamu', dan 'kami' dan di Brasil biasanya berada sebelum verba: \"Eu te amo\". Dengan \"você\" banyak orang Brasil memakai \"te\" atau lebih formal \"o/a\". Kesalahan umum: menaruh klitik setelah verba biasa, seperti \"Eu amo te\"; katakan \"Eu te amo\". Tips: dalam kalimat negatif pronomina tetap sebelum verba: \"Ela não me viu\". Contoh: \"Ela me viu no mercado.\", \"Você nos ajudou muito.\", \"Eu te ligo amanhã.\""
  },
  "indirect-object": {
   "t": "Objek tidak langsung: me, te, lhe, para ele",
-  "x": "\"me\" dan \"te\" juga berfungsi sebagai objek tidak langsung: \"Ela me deu um livro\". Untuk 'kepada dia' orang Brasil lebih suka \"para ele/ela\" daripada \"lhe\". Pronomina diletakkan sebelum kata kerja, atau di antara \"ir\" dan infinitif. Contoh: \"Eu vou escrever para ele.\", \"Você pode me emprestar a caneta?\""
+  "x": "\"me\" dan \"te\" juga berfungsi sebagai objek tak langsung: \"Ela me deu um livro\". Untuk 'kepadanya' orang Brasil lebih memilih \"para ele/ela\" daripada \"lhe\". Pronomina berada sebelum verba, atau di antara \"ir\" dan infinitif. Kesalahan umum: menaruhnya setelah verba, seperti \"Ela deu me um livro\"; katakan \"Ela me deu um livro\". Tips: dalam tutur \"lhe\" terdengar formal, jadi \"Eu dei o livro para ela\" adalah pilihan yang alami. Contoh: \"Eu vou escrever para ele.\", \"Você pode me emprestar a caneta?\", \"Ele me mandou uma mensagem.\""
  },
  "possessive-dele": {
   "t": "Dele, dela, deles: kepemilikan",
-  "x": "Untuk menghindari kerancuan \"seu\", pakai \"de\" + pronomina: \"dele\", \"dela\", \"deles\", \"delas\". Letaknya setelah kata benda dan menyesuaikan pemilik, bukan benda yang dimiliki: \"a casa dela\". Contoh: \"O carro dele é azul.\", \"A casa deles fica longe.\""
+  "x": "Untuk menghindari ketaksaan \"seu\", pakai \"de\" + pronomina: \"dele\", \"dela\", \"deles\", \"delas\". Letaknya setelah kata benda dan menyesuaikan pemilik, bukan benda yang dimiliki: \"a casa dela\". Kesalahan umum: memakai \"seu\" ketika pemiliknya orang ketiga yang tidak jelas, seperti \"seu carro\"; katakan \"o carro dele\". Tips: \"dele\" adalah \"de\" + \"ele\", jadi dengan \"ela\" menjadi \"dela\", dan kata benda tetap memakai artikelnya sendiri. Contoh: \"O carro dele é azul.\", \"A casa deles fica longe.\", \"Os livros dela estão na mesa.\""
  },
  "por-vs-para": {
   "t": "Por dan para",
-  "x": "\"para\" menunjukkan penerima, tujuan, atau arah: \"Este presente é para você\". \"Por\" menunjukkan sebab, pertukaran, dan perjalanan melewati: \"Obrigado por tudo\", \"passamos por Portugal\". Bahasa Inggris 'for' bisa keduanya. Contoh: \"Este presente é para você.\", \"Nós viajamos por Portugal.\""
+  "x": "\"para\" menunjukkan penerima, tujuan, atau arah: \"Este presente é para você\". \"Por\" menunjukkan sebab, pertukaran, dan perjalanan melewati: \"Obrigado por tudo\", \"passamos por Portugal\". Kata 'untuk' dalam bahasa Indonesia bisa berarti keduanya. Kesalahan umum: memakai \"por\" untuk penerima, seperti \"Este presente é por você\"; katakan \"Este presente é para você\". Tips: \"por\" juga menyatakan harga atau pertukaran, \"pago por isso\", dan \"para\" menyatakan tenggat, \"para amanhã\". Contoh: \"Este presente é para você.\", \"Nós viajamos por Portugal.\", \"Obrigado por tudo.\""
  },
  "prep-com-sem": {
   "t": "Com dan sem",
-  "x": "\"com\" berarti 'dengan', \"sem\" 'tanpa'. Keduanya diikuti kata benda atau infinitif: \"sem fazer barulho\". \"Comigo\", \"contigo\", \"conosco\" adalah bentuk khusus dengan \"com\". Jangan menambahkan artikel setelah \"sem\" bila kata bendanya umum. Contoh: \"Eu bebo café sem açúcar.\", \"Ela mora com os pais.\""
+  "x": "\"com\" berarti 'dengan', \"sem\" 'tanpa'. Keduanya dipakai dengan kata benda atau infinitif: \"sem fazer barulho\". \"Comigo\", \"contigo\", \"conosco\" adalah bentuk khusus dengan \"com\". Jangan menambah artikel setelah \"sem\" bila kata bendanya umum. Kesalahan umum: \"com eu\" atau \"com nós\"; katakan \"comigo\" dan \"conosco\". Tips: \"sem\" + infinitif menggantikan 'tanpa' + verba, dan lawan \"sem\" adalah \"com\" pada menu: \"café com leite\". Contoh: \"Eu bebo café sem açúcar.\", \"Ela mora com os pais.\", \"Ele saiu sem falar.\""
  },
  "ha-tempo": {
   "t": "Há + waktu: lamanya",
-  "x": "\"há\" + ungkapan waktu berarti 'yang lalu' atau 'selama': \"há dois anos\". Dengan presen berarti lamanya: \"Eu moro aqui há dois anos\" (saya sudah tinggal di sini dua tahun). Dengan lampau berarti 'yang lalu': \"Cheguei há dois anos\". Contoh: \"Ela estuda português há muito tempo.\", \"Há três dias que não chove.\""
+  "x": "\"há\" + keterangan waktu berarti 'selama' (durasi) atau 'yang lalu' (titik di masa lampau): \"há dois anos\". Dengan kata kerja bentuk sekarang, artinya durasi: \"Eu moro aqui há dois anos\" (Saya sudah tinggal di sini selama dua tahun). Dengan kata kerja lampau, artinya 'yang lalu': \"Cheguei há dois anos\". Kesalahan umum: memakai \"desde\" dengan lama waktu, seperti \"desde dois anos\"; katakan \"há dois anos\". Tips: \"desde\" butuh titik awal: \"desde 2022\". Contoh: \"Ela estuda português há muito tempo.\", \"Há três dias que não chove.\", \"Moro aqui desde 2022.\""
  },
  "porque": {
   "t": "Porque / por que / por quê",
-  "x": "\"por que\" (dua kata) membuka pertanyaan: \"Por que você está triste?\". \"Porque\" (satu kata) menjawab: \"Porque estou cansado\". \"Por quê\" dengan aksen dipakai di akhir pertanyaan: \"Você saiu, por quê?\". \"Porquê\" adalah kata benda. Contoh: \"Eu estou cansado porque trabalhei muito.\", \"Por que você está triste?\""
+  "x": "\"por que\" (dua kata) membuka pertanyaan: \"Por que você está triste?\". \"Porque\" (satu kata) menyatakan alasan: \"Porque estou cansado\". \"Por quê\" dengan aksen dipakai di akhir pertanyaan: \"Você saiu, por quê?\". \"Porquê\" adalah kata benda yang berarti 'alasan'. Kesalahan umum: menjawab dengan dua kata; katakan \"Porque estou cansado\", bukan \"Por que estou cansado\". Tips: \"por que\" juga muncul di dalam kalimat: \"Não sei por que ela saiu\". Contoh: \"Eu estou cansado porque trabalhei muito.\", \"Por que você está triste?\", \"Não sei por que ela saiu.\""
  },
  "if-clause-simple": {
   "t": "Se + presen",
-  "x": "\"se\" + presen menyatakan syarat nyata, dan hasilnya dalam presen atau masa depan dekat: \"Se chover, eu fico em casa\". Di Brasil klausa dengan \"se\" memakai subjungtif futuro. Untuk kebiasaan, presen juga boleh. Contoh: \"Se você estudar, vai passar.\", \"Se eu puder, eu ajudo.\""
+  "x": "\"se\" + kata kerja menyatakan syarat nyata yang mungkin terjadi. Untuk peristiwa masa depan, bahasa Portugis Brasil menaruh kata kerja setelah \"se\" dalam futuro subjuntivo, dan hasilnya dalam bentuk sekarang atau masa depan dekat: \"Se chover, eu fico em casa\". Untuk kebiasaan dan fakta umum, bentuk sekarang juga bisa: \"Se chove, a rua alaga\". Kesalahan umum: memakai futuro setelah \"se\", seperti \"Se você estudará\"; katakan \"Se você estudar\". Tips: hasilnya sering pakai \"vai\" + infinitif. Contoh: \"Se você estudar, vai passar.\", \"Se eu puder, eu ajudo.\", \"Se chover amanhã, ficamos em casa.\""
  },
  "imperative-negative": {
   "t": "Imperatif negatif",
-  "x": "Letakkan \"não\" sebelum bentuk subjungtif: \"Não fale alto\", \"Não coma tanto doce\". Bentuk negatifnya sama dengan yang positif untuk \"você\": cukup \"não\" + bentuknya. Untuk \"vocês\": \"Não falem\". Contoh: \"Não abra a janela.\", \"Não fale alto aqui.\""
+  "x": "Taruh \"não\" sebelum bentuk subjuntivo: \"Não fale alto\", \"Não coma tanto doce\". Untuk \"você\", perintah negatif memakai bentuk subjuntivo yang sama dengan perintah positif, jadi cukup tambahkan \"não\". Untuk \"vocês\" pakai bentuk jamak: \"Não falem\". Kesalahan umum: memakai infinitif untuk perintah langsung, seperti \"Não falar alto\"; katakan \"Não fale alto\". Tips: pronomina objek biasanya di depan kata kerja: \"Não me diga\". Contoh: \"Não abra a janela.\", \"Não fale alto aqui.\", \"Não esqueça a chave.\""
  },
  "ficar": {
   "t": "Ficar: keadaan, perubahan, dan tempat",
-  "x": "\"ficar\" punya banyak arti: 'tinggal/tetap' (\"Eu fico em casa\"), 'menjadi' (\"Ela ficou feliz\"), dan 'terletak' (\"O supermercado fica perto daqui\"). Sering dipakai menggantikan \"ser/estar\" untuk posisi. Contoh: \"Ela ficou feliz com a notícia.\", \"O supermercado fica perto daqui.\""
+  "x": "\"ficar\" punya banyak makna: 'tinggal, tetap' (\"Eu fico em casa\"), 'menjadi' (\"Ela ficou feliz\"), dan 'terletak' (\"O supermercado fica perto daqui\"). Untuk lokasi tempat yang tetap, sering dipakai sebagai ganti \"ser/estar\". Kesalahan umum: memakai \"ficar\" untuk profesi atau identitas; katakan \"Ela é médica\", bukan \"Ela fica médica\". Tips: \"ficar\" + adjektiva menekankan perubahan keadaan: \"ficar cansado\" berarti 'menjadi lelah'. Contoh: \"Ela ficou feliz com a notícia.\", \"O supermercado fica perto daqui.\", \"Eu fiquei em casa ontem.\""
  },
  "ja-ainda": {
   "t": "Já, ainda, ainda não",
-  "x": "\"já\" berarti 'sudah' atau 'sudah ... belum' dalam pertanyaan: \"Você já comeu?\". \"Ainda\" berarti 'masih', dan \"ainda não\" berarti 'belum': \"Ela ainda não chegou\". Letaknya sebelum kata kerja. Contoh: \"Eu já terminei o trabalho.\", \"Ela ainda não chegou.\""
+  "x": "\"já\" berarti 'sudah', dan 'sudah' dalam pertanyaan: \"Você já comeu?\". \"Ainda\" berarti 'masih', dan \"ainda não\" berarti 'belum': \"Ela ainda não chegou\". Keduanya biasanya di depan kata kerja: \"Eu já tinha saído\". Kesalahan umum: memakai \"já não\" untuk 'belum'; katakan \"ainda não\", bukan \"já não\". Tips: \"já não\" berarti 'tidak lagi': \"Ele já não mora aqui\". Contoh: \"Eu já terminei o trabalho.\", \"Ela ainda não chegou.\", \"Eles ainda moram aqui.\""
  },
  "degree-demais": {
   "t": "Muito, demais, bem, bastante",
-  "x": "\"demais\" diletakkan setelah adjektiva atau kata kerja dan berarti 'terlalu': \"quente demais\". \"Muito\" diletakkan sebelumnya: \"muito quente\". \"Bem\" bisa berarti 'sangat' (\"bem pequeno\") dan \"bastante\" berarti 'cukup'. Jangan katakan \"muito demais\". Contoh: \"Este café está quente demais.\", \"Ela canta muito bem.\""
+  "x": "\"demais\" ditaruh setelah adjektiva atau kata kerja dan berarti 'terlalu': \"quente demais\". \"Muito\" ditaruh di depan dan berarti 'sangat': \"muito quente\". \"Bem\" bisa berarti 'sangat' (\"bem pequeno\") dan \"bastante\" berarti 'cukup': \"bastante útil\". Jangan katakan \"muito demais\". Kesalahan umum: menumpuk kedua kata; katakan \"quente demais\" atau \"muito quente\", bukan \"muito demais\". Tips: setelah kata kerja, \"demais\" berarti 'banyak': \"Ele fala demais\". Contoh: \"Este café está quente demais.\", \"Ela canta muito bem.\", \"Eu gostei bastante do filme.\""
  },
  "all-each": {
   "t": "Todo, toda, cada, todos",
-  "x": "\"todo dia\" berarti 'setiap hari' (tanpa artikel). \"Todo o dia\" berarti 'sepanjang hari'. \"Cada\" tidak berubah dan dipakai dengan tunggal: \"cada aluno\". \"Todos os alunos\" berarti 'semua murid'. Contoh: \"Todo dia eu estudo.\", \"Todos os alunos chegaram.\""
+  "x": "\"todo dia\" berarti 'setiap hari' (tanpa artikel). \"Todo o dia\" berarti 'sepanjang hari'. \"Cada\" tidak berubah dan dipakai dengan bentuk tunggal: \"cada aluno\". \"Todos os alunos\" berarti 'semua siswa'; \"todos\" jamak sebelum kata benda memakai artikel. Kesalahan umum: menaruh kata benda jamak setelah \"cada\"; katakan \"cada aluno\", bukan \"cada alunos\". Tips: \"toda semana\" dan \"todo mês\" mengikuti pola \"todo dia\". Contoh: \"Todo dia eu estudo.\", \"Todos os alunos chegaram.\", \"Cada aluno tem um livro.\""
  },
  "indefinites": {
   "t": "Alguém, ninguém, algo, nada",
-  "x": "\"alguém\" berarti 'seseorang' dan \"ninguém\" 'tak seorang pun'. \"algo\" berarti 'sesuatu' dan \"nada\" 'tidak ada apa-apa'. Setelah kata kerja, pakai negasi ganda: \"Não vi ninguém\", \"Não tem nada\". Sebelum kata kerja tidak perlu \"não\". Contoh: \"Alguém está na porta.\", \"Não tem nada na geladeira.\""
+  "x": "\"alguém\" berarti 'seseorang' dan \"ninguém\" 'tidak seorang pun'. \"algo\" berarti 'sesuatu' dan \"nada\" 'tidak ada apa-apa'. Setelah kata kerja, pakai negasi ganda: \"Não vi ninguém\", \"Não tem nada\". Sebelum kata kerja tidak perlu \"não\": \"Ninguém chegou\". Kesalahan umum: menghilangkan \"não\" setelah kata kerja, seperti \"Vi ninguém\"; katakan \"Não vi ninguém\". Tips: dalam pertanyaan dan tawaran pakai \"alguém\" dan \"algo\": \"Você quer algo?\". Contoh: \"Alguém está na porta.\", \"Não tem nada na geladeira.\", \"Ninguém sabe a resposta.\""
  },
  "relative-que": {
   "t": "Pronomina relatif: que",
-  "x": "\"que\" menghubungkan kata benda dengan klausa dan mewakili orang atau benda, sebagai subjek atau objek: \"o livro que eu li\". Jangan mengulang pronomina objek (\"o livro que eu li ele\" salah). Jangan menghilangkan \"que\" seperti kadang dalam bahasa Inggris. Contoh: \"A casa que eles compraram é grande.\", \"Eu conheço a moça que mora aqui.\""
+  "x": "\"que\" menghubungkan kata benda dengan klausa dan mewakili orang atau benda, sebagai subjek atau objek: \"o livro que eu li\". Pronomina relatif sudah menggantikan kata benda, jadi jangan diulang. Kesalahan umum: menambah pronomina objek, seperti \"o livro que eu li ele\"; katakan \"o livro que eu li\". Jangan pernah membuang \"que\" seperti kadang dalam bahasa Inggris ('the book I read'). Tips: setelah preposisi pakai \"de que\" atau \"em que\". Contoh: \"A casa que eles compraram é grande.\", \"Eu conheço a moça que mora aqui.\", \"O filme de que gostei é novo.\""
  },
  "relative-onde": {
   "t": "Onde / em que: tempat",
-  "x": "\"onde\" berarti 'di mana' dan menghubungkan ke tempat: \"a cidade onde eu nasci\". Alternatifnya \"em que\" bekerja sama: \"a casa em que moro\". \"Onde\" tidak dipakai untuk waktu. Contoh: \"O restaurante onde jantamos é caro.\", \"Esta é a cidade onde eu nasci.\""
+  "x": "\"onde\" berarti 'di mana' dan merujuk ke tempat: \"a cidade onde eu nasci\". Alternatifnya \"em que\" bekerja sama: \"a casa em que moro\". \"Onde\" tidak dipakai untuk waktu; dengan kata benda waktu pakai \"em que\". Kesalahan umum: memakai \"onde\" setelah kata waktu, seperti \"o dia onde nos conhecemos\"; katakan \"o dia em que nos conhecemos\". Tips: dengan kata kerja gerak pakai \"aonde\": \"Aonde você vai?\". Contoh: \"O restaurante onde jantamos é caro.\", \"Esta é a cidade onde eu nasci.\", \"Aonde vocês vão?\""
  },
  "polite-poderia": {
   "t": "Poderia, gostaria: kesopanan",
-  "x": "Kondisional \"poderia\" dan \"gostaria\" memperhalus permintaan: \"Poderia me ajudar, por favor?\". Imperfeito \"podia\" juga umum dalam percakapan. Bentuk-bentuk ini terdengar lebih hormat daripada \"pode\". Contoh: \"Eu gostaria de reservar uma mesa.\", \"Podia repetir, por favor?\""
+  "x": "Kondisional \"poderia\" dan \"gostaria\" memperhalus permintaan: \"Poderia me ajudar, por favor?\". Imperfeito \"podia\" juga umum dalam percakapan. Bentuk ini terdengar lebih sopan daripada \"pode\". Untuk keinginan pakai \"gostaria de\" + infinitif. Kesalahan umum: meminta kepada orang asing dengan \"quero\" saja, yang terdengar kasar, seperti \"Quero um café\"; katakan \"Gostaria de um café\". Tips: tambahkan \"por favor\" dan, dalam bahasa formal, \"o senhor\" atau \"a senhora\". Contoh: \"Eu gostaria de reservar uma mesa.\", \"Podia repetir, por favor?\", \"Poderia abrir a janela, por favor?\""
  },
  "doer-sentir": {
   "t": "Doer dan sentir",
-  "x": "\"doer\" berarti 'sakit' dan menyesuaikan bagian yang sakit: \"Minha cabeça dói\", \"Meus pés doem\". Orangnya bukan subjek. \"Sentir\" berarti 'merasa': \"Eu sinto dor nas costas\". Perhatikan: \"eu sinto\". Contoh: \"Minha cabeça dói.\", \"Meus pés doem muito.\""
+  "x": "\"doer\" berarti 'sakit' dan menyesuaikan dengan bagian yang sakit: \"Minha cabeça dói\", \"Meus pés doem\". Orangnya bukan subjek; bagian tubuhnya yang menjadi subjek. \"Sentir\" berarti 'merasa': \"Eu sinto dor nas costas\". Perhatikan: \"eu sinto\". Kesalahan umum: menjadikan orang sebagai subjek, seperti \"Eu dói a cabeça\"; katakan \"Minha cabeça dói\". Tips: untuk keluhan umum pakai \"estar com dor de\" + kata benda: \"Estou com dor de garganta\". Contoh: \"Minha cabeça dói.\", \"Meus pés doem muito.\", \"Estou com dor de garganta.\""
  },
  "weather": {
   "t": "Cuaca: está, faz",
-  "x": "Pakai \"está\" untuk keadaan: \"Está chovendo\", \"Está nublado\". Pakai \"faz\" untuk suhu dan matahari: \"Faz frio\", \"Faz calor\", \"Faz sol\". Kata kerjanya tetap tunggal. Pakai \"vai fazer\" untuk masa depan. Contoh: \"Hoje está chovendo.\", \"Faz muito frio no inverno.\""
+  "x": "Pakai \"está\" untuk keadaan: \"Está chovendo\", \"Está nublado\". Pakai \"faz\" untuk suhu dan matahari: \"Faz frio\", \"Faz calor\", \"Faz sol\". Kata kerja tetap tunggal. Untuk masa depan pakai \"vai fazer\": \"Vai fazer calor amanhã\". Kesalahan umum: memakai \"ser\" untuk cuaca, seperti \"É chovendo\"; katakan \"Está chovendo\". Tips: \"chover\" tidak punya subjek: \"Choveu muito ontem\". Contoh: \"Hoje está chovendo.\", \"Faz muito frio no inverno.\", \"Amanhã vai fazer sol.\""
  },
  "dates": {
   "t": "Tanggal: hari, bulan, dan tahun",
-  "x": "Katakan \"dia\" + bilangan pokok + \"de\" + bulan: \"dia cinco de maio\". Tanggal satu memakai \"primeiro\": \"dia primeiro de maio\". Tahun diucapkan sebagai satu bilangan: \"mil novecentos e noventa\". Pakai \"em\" untuk tahun. Contoh: \"Hoje é dia cinco de maio.\", \"Eu nasci em mil novecentos e noventa.\""
+  "x": "Katakan \"dia\" + bilangan pokok + \"de\" + bulan: \"dia cinco de maio\". Hari pertama memakai \"primeiro\": \"dia primeiro de maio\". Tahun diucapkan sebagai satu bilangan: \"mil novecentos e noventa\". Untuk tahun pakai \"em\". Kesalahan umum: memakai bilangan tingkat setelah hari pertama, seperti \"dia quinto de maio\"; katakan \"dia cinco de maio\". Tips: nama bulan tidak ditulis dengan huruf kapital dalam bahasa Portugis. Contoh: \"Hoje é dia cinco de maio.\", \"Eu nasci em mil novecentos e noventa.\", \"Meu aniversário é dia dez de junho.\""
  },
  "too-also": {
   "t": "Também, tampouco, nem",
-  "x": "\"também\" berarti 'juga': \"Eu também gosto\". \"Também não\" berarti 'juga tidak': \"Eu também não\". \"Nem\" berarti 'bahkan tidak' atau 'maupun': \"Eles nem telefonaram\". Jangan pakai \"também\" sendirian untuk persetujuan negatif. Contoh: \"Eu também gosto de música.\", \"Ela não come carne e eu também não.\""
+  "x": "\"também\" berarti 'juga': \"Eu também gosto\". Untuk setuju dengan kalimat negatif, pakai \"Também não\", yang berarti 'juga tidak': \"Eu também não\". \"Nem\" berarti 'bahkan tidak' atau 'maupun': \"Eles nem telefonaram\". Kesalahan umum: menjawab kalimat negatif dengan \"Eu também\"; katakan \"Eu também não\". Tips: \"nem ... nem\" menghubungkan dua negasi, seperti \"Não bebo nem fumo\"; \"tampouco\" adalah 'juga tidak' yang lebih formal. Contoh: \"Eu também gosto de música.\", \"Ela não come carne e eu também não.\""
  },
  "as-as": {
   "t": "Tão ... quanto: kesetaraan",
-  "x": "Bandingkan yang setara dengan \"tão\" + adjektiva + \"quanto\" (atau \"como\"): \"tão alta quanto eu\". Dengan kata kerja atau kata benda pakai \"tanto ... quanto\": \"Eu falo tanto quanto ela\". \"Tanto\" menyesuaikan kata benda. Contoh: \"Ela é tão alta quanto eu.\", \"Este livro é tão bom quanto o outro.\""
+  "x": "Bandingkan yang setara dengan \"tão\" + adjektiva + \"quanto\" (atau \"como\"): \"tão alta quanto eu\". Dengan kata kerja atau kata benda pakai \"tanto ... quanto\": \"Eu falo tanto quanto ela\". \"Tanto\" menyesuaikan dengan kata benda: \"tantas amigas quanto ele\". Kesalahan umum: memakai \"tanto\" sebelum adjektiva; katakan \"tão alta\", bukan \"tanto alta\". Tips: untuk perbandingan tak setara pakai \"mais ... do que\", seperti \"mais alto do que eu\". Contoh: \"Ela é tão alta quanto eu.\", \"Este livro é tão bom quanto o outro.\""
  },
  "no-na-contractions": {
   "t": "Num, numa, nesse, naquele",
-  "x": "\"em\" menyatu dengan artikel dan demonstratif: \"num\" (em + um), \"numa\", \"nesse\" (em + esse), \"naquele\" (em + aquele), \"neste\". Penyatuan ini wajib dalam tulisan yang baik. Contoh: \"Ele mora num apartamento pequeno.\", \"A chave está nessa gaveta.\""
+  "x": "\"em\" menyatu dengan artikel dan demonstrativa: \"num\" (em + um), \"numa\", \"nesse\" (em + esse), \"naquele\" (em + aquele), \"neste\". Kontraksi ini wajib dalam tulisan biasa. Bandingkan \"em\" + \"o\" = \"no\" dan \"em\" + \"a\" = \"na\", yang bekerja sama. Kesalahan umum: menulis bagian-bagiannya terpisah; katakan \"nesse\", bukan \"em esse\". Tips: \"de\" berkontraksi dengan cara yang sama: \"desse\", \"daquele\", \"dele\". Contoh: \"Ele mora num apartamento pequeno.\", \"A chave está nessa gaveta.\""
  },
  "pelo-pela": {
   "t": "Pelo, pela (por + o/a)",
-  "x": "\"por\" + \"o/a/os/as\" menyatu menjadi \"pelo\", \"pela\", \"pelos\", \"pelas\". Artinya 'melalui', 'oleh', atau 'demi': \"pelo parque\". Ditulis satu kata, tanpa apostrof. Contoh: \"Eu passo pelo parque todo dia.\", \"Obrigado pelo presente.\""
+  "x": "\"por\" + \"o/a/os/as\" berkontraksi menjadi \"pelo\", \"pela\", \"pelos\", \"pelas\". Artinya 'melalui', 'oleh' atau 'demi': \"pelo parque\". Ditulis satu kata, tanpa apostrof. Kesalahan umum: menulis \"por o parque\"; katakan \"pelo parque\", bukan \"por o parque\". Tips: bentuk yang sama muncul dalam frasa tetap seperti \"pela manhã\" ('di pagi hari') dan \"pelo menos\" ('setidaknya'). Contoh: \"Eu passo pelo parque todo dia.\", \"Obrigado pelo presente.\""
  },
  "vocabulary-family": {
   "t": "Keluarga dan profesi",
-  "x": "Kata dasar: \"pai, mãe, irmão, irmã, avô, avó, tio, tia, primo, prima\". Profesi tidak memakai artikel setelah \"ser\": \"Meu pai é engenheiro\". Banyak profesi berubah menurut gender: \"professor, professora\". Contoh: \"Minha irmã estuda medicina.\", \"O irmão do meu pai é meu tio.\""
+  "x": "Kata dasar: \"pai, mãe, irmão, irmã, avô, avó, tio, tia, primo, prima\". Profesi tidak memakai artikel setelah \"ser\": \"Meu pai é engenheiro\". Banyak profesi berubah menurut gender: \"professor, professora\". Kesalahan umum: mencampur \"avô\" ('kakek') dan \"avó\" ('nenek'), yang hanya beda aksen; katakan \"minha avó\" untuk nenek, bukan \"minha avô\". Tips: \"os avós\" berarti 'kakek-nenek' dan \"os pais\" berarti 'orang tua'. Contoh: \"Minha irmã estuda medicina.\", \"O irmão do meu pai é meu tio.\""
  },
  "pret-com-ser-estar": {
   "t": "Foi / era / esteve",
-  "x": "Dalam masa lampau \"ser\" dan \"estar\" mempertahankan perbedaan yang sama: \"O filme foi muito bom\" (peristiwa selesai), \"Estava muito frio\" (keadaan yang berlangsung), \"Eu estive doente\" (periode yang sudah selesai). Pakai imperfeito untuk deskripsi latar. Contoh: \"Ontem estava muito frio.\", \"Eu estive doente semana passada.\""
+  "x": "Di masa lampau, \"ser\" dan \"estar\" tetap dibedakan: \"O filme foi muito bom\" (peristiwa selesai), \"Estava muito frio\" (keadaan yang berlangsung), \"Eu estive doente\" (periode yang sudah selesai). Pakai imperfeito untuk deskripsi latar. Kesalahan umum: memakai \"ser\" untuk keadaan sementara, seperti \"Eu fui doente\"; katakan \"Eu estive doente\". Tips: \"era\" menggambarkan sifat tetap atau latar: \"Ele era muito alto\". Contoh: \"Ontem estava muito frio.\", \"Eu estive doente semana passada.\""
  },
  "stative-gostava": {
   "t": "Gostava / queria: keadaan di masa lalu",
-  "x": "Untuk perasaan, keinginan, dan preferensi di masa lalu, bahasa Portugis memakai imperfeito: \"Eu gostava de futebol\", \"Ela queria ser médica\". Ini keadaan yang berlangsung, bukan peristiwa. Bandingkan dengan perfeito \"quis\" (mencoba dan ingin) yang artinya berbeda. Contoh: \"Eu gostava de jogar futebol.\", \"Nós preferíamos o campo.\""
+  "x": "Untuk perasaan, keinginan, dan preferensi di masa lampau, bahasa Portugis memakai imperfeito: \"Eu gostava de futebol\", \"Ela queria ser médica\". Ini keadaan yang berlangsung, bukan peristiwa. Bandingkan dengan perfeito \"quis\", yang menandai satu momen: \"Ela não quis ir\" berarti 'dia menolak pergi'. Kesalahan umum: memakai perfeito untuk preferensi yang bertahan; katakan \"Eu gostava de futebol\", bukan \"Eu gostei de futebol\". Tips: \"preferir\" dan \"adorar\" berperilaku sama. Contoh: \"Eu gostava de jogar futebol.\", \"Nós preferíamos o campo.\""
  },
  "pronoun-ele-ela-object": {
   "t": "Ele / ela setelah kata kerja",
-  "x": "Dalam percakapan Brasil sehari-hari, \"ele\" dan \"ela\" menggantikan \"o/a\" sebagai objek: \"Eu vi ela\". Dalam tulisan lebih baik \"Eu a vi\". \"A gente\" juga muncul sebagai objek: \"chamou a gente\". Ini informal. Contoh: \"Você conhece ele?\", \"Ela chamou a gente para jantar.\""
+  "x": "Dalam percakapan sehari-hari Brasil, \"ele\" dan \"ela\" menggantikan \"o/a\" sebagai objek: \"Eu vi ela\". Tulisan lebih memilih \"Eu a vi\". \"A gente\" juga muncul sebagai objek: \"chamou a gente\". Ini informal. Kesalahan umum: memakai \"ele/ela\" sebagai objek dalam esai formal; katakan \"Eu a vi\", bukan \"Eu vi ela\". Tips: dengan \"você\" tidak ada masalah di kedua ragam: \"Eu vi você\". Setelah preposisi, \"ele\" dan \"ela\" selalu benar: \"com ela\". Contoh: \"Você conhece ele?\", \"Ela chamou a gente para jantar.\""
  },
  "a-gente": {
   "t": "A gente: kita/kami",
-  "x": "Dalam percakapan \"a gente\" berarti 'kita/kami' dan memakai kata kerja orang ketiga tunggal: \"A gente vai\". Lebih informal daripada \"nós\". Bentuk objeknya \"a gente\" dan refleksifnya \"se\": \"A gente se vê\". Contoh: \"A gente vai ao cinema hoje.\", \"A gente mora perto da praia.\""
+  "x": "Dalam percakapan, \"a gente\" berarti 'kita/kami' dan memakai kata kerja orang ketiga tunggal: \"A gente vai\". Ini lebih informal daripada \"nós\". Bentuk objeknya \"a gente\" dan refleksifnya \"se\": \"A gente se vê\". Kesalahan umum: memakai kata kerja jamak, seperti \"A gente vamos\"; katakan \"A gente vai\". Tips: dalam tulisan formal pilih \"nós\", yang memakai \"vamos\". Contoh: \"A gente vai ao cinema hoje.\", \"A gente mora perto da praia.\""
  },
  "future-simple": {
   "t": "Futuro sederhana",
-  "x": "Futuro sederhana menambahkan akhiran pada seluruh infinitif: \"farei\", \"chegarão\", \"viajaremos\". Muncul dalam tulisan dan tuturan formal; dalam percakapan sehari-hari \"ir\" + infinitif lebih umum. Akhiran: -ei, -á, -emos, -ão. Contoh: \"Amanhã eu farei o relatório.\", \"Nós viajaremos em julho.\""
+  "x": "Futuro sederhana menambahkan akhiran ke seluruh infinitif: \"farei\", \"chegarão\", \"viajaremos\". Muncul dalam tulisan dan ujaran formal; dalam percakapan sehari-hari \"ir\" + infinitif lebih umum: \"vou fazer\". Akhiran: -ei, -á, -emos, -ão. Kesalahan umum: menambah akhiran ke batang tak beraturan; katakan \"farei\", bukan \"fazerei\". Tips: \"dizer\" dan \"trazer\" tak beraturan dengan cara yang sama: \"direi\", \"trarei\". Contoh: \"Amanhã eu farei o relatório.\", \"Nós viajaremos em julho.\""
  },
  "conditional": {
   "t": "Kondisional: futuro do pretérito",
-  "x": "Tambahkan -ia, -ia, -íamos, -iam pada infinitif: \"compraria\". Dipakai untuk harapan sopan, hipotesis, dan masa depan dalam masa lalu: \"Ela disse que viria\". Batang tidak beraturan: \"faria\", \"diria\", \"traria\". Contoh: \"Eu compraria uma casa se tivesse dinheiro.\", \"Nós iríamos à praia se fizesse sol.\""
+  "x": "Tambahkan -ia, -ia, -íamos, -iam ke infinitif: \"compraria\". Dipakai untuk keinginan sopan, hipotesis, dan masa depan dalam masa lampau: \"Ela disse que viria\". Batang tak beraturan: \"faria\", \"diria\", \"traria\". Kesalahan umum: meregulerkan kata kerja ini; katakan \"faria\", bukan \"fazeria\". Tips: kondisional membuat permintaan sopan, seperti \"Você poderia me ajudar?\". Pasangkan dengan imperfeito subjuntivo setelah \"se\". Contoh: \"Eu compraria uma casa se tivesse dinheiro.\", \"Nós iríamos à praia se fizesse sol.\""
  },
  "present-subjunctive": {
   "t": "Subjungtif presen",
-  "x": "Subjungtif muncul setelah kata kerja keinginan, keraguan, emosi, dan keharusan dengan \"que\": \"Espero que você venha\". Bentuk dari batang \"eu\": kata kerja -ar memakai -e, yang lain memakai -a. Tidak beraturan: \"seja\", \"tenha\", \"vá\". Contoh: \"Eu quero que ela fale comigo.\", \"É importante que nós estudemos mais.\""
+  "x": "Subjuntivo muncul setelah kata kerja keinginan, keraguan, emosi, dan keharusan dengan \"que\": \"Espero que você venha\". Bentuk dari batang \"eu\": kata kerja -ar mendapat -e, yang lain mendapat -a. Tak beraturan: \"seja\", \"tenha\", \"vá\". Kesalahan umum: memakai indikatif setelah keinginan; katakan \"Espero que você venha\", bukan \"Espero que você vem\". Tips: kepastian memakai indikatif: \"Sei que você vem\". Contoh: \"Eu quero que ela fale comigo.\", \"É importante que nós estudemos mais.\""
  },
  "subjunctive-talvez": {
   "t": "Talvez + subjungtif",
-  "x": "\"talvez\" (mungkin) memakai subjungtif bila diletakkan sebelum kata kerja: \"Talvez ele venha\". Setelah kata kerja indikatif dimungkinkan tetapi kurang umum. Hal yang sama berlaku untuk \"quem sabe\". Contoh: \"Talvez nós saiamos mais cedo.\", \"Talvez ela tenha razão.\""
+  "x": "\"talvez\" ('mungkin') memakai subjuntivo bila di depan kata kerja: \"Talvez ele venha\". Setelah kata kerja, indikatif mungkin tetapi lebih jarang. Hal yang sama berlaku untuk \"quem sabe\". Kesalahan umum: memakai indikatif tepat setelah \"talvez\"; katakan \"Talvez ele venha\", bukan \"Talvez ele vem\". Tips: \"quem sabe\" juga berfungsi sebagai ajakan penuh harap: \"Quem sabe a gente se encontre amanhã?\". Contoh: \"Talvez nós saiamos mais cedo.\", \"Talvez ela tenha razão.\""
  },
  "subjunctive-quando": {
   "t": "Quando / assim que + subjungtif futuro",
-  "x": "Setelah \"quando\" atau \"assim que\" untuk peristiwa masa depan, pakai subjungtif futuro: \"Quando eu tiver tempo\". Indikatif hanya untuk peristiwa lampau atau kebiasaan. Contoh: \"Assim que ele chegar, começamos.\", \"Quando vocês vierem, vamos jantar.\""
+  "x": "Setelah \"quando\" atau \"assim que\" untuk peristiwa masa depan, pakai futuro subjuntivo: \"Quando eu tiver tempo\". Indikatif hanya untuk peristiwa lampau atau kebiasaan. Kesalahan umum: memakai bentuk sekarang untuk peristiwa masa depan; katakan \"Quando eu tiver tempo\", bukan \"Quando eu tenho tempo\". Tips: bentuk dari bentuk \"eles\" perfeito: buang -ram dan tambah -r, jadi \"vieram\" menjadi \"vier\". \"Se\" memakai bentuk yang sama. Contoh: \"Assim que ele chegar, começamos.\", \"Quando vocês vierem, vamos jantar.\""
  },
  "imperfect-subjunctive": {
   "t": "Subjungtif imperfeito: se eu tivesse",
-  "x": "Bentuklah dari bentuk \"eles\" perfeito, buang -ram dan tambahkan -sse: \"tiveram\" menjadi \"tivesse\". Mengikuti \"se\" dalam hipotesis dan berpasangan dengan kondisional: \"Se eu tivesse tempo, eu viajaria\". Contoh: \"Se ela soubesse, ela diria.\", \"Se nós pudéssemos, iríamos.\""
+  "x": "Bentuk dari bentuk \"eles\" perfeito, buang -ram dan tambah -sse: \"tiveram\" menjadi \"tivesse\". Muncul setelah \"se\" dalam hipotesis dan berpasangan dengan kondisional: \"Se eu tivesse tempo, eu viajaria\". Kesalahan umum: menaruh kondisional setelah \"se\"; katakan \"Se eu tivesse tempo\", bukan \"Se eu teria tempo\". Tips: bentuk \"nós\" memakai aksen: \"pudéssemos\". Contoh: \"Se ela soubesse, ela diria.\", \"Se nós pudéssemos, iríamos.\""
  },
  "present-perfect": {
   "t": "Pretérito perfeito composto: tenho feito",
-  "x": "\"ter\" dalam presen + partisip menyatakan tindakan yang berulang atau berlanjut sampai sekarang: \"Eu tenho estudado muito\". Tidak dipakai untuk peristiwa tunggal yang selesai: katakan \"Eu estudei ontem\". Contoh: \"Ela tem trabalhado demais.\", \"Nós temos viajado bastante.\""
+  "x": "\"ter\" bentuk sekarang + partisip (\"tenho feito\", \"temos falado\") menyatakan tindakan berulang atau berlanjut sampai sekarang: \"Eu tenho estudado muito\". Tidak dipakai untuk satu peristiwa selesai, tidak seperti bahasa Inggris 'I have done': katakan \"Eu estudei ontem\". Kesalahan umum: memakainya untuk satu peristiwa selesai, seperti \"Eu tenho comido ontem\"; katakan \"Eu comi ontem\". Tips: partisip di sini tidak pernah berubah: \"Elas têm trabalhado\". Contoh: \"Ela tem trabalhado demais.\", \"Nós temos viajado bastante.\", \"Eles têm chegado tarde.\""
  },
  "past-perfect": {
   "t": "Mais-que-perfeito composto",
-  "x": "\"ter\" dalam imperfeito + partisip: \"tinha saído\". Menempatkan suatu tindakan sebelum peristiwa lampau lain: \"Eu já tinha saído quando ele ligou\". Menggantikan bentuk formal \"saíra\". Contoh: \"Ela tinha terminado o trabalho.\", \"Nós já tínhamos comido.\""
+  "x": "\"ter\" imperfeito + partisip: \"tinha saído\". Menempatkan tindakan sebelum peristiwa lampau lain: \"Eu já tinha saído quando ele ligou\". Menggantikan \"saíra\" yang formal dan kebanyakan tertulis; dalam percakapan bentuk majemuk ini normal. Jangan pakai \"ter\" bentuk sekarang untuk ini. Kesalahan umum: \"Eu já tenho saído quando ele ligou\"; katakan \"Eu já tinha saído quando ele ligou\". Tips: \"já\" dan \"ainda não\" sering menyertainya. Contoh: \"Ela tinha terminado o trabalho.\", \"Nós já tínhamos comido.\", \"Eles ainda não tinham chegado.\""
  },
  "passive-ser": {
   "t": "Kalimat pasif dengan ser",
-  "x": "Bentuk: \"ser\" + partisip yang menyesuaikan subjek: \"O livro foi escrito por ela\". Pelaku mengikuti \"por\". Kala \"ser\" menentukan kalanya. Partisip menyesuaikan: \"A casa foi vendida\". Contoh: \"A casa foi vendida ontem.\", \"Os alunos foram avisados ontem.\""
+  "x": "Bentuk: \"ser\" + partisip yang menyesuaikan dengan subjek: \"O livro foi escrito por ela\". Pelaku mengikuti \"por\". Kala \"ser\" menentukan kalanya. Partisip menyesuaikan: \"A casa foi vendida\". Bandingkan \"estar\" + partisip, yang menunjukkan keadaan hasil: \"A porta está fechada\". Kesalahan umum: membiarkan partisip tidak berubah, seperti \"As casas foram vendido\"; katakan \"As casas foram vendidas\". Tips: pasif ini umum dalam berita dan tulisan; percakapan lebih suka kalimat aktif. Contoh: \"A casa foi vendida ontem.\", \"Os alunos foram avisados ontem.\", \"A carta foi enviada por ele.\""
  },
  "passive-se": {
   "t": "Pasif dengan se",
-  "x": "\"se\" + kata kerja orang ketiga menghasilkan pasif tanpa pelaku: \"Vende-se casa\", \"Alugam-se quartos\". Kata kerja menyesuaikan kata benda yang mengikutinya. Umum pada papan tanda dan iklan. Contoh: \"Vende-se casa.\", \"Aqui fala-se português.\""
+  "x": "\"se\" + kata kerja orang ketiga menghasilkan pasif tanpa pelaku: \"Vende-se casa\", \"Alugam-se quartos\". Kata kerja menyesuaikan dengan kata benda yang mengikutinya. Bandingkan pasif \"ser\", yang bisa menyebut pelaku dengan \"por\"; bentuk ini tidak bisa. Kesalahan umum: membiarkan kata kerja tunggal sebelum kata benda jamak, seperti \"Aluga-se quartos\"; katakan \"Alugam-se quartos\". Tips: umum pada papan tanda dan iklan. Contoh: \"Vende-se casa.\", \"Aqui fala-se português.\", \"Precisa-se de vendedores.\""
  },
  "personal-infinitive": {
   "t": "Infinitivo pessoal",
-  "x": "Infinitif bisa menerima akhiran untuk menunjukkan subjeknya sendiri: \"para nós chegarmos\". Akhiran: -, -es, -, -mos, -des, -em. Dipakai setelah preposisi dan ungkapan impersonal bila subjeknya berbeda. Contoh: \"É melhor eles saírem logo.\", \"Antes de irmos, vamos pagar.\""
+  "x": "Infinitif bisa mengambil akhiran untuk menunjukkan subjeknya sendiri: \"para nós chegarmos\". Akhiran: tidak ada untuk eu dan ele/ela, lalu -es, -mos, -des, -em. Dipakai setelah preposisi dan ungkapan impersonal bila subjeknya berbeda; dengan subjek yang sama pakai infinitif biasa. Kesalahan umum: \"É melhor eles sair logo\"; katakan \"É melhor eles saírem logo\", bukan \"eles sair\". Tips: pada kata kerja beraturan, bentuk eu dan ele tampak seperti infinitif biasa. Contoh: \"É melhor eles saírem logo.\", \"Antes de irmos, vamos pagar.\", \"Ela pediu para nós esperarmos.\""
  },
  "gerund-adverbial": {
   "t": "Gerundio: cara dan kejadian bersamaan",
-  "x": "Gerundio (-ndo) menyatakan bagaimana atau sambil apa sesuatu terjadi: \"Ela estudou ouvindo música\". Juga dipakai untuk urutan: \"Chegando em casa, eu ligo\". Subjeknya sama dengan kata kerja utama. Contoh: \"Ele respondeu sorrindo.\", \"Ela estudou ouvindo música.\""
+  "x": "Gerundio (-ndo) menyatakan bagaimana atau sementara apa sesuatu terjadi: \"Ela estudou ouvindo música\". Juga dipakai untuk urutan: \"Chegando em casa, eu ligo\". Subjeknya sama dengan kata kerja utama. Bahasa Portugis Brasil tidak memakai \"a\" + infinitif di sini. Kesalahan umum: \"Ela estudou a ouvir música\"; katakan \"Ela estudou ouvindo música\", bukan \"a ouvir\". Tips: gerundio tidak pernah menyesuaikan gender atau jumlah; juga membentuk \"estou fazendo\". Contoh: \"Ele respondeu sorrindo.\", \"Ela estudou ouvindo música.\", \"Saímos conversando.\""
  },
  "relatives-cujo": {
   "t": "Cujo, em que, o qual",
-  "x": "\"cujo\" berarti 'yang ... -nya' dan menyesuaikan kata benda yang mengikutinya, bukan pemiliknya: \"o autor cujo livro li\". Jangan pakai artikel setelah \"cujo\". \"Em que\" dan \"com quem\" memakai preposisi. Contoh: \"A casa em que moro é antiga.\", \"A moça com quem falei é médica.\""
+  "x": "\"cujo\" berarti 'yang ... -nya' dan menyesuaikan dengan kata benda yang mengikutinya, bukan pemiliknya: \"o autor cujo livro li\". Jangan pakai artikel setelah \"cujo\". \"Em que\" dan \"com quem\" memakai preposisi: \"em que\" untuk tempat dan waktu, \"com quem\" untuk orang. Kesalahan umum: \"o autor cujo o livro li\"; katakan \"o autor cujo livro li\". Tips: menyesuaikan gender dan jumlah: \"a moça cujas amigas vieram\". Tulisan formal juga punya \"o qual\" setelah preposisi: \"a razão pela qual\". Contoh: \"A casa em que moro é antiga.\", \"A moça com quem falei é médica.\""
  },
  "reported-speech": {
   "t": "Kalimat tidak langsung",
-  "x": "Kala bergeser ke belakang: \"Ele disse que estava cansado\" (dari \"Estou cansado\"). Presen menjadi imperfeito, perfeito menjadi mais-que-perfeito, futuro menjadi kondisional. Pertanyaan tidak langsung memakai \"se\": \"Eu perguntei se ela queria café\". Contoh: \"Ela falou que viria amanhã.\", \"Eu perguntei se ela queria café.\""
+  "x": "Kala bergeser ke belakang: \"Ele disse que estava cansado\" (dari \"Estou cansado\"). Bentuk sekarang menjadi imperfeito, perfeito menjadi mais-que-perfeito, futuro menjadi kondisional. Pertanyaan tidak langsung memakai \"se\": \"Eu perguntei se ela queria café\". Kesalahan umum: memakai \"que\" untuk pertanyaan ya-atau-tidak, seperti \"Eu perguntei que ela queria café\"; katakan \"Eu perguntei se ela queria café\". Tips: pronomina dan kata waktu ikut bergeser: \"amanhã\" menjadi \"no dia seguinte\". Contoh: \"Ela falou que viria amanhã.\", \"Eu perguntei se ela queria café.\""
  },
  "clitic-placement": {
   "t": "Posisi klitik",
-  "x": "Di Brasil pronomina biasanya diletakkan sebelum kata kerja dalam percakapan: \"Eu te ligo\". Setelah \"não\" pronomina juga di depan: \"Não me diga isso\". Dengan \"ir\" + infinitif pronomina diletakkan sebelum infinitif: \"Vou te mandar\". Contoh: \"Eu te ligo amanhã.\", \"Vou te mandar uma mensagem.\""
+  "x": "Di Brasil, dalam percakapan pronomina biasanya di depan kata kerja: \"Eu te ligo\". Setelah \"não\" juga di depan: \"Não me diga isso\". Dengan \"ir\" + infinitif, pronomina di depan infinitif: \"Vou te mandar\". Urutan enklitik (\"ligo-te\") adalah bahasa Portugis Eropa. Kesalahan umum: menirunya, seperti \"Eu ligo-te amanhã\"; katakan \"Eu te ligo amanhã\". Tips: tulisan formal masih boleh menaruh pronomina setelah kata kerja, tetapi percakapan sehari-hari Brasil tidak. Contoh: \"Eu te ligo amanhã.\", \"Vou te mandar uma mensagem.\", \"Ela me ajudou ontem.\""
  },
  "pronoun-o-a": {
   "t": "Pronomina o, a, lo, la, no, na",
-  "x": "\"o\" dan \"a\" menggantikan objek langsung: \"Eu o vi\". Setelah infinitif berakhiran -r, \"r\" dibuang dan \"lo/la\" ditambahkan: \"comprá-lo\". Setelah akhiran -m dipakai \"no/na\": \"viram-no\". Bentuk-bentuk ini formal. Contoh: \"Vou comprá-lo amanhã.\", \"Ela a convidou para a festa.\""
+  "x": "\"o\" dan \"a\" menggantikan objek langsung: \"Eu o vi\". Setelah infinitif berakhiran -r, \"r\" dibuang dan \"lo/la\" ditambahkan: \"comprá-lo\". Setelah akhiran -m, dipakai \"no/na\": \"viram-no\". Ini formal; dalam percakapan orang Brasil sering berkata \"vi ele\" atau \"vou comprar ele\". Kesalahan umum: mempertahankan \"r\", seperti \"Vou comprar-lo\"; katakan \"Vou comprá-lo\". Tips: aksen tetap pada vokal yang ditekankan: \"fazê-lo\". Contoh: \"Vou comprá-lo amanhã.\", \"Ela a convidou para a festa.\", \"Eles a viram ontem.\""
  },
  "contrast-embora": {
   "t": "Embora, apesar de",
-  "x": "\"embora\" memakai subjungtif: \"Embora chova, vamos sair\". \"Apesar de\" diikuti kata benda atau infinitif: \"Apesar de estar cansado\". Keduanya berarti 'meskipun' atau 'walaupun'. Contoh: \"Ela saiu, mesmo com chuva.\", \"Apesar de estar cansado, ele trabalhou.\""
+  "x": "\"embora\" memakai subjuntivo: \"Embora chova, vamos sair\". \"Apesar de\" memakai kata benda atau infinitif: \"Apesar de estar cansado\". Keduanya berarti 'meskipun' atau 'walaupun'. Kesalahan umum: memakai indikatif setelah \"embora\", seperti \"Embora chove\"; katakan \"Embora chova\", bukan \"chove\". Tips: sebelum kata benda bisa dikatakan \"apesar da chuva\"; \"mesmo com\" adalah pilihan informal. Contoh: \"Ela saiu, mesmo com chuva.\", \"Apesar de estar cansado, ele trabalhou.\", \"Embora ela more longe, vem sempre.\""
  },
  "cause-ja-que": {
   "t": "Já que, como, por causa de",
-  "x": "\"já que\" dan \"como\" (di awal) memperkenalkan sebab yang sudah diketahui: \"Já que você está aqui\". \"Por causa de\" diikuti kata benda: \"por causa da chuva\". \"Como\" sebelum kata kerja berarti 'karena'. Contoh: \"Ficamos em casa por causa da chuva.\", \"Como estava cansado, ele dormiu cedo.\""
+  "x": "\"já que\" dan \"como\" (di awal) memperkenalkan sebab yang sudah diketahui: \"Já que você está aqui\". \"Por causa de\" memakai kata benda: \"por causa da chuva\". \"Como\" sebelum kata kerja berarti 'karena'. Kesalahan umum: menaruh \"por causa de\" sebelum kata kerja, seperti \"por causa de chovia\"; katakan \"porque chovia\" atau \"por causa da chuva\". Tips: \"como\" di tengah kalimat berarti 'bagaimana' atau 'seperti', jadi untuk sebab pakai hanya di awal. Contoh: \"Ficamos em casa por causa da chuva.\", \"Como estava cansado, ele dormiu cedo.\""
  },
  "consequence-por-isso": {
   "t": "Por isso, portanto, então",
-  "x": "Kata-kata ini menghubungkan akibat dengan sebab: \"por isso\" (itulah sebabnya), \"portanto\" (oleh karena itu), \"então\" (jadi). \"Logo\" juga berarti 'maka': \"Penso, logo existo\". Letakkan setelah titik koma atau koma. Contoh: \"Estava chovendo; por isso ficamos em casa.\", \"Ele estudou muito, então passou.\""
+  "x": "Ini menghubungkan akibat dengan sebab: \"por isso\" ('itulah sebabnya'), \"portanto\" ('oleh karena itu'), \"então\" ('jadi'). \"Logo\" juga berarti 'maka': \"Penso, logo existo\". Taruh setelah titik koma atau koma. \"Então\" paling umum dalam percakapan. Kesalahan umum: memakai \"por isso\" untuk sebab, seperti \"Ficamos em casa por isso estava chovendo\"; katakan \"porque estava chovendo\". Tips: \"por isso\" ditulis dua kata. Contoh: \"Estava chovendo; por isso ficamos em casa.\", \"Ele estudou muito, então passou.\", \"Chove; portanto, fico em casa.\""
  },
  "time-enquanto": {
   "t": "Enquanto, até que, depois que",
-  "x": "\"enquanto\" berarti 'sementara': \"Ela lê enquanto o café esfria\". \"Até que\" dan \"depois que\" memakai subjungtif futuro untuk peristiwa masa depan: \"até que você volte\", \"depois que terminar\". Contoh: \"Vou esperar até que você volte.\", \"Eu saio depois que terminar.\""
+  "x": "\"enquanto\" berarti 'sementara': \"Ela lê enquanto o café esfria\". \"Até que\" dan \"depois que\" memakai futuro subjuntivo untuk peristiwa masa depan: \"até que você volte\", \"depois que terminar\". Untuk peristiwa lampau memakai indikatif: \"depois que ele chegou\". Kesalahan umum: memakai indikatif bentuk sekarang untuk peristiwa masa depan, seperti \"até que você volta\"; katakan \"até que você volte\". Tips: \"enquanto\" juga memakai subjuntivo untuk masa depan: \"enquanto você quiser\". Contoh: \"Vou esperar até que você volte.\", \"Eu saio depois que terminar.\""
  },
  "purpose-para-que": {
   "t": "Para que + subjungtif",
-  "x": "\"para que\" menyatakan tujuan dengan subjek yang berbeda dan memakai subjungtif: \"Eu falo devagar para que você entenda\". Bila subjeknya sama pakai \"para\" + infinitif. \"A fim de que\" bersifat formal. Contoh: \"Ela estuda para passar na prova.\", \"Eu falo devagar para que você entenda.\""
+  "x": "\"para que\" menyatakan tujuan dengan subjek berbeda dan memakai subjuntivo: \"Eu falo devagar para que você entenda\". Jika subjeknya sama, pakai \"para\" + infinitif. \"A fim de que\" bersifat formal. Kesalahan umum: memakai indikatif, seperti \"para que você entende\"; katakan \"para que você entenda\". Tips: bila kedua subjek sama, \"para que\" salah: \"Eu estudo para passar\", bukan \"para que eu passe\". Contoh: \"Ela estuda para passar na prova.\", \"Eu falo devagar para que você entenda.\", \"Abri a janela para que o ar entre.\""
  },
  "acabar-de": {
   "t": "Acabar de + infinitif",
-  "x": "\"acabar de\" + infinitif berarti 'baru saja melakukan': \"Eu acabei de chegar\". Memakai presen atau perfeito, bukan 'have just' dalam bahasa Inggris. Jangan menghilangkan \"de\". Contoh: \"Ela acabou de sair.\", \"Nós acabamos de almoçar.\""
+  "x": "\"acabar de\" + infinitif berarti 'baru saja melakukan sesuatu': \"Eu acabei de chegar\". Hanya \"acabar\" yang dikonjugasi; kata kerja kedua tetap infinitif. Bahasa Portugis memakai bentuk sekarang atau perfeito, bukan bentuk seperti 'have just' dalam bahasa Inggris. Jangan buang \"de\". Kesalahan umum: \"Ela acabou sair\"; katakan \"Ela acabou de sair\". Tips: imperfeito \"acabava de\" berarti 'baru saja (sudah)': \"Ele acabava de sair quando você ligou.\" Contoh: \"Ela acabou de sair.\", \"Nós acabamos de almoçar.\", \"Eu acabo de ler o e-mail.\""
  },
  "continuar-voltar-a": {
   "t": "Continuar a, voltar a, deixar de",
-  "x": "\"continuar a\" berarti 'terus melakukan', \"voltar a\" 'melakukan lagi', \"deixar de\" 'berhenti': \"Eu deixei de fumar\". Masing-masing diikuti infinitif dan preposisi. Di Brasil \"continuar\" sering menghilangkan \"a\" juga. Contoh: \"Ele voltou a trabalhar ontem.\", \"Ela continua a estudar de noite.\""
+  "x": "\"continuar a\" berarti 'terus melakukan', \"voltar a\" berarti 'melakukan lagi' dan \"deixar de\" berarti 'berhenti': \"Eu deixei de fumar\". Masing-masing terhubung ke infinitif dengan preposisinya sendiri. Di Brasil, \"continuar\" sering membuang \"a\" dan memakai gerundio: \"continua estudando\". Kesalahan umum: \"deixar a fumar\" atau \"voltar de trabalhar\"; katakan \"deixar de fumar\" dan \"voltar a trabalhar\". Tips: \"parar de\" juga berarti 'berhenti' dan sangat umum. Contoh: \"Ele voltou a trabalhar ontem.\", \"Ela continua a estudar de noite.\""
  },
  "ficar-participio": {
   "t": "Ficar + partisip / adjektiva",
-  "x": "\"ficar\" + adjektiva atau partisip menunjukkan perubahan keadaan: \"Ela ficou surpresa\". Partisip menyesuaikan subjek. Menyatakan 'menjadi', 'tertinggal'. Contoh: \"A loja ficou fechada o dia todo.\", \"Eu fiquei preocupado com você.\""
+  "x": "\"ficar\" + adjektiva atau partisip menunjukkan perubahan keadaan: \"Ela ficou surpresa\". Partisip menyesuaikan dengan subjek dalam gender dan jumlah: \"As lojas ficaram fechadas\". Menyatakan 'menjadi' atau 'tertinggal dalam suatu keadaan', tidak seperti \"ser\" atau \"estar\" yang hanya menggambarkan. Kesalahan umum: \"Ela ficou surpreso\"; katakan \"Ela ficou surpresa\". Tips: \"ficar\" juga berarti 'tinggal': \"Eu fico em casa\". Contoh: \"A loja ficou fechada o dia todo.\", \"Eu fiquei preocupado com você.\""
  },
  "impersonal-haver": {
   "t": "Haver impersonal: havia, houve",
-  "x": "\"haver\" berarti 'ada' (sekarang/dulu) dan tetap tunggal: \"Havia muita gente\", \"Houve um acidente\". Tidak menyesuaikan kata benda. Pakai \"havia\" untuk latar dan \"houve\" untuk peristiwa. Dalam percakapan dipakai \"tem\" dan \"tinha\". Contoh: \"Ontem houve um acidente.\", \"Vai haver uma reunião amanhã.\""
+  "x": "\"haver\" berarti 'ada' (sudah ada) dan tetap tunggal: \"Havia muita gente\", \"Houve um acidente\". Tidak menyesuaikan dengan kata benda, bahkan yang jamak. Pakai \"havia\" untuk latar dan \"houve\" untuk peristiwa. Dalam percakapan dipakai \"tem\" dan \"tinha\". Kesalahan umum: \"Houveram muitos acidentes\"; katakan \"Houve muitos acidentes\". Tips: dalam futuro, \"vai haver\" dan \"haverá\" juga tetap tunggal. Contoh: \"Ontem houve um acidente.\", \"Vai haver uma reunião amanhã.\", \"Havia dois gatos no jardim.\""
  },
  "pronominal-verbs": {
   "t": "Kata kerja pronominal",
-  "x": "Beberapa kata kerja selalu memakai pronomina: \"arrepender-se\", \"queixar-se\", \"esquecer-se de\". Pronomina menyesuaikan subjek: \"Eu me arrependi\". Kata kerja ini sering memakai preposisi. Contoh: \"Ela se queixou do barulho.\", \"Nós nos esquecemos da hora.\""
+  "x": "Beberapa kata kerja membutuhkan pronomina yang menyesuaikan dengan subjek: \"arrepender-se\", \"queixar-se\", \"esquecer-se de\". Bandingkan \"Eu me arrependi\", \"ele se arrependeu\", \"nós nos arrependemos\". Kata kerja ini sering memakai preposisi, seperti \"de\" setelah \"esquecer-se\". Kesalahan umum: membuang pronomina, seperti \"Eu arrependi\"; katakan \"Eu me arrependi\". Tips: \"esquecer\" tanpa pronomina juga benar: \"Eu esqueci a hora\". Contoh: \"Ela se queixou do barulho.\", \"Nós nos esquecemos da hora.\", \"Ele se arrependeu.\""
  },
  "imperative-subjunctive": {
   "t": "Imperatif dengan você / vocês",
-  "x": "Imperatif untuk \"você\" dan \"vocês\" diambil dari subjungtif presen: \"venha\", \"façam\", \"diga\". Tambahkan \"por favor\" agar lebih halus. Jangan pakai bentuk \"tu\" di Brasil. Contoh: \"Venha cá, por favor.\", \"Façam silêncio!\""
+  "x": "Imperatif untuk \"você\" dan \"vocês\" diambil dari subjuntivo sekarang: \"venha\", \"façam\", \"diga\". Bentuk negatif memakai bentuk yang sama: \"não venha\", \"não façam\". Tambahkan \"por favor\" untuk memperhalus. Di sebagian besar Brasil bentuk \"tu\" tidak dipakai. Kesalahan umum: \"Fazem silêncio!\" sebagai perintah; katakan \"Façam silêncio!\". Tips: dalam percakapan santai terdengar juga \"Vem cá\", tetapi \"venha\" lebih aman dalam tulisan. Contoh: \"Venha cá, por favor.\", \"Façam silêncio!\", \"Diga a verdade.\""
  },
  "the-more": {
   "t": "Quanto mais ... mais",
-  "x": "\"quanto mais ... mais\" berarti 'semakin ... semakin': \"Quanto mais eu estudo, mais eu aprendo\". \"Quanto menos\" kebalikannya. Jangan menambahkan \"o\" seperti 'the' dalam bahasa Inggris. Contoh: \"Quanto mais cedo, melhor.\", \"Quanto menos tempo, mais pressa.\""
+  "x": "\"quanto mais ... mais\" berarti 'semakin ... semakin': \"Quanto mais eu estudo, mais eu aprendo\". \"Quanto menos\" adalah kebalikannya. Jangan tambahkan \"o\" seperti 'the' dalam bahasa Inggris. Kesalahan umum: \"O mais eu estudo, o mais eu aprendo\"; katakan \"Quanto mais eu estudo, mais eu aprendo\". Tips: dalam peribahasa pendek kata kerja bisa dibuang, dan pola ini berlaku untuk adjektiva, adverbia, dan kata benda. Contoh: \"Quanto mais cedo, melhor.\", \"Quanto menos tempo, mais pressa.\", \"Quanto mais eu leio, mais gosto.\""
  },
  "superlative-absolute": {
   "t": "Superlatif mutlak: -íssimo",
-  "x": "Tambahkan -íssimo pada adjektiva untuk 'sangat': \"gostoso\" menjadi \"gostosíssimo\", \"difícil\" menjadi \"dificílimo\". Menyesuaikan: \"-íssima\", \"-íssimos\". Banyak yang akarnya tidak beraturan: \"simpático\" menjadi \"simpaticíssimo\". Contoh: \"Este bolo é gostosíssimo.\", \"A prova foi dificílima.\""
+  "x": "Tambahkan -íssimo pada adjektiva untuk 'sangat': \"gostoso\" menjadi \"gostosíssimo\", \"difícil\" menjadi \"dificílimo\". Menyesuaikan: \"-íssima\", \"-íssimos\". Banyak yang punya akar tak beraturan: \"simpático\" menjadi \"simpaticíssimo\". Kesalahan umum: menambah \"muito\" juga, seperti \"muito bonitíssimo\"; katakan \"bonitíssimo\". Tips: \"muito\" + adjektiva adalah pilihan yang lebih sederhana: \"muito bonito\". Contoh: \"Este bolo é gostosíssimo.\", \"A prova foi dificílima.\", \"Meus primos são simpaticíssimos.\""
  },
  "diminutives": {
   "t": "Diminutif dan augmentatif",
-  "x": "\"-inho/-inha\" membuat sesuatu kecil atau tersayang: \"cachorrinho\", \"casinha\". \"-ão\" membuatnya besar: \"carrão\". Jamak \"-zinho\" adalah \"-zinhos\". Juga menunjukkan kasih sayang. Contoh: \"Eu tenho um cachorrinho.\", \"Ele comprou um carrão.\""
+  "x": "\"-inho/-inha\" membuat sesuatu kecil atau disayangi: \"cachorrinho\", \"casinha\". \"-ão\" membuatnya besar: \"carrão\". Setelah vokal bertekanan atau konsonan, pakai \"-zinho\": \"pão\" menjadi \"pãozinho\", \"flor\" menjadi \"florzinha\". Jamak \"-zinho\" adalah \"-zinhos\": \"pãezinhos\". Kesalahan umum: \"pãinho\"; katakan \"pãozinho\". Tips: diminutif juga menunjukkan kasih sayang atau memperhalus permintaan, seperti \"um minutinho\". Contoh: \"Eu tenho um cachorrinho.\", \"Ele comprou um carrão.\", \"Quer um cafezinho?\""
  },
  "ir-vir-trazer-levar": {
   "t": "Ir, vir, trazer, levar",
-  "x": "\"ir\" berarti pergi menjauh, \"vir\" datang mendekati pembicara. \"levar\" berarti membawa pergi, \"trazer\" membawa ke sini: \"Pode trazer o livro?\". \"Vir\" tidak beraturan: \"eu venho\", \"você vem\". Contoh: \"Eu vou levar minha mãe ao médico.\", \"Venha para cá, por favor.\""
+  "x": "\"ir\" berarti pergi menjauh, \"vir\" datang ke arah pembicara. \"levar\" berarti membawa pergi, \"trazer\" membawa ke sini: \"Pode trazer o livro?\". \"Vir\" tak beraturan: \"eu venho\", \"você vem\". Kesalahan umum: menjawab panggilan dengan \"Eu venho\"; katakan \"Já vou\", karena bahasa Portugis memakai \"ir\" untuk menuju lawan bicara. Tips: \"eu vou\" dan \"você vai\" adalah bentuk sekarang \"ir\". Contoh: \"Eu vou levar minha mãe ao médico.\", \"Venha para cá, por favor.\", \"Você pode trazer água?\""
  },
  "opinion-acho-que": {
   "t": "Pendapat: acho que",
-  "x": "\"acho que\" + indikatif menyatakan pendapat: \"Eu acho que ele tem razão\". \"Na minha opinião\" adalah cara lain. \"Concordar com\" memakai \"com\": \"Concordo com você\". Dengan negatif \"não acho que\" pakai subjungtif. Contoh: \"Na minha opinião, o filme é bom.\", \"Concordo com você.\""
+  "x": "\"acho que\" + indikatif menyatakan pendapat: \"Eu acho que ele tem razão\". \"Na minha opinião\" adalah cara lain. \"Concordar com\" memakai \"com\": \"Concordo com você\". Dengan negatif \"não acho que\" pakai subjuntivo: \"Não acho que ele tenha razão\". Kesalahan umum: \"Eu concordo você\"; katakan \"Concordo com você\". Tips: \"Na minha opinião\" membuka kalimat dan diikuti koma. Contoh: \"Na minha opinião, o filme é bom.\", \"Concordo com você.\", \"Acho que vai chover.\""
  },
  "apologies": {
   "t": "Permintaan maaf dan kesopanan",
-  "x": "\"Desculpe\" (atau \"desculpa\") untuk meminta maaf, \"com licença\" untuk permisi, dan \"sinto muito\" untuk menyatakan penyesalan. \"Obrigado\" menyesuaikan pembicara: perempuan berkata \"obrigada\". Pakai \"por favor\" untuk permintaan. Contoh: \"Desculpe o atraso.\", \"Com licença, posso passar?\""
+  "x": "\"Desculpe\" (atau \"desculpa\") untuk meminta maaf, \"com licença\" untuk permisi, dan \"sinto muito\" untuk menyatakan penyesalan. \"Obrigado\" menyesuaikan dengan pembicara: perempuan berkata \"obrigada\". Untuk permintaan pakai \"por favor\". Kesalahan umum: perempuan berkata \"obrigado\"; katakan \"obrigada\". Tips: \"Desculpe\" lebih sopan, \"desculpa\" lebih santai; jawaban umum adalah \"Não tem problema\", atau \"De nada\" setelah ucapan terima kasih. Contoh: \"Desculpe o atraso.\", \"Com licença, posso passar?\", \"Sinto muito pela sua perda.\""
  },
  "future-subjunctive-se": {
   "t": "Se + subjungtif futuro",
-  "x": "\"se\" + subjungtif futuro menyatakan syarat masa depan yang terbuka: \"Se você quiser, eu ajudo\". Bentuknya berasal dari batang perfeito \"eles\": \"quiseram\" menjadi \"quiser\". Contoh: \"Se ele vier, eu aviso.\", \"Se nós pudermos, vamos.\""
+  "x": "\"se\" + subjungtif masa depan menyatakan syarat terbuka di masa depan: \"Se você quiser, eu ajudo\". Bentuknya berasal dari akar perfeito \"eles\": \"quiseram\" menjadi \"quiser\"; akhirannya -r, -res, -r, -rmos, -rem. Jangan memakai futuro setelah \"se\". Kesalahan umum: \"Se ele virá, eu aviso\"; katakan \"Se ele vier, eu aviso\", bukan \"virá\". Tips: klausa utama memakai presente atau futuro, seperti \"eu ligo\" atau \"eu vou ligar\". Contoh: \"Se ele vier, eu aviso.\", \"Se nós pudermos, vamos.\", \"Se eu tiver tempo, eu ligo.\""
  },
  "preposition-regency": {
   "t": "Kata kerja + preposisi",
-  "x": "Kata kerja punya preposisi tetap: \"depender de\", \"pensar em\", \"sonhar com\", \"gostar de\", \"precisar de\". Berbeda dari bahasa Inggris: 'think about' adalah \"pensar em\". Preposisi menyatu dengan artikel. Contoh: \"Isso depende de você.\", \"Eu penso em você.\""
+  "x": "Verba memiliki preposisi tetap: \"depender de\", \"pensar em\", \"sonhar com\", \"gostar de\", \"precisar de\". Ini berbeda dari bahasa Indonesia: 'memikirkan' adalah \"pensar em\", 'bergantung pada' adalah \"depender de\". Preposisi menyatu dengan artikel: \"de\" + \"o\" menjadi \"do\", \"em\" + \"a\" menjadi \"na\". Kesalahan umum: menerjemahkan kata demi kata, seperti \"Eu penso sobre você\"; katakan \"Eu penso em você\". Tips: pelajari verba dan preposisinya sebagai satu kesatuan. Contoh: \"Isso depende de você.\", \"Eu penso em você.\", \"Ela sonha com a viagem.\""
  },
  "ser-vs-estar-adjectives": {
   "t": "Ser dan estar dengan adjektiva",
-  "x": "Adjektiva yang sama bisa berubah arti: \"Ele é chato\" (ia membosankan dari sifatnya), \"Ele está chato hoje\" (ia sedang menyebalkan hari ini). \"A sopa está fria\" (saat ini). Pakai \"estar\" untuk keadaan saat ini. Contoh: \"Ele é muito chato.\", \"A sopa está fria.\""
+  "x": "Adjektiva yang sama bisa berubah makna: \"Ele é chato\" (dia membosankan dari sifatnya), \"Ele está chato hoje\" (dia sedang menyebalkan hari ini). \"A sopa está fria\" (sekarang). Pakai \"estar\" untuk keadaan saat ini, \"ser\" untuk sifat tetap. Beberapa adjektiva berubah arti: \"ser feliz\" berarti 'menjadi orang yang bahagia', \"estar feliz\" berarti 'merasa senang sekarang'. Kesalahan umum: \"A sopa é fria\" untuk sup yang menjadi dingin; katakan \"A sopa está fria\". Tips: tanyakan apakah sifatnya tetap atau sementara. Contoh: \"Ele é muito chato.\", \"A sopa está fria.\", \"Ela está feliz hoje.\""
  },
  "expressions-time": {
   "t": "Faz tempo, há muito, já faz",
-  "x": "\"faz\" atau \"há\" + waktu + \"que\" menunjukkan lamanya: \"Faz dois anos que eu moro aqui\". \"Já faz uma hora que espero\" menekankannya. \"Há pouco tempo\" berarti 'beberapa saat yang lalu'. \"Faz\" lebih umum dalam percakapan. Contoh: \"Ela saiu há pouco tempo.\", \"Já faz uma hora que espero.\""
+  "x": "\"faz\" atau \"há\" + waktu + \"que\" menyatakan durasi: \"Faz dois anos que eu moro aqui\". \"Já faz uma hora que espero\" menekankannya. \"Há pouco tempo\" berarti 'baru saja'. \"Faz\" lebih umum dalam percakapan. Dengan tindakan lampau, \"há\" saja berarti 'yang lalu'. Kesalahan umum: memakai \"desde\" dengan rentang waktu, seperti \"desde dois anos\"; katakan \"há dois anos\". Tips: \"desde\" membutuhkan titik awal, misalnya \"desde 2020\". Contoh: \"Ela saiu há pouco tempo.\", \"Já faz uma hora que espero.\", \"Faz muito tempo que não nos vemos.\""
  },
  "obligation-it-is-necessary": {
   "t": "É preciso que / é necessário",
-  "x": "\"É preciso\" dan \"é necessário\" + infinitif menyatakan kebutuhan umum: \"É necessário chegar cedo\". Dengan \"que\" pakai subjungtif: \"É preciso que você estude\". Keduanya impersonal. Contoh: \"É preciso que você estude.\", \"É preciso que nós saibamos o endereço.\""
+  "x": "\"É preciso\" dan \"é necessário\" + infinitivo menyatakan kebutuhan umum: \"É necessário chegar cedo\". Dengan \"que\" pakai subjungtif: \"É preciso que você estude\". Keduanya impersonal, jadi verba \"ser\" tetap di orang ketiga tunggal. Kesalahan umum: memakai indikatif setelah \"que\", seperti \"É preciso que você estuda\"; katakan \"É preciso que você estude\". Tips: pakai infinitivo bila tidak ada subjek yang disebut, dan \"que\" + subjungtif bila subjeknya jelas. Contoh: \"É preciso que você estude.\", \"É preciso que nós saibamos o endereço.\", \"É necessário dormir bem.\""
  },
  "imperfect-subj-wishes": {
   "t": "Se eu fosse; harapan",
-  "x": "Subjungtif imperfeito menyatakan harapan dan syarat yang tidak nyata: \"Se eu fosse rico\". \"Eu queria que ele estivesse aqui\". \"Quem me dera\" berarti 'andai saja'. Dipasangkan dengan kondisional. Contoh: \"Se eu fosse rico, viajaria o mundo.\", \"Eu queria que ele estivesse aqui.\""
+  "x": "Subjungtif imperfeito menyatakan harapan dan syarat yang tidak nyata: \"Se eu fosse rico\". \"Eu queria que ele estivesse aqui\". \"Quem me dera\" berarti 'andai saja'. Dipasangkan dengan kondisional. Jangan memakai kondisional setelah \"se\": klausa \"se\" memakai subjungtif imperfeito. Kesalahan umum: \"Se eu seria rico, viajaria\"; katakan \"Se eu fosse rico, viajaria\". Tips: bentuknya berasal dari akar pretérito \"eles\": \"fizeram\" menjadi \"fizesse\". Contoh: \"Se eu fosse rico, viajaria o mundo.\", \"Eu queria que ele estivesse aqui.\", \"Quem me dera ter mais tempo.\""
  },
  "future-subjunctive-quando": {
   "t": "Subjungtif futuro",
-  "x": "Dipakai setelah \"quando\", \"se\", \"quem\", \"assim que\" untuk peristiwa masa depan yang terbuka: \"Quando eu for a Lisboa\". Dibentuk dari batang perfeito \"eles\" + -r: \"fizeram\" menjadi \"fizer\". Contoh: \"Se você fizer isso, vai se arrepender.\", \"Quem quiser pode sair.\""
+  "x": "Dipakai setelah \"quando\", \"se\", \"quem\", \"assim que\" untuk peristiwa masa depan yang terbuka: \"Quando eu for a Lisboa\". Bentuknya dari akar perfeito \"eles\" + -r: \"fizeram\" menjadi \"fizer\". Jangan memakai futuro setelah kata-kata ini. Kesalahan umum: \"Quando eu irei\", \"Quando eu vou\"; katakan \"Quando eu for\". Tips: verba \"ser\" dan \"ir\" memiliki bentuk yang sama, \"for\". Klausa utama memakai presente atau futuro. Contoh: \"Se você fizer isso, vai se arrepender.\", \"Quem quiser pode sair.\", \"Quando ela chegar, nós jantamos.\""
  },
  "future-perfect": {
   "t": "Futuro perfeito: terei feito",
-  "x": "\"ter\" dalam futuro + partisip menunjukkan tindakan yang selesai sebelum suatu saat di masa depan: \"terei chegado\". Dalam percakapan orang memakai \"vou ter feito\" atau futuro sederhana. Contoh: \"Quando você voltar, ela já terá saído.\", \"Daqui a um ano nós teremos terminado o curso.\""
+  "x": "\"ter\" dalam futuro + partisip menunjukkan tindakan yang selesai sebelum suatu saat di masa depan: \"terei chegado\". Dalam percakapan orang memakai \"vou ter feito\" atau futuro sederhana. Sering muncul dengan \"já\" atau \"até\": \"Até amanhã, terei terminado\". Kesalahan umum: memakai perfeito komposto, seperti \"Quando você voltar, ela já saiu\"; katakan \"ela já terá saído\", atau \"ela já vai ter saído\". Tips: bentuk ini formal dan jarang dipakai dalam percakapan. Contoh: \"Quando você voltar, ela já terá saído.\", \"Daqui a um ano nós teremos terminado o curso.\", \"Até sexta eu terei enviado tudo.\""
  },
  "conditional-perfect": {
   "t": "Kondisional perfeito: teria feito",
-  "x": "\"ter\" dalam kondisional + partisip menyatakan akibat tidak nyata di masa lalu: \"teria passado\". Berpasangan dengan \"se\" + subjungtif mais-que-perfeito: \"Se eu tivesse estudado, teria passado\". Contoh: \"Ela teria vindo se soubesse.\", \"Nós teríamos chegado cedo sem o trânsito.\""
+  "x": "\"ter\" dalam kondisional + partisip menyatakan akibat lampau yang tidak nyata: \"teria passado\". Dipasangkan dengan \"se\" + subjungtif mais-que-perfeito: \"Se eu tivesse estudado, teria passado\". Jangan memakai kondisional di klausa \"se\". Kesalahan umum: \"Se eu teria estudado, teria passado\"; katakan \"Se eu tivesse estudado\". Tips: dalam percakapan, hasilnya sering memakai \"tinha\" + partisip atau \"ia\" + infinitivo: \"eu ia passar\". Contoh: \"Ela teria vindo se soubesse.\", \"Nós teríamos chegado cedo sem o trânsito.\", \"Eu teria ligado, mas esqueci.\""
  },
  "subjunctive-perfect": {
   "t": "Subjungtif perfeito: tenha feito",
-  "x": "\"ter\" dalam subjungtif presen + partisip: \"tenha feito\". Mengikuti kata kerja harapan, keraguan, atau emosi tentang peristiwa yang sudah selesai: \"Espero que ele tenha chegado\". Contoh: \"Duvido que ela tenha dito isso.\", \"Talvez eles tenham esquecido.\""
+  "x": "\"ter\" dalam subjungtif presente + partisip: \"tenha feito\". Dipakai setelah verba harapan, keraguan, atau perasaan tentang peristiwa selesai: \"Espero que ele tenha chegado\". Untuk peristiwa mendatang atau berlangsung: subjungtif presente \"Espero que ele chegue\". Kesalahan umum: memakai indikatif, seperti \"Duvido que ela tem dito isso\"; katakan \"Duvido que ela tenha dito isso\". Tips: \"talvez\" dan \"embora\" juga memakai bentuk ini untuk peristiwa yang sudah selesai. Contoh: \"Duvido que ela tenha dito isso.\", \"Talvez eles tenham esquecido.\", \"Estou feliz que você tenha vindo.\""
  },
  "concessive-ainda-que": {
   "t": "Ainda que, mesmo que",
-  "x": "\"ainda que\" dan \"mesmo que\" memakai subjungtif dan berarti 'sekalipun' atau 'meskipun': \"Ainda que chova, eu vou\". \"Por mais que\" berarti 'sebanyak apa pun'. Contoh: \"Mesmo que ele peça, eu não aceito.\", \"Por mais que tente, não consigo.\""
+  "x": "\"ainda que\" dan \"mesmo que\" memakai subjungtif dan berarti 'sekalipun' atau 'meskipun': \"Ainda que chova, eu vou\". \"Por mais que\" berarti 'sebanyak apa pun'. Untuk fakta nyata yang diketahui, \"mesmo que\" dalam gaya formal masih bisa memakai subjungtif, sedangkan \"embora\" adalah pilihan umum. Kesalahan umum: memakai indikatif, seperti \"Mesmo que ele pede\"; katakan \"Mesmo que ele peça\". Tips: \"por mais que\" juga membutuhkan subjungtif. Contoh: \"Mesmo que ele peça, eu não aceito.\", \"Por mais que tente, não consigo.\", \"Ainda que seja tarde, eu espero.\""
  },
  "conditional-desde-que": {
   "t": "Desde que, caso, contanto que",
-  "x": "Syarat-syarat ini memakai subjungtif: \"desde que\" (asalkan), \"caso\" (kalau-kalau), \"contanto que\" (dengan syarat). \"Caso\" selalu memakai subjungtif: \"Caso chova\". Contoh: \"Eu vou, desde que você venha também.\", \"Eu ajudo, contanto que você me avise.\""
+  "x": "Syarat-syarat ini memakai subjungtif: \"desde que\" ('asalkan'), \"caso\" ('jika sewaktu-waktu'), \"contanto que\" ('dengan syarat'). \"Caso\" selalu memakai subjungtif: \"Caso chova\". Jangan memakai futuro setelahnya. Kesalahan umum: \"Caso vai chover\"; katakan \"Caso chova\". Tips: setelah \"caso\" pakai subjungtif presente untuk kemungkinan di masa depan, atau subjungtif futuro: \"Caso você precisar\" informal, jadi pilih \"Caso você precise\". Contoh: \"Eu vou, desde que você venha também.\", \"Eu ajudo, contanto que você me avise.\", \"Caso chova, fique em casa.\""
  },
  "temporal-subj": {
   "t": "Assim que, logo que, sempre que",
-  "x": "\"assim que\", \"logo que\", \"sempre que\" menghubungkan peristiwa waktu. Untuk makna masa depan pakai subjungtif: \"Assim que eu chegar\". Untuk kebiasaan pakai presen: \"sempre que me vê\". Contoh: \"Ele sorri sempre que me vê.\", \"Eu aviso logo que souber de algo.\""
+  "x": "\"assim que\", \"logo que\", \"sempre que\" menghubungkan peristiwa waktu. Untuk makna masa depan pakai subjungtif: \"Assim que eu chegar\". Untuk kebiasaan pakai presente: \"sempre que me vê\". Untuk peristiwa lampau pakai indikatif: \"Assim que ele chegou, nós saímos\". Kesalahan umum: \"Assim que eu chego, aviso\" untuk rencana mendatang; katakan \"Assim que eu chegar, aviso\". Tips: \"quando\" bekerja dengan cara yang sama. Contoh: \"Ele sorri sempre que me vê.\", \"Eu aviso logo que souber de algo.\", \"Assim que eu chegar, eu ligo.\""
  },
  "consecutive-tao-que": {
   "t": "Tão ... que, de modo que",
-  "x": "\"tão\" + adjektiva + \"que\" menyatakan akibat: \"tão cansado que dormiu\". \"Tanto\" + kata benda atau kata kerja bekerja sama: \"tanto que\". \"De modo que\" bisa memakai subjungtif untuk tujuan. Contoh: \"Estava tão cansado que dormiu em pé.\", \"Choveu tanto que a rua alagou.\""
+  "x": "\"tão\" + adjektiva + \"que\" menyatakan akibat: \"tão cansado que dormiu\". \"Tanto\" + nomina atau verba bekerja sama: \"tanto que\". \"De modo que\" bisa memakai subjungtif untuk tujuan. Pakai indikatif untuk akibat yang nyata. Kesalahan umum: \"tão cansado como dormiu\"; katakan \"tão cansado que dormiu\". Tips: \"tão\" ada sebelum adjektiva dan adverbia, \"tanto\" sebelum verba, dan \"tanto/tanta\" menyesuaikan nomina: \"tanta gente que\". Contoh: \"Estava tão cansado que dormiu em pé.\", \"Choveu tanto que a rua alagou.\", \"Fale de modo que todos entendam.\""
  },
  "reported-tenses": {
   "t": "Kala dalam kalimat tidak langsung",
-  "x": "Bila kata kerja pelapor berkala lampau, kala bergeser: presen menjadi imperfeito, perfeito menjadi mais-que-perfeito, futuro menjadi kondisional. \"Ela afirmou que tinha terminado\". Kata kerja seperti \"afirmar\" dan \"garantir\" memperkenalkan pernyataan. Contoh: \"Ele garantiu que iria ajudar.\", \"Eu disse que precisava de um tempo.\""
+  "x": "Bila verba pelapor lampau, kala bergeser: presente ke imperfeito, perfeito ke mais-que-perfeito, futuro ke kondisional. \"Ela afirmou que tinha terminado\". \"afirmar\" dan \"garantir\" memperkenalkan pernyataan. Dengan pelapor presente tidak ada pergeseran: \"Ela diz que está cansada\". Kesalahan umum: mempertahankan futuro; katakan \"Ele garantiu que iria ajudar\", bukan \"que irá ajudar\". Tips: keterangan waktu ikut bergeser: \"hoje\" sering menjadi \"naquele dia\". Contoh: \"Ele garantiu que iria ajudar.\", \"Eu disse que precisava de um tempo.\", \"Ela afirmou que já tinha saído.\""
  },
  "relative-prepositions": {
   "t": "Preposisi + relatif",
-  "x": "Preposisi diletakkan sebelum relatif: \"de quem\", \"com quem\", \"em que\", \"por onde\", \"sobre o qual\". \"Que\" saja tidak cukup setelah preposisi untuk orang. Contoh: \"A pessoa de quem falei chegou.\", \"Esta é a rua por onde passamos.\""
+  "x": "Preposisi diletakkan sebelum kata relatif: \"de quem\", \"com quem\", \"em que\", \"por onde\", \"sobre o qual\". \"Que\" saja tidak cukup setelah preposisi untuk orang; pakai \"quem\" atau \"o qual\". \"Onde\" menandai tempat, \"por onde\" menambahkan jalur. Kesalahan umum: menghilangkan preposisi, seperti \"A pessoa que falei\"; katakan \"A pessoa de quem falei\", bukan \"que falei\". Tips: preposisinya adalah yang dibutuhkan verba, seperti \"falar de\" atau \"trabalhar com\". Contoh: \"A pessoa de quem falei chegou.\", \"Esta é a rua por onde passamos.\", \"O colega com quem trabalho é novo.\""
  },
  "clitics-formal": {
   "t": "Klitik formal: ênclise dan mesóclise",
-  "x": "Dalam tulisan formal, pronomina mengikuti kata kerja dengan tanda hubung (\"ênclise\"): \"Entregaram-nos\". Dalam futuro dan kondisional pronomina masuk ke dalam kata kerja (\"mesóclise\"): \"Dir-lhe-ei\". Jarang dalam percakapan. Contoh: \"Dir-lhe-ei a verdade.\", \"Fazê-lo-emos amanhã.\""
+  "x": "Dalam tulisan formal, pronomina mengikuti verba dengan tanda hubung (\"ênclise\"): \"Entregaram-nos\". Dalam futuro dan kondisional, pronomina masuk ke dalam verba (\"mesóclise\"): \"Dir-lhe-ei\". Ini jarang dalam percakapan, karena orang Brasil menaruh pronomina di depan: \"Me entregaram o prêmio\". Kesalahan umum: memakai mesóclise dalam obrolan santai; katakan \"Vou dizer a verdade\", bukan \"Dir-lhe-ei a verdade\". Tips: setelah \"não\" pronomina berada sebelum verba: \"Não o fiz\". Contoh: \"Dir-lhe-ei a verdade.\", \"Fazê-lo-emos amanhã.\", \"Entregaram-nos o prêmio.\""
  },
  "personal-infinitive-b2": {
   "t": "Infinitivo pessoal secara mendalam",
-  "x": "Pakai infinitif berakhiran bila subjeknya berbeda dari kata kerja utama, atau demi kejelasan: \"sem eles saberem\". Memakai -mos, -em, dan seterusnya. Umum setelah preposisi: \"depois de terem terminado\". Contoh: \"Saímos sem eles saberem.\", \"É possível nós chegarmos antes.\""
+  "x": "Pakai infinitivo terkonjugasi bila subjeknya berbeda dari verba utama, atau demi kejelasan: \"sem eles saberem\". Ia menerima -mos, -em, dan seterusnya. Umum setelah preposisi: \"depois de terem terminado\". Bila kedua verba punya subjek sama, infinitivo tetap polos: \"Saí sem avisar\". Kesalahan umum: membiarkannya tanpa infleksi dengan subjek baru; katakan \"sem eles saberem\", bukan \"sem eles saber\". Tips: untuk \"eu\" dan \"ele\" bentuknya tampak seperti infinitivo biasa. Contoh: \"Saímos sem eles saberem.\", \"É possível nós chegarmos antes.\", \"Foi bom vocês virem.\""
  },
  "double-participles": {
   "t": "Partisip ganda",
-  "x": "Beberapa kata kerja punya dua partisip: yang beraturan (\"aceitado\") dengan \"ter/haver\", dan yang pendek (\"aceito\") dengan \"ser/estar\": \"O pedido foi aceito\". Lainnya: \"entregue\", \"pego\", \"ganho\". Contoh: \"O pedido foi aceito pela empresa.\", \"Elas foram pegas pela chuva.\""
+  "x": "Beberapa verba punya dua partisip: yang reguler (\"aceitado\") dengan \"ter/haver\", dan yang pendek (\"aceito\") dengan \"ser/estar\": \"O pedido foi aceito\". Lainnya: \"entregue\", \"pego\", \"ganho\". Bandingkan: \"Ela tinha aceitado o convite\" tetapi \"O convite foi aceito\". Kesalahan umum: memakai bentuk reguler dalam pasif; katakan \"Elas foram pegas pela chuva\", bukan \"foram pegadas\". Tips: bentuk pendek juga terdengar dengan \"ter\", seperti \"Eu tinha ganho\", tetapi pasif selalu memakainya. Contoh: \"O pedido foi aceito pela empresa.\", \"Elas foram pegas pela chuva.\", \"Eu tinha pegado o ônibus.\""
  },
  "crase": {
   "t": "Crase: à, às",
-  "x": "\"à\" adalah penyatuan \"a\" (preposisi) + \"a\" (artikel). Pakai sebelum kata benda feminin bila berlaku \"ir a\" atau yang sejenis: \"Vou à escola\". Sebelum jam: \"às oito\". Tidak sebelum kata benda maskulin atau kata kerja. Uji: ganti dengan kata benda maskulin dan lihat apakah muncul \"ao\". Contoh: \"Ela chegou às oito horas.\", \"Refiro-me àquela reunião.\""
+  "x": "\"à\" adalah kontraksi dari \"a\" (preposisi) + \"a\" (artikel). Pakai sebelum nomina feminin bila berlaku \"ir a\" atau sejenisnya: \"Vou à escola\". Sebelum jam: \"às oito\". Tidak sebelum nomina maskulin atau verba. Uji: ganti dengan nomina maskulin dan lihat apakah muncul \"ao\". Kesalahan umum: menghilangkannya, seperti \"Vou a escola\"; katakan \"Vou à escola\", bukan \"a escola\". Tips: \"a\" + \"aquela\" menjadi \"àquela\", dan tidak ada crase sebelum verba: \"Ela começou a falar\". Contoh: \"Ela chegou às oito horas.\", \"Refiro-me àquela reunião.\", \"Fui à padaria.\""
  },
  "verb-agreement": {
   "t": "Kesesuaian kata kerja",
-  "x": "Kata kerja menyesuaikan subjeknya dalam orang dan jumlah. \"A maioria dos alunos\" memakai kata kerja tunggal atau jamak. \"Fazer\" dan \"haver\" tunggal bila menyangkut waktu: \"Faz dois anos\". Dengan \"a gente\" pakai tunggal. Contoh: \"A maioria dos alunos chegou cedo.\", \"Os alunos chegaram atrasados.\""
+  "x": "Verba menyesuaikan subjeknya dalam orang dan jumlah. \"A maioria dos alunos\" memakai verba tunggal atau jamak. \"Fazer\" dan \"haver\" tunggal bila menyangkut waktu: \"Faz dois anos\". Dengan \"a gente\" pakai tunggal. \"A gente\" berarti 'kita/kami', tetapi verbanya orang ketiga tunggal, tidak seperti \"nós vamos\". Kesalahan umum: menjamakkan \"haver\" impersonal; katakan \"Havia muitas pessoas\", bukan \"Haviam muitas pessoas\". Tips: subjek jamak selalu memakai verba jamak. Contoh: \"A maioria dos alunos chegou cedo.\", \"Os alunos chegaram atrasados.\", \"A gente vai de ônibus.\""
  },
  "noun-agreement": {
   "t": "Kesesuaian: meio, bastante, só",
-  "x": "\"meio\" tidak berubah sebagai adverbia: \"Ela está meio cansada\". Sebagai adjektiva \"meia\" menyesuaikan: \"duas e meia\". \"Bastante\" menyesuaikan sebagai adjektiva: \"bastantes pessoas\". \"Só\" berarti 'hanya'. Contoh: \"Há bastantes pessoas aqui.\", \"São duas e meia.\""
+  "x": "\"meio\" tidak berubah sebagai adverbia: \"Ela está meio cansada\". Sebagai adjektiva, \"meia\" menyesuaikan: \"duas e meia\". \"Bastante\" menyesuaikan sebagai adjektiva: \"bastantes pessoas\". \"Só\" berarti 'hanya'. Sebagai adverbia, \"bastante\" tetap tunggal: \"Elas estudam bastante\". Kesalahan umum: menyesuaikan adverbia; katakan \"Elas estão meio tristes\", bukan \"meias tristes\". Tips: \"meio\" sebelum adjektiva berarti 'agak', dan untuk waktu dikatakan \"meio-dia e meia\". Contoh: \"Há bastantes pessoas aqui.\", \"São duas e meia.\", \"Elas estão meio tristes.\""
  },
  "idioms": {
   "t": "Idiom",
-  "x": "Idiom bersifat tetap dan tidak bisa diterjemahkan kata demi kata: \"estar com a cabeça nas nuvens\" (melamun), \"uma mão na roda\" (pertolongan besar), \"pagar o pato\" (menanggung kesalahan). Pelajari sebagai satu kesatuan. Contoh: \"Ele estava com a cabeça nas nuvens.\", \"Foi uma mão na roda.\""
+  "x": "Idiom bersifat tetap dan tidak bisa diterjemahkan kata demi kata: \"estar com a cabeça nas nuvens\" ('melamun'), \"uma mão na roda\" ('bantuan besar'), \"pagar o pato\" ('menanggung kesalahan'). Pelajari sebagai satu kesatuan. Hanya verbanya yang berubah bentuk: \"Ele pagou o pato\". Kesalahan umum: mengganti satu kata, seperti \"estar com a cabeça no céu\"; katakan \"estar com a cabeça nas nuvens\", bukan \"no céu\". Tips: ini informal dan cocok untuk percakapan serta tulisan santai. Contoh: \"Ele estava com a cabeça nas nuvens.\", \"Foi uma mão na roda.\", \"Ela pagou o pato pelo erro dos outros.\""
  },
  "discourse-markers": {
   "t": "Penanda wacana",
-  "x": "\"aliás\" menambahkan pikiran susulan, \"então\" melanjutkan atau menyimpulkan, \"né\" meminta persetujuan (informal), \"mas\" menyatakan kontras. Penanda ini menata tuturan. \"Valeu a pena\" berarti 'sepadan'. Contoh: \"Aliás, você viu o jogo ontem?\", \"Foi difícil, mas valeu a pena.\""
+  "x": "\"aliás\" menambahkan pikiran susulan, \"então\" melanjutkan atau menyimpulkan, \"né\" meminta persetujuan (informal), \"mas\" menyatakan kontras. Semuanya mengatur ujaran. \"Valeu a pena\" berarti 'itu sepadan'. \"Né\" adalah singkatan dari \"não é\" dan milik percakapan. Kesalahan umum: memakai \"aliás\" untuk kontras; katakan \"Foi difícil, mas valeu a pena\", bukan \"Foi difícil, aliás valeu a pena\". Tips: \"então\" juga membuka langkah baru: \"Então, vamos começar?\". Contoh: \"Aliás, você viu o jogo ontem?\", \"Foi difícil, mas valeu a pena.\", \"Você vem amanhã, né?\""
  },
  "cleft-e-que": {
   "t": "Penekanan: é que, foi ... que",
-  "x": "\"é que\" menambahkan penekanan atau penjelasan: \"Eu não vou, é que estou cansado\". \"Foi ... que\" menyoroti satu unsur: \"Foi ele que me avisou\". Kata kerja \"ser\" bisa berubah kala. Contoh: \"Foi ele que me avisou.\", \"É aqui que eu moro.\""
+  "x": "\"é que\" menambahkan penekanan atau penjelasan: \"Eu não vou, é que estou cansado\". \"Foi ... que\" memfokuskan satu unsur: \"Foi ele que me avisou\". Verba \"ser\" bisa berubah kala. Tanpa kerangka itu tidak ada fokus: \"Ele me avisou\". Kesalahan umum: mempertahankan \"ser\" dalam presente untuk tindakan lampau; katakan \"Foi ele que me avisou\", bukan \"É ele que me avisou\". Tips: \"é que\" juga memperkuat pertanyaan: \"Onde é que você mora?\". Untuk orang, \"quem\" bisa menggantikan \"que\". Contoh: \"Foi ele que me avisou.\", \"É aqui que eu moro.\", \"Foi ontem que ela chegou.\""
  },
  "se-apassivador": {
   "t": "Se: pasif dan tak tentu",
-  "x": "\"se\" + kata kerja bisa pasif (kata kerja menyesuaikan kata benda: \"Vendem-se casas\") atau tak tentu dengan kata kerja berpreposisi (kata kerja tetap tunggal: \"Precisa-se de funcionários\"). Contoh: \"Precisa-se de funcionários.\", \"Vive-se bem aqui.\""
+  "x": "\"se\" + verba bisa pasif (verba menyesuaikan nomina: \"Vendem-se casas\") atau tak tentu dengan verba berpreposisi (verba tetap tunggal: \"Precisa-se de funcionários\"). Dalam pasif, nomina adalah subjek; dalam bentuk tak tentu tidak ada subjek. Kesalahan umum: menjamakkan setelah preposisi; katakan \"Precisa-se de funcionários\", bukan \"Precisam-se de funcionários\". Tips: dalam percakapan \"se\" sering muncul lebih dulu: \"Aqui se vive bem\". Contoh: \"Precisa-se de funcionários.\", \"Vive-se bem aqui.\", \"Alugam-se apartamentos.\""
  },
  "linking-verbs": {
   "t": "Kata kerja penghubung",
-  "x": "\"tornar-se\", \"parecer\", \"permanecer\", \"ficar\" menghubungkan subjek dengan pelengkap dan diikuti adjektiva atau kata benda. Pelengkap menyesuaikan subjek: \"Elas permaneceram caladas\". Contoh: \"Ela tornou-se médica.\", \"Ele parece cansado.\""
+  "x": "\"tornar-se\", \"parecer\", \"permanecer\", \"ficar\" menghubungkan subjek dengan pelengkap dan memakai adjektiva atau nomina. Pelengkap menyesuaikan subjek: \"Elas permaneceram caladas\". Verba tindakan justru memakai objek: \"Ele comprou um carro\". Kesalahan umum: membiarkan pelengkap tunggal; katakan \"Elas permaneceram caladas\", bukan \"Elas permaneceram calado\". Tips: \"ficar\" dan \"tornar-se\" menunjukkan perubahan, \"permanecer\" menunjukkan tanpa perubahan, dan \"parecer\" menunjukkan kesan. Contoh: \"Ela tornou-se médica.\", \"Ele parece cansado.\", \"Elas ficaram felizes.\""
  },
  "aspectual-vir-gerund": {
   "t": "Vir / ir / andar + gerundio",
-  "x": "\"vir\" + gerundio menunjukkan tindakan yang berlangsung sampai sekarang: \"vem crescendo\". \"ir\" + gerundio menunjukkan perubahan bertahap: \"vão subindo\". \"andar\" + gerundio menunjukkan keadaan yang berulang atau biasa: \"anda estudando\". Contoh: \"A economia vem crescendo.\", \"Ela anda estudando muito.\""
+  "x": "\"vir\" + gerúndio menunjukkan tindakan yang berlangsung hingga kini: \"vem crescendo\". \"ir\" + gerúndio menunjukkan perubahan bertahap: \"vão subindo\". \"andar\" + gerúndio menunjukkan keadaan berulang atau kebiasaan: \"anda estudando\". \"Estar\" + gerúndio sekadar sedang terjadi sekarang: \"Está chovendo\". Kesalahan umum: memakai infinitivo; katakan \"vem crescendo\", bukan \"vem crescer\". Tips: dalam bahasa Portugis Brasil ini memakai gerúndio, tidak pernah \"a\" + infinitivo. Contoh: \"A economia vem crescendo.\", \"Ela anda estudando muito.\", \"Os preços vão subindo.\""
  },
  "formal-comparison": {
   "t": "Perbandingan formal",
-  "x": "Komparatif Latin memakai \"a\", bukan \"que\" atau \"do que\": \"superior a\", \"inferior a\", \"anterior a\", \"posterior a\". Dengan artikel menjadi \"ao\", \"à\". Contoh: \"Este resultado é superior ao anterior.\", \"O custo foi inferior ao previsto.\""
+  "x": "Komparatif turunan Latin \"superior\", \"inferior\", \"anterior\" dan \"posterior\" memakai \"a\", bukan \"que\" atau \"do que\": \"superior a\", \"inferior a\", \"anterior a\", \"posterior a\". Dengan artikel, \"a\" berkontraksi: \"ao\" sebelum nomina maskulin, \"à\" sebelum feminin. Kesalahan umum: memakai \"do que\" setelahnya, seperti \"superior do que\"; katakan \"superior a\", bukan \"superior do que\". Tips: \"melhor\" dan \"pior\" tetap memakai \"do que\". Contoh: \"Este resultado é superior ao anterior.\", \"O custo foi inferior ao previsto.\", \"A nota dela é superior à minha.\""
  },
  "probability": {
   "t": "Kemungkinan",
-  "x": "\"deve estar\" menyatakan dugaan yang masuk akal: \"Ele deve estar em casa\". \"Pode ser que\" memakai subjungtif: \"Pode ser que chova\". \"Parece que\" memakai indikatif. Contoh: \"Ele deve estar em casa.\", \"Parece que vai chover.\""
+  "x": "\"dever\" + infinitivo menyatakan dugaan yang mungkin: \"deve estar\" dalam \"Ele deve estar em casa\". \"Pode ser que\" memakai subjungtif: \"Pode ser que chova\". \"Parece que\" memakai indikatif, karena melaporkan kesan: \"Parece que vai chover\". Kesalahan umum: memakai indikatif setelah \"pode ser que\", seperti \"Pode ser que vai chover\"; katakan \"Pode ser que chova\", bukan \"Pode ser que vai chover\". Tips: \"deve ter\" + partisip menduga hal lampau: \"Ele deve ter saído\". Contoh: \"Ele deve estar em casa.\", \"Parece que vai chover.\", \"Pode ser que ela venha.\""
  },
  "regret-lamento": {
   "t": "Lamento que, tomara que",
-  "x": "\"lamento que\" dan \"tomara que\" memakai subjungtif: \"Lamento que você não tenha vindo\". \"Tomara que dê tudo certo\" menyatakan harapan. \"Queria ter\" + partisip menyatakan penyesalan. Contoh: \"Tomara que dê tudo certo.\", \"Eu queria ter ido à festa.\""
+  "x": "\"lamento que\" dan \"tomara que\" memakai subjungtif: \"Lamento que você não tenha vindo\" memakai subjungtif perfeito untuk peristiwa yang sudah selesai. \"Tomara que dê tudo certo\" menyatakan harapan. \"Queria ter\" + partisip menyatakan penyesalan tentang masa lalu. Kesalahan umum: memakai indikatif setelah \"lamento que\", seperti \"Lamento que você não veio\"; katakan \"Lamento que você não tenha vindo\", bukan \"Lamento que você não veio\". Tips: \"tomara que\" tidak pernah memakai infinitivo. Contoh: \"Tomara que dê tudo certo.\", \"Eu queria ter ido à festa.\", \"Lamento que ele esteja doente.\""
  },
  "correlation-tanto": {
   "t": "Tanto ... quanto; não só ... mas também",
-  "x": "\"tanto ... quanto\" berarti 'baik ... maupun': \"Tanto ele quanto ela vieram\". \"Não só ... mas também\" berarti 'tidak hanya ... tetapi juga'. Kata kerja berbentuk jamak dengan \"tanto ... quanto\". Contoh: \"Não só estuda, mas também trabalha.\", \"Ela fala tanto inglês quanto francês.\""
+  "x": "\"tanto ... quanto\" berarti 'baik ... maupun': \"Tanto ele quanto ela vieram\". \"Não só ... mas também\" berarti 'tidak hanya ... tetapi juga' dan menghubungkan nomina, verba, atau klausa. Verbanya jamak dengan \"tanto ... quanto\" bila dua subjek digabung. Kesalahan umum: mengganti \"quanto\" dengan \"e\", seperti \"tanto ele e ela\"; katakan \"tanto ele quanto ela\", bukan \"tanto ele e ela\". Tips: \"tanto ... como\" juga diterima, tetapi \"quanto\" adalah pasangan standar. Contoh: \"Não só estuda, mas também trabalha.\", \"Ela fala tanto inglês quanto francês.\", \"Tanto o pai quanto a mãe vieram.\""
  },
  "contrast-enquanto": {
   "t": "Enquanto (kontras), ao passo que",
-  "x": "\"enquanto\" bisa mengontraskan dua fakta: \"Ele gosta de praia, enquanto ela prefere montanha\". \"Ao passo que\" lebih formal. \"Uns ... outros\" berarti 'sebagian ... sebagian lain'. Contoh: \"Eu trabalho, ao passo que ele descansa.\", \"Uns gostam, outros não.\""
+  "x": "\"enquanto\" bisa mempertentangkan dua fakta, tidak hanya berarti 'sementara': \"Ele gosta de praia, enquanto ela prefere montanha\". \"Ao passo que\" berfungsi sama dalam ragam lebih formal. \"Uns ... outros\" berarti 'sebagian ... lainnya'. Kesalahan umum: memakai \"enquanto\" tanpa kontras, seperti \"Ele é rico, enquanto não é feliz\"; katakan \"Ele é rico, mas não é feliz\", bukan \"enquanto\". Tips: beri koma sebelum \"enquanto\" dan \"ao passo que\" yang kontrastif. Contoh: \"Eu trabalho, ao passo que ele descansa.\", \"Uns gostam, outros não.\", \"Ela fala muito, enquanto o irmão fala pouco.\""
  },
  "even-if-mesmo": {
   "t": "Mesmo + gerundio / mesmo assim",
-  "x": "\"mesmo assim\" berarti 'meskipun begitu': \"Estava doente, mas mesmo assim foi trabalhar\". \"Mesmo\" + adjektiva atau gerundio berarti 'meskipun': \"Mesmo cansado\". \"Porém\" adalah 'namun' yang formal. Contoh: \"Mesmo cansado, ele continuou.\", \"Chovia, porém saímos.\""
+  "x": "\"mesmo assim\" berarti 'meskipun begitu': \"Estava doente, mas mesmo assim foi trabalhar\". \"Mesmo\" + adjektiva, gerúndio, atau partisip berarti 'walaupun': \"Mesmo cansado\" atau \"Mesmo estando cansado\". \"Porém\" adalah 'namun' yang formal. Kesalahan umum: menghilangkan \"assim\" untuk 'meskipun begitu', seperti \"mas mesmo foi trabalhar\"; katakan \"mas mesmo assim foi trabalhar\", bukan \"mas mesmo foi trabalhar\". Tips: \"mesmo que\" + subjungtif adalah struktur lain: \"Mesmo que chova, eu vou\". Contoh: \"Mesmo cansado, ele continuou.\", \"Chovia, porém saímos.\", \"Estava caro, mas mesmo assim comprei.\""
  },
  "formal-register": {
   "t": "Ragam formal",
-  "x": "Surat resmi dibuka dengan \"Prezado senhor\" atau \"Prezada senhora\" dan ditutup dengan \"Atenciosamente\". Pakai \"agradeço desde já\". Hindari bentuk singkat seperti \"pra\" dan \"né\". Contoh: \"Prezado senhor, escrevo para solicitar informações.\", \"Atenciosamente, Maria Silva.\""
+  "x": "Surat formal dibuka dengan \"Prezado senhor\" atau \"Prezada senhora\" dan ditutup dengan \"Atenciosamente\". Pakai \"agradeço desde já\" untuk berterima kasih sebelum jawaban tiba. Tulis bentuk lengkap dan hindari singkatan seperti \"pra\" dan \"né\". Kesalahan umum: menutup surat formal dengan salam informal, seperti \"Abraços\"; katakan \"Atenciosamente\", bukan \"Abraços\". Tips: pakai \"o senhor\" atau \"a senhora\" untuk 'Anda' kepada orang yang tidak dikenal. Contoh: \"Prezado senhor, escrevo para solicitar informações.\", \"Atenciosamente, Maria Silva.\", \"Agradeço desde já a atenção.\""
  },
  "colloquial-informal": {
   "t": "Bahasa lisan informal",
-  "x": "Dalam percakapan \"para\" menjadi \"pra\", \"está\" menjadi \"tá\", dan \"cadê\" berarti 'di mana'. \"Né\" adalah penegas. Hindari ini dalam tulisan formal dan ujian, yang tetap memakai \"para\" dan \"está\" utuh. \"Cadê\" khas Brasil. Contoh: \"Cadê meu celular?\", \"Ele vai pra casa agora.\""
+  "x": "Dalam percakapan \"para\" menjadi \"pra\", \"está\" menjadi \"tá\", dan \"cadê\" berarti 'di mana'. \"Né\" adalah partikel yang berarti 'kan?', singkatan dari \"não é\". Hindari ini dalam tulisan formal dan ujian, di mana \"para\" dan \"está\" tetap lengkap. \"Cadê\" murni khas Brasil. Kesalahan umum: menulis \"tá\" atau \"pra\" dalam esai formal; katakan \"está\" dan \"para\", bukan \"tá\" dan \"pra\". Tips: \"cadê\" tidak butuh verba tambahan: \"Cadê as chaves?\". Contoh: \"Cadê meu celular?\", \"Ele vai pra casa agora.\", \"Você vem, né?\""
  },
  "verbs-of-saying": {
   "t": "Kata kerja ujaran",
-  "x": "\"afirmar\", \"declarar\", \"sugerir\", \"negar\" melaporkan ucapan dengan \"que\" atau infinitif. \"Sugerir que\" memakai subjungtif: \"sugeriu que fôssemos\". \"Negar\" + infinitif: \"negaram ter dito\". Contoh: \"O ministro afirmou que não haverá aumento.\", \"Ela sugeriu que fôssemos embora.\""
+  "x": "\"afirmar\", \"declarar\", \"sugerir\" dan \"negar\" melaporkan ujaran dengan \"que\" atau infinitivo. \"Sugerir que\" memakai subjungtif: \"sugeriu que fôssemos\". \"Negar\" + infinitivo: \"negaram ter dito\", infinitivo perfeito menunjuk tindakan lebih dulu. \"Afirmar\" dan \"declarar\" memakai indikatif. Kesalahan umum: memakai indikatif setelah \"sugerir que\", seperti \"sugeriu que íamos\"; katakan \"sugeriu que fôssemos\", bukan \"sugeriu que íamos\". Tips: \"negar que\" juga bersubjungtif. Contoh: \"O ministro afirmou que não haverá aumento.\", \"Ela sugeriu que fôssemos embora.\", \"Ele nega que seja verdade.\""
  },
  "cause-devido-a": {
   "t": "Devido a, graças a, em virtude de",
-  "x": "\"devido a\" dan \"em virtude de\" menyatakan sebab formal, \"graças a\" menyatakan sebab positif. Diikuti frasa nomina dengan \"a/de\" yang menyatu: \"devido à chuva\". Contoh: \"O voo atrasou devido à chuva.\", \"Graças a você, tudo deu certo.\""
+  "x": "\"devido a\" dan \"em virtude de\" menyatakan sebab formal, \"graças a\" menyatakan sebab positif. Diikuti frasa nomina dengan \"a/de\" berkontraksi dengan artikel: \"devido à chuva\". Diikuti nomina, bukan verba terkonjugasi. Kesalahan umum: menambahkan \"de\" setelah \"devido\", seperti \"devido de chuva\"; katakan \"devido à chuva\", bukan \"devido de chuva\". Tips: sebelum klausa, pakai \"devido ao fato de que\" lalu verba. Contoh: \"O voo atrasou devido à chuva.\", \"Graças a você, tudo deu certo.\", \"Em virtude de obras, a rua está fechada.\""
  },
  "result-de-forma-que": {
   "t": "De forma que, com isso, assim",
-  "x": "\"de forma que\" memperkenalkan akibat (indikatif) atau tujuan (subjungtif). \"Com isso\" dan \"assim\" menghubungkan konsekuensi: \"Trabalhou duro; assim, conseguiu a vaga\". Contoh: \"Ele estudou, de forma que passou.\", \"Perdi o ônibus, com isso cheguei tarde.\""
+  "x": "\"de forma que\" memperkenalkan akibat (indikatif) atau tujuan (subjungtif). \"Com isso\" dan \"assim\" menghubungkan konsekuensi: \"Trabalhou duro; assim, conseguiu a vaga\". Kesalahan umum: memakai indikatif untuk tujuan, seperti \"Fale devagar, de forma que todos entendem\"; katakan \"de forma que todos entendam\", bukan \"de forma que todos entendem\". Tips: \"de modo que\" dan \"de maneira que\" bekerja dengan cara yang sama. Contoh: \"Ele estudou, de forma que passou.\", \"Perdi o ônibus, com isso cheguei tarde.\", \"Fale devagar, de forma que todos entendam.\""
  },
  "condition-salvo": {
   "t": "A menos que, salvo se, exceto",
-  "x": "\"a menos que\" memakai subjungtif: \"a menos que chova\". \"Salvo\" (dengan \"se\" atau kata benda) dan \"exceto\" berarti 'kecuali' dan diikuti kata benda atau \"se\". Bandingkan \"exceto\", yang tidak pernah memakai subjungtif. Contoh: \"Eu vou, a menos que chova muito.\", \"Todos saíram, exceto ele.\""
+  "x": "\"a menos que\" memakai subjungtif: \"a menos que chova\". \"Salvo\" (dengan \"se\" atau nomina) dan \"exceto\" berarti 'kecuali' dan diikuti nomina atau \"se\". Tidak seperti \"a menos que\", \"exceto\" tidak pernah memakai subjungtif. Kesalahan umum: memakai indikatif setelah \"a menos que\", seperti \"a menos que chove\"; katakan \"a menos que chova\", bukan \"a menos que chove\". Tips: \"a não ser que\" adalah sinonim dan juga memakai subjungtif. Contoh: \"Eu vou, a menos que chova muito.\", \"Todos saíram, exceto ele.\", \"Salvo se chover, o jogo começa às oito.\""
  },
  "adverbs-ly": {
   "t": "Adverbia berakhiran -mente",
-  "x": "Tambahkan \"-mente\" pada bentuk feminin adjektiva: \"claro\" menjadi \"claramente\", \"rápido\" menjadi \"rapidamente\". Dalam deretan hanya yang terakhir memakai \"-mente\". Contoh: \"Ela falou claramente.\", \"Infelizmente, não posso ir.\""
+  "x": "Tambahkan \"-mente\" pada bentuk feminin adjektiva: \"claro\" menjadi \"claramente\", \"rápido\" menjadi \"rapidamente\". Adjektiva berakhiran \"-e\" atau konsonan tidak berubah: \"fácil\" menjadi \"facilmente\". Dalam deretan, hanya yang terakhir memakai \"-mente\": \"clara e objetivamente\". Kesalahan umum: membentuk adverbia dari bentuk maskulin, seperti \"claromente\"; katakan \"claramente\", bukan \"claromente\". Tips: aksen adjektiva hilang: \"rápido\" menjadi \"rapidamente\". Contoh: \"Ela falou claramente.\", \"Infelizmente, não posso ir.\", \"Ele fala rápida e claramente.\""
  },
  "pres-irregular-sair-ver": {
   "t": "Presen tidak beraturan: sair, ver, vir, dar",
-  "x": "Kata kerja tidak beraturan yang umum: \"sair\" (saio, sai), \"ver\" (vejo, vê, vemos), \"vir\" (venho, vem), \"dar\" (dou, dá, damos). Perhatikan aksen pada \"vê\" dan \"dá\". Contoh: \"Eu saio de casa às sete.\", \"Nós damos aulas de inglês.\""
+  "x": "Empat verba tak beraturan yang umum dalam presente: \"sair\" (eu saio, ele sai), \"ver\" (eu vejo, ele vê, nós vemos), \"vir\" (eu venho, ele vem), \"dar\" (eu dou, ele dá, nós damos). Perhatikan aksen pada \"vê\" dan \"dá\". Kesalahan umum: menulis \"Ele da um presente\" tanpa aksen; katakan \"Ele dá um presente\", bukan \"Ele da um presente\". Tips: \"ver\" berarti 'melihat' dan \"vir\" berarti 'datang'; dalam jamak \"eles veem\" berasal dari \"ver\" dan \"eles vêm\" dari \"vir\". Contoh: \"Eu saio de casa às sete.\", \"Nós damos aulas de inglês.\", \"Ele vê o mar.\""
  },
  "pres-irregular-dizer-pedir": {
   "t": "Presen tidak beraturan: dizer, pedir, saber, pôr",
-  "x": "\"dizer\" (digo, diz), \"pedir\" (peço, pede), \"saber\" (sei, sabe), \"pôr\" (ponho, põe). Perhatikan cedila pada \"peço\" dan tilde pada \"põe\". Bentuk \"nós\" beraturan: \"dizemos\", \"pedimos\". Contoh: \"Eu digo a verdade.\", \"Eu não sei a resposta.\""
+  "x": "\"dizer\" (digo, diz), \"pedir\" (peço, pede), \"saber\" (sei, sabe), \"pôr\" (ponho, põe) memiliki bentuk presente tak beraturan. Perhatikan sedilla pada \"peço\" dan tilde pada \"põe\". Bentuk \"nós\" beraturan: \"dizemos\", \"pedimos\". Kontras: \"pedir\" berarti 'meminta' sesuatu, sedangkan \"perguntar\" berarti 'bertanya'. Kesalahan umum: \"eu pedo\"; katakan \"eu peço\", bukan \"eu pedo\". Tips: orang ketiga adalah \"diz\", tidak pernah \"dize\". Contoh: \"Eu digo a verdade.\", \"Eu não sei a resposta.\", \"Ela pede um café.\""
  },
  "adjective-position": {
   "t": "Posisi adjektiva",
-  "x": "Sebagian besar adjektiva mengikuti kata benda: \"carro vermelho\". Beberapa bisa mendahuluinya dengan perubahan nada atau makna: \"uma boa professora\", \"uma grande cidade\". \"Bom\" dan \"grande\" sering mendahului. Contoh: \"Eu tenho um carro vermelho.\", \"Ela é uma boa professora.\""
+  "x": "Sebagian besar adjektiva mengikuti nomina: \"carro vermelho\". Beberapa bisa diletakkan di depannya dengan perubahan nuansa atau makna: \"uma boa professora\", \"uma grande cidade\". \"Bom\" dan \"grande\" sering di depan. Kontras: \"um homem grande\" adalah 'pria bertubuh besar', tetapi \"um grande homem\" adalah 'pria hebat'. Kesalahan umum: menaruh warna sebelum nomina, seperti \"um vermelho carro\"; katakan \"um carro vermelho\", bukan \"um vermelho carro\". Tips: adjektiva menyesuaikan gender dan jumlah: \"casas brancas\". Contoh: \"Eu tenho um carro vermelho.\", \"Ela é uma boa professora.\""
  },
  "quantifiers-algum": {
   "t": "Algum, nenhum, vários, muitos",
-  "x": "\"algum\" berarti 'beberapa' dan menyesuaikan: \"alguns amigos\". \"Nenhum\" berarti 'tidak ada' dan dipakai dengan \"não\" setelah kata kerja: \"Não tenho nenhum problema\". \"Vários\" dan \"muitos\" berbentuk jamak. Contoh: \"Eu tenho alguns amigos no Brasil.\", \"Vários alunos chegaram atrasados.\""
+  "x": "\"algum\" berarti 'beberapa' dan menyesuaikan: \"alguns amigos\". \"Nenhum\" berarti 'tidak ada' dan dipakai dengan \"não\" setelah verba: \"Não tenho nenhum problema\". \"Vários\" dan \"muitos\" jamak: 'beberapa' adalah kelompok yang lebih kecil daripada 'banyak'. Kesalahan umum: \"Não tenho algum problema\"; katakan \"Não tenho nenhum problema\", bukan \"Não tenho algum problema\". Tips: sebelum verba, \"nenhum\" tidak butuh \"não\": \"Nenhum aluno chegou atrasado.\" Contoh: \"Eu tenho alguns amigos no Brasil.\", \"Vários alunos chegaram atrasados.\""
  },
  "indirect-lhe": {
   "t": "Lhe dan para + orang",
-  "x": "\"lhe\" adalah pronomina tak langsung formal untuk 'kepada dia/Anda': \"Eu lhe dei o recado\". Di Brasil \"para ele/ela\" lebih umum. \"Nos\" dan \"me\" juga berfungsi. Contoh: \"Nós vamos mandar uma carta para ela.\", \"Ele nos contou a verdade.\""
+  "x": "\"lhe\" adalah pronomina tak langsung formal untuk 'kepadanya/kepada Anda': \"Eu lhe dei o recado\". Di Brasil \"para ele/ela\" lebih umum. \"Nos\" dan \"me\" juga bisa. Kontras: \"lhe\" hanya objek tak langsung; untuk objek langsung pakai \"o\", \"a\" atau pronomina lengkap. Kesalahan umum: \"Eu lhe vi\"; katakan \"Eu vi você\", bukan \"Eu lhe vi\". Tips: dalam percakapan orangnya biasanya muncul setelah verba dengan \"para\": \"Dei o recado para ele.\" Contoh: \"Nós vamos mandar uma carta para ela.\", \"Ele nos contou a verdade.\""
  },
  "saber-conhecer": {
   "t": "Saber dan conhecer",
-  "x": "\"saber\" berarti tahu fakta atau tahu cara melakukan sesuatu: \"Eu sei nadar\". \"Conhecer\" berarti mengenal orang atau tempat: \"Eu conheço essa cidade\", \"Você conhece a Ana?\". Jangan pakai \"saber\" untuk orang. Contoh: \"Eu conheço essa cidade.\", \"Eu sei nadar.\""
+  "x": "\"saber\" berarti tahu fakta atau bisa melakukan sesuatu: \"Eu sei nadar\". \"Conhecer\" berarti mengenal orang atau tempat: \"Eu conheço essa cidade\", \"Você conhece a Ana?\". Jangan memakai \"saber\" untuk orang. Kesalahan umum: \"Eu sei a Ana\"; katakan \"Eu conheço a Ana\", bukan \"Eu sei a Ana\". Tips: dalam bentuk lampau \"conheci\" berarti 'aku berkenalan': \"Eu conheci a Ana ontem.\" Contoh: \"Eu conheço essa cidade.\", \"Eu sei nadar.\", \"Você sabe a hora da reunião?\""
  },
  "emotion-subjunctive": {
   "t": "Emosi + subjungtif",
-  "x": "Setelah kata kerja perasaan dan keraguan dengan subjek berbeda, pakai subjungtif: \"Fico feliz que você esteja aqui\", \"Tenho medo que ele perca o voo\". \"Duvidar que\" bekerja sama. Contoh: \"Fico feliz que você esteja aqui.\", \"Duvido que ela saiba a resposta.\""
+  "x": "Setelah verba perasaan dan keraguan dengan subjek berbeda, pakai subjungtif: \"Fico feliz que você esteja aqui\", \"Tenho medo que ele perca o voo\". \"Duvidar que\" bekerja sama. Kontras: dengan subjek yang sama, pakai infinitivo: \"Fico feliz em estar aqui.\" Kesalahan umum: memakai indikatif, seperti \"Fico feliz que você está aqui\"; katakan \"Fico feliz que você esteja aqui\". Tips: \"Espero que\" dan \"Sinto que\" mengikuti pola yang sama. Contoh: \"Fico feliz que você esteja aqui.\", \"Duvido que ela saiba a resposta.\""
  },
  "if-i-were-you": {
   "t": "Se eu fosse você...",
-  "x": "Beri saran dengan \"se eu fosse você\" + kondisional: \"Se eu fosse você, aceitaria\". \"No seu lugar\" berarti 'di posisimu'. Klausa \"se\" memakai subjungtif imperfeito. Contoh: \"Se eu fosse você, não iria.\", \"Eu, no seu lugar, faria o mesmo.\""
+  "x": "Beri saran dengan \"se eu fosse você\" + kondisional: \"Se eu fosse você, aceitaria\". \"No seu lugar\" berarti 'di posisimu'. Klausa \"se\" memakai subjungtif imperfeito. Kesalahan umum: menaruh kondisional di klausa \"se\", seperti \"Se eu seria você, aceitaria\"; katakan \"Se eu fosse você, aceitaria\". Tips: dalam percakapan, kondisional sering diganti imperfeito: \"Se eu fosse você, ia embora.\" Contoh: \"Se eu fosse você, não iria.\", \"Eu, no seu lugar, faria o mesmo.\""
  },
  "perception-verbs": {
   "t": "Ver / ouvir + infinitif",
-  "x": "Setelah \"ver\", \"ouvir\", dan \"sentir\" dipakai objek pronomina + infinitif: \"Eu vi ela chegar\". Infinitifnya tidak berubah atau personal: \"Ouvi eles cantarem\". Contoh: \"Ele me viu sair.\", \"Ouvi eles cantarem.\""
+  "x": "Setelah \"ver\", \"ouvir\" dan \"sentir\" dipakai objek pronomina + infinitivo: \"Eu vi ela chegar\". Infinitivonya tetap atau personal: \"Ouvi eles cantarem\". Kontras: tulisan formal lebih suka pronomina objek: \"Eu a vi chegar\". Kesalahan umum: memakai verba terkonjugasi, seperti \"Eu vi eles chegam\"; katakan \"Eu vi eles chegarem\", bukan \"Eu vi eles chegam\". Tips: gerúndio juga bisa untuk tindakan yang sedang berlangsung: \"Ele me viu saindo.\" Contoh: \"Ele me viu sair.\", \"Ouvi eles cantarem.\""
  },
  "impersonal-se": {
   "t": "Se impersonal",
-  "x": "\"se\" + kata kerja orang ketiga tunggal menyatakan subjek umum: \"Vive-se bem aqui\", \"Come-se bem aqui\". Kata kerja tetap tunggal. Jangan dipakai dengan objek langsung: itu pasif. Contoh: \"Aqui trabalha-se muito.\", \"Fala-se muito de futebol.\""
+  "x": "\"se\" + verba orang ketiga tunggal menyatakan subjek umum: \"Vive-se bem aqui\", \"Come-se bem aqui\". Verbanya tetap tunggal. Jangan dipakai dengan objek langsung: itu pasif, dan verbanya menyesuaikan: \"Vendem-se casas\". Kesalahan umum: \"Vivem-se bem aqui\"; katakan \"Vive-se bem aqui\", bukan \"Vivem-se bem aqui\". Tips: dalam percakapan orang Brasil menaruh \"se\" sebelum verba atau memakai \"você\": \"Aqui se vive bem.\" Contoh: \"Aqui trabalha-se muito.\", \"Fala-se muito de futebol.\""
  },
  "adverb-frequency": {
   "t": "Sempre, nunca, às vezes, quase",
-  "x": "\"sempre\" berarti selalu, \"nunca\" tidak pernah, \"às vezes\" kadang-kadang, \"quase\" hampir. \"Nunca\" sebelum kata kerja tidak perlu \"não\": \"Ela nunca chega atrasada\". Setelah kata kerja pakai \"não ... nunca\". Contoh: \"Eu sempre tomo café de manhã.\", \"Às vezes eu vou de bicicleta.\""
+  "x": "\"sempre\" berarti 'selalu', \"nunca\" 'tidak pernah', \"às vezes\" 'kadang-kadang', \"quase\" 'hampir'. \"Nunca\" sebelum verba tidak butuh \"não\": \"Ela nunca chega atrasada\". Setelah verba pakai \"não ... nunca\". Kesalahan umum: \"Ela não nunca chega atrasada\"; katakan \"Ela nunca chega atrasada\", bukan \"Ela não nunca chega\". Tips: \"quase\" bisa digabung: \"quase sempre\" berarti 'hampir selalu' dan \"quase nunca\" berarti 'hampir tidak pernah'. Contoh: \"Eu sempre tomo café de manhã.\", \"Às vezes eu vou de bicicleta.\", \"Ele quase nunca falta.\""
  },
  "estar-participle": {
   "t": "Estar + partisip",
-  "x": "\"estar\" + partisip menunjukkan hasil suatu tindakan dan menyesuaikan subjek: \"A porta está fechada\". Bandingkan \"ser\" + partisip untuk tindakannya sendiri. Contoh: \"As contas já estão pagas.\", \"O trabalho estava terminado.\""
+  "x": "\"estar\" + partisip menunjukkan hasil suatu tindakan dan menyesuaikan subjek: \"A porta está fechada\". Bandingkan \"ser\" + partisip untuk tindakannya sendiri: \"A porta foi fechada pelo vento.\" Kesalahan umum: membiarkan partisip tidak berubah, seperti \"As contas estão pago\"; katakan \"As contas estão pagas\", bukan \"As contas estão pago\". Tips: \"ficar\" + partisip menunjukkan perubahan: \"A porta ficou fechada.\" Contoh: \"As contas já estão pagas.\", \"O trabalho estava terminado.\""
  },
  "noun-clauses": {
   "t": "Klausa nomina: é importante que",
-  "x": "Ungkapan impersonal tentang keharusan, kemungkinan, dan probabilitas memakai \"que\" + subjungtif: \"É importante que você chegue cedo\". \"É provável que\" dan \"é possível que\" juga memakai subjungtif. Contoh: \"É possível que ela esteja doente.\", \"É provável que eles venham.\""
+  "x": "Ungkapan impersonal tentang kebutuhan, kemungkinan, dan probabilitas memakai \"que\" + subjungtif: \"É importante que você chegue cedo\". \"É provável que\" dan \"é possível que\" juga memakai subjungtif. Kontras: \"É verdade que\" menyatakan fakta dan memakai indikatif. Kesalahan umum: \"É importante que você chega cedo\"; katakan \"É importante que você chegue cedo\". Tips: untuk pernyataan umum, pakai infinitivo: \"É importante chegar cedo.\" Contoh: \"É possível que ela esteja doente.\", \"É provável que eles venham.\", \"É preciso que eu saia.\""
  },
  "reported-questions": {
   "t": "Pertanyaan tidak langsung",
-  "x": "Pertanyaan ya/tidak tidak langsung memakai \"se\": \"Ele perguntou se eu queria ajuda\". Pertanyaan dengan kata tanya mempertahankan kata tanyanya: \"Ela quis saber onde eu morava\". Urutan kata sama seperti kalimat pernyataan. Contoh: \"Ela quis saber onde eu morava.\", \"Eu não sei quando ele chega.\""
+  "x": "Pertanyaan tak langsung ya/tidak memakai \"se\": \"Ele perguntou se eu queria ajuda\". Pertanyaan dengan kata tanya mempertahankan kata tanyanya: \"Ela quis saber onde eu morava\". Urutan katanya sama seperti kalimat pernyataan, dan tidak ada tanda tanya. Kesalahan umum: memakai \"que\" untuk pertanyaan ya/tidak, seperti \"Ele perguntou que eu queria ajuda\"; katakan \"Ele perguntou se eu queria ajuda\". Tips: setelah verba pelapor lampau, presente biasanya menjadi imperfeito. Contoh: \"Ela quis saber onde eu morava.\", \"Eu não sei quando ele chega.\""
  },
  "ao-inves-de": {
   "t": "Em vez de, ao invés de",
-  "x": "\"em vez de\" berarti 'alih-alih': \"em vez de sair\". \"Ao invés de\" berarti 'kebalikan dari' dan lebih formal, meskipun banyak orang memakainya untuk 'alih-alih'. Keduanya diikuti infinitif. \"Preferir ... a ...\" membandingkan. Contoh: \"Ele estudou em vez de sair.\", \"Ela prefere café a chá.\""
+  "x": "\"em vez de\" berarti 'sebagai ganti': \"em vez de sair\". \"Ao invés de\" berarti 'kebalikan dari' dan lebih formal, meski banyak yang memakainya untuk 'sebagai ganti'. Keduanya memakai infinitivo. \"Preferir ... a ...\" membandingkan. Kesalahan umum: \"Ela prefere café do que chá\"; katakan \"Ela prefere café a chá\", bukan \"do que\". Tips: \"em vez de\" juga bisa dengan nomina: \"café em vez de chá\". Contoh: \"Ele estudou em vez de sair.\", \"Ela prefere café a chá.\""
  },
  "mais-que-perfeito-simples": {
   "t": "Pluperfek sederhana (fora, dissera)",
