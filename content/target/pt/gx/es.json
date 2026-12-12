@@ -1,231 +1,231 @@
 {
  "ser-identity": {
   "t": "Ser: identidad y profesión",
-  "x": "\"ser\" significa 'ser' para la identidad, la profesión, la nacionalidad y los rasgos permanentes: \"eu sou\", \"você é\", \"nós somos\", \"eles são\". Sin artículo ante la profesión: \"Ela é médica\", no \"uma médica\". No uses \"estar\" aquí. Ejemplos: \"Eu sou estudante.\", \"Ela é médica.\""
+  "x": "\"ser\" significa 'ser' para la identidad, la profesión, la nacionalidad y los rasgos permanentes: \"eu sou\", \"você é\", \"nós somos\", \"eles são\". Ante una profesión no se usa artículo: \"Ela é médica\", no \"uma médica\". Aquí no se usa \"estar\"; \"estar\" es para estados y ubicación. Error común: usar \"estar\" con una profesión, como en \"Ela está médica\"; di \"Ela é médica\". Consejo: \"ser\" también indica la hora y el origen. Ejemplos: \"Eu sou estudante.\", \"Ela é médica.\", \"Nós somos de Hanói.\""
  },
  "ser-origin": {
   "t": "Ser + de: origen",
-  "x": "Usa \"ser\" + \"de\" para decir de dónde es alguien: \"Eu sou do Brasil\", \"Ela é de Lisboa\". \"de\" se une al artículo de los países: \"do Brasil\", \"da Argentina\", \"dos Estados Unidos\". Las ciudades suelen ir sin artículo. Pregunta con \"De onde você é?\". Ejemplos: \"Eu sou do Brasil.\", \"Eles são da Argentina.\""
+  "x": "Usa \"ser\" + \"de\" para decir de dónde es alguien: \"Eu sou do Brasil\", \"Ela é de Lisboa\". \"de\" se une al artículo de los países: \"do Brasil\", \"da Argentina\", \"dos Estados Unidos\". Las ciudades suelen ir sin artículo. Se pregunta con \"De onde você é?\". Error común: usar \"estar\" para el origen, como en \"Eu estou do Brasil\"; di \"Eu sou do Brasil\", porque el origen es un dato duradero. Consejo: la nacionalidad también usa \"ser\": \"Ela é brasileira\". Ejemplos: \"Eu sou do Brasil.\", \"Eles são da Argentina.\", \"Você é de São Paulo?\""
  },
  "estar-location": {
   "t": "Estar: ubicación",
-  "x": "\"estar\" indica dónde está algo o alguien en este momento: \"eu estou\", \"você está\", \"nós estamos\", \"eles estão\". Se usa para la ubicación aunque sea fija (a diferencia del español 'ser' en algunos casos). Se combina con \"em\": \"na mesa\", \"em casa\". Pregunta: \"Onde você está?\". Ejemplos: \"O livro está na mesa.\", \"Meus pais estão em casa.\""
+  "x": "\"estar\" indica dónde está algo o alguien en este momento: \"eu estou\", \"você está\", \"nós estamos\", \"eles estão\". Se usa para la ubicación aunque sea fija. Se combina con \"em\": \"na mesa\", \"em casa\". Pregunta: \"Onde você está?\". Error común: usar \"ser\" para el lugar de una cosa, como en \"O livro é na mesa\"; di \"O livro está na mesa\". Consejo: los eventos son la excepción y llevan \"ser\": \"A festa é em casa\". Ejemplos: \"O livro está na mesa.\", \"Meus pais estão em casa.\", \"Onde você está agora?\""
  },
  "estar-state": {
   "t": "Estar: estados y sentimientos",
-  "x": "\"estar\" describe estados y sentimientos temporales: \"Eu estou cansado\", \"Ela está feliz\". Compáralo con \"ser\" para los rasgos duraderos. El hambre, la sed, el frío y el miedo usan \"estar com\": \"Nós estamos com fome\". Los adjetivos concuerdan con el sujeto. Ejemplos: \"Eu estou cansado hoje.\", \"Nós estamos com fome.\""
+  "x": "\"estar\" describe estados y sentimientos temporales: \"Eu estou cansado\", \"Ela está feliz\". Compárese con \"ser\" para rasgos duraderos: \"Ela é alta\". El hambre, la sed, el frío y el miedo usan \"estar com\": \"Nós estamos com fome\". Los adjetivos concuerdan con el sujeto: \"Ela está cansada\". Error común: omitir \"com\", como en \"Eu estou fome\"; di \"Eu estou com fome\". Consejo: \"estar com\" también sirve para \"sono\", \"pressa\" y \"calor\". Ejemplos: \"Eu estou cansado hoje.\", \"Nós estamos com fome.\", \"Ela está com frio.\""
  },
  "ter-have": {
   "t": "Ter: posesión",
-  "x": "\"ter\" significa 'tener': \"eu tenho\", \"você tem\", \"nós temos\", \"eles têm\" (el plural lleva acento circunflejo, el singular no). Expresa posesión y familia. Negación: \"Eu não tenho carro\". Ejemplos: \"Eu tenho dois irmãos.\", \"Ela tem um carro novo.\""
+  "x": "\"ter\" significa 'tener': \"eu tenho\", \"você tem\", \"nós temos\", \"eles têm\" (el plural lleva acento circunflejo, el singular no). Expresa posesión y familia. Negativa: \"Eu não tenho carro\". No lo confundas con \"ser\" ni \"estar\", que nunca expresan posesión. Error común: escribir el plural sin circunflejo, como en \"eles tem\"; escribe \"eles têm\". Consejo: \"ter que\" + infinitivo expresa obligación: \"Eu tenho que estudar\". Ejemplos: \"Eu tenho dois irmãos.\", \"Ela tem um carro novo.\", \"Eles têm uma casa grande.\""
  },
  "ter-age": {
   "t": "Ter: edad",
-  "x": "El portugués expresa la edad con \"ter\" (tener), nunca con \"ser\": \"Meu irmão tem dez anos\". Pregunta \"Quantos anos você tem?\". La palabra \"anos\" se mantiene en la frase. Como en español, 'tengo 25' se dice 'tenho 25 anos', y no 'soy 25'. Ejemplos: \"Eu tenho vinte e cinco anos.\", \"Quantos anos você tem?\""
+  "x": "El portugués dice la edad con \"ter\" (tener), nunca con \"ser\": \"Meu irmão tem dez anos\". Se pregunta \"Quantos anos você tem?\". La palabra \"anos\" siempre aparece, así que 'tengo 25' se dice literalmente 'tengo 25 años'. Error común: usar \"ser\" para la edad, como en \"Eu sou vinte e cinco anos\"; di \"Eu tenho vinte e cinco anos\". Consejo: para un bebé se cuentan los meses: \"Ela tem seis meses\". Ejemplos: \"Eu tenho vinte e cinco anos.\", \"Quantos anos você tem?\", \"Meu filho tem três anos.\""
  },
  "definite-articles": {
   "t": "Artículos definidos: o, a, os, as",
-  "x": "\"o\" (masculino), \"a\" (femenino), \"os\" y \"as\" (plural) significan 'el, la, los, las' y concuerdan con el sustantivo. El portugués también los usa ante posesivos y en ideas generales: \"O meu irmão\", \"Eu gosto da música\". No los omitas como en inglés. Ejemplos: \"O livro está aqui.\", \"As meninas estão na escola.\""
+  "x": "\"o\" (masculino), \"a\" (femenino), \"os\" y \"as\" (plural) significan 'el, la, los, las' y concuerdan con el sustantivo. El portugués también los usa ante posesivos y en ideas generales: \"O meu irmão\", \"Eu gosto da música\". No los omitas como en inglés; en Brasil el artículo ante un posesivo es opcional, así que \"meu irmão\" también es correcto. Error común: no contraer \"de\" + \"a\", como en \"gosto de a música\"; di \"gosto da música\". Consejo: los sustantivos abstractos llevan artículo como sujeto: \"A vida é boa\". Ejemplos: \"O livro está aqui.\", \"As meninas estão na escola.\", \"A vida é boa.\""
  },
  "indefinite-articles": {
   "t": "Artículos indefinidos: um, uma",
-  "x": "\"um\" (masculino) y \"uma\" (femenino) significan 'un' o 'una'. Los plurales \"uns\" y \"umas\" significan 'unos' y 'unas'. Presentan algo nuevo: \"Eu tenho um cachorro\". Tras \"em\" se contraen: \"num\", \"numa\". Ejemplos: \"Ela comprou uma bolsa.\", \"Ele mora em uma cidade pequena.\""
+  "x": "\"um\" (masculino) y \"uma\" (femenino) significan 'un' y 'una'. Los plurales \"uns\" y \"umas\" significan 'unos' y 'unas'. Presentan algo nuevo: \"Eu tenho um cachorro\". Tras \"em\" se contraen: \"num\", \"numa\". Error común: usar el género equivocado, como en \"um bolsa\"; di \"uma bolsa\". Consejo: tras \"ser\" una profesión no lleva artículo, pero con un adjetivo vuelve: \"Ele é professor\", \"Ele é um professor ótimo\". Ejemplos: \"Ela comprou uma bolsa.\", \"Ele mora em uma cidade pequena.\", \"Eu tenho uns amigos aqui.\""
  },
  "gender-agreement": {
   "t": "Concordancia de género",
-  "x": "Todo sustantivo es masculino o femenino, y los artículos y adjetivos deben concordar. La mayoría de los sustantivos en -o son masculinos y los en -a, femeninos: \"o carro novo\", \"a casa bonita\". Los adjetivos en -o cambian a -a; los en -e o -l tienen una sola forma: \"grande\", \"azul\". Ojo con las excepciones como \"o mapa\", \"a mão\". Ejemplos: \"A casa é bonita.\", \"O carro é novo.\""
+  "x": "Todo sustantivo es masculino o femenino, y los artículos y adjetivos deben concordar. La mayoría de los sustantivos en -o son masculinos y los en -a femeninos: \"o carro novo\", \"a casa bonita\". Los adjetivos en -o cambian a -a; los que terminan en -e o -l tienen una sola forma: \"grande\", \"azul\". Ojo con excepciones como \"o mapa\", \"a mão\". Error común: hacer femenino \"mapa\" por la -a, como en \"a mapa\"; di \"o mapa\". Consejo: los sustantivos en -ção y -dade son femeninos: \"a lição\", \"a cidade\". Ejemplos: \"A casa é bonita.\", \"O carro é novo.\", \"O mapa é grande.\""
  },
  "plural-s": {
   "t": "Plural: -s, -es, -ões",
-  "x": "Añade -s tras vocal: \"livro, livros\". Añade -es tras r, z o s: \"flor, flores\"; \"lugar, lugares\". Las palabras en -ão varían: \"mão, mãos\", \"pão, pães\", \"lição, lições\". Las palabras en -l cambian: \"animal, animais\". El artículo y el adjetivo también van en plural. Ejemplos: \"Eu tenho dois livros.\", \"Ela comprou três flores.\""
+  "x": "Se añade -s tras vocal: \"livro, livros\". Se añade -es tras r, z o s: \"flor, flores\"; \"lugar, lugares\". Las palabras en -ão varían: \"mão, mãos\", \"pão, pães\", \"lição, lições\". Las palabras en -l cambian: \"animal, animais\". El artículo y el adjetivo también van en plural. Error común: dejar el sustantivo en singular tras un número, como en \"dois livro\"; di \"dois livros\". Consejo: las palabras en -m cambian a -ns: \"homem, homens\". Ejemplos: \"Eu tenho dois livros.\", \"Ela comprou três flores.\", \"Os homens são altos.\""
  },
  "pres-ar": {
   "t": "Presente: verbos en -ar",
-  "x": "Quita -ar y añade -o, -a, -amos, -am: \"falar\" da \"eu falo\", \"você fala\", \"nós falamos\", \"eles falam\". Se usa para hábitos y hechos. También para el presente cercano: \"Ela trabalha num banco\". Ejemplos: \"Eu falo português.\", \"Nós estudamos à noite.\""
+  "x": "Se quita -ar y se añade -o, -a, -amos, -am: \"falar\" da \"eu falo\", \"você fala\", \"nós falamos\", \"eles falam\". Se usa para hábitos, hechos y lo que ocurre ahora. También para el presente cercano: \"Ela trabalha num banco\". Compárese con la terminación -er \"-emos\", como en \"nós comemos\". Error común: dejar el infinitivo tras el sujeto, como en \"Eu falar português\"; di \"Eu falo português\". Consejo: \"a gente\" usa la forma de \"você\": \"a gente fala\". Ejemplos: \"Eu falo português.\", \"Nós estudamos à noite.\", \"Eles falam inglês.\""
  },
  "pres-er": {
   "t": "Presente: verbos en -er",
-  "x": "Quita -er y añade -o, -e, -emos, -em: \"comer\" da \"eu como\", \"você come\", \"nós comemos\", \"eles comem\". El patrón es el mismo en \"beber\", \"aprender\", \"vender\". No confundas \"-emos\" con la terminación de los verbos en -ar, \"-amos\". Ejemplos: \"Eu como arroz todo dia.\", \"Nós aprendemos português.\""
+  "x": "Se quita -er y se añade -o, -e, -emos, -em: \"comer\" da \"eu como\", \"você come\", \"nós comemos\", \"eles comem\". El patrón es el mismo en \"beber\", \"aprender\", \"vender\". No confundas \"-emos\" con la terminación -ar \"-amos\". Error común: usar la terminación -ar, como en \"nós comamos\"; di \"nós comemos\". Consejo: solo la vocal -e- marca el grupo, así que \"você come\" y \"eles comem\" difieren de \"você fala\" y \"eles falam\". Ejemplos: \"Eu como arroz todo dia.\", \"Nós aprendemos português.\", \"Ela bebe água.\""
  },
  "pres-ir": {
   "t": "Presente: verbos en -ir",
-  "x": "Quita -ir y añade -o, -e, -imos, -em: \"abrir\" da \"eu abro\", \"você abre\", \"nós abrimos\", \"eles abrem\". Solo la forma \"nós\" difiere de los verbos en -er (\"-imos\"). Algunos verbos cambian la raíz: \"eu durmo\". Ejemplos: \"Eu abro a janela.\", \"Ela parte cedo.\""
+  "x": "Se quita -ir y se añade -o, -e, -imos, -em: \"abrir\" da \"eu abro\", \"você abre\", \"nós abrimos\", \"eles abrem\". Solo la forma \"nós\" difiere de los verbos en -er (\"-imos\"). Algunos verbos cambian la raíz: \"eu durmo\". Error común: dar a los verbos en -ir la terminación -er, como en \"nós abremos\"; di \"nós abrimos\". Consejo: \"dormir\" cambia solo en la forma \"eu\": \"eu durmo\", pero \"você dorme\", \"nós dormimos\". Ejemplos: \"Eu abro a janela.\", \"Ela parte cedo.\", \"Nós dormimos tarde.\""
  },
  "pres-ir-irregular": {
   "t": "Ir: presente",
-  "x": "\"ir\" significa 'ir' y es irregular: \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\". Usa \"a\" para la dirección: \"vou ao mercado\", \"vai à escola\". En la lengua hablada \"ir\" + \"em\" es incorrecto; di \"ir a\" o \"ir para\". Ejemplos: \"Eu vou ao mercado.\", \"Ela vai à escola de ônibus.\""
+  "x": "\"ir\" significa 'ir' y es irregular: \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\". Usa \"a\" para la dirección: \"vou ao mercado\", \"vai à escola\". Compárese con \"estar\", que da la ubicación: \"Eu estou em casa\", pero \"Eu vou para casa\". Error común: en un habla cuidada \"ir\" + \"em\" es incorrecto, como en \"Eu vou em casa\"; di \"ir a\" o \"ir para\". Consejo: \"ir\" + infinitivo expresa el futuro cercano: \"Eu vou estudar\". Ejemplos: \"Eu vou ao mercado.\", \"Ela vai à escola de ônibus.\""
  },
  "pres-fazer": {
   "t": "Fazer: presente",
-  "x": "\"fazer\" significa 'hacer': \"eu faço\" (con cedilla), \"você faz\", \"nós fazemos\", \"eles fazem\". También aparece en expresiones de clima y tiempo: \"faz frio\", \"faz dois anos\". Ejemplos: \"Eu faço café todas as manhãs.\", \"O que você faz aos domingos?\""
+  "x": "\"fazer\" significa 'hacer': \"eu faço\" (con cedilla), \"você faz\", \"nós fazemos\", \"eles fazem\". También aparece en expresiones del tiempo atmosférico y cronológico: \"faz frio\", \"faz dois anos\". Las personas sienten frío con \"estar com\": \"Eu estou com frio\". Error común: regularizar la primera persona, como en \"eu fazo\"; di \"eu faço\". Consejo: \"faz\" + tiempo + \"que\" indica cuánto hace: \"Faz dois anos que moro aqui\". Ejemplos: \"Eu faço café todas as manhãs.\", \"O que você faz aos domingos?\""
  },
  "pres-poder": {
   "t": "Poder: presente",
-  "x": "\"poder\" significa 'poder': \"eu posso\", \"você pode\", \"nós podemos\", \"eles podem\". El verbo siguiente queda en infinitivo: \"Posso entrar?\". Expresa capacidad, permiso y peticiones corteses. Ejemplos: \"Eu posso ajudar você.\", \"Nós podemos sair agora.\""
+  "x": "\"poder\" significa 'poder': \"eu posso\", \"você pode\", \"nós podemos\", \"eles podem\". El verbo siguiente queda en infinitivo: \"Posso entrar?\". Expresa capacidad, permiso y peticiones corteses. Error común: conjugar los dos verbos, como en \"Eu posso ajudo\"; di \"Eu posso ajudar\", no \"Eu posso ajudo\". Consejo: para una petición más suave usa \"poderia\": \"Você poderia repetir?\". Ejemplos: \"Eu posso ajudar você.\", \"Nós podemos sair agora.\", \"Vocês podem esperar aqui.\""
  },
  "pres-querer": {
   "t": "Querer: presente",
-  "x": "\"querer\" significa 'querer': \"eu quero\", \"você quer\", \"nós queremos\", \"eles querem\". Úsalo con un sustantivo o un infinitivo: \"Eu quero um copo de água\", \"Ela quer viajar\". Para ser cortés usa \"queria\" (véase las peticiones corteses). Ejemplos: \"Eu quero um copo de água.\", \"Nós queremos comer pizza.\""
+  "x": "\"querer\" significa 'querer': \"eu quero\", \"você quer\", \"nós queremos\", \"eles querem\". Se usa con un sustantivo o un infinitivo: \"Eu quero um copo de água\", \"Ela quer viajar\". Para ser cortés usa \"queria\" (véase peticiones corteses); suena más suave que 'quiero'. Error común: añadir \"de\" ante el infinitivo, como en \"Eu quero de viajar\"; di \"Eu quero viajar\", no \"Eu quero de viajar\". Consejo: las preguntas conservan el mismo verbo: \"Você quer café?\". Ejemplos: \"Eu quero um copo de água.\", \"Nós queremos comer pizza.\""
  },
  "negation-nao": {
   "t": "Negación: não",
-  "x": "Pon \"não\" antes del verbo: \"Eu não gosto de café\". No hay verbo auxiliar como el 'do' inglés. Las dobles negaciones son normales, como en español: \"Eu não vi ninguém\", \"Não tem nada\". Respuesta corta: \"Não, obrigado\". Ejemplos: \"Ela não trabalha hoje.\", \"Nós não temos tempo.\""
+  "x": "Pon \"não\" antes del verbo: \"Eu não gosto de café\". No existe un verbo auxiliar como el 'do' inglés. Las dobles negaciones son normales: \"Eu não vi ninguém\", \"Não tem nada\". Respuesta corta: \"Não, obrigado\". Error común: poner \"não\" después del verbo, como en \"Eu gosto não\"; di \"Eu não gosto\", no \"Eu gosto não\". Consejo: los pronombres de objeto van después de \"não\": \"Eu não te vi\". Ejemplos: \"Ela não trabalha hoje.\", \"Nós não temos tempo.\", \"Eu não sei.\""
  },
  "yes-no-questions": {
   "t": "Preguntas de sí o no",
-  "x": "Mantén el orden de la oración afirmativa y sube la entonación, o añade \"?\": \"Você fala inglês?\". No hace falta inversión ni verbo auxiliar. En la lengua hablada puedes añadir \"né?\". Responde con el verbo: \"Falo, sim\" o \"Não falo\". Ejemplos: \"Você mora em São Paulo?\", \"Vocês gostam de música?\""
+  "x": "Se mantiene el orden de la afirmación y se sube la entonación, o se añade \"?\": \"Você fala inglês?\". No hay inversión ni verbo auxiliar. En el habla se puede añadir \"né?\". Se responde con el verbo: \"Falo, sim\" o \"Não falo\". Error común: invertir el orden como en inglés 'Do you speak', diciendo \"Fala você inglês?\"; di \"Você fala inglês?\", no \"Fala você inglês?\". Consejo: un simple \"Sim\" vale, pero repetir el verbo suena más natural. Ejemplos: \"Você mora em São Paulo?\", \"Vocês gostam de música?\""
  },
  "question-words": {
   "t": "Interrogativos: o que, onde, quem",
-  "x": "\"o que\" significa 'qué', \"onde\" 'dónde', \"quem\" 'quién'. Van al principio: \"Onde você mora?\", \"O que você quer comer?\". Al final de una pregunta \"o que\" pasa a \"o quê\". \"Quem\" no cambia en plural. Ejemplos: \"Quem é aquele homem?\", \"Onde você está?\""
+  "x": "\"o que\" significa 'qué', \"onde\" 'dónde', \"quem\" 'quién'. Van al principio: \"Onde você mora?\", \"O que você quer comer?\". Al final de una pregunta \"o que\" pasa a \"o quê\". \"Quem\" no cambia en plural. Error común: omitir el circunflejo al final, como en \"Você disse o que?\"; di \"Você disse o quê?\", no \"Você disse o que?\". Consejo: \"onde\" pregunta por el lugar, mientras que \"aonde\" va con movimiento: \"Aonde você vai?\". Ejemplos: \"Quem é aquele homem?\", \"Onde você está?\""
  },
  "question-words-2": {
   "t": "Interrogativos: quando, como, por que, quanto",
-  "x": "\"quando\" 'cuándo', \"como\" 'cómo', \"por que\" 'por qué', \"quanto\" 'cuánto'. \"Quanto\" concuerda con el sustantivo: \"quantas horas\". Escribe \"por que\" en dos palabras en las preguntas: \"Por que você chora?\". Se responde con \"porque\". Ejemplos: \"Quando é a sua festa?\", \"Como você se chama?\""
+  "x": "\"quando\" 'cuándo', \"como\" 'cómo', \"por que\" 'por qué', \"quanto\" 'cuánto'. \"Quanto\" concuerda con el sustantivo: \"quantas horas\". En las preguntas \"por que\" se escribe en dos palabras: \"Por que você chora?\". Se responde con \"porque\". Error común: escribir \"porque\" en una pregunta, como en \"Porque você chora?\"; di \"Por que você chora?\", no \"Porque você chora?\". Consejo: al final de una pregunta lleva acento: \"Você saiu, por quê?\". Ejemplos: \"Quando é a sua festa?\", \"Como você se chama?\""
  },
  "prep-em": {
   "t": "Em, no, na: lugar",
-  "x": "\"em\" significa 'en'. Se contrae con los artículos: \"no\" (em + o), \"na\" (em + a), \"nos\", \"nas\". \"Eu moro em São Paulo\" no lleva artículo con una ciudad. Usa \"no\" o \"na\" con la mayoría de países y lugares: \"no Brasil\". Ejemplos: \"O gato está no jardim.\", \"Ela trabalha na escola.\""
+  "x": "\"em\" significa 'en' o 'sobre'. Se contrae con los artículos: \"no\" (em + o), \"na\" (em + a), \"nos\", \"nas\". \"Eu moro em São Paulo\" no lleva artículo porque es una ciudad. Usa \"no\" o \"na\" para la mayoría de países y lugares: \"no Brasil\". Error común: no contraer \"em\", como en \"em o jardim\"; di \"no jardim\", no \"em o jardim\". Consejo: \"em\" también marca los meses y las superficies: \"em março\", \"na mesa\". Ejemplos: \"O gato está no jardim.\", \"Ela trabalha na escola.\", \"Nós moramos no Brasil.\""
  },
  "prep-a-ao": {
   "t": "A, ao, à: dirección",
-  "x": "Con \"ir\" usa \"a\" para el destino: \"vou a São Paulo\". Ante artículos se contrae: \"ao\" (a + o), \"à\" (a + a, con crasis), \"aos\", \"às\". En Brasil también es común \"ir para\": \"vou para casa\". Ejemplos: \"Eu vou ao banco.\", \"Ela vai à praia no sábado.\""
+  "x": "Con \"ir\" se usa \"a\" para el destino: \"vou a São Paulo\". Ante artículos se contrae: \"ao\" (a + o), \"à\" (a + a, con crasis), \"aos\", \"às\". En Brasil \"ir para\" también es común: \"vou para casa\". Error común: olvidar la crasis ante un sustantivo femenino con artículo, como en \"Ela vai a praia\"; di \"Ela vai à praia\", no \"Ela vai a praia\". Consejo: los sustantivos masculinos llevan \"ao\", nunca \"à\": \"ao banco\". Ejemplos: \"Eu vou ao banco.\", \"Ela vai à praia no sábado.\""
  },
  "prep-de-do": {
   "t": "De, do, da: posesión y origen",
-  "x": "\"de\" indica posesión y origen y se contrae con los artículos: \"do\", \"da\", \"dos\", \"das\". No existe el 's inglés: \"o livro do João\", \"a casa da minha avó\". Ante un nombre sin artículo, \"de\" queda solo: \"o carro de Maria\". Ejemplos: \"Este é o livro do João.\", \"O carro de Maria é azul.\""
+  "x": "\"de\" indica posesión y origen y se contrae con los artículos: \"do\", \"da\", \"dos\", \"das\". No existe el 's: \"o livro do João\", \"a casa da minha avó\". Ante un nombre sin artículo, \"de\" queda solo: \"o carro de Maria\". Error común: copiar el orden del inglés, como en \"João livro\"; di \"o livro do João\", no \"João livro\". Consejo: el origen usa \"ser de\": \"Nós somos de Hanói\". Ejemplos: \"Este é o livro do João.\", \"O carro de Maria é azul.\", \"A casa da minha avó é grande.\""
  },
  "possessives": {
   "t": "Posesivos: meu, minha, seu",
-  "x": "\"meu\", \"minha\", \"meus\", \"minhas\" concuerdan con lo poseído, no con el poseedor. Los brasileños suelen usar artículo: \"o meu livro\". \"Seu\" puede significar 'tu', 'su de él' o 'su de ella', así que para aclarar se usa \"dele\" o \"dela\". Ejemplos: \"Meu irmão é alto.\", \"Nossos amigos moram aqui.\""
+  "x": "\"meu\", \"minha\", \"meus\", \"minhas\" concuerdan con la cosa poseída, no con el poseedor. Los brasileños suelen usar artículo: \"o meu livro\". \"Seu\" puede significar 'tu', 'su (de él)' o 'su (de ella)', por eso se usa \"dele\" o \"dela\" para aclarar. Error común: concordar con el poseedor, como en \"meu irmã\"; di \"minha irmã\", no \"meu irmã\". Consejo: \"nosso\", \"nossa\", \"nossos\", \"nossas\" siguen la misma regla: \"nossa casa\". Ejemplos: \"Meu irmão é alto.\", \"Nossos amigos moram aqui.\", \"O carro dela é novo.\""
  },
  "demonstratives": {
   "t": "Demostrativos: este, esse, aquele",
-  "x": "\"este\" está cerca del hablante, \"esse\" cerca del oyente y \"aquele\" lejos de ambos. Concuerdan en género y número: \"esta\", \"essa\", \"aquela\". En la lengua hablada, los brasileños suelen usar \"esse\" para las dos cercanías. Ejemplos: \"Este livro é meu.\", \"Aquele homem é meu pai.\""
+  "x": "\"este\" está cerca del hablante, \"esse\" cerca del oyente, \"aquele\" lejos de ambos. Concuerdan en género y número: \"esta\", \"essa\", \"aquela\". Los brasileños suelen usar \"esse\" para los dos casos cercanos al hablar. Error común: ignorar el género, como en \"este casa\"; di \"esta casa\", no \"este casa\". Consejo: se contraen con \"de\" y \"em\": \"deste\", \"nessa\", \"naquele\". Ejemplos: \"Este livro é meu.\", \"Aquele homem é meu pai.\", \"Essa casa é bonita.\""
  },
  "numbers-1-20": {
   "t": "Números del 1 al 20",
-  "x": "\"um/uma, dois/duas, três, quatro, cinco, seis, sete, oito, nove, dez, onze, doze, treze, catorze, quinze, dezesseis, dezessete, dezoito, dezenove\". Solo el 1 y el 2 cambian según el género: \"uma casa\", \"duas casas\". Las centenas también concuerdan. Ejemplos: \"Eu tenho três gatos.\", \"Ela tem quinze anos.\""
+  "x": "\"um/uma, dois/duas, três, quatro, cinco, seis, sete, oito, nove, dez, onze, doze, treze, catorze, quinze, dezesseis, dezessete, dezoito, dezenove\". Solo 1 y 2 cambian según el género: \"uma casa\", \"duas casas\". Las centenas también concuerdan. Error común: usar la forma masculina con un sustantivo femenino, como en \"dois casas\"; di \"duas casas\", no \"dois casas\". Consejo: tras \"dezenove\" viene \"vinte\". Ejemplos: \"Eu tenho três gatos.\", \"Ela tem quinze anos.\", \"Nós temos duas filhas.\""
  },
  "telling-time": {
   "t": "Decir la hora",
-  "x": "Pregunta \"Que horas são?\". Responde con \"ser\": \"É uma hora\" (singular) pero \"São duas horas\" (plural). Añade \"e meia\" para la media y \"e quinze\" para y cuarto. Para una hora concreta usa \"às\": \"às sete horas\", pero \"à uma\". Ejemplos: \"São duas horas.\", \"Eu acordo às sete horas.\""
+  "x": "Se pregunta \"Que horas são?\". Se responde con \"ser\": \"É uma hora\" (singular) pero \"São duas horas\" (plural). Se añade \"e meia\" para y media y \"e quinze\" para y cuarto. Para decir a qué hora se usa \"às\": \"às sete horas\", pero \"à uma\". Error común: usar \"é\" singular con horas en plural, como en \"É duas horas\"; di \"São duas horas\", no \"É duas horas\". Consejo: mediodía y medianoche son singulares: \"É meio-dia\". Ejemplos: \"São duas horas.\", \"Eu acordo às sete horas.\""
  },
  "days-months": {
   "t": "Días de la semana y meses",
-  "x": "Los días y los meses van en minúscula en portugués: \"segunda-feira\", \"março\". Usa \"em\" con los meses: \"em março\". \"Hoje é segunda-feira\" usa \"ser\". Los días llevan artículo para los hábitos: \"no sábado\", \"aos sábados\". Ejemplos: \"Hoje é segunda-feira.\", \"Meu aniversário é em março.\""
+  "x": "Los días y los meses van en minúscula en portugués: \"segunda-feira\", \"março\". Se usa \"em\" con los meses: \"em março\". \"Hoje é segunda-feira\" usa \"ser\". Los días llevan artículo: \"no sábado\" es un día concreto, \"aos sábados\" es un hábito. Error común: escribir con mayúscula como en inglés, como en \"em Março\"; escribe \"em março\", no \"em Março\". Consejo: \"sábado\" y \"domingo\" no llevan \"-feira\". Ejemplos: \"Hoje é segunda-feira.\", \"Meu aniversário é em março.\""
  },
  "prices": {
   "t": "Precios: quanto custa?",
-  "x": "Pregunta \"Quanto custa?\" por un artículo y \"Quanto custam?\" por varios; \"Quanto é?\" pide el total. La moneda es el \"real\", plural \"reais\": \"cem reais\". Di \"custa\" con un sustantivo singular y \"custam\" con uno plural. Ejemplos: \"Quanto custa este café?\", \"Estes sapatos custam cem reais.\""
+  "x": "Se pregunta \"Quanto custa?\" por un artículo y \"Quanto custam?\" por varios; \"Quanto é?\" pide el total. La moneda es el \"real\", plural \"reais\": \"cem reais\". El verbo concuerda con lo comprado: \"custa\" con un sustantivo singular y \"custam\" con uno plural. Error común: usar \"custa\" con un plural, como en \"Quanto custa estes sapatos?\"; di \"Quanto custam estes sapatos?\", no \"Quanto custa estes sapatos?\". Consejo: el precio se escribe \"R$ 10\" y se dice \"dez reais\". Ejemplos: \"Quanto custa este café?\", \"Estes sapatos custam cem reais.\""
  },
  "adverbs-muito": {
   "t": "Muito, pouco, bastante",
-  "x": "Ante un verbo o un adjetivo, \"muito\" es un adverbio invariable: \"Eu gosto muito\", \"muito bom\". Ante un sustantivo es adjetivo y concuerda: \"muita gente\", \"muitos livros\". \"Pouco\" y \"bastante\" funcionan igual. Ejemplos: \"Ela fala pouco em aula.\", \"Tem muita gente aqui.\""
+  "x": "\"Muito\" significa 'mucho' o 'muy'. Ante un verbo o adjetivo, \"muito\" es un adverbio invariable: \"Eu gosto muito\", \"muito bom\". Ante un sustantivo es adjetivo y concuerda en género y número: \"muita gente\", \"muitos livros\". \"Pouco\" ('poco') y \"bastante\" ('bastante, suficiente') funcionan igual. Error común: hacer concordar el adverbio con un adjetivo, como en \"muita simpática\"; di \"muito simpática\". Consejo: \"muito\" también modifica a otro adverbio: \"muito bem\". Ejemplos: \"Ela fala pouco em aula.\", \"Tem muita gente aqui.\", \"Ele trabalha bastante.\""
  },
  "gostar-de": {
   "t": "Gostar de: gustos",
-  "x": "\"gostar\" siempre lleva \"de\": \"Eu gosto de pizza\". Se contrae con los artículos: \"do filme\", \"da cidade\". Nunca digas \"gosto pizza\". Añade \"muito\" tras el verbo: \"gosto muito de\". Ojo: no es como el 'gustar' español, donde la cosa es el sujeto; aquí el sujeto es quien gusta. Ejemplos: \"Ela gosta do filme.\", \"Nós gostamos da cidade.\""
+  "x": "\"gostar\" significa 'gustar' o 'agradar' y siempre lleva \"de\" ante lo que te gusta: \"Eu gosto de pizza\". La preposición \"de\" se contrae con los artículos: \"do filme\", \"da cidade\". Añade \"muito\" tras el verbo para 'mucho': \"gosto muito de\". Error común: omitir la preposición, como en \"gosto pizza\"; di \"gosto de pizza\", no \"gosto pizza\". Consejo: ante un verbo se usa el infinitivo (\"gosto de dançar\"), y ante un pronombre se usa \"dele\" o \"dela\" (\"gosto dele\"). Ejemplos: \"Ela gosta do filme.\", \"Nós gostamos da cidade.\", \"Eu gosto muito de música.\""
  },
  "subject-pronouns": {
   "t": "Pronombres sujeto",
-  "x": "\"eu\", \"você\", \"nós\", \"vocês\", \"ele/ela\", \"eles/elas\". En Brasil \"você\" es el 'tú/usted' normal y lleva la forma verbal de \"ele\": \"você fala\". \"Tu\" es regional. Los pronombres pueden omitirse porque la terminación indica el sujeto. Ejemplos: \"Eu sou brasileiro.\", \"Vocês moram aqui?\""
+  "x": "Los pronombres de sujeto son \"eu\" ('yo'), \"você\" ('usted/tú'), \"nós\" ('nosotros'), \"vocês\" ('ustedes'), \"ele/ela\" ('él/ella') y \"eles/elas\" ('ellos/ellas'). En Brasil \"você\" es el 'tú' normal y lleva la forma verbal de \"ele\": \"você fala\". \"Tu\" es regional. Se pueden omitir porque la terminación muestra el sujeto. Error común: usar la terminación de \"eu\" con \"você\", como en \"você falo\"; di \"você fala\", no \"você falo\". Consejo: al hablar \"a gente\" suele sustituir a \"nós\" y lleva la forma de \"ele\": \"a gente fala\". Ejemplos: \"Eu sou brasileiro.\", \"Vocês moram aqui?\", \"Ela mora em Hanói.\""
  },
  "reflexive-routine": {
   "t": "Verbos reflexivos: me levanto",
-  "x": "Los verbos reflexivos usan \"me, te, se, nos, se\": \"Eu me levanto\", \"Ela se chama Ana\". En Brasil el pronombre suele ir antes del verbo. Muchas acciones de la rutina diaria son reflexivas: \"se deitar\", \"se vestir\". Ejemplos: \"Eu me levanto às sete.\", \"Nós nos encontramos às oito.\""
+  "x": "Los verbos reflexivos usan \"me, te, se, nos, se\": \"Eu me levanto\", \"Ela se chama Ana\". En Brasil el pronombre suele ir antes del verbo. Muchas acciones de la rutina diaria son reflexivas: \"se deitar\" ('acostarse'), \"se vestir\" ('vestirse'). El pronombre debe coincidir con el sujeto. Error común: usar \"se\" para todas las personas, como en \"Eu se levanto\"; di \"Eu me levanto\", no \"Eu se levanto\". Consejo: usa \"se chamar\" para los nombres: \"Como você se chama?\" Ejemplos: \"Eu me levanto às sete.\", \"Nós nos encontramos às oito.\", \"Ela se veste rápido.\""
  },
  "imperative-affirmative": {
   "t": "Imperativo afirmativo",
-  "x": "En Brasil el imperativo de \"você\" usa la forma del subjuntivo: \"falar\" da \"fale\", \"abrir\" da \"abra\". Para \"vocês\" añade -m: \"falem\". Añade \"por favor\" para ser cortés. Los pronombres van después del verbo: \"Diga-me\". Ejemplos: \"Abra a porta, por favor.\", \"Fale mais devagar.\""
+  "x": "En Brasil el imperativo de \"você\" usa la forma del subjuntivo: \"falar\" da \"fale\", \"abrir\" da \"abra\". Para \"vocês\" se añade -m: \"falem\". Añade \"por favor\" para ser cortés. En la escritura cuidada los pronombres van tras el verbo: \"Diga-me\"; al hablar es común \"Me diga\". Error común: usar el infinitivo como orden, como en \"Abrir a porta\"; di \"Abra a porta\", no \"Abrir a porta\". Consejo: la orden negativa usa la misma forma tras \"não\": \"Não fale\". Ejemplos: \"Abra a porta, por favor.\", \"Fale mais devagar.\", \"Escrevam seus nomes aqui.\""
  },
  "polite-request": {
   "t": "Queria / gostaria: peticiones corteses",
-  "x": "Usa el imperfecto \"queria\" o el condicional \"gostaria de\" para pedir con cortesía: \"Eu queria um café\". \"Pode me dar um copo?\" también es cortés. Evita el seco \"Eu quero\" con desconocidos. Ejemplos: \"Eu queria um café, por favor.\", \"Eu gostaria de uma água.\""
+  "x": "Usa el imperfecto \"queria\" o el condicional \"gostaria de\" para pedir con cortesía: \"Eu queria um café\". \"Pode me dar um copo?\" también es cortés. Evita el brusco \"Eu quero\" con desconocidos, porque suena a orden. Error común: usar \"Eu quero\" con un camarero o un dependiente; di \"Eu queria\", no \"Eu quero\". Consejo: añade \"por favor\" y usa \"poderia\" para los favores: \"Você poderia abrir a janela?\" Aunque \"queria\" es una forma de pasado, aquí significa 'quisiera' ahora. Ejemplos: \"Eu queria um café, por favor.\", \"Eu gostaria de uma água.\", \"Você poderia me ajudar?\""
  },
  "near-future-ir": {
   "t": "Ir + infinitivo: futuro próximo",
-  "x": "Di lo que va a pasar con \"ir\" en presente + infinitivo: \"Eu vou estudar\", \"Ela vai viajar\". Es el futuro habitual en la lengua hablada. No añadas \"para\" entre los dos verbos (a diferencia del español 'voy a'). Ejemplos: \"Amanhã eu vou estudar.\", \"Nós vamos jantar fora.\""
+  "x": "Se dice lo que va a pasar con \"ir\" en presente + infinitivo: \"Eu vou estudar\", \"Ela vai viajar\". Las formas son \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\". Es el futuro habitual en el habla. No añadas \"para\" entre los dos verbos. Error común: insertar una preposición, como en \"Eu vou para estudar\"; di \"Eu vou estudar\". Consejo: en la negativa, pon \"não\" antes de \"ir\": \"Não vou viajar\". Palabras de tiempo como \"amanhã\" o \"semana que vem\" aclaran el plan. Ejemplos: \"Amanhã eu vou estudar.\", \"Nós vamos jantar fora.\", \"Eles vão chegar tarde.\""
  },
  "pret-ar": {
   "t": "Pretérito perfeito: verbos en -ar",
-  "x": "El pasado simple para acciones terminadas. Terminaciones de los verbos en -ar: -ei, -ou, -amos, -aram: \"falei\", \"falou\", \"falamos\", \"falaram\". La forma \"nós\" se parece al presente, pero se usa con marcadores de pasado como \"ontem\". Ejemplos: \"Ontem eu falei com ela.\", \"Ela trabalhou muito ontem.\""
+  "x": "El pasado simple para acciones terminadas. Terminaciones de -ar: -ei, -ou, -amos, -aram: \"falei\", \"falou\", \"falamos\", \"falaram\". La forma \"nós\" se parece al presente pero se usa con marcadores de pasado como \"ontem\". Error común: usar la terminación singular con un sujeto plural, como en \"Eles falou\"; di \"Eles falaram\", no \"Eles falou\". Consejo: \"ele\", \"ela\" y \"você\" llevan todos \"-ou\", y la primera persona \"-ei\" se escribe sin acento. Ejemplos: \"Ontem eu falei com ela.\", \"Ela trabalhou muito ontem.\", \"Eles chegaram cedo.\""
  },
  "gerund-progressive": {
   "t": "Estar + gerundio",
-  "x": "El portugués de Brasil forma el progresivo con \"estar\" + gerundio (-ndo): \"Eu estou falando\". No uses el europeo \"estar a falar\". Terminaciones del gerundio: \"-ando\", \"-endo\", \"-indo\". Ejemplos: \"Ela está comendo agora.\", \"Nós estamos estudando português.\""
+  "x": "El portugués de Brasil forma el progresivo con \"estar\" + gerundio (-ndo): \"Eu estou falando\". No se usa el europeo \"estar a falar\". Terminaciones del gerundio: \"-ando\", \"-endo\", \"-indo\". Se usa para acciones que ocurren ahora, a menudo con \"agora\". Error común: usar el infinitivo tras \"estar\", como en \"Eu estou falar\"; di \"Eu estou falando\", no \"Eu estou falar\". Consejo: los verbos -ar llevan \"-ando\", los -er \"-endo\" y los -ir \"-indo\": \"falando\", \"comendo\", \"partindo\". Ejemplos: \"Ela está comendo agora.\", \"Nós estamos estudando português.\", \"Eles estão dormindo.\""
  },
  "tem-existence": {
   "t": "Tem / há: existencia",
-  "x": "En Brasil \"tem\" es la forma cotidiana de decir 'hay': \"Tem um banco perto daqui\". Nunca cambia en plural. \"Há\" es más formal. Negación: \"Não tem ninguém\". Ejemplos: \"Aqui tem muitas lojas.\", \"Não tem ninguém em casa.\""
+  "x": "En Brasil \"tem\" es la forma cotidiana de decir 'hay': \"Tem um banco perto daqui\". Nunca cambia en plural. \"Há\" es más formal. Negativa: \"Não tem ninguém\". Error común: poner el verbo en plural, como en \"Têm muitas lojas\"; di \"Tem muitas lojas\", no \"Têm muitas lojas\". Consejo: para el pasado usa \"tinha\" ('había'): \"Tinha muita gente\". Ejemplos: \"Aqui tem muitas lojas.\", \"Não tem ninguém em casa.\", \"Tem leite na geladeira.\""
  },
  "conj-e-mas-ou": {
   "t": "E, mas, ou",
-  "x": "\"e\" significa 'y', \"mas\" 'pero' y \"ou\" 'o'. No confundas \"mas\" con \"mais\" ('más'). \"ou\" no lleva tilde. Usa coma antes de \"mas\": \"Quero ir, mas não posso\". Ejemplos: \"Eu gosto de chá e de café.\", \"Você quer café ou chá?\""
+  "x": "\"e\" significa 'y', \"mas\" 'pero', \"ou\" 'o'. No confundas \"mas\" con \"mais\" (más). \"ou\" no lleva acento. Pon una coma antes de \"mas\": \"Quero ir, mas não posso\". Error común: escribir \"mais\" por 'pero', como en \"Quero ir, mais não posso\"; di \"mas\", no \"mais\". Consejo: \"ou ... ou\" da una elección estricta, 'o ... o': \"ou café ou chá\". \"e\" tampoco lleva acento, porque \"é\" con acento es el verbo 'es'. Ejemplos: \"Eu gosto de chá e de café.\", \"Você quer café ou chá?\", \"É caro, mas é bom.\""
  },
  "comparative-mais-que": {
   "t": "Mais ... do que: comparación",
-  "x": "Compara con \"mais\" o \"menos\" + adjetivo + \"do que\" (o solo \"que\"): \"mais alto do que meu irmão\". El 'más ... que' español se dice \"mais ... do que\". Ante un número usa \"de\": \"mais de dez\". Ejemplos: \"Este livro é mais caro do que aquele.\", \"Eu sou mais alto do que meu irmão.\""
+  "x": "Se compara con \"mais\" o \"menos\" + adjetivo + \"do que\" (o solo \"que\"): \"mais alto do que meu irmão\". El inglés '-er than' pasa a \"mais ... do que\". Ante un número se usa \"de\": \"mais de dez\". Error común: usar \"de\" ante un sustantivo o pronombre, como en \"mais alto de meu irmão\"; di \"do que\", no \"de\". Consejo: 'mejor' y 'peor' son irregulares, así que di \"melhor\" y \"pior\", no \"mais bom\" ni \"mais mau\". Usa \"menos\" para 'menos': \"menos caro\". Ejemplos: \"Este livro é mais caro do que aquele.\", \"Eu sou mais alto do que meu irmão.\", \"Esta casa é menos cara.\""
  },
  "pret-er-ir": {
   "t": "Pretérito perfeito: verbos en -er e -ir",
-  "x": "Terminaciones de los verbos en -er e -ir: -i, -eu/-iu, -emos/-imos, -eram/-iram: \"comi\", \"comeu\", \"comemos\", \"comeram\"; \"parti\", \"partiu\", \"partimos\". Solo difieren \"-eu\" e \"-iu\". Ejemplos: \"Ontem eu comi arroz e feijão.\", \"Ela partiu cedo.\""
+  "x": "Terminaciones de los verbos -er e -ir: -i, -eu/-iu, -emos/-imos, -eram/-iram: \"comi\", \"comeu\", \"comemos\", \"comeram\"; \"parti\", \"partiu\", \"partimos\". Solo difieren \"-eu\" e \"-iu\". Error común: usar la terminación -ar con un verbo -er, como en \"Ela comou\"; di \"Ela comeu\". Consejo: \"comemos\" y \"partimos\" se parecen al presente en \"nós\", así que un marcador de pasado como \"ontem\" aclara el tiempo. La tercera persona del plural es \"comeram\" y \"partiram\". Ejemplos: \"Ontem eu comi arroz e feijão.\", \"Ela partiu cedo.\", \"Nós saímos às oito.\""
  },
  "pret-ir-ser": {
   "t": "Pretérito perfeito: ir y ser",
-  "x": "\"ir\" y \"ser\" comparten una misma forma de pasado: \"fui\", \"foi\", \"fomos\", \"foram\". El contexto decide: \"Eu fui ao cinema\" (fui) frente a \"Ele foi simpático\" (fue). \"foi\" no lleva tilde. Ejemplos: \"Ontem eu fui ao cinema.\", \"Nós fomos à praia no domingo.\""
+  "x": "\"ir\" y \"ser\" comparten una sola forma de pasado: \"fui\", \"foi\", \"fomos\", \"foram\". El contexto decide: \"Eu fui ao cinema\" (fui) frente a \"Ele foi simpático\" (fue). \"foi\" no lleva acento. Error común: añadir un acento, como en \"fói\"; escribe \"foi\", no \"fói\". Consejo: \"você\", \"ele\" y \"ela\" llevan todos \"foi\", y un trayecto usa \"a\": \"fomos à praia\" une \"a\" + \"a\" con crasis, mientras que ante un sustantivo masculino se usa \"ao\": \"fui ao mercado\". Ejemplos: \"Ontem eu fui ao cinema.\", \"Nós fomos à praia no domingo.\", \"Eles foram ao mercado.\""
  },
  "pret-fazer-ter": {
   "t": "Pretérito perfeito: fazer, ter, estar",
-  "x": "Raíces irregulares: \"fazer\" da \"fiz, fez, fizemos, fizeram\"; \"ter\" da \"tive, teve, tivemos, tiveram\"; \"estar\" da \"estive, esteve, estivemos\". Siguen el patrón en \"-e\" sin tilde en la primera persona. Ejemplos: \"Ontem eu fiz o jantar.\", \"Ela teve muito trabalho.\""
+  "x": "Raíces irregulares: \"fazer\" da \"fiz, fez, fizemos, fizeram\"; \"ter\" da \"tive, teve, tivemos, tiveram\"; \"estar\" da \"estive, esteve, estivemos\". Siguen el patrón en \"-e\" sin acentos en la primera persona. Error común: tratarlos como regulares, como en \"Eu fazi\" o \"Eu tivi\"; di \"Eu fiz\" y \"Eu tive\". Consejo: la raíz cambia en todas las formas, así que aprende cada verbo como un bloque: \"fiz\", \"tive\", \"estive\". La forma de \"você\" termina en \"-e\" o \"-z\": \"fez\", \"teve\", \"esteve\". Ejemplos: \"Ontem eu fiz o jantar.\", \"Ela teve muito trabalho.\", \"Nós estivemos em casa.\""
  },
  "imperfect": {
   "t": "Pretérito imperfeito: hábitos del pasado",
-  "x": "El imperfecto describe hábitos, situaciones pasadas en curso y descripciones. Terminaciones: -ar: -ava, -ava, -ávamos, -avam; -er/-ir: -ia, -ia, -íamos, -iam. Equivale a 'solía' o 'estaba + gerundio'. Ejemplos: \"Meu avô contava histórias todas as noites.\", \"Nós morávamos perto da praia.\""
+  "x": "El imperfecto describe hábitos, situaciones en curso y descripciones en el pasado. Terminaciones: los verbos -ar llevan -ava, -ava, -ávamos, -avam; los -er/-ir llevan -ia, -ia, -íamos, -iam. Equivale a 'solía' o 'estaba ...ndo' y no dice que la acción terminó. Error común: usar el perfecto para un hábito, como en \"Eu brinquei na rua todo dia\"; di \"Eu brincava na rua todo dia\". Consejo: \"sempre\", \"todos os dias\" y \"naquela época\" suelen señalarlo. Ejemplos: \"Meu avô contava histórias todas as noites.\", \"Nós morávamos perto da praia.\""
  },
  "imperfect-irregular": {
   "t": "Imperfecto: ser, ter, ir, vir, pôr",
-  "x": "Solo cuatro verbos son irregulares en el imperfecto: \"ser\" (era, éramos), \"ter\" (tinha), \"vir\" (vinha) y \"pôr\" (punha). \"ir\" es regular: \"ia, íamos\". Ojo con la tilde en \"íamos\" y \"éramos\". Ejemplos: \"Eu era muito tímido.\", \"Ela tinha um cachorro grande.\""
+  "x": "Solo cuatro verbos son irregulares en el imperfecto: \"ser\" (era, éramos), \"ter\" (tinha), \"vir\" (vinha) y \"pôr\" (punha). \"ir\" es regular: \"ia, íamos\". Fíjate en el acento de \"íamos\" y \"éramos\": cae en la vocal anterior a \"-mos\". Error común: construir la forma a partir del presente, como en \"Eu seia\" o \"Ele tenia\"; di \"Eu era\" y \"Ele tinha\". Consejo: las demás personas de \"ser\" son \"era\", \"eram\" y \"éramos\", nunca \"-ia\". Ejemplos: \"Eu era muito tímido.\", \"Ela tinha um cachorro grande.\", \"Nós íamos à escola a pé.\""
  },
  "preterite-vs-imperfect": {
   "t": "Perfecto frente a imperfecto en una misma frase",
-  "x": "Usa el imperfecto para el fondo o una acción en curso, y el perfecto para un hecho terminado que la interrumpe: \"Eu estava em casa quando você ligou\". El perfecto también enumera pasos completados. Los hispanohablantes suelen mezclarlos. Ejemplos: \"Enquanto ela cozinhava, ele leu o jornal.\", \"Choveu muito, mas nós saímos.\""
+  "x": "Usa el imperfecto para el fondo o una acción en curso, y el perfecto para un hecho terminado que la interrumpe: \"Eu estava em casa quando você ligou\". El perfecto también enumera pasos completados en un relato. Los hispanohablantes a menudo los mezclan. Error común: usar el perfecto para el fondo, como en \"Eu estive em casa quando você ligou\"; di \"Eu estava em casa quando você ligou\". Consejo: \"enquanto\" suele ir con el imperfecto, y \"de repente\" con el perfecto. Ejemplos: \"Enquanto ela cozinhava, ele leu o jornal.\", \"Choveu muito, mas nós saímos.\", \"Eu dormia quando o telefone tocou.\""
  },
  "ter-que-precisar": {
   "t": "Ter que / precisar de",
-  "x": "\"ter que\" + infinitivo expresa obligación: \"Eu tenho que estudar\". \"Precisar de\" + infinitivo o sustantivo significa 'necesitar'. En Brasil \"ter de\" es más formal. No omitas \"que\" (en español 'tener que' también lo lleva). Ejemplos: \"Nós temos que sair agora.\", \"Você precisa descansar.\""
+  "x": "\"ter que\" + infinitivo expresa obligación: \"Eu tenho que estudar\". \"Precisar de\" + infinitivo o sustantivo significa 'necesitar'. En Brasil \"ter de\" es más formal. No omitas \"que\". Error común: suprimir la palabra de enlace, como en \"Eu tenho estudar\"; di \"Eu tenho que estudar\". Consejo: con un sustantivo, \"precisar\" siempre lleva \"de\": \"Eu preciso de ajuda\", y con infinitivo también es común: \"Você precisa descansar\". Ejemplos: \"Nós temos que sair agora.\", \"Você precisa descansar.\", \"Ele precisa de um dicionário.\""
  },
  "dever-poder": {
   "t": "Dever y poder",
-  "x": "\"dever\" + infinitivo da un consejo o una probabilidad fuerte: \"Você deve beber mais água\", \"Eles devem chegar às oito\". \"Poder\" da permiso o capacidad: \"Posso entrar?\". No confundas \"dever\" con 'deber (dinero)', que también existe con un sustantivo. Ejemplos: \"Você deve beber mais água.\", \"Posso entrar?\""
+  "x": "\"dever\" + infinitivo da un consejo o una fuerte probabilidad: \"Você deve beber mais água\", \"Eles devem chegar às oito\". \"Poder\" da permiso o capacidad: \"Posso entrar?\". No confundas \"dever\" con 'deber dinero', que también existe con un sustantivo. Error común: añadir \"de\" o \"que\" tras \"dever\", como en \"Você deve de beber\"; di \"Você deve beber\". Consejo: para una petición cortés usa \"poder\" en la pregunta: \"Você pode me ajudar?\". Ejemplos: \"Você deve beber mais água.\", \"Posso entrar?\", \"Eu devo dinheiro ao meu irmão.\""
  },
  "comparatives-irregular": {
   "t": "Melhor, pior, maior, menor",
-  "x": "Cuatro adjetivos son irregulares: \"bom\" pasa a \"melhor\", \"mau\" a \"pior\", \"grande\" a \"maior\", \"pequeno\" a \"menor\". No digas \"mais bom\" ni \"mais grande\". Usa \"do que\" para el segundo término. Ejemplos: \"Este restaurante é melhor do que aquele.\", \"Meu irmão é menor do que eu.\""
+  "x": "Cuatro adjetivos son irregulares: \"bom\" pasa a \"melhor\", \"mau\" a \"pior\", \"grande\" a \"maior\", \"pequeno\" a \"menor\". No digas \"mais bom\" ni \"mais grande\". Usa \"do que\" para el segundo término. Error común: \"mais bom que\"; di \"melhor do que\". Consejo: \"melhor\" y \"pior\" también comparan adverbios, como en \"Ela canta melhor do que eu\", y el plural solo añade \"-es\": \"melhores\", \"piores\", \"maiores\", \"menores\". Ejemplos: \"Este restaurante é melhor do que aquele.\", \"Meu irmão é menor do que eu.\", \"Hoje o trânsito está pior.\""
  },
  "superlative": {
   "t": "El más / el menos",
-  "x": "Usa artículo + \"mais/menos\" + adjetivo: \"a mais inteligente\". \"De\" introduce el grupo: \"da turma\". Con las formas irregulares se mantiene \"o melhor\", \"o pior\". No repitas \"mais\" tras el artículo. Ejemplos: \"Ela é a mais inteligente da turma.\", \"Este é o melhor filme do ano.\""
+  "x": "Usa artículo + \"mais/menos\" + adjetivo: \"a mais inteligente\". \"De\" introduce el grupo: \"da turma\". Con las formas irregulares se mantiene \"o melhor\", \"o pior\". No repitas \"mais\" tras el artículo. Error común: usar \"em\" para el grupo, como en \"a mais inteligente na turma\"; di \"a mais inteligente da turma\". Consejo: el artículo concuerda con el sustantivo en género y número, y el adjetivo también: \"as mais caras\". Ejemplos: \"Ela é a mais inteligente da turma.\", \"Este é o melhor filme do ano.\", \"Eles são os menos cansados.\""
  },
  "direct-object-pronouns": {
   "t": "Pronombres de objeto: me, te, nos",
-  "x": "\"me\", \"te\" y \"nos\" sustituyen al objeto directo 'me', 'te' y 'nos' y en Brasil suelen ir antes del verbo: \"Eu te amo\". Con \"você\" muchos brasileños usan \"te\" o dicen \"o/a\" en registro más formal. Ejemplos: \"Ela me viu no mercado.\", \"Você nos ajudou muito.\""
+  "x": "\"me\", \"te\" y \"nos\" sustituyen al objeto directo 'me', 'te' y 'nos' y en Brasil suelen ir antes del verbo: \"Eu te amo\". Con \"você\" muchos brasileños usan \"te\", o dicen \"o/a\" de modo más formal. Error común: poner el clítico tras un verbo simple, como en \"Eu amo te\"; di \"Eu te amo\". Consejo: en una oración negativa el pronombre sigue antes del verbo: \"Ela não me viu\". Ejemplos: \"Ela me viu no mercado.\", \"Você nos ajudou muito.\", \"Eu te ligo amanhã.\""
  },
  "indirect-object": {
   "t": "Objeto indirecto: me, te, lhe, para ele",
-  "x": "\"me\" y \"te\" también funcionan como objeto indirecto: \"Ela me deu um livro\". Para 'a él/ella' los brasileños prefieren \"para ele/ela\" a \"lhe\". El pronombre va antes del verbo, o entre \"ir\" y el infinitivo. Ejemplos: \"Eu vou escrever para ele.\", \"Você pode me emprestar a caneta?\""
+  "x": "\"me\" y \"te\" también sirven de objeto indirecto: \"Ela me deu um livro\". Para 'a él/ella' los brasileños prefieren \"para ele/ela\" a \"lhe\". El pronombre va antes del verbo, o entre \"ir\" y el infinitivo. Error común: ponerlo tras el verbo, como en \"Ela deu me um livro\"; di \"Ela me deu um livro\". Consejo: al hablar, \"lhe\" suena formal, así que \"Eu dei o livro para ela\" es la opción natural. Ejemplos: \"Eu vou escrever para ele.\", \"Você pode me emprestar a caneta?\", \"Ele me mandou uma mensagem.\""
  },
  "possessive-dele": {
   "t": "Dele, dela, deles: posesión",
-  "x": "Para evitar la ambigüedad de \"seu\", usa \"de\" + pronombre: \"dele\", \"dela\", \"deles\", \"delas\". Va después del sustantivo y concuerda con el poseedor, no con lo poseído: \"a casa dela\". Ejemplos: \"O carro dele é azul.\", \"A casa deles fica longe.\""
+  "x": "Para evitar la ambigüedad de \"seu\", usa \"de\" + pronombre: \"dele\", \"dela\", \"deles\", \"delas\". Va después del sustantivo y concuerda con el poseedor, no con lo poseído: \"a casa dela\". Error común: usar \"seu\" cuando el poseedor es una tercera persona poco clara, como en \"seu carro\"; di \"o carro dele\". Consejo: \"dele\" es \"de\" + \"ele\", así que con \"ela\" resulta \"dela\", y el sustantivo conserva su propio artículo. Ejemplos: \"O carro dele é azul.\", \"A casa deles fica longe.\", \"Os livros dela estão na mesa.\""
  },
  "por-vs-para": {
   "t": "Por frente a para",
-  "x": "\"para\" indica destinatario, finalidad o destino: \"Este presente é para você\". \"Por\" indica causa, intercambio y movimiento a través de un lugar: \"Obrigado por tudo\", \"passamos por Portugal\". Como en español, ambos existen, pero sus usos no coinciden del todo. Ejemplos: \"Este presente é para você.\", \"Nós viajamos por Portugal.\""
+  "x": "\"para\" indica destinatario, finalidad o destino: \"Este presente é para você\". \"Por\" indica causa, intercambio y paso a través de: \"Obrigado por tudo\", \"passamos por Portugal\". El 'for' inglés puede ser cualquiera de los dos. Error común: usar \"por\" para un destinatario, como en \"Este presente é por você\"; di \"Este presente é para você\". Consejo: \"por\" también da un precio o intercambio, \"pago por isso\", y \"para\" da un plazo, \"para amanhã\". Ejemplos: \"Este presente é para você.\", \"Nós viajamos por Portugal.\", \"Obrigado por tudo.\""
  },
  "prep-com-sem": {
   "t": "Com y sem",
-  "x": "\"com\" significa 'con' y \"sem\" 'sin'. Van con sustantivos o un infinitivo: \"sem fazer barulho\". \"Comigo\", \"contigo\", \"conosco\" son formas especiales con \"com\". No añadas artículo tras \"sem\" cuando el sustantivo es general. Ejemplos: \"Eu bebo café sem açúcar.\", \"Ela mora com os pais.\""
+  "x": "\"com\" significa 'con', \"sem\" 'sin'. Llevan sustantivos o un infinitivo: \"sem fazer barulho\". \"Comigo\", \"contigo\", \"conosco\" son formas especiales con \"com\". No añadas artículo tras \"sem\" cuando el sustantivo es general. Error común: \"com eu\" o \"com nós\"; di \"comigo\" y \"conosco\". Consejo: \"sem\" + infinitivo sustituye al inglés 'without' + -ing, y lo contrario de \"sem\" es \"com\" en los menús: \"café com leite\". Ejemplos: \"Eu bebo café sem açúcar.\", \"Ela mora com os pais.\", \"Ele saiu sem falar.\""
  },
  "ha-tempo": {
   "t": "Há + tiempo: duración",

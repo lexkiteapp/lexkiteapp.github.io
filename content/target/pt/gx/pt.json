@@ -1,231 +1,231 @@
 {
  "ser-identity": {
   "t": "Ser: identidade e profissão",
-  "x": "\"ser\" é usado para identidade, profissão, nacionalidade e características permanentes: \"eu sou\", \"você é\", \"nós somos\", \"eles são\". Antes de profissão não se usa artigo: \"Ela é médica\", e não \"uma médica\". Não use \"estar\" nesses casos. Exemplos: \"Eu sou estudante.\", \"Ela é médica.\""
+  "x": "\"ser\" expressa identidade, profissão, nacionalidade e traços permanentes: \"eu sou\", \"você é\", \"nós somos\", \"eles são\". Não se usa artigo antes da profissão: \"Ela é médica\", não \"uma médica\". Não use \"estar\" aqui; \"estar\" serve para estados e lugar. Erro comum: usar \"estar\" para profissão, como em \"Ela está médica\"; diga \"Ela é médica\". Dica: \"ser\" também indica hora e origem. Exemplos: \"Eu sou estudante.\", \"Ela é médica.\", \"Nós somos de Hanói.\""
  },
  "ser-origin": {
   "t": "Ser + de: origem",
-  "x": "Use \"ser\" + \"de\" para dizer de onde alguém vem: \"Eu sou do Brasil\", \"Ela é de Lisboa\". A preposição \"de\" se junta ao artigo dos países: \"do Brasil\", \"da Argentina\", \"dos Estados Unidos\". Cidades geralmente não levam artigo. Pergunte com \"De onde você é?\". Exemplos: \"Eu sou do Brasil.\", \"Eles são da Argentina.\""
+  "x": "Use \"ser\" + \"de\" para dizer de onde alguém vem: \"Eu sou do Brasil\", \"Ela é de Lisboa\". \"de\" se junta ao artigo dos países: \"do Brasil\", \"da Argentina\", \"dos Estados Unidos\". Cidades geralmente não levam artigo. Pergunte com \"De onde você é?\". Erro comum: usar \"estar\" para origem, como em \"Eu estou do Brasil\"; diga \"Eu sou do Brasil\", pois origem é um fato duradouro. Dica: nacionalidade também usa \"ser\": \"Ela é brasileira\". Exemplos: \"Eu sou do Brasil.\", \"Eles são da Argentina.\", \"Você é de São Paulo?\""
  },
  "estar-location": {
   "t": "Estar: localização",
-  "x": "\"estar\" indica onde algo ou alguém se encontra no momento: \"eu estou\", \"você está\", \"nós estamos\", \"eles estão\". Use-o para localização, mesmo que o lugar seja fixo. Combina com \"em\": \"na mesa\", \"em casa\". Pergunta: \"Onde você está?\". Exemplos: \"O livro está na mesa.\", \"Meus pais estão em casa.\""
+  "x": "\"estar\" indica onde algo ou alguém está no momento: \"eu estou\", \"você está\", \"nós estamos\", \"eles estão\". Use-o para lugar, mesmo que seja fixo. Combina com \"em\": \"na mesa\", \"em casa\". Pergunta: \"Onde você está?\". Erro comum: usar \"ser\" para o lugar de uma coisa, como em \"O livro é na mesa\"; diga \"O livro está na mesa\". Dica: eventos são a exceção e levam \"ser\": \"A festa é em casa\". Exemplos: \"O livro está na mesa.\", \"Meus pais estão em casa.\", \"Onde você está agora?\""
  },
  "estar-state": {
   "t": "Estar: estados e sentimentos",
-  "x": "\"estar\" descreve estados e sentimentos passageiros: \"Eu estou cansado\", \"Ela está feliz\". Compare com \"ser\", usado para traços duradouros. Fome, sede, frio e medo usam \"estar com\": \"Nós estamos com fome\". Os adjetivos concordam com o sujeito. Exemplos: \"Eu estou cansado hoje.\", \"Nós estamos com fome.\""
+  "x": "\"estar\" descreve estados e sentimentos temporários: \"Eu estou cansado\", \"Ela está feliz\". Compare com \"ser\" para traços duradouros: \"Ela é alta\". Fome, sede, frio e medo usam \"estar com\": \"Nós estamos com fome\". Os adjetivos concordam com o sujeito: \"Ela está cansada\". Erro comum: omitir \"com\", como em \"Eu estou fome\"; diga \"Eu estou com fome\". Dica: \"estar com\" também vale para \"sono\", \"pressa\" e \"calor\". Exemplos: \"Eu estou cansado hoje.\", \"Nós estamos com fome.\", \"Ela está com frio.\""
  },
  "ter-have": {
   "t": "Ter: posse",
-  "x": "\"ter\" indica posse e relações familiares: \"eu tenho\", \"você tem\", \"nós temos\", \"eles têm\" (o plural leva acento circunflexo, o singular não). Negativa: \"Eu não tenho carro\". Exemplos: \"Eu tenho dois irmãos.\", \"Ela tem um carro novo.\""
+  "x": "\"ter\" é o verbo de posse: \"eu tenho\", \"você tem\", \"nós temos\", \"eles têm\" (o plural leva circunflexo, o singular não). Indica posse e família. Negativa: \"Eu não tenho carro\". Não confunda com \"ser\" ou \"estar\", que nunca expressam posse. Erro comum: escrever o plural sem circunflexo, como em \"eles tem\"; diga \"eles têm\". Dica: \"ter que\" + infinitivo expressa obrigação: \"Eu tenho que estudar\". Exemplos: \"Eu tenho dois irmãos.\", \"Ela tem um carro novo.\", \"Eles têm uma casa grande.\""
  },
  "ter-age": {
   "t": "Ter: idade",
-  "x": "Em português a idade se diz com \"ter\", nunca com \"ser\": \"Meu irmão tem dez anos\". Pergunte \"Quantos anos você tem?\". A palavra \"anos\" acompanha o número na frase. Exemplos: \"Eu tenho vinte e cinco anos.\", \"Quantos anos você tem?\""
+  "x": "Em português a idade se diz com \"ter\", nunca com \"ser\": \"Meu irmão tem dez anos\". Pergunte \"Quantos anos você tem?\". A palavra \"anos\" sempre permanece na frase; o inglês 'I am 25' vira literalmente 'eu tenho 25 anos'. Erro comum: usar \"ser\" para idade, como em \"Eu sou vinte e cinco anos\"; diga \"Eu tenho vinte e cinco anos\". Dica: para um bebê, conte os meses: \"Ela tem seis meses\". Exemplos: \"Eu tenho vinte e cinco anos.\", \"Quantos anos você tem?\", \"Meu filho tem três anos.\""
  },
  "definite-articles": {
   "t": "Artigos definidos: o, a, os, as",
-  "x": "\"o\" (masculino), \"a\" (feminino), \"os\" e \"as\" (plural) concordam com o substantivo. Em português também aparecem diante de possessivos e de ideias gerais: \"O meu irmão\", \"Eu gosto da música\". Não os omita nesses casos. Exemplos: \"O livro está aqui.\", \"As meninas estão na escola.\""
+  "x": "\"o\" (masculino), \"a\" (feminino), \"os\" e \"as\" (plural) concordam com o substantivo. Também aparecem antes de possessivos e ideias gerais: \"O meu irmão\", \"Eu gosto da música\". Não os omita como no inglês; no Brasil o artigo antes do possessivo é opcional, então \"meu irmão\" também está certo. Erro comum: não contrair \"de\" + \"a\", como em \"gosto de a música\"; diga \"gosto da música\". Dica: substantivos abstratos levam artigo como sujeito: \"A vida é boa\". Exemplos: \"O livro está aqui.\", \"As meninas estão na escola.\", \"A vida é boa.\""
  },
  "indefinite-articles": {
   "t": "Artigos indefinidos: um, uma",
-  "x": "\"um\" (masculino) e \"uma\" (feminino) apresentam algo novo. Os plurais \"uns\" e \"umas\" indicam quantidade indefinida. Exemplo: \"Eu tenho um cachorro\". Depois de \"em\" eles se contraem: \"num\", \"numa\". Exemplos: \"Ela comprou uma bolsa.\", \"Ele mora em uma cidade pequena.\""
+  "x": "\"um\" (masculino) e \"uma\" (feminino) equivalem a 'um/uma' indefinido. Os plurais \"uns\" e \"umas\" significam 'alguns'. Introduzem algo novo: \"Eu tenho um cachorro\". Depois de \"em\" se contraem: \"num\", \"numa\". Erro comum: errar o gênero, como em \"um bolsa\"; diga \"uma bolsa\". Dica: depois de \"ser\" a profissão não leva artigo, mas um adjetivo o traz de volta: \"Ele é professor\", \"Ele é um professor ótimo\". Exemplos: \"Ela comprou uma bolsa.\", \"Ele mora em uma cidade pequena.\", \"Eu tenho uns amigos aqui.\""
  },
  "gender-agreement": {
   "t": "Concordância de gênero",
-  "x": "Todo substantivo é masculino ou feminino, e artigos e adjetivos concordam com ele. A maioria dos substantivos em -o é masculina e em -a é feminina: \"o carro novo\", \"a casa bonita\". Adjetivos em -o mudam para -a; os em -e ou -l têm uma só forma: \"grande\", \"azul\". Atenção às exceções, como \"o mapa\" e \"a mão\". Exemplos: \"A casa é bonita.\", \"O carro é novo.\""
+  "x": "Todo substantivo é masculino ou feminino, e artigos e adjetivos devem concordar. A maioria dos substantivos em -o é masculina e em -a feminina: \"o carro novo\", \"a casa bonita\". Adjetivos em -o mudam para -a; os em -e ou -l têm uma só forma: \"grande\", \"azul\". Atenção às exceções, como \"o mapa\", \"a mão\". Erro comum: tornar \"mapa\" feminino por causa do -a, como em \"a mapa\"; diga \"o mapa\". Dica: substantivos em -ção e -dade são femininos: \"a lição\", \"a cidade\". Exemplos: \"A casa é bonita.\", \"O carro é novo.\", \"O mapa é grande.\""
  },
  "plural-s": {
   "t": "Plural: -s, -es, -ões",
-  "x": "Acrescente -s depois de vogal: \"livro, livros\". Acrescente -es depois de r, z ou s: \"flor, flores\"; \"lugar, lugares\". As palavras em -ão variam: \"mão, mãos\", \"pão, pães\", \"lição, lições\". As palavras em -l mudam: \"animal, animais\". Artigo e adjetivo também vão para o plural. Exemplos: \"Eu tenho dois livros.\", \"Ela comprou três flores.\""
+  "x": "Acrescente -s depois de vogal: \"livro, livros\". Acrescente -es depois de r, z ou s: \"flor, flores\"; \"lugar, lugares\". Palavras em -ão variam: \"mão, mãos\", \"pão, pães\", \"lição, lições\". Palavras em -l mudam: \"animal, animais\". Artigo e adjetivo também vão para o plural. Erro comum: manter o substantivo no singular depois de um número, como em \"dois livro\"; diga \"dois livros\". Dica: palavras em -m passam a -ns: \"homem, homens\". Exemplos: \"Eu tenho dois livros.\", \"Ela comprou três flores.\", \"Os homens são altos.\""
  },
  "pres-ar": {
   "t": "Presente: verbos em -ar",
-  "x": "Tire o -ar e acrescente -o, -a, -amos, -am: \"falar\" dá \"eu falo\", \"você fala\", \"nós falamos\", \"eles falam\". Serve para hábitos e fatos. Também expressa o presente próximo: \"Ela trabalha num banco\". Exemplos: \"Eu falo português.\", \"Nós estudamos à noite.\""
+  "x": "Tire o -ar e acrescente -o, -a, -amos, -am: \"falar\" dá \"eu falo\", \"você fala\", \"nós falamos\", \"eles falam\". Usa-se para hábitos, fatos e o que acontece agora. Também serve para o presente próximo: \"Ela trabalha num banco\". Compare com a terminação -er \"-emos\", como em \"nós comemos\". Erro comum: manter o infinitivo depois do sujeito, como em \"Eu falar português\"; diga \"Eu falo português\". Dica: \"a gente\" usa a forma de \"você\": \"a gente fala\". Exemplos: \"Eu falo português.\", \"Nós estudamos à noite.\", \"Eles falam inglês.\""
  },
  "pres-er": {
   "t": "Presente: verbos em -er",
-  "x": "Tire o -er e acrescente -o, -e, -emos, -em: \"comer\" dá \"eu como\", \"você come\", \"nós comemos\", \"eles comem\". O padrão é o mesmo para \"beber\", \"aprender\", \"vender\". Não confunda \"-emos\" com a terminação \"-amos\" dos verbos em -ar. Exemplos: \"Eu como arroz todo dia.\", \"Nós aprendemos português.\""
+  "x": "Tire o -er e acrescente -o, -e, -emos, -em: \"comer\" dá \"eu como\", \"você come\", \"nós comemos\", \"eles comem\". O padrão é o mesmo para \"beber\", \"aprender\", \"vender\". Não confunda \"-emos\" com a terminação -ar \"-amos\". Erro comum: usar a terminação -ar, como em \"nós comamos\"; diga \"nós comemos\". Dica: só a vogal -e- indica o grupo, então \"você come\" e \"eles comem\" diferem de \"você fala\" e \"eles falam\". Exemplos: \"Eu como arroz todo dia.\", \"Nós aprendemos português.\", \"Ela bebe água.\""
  },
  "pres-ir": {
   "t": "Presente: verbos em -ir",
-  "x": "Tire o -ir e acrescente -o, -e, -imos, -em: \"abrir\" dá \"eu abro\", \"você abre\", \"nós abrimos\", \"eles abrem\". Só a forma \"nós\" (\"-imos\") difere dos verbos em -er. Alguns verbos mudam a raiz: \"eu durmo\". Exemplos: \"Eu abro a janela.\", \"Ela parte cedo.\""
+  "x": "Tire o -ir e acrescente -o, -e, -imos, -em: \"abrir\" dá \"eu abro\", \"você abre\", \"nós abrimos\", \"eles abrem\". Só a forma \"nós\" difere dos verbos em -er (\"-imos\"). Alguns verbos mudam a raiz: \"eu durmo\". Erro comum: dar aos verbos em -ir a terminação -er, como em \"nós abremos\"; diga \"nós abrimos\". Dica: \"dormir\" muda só na forma \"eu\": \"eu durmo\", mas \"você dorme\", \"nós dormimos\". Exemplos: \"Eu abro a janela.\", \"Ela parte cedo.\", \"Nós dormimos tarde.\""
  },
  "pres-ir-irregular": {
   "t": "Ir: presente",
-  "x": "\"ir\" é irregular: \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\". Use \"a\" para indicar direção: \"vou ao mercado\", \"vai à escola\". Evite \"ir\" + \"em\" no padrão culto; diga \"ir a\" ou \"ir para\". Exemplos: \"Eu vou ao mercado.\", \"Ela vai à escola de ônibus.\""
+  "x": "\"ir\" é irregular: \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\". Use \"a\" para direção: \"vou ao mercado\", \"vai à escola\". Compare com \"estar\", que indica lugar: \"Eu estou em casa\", mas \"Eu vou para casa\". Erro comum: na fala cuidada, \"ir\" + \"em\" é errado, como em \"Eu vou em casa\"; diga \"ir a\" ou \"ir para\". Dica: \"ir\" + infinitivo expressa o futuro próximo: \"Eu vou estudar\". Exemplos: \"Eu vou ao mercado.\", \"Ela vai à escola de ônibus.\""
  },
  "pres-fazer": {
   "t": "Fazer: presente",
-  "x": "\"fazer\" é irregular: \"eu faço\" (com cedilha), \"você faz\", \"nós fazemos\", \"eles fazem\". Também aparece em expressões de clima e de tempo: \"faz frio\", \"faz dois anos\". Exemplos: \"Eu faço café todas as manhãs.\", \"O que você faz aos domingos?\""
+  "x": "\"fazer\" é irregular: \"eu faço\" (com cedilha), \"você faz\", \"nós fazemos\", \"eles fazem\". Aparece também em expressões de clima e tempo: \"faz frio\", \"faz dois anos\". Compare: as pessoas sentem frio com \"estar com\": \"Eu estou com frio\". Erro comum: regularizar a primeira pessoa, como em \"eu fazo\"; diga \"eu faço\". Dica: \"faz\" + tempo + \"que\" indica há quanto tempo: \"Faz dois anos que moro aqui\". Exemplos: \"Eu faço café todas as manhãs.\", \"O que você faz aos domingos?\""
  },
  "pres-poder": {
   "t": "Poder: presente",
-  "x": "\"poder\" expressa capacidade, permissão e pedidos educados: \"eu posso\", \"você pode\", \"nós podemos\", \"eles podem\". O verbo seguinte fica no infinitivo: \"Posso entrar?\". Exemplos: \"Eu posso ajudar você.\", \"Nós podemos sair agora.\""
+  "x": "\"poder\" indica capacidade ou permissão: \"eu posso\", \"você pode\", \"nós podemos\", \"eles podem\". O verbo seguinte fica no infinitivo: \"Posso entrar?\". Expressa capacidade, permissão e pedidos educados. Erro comum: conjugar os dois verbos, como em \"Eu posso ajudo\"; diga \"Eu posso ajudar\", não \"Eu posso ajudo\". Dica: para um pedido mais suave use \"poderia\": \"Você poderia repetir?\". Exemplos: \"Eu posso ajudar você.\", \"Nós podemos sair agora.\", \"Vocês podem esperar aqui.\""
  },
  "pres-querer": {
   "t": "Querer: presente",
-  "x": "\"querer\" expressa desejo: \"eu quero\", \"você quer\", \"nós queremos\", \"eles querem\". Use-o com um substantivo ou com um infinitivo: \"Eu quero um copo de água\", \"Ela quer viajar\". Para ser mais educado, use \"queria\" (veja os pedidos educados). Exemplos: \"Eu quero um copo de água.\", \"Nós queremos comer pizza.\""
+  "x": "\"querer\" expressa desejo: \"eu quero\", \"você quer\", \"nós queremos\", \"eles querem\". Use-o com substantivo ou infinitivo: \"Eu quero um copo de água\", \"Ela quer viajar\". Para ser educado use \"queria\" (veja pedidos educados); soa mais suave que o simples desejo. Erro comum: acrescentar \"de\" antes do infinitivo, como em \"Eu quero de viajar\"; diga \"Eu quero viajar\", não \"Eu quero de viajar\". Dica: nas perguntas o verbo é o mesmo: \"Você quer café?\". Exemplos: \"Eu quero um copo de água.\", \"Nós queremos comer pizza.\""
  },
  "negation-nao": {
   "t": "Negação: não",
-  "x": "Coloque \"não\" antes do verbo: \"Eu não gosto de café\". Não é preciso verbo auxiliar. A dupla negação é normal: \"Eu não vi ninguém\", \"Não tem nada\". Resposta curta: \"Não, obrigado\". Exemplos: \"Ela não trabalha hoje.\", \"Nós não temos tempo.\""
+  "x": "Coloque \"não\" antes do verbo: \"Eu não gosto de café\". Não há verbo auxiliar como o 'do' do inglês. A dupla negação é normal: \"Eu não vi ninguém\", \"Não tem nada\". Resposta curta: \"Não, obrigado\". Erro comum: pôr \"não\" depois do verbo, como em \"Eu gosto não\"; diga \"Eu não gosto\", não \"Eu gosto não\". Dica: os pronomes oblíquos vêm depois de \"não\": \"Eu não te vi\". Exemplos: \"Ela não trabalha hoje.\", \"Nós não temos tempo.\", \"Eu não sei.\""
  },
  "yes-no-questions": {
   "t": "Perguntas de sim ou não",
-  "x": "Mantenha a ordem da afirmação e eleve a voz, ou acrescente \"?\": \"Você fala inglês?\". Não há inversão nem verbo auxiliar. Na fala, pode-se acrescentar \"né?\". Responda com o verbo: \"Falo, sim\" ou \"Não falo\". Exemplos: \"Você mora em São Paulo?\", \"Vocês gostam de música?\""
+  "x": "Mantenha a ordem da afirmação e eleve a voz, ou acrescente \"?\": \"Você fala inglês?\". Não há inversão nem verbo auxiliar. Na fala pode-se acrescentar \"né?\". Responda com o verbo: \"Falo, sim\" ou \"Não falo\". Erro comum: inverter a ordem como no inglês 'Do you speak', dizendo \"Fala você inglês?\"; diga \"Você fala inglês?\", não \"Fala você inglês?\". Dica: um simples \"Sim\" serve, mas repetir o verbo soa mais natural. Exemplos: \"Você mora em São Paulo?\", \"Vocês gostam de música?\""
  },
  "question-words": {
   "t": "Palavras interrogativas: o que, onde, quem",
-  "x": "\"o que\" pergunta pela coisa, \"onde\" pelo lugar e \"quem\" pela pessoa. Vêm no início: \"Onde você mora?\", \"O que você quer comer?\". No fim da pergunta, \"o que\" vira \"o quê\". \"Quem\" não varia no plural. Exemplos: \"Quem é aquele homem?\", \"Onde você está?\""
+  "x": "\"o que\" pergunta 'o quê', \"onde\" o lugar, \"quem\" a pessoa. Vêm no início: \"Onde você mora?\", \"O que você quer comer?\". No fim da pergunta \"o que\" vira \"o quê\". \"Quem\" não muda no plural. Erro comum: omitir o circunflexo no fim, como em \"Você disse o que?\"; diga \"Você disse o quê?\", não \"Você disse o que?\". Dica: \"onde\" pergunta o lugar, enquanto \"aonde\" acompanha movimento: \"Aonde você vai?\". Exemplos: \"Quem é aquele homem?\", \"Onde você está?\""
  },
  "question-words-2": {
   "t": "Palavras interrogativas: quando, como, por que, quanto",
-  "x": "\"quando\" pergunta pelo tempo, \"como\" pelo modo, \"por que\" pela causa e \"quanto\" pela quantidade. \"Quanto\" concorda com o substantivo: \"quantas horas\". Escreva \"por que\" em duas palavras nas perguntas: \"Por que você chora?\". Responda com \"porque\". Exemplos: \"Quando é a sua festa?\", \"Como você se chama?\""
+  "x": "\"quando\" pergunta o tempo, \"como\" o modo, \"por que\" a razão, \"quanto\" a quantidade. \"Quanto\" concorda com o substantivo: \"quantas horas\". Escreva \"por que\" em duas palavras nas perguntas: \"Por que você chora?\". Responda com \"porque\". Erro comum: escrever \"porque\" numa pergunta, como em \"Porque você chora?\"; diga \"Por que você chora?\", não \"Porque você chora?\". Dica: no fim da pergunta leva acento: \"Você saiu, por quê?\". Exemplos: \"Quando é a sua festa?\", \"Como você se chama?\""
  },
  "prep-em": {
   "t": "Em, no, na: lugar",
-  "x": "\"em\" indica o lugar onde algo está. Contrai-se com os artigos: \"no\" (em + o), \"na\" (em + a), \"nos\", \"nas\". \"Eu moro em São Paulo\" não leva artigo, pois é uma cidade. Para a maioria dos países e lugares, use \"no\" ou \"na\": \"no Brasil\". Exemplos: \"O gato está no jardim.\", \"Ela trabalha na escola.\""
+  "x": "\"em\" indica lugar: 'dentro', 'sobre' ou 'em'. Contrai-se com artigos: \"no\" (em + o), \"na\" (em + a), \"nos\", \"nas\". \"Eu moro em São Paulo\" não leva artigo para cidade. Use \"no\" ou \"na\" para a maioria dos países e lugares: \"no Brasil\". Erro comum: deixar \"em\" sem contrair, como em \"em o jardim\"; diga \"no jardim\", não \"em o jardim\". Dica: \"em\" também marca meses e superfícies: \"em março\", \"na mesa\". Exemplos: \"O gato está no jardim.\", \"Ela trabalha na escola.\", \"Nós moramos no Brasil.\""
  },
  "prep-a-ao": {
   "t": "A, ao, à: direção",
-  "x": "Com \"ir\", use \"a\" para o destino: \"vou a São Paulo\". Diante de artigos ocorre contração: \"ao\" (a + o), \"à\" (a + a, com crase), \"aos\", \"às\". No Brasil, \"ir para\" também é comum: \"vou para casa\". Exemplos: \"Eu vou ao banco.\", \"Ela vai à praia no sábado.\""
+  "x": "Com \"ir\" use \"a\" para o destino: \"vou a São Paulo\". Antes de artigos se contrai: \"ao\" (a + o), \"à\" (a + a, com crase), \"aos\", \"às\". No Brasil \"ir para\" também é comum: \"vou para casa\". Erro comum: esquecer a crase antes de substantivo feminino com artigo, como em \"Ela vai a praia\"; diga \"Ela vai à praia\", não \"Ela vai a praia\". Dica: substantivos masculinos levam \"ao\", nunca \"à\": \"ao banco\". Exemplos: \"Eu vou ao banco.\", \"Ela vai à praia no sábado.\""
  },
  "prep-de-do": {
   "t": "De, do, da: posse e origem",
-  "x": "\"de\" indica posse e origem e se contrai com os artigos: \"do\", \"da\", \"dos\", \"das\". Não existe o 's: \"o livro do João\", \"a casa da minha avó\". Antes de um nome sem artigo, \"de\" fica sozinho: \"o carro de Maria\". Exemplos: \"Este é o livro do João.\", \"O carro de Maria é azul.\""
+  "x": "\"de\" indica posse e origem e se contrai com artigos: \"do\", \"da\", \"dos\", \"das\". Não existe 's: \"o livro do João\", \"a casa da minha avó\". Antes de um nome sem artigo, \"de\" fica sozinho: \"o carro de Maria\". Erro comum: copiar a ordem do inglês, como em \"João livro\"; diga \"o livro do João\", não \"João livro\". Dica: a origem usa \"ser de\": \"Nós somos de Hanói\". Exemplos: \"Este é o livro do João.\", \"O carro de Maria é azul.\", \"A casa da minha avó é grande.\""
  },
  "possessives": {
   "t": "Possessivos: meu, minha, seu",
-  "x": "\"meu\", \"minha\", \"meus\", \"minhas\" concordam com a coisa possuída, e não com o possuidor. Os brasileiros costumam usar artigo: \"o meu livro\". \"Seu\" pode significar 'de você', 'dele' ou 'dela'; por isso se usa \"dele\" ou \"dela\" para evitar ambiguidade. Exemplos: \"Meu irmão é alto.\", \"Nossos amigos moram aqui.\""
+  "x": "\"meu\", \"minha\", \"meus\", \"minhas\" concordam com a coisa possuída, não com o possuidor. Os brasileiros costumam usar artigo: \"o meu livro\". \"Seu\" pode significar 'seu', 'dele' ou 'dela', por isso se usa \"dele\" ou \"dela\" para dar clareza. Erro comum: concordar com o possuidor, como em \"meu irmã\"; diga \"minha irmã\", não \"meu irmã\". Dica: \"nosso\", \"nossa\", \"nossos\", \"nossas\" seguem a mesma regra: \"nossa casa\". Exemplos: \"Meu irmão é alto.\", \"Nossos amigos moram aqui.\", \"O carro dela é novo.\""
  },
  "demonstratives": {
   "t": "Demonstrativos: este, esse, aquele",
-  "x": "\"este\" indica o que está perto de quem fala, \"esse\" o que está perto de quem ouve e \"aquele\" o que está longe de ambos. Concordam em gênero e número: \"esta\", \"essa\", \"aquela\". Na fala, os brasileiros costumam usar \"esse\" para os dois casos de proximidade. Exemplos: \"Este livro é meu.\", \"Aquele homem é meu pai.\""
+  "x": "\"este\" fica perto de quem fala, \"esse\" perto de quem ouve, \"aquele\" longe de ambos. Concordam em gênero e número: \"esta\", \"essa\", \"aquela\". Na fala, os brasileiros costumam usar \"esse\" para os dois casos de proximidade. Erro comum: ignorar o gênero, como em \"este casa\"; diga \"esta casa\", não \"este casa\". Dica: contraem-se com \"de\" e \"em\": \"deste\", \"nessa\", \"naquele\". Exemplos: \"Este livro é meu.\", \"Aquele homem é meu pai.\", \"Essa casa é bonita.\""
  },
  "numbers-1-20": {
   "t": "Números de 1 a 20",
-  "x": "\"um/uma, dois/duas, três, quatro, cinco, seis, sete, oito, nove, dez, onze, doze, treze, catorze, quinze, dezesseis, dezessete, dezoito, dezenove\". Só 1 e 2 mudam conforme o gênero: \"uma casa\", \"duas casas\". As centenas também concordam. Exemplos: \"Eu tenho três gatos.\", \"Ela tem quinze anos.\""
+  "x": "\"um/uma, dois/duas, três, quatro, cinco, seis, sete, oito, nove, dez, onze, doze, treze, catorze, quinze, dezesseis, dezessete, dezoito, dezenove\". Só 1 e 2 mudam de gênero: \"uma casa\", \"duas casas\". As centenas também concordam. Erro comum: usar o masculino com substantivo feminino, como em \"dois casas\"; diga \"duas casas\", não \"dois casas\". Dica: depois de \"dezenove\" vem \"vinte\". Exemplos: \"Eu tenho três gatos.\", \"Ela tem quinze anos.\", \"Nós temos duas filhas.\""
  },
  "telling-time": {
   "t": "Dizer as horas",
-  "x": "Pergunte \"Que horas são?\". Responda com \"ser\": \"É uma hora\" (singular), mas \"São duas horas\" (plural). Acrescente \"e meia\" para meia hora e \"e quinze\" para quinze minutos. Para indicar o momento, use \"às\": \"às sete horas\", mas \"à uma\". Exemplos: \"São duas horas.\", \"Eu acordo às sete horas.\""
+  "x": "Pergunte \"Que horas são?\". Responda com \"ser\": \"É uma hora\" (singular), mas \"São duas horas\" (plural). Acrescente \"e meia\" para meia hora e \"e quinze\" para um quarto de hora. Para um horário use \"às\": \"às sete horas\", mas \"à uma\". Erro comum: usar \"é\" no singular com horas no plural, como em \"É duas horas\"; diga \"São duas horas\", não \"É duas horas\". Dica: meio-dia e meia-noite são singulares: \"É meio-dia\". Exemplos: \"São duas horas.\", \"Eu acordo às sete horas.\""
  },
  "days-months": {
   "t": "Dias da semana e meses",
-  "x": "Em português, dias e meses se escrevem com letra minúscula: \"segunda-feira\", \"março\". Use \"em\" com os meses: \"em março\". \"Hoje é segunda-feira\" usa \"ser\". Os dias da semana levam artigo para indicar hábito: \"no sábado\", \"aos sábados\". Exemplos: \"Hoje é segunda-feira.\", \"Meu aniversário é em março.\""
+  "x": "Dias e meses se escrevem com inicial minúscula em português: \"segunda-feira\", \"março\". Use \"em\" para meses: \"em março\". \"Hoje é segunda-feira\" usa \"ser\". Os dias da semana levam artigo: \"no sábado\" é um dia, \"aos sábados\" é um hábito. Erro comum: usar maiúscula como no inglês, como em \"em Março\"; diga \"em março\", não \"em Março\". Dica: \"sábado\" e \"domingo\" não têm \"-feira\". Exemplos: \"Hoje é segunda-feira.\", \"Meu aniversário é em março.\""
  },
  "prices": {
   "t": "Preços: quanto custa?",
-  "x": "Pergunte \"Quanto custa?\" para um item e \"Quanto custam?\" para vários; \"Quanto é?\" pede o total. A moeda é o \"real\", no plural \"reais\": \"cem reais\". Use \"custa\" com substantivo no singular e \"custam\" com substantivo no plural. Exemplos: \"Quanto custa este café?\", \"Estes sapatos custam cem reais.\""
+  "x": "Pergunte \"Quanto custa?\" para um item e \"Quanto custam?\" para vários; \"Quanto é?\" pede o total. A moeda é o \"real\", plural \"reais\": \"cem reais\". O verbo concorda com o que se compra: \"custa\" com substantivo singular e \"custam\" com plural. Erro comum: usar \"custa\" com plural, como em \"Quanto custa estes sapatos?\"; diga \"Quanto custam estes sapatos?\", não \"Quanto custa estes sapatos?\". Dica: o preço se escreve \"R$ 10\" e se diz \"dez reais\". Exemplos: \"Quanto custa este café?\", \"Estes sapatos custam cem reais.\""
  },
  "adverbs-muito": {
   "t": "Muito, pouco, bastante",
-  "x": "Antes de verbo ou adjetivo, \"muito\" é um advérbio invariável: \"Eu gosto muito\", \"muito bom\". Antes de substantivo é adjetivo e concorda: \"muita gente\", \"muitos livros\". \"Pouco\" e \"bastante\" funcionam da mesma forma. Exemplos: \"Ela fala pouco em aula.\", \"Tem muita gente aqui.\""
+  "x": "\"Muito\" significa 'bastante' ou 'em grau elevado'. Diante de verbo ou adjetivo, \"muito\" é advérbio invariável: \"Eu gosto muito\", \"muito bom\". Diante de substantivo é adjetivo e concorda em gênero e número: \"muita gente\", \"muitos livros\". \"Pouco\" ('escasso') e \"bastante\" ('em quantidade suficiente') funcionam do mesmo modo. Erro comum: fazer o advérbio concordar com o adjetivo, como em \"muita simpática\"; diga \"muito simpática\". Dica: \"muito\" também modifica outro advérbio: \"muito bem\". Exemplos: \"Ela fala pouco em aula.\", \"Tem muita gente aqui.\", \"Ele trabalha bastante.\""
  },
  "gostar-de": {
   "t": "Gostar de: preferências",
-  "x": "\"gostar\" sempre pede \"de\": \"Eu gosto de pizza\". A preposição se contrai com os artigos: \"do filme\", \"da cidade\". Nunca diga \"gosto pizza\". Acrescente \"muito\" depois do verbo: \"gosto muito de\". Exemplos: \"Ela gosta do filme.\", \"Nós gostamos da cidade.\""
+  "x": "\"gostar\" expressa preferência e sempre leva \"de\" antes do que se aprecia: \"Eu gosto de pizza\". A preposição \"de\" se contrai com artigos: \"do filme\", \"da cidade\". Acrescente \"muito\" depois do verbo para intensificar: \"gosto muito de\". Erro comum: omitir a preposição, como em \"gosto pizza\"; diga \"gosto de pizza\", não \"gosto pizza\". Dica: antes de verbo use o infinitivo (\"gosto de dançar\") e, antes de pronome, use \"dele\" ou \"dela\" (\"gosto dele\"). Exemplos: \"Ela gosta do filme.\", \"Nós gostamos da cidade.\", \"Eu gosto muito de música.\""
  },
  "subject-pronouns": {
   "t": "Pronomes pessoais do caso reto",
-  "x": "\"eu\", \"você\", \"nós\", \"vocês\", \"ele/ela\", \"eles/elas\". No Brasil, \"você\" é o tratamento comum e leva o verbo na forma de \"ele\": \"você fala\". \"Tu\" é regional. O pronome pode ser omitido, porque a terminação do verbo indica o sujeito. Exemplos: \"Eu sou brasileiro.\", \"Vocês moram aqui?\""
+  "x": "Os pronomes sujeito são \"eu\", \"você\", \"nós\", \"vocês\", \"ele/ela\" e \"eles/elas\". No Brasil \"você\" é o tratamento normal e leva a forma verbal de \"ele\": \"você fala\". \"Tu\" é regional. Os pronomes podem ser omitidos porque a terminação indica o sujeito. Erro comum: usar a terminação de \"eu\" com \"você\", como em \"você falo\"; diga \"você fala\", não \"você falo\". Dica: na fala \"a gente\" costuma substituir \"nós\" e leva a forma de \"ele\": \"a gente fala\". Exemplos: \"Eu sou brasileiro.\", \"Vocês moram aqui?\", \"Ela mora em Hanói.\""
  },
  "reflexive-routine": {
   "t": "Verbos reflexivos: me levanto",
-  "x": "Os verbos reflexivos usam \"me, te, se, nos, se\": \"Eu me levanto\", \"Ela se chama Ana\". No Brasil, o pronome geralmente vem antes do verbo. Muitas ações da rotina diária são reflexivas: \"se deitar\", \"se vestir\". Exemplos: \"Eu me levanto às sete.\", \"Nós nos encontramos às oito.\""
+  "x": "Os verbos reflexivos usam \"me, te, se, nos, se\": \"Eu me levanto\", \"Ela se chama Ana\". No Brasil o pronome geralmente vem antes do verbo. Muitas ações da rotina diária são reflexivas: \"se deitar\" ('deitar-se'), \"se vestir\" ('vestir-se'). O pronome deve concordar com o sujeito. Erro comum: usar \"se\" para todas as pessoas, como em \"Eu se levanto\"; diga \"Eu me levanto\", não \"Eu se levanto\". Dica: use \"se chamar\" para nomes: \"Como você se chama?\" Exemplos: \"Eu me levanto às sete.\", \"Nós nos encontramos às oito.\", \"Ela se veste rápido.\""
  },
  "imperative-affirmative": {
   "t": "Imperativo afirmativo",
-  "x": "No Brasil, o imperativo de \"você\" usa a forma do subjuntivo: \"falar\" dá \"fale\", \"abrir\" dá \"abra\". Para \"vocês\", acrescente -m: \"falem\". Use \"por favor\" para ser educado. Na fala, o pronome costuma ficar antes do verbo: \"Diga-me\". Exemplos: \"Abra a porta, por favor.\", \"Fale mais devagar.\""
+  "x": "No Brasil o imperativo de \"você\" usa a forma do subjuntivo: \"falar\" dá \"fale\", \"abrir\" dá \"abra\". Para \"vocês\" acrescente -m: \"falem\". Acrescente \"por favor\" para ser educado. Na escrita cuidada o pronome vai depois do verbo: \"Diga-me\"; na fala é comum \"Me diga\". Erro comum: usar o infinitivo como ordem, como em \"Abrir a porta\"; diga \"Abra a porta\", não \"Abrir a porta\". Dica: o imperativo negativo usa a mesma forma depois de \"não\": \"Não fale\". Exemplos: \"Abra a porta, por favor.\", \"Fale mais devagar.\", \"Escrevam seus nomes aqui.\""
  },
  "polite-request": {
   "t": "Queria / gostaria: pedidos educados",
-  "x": "Use o imperfeito \"queria\" ou o condicional \"gostaria de\" para pedir com educação: \"Eu queria um café\". \"Pode me dar um copo?\" também é educado. Evite o \"Eu quero\" direto com desconhecidos. Exemplos: \"Eu queria um café, por favor.\", \"Eu gostaria de uma água.\""
+  "x": "Use o imperfeito \"queria\" ou o condicional \"gostaria de\" para pedir com educação: \"Eu queria um café\". \"Pode me dar um copo?\" também é educado. Evite o seco \"Eu quero\" com desconhecidos, pois soa como ordem. Erro comum: usar \"Eu quero\" com um garçom ou balconista; diga \"Eu queria\", não \"Eu quero\". Dica: acrescente \"por favor\" e use \"poderia\" para favores: \"Você poderia abrir a janela?\" Embora \"queria\" seja forma de passado, aqui expressa um desejo atual, algo como 'eu gostaria'. Exemplos: \"Eu queria um café, por favor.\", \"Eu gostaria de uma água.\", \"Você poderia me ajudar?\""
  },
  "near-future-ir": {
   "t": "Ir + infinitivo: futuro próximo",
-  "x": "Diga o que vai acontecer com \"ir\" no presente + infinitivo: \"Eu vou estudar\", \"Ela vai viajar\". É o futuro mais usado na fala. Não coloque \"para\" entre os dois verbos. Exemplos: \"Amanhã eu vou estudar.\", \"Nós vamos jantar fora.\""
+  "x": "Diga o que vai acontecer com \"ir\" no presente + infinitivo: \"Eu vou estudar\", \"Ela vai viajar\". As formas são \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\". É o futuro comum na fala. Não acrescente \"para\" entre os dois verbos. Erro comum: inserir preposição, como em \"Eu vou para estudar\"; diga \"Eu vou estudar\". Dica: na negativa, ponha \"não\" antes de \"ir\": \"Não vou viajar\". Palavras de tempo como \"amanhã\" ou \"semana que vem\" deixam o plano claro. Exemplos: \"Amanhã eu vou estudar.\", \"Nós vamos jantar fora.\", \"Eles vão chegar tarde.\""
  },
  "pret-ar": {
   "t": "Pretérito perfeito: verbos em -ar",
-  "x": "É o passado simples para ações concluídas. Terminações dos verbos em -ar: -ei, -ou, -amos, -aram: \"falei\", \"falou\", \"falamos\", \"falaram\". A forma \"nós\" é igual à do presente, mas aparece com marcadores de passado como \"ontem\". Exemplos: \"Ontem eu falei com ela.\", \"Ela trabalhou muito ontem.\""
+  "x": "É o passado simples para ações concluídas. Terminações dos verbos em -ar: -ei, -ou, -amos, -aram: \"falei\", \"falou\", \"falamos\", \"falaram\". A forma \"nós\" é igual à do presente, mas aparece com marcadores de passado como \"ontem\". Erro comum: usar a terminação do singular com sujeito plural, como em \"Eles falou\"; diga \"Eles falaram\", não \"Eles falou\". Dica: \"ele\", \"ela\" e \"você\" levam \"-ou\", e a primeira pessoa \"-ei\" se escreve sem acento. Exemplos: \"Ontem eu falei com ela.\", \"Ela trabalhou muito ontem.\", \"Eles chegaram cedo.\""
  },
  "gerund-progressive": {
   "t": "Estar + gerúndio",
-  "x": "O português do Brasil forma o progressivo com \"estar\" + gerúndio (-ndo): \"Eu estou falando\". Não use a forma europeia \"estar a falar\". Terminações do gerúndio: \"-ando\", \"-endo\", \"-indo\". Exemplos: \"Ela está comendo agora.\", \"Nós estamos estudando português.\""
+  "x": "O português do Brasil forma o progressivo com \"estar\" + gerúndio (-ndo): \"Eu estou falando\". Não use a construção europeia \"estar a falar\". Terminações do gerúndio: \"-ando\", \"-endo\", \"-indo\". Use para ações em curso, muitas vezes com \"agora\". Erro comum: usar o infinitivo depois de \"estar\", como em \"Eu estou falar\"; diga \"Eu estou falando\", não \"Eu estou falar\". Dica: verbos em -ar levam \"-ando\", em -er \"-endo\" e em -ir \"-indo\": \"falando\", \"comendo\", \"partindo\". Exemplos: \"Ela está comendo agora.\", \"Nós estamos estudando português.\", \"Eles estão dormindo.\""
  },
  "tem-existence": {
   "t": "Tem / há: existência",
-  "x": "No Brasil, \"tem\" é a maneira cotidiana de dizer que algo existe: \"Tem um banco perto daqui\". Nunca varia no plural. \"Há\" é mais formal. Negativa: \"Não tem ninguém\". Exemplos: \"Aqui tem muitas lojas.\", \"Não tem ninguém em casa.\""
+  "x": "No Brasil \"tem\" é a forma cotidiana de dizer que algo existe: \"Tem um banco perto daqui\". Nunca varia no plural. \"Há\" é mais formal. Negativa: \"Não tem ninguém\". Erro comum: pôr o verbo no plural, como em \"Têm muitas lojas\"; diga \"Tem muitas lojas\", não \"Têm muitas lojas\". Dica: para o passado use \"tinha\" ('existia', 'havia'): \"Tinha muita gente\". Exemplos: \"Aqui tem muitas lojas.\", \"Não tem ninguém em casa.\", \"Tem leite na geladeira.\""
  },
  "conj-e-mas-ou": {
   "t": "E, mas, ou",
-  "x": "\"e\" soma, \"mas\" contrasta e \"ou\" indica alternativa. Não confunda \"mas\" com \"mais\" (quantidade). \"ou\" não leva acento. Use vírgula antes de \"mas\": \"Quero ir, mas não posso\". Exemplos: \"Eu gosto de chá e de café.\", \"Você quer café ou chá?\""
+  "x": "\"e\" liga, \"mas\" opõe, \"ou\" alterna. Não confunda \"mas\" com \"mais\" (quantidade). \"ou\" não leva acento. Use vírgula antes de \"mas\": \"Quero ir, mas não posso\". Erro comum: escrever \"mais\" por oposição, como em \"Quero ir, mais não posso\"; diga \"mas\", não \"mais\". Dica: \"ou ... ou\" dá uma escolha estrita, 'um ou outro': \"ou café ou chá\". \"e\" também nunca leva acento, porque o \"é\" acentuado é o verbo 'ser'. Exemplos: \"Eu gosto de chá e de café.\", \"Você quer café ou chá?\", \"É caro, mas é bom.\""
  },
  "comparative-mais-que": {
   "t": "Mais ... do que: comparação",
-  "x": "Compare com \"mais\" ou \"menos\" + adjetivo + \"do que\" (ou só \"que\"): \"mais alto do que meu irmão\". Em português, \"mais ... do que\" corresponde ao inglês \"-er than\". Antes de um número, use \"de\": \"mais de dez\". Exemplos: \"Este livro é mais caro do que aquele.\", \"Eu sou mais alto do que meu irmão.\""
+  "x": "Compare com \"mais\" ou \"menos\" + adjetivo + \"do que\" (ou só \"que\"): \"mais alto do que meu irmão\". O inglês '-er than' vira \"mais ... do que\". Antes de número use \"de\": \"mais de dez\". Erro comum: usar \"de\" antes de substantivo ou pronome, como em \"mais alto de meu irmão\"; diga \"do que\", não \"de\". Dica: 'melhor' e 'pior' são irregulares, então diga \"melhor\" e \"pior\", não \"mais bom\" nem \"mais mau\". Use \"menos\" para inferioridade: \"menos caro\". Exemplos: \"Este livro é mais caro do que aquele.\", \"Eu sou mais alto do que meu irmão.\", \"Esta casa é menos cara.\""
  },
  "pret-er-ir": {
   "t": "Pretérito perfeito: verbos em -er e -ir",
-  "x": "Terminações dos verbos em -er e -ir: -i, -eu/-iu, -emos/-imos, -eram/-iram: \"comi\", \"comeu\", \"comemos\", \"comeram\"; \"parti\", \"partiu\", \"partimos\". Só \"-eu\" e \"-iu\" diferem. Exemplos: \"Ontem eu comi arroz e feijão.\", \"Ela partiu cedo.\""
+  "x": "Terminações dos verbos em -er e -ir: -i, -eu/-iu, -emos/-imos, -eram/-iram: \"comi\", \"comeu\", \"comemos\", \"comeram\"; \"parti\", \"partiu\", \"partimos\". Só \"-eu\" e \"-iu\" diferem. Erro comum: usar a terminação -ar num verbo em -er, como em \"Ela comou\"; diga \"Ela comeu\". Dica: \"comemos\" e \"partimos\" parecem o presente de \"nós\", então um marcador de passado como \"ontem\" deixa o tempo claro. A terceira pessoa do plural é \"comeram\" e \"partiram\". Exemplos: \"Ontem eu comi arroz e feijão.\", \"Ela partiu cedo.\", \"Nós saímos às oito.\""
  },
  "pret-ir-ser": {
   "t": "Pretérito perfeito: ir e ser",
-  "x": "\"ir\" e \"ser\" têm uma única forma no passado: \"fui\", \"foi\", \"fomos\", \"foram\". O contexto decide: \"Eu fui ao cinema\" (ir) e \"Ele foi simpático\" (ser). \"foi\" não leva acento. Exemplos: \"Ontem eu fui ao cinema.\", \"Nós fomos à praia no domingo.\""
+  "x": "\"ir\" e \"ser\" compartilham uma só forma de passado: \"fui\", \"foi\", \"fomos\", \"foram\". O contexto decide: \"Eu fui ao cinema\" (ida) e \"Ele foi simpático\" (ser). \"foi\" não leva acento. Erro comum: acrescentar acento, como em \"fói\"; diga \"foi\", não \"fói\". Dica: \"você\", \"ele\" e \"ela\" levam \"foi\", e uma viagem usa \"a\": \"fomos à praia\" junta \"a\" + \"a\" com crase, enquanto antes de substantivo masculino se usa \"ao\": \"fui ao mercado\". Exemplos: \"Ontem eu fui ao cinema.\", \"Nós fomos à praia no domingo.\", \"Eles foram ao mercado.\""
  },
  "pret-fazer-ter": {
   "t": "Pretérito perfeito: fazer, ter, estar",
-  "x": "Raízes irregulares: \"fazer\" dá \"fiz, fez, fizemos, fizeram\"; \"ter\" dá \"tive, teve, tivemos, tiveram\"; \"estar\" dá \"estive, esteve, estivemos\". Esses verbos têm raiz própria e a primeira pessoa não leva acento, e as demais seguem o padrão \"-e\". Exemplos: \"Ontem eu fiz o jantar.\", \"Ela teve muito trabalho.\""
+  "x": "Raízes irregulares: \"fazer\" dá \"fiz, fez, fizemos, fizeram\"; \"ter\" dá \"tive, teve, tivemos, tiveram\"; \"estar\" dá \"estive, esteve, estivemos\". Seguem o padrão em \"-e\", sem acento na primeira pessoa. Erro comum: tratá-los como regulares, como em \"Eu fazi\" ou \"Eu tivi\"; diga \"Eu fiz\" e \"Eu tive\". Dica: a raiz muda em todas as formas, então aprenda cada verbo como um bloco: \"fiz\", \"tive\", \"estive\". A forma \"você\" termina em \"-e\" ou \"-z\": \"fez\", \"teve\", \"esteve\". Exemplos: \"Ontem eu fiz o jantar.\", \"Ela teve muito trabalho.\", \"Nós estivemos em casa.\""
  },
  "imperfect": {
   "t": "Pretérito imperfeito: hábitos no passado",
-  "x": "O imperfeito descreve hábitos, situações em andamento no passado e descrições. Terminações: -ar: -ava, -ava, -ávamos, -avam; -er/-ir: -ia, -ia, -íamos, -iam. Equivale a 'costumava' ou 'estava fazendo'. Exemplos: \"Meu avô contava histórias todas as noites.\", \"Nós morávamos perto da praia.\""
+  "x": "O imperfeito descreve hábitos, situações em andamento e descrições no passado. Terminações: verbos em -ar levam -ava, -ava, -ávamos, -avam; verbos em -er/-ir levam -ia, -ia, -íamos, -iam. Corresponde ao inglês 'used to' ou 'was ...ing' e não diz que a ação terminou. Erro comum: usar o perfeito para um hábito, como em \"Eu brinquei na rua todo dia\"; diga \"Eu brincava na rua todo dia\". Dica: \"sempre\", \"todos os dias\" e \"naquela época\" costumam sinalizá-lo. Exemplos: \"Meu avô contava histórias todas as noites.\", \"Nós morávamos perto da praia.\""
  },
  "imperfect-irregular": {
   "t": "Imperfeito: ser, ter, ir, vir, pôr",
-  "x": "Só quatro verbos são irregulares no imperfeito: \"ser\" (era, éramos), \"ter\" (tinha), \"vir\" (vinha) e \"pôr\" (punha). \"ir\" é regular: \"ia, íamos\". Atenção ao acento em \"íamos\" e \"éramos\". Exemplos: \"Eu era muito tímido.\", \"Ela tinha um cachorro grande.\""
+  "x": "Só quatro verbos são irregulares no imperfeito: \"ser\" (era, éramos), \"ter\" (tinha), \"vir\" (vinha) e \"pôr\" (punha). \"ir\" é regular: \"ia, íamos\". Note o acento em \"íamos\" e \"éramos\": cai na vogal antes de \"-mos\". Erro comum: formar o verbo a partir do presente, como em \"Eu seia\" ou \"Ele tenia\"; diga \"Eu era\" e \"Ele tinha\". Dica: as outras pessoas de \"ser\" são \"era\", \"eram\" e \"éramos\", nunca \"-ia\". Exemplos: \"Eu era muito tímido.\", \"Ela tinha um cachorro grande.\", \"Nós íamos à escola a pé.\""
  },
  "preterite-vs-imperfect": {
   "t": "Perfeito e imperfeito na mesma frase",
-  "x": "Use o imperfeito para o cenário ou uma ação em andamento, e o perfeito para um fato concluído que a interrompe: \"Eu estava em casa quando você ligou\". O perfeito também enumera etapas concluídas. É comum confundir os dois. Exemplos: \"Enquanto ela cozinhava, ele leu o jornal.\", \"Choveu muito, mas nós saímos.\""
+  "x": "Use o imperfeito para o cenário ou uma ação em andamento, e o perfeito para um fato concluído que a interrompe: \"Eu estava em casa quando você ligou\". O perfeito também lista etapas concluídas numa história. Quem fala inglês costuma misturá-los. Erro comum: usar o perfeito para o cenário, como em \"Eu estive em casa quando você ligou\"; diga \"Eu estava em casa quando você ligou\". Dica: \"enquanto\" costuma ir com o imperfeito, e \"de repente\" com o perfeito. Exemplos: \"Enquanto ela cozinhava, ele leu o jornal.\", \"Choveu muito, mas nós saímos.\", \"Eu dormia quando o telefone tocou.\""
  },
  "ter-que-precisar": {
   "t": "Ter que / precisar de",
-  "x": "\"ter que\" + infinitivo expressa obrigação: \"Eu tenho que estudar\". \"Precisar de\" + infinitivo ou substantivo expressa necessidade. No Brasil, \"ter de\" é mais formal. Não omita o \"que\". Exemplos: \"Nós temos que sair agora.\", \"Você precisa descansar.\""
+  "x": "\"ter que\" + infinitivo expressa obrigação: \"Eu tenho que estudar\". \"Precisar de\" + infinitivo ou substantivo indica necessidade. No Brasil \"ter de\" é mais formal. Não omita \"que\". Erro comum: omitir a palavra de ligação, como em \"Eu tenho estudar\"; diga \"Eu tenho que estudar\". Dica: com substantivo, \"precisar\" sempre leva \"de\": \"Eu preciso de ajuda\", e também é comum com infinitivo: \"Você precisa descansar\". Exemplos: \"Nós temos que sair agora.\", \"Você precisa descansar.\", \"Ele precisa de um dicionário.\""
  },
  "dever-poder": {
   "t": "Dever e poder",
-  "x": "\"dever\" + infinitivo dá conselho ou forte probabilidade: \"Você deve beber mais água\", \"Eles devem chegar às oito\". \"Poder\" dá permissão ou capacidade: \"Posso entrar?\". \"Dever\" também significa 'ter uma dívida' quando usado com substantivo. Exemplos: \"Você deve beber mais água.\", \"Posso entrar?\""
+  "x": "\"dever\" + infinitivo dá conselho ou forte probabilidade: \"Você deve beber mais água\", \"Eles devem chegar às oito\". \"Poder\" dá permissão ou capacidade: \"Posso entrar?\". Não confunda \"dever\" com 'ter dívida', sentido que também existe com substantivo. Erro comum: acrescentar \"de\" ou \"que\" depois de \"dever\", como em \"Você deve de beber\"; diga \"Você deve beber\". Dica: para um pedido educado use \"poder\" na pergunta: \"Você pode me ajudar?\". Exemplos: \"Você deve beber mais água.\", \"Posso entrar?\", \"Eu devo dinheiro ao meu irmão.\""
  },
  "comparatives-irregular": {
   "t": "Melhor, pior, maior, menor",
-  "x": "Quatro adjetivos têm comparativo irregular: \"bom\" vira \"melhor\", \"mau\" vira \"pior\", \"grande\" vira \"maior\", \"pequeno\" vira \"menor\". Não diga \"mais bom\" nem \"mais grande\". Use \"do que\" para o segundo termo. Exemplos: \"Este restaurante é melhor do que aquele.\", \"Meu irmão é menor do que eu.\""
+  "x": "Quatro adjetivos são irregulares: \"bom\" vira \"melhor\", \"mau\" vira \"pior\", \"grande\" vira \"maior\", \"pequeno\" vira \"menor\". Não diga \"mais bom\" nem \"mais grande\". Use \"do que\" para o segundo termo. Erro comum: \"mais bom que\"; diga \"melhor do que\". Dica: \"melhor\" e \"pior\" também comparam advérbios, como em \"Ela canta melhor do que eu\", e o plural só acrescenta \"-es\": \"melhores\", \"piores\", \"maiores\", \"menores\". Exemplos: \"Este restaurante é melhor do que aquele.\", \"Meu irmão é menor do que eu.\", \"Hoje o trânsito está pior.\""
  },
  "superlative": {
   "t": "O mais / o menos",
-  "x": "Use artigo + \"mais/menos\" + adjetivo: \"a mais inteligente\". \"De\" introduz o grupo: \"da turma\". Com as formas irregulares, mantém-se \"o melhor\", \"o pior\". Não repita \"mais\" depois do artigo. Exemplos: \"Ela é a mais inteligente da turma.\", \"Este é o melhor filme do ano.\""
+  "x": "Use artigo + \"mais/menos\" + adjetivo: \"a mais inteligente\". \"De\" introduz o grupo: \"da turma\". Com formas irregulares, mantenha \"o melhor\", \"o pior\". Não repita \"mais\" depois do artigo. Erro comum: usar \"em\" para o grupo, como em \"a mais inteligente na turma\"; diga \"a mais inteligente da turma\". Dica: o artigo concorda com o substantivo em gênero e número, e o adjetivo também: \"as mais caras\". Exemplos: \"Ela é a mais inteligente da turma.\", \"Este é o melhor filme do ano.\", \"Eles são os menos cansados.\""
  },
  "direct-object-pronouns": {
   "t": "Pronomes objeto: me, te, nos",
-  "x": "\"me\", \"te\" e \"nos\" substituem o objeto direto de 'eu', 'você' e 'nós' e, no Brasil, geralmente vêm antes do verbo: \"Eu te amo\". Com \"você\", muitos brasileiros usam \"te\", e \"o/a\" soa mais formal. Exemplos: \"Ela me viu no mercado.\", \"Você nos ajudou muito.\""
+  "x": "\"me\", \"te\" e \"nos\" substituem o objeto direto de primeira e segunda pessoa e, no Brasil, costumam vir antes do verbo: \"Eu te amo\". Com \"você\" muitos brasileiros usam \"te\" ou dizem \"o/a\" em registro mais formal. Erro comum: pôr o clítico depois de um verbo simples, como em \"Eu amo te\"; diga \"Eu te amo\". Dica: na frase negativa o pronome fica antes do verbo: \"Ela não me viu\". Exemplos: \"Ela me viu no mercado.\", \"Você nos ajudou muito.\", \"Eu te ligo amanhã.\""
  },
  "indirect-object": {
   "t": "Objeto indireto: me, te, lhe, para ele",
-  "x": "\"me\" e \"te\" também funcionam como objeto indireto: \"Ela me deu um livro\". Para 'a ele/ela', os brasileiros preferem \"para ele/ela\" a \"lhe\". O pronome vem antes do verbo, ou entre \"ir\" e o infinitivo. Exemplos: \"Eu vou escrever para ele.\", \"Você pode me emprestar a caneta?\""
+  "x": "\"me\" e \"te\" também funcionam como objeto indireto: \"Ela me deu um livro\". Para 'a ele/ela' os brasileiros preferem \"para ele/ela\" a \"lhe\". O pronome vai antes do verbo, ou entre \"ir\" e o infinitivo. Erro comum: pô-lo depois do verbo, como em \"Ela deu me um livro\"; diga \"Ela me deu um livro\". Dica: na fala, \"lhe\" soa formal, então \"Eu dei o livro para ela\" é a escolha natural. Exemplos: \"Eu vou escrever para ele.\", \"Você pode me emprestar a caneta?\", \"Ele me mandou uma mensagem.\""
  },
  "possessive-dele": {
   "t": "Dele, dela, deles: posse",
-  "x": "Para evitar a ambiguidade de \"seu\", use \"de\" + pronome: \"dele\", \"dela\", \"deles\", \"delas\". Vem depois do substantivo e concorda com o possuidor, e não com a coisa possuída: \"a casa dela\". Exemplos: \"O carro dele é azul.\", \"A casa deles fica longe.\""
+  "x": "Para evitar a ambiguidade de \"seu\", use \"de\" + pronome: \"dele\", \"dela\", \"deles\", \"delas\". Vai depois do substantivo e concorda com o possuidor, não com a coisa possuída: \"a casa dela\". Erro comum: usar \"seu\" quando o possuidor é uma terceira pessoa e não está claro, como em \"seu carro\"; diga \"o carro dele\". Dica: \"dele\" é \"de\" + \"ele\", então com \"ela\" se tem \"dela\", e o substantivo mantém seu próprio artigo. Exemplos: \"O carro dele é azul.\", \"A casa deles fica longe.\", \"Os livros dela estão na mesa.\""
  },
  "por-vs-para": {
   "t": "Por e para",
-  "x": "\"para\" indica destinatário, finalidade ou destino: \"Este presente é para você\". \"Por\" indica causa, troca e passagem: \"Obrigado por tudo\", \"passamos por Portugal\". Cuidado para não confundir as duas preposições. Exemplos: \"Este presente é para você.\", \"Nós viajamos por Portugal.\""
+  "x": "\"para\" indica destinatário, finalidade ou destino: \"Este presente é para você\". \"Por\" indica causa, troca e passagem: \"Obrigado por tudo\", \"passamos por Portugal\". O inglês 'for' pode ser um ou outro. Erro comum: usar \"por\" para o destinatário, como em \"Este presente é por você\"; diga \"Este presente é para você\". Dica: \"por\" também indica preço ou troca, \"pago por isso\", e \"para\" indica prazo, \"para amanhã\". Exemplos: \"Este presente é para você.\", \"Nós viajamos por Portugal.\", \"Obrigado por tudo.\""
  },
  "prep-com-sem": {
   "t": "Com e sem",
-  "x": "\"com\" indica companhia ou meio e \"sem\" indica ausência. Aceitam substantivos ou infinitivo: \"sem fazer barulho\". \"Comigo\", \"contigo\", \"conosco\" são formas especiais com \"com\". Não use artigo depois de \"sem\" quando o substantivo é genérico. Exemplos: \"Eu bebo café sem açúcar.\", \"Ela mora com os pais.\""
+  "x": "\"com\" indica companhia, \"sem\" ausência. Levam substantivos ou infinitivo: \"sem fazer barulho\". \"Comigo\", \"contigo\", \"conosco\" são formas especiais com \"com\". Não acrescente artigo depois de \"sem\" quando o substantivo é geral. Erro comum: \"com eu\" ou \"com nós\"; diga \"comigo\" e \"conosco\". Dica: \"sem\" + infinitivo equivale ao inglês 'without' + -ing, e o contrário de \"sem\" nos cardápios é \"com\": \"café com leite\". Exemplos: \"Eu bebo café sem açúcar.\", \"Ela mora com os pais.\", \"Ele saiu sem falar.\""
  },
  "ha-tempo": {
   "t": "Há + tempo: duração",

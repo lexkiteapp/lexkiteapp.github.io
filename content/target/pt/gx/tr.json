@@ -1,231 +1,231 @@
 {
  "ser-identity": {
   "t": "Ser: kimlik ve meslek",
-  "x": "\"ser\" kimlik, meslek, uyruk ve kalıcı özellikler için 'olmak' demektir: \"eu sou\", \"você é\", \"nós somos\", \"eles são\". Meslekten önce tanımlık gelmez: \"Ela é médica\", \"uma médica\" değil. Burada \"estar\" kullanmayın. Örnekler: \"Eu sou estudante.\", \"Ela é médica.\""
+  "x": "\"ser\", kimlik, meslek, uyruk ve kalıcı özellikler için 'olmak' demektir: \"eu sou\", \"você é\", \"nós somos\", \"eles são\". Meslekten önce artikel kullanılmaz: \"Ela é médica\", \"uma médica\" değil. Burada \"estar\" kullanmayın; \"estar\" durum ve yer içindir. Sık hata: meslek için \"estar\", örneğin \"Ela está médica\"; \"Ela é médica\" deyin. İpucu: \"ser\" zaman ve kökeni de bildirir. Örnekler: \"Eu sou estudante.\", \"Ela é médica.\", \"Nós somos de Hanói.\""
  },
  "ser-origin": {
   "t": "Ser + de: köken",
-  "x": "Birinin nereli olduğunu söylemek için \"ser\" + \"de\" kullanılır: \"Eu sou do Brasil\", \"Ela é de Lisboa\". \"de\" ülke adlarının tanımlığıyla birleşir: \"do Brasil\", \"da Argentina\", \"dos Estados Unidos\". Şehirler genellikle tanımlık almaz. Soru: \"De onde você é?\". Örnekler: \"Eu sou do Brasil.\", \"Eles são da Argentina.\""
+  "x": "Birinin nereli olduğunu \"ser\" + \"de\" ile söyleyin: \"Eu sou do Brasil\", \"Ela é de Lisboa\". \"de\", ülke artikeliyle birleşir: \"do Brasil\", \"da Argentina\", \"dos Estados Unidos\". Şehirler genelde artikelsiz gelir. Soru: \"De onde você é?\". Sık hata: köken için \"estar\", örneğin \"Eu estou do Brasil\"; \"Eu sou do Brasil\" deyin, çünkü köken kalıcı bir olgudur. İpucu: uyruk da \"ser\" alır: \"Ela é brasileira\". Örnekler: \"Eu sou do Brasil.\", \"Eles são da Argentina.\", \"Você é de São Paulo?\""
  },
  "estar-location": {
   "t": "Estar: yer",
-  "x": "\"estar\" bir şeyin ya da birinin şu anda nerede olduğunu söyler: \"eu estou\", \"você está\", \"nós estamos\", \"eles estão\". Yer sabit olsa bile yer bildirmek için kullanılır. \"em\" ile birleşir: \"na mesa\", \"em casa\". Soru: \"Onde você está?\". Örnekler: \"O livro está na mesa.\", \"Meus pais estão em casa.\""
+  "x": "\"estar\", bir şeyin veya birinin şu an nerede olduğunu söyler: \"eu estou\", \"você está\", \"nós estamos\", \"eles estão\". Sabit olsa bile yer için kullanılır. \"em\" ile birleşir: \"na mesa\", \"em casa\". Soru: \"Onde você está?\". Sık hata: bir eşyanın yeri için \"ser\", örneğin \"O livro é na mesa\"; \"O livro está na mesa\" deyin. İpucu: etkinlikler istisnadır ve \"ser\" alır: \"A festa é em casa\". Örnekler: \"O livro está na mesa.\", \"Meus pais estão em casa.\", \"Onde você está agora?\""
  },
  "estar-state": {
   "t": "Estar: durumlar ve duygular",
-  "x": "\"estar\" geçici durumları ve duyguları anlatır: \"Eu estou cansado\", \"Ela está feliz\". Kalıcı özellikler için \"ser\" ile karşılaştırın. Açlık, susuzluk, üşüme ve korku \"estar com\" ile söylenir: \"Nós estamos com fome\". Sıfatlar özneyle uyum sağlar. Örnekler: \"Eu estou cansado hoje.\", \"Nós estamos com fome.\""
+  "x": "\"estar\", geçici durum ve duyguları anlatır: \"Eu estou cansado\", \"Ela está feliz\". Kalıcı özellikler için \"ser\" ile karşılaştırın: \"Ela é alta\". Açlık, susuzluk, soğuk ve korku \"estar com\" ile söylenir: \"Nós estamos com fome\". Sıfatlar özneye uyar: \"Ela está cansada\". Sık hata: \"com\" düşürmek, örneğin \"Eu estou fome\"; \"Eu estou com fome\" deyin. İpucu: \"estar com\", \"sono\", \"pressa\" ve \"calor\" için de geçerlidir. Örnekler: \"Eu estou cansado hoje.\", \"Nós estamos com fome.\", \"Ela está com frio.\""
  },
  "ter-have": {
   "t": "Ter: sahiplik",
-  "x": "\"ter\" 'sahip olmak' demektir: \"eu tenho\", \"você tem\", \"nós temos\", \"eles têm\" (çoğulda düzeltme işareti vardır, tekilde yoktur). Sahipliği ve aileyi anlatır. Olumsuz: \"Eu não tenho carro\". Örnekler: \"Eu tenho dois irmãos.\", \"Ela tem um carro novo.\""
+  "x": "\"ter\" 'sahip olmak' demektir: \"eu tenho\", \"você tem\", \"nós temos\", \"eles têm\" (çoğulda şapka vardır, tekilde yoktur). Sahiplik ve aileyi gösterir. Olumsuz: \"Eu não tenho carro\". \"ser\" veya \"estar\" ile karıştırmayın; bunlar sahiplik bildirmez. Sık hata: çoğulu şapkasız yazmak, örneğin \"eles tem\"; \"eles têm\" deyin. İpucu: \"ter que\" + mastar zorunluluk bildirir: \"Eu tenho que estudar\". Örnekler: \"Eu tenho dois irmãos.\", \"Ela tem um carro novo.\", \"Eles têm uma casa grande.\""
  },
  "ter-age": {
   "t": "Ter: yaş",
-  "x": "Portekizce yaş \"ter\" (sahip olmak) ile söylenir, asla \"ser\" ile değil: \"Meu irmão tem dez anos\". Soru: \"Quantos anos você tem?\". \"anos\" sözcüğü cümlede kalır. Türkçedeki 'yirmi beş yaşındayım' Portekizcede 'yirmi beş yılım var' olur. Örnekler: \"Eu tenho vinte e cinco anos.\", \"Quantos anos você tem?\""
+  "x": "Portekizce'de yaş \"ter\" (sahip olmak) ile söylenir, asla \"ser\" ile değil: \"Meu irmão tem dez anos\". Soru: \"Quantos anos você tem?\". \"anos\" kelimesi hep cümlede kalır; yani 'ben 25 yaşındayım' aslında 'benim 25 yaşım var' olur. Sık hata: yaş için \"ser\", örneğin \"Eu sou vinte e cinco anos\"; \"Eu tenho vinte e cinco anos\" deyin. İpucu: bebeklerde ay sayılır: \"Ela tem seis meses\". Örnekler: \"Eu tenho vinte e cinco anos.\", \"Quantos anos você tem?\", \"Meu filho tem três anos.\""
  },
  "definite-articles": {
   "t": "Belirli tanımlıklar: o, a, os, as",
-  "x": "\"o\" (eril), \"a\" (dişil), \"os\" ve \"as\" (çoğul) 'the' anlamına gelir ve isimle uyum sağlar. Portekizce bunları iyelik sözcüklerinden ve genel kavramlardan önce de kullanır: \"O meu irmão\", \"Eu gosto da música\". İngilizcedeki gibi atlamayın. Örnekler: \"O livro está aqui.\", \"As meninas estão na escola.\""
+  "x": "\"o\" (eril), \"a\" (dişil), \"os\" ve \"as\" (çoğul) 'the' anlamına gelir ve isimle uyuşur. İyelik sözcüklerinden önce ve genel kavramlarda da kullanılır: \"O meu irmão\", \"Eu gosto da música\". İngilizcedeki gibi düşürmeyin; Brezilya'da iyelikten önceki artikel isteğe bağlıdır, bu yüzden \"meu irmão\" da doğrudur. Sık hata: \"de\" + \"a\" birleşmemesi, örneğin \"gosto de a música\"; \"gosto da música\" deyin. İpucu: soyut isimler özne olunca artikel alır: \"A vida é boa\". Örnekler: \"O livro está aqui.\", \"As meninas estão na escola.\", \"A vida é boa.\""
  },
  "indefinite-articles": {
   "t": "Belirsiz tanımlıklar: um, uma",
-  "x": "\"um\" (eril) ve \"uma\" (dişil) 'bir' anlamına gelir. Çoğulları \"uns\" ve \"umas\" 'bazı' demektir. Yeni bir şeyi tanıtırlar: \"Eu tenho um cachorro\". \"em\" ile birleştiklerinde \"num\", \"numa\" olur. Örnekler: \"Ela comprou uma bolsa.\", \"Ele mora em uma cidade pequena.\""
+  "x": "\"um\" (eril) ve \"uma\" (dişil) 'bir' anlamına gelir. Çoğul \"uns\" ve \"umas\" 'bazı' demektir. Yeni bir şeyi tanıtır: \"Eu tenho um cachorro\". \"em\" sonrasında birleşir: \"num\", \"numa\". Sık hata: yanlış cinsiyet, örneğin \"um bolsa\"; \"uma bolsa\" deyin. İpucu: \"ser\" sonrası meslek artikelsiz gelir, ama sıfat gelince artikel geri döner: \"Ele é professor\", \"Ele é um professor ótimo\". Örnekler: \"Ela comprou uma bolsa.\", \"Ele mora em uma cidade pequena.\", \"Eu tenho uns amigos aqui.\""
  },
  "gender-agreement": {
   "t": "Cinsiyet uyumu",
-  "x": "Her isim ya eril ya dişildir; tanımlıklar ve sıfatlar buna uymalıdır. -o ile biten isimler çoğunlukla eril, -a ile bitenler dişildir: \"o carro novo\", \"a casa bonita\". -o ile biten sıfatlar -a olur; -e veya -l ile bitenler tek biçimli kalır: \"grande\", \"azul\". \"o mapa\", \"a mão\" gibi istisnalara dikkat edin. Örnekler: \"A casa é bonita.\", \"O carro é novo.\""
+  "x": "Her isim eril veya dişildir; artikel ve sıfatlar uyum sağlar. -o ile bitenler genelde eril, -a ile bitenler dişildir: \"o carro novo\", \"a casa bonita\". -o sıfatlar -a olur; -e veya -l ile bitenler tek biçimlidir: \"grande\", \"azul\". \"o mapa\", \"a mão\" gibi istisnalara dikkat. Sık hata: -a yüzünden \"mapa\"yı dişil yapmak, örneğin \"a mapa\"; \"o mapa\" deyin. İpucu: -ção ve -dade ile biten isimler dişildir: \"a lição\", \"a cidade\". Örnekler: \"A casa é bonita.\", \"O carro é novo.\", \"O mapa é grande.\""
  },
  "plural-s": {
   "t": "Çoğul: -s, -es, -ões",
-  "x": "Ünlüden sonra -s eklenir: \"livro, livros\". r, z veya s'den sonra -es eklenir: \"flor, flores\"; \"lugar, lugares\". -ão ile bitenler değişir: \"mão, mãos\", \"pão, pães\", \"lição, lições\". -l ile bitenler değişir: \"animal, animais\". Tanımlık ve sıfat da çoğul olur. Örnekler: \"Eu tenho dois livros.\", \"Ela comprou três flores.\""
+  "x": "Ünlüden sonra -s ekleyin: \"livro, livros\". r, z veya s sonrası -es ekleyin: \"flor, flores\"; \"lugar, lugares\". -ão ile bitenler değişir: \"mão, mãos\", \"pão, pães\", \"lição, lições\". -l ile bitenler değişir: \"animal, animais\". Artikel ve sıfat da çoğul olur. Sık hata: sayıdan sonra tekil bırakmak, örneğin \"dois livro\"; \"dois livros\" deyin. İpucu: -m ile bitenler -ns olur: \"homem, homens\". Örnekler: \"Eu tenho dois livros.\", \"Ela comprou três flores.\", \"Os homens são altos.\""
  },
  "pres-ar": {
   "t": "Şimdiki zaman: -ar fiilleri",
-  "x": "-ar atılır ve -o, -a, -amos, -am eklenir: \"falar\" fiilinden \"eu falo\", \"você fala\", \"nós falamos\", \"eles falam\" çıkar. Alışkanlıklar ve gerçekler için kullanılır. Yakın şimdiyi anlatmak için de kullanılır: \"Ela trabalha num banco\". Örnekler: \"Eu falo português.\", \"Nós estudamos à noite.\""
+  "x": "-ar atılır ve -o, -a, -amos, -am eklenir: \"falar\" için \"eu falo\", \"você fala\", \"nós falamos\", \"eles falam\". Alışkanlık, gerçek ve şu an olan şeyler için kullanılır. Yakın şimdi için de: \"Ela trabalha num banco\". -er sonu \"-emos\" ile karşılaştırın, örneğin \"nós comemos\". Sık hata: öznenin ardından mastar bırakmak, örneğin \"Eu falar português\"; \"Eu falo português\" deyin. İpucu: \"a gente\", \"você\" biçimini alır: \"a gente fala\". Örnekler: \"Eu falo português.\", \"Nós estudamos à noite.\", \"Eles falam inglês.\""
  },
  "pres-er": {
   "t": "Şimdiki zaman: -er fiilleri",
-  "x": "-er atılır ve -o, -e, -emos, -em eklenir: \"comer\" fiilinden \"eu como\", \"você come\", \"nós comemos\", \"eles comem\" çıkar. Aynı kalıp \"beber\", \"aprender\", \"vender\" için de geçerlidir. \"-emos\" ekini -ar fiillerinin \"-amos\" ekiyle karıştırmayın. Örnekler: \"Eu como arroz todo dia.\", \"Nós aprendemos português.\""
+  "x": "-er atılır ve -o, -e, -emos, -em eklenir: \"comer\" için \"eu como\", \"você come\", \"nós comemos\", \"eles comem\". \"beber\", \"aprender\", \"vender\" de aynı. \"-emos\" ile -ar sonu \"-amos\" karıştırılmasın. Sık hata: -ar sonunu kullanmak, örneğin \"nós comamos\"; \"nós comemos\" deyin. İpucu: grubu yalnızca -e- ünlüsü belli eder; bu yüzden \"você come\" ve \"eles comem\", \"você fala\" ve \"eles falam\" biçimlerinden farklıdır. Örnekler: \"Eu como arroz todo dia.\", \"Nós aprendemos português.\", \"Ela bebe água.\""
  },
  "pres-ir": {
   "t": "Şimdiki zaman: -ir fiilleri",
-  "x": "-ir atılır ve -o, -e, -imos, -em eklenir: \"abrir\" fiilinden \"eu abro\", \"você abre\", \"nós abrimos\", \"eles abrem\" çıkar. -er fiillerinden yalnızca \"nós\" biçimi (\"-imos\") farklıdır. Bazı fiillerin gövdesi değişir: \"eu durmo\". Örnekler: \"Eu abro a janela.\", \"Ela parte cedo.\""
+  "x": "-ir atılır ve -o, -e, -imos, -em eklenir: \"abrir\" için \"eu abro\", \"você abre\", \"nós abrimos\", \"eles abrem\". -er fiillerinden yalnızca \"nós\" biçimi (\"-imos\") ayrılır. Bazı fiiller kök değiştirir: \"eu durmo\". Sık hata: -ir fiillerine -er sonu vermek, örneğin \"nós abremos\"; \"nós abrimos\" deyin. İpucu: \"dormir\" yalnızca \"eu\" biçiminde değişir: \"eu durmo\", ama \"você dorme\", \"nós dormimos\". Örnekler: \"Eu abro a janela.\", \"Ela parte cedo.\", \"Nós dormimos tarde.\""
  },
  "pres-ir-irregular": {
   "t": "Ir: şimdiki zaman",
-  "x": "\"ir\" 'gitmek' demektir ve düzensizdir: \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\". Yön için \"a\" kullanılır: \"vou ao mercado\", \"vai à escola\". Konuşmada \"ir\" + \"em\" yanlıştır; \"ir a\" ya da \"ir para\" deyin. Örnekler: \"Eu vou ao mercado.\", \"Ela vai à escola de ônibus.\""
+  "x": "\"ir\" 'gitmek' demektir ve düzensizdir: \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\". Yön için \"a\" kullanın: \"vou ao mercado\", \"vai à escola\". Yer bildiren \"estar\" ile karşılaştırın: \"Eu estou em casa\", ama \"Eu vou para casa\". Sık hata: dikkatli konuşmada \"ir\" + \"em\" yanlıştır, örneğin \"Eu vou em casa\"; \"ir a\" veya \"ir para\" deyin. İpucu: \"ir\" + mastar yakın geleceği bildirir: \"Eu vou estudar\". Örnekler: \"Eu vou ao mercado.\", \"Ela vai à escola de ônibus.\""
  },
  "pres-fazer": {
   "t": "Fazer: şimdiki zaman",
-  "x": "\"fazer\" 'yapmak' ya da 'etmek' demektir: \"eu faço\" (cedilla ile), \"você faz\", \"nós fazemos\", \"eles fazem\". Hava ve zaman ifadelerinde de geçer: \"faz frio\", \"faz dois anos\". Örnekler: \"Eu faço café todas as manhãs.\", \"O que você faz aos domingos?\""
+  "x": "\"fazer\" 'yapmak' demektir: \"eu faço\" (cedilla ile), \"você faz\", \"nós fazemos\", \"eles fazem\". Hava ve zaman ifadelerinde de geçer: \"faz frio\", \"faz dois anos\". İnsanlar ise \"estar com\" ile üşür: \"Eu estou com frio\". Sık hata: birinci kişiyi düzenlemek, örneğin \"eu fazo\"; \"eu faço\" deyin. İpucu: \"faz\" + süre + \"que\", ne kadardır olduğunu söyler: \"Faz dois anos que moro aqui\". Örnekler: \"Eu faço café todas as manhãs.\", \"O que você faz aos domingos?\""
  },
  "pres-poder": {
   "t": "Poder: şimdiki zaman",
-  "x": "\"poder\" 'yapabilmek' ya da 'izinli olmak' demektir: \"eu posso\", \"você pode\", \"nós podemos\", \"eles podem\". Ardından gelen fiil mastar kalır: \"Posso entrar?\". Yetenek, izin ve kibar rica bildirir. Örnekler: \"Eu posso ajudar você.\", \"Nós podemos sair agora.\""
+  "x": "\"poder\" 'yapabilmek, izin' demektir: \"eu posso\", \"você pode\", \"nós podemos\", \"eles podem\". Sonraki fiil mastarda kalır: \"Posso entrar?\". Yetenek, izin ve nazik rica bildirir. Sık hata: iki fiili de çekimlemek, örneğin \"Eu posso ajudo\"; \"Eu posso ajudar\" deyin, \"Eu posso ajudo\" değil. İpucu: daha yumuşak rica için \"poderia\": \"Você poderia repetir?\". Örnekler: \"Eu posso ajudar você.\", \"Nós podemos sair agora.\", \"Vocês podem esperar aqui.\""
  },
  "pres-querer": {
   "t": "Querer: şimdiki zaman",
-  "x": "\"querer\" 'istemek' demektir: \"eu quero\", \"você quer\", \"nós queremos\", \"eles querem\". Bir isimle ya da mastarla kullanılır: \"Eu quero um copo de água\", \"Ela quer viajar\". Kibarlık için bunun yerine \"queria\" kullanın (bkz. kibar rica). Örnekler: \"Eu quero um copo de água.\", \"Nós queremos comer pizza.\""
+  "x": "\"querer\" 'istemek' demektir: \"eu quero\", \"você quer\", \"nós queremos\", \"eles querem\". İsim veya mastarla kullanılır: \"Eu quero um copo de água\", \"Ela quer viajar\". Nezaket için \"queria\" kullanın (bkz. kibar rica); 'istiyorum'dan yumuşak gelir. Sık hata: mastardan önce \"de\" eklemek, örneğin \"Eu quero de viajar\"; \"Eu quero viajar\" deyin, \"Eu quero de viajar\" değil. İpucu: sorularda fiil aynı kalır: \"Você quer café?\". Örnekler: \"Eu quero um copo de água.\", \"Nós queremos comer pizza.\""
  },
  "negation-nao": {
   "t": "Olumsuzluk: não",
-  "x": "\"não\" fiilden önce gelir: \"Eu não gosto de café\". İngilizcedeki 'do' gibi bir yardımcı fiil yoktur. Çifte olumsuzluk normaldir: \"Eu não vi ninguém\", \"Não tem nada\". Kısa cevap: \"Não, obrigado\". Örnekler: \"Ela não trabalha hoje.\", \"Nós não temos tempo.\""
+  "x": "\"não\", fiilden önce gelir: \"Eu não gosto de café\". İngilizcedeki 'do' gibi yardımcı fiil yoktur. Çift olumsuzluk normaldir: \"Eu não vi ninguém\", \"Não tem nada\". Kısa cevap: \"Não, obrigado\". Sık hata: \"não\"u fiilden sonra koymak, örneğin \"Eu gosto não\"; \"Eu não gosto\" deyin, \"Eu gosto não\" değil. İpucu: nesne zamirleri \"não\"dan sonra gelir: \"Eu não te vi\". Örnekler: \"Ela não trabalha hoje.\", \"Nós não temos tempo.\", \"Eu não sei.\""
  },
  "yes-no-questions": {
   "t": "Evet/hayır soruları",
-  "x": "Düz cümle sırası korunur ve ses yükseltilir ya da \"?\" konur: \"Você fala inglês?\". Devrik sıra ve yardımcı fiil gerekmez. Konuşmada \"né?\" eklenebilir. Fiille cevap verilir: \"Falo, sim\" ya da \"Não falo\". Örnekler: \"Você mora em São Paulo?\", \"Vocês gostam de música?\""
+  "x": "Önerme sırasını koruyun ve sesi yükseltin ya da \"?\" ekleyin: \"Você fala inglês?\". Devrik cümle ve yardımcı fiil gerekmez. Konuşmada \"né?\" ekleyebilirsiniz. Fiille cevaplayın: \"Falo, sim\" veya \"Não falo\". Sık hata: İngilizce 'Do you speak' gibi sırayı çevirmek, yani \"Fala você inglês?\"; \"Você fala inglês?\" deyin, \"Fala você inglês?\" değil. İpucu: yalnız \"Sim\" de olur, ama fiili tekrarlamak daha doğal durur. Örnekler: \"Você mora em São Paulo?\", \"Vocês gostam de música?\""
  },
  "question-words": {
   "t": "Soru sözcükleri: o que, onde, quem",
-  "x": "\"o que\" 'ne', \"onde\" 'nerede', \"quem\" 'kim' demektir. Başa gelirler: \"Onde você mora?\", \"O que você quer comer?\". Sorunun sonunda \"o que\" \"o quê\" olur. \"Quem\" çoğulda değişmez. Örnekler: \"Quem é aquele homem?\", \"Onde você está?\""
+  "x": "\"o que\" 'ne', \"onde\" 'nerede', \"quem\" 'kim' demektir. Başa gelirler: \"Onde você mora?\", \"O que você quer comer?\". Sorunun sonunda \"o que\", \"o quê\" olur. \"Quem\" çoğulda değişmez. Sık hata: sondaki şapkayı düşürmek, örneğin \"Você disse o que?\"; \"Você disse o quê?\" deyin, \"Você disse o que?\" değil. İpucu: \"onde\" yeri sorar, \"aonde\" hareketle gelir: \"Aonde você vai?\". Örnekler: \"Quem é aquele homem?\", \"Onde você está?\""
  },
  "question-words-2": {
   "t": "Soru sözcükleri: quando, como, por que, quanto",
-  "x": "\"quando\" 'ne zaman', \"como\" 'nasıl', \"por que\" 'neden', \"quanto\" 'ne kadar' demektir. \"Quanto\" isimle uyum sağlar: \"quantas horas\". Sorularda \"por que\" iki sözcük yazılır: \"Por que você chora?\". Cevap \"porque\" ile verilir. Örnekler: \"Quando é a sua festa?\", \"Como você se chama?\""
+  "x": "\"quando\" 'ne zaman', \"como\" 'nasıl', \"por que\" 'neden', \"quanto\" 'ne kadar'. \"Quanto\" isimle uyuşur: \"quantas horas\". Sorularda \"por que\" iki kelime yazılır: \"Por que você chora?\". Cevap \"porque\" ile verilir. Sık hata: soruda \"porque\" yazmak, örneğin \"Porque você chora?\"; \"Por que você chora?\" deyin, \"Porque você chora?\" değil. İpucu: sorunun sonunda aksan alır: \"Você saiu, por quê?\". Örnekler: \"Quando é a sua festa?\", \"Como você se chama?\""
  },
  "prep-em": {
   "t": "Em, no, na: yer",
-  "x": "\"em\" 'içinde', 'üzerinde' ya da 'de/da' demektir. Tanımlıklarla birleşir: \"no\" (em + o), \"na\" (em + a), \"nos\", \"nas\". \"Eu moro em São Paulo\" cümlesinde şehir için tanımlık yoktur. Çoğu ülke ve yer için \"no\" ya da \"na\" kullanın: \"no Brasil\". Örnekler: \"O gato está no jardim.\", \"Ela trabalha na escola.\""
+  "x": "\"em\" 'içinde', 'üzerinde' veya 'de/da' demektir. Artikellerle birleşir: \"no\" (em + o), \"na\" (em + a), \"nos\", \"nas\". \"Eu moro em São Paulo\" cümlesinde şehir artikelsizdir. Çoğu ülke ve yer için \"no\" veya \"na\" kullanın: \"no Brasil\". Sık hata: \"em\"i birleştirmemek, örneğin \"em o jardim\"; \"no jardim\" deyin, \"em o jardim\" değil. İpucu: \"em\" ayları ve yüzeyleri de gösterir: \"em março\", \"na mesa\". Örnekler: \"O gato está no jardim.\", \"Ela trabalha na escola.\", \"Nós moramos no Brasil.\""
  },
  "prep-a-ao": {
   "t": "A, ao, à: yön",
-  "x": "\"ir\" ile varış yeri için \"a\" kullanılır: \"vou a São Paulo\". Tanımlıklardan önce birleşir: \"ao\" (a + o), \"à\" (a + a, crase ile), \"aos\", \"às\". Brezilya'da \"ir para\" da yaygındır: \"vou para casa\". Örnekler: \"Eu vou ao banco.\", \"Ela vai à praia no sábado.\""
+  "x": "\"ir\" ile varış yeri için \"a\" kullanılır: \"vou a São Paulo\". Artikelden önce birleşir: \"ao\" (a + o), \"à\" (a + a, crase ile), \"aos\", \"às\". Brezilya'da \"ir para\" da yaygındır: \"vou para casa\". Sık hata: artikelli dişil isimden önce crase'yi unutmak, örneğin \"Ela vai a praia\"; \"Ela vai à praia\" deyin, \"Ela vai a praia\" değil. İpucu: eril isimler \"ao\" alır, asla \"à\" almaz: \"ao banco\". Örnekler: \"Eu vou ao banco.\", \"Ela vai à praia no sábado.\""
  },
  "prep-de-do": {
   "t": "De, do, da: sahiplik ve köken",
-  "x": "\"de\" sahipliği ve kökeni gösterir, tanımlıklarla birleşir: \"do\", \"da\", \"dos\", \"das\". 's eki yoktur: \"o livro do João\", \"a casa da minha avó\". Tanımlıksız bir addan önce \"de\" tek başına kalır: \"o carro de Maria\". Örnekler: \"Este é o livro do João.\", \"O carro de Maria é azul.\""
+  "x": "\"de\" sahiplik ve kökeni gösterir ve artikellerle birleşir: \"do\", \"da\", \"dos\", \"das\". 's yoktur: \"o livro do João\", \"a casa da minha avó\". Artikelsiz isimden önce \"de\" tek kalır: \"o carro de Maria\". Sık hata: İngilizce sözcük sırası, örneğin \"João livro\"; \"o livro do João\" deyin, \"João livro\" değil. İpucu: köken \"ser de\" ile söylenir: \"Nós somos de Hanói\". Örnekler: \"Este é o livro do João.\", \"O carro de Maria é azul.\", \"A casa da minha avó é grande.\""
  },
  "possessives": {
   "t": "İyelik sözcükleri: meu, minha, seu",
-  "x": "\"meu\", \"minha\", \"meus\", \"minhas\" sahibiyle değil, sahip olunan şeyle uyum sağlar. Brezilyalılar sık sık tanımlık kullanır: \"o meu livro\". \"Seu\" 'senin', 'onun' anlamına gelebilir; bu yüzden açıklık için \"dele\" ya da \"dela\" denir. Örnekler: \"Meu irmão é alto.\", \"Nossos amigos moram aqui.\""
+  "x": "\"meu\", \"minha\", \"meus\", \"minhas\" sahibe değil, sahip olunan şeye uyar. Brezilyalılar sık sık artikel kullanır: \"o meu livro\". \"Seu\" 'senin', 'onun' anlamına gelebilir; açık olmak için \"dele\" veya \"dela\" kullanılır. Sık hata: sahibe uymak, örneğin \"meu irmã\"; \"minha irmã\" deyin, \"meu irmã\" değil. İpucu: \"nosso\", \"nossa\", \"nossos\", \"nossas\" aynı kurala uyar: \"nossa casa\". Örnekler: \"Meu irmão é alto.\", \"Nossos amigos moram aqui.\", \"O carro dela é novo.\""
  },
  "demonstratives": {
   "t": "İşaret sözcükleri: este, esse, aquele",
-  "x": "\"este\" konuşana yakın, \"esse\" dinleyene yakın, \"aquele\" ikisine de uzak olanı gösterir. Cinsiyet ve sayıda uyum sağlarlar: \"esta\", \"essa\", \"aquela\". Brezilyalılar konuşmada iki yakın durum için de sık sık \"esse\" kullanır. Örnekler: \"Este livro é meu.\", \"Aquele homem é meu pai.\""
+  "x": "\"este\" konuşana yakın, \"esse\" dinleyene yakın, \"aquele\" ikisinden de uzaktır. Cinsiyet ve sayıda uyarlar: \"esta\", \"essa\", \"aquela\". Brezilyalılar konuşmada iki yakın durum için de sık \"esse\" kullanır. Sık hata: cinsiyeti yok saymak, örneğin \"este casa\"; \"esta casa\" deyin, \"este casa\" değil. İpucu: \"de\" ve \"em\" ile birleşirler: \"deste\", \"nessa\", \"naquele\". Örnekler: \"Este livro é meu.\", \"Aquele homem é meu pai.\", \"Essa casa é bonita.\""
  },
  "numbers-1-20": {
   "t": "1'den 20'ye sayılar",
-  "x": "\"um/uma, dois/duas, três, quatro, cinco, seis, sete, oito, nove, dez, onze, doze, treze, catorze, quinze, dezesseis, dezessete, dezoito, dezenove\". Yalnızca 1 ve 2 cinsiyete göre değişir: \"uma casa\", \"duas casas\". Yüzlükler de uyum sağlar. Örnekler: \"Eu tenho três gatos.\", \"Ela tem quinze anos.\""
+  "x": "\"um/uma, dois/duas, três, quatro, cinco, seis, sete, oito, nove, dez, onze, doze, treze, catorze, quinze, dezesseis, dezessete, dezoito, dezenove\". Yalnız 1 ve 2 cinsiyete göre değişir: \"uma casa\", \"duas casas\". Yüzler de uyar. Sık hata: dişil isimle eril biçim, örneğin \"dois casas\"; \"duas casas\" deyin, \"dois casas\" değil. İpucu: \"dezenove\" sonrası \"vinte\" gelir. Örnekler: \"Eu tenho três gatos.\", \"Ela tem quinze anos.\", \"Nós temos duas filhas.\""
  },
  "telling-time": {
   "t": "Saati söylemek",
-  "x": "Soru: \"Que horas são?\". Cevap \"ser\" ile verilir: \"É uma hora\" (tekil) ama \"São duas horas\" (çoğul). Buçuk için \"e meia\", çeyrek geçe için \"e quinze\" eklenir. Belli bir saatte \"às\" kullanılır: \"às sete horas\", ama \"à uma\". Örnekler: \"São duas horas.\", \"Eu acordo às sete horas.\""
+  "x": "\"Que horas são?\" diye sorun. \"ser\" ile cevaplayın: \"É uma hora\" (tekil), ama \"São duas horas\" (çoğul). Buçuk için \"e meia\", çeyrek geçe için \"e quinze\" ekleyin. Belirli saatte \"às\": \"às sete horas\", ama \"à uma\". Sık hata: çoğul saatle tekil \"é\", örneğin \"É duas horas\"; \"São duas horas\" deyin, \"É duas horas\" değil. İpucu: öğle ve gece yarısı tekildir: \"É meio-dia\". Örnekler: \"São duas horas.\", \"Eu acordo às sete horas.\""
  },
  "days-months": {
   "t": "Haftanın günleri ve aylar",
-  "x": "Portekizcede gün ve ay adları küçük harfle yazılır: \"segunda-feira\", \"março\". Aylar için \"em\" kullanılır: \"em março\". \"Hoje é segunda-feira\" cümlesinde \"ser\" vardır. Alışkanlık bildiren günlerde tanımlık gelir: \"no sábado\", \"aos sábados\". Örnekler: \"Hoje é segunda-feira.\", \"Meu aniversário é em março.\""
+  "x": "Portekizce'de gün ve ay adları küçük harfle yazılır: \"segunda-feira\", \"março\". Aylar için \"em\": \"em março\". \"Hoje é segunda-feira\" cümlesi \"ser\" kullanır. Hafta günleri artikel alır: \"no sábado\" tek bir gün, \"aos sábados\" alışkanlıktır. Sık hata: İngilizce gibi büyük harf, örneğin \"em Março\"; \"em março\" deyin, \"em Março\" değil. İpucu: \"sábado\" ve \"domingo\"da \"-feira\" yoktur. Örnekler: \"Hoje é segunda-feira.\", \"Meu aniversário é em março.\""
  },
  "prices": {
   "t": "Fiyatlar: quanto custa?",
-  "x": "Tek ürün için \"Quanto custa?\", birkaç ürün için \"Quanto custam?\" diye sorulur; \"Quanto é?\" toplamı sorar. Para birimi \"real\", çoğulu \"reais\": \"cem reais\". Tekil isimle \"custa\", çoğul isimle \"custam\" denir. Örnekler: \"Quanto custa este café?\", \"Estes sapatos custam cem reais.\""
+  "x": "Tek ürün için \"Quanto custa?\", birkaçı için \"Quanto custam?\" diye sorun; \"Quanto é?\" toplamı sorar. Para birimi \"real\", çoğulu \"reais\": \"cem reais\". Fiil, alınan şeye uyar: tekil isimle \"custa\", çoğul isimle \"custam\". Sık hata: çoğulla \"custa\", örneğin \"Quanto custa estes sapatos?\"; \"Quanto custam estes sapatos?\" deyin, \"Quanto custa estes sapatos?\" değil. İpucu: fiyat \"R$ 10\" yazılır ve \"dez reais\" okunur. Örnekler: \"Quanto custa este café?\", \"Estes sapatos custam cem reais.\""
  },
  "adverbs-muito": {
   "t": "Muito, pouco, bastante",
-  "x": "Fiil ya da sıfattan önce \"muito\" değişmeyen bir zarftır: \"Eu gosto muito\", \"muito bom\". İsimden önce sıfattır ve uyum sağlar: \"muita gente\", \"muitos livros\". \"Pouco\" ve \"bastante\" de aynı şekilde çalışır. Örnekler: \"Ela fala pouco em aula.\", \"Tem muita gente aqui.\""
+  "x": "\"Muito\" 'çok' veya 'pek' demektir. Fiil veya sıfattan önce \"muito\" değişmeyen bir zarftır: \"Eu gosto muito\", \"muito bom\". İsimden önce sıfattır ve cinsiyet ile sayıda uyar: \"muita gente\", \"muitos livros\". \"Pouco\" ('az') ve \"bastante\" ('hayli, yeterince') da aynı çalışır. Sık hata: zarfı sıfatla uyumlamak, örneğin \"muita simpática\"; \"muito simpática\" deyin. İpucu: \"muito\" başka bir zarfı da niteleyebilir: \"muito bem\". Örnekler: \"Ela fala pouco em aula.\", \"Tem muita gente aqui.\", \"Ele trabalha bastante.\""
  },
  "gostar-de": {
   "t": "Gostar de: hoşlanmak",
-  "x": "\"gostar\" her zaman \"de\" alır: \"Eu gosto de pizza\". Tanımlıklarla birleşir: \"do filme\", \"da cidade\". Asla \"gosto pizza\" demeyin. Fiilden sonra \"muito\" ekleyin: \"gosto muito de\". Örnekler: \"Ela gosta do filme.\", \"Nós gostamos da cidade.\""
+  "x": "\"gostar\" 'hoşlanmak' demektir ve sevilen şeyden önce daima \"de\" alır: \"Eu gosto de pizza\". \"de\" edatı artikellerle birleşir: \"do filme\", \"da cidade\". 'çok' için fiilden sonra \"muito\" ekleyin: \"gosto muito de\". Sık hata: edatı düşürmek, örneğin \"gosto pizza\"; \"gosto de pizza\" deyin, \"gosto pizza\" değil. İpucu: fiilden önce mastar kullanın (\"gosto de dançar\"), zamir yerine \"dele\" veya \"dela\" (\"gosto dele\"). Örnekler: \"Ela gosta do filme.\", \"Nós gostamos da cidade.\", \"Eu gosto muito de música.\""
  },
  "subject-pronouns": {
   "t": "Özne zamirleri",
-  "x": "\"eu\", \"você\", \"nós\", \"vocês\", \"ele/ela\", \"eles/elas\". Brezilya'da \"você\" olağan 'sen/siz'dir ve fiilin \"ele\" biçimini alır: \"você fala\". \"Tu\" bölgeseldir. Ek özneyi gösterdiği için zamirler atlanabilir. Örnekler: \"Eu sou brasileiro.\", \"Vocês moram aqui?\""
+  "x": "Özne zamirleri: \"eu\" ('ben'), \"você\" ('sen'), \"nós\" ('biz'), \"vocês\" ('siz'), \"ele/ela\" ('o') ve \"eles/elas\" ('onlar'). Brezilya'da \"você\" normal 'sen/siz'dir ve fiilin \"ele\" biçimini alır: \"você fala\". \"Tu\" bölgeseldir. Ek özneyi gösterdiği için zamirler düşürülebilir. Sık hata: \"você\" ile \"eu\" ekini kullanmak, örneğin \"você falo\"; \"você fala\" deyin, \"você falo\" değil. İpucu: konuşmada \"a gente\" sık \"nós\" yerine geçer ve \"ele\" biçimini alır: \"a gente fala\". Örnekler: \"Eu sou brasileiro.\", \"Vocês moram aqui?\", \"Ela mora em Hanói.\""
  },
  "reflexive-routine": {
   "t": "Dönüşlü fiiller: me levanto",
-  "x": "Dönüşlü fiiller \"me, te, se, nos, se\" kullanır: \"Eu me levanto\", \"Ela se chama Ana\". Brezilya'da zamir genellikle fiilden önce gelir. Birçok günlük rutin eylem dönüşlüdür: \"se deitar\", \"se vestir\". Örnekler: \"Eu me levanto às sete.\", \"Nós nos encontramos às oito.\""
+  "x": "Dönüşlü fiiller \"me, te, se, nos, se\" kullanır: \"Eu me levanto\", \"Ela se chama Ana\". Brezilya'da zamir genelde fiilden önce gelir. Günlük rutin eylemlerin çoğu dönüşlüdür: \"se deitar\" ('uzanmak'), \"se vestir\" ('giyinmek'). Zamir özneyle uyuşmalıdır. Sık hata: her kişi için \"se\", örneğin \"Eu se levanto\"; \"Eu me levanto\" deyin, \"Eu se levanto\" değil. İpucu: adlar için \"se chamar\": \"Como você se chama?\" Örnekler: \"Eu me levanto às sete.\", \"Nós nos encontramos às oito.\", \"Ela se veste rápido.\""
  },
  "imperative-affirmative": {
   "t": "Olumlu emir kipi",
-  "x": "Brezilya'da \"você\" için emir kipi, dilek kipi biçimini kullanır: \"falar\" fiilinden \"fale\", \"abrir\" fiilinden \"abra\" olur. \"vocês\" için -m eklenir: \"falem\". Kibar olmak için \"por favor\" ekleyin. Zamirler fiilden sonra gelir: \"Diga-me\". Örnekler: \"Abra a porta, por favor.\", \"Fale mais devagar.\""
+  "x": "Brezilya'da \"você\" için emir, dilek kipi biçimini kullanır: \"falar\" için \"fale\", \"abrir\" için \"abra\". \"vocês\" için -m eklenir: \"falem\". Nazik olmak için \"por favor\" ekleyin. Dikkatli yazıda zamirler fiilden sonra gelir: \"Diga-me\"; konuşmada \"Me diga\" yaygındır. Sık hata: emir yerine mastar, örneğin \"Abrir a porta\"; \"Abra a porta\" deyin, \"Abrir a porta\" değil. İpucu: olumsuz emir \"não\"dan sonra aynı biçimi kullanır: \"Não fale\". Örnekler: \"Abra a porta, por favor.\", \"Fale mais devagar.\", \"Escrevam seus nomes aqui.\""
  },
  "polite-request": {
   "t": "Queria / gostaria: kibar rica",
-  "x": "Kibarca rica etmek için \"queria\" (-di'li geçmiş) ya da koşul kipi \"gostaria de\" kullanılır: \"Eu queria um café\". \"Pode me dar um copo?\" da kibardır. Yabancılarla kaba \"Eu quero\" demekten kaçının. Örnekler: \"Eu queria um café, por favor.\", \"Eu gostaria de uma água.\""
+  "x": "Nazikçe istemek için \"queria\" (geçmiş sürekli) veya \"gostaria de\" (şart kipi) kullanın: \"Eu queria um café\". \"Pode me dar um copo?\" da naziktir. Yabancılarla kaba \"Eu quero\"dan kaçının; emir gibi gelir. Sık hata: garson veya satıcı ile \"Eu quero\"; \"Eu queria\" deyin, \"Eu quero\" değil. İpucu: \"por favor\" ekleyin ve iyilikler için \"poderia\": \"Você poderia abrir a janela?\" \"queria\" geçmiş biçim olsa da burada şu an 'isterdim' anlamına gelir. Örnekler: \"Eu queria um café, por favor.\", \"Eu gostaria de uma água.\", \"Você poderia me ajudar?\""
  },
  "near-future-ir": {
   "t": "Ir + mastar: yakın gelecek",
-  "x": "Ne olacağını şimdiki zamanda \"ir\" + mastar ile söyleyin: \"Eu vou estudar\", \"Ela vai viajar\". Konuşmada olağan gelecek budur. İki fiilin arasına \"para\" koymayın. Örnekler: \"Amanhã eu vou estudar.\", \"Nós vamos jantar fora.\""
+  "x": "Olacakları \"ir\" şimdiki zaman + mastar ile söyleyin: \"Eu vou estudar\", \"Ela vai viajar\". Biçimler: \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\". Konuşmada olağan gelecek budur. İki fiil arasına \"para\" koymayın. Sık hata: edat eklemek, örneğin \"Eu vou para estudar\"; \"Eu vou estudar\" deyin. İpucu: olumsuz için \"não\"u \"ir\"den önce koyun: \"Não vou viajar\". \"amanhã\" veya \"semana que vem\" gibi zaman sözcükleri planı netleştirir. Örnekler: \"Amanhã eu vou estudar.\", \"Nós vamos jantar fora.\", \"Eles vão chegar tarde.\""
  },
  "pret-ar": {
   "t": "Pretérito perfeito: -ar fiilleri",
-  "x": "Bitmiş eylemler için basit geçmiş zamandır. -ar fiillerinin ekleri: -ei, -ou, -amos, -aram: \"falei\", \"falou\", \"falamos\", \"falaram\". \"nós\" biçimi şimdiki zamana benzer, ama \"ontem\" gibi geçmiş zaman belirteçleriyle kullanılır. Örnekler: \"Ontem eu falei com ela.\", \"Ela trabalhou muito ontem.\""
+  "x": "Bitmiş eylemler için basit geçmiş. -ar sonları: -ei, -ou, -amos, -aram: \"falei\", \"falou\", \"falamos\", \"falaram\". \"nós\" biçimi şimdiki zamana benzer, ama \"ontem\" gibi geçmiş işaretleriyle kullanılır. Sık hata: çoğul özneyle tekil son ek, örneğin \"Eles falou\"; \"Eles falaram\" deyin, \"Eles falou\" değil. İpucu: \"ele\", \"ela\" ve \"você\" hepsi \"-ou\" alır; birinci kişi \"-ei\" aksansız yazılır. Örnekler: \"Ontem eu falei com ela.\", \"Ela trabalhou muito ontem.\", \"Eles chegaram cedo.\""
  },
  "gerund-progressive": {
   "t": "Estar + gerúndio",
-  "x": "Brezilya Portekizcesi sürmekte olan eylemi \"estar\" + gerúndio (-ndo) ile kurar: \"Eu estou falando\". Avrupa'daki \"estar a falar\" kalıbını kullanmayın. Gerúndio ekleri: \"-ando\", \"-endo\", \"-indo\". Örnekler: \"Ela está comendo agora.\", \"Nós estamos estudando português.\""
+  "x": "Brezilya Portekizcesi sürmekte olan zamanı \"estar\" + ulaç (-ndo) ile kurar: \"Eu estou falando\". Avrupa'daki \"estar a falar\" kullanılmaz. Ulaç sonları: \"-ando\", \"-endo\", \"-indo\". Şu an olan eylemler için, sık sık \"agora\" ile. Sık hata: \"estar\"dan sonra mastar, örneğin \"Eu estou falar\"; \"Eu estou falando\" deyin, \"Eu estou falar\" değil. İpucu: -ar fiilleri \"-ando\", -er \"-endo\", -ir \"-indo\" alır: \"falando\", \"comendo\", \"partindo\". Örnekler: \"Ela está comendo agora.\", \"Nós estamos estudando português.\", \"Eles estão dormindo.\""
  },
  "tem-existence": {
   "t": "Tem / há: varlık",
-  "x": "Brezilya'da \"tem\", 'var' demenin gündelik yoludur: \"Tem um banco perto daqui\". Çoğulda hiç değişmez. \"Há\" daha resmîdir. Olumsuz: \"Não tem ninguém\". Örnekler: \"Aqui tem muitas lojas.\", \"Não tem ninguém em casa.\""
+  "x": "Brezilya'da \"tem\", 'var' demenin günlük yoludur: \"Tem um banco perto daqui\". Çoğulda değişmez. \"Há\" daha resmîdir. Olumsuz: \"Não tem ninguém\". Sık hata: fiili çoğul yapmak, örneğin \"Têm muitas lojas\"; \"Tem muitas lojas\" deyin, \"Têm muitas lojas\" değil. İpucu: geçmiş için \"tinha\" ('vardı'): \"Tinha muita gente\". Örnekler: \"Aqui tem muitas lojas.\", \"Não tem ninguém em casa.\", \"Tem leite na geladeira.\""
  },
  "conj-e-mas-ou": {
   "t": "E, mas, ou",
-  "x": "\"e\" 've', \"mas\" 'ama', \"ou\" 'veya' demektir. \"mas\" ile \"mais\" (daha çok) sözcüğünü karıştırmayın. \"ou\" üzerinde vurgu işareti yoktur. \"mas\"tan önce virgül konur: \"Quero ir, mas não posso\". Örnekler: \"Eu gosto de chá e de café.\", \"Você quer café ou chá?\""
+  "x": "\"e\" 've', \"mas\" 'ama', \"ou\" 'veya' demektir. \"mas\"ı \"mais\" (daha fazla) ile karıştırmayın. \"ou\"da aksan yoktur. \"mas\"tan önce virgül kullanın: \"Quero ir, mas não posso\". Sık hata: 'ama' için \"mais\" yazmak, örneğin \"Quero ir, mais não posso\"; \"mas\" deyin, \"mais\" değil. İpucu: \"ou ... ou\" kesin seçim verir, 'ya ... ya': \"ou café ou chá\". \"e\" de aksan almaz, çünkü aksanlı \"é\" 'dir' fiilidir. Örnekler: \"Eu gosto de chá e de café.\", \"Você quer café ou chá?\", \"É caro, mas é bom.\""
  },
  "comparative-mais-que": {
   "t": "Mais ... do que: karşılaştırma",
-  "x": "\"mais\" ya da \"menos\" + sıfat + \"do que\" (ya da yalnızca \"que\") ile karşılaştırılır: \"mais alto do que meu irmão\". Türkçedeki '-den daha' Portekizcede \"mais ... do que\" olur. Sayıdan önce \"de\" kullanılır: \"mais de dez\". Örnekler: \"Este livro é mais caro do que aquele.\", \"Eu sou mais alto do que meu irmão.\""
+  "x": "\"mais\" veya \"menos\" + sıfat + \"do que\" (ya da yalnız \"que\") ile karşılaştırın: \"mais alto do que meu irmão\". İngilizce '-er than', \"mais ... do que\" olur. Sayıdan önce \"de\": \"mais de dez\". Sık hata: isim veya zamirden önce \"de\", örneğin \"mais alto de meu irmão\"; \"do que\" deyin, \"de\" değil. İpucu: 'daha iyi' ve 'daha kötü' düzensizdir; \"melhor\" ve \"pior\" deyin, \"mais bom\" veya \"mais mau\" değil. 'daha az' için \"menos\": \"menos caro\". Örnekler: \"Este livro é mais caro do que aquele.\", \"Eu sou mais alto do que meu irmão.\", \"Esta casa é menos cara.\""
  },
  "pret-er-ir": {
   "t": "Pretérito perfeito: -er ve -ir fiilleri",
-  "x": "-er ve -ir fiillerinin ekleri: -i, -eu/-iu, -emos/-imos, -eram/-iram: \"comi\", \"comeu\", \"comemos\", \"comeram\"; \"parti\", \"partiu\", \"partimos\", partiram. Yalnızca \"-eu\" ile \"-iu\" ayrılır. Örnekler: \"Ontem eu comi arroz e feijão.\", \"Ela partiu cedo.\""
+  "x": "-er ve -ir fiil sonları: -i, -eu/-iu, -emos/-imos, -eram/-iram: \"comi\", \"comeu\", \"comemos\", \"comeram\"; \"parti\", \"partiu\", \"partimos\". Yalnız \"-eu\" ve \"-iu\" ayrılır. Sık hata: -er fiiline -ar sonu, örneğin \"Ela comou\"; \"Ela comeu\" deyin. İpucu: \"nós\" için \"comemos\" ve \"partimos\" şimdiki zamana benzer; \"ontem\" gibi bir geçmiş işareti zamanı netleştirir. Üçüncü çoğul kişi \"comeram\" ve \"partiram\"dır. Örnekler: \"Ontem eu comi arroz e feijão.\", \"Ela partiu cedo.\", \"Nós saímos às oito.\""
  },
  "pret-ir-ser": {
   "t": "Pretérito perfeito: ir ve ser",
-  "x": "\"ir\" ve \"ser\" tek bir geçmiş zaman biçimini paylaşır: \"fui\", \"foi\", \"fomos\", \"foram\". Anlamı bağlam belirler: \"Eu fui ao cinema\" (gittim) ile \"Ele foi simpático\" (idi). \"foi\" üzerinde vurgu işareti yoktur. Örnekler: \"Ontem eu fui ao cinema.\", \"Nós fomos à praia no domingo.\""
+  "x": "\"ir\" ve \"ser\" tek geçmiş biçimi paylaşır: \"fui\", \"foi\", \"fomos\", \"foram\". Bağlam belirler: \"Eu fui ao cinema\" (gittim) ve \"Ele foi simpático\" (idi). \"foi\"da aksan yoktur. Sık hata: aksan eklemek, örneğin \"fói\"; \"foi\" deyin, \"fói\" değil. İpucu: \"você\", \"ele\" ve \"ela\" hepsi \"foi\" alır; gidiş için \"a\" gerekir: \"fomos à praia\" \"a\" + \"a\" birleşimidir ve crase alır, eril isimden önce ise \"ao\": \"fui ao mercado\". Örnekler: \"Ontem eu fui ao cinema.\", \"Nós fomos à praia no domingo.\", \"Eles foram ao mercado.\""
  },
  "pret-fazer-ter": {
   "t": "Pretérito perfeito: fazer, ter, estar",
-  "x": "Düzensiz gövdeler: \"fazer\" fiilinden \"fiz, fez, fizemos, fizeram\"; \"ter\" fiilinden \"tive, teve, tivemos, tiveram\"; \"estar\" fiilinden \"estive, esteve, estivemos\" çıkar. Bunlar, birinci tekil kişide vurgu işareti olmayan \"-e\" kalıbını izler. Örnekler: \"Ontem eu fiz o jantar.\", \"Ela teve muito trabalho.\""
+  "x": "Düzensiz gövdeler: \"fazer\" için \"fiz, fez, fizemos, fizeram\"; \"ter\" için \"tive, teve, tivemos, tiveram\"; \"estar\" için \"estive, esteve, estivemos\". Birinci kişi aksansız \"-e\" kalıbına uyar. Sık hata: düzenli saymak, örneğin \"Eu fazi\" veya \"Eu tivi\"; \"Eu fiz\" ve \"Eu tive\" deyin. İpucu: gövde her biçimde değişir, bu yüzden her fiili blok olarak öğrenin: \"fiz\", \"tive\", \"estive\". \"você\" biçimi \"-e\" veya \"-z\" ile biter: \"fez\", \"teve\", \"esteve\". Örnekler: \"Ontem eu fiz o jantar.\", \"Ela teve muito trabalho.\", \"Nós estivemos em casa.\""
  },
  "imperfect": {
   "t": "Pretérito imperfeito: geçmiş alışkanlıklar",
-  "x": "İmperfeito alışkanlıkları, geçmişte süren durumları ve betimlemeleri anlatır. Ekler: -ar: -ava, -ava, -ávamos, -avam; -er/-ir: -ia, -ia, -íamos, -iam. Türkçedeki '-rdi' ya da '-yordu' gibidir. Örnekler: \"Meu avô contava histórias todas as noites.\", \"Nós morávamos perto da praia.\""
+  "x": "Geçmiş sürekli, geçmişteki alışkanlık, süren durum ve betimlemeleri anlatır. Sonlar: -ar fiilleri -ava, -ava, -ávamos, -avam; -er/-ir fiilleri -ia, -ia, -íamos, -iam alır. İngilizce 'used to' veya 'was ...ing' ile örtüşür ve eylemin bittiğini söylemez. Sık hata: alışkanlık için bitmiş geçmiş, örneğin \"Eu brinquei na rua todo dia\"; \"Eu brincava na rua todo dia\" deyin. İpucu: \"sempre\", \"todos os dias\" ve \"naquela época\" genelde işaret eder. Örnekler: \"Meu avô contava histórias todas as noites.\", \"Nós morávamos perto da praia.\""
  },
  "imperfect-irregular": {
   "t": "Imperfeito: ser, ter, ir, vir, pôr",
-  "x": "İmperfeitoda yalnızca dört fiil düzensizdir: \"ser\" (era, éramos), \"ter\" (tinha), \"vir\" (vinha) ve \"pôr\" (punha). \"ir\" düzenlidir: \"ia, íamos\". \"íamos\" ve \"éramos\" sözcüklerindeki vurgu işaretine dikkat edin. Örnekler: \"Eu era muito tímido.\", \"Ela tinha um cachorro grande.\""
+  "x": "Geçmiş sürekli zamanda yalnız dört fiil düzensizdir: \"ser\" (era, éramos), \"ter\" (tinha), \"vir\" (vinha) ve \"pôr\" (punha). \"ir\" düzenlidir: \"ia, íamos\". \"íamos\" ve \"éramos\"taki aksana dikkat: \"-mos\"tan önceki ünlüye düşer. Sık hata: biçimi şimdiki zamandan kurmak, örneğin \"Eu seia\" veya \"Ele tenia\"; \"Eu era\" ve \"Ele tinha\" deyin. İpucu: \"ser\"in diğer kişileri \"era\", \"eram\" ve \"éramos\"tur, asla \"-ia\" değil. Örnekler: \"Eu era muito tímido.\", \"Ela tinha um cachorro grande.\", \"Nós íamos à escola a pé.\""
  },
  "preterite-vs-imperfect": {
   "t": "Tek cümlede perfeito ve imperfeito",
-  "x": "Arka plan ya da süren eylem için imperfeito, onu kesen bitmiş olay için perfeito kullanılır: \"Eu estava em casa quando você ligou\". Perfeito, tamamlanan adımları sıralamak için de kullanılır. Türkçe konuşanlar bu ikisini sık sık karıştırır. Örnekler: \"Enquanto ela cozinhava, ele leu o jornal.\", \"Choveu muito, mas nós saímos.\""
+  "x": "Arka plan veya süren eylem için geçmiş sürekliyi, onu kesen bitmiş olay için bitmiş geçmişi kullanın: \"Eu estava em casa quando você ligou\". Bitmiş geçmiş, bir hikâyedeki tamamlanan adımları da sıralar. İngilizce konuşanlar sık karıştırır. Sık hata: arka plan için bitmiş geçmiş, örneğin \"Eu estive em casa quando você ligou\"; \"Eu estava em casa quando você ligou\" deyin. İpucu: \"enquanto\" genelde geçmiş sürekli ile, \"de repente\" bitmiş geçmiş ile gider. Örnekler: \"Enquanto ela cozinhava, ele leu o jornal.\", \"Choveu muito, mas nós saímos.\", \"Eu dormia quando o telefone tocou.\""
  },
  "ter-que-precisar": {
   "t": "Ter que / precisar de",
-  "x": "\"ter que\" + mastar zorunluluk bildirir: \"Eu tenho que estudar\". \"Precisar de\" + mastar ya da isim 'ihtiyacı olmak' demektir. Brezilya'da \"ter de\" daha resmîdir. \"que\"yi atlamayın. Örnekler: \"Nós temos que sair agora.\", \"Você precisa descansar.\""
+  "x": "\"ter que\" + mastar zorunluluk bildirir: \"Eu tenho que estudar\". \"Precisar de\" + mastar veya isim 'ihtiyaç duymak' demektir. Brezilya'da \"ter de\" daha resmîdir. \"que\"yi düşürmeyin. Sık hata: bağlacı düşürmek, örneğin \"Eu tenho estudar\"; \"Eu tenho que estudar\" deyin. İpucu: isimle \"precisar\" daima \"de\" alır: \"Eu preciso de ajuda\"; mastarla da yaygındır: \"Você precisa descansar\". Örnekler: \"Nós temos que sair agora.\", \"Você precisa descansar.\", \"Ele precisa de um dicionário.\""
  },
  "dever-poder": {
   "t": "Dever ve poder",
-  "x": "\"dever\" + mastar öğüt ya da güçlü olasılık bildirir: \"Você deve beber mais água\", \"Eles devem chegar às oito\". \"Poder\" izin ya da yeteneği bildirir: \"Posso entrar?\". \"dever\" fiilini, isimle de kullanılan 'borçlu olmak' anlamıyla karıştırmayın. Örnekler: \"Você deve beber mais água.\", \"Posso entrar?\""
+  "x": "\"dever\" + mastar tavsiye veya güçlü olasılık verir: \"Você deve beber mais água\", \"Eles devem chegar às oito\". \"Poder\" izin veya yetenek verir: \"Posso entrar?\". \"dever\"i 'borçlu olmak' ile karıştırmayın; o da isimle vardır. Sık hata: \"dever\"den sonra \"de\" veya \"que\", örneğin \"Você deve de beber\"; \"Você deve beber\" deyin. İpucu: nazik rica için soruda \"poder\" kullanın: \"Você pode me ajudar?\". Örnekler: \"Você deve beber mais água.\", \"Posso entrar?\", \"Eu devo dinheiro ao meu irmão.\""
  },
  "comparatives-irregular": {
   "t": "Melhor, pior, maior, menor",
-  "x": "Dört sıfat düzensizdir: \"bom\" sıfatından \"melhor\", \"mau\" sıfatından \"pior\", \"grande\" sıfatından \"maior\", \"pequeno\" sıfatından \"menor\" olur. \"mais bom\" ya da \"mais grande\" demeyin. İkinci öğe için \"do que\" kullanın. Örnekler: \"Este restaurante é melhor do que aquele.\", \"Meu irmão é menor do que eu.\""
+  "x": "Dört sıfat düzensizdir: \"bom\" için \"melhor\", \"mau\" için \"pior\", \"grande\" için \"maior\", \"pequeno\" için \"menor\". \"mais bom\" veya \"mais grande\" demeyin. İkinci terim için \"do que\" kullanın. Sık hata: \"mais bom que\"; \"melhor do que\" deyin. İpucu: \"melhor\" ve \"pior\" zarfları da karşılaştırır, örneğin \"Ela canta melhor do que eu\"; çoğul yalnız \"-es\" ekler: \"melhores\", \"piores\", \"maiores\", \"menores\". Örnekler: \"Este restaurante é melhor do que aquele.\", \"Meu irmão é menor do que eu.\", \"Hoje o trânsito está pior.\""
  },
  "superlative": {
   "t": "En çok / en az",
-  "x": "Tanımlık + \"mais/menos\" + sıfat kullanılır: \"a mais inteligente\". \"De\" grubu belirtir: \"da turma\". Düzensiz biçimlerde \"o melhor\", \"o pior\" kalır. Tanımlıktan sonra \"mais\" sözcüğünü tekrarlamayın. Örnekler: \"Ela é a mais inteligente da turma.\", \"Este é o melhor filme do ano.\""
+  "x": "Artikel + \"mais/menos\" + sıfat kullanın: \"a mais inteligente\". \"De\" grubu getirir: \"da turma\". Düzensiz biçimlerde \"o melhor\", \"o pior\" kalır. Artikelden sonra \"mais\"i tekrarlamayın. Sık hata: grup için \"em\", örneğin \"a mais inteligente na turma\"; \"a mais inteligente da turma\" deyin. İpucu: artikel isimle cinsiyet ve sayıda uyar, sıfat da uyar: \"as mais caras\". Örnekler: \"Ela é a mais inteligente da turma.\", \"Este é o melhor filme do ano.\", \"Eles são os menos cansados.\""
  },
  "direct-object-pronouns": {
   "t": "Nesne zamirleri: me, te, nos",
-  "x": "\"me\", \"te\" ve \"nos\", 'beni', 'seni' ve 'bizi' için doğrudan nesnenin yerini tutar ve Brezilya'da genellikle fiilden önce gelir: \"Eu te amo\". \"você\" ile birçok Brezilyalı \"te\" kullanır ya da daha resmî olarak \"o/a\" der. Örnekler: \"Ela me viu no mercado.\", \"Você nos ajudou muito.\""
+  "x": "\"me\", \"te\" ve \"nos\", 'beni', 'seni' ve 'bizi' için belirtili nesnenin yerini tutar ve Brezilya'da genelde fiilden önce gelir: \"Eu te amo\". \"você\" ile çok Brezilyalı \"te\" kullanır ya da daha resmî \"o/a\" der. Sık hata: düz fiilden sonra zamir, örneğin \"Eu amo te\"; \"Eu te amo\" deyin. İpucu: olumsuz cümlede zamir fiilden önce kalır: \"Ela não me viu\". Örnekler: \"Ela me viu no mercado.\", \"Você nos ajudou muito.\", \"Eu te ligo amanhã.\""
  },
  "indirect-object": {
   "t": "Dolaylı nesne: me, te, lhe, para ele",
-  "x": "\"me\" ve \"te\" dolaylı nesne olarak da işler: \"Ela me deu um livro\". 'Ona' için Brezilyalılar \"para ele/ela\" biçimini \"lhe\"ye tercih eder. Zamir fiilden önce, ya da \"ir\" ile mastar arasında gelir. Örnekler: \"Eu vou escrever para ele.\", \"Você pode me emprestar a caneta?\""
+  "x": "\"me\" ve \"te\" dolaylı nesne olarak da çalışır: \"Ela me deu um livro\". 'ona' için Brezilyalılar \"lhe\" yerine \"para ele/ela\" tercih eder. Zamir fiilden önce ya da \"ir\" ile mastar arasında gelir. Sık hata: fiilden sonra, örneğin \"Ela deu me um livro\"; \"Ela me deu um livro\" deyin. İpucu: konuşmada \"lhe\" resmî durur; doğal seçim \"Eu dei o livro para ela\"dır. Örnekler: \"Eu vou escrever para ele.\", \"Você pode me emprestar a caneta?\", \"Ele me mandou uma mensagem.\""
  },
  "possessive-dele": {
   "t": "Dele, dela, deles: sahiplik",
-  "x": "\"seu\" sözcüğünün belirsizliğinden kaçınmak için \"de\" + zamir kullanılır: \"dele\", \"dela\", \"deles\", \"delas\". İsimden sonra gelir ve sahip olunan şeyle değil, sahibiyle uyum sağlar: \"a casa dela\". Örnekler: \"O carro dele é azul.\", \"A casa deles fica longe.\""
+  "x": "\"seu\"nun belirsizliğini önlemek için \"de\" + zamir kullanın: \"dele\", \"dela\", \"deles\", \"delas\". İsimden sonra gelir ve sahip olunan şeye değil, sahibe uyar: \"a casa dela\". Sık hata: sahip üçüncü kişi ve belirsizken \"seu\", örneğin \"seu carro\"; \"o carro dele\" deyin. İpucu: \"dele\", \"de\" + \"ele\"dir; \"ela\" ile \"dela\" olur ve isim kendi artikelini korur. Örnekler: \"O carro dele é azul.\", \"A casa deles fica longe.\", \"Os livros dela estão na mesa.\""
  },
  "por-vs-para": {
   "t": "Por ve para",
-  "x": "\"para\" alıcıyı, amacı ya da varış yerini gösterir: \"Este presente é para você\". \"Por\" neden, takas ve içinden geçişi gösterir: \"Obrigado por tudo\", \"passamos por Portugal\". Türkçedeki '-e/-için' bunların ikisi de olabilir. Örnekler: \"Este presente é para você.\", \"Nós viajamos por Portugal.\""
+  "x": "\"para\" alıcı, amaç veya varış yerini gösterir: \"Este presente é para você\". \"Por\" neden, takas ve içinden geçmeyi gösterir: \"Obrigado por tudo\", \"passamos por Portugal\". İngilizce 'for' ikisi de olabilir. Sık hata: alıcı için \"por\", örneğin \"Este presente é por você\"; \"Este presente é para você\" deyin. İpucu: \"por\" fiyat veya takas da verir, \"pago por isso\"; \"para\" ise son tarih verir, \"para amanhã\". Örnekler: \"Este presente é para você.\", \"Nós viajamos por Portugal.\", \"Obrigado por tudo.\""
  },
  "prep-com-sem": {
   "t": "Com ve sem",
-  "x": "\"com\" '-le/-la', \"sem\" '-sız' demektir. İsim ya da mastar alırlar: \"sem fazer barulho\". \"Comigo\", \"contigo\", \"conosco\" \"com\" ile oluşan özel biçimlerdir. Isim geneli anlatıyorsa \"sem\" sonrasında tanımlık kullanmayın. Örnekler: \"Eu bebo café sem açúcar.\", \"Ela mora com os pais.\""
+  "x": "\"com\" 'ile', \"sem\" '-sız' demektir. İsim veya mastar alırlar: \"sem fazer barulho\". \"Comigo\", \"contigo\", \"conosco\", \"com\" ile özel biçimlerdir. Genel isimde \"sem\"den sonra artikel eklemeyin. Sık hata: \"com eu\" veya \"com nós\"; \"comigo\" ve \"conosco\" deyin. İpucu: \"sem\" + mastar, İngilizce 'without' + -ing yerine geçer; menülerde \"sem\"in tersi \"com\"dur: \"café com leite\". Örnekler: \"Eu bebo café sem açúcar.\", \"Ela mora com os pais.\", \"Ele saiu sem falar.\""
  },
  "ha-tempo": {
   "t": "Há + zaman: süre",
