@@ -127,7 +127,31 @@
  },
  "polite-ayo-eoyo": {
   "t": "-아요 / -어요 – kibar şimdiki zaman",
-  "x": "Günlük kibar üslup (해요체). 다'yı atın; kökün son ünlüsü ㅏ veya ㅗ ise 아요, değilse 어요 ekleyin; 하다 해요 olur. Ünlüler sık sık kaynaşır: 가다 → 가요, 오다 → 와요, 마시다 → 마셔요. \"지금 커피를 마셔요.\" (Şimdi kahve içiyorum.) \"아침에 빵을 먹어요.\" (Sabahları ekmek yerim.) \"주말에 친구를 만나요.\" (Hafta sonu arkadaşlarla buluşurum.) Aynı biçim bildirme, soru ve yumuşak öneri için kullanılır; tonlama belirler."
+  "x": "Günlük kibar üslup (해요체). 다'yı atın; kökün son ünlüsü ㅏ veya ㅗ ise 아요, değilse 어요 ekleyin; 하다 해요 olur. Ünlüler sık sık kaynaşır: 가다 → 가요, 오다 → 와요, 마시다 → 마셔요. \"지금 커피를 마셔요.\" (Şimdi kahve içiyorum.) \"아침에 빵을 먹어요.\" (Sabahları ekmek yerim.) \"주말에 친구를 만나요.\" (Hafta sonları arkadaşlarımla buluşurum.) Aynı biçim bildirme, soru ve yumuşak öneri için kullanılır; tonlama belirler. 먹아요 yazmayın: 먹다'da ㅓ var, bu yüzden 어요 alır.",
+  "mw": [
+   "ㅓ'lı bir kökten sonra 어요 kullanın: 먹어요, 먹아요 değil.",
+   "하다 fiilleri 해요 olur, 하어요 değil: 일해요."
+  ],
+  "ow": {
+   "가아요": "가아요 kullanılmaz; ㅏ + 아 kaynaşır ve 가다 가요 olur.",
+   "가어요": "가어요 yanlış eki karıştırır; ㅏ'lı kök 아요 alır ve ㅏ + 아 kaynaşarak 가요 olur.",
+   "가요요": "가요요 kibar eki ikiye katlar; tek bir 요 yeterlidir.",
+   "듣고": "듣고 'dinle ve ...' demektir; cümleleri bağlar, cümle sonu eki değildir.",
+   "듣자": "듣자 'dinleyelim' anlamında samimi bir öneridir, kibar şimdiki zaman değildir.",
+   "들으러": "들으러 'dinlemek için' demektir; arkasından 가요 gibi bir fiil gerekir.",
+   "마시고": "마시고 'iç ve ...' demektir; cümleleri bağlar, cümle sonu eki değildir.",
+   "마시러": "마시러 'içmek için' demektir; arkasından bir hareket fiili gerekir.",
+   "마시자": "마시자 'içelim' anlamında samimi bir öneridir, kibar şimdiki zaman değildir.",
+   "먹아요": "먹아요 yanlıştır: 먹 kökünde ㅓ var, bu yüzden 아요 değil 어요 alır.",
+   "먹요": "먹요 bağlayıcı ünlüyü atlar; kökün 요'dan önce 어'ya ihtiyacı vardır: 먹어요.",
+   "먹이요": "먹이요 burada bir fiil biçimi değildir; 먹이다 'yedirmek' demektir ve anlamı değiştirir.",
+   "일하고": "일하고 'çalış ve ...' demektir; cümleleri bağlar, cümle sonu eki değildir.",
+   "일하러": "일하러 'çalışmak için' demektir; arkasından bir hareket fiili gerekir.",
+   "일해서": "일해서 'çalıştığım için' demektir; neden bildirir ve cümleyi bitirmez.",
+   "좋고": "좋고 'iyi ve ...' demektir; cümleleri bağlar, cümle sonu eki değildir.",
+   "좋아서": "좋아서 'iyi olduğu için' demektir; neden bildirir ve cümleyi bitirmez.",
+   "좋은": "좋은 좋은 날'daki gibi isimden önce gelen biçimdir; cümleyi bitirmez."
+  }
  },
  "hada-haeyo": {
   "t": "하다 → 해요 – -하다 fiilleri",
@@ -236,11 +260,48 @@
  },
  "sino-numbers": {
   "t": "일, 이, 삼 – Çin kökenli Kore sayıları",
-  "x": "일, 이, 삼, 사, 오, 육, 칠, 팔, 구, 십 1'den 10'a kadardır; 백 100, 천 1.000, 만 10.000. Büyük sayılar üst üste dizilir: 이십오 25'tir. Kat, tarih, para, dakika, telefon ve oda numaralarında kullanılır: \"저는 이 층에 살아요.\" (İkinci katta oturuyorum.) \"버스는 삼십 번이에요.\" (Otobüs otuz numara.) \"십 분 기다렸어요.\" (On dakika bekledim.) Nesne saymada ve saat için yerli sayılar kullanılır. 만 deyin, 일만 değil."
+  "x": "일, 이, 삼, 사, 오, 육, 칠, 팔, 구, 십 1'den 10'a kadardır; 백 100, 천 1.000, 만 10.000'dir. Büyük sayılar üst üste dizilir: 이십오 25'tir. Bu seti kat, tarih, para, dakika, telefon ve oda numaralarında kullanın: \"저는 이 층에 살아요.\" (İkinci katta oturuyorum.) \"버스는 삼십 번이에요.\" (Otobüs otuz numara.) \"십 분 기다렸어요.\" (On dakika bekledim.) Nesne saymak ve saat için yerli sayılar kullanılır. 만 deyin, 일만 değil. Telefon numaraları rakam rakam okunur; 0, 영 ya da 공'dur.",
+  "mw": [
+   "Kat, dakika ve para Çin kökenli sayılarla söylenir: 이 층, 둘 층 değil.",
+   "만 원 deyin, 일만 원 değil; 만'dan önce 일 koymayın."
+  ],
+  "ow": {
+   "넉": "넉 yalnızca 냥 gibi birkaç sayaçtan önce kullanılan yerli bir sayıdır; kat ya da numara için kullanılmaz.",
+   "네": "네 sayaçtan önce gelen yerli 'dört'tür (네 개); kat ve telefon numaralarında 사 kullanılır.",
+   "넷": "넷 şeyleri sayarken tek başına kullanılan yerli 'dört'tür; kat gibi numaralar için uygun değildir.",
+   "다섯": "다섯 yerli 'beş'tir ve 개, 명 gibi sayaçlarla kullanılır; kat ve numaralarda 오 gelir.",
+   "두": "두 sayaçtan önce gelen yerli 'iki'dir (두 개); kat, tarih ve numaralarda 이 kullanılır.",
+   "둘": "둘 şeyleri sayarken kullanılan yerli 'iki'dir; kat ve numaralarda 이 gelir.",
+   "셋": "셋 şeyleri sayarken kullanılan yerli 'üç'tür; 삼 번 gibi numaralarda Çin kökenli 삼 gelir.",
+   "열": "열 şeyleri sayarken kullanılan yerli 'on'dur; Çin kökenli on 십'tir.",
+   "열째": "열째 sırada 'onuncu' demektir; sade bir sayı değildir.",
+   "열흘": "열흘 sayı olarak on değil, 'on gün' gibi bir süre bildirir.",
+   "이레": "이레 'yedi gün' demektir; sade bir sayı değil, gün süresi için eski bir sözcüktür.",
+   "일곱": "일곱 şeyleri sayarken kullanılan yerli 'yedi'dir; Çin kökenli yedi 칠'dir.",
+   "일곱째": "일곱째 sırada 'yedinci' demektir; sade bir sayı değildir.",
+   "하나": "하나 şeyleri sayarken kullanılan yerli 'bir'dir; kat ve numaralarda 일 gelir."
+  }
  },
  "native-numbers": {
   "t": "하나, 둘, 셋 – yerli Kore sayıları",
-  "x": "하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열 1'den 10'a kadardır; 스물 20'dir. Nesne, kişi, yaş ve saat sayarlar. Sayma sözcüğünden önce beş biçim kısalır: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네, 스물 → 스무. \"사과가 세 개 있어요.\" (Üç elma var.) \"저는 스무 살이에요.\" (Yirmi yaşındayım.) \"커피 한 잔 주세요.\" (Bir fincan kahve, lütfen.) 100 ve üzerinde yalnızca Çin kökenli sayılar kullanılır."
+  "x": "하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열 1'den 10'a kadardır; 스물 20'dir. Nesne, kişi, yaş ve saat sayarlar. Sayaçtan önce beş biçim kısalır: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네, 스물 → 스무. \"사과가 세 개 있어요.\" (Üç elma var.) \"저는 스무 살이에요.\" (Yirmi yaşındayım.) \"커피 한 잔 주세요.\" (Bir fincan kahve, lütfen.) 100'den itibaren yalnızca Çin kökenli sayılar kullanılır. 20 üstü yaşlar 스물한 살, 서른 살 gibi söylenir. Saatler de yerli sayı alır: 세 시.",
+  "mw": [
+   "Sayaçtan önce kısa biçimi kullanın: 세 개, 셋 개 değil.",
+   "20 yaş yerli sayıyla 스무 살'dır, 이십 살 değil."
+  ],
+  "ow": {
+   "넷": "넷 tek başına kullanılan tam biçimdir; sayaçtan önce 네'ye kısalır.",
+   "둘": "둘 tek başına kullanılan tam biçimdir; sayaçtan önce 두'ya kısalır.",
+   "사": "사 Çin kökenli 'dört'tür; 개 ile nesne sayarken yerli sayılar kullanılır.",
+   "삼": "삼 Çin kökenli 'üç'tür; 개 ile nesne sayarken yerli sayılar kullanılır.",
+   "셋": "셋 tek başına kullanılan tam biçimdir; sayaçtan önce 세'ye kısalır.",
+   "스물": "스물 tek başına kullanılan tam biçimdir; 살 gibi bir sayaçtan önce 스무'ya kısalır.",
+   "이": "이 Çin kökenli 'iki'dir; kişi ya da nesne sayarken yerli sayılar kullanılır.",
+   "이십": "이십 Çin kökenli 'yirmi'dir; 살 ile yaş için yerli 스물 kullanılır ve 스무 olur.",
+   "일": "일 Çin kökenli 'bir'dir; fincan ya da nesne sayarken yerli sayılar kullanılır: 한.",
+   "첫": "첫 보통 첫 번째'deki gibi 'ilk' demektir; sade 'bir' sayısı değildir.",
+   "하나": "하나 tek başına kullanılan tam biçimdir; sayaçtan önce 한'a kısalır."
+  }
  },
  "counters-gae-myeong": {
   "t": "개, 명, 마리, 잔 – sayma sözcükleri",
@@ -260,15 +321,73 @@
  },
  "clock-time": {
   "t": "시 / 분 – saati söylemek",
-  "x": "Saatler yerli sayılarla 시, dakikalar Çin kökenli sayılarla 분 alır: \"지금 세 시 삼십 분이에요.\" (Şimdi saat 3.30.) 반 buçuk demektir: \"일곱 시 반에 일어나요.\" (Yedi buçukta kalkarım.) 오전 veya 오후 saatten önce gelir: \"오후 두 시에 만나요.\" (Öğleden sonra ikide buluşalım.) 몇 시예요? diye sorulur. Tipik hata 삼 시'dir; 세 시 deyin. Saat olarak süre için 시간 kullanılır: 두 시간."
+  "x": "Saatler yerli sayılarla 시, dakikalar Çin kökenli sayılarla 분 alır: \"지금 세 시 삼십 분이에요.\" (Şimdi saat 3.30.) 반 'buçuk' demektir: \"일곱 시 반에 일어나요.\" (Yediyi yarımda kalkarım.) 오전 veya 오후 saatten önce gelir, sonra değil: \"오후 두 시에 만나요.\" (Öğleden sonra ikide buluşalım.) 몇 시예요? diye sorulur. Sık yapılan hata 삼 시'dir; 세 시 deyin. Saat cinsinden süre için 시간 kullanılır: 두 시간. 시 sözcüğü iki kullanımda da aynı okunur.",
+  "mw": [
+   "Saat yerli sayı alır: 세 시, 삼 시 değil.",
+   "Dakikalar Çin kökenli sayılarla söylenir: 삼십 분, 서른 분 değil."
+  ],
+  "ow": {
+   "개": "개 nesneler için genel bir sayaçtır; 'saat' anlamına gelmez.",
+   "다섯째": "다섯째 sırada 'beşinci' demektir; saat için bir sayı değildir.",
+   "닷새": "닷새 'beş gün' gibi bir süre bildirir; saati söylemek için kullanılmaz.",
+   "둘": "둘 tam yerli 'iki'dir; 시'den önce 두'ya kısalır, yani 두 시 gerekir.",
+   "명": "명 kişi sayacıdır; 'saat' anlamına gelmez.",
+   "분": "분 'dakika' demektir; saat için 시 gerekir, bu yüzden 분 saat sayısından sonra uymaz.",
+   "살": "살 yaş sayacıdır; 'saat' anlamına gelmez.",
+   "시": "시 'saat' demektir ve saat sayısından sonra gelir; dakika için sayıdan sonra 분 gerekir.",
+   "열": "열 saatler için kullanılan yerli 'on'dur; buradaki boşluk dakika için Çin kökenli bir sayı ister.",
+   "오": "오 Çin kökenli 'beş'tir; saat için yerli 다섯 kullanılır ve 시 onu izler.",
+   "하나": "하나 tam yerli 'bir'dir; 시'den önce 한'a kısalır, yani 한 시 gerekir."
+  }
  },
  "dates-days": {
   "t": "월 / 일 / 요일 – tarih ve günler",
-  "x": "Tarih büyükten küçüğe söylenir: yıl 년, ay 월, gün 일, hepsi Çin kökenli sayılarla: \"오늘은 삼월 오 일이에요.\" (Bugün 5 Mart.) Haziran ve ekim bir ünsüz düşürür: 유월, 시월. Günler: 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일 (pazartesiden pazara): \"금요일에 시험이 있어요.\" (Cuma günü sınav var.) Tarih 며칠, gün 무슨 요일 ile sorulur: \"오늘 무슨 요일이에요?\" (Bugün günlerden ne?)"
+  "x": "Tarih büyükten küçüğe söylenir (yıl, ay, gün): yıl 년, ay 월, gün 일, hepsi Çin kökenli sayılarla: \"오늘은 삼월 오 일이에요.\" (Bugün 5 Mart.) Aylar sayıdan sonra 월 alır: 삼월, 십이월. Haziran ve ekim bir ünsüz düşürür: 유월, 시월. Günler: 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일 (pazartesiden pazara): \"금요일에 시험이 있어요.\" (Cuma günü sınav var.) Tarih 며칠, gün 무슨 요일 ile sorulur: \"오늘 무슨 요일이에요?\" (Bugün günlerden ne?) 일'in hem 'gün' hem 'bir' anlamına geldiğini unutmayın.",
+  "mw": [
+   "Aylar 월 ile söylenir, 달 ile değil: 삼 월, 삼 달 değil.",
+   "Haziran ve ekim 유월 ve 시월'dir; 육월 ve 십월 yanlıştır."
+  ],
+  "ow": {
+   "개월": "개월 kaç ay geçtiğini sayar, 삼 개월 'üç ay' gibi; takvimdeki bir ayı adlandırmaz.",
+   "금요일": "금요일 cuma demektir; cümle haftanın başka bir gününü soruyor.",
+   "금월": "금월 resmi yazıda 'bu ay' demektir, bir ayın adı değildir.",
+   "금일": "금일 resmi yazıda 'bugün' demektir; tarih sayısı için kullanılmaz.",
+   "날": "날 genel olarak 'gün' demektir; tarih için sayı artı 일 gerekir.",
+   "년": "년 'yıl' demektir; ay için sayıdan sonra 월 gerekir.",
+   "목요일": "목요일 perşembe demektir; cümle haftanın başka bir gününü soruyor.",
+   "살": "살 yaş sayacıdır, tarih için kullanılmaz.",
+   "십이개": "십이개 nesneleri sayar; tarih için 십이 artı 일 gerekir, 개 sayacı değil.",
+   "열둘": "열둘 nesne saymak için kullanılan yerli bir sayıdır; tarihlerde Çin kökenli 십이 kullanılır.",
+   "열이": "열이 özne ekli yerli bir sayıdır; tarihlerde Çin kökenli 십 kullanılır.",
+   "월": "월 'ay' demektir; ayın günü için sayıdan sonra 일 gerekir.",
+   "월요일": "월요일 pazartesi demektir; cümle haftanın başka bir gününü soruyor.",
+   "일": "일 'gün' ya da 'bir' demektir; burada cümle 요일 ile haftanın gününü ister.",
+   "일일": "일일 'ayın birinci günü' ya da 'günlük' demektir; sade bir hafta günü olarak uymaz."
+  }
  },
  "price-won": {
   "t": "원 – fiyat ve para",
-  "x": "Kore parası 원 ile ve Çin kökenli sayılarla sayılır: \"이 빵은 이천 원이에요.\" (Bu ekmek 2.000 won.) Birimler 백 (100), 천 (1.000), 만 (10.000). Büyük tutarlar on binlik gruplanır; 25.000, 이만 오천 원'dur: \"모두 이만 오천 원이에요.\" (Hepsi 25.000 won.) Fiyat 얼마 ile sorulur: \"사과는 얼마예요?\" (Elmalar ne kadar?) Başa 일 koymadan 천 원 ve 만 원 denir."
+  "x": "Kore parası 원 ile ve Çin kökenli sayılarla sayılır: \"이 빵은 이천 원이에요.\" (Bu ekmek 2.000 won.) Birimler 백 (100), 천 (1.000), 만 (10.000). Büyük tutarlar on binlik gruplanır; 25.000, 이만 오천 원'dur: \"모두 이만 오천 원이에요.\" (Hepsi 25.000 won.) Fiyat 얼마 ile sorulur: \"사과는 얼마예요?\" (Elmalar ne kadar?) Başa 일 koymadan 천 원 ve 만 원 deyin. Dükkânlarda 원 sık sık düşer: 이천 yeterlidir. Sayma on binlik düzende sürer: 100.000, 십만 원'dır.",
+  "mw": [
+   "Fiyatlar Çin kökenli sayılarla söylenir: 이천 원, 두 천 원 değil.",
+   "10.000 won için 만 원 deyin, 일만 원 değil."
+  ],
+  "ow": {
+   "개": "개 nesneler için genel bir sayaçtır; para birimi değildir.",
+   "권": "권 kitap sayacıdır; para birimi değildir.",
+   "만": "만 10.000 demektir; cümle başka bir birim ya da tutar istiyor, bu yüzden 원'den önceki sayıyı kontrol edin.",
+   "명": "명 kişi sayacıdır; para birimi değildir.",
+   "백": "백 100 demektir; cümle başka bir birim ya da tutar istiyor, bu yüzden 원'den önceki sayıyı kontrol edin.",
+   "백만": "백만 bir milyon demektir; bu cümledeki fiyattan çok daha büyüktür.",
+   "분": "분 'dakika' demektir; para birimi değildir.",
+   "살": "살 yaş sayacıdır; para birimi değildir.",
+   "시": "시 'saat' demektir; para birimi değildir.",
+   "십": "십 on demektir; cümle başka bir birim ya da tutar istiyor.",
+   "열만": "열만 yerli 'on' ile 만'ı karıştırır; para Çin kökenli 십만 gibi sayılarla söylenir.",
+   "장": "장 kâğıt ve bilet gibi düz şeylerin sayacıdır; para birimi değildir.",
+   "층": "층 'kat' demektir; para birimi değildir.",
+   "한만": "한만 yerli 'bir' ile 만'ı karıştırır; para Çin kökenli sayılarla söylenir ve 10.000 yalnızca 만'dır."
+  }
  },
  "demonstratives": {
   "t": "이 / 그 / 저 – bu, şu, o",
@@ -308,7 +427,31 @@
  },
  "adjectives-haeyo": {
   "t": "형용사 + 아요 / 어요 – niteleme",
-  "x": "Kore sıfatları fiil gibi çekilir, ayrıca 'olmak' eklenmez. ㅏ veya ㅗ'dan sonra 아요, değilse 어요; 하다 sıfatları 해요 olur. \"이 집은 커요.\" (Bu ev büyük.) \"날씨가 좋아요.\" (Hava güzel.) \"방이 조용해요.\" (Oda sessiz.) 크다 ㅡ'yu yitirip 커요 olur. 커 이에요 demeyin. İsimden önce biçim -(으)ㄴ olur: 큰 집, 커요 집 değil."
+  "x": "Kore sıfatları fiil gibi çekilir, bu yüzden ayrıca 'olmak' eklenmez. ㅏ veya ㅗ'dan sonra 아요, değilse 어요; 하다 sıfatları 해요 olur. \"이 집은 커요.\" (Bu ev büyük.) \"날씨가 좋아요.\" (Hava güzel.) \"방이 조용해요.\" (Oda sessiz.) 크다 ㅡ'yu yitirip 커요 olur. 커 이에요 demeyin. İsimden önce biçim -(으)ㄴ olur: 큰 집, 커요 집 değil. 맵다 gibi ㅂ sıfatları 매워요 olur: \"김치는 매워요.\" (Kimchi acı.) Olumsuz için önüne 안 gelir: 안 커요. Sıfatlar da cümlenin sonunda kibar ek alır.",
+  "mw": [
+   "크다 어요'dan önce ㅡ'yu düşürür: 커요, 크어요 değil.",
+   "Sıfata 이에요 eklemeyin: 커요, 커 이에요 değil."
+  ],
+  "ow": {
+   "맵아요": "맵아요 yanlıştır: ㅂ sıfatları 어요'dan önce 워'ya dönüşür, bu yüzden 맵다 매워요 olur.",
+   "맵어요": "맵어요 ㅂ değişimini atlar: ㅂ ünlüden önce 우 olur ve 매워요 çıkar.",
+   "맵요": "맵요 ünlü bağlamasını atlar; sıfat ㅂ değişimini ve 어요'yu ister, sonuç 매워요'dur.",
+   "바쁘": "바쁘 yalnızca köktür; cümleyi bitirmek için 어요 gibi bir ek gerekir.",
+   "바쁘어요": "바쁘어요 yanlıştır: ㅡ ile biten kökler 아요 / 어요'dan önce onu düşürür, bu yüzden 바쁘다 바빠요 olur.",
+   "바쁜": "바쁜 바쁜 하루'daki gibi isimden önce gelen biçimdir; cümleyi bitiremez.",
+   "예빠요": "예빠요 bir yazım hatasıdır; 예쁘 kökü ㅡ'yu düşürür ve 어요 alır, sonuç 예뻐요'dur.",
+   "예쁘어요": "예쁘어요 yanlıştır: ㅡ ile biten kökler 어요'dan önce onu düşürür, bu yüzden 예쁘다 예뻐요 olur.",
+   "예쁜": "예쁜 예쁜 꽃'taki gibi isimden önce gelen biçimdir; cümleyi bitiremez.",
+   "작았": "작았 geçmiş zaman köküdür; cümleyi bitirmek için 어요 gibi bir ek gerekir.",
+   "작어요": "작어요 yanlıştır: 작 kökünde ㅏ var, bu yüzden 아요 alır ve 작아요 olur.",
+   "작은": "작은 작은 집'teki gibi isimden önce gelen biçimdir; cümleyi bitiremez.",
+   "좋다요": "좋다요 sözlük biçimini 요 ile karıştırır; 좋 kökü 아요 alır ve 좋아요 olur.",
+   "좋어요": "좋어요 yanlıştır: 좋 kökünde ㅗ var, bu yüzden 아요 alır ve 좋아요 olur.",
+   "좋요": "좋요 bağlayıcı ünlüyü atlar; kökün 요'dan önce 아'ya ihtiyacı vardır: 좋아요.",
+   "크어요": "크어요 yanlıştır: ㅡ 어요'dan önce düşer, bu yüzden 크다 커요 olur.",
+   "크요": "크요 sondaki ünlüyü atlar; ㅡ düşer ve 어 eklenir, sonuç 커요'dur.",
+   "큰요": "큰요 isimden önce gelen 큰 biçimine 요 ekler; cümleyi bitirmek için 커요 kullanın."
+  }
  },
  "and-wa-gwa-hago": {
   "t": "와 / 과 / 하고 – isimlerde 've, ile'",
@@ -347,11 +490,59 @@
  },
  "past-asseo-eosseoyo": {
   "t": "-았어요 / -었어요 – geçmiş zaman",
-  "x": "Kök ünlüsü ㅏ veya ㅗ ise 았어요, değilse 었어요; 하다 했어요 olur. Ünlüler kaynaşır: 가다 → 갔어요, 오다 → 왔어요, 보다 → 봤어요, 마시다 → 마셨어요. \"어제 영화를 봤어요.\" (Dün film izledim.) \"아침에 빵을 먹었어요.\" (Sabah ekmek yedim.) \"주말에 청소했어요.\" (Hafta sonu temizlik yaptım.) Düzensiz kökler de değişir: 춥다 → 추웠어요. İsimlerde 이었어요 / 였어요."
+  "x": "Kök ünlüsü ㅏ veya ㅗ ise 았어요, değilse 었어요 kullanın; 하다 했어요 olur. Ünlüler kaynaşır: 가다 → 갔어요, 오다 → 왔어요, 보다 → 봤어요, 마시다 → 마셨어요. \"어제 영화를 봤어요.\" (Dün film izledim.) \"아침에 빵을 먹었어요.\" (Sabah ekmek yedim.) \"주말에 청소했어요.\" (Hafta sonu temizlik yaptım.) Düzensiz kökler de değişir: 춥다 → 추웠어요. İsimlerde 이었어요 / 였어요 kullanılır. 어제 veya 지난주 gibi zaman sözcükleri sık eşlik eder: \"지난주에 한국에 갔어요.\" (Geçen hafta Kore'ye gittim.)",
+  "mw": [
+   "Konuşmada ünlüler kaynaşır: 보다 봤어요 olur, 보았어요 değil.",
+   "하다 fiili 했어요 olur, 하었어요 değil: 청소했어요."
+  ],
+  "ow": {
+   "가고": "가고 'git ve ...' demektir; cümleleri bağlar, geçmiş zaman eki değildir.",
+   "가요": "가요 şimdiki zamandır; cümle geçmişe işaret ediyor, bu yüzden 갔어요 gerekir.",
+   "갈게요": "갈게요 'gideceğim' (bir söz) demektir; geçmişi anlatmaz.",
+   "공부할게요": "공부할게요 'çalışacağım' (bir söz) demektir; geçmişi anlatmaz.",
+   "공부할래요": "공부할래요 'çalışmak istiyorum' demektir; geçmişi anlatmaz.",
+   "공부해요": "공부해요 şimdiki zamandır; cümle geçmişe işaret ediyor, bu yüzden 공부했어요 gerekir.",
+   "마셔요": "마셔요 şimdiki zamandır; cümle geçmişe işaret ediyor, bu yüzden 마셨어요 gerekir.",
+   "마실게요": "마실게요 'içeceğim' (bir söz) demektir; geçmişi anlatmaz.",
+   "마실래요": "마실래요 'içmek istiyorum' demektir; geçmişi anlatmaz.",
+   "먹어요": "먹어요 şimdiki zamandır; cümle geçmişe işaret ediyor, bu yüzden 먹었어요 gerekir.",
+   "먹으면": "먹으면 'yersem' demektir; bir koşuldur, geçmiş zaman eki değildir.",
+   "먹을래요": "먹을래요 'yemek istiyorum' demektir; geçmişi anlatmaz.",
+   "보고": "보고 'gör ve ...' demektir; cümleleri bağlar, geçmiş zaman eki değildir.",
+   "볼게요": "볼게요 'bakacağım' (bir söz) demektir; geçmişi anlatmaz.",
+   "봐요": "봐요 şimdiki zamandır; cümle geçmişe işaret ediyor, bu yüzden 봤어요 gerekir.",
+   "써요": "써요 şimdiki zamandır; cümle geçmişe işaret ediyor, bu yüzden 썼어요 gerekir.",
+   "쓸게요": "쓸게요 'yazacağım' (bir söz) demektir; geçmişi anlatmaz.",
+   "쓸래요": "쓸래요 'yazmak istiyorum' demektir; geçmişi anlatmaz."
+  }
  },
  "future-l-geoyeyo": {
   "t": "-(으)ㄹ 거예요 – -ecek",
-  "x": "Plan veya tahmin bildirir. Ünlüden sonra ㄹ 거예요 (가다 → 갈 거예요), ünsüzden sonra 을 거예요 (먹다 → 먹을 거예요); ㄹ kökleri yalnızca 거예요 alır (살 거예요). \"내일 친구를 만날 거예요.\" (Yarın bir arkadaşımla buluşacağım.) \"저녁에 책을 읽을 거예요.\" (Akşam kitap okuyacağım.) \"내일은 추울 거예요.\" (Yarın hava herhalde soğuk olacak.) Dinleyene verilen söz için -(으)ㄹ게요 daha uygundur."
+  "x": "Plan veya tahmin bildirir. Ünlüden sonra ㄹ 거예요 (가다 → 갈 거예요), ünsüzden sonra 을 거예요 (먹다 → 먹을 거예요); ㄹ kökleri yalnızca 거예요 alır (살 거예요). \"내일 친구를 만날 거예요.\" (Yarın bir arkadaşımla buluşacağım.) \"저녁에 책을 읽을 거예요.\" (Akşam kitap okuyacağım.) \"내일은 추울 거예요.\" (Yarın herhalde hava soğuk olacak.) Dinleyene verilen söz için -(으)ㄹ게요 daha uygundur. 거예요 her zaman 거예요 yazılır, 거이에요 değil. Olumsuz için 안 ekleyin ya da -지 않을 거예요 kullanın.",
+  "mw": [
+   "만들다 gibi ㄹ ile biten kök yalnızca 거예요 alır: 만들 거예요.",
+   "거예요 yazın, 거이에요 değil; ünlüden sonra ek 예요'dur."
+  ],
+  "ow": {
+   "만나": "만나 çıplak bir köktür; 거예요'dan önce ㄹ ister, sonuç 만날'dır.",
+   "만나서": "만나서 'buluşup, bu yüzden ...' demektir; cümleleri bağlar ve 거예요'dan önce gelemez.",
+   "만났": "만났 geçmiş zaman köküdür; gelecek 거예요 için 만날 gerekir.",
+   "만드": "만드 kısaltılmış köktür; 거예요'dan önce ㄹ kökü 만들다 ㄹ'yi korur, sonuç 만들'dir.",
+   "만들는": "만들는 şimdiki zaman sıfat biçimini karıştırır; gelecek için 만들 + 거예요 gerekir.",
+   "만들을": "만들을 zaten ㄹ ile biten köke 을 ekler; ㄹ kökleri 을 almaz: 만들 거예요.",
+   "먹": "먹 çıplak bir köktür; 거예요'dan önce ünsüzlü kök 을 ister, sonuç 먹을'dir.",
+   "먹고": "먹고 'ye ve ...' demektir; cümleleri bağlar ve 거예요'dan önce gelemez.",
+   "먹었": "먹었 geçmiş zaman köküdür; gelecek 거예요 için 먹을 gerekir.",
+   "보": "보 çıplak bir köktür; 거예요'dan önce ünlülü kök ㄹ ister, sonuç 볼'dür.",
+   "보고": "보고 'gör ve ...' demektir; cümleleri bağlar ve 거예요'dan önce gelemez.",
+   "봤": "봤 geçmiş zaman köküdür; gelecek 거예요 için 볼 gerekir.",
+   "자고": "자고 'uyu ve ...' demektir; cümleleri bağlar ve 거예요'dan önce gelemez.",
+   "자는": "자는 şimdiki zaman sıfat biçimidir; gelecek için 잘 + 거예요 gerekir.",
+   "자서": "자서 'uyuyup, bu yüzden ...' demektir; neden bildirir ve 거예요'dan önce gelemez.",
+   "하": "하 çıplak bir köktür; 거예요'dan önce ㄹ ister, sonuç 할'dir.",
+   "하고": "하고 'yap ve ...' demektir; cümleleri bağlar ve 거예요'dan önce gelemez.",
+   "했는": "했는 geçmiş zaman sıfat biçimidir; gelecek için 할 + 거예요 gerekir."
+  }
  },
  "progressive-go-itda": {
   "t": "-고 있어요 – -iyor",
@@ -439,7 +630,25 @@
  },
  "possessive-eui": {
   "t": "의 / 제 / 내 – iyelik",
-  "x": "의 sahip ile nesneyi bağlar: sahip + 의 + nesne. Ek olarak genellikle 에 gibi okunur. \"이것은 선생님의 책이에요.\" (Bu öğretmenin kitabı.) 저의 제'ye (kibar), 나의 내'ye (samimi) kısalır: \"제 이름은 민아예요.\" (Adım Mina.) Konuşmada isimler arasındaki 의 çoğu zaman düşer: \"친구 집에 가요.\" (Arkadaşımın evine gidiyorum.) Aile, ev ve okul için Koreliler 'benim' yerine çoğu kez 우리, 'bizim' der."
+  "x": "의 sahip ile nesneyi bağlar, sıra sahip + 의 + nesne'dir. Ek olarak genellikle 에 gibi okunur. \"이것은 선생님의 책이에요.\" (Bu öğretmenin kitabı.) 저의 제'ye (kibar), 나의 내'ye (samimi) kısalır: \"제 이름은 민아예요.\" (Adım Mina.) Konuşmada isimler arasındaki 의 çoğu zaman düşer: \"친구 집에 가요.\" (Arkadaşımın evine gidiyorum.) Aile, ev ve okul için Koreliler 'benim' yerine çoğu kez 우리, yani 'bizim' der. 제 (benim) ile 제가'yı (ben, özne olarak) karıştırmayın.",
+  "mw": [
+   "의 sahibi ve nesneyi bağlar: 선생님의 책, 선생님를 책 değil.",
+   "'Benim' isimden önce 제'dir; 저가 / 제가 özne olarak 'ben' demektir."
+  ],
+  "ow": {
+   "나가": "나가 'ben'in nadir bir özne biçimidir; isimden önce 'benim' anlamına gelmez.",
+   "나는": "나는 konu olarak 'ben' demektir; isimden önce 'benim' anlamına gelmez.",
+   "나를": "나를 nesne olarak 'beni' demektir; isimden önce 'benim' anlamına gelmez.",
+   "내가": "내가 özne olarak 'ben' demektir; 'benim' için 가 olmadan 내 kullanın.",
+   "를": "를 nesneyi gösterir; sahibi bir nesneye bağlamaz.",
+   "에": "에 yer ya da zamanı gösterir; sahibi bir nesneye bağlamaz.",
+   "에게": "에게 bir şeyi alan kişiyi gösterir; sahibi bir nesneye bağlamaz.",
+   "을": "을 nesneyi gösterir; sahibi bir nesneye bağlamaz.",
+   "이": "이 özneyi gösterir; sahibi bir nesneye bağlamaz.",
+   "저는": "저는 konu olarak 'ben' demektir; 'benim' için isimden önce 제 kullanın.",
+   "저를": "저를 nesne olarak 'beni' demektir; 'benim' için isimden önce 제 kullanın.",
+   "제가": "제가 özne olarak 'ben' demektir; 'benim' için 가 olmadan 제 kullanın."
+  }
  },
  "direction-ro": {
   "t": "(으)로 – yöne; araçla",

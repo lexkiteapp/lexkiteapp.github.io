@@ -297,7 +297,28 @@
    "example": "지금 커피를 마셔요.",
    "example_en": "I am drinking coffee now.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간 + 아요(ㅏ·ㅗ) · 어요(그 외) · 하다 → 해요",
+   "mistakes": [
+    {
+     "wrong": "저는 밥을 먹아요.",
+     "right": "저는 밥을 먹어요."
+    },
+    {
+     "wrong": "주말에 일하어요.",
+     "right": "주말에 일해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "지금 커피를 마셔요.",
+     "en": "I am drinking coffee now."
+    },
+    {
+     "s": "아침에 빵을 먹어요.",
+     "en": "I eat bread in the morning."
+    }
+   ]
   },
   {
    "id": "hada-haeyo",
@@ -532,7 +553,28 @@
    "example": "저는 이 층에 살아요.",
    "example_en": "I live on the second floor.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "일 · 이 · 삼 … 십 · 백 · 천 · 만 (층 · 번 · 분 · 월 · 원 앞)",
+   "mistakes": [
+    {
+     "wrong": "저는 둘 층에 살아요.",
+     "right": "저는 이 층에 살아요."
+    },
+    {
+     "wrong": "일만 원이에요.",
+     "right": "만 원이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 이 층에 살아요.",
+     "en": "I live on the second floor."
+    },
+    {
+     "s": "십 분 기다렸어요.",
+     "en": "I waited ten minutes."
+    }
+   ]
   },
   {
    "id": "native-numbers",
@@ -543,7 +585,28 @@
    "example": "사과가 세 개 있어요.",
    "example_en": "There are three apples.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "하나·한 · 둘·두 · 셋·세 · 넷·네 · 스물·스무 + 개 · 명 · 잔 · 살",
+   "mistakes": [
+    {
+     "wrong": "사과가 셋 개 있어요.",
+     "right": "사과가 세 개 있어요."
+    },
+    {
+     "wrong": "저는 이십 살이에요.",
+     "right": "저는 스무 살이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "사과가 세 개 있어요.",
+     "en": "There are three apples."
+    },
+    {
+     "s": "커피 한 잔 주세요.",
+     "en": "One cup of coffee, please."
+    }
+   ]
   },
   {
    "id": "counters-gae-myeong",
@@ -586,7 +649,28 @@
    "example": "지금 세 시 삼십 분이에요.",
    "example_en": "It is 3:30 now.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(고유어) + 시 · N(한자어) + 분 · 반",
+   "mistakes": [
+    {
+     "wrong": "지금 삼 시예요.",
+     "right": "지금 세 시예요."
+    },
+    {
+     "wrong": "오 시 삼십 분이에요.",
+     "right": "다섯 시 삼십 분이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "지금 세 시 삼십 분이에요.",
+     "en": "It is 3:30 now."
+    },
+    {
+     "s": "일곱 시 반에 일어나요.",
+     "en": "I get up at half past seven."
+    }
+   ]
   },
   {
    "id": "dates-days",
@@ -597,7 +681,28 @@
    "example": "오늘은 삼 월 오 일이에요.",
    "example_en": "Today is March 5th.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N년 N월 N일 · 요일 (월·화·수·목·금·토·일요일)",
+   "mistakes": [
+    {
+     "wrong": "오늘은 삼 달 오 일이에요.",
+     "right": "오늘은 삼 월 오 일이에요."
+    },
+    {
+     "wrong": "육월 이십 일이에요.",
+     "right": "유월 이십 일이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "오늘은 삼 월 오 일이에요.",
+     "en": "Today is March 5th."
+    },
+    {
+     "s": "금요일에 시험이 있어요.",
+     "en": "There is a test on Friday."
+    }
+   ]
   },
   {
    "id": "price-won",
@@ -608,7 +713,28 @@
    "example": "이 빵은 이천 원이에요.",
    "example_en": "This bread is 2,000 won.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(한자어) + 원 · 만 · 천 · 백",
+   "mistakes": [
+    {
+     "wrong": "이 빵은 두 천 원이에요.",
+     "right": "이 빵은 이천 원이에요."
+    },
+    {
+     "wrong": "일만 원이에요.",
+     "right": "만 원이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 빵은 이천 원이에요.",
+     "en": "This bread is 2,000 won."
+    },
+    {
+     "s": "모두 이만 오천 원이에요.",
+     "en": "It is 25,000 won altogether."
+    }
+   ]
   },
   {
    "id": "demonstratives",
@@ -683,7 +809,28 @@
    "example": "이 집은 커요.",
    "example_en": "This house is big.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "형용사 어간 + 아요 · 어요 · 해요 (≠ 이에요)",
+   "mistakes": [
+    {
+     "wrong": "이 집은 크어요.",
+     "right": "이 집은 커요."
+    },
+    {
+     "wrong": "이 집은 커 이에요.",
+     "right": "이 집은 커요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 집은 커요.",
+     "en": "This house is big."
+    },
+    {
+     "s": "날씨가 좋아요.",
+     "en": "The weather is nice."
+    }
+   ]
   },
   {
    "id": "and-wa-gwa-hago",
@@ -758,7 +905,28 @@
    "example": "어제 영화를 봤어요.",
    "example_en": "I watched a movie yesterday.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간 + 았어요(ㅏ·ㅗ) · 었어요(그 외) · 하다 → 했어요",
+   "mistakes": [
+    {
+     "wrong": "어제 영화를 보았어요.",
+     "right": "어제 영화를 봤어요."
+    },
+    {
+     "wrong": "어제 일하었어요.",
+     "right": "어제 일했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어제 영화를 봤어요.",
+     "en": "I watched a movie yesterday."
+    },
+    {
+     "s": "아침에 빵을 먹었어요.",
+     "en": "I ate bread in the morning."
+    }
+   ]
   },
   {
    "id": "future-l-geoyeyo",
@@ -769,7 +937,28 @@
    "example": "내일 친구를 만날 거예요.",
    "example_en": "I will meet a friend tomorrow.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ 거예요 · V 어간(받침○) + 을 거예요",
+   "mistakes": [
+    {
+     "wrong": "내일 친구를 만나을 거예요.",
+     "right": "내일 친구를 만날 거예요."
+    },
+    {
+     "wrong": "저녁에 먹을 거이에요.",
+     "right": "저녁에 먹을 거예요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "내일 친구를 만날 거예요.",
+     "en": "I will meet a friend tomorrow."
+    },
+    {
+     "s": "저녁에 책을 읽을 거예요.",
+     "en": "I will read this evening."
+    }
+   ]
   },
   {
    "id": "progressive-go-itda",
@@ -951,7 +1140,28 @@
    "example": "이것은 선생님의 책이에요.",
    "example_en": "This is the teacher's book.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(소유자) + 의 + N · 저의 → 제 · 나의 → 내",
+   "mistakes": [
+    {
+     "wrong": "이것은 선생님를 책이에요.",
+     "right": "이것은 선생님의 책이에요."
+    },
+    {
+     "wrong": "저가 이름은 민아예요.",
+     "right": "제 이름은 민아예요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이것은 선생님의 책이에요.",
+     "en": "This is the teacher's book."
+    },
+    {
+     "s": "제 이름은 민아예요.",
+     "en": "My name is Mina."
+    }
+   ]
   },
   {
    "id": "direction-ro",
