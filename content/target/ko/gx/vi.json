@@ -887,11 +887,47 @@
  },
  "ability-l-su-itda": {
   "t": "-(으)ㄹ 수 있어요 / 없어요 – có thể, không thể",
-  "x": "Sau nguyên âm thêm ㄹ 수 있어요 (할 수 있어요), sau patchim thêm 을 수 있어요 (읽을 수 있어요); gốc có ㄹ chỉ thêm 수 (놀 수 있어요). Diễn tả khả năng: \"저는 한국어를 말할 수 있어요.\" (Tôi nói được tiếng Hàn.) \"오늘은 갈 수 없어요.\" (Hôm nay tôi không đi được.) \"여기에서 표를 살 수 있어요?\" (Ở đây mua vé được không?) 수 là một từ riêng nên phải viết cách. Khi xin phép, -아도 돼요 thường tự nhiên hơn."
+  "x": "Sau nguyên âm thêm ㄹ 수 있어요 (할 수 있어요), sau patchim thêm 을 수 있어요 (읽을 수 있어요); gốc có ㄹ chỉ thêm 수 (놀 수 있어요). Diễn tả khả năng hoặc sự có thể: \"저는 한국어를 말할 수 있어요.\" (Tôi nói được tiếng Hàn.) \"오늘은 갈 수 없어요.\" (Hôm nay tôi không đi được.) \"여기에서 표를 살 수 있어요?\" (Ở đây mua vé được không?) 수 là một từ riêng nên phải viết cách. Khi xin phép, -아도 돼요 thường tự nhiên hơn. Ở quá khứ: 갈 수 없었어요 (Tôi đã không đi được). Để hỏi về khả năng, chỉ cần lên giọng: 할 수 있어요?",
+  "mw": [
+   "Trước 수 phải dùng dạng định ngữ có ㄹ: 말할 수, không phải 말하수.",
+   "수 là từ riêng nên phải viết cách: 갈 수 없어요, không phải 갈수 없어요."
+  ],
+  "ow": {
+   "걷고": "걷고 nghĩa là 'đi bộ rồi...'; nó nối hai mệnh đề, không phải dạng định ngữ cần có trước 수.",
+   "걷는": "걷는 là dạng định ngữ hiện tại; trước 수 있어요 cần dạng định ngữ tương lai 걸을.",
+   "걸": "걸 chỉ là một phần của 걸을; 걷다 là gốc ㄷ nên thành 걸 + 을 trước nguyên âm, tạo ra 걸을 수 있어요.",
+   "걸은": "걸은 là dạng định ngữ quá khứ; trước 수 있어요 cần dạng định ngữ tương lai 걸을.",
+   "만": "만 nghĩa là 'chỉ'; nó không tạo ra mẫu diễn tả khả năng -(으)ㄹ 수 있어요.",
+   "만드는": "만드는 là dạng định ngữ hiện tại; trước 수 있어요, gốc có ㄹ chỉ thêm ㄹ nên thành 만들 수.",
+   "만든": "만든 là dạng định ngữ quá khứ; trước 수 있어요 cần dùng 만들.",
+   "만들은": "만들은 thêm 은 vào gốc có ㄹ; gốc có ㄹ chỉ thêm ㄹ nên thành 만들 수.",
+   "줄": "줄 là danh từ trong mẫu -(으)ㄹ 줄 알다 'biết cách làm'; nó không phù hợp với -(으)ㄹ 수 있어요.",
+   "하는": "하는 là dạng định ngữ hiện tại; trước 수 있어요 cần dùng 할.",
+   "한": "한 là dạng định ngữ quá khứ; trước 수 있어요 cần dùng 할.",
+   "해": "해 là dạng -아 / -어; trước 수 있어요 cần dạng định ngữ 할."
+  }
  },
  "obligation-eoya-hae": {
   "t": "-아야 / -어야 해요 – phải",
-  "x": "Sau ㅏ, ㅗ dùng 아야, còn lại dùng 어야; 하다 thành 해야. Theo sau là 해요, hoặc 돼요 trong khẩu ngữ: \"내일 일찍 일어나야 해요.\" (Mai tôi phải dậy sớm.) \"약을 먹어야 돼요.\" (Bạn phải uống thuốc.) \"여권이 있어야 해요.\" (Phải có hộ chiếu.) Quá khứ là 해야 했어요. Muốn nói 'không cần phải' thì đừng phủ định thành 안 해야 해요, mà dùng -지 않아도 돼요 hoặc 안 …도 돼요: \"안 와도 돼요.\" (Bạn không cần đến.)"
+  "x": "Dùng 아야 sau ㅏ hoặc ㅗ, các trường hợp còn lại dùng 어야; 하다 thành 해야. Theo sau là 해요 hoặc, trong khẩu ngữ, 돼요: \"내일 일찍 일어나야 해요.\" (Mai tôi phải dậy sớm.) \"약을 먹어야 돼요.\" (Bạn cần uống thuốc.) \"여권이 있어야 해요.\" (Bạn phải có hộ chiếu.) Quá khứ là 해야 했어요. Muốn nói 'không cần phải' thì đừng phủ định thành 안 해야 해요, mà dùng -지 않아도 돼요: \"안 와도 돼요.\" (Bạn không cần đến.) Đuôi 야 là mấu chốt: thiếu nó thì câu không còn nghĩa bắt buộc.",
+  "mw": [
+   "하다 thành 해야 nên không thêm 아: 해야 해요, không phải 해아야 해요.",
+   "Nghĩa bắt buộc cần 야, không phải 도: 여권이 있어야 해요, không phải 있어도 해요."
+  ],
+  "ow": {
+   "도": "도 nghĩa là 'cũng' hoặc 'dù'; nghĩa bắt buộc cần đuôi 야 ngay sau 아 / 어.",
+   "면": "면 nghĩa là 'nếu'; nghĩa bắt buộc cần 야, không phải điều kiện.",
+   "반납하야": "반납하야 sai: động từ 하다 dùng 해, nên dạng đúng là 반납해야.",
+   "반납해도": "반납해도 nghĩa là 'dù tôi trả lại'; nó diễn tả sự cho phép, không phải bắt buộc.",
+   "반납해서": "반납해서 nghĩa là 'trả lại nên...'; nó nêu lý do, không phải bắt buộc.",
+   "벗아야": "벗아야 sai: gốc 벗 có ㅓ nên dùng 어야, thành 벗어야.",
+   "벗어도": "벗어도 nghĩa là 'dù tôi cởi ra'; nó diễn tả sự cho phép, không phải bắt buộc.",
+   "벗어서": "벗어서 nghĩa là 'cởi ra rồi...'; nó nêu lý do hoặc trình tự, không phải bắt buộc.",
+   "서": "서 nêu lý do hoặc trình tự; nghĩa bắt buộc cần 야.",
+   "쉬아야": "쉬아야 sai: gốc 쉬 kết thúc bằng ㅣ nên dùng 어야, thành 쉬어야.",
+   "쉬어도": "쉬어도 nghĩa là 'dù tôi nghỉ'; nó diễn tả sự cho phép, không phải bắt buộc.",
+   "쉬어서": "쉬어서 nghĩa là 'nghỉ nên...'; nó nêu lý do, không phải bắt buộc."
+  }
  },
  "permission-eodo-dwae": {
   "t": "-아도 / -어도 돼요 – được phép",
@@ -908,15 +944,59 @@
  },
  "prohibition-myeon-an-dwae": {
   "t": "-(으)면 안 돼요 – không được phép",
-  "x": "Sau nguyên âm hoặc ㄹ thêm 면 안 돼요, sau patchim khác thêm 으면 안 돼요. Nghĩa đen là 'nếu làm thì không được': \"여기서 담배를 피우면 안 돼요.\" (Không được hút thuốc ở đây.) \"박물관에서 음식을 먹으면 안 돼요.\" (Không được ăn uống trong bảo tàng.) \"수업에 늦으면 안 돼요.\" (Không được đi học muộn.) Cách nói này khá cứng; với người lạ, -지 마세요 là lời đề nghị mềm hơn: \"들어가지 마세요.\" (Xin đừng vào.)"
+  "x": "Sau nguyên âm hoặc ㄹ thêm 면 안 돼요, sau patchim khác thêm 으면 안 돼요. Nghĩa đen là 'nếu làm thì không được': \"여기서 담배를 피우면 안 돼요.\" (Không được hút thuốc ở đây.) \"박물관에서 음식을 먹으면 안 돼요.\" (Không được ăn uống trong bảo tàng.) \"수업에 늦으면 안 돼요.\" (Không được đi học muộn.) Cách nói này có thể nghe khá mạnh; với người lạ, -지 마세요 là lời đề nghị mềm hơn: \"들어가지 마세요.\" (Xin đừng vào.) Câu hỏi 돼요? dùng để xin phép. Hãy so sánh 도 돼요 'được phép' với 면 안 돼요 'không được'.",
+  "mw": [
+   "Sau nguyên âm thêm 면, không phải 으면: 피우면 안 돼요.",
+   "Sau gốc có patchim thêm 으면: 늦으면 안 돼요, không phải 늦면 안 돼요."
+  ],
+  "ow": {
+   "고": "고 nghĩa là 'và', dùng nối mệnh đề; nghĩa cấm đoán cần 면 ngay trước 안 돼요.",
+   "도": "도 nghĩa là 'cũng' hoặc 'dù'; đi với 안 돼요 thì nó không tạo thành nghĩa cấm đoán.",
+   "러": "러 là một phần của 으러 'để'; nó không tạo thành nghĩa cấm đoán.",
+   "려고": "려고 nghĩa là 'định'; nó không tạo thành nghĩa cấm đoán.",
+   "면": "면 đứng sau gốc kết thúc bằng nguyên âm hoặc ㄹ; sau gốc có patchim cần dùng 으면.",
+   "서": "서 nêu lý do; nó không tạo thành nghĩa cấm đoán với 안 돼요.",
+   "으러": "으러 nghĩa là 'để'; nó không tạo thành nghĩa cấm đoán.",
+   "으려고": "으려고 nghĩa là 'định'; nó không tạo thành nghĩa cấm đoán.",
+   "으면": "으면 đứng sau gốc có patchim; sau gốc kết thúc bằng nguyên âm hoặc ㄹ cần dùng 면."
+  }
  },
  "intention-ryeogo": {
   "t": "-(으)려고 해요 – định, dự định",
-  "x": "Sau nguyên âm hoặc ㄹ thêm 려고 (가려고, 만들려고), sau patchim khác thêm 으려고 (먹으려고). Đi với 해요 để nói ý định chưa thực hiện: \"저는 내년에 한국에 가려고 해요.\" (Năm sau tôi định đi Hàn Quốc.) \"저녁에는 김밥을 만들려고 해요.\" (Tối nay tôi định làm kimbap.) 하려고 했는데 nghĩa là 'định làm nhưng...'. Không kèm 해요, -(으)려고 nối mục đích với hành động: \"살을 빼려고 운동해요.\" (Tôi tập thể dục để giảm cân.)"
+  "x": "Sau nguyên âm hoặc ㄹ thêm 려고 (가려고, 만들려고), sau patchim khác thêm 으려고 (먹으려고). Đi với 해요 để nói kế hoạch hoặc ý định chưa thực hiện, thường kèm từ chỉ thời gian: \"저는 내년에 한국에 가려고 해요.\" (Năm sau tôi định đi Hàn Quốc.) \"저녁에는 김밥을 만들려고 해요.\" (Tối nay tôi định làm kimbap.) 하려고 했는데 nghĩa là 'tôi đã định làm nhưng...'. Không có 해요, -(으)려고 nối mục đích với hành động: \"살을 빼려고 운동해요.\" (Tôi tập thể dục để giảm cân.) Chủ ngữ của cả hai vế là cùng một người.",
+  "mw": [
+   "Sau nguyên âm thêm 려고, không phải 으려고: 가려고 해요.",
+   "Gốc có ㄹ chỉ thêm 려고: 만들려고, không phải 만들으려고."
+  ],
+  "ow": {
+   "고": "고 nghĩa là 'và'; mẫu chỉ ý định cần 려고 trước 해요.",
+   "러": "러 là một phần của 으러 'để', cần động từ di chuyển; nó không diễn tả ý định với 해요.",
+   "려고": "려고 đứng sau gốc kết thúc bằng nguyên âm hoặc ㄹ; sau gốc có patchim cần dùng 으려고.",
+   "면": "면 nghĩa là 'nếu'; nó đặt điều kiện, không diễn tả ý định.",
+   "서": "서 nêu lý do hoặc trình tự; nó không diễn tả ý định.",
+   "어서": "어서 nêu lý do; nó không diễn tả ý định.",
+   "으러": "으러 nghĩa là 'để', cần động từ di chuyển; nó không diễn tả ý định với 해요.",
+   "으려고": "으려고 đứng sau gốc có patchim; sau gốc kết thúc bằng nguyên âm hoặc ㄹ cần dùng 려고."
+  }
  },
  "experience-eun-jeok": {
   "t": "-(으)ㄴ 적이 있어요 – đã từng",
-  "x": "Sau nguyên âm thêm ㄴ 적 (간 적), sau patchim thêm 은 적 (먹은 적); gốc có ㄹ thì bỏ ㄹ (산 적). Thêm 있어요 là 'đã từng', 없어요 là 'chưa từng': \"저는 한국에 간 적이 있어요.\" (Tôi đã từng đến Hàn Quốc.) \"홍어를 먹은 적이 없어요.\" (Tôi chưa bao giờ ăn cá đuối lên men.) \"한복을 입어 본 적이 있어요?\" (Bạn đã từng mặc thử hanbok chưa?) Dùng cho trải nghiệm đáng kể, không dùng cho chuyện thường ngày như bữa sáng hôm qua."
+  "x": "Sau nguyên âm thêm ㄴ 적 (간 적), sau patchim thêm 은 적 (먹은 적); gốc có ㄹ thì bỏ ㄹ (산 적). Thêm 있어요 là 'đã từng', 없어요 là 'chưa từng': \"저는 한국에 간 적이 있어요.\" (Tôi đã từng đến Hàn Quốc.) \"홍어를 먹은 적이 없어요.\" (Tôi chưa bao giờ ăn cá đuối lên men.) \"한복을 입어 본 적이 있어요?\" (Bạn đã từng mặc thử hanbok chưa?) Dùng cho trải nghiệm đáng chú ý, không dùng cho việc thường ngày như bữa sáng hôm qua. 적 là danh từ nghĩa là 'lần' hoặc 'dịp'; thường đi với 한 번 'một lần'.",
+  "mw": [
+   "Sau nguyên âm chỉ thêm ㄴ: 간 적, không phải 가은 적.",
+   "Để nói trải nghiệm dùng 적, không phải 때: 간 적이 있어요."
+  ],
+  "ow": {
+   "때": "때 nghĩa là 'khi', dùng nối mệnh đề thời gian; mẫu trải nghiệm dùng danh từ 적.",
+   "보는": "보는 là dạng định ngữ hiện tại của 보다; mẫu trải nghiệm cần dạng định ngữ quá khứ 본 trước 적.",
+   "볼": "볼 là dạng định ngữ tương lai; mẫu trải nghiệm cần dạng định ngữ quá khứ 본 trước 적.",
+   "봐": "봐 là dạng -아 / -어; mẫu trải nghiệm cần dạng định ngữ quá khứ 본 trước 적.",
+   "수": "수 thuộc mẫu -(으)ㄹ 수 있어요 'có thể'; nó không diễn tả trải nghiệm.",
+   "에": "에 chỉ nơi chốn hoặc thời gian; nó không thay được danh từ 적.",
+   "으로": "으로 chỉ phương hướng hoặc phương tiện; nó không thay được danh từ 적.",
+   "을": "을 đánh dấu tân ngữ; nó không thay được danh từ 적.",
+   "줄": "줄 thuộc mẫu -(으)ㄹ 줄 알다 'biết cách làm'; nó không diễn tả trải nghiệm."
+  }
  },
  "try-eo-bwayo": {
   "t": "-아 / -어 보세요 – hãy thử",
@@ -934,19 +1014,85 @@
  },
  "purpose-eureo": {
   "t": "-(으)러 가요 – đi để làm gì",
-  "x": "Sau nguyên âm hoặc ㄹ thêm 러 (사러, 놀러), sau patchim khác thêm 으러 (먹으러). Nêu mục đích của việc di chuyển và vế sau phải là 가다, 오다, 다니다 hay động từ tương tự: \"저는 책을 사러 가요.\" (Tôi đi mua sách.) \"점심 먹으러 갑시다.\" (Ta đi ăn trưa nào.) \"친구가 놀러 왔어요.\" (Bạn đến nhà tôi chơi.) Với động từ khác thì dùng -(으)려고 hoặc -기 위해서. Thì được chia ở động từ di chuyển, không chia ở phần mục đích."
+  "x": "Sau nguyên âm hoặc ㄹ thêm 러 (사러, 놀러), sau patchim khác thêm 으러 (먹으러). Nêu mục đích của việc di chuyển và phải theo sau bởi 가다, 오다, 다니다 hay động từ tương tự: \"저는 책을 사러 가요.\" (Tôi đi mua sách.) \"점심 먹으러 갑시다.\" (Ta đi ăn trưa nào.) \"친구가 놀러 왔어요.\" (Bạn đến nhà tôi chơi.) Với động từ khác thì dùng -(으)려고 hoặc -기 위해서. Thì được chia ở động từ di chuyển chính, không chia ở phần mục đích: 사러 갔어요. Viết liền gốc động từ với 러, không cách.",
+  "mw": [
+   "Đuôi đúng là 러, không phải 려: 사러 가요.",
+   "Sau gốc có patchim thêm 으러: 먹으러 가요, không phải 먹려고 가요."
+  ],
+  "ow": {
+   "러고": "러고 không phải đuôi câu có thật; mục đích của việc đi là 러 (sau nguyên âm) hoặc 으러.",
+   "려": "려 là dạng chưa đầy đủ của 려고 'định'; mục đích của việc đi là 러.",
+   "려는": "려는 là dạng định ngữ của 려고 'định'; mục đích của việc đi là 러.",
+   "먹려고": "먹려고 sai hai chỗ: gốc có patchim cần 으, và 려고 nghĩa là 'định', không phải 'để đi làm gì'.",
+   "먹어러": "먹어러 gắn 러 vào dạng -어; 러 gắn thẳng vào gốc, thành 먹으러.",
+   "먹으러고": "먹으러고 thừa một chữ 고; mẫu chỉ mục đích kết thúc bằng 으러 trước 가요.",
+   "으러": "으러 đứng sau gốc có patchim; sau gốc kết thúc bằng nguyên âm hoặc ㄹ cần dùng 러.",
+   "지": "지 tạo thành 지 않다 hoặc 지 마세요; nó không nêu mục đích của việc đi.",
+   "찾는": "찾는 là dạng định ngữ hiện tại; mục đích của việc đi cần 으러.",
+   "찾아서": "찾아서 nghĩa là 'tìm rồi...'; nó chỉ trình tự hoặc lý do, không phải mục đích của việc đi.",
+   "찾지": "찾지 tạo thành 찾지 않다 'không tìm'; nó không nêu mục đích của việc đi."
+  }
  },
  "while-eumyeonseo": {
   "t": "-(으)면서 – vừa... vừa",
-  "x": "Sau nguyên âm hoặc ㄹ thêm 면서 (보면서, 만들면서), sau patchim khác thêm 으면서 (먹으면서); 듣다 thành 들으면서. Hai hành động diễn ra cùng lúc và chung một chủ ngữ: \"음악을 들으면서 공부해요.\" (Tôi vừa nghe nhạc vừa học.) \"걸으면서 전화하지 마세요.\" (Đừng vừa đi vừa gọi điện.) Cũng dùng nối hai đặc điểm: \"싸면서 맛있어요.\" (Vừa rẻ lại vừa ngon.) Nếu hai chủ ngữ khác nhau thì dùng -는 동안."
+  "x": "Sau nguyên âm hoặc ㄹ thêm 면서 (보면서, 만들면서), sau patchim khác thêm 으면서 (먹으면서); 듣다 thành 들으면서. Hai hành động diễn ra cùng lúc và có cùng chủ ngữ: \"음악을 들으면서 공부해요.\" (Tôi vừa nghe nhạc vừa học.) \"걸으면서 전화하지 마세요.\" (Đừng vừa đi vừa gọi điện.) Cũng dùng nối hai đặc điểm: \"싸면서 맛있어요.\" (Vừa rẻ lại vừa ngon.) Nếu hai chủ ngữ khác nhau thì dùng -는 동안 thay thế. Không bao giờ dùng cho những hành động diễn ra nối tiếp nhau.",
+  "mw": [
+   "Sau gốc có patchim thêm 으면서: 먹으면서, không phải 먹면서.",
+   "듣다 đổi ㄷ thành ㄹ trước nguyên âm: 들으면서, không phải 듣으면서."
+  ],
+  "ow": {
+   "고서": "고서 nghĩa là 'sau khi làm'; nó diễn tả trình tự, không phải hai hành động cùng lúc.",
+   "다가서": "다가서 không phải đuôi câu chuẩn; nghĩa 'trong khi' được diễn đạt bằng 면서.",
+   "도록": "도록 nghĩa là 'để cho'; nó không có nghĩa 'trong khi'.",
+   "먹으고서": "먹으고서 không phải dạng hợp lệ; 고서 gắn thẳng vào gốc và nghĩa là 'sau khi', không phải 'trong khi'.",
+   "먹으며서": "먹으며서 trộn lẫn 며 và 서; 'trong khi' là 으면서 hoặc 으며.",
+   "먹으면": "먹으면 nghĩa là 'nếu ăn'; nó đặt điều kiện, không phải hai hành động cùng lúc.",
+   "먹으서": "먹으서 không phải đuôi hợp lệ; 서 đi sau 아 / 어, còn 'trong khi' là 으면서.",
+   "먹지만": "먹지만 nghĩa là 'ăn nhưng'; nó diễn tả sự tương phản, không có nghĩa 'trong khi'.",
+   "서": "서 nêu lý do hoặc trình tự; nó không có nghĩa 'trong khi'.",
+   "읽어서": "읽어서 nghĩa là 'đọc nên...' hoặc 'đọc rồi...'; nó không có nghĩa 'trong khi'.",
+   "읽지만": "읽지만 nghĩa là 'đọc nhưng'; nó diễn tả sự tương phản, không có nghĩa 'trong khi'.",
+   "지만": "지만 nghĩa là 'nhưng'; nó diễn tả sự tương phản, không có nghĩa 'trong khi'."
+  }
  },
  "before-gi-jeone": {
   "t": "-기 전에 – trước khi",
-  "x": "Thêm 기 전에 vào gốc động từ, patchim không làm đổi dạng: 자기 전에, 먹기 전에. \"자기 전에 이를 닦아요.\" (Tôi đánh răng trước khi ngủ.) \"먹기 전에 손을 씻으세요.\" (Hãy rửa tay trước khi ăn.) \"출발하기 전에 전화했어요.\" (Tôi đã gọi trước khi xuất phát.) Phần trước 기 không bao giờ mang 았 / 었, kể cả khi câu ở quá khứ. Với danh từ chỉ cần 전에: \"식사 전에 약을 드세요.\" (Uống thuốc trước bữa ăn nhé.)"
+  "x": "Thêm 기 전에 vào gốc động từ, patchim không làm đổi dạng: 자기 전에, 먹기 전에. \"자기 전에 이를 닦아요.\" (Tôi đánh răng trước khi ngủ.) \"먹기 전에 손을 씻으세요.\" (Hãy rửa tay trước khi ăn.) \"출발하기 전에 전화했어요.\" (Tôi đã gọi điện trước khi xuất phát.) Phần trước 기 không bao giờ mang 았 / 었, kể cả khi câu ở quá khứ. Với danh từ chỉ cần 전에: \"식사 전에 약을 드세요.\" (Hãy uống thuốc trước bữa ăn.) Mẫu đối lập là -(으)ㄴ 후에, nghĩa là 'sau khi' (làm xong việc này rồi mới làm việc kia).",
+  "mw": [
+   "Dùng 기 tạo danh từ trước 전에: 자기 전에, không phải 자는 전에.",
+   "Không bao giờ đặt 았 / 었 chỉ quá khứ trước 기: 먹기 전에, không phải 먹었기 전에."
+  ],
+  "ow": {
+   "고": "고 nghĩa là 'và'; nó không có nghĩa 'trước khi'.",
+   "는": "는 là trợ từ chủ đề hoặc dạng định ngữ hiện tại; 'trước khi' được diễn đạt bằng 전 ngay sau 기.",
+   "때": "때 nghĩa là 'khi'; nó không có nghĩa 'trước khi'.",
+   "을": "을 đánh dấu tân ngữ; 'trước khi' được diễn đạt bằng 전.",
+   "중": "중 nghĩa là 'đang trong lúc'; nó không có nghĩa 'trước khi'.",
+   "후": "후 nghĩa là 'sau'; nó là từ đối lập với 전 'trước'."
+  }
  },
  "after-eun-hue": {
   "t": "-(으)ㄴ 후에 / -고 나서 – sau khi",
-  "x": "-(으)ㄴ 후에: sau nguyên âm dùng ㄴ (본 후에), sau patchim dùng 은 (먹은 후에); gốc có ㄹ thì bỏ ㄹ (만든 후에). -고 나서 gắn vào mọi gốc động từ, nhấn mạnh việc trước phải xong đã. \"밥을 먹은 후에 커피를 마셔요.\" (Ăn cơm xong tôi uống cà phê.) \"숙제를 하고 나서 놀아요.\" (Làm bài xong rồi mới chơi.) 다음에, 뒤에 dùng tương tự 후에. Với danh từ chỉ dùng 후에: 수업 후에. Không viết 먹었은 후에."
+  "x": "-(으)ㄴ 후에: dùng ㄴ sau nguyên âm (본 후에), 은 sau patchim (먹은 후에); gốc có ㄹ thì bỏ ㄹ (만든 후에). -고 나서 gắn vào mọi gốc động từ, nhấn mạnh việc trước phải xong đã. \"밥을 먹은 후에 커피를 마셔요.\" (Ăn cơm xong tôi uống cà phê.) \"숙제를 하고 나서 놀아요.\" (Làm bài xong rồi mới chơi.) 다음에 và 뒤에 dùng tương tự 후에. Với danh từ chỉ dùng 후에: 수업 후에. Đừng viết 먹었은 후에. 나서 viết với 나, không phải 낫. Trong khẩu ngữ, 먹고 나서 cũng rất hay gặp và nghe tự nhiên.",
+  "mw": [
+   "Đừng thêm 었 chỉ quá khứ trước 은 후에: 먹은 후에, không phải 먹었은 후에.",
+   "Cách viết đúng là 나서, không phải 낫서: 하고 나서."
+  ],
+  "ow": {
+   "나게": "나게 không phải dạng có thật; mẫu đúng là 고 나서, với 나서 đứng sau 고.",
+   "나고": "나고 không phù hợp ở đây; mẫu đúng là 고 나서, trong đó 고 đứng trước.",
+   "나는": "나는 nghĩa là 'tôi' kèm trợ từ chủ đề; nó không thuộc mẫu 'sau khi'.",
+   "나러": "나러 không phải dạng có thật; mẫu đúng là 고 나서.",
+   "난서": "난서 là lỗi chính tả; mẫu đúng là 고 나서.",
+   "낫서": "낫서 là lỗi chính tả; từ đúng là 나서, từ 나다.",
+   "동안": "동안 nghĩa là 'trong suốt'; nó không có nghĩa 'sau khi'.",
+   "때": "때 nghĩa là 'khi'; nó không có nghĩa 'sau khi'.",
+   "보는": "보는 là dạng định ngữ hiện tại; mẫu 'sau khi' cần dạng định ngữ quá khứ 본 trước 후에.",
+   "볼": "볼 là dạng định ngữ tương lai; mẫu 'sau khi' cần dạng định ngữ quá khứ 본 trước 후에.",
+   "봐": "봐 là dạng -아 / -어; mẫu 'sau khi' cần dạng định ngữ quá khứ 본 trước 후에.",
+   "전": "전 nghĩa là 'trước'; nó là từ đối lập với 후 'sau'.",
+   "중": "중 nghĩa là 'đang trong lúc'; nó không có nghĩa 'sau khi'."
+  }
  },
  "adnominal-adj": {
   "t": "형용사 + -(으)ㄴ + danh từ",
@@ -954,7 +1100,19 @@
  },
  "adnominal-present": {
   "t": "동사 + -는 + danh từ",
-  "x": "Khi hành động hiện tại hoặc thường xuyên bổ nghĩa cho danh từ, thêm 는 vào gốc động từ bất kể patchim: 먹는, 가는. Gốc có ㄹ thì bỏ ㄹ (살다 → 사는). Mệnh đề đứng trước danh từ, giống mệnh đề quan hệ nhưng đảo vị trí so với tiếng Việt. \"지금 먹는 음식이 맛있어요.\" (Món tôi đang ăn ngon lắm.) \"서울에 사는 친구가 있어요.\" (Tôi có người bạn sống ở Seoul.) \"자주 가는 카페예요.\" (Đó là quán cà phê tôi hay đến.) Tính từ dùng -(으)ㄴ, nên không nói 예쁘는."
+  "x": "Với hành động hiện tại hoặc thường xuyên bổ nghĩa cho danh từ, thêm 는 vào gốc động từ bất kể patchim: 먹는, 가는. Gốc có ㄹ thì bỏ ㄹ (살다 → 사는). Mệnh đề đứng trước danh từ, giống mệnh đề quan hệ nhưng đảo vị trí so với tiếng Việt. \"지금 먹는 음식이 맛있어요.\" (Món tôi đang ăn bây giờ ngon lắm.) \"서울에 사는 친구가 있어요.\" (Tôi có người bạn sống ở Seoul.) \"자주 가는 카페예요.\" (Đó là quán cà phê tôi hay đến.) Tính từ dùng -(으)ㄴ, nên không bao giờ nói 예쁘는. 있다 và 없다 cũng dùng 는: 맛있는 음식.",
+  "mw": [
+   "Dạng định ngữ hiện tại là 는, không phải 은: 먹는 음식.",
+   "Gốc có ㄹ bỏ ㄹ trước 는: 사는, không phải 살는."
+  ],
+  "ow": {
+   "고": "고 nghĩa là 'và'; nó nối mệnh đề và không bổ nghĩa cho danh từ.",
+   "기": "기 biến động từ thành danh từ; nó không bổ nghĩa cho danh từ đứng sau.",
+   "다": "다 là đuôi từ điển; nó không thể đứng trực tiếp trước danh từ.",
+   "으": "으 chỉ là nguyên âm nối; dạng định ngữ hiện tại là 는.",
+   "은": "은 là dạng định ngữ quá khứ sau patchim (hoặc trợ từ chủ đề); dạng định ngữ hiện tại là 는.",
+   "을": "을 là dạng định ngữ tương lai sau patchim (hoặc trợ từ tân ngữ); dạng định ngữ hiện tại là 는."
+  }
  },
  "adnominal-past": {
   "t": "동사 + -(으)ㄴ + danh từ – quá khứ",

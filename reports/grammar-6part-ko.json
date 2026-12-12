@@ -1,13 +1,13 @@
 {
  "tl": "ko",
  "points": 190,
- "migrated": 50,
- "passing": 50,
- "notMigrated": 140,
+ "migrated": 60,
+ "passing": 60,
+ "notMigrated": 130,
  "exercises": {
   "rule": "≥ 8 bài, ≥ 7 dạng (chỉ báo cáo – máy bài tập ko mới có dạng cloze)",
   "met": 0,
-  "ofMigrated": 50,
+  "ofMigrated": 60,
   "typesAvailable": [
    "cloze"
   ]
@@ -60,8 +60,18 @@
   "reason-eunikka",
   "contrast-jiman",
   "condition-eumyeon",
+  "ability-l-su-itda",
+  "obligation-eoya-hae",
   "permission-eodo-dwae",
+  "prohibition-myeon-an-dwae",
+  "intention-ryeogo",
+  "experience-eun-jeok",
   "try-eo-bwayo",
+  "purpose-eureo",
+  "while-eumyeonseo",
+  "before-gi-jeone",
+  "after-eun-hue",
+  "adnominal-present",
   "negation-ani"
  ],
  "errors": 0
