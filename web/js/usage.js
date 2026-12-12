@@ -89,6 +89,24 @@
 .us-empty{text-align:center;padding:1.4rem 1rem}
 .us-posx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}.us-posx>div{background:var(--surface-2);border-radius:14px;padding:.75rem .85rem}.us-posx h3{font-size:.95rem;margin:0 0 .3rem}
 @media (max-width:720px){.us-posx{grid-template-columns:1fr}.us-table{font-size:.88rem}.us-opts{grid-template-columns:1fr 1fr}}@media (max-width:560px){.us-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.us-table,.us-table tbody,.us-table tr,.us-table th,.us-table td{display:block;width:auto}.us-table tr{padding:.6rem .75rem;border-bottom:1px solid var(--line)}.us-table tr:last-child{border-bottom:0}.us-table tbody th,.us-table td{padding:.15rem 0;border:0;white-space:normal}.us-table td:last-child{color:var(--muted)}}
+.us-ref .search{position:relative;display:flex;align-items:center}.us-ref .us-si{position:absolute;inset-inline-start:.9rem;color:var(--primary-text);font-size:22px;pointer-events:none}.us-ref #usQ{padding-inline-start:2.8rem;padding-inline-end:4.6rem}.us-ref .us-go{position:absolute;opacity:0;width:1px;height:1px;padding:0;pointer-events:none}.us-tag{position:absolute;inset-inline-end:.6rem;font-size:11px;font-weight:800;color:var(--primary-text);background:var(--primary-soft);padding:.1rem .5rem;border-radius:8px}
+.us-near{display:flex;gap:.4rem;align-items:center;overflow-x:auto;font-size:12px;scrollbar-width:none;margin:-.2rem 0}.us-near::-webkit-scrollbar{display:none}.us-near>span{color:var(--muted);font-weight:700;flex:none}.us-near a{flex:none;padding:.25rem .55rem;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--heading);text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.us-tipref{display:flex;gap:.55rem;align-items:flex-start;background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.6rem .8rem}.us-tipref .material-symbols-rounded{color:var(--gold-text);font-size:19px}.us-tipref p{margin:0;font-size:12.5px;line-height:1.35;color:var(--muted)}.us-tipref s{color:var(--again-text)}.us-tipref b{color:var(--heading)}
+.us-rule{border-inline-start:4px solid var(--primary);margin-top:0}.us-rh{display:flex;align-items:center;gap:.5rem}.us-rh h2{margin:0;font-size:16px;font-weight:800;color:var(--heading)}.us-n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:6px;background:var(--heading);color:var(--bg);font-size:12px;font-weight:900}
+.us-form{margin-top:.7rem;background:var(--primary-soft);border:1px solid var(--line-2);border-radius:12px;padding:.7rem .8rem}.us-form>div{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;font-size:16px;font-weight:800;color:var(--heading)}.us-form b{background:var(--heading);color:var(--bg);border-radius:6px;padding:.1rem .5rem;font-size:14px;font-weight:900}.us-nv{margin-inline-start:auto;font-size:11px;font-weight:700;font-style:normal;color:var(--again-text);background:var(--again-soft);border-radius:8px;padding:.1rem .5rem}.us-form p{margin:.3rem 0 0;font-size:12px;color:var(--muted)}
+.us-quote{display:flex;gap:.5rem;margin-top:.7rem;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.7rem}.us-quote .material-symbols-rounded{color:var(--primary-text);font-size:20px}.us-quote>div{flex:1;min-width:0}.us-quote .us-ex{margin:0;border:0;background:none;padding:0}
+.us-mis .us-x,.us-mis .us-v{display:flex;align-items:center;gap:.4rem}.us-lb{margin-inline-start:auto;font-style:normal;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}.us-mis .us-x .us-lb{color:var(--again-text)}.us-mis .us-v .us-lb{color:var(--good-text)}
+.us-queue{display:flex;align-items:center;justify-content:space-between;gap:.8rem;border:1.5px solid var(--line-2)}.us-queue b{font-size:15px;color:var(--heading)}
+.us-rt{display:flex;align-items:center;gap:.5rem;margin-bottom:.7rem}.us-rt .material-symbols-rounded{color:var(--primary-text);font-size:22px}.us-rt h2{margin:0;font-size:16px;font-weight:800;color:var(--heading);flex:1}.us-rm{font-size:11px;font-weight:700;color:var(--muted)}
+.us-pat{display:flex;gap:.6rem;border:1px solid var(--line);border-radius:12px;padding:.65rem .75rem;margin-top:.5rem;background:var(--bg)}.us-pat>b{flex:none;width:22px;height:22px;border-radius:6px;background:var(--primary-soft);color:var(--primary-text);display:grid;place-items:center;font-size:12px}.us-pat p{margin:0;font-size:13px;font-weight:700;color:var(--primary-text)}.us-pat em{display:block;margin-top:.2rem;font-size:12px;color:var(--muted)}
+.us-tiles{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}.us-tiles>div{border:1px solid var(--line);border-radius:12px;padding:.6rem .7rem;background:var(--bg)}.us-tiles b{display:block;font-size:13px;color:var(--heading)}.us-tiles small{display:block;margin-top:.15rem;font-size:11px;color:var(--muted)}.us-exn{margin:.6rem 0 0;font-size:12px;font-style:italic;color:var(--muted)}
+.us-sti{border:1px solid var(--line);border-radius:12px;padding:.65rem .75rem;margin-top:.5rem;background:var(--bg)}.us-sti b{font-size:13.5px;color:var(--heading)}.us-sti p{margin:.2rem 0 0;font-size:12px;color:var(--muted)}.us-sti em{display:block;margin-top:.15rem;font-size:12px;color:var(--muted)}
+.us-pr{border:1px solid var(--line);border-radius:12px;padding:.65rem .75rem;margin-top:.5rem;background:var(--bg)}.us-pr b{font-size:13.5px;color:var(--heading)}.us-pr p{margin:.3rem 0 0;font-size:13px;line-height:1.45;color:var(--muted)}
+.us-wr{display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap}.us-pat .us-pm{font-weight:500;color:var(--muted);font-size:12px;margin-top:.1rem}.us-dash{border-style:dashed}.us-ipa{font-size:.45em;font-weight:600;color:var(--muted);margin-inline-start:.3rem;letter-spacing:0}
+.us-bm{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;border:0;background:none;color:var(--heading);cursor:pointer}
+.us-meta{margin:.35rem 0 0;font-size:13px;font-weight:700;color:var(--primary-text);display:flex;align-items:center;gap:.4rem}.us-meta i{width:6px;height:6px;border-radius:50%;background:var(--primary-text);flex:none}
+.us-hero{padding:1rem}.us-hero .us-mean{font-size:13.5px;margin-top:.6rem}
+.us-tipref{background:var(--gold-soft);border-color:var(--gold-text)}.us-tipref p{color:var(--gold-text)}
 @media (prefers-reduced-motion:reduce){.us-cat,.us-chips a,.us-chips button{transition:none}.us-cat:hover,.us-chips a:hover{transform:none}}`;
     document.head.appendChild(s);
   }
@@ -154,17 +172,18 @@
   function bind() {
     view.onclick = e => {
       const s = e.target.closest && e.target.closest('[data-usay]'); if (s) { e.preventDefault(); speak(s.dataset.usay, accent()); return; }
-      const v = e.target.closest && e.target.closest('[data-usave]'); if (v) { e.preventDefault(); doSave(v); }
+      const v = e.target.closest && e.target.closest('[data-usave]'); if (v) { e.preventDefault(); doSave(v); return; }
+      const bm = e.target.closest && e.target.closest('[data-bm]'); if (bm) { e.preventDefault(); const q = view.querySelector('.us-queue [data-usave]'); if (q && !q.disabled) doSave(q); }
     };
     App.onCleanup(() => { view.onclick = null; clearTimeout(settleT); });
   }
 
   // ---------- Ô tìm kiếm (combobox, gợi ý từ chỉ mục) ----------
   const KL = () => ({ p: t('giới từ'), v: t('mẫu động từ'), a: t('trạng từ'), s: t('cấu trúc'), c: t('dễ nhầm') });
-  function searchBox(val) {
-    return `<div class="us-search"><form class="search" id="usForm" role="search" autocomplete="off">
+  function searchBox(val, tag) {
+    return `<div class="us-search${tag ? ' us-ref' : ''}"><form class="search" id="usForm" role="search" autocomplete="off">${tag ? '<span class="material-symbols-rounded us-si" aria-hidden="true">search</span>' : ''}
       <input class="input" id="usQ" value="${esc(val)}" placeholder="${t('Gõ một từ, ví dụ: interested, depend, stop')}" aria-label="${t('Tìm cách dùng của từ')}" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="usList" spellcheck="false" autocapitalize="off" autocorrect="off" lang="en">
-      <button class="btn primary lg">${t('Xem')}</button></form><ul class="us-list" id="usList" role="listbox" aria-label="${t('Gợi ý từ')}" hidden></ul></div>`;
+      ${tag ? `<span class="us-tag">${esc(tag)}</span>` : ''}<button class="btn primary lg${tag ? ' us-go' : ''}"${tag ? ' tabindex="-1" aria-hidden="true"' : ''}>${t('Xem')}</button></form><ul class="us-list" id="usList" role="listbox" aria-label="${t('Gợi ý từ')}" hidden></ul></div>`;
   }
   function bindSearch() {
     const inp = $('#usQ'), list = $('#usList'); if (!inp) return;
@@ -347,6 +366,11 @@
         <p class="us-im">${mean(x.vi, x.en)}</p>${x.ex.map(exHtml).join('')}</div>`;
     }).join('')}</div>${e.ex.map(exHtml).join('')}`).join('') + notesHtml(es);
   }
+  // ---- Trang từ theo mẫu Stitch: mỗi khối = tiêu đề (icon + tên + số mục) + thân gọn ----
+  const rSec = (id, ic, title, meta, body, cls) => `<section class="card us-sec us-r ${cls || ''}" id="us-${id}" aria-labelledby="us-${id}-h"><div class="us-rt"><span class="material-symbols-rounded" aria-hidden="true">${ic}</span><h2 id="us-${id}-h">${esc(title)}</h2>${meta ? `<span class="us-rm">${esc(meta)}</span>` : ''}</div>${body}</section>`;
+  const cnt = n => t('{n} mục', { n });
+  const patRef = es => es.flatMap(e => e.items.map(x => [e, x])).map(([e, x], i) => `<div class="us-pat"><b>${'ABCDEFGH'[i] || i + 1}</b><div><p><span lang="en" translate="no">${esc(e.key)} ${esc(VF[x.h] || x.h)}</span></p><p class="us-pm">${mean(x.vi, x.en)}</p>${x.ex[0] ? `<em lang="en" translate="no">${esc(exText(x.ex[0]))}</em>` : ''}</div></div>`).join('') + notesHtml(es);
+  const stRef = es => es.map(e => `<code class="us-formula" translate="no" lang="en">${esc(e.f)}</code>` + e.items.map(x => `<div class="us-sti"><b lang="en" translate="no">${esc(x.h)}</b><p>${mean(x.vi, x.en)}</p>${x.ex[0] ? `<em lang="en" translate="no">${esc(exText(x.ex[0]))}</em>` : ''}</div>`).join('')).join('') + notesHtml(es);
   function verbHtml(es) {
     const N = VN();
     return es.map(e => `<div class="us-items">${e.items.map(x => `<div class="us-it"><div class="us-ih"><code class="us-f" translate="no" lang="en">${esc(e.key)} ${esc(VF[x.h] || x.h)}</code><span class="small muted">${esc(N[x.h] || '')}</span></div>
@@ -370,7 +394,7 @@
       ${e.items.map(x => `<tr><th scope="row">${wordLink(headOf(x.h))}${posOf(x.h) ? ` <small class="muted" lang="en" translate="no">(${esc(posOf(x.h))})</small>` : ''}</th><td>${mean(x.vi, x.en)}</td><td>${x.ex.map(s => `<span lang="en" translate="no">${esc(exText(s))}</span> ${sayBtn(exText(s))}`).join('<br>')}</td></tr>`).join('')}</tbody></table></div>
       ${e.notes.map(n => `<p class="us-tip">💡 ${tx(n.vi, n.en)}</p>`).join('')}${e.key !== curKey ? `<p style="margin:.3rem 0 .8rem"><a class="btn sm ghost" href="#/usage/${enc(e.key)}">${t('Xem chi tiết')} ›</a></p>` : ''}`).join('');
   }
-  const misHtml = list => `<div class="us-mis">${list.map(m => `<div><div><span class="bad" aria-hidden="true">✗</span><span class="sr-only">${t('Sai')}: </span> <s lang="en" translate="no">${esc(m.w)}</s></div><div><span class="good" aria-hidden="true">✓</span><span class="sr-only">${t('Đúng')}: </span> <b lang="en" translate="no">${esc(m.r)}</b> ${sayBtn(m.r)}</div>${m.vi || m.en ? `<div class="small" style="margin-top:.25rem">${tx(m.vi, m.en)}</div>` : ''}</div>`).join('')}</div>`;
+  const misHtml = list => `<div class="us-mis">${list.map(m => `<div><div class="us-x"><span class="bad" aria-hidden="true">✗</span><span class="sr-only">${t('Sai')}: </span> <s lang="en" translate="no">${esc(m.w)}</s><i class="us-lb" aria-hidden="true">${t('Sai')}</i></div><div class="us-v"><span class="good" aria-hidden="true">✓</span><span class="sr-only">${t('Đúng')}: </span> <b lang="en" translate="no">${esc(m.r)}</b> ${sayBtn(m.r)}<i class="us-lb" aria-hidden="true">${t('Đúng')}</i></div>${m.vi || m.en ? `<div class="small" style="margin-top:.25rem">${tx(m.vi, m.en)}</div>` : ''}</div>`).join('')}</div>`;
   const regHtml = list => { const R = REG(); return `<div class="us-reg">${list.map(r => `<div><span class="us-b ${r.r === 'academic' ? 'g' : r.r === 'formal' ? 'a' : 'p'}">${R[r.r] ? R[r.r][0] + ' ' + esc(R[r.r][1]) : esc(r.r)}</span><span>${tx(r.vi, r.en)}</span></div>`).join('')}</div>`; };
   const colHtml = list => `<div class="us-chips">${list.map(c => `<button type="button" data-usay="${esc(c)}" lang="en" translate="no">${esc(c)} <span aria-hidden="true">🔊</span></button>`).join('')}</div>`;
 
@@ -423,18 +447,39 @@
     if (mis.length) sections.push(['mis', '⚠️', t('Lỗi hay gặp'), t('Lỗi người học hay mắc – nhất là khi dịch từng chữ.'), misHtml(mis)]);
     const lessons = [...new Set(all.flatMap(e => e.lessons))].filter(id => (IDX().l || {})[id]);
     const rel = [...new Set(all.flatMap(e => e.rel))].filter(w => w !== key);
-    put(searchBox(idOnly ? '' : key) + back()
+    // Thứ tự theo mẫu Stitch: mẹo → từ → quy tắc → lỗi hay gặp → các mục chi tiết → học tiếp → lưu vào sổ
+    const mi = sections.findIndex(x => x[0] === 'mis'), misSec = mi >= 0 ? sections.splice(mi, 1)[0] : null;
+    const take = k => { const i = sections.findIndex(x => x[0] === k); return i < 0 ? null : sections.splice(i, 1)[0]; };
+    const vS = take('verb'), aS = take('adv'), sS = take('struct'), cS = take('pair'), gS = take('reg'), pS = take('prep');
+    const ref = [
+      vS && rSec('verb', 'tune', vS[2], cnt(r.v.reduce((n, e) => n + e.items.length, 0)), patRef(r.v)),
+      aS && sec(...aS),
+      sS && rSec('struct', 'schema', sS[2], '', stRef(r.s)),
+      cS && sec(...cS),
+      gS && rSec('reg', 'menu_book', gS[2], '', regHtml(regs), 'us-dash')].filter(Boolean);
+    const e0 = r.p[0], x0 = e0 && e0.items[0], tagTxt = idOnly ? '' : posName(pos[0] || '').toUpperCase();
+    const wrongOf = m => { const tk = String(m.w).split(/\s+/), i = tk.findIndex(z => U.norm(z).startsWith(key.slice(0, 4))); return i >= 0 && tk[i + 1] ? tk[i + 1].replace(/[^\w'-]/g, '') : ''; };
+    const m0 = mis[0], nv = m0 && wrongOf(m0);
+    const tip = m0 ? `<div class="us-tipref"><span class="material-symbols-rounded" aria-hidden="true">lightbulb</span><p><b>${t('Lỗi hay gặp')}:</b> <s lang="en" translate="no">${esc(m0.w)}</s> → <b lang="en" translate="no">${esc(m0.r)}</b></p></div>` : '';
+    const rule = e0 && x0 ? `<section class="card us-sec us-rule" aria-labelledby="usRl"><div class="us-rh"><span class="us-n" aria-hidden="true">1</span><h2 id="usRl">${t('Giới từ đi kèm')}</h2></div>
+        <div class="us-form"><div><span lang="en" translate="no">${esc(e0.key)}</span> <b lang="en" translate="no">${e0.items.slice(0, 2).map(x => esc(x.h)).join(' / ').toUpperCase()}</b>${nv ? `<i class="us-nv" lang="en" translate="no">✗ ${esc(nv)}</i>` : ''}</div><p>${mean(x0.vi, x0.en)}</p></div>
+        ${x0.ex[0] ? `<div class="us-quote"><span class="material-symbols-rounded" aria-hidden="true">format_quote</span><div>${exHtml(x0.ex[0])}</div></div>` : ''}</section>` : '';
+    const nearW = rel.slice(0, 4);
+    const jumpSecs = [...(rule ? [['rl', 'Giới từ đi kèm']] : []), ...[['mis', misSec], ['verb', vS], ['adv', aS], ['struct', sS], ['pair', cS], ['reg', gS], ['prep', pS]].filter(x => x[1]).map(x => [x[0], x[1][2]])];
+    const jump = jumpSecs.length > 2 ? `<nav class="us-jump" aria-label="${t('Đi tới mục')}">${jumpSecs.map(([id, n]) => `<a href="#/usage/${enc(key)}" data-jump="${id === 'rl' ? 'usRl' : 'us-' + id}">${esc(n)}</a>`).join('')}</nav>` : '';
+    const qPhrase = e0 && x0 ? e0.key + ' ' + x0.h : key;
+    const queue = !idOnly ? `<section class="card us-sec us-queue" aria-label="${t('Lưu vào sổ')}"><b lang="en" translate="no">${esc(qPhrase)}</b>${saveBtn(qPhrase, x0 ? x0.vi : lib ? lib.vi : '', x0 ? x0.en : lib ? lib.def : '', x0 && x0.ex[0] ? exText(x0.ex[0]) : '', true)}</section>` : '';
+    put(searchBox(idOnly ? '' : key, tagTxt) + (nearW.length ? `<div class="us-near"><span>${t('Từ liên quan')}:</span>${nearW.map(w => wordLink(w)).join('')}</div>` : '') + '<!--ustabs-->' + jump + back() + tip
       + `<section class="card us-hero" aria-labelledby="usW"><div class="us-top"><div style="min-width:0">
-          <h2 class="us-word" id="usW" lang="en" translate="no">${esc(title)}</h2>
-          <div class="us-badges">${pos.map(p => `<span class="us-b p">${esc(posName(p))}</span>`).join('')}${U.KINDS.filter(k => r[k].length).map(k => `<span class="us-b">${esc(KL()[k])}</span>`).join('')}</div>
-          ${meanTxt ? `<p class="us-mean">${esc(meanTxt)}</p>` : ''}</div>
-          <div class="us-acts" style="margin:0">${idOnly ? '' : sayBtn(key)}${idOnly ? '' : saveBtn(key, lib ? lib.vi : '', lib ? lib.def : '', lib && lib.ex ? lib.ex : '', true)}</div></div>
-        <div class="us-acts">${idOnly ? '' : `<a class="btn sm" href="#/dict/${enc(key)}">📖 ${t('Tra nghĩa')}</a>`}${isVerb ? `<a class="btn sm" href="#/verb/${enc(isVerb)}">🔤 ${t('Chia động từ')}</a>` : ''}</div>
-        ${sections.length > 2 ? `<nav class="us-jump" aria-label="${t('Đi tới mục')}">${sections.map(s => `<a href="#/usage/${enc(key)}" data-jump="us-${s[0]}">${s[1]} ${esc(s[2])}</a>`).join('')}${lessons.length ? `<a href="#/usage/${enc(key)}" data-jump="us-gr">📐 ${t('Ngữ pháp')}</a>` : ''}<a href="#/usage/${enc(key)}" data-jump="usQz">🎯 ${t('Luyện nhanh')}</a></nav>` : ''}</section>`
+          <div class="us-wr"><h2 class="us-word" id="usW" lang="en" translate="no">${esc(title)}</h2>${lib && lib.ipa ? `<small class="us-ipa" lang="en" translate="no">${esc(lib.ipa)}</small>` : ''}</div>
+          <p class="us-meta"><i aria-hidden="true"></i>${[...pos.map(p => esc(posName(p))), ...(lib && lib.level ? [esc(String(lib.level))] : [])].join(' • ')}</p></div>
+          <div class="us-acts" style="margin:0">${idOnly ? '' : sayBtn(key)}</div></div>
+        ${meanTxt ? `<p class="us-mean">${esc(meanTxt)}</p>` : ''}</section>`
+      + rule + (misSec ? sec(...misSec) : '') + ref.join('') + queue + (pS ? sec(...pS) : '')
       + sections.map(s => sec(...s)).join('')
       + `<div id="usNotes"></div>`
-      + (lessons.length || rel.length ? sec('gr', '📐', t('Học tiếp'), '', (lessons.length ? `<div class="us-acts" style="margin:0">${lessons.map(lessonLink).join('')}</div>` : '') + (rel.length ? `<p class="small muted" style="margin:.8rem 0 .4rem">${t('Từ liên quan')}</p><div class="us-chips">${rel.map(w => wordLink(w)).join('')}</div>` : '')) : '')
-      + `<section class="card us-sec" id="usQz" aria-labelledby="usQzH"></section>`, { word: 1 });
+      + (lessons.length || rel.length || !idOnly ? sec('gr', '📐', t('Học tiếp'), '', `<div class="us-acts" style="margin:0 0 .5rem">${idOnly ? '' : `<a class="btn sm" href="#/dict/${enc(key)}">📖 ${t('Tra nghĩa')}</a>`}${isVerb ? `<a class="btn sm" href="#/verb/${enc(isVerb)}">🔤 ${t('Chia động từ')}</a>` : ''}</div>` + (lessons.length ? `<div class="us-acts" style="margin:0">${lessons.map(lessonLink).join('')}</div>` : '') + (rel.length ? `<p class="small muted" style="margin:.8rem 0 .4rem">${t('Từ liên quan')}</p><div class="us-chips">${rel.map(w => wordLink(w)).join('')}</div>` : '')) : '')
+      + `<section class="card us-sec" id="usQz" aria-labelledby="usQzH"></section>`, { word: 1, mark: !idOnly });
     $$('[data-jump]').forEach(a => a.onclick = e => { e.preventDefault(); const el = document.getElementById(a.dataset.jump); if (el) { el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); const h = el.querySelector('h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } } });
     quizBox($('#usQz'), all, t('Luyện nhanh'));
     settle(); bindSearch(); bind();
