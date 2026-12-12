@@ -1538,43 +1538,210 @@
  },
  "guess-l-geot-gata": {
   "t": "-(으)ㄹ 것 같아요 – galiba",
-  "x": "Ünlüden sonra ㄹ 것 같아요 (올 것 같아요), ünsüzden sonra 을 것 같아요 (좋을 것 같아요); ㅂ düzensizleri 추울 것 같아요 olur. Çoğu zaman gelecekle ilgili tahmindir, görüşü de yumuşatır. \"내일 비가 올 것 같아요.\" (Yarın yağmur yağacak gibi.) \"오늘은 좀 늦을 것 같아요.\" (Bugün biraz gecikeceğim galiba.) Şu an gördüğünüze dayanan tahmin için -는 것 같아요 daha iyidir."
+  "x": "Ünlüden sonra ㄹ 것 같아요 (올 것 같아요), ünsüzden sonra 을 것 같아요 (좋을 것 같아요) eklenir; ㅂ düzensizlerinde 추울 것 같아요 olur, isimler ise 일 alır (학생일 것 같아요). Olası olana dair, çoğunlukla gelecekle ilgili bir tahmindir ve görüşleri yumuşatmak için de kullanılır. \"내일 비가 올 것 같아요.\" (Sanırım yarın yağmur yağacak.) \"오늘은 좀 늦을 것 같아요.\" (Korkarım bugün biraz geç kalacağım.) 것 ayrı bir sözcüktür, bu yüzden 같아요 öncesindeki boşluğu koruyun. Şu anda gördüğünüze dayalı tahmin için -는 것 같아요, bitmiş bir olay için -(으)ㄴ 것 같아요 daha uygundur.",
+  "mw": [
+   "것 öncesinde ㄹ eki zorunludur: 올 것 같아요, 오 것 같아요 değil.",
+   "Ünsüzle biten gövdeden sonra ek 을 olur: 맛있을 것 같아요, 맛있 것 같아요 değil."
+  ],
+  "ow": {
+   "걸": "걸, 것을 sözcüğünün konuşma dilindeki kısa biçimidir; bu yazılı kalıpta 같아요 öncesindeki 것 isminin yerine geçemez.",
+   "수": "수, -(으)ㄹ 수 있다 (yapabilmek) kalıbına aittir; tahmin kalıbı -(으)ㄹ 것 같아요 için 것 ismi gerekir.",
+   "줄": "줄, -(으)ㄹ 줄 알다 (nasıl yapılacağını bilmek) kalıbına aittir; tahmin kalıbı için 것 ismi gerekir."
+  }
  },
  "state-eo-itda": {
   "t": "-아 / -어 있어요 – sonuç durumu",
-  "x": "Geçişsiz veya edilgen fiilin -아 / -어 biçimine 있어요 ekleyince değişimin sonucunun sürdüğü anlatılır: \"문이 열려 있어요.\" (Kapı açık.) \"할머니가 의자에 앉아 있어요.\" (Ninem sandalyede oturuyor.) \"벽에 사진이 붙어 있어요.\" (Duvarda fotoğraf asılı.) 을 / 를 alan geçişli fiillerle kullanılmaz. Oturma hareketini anlatan 앉고 있어요 ile karşılaştırın. Giysi giymek için 입고 있어요 deyin."
+  "x": "Geçişsiz veya edilgen bir fiilin -아 / -어 biçimine 있어요 ekleyerek değişimin sonucunun sürdüğünü gösterin: \"문이 열려 있어요.\" (Kapı açık.) \"할머니가 의자에 앉아 있어요.\" (Babaanne sandalyede oturuyor.) \"벽에 사진이 붙어 있어요.\" (Duvara bir fotoğraf yapışık.) 을 / 를 alan geçişli fiillerle kullanılmaz. 앉고 있어요 ile karşılaştırın: o, oturma hareketini anlatır. Saygı duyulan kişiler için 계세요 kullanılır: 앉아 계세요. Giyinmek için 입고 있어요 denir, çünkü 입다 geçişlidir ve -고 있다 kalıbını alır.",
+  "mw": [
+   "Değişimden doğan bir durum için -아 / -어 있어요 gerekir: 열려 있어요, 열고 있어요 değil.",
+   "Oturma durumu için 앉아 있어요 kullanın; 앉고 있어요 oturma hareketini anlatır."
+  ],
+  "ow": {
+   "줘요": "줘요 'vermek' anlamına gelir; kalıcı bir durum için -아 / -어 있어요 kalıbını tamamlamaz.",
+   "해요": "해요 'yapmak' anlamına gelir ve eylemden sonra kalan durumu anlatmaz: -아 / -어 있어요.",
+   "싶어요": "싶어요 bir istek bildirir (-고 싶다); var olan bir durumu anlatmaz.",
+   "버려요": "버려요 'atmak' anlamına gelir ve geçişli bir fiildir; burada bir durum oluşturmaz.",
+   "주세요": "주세요 birinden vermesini ister; -아 / -어 있어요 durum kalıbını tamamlamaz.",
+   "드려요": "드려요 'vermek' (alçakgönüllü biçim) anlamına gelir; kalıcı bir durumu anlatmaz, bu yüzden 있어요 gerekir."
+  }
  },
  "irregular-b": {
   "t": "ㅂ düzensizliği – 춥다 → 추워요",
-  "x": "ㅂ ile biten birçok kökte ㅂ ünlüden önce 우'ya döner: 춥다 → 추워요, 덥다 → 더워요, 맵다 → 매워요. Yalnız 돕다 ve 곱다 오 alır: 도와요. Ünsüzden önce kalır: 춥고. \"오늘은 추워요.\" (Bugün hava soğuk.) \"김치가 매워요.\" (Kimçi acı.) \"친구를 도와요.\" (Arkadaşıma yardım ediyorum.) Bazı sözcükler düzenlidir ve ㅂ'yi korur: 입다 → 입어요, 좁다 → 좁아요, 잡다 → 잡아요."
+  "x": "ㅂ ile biten birçok gövdede ㅂ, ünlüden önce 우 olur: 춥다 → 추워요, 덥다 → 더워요, 맵다 → 매워요, 어렵다 → 어려워요, 귀엽다 → 귀여워요. Yalnızca 돕다 ve 곱다 오 alır: 도와요. Ünsüzden önce ㅂ kalır: 춥고. \"오늘은 추워요.\" (Bugün hava soğuk.) \"김치가 매워요.\" (Kimchi acı.) \"친구를 도와요.\" (Bir arkadaşıma yardım ediyorum.) 입다 → 입어요, 좁다 → 좁아요, 잡다 → 잡아요 gibi bazı sözcükler düzenlidir ve ㅂ korunur. Her birini çift olarak öğrenin, çünkü sözlük biçimi düzensizliği göstermez.",
+  "mw": [
+   "ㅂ, 어요 öncesinde değişmelidir: 춥다 → 추워요, 춥어요 değil.",
+   "돕다, 우 değil 오 alan iki gövdeden biridir: 도와요, 도워요 değil."
+  ],
+  "ow": {
+   "추어요": "추어요, ㅂ düzensizliğine uymaz; ünlüden önce 춥다 → 추워요 olur.",
+   "춥아요": "춥아요, ㅂ düzensizliğine uymaz; ünlüden önce 춥다 → 추워요 olur.",
+   "춥어요": "춥어요, ㅂ düzensizliğine uymaz; ünlüden önce 춥다 → 추워요 olur.",
+   "매어요": "매어요, ㅂ düzensizliğine uymaz; ünlüden önce 맵다 → 매워요 olur.",
+   "맵아요": "맵아요, ㅂ düzensizliğine uymaz; ünlüden önce 맵다 → 매워요 olur.",
+   "맵어요": "맵어요, ㅂ düzensizliğine uymaz; ünlüden önce 맵다 → 매워요 olur.",
+   "도아요": "도아요, 돕다 kuralına uymaz; ünlüden önce 도와요 olur (ㅂ → 오).",
+   "돕아요": "돕아요, 돕다 kuralına uymaz; ünlüden önce 도와요 olur (ㅂ → 오).",
+   "돕어요": "돕어요, 돕다 kuralına uymaz; ünlüden önce 도와요 olur (ㅂ → 오).",
+   "무겁워요": "무겁워요 doğru değildir; 무겁다 ㅂ harfini düşürür ve 워 ekler: 무거워요.",
+   "무겁어요": "무겁어요 doğru değildir; 무겁다 ㅂ harfini düşürür ve 워 ekler: 무거워요.",
+   "무거어요": "무거어요 doğru değildir; 무겁다 ㅂ harfini düşürür ve 워 ekler: 무거워요.",
+   "어려어요": "어려어요 doğru değildir; 어렵다 ㅂ harfini düşürür ve 워 ekler: 어려워요.",
+   "어렵어요": "어렵어요 doğru değildir; 어렵다 ㅂ harfini düşürür ve 워 ekler: 어려워요.",
+   "어려요": "어려요 doğru değildir; 어렵다 ㅂ harfini düşürür ve 워 ekler: 어려워요.",
+   "귀엽어요": "귀엽어요 doğru değildir; 귀엽다 ㅂ harfini düşürür ve 워 ekler: 귀여워요.",
+   "귀엽워요": "귀엽워요 doğru değildir; 귀엽다 ㅂ harfini düşürür ve 워 ekler: 귀여워요.",
+   "귀여어요": "귀여어요 doğru değildir; 귀엽다 ㅂ harfini düşürür ve 워 ekler: 귀여워요."
+  }
  },
  "irregular-d": {
   "t": "ㄷ düzensizliği – 듣다 → 들어요",
-  "x": "Bazı fiillerde sondaki ㄷ ünlüden önce ㄹ olur: 듣다 → 들어요, 걷다 (yürümek) → 걸어요, 묻다 (sormak) → 물어요. Ünsüzden önce kalır: 듣고, 걷지만. \"저는 음악을 들어요.\" (Müzik dinliyorum.) \"공원에서 걸었어요.\" (Parkta yürüdüm.) \"선생님께 물어보세요.\" (Lütfen öğretmene sorun.) Diğerleri düzenlidir: 받다 → 받아요, 닫다 → 닫아요 ve 'gömmek' anlamındaki 묻다 → 묻어요."
+  "x": "Bazı fiillerde sondaki ㄷ, ünlüden önce ㄹ olur: 듣다 → 들어요, 걷다 (yürümek) → 걸어요, 묻다 (sormak) → 물어요. Ünsüzlerden önce değişmez: 듣고, 걷지만. \"저는 음악을 들어요.\" (Müzik dinliyorum.) \"공원에서 걸었어요.\" (Parkta yürüdüm.) \"선생님께 물어보세요.\" (Lütfen öğretmene sorun.) Diğerleri düzenlidir: 받다 → 받아요, 닫다 → 닫아요 ve 'gömmek' anlamındaki 묻다 → 묻어요. Yani 묻다 sözcüğünün anlamı düzensiz olup olmadığını belirler. Geçmiş ve gelecek de aynı değişimi izler: 들었어요, 걸을 거예요, 물을 거예요.",
+  "mw": [
+   "ㄷ, ünlüden önce ㄹ olmalıdır: 듣다 → 들어요, 듣어요 değil.",
+   "'Sormak' anlamındaki 묻다 düzensizdir: 물어 보세요, 묻어 보세요 değil (o 'gömmek' demektir)."
+  ],
+  "ow": {
+   "듣아요": "듣아요, ㄷ düzensizliğine uymaz; 듣다 ünlüden önce ㄷ harfini ㄹ yapar: 들어요.",
+   "들아요": "들아요, ㄷ düzensizliğine uymaz; 듣다 ünlüden önce ㄷ harfini ㄹ yapar: 들어요.",
+   "듣어요": "듣어요, ㄷ düzensizliğine uymaz; 듣다 ünlüden önce ㄷ harfini ㄹ yapar: 들어요.",
+   "듣었어요": "듣었어요, ㄷ düzensizliğine uymaz; 듣다 ünlüden önce ㄷ harfini ㄹ yapar: 들었어요.",
+   "묻아요": "묻아요, 'sormak' için doğru biçim değildir; 묻다 ünlüden önce ㄷ harfini ㄹ yapar: 물어요.",
+   "물아요": "물아요, 'sormak' için doğru biçim değildir; 묻다 ünlüden önce ㄷ harfini ㄹ yapar: 물어요.",
+   "묻어요": "묻어요, 'sormak' için doğru biçim değildir; 묻다 ünlüden önce ㄷ harfini ㄹ yapar: 물어요.",
+   "묻어": "묻어, 'sormak' için doğru biçim değildir; 묻다 ünlüden önce ㄷ harfini ㄹ yapar: 물어.",
+   "물고": "물고, 'sormak' için doğru biçim değildir; 묻다 ünlüden önce ㄷ harfini ㄹ yapar: 물어.",
+   "묻고": "묻고, 'sorup ...' anlamına gelir ve cümleleri bağlar; 보세요 öncesinde 물어 biçimi gerekir.",
+   "걷아요": "걷아요, ㄷ düzensizliğine uymaz; 걷다 ünlüden önce ㄷ harfini ㄹ yapar: 걸어요.",
+   "걸아요": "걸아요, ㄷ düzensizliğine uymaz; 걷다 ünlüden önce ㄷ harfini ㄹ yapar: 걸어요.",
+   "걷어요": "걷어요, ㄷ düzensizliğine uymaz; 걷다 ünlüden önce ㄷ harfini ㄹ yapar: 걸어요.",
+   "걷었어요": "걷었어요, ㄷ düzensizliğine uymaz; 걷다 ünlüden önce ㄷ harfini ㄹ yapar: 걸었어요.",
+   "듣겠어요": "듣겠어요, 'dinleyeceğim' (gelecek veya irade) anlamına gelir; cümle geçmiş zamanlı olduğu için 들었어요 gerekir.",
+   "걷겠어요": "걷겠어요, 'yürüyeceğim' (gelecek veya irade) anlamına gelir; cümle geçmiş zamanlı olduğu için 걸었어요 gerekir.",
+   "들어요": "들어요, 듣다 fiilinin şimdiki zaman biçimidir; cümle geçmişi sorar veya başka bir fiil gerekir, bu yüzden uymaz.",
+   "걸어요": "걸어요, 걷다 fiilinin şimdiki zaman biçimidir; cümle geçmiştedir veya başka bir fiil gerekir, bu yüzden uymaz."
+  }
  },
  "irregular-eu": {
   "t": "으 düşmesi – 바쁘다 → 바빠요",
-  "x": "ㅡ ile biten kök 아 / 어 ile karşılaşınca ㅡ düşer. Önceki hecenin ünlüsü belirler: ㅏ veya ㅗ ise ㅏ (바쁘다 → 바빠요, 아프다 → 아파요), diğerlerinde ㅓ (예쁘다 → 예뻐요). Tek heceli kökler ㅓ alır: 쓰다 → 써요, 크다 → 커요. \"요즘 너무 바빠요.\" (Bu aralar çok meşgulüm.) \"머리가 아파요.\" (Başım ağrıyor.) \"편지를 써요.\" (Mektup yazıyorum.) 르 kökleri genellikle başka kurala uyar."
+  "x": "ㅡ ile biten bir gövde 아 / 어 ile karşılaşınca ㅡ düşer. Önceki hecenin ünlüsü belirler: ㅏ veya ㅗ ise ㅏ gelir (바쁘다 → 바빠요, 아프다 → 아파요, 고프다 → 고파요), diğerlerinde ㅓ gelir (예쁘다 → 예뻐요, 슬프다 → 슬퍼요). Tek heceli gövdeler ㅓ alır: 쓰다 → 써요, 크다 → 커요. \"요즘 너무 바빠요.\" (Bu günlerde çok meşgulüm.) \"머리가 아파요.\" (Başım ağrıyor.) \"편지를 써요.\" (Mektup yazıyorum.) 르 gövdeleri genellikle başka bir kuralı izler. Aynı düşme geçmişte de olur: 아팠어요, 슬퍼서.",
+  "mw": [
+   "ㅡ, 아 / 어 öncesinde düşer: 바쁘다 → 바빠요, 바쁘어요 değil.",
+   "ㅡ harfini korumayın: 고프다 → 고파요, 고프어요 değil."
+  ],
+  "ow": {
+   "바쁘요": "바쁘요, ㅡ harfini korur; 아 / 어 öncesinde düşmeli ve 바빠요 olmalıdır.",
+   "바쁘아요": "바쁘아요, ㅡ harfini korur; 아 / 어 öncesinde düşmeli ve 바빠요 olmalıdır.",
+   "바쁘어요": "바쁘어요, ㅡ harfini korur; 아 / 어 öncesinde düşmeli ve 바빠요 olmalıdır.",
+   "고프요": "고프요, ㅡ harfini korur; 아 / 어 öncesinde düşmeli ve 고파요 olmalıdır.",
+   "고프아요": "고프아요, ㅡ harfini korur; 아 / 어 öncesinde düşmeli ve 고파요 olmalıdır.",
+   "고프어요": "고프어요, ㅡ harfini korur; 아 / 어 öncesinde düşmeli ve 고파요 olmalıdır.",
+   "쓰아요": "쓰아요, ㅡ harfini korur; tek heceli gövde onu düşürür ve ㅓ alır: 써요.",
+   "쓰어요": "쓰어요, ㅡ harfini korur; tek heceli gövde onu düşürür ve ㅓ alır: 써요.",
+   "쓰요": "쓰요, ㅡ harfini korur; tek heceli gövde onu düşürür ve ㅓ alır: 써요.",
+   "슬파서": "슬파서 doğru değildir; 슬프다 ㅡ harfini düşürür ve ㅓ alır (önceki ünlü ㅡ olduğu için): 슬퍼서.",
+   "슬프어서": "슬프어서 doğru değildir; 슬프다 ㅡ harfini düşürür ve ㅓ alır (önceki ünlü ㅡ olduğu için): 슬퍼서.",
+   "슬프서": "슬프서 doğru değildir; 슬프다 ㅡ harfini düşürür ve ㅓ alır (önceki ünlü ㅡ olduğu için): 슬퍼서.",
+   "아펐어요": "아펐어요 doğru değildir; 아프다 ㅡ harfini düşürür ve geçmişte ㅏ alır: 아팠어요.",
+   "아프았어요": "아프았어요 doğru değildir; 아프다 ㅡ harfini düşürür ve geçmişte ㅏ alır: 아팠어요.",
+   "아프었어요": "아프었어요 doğru değildir; 아프다 ㅡ harfini düşürür ve geçmişte ㅏ alır: 아팠어요.",
+   "카요": "카요 doğru değildir; 크다 tek heceli bir gövdedir, ㅡ harfini düşürür ve ㅓ alır: 커요.",
+   "크요": "크요 doğru değildir; 크다 tek heceli bir gövdedir, ㅡ harfini düşürür ve ㅓ alır: 커요.",
+   "크어요": "크어요 doğru değildir; 크다 tek heceli bir gövdedir, ㅡ harfini düşürür ve ㅓ alır: 커요."
+  }
  },
  "irregular-reu": {
   "t": "르 düzensizliği – 모르다 → 몰라요",
-  "x": "르 ile biten köklerin çoğunda 아 / 어'den önce ㅡ düşer ve önceki heceye fazladan ㄹ eklenir: 모르다 → 몰라요, 부르다 → 불러요, 빠르다 → 빨라요. 르'den önceki ünlü 라 (ㅏ, ㅗ) veya 러'yi seçer. \"저는 그 사람을 몰라요.\" (O kişiyi tanımıyorum.) \"지하철이 더 빨라요.\" (Metro daha hızlı.) \"노래를 불렀어요.\" (Şarkı söyledim.) 따르다 gibi birkaçı yalnız ㅡ'yu düşürür: 따라요."
+  "x": "르 ile biten çoğu gövdede, 아 / 어 öncesinde ㅡ düşer ve önceki heceye fazladan bir ㄹ eklenir: 모르다 → 몰라요, 부르다 → 불러요, 빠르다 → 빨라요, 다르다 → 달라요. 르 öncesindeki ünlü 라 (ㅏ, ㅗ) veya 러 (diğer ünlüler) seçtirir. \"저는 그 사람을 몰라요.\" (O kişiyi tanımıyorum.) \"지하철이 더 빨라요.\" (Metro daha hızlı.) \"노래를 불렀어요.\" (Şarkı söyledim.) 따르다 gibi birkaçında yalnızca ㅡ düşer: 따라요. Geçmiş de aynıdır: 골랐어요, 잘랐어요. 아 / 어 öncesinde 르 harfini asla korumayın.",
+  "mw": [
+   "르 gövdesi fazladan ㄹ ister: 모르다 → 몰라요, 모르아요 değil.",
+   "부르다 sözcüğüne düzenli gövde gibi 어요 eklemeyin: 불러요, 부르어요 değil."
+  ],
+  "ow": {
+   "모르요": "모르요, 르 düzensizliğine uymaz; 모르다 ㄹ harfini ikiler ve 몰라요 olur.",
+   "모르아요": "모르아요, 르 düzensizliğine uymaz; 모르다 ㄹ harfini ikiler ve 몰라요 olur.",
+   "모르어요": "모르어요, 르 düzensizliğine uymaz; 모르다 ㄹ harfini ikiler ve 몰라요 olur.",
+   "부르요": "부르요, 르 düzensizliğine uymaz; 부르다 불러요 olur.",
+   "부르아요": "부르아요, 르 düzensizliğine uymaz; 부르다 불러요 olur.",
+   "부르어요": "부르어요, 르 düzensizliğine uymaz; 부르다 불러요 olur.",
+   "다르요": "다르요, 르 düzensizliğine uymaz; 다르다 달라요 olur.",
+   "다르아요": "다르아요, 르 düzensizliğine uymaz; 다르다 달라요 olur.",
+   "다르어요": "다르어요, 르 düzensizliğine uymaz; 다르다 달라요 olur.",
+   "빠르아요": "빠르아요, 르 düzensizliğine uymaz; 빠르다 빨라요 olur.",
+   "빠르어요": "빠르어요, 르 düzensizliğine uymaz; 빠르다 빨라요 olur.",
+   "빠르요": "빠르요, 르 düzensizliğine uymaz; 빠르다 빨라요 olur.",
+   "자르어요": "자르어요, 르 düzensizliğine uymaz; 자르다 잘라요 olur.",
+   "자르아요": "자르아요, 르 düzensizliğine uymaz; 자르다 잘라요 olur.",
+   "자르요": "자르요, 르 düzensizliğine uymaz; 자르다 잘라요 olur.",
+   "고르았어요": "고르았어요 doğru değildir; 고르다 르 düzensizliğine uyar ve geçmiş zamanı 골랐어요 olur.",
+   "골렀어요": "골렀어요 doğru değildir; 고르다 르 düzensizliğine uyar ve geçmiş zamanı 골랐어요 olur.",
+   "고르었어요": "고르었어요 doğru değildir; 고르다 르 düzensizliğine uyar ve geçmiş zamanı 골랐어요 olur."
+  }
  },
  "quote-indirect-dago": {
   "t": "-(ㄴ/는)다고 해요 – aktarılan söz",
-  "x": "Birinin söylediğini aktarır. Fiillerde ünlüden sonra ㄴ다고 (온다고), ünsüzden sonra 는다고 (먹는다고). Sıfatlar, 있다 ve geçmiş 다고 alır: 춥다고, 갔다고. İsimler (이)라고 alır. \"친구가 내일 온다고 해요.\" (Arkadaşım yarın geleceğini söylüyor.) \"그 식당이 맛있다고 해요.\" (O restoran lezzetliymiş.) \"동생은 학생이라고 해요.\" (Kardeşinin öğrenci olduğunu söylüyor.) ㄹ fiilleri ㄹ'yi düşürür: 산다고. Konuşmada -대요 olur."
+  "x": "Birinin söylediğini aktarır. Fiillerde: ünlüden sonra ㄴ다고 (온다고), ünsüzden sonra 는다고 (먹는다고). Sıfatlar, 있다 ve geçmiş biçimler 다고 alır: 춥다고, 갔다고. İsimler (이)라고 alır. \"친구가 내일 온다고 해요.\" (Arkadaşım yarın geleceğini söylüyor.) \"그 식당이 맛있다고 해요.\" (O restoranın lezzetli olduğunu söylüyorlar.) \"동생은 학생이라고 해요.\" (Kardeşinin öğrenci olduğunu söylüyor.) ㄹ fiilleri ㄹ harfini düşürür: 산다고. Konuşmada -대요 olarak kısalır. Aktaran fiil 해요 zaman değiştirebilir: 했어요. Alıntıya asıl cümledeki saygılı 요 ekini taşımayın.",
+  "mw": [
+   "Ünlüyle biten fiil 는다고 değil ㄴ다고 alır: 온다고, 오는다고 değil.",
+   "Sıfat, emir biçimi 라고 değil 다고 alır: 바쁘다고."
+  ],
+  "ow": {
+   "오는다고": "오는다고, 는 ile 다고 ekini karıştırır; ünlüyle biten fiil yalnızca ㄴ alır: 온다고.",
+   "옵니다고": "옵니다고 resmi 습니다 biçimini korur; aktarmada yalın biçim olan 온다고 kullanılır.",
+   "오다고": "오다고 fiil için sözlük biçimini kullanır; fiilin aktarılan şimdiki zaman biçimi 온다고 olur.",
+   "라고": "라고 isimlerden sonra kullanılır (학생이라고); fiil için ㄴ다고 / 는다고 gerekir.",
+   "는다고": "는다고 ünsüzle biten fiiller içindir (먹는다고); 오다 gibi ünlüyle biten gövde ㄴ다고 alır.",
+   "지고": "지고 bir aktarma eki değildir; aktarılan cümle 다고 ile kurulur.",
+   "먹습니다고": "먹습니다고 resmi 습니다 biçimini korur; aktarmada yalın biçim olan 먹는다고 kullanılır.",
+   "먹다고": "먹다고 sözlük biçimini kullanır; ünsüzden sonra fiil 는다고 alır: 먹는다고.",
+   "먹은다고": "먹은다고, geçmiş sıfat-fiil eki 은 ile 다고 ekini karıştırır; şimdiki zaman aktarımı 먹는다고 olur.",
+   "나쁘는다고": "나쁘는다고 sıfatı fiil gibi ele alır; sıfatlar yalnızca 다고 alır: 나쁘다고.",
+   "나쁜다고": "나쁜다고 sıfatı fiil gibi ele alır; sıfatlar yalnızca 다고 alır: 나쁘다고.",
+   "나쁘라고": "나쁘라고 bir emir biçimidir; kötü olan bir durumu bildiren cümle için 나쁘다고 gerekir."
+  }
  },
  "quote-indirect-question": {
   "t": "-(느)냐고 물어봤어요 – aktarılan soru",
-  "x": "Soruyu aktarır. Günümüzde 냐고 çoğu köke gelir: 가냐고, 먹냐고, 춥냐고; ders kitabı biçimleri -느냐고 (fiil) ve -(으)냐고 (sıfat) da kullanılır. İsimler (이)냐고; geçmiş -았냐고 / -었냐고. \"동생이 어디에 가느냐고 물어봤어요.\" (Kardeşim nereye gittiğimi sordu.) \"친구가 밥 먹었냐고 했어요.\" (Arkadaşım yemek yiyip yemediğimi sordu.) Asıl sorunun 요'su korunmaz. Konuşmada -냬요 olur."
+  "x": "Bir soruyu aktarır. Günümüz konuşma dilinde 냐고 çoğu gövdeye eklenir: 가냐고, 먹냐고, 춥냐고; ders kitabı biçimleri -느냐고 (fiiller) ve -(으)냐고 (sıfatlar) da kullanılır. İsimler (이)냐고 alır; geçmiş biçim -았냐고 / -었냐고 olur. \"동생이 어디에 가느냐고 물어봤어요.\" (Kardeşim nereye gittiğimi sordu.) \"친구가 밥 먹었냐고 했어요.\" (Arkadaşım yemek yiyip yemediğimi sordu.) Asıl sorudaki 요 ekini korumayın ve 고 öncesine 다 eklemeyin: 냐다고 değil, 냐고 olur. Aktaran fiil genellikle 묻다, 물어보다 veya 하다 olur. Konuşmada -냬요 olarak kısalır.",
+  "mw": [
+   "Asıl sorudaki 요 ekini atın: 가냐고, 가요냐고 değil.",
+   "Aktarmada 고 sonrasına 요 eklemeyin: 먹었냐고 했어요, 먹었냐고요 했어요 değil."
+  ],
+  "ow": {
+   "라고": "라고 bir emri veya isim cümlesini aktarır; aktarılan soru için 냐고 / 느냐고 gerekir.",
+   "냐다고": "냐다고 냐 ile 다 ekini üst üste koyar; aktarılan soru 냐고 ile biter.",
+   "는다고": "는다고 bir ifadeyi aktarır; aktarılan soru için 냐고 / 느냐고 gerekir.",
+   "느냐고": "느냐고 ders kitabındaki fiil biçimidir; 어렵다 veya 춥다 gibi sıfatlardan sonra biçim (으)냐고 veya 냐고 olur.",
+   "자고": "자고 bir öneriyi (hadi ...) aktarır; aktarılan soru için 냐고 / 느냐고 gerekir."
+  }
  },
  "quote-indirect-command": {
   "t": "-(으)라고 해요 – aktarılan emir",
-  "x": "Emir veya ricayı aktarır: ünlü veya ㄹ'den sonra 라고 (가라고, 만들라고), diğer ünsüzlerden sonra 으라고 (읽으라고). \"선생님이 책을 읽으라고 하셨어요.\" (Öğretmen kitabı okumamızı söyledi.) \"엄마가 일찍 오라고 했어요.\" (Annem erken gelmemi söyledi.) Olumsuz emir -지 말라고 olur: \"의사가 술을 마시지 말라고 했어요.\" (Doktor içki içmememi söyledi.) Konuşan kendisi için bir şey istiyorsa 주다 달라고 olur."
+  "x": "Bir emri veya ricayı aktarır: ünlü ya da ㄹ sonrası 라고 (가라고, 만들라고), diğer ünsüzlerden sonra 으라고 (읽으라고). \"선생님이 책을 읽으라고 하셨어요.\" (Öğretmen kitabı okumamızı söyledi.) \"엄마가 일찍 오라고 했어요.\" (Annem erken gelmemi söyledi.) Olumsuz emirler -지 말라고 olur: \"의사가 술을 마시지 말라고 했어요.\" (Doktor alkol içmememi söyledi.) Konuşan kişi kendisi için bir şey istiyorsa 주다, 달라고 olur. Aktaran fiil olarak 하다 kullanın ve zamanı konuşanın aktarımıyla aynı tutun. Burada bir ismi niteleyen 라는 kullanılmaz.",
+  "mw": [
+   "Ünsüzden sonra emir aktarımı 으라고 olur: 읽으라고, 읽라고 değil.",
+   "Olumsuzu 지 말라고 olur, 지 마라고 değil: 주차하지 말라고 했어요."
+  ],
+  "ow": {
+   "으라는": "으라는 niteleyen bir biçimdir ('...mesi söylenen'); 하셨어요 öncesinde aktarma biçimi 으라고 gerekir.",
+   "으라서": "으라서 'söylendiği için' anlamına gelir; 하다 öncesinde bir emri aktarmaz.",
+   "으라니": "으라니 bir emir karşısındaki şaşkınlığı bildirir; 하다 öncesinde bir emri aktarmaz.",
+   "라는": "라는 niteleyen bir biçimdir ('... denen'); 했어요 öncesinde aktarma biçimi 라고 gerekir.",
+   "라서": "라서 'olduğu için' anlamına gelir; 하다 öncesinde bir emri aktarmaz.",
+   "라니": "라니 şaşkınlık bildirir; 하다 öncesinde bir emri aktarmaz."
+  }
  },
  "quote-indirect-suggest": {
   "t": "-자고 해요 – aktarılan öneri",
-  "x": "'Haydi' önerisini aktarır. Her fiil köküne 자고 ekleyin; son ünsüz değişiklik yaratmaz: 가자고, 먹자고, 만들자고. \"친구가 같이 영화를 보자고 했어요.\" (Arkadaşım birlikte film izlemeyi önerdi.) \"동료가 점심을 먹자고 해요.\" (İş arkadaşım öğle yemeği yiyelim diyor.) \"동생이 놀러 가지 말자고 했어요.\" (Kardeşim dışarı çıkmayalım dedi.) Olumsuzu -지 말자고. Başkasına yap demeyi aktaran -(으)라고 ile karıştırmayın."
+  "x": "'Hadi ...' önerisini aktarır. Herhangi bir fiil gövdesine 자고 ekleyin; sondaki ünsüzlerde değişiklik olmaz: 가자고, 먹자고, 만들자고. \"친구가 같이 영화를 보자고 했어요.\" (Arkadaşım birlikte film izlemeyi önerdi.) \"동료가 점심을 먹자고 해요.\" (İş arkadaşım öğle yemeği yiyelim diyor.) \"동생이 놀러 가지 말자고 했어요.\" (Kardeşim gezmeye gitmemeyi önerdi.) Olumsuzu -지 말자고 olur. Başkasına yapmasını söylemeyi aktaran -(으)라고 ile karıştırmayın. Konuşan da eyleme dahildir, yani 'birlikte' anlamı vardır; yalnızca dinleyiciye verilen bir emir olmaz.",
+  "mw": [
+   "Konuşanı da kapsayan bir öneri için 자고 gerekir: 보자고 했어요, 보라고 했어요 değil.",
+   "Olumsuz öneriler 지 말자고 kullanır: 가지 말자고, 가자지 말자고 değil."
+  ],
+  "ow": {
+   "자는": "자는 yalnızca niteleyen bir biçimin parçasıdır; aktarılan öneri için 자고 aktarma eki gerekir.",
+   "자서": "자서 'uyuduğu için' anlamına gelir ve bir aktarma eki değildir; aktarılan öneri için 자고 gerekir.",
+   "자니": "자니 '... deneyince' anlamına gelir; öneriyi aktarmaz, öneri için 자고 gerekir."
+  }
  },
  "seems-neun-geot-gata": {
   "t": "-(으)ㄴ / 는 것 같아요 – gibi görünüyor",

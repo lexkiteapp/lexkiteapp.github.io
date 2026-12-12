@@ -2591,7 +2591,28 @@
    "example": "내일 비가 올 것 같아요.",
    "example_en": "It will probably rain tomorrow.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ 것 같아요 · 어간(받침○) + 을 것 같아요 · N + 일 것 같아요",
+   "mistakes": [
+    {
+     "wrong": "내일 비가 오 것 같아요.",
+     "right": "내일 비가 올 것 같아요."
+    },
+    {
+     "wrong": "이 음식은 맛있 것 같아요.",
+     "right": "이 음식은 맛있을 것 같아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "내일 비가 올 것 같아요.",
+     "en": "It will probably rain tomorrow."
+    },
+    {
+     "s": "오늘은 좀 늦을 것 같아요.",
+     "en": "I'm afraid I'll be a bit late today."
+    }
+   ]
   },
   {
    "id": "state-eo-itda",
@@ -2602,7 +2623,28 @@
    "example": "문이 열려 있어요.",
    "example_en": "The door is open.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(자동사·피동) -아 / -어 + 있어요 · 계세요 (존대) · cf. 입고 있어요",
+   "mistakes": [
+    {
+     "wrong": "문이 열고 있어요.",
+     "right": "문이 열려 있어요."
+    },
+    {
+     "wrong": "저는 지금 의자에 앉고 있어요.",
+     "right": "저는 지금 의자에 앉아 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "문이 열려 있어요.",
+     "en": "The door is open."
+    },
+    {
+     "s": "할머니가 의자에 앉아 있어요.",
+     "en": "Grandma is sitting on the chair."
+    }
+   ]
   },
   {
    "id": "irregular-b",
@@ -2613,7 +2655,28 @@
    "example": "오늘은 추워요.",
    "example_en": "It is cold today.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "춥다 → 추워요 · 덥다 → 더워요 · 돕다 → 도와요 · 입다 · 좁다 · 잡다 (규칙)",
+   "mistakes": [
+    {
+     "wrong": "오늘은 춥어요.",
+     "right": "오늘은 추워요."
+    },
+    {
+     "wrong": "친구를 도워요.",
+     "right": "친구를 도와요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "오늘은 추워요.",
+     "en": "It is cold today."
+    },
+    {
+     "s": "김치가 매워요.",
+     "en": "The kimchi is spicy."
+    }
+   ]
   },
   {
    "id": "irregular-d",
@@ -2624,7 +2687,28 @@
    "example": "저는 음악을 들어요.",
    "example_en": "I listen to music.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "듣다 → 들어요 · 걷다 → 걸어요 · 묻다(ask) → 물어요 · 받다 · 닫다 · 묻다(bury) (규칙)",
+   "mistakes": [
+    {
+     "wrong": "저는 음악을 듣어요.",
+     "right": "저는 음악을 들어요."
+    },
+    {
+     "wrong": "모르는 것은 선생님께 묻어 보세요.",
+     "right": "모르는 것은 선생님께 물어 보세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 음악을 들어요.",
+     "en": "I listen to music."
+    },
+    {
+     "s": "공원에서 걸었어요.",
+     "en": "I walked in the park."
+    }
+   ]
   },
   {
    "id": "irregular-eu",
@@ -2635,7 +2719,28 @@
    "example": "요즘 너무 바빠요.",
    "example_en": "I am too busy these days.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "바쁘다 → 바빠요 · 아프다 → 아파요 · 예쁘다 → 예뻐요 · 쓰다 → 써요 · 크다 → 커요",
+   "mistakes": [
+    {
+     "wrong": "요즘 너무 바쁘어요.",
+     "right": "요즘 너무 바빠요."
+    },
+    {
+     "wrong": "배가 고프어요.",
+     "right": "배가 고파요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "요즘 너무 바빠요.",
+     "en": "I'm very busy these days."
+    },
+    {
+     "s": "머리가 아파요.",
+     "en": "I have a headache."
+    }
+   ]
   },
   {
    "id": "irregular-reu",
@@ -2646,7 +2751,28 @@
    "example": "저는 그 사람을 몰라요.",
    "example_en": "I don't know that person.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "모르다 → 몰라요 · 부르다 → 불러요 · 다르다 → 달라요 · 빠르다 → 빨라요 · 자르다 → 잘라요 · 고르다 → 골랐어요",
+   "mistakes": [
+    {
+     "wrong": "저는 그 사람을 모르아요.",
+     "right": "저는 그 사람을 몰라요."
+    },
+    {
+     "wrong": "노래를 부르어요.",
+     "right": "노래를 불러요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 그 사람을 몰라요.",
+     "en": "I don't know that person."
+    },
+    {
+     "s": "지하철이 더 빨라요.",
+     "en": "The subway is faster."
+    }
+   ]
   },
   {
    "id": "quote-indirect-dago",
@@ -2657,7 +2783,28 @@
    "example": "친구가 내일 온다고 해요.",
    "example_en": "My friend says he will come tomorrow.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + ㄴ다고 · 는다고 · A · 있다 · 과거 + 다고 · N + (이)라고 + 해요",
+   "mistakes": [
+    {
+     "wrong": "친구가 내일 오는다고 해요.",
+     "right": "친구가 내일 온다고 해요."
+    },
+    {
+     "wrong": "민수 씨가 바쁘라고 했어요.",
+     "right": "민수 씨가 바쁘다고 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "친구가 내일 온다고 해요.",
+     "en": "My friend says he will come tomorrow."
+    },
+    {
+     "s": "그 식당이 맛있다고 해요.",
+     "en": "I hear that restaurant is good."
+    }
+   ]
   },
   {
    "id": "quote-indirect-question",
@@ -2668,7 +2815,28 @@
    "example": "동생이 어디에 가느냐고 물어봤어요.",
    "example_en": "My sibling asked where I was going.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 느냐고 · A + (으)냐고 · N + (이)냐고 · 과거 -았냐고 / -었냐고 + 물어봤어요",
+   "mistakes": [
+    {
+     "wrong": "동생이 어디에 가요냐고 물어봤어요.",
+     "right": "동생이 어디에 가냐고 물어봤어요."
+    },
+    {
+     "wrong": "친구가 밥 먹었냐고요 했어요.",
+     "right": "친구가 밥 먹었냐고 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "동생이 어디에 가느냐고 물어봤어요.",
+     "en": "My sibling asked where I was going."
+    },
+    {
+     "s": "친구가 밥 먹었냐고 했어요.",
+     "en": "My friend asked if I had eaten."
+    }
+   ]
   },
   {
    "id": "quote-indirect-command",
@@ -2679,7 +2847,28 @@
    "example": "선생님이 책을 읽으라고 하셨어요.",
    "example_en": "The teacher told us to read the book.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(받침×·ㄹ) + 라고 · V(받침○) + 으라고 · V + 지 말라고 · 주다 → 달라고",
+   "mistakes": [
+    {
+     "wrong": "선생님이 책을 읽라고 하셨어요.",
+     "right": "선생님이 책을 읽으라고 하셨어요."
+    },
+    {
+     "wrong": "경찰이 주차하지 마라고 했어요.",
+     "right": "경찰이 주차하지 말라고 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "선생님이 책을 읽으라고 하셨어요.",
+     "en": "The teacher told us to read the book."
+    },
+    {
+     "s": "엄마가 일찍 오라고 했어요.",
+     "en": "Mom told me to come early."
+    }
+   ]
   },
   {
    "id": "quote-indirect-suggest",
@@ -2690,7 +2879,28 @@
    "example": "친구가 같이 영화를 보자고 했어요.",
    "example_en": "My friend suggested watching a movie together.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 자고 + 해요 · V + 지 말자고 해요 (부정)",
+   "mistakes": [
+    {
+     "wrong": "친구가 저에게 같이 영화를 보라고 했어요.",
+     "right": "친구가 같이 영화를 보자고 했어요."
+    },
+    {
+     "wrong": "동생이 놀러 가자지 말자고 했어요.",
+     "right": "동생이 놀러 가지 말자고 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "친구가 같이 영화를 보자고 했어요.",
+     "en": "My friend suggested watching a movie together."
+    },
+    {
+     "s": "동료가 점심을 먹자고 해요.",
+     "en": "My coworker says let's have lunch."
+    }
+   ]
   },
   {
    "id": "seems-neun-geot-gata",

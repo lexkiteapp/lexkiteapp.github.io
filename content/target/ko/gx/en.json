@@ -1538,43 +1538,210 @@
  },
  "guess-l-geot-gata": {
   "t": "-(으)ㄹ 것 같아요 – probably",
-  "x": "After a vowel add ㄹ 것 같아요 (올 것 같아요), after a consonant 을 것 같아요 (좋을 것 같아요); ㅂ irregulars give 추울 것 같아요. It is a guess about what is likely, often about the future, and also softens opinions. \"내일 비가 올 것 같아요.\" (I think it will rain tomorrow.) \"오늘은 좀 늦을 것 같아요.\" (I'm afraid I'll be a bit late today.) For a guess based on what you can see now, -는 것 같아요 is better."
+  "x": "After a vowel add ㄹ 것 같아요 (올 것 같아요), after a consonant 을 것 같아요 (좋을 것 같아요); ㅂ irregulars give 추울 것 같아요, and a noun takes 일 (학생일 것 같아요). It is a guess about what is likely, often about the future, and also softens opinions. \"내일 비가 올 것 같아요.\" (I think it will rain tomorrow.) \"오늘은 좀 늦을 것 같아요.\" (I'm afraid I'll be a bit late today.) 것 is a separate word, so keep the space before 같아요. For a guess based on what you can see now, -는 것 같아요 is better, and for a finished event -(으)ㄴ 것 같아요.",
+  "mw": [
+   "The modifier ㄹ is required before 것: 올 것 같아요, not 오 것 같아요.",
+   "After a consonant stem the modifier is 을: 맛있을 것 같아요, not 맛있 것 같아요."
+  ],
+  "ow": {
+   "걸": "걸 is the spoken short form of 것을 and cannot replace the noun 것 before 같아요 in this written pattern.",
+   "수": "수 belongs to -(으)ㄹ 수 있다 (can); the guess pattern -(으)ㄹ 것 같아요 needs the noun 것.",
+   "줄": "줄 belongs to -(으)ㄹ 줄 알다 (know how to); the guess pattern needs the noun 것."
+  }
  },
  "state-eo-itda": {
   "t": "-아 / -어 있어요 – resulting state",
-  "x": "Take the -아 / -어 form of an intransitive or passive verb and add 있어요 to show that the result of a change remains: \"문이 열려 있어요.\" (The door is open.) \"할머니가 의자에 앉아 있어요.\" (Grandma is sitting on the chair.) \"벽에 사진이 붙어 있어요.\" (A photo is stuck on the wall.) It is not used with transitive verbs that take 을 / 를. Compare 앉고 있어요, the movement of sitting down. For wearing clothes, say 입고 있어요."
+  "x": "Take the -아 / -어 form of an intransitive or passive verb and add 있어요 to show that the result of a change remains: \"문이 열려 있어요.\" (The door is open.) \"할머니가 의자에 앉아 있어요.\" (Grandma is sitting on the chair.) \"벽에 사진이 붙어 있어요.\" (A photo is stuck on the wall.) It is not used with transitive verbs that take 을 / 를. Compare 앉고 있어요, the movement of sitting down. For respected people use 계세요: 앉아 계세요. For wearing clothes, say 입고 있어요, because 입다 is transitive and uses the -고 있다 pattern.",
+  "mw": [
+   "A state resulting from a change needs -아 / -어 있어요: 열려 있어요, not 열고 있어요.",
+   "For a state of sitting use 앉아 있어요; 앉고 있어요 describes the motion of sitting down."
+  ],
+  "ow": {
+   "줘요": "줘요 means 'give'; it does not complete the -아 / -어 있어요 pattern for a lasting state.",
+   "해요": "해요 means 'do' and does not express the state that remains after an action: -아 / -어 있어요.",
+   "싶어요": "싶어요 expresses a wish (-고 싶다) and does not describe an existing state.",
+   "버려요": "버려요 means 'throw away' and is a transitive verb; it does not form a state here.",
+   "주세요": "주세요 asks someone to give; it does not complete the state pattern -아 / -어 있어요.",
+   "드려요": "드려요 means 'give' (humble); it does not describe a lasting state, so 있어요 is needed."
+  }
  },
  "irregular-b": {
   "t": "ㅂ irregular – 춥다 → 추워요",
-  "x": "In many stems ending in ㅂ, ㅂ changes to 우 before a vowel: 춥다 → 추워요, 덥다 → 더워요, 맵다 → 매워요. Only 돕다 and 곱다 take 오: 도와요. Before a consonant it stays: 춥고. \"오늘은 추워요.\" (It's cold today.) \"김치가 매워요.\" (The kimchi is spicy.) \"친구를 도와요.\" (I help a friend.) Some words are regular and keep ㅂ, such as 입다 → 입어요, 좁다 → 좁아요, 잡다 → 잡아요."
+  "x": "In many stems ending in ㅂ, ㅂ changes to 우 before a vowel: 춥다 → 추워요, 덥다 → 더워요, 맵다 → 매워요, 어렵다 → 어려워요, 귀엽다 → 귀여워요. Only 돕다 and 곱다 take 오: 도와요. Before a consonant ㅂ stays: 춥고. \"오늘은 추워요.\" (It's cold today.) \"김치가 매워요.\" (The kimchi is spicy.) \"친구를 도와요.\" (I help a friend.) Some words are regular and keep ㅂ, such as 입다 → 입어요, 좁다 → 좁아요, 잡다 → 잡아요. Learn each as a pair, because the dictionary form does not show the irregularity.",
+  "mw": [
+   "ㅂ must change before 어요: 춥다 → 추워요, not 춥어요.",
+   "돕다 is one of the two stems that take 오, not 우: 도와요, not 도워요."
+  ],
+  "ow": {
+   "추어요": "추어요 does not follow the ㅂ irregular; before a vowel 춥다 changes to 추워요.",
+   "춥아요": "춥아요 does not follow the ㅂ irregular; before a vowel 춥다 changes to 추워요.",
+   "춥어요": "춥어요 does not follow the ㅂ irregular; before a vowel 춥다 changes to 추워요.",
+   "매어요": "매어요 does not follow the ㅂ irregular; before a vowel 맵다 changes to 매워요.",
+   "맵아요": "맵아요 does not follow the ㅂ irregular; before a vowel 맵다 changes to 매워요.",
+   "맵어요": "맵어요 does not follow the ㅂ irregular; before a vowel 맵다 changes to 매워요.",
+   "도아요": "도아요 does not follow the rule for 돕다; before a vowel it becomes 도와요 (ㅂ → 오).",
+   "돕아요": "돕아요 does not follow the rule for 돕다; before a vowel it becomes 도와요 (ㅂ → 오).",
+   "돕어요": "돕어요 does not follow the rule for 돕다; before a vowel it becomes 도와요 (ㅂ → 오).",
+   "무겁워요": "무겁워요 is not correct; 무겁다 drops ㅂ and adds 워: 무거워요.",
+   "무겁어요": "무겁어요 is not correct; 무겁다 drops ㅂ and adds 워: 무거워요.",
+   "무거어요": "무거어요 is not correct; 무겁다 drops ㅂ and adds 워: 무거워요.",
+   "어려어요": "어려어요 is not correct; 어렵다 drops ㅂ and adds 워: 어려워요.",
+   "어렵어요": "어렵어요 is not correct; 어렵다 drops ㅂ and adds 워: 어려워요.",
+   "어려요": "어려요 is not correct; 어렵다 drops ㅂ and adds 워: 어려워요.",
+   "귀엽어요": "귀엽어요 is not correct; 귀엽다 drops ㅂ and adds 워: 귀여워요.",
+   "귀엽워요": "귀엽워요 is not correct; 귀엽다 drops ㅂ and adds 워: 귀여워요.",
+   "귀여어요": "귀여어요 is not correct; 귀엽다 drops ㅂ and adds 워: 귀여워요."
+  }
  },
  "irregular-d": {
   "t": "ㄷ irregular – 듣다 → 들어요",
-  "x": "In some verbs the final ㄷ becomes ㄹ before a vowel: 듣다 → 들어요, 걷다 (walk) → 걸어요, 묻다 (ask) → 물어요. It stays before consonants: 듣고, 걷지만. \"저는 음악을 들어요.\" (I listen to music.) \"공원에서 걸었어요.\" (I walked in the park.) \"선생님께 물어보세요.\" (Please ask the teacher.) Others are regular: 받다 → 받아요, 닫다 → 닫아요, and 묻다 meaning 'bury' → 묻어요."
+  "x": "In some verbs the final ㄷ becomes ㄹ before a vowel: 듣다 → 들어요, 걷다 (walk) → 걸어요, 묻다 (ask) → 물어요. It stays before consonants: 듣고, 걷지만. \"저는 음악을 들어요.\" (I listen to music.) \"공원에서 걸었어요.\" (I walked in the park.) \"선생님께 물어보세요.\" (Please ask the teacher.) Others are regular: 받다 → 받아요, 닫다 → 닫아요, and 묻다 meaning 'bury' → 묻어요. So the meaning of 묻다 tells you whether it is irregular. Past and future follow the same change: 들었어요, 걸을 거예요, 물을 거예요.",
+  "mw": [
+   "ㄷ must change to ㄹ before a vowel: 듣다 → 들어요, not 듣어요.",
+   "묻다 meaning 'ask' is irregular: 물어 보세요, not 묻어 보세요 (which means 'bury')."
+  ],
+  "ow": {
+   "듣아요": "듣아요 does not follow the ㄷ irregular; 듣다 changes ㄷ to ㄹ before a vowel, as in 들어요.",
+   "들아요": "들아요 does not follow the ㄷ irregular; 듣다 changes ㄷ to ㄹ before a vowel, as in 들어요.",
+   "듣어요": "듣어요 does not follow the ㄷ irregular; 듣다 changes ㄷ to ㄹ before a vowel, as in 들어요.",
+   "듣었어요": "듣었어요 does not follow the ㄷ irregular; 듣다 changes ㄷ to ㄹ before a vowel, as in 들었어요.",
+   "묻아요": "묻아요 is not the right form for 'ask'; 묻다 changes ㄷ to ㄹ before a vowel: 물어요.",
+   "물아요": "물아요 is not the right form for 'ask'; 묻다 changes ㄷ to ㄹ before a vowel: 물어요.",
+   "묻어요": "묻어요 is not the right form for 'ask'; 묻다 changes ㄷ to ㄹ before a vowel: 물어요.",
+   "묻어": "묻어 is not the right form for 'ask'; 묻다 changes ㄷ to ㄹ before a vowel: 물어.",
+   "물고": "물고 is not the right form for 'ask'; 묻다 changes ㄷ to ㄹ before a vowel: 물어.",
+   "묻고": "묻고 means 'ask and ...' and links clauses; before 보세요 the form 물어 is needed.",
+   "걷아요": "걷아요 does not follow the ㄷ irregular; 걷다 changes ㄷ to ㄹ before a vowel, as in 걸어요.",
+   "걸아요": "걸아요 does not follow the ㄷ irregular; 걷다 changes ㄷ to ㄹ before a vowel, as in 걸어요.",
+   "걷어요": "걷어요 does not follow the ㄷ irregular; 걷다 changes ㄷ to ㄹ before a vowel, as in 걸어요.",
+   "걷었어요": "걷었어요 does not follow the ㄷ irregular; 걷다 changes ㄷ to ㄹ before a vowel, as in 걸었어요.",
+   "듣겠어요": "듣겠어요 means 'I will listen' (future or will); the sentence is in the past, so 들었어요 is needed.",
+   "걷겠어요": "걷겠어요 means 'I will walk' (future or will); the sentence is in the past, so 걸었어요 is needed.",
+   "들어요": "들어요 is the present form of 듣다; the sentence asks about the past or needs a different verb, so it does not fit.",
+   "걸어요": "걸어요 is the present form of 걷다; the sentence is in the past or needs a different verb, so it does not fit."
+  }
  },
  "irregular-eu": {
   "t": "으 deletion – 바쁘다 → 바빠요",
-  "x": "When a stem ending in ㅡ meets 아 / 어, ㅡ drops. The vowel of the syllable before decides: ㅏ or ㅗ takes ㅏ (바쁘다 → 바빠요, 아프다 → 아파요), others take ㅓ (예쁘다 → 예뻐요). One-syllable stems take ㅓ: 쓰다 → 써요, 크다 → 커요. \"요즘 너무 바빠요.\" (I'm very busy these days.) \"머리가 아파요.\" (I have a headache.) \"편지를 써요.\" (I write a letter.) 르 stems usually follow another rule."
+  "x": "When a stem ending in ㅡ meets 아 / 어, ㅡ drops. The vowel of the syllable before decides: ㅏ or ㅗ takes ㅏ (바쁘다 → 바빠요, 아프다 → 아파요, 고프다 → 고파요), others take ㅓ (예쁘다 → 예뻐요, 슬프다 → 슬퍼요). One-syllable stems take ㅓ: 쓰다 → 써요, 크다 → 커요. \"요즘 너무 바빠요.\" (I'm very busy these days.) \"머리가 아파요.\" (I have a headache.) \"편지를 써요.\" (I write a letter.) 르 stems usually follow another rule. The same drop applies in the past: 아팠어요, 슬퍼서.",
+  "mw": [
+   "The ㅡ drops before 아 / 어: 바쁘다 → 바빠요, not 바쁘어요.",
+   "Do not keep the ㅡ: 고프다 → 고파요, not 고프어요."
+  ],
+  "ow": {
+   "바쁘요": "바쁘요 keeps the ㅡ; it must drop before 아 / 어, giving 바빠요.",
+   "바쁘아요": "바쁘아요 keeps the ㅡ; it must drop before 아 / 어, giving 바빠요.",
+   "바쁘어요": "바쁘어요 keeps the ㅡ; it must drop before 아 / 어, giving 바빠요.",
+   "고프요": "고프요 keeps the ㅡ; it must drop before 아 / 어, giving 고파요.",
+   "고프아요": "고프아요 keeps the ㅡ; it must drop before 아 / 어, giving 고파요.",
+   "고프어요": "고프어요 keeps the ㅡ; it must drop before 아 / 어, giving 고파요.",
+   "쓰아요": "쓰아요 keeps the ㅡ; a one-syllable stem drops it and takes ㅓ, giving 써요.",
+   "쓰어요": "쓰어요 keeps the ㅡ; a one-syllable stem drops it and takes ㅓ, giving 써요.",
+   "쓰요": "쓰요 keeps the ㅡ; a one-syllable stem drops it and takes ㅓ, giving 써요.",
+   "슬파서": "슬파서 is not correct; 슬프다 drops ㅡ and takes ㅓ (the vowel before is ㅡ), giving 슬퍼서.",
+   "슬프어서": "슬프어서 is not correct; 슬프다 drops ㅡ and takes ㅓ (the vowel before is ㅡ), giving 슬퍼서.",
+   "슬프서": "슬프서 is not correct; 슬프다 drops ㅡ and takes ㅓ (the vowel before is ㅡ), giving 슬퍼서.",
+   "아펐어요": "아펐어요 is not correct; 아프다 drops ㅡ and takes ㅏ in the past, giving 아팠어요.",
+   "아프았어요": "아프았어요 is not correct; 아프다 drops ㅡ and takes ㅏ in the past, giving 아팠어요.",
+   "아프었어요": "아프었어요 is not correct; 아프다 drops ㅡ and takes ㅏ in the past, giving 아팠어요.",
+   "카요": "카요 is not correct; 크다 is a one-syllable stem that drops ㅡ and takes ㅓ, giving 커요.",
+   "크요": "크요 is not correct; 크다 is a one-syllable stem that drops ㅡ and takes ㅓ, giving 커요.",
+   "크어요": "크어요 is not correct; 크다 is a one-syllable stem that drops ㅡ and takes ㅓ, giving 커요."
+  }
  },
  "irregular-reu": {
   "t": "르 irregular – 모르다 → 몰라요",
-  "x": "In most stems ending in 르, before 아 / 어 the ㅡ drops and an extra ㄹ is added to the syllable before: 모르다 → 몰라요, 부르다 → 불러요, 빠르다 → 빨라요. The vowel before 르 chooses 라 (ㅏ, ㅗ) or 러. \"저는 그 사람을 몰라요.\" (I don't know that person.) \"지하철이 더 빨라요.\" (The subway is faster.) \"노래를 불렀어요.\" (I sang a song.) A few, such as 따르다, only drop ㅡ: 따라요."
+  "x": "In most stems ending in 르, before 아 / 어 the ㅡ drops and an extra ㄹ is added to the syllable before: 모르다 → 몰라요, 부르다 → 불러요, 빠르다 → 빨라요, 다르다 → 달라요. The vowel before 르 chooses 라 (ㅏ, ㅗ) or 러 (other vowels). \"저는 그 사람을 몰라요.\" (I don't know that person.) \"지하철이 더 빨라요.\" (The subway is faster.) \"노래를 불렀어요.\" (I sang a song.) A few, such as 따르다, only drop ㅡ: 따라요. The past works the same way: 골랐어요, 잘랐어요. Never keep 르 before 아 / 어.",
+  "mw": [
+   "The 르 stem needs the extra ㄹ: 모르다 → 몰라요, not 모르아요.",
+   "Do not add 어요 to 부르다 as for a regular stem: 불러요, not 부르어요."
+  ],
+  "ow": {
+   "모르요": "모르요 does not follow the 르 irregular; 모르다 doubles ㄹ and becomes 몰라요.",
+   "모르아요": "모르아요 does not follow the 르 irregular; 모르다 doubles ㄹ and becomes 몰라요.",
+   "모르어요": "모르어요 does not follow the 르 irregular; 모르다 doubles ㄹ and becomes 몰라요.",
+   "부르요": "부르요 does not follow the 르 irregular; 부르다 becomes 불러요.",
+   "부르아요": "부르아요 does not follow the 르 irregular; 부르다 becomes 불러요.",
+   "부르어요": "부르어요 does not follow the 르 irregular; 부르다 becomes 불러요.",
+   "다르요": "다르요 does not follow the 르 irregular; 다르다 becomes 달라요.",
+   "다르아요": "다르아요 does not follow the 르 irregular; 다르다 becomes 달라요.",
+   "다르어요": "다르어요 does not follow the 르 irregular; 다르다 becomes 달라요.",
+   "빠르아요": "빠르아요 does not follow the 르 irregular; 빠르다 becomes 빨라요.",
+   "빠르어요": "빠르어요 does not follow the 르 irregular; 빠르다 becomes 빨라요.",
+   "빠르요": "빠르요 does not follow the 르 irregular; 빠르다 becomes 빨라요.",
+   "자르어요": "자르어요 does not follow the 르 irregular; 자르다 becomes 잘라요.",
+   "자르아요": "자르아요 does not follow the 르 irregular; 자르다 becomes 잘라요.",
+   "자르요": "자르요 does not follow the 르 irregular; 자르다 becomes 잘라요.",
+   "고르았어요": "고르았어요 is not correct; 고르다 follows the 르 irregular and its past is 골랐어요.",
+   "골렀어요": "골렀어요 is not correct; 고르다 follows the 르 irregular and its past is 골랐어요.",
+   "고르었어요": "고르었어요 is not correct; 고르다 follows the 르 irregular and its past is 골랐어요."
+  }
  },
  "quote-indirect-dago": {
   "t": "-(ㄴ/는)다고 해요 – reported statement",
-  "x": "Reports what someone says. Verbs: ㄴ다고 after a vowel (온다고), 는다고 after a consonant (먹는다고). Adjectives, 있다 and past forms take 다고: 춥다고, 갔다고. Nouns take (이)라고. \"친구가 내일 온다고 해요.\" (My friend says they'll come tomorrow.) \"그 식당이 맛있다고 해요.\" (I hear that restaurant is good.) \"동생은 학생이라고 해요.\" (He says his brother is a student.) ㄹ verbs drop ㄹ: 산다고. In speech it shortens to -대요."
+  "x": "Reports what someone says. Verbs: ㄴ다고 after a vowel (온다고), 는다고 after a consonant (먹는다고). Adjectives, 있다 and past forms take 다고: 춥다고, 갔다고. Nouns take (이)라고. \"친구가 내일 온다고 해요.\" (My friend says they'll come tomorrow.) \"그 식당이 맛있다고 해요.\" (I hear that restaurant is good.) \"동생은 학생이라고 해요.\" (He says his brother is a student.) ㄹ verbs drop ㄹ: 산다고. In speech it shortens to -대요. The reporting verb 해요 can change tense: 했어요. Do not carry the original polite 요 into the quote.",
+  "mw": [
+   "A vowel verb takes ㄴ다고, not 는다고: 온다고, not 오는다고.",
+   "An adjective takes 다고, not the command 라고: 바쁘다고."
+  ],
+  "ow": {
+   "오는다고": "오는다고 mixes 는 with 다고; a vowel verb takes only ㄴ: 온다고.",
+   "옵니다고": "옵니다고 keeps the formal 습니다 style; a report takes the plain form 온다고.",
+   "오다고": "오다고 uses the dictionary form for a verb; the reported present of a verb is 온다고.",
+   "라고": "라고 is used after nouns (학생이라고); a verb needs ㄴ다고 / 는다고.",
+   "는다고": "는다고 is for verbs ending in a consonant (먹는다고); a vowel stem like 오다 takes ㄴ다고.",
+   "지고": "지고 is not a quoting ending; the reported statement is formed with 다고.",
+   "먹습니다고": "먹습니다고 keeps the formal 습니다 style; a report takes the plain form 먹는다고.",
+   "먹다고": "먹다고 uses the dictionary form; a verb takes 는다고 after a consonant: 먹는다고.",
+   "먹은다고": "먹은다고 mixes the past modifier 은 with 다고; the present report is 먹는다고.",
+   "나쁘는다고": "나쁘는다고 treats the adjective like a verb; adjectives take only 다고: 나쁘다고.",
+   "나쁜다고": "나쁜다고 treats the adjective like a verb; adjectives take only 다고: 나쁘다고.",
+   "나쁘라고": "나쁘라고 is a command form; a statement about health being bad needs 나쁘다고."
+  }
  },
  "quote-indirect-question": {
   "t": "-(느)냐고 물어봤어요 – reported question",
-  "x": "Reports a question. In today's speech 냐고 attaches to most stems: 가냐고, 먹냐고, 춥냐고; the textbook forms -느냐고 (verbs) and -(으)냐고 (adjectives) are also used. Nouns take (이)냐고; past is -았냐고 / -었냐고. \"동생이 어디에 가느냐고 물어봤어요.\" (My sibling asked where I was going.) \"친구가 밥 먹었냐고 했어요.\" (My friend asked if I had eaten.) Do not keep the 요 of the original question. Speech shortens to -냬요."
+  "x": "Reports a question. In today's speech 냐고 attaches to most stems: 가냐고, 먹냐고, 춥냐고; the textbook forms -느냐고 (verbs) and -(으)냐고 (adjectives) are also used. Nouns take (이)냐고; the past is -았냐고 / -었냐고. \"동생이 어디에 가느냐고 물어봤어요.\" (My sibling asked where I was going.) \"친구가 밥 먹었냐고 했어요.\" (My friend asked if I had eaten.) Do not keep the 요 of the original question, and do not add 다 before 고: it is 냐고, not 냐다고. The reporting verb is usually 묻다, 물어보다 or 하다. Speech shortens to -냬요.",
+  "mw": [
+   "Drop the 요 of the original question: 가냐고, not 가요냐고.",
+   "Do not add 요 after 고 inside the report: 먹었냐고 했어요, not 먹었냐고요 했어요."
+  ],
+  "ow": {
+   "라고": "라고 reports a command or a noun statement; a reported question needs 냐고 / 느냐고.",
+   "냐다고": "냐다고 stacks 냐 and 다; a reported question ends in 냐고.",
+   "는다고": "는다고 reports a statement; a reported question needs 냐고 / 느냐고.",
+   "느냐고": "느냐고 is the textbook verb form; after an adjective like 어렵다 or 춥다 the form is (으)냐고 or 냐고.",
+   "자고": "자고 reports a suggestion (let's); a reported question needs 냐고 / 느냐고."
+  }
  },
  "quote-indirect-command": {
   "t": "-(으)라고 해요 – reported command",
-  "x": "Reports an order or request: 라고 after a vowel or ㄹ (가라고, 만들라고), 으라고 after other consonants (읽으라고). \"선생님이 책을 읽으라고 하셨어요.\" (The teacher told us to read the book.) \"엄마가 일찍 오라고 했어요.\" (Mom told me to come early.) Negative commands become -지 말라고: \"의사가 술을 마시지 말라고 했어요.\" (The doctor told me not to drink.) If the speaker asks for something for themselves, 주다 becomes 달라고."
+  "x": "Reports an order or request: 라고 after a vowel or ㄹ (가라고, 만들라고), 으라고 after other consonants (읽으라고). \"선생님이 책을 읽으라고 하셨어요.\" (The teacher told us to read the book.) \"엄마가 일찍 오라고 했어요.\" (Mom told me to come early.) Negative commands become -지 말라고: \"의사가 술을 마시지 말라고 했어요.\" (The doctor told me not to drink.) If the speaker asks for something for themselves, 주다 becomes 달라고. Use 하다 as the reporting verb and keep the same tense as the speaker's report. Do not use 라는 here, which describes a noun.",
+  "mw": [
+   "After a consonant the command report is 으라고: 읽으라고, not 읽라고.",
+   "The negative is 지 말라고, not 지 마라고: 주차하지 말라고 했어요."
+  ],
+  "ow": {
+   "으라는": "으라는 is a modifying form ('the one told to ...'); before 하셨어요 the quoting form 으라고 is needed.",
+   "으라서": "으라서 means 'because told to'; it does not report a command before 하다.",
+   "으라니": "으라니 expresses surprise at a command; it does not report one before 하다.",
+   "라는": "라는 is a modifying form ('called ...'); before 했어요 the quoting form 라고 is needed.",
+   "라서": "라서 means 'because it is'; it does not report a command before 하다.",
+   "라니": "라니 expresses surprise; it does not report a command before 하다."
+  }
  },
  "quote-indirect-suggest": {
   "t": "-자고 해요 – reported suggestion",
-  "x": "Reports a 'let's'. Add 자고 to any verb stem, with no change for final consonants: 가자고, 먹자고, 만들자고. \"친구가 같이 영화를 보자고 했어요.\" (My friend suggested we watch a movie together.) \"동료가 점심을 먹자고 해요.\" (My coworker says let's have lunch.) \"동생이 놀러 가지 말자고 했어요.\" (My sibling suggested we not go out.) The negative is -지 말자고. Do not confuse it with -(으)라고, which reports telling someone else to do it."
+  "x": "Reports a 'let's'. Add 자고 to any verb stem, with no change for final consonants: 가자고, 먹자고, 만들자고. \"친구가 같이 영화를 보자고 했어요.\" (My friend suggested we watch a movie together.) \"동료가 점심을 먹자고 해요.\" (My coworker says let's have lunch.) \"동생이 놀러 가지 말자고 했어요.\" (My sibling suggested we not go out.) The negative is -지 말자고. Do not confuse it with -(으)라고, which reports telling someone else to do it. The speaker is included in the action, so it is 'together', never an order to the listener alone.",
+  "mw": [
+   "A suggestion that includes the speaker needs 자고: 보자고 했어요, not 보라고 했어요.",
+   "Negative suggestions use 지 말자고: 가지 말자고, not 가자지 말자고."
+  ],
+  "ow": {
+   "자는": "자는 is only part of a modifying form; the reported suggestion needs the quoting ending 자고.",
+   "자서": "자서 means 'because of sleeping' and is not a quoting ending; the reported suggestion needs 자고.",
+   "자니": "자니 means 'when I try ...'; it does not report a suggestion, which needs 자고."
+  }
  },
  "seems-neun-geot-gata": {
   "t": "-(으)ㄴ / 는 것 같아요 – seems like",

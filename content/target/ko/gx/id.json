@@ -1538,43 +1538,210 @@
  },
  "guess-l-geot-gata": {
   "t": "-(으)ㄹ 것 같아요 – mungkin",
-  "x": "Setelah vokal ㄹ 것 같아요 (올 것 같아요), setelah konsonan 을 것 같아요 (좋을 것 같아요); tak beraturan ㅂ: 추울 것 같아요. Dugaan tentang hal yang mungkin, sering soal masa depan, juga melunakkan pendapat. \"내일 비가 올 것 같아요.\" (Sepertinya besok hujan.) \"오늘은 좀 늦을 것 같아요.\" (Sepertinya hari ini saya agak terlambat.) Jika menebak dari yang terlihat sekarang, -는 것 같아요 lebih baik."
+  "x": "Setelah vokal tambahkan ㄹ 것 같아요 (올 것 같아요), setelah konsonan 을 것 같아요 (좋을 것 같아요); ㅂ tak beraturan menjadi 추울 것 같아요, dan kata benda memakai 일 (학생일 것 같아요). Pola ini menyatakan dugaan tentang kemungkinan, sering tentang masa depan, dan juga melunakkan pendapat. \"내일 비가 올 것 같아요.\" (Sepertinya besok akan hujan.) \"오늘은 좀 늦을 것 같아요.\" (Sepertinya hari ini saya agak terlambat.) 것 adalah kata tersendiri, jadi spasi sebelum 같아요 tetap ditulis. Untuk dugaan berdasarkan hal yang terlihat sekarang, -는 것 같아요 lebih tepat, dan untuk kejadian yang sudah selesai -(으)ㄴ 것 같아요.",
+  "mw": [
+   "Pengubah ㄹ wajib ada sebelum 것: 올 것 같아요, bukan 오 것 같아요.",
+   "Setelah batang kata berkonsonan, pengubahnya 을: 맛있을 것 같아요, bukan 맛있 것 같아요."
+  ],
+  "ow": {
+   "걸": "걸 adalah bentuk singkat lisan dari 것을 dan tidak dapat menggantikan kata benda 것 sebelum 같아요 dalam pola tulis ini.",
+   "수": "수 milik pola -(으)ㄹ 수 있다 (bisa); pola dugaan -(으)ㄹ 것 같아요 membutuhkan kata benda 것.",
+   "줄": "줄 milik pola -(으)ㄹ 줄 알다 (tahu cara); pola dugaan membutuhkan kata benda 것."
+  }
  },
  "state-eo-itda": {
   "t": "-아 / -어 있어요 – keadaan hasil",
-  "x": "Ambil bentuk -아 / -어 dari verba intransitif atau pasif, tambahkan 있어요 untuk menunjukkan hasil perubahan masih berlangsung: \"문이 열려 있어요.\" (Pintunya terbuka.) \"할머니가 의자에 앉아 있어요.\" (Nenek duduk di kursi.) \"벽에 사진이 붙어 있어요.\" (Ada foto tertempel di dinding.) Tidak dipakai dengan verba transitif berobjek 을 / 를. Bandingkan 앉고 있어요, gerakan sedang duduk. Untuk memakai baju katakan 입고 있어요."
+  "x": "Ambil bentuk -아 / -어 dari verba intransitif atau pasif lalu tambahkan 있어요 untuk menunjukkan bahwa hasil suatu perubahan masih bertahan: \"문이 열려 있어요.\" (Pintunya terbuka.) \"할머니가 의자에 앉아 있어요.\" (Nenek duduk di kursi.) \"벽에 사진이 붙어 있어요.\" (Ada foto yang menempel di dinding.) Pola ini tidak dipakai dengan verba transitif yang memakai 을 / 를. Bandingkan 앉고 있어요, yaitu gerakan sedang duduk. Untuk orang yang dihormati pakai 계세요: 앉아 계세요. Untuk mengenakan pakaian, katakan 입고 있어요, karena 입다 bersifat transitif dan memakai pola -고 있다.",
+  "mw": [
+   "Keadaan hasil suatu perubahan membutuhkan -아 / -어 있어요: 열려 있어요, bukan 열고 있어요.",
+   "Untuk keadaan duduk pakai 앉아 있어요; 앉고 있어요 menggambarkan gerakan sedang duduk."
+  ],
+  "ow": {
+   "줘요": "줘요 berarti 'memberi'; bentuk ini tidak melengkapi pola -아 / -어 있어요 untuk keadaan yang bertahan.",
+   "해요": "해요 berarti 'melakukan' dan tidak menyatakan keadaan yang tersisa setelah suatu tindakan: -아 / -어 있어요.",
+   "싶어요": "싶어요 menyatakan keinginan (-고 싶다) dan tidak menggambarkan keadaan yang sedang berlangsung.",
+   "버려요": "버려요 berarti 'membuang' dan merupakan verba transitif; bentuk ini tidak membentuk keadaan di sini.",
+   "주세요": "주세요 meminta seseorang memberi; bentuk ini tidak melengkapi pola keadaan -아 / -어 있어요.",
+   "드려요": "드려요 berarti 'memberi' (bentuk rendah hati); bentuk ini tidak menggambarkan keadaan yang bertahan, jadi 있어요 diperlukan."
+  }
  },
  "irregular-b": {
   "t": "Tak beraturan ㅂ – 춥다 → 추워요",
-  "x": "Pada banyak batang berakhiran ㅂ, ㅂ berubah menjadi 우 sebelum vokal: 춥다 → 추워요, 덥다 → 더워요, 맵다 → 매워요. Hanya 돕다 dan 곱다 yang memakai 오: 도와요. Sebelum konsonan tetap: 춥고. \"오늘은 추워요.\" (Hari ini dingin.) \"김치가 매워요.\" (Kimchinya pedas.) \"친구를 도와요.\" (Saya membantu teman.) Beberapa kata beraturan dan mempertahankan ㅂ, seperti 입다 → 입어요, 좁다 → 좁아요, 잡다 → 잡아요."
+  "x": "Pada banyak batang kata berakhiran ㅂ, ㅂ berubah menjadi 우 sebelum vokal: 춥다 → 추워요, 덥다 → 더워요, 맵다 → 매워요, 어렵다 → 어려워요, 귀엽다 → 귀여워요. Hanya 돕다 dan 곱다 yang memakai 오: 도와요. Sebelum konsonan ㅂ tetap: 춥고. \"오늘은 추워요.\" (Hari ini dingin.) \"김치가 매워요.\" (Kimchinya pedas.) \"친구를 도와요.\" (Saya membantu teman.) Beberapa kata beraturan dan mempertahankan ㅂ, seperti 입다 → 입어요, 좁다 → 좁아요, 잡다 → 잡아요. Hafalkan sebagai pasangan, karena bentuk kamus tidak menunjukkan ketidakberaturannya.",
+  "mw": [
+   "ㅂ harus berubah sebelum 어요: 춥다 → 추워요, bukan 춥어요.",
+   "돕다 adalah salah satu dari dua batang kata yang memakai 오, bukan 우: 도와요, bukan 도워요."
+  ],
+  "ow": {
+   "추어요": "추어요 tidak mengikuti ㅂ tak beraturan; sebelum vokal 춥다 berubah menjadi 추워요.",
+   "춥아요": "춥아요 tidak mengikuti ㅂ tak beraturan; sebelum vokal 춥다 berubah menjadi 추워요.",
+   "춥어요": "춥어요 tidak mengikuti ㅂ tak beraturan; sebelum vokal 춥다 berubah menjadi 추워요.",
+   "매어요": "매어요 tidak mengikuti ㅂ tak beraturan; sebelum vokal 맵다 berubah menjadi 매워요.",
+   "맵아요": "맵아요 tidak mengikuti ㅂ tak beraturan; sebelum vokal 맵다 berubah menjadi 매워요.",
+   "맵어요": "맵어요 tidak mengikuti ㅂ tak beraturan; sebelum vokal 맵다 berubah menjadi 매워요.",
+   "도아요": "도아요 tidak mengikuti kaidah 돕다; sebelum vokal menjadi 도와요 (ㅂ → 오).",
+   "돕아요": "돕아요 tidak mengikuti kaidah 돕다; sebelum vokal menjadi 도와요 (ㅂ → 오).",
+   "돕어요": "돕어요 tidak mengikuti kaidah 돕다; sebelum vokal menjadi 도와요 (ㅂ → 오).",
+   "무겁워요": "무겁워요 tidak benar; 무겁다 menghilangkan ㅂ dan menambah 워: 무거워요.",
+   "무겁어요": "무겁어요 tidak benar; 무겁다 menghilangkan ㅂ dan menambah 워: 무거워요.",
+   "무거어요": "무거어요 tidak benar; 무겁다 menghilangkan ㅂ dan menambah 워: 무거워요.",
+   "어려어요": "어려어요 tidak benar; 어렵다 menghilangkan ㅂ dan menambah 워: 어려워요.",
+   "어렵어요": "어렵어요 tidak benar; 어렵다 menghilangkan ㅂ dan menambah 워: 어려워요.",
+   "어려요": "어려요 tidak benar; 어렵다 menghilangkan ㅂ dan menambah 워: 어려워요.",
+   "귀엽어요": "귀엽어요 tidak benar; 귀엽다 menghilangkan ㅂ dan menambah 워: 귀여워요.",
+   "귀엽워요": "귀엽워요 tidak benar; 귀엽다 menghilangkan ㅂ dan menambah 워: 귀여워요.",
+   "귀여어요": "귀여어요 tidak benar; 귀엽다 menghilangkan ㅂ dan menambah 워: 귀여워요."
+  }
  },
  "irregular-d": {
   "t": "Tak beraturan ㄷ – 듣다 → 들어요",
-  "x": "Pada beberapa verba, ㄷ akhir menjadi ㄹ sebelum vokal: 듣다 → 들어요, 걷다 (berjalan) → 걸어요, 묻다 (bertanya) → 물어요. Sebelum konsonan tetap: 듣고, 걷지만. \"저는 음악을 들어요.\" (Saya mendengarkan musik.) \"공원에서 걸었어요.\" (Saya berjalan di taman.) \"선생님께 물어보세요.\" (Silakan tanya guru.) Yang lain beraturan: 받다 → 받아요, 닫다 → 닫아요, dan 묻다 yang berarti 'mengubur' → 묻어요."
+  "x": "Pada beberapa verba, ㄷ akhir berubah menjadi ㄹ sebelum vokal: 듣다 → 들어요, 걷다 (berjalan) → 걸어요, 묻다 (bertanya) → 물어요. Sebelum konsonan ㄷ tetap: 듣고, 걷지만. \"저는 음악을 들어요.\" (Saya mendengarkan musik.) \"공원에서 걸었어요.\" (Saya berjalan di taman.) \"선생님께 물어보세요.\" (Silakan tanya kepada guru.) Yang lain beraturan: 받다 → 받아요, 닫다 → 닫아요, dan 묻다 yang berarti 'mengubur' → 묻어요. Jadi arti 묻다 menentukan apakah ia tak beraturan. Lampau dan masa depan mengikuti perubahan yang sama: 들었어요, 걸을 거예요, 물을 거예요.",
+  "mw": [
+   "ㄷ harus berubah menjadi ㄹ sebelum vokal: 듣다 → 들어요, bukan 듣어요.",
+   "묻다 yang berarti 'bertanya' tak beraturan: 물어 보세요, bukan 묻어 보세요 (yang berarti 'kubur')."
+  ],
+  "ow": {
+   "듣아요": "듣아요 tidak mengikuti ㄷ tak beraturan; 듣다 mengubah ㄷ menjadi ㄹ sebelum vokal, seperti pada 들어요.",
+   "들아요": "들아요 tidak mengikuti ㄷ tak beraturan; 듣다 mengubah ㄷ menjadi ㄹ sebelum vokal, seperti pada 들어요.",
+   "듣어요": "듣어요 tidak mengikuti ㄷ tak beraturan; 듣다 mengubah ㄷ menjadi ㄹ sebelum vokal, seperti pada 들어요.",
+   "듣었어요": "듣었어요 tidak mengikuti ㄷ tak beraturan; 듣다 mengubah ㄷ menjadi ㄹ sebelum vokal, seperti pada 들었어요.",
+   "걷아요": "걷아요 tidak mengikuti ㄷ tak beraturan; 걷다 mengubah ㄷ menjadi ㄹ sebelum vokal, seperti pada 걸어요.",
+   "걸아요": "걸아요 tidak mengikuti ㄷ tak beraturan; 걷다 mengubah ㄷ menjadi ㄹ sebelum vokal, seperti pada 걸어요.",
+   "걷어요": "걷어요 tidak mengikuti ㄷ tak beraturan; 걷다 mengubah ㄷ menjadi ㄹ sebelum vokal, seperti pada 걸어요.",
+   "걷었어요": "걷었어요 tidak mengikuti ㄷ tak beraturan; 걷다 mengubah ㄷ menjadi ㄹ sebelum vokal, seperti pada 걸었어요.",
+   "묻아요": "묻아요 bukan bentuk yang tepat untuk 'bertanya'; 묻다 mengubah ㄷ menjadi ㄹ sebelum vokal: 물어요.",
+   "물아요": "물아요 bukan bentuk yang tepat untuk 'bertanya'; 묻다 mengubah ㄷ menjadi ㄹ sebelum vokal: 물어요.",
+   "묻어요": "묻어요 bukan bentuk yang tepat untuk 'bertanya'; 묻다 mengubah ㄷ menjadi ㄹ sebelum vokal: 물어요.",
+   "묻어": "묻어 bukan bentuk yang tepat untuk 'bertanya'; 묻다 mengubah ㄷ menjadi ㄹ sebelum vokal: 물어.",
+   "물고": "물고 bukan bentuk yang tepat untuk 'bertanya'; 묻다 mengubah ㄷ menjadi ㄹ sebelum vokal: 물어.",
+   "묻고": "묻고 berarti 'bertanya lalu ...' dan menghubungkan klausa; sebelum 보세요 diperlukan bentuk 물어.",
+   "듣겠어요": "듣겠어요 berarti 'saya akan mendengarkan' (masa depan atau tekad); kalimatnya lampau, jadi 들었어요 diperlukan.",
+   "걷겠어요": "걷겠어요 berarti 'saya akan berjalan' (masa depan atau tekad); kalimatnya lampau, jadi 걸었어요 diperlukan.",
+   "들어요": "들어요 adalah bentuk kini dari 듣다; kalimatnya lampau atau membutuhkan verba lain, jadi tidak cocok.",
+   "걸어요": "걸어요 adalah bentuk kini dari 걷다; kalimatnya lampau atau membutuhkan verba lain, jadi tidak cocok."
+  }
  },
  "irregular-eu": {
   "t": "Penghapusan 으 – 바쁘다 → 바빠요",
-  "x": "Jika batang berakhiran ㅡ bertemu 아 / 어, ㅡ hilang. Vokal suku kata sebelumnya menentukan: ㅏ atau ㅗ memakai ㅏ (바쁘다 → 바빠요, 아프다 → 아파요), lainnya ㅓ (예쁘다 → 예뻐요). Batang satu suku memakai ㅓ: 쓰다 → 써요, 크다 → 커요. \"요즘 너무 바빠요.\" (Akhir-akhir ini saya sangat sibuk.) \"머리가 아파요.\" (Kepala saya sakit.) \"편지를 써요.\" (Saya menulis surat.) Batang 르 biasanya mengikuti aturan lain."
+  "x": "Ketika batang kata berakhiran ㅡ bertemu 아 / 어, ㅡ dihilangkan. Vokal pada suku kata sebelumnya menentukan: ㅏ atau ㅗ memakai ㅏ (바쁘다 → 바빠요, 아프다 → 아파요, 고프다 → 고파요), yang lain memakai ㅓ (예쁘다 → 예뻐요, 슬프다 → 슬퍼요). Batang satu suku kata memakai ㅓ: 쓰다 → 써요, 크다 → 커요. \"요즘 너무 바빠요.\" (Akhir-akhir ini saya sangat sibuk.) \"머리가 아파요.\" (Kepala saya sakit.) \"편지를 써요.\" (Saya menulis surat.) Batang 르 biasanya mengikuti kaidah lain. Penghilangan yang sama berlaku pada lampau: 아팠어요, 슬퍼서.",
+  "mw": [
+   "ㅡ hilang sebelum 아 / 어: 바쁘다 → 바빠요, bukan 바쁘어요.",
+   "Jangan pertahankan ㅡ: 고프다 → 고파요, bukan 고프어요."
+  ],
+  "ow": {
+   "바쁘요": "바쁘요 mempertahankan ㅡ; ㅡ harus hilang sebelum 아 / 어, sehingga menjadi 바빠요.",
+   "바쁘아요": "바쁘아요 mempertahankan ㅡ; ㅡ harus hilang sebelum 아 / 어, sehingga menjadi 바빠요.",
+   "바쁘어요": "바쁘어요 mempertahankan ㅡ; ㅡ harus hilang sebelum 아 / 어, sehingga menjadi 바빠요.",
+   "고프요": "고프요 mempertahankan ㅡ; ㅡ harus hilang sebelum 아 / 어, sehingga menjadi 고파요.",
+   "고프아요": "고프아요 mempertahankan ㅡ; ㅡ harus hilang sebelum 아 / 어, sehingga menjadi 고파요.",
+   "고프어요": "고프어요 mempertahankan ㅡ; ㅡ harus hilang sebelum 아 / 어, sehingga menjadi 고파요.",
+   "쓰아요": "쓰아요 mempertahankan ㅡ; batang satu suku kata menghilangkannya dan memakai ㅓ, sehingga menjadi 써요.",
+   "쓰어요": "쓰어요 mempertahankan ㅡ; batang satu suku kata menghilangkannya dan memakai ㅓ, sehingga menjadi 써요.",
+   "쓰요": "쓰요 mempertahankan ㅡ; batang satu suku kata menghilangkannya dan memakai ㅓ, sehingga menjadi 써요.",
+   "슬파서": "슬파서 tidak benar; 슬프다 menghilangkan ㅡ dan memakai ㅓ (vokal sebelumnya ㅡ), sehingga menjadi 슬퍼서.",
+   "슬프어서": "슬프어서 tidak benar; 슬프다 menghilangkan ㅡ dan memakai ㅓ (vokal sebelumnya ㅡ), sehingga menjadi 슬퍼서.",
+   "슬프서": "슬프서 tidak benar; 슬프다 menghilangkan ㅡ dan memakai ㅓ (vokal sebelumnya ㅡ), sehingga menjadi 슬퍼서.",
+   "아펐어요": "아펐어요 tidak benar; 아프다 menghilangkan ㅡ dan memakai ㅏ pada lampau, sehingga menjadi 아팠어요.",
+   "아프았어요": "아프았어요 tidak benar; 아프다 menghilangkan ㅡ dan memakai ㅏ pada lampau, sehingga menjadi 아팠어요.",
+   "아프었어요": "아프었어요 tidak benar; 아프다 menghilangkan ㅡ dan memakai ㅏ pada lampau, sehingga menjadi 아팠어요.",
+   "카요": "카요 tidak benar; 크다 adalah batang satu suku kata yang menghilangkan ㅡ dan memakai ㅓ, sehingga menjadi 커요.",
+   "크요": "크요 tidak benar; 크다 adalah batang satu suku kata yang menghilangkan ㅡ dan memakai ㅓ, sehingga menjadi 커요.",
+   "크어요": "크어요 tidak benar; 크다 adalah batang satu suku kata yang menghilangkan ㅡ dan memakai ㅓ, sehingga menjadi 커요."
+  }
  },
  "irregular-reu": {
   "t": "Tak beraturan 르 – 모르다 → 몰라요",
-  "x": "Pada kebanyakan batang berakhiran 르, sebelum 아 / 어 ㅡ hilang dan suku kata sebelumnya mendapat tambahan ㄹ: 모르다 → 몰라요, 부르다 → 불러요, 빠르다 → 빨라요. Vokal sebelum 르 menentukan 라 (ㅏ, ㅗ) atau 러. \"저는 그 사람을 몰라요.\" (Saya tidak kenal orang itu.) \"지하철이 더 빨라요.\" (Kereta bawah tanah lebih cepat.) \"노래를 불렀어요.\" (Saya menyanyikan lagu.) Sedikit kata seperti 따르다 hanya membuang ㅡ: 따라요."
+  "x": "Pada sebagian besar batang kata berakhiran 르, sebelum 아 / 어 ㅡ dihilangkan dan ㄹ tambahan ditambahkan pada suku kata sebelumnya: 모르다 → 몰라요, 부르다 → 불러요, 빠르다 → 빨라요, 다르다 → 달라요. Vokal sebelum 르 memilih 라 (ㅏ, ㅗ) atau 러 (vokal lain). \"저는 그 사람을 몰라요.\" (Saya tidak kenal orang itu.) \"지하철이 더 빨라요.\" (Kereta bawah tanah lebih cepat.) \"노래를 불렀어요.\" (Saya menyanyikan sebuah lagu.) Beberapa, seperti 따르다, hanya menghilangkan ㅡ: 따라요. Lampau bekerja sama: 골랐어요, 잘랐어요. Jangan pernah mempertahankan 르 sebelum 아 / 어.",
+  "mw": [
+   "Batang 르 membutuhkan ㄹ tambahan: 모르다 → 몰라요, bukan 모르아요.",
+   "Jangan menambah 어요 pada 부르다 seperti batang beraturan: 불러요, bukan 부르어요."
+  ],
+  "ow": {
+   "모르요": "모르요 tidak mengikuti 르 tak beraturan; 모르다 menggandakan ㄹ dan menjadi 몰라요.",
+   "모르아요": "모르아요 tidak mengikuti 르 tak beraturan; 모르다 menggandakan ㄹ dan menjadi 몰라요.",
+   "모르어요": "모르어요 tidak mengikuti 르 tak beraturan; 모르다 menggandakan ㄹ dan menjadi 몰라요.",
+   "부르요": "부르요 tidak mengikuti 르 tak beraturan; 부르다 menggandakan ㄹ dan menjadi 불러요.",
+   "부르아요": "부르아요 tidak mengikuti 르 tak beraturan; 부르다 menggandakan ㄹ dan menjadi 불러요.",
+   "부르어요": "부르어요 tidak mengikuti 르 tak beraturan; 부르다 menggandakan ㄹ dan menjadi 불러요.",
+   "다르요": "다르요 tidak mengikuti 르 tak beraturan; 다르다 menggandakan ㄹ dan menjadi 달라요.",
+   "다르아요": "다르아요 tidak mengikuti 르 tak beraturan; 다르다 menggandakan ㄹ dan menjadi 달라요.",
+   "다르어요": "다르어요 tidak mengikuti 르 tak beraturan; 다르다 menggandakan ㄹ dan menjadi 달라요.",
+   "빠르요": "빠르요 tidak mengikuti 르 tak beraturan; 빠르다 menggandakan ㄹ dan menjadi 빨라요.",
+   "빠르아요": "빠르아요 tidak mengikuti 르 tak beraturan; 빠르다 menggandakan ㄹ dan menjadi 빨라요.",
+   "빠르어요": "빠르어요 tidak mengikuti 르 tak beraturan; 빠르다 menggandakan ㄹ dan menjadi 빨라요.",
+   "자르요": "자르요 tidak mengikuti 르 tak beraturan; 자르다 menggandakan ㄹ dan menjadi 잘라요.",
+   "자르아요": "자르아요 tidak mengikuti 르 tak beraturan; 자르다 menggandakan ㄹ dan menjadi 잘라요.",
+   "자르어요": "자르어요 tidak mengikuti 르 tak beraturan; 자르다 menggandakan ㄹ dan menjadi 잘라요.",
+   "고르았어요": "고르았어요 tidak benar; 고르다 mengikuti 르 tak beraturan dan bentuk lampaunya 골랐어요.",
+   "골렀어요": "골렀어요 tidak benar; 고르다 mengikuti 르 tak beraturan dan bentuk lampaunya 골랐어요.",
+   "고르었어요": "고르었어요 tidak benar; 고르다 mengikuti 르 tak beraturan dan bentuk lampaunya 골랐어요."
+  }
  },
  "quote-indirect-dago": {
   "t": "-(ㄴ/는)다고 해요 – kutipan pernyataan",
-  "x": "Melaporkan perkataan orang. Verba: ㄴ다고 setelah vokal (온다고), 는다고 setelah konsonan (먹는다고). Adjektiva, 있다, dan lampau memakai 다고: 춥다고, 갔다고. Nomina memakai (이)라고. \"친구가 내일 온다고 해요.\" (Teman saya bilang besok datang.) \"그 식당이 맛있다고 해요.\" (Katanya restoran itu enak.) \"동생은 학생이라고 해요.\" (Dia bilang adiknya pelajar.) Verba ㄹ membuang ㄹ: 산다고. Lisannya disingkat -대요."
+  "x": "Melaporkan apa yang dikatakan seseorang. Verba: ㄴ다고 setelah vokal (온다고), 는다고 setelah konsonan (먹는다고). Adjektiva, 있다, dan bentuk lampau memakai 다고: 춥다고, 갔다고. Kata benda memakai (이)라고. \"친구가 내일 온다고 해요.\" (Temanku bilang dia akan datang besok.) \"그 식당이 맛있다고 해요.\" (Katanya restoran itu enak.) \"동생은 학생이라고 해요.\" (Dia bilang adiknya seorang pelajar.) Verba ㄹ menghilangkan ㄹ: 산다고. Dalam percakapan menjadi -대요. Verba pelapor 해요 dapat berubah kala: 했어요. Jangan bawa 요 sopan dari kalimat asli ke dalam kutipan.",
+  "mw": [
+   "Verba berakhir vokal memakai ㄴ다고, bukan 는다고: 온다고, bukan 오는다고.",
+   "Adjektiva memakai 다고, bukan 라고 yang berupa perintah: 바쁘다고."
+  ],
+  "ow": {
+   "오는다고": "오는다고 mencampur 는 dengan 다고; verba berakhir vokal hanya memakai ㄴ: 온다고.",
+   "옵니다고": "옵니다고 mempertahankan gaya formal 습니다; laporan memakai bentuk polos 온다고.",
+   "오다고": "오다고 memakai bentuk kamus untuk verba; bentuk laporan kini dari verba adalah 온다고.",
+   "라고": "라고 dipakai setelah kata benda (학생이라고); verba membutuhkan ㄴ다고 / 는다고.",
+   "는다고": "는다고 untuk verba berakhir konsonan (먹는다고); batang berakhir vokal seperti 오다 memakai ㄴ다고.",
+   "지고": "지고 bukan akhiran kutipan; pernyataan yang dilaporkan dibentuk dengan 다고.",
+   "먹습니다고": "먹습니다고 mempertahankan gaya formal 습니다; laporan memakai bentuk polos 먹는다고.",
+   "먹다고": "먹다고 memakai bentuk kamus; verba berakhir konsonan memakai 는다고: 먹는다고.",
+   "먹은다고": "먹은다고 mencampur pengubah lampau 은 dengan 다고; laporan bentuk kini adalah 먹는다고.",
+   "나쁘는다고": "나쁘는다고 memperlakukan adjektiva seperti verba; adjektiva hanya memakai 다고: 나쁘다고.",
+   "나쁜다고": "나쁜다고 memperlakukan adjektiva seperti verba; adjektiva hanya memakai 다고: 나쁘다고.",
+   "나쁘라고": "나쁘라고 adalah bentuk perintah; pernyataan bahwa kesehatan buruk membutuhkan 나쁘다고."
+  }
  },
  "quote-indirect-question": {
   "t": "-(느)냐고 물어봤어요 – kutipan pertanyaan",
-  "x": "Melaporkan pertanyaan. Dalam bahasa sekarang 냐고 menempel pada kebanyakan batang: 가냐고, 먹냐고, 춥냐고; bentuk buku -느냐고 (verba) dan -(으)냐고 (adjektiva) juga dipakai. Nomina (이)냐고; lampau -았냐고 / -었냐고. \"동생이 어디에 가느냐고 물어봤어요.\" (Adik bertanya saya mau ke mana.) \"친구가 밥 먹었냐고 했어요.\" (Teman bertanya apakah saya sudah makan.) 요 dari pertanyaan asli dibuang. Lisannya -냬요."
+  "x": "Melaporkan pertanyaan. Dalam percakapan masa kini 냐고 melekat pada kebanyakan batang kata: 가냐고, 먹냐고, 춥냐고; bentuk buku teks -느냐고 (verba) dan -(으)냐고 (adjektiva) juga dipakai. Kata benda memakai (이)냐고; lampaunya -았냐고 / -었냐고. \"동생이 어디에 가느냐고 물어봤어요.\" (Adikku bertanya aku mau pergi ke mana.) \"친구가 밥 먹었냐고 했어요.\" (Temanku bertanya apakah aku sudah makan.) Jangan pertahankan 요 dari pertanyaan asli, dan jangan menambah 다 sebelum 고: yang benar 냐고, bukan 냐다고. Verba pelapornya biasanya 묻다, 물어보다, atau 하다. Dalam percakapan menjadi -냬요.",
+  "mw": [
+   "Hilangkan 요 dari pertanyaan asli: 가냐고, bukan 가요냐고.",
+   "Jangan menambah 요 setelah 고 di dalam laporan: 먹었냐고 했어요, bukan 먹었냐고요 했어요."
+  ],
+  "ow": {
+   "라고": "라고 melaporkan perintah atau pernyataan kata benda; pertanyaan yang dilaporkan membutuhkan 냐고 / 느냐고.",
+   "냐다고": "냐다고 menumpuk 냐 dan 다; pertanyaan yang dilaporkan berakhir dengan 냐고.",
+   "는다고": "는다고 melaporkan pernyataan; pertanyaan yang dilaporkan membutuhkan 냐고 / 느냐고.",
+   "느냐고": "느냐고 adalah bentuk buku teks untuk verba; setelah adjektiva seperti 어렵다 atau 춥다 bentuknya (으)냐고 atau 냐고.",
+   "자고": "자고 melaporkan ajakan ('mari ...'); pertanyaan yang dilaporkan membutuhkan 냐고 / 느냐고."
+  }
  },
  "quote-indirect-command": {
   "t": "-(으)라고 해요 – kutipan perintah",
-  "x": "Melaporkan perintah atau permintaan: 라고 setelah vokal atau ㄹ (가라고, 만들라고), 으라고 setelah konsonan lain (읽으라고). \"선생님이 책을 읽으라고 하셨어요.\" (Guru menyuruh kami membaca buku.) \"엄마가 일찍 오라고 했어요.\" (Ibu menyuruh saya datang lebih awal.) Perintah negatif menjadi -지 말라고: \"의사가 술을 마시지 말라고 했어요.\" (Dokter melarang saya minum.) Jika pembicara meminta sesuatu untuk dirinya, 주다 menjadi 달라고."
+  "x": "Melaporkan perintah atau permintaan: 라고 setelah vokal atau ㄹ (가라고, 만들라고), 으라고 setelah konsonan lain (읽으라고). \"선생님이 책을 읽으라고 하셨어요.\" (Guru menyuruh kami membaca buku.) \"엄마가 일찍 오라고 했어요.\" (Ibu menyuruhku pulang lebih awal.) Perintah negatif menjadi -지 말라고: \"의사가 술을 마시지 말라고 했어요.\" (Dokter menyuruhku tidak minum alkohol.) Jika pembicara meminta sesuatu untuk dirinya sendiri, 주다 menjadi 달라고. Pakai 하다 sebagai verba pelapor dan pertahankan kala yang sama dengan laporan pembicara. Jangan pakai 라는 di sini, karena bentuk itu menerangkan kata benda.",
+  "mw": [
+   "Setelah konsonan laporan perintah adalah 으라고: 읽으라고, bukan 읽라고.",
+   "Bentuk negatifnya 지 말라고, bukan 지 마라고: 주차하지 말라고 했어요."
+  ],
+  "ow": {
+   "으라는": "으라는 adalah bentuk penerang ('yang disuruh ...'); sebelum 하셨어요 diperlukan bentuk kutipan 으라고.",
+   "으라서": "으라서 berarti 'karena disuruh'; bentuk ini tidak melaporkan perintah sebelum 하다.",
+   "으라니": "으라니 menyatakan keterkejutan terhadap perintah; bentuk ini tidak melaporkan perintah sebelum 하다.",
+   "라는": "라는 adalah bentuk penerang ('bernama ...'); sebelum 했어요 diperlukan bentuk kutipan 라고.",
+   "라서": "라서 berarti 'karena adalah'; bentuk ini tidak melaporkan perintah sebelum 하다.",
+   "라니": "라니 menyatakan keterkejutan; bentuk ini tidak melaporkan perintah sebelum 하다."
+  }
  },
  "quote-indirect-suggest": {
   "t": "-자고 해요 – kutipan ajakan",
-  "x": "Melaporkan 'ayo'. Tambahkan 자고 pada batang verba apa pun, tanpa perubahan karena konsonan akhir: 가자고, 먹자고, 만들자고. \"친구가 같이 영화를 보자고 했어요.\" (Teman mengajak menonton film bersama.) \"동료가 점심을 먹자고 해요.\" (Rekan kerja mengajak makan siang.) \"동생이 놀러 가지 말자고 했어요.\" (Adik mengusulkan tidak pergi main.) Negatifnya -지 말자고. Jangan tertukar dengan -(으)라고, yang melaporkan menyuruh orang lain."
+  "x": "Melaporkan ajakan 'mari ...'. Tambahkan 자고 pada batang verba mana pun, tanpa perubahan untuk konsonan akhir: 가자고, 먹자고, 만들자고. \"친구가 같이 영화를 보자고 했어요.\" (Temanku mengajak menonton film bersama.) \"동료가 점심을 먹자고 해요.\" (Rekan kerjaku bilang ayo makan siang.) \"동생이 놀러 가지 말자고 했어요.\" (Adikku mengajak kami tidak pergi bermain.) Bentuk negatifnya -지 말자고. Jangan tertukar dengan -(으)라고, yang melaporkan menyuruh orang lain melakukannya. Pembicara ikut dalam tindakan itu, jadi artinya 'bersama', bukan perintah kepada lawan bicara saja.",
+  "mw": [
+   "Ajakan yang melibatkan pembicara membutuhkan 자고: 보자고 했어요, bukan 보라고 했어요.",
+   "Ajakan negatif memakai 지 말자고: 가지 말자고, bukan 가자지 말자고."
+  ],
+  "ow": {
+   "자는": "자는 hanya bagian dari bentuk penerang; ajakan yang dilaporkan membutuhkan akhiran kutipan 자고.",
+   "자서": "자서 berarti 'karena tidur' dan bukan akhiran kutipan; ajakan yang dilaporkan membutuhkan 자고.",
+   "자니": "자니 berarti 'ketika saya mencoba ...'; bentuk ini tidak melaporkan ajakan, yang membutuhkan 자고."
+  }
  },
  "seems-neun-geot-gata": {
   "t": "-(으)ㄴ / 는 것 같아요 – sepertinya",
