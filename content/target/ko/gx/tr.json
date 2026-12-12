@@ -145,15 +145,45 @@
  },
  "negation-ji-anayo": {
   "t": "-지 않아요 – uzun olumsuzluk",
-  "x": "Son ünsüz olsun olmasın her fiil veya sıfat köküne 지 않아요 ekleyin: 먹다 → 먹지 않아요, 가다 → 가지 않아요. \"저는 고기를 먹지 않아요.\" (Et yemem.) \"이 가방은 비싸지 않아요.\" (Bu çanta pahalı değil.) \"별로 어렵지 않아요.\" (Pek zor değil.) Anlamı 안 ile aynıdır ama biraz daha özenli ve yazılı gelir, uzun sözcüklerde rahattır. Zaman eki 않'a gelir: 가지 않았어요."
+  "x": "Son ünsüz olsun olmasın her fiil veya sıfat köküne 지 않아요 ekleyin: 먹다 → 먹지 않아요, 가다 → 가지 않아요. \"저는 고기를 먹지 않아요.\" (Et yemem.) \"이 가방은 비싸지 않아요.\" (Bu çanta pahalı değil.) \"별로 어렵지 않아요.\" (Pek zor değil.) Anlamı 안 ile aynıdır ama biraz daha özenli ve yazılı dile yakın durur. 하다 fiillerinde 지 하'dan sonra gelir: 공부하지 않아요; kısa biçimi 공부 안 해요'dur. Zaman eki 않'a gelir: 가지 않았어요. İsimlerde 지 않아요 kullanılmaz; onun yerine 이 / 가 아니에요 deyin.",
+  "mw": [
+   "지 않아요'da 지 doğrudan kökten sonra gelmelidir; 게 veya 고 gibi ekler onun yerini tutamaz.",
+   "Fiiller ve sıfatlar aynı biçimi alır; 고 eklemek \"ve\" anlamı verir, \"değil\" anlamı vermez."
+  ],
+  "ow": {
+   "게": "게 sıfatı zarfa çevirir ya da \"-sın diye\" anlamı verir; 않아요 ile olumsuzluk kuramaz.",
+   "고": "고 \"ve\" veya \"sonra\" anlamına gelir; olumsuzluk için 않아요'dan önce 지 gerekir.",
+   "서": "서 \"çünkü\" anlamındaki 아서 / 어서'nın içinde geçer; çıplak kökten sonra 않아요 öncesinde kullanılmaz."
+  }
  },
  "negation-mot": {
   "t": "못 + fiil – -emem",
-  "x": "Fiilden önce 못, beceri eksikliği veya koşullar yüzünden yapamadığınızı anlatır: \"저는 수영을 못 해요.\" (Yüzemiyorum.) \"어제는 잠을 못 잤어요.\" (Dün uyuyamadım.) İsim + 하다 fiillerinde ortaya girer: 운전 못 해요. 안 ise yapmadığınızı veya yapmayı seçmediğinizi belirtir: \"술은 안 마셔요.\" (Alkol içmem.) 못 sıfatlarla kullanılmaz. Uzun biçimi -지 못해요'dur."
+  "x": "Fiilden önce gelen 못, beceri eksikliği veya koşullar yüzünden bir şeyi yapamadığınızı anlatır: \"저는 수영을 못 해요.\" (Yüzemem.) \"어제는 잠을 못 잤어요.\" (Dün uyuyamadım.) İsim + 하다 fiillerinde ortaya girer: 운전 못 해요. 안 ise yapmadığınızı veya yapmamayı seçtiğinizi belirtir: \"술은 안 마셔요.\" (Alkol içmem.) 못 yalnızca fiillerle kullanılır, sıfatlarla asla: 좋아요 için 안 좋아요 deyin. Uzun biçimi -지 못해요'dur: 읽지 못해요.",
+  "mw": [
+   "Yapamadığınızı söylemek için 못'u fiilin önüne koyun; 아니 \"yapamam\" anlamına gelmez.",
+   "못 yalnızca fiillerle kullanılır; 좋아요 gibi bir sıfatla 안 veya 지 않아요 kullanın."
+  ],
+  "ow": {
+   "말": "말 가지 마세요 \"gitmeyin\" gibi 말다'ya aittir; fiilden önce \"yapamam\" anlamı taşımaz.",
+   "아니": "아니 \"hayır\" demektir ya da \"değildir\" anlamındaki 아니다'dan gelir; fiilden önce \"yapamam\" anlamı vermez.",
+   "않": "않 yalnızca uzun biçim 지 않아요'da görünür; fiilin önünde tek başına bir sözcük değildir.",
+   "없": "없 \"yoktur\" anlamındaki 없다'dan gelir; burada bir eylem fiilini olumsuzlayamaz."
+  }
  },
  "question-yo": {
   "t": "…요? – tonlamayla evet/hayır sorusu",
-  "x": "Kibar 해요 üslubunda düz cümle, sonunda ses yükseltilerek soru olur. Ek parçacık veya sözdizimi değişikliği gerekmez: \"학생이에요?\" (Öğrenci misin?) \"지금 시간 있어요?\" (Şu an vaktin var mı?) \"김치를 좋아해요?\" (Kimçi sever misin?) 네 veya 아니요 ile yanıtlanır. Olumsuz sorudan sonra 네 sorunun kendisini onaylar: 'Gitmiyor musun?' sorusuna 네 'Evet, gitmiyorum' demektir."
+  "x": "Kibar 해요 üslubunda bir düz cümle, sonunda sesi yükselterek soruya dönüşür. Ek bir parçacık veya sözcük sırası değişikliği gerekmez: \"학생이에요?\" (Öğrenci misiniz?) \"지금 시간 있어요?\" (Şu an vaktiniz var mı?) \"김치를 좋아해요?\" (Kimçiyi seviyor musunuz?) Yazıda farkı yalnızca soru işareti gösterir. 네 veya 아니요 ile yanıtlayın. Olumsuz sorudan sonra 네 sorunun kendisini onaylar; yani \"Gitmiyor musun?\" sorusuna 네 \"Evet, gitmiyorum\" demektir.",
+  "mw": [
+   "해요 üslubunda 요'yu koruyun ve sesinizi yükseltin; 다 veya 까'ya geçmeyin.",
+   "Zaten 어 ile biten bir biçime 어요 eklemeyin: doğrusu 마셔 + 요'dur, 마셔어요 değil."
+  ],
+  "ow": {
+   "까": "까 resmi -ㅂ니까'ya veya -(으)ㄹ까요'ya aittir; 해요 üslubundaki bir soruda 요'nun yerini tutamaz.",
+   "다": "다 düz cümleleri ve sözlük biçimlerini bitirir; kibar bir soru için 요 gerekir.",
+   "라": "라 aktarmalarda ve 이라고'da geçer; burada bir soru eki değildir.",
+   "어요": "어요 fiildeki 어'yı tekrarlar (마셔 + 어요); yalnızca 요 eklenir.",
+   "지": "지 onay ister (\"değil mi?\"); kibar soru eki olarak 에 veya 해'den sonra gelmez; 요 kullanın."
+  }
  },
  "wh-words": {
   "t": "뭐, 어디, 누구, 언제 – soru sözcükleri",
@@ -173,7 +203,19 @@
  },
  "counters-gae-myeong": {
   "t": "개, 명, 마리, 잔 – sayma sözcükleri",
-  "x": "Sıra: isim, yerli sayı, sayma sözcüğü. 개 nesneleri, 명 insanları, 마리 hayvanları, 잔 fincan veya bardakları sayar: \"학생이 세 명 있어요.\" (Üç öğrenci var.) \"고양이 두 마리를 키워요.\" (İki kedi besliyorum.) \"빵 한 개 주세요.\" (Bir ekmek, lütfen.) \"물을 네 잔 마셨어요.\" (Dört bardak su içtim.) Sayma sözcüğünden önce 한, 두, 세, 네 kullanın, 하나 개 demeyin. Saygı duyulan kişiler için 명 yerine 분."
+  "x": "Sıra: isim, yerli sayı, sayma sözcüğü. 개 nesneleri, 명 insanları, 마리 hayvanları, 잔 fincan veya bardakları sayar: \"학생이 세 명 있어요.\" (Üç öğrenci var.) \"고양이 두 마리를 키워요.\" (İki kedi besliyorum.) \"빵 한 개 주세요.\" (Bir ekmek verir misiniz?) \"물을 네 잔 마셨어요.\" (Dört bardak su içtim.) Sayma sözcüklerinin önünde 한, 두, 세, 네 kullanın, 하나 개 demeyin. Saygı duyulan kişiler için 명 yerine 분 kullanın. Kitaplar için 권, araba, otobüs veya makineler için 대 kullanın.",
+  "mw": [
+   "Yerli sayılar sayma sözcüğünden önce kısalır: 한, 두, 세, 네; 하나 veya 둘 + sayma sözcüğü denmez.",
+   "Sayma sözcükleri birbirinin yerine kullanılmaz: insan için 명, hayvan için 마리, nesne için 개, bardak için 잔."
+  ],
+  "ow": {
+   "개": "개 nesneleri sayar; insanların, hayvanların ve içeceklerin kendi sayma sözcükleri vardır (명, 마리, 잔).",
+   "권": "권 kitapları ve ciltleri sayar; insanlara, hayvanlara veya içeceklere uymaz.",
+   "대": "대 araba ve bilgisayar gibi makineleri ve taşıtları sayar; insanları veya hayvanları saymaz.",
+   "마리": "마리 hayvanları sayar; insanlara, nesnelere veya bardaklara uymaz.",
+   "명": "명 insanları sayar; hayvanlara, nesnelere veya içeceklere uymaz.",
+   "잔": "잔 bir içeceğin fincan ya da bardaklarını sayar; insanlara veya hayvanlara uymaz."
+  }
  },
  "clock-time": {
   "t": "시 / 분 – saati söylemek",
@@ -189,7 +231,19 @@
  },
  "demonstratives": {
   "t": "이 / 그 / 저 – bu, şu, o",
-  "x": "이 konuşana yakın, 그 dinleyene yakın veya önceden anılan, 저 ikisine de uzak olanı gösterir. İsimden önce gelir: \"이 사람은 제 친구예요.\" (Bu kişi arkadaşım.) \"그 책은 재미있어요.\" (O kitap ilginç.) 'Şey' için 이것, 그것, 저것, çoğunlukla 이거, 그거, 저거 denir: \"저거 뭐예요?\" (Oradaki ne?) 이, 그, 저 tek başına kullanılamaz; bir isim veya 것 gerekir."
+  "x": "이 konuşana yakın olanı, 그 dinleyene yakın veya daha önce anılanı, 저 ikisine de uzak olanı gösterir. İsimden önce gelir: \"이 사람은 제 친구예요.\" (Bu kişi arkadaşım.) \"그 책은 재미있어요.\" (O kitap ilginç.) \"Şey\" için 이것, 그것, 저것 kullanılır; çoğunlukla 이거, 그거, 저거 denir: \"저거 뭐예요?\" (Şu oradaki ne?) 이, 그, 저 \"bu olan\" anlamıyla tek başına kullanılamaz; bir isim veya 것 gerekir. 이것 de başlı başına bir isimdir, ardına başka isim koymayın: 이 가방 deyin, 이것 가방 değil.",
+  "mw": [
+   "이, 그, 저'nin ardından isim gelmelidir; \"bu olan\" demek için 이것, 그것 veya 저것 kullanın.",
+   "Mesafeye göre seçin: 이 size yakın, 그 dinleyene yakın veya anılmış, 저 ikinize de uzak olandır."
+  ],
+  "ow": {
+   "그": "그'nun ardından bir isim gelmelidir; tek başına \"o olan\" anlamı taşıyamaz.",
+   "그것": "그것 \"o şey\" demektir ve ismin yerini tutar; başka bir isimden önce gelemez.",
+   "이": "이 \"bu\" konuşana yakın olanı gösterir ve ardından bir isim ister.",
+   "이것": "이것 \"bu şey\" demektir ve tek başına durur; doğrudan bir isimden önce gelemez.",
+   "저": "저 \"şu oradaki\" bir isim ister ve ikisine de uzak olanı gösterir.",
+   "저것": "저것 \"şu oradaki şey\" olarak tek başına durur; başka bir isimden önce gelemez."
+  }
  },
  "here-there": {
   "t": "여기 / 거기 / 저기 – burası, orası",
@@ -205,7 +259,19 @@
  },
  "connector-go": {
   "t": "-고 – ve, sonra",
-  "x": "Son ünsüz olsun olmasın fiil veya sıfat köküne 고 ekleyin: 먹고, 가고, 싸고. Durum veya eylemleri sırayla dizer: \"저는 밥을 먹고 공부해요.\" (Yemek yiyip ders çalışırım.) \"이 식당은 싸고 맛있어요.\" (Bu restoran ucuz ve lezzetli.) \"어제는 청소하고 빨래했어요.\" (Dün temizlik yapıp çamaşır yıkadım.) Zaman eki genellikle yalnızca son fiilde olur. İsimleri -고 ile değil, 하고 veya 와 / 과 ile bağlayın."
+  "x": "Son ünsüz olsun olmasın fiil veya sıfat köküne 고 ekleyin: 먹고, 가고, 싸고. Olguları veya eylemleri sırayla sıralar: \"저는 밥을 먹고 공부해요.\" (Yemek yiyip ders çalışırım.) \"이 식당은 싸고 맛있어요.\" (Bu restoran ucuz ve lezzetli.) \"어제는 청소하고 빨래했어요.\" (Dün temizlik yapıp çamaşır yıkadım.) Zaman eki genellikle yalnızca son fiilde bulunur. İsimleri bağlamak için -고 değil, 하고 veya 와 / 과 kullanın. Neden için bunun yerine -아서 / -어서 kullanın; o farklı bir bağdır.",
+  "mw": [
+   "Çıplak köke 고 ekleyin; 게 veya 다 iki cümleyi \"ve\" ile bağlayamaz.",
+   "İsimleri bağlamak için 하고 veya 와 / 과 kullanın; -고 isimleri değil, fiilleri ve sıfatları bağlar."
+  ],
+  "ow": {
+   "게": "게 sıfatı zarfa çevirir ya da \"-sın diye\" anlamı verir; \"ve\" anlamına gelmez.",
+   "다": "다 sözlük veya düz bitiştir; bağlayıcı \"ve\" için köke 고 gerekir.",
+   "러": "러 \"-mek için\" demektir ve ardından 가다 veya 오다 gelmelidir.",
+   "면": "면 \"eğer\" demektir; bir koşul kurar, sıralama ya da art arda eylem değil.",
+   "서": "서 아서 / 어서 ile neden veya sıra bildirir; 먹 gibi çıplak köke eklenemez.",
+   "지": "지 지 않아요 veya 지만 içinde geçer; \"ve\" anlamına gelmez."
+  }
  },
  "past-asseo-eosseoyo": {
   "t": "-았어요 / -었어요 – geçmiş zaman",
@@ -217,7 +283,18 @@
  },
  "progressive-go-itda": {
   "t": "-고 있어요 – -iyor",
-  "x": "Süren veya son zamanlarda tekrarlanan eylem için fiil köküne 고 있어요 ekleyin. Son ünsüz değişiklik yaratmaz: \"지금 책을 읽고 있어요.\" (Şu an kitap okuyorum.) \"동생은 자고 있어요.\" (Kardeşim uyuyor.) \"요즘 요리를 배우고 있어요.\" (Bu aralar yemek yapmayı öğreniyorum.) Sıfatlarla kullanılmaz. Oturuyor olmak veya açık olmak gibi sonuç durumları için Korece -아 / -어 있어요 kullanır."
+  "x": "Süren bir eylemi veya bu günlerde tekrarlanan bir etkinliği göstermek için fiil köküne 고 있어요 ekleyin. Son ünsüz hiçbir değişiklik yaratmaz: \"지금 책을 읽고 있어요.\" (Şu an kitap okuyorum.) \"동생은 자고 있어요.\" (Kardeşim uyuyor.) \"요즘 요리를 배우고 있어요.\" (Bu aralar yemek yapmayı öğreniyorum.) Saygı duyulan biri için 고 계세요 deyin: \"아버지는 주무시고 계세요.\" Sıfatlarla kullanılmaz. Oturuyor veya açık olmak gibi sonuç durumları için Korece -아 / -어 있어요 kullanır.",
+  "mw": [
+   "\"-iyor\" anlamı için 고 kullanın; 러 \"-mek için\" demektir ve hareket fiilleriyle gelir.",
+   "면 \"eğer\" demektir; süren bir eylem 고 있어요 ile anlatılır."
+  ],
+  "ow": {
+   "러": "러 \"-mek için\" demektir ve ardından 가다 veya 오다 gelir, 있어요 gelmez.",
+   "면": "면 \"eğer\" veya \"-ince\" demektir; süren bir eylem oluşturmaz.",
+   "서": "서 아서 / 어서 ile neden veya sıra gösterir; süreklilik eki değildir.",
+   "아서": "아서 / 어서 \"çünkü\" veya \"ve böylece\" demektir; \"yapıyor\" anlamı için 있어요 ile birleşemez.",
+   "지만": "지만 \"ama\" demektir ve iki fikri karşılaştırır; süren bir eylemi göstermez."
+  }
  },
  "want-go-sipda": {
   "t": "-고 싶어요 – istemek",
@@ -235,7 +312,16 @@
  },
  "please-juseyo": {
   "t": "-아 / -어 주세요 – lütfen yapın",
-  "x": "Birinden sizin için bir şey yapmasını istemek için kullanılır. Fiilin -아 / -어 biçimini kurup 주세요 ekleyin: 말하다 → 말해 주세요, 돕다 → 도와 주세요. \"천천히 말해 주세요.\" (Lütfen yavaş konuşun.) \"여기에 이름을 써 주세요.\" (Lütfen adınızı buraya yazın.) \"사진 좀 찍어 주세요.\" (Bir fotoğrafımı çeker misiniz?) 좀 eklemek yumuşatır. Nesne istemek için isim + 주세요: \"물 주세요.\" (Su, lütfen.)"
+  "x": "Birinden sizin için bir şey yapmasını rica etmek için kullanılır. Fiilin -아 / -어 biçimini kurup 주세요 ekleyin: 말하다 → 말해 주세요, 돕다 → 도와 주세요. \"천천히 말해 주세요.\" (Lütfen yavaş konuşun.) \"여기에 이름을 써 주세요.\" (Lütfen adınızı buraya yazın.) \"사진 좀 찍어 주세요.\" (Benim için bir fotoğraf çeker misiniz?) 좀 eklemek ifadeyi yumuşatır. Bir şey istemek için isim + 주세요: \"물 주세요.\" (Su, lütfen.) Yakın arkadaşa 세요'u atıp 줘 dersiniz; yabancıya daha nazik olmak için 해 주시겠어요? deneyin.",
+  "mw": [
+   "Ek 주세요'dur; 세 var, 시 yok. 주시요 diye bir Korece biçim yoktur.",
+   "아 / 어'yı yalnızca ana fiile ekleyin, sonra 주세요 getirin; 주다'ya ikinci bir 어 eklemeyin."
+  ],
+  "ow": {
+   "주세": "주세 sondaki 요 olmadan kalır, bu yüzden tamamlanmış kibar cümle değildir; tam ek 주세요'dur.",
+   "주시요": "주시요 gerçek bir biçim değildir; kibar rica 주세요'dur.",
+   "주어세요": "주어세요 ikinci bir 어 ekler; ana fiilin 아 / 어 biçiminden sonra doğrudan 주세요 denir."
+  }
  },
  "honorific-euseyo": {
   "t": "-(으)세요 – kibar rica, saygı",
@@ -259,11 +345,33 @@
  },
  "to-ege-hante": {
   "t": "에게 / 한테 – bir kişiye",
-  "x": "Bir şeyi alan kişi veya hayvanı gösterir. İkisi de tüm isimlerde tek biçimlidir; 한테 konuşma, 에게 daha yazı dilidir: \"친구에게 선물을 줘요.\" (Arkadaşıma hediye veriyorum.) \"동생한테 전화했어요.\" (Kardeşimi aradım.) Saygı duyulan alıcı için 께: \"선생님께 편지를 써요.\" (Öğretmene mektup yazıyorum.) Yer ve nesneler 에 alır, 에게 değil: \"회사에 전화해요.\" (Şirketi arıyorum.) 'Birinden' 에게서 veya 한테서'dir."
+  "x": "Bir şeyi alan kişiyi veya hayvanı gösterir. İkisi de tüm isimlerde tek biçimlidir; 한테 konuşma dilinde, 에게 daha çok yazıda kullanılır: \"친구에게 선물을 줘요.\" (Arkadaşıma hediye veriyorum.) \"동생한테 전화했어요.\" (Kardeşimi aradım.) Saygı duyulan alıcı için 께 kullanın: \"선생님께 편지를 써요.\" (Öğretmenime mektup yazıyorum.) Yer ve nesneler 에 alır, 에게 almaz: \"회사에 전화해요.\" (Şirketi arıyorum.) \"Birinden\" ise 에게서 veya 한테서'dir: \"친구한테서 선물을 받았어요.\" (Arkadaşımdan hediye aldım.)",
+  "mw": [
+   "Yer ve nesneler 에 alır, 에게 almaz: 회사에 전화해요.",
+   "에서 eylemin yapıldığı yeri gösterir; hediyeyi alan kişi 에게, 한테 veya 께 alır."
+  ],
+  "ow": {
+   "가": "가 özneyi gösterir, bu yüzden arkadaşı alıcı değil, veren yapar.",
+   "를": "를 doğrudan etkilenen şeyi gösterir; alan kişi 에게, 한테 veya 께 ister.",
+   "에서": "에서 eylemin yapıldığı yeri veya çıkış noktasını gösterir; alıcıyı göstermez.",
+   "의": "의 \"-in\" anlamıyla iyelik yapar; kimin aldığını gösteremez.",
+   "이": "이 özneyi gösterir; eylemi alan kişi 에게, 한테 veya 께 alır."
+  }
  },
  "from-until": {
   "t": "부터 / 까지 – -den, -e kadar",
-  "x": "부터 başlangıcı, 까지 bitişi gösterir; son ünsüze göre değişmez: \"아홉 시부터 여섯 시까지 일해요.\" (Dokuzdan altıya kadar çalışırım.) \"내일부터 운동할 거예요.\" (Yarından itibaren spor yapacağım.) Yerler arası mesafe için 에서 … 까지: \"집에서 학교까지 걸어가요.\" (Evden okula yürürüm.) 부터 daha çok zaman veya sıra içindir. 까지 hem '-e kadar sürmek' hem son tarih anlatır: \"금요일까지 보내 주세요.\" (Lütfen cumaya kadar gönderin.)"
+  "x": "부터 başlangıcı, 까지 bitişi gösterir; son ünsüze göre değişmez: \"아홉 시부터 여섯 시까지 일해요.\" (Dokuzdan altıya kadar çalışırım.) \"내일부터 운동할 거예요.\" (Yarından itibaren spor yapacağım.) Yerler arası mesafe için 에서 … 까지: \"집에서 학교까지 걸어가요.\" (Evden okula yürürüm.) 부터 daha çok zaman veya sıra içindir. 까지 hem '-e kadar sürmek' hem son tarih anlatır: \"금요일까지 보내 주세요.\" (Lütfen cumaya kadar gönderin.)",
+  "mw": [
+   "부터 başlangıcı, 까지 bitişi gösterir; yerlerini değiştirmek anlamı tersine çevirir.",
+   "Zaman sınırları 를 veya 에게 ile gösterilmez; 부터 ve 까지 kullanın (yerler için 에서 … 까지)."
+  ],
+  "ow": {
+   "까지": "까지 bitiş noktasını gösterir; burada \"ne zamandan\" diye başlangıç için 부터 gerekir.",
+   "를": "를 nesneyi gösterir; başlangıç veya bitiş zamanı için 부터 ya da 까지 gerekir.",
+   "부터": "부터 başlangıcı gösterir; burada \"ne zamana kadar\" diye bitiş için 까지 gerekir.",
+   "에게": "에게 alan kişiyi gösterir; zaman ve yer sınırları 부터 veya 까지 alır.",
+   "이": "이 özneyi gösterir, başlangıç veya bitiş noktasını değil."
+  }
  },
  "more-than-boda": {
   "t": "보다 – -den daha",

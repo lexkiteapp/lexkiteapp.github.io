@@ -145,15 +145,45 @@
  },
  "negation-ji-anayo": {
   "t": "-지 않아요 – négation longue",
-  "x": "Ajoutez 지 않아요 au radical de tout verbe ou adjectif, avec ou sans consonne finale : 먹다 → 먹지 않아요, 가다 → 가지 않아요. \"저는 고기를 먹지 않아요.\" (Je ne mange pas de viande.) \"이 가방은 비싸지 않아요.\" (Ce sac n'est pas cher.) \"별로 어렵지 않아요.\" (Ce n'est pas très difficile.) Le sens est celui de 안, en un peu plus soigné et écrit, et cela évite la lourdeur avec les mots longs. Le temps se met sur 않 : 가지 않았어요."
+  "x": "Ajoutez 지 않아요 au radical de tout verbe ou adjectif, avec ou sans consonne finale : 먹다 → 먹지 않아요, 가다 → 가지 않아요. \"저는 고기를 먹지 않아요.\" (Je ne mange pas de viande.) \"이 가방은 비싸지 않아요.\" (Ce sac n'est pas cher.) \"별로 어렵지 않아요.\" (Ce n'est pas très difficile.) Le sens est celui de 안, en un peu plus soigné et plus écrit. Avec les verbes en 하다, 지 se place après 하 : 공부하지 않아요, alors que la forme courte est 공부 안 해요. Le temps se met sur 않 : 가지 않았어요. Pour un nom, on n'emploie pas 지 않아요 : dites 이 / 가 아니에요.",
+  "mw": [
+   "지 않아요 demande 지 juste après le radical ; des terminaisons comme 게 ou 고 ne peuvent pas le remplacer.",
+   "Les verbes et les adjectifs prennent la même forme ; avec 고, on obtient « et », pas « ne… pas »."
+  ],
+  "ow": {
+   "게": "게 transforme un adjectif en adverbe ou signifie « afin que » ; il ne peut pas former une négation avec 않아요.",
+   "고": "고 signifie « et » ou « et ensuite » ; la négation demande 지 avant 않아요.",
+   "서": "서 apparaît dans 아서 / 어서 « parce que » ; il ne se colle pas à un radical nu devant 않아요."
+  }
  },
  "negation-mot": {
   "t": "못 + verbe – ne pas pouvoir",
-  "x": "못 devant un verbe indique qu'on ne peut pas le faire, faute de compétence ou à cause des circonstances : \"저는 수영을 못 해요.\" (Je ne sais pas nager.) \"어제는 잠을 못 잤어요.\" (Je n'ai pas pu dormir hier.) Avec les verbes nom + 하다, il va au milieu : 운전 못 해요. À distinguer de 안 (on ne le fait pas ou on ne veut pas) : \"술은 안 마셔요.\" (Je ne bois pas d'alcool.) 못 ne s'emploie pas avec les adjectifs. La forme longue est -지 못해요."
+  "x": "못 devant un verbe indique qu'on ne peut pas le faire, faute de compétence ou à cause des circonstances : \"저는 수영을 못 해요.\" (Je ne sais pas nager.) \"어제는 잠을 못 잤어요.\" (Je n'ai pas pu dormir hier.) Avec les verbes nom + 하다, il va au milieu : 운전 못 해요. À distinguer de 안 (on ne le fait pas ou on ne veut pas) : \"술은 안 마셔요.\" (Je ne bois pas d'alcool.) 못 ne s'emploie qu'avec les verbes, jamais avec les adjectifs : pour 좋아요, dites 안 좋아요. La forme longue est -지 못해요 : 읽지 못해요.",
+  "mw": [
+   "Placez 못 devant le verbe pour dire que vous ne pouvez pas le faire ; 아니 ne veut pas dire « ne pas pouvoir ».",
+   "못 ne s'emploie qu'avec des verbes ; avec un adjectif comme 좋아요, utilisez 안 ou 지 않아요."
+  ],
+  "ow": {
+   "말": "말 appartient à 말다, comme dans 가지 마세요 « n'y allez pas » ; il ne signifie pas « ne pas pouvoir » devant un verbe.",
+   "아니": "아니 signifie « non » ou vient de 아니다 « n'est pas » ; il ne signifie pas « ne pas pouvoir » devant un verbe.",
+   "않": "않 n'apparaît que dans la forme longue 지 않아요 ; seul devant un verbe, ce n'est pas un mot.",
+   "없": "없 vient de 없다 « il n'y a pas » ; il ne peut pas nier un verbe d'action ici."
+  }
  },
  "question-yo": {
   "t": "…요? – questions oui/non par l'intonation",
-  "x": "Dans le style poli en 해요, une affirmation devient une question simplement en montant la voix à la fin. Ni particule ni changement d'ordre : \"학생이에요?\" (Vous êtes étudiant ?) \"지금 시간 있어요?\" (Vous avez du temps ?) \"김치를 좋아해요?\" (Vous aimez le kimchi ?) Répondez par 네 ou 아니요. Après une question négative, 네 approuve la question : à « Tu n'y vas pas ? », 네 signifie « C'est ça, je n'y vais pas »."
+  "x": "Dans le style poli en 해요, une affirmation devient une question simplement en montant la voix à la fin. Ni particule supplémentaire ni changement d'ordre des mots : \"학생이에요?\" (Vous êtes étudiant ?) \"지금 시간 있어요?\" (Vous avez du temps maintenant ?) \"김치를 좋아해요?\" (Vous aimez le kimchi ?) À l'écrit, seul le point d'interrogation marque la différence. Répondez par 네 ou 아니요. Après une question négative, 네 approuve la question : à « Tu n'y vas pas ? », 네 signifie « C'est ça, je n'y vais pas ».",
+  "mw": [
+   "Dans le style 해요, gardez 요 et montez la voix ; ne passez pas à 다 ou 까.",
+   "N'ajoutez pas 어요 à une forme qui finit déjà par 어 : on dit 마셔 + 요, pas 마셔어요."
+  ],
+  "ow": {
+   "까": "까 appartient à la forme formelle -ㅂ니까 ou à -(으)ㄹ까요 ; il ne peut pas remplacer 요 dans une question en style 해요.",
+   "다": "다 termine les phrases simples et les formes du dictionnaire ; une question polie demande 요.",
+   "라": "라 apparaît dans les citations et dans 이라고 ; ce n'est pas une terminaison interrogative ici.",
+   "어요": "어요 répéterait le 어 déjà présent dans le verbe (마셔 + 어요) ; on ajoute seulement 요.",
+   "지": "지 demande une confirmation (« n'est-ce pas ? ») et ne sert pas de terminaison interrogative polie après 에 ou 해 ; utilisez 요."
+  }
  },
  "wh-words": {
   "t": "뭐, 어디, 누구, 언제 – mots interrogatifs",
@@ -173,7 +203,19 @@
  },
  "counters-gae-myeong": {
   "t": "개, 명, 마리, 잔 – classificateurs",
-  "x": "L'ordre est : nom, nombre natif, classificateur. 개 compte les objets, 명 les personnes, 마리 les animaux, 잔 les tasses ou verres : \"학생이 세 명 있어요.\" (Il y a trois élèves.) \"고양이 두 마리를 키워요.\" (J'ai deux chats.) \"빵 한 개 주세요.\" (Un pain, s'il vous plaît.) \"물을 네 잔 마셨어요.\" (J'ai bu quatre verres d'eau.) Utilisez 한, 두, 세, 네 devant un classificateur, jamais 하나 개. Pour des personnes que l'on honore, employez 분 au lieu de 명."
+  "x": "L'ordre est : nom, nombre natif, classificateur. 개 compte les objets, 명 les personnes, 마리 les animaux, 잔 les tasses ou verres : \"학생이 세 명 있어요.\" (Il y a trois élèves.) \"고양이 두 마리를 키워요.\" (J'ai deux chats.) \"빵 한 개 주세요.\" (Un pain, s'il vous plaît.) \"물을 네 잔 마셨어요.\" (J'ai bu quatre verres d'eau.) Utilisez 한, 두, 세, 네 devant un classificateur, jamais 하나 개. Pour des personnes honorées, employez 분 au lieu de 명. Pour les livres, 권 ; pour les voitures, bus ou machines, 대.",
+  "mw": [
+   "Les nombres natifs se raccourcissent devant un classificateur : 한, 두, 세, 네, jamais 하나 ou 둘 suivi d'un classificateur.",
+   "Les classificateurs ne sont pas interchangeables : 명 pour les personnes, 마리 pour les animaux, 개 pour les objets, 잔 pour les tasses."
+  ],
+  "ow": {
+   "개": "개 compte les objets ; les personnes, les animaux et les boissons ont leurs propres classificateurs (명, 마리, 잔).",
+   "권": "권 compte les livres et les volumes reliés ; il ne convient ni aux personnes, ni aux animaux, ni aux boissons.",
+   "대": "대 compte les machines et les véhicules comme les voitures et les ordinateurs, pas les personnes ni les animaux.",
+   "마리": "마리 compte les animaux ; il ne convient ni aux personnes, ni aux objets, ni aux tasses.",
+   "명": "명 compte les personnes ; il ne convient ni aux animaux, ni aux objets, ni aux boissons.",
+   "잔": "잔 compte les tasses ou les verres d'une boisson ; il ne convient ni aux personnes ni aux animaux."
+  }
  },
  "clock-time": {
   "t": "시 / 분 – dire l'heure",
@@ -189,7 +231,19 @@
  },
  "demonstratives": {
   "t": "이 / 그 / 저 – ce…-ci, ce…-là, là-bas",
-  "x": "이 désigne ce qui est près de celui qui parle, 그 près de l'auditeur ou déjà mentionné, 저 loin des deux. Ils précèdent le nom : \"이 사람은 제 친구예요.\" (Cette personne est mon ami.) \"그 책은 재미있어요.\" (Ce livre est intéressant.) Pour « chose », utilisez 이것, 그것, 저것, souvent 이거, 그거, 저거 : \"저거 뭐예요?\" (Qu'est-ce que c'est, là-bas ?) 이, 그, 저 ne s'emploient pas seuls ; il leur faut un nom ou 것."
+  "x": "이 désigne ce qui est près de celui qui parle, 그 près de l'auditeur ou déjà mentionné, 저 loin des deux. Ils précèdent un nom : \"이 사람은 제 친구예요.\" (Cette personne est mon ami.) \"그 책은 재미있어요.\" (Ce livre est intéressant.) Pour « chose », utilisez 이것, 그것, 저것, souvent dits 이거, 그거, 저거 : \"저거 뭐예요?\" (Qu'est-ce que c'est, là-bas ?) 이, 그, 저 ne s'emploient pas seuls pour « celui-ci » ; il leur faut un nom ou 것. De même, 이것 est un nom complet : ne mettez jamais un autre nom après, dites 이 가방, pas 이것 가방.",
+  "mw": [
+   "이, 그, 저 doivent être suivis d'un nom ; pour dire « celui-ci », utilisez 이것, 그것 ou 저것.",
+   "Choisissez selon la distance : 이 est près de vous, 그 près de l'auditeur ou déjà mentionné, 저 loin des deux."
+  ],
+  "ow": {
+   "그": "그 doit être suivi d'un nom ; il ne peut pas s'employer seul pour « celui-là ».",
+   "그것": "그것 signifie « cette chose » et remplace un nom ; il ne peut pas se placer devant un autre nom.",
+   "이": "이 « ce… -ci » désigne ce qui est près de celui qui parle et demande un nom après lui.",
+   "이것": "이것 signifie « cette chose-ci » et s'emploie seul ; il ne peut pas venir juste avant un nom.",
+   "저": "저 « ce… là-bas » demande un nom après lui et désigne ce qui est loin des deux.",
+   "저것": "저것 s'emploie seul pour « cette chose là-bas » ; il ne peut pas venir avant un autre nom."
+  }
  },
  "here-there": {
   "t": "여기 / 거기 / 저기 – ici, là, là-bas",
@@ -205,7 +259,19 @@
  },
  "connector-go": {
   "t": "-고 – et, puis",
-  "x": "Ajoutez 고 au radical d'un verbe ou d'un adjectif, avec ou sans consonne finale : 먹고, 가고, 싸고. Cela énumère des faits ou des actions dans l'ordre : \"저는 밥을 먹고 공부해요.\" (Je mange puis j'étudie.) \"이 식당은 싸고 맛있어요.\" (Ce restaurant est bon marché et bon.) \"어제는 청소하고 빨래했어요.\" (Hier, j'ai fait le ménage et la lessive.) En général, seul le dernier verbe porte le temps. Pour relier des noms, utilisez 하고 ou 와 / 과, pas -고."
+  "x": "Ajoutez 고 au radical d'un verbe ou d'un adjectif, avec ou sans consonne finale : 먹고, 가고, 싸고. Cela énumère des faits ou des actions dans l'ordre : \"저는 밥을 먹고 공부해요.\" (Je mange puis j'étudie.) \"이 식당은 싸고 맛있어요.\" (Ce restaurant est bon marché et bon.) \"어제는 청소하고 빨래했어요.\" (Hier, j'ai fait le ménage et la lessive.) En général, seul le dernier verbe porte le temps. Pour relier des noms, utilisez 하고 ou 와 / 과, pas -고. Pour une cause, employez plutôt -아서 / -어서 : c'est un autre lien.",
+  "mw": [
+   "Ajoutez 고 au radical nu ; 게 ou 다 ne peuvent pas relier deux propositions avec « et ».",
+   "Pour relier des noms, utilisez 하고 ou 와 / 과 ; -고 relie des verbes et des adjectifs, pas des noms."
+  ],
+  "ow": {
+   "게": "게 transforme un adjectif en adverbe ou signifie « afin que » ; il ne veut pas dire « et ».",
+   "다": "다 est la terminaison du dictionnaire ou du style simple ; un « et » de liaison demande 고 sur le radical.",
+   "러": "러 signifie « afin de » et doit être suivi de 가다 ou 오다.",
+   "면": "면 signifie « si » ; il forme une condition, pas une énumération ni une succession.",
+   "서": "서 donne une cause ou une succession avec 아서 / 어서 ; il ne peut pas se coller à un radical nu comme 먹.",
+   "지": "지 apparaît dans 지 않아요 ou 지만 ; il ne signifie pas « et »."
+  }
  },
  "past-asseo-eosseoyo": {
   "t": "-았어요 / -었어요 – passé",
@@ -217,7 +283,18 @@
  },
  "progressive-go-itda": {
   "t": "-고 있어요 – être en train de",
-  "x": "Ajoutez 고 있어요 au radical d'un verbe pour une action en cours ou une activité répétée ces temps-ci. Rien ne change après une consonne finale : \"지금 책을 읽고 있어요.\" (Je suis en train de lire.) \"동생은 자고 있어요.\" (Mon petit frère dort.) \"요즘 요리를 배우고 있어요.\" (En ce moment, j'apprends à cuisiner.) Pas avec les adjectifs. Pour un état résultant, comme être assis ou ouvert, le coréen emploie -아 / -어 있어요."
+  "x": "Ajoutez 고 있어요 au radical d'un verbe pour une action en cours ou une activité répétée ces temps-ci. Rien ne change après une consonne finale : \"지금 책을 읽고 있어요.\" (Je suis en train de lire un livre.) \"동생은 자고 있어요.\" (Mon petit frère dort.) \"요즘 요리를 배우고 있어요.\" (En ce moment, j'apprends à cuisiner.) Pour une personne respectée, dites 고 계세요 : \"아버지는 주무시고 계세요.\" Pas avec les adjectifs. Pour un état résultant, comme être assis ou ouvert, le coréen emploie plutôt -아 / -어 있어요.",
+  "mw": [
+   "Utilisez 고 pour « est en train de faire » ; 러 signifie « afin de » et va avec les verbes de mouvement.",
+   "면 signifie « si » ; une action en cours se dit 고 있어요."
+  ],
+  "ow": {
+   "러": "러 signifie « afin de » et est suivi de 가다 ou 오다, pas de 있어요.",
+   "면": "면 signifie « si » ou « quand » ; il ne forme pas une action en cours.",
+   "서": "서 indique la cause ou la succession avec 아서 / 어서 ; ce n'est pas le progressif.",
+   "아서": "아서 / 어서 signifie « parce que » ou « et donc » ; il ne se combine pas avec 있어요 pour « est en train de faire ».",
+   "지만": "지만 signifie « mais » et oppose deux idées ; il n'indique pas une action en cours."
+  }
  },
  "want-go-sipda": {
   "t": "-고 싶어요 – vouloir",
@@ -235,7 +312,16 @@
  },
  "please-juseyo": {
   "t": "-아 / -어 주세요 – veuillez faire",
-  "x": "Pour demander à quelqu'un de faire quelque chose pour vous. Mettez le verbe à la forme -아 / -어, puis ajoutez 주세요 : 말하다 → 말해 주세요, 돕다 → 도와 주세요. \"천천히 말해 주세요.\" (Parlez lentement, s'il vous plaît.) \"여기에 이름을 써 주세요.\" (Écrivez votre nom ici.) \"사진 좀 찍어 주세요.\" (Prenez-moi en photo, s'il vous plaît.) 좀 adoucit la demande. Pour demander un objet, nom + 주세요 : \"물 주세요.\" (De l'eau, s'il vous plaît.)"
+  "x": "Pour demander à quelqu'un de faire quelque chose pour vous. Mettez le verbe à la forme -아 / -어, puis ajoutez 주세요 : 말하다 → 말해 주세요, 돕다 → 도와 주세요. \"천천히 말해 주세요.\" (Parlez lentement, s'il vous plaît.) \"여기에 이름을 써 주세요.\" (Écrivez votre nom ici.) \"사진 좀 찍어 주세요.\" (Prenez-moi en photo, s'il vous plaît.) 좀 adoucit la demande. Pour demander un objet, nom + 주세요 : \"물 주세요.\" (De l'eau, s'il vous plaît.) Entre amis proches, on peut supprimer 세요 et dire 줘 ; pour être plus poli avec un inconnu, essayez 해 주시겠어요?",
+  "mw": [
+   "La terminaison est 주세요, avec 세 et sans 시 ; 주시요 n'est pas une forme coréenne.",
+   "Mettez 아 / 어 seulement sur le verbe principal, puis ajoutez 주세요 ; n'ajoutez pas un autre 어 à 주다."
+  ],
+  "ow": {
+   "주세": "주세 s'arrête avant le 요 final : ce n'est pas une phrase polie complète ; la terminaison entière est 주세요.",
+   "주시요": "주시요 n'est pas une vraie forme ; la demande polie est 주세요.",
+   "주어세요": "주어세요 ajoute un deuxième 어 ; après la forme en 아 / 어 du verbe principal, on dit simplement 주세요."
+  }
  },
  "honorific-euseyo": {
   "t": "-(으)세요 – demande polie, honorifique",
@@ -259,11 +345,33 @@
  },
  "to-ege-hante": {
   "t": "에게 / 한테 – à une personne",
-  "x": "Elles marquent la personne ou l'animal qui reçoit. Chacune a une seule forme ; 한테 est oral, 에게 plus écrit : \"친구에게 선물을 줘요.\" (J'offre un cadeau à un ami.) \"동생한테 전화했어요.\" (J'ai appelé mon petit frère.) Pour un destinataire respecté, utilisez 께 : \"선생님께 편지를 써요.\" (J'écris à mon professeur.) Les lieux et les choses prennent 에, pas 에게 : \"회사에 전화해요.\" (J'appelle le bureau.) « De la part de quelqu'un » : 에게서 ou 한테서."
+  "x": "Elles marquent la personne ou l'animal qui reçoit. Chacune a une seule forme pour tous les noms ; 한테 est oral, 에게 plus écrit : \"친구에게 선물을 줘요.\" (J'offre un cadeau à un ami.) \"동생한테 전화했어요.\" (J'ai appelé mon petit frère.) Pour un destinataire respecté, utilisez 께 : \"선생님께 편지를 써요.\" (J'écris une lettre à mon professeur.) Les lieux et les choses prennent 에, pas 에게 : \"회사에 전화해요.\" (J'appelle le bureau.) « De la part de quelqu'un » : 에게서 ou 한테서 : \"친구한테서 선물을 받았어요.\" (J'ai reçu un cadeau d'un ami.)",
+  "mw": [
+   "Les lieux et les choses prennent 에, pas 에게 : 회사에 전화해요.",
+   "에서 marque le lieu où se passe une action ; celui qui reçoit un cadeau prend 에게, 한테 ou 께."
+  ],
+  "ow": {
+   "가": "가 marque le sujet : il ferait de l'ami celui qui donne, pas celui qui reçoit.",
+   "를": "를 marque la chose directement concernée par l'action ; la personne qui reçoit demande 에게, 한테 ou 께.",
+   "에서": "에서 marque le lieu d'une action ou un point de départ ; il ne marque pas un destinataire.",
+   "의": "의 signifie « de » et forme un possessif ; il ne peut pas marquer celui qui reçoit quelque chose.",
+   "이": "이 marque le sujet ; le destinataire d'une action prend 에게, 한테 ou 께."
+  }
  },
  "from-until": {
   "t": "부터 / 까지 – à partir de, jusqu'à",
-  "x": "부터 marque le point de départ et 까지 le point d'arrivée ; aucune ne change selon la consonne finale : \"아홉 시부터 여섯 시까지 일해요.\" (Je travaille de neuf à six heures.) \"내일부터 운동할 거예요.\" (Je ferai du sport à partir de demain.) Pour une distance entre lieux, 에서 … 까지 : \"집에서 학교까지 걸어가요.\" (Je vais à pied de chez moi à l'école.) 부터 concerne surtout le temps ou l'ordre. 까지 exprime aussi une échéance : \"금요일까지 보내 주세요.\" (Envoyez-le d'ici vendredi.)"
+  "x": "부터 marque le point de départ et 까지 le point d'arrivée ; aucune ne change selon la consonne finale : \"아홉 시부터 여섯 시까지 일해요.\" (Je travaille de neuf à six heures.) \"내일부터 운동할 거예요.\" (Je ferai du sport à partir de demain.) Pour une distance entre lieux, 에서 … 까지 : \"집에서 학교까지 걸어가요.\" (Je vais à pied de chez moi à l'école.) 부터 concerne surtout le temps ou l'ordre. 까지 exprime aussi une échéance : \"금요일까지 보내 주세요.\" (Envoyez-le d'ici vendredi.)",
+  "mw": [
+   "부터 marque le début et 까지 la fin ; les échanger inverse le sens.",
+   "Les limites de temps ne se marquent pas avec 를 ou 에게 ; utilisez 부터 et 까지 (ou 에서 … 까지 pour les lieux)."
+  ],
+  "ow": {
+   "까지": "까지 marque le point d'arrivée ; ici, le début, « à partir de quand », demande 부터.",
+   "를": "를 marque un objet ; un moment de début ou de fin demande 부터 ou 까지.",
+   "부터": "부터 marque le début ; ici, la fin, « jusqu'à quand », demande 까지.",
+   "에게": "에게 marque une personne qui reçoit ; les limites de temps et de lieu prennent 부터 ou 까지.",
+   "이": "이 marque un sujet, pas un point de départ ni d'arrivée."
+  }
  },
  "more-than-boda": {
   "t": "보다 – que (comparaison)",

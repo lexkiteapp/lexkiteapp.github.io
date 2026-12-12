@@ -1,13 +1,13 @@
 {
  "tl": "ko",
  "points": 190,
- "migrated": 10,
- "passing": 10,
- "notMigrated": 180,
+ "migrated": 20,
+ "passing": 20,
+ "notMigrated": 170,
  "exercises": {
   "rule": "≥ 8 bài, ≥ 7 dạng (chỉ báo cáo – máy bài tập ko mới có dạng cloze)",
   "met": 0,
-  "ofMigrated": 10,
+  "ofMigrated": 20,
   "typesAvailable": [
    "cloze"
   ]
@@ -22,7 +22,17 @@
   "exist-itda-eopda",
   "hada-haeyo",
   "negation-an",
-  "want-go-sipda"
+  "negation-ji-anayo",
+  "negation-mot",
+  "question-yo",
+  "counters-gae-myeong",
+  "demonstratives",
+  "connector-go",
+  "progressive-go-itda",
+  "want-go-sipda",
+  "please-juseyo",
+  "to-ege-hante",
+  "from-until"
  ],
  "errors": 0
 }
