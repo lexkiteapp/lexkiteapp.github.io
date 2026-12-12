@@ -176,7 +176,7 @@
       const s = e.target.closest && e.target.closest('[data-usay]'); if (s) { e.preventDefault(); speak(s.dataset.usay, accent()); return; }
       const v = e.target.closest && e.target.closest('[data-usave]'); if (v) { e.preventDefault(); doSave(v); return; }
       const cl = e.target.closest && e.target.closest('[data-clr]'); if (cl) { e.preventDefault(); const q = $('#usQ'); if (q) { q.value = ''; q.focus(); } return; }
-      const sh = e.target.closest && e.target.closest('[data-share]'); if (sh) { e.preventDefault(); const u = location.href; if (navigator.share) navigator.share({ title: document.title, url: u }).catch(() => {}); else if (navigator.clipboard) navigator.clipboard.writeText(u).then(() => toast(t('Đã sao chép')), () => {}); return; }
+      const sh = e.target.closest && e.target.closest('[data-share]'); if (sh) { e.preventDefault(); const u = location.href; if (navigator.share) navigator.share({ title: document.title, url: u }).catch(() => {}); else if (navigator.clipboard) navigator.clipboard.writeText(u).then(() => toast(t('Đã sao chép liên kết')), () => {}); return; }
       const bm = e.target.closest && e.target.closest('[data-bm]'); if (bm) { e.preventDefault(); const q = view.querySelector('.us-queue [data-usave]'); if (q && !q.disabled) doSave(q); }
     };
     App.onCleanup(() => { view.onclick = null; clearTimeout(settleT); });

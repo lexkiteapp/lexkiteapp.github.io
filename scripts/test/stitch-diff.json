@@ -287,24 +287,24 @@
   }
  },
  "usage-dark": {
-  "ssim": 0.159,
-  "rows": 0.024,
+  "ssim": 0.185,
+  "rows": 0.059,
   "reg": {
-   "header": 0.356,
+   "header": 0.703,
    "top": 0.18,
    "mid": 0.164,
-   "low": 0.135,
+   "low": 0.221,
    "cta": 0.203
   }
  },
  "usage-light": {
-  "ssim": 0.172,
-  "rows": 0.029,
+  "ssim": 0.194,
+  "rows": 0.056,
   "reg": {
-   "header": 0.351,
+   "header": 0.695,
    "top": 0.179,
    "mid": 0.171,
-   "low": 0.146,
+   "low": 0.236,
    "cta": 0.246
   }
  }

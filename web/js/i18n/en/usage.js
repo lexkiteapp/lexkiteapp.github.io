@@ -103,4 +103,5 @@
 'Tra cứu thực hành': 'Practical reference',
 'Gần giống': 'Similar',
 'Xóa ô tìm': 'Clear search',
+'Đã sao chép liên kết': 'Link copied',
 }); })(typeof self !== 'undefined' ? self : this);
