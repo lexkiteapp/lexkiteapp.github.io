@@ -110,7 +110,20 @@
  },
  "have-itda": {
   "t": "N이 / 가 있어요 – haben",
-  "x": "'Haben' drückt man meist mit 있어요 aus: Der Besitzer bekommt 은 / 는, der Besitz 이 / 가 (이 nach Konsonant, 가 nach Vokal). \"저는 언니가 있어요.\" (Ich habe eine ältere Schwester.) \"저는 시간이 있어요.\" (Ich habe Zeit.) \"우산이 없어요.\" (Ich habe keinen Schirm.) Häufiger Fehler: 을 / 를 am Besitz. Hat eine Respektsperson etwas, sagt man 있으세요, nicht 계세요."
+  "x": "'Haben' drückt man meist mit 있어요 aus: Der Besitzer bekommt 은 / 는, der Besitz 이 / 가 (이 nach Konsonant, 가 nach Vokal). \"저는 언니가 있어요.\" (Ich habe eine ältere Schwester.) \"저는 시간이 있어요.\" (Ich habe Zeit.) \"우산이 없어요.\" (Ich habe keinen Schirm.) Häufiger Fehler: 을 / 를 am Besitz. Das Gegenteil ist 없어요, nie 안 있어요: \"돈이 없어요.\" (Ich habe kein Geld.) Hat eine respektierte Person etwas, sagt man 있으세요, nicht 계세요.",
+  "mw": [
+   "Der Besitz bekommt 이 / 가, nicht 을 / 를: 언니가 있어요.",
+   "Um auszudrücken, dass man etwas nicht hat, nimmt man 없어요, nicht 안 있어요."
+  ],
+  "ow": {
+   "가요": "가요 bedeutet „gehen“; es sagt nicht, ob etwas vorhanden ist oder nicht.",
+   "돼요": "돼요 bedeutet „wird“; Haben oder Nichthaben drückt man mit 있어요 oder 없어요 aus.",
+   "먹어요": "먹어요 bedeutet „essen“; damit kann man nicht sagen, dass jemand eine Person oder Sache hat.",
+   "없어요": "없어요 bedeutet „es gibt nicht“; hier zeigt der Kontext, dass die Sache existiert, also passt 있어요.",
+   "와요": "와요 bedeutet „kommen“; es sagt nicht, ob etwas vorhanden ist.",
+   "이에요": "이에요 bedeutet „ist“ und verbindet zwei Nomen; für Haben oder Nichthaben braucht man 있어요 oder 없어요.",
+   "있어요": "있어요 bedeutet „es gibt“; hier deutet der Kontext auf das Gegenteil, also braucht man 없어요."
+  }
  },
  "polite-ayo-eoyo": {
   "t": "-아요 / -어요 – höfliches Präsens",
@@ -187,11 +200,39 @@
  },
  "wh-words": {
   "t": "뭐, 어디, 누구, 언제 – Fragewörter",
-  "x": "뭐 heißt 'was', 어디 'wo', 누구 'wer', 언제 'wann'. Anders als im Deutschen steht das Fragewort dort, wo die Antwort stünde: \"이름이 뭐예요?\" (Wie heißt du?) \"어디에 가요?\" (Wohin gehst du?) \"이 사람은 누구예요?\" (Wer ist diese Person?) \"생일이 언제예요?\" (Wann hast du Geburtstag?) Als Subjekt wird 누구 mit 가 zu 누가. Vor 예요 nimmt man 뭐, also 뭐예요, nicht 뭐이에요."
+  "x": "뭐 heißt 'was', 어디 'wo', 누구 'wer', 언제 'wann'. Anders als im Deutschen bleibt das Fragewort dort, wo die Antwort stünde: \"이름이 뭐예요?\" (Wie heißt du?) \"어디에 가요?\" (Wohin gehst du?) \"이 사람은 누구예요?\" (Wer ist diese Person?) \"생일이 언제예요?\" (Wann hast du Geburtstag?) Als Subjekt wird 누구 mit 가 zu 누가. Vor 예요 nimmt man 뭐, also 뭐예요, nicht 뭐이에요. Zum Antworten ersetzt man das Fragewort durch die Information: \"생일이 삼월이에요.\" (Mein Geburtstag ist im März.)",
+  "mw": [
+   "Nach 뭐 steht 예요, nicht 이에요: Man sagt 뭐예요.",
+   "Als Subjekt wird 누구 + 가 zu 누가; 누구가 verwendet man nicht."
+  ],
+  "ow": {
+   "누가": "누가 ist „wer“ als Subjekt; es fragt, wer etwas tut, nicht nach Sache, Ort oder Zeit.",
+   "어디": "어디 fragt nach einem Ort, passt also nur, wenn die Antwort ein Ort ist.",
+   "언제": "언제 fragt nach einer Zeit; es braucht eine Antwort wie einen Tag, einen Monat oder ein Jahr.",
+   "뭐": "뭐 fragt „was“ und braucht eine Antwort, die eine Sache nennt, keine Person, keinen Ort und keine Zeit.",
+   "누구": "누구 fragt nach einer Person, die Antwort muss also jemand sein, keine Sache, kein Ort und keine Zeit.",
+   "얼마": "얼마 fragt nach einer Menge oder einem Preis, nicht nach Sache, Ort, Person oder Zeit.",
+   "어떻게": "어떻게 fragt nach Art und Weise oder Methode, nicht nach Sache, Ort, Person oder Zeit."
+  }
  },
  "wh-words-2": {
   "t": "왜, 어떻게, 얼마 – warum, wie, wie viel",
-  "x": "왜 fragt nach dem Grund, 어떻게 nach Art und Weise, 얼마 nach einem Betrag, meist dem Preis. \"왜 한국어를 공부해요?\" (Warum lernst du Koreanisch?) \"집에 어떻게 가요?\" (Wie kommst du nach Hause?) \"이거 얼마예요?\" (Wie viel kostet das?) Antworten auf 왜 nutzen oft -아서 / -어서. 어떻게 (wie) nicht mit 어때요 verwechseln, das nach einer Meinung fragt: \"이 옷 어때요?\" (Wie findest du diese Kleidung?)"
+  "x": "왜 fragt nach dem Grund, 어떻게 nach Art und Weise, 얼마 nach einer Menge, meist dem Preis. \"왜 한국어를 공부해요?\" (Warum lernst du Koreanisch?) \"집에 어떻게 가요?\" (Wie kommst du nach Hause?) \"이거 얼마예요?\" (Wie viel kostet das?) Antworten auf 왜 nutzen oft -아서 / -어서. 어떻게 (wie) nicht mit 어때요 verwechseln, das nach einer Meinung fragt: \"이 옷 어때요?\" (Wie gefällt dir diese Kleidung?) Im Geschäft ist 얼마예요? die Schlüsselfrage; nach Vokal heißt es 예요, nie 이에요.",
+  "mw": [
+   "Für den Preis nimmt man 얼마예요, nicht 어떻게; 어떻게 fragt nach der Methode.",
+   "Nach einem Vokal lautet die Endung 예요: 얼마예요, nicht 얼마이에요."
+  ],
+  "ow": {
+   "누구": "누구 fragt nach einer Person, passt also nicht zu einer Frage nach Grund, Methode oder Preis.",
+   "어디": "어디 fragt nach einem Ort, passt also nicht zu einer Frage nach Grund, Methode oder Preis.",
+   "얼마": "얼마 fragt nach einer Menge oder einem Preis, nicht nach einem Grund oder einer Methode.",
+   "어떻게": "어떻게 fragt nach Art und Weise oder Methode, nicht nach einem Grund oder Preis.",
+   "왜": "왜 fragt nach einem Grund, nicht nach einem Preis oder einer Methode.",
+   "몇": "몇 fragt „wie viele“ und braucht danach ein Zählwort; es ist hier kein einfaches Fragewort.",
+   "무엇": "무엇 fragt „was“ bei einer Sache; es fragt nicht nach Grund, Methode oder Preis.",
+   "누가": "누가 fragt, wer etwas tut; es fragt nicht nach Grund, Methode oder Preis.",
+   "언제": "언제 fragt nach einer Zeit, passt also nicht zu einer Frage nach Preis oder Grund."
+  }
  },
  "sino-numbers": {
   "t": "일, 이, 삼 – sinokoreanische Zahlen",
@@ -247,7 +288,23 @@
  },
  "here-there": {
   "t": "여기 / 거기 / 저기 – hier, dort",
-  "x": "Diese Ortswörter entsprechen 이, 그, 저: 여기 bei mir, 거기 bei dir oder an einem schon erwähnten Ort, 저기 dort drüben. \"여기에 앉으세요.\" (Bitte setzen Sie sich hierher.) \"저기에 은행이 있어요.\" (Da drüben ist eine Bank.) \"거기에서 뭐 해요?\" (Was machst du dort?) 에 für Lage oder Ziel, 에서 für Handlungen. Zu einem Kellner heißt 저기요 'Entschuldigung'. Für einen nur besprochenen Ort wählt man 거기, nicht 저기."
+  "x": "Diese Ortswörter entsprechen 이, 그, 저: 여기 bei mir, 거기 bei dir oder an einem schon erwähnten Ort, 저기 dort drüben. \"여기에 앉으세요.\" (Bitte setzen Sie sich hierher.) \"저기에 은행이 있어요.\" (Da drüben ist eine Bank.) \"거기에서 뭐 해요?\" (Was machst du dort?) 에 steht für Lage oder Ziel, 에서 für Handlungen. Zum Kellner sagt man 저기요 für 'Entschuldigung'. Für einen nur besprochenen Ort wählt man 거기, nicht 저기. Gesprochen fällt 에 oft weg: 여기 앉으세요.",
+  "mw": [
+   "Die Ortswörter sind 여기, 거기 und 저기; 이기 und 그기 sind keine koreanischen Wörter.",
+   "Für einen Ort nimmt man 저기, für eine Sache 저것: 저기에 있어요, nicht 저것에 있어요."
+  ],
+  "ow": {
+   "그기": "그기 ist kein koreanisches Wort; das Ortswort für „bei dir“ ist 거기.",
+   "이기": "이기 ist kein koreanisches Wort; das Ortswort für „bei mir“ ist 여기.",
+   "저것": "저것 bedeutet „jenes Ding“; es nennt einen Gegenstand, keinen Ort.",
+   "그것": "그것 bedeutet „dieses Ding da“; es nennt einen Gegenstand, keinen Ort.",
+   "이것": "이것 bedeutet „dieses Ding“; es nennt einen Gegenstand, keinen Ort.",
+   "이분": "이분 bedeutet „diese Person“ (ehrend); es nennt eine Person, keinen Ort.",
+   "저기": "저기 bedeutet „dort drüben“, fern von beiden; dieser Satz braucht eine andere Entfernung.",
+   "여기": "여기 bedeutet „hier“, nahe beim Sprecher; dieser Satz braucht eine andere Entfernung.",
+   "그분": "그분 bedeutet „jene Person“ (ehrend); es nennt eine Person, keinen Ort.",
+   "저분": "저분 bedeutet „jene Person dort drüben“ (ehrend); es nennt eine Person, keinen Ort."
+  }
  },
  "adjectives-haeyo": {
   "t": "형용사 + 아요 / 어요 – beschreiben",
@@ -255,7 +312,22 @@
  },
  "and-wa-gwa-hago": {
   "t": "와 / 과 / 하고 – 'und, mit' bei Nomen",
-  "x": "Sie verbinden Nomen. 과 folgt auf Konsonant, 와 auf Vokal (umgekehrt wie bei vielen Partikeln); 하고 passt zu jedem Nomen und ist gesprochener. \"저는 빵과 우유를 먹어요.\" (Ich esse Brot und trinke Milch.) \"개와 고양이를 좋아해요.\" (Ich mag Hunde und Katzen.) \"친구하고 영화를 봐요.\" (Ich sehe mit einem Freund einen Film.) Verben oder Sätze verbinden sie nicht; dafür -고 oder 그리고."
+  "x": "Sie verbinden Nomen. 과 folgt auf Konsonant, 와 auf Vokal (umgekehrt wie bei vielen Partikeln); 하고 passt zu jedem Nomen und ist gesprochener. \"저는 빵과 우유를 먹어요.\" (Ich esse Brot und Milch.) \"개와 고양이를 좋아해요.\" (Ich mag Hunde und Katzen.) \"친구하고 영화를 봐요.\" (Ich sehe mit einem Freund einen Film.) Verben oder Sätze verbinden sie nicht; dafür nimmt man -고 oder 그리고. Schriftlich sind 와 / 과 üblich; gesprochen bevorzugt man oft 하고 oder (이)랑.",
+  "mw": [
+   "Nach Vokal nimmt man 와, nach Endkonsonant 과; 하고 passt nach beiden.",
+   "Die Objektpartikel steht nur nach dem letzten Nomen: 빵과 우유를, nicht 빵을과 우유를."
+  ],
+  "ow": {
+   "를": "를 markiert ein Objekt; um zwei Nomen zu verbinden, braucht man 와, 과 oder 하고.",
+   "와": "와 steht nach einem Vokal; nach einem Endkonsonanten braucht man 과 (oder 하고).",
+   "이": "이 markiert ein Subjekt; es verbindet keine zwei Nomen.",
+   "가": "가 markiert ein Subjekt; es verbindet keine zwei Nomen.",
+   "의": "의 bedeutet „von“ und zeigt Besitz; es bedeutet nicht „und“ oder „mit“.",
+   "과": "과 steht nach einem Endkonsonanten; nach einem Vokal braucht man 와 (oder 하고).",
+   "은": "은 markiert ein Thema; es verbindet keine zwei Nomen.",
+   "을": "을 markiert ein Objekt; um zwei Nomen zu verbinden, braucht man 와, 과 oder 하고.",
+   "는": "는 markiert ein Thema; es verbindet keine zwei Nomen."
+  }
  },
  "connector-go": {
   "t": "-고 – und, und dann",
@@ -325,7 +397,22 @@
  },
  "honorific-euseyo": {
   "t": "-(으)세요 – höfliche Bitte, Ehrform",
-  "x": "Nach Vokal 세요 (가다 → 가세요), nach Konsonant 으세요 (앉다 → 앉으세요); ㄹ-Stämme verlieren ㄹ (만들다 → 만드세요). Als Aufforderung ein höfliches 'bitte': \"여기 앉으세요.\" (Bitte setzen Sie sich.) In Aussage oder Frage ehrt es das Subjekt: \"어머니는 책을 읽으세요.\" (Meine Mutter liest.) \"어디 가세요?\" (Wohin gehen Sie?) Nie über sich selbst verwenden. 먹다 hat die Sonderform 드세요."
+  "x": "Nach Vokal 세요 (가다 → 가세요), nach Konsonant 으세요 (앉다 → 앉으세요); ㄹ-Stämme verlieren ㄹ (만들다 → 만드세요). Als Aufforderung ist es ein höfliches 'bitte': \"여기 앉으세요.\" (Bitte setzen Sie sich hierher.) In Aussage oder Frage ehrt es das Subjekt: \"어머니는 책을 읽으세요.\" (Meine Mutter liest.) \"어디 가세요?\" (Wohin gehen Sie?) Nie über sich selbst verwenden. 먹다 hat die Sonderform 드세요. Der einfache Befehl 먹어라 ist Älteren gegenüber unhöflich. Für 'sein' lautet die Ehrform (이)세요: \"선생님이세요.\" (Sie ist Lehrerin.)",
+  "mw": [
+   "Nach einem Konsonantenstamm kommt 으세요: 앉으세요, nicht 앉세요.",
+   "Verwende 세요 nie über dich selbst; es ehrt die andere Person."
+  ],
+  "ow": {
+   "아": "아 gehört nicht zur Ehrendung; nach einem Konsonantenstamm ist das Bindeglied 으, wie in 앉으세요.",
+   "어": "어 gehört nicht zur Ehrendung; nach einem Konsonantenstamm ist das Bindeglied 으, wie in 읽으세요.",
+   "이": "이 ist eine Subjektpartikel, kein Verbindungslaut; vor 세요 nimmt ein Konsonantenstamm 으.",
+   "시요": "시요 ist keine echte Endung; die höfliche Ehrform ist 세요.",
+   "어세요": "어세요 vermischt 어 und 세요; die Ehrform ist 세요 nach Vokal oder 으세요 nach Konsonant.",
+   "으세요": "으세요 gilt für Stämme auf Konsonant; 오다 endet auf Vokal, also heißt es 오세요.",
+   "들으세요": "들으세요 kommt von 듣다 „hören“; für das Einnehmen von Medizin gilt die Ehrform 드세요.",
+   "드셨어요": "드셨어요 ist die ehrende Vergangenheit; dieser Satz bittet höflich, also nimmt man 드세요.",
+   "먹어라": "먹어라 ist ein einfacher Befehl, der einer Mutter gegenüber unhöflich ist; nimm die Ehrform 드세요."
+  }
  },
  "lets-ayo-eulkkayo": {
   "t": "-(으)ㄹ까요? – wollen wir?",
@@ -333,7 +420,22 @@
  },
  "also-do": {
   "t": "도 – auch",
-  "x": "도 an ein Nomen hängen für 'auch'. Es hat nur eine Form und ersetzt 은 / 는, 이 / 가 und 을 / 를: \"친구가 학생이에요. 저도 학생이에요.\" (Mein Freund ist Student. Ich auch.) \"빵을 먹어요. 우유도 마셔요.\" (Ich esse Brot. Ich trinke auch Milch.) Andere Partikeln bleiben davor, wie in 에도 und 에서도: \"주말에도 일해요.\" (Ich arbeite auch am Wochenende.) 도 steht direkt hinter dem Hinzugefügten; 저는도 ist falsch."
+  "x": "도 hängt man an ein Nomen und meint damit 'auch'. Es hat nur eine Form und ersetzt 은 / 는, 이 / 가 und 을 / 를: \"친구가 학생이에요. 저도 학생이에요.\" (Mein Freund ist Student. Ich bin auch Student.) \"빵을 먹어요. 우유도 마셔요.\" (Ich esse Brot. Ich trinke auch Milch.) Andere Partikeln bleiben davor, wie in 에도 und 에서도: \"주말에도 일해요.\" (Ich arbeite auch am Wochenende.) 도 steht direkt hinter dem Hinzugefügten; 저는도 ist falsch. Der zweite Satz wiederholt meist das Verb des ersten.",
+  "mw": [
+   "도 ersetzt 은 / 는, 이 / 가 oder 을 / 를; stapele sie nicht: 저도, nicht 저는도.",
+   "도 steht direkt hinter dem Hinzugefügten: 커피도 마셔요, nicht 커피를도 마셔요."
+  ],
+  "ow": {
+   "가": "가 markiert ein Subjekt; es bedeutet nicht „auch“ und kann daher kein zweites Element hinzufügen.",
+   "를": "를 markiert ein Objekt; es bedeutet nicht „auch“.",
+   "에게": "에게 markiert eine Person, die etwas empfängt; es bedeutet nicht „auch“.",
+   "로": "로 zeigt Richtung oder Mittel; es bedeutet nicht „auch“.",
+   "에": "에 markiert einen Ort oder eine Zeit; es bedeutet nicht „auch“.",
+   "이": "이 markiert ein Subjekt; es bedeutet nicht „auch“.",
+   "으로": "으로 zeigt Richtung oder Mittel; es bedeutet nicht „auch“.",
+   "을": "을 markiert ein Objekt; es bedeutet nicht „auch“.",
+   "의": "의 bedeutet „von“ und zeigt Besitz; es bedeutet nicht „auch“."
+  }
  },
  "possessive-eui": {
   "t": "의 / 제 / 내 – Besitz",
@@ -341,7 +443,21 @@
  },
  "direction-ro": {
   "t": "(으)로 – Richtung; Mittel",
-  "x": "로 nach Vokal oder ㄹ (지하철로), 으로 nach anderen Konsonanten (손으로). Zeigt Richtung, Werkzeug, Mittel oder Material: \"지하철로 가요.\" (Ich fahre mit der U-Bahn.) \"오른쪽으로 가세요.\" (Gehen Sie nach rechts.) \"한국어로 말해요.\" (Ich spreche auf Koreanisch.) Im Vergleich: 에 nennt das Ziel selbst, (으)로 betont die Richtung. Zu Fuß heißt nicht 발로, sondern 걸어서. Häufiger Fehler ist 지하철으로; nach ㄹ gilt 로."
+  "x": "로 steht nach Vokal oder ㄹ (지하철로), 으로 nach anderen Konsonanten (손으로). Es zeigt Richtung, Werkzeug, Mittel oder Material: \"지하철로 가요.\" (Ich fahre mit der U-Bahn.) \"오른쪽으로 가세요.\" (Gehen Sie bitte nach rechts.) \"한국어로 말해요.\" (Ich spreche auf Koreanisch.) Im Vergleich: 에 nennt das Ziel selbst, (으)로 betont die Richtung. Zu Fuß heißt nicht 발로, sondern 걸어서. Häufiger Fehler ist 지하철으로; nach ㄹ gilt 로. 쪽 endet auf ㄱ, daher 오른쪽으로.",
+  "mw": [
+   "Nach Vokal oder ㄹ nimmt man 로; 으로 gilt nur nach anderen Endkonsonanten.",
+   "Ein Nomen auf ㄱ wie 쪽 bekommt 으로: 오른쪽으로."
+  ],
+  "ow": {
+   "과": "과 bedeutet „und“ oder „mit“; es zeigt weder Richtung noch Mittel.",
+   "를": "를 markiert ein Objekt; Richtung oder Mittel braucht (으)로.",
+   "이": "이 markiert das Subjekt; Richtung oder Mittel braucht (으)로.",
+   "에게": "에게 markiert eine Person, die etwas empfängt, nicht eine Richtung oder ein Mittel.",
+   "로": "로 steht nach Vokal oder ㄹ; nach jedem anderen Endkonsonanten lautet die Form 으로.",
+   "으로": "으로 steht nach einem Endkonsonanten außer ㄹ; nach Vokal oder ㄹ braucht man 로.",
+   "와": "와 bedeutet „und“ oder „mit“; es zeigt weder Richtung noch Mittel.",
+   "한테": "한테 markiert eine Person, die etwas empfängt, nicht eine Richtung oder ein Mittel."
+  }
  },
  "to-ege-hante": {
   "t": "에게 / 한테 – an eine Person",
@@ -375,7 +491,20 @@
  },
  "more-than-boda": {
   "t": "보다 – als (Vergleich)",
-  "x": "보다 an das hängen, womit man vergleicht; es hat nur eine Form. Oft kommt 더 (mehr) oder 덜 (weniger) dazu: \"오늘이 어제보다 더 추워요.\" (Heute ist es kälter als gestern.) \"버스보다 지하철이 빨라요.\" (Die U-Bahn ist schneller als der Bus.) \"저는 여름보다 겨울이 좋아요.\" (Ich mag den Winter lieber als den Sommer.) 더 ist optional. Auf die Stellung achten: 보다 folgt dem Vergleichsmaßstab, A보다 B heißt also, B ist mehr als A."
+  "x": "보다 hängt man an das, womit man vergleicht; es hat nur eine Form. Oft kommt 더 (mehr) oder 덜 (weniger) dazu: \"오늘이 어제보다 더 추워요.\" (Heute ist es kälter als gestern.) \"버스보다 지하철이 빨라요.\" (Die U-Bahn ist schneller als der Bus.) \"저는 여름보다 겨울이 좋아요.\" (Ich mag den Winter lieber als den Sommer.) 더 ist optional. Achte auf die Stellung: A보다 B heißt, B ist mehr als A, nicht umgekehrt. Andere Partikeln wie 에게, 과 oder 를 können 보다 nicht ersetzen.",
+  "mw": [
+   "보다 hängt an dem, womit verglichen wird: 어제보다 heißt „als gestern“.",
+   "에게, 과 und 를 vergleichen nicht; für „als“ nimmt man 보다."
+  ],
+  "ow": {
+   "에게": "에게 markiert eine Person, die etwas empfängt; für einen Vergleich braucht man 보다.",
+   "과": "과 bedeutet „und“ oder „mit“; es verbindet Dinge, vergleicht sie aber nicht.",
+   "를": "를 markiert ein Objekt; der Maßstab eines Vergleichs bekommt 보다.",
+   "한테": "한테 markiert eine Person, die etwas empfängt; es kann nicht „als“ bedeuten.",
+   "을": "을 markiert ein Objekt; der Maßstab eines Vergleichs bekommt 보다.",
+   "의": "의 bedeutet „von“ und zeigt Besitz; es kann nicht „als“ ausdrücken.",
+   "께": "께 ist das ehrende „an“ für eine respektierte Person; es vergleicht nicht."
+  }
  },
  "formal-nida": {
   "t": "-ㅂ니다 / -습니다 – förmlich-höflich",
@@ -895,7 +1024,20 @@
  },
  "negation-ani": {
   "t": "N이 / 가 아니에요 – ist nicht",
-  "x": "Die Verneinung von 이에요 / 예요. Das Nomen bekommt 이 nach Konsonant, 가 nach Vokal, dann 아니에요: \"저는 학생이 아니에요.\" (Ich bin kein Student.) \"이건 제 가방이 아니에요.\" (Das ist nicht meine Tasche.) \"저 사람은 의사가 아니에요.\" (Die Person dort ist kein Arzt.) Zum Korrigieren 아니라: \"커피가 아니라 차예요.\" (Kein Kaffee, sondern Tee.) Nie 안 이에요. Schreibweise 아니에요, nicht 아니예요."
+  "x": "Die Verneinung von 이에요 / 예요. Das Nomen bekommt 이 nach Konsonant, 가 nach Vokal, dann 아니에요: \"저는 학생이 아니에요.\" (Ich bin kein Student.) \"이건 제 가방이 아니에요.\" (Das ist nicht meine Tasche.) \"저 사람은 의사가 아니에요.\" (Die Person dort ist kein Arzt.) Zum Korrigieren nimmt man 아니라: \"커피가 아니라 차예요.\" (Es ist kein Kaffee, sondern Tee.) Nie 안 이에요. Schreibweise: 아니에요, nicht 아니예요. Auf eine Frage 'nein' sagt man 아니요. 아니에요 heißt schon 'ist nicht', ein zusätzliches 안 ist unnötig.",
+  "mw": [
+   "Das Nomen vor 아니에요 bekommt 이 / 가, nicht 을 / 를.",
+   "Schreibe 아니에요, nicht 아니예요; 아니에요 ist die einzig richtige Schreibweise."
+  ],
+  "ow": {
+   "가": "가 steht nach einem Nomen, das auf einen Vokal endet; nach einem Endkonsonanten braucht man 이.",
+   "를": "를 markiert ein Objekt; vor 아니에요 braucht man die Subjektpartikel 이 / 가.",
+   "의": "의 bedeutet „von“ und verbindet zwei Nomen; es kann nicht vor 아니에요 stehen.",
+   "은": "은 markiert das Thema; direkt vor 아니에요 bekommt das Nomen 이 / 가.",
+   "이": "이 steht nach einem Nomen mit Endkonsonant; nach einem Vokal braucht man 가.",
+   "을": "을 markiert ein Objekt; vor 아니에요 braucht man die Subjektpartikel 이 / 가.",
+   "에": "에 markiert einen Ort oder eine Zeit, nicht das Nomen, das verneint wird."
+  }
  },
  "not-only-eul-ppundeoreo": {
   "t": "-(으)ㄹ뿐더러 – nicht nur … sondern auch",
