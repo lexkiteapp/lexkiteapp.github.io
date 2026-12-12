@@ -14,27 +14,27 @@
       theme: {
         extend: {
           colors: {
-            canvas: '#0E191C',
+            canvas: '#0F1C1D',
             ink: {
-              main: '#0F3D3E',
-              muted: '#4A6B6C',
-              subtle: '#789596',
-              light: '#A3B8B8',
+              main: '#E8F1F0',
+              muted: '#A9C0C2',
+              subtle: '#7F9A9C',
+              light: '#6C8587',
             },
             accent: {
               teal: '#4FD1C5',
-              tealSoft: '#E6F4F2',
-              tealDark: '#136A63',
-              coral: '#F2553B',
-              coralSoft: '#FDF1EE',
-              amber: '#E59819',
-              amberSoft: '#0E191C',
+              tealSoft: '#14403F',
+              tealDark: '#4FD1C5',
+              coral: '#FF8A75',
+              coralSoft: '#3A1F1C',
+              amber: '#F4BF40',
+              amberSoft: '#3A2E12',
             },
             card: {
-              bg: '#162528',
-              surface: '#122023',
-              border: '#EADEC8',
-              borderDark: '#DAC7AB',
+              bg: '#16282A',
+              surface: '#123536',
+              border: '#2B4547',
+              borderDark: '#3A5A5C',
             }
           },
           fontFamily: {
@@ -43,21 +43,22 @@
             mono: ['ui-monospace', 'monospace'],
           },
           boxShadow: {
-            'tactile': '0 2px 0 0 #EADEC8',
-            'tactile-md': '0 3px 0 0 #DAC7AB',
-            'tactile-btn': '0 3px 0 0 #136A63',
-            'tactile-coral': '0 3px 0 0 #B93822',
-            'tactile-amber': '0 3px 0 0 #B5740F',
+            'tactile': '0 2px 0 0 #2B4547',
+            'tactile-md': '0 3px 0 0 #3A5A5C',
+            'tactile-btn': '0 3px 0 0 #4FD1C5',
+            'tactile-coral': '0 3px 0 0 #7A2A1E',
+            'tactile-amber': '0 3px 0 0 #8A6A12',
           }
         }
       }
     }
   </script>
   <style>
+    .text-white{color:#0B2B2A!important}
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: #FBF7F1;
-      color: #0F3D3E;
+      background-color: #0F1C1D;
+      color: #E8F1F0;
       -webkit-font-smoothing: antialiased;
     }
     .material-symbols-rounded {
@@ -78,7 +79,7 @@
     }
   </style>
 </head>
-<body class="min-h-screen flex justify-center bg-[#122023] p-0 sm:py-6">
+<body class="min-h-screen flex justify-center bg-canvas p-0 sm:py-6">
   <!-- Mobile Container strictly 390px wide -->
   <main class="w-full max-w-[390px] bg-canvas min-h-screen relative flex flex-col shadow-xl sm:border border-card-border overflow-x-hidden">
     
@@ -197,7 +198,7 @@
         </div>
 
         <!-- The 5 Core Forms Grid (Reference Table) -->
-        <div class="border border-card-border rounded-xl divide-y divide-card-border overflow-hidden bg-[#162528] text-xs">
+        <div class="border border-card-border rounded-xl divide-y divide-card-border overflow-hidden bg-white text-xs">
           <!-- Form Header -->
           <div class="grid grid-cols-12 bg-card-surface/60 px-2.5 py-1.5 font-mono text-[10px] font-bold text-ink-muted uppercase tracking-wider">
             <div class="col-span-3">Form</div>
@@ -383,13 +384,13 @@
         <div class="mt-2 space-y-2.5">
 
           <!-- 1. Present Simple (DEFAULT OPENED) -->
-          <div class="border-2 border-accent-teal/60 rounded-xl overflow-hidden bg-[#162528] shadow-sm">
+          <div class="border-2 border-accent-teal/60 rounded-xl overflow-hidden bg-white shadow-sm">
             <!-- Accordion Header -->
             <div class="px-3 py-2.5 bg-accent-tealSoft/50 flex items-center justify-between border-b border-accent-teal/20">
               <div class="flex items-center gap-2">
                 <span class="h-2 w-2 rounded-full bg-accent-teal"></span>
                 <span class="font-extrabold text-xs text-ink-main font-display">Present Simple</span>
-                <span class="text-[10px] font-mono px-1.5 py-0.2 bg-[#162528] rounded text-accent-tealDark border border-accent-teal/20">Habitual / Fact</span>
+                <span class="text-[10px] font-mono px-1.5 py-0.2 bg-white rounded text-accent-tealDark border border-accent-teal/20">Habitual / Fact</span>
               </div>
               <div class="flex items-center gap-1">
                 <button type="button" class="min-h-[32px] min-w-[32px] flex items-center justify-center text-accent-tealDark hover:bg-accent-teal/20 rounded-lg" aria-label="Listen to Present Simple">
@@ -408,11 +409,11 @@
                   <span class="text-accent-coral font-bold font-sans">he/she/it: goes</span>
                 </div>
                 <div class="grid grid-cols-5 gap-1 text-center font-mono text-[11px]">
-                  <div class="bg-[#162528] p-1 rounded border border-card-border/80">
+                  <div class="bg-white p-1 rounded border border-card-border/80">
                     <span class="text-[9px] block text-ink-subtle">I</span>
                     <strong class="font-bold text-ink-main">go</strong>
                   </div>
-                  <div class="bg-[#162528] p-1 rounded border border-card-border/80">
+                  <div class="bg-white p-1 rounded border border-card-border/80">
                     <span class="text-[9px] block text-ink-subtle">you</span>
                     <strong class="font-bold text-ink-main">go</strong>
                   </div>
@@ -420,11 +421,11 @@
                     <span class="text-[9px] block text-amber-700 font-bold">he/she/it</span>
                     <strong class="font-black text-amber-900">goes</strong>
                   </div>
-                  <div class="bg-[#162528] p-1 rounded border border-card-border/80">
+                  <div class="bg-white p-1 rounded border border-card-border/80">
                     <span class="text-[9px] block text-ink-subtle">we</span>
                     <strong class="font-bold text-ink-main">go</strong>
                   </div>
-                  <div class="bg-[#162528] p-1 rounded border border-card-border/80">
+                  <div class="bg-white p-1 rounded border border-card-border/80">
                     <span class="text-[9px] block text-ink-subtle">they</span>
                     <strong class="font-bold text-ink-main">go</strong>
                   </div>
@@ -487,7 +488,7 @@
           </div>
 
           <!-- 2. Present Continuous (Collapsed Preview) -->
-          <div class="border border-card-border rounded-xl overflow-hidden bg-[#162528] hover:border-card-borderDark transition-colors">
+          <div class="border border-card-border rounded-xl overflow-hidden bg-white hover:border-card-borderDark transition-colors">
             <div class="px-3 py-2.5 flex items-center justify-between cursor-pointer">
               <div class="flex items-center gap-2">
                 <span class="h-2 w-2 rounded-full bg-ink-light"></span>
@@ -502,7 +503,7 @@
           </div>
 
           <!-- 3. Present Perfect Simple (Collapsed Preview with Stative Note) -->
-          <div class="border border-card-border rounded-xl overflow-hidden bg-[#162528] hover:border-card-borderDark transition-colors">
+          <div class="border border-card-border rounded-xl overflow-hidden bg-white hover:border-card-borderDark transition-colors">
             <div class="px-3 py-2.5 flex items-center justify-between cursor-pointer">
               <div class="flex items-center gap-2">
                 <span class="h-2 w-2 rounded-full bg-ink-light"></span>
@@ -517,7 +518,7 @@
           </div>
 
           <!-- 4. Present Perfect Continuous (Collapsed Preview) -->
-          <div class="border border-card-border rounded-xl overflow-hidden bg-[#162528] hover:border-card-borderDark transition-colors">
+          <div class="border border-card-border rounded-xl overflow-hidden bg-white hover:border-card-borderDark transition-colors">
             <div class="px-3 py-2.5 flex items-center justify-between cursor-pointer">
               <div class="flex items-center gap-2">
                 <span class="h-2 w-2 rounded-full bg-ink-light"></span>
