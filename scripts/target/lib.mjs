@@ -82,7 +82,7 @@ const VCLASS = { ichidan: /[いきしちにひみりぎじびぴえけせてで�
 // cấp CEFR của từ lõi es/fr/pt suy từ hạng tần suất rank (không gõ tay)
 export const CEFR_TLS = new Set(['es', 'fr', 'pt']);
 export const cefrOfRank = r => r <= 800 ? 'A1' : r <= 1800 ? 'A2' : r <= 4000 ? 'B1' : r <= 8000 ? 'B2' : r <= 14000 ? 'C1' : 'C2';
-export const FIELDS = ['word', 'pos', 'gender', 'plural', 'unc', 'h', 'kana', 'romaji', 'pitch', 'jlpt', 'vclass', 'aclass', 'pron', 'romaja', 'topik', 'conj', 'hanja', 'pronX', 'pinyin', 'ipa', 'emoji', 'img', 'gl', 'ex', 'exForm', 'rank', 'cefr', 'qa'];
+export const FIELDS = ['word', 'pos', 'gender', 'plural', 'unc', 'h', 'kana', 'romaji', 'pitch', 'jlpt', 'vclass', 'aclass', 'pron', 'romaja', 'topik', 'conj', 'hanja', 'pronX', 'pinyin', 'ipa', 'emoji', 'img', 'gl', 'ex', 'exForm', 'exTr', 'rank', 'cefr', 'qa'];
 /** Trường SINH từ chữ theo bảng (một quy ước, không tin người soạn): hangul (ko) → pron/romaja/ipa bằng ko-hangul.mjs (giữ pronX hợp lệ của người soạn).
  *  Giá trị người soạn lệch → qa.<trường>Ai (gắn cờ, giám khảo/soát tay xem). Trả mục mới; chữ không hợp lệ → giữ nguyên để validate() báo lỗi. */
 export function derive(e, tl) {
@@ -175,6 +175,21 @@ export function validate(deck, o = {}) {
     else if ((R.lint || []).some(re => re.test(ex[tl]))) bad('câu ví dụ lệch chuẩn ' + (deck.variant || tl) + ' (vosotros/leísmo/từ vùng): ' + ex[tl]);
     if (R.end && ex[tl] && !R.end.test(ex[tl])) bad('câu ví dụ chính phải ở thể lịch sự (ja です/ます + 。/？ · ko 해요체 …요./…요?): ' + ex[tl]);
     if (R.mix && ex[tl] && R.mix.informal.test(ex[tl]) && R.mix.formal.test(ex[tl])) bad('trộn thân mật/trang trọng (tu + vous) trong một câu: ' + ex[tl]);
+    // exTr: câu ví dụ có bản dịch đủ ngôn ngữ (parity PSTD.extr) – ex[tl] + ex.en giữ nguyên, thêm mọi ngôn ngữ nghĩa còn lại; đúng chữ viết, không lẫn tiếng Việt
+    if (w.exTr !== undefined) {
+      const T = w.exTr;
+      if (!T || typeof T !== 'object' || Array.isArray(T) || Object.values(T).some(x => typeof x !== 'string' || !x.trim())) bad('exTr phải là {ngôn ngữ: chuỗi không rỗng}');
+      else {
+        const want = new Set([tl, ...MEAN_LANGS]);
+        for (const L of want) if (!T[L]) bad('exTr thiếu ' + L);
+        for (const L of Object.keys(T)) if (!want.has(L)) bad('exTr ngôn ngữ lạ ' + L);
+        if (ex[tl] && T[tl] !== ex[tl]) bad('exTr.' + tl + ' phải = ex.' + tl);
+        if (ex.en && T.en !== ex.en) bad('exTr.en phải = ex.en');
+        for (const [L, re] of Object.entries(SCRIPT)) if (T[L] && L !== tl && !re.test(T[L])) bad('exTr.' + L + ' sai chữ viết: ' + T[L]);
+        for (const L of Object.keys(T)) if (L !== 'vi' && L !== tl && VI_ONLY.test(T[L])) bad('exTr lẫn tiếng Việt ở ' + L);
+        if (T.vi && ex.en && T.vi.trim().toLowerCase() === ex.en.trim().toLowerCase()) bad('exTr.vi = câu tiếng Anh');
+      }
+    }
     if (w.exForm !== undefined && (!w.exForm || w.exForm.toLowerCase() === String(w.word).toLowerCase())) bad('exForm thừa');
     if (w.img !== undefined) { if (!/^[a-z][a-z' -]*#[a-z]+$/.test(w.img)) bad('img sai dạng'); else if (o.img && !o.img.has(w.img)) bad('img không có trong content/lexicon/img.json: ' + w.img); }
   }
