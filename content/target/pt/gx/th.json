@@ -1,231 +1,231 @@
 {
  "ser-identity": {
   "t": "Ser: ตัวตนและอาชีพ",
-  "x": "\"ser\" แปลว่า 'เป็น' ใช้บอกตัวตน อาชีพ สัญชาติ และลักษณะถาวร: \"eu sou\", \"você é\", \"nós somos\", \"eles são\" ไม่ใช้คำนำหน้านามหน้าอาชีพ: \"Ela é médica\" ไม่ใช่ \"uma médica\" และห้ามใช้ \"estar\" ในกรณีนี้ ตัวอย่าง: \"Eu sou estudante.\", \"Ela é médica.\""
+  "x": "\"ser\" แปลว่า 'เป็น' ใช้กับตัวตน อาชีพ สัญชาติ และลักษณะถาวร: \"eu sou\", \"você é\", \"nós somos\", \"eles são\" ไม่ใช้บทนิยามหน้าอาชีพ: \"Ela é médica\" ไม่ใช่ \"uma médica\" ไม่ใช้ \"estar\" ในที่นี้ เพราะ \"estar\" ใช้กับสภาวะและที่ตั้ง ข้อผิดพลาดที่พบบ่อย: ใช้ \"estar\" กับอาชีพ เช่น \"Ela está médica\" ต้องพูดว่า \"Ela é médica\" เคล็ดลับ: \"ser\" ใช้บอกเวลาและถิ่นกำเนิดด้วย ตัวอย่าง: \"Eu sou estudante.\", \"Ela é médica.\", \"Nós somos de Hanói.\""
  },
  "ser-origin": {
   "t": "Ser + de: ที่มา",
-  "x": "ใช้ \"ser\" + \"de\" เพื่อบอกว่าใครมาจากที่ไหน: \"Eu sou do Brasil\", \"Ela é de Lisboa\" \"de\" รวมกับคำนำหน้านามของประเทศ: \"do Brasil\", \"da Argentina\", \"dos Estados Unidos\" ชื่อเมืองมักไม่มีคำนำหน้านาม ถามว่า \"De onde você é?\" ตัวอย่าง: \"Eu sou do Brasil.\", \"Eles são da Argentina.\""
+  "x": "ใช้ \"ser\" + \"de\" บอกว่าใครมาจากที่ไหน: \"Eu sou do Brasil\", \"Ela é de Lisboa\" \"de\" รวมกับบทนิยามของชื่อประเทศ: \"do Brasil\", \"da Argentina\", \"dos Estados Unidos\" ชื่อเมืองมักไม่มีบทนิยาม ถามว่า \"De onde você é?\" ข้อผิดพลาดที่พบบ่อย: ใช้ \"estar\" กับถิ่นกำเนิด เช่น \"Eu estou do Brasil\" ต้องพูดว่า \"Eu sou do Brasil\" เพราะถิ่นกำเนิดเป็นข้อเท็จจริงที่คงอยู่ เคล็ดลับ: สัญชาติใช้ \"ser\" เช่นกัน: \"Ela é brasileira\" ตัวอย่าง: \"Eu sou do Brasil.\", \"Eles são da Argentina.\", \"Você é de São Paulo?\""
  },
  "estar-location": {
   "t": "Estar: ที่ตั้ง",
-  "x": "\"estar\" บอกว่าสิ่งของหรือคนอยู่ที่ไหนในขณะนั้น: \"eu estou\", \"você está\", \"nós estamos\", \"eles estão\" ใช้กับที่ตั้งแม้ว่าจะอยู่ประจำก็ตาม รวมกับ \"em\": \"na mesa\", \"em casa\" คำถาม: \"Onde você está?\" ตัวอย่าง: \"O livro está na mesa.\", \"Meus pais estão em casa.\""
+  "x": "\"estar\" บอกว่าคนหรือสิ่งของอยู่ที่ไหนในขณะนี้: \"eu estou\", \"você está\", \"nós estamos\", \"eles estão\" ใช้บอกที่ตั้งแม้ที่นั้นจะคงที่ ใช้ร่วมกับ \"em\": \"na mesa\", \"em casa\" คำถาม: \"Onde você está?\" ข้อผิดพลาดที่พบบ่อย: ใช้ \"ser\" กับที่อยู่ของสิ่งของ เช่น \"O livro é na mesa\" ต้องพูดว่า \"O livro está na mesa\" เคล็ดลับ: เหตุการณ์เป็นข้อยกเว้นและใช้ \"ser\": \"A festa é em casa\" ตัวอย่าง: \"O livro está na mesa.\", \"Meus pais estão em casa.\", \"Onde você está agora?\""
  },
  "estar-state": {
   "t": "Estar: สภาวะและความรู้สึก",
-  "x": "\"estar\" บรรยายสภาวะและความรู้สึกชั่วคราว: \"Eu estou cansado\", \"Ela está feliz\" เทียบกับ \"ser\" ที่ใช้กับลักษณะถาวร ความหิว ความกระหาย ความหนาว และความกลัวใช้ \"estar com\": \"Nós estamos com fome\" คำคุณศัพท์ต้องสอดคล้องกับประธาน ตัวอย่าง: \"Eu estou cansado hoje.\", \"Nós estamos com fome.\""
+  "x": "\"estar\" บรรยายสภาวะและความรู้สึกชั่วคราว: \"Eu estou cansado\", \"Ela está feliz\" เทียบกับ \"ser\" ที่ใช้กับลักษณะถาวร: \"Ela é alta\" ความหิว กระหาย หนาว และกลัว ใช้ \"estar com\": \"Nós estamos com fome\" คำคุณศัพท์ต้องสอดคล้องกับประธาน: \"Ela está cansada\" ข้อผิดพลาดที่พบบ่อย: ลืม \"com\" เช่น \"Eu estou fome\" ต้องพูดว่า \"Eu estou com fome\" เคล็ดลับ: \"estar com\" ใช้กับ \"sono\", \"pressa\" และ \"calor\" ได้ด้วย ตัวอย่าง: \"Eu estou cansado hoje.\", \"Nós estamos com fome.\", \"Ela está com frio.\""
  },
  "ter-have": {
   "t": "Ter: การครอบครอง",
-  "x": "\"ter\" แปลว่า 'มี': \"eu tenho\", \"você tem\", \"nós temos\", \"eles têm\" (พหูพจน์มีเครื่องหมาย circumflex ส่วนเอกพจน์ไม่มี) ใช้บอกการเป็นเจ้าของและครอบครัว ปฏิเสธ: \"Eu não tenho carro\" ตัวอย่าง: \"Eu tenho dois irmãos.\", \"Ela tem um carro novo.\""
+  "x": "\"ter\" แปลว่า 'มี': \"eu tenho\", \"você tem\", \"nós temos\", \"eles têm\" (พหูพจน์มีเครื่องหมายเซอร์คัมเฟล็กซ์ เอกพจน์ไม่มี) ใช้บอกความเป็นเจ้าของและครอบครัว ปฏิเสธ: \"Eu não tenho carro\" อย่าสับสนกับ \"ser\" หรือ \"estar\" ซึ่งไม่เคยใช้บอกความเป็นเจ้าของ ข้อผิดพลาดที่พบบ่อย: เขียนพหูพจน์โดยไม่มีเซอร์คัมเฟล็กซ์ เช่น \"eles tem\" ต้องเขียนว่า \"eles têm\" เคล็ดลับ: \"ter que\" + กริยาช่องแรก (infinitive) แสดงความจำเป็น: \"Eu tenho que estudar\" ตัวอย่าง: \"Eu tenho dois irmãos.\", \"Ela tem um carro novo.\", \"Eles têm uma casa grande.\""
  },
  "ter-age": {
   "t": "Ter: อายุ",
-  "x": "ภาษาโปรตุเกสบอกอายุด้วย \"ter\" (มี) ไม่ใช้ \"ser\": \"Meu irmão tem dez anos\" ถามว่า \"Quantos anos você tem?\" คำว่า \"anos\" ต้องอยู่ในประโยคเสมอ ผู้พูดภาษาอังกฤษที่พูดว่า 'I am 25' ต้องเปลี่ยนเป็น 'ฉันมี 25 ปี' ตัวอย่าง: \"Eu tenho vinte e cinco anos.\", \"Quantos anos você tem?\""
+  "x": "ภาษาโปรตุเกสบอกอายุด้วย \"ter\" ('มี') ไม่ใช้ \"ser\" เด็ดขาด: \"Meu irmão tem dez anos\" ถามว่า \"Quantos anos você tem?\" คำว่า \"anos\" ต้องอยู่ในประโยคเสมอ 'ฉันอายุ 25' จึงตรงตัวว่า 'ฉันมี 25 ปี' ข้อผิดพลาดที่พบบ่อย: ใช้ \"ser\" กับอายุ เช่น \"Eu sou vinte e cinco anos\" ต้องพูดว่า \"Eu tenho vinte e cinco anos\" เคล็ดลับ: ทารกให้นับเป็นเดือน: \"Ela tem seis meses\" ตัวอย่าง: \"Eu tenho vinte e cinco anos.\", \"Quantos anos você tem?\", \"Meu filho tem três anos.\""
  },
  "definite-articles": {
   "t": "คำนำหน้านามเฉพาะเจาะจง: o, a, os, as",
-  "x": "\"o\" (เพศชาย), \"a\" (เพศหญิง), \"os\" และ \"as\" (พหูพจน์) แปลว่า 'นั้น' และต้องสอดคล้องกับคำนาม ภาษาโปรตุเกสใช้คำเหล่านี้หน้าคำแสดงความเป็นเจ้าของและกับแนวคิดทั่วไปด้วย: \"O meu irmão\", \"Eu gosto da música\" อย่าละไว้แบบภาษาอังกฤษ ตัวอย่าง: \"O livro está aqui.\", \"As meninas estão na escola.\""
+  "x": "\"o\" (เพศชาย), \"a\" (เพศหญิง), \"os\" และ \"as\" (พหูพจน์) แปลว่า 'นั้น/นี้' และสอดคล้องกับคำนาม ภาษาโปรตุเกสใช้ก่อนคำแสดงความเป็นเจ้าของและความคิดทั่วไปด้วย: \"O meu irmão\", \"Eu gosto da música\" อย่าตัดทิ้งแบบภาษาอังกฤษ ในบราซิลบทนิยามก่อนคำแสดงความเป็นเจ้าของเป็นทางเลือก จึงพูด \"meu irmão\" ได้ ข้อผิดพลาดที่พบบ่อย: ไม่รวม \"de\" + \"a\" เช่น \"gosto de a música\" ต้องพูดว่า \"gosto da música\" เคล็ดลับ: คำนามนามธรรมที่เป็นประธานต้องมีบทนิยาม: \"A vida é boa\" ตัวอย่าง: \"O livro está aqui.\", \"As meninas estão na escola.\", \"A vida é boa.\""
  },
  "indefinite-articles": {
   "t": "คำนำหน้านามไม่เจาะจง: um, uma",
-  "x": "\"um\" (เพศชาย) และ \"uma\" (เพศหญิง) แปลว่า 'หนึ่ง' ส่วนพหูพจน์ \"uns\" และ \"umas\" แปลว่า 'บางส่วน' ใช้แนะนำสิ่งใหม่: \"Eu tenho um cachorro\" หลัง \"em\" จะรวมเสียงกัน: \"num\", \"numa\" ตัวอย่าง: \"Ela comprou uma bolsa.\", \"Ele mora em uma cidade pequena.\""
+  "x": "\"um\" (เพศชาย) และ \"uma\" (เพศหญิง) แปลว่า 'หนึ่ง' พหูพจน์ \"uns\" และ \"umas\" แปลว่า 'บาง' ใช้แนะนำสิ่งใหม่: \"Eu tenho um cachorro\" หลัง \"em\" จะรวมกัน: \"num\", \"numa\" ข้อผิดพลาดที่พบบ่อย: ใช้เพศผิด เช่น \"um bolsa\" ต้องพูดว่า \"uma bolsa\" เคล็ดลับ: หลัง \"ser\" อาชีพไม่ใช้บทนิยาม แต่ถ้ามีคำคุณศัพท์ก็ต้องใส่: \"Ele é professor\", \"Ele é um professor ótimo\" ตัวอย่าง: \"Ela comprou uma bolsa.\", \"Ele mora em uma cidade pequena.\", \"Eu tenho uns amigos aqui.\""
  },
  "gender-agreement": {
   "t": "การสอดคล้องของเพศ",
-  "x": "คำนามทุกคำเป็นเพศชายหรือเพศหญิง และคำนำหน้านามกับคำคุณศัพท์ต้องสอดคล้องกัน คำนามลงท้าย -o ส่วนใหญ่เป็นเพศชาย ลงท้าย -a เป็นเพศหญิง: \"o carro novo\", \"a casa bonita\" คำคุณศัพท์ลงท้าย -o เปลี่ยนเป็น -a ส่วนที่ลงท้าย -e หรือ -l มีรูปเดียว: \"grande\", \"azul\" ระวังข้อยกเว้น เช่น \"o mapa\", \"a mão\" ตัวอย่าง: \"A casa é bonita.\", \"O carro é novo.\""
+  "x": "คำนามทุกคำเป็นเพศชายหรือหญิง และบทนิยามกับคำคุณศัพท์ต้องสอดคล้องกัน คำนามลงท้าย -o ส่วนใหญ่เป็นเพศชาย ลงท้าย -a เป็นเพศหญิง: \"o carro novo\", \"a casa bonita\" คำคุณศัพท์ลงท้าย -o เปลี่ยนเป็น -a ส่วนที่ลงท้าย -e หรือ -l มีรูปเดียว: \"grande\", \"azul\" ระวังข้อยกเว้น เช่น \"o mapa\", \"a mão\" ข้อผิดพลาดที่พบบ่อย: ทำให้ \"mapa\" เป็นเพศหญิงเพราะลงท้าย -a เช่น \"a mapa\" ต้องพูดว่า \"o mapa\" เคล็ดลับ: คำนามลงท้าย -ção และ -dade เป็นเพศหญิง: \"a lição\", \"a cidade\" ตัวอย่าง: \"A casa é bonita.\", \"O carro é novo.\", \"O mapa é grande.\""
  },
  "plural-s": {
   "t": "พหูพจน์: -s, -es, -ões",
-  "x": "เติม -s หลังสระ: \"livro, livros\" เติม -es หลัง r, z หรือ s: \"flor, flores\"; \"lugar, lugares\" คำลงท้าย -ão เปลี่ยนไม่แน่นอน: \"mão, mãos\", \"pão, pães\", \"lição, lições\" คำลงท้าย -l เปลี่ยนรูป: \"animal, animais\" คำนำหน้านามและคำคุณศัพท์ก็เป็นพหูพจน์ด้วย ตัวอย่าง: \"Eu tenho dois livros.\", \"Ela comprou três flores.\""
+  "x": "เติม -s หลังสระ: \"livro, livros\" เติม -es หลัง r, z หรือ s: \"flor, flores\"; \"lugar, lugares\" คำลงท้าย -ão ต่างกันไป: \"mão, mãos\", \"pão, pães\", \"lição, lições\" คำลงท้าย -l เปลี่ยนรูป: \"animal, animais\" บทนิยามและคำคุณศัพท์ก็เป็นพหูพจน์ด้วย ข้อผิดพลาดที่พบบ่อย: ใช้คำนามเอกพจน์หลังตัวเลข เช่น \"dois livro\" ต้องพูดว่า \"dois livros\" เคล็ดลับ: คำลงท้าย -m เปลี่ยนเป็น -ns: \"homem, homens\" ตัวอย่าง: \"Eu tenho dois livros.\", \"Ela comprou três flores.\", \"Os homens são altos.\""
  },
  "pres-ar": {
   "t": "ปัจจุบัน: กริยาลงท้าย -ar",
-  "x": "ตัด -ar ออกแล้วเติม -o, -a, -amos, -am: \"falar\" เป็น \"eu falo\", \"você fala\", \"nós falamos\", \"eles falam\" ใช้กับนิสัยและข้อเท็จจริง และใช้กับปัจจุบันอันใกล้ด้วย: \"Ela trabalha num banco\" ตัวอย่าง: \"Eu falo português.\", \"Nós estudamos à noite.\""
+  "x": "ตัด -ar ออกแล้วเติม -o, -a, -amos, -am: \"falar\" เป็น \"eu falo\", \"você fala\", \"nós falamos\", \"eles falam\" ใช้กับนิสัย ข้อเท็จจริง และสิ่งที่กำลังเกิดขึ้น และใช้กับปัจจุบันอันใกล้ได้: \"Ela trabalha num banco\" เทียบกับกริยากลุ่ม -er ที่ลงท้าย \"-emos\" เช่น \"nós comemos\" ข้อผิดพลาดที่พบบ่อย: ใช้กริยารูป infinitive ต่อจากประธาน เช่น \"Eu falar português\" ต้องพูดว่า \"Eu falo português\" เคล็ดลับ: \"a gente\" ใช้รูปเดียวกับ \"você\": \"a gente fala\" ตัวอย่าง: \"Eu falo português.\", \"Nós estudamos à noite.\", \"Eles falam inglês.\""
  },
  "pres-er": {
   "t": "ปัจจุบัน: กริยาลงท้าย -er",
-  "x": "ตัด -er ออกแล้วเติม -o, -e, -emos, -em: \"comer\" เป็น \"eu como\", \"você come\", \"nós comemos\", \"eles comem\" รูปแบบเดียวกันกับ \"beber\", \"aprender\", \"vender\" อย่าสับสน \"-emos\" กับ \"-amos\" ของกริยา -ar ตัวอย่าง: \"Eu como arroz todo dia.\", \"Nós aprendemos português.\""
+  "x": "ตัด -er ออกแล้วเติม -o, -e, -emos, -em: \"comer\" เป็น \"eu como\", \"você come\", \"nós comemos\", \"eles comem\" \"beber\", \"aprender\", \"vender\" ก็ใช้แบบเดียวกัน อย่าสับสน \"-emos\" กับ \"-amos\" ของกลุ่ม -ar ข้อผิดพลาดที่พบบ่อย: ใช้ท้ายคำแบบ -ar เช่น \"nós comamos\" ต้องพูดว่า \"nós comemos\" เคล็ดลับ: สระ -e- เท่านั้นที่บอกกลุ่ม ดังนั้น \"você come\" และ \"eles comem\" ต่างจาก \"você fala\" และ \"eles falam\" ตัวอย่าง: \"Eu como arroz todo dia.\", \"Nós aprendemos português.\", \"Ela bebe água.\""
  },
  "pres-ir": {
   "t": "ปัจจุบัน: กริยาลงท้าย -ir",
-  "x": "ตัด -ir ออกแล้วเติม -o, -e, -imos, -em: \"abrir\" เป็น \"eu abro\", \"você abre\", \"nós abrimos\", \"eles abrem\" ต่างจากกริยา -er เพียงรูป \"nós\" (\"-imos\") กริยาบางตัวเปลี่ยนรากศัพท์: \"eu durmo\" ตัวอย่าง: \"Eu abro a janela.\", \"Ela parte cedo.\""
+  "x": "ตัด -ir ออกแล้วเติม -o, -e, -imos, -em: \"abrir\" เป็น \"eu abro\", \"você abre\", \"nós abrimos\", \"eles abrem\" ต่างจากกริยากลุ่ม -er เฉพาะรูป \"nós\" (\"-imos\") กริยาบางตัวเปลี่ยนก้านคำ: \"eu durmo\" ข้อผิดพลาดที่พบบ่อย: ใช้ท้ายคำแบบ -er กับกริยากลุ่ม -ir เช่น \"nós abremos\" ต้องพูดว่า \"nós abrimos\" เคล็ดลับ: \"dormir\" เปลี่ยนเฉพาะรูป \"eu\": \"eu durmo\" แต่ \"você dorme\", \"nós dormimos\" ตัวอย่าง: \"Eu abro a janela.\", \"Ela parte cedo.\", \"Nós dormimos tarde.\""
  },
  "pres-ir-irregular": {
   "t": "Ir: ปัจจุบัน",
-  "x": "\"ir\" แปลว่า 'ไป' เป็นกริยาไม่ปกติ: \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\" ใช้ \"a\" บอกทิศทาง: \"vou ao mercado\", \"vai à escola\" ในภาษาพูด \"ir\" + \"em\" ผิด ให้พูดว่า \"ir a\" หรือ \"ir para\" ตัวอย่าง: \"Eu vou ao mercado.\", \"Ela vai à escola de ônibus.\""
+  "x": "\"ir\" แปลว่า 'ไป' เป็นกริยาไม่ปกติ: \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\" ใช้ \"a\" บอกทิศทาง: \"vou ao mercado\", \"vai à escola\" เทียบกับ \"estar\" ที่บอกที่ตั้ง: \"Eu estou em casa\" แต่ \"Eu vou para casa\" ข้อผิดพลาดที่พบบ่อย: ในภาษาที่พิถีพิถัน \"ir\" + \"em\" ผิด เช่น \"Eu vou em casa\" ต้องใช้ \"ir a\" หรือ \"ir para\" เคล็ดลับ: \"ir\" + infinitive แสดงอนาคตอันใกล้: \"Eu vou estudar\" ตัวอย่าง: \"Eu vou ao mercado.\", \"Ela vai à escola de ônibus.\""
  },
  "pres-fazer": {
   "t": "Fazer: ปัจจุบัน",
-  "x": "\"fazer\" แปลว่า 'ทำ' หรือ 'สร้าง': \"eu faço\" (มี cedilla), \"você faz\", \"nós fazemos\", \"eles fazem\" ปรากฏในสำนวนบอกอากาศและเวลาด้วย: \"faz frio\", \"faz dois anos\" ตัวอย่าง: \"Eu faço café todas as manhãs.\", \"O que você faz aos domingos?\""
+  "x": "\"fazer\" แปลว่า 'ทำ': \"eu faço\" (มีเซดิลลา), \"você faz\", \"nós fazemos\", \"eles fazem\" ใช้ในสำนวนอากาศและเวลาด้วย: \"faz frio\", \"faz dois anos\" เทียบกับคนที่รู้สึกหนาวซึ่งใช้ \"estar com\": \"Eu estou com frio\" ข้อผิดพลาดที่พบบ่อย: ทำบุรุษที่หนึ่งให้เป็นรูปปกติ เช่น \"eu fazo\" ต้องพูดว่า \"eu faço\" เคล็ดลับ: \"faz\" + เวลา + \"que\" บอกว่านานเท่าไร: \"Faz dois anos que moro aqui\" ตัวอย่าง: \"Eu faço café todas as manhãs.\", \"O que você faz aos domingos?\""
  },
  "pres-poder": {
   "t": "Poder: ปัจจุบัน",
-  "x": "\"poder\" แปลว่า 'สามารถ' หรือ 'ได้': \"eu posso\", \"você pode\", \"nós podemos\", \"eles podem\" กริยาตัวถัดไปคงเป็นรูป infinitive: \"Posso entrar?\" ใช้แสดงความสามารถ การอนุญาต และการขอร้องอย่างสุภาพ ตัวอย่าง: \"Eu posso ajudar você.\", \"Nós podemos sair agora.\""
+  "x": "\"poder\" แปลว่า 'สามารถ' หรือ 'ได้': \"eu posso\", \"você pode\", \"nós podemos\", \"eles podem\" กริยาตัวถัดไปคงรูป infinitive: \"Posso entrar?\" ใช้แสดงความสามารถ การอนุญาต และการขอร้องอย่างสุภาพ ข้อผิดพลาดที่พบบ่อย: ผันกริยาทั้งสองตัว เช่น \"Eu posso ajudo\" ต้องพูดว่า \"Eu posso ajudar\" ไม่ใช่ \"Eu posso ajudo\" เคล็ดลับ: ถ้าจะขออย่างนุ่มนวลกว่านั้นใช้ \"poderia\": \"Você poderia repetir?\" ตัวอย่าง: \"Eu posso ajudar você.\", \"Nós podemos sair agora.\", \"Vocês podem esperar aqui.\""
  },
  "pres-querer": {
   "t": "Querer: ปัจจุบัน",
-  "x": "\"querer\" แปลว่า 'ต้องการ': \"eu quero\", \"você quer\", \"nós queremos\", \"eles querem\" ใช้กับคำนามหรือ infinitive: \"Eu quero um copo de água\", \"Ela quer viajar\" ถ้าต้องการสุภาพ ให้ใช้ \"queria\" แทน (ดูหัวข้อการขออย่างสุภาพ) ตัวอย่าง: \"Eu quero um copo de água.\", \"Nós queremos comer pizza.\""
+  "x": "\"querer\" แปลว่า 'ต้องการ': \"eu quero\", \"você quer\", \"nós queremos\", \"eles querem\" ใช้กับคำนามหรือ infinitive: \"Eu quero um copo de água\", \"Ela quer viajar\" เพื่อความสุภาพให้ใช้ \"queria\" แทน (ดูการขออย่างสุภาพ) ฟังนุ่มกว่า 'ฉันต้องการ' ข้อผิดพลาดที่พบบ่อย: เติม \"de\" หน้า infinitive เช่น \"Eu quero de viajar\" ต้องพูดว่า \"Eu quero viajar\" ไม่ใช่ \"Eu quero de viajar\" เคล็ดลับ: ประโยคคำถามใช้กริยาเดิม: \"Você quer café?\" ตัวอย่าง: \"Eu quero um copo de água.\", \"Nós queremos comer pizza.\""
  },
  "negation-nao": {
   "t": "การปฏิเสธ: não",
-  "x": "วาง \"não\" ไว้หน้ากริยา: \"Eu não gosto de café\" ไม่มีกริยาช่วยแบบ 'do' ในภาษาอังกฤษ การปฏิเสธซ้อนเป็นเรื่องปกติ: \"Eu não vi ninguém\", \"Não tem nada\" คำตอบสั้น: \"Não, obrigado\" ตัวอย่าง: \"Ela não trabalha hoje.\", \"Nós não temos tempo.\""
+  "x": "วาง \"não\" ไว้หน้ากริยา: \"Eu não gosto de café\" ไม่มีกริยาช่วยแบบ 'do' ของภาษาอังกฤษ ปฏิเสธซ้อนเป็นเรื่องปกติ: \"Eu não vi ninguém\", \"Não tem nada\" คำตอบสั้น: \"Não, obrigado\" ข้อผิดพลาดที่พบบ่อย: วาง \"não\" หลังกริยา เช่น \"Eu gosto não\" ต้องพูดว่า \"Eu não gosto\" ไม่ใช่ \"Eu gosto não\" เคล็ดลับ: สรรพนามกรรมอยู่หลัง \"não\": \"Eu não te vi\" ตัวอย่าง: \"Ela não trabalha hoje.\", \"Nós não temos tempo.\", \"Eu não sei.\""
  },
  "yes-no-questions": {
   "t": "คำถามใช่/ไม่ใช่",
-  "x": "คงลำดับคำแบบประโยคบอกเล่าแล้วยกเสียงสูง หรือเติม \"?\": \"Você fala inglês?\" ไม่ต้องสลับตำแหน่งและไม่ต้องใช้กริยาช่วย ในภาษาพูดเติม \"né?\" ได้ ตอบด้วยกริยา: \"Falo, sim\" หรือ \"Não falo\" ตัวอย่าง: \"Você mora em São Paulo?\", \"Vocês gostam de música?\""
+  "x": "คงลำดับคำแบบประโยคบอกเล่าแล้วเพิ่มเสียงสูง หรือใส่ \"?\": \"Você fala inglês?\" ไม่ต้องสลับตำแหน่งและไม่ต้องมีกริยาช่วย ในภาษาพูดเติม \"né?\" ได้ ตอบด้วยกริยา: \"Falo, sim\" หรือ \"Não falo\" ข้อผิดพลาดที่พบบ่อย: สลับลำดับแบบภาษาอังกฤษ 'Do you speak' จนเป็น \"Fala você inglês?\" ต้องพูดว่า \"Você fala inglês?\" ไม่ใช่ \"Fala você inglês?\" เคล็ดลับ: ตอบ \"Sim\" คำเดียวก็ได้ แต่พูดกริยาซ้ำฟังเป็นธรรมชาติกว่า ตัวอย่าง: \"Você mora em São Paulo?\", \"Vocês gostam de música?\""
  },
  "question-words": {
   "t": "คำถาม: o que, onde, quem",
-  "x": "\"o que\" แปลว่า 'อะไร', \"onde\" 'ที่ไหน', \"quem\" 'ใคร' วางไว้หน้าสุด: \"Onde você mora?\", \"O que você quer comer?\" ถ้า \"o que\" อยู่ท้ายคำถามจะเป็น \"o quê\" \"Quem\" ไม่เปลี่ยนรูปในพหูพจน์ ตัวอย่าง: \"Quem é aquele homem?\", \"Onde você está?\""
+  "x": "\"o que\" แปลว่า 'อะไร', \"onde\" 'ที่ไหน', \"quem\" 'ใคร' วางไว้หน้าสุด: \"Onde você mora?\", \"O que você quer comer?\" ท้ายคำถาม \"o que\" เป็น \"o quê\" \"Quem\" ไม่เปลี่ยนในพหูพจน์ ข้อผิดพลาดที่พบบ่อย: ลืมเครื่องหมายเซอร์คัมเฟล็กซ์ท้ายประโยค เช่น \"Você disse o que?\" ต้องพูดว่า \"Você disse o quê?\" ไม่ใช่ \"Você disse o que?\" เคล็ดลับ: \"onde\" ถามสถานที่ ส่วน \"aonde\" ใช้กับการเคลื่อนที่: \"Aonde você vai?\" ตัวอย่าง: \"Quem é aquele homem?\", \"Onde você está?\""
  },
  "question-words-2": {
   "t": "คำถาม: quando, como, por que, quanto",
-  "x": "\"quando\" 'เมื่อไร', \"como\" 'อย่างไร', \"por que\" 'ทำไม', \"quanto\" 'เท่าไร' \"Quanto\" สอดคล้องกับคำนาม: \"quantas horas\" เขียน \"por que\" เป็นสองคำในประโยคคำถาม: \"Por que você chora?\" ตอบด้วย \"porque\" ตัวอย่าง: \"Quando é a sua festa?\", \"Como você se chama?\""
+  "x": "\"quando\" 'เมื่อไร', \"como\" 'อย่างไร', \"por que\" 'ทำไม', \"quanto\" 'เท่าไร' \"Quanto\" สอดคล้องกับคำนาม: \"quantas horas\" เขียน \"por que\" เป็นสองคำในคำถาม: \"Por que você chora?\" ตอบด้วย \"porque\" ข้อผิดพลาดที่พบบ่อย: เขียน \"porque\" ในคำถาม เช่น \"Porque você chora?\" ต้องพูดว่า \"Por que você chora?\" ไม่ใช่ \"Porque você chora?\" เคล็ดลับ: ท้ายคำถามจะมีเครื่องหมายเน้นเสียง: \"Você saiu, por quê?\" ตัวอย่าง: \"Quando é a sua festa?\", \"Como você se chama?\""
  },
  "prep-em": {
   "t": "Em, no, na: สถานที่",
-  "x": "\"em\" แปลว่า 'ใน' 'บน' หรือ 'ที่' รวมกับคำนำหน้านามได้เป็น \"no\" (em + o), \"na\" (em + a), \"nos\", \"nas\" \"Eu moro em São Paulo\" ไม่มีคำนำหน้านามกับชื่อเมือง ส่วนประเทศและสถานที่ส่วนใหญ่ใช้ \"no\" หรือ \"na\": \"no Brasil\" ตัวอย่าง: \"O gato está no jardim.\", \"Ela trabalha na escola.\""
+  "x": "\"em\" แปลว่า 'ใน', 'บน' หรือ 'ที่' รวมกับบทนิยาม: \"no\" (em + o), \"na\" (em + a), \"nos\", \"nas\" \"Eu moro em São Paulo\" ไม่มีบทนิยามหน้าชื่อเมือง ใช้ \"no\" หรือ \"na\" กับประเทศและสถานที่ส่วนใหญ่: \"no Brasil\" ข้อผิดพลาดที่พบบ่อย: ไม่รวม \"em\" เช่น \"em o jardim\" ต้องพูดว่า \"no jardim\" ไม่ใช่ \"em o jardim\" เคล็ดลับ: \"em\" ใช้กับเดือนและพื้นผิวด้วย: \"em março\", \"na mesa\" ตัวอย่าง: \"O gato está no jardim.\", \"Ela trabalha na escola.\", \"Nós moramos no Brasil.\""
  },
  "prep-a-ao": {
   "t": "A, ao, à: ทิศทาง",
-  "x": "เมื่อใช้กับ \"ir\" ให้ใช้ \"a\" บอกจุดหมาย: \"vou a São Paulo\" ก่อนคำนำหน้านามจะรวมกัน: \"ao\" (a + o), \"à\" (a + a มี crase), \"aos\", \"às\" ในบราซิลใช้ \"ir para\" บ่อยเช่นกัน: \"vou para casa\" ตัวอย่าง: \"Eu vou ao banco.\", \"Ela vai à praia no sábado.\""
+  "x": "กับ \"ir\" ใช้ \"a\" บอกจุดหมาย: \"vou a São Paulo\" ก่อนบทนิยามจะรวมกัน: \"ao\" (a + o), \"à\" (a + a มีเครื่องหมายเครซ), \"aos\", \"às\" ในบราซิลนิยม \"ir para\" ด้วย: \"vou para casa\" ข้อผิดพลาดที่พบบ่อย: ลืมเครซก่อนคำนามเพศหญิงที่มีบทนิยาม เช่น \"Ela vai a praia\" ต้องพูดว่า \"Ela vai à praia\" ไม่ใช่ \"Ela vai a praia\" เคล็ดลับ: คำนามเพศชายใช้ \"ao\" ไม่ใช่ \"à\": \"ao banco\" ตัวอย่าง: \"Eu vou ao banco.\", \"Ela vai à praia no sábado.\""
  },
  "prep-de-do": {
   "t": "De, do, da: ความเป็นเจ้าของและที่มา",
-  "x": "\"de\" บอกความเป็นเจ้าของและที่มา และรวมกับคำนำหน้านามเป็น \"do\", \"da\", \"dos\", \"das\" ไม่มี 's: \"o livro do João\", \"a casa da minha avó\" ก่อนชื่อที่ไม่มีคำนำหน้านาม \"de\" อยู่เดี่ยว: \"o carro de Maria\" ตัวอย่าง: \"Este é o livro do João.\", \"O carro de Maria é azul.\""
+  "x": "\"de\" แสดงความเป็นเจ้าของและถิ่นกำเนิด และรวมกับบทนิยาม: \"do\", \"da\", \"dos\", \"das\" ไม่มี 's: \"o livro do João\", \"a casa da minha avó\" ก่อนชื่อที่ไม่มีบทนิยาม \"de\" อยู่ลำพัง: \"o carro de Maria\" ข้อผิดพลาดที่พบบ่อย: เลียนลำดับคำภาษาอังกฤษ เช่น \"João livro\" ต้องพูดว่า \"o livro do João\" ไม่ใช่ \"João livro\" เคล็ดลับ: ถิ่นกำเนิดใช้ \"ser de\": \"Nós somos de Hanói\" ตัวอย่าง: \"Este é o livro do João.\", \"O carro de Maria é azul.\", \"A casa da minha avó é grande.\""
  },
  "possessives": {
   "t": "คำแสดงความเป็นเจ้าของ: meu, minha, seu",
-  "x": "\"meu\", \"minha\", \"meus\", \"minhas\" สอดคล้องกับสิ่งที่เป็นเจ้าของ ไม่ใช่เจ้าของ ชาวบราซิลมักใช้คำนำหน้านามด้วย: \"o meu livro\" \"Seu\" อาจแปลว่า 'ของคุณ' 'ของเขา' หรือ 'ของเธอ' จึงมักใช้ \"dele\" หรือ \"dela\" เพื่อให้ชัดเจน ตัวอย่าง: \"Meu irmão é alto.\", \"Nossos amigos moram aqui.\""
+  "x": "\"meu\", \"minha\", \"meus\", \"minhas\" สอดคล้องกับสิ่งที่เป็นเจ้าของ ไม่ใช่ผู้เป็นเจ้าของ ชาวบราซิลมักใช้บทนิยามนำ: \"o meu livro\" \"Seu\" แปลได้ทั้ง 'ของคุณ', 'ของเขา' หรือ 'ของเธอ' จึงมักใช้ \"dele\" หรือ \"dela\" เพื่อความชัดเจน ข้อผิดพลาดที่พบบ่อย: ให้สอดคล้องกับผู้เป็นเจ้าของ เช่น \"meu irmã\" ต้องพูดว่า \"minha irmã\" ไม่ใช่ \"meu irmã\" เคล็ดลับ: \"nosso\", \"nossa\", \"nossos\", \"nossas\" ใช้กฎเดียวกัน: \"nossa casa\" ตัวอย่าง: \"Meu irmão é alto.\", \"Nossos amigos moram aqui.\", \"O carro dela é novo.\""
  },
  "demonstratives": {
   "t": "คำชี้เฉพาะ: este, esse, aquele",
-  "x": "\"este\" อยู่ใกล้ผู้พูด, \"esse\" ใกล้ผู้ฟัง, \"aquele\" ไกลจากทั้งสองฝ่าย สอดคล้องกันทั้งเพศและจำนวน: \"esta\", \"essa\", \"aquela\" ชาวบราซิลมักใช้ \"esse\" แทนทั้งสองกรณีที่อยู่ใกล้ในภาษาพูด ตัวอย่าง: \"Este livro é meu.\", \"Aquele homem é meu pai.\""
+  "x": "\"este\" อยู่ใกล้ผู้พูด, \"esse\" ใกล้ผู้ฟัง, \"aquele\" ไกลจากทั้งสอง สอดคล้องทั้งเพศและจำนวน: \"esta\", \"essa\", \"aquela\" ชาวบราซิลมักใช้ \"esse\" แทนทั้งสองกรณีใกล้ในภาษาพูด ข้อผิดพลาดที่พบบ่อย: ไม่สนใจเพศ เช่น \"este casa\" ต้องพูดว่า \"esta casa\" ไม่ใช่ \"este casa\" เคล็ดลับ: รวมกับ \"de\" และ \"em\" ได้: \"deste\", \"nessa\", \"naquele\" ตัวอย่าง: \"Este livro é meu.\", \"Aquele homem é meu pai.\", \"Essa casa é bonita.\""
  },
  "numbers-1-20": {
   "t": "ตัวเลข 1 ถึง 20",
-  "x": "\"um/uma, dois/duas, três, quatro, cinco, seis, sete, oito, nove, dez, onze, doze, treze, catorze, quinze, dezesseis, dezessete, dezoito, dezenove\" มีเพียง 1 และ 2 ที่เปลี่ยนตามเพศ: \"uma casa\", \"duas casas\" หลักร้อยก็สอดคล้องกันด้วย ตัวอย่าง: \"Eu tenho três gatos.\", \"Ela tem quinze anos.\""
+  "x": "\"um/uma, dois/duas, três, quatro, cinco, seis, sete, oito, nove, dez, onze, doze, treze, catorze, quinze, dezesseis, dezessete, dezoito, dezenove\" เฉพาะ 1 และ 2 เปลี่ยนตามเพศ: \"uma casa\", \"duas casas\" หลักร้อยก็สอดคล้องด้วย ข้อผิดพลาดที่พบบ่อย: ใช้รูปเพศชายกับคำนามเพศหญิง เช่น \"dois casas\" ต้องพูดว่า \"duas casas\" ไม่ใช่ \"dois casas\" เคล็ดลับ: ต่อจาก \"dezenove\" คือ \"vinte\" ตัวอย่าง: \"Eu tenho três gatos.\", \"Ela tem quinze anos.\", \"Nós temos duas filhas.\""
  },
  "telling-time": {
   "t": "การบอกเวลา",
-  "x": "ถามว่า \"Que horas são?\" ตอบด้วย \"ser\": \"É uma hora\" (เอกพจน์) แต่ \"São duas horas\" (พหูพจน์) เติม \"e meia\" สำหรับครึ่งชั่วโมง และ \"e quinze\" สำหรับสิบห้านาที เมื่อบอกเวลาที่ทำสิ่งใดใช้ \"às\": \"às sete horas\" แต่ \"à uma\" ตัวอย่าง: \"São duas horas.\", \"Eu acordo às sete horas.\""
+  "x": "ถามว่า \"Que horas são?\" ตอบด้วย \"ser\": \"É uma hora\" (เอกพจน์) แต่ \"São duas horas\" (พหูพจน์) เติม \"e meia\" สำหรับครึ่งชั่วโมง และ \"e quinze\" สำหรับสิบห้านาที ณ เวลาหนึ่งใช้ \"às\": \"às sete horas\" แต่ \"à uma\" ข้อผิดพลาดที่พบบ่อย: ใช้ \"é\" เอกพจน์กับชั่วโมงพหูพจน์ เช่น \"É duas horas\" ต้องพูดว่า \"São duas horas\" ไม่ใช่ \"É duas horas\" เคล็ดลับ: เที่ยงวันและเที่ยงคืนเป็นเอกพจน์: \"É meio-dia\" ตัวอย่าง: \"São duas horas.\", \"Eu acordo às sete horas.\""
  },
  "days-months": {
   "t": "วันในสัปดาห์และเดือน",
-  "x": "วันและเดือนในภาษาโปรตุเกสเขียนด้วยตัวพิมพ์เล็ก: \"segunda-feira\", \"março\" ใช้ \"em\" กับเดือน: \"em março\" \"Hoje é segunda-feira\" ใช้ \"ser\" วันในสัปดาห์ใช้คำนำหน้านามเมื่อพูดถึงสิ่งที่ทำเป็นประจำ: \"no sábado\", \"aos sábados\" ตัวอย่าง: \"Hoje é segunda-feira.\", \"Meu aniversário é em março.\""
+  "x": "วันและเดือนเขียนด้วยตัวพิมพ์เล็กในภาษาโปรตุเกส: \"segunda-feira\", \"março\" ใช้ \"em\" กับเดือน: \"em março\" \"Hoje é segunda-feira\" ใช้ \"ser\" วันในสัปดาห์มีบทนิยาม: \"no sábado\" คือวันใดวันหนึ่ง ส่วน \"aos sábados\" เป็นนิสัย ข้อผิดพลาดที่พบบ่อย: เขียนตัวพิมพ์ใหญ่แบบภาษาอังกฤษ เช่น \"em Março\" ต้องเขียนว่า \"em março\" ไม่ใช่ \"em Março\" เคล็ดลับ: \"sábado\" และ \"domingo\" ไม่มี \"-feira\" ตัวอย่าง: \"Hoje é segunda-feira.\", \"Meu aniversário é em março.\""
  },
  "prices": {
   "t": "ราคา: quanto custa?",
-  "x": "ถามว่า \"Quanto custa?\" สำหรับของชิ้นเดียว และ \"Quanto custam?\" สำหรับหลายชิ้น ส่วน \"Quanto é?\" ถามยอดรวม สกุลเงินคือ \"real\" พหูพจน์ \"reais\": \"cem reais\" ใช้ \"custa\" กับคำนามเอกพจน์ และ \"custam\" กับคำนามพหูพจน์ ตัวอย่าง: \"Quanto custa este café?\", \"Estes sapatos custam cem reais.\""
+  "x": "ถามของชิ้นเดียวด้วย \"Quanto custa?\" และหลายชิ้นด้วย \"Quanto custam?\" ส่วน \"Quanto é?\" ถามยอดรวม สกุลเงินคือ \"real\" พหูพจน์ \"reais\": \"cem reais\" กริยาสอดคล้องกับของที่ซื้อ: \"custa\" กับคำนามเอกพจน์ และ \"custam\" กับพหูพจน์ ข้อผิดพลาดที่พบบ่อย: ใช้ \"custa\" กับพหูพจน์ เช่น \"Quanto custa estes sapatos?\" ต้องพูดว่า \"Quanto custam estes sapatos?\" ไม่ใช่ \"Quanto custa estes sapatos?\" เคล็ดลับ: ราคาเขียน \"R$ 10\" และอ่านว่า \"dez reais\" ตัวอย่าง: \"Quanto custa este café?\", \"Estes sapatos custam cem reais.\""
  },
  "adverbs-muito": {
   "t": "Muito, pouco, bastante",
-  "x": "หน้ากริยาหรือคำคุณศัพท์ \"muito\" เป็นกริยาวิเศษณ์ที่ไม่เปลี่ยนรูป: \"Eu gosto muito\", \"muito bom\" หน้าคำนามจะเป็นคำคุณศัพท์และสอดคล้องกับคำนาม: \"muita gente\", \"muitos livros\" \"Pouco\" และ \"bastante\" ใช้แบบเดียวกัน ตัวอย่าง: \"Ela fala pouco em aula.\", \"Tem muita gente aqui.\""
+  "x": "\"Muito\" แปลว่า 'มาก' หรือ 'มากมาย' หน้ากริยาหรือคำคุณศัพท์ \"muito\" เป็นกริยาวิเศษณ์ที่ไม่เปลี่ยนรูป: \"Eu gosto muito\", \"muito bom\" หน้าคำนามเป็นคำคุณศัพท์และสอดคล้องทั้งเพศและจำนวน: \"muita gente\", \"muitos livros\" \"Pouco\" ('น้อย') และ \"bastante\" ('ค่อนข้างมาก, เพียงพอ') ใช้แบบเดียวกัน ข้อผิดพลาดที่พบบ่อย: ทำให้กริยาวิเศษณ์สอดคล้องกับคำคุณศัพท์ เช่น \"muita simpática\" ต้องพูดว่า \"muito simpática\" เคล็ดลับ: \"muito\" ขยายกริยาวิเศษณ์อื่นได้: \"muito bem\" ตัวอย่าง: \"Ela fala pouco em aula.\", \"Tem muita gente aqui.\", \"Ele trabalha bastante.\""
  },
  "gostar-de": {
   "t": "Gostar de: ความชอบ",
-  "x": "\"gostar\" ต้องตามด้วย \"de\" เสมอ: \"Eu gosto de pizza\" รวมกับคำนำหน้านาม: \"do filme\", \"da cidade\" ห้ามพูดว่า \"gosto pizza\" เติม \"muito\" หลังกริยา: \"gosto muito de\" ตัวอย่าง: \"Ela gosta do filme.\", \"Nós gostamos da cidade.\""
+  "x": "\"gostar\" แปลว่า 'ชอบ' และต้องมี \"de\" หน้าสิ่งที่ชอบเสมอ: \"Eu gosto de pizza\" บุพบท \"de\" รวมกับบทนิยาม: \"do filme\", \"da cidade\" เติม \"muito\" หลังกริยาเพื่อบอกว่า 'มาก': \"gosto muito de\" ข้อผิดพลาดที่พบบ่อย: ตัดบุพบทออก เช่น \"gosto pizza\" ต้องพูดว่า \"gosto de pizza\" ไม่ใช่ \"gosto pizza\" เคล็ดลับ: หน้ากริยาใช้ infinitive (\"gosto de dançar\") และหน้าสรรพนามใช้ \"dele\" หรือ \"dela\" (\"gosto dele\") ตัวอย่าง: \"Ela gosta do filme.\", \"Nós gostamos da cidade.\", \"Eu gosto muito de música.\""
  },
  "subject-pronouns": {
   "t": "สรรพนามประธาน",
-  "x": "\"eu\", \"você\", \"nós\", \"vocês\", \"ele/ela\", \"eles/elas\" ในบราซิล \"você\" คือ 'คุณ' ตามปกติ และใช้กริยารูปเดียวกับ \"ele\": \"você fala\" \"Tu\" ใช้เฉพาะบางถิ่น สรรพนามละได้เพราะการลงท้ายกริยาบอกประธาน ตัวอย่าง: \"Eu sou brasileiro.\", \"Vocês moram aqui?\""
+  "x": "สรรพนามประธานคือ \"eu\" ('ฉัน'), \"você\" ('คุณ'), \"nós\" ('เรา'), \"vocês\" ('พวกคุณ'), \"ele/ela\" ('เขา/เธอ') และ \"eles/elas\" ('พวกเขา') ในบราซิล \"você\" เป็น 'คุณ' ปกติและใช้กริยารูปเดียวกับ \"ele\": \"você fala\" \"Tu\" ใช้เฉพาะบางถิ่น ละสรรพนามได้เพราะท้ายคำกริยาบอกประธาน ข้อผิดพลาดที่พบบ่อย: ใช้ท้ายคำของ \"eu\" กับ \"você\" เช่น \"você falo\" ต้องพูดว่า \"você fala\" ไม่ใช่ \"você falo\" เคล็ดลับ: ในภาษาพูด \"a gente\" มักใช้แทน \"nós\" และใช้กริยารูป \"ele\": \"a gente fala\" ตัวอย่าง: \"Eu sou brasileiro.\", \"Vocês moram aqui?\", \"Ela mora em Hanói.\""
  },
  "reflexive-routine": {
   "t": "กริยาสะท้อน: me levanto",
-  "x": "กริยาสะท้อนใช้ \"me, te, se, nos, se\": \"Eu me levanto\", \"Ela se chama Ana\" ในบราซิลสรรพนามมักอยู่หน้ากริยา กิจวัตรประจำวันหลายอย่างเป็นกริยาสะท้อน: \"se deitar\", \"se vestir\" ตัวอย่าง: \"Eu me levanto às sete.\", \"Nós nos encontramos às oito.\""
+  "x": "กริยาสะท้อนใช้ \"me, te, se, nos, se\": \"Eu me levanto\", \"Ela se chama Ana\" ในบราซิลสรรพนามมักอยู่หน้ากริยา กิจวัตรประจำวันจำนวนมากเป็นกริยาสะท้อน: \"se deitar\" ('นอนลง'), \"se vestir\" ('แต่งตัว') สรรพนามต้องตรงกับประธาน ข้อผิดพลาดที่พบบ่อย: ใช้ \"se\" กับทุกบุรุษ เช่น \"Eu se levanto\" ต้องพูดว่า \"Eu me levanto\" ไม่ใช่ \"Eu se levanto\" เคล็ดลับ: ใช้ \"se chamar\" กับชื่อ: \"Como você se chama?\" ตัวอย่าง: \"Eu me levanto às sete.\", \"Nós nos encontramos às oito.\", \"Ela se veste rápido.\""
  },
  "imperative-affirmative": {
   "t": "imperative แบบบอกให้ทำ",
-  "x": "ในบราซิล imperative ของ \"você\" ใช้รูป subjunctive: \"falar\" เป็น \"fale\", \"abrir\" เป็น \"abra\" สำหรับ \"vocês\" เติม -m: \"falem\" เติม \"por favor\" เพื่อให้สุภาพ วางสรรพนามหลังกริยา: \"Diga-me\" ตัวอย่าง: \"Abra a porta, por favor.\", \"Fale mais devagar.\""
+  "x": "ในบราซิล imperative ของ \"você\" ใช้รูป subjunctive: \"falar\" เป็น \"fale\", \"abrir\" เป็น \"abra\" สำหรับ \"vocês\" เติม -m: \"falem\" เติม \"por favor\" ให้สุภาพ ในภาษาเขียนที่พิถีพิถันวางสรรพนามหลังกริยา: \"Diga-me\" ในภาษาพูดนิยม \"Me diga\" ข้อผิดพลาดที่พบบ่อย: ใช้ infinitive เป็นคำสั่ง เช่น \"Abrir a porta\" ต้องพูดว่า \"Abra a porta\" ไม่ใช่ \"Abrir a porta\" เคล็ดลับ: คำสั่งปฏิเสธใช้รูปเดียวกันหลัง \"não\": \"Não fale\" ตัวอย่าง: \"Abra a porta, por favor.\", \"Fale mais devagar.\", \"Escrevam seus nomes aqui.\""
  },
  "polite-request": {
   "t": "Queria / gostaria: การขออย่างสุภาพ",
-  "x": "ใช้ imperfect \"queria\" หรือ conditional \"gostaria de\" เพื่อขออย่างสุภาพ: \"Eu queria um café\" \"Pode me dar um copo?\" ก็สุภาพเช่นกัน หลีกเลี่ยง \"Eu quero\" ตรง ๆ กับคนแปลกหน้า ตัวอย่าง: \"Eu queria um café, por favor.\", \"Eu gostaria de uma água.\""
+  "x": "ใช้ imperfect \"queria\" หรือ conditional \"gostaria de\" เพื่อขออย่างสุภาพ: \"Eu queria um café\" \"Pode me dar um copo?\" ก็สุภาพ หลีกเลี่ยง \"Eu quero\" ที่ตรงเกินไปกับคนแปลกหน้า เพราะฟังเหมือนออกคำสั่ง ข้อผิดพลาดที่พบบ่อย: ใช้ \"Eu quero\" กับพนักงานเสิร์ฟหรือพนักงานขาย ต้องพูดว่า \"Eu queria\" ไม่ใช่ \"Eu quero\" เคล็ดลับ: เติม \"por favor\" และใช้ \"poderia\" เมื่อขอความช่วยเหลือ: \"Você poderia abrir a janela?\" แม้ \"queria\" เป็นรูปอดีต แต่ในที่นี้หมายถึง 'อยากได้' ในตอนนี้ ตัวอย่าง: \"Eu queria um café, por favor.\", \"Eu gostaria de uma água.\", \"Você poderia me ajudar?\""
  },
  "near-future-ir": {
   "t": "Ir + infinitive: อนาคตอันใกล้",
-  "x": "บอกสิ่งที่จะเกิดขึ้นด้วย \"ir\" ในปัจจุบัน + infinitive: \"Eu vou estudar\", \"Ela vai viajar\" นี่คืออนาคตที่ใช้ตามปกติในภาษาพูด อย่าเติม \"para\" ระหว่างกริยาสองตัว ตัวอย่าง: \"Amanhã eu vou estudar.\", \"Nós vamos jantar fora.\""
+  "x": "บอกสิ่งที่จะเกิดด้วย \"ir\" ปัจจุบัน + infinitive: \"Eu vou estudar\", \"Ela vai viajar\" รูปคือ \"eu vou\", \"você vai\", \"nós vamos\", \"eles vão\" นี่คืออนาคตที่ใช้ทั่วไปในภาษาพูด อย่าเติม \"para\" ระหว่างกริยาสองตัว ข้อผิดพลาดที่พบบ่อย: แทรกบุพบท เช่น \"Eu vou para estudar\" ต้องพูดว่า \"Eu vou estudar\" เคล็ดลับ: ปฏิเสธให้วาง \"não\" หน้า \"ir\": \"Não vou viajar\" คำบอกเวลา เช่น \"amanhã\" หรือ \"semana que vem\" ทำให้แผนชัดเจน ตัวอย่าง: \"Amanhã eu vou estudar.\", \"Nós vamos jantar fora.\", \"Eles vão chegar tarde.\""
  },
  "pret-ar": {
   "t": "Pretérito perfeito: กริยา -ar",
-  "x": "อดีตกาลง่ายสำหรับการกระทำที่จบแล้ว คำลงท้ายของกริยา -ar: -ei, -ou, -amos, -aram: \"falei\", \"falou\", \"falamos\", \"falaram\" รูป \"nós\" เหมือนปัจจุบัน แต่ใช้กับคำบอกอดีต เช่น \"ontem\" ตัวอย่าง: \"Ontem eu falei com ela.\", \"Ela trabalhou muito ontem.\""
+  "x": "อดีตแบบง่ายสำหรับการกระทำที่จบแล้ว ท้ายคำของกลุ่ม -ar: -ei, -ou, -amos, -aram: \"falei\", \"falou\", \"falamos\", \"falaram\" รูป \"nós\" เหมือนปัจจุบัน แต่ใช้ร่วมกับคำบอกอดีต เช่น \"ontem\" ข้อผิดพลาดที่พบบ่อย: ใช้ท้ายคำเอกพจน์กับประธานพหูพจน์ เช่น \"Eles falou\" ต้องพูดว่า \"Eles falaram\" ไม่ใช่ \"Eles falou\" เคล็ดลับ: \"ele\", \"ela\" และ \"você\" ใช้ \"-ou\" ทั้งหมด และบุรุษที่หนึ่ง \"-ei\" เขียนโดยไม่มีเครื่องหมายเน้นเสียง ตัวอย่าง: \"Ontem eu falei com ela.\", \"Ela trabalhou muito ontem.\", \"Eles chegaram cedo.\""
  },
  "gerund-progressive": {
   "t": "Estar + gerund",
-  "x": "ภาษาโปรตุเกสแบบบราซิลสร้างรูปกำลังทำด้วย \"estar\" + gerund (-ndo): \"Eu estou falando\" อย่าใช้แบบยุโรป \"estar a falar\" คำลงท้าย gerund: \"-ando\", \"-endo\", \"-indo\" ตัวอย่าง: \"Ela está comendo agora.\", \"Nós estamos estudando português.\""
+  "x": "ภาษาโปรตุเกสบราซิลสร้าง progressive ด้วย \"estar\" + gerund (-ndo): \"Eu estou falando\" ไม่ใช้ \"estar a falar\" แบบยุโรป ท้าย gerund: \"-ando\", \"-endo\", \"-indo\" ใช้กับการกระทำที่เกิดขึ้นตอนนี้ มักมี \"agora\" ข้อผิดพลาดที่พบบ่อย: ใช้ infinitive หลัง \"estar\" เช่น \"Eu estou falar\" ต้องพูดว่า \"Eu estou falando\" ไม่ใช่ \"Eu estou falar\" เคล็ดลับ: กริยา -ar ใช้ \"-ando\", -er ใช้ \"-endo\" และ -ir ใช้ \"-indo\": \"falando\", \"comendo\", \"partindo\" ตัวอย่าง: \"Ela está comendo agora.\", \"Nós estamos estudando português.\", \"Eles estão dormindo.\""
  },
  "tem-existence": {
   "t": "Tem / há: การมีอยู่",
-  "x": "ในบราซิล \"tem\" เป็นวิธีพูดประจำวันที่แปลว่า 'มี' (there is/are): \"Tem um banco perto daqui\" ไม่เปลี่ยนรูปในพหูพจน์ \"Há\" เป็นทางการกว่า ปฏิเสธ: \"Não tem ninguém\" ตัวอย่าง: \"Aqui tem muitas lojas.\", \"Não tem ninguém em casa.\""
+  "x": "ในบราซิล \"tem\" เป็นวิธีพูดประจำวันสำหรับ 'มี' (การมีอยู่): \"Tem um banco perto daqui\" ไม่เปลี่ยนรูปในพหูพจน์ \"Há\" เป็นทางการกว่า ปฏิเสธ: \"Não tem ninguém\" ข้อผิดพลาดที่พบบ่อย: ทำกริยาเป็นพหูพจน์ เช่น \"Têm muitas lojas\" ต้องพูดว่า \"Tem muitas lojas\" ไม่ใช่ \"Têm muitas lojas\" เคล็ดลับ: อดีตใช้ \"tinha\" ('เคยมี'): \"Tinha muita gente\" ตัวอย่าง: \"Aqui tem muitas lojas.\", \"Não tem ninguém em casa.\", \"Tem leite na geladeira.\""
  },
  "conj-e-mas-ou": {
   "t": "E, mas, ou",
-  "x": "\"e\" แปลว่า 'และ', \"mas\" 'แต่', \"ou\" 'หรือ' อย่าสับสน \"mas\" กับ \"mais\" (มากกว่า) \"ou\" ไม่มีเครื่องหมายเน้นเสียง ใส่จุลภาคหน้า \"mas\": \"Quero ir, mas não posso\" ตัวอย่าง: \"Eu gosto de chá e de café.\", \"Você quer café ou chá?\""
+  "x": "\"e\" แปลว่า 'และ', \"mas\" 'แต่', \"ou\" 'หรือ' อย่าสับสน \"mas\" กับ \"mais\" (มากกว่า) \"ou\" ไม่มีเครื่องหมายเน้นเสียง ใส่จุลภาคก่อน \"mas\": \"Quero ir, mas não posso\" ข้อผิดพลาดที่พบบ่อย: เขียน \"mais\" แทน 'แต่' เช่น \"Quero ir, mais não posso\" ต้องใช้ \"mas\" ไม่ใช่ \"mais\" เคล็ดลับ: \"ou ... ou\" แสดงการเลือกอย่างเด็ดขาด คือ 'ไม่อย่างใดก็อย่างหนึ่ง': \"ou café ou chá\" \"e\" ก็ไม่มีเครื่องหมายเน้นเสียงเช่นกัน เพราะ \"é\" ที่มีเครื่องหมายคือกริยา 'เป็น' ตัวอย่าง: \"Eu gosto de chá e de café.\", \"Você quer café ou chá?\", \"É caro, mas é bom.\""
  },
  "comparative-mais-que": {
   "t": "Mais ... do que: การเปรียบเทียบ",
-  "x": "เปรียบเทียบด้วย \"mais\" หรือ \"menos\" + คำคุณศัพท์ + \"do que\" (หรือเพียง \"que\"): \"mais alto do que meu irmão\" ภาษาอังกฤษ '-er than' กลายเป็น \"mais ... do que\" หน้าตัวเลขใช้ \"de\": \"mais de dez\" ตัวอย่าง: \"Este livro é mais caro do que aquele.\", \"Eu sou mais alto do que meu irmão.\""
+  "x": "เปรียบเทียบด้วย \"mais\" หรือ \"menos\" + คำคุณศัพท์ + \"do que\" (หรือแค่ \"que\"): \"mais alto do que meu irmão\" 'กว่า' แบบ '-er than' ของภาษาอังกฤษ คือ \"mais ... do que\" ก่อนตัวเลขใช้ \"de\": \"mais de dez\" ข้อผิดพลาดที่พบบ่อย: ใช้ \"de\" หน้าคำนามหรือสรรพนาม เช่น \"mais alto de meu irmão\" ต้องใช้ \"do que\" ไม่ใช่ \"de\" เคล็ดลับ: 'ดีกว่า' และ 'แย่กว่า' ไม่ปกติ จึงพูด \"melhor\" และ \"pior\" ไม่ใช่ \"mais bom\" หรือ \"mais mau\" ใช้ \"menos\" สำหรับ 'น้อยกว่า': \"menos caro\" ตัวอย่าง: \"Este livro é mais caro do que aquele.\", \"Eu sou mais alto do que meu irmão.\", \"Esta casa é menos cara.\""
  },
  "pret-er-ir": {
   "t": "Pretérito perfeito: กริยา -er และ -ir",
-  "x": "คำลงท้ายของกริยา -er และ -ir: -i, -eu/-iu, -emos/-imos, -eram/-iram: \"comi\", \"comeu\", \"comemos\", \"comeram\"; \"parti\", \"partiu\", \"partimos\" ต่างกันเฉพาะ \"-eu\" กับ \"-iu\" ตัวอย่าง: \"Ontem eu comi arroz e feijão.\", \"Ela partiu cedo.\""
+  "x": "ท้ายคำของกริยา -er และ -ir: -i, -eu/-iu, -emos/-imos, -eram/-iram: \"comi\", \"comeu\", \"comemos\", \"comeram\"; \"parti\", \"partiu\", \"partimos\" ต่างกันเฉพาะ \"-eu\" กับ \"-iu\" ข้อผิดพลาดที่พบบ่อย: ใช้ท้ายคำแบบ -ar กับกริยา -er เช่น \"Ela comou\" ต้องพูดว่า \"Ela comeu\" เคล็ดลับ: \"comemos\" และ \"partimos\" ของ \"nós\" ดูเหมือนปัจจุบัน จึงใช้คำบอกอดีต เช่น \"ontem\" ให้กาลชัดเจน พหูพจน์บุรุษที่สามคือ \"comeram\" และ \"partiram\" ตัวอย่าง: \"Ontem eu comi arroz e feijão.\", \"Ela partiu cedo.\", \"Nós saímos às oito.\""
  },
  "pret-ir-ser": {
   "t": "Pretérito perfeito: ir และ ser",
-  "x": "\"ir\" และ \"ser\" ใช้อดีตรูปเดียวกัน: \"fui\", \"foi\", \"fomos\", \"foram\" บริบทเป็นตัวตัดสิน: \"Eu fui ao cinema\" (ไป) เทียบกับ \"Ele foi simpático\" (เคยเป็น) \"foi\" ไม่มีเครื่องหมายเน้นเสียง ตัวอย่าง: \"Ontem eu fui ao cinema.\", \"Nós fomos à praia no domingo.\""
+  "x": "\"ir\" และ \"ser\" ใช้อดีตรูปเดียวกัน: \"fui\", \"foi\", \"fomos\", \"foram\" บริบทเป็นตัวตัดสิน: \"Eu fui ao cinema\" (ไป) กับ \"Ele foi simpático\" (เป็น) \"foi\" ไม่มีเครื่องหมายเน้นเสียง ข้อผิดพลาดที่พบบ่อย: ใส่เครื่องหมายเน้นเสียง เช่น \"fói\" ต้องเขียนว่า \"foi\" ไม่ใช่ \"fói\" เคล็ดลับ: \"você\", \"ele\" และ \"ela\" ใช้ \"foi\" ทั้งหมด และการเดินทางใช้ \"a\": \"fomos à praia\" คือ \"a\" + \"a\" รวมกันมีเครซ ส่วนก่อนคำนามเพศชายใช้ \"ao\": \"fui ao mercado\" ตัวอย่าง: \"Ontem eu fui ao cinema.\", \"Nós fomos à praia no domingo.\", \"Eles foram ao mercado.\""
  },
  "pret-fazer-ter": {
   "t": "Pretérito perfeito: fazer, ter, estar",
-  "x": "รากศัพท์ไม่ปกติ: \"fazer\" เป็น \"fiz, fez, fizemos, fizeram\"; \"ter\" เป็น \"tive, teve, tivemos, tiveram\"; \"estar\" เป็น \"estive, esteve, estivemos\" รูปเหล่านี้เป็นแบบ \"-e\" โดยบุรุษที่หนึ่งไม่มีเครื่องหมายเน้นเสียง ตัวอย่าง: \"Ontem eu fiz o jantar.\", \"Ela teve muito trabalho.\""
+  "x": "ก้านคำไม่ปกติ: \"fazer\" เป็น \"fiz, fez, fizemos, fizeram\"; \"ter\" เป็น \"tive, teve, tivemos, tiveram\"; \"estar\" เป็น \"estive, esteve, estivemos\" ตามแบบ \"-e\" โดยบุรุษที่หนึ่งไม่มีเครื่องหมายเน้นเสียง ข้อผิดพลาดที่พบบ่อย: ทำเหมือนกริยาปกติ เช่น \"Eu fazi\" หรือ \"Eu tivi\" ต้องพูดว่า \"Eu fiz\" และ \"Eu tive\" เคล็ดลับ: ก้านคำเปลี่ยนทุกรูป จึงควรจำกริยาแต่ละตัวเป็นชุด: \"fiz\", \"tive\", \"estive\" รูป \"você\" ลงท้าย \"-e\" หรือ \"-z\": \"fez\", \"teve\", \"esteve\" ตัวอย่าง: \"Ontem eu fiz o jantar.\", \"Ela teve muito trabalho.\", \"Nós estivemos em casa.\""
  },
  "imperfect": {
   "t": "Pretérito imperfeito: นิสัยในอดีต",
-  "x": "imperfect บรรยายนิสัย สถานการณ์ที่ดำเนินอยู่ในอดีต และการบรรยายลักษณะ คำลงท้าย -ar: -ava, -ava, -ávamos, -avam; -er/-ir: -ia, -ia, -íamos, -iam ตรงกับภาษาอังกฤษ 'used to' หรือ 'was ...ing' ตัวอย่าง: \"Meu avô contava histórias todas as noites.\", \"Nós morávamos perto da praia.\""
+  "x": "imperfect บรรยายนิสัย สถานการณ์ที่ดำเนินอยู่ และการบรรยายลักษณะในอดีต ท้ายคำ: กริยา -ar ใช้ -ava, -ava, -ávamos, -avam; กริยา -er/-ir ใช้ -ia, -ia, -íamos, -iam ตรงกับ 'เคย' หรือ 'กำลัง...อยู่' ในภาษาอังกฤษ และไม่บอกว่าการกระทำจบแล้ว ข้อผิดพลาดที่พบบ่อย: ใช้ perfect กับนิสัย เช่น \"Eu brinquei na rua todo dia\" ต้องพูดว่า \"Eu brincava na rua todo dia\" เคล็ดลับ: \"sempre\", \"todos os dias\" และ \"naquela época\" มักเป็นสัญญาณ ตัวอย่าง: \"Meu avô contava histórias todas as noites.\", \"Nós morávamos perto da praia.\""
  },
  "imperfect-irregular": {
   "t": "Imperfect: ser, ter, ir, vir, pôr",
-  "x": "มีเพียงสี่กริยาที่ไม่ปกติใน imperfect: \"ser\" (era, éramos), \"ter\" (tinha), \"vir\" (vinha) และ \"pôr\" (punha) ส่วน \"ir\" เป็นกริยาปกติ: \"ia, íamos\" สังเกตเครื่องหมายเน้นเสียงใน \"íamos\" และ \"éramos\" ตัวอย่าง: \"Eu era muito tímido.\", \"Ela tinha um cachorro grande.\""
+  "x": "มีเพียงสี่กริยาที่ไม่ปกติใน imperfect: \"ser\" (era, éramos), \"ter\" (tinha), \"vir\" (vinha) และ \"pôr\" (punha) ส่วน \"ir\" ปกติ: \"ia, íamos\" สังเกตเครื่องหมายเน้นเสียงใน \"íamos\" และ \"éramos\": อยู่ที่สระก่อน \"-mos\" ข้อผิดพลาดที่พบบ่อย: สร้างรูปจากปัจจุบัน เช่น \"Eu seia\" หรือ \"Ele tenia\" ต้องพูดว่า \"Eu era\" และ \"Ele tinha\" เคล็ดลับ: บุรุษอื่นของ \"ser\" คือ \"era\", \"eram\" และ \"éramos\" ไม่เคยเป็น \"-ia\" ตัวอย่าง: \"Eu era muito tímido.\", \"Ela tinha um cachorro grande.\", \"Nós íamos à escola a pé.\""
  },
  "preterite-vs-imperfect": {
   "t": "Perfect กับ imperfect ในประโยคเดียว",
-  "x": "ใช้ imperfect กับฉากหลังหรือการกระทำที่ดำเนินอยู่ และใช้ perfect กับเหตุการณ์ที่จบแล้วซึ่งเข้ามาแทรก: \"Eu estava em casa quando você ligou\" perfect ยังใช้เรียงลำดับขั้นตอนที่ทำเสร็จแล้วด้วย ผู้พูดภาษาอังกฤษมักใช้สลับกัน ตัวอย่าง: \"Enquanto ela cozinhava, ele leu o jornal.\", \"Choveu muito, mas nós saímos.\""
+  "x": "ใช้ imperfect กับฉากหลังหรือการกระทำที่ดำเนินอยู่ และใช้ perfect กับเหตุการณ์ที่จบแล้วซึ่งมาขัดจังหวะ: \"Eu estava em casa quando você ligou\" perfect ยังใช้ไล่ลำดับขั้นตอนที่เสร็จสิ้นในเรื่องเล่า ผู้พูดภาษาอังกฤษมักปะปนสองแบบนี้ ข้อผิดพลาดที่พบบ่อย: ใช้ perfect กับฉากหลัง เช่น \"Eu estive em casa quando você ligou\" ต้องพูดว่า \"Eu estava em casa quando você ligou\" เคล็ดลับ: \"enquanto\" มักใช้กับ imperfect และ \"de repente\" กับ perfect ตัวอย่าง: \"Enquanto ela cozinhava, ele leu o jornal.\", \"Choveu muito, mas nós saímos.\", \"Eu dormia quando o telefone tocou.\""
  },
  "ter-que-precisar": {
   "t": "Ter que / precisar de",
-  "x": "\"ter que\" + infinitive แสดงหน้าที่ที่ต้องทำ: \"Eu tenho que estudar\" \"Precisar de\" + infinitive หรือคำนาม แปลว่า 'ต้องการ' ในบราซิล \"ter de\" เป็นทางการกว่า อย่าละ \"que\" ตัวอย่าง: \"Nós temos que sair agora.\", \"Você precisa descansar.\""
+  "x": "\"ter que\" + infinitive แสดงความจำเป็น: \"Eu tenho que estudar\" \"Precisar de\" + infinitive หรือคำนาม แปลว่า 'ต้องการ' ในบราซิล \"ter de\" เป็นทางการกว่า อย่าตัด \"que\" ออก ข้อผิดพลาดที่พบบ่อย: ตัดคำเชื่อมออก เช่น \"Eu tenho estudar\" ต้องพูดว่า \"Eu tenho que estudar\" เคล็ดลับ: กับคำนาม \"precisar\" ต้องมี \"de\" เสมอ: \"Eu preciso de ajuda\" และใช้กับ infinitive ก็พบบ่อย: \"Você precisa descansar\" ตัวอย่าง: \"Nós temos que sair agora.\", \"Você precisa descansar.\", \"Ele precisa de um dicionário.\""
  },
  "dever-poder": {
   "t": "Dever และ poder",
-  "x": "\"dever\" + infinitive ให้คำแนะนำหรือแสดงความน่าจะเป็นสูง: \"Você deve beber mais água\", \"Eles devem chegar às oito\" \"Poder\" ให้การอนุญาตหรือแสดงความสามารถ: \"Posso entrar?\" อย่าสับสน \"dever\" กับความหมาย 'เป็นหนี้' ซึ่งก็มีเมื่อใช้กับคำนาม ตัวอย่าง: \"Você deve beber mais água.\", \"Posso entrar?\""
+  "x": "\"dever\" + infinitive ให้คำแนะนำหรือความน่าจะเป็นสูง: \"Você deve beber mais água\", \"Eles devem chegar às oito\" \"Poder\" ให้การอนุญาตหรือความสามารถ: \"Posso entrar?\" อย่าสับสน \"dever\" กับ 'เป็นหนี้' ซึ่งก็มีเมื่อใช้กับคำนาม ข้อผิดพลาดที่พบบ่อย: เติม \"de\" หรือ \"que\" หลัง \"dever\" เช่น \"Você deve de beber\" ต้องพูดว่า \"Você deve beber\" เคล็ดลับ: ขออย่างสุภาพใช้ \"poder\" ในคำถาม: \"Você pode me ajudar?\" ตัวอย่าง: \"Você deve beber mais água.\", \"Posso entrar?\", \"Eu devo dinheiro ao meu irmão.\""
  },
  "comparatives-irregular": {
   "t": "Melhor, pior, maior, menor",
-  "x": "คำคุณศัพท์สี่คำไม่ปกติ: \"bom\" เป็น \"melhor\", \"mau\" เป็น \"pior\", \"grande\" เป็น \"maior\", \"pequeno\" เป็น \"menor\" อย่าพูดว่า \"mais bom\" หรือ \"mais grande\" ใช้ \"do que\" กับสิ่งที่นำมาเทียบ ตัวอย่าง: \"Este restaurante é melhor do que aquele.\", \"Meu irmão é menor do que eu.\""
+  "x": "คำคุณศัพท์สี่คำไม่ปกติ: \"bom\" เป็น \"melhor\", \"mau\" เป็น \"pior\", \"grande\" เป็น \"maior\", \"pequeno\" เป็น \"menor\" อย่าพูด \"mais bom\" หรือ \"mais grande\" ใช้ \"do que\" กับสิ่งที่นำมาเทียบ ข้อผิดพลาดที่พบบ่อย: \"mais bom que\" ต้องพูดว่า \"melhor do que\" เคล็ดลับ: \"melhor\" และ \"pior\" เปรียบเทียบกริยาวิเศษณ์ได้ เช่น \"Ela canta melhor do que eu\" และพหูพจน์เติมแค่ \"-es\": \"melhores\", \"piores\", \"maiores\", \"menores\" ตัวอย่าง: \"Este restaurante é melhor do que aquele.\", \"Meu irmão é menor do que eu.\", \"Hoje o trânsito está pior.\""
  },
  "superlative": {
   "t": "ที่สุด / น้อยที่สุด",
-  "x": "ใช้คำนำหน้านาม + \"mais/menos\" + คำคุณศัพท์: \"a mais inteligente\" \"De\" นำกลุ่ม: \"da turma\" กับรูปไม่ปกติให้คง \"o melhor\", \"o pior\" อย่าซ้ำ \"mais\" หลังคำนำหน้านาม ตัวอย่าง: \"Ela é a mais inteligente da turma.\", \"Este é o melhor filme do ano.\""
+  "x": "ใช้บทนิยาม + \"mais/menos\" + คำคุณศัพท์: \"a mais inteligente\" \"De\" นำกลุ่มที่เปรียบเทียบ: \"da turma\" รูปไม่ปกติคง \"o melhor\", \"o pior\" อย่าซ้ำ \"mais\" หลังบทนิยาม ข้อผิดพลาดที่พบบ่อย: ใช้ \"em\" กับกลุ่ม เช่น \"a mais inteligente na turma\" ต้องพูดว่า \"a mais inteligente da turma\" เคล็ดลับ: บทนิยามสอดคล้องกับคำนามทั้งเพศและจำนวน และคำคุณศัพท์ก็สอดคล้องด้วย: \"as mais caras\" ตัวอย่าง: \"Ela é a mais inteligente da turma.\", \"Este é o melhor filme do ano.\", \"Eles são os menos cansados.\""
  },
  "direct-object-pronouns": {
   "t": "สรรพนามกรรม: me, te, nos",
-  "x": "\"me\", \"te\" และ \"nos\" แทนกรรมตรงที่เป็น 'ฉัน' 'คุณ' และ 'พวกเรา' และมักอยู่หน้ากริยาในบราซิล: \"Eu te amo\" กับ \"você\" ชาวบราซิลหลายคนใช้ \"te\" หรือพูดว่า \"o/a\" ในโอกาสที่เป็นทางการกว่า ตัวอย่าง: \"Ela me viu no mercado.\", \"Você nos ajudou muito.\""
+  "x": "\"me\", \"te\" และ \"nos\" แทนกรรมตรงที่เป็น 'ฉัน', 'คุณ' และ 'เรา' และในบราซิลมักอยู่หน้ากริยา: \"Eu te amo\" กับ \"você\" ชาวบราซิลจำนวนมากใช้ \"te\" หรือพูด \"o/a\" เมื่อเป็นทางการกว่า ข้อผิดพลาดที่พบบ่อย: วางสรรพนามติดหลังกริยาธรรมดา เช่น \"Eu amo te\" ต้องพูดว่า \"Eu te amo\" เคล็ดลับ: ในประโยคปฏิเสธสรรพนามยังอยู่หน้ากริยา: \"Ela não me viu\" ตัวอย่าง: \"Ela me viu no mercado.\", \"Você nos ajudou muito.\", \"Eu te ligo amanhã.\""
  },
  "indirect-object": {
   "t": "กรรมรอง: me, te, lhe, para ele",
-  "x": "\"me\" และ \"te\" ใช้เป็นกรรมรองได้ด้วย: \"Ela me deu um livro\" สำหรับ 'ให้เขา/เธอ' ชาวบราซิลนิยม \"para ele/ela\" มากกว่า \"lhe\" สรรพนามอยู่หน้ากริยา หรืออยู่ระหว่าง \"ir\" กับ infinitive ตัวอย่าง: \"Eu vou escrever para ele.\", \"Você pode me emprestar a caneta?\""
+  "x": "\"me\" และ \"te\" ใช้เป็นกรรมรองได้ด้วย: \"Ela me deu um livro\" สำหรับ 'ให้เขา/เธอ' ชาวบราซิลนิยม \"para ele/ela\" มากกว่า \"lhe\" สรรพนามอยู่หน้ากริยา หรืออยู่ระหว่าง \"ir\" กับ infinitive ข้อผิดพลาดที่พบบ่อย: วางไว้หลังกริยา เช่น \"Ela deu me um livro\" ต้องพูดว่า \"Ela me deu um livro\" เคล็ดลับ: ในภาษาพูด \"lhe\" ฟังเป็นทางการ จึงเลือกพูดอย่างเป็นธรรมชาติว่า \"Eu dei o livro para ela\" ตัวอย่าง: \"Eu vou escrever para ele.\", \"Você pode me emprestar a caneta?\", \"Ele me mandou uma mensagem.\""
  },
  "possessive-dele": {
   "t": "Dele, dela, deles: ความเป็นเจ้าของ",
-  "x": "เพื่อเลี่ยงความกำกวมของ \"seu\" ให้ใช้ \"de\" + สรรพนาม: \"dele\", \"dela\", \"deles\", \"delas\" วางไว้หลังคำนามและสอดคล้องกับเจ้าของ ไม่ใช่สิ่งที่เป็นเจ้าของ: \"a casa dela\" ตัวอย่าง: \"O carro dele é azul.\", \"A casa deles fica longe.\""
+  "x": "เพื่อเลี่ยงความกำกวมของ \"seu\" ให้ใช้ \"de\" + สรรพนาม: \"dele\", \"dela\", \"deles\", \"delas\" วางหลังคำนามและสอดคล้องกับผู้เป็นเจ้าของ ไม่ใช่สิ่งที่เป็นเจ้าของ: \"a casa dela\" ข้อผิดพลาดที่พบบ่อย: ใช้ \"seu\" เมื่อเจ้าของเป็นบุคคลที่สามและไม่ชัดเจน เช่น \"seu carro\" ต้องพูดว่า \"o carro dele\" เคล็ดลับ: \"dele\" คือ \"de\" + \"ele\" ดังนั้นกับ \"ela\" จะได้ \"dela\" และคำนามยังคงบทนิยามของตัวเอง ตัวอย่าง: \"O carro dele é azul.\", \"A casa deles fica longe.\", \"Os livros dela estão na mesa.\""
  },
  "por-vs-para": {
   "t": "Por กับ para",
-  "x": "\"para\" บอกผู้รับ จุดประสงค์ หรือจุดหมาย: \"Este presente é para você\" \"Por\" บอกสาเหตุ การแลกเปลี่ยน และการเคลื่อนผ่าน: \"Obrigado por tudo\", \"passamos por Portugal\" 'for' ในภาษาอังกฤษอาจเป็นได้ทั้งสองคำ ตัวอย่าง: \"Este presente é para você.\", \"Nós viajamos por Portugal.\""
+  "x": "\"para\" แสดงผู้รับ จุดประสงค์ หรือจุดหมาย: \"Este presente é para você\" \"Por\" แสดงสาเหตุ การแลกเปลี่ยน และการผ่าน: \"Obrigado por tudo\", \"passamos por Portugal\" 'for' ในภาษาอังกฤษเป็นได้ทั้งสองแบบ ข้อผิดพลาดที่พบบ่อย: ใช้ \"por\" กับผู้รับ เช่น \"Este presente é por você\" ต้องพูดว่า \"Este presente é para você\" เคล็ดลับ: \"por\" บอกราคาหรือการแลกเปลี่ยนได้ด้วย \"pago por isso\" และ \"para\" บอกกำหนดเวลา \"para amanhã\" ตัวอย่าง: \"Este presente é para você.\", \"Nós viajamos por Portugal.\", \"Obrigado por tudo.\""
  },
  "prep-com-sem": {
   "t": "Com และ sem",
-  "x": "\"com\" แปลว่า 'กับ' และ \"sem\" 'ไม่มี' ตามด้วยคำนามหรือ infinitive: \"sem fazer barulho\" \"Comigo\", \"contigo\", \"conosco\" เป็นรูปพิเศษของ \"com\" อย่าเติมคำนำหน้านามหลัง \"sem\" เมื่อคำนามเป็นความหมายทั่วไป ตัวอย่าง: \"Eu bebo café sem açúcar.\", \"Ela mora com os pais.\""
+  "x": "\"com\" แปลว่า 'กับ', \"sem\" 'ไม่มี' ตามด้วยคำนามหรือ infinitive: \"sem fazer barulho\" \"Comigo\", \"contigo\", \"conosco\" เป็นรูปพิเศษของ \"com\" อย่าเติมบทนิยามหลัง \"sem\" เมื่อคำนามเป็นความหมายทั่วไป ข้อผิดพลาดที่พบบ่อย: \"com eu\" หรือ \"com nós\" ต้องพูดว่า \"comigo\" และ \"conosco\" เคล็ดลับ: \"sem\" + infinitive ใช้แทน 'without' + -ing ของภาษาอังกฤษ และตรงข้ามกับ \"sem\" ในเมนูคือ \"com\": \"café com leite\" ตัวอย่าง: \"Eu bebo café sem açúcar.\", \"Ela mora com os pais.\", \"Ele saiu sem falar.\""
  },
  "ha-tempo": {
   "t": "Há + เวลา: ระยะเวลา",
