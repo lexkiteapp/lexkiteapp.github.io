@@ -2105,43 +2105,199 @@
  },
  "you-know-janayo": {
   "t": "-잖아요 – como você sabe",
-  "x": "Acrescente 잖아요 ao radical; no passado, -았잖아요 / -었잖아요; substantivos levam (이)잖아요. Lembra ao ouvinte algo que ambos sabem ou aponta o óbvio: \"어제 말했잖아요.\" (Eu falei ontem, lembra?) \"오늘은 일요일이잖아요.\" (Hoje é domingo, né.) \"그 식당은 비싸잖아요.\" (Aquele restaurante é caro, você sabe.) Pode soar como queixa, então cuidado com os mais velhos. Não use para novidades que o ouvinte não tem como saber; use -거든요."
+  "x": "Acrescente 잖아요 ao radical; o passado é -았잖아요 / -었잖아요; os substantivos usam (이)잖아요. Lembra ao ouvinte algo que ambos sabem, ou aponta o óbvio: \"어제 말했잖아요.\" (Eu disse ontem, lembra?) \"오늘은 일요일이잖아요.\" (Hoje é domingo, afinal.) \"그 식당은 비싸잖아요.\" (Aquele restaurante é caro, você sabe.) Pode soar como reclamação, por isso use com cuidado com pessoas mais velhas. Não o use para novidades que o ouvinte não pode saber; nesse caso use -거든요. É uma contração de -지 않아요, por isso encerra a frase e não aceita outra terminação.",
+  "mw": [
+   "잖아요 já encerra a frase; não acrescente 서요: 맵잖아요.",
+   "A terminação é 잖아요, não 잖다요: 날이잖아요."
+  ],
+  "ow": {
+   "잖아서요": "잖아서요 acrescenta 서요 (um motivo) à terminação; 잖아요 já encerra a frase e não aceita mais nada.",
+   "잖다요": "잖다요 não é uma terminação real; a forma polida é 잖아요.",
+   "잖은요": "잖은요 não é uma terminação real; a forma polida é 잖아요."
+  }
  },
  "reason-geodeunyo": {
   "t": "-거든요 – é que",
-  "x": "Acrescente 거든요 ao radical; no passado, -았거든요 / -었거든요; substantivos levam (이)거든요. Dá uma razão ou contexto que o ouvinte não conhece, em geral numa frase à parte: \"저는 지금 바빠요. 일이 많거든요.\" (Agora estou ocupado. É que tenho muito trabalho.) \"못 갔어요. 감기에 걸렸거든요.\" (Não pude ir. É que peguei um resfriado.) É falado e informal-polido; evite em textos formais ou ao se justificar a um superior."
+  "x": "Acrescente 거든요 ao radical; o passado é -았거든요 / -었거든요; os substantivos usam (이)거든요. Dá um motivo ou contexto que o ouvinte desconhece, geralmente numa frase separada após a afirmação: \"저는 지금 바빠요. 일이 많거든요.\" (Estou ocupado agora. Tenho muito trabalho, sabe.) \"못 갔어요. 감기에 걸렸거든요.\" (Não pude ir. Eu estava resfriado.) É falado e informal-polido; evite na escrita formal ou ao se justificar diante de um superior. Sem 요, 거든 é uma forma casual só para amigos. Ao contrário de -잖아요, o ouvinte não conhece o motivo.",
+  "mw": [
+   "A fala polida exige 요: 많거든요, não 많거든 (casual).",
+   "거든요 encerra a frase e não aceita outra terminação: 있거든요, não 있거든데요."
+  ],
+  "ow": {
+   "거든": "거든 é a forma casual sem 요; a fala polida exige 거든요.",
+   "거든다요": "거든다요 não é uma terminação real; a forma polida é 거든요.",
+   "거든데요": "거든데요 mistura 거든 e -는데요; a terminação explicativa é simplesmente 거든요."
+  }
  },
  "promise-eulgeyo": {
   "t": "-(으)ㄹ게요 – pode deixar",
-  "x": "Após vogal acrescente ㄹ게요 (할게요) e após consoante 을게요 (먹을게요); radicais em ㄹ recebem 게요 (만들게요). É promessa ou decisão pensando no ouvinte, só para 'eu' ou 'nós': \"제가 할게요.\" (Eu faço.) \"내일 다시 전화할게요.\" (Ligo de novo amanhã.) \"잘 먹을게요.\" (Obrigado, vou aproveitar a comida.) Pronuncia-se 할께요, mas escreve-se com 게. Não serve em perguntas; use -(으)ㄹ까요 ou -(으)ㄹ래요."
+  "x": "Depois de vogal acrescente ㄹ게요 (할게요), depois de consoante 을게요 (먹을게요); radicais em ㄹ recebem 게요 (만들게요). É uma promessa ou decisão tomada pensando no ouvinte, só para 'eu' ou 'nós': \"제가 할게요.\" (Eu faço.) \"내일 다시 전화할게요.\" (Ligo de novo amanhã.) \"잘 먹을게요.\" (Vou comer com gosto.) Pronuncia-se como 할께요, mas escreve-se com 게. Não pode ser usado em perguntas; pergunte com -(으)ㄹ까요 ou -(으)ㄹ래요. O verbo deve ter forma de futuro, com ㄹ, não o presente 는 nem o passado 았 / 었.",
+  "mw": [
+   "Escreva a terminação com 게, não 께, embora soe como 께: 올게요.",
+   "A terminação é ㄹ게요, não 는게요: 제가 할게요."
+  ],
+  "ow": {
+   "하께요": "하께요 é escrito com 께, mas a terminação se escreve 게 depois do modificador ㄹ: 할게요.",
+   "오께요": "오께요 é escrito com 께, mas a terminação se escreve 게 depois do modificador ㄹ: 올게요.",
+   "지키께요": "지키께요 é escrito com 께, mas a terminação se escreve 게 depois do modificador ㄹ: 지킬게요.",
+   "닫으께요": "닫으께요 é escrito com 께, mas a terminação se escreve 게 depois do modificador ㄹ: 닫을게요.",
+   "보내께요": "보내께요 é escrito com 께, mas a terminação se escreve 게 depois do modificador ㄹ: 보낼게요.",
+   "했게요": "했게요 coloca um marcador de passado antes de 게요; uma promessa exige o ㄹ de forma futura: 할게요.",
+   "왔게요": "왔게요 coloca um marcador de passado antes de 게요; uma promessa exige o ㄹ de forma futura: 올게요.",
+   "지켰게요": "지켰게요 coloca um marcador de passado antes de 게요; uma promessa exige o ㄹ de forma futura: 지킬게요.",
+   "닫았게요": "닫았게요 coloca um marcador de passado antes de 게요; uma promessa exige o ㄹ de forma futura: 닫을게요.",
+   "보냈게요": "보냈게요 coloca um marcador de passado antes de 게요; uma promessa exige o ㄹ de forma futura: 보낼게요.",
+   "하는게요": "하는게요 usa o modificador de presente 는; uma promessa exige o modificador ㄹ: 할게요.",
+   "오는게요": "오는게요 usa o modificador de presente 는; uma promessa exige o modificador ㄹ: 올게요.",
+   "지키는게요": "지키는게요 usa o modificador de presente 는; uma promessa exige o modificador ㄹ: 지킬게요.",
+   "닫는게요": "닫는게요 usa o modificador de presente 는; uma promessa exige o modificador ㄹ: 닫을게요.",
+   "보내는게요": "보내는게요 usa o modificador de presente 는; uma promessa exige o modificador ㄹ: 보낼게요."
+  }
  },
  "want-eulraeyo": {
   "t": "-(으)ㄹ래요 – prefiro; você quer?",
-  "x": "Após vogal acrescente ㄹ래요 (갈래요) e após consoante 을래요 (먹을래요); radicais em ㄹ recebem 래요 (살래요). Em afirmação, expressa sua escolha; em pergunta, o desejo do ouvinte: \"저는 커피 마실래요.\" (Vou querer café.) \"같이 산책할래요?\" (Quer passear comigo?) \"저는 집에 있을래요.\" (Prefiro ficar em casa.) É informal-polido; com mais velhos diga -(으)실래요 ou -(으)시겠어요. Nunca se usa para terceira pessoa."
+  "x": "Depois de vogal acrescente ㄹ래요 (갈래요), depois de consoante 을래요 (먹을래요); radicais em ㄹ recebem 래요 (쉴래요). Em afirmações expressa a sua própria escolha; em perguntas indaga o desejo do ouvinte: \"저는 커피 마실래요.\" (Vou tomar café.) \"같이 산책할래요?\" (Quer passear juntos?) \"저는 집에 있을래요.\" (Prefiro ficar em casa.) É informal-polido; com pessoas mais velhas diga -(으)실래요 ou -(으)시겠어요. Nunca se usa para a terceira pessoa. Ao contrário de -(으)ㄹ게요, pode ser pergunta e mostra um desejo, não uma promessa.",
+  "mw": [
+   "A terminação de desejo é 래요, não 께요: 마실래요.",
+   "Use o modificador ㄹ / 을, não o presente 는: 먹을래요."
+  ],
+  "ow": {
+   "마실께요": "마실께요 é uma promessa com grafia errada; a terminação de desejo ou escolha exige 래요: 마실래요.",
+   "먹을께요": "먹을께요 é uma promessa com grafia errada; a terminação de desejo ou escolha exige 래요: 먹을래요.",
+   "갈께요": "갈께요 é uma promessa com grafia errada; a terminação de desejo ou escolha exige 래요: 갈래요.",
+   "쉴께요": "쉴께요 é uma promessa com grafia errada; a terminação de desejo ou escolha exige 래요: 쉴래요.",
+   "앉을께요": "앉을께요 é uma promessa com grafia errada; a terminação de desejo ou escolha exige 래요: 앉을래요.",
+   "마시래요": "마시래요 relata uma ordem ('diz para ...'); a terminação de desejo exige ㄹ antes de 래요: 마실래요.",
+   "가래요": "가래요 relata uma ordem ('diz para ...'); a terminação de desejo exige ㄹ antes de 래요: 갈래요.",
+   "먹으래요": "먹으래요 relata uma ordem ('diz para ...'); a terminação de desejo exige ㄹ antes de 래요: 먹을래요.",
+   "먹는래요": "먹는래요 usa um modificador de presente ou passado; a terminação de desejo exige ㄹ: 먹을래요.",
+   "앉는래요": "앉는래요 usa um modificador de presente ou passado; a terminação de desejo exige ㄹ: 앉을래요.",
+   "간래요": "간래요 usa um modificador de presente ou passado; a terminação de desejo exige ㄹ: 갈래요.",
+   "마실는데요": "마실는데요 não é uma forma real; a terminação de desejo é 마실래요.",
+   "쉬을래요": "쉬을래요 acrescenta 을 a um radical de vogal; um radical de vogal recebe só ㄹ: 쉴래요.",
+   "가을래요": "가을래요 acrescenta 을 a um radical de vogal; um radical de vogal recebe só ㄹ: 갈래요.",
+   "쉴까요": "쉴까요 pergunta 'vamos descansar?'; quem fala declara um desejo, o que exige 쉴래요.",
+   "갈게요": "갈게요 é uma promessa ('eu vou'); o desejo ou convite exige 갈래요.",
+   "앉을까요": "앉을까요 pergunta 'vamos sentar?'; quem fala declara um desejo, o que exige 앉을래요."
+  }
  },
  "seems-eun-ga-boda": {
   "t": "-(으)ㄴ가 보다 / -나 보다 – pelo visto",
-  "x": "Conclusão tirada de indícios que você observa. Adjetivos levam (으)ㄴ가 봐요 (바쁜가 봐요) e substantivos 인가 봐요; verbos, 있다 / 없다 e passados costumam levar 나 봐요 (가나 봐요). Também se ouve -는가 봐요 com verbos. \"비가 오나 봐요.\" (Parece que está chovendo.) \"민수 씨가 많이 바쁜가 봐요.\" (O Minsu deve estar muito ocupado.) \"벌써 갔나 봐요.\" (Pelo visto já foram.) Não use sobre si nem sobre o que você viu diretamente."
+  "x": "Uma conclusão tirada de evidências que você observa. Adjetivos usam (으)ㄴ가 봐요 (바쁜가 봐요), substantivos 인가 봐요; verbos, 있다 / 없다 e formas no passado costumam usar 나 봐요 (가나 봐요). Também se ouve -는가 봐요 com verbos. Exemplos: \"비가 오나 봐요.\" (Parece que está chovendo.) \"민수 씨가 많이 바쁜가 봐요.\" (O Minsu deve estar muito ocupado.) \"벌써 갔나 봐요.\" (Parece que já foram embora.) Não use sobre você mesmo nem sobre o que viu acontecer diretamente. 봐요 aqui é a forma polida de 보다, escrita separada do verbo.",
+  "mw": [
+   "Um adjetivo usa (으)ㄴ가, não 나: 피곤한가 봐요.",
+   "Um verbo usa 나 봐요, não (으)ㄴ가: 오나 봐요."
+  ],
+  "ow": {
+   "봅니다요": "봅니다요 mistura a terminação formal com 요; a forma polida é 봐요.",
+   "보아요요": "보아요요 repete 요; a forma polida contraída é 봐요.",
+   "보다요": "보다요 não é uma terminação real; a forma polida é 봐요.",
+   "피곤하은가": "피곤하은가 acrescenta 은 a um radical de vogal; um radical de vogal recebe ㄴ: 피곤한가.",
+   "피곤한나": "피곤한나 mistura o modificador adjetival ㄴ com a terminação verbal 나; um adjetivo usa 가: 피곤한가.",
+   "피곤하는가": "피곤하는가 trata o adjetivo como verbo; adjetivos usam ㄴ: 피곤한가.",
+   "와나": "와나 usa a forma 아 / 어 de 오다; a terminação de suposição se liga ao radical: 왔나 (passado) ou 오나 (presente).",
+   "오은가": "오은가 trata o verbo como adjetivo; um verbo no passado usa 나: 왔나.",
+   "왔는가나": "왔는가나 não é uma forma real; um verbo no passado usa 나: 왔나."
+  }
  },
  "the-more-eulsurok": {
   "t": "-(으)ㄹ수록 – quanto mais…",
-  "x": "Após vogal ou radical em ㄹ acrescente ㄹ수록 (갈수록, 살수록) e após outras consoantes 을수록 (많을수록). Uma coisa cresce conforme a outra: \"한국어는 공부할수록 재미있어요.\" (Quanto mais se estuda coreano, mais divertido fica.) \"많을수록 좋아요.\" (Quanto mais, melhor.) \"그 노래는 들을수록 좋아요.\" (Quanto mais ouço essa música, mais gosto.) Para enfatizar, ponha -(으)면 antes: 보면 볼수록. Um só padrão cobre as duas partes de 'quanto mais…, mais…'."
+  "x": "Depois de radical em vogal ou ㄹ acrescente ㄹ수록 (갈수록, 살수록), depois de outras consoantes 을수록 (많을수록). Uma coisa aumenta à medida que a outra aumenta: \"한국어는 공부할수록 재미있어요.\" (Quanto mais se estuda coreano, mais divertido fica.) \"많을수록 좋아요.\" (Quanto mais, melhor.) \"그 노래는 들을수록 좋아요.\" (Quanto mais ouço essa música, mais gosto dela.) Para enfatizar, coloque -(으)면 antes: 보면 볼수록. Esse único padrão cobre as duas metades de 'quanto mais..., mais...'. A parte antes de 수록 sempre tem o modificador ㄹ / 을 e se junta sem espaço.",
+  "mw": [
+   "A terminação é ㄹ수록 direto no radical, não 면록: 공부할수록.",
+   "O modificador ㄹ é obrigatório antes de 수록: 올라갈수록, não 올라가수록."
+  ],
+  "ow": {
+   "면록": "면록 não é uma terminação real; o padrão é ㄹ수록 (ou -(으)면 -(으)ㄹ수록 para enfatizar).",
+   "서록": "서록 não é uma terminação real; o padrão é ㄹ수록.",
+   "수로": "수로 é um substantivo que significa 'canal de água'; a terminação de aumento se escreve 수록.",
+   "먹을지라도": "먹을지라도 significa 'mesmo que eu coma' (concessão); o padrão de aumento exige 먹을수록.",
+   "먹을뿐더러": "먹을뿐더러 significa 'não só ... mas também'; o padrão de aumento exige 먹을수록.",
+   "먹을까": "먹을까 pergunta 'devo comer?' ou expressa preocupação; o padrão de aumento exige 먹을수록.",
+   "러": "러 expressa finalidade com verbos de movimento (먹으러 가다); o padrão de aumento exige 수록.",
+   "자": "자 é uma terminação casual de sugestão (먹자); o padrão de aumento exige 수록.",
+   "던": "던 é o modificador retrospectivo; o padrão de aumento exige 수록.",
+   "올라갈지라도": "올라갈지라도 significa 'mesmo que suba' (concessão); o padrão de aumento exige 올라갈수록.",
+   "올라갈뿐더러": "올라갈뿐더러 significa 'não só subir ... mas também'; o padrão de aumento exige 올라갈수록.",
+   "올라갈까": "올라갈까 pergunta 'vamos subir?' ou expressa preocupação; o padrão de aumento exige 올라갈수록."
+  }
  },
  "or-ina": {
   "t": "(이)나 – ou; nada menos que",
-  "x": "Use 이나 após consoante final e 나 após vogal. Entre substantivos significa 'ou': \"커피나 차를 마실래요?\" (Quer café ou chá?) Depois de uma quantidade, mostra surpresa pelo tanto: \"사과를 열 개나 먹었어요.\" (Comi nada menos que dez maçãs.) No fim de uma escolha, pode sugerir algo casualmente: \"영화나 볼까요?\" (Vamos ver um filme ou algo assim?) Para unir verbos com 'ou', use -거나. 밖에, ao contrário, marca que é pouco."
+  "x": "Use 이나 depois de consoante final, 나 depois de vogal. Entre substantivos significa 'ou': \"커피나 차를 마실래요?\" (Quer café ou chá?) Depois de uma quantidade mostra surpresa com o tanto que é: \"사과를 열 개나 먹었어요.\" (Comi nada menos que dez maçãs.) No fim de uma escolha pode sugerir algo de modo casual: \"영화나 볼까요?\" (Que tal assistirmos a um filme ou algo assim?) Para ligar verbos com 'ou', use -거나. Compare com 밖에, que marca o pouco. A escolha entre 나 e 이나 depende só do som do substantivo anterior.",
+  "mw": [
+   "Depois de vogal use 나, não 이나: 커피나 차를.",
+   "Depois de consoante use 이나, não 나: 밥이나 먹을까요?"
+  ],
+  "ow": {
+   "이나": "이나 se usa depois de consoante; o substantivo aqui termina em vogal, então é preciso 나.",
+   "를": "를 é uma partícula de objeto; marca o objeto e não dá uma escolha ('ou'), que exige 나 / 이나.",
+   "가": "가 é uma partícula de sujeito; não dá uma escolha ('ou'), que exige 나 / 이나.",
+   "에": "에 marca tempo ou lugar; não dá uma escolha ('ou'), que exige 나 / 이나.",
+   "나": "나 se usa depois de vogal; o substantivo aqui termina em consoante, então é preciso 이나.",
+   "은": "은 é uma partícula de tópico; não dá uma escolha ('ou'), que exige 나 / 이나.",
+   "을": "을 é uma partícula de objeto; não dá uma escolha ('ou'), que exige 나 / 이나.",
+   "는": "는 é uma partícula de tópico; não dá uma escolha ('ou'), que exige 나 / 이나.",
+   "밖에": "밖에 significa 'nada além de' e exige verbo negativo; aqui a frase é afirmativa e significa 'nada menos que'.",
+   "마다": "마다 significa 'cada'; não expressa 'ou' nem 'nada menos que', que exigem 나 / 이나."
+  }
  },
  "even-ilado": {
   "t": "(이)라도 – ao menos, que seja",
-  "x": "Use 이라도 após consoante final e 라도 após vogal. Oferece uma segunda opção quando a ideal não é possível: \"바쁘면 전화라도 해 주세요.\" (Se estiver ocupado, ao menos me ligue.) \"밥이 없으면 빵이라도 먹어요.\" (Se não houver arroz, comamos pão mesmo.) \"잠깐이라도 쉬세요.\" (Descanse, nem que seja um instante.) Com palavras interrogativas significa 'qualquer': 언제라도 'a qualquer hora'. 도 sozinho é só 'também', sem a ideia de se contentar."
+  "x": "Use 이라도 depois de consoante final, 라도 depois de vogal. Oferece uma segunda opção quando a ideal não é possível: \"바쁘면 전화라도 해 주세요.\" (Se estiver ocupado, ao menos me ligue.) \"밥이 없으면 빵이라도 먹어요.\" (Se não há arroz, vamos comer ao menos pão.) \"잠깐이라도 쉬세요.\" (Descanse, nem que seja por um momento.) Com palavras interrogativas significa 'qualquer': 언제라도 'a qualquer hora'. 도 sozinho significa apenas 'também' e não tem o sentido de 'contentar-se'. A escolha entre 라도 e 이라도 depende só do som final do substantivo.",
+  "mw": [
+   "Depois de vogal use 라도, não 이라도: 전화라도.",
+   "Depois de consoante use 이라도, não 라도: 물이라도."
+  ],
+  "ow": {
+   "나도": "나도 significa 'eu também' ou 'até / também' depois de vogal; 'ao menos' exige 라도.",
+   "만도": "만도 significa 'nem sequer' em negativas (적은 만도); 'ao menos' exige 라도 / 이라도.",
+   "이라도": "이라도 se usa depois de consoante; o substantivo aqui termina em vogal, então é preciso 라도.",
+   "라도": "라도 se usa depois de vogal; o substantivo aqui termina em consoante, então é preciso 이라도."
+  }
  },
  "nothing-but-bakke": {
   "t": "밖에 – só (com negativa)",
-  "x": "Ligue 밖에 a um substantivo ou quantidade; tem uma só forma e sempre pede verbo negativo: 없다, 안, 못, 모르다. Enfatiza que há pouco: \"돈이 천 원밖에 없어요.\" (Só tenho 1.000 wons.) \"한 시간밖에 못 잤어요.\" (Só consegui dormir uma hora.) \"한국어는 조금밖에 몰라요.\" (Só sei um pouco de coreano.) Verbo afirmativo é erro. 만 também significa 'só', mas é neutro e aceita verbo afirmativo. Escrito separado, 밖에 significa 'fora'."
+  "x": "Junte 밖에 a um substantivo ou quantidade; tem uma só forma e sempre exige verbo negativo: 없다, 안, 못, 모르다. Enfatiza que há pouco: \"돈이 천 원밖에 없어요.\" (Tenho só mil wons.) \"한 시간밖에 못 잤어요.\" (Dormi só uma hora.) \"한국어는 조금밖에 몰라요.\" (Sei só um pouco de coreano.) Um verbo afirmativo está errado aqui. 만 também significa 'só', mas é neutro e aceita verbo afirmativo. Escrito separado, 밖에 significa 'fora'. Substitui 이 / 가 e 을 / 를 e se escreve sem espaço.",
+  "mw": [
+   "밖에 exige um verbo negativo: 없어요, não 있어요.",
+   "O verbo deve ser negativo: 못 잤어요, não 잤어요."
+  ],
+  "ow": {
+   "을": "을 é uma partícula de objeto; marca o objeto e não significa 'nada além de', que exige 밖에.",
+   "에게": "에게 marca uma pessoa que recebe; não significa 'nada além de', que exige 밖에.",
+   "로": "로 marca direção ou meio; não significa 'nada além de', que exige 밖에.",
+   "으로": "으로 marca direção ou meio; não significa 'nada além de', que exige 밖에.",
+   "에": "에 marca tempo ou lugar; não significa 'nada além de', que exige 밖에.",
+   "한테": "한테 marca uma pessoa que recebe; não significa 'nada além de', que exige 밖에.",
+   "를": "를 é uma partícula de objeto; não significa 'nada além de', que exige 밖에.",
+   "의": "의 é uma partícula de posse ('de'); não significa 'nada além de', que exige 밖에."
+  }
  },
  "passive-i-hi-li-gi": {
   "t": "-이/히/리/기- – verbos passivos",
-  "x": "Alguns verbos transitivos formam a passiva com um sufixo: 보다 → 보이다, 닫다 → 닫히다, 열다 → 열리다, 안다 → 안기다. Qual sufixo cada verbo pede é preciso decorar. O afetado leva 이 / 가, não 을 / 를: \"문이 열렸어요.\" (A porta se abriu.) \"산이 잘 보여요.\" (A montanha se vê bem.) \"도둑이 경찰에게 잡혔어요.\" (O ladrão foi pego pela polícia.) O agente leva 에게 ou 에. Verbos em 하다 usam 되다."
+  "x": "Alguns verbos transitivos formam a passiva com um sufixo: 보다 → 보이다, 닫다 → 닫히다, 열다 → 열리다, 안다 → 안기다. O sufixo de cada verbo deve ser memorizado. A coisa afetada recebe 이 / 가, não 을 / 를: \"문이 열렸어요.\" (A porta abriu.) \"산이 잘 보여요.\" (Dá para ver bem a montanha.) \"도둑이 경찰에게 잡혔어요.\" (O ladrão foi pego pela polícia.) O agente recebe 에게 ou 에. Verbos em 하다 usam 되다. Compare a ativa 경찰이 도둑을 잡았어요, em que o agente é o sujeito.",
+  "mw": [
+   "Uma passiva exige a forma passiva: 열렸어요 (abriu), não a ativa 열었어요.",
+   "Use a passiva 잡혔어요 quando o sujeito é pego: 도둑이 잡혔어요, não 잡았어요."
+  ],
+  "ow": {
+   "열었어요": "열었어요 é o verbo ativo (o sujeito pratica a ação); a frase exige a forma passiva 열렸어요.",
+   "닫아요": "닫아요 é o verbo ativo (o sujeito pratica a ação); a frase exige a forma passiva 닫혔어요.",
+   "닫았어요": "닫았어요 é o verbo ativo (o sujeito pratica a ação); a frase exige a forma passiva 닫혔어요.",
+   "잡아요": "잡아요 é o verbo ativo (o sujeito pratica a ação); a frase exige a forma passiva 잡혔어요.",
+   "잡았어요": "잡았어요 é o verbo ativo (o sujeito pratica a ação); a frase exige a forma passiva 잡혔어요.",
+   "봐요": "봐요 é o verbo ativo (o sujeito pratica a ação); a frase exige a forma passiva 보여요.",
+   "봤어요": "봤어요 é o verbo ativo (o sujeito pratica a ação); a frase exige a forma passiva 보여요.",
+   "막아요": "막아요 é o verbo ativo (o sujeito pratica a ação); a frase exige a forma passiva 막혀요.",
+   "듣혀요": "듣혀요 é o verbo ativo (o sujeito pratica a ação); a frase exige a forma passiva 들려요.",
+   "들어요": "들어요 é o verbo ativo (o sujeito pratica a ação); a frase exige a forma passiva 들려요.",
+   "열렸다요": "열렸다요 não é uma forma correta; a forma correta aqui é 열렸어요.",
+   "막이요": "막이요 não é uma forma correta; a forma correta aqui é 막혀요.",
+   "막히요": "막히요 não é uma forma correta; a forma correta aqui é 막혀요.",
+   "들리요": "들리요 não é uma forma correta; a forma correta aqui é 들려요.",
+   "열려서요": "열려서요 significa 'porque abriu' com 서; a frase exige o passado passivo simples 열렸어요."
+  }
  },
  "causative-i-hi-gi": {
   "t": "-이/히/리/기/우- – verbos causativos",

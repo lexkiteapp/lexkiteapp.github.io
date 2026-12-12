@@ -3551,7 +3551,28 @@
    "example": "어제 말했잖아요.",
    "example_en": "I told you yesterday, remember?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간 + 잖아요 · 았잖아요 / 었잖아요 · N + (이)잖아요",
+   "mistakes": [
+    {
+     "wrong": "김치는 맵잖아서요.",
+     "right": "김치는 맵잖아요."
+    },
+    {
+     "wrong": "오늘은 쉬는 날이잖다요.",
+     "right": "오늘은 쉬는 날이잖아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어제 말했잖아요.",
+     "en": "I told you yesterday, remember?"
+    },
+    {
+     "s": "오늘은 일요일이잖아요.",
+     "en": "It's Sunday, after all."
+    }
+   ]
   },
   {
    "id": "reason-geodeunyo",
@@ -3562,7 +3583,28 @@
    "example": "저는 지금 바빠요. 일이 많거든요.",
    "example_en": "I'm busy now. I have a lot of work, you see.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간 + 거든요 · 았거든요 / 었거든요 · N + (이)거든요",
+   "mistakes": [
+    {
+     "wrong": "저는 지금 바빠요. 일이 많거든.",
+     "right": "저는 지금 바빠요. 일이 많거든요."
+    },
+    {
+     "wrong": "오늘 못 가요. 약속이 있거든데요.",
+     "right": "오늘 못 가요. 약속이 있거든요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 지금 바빠요. 일이 많거든요.",
+     "en": "I'm busy now. I have a lot of work, you see."
+    },
+    {
+     "s": "못 갔어요. 감기에 걸렸거든요.",
+     "en": "I couldn't go. I had caught a cold."
+    }
+   ]
   },
   {
    "id": "promise-eulgeyo",
@@ -3573,7 +3615,28 @@
    "example": "제가 할게요.",
    "example_en": "I will do it.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ게요 · 어간(받침○) + 을게요 · ㄹ어간 + 게요 (1인칭 약속)",
+   "mistakes": [
+    {
+     "wrong": "내일 다시 올께요.",
+     "right": "내일 다시 올게요."
+    },
+    {
+     "wrong": "제가 하는게요.",
+     "right": "제가 할게요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "제가 할게요.",
+     "en": "I'll do it."
+    },
+    {
+     "s": "내일 다시 전화할게요.",
+     "en": "I'll call again tomorrow."
+    }
+   ]
   },
   {
    "id": "want-eulraeyo",
@@ -3584,7 +3647,28 @@
    "example": "저는 커피 마실래요.",
    "example_en": "I'll have coffee.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ래요 · 어간(받침○) + 을래요 · ㄹ어간 + 래요 (의사·제안)",
+   "mistakes": [
+    {
+     "wrong": "저는 커피 마실께요.",
+     "right": "저는 커피 마실래요."
+    },
+    {
+     "wrong": "뭐 먹는래요?",
+     "right": "뭐 먹을래요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 커피 마실래요.",
+     "en": "I'll have coffee."
+    },
+    {
+     "s": "같이 산책할래요?",
+     "en": "Do you want to go for a walk together?"
+    }
+   ]
   },
   {
    "id": "seems-eun-ga-boda",
@@ -3595,7 +3679,28 @@
    "example": "비가 오나 봐요.",
    "example_en": "It seems to be raining.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·있다·과거 + 나 봐요 · A + (으)ㄴ가 봐요 · N + 인가 봐요",
+   "mistakes": [
+    {
+     "wrong": "민수 씨가 많이 피곤한나 봐요.",
+     "right": "민수 씨가 많이 피곤한가 봐요."
+    },
+    {
+     "wrong": "비가 오은가 봐요.",
+     "right": "비가 오나 봐요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 오나 봐요.",
+     "en": "It seems to be raining."
+    },
+    {
+     "s": "민수 씨가 많이 바쁜가 봐요.",
+     "en": "Minsu must be very busy."
+    }
+   ]
   },
   {
    "id": "the-more-eulsurok",
@@ -3606,7 +3711,28 @@
    "example": "한국어는 공부할수록 재미있어요.",
    "example_en": "The more I study Korean, the more fun it is.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×·ㄹ) + ㄹ수록 · 어간(받침○) + 을수록 · -(으)면 -(으)ㄹ수록",
+   "mistakes": [
+    {
+     "wrong": "한국어는 공부하면록 재미있어요.",
+     "right": "한국어는 공부할수록 재미있어요."
+    },
+    {
+     "wrong": "산은 높이 올라가수록 공기가 차가워져요.",
+     "right": "산은 높이 올라갈수록 공기가 차가워져요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "한국어는 공부할수록 재미있어요.",
+     "en": "The more I study Korean, the more fun it is."
+    },
+    {
+     "s": "그 노래는 들을수록 좋아요.",
+     "en": "The more I hear that song, the more I like it."
+    }
+   ]
   },
   {
    "id": "or-ina",
@@ -3617,7 +3743,28 @@
    "example": "커피나 차를 마실래요?",
    "example_en": "Would you like coffee or tea?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침×) + 나 · N(받침○) + 이나 · 수량 + (이)나 · V + 거나",
+   "mistakes": [
+    {
+     "wrong": "커피이나 차를 마실래요?",
+     "right": "커피나 차를 마실래요?"
+    },
+    {
+     "wrong": "밥나 먹을까요?",
+     "right": "밥이나 먹을까요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "커피나 차를 마실래요?",
+     "en": "Would you like coffee or tea?"
+    },
+    {
+     "s": "사과를 열 개나 먹었어요.",
+     "en": "I ate as many as ten apples."
+    }
+   ]
   },
   {
    "id": "even-ilado",
@@ -3628,7 +3775,28 @@
    "example": "바쁘면 전화라도 해 주세요.",
    "example_en": "If you're busy, at least call me.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침×) + 라도 · N(받침○) + 이라도 · 의문사 + (이)라도",
+   "mistakes": [
+    {
+     "wrong": "바쁘면 전화이라도 해 주세요.",
+     "right": "바쁘면 전화라도 해 주세요."
+    },
+    {
+     "wrong": "시간이 없으면 물라도 마셔요.",
+     "right": "시간이 없으면 물이라도 마셔요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "바쁘면 전화라도 해 주세요.",
+     "en": "If you're busy, at least call me."
+    },
+    {
+     "s": "잠깐이라도 쉬세요.",
+     "en": "Rest, even just for a moment."
+    }
+   ]
   },
   {
    "id": "nothing-but-bakke",
@@ -3639,7 +3807,28 @@
    "example": "돈이 천 원밖에 없어요.",
    "example_en": "I have only 1,000 won.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 밖에 + 없다 · 안 + V · 못 + V · 모르다",
+   "mistakes": [
+    {
+     "wrong": "돈이 천 원밖에 있어요.",
+     "right": "돈이 천 원밖에 없어요."
+    },
+    {
+     "wrong": "한 시간밖에 잤어요.",
+     "right": "한 시간밖에 못 잤어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "돈이 천 원밖에 없어요.",
+     "en": "I have only 1,000 won."
+    },
+    {
+     "s": "한국어는 조금밖에 몰라요.",
+     "en": "I know only a little Korean."
+    }
+   ]
   },
   {
    "id": "passive-i-hi-li-gi",
@@ -3650,7 +3839,28 @@
    "example": "문이 열렸어요.",
    "example_en": "The door was opened. (It opened.)",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "보다 → 보이다 · 닫다 → 닫히다 · 열다 → 열리다 · 안다 → 안기다 (이 / 가 + 피동) · N + 에게 / 에",
+   "mistakes": [
+    {
+     "wrong": "문이 열었어요.",
+     "right": "문이 열렸어요."
+    },
+    {
+     "wrong": "도둑이 경찰에게 잡았어요.",
+     "right": "도둑이 경찰에게 잡혔어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "문이 열렸어요.",
+     "en": "The door was opened. (It opened.)"
+    },
+    {
+     "s": "산이 잘 보여요.",
+     "en": "The mountain can be seen clearly."
+    }
+   ]
   },
   {
    "id": "causative-i-hi-gi",

@@ -2105,43 +2105,199 @@
  },
  "you-know-janayo": {
   "t": "-잖아요 – ...mà",
-  "x": "Thêm 잖아요 vào gốc; quá khứ là -았잖아요 / -었잖아요; danh từ dùng (이)잖아요. Dùng để nhắc điều cả hai đã biết hoặc chỉ ra điều hiển nhiên: \"어제 말했잖아요.\" (Hôm qua tôi nói rồi mà.) \"오늘은 일요일이잖아요.\" (Hôm nay Chủ nhật mà.) \"그 식당은 비싸잖아요.\" (Quán đó đắt mà.) Mẫu này dễ nghe như trách móc, nên cẩn thận khi nói với người trên. Không dùng cho thông tin người nghe chưa thể biết; khi đó dùng -거든요."
+  "x": "Thêm 잖아요 vào gốc từ; quá khứ là -았잖아요 / -었잖아요; danh từ dùng (이)잖아요. Cấu trúc nhắc người nghe điều cả hai đã biết, hoặc chỉ ra điều hiển nhiên: \"어제 말했잖아요.\" (Hôm qua tôi nói rồi mà, nhớ không?) \"오늘은 일요일이잖아요.\" (Hôm nay là Chủ nhật mà.) \"그 식당은 비싸잖아요.\" (Quán đó đắt mà, bạn biết đấy.) Nghe có thể như đang trách móc, nên cần cẩn thận với người lớn tuổi hơn. Đừng dùng cho tin mà người nghe không thể biết; khi đó hãy dùng -거든요. Đây là dạng rút gọn của -지 않아요, nên kết thúc câu và không thêm đuôi nào nữa.",
+  "mw": [
+   "잖아요 đã kết thúc câu rồi; đừng thêm 서요 vào: 맵잖아요.",
+   "Đuôi câu là 잖아요, không phải 잖다요: 날이잖아요."
+  ],
+  "ow": {
+   "잖아서요": "잖아서요 thêm 서요 (chỉ lý do) vào đuôi câu; 잖아요 đã kết thúc câu và không nhận thêm gì nữa.",
+   "잖다요": "잖다요 không phải là đuôi câu có thật; dạng lịch sự là 잖아요.",
+   "잖은요": "잖은요 không phải là đuôi câu có thật; dạng lịch sự là 잖아요."
+  }
  },
  "reason-geodeunyo": {
   "t": "-거든요 – vì là, chả là",
-  "x": "Thêm 거든요 vào gốc; quá khứ là -았거든요 / -었거든요; danh từ dùng (이)거든요. Đưa ra lý do hay bối cảnh người nghe chưa biết, thường là một câu riêng sau câu chính: \"저는 지금 바빠요. 일이 많거든요.\" (Giờ tôi bận. Chả là nhiều việc quá.) \"못 갔어요. 감기에 걸렸거든요.\" (Tôi không đi được. Vì bị cảm mà.) Đây là lối nói miệng, lịch sự vừa phải; tránh dùng trong văn bản trang trọng hoặc khi giải trình với cấp trên."
+  "x": "Thêm 거든요 vào gốc từ; quá khứ là -았거든요 / -었거든요; danh từ dùng (이)거든요. Cấu trúc nêu lý do hoặc bối cảnh mà người nghe chưa biết, thường đặt ở câu riêng sau câu khẳng định: \"저는 지금 바빠요. 일이 많거든요.\" (Bây giờ tôi bận. Vì tôi có nhiều việc ấy mà.) \"못 갔어요. 감기에 걸렸거든요.\" (Tôi không đi được. Vì tôi bị cảm.) Đây là lối nói thân mật lịch sự trong văn nói; tránh dùng trong văn viết trang trọng hoặc khi giải thích với cấp trên. Bỏ 요 thì 거든 là dạng thân mật chỉ dùng với bạn bè. Khác với -잖아요, người nghe chưa biết lý do này.",
+  "mw": [
+   "Nói lịch sự cần có 요: 많거든요, không phải 많거든 (thân mật).",
+   "거든요 kết thúc câu và không nhận thêm đuôi nào: 있거든요, không phải 있거든데요."
+  ],
+  "ow": {
+   "거든": "거든 là dạng thân mật không có 요; nói lịch sự cần 거든요.",
+   "거든다요": "거든다요 không phải là đuôi câu có thật; dạng lịch sự là 거든요.",
+   "거든데요": "거든데요 trộn lẫn 거든 và -는데요; đuôi câu giải thích chỉ đơn giản là 거든요."
+  }
  },
  "promise-eulgeyo": {
   "t": "-(으)ㄹ게요 – tôi sẽ... nhé",
-  "x": "Sau nguyên âm thêm ㄹ게요 (할게요), sau patchim thêm 을게요 (먹을게요); gốc ㄹ chỉ thêm 게요 (만들게요). Là lời hứa hoặc quyết định có tính đến người nghe, chỉ dùng cho 'tôi, chúng tôi': \"제가 할게요.\" (Để tôi làm cho.) \"내일 다시 전화할게요.\" (Mai tôi sẽ gọi lại.) \"잘 먹을게요.\" (Tôi xin phép ăn ngon miệng.) Đọc gần như 할께요 nhưng phải viết 게. Không dùng trong câu hỏi; muốn hỏi thì dùng -(으)ㄹ까요 hoặc -(으)ㄹ래요."
+  "x": "Sau nguyên âm thêm ㄹ게요 (할게요), sau phụ âm thêm 을게요 (먹을게요); gốc từ có ㄹ thêm 게요 (만들게요). Đây là lời hứa hoặc quyết định có tính đến người nghe, chỉ dùng cho 'tôi' hoặc 'chúng ta': \"제가 할게요.\" (Tôi sẽ làm.) \"내일 다시 전화할게요.\" (Mai tôi sẽ gọi lại.) \"잘 먹을게요.\" (Tôi sẽ ăn ngon miệng.) Phát âm giống 할께요 nhưng viết bằng 게. Không dùng trong câu hỏi; hãy hỏi bằng -(으)ㄹ까요 hoặc -(으)ㄹ래요. Động từ phải mang dạng tương lai với ㄹ, không dùng 는 hiện tại hay 았 / 었 quá khứ.",
+  "mw": [
+   "Viết đuôi câu bằng 게, không phải 께, dù nghe giống 께: 올게요.",
+   "Đuôi câu là ㄹ게요, không phải 는게요: 제가 할게요."
+  ],
+  "ow": {
+   "하께요": "하께요 viết bằng 께, nhưng đuôi câu sau định từ ㄹ phải viết bằng 게: 할게요.",
+   "오께요": "오께요 viết bằng 께, nhưng đuôi câu sau định từ ㄹ phải viết bằng 게: 올게요.",
+   "지키께요": "지키께요 viết bằng 께, nhưng đuôi câu sau định từ ㄹ phải viết bằng 게: 지킬게요.",
+   "닫으께요": "닫으께요 viết bằng 께, nhưng đuôi câu sau định từ ㄹ phải viết bằng 게: 닫을게요.",
+   "보내께요": "보내께요 viết bằng 께, nhưng đuôi câu sau định từ ㄹ phải viết bằng 게: 보낼게요.",
+   "했게요": "했게요 đặt dấu quá khứ trước 게요; lời hứa cần ㄹ mang dạng tương lai: 할게요.",
+   "왔게요": "왔게요 đặt dấu quá khứ trước 게요; lời hứa cần ㄹ mang dạng tương lai: 올게요.",
+   "지켰게요": "지켰게요 đặt dấu quá khứ trước 게요; lời hứa cần ㄹ mang dạng tương lai: 지킬게요.",
+   "닫았게요": "닫았게요 đặt dấu quá khứ trước 게요; lời hứa cần ㄹ mang dạng tương lai: 닫을게요.",
+   "보냈게요": "보냈게요 đặt dấu quá khứ trước 게요; lời hứa cần ㄹ mang dạng tương lai: 보낼게요.",
+   "하는게요": "하는게요 dùng định từ hiện tại 는; lời hứa cần định từ ㄹ: 할게요.",
+   "오는게요": "오는게요 dùng định từ hiện tại 는; lời hứa cần định từ ㄹ: 올게요.",
+   "지키는게요": "지키는게요 dùng định từ hiện tại 는; lời hứa cần định từ ㄹ: 지킬게요.",
+   "닫는게요": "닫는게요 dùng định từ hiện tại 는; lời hứa cần định từ ㄹ: 닫을게요.",
+   "보내는게요": "보내는게요 dùng định từ hiện tại 는; lời hứa cần định từ ㄹ: 보낼게요."
+  }
  },
  "want-eulraeyo": {
   "t": "-(으)ㄹ래요 – muốn...; ...không?",
-  "x": "Sau nguyên âm thêm ㄹ래요 (갈래요), sau patchim thêm 을래요 (먹을래요); gốc ㄹ chỉ thêm 래요 (살래요). Trong câu kể là lựa chọn của bản thân, trong câu hỏi là hỏi ý muốn người nghe: \"저는 커피 마실래요.\" (Tôi uống cà phê.) \"같이 산책할래요?\" (Đi dạo cùng không?) \"저는 집에 있을래요.\" (Tôi thích ở nhà hơn.) Mức lịch sự thân mật, nên với người lớn tuổi hãy nói -(으)실래요 hoặc -(으)시겠어요. Không dùng cho ngôi thứ ba."
+  "x": "Sau nguyên âm thêm ㄹ래요 (갈래요), sau phụ âm thêm 을래요 (먹을래요); gốc từ có ㄹ thêm 래요 (쉴래요). Trong câu kể, nó diễn đạt lựa chọn của chính bạn; trong câu hỏi, nó hỏi mong muốn của người nghe: \"저는 커피 마실래요.\" (Tôi sẽ uống cà phê.) \"같이 산책할래요?\" (Bạn có muốn đi dạo cùng không?) \"저는 집에 있을래요.\" (Tôi muốn ở nhà hơn.) Đây là lối nói thân mật lịch sự, nên với người lớn tuổi hãy dùng -(으)실래요 hoặc -(으)시겠어요. Không bao giờ dùng cho ngôi thứ ba. Khác với -(으)ㄹ게요, nó có thể là câu hỏi và thể hiện mong muốn chứ không phải lời hứa.",
+  "mw": [
+   "Đuôi câu chỉ ý muốn là 래요, không phải 께요: 마실래요.",
+   "Dùng định từ ㄹ / 을, không dùng 는 hiện tại: 먹을래요."
+  ],
+  "ow": {
+   "마실께요": "마실께요 là lời hứa viết sai chính tả; đuôi câu chỉ ý muốn hoặc lựa chọn cần 래요: 마실래요.",
+   "먹을께요": "먹을께요 là lời hứa viết sai chính tả; đuôi câu chỉ ý muốn hoặc lựa chọn cần 래요: 먹을래요.",
+   "갈께요": "갈께요 là lời hứa viết sai chính tả; đuôi câu chỉ ý muốn hoặc lựa chọn cần 래요: 갈래요.",
+   "쉴께요": "쉴께요 là lời hứa viết sai chính tả; đuôi câu chỉ ý muốn hoặc lựa chọn cần 래요: 쉴래요.",
+   "앉을께요": "앉을께요 là lời hứa viết sai chính tả; đuôi câu chỉ ý muốn hoặc lựa chọn cần 래요: 앉을래요.",
+   "마시래요": "마시래요 thuật lại một mệnh lệnh ('bảo là ...'); đuôi câu chỉ ý muốn cần có ㄹ trước 래요: 마실래요.",
+   "가래요": "가래요 thuật lại một mệnh lệnh ('bảo là ...'); đuôi câu chỉ ý muốn cần có ㄹ trước 래요: 갈래요.",
+   "먹으래요": "먹으래요 thuật lại một mệnh lệnh ('bảo là ...'); đuôi câu chỉ ý muốn cần có ㄹ trước 래요: 먹을래요.",
+   "먹는래요": "먹는래요 dùng định từ hiện tại hoặc quá khứ; đuôi câu chỉ ý muốn cần ㄹ: 먹을래요.",
+   "앉는래요": "앉는래요 dùng định từ hiện tại hoặc quá khứ; đuôi câu chỉ ý muốn cần ㄹ: 앉을래요.",
+   "간래요": "간래요 dùng định từ hiện tại hoặc quá khứ; đuôi câu chỉ ý muốn cần ㄹ: 갈래요.",
+   "마실는데요": "마실는데요 không phải là dạng có thật; đuôi câu chỉ ý muốn là 마실래요.",
+   "쉬을래요": "쉬을래요 thêm 을 vào gốc từ kết thúc bằng nguyên âm; gốc từ kết thúc bằng nguyên âm chỉ nhận ㄹ: 쉴래요.",
+   "가을래요": "가을래요 thêm 을 vào gốc từ kết thúc bằng nguyên âm; gốc từ kết thúc bằng nguyên âm chỉ nhận ㄹ: 갈래요.",
+   "쉴까요": "쉴까요 hỏi 'chúng ta nghỉ nhé?'; người nói đang nêu mong muốn của mình, nên cần 쉴래요.",
+   "갈게요": "갈게요 là lời hứa ('tôi sẽ đi'); ý muốn hoặc lời mời cần 갈래요.",
+   "앉을까요": "앉을까요 hỏi 'chúng ta ngồi nhé?'; người nói đang nêu mong muốn của mình, nên cần 앉을래요."
+  }
  },
  "seems-eun-ga-boda": {
   "t": "-(으)ㄴ가 보다 / -나 보다 – xem ra, chắc là",
-  "x": "Kết luận rút ra từ dấu hiệu mình quan sát được. Tính từ dùng (으)ㄴ가 봐요 (바쁜가 봐요), danh từ 인가 봐요; động từ, 있다 / 없다 và quá khứ thường dùng 나 봐요 (가나 봐요). Với động từ cũng gặp -는가 봐요. Ví dụ: \"비가 오나 봐요.\" (Xem ra trời đang mưa.) \"민수 씨가 많이 바쁜가 봐요.\" (Chắc anh Minsu bận lắm.) \"벌써 갔나 봐요.\" (Hình như họ đi rồi.) Không dùng cho bản thân hay việc mình tận mắt thấy xảy ra."
+  "x": "Kết luận rút ra từ bằng chứng bạn quan sát được. Tính từ dùng (으)ㄴ가 봐요 (바쁜가 봐요), danh từ dùng 인가 봐요; động từ, 있다 / 없다 và dạng quá khứ thường dùng 나 봐요 (가나 봐요). Bạn cũng có thể nghe -는가 봐요 với động từ. Ví dụ: \"비가 오나 봐요.\" (Hình như trời đang mưa.) \"민수 씨가 많이 바쁜가 봐요.\" (Chắc Minsu đang rất bận.) \"벌써 갔나 봐요.\" (Có vẻ họ đã đi rồi.) Đừng dùng cho chính mình hoặc việc bạn trực tiếp chứng kiến. 봐요 ở đây là dạng lịch sự của 보다, viết tách khỏi động từ.",
+  "mw": [
+   "Tính từ dùng (으)ㄴ가, không phải 나: 피곤한가 봐요.",
+   "Động từ dùng 나 봐요, không phải (으)ㄴ가: 오나 봐요."
+  ],
+  "ow": {
+   "봅니다요": "봅니다요 trộn đuôi câu trang trọng với 요; dạng lịch sự là 봐요.",
+   "보아요요": "보아요요 lặp 요 hai lần; dạng lịch sự rút gọn là 봐요.",
+   "보다요": "보다요 không phải là đuôi câu có thật; dạng lịch sự là 봐요.",
+   "피곤하은가": "피곤하은가 thêm 은 vào gốc từ kết thúc bằng nguyên âm; gốc từ này chỉ nhận ㄴ: 피곤한가.",
+   "피곤한나": "피곤한나 trộn định từ tính từ ㄴ với đuôi động từ 나; tính từ dùng 가: 피곤한가.",
+   "피곤하는가": "피곤하는가 coi tính từ như động từ; tính từ nhận ㄴ: 피곤한가.",
+   "와나": "와나 dùng dạng 아 / 어 của 오다; đuôi phỏng đoán gắn vào gốc từ: 왔나 (quá khứ) hoặc 오나 (hiện tại).",
+   "오은가": "오은가 coi động từ như tính từ; động từ ở quá khứ dùng 나: 왔나.",
+   "왔는가나": "왔는가나 không phải là dạng có thật; động từ quá khứ dùng 나: 왔나."
+  }
  },
  "the-more-eulsurok": {
   "t": "-(으)ㄹ수록 – càng... càng",
-  "x": "Sau nguyên âm hoặc gốc ㄹ thêm ㄹ수록 (갈수록, 살수록), sau patchim khác thêm 을수록 (많을수록). Cái này tăng thì cái kia cũng tăng: \"한국어는 공부할수록 재미있어요.\" (Tiếng Hàn càng học càng thú vị.) \"많을수록 좋아요.\" (Càng nhiều càng tốt.) \"그 노래는 들을수록 좋아요.\" (Bài hát đó càng nghe càng hay.) Muốn nhấn mạnh thì đặt -(으)면 phía trước: 보면 볼수록. Chỉ một mẫu này đã đủ nghĩa 'càng... càng', không cần lặp ở vế sau."
+  "x": "Sau gốc từ kết thúc bằng nguyên âm hoặc ㄹ thêm ㄹ수록 (갈수록, 살수록), sau các phụ âm khác thêm 을수록 (많을수록). Một điều tăng lên khi điều kia tăng: \"한국어는 공부할수록 재미있어요.\" (Càng học tiếng Hàn càng thấy thú vị.) \"많을수록 좋아요.\" (Càng nhiều càng tốt.) \"그 노래는 들을수록 좋아요.\" (Bài hát đó càng nghe càng thích.) Để nhấn mạnh, đặt -(으)면 trước: 보면 볼수록. Một mẫu duy nhất bao trọn cả hai vế của 'càng ..., càng ...'. Phần trước 수록 luôn có định từ ㄹ / 을 và viết liền, không cách.",
+  "mw": [
+   "Đuôi câu là ㄹ수록 gắn thẳng vào gốc từ, không phải 면록: 공부할수록.",
+   "Cần có định từ ㄹ trước 수록: 올라갈수록, không phải 올라가수록."
+  ],
+  "ow": {
+   "면록": "면록 không phải là đuôi câu có thật; mẫu đúng là ㄹ수록 (hoặc -(으)면 -(으)ㄹ수록 để nhấn mạnh).",
+   "서록": "서록 không phải là đuôi câu có thật; mẫu đúng là ㄹ수록.",
+   "수로": "수로 là danh từ nghĩa là 'kênh nước'; đuôi chỉ sự tăng dần viết là 수록.",
+   "먹을지라도": "먹을지라도 nghĩa là 'dù có ăn' (nhượng bộ); mẫu chỉ sự tăng dần cần 먹을수록.",
+   "먹을뿐더러": "먹을뿐더러 nghĩa là 'không những ... mà còn'; mẫu chỉ sự tăng dần cần 먹을수록.",
+   "먹을까": "먹을까 hỏi 'tôi ăn nhé?' hoặc bày tỏ lo lắng; mẫu chỉ sự tăng dần cần 먹을수록.",
+   "러": "러 chỉ mục đích với động từ di chuyển (먹으러 가다); mẫu chỉ sự tăng dần cần 수록.",
+   "자": "자 là đuôi đề nghị thân mật (먹자); mẫu chỉ sự tăng dần cần 수록.",
+   "던": "던 là định từ hồi tưởng; mẫu chỉ sự tăng dần cần 수록.",
+   "올라갈지라도": "올라갈지라도 nghĩa là 'dù có tăng lên' (nhượng bộ); mẫu chỉ sự tăng dần cần 올라갈수록.",
+   "올라갈뿐더러": "올라갈뿐더러 nghĩa là 'không những tăng lên ... mà còn'; mẫu chỉ sự tăng dần cần 올라갈수록.",
+   "올라갈까": "올라갈까 hỏi 'chúng ta leo lên nhé?' hoặc bày tỏ lo lắng; mẫu chỉ sự tăng dần cần 올라갈수록."
+  }
  },
  "or-ina": {
   "t": "(이)나 – hoặc; những",
-  "x": "Có patchim dùng 이나, không patchim dùng 나. Giữa hai danh từ nghĩa là 'hoặc': \"커피나 차를 마실래요?\" (Bạn uống cà phê hay trà?) Sau số lượng thì tỏ ý ngạc nhiên vì nhiều: \"사과를 열 개나 먹었어요.\" (Tôi ăn những mười quả táo.) Cũng dùng để gợi ý một cách tùy tiện: \"영화나 볼까요?\" (Hay là đi xem phim nhỉ?) Nối hai động từ với nghĩa 'hoặc' thì dùng -거나. Trái lại, 밖에 đánh dấu số lượng quá ít."
+  "x": "Dùng 이나 sau danh từ có patchim, 나 sau nguyên âm. Giữa các danh từ, nó nghĩa là 'hoặc': \"커피나 차를 마실래요?\" (Bạn muốn uống cà phê hay trà?) Sau một số lượng, nó thể hiện sự ngạc nhiên vì nhiều: \"사과를 열 개나 먹었어요.\" (Tôi đã ăn tận mười quả táo.) Ở cuối một lựa chọn, nó có thể gợi ý nhẹ nhàng: \"영화나 볼까요?\" (Mình xem phim hay gì đó nhé?) Để nối các động từ bằng 'hoặc', hãy dùng -거나. So sánh với 밖에, chỉ sự quá ít. Việc chọn 나 hay 이나 chỉ phụ thuộc vào âm của danh từ đứng trước.",
+  "mw": [
+   "Sau nguyên âm dùng 나, không phải 이나: 커피나 차를.",
+   "Sau phụ âm dùng 이나, không phải 나: 밥이나 먹을까요?"
+  ],
+  "ow": {
+   "이나": "이나 dùng sau patchim; danh từ ở đây kết thúc bằng nguyên âm, nên cần 나.",
+   "를": "를 là trợ từ tân ngữ; nó đánh dấu tân ngữ chứ không chỉ sự lựa chọn ('hoặc'), điều này cần 나 / 이나.",
+   "가": "가 là trợ từ chủ ngữ; nó không chỉ sự lựa chọn ('hoặc'), điều này cần 나 / 이나.",
+   "에": "에 đánh dấu thời gian hoặc nơi chốn; nó không chỉ sự lựa chọn ('hoặc'), điều này cần 나 / 이나.",
+   "나": "나 dùng sau nguyên âm; danh từ ở đây kết thúc bằng patchim, nên cần 이나.",
+   "은": "은 là trợ từ chủ đề; nó không chỉ sự lựa chọn ('hoặc'), điều này cần 나 / 이나.",
+   "을": "을 là trợ từ tân ngữ; nó không chỉ sự lựa chọn ('hoặc'), điều này cần 나 / 이나.",
+   "는": "는 là trợ từ chủ đề; nó không chỉ sự lựa chọn ('hoặc'), điều này cần 나 / 이나.",
+   "밖에": "밖에 nghĩa là 'chỉ có' và cần động từ phủ định; ở đây câu khẳng định và mang nghĩa 'tận', nên không dùng được.",
+   "마다": "마다 nghĩa là 'mỗi'; nó không diễn đạt 'hoặc' hay 'tận', những nghĩa này cần 나 / 이나."
+  }
  },
  "even-ilado": {
   "t": "(이)라도 – ít ra, dù chỉ",
-  "x": "Có patchim dùng 이라도, không patchim dùng 라도. Đưa ra phương án tạm chấp nhận khi điều lý tưởng không được: \"바쁘면 전화라도 해 주세요.\" (Nếu bận thì ít ra cũng gọi điện nhé.) \"밥이 없으면 빵이라도 먹어요.\" (Không có cơm thì ăn tạm bánh mì vậy.) \"잠깐이라도 쉬세요.\" (Nghỉ đi, dù chỉ một lát.) Đi với từ để hỏi thì nghĩa là 'bất cứ': 언제라도 là 'lúc nào cũng được'. Còn 도 một mình chỉ là 'cũng', không có ý 'đành vậy'."
+  "x": "Dùng 이라도 sau danh từ có patchim, 라도 sau nguyên âm. Cấu trúc đưa ra lựa chọn thứ hai khi không thể có lựa chọn lý tưởng: \"바쁘면 전화라도 해 주세요.\" (Nếu bận thì ít nhất hãy gọi cho tôi.) \"밥이 없으면 빵이라도 먹어요.\" (Nếu không có cơm thì ít nhất hãy ăn bánh mì.) \"잠깐이라도 쉬세요.\" (Hãy nghỉ, dù chỉ một lát.) Với từ nghi vấn, nó nghĩa là 'bất kỳ': 언제라도 'bất cứ lúc nào'. 도 đứng một mình chỉ có nghĩa 'cũng' và không có nghĩa 'chấp nhận tạm'. Việc chọn 라도 hay 이라도 chỉ phụ thuộc vào âm cuối của danh từ.",
+  "mw": [
+   "Sau nguyên âm dùng 라도, không phải 이라도: 전화라도.",
+   "Sau phụ âm dùng 이라도, không phải 라도: 물이라도."
+  ],
+  "ow": {
+   "나도": "나도 nghĩa là 'tôi cũng' hoặc 'cũng' sau nguyên âm; nghĩa 'ít nhất' cần 라도.",
+   "만도": "만도 nghĩa là 'dù chỉ' trong câu phủ định (적은 만도); nghĩa 'ít nhất' cần 라도 / 이라도.",
+   "이라도": "이라도 dùng sau patchim; danh từ ở đây kết thúc bằng nguyên âm, nên cần 라도.",
+   "라도": "라도 dùng sau nguyên âm; danh từ ở đây kết thúc bằng patchim, nên cần 이라도."
+  }
  },
  "nothing-but-bakke": {
   "t": "밖에 – chỉ... (đi với phủ định)",
-  "x": "Gắn 밖에 sau danh từ hoặc số lượng; chỉ có một dạng và luôn đi với phủ định: 없다, 안, 못, 모르다. Nhấn mạnh là ít ỏi: \"돈이 천 원밖에 없어요.\" (Tôi chỉ còn có 1.000 won.) \"한 시간밖에 못 잤어요.\" (Tôi ngủ được mỗi một tiếng.) \"한국어는 조금밖에 몰라요.\" (Tiếng Hàn tôi chỉ biết chút ít.) Dùng động từ khẳng định là sai. 만 cũng là 'chỉ' nhưng trung tính và đi được với khẳng định. Khi viết rời, 밖에 nghĩa là 'ở ngoài'."
+  "x": "Gắn 밖에 vào danh từ hoặc số lượng; nó chỉ có một dạng và luôn đi với động từ phủ định: 없다, 안, 못, 모르다. Nó nhấn mạnh rằng có rất ít: \"돈이 천 원밖에 없어요.\" (Tôi chỉ có 1.000 won.) \"한 시간밖에 못 잤어요.\" (Tôi chỉ ngủ được một tiếng.) \"한국어는 조금밖에 몰라요.\" (Tôi chỉ biết chút ít tiếng Hàn.) Dùng động từ khẳng định ở đây là sai. 만 cũng nghĩa là 'chỉ' nhưng trung tính và có thể đi với động từ khẳng định. Khi viết tách rời, 밖에 nghĩa là 'bên ngoài'. Nó thay thế 이 / 가 và 을 / 를, và viết liền, không cách.",
+  "mw": [
+   "밖에 cần động từ phủ định: 없어요, không phải 있어요.",
+   "Động từ phải ở dạng phủ định: 못 잤어요, không phải 잤어요."
+  ],
+  "ow": {
+   "을": "을 là trợ từ tân ngữ; nó đánh dấu tân ngữ và không có nghĩa 'chỉ có', nghĩa này cần 밖에.",
+   "에게": "에게 đánh dấu người nhận; nó không có nghĩa 'chỉ có', nghĩa này cần 밖에.",
+   "로": "로 đánh dấu phương hướng hoặc phương tiện; nó không có nghĩa 'chỉ có', nghĩa này cần 밖에.",
+   "으로": "으로 đánh dấu phương hướng hoặc phương tiện; nó không có nghĩa 'chỉ có', nghĩa này cần 밖에.",
+   "에": "에 đánh dấu thời gian hoặc nơi chốn; nó không có nghĩa 'chỉ có', nghĩa này cần 밖에.",
+   "한테": "한테 đánh dấu người nhận; nó không có nghĩa 'chỉ có', nghĩa này cần 밖에.",
+   "를": "를 là trợ từ tân ngữ; nó không có nghĩa 'chỉ có', nghĩa này cần 밖에.",
+   "의": "의 là trợ từ sở hữu ('của'); nó không có nghĩa 'chỉ có', nghĩa này cần 밖에."
+  }
  },
  "passive-i-hi-li-gi": {
   "t": "-이/히/리/기- – động từ bị động",
-  "x": "Một số ngoại động từ tạo bị động bằng hậu tố: 보다 → 보이다, 닫다 → 닫히다, 열다 → 열리다, 안다 → 안기다. Động từ nào đi với hậu tố nào phải học thuộc. Đối tượng chịu tác động mang 이 / 가, không dùng 을 / 를: \"문이 열렸어요.\" (Cửa đã mở.) \"산이 잘 보여요.\" (Nhìn thấy núi rất rõ.) \"도둑이 경찰에게 잡혔어요.\" (Tên trộm bị cảnh sát bắt.) Người gây ra hành động đi với 에게 hoặc 에. Động từ 하다 thì dùng 되다."
+  "x": "Một số ngoại động từ tạo thể bị động bằng hậu tố: 보다 → 보이다, 닫다 → 닫히다, 열다 → 열리다, 안다 → 안기다. Mỗi động từ nhận hậu tố nào phải học thuộc. Đối tượng chịu tác động nhận 이 / 가, không phải 을 / 를: \"문이 열렸어요.\" (Cửa đã mở.) \"산이 잘 보여요.\" (Có thể nhìn thấy ngọn núi rất rõ.) \"도둑이 경찰에게 잡혔어요.\" (Tên trộm đã bị cảnh sát bắt.) Người thực hiện nhận 에게 hoặc 에. Động từ 하다 dùng 되다 thay thế. So sánh với câu chủ động 경찰이 도둑을 잡았어요, trong đó người thực hiện là chủ ngữ.",
+  "mw": [
+   "Bị động cần dạng bị động: 열렸어요 (đã mở), không phải dạng chủ động 열었어요.",
+   "Dùng bị động 잡혔어요 khi chủ ngữ bị bắt: 도둑이 잡혔어요, không phải 잡았어요."
+  ],
+  "ow": {
+   "열었어요": "열었어요 là động từ chủ động (chủ ngữ thực hiện hành động); câu cần dạng bị động 열렸어요.",
+   "닫아요": "닫아요 là động từ chủ động (chủ ngữ thực hiện hành động); câu cần dạng bị động 닫혔어요.",
+   "닫았어요": "닫았어요 là động từ chủ động (chủ ngữ thực hiện hành động); câu cần dạng bị động 닫혔어요.",
+   "잡아요": "잡아요 là động từ chủ động (chủ ngữ thực hiện hành động); câu cần dạng bị động 잡혔어요.",
+   "잡았어요": "잡았어요 là động từ chủ động (chủ ngữ thực hiện hành động); câu cần dạng bị động 잡혔어요.",
+   "봐요": "봐요 là động từ chủ động (chủ ngữ thực hiện hành động); câu cần dạng bị động 보여요.",
+   "봤어요": "봤어요 là động từ chủ động (chủ ngữ thực hiện hành động); câu cần dạng bị động 보여요.",
+   "막아요": "막아요 là động từ chủ động (chủ ngữ thực hiện hành động); câu cần dạng bị động 막혀요.",
+   "듣혀요": "듣혀요 là động từ chủ động (chủ ngữ thực hiện hành động); câu cần dạng bị động 들려요.",
+   "들어요": "들어요 là động từ chủ động (chủ ngữ thực hiện hành động); câu cần dạng bị động 들려요.",
+   "열렸다요": "열렸다요 không phải là dạng đúng; dạng đúng ở đây là 열렸어요.",
+   "막이요": "막이요 không phải là dạng đúng; dạng đúng ở đây là 막혀요.",
+   "막히요": "막히요 không phải là dạng đúng; dạng đúng ở đây là 막혀요.",
+   "들리요": "들리요 không phải là dạng đúng; dạng đúng ở đây là 들려요.",
+   "열려서요": "열려서요 nghĩa là 'vì nó đã mở' với 서; câu cần dạng bị động quá khứ đơn giản 열렸어요."
+  }
  },
  "causative-i-hi-gi": {
   "t": "-이/히/리/기/우- – động từ sai khiến",

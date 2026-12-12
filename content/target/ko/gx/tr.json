@@ -2105,43 +2105,199 @@
  },
  "you-know-janayo": {
   "t": "-잖아요 – biliyorsun ya",
-  "x": "Köke 잖아요 ekleyin; geçmiş -았잖아요 / -었잖아요; isimler (이)잖아요. İkinizin de bildiğini hatırlatır veya apaçık olanı gösterir: \"어제 말했잖아요.\" (Dün söyledim ya.) \"오늘은 일요일이잖아요.\" (Bugün pazar ya.) \"그 식당은 비싸잖아요.\" (O restoran pahalı, biliyorsun.) Sitem gibi gelebilir, büyüklerle dikkatli olun. Dinleyenin bilemeyeceği haber için kullanmayın; o zaman -거든요."
+  "x": "Gövdeye 잖아요 ekleyin; geçmiş zaman -았잖아요 / -었잖아요, isimlerde (이)잖아요 olur. Dinleyene ikinizin de bildiği bir şeyi hatırlatır ya da apaçık olanı belirtir: \"어제 말했잖아요.\" (Dün söyledim, hatırlıyorsun, değil mi?) \"오늘은 일요일이잖아요.\" (Nihayetinde bugün pazar.) \"그 식당은 비싸잖아요.\" (O restoran pahalı, biliyorsun.) Şikâyet gibi duyulabilir, bu yüzden büyüklerle dikkatli kullanın. Dinleyenin bilemeyeceği haberler için kullanmayın; onun yerine -거든요 kullanın. -지 않아요'nun kısaltmasıdır, bu yüzden cümleyi bitirir ve başka ek almaz.",
+  "mw": [
+   "잖아요 zaten cümleyi bitirir; ona 서요 eklemeyin: 맵잖아요.",
+   "Ek 잖다요 değil, 잖아요'dur: 날이잖아요."
+  ],
+  "ow": {
+   "잖아서요": "잖아서요, eke 서요 (neden) ekler; 잖아요 zaten cümleyi bitirir ve başka bir şey almaz.",
+   "잖다요": "잖다요 gerçek bir ek değildir; kibar biçim 잖아요'dur.",
+   "잖은요": "잖은요 gerçek bir ek değildir; kibar biçim 잖아요'dur."
+  }
  },
  "reason-geodeunyo": {
   "t": "-거든요 – çünkü, hani",
-  "x": "Köke 거든요 ekleyin; geçmiş -았거든요 / -었거든요; isimler (이)거든요. Dinleyenin bilmediği nedeni veya arka planı, genellikle sözden sonra ayrı cümleyle verir: \"저는 지금 바빠요. 일이 많거든요.\" (Şu an meşgulüm. İşim çok da.) \"못 갔어요. 감기에 걸렸거든요.\" (Gidemedim. Üşütmüştüm de.) Konuşma dilidir, samimi-kibardır; resmi yazıda veya üstünüze açıklama yaparken kaçının."
+  "x": "Gövdeye 거든요 ekleyin; geçmiş zaman -았거든요 / -었거든요, isimlerde (이)거든요 olur. Dinleyenin bilmediği bir neden ya da arka planı verir; genellikle ifadeden sonra ayrı bir cümlede gelir: \"저는 지금 바빠요. 일이 많거든요.\" (Şu an meşgulüm. Çok işim var da.) \"못 갔어요. 감기에 걸렸거든요.\" (Gidemedim. Üşütmüştüm de.) Konuşma dilidir ve rahat-kibardır; resmî yazıda ya da bir üste açıklama yaparken kaçının. 요 olmadan 거든 yalnızca arkadaşlar arasında kullanılan rahat bir biçimdir. -잖아요'dan farklı olarak dinleyen nedeni önceden bilmez.",
+  "mw": [
+   "Kibar konuşma 요 ister: 많거든요, rahat biçim 많거든 değil.",
+   "거든요 cümleyi bitirir ve başka ek almaz: 있거든요, 있거든데요 değil."
+  ],
+  "ow": {
+   "거든": "거든, 요 olmayan rahat biçimdir; kibar konuşma 거든요 ister.",
+   "거든다요": "거든다요 gerçek bir ek değildir; kibar biçim 거든요'dur.",
+   "거든데요": "거든데요, 거든 ile -는데요'yu karıştırır; açıklama eki yalnızca 거든요'dur."
+  }
  },
  "promise-eulgeyo": {
   "t": "-(으)ㄹ게요 – yaparım",
-  "x": "Ünlüden sonra ㄹ게요 (할게요), ünsüzden sonra 을게요 (먹을게요); ㄹ kökleri 게요 alır (만들게요). Dinleyeni gözeterek verilen söz veya karardır, yalnız 'ben' veya 'biz' için: \"제가 할게요.\" (Ben yaparım.) \"내일 다시 전화할게요.\" (Yarın tekrar ararım.) \"잘 먹을게요.\" (Afiyetle yiyeceğim, teşekkürler.) 할께요 gibi okunur ama 게 ile yazılır. Soruda kullanılmaz; -(으)ㄹ까요 veya -(으)ㄹ래요 ile sorun."
+  "x": "Ünlüden sonra ㄹ게요 (할게요), ünsüzden sonra 을게요 (먹을게요) ekleyin; ㄹ ile biten gövdeler 게요 alır (만들게요). Dinleyeni gözeterek verilen söz ya da karardır ve yalnızca 'ben' veya 'biz' için kullanılır: \"제가 할게요.\" (Ben yaparım.) \"내일 다시 전화할게요.\" (Yarın tekrar arayacağım.) \"잘 먹을게요.\" (Afiyetle yiyeceğim.) 할께요 gibi okunur ama 게 ile yazılır. Sorularda kullanılamaz; sormak için -(으)ㄹ까요 veya -(으)ㄹ래요 kullanın. Fiil gelecek biçimli, yani ㄹ'li olmalıdır; şimdiki 는 ya da geçmiş 았 / 었 olmaz.",
+  "mw": [
+   "Ek, 께 gibi duyulsa da 게 ile yazılır: 올게요.",
+   "Ek ㄹ게요'dur, 는게요 değil: 제가 할게요."
+  ],
+  "ow": {
+   "하께요": "하께요, 께 ile yazılmış; oysa ek, ㄹ niteleyicisinden sonra 게 ile yazılır: 할게요.",
+   "오께요": "오께요, 께 ile yazılmış; oysa ek, ㄹ niteleyicisinden sonra 게 ile yazılır: 올게요.",
+   "지키께요": "지키께요, 께 ile yazılmış; oysa ek, ㄹ niteleyicisinden sonra 게 ile yazılır: 지킬게요.",
+   "닫으께요": "닫으께요, 께 ile yazılmış; oysa ek, ㄹ niteleyicisinden sonra 게 ile yazılır: 닫을게요.",
+   "보내께요": "보내께요, 께 ile yazılmış; oysa ek, ㄹ niteleyicisinden sonra 게 ile yazılır: 보낼게요.",
+   "했게요": "했게요, 게요'dan önce geçmiş zaman eki koyar; söz için gelecek biçimli ㄹ gerekir: 할게요.",
+   "왔게요": "왔게요, 게요'dan önce geçmiş zaman eki koyar; söz için gelecek biçimli ㄹ gerekir: 올게요.",
+   "지켰게요": "지켰게요, 게요'dan önce geçmiş zaman eki koyar; söz için gelecek biçimli ㄹ gerekir: 지킬게요.",
+   "닫았게요": "닫았게요, 게요'dan önce geçmiş zaman eki koyar; söz için gelecek biçimli ㄹ gerekir: 닫을게요.",
+   "보냈게요": "보냈게요, 게요'dan önce geçmiş zaman eki koyar; söz için gelecek biçimli ㄹ gerekir: 보낼게요.",
+   "하는게요": "하는게요, şimdiki zaman niteleyicisi 는'yu kullanır; söz için ㄹ niteleyicisi gerekir: 할게요.",
+   "오는게요": "오는게요, şimdiki zaman niteleyicisi 는'yu kullanır; söz için ㄹ niteleyicisi gerekir: 올게요.",
+   "지키는게요": "지키는게요, şimdiki zaman niteleyicisi 는'yu kullanır; söz için ㄹ niteleyicisi gerekir: 지킬게요.",
+   "닫는게요": "닫는게요, şimdiki zaman niteleyicisi 는'yu kullanır; söz için ㄹ niteleyicisi gerekir: 닫을게요.",
+   "보내는게요": "보내는게요, şimdiki zaman niteleyicisi 는'yu kullanır; söz için ㄹ niteleyicisi gerekir: 보낼게요."
+  }
  },
  "want-eulraeyo": {
   "t": "-(으)ㄹ래요 – isterim; ister misin?",
-  "x": "Ünlüden sonra ㄹ래요 (갈래요), ünsüzden sonra 을래요 (먹을래요); ㄹ kökleri 래요 alır (살래요). Düz cümlede kendi tercihinizi, soruda dinleyenin isteğini anlatır: \"저는 커피 마실래요.\" (Ben kahve içeyim.) \"같이 산책할래요?\" (Birlikte yürümek ister misin?) \"저는 집에 있을래요.\" (Ben evde kalmayı yeğlerim.) Samimi-kibardır; büyüklere -(으)실래요 veya -(으)시겠어요. Üçüncü kişi için kullanılmaz."
+  "x": "Ünlüden sonra ㄹ래요 (갈래요), ünsüzden sonra 을래요 (먹을래요) ekleyin; ㄹ ile biten gövdeler 래요 alır (쉴래요). Cümlede kendi seçiminizi, soruda dinleyenin isteğini ifade eder: \"저는 커피 마실래요.\" (Ben kahve içeyim.) \"같이 산책할래요?\" (Birlikte yürüyüşe çıkmak ister misin?) \"저는 집에 있을래요.\" (Ben evde kalmayı tercih ederim.) Rahat-kibardır; büyüklerle -(으)실래요 veya -(으)시겠어요 deyin. Üçüncü kişi için asla kullanılmaz. -(으)ㄹ게요'dan farklı olarak soru olabilir ve söz değil, istek gösterir.",
+  "mw": [
+   "İstek eki 래요'dur, 께요 değil: 마실래요.",
+   "Şimdiki 는 değil, ㄹ / 을 niteleyicisini kullanın: 먹을래요."
+  ],
+  "ow": {
+   "마실께요": "마실께요 yanlış yazılmış bir sözdür; istek ya da seçim eki 래요 ister: 마실래요.",
+   "먹을께요": "먹을께요 yanlış yazılmış bir sözdür; istek ya da seçim eki 래요 ister: 먹을래요.",
+   "갈께요": "갈께요 yanlış yazılmış bir sözdür; istek ya da seçim eki 래요 ister: 갈래요.",
+   "쉴께요": "쉴께요 yanlış yazılmış bir sözdür; istek ya da seçim eki 래요 ister: 쉴래요.",
+   "앉을께요": "앉을께요 yanlış yazılmış bir sözdür; istek ya da seçim eki 래요 ister: 앉을래요.",
+   "마시래요": "마시래요 bir emri aktarır ('... demiş'); istek eki, 래요'dan önce ㄹ ister: 마실래요.",
+   "가래요": "가래요 bir emri aktarır ('... demiş'); istek eki, 래요'dan önce ㄹ ister: 갈래요.",
+   "먹으래요": "먹으래요 bir emri aktarır ('... demiş'); istek eki, 래요'dan önce ㄹ ister: 먹을래요.",
+   "먹는래요": "먹는래요 şimdiki ya da geçmiş zaman niteleyicisi kullanır; istek eki ㄹ ister: 먹을래요.",
+   "앉는래요": "앉는래요 şimdiki ya da geçmiş zaman niteleyicisi kullanır; istek eki ㄹ ister: 앉을래요.",
+   "간래요": "간래요 şimdiki ya da geçmiş zaman niteleyicisi kullanır; istek eki ㄹ ister: 갈래요.",
+   "마실는데요": "마실는데요 gerçek bir biçim değildir; istek eki 마실래요'dur.",
+   "쉬을래요": "쉬을래요 ünlüyle biten gövdeye 을 ekler; ünlü gövde yalnızca ㄹ alır: 쉴래요.",
+   "가을래요": "가을래요 ünlüyle biten gövdeye 을 ekler; ünlü gövde yalnızca ㄹ alır: 갈래요.",
+   "쉴까요": "쉴까요 'dinlenelim mi?' diye sorar; konuşan bir istek belirtiyor, bu da 쉴래요 ister.",
+   "갈게요": "갈게요 bir sözdür ('gideceğim'); istek ya da davet 갈래요 ister.",
+   "앉을까요": "앉을까요 'oturalım mı?' diye sorar; konuşan bir istek belirtiyor, bu da 앉을래요 ister."
+  }
  },
  "seems-eun-ga-boda": {
   "t": "-(으)ㄴ가 보다 / -나 보다 – anlaşılan",
-  "x": "Gözlediğiniz kanıttan çıkarım. Sıfatlar (으)ㄴ가 봐요 (바쁜가 봐요), isimler 인가 봐요; fiiller, 있다 / 없다 ve geçmiş genellikle 나 봐요 (가나 봐요) alır. Fiillerde -는가 봐요 da duyulur. Örnekler: \"비가 오나 봐요.\" (Galiba yağmur yağıyor.) \"민수 씨가 많이 바쁜가 봐요.\" (Minsu çok meşgul olmalı.) \"벌써 갔나 봐요.\" (Anlaşılan çoktan gitmişler.) Kendiniz veya doğrudan gördüğünüz için kullanmayın."
+  "x": "Gözlemlediğiniz kanıta dayanan bir çıkarımdır. Sıfatlar (으)ㄴ가 봐요 (바쁜가 봐요), isimler 인가 봐요 alır; fiiller, 있다 / 없다 ve geçmiş biçimler genellikle 나 봐요 alır (가나 봐요). Fiillerle -는가 봐요'yı da duyabilirsiniz. Örnekler: \"비가 오나 봐요.\" (Yağmur yağıyor gibi.) \"민수 씨가 많이 바쁜가 봐요.\" (Minsu çok meşgul olmalı.) \"벌써 갔나 봐요.\" (Gitmişler galiba.) Kendiniz hakkında ya da doğrudan olup bittiğini gördüğünüz şey için kullanmayın. Buradaki 봐요, 보다'nın kibar biçimidir ve fiilden ayrı yazılır.",
+  "mw": [
+   "Sıfat 나 değil, (으)ㄴ가 alır: 피곤한가 봐요.",
+   "Fiil (으)ㄴ가 değil, 나 봐요 alır: 오나 봐요."
+  ],
+  "ow": {
+   "봅니다요": "봅니다요 resmî eki 요 ile karıştırır; kibar biçim 봐요'dur.",
+   "보아요요": "보아요요 요'yu ikiler; kısaltılmış kibar biçim 봐요'dur.",
+   "보다요": "보다요 gerçek bir ek değildir; kibar biçim 봐요'dur.",
+   "피곤하은가": "피곤하은가 ünlüyle biten gövdeye 은 ekler; ünlü gövde ㄴ alır: 피곤한가.",
+   "피곤한나": "피곤한나 sıfat niteleyicisi ㄴ ile fiil eki 나'yı karıştırır; sıfat 가 alır: 피곤한가.",
+   "피곤하는가": "피곤하는가 sıfata fiil gibi davranır; sıfatlar ㄴ alır: 피곤한가.",
+   "와나": "와나 오다'nın 아 / 어 biçimini kullanır; tahmin eki gövdeye eklenir: 왔나 (geçmiş) ya da 오나 (şimdiki).",
+   "오은가": "오은가 fiile sıfat gibi davranır; geçmişteki fiil 나 alır: 왔나.",
+   "왔는가나": "왔는가나 gerçek bir biçim değildir; geçmiş zamanlı fiil 나 alır: 왔나."
+  }
  },
  "the-more-eulsurok": {
   "t": "-(으)ㄹ수록 – ne kadar ... o kadar",
-  "x": "Ünlü veya ㄹ köklerinden sonra ㄹ수록 (갈수록, 살수록), diğer ünsüzlerden sonra 을수록 (많을수록). Biri artarken diğeri de artar: \"한국어는 공부할수록 재미있어요.\" (Korece çalıştıkça daha eğlenceli.) \"많을수록 좋아요.\" (Ne kadar çoksa o kadar iyi.) \"그 노래는 들을수록 좋아요.\" (O şarkıyı dinledikçe daha çok seviyorum.) Vurgu için önce -(으)면: 보면 볼수록. Tek kalıp 'ne kadar..., o kadar...'ın iki yarısını da karşılar."
+  "x": "Ünlü ya da ㄹ ile biten gövdeden sonra ㄹ수록 (갈수록, 살수록), diğer ünsüzlerden sonra 을수록 (많을수록) ekleyin. Biri arttıkça diğeri de artar: \"한국어는 공부할수록 재미있어요.\" (Korece'yi ne kadar çok çalışırsanız o kadar eğlenceli olur.) \"많을수록 좋아요.\" (Ne kadar çok, o kadar iyi.) \"그 노래는 들을수록 좋아요.\" (O şarkıyı dinledikçe daha çok seviyorum.) Vurgu için önce -(으)면 koyun: 보면 볼수록. Bu tek kalıp, 'ne kadar ..., o kadar ...' yapısının iki yarısını da karşılar. 수록'tan önceki kısım hep ㄹ / 을 niteleyicisi taşır ve boşluksuz eklenir.",
+  "mw": [
+   "Ek, doğrudan gövdeye gelen ㄹ수록'tur, 면록 değil: 공부할수록.",
+   "수록'tan önce ㄹ niteleyicisi şarttır: 올라갈수록, 올라가수록 değil."
+  ],
+  "ow": {
+   "면록": "면록 gerçek bir ek değildir; kalıp ㄹ수록'tur (vurgu için -(으)면 -(으)ㄹ수록).",
+   "서록": "서록 gerçek bir ek değildir; kalıp ㄹ수록'tur.",
+   "수로": "수로 'su yolu' anlamına gelen bir isimdir; artışı bildiren ek 수록 diye yazılır.",
+   "먹을지라도": "먹을지라도 'yesem bile' (ödün) anlamına gelir; artış kalıbı 먹을수록 ister.",
+   "먹을뿐더러": "먹을뿐더러 'yalnızca ... değil, ayrıca ...' anlamına gelir; artış kalıbı 먹을수록 ister.",
+   "먹을까": "먹을까 'yiyeyim mi?' diye sorar ya da endişe bildirir; artış kalıbı 먹을수록 ister.",
+   "러": "러 hareket fiilleriyle amaç bildirir (먹으러 가다); artış kalıbı 수록 ister.",
+   "자": "자 rahat bir öneri ekidir (먹자); artış kalıbı 수록 ister.",
+   "던": "던 geçmişe dönük niteleyicidir; artış kalıbı 수록 ister.",
+   "올라갈지라도": "올라갈지라도 'yükselse bile' (ödün) anlamına gelir; artış kalıbı 올라갈수록 ister.",
+   "올라갈뿐더러": "올라갈뿐더러 'yalnızca yükselmekle kalmaz ... ayrıca ...' anlamına gelir; artış kalıbı 올라갈수록 ister.",
+   "올라갈까": "올라갈까 'çıkalım mı?' diye sorar ya da endişe bildirir; artış kalıbı 올라갈수록 ister."
+  }
  },
  "or-ina": {
   "t": "(이)나 – veya; tam ... kadar",
-  "x": "Ünsüzden sonra 이나, ünlüden sonra 나. İsimler arasında 'veya' demektir: \"커피나 차를 마실래요?\" (Kahve mi çay mı istersin?) Miktardan sonra çokluğa şaşırmayı gösterir: \"사과를 열 개나 먹었어요.\" (Tam on elma yedim.) Seçim sonunda gelişigüzel öneri olabilir: \"영화나 볼까요?\" (Film falan mı izlesek?) Fiiller arasında 'veya' için -거나. Azlığı belirten 밖에 ile karşılaştırın."
+  "x": "Son ünsüzden sonra 이나, ünlüden sonra 나 kullanın. İsimler arasında 'veya' anlamı verir: \"커피나 차를 마실래요?\" (Kahve mi çay mı içmek istersiniz?) Miktardan sonra ne kadar çok olduğuna şaşkınlığı gösterir: \"사과를 열 개나 먹었어요.\" (Tam on elma yedim!) Bir seçeneğin sonunda gelişigüzel bir öneri olabilir: \"영화나 볼까요?\" (Film falan mı izlesek?) Fiilleri 'veya' ile bağlamak için bunun yerine -거나 kullanın. Çok azı bildiren 밖에 ile karşılaştırın. 나 ya da 이나 seçimi yalnızca öncesindeki ismin sesine bağlıdır.",
+  "mw": [
+   "Ünlüden sonra 이나 değil, 나 kullanın: 커피나 차를.",
+   "Ünsüzden sonra 나 değil, 이나 kullanın: 밥이나 먹을까요?"
+  ],
+  "ow": {
+   "이나": "이나 ünsüzden sonra kullanılır; buradaki isim ünlüyle bittiği için 나 gerekir.",
+   "를": "를 nesne ekidir; nesneyi işaretler, 'veya' anlamlı bir seçenek vermez; bu 나 / 이나 ister.",
+   "가": "가 özne ekidir; 'veya' anlamlı bir seçenek vermez; bu 나 / 이나 ister.",
+   "에": "에 zaman ya da yeri işaretler; 'veya' anlamlı bir seçenek vermez; bu 나 / 이나 ister.",
+   "나": "나 ünlüden sonra kullanılır; buradaki isim ünsüzle bittiği için 이나 gerekir.",
+   "은": "은 konu ekidir; 'veya' anlamlı bir seçenek vermez; bu 나 / 이나 ister.",
+   "을": "을 nesne ekidir; 'veya' anlamlı bir seçenek vermez; bu 나 / 이나 ister.",
+   "는": "는 konu ekidir; 'veya' anlamlı bir seçenek vermez; bu 나 / 이나 ister.",
+   "밖에": "밖에 'sadece' anlamına gelir ve olumsuz fiil ister; buradaki cümle olumludur ve 'tam ... kadar' anlamına gelir.",
+   "마다": "마다 'her' anlamına gelir; 'veya' ya da 'tam ... kadar' anlamı vermez, bu 나 / 이나 ister."
+  }
  },
  "even-ilado": {
   "t": "(이)라도 – en azından",
-  "x": "Ünsüzden sonra 이라도, ünlüden sonra 라도. İdeal olan mümkün değilken ikinci en iyi seçeneği sunar: \"바쁘면 전화라도 해 주세요.\" (Meşgulsen bari telefon et.) \"밥이 없으면 빵이라도 먹어요.\" (Pilav yoksa bari ekmek yiyelim.) \"잠깐이라도 쉬세요.\" (Bir an olsun dinlenin.) Soru sözcükleriyle 'herhangi' anlamı verir: 언제라도 'ne zaman olursa'. Tek başına 도 yalnız 'de' demektir, 'razı olma' anlamı yoktur."
+  "x": "Son ünsüzden sonra 이라도, ünlüden sonra 라도 kullanın. İdeal seçenek mümkün olmadığında ikinci en iyi seçeneği sunar: \"바쁘면 전화라도 해 주세요.\" (Meşgulseniz en azından bir telefon edin.) \"밥이 없으면 빵이라도 먹어요.\" (Pirinç yoksa hiç olmazsa ekmek yiyelim.) \"잠깐이라도 쉬세요.\" (Kısa bir an bile olsa dinlenin.) Soru sözcükleriyle 'herhangi' anlamına gelir: 언제라도 'her zaman'. 도 tek başına yalnızca 'de / da' demektir, 'idare etme' anlamı yoktur. 라도 ya da 이라도 seçimi yalnızca ismin son sesine bağlıdır.",
+  "mw": [
+   "Ünlüden sonra 이라도 değil, 라도 kullanın: 전화라도.",
+   "Ünsüzden sonra 라도 değil, 이라도 kullanın: 물이라도."
+  ],
+  "ow": {
+   "나도": "나도 'ben de' ya da ünlüden sonra 'bile / de' anlamına gelir; 'en azından' anlamı 라도 ister.",
+   "만도": "만도 olumsuz cümlelerde 'sadece' anlamı verir (적은 만도); 'en azından' anlamı 라도 / 이라도 ister.",
+   "이라도": "이라도 ünsüzden sonra kullanılır; buradaki isim ünlüyle bittiği için 라도 gerekir.",
+   "라도": "라도 ünlüden sonra kullanılır; buradaki isim ünsüzle bittiği için 이라도 gerekir."
+  }
  },
  "nothing-but-bakke": {
   "t": "밖에 – -den başka yok",
-  "x": "İsme veya miktara 밖에 ekleyin; tek biçimlidir ve hep olumsuz fiil ister: 없다, 안, 못, 모르다. Azlığı vurgular: \"돈이 천 원밖에 없어요.\" (Sadece 1.000 won'um var.) \"한 시간밖에 못 잤어요.\" (Yalnız bir saat uyuyabildim.) \"한국어는 조금밖에 몰라요.\" (Korecem pek az.) Olumlu fiil yanlıştır. 만 de 'sadece' demektir ama nötrdür, olumlu fiil alabilir. Ayrı yazılınca 밖에 'dışarıda' demektir."
+  "x": "밖에'yi bir isme ya da miktara ekleyin; tek biçimi vardır ve her zaman olumsuz fiil alır: 없다, 안, 못, 모르다. Az olduğunu vurgular: \"돈이 천 원밖에 없어요.\" (Sadece bin wonum var.) \"한 시간밖에 못 잤어요.\" (Sadece bir saat uyuyabildim.) \"한국어는 조금밖에 몰라요.\" (Korece'yi sadece biraz biliyorum.) Burada olumlu fiil yanlıştır. 만 de 'yalnızca' demektir ama nötr kalır ve olumlu fiil alabilir. Ayrı yazılırsa 밖에 'dışarıda' demektir. 이 / 가 ve 을 / 를 yerine geçer ve boşluksuz yazılır.",
+  "mw": [
+   "밖에 olumsuz fiil ister: 없어요, 있어요 değil.",
+   "Fiil olumsuz olmalı: 못 잤어요, 잤어요 değil."
+  ],
+  "ow": {
+   "을": "을 nesne ekidir; nesneyi işaretler ve '-den başka hiç' anlamına gelmez, bu 밖에 ister.",
+   "에게": "에게 alıcı kişiyi işaretler; '-den başka hiç' anlamına gelmez, bu 밖에 ister.",
+   "로": "로 yön ya da araç bildirir; '-den başka hiç' anlamına gelmez, bu 밖에 ister.",
+   "으로": "으로 yön ya da araç bildirir; '-den başka hiç' anlamına gelmez, bu 밖에 ister.",
+   "에": "에 zaman ya da yeri işaretler; '-den başka hiç' anlamına gelmez, bu 밖에 ister.",
+   "한테": "한테 alıcı kişiyi işaretler; '-den başka hiç' anlamına gelmez, bu 밖에 ister.",
+   "를": "를 nesne ekidir; '-den başka hiç' anlamına gelmez, bu 밖에 ister.",
+   "의": "의 iyelik ekidir ('-in'); '-den başka hiç' anlamına gelmez, bu 밖에 ister."
+  }
  },
  "passive-i-hi-li-gi": {
   "t": "-이/히/리/기- – edilgen fiiller",
-  "x": "Bazı geçişli fiiller sonekle edilgen olur: 보다 → 보이다, 닫다 → 닫히다, 열다 → 열리다, 안다 → 안기다. Hangi fiilin hangi eki aldığı ezberlenmelidir. Etkilenen şey 을 / 를 değil 이 / 가 alır: \"문이 열렸어요.\" (Kapı açıldı.) \"산이 잘 보여요.\" (Dağ iyi görünüyor.) \"도둑이 경찰에게 잡혔어요.\" (Hırsız polis tarafından yakalandı.) Yapan 에게 veya 에 alır. 하다 fiillerinde 되다 kullanılır."
+  "x": "Bazı geçişli fiiller bir ekle edilgen yapı kurar: 보다 → 보이다, 닫다 → 닫히다, 열다 → 열리다, 안다 → 안기다. Hangi ekin alındığı ezberlenmelidir. Etkilenen şey 을 / 를 değil 이 / 가 alır: \"문이 열렸어요.\" (Kapı açıldı.) \"산이 잘 보여요.\" (Dağ çok iyi görünüyor.) \"도둑이 경찰에게 잡혔어요.\" (Hırsız polis tarafından yakalandı.) Eylemi yapan 에게 ya da 에 alır. 하다 fiilleri bunun yerine 되다 kullanır. Eylemi yapanın özne olduğu etken 경찰이 도둑을 잡았어요 ile karşılaştırın.",
+  "mw": [
+   "Edilgen yapı gerekir: 열렸어요 (açıldı), etken 열었어요 değil.",
+   "Özne yakalandığında edilgen 잡혔어요 kullanın: 도둑이 잡혔어요, 잡았어요 değil."
+  ],
+  "ow": {
+   "열었어요": "열었어요 etken fiildir (özne eylemi yapar); cümle edilgen biçim 열렸어요 ister.",
+   "닫아요": "닫아요 etken fiildir (özne eylemi yapar); cümle edilgen biçim 닫혔어요 ister.",
+   "닫았어요": "닫았어요 etken fiildir (özne eylemi yapar); cümle edilgen biçim 닫혔어요 ister.",
+   "잡아요": "잡아요 etken fiildir (özne eylemi yapar); cümle edilgen biçim 잡혔어요 ister.",
+   "잡았어요": "잡았어요 etken fiildir (özne eylemi yapar); cümle edilgen biçim 잡혔어요 ister.",
+   "봐요": "봐요 etken fiildir (özne eylemi yapar); cümle edilgen biçim 보여요 ister.",
+   "봤어요": "봤어요 etken fiildir (özne eylemi yapar); cümle edilgen biçim 보여요 ister.",
+   "막아요": "막아요 etken fiildir (özne eylemi yapar); cümle edilgen biçim 막혀요 ister.",
+   "듣혀요": "듣혀요 etken fiildir (özne eylemi yapar); cümle edilgen biçim 들려요 ister.",
+   "들어요": "들어요 etken fiildir (özne eylemi yapar); cümle edilgen biçim 들려요 ister.",
+   "열렸다요": "열렸다요 doğru bir biçim değildir; buradaki doğru biçim 열렸어요'dir.",
+   "막이요": "막이요 doğru bir biçim değildir; buradaki doğru biçim 막혀요'dir.",
+   "막히요": "막히요 doğru bir biçim değildir; buradaki doğru biçim 막혀요'dir.",
+   "들리요": "들리요 doğru bir biçim değildir; buradaki doğru biçim 들려요'dir.",
+   "열려서요": "열려서요 서 ile 'açıldığı için' anlamına gelir; cümle düz edilgen geçmiş 열렸어요 ister."
+  }
  },
  "causative-i-hi-gi": {
   "t": "-이/히/리/기/우- – ettirgen fiiller",
