@@ -1567,7 +1567,28 @@
    "example": "저는 한국어를 말할 수 있어요.",
    "example_en": "I can speak Korean.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ 수 있어요 · 어간(받침○) + 을 수 있어요 · 수 없어요",
+   "mistakes": [
+    {
+     "wrong": "저는 한국어를 말하수 있어요.",
+     "right": "저는 한국어를 말할 수 있어요."
+    },
+    {
+     "wrong": "오늘은 갈수 없어요.",
+     "right": "오늘은 갈 수 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 한국어를 말할 수 있어요.",
+     "en": "I can speak Korean."
+    },
+    {
+     "s": "오늘은 갈 수 없어요.",
+     "en": "I can't go today."
+    }
+   ]
   },
   {
    "id": "obligation-eoya-hae",
@@ -1578,7 +1599,28 @@
    "example": "내일 일찍 일어나야 해요.",
    "example_en": "I must wake up early tomorrow.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간 + 아야 · 어야 · 해야 + 해요 · 돼요",
+   "mistakes": [
+    {
+     "wrong": "숙제를 해아야 해요.",
+     "right": "숙제를 해야 해요."
+    },
+    {
+     "wrong": "여권이 있어도 해요.",
+     "right": "여권이 있어야 해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "내일 일찍 일어나야 해요.",
+     "en": "I must wake up early tomorrow."
+    },
+    {
+     "s": "약을 먹어야 돼요.",
+     "en": "You need to take medicine."
+    }
+   ]
   },
   {
    "id": "permission-eodo-dwae",
@@ -1621,7 +1663,28 @@
    "example": "여기서 담배를 피우면 안 돼요.",
    "example_en": "You must not smoke here.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×·ㄹ) + 면 안 돼요 · 어간(받침○) + 으면 안 돼요",
+   "mistakes": [
+    {
+     "wrong": "여기서 담배를 피우으면 안 돼요.",
+     "right": "여기서 담배를 피우면 안 돼요."
+    },
+    {
+     "wrong": "수업에 늦면 안 돼요.",
+     "right": "수업에 늦으면 안 돼요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "여기서 담배를 피우면 안 돼요.",
+     "en": "You must not smoke here."
+    },
+    {
+     "s": "수업에 늦으면 안 돼요.",
+     "en": "You mustn't be late for class."
+    }
+   ]
   },
   {
    "id": "intention-ryeogo",
@@ -1632,7 +1695,28 @@
    "example": "저는 내년에 한국에 가려고 해요.",
    "example_en": "I intend to go to Korea next year.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×·ㄹ) + 려고 해요 · 어간(받침○) + 으려고 해요",
+   "mistakes": [
+    {
+     "wrong": "저는 내년에 한국에 가으려고 해요.",
+     "right": "저는 내년에 한국에 가려고 해요."
+    },
+    {
+     "wrong": "저녁에 김밥을 만들으려고 해요.",
+     "right": "저녁에 김밥을 만들려고 해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 내년에 한국에 가려고 해요.",
+     "en": "I intend to go to Korea next year."
+    },
+    {
+     "s": "저녁에는 김밥을 만들려고 해요.",
+     "en": "I plan to make gimbap tonight."
+    }
+   ]
   },
   {
    "id": "experience-eun-jeok",
@@ -1643,7 +1727,28 @@
    "example": "저는 한국에 간 적이 있어요.",
    "example_en": "I have been to Korea.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄴ 적이 있어요 · 어간(받침○) + 은 적이 있어요 · 적이 없어요",
+   "mistakes": [
+    {
+     "wrong": "저는 한국에 가은 적이 있어요.",
+     "right": "저는 한국에 간 적이 있어요."
+    },
+    {
+     "wrong": "저는 한국에 간 때가 있어요.",
+     "right": "저는 한국에 간 적이 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 한국에 간 적이 있어요.",
+     "en": "I have been to Korea."
+    },
+    {
+     "s": "홍어를 먹은 적이 없어요.",
+     "en": "I have never eaten skate."
+    }
+   ]
   },
   {
    "id": "try-eo-bwayo",
@@ -1686,7 +1791,28 @@
    "example": "저는 책을 사러 가요.",
    "example_en": "I am going to buy a book.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×·ㄹ) + 러 가요 · 어간(받침○) + 으러 가요",
+   "mistakes": [
+    {
+     "wrong": "저는 책을 사려 가요.",
+     "right": "저는 책을 사러 가요."
+    },
+    {
+     "wrong": "점심을 먹려고 가요.",
+     "right": "점심을 먹으러 가요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 책을 사러 가요.",
+     "en": "I am going to buy a book."
+    },
+    {
+     "s": "점심 먹으러 갑시다.",
+     "en": "Let's go and have lunch."
+    }
+   ]
   },
   {
    "id": "while-eumyeonseo",
@@ -1697,7 +1823,28 @@
    "example": "음악을 들으면서 공부해요.",
    "example_en": "I study while listening to music.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×·ㄹ) + 면서 · 어간(받침○) + 으면서",
+   "mistakes": [
+    {
+     "wrong": "밥을 먹면서 이야기해요.",
+     "right": "밥을 먹으면서 이야기해요."
+    },
+    {
+     "wrong": "음악을 듣으면서 공부해요.",
+     "right": "음악을 들으면서 공부해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "음악을 들으면서 공부해요.",
+     "en": "I study while listening to music."
+    },
+    {
+     "s": "걸으면서 전화하지 마세요.",
+     "en": "Please don't phone while walking."
+    }
+   ]
   },
   {
    "id": "before-gi-jeone",
@@ -1708,7 +1855,28 @@
    "example": "자기 전에 이를 닦아요.",
    "example_en": "I brush my teeth before sleeping.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 기 전에 · N + 전에",
+   "mistakes": [
+    {
+     "wrong": "자는 전에 이를 닦아요.",
+     "right": "자기 전에 이를 닦아요."
+    },
+    {
+     "wrong": "먹었기 전에 손을 씻어요.",
+     "right": "먹기 전에 손을 씻어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "자기 전에 이를 닦아요.",
+     "en": "I brush my teeth before sleeping."
+    },
+    {
+     "s": "먹기 전에 손을 씻으세요.",
+     "en": "Wash your hands before eating."
+    }
+   ]
   },
   {
    "id": "after-eun-hue",
@@ -1719,7 +1887,28 @@
    "example": "밥을 먹은 후에 커피를 마셔요.",
    "example_en": "I drink coffee after eating.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄴ 후에 · 어간(받침○) + 은 후에 · 어간 + 고 나서",
+   "mistakes": [
+    {
+     "wrong": "밥을 먹었은 후에 커피를 마셔요.",
+     "right": "밥을 먹은 후에 커피를 마셔요."
+    },
+    {
+     "wrong": "숙제를 하고 낫서 놀아요.",
+     "right": "숙제를 하고 나서 놀아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "밥을 먹은 후에 커피를 마셔요.",
+     "en": "I drink coffee after eating."
+    },
+    {
+     "s": "숙제를 하고 나서 놀아요.",
+     "en": "I play after finishing homework."
+    }
+   ]
   },
   {
    "id": "adnominal-adj",
@@ -1741,7 +1930,28 @@
    "example": "지금 먹는 음식이 맛있어요.",
    "example_en": "The food I am eating now is delicious.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 는 + N · ㄹ 어간은 ㄹ 탈락",
+   "mistakes": [
+    {
+     "wrong": "지금 먹은 음식이 맛있어요.",
+     "right": "지금 먹는 음식이 맛있어요."
+    },
+    {
+     "wrong": "서울에 살는 친구가 있어요.",
+     "right": "서울에 사는 친구가 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "지금 먹는 음식이 맛있어요.",
+     "en": "The food I'm eating now is tasty."
+    },
+    {
+     "s": "서울에 사는 친구가 있어요.",
+     "en": "I have a friend who lives in Seoul."
+    }
+   ]
   },
   {
    "id": "adnominal-past",

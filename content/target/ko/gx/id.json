@@ -887,11 +887,47 @@
  },
  "ability-l-su-itda": {
   "t": "-(으)ㄹ 수 있어요 / 없어요 – bisa, tidak bisa",
-  "x": "Setelah vokal ㄹ 수 있어요 (할 수 있어요), setelah konsonan 을 수 있어요 (읽을 수 있어요); batang ㄹ cukup 수 (놀 수 있어요). Menunjukkan kemampuan atau kemungkinan: \"저는 한국어를 말할 수 있어요.\" (Saya bisa berbicara bahasa Korea.) \"오늘은 갈 수 없어요.\" (Hari ini saya tidak bisa pergi.) \"여기에서 표를 살 수 있어요?\" (Bisa beli tiket di sini?) 수 adalah kata terpisah, jadi beri spasi. Untuk izin, -아도 돼요 sering lebih alami."
+  "x": "Setelah vokal tambahkan ㄹ 수 있어요 (할 수 있어요), setelah konsonan 을 수 있어요 (읽을 수 있어요); batang ㄹ cukup menambah 수 (놀 수 있어요). Pola ini menyatakan kemampuan atau kemungkinan: \"저는 한국어를 말할 수 있어요.\" (Saya bisa berbicara bahasa Korea.) \"오늘은 갈 수 없어요.\" (Hari ini saya tidak bisa pergi.) \"여기에서 표를 살 수 있어요?\" (Bisakah saya membeli tiket di sini?) 수 adalah kata terpisah, jadi beri spasi. Untuk izin, -아도 돼요 sering lebih alami. Lampau: 갈 수 없었어요 (Saya tidak bisa pergi). Untuk bertanya, naikkan intonasi: 할 수 있어요?",
+  "mw": [
+   "Pakai bentuk penjelas ㄹ sebelum 수: 말할 수, bukan 말하수.",
+   "수 adalah kata terpisah, jadi beri spasi: 갈 수 없어요, bukan 갈수 없어요."
+  ],
+  "ow": {
+   "걷고": "걷고 berarti 'berjalan dan ...'; bentuk ini menghubungkan klausa dan bukan bentuk penjelas yang dibutuhkan sebelum 수.",
+   "걷는": "걷는 adalah bentuk penjelas sekarang; sebelum 수 있어요 diperlukan bentuk penjelas masa depan 걸을.",
+   "걸": "걸 hanya sebagian dari 걸을; 걷다 adalah batang ㄷ yang menjadi 걸 + 을 sebelum vokal, sehingga menjadi 걸을 수 있어요.",
+   "걸은": "걸은 adalah bentuk penjelas lampau; sebelum 수 있어요 diperlukan bentuk penjelas masa depan 걸을.",
+   "만": "만 berarti 'hanya'; kata ini tidak membentuk pola kemampuan -(으)ㄹ 수 있어요.",
+   "만드는": "만드는 adalah bentuk penjelas sekarang; sebelum 수 있어요 batang ㄹ hanya menambah ㄹ, sehingga menjadi 만들 수.",
+   "만든": "만든 adalah bentuk penjelas lampau; sebelum 수 있어요 diperlukan 만들.",
+   "만들은": "만들은 menambahkan 은 pada batang ㄹ; batang ㄹ hanya menambah ㄹ, sehingga menjadi 만들 수.",
+   "줄": "줄 adalah nomina dalam pola -(으)ㄹ 줄 알다 'tahu cara'; kata ini tidak cocok dengan -(으)ㄹ 수 있어요.",
+   "하는": "하는 adalah bentuk penjelas sekarang; sebelum 수 있어요 diperlukan 할.",
+   "한": "한 adalah bentuk penjelas lampau; sebelum 수 있어요 diperlukan 할.",
+   "해": "해 adalah bentuk -아 / -어; sebelum 수 있어요 diperlukan bentuk penjelas 할."
+  }
  },
  "obligation-eoya-hae": {
   "t": "-아야 / -어야 해요 – harus",
-  "x": "Pakai 아야 setelah ㅏ atau ㅗ, selain itu 어야; 하다 menjadi 해야. Lanjutkan dengan 해요 atau, lebih santai, 돼요: \"내일 일찍 일어나야 해요.\" (Besok saya harus bangun pagi.) \"약을 먹어야 돼요.\" (Kamu perlu minum obat.) \"여권이 있어야 해요.\" (Harus punya paspor.) Lampau: 해야 했어요. Untuk 'tidak harus', jangan 안 해야 해요; katakan -지 않아도 돼요: \"안 와도 돼요.\" (Kamu tidak harus datang.)"
+  "x": "Pakai 아야 setelah ㅏ atau ㅗ, selain itu 어야; 하다 menjadi 해야. Lanjutkan dengan 해요 atau, dalam percakapan santai, 돼요: \"내일 일찍 일어나야 해요.\" (Besok saya harus bangun pagi.) \"약을 먹어야 돼요.\" (Kamu perlu minum obat.) \"여권이 있어야 해요.\" (Harus punya paspor.) Lampau: 해야 했어요. Untuk 'tidak harus', jangan menegasikan dengan 안 해야 해요; katakan -지 않아도 돼요: \"안 와도 돼요.\" (Kamu tidak harus datang.) Bagian kuncinya adalah akhiran 야: tanpa 야, kalimat tidak bermakna kewajiban.",
+  "mw": [
+   "하다 menjadi 해야, jadi jangan tambahkan 아: 해야 해요, bukan 해아야 해요.",
+   "Kewajiban memakai 야, bukan 도: 여권이 있어야 해요, bukan 있어도 해요."
+  ],
+  "ow": {
+   "도": "도 berarti 'juga' atau 'bahkan'; kewajiban membutuhkan akhiran 야 tepat setelah 아 / 어.",
+   "면": "면 berarti 'jika'; kewajiban membutuhkan 야, bukan syarat.",
+   "반납하야": "반납하야 salah: verba 하다 memakai 해, jadi bentuknya 반납해야.",
+   "반납해도": "반납해도 berarti 'meskipun saya mengembalikannya'; ini menyatakan izin, bukan kewajiban.",
+   "반납해서": "반납해서 berarti 'mengembalikannya, jadi ...'; ini menyatakan alasan, bukan kewajiban.",
+   "벗아야": "벗아야 salah: batang 벗 mengandung ㅓ, jadi memakai 어야, menjadi 벗어야.",
+   "벗어도": "벗어도 berarti 'meskipun saya melepasnya'; ini menyatakan izin, bukan kewajiban.",
+   "벗어서": "벗어서 berarti 'melepasnya, lalu ...'; ini menyatakan alasan atau urutan, bukan kewajiban.",
+   "서": "서 menyatakan alasan atau urutan; kewajiban membutuhkan 야.",
+   "쉬아야": "쉬아야 salah: batang 쉬 berakhir dengan ㅣ, jadi memakai 어야, menjadi 쉬어야.",
+   "쉬어도": "쉬어도 berarti 'meskipun saya beristirahat'; ini menyatakan izin, bukan kewajiban.",
+   "쉬어서": "쉬어서 berarti 'beristirahat, jadi ...'; ini menyatakan alasan, bukan kewajiban."
+  }
  },
  "permission-eodo-dwae": {
   "t": "-아도 / -어도 돼요 – boleh",
@@ -908,15 +944,59 @@
  },
  "prohibition-myeon-an-dwae": {
   "t": "-(으)면 안 돼요 – tidak boleh",
-  "x": "Setelah vokal atau ㄹ 면 안 돼요, setelah konsonan lain 으면 안 돼요. Harfiah 'kalau dilakukan, tidak boleh': \"여기서 담배를 피우면 안 돼요.\" (Dilarang merokok di sini.) \"박물관에서 음식을 먹으면 안 돼요.\" (Tidak boleh makan di museum.) \"수업에 늦으면 안 돼요.\" (Tidak boleh terlambat ke kelas.) Bisa terdengar keras; kepada orang asing, -지 마세요 lebih halus: \"들어가지 마세요.\" (Mohon jangan masuk.)"
+  "x": "Setelah vokal atau ㄹ tambahkan 면 안 돼요, setelah konsonan lain 으면 안 돼요. Harfiahnya 'kalau dilakukan, tidak boleh': \"여기서 담배를 피우면 안 돼요.\" (Dilarang merokok di sini.) \"박물관에서 음식을 먹으면 안 돼요.\" (Tidak boleh makan di museum.) \"수업에 늦으면 안 돼요.\" (Tidak boleh terlambat ke kelas.) Pola ini bisa terdengar tegas; kepada orang asing, -지 마세요 lebih halus: \"들어가지 마세요.\" (Mohon jangan masuk.) Pertanyaan 돼요? menanyakan izin. Bandingkan 도 돼요 'boleh' dengan 면 안 돼요 'tidak boleh'.",
+  "mw": [
+   "Setelah vokal tambahkan 면, bukan 으면: 피우면 안 돼요.",
+   "Setelah batang konsonan tambahkan 으면: 늦으면 안 돼요, bukan 늦면 안 돼요."
+  ],
+  "ow": {
+   "고": "고 berarti 'dan' dan menghubungkan klausa; larangan membutuhkan 면 tepat sebelum 안 돼요.",
+   "도": "도 berarti 'juga' atau 'bahkan'; bersama 안 돼요 ia tidak membentuk larangan.",
+   "러": "러 adalah bagian dari 으러 'untuk (pergi)'; ini tidak membentuk larangan.",
+   "려고": "려고 berarti 'berniat'; ini tidak membentuk larangan.",
+   "면": "면 dipakai setelah batang vokal atau ㄹ; setelah batang konsonan diperlukan 으면.",
+   "서": "서 menyatakan alasan; ia tidak membentuk larangan dengan 안 돼요.",
+   "으러": "으러 berarti 'untuk (pergi)'; ini tidak membentuk larangan.",
+   "으려고": "으려고 berarti 'berniat'; ini tidak membentuk larangan.",
+   "으면": "으면 dipakai setelah batang konsonan; setelah batang vokal atau ㄹ diperlukan 면."
+  }
  },
  "intention-ryeogo": {
   "t": "-(으)려고 해요 – berniat",
-  "x": "Setelah vokal atau ㄹ 려고 (가려고, 만들려고), setelah konsonan lain 으려고 (먹으려고). Dengan 해요 menyatakan rencana yang belum dilaksanakan: \"저는 내년에 한국에 가려고 해요.\" (Saya berniat ke Korea tahun depan.) \"저녁에는 김밥을 만들려고 해요.\" (Malam ini saya mau membuat gimbap.) 하려고 했는데 berarti 'tadinya mau, tapi'. Tanpa 해요, -(으)려고 menghubungkan tujuan dengan tindakan: \"살을 빼려고 운동해요.\" (Saya berolahraga untuk menurunkan berat badan.)"
+  "x": "Setelah vokal atau ㄹ tambahkan 려고 (가려고, 만들려고), setelah konsonan lain 으려고 (먹으려고). Bersama 해요 pola ini menyatakan rencana atau niat yang belum dilaksanakan, sering dengan kata waktu: \"저는 내년에 한국에 가려고 해요.\" (Saya berniat pergi ke Korea tahun depan.) \"저녁에는 김밥을 만들려고 해요.\" (Malam ini saya berencana membuat gimbap.) 하려고 했는데 berarti 'tadinya mau, tetapi'. Tanpa 해요, -(으)려고 menghubungkan tujuan dengan tindakan: \"살을 빼려고 운동해요.\" (Saya berolahraga untuk menurunkan berat badan.) Subjek kedua bagian adalah orang yang sama.",
+  "mw": [
+   "Setelah vokal tambahkan 려고, bukan 으려고: 가려고 해요.",
+   "Batang ㄹ hanya menambah 려고: 만들려고, bukan 만들으려고."
+  ],
+  "ow": {
+   "고": "고 berarti 'dan'; pola niat membutuhkan 려고 sebelum 해요.",
+   "러": "러 adalah bagian dari 으러 'untuk (pergi)' dan membutuhkan verba gerak; ia tidak menyatakan niat dengan 해요.",
+   "려고": "려고 dipakai setelah batang vokal atau ㄹ; setelah batang konsonan diperlukan 으려고.",
+   "면": "면 berarti 'jika'; ia menyatakan syarat, bukan niat.",
+   "서": "서 menyatakan alasan atau urutan; ia tidak menyatakan niat.",
+   "어서": "어서 menyatakan alasan; ia tidak menyatakan niat.",
+   "으러": "으러 berarti 'untuk (pergi)' dan membutuhkan verba gerak; ia tidak menyatakan niat dengan 해요.",
+   "으려고": "으려고 dipakai setelah batang konsonan; setelah batang vokal atau ㄹ diperlukan 려고."
+  }
  },
  "experience-eun-jeok": {
   "t": "-(으)ㄴ 적이 있어요 – pernah",
-  "x": "Setelah vokal ㄴ 적 (간 적), setelah konsonan 은 적 (먹은 적); batang ㄹ kehilangan ㄹ (산 적). Tambahkan 있어요 untuk 'pernah' dan 없어요 untuk 'tidak pernah': \"저는 한국에 간 적이 있어요.\" (Saya pernah ke Korea.) \"홍어를 먹은 적이 없어요.\" (Saya belum pernah makan ikan pari.) \"한복을 입어 본 적이 있어요?\" (Pernah mencoba memakai hanbok?) Untuk pengalaman yang berkesan, bukan rutinitas seperti sarapan kemarin."
+  "x": "Setelah vokal tambahkan ㄴ 적 (간 적), setelah konsonan 은 적 (먹은 적); batang ㄹ kehilangan ㄹ (산 적). Tambahkan 있어요 untuk 'pernah' dan 없어요 untuk 'tidak pernah': \"저는 한국에 간 적이 있어요.\" (Saya pernah pergi ke Korea.) \"홍어를 먹은 적이 없어요.\" (Saya belum pernah makan ikan pari.) \"한복을 입어 본 적이 있어요?\" (Pernahkah kamu mencoba memakai hanbok?) Pakai untuk pengalaman yang berkesan, bukan untuk kegiatan rutin seperti sarapan kemarin. 적 adalah nomina yang berarti 'kali' atau 'kesempatan'; sering muncul bersama 한 번 'sekali'.",
+  "mw": [
+   "Setelah vokal tambahkan hanya ㄴ: 간 적, bukan 가은 적.",
+   "Untuk pengalaman pakai 적, bukan 때: 간 적이 있어요."
+  ],
+  "ow": {
+   "때": "때 berarti 'ketika' dan menghubungkan klausa waktu; pola pengalaman memakai nomina 적.",
+   "보는": "보는 adalah bentuk penjelas sekarang dari 보다; pola pengalaman membutuhkan bentuk penjelas lampau 본 sebelum 적.",
+   "볼": "볼 adalah bentuk penjelas masa depan; pola pengalaman membutuhkan bentuk penjelas lampau 본 sebelum 적.",
+   "봐": "봐 adalah bentuk -아 / -어; pola pengalaman membutuhkan bentuk penjelas lampau 본 sebelum 적.",
+   "수": "수 termasuk pola -(으)ㄹ 수 있어요 'bisa'; ia tidak menyatakan pengalaman.",
+   "에": "에 menandai tempat atau waktu; ia tidak menggantikan nomina 적.",
+   "으로": "으로 menunjukkan arah atau alat; ia tidak menggantikan nomina 적.",
+   "을": "을 menandai objek; ia tidak menggantikan nomina 적.",
+   "줄": "줄 termasuk pola -(으)ㄹ 줄 알다 'tahu cara'; ia tidak menyatakan pengalaman."
+  }
  },
  "try-eo-bwayo": {
   "t": "-아 / -어 보세요 – cobalah",
@@ -934,19 +1014,85 @@
  },
  "purpose-eureo": {
   "t": "-(으)러 가요 – pergi untuk",
-  "x": "Setelah vokal atau ㄹ 러 (사러, 놀러), setelah konsonan lain 으러 (먹으러). Menyatakan tujuan gerakan dan harus diikuti 가다, 오다, 다니다, atau sejenisnya: \"저는 책을 사러 가요.\" (Saya pergi membeli buku.) \"점심 먹으러 갑시다.\" (Ayo pergi makan siang.) \"친구가 놀러 왔어요.\" (Teman datang main.) Dengan verba lain pakai -(으)려고 atau -기 위해서. Kala melekat pada verba gerak utama, bukan pada tujuan."
+  "x": "Setelah vokal atau ㄹ tambahkan 러 (사러, 놀러), setelah konsonan lain 으러 (먹으러). Pola ini menyatakan tujuan suatu gerakan dan harus diikuti 가다, 오다, 다니다, atau sejenisnya: \"저는 책을 사러 가요.\" (Saya pergi untuk membeli buku.) \"점심 먹으러 갑시다.\" (Ayo pergi makan siang.) \"친구가 놀러 왔어요.\" (Teman saya datang untuk bermain.) Dengan verba lain, pakai -(으)려고 atau -기 위해서. Kala melekat pada verba gerak utama, bukan pada tujuan: 사러 갔어요. Tulis batang verba tanpa spasi sebelum 러.",
+  "mw": [
+   "Akhirannya 러, bukan 려: 사러 가요.",
+   "Setelah batang konsonan tambahkan 으러: 먹으러 가요, bukan 먹려고 가요."
+  ],
+  "ow": {
+   "러고": "러고 bukan akhiran yang benar; tujuan pergi dinyatakan dengan 러 (setelah vokal) atau 으러.",
+   "려": "려 adalah bentuk tidak lengkap dari 려고 'berniat'; tujuan pergi dinyatakan dengan 러.",
+   "려는": "려는 adalah bentuk penjelas dari 려고 'berniat'; tujuan pergi dinyatakan dengan 러.",
+   "먹려고": "먹려고 salah dua kali: batang konsonan membutuhkan 으, dan 려고 berarti 'berniat', bukan 'untuk pergi'.",
+   "먹어러": "먹어러 menempelkan 러 pada bentuk -어; 러 menempel langsung pada batang, sehingga menjadi 먹으러.",
+   "먹으러고": "먹으러고 menambahkan 고 yang berlebihan; pola tujuan berakhir dengan 으러 sebelum 가요.",
+   "으러": "으러 dipakai setelah batang konsonan; setelah batang vokal atau ㄹ diperlukan 러.",
+   "지": "지 membentuk 지 않다 atau 지 마세요; ia tidak menyatakan tujuan pergi.",
+   "찾는": "찾는 adalah bentuk penjelas sekarang; tujuan pergi membutuhkan 으러.",
+   "찾아서": "찾아서 berarti 'mencari, lalu ...'; ia menyatakan urutan atau alasan, bukan tujuan pergi.",
+   "찾지": "찾지 membentuk 찾지 않다 'tidak mencari'; ia tidak menyatakan tujuan pergi."
+  }
  },
  "while-eumyeonseo": {
   "t": "-(으)면서 – sambil",
-  "x": "Setelah vokal atau ㄹ 면서 (보면서, 만들면서), setelah konsonan lain 으면서 (먹으면서); 듣다 menjadi 들으면서. Dua tindakan terjadi bersamaan dengan subjek sama: \"음악을 들으면서 공부해요.\" (Saya belajar sambil mendengarkan musik.) \"걸으면서 전화하지 마세요.\" (Jangan menelepon sambil berjalan.) Juga menghubungkan dua sifat: \"싸면서 맛있어요.\" (Murah sekaligus enak.) Jika subjeknya berbeda, pakai -는 동안."
+  "x": "Setelah vokal atau ㄹ tambahkan 면서 (보면서, 만들면서), setelah konsonan lain 으면서 (먹으면서); 듣다 menjadi 들으면서. Kedua tindakan terjadi bersamaan dengan subjek yang sama: \"음악을 들으면서 공부해요.\" (Saya belajar sambil mendengarkan musik.) \"걸으면서 전화하지 마세요.\" (Jangan menelepon sambil berjalan.) Pola ini juga menghubungkan dua sifat: \"싸면서 맛있어요.\" (Murah sekaligus enak.) Jika subjeknya berbeda, pakai -는 동안. Jangan pakai untuk tindakan yang berurutan.",
+  "mw": [
+   "Setelah batang konsonan tambahkan 으면서: 먹으면서, bukan 먹면서.",
+   "듣다 mengubah ㄷ menjadi ㄹ sebelum vokal: 들으면서, bukan 듣으면서."
+  ],
+  "ow": {
+   "고서": "고서 berarti 'setelah melakukan'; ia menggambarkan urutan, bukan dua tindakan yang terjadi bersamaan.",
+   "다가서": "다가서 bukan akhiran baku; 'sambil' dinyatakan dengan 면서.",
+   "도록": "도록 berarti 'agar'; ia tidak berarti 'sambil'.",
+   "먹으고서": "먹으고서 bukan bentuk yang benar; 고서 menempel langsung pada batang dan berarti 'setelah', bukan 'sambil'.",
+   "먹으며서": "먹으며서 mencampur 며 dan 서; 'sambil' adalah 으면서 atau 으며.",
+   "먹으면": "먹으면 berarti 'jika saya makan'; ia menyatakan syarat, bukan tindakan bersamaan.",
+   "먹으서": "먹으서 bukan akhiran yang benar; 서 mengikuti 아 / 어, dan 'sambil' adalah 으면서.",
+   "먹지만": "먹지만 berarti 'makan tetapi'; ia menyatakan pertentangan, bukan 'sambil'.",
+   "서": "서 menyatakan alasan atau urutan; ia tidak berarti 'sambil'.",
+   "읽어서": "읽어서 berarti 'membaca, jadi ...' atau 'membaca lalu ...'; ia tidak berarti 'sambil'.",
+   "읽지만": "읽지만 berarti 'membaca tetapi'; ia menyatakan pertentangan, bukan 'sambil'.",
+   "지만": "지만 berarti 'tetapi'; ia menyatakan pertentangan, bukan 'sambil'."
+  }
  },
  "before-gi-jeone": {
   "t": "-기 전에 – sebelum",
-  "x": "Tambahkan 기 전에 pada batang verba, tanpa perubahan karena konsonan akhir: 자기 전에, 먹기 전에. \"자기 전에 이를 닦아요.\" (Saya sikat gigi sebelum tidur.) \"먹기 전에 손을 씻으세요.\" (Cuci tangan sebelum makan.) \"출발하기 전에 전화했어요.\" (Saya menelepon sebelum berangkat.) Batang sebelum 기 tidak pernah memakai 았 / 었, meski kalimatnya lampau. Dengan nomina cukup 전에: \"식사 전에 약을 드세요.\" (Minum obat sebelum makan.)"
+  "x": "Tambahkan 기 전에 pada batang verba, tanpa perubahan untuk konsonan akhir: 자기 전에, 먹기 전에. \"자기 전에 이를 닦아요.\" (Saya menyikat gigi sebelum tidur.) \"먹기 전에 손을 씻으세요.\" (Cuci tangan sebelum makan.) \"출발하기 전에 전화했어요.\" (Saya menelepon sebelum berangkat.) Batang sebelum 기 tidak pernah memakai 았 / 었, bahkan ketika kalimatnya lampau. Dengan nomina cukup 전에 saja: \"식사 전에 약을 드세요.\" (Minumlah obat sebelum makan.) Lawannya adalah -(으)ㄴ 후에, 'setelah'.",
+  "mw": [
+   "Pakai 기 pembentuk nomina sebelum 전에: 자기 전에, bukan 자는 전에.",
+   "Jangan letakkan 았 / 었 lampau sebelum 기: 먹기 전에, bukan 먹었기 전에."
+  ],
+  "ow": {
+   "고": "고 berarti 'dan'; ia tidak berarti 'sebelum'.",
+   "는": "는 adalah partikel topik atau bentuk penjelas sekarang; 'sebelum' dinyatakan dengan 전 tepat setelah 기.",
+   "때": "때 berarti 'ketika'; ia tidak berarti 'sebelum'.",
+   "을": "을 menandai objek; 'sebelum' dinyatakan dengan 전.",
+   "중": "중 berarti 'sedang'; ia tidak berarti 'sebelum'.",
+   "후": "후 berarti 'setelah'; ia adalah lawan dari 전 'sebelum'."
+  }
  },
  "after-eun-hue": {
   "t": "-(으)ㄴ 후에 / -고 나서 – setelah",
-  "x": "-(으)ㄴ 후에: ㄴ setelah vokal (본 후에), 은 setelah konsonan (먹은 후에); batang ㄹ kehilangan ㄹ (만든 후에). -고 나서 menempel pada batang verba apa pun dan menekankan satu tindakan selesai dulu. \"밥을 먹은 후에 커피를 마셔요.\" (Saya minum kopi setelah makan.) \"숙제를 하고 나서 놀아요.\" (Saya bermain setelah selesai PR.) 다음에 dan 뒤에 sama seperti 후에. Dengan nomina hanya 후에: 수업 후에. Jangan tulis 먹었은 후에."
+  "x": "-(으)ㄴ 후에: ㄴ setelah vokal (본 후에), 은 setelah konsonan (먹은 후에); batang ㄹ kehilangan ㄹ (만든 후에). -고 나서 menempel pada batang verba apa pun dan menekankan bahwa satu tindakan selesai lebih dulu. \"밥을 먹은 후에 커피를 마셔요.\" (Saya minum kopi setelah makan.) \"숙제를 하고 나서 놀아요.\" (Saya bermain setelah selesai mengerjakan PR.) 다음에 dan 뒤에 dipakai seperti 후에. Dengan nomina pakai 후에 saja: 수업 후에. Jangan tulis 먹었은 후에. 나서 ditulis dengan 나, bukan 낫. Dalam percakapan santai 먹고 나서 juga umum.",
+  "mw": [
+   "Jangan tambahkan 었 lampau sebelum 은 후에: 먹은 후에, bukan 먹었은 후에.",
+   "Ejaannya 나서, bukan 낫서: 하고 나서."
+  ],
+  "ow": {
+   "나게": "나게 bukan bentuk yang benar; polanya 고 나서, dengan 나서 setelah 고.",
+   "나고": "나고 tidak cocok di sini; polanya 고 나서, dengan 고 di depan.",
+   "나는": "나는 berarti 'saya' dengan partikel topik; ia bukan bagian dari pola 'setelah'.",
+   "나러": "나러 bukan bentuk yang benar; polanya 고 나서.",
+   "난서": "난서 adalah salah ejaan; polanya 고 나서.",
+   "낫서": "낫서 adalah salah ejaan; kata yang benar 나서, dari 나다.",
+   "동안": "동안 berarti 'selama'; ia tidak berarti 'setelah'.",
+   "때": "때 berarti 'ketika'; ia tidak berarti 'setelah'.",
+   "보는": "보는 adalah bentuk penjelas sekarang; pola 'setelah' membutuhkan bentuk penjelas lampau 본 sebelum 후에.",
+   "볼": "볼 adalah bentuk penjelas masa depan; pola 'setelah' membutuhkan bentuk penjelas lampau 본 sebelum 후에.",
+   "봐": "봐 adalah bentuk -아 / -어; pola 'setelah' membutuhkan bentuk penjelas lampau 본 sebelum 후에.",
+   "전": "전 berarti 'sebelum'; ia adalah lawan dari 후 'setelah'.",
+   "중": "중 berarti 'sedang'; ia tidak berarti 'setelah'."
+  }
  },
  "adnominal-adj": {
   "t": "형용사 + -(으)ㄴ + nomina",
@@ -954,7 +1100,19 @@
  },
  "adnominal-present": {
   "t": "동사 + -는 + nomina",
-  "x": "Untuk tindakan sekarang atau kebiasaan yang menerangkan nomina, tambahkan 는 pada batang verba, apa pun akhirnya: 먹는, 가는. Batang ㄹ kehilangan ㄹ (살다 → 사는). Klausa diletakkan sebelum nomina, seperti klausa relatif. \"지금 먹는 음식이 맛있어요.\" (Makanan yang sedang saya makan enak.) \"서울에 사는 친구가 있어요.\" (Saya punya teman yang tinggal di Seoul.) \"자주 가는 카페예요.\" (Ini kafe yang sering saya datangi.) Adjektiva memakai -(으)ㄴ, jadi jangan katakan 예쁘는."
+  "x": "Untuk tindakan sekarang atau kebiasaan yang menerangkan nomina, tambahkan 는 pada batang verba, apa pun akhirannya: 먹는, 가는. Batang ㄹ kehilangan ㄹ (살다 → 사는). Klausa diletakkan sebelum nomina, seperti klausa relatif. \"지금 먹는 음식이 맛있어요.\" (Makanan yang sedang saya makan sekarang enak.) \"서울에 사는 친구가 있어요.\" (Saya punya teman yang tinggal di Seoul.) \"자주 가는 카페예요.\" (Ini kafe yang sering saya datangi.) Adjektiva memakai -(으)ㄴ, jadi jangan katakan 예쁘는. 있다 dan 없다 juga memakai 는: 맛있는 음식.",
+  "mw": [
+   "Bentuk penjelas sekarang adalah 는, bukan 은: 먹는 음식.",
+   "Batang ㄹ kehilangan ㄹ sebelum 는: 사는, bukan 살는."
+  ],
+  "ow": {
+   "고": "고 berarti 'dan'; ia menghubungkan klausa dan tidak menerangkan nomina.",
+   "기": "기 mengubah verba menjadi nomina; ia tidak menerangkan nomina yang ada di depannya.",
+   "다": "다 adalah akhiran bentuk kamus; ia tidak bisa langsung berada sebelum nomina.",
+   "으": "으 hanya vokal penghubung; bentuk penjelas sekarang adalah 는.",
+   "은": "은 adalah bentuk penjelas lampau setelah konsonan (atau partikel topik); bentuk penjelas sekarang adalah 는.",
+   "을": "을 adalah bentuk penjelas masa depan setelah konsonan (atau partikel objek); bentuk penjelas sekarang adalah 는."
+  }
  },
  "adnominal-past": {
   "t": "동사 + -(으)ㄴ + nomina – lampau",
