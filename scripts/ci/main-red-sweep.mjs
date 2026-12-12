@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { ghFetch } from '../lib/retry5xx.mjs';
+import { ghFetch } from './gh-api.mjs';
 
 export const LABEL = 'main-red-wf', MARK = '<!-- main-red-sweep -->', AUTO_EVENTS = ['schedule', 'push', 'workflow_run'], BAD = ['failure', 'timed_out', 'startup_failure'], SKIP = ['cancelled', 'skipped', 'neutral', 'stale', 'action_required'];
 // Thêm mục = tắt có chủ ý kèm lý do (vd. thí nghiệm thủ công chưa tune xong). Mặc định rỗng: không miễn trừ.

@@ -11,7 +11,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isZombie } from './zombie.mjs';
-import { retry5xx } from '../lib/retry5xx.mjs';
+import { retry5xx } from './gh-api.mjs';
 import { workflowMatches, readsAny, skipsOnPr } from './gate-relevance.mjs';
 import { dispatchOnce } from './dispatch-once.mjs';
 import { CONTEXT as RECHECK_CONTEXT, recheckVerdict, meaningfulAhead } from './cheap.mjs';

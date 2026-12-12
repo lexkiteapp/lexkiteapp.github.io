@@ -632,6 +632,7 @@ node scripts/test/interpret-frame.mjs
 node scripts/test/test-cache.mjs
 node scripts/test/size-guard-warn.mjs
 node scripts/test/gh-direct-fetch.mjs
+node scripts/test/gh-client.mjs
 node scripts/test/gh-quota.mjs
 node scripts/test/seo-word-images.mjs
 node scripts/test/social-reliability.mjs

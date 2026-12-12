@@ -1,11 +1,11 @@
 // Mọi lời gọi api.github.com trong scripts/ phải đi qua MỘT helper (scripts/lib/retry5xx.mjs › ghFetch/retry5xx: chờ 403/429 do hạn mức theo retry-after/reset, thử lại 5xx + lỗi socket,
 // đếm quota) – 26/11: pr-unconflict / ci-autopilot / main-red-retry đỏ vì 403 và "other side closed" khi dùng fetch trần. Danh sách DƯỚI là nợ cũ (ratchet CHỈ GIẢM):
-// tệp mới gọi fetch trần tới api.github.com → đỏ; tệp trong danh sách đã sửa xong mà chưa gỡ khỏi danh sách → đỏ (buộc gỡ). Tệp chạy bản chép lẻ (cheap, gate-retest, gate-impact, budget-comment)
-// không import được lib (bẫy ERR_MODULE_NOT_FOUND #2137) nên tự chứa logic chờ hạn mức và nằm trong danh sách.
+// tệp mới gọi fetch trần tới api.github.com → đỏ; tệp trong danh sách đã sửa xong mà chưa gỡ khỏi danh sách → đỏ (buộc gỡ). Tệp chạy bản chép từ main (cheap, gate-retest, gate-impact, budget-comment)
+// nay được chép CẢ cây scripts/{ci,lib} (bẫy ERR_MODULE_NOT_FOUND #2137) nên dùng chung ghFetch.
 import fs from 'node:fs';
 import path from 'node:path';
 const LEGACY = new Set([
-  'scripts/ci/budget-comment.mjs', 'scripts/ci/cheap.mjs', 'scripts/ci/gate-retest.mjs', // chạy bản chép lẻ từ main: tự chứa logic chờ hạn mức (gate-impact đã có ghReq riêng từ #2167)
+  // R3 (06/12): budget-comment, cheap, gate-retest đã qua ghFetch (workflow chép cả cây scripts/{ci,lib} từ main) → gỡ khỏi nợ
   'scripts/audio-cdn-check.mjs', 'scripts/footage/repo-size.mjs', 'scripts/vocab-img/media-repo.mjs', 'scripts/lexicon/expand/forecast.mjs', // đọc kho/media, có vòng thử lại riêng – nợ cũ
   'scripts/seo/gsc.mjs', 'scripts/social/alert.mjs', 'scripts/video/auto.mjs', 'scripts/video/library.mjs', // gọi API ít, ngoài đường CI chính – nợ cũ
 ]);

@@ -23,7 +23,7 @@ import { REGISTRIES } from './lib/fmt-registry.mjs';
 import { loadDictFile, writeSrc } from './lib/i18n-pack.mjs';
 import { writeFixed } from './lib/fixed-json.mjs';
 import { GEN_DIRS, isGenerated } from './lib/generated.mjs';
-import { ghFetch } from './lib/retry5xx.mjs';
+import { ghJson, ghList, GhError } from './ci/gh-api.mjs';
 
 const REGISTRY_FILES = [...new Set(REGISTRIES.map(r => r.file))];
 
@@ -164,16 +164,10 @@ const tryGit = (...a) => { try { return { ok: true, out: git(...a) }; } catch (e
 export const retryable = s => s === 429 || s >= 500;
 /** 403 do giới hạn tốc độ (primary: x-ratelimit-remaining=0, secondary: có retry-after/chữ "rate limit") cũng là lỗi tạm – 403 do thiếu quyền thì không. Trả số giây chờ hoặc 0. */
 export const rateWait = (status, h, text = '') => status !== 403 ? 0 : h.get('retry-after') ? Math.min(90, +h.get('retry-after') || 30) : (h.get('x-ratelimit-remaining') === '0' || /rate limit|abuse/i.test(text)) ? 45 : 0;
-async function gh(path, tries = 4) {
-  for (let i = 0; ; i++) {
-    const r = await ghFetch(`https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}${path}`, {
-      headers: { authorization: `Bearer ${process.env.GITHUB_TOKEN}`, accept: 'application/vnd.github+json' } });
-    if (r.ok) return r.json();
-    const rw = rateWait(r.status, r.headers, r.status === 403 ? await r.text().catch(() => '') : ''); // 26/11: scheduled run đỏ vì 403 (secondary rate limit) khi runner chen nhau
-    if (i + 1 >= tries || (!retryable(r.status) && !rw)) throw new Error(`GitHub ${path} → HTTP ${r.status}`);
-    await new Promise(res => setTimeout(res, rw ? rw * 1000 : 3000 * 2 ** i));
-  }
-}
+/** R3 (06/12): một client (ci/gh-api.mjs): chờ hạn mức theo retry-after/reset, thử lại 5xx; 403/429 do hạn mức → GhError.rateLimited (KHÔNG phải lỗi quyền – 19 lượt đỏ "GitHub /pulls → HTTP 403"). */
+const GH_INIT = () => ({ headers: { authorization: `Bearer ${process.env.GITHUB_TOKEN}`, accept: 'application/vnd.github+json' } });
+const gh = path => ghJson(`https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}${path}`, GH_INIT());
+const ghl = (path, key) => ghList(`https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}${path}`, key, GH_INIT());
 
 /** Lấy trạng thái mergeable (GitHub tính lười: lần đầu có thể null → hỏi lại tối đa 3 lần). */
 async function full(n) {
@@ -280,14 +274,14 @@ export function regen(steps) {
   return '';
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) try {
   const arg = k => (process.argv.find(a => a.startsWith(`--${k}=`)) || '').split('=')[1];
   const dry = process.argv.includes('--dry');
   git('config', 'user.name', 'Lexkite CI'); git('config', 'user.email', 'lexkiteapp@users.noreply.github.com');
   let list;
   if (arg('pr')) list = [await full(arg('pr'))].filter(p => p.mergeable_state === 'dirty');
   else {
-    const open = (await gh('/pulls?state=open&per_page=100')).filter(p => !p.draft && Date.now() - Date.parse(p.updated_at) <= ACTIVE_H * 3600e3);
+    const open = (await ghl('/pulls?state=open&per_page=100')).filter(p => !p.draft && Date.now() - Date.parse(p.updated_at) <= ACTIVE_H * 3600e3);
     const withState = [];
     // Một PR lỗi API không được làm chết cả lượt: bỏ qua PR đó, xử lý các PR còn lại.
     for (const p of open) { try { withState.push(await full(p.number)); } catch (e) { console.warn(`bỏ qua #${p.number}: ${e.message}`); } }
@@ -303,4 +297,6 @@ if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.ar
   const res = {};
   for (const p of list) { const r = fix(p, dry); res[r] = (res[r] || 0) + 1; }
   console.log(`pr-unconflict: ${list.length} PR dirty đang hoạt động →`, JSON.stringify(res));
+} catch (e) {
+  if (e instanceof GhError && e.rateLimited) { console.log(`::warning::pr-unconflict: ${e.message} – bỏ lượt, nhịp sau chạy lại`); } else { console.error(e); process.exitCode = 1; }   // hạn mức ≠ lỗi (R3)
 }

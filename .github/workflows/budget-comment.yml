@@ -26,7 +26,7 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}', GITHUB_REPOSITORY: '${{ github.repository }}', LX_PR: '${{ github.event.pull_request.number }}' }
         run: |
           git fetch --no-tags --depth=1 origin main
-          git show FETCH_HEAD:scripts/ci/budget-comment.mjs > "$RUNNER_TEMP/budget-comment.mjs" 2>/dev/null || { echo "chưa có budget-comment trên main – bỏ qua"; exit 0; }
-          git show FETCH_HEAD:scripts/lib/headroom.mjs > "$RUNNER_TEMP/headroom.mjs"
-          sed -i "s#'../lib/headroom.mjs'#'./headroom.mjs'#" "$RUNNER_TEMP/budget-comment.mjs"
-          node "$RUNNER_TEMP/budget-comment.mjs" $LX_PR
+          git cat-file -e FETCH_HEAD:scripts/ci/budget-comment.mjs 2>/dev/null || { echo "chưa có budget-comment trên main – bỏ qua"; exit 0; }
+          # R3: chép CẢ cây scripts/{ci,lib} từ main (budget-comment import ./gh-api.mjs và ../lib/headroom.mjs) – không chép lẻ từng tệp (ERR_MODULE_NOT_FOUND #2137)
+          mkdir -p "$RUNNER_TEMP/gate"; git archive FETCH_HEAD scripts/ci scripts/lib | tar -x -C "$RUNNER_TEMP/gate"
+          node "$RUNNER_TEMP/gate/scripts/ci/budget-comment.mjs" $LX_PR

@@ -5,7 +5,7 @@
 // 14/11 (#1285 Mobile QA đỏ treo): lượt của sha CŨ được chạy lại sau khi PR có commit mới → vào cùng nhóm concurrency cancel-in-progress → HUỶ lượt của head
 // mới → required-gate đỏ treo. Luật: chỉ chạy lại khi sha vẫn là tip nhánh PR (git/ref – chỉ cần contents:read; đọc lại ngay trước MỖI lần POST rerun) – superseded() thuần, test: scripts/test/heavy-rerun.mjs.
 // Chỉ ĐỌC API + POST /actions/runs/{id}/rerun. Workflow nặng = file .github/workflows/*.yml có dòng `# ci-policy: heavy-gate`.
-import { ghFetch } from '../lib/retry5xx.mjs';
+import { ghFetch } from './gh-api.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { isMain } from '../lib/is-main.mjs';

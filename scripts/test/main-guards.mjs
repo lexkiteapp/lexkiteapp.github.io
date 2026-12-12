@@ -74,10 +74,12 @@ ok(statusOf([{ id: 'size-budget', ok: false }, { id: 'fmt', ok: true }], 'abcdef
   ok(/recheck: async sha/.test(g) && /withRecheck/.test(g) && /RECHECK_CONTEXT\) continue/.test(g), 'required-gate gọi merge-recheck và không đếm status của nó như check PR');
   ok(/grep -qE '\^\(scripts\/ci\/cheap/.test(w) && /CH=scripts\/ci\/cheap\.mjs/.test(w), 'merge-recheck: PR sửa chính cổng đo → đo bằng mã của PR (bước không token)');
   ok(/steps\.post\.outcome == 'failure'/.test(w) && /context=merge-recheck/.test(w), 'merge-recheck: mã đo hỏng → status dự phòng, không treo pending');
-  { const rel = [...fs.readFileSync('scripts/ci/cheap.mjs', 'utf8').matchAll(/^import .*from '\.\.\/(lib\/[\w.-]+)'/gm)].map(m => m[1]); // cheap.mjs chạy từ bản main chép ra RUNNER_TEMP: import tương đối phải chép kèm đúng cây thư mục (26/11 ERR_MODULE_NOT_FOUND is-main.mjs)
-    for (const r of rel) ok(w.includes(`show "$MAIN:scripts/${r}" > "$RUNNER_TEMP/gate/scripts/${r}"`), 'merge-recheck chép kèm phụ thuộc của cheap.mjs', r);
+  { // cheap.mjs chạy từ bản main chép ra RUNNER_TEMP: mọi import tương đối phải nằm trong scripts/{ci,lib} và workflow phải chép CẢ cây (26/11 + 06/12 ERR_MODULE_NOT_FOUND) – R3: một lệnh git archive, không liệt kê tay
+    ok(/git archive "\$MAIN" scripts\/ci scripts\/lib \| tar -x -C "\$RUNNER_TEMP\/gate"/.test(w), 'merge-recheck chép cả cây scripts/{ci,lib} từ main');
+    const rel = [...fs.readFileSync('scripts/ci/cheap.mjs', 'utf8').matchAll(/^import .*from '(\.{1,2}\/[\w./-]+)'/gm)].map(m => path.posix.normalize('scripts/ci/' + m[1]));
+    for (const r of rel) ok(/^scripts\/(ci|lib)\//.test(r) && fs.existsSync(r), 'cheap.mjs: import tương đối nằm trong cây được chép', r);
     ok(/RUNNER_TEMP\/gate\/scripts\/ci\/cheap\.mjs/.test(w) && !/RUNNER_TEMP\/cheap\.mjs/.test(w), 'merge-recheck chạy cheap.mjs trong cây gate/scripts/ci'); }
-  ok(/git merge --no-commit/.test(w) && /show "\$MAIN:scripts\/ci\/cheap\.mjs"/.test(w) && !/GITHUB_TOKEN[^\n]*\n[^\n]*npm ci/.test(w), 'merge-recheck: ghép main, mã đo lấy từ main, bước chạy mã PR không token'); }
+  ok(/git merge --no-commit/.test(w) && /git archive "\$MAIN" scripts\/ci/.test(w) && !/GITHUB_TOKEN[^\n]*\n[^\n]*npm ci/.test(w), 'merge-recheck: ghép main, mã đo lấy từ main, bước chạy mã PR không token'); }
 
 // ---- 3) không đốt runner khi main đỏ
 const R = (conclusion, extra = {}) => ({ status: 'completed', conclusion, ...extra });

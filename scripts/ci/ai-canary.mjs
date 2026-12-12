@@ -4,7 +4,7 @@
 // Bổ sung cho cảnh báo `ai:weak` ngay trong site (docs/AI-CHAIN.md §5) – cái đó chỉ chạy khi có người dùng và gửi thư; canary chạy cả khi vắng người.
 //   node scripts/ci/ai-canary.mjs [--dry] [--n 4]     Env: GITHUB_TOKEN, GITHUB_REPOSITORY, SITE (mặc định https://lexkite.com)
 import { isMain } from '../lib/is-main.mjs';
-import { ghFetch } from '../lib/retry5xx.mjs';
+import { ghFetch, ghList } from './gh-api.mjs';
 
 export const MAX_BAD_RATE = 0.05, LABEL = 'ai-canary', TITLE = 'AI người dùng yếu/lỗi > 5 % (canary)';
 const WORDS = ['resilient', 'meticulous', 'ephemeral', 'candid', 'pragmatic', 'tenacious', 'lucid', 'prudent'];
@@ -29,16 +29,17 @@ async function main() {
     const prompt = `Canary ${day}-${i}: explain the English word "${w}" simply for a Vietnamese learner, with one example sentence.`;
     const r = await fetch(`${site}/api/ai`, { method: 'POST', headers: { 'content-type': 'application/json', 'user-agent': 'lexkite-ci-canary' }, body: JSON.stringify({ task: 'explain', prompt }) }).catch(() => null);
     const body = r ? await r.json().catch(() => null) : null, c = r ? classify(r.status, body) : 'bad';
-    rs.push(c); console.log(`canary ${i + 1}/${n}: HTTP ${r ? r.status : 'lỗi mạng'} model=${body && body.model} tier=${body && body.tier} → ${c}`);
+    rs.push(c); console.log(`canary ${i + 1}/${n}: HTTP ${r ? r.status : 'lỗi mạng'} model=${body && body.model} tier=${body && body.tier}${body && body.error ? ` error=${body.error} msg=${String(body.msg || '').slice(0, 80)}` : ''} → ${c}`);
   }
   const v = verdict(rs); console.log(`canary: đo ${v.measured}/${n}, lỗi/yếu ${v.bad} (${Math.round(v.rate * 100)} %, ngưỡng ${MAX_BAD_RATE * 100} %) → ${v.red ? 'ĐỎ' : 'xanh'}`);
-  if (repo && tok && !dry) {
-    const open = ((await api(`/issues?state=open&labels=${LABEL}&per_page=20`)).json || []).filter(i => !i.pull_request && i.title === TITLE)[0];
-    const prev = ((await api('/actions/workflows/ai-canary.yml/runs?status=completed&per_page=1')).json || {}).workflow_runs || [];
+  if (repo && tok && !dry) try {   // sổ sách (issue/lượt trước) hỏng KHÔNG được đổi kết quả đo: lỗi API/hạn mức của chính GitHub → bỏ qua, mã thoát chỉ theo canary (R3: ghList ném → exit 1 → đỏ giả, ăn vào luật 2 lượt liền)
+    const GH = { headers: { Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json' } }, R = `https://api.github.com/repos/${repo}`;
+    const open = (await ghList(`${R}/issues?state=open&labels=${LABEL}&per_page=20`, null, GH)).filter(i => !i.pull_request && i.title === TITLE)[0];
+    const prev = await ghList(`${R}/actions/workflows/ai-canary.yml/runs?status=completed&per_page=1`, 'workflow_runs', GH);
     await api('/labels', { method: 'POST', body: JSON.stringify({ name: LABEL, color: 'fbca04' }) });
     if (shouldOpen(v.red, prev.length > 0 && prev[0].conclusion === 'failure', !!open)) await api('/issues', { method: 'POST', body: JSON.stringify({ title: TITLE, labels: [LABEL], body: `Canary /api/ai: ${v.bad}/${v.measured} lời gọi lỗi hoặc rơi xuống tier thấp (> ${MAX_BAD_RATE * 100} %), 2 lượt liền. Kiểm kho khoá Gemini/Groq (docs/AI-CHAIN.md), việc nền đang ăn quota (docs/QUOTAS.md), cảnh báo ai:weak trong Quản trị.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)` }) });
     else if (!v.red && open) { await api(`/issues/${open.number}/comments`, { method: 'POST', body: JSON.stringify({ body: 'Canary xanh lại → tự đóng.' }) }); await api(`/issues/${open.number}`, { method: 'PATCH', body: JSON.stringify({ state: 'closed' }) }); }
-  }
+  } catch (e) { console.log(`::warning::ai-canary: bỏ qua sổ issue (${e && e.rateLimited ? 'hết hạn mức GitHub' : 'lỗi API'}): ${e && e.message}`); }
   process.exit(v.red ? 1 : 0);
 }
 if (isMain(import.meta.url)) main().catch(e => { console.error(e); process.exit(1); });

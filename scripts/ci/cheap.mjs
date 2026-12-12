@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { isMain } from '../lib/is-main.mjs';
+import { ghFetch } from './gh-api.mjs';   // R3: một client (chạy từ CÂY scripts/{ci,lib} chép từ main – merge-recheck.yml, không chép lẻ một tệp)
 
 export const CONTEXT = 'merge-recheck';
 /** Mỗi check phải có NGUYÊN DÒNG trong scripts/test/suite.txt (test chính sách kiểm) – đỏ ở đây = đỏ trong npm test. */
@@ -71,7 +72,7 @@ export function statusOf(results, main) {
 
 async function post({ sha, main, result }) {
   const res = fs.existsSync(result) ? JSON.parse(fs.readFileSync(result, 'utf8')) : null, s = statusOf(res ? res.results : [{ id: 'không đo được', ok: false }], main);
-  const r = await fetch(`https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}/statuses/${sha}`, { method: 'POST', headers: { Authorization: 'Bearer ' + process.env.GITHUB_TOKEN, Accept: 'application/vnd.github+json' }, body: JSON.stringify({ ...s, context: CONTEXT }) });
+  const r = await ghFetch(`https://api.github.com/repos/${process.env.GITHUB_REPOSITORY}/statuses/${sha}`, { method: 'POST', headers: { Authorization: 'Bearer ' + process.env.GITHUB_TOKEN, Accept: 'application/vnd.github+json' }, body: JSON.stringify({ ...s, context: CONTEXT }) });
   console.log(`merge-recheck ${sha.slice(0, 8)} → ${s.state}: ${s.description} (HTTP ${r.status})`);
   if (r.status !== 201) process.exitCode = 1;
 }

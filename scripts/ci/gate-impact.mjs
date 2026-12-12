@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync, spawnSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
+import { ghFetch } from './gh-api.mjs';   // R3: client mặc định (chạy từ cây scripts/{ci,lib} chép từ PR cổng – gate-impact.yml)
 
 export const MAX_PRS = 5, MAX_CMDS = 40, MARK = '<!-- gate-impact -->';
 export const GATE_RE = /^(scripts\/test\/|scripts\/lib\/[^/]*rules[^/]*$|scripts\/test\/ci-policy|scripts\/ci\/(required-gate|gate-[\w-]+|guards|shards)\.mjs$|\.github\/workflows\/|[^]*baseline[^/]*\.json$)/;
@@ -46,7 +47,7 @@ export function render(results = [], { self, cmds = [], skipped = 0 } = {}) {
 const sh = (c, a, o = {}) => execFileSync(c, a, { encoding: 'utf8', maxBuffer: 1 << 26, stdio: ['ignore', 'pipe', 'pipe'], ...o });
 const arg = (a, k, d = '') => { const i = a.indexOf(k); return i >= 0 ? a[i + 1] : d; };
 /** GET/POST có chờ hạn mức (script chạy BẢN CHÉP LẺ từ main nên không import lib – giữ tự chứa). 403 do giới hạn tốc độ (retry-after / x-ratelimit-remaining=0 / chữ "rate limit") và 429, 5xx → thử lại ≤ tries, chờ ≤ 60 s; 403 thiếu quyền/4xx khác ném ngay. Lỗi mang .status. */
-export async function ghReq(url, init, { fetcher = fetch, sleep = ms => new Promise(r => setTimeout(r, ms)), tries = 3 } = {}) {
+export async function ghReq(url, init, { fetcher = ghFetch, sleep = ms => new Promise(r => setTimeout(r, ms)), tries = 3 } = {}) {
   for (let i = 0; ; i++) {
     const r = await fetcher(url, init); if (r.ok) return r.json();
     const text = r.status === 403 ? await r.clone().text().catch(() => '') : '', ra = +r.headers.get('retry-after') || 0, rem = r.headers.get('x-ratelimit-remaining');

@@ -8,7 +8,7 @@ import path from 'node:path';
 import { openRevertPr } from './revert-pr.mjs';
 import { heavyFiles } from './heavy-rerun.mjs';
 import { isMain } from '../lib/is-main.mjs';
-import { ghFetch } from '../lib/retry5xx.mjs';
+import { ghFetch } from './gh-api.mjs';
 
 const BAD = new Set(['failure', 'timed_out', 'startup_failure']), OKC = new Set(['success', 'skipped', 'neutral']);
 /** Hàm thuần: runs = lượt push của commit (mọi workflow), heavy = tên file nặng, ageMin = phút từ lúc đẩy → { state: 'wait'|'green'|'red'|'superseded'|'none', red: [run], pending: n }. */
