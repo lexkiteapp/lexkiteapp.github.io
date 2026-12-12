@@ -3497,16 +3497,16 @@
     "why": "January is the first month of the year."
    },
    {
-    "s": "Entre terça-feira e quinta-feira fica ___.",
-    "a": "quarta-feira",
+    "s": "Segunda-feira vem antes de ___.",
+    "a": "terça-feira",
     "o": [
+     "terça-feira",
      "quarta-feira",
-     "segunda-feira",
      "sexta-feira",
      "sábado"
     ],
-    "en": "Between Tuesday and Thursday comes Wednesday.",
-    "why": "Wednesday is quarta-feira."
+    "en": "Monday comes before Tuesday.",
+    "why": "The day after Monday is terça-feira."
    },
    {
     "s": "No Brasil, o Natal é em ___.",
@@ -10089,7 +10089,7 @@
     "why": "A polite request uses the conditional \"poderia\"."
    },
    {
-    "s": "Se eu morasse perto da escola, eu ___ a pé.",
+    "s": "Se eu morasse na rua da escola, eu ___ a pé.",
     "a": "iria",
     "o": [
      "vou",
@@ -10097,7 +10097,7 @@
      "ir",
      "fui"
     ],
-    "en": "If I lived near the school, I would go on foot.",
+    "en": "If I lived on the school street, I would go on foot.",
     "why": "The result of an \"if\" clause in the imperfect subjunctive uses the conditional \"iria\"."
    }
   ],
@@ -11883,7 +11883,7 @@
     "why": "Mesmo assim shows contrast, even so."
    },
    {
-    "s": "___ more perto do trabalho, ele chega sempre atrasado.",
+    "s": "___ more longe do trabalho, ele chega sempre cedo.",
     "a": "Embora",
     "o": [
      "Embora",
@@ -11891,7 +11891,7 @@
      "Portanto",
      "Quando"
     ],
-    "en": "Although he lives close to work, he always arrives late.",
+    "en": "Although he lives far from work, he always arrives early.",
     "why": "Embora expresses concession and takes the subjunctive more."
    },
    {
@@ -16657,16 +16657,16 @@
     "why": "Coração de ouro means a very kind person."
    },
    {
-    "s": "Meu irmão não tem papas na ___.",
-    "a": "língua",
+    "s": "Ele sempre dá com a língua nos ___ e conta todos os segredos.",
+    "a": "dentes",
     "o": [
-     "língua",
-     "boca",
-     "mão",
-     "cabeça"
+     "dentes",
+     "lábios",
+     "ouvidos",
+     "olhos"
     ],
-    "en": "My brother does not mince his words.",
-    "why": "Não ter papas na língua means to speak frankly."
+    "en": "He always lets the cat out of the bag and tells every secret.",
+    "why": "Dar com a língua nos dentes means to reveal a secret."
    },
    {
     "s": "Não vou engolir ___ de novo; chega!",
