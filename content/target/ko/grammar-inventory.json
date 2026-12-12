@@ -2911,7 +2911,28 @@
    "example": "비가 오는 것 같아요.",
    "example_en": "It seems to be raining.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 는 것 같아요 · V(과거) · A(받침×) + ㄴ 것 같아요 · A(받침○) + 은 것 같아요 · N + 인 것 같아요",
+   "mistakes": [
+    {
+     "wrong": "비가 오는 것 같다요.",
+     "right": "비가 오는 것 같아요."
+    },
+    {
+     "wrong": "이 신발은 저한테 좀 작는 것 같아요.",
+     "right": "이 신발은 저한테 좀 작은 것 같아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 오는 것 같아요.",
+     "en": "It seems to be raining."
+    },
+    {
+     "s": "친구가 벌써 간 것 같아요.",
+     "en": "I think my friend has already left."
+    }
+   ]
   },
   {
    "id": "even-if-eodo",
@@ -2922,7 +2943,28 @@
    "example": "비가 와도 갈 거예요.",
    "example_en": "I'll go even if it rains.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 아도 · 어도 · 해도 · N + 이어도 / 여도 · 이라도 / 라도 · 아무리 + ...아도",
+   "mistakes": [
+    {
+     "wrong": "비가 오도 갈 거예요.",
+     "right": "비가 와도 갈 거예요."
+    },
+    {
+     "wrong": "아무리 바빠서도 밥은 먹어요.",
+     "right": "아무리 바빠도 밥은 먹어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 와도 갈 거예요.",
+     "en": "I'll go even if it rains."
+    },
+    {
+     "s": "아무리 바빠도 아침은 먹어요.",
+     "en": "However busy I am, I eat breakfast."
+    }
+   ]
   },
   {
    "id": "even-though-neundedo",
@@ -2933,7 +2975,28 @@
    "example": "아픈데도 학교에 갔어요.",
    "example_en": "I went to school even though I was sick.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·있다·없다 + 는데도 · A + (으)ㄴ데도 · N + 인데도",
+   "mistakes": [
+    {
+     "wrong": "아프는데도 학교에 갔어요.",
+     "right": "아픈데도 학교에 갔어요."
+    },
+    {
+     "wrong": "비가 오는데도 우산을 가져가세요.",
+     "right": "비가 오는데도 사람이 많아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "아픈데도 학교에 갔어요.",
+     "en": "I went to school even though I was sick."
+    },
+    {
+     "s": "많이 먹는데도 살이 안 쪄요.",
+     "en": "I eat a lot yet don't gain weight."
+    }
+   ]
   },
   {
    "id": "background-neunde",
@@ -2944,7 +3007,28 @@
    "example": "한국어를 공부하는데 너무 어려워요.",
    "example_en": "I study Korean, but it is too hard.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·있다·없다·과거 + 는데 · A + (으)ㄴ데 · N + 인데 + (질문 · 부탁 · 대조)",
+   "mistakes": [
+    {
+     "wrong": "한국어를 공부하는데는 너무 어려워요.",
+     "right": "한국어를 공부하는데 너무 어려워요."
+    },
+    {
+     "wrong": "저는 학생인 동생은 회사원이에요.",
+     "right": "저는 학생인데 동생은 회사원이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "한국어를 공부하는데 너무 어려워요.",
+     "en": "I'm studying Korean, and it's so hard."
+    },
+    {
+     "s": "날씨가 좋은데 산책할까요?",
+     "en": "The weather's nice, shall we walk?"
+    }
+   ]
   },
   {
    "id": "because-gi-ttaemune",
@@ -2955,7 +3039,28 @@
    "example": "비가 오기 때문에 못 갔어요.",
    "example_en": "I couldn't go because it rained.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 기 때문에 · 았기 / 었기 때문에 · N + 때문에 · N + (이)기 때문에",
+   "mistakes": [
+    {
+     "wrong": "비가 오기 때에 못 갔어요.",
+     "right": "비가 오기 때문에 못 갔어요."
+    },
+    {
+     "wrong": "학생 때문에 할인을 받아요.",
+     "right": "학생이기 때문에 할인을 받아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 오기 때문에 못 갔어요.",
+     "en": "I couldn't go because it was raining."
+    },
+    {
+     "s": "시험 때문에 바빠요.",
+     "en": "I'm busy because of the exam."
+    }
+   ]
   },
   {
    "id": "become-ge-doeda",
@@ -2966,7 +3071,28 @@
    "example": "한국에서 일하게 됐어요.",
    "example_en": "I came to work in Korea.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 게 되다 · 게 됐어요 · 게 될 거예요",
+   "mistakes": [
+    {
+     "wrong": "한국에서 일하고 됐어요.",
+     "right": "한국에서 일하게 됐어요."
+    },
+    {
+     "wrong": "그 사람을 알게 되요.",
+     "right": "그 사람을 알게 돼요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "한국에서 일하게 됐어요.",
+     "en": "I came to work in Korea."
+    },
+    {
+     "s": "매운 음식을 좋아하게 됐어요.",
+     "en": "I've come to like spicy food."
+    }
+   ]
   },
   {
    "id": "become-eojida",
@@ -2977,7 +3103,28 @@
    "example": "날씨가 따뜻해졌어요.",
    "example_en": "The weather has become warm.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "A 어간 + 아지다 · 어지다 · 해지다 · ㅂ불규칙 + 워지다",
+   "mistakes": [
+    {
+     "wrong": "날씨가 따뜻하졌어요.",
+     "right": "날씨가 따뜻해졌어요."
+    },
+    {
+     "wrong": "한국어가 쉬어졌어요.",
+     "right": "한국어가 쉬워졌어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "날씨가 따뜻해졌어요.",
+     "en": "The weather has become warm."
+    },
+    {
+     "s": "한국어가 점점 쉬워져요.",
+     "en": "Korean is getting easier."
+    }
+   ]
   },
   {
    "id": "decide-gi-ro-hada",
@@ -2988,7 +3135,28 @@
    "example": "내년에 한국에 가기로 했어요.",
    "example_en": "I decided to go to Korea next year.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 기로 하다 · 기로 했어요 · 지 않기로 했어요 · 안 V-기로 했어요",
+   "mistakes": [
+    {
+     "wrong": "내년에 한국에 가기를 했어요.",
+     "right": "내년에 한국에 가기로 했어요."
+    },
+    {
+     "wrong": "매일 운동하려고로 했어요.",
+     "right": "매일 운동하기로 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "내년에 한국에 가기로 했어요.",
+     "en": "I decided to go to Korea next year."
+    },
+    {
+     "s": "친구와 주말에 만나기로 했어요.",
+     "en": "My friend and I agreed to meet this weekend."
+    }
+   ]
   },
   {
    "id": "consider-eulkka-hada",
@@ -2999,7 +3167,28 @@
    "example": "주말에 여행을 갈까 해요.",
    "example_en": "I am thinking of taking a trip this weekend.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ까 하다 · 어간(받침○) + 을까 하다 · ㄹ어간 + 까 하다",
+   "mistakes": [
+    {
+     "wrong": "주말에 여행을 가는까 해요.",
+     "right": "주말에 여행을 갈까 해요."
+    },
+    {
+     "wrong": "저녁에 밥을 먹까 해요.",
+     "right": "저녁에 밥을 먹을까 해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "주말에 여행을 갈까 해요.",
+     "en": "I am thinking of taking a trip this weekend."
+    },
+    {
+     "s": "저녁에는 국수를 먹을까 해요.",
+     "en": "I'm considering noodles tonight."
+    }
+   ]
   },
   {
    "id": "hope-eosseumyeon-jokesseoyo",
@@ -3010,7 +3199,28 @@
    "example": "비가 그쳤으면 좋겠어요.",
    "example_en": "I hope the rain stops.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 았으면 · 었으면 · 했으면 + 좋겠어요",
+   "mistakes": [
+    {
+     "wrong": "비가 그치으면 좋겠어요.",
+     "right": "비가 그쳤으면 좋겠어요."
+    },
+    {
+     "wrong": "방학이 더 길으면 좋겠어요.",
+     "right": "방학이 더 길었으면 좋겠어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 그쳤으면 좋겠어요.",
+     "en": "I hope the rain stops."
+    },
+    {
+     "s": "방학이 더 길었으면 좋겠어요.",
+     "en": "I wish the vacation were longer."
+    }
+   ]
   },
   {
    "id": "switch-daga",

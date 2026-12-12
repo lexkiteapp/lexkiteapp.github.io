@@ -1745,43 +1745,197 @@
  },
  "seems-neun-geot-gata": {
   "t": "-(으)ㄴ / 는 것 같아요 – es scheint",
-  "x": "Vermutung aus gegenwärtigen oder vergangenen Hinweisen. Verben: 는 것 같아요 jetzt, (으)ㄴ 것 같아요 Vergangenheit. Adjektive: (으)ㄴ 것 같아요 jetzt. 있다 / 없다 nehmen 는; Nomen 인 것 같아요. \"비가 오는 것 같아요.\" (Es scheint zu regnen.) \"친구가 벌써 간 것 같아요.\" (Mein Freund ist wohl schon weg.) \"이 옷은 좀 작은 것 같아요.\" (Das wirkt etwas klein.) Für die Zukunft -(으)ㄹ 것 같아요."
+  "x": "Eine Vermutung aufgrund gegenwärtiger oder früherer Anhaltspunkte. Verben: 는 것 같아요 für die Gegenwart, (으)ㄴ 것 같아요 für die Vergangenheit. Adjektive: (으)ㄴ 것 같아요 in der Gegenwart. 있다 / 없다 nehmen 는; Nomen nehmen 인 것 같아요. \"비가 오는 것 같아요.\" (Es scheint zu regnen.) \"친구가 벌써 간 것 같아요.\" (Ich glaube, mein Freund ist schon gegangen.) \"이 옷은 좀 작은 것 같아요.\" (Das scheint etwas klein zu sein.) Für die Zukunft verwendet man -(으)ㄹ 것 같아요. 것 ist ein eigenes Wort, also bleibt das Leerzeichen; 같아요 ist die Höflichkeitsform von 같다: Hänge nie 요 an 같다 und bilde nie 같다요. Umgangssprachlich wird 것 zu 거: 오는 거 같아요.",
+  "mw": [
+   "같다 ist ein Adjektiv, daher lautet die Höflichkeitsform 같아요, nicht 같다요.",
+   "Adjektive nehmen ㄴ / 은, nicht die Verbendung 는: 작은 것 같아요, nicht 작는 것 같아요."
+  ],
+  "ow": {
+   "같다요": "같다요 ist keine echte Endung; die Höflichkeitsform von 같다 ist 같아요.",
+   "같이요": "같이요 bedeutet 'zusammen' oder 'wie' (mit höflichem 요); das Vermutungsmuster braucht 같아요.",
+   "같요": "같요 ist keine echte Form; der Stamm 같 braucht 아요, also 같아요."
+  }
  },
  "even-if-eodo": {
   "t": "-아도 / -어도 – selbst wenn",
-  "x": "아도 nach ㅏ oder ㅗ, sonst 어도; 하다 wird 해도; Nomen 이어도 / 여도 oder 이라도 / 라도. Das Ergebnis gilt unabhängig von der Bedingung. \"비가 와도 갈 거예요.\" (Ich gehe, selbst wenn es regnet.) \"아무리 바빠도 아침은 먹어요.\" (Egal wie beschäftigt, ich frühstücke.) \"설명을 들어도 모르겠어요.\" (Auch nach der Erklärung verstehe ich es nicht.) 아무리 verstärkt oft. Anders -(으)면, wo das Ergebnis von der Bedingung abhängt."
+  "x": "Nach ㅏ oder ㅗ verwendet man 아도, sonst 어도; 하다 wird zu 해도; Nomen nehmen 이어도 / 여도 oder 이라도 / 라도. Das Ergebnis gilt unabhängig von der Bedingung. \"비가 와도 갈 거예요.\" (Ich gehe, auch wenn es regnet.) \"아무리 바빠도 아침은 먹어요.\" (Wie beschäftigt ich auch bin, ich frühstücke.) \"설명을 들어도 모르겠어요.\" (Selbst nach der Erklärung verstehe ich es nicht.) 아무리 verstärkt das Muster oft. Gegensatz: -(으)면, wo das Ergebnis von der Bedingung abhängt. Unregelmäßige Stämme ändern sich zuerst und nehmen dann 도: 듣다 → 들어도, 춥다 → 추워도; 비싸다 → 비싸도 braucht keine zusätzlichen Buchstaben.",
+  "mw": [
+   "Bilde zuerst die -아 / -어-Form und füge dann 도 an: 오다 → 와도, nicht 오도.",
+   "Füge kein 서 ('weil') ein: 바빠도, nicht 바빠서도."
+  ],
+  "ow": {
+   "오니까도": "오니까도 ist keine echte Form; die richtige Form lautet 와도.",
+   "오도": "오도 hängt die Endung an den bloßen Stamm; der Stamm braucht zuerst seine -아 / -어-Form: 와도.",
+   "옵도": "옵도 ist keine echte Form; die richtige Form lautet 와도.",
+   "바빠서도": "바빠서도 fügt 서 ('weil') hinzu, was die Bedeutung ändert; die Endung wird direkt an die -아 / -어-Form gehängt: 바빠도.",
+   "바쁘도": "바쁘도 hängt die Endung an den bloßen Stamm; der Stamm braucht zuerst seine -아 / -어-Form: 바빠도.",
+   "바쁜도": "바쁜도 ist hier eine Modifikatorform, die nicht passt; die Endung braucht die -아 / -어-Form: 바빠도.",
+   "없도": "없도 hängt die Endung an den bloßen Stamm; der Stamm braucht zuerst seine -아 / -어-Form: 없어도.",
+   "없어서도": "없어서도 fügt 서 ('weil') hinzu, was die Bedeutung ändert; die Endung wird direkt an die -아 / -어-Form gehängt: 없어도.",
+   "없으도": "없으도 ist keine echte Form; die richtige Form lautet 없어도.",
+   "늦어서도": "늦어서도 fügt 서 ('weil') hinzu, was die Bedeutung ändert; die Endung wird direkt an die -아 / -어-Form gehängt: 늦어도.",
+   "늦아도": "늦아도 ist keine echte Form; die richtige Form lautet 늦어도.",
+   "늦도": "늦도 hängt die Endung an den bloßen Stamm; der Stamm braucht zuerst seine -아 / -어-Form: 늦어도.",
+   "비싸어도": "비싸어도 ist keine echte Form; die richtige Form lautet 비싸도.",
+   "비싸서도": "비싸서도 fügt 서 ('weil') hinzu, was die Bedeutung ändert; die Endung wird direkt an die -아 / -어-Form gehängt: 비싸도.",
+   "비싼도": "비싼도 ist hier eine Modifikatorform, die nicht passt; die Endung braucht die -아 / -어-Form: 비싸도.",
+   "들아도": "들아도 ist keine echte Form; die richtige Form lautet 들어도.",
+   "듣도": "듣도 hängt die Endung an den bloßen Stamm; der Stamm braucht zuerst seine -아 / -어-Form: 들어도.",
+   "듣어도": "듣어도 ist keine echte Form; die richtige Form lautet 들어도."
+  }
  },
  "even-though-neundedo": {
   "t": "-는데도 / -(으)ㄴ데도 – obwohl",
-  "x": "Verben und 있다 / 없다: 는데도, Adjektive (으)ㄴ데도, Nomen 인데도. Nennt eine Tatsache, auf die ein überraschendes oder ärgerliches Ergebnis folgt: \"아픈데도 학교에 갔어요.\" (Obwohl ich krank war, ging ich zur Schule.) \"많이 먹는데도 살이 안 쪄요.\" (Ich esse viel und nehme trotzdem nicht zu.) \"주말인데도 일해요.\" (Ich arbeite, obwohl Wochenende ist.) Der zweite Teilsatz darf kein Befehl sein. -아도 ist 'selbst wenn'; dies betrifft Fakten."
+  "x": "Verben und 있다 / 없다 nehmen 는데도, Adjektive (으)ㄴ데도, Nomen 인데도. Das Muster nennt eine tatsächliche Tatsache, auf die ein überraschendes oder ärgerliches Ergebnis folgt: \"아픈데도 학교에 갔어요.\" (Obwohl ich krank war, bin ich zur Schule gegangen.) \"많이 먹는데도 살이 안 쪄요.\" (Ich esse viel und nehme trotzdem nicht zu.) \"주말인데도 일해요.\" (Ich arbeite, obwohl Wochenende ist.) Der zweite Satz darf kein Befehl und kein Vorschlag sein. -아도 steht für 'selbst wenn'; dieses Muster betrifft Tatsachen, die schon zutreffen, sodass sich der Sprecher über das Ergebnis wundert.",
+  "mw": [
+   "Adjektive nehmen ㄴ / 은, nicht 는: 아픈데도, nicht 아프는데도.",
+   "Der zweite Satz nennt eine überraschende Tatsache, keinen Befehl: 사람이 많아요, nicht 가져가세요."
+  ],
+  "ow": {
+   "도록": "도록 bedeutet 'damit' oder 'bis' und zeigt Zweck oder Grenze; es drückt nicht 'obwohl' aus.",
+   "서도": "서도 folgt auf einen Grund oder eine Art und Weise (-아서도); das Muster für 'obwohl' baut auf 는데도 auf, also braucht man 데도.",
+   "아도": "아도 bedeutet 'selbst wenn' und wird an den -아 / -어-Stamm gehängt; hier lautet das Muster 는데도.",
+   "데서": "데서 verbindet 데 (Ort) mit 서; es drückt nicht 'obwohl' aus.",
+   "지만": "지만 bedeutet 'aber' und kann in diesem Muster nicht direkt nach 는 stehen; das Muster braucht 데도."
+  }
  },
  "background-neunde": {
   "t": "-(으)ㄴ / 는데 – Hintergrund, Kontrast",
-  "x": "Verben, 있다 / 없다 und Vergangenheit: 는데; Adjektive (으)ㄴ데; Nomen 인데. Der erste Teilsatz bereitet Frage, Bitte oder Kontrast vor: \"한국어를 공부하는데 너무 어려워요.\" (Ich lerne Koreanisch, und es ist so schwer.) \"날씨가 좋은데 산책할까요?\" (Schönes Wetter, gehen wir spazieren?) \"어제 전화했는데 안 받았어요.\" (Ich rief gestern an, aber du nahmst nicht ab.) Anders als -지만 ist der Kontrast mild und nicht immer da. Nur 데 im Sinn von 'Ort' wird getrennt."
+  "x": "Verben, 있다 / 없다 und Vergangenheitsformen nehmen 는데; Adjektive (으)ㄴ데; Nomen 인데. Der erste Satz schafft den Hintergrund für eine Frage, Bitte oder einen Kontrast: \"한국어를 공부하는데 너무 어려워요.\" (Ich lerne Koreanisch, und es ist so schwer.) \"날씨가 좋은데 산책할까요?\" (Das Wetter ist schön, sollen wir spazieren gehen?) \"어제 전화했는데 안 받았어요.\" (Ich habe gestern angerufen, aber du bist nicht rangegangen.) Anders als -지만 ist der Kontrast mild und nicht immer vorhanden. Nach 데 steht nur dann ein Leerzeichen, wenn es 'Ort' bedeutet. Nach einem Vergangenheitsstamm lautet die Endung 는데 (갔는데), auch bei Adjektiven.",
+  "mw": [
+   "Die Verbindung wird direkt angehängt, ohne Themapartikel: 공부하는데, nicht 공부하는데는.",
+   "Ein Nomen braucht 인데, um die Sätze zu verbinden: 학생인데, nicht 학생인."
+  ],
+  "ow": {
+   "니까요": "니까요 nennt mit höflicher Endung einen Grund ('weil'); es schafft nicht einfach den Hintergrund wie 데.",
+   "고": "고 bedeutet 'und' und verbindet gleichrangige Handlungen; es schafft nicht den Hintergrund wie 데.",
+   "서": "서 nennt an einen Stamm gehängt einen Grund (-아서); es schafft nicht den Hintergrund wie 데.",
+   "지": "지 kommt in -지 않다 und -지만 vor; es schafft nicht den Hintergrund wie 데.",
+   "니": "니 kann 'als ich ... tat, stellte ich fest' bedeuten (-니); es schafft nicht den Hintergrund wie 데.",
+   "은데": "은데 hängt an Adjektiven oder Nomen und steht nicht nach dem Vergangenheitsstamm 갔; die Vergangenheit nimmt 는데.",
+   "는지": "는지 bedeutet 'ob' und bildet eine indirekte Frage; es schafft nicht den Hintergrund wie 데.",
+   "는": "는 ist eine Themapartikel oder ein Modifikator; die verbindende Endung lautet 는데."
+  }
  },
  "because-gi-ttaemune": {
   "t": "-기 때문에 – wegen, weil",
-  "x": "기 때문에 an Verb- oder Adjektivstamm; Vergangenheit -았기 / -었기 때문에; Nomen 때문에 oder 이기 때문에. Nennt eine klare, eher förmliche Ursache: \"비가 오기 때문에 못 갔어요.\" (Ich konnte wegen des Regens nicht gehen.) \"시험 때문에 바빠요.\" (Ich bin wegen der Prüfung beschäftigt.) \"학생이기 때문에 할인을 받아요.\" (Ich bekomme Rabatt, weil ich Student bin.) 학생 때문에 heißt 'wegen eines Studenten'. Nicht vor Befehlen oder Vorschlägen."
+  "x": "Hänge 기 때문에 an den Stamm eines Verbs oder Adjektivs; die Vergangenheit ist -았기 / -었기 때문에; Nomen nehmen 때문에 oder 이기 때문에. Es nennt eine klare, eher förmliche Ursache: \"비가 오기 때문에 못 갔어요.\" (Ich konnte nicht gehen, weil es regnete.) \"시험 때문에 바빠요.\" (Ich bin wegen der Prüfung beschäftigt.) \"학생이기 때문에 할인을 받아요.\" (Ich bekomme einen Rabatt, weil ich Student bin.) 학생 때문에 heißt 'wegen eines Studenten', also etwas anderes. Nicht vor Befehlen oder Vorschlägen. In formellen Texten kann es einen Satz als 때문입니다 beenden, z. B. 길이 막혔기 때문입니다.",
+  "mw": [
+   "Die feste Wendung ist 때문에, nicht 때에: 오기 때문에.",
+   "Für 'weil ich Student bin' verwendet man 이기 때문에: 학생이기 때문에, nicht 학생 때문에."
+  ],
+  "ow": {
+   "때문": "때문 ist nur richtig, wenn 입니다 folgt (때문입니다); vor einem Verb wie 못 갔어요 braucht es die Partikel 에: 때문에.",
+   "때에": "때에 bedeutet 'zur Zeit von' und zeigt Zeit, nicht Grund; das Muster für den Grund ist 때문에.",
+   "위해": "위해 bedeutet 'um ... willen' und zeigt Zweck, nicht Ursache.",
+   "동안": "동안 bedeutet 'während' und zeigt einen Zeitraum, keinen Grund.",
+   "만큼": "만큼 bedeutet 'so viel wie' und vergleicht Mengen, nicht Ursachen.",
+   "위한": "위한 ist ein Modifikator mit der Bedeutung 'zum Zweck von'; er drückt keinen Grund aus wie 때문에."
+  }
  },
  "become-ge-doeda": {
   "t": "-게 되다 – dazu kommen",
-  "x": "게 되다 an den Verbstamm, ohne Änderung bei Endkonsonanten. Zeigt eine durch Umstände, nicht allein durch eigenen Willen bewirkte Veränderung: \"한국에서 일하게 됐어요.\" (Es hat sich ergeben, dass ich in Korea arbeite.) \"매운 음식을 좋아하게 됐어요.\" (Ich mag inzwischen scharfes Essen.) \"그 사람을 알게 됐어요.\" (Ich habe die Person kennengelernt.) Auch eine bescheidene Art, Neuigkeiten zu melden. Schreibweise 됐어요 (aus 되었어요). Bei Adjektiven -아지다 / -어지다."
+  "x": "Hänge 게 되다 an einen Verbstamm, ohne Änderung bei Endkonsonanten. Es zeigt eine Veränderung, die durch die Umstände und nicht allein durch den eigenen Willen entsteht: \"한국에서 일하게 됐어요.\" (Ich arbeite nun in Korea.) \"매운 음식을 좋아하게 됐어요.\" (Ich habe scharfes Essen mögen gelernt.) \"그 사람을 알게 됐어요.\" (Ich habe diese Person kennengelernt.) Es ist auch eine bescheidene Art, Neuigkeiten mitzuteilen. Beachte die Schreibung 됐어요 aus 되었어요, die übliche Kontraktion. Für Adjektive, die eine Veränderung beschreiben, nimmt man -아지다 / -어지다.",
+  "mw": [
+   "Die Verbindung ist 게, nicht 고: 일하게 됐어요.",
+   "Die Kontraktion von 되어요 ist 돼요, nicht 되요."
+  ],
+  "ow": {
+   "고": "고 bedeutet 'und' und verbindet Handlungen nacheinander; es zeigt keine durch Umstände entstandene Veränderung.",
+   "면": "면 bedeutet 'wenn' und drückt eine Bedingung aus; das Veränderungsmuster ist 게 되다.",
+   "서": "서 nennt an einen Stamm gehängt einen Grund (-아서); es bildet nicht das Muster 게 되다.",
+   "기": "기 ist die Nomenendung (-기); das Veränderungsmuster ist 게 되다.",
+   "지": "지 kommt in -지 않다 und -지만 vor; es bildet nicht das Muster 게 되다.",
+   "러": "러 bedeutet 'um zu' bei Bewegungsverben (가러 / 먹으러); es bildet nicht 게 되다.",
+   "어": "어 ist Teil der -아 / -어-Form und kann 게 vor 되다 nicht ersetzen."
+  }
  },
  "become-eojida": {
   "t": "-아지다 / -어지다 – werden",
-  "x": "An Adjektivstämme: 아지다 nach ㅏ oder ㅗ, sonst 어지다, bei 하다 해지다. Zeigt eine allmähliche Zustandsänderung: \"날씨가 따뜻해졌어요.\" (Es ist warm geworden.) \"한국어가 점점 쉬워져요.\" (Koreanisch wird immer leichter.) \"머리가 많이 길어졌어요.\" (Deine Haare sind viel länger geworden.) Bei gewöhnlichen Handlungsverben kann dieselbe Endung ein Passiv bilden. Ändert sich, was jemand tut, sagt man -게 되다."
+  "x": "Wird an Adjektivstämme gehängt: 아지다 nach ㅏ oder ㅗ, sonst 어지다, 해지다 bei 하다. Es zeigt einen allmählichen Zustandswechsel: \"날씨가 따뜻해졌어요.\" (Das Wetter ist warm geworden.) \"한국어가 점점 쉬워져요.\" (Koreanisch wird immer leichter.) \"머리가 많이 길어졌어요.\" (Deine Haare sind viel länger geworden.) ㅂ-unregelmäßige Stämme ändern sich vor 지다: 쉽다 → 쉬워지다. Bei gewöhnlichen Handlungsverben kann dieselbe Endung ein Passiv bilden, eine andere Verwendung. Für eine Veränderung dessen, was jemand tut, sagt man stattdessen -게 되다.",
+  "mw": [
+   "하다-Adjektive werden zu 해지다, nicht 하지다: 따뜻해졌어요.",
+   "ㅂ-unregelmäßige Stämme nehmen 워: 쉬워졌어요, nicht 쉬어졌어요."
+  ],
+  "ow": {
+   "해됐어요": "해됐어요 ist keine echte Form; die richtige Form lautet 해졌어요.",
+   "해렸어요": "해렸어요 ist keine echte Form; die richtige Form lautet 해졌어요.",
+   "하졌어요": "하졌어요 ist keine echte Form; die richtige Form lautet 해졌어요.",
+   "우졌어요": "우졌어요 ist keine echte Form; die richtige Form lautet 워졌어요.",
+   "아졌어요": "아졌어요 ist keine echte Form; die richtige Form lautet 워졌어요.",
+   "어졌어요": "어졌어요 ist keine echte Form; die richtige Form lautet 워졌어요.",
+   "바뻐졌어요": "바뻐졌어요 ist keine echte Form; die richtige Form lautet 바빠졌어요.",
+   "바쁘졌어요": "바쁘졌어요 hängt die Endung an den bloßen Stamm; der Stamm braucht zuerst seine -아 / -어-Form: 바빠졌어요.",
+   "바쁘어졌어요": "바쁘어졌어요 ist keine echte Form; die richtige Form lautet 바빠졌어요.",
+   "좋어졌어요": "좋어졌어요 ist keine echte Form; die richtige Form lautet 좋아졌어요.",
+   "좋아해졌어요": "좋아해졌어요 ist keine echte Form; die richtige Form lautet 좋아졌어요.",
+   "좋아됐어요": "좋아됐어요 ist keine echte Form; die richtige Form lautet 좋아졌어요.",
+   "짧아됐어요": "짧아됐어요 ist keine echte Form; die richtige Form lautet 짧아졌어요.",
+   "짧해졌어요": "짧해졌어요 ist keine echte Form; die richtige Form lautet 짧아졌어요.",
+   "짧어졌어요": "짧어졌어요 ist keine echte Form; die richtige Form lautet 짧아졌어요.",
+   "깨끗아졌어요": "깨끗아졌어요 ist keine echte Form; die richtige Form lautet 깨끗해졌어요.",
+   "깨끗해됐어요": "깨끗해됐어요 ist keine echte Form; die richtige Form lautet 깨끗해졌어요.",
+   "깨끗하졌어요": "깨끗하졌어요 ist keine echte Form; die richtige Form lautet 깨끗해졌어요."
+  }
  },
  "decide-gi-ro-hada": {
   "t": "-기로 하다 – beschließen",
-  "x": "기로 하다 an den Verbstamm. Meldet eine Entscheidung oder Vereinbarung; meist in der Vergangenheit 했어요: \"내년에 한국에 가기로 했어요.\" (Ich habe beschlossen, nächstes Jahr nach Korea zu gehen.) \"친구와 주말에 만나기로 했어요.\" (Ich habe mich mit einem Freund fürs Wochenende verabredet.) \"오늘부터 담배를 끊기로 해요.\" (Hören wir ab heute mit dem Rauchen auf.) 결정하다 oder 약속하다 können 하다 ersetzen. Verneint -지 않기로 oder 안 …기로. Eine flüchtige Absicht ist -(으)려고 해요."
+  "x": "Hänge 기로 하다 an einen Verbstamm. Es berichtet von einem Entschluss oder einer Vereinbarung; am häufigsten ist die Vergangenheit 했어요: \"내년에 한국에 가기로 했어요.\" (Ich habe beschlossen, nächstes Jahr nach Korea zu fahren.) \"친구와 주말에 만나기로 했어요.\" (Mein Freund und ich haben vereinbart, uns am Wochenende zu treffen.) \"오늘부터 담배를 끊기로 해요.\" (Lass uns vereinbaren, ab heute mit dem Rauchen aufzuhören.) 하다 kann durch 결정하다 oder 약속하다 ersetzt werden. Die Verneinung ist -지 않기로 oder 안 …기로. Eine flüchtige Absicht ist -(으)려고 해요. Die Partikel 로 gehört zum Muster und lässt sich nicht durch 를 oder 에 ersetzen.",
+  "mw": [
+   "Die Partikel ist 로, nicht 를: 가기로 했어요.",
+   "Kombiniere -려고 nicht mit 로; wähle entweder 하기로 했어요 oder 하려고 해요."
+  ],
+  "ow": {
+   "기를": "기를 macht das Verb mit der Objektpartikel zum Nomen; ein Entschluss braucht das feste Muster 기로 하다.",
+   "는다고": "는다고 gibt eine Aussage wieder; ein Entschluss, etwas zu tun, braucht 기로.",
+   "려고로": "려고로 ist keine echte Form; Absicht ist 려고, Entschluss ist 기로.",
+   "기에": "기에 bedeutet 'da, infolge von' und nennt einen Grund; ein Entschluss braucht 기로.",
+   "던가": "던가 ist eine zögernde Frageform; ein Entschluss braucht 기로."
+  }
  },
  "consider-eulkka-hada": {
   "t": "-(으)ㄹ까 하다 – überlegen",
-  "x": "Nach Vokal ㄹ까 해요 (갈까), nach Konsonant 을까 해요 (먹을까); ㄹ-Stämme 까 (만들까). Ein vorläufiger, noch änderbarer Plan, nur vom Sprecher (oder als Frage an den Hörer): \"주말에 여행을 갈까 해요.\" (Ich überlege, am Wochenende zu verreisen.) \"저녁에는 국수를 먹을까 해요.\" (Ich denke an Nudeln heute Abend.) \"이사를 할까 생각 중이에요.\" (Ich überlege umzuziehen.) Schwächer als -기로 했어요, wo die Entscheidung gefallen ist."
+  "x": "Nach einem Vokal hängt man ㄹ까 해요 an (갈까), nach einem Konsonanten 을까 해요 (먹을까); ㄹ-Stämme nehmen 까 (만들까). Es nennt einen vorläufigen Plan, der sich noch ändern kann, nur für den Sprecher (oder als Frage an den Hörer): \"주말에 여행을 갈까 해요.\" (Ich überlege, am Wochenende zu verreisen.) \"저녁에는 국수를 먹을까 해요.\" (Heute Abend esse ich vielleicht Nudeln.) \"이사를 할까 생각 중이에요.\" (Ich überlege, umzuziehen.) Es ist schwächer als -기로 했어요, das bedeutet, dass die Entscheidung gefallen ist. Das Verb 하다 kann durch 생각하다 ersetzt werden.",
+  "mw": [
+   "Die Endung ist ㄹ까, nicht 는까: 갈까 해요.",
+   "Nach einem Konsonantenstamm hängt man 을까 an: 먹을까 해요, nicht 먹까 해요."
+  ],
+  "ow": {
+   "는데": "는데 schafft den Hintergrund für einen folgenden Satz; der vorläufige Plan braucht die fragähnliche Endung 까.",
+   "지도": "지도 ist Teil von -지도 않다 / -지도 모르다; es drückt keinen vorläufigen Plan aus.",
+   "면서": "면서 bedeutet 'während' und verbindet zwei Handlungen; es drückt keinen vorläufigen Plan aus.",
+   "지": "지 kommt in -지 않다 und -지만 vor; es drückt keinen vorläufigen Plan aus.",
+   "게": "게 macht aus einem Adjektiv ein Adverb; ein vorläufiger Plan braucht die Endung 까.",
+   "래": "래 ist eine umgangssprachliche Berichtsendung ('er sagt, dass ...'); ein vorläufiger Plan braucht 까."
+  }
  },
  "hope-eosseumyeon-jokesseoyo": {
   "t": "-았/었으면 좋겠어요 – ich wünschte",
-  "x": "았으면 oder 었으면 좋겠어요 (했으면 bei 하다). Die Vergangenheitsform meint hier keine Vergangenheit, sondern einen Wunsch: \"비가 그쳤으면 좋겠어요.\" (Hoffentlich hört der Regen auf.) \"방학이 더 길었으면 좋겠어요.\" (Wenn die Ferien nur länger wären.) \"시험에 합격했으면 좋겠어요.\" (Ich hoffe, ich bestehe die Prüfung.) Auch -(으)면 좋겠어요 geht und klingt etwas schlichter. Für eigenes Tunwollen ist -고 싶어요 direkter."
+  "x": "Hänge 았으면 oder 었으면 좋겠어요 an (했으면 bei 하다). Die Vergangenheitsform bedeutet hier keine Vergangenheit, sondern drückt einen Wunsch aus: \"비가 그쳤으면 좋겠어요.\" (Ich wünschte, der Regen würde aufhören.) \"방학이 더 길었으면 좋겠어요.\" (Ich wünschte, die Ferien wären länger.) \"시험에 합격했으면 좋겠어요.\" (Ich hoffe, ich bestehe die Prüfung.) Auch -(으)면 좋겠어요 ist möglich und klingt etwas schlichter. Wenn du selbst etwas tun willst, ist -고 싶어요 direkter. Die erhoffte Situation ist meist noch nicht Wirklichkeit, und das Subjekt ist oft nicht der Sprecher.",
+  "mw": [
+   "Der Wunsch braucht das vergangenheitsförmige 았으면 / 었으면: 그쳤으면, nicht 그치으면.",
+   "Auch Adjektive nehmen 었으면: 길었으면, nicht 길으면."
+  ],
+  "ow": {
+   "칠": "칠 ist eine Verbindungs- oder Grundform und vervollständigt dieses Muster nicht; die richtige Form lautet 쳤으면.",
+   "치고": "치고 ist eine Verbindungs- oder Grundform und vervollständigt dieses Muster nicht; die richtige Form lautet 쳤으면.",
+   "치는": "치는 ist hier eine Modifikatorform, die nicht passt; die Endung braucht die -아 / -어-Form: 쳤으면.",
+   "오고": "오고 ist eine Verbindungs- oder Grundform und vervollständigt dieses Muster nicht; die richtige Form lautet 왔으면.",
+   "오는": "오는 ist hier eine Modifikatorform, die nicht passt; die Endung braucht die -아 / -어-Form: 왔으면.",
+   "올": "올 ist hier eine Modifikatorform, die nicht passt; die Endung braucht die -아 / -어-Form: 왔으면.",
+   "하고": "하고 ist eine Verbindungs- oder Grundform und vervollständigt dieses Muster nicht; die richtige Form lautet 했으면.",
+   "하는": "하는 ist hier eine Modifikatorform, die nicht passt; die Endung braucht die -아 / -어-Form: 했으면.",
+   "할": "할 ist hier eine Modifikatorform, die nicht passt; die Endung braucht die -아 / -어-Form: 했으면.",
+   "맑었으면": "맑었으면 ist keine echte Form; die richtige Form lautet 맑았으면.",
+   "맑는": "맑는 ist hier eine Modifikatorform, die nicht passt; die Endung braucht die -아 / -어-Form: 맑았으면.",
+   "맑을": "맑을 ist hier eine Modifikatorform, die nicht passt; die Endung braucht die -아 / -어-Form: 맑았으면.",
+   "길았으면": "길았으면 ist keine echte Form; die richtige Form lautet 길었으면.",
+   "긴": "긴 ist hier eine Modifikatorform, die nicht passt; die Endung braucht die -아 / -어-Form: 길었으면.",
+   "길": "길 ist hier eine Modifikatorform, die nicht passt; die Endung braucht die -아 / -어-Form: 길었으면.",
+   "구하는": "구하는 ist hier eine Modifikatorform, die nicht passt; die Endung braucht die -아 / -어-Form: 구했으면.",
+   "구하고": "구하고 ist eine Verbindungs- oder Grundform und vervollständigt dieses Muster nicht; die richtige Form lautet 구했으면.",
+   "구할": "구할 ist hier eine Modifikatorform, die nicht passt; die Endung braucht die -아 / -어-Form: 구했으면."
+  }
  },
  "switch-daga": {
   "t": "-다가 – mittendrin, dann Wechsel",
