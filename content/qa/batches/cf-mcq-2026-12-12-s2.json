@@ -1,0 +1,15 @@
+{
+ "id": "cf-mcq-2026-12-12-s2",
+ "source": "content-factory",
+ "kind": "mcq",
+ "n": 6,
+ "checked": [
+  {
+   "id": "reference-substitution#1",
+   "ok": false,
+   "note": "q1: answer: the explanation is wrong. 'do so' is a fixed phrase that replaces a verb phrase, not just a verb. · q2: options: 'them' is also correct. The question has more than one answer.",
+   "by": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+  }
+ ],
+ "status": "rejected"
+}

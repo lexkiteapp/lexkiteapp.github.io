@@ -1,0 +1,15 @@
+{
+ "id": "cf-mcq-2026-12-12-s1",
+ "source": "content-factory",
+ "kind": "mcq",
+ "n": 7,
+ "checked": [
+  {
+   "id": "cleft-sentences-b2#0",
+   "ok": false,
+   "note": "q: missing article: 'the staff's lack of punctuality' should be 'the lack of punctuality by the staff'",
+   "by": "@cf/mistralai/mistral-small-3.1-24b-instruct"
+  }
+ ],
+ "status": "rejected"
+}
