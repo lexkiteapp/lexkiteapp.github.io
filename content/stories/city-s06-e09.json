@@ -1,0 +1,558 @@
+{
+ "id": "city-s06-e09",
+ "kind": "comic",
+ "series": "city-s06",
+ "no": 9,
+ "level": "B1",
+ "title": "A Message for Nora",
+ "summary": "Emma and James share the good news with Nora and learn why Buddy knew the garden.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S06 - The Neighbour’s Dog"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 6 cover art",
+  "img": "cover-25e21440",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Victor": "carlos",
+  "Nora": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Good News",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "What a relief to see him safe again.",
+     "img": "c1-p01-db8f5199",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should explain everything to Nora, even our mistake.",
+     "img": "c1-p02-72c5b697",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I need to apologize for leaving the gate unsecured.",
+     "img": "c1-p03-1676b2cb",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Taking responsibility matters more than hiding a mistake.",
+     "img": "c1-p04-2cbd21fa",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's send the photo before we leave.",
+     "img": "c1-p05-45c1ff6f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I hope she can recognize the garden in this picture.",
+     "img": "c1-p06-320b1c7d",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "That bell holds a special memory for Nora.",
+     "img": "c1-p07-6af1b101",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We can explain how Buddy followed the familiar sound.",
+     "img": "c1-p08-b7d34d46",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I promise to tell her the whole story.",
+     "img": "c1-p09-4ca4cd58",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Make sure his harness is secure before moving.",
+     "img": "c1-p10-c2087a4b",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I am grateful you helped us find him.",
+     "img": "c1-p11-63591942",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What a relief; Nora is calling us back!",
+     "img": "c1-p12-91bb6eaf",
+     "h": 720
+    }
+   ],
+   "words": [
+    "relief",
+    "explain",
+    "apologize",
+    "responsibility",
+    "recognize",
+    "memory",
+    "promise",
+    "secure",
+    "grateful"
+   ],
+   "quiz": [
+    {
+     "q": "What will Emma tell Nora?",
+     "options": [
+      "The whole story",
+      "A joke",
+      "A recipe"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"I promise to tell her the whole story.\""
+    },
+    {
+     "q": "What does Victor check?",
+     "options": [
+      "A bicycle",
+      "The harness",
+      "A window"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"The harness\"."
+    },
+    {
+     "q": "Who calls back?",
+     "options": [
+      "Iris",
+      "Leo",
+      "Nora"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"What a relief; Nora is calling us back!\""
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What color is Buddy’s harness?"
+   },
+   "say": {
+    "q": "Tell someone you are grateful for their help.",
+    "a": [
+     "I am grateful you helped us.",
+     "Thank you for helping us."
+    ]
+   }
+  },
+  {
+   "title": "An Honest Call",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Nora, I must apologize before I tell you anything else.",
+     "img": "c2-p01-81a6642e",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Seeing Buddy safe is such a relief, Emma.",
+     "img": "c2-p02-433ff10a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The open gate was our responsibility, and we made a mistake.",
+     "img": "c2-p03-4d7f111e",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I forgive you, but please check that latch carefully.",
+     "img": "c2-p04-d1fc41f1",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We promise to repair it before Buddy enters the garden again.",
+     "img": "c2-p05-29a24462",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "I trust you to learn from what happened today.",
+     "img": "c2-p06-b0c0e0fe",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can you explain why Buddy came to this garden?",
+     "img": "c2-p07-e901b3e6",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "I recognize that photograph; Iris and I planted those flowers.",
+     "img": "c2-p08-d2ae1f50",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "That memory must be very important to you.",
+     "img": "c2-p09-55a584f3",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "I am grateful Victor kept the photograph all these years.",
+     "img": "c2-p10-528314c4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Would you like us to bring it home?",
+     "img": "c2-p11-71c77dd8",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, please keep it dry and secure for me.",
+     "img": "c2-p12-8d63bbce",
+     "h": 720
+    }
+   ],
+   "words": [
+    "apologize",
+    "relief",
+    "responsibility",
+    "promise",
+    "repair",
+    "trust",
+    "explain",
+    "recognize",
+    "memory",
+    "grateful",
+    "secure"
+   ],
+   "quiz": [
+    {
+     "q": "Why does Emma apologize?",
+     "options": [
+      "She lost a phone",
+      "The gate was open",
+      "She missed a bus"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"The open gate was our responsibility, and we made a mistake.\""
+    },
+    {
+     "q": "Who planted flowers with Nora?",
+     "options": [
+      "Victor",
+      "Maya",
+      "Iris"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"I recognize that photograph; Iris and I planted those flowers.\""
+    },
+    {
+     "q": "What should stay dry?",
+     "options": [
+      "The photograph",
+      "The pavement",
+      "The bell"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"The photograph\"."
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What does Emma show Nora?"
+   },
+   "say": {
+    "q": "Apologize for a mistake and accept responsibility.",
+    "a": [
+     "I apologize for my mistake.",
+     "I take responsibility for my mistake."
+    ]
+   }
+  },
+  {
+   "title": "A Safer Home",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Victor is staying with Buddy while we repair the gate.",
+     "img": "c3-p01-aed2729a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I am grateful he offered to help us again.",
+     "img": "c3-p02-5dbaa480",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We should secure the garden before bringing Buddy back.",
+     "img": "c3-p03-1fab106a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I promise to check the latch after every walk.",
+     "img": "c3-p04-17ed7bb4",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "This is our responsibility, not Buddy's fault.",
+     "img": "c3-p05-40764058",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I still feel terrible, even though Nora chose to forgive us.",
+     "img": "c3-p06-93e7b1d6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can rebuild trust by keeping our promise.",
+     "img": "c3-p07-109b5176",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's repair the latch properly, not just push it shut.",
+     "img": "c3-p08-481e3c6f",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can you explain which part was loose?",
+     "img": "c3-p09-17772a20",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The small screw came out of the wooden post.",
+     "img": "c3-p10-a329196b",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I recognize the problem now; we need stronger fixings.",
+     "img": "c3-p11-e73a64d8",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "That photograph reminds me why this responsibility matters.",
+     "img": "c3-p12-e791e8d0",
+     "h": 810
+    }
+   ],
+   "words": [
+    "repair",
+    "grateful",
+    "secure",
+    "promise",
+    "responsibility",
+    "trust",
+    "explain",
+    "recognize"
+   ],
+   "quiz": [
+    {
+     "q": "Who stays with Buddy?",
+     "options": [
+      "Victor",
+      "Nora",
+      "Iris"
+     ],
+     "answer": 0,
+     "explain": "James says, \"Victor is staying with Buddy while we repair the gate.\""
+    },
+    {
+     "q": "What must they repair?",
+     "options": [
+      "A phone",
+      "A sofa",
+      "The latch"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Let's repair the latch properly, not just push it shut.\""
+    },
+    {
+     "q": "What came out?",
+     "options": [
+      "A key",
+      "A screw",
+      "A bell"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"The small screw came out of the wooden post.\""
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What small part is missing from the old latch?"
+   },
+   "say": {
+    "q": "Make a promise about checking a gate.",
+    "a": [
+     "I promise to check the gate.",
+     "I will check the latch every time."
+    ]
+   }
+  },
+  {
+   "title": "The Other Memory",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Nora sent another photo while we were checking the latch.",
+     "img": "c4-p01-53b55d87",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I recognize the blue bell behind the two sisters.",
+     "img": "c4-p02-f0627a0d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "She says Buddy knows every corner of that garden.",
+     "img": "c4-p03-de15ad8f",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "No wonder he followed the sound when he escaped.",
+     "img": "c4-p04-0f966b89",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I want to apologize again when Nora comes home.",
+     "img": "c4-p05-8536c5c5",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "She chose to forgive us; now we must act responsibly.",
+     "img": "c4-p06-a7bb58c8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can earn her trust by making the garden safe.",
+     "img": "c4-p07-6195e3ec",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's keep that memory safe until Nora returns.",
+     "img": "c4-p08-53555929",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I think Iris would be grateful to see it too.",
+     "img": "c4-p09-33b3dce9",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Perhaps we can explain the surprise to Victor later.",
+     "img": "c4-p10-0731a153",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "First, we need to finish the gate and collect Buddy.",
+     "img": "c4-p11-80ec46ba",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "One step at a time; our next walk starts here.",
+     "img": "c4-p12-971f358c",
+     "h": 720
+    }
+   ],
+   "words": [
+    "recognize",
+    "apologize",
+    "trust",
+    "memory",
+    "grateful",
+    "explain"
+   ],
+   "quiz": [
+    {
+     "q": "What is behind the sisters?",
+     "options": [
+      "A blue bell",
+      "A red bus",
+      "A white car"
+     ],
+     "answer": 0,
+     "explain": "James says, \"I recognize the blue bell behind the two sisters.\""
+    },
+    {
+     "q": "How can they earn trust?",
+     "options": [
+      "Hide the photo",
+      "Make the garden safe",
+      "Buy a cake"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Make the garden safe\"."
+    },
+    {
+     "q": "What must they finish first?",
+     "options": [
+      "A letter",
+      "A meal",
+      "The gate"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"First, we need to finish the gate and collect Buddy.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What does James carry at the doorway?"
+   },
+   "say": {
+    "q": "Explain how you can earn someone’s trust.",
+    "a": [
+     "I can earn trust by keeping my promise.",
+     "I can earn trust by taking responsibility."
+    ]
+   }
+  }
+ ]
+}
