@@ -20,7 +20,7 @@ jobs:
         with: { node-version: 22 }
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - name: Cài librsvg2-bin + font (apt-install.sh: trần thời gian + thử lại)
+      - name: Cài librsvg2-bin và font (apt-install.sh, có trần thời gian và thử lại)
         run: bash scripts/ci/apt-install.sh librsvg2-bin fonts-dejavu-core
       - run: pip install -q pillow==11.3.0 pillow-avif-plugin==1.4.6 'numpy<2'
         timeout-minutes: 8
