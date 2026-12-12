@@ -2703,43 +2703,155 @@
  },
  "pretend-neun-cheokhada": {
   "t": "-(으)ㄴ / 는 척하다 – pura-pura",
-  "x": "Verba kini 는 척해요, verba lampau dan adjektiva (으)ㄴ 척해요, nomina 인 척해요. Artinya bersikap tidak sesuai kenyataan: \"저는 자는 척했어요.\" (Saya pura-pura tidur.) \"알면서 모르는 척하지 마세요.\" (Jangan pura-pura tidak tahu.) \"괜찮은 척 웃었어요.\" (Saya tersenyum pura-pura baik-baik saja.) 체하다 sama artinya. Untuk kesan yang mungkin benar, pakai -(으)ㄴ / 는 것 같아요."
+  "x": "Verba kini memakai 는 척해요, verba lampau dan adjektiva (으)ㄴ 척해요, nomina 인 척해요. Pola ini berarti bersikap seolah-olah, padahal tidak benar: \"저는 자는 척했어요.\" (Saya pura-pura tidur.) \"알면서 모르는 척하지 마세요.\" (Jangan pura-pura tidak tahu.) \"괜찮은 척 웃었어요.\" (Saya tersenyum, berpura-pura baik-baik saja.) 체하다 artinya sama. Untuk kesan yang mungkin saja benar, pakai -(으)ㄴ / 는 것 같아요. 척 adalah nomina, jadi harus diikuti verba 하다 dan memakai 했어요 atau 해요.",
+  "mw": [
+   "척 membutuhkan verba 하다: 척했어요, bukan 척한다요.",
+   "Pola ini berakhir dengan verba, bukan partikel 에요: 모르는 척했어요."
+  ],
+  "ow": {
+   "척에요": "척에요 menempelkan akhiran mirip kopula pada nomina 척; pola berpura-pura membutuhkan verba 하다: 척해요 / 척했어요.",
+   "척이요": "척이요 bukan akhiran yang benar; pola berpura-pura membutuhkan verba 하다: 척해요 / 척했어요.",
+   "척한다요": "척한다요 bukan akhiran yang benar; bentuk sopannya adalah 척해요 dan 척했어요."
+  }
  },
  "no-way-eul-riga-eopda": {
   "t": "-(으)ㄹ 리가 없다 – tidak mungkin",
-  "x": "Setelah vokal ㄹ 리가 없어요, setelah konsonan 을 리가 없어요; batang ㄹ 리가 없어요; lampau -았을 / -었을 리가 없어요. Menolak sesuatu sebagai mustahil berdasarkan yang diketahui: \"그 사람이 거짓말을 할 리가 없어요.\" (Tidak mungkin dia berbohong.) \"벌써 끝났을 리가 없어요.\" (Tidak mungkin sudah selesai.) Pertanyaan -(으)ㄹ 리가 있어요? bermakna penyangkalan sama. Ini soal kemungkinan, bukan kemampuan (-(으)ㄹ 수 없다)."
+  "x": "Setelah vokal tambahkan ㄹ 리가 없어요, setelah konsonan 을 리가 없어요; batang berakhiran ㄹ menambah 리가 없어요; bentuk lampau -았을 / -었을 리가 없어요. Pola ini menolak sesuatu sebagai hal yang mustahil berdasarkan yang Anda tahu: \"그 사람이 거짓말을 할 리가 없어요.\" (Mustahil dia berbohong.) \"벌써 끝났을 리가 없어요.\" (Tidak mungkin sudah selesai.) Pertanyaan -(으)ㄹ 리가 있어요? punya arti penyangkalan yang sama. Pola ini menilai kemungkinan, bukan kemampuan, yaitu -(으)ㄹ 수 없다. Partikel setelah 리 selalu 가, tidak pernah 를 atau 에.",
+  "mw": [
+   "Partikel setelah 리 adalah 가, bukan 를: 할 리가 없어요.",
+   "Dugaan lampau membutuhkan 았을 / 었을 sebelum 리: 도착했을 리가 없어요."
+  ],
+  "ow": {
+   "리를": "리를 menandai 리 sebagai objek; pola ini membutuhkan partikel subjek 가: 리가 없다.",
+   "리에": "리에 menandai tempat atau waktu; pola ini membutuhkan partikel subjek 가: 리가 없다.",
+   "리로": "리로 menandai arah atau alat; pola ini membutuhkan partikel subjek 가: 리가 없다."
+  }
  },
  "no-choice-eul-subakke-eopda": {
   "t": "-(으)ㄹ 수밖에 없다 – terpaksa",
-  "x": "Setelah vokal ㄹ 수밖에 없어요, setelah konsonan 을 수밖에 없어요; batang ㄹ 수밖에. Menyatakan hanya ada satu tindakan atau hasil yang wajar: \"비가 와서 취소할 수밖에 없어요.\" (Hujan, jadi terpaksa dibatalkan.) \"막차가 끊겨서 걸을 수밖에 없었어요.\" (Bus terakhir sudah tidak ada, terpaksa jalan kaki.) \"그렇게 연습하니 잘할 수밖에 없어요.\" (Latihan begitu, pantas saja jago.) Jangan tertukar dengan -(으)ㄹ 수 없다, 'tidak bisa'."
+  "x": "Setelah vokal tambahkan ㄹ 수밖에 없어요, setelah konsonan 을 수밖에 없어요; batang berakhiran ㄹ menambah 수밖에. Pola ini menyatakan hanya ada satu tindakan atau akibat alami yang mungkin: \"비가 와서 취소할 수밖에 없어요.\" (Hujan, jadi kita tidak punya pilihan selain membatalkan.) \"막차가 끊겨서 걸을 수밖에 없었어요.\" (Bus terakhir sudah tidak ada, jadi saya terpaksa berjalan.) \"그렇게 연습하니 잘할 수밖에 없어요.\" (Berlatih seperti itu, tentu saja Anda jago.) Jangan tertukar dengan -(으)ㄹ 수 없다, 'tidak bisa'. 밖에 menuntut verba negatif, yaitu 없다 di sini; 있어요 tidak pernah dipakai.",
+  "mw": [
+   "Partikelnya 밖에, menempel pada 수: 수밖에 없어요, bukan 수를 없어요.",
+   "밖에 selalu membutuhkan verba negatif: 없어요, bukan 있어요."
+  ],
+  "ow": {
+   "수를": "수를 menandai 수 sebagai objek; pola 'tidak ada pilihan' membutuhkan 수밖에 dengan verba negatif.",
+   "수에": "수에 menandai 수 dengan partikel tempat; pola 'tidak ada pilihan' membutuhkan 수밖에 dengan verba negatif.",
+   "수로": "수로 menandai 수 dengan partikel alat; pola 'tidak ada pilihan' membutuhkan 수밖에 dengan verba negatif."
+  }
  },
  "cannot-help-ji-aneul-su-eopda": {
   "t": "-지 않을 수 없다 – mau tak mau",
-  "x": "Tambahkan 지 않을 수 없다 pada batang, tanpa perubahan karena konsonan akhir. Negasi ganda berarti 'tidak bisa tidak', umum dalam tulisan dan pidato formal: \"그 소식에 놀라지 않을 수 없었어요.\" (Mau tak mau saya kaget mendengar kabar itu.) \"그의 노력을 칭찬하지 않을 수 없어요.\" (Usahanya patut dipuji.) \"다시 생각하지 않을 수 없었어요.\" (Saya terpaksa memikirkannya lagi.) Percakapan sehari-hari lebih suka -(으)ㄹ 수밖에 없다. Kala pada 없다."
+  "x": "Tambahkan 지 않을 수 없다 pada batang kata, tanpa perubahan untuk konsonan akhir. Negasi ganda ini bermakna kuat 'tidak bisa tidak melakukan', lazim dalam tulisan dan ragam formal: \"그 소식에 놀라지 않을 수 없었어요.\" (Saya tidak bisa tidak terkejut mendengar kabar itu.) \"그의 노력을 칭찬하지 않을 수 없어요.\" (Kita harus memuji usahanya.) \"다시 생각하지 않을 수 없었어요.\" (Saya terpaksa berpikir ulang.) Dalam percakapan sehari-hari lebih disukai -(으)ㄹ 수밖에 없다. Kala dipasang pada 없다. 않을 pertama adalah bentuk penentu dari 않다, jadi tidak boleh 않는 atau 않은.",
+  "mw": [
+   "Bentuk penentu sebelum 수 adalah 을, bukan 는: 않을 수 없었어요.",
+   "Jangan menambah 서 di dalam pola: 웃지 않을 수 없었어요."
+  ],
+  "ow": {
+   "않아서": "않아서 berarti 'karena tidak'; negasi ganda membutuhkan bentuk penentu 않을 sebelum 수.",
+   "않는": "않는 adalah bentuk penentu kini; sebelum 수 pola ini membutuhkan 않을.",
+   "않은": "않은 adalah bentuk penentu lampau; sebelum 수 pola ini membutuhkan 않을.",
+   "은": "은 adalah partikel topik atau bentuk penentu; pola ini membutuhkan bentuk penentu 을 setelah 않.",
+   "는": "는 adalah partikel topik atau bentuk penentu; pola ini membutuhkan 지 않을 수 없다.",
+   "고": "고 berarti 'dan' dan menghubungkan klausa; pola negasi ganda membutuhkan 지 않을 수 없다.",
+   "게": "게 mengubah adjektiva menjadi adverbia; pola negasi ganda membutuhkan 지 않을 수 없다.",
+   "기": "기 mengubah verba menjadi nomina; pola negasi ganda membutuhkan 지 않을 수 없다.",
+   "적": "적 muncul dalam -(으)ㄴ 적이 있다 (pernah melakukan); pola negasi ganda membutuhkan 지 않을 수 없다.",
+   "데": "데 berarti 'tempat atau keadaan'; pola negasi ganda membutuhkan 지 않을 수 없다.",
+   "줄": "줄 muncul dalam -(으)ㄹ 줄 알다 (tahu cara melakukan); pola negasi ganda membutuhkan 수 없다."
+  }
  },
  "as-eun-daero": {
   "t": "-(으)ㄴ / 는 대로 – sesuai; begitu",
-  "x": "Dengan (으)ㄴ 대로 lampau atau 는 대로 kini berarti 'sebagaimana': \"제가 말한 대로 하세요.\" (Lakukan seperti yang saya bilang.) \"보는 대로 그려 보세요.\" (Gambarlah persis yang Anda lihat.) 는 대로 juga bisa berarti 'begitu', untuk masa depan: \"도착하는 대로 전화할게요.\" (Saya telepon begitu tiba.) Nomina menempel langsung: 계획대로, 'sesuai rencana'. Pada arti 'begitu', jangan pakai 았 / 었 sebelum 는 대로."
+  "x": "Dengan bentuk lampau (으)ㄴ 대로 atau kini 는 대로 artinya 'seperti yang': \"제가 말한 대로 하세요.\" (Lakukan seperti yang saya katakan.) \"보는 대로 그려 보세요.\" (Gambarlah persis seperti yang Anda lihat.) 는 대로 juga bisa berarti 'begitu', untuk masa depan: \"도착하는 대로 전화할게요.\" (Begitu sampai, saya akan menelepon.) Nomina menempel langsung: 계획대로, 'sesuai rencana'. Jangan letakkan 았 / 었 sebelum 는 대로 dalam arti 'begitu'. 대로 adalah nomina terikat setelah verba dan ditulis dengan spasi: 말한 대로, tetapi 대로 ditempel setelah nomina.",
+  "mw": [
+   "Katanya 대로, bukan 때로 (kadang-kadang): 말한 대로 하세요.",
+   "Tidak ada penanda lampau sebelum 는 대로: 도착하는 대로, bukan 도착했는 대로."
+  ],
+  "ow": {
+   "때로": "때로 berarti 'kadang-kadang'; makna 'seperti yang, sebagaimana' membutuhkan 대로.",
+   "채로": "채로 berarti 'dalam keadaan itu'; makna 'seperti yang, sebagaimana' membutuhkan 대로.",
+   "만큼로": "만큼로 bukan bentuk yang benar; makna 'seperti yang, sebagaimana' membutuhkan 대로.",
+   "만큼": "만큼 berarti 'sejauh, sebanyak'; makna 'seperti yang, sebagaimana' membutuhkan 대로.",
+   "동안": "동안 berarti 'selama'; makna 'seperti yang, sebagaimana' membutuhkan 대로.",
+   "나오던": "나오던 adalah bentuk penentu retrospektif (dulu keluar); makna 'begitu' membutuhkan 나오는 bentuk kini.",
+   "나와": "나와 adalah bentuk -아 / -어 dari 나오다; sebelum 대로 verba memakai bentuk penentu 는: 나오는.",
+   "나오고": "나오고 berarti 'keluar dan ...'; sebelum 대로 verba memakai bentuk penentu 는: 나오는."
+  }
  },
  "as-much-as-eun-mankeum": {
   "t": "-(으)ㄴ / 는 만큼 – sebanding",
-  "x": "Verba lampau dan adjektiva (으)ㄴ 만큼, verba kini 는 만큼, nomina 만큼. Hasilnya sepadan dengan kadar bagian pertama: \"노력한 만큼 결과가 나와요.\" (Hasilnya sebanding dengan usaha.) \"먹는 만큼 운동해야 해요.\" (Olahragalah sebanyak yang dimakan.) Bisa juga berarti 'karena', sebagai dasar: \"비싼 만큼 품질이 좋아요.\" (Karena mahal, mutunya pun bagus.) Setelah nomina ditulis serangkai: 너만큼, 'sebanyak kamu'."
+  "x": "Verba dan adjektiva lampau memakai (으)ㄴ 만큼, verba kini 는 만큼, nomina 만큼. Hasilnya sepadan dengan tingkat bagian pertama: \"노력한 만큼 결과가 나와요.\" (Hasilnya sebanding dengan usaha Anda.) \"먹는 만큼 운동해야 해요.\" (Anda harus berolahraga sebanyak yang Anda makan.) Pola ini juga bisa berarti 'karena', yaitu memberi alasan: \"비싼 만큼 품질이 좋아요.\" (Karena mahal, kualitasnya pun sepadan.) Setelah nomina tulis menempel: 너만큼, 'sebanyak kamu'. Untuk masa kini bentuk penentunya 는, bukan 을 masa depan, yang milik -(으)ㄹ 만큼.",
+  "mw": [
+   "'Sebanding dengan' membutuhkan 만큼, bukan 동안 (selama): 노력한 만큼.",
+   "Jangan tambahkan partikel setelah 만큼 di sini: 드세요 langsung mengikuti."
+  ],
+  "ow": {
+   "동안": "동안 berarti 'selama'; makna 'sebanyak, sebanding dengan' membutuhkan 만큼.",
+   "때문": "때문 berarti 'karena'; makna 'sebanyak, sebanding dengan' membutuhkan 만큼.",
+   "채로": "채로 berarti 'dalam keadaan itu'; makna 'sebanyak, sebanding dengan' membutuhkan 만큼.",
+   "김에": "김에 berarti 'sekalian'; makna 'sebanyak, sebanding dengan' membutuhkan 만큼."
+  }
  },
  "enough-to-eul-mankeum": {
   "t": "-(으)ㄹ 만큼 – sampai-sampai",
-  "x": "Setelah vokal ㄹ 만큼, setelah konsonan 을 만큼; batang ㄹ 만큼. Menggambarkan seberapa besar sesuatu lewat dampak yang mungkin: \"눈물이 날 만큼 웃었어요.\" (Saya tertawa sampai keluar air mata.) \"혼자 살 수 있을 만큼 벌어요.\" (Penghasilan saya cukup untuk hidup sendiri.) \"놀랄 만큼 조용했어요.\" (Sunyinya mengejutkan.) -(으)ㄹ 정도로 mirip maknanya. Bandingkan -(으)ㄴ 만큼, yang mengukur pada hal yang sudah terjadi."
+  "x": "Setelah vokal tambahkan ㄹ 만큼, setelah konsonan 을 만큼; batang berakhiran ㄹ menambah 만큼. Pola ini menggambarkan seberapa besar sesuatu lewat akibat yang mungkin ditimbulkannya: \"눈물이 날 만큼 웃었어요.\" (Saya tertawa sampai menangis.) \"혼자 살 수 있을 만큼 벌어요.\" (Penghasilan saya cukup untuk hidup sendiri.) \"놀랄 만큼 조용했어요.\" (Suasananya sungguh sunyi.) -(으)ㄹ 정도로 maknanya dekat. Bandingkan -(으)ㄴ 만큼, yang mengukur terhadap hal yang benar-benar terjadi. Bentuk penentunya selalu tipe masa depan ㄹ / 을, karena mengukur akibat yang mungkin, bukan yang nyata.",
+  "mw": [
+   "Kata tingkatnya 만큼, bukan 때문 (karena): 날 만큼.",
+   "채로 berarti 'dalam keadaan itu' dan bukan kata tingkat: 아플 만큼."
+  ],
+  "ow": {
+   "동안": "동안 berarti 'selama'; pola 'sampai sejauh' membutuhkan 만큼.",
+   "때문": "때문 berarti 'karena'; pola 'sampai sejauh' membutuhkan 만큼.",
+   "채로": "채로 berarti 'dalam keadaan itu'; pola 'sampai sejauh' membutuhkan 만큼.",
+   "때문에": "때문에 berarti 'karena'; pola 'sampai sejauh' membutuhkan 만큼."
+  }
  },
  "retrospective-deora": {
   "t": "-더라 – ternyata kulihat",
-  "x": "Tambahkan 더라 pada batang; nomina (이)더라. Bahasa santai (반말) untuk melaporkan yang disaksikan atau diketahui sendiri, sering dengan rasa takjub: \"어제 보니까 그 사람이 참 친절하더라.\" (Kemarin kulihat dia ramah sekali.) \"그 영화 정말 재미있더라.\" (Ternyata filmnya seru banget.) \"밖에 눈이 오더라.\" (Kulihat di luar turun salju.) Biasanya tidak untuk tindakan sengaja sendiri. Bentuk sopan -더라고요."
+  "x": "Tambahkan 더라 pada batang kata; nomina memakai (이)더라. Ini ragam santai (반말) untuk melaporkan hal yang Anda saksikan atau ketahui sendiri, sering dengan rasa kaget yang masih segar: \"어제 보니까 그 사람이 참 친절하더라.\" (Kemarin saya lihat dia ternyata ramah sekali.) \"그 영화 정말 재미있더라.\" (Film itu ternyata seru sekali.) \"밖에 눈이 오더라.\" (Saya lihat di luar sedang turun salju.) Biasanya tidak dipakai untuk tindakan Anda yang disengaja. Bentuk sopannya -더라고요. Tulis 더라, bukan 드라, meskipun sebagian orang melafalkannya begitu.",
+  "mw": [
+   "Akhirannya 더라, bukan 다라: 재미있더라.",
+   "Tulis 더라, bukan 드라: 많더라."
+  ],
+  "ow": {
+   "다라": "다라 bukan akhiran yang benar; akhiran untuk pengamatan langsung adalah 더라.",
+   "드라": "드라 adalah kesalahan ejaan yang umum; akhiran yang benar adalah 더라.",
+   "더야": "더야 bukan akhiran yang benar; akhiran untuk pengamatan langsung adalah 더라.",
+   "던": "던 adalah bentuk penentu retrospektif sebelum nomina; di akhir kalimat akhirannya 더라.",
+   "더러": "더러 berarti 'kepada (seseorang)' (나더러); di akhir kalimat akhirannya 더라."
+  }
  },
  "retrospective-deon": {
   "t": "-던 – dulu; tadi sedang",
-  "x": "Tambahkan 던 pada batang sebelum nomina. Mengenang tindakan lampau yang berulang atau belum selesai: \"제가 어릴 때 살던 집이에요.\" (Ini rumah yang saya tinggali waktu kecil.) \"아까 마시던 커피가 어디 있어요?\" (Mana kopi yang tadi saya minum?) \"자주 가던 식당이 없어졌어요.\" (Restoran langganan saya sudah tidak ada.) Bandingkan -(으)ㄴ, tindakan selesai: 마신 커피 sudah habis. -았던 / -었던 mengenang hal yang sudah tidak begitu lagi."
+  "x": "Tambahkan 던 pada batang kata sebelum nomina. Pola ini mengingat tindakan masa lalu yang berulang atau belum selesai: \"제가 어릴 때 살던 집이에요.\" (Ini rumah tempat saya tinggal waktu kecil.) \"아까 마시던 커피가 어디 있어요?\" (Di mana kopi yang tadi saya minum?) \"자주 가던 식당이 없어졌어요.\" (Restoran yang dulu sering saya datangi sudah hilang.) Bandingkan -(으)ㄴ, tindakan yang selesai: 마신 커피 sudah habis diminum. -았던 / -었던 mengingat sesuatu yang sudah berlalu dan tidak lagi begitu. Pembicara mengenang masa lalu dari ingatannya sendiri.",
+  "mw": [
+   "Kebiasaan atau keadaan lampau yang diingat membutuhkan 던, bukan 는 kini: 살던 집.",
+   "Tindakan lampau yang belum selesai membutuhkan 던, bukan 는 kini: 마시던 커피."
+  ],
+  "ow": {
+   "는": "는 adalah bentuk penentu kini; kebiasaan atau keadaan lampau yang diingat membutuhkan 던.",
+   "은": "은 adalah bentuk penentu lampau untuk tindakan selesai; tindakan lampau yang diingat atau belum selesai membutuhkan 던.",
+   "을": "을 adalah bentuk penentu masa depan; tindakan lampau yang diingat membutuhkan 던.",
+   "으면": "으면 berarti 'jika'; sebelum nomina dibutuhkan bentuk penentu lampau-kenangan 던.",
+   "고": "고 berarti 'dan' dan menghubungkan klausa; sebelum nomina dibutuhkan bentuk penentu lampau-kenangan 던.",
+   "면": "면 berarti 'jika'; sebelum nomina dibutuhkan bentuk penentu lampau-kenangan 던.",
+   "서": "서 menyatakan alasan (-아서); sebelum nomina dibutuhkan bentuk penentu lampau-kenangan 던.",
+   "지": "지 muncul dalam -지 않다 dan -지만; sebelum nomina dibutuhkan bentuk penentu lampau-kenangan 던."
+  }
  },
  "found-out-eossdeoni": {
   "t": "-았/었더니 – setelah ..., ternyata",
-  "x": "Tambahkan 았더니 atau 었더니 (했더니). Pembicara melakukan sesuatu lalu menemukan hasil atau mendapat reaksi; subjek pertama biasanya 'saya', kedua orang atau hal lain: \"집에 왔더니 아무도 없었어요.\" (Sampai di rumah, ternyata tidak ada orang.) \"창문을 열었더니 바람이 들어왔어요.\" (Saya buka jendela, angin pun masuk.) \"물어봤더니 모른다고 했어요.\" (Saya tanya, ternyata katanya tidak tahu.) Hasilnya tidak boleh rencana atau perintah."
+  "x": "Tambahkan 았더니 atau 었더니 (했더니). Pembicara melakukan sesuatu lalu menemukan hasil atau mendapat reaksi; subjek pertama biasanya 'saya', subjek kedua orang atau hal lain: \"집에 왔더니 아무도 없었어요.\" (Waktu saya pulang, tidak ada siapa-siapa.) \"창문을 열었더니 바람이 들어왔어요.\" (Saya membuka jendela dan angin masuk.) \"물어봤더니 모른다고 했어요.\" (Saya bertanya, dan dijawab tidak tahu.) Hasilnya tidak boleh berupa rencana masa depan atau perintah. 더니 adalah penghubung, sedangkan 더라 mengakhiri kalimat.",
+  "mw": [
+   "Hubungkan klausa dengan 더니, bukan akhiran kalimat 더라: 왔더니.",
+   "Jangan menyisipkan 으러 (tujuan); pakai 더니 untuk menunjukkan hasil: 먹었더니 나았어요."
+  ],
+  "ow": {
+   "으러": "으러 berarti 'untuk' dengan verba gerak; pola penemuan hasil membutuhkan 더니.",
+   "더라": "더라 mengakhiri kalimat dengan pengamatan pribadi; untuk menghubungkan dua klausa dibutuhkan penghubung 더니.",
+   "고서": "고서 berarti 'setelah melakukan'; penemuan hasil membutuhkan 더니."
+  }
  },
  "regret-eul-geol-geuraetda": {
   "t": "-(으)ㄹ 걸 그랬다 – seharusnya",

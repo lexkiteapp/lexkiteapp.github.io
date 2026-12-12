@@ -4511,7 +4511,28 @@
    "example": "저는 자는 척했어요.",
    "example_en": "I pretended to be asleep.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 는 척하다 · 과거 V·A + (으)ㄴ 척하다 · N + 인 척하다 · 체하다",
+   "mistakes": [
+    {
+     "wrong": "저는 자는 척한다요.",
+     "right": "저는 자는 척했어요."
+    },
+    {
+     "wrong": "그는 모르는 척에요.",
+     "right": "그는 모르는 척했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 자는 척했어요.",
+     "en": "I pretended to be asleep."
+    },
+    {
+     "s": "알면서 모르는 척하지 마세요.",
+     "en": "Don't act as if you don't know."
+    }
+   ]
   },
   {
    "id": "no-way-eul-riga-eopda",
@@ -4522,7 +4543,28 @@
    "example": "그 사람이 거짓말을 할 리가 없어요.",
    "example_en": "There is no way he would lie.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ 리가 없다 · 어간(받침○) + 을 리가 없다 · 았을 / 었을 리가 없다 · ㄹ 리가 있어요?",
+   "mistakes": [
+    {
+     "wrong": "그 사람이 거짓말을 할 리를 없어요.",
+     "right": "그 사람이 거짓말을 할 리가 없어요."
+    },
+    {
+     "wrong": "벌써 도착했는 리가 없어요.",
+     "right": "벌써 도착했을 리가 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그 사람이 거짓말을 할 리가 없어요.",
+     "en": "There is no way he would lie."
+    },
+    {
+     "s": "벌써 끝났을 리가 없어요.",
+     "en": "It can't have finished already."
+    }
+   ]
   },
   {
    "id": "no-choice-eul-subakke-eopda",
@@ -4533,7 +4575,28 @@
    "example": "비가 와서 취소할 수밖에 없어요.",
    "example_en": "It's raining, so we have no choice but to cancel.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ 수밖에 없다 · 어간(받침○) + 을 수밖에 없다 · 었을 수밖에 없다",
+   "mistakes": [
+    {
+     "wrong": "비가 와서 취소할 수를 없어요.",
+     "right": "비가 와서 취소할 수밖에 없어요."
+    },
+    {
+     "wrong": "혼자 갈 수밖에 있어요.",
+     "right": "혼자 갈 수밖에 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 와서 취소할 수밖에 없어요.",
+     "en": "It's raining, so we have no choice but to cancel."
+    },
+    {
+     "s": "막차가 끊겨서 걸을 수밖에 없었어요.",
+     "en": "The last bus had gone, so I had to walk."
+    }
+   ]
   },
   {
    "id": "cannot-help-ji-aneul-su-eopda",
@@ -4544,7 +4607,28 @@
    "example": "그 소식에 놀라지 않을 수 없었어요.",
    "example_en": "I couldn't help being surprised by the news.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 지 않을 수 없다 · 지 않을 수 없었어요 · cf. -(으)ㄹ 수밖에 없다",
+   "mistakes": [
+    {
+     "wrong": "그 소식에 놀라지 않는 수 없었어요.",
+     "right": "그 소식에 놀라지 않을 수 없었어요."
+    },
+    {
+     "wrong": "웃지 않아서 수 없었어요.",
+     "right": "웃지 않을 수 없었어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그 소식에 놀라지 않을 수 없었어요.",
+     "en": "I couldn't help being surprised by the news."
+    },
+    {
+     "s": "그의 노력을 칭찬하지 않을 수 없어요.",
+     "en": "One has to praise his effort."
+    }
+   ]
   },
   {
    "id": "as-eun-daero",
@@ -4555,7 +4639,28 @@
    "example": "제가 말한 대로 하세요.",
    "example_en": "Please do as I said.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + (으)ㄴ 대로 · 는 대로 (곧) · N + 대로 · 계획대로",
+   "mistakes": [
+    {
+     "wrong": "제가 말한 때로 하세요.",
+     "right": "제가 말한 대로 하세요."
+    },
+    {
+     "wrong": "도착했는 대로 연락할게요.",
+     "right": "도착하는 대로 연락할게요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "제가 말한 대로 하세요.",
+     "en": "Please do as I said."
+    },
+    {
+     "s": "도착하는 대로 전화할게요.",
+     "en": "I'll call as soon as I arrive."
+    }
+   ]
   },
   {
    "id": "as-much-as-eun-mankeum",
@@ -4566,7 +4671,28 @@
    "example": "노력한 만큼 결과가 나와요.",
    "example_en": "Results come in proportion to the effort.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 는 만큼 · V·A(과거) + (으)ㄴ 만큼 · N + 만큼 · 그만큼",
+   "mistakes": [
+    {
+     "wrong": "노력한 동안 결과가 나와요.",
+     "right": "노력한 만큼 결과가 나와요."
+    },
+    {
+     "wrong": "먹고 싶은 만큼을 드세요.",
+     "right": "먹고 싶은 만큼 드세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "노력한 만큼 결과가 나와요.",
+     "en": "Results come in proportion to the effort."
+    },
+    {
+     "s": "먹는 만큼 운동해야 해요.",
+     "en": "You should exercise as much as you eat."
+    }
+   ]
   },
   {
    "id": "enough-to-eul-mankeum",
@@ -4577,7 +4703,28 @@
    "example": "눈물이 날 만큼 웃었어요.",
    "example_en": "I laughed so hard that I cried.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ 만큼 · 어간(받침○) + 을 만큼 · ㄹ어간 + 만큼 · = ㄹ 정도로",
+   "mistakes": [
+    {
+     "wrong": "눈물이 날 때문 웃었어요.",
+     "right": "눈물이 날 만큼 웃었어요."
+    },
+    {
+     "wrong": "목이 아플 채로 큰 소리로 응원했어요.",
+     "right": "목이 아플 만큼 큰 소리로 응원했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "눈물이 날 만큼 웃었어요.",
+     "en": "I laughed so hard that I cried."
+    },
+    {
+     "s": "놀랄 만큼 조용했어요.",
+     "en": "It was surprisingly quiet."
+    }
+   ]
   },
   {
    "id": "retrospective-deora",
@@ -4588,7 +4735,28 @@
    "example": "어제 보니까 그 사람이 참 친절하더라.",
    "example_en": "When I looked yesterday, that person was really kind.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간 + 더라 · N + (이)더라 · 더라고요 (존댓말)",
+   "mistakes": [
+    {
+     "wrong": "그 영화 정말 재미있다라.",
+     "right": "그 영화 정말 재미있더라."
+    },
+    {
+     "wrong": "거기는 사람이 많드라.",
+     "right": "거기는 사람이 많더라."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어제 보니까 그 사람이 참 친절하더라.",
+     "en": "I saw yesterday he's really kind."
+    },
+    {
+     "s": "그 영화 정말 재미있더라.",
+     "en": "That film turned out to be really fun."
+    }
+   ]
   },
   {
    "id": "retrospective-deon",
@@ -4599,7 +4767,28 @@
    "example": "제가 어릴 때 살던 집이에요.",
    "example_en": "It is the house I used to live in as a child.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 던 + N · 았던 / 었던 + N (이미 끝난 것)",
+   "mistakes": [
+    {
+     "wrong": "제가 어릴 때 사는 집이에요.",
+     "right": "제가 어릴 때 살던 집이에요."
+    },
+    {
+     "wrong": "어제 마시는 커피가 아직 책상 위에 있어요.",
+     "right": "어제 마시던 커피가 아직 책상 위에 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "제가 어릴 때 살던 집이에요.",
+     "en": "It is the house I used to live in as a child."
+    },
+    {
+     "s": "아까 마시던 커피가 어디 있어요?",
+     "en": "Where's the coffee I was drinking?"
+    }
+   ]
   },
   {
    "id": "found-out-eossdeoni",
@@ -4610,7 +4799,28 @@
    "example": "집에 왔더니 아무도 없었어요.",
    "example_en": "When I came home, nobody was there.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 았더니 · 었더니 · 했더니 (나의 행동 → 발견·결과)",
+   "mistakes": [
+    {
+     "wrong": "집에 왔더라 아무도 없었어요.",
+     "right": "집에 왔더니 아무도 없었어요."
+    },
+    {
+     "wrong": "약을 먹었으러 나았어요.",
+     "right": "약을 먹었더니 나았어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "집에 왔더니 아무도 없었어요.",
+     "en": "When I came home, nobody was there."
+    },
+    {
+     "s": "창문을 열었더니 바람이 들어왔어요.",
+     "en": "I opened the window and a breeze came in."
+    }
+   ]
   },
   {
    "id": "regret-eul-geol-geuraetda",

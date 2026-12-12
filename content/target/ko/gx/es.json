@@ -2703,43 +2703,155 @@
  },
  "pretend-neun-cheokhada": {
   "t": "-(으)ㄴ / 는 척하다 – fingir",
-  "x": "Los verbos en presente llevan 는 척해요, los pasados y adjetivos (으)ㄴ 척해요 y los sustantivos 인 척해요. Significa actuar de un modo que no es verdad: \"저는 자는 척했어요.\" (Fingí estar dormido.) \"알면서 모르는 척하지 마세요.\" (No te hagas el que no sabe.) \"괜찮은 척 웃었어요.\" (Sonreí fingiendo estar bien.) 체하다 significa lo mismo. Para una apariencia que bien puede ser cierta, usa -(으)ㄴ / 는 것 같아요."
+  "x": "Los verbos en presente toman 는 척해요, los verbos en pasado y los adjetivos (으)ㄴ 척해요, y los sustantivos 인 척해요. Significa actuar de un modo que no es verdad: \"저는 자는 척했어요.\" (Fingí estar dormido.) \"알면서 모르는 척하지 마세요.\" (No finjas que no lo sabes.) \"괜찮은 척 웃었어요.\" (Sonreí fingiendo estar bien.) 체하다 significa lo mismo. Para una simple apariencia que bien puede ser cierta, usa mejor -(으)ㄴ / 는 것 같아요. 척 es un sustantivo, así que debe ir seguido del verbo 하다 y toma 했어요 o 해요.",
+  "mw": [
+   "척 necesita el verbo 하다: 척했어요, no 척한다요.",
+   "El patrón termina en un verbo, no en la partícula 에요: 모르는 척했어요."
+  ],
+  "ow": {
+   "척에요": "척에요 añade una terminación parecida a una cópula al sustantivo 척; el patrón de fingir necesita el verbo 하다: 척해요 / 척했어요.",
+   "척이요": "척이요 no es una terminación real; el patrón de fingir necesita el verbo 하다: 척해요 / 척했어요.",
+   "척한다요": "척한다요 no es una terminación real; las formas corteses son 척해요 y 척했어요."
+  }
  },
  "no-way-eul-riga-eopda": {
   "t": "-(으)ㄹ 리가 없다 – imposible que",
-  "x": "Tras vocal añade ㄹ 리가 없어요 y tras consonante 을 리가 없어요; las raíces en ㄹ añaden 리가 없어요; en pasado -았을 / -었을 리가 없어요. Rechaza algo como imposible según lo que sabes: \"그 사람이 거짓말을 할 리가 없어요.\" (Es imposible que él mienta.) \"벌써 끝났을 리가 없어요.\" (No puede haber terminado ya.) La pregunta -(으)ㄹ 리가 있어요? niega igual. Juzga la probabilidad, no la capacidad, que es -(으)ㄹ 수 없다."
+  "x": "Después de vocal se añade ㄹ 리가 없어요, después de consonante 을 리가 없어요; los verbos con raíz en ㄹ añaden 리가 없어요; el pasado es -았을 / -었을 리가 없어요. Rechaza algo como imposible según lo que sabes: \"그 사람이 거짓말을 할 리가 없어요.\" (No hay manera de que él mienta.) \"벌써 끝났을 리가 없어요.\" (No puede haber terminado ya.) La pregunta -(으)ㄹ 리가 있어요? expresa la misma negación. Juzga la probabilidad, no la capacidad, que es -(으)ㄹ 수 없다. La partícula tras 리 es siempre 가, nunca 를 ni 에.",
+  "mw": [
+   "La partícula tras 리 es 가, no 를: 할 리가 없어요.",
+   "Una suposición pasada necesita 았을 / 었을 antes de 리: 도착했을 리가 없어요."
+  ],
+  "ow": {
+   "리를": "리를 marca 리 como complemento directo; el patrón necesita la partícula de sujeto 가: 리가 없다.",
+   "리에": "리에 marca un lugar o un momento; el patrón necesita la partícula de sujeto 가: 리가 없다.",
+   "리로": "리로 marca dirección o medio; el patrón necesita la partícula de sujeto 가: 리가 없다."
+  }
  },
  "no-choice-eul-subakke-eopda": {
   "t": "-(으)ㄹ 수밖에 없다 – no quedar otra",
-  "x": "Tras vocal añade ㄹ 수밖에 없어요 y tras consonante 을 수밖에 없어요; las raíces en ㄹ añaden 수밖에. Indica que solo hay una acción posible o un resultado natural: \"비가 와서 취소할 수밖에 없어요.\" (Llueve, no queda otra que cancelar.) \"막차가 끊겨서 걸을 수밖에 없었어요.\" (Ya no había último tren y tuve que caminar.) \"그렇게 연습하니 잘할 수밖에 없어요.\" (Practicando así, es normal que se te dé bien.) No lo confundas con -(으)ㄹ 수 없다, 'no poder'."
+  "x": "Después de vocal se añade ㄹ 수밖에 없어요, después de consonante 을 수밖에 없어요; los verbos con raíz en ㄹ añaden 수밖에. Expresa que solo hay una acción posible o un resultado natural: \"비가 와서 취소할 수밖에 없어요.\" (Llueve, así que no tenemos más remedio que cancelar.) \"막차가 끊겨서 걸을 수밖에 없었어요.\" (Ya no había último autobús, así que tuve que ir andando.) \"그렇게 연습하니 잘할 수밖에 없어요.\" (Practicando así, es lógico que lo hagas bien.) No lo confundas con -(으)ㄹ 수 없다, 'no poder'. 밖에 exige un verbo negativo, aquí 없다; nunca se usa 있어요.",
+  "mw": [
+   "La partícula es 밖에, unida a 수: 수밖에 없어요, no 수를 없어요.",
+   "밖에 siempre necesita un verbo negativo: 없어요, no 있어요."
+  ],
+  "ow": {
+   "수를": "수를 marca 수 como complemento directo; el patrón de 'no hay opción' necesita 수밖에 con un verbo negativo.",
+   "수에": "수에 marca 수 con una partícula de lugar; el patrón de 'no hay opción' necesita 수밖에 con un verbo negativo.",
+   "수로": "수로 marca 수 con una partícula de medio; el patrón de 'no hay opción' necesita 수밖에 con un verbo negativo."
+  }
  },
  "cannot-help-ji-aneul-su-eopda": {
   "t": "-지 않을 수 없다 – no poder menos que",
-  "x": "Añade 지 않을 수 없다 a la raíz, sin cambios por consonante final. La doble negación da un fuerte 'no poder evitar', común en escritura y discurso formal: \"그 소식에 놀라지 않을 수 없었어요.\" (No pude evitar sorprenderme con la noticia.) \"그의 노력을 칭찬하지 않을 수 없어요.\" (No se puede sino elogiar su esfuerzo.) \"다시 생각하지 않을 수 없었어요.\" (No pude menos que pensarlo otra vez.) En el habla diaria se prefiere -(으)ㄹ 수밖에 없다. El tiempo va en 없다."
+  "x": "Se añade 지 않을 수 없다 a la raíz, sin cambios por la consonante final. La doble negación da un fuerte 'no poder evitar hacer algo', común en la escritura y el habla formal: \"그 소식에 놀라지 않을 수 없었어요.\" (No pude evitar sorprenderme con la noticia.) \"그의 노력을 칭찬하지 않을 수 없어요.\" (Hay que elogiar su esfuerzo.) \"다시 생각하지 않을 수 없었어요.\" (No tuve más remedio que pensarlo de nuevo.) En el habla cotidiana se prefiere -(으)ㄹ 수밖에 없다. El tiempo va en 없다. La primera 않을 es el modificador de 않다, por lo que no puede ser 않는 ni 않은.",
+  "mw": [
+   "El modificador antes de 수 es 을, no 는: 않을 수 없었어요.",
+   "No añadas 서 dentro del patrón: 웃지 않을 수 없었어요."
+  ],
+  "ow": {
+   "않아서": "않아서 significa 'porque no es'; la doble negación necesita el modificador 않을 antes de 수.",
+   "않는": "않는 es el modificador de presente; antes de 수 el patrón necesita 않을.",
+   "않은": "않은 es el modificador de pasado; antes de 수 el patrón necesita 않을.",
+   "은": "은 es una partícula de tema o un modificador; el patrón necesita el modificador 을 después de 않.",
+   "는": "는 es una partícula de tema o un modificador; el patrón necesita 지 않을 수 없다.",
+   "고": "고 significa 'y' y une oraciones; la doble negación necesita 지 않을 수 없다.",
+   "게": "게 convierte un adjetivo en adverbio; la doble negación necesita 지 않을 수 없다.",
+   "기": "기 convierte un verbo en sustantivo; la doble negación necesita 지 않을 수 없다.",
+   "적": "적 aparece en -(으)ㄴ 적이 있다 (haber hecho algo); la doble negación necesita 지 않을 수 없다.",
+   "데": "데 significa 'lugar o situación'; la doble negación necesita 지 않을 수 없다.",
+   "줄": "줄 aparece en -(으)ㄹ 줄 알다 (saber hacer algo); la doble negación necesita 수 없다."
+  }
  },
  "as-eun-daero": {
   "t": "-(으)ㄴ / 는 대로 – como; en cuanto",
-  "x": "Con (으)ㄴ 대로 (pasado) o 는 대로 (presente) significa 'tal como': \"제가 말한 대로 하세요.\" (Haga como le dije.) \"보는 대로 그려 보세요.\" (Dibújelo tal como lo ve.) 는 대로 también puede ser 'en cuanto', referido al futuro: \"도착하는 대로 전화할게요.\" (Llamaré en cuanto llegue.) Los sustantivos se unen directamente: 계획대로, 'según el plan'. En el sentido 'en cuanto', no pongas 았 / 었 antes de 는 대로."
+  "x": "Con el pasado (으)ㄴ 대로 o el presente 는 대로 significa 'tal como': \"제가 말한 대로 하세요.\" (Hazlo como te dije.) \"보는 대로 그려 보세요.\" (Dibújalo tal como lo ves.) 는 대로 también puede significar 'en cuanto', referido al futuro: \"도착하는 대로 전화할게요.\" (Te llamaré en cuanto llegue.) Los sustantivos se unen directamente: 계획대로, 'según lo planeado'. No pongas 았 / 었 antes de 는 대로 con el sentido de 'en cuanto'. 대로 es un sustantivo dependiente tras un verbo y se escribe con espacio: 말한 대로, pero tras un sustantivo va pegado.",
+  "mw": [
+   "La palabra es 대로, no 때로 (a veces): 말한 대로 하세요.",
+   "Sin marca de pasado antes de 는 대로: 도착하는 대로, no 도착했는 대로."
+  ],
+  "ow": {
+   "때로": "때로 significa 'a veces'; 'tal como, de la manera que' necesita 대로.",
+   "채로": "채로 significa 'en ese estado'; 'tal como, de la manera que' necesita 대로.",
+   "만큼로": "만큼로 no es una forma real; 'tal como, de la manera que' necesita 대로.",
+   "만큼": "만큼 significa 'hasta el punto de'; 'tal como, de la manera que' necesita 대로.",
+   "동안": "동안 significa 'durante'; 'tal como, de la manera que' necesita 대로.",
+   "나오던": "나오던 es el modificador retrospectivo (solía salir); 'en cuanto' necesita el presente 나오는.",
+   "나와": "나와 es la forma -아 / -어 de 나오다; antes de 대로 el verbo toma el modificador 는: 나오는.",
+   "나오고": "나오고 significa 'sale y ...'; antes de 대로 el verbo toma el modificador 는: 나오는."
+  }
  },
  "as-much-as-eun-mankeum": {
   "t": "-(으)ㄴ / 는 만큼 – tanto como",
-  "x": "Los verbos en pasado y los adjetivos llevan (으)ㄴ 만큼, los verbos en presente 는 만큼 y los sustantivos 만큼. El resultado corresponde al grado de la primera parte: \"노력한 만큼 결과가 나와요.\" (Los resultados son proporcionales al esfuerzo.) \"먹는 만큼 운동해야 해요.\" (Hay que ejercitarse tanto como se come.) También puede significar 'ya que': \"비싼 만큼 품질이 좋아요.\" (Como es caro, la calidad es buena.) Tras sustantivo se escribe junto: 너만큼, 'tanto como tú'."
+  "x": "Los verbos y adjetivos en pasado toman (으)ㄴ 만큼, los verbos en presente 는 만큼, y los sustantivos 만큼. El resultado corresponde al grado de la primera parte: \"노력한 만큼 결과가 나와요.\" (Obtienes resultados en proporción a tu esfuerzo.) \"먹는 만큼 운동해야 해요.\" (Debes hacer ejercicio tanto como comes.) También puede significar 'ya que', dando una razón: \"비싼 만큼 품질이 좋아요.\" (Al ser caro, es de buena calidad en consecuencia.) Tras un sustantivo se escribe pegado: 너만큼, 'tanto como tú'. El modificador es 는 para el presente, no el futuro 을, que pertenece a -(으)ㄹ 만큼.",
+  "mw": [
+   "'En proporción a' necesita 만큼, no 동안 (durante): 노력한 만큼.",
+   "No añadas una partícula después de 만큼 aquí: 드세요 va justo detrás."
+  ],
+  "ow": {
+   "동안": "동안 significa 'durante'; 'tanto como, en proporción a' necesita 만큼.",
+   "때문": "때문 significa 'porque'; 'tanto como, en proporción a' necesita 만큼.",
+   "채로": "채로 significa 'en ese estado'; 'tanto como, en proporción a' necesita 만큼.",
+   "김에": "김에 significa 'aprovechando que'; 'tanto como, en proporción a' necesita 만큼."
+  }
  },
  "enough-to-eul-mankeum": {
   "t": "-(으)ㄹ 만큼 – hasta el punto de",
-  "x": "Tras vocal añade ㄹ 만큼 y tras consonante 을 만큼; las raíces en ㄹ añaden 만큼. Describe la magnitud de algo por el efecto que podría tener: \"눈물이 날 만큼 웃었어요.\" (Me reí hasta llorar.) \"혼자 살 수 있을 만큼 벌어요.\" (Gano lo suficiente para vivir solo.) \"놀랄 만큼 조용했어요.\" (Había un silencio sorprendente.) -(으)ㄹ 정도로 es muy parecido. En cambio, -(으)ㄴ 만큼 mide respecto a algo que ocurrió de verdad."
+  "x": "Después de vocal se añade ㄹ 만큼, después de consonante 을 만큼; los verbos con raíz en ㄹ añaden 만큼. Describe cuán grande es algo por el efecto que podría tener: \"눈물이 날 만큼 웃었어요.\" (Me reí hasta que me salieron las lágrimas.) \"혼자 살 수 있을 만큼 벌어요.\" (Gano lo suficiente para vivir solo.) \"놀랄 만큼 조용했어요.\" (Estaba sorprendentemente tranquilo.) -(으)ㄹ 정도로 tiene un significado parecido. Compáralo con -(으)ㄴ 만큼, que mide frente a algo que sí ocurrió. El modificador es siempre de tipo futuro, ㄹ / 을, porque mide un efecto posible, no uno real.",
+  "mw": [
+   "La palabra de grado es 만큼, no 때문 (porque): 날 만큼.",
+   "채로 significa 'en ese estado' y no es una palabra de grado: 아플 만큼."
+  ],
+  "ow": {
+   "동안": "동안 significa 'durante'; el patrón 'hasta el punto de' necesita 만큼.",
+   "때문": "때문 significa 'porque'; el patrón 'hasta el punto de' necesita 만큼.",
+   "채로": "채로 significa 'en ese estado'; el patrón 'hasta el punto de' necesita 만큼.",
+   "때문에": "때문에 significa 'a causa de'; el patrón 'hasta el punto de' necesita 만큼."
+  }
  },
  "retrospective-deora": {
   "t": "-더라 – vi que…",
-  "x": "Añade 더라 a la raíz; los sustantivos llevan (이)더라. Es habla informal (반말) que cuenta lo que presenciaste o descubriste, a menudo con sorpresa: \"어제 보니까 그 사람이 참 친절하더라.\" (Ayer vi que es muy amable.) \"그 영화 정말 재미있더라.\" (La película resultó divertidísima.) \"밖에 눈이 오더라.\" (Vi que nevaba fuera.) Normalmente no se usa para tus propias acciones deliberadas. La forma cortés es -더라고요."
+  "x": "Se añade 더라 a la raíz; los sustantivos toman (이)더라. Es habla informal (반말) que cuenta lo que presenciaste o descubriste personalmente, a menudo con sorpresa reciente: \"어제 보니까 그 사람이 참 친절하더라.\" (Ayer vi que es muy amable.) \"그 영화 정말 재미있더라.\" (Resultó que esa película era muy divertida.) \"밖에 눈이 오더라.\" (Vi que estaba nevando fuera.) Normalmente no se usa para tus propias acciones deliberadas. La forma cortés es -더라고요. Escríbelo 더라, no 드라, aunque algunas personas lo pronuncien así.",
+  "mw": [
+   "La terminación es 더라, no 다라: 재미있더라.",
+   "Escríbelo 더라, no 드라: 많더라."
+  ],
+  "ow": {
+   "다라": "다라 no es una terminación real; la terminación de observación directa es 더라.",
+   "드라": "드라 es una falta de ortografía común; la terminación correcta es 더라.",
+   "더야": "더야 no es una terminación real; la terminación de observación directa es 더라.",
+   "던": "던 es el modificador retrospectivo antes de un sustantivo; al final de una oración la terminación es 더라.",
+   "더러": "더러 significa 'a (una persona)' (나더러); al final de una oración la terminación es 더라."
+  }
  },
  "retrospective-deon": {
   "t": "-던 – solía; estaba haciendo",
-  "x": "Añade 던 a la raíz antes de un sustantivo. Recuerda una acción pasada repetida o dejada a medias: \"제가 어릴 때 살던 집이에요.\" (Es la casa donde vivía de niño.) \"아까 마시던 커피가 어디 있어요?\" (¿Dónde está el café que estaba tomando?) \"자주 가던 식당이 없어졌어요.\" (El restaurante al que solía ir ha desaparecido.) Compara con -(으)ㄴ, acción completada: 마신 커피 es café ya bebido. -았던 / -었던 evoca algo terminado que ya no es así."
+  "x": "Se añade 던 a la raíz antes de un sustantivo. Recuerda una acción pasada que se repetía o quedó sin terminar: \"제가 어릴 때 살던 집이에요.\" (Es la casa donde viví de niño.) \"아까 마시던 커피가 어디 있어요?\" (¿Dónde está el café que estaba tomando?) \"자주 가던 식당이 없어졌어요.\" (El restaurante al que solía ir ha desaparecido.) Compáralo con -(으)ㄴ, una acción completada: 마신 커피 ya se bebió. -았던 / -었던 recuerda algo que terminó y ya no es así. El hablante recuerda el pasado desde su propia memoria.",
+  "mw": [
+   "Un hábito pasado o un estado recordado necesita 던, no el presente 는: 살던 집.",
+   "Una acción pasada sin terminar necesita 던, no el presente 는: 마시던 커피."
+  ],
+  "ow": {
+   "는": "는 es el modificador de presente; un hábito o estado pasado recordado necesita 던.",
+   "은": "은 es el modificador de pasado de una acción completada; una acción recordada o inacabada necesita 던.",
+   "을": "을 es el modificador de futuro; una acción pasada recordada necesita 던.",
+   "으면": "으면 significa 'si'; antes de un sustantivo se necesita el modificador de pasado recordado 던.",
+   "고": "고 significa 'y' y une oraciones; antes de un sustantivo se necesita el modificador de pasado recordado 던.",
+   "면": "면 significa 'si'; antes de un sustantivo se necesita el modificador de pasado recordado 던.",
+   "서": "서 expresa una razón (-아서); antes de un sustantivo se necesita el modificador de pasado recordado 던.",
+   "지": "지 aparece en -지 않다 y -지만; antes de un sustantivo se necesita el modificador de pasado recordado 던."
+  }
  },
  "found-out-eossdeoni": {
   "t": "-았/었더니 – hice, y resultó que",
-  "x": "Añade 았더니 o 었더니 (했더니). El hablante hizo algo y luego descubrió un resultado u obtuvo una reacción; el primer sujeto suele ser 'yo' y el segundo otra persona o cosa: \"집에 왔더니 아무도 없었어요.\" (Al llegar a casa, no había nadie.) \"창문을 열었더니 바람이 들어왔어요.\" (Abrí la ventana y entró brisa.) \"물어봤더니 모른다고 했어요.\" (Pregunté y me dijeron que no sabían.) El resultado no puede ser un plan futuro ni una orden."
+  "x": "Se añade 았더니 o 었더니 (했더니). El hablante hizo algo y después descubrió un resultado u obtuvo una reacción; el primer sujeto suele ser 'yo' y el segundo otra persona o cosa: \"집에 왔더니 아무도 없었어요.\" (Cuando llegué a casa, no había nadie.) \"창문을 열었더니 바람이 들어왔어요.\" (Abrí la ventana y entró una brisa.) \"물어봤더니 모른다고 했어요.\" (Pregunté y me dijeron que no lo sabían.) El resultado no puede ser un plan futuro ni una orden. 더니 es el conector, mientras que 더라 cierra una oración.",
+  "mw": [
+   "Une las cláusulas con 더니, no con la terminación 더라: 왔더니.",
+   "No insertes 으러 (finalidad); usa 더니 para mostrar el resultado: 먹었더니 나았어요."
+  ],
+  "ow": {
+   "으러": "으러 significa 'para' con verbos de movimiento; el patrón de descubrimiento necesita 더니.",
+   "더라": "더라 cierra una oración con una observación personal; para unir dos cláusulas se necesita el conector 더니.",
+   "고서": "고서 significa 'después de hacer'; el descubrimiento de un resultado necesita 더니."
+  }
  },
  "regret-eul-geol-geuraetda": {
   "t": "-(으)ㄹ 걸 그랬다 – debería haber",
