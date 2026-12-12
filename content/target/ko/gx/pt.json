@@ -887,11 +887,47 @@
  },
  "ability-l-su-itda": {
   "t": "-(으)ㄹ 수 있어요 / 없어요 – poder, não poder",
-  "x": "Após vogal acrescente ㄹ 수 있어요 (할 수 있어요) e após consoante 을 수 있어요 (읽을 수 있어요); radicais em ㄹ só recebem 수 (놀 수 있어요). Indica capacidade ou possibilidade: \"저는 한국어를 말할 수 있어요.\" (Sei falar coreano.) \"오늘은 갈 수 없어요.\" (Hoje não posso ir.) \"여기에서 표를 살 수 있어요?\" (Dá para comprar ingresso aqui?) 수 é uma palavra separada, então use espaços. Para permissão, -아도 돼요 costuma ser mais natural."
+  "x": "Após vogal acrescente ㄹ 수 있어요 (할 수 있어요) e após consoante 을 수 있어요 (읽을 수 있어요); radicais em ㄹ recebem apenas 수 (놀 수 있어요). Indica capacidade ou possibilidade: \"저는 한국어를 말할 수 있어요.\" (Sei falar coreano.) \"오늘은 갈 수 없어요.\" (Hoje não posso ir.) \"여기에서 표를 살 수 있어요?\" (Dá para comprar ingresso aqui?) 수 é uma palavra separada, então escreva com espaços. Para permissão, -아도 돼요 costuma ser mais natural. No passado: 갈 수 없었어요 (não pude ir). Para perguntar sobre capacidade, suba a entonação: 할 수 있어요?",
+  "mw": [
+   "Use a forma modificadora ㄹ antes de 수: 말할 수, não 말하수.",
+   "수 é uma palavra separada, então mantenha o espaço: 갈 수 없어요, não 갈수 없어요."
+  ],
+  "ow": {
+   "걷고": "걷고 significa 'andar e ...'; liga orações e não é a forma modificadora necessária antes de 수.",
+   "걷는": "걷는 é a forma modificadora do presente; antes de 수 있어요 é preciso a forma modificadora futura 걸을.",
+   "걸": "걸 é apenas parte de 걸을; 걷다 é um radical em ㄷ e vira 걸 + 을 diante de vogal, dando 걸을 수 있어요.",
+   "걸은": "걸은 é uma forma modificadora do passado; antes de 수 있어요 é preciso a forma modificadora futura 걸을.",
+   "만": "만 significa 'só, apenas'; não forma o padrão de capacidade -(으)ㄹ 수 있어요.",
+   "만드는": "만드는 é a forma modificadora do presente; antes de 수 있어요 um radical em ㄹ recebe só ㄹ, dando 만들 수.",
+   "만든": "만든 é a forma modificadora do passado; antes de 수 있어요 é preciso 만들.",
+   "만들은": "만들은 acrescenta 은 a um radical em ㄹ; radicais em ㄹ recebem só ㄹ, dando 만들 수.",
+   "줄": "줄 é um substantivo no padrão -(으)ㄹ 줄 알다 'saber fazer'; não se encaixa em -(으)ㄹ 수 있어요.",
+   "하는": "하는 é a forma modificadora do presente; antes de 수 있어요 é preciso 할.",
+   "한": "한 é a forma modificadora do passado; antes de 수 있어요 é preciso 할.",
+   "해": "해 é a forma -아 / -어; antes de 수 있어요 é preciso a forma modificadora 할."
+  }
  },
  "obligation-eoya-hae": {
   "t": "-아야 / -어야 해요 – ter que",
-  "x": "Use 아야 após ㅏ ou ㅗ e 어야 nos demais; 하다 vira 해야. Siga com 해요 ou, mais coloquial, 돼요: \"내일 일찍 일어나야 해요.\" (Tenho que acordar cedo amanhã.) \"약을 먹어야 돼요.\" (Você precisa tomar o remédio.) \"여권이 있어야 해요.\" (É preciso ter passaporte.) O passado é 해야 했어요. Para 'não precisa', não se diz 안 해야 해요, e sim -지 않아도 돼요: \"안 와도 돼요.\" (Não precisa vir.)"
+  "x": "Use 아야 após ㅏ ou ㅗ e 어야 nos demais casos; 하다 vira 해야. Siga com 해요 ou, de modo mais coloquial, 돼요: \"내일 일찍 일어나야 해요.\" (Tenho que acordar cedo amanhã.) \"약을 먹어야 돼요.\" (Você precisa tomar o remédio.) \"여권이 있어야 해요.\" (É preciso ter passaporte.) O passado é 해야 했어요. Para dizer 'não precisa', não se nega como 안 해야 해요; diga -지 않아도 돼요: \"안 와도 돼요.\" (Não precisa vir.) A terminação 야 é a chave: sem ela a frase não expressa obrigação.",
+  "mw": [
+   "하다 vira 해야, então não acrescente 아: 해야 해요, não 해아야 해요.",
+   "A obrigação pede 야, não 도: 여권이 있어야 해요, não 있어도 해요."
+  ],
+  "ow": {
+   "도": "도 significa 'também' ou 'mesmo'; a obrigação precisa da terminação 야 logo após 아 / 어.",
+   "면": "면 significa 'se'; a obrigação precisa de 야, não de uma condição.",
+   "반납하야": "반납하야 está errado: os verbos em 하다 usam 해, então a forma é 반납해야.",
+   "반납해도": "반납해도 significa 'mesmo que eu devolva'; dá permissão, não obrigação.",
+   "반납해서": "반납해서 significa 'devolvo, então ...'; dá um motivo, não obrigação.",
+   "벗아야": "벗아야 está errado: o radical 벗 tem ㅓ, por isso recebe 어야, dando 벗어야.",
+   "벗어도": "벗어도 significa 'mesmo que eu tire'; dá permissão, não obrigação.",
+   "벗어서": "벗어서 significa 'tiro e depois ...'; dá um motivo ou uma sequência, não obrigação.",
+   "서": "서 dá um motivo ou uma sequência; a obrigação precisa de 야.",
+   "쉬아야": "쉬아야 está errado: o radical 쉬 termina em ㅣ, por isso recebe 어야, dando 쉬어야.",
+   "쉬어도": "쉬어도 significa 'mesmo que eu descanse'; dá permissão, não obrigação.",
+   "쉬어서": "쉬어서 significa 'descanso, então ...'; dá um motivo, não obrigação."
+  }
  },
  "permission-eodo-dwae": {
   "t": "-아도 / -어도 돼요 – pode",
@@ -908,15 +944,59 @@
  },
  "prohibition-myeon-an-dwae": {
   "t": "-(으)면 안 돼요 – não pode",
-  "x": "Após vogal ou ㄹ acrescente 면 안 돼요 e após outras consoantes 으면 안 돼요. Literalmente 'se fizer, não vale': \"여기서 담배를 피우면 안 돼요.\" (Não pode fumar aqui.) \"박물관에서 음식을 먹으면 안 돼요.\" (Não pode comer no museu.) \"수업에 늦으면 안 돼요.\" (Não pode se atrasar para a aula.) Pode soar forte; com um desconhecido, -지 마세요 é um pedido mais suave: \"들어가지 마세요.\" (Por favor, não entre.)"
+  "x": "Após vogal ou ㄹ acrescente 면 안 돼요 e após outras consoantes 으면 안 돼요. Literalmente 'se fizer, não vale': \"여기서 담배를 피우면 안 돼요.\" (Não pode fumar aqui.) \"박물관에서 음식을 먹으면 안 돼요.\" (Não pode comer no museu.) \"수업에 늦으면 안 돼요.\" (Não pode se atrasar para a aula.) Pode soar forte; com um desconhecido, -지 마세요 é um pedido mais suave: \"들어가지 마세요.\" (Por favor, não entre.) A pergunta 돼요? pede permissão. Compare 도 돼요 'pode' com 면 안 돼요 'não pode'.",
+  "mw": [
+   "Após vogal acrescente 면, não 으면: 피우면 안 돼요.",
+   "Após um radical com consoante final acrescente 으면: 늦으면 안 돼요, não 늦면 안 돼요."
+  ],
+  "ow": {
+   "고": "고 significa 'e' e liga orações; a proibição precisa de 면 logo antes de 안 돼요.",
+   "도": "도 significa 'também' ou 'mesmo'; com 안 돼요 não forma uma proibição.",
+   "러": "러 faz parte de 으러 'para (fazer)'; não forma uma proibição.",
+   "려고": "려고 significa 'com a intenção de'; não forma uma proibição.",
+   "면": "면 vem após radical terminado em vogal ou ㄹ; após consoante é preciso 으면.",
+   "서": "서 dá um motivo; não forma uma proibição com 안 돼요.",
+   "으러": "으러 significa 'para (fazer)'; não forma uma proibição.",
+   "으려고": "으려고 significa 'com a intenção de'; não forma uma proibição.",
+   "으면": "으면 vem após radical com consoante final; após vogal ou ㄹ é preciso 면."
+  }
  },
  "intention-ryeogo": {
   "t": "-(으)려고 해요 – pretender",
-  "x": "Após vogal ou ㄹ acrescente 려고 (가려고, 만들려고) e após outras consoantes 으려고 (먹으려고). Com 해요 expressa um plano ou intenção ainda não realizada: \"저는 내년에 한국에 가려고 해요.\" (Pretendo ir à Coreia no ano que vem.) \"저녁에는 김밥을 만들려고 해요.\" (À noite pretendo fazer gimbap.) 하려고 했는데 significa 'eu ia fazer, mas'. Sem 해요, -(으)려고 liga um objetivo a uma ação: \"살을 빼려고 운동해요.\" (Me exercito para emagrecer.)"
+  "x": "Após vogal ou ㄹ acrescente 려고 (가려고, 만들려고) e após outras consoantes 으려고 (먹으려고). Com 해요 expressa um plano ou intenção ainda não realizada, muitas vezes com uma palavra de tempo: \"저는 내년에 한국에 가려고 해요.\" (Pretendo ir à Coreia no ano que vem.) \"저녁에는 김밥을 만들려고 해요.\" (À noite pretendo fazer gimbap.) 하려고 했는데 significa 'eu ia fazer, mas'. Sem 해요, -(으)려고 liga um objetivo a uma ação: \"살을 빼려고 운동해요.\" (Me exercito para emagrecer.) O sujeito das duas partes é a mesma pessoa.",
+  "mw": [
+   "Após vogal acrescente 려고, não 으려고: 가려고 해요.",
+   "Radicais em ㄹ recebem só 려고: 만들려고, não 만들으려고."
+  ],
+  "ow": {
+   "고": "고 significa 'e'; o padrão de intenção precisa de 려고 antes de 해요.",
+   "러": "러 faz parte de 으러 'para (fazer)' e exige um verbo de movimento; não expressa intenção com 해요.",
+   "려고": "려고 vem após radical terminado em vogal ou ㄹ; após consoante é preciso 으려고.",
+   "면": "면 significa 'se'; estabelece uma condição, não uma intenção.",
+   "서": "서 dá um motivo ou uma sequência; não expressa intenção.",
+   "어서": "어서 dá um motivo; não expressa intenção.",
+   "으러": "으러 significa 'para (fazer)' e exige um verbo de movimento; não expressa intenção com 해요.",
+   "으려고": "으려고 vem após radical com consoante final; após vogal ou ㄹ é preciso 려고."
+  }
  },
  "experience-eun-jeok": {
   "t": "-(으)ㄴ 적이 있어요 – já ter feito",
-  "x": "Após vogal acrescente ㄴ 적 (간 적) e após consoante 은 적 (먹은 적); radicais em ㄹ a perdem (산 적). Com 있어요 é 'já' e com 없어요 'nunca': \"저는 한국에 간 적이 있어요.\" (Já estive na Coreia.) \"홍어를 먹은 적이 없어요.\" (Nunca comi arraia.) \"한복을 입어 본 적이 있어요?\" (Já experimentou vestir um hanbok?) Use para experiências marcantes, não para coisas rotineiras como o café da manhã de ontem."
+  "x": "Após vogal acrescente ㄴ 적 (간 적) e após consoante 은 적 (먹은 적); radicais em ㄹ perdem o ㄹ (산 적). Acrescente 있어요 para 'já ter' e 없어요 para 'nunca ter': \"저는 한국에 간 적이 있어요.\" (Já estive na Coreia.) \"홍어를 먹은 적이 없어요.\" (Nunca comi arraia.) \"한복을 입어 본 적이 있어요?\" (Já experimentou vestir um hanbok?) Use para experiências marcantes, não para eventos rotineiros, como o café da manhã de ontem. 적 é um substantivo que significa 'vez' ou 'ocasião'; costuma aparecer com 한 번 'uma vez'.",
+  "mw": [
+   "Após vogal acrescente só ㄴ: 간 적, não 가은 적.",
+   "Para experiência use 적, não 때: 간 적이 있어요."
+  ],
+  "ow": {
+   "때": "때 significa 'quando' e liga orações de tempo; o padrão de experiência usa o substantivo 적.",
+   "보는": "보는 é a forma modificadora do presente de 보다; o padrão de experiência exige a forma do passado 본 antes de 적.",
+   "볼": "볼 é a forma modificadora do futuro; o padrão de experiência exige a forma do passado 본 antes de 적.",
+   "봐": "봐 é a forma -아 / -어; o padrão de experiência exige a forma modificadora do passado 본 antes de 적.",
+   "수": "수 pertence a -(으)ㄹ 수 있어요 'poder'; não expressa experiência.",
+   "에": "에 marca um lugar ou um momento; não substitui o substantivo 적.",
+   "으로": "으로 indica direção ou meio; não substitui o substantivo 적.",
+   "을": "을 marca um objeto; não substitui o substantivo 적.",
+   "줄": "줄 pertence a -(으)ㄹ 줄 알다 'saber fazer'; não expressa experiência."
+  }
  },
  "try-eo-bwayo": {
   "t": "-아 / -어 보세요 – experimente",
@@ -934,19 +1014,85 @@
  },
  "purpose-eureo": {
   "t": "-(으)러 가요 – ir para (fazer)",
-  "x": "Após vogal ou ㄹ acrescente 러 (사러, 놀러) e após outras consoantes 으러 (먹으러). Indica o objetivo de um deslocamento e deve ser seguido de 가다, 오다, 다니다 ou similares: \"저는 책을 사러 가요.\" (Vou comprar um livro.) \"점심 먹으러 갑시다.\" (Vamos almoçar.) \"친구가 놀러 왔어요.\" (Um amigo veio me visitar.) Com outros verbos use -(으)려고 ou -기 위해서. O tempo fica no verbo de movimento, não no do objetivo."
+  "x": "Após vogal ou ㄹ acrescente 러 (사러, 놀러) e após outras consoantes 으러 (먹으러). Indica o objetivo de um deslocamento e deve ser seguido de 가다, 오다, 다니다 ou similares: \"저는 책을 사러 가요.\" (Vou comprar um livro.) \"점심 먹으러 갑시다.\" (Vamos almoçar.) \"친구가 놀러 왔어요.\" (Um amigo veio me visitar.) Com outros verbos use -(으)려고 ou -기 위해서. O tempo verbal fica no verbo de movimento, não no do objetivo: 사러 갔어요. Escreva o radical sem espaço antes de 러.",
+  "mw": [
+   "A terminação é 러, não 려: 사러 가요.",
+   "Após radical com consoante final acrescente 으러: 먹으러 가요, não 먹려고 가요."
+  ],
+  "ow": {
+   "러고": "러고 não é uma terminação real; o objetivo de ir é 러 (após vogal) ou 으러.",
+   "려": "려 é uma forma incompleta de 려고 'com a intenção de'; o objetivo de ir é 러.",
+   "려는": "려는 é a forma modificadora de 려고 'com a intenção de'; o objetivo de ir é 러.",
+   "먹려고": "먹려고 está errado por dois motivos: radical com consoante final pede 으, e 려고 significa 'com a intenção de', não 'para ir fazer'.",
+   "먹어러": "먹어러 liga 러 à forma -어; 러 se liga direto ao radical, dando 먹으러.",
+   "먹으러고": "먹으러고 acrescenta um 고 sobrando; o padrão de objetivo termina em 으러 antes de 가요.",
+   "으러": "으러 vem após radical com consoante final; após vogal ou ㄹ é preciso 러.",
+   "지": "지 forma 지 않다 ou 지 마세요; não indica o objetivo de ir.",
+   "찾는": "찾는 é a forma modificadora do presente; o objetivo de ir exige 으러.",
+   "찾아서": "찾아서 significa 'procuro e depois ...'; dá uma sequência ou um motivo, não o objetivo de ir.",
+   "찾지": "찾지 forma 찾지 않다 'não procurar'; não indica o objetivo de ir."
+  }
  },
  "while-eumyeonseo": {
   "t": "-(으)면서 – enquanto",
-  "x": "Após vogal ou ㄹ acrescente 면서 (보면서, 만들면서) e após outras consoantes 으면서 (먹으면서); 듣다 vira 들으면서. As duas ações são simultâneas e têm o mesmo sujeito: \"음악을 들으면서 공부해요.\" (Estudo ouvindo música.) \"걸으면서 전화하지 마세요.\" (Não fale ao telefone enquanto anda.) Também une duas qualidades: \"싸면서 맛있어요.\" (É barato e também gostoso.) Se os sujeitos forem diferentes, use -는 동안."
+  "x": "Após vogal ou ㄹ acrescente 면서 (보면서, 만들면서) e após outras consoantes 으면서 (먹으면서); 듣다 vira 들으면서. As duas ações são simultâneas e têm o mesmo sujeito: \"음악을 들으면서 공부해요.\" (Estudo ouvindo música.) \"걸으면서 전화하지 마세요.\" (Não fale ao telefone enquanto anda.) Também une duas qualidades: \"싸면서 맛있어요.\" (É barato e também gostoso.) Se os sujeitos forem diferentes, use -는 동안. Nunca use para ações que acontecem uma após a outra.",
+  "mw": [
+   "Após radical com consoante final acrescente 으면서: 먹으면서, não 먹면서.",
+   "듣다 muda ㄷ para ㄹ diante de vogal: 들으면서, não 듣으면서."
+  ],
+  "ow": {
+   "고서": "고서 significa 'depois de fazer'; descreve uma sequência, não duas ações simultâneas.",
+   "다가서": "다가서 não é uma terminação padrão; 'enquanto' se expressa com 면서.",
+   "도록": "도록 significa 'para que'; não significa 'enquanto'.",
+   "먹으고서": "먹으고서 não é uma forma válida; 고서 se liga direto ao radical e significa 'depois', não 'enquanto'.",
+   "먹으며서": "먹으며서 mistura 며 e 서; 'enquanto' é 으면서 ou 으며.",
+   "먹으면": "먹으면 significa 'se eu comer'; estabelece uma condição, não ações simultâneas.",
+   "먹으서": "먹으서 não é uma terminação válida; 서 vem após 아 / 어, e 'enquanto' é 으면서.",
+   "먹지만": "먹지만 significa 'como, mas'; expressa contraste, não 'enquanto'.",
+   "서": "서 dá um motivo ou uma sequência; não significa 'enquanto'.",
+   "읽어서": "읽어서 significa 'leio, então ...' ou 'leio e depois ...'; não significa 'enquanto'.",
+   "읽지만": "읽지만 significa 'leio, mas'; expressa contraste, não 'enquanto'.",
+   "지만": "지만 significa 'mas'; expressa contraste, não 'enquanto'."
+  }
  },
  "before-gi-jeone": {
   "t": "-기 전에 – antes de",
-  "x": "Acrescente 기 전에 ao radical do verbo, sem mudança por consoante final: 자기 전에, 먹기 전에. \"자기 전에 이를 닦아요.\" (Escovo os dentes antes de dormir.) \"먹기 전에 손을 씻으세요.\" (Lave as mãos antes de comer.) \"출발하기 전에 전화했어요.\" (Liguei antes de sair.) O radical antes de 기 nunca leva 았 / 었, mesmo com a frase no passado. Com substantivo use só 전에: \"식사 전에 약을 드세요.\" (Tome o remédio antes da refeição.)"
+  "x": "Acrescente 기 전에 ao radical do verbo, sem mudança por consoante final: 자기 전에, 먹기 전에. \"자기 전에 이를 닦아요.\" (Escovo os dentes antes de dormir.) \"먹기 전에 손을 씻으세요.\" (Lave as mãos antes de comer.) \"출발하기 전에 전화했어요.\" (Liguei antes de sair.) O radical antes de 기 nunca leva 았 / 었, mesmo quando a frase está no passado. Com substantivo use só 전에: \"식사 전에 약을 드세요.\" (Tome o remédio antes da refeição.) O oposto é -(으)ㄴ 후에, 'depois de'.",
+  "mw": [
+   "Use o formador de substantivo 기 antes de 전에: 자기 전에, não 자는 전에.",
+   "Nunca coloque o passado 았 / 었 antes de 기: 먹기 전에, não 먹었기 전에."
+  ],
+  "ow": {
+   "고": "고 significa 'e'; não significa 'antes'.",
+   "는": "는 é uma partícula de tópico ou forma modificadora do presente; 'antes' se expressa com 전 logo após 기.",
+   "때": "때 significa 'quando'; não significa 'antes'.",
+   "을": "을 marca um objeto; 'antes' se expressa com 전.",
+   "중": "중 significa 'durante, no meio de'; não significa 'antes'.",
+   "후": "후 significa 'depois'; é o oposto de 전 'antes'."
+  }
  },
  "after-eun-hue": {
   "t": "-(으)ㄴ 후에 / -고 나서 – depois de",
-  "x": "Em -(으)ㄴ 후에: ㄴ após vogal (본 후에) e 은 após consoante (먹은 후에); radicais em ㄹ a perdem (만든 후에). -고 나서 liga-se a qualquer radical e enfatiza que uma ação termina antes. \"밥을 먹은 후에 커피를 마셔요.\" (Tomo café depois de comer.) \"숙제를 하고 나서 놀아요.\" (Brinco depois de fazer a lição.) 다음에 e 뒤에 funcionam como 후에. Com substantivos só 후에: 수업 후에. Não escreva 먹었은 후에."
+  "x": "-(으)ㄴ 후에: ㄴ após vogal (본 후에), 은 após consoante (먹은 후에); radicais em ㄹ perdem o ㄹ (만든 후에). -고 나서 se liga a qualquer radical e enfatiza que uma ação termina primeiro. \"밥을 먹은 후에 커피를 마셔요.\" (Tomo café depois de comer.) \"숙제를 하고 나서 놀아요.\" (Brinco depois de terminar a lição de casa.) 다음에 e 뒤에 funcionam como 후에. Com substantivos use só 후에: 수업 후에. Não escreva 먹었은 후에. 나서 se escreve com 나, não com 낫. Na fala informal 먹고 나서 também é comum.",
+  "mw": [
+   "Não acrescente o passado 었 antes de 은 후에: 먹은 후에, não 먹었은 후에.",
+   "A grafia é 나서, não 낫서: 하고 나서."
+  ],
+  "ow": {
+   "나게": "나게 não é uma forma real; o padrão é 고 나서, com 나서 depois de 고.",
+   "나고": "나고 não se encaixa aqui; o padrão é 고 나서, em que 고 vem primeiro.",
+   "나는": "나는 significa 'eu' com a partícula de tópico; não faz parte do padrão de 'depois'.",
+   "나러": "나러 não é uma forma real; o padrão é 고 나서.",
+   "난서": "난서 é um erro de grafia; o padrão é 고 나서.",
+   "낫서": "낫서 é um erro de grafia; a palavra é 나서, de 나다.",
+   "동안": "동안 significa 'durante'; não significa 'depois'.",
+   "때": "때 significa 'quando'; não significa 'depois'.",
+   "보는": "보는 é a forma modificadora do presente; o padrão de 'depois' exige a forma do passado 본 antes de 후에.",
+   "볼": "볼 é a forma modificadora do futuro; o padrão de 'depois' exige a forma do passado 본 antes de 후에.",
+   "봐": "봐 é a forma -아 / -어; o padrão de 'depois' exige a forma modificadora do passado 본 antes de 후에.",
+   "전": "전 significa 'antes'; é o oposto de 후 'depois'.",
+   "중": "중 significa 'durante, no meio de'; não significa 'depois'."
+  }
  },
  "adnominal-adj": {
   "t": "형용사 + -(으)ㄴ + substantivo",
@@ -954,7 +1100,19 @@
  },
  "adnominal-present": {
   "t": "동사 + -는 + substantivo",
-  "x": "Para uma ação presente ou habitual que descreve um substantivo, acrescente 는 ao radical, seja qual for o final: 먹는, 가는. Radicais em ㄹ a perdem (살다 → 사는). A oração vem antes do substantivo, como uma relativa. \"지금 먹는 음식이 맛있어요.\" (A comida que estou comendo é gostosa.) \"서울에 사는 친구가 있어요.\" (Tenho um amigo que mora em Seul.) \"자주 가는 카페예요.\" (É um café aonde vou sempre.) Adjetivos usam -(으)ㄴ, então nunca 예쁘는."
+  "x": "Para uma ação presente ou habitual que descreve um substantivo, acrescente 는 ao radical do verbo, seja qual for o final: 먹는, 가는. Radicais em ㄹ perdem o ㄹ (살다 → 사는). A oração vem antes do substantivo, como uma oração relativa. \"지금 먹는 음식이 맛있어요.\" (A comida que estou comendo agora é gostosa.) \"서울에 사는 친구가 있어요.\" (Tenho um amigo que mora em Seul.) \"자주 가는 카페예요.\" (É um café aonde vou sempre.) Adjetivos usam -(으)ㄴ, então nunca diga 예쁘는. 있다 e 없다 também levam 는: 맛있는 음식.",
+  "mw": [
+   "O modificador do presente é 는, não 은: 먹는 음식.",
+   "Radicais em ㄹ perdem o ㄹ antes de 는: 사는, não 살는."
+  ],
+  "ow": {
+   "고": "고 significa 'e'; liga orações e não descreve um substantivo.",
+   "기": "기 transforma um verbo em substantivo; não descreve um substantivo que vem depois.",
+   "다": "다 é a terminação do dicionário; não pode vir diretamente antes de um substantivo.",
+   "으": "으 é apenas uma vogal de ligação; o modificador do presente é 는.",
+   "은": "은 é o modificador do passado após consoante (ou a partícula de tópico); o modificador do presente é 는.",
+   "을": "을 é o modificador do futuro após consoante (ou a partícula de objeto); o modificador do presente é 는."
+  }
  },
  "adnominal-past": {
   "t": "동사 + -(으)ㄴ + substantivo – passado",
