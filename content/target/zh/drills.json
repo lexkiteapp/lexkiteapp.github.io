@@ -1,0 +1,4885 @@
+{
+ "_doc": "Câu điền từ A1 (zh) – gắn id điểm ngữ pháp; dựng gói bởi scripts/target/drill-pack.mjs",
+ "cloze": {
+  "copula-shi-basic": [
+   {
+    "s": "他___我的朋友。",
+    "a": "是",
+    "o": [
+     "很",
+     "在",
+     "是",
+     "有"
+    ],
+    "en": "He is my friend.",
+    "why": "Use 是 to link a subject to a noun that says who or what it is; 有, 在 and 很 cannot do this job."
+   },
+   {
+    "s": "这___我的手机。",
+    "a": "是",
+    "o": [
+     "有",
+     "在",
+     "都",
+     "是"
+    ],
+    "en": "This is my phone.",
+    "why": "Use 是 to link a subject to a noun that says who or what it is; 有, 在 and 很 cannot do this job."
+   },
+   {
+    "s": "我妈妈___医生。",
+    "a": "是",
+    "o": [
+     "有",
+     "是",
+     "很",
+     "在"
+    ],
+    "en": "My mother is a doctor.",
+    "why": "Use 是 to link a subject to a noun that says who or what it is; 有, 在 and 很 cannot do this job."
+   },
+   {
+    "s": "这不是苹果，这___水果。",
+    "a": "是",
+    "o": [
+     "很",
+     "在",
+     "是",
+     "有"
+    ],
+    "en": "This is not an apple; this is a fruit.",
+    "why": "Use 是 to link a subject to a noun that says who or what it is; 有, 在 and 很 cannot do this job."
+   },
+   {
+    "s": "我们___中国人。",
+    "a": "是",
+    "o": [
+     "在",
+     "是",
+     "有",
+     "会"
+    ],
+    "en": "We are Chinese.",
+    "why": "Use 是 to link a subject to a noun that says who or what it is; 有, 在 and 很 cannot do this job."
+   },
+   {
+    "s": "她不___老师，她是学生。",
+    "a": "是",
+    "o": [
+     "在",
+     "会",
+     "是",
+     "有"
+    ],
+    "en": "She is not a teacher; she is a student.",
+    "why": "Use 是 to link a subject to a noun that says who or what it is; 有, 在 and 很 cannot do this job."
+   },
+   {
+    "s": "今天___星期五。",
+    "a": "是",
+    "o": [
+     "有",
+     "很",
+     "在",
+     "是"
+    ],
+    "en": "Today is Friday.",
+    "why": "Use 是 to link a subject to a noun that says who or what it is; 有, 在 and 很 cannot do this job."
+   },
+   {
+    "s": "你们___大学生吗？",
+    "a": "是",
+    "o": [
+     "也",
+     "是",
+     "很",
+     "在"
+    ],
+    "en": "Are you university students?",
+    "why": "Use 是 to link a subject to a noun that says who or what it is; 有, 在 and 很 cannot do this job."
+   },
+   {
+    "s": "他的名字___王明。",
+    "a": "是",
+    "o": [
+     "在",
+     "有",
+     "是",
+     "很"
+    ],
+    "en": "His name is Wang Ming.",
+    "why": "Use 是 to link a subject to a noun that says who or what it is; 有, 在 and 很 cannot do this job."
+   },
+   {
+    "s": "我哥哥___我们学校的老师。",
+    "a": "是",
+    "o": [
+     "有",
+     "和",
+     "在",
+     "是"
+    ],
+    "en": "My older brother is a teacher at our school.",
+    "why": "Use 是 to link a subject to a noun that says who or what it is; 有, 在 and 很 cannot do this job."
+   }
+  ],
+  "you-possession": [
+   {
+    "s": "我___两个孩子。",
+    "a": "有",
+    "o": [
+     "很",
+     "有",
+     "是",
+     "在"
+    ],
+    "en": "I have two children.",
+    "why": "Use 有 to say that someone owns or has something; 是, 在 and 很 do not express possession."
+   },
+   {
+    "s": "他家___一只小狗。",
+    "a": "有",
+    "o": [
+     "很",
+     "是",
+     "在",
+     "有"
+    ],
+    "en": "His family has a little dog.",
+    "why": "Use 有 to say that someone owns or has something; 是, 在 and 很 do not express possession."
+   },
+   {
+    "s": "你___手机吗？",
+    "a": "有",
+    "o": [
+     "和",
+     "很",
+     "有",
+     "在"
+    ],
+    "en": "Do you have a phone?",
+    "why": "Use 有 to say that someone owns or has something; 是, 在 and 很 do not express possession."
+   },
+   {
+    "s": "教室里___很多学生。",
+    "a": "有",
+    "o": [
+     "在",
+     "会",
+     "有",
+     "很"
+    ],
+    "en": "There are many students in the classroom.",
+    "why": "Use 有 to say that someone owns or has something; 是, 在 and 很 do not express possession."
+   },
+   {
+    "s": "我们学校___一个大图书馆。",
+    "a": "有",
+    "o": [
+     "在",
+     "都",
+     "很",
+     "有"
+    ],
+    "en": "Our school has a big library.",
+    "why": "Use 有 to say that someone owns or has something; 是, 在 and 很 do not express possession."
+   },
+   {
+    "s": "她___很多中国朋友。",
+    "a": "有",
+    "o": [
+     "有",
+     "是",
+     "去",
+     "很"
+    ],
+    "en": "She has many Chinese friends.",
+    "why": "Use 有 to say that someone owns or has something; 是, 在 and 很 do not express possession."
+   },
+   {
+    "s": "这个星期我___三节课。",
+    "a": "有",
+    "o": [
+     "有",
+     "很",
+     "在",
+     "是"
+    ],
+    "en": "I have three classes this week.",
+    "why": "Use 有 to say that someone owns or has something; 是, 在 and 很 do not express possession."
+   },
+   {
+    "s": "桌子上___一本书和一杯茶。",
+    "a": "有",
+    "o": [
+     "去",
+     "有",
+     "在",
+     "很"
+    ],
+    "en": "On the table there are a book and a cup of tea.",
+    "why": "Use 有 to say that someone owns or has something; 是, 在 and 很 do not express possession."
+   },
+   {
+    "s": "他___一辆新车。",
+    "a": "有",
+    "o": [
+     "很",
+     "有",
+     "是",
+     "在"
+    ],
+    "en": "He has a new car.",
+    "why": "Use 有 to say that someone owns or has something; 是, 在 and 很 do not express possession."
+   },
+   {
+    "s": "妈妈今天___时间。",
+    "a": "有",
+    "o": [
+     "很",
+     "在",
+     "是",
+     "有"
+    ],
+    "en": "Mom has time today.",
+    "why": "Use 有 to say that someone owns or has something; 是, 在 and 很 do not express possession."
+   }
+  ],
+  "meiyou-not-have": [
+   {
+    "s": "我___哥哥。",
+    "a": "没有",
+    "o": [
+     "没有",
+     "不是",
+     "不有",
+     "没在"
+    ],
+    "en": "I do not have an older brother.",
+    "why": "Negate 有 with 没有, never 不有; 没有 before a noun means do not have or there is none."
+   },
+   {
+    "s": "他家___电脑。",
+    "a": "没有",
+    "o": [
+     "不有",
+     "没有",
+     "没是",
+     "不是"
+    ],
+    "en": "He does not have a computer at home.",
+    "why": "Negate 有 with 没有, never 不有; 没有 before a noun means do not have or there is none."
+   },
+   {
+    "s": "今天我___时间。",
+    "a": "没有",
+    "o": [
+     "没是",
+     "不有",
+     "不",
+     "没有"
+    ],
+    "en": "I have no time today.",
+    "why": "Negate 有 with 没有, never 不有; 没有 before a noun means do not have or there is none."
+   },
+   {
+    "s": "她___姐姐，只有一个弟弟。",
+    "a": "没有",
+    "o": [
+     "不是",
+     "没有",
+     "没在",
+     "不有"
+    ],
+    "en": "She has no older sister, only a younger brother.",
+    "why": "Negate 有 with 没有, never 不有; 没有 before a noun means do not have or there is none."
+   },
+   {
+    "s": "教室里___人。",
+    "a": "没有",
+    "o": [
+     "不是",
+     "没有",
+     "不有",
+     "没在"
+    ],
+    "en": "There is nobody in the classroom.",
+    "why": "Negate 有 with 没有, never 不有; 没有 before a noun means do not have or there is none."
+   },
+   {
+    "s": "我们学校___游泳池。",
+    "a": "没有",
+    "o": [
+     "不在",
+     "不有",
+     "不是",
+     "没有"
+    ],
+    "en": "Our school has no swimming pool.",
+    "why": "Negate 有 with 没有, never 不有; 没有 before a noun means do not have or there is none."
+   },
+   {
+    "s": "他___钱，不能买新手机。",
+    "a": "没有",
+    "o": [
+     "没有",
+     "不有",
+     "没会",
+     "不是"
+    ],
+    "en": "He has no money, so he cannot buy a new phone.",
+    "why": "Negate 有 with 没有, never 不有; 没有 before a noun means do not have or there is none."
+   },
+   {
+    "s": "我___作业，可以出去玩。",
+    "a": "没有",
+    "o": [
+     "没有",
+     "不有",
+     "不是",
+     "不会"
+    ],
+    "en": "I have no homework, so I can go out to play.",
+    "why": "Negate 有 with 没有, never 不有; 没有 before a noun means do not have or there is none."
+   },
+   {
+    "s": "这个城市___地铁。",
+    "a": "没有",
+    "o": [
+     "不在",
+     "不有",
+     "没是",
+     "没有"
+    ],
+    "en": "This city has no subway.",
+    "why": "Negate 有 with 没有, never 不有; 没有 before a noun means do not have or there is none."
+   },
+   {
+    "s": "冰箱里___水果了。",
+    "a": "没有",
+    "o": [
+     "不有",
+     "没有",
+     "不是",
+     "没在"
+    ],
+    "en": "There is no more fruit in the fridge.",
+    "why": "Negate 有 with 没有, never 不有; 没有 before a noun means do not have or there is none."
+   }
+  ],
+  "zai-location": [
+   {
+    "s": "我的手机___桌子上。",
+    "a": "在",
+    "o": [
+     "很",
+     "是",
+     "有",
+     "在"
+    ],
+    "en": "My phone is on the table.",
+    "why": "Use 在 after the subject and before a place word to say where a person or thing is located."
+   },
+   {
+    "s": "老师___教室里。",
+    "a": "在",
+    "o": [
+     "在",
+     "是",
+     "有",
+     "很"
+    ],
+    "en": "The teacher is in the classroom.",
+    "why": "Use 在 after the subject and before a place word to say where a person or thing is located."
+   },
+   {
+    "s": "你的书___哪儿？",
+    "a": "在",
+    "o": [
+     "很",
+     "有",
+     "在",
+     "会"
+    ],
+    "en": "Where is your book?",
+    "why": "Use 在 after the subject and before a place word to say where a person or thing is located."
+   },
+   {
+    "s": "爸爸不___家，他在公司。",
+    "a": "在",
+    "o": [
+     "有",
+     "会",
+     "在",
+     "是"
+    ],
+    "en": "Dad is not at home; he is at the office.",
+    "why": "Use 在 after the subject and before a place word to say where a person or thing is located."
+   },
+   {
+    "s": "我的朋友___学校。",
+    "a": "在",
+    "o": [
+     "有",
+     "会",
+     "在",
+     "很"
+    ],
+    "en": "My friend is at school.",
+    "why": "Use 在 after the subject and before a place word to say where a person or thing is located."
+   },
+   {
+    "s": "猫___椅子下面。",
+    "a": "在",
+    "o": [
+     "有",
+     "很",
+     "在",
+     "是"
+    ],
+    "en": "The cat is under the chair.",
+    "why": "Use 在 after the subject and before a place word to say where a person or thing is located."
+   },
+   {
+    "s": "银行___商店旁边。",
+    "a": "在",
+    "o": [
+     "在",
+     "很",
+     "有",
+     "和"
+    ],
+    "en": "The bank is next to the store.",
+    "why": "Use 在 after the subject and before a place word to say where a person or thing is located."
+   },
+   {
+    "s": "他现在___图书馆看书。",
+    "a": "在",
+    "o": [
+     "是",
+     "有",
+     "很",
+     "在"
+    ],
+    "en": "He is reading at the library now.",
+    "why": "Use 在 after the subject and before a place word to say where a person or thing is located."
+   },
+   {
+    "s": "我家___学校的左边。",
+    "a": "在",
+    "o": [
+     "在",
+     "有",
+     "很",
+     "和"
+    ],
+    "en": "My home is to the left of the school.",
+    "why": "Use 在 after the subject and before a place word to say where a person or thing is located."
+   },
+   {
+    "s": "苹果___冰箱里。",
+    "a": "在",
+    "o": [
+     "在",
+     "是",
+     "都",
+     "有"
+    ],
+    "en": "The apples are in the fridge.",
+    "why": "Use 在 after the subject and before a place word to say where a person or thing is located."
+   }
+  ],
+  "svo-basic-order": [
+   {
+    "s": "我___中文。",
+    "a": "学",
+    "o": [
+     "学",
+     "的",
+     "很",
+     "吗"
+    ],
+    "en": "I study Chinese.",
+    "why": "Chinese puts the subject first, then the verb, then the object; particles and adverbs cannot replace the verb."
+   },
+   {
+    "s": "他每天喝___。",
+    "a": "水",
+    "o": [
+     "衣服",
+     "电视",
+     "水",
+     "书"
+    ],
+    "en": "He drinks water every day.",
+    "why": "Chinese puts the subject first, then the verb, then the object; particles and adverbs cannot replace the verb."
+   },
+   {
+    "s": "妈妈___饭。",
+    "a": "做",
+    "o": [
+     "和",
+     "的",
+     "做",
+     "很"
+    ],
+    "en": "Mom cooks the meal.",
+    "why": "Chinese puts the subject first, then the verb, then the object; particles and adverbs cannot replace the verb."
+   },
+   {
+    "s": "他们打___。",
+    "a": "篮球",
+    "o": [
+     "喝",
+     "听",
+     "篮球",
+     "吃"
+    ],
+    "en": "They play basketball.",
+    "why": "Chinese puts the subject first, then the verb, then the object; particles and adverbs cannot replace the verb."
+   },
+   {
+    "s": "我爸爸___汽车。",
+    "a": "开",
+    "o": [
+     "开",
+     "很",
+     "吗",
+     "的"
+    ],
+    "en": "My father drives a car.",
+    "why": "Chinese puts the subject first, then the verb, then the object; particles and adverbs cannot replace the verb."
+   },
+   {
+    "s": "姐姐听___。",
+    "a": "音乐",
+    "o": [
+     "吃",
+     "喝",
+     "穿",
+     "音乐"
+    ],
+    "en": "My older sister listens to music.",
+    "why": "Chinese puts the subject first, then the verb, then the object; particles and adverbs cannot replace the verb."
+   },
+   {
+    "s": "他___汉字。",
+    "a": "写",
+    "o": [
+     "写",
+     "很",
+     "都",
+     "的"
+    ],
+    "en": "He writes Chinese characters.",
+    "why": "Chinese puts the subject first, then the verb, then the object; particles and adverbs cannot replace the verb."
+   },
+   {
+    "s": "我朋友___咖啡。",
+    "a": "喝",
+    "o": [
+     "也",
+     "喝",
+     "的",
+     "很"
+    ],
+    "en": "My friend drinks coffee.",
+    "why": "Chinese puts the subject first, then the verb, then the object; particles and adverbs cannot replace the verb."
+   },
+   {
+    "s": "老师教我们___。",
+    "a": "汉语",
+    "o": [
+     "汉语",
+     "吃",
+     "的",
+     "很"
+    ],
+    "en": "The teacher teaches us Chinese.",
+    "why": "Chinese puts the subject first, then the verb, then the object; particles and adverbs cannot replace the verb."
+   },
+   {
+    "s": "我们在商店___衣服。",
+    "a": "买",
+    "o": [
+     "买",
+     "的",
+     "很",
+     "吗"
+    ],
+    "en": "We buy clothes at the store.",
+    "why": "Chinese puts the subject first, then the verb, then the object; particles and adverbs cannot replace the verb."
+   }
+  ],
+  "ma-yes-no-question": [
+   {
+    "s": "你是老师___？",
+    "a": "吗",
+    "o": [
+     "很",
+     "什么",
+     "的",
+     "吗"
+    ],
+    "en": "Are you a teacher?",
+    "why": "Put 吗 at the end of a statement to make a yes-no question; other words like 的 or 什么 do not do this."
+   },
+   {
+    "s": "你今天忙___？",
+    "a": "吗",
+    "o": [
+     "的",
+     "谁",
+     "很",
+     "吗"
+    ],
+    "en": "Are you busy today?",
+    "why": "Put 吗 at the end of a statement to make a yes-no question; other words like 的 or 什么 do not do this."
+   },
+   {
+    "s": "他会说汉语___？",
+    "a": "吗",
+    "o": [
+     "的",
+     "吗",
+     "都",
+     "什么"
+    ],
+    "en": "Can he speak Chinese?",
+    "why": "Put 吗 at the end of a statement to make a yes-no question; other words like 的 or 什么 do not do this."
+   },
+   {
+    "s": "你喜欢喝茶___？",
+    "a": "吗",
+    "o": [
+     "谁",
+     "也",
+     "的",
+     "吗"
+    ],
+    "en": "Do you like drinking tea?",
+    "why": "Put 吗 at the end of a statement to make a yes-no question; words like 的 or 谁 do not do this."
+   },
+   {
+    "s": "这是你的书___？",
+    "a": "吗",
+    "o": [
+     "的",
+     "什么",
+     "很",
+     "吗"
+    ],
+    "en": "Is this your book?",
+    "why": "Put 吗 at the end of a statement to make a yes-no question; other words like 的 or 什么 do not do this."
+   },
+   {
+    "s": "你们喜欢茶___？",
+    "a": "吗",
+    "o": [
+     "的",
+     "都",
+     "什么",
+     "吗"
+    ],
+    "en": "Do you like tea?",
+    "why": "Put 吗 at the end of a statement to make a yes-no question; other words like 的 or 什么 do not do this."
+   },
+   {
+    "s": "妈妈在家___？",
+    "a": "吗",
+    "o": [
+     "的",
+     "谁",
+     "很",
+     "吗"
+    ],
+    "en": "Is Mom at home?",
+    "why": "Put 吗 at the end of a statement to make a yes-no question; other words like 的 or 什么 do not do this."
+   },
+   {
+    "s": "你想去超市___？",
+    "a": "吗",
+    "o": [
+     "吗",
+     "不",
+     "的",
+     "什么"
+    ],
+    "en": "Do you want to go to the supermarket?",
+    "why": "Put 吗 at the end of a statement to make a yes-no question; other words like 的 or 什么 do not do this."
+   },
+   {
+    "s": "她是你的朋友___？",
+    "a": "吗",
+    "o": [
+     "吗",
+     "的",
+     "很",
+     "谁"
+    ],
+    "en": "Is she your friend?",
+    "why": "Put 吗 at the end of a statement to make a yes-no question; other words like 的 or 什么 do not do this."
+   },
+   {
+    "s": "明天天气好___？",
+    "a": "吗",
+    "o": [
+     "的",
+     "什么",
+     "吗",
+     "也"
+    ],
+    "en": "Will the weather be good tomorrow?",
+    "why": "Put 吗 at the end of a statement to make a yes-no question; other words like 的 or 什么 do not do this."
+   }
+  ],
+  "ne-follow-up-question": [
+   {
+    "s": "我很好，你___？",
+    "a": "呢",
+    "o": [
+     "呢",
+     "很",
+     "了",
+     "都"
+    ],
+    "en": "I am fine, and you?",
+    "why": "Use 呢 after a topic to bounce a question back or to ask where something is; 了 and 很 cannot do this."
+   },
+   {
+    "s": "我是学生，你___？",
+    "a": "呢",
+    "o": [
+     "很",
+     "呢",
+     "了",
+     "都"
+    ],
+    "en": "I am a student, and you?",
+    "why": "Use 呢 after a topic to bounce a question back or to ask where something is; 了 and 很 cannot do this."
+   },
+   {
+    "s": "我的手机___？我找不到。",
+    "a": "呢",
+    "o": [
+     "很",
+     "都",
+     "呢",
+     "了"
+    ],
+    "en": "Where is my phone? I cannot find it.",
+    "why": "Use 呢 after a topic to bounce a question back or to ask where something is; 了 and 很 cannot do this."
+   },
+   {
+    "s": "我喜欢苹果，他___？",
+    "a": "呢",
+    "o": [
+     "都",
+     "呢",
+     "了",
+     "很"
+    ],
+    "en": "I like apples, and what about him?",
+    "why": "Use 呢 after a topic to bounce a question back or to ask where something is; 了 and 很 cannot do this."
+   },
+   {
+    "s": "爸爸在家，妈妈___？",
+    "a": "呢",
+    "o": [
+     "很",
+     "了",
+     "都",
+     "呢"
+    ],
+    "en": "Dad is at home; where is Mom?",
+    "why": "Use 呢 after a topic to bounce a question back or to ask where something is; 了 and 很 cannot do this."
+   },
+   {
+    "s": "我今天很忙，你___？",
+    "a": "呢",
+    "o": [
+     "都",
+     "呢",
+     "很",
+     "了"
+    ],
+    "en": "I am very busy today, and you?",
+    "why": "Use 呢 after a topic to bounce a question back or to ask where something is; 了 and 很 cannot do this."
+   },
+   {
+    "s": "我的杯子___？刚才还在这儿。",
+    "a": "呢",
+    "o": [
+     "了",
+     "呢",
+     "都",
+     "很"
+    ],
+    "en": "Where is my cup? It was here just now.",
+    "why": "Use 呢 after a topic to bounce a question back or to ask where something is; 了 and 很 cannot do this."
+   },
+   {
+    "s": "我吃米饭，你___？",
+    "a": "呢",
+    "o": [
+     "呢",
+     "了",
+     "都",
+     "很"
+    ],
+    "en": "I am having rice, and you?",
+    "why": "Use 呢 after a topic to bounce a question back or to ask where something is; 了 and 很 cannot do this."
+   },
+   {
+    "s": "我叫小明，你___？",
+    "a": "呢",
+    "o": [
+     "很",
+     "呢",
+     "都",
+     "了"
+    ],
+    "en": "My name is Xiao Ming, and yours?",
+    "why": "Use 呢 after a topic to bounce a question back or to ask where something is; 了 and 很 cannot do this."
+   },
+   {
+    "s": "小狗___？它在哪儿？",
+    "a": "呢",
+    "o": [
+     "了",
+     "呢",
+     "都",
+     "很"
+    ],
+    "en": "Where is the puppy? Where is it?",
+    "why": "Use 呢 after a topic to bounce a question back or to ask where something is; 了 and 很 cannot do this."
+   }
+  ],
+  "question-words-what-who": [
+   {
+    "s": "你喝___？",
+    "a": "什么",
+    "o": [
+     "哪儿",
+     "怎么",
+     "什么",
+     "谁"
+    ],
+    "en": "What do you drink?",
+    "why": "Use 什么 to ask about things and 谁 to ask about people, placed where the answer would go."
+   },
+   {
+    "s": "那个人是___？",
+    "a": "谁",
+    "o": [
+     "怎么",
+     "为什么",
+     "谁",
+     "哪儿"
+    ],
+    "en": "Who is that person?",
+    "why": "Use 什么 to ask about things and 谁 to ask about people, placed where the answer would go."
+   },
+   {
+    "s": "你想买___？",
+    "a": "什么",
+    "o": [
+     "谁",
+     "什么",
+     "哪儿",
+     "几"
+    ],
+    "en": "What do you want to buy?",
+    "why": "Use 什么 to ask about things and 谁 to ask about people, placed where the answer would go."
+   },
+   {
+    "s": "___是你的老师？",
+    "a": "谁",
+    "o": [
+     "怎么",
+     "哪儿",
+     "什么",
+     "谁"
+    ],
+    "en": "Who is your teacher?",
+    "why": "Use 什么 to ask about things and 谁 to ask about people, placed where the answer would go."
+   },
+   {
+    "s": "你们今天学___？",
+    "a": "什么",
+    "o": [
+     "怎么",
+     "谁",
+     "什么",
+     "哪儿"
+    ],
+    "en": "What do you study today?",
+    "why": "Use 什么 to ask about things and 谁 to ask about people, placed where the answer would go."
+   },
+   {
+    "s": "你在跟___说话？",
+    "a": "谁",
+    "o": [
+     "谁",
+     "什么",
+     "哪儿",
+     "怎么"
+    ],
+    "en": "Who are you talking to?",
+    "why": "Use 什么 to ask about things and 谁 to ask about people, placed where the answer would go."
+   },
+   {
+    "s": "这是___的手机？",
+    "a": "谁",
+    "o": [
+     "哪儿",
+     "几",
+     "谁",
+     "怎么"
+    ],
+    "en": "Whose phone is this?",
+    "why": "Use 什么 to ask about things and 谁 to ask about people, placed where the answer would go."
+   },
+   {
+    "s": "你的名字叫___？",
+    "a": "什么",
+    "o": [
+     "哪儿",
+     "谁",
+     "几",
+     "什么"
+    ],
+    "en": "What is your name?",
+    "why": "Use 什么 to ask about things and 谁 to ask about people, placed where the answer would go."
+   },
+   {
+    "s": "你想吃___水果？",
+    "a": "什么",
+    "o": [
+     "哪儿",
+     "什么",
+     "怎么",
+     "谁"
+    ],
+    "en": "What fruit do you want to eat?",
+    "why": "Use 什么 to ask about things and 谁 to ask about people, placed where the answer would go."
+   },
+   {
+    "s": "___在敲门？",
+    "a": "谁",
+    "o": [
+     "哪儿",
+     "谁",
+     "几",
+     "吗"
+    ],
+    "en": "Who is knocking at the door?",
+    "why": "Use 什么 to ask about things and 谁 to ask about people, placed where the answer would go."
+   }
+  ],
+  "question-words-where-when": [
+   {
+    "s": "你家在___？",
+    "a": "哪儿",
+    "o": [
+     "哪儿",
+     "什么时候",
+     "谁",
+     "什么"
+    ],
+    "en": "Where is your home?",
+    "why": "Use 哪儿 for a place and 什么时候 for a time; the question word sits where the answer would normally go."
+   },
+   {
+    "s": "你___去中国？",
+    "a": "什么时候",
+    "o": [
+     "哪儿",
+     "几",
+     "谁",
+     "什么时候"
+    ],
+    "en": "When are you going to China?",
+    "why": "Use 哪儿 for a place and 什么时候 for a time; the question word sits where the answer would normally go."
+   },
+   {
+    "s": "洗手间在___？",
+    "a": "哪儿",
+    "o": [
+     "什么时候",
+     "哪儿",
+     "谁",
+     "为什么"
+    ],
+    "en": "Where is the restroom?",
+    "why": "Use 哪儿 for a place and 什么时候 for a time; the question word sits where the answer would normally go."
+   },
+   {
+    "s": "你们___吃晚饭？",
+    "a": "什么时候",
+    "o": [
+     "什么",
+     "哪儿",
+     "什么时候",
+     "吗"
+    ],
+    "en": "When do you have dinner?",
+    "why": "Use 哪儿 for a place and 什么时候 for a time; the question word sits where the answer would normally go."
+   },
+   {
+    "s": "你在___工作？",
+    "a": "哪儿",
+    "o": [
+     "什么",
+     "什么时候",
+     "哪儿",
+     "谁"
+    ],
+    "en": "Where do you work?",
+    "why": "Use 哪儿 for a place and 什么时候 for a time; the question word sits where the answer would normally go."
+   },
+   {
+    "s": "他___回国？",
+    "a": "什么时候",
+    "o": [
+     "谁",
+     "什么时候",
+     "哪儿",
+     "什么"
+    ],
+    "en": "When is he returning to his country?",
+    "why": "Use 哪儿 for a place and 什么时候 for a time; the question word sits where the answer would normally go."
+   },
+   {
+    "s": "请问，银行在___？",
+    "a": "哪儿",
+    "o": [
+     "什么",
+     "谁",
+     "哪儿",
+     "什么时候"
+    ],
+    "en": "Excuse me, where is the bank?",
+    "why": "Use 哪儿 for a place and 什么时候 for a time; the question word sits where the answer would normally go."
+   },
+   {
+    "s": "我们___见面？",
+    "a": "什么时候",
+    "o": [
+     "什么",
+     "谁",
+     "吗",
+     "什么时候"
+    ],
+    "en": "When shall we meet?",
+    "why": "Use 哪儿 for a place and 什么时候 for a time; the question word sits where the answer would normally go."
+   },
+   {
+    "s": "你想在___吃饭？",
+    "a": "哪儿",
+    "o": [
+     "哪儿",
+     "怎么",
+     "什么",
+     "谁"
+    ],
+    "en": "Where do you want to eat?",
+    "why": "Use 哪儿 for a place and 什么时候 for a time; the question word sits where the answer would normally go."
+   },
+   {
+    "s": "你的生日是___？",
+    "a": "什么时候",
+    "o": [
+     "哪儿",
+     "怎么",
+     "什么时候",
+     "谁"
+    ],
+    "en": "When is your birthday?",
+    "why": "Use 哪儿 for a place and 什么时候 for a time; the question word sits where the answer would normally go."
+   }
+  ],
+  "question-words-how-why": [
+   {
+    "s": "这个字___读？",
+    "a": "怎么",
+    "o": [
+     "什么",
+     "谁",
+     "哪儿",
+     "怎么"
+    ],
+    "en": "How do you read this character?",
+    "why": "Use 怎么 to ask how something is done and 为什么 to ask for a reason; other question words do not fit."
+   },
+   {
+    "s": "你___不吃饭？",
+    "a": "为什么",
+    "o": [
+     "谁",
+     "为什么",
+     "哪儿",
+     "什么"
+    ],
+    "en": "Why do you not eat?",
+    "why": "Use 怎么 to ask how something is done and 为什么 to ask for a reason; other question words do not fit."
+   },
+   {
+    "s": "去机场___走？",
+    "a": "怎么",
+    "o": [
+     "谁",
+     "几",
+     "怎么",
+     "什么"
+    ],
+    "en": "How do I get to the airport?",
+    "why": "Use 怎么 to ask how something is done and 为什么 to ask for a reason; other question words do not fit."
+   },
+   {
+    "s": "你___哭？",
+    "a": "为什么",
+    "o": [
+     "谁",
+     "为什么",
+     "几",
+     "什么"
+    ],
+    "en": "Why are you crying?",
+    "why": "Use 怎么 to ask how something is done and 为什么 to ask for a reason; other question words do not fit."
+   },
+   {
+    "s": "这个菜___做？",
+    "a": "怎么",
+    "o": [
+     "怎么",
+     "几",
+     "什么",
+     "哪儿"
+    ],
+    "en": "How do you cook this dish?",
+    "why": "Use 怎么 to ask how something is done and 为什么 to ask for a reason; other question words do not fit."
+   },
+   {
+    "s": "你___学汉语？",
+    "a": "为什么",
+    "o": [
+     "谁",
+     "哪儿",
+     "为什么",
+     "什么"
+    ],
+    "en": "Why do you study Chinese?",
+    "why": "Use 怎么 to ask how something is done and 为什么 to ask for a reason; other question words do not fit."
+   },
+   {
+    "s": "请问，这个词___说？",
+    "a": "怎么",
+    "o": [
+     "怎么",
+     "什么",
+     "谁",
+     "几"
+    ],
+    "en": "Excuse me, how do you say this word?",
+    "why": "Use 怎么 to ask how something is done and 为什么 to ask for a reason; other question words do not fit."
+   },
+   {
+    "s": "我不知道他___不来。",
+    "a": "为什么",
+    "o": [
+     "哪儿",
+     "为什么",
+     "谁",
+     "什么"
+    ],
+    "en": "I do not know why he is not coming.",
+    "why": "Use 怎么 to ask how something is done and 为什么 to ask for a reason; other question words do not fit."
+   },
+   {
+    "s": "你的名字___写？",
+    "a": "怎么",
+    "o": [
+     "谁",
+     "几",
+     "什么",
+     "怎么"
+    ],
+    "en": "How do you write your name?",
+    "why": "Use 怎么 to ask how something is done and 为什么 to ask for a reason; other question words do not fit."
+   },
+   {
+    "s": "你们___喜欢这个电影？",
+    "a": "为什么",
+    "o": [
+     "什么",
+     "谁",
+     "哪儿",
+     "为什么"
+    ],
+    "en": "Why do you like this movie?",
+    "why": "Use 怎么 to ask how something is done and 为什么 to ask for a reason; other question words do not fit."
+   }
+  ],
+  "bu-negation": [
+   {
+    "s": "他___是老师，他是医生。",
+    "a": "不",
+    "o": [
+     "无",
+     "别",
+     "不",
+     "没"
+    ],
+    "en": "He is not a teacher; he is a doctor.",
+    "why": "The word 不 is placed directly before a verb or adjective to negate a habit, a state, a future plan or 是, while 没 and the others do not fit here."
+   },
+   {
+    "s": "明天我___去上班，我想休息。",
+    "a": "不",
+    "o": [
+     "不",
+     "别",
+     "未",
+     "没"
+    ],
+    "en": "I am not going to work tomorrow; I want to rest.",
+    "why": "The word 不 is placed directly before a verb or adjective to negate a habit, a state, a future plan or 是, while 没 and the others do not fit here."
+   },
+   {
+    "s": "这个房间___大，只有十平方米。",
+    "a": "不",
+    "o": [
+     "无",
+     "没",
+     "别",
+     "不"
+    ],
+    "en": "This room is not big; it is only ten square meters.",
+    "why": "The word 不 is placed directly before a verb or adjective to negate a habit, a state, a future plan or 是, while 没 and the others do not fit here."
+   },
+   {
+    "s": "我___会说日语，只会说汉语。",
+    "a": "不",
+    "o": [
+     "没",
+     "未",
+     "不",
+     "别"
+    ],
+    "en": "I cannot speak Japanese; I can only speak Chinese.",
+    "why": "The word 不 is placed directly before a verb or adjective to negate a habit, a state, a future plan or 是, while 没 and the others do not fit here."
+   },
+   {
+    "s": "这___是我的手机，是我姐姐的。",
+    "a": "不",
+    "o": [
+     "不",
+     "无",
+     "没",
+     "别"
+    ],
+    "en": "This is not my phone; it is my older sister's.",
+    "why": "The word 不 is placed directly before a verb or adjective to negate a habit, a state, a future plan or 是, while 没 and the others do not fit here."
+   },
+   {
+    "s": "这个问题___难，我都会做。",
+    "a": "不",
+    "o": [
+     "没",
+     "别",
+     "非",
+     "不"
+    ],
+    "en": "This question is not hard; I can do all of it.",
+    "why": "The word 不 is placed directly before a verb or adjective to negate a habit, a state, a future plan or 是, while 没 and the others do not fit here."
+   },
+   {
+    "s": "我爸爸___爱吃鱼，他爱吃牛肉。",
+    "a": "不",
+    "o": [
+     "没",
+     "别",
+     "不",
+     "无"
+    ],
+    "en": "My dad does not like eating fish; he likes beef.",
+    "why": "The word 不 is placed directly before a verb or adjective to negate a habit, a state, a future plan or 是, while 没 and the others do not fit here."
+   },
+   {
+    "s": "我家___远，走路十分钟就到。",
+    "a": "不",
+    "o": [
+     "没",
+     "未",
+     "别",
+     "不"
+    ],
+    "en": "My home is not far; it is a ten-minute walk.",
+    "why": "The word 不 is placed directly before a verb or adjective to negate a habit, a state, a future plan or 是, while 没 and the others do not fit here."
+   },
+   {
+    "s": "这个菜___太咸，刚刚好。",
+    "a": "不",
+    "o": [
+     "无",
+     "别",
+     "没",
+     "不"
+    ],
+    "en": "This dish is not too salty; it is just right.",
+    "why": "The word 不 is placed directly before a verb or adjective to negate a habit, a state, a future plan or 是, while 没 and the others do not fit here."
+   },
+   {
+    "s": "他___知道我的电话号码。",
+    "a": "不",
+    "o": [
+     "别",
+     "不",
+     "无",
+     "没"
+    ],
+    "en": "He does not know my phone number.",
+    "why": "The word 不 is placed directly before a verb or adjective to negate a habit, a state, a future plan or 是, while 没 and the others do not fit here."
+   }
+  ],
+  "mei-negation-past": [
+   {
+    "s": "昨天我___吃早饭，所以现在很饿。",
+    "a": "没",
+    "o": [
+     "别",
+     "没",
+     "不",
+     "非"
+    ],
+    "en": "I did not eat breakfast yesterday, so I am very hungry now.",
+    "why": "The word 没 negates a completed or not-yet-happened action, and 没有 is the negative of 有, whereas 不 does not fit a past-time context."
+   },
+   {
+    "s": "上个星期他___来上课。",
+    "a": "没",
+    "o": [
+     "非",
+     "别",
+     "没",
+     "不"
+    ],
+    "en": "He did not come to class last week.",
+    "why": "The word 没 negates a completed or not-yet-happened action, and 没有 is the negative of 有, whereas 不 does not fit a past-time context."
+   },
+   {
+    "s": "我___有哥哥，只有一个姐姐。",
+    "a": "没",
+    "o": [
+     "没",
+     "非",
+     "别",
+     "不"
+    ],
+    "en": "I do not have an older brother, only one older sister.",
+    "why": "The word 没 negates a completed or not-yet-happened action, and 没有 is the negative of 有, whereas 不 does not fit a past-time context."
+   },
+   {
+    "s": "我还___做完作业。",
+    "a": "没",
+    "o": [
+     "不",
+     "非",
+     "别",
+     "没"
+    ],
+    "en": "I have not finished my homework yet.",
+    "why": "The word 没 negates a completed or not-yet-happened action, and 没有 is the negative of 有, whereas 不 does not fit a past-time context."
+   },
+   {
+    "s": "他昨晚___睡觉，一直在看书。",
+    "a": "没",
+    "o": [
+     "没",
+     "非",
+     "别",
+     "不"
+    ],
+    "en": "He did not sleep last night; he kept reading.",
+    "why": "The word 没 negates a completed or not-yet-happened action, and 没有 is the negative of 有, whereas 不 does not fit a past-time context."
+   },
+   {
+    "s": "我们昨天___去公园，因为下雨了。",
+    "a": "没",
+    "o": [
+     "不",
+     "别",
+     "没",
+     "非"
+    ],
+    "en": "We did not go to the park yesterday because it rained.",
+    "why": "The word 没 negates a completed or not-yet-happened action, and 没有 is the negative of 有, whereas 不 does not fit a past-time context."
+   },
+   {
+    "s": "我___见过这个人。",
+    "a": "没",
+    "o": [
+     "不",
+     "没",
+     "别",
+     "非"
+    ],
+    "en": "I have never seen this person.",
+    "why": "The word 没 negates a completed or not-yet-happened action, and 没有 is the negative of 有, whereas 不 does not fit a past-time context."
+   },
+   {
+    "s": "刚才我___看到你。",
+    "a": "没",
+    "o": [
+     "别",
+     "没",
+     "不",
+     "非"
+    ],
+    "en": "I did not see you just now.",
+    "why": "The word 没 negates a completed or not-yet-happened action, and 没有 is the negative of 有, whereas 不 does not fit a past-time context."
+   },
+   {
+    "s": "他还___回家，妈妈很担心。",
+    "a": "没",
+    "o": [
+     "不",
+     "别",
+     "非",
+     "没"
+    ],
+    "en": "He has not come home yet and his mom is worried.",
+    "why": "The word 没 negates a completed or not-yet-happened action, and 没有 is the negative of 有, whereas 不 does not fit a past-time context."
+   },
+   {
+    "s": "上个月他___给我打电话。",
+    "a": "没",
+    "o": [
+     "非",
+     "别",
+     "没",
+     "不"
+    ],
+    "en": "He did not call me last month.",
+    "why": "The word 没 negates a completed or not-yet-happened action, and 没有 is the negative of 有, whereas 不 does not fit a past-time context."
+   }
+  ],
+  "de-possession": [
+   {
+    "s": "这是我朋友___书。",
+    "a": "的",
+    "o": [
+     "了",
+     "的",
+     "地",
+     "得"
+    ],
+    "en": "This is my friend's book.",
+    "why": "The particle 的 links the owner and the thing owned, as in 'owner + 的 + noun', and the look-alikes 得, 地 and 了 do not mark possession."
+   },
+   {
+    "s": "那是老师___手机。",
+    "a": "的",
+    "o": [
+     "地",
+     "得",
+     "了",
+     "的"
+    ],
+    "en": "That is the teacher's phone.",
+    "why": "The particle 的 links the owner and the thing owned, as in 'owner + 的 + noun', and the look-alikes 得, 地 and 了 do not mark possession."
+   },
+   {
+    "s": "我妈妈___名字很好听。",
+    "a": "的",
+    "o": [
+     "了",
+     "地",
+     "的",
+     "得"
+    ],
+    "en": "My mom's name sounds very nice.",
+    "why": "The particle 的 links the owner and the thing owned, as in 'owner + 的 + noun', and the look-alikes 得, 地 and 了 do not mark possession."
+   },
+   {
+    "s": "这是谁___杯子？",
+    "a": "的",
+    "o": [
+     "了",
+     "地",
+     "得",
+     "的"
+    ],
+    "en": "Whose cup is this?",
+    "why": "The particle 的 links the owner and the thing owned, as in 'owner + 的 + noun', and the look-alikes 得, 地 and 了 do not mark possession."
+   },
+   {
+    "s": "他___眼睛很大。",
+    "a": "的",
+    "o": [
+     "的",
+     "了",
+     "得",
+     "地"
+    ],
+    "en": "His eyes are very big.",
+    "why": "The particle 的 links the owner and the thing owned, as in 'owner + 的 + noun', and the look-alikes 得, 地 and 了 do not mark possession."
+   },
+   {
+    "s": "我们___学校在北京。",
+    "a": "的",
+    "o": [
+     "了",
+     "得",
+     "地",
+     "的"
+    ],
+    "en": "Our school is in Beijing.",
+    "why": "The particle 的 links the owner and the thing owned, as in 'owner + 的 + noun', and the look-alikes 得, 地 and 了 do not mark possession."
+   },
+   {
+    "s": "你___电话号码是多少？",
+    "a": "的",
+    "o": [
+     "的",
+     "得",
+     "地",
+     "了"
+    ],
+    "en": "What is your phone number?",
+    "why": "The particle 的 links the owner and the thing owned, as in 'owner + 的 + noun', and the look-alikes 得, 地 and 了 do not mark possession."
+   },
+   {
+    "s": "弟弟___自行车很新。",
+    "a": "的",
+    "o": [
+     "了",
+     "的",
+     "地",
+     "得"
+    ],
+    "en": "My younger brother's bicycle is very new.",
+    "why": "The particle 的 links the owner and the thing owned, as in 'owner + 的 + noun', and the look-alikes 得, 地 and 了 do not mark possession."
+   },
+   {
+    "s": "这是我___家。",
+    "a": "的",
+    "o": [
+     "了",
+     "的",
+     "得",
+     "地"
+    ],
+    "en": "This is my home.",
+    "why": "The particle 的 links the owner and the thing owned, as in 'owner + 的 + noun', and the look-alikes 得, 地 and 了 do not mark possession."
+   },
+   {
+    "s": "小王___女朋友是医生。",
+    "a": "的",
+    "o": [
+     "地",
+     "了",
+     "得",
+     "的"
+    ],
+    "en": "Xiao Wang's girlfriend is a doctor.",
+    "why": "The particle 的 links the owner and the thing owned, as in 'owner + 的 + noun', and the look-alikes 得, 地 and 了 do not mark possession."
+   }
+  ],
+  "measure-ge-general": [
+   {
+    "s": "我有三___问题。",
+    "a": "个",
+    "o": [
+     "个",
+     "杯",
+     "只",
+     "本"
+    ],
+    "en": "I have three questions.",
+    "why": "The measure word 个 counts people and many everyday things such as questions, apples and days, while 本, 杯 and 只 belong to other kinds of nouns."
+   },
+   {
+    "s": "教室里有五___学生。",
+    "a": "个",
+    "o": [
+     "本",
+     "件",
+     "个",
+     "杯"
+    ],
+    "en": "There are five students in the classroom.",
+    "why": "The measure word 个 counts people and many everyday things such as questions, apples and days, while 本, 杯 and 只 belong to other kinds of nouns."
+   },
+   {
+    "s": "我想吃一___苹果。",
+    "a": "个",
+    "o": [
+     "本",
+     "件",
+     "杯",
+     "个"
+    ],
+    "en": "I want to eat an apple.",
+    "why": "The measure word 个 counts people and many everyday things such as questions, apples and days, while 本, 杯 and 只 belong to other kinds of nouns."
+   },
+   {
+    "s": "她有两___好朋友。",
+    "a": "个",
+    "o": [
+     "本",
+     "杯",
+     "个",
+     "只"
+    ],
+    "en": "She has two good friends.",
+    "why": "The measure word 个 counts people and many everyday things such as questions, apples and days, while 本, 杯 and 只 belong to other kinds of nouns."
+   },
+   {
+    "s": "他有一___姐姐。",
+    "a": "个",
+    "o": [
+     "本",
+     "个",
+     "杯",
+     "件"
+    ],
+    "en": "He has one older sister.",
+    "why": "The measure word 个 counts people and many everyday things such as questions, apples and days, while 本, 杯 and 只 belong to other kinds of nouns."
+   },
+   {
+    "s": "我们明天去一___新饭馆吃饭。",
+    "a": "个",
+    "o": [
+     "个",
+     "本",
+     "杯",
+     "只"
+    ],
+    "en": "Tomorrow we are going to eat at a new restaurant.",
+    "why": "The measure word 个 counts people and many everyday things such as questions, apples and days, while 本, 杯 and 只 belong to other kinds of nouns."
+   },
+   {
+    "s": "一___星期有七天。",
+    "a": "个",
+    "o": [
+     "本",
+     "件",
+     "个",
+     "杯"
+    ],
+    "en": "A week has seven days.",
+    "why": "The measure word 个 counts people and many everyday things such as questions, apples and days, while 本, 杯 and 只 belong to other kinds of nouns."
+   },
+   {
+    "s": "这儿有四___人在等你。",
+    "a": "个",
+    "o": [
+     "本",
+     "个",
+     "只",
+     "杯"
+    ],
+    "en": "Four people are waiting for you here.",
+    "why": "The measure word 个 counts people and many everyday things such as questions, apples and days, while 本, 杯 and 只 belong to other kinds of nouns."
+   },
+   {
+    "s": "请给我一___包子。",
+    "a": "个",
+    "o": [
+     "杯",
+     "本",
+     "个",
+     "件"
+    ],
+    "en": "Please give me one steamed bun.",
+    "why": "The measure word 个 counts people and many everyday things such as questions, apples and days, while 本, 杯 and 只 belong to other kinds of nouns."
+   },
+   {
+    "s": "他想买一___新手机。",
+    "a": "个",
+    "o": [
+     "杯",
+     "件",
+     "本",
+     "个"
+    ],
+    "en": "He wants to buy a new phone.",
+    "why": "The measure word 个 counts people and many everyday things such as questions, apples and days, while 本, 杯 and 只 belong to other kinds of nouns."
+   }
+  ],
+  "measure-ben-bei-zhang": [
+   {
+    "s": "我想买两___书。",
+    "a": "本",
+    "o": [
+     "杯",
+     "张",
+     "本",
+     "个"
+    ],
+    "en": "I want to buy two books.",
+    "why": "Use 本 for books, 杯 for drinks served in a cup and 张 for flat things like tickets or paper; the general 个 is wrong with these nouns."
+   },
+   {
+    "s": "请给我一___水。",
+    "a": "杯",
+    "o": [
+     "张",
+     "个",
+     "杯",
+     "本"
+    ],
+    "en": "Please give me a glass of water.",
+    "why": "Use 本 for books, 杯 for drinks served in a cup and 张 for flat things like tickets or paper; the general 个 is wrong with these nouns."
+   },
+   {
+    "s": "他有三___电影票。",
+    "a": "张",
+    "o": [
+     "本",
+     "个",
+     "杯",
+     "张"
+    ],
+    "en": "He has three movie tickets.",
+    "why": "Use 本 for books, 杯 for drinks served in a cup and 张 for flat things like tickets or paper; the general 个 is wrong with these nouns."
+   },
+   {
+    "s": "桌子上有一___词典。",
+    "a": "本",
+    "o": [
+     "杯",
+     "个",
+     "张",
+     "本"
+    ],
+    "en": "There is a dictionary on the table.",
+    "why": "Use 本 for books, 杯 for drinks served in a cup and 张 for flat things like tickets or paper; the general 个 is wrong with these nouns."
+   },
+   {
+    "s": "我每天早上喝一___牛奶。",
+    "a": "杯",
+    "o": [
+     "杯",
+     "个",
+     "张",
+     "本"
+    ],
+    "en": "I drink a glass of milk every morning.",
+    "why": "Use 本 for books, 杯 for drinks served in a cup and 张 for flat things like tickets or paper; the general 个 is wrong with these nouns."
+   },
+   {
+    "s": "墙上有一___地图。",
+    "a": "张",
+    "o": [
+     "个",
+     "杯",
+     "张",
+     "本"
+    ],
+    "en": "There is a map on the wall.",
+    "why": "Use 本 for books, 杯 for drinks served in a cup and 张 for flat things like tickets or paper; the general 个 is wrong with these nouns."
+   },
+   {
+    "s": "她送了我一___照片。",
+    "a": "张",
+    "o": [
+     "个",
+     "杯",
+     "本",
+     "张"
+    ],
+    "en": "She gave me a photo.",
+    "why": "Use 本 for books, 杯 for drinks served in a cup and 张 for flat things like tickets or paper; the general 个 is wrong with these nouns."
+   },
+   {
+    "s": "我昨天看了一___小说。",
+    "a": "本",
+    "o": [
+     "杯",
+     "张",
+     "个",
+     "本"
+    ],
+    "en": "I read a novel yesterday.",
+    "why": "Use 本 for books, 杯 for drinks served in a cup and 张 for flat things like tickets or paper; the general 个 is wrong with these nouns."
+   },
+   {
+    "s": "你想喝几___茶？",
+    "a": "杯",
+    "o": [
+     "个",
+     "杯",
+     "本",
+     "张"
+    ],
+    "en": "How many cups of tea do you want to drink?",
+    "why": "Use 本 for books, 杯 for drinks served in a cup and 张 for flat things like tickets or paper; the general 个 is wrong with these nouns."
+   },
+   {
+    "s": "请给我两___纸。",
+    "a": "张",
+    "o": [
+     "个",
+     "张",
+     "杯",
+     "本"
+    ],
+    "en": "Please give me two sheets of paper.",
+    "why": "Use 本 for books, 杯 for drinks served in a cup and 张 for flat things like tickets or paper; the general 个 is wrong with these nouns."
+   }
+  ],
+  "numbers-one-to-hundred": [
+   {
+    "s": "二十加三十是___。",
+    "a": "五十",
+    "o": [
+     "二十三",
+     "五十五",
+     "五十",
+     "三十二"
+    ],
+    "en": "Twenty plus thirty is fifty.",
+    "why": "Chinese numbers from twenty to ninety-nine are built as tens digit + 十 + units digit, and one hundred is 一百, so the answer follows this pattern."
+   },
+   {
+    "s": "七十减五是___。",
+    "a": "六十五",
+    "o": [
+     "六十五",
+     "五十六",
+     "六十",
+     "七十五"
+    ],
+    "en": "Seventy minus five is sixty-five.",
+    "why": "Chinese numbers from twenty to ninety-nine are built as tens digit + 十 + units digit, and one hundred is 一百, so the answer follows this pattern."
+   },
+   {
+    "s": "一、二、三、四、五、六、七，下一个数字是___。",
+    "a": "八",
+    "o": [
+     "六",
+     "七",
+     "九",
+     "八"
+    ],
+    "en": "One, two, three, four, five, six, seven; the next number is eight.",
+    "why": "Chinese numbers from twenty to ninety-nine are built as tens digit + 十 + units digit, and one hundred is 一百, so the answer follows this pattern."
+   },
+   {
+    "s": "九十九的下一个数字是___。",
+    "a": "一百",
+    "o": [
+     "一十",
+     "百一",
+     "九百",
+     "一百"
+    ],
+    "en": "The number after ninety-nine is one hundred.",
+    "why": "Chinese numbers from twenty to ninety-nine are built as tens digit + 十 + units digit, and one hundred is 一百, so the answer follows this pattern."
+   },
+   {
+    "s": "十九的下一个数字是___。",
+    "a": "二十",
+    "o": [
+     "二一",
+     "二零",
+     "十十",
+     "二十"
+    ],
+    "en": "The number after nineteen is twenty.",
+    "why": "Chinese numbers from twenty to ninety-nine are built as tens digit + 十 + units digit, and one hundred is 一百, so the answer follows this pattern."
+   },
+   {
+    "s": "五十五加十是___。",
+    "a": "六十五",
+    "o": [
+     "六十六",
+     "六十",
+     "六十五",
+     "五十六"
+    ],
+    "en": "Fifty-five plus ten is sixty-five.",
+    "why": "Chinese numbers from twenty to ninety-nine are built as tens digit + 十 + units digit, and one hundred is 一百, so the answer follows this pattern."
+   },
+   {
+    "s": "六十六减六是___。",
+    "a": "六十",
+    "o": [
+     "六零",
+     "六",
+     "六十",
+     "六十六"
+    ],
+    "en": "Sixty-six minus six is sixty.",
+    "why": "Chinese numbers from twenty to ninety-nine are built as tens digit + 十 + units digit, and one hundred is 一百, so the answer follows this pattern."
+   },
+   {
+    "s": "一百减十是___。",
+    "a": "九十",
+    "o": [
+     "十九",
+     "九百",
+     "九十",
+     "九零"
+    ],
+    "en": "One hundred minus ten is ninety.",
+    "why": "Chinese numbers from twenty to ninety-nine are built as tens digit + 十 + units digit, and one hundred is 一百, so the answer follows this pattern."
+   },
+   {
+    "s": "四个星期有二十___天。",
+    "a": "八",
+    "o": [
+     "八",
+     "九",
+     "七",
+     "六"
+    ],
+    "en": "Four weeks have twenty-eight days.",
+    "why": "Chinese numbers from twenty to ninety-nine are built as tens digit + 十 + units digit, and one hundred is 一百, so the answer follows this pattern."
+   },
+   {
+    "s": "三十加三是___。",
+    "a": "三十三",
+    "o": [
+     "三三",
+     "三十",
+     "三百三",
+     "三十三"
+    ],
+    "en": "Thirty plus three is thirty-three.",
+    "why": "Chinese numbers from twenty to ninety-nine are built as tens digit + 十 + units digit, and one hundred is 一百, so the answer follows this pattern."
+   }
+  ],
+  "liang-two-counting": [
+   {
+    "s": "我有___个哥哥。",
+    "a": "两",
+    "o": [
+     "双",
+     "两",
+     "二",
+     "俩"
+    ],
+    "en": "I have two older brothers.",
+    "why": "Before a measure word, the number two is said 两 rather than 二, so 两 is correct while 二, 俩 and 双 do not fit before these measure words."
+   },
+   {
+    "s": "请给我___杯水。",
+    "a": "两",
+    "o": [
+     "两",
+     "俩",
+     "双",
+     "二"
+    ],
+    "en": "Please give me two glasses of water.",
+    "why": "Before a measure word, the number two is said 两 rather than 二, so 两 is correct while 二, 俩 and 双 do not fit before these measure words."
+   },
+   {
+    "s": "他买了___本书。",
+    "a": "两",
+    "o": [
+     "二",
+     "两",
+     "双",
+     "俩"
+    ],
+    "en": "He bought two books.",
+    "why": "Before a measure word, the number two is said 两 rather than 二, so 两 is correct while 二, 俩 and 双 do not fit before these measure words."
+   },
+   {
+    "s": "教室里有___张桌子。",
+    "a": "两",
+    "o": [
+     "双",
+     "两",
+     "俩",
+     "二"
+    ],
+    "en": "There are two tables in the classroom.",
+    "why": "Before a measure word, the number two is said 两 rather than 二, so 两 is correct while 二, 俩 and 双 do not fit before these measure words."
+   },
+   {
+    "s": "我家有___只小猫。",
+    "a": "两",
+    "o": [
+     "双",
+     "二",
+     "两",
+     "俩"
+    ],
+    "en": "My family has two kittens.",
+    "why": "Before a measure word, the number two is said 两 rather than 二, so 两 is correct while 二, 俩 and 双 do not fit before these measure words."
+   },
+   {
+    "s": "我们坐了___个小时的车。",
+    "a": "两",
+    "o": [
+     "两",
+     "俩",
+     "二",
+     "双"
+    ],
+    "en": "We rode in the car for two hours.",
+    "why": "Before a measure word, the number two is said 两 rather than 二, so 两 is correct while 二, 俩 and 双 do not fit before these measure words."
+   },
+   {
+    "s": "桌子上有___瓶水。",
+    "a": "两",
+    "o": [
+     "二",
+     "俩",
+     "两",
+     "双"
+    ],
+    "en": "There are two bottles of water on the table.",
+    "why": "Before a measure word, the number two is said 两 rather than 二, so 两 is correct while 二, 俩 and 双 do not fit before these measure words."
+   },
+   {
+    "s": "他有___个姐姐，一个在北京。",
+    "a": "两",
+    "o": [
+     "俩",
+     "二",
+     "双",
+     "两"
+    ],
+    "en": "He has two older sisters, one of whom is in Beijing.",
+    "why": "Before a measure word, the number two is said 两 rather than 二, so 两 is correct while 二, 俩 and 双 do not fit before these measure words."
+   },
+   {
+    "s": "你要几杯？我要___杯。",
+    "a": "两",
+    "o": [
+     "双",
+     "二",
+     "两",
+     "俩"
+    ],
+    "en": "How many cups do you want? I want two cups.",
+    "why": "Before a measure word, the number two is said 两 rather than 二, so 两 is correct while 二, 俩 and 双 do not fit before these measure words."
+   },
+   {
+    "s": "我想买___件衣服。",
+    "a": "两",
+    "o": [
+     "二",
+     "俩",
+     "双",
+     "两"
+    ],
+    "en": "I want to buy two pieces of clothing.",
+    "why": "Before a measure word, the number two is said 两 rather than 二, so 两 is correct while 二, 俩 and 双 do not fit before these measure words."
+   }
+  ],
+  "dates-and-weekdays": [
+   {
+    "s": "今天是十月五___。",
+    "a": "号",
+    "o": [
+     "号",
+     "年",
+     "天",
+     "点"
+    ],
+    "en": "Today is October fifth.",
+    "why": "Dates go from the largest unit to the smallest as 月 + 号, and weekdays are 星期 plus the number, so the blank must follow that order and counting."
+   },
+   {
+    "s": "今天是星期二，明天是星期___。",
+    "a": "三",
+    "o": [
+     "三",
+     "一",
+     "二",
+     "四"
+    ],
+    "en": "Today is Tuesday, so tomorrow is Wednesday.",
+    "why": "Dates go from the largest unit to the smallest as 月 + 号, and weekdays are 星期 plus the number, so the blank must follow that order and counting."
+   },
+   {
+    "s": "一年有十二个___。",
+    "a": "月",
+    "o": [
+     "月",
+     "星期",
+     "号",
+     "天"
+    ],
+    "en": "A year has twelve months.",
+    "why": "Dates go from the largest unit to the smallest as 月 + 号, and weekdays are 星期 plus the number, so the blank must follow that order and counting."
+   },
+   {
+    "s": "昨天是星期四，今天是星期___。",
+    "a": "五",
+    "o": [
+     "六",
+     "五",
+     "四",
+     "三"
+    ],
+    "en": "Yesterday was Thursday, so today is Friday.",
+    "why": "Dates go from the largest unit to the smallest as 月 + 号, and weekdays are 星期 plus the number, so the blank must follow that order and counting."
+   },
+   {
+    "s": "你的生日是几月几___？",
+    "a": "号",
+    "o": [
+     "天",
+     "点",
+     "号",
+     "年"
+    ],
+    "en": "What month and day is your birthday?",
+    "why": "Dates go from the largest unit to the smallest as 月 + 号, and weekdays are 星期 plus the number, so the blank must follow that order and counting."
+   },
+   {
+    "s": "今天是十二月十三___。",
+    "a": "号",
+    "o": [
+     "点",
+     "号",
+     "个",
+     "岁"
+    ],
+    "en": "Today is December 13th.",
+    "why": "Dates go from the largest unit to the smallest as 月 + 号, so the day of the month takes 号, not 点 (o'clock)."
+   },
+   {
+    "s": "今天是星期日，明天是星期___。",
+    "a": "一",
+    "o": [
+     "天",
+     "二",
+     "日",
+     "一"
+    ],
+    "en": "Today is Sunday, so tomorrow is Monday.",
+    "why": "Dates go from the largest unit to the smallest as 月 + 号, and weekdays are 星期 plus the number, so the blank must follow that order and counting."
+   },
+   {
+    "s": "他是五月二十号出生的，所以他的生日在___月。",
+    "a": "五",
+    "o": [
+     "号",
+     "二十",
+     "二",
+     "五"
+    ],
+    "en": "He was born on May twentieth, so his birthday is in May.",
+    "why": "Dates go from the largest unit to the smallest as 月 + 号, and weekdays are 星期 plus the number, so the blank must follow that order and counting."
+   },
+   {
+    "s": "今天是星期三，前天是星期___。",
+    "a": "一",
+    "o": [
+     "二",
+     "四",
+     "三",
+     "一"
+    ],
+    "en": "Today is Wednesday, so the day before yesterday was Monday.",
+    "why": "Dates go from the largest unit to the smallest as 月 + 号, and weekdays are 星期 plus the number, so the blank must follow that order and counting."
+   },
+   {
+    "s": "今天是九月九号，明天是九月___号。",
+    "a": "十",
+    "o": [
+     "八",
+     "二",
+     "九",
+     "十"
+    ],
+    "en": "Today is September ninth, so tomorrow is September tenth.",
+    "why": "Dates go from the largest unit to the smallest as 月 + 号, and weekdays are 星期 plus the number, so the blank must follow that order and counting."
+   }
+  ],
+  "clock-time-expressions": [
+   {
+    "s": "现在是八___，我们去上课。",
+    "a": "点",
+    "o": [
+     "天",
+     "点",
+     "分",
+     "号"
+    ],
+    "en": "It is eight o'clock now; let's go to class.",
+    "why": "Clock time is said with 点 for the hour, 分 for minutes and 半 for half past, so each blank takes the one word that fits that slot."
+   },
+   {
+    "s": "现在是三点___，我们去吃饭吧。",
+    "a": "半",
+    "o": [
+     "号",
+     "个",
+     "点",
+     "半"
+    ],
+    "en": "It is half past three now; let's go eat.",
+    "why": "Clock time is said with 点 for the hour, 分 for minutes and 半 for half past, so each blank takes the one word that fits that slot."
+   },
+   {
+    "s": "现在是十点二十___。",
+    "a": "分",
+    "o": [
+     "半",
+     "分",
+     "点",
+     "号"
+    ],
+    "en": "It is ten twenty now.",
+    "why": "Clock time is said with 点 for the hour, 分 for minutes and 半 for half past, so each blank takes the one word that fits that slot."
+   },
+   {
+    "s": "他每天早上六___起床。",
+    "a": "点",
+    "o": [
+     "号",
+     "半",
+     "分",
+     "点"
+    ],
+    "en": "He gets up at six every morning.",
+    "why": "Clock time is said with 点 for the hour, 分 for minutes and 半 for half past, so each blank takes the one word that fits that slot."
+   },
+   {
+    "s": "现在是九点十___分。",
+    "a": "五",
+    "o": [
+     "五",
+     "半",
+     "个",
+     "点"
+    ],
+    "en": "It is nine fifteen now.",
+    "why": "Clock time is said with 点 for the hour, 分 for minutes and 半 for half past, so each blank takes the one word that fits that slot."
+   },
+   {
+    "s": "下午五点___，我们一起回家。",
+    "a": "半",
+    "o": [
+     "号",
+     "年",
+     "半",
+     "点"
+    ],
+    "en": "At half past five in the afternoon, we will go home together.",
+    "why": "Clock time is said with 点 for the hour, 分 for minutes and 半 for half past, so each blank takes the one word that fits that slot."
+   },
+   {
+    "s": "现在十二___，该吃午饭了。",
+    "a": "点",
+    "o": [
+     "半",
+     "点",
+     "分",
+     "号"
+    ],
+    "en": "It is twelve o'clock now; time for lunch.",
+    "why": "Clock time is said with 点 for the hour, 分 for minutes and 半 for half past, so each blank takes the one word that fits that slot."
+   },
+   {
+    "s": "现在是七点四十___，快点走！",
+    "a": "分",
+    "o": [
+     "分",
+     "点",
+     "号",
+     "半"
+    ],
+    "en": "It is seven forty now; hurry up!",
+    "why": "Clock time is said with 点 for the hour, 分 for minutes and 半 for half past, so each blank takes the one word that fits that slot."
+   },
+   {
+    "s": "电影八点开始，现在才七点___。",
+    "a": "半",
+    "o": [
+     "号",
+     "个",
+     "分",
+     "半"
+    ],
+    "en": "The movie starts at eight, and it is only half past seven now.",
+    "why": "Clock time is said with 点 for the hour, 分 for minutes and 半 for half past, so each blank takes the one word that fits that slot."
+   },
+   {
+    "s": "现在几___几分？",
+    "a": "点",
+    "o": [
+     "号",
+     "天",
+     "半",
+     "点"
+    ],
+    "en": "What time is it now?",
+    "why": "Clock time is said with 点 for the hour, 分 for minutes and 半 for half past, so each blank takes the one word that fits that slot."
+   }
+  ],
+  "hen-adjective-predicate": [
+   {
+    "s": "这个菜___好吃。",
+    "a": "很",
+    "o": [
+     "是",
+     "有",
+     "很",
+     "在"
+    ],
+    "en": "This dish is delicious.",
+    "why": "A simple adjective used as a predicate normally takes 很 before it, whereas 是, 在 and 有 cannot link a subject directly to an adjective like this."
+   },
+   {
+    "s": "我的房间___小。",
+    "a": "很",
+    "o": [
+     "在",
+     "有",
+     "是",
+     "很"
+    ],
+    "en": "My room is small.",
+    "why": "A simple adjective used as a predicate normally takes 很 before it, whereas 是, 在 and 有 cannot link a subject directly to an adjective like this."
+   },
+   {
+    "s": "他___忙，没有时间。",
+    "a": "很",
+    "o": [
+     "有",
+     "很",
+     "在",
+     "是"
+    ],
+    "en": "He is very busy and has no time.",
+    "why": "A simple adjective used as a predicate normally takes 很 before it, whereas 是, 在 and 有 cannot link a subject directly to an adjective like this."
+   },
+   {
+    "s": "今天天气___好。",
+    "a": "很",
+    "o": [
+     "有",
+     "是",
+     "在",
+     "很"
+    ],
+    "en": "The weather is very nice today.",
+    "why": "A simple adjective used as a predicate normally takes 很 before it, whereas 是, 在 and 有 cannot link a subject directly to an adjective like this."
+   },
+   {
+    "s": "这本书___贵。",
+    "a": "很",
+    "o": [
+     "很",
+     "有",
+     "在",
+     "是"
+    ],
+    "en": "This book is very expensive.",
+    "why": "A simple adjective used as a predicate normally takes 很 before it, whereas 是, 在 and 有 cannot link a subject directly to an adjective like this."
+   },
+   {
+    "s": "我弟弟___高。",
+    "a": "很",
+    "o": [
+     "在",
+     "很",
+     "是",
+     "有"
+    ],
+    "en": "My younger brother is very tall.",
+    "why": "A simple adjective used as a predicate normally takes 很 before it, whereas 是, 在 and 有 cannot link a subject directly to an adjective like this."
+   },
+   {
+    "s": "北京的冬天___冷。",
+    "a": "很",
+    "o": [
+     "有",
+     "在",
+     "是",
+     "很"
+    ],
+    "en": "Winter in Beijing is very cold.",
+    "why": "A simple adjective used as a predicate normally takes 很 before it, whereas 是, 在 and 有 cannot link a subject directly to an adjective like this."
+   },
+   {
+    "s": "她的汉语___好。",
+    "a": "很",
+    "o": [
+     "有",
+     "在",
+     "很",
+     "是"
+    ],
+    "en": "Her Chinese is very good.",
+    "why": "A simple adjective used as a predicate normally takes 很 before it, whereas 是, 在 and 有 cannot link a subject directly to an adjective like this."
+   },
+   {
+    "s": "我今天___累，想早点睡觉。",
+    "a": "很",
+    "o": [
+     "很",
+     "有",
+     "在",
+     "是"
+    ],
+    "en": "I am very tired today and want to sleep early.",
+    "why": "A simple adjective used as a predicate normally takes 很 before it, whereas 是, 在 and 有 cannot link a subject directly to an adjective like this."
+   },
+   {
+    "s": "这家饭馆的人___多。",
+    "a": "很",
+    "o": [
+     "很",
+     "是",
+     "在",
+     "有"
+    ],
+    "en": "There are a lot of people at this restaurant.",
+    "why": "A simple adjective used as a predicate normally takes 很 before it, whereas 是, 在 and 有 cannot link a subject directly to an adjective like this."
+   }
+  ],
+  "ye-also": [
+   {
+    "s": "我喜欢茶，她___喜欢茶。",
+    "a": "也",
+    "o": [
+     "在",
+     "和",
+     "也",
+     "的"
+    ],
+    "en": "I like tea, and she likes tea too.",
+    "why": "Here 也 means 'also' and must stand right before the verb, after the subject, to say someone does the same thing."
+   },
+   {
+    "s": "你是老师，我___是老师。",
+    "a": "也",
+    "o": [
+     "在",
+     "的",
+     "也",
+     "和"
+    ],
+    "en": "You are a teacher, and I am a teacher too.",
+    "why": "Here 也 means 'also' and must stand right before the verb, after the subject, to say someone does the same thing."
+   },
+   {
+    "s": "今天很冷，明天___很冷。",
+    "a": "也",
+    "o": [
+     "在",
+     "的",
+     "和",
+     "也"
+    ],
+    "en": "Today is very cold, and tomorrow will be cold too.",
+    "why": "Here 也 means 'also' and must stand right before the verb, after the subject, to say someone does the same thing."
+   },
+   {
+    "s": "他会说英语，他___会说法语。",
+    "a": "也",
+    "o": [
+     "和",
+     "的",
+     "也",
+     "在"
+    ],
+    "en": "He can speak English, and he can also speak French.",
+    "why": "Here 也 means 'also' and must stand right before the verb, after the subject, to say someone does the same thing."
+   },
+   {
+    "s": "我去商店，妈妈___去商店。",
+    "a": "也",
+    "o": [
+     "在",
+     "和",
+     "的",
+     "也"
+    ],
+    "en": "I am going to the store, and Mom is going too.",
+    "why": "Here 也 means 'also' and must stand right before the verb, after the subject, to say someone does the same thing."
+   },
+   {
+    "s": "这个苹果很好吃，那个___很好吃。",
+    "a": "也",
+    "o": [
+     "和",
+     "的",
+     "也",
+     "吗"
+    ],
+    "en": "This apple is delicious, and that one is delicious too.",
+    "why": "Here 也 means 'also' and must stand right before the verb, after the subject, to say someone does the same thing."
+   },
+   {
+    "s": "我不去，他___不去。",
+    "a": "也",
+    "o": [
+     "也",
+     "着",
+     "和",
+     "的"
+    ],
+    "en": "I am not going, and he is not going either.",
+    "why": "也 goes before the negation 不 and the verb, and it is the word for 'also' or 'either' in a negative sentence too."
+   },
+   {
+    "s": "你好吗？——我很好，你___好吗？",
+    "a": "也",
+    "o": [
+     "的",
+     "和",
+     "也",
+     "在"
+    ],
+    "en": "How are you? I am fine, are you fine too?",
+    "why": "Here 也 means 'also' and must stand right before the verb, after the subject, to say someone does the same thing."
+   },
+   {
+    "s": "弟弟爱看书，姐姐___爱看书。",
+    "a": "也",
+    "o": [
+     "也",
+     "的",
+     "吗",
+     "和"
+    ],
+    "en": "Younger brother loves reading, and older sister loves reading too.",
+    "why": "Here 也 means 'also' and must stand right before the verb, after the subject, to say someone does the same thing."
+   },
+   {
+    "s": "她是我的朋友，他___是我的朋友。",
+    "a": "也",
+    "o": [
+     "的",
+     "也",
+     "和",
+     "吗"
+    ],
+    "en": "She is my friend, and he is my friend too.",
+    "why": "Here 也 means 'also' and must stand right before the verb, after the subject, to say someone does the same thing."
+   }
+  ],
+  "dou-all": [
+   {
+    "s": "我们___是学生。",
+    "a": "都",
+    "o": [
+     "个",
+     "的",
+     "和",
+     "都"
+    ],
+    "en": "We are all students.",
+    "why": "都 means 'all' or 'both' and goes before the verb or adjective, summing up a plural subject or a group of things mentioned earlier."
+   },
+   {
+    "s": "他们___住在北京。",
+    "a": "都",
+    "o": [
+     "个",
+     "的",
+     "都",
+     "和"
+    ],
+    "en": "They all live in Beijing.",
+    "why": "都 means 'all' or 'both' and goes before the verb or adjective, summing up a plural subject or a group of things mentioned earlier."
+   },
+   {
+    "s": "这些菜___很好吃。",
+    "a": "都",
+    "o": [
+     "个",
+     "和",
+     "的",
+     "都"
+    ],
+    "en": "These dishes are all delicious.",
+    "why": "都 means 'all' or 'both' and goes before the verb or adjective, summing up a plural subject or a group of things mentioned earlier."
+   },
+   {
+    "s": "孩子们___喜欢吃苹果。",
+    "a": "都",
+    "o": [
+     "的",
+     "和",
+     "都",
+     "个"
+    ],
+    "en": "The children all like to eat apples.",
+    "why": "都 means 'all' or 'both' and goes before the verb or adjective, summing up a plural subject or a group of things mentioned earlier."
+   },
+   {
+    "s": "我和他___不会游泳。",
+    "a": "都",
+    "o": [
+     "个",
+     "的",
+     "和",
+     "都"
+    ],
+    "en": "Neither he nor I can swim.",
+    "why": "都 sums up the two people joined by 和 before the verb; with the negative 不 it gives the meaning 'both... not'."
+   },
+   {
+    "s": "每天我___喝茶。",
+    "a": "都",
+    "o": [
+     "的",
+     "都",
+     "和",
+     "个"
+    ],
+    "en": "I drink tea every day.",
+    "why": "都 follows words meaning 'every' such as 每天 and goes before the verb to say it holds in every case."
+   },
+   {
+    "s": "我的朋友们___是中国人。",
+    "a": "都",
+    "o": [
+     "个",
+     "都",
+     "和",
+     "的"
+    ],
+    "en": "My friends are all Chinese.",
+    "why": "都 means 'all' or 'both' and goes before the verb or adjective, summing up a plural subject or a group of things mentioned earlier."
+   },
+   {
+    "s": "她买的书___很便宜。",
+    "a": "都",
+    "o": [
+     "和",
+     "个",
+     "吗",
+     "都"
+    ],
+    "en": "The books she bought are all cheap.",
+    "why": "都 means 'all' or 'both' and goes before the verb or adjective, summing up a plural subject or a group of things mentioned earlier."
+   },
+   {
+    "s": "老师和学生___在教室里。",
+    "a": "都",
+    "o": [
+     "个",
+     "都",
+     "和",
+     "的"
+    ],
+    "en": "The teacher and the students are all in the classroom.",
+    "why": "都 means 'all' or 'both' and goes before the verb or adjective, summing up a plural subject or a group of things mentioned earlier."
+   },
+   {
+    "s": "这两个人我___认识。",
+    "a": "都",
+    "o": [
+     "都",
+     "个",
+     "和",
+     "的"
+    ],
+    "en": "I know both of these two people.",
+    "why": "都 comes before the verb and refers back to the plural noun phrase, even when that phrase is moved to the front."
+   }
+  ],
+  "xiang-want-to": [
+   {
+    "s": "我___喝一杯茶。",
+    "a": "想",
+    "o": [
+     "个",
+     "吗",
+     "想",
+     "很"
+    ],
+    "en": "I want to drink a cup of tea.",
+    "why": "想 goes directly before a verb to say what someone wants to do or would like to do."
+   },
+   {
+    "s": "你___吃什么？",
+    "a": "想",
+    "o": [
+     "想",
+     "个",
+     "着",
+     "很"
+    ],
+    "en": "What do you want to eat?",
+    "why": "想 goes directly before a verb to say what someone wants to do or would like to do."
+   },
+   {
+    "s": "他___去北京工作。",
+    "a": "想",
+    "o": [
+     "吗",
+     "很",
+     "个",
+     "想"
+    ],
+    "en": "He wants to go to Beijing to work.",
+    "why": "想 goes directly before a verb to say what someone wants to do or would like to do."
+   },
+   {
+    "s": "我们___看电影。",
+    "a": "想",
+    "o": [
+     "很",
+     "个",
+     "想",
+     "吗"
+    ],
+    "en": "We want to watch a movie.",
+    "why": "想 goes directly before a verb to say what someone wants to do or would like to do."
+   },
+   {
+    "s": "妈妈___买一件新衣服。",
+    "a": "想",
+    "o": [
+     "想",
+     "个",
+     "很",
+     "吗"
+    ],
+    "en": "Mom wants to buy a new piece of clothing.",
+    "why": "想 goes directly before a verb to say what someone wants to do or would like to do."
+   },
+   {
+    "s": "你___学中文吗？",
+    "a": "想",
+    "o": [
+     "很",
+     "个",
+     "想",
+     "着"
+    ],
+    "en": "Do you want to study Chinese?",
+    "why": "想 goes directly before a verb to say what someone wants to do or would like to do."
+   },
+   {
+    "s": "小明___和朋友打球。",
+    "a": "想",
+    "o": [
+     "吗",
+     "很",
+     "个",
+     "想"
+    ],
+    "en": "Xiaoming wants to play ball with his friends.",
+    "why": "想 goes directly before a verb to say what someone wants to do or would like to do."
+   },
+   {
+    "s": "她不___回家。",
+    "a": "想",
+    "o": [
+     "想",
+     "很",
+     "了",
+     "个"
+    ],
+    "en": "She does not want to go home.",
+    "why": "The negative form puts 不 before 想, so 不想 plus a verb means 'does not want to do something'."
+   },
+   {
+    "s": "周末你___做什么？",
+    "a": "想",
+    "o": [
+     "很",
+     "个",
+     "着",
+     "想"
+    ],
+    "en": "What do you want to do on the weekend?",
+    "why": "想 goes directly before a verb to say what someone wants to do or would like to do."
+   },
+   {
+    "s": "我很___去那个公园看看。",
+    "a": "想",
+    "o": [
+     "个",
+     "想",
+     "了",
+     "是"
+    ],
+    "en": "I really want to go and take a look at that park.",
+    "why": "想 can take 很 before it, giving 很想 plus a verb for 'really want to'."
+   }
+  ],
+  "yao-want-need": [
+   {
+    "s": "服务员，我___一杯咖啡。",
+    "a": "要",
+    "o": [
+     "是",
+     "想",
+     "要",
+     "在"
+    ],
+    "en": "Waiter, I would like a cup of coffee.",
+    "why": "When asking for a thing, 要 comes before a noun and means 'want' or 'would like'; 想 cannot take a plain noun in this way."
+   },
+   {
+    "s": "明天我___去上海。",
+    "a": "要",
+    "o": [
+     "吗",
+     "的",
+     "了",
+     "要"
+    ],
+    "en": "I am going to Shanghai tomorrow.",
+    "why": "要 before a verb also says what someone is going to do, so 要去 means 'is going to go'."
+   },
+   {
+    "s": "我___两个面包。",
+    "a": "要",
+    "o": [
+     "是",
+     "要",
+     "会",
+     "想"
+    ],
+    "en": "I would like two loaves of bread.",
+    "why": "When asking for a thing, 要 comes before a noun and means 'want' or 'would like'; 想 cannot take a plain noun in this way."
+   },
+   {
+    "s": "他___一碗米饭。",
+    "a": "要",
+    "o": [
+     "会",
+     "要",
+     "是",
+     "想"
+    ],
+    "en": "He wants a bowl of rice.",
+    "why": "When asking for a thing, 要 comes before a noun and means 'want' or 'would like'; 想 cannot take a plain noun in this way."
+   },
+   {
+    "s": "我们___三张票。",
+    "a": "要",
+    "o": [
+     "想",
+     "会",
+     "是",
+     "要"
+    ],
+    "en": "We need three tickets.",
+    "why": "When asking for a thing, 要 comes before a noun and means 'want' or 'would like'; 想 cannot take a plain noun in this way."
+   },
+   {
+    "s": "你们___茶还是咖啡？",
+    "a": "要",
+    "o": [
+     "想",
+     "要",
+     "在",
+     "是"
+    ],
+    "en": "Would you like tea or coffee?",
+    "why": "When asking for a thing, 要 comes before a noun and means 'want' or 'would like'; 想 cannot take a plain noun in this way."
+   },
+   {
+    "s": "妈妈___一斤苹果。",
+    "a": "要",
+    "o": [
+     "想",
+     "是",
+     "要",
+     "会"
+    ],
+    "en": "Mom wants one jin of apples.",
+    "why": "When asking for a thing, 要 comes before a noun and means 'want' or 'would like'; 想 cannot take a plain noun in this way."
+   },
+   {
+    "s": "老板，我___两斤西瓜。",
+    "a": "要",
+    "o": [
+     "是",
+     "想",
+     "会",
+     "要"
+    ],
+    "en": "Boss, I would like two jin of watermelon.",
+    "why": "When asking for a thing, 要 comes before a noun and means 'want' or 'would like'; 想 cannot take a plain noun in this way."
+   },
+   {
+    "s": "他不___这个，他要那个。",
+    "a": "要",
+    "o": [
+     "想",
+     "在",
+     "个",
+     "要"
+    ],
+    "en": "He does not want this one, he wants that one.",
+    "why": "When asking for a thing, 要 comes before a noun and means 'want' or 'would like'; 想 cannot take a plain noun in this way."
+   },
+   {
+    "s": "请给我，我___一杯水。",
+    "a": "要",
+    "o": [
+     "想",
+     "是",
+     "会",
+     "要"
+    ],
+    "en": "Please give me one, I would like a glass of water.",
+    "why": "When asking for a thing, 要 comes before a noun and means 'want' or 'would like'; 想 cannot take a plain noun in this way."
+   }
+  ],
+  "hui-learned-skill": [
+   {
+    "s": "我___做中国菜。",
+    "a": "会",
+    "o": [
+     "的",
+     "有",
+     "个",
+     "会"
+    ],
+    "en": "I can cook Chinese food.",
+    "why": "会 goes before a verb to say that someone has learned how to do something, so it fits skills such as cooking, driving or speaking."
+   },
+   {
+    "s": "他不___开车。",
+    "a": "会",
+    "o": [
+     "的",
+     "个",
+     "会",
+     "有"
+    ],
+    "en": "He cannot drive.",
+    "why": "会 goes before a verb to say that someone has learned how to do something, so it fits skills such as cooking, driving or speaking."
+   },
+   {
+    "s": "你___说英语吗？",
+    "a": "会",
+    "o": [
+     "个",
+     "的",
+     "会",
+     "有"
+    ],
+    "en": "Can you speak English?",
+    "why": "会 goes before a verb to say that someone has learned how to do something, so it fits skills such as cooking, driving or speaking."
+   },
+   {
+    "s": "我的小狗___跳舞。",
+    "a": "会",
+    "o": [
+     "有",
+     "的",
+     "会",
+     "个"
+    ],
+    "en": "My little dog can dance.",
+    "why": "会 goes before a verb to say that someone has learned how to do something, so it fits skills such as cooking, driving or speaking."
+   },
+   {
+    "s": "弟弟___骑自行车。",
+    "a": "会",
+    "o": [
+     "有",
+     "的",
+     "会",
+     "个"
+    ],
+    "en": "My younger brother can ride a bicycle.",
+    "why": "会 goes before a verb to say that someone has learned how to do something, so it fits skills such as cooking, driving or speaking."
+   },
+   {
+    "s": "她___唱很多中文歌。",
+    "a": "会",
+    "o": [
+     "了",
+     "会",
+     "的",
+     "个"
+    ],
+    "en": "She can sing many Chinese songs.",
+    "why": "会 goes before a verb to say that someone has learned how to do something, so it fits skills such as cooking, driving or speaking."
+   },
+   {
+    "s": "我妈妈___写汉字。",
+    "a": "会",
+    "o": [
+     "的",
+     "会",
+     "个",
+     "有"
+    ],
+    "en": "My mom can write Chinese characters.",
+    "why": "会 goes before a verb to say that someone has learned how to do something, so it fits skills such as cooking, driving or speaking."
+   },
+   {
+    "s": "你们___打篮球吗？",
+    "a": "会",
+    "o": [
+     "会",
+     "的",
+     "个",
+     "有"
+    ],
+    "en": "Can you all play basketball?",
+    "why": "会 goes before a verb to say that someone has learned how to do something, so it fits skills such as cooking, driving or speaking."
+   },
+   {
+    "s": "我还不___用筷子。",
+    "a": "会",
+    "o": [
+     "有",
+     "会",
+     "个",
+     "的"
+    ],
+    "en": "I still cannot use chopsticks.",
+    "why": "会 goes before a verb to say that someone has learned how to do something, so it fits skills such as cooking, driving or speaking."
+   },
+   {
+    "s": "他___说一点儿法语。",
+    "a": "会",
+    "o": [
+     "个",
+     "有",
+     "会",
+     "的"
+    ],
+    "en": "He can speak a little French.",
+    "why": "会 goes before a verb to say that someone has learned how to do something, so it fits skills such as cooking, driving or speaking."
+   }
+  ],
+  "neng-ability-permission": [
+   {
+    "s": "这儿___坐吗？",
+    "a": "能",
+    "o": [
+     "是",
+     "会",
+     "能",
+     "个"
+    ],
+    "en": "Can I sit here?",
+    "why": "能 goes before a verb to ask whether something is possible or allowed, or to say whether circumstances let someone do it."
+   },
+   {
+    "s": "明天你___来吗？",
+    "a": "能",
+    "o": [
+     "个",
+     "能",
+     "是",
+     "的"
+    ],
+    "en": "Can you come tomorrow?",
+    "why": "能 goes before a verb to ask whether something is possible or allowed, or to say whether circumstances let someone do it."
+   },
+   {
+    "s": "我头疼，今天不___上班。",
+    "a": "能",
+    "o": [
+     "了",
+     "能",
+     "的",
+     "个"
+    ],
+    "en": "I have a headache and cannot go to work today.",
+    "why": "能 goes before a verb to ask whether something is possible or allowed, or to say whether circumstances let someone do it."
+   },
+   {
+    "s": "请问，我___用一下你的笔吗？",
+    "a": "能",
+    "o": [
+     "的",
+     "了",
+     "个",
+     "能"
+    ],
+    "en": "Excuse me, may I use your pen for a moment?",
+    "why": "能 goes before a verb to ask whether something is possible or allowed, or to say whether circumstances let someone do it."
+   },
+   {
+    "s": "这里不___抽烟。",
+    "a": "能",
+    "o": [
+     "个",
+     "的",
+     "能",
+     "了"
+    ],
+    "en": "You may not smoke here.",
+    "why": "能 goes before a verb to ask whether something is possible or allowed, or to say whether circumstances let someone do it."
+   },
+   {
+    "s": "你___帮我一个忙吗？",
+    "a": "能",
+    "o": [
+     "的",
+     "个",
+     "了",
+     "能"
+    ],
+    "en": "Can you do me a favor?",
+    "why": "能 goes before a verb to ask whether something is possible or allowed, or to say whether circumstances let someone do it."
+   },
+   {
+    "s": "他的腿坏了，不___走路。",
+    "a": "能",
+    "o": [
+     "个",
+     "的",
+     "了",
+     "能"
+    ],
+    "en": "His leg is broken, so he cannot walk.",
+    "why": "能 goes before a verb to ask whether something is possible or allowed, or to say whether circumstances let someone do it."
+   },
+   {
+    "s": "现在很晚了，你___回家吗？",
+    "a": "能",
+    "o": [
+     "能",
+     "了",
+     "的",
+     "个"
+    ],
+    "en": "It is very late now, can you get home?",
+    "why": "能 goes before a verb to ask whether something is possible or allowed, or to say whether circumstances let someone do it."
+   },
+   {
+    "s": "我今天太忙，不___去看电影。",
+    "a": "能",
+    "o": [
+     "能",
+     "了",
+     "个",
+     "的"
+    ],
+    "en": "I am too busy today and cannot go to the movies.",
+    "why": "能 goes before a verb to ask whether something is possible or allowed, or to say whether circumstances let someone do it."
+   },
+   {
+    "s": "你___说得慢一点儿吗？",
+    "a": "能",
+    "o": [
+     "能",
+     "的",
+     "是",
+     "个"
+    ],
+    "en": "Could you speak a little more slowly?",
+    "why": "能 goes before a verb to ask whether something is possible or allowed, or to say whether circumstances let someone do it."
+   }
+  ],
+  "le-completed-action": [
+   {
+    "s": "我昨天买___一本书。",
+    "a": "了",
+    "o": [
+     "吗",
+     "的",
+     "在",
+     "了"
+    ],
+    "en": "I bought a book yesterday.",
+    "why": "了 comes right after the verb, before the object, to show that the action has been completed."
+   },
+   {
+    "s": "他喝___三杯水。",
+    "a": "了",
+    "o": [
+     "的",
+     "吗",
+     "着",
+     "了"
+    ],
+    "en": "He drank three glasses of water.",
+    "why": "了 comes right after the verb, before the object, to show that the action has been completed."
+   },
+   {
+    "s": "我们看___一个电影。",
+    "a": "了",
+    "o": [
+     "着",
+     "了",
+     "吗",
+     "的"
+    ],
+    "en": "We watched a movie.",
+    "why": "了 comes right after the verb, before the object, to show that the action has been completed."
+   },
+   {
+    "s": "妈妈做___很多菜。",
+    "a": "了",
+    "o": [
+     "的",
+     "吗",
+     "着",
+     "了"
+    ],
+    "en": "Mom cooked many dishes.",
+    "why": "了 comes right after the verb, before the object, to show that the action has been completed."
+   },
+   {
+    "s": "她给___我一个苹果。",
+    "a": "了",
+    "o": [
+     "着",
+     "吗",
+     "的",
+     "了"
+    ],
+    "en": "She gave me an apple.",
+    "why": "了 comes right after the verb, before the object, to show that the action has been completed."
+   },
+   {
+    "s": "我昨天去___商店。",
+    "a": "了",
+    "o": [
+     "了",
+     "的",
+     "吗",
+     "着"
+    ],
+    "en": "I went to the store yesterday.",
+    "why": "了 comes right after the verb, before the object, to show that the action has been completed."
+   },
+   {
+    "s": "他写___一封信。",
+    "a": "了",
+    "o": [
+     "的",
+     "吗",
+     "着",
+     "了"
+    ],
+    "en": "He wrote a letter.",
+    "why": "了 comes right after the verb, before the object, to show that the action has been completed."
+   },
+   {
+    "s": "下课以后，我吃___午饭。",
+    "a": "了",
+    "o": [
+     "吗",
+     "的",
+     "着",
+     "了"
+    ],
+    "en": "After class I had lunch.",
+    "why": "了 comes right after the verb, before the object, to show that the action has been completed."
+   },
+   {
+    "s": "我学___两年中文。",
+    "a": "了",
+    "o": [
+     "的",
+     "着",
+     "吗",
+     "了"
+    ],
+    "en": "I studied Chinese for two years.",
+    "why": "了 comes right after the verb, before the object, to show that the action has been completed."
+   },
+   {
+    "s": "小明打___电话。",
+    "a": "了",
+    "o": [
+     "着",
+     "了",
+     "的",
+     "吗"
+    ],
+    "en": "Xiaoming made a phone call.",
+    "why": "了 comes right after the verb, before the object, to show that the action has been completed."
+   }
+  ],
+  "sentence-final-le-change": [
+   {
+    "s": "天黑___。",
+    "a": "了",
+    "o": [
+     "的",
+     "了",
+     "着",
+     "吗"
+    ],
+    "en": "It has gotten dark.",
+    "why": "了 at the very end of a statement shows a new situation or change, so it fits events like getting dark or becoming a student."
+   },
+   {
+    "s": "他今年十岁___。",
+    "a": "了",
+    "o": [
+     "过",
+     "了",
+     "着",
+     "吗"
+    ],
+    "en": "He is ten years old now.",
+    "why": "了 at the very end of a statement shows a new situation or change, so it fits events like getting dark or becoming a student."
+   },
+   {
+    "s": "现在是春天___。",
+    "a": "了",
+    "o": [
+     "过",
+     "吗",
+     "着",
+     "了"
+    ],
+    "en": "It is spring now.",
+    "why": "了 at the very end of a statement shows a new situation or change, so it fits events like getting dark or becoming a student."
+   },
+   {
+    "s": "我不想去___。",
+    "a": "了",
+    "o": [
+     "了",
+     "过",
+     "着",
+     "吗"
+    ],
+    "en": "I no longer want to go.",
+    "why": "了 at the very end of a statement shows a new situation or change, so it fits events like getting dark or becoming a student."
+   },
+   {
+    "s": "雨停___。",
+    "a": "了",
+    "o": [
+     "了",
+     "过",
+     "着",
+     "吗"
+    ],
+    "en": "The rain has stopped.",
+    "why": "了 at the very end of a statement shows a new situation or change, so it fits events like getting dark or becoming a student."
+   },
+   {
+    "s": "我饿___。",
+    "a": "了",
+    "o": [
+     "了",
+     "过",
+     "吗",
+     "着"
+    ],
+    "en": "I have gotten hungry.",
+    "why": "了 at the very end of a statement shows a new situation or change, so it fits events like getting dark or becoming a student."
+   },
+   {
+    "s": "他已经是大学生___。",
+    "a": "了",
+    "o": [
+     "吗",
+     "了",
+     "过",
+     "着"
+    ],
+    "en": "He is already a university student now.",
+    "why": "了 at the very end of a statement shows a new situation or change, so it fits events like getting dark or becoming a student."
+   },
+   {
+    "s": "我们现在有车___。",
+    "a": "了",
+    "o": [
+     "过",
+     "吗",
+     "着",
+     "了"
+    ],
+    "en": "We have a car now.",
+    "why": "了 at the very end of a statement shows a new situation or change, so it fits events like getting dark or becoming a student."
+   },
+   {
+    "s": "孩子长高___。",
+    "a": "了",
+    "o": [
+     "吗",
+     "了",
+     "的",
+     "着"
+    ],
+    "en": "The child has grown taller.",
+    "why": "了 at the very end of a statement shows a new situation or change, so it fits events like getting dark or becoming a student."
+   },
+   {
+    "s": "水开___。",
+    "a": "了",
+    "o": [
+     "的",
+     "吗",
+     "着",
+     "了"
+    ],
+    "en": "The water has come to a boil.",
+    "why": "了 at the very end of a statement shows a new situation or change, so it fits events like getting dark or becoming a student."
+   }
+  ],
+  "zai-progressive": [
+   {
+    "s": "他___看书。",
+    "a": "在",
+    "o": [
+     "着",
+     "吗",
+     "在",
+     "了"
+    ],
+    "en": "He is reading a book.",
+    "why": "在 placed before a verb shows that the action is in progress right now, like the English '-ing' form."
+   },
+   {
+    "s": "妈妈___做饭，你等一下。",
+    "a": "在",
+    "o": [
+     "在",
+     "吗",
+     "着",
+     "了"
+    ],
+    "en": "Mom is cooking, wait a moment.",
+    "why": "在 placed before a verb shows that the action is in progress right now, like the English '-ing' form."
+   },
+   {
+    "s": "你___做什么？",
+    "a": "在",
+    "o": [
+     "了",
+     "着",
+     "吗",
+     "在"
+    ],
+    "en": "What are you doing?",
+    "why": "在 placed before a verb shows that the action is in progress right now, like the English '-ing' form."
+   },
+   {
+    "s": "我现在___学中文。",
+    "a": "在",
+    "o": [
+     "着",
+     "了",
+     "吗",
+     "在"
+    ],
+    "en": "I am studying Chinese now.",
+    "why": "在 placed before a verb shows that the action is in progress right now, like the English '-ing' form."
+   },
+   {
+    "s": "外面___下雨。",
+    "a": "在",
+    "o": [
+     "了",
+     "着",
+     "在",
+     "吗"
+    ],
+    "en": "It is raining outside.",
+    "why": "在 placed before a verb shows that the action is in progress right now, like the English '-ing' form."
+   },
+   {
+    "s": "弟弟___玩游戏，别叫他。",
+    "a": "在",
+    "o": [
+     "了",
+     "在",
+     "着",
+     "吗"
+    ],
+    "en": "My younger brother is playing a game, do not call him.",
+    "why": "在 placed before a verb shows that the action is in progress right now, like the English '-ing' form."
+   },
+   {
+    "s": "老师___给学生上课。",
+    "a": "在",
+    "o": [
+     "了",
+     "着",
+     "吗",
+     "在"
+    ],
+    "en": "The teacher is teaching the students.",
+    "why": "在 placed before a verb shows that the action is in progress right now, like the English '-ing' form."
+   },
+   {
+    "s": "小猫___睡觉。",
+    "a": "在",
+    "o": [
+     "吗",
+     "了",
+     "在",
+     "着"
+    ],
+    "en": "The kitten is sleeping.",
+    "why": "在 placed before a verb shows that the action is in progress right now, like the English '-ing' form."
+   },
+   {
+    "s": "我给他打电话的时候，他___洗澡。",
+    "a": "在",
+    "o": [
+     "了",
+     "着",
+     "在",
+     "吗"
+    ],
+    "en": "When I called him, he was taking a shower.",
+    "why": "在 placed before a verb shows that the action is in progress right now, like the English '-ing' form."
+   },
+   {
+    "s": "他们___吃饭吗？",
+    "a": "在",
+    "o": [
+     "的",
+     "着",
+     "了",
+     "在"
+    ],
+    "en": "Are they eating?",
+    "why": "在 placed before a verb shows that the action is in progress right now, like the English '-ing' form."
+   }
+  ],
+  "he-and-gen-with": [
+   {
+    "s": "我___朋友一起去看电影。",
+    "a": "和",
+    "o": [
+     "和",
+     "的",
+     "也",
+     "在"
+    ],
+    "en": "I am going to the movies together with a friend.",
+    "why": "和 joins two nouns, while 跟 goes before a person to say who does something together with the subject."
+   },
+   {
+    "s": "桌子上有一本书___一支笔。",
+    "a": "和",
+    "o": [
+     "也",
+     "在",
+     "和",
+     "吗"
+    ],
+    "en": "On the table there are a book and a pen.",
+    "why": "和 joins two nouns, while 跟 goes before a person to say who does something together with the subject."
+   },
+   {
+    "s": "你___谁住在一起？",
+    "a": "跟",
+    "o": [
+     "在",
+     "也",
+     "跟",
+     "了"
+    ],
+    "en": "Who do you live together with?",
+    "why": "和 joins two nouns, while 跟 goes before a person to say who does something together with the subject."
+   },
+   {
+    "s": "他___妈妈商量这件事。",
+    "a": "跟",
+    "o": [
+     "在",
+     "跟",
+     "也",
+     "了"
+    ],
+    "en": "He discussed this matter with his mom.",
+    "why": "和 joins two nouns, while 跟 goes before a person to say who does something together with the subject."
+   },
+   {
+    "s": "我喜欢苹果___香蕉。",
+    "a": "和",
+    "o": [
+     "也",
+     "在",
+     "都",
+     "和"
+    ],
+    "en": "I like apples and bananas.",
+    "why": "和 joins two nouns, while 跟 goes before a person to say who does something together with the subject."
+   },
+   {
+    "s": "哥哥___姐姐都是老师。",
+    "a": "和",
+    "o": [
+     "吗",
+     "在",
+     "和",
+     "着"
+    ],
+    "en": "Older brother and older sister are both teachers.",
+    "why": "和 joins two nouns, while 跟 goes before a person to say who does something together with the subject."
+   },
+   {
+    "s": "我想___你说一句话。",
+    "a": "跟",
+    "o": [
+     "也",
+     "了",
+     "跟",
+     "在"
+    ],
+    "en": "I would like to say a word to you.",
+    "why": "和 joins two nouns, while 跟 goes before a person to say who does something together with the subject."
+   },
+   {
+    "s": "我___他不是同学。",
+    "a": "和",
+    "o": [
+     "吗",
+     "和",
+     "着",
+     "在"
+    ],
+    "en": "He and I are not classmates.",
+    "why": "和 joins two nouns, while 跟 goes before a person to say who does something together with the subject."
+   },
+   {
+    "s": "周末我___家人去公园。",
+    "a": "跟",
+    "o": [
+     "也",
+     "在",
+     "了",
+     "跟"
+    ],
+    "en": "On the weekend I go to the park with my family.",
+    "why": "和 joins two nouns, while 跟 goes before a person to say who does something together with the subject."
+   },
+   {
+    "s": "爸爸___妈妈都在家。",
+    "a": "和",
+    "o": [
+     "和",
+     "在",
+     "吗",
+     "着"
+    ],
+    "en": "Dad and Mom are both at home.",
+    "why": "和 joins two nouns, while 跟 goes before a person to say who does something together with the subject."
+   }
+  ],
+  "zhe-na-demonstratives": [
+   {
+    "s": "你看远处，___是我们学校。",
+    "a": "那",
+    "o": [
+     "这",
+     "那",
+     "哪",
+     "什么"
+    ],
+    "en": "Look in the distance, that is our school.",
+    "why": "Because the speaker points to something far away, 那 'that' is used with 是 to identify it."
+   },
+   {
+    "s": "我手里拿着一杯茶，___是我的茶。",
+    "a": "这",
+    "o": [
+     "这",
+     "那",
+     "哪",
+     "谁"
+    ],
+    "en": "I am holding a cup of tea; this is my tea.",
+    "why": "The tea is in the speaker's hand, so the near demonstrative 这 'this' is used before 是."
+   },
+   {
+    "s": "你看这张照片，___是我的妈妈。",
+    "a": "这",
+    "o": [
+     "是",
+     "有",
+     "那里",
+     "这"
+    ],
+    "en": "Look at this photo; this is my mother.",
+    "why": "The photo is close at hand, so 这 'this' starts the identifying sentence 这是……."
+   },
+   {
+    "s": "那边有一家商店，___是我朋友的商店。",
+    "a": "那",
+    "o": [
+     "这",
+     "哪",
+     "那",
+     "有"
+    ],
+    "en": "There is a shop over there; that is my friend's shop.",
+    "why": "The shop is 'over there' (那边), so the far demonstrative 那 'that' fits."
+   },
+   {
+    "s": "这___我的书包。",
+    "a": "是",
+    "o": [
+     "有",
+     "是",
+     "在",
+     "叫"
+    ],
+    "en": "This is my school bag.",
+    "why": "The pattern is 这/那 + 是 + noun, and 是 links the demonstrative to the identified object."
+   },
+   {
+    "s": "那___我哥哥的自行车。",
+    "a": "是",
+    "o": [
+     "是",
+     "在",
+     "很",
+     "有"
+    ],
+    "en": "That is my older brother's bike.",
+    "why": "Identifying a thing with 这/那 requires the linking verb 是 before the noun phrase."
+   },
+   {
+    "s": "那不是我的车，___我爸爸的车。",
+    "a": "是",
+    "o": [
+     "有",
+     "没",
+     "在",
+     "是"
+    ],
+    "en": "That is not my car; it is my dad's car.",
+    "why": "After the negative 那不是 the contrasting statement again needs 是 to identify the owner."
+   },
+   {
+    "s": "我们现在在这儿，昨天去的公园在___儿。",
+    "a": "那",
+    "o": [
+     "这",
+     "哪",
+     "那",
+     "什么"
+    ],
+    "en": "We are here now; the park we went to yesterday is over there.",
+    "why": "The park is away from the speaker's present spot, so 那儿 'over there' contrasts with 这儿 'here'."
+   },
+   {
+    "s": "这___是我的衣服，那件是你的。",
+    "a": "件",
+    "o": [
+     "本",
+     "件",
+     "只",
+     "杯"
+    ],
+    "en": "This piece is my clothing, that one is yours.",
+    "why": "这 and 那 combine with a measure word, and 件 is the measure word for clothes."
+   },
+   {
+    "s": "你看对面，___是我的家。",
+    "a": "那",
+    "o": [
+     "那",
+     "这",
+     "哪",
+     "谁"
+    ],
+    "en": "Look across the way; that is my home.",
+    "why": "'Across the way' is far from the speaker, so 那 'that' is used rather than 这."
+   }
+  ],
+  "ji-duoshao-how-many": [
+   {
+    "s": "你们学校有___学生？",
+    "a": "多少",
+    "o": [
+     "几",
+     "什么",
+     "谁",
+     "多少"
+    ],
+    "en": "How many students does your school have?",
+    "why": "多少 can be used directly before a noun for a possibly large number, while 几 needs a measure word."
+   },
+   {
+    "s": "你有几___孩子？",
+    "a": "个",
+    "o": [
+     "本",
+     "件",
+     "个",
+     "只"
+    ],
+    "en": "How many children do you have?",
+    "why": "几 must be followed by a measure word, and 个 is the measure word for children."
+   },
+   {
+    "s": "你要买___本书？",
+    "a": "几",
+    "o": [
+     "谁",
+     "几",
+     "怎么",
+     "什么"
+    ],
+    "en": "How many books do you want to buy?",
+    "why": "几 asks about a small number and is placed before the measure word 本 and the noun."
+   },
+   {
+    "s": "这本书___钱？",
+    "a": "多少",
+    "o": [
+     "多少",
+     "几",
+     "什么",
+     "哪"
+    ],
+    "en": "How much is this book?",
+    "why": "Prices are asked with 多少钱, because 几 cannot be used directly before 钱 without a measure word."
+   },
+   {
+    "s": "现在___点了？",
+    "a": "几",
+    "o": [
+     "多少",
+     "什么",
+     "哪",
+     "几"
+    ],
+    "en": "What time is it now?",
+    "why": "Clock hours are asked with 几点, using 几 for a small number before the measure word 点."
+   },
+   {
+    "s": "这件衣服___钱？",
+    "a": "多少",
+    "o": [
+     "几",
+     "什么",
+     "多少",
+     "谁"
+    ],
+    "en": "How much is this piece of clothing?",
+    "why": "Asking a price uses 多少 + 钱, because 多少 suits amounts of any size; 几 is only for small numbers under ten."
+   },
+   {
+    "s": "今天星期___？",
+    "a": "几",
+    "o": [
+     "多少",
+     "几",
+     "什么",
+     "哪"
+    ],
+    "en": "What day of the week is it today?",
+    "why": "The weekday is asked as 星期几, since there are only seven possible answers and 几 suits a small range."
+   },
+   {
+    "s": "教室里有___个学生？",
+    "a": "几",
+    "o": [
+     "几",
+     "什么",
+     "怎么",
+     "谁"
+    ],
+    "en": "How many students are in the classroom?",
+    "why": "几 is followed by the measure word 个 to ask about a small quantity of people."
+   },
+   {
+    "s": "你们公司有___人？",
+    "a": "多少",
+    "o": [
+     "几",
+     "什么",
+     "哪",
+     "多少"
+    ],
+    "en": "How many people does your company have?",
+    "why": "With a large group and no measure word, 多少 is used directly before the noun 人."
+   },
+   {
+    "s": "你想喝几___水？",
+    "a": "杯",
+    "o": [
+     "本",
+     "件",
+     "杯",
+     "条"
+    ],
+    "en": "How many glasses of water do you want to drink?",
+    "why": "After 几 a measure word is required, and 杯 'cup/glass' is the measure word for drinks."
+   }
+  ],
+  "qing-polite-request": [
+   {
+    "s": "___进，外面很冷。",
+    "a": "请",
+    "o": [
+     "吧",
+     "了",
+     "着",
+     "请"
+    ],
+    "en": "Please come in, it is cold outside.",
+    "why": "请 placed before a verb turns it into a polite invitation or request."
+   },
+   {
+    "s": "___你喝茶，不要客气。",
+    "a": "请",
+    "o": [
+     "吧",
+     "了",
+     "请",
+     "着"
+    ],
+    "en": "Please have some tea, do not be polite.",
+    "why": "请 + person + verb is the polite way to invite someone to do something."
+   },
+   {
+    "s": "___大家安静，现在开始上课。",
+    "a": "请",
+    "o": [
+     "把",
+     "请",
+     "被",
+     "和"
+    ],
+    "en": "Please be quiet, everyone; class begins now.",
+    "why": "A teacher politely asks the class to do something by starting the sentence with 请."
+   },
+   {
+    "s": "请___说一遍，我没听清楚。",
+    "a": "再",
+    "o": [
+     "再",
+     "很",
+     "太",
+     "都"
+    ],
+    "en": "Please say it once more, I did not hear clearly.",
+    "why": "请 is followed by a verb phrase, and 再 'again' goes before the verb 说 to ask for repetition."
+   },
+   {
+    "s": "___不要在这里大声说话。",
+    "a": "请",
+    "o": [
+     "也",
+     "太",
+     "很",
+     "请"
+    ],
+    "en": "Please do not talk loudly here.",
+    "why": "Starting a prohibition with 请 softens it into a polite request."
+   },
+   {
+    "s": "___问，火车站在哪儿？",
+    "a": "请",
+    "o": [
+     "把",
+     "被",
+     "请",
+     "太"
+    ],
+    "en": "Excuse me, where is the train station?",
+    "why": "请问 is the fixed polite way to begin a question to a stranger."
+   },
+   {
+    "s": "请___，这是你的座位。",
+    "a": "坐",
+    "o": [
+     "很",
+     "坐",
+     "太",
+     "不"
+    ],
+    "en": "Please sit down, this is your seat.",
+    "why": "请 is directly followed by a verb such as 坐 to invite someone politely."
+   },
+   {
+    "s": "请___我一杯咖啡。",
+    "a": "给",
+    "o": [
+     "给",
+     "是",
+     "有",
+     "在"
+    ],
+    "en": "Please give me a cup of coffee.",
+    "why": "In a polite request, 请 comes first and is followed by an action verb like 给."
+   },
+   {
+    "s": "请___你的名字写在这里。",
+    "a": "把",
+    "o": [
+     "被",
+     "对",
+     "从",
+     "把"
+    ],
+    "en": "Please write your name here.",
+    "why": "请 can be followed by a 把 phrase, as in 请把……写在这里, to make a polite instruction."
+   },
+   {
+    "s": "客人来了，妈妈对他说，快___进！",
+    "a": "请",
+    "o": [
+     "想",
+     "会",
+     "请",
+     "爱"
+    ],
+    "en": "The guest has arrived, and Mom tells him to hurry and please come in!",
+    "why": "请进 'please come in' is a fixed polite invitation made with 请 before the verb 进."
+   }
+  ],
+  "yidianr-a-little": [
+   {
+    "s": "请说慢___。",
+    "a": "一点儿",
+    "o": [
+     "一点儿",
+     "很",
+     "太",
+     "非常"
+    ],
+    "en": "Please speak a little slower.",
+    "why": "After an adjective, 一点儿 means 'a little more' and softens the request."
+   },
+   {
+    "s": "我想喝___水。",
+    "a": "一点儿",
+    "o": [
+     "一本",
+     "一件",
+     "一条",
+     "一点儿"
+    ],
+    "en": "I want to drink a little water.",
+    "why": "一点儿 before a noun means a small amount, here a little water."
+   },
+   {
+    "s": "今天比昨天冷___。",
+    "a": "一点儿",
+    "o": [
+     "很",
+     "太",
+     "一点儿",
+     "非常"
+    ],
+    "en": "Today is a little colder than yesterday.",
+    "why": "In a 比 comparison, the difference is shown by 一点儿 after the adjective, not by degree adverbs."
+   },
+   {
+    "s": "菜太咸了，请少放___盐。",
+    "a": "一点儿",
+    "o": [
+     "很",
+     "一点儿",
+     "太",
+     "都"
+    ],
+    "en": "The dish is too salty, please put in a little less salt.",
+    "why": "一点儿 before the noun 盐 marks a small quantity."
+   },
+   {
+    "s": "能不能便宜___？",
+    "a": "一点儿",
+    "o": [
+     "一点儿",
+     "很",
+     "太",
+     "都"
+    ],
+    "en": "Can it be a little cheaper?",
+    "why": "Asking for a small change in an adjective uses 一点儿 after it."
+   },
+   {
+    "s": "请给我一___米饭。",
+    "a": "点儿",
+    "o": [
+     "件",
+     "本",
+     "条",
+     "点儿"
+    ],
+    "en": "Please give me a little rice.",
+    "why": "一点儿 is a fixed quantity expression, so 一 is followed by 点儿 before the noun."
+   },
+   {
+    "s": "请你再大声___。",
+    "a": "一点儿",
+    "o": [
+     "很",
+     "太",
+     "一点儿",
+     "都"
+    ],
+    "en": "Please speak a little louder.",
+    "why": "一点儿 after the adjective 大声 politely asks for a slight change."
+   },
+   {
+    "s": "外面雨小了___，我们走吧。",
+    "a": "一点儿",
+    "o": [
+     "很",
+     "一点儿",
+     "太",
+     "最"
+    ],
+    "en": "The rain outside has become a little lighter, let's go.",
+    "why": "一点儿 after an adjective describes a slight change in degree."
+   },
+   {
+    "s": "你可以再吃___米饭。",
+    "a": "一点儿",
+    "o": [
+     "一点儿",
+     "一个",
+     "一杯",
+     "一本"
+    ],
+    "en": "You can eat a little more rice.",
+    "why": "一点儿 is used before an uncountable food noun like 米饭 to mean a little."
+   },
+   {
+    "s": "桌子上有___牛奶，你喝吧。",
+    "a": "一点儿",
+    "o": [
+     "很",
+     "太",
+     "都",
+     "一点儿"
+    ],
+    "en": "There is a little milk on the table, go ahead and drink it.",
+    "why": "一点儿 before a noun means a small amount of it."
+   }
+  ],
+  "zuoyou-approximate": [
+   {
+    "s": "我家离学校一公里___。",
+    "a": "左右",
+    "o": [
+     "以前",
+     "下面",
+     "左右",
+     "里面"
+    ],
+    "en": "My home is about one kilometre from school.",
+    "why": "左右 follows a number plus measure word to show an approximate amount."
+   },
+   {
+    "s": "他今年三十岁___。",
+    "a": "左右",
+    "o": [
+     "以前",
+     "左右",
+     "左边",
+     "中间"
+    ],
+    "en": "He is about thirty years old this year.",
+    "why": "左右 added after an age expresses 'around' that age."
+   },
+   {
+    "s": "我每天睡八个小时___。",
+    "a": "左右",
+    "o": [
+     "左右",
+     "以后",
+     "上面",
+     "旁边"
+    ],
+    "en": "I sleep about eight hours every day.",
+    "why": "左右 after a number of hours gives an approximate duration."
+   },
+   {
+    "s": "这本书大概五十块___。",
+    "a": "左右",
+    "o": [
+     "以后",
+     "前面",
+     "对面",
+     "左右"
+    ],
+    "en": "This book costs about fifty yuan.",
+    "why": "左右 follows a price to mean approximately that amount."
+   },
+   {
+    "s": "我们七点___到学校。",
+    "a": "左右",
+    "o": [
+     "上边",
+     "里边",
+     "左右",
+     "外边"
+    ],
+    "en": "We arrive at school at about seven o'clock.",
+    "why": "左右 after a clock time means around that time."
+   },
+   {
+    "s": "教室里有二十个学生___。",
+    "a": "左右",
+    "o": [
+     "里面",
+     "左右",
+     "旁边",
+     "后面"
+    ],
+    "en": "There are about twenty students in the classroom.",
+    "why": "左右 comes after number plus measure word, here 二十个学生, for an approximate count."
+   },
+   {
+    "s": "从这儿到火车站走路要十分钟___。",
+    "a": "左右",
+    "o": [
+     "左右",
+     "前边",
+     "下面",
+     "右边"
+    ],
+    "en": "It takes about ten minutes to walk from here to the train station.",
+    "why": "左右 follows the duration to say it takes roughly that long."
+   },
+   {
+    "s": "我们班有四十人___。",
+    "a": "左右",
+    "o": [
+     "下面",
+     "旁边",
+     "后面",
+     "左右"
+    ],
+    "en": "Our class has about forty people.",
+    "why": "左右 is attached right after the number to make it approximate."
+   },
+   {
+    "s": "他一米八___。",
+    "a": "左右",
+    "o": [
+     "北边",
+     "后边",
+     "左右",
+     "上面"
+    ],
+    "en": "He is about one metre eighty tall.",
+    "why": "左右 follows a measurement to express an approximate height."
+   },
+   {
+    "s": "这个箱子重十公斤___。",
+    "a": "左右",
+    "o": [
+     "对面",
+     "左右",
+     "上头",
+     "附近"
+    ],
+    "en": "This box weighs about ten kilograms.",
+    "why": "左右 after a weight gives an approximate figure."
+   }
+  ],
+  "hao-bu-hao-confirm": [
+   {
+    "s": "我们明天一起去公园，___？",
+    "a": "好吗",
+    "o": [
+     "是吗",
+     "什么",
+     "好吗",
+     "吗好"
+    ],
+    "en": "We will go to the park together tomorrow, all right?",
+    "why": "好吗 is added after a proposal to check whether the other person agrees."
+   },
+   {
+    "s": "你先坐一下，等我五分钟，___？",
+    "a": "好吗",
+    "o": [
+     "谁",
+     "好吗",
+     "是吗",
+     "吗好"
+    ],
+    "en": "Sit for a moment and wait five minutes for me, okay?",
+    "why": "好吗 at the end turns the suggestion into a polite request for agreement."
+   },
+   {
+    "s": "今天晚上我做饭，你洗碗，___？",
+    "a": "好吗",
+    "o": [
+     "好吗",
+     "哪儿",
+     "什么",
+     "几"
+    ],
+    "en": "I will cook tonight and you wash the dishes, okay?",
+    "why": "好吗 follows a proposal and asks the listener to agree."
+   },
+   {
+    "s": "请你小声一点儿，___？",
+    "a": "好吗",
+    "o": [
+     "谁",
+     "是吗",
+     "为什么",
+     "好吗"
+    ],
+    "en": "Please be a little quieter, okay?",
+    "why": "好吗 softens the request by checking that the listener agrees."
+   },
+   {
+    "s": "我们星期六去看电影，___？",
+    "a": "好吗",
+    "o": [
+     "几",
+     "吗好",
+     "好吗",
+     "什么"
+    ],
+    "en": "We will go to the movies on Saturday, all right?",
+    "why": "好吗 is placed at the end of the proposal to seek agreement."
+   },
+   {
+    "s": "你帮我拿一下书，___？",
+    "a": "好吗",
+    "o": [
+     "是吗",
+     "好吗",
+     "谁",
+     "为什么"
+    ],
+    "en": "Help me hold the book for a moment, okay?",
+    "why": "好吗 makes the request a polite check on whether the other person agrees."
+   },
+   {
+    "s": "周末来我家吃饭，___？",
+    "a": "好吗",
+    "o": [
+     "好吗",
+     "哪儿",
+     "吗好",
+     "几"
+    ],
+    "en": "Come to my home for a meal this weekend, okay?",
+    "why": "好吗 follows the invitation after a comma to ask for agreement."
+   },
+   {
+    "s": "我们现在就走，___？",
+    "a": "好吗",
+    "o": [
+     "什么",
+     "是吗",
+     "谁",
+     "好吗"
+    ],
+    "en": "Let's leave right now, all right?",
+    "why": "好吗 after the proposal asks whether the other person is happy with it."
+   },
+   {
+    "s": "你明天给我打电话，___？",
+    "a": "好吗",
+    "o": [
+     "几",
+     "吗好",
+     "好吗",
+     "为什么"
+    ],
+    "en": "Call me tomorrow, okay?",
+    "why": "好吗 added after a plan or request asks the listener to agree."
+   },
+   {
+    "s": "我们一起学汉语，___？",
+    "a": "好吗",
+    "o": [
+     "是吗",
+     "好吗",
+     "哪儿",
+     "谁"
+    ],
+    "en": "Let's study Chinese together, okay?",
+    "why": "好吗 follows the suggestion and invites the listener's agreement."
+   }
+  ],
+  "time-before-verb": [
+   {
+    "s": "我___早上七点起床。",
+    "a": "每天",
+    "o": [
+     "每天",
+     "很多",
+     "一起",
+     "太"
+    ],
+    "en": "I get up at seven every morning.",
+    "why": "Time words like 每天 go before the verb and after the subject, not at the end."
+   },
+   {
+    "s": "我们___下午三点上课。",
+    "a": "星期一",
+    "o": [
+     "很多",
+     "真好",
+     "不太",
+     "星期一"
+    ],
+    "en": "We have class at three on Monday afternoon.",
+    "why": "The time phrase 星期一下午三点 sits between the subject and the verb 上课."
+   },
+   {
+    "s": "他___晚上十点睡觉。",
+    "a": "每天",
+    "o": [
+     "很多",
+     "一起",
+     "每天",
+     "太"
+    ],
+    "en": "He goes to bed at ten every evening.",
+    "why": "In Chinese the time is placed before the verb, giving subject + time + verb."
+   },
+   {
+    "s": "我___去超市买东西。",
+    "a": "今天下午",
+    "o": [
+     "非常",
+     "今天下午",
+     "太",
+     "的"
+    ],
+    "en": "I am going to the supermarket this afternoon to buy things.",
+    "why": "A time word such as 今天下午 comes before the verb 去 to say when it happens."
+   },
+   {
+    "s": "她___六点半做晚饭。",
+    "a": "每天晚上",
+    "o": [
+     "每天晚上",
+     "很多",
+     "太",
+     "的"
+    ],
+    "en": "She cooks dinner at six thirty every evening.",
+    "why": "The time expression follows the subject and precedes the verb 做."
+   },
+   {
+    "s": "弟弟___去学校。",
+    "a": "明天早上",
+    "o": [
+     "很",
+     "太",
+     "的",
+     "明天早上"
+    ],
+    "en": "My younger brother goes to school tomorrow morning.",
+    "why": "The time phrase belongs before the verb 去 in subject + time + verb order."
+   },
+   {
+    "s": "我们___去北京旅游。",
+    "a": "下个月",
+    "o": [
+     "了",
+     "吗",
+     "下个月",
+     "的"
+    ],
+    "en": "We are going to travel to Beijing next month.",
+    "why": "下个月 states when the action happens and must come before the verb."
+   },
+   {
+    "s": "老师___给我们上汉语课。",
+    "a": "每个星期三",
+    "o": [
+     "吗",
+     "每个星期三",
+     "了",
+     "很"
+    ],
+    "en": "The teacher gives us Chinese class every Wednesday.",
+    "why": "The time of a routine is placed between the subject and the verb phrase."
+   },
+   {
+    "s": "我___吃午饭，然后休息。",
+    "a": "十二点",
+    "o": [
+     "十二点",
+     "了",
+     "吗",
+     "的"
+    ],
+    "en": "I eat lunch at twelve, then rest.",
+    "why": "A clock time such as 十二点 goes directly before the verb 吃."
+   },
+   {
+    "s": "你___几点起床？",
+    "a": "明天",
+    "o": [
+     "了",
+     "的",
+     "吗",
+     "明天"
+    ],
+    "en": "What time will you get up tomorrow?",
+    "why": "The time word 明天 comes before the verb phrase 几点起床 and after the subject."
+   }
+  ],
+  "place-before-verb": [
+   {
+    "s": "我___公司工作。",
+    "a": "在",
+    "o": [
+     "是",
+     "在",
+     "有",
+     "和"
+    ],
+    "en": "I work at a company.",
+    "why": "在 + place goes before the verb to say where an action happens."
+   },
+   {
+    "s": "他们___图书馆看书。",
+    "a": "在",
+    "o": [
+     "在",
+     "把",
+     "被",
+     "对"
+    ],
+    "en": "They read books in the library.",
+    "why": "在 introduces the place 图书馆, and the place phrase precedes the verb 看."
+   },
+   {
+    "s": "我每天在___学汉语。",
+    "a": "学校",
+    "o": [
+     "很好",
+     "太",
+     "好吃",
+     "学校"
+    ],
+    "en": "I study Chinese at school every day.",
+    "why": "After 在 a place noun such as 学校 is needed before the verb 学."
+   },
+   {
+    "s": "我们___家吃晚饭。",
+    "a": "在",
+    "o": [
+     "是",
+     "有",
+     "在",
+     "和"
+    ],
+    "en": "We eat dinner at home.",
+    "why": "在 marks the location of the action and comes before the verb 吃."
+   },
+   {
+    "s": "小狗___院子里玩。",
+    "a": "在",
+    "o": [
+     "是",
+     "在",
+     "吗",
+     "了"
+    ],
+    "en": "The puppy plays in the yard.",
+    "why": "在 + place + verb is the pattern for where an action takes place."
+   },
+   {
+    "s": "她在___睡觉。",
+    "a": "卧室",
+    "o": [
+     "卧室",
+     "很累",
+     "明天",
+     "没有"
+    ],
+    "en": "She is sleeping in the bedroom.",
+    "why": "The word after 在 must be a place, here 卧室 'bedroom', before the verb 睡觉."
+   },
+   {
+    "s": "你___哪儿学习汉语？",
+    "a": "在",
+    "o": [
+     "是",
+     "和",
+     "吗",
+     "在"
+    ],
+    "en": "Where do you study Chinese?",
+    "why": "In questions about location, 在 + place word comes before the verb 学习."
+   },
+   {
+    "s": "孩子们在___玩游戏。",
+    "a": "教室",
+    "o": [
+     "很高兴",
+     "昨天",
+     "教室",
+     "没有"
+    ],
+    "en": "The children play games in the classroom.",
+    "why": "在 must be followed by a location, so 教室 fits before the verb 玩."
+   },
+   {
+    "s": "爸爸___银行上班。",
+    "a": "在",
+    "o": [
+     "是",
+     "在",
+     "有",
+     "和"
+    ],
+    "en": "Dad works at a bank.",
+    "why": "在 links the subject to the place 银行 and the verb 上班 follows the place."
+   },
+   {
+    "s": "我不___这儿吃饭。",
+    "a": "在",
+    "o": [
+     "在",
+     "是",
+     "和",
+     "有"
+    ],
+    "en": "I am not eating here.",
+    "why": "The negative 不 goes before 在, giving 不在 + place + verb."
+   }
+  ],
+  "name-and-nationality": [
+   {
+    "s": "我___小明，我是中国人。",
+    "a": "叫",
+    "o": [
+     "叫",
+     "有",
+     "在",
+     "去"
+    ],
+    "en": "My name is Xiaoming, and I am Chinese.",
+    "why": "叫 is the verb used to state one's name, as in 我叫……."
+   },
+   {
+    "s": "我叫王明，是中国___。",
+    "a": "人",
+    "o": [
+     "国",
+     "语",
+     "家",
+     "人"
+    ],
+    "en": "My name is Wang Ming, and I am Chinese.",
+    "why": "Nationality is expressed as 是 + country + 人, so 人 follows the country name."
+   },
+   {
+    "s": "她叫玛丽，___美国人。",
+    "a": "是",
+    "o": [
+     "有",
+     "在",
+     "是",
+     "去"
+    ],
+    "en": "Her name is Mary, and she is American.",
+    "why": "是 links the subject to the nationality noun phrase 美国人."
+   },
+   {
+    "s": "我叫大卫，___英国人。",
+    "a": "是",
+    "o": [
+     "有",
+     "是",
+     "在",
+     "叫"
+    ],
+    "en": "My name is David, and I am British.",
+    "why": "是 + country + 人 states where a person is from."
+   },
+   {
+    "s": "他___李华，是中国人。",
+    "a": "叫",
+    "o": [
+     "叫",
+     "有",
+     "在",
+     "去"
+    ],
+    "en": "His name is Li Hua, and he is Chinese.",
+    "why": "叫 introduces the name, and the clause 是中国人 gives the nationality."
+   },
+   {
+    "s": "您好，我叫山本，是日本___。",
+    "a": "人",
+    "o": [
+     "话",
+     "国",
+     "家",
+     "人"
+    ],
+    "en": "Hello, my name is Yamamoto, and I am Japanese.",
+    "why": "A nationality is formed by country name plus 人, not 话 or 国."
+   },
+   {
+    "s": "我的朋友叫金美，她___韩国人。",
+    "a": "是",
+    "o": [
+     "有",
+     "在",
+     "是",
+     "去"
+    ],
+    "en": "My friend is called Kim Mi, and she is Korean.",
+    "why": "是 is the verb that joins the person and the nationality."
+   },
+   {
+    "s": "你叫什么名字？你是___人？",
+    "a": "哪国",
+    "o": [
+     "怎么",
+     "哪国",
+     "谁",
+     "几"
+    ],
+    "en": "What is your name? Which country are you from?",
+    "why": "哪国人 'which country's person' is the standard question for nationality."
+   },
+   {
+    "s": "他叫汤姆，___美国来的。",
+    "a": "是",
+    "o": [
+     "是",
+     "在",
+     "有",
+     "叫"
+    ],
+    "en": "His name is Tom, and he comes from America.",
+    "why": "是 introduces where someone comes from, in the pattern 是 + place + 来的."
+   },
+   {
+    "s": "我是法国人，我___安娜。",
+    "a": "叫",
+    "o": [
+     "有",
+     "在",
+     "去",
+     "叫"
+    ],
+    "en": "I am French, and my name is Anna.",
+    "why": "叫 is used with a name when introducing oneself."
+   }
+  ],
+  "zenmeyang-opinion": [
+   {
+    "s": "你觉得这个电影___？",
+    "a": "怎么样",
+    "o": [
+     "怎么",
+     "怎么样",
+     "什么",
+     "几"
+    ],
+    "en": "What do you think of this movie?",
+    "why": "怎么样 at the end of a clause asks for an opinion or description."
+   },
+   {
+    "s": "今天天气___？",
+    "a": "怎么样",
+    "o": [
+     "怎么样",
+     "怎么",
+     "什么",
+     "谁"
+    ],
+    "en": "How is the weather today?",
+    "why": "Topic + 怎么样 asks how something is."
+   },
+   {
+    "s": "你的新工作___？",
+    "a": "怎么样",
+    "o": [
+     "怎么",
+     "为什么",
+     "哪",
+     "怎么样"
+    ],
+    "en": "How is your new job?",
+    "why": "怎么样 follows the topic to ask what it is like."
+   },
+   {
+    "s": "这家饭馆的菜___？",
+    "a": "怎么样",
+    "o": [
+     "什么",
+     "怎么",
+     "怎么样",
+     "多少"
+    ],
+    "en": "How is the food at this restaurant?",
+    "why": "怎么样 asks for a judgment of the topic, here the food."
+   },
+   {
+    "s": "你觉得我的中文___？",
+    "a": "怎么样",
+    "o": [
+     "怎么",
+     "怎么样",
+     "什么",
+     "谁"
+    ],
+    "en": "What do you think of my Chinese?",
+    "why": "怎么样 asks for an opinion about the topic."
+   },
+   {
+    "s": "你身体___？",
+    "a": "怎么样",
+    "o": [
+     "怎么样",
+     "怎么",
+     "什么",
+     "几"
+    ],
+    "en": "How is your health?",
+    "why": "怎么样 is added after the topic to ask about its condition."
+   },
+   {
+    "s": "他的汉语___？",
+    "a": "怎么样",
+    "o": [
+     "怎么",
+     "谁",
+     "多少",
+     "怎么样"
+    ],
+    "en": "How is his Chinese?",
+    "why": "Topic + 怎么样 asks how good or bad something is."
+   },
+   {
+    "s": "这件衣服___？",
+    "a": "怎么样",
+    "o": [
+     "怎么",
+     "什么",
+     "怎么样",
+     "几"
+    ],
+    "en": "How about this piece of clothing?",
+    "why": "怎么样 requests an opinion about the thing mentioned."
+   },
+   {
+    "s": "新来的老师___？",
+    "a": "怎么样",
+    "o": [
+     "怎么",
+     "怎么样",
+     "谁",
+     "为什么"
+    ],
+    "en": "What is the new teacher like?",
+    "why": "怎么样 follows the topic to ask for a description."
+   },
+   {
+    "s": "我们学校的食堂___？",
+    "a": "怎么样",
+    "o": [
+     "怎么样",
+     "什么",
+     "怎么",
+     "哪"
+    ],
+    "en": "How is our school canteen?",
+    "why": "The question word 怎么样 is placed after the topic to ask for an evaluation."
+   }
+  ]
+ }
+}
