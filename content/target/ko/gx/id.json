@@ -2527,43 +2527,179 @@
  },
  "because-neun-baram-e": {
   "t": "-는 바람에 – gara-gara",
-  "x": "Tambahkan 는 바람에 pada batang verba (batang ㄹ membuang ㄹ). Kejadian tak terduga menimbulkan hasil yang biasanya tidak diinginkan, diceritakan dalam lampau: \"길이 막히는 바람에 늦었어요.\" (Saya terlambat gara-gara macet.) \"갑자기 비가 오는 바람에 옷이 젖었어요.\" (Hujan mendadak membasahi baju saya.) \"휴대폰이 꺼지는 바람에 연락을 못 했어요.\" (Ponsel mati, jadi tak bisa menghubungi.) Tanpa penanda lampau sebelum 는, dan tanpa perintah atau rencana sesudahnya."
+  "x": "Tambahkan 는 바람에 pada batang verba (batang ㄹ menghilangkan ㄹ). Peristiwa tak terduga menyebabkan hasil yang biasanya tidak diinginkan, diceritakan dalam bentuk lampau: \"길이 막히는 바람에 늦었어요.\" (Saya terlambat karena jalanan macet.) \"갑자기 비가 오는 바람에 옷이 젖었어요.\" (Hujan mendadak membuat pakaian saya basah.) \"휴대폰이 꺼지는 바람에 연락을 못 했어요.\" (Ponsel saya mati, jadi saya tidak bisa menghubungi.) Tidak ada penanda lampau sebelum 는, dan tidak ada perintah atau rencana masa depan sesudahnya. 바람 di sini adalah nomina yang berarti 'angin' atau 'sebab', sehingga verba sebelumnya selalu memakai pemodifikasi 는.",
+  "mw": [
+   "Tidak ada penanda lampau sebelum 바람에: 막히는 바람에, bukan 막힌 바람에.",
+   "Hasilnya tidak boleh berupa perintah: 옷이 젖었어요, bukan 우산을 가져가세요."
+  ],
+  "ow": {
+   "덕분에": "덕분에 berarti 'berkat' dan memuji hasil yang baik; 는 바람에 menunjukkan hasil yang tidak diinginkan, jadi perlu 바람에.",
+   "동안에": "동안에 berarti 'selama' dan menandai rentang waktu; ia tidak menyatakan sebab, yang memerlukan 바람에.",
+   "위해서": "위해서 berarti 'untuk' dan menyatakan tujuan; ia tidak menyatakan sebab, yang memerlukan 바람에."
+  }
  },
  "thanks-to-deokbune": {
   "t": "-(으)ㄴ 덕분에 – berkat",
-  "x": "Verba biasanya (으)ㄴ 덕분에 untuk yang sudah terjadi, atau 는 덕분에 untuk yang berlangsung; nomina 덕분에. Menyebut penyebab hasil positif: \"선생님이 도와주신 덕분에 합격했어요.\" (Berkat bantuan guru, saya lulus.) \"덕분에 잘 지내요.\" (Kabar saya baik, terima kasih.) \"날씨가 좋은 덕분에 즐겁게 여행했어요.\" (Berkat cuaca bagus, perjalanannya menyenangkan.) Untuk hasil buruk pakai -(으)ㄴ 탓에; 덕분에 untuk hasil buruk terdengar sinis."
+  "x": "Verba biasanya memakai (으)ㄴ 덕분에 untuk hal yang sudah selesai atau 는 덕분에 untuk hal yang sedang berlangsung; nomina memakai 덕분에. Pola ini menghargai hasil yang positif: \"선생님이 도와주신 덕분에 합격했어요.\" (Berkat bantuan guru saya, saya lulus.) \"덕분에 잘 지내요.\" (Saya baik-baik saja, terima kasih.) \"날씨가 좋은 덕분에 즐겁게 여행했어요.\" (Berkat cuaca yang bagus, perjalanannya menyenangkan.) Untuk hasil buruk gunakan -(으)ㄴ 탓에; 덕분에 dengan hasil buruk terdengar sarkastis. 덕분에 saja juga merupakan jawaban sopan untuk 'Apa kabar?'.",
+  "mw": [
+   "Hasil yang baik memakai 덕분에, bukan 탓에 yang menyalahkan: 도와주신 덕분에.",
+   "Setelah nomina, 덕분에 langsung mengikuti tanpa partikel subjek: 친구들 덕분에."
+  ],
+  "ow": {
+   "탓에": "탓에 menyalahkan sebab atas hasil yang buruk; kalimat ini menghargai hasil yang baik, yang memerlukan 덕분에.",
+   "바람에": "바람에 menyatakan sebab tak terduga dengan hasil yang tidak diinginkan; ungkapan terima kasih memerlukan 덕분에.",
+   "때문에서": "때문에서 bukan bentuk yang benar; 때문에 memberi alasan netral, sedangkan ucapan terima kasih memerlukan 덕분에."
+  }
  },
  "blame-eun-tase": {
   "t": "-(으)ㄴ / 는 탓에 – akibat",
-  "x": "Verba lampau dan adjektiva (으)ㄴ 탓에, verba kini 는 탓에, nomina 탓에. Menyebut penyebab hasil buruk dan menyiratkan menyalahkan: \"잠을 못 잔 탓에 하루 종일 피곤해요.\" (Karena tidak tidur, saya lelah seharian.) \"성격이 급한 탓에 자주 실수해요.\" (Karena tidak sabaran, saya sering salah.) \"비 탓에 행사가 취소됐어요.\" (Acara batal akibat hujan.) Untuk hasil baik pakai 덕분에. 탓하다 berarti menyalahkan orang."
+  "x": "Verba dan adjektiva lampau memakai (으)ㄴ 탓에, verba kini 는 탓에, nomina 탓에. Pola ini menyebut sebab dari hasil yang buruk dan mengandung nuansa menyalahkan: \"잠을 못 잔 탓에 하루 종일 피곤해요.\" (Karena tidak tidur, saya lelah sepanjang hari.) \"성격이 급한 탓에 자주 실수해요.\" (Karena tidak sabaran, saya sering berbuat salah.) \"비 탓에 행사가 취소됐어요.\" (Acaranya dibatalkan karena hujan.) Untuk hasil baik gunakan 덕분에. 탓하다 berarti menyalahkan seseorang. Berbeda dengan 때문에, 탓에 selalu condong ke hasil negatif.",
+  "mw": [
+   "Hasil yang buruk memakai 탓에, bukan 덕분에 yang memuji: 못 잔 탓에.",
+   "Setelah nomina bentuknya 탓에, bukan 탓이: 비 탓에 행사가 취소됐어요."
+  ],
+  "ow": {
+   "덕분에": "덕분에 menghargai hasil yang baik; kalimat ini berisi hasil yang buruk, yang memerlukan 탓에.",
+   "동안에": "동안에 berarti 'selama' dan menandai rentang waktu; ia tidak menyatakan sebab yang disalahkan, yang memerlukan 탓에.",
+   "위해서": "위해서 berarti 'untuk' dan menyatakan tujuan; ia tidak menyatakan sebab yang disalahkan, yang memerlukan 탓에.",
+   "반면에": "반면에 berarti 'di sisi lain' dan menunjukkan kontras; ia tidak menyatakan sebab, yang memerlukan 탓에."
+  }
  },
  "almost-eul-ppeonhada": {
   "t": "-(으)ㄹ 뻔했다 – hampir saja",
-  "x": "Setelah vokal ㄹ 뻔했어요 (갈 뻔), setelah konsonan 을 뻔했어요 (죽을 뻔); batang ㄹ 뻔했어요 (넘어질 뻔, 만들 뻔). Sesuatu hampir terjadi tetapi tidak. Selalu lampau: \"버스를 놓칠 뻔했어요.\" (Saya hampir ketinggalan bus.) \"계단에서 넘어질 뻔했어요.\" (Saya hampir jatuh di tangga.) \"약속을 잊을 뻔했어요.\" (Saya hampir lupa janji.) Sering didahului 하마터면. Jangan untuk hal yang benar terjadi, walau sebagian."
+  "x": "Setelah vokal tambahkan ㄹ 뻔했어요 (갈 뻔), setelah konsonan 을 뻔했어요 (죽을 뻔); batang ㄹ menambahkan 뻔했어요 (넘어질 뻔, 만들 뻔). Sesuatu hampir terjadi tetapi tidak jadi. Pola ini selalu dalam bentuk lampau: \"버스를 놓칠 뻔했어요.\" (Saya hampir ketinggalan bus.) \"계단에서 넘어질 뻔했어요.\" (Saya hampir jatuh di tangga.) \"약속을 잊을 뻔했어요.\" (Saya hampir lupa janji.) 하마터면 sering mendahuluinya. Jangan dipakai untuk hal yang benar-benar terjadi, sekalipun sebagian. Pemodifikasi sebelum 뻔 selalu ㄹ / 을, tidak pernah ㄴ lampau.",
+  "mw": [
+   "Selalu berakhir dengan bentuk lampau 뻔했어요, bukan bentuk kini 뻔해요.",
+   "Pemodifikasi sebelum 뻔 adalah ㄹ / 을, bukan 은 lampau: 잊을 뻔했어요."
+  ],
+  "ow": {
+   "뻔해요": "뻔해요 adalah bentuk kini (dan 뻔하다 juga berarti 'sudah jelas'); pola 'hampir' selalu lampau: 뻔했어요.",
+   "뻔한다요": "뻔한다요 bukan akhiran yang benar; polanya adalah 뻔했어요.",
+   "뻔하겠어요": "뻔하겠어요 menyatakan dugaan tentang masa depan; pola 'hampir' selalu lampau: 뻔했어요.",
+   "잊은": "잊은 adalah pemodifikasi lampau; sebelum 뻔 pemodifikasinya ㄹ / 을: 잊을.",
+   "잊는": "잊는 adalah pemodifikasi kini; sebelum 뻔 pemodifikasinya ㄹ / 을: 잊을.",
+   "잊던": "잊던 adalah pemodifikasi retrospektif; sebelum 뻔 pemodifikasinya ㄹ / 을: 잊을.",
+   "뻔합니다": "뻔합니다 adalah bentuk kini formal; pola 'hampir' selalu lampau: 뻔했어요.",
+   "번": "번 berarti 'kali' (한 번); ini bukan nomina 뻔 dalam pola 'hampir'.",
+   "편": "편 berarti 'sisi' (-는 편이다); ini bukan nomina 뻔 dalam pola 'hampir'.",
+   "뿐": "뿐 berarti 'hanya' (-(으)ㄹ 뿐이다); ini bukan nomina 뻔 dalam pola 'hampir'."
+  }
  },
  "not-only-eul-ppunman-anira": {
   "t": "-(으)ㄹ 뿐만 아니라 – bukan hanya",
-  "x": "Setelah vokal ㄹ 뿐만 아니라, setelah konsonan 을 뿐만 아니라; batang ㄹ 뿐만 아니라; nomina 뿐만 아니라. Bagian kedua menambah hal sejenis, sering dengan 도: \"이 식당은 맛있을 뿐만 아니라 싸요.\" (Restoran ini bukan hanya enak tetapi juga murah.) \"한국어뿐만 아니라 중국어도 해요.\" (Saya bisa bukan hanya bahasa Korea, tetapi juga Mandarin.) Kedua bagian harus searah, sama baik atau sama buruk. Setelah nomina, 뿐 tanpa spasi."
+  "x": "Setelah vokal tambahkan ㄹ 뿐만 아니라, setelah konsonan 을 뿐만 아니라; batang ㄹ menambahkan 뿐만 아니라; nomina memakai 뿐만 아니라. Bagian kedua menambahkan hal sejenis, sering dengan 도: \"이 식당은 맛있을 뿐만 아니라 싸요.\" (Restoran ini tidak hanya enak, tetapi juga murah.) \"한국어뿐만 아니라 중국어도 해요.\" (Saya bisa bukan hanya bahasa Korea, tetapi juga bahasa Mandarin.) Kedua bagian harus searah, sama-sama baik atau sama-sama buruk. Setelah nomina, tidak ada spasi sebelum 뿐. Rangkaian tetapnya adalah 뿐만 아니라, dan bagian-bagiannya tidak bisa ditukar.",
+  "mw": [
+   "Akhiran tetapnya 뿐만 아니라; 뿐만 아니고 tidak dipakai: 맛있을 뿐만 아니라.",
+   "Batang konsonan memerlukan pemodifikasi 을, bukan 는: 좋을 뿐만 아니라."
+  ],
+  "ow": {
+   "동안만": "동안만 berarti 'hanya selama suatu periode'; pola 'tidak hanya' memerlukan 뿐만 아니라.",
+   "때문만": "때문만 berarti 'hanya karena'; pola 'tidak hanya' memerlukan 뿐만 아니라.",
+   "만큼만": "만큼만 berarti 'hanya sebanyak'; pola 'tidak hanya' memerlukan 뿐만 아니라.",
+   "아니고서": "아니고서 berarti 'kecuali kalau'; pola 'tidak hanya' berakhir dengan 아니라.",
+   "말고서": "말고서 berarti 'selain/bukannya'; pola 'tidak hanya' berakhir dengan 아니라.",
+   "않아": "않아 adalah bentuk dari 않다 (tidak); pola tetapnya adalah 뿐만 아니라.",
+   "좋았는": "좋았는 mencampur penanda lampau dengan 는; pola 'tidak hanya' memerlukan 좋을 sebelum 뿐만 아니라.",
+   "좋는": "좋는 memperlakukan adjektiva seperti verba; sebelum 뿐만 아니라 diperlukan pemodifikasi 을: 좋을.",
+   "좋아": "좋아 adalah bentuk gaya 해요; sebelum 뿐만 아니라 diperlukan pemodifikasi 을: 좋을."
+  }
  },
  "on-top-of-neun-deda-ga": {
   "t": "-(으)ㄴ / 는 데다가 – ditambah lagi",
-  "x": "Adjektiva (으)ㄴ 데다가, verba kini 는 데다가, nomina 인 데다가. Menumpuk fakta kedua yang searah di atas yang pertama; 가 sering dibuang: \"이 집은 넓은 데다가 깨끗해요.\" (Rumah ini luas dan bersih pula.) \"비가 오는 데다가 바람도 불어요.\" (Hujan, ditambah angin.) \"늦은 데다 길까지 몰랐어요.\" (Sudah terlambat, tidak tahu jalan pula.) Jangan gabungkan hal baik dengan buruk; pakai -지만."
+  "x": "Adjektiva memakai (으)ㄴ 데다가, verba kini 는 데다가, nomina 인 데다가. Pola ini menumpuk fakta kedua yang searah di atas fakta pertama; 가 sering dihilangkan: \"이 집은 넓은 데다가 깨끗해요.\" (Rumah ini luas dan juga bersih.) \"비가 오는 데다가 바람도 불어요.\" (Hujan turun, dan ditambah lagi berangin.) \"늦은 데다 길까지 몰랐어요.\" (Saya terlambat dan bahkan tidak tahu jalan.) Jangan menggabungkan hal baik dengan hal buruk; gunakan -지만 untuk itu. Peristiwa lampau memakai pemodifikasi lampau: 늦게 일어난 데다가.",
+  "mw": [
+   "데다가 melekat langsung; 반면에다가 bukan penghubung yang benar: 넓은 데다가.",
+   "Kedua fakta harus searah: 너무 긴 데다가 지루했어요, bukan 재미있는 데다가 지루했어요."
+  ],
+  "ow": {
+   "바람에다가": "바람에다가 bukan penghubung yang benar; pola 'ditambah lagi' adalah 데다가.",
+   "탓에다가": "탓에다가 bukan penghubung yang benar; pola 'ditambah lagi' adalah 데다가.",
+   "때문에다가": "때문에다가 bukan penghubung yang benar; pola 'ditambah lagi' adalah 데다가.",
+   "대신에": "대신에 berarti 'sebagai ganti'; pola 'ditambah lagi' memerlukan 데다가.",
+   "탓에": "탓에 menyalahkan sebab atas hasil yang buruk; menambahkan fakta kedua memerlukan 데다가.",
+   "반면에": "반면에 berarti 'di sisi lain' dan menunjukkan kontras; menambahkan fakta kedua yang searah memerlukan 데다가.",
+   "덕분에": "덕분에 menghargai suatu sebab; menambahkan fakta kedua yang searah memerlukan 데다가."
+  }
  },
  "in-state-eun-chaero": {
   "t": "-(으)ㄴ 채(로) – dalam keadaan",
-  "x": "Setelah vokal ㄴ 채로, setelah konsonan 은 채로. Tindakan kedua terjadi sementara hasil tindakan pertama tidak berubah, sering tidak lazim: \"불을 켜 놓은 채로 잠들었어요.\" (Saya tertidur dengan lampu menyala.) \"신발을 신은 채 들어오지 마세요.\" (Jangan masuk dengan memakai sepatu.) \"안경을 쓴 채로 세수했어요.\" (Saya cuci muka sambil memakai kacamata.) Bukan untuk dua tindakan yang berlangsung; itu -(으)면서. 가다 dan 오다 biasanya tidak memakainya."
+  "x": "Setelah vokal tambahkan ㄴ 채로, setelah konsonan 은 채로. Tindakan kedua terjadi sementara hasil tindakan pertama tetap tidak berubah, sering kali tidak lazim: \"불을 켜 놓은 채로 잠들었어요.\" (Saya tertidur dengan lampu dibiarkan menyala.) \"신발을 신은 채 들어오지 마세요.\" (Jangan masuk dengan sepatu terpakai.) \"안경을 쓴 채로 세수했어요.\" (Saya mencuci muka dengan kacamata terpasang.) Pola ini bukan untuk dua tindakan yang berlangsung bersamaan; -(으)면서 untuk itu. 가다 dan 오다 biasanya tidak memakainya. 로 boleh dihilangkan: 채 saja sudah cukup.",
+  "mw": [
+   "Pemodifikasinya ㄴ / 은 lampau, bukan 는 kini: 놓은 채로.",
+   "Sebelum 채 batang vokal hanya memakai ㄴ: 쓴 채로, bukan 쓸 채로."
+  ],
+  "ow": {
+   "논": "논 adalah pemodifikasi lampau dari verba 놀다; verba 놓다 memerlukan 놓은.",
+   "놓는": "놓는 adalah pemodifikasi kini; 'dibiarkan dalam keadaan itu' memakai pemodifikasi lampau 놓은.",
+   "놓을": "놓을 adalah pemodifikasi masa depan; 'dibiarkan dalam keadaan itu' memakai pemodifikasi lampau 놓은.",
+   "때로": "때로 berarti 'kadang-kadang'; pola keadaan memerlukan 채로.",
+   "만큼로": "만큼로 bukan bentuk yang benar; pola keadaan memerlukan 채로.",
+   "동안로": "동안로 bukan bentuk yang benar; pola keadaan memerlukan 채로.",
+   "대": "대 bukan nomina yang tepat di sini; pola keadaan memerlukan 채.",
+   "때": "때 berarti 'waktu'; pola keadaan memerlukan 채.",
+   "만큼": "만큼 berarti 'sebanyak/sejauh'; pola keadaan memerlukan 채.",
+   "쓸": "쓸 adalah pemodifikasi masa depan; keadaan yang tetap memakai pemodifikasi lampau 쓴.",
+   "쓰던": "쓰던 adalah pemodifikasi retrospektif (dulu dipakai); keadaan yang tetap memakai 쓴.",
+   "쓰는": "쓰는 adalah pemodifikasi kini; keadaan yang tetap memakai pemodifikasi lampau 쓴.",
+   "동안": "동안 berarti 'selama'; pola keadaan memerlukan 채.",
+   "무는": "무는 adalah pemodifikasi kini dari 물다 (menggigit); keadaan yang tetap memakai pemodifikasi lampau 문.",
+   "물": "물 adalah pemodifikasi masa depan atau nomina 'air'; keadaan yang tetap memakai pemodifikasi lampau 문.",
+   "물던": "물던 adalah pemodifikasi retrospektif; keadaan yang tetap memakai pemodifikasi lampau 문."
+  }
  },
  "also-eul-gyeom": {
   "t": "-(으)ㄹ 겸 – sekalian",
-  "x": "Setelah vokal ㄹ 겸, setelah konsonan 을 겸; batang ㄹ 겸. Satu tindakan melayani dua tujuan atau lebih: \"운동도 할 겸 걸어서 가요.\" (Saya jalan kaki, sekalian olahraga.) \"바람도 쐴 겸 공원에 갔어요.\" (Saya ke taman, sekalian cari angin.) \"친구도 만날 겸 책도 살 겸 시내에 나갔어요.\" (Saya ke pusat kota untuk bertemu teman sekaligus membeli buku.) Antarnomina, 겸 berarti 'merangkap': 거실 겸 침실."
+  "x": "Setelah vokal tambahkan ㄹ 겸, setelah konsonan 을 겸; batang ㄹ menambahkan 겸. Satu tindakan melayani dua tujuan atau lebih: \"운동도 할 겸 걸어서 가요.\" (Saya berjalan kaki ke sana, sekalian berolahraga.) \"바람도 쐴 겸 공원에 갔어요.\" (Saya pergi ke taman, sekalian cari angin.) \"친구도 만날 겸 책도 살 겸 시내에 나갔어요.\" (Saya pergi ke pusat kota untuk bertemu teman sekaligus membeli buku.) Di antara nomina, 겸 berarti 'sekaligus berfungsi sebagai': 거실 겸 침실. Pemodifikasi sebelum 겸 adalah ㄹ / 을 masa depan dan tujuan pertama biasanya ditandai dengan 도.",
+  "mw": [
+   "Pemodifikasi sebelum 겸 adalah ㄹ, bukan 는 kini: 할 겸.",
+   "Verba memerlukan pemodifikasi ㄹ sebelum 겸: 만날 겸, bukan 만나 겸."
+  ],
+  "ow": {
+   "김": "김 dipakai dalam 는 김에 ('sekalian'); pola dua tujuan memerlukan 겸.",
+   "듯": "듯 berarti 'seolah-olah' (-는 듯하다); pola dua tujuan memerlukan 겸.",
+   "리": "리 adalah bagian dari -(으)ㄹ 리가 없다 (tidak mungkin); pola dua tujuan memerlukan 겸.",
+   "채": "채 dipakai dalam -(으)ㄴ 채 (dalam keadaan itu); pola dua tujuan memerlukan 겸."
+  }
  },
  "while-at-it-neun-gime": {
   "t": "-는 김에 – mumpung",
-  "x": "Verba memakai 는 김에 saat tindakan pertama berlangsung, atau (으)ㄴ 김에 bila sudah selesai. Memanfaatkan kesempatan untuk hal tambahan: \"시장에 가는 김에 과일도 사 왔어요.\" (Sekalian ke pasar, saya beli buah.) \"청소하는 김에 창문도 닦았어요.\" (Mumpung bersih-bersih, saya lap jendela juga.) \"서울에 온 김에 친구를 만났어요.\" (Mumpung di Seoul, saya menemui teman.) Tindakan kedua bukan tujuan awal."
+  "x": "Verba memakai 는 김에 saat tindakan pertama sedang berlangsung, atau (으)ㄴ 김에 saat sudah selesai. Anda memanfaatkan kesempatan untuk melakukan hal tambahan: \"시장에 가는 김에 과일도 사 왔어요.\" (Sekalian pergi ke pasar, saya juga membeli buah.) \"청소하는 김에 창문도 닦았어요.\" (Sekalian membersihkan, saya juga mengelap jendela.) \"서울에 온 김에 친구를 만났어요.\" (Karena sudah di Seoul, saya bertemu teman.) Tindakan kedua bukan tujuan awalnya. 김 adalah nomina, jadi partikel 에 selalu mengikutinya, dan tindakan kedua hanyalah bonus kecil.",
+  "mw": [
+   "Partikel 에 wajib setelah 김: 가는 김에, bukan 가는 김.",
+   "Tindakan pertama yang sudah selesai memakai (으)ㄴ 김에, bukan 채에: 온 김에."
+  ],
+  "ow": {
+   "뿐에": "뿐에 bukan bentuk yang benar; pola 'sekalian' memerlukan 김에.",
+   "채에": "채에 bukan bentuk yang benar; 채 dipakai sebagai 채로, dan pola 'sekalian' memerlukan 김에.",
+   "듯에": "듯에 bukan bentuk yang benar; pola 'sekalian' memerlukan 김에.",
+   "바람에": "바람에 menyatakan sebab tak terduga dengan hasil yang tidak diinginkan; pola 'sekalian' memerlukan 김에.",
+   "만큼": "만큼 berarti 'sebanyak/sejauh'; pola 'sekalian' memerlukan 김에.",
+   "채로": "채로 berarti 'dalam keadaan itu'; pola 'sekalian' memerlukan 김에.",
+   "지": "지 muncul dalam -지 않다 dan -지만; pola 'sekalian' memerlukan 김에.",
+   "적": "적 muncul dalam -(으)ㄴ 적이 있다 (pernah melakukan); pola 'sekalian' memerlukan 김에.",
+   "적에": "적에 berarti 'pada waktu' (어릴 적에); pola 'sekalian' memerlukan 김에."
+  }
  },
  "only-eul-ppunida": {
   "t": "-(으)ㄹ 뿐이다 – hanya saja",
-  "x": "Setelah vokal ㄹ 뿐, setelah konsonan 을 뿐; lampau -았을 / -었을 뿐; nomina langsung 뿐. Membatasi pernyataan, sering untuk meremehkan peran: \"저는 시키는 대로 했을 뿐이에요.\" (Saya hanya melakukan yang disuruh.) \"그냥 궁금할 뿐이에요.\" (Saya cuma penasaran.) \"남은 것은 기다림뿐이에요.\" (Yang tersisa hanya menunggu.) Beri spasi setelah akhiran verba (할 뿐), tidak setelah nomina (너뿐). 만 sekadar membatasi; 뿐이다 menambah 'tidak lebih'."
+  "x": "Setelah vokal tambahkan ㄹ 뿐, setelah konsonan 을 뿐; bentuk lampau -았을 / -었을 뿐; nomina memakai 뿐 langsung. Pola ini membatasi pernyataan, sering untuk merendahkan sesuatu: \"저는 시키는 대로 했을 뿐이에요.\" (Saya hanya melakukan seperti yang disuruh.) \"그냥 궁금할 뿐이에요.\" (Saya hanya penasaran.) \"남은 것은 기다림뿐이에요.\" (Yang tersisa hanyalah menunggu.) Beri spasi setelah akhiran verba (할 뿐), tetapi tidak setelah nomina (너뿐). 만 hanya membatasi; 뿐이다 menambahkan 'tidak lebih dari itu'. Bentuk lampaunya 았을 / 었을 뿐이에요, dengan pemodifikasi ㄹ.",
+  "mw": [
+   "Akhiran sopannya 이에요, bukan 이다요: 뿐이에요.",
+   "Pemodifikasi sebelum 뿐 adalah ㄹ / 을, bukan 던: 들었을 뿐이에요."
+  ],
+  "ow": {
+   "뿐이다요": "뿐이다요 bukan akhiran yang benar; bentuk sopannya 뿐이에요.",
+   "뿐이예요": "뿐이예요 adalah kesalahan ejaan yang umum; setelah 뿐 bentuk yang benar adalah 이에요.",
+   "뿐해요": "뿐해요 bukan akhiran yang benar; polanya adalah 뿐이에요.",
+   "물어봤던": "물어봤던 adalah pemodifikasi retrospektif; sebelum 뿐이에요 pemodifikasinya ㄹ: 물어봤을.",
+   "물어봤는": "물어봤는 mencampur penanda lampau dan kini; sebelum 뿐이에요 pemodifikasinya ㄹ: 물어봤을.",
+   "들었는": "들었는 mencampur penanda lampau dan kini; sebelum 뿐이에요 pemodifikasinya ㄹ: 들었을.",
+   "들었던": "들었던 adalah pemodifikasi retrospektif; sebelum 뿐이에요 pemodifikasinya ㄹ: 들었을.",
+   "듣었을": "듣었을 mengabaikan ketidakteraturan ㄷ; 듣다 menjadi 들었을 sebelum vokal.",
+   "했는 뿐이에요": "했는 mencampur penanda lampau dan kini; sebelum 뿐이에요 pemodifikasinya ㄹ: 했을 뿐이에요.",
+   "했던 뿐이에요": "했던 adalah pemodifikasi retrospektif; sebelum 뿐이에요 pemodifikasinya ㄹ: 했을 뿐이에요.",
+   "했을 뿐해요": "해요 tidak mengikuti 뿐; polanya adalah 했을 뿐이에요."
+  }
  },
  "pretend-neun-cheokhada": {
   "t": "-(으)ㄴ / 는 척하다 – pura-pura",

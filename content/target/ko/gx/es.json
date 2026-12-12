@@ -2527,43 +2527,179 @@
  },
  "because-neun-baram-e": {
   "t": "-는 바람에 – por culpa de (algo)",
-  "x": "Añade 는 바람에 a la raíz verbal (las raíces en ㄹ la pierden). Un hecho inesperado causa un resultado normalmente no deseado, contado en pasado: \"길이 막히는 바람에 늦었어요.\" (Llegué tarde por el atasco.) \"갑자기 비가 오는 바람에 옷이 젖었어요.\" (Un chaparrón me empapó la ropa.) \"휴대폰이 꺼지는 바람에 연락을 못 했어요.\" (Se me apagó el móvil y no pude avisar.) No lleva pasado antes de 는 ni admite después órdenes o planes futuros."
+  "x": "Añade 는 바람에 a la raíz del verbo (las raíces en ㄹ pierden la ㄹ). Un hecho inesperado provoca un resultado casi siempre no deseado, contado en pasado: \"길이 막히는 바람에 늦었어요.\" (Llegué tarde porque había atasco.) \"갑자기 비가 오는 바람에 옷이 젖었어요.\" (Una lluvia repentina me empapó la ropa.) \"휴대폰이 꺼지는 바람에 연락을 못 했어요.\" (Se me apagó el móvil y no pude contactar.) Antes de 는 no va marca de pasado, y después no se usan órdenes ni planes futuros. 바람 es aquí un sustantivo que significa 'viento' o 'causa', por eso el verbo anterior siempre lleva el modificador 는.",
+  "mw": [
+   "Sin marca de pasado antes de 바람에: 막히는 바람에, no 막힌 바람에.",
+   "El resultado no puede ser una orden: 옷이 젖었어요, no 우산을 가져가세요."
+  ],
+  "ow": {
+   "덕분에": "덕분에 significa 'gracias a' y atribuye un buen resultado; 는 바람에 expresa un resultado no deseado, por eso necesita 바람에.",
+   "동안에": "동안에 significa 'mientras' y marca un periodo de tiempo; no indica una causa, que requiere 바람에.",
+   "위해서": "위해서 significa 'para' y expresa una finalidad; no indica una causa, que requiere 바람에."
+  }
  },
  "thanks-to-deokbune": {
   "t": "-(으)ㄴ 덕분에 – gracias a",
-  "x": "Los verbos suelen llevar (으)ㄴ 덕분에 para algo ya hecho o 는 덕분에 para algo en curso; los sustantivos, 덕분에. Atribuye un resultado positivo: \"선생님이 도와주신 덕분에 합격했어요.\" (Aprobé gracias a la ayuda de mi profesor.) \"덕분에 잘 지내요.\" (Estoy bien, gracias.) \"날씨가 좋은 덕분에 즐겁게 여행했어요.\" (Gracias al buen tiempo, el viaje fue divertido.) Para un mal resultado usa -(으)ㄴ 탓에; 덕분에 en ese caso suena sarcástico."
+  "x": "Los verbos suelen llevar (으)ㄴ 덕분에 para algo ya hecho o 는 덕분에 para algo en curso; los sustantivos llevan 덕분에 directamente. Reconoce un resultado positivo: \"선생님이 도와주신 덕분에 합격했어요.\" (Gracias a la ayuda de mi profesor, aprobé.) \"덕분에 잘 지내요.\" (Estoy bien, gracias.) \"날씨가 좋은 덕분에 즐겁게 여행했어요.\" (Gracias al buen tiempo, el viaje fue divertido.) Para un resultado malo se usa -(으)ㄴ 탓에; 덕분에 con un resultado malo suena sarcástico. Un 덕분에 solo es también una respuesta cortés a '¿Cómo estás?'.",
+  "mw": [
+   "Un buen resultado lleva 덕분에, no 탓에, que culpa: 도와주신 덕분에.",
+   "Tras un sustantivo, 덕분에 va directamente, sin partícula de sujeto: 친구들 덕분에."
+  ],
+  "ow": {
+   "탓에": "탓에 culpa a una causa de un mal resultado; esta oración reconoce un buen resultado, que requiere 덕분에.",
+   "바람에": "바람에 da una causa inesperada con un resultado no deseado; un agradecimiento requiere 덕분에.",
+   "때문에서": "때문에서 no es una forma real; 때문에 da una razón neutra, mientras que el agradecimiento requiere 덕분에."
+  }
  },
  "blame-eun-tase": {
   "t": "-(으)ㄴ / 는 탓에 – por culpa de",
-  "x": "Los verbos en pasado y los adjetivos llevan (으)ㄴ 탓에, los verbos en presente 는 탓에 y los sustantivos 탓에. Señala la causa de un mal resultado e implica culpa: \"잠을 못 잔 탓에 하루 종일 피곤해요.\" (Como no dormí, estoy cansado todo el día.) \"성격이 급한 탓에 자주 실수해요.\" (Soy impaciente y me equivoco a menudo.) \"비 탓에 행사가 취소됐어요.\" (El acto se canceló por la lluvia.) Para buenos resultados usa 덕분에. 탓하다 significa echar la culpa."
+  "x": "Los verbos y adjetivos en pasado llevan (으)ㄴ 탓에, los verbos en presente 는 탓에 y los sustantivos 탓에. Indica la causa de un mal resultado e implica culpa: \"잠을 못 잔 탓에 하루 종일 피곤해요.\" (Como no dormí, estoy cansado todo el día.) \"성격이 급한 탓에 자주 실수해요.\" (Por ser impaciente, cometo errores a menudo.) \"비 탓에 행사가 취소됐어요.\" (El evento se canceló por la lluvia.) Para buenos resultados se usa 덕분에. 탓하다 significa culpar a alguien. A diferencia de 때문에, 탓에 siempre apunta a un resultado negativo.",
+  "mw": [
+   "Un mal resultado lleva 탓에, no 덕분에, que agradece: 못 잔 탓에.",
+   "Tras un sustantivo la forma es 탓에, no 탓이: 비 탓에 행사가 취소됐어요."
+  ],
+  "ow": {
+   "덕분에": "덕분에 reconoce un buen resultado; esta oración tiene un mal resultado, que requiere 탓에.",
+   "동안에": "동안에 significa 'mientras' y marca un periodo de tiempo; no indica una causa culpable, que requiere 탓에.",
+   "위해서": "위해서 significa 'para' y expresa una finalidad; no indica una causa culpable, que requiere 탓에.",
+   "반면에": "반면에 significa 'en cambio' y expresa contraste; no indica una causa, que requiere 탓에."
+  }
  },
  "almost-eul-ppeonhada": {
   "t": "-(으)ㄹ 뻔했다 – casi",
-  "x": "Tras vocal añade ㄹ 뻔했어요 (갈 뻔) y tras consonante 을 뻔했어요 (죽을 뻔); las raíces en ㄹ añaden 뻔했어요 (넘어질 뻔, 만들 뻔). Algo estuvo a punto de ocurrir, pero no ocurrió. Siempre en pasado: \"버스를 놓칠 뻔했어요.\" (Casi pierdo el autobús.) \"계단에서 넘어질 뻔했어요.\" (Casi me caigo en la escalera.) \"약속을 잊을 뻔했어요.\" (Casi olvido la cita.) A menudo lo precede 하마터면. No lo uses para cosas que sí pasaron, ni siquiera en parte."
+  "x": "Tras vocal añade ㄹ 뻔했어요 (갈 뻔), tras consonante 을 뻔했어요 (죽을 뻔); las raíces en ㄹ añaden 뻔했어요 (넘어질 뻔, 만들 뻔). Algo estuvo a punto de pasar, pero no pasó. Siempre va en pasado: \"버스를 놓칠 뻔했어요.\" (Casi pierdo el autobús.) \"계단에서 넘어질 뻔했어요.\" (Casi me caigo en las escaleras.) \"약속을 잊을 뻔했어요.\" (Casi olvido la cita.) A menudo lo precede 하마터면. No se usa para cosas que sí ocurrieron, ni siquiera en parte. El modificador antes de 뻔 es siempre ㄹ / 을, nunca la ㄴ del pasado.",
+  "mw": [
+   "Siempre termina en el pasado 뻔했어요, no en el presente 뻔해요.",
+   "El modificador antes de 뻔 es ㄹ / 을, no el pasado 은: 잊을 뻔했어요."
+  ],
+  "ow": {
+   "뻔해요": "뻔해요 es la forma de presente (y 뻔하다 también significa 'obvio'); el patrón de 'casi' va siempre en pasado: 뻔했어요.",
+   "뻔한다요": "뻔한다요 no es una terminación real; el patrón es 뻔했어요.",
+   "뻔하겠어요": "뻔하겠어요 expresa una suposición de futuro; el patrón de 'casi' va siempre en pasado: 뻔했어요.",
+   "잊은": "잊은 es el modificador de pasado; antes de 뻔 el modificador es ㄹ / 을: 잊을.",
+   "잊는": "잊는 es el modificador de presente; antes de 뻔 el modificador es ㄹ / 을: 잊을.",
+   "잊던": "잊던 es el modificador retrospectivo; antes de 뻔 el modificador es ㄹ / 을: 잊을.",
+   "뻔합니다": "뻔합니다 es el presente formal; el patrón de 'casi' va siempre en pasado: 뻔했어요.",
+   "번": "번 significa 'veces' (한 번); no es el sustantivo 뻔 del patrón de 'casi'.",
+   "편": "편 significa 'lado' (-는 편이다); no es el sustantivo 뻔 del patrón de 'casi'.",
+   "뿐": "뿐 significa 'solo' (-(으)ㄹ 뿐이다); no es el sustantivo 뻔 del patrón de 'casi'."
+  }
  },
  "not-only-eul-ppunman-anira": {
   "t": "-(으)ㄹ 뿐만 아니라 – no solo… sino",
-  "x": "Tras vocal añade ㄹ 뿐만 아니라 y tras consonante 을 뿐만 아니라; las raíces en ㄹ añaden 뿐만 아니라, igual que los sustantivos. La segunda parte suma algo del mismo signo, a menudo con 도: \"이 식당은 맛있을 뿐만 아니라 싸요.\" (Este restaurante no solo es bueno, también barato.) \"한국어뿐만 아니라 중국어도 해요.\" (Hablo no solo coreano, también chino.) Ambas partes deben ir en la misma dirección. Tras un sustantivo no hay espacio antes de 뿐."
+  "x": "Tras vocal añade ㄹ 뿐만 아니라, tras consonante 을 뿐만 아니라; las raíces en ㄹ añaden 뿐만 아니라; los sustantivos llevan 뿐만 아니라. La segunda parte añade algo más del mismo tipo, a menudo con 도: \"이 식당은 맛있을 뿐만 아니라 싸요.\" (Este restaurante no solo es sabroso, sino también barato.) \"한국어뿐만 아니라 중국어도 해요.\" (Hablo no solo coreano, sino también chino.) Ambas partes deben ir en la misma dirección, las dos buenas o las dos malas. Tras un sustantivo no hay espacio antes de 뿐. El bloque fijo es 뿐만 아니라 y sus partes no se pueden intercambiar.",
+  "mw": [
+   "La terminación fija es 뿐만 아니라; 뿐만 아니고 no se usa: 맛있을 뿐만 아니라.",
+   "Una raíz con consonante final necesita el modificador 을, no 는: 좋을 뿐만 아니라."
+  ],
+  "ow": {
+   "동안만": "동안만 significa 'solo durante un periodo'; el patrón 'no solo' requiere 뿐만 아니라.",
+   "때문만": "때문만 significa 'solo por causa de'; el patrón 'no solo' requiere 뿐만 아니라.",
+   "만큼만": "만큼만 significa 'solo tanto como'; el patrón 'no solo' requiere 뿐만 아니라.",
+   "아니고서": "아니고서 significa 'a menos que sea'; el patrón 'no solo' termina en 아니라.",
+   "말고서": "말고서 significa 'en lugar de'; el patrón 'no solo' termina en 아니라.",
+   "않아": "않아 es una forma de 않다 (no hacer); el patrón fijo es 뿐만 아니라.",
+   "좋았는": "좋았는 mezcla una marca de pasado con 는; el patrón 'no solo' necesita 좋을 antes de 뿐만 아니라.",
+   "좋는": "좋는 trata un adjetivo como un verbo; antes de 뿐만 아니라 necesita el modificador 을: 좋을.",
+   "좋아": "좋아 es la forma del estilo 해요; antes de 뿐만 아니라 necesita el modificador 을: 좋을."
+  }
  },
  "on-top-of-neun-deda-ga": {
   "t": "-(으)ㄴ / 는 데다가 – y encima",
-  "x": "Los adjetivos llevan (으)ㄴ 데다가, los verbos en presente 는 데다가 y los sustantivos 인 데다가. Añade un segundo hecho del mismo signo al primero; 가 suele omitirse: \"이 집은 넓은 데다가 깨끗해요.\" (Esta casa es amplia y además limpia.) \"비가 오는 데다가 바람도 불어요.\" (Llueve y encima hace viento.) \"늦은 데다 길까지 몰랐어요.\" (Llegaba tarde y encima no sabía el camino.) No unas algo bueno con algo malo; para eso usa -지만."
+  "x": "Los adjetivos llevan (으)ㄴ 데다가, los verbos en presente 는 데다가 y los sustantivos 인 데다가. Suma un segundo hecho en la misma dirección que el primero; a menudo se omite 가: \"이 집은 넓은 데다가 깨끗해요.\" (Esta casa es espaciosa y además está limpia.) \"비가 오는 데다가 바람도 불어요.\" (Llueve y, además, hace viento.) \"늦은 데다 길까지 몰랐어요.\" (Llegaba tarde y encima no conocía el camino.) No une un punto bueno con uno malo; para eso se usa -지만. Un hecho pasado lleva el modificador de pasado: 늦게 일어난 데다가.",
+  "mw": [
+   "데다가 se une directamente; 반면에다가 no es un conector real: 넓은 데다가.",
+   "Ambos hechos deben ir en la misma dirección: 너무 긴 데다가 지루했어요, no 재미있는 데다가 지루했어요."
+  ],
+  "ow": {
+   "바람에다가": "바람에다가 no es un conector real; el patrón de 'además' es 데다가.",
+   "탓에다가": "탓에다가 no es un conector real; el patrón de 'además' es 데다가.",
+   "때문에다가": "때문에다가 no es un conector real; el patrón de 'además' es 데다가.",
+   "대신에": "대신에 significa 'en lugar de'; el patrón de 'además' requiere 데다가.",
+   "탓에": "탓에 culpa a una causa de un mal resultado; añadir un segundo hecho requiere 데다가.",
+   "반면에": "반면에 significa 'en cambio' y contrasta; añadir un segundo hecho en la misma dirección requiere 데다가.",
+   "덕분에": "덕분에 reconoce una causa; añadir un segundo hecho en la misma dirección requiere 데다가."
+  }
  },
  "in-state-eun-chaero": {
   "t": "-(으)ㄴ 채(로) – sin cambiar de estado",
-  "x": "Tras vocal añade ㄴ 채로 y tras consonante 은 채로. Una segunda acción ocurre mientras el resultado de la primera sigue igual, a menudo de forma poco habitual: \"불을 켜 놓은 채로 잠들었어요.\" (Me dormí con la luz encendida.) \"신발을 신은 채 들어오지 마세요.\" (No entre con los zapatos puestos.) \"안경을 쓴 채로 세수했어요.\" (Me lavé la cara con las gafas puestas.) No sirve para dos acciones en curso; para eso está -(으)면서. 가다 y 오다 no suelen usarlo."
+  "x": "Tras vocal añade ㄴ 채로, tras consonante 은 채로. Una segunda acción ocurre mientras el resultado de la primera se mantiene sin cambios, a menudo de forma inusual: \"불을 켜 놓은 채로 잠들었어요.\" (Me dormí con la luz encendida.) \"신발을 신은 채 들어오지 마세요.\" (No entre con los zapatos puestos.) \"안경을 쓴 채로 세수했어요.\" (Me lavé la cara con las gafas puestas.) No sirve para dos acciones simultáneas en curso; para eso está -(으)면서. 가다 y 오다 normalmente no lo admiten. Se puede omitir 로: basta con 채 solo.",
+  "mw": [
+   "El modificador es el pasado ㄴ / 은, no el presente 는: 놓은 채로.",
+   "Antes de 채 una raíz vocálica solo toma ㄴ: 쓴 채로, no 쓸 채로."
+  ],
+  "ow": {
+   "논": "논 es el modificador de pasado del verbo 놀다; el verbo 놓다 necesita 놓은.",
+   "놓는": "놓는 es el modificador de presente; 'dejado en ese estado' lleva el modificador de pasado 놓은.",
+   "놓을": "놓을 es el modificador de futuro; 'dejado en ese estado' lleva el modificador de pasado 놓은.",
+   "때로": "때로 significa 'a veces'; el patrón de estado requiere 채로.",
+   "만큼로": "만큼로 no es una forma real; el patrón de estado requiere 채로.",
+   "동안로": "동안로 no es una forma real; el patrón de estado requiere 채로.",
+   "대": "대 no es aquí un sustantivo; el patrón de estado requiere 채.",
+   "때": "때 significa 'tiempo'; el patrón de estado requiere 채.",
+   "만큼": "만큼 significa 'hasta el punto de'; el patrón de estado requiere 채.",
+   "쓸": "쓸 es el modificador de futuro; un estado que permanece lleva el modificador de pasado 쓴.",
+   "쓰던": "쓰던 es el modificador retrospectivo (solía llevar); un estado que permanece lleva 쓴.",
+   "쓰는": "쓰는 es el modificador de presente; un estado que permanece lleva el modificador de pasado 쓴.",
+   "동안": "동안 significa 'durante'; el patrón de estado requiere 채.",
+   "무는": "무는 es el modificador de presente de 물다 (morder); un estado que permanece lleva el modificador de pasado 문.",
+   "물": "물 es el modificador de futuro o el sustantivo 'agua'; un estado que permanece lleva el modificador de pasado 문.",
+   "물던": "물던 es el modificador retrospectivo; un estado que permanece lleva el modificador de pasado 문."
+  }
  },
  "also-eul-gyeom": {
   "t": "-(으)ㄹ 겸 – de paso, y a la vez",
-  "x": "Tras vocal añade ㄹ 겸 y tras consonante 을 겸; las raíces en ㄹ añaden 겸. Una acción sirve para dos o más fines: \"운동도 할 겸 걸어서 가요.\" (Voy andando, y así hago ejercicio.) \"바람도 쐴 겸 공원에 갔어요.\" (Fui al parque, también para tomar el aire.) \"친구도 만날 겸 책도 살 겸 시내에 나갔어요.\" (Fui al centro para ver a un amigo y comprar un libro.) Entre sustantivos, 겸 significa 'que hace también de': 거실 겸 침실."
+  "x": "Tras vocal añade ㄹ 겸, tras consonante 을 겸; las raíces en ㄹ añaden 겸. Una acción cumple dos o más propósitos: \"운동도 할 겸 걸어서 가요.\" (Voy andando, también para hacer ejercicio.) \"바람도 쐴 겸 공원에 갔어요.\" (Fui al parque, también para tomar el aire.) \"친구도 만날 겸 책도 살 겸 시내에 나갔어요.\" (Fui al centro tanto para ver a un amigo como para comprar un libro.) Entre sustantivos, 겸 significa 'y que también sirve de': 거실 겸 침실. El modificador antes de 겸 es el futuro ㄹ / 을 y el primer propósito suele marcarse con 도.",
+  "mw": [
+   "El modificador antes de 겸 es ㄹ, no el presente 는: 할 겸.",
+   "Un verbo necesita el modificador ㄹ antes de 겸: 만날 겸, no 만나 겸."
+  ],
+  "ow": {
+   "김": "김 se usa en 는 김에 ('ya que estoy'); el patrón de doble propósito requiere 겸.",
+   "듯": "듯 significa 'como si' (-는 듯하다); el patrón de doble propósito requiere 겸.",
+   "리": "리 forma parte de -(으)ㄹ 리가 없다 (no hay manera); el patrón de doble propósito requiere 겸.",
+   "채": "채 se usa en -(으)ㄴ 채 (en ese estado); el patrón de doble propósito requiere 겸."
+  }
  },
  "while-at-it-neun-gime": {
   "t": "-는 김에 – ya que estás",
-  "x": "Los verbos llevan 는 김에 mientras la primera acción está en curso, o (으)ㄴ 김에 cuando ya está hecha. Se aprovecha la ocasión para algo extra: \"시장에 가는 김에 과일도 사 왔어요.\" (Ya que iba al mercado, compré también fruta.) \"청소하는 김에 창문도 닦았어요.\" (Ya que limpiaba, limpié las ventanas.) \"서울에 온 김에 친구를 만났어요.\" (Ya que estaba en Seúl, vi a un amigo.) La segunda acción no era el objetivo inicial."
+  "x": "Los verbos llevan 는 김에 mientras la primera acción está en curso, o (으)ㄴ 김에 cuando ya terminó. Aprovechas una oportunidad para hacer algo extra: \"시장에 가는 김에 과일도 사 왔어요.\" (Ya que iba al mercado, también compré fruta.) \"청소하는 김에 창문도 닦았어요.\" (Mientras limpiaba, también limpié las ventanas.) \"서울에 온 김에 친구를 만났어요.\" (Como estaba en Seúl de todos modos, vi a un amigo.) La segunda acción no era el objetivo original. 김 es un sustantivo, así que la partícula 에 siempre lo sigue, y la segunda acción es un pequeño extra.",
+  "mw": [
+   "La partícula 에 es obligatoria tras 김: 가는 김에, no 가는 김.",
+   "Una primera acción ya terminada lleva (으)ㄴ 김에, no 채에: 온 김에."
+  ],
+  "ow": {
+   "뿐에": "뿐에 no es una forma real; el patrón de 'ya que estoy' requiere 김에.",
+   "채에": "채에 no es una forma real; 채 se usa como 채로, y el patrón de 'ya que estoy' requiere 김에.",
+   "듯에": "듯에 no es una forma real; el patrón de 'ya que estoy' requiere 김에.",
+   "바람에": "바람에 da una causa inesperada con un resultado no deseado; el patrón de 'ya que estoy' requiere 김에.",
+   "만큼": "만큼 significa 'hasta el punto de'; el patrón de 'ya que estoy' requiere 김에.",
+   "채로": "채로 significa 'en ese estado'; el patrón de 'ya que estoy' requiere 김에.",
+   "지": "지 aparece en -지 않다 y -지만; el patrón de 'ya que estoy' requiere 김에.",
+   "적": "적 aparece en -(으)ㄴ 적이 있다 (haber hecho alguna vez); el patrón de 'ya que estoy' requiere 김에.",
+   "적에": "적에 significa 'en el momento de' (어릴 적에); el patrón de 'ya que estoy' requiere 김에."
+  }
  },
  "only-eul-ppunida": {
   "t": "-(으)ㄹ 뿐이다 – solo, nada más",
-  "x": "Tras vocal añade ㄹ 뿐 y tras consonante 을 뿐; en pasado -았을 / -었을 뿐; los sustantivos llevan 뿐 directamente. Limita una afirmación, a menudo para quitarle importancia: \"저는 시키는 대로 했을 뿐이에요.\" (Solo hice lo que me mandaron.) \"그냥 궁금할 뿐이에요.\" (Es simple curiosidad.) \"남은 것은 기다림뿐이에요.\" (Solo queda esperar.) Tras terminación verbal se separa (할 뿐); tras sustantivo no (너뿐). 만 solo restringe; 뿐이다 añade 'nada más que eso'."
+  "x": "Tras vocal añade ㄹ 뿐, tras consonante 을 뿐; el pasado es -았을 / -었을 뿐; los sustantivos llevan 뿐 directamente. Limita una afirmación, a menudo para restarle importancia: \"저는 시키는 대로 했을 뿐이에요.\" (Solo hice lo que me dijeron.) \"그냥 궁금할 뿐이에요.\" (Solo tengo curiosidad.) \"남은 것은 기다림뿐이에요.\" (Solo queda esperar.) Va separado tras la terminación de un verbo (할 뿐), pero no tras un sustantivo (너뿐). 만 simplemente restringe; 뿐이다 añade 'nada más que eso'. El pasado es 았을 / 었을 뿐이에요, con el modificador ㄹ.",
+  "mw": [
+   "La terminación cortés es 이에요, no 이다요: 뿐이에요.",
+   "El modificador antes de 뿐 es ㄹ / 을, no 던: 들었을 뿐이에요."
+  ],
+  "ow": {
+   "뿐이다요": "뿐이다요 no es una terminación real; la forma cortés es 뿐이에요.",
+   "뿐이예요": "뿐이예요 es una falta de ortografía frecuente; tras 뿐 la forma correcta es 이에요.",
+   "뿐해요": "뿐해요 no es una terminación real; el patrón es 뿐이에요.",
+   "물어봤던": "물어봤던 es el modificador retrospectivo; antes de 뿐이에요 el modificador es ㄹ: 물어봤을.",
+   "물어봤는": "물어봤는 mezcla marcas de pasado y presente; antes de 뿐이에요 el modificador es ㄹ: 물어봤을.",
+   "들었는": "들었는 mezcla marcas de pasado y presente; antes de 뿐이에요 el modificador es ㄹ: 들었을.",
+   "들었던": "들었던 es el modificador retrospectivo; antes de 뿐이에요 el modificador es ㄹ: 들었을.",
+   "듣었을": "듣었을 ignora la irregularidad de ㄷ; 듣다 pasa a 들었을 ante vocal.",
+   "했는 뿐이에요": "했는 mezcla marcas de pasado y presente; antes de 뿐이에요 el modificador es ㄹ: 했을 뿐이에요.",
+   "했던 뿐이에요": "했던 es el modificador retrospectivo; antes de 뿐이에요 el modificador es ㄹ: 했을 뿐이에요.",
+   "했을 뿐해요": "해요 no sigue a 뿐; el patrón es 했을 뿐이에요."
+  }
  },
  "pretend-neun-cheokhada": {
   "t": "-(으)ㄴ / 는 척하다 – fingir",

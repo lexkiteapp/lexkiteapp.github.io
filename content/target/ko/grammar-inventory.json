@@ -4191,7 +4191,28 @@
    "example": "길이 막히는 바람에 늦었어요.",
    "example_en": "I was late because the road was jammed.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 는 바람에 + 과거 (뜻밖의 나쁜 결과) · ㄹ어간 ㄹ탈락",
+   "mistakes": [
+    {
+     "wrong": "길이 막힌 바람에 늦었어요.",
+     "right": "길이 막히는 바람에 늦었어요."
+    },
+    {
+     "wrong": "비가 오는 바람에 우산을 가져가세요.",
+     "right": "비가 오는 바람에 옷이 젖었어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "길이 막히는 바람에 늦었어요.",
+     "en": "I was late because the road was jammed."
+    },
+    {
+     "s": "휴대폰이 꺼지는 바람에 연락을 못 했어요.",
+     "en": "My phone died, so I couldn't get in touch."
+    }
+   ]
   },
   {
    "id": "thanks-to-deokbune",
@@ -4202,7 +4223,28 @@
    "example": "선생님이 도와주신 덕분에 합격했어요.",
    "example_en": "Thanks to the teacher's help, I passed.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + (으)ㄴ 덕분에 · 는 덕분에 · N + 덕분에 · 덕분에 잘 지내요",
+   "mistakes": [
+    {
+     "wrong": "선생님이 도와주신 탓에 합격했어요.",
+     "right": "선생님이 도와주신 덕분에 합격했어요."
+    },
+    {
+     "wrong": "친구들이 덕분에 한국 생활이 즐거워요.",
+     "right": "친구들 덕분에 한국 생활이 즐거워요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "선생님이 도와주신 덕분에 합격했어요.",
+     "en": "Thanks to the teacher's help, I passed."
+    },
+    {
+     "s": "덕분에 잘 지내요.",
+     "en": "I'm doing well, thank you."
+    }
+   ]
   },
   {
    "id": "blame-eun-tase",
@@ -4213,7 +4255,28 @@
    "example": "잠을 못 잔 탓에 하루 종일 피곤해요.",
    "example_en": "I'm tired all day because I couldn't sleep.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + (으)ㄴ 탓에 · 는 탓에 · N + 탓에 · 탓하다",
+   "mistakes": [
+    {
+     "wrong": "잠을 못 잔 덕분에 하루 종일 피곤해요.",
+     "right": "잠을 못 잔 탓에 하루 종일 피곤해요."
+    },
+    {
+     "wrong": "비 탓이 행사가 취소됐어요.",
+     "right": "비 탓에 행사가 취소됐어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "잠을 못 잔 탓에 하루 종일 피곤해요.",
+     "en": "I'm tired all day because I couldn't sleep."
+    },
+    {
+     "s": "비 탓에 행사가 취소됐어요.",
+     "en": "The event was cancelled due to rain."
+    }
+   ]
   },
   {
    "id": "almost-eul-ppeonhada",
@@ -4224,7 +4287,28 @@
    "example": "버스를 놓칠 뻔했어요.",
    "example_en": "I almost missed the bus.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ 뻔했어요 · 어간(받침○) + 을 뻔했어요 · 하마터면 + ... 뻔했어요",
+   "mistakes": [
+    {
+     "wrong": "버스를 놓칠 뻔해요.",
+     "right": "버스를 놓칠 뻔했어요."
+    },
+    {
+     "wrong": "약속을 잊은 뻔했어요.",
+     "right": "약속을 잊을 뻔했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "버스를 놓칠 뻔했어요.",
+     "en": "I almost missed the bus."
+    },
+    {
+     "s": "약속을 잊을 뻔했어요.",
+     "en": "I almost forgot the appointment."
+    }
+   ]
   },
   {
    "id": "not-only-eul-ppunman-anira",
@@ -4235,7 +4319,28 @@
    "example": "이 식당은 맛있을 뿐만 아니라 싸요.",
    "example_en": "This restaurant is not only delicious but also cheap.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ 뿐만 아니라 · 어간(받침○) + 을 뿐만 아니라 · N + 뿐만 아니라 + ...도",
+   "mistakes": [
+    {
+     "wrong": "이 식당은 맛있을 뿐만 아니고 싸요.",
+     "right": "이 식당은 맛있을 뿐만 아니라 싸요."
+    },
+    {
+     "wrong": "운동은 몸에 좋는 뿐만 아니라 기분에도 도움이 돼요.",
+     "right": "운동은 몸에 좋을 뿐만 아니라 기분에도 도움이 돼요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 식당은 맛있을 뿐만 아니라 싸요.",
+     "en": "This restaurant is not only delicious but also cheap."
+    },
+    {
+     "s": "한국어뿐만 아니라 중국어도 해요.",
+     "en": "I speak not just Korean but Chinese too."
+    }
+   ]
   },
   {
    "id": "on-top-of-neun-deda-ga",
@@ -4246,7 +4351,28 @@
    "example": "이 집은 넓은 데다가 깨끗해요.",
    "example_en": "This house is spacious and, on top of that, clean.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "A + (으)ㄴ 데다가 · V + 는 데다가 · N + 인 데다가 · 데다 (가 생략)",
+   "mistakes": [
+    {
+     "wrong": "이 집은 넓은 반면에다가 깨끗해요.",
+     "right": "이 집은 넓은 데다가 깨끗해요."
+    },
+    {
+     "wrong": "그 영화는 재미있는 데다가 지루했어요.",
+     "right": "그 영화는 너무 긴 데다가 지루했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 집은 넓은 데다가 깨끗해요.",
+     "en": "This house is spacious and, on top of that, clean."
+    },
+    {
+     "s": "비가 오는 데다가 바람도 불어요.",
+     "en": "It's raining, and windy on top of that."
+    }
+   ]
   },
   {
    "id": "in-state-eun-chaero",
@@ -4257,7 +4383,28 @@
    "example": "불을 켜 놓은 채로 잠들었어요.",
    "example_en": "I fell asleep with the light on.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + (으)ㄴ 채(로) · 놓은 채로 · 신은 채 · 쓴 채로",
+   "mistakes": [
+    {
+     "wrong": "불을 켜 놓는 채로 잠들었어요.",
+     "right": "불을 켜 놓은 채로 잠들었어요."
+    },
+    {
+     "wrong": "안경을 쓸 채로 세수를 했어요.",
+     "right": "안경을 쓴 채로 세수를 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "불을 켜 놓은 채로 잠들었어요.",
+     "en": "I fell asleep with the light on."
+    },
+    {
+     "s": "신발을 신은 채 들어오지 마세요.",
+     "en": "Don't come in with your shoes on."
+    }
+   ]
   },
   {
    "id": "also-eul-gyeom",
@@ -4268,7 +4415,28 @@
    "example": "운동도 할 겸 걸어서 가요.",
    "example_en": "I walk there to get some exercise as well.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ 겸 · 어간(받침○) + 을 겸 · V + ㄹ 겸 V + ㄹ 겸 · N 겸 N",
+   "mistakes": [
+    {
+     "wrong": "운동도 하는 겸 걸어서 가요.",
+     "right": "운동도 할 겸 걸어서 가요."
+    },
+    {
+     "wrong": "친구도 만나 겸 서울에 갔어요.",
+     "right": "친구도 만날 겸 서울에 갔어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "운동도 할 겸 걸어서 가요.",
+     "en": "I walk there to get some exercise as well."
+    },
+    {
+     "s": "바람도 쐴 겸 공원에 갔어요.",
+     "en": "I went to the park, also to get some air."
+    }
+   ]
   },
   {
    "id": "while-at-it-neun-gime",
@@ -4279,7 +4447,28 @@
    "example": "시장에 가는 김에 과일도 사 왔어요.",
    "example_en": "While going to the market, I also bought some fruit.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 는 김에 · (으)ㄴ 김에 · 말이 나온 김에",
+   "mistakes": [
+    {
+     "wrong": "시장에 가는 김 과일도 사 왔어요.",
+     "right": "시장에 가는 김에 과일도 사 왔어요."
+    },
+    {
+     "wrong": "서울에 오는 채에 친구를 만났어요.",
+     "right": "서울에 온 김에 친구를 만났어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "시장에 가는 김에 과일도 사 왔어요.",
+     "en": "While going to the market, I also bought some fruit."
+    },
+    {
+     "s": "서울에 온 김에 친구를 만났어요.",
+     "en": "Since I was in Seoul anyway, I met a friend."
+    }
+   ]
   },
   {
    "id": "only-eul-ppunida",
@@ -4290,7 +4479,28 @@
    "example": "저는 시키는 대로 했을 뿐이에요.",
    "example_en": "I only did as I was told.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간 + (으)ㄹ 뿐이에요 · 았을 / 었을 뿐이에요 · N + 뿐이에요",
+   "mistakes": [
+    {
+     "wrong": "저는 시키는 대로 했을 뿐이다요.",
+     "right": "저는 시키는 대로 했을 뿐이에요."
+    },
+    {
+     "wrong": "저는 이름만 들었던 뿐이에요.",
+     "right": "저는 이름만 들었을 뿐이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 시키는 대로 했을 뿐이에요.",
+     "en": "I only did as I was told."
+    },
+    {
+     "s": "그냥 궁금할 뿐이에요.",
+     "en": "I'm just curious."
+    }
+   ]
   },
   {
    "id": "pretend-neun-cheokhada",
