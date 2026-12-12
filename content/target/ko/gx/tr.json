@@ -1096,7 +1096,31 @@
  },
  "adnominal-adj": {
   "t": "형용사 + -(으)ㄴ + isim",
-  "x": "Sıfatı ismin önüne koymak için ünlüden sonra ㄴ (예쁘다 → 예쁜), ünsüzden sonra 은 (작다 → 작은) ekleyin. \"예쁜 꽃을 샀어요.\" (Güzel çiçekler aldım.) \"작은 방에 살아요.\" (Küçük bir odada yaşıyorum.) ㅂ düzensizleri 운 verir (춥다 → 추운), ㄹ kökleri ㄹ'yi düşürür (길다 → 긴). 있다 / 없다 içeren sıfatlar 는 alır: \"재미있는 책이에요.\" (İlginç bir kitap.) İsimden önce 해요 biçimi kullanmayın."
+  "x": "Sıfatı isimden önce kullanmak için ünlüden sonra ㄴ (예쁘다 → 예쁜, 크다 → 큰), ünsüzden sonra 은 ekleyin (작다 → 작은, 좋다 → 좋은). \"예쁜 꽃을 샀어요.\" (Güzel bir çiçek aldım.) \"작은 방에 살아요.\" (Küçük bir odada yaşıyorum.) ㅂ düzensizlerinde 운 olur (춥다 → 추운, 맵다 → 매운); ㄹ ile biten gövdelerde ㄹ düşer (길다 → 긴). 있다 veya 없다 ile biten sıfatlar 는 alır: \"재미있는 책이에요.\" (İlginç bir kitap.) 해요 biçimini ya da sözlük biçimini (예뻐, 예쁘다) asla doğrudan isimden önce koymayın. İsimsiz aynı biçim normal bir cümle sonudur: \"꽃이 예뻐요.\"",
+  "mw": [
+   "İsimden önce gövdeye ㄴ gerekir: 예쁜 꽃, 예쁘 꽃 değil.",
+   "ㅂ düzensiz gövdeler 은 değil 운 olur: 추운 날씨, 춥은 날씨 değil."
+  ],
+  "ow": {
+   "예쁠은": "예쁠은, gelecek zaman ekı ㄹ ile 은'ü karıştırır; isimden önceki sıfat yalnızca ㄴ alır: 예쁜.",
+   "예뻐": "예뻐 해요tarzı bağlama biçimidir; isimden önce 예쁜 gerekir.",
+   "예쁘": "예쁘 yalın gövdedir ve isimden önce gelemez; ㄴ ekleyip 예쁜 yapın.",
+   "클은": "클은 ㄹ ile 은'ü karıştırır; 크 gövdesi yalnızca ㄴ alır ve 큰 olur.",
+   "커": "커, 크다'nın 해요 tarzı biçimidir; isimden önce 큰 gerekir.",
+   "크": "크 yalın gövdedir ve ismi niteleyemez; ㄴ ekleyip 큰 yapın.",
+   "좋을은": "좋을은 iki eki üst üste yığar; ünsüzlü gövde isimden önce yalnızca 은 alır: 좋은.",
+   "좋아": "좋아, 좋다'nın 해요 tarzı biçimidir; isimden önce 좋은 gerekir.",
+   "좋": "좋 yalın gövdedir ve ismi niteleyemez; 은 ekleyip 좋은 yapın.",
+   "맵은": "맵은 ㅂ düzensizliğini yok sayar; 맵다 ünlüden önce ㅂ'yi 우'ya çevirir ve 매운 olur.",
+   "맵는": "맵는 fiillerin şimdiki zaman sıfat eki 는'yı kullanır; sıfatlar ㄴ / 은 alır (ㅂ düzensiz: 매운).",
+   "매워": "매워, 맵다'nın 해요 tarzı biçimidir; isimden önce 매운 gerekir.",
+   "작아": "작아, 작다'nın 해요 tarzı biçimidir; isimden önce 작은 gerekir.",
+   "작다": "작다 sözlük biçimidir; 작은 olarak değişmeden isimden önce gelemez.",
+   "작는": "작는 yanlışlıkla fiil eki 는'yı kullanır; ünsüzden sonra sıfatlar 은 alır: 작은.",
+   "슬프다": "슬프다 sözlük biçimidir; isimden önce 슬픈 olur.",
+   "슬퍼": "슬퍼, 슬프다'nın 해요 tarzı biçimidir; isimden önce 슬픈 gerekir.",
+   "슬프는": "슬프는 yanlışlıkla fiil eki 는'yı kullanır; ünlüden sonra sıfatlar ㄴ alır: 슬픈."
+  }
  },
  "adnominal-present": {
   "t": "동사 + -는 + isim",
@@ -1116,39 +1140,183 @@
  },
  "adnominal-past": {
   "t": "동사 + -(으)ㄴ + isim – geçmiş",
-  "x": "İsmi niteleyen tamamlanmış eylem için ünlüden sonra ㄴ (보다 → 본), ünsüzden sonra 은 (먹다 → 먹은). ㄹ kökleri ㄹ'yi düşürür (만들다 → 만든); 듣다 들은 olur. \"어제 본 영화가 재미있었어요.\" (Dün izlediğim film güzeldi.) \"아침에 먹은 빵이 맛있었어요.\" (Sabah yediğim ekmek lezzetliydi.) Aynı biçim sıfatlarda şimdiki (작은), fiillerde geçmiş anlamı taşır. Öncesine 았 / 었 eklemeyin."
+  "x": "Bir ismi tamamlanmış bir eylemle betimlemek için ünlüden sonra ㄴ (보다 → 본, 사다 → 산), ünsüzden sonra 은 ekleyin (먹다 → 먹은, 찍다 → 찍은). ㄹ gövdelerinde ㄹ düşer (만들다 → 만든), ㄷ düzensizinde 듣다 → 들은 olur. \"어제 본 영화가 재미있었어요.\" (Dün izlediğim film eğlenceliydi.) \"아침에 먹은 빵이 맛있었어요.\" (Sabah yediğim ekmek lezzetliydi.) Sıfat ekiyle aynı biçimdedir, ama fiilde geçmiş, sıfatta şimdiki zaman anlamı verir. Önüne asla 았 veya 었 koymayın: 먹었은 yanlıştır. 먹는 (şimdi) ve 먹을 (henüz değil) ile karşılaştırın.",
+  "mw": [
+   "Ünlü gövdeden sonra geçmiş sıfat eki yalnızca ㄴ'dir: 본, 보은 değil.",
+   "ㄹ gövdeleri ㄴ'den önce ㄹ'yi düşürür: 만든, 만들은 değil."
+  ],
+  "ow": {
+   "보는": "보는 şimdiki zaman sıfat ekidir; dün görülen film için geçmiş sıfat eki 본 gerekir.",
+   "보": "보 yalın gövdedir ve isimden önce gelemez; ㄴ ekleyip 본 yapın.",
+   "볼": "볼 gelecek zaman sıfat ekidir; geçmişte olan bir olay için 본 gerekir.",
+   "만들": "만들 gelecek zaman sıfat ekidir (yapılacak şey); hazır olmuş yemek için 만든 gerekir.",
+   "만드는": "만드는 şimdiki zaman sıfat ekidir; zaten yapılmış yemek için 만든 gerekir.",
+   "만들은": "만들은 ㄹ gövdesine 은 ekler; ㄹ gövdeleri ㄹ'yi düşürüp ㄴ alır: 만든.",
+   "사는": "사는 şimdiki zaman sıfat ekidir (şimdi almak ya da yaşamak); dün alınan çanta için 산 gerekir.",
+   "사은": "사은 ünlü gövdeye 은 ekler; ünlü gövde yalnızca ㄴ alır: 산.",
+   "살": "살 gelecek zaman sıfat ekidir (alacak ya da yaşayacak); geçmişte alınmış bir şey için 산 gerekir.",
+   "먹운": "먹운 gerçek bir biçim değildir; ünsüz gövde geçmiş sıfat ekinde 은 alır: 먹은.",
+   "먹는": "먹는 şimdiki zaman sıfat ekidir; zaten yenmiş öğle yemeği için geçmiş sıfat eki 먹은 gerekir.",
+   "먹을": "먹을 gelecek zaman sıfat ekidir; zaten yenmiş yemek için 먹은 gerekir.",
+   "찍는": "찍는 şimdiki zaman sıfat ekidir; zaten çekilmiş fotoğraf için 찍은 gerekir.",
+   "찍운": "찍운 gerçek bir biçim değildir; ünsüz gövde geçmiş sıfat ekinde 은 alır: 찍은.",
+   "찍을": "찍을 gelecek zaman sıfat ekidir; zaten çekilmiş fotoğraf için 찍은 gerekir."
+  }
  },
  "adnominal-future": {
   "t": "동사 + -(으)ㄹ + isim – yapılacak",
-  "x": "Henüz yapılmamış şey için ünlüden sonra ㄹ (할), ünsüzden sonra 을 (먹을); ㄹ kökleri olduğu gibi kalır (살 집). \"내일 먹을 음식을 준비해요.\" (Yarın yenecek yemeği hazırlıyorum.) \"오늘은 할 일이 많아요.\" (Bugün yapacak çok işim var.) \"마실 물 있어요?\" (İçecek su var mı?) Kesin gelecek değil, çoğu zaman 'yapılacak' veya 'yapmak için' demektir. 먹는 (şu an yenen) ve 먹은 (yenmiş) ile karşılaştırın."
+  "x": "Henüz yapılmamış şeyler için ünlüden sonra ㄹ (하다 → 할, 보다 → 볼), ünsüzden sonra 을 ekleyin (먹다 → 먹을, 입다 → 입을); ㄹ gövdeleri aynen kalır (살다 → 살). \"내일 먹을 음식을 준비해요.\" (Yarın yiyeceğim yemeği hazırlıyorum.) \"오늘은 할 일이 많아요.\" (Bugün yapacak çok işim var.) \"마실 물 있어요?\" (İçecek su var mı?) Çoğu zaman kesin gelecek değil, 'yapılacak' ya da 'yapmak için' anlamı verir. 먹는 (şimdi yeme), 먹은 (yenmiş) ve 먹던 (yerdi) ile karşılaştırın. Ünlü gövdeye asla 하을 veya 가을 yazmayın; sadece ㄹ gerekirken 을 eklerler.",
+  "mw": [
+   "Henüz yapılmamış eylemler gelecek sıfat eki ister: 먹을 음식, 먹는 음식 değil.",
+   "Ünlü gövde yalnızca ㄹ alır: 할 일, 하을 일 değil."
+  ],
+  "ow": {
+   "먹을은": "먹을은 iki eki üst üste yığar; gelecek sıfat eki isimden önce yalnızca 먹을'dır.",
+   "먹던": "먹던 geçmişe dönük sıfat ekidir (yerdi); yarın için hazırlanan yemek 먹을 ister.",
+   "먹은": "먹은 geçmiş sıfat ekidir; henüz yenmemiş yemek için 먹을 gerekir.",
+   "한": "한, 하다'nın geçmiş sıfat ekidir; yapılacak bir iş için 할 gerekir.",
+   "하던": "하던 geçmişe dönük sıfat ekidir (yapardı); yapılacak bir şey için 할 gerekir.",
+   "하을": "하을 ünlü gövdeye 을 ekler; ünlü gövde yalnızca ㄹ alır: 할.",
+   "본": "본 geçmiş sıfat ekidir; henüz izlenmemiş film için 볼 gerekir.",
+   "보던": "보던 geçmişe dönük sıfat ekidir; henüz izlenmemiş film için 볼 gerekir.",
+   "보을": "보을 ünlü gövdeye 을 ekler; ünlü gövde yalnızca ㄹ alır: 볼.",
+   "입던": "입던 geçmişe dönük sıfat ekidir (daha önce giyilen giysi); yarın için giysi 입을 ister.",
+   "입은": "입은 geçmiş sıfat ekidir (zaten giyilmiş giysi); yarın için giysi 입을 ister.",
+   "살던": "살던 geçmişe dönük sıfat ekidir (eskiden yaşadığım yer); gelecekteki ev için 살 gerekir.",
+   "산": "산, 사다 ya da 살다'nın geçmiş sıfat ekidir; sonradan yaşanacak ev için 살 gerekir.",
+   "살을": "살을 ㄹ gövdesine 을 ekler; ㄹ gövdeleri yalnızca ㄹ alır, yani 살 aynen kalır.",
+   "가을": "가을 'sonbahar' demektir ve 가 + 을 gibi de görünür; ünlü gövde yalnızca ㄹ alır: 갈.",
+   "가던": "가던 geçmişe dönük sıfat ekidir (eskiden gittiğim yer); henüz belirsiz bir yer için 갈 gerekir.",
+   "간": "간 geçmiş sıfat ekidir; henüz kararlaştırılmamış bir yer için gelecek sıfat eki 갈 gerekir."
+  }
  },
  "nominalizer-gi": {
   "t": "-기 – fiilden isim",
-  "x": "Herhangi bir köke 기 eklenince isim olur: 읽기, 걷기, 말하기. Etkinlikleri çoğu zaman genel kavram, hobi veya liste maddesi olarak adlandırır ve ek alır: \"저는 책 읽기를 좋아해요.\" (Kitap okumayı severim.) \"한국어 말하기가 어려워요.\" (Korece konuşmak zor.) \"요리하기를 배워요.\" (Yemek yapmayı öğreniyorum.) -기 전에, -기 때문에, -기로 하다 gibi kalıplarda geçer. Yaşanan somut eylem için -는 것 genellikle daha güvenlidir."
+  "x": "Herhangi bir fiil gövdesine 기 ekleyerek isim yapın: 읽기, 걷기, 말하기. Etkinlikleri genel fikirler, hobiler ya da liste maddeleri olarak adlandırır ve ardından ek alır: \"저는 책 읽기를 좋아해요.\" (Kitap okumayı severim.) \"한국어 말하기가 어려워요.\" (Korece konuşmak zor.) \"제 취미는 사진 찍기예요.\" (Hobim fotoğraf çekmek.) Ayrıca -기 전에, -기 때문에, -기로 하다 ve -기 시작하다 gibi kalıplarda görülür. Biçim her fiil için aynıdır, son ünsüze göre değişmez. Görülen ya da yaşanan somut bir eylem için genellikle -는 것 daha güvenlidir.",
+  "mw": [
+   "İsim eki 기'dir ve ardından bir ek gelir: 읽기를, 읽는를 değil.",
+   "음 başka bir isim ekidir ve bu şekilde birleşmez: 말하기가, 말하음가 değil."
+  ],
+  "ow": {
+   "고": "고 've' demektir ve cümleleri bağlar; fiili isme çevirmez.",
+   "는": "는 şimdiki zaman sıfat eki ya da konu ekidir; tek başına fiili isim yapamaz.",
+   "음": "음 daha seyrek bir isim ekidir, duyurularda ve yazıda kullanılır; bu günlük cümle için 기 gerekir.",
+   "지": "지, -지 않다 (olumsuz) ve -지 못하다 kalıplarının parçasıdır; fiili isim yapmaz.",
+   "게": "게 sıfatı zarfa çevirir (-게); burada isim biçimi gerekir: 기."
+  }
  },
  "nominalizer-neun-geot": {
   "t": "-는 것 – yapma işi",
-  "x": "Fiil köküne 는 것 ekleyin (ㄹ kökleri ㄹ'yi düşürür: 만드는 것). Bütün cümlecik isim gibi davranır: \"저는 책을 읽는 것을 좋아해요.\" (Kitap okumayı severim.) \"아침에 일어나는 것이 힘들어요.\" (Sabah kalkmak zor.) Konuşmada kısalır: 것이 → 게, 것을 → 걸, 것은 → 건. \"노래하는 게 재미있어요.\" (Şarkı söylemek eğlenceli.) 것 'şey' de demektir, bu yüzden 먹는 것 'yiyecek' olabilir; bağlam belirler."
+  "x": "Fiil gövdesine 는 것 ekleyin (ㄹ gövdelerinde ㄹ düşer: 만드는 것). Bütün bir yan cümleyi isim gibi kullanmayı sağlar: \"저는 책을 읽는 것을 좋아해요.\" (Kitap okumayı severim.) \"아침에 일어나는 것이 힘들어요.\" (Sabah kalkmak zor.) Konuşmada kısalır: 것이 → 게, 것을 → 걸, 것은 → 건. \"노래하는 게 재미있어요.\" (Şarkı söylemek eğlenceli.) 것 aynı zamanda 'şey' demektir, bu yüzden 먹는 것 'yiyecek' anlamına gelebilir; bağlam belirler. Kısa biçime ek eklemeyin: 게 zaten 이'yi, 걸 zaten 을'ı içerir. 기 ile karşılaştırın; o daha soyut durur.",
+  "mw": [
+   "Kullanılacak isim 것'tir, 수 değil: 읽는 것을 좋아해요.",
+   "Kısa biçim 게 zaten 이 ekini içerir, bir tane daha eklemeyin: 일어나는 게, 일어나는 걸이 değil."
+  ],
+  "ow": {
+   "수": "수, -(으)ㄹ 수 있다 (-ebilmek) kalıbındaki isimdir; 'eylemin kendisi' anlamına gelmez, bu yüzden 것 gerekir.",
+   "줄": "줄, -(으)ㄹ 줄 알다 (nasıl yapılacağını bilmek) kalıbında görülür; 'eylem' anlamlı isim değildir.",
+   "중": "중 'ortasında' demektir (공부하는 중); fiili isme çevirmez.",
+   "데": "데 'yer ya da durum' anlamlı bir isimdir (-는 데 필요하다); 'hobim fotoğraf çekmek' cümlesine uymaz.",
+   "게": "게, 것이'nin (özne) kısa biçimidir; bu cümle nesne biçimi 걸 ister.",
+   "거에": "거에 bulunma eğiyle 'şeyde' anlamına gelir; 싫어하다'nın nesnesi için 걸 gerekir.",
+   "거의": "거의 'neredeyse' demektir; başka bir sözcüktür ve 것을'ın kısa biçimi değildir.",
+   "걸": "걸, 것을'ın (nesne) kısa biçimidir; bu cümlede 힘들다 var ve özne biçimi 게 gerekir.",
+   "거를": "거를, 것을'ın günlük bir yazımıdır, ama konuşmadaki kısa biçim 걸'dir."
+  }
  },
  "adverb-ge": {
   "t": "-게 – zarf biçimi",
-  "x": "Sıfat köküne 게 ekleyin; son ünsüz değişiklik yaratmaz: 맛있게, 크게, 예쁘게. Eylemin nasıl yapıldığını anlatır: \"음식을 맛있게 먹었어요.\" (Yemeği afiyetle yedim.) \"크게 말해 주세요.\" (Lütfen yüksek sesle konuşun.) \"방을 깨끗하게 청소했어요.\" (Odayı tertemiz yaptım.) Bazı sözcüklerin ayrı zarfı vardır, öğrenmelisiniz: 많이, 빨리, 일찍 ve 'iyi' için 잘. 'Hızlı git' için 빨리 가요 deyin."
+  "x": "Sıfat gövdesine 게 ekleyin; son ünsüze göre değişmez: 맛있게, 크게, 예쁘게. Eylemin nasıl yapıldığını anlatır: \"음식을 맛있게 먹었어요.\" (Yemeğin tadını çıkardım.) \"크게 말해 주세요.\" (Lütfen yüksek sesle konuşun.) \"방을 깨끗하게 청소했어요.\" (Odayı iyice temizledim.) Bazı sözcüklerin kendi zarfı vardır ve öğrenilmelidir: 많이, 빨리, 일찍ve 'iyi' için 잘. Birçok 하다 sıfatı bunun yerine 히 veya 이 alır: 조용히, 깨끗이. Yani 'hızlı git' için 빨리 가요 deyin. -게 되다 kalıbı 'olmak' demektir ve farklı bir kullanımdır.",
+  "mw": [
+   "Sıfatı zarfa çevirmek için 게 kullanın: 맛있게 먹었어요, 맛있는 먹었어요 değil.",
+   "조용하다 게 değil 히 alır: 조용히 해 주세요."
+  ],
+  "ow": {
+   "는": "는 sıfatın ismi nitelemesini sağlar (맛있는 음식); 먹다 fiili için zarf biçimi 게 gerekir.",
+   "어": "어 해요 tarzı ekin parçasıdır; burada zarf yapmak için gövdeye eklenemez.",
+   "지": "지, -지 않다 (olumsuz) kalıbında görülür; sıfatı zarfa çevirmez.",
+   "로": "로 bir ektir (ile, -e doğru); 예쁘다 veya 조용하다'dan zarf yapmaz.",
+   "이": "이 bazı sözcüklerden zarf yapar (깨끗이), ama 조용하다 için 히 biçimi kullanılır.",
+   "히": "히 bazı 하다 sıfatlarında kullanılır (조용히), ama 크다 게 alır: 크게.",
+   "고": "고 've' demektir ve cümleleri bağlar; 크다'yı zarf yapmaz.",
+   "기": "기 isim ekidir (-기); fiili niteleyen bir zarf yapmaz.",
+   "은": "은 sıfat eki ya da konu ekidir; 일어나다 fiilinden önce zarf 늦게 gerekir.",
+   "게": "게 맛있다, 예쁘다 veya 크다'yı zarfa çevirir, ama 조용하다 히 alır: 조용히."
+  }
  },
  "superlative-jeil": {
   "t": "더 / 가장 / 제일 – daha, en",
-  "x": "더 'daha', 가장 ve 제일 'en' demektir. Sıfat, zarf veya fiil öbeğinden önce gelir, biçimleri değişmez: \"저는 겨울을 제일 좋아해요.\" (En çok kışı severim.) \"이게 더 싸요.\" (Bu daha ucuz.) \"한국에서 가장 높은 산이에요.\" (Kore'deki en yüksek dağ.) 제일 biraz daha konuşma, 가장 biraz daha yazı dilidir. 'En' için 더 kullanmayın. Kapsam 중에서 ile belirtilir: \"과일 중에서 뭐가 제일 좋아요?\" (Meyvelerden en çok hangisini seversin?)"
+  "x": "더 'daha' demektir; 가장 ve 제일 'en' demektir. Sıfat, zarf ya da fiil öbeğinden önce gelirler ve biçim değiştirmezler: \"저는 겨울을 제일 좋아해요.\" (Kışı en çok severim.) \"이게 더 싸요.\" (Bu daha ucuz.) \"한국에서 가장 높은 산이에요.\" (Kore'nin en yüksek dağı.) 제일 biraz daha konuşma diline, 가장 biraz daha yazı diline yakındır. 'En' için 더 kullanmayın. Kapsamı belirtmek için 중에서 kullanın: \"과일 중에서 뭐가 제일 좋아요?\" (Meyveler arasında en çok hangisini seversin?) İki şeyin karşılaştırmasında 보다 ile 더 kullanın: \"어제보다 오늘이 더 추워요.\" (Bugün dünden daha soğuk.)",
+  "mw": [
+   "보다 ile iki şeyi karşılaştırmak 더 ister, 제일 değil: 어제보다 더 추워요.",
+   "Bütün bir gruptan birini seçmek (중에서) 가장 veya 제일 ister, 더 değil: 딸기를 가장 좋아해요."
+  ],
+  "ow": {
+   "별로": "별로 'pek değil' demektir ve olumsuz fiil ister; 'en' anlamını veremez.",
+   "전혀": "전혀 'hiç' demektir ve olumsuz fiil ister; 'en' anlamını veremez.",
+   "그다지": "그다지 'çok da değil' demektir ve olumsuz fiil ister; 'en' anlamını veremez.",
+   "가장": "가장 'en' demektir; bu cümle iki günü yalnızca 보다 ile karşılaştırır, bu yüzden 더 gerekir.",
+   "더": "더 'daha' demektir ve iki şeyi karşılaştırır; bütün bir gruptan seçim için 가장 veya 제일 gerekir."
+  }
  },
  "frequency-adverbs": {
   "t": "자주 / 가끔 / 항상 – sıklık",
-  "x": "항상 ve 늘 'her zaman', 자주 'sık sık', 가끔 'bazen', 별로 ve 전혀 'pek' ve 'hiç' demektir. Genellikle fiilden önce gelir: \"저는 매일 운동해요.\" (Her gün spor yaparım.) \"주말에는 자주 산에 가요.\" (Hafta sonları sık sık dağa giderim.) \"가끔 혼자 영화를 봐요.\" (Bazen yalnız film izlerim.) 별로 ve 전혀 olumsuz ister: \"술은 전혀 안 마셔요.\" (Hiç alkol içmem.) Kaç kez için 번: 일주일에 두 번."
+  "x": "항상 ve 늘 'her zaman', 자주 'sık sık', 가끔 'bazen', 별로 ve 전혀 'pek' ve 'asla' demektir. Genellikle fiilden önce gelirler: \"저는 매일 운동해요.\" (Her gün spor yaparım.) \"주말에는 자주 산에 가요.\" (Hafta sonları sık sık dağa giderim.) \"가끔 혼자 영화를 봐요.\" (Bazen tek başıma film izlerim.) 별로 ve 전혀 olumsuzluk ister: \"술은 전혀 안 마셔요.\" (Alkolü hiç içmem.) 매일 'her gün' demektir ve bir zaman sözcüğüdür, derece sözcüğü değil. Kaç kez olduğunu söylemek için 번 kullanın: 일주일에 두 번. Sözcük sırası esnektir, ama zarf fiile yakın durur.",
+  "mw": [
+   "전혀 olumsuz fiil ister: 전혀 안 마셔요, 전혀 마셔요 değil.",
+   "별로 da olumsuzluk ister: 별로 안 마셔요, 별로 마셔요 değil."
+  ],
+  "ow": {
+   "내일": "내일 'yarın' demektir; bir zaman sözcüğüdür ve bir şeyin ne sıklıkla olduğunu söylemez.",
+   "어제": "어제 'dün' demektir; tek bir gündür, sıklık sözcüğü değildir.",
+   "오늘밤": "오늘밤 'bu gece' demektir; tek bir andır, sıklık sözcüğü değildir.",
+   "왜": "왜 'neden' demektir; bir soru sözcüğüdür, sıklık zarfı değildir.",
+   "어디": "어디 'nerede' demektir; bir soru sözcüğüdür, sıklık zarfı değildir.",
+   "언제": "언제 'ne zaman' demektir; bir soru sözcüğüdür ve 'ne sıklıkla' anlamına gelmez.",
+   "뭐": "뭐 'ne' demektir; bir soru sözcüğüdür, sıklık zarfı değildir.",
+   "매일": "매일 'her gün' demektir; cümle çok nadir bir şeyi anlatıyor, bu yüzden uymaz.",
+   "자주": "자주 'sık sık' demektir; cümle nadir ya da her zaman doğru olan olayları anlatıyor, bu yüzden uymaz.",
+   "항상": "항상 'her zaman' demektir; cümle bir şeyin yalnızca nadiren olduğunu söylüyor, bu yüzden uymaz.",
+   "가끔": "가끔 'bazen' demektir; cümle arkadaşın her seferinde zamanında geldiğini söylüyor, bu yüzden uymaz.",
+   "전혀": "전혀 'asla' demektir ve olumsuzluk ister; cümle olumlu, başka bir zarf gerekir.",
+   "별로": "별로 'pek' demektir ve olumsuzluk ister; cümle olumlu, başka bir zarf gerekir."
+  }
  },
  "degree-adverbs": {
   "t": "아주 / 너무 / 조금 – derece",
-  "x": "아주 ve 정말 'çok, gerçekten', 너무 'fazla' (samimi dilde 'çok'), 조금 veya 좀 'biraz' demektir. Niteledikleri sözcükten önce gelir: \"이 음식은 아주 맛있어요.\" (Bu yemek çok lezzetli.) \"가방이 너무 무거워요.\" (Çanta fazla ağır.) \"조금 피곤해요.\" (Biraz yorgunum.) 좀 ricayı da yumuşatır: 이것 좀 보세요. Eylem fiillerinde 'çok' 아주 değil 많이'dir: \"비가 많이 와요.\" (Çok yağmur yağıyor.)"
+  "x": "아주 ve 정말 'çok, gerçekten', 너무 'fazla' (günlük konuşmada 'çok'), 조금 veya 좀 'biraz' demektir. Niteledikleri sözcükten önce gelirler: \"이 음식은 아주 맛있어요.\" (Bu yemek çok lezzetli.) \"가방이 너무 무거워요.\" (Çanta fazla ağır.) \"조금 피곤해요.\" (Biraz yorgunum.) 너무 genellikle 'gerekenden fazla' gibi hafif olumsuz bir anlam taşır; bu yüzden bir şeyi alamamak gibi bir sonuç geldiğinde iyi uyar. 좀 rica cümlelerini de yumuşatır: 이것 좀 보세요. Eylem fiilleriyle 'çok' 아주 değil 많이'dir: \"비가 많이 와요.\" (Çok yağmur yağıyor.)",
+  "mw": [
+   "아주 오다 gibi eylem fiiliyle kullanılmaz; 많이 kullanın: 비가 많이 와요.",
+   "많이 fiillerle kullanılır, sıfatlarla değil; 맛있다'den önce 아주 kullanın: 아주 맛있어요."
+  ],
+  "ow": {
+   "내일": "내일 'yarın' demektir; bir zaman sözcüğüdür ve sıfatın şiddetini anlatamaz.",
+   "누구": "누구 'kim' demektir; bir soru sözcüğüdür ve dereceyi anlatamaz.",
+   "어제": "어제 'dün' demektir; bir zaman sözcüğüdür ve dereceyi anlatamaz.",
+   "어디": "어디 'nerede' demektir; bir soru sözcüğüdür ve dereceyi anlatamaz.",
+   "별로": "별로 'pek değil' demektir ve olumsuzluk ister; olumlu bir betimleme için 아주 gerekir.",
+   "전혀": "전혀 'hiç' demektir ve olumsuzluk ister; olumlu bir betimleme için 아주 gerekir.",
+   "안": "안 yalın olumsuzluk zarfıdır; cümleyi olumsuz yapar, oysa gereken anlam olumludur.",
+   "아주": "아주 'çok' demektir; konuşan yalnızca az bir miktar istediğinde fazla güçlü kalır: 조금.",
+   "너무": "너무 'fazla' demektir; küçük bir porsiyon için 조금 gerekir.",
+   "못": "못 'yapamamak' demektir ve fiillerle kullanılır; 좋았어요 gibi bir sıfatı güçlendirmez."
+  }
  },
  "connectors-adverbs": {
   "t": "그리고 / 그래서 / 그런데 / 하지만",
-  "x": "Bunlar yeni cümle başlatır. 그리고 've', 그래서 'bu yüzden', 그런데 'ama, bu arada', 하지만 'ancak'. \"비가 왔어요. 그래서 집에 있었어요.\" (Yağmur yağdı. Bu yüzden evde kaldım.) \"밥을 먹었어요. 그리고 산책했어요.\" (Yemek yedim. Ve yürüdüm.) \"가고 싶어요. 하지만 시간이 없어요.\" (Gitmek istiyorum. Ama vaktim yok.) 그런데 konu da değiştirebilir. 그래서 emirle kullanılmaz; 그러니까 deyin. Tek cümle içinde -고, -아서 veya -지만 kullanın."
+  "x": "Bunlar yeni bir cümle başlatır. 그리고 've', 그래서 'bu yüzden', 그런데 'ama, bu arada', 하지만 'ancak'. \"비가 왔어요. 그래서 집에 있었어요.\" (Yağmur yağdı. Bu yüzden evde kaldım.) \"밥을 먹었어요. 그리고 산책했어요.\" (Yemek yedim. Sonra yürüyüşe çıktım.) \"가고 싶어요. 하지만 시간이 없어요.\" (Gitmek istiyorum. Ama vaktim yok.) 그런데 konuyu da değiştirebilir. 그래서 emir cümlesi başlatamaz; orada 그러니까 kullanın. Tek cümle içinde -고, -아서 veya -지만 kullanın. Bağlacı iki cümle arasındaki ilişkiye göre seçin: ekleme, neden, karşıtlık ya da yeni konu.",
+  "mw": [
+   "Neden ve sonuç 그래서 ister, 그리고 değil: 비가 왔어요. 그래서 집에 있었어요.",
+   "İki karşıt olgu 하지만 ister, 그래서 değil: 맛있어요. 하지만 비싸요."
+  ],
+  "ow": {
+   "하지만": "하지만 'ancak' demektir ve karşıtlık gösterir; burada ikinci cümle bir sonuç ya da ekleme.",
+   "그러면": "그러면 'öyleyse' demektir ve bir koşul ya da sonraki adımı başlatır; zaten olmuş bir sonucu belirtmez.",
+   "그렇지만": "그렇지만 'yine de' demektir ve karşıtlık gösterir; burada ikinci cümle bir sonuç ya da ekleme.",
+   "그래서": "그래서 'bu yüzden' demektir ve sonuç gösterir; burada ikinci cümle bir olgu ekliyor ya da karşıtlık kuruyor.",
+   "그러니까": "그러니까 'bu yüzden' demektir ve emir ya da görüşten önce kullanılır; sonucu düz biçimde bildiren cümleye uymaz.",
+   "왜냐하면": "왜냐하면 'çünkü' demektir ve sonuçtan sonra gelen nedeni başlatır; burada mantığı tersine çevirirdi."
+  }
  },
  "only-man": {
   "t": "만 – sadece",

@@ -1096,7 +1096,31 @@
  },
  "adnominal-adj": {
   "t": "형용사 + -(으)ㄴ + nomina",
-  "x": "Untuk menaruh adjektiva sebelum nomina, tambahkan ㄴ setelah vokal (예쁘다 → 예쁜) dan 은 setelah konsonan (작다 → 작은). \"예쁜 꽃을 샀어요.\" (Saya membeli bunga cantik.) \"작은 방에 살아요.\" (Saya tinggal di kamar kecil.) Verba tak beraturan ㅂ menjadi 운 (춥다 → 추운), batang ㄹ kehilangan ㄹ (길다 → 긴). Adjektiva dengan 있다 / 없다 memakai 는: \"재미있는 책이에요.\" (Ini buku menarik.) Jangan taruh bentuk 해요 sebelum nomina."
+  "x": "Untuk menaruh kata sifat sebelum kata benda, tambahkan ㄴ setelah vokal (예쁘다 → 예쁜, 크다 → 큰) dan 은 setelah konsonan (작다 → 작은, 좋다 → 좋은). \"예쁜 꽃을 샀어요.\" (Saya membeli bunga yang cantik.) \"작은 방에 살아요.\" (Saya tinggal di kamar yang kecil.) Kata sifat tak beraturan ㅂ menjadi 운 (춥다 → 추운, 맵다 → 매운); batang berakhiran ㄹ menghilangkan ㄹ (길다 → 긴). Kata sifat berakhiran 있다 atau 없다 memakai 는: \"재미있는 책이에요.\" (Ini buku yang menarik.) Jangan pernah menaruh bentuk 해요 atau bentuk kamus (예뻐, 예쁘다) langsung sebelum kata benda. Bentuk yang sama tanpa kata benda adalah akhir kalimat biasa: \"꽃이 예뻐요.\"",
+  "mw": [
+   "Sebelum kata benda, batang kata membutuhkan ㄴ: 예쁜 꽃, bukan 예쁘 꽃.",
+   "Batang tak beraturan ㅂ berubah menjadi 운, bukan 은: 추운 날씨, bukan 춥은 날씨."
+  ],
+  "ow": {
+   "예쁠은": "예쁠은 mencampur pewatas masa depan ㄹ dengan 은; kata sifat sebelum kata benda hanya memakai ㄴ: 예쁜.",
+   "예뻐": "예뻐 adalah bentuk penghubung gaya 해요; sebelum kata benda diperlukan pewatas 예쁜.",
+   "예쁘": "예쁘 adalah batang kata polos dan tidak bisa berdiri sebelum kata benda; tambahkan ㄴ menjadi 예쁜.",
+   "클은": "클은 mencampur ㄹ dan 은; batang 크 hanya memakai ㄴ, sehingga menjadi 큰.",
+   "커": "커 adalah bentuk gaya 해요 dari 크다; sebelum kata benda diperlukan 큰.",
+   "크": "크 adalah batang kata polos dan tidak bisa menerangkan kata benda; tambahkan ㄴ menjadi 큰.",
+   "좋을은": "좋을은 menumpuk dua akhiran; batang berkonsonan hanya memakai 은 sebelum kata benda: 좋은.",
+   "좋아": "좋아 adalah bentuk gaya 해요 dari 좋다; sebelum kata benda diperlukan 좋은.",
+   "좋": "좋 adalah batang kata polos dan tidak bisa menerangkan kata benda; tambahkan 은 menjadi 좋은.",
+   "맵은": "맵은 mengabaikan aturan tak beraturan ㅂ; 맵다 mengubah ㅂ menjadi 우 sebelum vokal, sehingga menjadi 매운.",
+   "맵는": "맵는 memakai pewatas kata kerja masa kini 는; kata sifat memakai ㄴ / 은 (ㅂ tak beraturan: 매운).",
+   "매워": "매워 adalah bentuk gaya 해요 dari 맵다; sebelum kata benda diperlukan 매운.",
+   "작아": "작아 adalah bentuk gaya 해요 dari 작다; sebelum kata benda diperlukan 작은.",
+   "작다": "작다 adalah bentuk kamus; tidak bisa berdiri sebelum kata benda tanpa berubah menjadi 작은.",
+   "작는": "작는 keliru memakai pewatas kata kerja 는; kata sifat memakai 은 setelah konsonan: 작은.",
+   "슬프다": "슬프다 adalah bentuk kamus; sebelum kata benda berubah menjadi 슬픈.",
+   "슬퍼": "슬퍼 adalah bentuk gaya 해요 dari 슬프다; sebelum kata benda diperlukan 슬픈.",
+   "슬프는": "슬프는 keliru memakai pewatas kata kerja 는; kata sifat memakai ㄴ setelah vokal: 슬픈."
+  }
  },
  "adnominal-present": {
   "t": "동사 + -는 + nomina",
@@ -1116,39 +1140,183 @@
  },
  "adnominal-past": {
   "t": "동사 + -(으)ㄴ + nomina – lampau",
-  "x": "Untuk tindakan selesai yang menerangkan nomina, tambahkan ㄴ setelah vokal (보다 → 본) dan 은 setelah konsonan (먹다 → 먹은). Batang ㄹ kehilangan ㄹ (만들다 → 만든); 듣다 menjadi 들은. \"어제 본 영화가 재미있었어요.\" (Film yang saya tonton kemarin seru.) \"아침에 먹은 빵이 맛있었어요.\" (Roti yang saya makan tadi pagi enak.) Bentuk sama berarti kini pada adjektiva (작은) tetapi lampau pada verba. Jangan tambah 았 / 었 sebelumnya."
+  "x": "Untuk menerangkan kata benda dengan sesuatu yang sudah dilakukan, tambahkan ㄴ setelah vokal (보다 → 본, 사다 → 산) dan 은 setelah konsonan (먹다 → 먹은, 찍다 → 찍은). Batang berakhiran ㄹ menghilangkan ㄹ (만들다 → 만든), dan ㄷ tak beraturan mengubah 듣다 menjadi 들은. \"어제 본 영화가 재미있었어요.\" (Film yang saya tonton kemarin seru.) \"아침에 먹은 빵이 맛있었어요.\" (Roti yang saya makan tadi pagi enak.) Bentuk akhirannya sama dengan pewatas kata sifat, tetapi pada kata kerja berarti lampau, sedangkan pada kata sifat berarti sekarang. Jangan menambahkan 았 atau 었 sebelumnya: 먹었은 salah. Bandingkan 먹는 (sekarang) dan 먹을 (belum).",
+  "mw": [
+   "Setelah batang berakhiran vokal, pewatas lampau hanya ㄴ: 본, bukan 보은.",
+   "Batang berakhiran ㄹ menghilangkan ㄹ sebelum ㄴ: 만든, bukan 만들은."
+  ],
+  "ow": {
+   "보는": "보는 adalah pewatas masa kini; film yang ditonton kemarin memerlukan pewatas lampau 본.",
+   "보": "보 adalah batang kata polos dan tidak bisa berdiri sebelum kata benda; tambahkan ㄴ menjadi 본.",
+   "볼": "볼 adalah pewatas masa depan; peristiwa lampau memerlukan 본.",
+   "만들": "만들 adalah pewatas masa depan (sesuatu yang akan dibuat); makanan yang sudah jadi memerlukan 만든.",
+   "만드는": "만드는 adalah pewatas masa kini; untuk makanan yang sudah dibuat diperlukan 만든.",
+   "만들은": "만들은 menambahkan 은 pada batang ㄹ; batang ㄹ menghilangkan ㄹ dan memakai ㄴ: 만든.",
+   "사는": "사는 adalah pewatas masa kini (sedang membeli, atau tinggal); tas yang dibeli kemarin memerlukan 산.",
+   "사은": "사은 menambahkan 은 pada batang vokal; batang vokal hanya memakai ㄴ: 산.",
+   "살": "살 adalah pewatas masa depan (akan membeli, atau tinggal); pembelian yang lalu memerlukan 산.",
+   "먹운": "먹운 bukan bentuk yang benar; batang berkonsonan memakai 은 pada pewatas lampau: 먹은.",
+   "먹는": "먹는 adalah pewatas masa kini; makan siang yang sudah dimakan memerlukan pewatas lampau 먹은.",
+   "먹을": "먹을 adalah pewatas masa depan; untuk makanan yang sudah dimakan diperlukan 먹은.",
+   "찍는": "찍는 adalah pewatas masa kini; foto yang sudah diambil memerlukan 찍은.",
+   "찍운": "찍운 bukan bentuk yang benar; batang berkonsonan memakai 은 pada pewatas lampau: 찍은.",
+   "찍을": "찍을 adalah pewatas masa depan; foto yang sudah diambil memerlukan 찍은."
+  }
  },
  "adnominal-future": {
   "t": "동사 + -(으)ㄹ + nomina – belum dilakukan",
-  "x": "Untuk hal yang belum dilakukan, tambahkan ㄹ setelah vokal (할), 을 setelah konsonan (먹을); batang ㄹ tetap (살 집). \"내일 먹을 음식을 준비해요.\" (Saya menyiapkan makanan untuk besok.) \"오늘은 할 일이 많아요.\" (Hari ini banyak yang harus dikerjakan.) \"마실 물 있어요?\" (Ada air minum?) Sering berarti 'yang akan di-' atau 'untuk', bukan mutlak masa depan. Bandingkan 먹는 (sedang dimakan) dan 먹은 (sudah dimakan)."
+  "x": "Untuk sesuatu yang belum dilakukan, tambahkan ㄹ setelah vokal (하다 → 할, 보다 → 볼) dan 을 setelah konsonan (먹다 → 먹을, 입다 → 입을); batang berakhiran ㄹ tetap apa adanya (살다 → 살). \"내일 먹을 음식을 준비해요.\" (Saya menyiapkan makanan untuk dimakan besok.) \"오늘은 할 일이 많아요.\" (Hari ini saya punya banyak pekerjaan.) \"마실 물 있어요?\" (Apakah ada air untuk diminum?) Bentuk ini sering berarti 'akan dilakukan' atau 'untuk melakukan', tidak selalu masa depan. Bandingkan 먹는 (sedang makan), 먹은 (sudah dimakan) dan 먹던 (dulu biasa makan). Jangan menulis 하을 atau 가을 untuk batang vokal; keduanya menambah 을 padahal hanya ㄹ yang dibutuhkan.",
+  "mw": [
+   "Tindakan yang belum dilakukan memerlukan pewatas masa depan: 먹을 음식, bukan 먹는 음식.",
+   "Batang vokal hanya memakai ㄹ: 할 일, bukan 하을 일."
+  ],
+  "ow": {
+   "먹을은": "먹을은 menumpuk dua akhiran; pewatas masa depan sebelum kata benda hanya 먹을.",
+   "먹던": "먹던 adalah pewatas retrospektif (dulu biasa makan); makanan yang disiapkan untuk besok memerlukan 먹을.",
+   "먹은": "먹은 adalah pewatas lampau; makanan yang masih akan dimakan memerlukan 먹을.",
+   "한": "한 adalah pewatas lampau dari 하다; pekerjaan yang masih harus dilakukan memerlukan 할.",
+   "하던": "하던 adalah pewatas retrospektif (dulu biasa melakukan); sesuatu yang masih harus dilakukan memerlukan 할.",
+   "하을": "하을 menambahkan 을 pada batang vokal; batang vokal hanya memakai ㄹ: 할.",
+   "본": "본 adalah pewatas lampau; film yang masih akan ditonton memerlukan 볼.",
+   "보던": "보던 adalah pewatas retrospektif; film yang masih akan ditonton memerlukan 볼.",
+   "보을": "보을 menambahkan 을 pada batang vokal; batang vokal hanya memakai ㄹ: 볼.",
+   "입던": "입던 adalah pewatas retrospektif (pakaian yang dulu dipakai); pakaian untuk besok memerlukan 입을.",
+   "입은": "입은 adalah pewatas lampau (pakaian yang sudah dipakai); pakaian untuk besok memerlukan 입을.",
+   "살던": "살던 adalah pewatas retrospektif (tempat saya dulu tinggal); rumah masa depan memerlukan 살.",
+   "산": "산 adalah pewatas lampau dari 사다 atau 살다; rumah untuk ditinggali nanti memerlukan 살.",
+   "살을": "살을 menambahkan 을 pada batang ㄹ; batang ㄹ hanya memakai ㄹ, jadi 살 tetap apa adanya.",
+   "가을": "가을 berarti musim gugur, dan juga tampak seperti 가 + 을; batang vokal hanya memakai ㄹ: 갈.",
+   "가던": "가던 adalah pewatas retrospektif (tempat yang dulu biasa didatangi); tempat yang belum ditentukan memerlukan 갈.",
+   "간": "간 adalah pewatas lampau; tempat yang belum ditentukan memerlukan pewatas masa depan 갈."
+  }
  },
  "nominalizer-gi": {
   "t": "-기 – menjadikan verba nomina",
-  "x": "Tambahkan 기 pada batang apa pun menjadi nomina: 읽기, 걷기, 말하기. Sering menamai kegiatan sebagai konsep umum, hobi, atau butir daftar, dan bisa memakai partikel: \"저는 책 읽기를 좋아해요.\" (Saya suka membaca buku.) \"한국어 말하기가 어려워요.\" (Berbicara bahasa Korea itu sulit.) \"요리하기를 배워요.\" (Saya belajar memasak.) Muncul dalam pola tetap seperti -기 전에, -기 때문에, -기로 하다. Untuk tindakan nyata yang dialami, -는 것 biasanya lebih aman."
+  "x": "Tambahkan 기 pada batang kata kerja mana pun untuk membentuk kata benda: 읽기, 걷기, 말하기. Bentuk ini menyebut kegiatan sebagai gagasan umum, hobi, atau butir dalam daftar, lalu diikuti partikel: \"저는 책 읽기를 좋아해요.\" (Saya suka membaca buku.) \"한국어 말하기가 어려워요.\" (Berbicara bahasa Korea itu sulit.) \"제 취미는 사진 찍기예요.\" (Hobi saya memotret.) Bentuk ini juga muncul dalam pola tetap seperti -기 전에, -기 때문에, -기로 하다 dan -기 시작하다. Bentuknya sama untuk setiap kata kerja, tanpa perubahan untuk konsonan akhir. -는 것 biasanya lebih aman untuk tindakan konkret yang Anda lihat atau alami.",
+  "mw": [
+   "Akhiran kata benda adalah 기 dan partikel mengikutinya: 읽기를, bukan 읽는를.",
+   "음 adalah akhiran kata benda yang lain dan tidak bisa digabung seperti ini: 말하기가, bukan 말하음가."
+  ],
+  "ow": {
+   "고": "고 berarti 'dan' serta menghubungkan klausa; ia tidak mengubah kata kerja menjadi kata benda.",
+   "는": "는 adalah pewatas masa kini atau partikel topik; ia tidak bisa mengubah kata kerja menjadi kata benda dengan sendirinya.",
+   "음": "음 adalah akhiran kata benda yang lebih jarang, dipakai dalam pengumuman dan tulisan; kalimat sehari-hari ini memerlukan 기.",
+   "지": "지 adalah bagian dari -지 않다 (tidak) dan -지 못하다; ia tidak mengubah kata kerja menjadi kata benda.",
+   "게": "게 mengubah kata sifat menjadi kata keterangan (-게); di sini diperlukan bentuk kata benda: 기."
+  }
  },
  "nominalizer-neun-geot": {
   "t": "-는 것 – hal melakukan",
-  "x": "Tambahkan 는 것 pada batang verba (batang ㄹ kehilangan ㄹ: 만드는 것). Seluruh klausa menjadi seperti nomina: \"저는 책을 읽는 것을 좋아해요.\" (Saya suka membaca buku.) \"아침에 일어나는 것이 힘들어요.\" (Bangun pagi itu berat.) Dalam percakapan disingkat: 것이 → 게, 것을 → 걸, 것은 → 건. \"노래하는 게 재미있어요.\" (Menyanyi itu seru.) 것 juga berarti 'benda', jadi 먹는 것 bisa berarti 'makanan'; konteks menentukan."
+  "x": "Tambahkan 는 것 pada batang kata kerja (batang ㄹ menghilangkan ㄹ: 만드는 것). Bentuk ini membuat seluruh klausa berfungsi sebagai kata benda: \"저는 책을 읽는 것을 좋아해요.\" (Saya suka membaca buku.) \"아침에 일어나는 것이 힘들어요.\" (Bangun pagi itu berat.) Dalam percakapan bentuknya dipendekkan: 것이 → 게, 것을 → 걸, 것은 → 건. \"노래하는 게 재미있어요.\" (Bernyanyi itu menyenangkan.) 것 juga berarti 'benda', sehingga 먹는 것 bisa berarti 'makanan'; konteks yang menentukan. Jangan menambahkan partikel pada bentuk pendek: 게 sudah mengandung 이, dan 걸 sudah mengandung 을. Bandingkan dengan -기 yang terdengar lebih abstrak.",
+  "mw": [
+   "Kata benda yang dipakai adalah 것, bukan 수: 읽는 것을 좋아해요.",
+   "Bentuk pendek 게 sudah mengandung partikel 이, jadi jangan menambah yang lain: 일어나는 게, bukan 일어나는 걸이."
+  ],
+  "ow": {
+   "수": "수 adalah kata benda dalam -(으)ㄹ 수 있다 (bisa); ia tidak berarti 'tindakan melakukan', jadi diperlukan 것.",
+   "줄": "줄 muncul dalam -(으)ㄹ 줄 알다 (tahu cara); ia bukan kata benda untuk 'tindakan melakukan'.",
+   "중": "중 berarti 'sedang di tengah' (공부하는 중); ia tidak mengubah kata kerja menjadi kata benda.",
+   "데": "데 adalah kata benda untuk 'tempat atau situasi' (-는 데 필요하다); tidak cocok untuk 'hobi saya memotret'.",
+   "게": "게 adalah bentuk pendek 것이 (subjek); kalimat ini memerlukan bentuk objek 걸.",
+   "거에": "거에 berarti 'pada benda itu' dengan partikel lokatif; objek dari 싫어하다 memerlukan 걸.",
+   "거의": "거의 berarti 'hampir'; ini kata yang berbeda dan bukan bentuk pendek dari 것을.",
+   "걸": "걸 adalah bentuk pendek 것을 (objek); kalimat ini memakai 힘들다 yang memerlukan bentuk subjek 게.",
+   "거를": "거를 adalah ejaan informal dari 것을, tetapi bentuk pendek lisannya adalah 걸."
+  }
  },
  "adverb-ge": {
   "t": "-게 – bentuk adverbia",
-  "x": "Tambahkan 게 pada batang adjektiva, tanpa perubahan karena konsonan akhir: 맛있게, 크게, 예쁘게. Menjelaskan cara tindakan dilakukan: \"음식을 맛있게 먹었어요.\" (Saya menikmati makanannya.) \"크게 말해 주세요.\" (Tolong bicara keras.) \"방을 깨끗하게 청소했어요.\" (Saya membersihkan kamar sampai bersih.) Beberapa kata punya adverbia sendiri yang perlu dihafal: 많이, 빨리, 일찍, dan 잘 untuk 'dengan baik'. Jadi katakan 빨리 가요 untuk 'pergi cepat'."
+  "x": "Tambahkan 게 pada batang kata sifat, tanpa perubahan untuk konsonan akhir: 맛있게, 크게, 예쁘게. Bentuk ini menjelaskan bagaimana suatu tindakan dilakukan: \"음식을 맛있게 먹었어요.\" (Saya menikmati makanannya.) \"크게 말해 주세요.\" (Tolong bicara dengan keras.) \"방을 깨끗하게 청소했어요.\" (Saya membersihkan kamar sampai bersih.) Beberapa kata punya kata keterangan sendiri yang perlu dihafal: 많이, 빨리, 일찍, dan 잘 untuk 'dengan baik'. Banyak kata sifat 하다 memakai 히 atau 이: 조용히, 깨끗이. Jadi katakan 빨리 가요 untuk 'pergi dengan cepat'. Pola -게 되다 berarti 'menjadi' dan merupakan penggunaan yang berbeda.",
+  "mw": [
+   "Gunakan 게 untuk mengubah kata sifat menjadi kata keterangan: 맛있게 먹었어요, bukan 맛있는 먹었어요.",
+   "조용하다 memakai 히, bukan 게: 조용히 해 주세요."
+  ],
+  "ow": {
+   "는": "는 membuat kata sifat menerangkan kata benda (맛있는 음식); kata kerja 먹다 memerlukan bentuk kata keterangan 게.",
+   "어": "어 adalah bagian dari akhiran gaya 해요 dan tidak bisa ditempelkan pada batang untuk membentuk kata keterangan di sini.",
+   "지": "지 muncul dalam -지 않다 (tidak); ia tidak mengubah kata sifat menjadi kata keterangan.",
+   "로": "로 adalah partikel (dengan, ke arah); ia tidak membentuk kata keterangan dari 예쁘다 atau 조용하다.",
+   "이": "이 membentuk kata keterangan dari sebagian kata (깨끗이), tetapi 조용하다 memakai bentuk 히.",
+   "히": "히 dipakai untuk sebagian kata sifat 하다 (조용히), tetapi 크다 memakai 게: 크게.",
+   "고": "고 berarti 'dan' serta menghubungkan klausa; ia tidak menjadikan 크다 sebagai kata keterangan.",
+   "기": "기 adalah akhiran kata benda (-기); ia tidak membentuk kata keterangan yang menerangkan kata kerja.",
+   "은": "은 adalah pewatas kata sifat atau partikel topik; sebelum kata kerja 일어나다 diperlukan kata keterangan 늦게.",
+   "게": "게 mengubah 맛있다, 예쁘다 atau 크다 menjadi kata keterangan, tetapi 조용하다 memakai 히: 조용히."
+  }
  },
  "superlative-jeil": {
   "t": "더 / 가장 / 제일 – lebih, paling",
-  "x": "더 berarti 'lebih'; 가장 dan 제일 berarti 'paling'. Diletakkan sebelum adjektiva, adverbia, atau frasa verba dan tidak berubah: \"저는 겨울을 제일 좋아해요.\" (Saya paling suka musim dingin.) \"이게 더 싸요.\" (Yang ini lebih murah.) \"한국에서 가장 높은 산이에요.\" (Ini gunung tertinggi di Korea.) 제일 agak lisan, 가장 agak tertulis. Jangan pakai 더 untuk 'paling'. Untuk menyebut cakupan pakai 중에서: \"과일 중에서 뭐가 제일 좋아요?\" (Buah apa yang paling kamu suka?)"
+  "x": "더 berarti 'lebih'; 가장 dan 제일 berarti 'paling'. Kata-kata ini diletakkan sebelum kata sifat, kata keterangan, atau frasa kata kerja dan tidak pernah berubah bentuk: \"저는 겨울을 제일 좋아해요.\" (Saya paling suka musim dingin.) \"이게 더 싸요.\" (Yang ini lebih murah.) \"한국에서 가장 높은 산이에요.\" (Ini gunung tertinggi di Korea.) 제일 sedikit lebih lisan, 가장 sedikit lebih tulisan. Jangan memakai 더 untuk 'paling'. Untuk menyebut cakupan, pakai 중에서: \"과일 중에서 뭐가 제일 좋아요?\" (Di antara buah-buahan, mana yang paling Anda suka?) Untuk perbandingan dua hal, pakai 보다 dengan 더: \"어제보다 오늘이 더 추워요.\" (Hari ini lebih dingin daripada kemarin.)",
+  "mw": [
+   "Membandingkan dua hal dengan 보다 memerlukan 더, bukan 제일: 어제보다 더 추워요.",
+   "Memilih satu dari seluruh kelompok (중에서) memerlukan 가장 atau 제일, bukan 더: 딸기를 가장 좋아해요."
+  ],
+  "ow": {
+   "별로": "별로 berarti 'tidak terlalu' dan memerlukan kata kerja negatif; ia tidak bisa menyatakan 'paling'.",
+   "전혀": "전혀 berarti 'sama sekali tidak' dan memerlukan kata kerja negatif; ia tidak bisa menyatakan 'paling'.",
+   "그다지": "그다지 berarti 'tidak begitu' dan memerlukan kata kerja negatif; ia tidak bisa menyatakan 'paling'.",
+   "가장": "가장 berarti 'paling'; kalimat ini hanya membandingkan dua hari dengan 보다, jadi diperlukan 더.",
+   "더": "더 berarti 'lebih' dan membandingkan dua hal; pilihan di antara seluruh kelompok memerlukan 가장 atau 제일."
+  }
  },
  "frequency-adverbs": {
   "t": "자주 / 가끔 / 항상 – seberapa sering",
-  "x": "항상 dan 늘 berarti 'selalu', 자주 'sering', 가끔 'kadang', 별로 dan 전혀 'tidak begitu' dan 'sama sekali tidak'. Biasanya sebelum verba: \"저는 매일 운동해요.\" (Saya berolahraga tiap hari.) \"주말에는 자주 산에 가요.\" (Akhir pekan saya sering naik gunung.) \"가끔 혼자 영화를 봐요.\" (Kadang saya menonton film sendirian.) 별로 dan 전혀 memerlukan negasi: \"술은 전혀 안 마셔요.\" (Saya sama sekali tidak minum alkohol.) Untuk berapa kali pakai 번: 일주일에 두 번."
+  "x": "항상 dan 늘 berarti 'selalu', 자주 'sering', 가끔 'kadang-kadang', 별로 dan 전혀 'tidak begitu' dan 'tidak pernah'. Biasanya diletakkan sebelum kata kerja: \"저는 매일 운동해요.\" (Saya berolahraga setiap hari.) \"주말에는 자주 산에 가요.\" (Saya sering mendaki gunung pada akhir pekan.) \"가끔 혼자 영화를 봐요.\" (Kadang-kadang saya menonton film sendirian.) 별로 dan 전혀 memerlukan bentuk negatif: \"술은 전혀 안 마셔요.\" (Saya tidak pernah minum alkohol.) 매일 berarti 'setiap hari' dan merupakan kata waktu, bukan kata tingkat. Untuk menyatakan berapa kali, pakai 번: 일주일에 두 번. Urutan kata fleksibel, tetapi kata keterangan dekat kata kerja.",
+  "mw": [
+   "전혀 memerlukan kata kerja negatif: 전혀 안 마셔요, bukan 전혀 마셔요.",
+   "별로 juga memerlukan bentuk negatif: 별로 안 마셔요, bukan 별로 마셔요."
+  ],
+  "ow": {
+   "내일": "내일 berarti 'besok'; ia kata waktu dan tidak menyatakan seberapa sering sesuatu terjadi.",
+   "어제": "어제 berarti 'kemarin'; ia satu hari saja dan bukan kata frekuensi.",
+   "오늘밤": "오늘밤 berarti 'malam ini'; ia satu saat saja dan bukan kata frekuensi.",
+   "왜": "왜 berarti 'mengapa'; ia kata tanya dan bukan kata keterangan frekuensi.",
+   "어디": "어디 berarti 'di mana'; ia kata tanya dan bukan kata keterangan frekuensi.",
+   "언제": "언제 berarti 'kapan'; ia kata tanya dan tidak berarti 'seberapa sering'.",
+   "뭐": "뭐 berarti 'apa'; ia kata tanya dan bukan kata keterangan frekuensi.",
+   "매일": "매일 berarti 'setiap hari'; kalimat ini menggambarkan sesuatu yang sangat jarang, jadi tidak cocok.",
+   "자주": "자주 berarti 'sering'; kalimat ini menggambarkan kejadian yang jarang atau selalu benar, jadi tidak cocok.",
+   "항상": "항상 berarti 'selalu'; kalimat ini menyatakan sesuatu hanya terjadi sesekali, jadi tidak cocok.",
+   "가끔": "가끔 berarti 'kadang-kadang'; kalimat ini menyatakan teman itu tepat waktu setiap kali, jadi tidak cocok.",
+   "전혀": "전혀 berarti 'tidak pernah' dan memerlukan bentuk negatif; kalimat ini positif dan memerlukan kata keterangan yang berbeda.",
+   "별로": "별로 berarti 'tidak begitu' dan memerlukan bentuk negatif; kalimat ini positif dan memerlukan kata keterangan yang berbeda."
+  }
  },
  "degree-adverbs": {
   "t": "아주 / 너무 / 조금 – tingkat",
-  "x": "아주 dan 정말 berarti 'sangat, benar-benar', 너무 'terlalu' (santai juga 'banget'), 조금 atau 좀 'sedikit'. Letakkan sebelum kata yang diterangkan: \"이 음식은 아주 맛있어요.\" (Makanan ini enak sekali.) \"가방이 너무 무거워요.\" (Tasnya terlalu berat.) \"조금 피곤해요.\" (Saya agak lelah.) 좀 juga melunakkan permintaan, seperti 이것 좀 보세요. Dengan verba tindakan, 'banyak' adalah 많이, bukan 아주: \"비가 많이 와요.\" (Hujan deras.)"
+  "x": "아주 dan 정말 berarti 'sangat, sungguh', 너무 'terlalu' (dan dalam percakapan santai 'sangat'), 조금 atau 좀 'sedikit'. Letakkan sebelum kata yang diterangkan: \"이 음식은 아주 맛있어요.\" (Makanan ini sangat enak.) \"가방이 너무 무거워요.\" (Tasnya terlalu berat.) \"조금 피곤해요.\" (Saya agak lelah.) 너무 biasanya membawa nuansa sedikit negatif, yaitu 'melebihi yang diperlukan', sehingga cocok bila ada akibat yang mengikuti, misalnya tidak bisa membeli sesuatu. 좀 juga memperhalus permintaan, seperti 이것 좀 보세요. Dengan kata kerja tindakan, 'banyak' adalah 많이, bukan 아주: \"비가 많이 와요.\" (Hujannya deras.)",
+  "mw": [
+   "아주 tidak cocok dengan kata kerja tindakan seperti 오다; pakai 많이: 비가 많이 와요.",
+   "많이 dipakai dengan kata kerja, bukan kata sifat; sebelum 맛있다 pakai 아주: 아주 맛있어요."
+  ],
+  "ow": {
+   "내일": "내일 berarti 'besok'; ia kata waktu dan tidak bisa menyatakan seberapa kuat suatu kata sifat.",
+   "누구": "누구 berarti 'siapa'; ia kata tanya dan tidak bisa menyatakan tingkat.",
+   "어제": "어제 berarti 'kemarin'; ia kata waktu dan tidak bisa menyatakan tingkat.",
+   "어디": "어디 berarti 'di mana'; ia kata tanya dan tidak bisa menyatakan tingkat.",
+   "별로": "별로 berarti 'tidak terlalu' dan memerlukan bentuk negatif; deskripsi positif memerlukan 아주.",
+   "전혀": "전혀 berarti 'sama sekali tidak' dan memerlukan bentuk negatif; deskripsi positif memerlukan 아주.",
+   "안": "안 adalah kata keterangan negatif polos; ia akan membuat kalimat menjadi negatif, padahal makna yang dibutuhkan positif.",
+   "아주": "아주 berarti 'sangat'; terlalu kuat bila pembicara hanya menginginkan jumlah kecil: 조금.",
+   "너무": "너무 berarti 'terlalu'; untuk porsi kecil diperlukan 조금.",
+   "못": "못 berarti 'tidak bisa' dan dipakai dengan kata kerja; ia tidak memperkuat kata sifat seperti 좋았어요."
+  }
  },
  "connectors-adverbs": {
   "t": "그리고 / 그래서 / 그런데 / 하지만",
-  "x": "Kata-kata ini memulai kalimat baru. 그리고 'dan', 그래서 'jadi', 그런데 'tetapi, omong-omong', 하지만 'namun'. \"비가 왔어요. 그래서 집에 있었어요.\" (Hujan. Jadi saya di rumah.) \"밥을 먹었어요. 그리고 산책했어요.\" (Saya makan. Lalu jalan-jalan.) \"가고 싶어요. 하지만 시간이 없어요.\" (Saya ingin pergi. Namun tidak ada waktu.) 그런데 juga bisa ganti topik. 그래서 tidak bisa diikuti perintah; pakai 그러니까. Dalam satu kalimat pakai -고, -아서, atau -지만."
+  "x": "Kata-kata ini memulai kalimat baru. 그리고 'dan', 그래서 'jadi', 그런데 'tetapi, ngomong-ngomong', 하지만 'namun'. \"비가 왔어요. 그래서 집에 있었어요.\" (Hujan turun. Jadi saya di rumah.) \"밥을 먹었어요. 그리고 산책했어요.\" (Saya makan. Lalu saya berjalan-jalan.) \"가고 싶어요. 하지만 시간이 없어요.\" (Saya ingin pergi. Tetapi saya tidak punya waktu.) 그런데 juga bisa mengganti topik. 그래서 tidak bisa mengawali perintah; di sana pakai 그러니까. Dalam satu kalimat pakai -고, -아서 atau -지만. Pilih kata penghubung menurut hubungan kedua kalimat: tambahan, sebab, pertentangan, atau topik baru.",
+  "mw": [
+   "Sebab dan akibatnya memerlukan 그래서, bukan 그리고: 비가 왔어요. 그래서 집에 있었어요.",
+   "Dua fakta yang bertentangan memerlukan 하지만, bukan 그래서: 맛있어요. 하지만 비싸요."
+  ],
+  "ow": {
+   "하지만": "하지만 berarti 'namun' dan menunjukkan pertentangan; di sini kalimat kedua adalah akibat atau tambahan.",
+   "그러면": "그러면 berarti 'kalau begitu' dan memulai syarat atau langkah berikutnya; ia tidak menyatakan akibat yang sudah terjadi.",
+   "그렇지만": "그렇지만 berarti 'meskipun begitu' dan menunjukkan pertentangan; di sini kalimat kedua adalah akibat atau tambahan.",
+   "그래서": "그래서 berarti 'jadi' dan menunjukkan akibat; di sini kalimat kedua menambah fakta atau bertentangan.",
+   "그러니까": "그러니까 berarti 'jadi, oleh karena itu' dan dipakai sebelum perintah atau pendapat; ia tidak cocok untuk pernyataan akibat biasa.",
+   "왜냐하면": "왜냐하면 berarti 'karena' dan memperkenalkan alasan, yang datang setelah akibat; di sini ia akan membalik logikanya."
+  }
  },
  "only-man": {
   "t": "만 – hanya",

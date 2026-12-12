@@ -1096,7 +1096,31 @@
  },
  "adnominal-adj": {
   "t": "형용사 + -(으)ㄴ + danh từ",
-  "x": "Muốn đặt tính từ trước danh từ, sau nguyên âm thêm ㄴ (예쁘다 → 예쁜), sau patchim thêm 은 (작다 → 작은). \"예쁜 꽃을 샀어요.\" (Tôi đã mua hoa đẹp.) \"작은 방에 살아요.\" (Tôi ở trong căn phòng nhỏ.) Gốc ㅂ bất quy tắc thành 운 (춥다 → 추운), gốc ㄹ thì bỏ ㄹ (길다 → 긴). Tính từ chứa 있다 / 없다 dùng 는: \"재미있는 책이에요.\" (Đó là cuốn sách thú vị.) Không đặt dạng 해요 trước danh từ."
+  "x": "Để đặt tính từ trước danh từ, thêm ㄴ sau nguyên âm (예쁘다 → 예쁜, 크다 → 큰) và 은 sau phụ âm (작다 → 작은, 좋다 → 좋은). \"예쁜 꽃을 샀어요.\" (Tôi đã mua một bông hoa đẹp.) \"작은 방에 살아요.\" (Tôi sống trong một căn phòng nhỏ.) Tính từ bất quy tắc ㅂ cho 운 (춥다 → 추운, 맵다 → 매운); gốc ㄹ bỏ ㄹ (길다 → 긴). Tính từ kết thúc bằng 있다 hoặc 없다 dùng 는: \"재미있는 책이에요.\" (Đó là một cuốn sách thú vị.) Không bao giờ đặt dạng 해요 hay dạng từ điển (예뻐, 예쁘다) trực tiếp trước danh từ. Dạng ấy khi không có danh từ là câu kết thúc bình thường: \"꽃이 예뻐요.\"",
+  "mw": [
+   "Trước danh từ, gốc từ cần ㄴ: 예쁜 꽃, không phải 예쁘 꽃.",
+   "Gốc bất quy tắc ㅂ đổi thành 운, không phải 은: 추운 날씨, không phải 춥은 날씨."
+  ],
+  "ow": {
+   "예쁠은": "예쁠은 trộn đuôi định ngữ tương lai ㄹ với 은; tính từ trước danh từ chỉ nhận ㄴ: 예쁜.",
+   "예뻐": "예뻐 là dạng nối kiểu 해요; trước danh từ cần dạng định ngữ 예쁜.",
+   "예쁘": "예쁘 chỉ là gốc từ, không thể đứng trước danh từ; thêm ㄴ để có 예쁜.",
+   "클은": "클은 trộn ㄹ và 은; gốc 크 chỉ nhận ㄴ, tạo thành 큰.",
+   "커": "커 là dạng kiểu 해요 của 크다; trước danh từ cần 큰.",
+   "크": "크 chỉ là gốc từ, không thể bổ nghĩa cho danh từ; thêm ㄴ để có 큰.",
+   "좋을은": "좋을은 chồng hai đuôi từ; gốc có phụ âm cuối chỉ nhận 은 trước danh từ: 좋은.",
+   "좋아": "좋아 là dạng kiểu 해요 của 좋다; trước danh từ cần 좋은.",
+   "좋": "좋 chỉ là gốc từ, không thể bổ nghĩa cho danh từ; thêm 은 để có 좋은.",
+   "맵은": "맵은 bỏ qua quy tắc bất quy tắc ㅂ; 맵다 đổi ㅂ thành 우 trước nguyên âm, tạo thành 매운.",
+   "맵는": "맵는 dùng định ngữ hiện tại 는 của động từ; tính từ dùng ㄴ / 은 (bất quy tắc ㅂ: 매운).",
+   "매워": "매워 là dạng kiểu 해요 của 맵다; trước danh từ cần 매운.",
+   "작아": "작아 là dạng kiểu 해요 của 작다; trước danh từ cần 작은.",
+   "작다": "작다 là dạng từ điển; không thể đứng trước danh từ nếu không đổi thành 작은.",
+   "작는": "작는 dùng nhầm định ngữ 는 của động từ; tính từ dùng 은 sau phụ âm: 작은.",
+   "슬프다": "슬프다 là dạng từ điển; trước danh từ nó trở thành 슬픈.",
+   "슬퍼": "슬퍼 là dạng kiểu 해요 của 슬프다; trước danh từ cần 슬픈.",
+   "슬프는": "슬프는 dùng nhầm định ngữ 는 của động từ; tính từ dùng ㄴ sau nguyên âm: 슬픈."
+  }
  },
  "adnominal-present": {
   "t": "동사 + -는 + danh từ",
@@ -1116,39 +1140,183 @@
  },
  "adnominal-past": {
   "t": "동사 + -(으)ㄴ + danh từ – quá khứ",
-  "x": "Khi hành động đã xong bổ nghĩa cho danh từ, sau nguyên âm thêm ㄴ (보다 → 본), sau patchim thêm 은 (먹다 → 먹은). Gốc có ㄹ thì bỏ ㄹ (만들다 → 만든); 듣다 thành 들은. \"어제 본 영화가 재미있었어요.\" (Phim xem hôm qua hay lắm.) \"아침에 먹은 빵이 맛있었어요.\" (Bánh ăn lúc sáng rất ngon.) Cùng hình thức này, với tính từ là hiện tại (작은), với động từ lại là quá khứ. Không thêm 았 / 었 phía trước."
+  "x": "Để mô tả danh từ bằng việc đã xảy ra, thêm ㄴ sau nguyên âm (보다 → 본, 사다 → 산) và 은 sau phụ âm (먹다 → 먹은, 찍다 → 찍은). Gốc ㄹ bỏ ㄹ (만들다 → 만든), còn bất quy tắc ㄷ đổi 듣다 thành 들은. \"어제 본 영화가 재미있었어요.\" (Bộ phim tôi xem hôm qua rất hay.) \"아침에 먹은 빵이 맛있었어요.\" (Chiếc bánh mì tôi ăn sáng nay rất ngon.) Đuôi này có hình thức giống định ngữ của tính từ, nhưng với động từ nó chỉ quá khứ, còn với tính từ chỉ hiện tại. Không thêm 았 hay 었 trước nó: 먹었은 là sai. So sánh 먹는 (đang) và 먹을 (chưa).",
+  "mw": [
+   "Sau gốc kết thúc bằng nguyên âm, định ngữ quá khứ chỉ là ㄴ: 본, không phải 보은.",
+   "Gốc ㄹ bỏ ㄹ trước ㄴ: 만든, không phải 만들은."
+  ],
+  "ow": {
+   "보는": "보는 là định ngữ hiện tại; bộ phim đã xem hôm qua cần định ngữ quá khứ 본.",
+   "보": "보 chỉ là gốc từ, không thể đứng trước danh từ; thêm ㄴ để có 본.",
+   "볼": "볼 là định ngữ tương lai; sự việc đã xảy ra cần 본.",
+   "만들": "만들 là định ngữ tương lai (thứ sẽ làm); món ăn đã làm xong cần 만든.",
+   "만드는": "만드는 là định ngữ hiện tại; món ăn đã làm xong cần 만든.",
+   "만들은": "만들은 thêm 은 vào gốc ㄹ; gốc ㄹ bỏ ㄹ và nhận ㄴ: 만든.",
+   "사는": "사는 là định ngữ hiện tại (đang mua, hoặc đang sống); chiếc túi mua hôm qua cần 산.",
+   "사은": "사은 thêm 은 vào gốc có nguyên âm; gốc nguyên âm chỉ nhận ㄴ: 산.",
+   "살": "살 là định ngữ tương lai (sẽ mua, hoặc sẽ sống); việc đã mua cần 산.",
+   "먹운": "먹운 không phải dạng có thật; gốc có phụ âm nhận 은 trong định ngữ quá khứ: 먹은.",
+   "먹는": "먹는 là định ngữ hiện tại; bữa trưa đã ăn rồi cần định ngữ quá khứ 먹은.",
+   "먹을": "먹을 là định ngữ tương lai; món đã ăn rồi cần 먹은.",
+   "찍는": "찍는 là định ngữ hiện tại; bức ảnh đã chụp rồi cần 찍은.",
+   "찍운": "찍운 không phải dạng có thật; gốc có phụ âm nhận 은 trong định ngữ quá khứ: 찍은.",
+   "찍을": "찍을 là định ngữ tương lai; bức ảnh đã chụp rồi cần 찍은."
+  }
  },
  "adnominal-future": {
   "t": "동사 + -(으)ㄹ + danh từ – sẽ, để",
-  "x": "Với việc chưa làm, sau nguyên âm thêm ㄹ (할), sau patchim thêm 을 (먹을); gốc đã có ㄹ thì giữ nguyên (살 집). \"내일 먹을 음식을 준비해요.\" (Tôi chuẩn bị đồ ăn cho ngày mai.) \"오늘은 할 일이 많아요.\" (Hôm nay có nhiều việc phải làm.) \"마실 물 있어요?\" (Có nước uống không?) Dạng này thường mang nghĩa 'để làm, sẽ làm', không hẳn chỉ tương lai. So sánh với 먹는 (đang ăn) và 먹은 (đã ăn)."
+  "x": "Với việc chưa làm, thêm ㄹ sau nguyên âm (하다 → 할, 보다 → 볼) và 을 sau phụ âm (먹다 → 먹을, 입다 → 입을); gốc ㄹ giữ nguyên (살다 → 살). \"내일 먹을 음식을 준비해요.\" (Tôi đang chuẩn bị đồ ăn để ăn ngày mai.) \"오늘은 할 일이 많아요.\" (Hôm nay tôi có nhiều việc phải làm.) \"마실 물 있어요?\" (Có nước để uống không?) Nó thường mang nghĩa 'sẽ được làm' hay 'để làm', không hẳn là tương lai. So sánh 먹는 (đang ăn), 먹은 (đã ăn) và 먹던 (từng ăn). Không viết 하을 hay 가을 cho gốc có nguyên âm; chúng thêm 을 trong khi chỉ cần ㄹ.",
+  "mw": [
+   "Hành động chưa làm cần định ngữ tương lai: 먹을 음식, không phải 먹는 음식.",
+   "Gốc nguyên âm chỉ nhận ㄹ: 할 일, không phải 하을 일."
+  ],
+  "ow": {
+   "먹을은": "먹을은 chồng hai đuôi từ; định ngữ tương lai trước danh từ chỉ là 먹을.",
+   "먹던": "먹던 là định ngữ hồi tưởng (từng ăn); đồ ăn chuẩn bị cho ngày mai cần 먹을.",
+   "먹은": "먹은 là định ngữ quá khứ; đồ ăn sắp ăn cần 먹을.",
+   "한": "한 là định ngữ quá khứ của 하다; việc còn phải làm cần 할.",
+   "하던": "하던 là định ngữ hồi tưởng (từng làm); việc còn phải làm cần 할.",
+   "하을": "하을 thêm 을 vào gốc nguyên âm; gốc nguyên âm chỉ nhận ㄹ: 할.",
+   "본": "본 là định ngữ quá khứ; bộ phim sắp xem cần 볼.",
+   "보던": "보던 là định ngữ hồi tưởng; bộ phim sắp xem cần 볼.",
+   "보을": "보을 thêm 을 vào gốc nguyên âm; gốc nguyên âm chỉ nhận ㄹ: 볼.",
+   "입던": "입던 là định ngữ hồi tưởng (quần áo từng mặc); quần áo cho ngày mai cần 입을.",
+   "입은": "입은 là định ngữ quá khứ (quần áo đã mặc); quần áo cho ngày mai cần 입을.",
+   "살던": "살던 là định ngữ hồi tưởng (nơi từng sống); ngôi nhà sẽ ở sau này cần 살.",
+   "산": "산 là định ngữ quá khứ của 사다 hoặc 살다; ngôi nhà để ở sau này cần 살.",
+   "살을": "살을 thêm 을 vào gốc ㄹ; gốc ㄹ chỉ nhận ㄹ nên 살 giữ nguyên.",
+   "가을": "가을 nghĩa là mùa thu, và cũng trông như 가 + 을; gốc nguyên âm chỉ nhận ㄹ: 갈.",
+   "가던": "가던 là định ngữ hồi tưởng (nơi từng đi); nơi chưa quyết định cần 갈.",
+   "간": "간 là định ngữ quá khứ; nơi chưa quyết định cần định ngữ tương lai 갈."
+  }
  },
  "nominalizer-gi": {
   "t": "-기 – danh từ hóa động từ",
-  "x": "Thêm 기 vào gốc bất kỳ để thành danh từ: 읽기, 걷기, 말하기. Thường gọi tên hoạt động chung, sở thích hoặc mục trong danh sách, và đi được với tiểu từ: \"저는 책 읽기를 좋아해요.\" (Tôi thích đọc sách.) \"한국어 말하기가 어려워요.\" (Nói tiếng Hàn khó quá.) \"요리하기를 배워요.\" (Tôi học nấu ăn.) Nó nằm trong các mẫu cố định như -기 전에, -기 때문에, -기로 하다. Với hành động cụ thể mà mình thấy, trải qua thì -는 것 thường an toàn hơn."
+  "x": "Thêm 기 vào gốc động từ bất kỳ để tạo danh từ: 읽기, 걷기, 말하기. Nó gọi tên hoạt động như một ý niệm chung, sở thích hoặc mục trong danh sách, rồi nhận trợ từ: \"저는 책 읽기를 좋아해요.\" (Tôi thích đọc sách.) \"한국어 말하기가 어려워요.\" (Nói tiếng Hàn thì khó.) \"제 취미는 사진 찍기예요.\" (Sở thích của tôi là chụp ảnh.) Nó cũng xuất hiện trong các mẫu cố định như -기 전에, -기 때문에, -기로 하다 và -기 시작하다. Hình thức giống nhau cho mọi động từ, không đổi theo phụ âm cuối. -는 것 thường an toàn hơn cho hành động cụ thể mà bạn thấy hoặc trải nghiệm.",
+  "mw": [
+   "Đuôi danh từ hóa là 기 và trợ từ theo sau: 읽기를, không phải 읽는를.",
+   "음 là đuôi danh từ hóa khác và không kết hợp theo cách này: 말하기가, không phải 말하음가."
+  ],
+  "ow": {
+   "고": "고 nghĩa là ‘và’ và nối các mệnh đề; nó không biến động từ thành danh từ.",
+   "는": "는 là định ngữ hiện tại hoặc trợ từ chủ đề; tự nó không biến động từ thành danh từ.",
+   "음": "음 là đuôi danh từ hóa ít gặp hơn, dùng trong thông báo và văn viết; câu thường ngày này cần 기.",
+   "지": "지 là một phần của -지 않다 (không) và -지 못하다; nó không biến động từ thành danh từ.",
+   "게": "게 biến tính từ thành trạng từ (-게); ở đây cần dạng danh từ: 기."
+  }
  },
  "nominalizer-neun-geot": {
   "t": "-는 것 – việc (làm gì)",
-  "x": "Thêm 는 것 vào gốc động từ (gốc ㄹ thì bỏ ㄹ: 만드는 것). Biến cả mệnh đề thành cụm danh từ: \"저는 책을 읽는 것을 좋아해요.\" (Tôi thích việc đọc sách.) \"아침에 일어나는 것이 힘들어요.\" (Dậy buổi sáng thật khó.) Văn nói rút gọn: 것이 → 게, 것을 → 걸, 것은 → 건. \"노래하는 게 재미있어요.\" (Ca hát vui lắm.) 것 còn có nghĩa là 'thứ', nên 먹는 것 có thể là 'đồ ăn'; dựa vào ngữ cảnh để hiểu."
+  "x": "Thêm 는 것 vào gốc động từ (gốc ㄹ bỏ ㄹ: 만드는 것). Nó làm cả một mệnh đề đóng vai danh từ: \"저는 책을 읽는 것을 좋아해요.\" (Tôi thích đọc sách.) \"아침에 일어나는 것이 힘들어요.\" (Dậy vào buổi sáng thì mệt.) Trong khẩu ngữ nó được rút gọn: 것이 → 게, 것을 → 걸, 것은 → 건. \"노래하는 게 재미있어요.\" (Hát thì vui.) 것 còn nghĩa là 'đồ vật', nên 먹는 것 có thể là 'đồ ăn'; ngữ cảnh sẽ cho biết. Đừng thêm trợ từ vào dạng rút gọn: 게 đã gồm 이, còn 걸 đã gồm 을. So sánh với -기, nghe trừu tượng hơn.",
+  "mw": [
+   "Danh từ cần dùng là 것, không phải 수: 읽는 것을 좋아해요.",
+   "Dạng rút gọn 게 đã chứa trợ từ 이, nên đừng thêm trợ từ nữa: 일어나는 게, không phải 일어나는 걸이."
+  ],
+  "ow": {
+   "수": "수 là danh từ trong -(으)ㄹ 수 있다 (có thể); nó không có nghĩa ‘việc làm’, nên cần 것.",
+   "줄": "줄 xuất hiện trong -(으)ㄹ 줄 알다 (biết cách làm); nó không phải danh từ chỉ ‘việc làm’.",
+   "중": "중 nghĩa là ‘đang giữa lúc’ (공부하는 중); nó không biến động từ thành danh từ.",
+   "데": "데 là danh từ chỉ ‘nơi chốn hay tình huống’ (-는 데 필요하다); nó không hợp với câu ‘sở thích của tôi là chụp ảnh’.",
+   "게": "게 là dạng rút gọn của 것이 (chủ ngữ); câu này cần dạng tân ngữ 걸.",
+   "거에": "거에 sẽ nghĩa là ‘ở cái đó’ với trợ từ địa điểm; tân ngữ của 싫어하다 cần 걸.",
+   "거의": "거의 nghĩa là ‘gần như’; đó là từ khác chứ không phải dạng rút gọn của 것을.",
+   "걸": "걸 là dạng rút gọn của 것을 (tân ngữ); câu này có 힘들다, cần dạng chủ ngữ 게.",
+   "거를": "거를 là cách viết thân mật của 것을, nhưng dạng rút gọn khi nói là 걸."
+  }
  },
  "adverb-ge": {
   "t": "-게 – tạo trạng từ",
-  "x": "Thêm 게 vào gốc tính từ, patchim không làm đổi dạng: 맛있게, 크게, 예쁘게. Miêu tả cách một hành động được thực hiện: \"음식을 맛있게 먹었어요.\" (Tôi đã ăn rất ngon miệng.) \"크게 말해 주세요.\" (Hãy nói to lên.) \"방을 깨끗하게 청소했어요.\" (Tôi đã dọn phòng sạch sẽ.) Một số từ có trạng từ riêng cần nhớ: 많이, 빨리, 일찍, và 잘 (giỏi, tốt). Vì thế 'đi nhanh lên' nói là 빨리 가요."
+  "x": "Thêm 게 vào gốc tính từ, không đổi theo phụ âm cuối: 맛있게, 크게, 예쁘게. Nó mô tả cách hành động được thực hiện: \"음식을 맛있게 먹었어요.\" (Tôi đã ăn món ăn rất ngon miệng.) \"크게 말해 주세요.\" (Xin hãy nói to lên.) \"방을 깨끗하게 청소했어요.\" (Tôi đã dọn phòng sạch sẽ.) Một số từ có trạng từ riêng cần học: 많이, 빨리, 일찍, và 잘 nghĩa là ‘giỏi, tốt’. Nhiều tính từ 하다 dùng 히 hoặc 이: 조용히, 깨끗이. Vì vậy nói 빨리 가요 cho ‘đi nhanh’. Mẫu -게 되다 nghĩa là ‘trở nên’ và là cách dùng khác.",
+  "mw": [
+   "Dùng 게 để biến tính từ thành trạng từ: 맛있게 먹었어요, không phải 맛있는 먹었어요.",
+   "조용하다 dùng 히, không phải 게: 조용히 해 주세요."
+  ],
+  "ow": {
+   "는": "는 làm tính từ bổ nghĩa cho danh từ (맛있는 음식); động từ 먹다 cần dạng trạng từ 게.",
+   "어": "어 là một phần đuôi kiểu 해요 và không thể gắn vào gốc để tạo trạng từ ở đây.",
+   "지": "지 xuất hiện trong -지 않다 (không); nó không biến tính từ thành trạng từ.",
+   "로": "로 là trợ từ (bằng, về phía); nó không tạo trạng từ từ 예쁘다 hay 조용하다.",
+   "이": "이 tạo trạng từ từ một số từ (깨끗이), nhưng 조용하다 dùng dạng 히.",
+   "히": "히 dùng cho một số tính từ 하다 (조용히), nhưng 크다 dùng 게: 크게.",
+   "고": "고 nghĩa là ‘và’ và nối các mệnh đề; nó không biến 크다 thành trạng từ.",
+   "기": "기 là đuôi danh từ hóa (-기); nó không tạo trạng từ mô tả động từ.",
+   "은": "은 là định ngữ của tính từ hoặc trợ từ chủ đề; trước động từ 일어나다 cần trạng từ 늦게.",
+   "게": "게 biến 맛있다, 예쁘다 hay 크다 thành trạng từ, nhưng 조용하다 dùng 히: 조용히."
+  }
  },
  "superlative-jeil": {
   "t": "더 / 가장 / 제일 – hơn, nhất",
-  "x": "더 nghĩa là 'hơn'; 가장 và 제일 là 'nhất'. Chúng đứng trước tính từ, trạng từ hoặc cụm động từ và không đổi dạng: \"저는 겨울을 제일 좋아해요.\" (Tôi thích mùa đông nhất.) \"이게 더 싸요.\" (Cái này rẻ hơn.) \"한국에서 가장 높은 산이에요.\" (Đó là ngọn núi cao nhất Hàn Quốc.) 제일 thiên về văn nói, 가장 hơi nghiêng về văn viết. Đừng dùng 더 với nghĩa 'nhất'. Nêu phạm vi bằng 중에서: \"과일 중에서 뭐가 제일 좋아요?\" (Trong các loại quả, bạn thích gì nhất?)"
+  "x": "더 nghĩa là ‘hơn’; 가장 và 제일 nghĩa là ‘nhất’. Chúng đứng trước tính từ, trạng từ hoặc cụm động từ và không bao giờ đổi hình thức: \"저는 겨울을 제일 좋아해요.\" (Tôi thích mùa đông nhất.) \"이게 더 싸요.\" (Cái này rẻ hơn.) \"한국에서 가장 높은 산이에요.\" (Đó là ngọn núi cao nhất Hàn Quốc.) 제일 hơi khẩu ngữ hơn, 가장 hơi văn viết hơn. Đừng dùng 더 cho nghĩa ‘nhất’. Để nêu phạm vi, dùng 중에서: \"과일 중에서 뭐가 제일 좋아요?\" (Trong các loại trái cây, bạn thích gì nhất?) Để so sánh hai đối tượng, dùng 보다 với 더: \"어제보다 오늘이 더 추워요.\" (Hôm nay lạnh hơn hôm qua.)",
+  "mw": [
+   "So sánh hai thứ với 보다 cần 더, không phải 제일: 어제보다 더 추워요.",
+   "Chọn một trong cả nhóm (중에서) cần 가장 hoặc 제일, không phải 더: 딸기를 가장 좋아해요."
+  ],
+  "ow": {
+   "별로": "별로 nghĩa là ‘không … lắm’ và cần động từ phủ định; nó không thể diễn đạt ‘nhất’.",
+   "전혀": "전혀 nghĩa là ‘hoàn toàn không’ và cần động từ phủ định; nó không thể diễn đạt ‘nhất’.",
+   "그다지": "그다지 nghĩa là ‘không … mấy’ và cần động từ phủ định; nó không thể diễn đạt ‘nhất’.",
+   "가장": "가장 nghĩa là ‘nhất’; câu này chỉ so sánh hai ngày bằng 보다 nên cần 더.",
+   "더": "더 nghĩa là ‘hơn’ và so sánh hai thứ; chọn một trong cả nhóm cần 가장 hoặc 제일."
+  }
  },
  "frequency-adverbs": {
   "t": "자주 / 가끔 / 항상 – tần suất",
-  "x": "항상, 늘 nghĩa là 'luôn luôn', 자주 'thường xuyên', 가끔 'thỉnh thoảng', 별로 là 'không mấy', 전혀 là 'hoàn toàn không'. Chúng thường đứng trước động từ: \"저는 매일 운동해요.\" (Ngày nào tôi cũng tập thể dục.) \"주말에는 자주 산에 가요.\" (Cuối tuần tôi hay đi leo núi.) \"가끔 혼자 영화를 봐요.\" (Thỉnh thoảng tôi xem phim một mình.) 별로, 전혀 phải đi với phủ định: \"술은 전혀 안 마셔요.\" (Tôi tuyệt đối không uống rượu.) Nói số lần dùng 번: 일주일에 두 번."
+  "x": "항상 và 늘 nghĩa là ‘luôn luôn’, 자주 ‘thường’, 가끔 ‘thỉnh thoảng’, 별로 và 전혀 ‘không … lắm’ và ‘không bao giờ’. Chúng thường đứng trước động từ: \"저는 매일 운동해요.\" (Tôi tập thể dục mỗi ngày.) \"주말에는 자주 산에 가요.\" (Cuối tuần tôi thường đi leo núi.) \"가끔 혼자 영화를 봐요.\" (Thỉnh thoảng tôi xem phim một mình.) 별로 và 전혀 cần phủ định: \"술은 전혀 안 마셔요.\" (Tôi không bao giờ uống rượu.) 매일 nghĩa là ‘mỗi ngày’ và là từ chỉ thời gian, không phải từ chỉ mức độ. Để nói bao nhiêu lần, dùng 번: 일주일에 두 번. Trật tự từ khá linh hoạt, nhưng trạng từ đứng gần động từ.",
+  "mw": [
+   "전혀 cần động từ phủ định: 전혀 안 마셔요, không phải 전혀 마셔요.",
+   "별로 cũng cần phủ định: 별로 안 마셔요, không phải 별로 마셔요."
+  ],
+  "ow": {
+   "내일": "내일 nghĩa là ‘ngày mai’; đó là từ chỉ thời gian và không cho biết việc xảy ra thường xuyên đến đâu.",
+   "어제": "어제 nghĩa là ‘hôm qua’; đó là một ngày cụ thể chứ không phải từ chỉ tần suất.",
+   "오늘밤": "오늘밤 nghĩa là ‘tối nay’; đó là một thời điểm cụ thể chứ không phải từ chỉ tần suất.",
+   "왜": "왜 nghĩa là ‘tại sao’; đó là từ nghi vấn chứ không phải trạng từ chỉ tần suất.",
+   "어디": "어디 nghĩa là ‘ở đâu’; đó là từ nghi vấn chứ không phải trạng từ chỉ tần suất.",
+   "언제": "언제 nghĩa là ‘khi nào’; đó là từ nghi vấn và không có nghĩa ‘thường xuyên đến đâu’.",
+   "뭐": "뭐 nghĩa là ‘cái gì’; đó là từ nghi vấn chứ không phải trạng từ chỉ tần suất.",
+   "매일": "매일 nghĩa là ‘mỗi ngày’; câu này mô tả việc rất hiếm xảy ra nên không phù hợp.",
+   "자주": "자주 nghĩa là ‘thường’; câu này mô tả việc hiếm hoặc luôn đúng nên không phù hợp.",
+   "항상": "항상 nghĩa là ‘luôn luôn’; câu nói việc đó chỉ hiếm khi xảy ra nên không phù hợp.",
+   "가끔": "가끔 nghĩa là ‘thỉnh thoảng’; câu nói người bạn lần nào cũng đúng giờ nên không phù hợp.",
+   "전혀": "전혀 nghĩa là ‘không bao giờ’ và cần phủ định; câu này khẳng định nên cần một trạng từ khác.",
+   "별로": "별로 nghĩa là ‘không … lắm’ và cần phủ định; câu này khẳng định nên cần một trạng từ khác."
+  }
  },
  "degree-adverbs": {
   "t": "아주 / 너무 / 조금 – mức độ",
-  "x": "아주, 정말 nghĩa là 'rất, thật', 너무 là 'quá' (khẩu ngữ còn là 'cực kỳ'), 조금 hay 좀 là 'hơi, một chút'. Đặt trước từ được bổ nghĩa: \"이 음식은 아주 맛있어요.\" (Món này rất ngon.) \"가방이 너무 무거워요.\" (Cái túi nặng quá.) \"조금 피곤해요.\" (Tôi hơi mệt.) 좀 còn làm lời nhờ mềm hơn, như 이것 좀 보세요. Với động từ hành động, 'nhiều' là 많이, không dùng 아주: \"비가 많이 와요.\" (Trời mưa to.)"
+  "x": "아주 và 정말 nghĩa là ‘rất, thật sự’, 너무 ‘quá’ (và trong khẩu ngữ là ‘rất’), 조금 hoặc 좀 ‘một chút’. Đặt chúng trước từ mà chúng bổ nghĩa: \"이 음식은 아주 맛있어요.\" (Món này rất ngon.) \"가방이 너무 무거워요.\" (Cái túi nặng quá.) \"조금 피곤해요.\" (Tôi hơi mệt.) 너무 thường mang sắc thái hơi tiêu cực là ‘hơn mức cần’, nên hợp khi theo sau là một kết quả, như không thể mua được thứ gì. 좀 cũng làm lời nhờ vả nhẹ nhàng hơn, như 이것 좀 보세요. Với động từ hành động, ‘nhiều’ là 많이, không phải 아주: \"비가 많이 와요.\" (Trời mưa nhiều.)",
+  "mw": [
+   "아주 không đi với động từ hành động như 오다; dùng 많이: 비가 많이 와요.",
+   "많이 đi với động từ, không đi với tính từ; trước 맛있다 dùng 아주: 아주 맛있어요."
+  ],
+  "ow": {
+   "내일": "내일 nghĩa là ‘ngày mai’; đó là từ chỉ thời gian và không thể diễn tả mức độ mạnh của tính từ.",
+   "누구": "누구 nghĩa là ‘ai’; đó là từ nghi vấn và không thể diễn tả mức độ.",
+   "어제": "어제 nghĩa là ‘hôm qua’; đó là từ chỉ thời gian và không thể diễn tả mức độ.",
+   "어디": "어디 nghĩa là ‘ở đâu’; đó là từ nghi vấn và không thể diễn tả mức độ.",
+   "별로": "별로 nghĩa là ‘không … lắm’ và cần phủ định; mô tả khẳng định cần 아주.",
+   "전혀": "전혀 nghĩa là ‘hoàn toàn không’ và cần phủ định; mô tả khẳng định cần 아주.",
+   "안": "안 là trạng từ phủ định thông thường; nó sẽ làm câu thành phủ định, trong khi nghĩa cần là khẳng định.",
+   "아주": "아주 nghĩa là ‘rất’; sẽ quá mạnh khi người nói chỉ muốn một lượng nhỏ: 조금.",
+   "너무": "너무 nghĩa là ‘quá’; với một phần nhỏ cần 조금.",
+   "못": "못 nghĩa là ‘không thể’ và đi với động từ; nó không làm tăng mức độ của tính từ như 좋았어요."
+  }
  },
  "connectors-adverbs": {
   "t": "그리고 / 그래서 / 그런데 / 하지만 – từ nối câu",
-  "x": "Các từ này mở đầu một câu mới. 그리고 'và', 그래서 'vì thế', 그런데 'nhưng, mà này', 하지만 'tuy nhiên'. \"비가 왔어요. 그래서 집에 있었어요.\" (Trời mưa. Vì thế tôi ở nhà.) \"밥을 먹었어요. 그리고 산책했어요.\" (Tôi ăn cơm. Rồi đi dạo.) \"가고 싶어요. 하지만 시간이 없어요.\" (Tôi muốn đi. Nhưng không có thời gian.) 그런데 còn dùng để chuyển đề tài. 그래서 không dẫn câu mệnh lệnh; khi đó dùng 그러니까. Trong cùng một câu thì dùng -고, -아서, -지만."
+  "x": "Những từ này mở đầu câu mới. 그리고 ‘và’, 그래서 ‘nên’, 그런데 ‘nhưng, à mà’, 하지만 ‘tuy nhiên’. \"비가 왔어요. 그래서 집에 있었어요.\" (Trời mưa. Nên tôi ở nhà.) \"밥을 먹었어요. 그리고 산책했어요.\" (Tôi đã ăn cơm. Và tôi đi dạo.) \"가고 싶어요. 하지만 시간이 없어요.\" (Tôi muốn đi. Nhưng tôi không có thời gian.) 그런데 cũng có thể đổi chủ đề. 그래서 không thể mở đầu câu mệnh lệnh; ở đó dùng 그러니까. Trong một câu, dùng -고, -아서 hoặc -지만. Chọn từ nối theo quan hệ giữa hai câu: bổ sung, nguyên nhân, đối lập hoặc chủ đề mới.",
+  "mw": [
+   "Nguyên nhân và kết quả cần 그래서, không phải 그리고: 비가 왔어요. 그래서 집에 있었어요.",
+   "Hai sự việc đối lập cần 하지만, không phải 그래서: 맛있어요. 하지만 비싸요."
+  ],
+  "ow": {
+   "하지만": "하지만 nghĩa là ‘tuy nhiên’ và thể hiện sự đối lập; ở đây câu thứ hai là kết quả hoặc bổ sung.",
+   "그러면": "그러면 nghĩa là ‘vậy thì, nếu thế’ và mở đầu điều kiện hoặc bước tiếp theo; nó không nêu kết quả đã xảy ra.",
+   "그렇지만": "그렇지만 nghĩa là ‘dù vậy’ và thể hiện sự đối lập; ở đây câu thứ hai là kết quả hoặc bổ sung.",
+   "그래서": "그래서 nghĩa là ‘nên’ và thể hiện kết quả; ở đây câu thứ hai bổ sung một sự việc hoặc đối lập.",
+   "그러니까": "그러니까 nghĩa là ‘vì vậy’ và dùng trước mệnh lệnh hay ý kiến; nó không hợp với câu nêu kết quả thông thường.",
+   "왜냐하면": "왜냐하면 nghĩa là ‘bởi vì’ và mở đầu lý do, đứng sau kết quả; ở đây nó sẽ đảo ngược logic."
+  }
  },
  "only-man": {
   "t": "만 – chỉ",
