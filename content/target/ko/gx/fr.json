@@ -127,7 +127,31 @@
  },
  "polite-ayo-eoyo": {
   "t": "-아요 / -어요 – présent poli",
-  "x": "C'est le style poli courant (해요체). Retirez 다, puis ajoutez 아요 si la dernière voyelle du radical est ㅏ ou ㅗ, sinon 어요 ; 하다 devient 해요. Les voyelles fusionnent souvent : 가다 → 가요, 오다 → 와요, 마시다 → 마셔요. \"지금 커피를 마셔요.\" (Je bois un café.) \"아침에 빵을 먹어요.\" (Le matin, je mange du pain.) \"주말에 친구를 만나요.\" (Le week-end, je vois des amis.) La même forme sert à affirmer, questionner et suggérer ; l'intonation décide."
+  "x": "Le style poli de tous les jours (해요체). Retirez 다, puis ajoutez 아요 si la dernière voyelle du radical est ㅏ ou ㅗ, sinon 어요 ; 하다 devient 해요. Les voyelles fusionnent souvent : 가다 → 가요, 오다 → 와요, 마시다 → 마셔요. \"지금 커피를 마셔요.\" (Je bois du café en ce moment.) \"아침에 빵을 먹어요.\" (Je mange du pain le matin.) \"주말에 친구를 만나요.\" (Je retrouve des amis le week-end.) La même forme sert pour une affirmation, une question ou une suggestion douce ; c'est l'intonation qui décide. N'écrivez pas 먹아요 : 먹다 contient ㅓ, donc il prend 어요.",
+  "mw": [
+   "Après un radical avec ㅓ, on emploie 어요 : 먹어요, et non 먹아요.",
+   "Les verbes en 하다 deviennent 해요, et non 하어요 : 일해요."
+  ],
+  "ow": {
+   "가아요": "가아요 ne s'emploie pas : les voyelles ㅏ + 아 fusionnent, donc 가다 devient 가요.",
+   "가어요": "가어요 utilise la mauvaise terminaison : un radical en ㅏ prend 아요, et ㅏ + 아 fusionnent en 가요.",
+   "가요요": "가요요 double la terminaison polie ; un seul 요 suffit.",
+   "듣고": "듣고 signifie « écouter et ... » ; il relie deux propositions et ne termine pas une phrase.",
+   "듣자": "듣자 est une suggestion familière (« écoutons »), pas le présent poli.",
+   "들으러": "들으러 signifie « pour écouter » ; il doit être suivi d'un verbe comme 가요.",
+   "마시고": "마시고 signifie « boire et ... » ; il relie deux propositions et ne termine pas une phrase.",
+   "마시러": "마시러 signifie « pour boire » ; il doit être suivi d'un verbe de mouvement.",
+   "마시자": "마시자 est une suggestion familière (« buvons »), pas le présent poli.",
+   "먹아요": "먹아요 est faux : le radical 먹 contient ㅓ, il prend donc 어요 et non 아요.",
+   "먹요": "먹요 oublie la voyelle de liaison ; le radical a besoin de 어 avant 요 : 먹어요.",
+   "먹이요": "먹이요 n'est pas la bonne forme ici ; 먹이다 signifie « nourrir » et change le sens.",
+   "일하고": "일하고 signifie « travailler et ... » ; il relie deux propositions et ne termine pas une phrase.",
+   "일하러": "일하러 signifie « pour travailler » ; il doit être suivi d'un verbe de mouvement.",
+   "일해서": "일해서 signifie « parce que je travaille » ; il donne une raison et ne termine pas la phrase.",
+   "좋고": "좋고 signifie « bon et ... » ; il relie deux propositions et ne termine pas une phrase.",
+   "좋아서": "좋아서 signifie « parce que c'est bien » ; il donne une raison et ne termine pas la phrase.",
+   "좋은": "좋은 est la forme devant un nom, comme dans 좋은 날 ; il ne termine pas une phrase."
+  }
  },
  "hada-haeyo": {
   "t": "하다 → 해요 – verbes en -하다",
@@ -236,11 +260,48 @@
  },
  "sino-numbers": {
   "t": "일, 이, 삼 – nombres sino-coréens",
-  "x": "일, 이, 삼, 사, 오, 육, 칠, 팔, 구, 십 vont de 1 à 10 ; 백 vaut 100, 천 1 000, 만 10 000. Les grands nombres se composent : 이십오 = 25. Cette série sert pour les étages, dates, sommes, minutes, numéros de téléphone et de salle : \"저는 이 층에 살아요.\" (J'habite au deuxième étage.) \"버스는 삼십 번이에요.\" (C'est le bus numéro trente.) \"십 분 기다렸어요.\" (J'ai attendu dix minutes.) Pour compter des objets et dire l'heure, utilisez les nombres natifs. Dites 만, pas 일만."
+  "x": "일, 이, 삼, 사, 오, 육, 칠, 팔, 구, 십 donnent 1 à 10 ; 백 vaut 100, 천 1 000 et 만 10 000. Les grands nombres s'empilent : 이십오 est 25. Cette série sert pour les étages, les dates, l'argent, les minutes, les numéros de téléphone et de chambre : \"저는 이 층에 살아요.\" (J'habite au deuxième étage.) \"버스는 삼십 번이에요.\" (C'est le bus numéro trente.) \"십 분 기다렸어요.\" (J'ai attendu dix minutes.) Pour compter des objets et pour l'heure, on emploie plutôt les nombres natifs. Dites 만, pas 일만. Un numéro de téléphone se lit chiffre par chiffre, et 0 se dit 영 ou 공.",
+  "mw": [
+   "Les étages, les minutes et l'argent prennent les nombres sino-coréens : 이 층, et non 둘 층.",
+   "On dit 만 원, et non 일만 원 ; ne mettez pas 일 devant 만."
+  ],
+  "ow": {
+   "넉": "넉 est un nombre natif employé seulement devant quelques classificateurs comme 냥 ; il ne sert ni pour les étages ni pour les numéros.",
+   "네": "네 est le « quatre » natif devant un classificateur (네 개) ; les étages et les numéros de téléphone utilisent 사.",
+   "넷": "넷 est le « quatre » natif employé seul pour compter des choses, pas pour des numéros comme les étages.",
+   "다섯": "다섯 est le « cinq » natif, utilisé avec des classificateurs comme 개 et 명 ; les étages et les numéros utilisent 오.",
+   "두": "두 est le « deux » natif devant un classificateur (두 개) ; les étages, les dates et les numéros utilisent 이.",
+   "둘": "둘 est le « deux » natif employé pour compter des choses ; les étages et les numéros utilisent 이.",
+   "셋": "셋 est le « trois » natif employé pour compter des choses ; pour des numéros comme 삼 번, on utilise le sino-coréen 삼.",
+   "열": "열 est le « dix » natif employé pour compter des choses ; le dix sino-coréen est 십.",
+   "열째": "열째 signifie « dixième » dans une suite ; ce n'est pas un nombre ordinaire.",
+   "열흘": "열흘 signifie « dix jours » comme durée, et non le nombre dix.",
+   "이레": "이레 signifie « sept jours » ; c'est un ancien mot pour une durée en jours, pas un nombre ordinaire.",
+   "일곱": "일곱 est le « sept » natif employé pour compter des choses ; le sept sino-coréen est 칠.",
+   "일곱째": "일곱째 signifie « septième » dans une suite ; ce n'est pas un nombre ordinaire.",
+   "하나": "하나 est le « un » natif employé pour compter des choses ; les étages et les numéros utilisent 일."
+  }
  },
  "native-numbers": {
   "t": "하나, 둘, 셋 – nombres coréens natifs",
-  "x": "하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열 vont de 1 à 10 ; 스물 vaut 20. Ils comptent les choses, les gens, les âges et les heures. Devant un classificateur, cinq s'abrègent : 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네, 스물 → 스무. \"사과가 세 개 있어요.\" (Il y a trois pommes.) \"저는 스무 살이에요.\" (J'ai vingt ans.) \"커피 한 잔 주세요.\" (Un café, s'il vous plaît.) À partir de 100, seuls les nombres sino-coréens s'emploient."
+  "x": "하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열 donnent 1 à 10 ; 스물 vaut 20. Ils servent à compter les choses, les personnes, l'âge et les heures. Devant un classificateur, cinq formes se raccourcissent : 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네, 스물 → 스무. \"사과가 세 개 있어요.\" (Il y a trois pommes.) \"저는 스무 살이에요.\" (J'ai vingt ans.) \"커피 한 잔 주세요.\" (Un café, s'il vous plaît.) À partir de 100, on n'emploie que les nombres sino-coréens. Au-delà de 20, l'âge se dit 스물한 살, 서른 살, etc. Les heures prennent aussi les nombres natifs : 세 시.",
+  "mw": [
+   "Devant un classificateur, on emploie la forme courte : 세 개, et non 셋 개.",
+   "L'âge de 20 ans se dit 스무 살 avec les nombres natifs, et non 이십 살."
+  ],
+  "ow": {
+   "넷": "넷 est la forme complète employée seule ; devant un classificateur, elle se raccourcit en 네.",
+   "둘": "둘 est la forme complète employée seule ; devant un classificateur, elle se raccourcit en 두.",
+   "사": "사 est le « quatre » sino-coréen ; pour compter des choses avec 개, on emploie les nombres natifs.",
+   "삼": "삼 est le « trois » sino-coréen ; pour compter des choses avec 개, on emploie les nombres natifs.",
+   "셋": "셋 est la forme complète employée seule ; devant un classificateur, elle se raccourcit en 세.",
+   "스물": "스물 est la forme complète employée seule ; devant un classificateur comme 살, elle se raccourcit en 스무.",
+   "이": "이 est le « deux » sino-coréen ; pour compter des personnes ou des choses, on emploie les nombres natifs.",
+   "이십": "이십 est le « vingt » sino-coréen ; l'âge avec 살 utilise le nombre natif 스물, qui devient 스무.",
+   "일": "일 est le « un » sino-coréen ; pour compter des tasses ou des choses, on emploie les nombres natifs : 한.",
+   "첫": "첫 signifie « premier », comme dans 첫 번째 ; ce n'est pas le nombre simple « un ».",
+   "하나": "하나 est la forme complète employée seule ; devant un classificateur, elle se raccourcit en 한."
+  }
  },
  "counters-gae-myeong": {
   "t": "개, 명, 마리, 잔 – classificateurs",
@@ -260,15 +321,73 @@
  },
  "clock-time": {
   "t": "시 / 분 – dire l'heure",
-  "x": "Les heures prennent les nombres natifs avec 시 ; les minutes, les nombres sino-coréens avec 분 : \"지금 세 시 삼십 분이에요.\" (Il est 3 h 30.) 반 signifie « et demie » : \"일곱 시 반에 일어나요.\" (Je me lève à sept heures et demie.) Placez 오전 ou 오후 avant l'heure, pas après : \"오후 두 시에 만나요.\" (Rendez-vous à 14 h.) Demandez avec 몇 시예요? L'erreur classique est 삼 시 ; dites 세 시. Pour une durée en heures, utilisez 시간, comme dans 두 시간."
+  "x": "Les heures prennent les nombres natifs avec 시 ; les minutes prennent les nombres sino-coréens avec 분 : \"지금 세 시 삼십 분이에요.\" (Il est 3 h 30.) 반 signifie « et demie » : \"일곱 시 반에 일어나요.\" (Je me lève à sept heures et demie.) Placez 오전 ou 오후 avant l'heure, jamais après : \"오후 두 시에 만나요.\" (Retrouvons-nous à 14 h.) Pour demander l'heure, on dit 몇 시예요? L'erreur classique est 삼 시 ; dites 세 시. Pour une durée en heures, on emploie 시간, comme dans 두 시간. Le mot 시 se lit de la même façon dans les deux emplois.",
+  "mw": [
+   "L'heure prend un nombre natif : 세 시, et non 삼 시.",
+   "Les minutes prennent des nombres sino-coréens : 삼십 분, et non 서른 분."
+  ],
+  "ow": {
+   "개": "개 est un classificateur général pour les choses ; il ne signifie pas « heure ».",
+   "다섯째": "다섯째 signifie « cinquième » dans une suite ; ce n'est pas un nombre pour l'heure.",
+   "닷새": "닷새 signifie « cinq jours » comme durée ; il ne sert pas à dire l'heure.",
+   "둘": "둘 est le « deux » natif complet ; devant 시, il se raccourcit en 두, il faut donc 두 시.",
+   "명": "명 est le classificateur des personnes ; il ne signifie pas « heure ».",
+   "분": "분 signifie « minutes » ; l'heure demande 시, donc 분 ne convient pas après le nombre de l'heure.",
+   "살": "살 est le classificateur de l'âge ; il ne signifie pas « heure ».",
+   "시": "시 signifie « heure » et suit le nombre de l'heure ; les minutes demandent 분 après le nombre.",
+   "열": "열 est le « dix » natif employé pour les heures ; ici, le blanc demande un nombre sino-coréen pour les minutes.",
+   "오": "오 est le « cinq » sino-coréen ; l'heure utilise le natif 다섯, suivi de 시.",
+   "하나": "하나 est le « un » natif complet ; devant 시, il se raccourcit en 한, il faut donc 한 시."
+  }
  },
  "dates-days": {
   "t": "월 / 일 / 요일 – dates et jours de la semaine",
-  "x": "Les dates vont du plus grand au plus petit : année 년, mois 월, jour 일, avec les nombres sino-coréens : \"오늘은 삼월 오 일이에요.\" (Nous sommes le 5 mars.) Juin et octobre perdent une consonne : 유월, 시월. Les jours sont 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일 (de lundi à dimanche) : \"금요일에 시험이 있어요.\" (J'ai un examen vendredi.) Demandez la date avec 며칠 et le jour avec 무슨 요일 : \"오늘 무슨 요일이에요?\" (Quel jour sommes-nous ?)"
+  "x": "Les dates vont du plus grand au plus petit : année 년, mois 월, jour 일, tous avec des nombres sino-coréens : \"오늘은 삼월 오 일이에요.\" (Nous sommes le 5 mars.) Juin et octobre perdent une consonne : 유월, 시월. Les jours de la semaine sont 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일 (du lundi au dimanche) : \"금요일에 시험이 있어요.\" (Il y a un examen vendredi.) On demande la date avec 며칠 et le jour avec 무슨 요일 : \"오늘 무슨 요일이에요?\" (Quel jour sommes-nous aujourd'hui ?) Notez que 일 signifie à la fois « jour » et « un ».",
+  "mw": [
+   "Les mois se comptent avec 월, et non 달 : 삼 월, et non 삼 달.",
+   "Juin et octobre se disent 유월 et 시월 ; 육월 et 십월 sont faux."
+  ],
+  "ow": {
+   "개월": "개월 compte le nombre de mois écoulés, comme dans 삼 개월 (« trois mois ») ; il ne nomme pas un mois du calendrier.",
+   "금요일": "금요일 signifie vendredi ; la phrase demande un autre jour de la semaine.",
+   "금월": "금월 signifie « ce mois-ci » à l'écrit formel ; ce n'est pas le nom d'un mois.",
+   "금일": "금일 signifie « aujourd'hui » à l'écrit formel ; il ne sert pas pour un numéro de date.",
+   "날": "날 signifie « jour » en général ; une date demande un nombre suivi de 일.",
+   "년": "년 signifie « année » ; un mois demande 월 après le nombre.",
+   "목요일": "목요일 signifie jeudi ; la phrase demande un autre jour de la semaine.",
+   "살": "살 est le classificateur de l'âge, pas des dates.",
+   "십이개": "십이개 compte des objets ; une date demande 십이 suivi de 일, et non du classificateur 개.",
+   "열둘": "열둘 est un nombre natif pour compter des choses ; les dates utilisent le sino-coréen 십이.",
+   "열이": "열이 est un nombre natif avec une particule de sujet ; les dates utilisent le sino-coréen 십.",
+   "월": "월 signifie « mois » ; le jour du mois demande 일 après le nombre.",
+   "월요일": "월요일 signifie lundi ; la phrase demande un autre jour de la semaine.",
+   "일": "일 signifie « jour » ou « un » ; ici, la phrase demande le jour de la semaine avec 요일.",
+   "일일": "일일 signifie « le premier jour du mois » ou « quotidien » ; il ne convient pas comme simple jour de la semaine."
+  }
  },
  "price-won": {
   "t": "원 – prix et argent",
-  "x": "L'argent coréen se compte en 원 avec les nombres sino-coréens : \"이 빵은 이천 원이에요.\" (Ce pain coûte 2 000 wons.) Les unités sont 백 (100), 천 (1 000), 만 (10 000). Les grosses sommes se groupent par dizaines de mille : 25 000 se dit 이만 오천 원 : \"모두 이만 오천 원이에요.\" (Cela fait 25 000 wons en tout.) Demandez le prix avec 얼마 : \"사과는 얼마예요?\" (Combien coûtent les pommes ?) Dites 천 원 et 만 원, sans 일 devant."
+  "x": "L'argent coréen se compte en 원 avec des nombres sino-coréens : \"이 빵은 이천 원이에요.\" (Ce pain coûte 2 000 wons.) Les unités sont 백 (100), 천 (1 000), 만 (10 000). Les grosses sommes se regroupent par dizaines de milliers : 25 000 se dit 이만 오천 원 : \"모두 이만 오천 원이에요.\" (Cela fait 25 000 wons en tout.) On demande le prix avec 얼마 : \"사과는 얼마예요?\" (Combien coûtent les pommes ?) Dites 천 원 et 만 원, sans 일 devant. Dans les magasins, on omet souvent 원 : 이천 suffit. Le compte reste en dizaines de milliers, donc 100 000 se dit 십만 원.",
+  "mw": [
+   "Les prix utilisent les nombres sino-coréens : 이천 원, et non 두 천 원.",
+   "Dites 만 원, et non 일만 원, pour 10 000 wons."
+  ],
+  "ow": {
+   "개": "개 est un classificateur général pour les choses ; ce n'est pas une unité d'argent.",
+   "권": "권 est le classificateur des livres ; ce n'est pas une unité d'argent.",
+   "만": "만 vaut 10 000 ; la phrase demande une autre unité ou un autre montant, vérifiez donc le nombre devant 원.",
+   "명": "명 est le classificateur des personnes ; ce n'est pas une unité d'argent.",
+   "백": "백 vaut 100 ; la phrase demande une autre unité ou un autre montant, vérifiez donc le nombre devant 원.",
+   "백만": "백만 signifie un million, bien plus que le prix de cette phrase.",
+   "분": "분 signifie « minutes » ; ce n'est pas une unité d'argent.",
+   "살": "살 est le classificateur de l'âge ; ce n'est pas une unité d'argent.",
+   "시": "시 signifie « heure » ; ce n'est pas une unité d'argent.",
+   "십": "십 signifie dix ; la phrase demande une autre unité ou un autre montant.",
+   "열만": "열만 mélange le « dix » natif avec 만 ; l'argent utilise des nombres sino-coréens comme 십만.",
+   "장": "장 est le classificateur des objets plats comme le papier et les billets ; ce n'est pas une unité d'argent.",
+   "층": "층 signifie « étage » ; ce n'est pas une unité d'argent.",
+   "한만": "한만 mélange le « un » natif avec 만 ; l'argent utilise des nombres sino-coréens, et 10 000 se dit simplement 만."
+  }
  },
  "demonstratives": {
   "t": "이 / 그 / 저 – ce…-ci, ce…-là, là-bas",
@@ -308,7 +427,31 @@
  },
  "adjectives-haeyo": {
   "t": "형용사 + 아요 / 어요 – décrire",
-  "x": "Les adjectifs coréens se conjuguent comme des verbes : on n'ajoute pas « être ». 아요 après ㅏ ou ㅗ, sinon 어요 ; ceux en 하다 deviennent 해요. \"이 집은 커요.\" (Cette maison est grande.) \"날씨가 좋아요.\" (Il fait beau.) \"방이 조용해요.\" (La chambre est calme.) 크다 perd ㅡ et donne 커요. Ne dites jamais 커 이에요. Devant un nom, la forme devient -(으)ㄴ, comme dans 큰 집, pas 커요 집."
+  "x": "Les adjectifs coréens se conjuguent comme des verbes : on n'ajoute donc pas de mot pour « être ». Employez 아요 après ㅏ ou ㅗ, sinon 어요 ; les adjectifs en 하다 deviennent 해요. \"이 집은 커요.\" (Cette maison est grande.) \"날씨가 좋아요.\" (Il fait beau.) \"방이 조용해요.\" (La chambre est calme.) 크다 perd son ㅡ et donne 커요. Ne dites jamais 커 이에요. Devant un nom, la forme change en -(으)ㄴ, comme dans 큰 집, et non 커요 집. Les adjectifs en ㅂ comme 맵다 donnent 매워요 : \"김치는 매워요.\" (Le kimchi est épicé.) La négation ajoute 안 devant : 안 커요.",
+  "mw": [
+   "크다 perd ㅡ devant 어요 : 커요, et non 크어요.",
+   "N'ajoutez pas 이에요 à un adjectif : 커요, et non 커 이에요."
+  ],
+  "ow": {
+   "맵아요": "맵아요 est faux : les adjectifs en ㅂ prennent 워 devant 어요, donc 맵다 devient 매워요.",
+   "맵어요": "맵어요 oublie le changement du ㅂ : ㅂ devient 우 devant une voyelle, ce qui donne 매워요.",
+   "맵요": "맵요 oublie la voyelle de liaison : l'adjectif demande le changement du ㅂ et 어요, ce qui donne 매워요.",
+   "바쁘": "바쁘 n'est que le radical ; il lui faut une terminaison comme 어요 pour finir la phrase.",
+   "바쁘어요": "바쁘어요 est faux : les radicaux en ㅡ le perdent devant 아요 / 어요, donc 바쁘다 devient 바빠요.",
+   "바쁜": "바쁜 est la forme devant un nom, comme dans 바쁜 하루 ; il ne peut pas terminer une phrase.",
+   "예빠요": "예빠요 est une faute d'orthographe ; le radical 예쁘 perd ㅡ et prend 어요, ce qui donne 예뻐요.",
+   "예쁘어요": "예쁘어요 est faux : les radicaux en ㅡ le perdent devant 어요, donc 예쁘다 devient 예뻐요.",
+   "예쁜": "예쁜 est la forme devant un nom, comme dans 예쁜 꽃 ; il ne peut pas terminer une phrase.",
+   "작았": "작았 est un radical au passé ; il lui faut une terminaison comme 어요 pour finir la phrase.",
+   "작어요": "작어요 est faux : le radical 작 contient ㅏ, il prend donc 아요, ce qui donne 작아요.",
+   "작은": "작은 est la forme devant un nom, comme dans 작은 집 ; il ne peut pas terminer une phrase.",
+   "좋다요": "좋다요 mélange la forme du dictionnaire avec 요 ; le radical 좋 prend 아요, ce qui donne 좋아요.",
+   "좋어요": "좋어요 est faux : le radical 좋 contient ㅗ, il prend donc 아요, ce qui donne 좋아요.",
+   "좋요": "좋요 oublie la voyelle de liaison ; le radical a besoin de 아 avant 요 : 좋아요.",
+   "크어요": "크어요 est faux : ㅡ tombe devant 어요, donc 크다 devient 커요.",
+   "크요": "크요 oublie la voyelle finale ; ㅡ tombe et 어 s'ajoute, ce qui donne 커요.",
+   "큰요": "큰요 colle 요 à la forme 큰 qui sert devant un nom ; pour finir une phrase, employez 커요."
+  }
  },
  "and-wa-gwa-hago": {
   "t": "와 / 과 / 하고 – « et, avec » entre noms",
@@ -347,11 +490,59 @@
  },
  "past-asseo-eosseoyo": {
   "t": "-았어요 / -었어요 – passé",
-  "x": "았어요 après les voyelles ㅏ ou ㅗ du radical, sinon 었어요 ; 하다 devient 했어요. Les voyelles fusionnent : 가다 → 갔어요, 오다 → 왔어요, 보다 → 봤어요, 마시다 → 마셨어요. \"어제 영화를 봤어요.\" (J'ai vu un film hier.) \"아침에 빵을 먹었어요.\" (Ce matin, j'ai mangé du pain.) \"주말에 청소했어요.\" (J'ai fait le ménage ce week-end.) Les radicaux irréguliers changent aussi : 춥다 → 추웠어요. Avec un nom : 이었어요 / 였어요."
+  "x": "On emploie 았어요 après la voyelle ㅏ ou ㅗ du radical, sinon 었어요 ; 하다 devient 했어요. Les voyelles fusionnent : 가다 → 갔어요, 오다 → 왔어요, 보다 → 봤어요, 마시다 → 마셨어요. \"어제 영화를 봤어요.\" (J'ai regardé un film hier.) \"아침에 빵을 먹었어요.\" (J'ai mangé du pain le matin.) \"주말에 청소했어요.\" (J'ai fait le ménage ce week-end.) Les radicaux irréguliers changent aussi : 춥다 → 추웠어요. Les formes pour les noms sont 이었어요 / 였어요. Des mots de temps comme 어제 ou 지난주 l'accompagnent souvent : \"지난주에 한국에 갔어요.\" (Je suis allé en Corée la semaine dernière.)",
+  "mw": [
+   "À l'oral, les voyelles fusionnent : 보다 devient 봤어요, et non 보았어요.",
+   "하다 devient 했어요, et non 하었어요."
+  ],
+  "ow": {
+   "가고": "가고 signifie « aller et ... » ; il relie deux propositions et n'est pas une terminaison du passé.",
+   "가요": "가요 est le présent ; la phrase parle du passé, il faut donc 갔어요.",
+   "갈게요": "갈게요 signifie « j'irai » (une promesse) ; il ne décrit pas le passé.",
+   "공부할게요": "공부할게요 signifie « j'étudierai » (une promesse) ; il ne décrit pas le passé.",
+   "공부할래요": "공부할래요 signifie « je veux étudier » ; il ne décrit pas le passé.",
+   "공부해요": "공부해요 est le présent ; la phrase parle du passé, il faut donc 공부했어요.",
+   "마셔요": "마셔요 est le présent ; la phrase parle du passé, il faut donc 마셨어요.",
+   "마실게요": "마실게요 signifie « je boirai » (une promesse) ; il ne décrit pas le passé.",
+   "마실래요": "마실래요 signifie « je veux boire » ; il ne décrit pas le passé.",
+   "먹어요": "먹어요 est le présent ; la phrase parle du passé, il faut donc 먹었어요.",
+   "먹으면": "먹으면 signifie « si je mange » ; c'est une condition, pas une terminaison du passé.",
+   "먹을래요": "먹을래요 signifie « je veux manger » ; il ne décrit pas le passé.",
+   "보고": "보고 signifie « voir et ... » ; il relie deux propositions et n'est pas une terminaison du passé.",
+   "볼게요": "볼게요 signifie « je verrai » (une promesse) ; il ne décrit pas le passé.",
+   "봐요": "봐요 est le présent ; la phrase parle du passé, il faut donc 봤어요.",
+   "써요": "써요 est le présent ; la phrase parle du passé, il faut donc 썼어요.",
+   "쓸게요": "쓸게요 signifie « j'écrirai » (une promesse) ; il ne décrit pas le passé.",
+   "쓸래요": "쓸래요 signifie « je veux écrire » ; il ne décrit pas le passé."
+  }
  },
  "future-l-geoyeyo": {
   "t": "-(으)ㄹ 거예요 – futur",
-  "x": "Exprime un projet ou une prévision. Après voyelle, ajoutez ㄹ 거예요 (가다 → 갈 거예요) ; après consonne, 을 거예요 (먹다 → 먹을 거예요) ; les radicaux en ㄹ prennent seulement 거예요 (살 거예요). \"내일 친구를 만날 거예요.\" (Demain, je verrai un ami.) \"저녁에 책을 읽을 거예요.\" (Ce soir, je lirai.) \"내일은 추울 거예요.\" (Il fera sans doute froid demain.) Pour une promesse à l'interlocuteur, -(으)ㄹ게요 convient mieux."
+  "x": "Cette forme exprime un projet ou une prévision. Après une voyelle, ajoutez ㄹ 거예요 (가다 → 갈 거예요), après une consonne 을 거예요 (먹다 → 먹을 거예요) ; les radicaux en ㄹ ajoutent simplement 거예요 (살 거예요). \"내일 친구를 만날 거예요.\" (Je retrouverai un ami demain.) \"저녁에 책을 읽을 거예요.\" (Je lirai ce soir.) \"내일은 추울 거예요.\" (Il fera sans doute froid demain.) Pour une promesse faite à l'interlocuteur, -(으)ㄹ게요 convient mieux. On écrit toujours 거예요, jamais 거이에요. Pour la négation, ajoutez 안 ou employez -지 않을 거예요.",
+  "mw": [
+   "Un radical en ㄹ comme 만들다 ajoute seulement 거예요 : 만들 거예요.",
+   "Écrivez 거예요, et non 거이에요 ; après une voyelle, la terminaison est 예요."
+  ],
+  "ow": {
+   "만나": "만나 est un radical nu ; devant 거예요, il lui faut ㄹ, ce qui donne 만날.",
+   "만나서": "만나서 signifie « rencontrer, donc ... » ; il relie deux propositions et ne peut pas précéder 거예요.",
+   "만났": "만났 est un radical au passé ; le futur 거예요 demande 만날.",
+   "만드": "만드 est un radical raccourci ; devant 거예요, le radical en ㄹ 만들다 garde ㄹ, ce qui donne 만들.",
+   "만들는": "만들는 mélange une forme modificatrice du présent ; le futur demande 만들 + 거예요.",
+   "만들을": "만들을 ajoute 을 à un radical qui finit déjà par ㄹ ; les radicaux en ㄹ ne prennent pas 을 : 만들 거예요.",
+   "먹": "먹 est un radical nu ; devant 거예요, un radical à consonne finale demande 을, ce qui donne 먹을.",
+   "먹고": "먹고 signifie « manger et ... » ; il relie deux propositions et ne peut pas précéder 거예요.",
+   "먹었": "먹었 est un radical au passé ; le futur 거예요 demande 먹을.",
+   "보": "보 est un radical nu ; devant 거예요, un radical à voyelle finale demande ㄹ, ce qui donne 볼.",
+   "보고": "보고 signifie « voir et ... » ; il relie deux propositions et ne peut pas précéder 거예요.",
+   "봤": "봤 est un radical au passé ; le futur 거예요 demande 볼.",
+   "자고": "자고 signifie « dormir et ... » ; il relie deux propositions et ne peut pas précéder 거예요.",
+   "자는": "자는 est la forme modificatrice du présent ; le futur demande 잘 + 거예요.",
+   "자서": "자서 signifie « dormir, donc ... » ; il donne une raison et ne peut pas précéder 거예요.",
+   "하": "하 est un radical nu ; devant 거예요, il lui faut ㄹ, ce qui donne 할.",
+   "하고": "하고 signifie « faire et ... » ; il relie deux propositions et ne peut pas précéder 거예요.",
+   "했는": "했는 est une forme modificatrice du passé ; le futur demande 할 + 거예요."
+  }
  },
  "progressive-go-itda": {
   "t": "-고 있어요 – être en train de",
@@ -439,7 +630,25 @@
  },
  "possessive-eui": {
   "t": "의 / 제 / 내 – possession",
-  "x": "의 relie le possesseur et la chose : possesseur + 의 + chose. Comme particule, il se prononce généralement 에. \"이것은 선생님의 책이에요.\" (C'est le livre du professeur.) 저의 se contracte en 제 (poli) et 나의 en 내 (familier) : \"제 이름은 민아예요.\" (Je m'appelle Mina.) À l'oral, 의 tombe souvent entre deux noms : \"친구 집에 가요.\" (Je vais chez un ami.) Pour la famille, la maison et l'école, on dit souvent 우리, « notre », là où le français dit « mon »."
+  "x": "의 relie le possesseur et la chose, dans l'ordre possesseur + 의 + chose. Comme particule, il se prononce généralement comme 에. \"이것은 선생님의 책이에요.\" (C'est le livre du professeur.) 저의 se raccourcit en 제 (poli) et 나의 en 내 (familier) : \"제 이름은 민아예요.\" (Je m'appelle Mina.) À l'oral, 의 tombe souvent entre deux noms : \"친구 집에 가요.\" (Je vais chez mon ami.) Pour la famille, la maison et l'école, les Coréens disent souvent 우리 (« notre ») là où le français dit « mon ». Ne confondez pas 제 (mon) avec 제가 (je, sujet).",
+  "mw": [
+   "의 relie le possesseur et la chose : 선생님의 책, et non 선생님를 책.",
+   "« Mon » se dit 제 devant un nom ; 저가 / 제가 signifient « je » comme sujet."
+  ],
+  "ow": {
+   "나가": "나가 est une forme de sujet rare de « je » ; il ne signifie pas « mon » devant un nom.",
+   "나는": "나는 signifie « je » comme thème ; il ne signifie pas « mon » devant un nom.",
+   "나를": "나를 signifie « moi » comme objet ; il ne signifie pas « mon » devant un nom.",
+   "내가": "내가 signifie « je » comme sujet ; pour « mon », employez 내 sans 가.",
+   "를": "를 marque un objet ; il ne relie pas un possesseur à une chose.",
+   "에": "에 marque un lieu ou un moment ; il ne relie pas un possesseur à une chose.",
+   "에게": "에게 marque la personne qui reçoit quelque chose ; il ne relie pas un possesseur à une chose.",
+   "을": "을 marque un objet ; il ne relie pas un possesseur à une chose.",
+   "이": "이 marque un sujet ; il ne relie pas un possesseur à une chose.",
+   "저는": "저는 signifie « je » comme thème ; pour « mon », employez 제 devant le nom.",
+   "저를": "저를 signifie « moi » comme objet ; pour « mon », employez 제 devant le nom.",
+   "제가": "제가 signifie « je » comme sujet ; pour « mon », employez 제 sans 가."
+  }
  },
  "direction-ro": {
   "t": "(으)로 – vers ; au moyen de",

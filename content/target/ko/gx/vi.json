@@ -127,7 +127,31 @@
  },
  "polite-ayo-eoyo": {
   "t": "-아요 / -어요 – hiện tại lịch sự",
-  "x": "Kiểu nói lịch sự hằng ngày (해요체). Bỏ 다, nếu nguyên âm cuối của gốc là ㅏ hoặc ㅗ thì thêm 아요, còn lại thêm 어요; 하다 thành 해요. Nguyên âm hay được rút gọn: 가다 → 가요, 오다 → 와요, 마시다 → 마셔요. \"지금 커피를 마셔요.\" (Tôi đang uống cà phê.) \"아침에 빵을 먹어요.\" (Buổi sáng tôi ăn bánh mì.) \"주말에 친구를 만나요.\" (Cuối tuần tôi gặp bạn.) Cùng một dạng dùng cho câu kể, câu hỏi và đề nghị nhẹ; ngữ điệu quyết định."
+  "x": "Đuôi lịch sự dùng hằng ngày (해요체). Bỏ 다, rồi thêm 아요 nếu nguyên âm cuối của gốc từ là ㅏ hoặc ㅗ, còn lại thêm 어요; 하다 thành 해요. Nguyên âm thường hợp nhất: 가다 → 가요, 오다 → 와요, 마시다 → 마셔요. \"지금 커피를 마셔요.\" (Bây giờ tôi đang uống cà phê.) \"아침에 빵을 먹어요.\" (Buổi sáng tôi ăn bánh mì.) \"주말에 친구를 만나요.\" (Cuối tuần tôi gặp bạn bè.) Cùng một dạng dùng cho câu kể, câu hỏi và lời gợi ý nhẹ nhàng; ngữ điệu quyết định. Đừng viết 먹아요: 먹다 có ㅓ nên phải dùng 어요.",
+  "mw": [
+   "Sau gốc từ có ㅓ dùng 어요: 먹어요, không phải 먹아요.",
+   "Động từ 하다 thành 해요, không phải 하어요: 일해요."
+  ],
+  "ow": {
+   "가아요": "가아요 không được dùng; nguyên âm ㅏ + 아 hợp nhất nên 가다 thành 가요.",
+   "가어요": "가어요 gắn sai đuôi; gốc từ có ㅏ dùng 아요, và ㅏ + 아 hợp nhất thành 가요.",
+   "가요요": "가요요 lặp đuôi lịch sự hai lần; chỉ cần một 요 là đủ.",
+   "듣고": "듣고 nghĩa là 'nghe rồi ...'; nó nối các mệnh đề, không phải đuôi kết thúc câu.",
+   "듣자": "듣자 là lời rủ rê thân mật 'cùng nghe nhé', không phải thì hiện tại lịch sự.",
+   "들으러": "들으러 nghĩa là 'để nghe'; sau nó cần một động từ như 가요.",
+   "마시고": "마시고 nghĩa là 'uống rồi ...'; nó nối các mệnh đề, không phải đuôi kết thúc câu.",
+   "마시러": "마시러 nghĩa là 'để uống'; sau nó cần một động từ chỉ sự di chuyển.",
+   "마시자": "마시자 là lời rủ rê thân mật 'cùng uống nhé', không phải thì hiện tại lịch sự.",
+   "먹아요": "먹아요 sai: gốc từ 먹 có ㅓ nên dùng 어요, không dùng 아요.",
+   "먹요": "먹요 thiếu nguyên âm nối; gốc từ cần thêm 어 trước 요: 먹어요.",
+   "먹이요": "먹이요 không phải dạng động từ đúng ở đây; 먹이다 nghĩa là 'cho ăn' và làm đổi nghĩa câu.",
+   "일하고": "일하고 nghĩa là 'làm việc rồi ...'; nó nối các mệnh đề, không phải đuôi kết thúc câu.",
+   "일하러": "일하러 nghĩa là 'để làm việc'; sau nó cần một động từ chỉ sự di chuyển.",
+   "일해서": "일해서 nghĩa là 'vì tôi làm việc'; nó nêu lý do và không kết thúc câu.",
+   "좋고": "좋고 nghĩa là 'tốt và ...'; nó nối các mệnh đề, không phải đuôi kết thúc câu.",
+   "좋아서": "좋아서 nghĩa là 'vì nó tốt'; nó nêu lý do và không kết thúc câu.",
+   "좋은": "좋은 là dạng đứng trước danh từ, như 좋은 날; nó không dùng để kết thúc câu."
+  }
  },
  "hada-haeyo": {
   "t": "하다 → 해요 – động từ đuôi -하다",
@@ -236,11 +260,48 @@
  },
  "sino-numbers": {
   "t": "일, 이, 삼 – số Hán Hàn",
-  "x": "일, 이, 삼, 사, 오, 육, 칠, 팔, 구, 십 là 1 đến 10; 백 là 100, 천 là 1.000, 만 là 10.000. Số lớn ghép lại: 이십오 là 25. Bộ số này dùng cho tầng, ngày tháng, tiền, phút, số điện thoại, số phòng: \"저는 이 층에 살아요.\" (Tôi sống ở tầng hai.) \"버스는 삼십 번이에요.\" (Đó là xe buýt số 30.) \"십 분 기다렸어요.\" (Tôi đã đợi mười phút.) Đếm đồ vật và nói giờ thì dùng số thuần Hàn. Mười nghìn nói là 만, không nói 일만."
+  "x": "일, 이, 삼, 사, 오, 육, 칠, 팔, 구, 십 là các số từ 1 đến 10; 백 là 100, 천 là 1.000, 만 là 10.000. Số lớn được ghép lại: 이십오 là 25. Dùng bộ số này cho tầng, ngày tháng, tiền, phút, số điện thoại và số phòng: \"저는 이 층에 살아요.\" (Tôi sống ở tầng hai.) \"버스는 삼십 번이에요.\" (Xe buýt số ba mươi.) \"십 분 기다렸어요.\" (Tôi đã đợi mười phút.) Khi đếm đồ vật và nói giờ, hãy dùng số thuần Hàn. Nói 만, không nói 일만. Số điện thoại đọc từng chữ số, và số 0 là 영 hoặc 공.",
+  "mw": [
+   "Tầng, phút và tiền dùng số Hán Hàn: 이 층, không phải 둘 층.",
+   "Nói 만 원, không nói 일만 원; đừng đặt 일 trước 만."
+  ],
+  "ow": {
+   "넉": "넉 là số thuần Hàn chỉ dùng trước vài đơn vị đếm như 냥; không dùng cho tầng hay các số khác.",
+   "네": "네 là 'bốn' thuần Hàn đứng trước đơn vị đếm (네 개); tầng và số điện thoại dùng 사.",
+   "넷": "넷 là 'bốn' thuần Hàn dùng riêng khi đếm đồ vật, không dùng cho các số như số tầng.",
+   "다섯": "다섯 là 'năm' thuần Hàn, dùng với đơn vị đếm như 개 và 명; tầng và số dùng 오.",
+   "두": "두 là 'hai' thuần Hàn đứng trước đơn vị đếm (두 개); tầng, ngày và số dùng 이.",
+   "둘": "둘 là 'hai' thuần Hàn dùng khi đếm đồ vật; tầng và số dùng 이.",
+   "셋": "셋 là 'ba' thuần Hàn dùng khi đếm đồ vật; các số như 삼 번 dùng 삼 gốc Hán.",
+   "열": "열 là 'mười' thuần Hàn dùng khi đếm đồ vật; 'mười' gốc Hán là 십.",
+   "열째": "열째 nghĩa là 'thứ mười' trong một thứ tự; nó không phải số đếm thông thường.",
+   "열흘": "열흘 nghĩa là 'mười ngày' như một khoảng thời gian, không phải số mười.",
+   "이레": "이레 nghĩa là 'bảy ngày'; đây là từ cổ chỉ khoảng ngày, không phải số đếm thông thường.",
+   "일곱": "일곱 là 'bảy' thuần Hàn dùng để đếm đồ vật; 'bảy' gốc Hán là 칠.",
+   "일곱째": "일곱째 nghĩa là 'thứ bảy' trong một thứ tự; nó không phải số đếm thông thường.",
+   "하나": "하나 là 'một' thuần Hàn dùng để đếm đồ vật; tầng và số dùng 일."
+  }
  },
  "native-numbers": {
   "t": "하나, 둘, 셋 – số thuần Hàn",
-  "x": "하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열 là 1 đến 10; 스물 là 20. Dùng để đếm đồ vật, người, tuổi và giờ. Trước đơn vị đếm, năm số này rút gọn: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네, 스물 → 스무. \"사과가 세 개 있어요.\" (Có ba quả táo.) \"저는 스무 살이에요.\" (Tôi hai mươi tuổi.) \"커피 한 잔 주세요.\" (Cho tôi một cốc cà phê.) Từ 100 trở lên chỉ dùng số Hán Hàn."
+  "x": "하나, 둘, 셋, 넷, 다섯, 여섯, 일곱, 여덟, 아홉, 열 là các số từ 1 đến 10; 스물 là 20. Chúng dùng để đếm đồ vật, người, tuổi và giờ. Trước đơn vị đếm, năm số rút gọn: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네, 스물 → 스무. \"사과가 세 개 있어요.\" (Có ba quả táo.) \"저는 스무 살이에요.\" (Tôi hai mươi tuổi.) \"커피 한 잔 주세요.\" (Cho tôi một cốc cà phê.) Từ 100 trở lên chỉ dùng số Hán Hàn. Tuổi trên 20 là 스물한 살, 서른 살, v.v. Giờ cũng dùng số thuần Hàn, ví dụ 세 시 (ba giờ).",
+  "mw": [
+   "Trước đơn vị đếm dùng dạng ngắn: 세 개, không phải 셋 개.",
+   "Hai mươi tuổi là 스무 살 với số thuần Hàn, không phải 이십 살."
+  ],
+  "ow": {
+   "넷": "넷 là dạng đầy đủ dùng riêng; trước đơn vị đếm nó rút gọn thành 네.",
+   "둘": "둘 là dạng đầy đủ dùng riêng; trước đơn vị đếm nó rút gọn thành 두.",
+   "사": "사 là 'bốn' gốc Hán; đếm đồ vật với 개 dùng số thuần Hàn.",
+   "삼": "삼 là 'ba' gốc Hán; đếm đồ vật với 개 dùng số thuần Hàn.",
+   "셋": "셋 là dạng đầy đủ dùng riêng; trước đơn vị đếm nó rút gọn thành 세.",
+   "스물": "스물 là dạng đầy đủ dùng riêng; trước đơn vị đếm như 살 nó rút gọn thành 스무.",
+   "이": "이 là 'hai' gốc Hán; đếm người hay đồ vật dùng số thuần Hàn.",
+   "이십": "이십 là 'hai mươi' gốc Hán; tuổi với 살 dùng số thuần Hàn 스물, thành 스무.",
+   "일": "일 là 'một' gốc Hán; đếm cốc hay đồ vật dùng số thuần Hàn: 한.",
+   "첫": "첫 nghĩa là 'đầu tiên' như trong 첫 번째; nó không phải số 'một' thông thường.",
+   "하나": "하나 là dạng đầy đủ dùng riêng; trước đơn vị đếm nó rút gọn thành 한."
+  }
  },
  "counters-gae-myeong": {
   "t": "개, 명, 마리, 잔 – đơn vị đếm",
@@ -260,15 +321,73 @@
  },
  "clock-time": {
   "t": "시 / 분 – nói giờ",
-  "x": "Giờ dùng số thuần Hàn với 시; phút dùng số Hán Hàn với 분: \"지금 세 시 삼십 분이에요.\" (Bây giờ là 3 giờ 30.) 반 nghĩa là rưỡi: \"일곱 시 반에 일어나요.\" (Tôi dậy lúc bảy rưỡi.) 오전 (sáng), 오후 (chiều) đặt trước giờ, không đặt sau: \"오후 두 시에 만나요.\" (Gặp lúc 2 giờ chiều nhé.) Hỏi giờ: 몇 시예요? Lỗi hay gặp là nói 삼 시; đúng phải là 세 시. Khoảng thời gian tính bằng tiếng dùng 시간, như 두 시간."
+  "x": "Giờ dùng số thuần Hàn với 시; phút dùng số Hán Hàn với 분: \"지금 세 시 삼십 분이에요.\" (Bây giờ là 3 giờ 30.) 반 nghĩa là rưỡi: \"일곱 시 반에 일어나요.\" (Tôi dậy lúc bảy giờ rưỡi.) Thêm 오전 hoặc 오후 trước giờ, không để sau: \"오후 두 시에 만나요.\" (Hẹn gặp lúc 2 giờ chiều nhé.) Hỏi giờ bằng 몇 시예요? Lỗi hay gặp là 삼 시; phải nói 세 시. Để nói khoảng thời gian tính bằng giờ, dùng 시간, như 두 시간. Chữ 시 đọc giống nhau trong cả hai cách dùng.",
+  "mw": [
+   "Giờ dùng số thuần Hàn: 세 시, không phải 삼 시.",
+   "Phút dùng số Hán Hàn: 삼십 분, không phải 서른 분."
+  ],
+  "ow": {
+   "개": "개 là đơn vị đếm chung cho đồ vật; nó không có nghĩa là 'giờ' khi nói giờ.",
+   "다섯째": "다섯째 nghĩa là 'thứ năm' trong một thứ tự; nó không phải số dùng để nói giờ.",
+   "닷새": "닷새 nghĩa là 'năm ngày' như một khoảng thời gian; không dùng để nói giờ.",
+   "둘": "둘 là 'hai' thuần Hàn dạng đầy đủ; trước 시 nó rút gọn thành 두, nên cần 두 시.",
+   "명": "명 là đơn vị đếm người; nó không có nghĩa là 'giờ' khi nói giờ.",
+   "분": "분 nghĩa là 'phút'; giờ cần 시, nên 분 không hợp sau số chỉ giờ.",
+   "살": "살 là đơn vị đếm tuổi; nó không có nghĩa là 'giờ' khi nói giờ.",
+   "시": "시 nghĩa là 'giờ' và đứng sau số giờ; phần phút cần 분 sau con số.",
+   "열": "열 là 'mười' thuần Hàn dùng cho giờ; ở đây chỗ trống cần một số Hán Hàn cho phút.",
+   "오": "오 là 'năm' gốc Hán; giờ dùng số thuần Hàn 다섯, rồi thêm 시 sau nó.",
+   "하나": "하나 là 'một' thuần Hàn dạng đầy đủ; trước 시 nó rút gọn thành 한, nên cần 한 시."
+  }
  },
  "dates-days": {
   "t": "월 / 일 / 요일 – ngày tháng và thứ",
-  "x": "Ngày tháng nói từ lớn đến nhỏ: năm 년, tháng 월, ngày 일, đều dùng số Hán Hàn: \"오늘은 삼월 오 일이에요.\" (Hôm nay là ngày 5 tháng 3.) Tháng sáu và tháng mười rụng phụ âm: 유월, 시월. Các thứ từ hai đến chủ nhật: 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일: \"금요일에 시험이 있어요.\" (Thứ Sáu có bài thi.) Hỏi ngày dùng 며칠, hỏi thứ dùng 무슨 요일: \"오늘 무슨 요일이에요?\" (Hôm nay thứ mấy?)"
+  "x": "Ngày tháng đi từ lớn đến nhỏ: năm 년, tháng 월, ngày 일, đều dùng số Hán Hàn: \"오늘은 삼월 오 일이에요.\" (Hôm nay là ngày 5 tháng 3.) Tháng sáu và tháng mười bỏ một phụ âm: 유월, 시월. Các thứ là 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일 (thứ Hai đến Chủ nhật): \"금요일에 시험이 있어요.\" (Thứ Sáu có bài kiểm tra.) Hỏi ngày bằng 며칠 và hỏi thứ bằng 무슨 요일: \"오늘 무슨 요일이에요?\" (Hôm nay là thứ mấy?) Lưu ý 일 vừa nghĩa là 'ngày' vừa nghĩa là 'một'.",
+  "mw": [
+   "Tháng đếm bằng 월, không phải 달: 삼 월, không phải 삼 달.",
+   "Tháng sáu và tháng mười là 유월 và 시월; 육월 và 십월 là sai."
+  ],
+  "ow": {
+   "개월": "개월 đếm số tháng trôi qua, như 삼 개월 'ba tháng'; nó không phải tên một tháng trong lịch.",
+   "금요일": "금요일 nghĩa là thứ Sáu; câu này đang hỏi một thứ khác trong tuần.",
+   "금월": "금월 nghĩa là 'tháng này' trong văn viết trang trọng, không phải tên của một tháng.",
+   "금일": "금일 nghĩa là 'hôm nay' trong văn viết trang trọng; không dùng làm số chỉ ngày.",
+   "날": "날 nghĩa là 'ngày' nói chung; ngày trong tháng cần số cộng với 일.",
+   "년": "년 nghĩa là 'năm'; tháng cần 월 sau con số.",
+   "목요일": "목요일 nghĩa là thứ Năm; câu này đang hỏi một thứ khác trong tuần.",
+   "살": "살 là đơn vị đếm tuổi, không dùng cho ngày tháng.",
+   "십이개": "십이개 là cách đếm đồ vật; ngày cần 십이 cộng với 일, không dùng đơn vị đếm 개.",
+   "열둘": "열둘 là số thuần Hàn dùng để đếm đồ vật; ngày tháng dùng số Hán Hàn 십이.",
+   "열이": "열이 là số thuần Hàn kèm trợ từ chủ ngữ; ngày tháng dùng số Hán Hàn 십.",
+   "월": "월 nghĩa là 'tháng'; ngày trong tháng cần 일 sau con số.",
+   "월요일": "월요일 nghĩa là thứ Hai; câu này đang hỏi một thứ khác trong tuần.",
+   "일": "일 nghĩa là 'ngày' hoặc 'một'; ở đây câu cần thứ trong tuần với 요일.",
+   "일일": "일일 nghĩa là 'mùng một của tháng' hoặc 'hằng ngày'; nó không hợp làm tên một thứ trong tuần."
+  }
  },
  "price-won": {
   "t": "원 – giá tiền",
-  "x": "Tiền Hàn đếm bằng 원 và dùng số Hán Hàn: \"이 빵은 이천 원이에요.\" (Cái bánh này giá 2.000 won.) Các hàng là 백 (100), 천 (1.000), 만 (10.000). Số lớn gộp theo hàng vạn, nên 25.000 là 이만 오천 원: \"모두 이만 오천 원이에요.\" (Tất cả là 25.000 won.) Hỏi giá dùng 얼마: \"사과는 얼마예요?\" (Táo bao nhiêu tiền?) Nói 천 원, 만 원, không thêm 일 ở trước."
+  "x": "Tiền Hàn tính bằng 원 với số Hán Hàn: \"이 빵은 이천 원이에요.\" (Chiếc bánh này giá 2.000 won.) Các đơn vị là 백 (100), 천 (1.000), 만 (10.000). Số tiền lớn được nhóm theo vạn, nên 25.000 là 이만 오천 원: \"모두 이만 오천 원이에요.\" (Tất cả là 25.000 won.) Hỏi giá bằng 얼마: \"사과는 얼마예요?\" (Táo giá bao nhiêu?) Nói 천 원 và 만 원, không thêm 일 phía trước. Ở cửa hàng, người ta hay bỏ 원: nói 이천 là đủ. Cách đếm vẫn theo vạn, nên 100.000 là 십만 원.",
+  "mw": [
+   "Giá tiền dùng số Hán Hàn: 이천 원, không phải 두 천 원.",
+   "Nói 만 원, không nói 일만 원, cho 10.000 won."
+  ],
+  "ow": {
+   "개": "개 là đơn vị đếm chung cho đồ vật; nó không phải đơn vị tiền tệ.",
+   "권": "권 là đơn vị đếm sách; nó không phải đơn vị tiền tệ.",
+   "만": "만 nghĩa là 10.000; câu này cần một đơn vị hay số tiền khác, nên hãy kiểm tra số đứng trước 원.",
+   "명": "명 là đơn vị đếm người; nó không phải đơn vị tiền tệ.",
+   "백": "백 nghĩa là 100; câu này cần một đơn vị hay số tiền khác, nên hãy kiểm tra số đứng trước 원.",
+   "백만": "백만 nghĩa là một triệu, lớn hơn nhiều so với giá trong câu này.",
+   "분": "분 nghĩa là 'phút'; nó không phải đơn vị tiền tệ.",
+   "살": "살 là đơn vị đếm tuổi; nó không phải đơn vị tiền tệ.",
+   "시": "시 nghĩa là 'giờ'; nó không phải đơn vị tiền tệ.",
+   "십": "십 nghĩa là mười; câu này cần một đơn vị hay số tiền khác.",
+   "열만": "열만 trộn số 'mười' thuần Hàn với 만; tiền dùng số Hán Hàn như 십만.",
+   "장": "장 là đơn vị đếm vật phẳng như giấy và vé; nó không phải đơn vị tiền tệ.",
+   "층": "층 nghĩa là 'tầng'; nó không phải đơn vị tiền tệ.",
+   "한만": "한만 trộn số 'một' thuần Hàn với 만; tiền dùng số Hán Hàn, và 10.000 chỉ là 만."
+  }
  },
  "demonstratives": {
   "t": "이 / 그 / 저 – này, đó, kia",
@@ -308,7 +427,31 @@
  },
  "adjectives-haeyo": {
   "t": "형용사 + 아요 / 어요 – miêu tả bằng tính từ",
-  "x": "Tính từ tiếng Hàn chia như động từ, nên không thêm từ 'là'. Sau ㅏ, ㅗ dùng 아요, còn lại dùng 어요; tính từ 하다 thành 해요. \"이 집은 커요.\" (Nhà này to.) \"날씨가 좋아요.\" (Thời tiết đẹp.) \"방이 조용해요.\" (Phòng yên tĩnh.) 크다 mất ㅡ nên thành 커요. Không bao giờ nói 커 이에요. Khi đứng trước danh từ, tính từ đổi sang -(으)ㄴ, như 큰 집, không nói 커요 집."
+  "x": "Tính từ tiếng Hàn chia như động từ, nên không thêm từ nào nghĩa là 'là'. Dùng 아요 sau ㅏ hoặc ㅗ, còn lại dùng 어요; tính từ 하다 thành 해요. \"이 집은 커요.\" (Ngôi nhà này to.) \"날씨가 좋아요.\" (Thời tiết đẹp.) \"방이 조용해요.\" (Căn phòng yên tĩnh.) 크다 mất ㅡ, thành 커요. Đừng nói 커 이에요. Trước danh từ, dạng đổi thành -(으)ㄴ, như 큰 집, không phải 커요 집. Tính từ ㅂ như 맵다 thành 매워요: \"김치는 매워요.\" (Kim chi cay.) Phủ định thêm 안 phía trước: 안 커요.",
+  "mw": [
+   "크다 bỏ ㅡ trước 어요: 커요, không phải 크어요.",
+   "Đừng thêm 이에요 vào tính từ: 커요, không phải 커 이에요."
+  ],
+  "ow": {
+   "맵아요": "맵아요 sai: tính từ ㅂ đổi thành 워 trước 어요, nên 맵다 thành 매워요.",
+   "맵어요": "맵어요 bỏ qua biến đổi ㅂ: ㅂ thành 우 trước nguyên âm, cho ra 매워요.",
+   "맵요": "맵요 thiếu nguyên âm nối: tính từ cần biến đổi ㅂ và 어요, cho ra 매워요.",
+   "바쁘": "바쁘 chỉ là gốc từ; cần một đuôi như 어요 để kết thúc câu.",
+   "바쁘어요": "바쁘어요 sai: gốc từ kết thúc bằng ㅡ bỏ ㅡ trước 아요 / 어요, nên 바쁘다 thành 바빠요.",
+   "바쁜": "바쁜 là dạng đứng trước danh từ, như 바쁜 하루; nó không thể kết thúc câu.",
+   "예빠요": "예빠요 là lỗi chính tả; gốc 예쁘 bỏ ㅡ và thêm 어요, cho ra 예뻐요.",
+   "예쁘어요": "예쁘어요 sai: gốc từ kết thúc bằng ㅡ bỏ ㅡ trước 어요, nên 예쁘다 thành 예뻐요.",
+   "예쁜": "예쁜 là dạng đứng trước danh từ, như 예쁜 꽃; nó không thể kết thúc câu.",
+   "작았": "작았 là gốc từ thì quá khứ; cần một đuôi như 어요 để kết thúc câu.",
+   "작어요": "작어요 sai: gốc từ 작 có ㅏ nên dùng 아요, cho ra 작아요.",
+   "작은": "작은 là dạng đứng trước danh từ, như 작은 집; nó không thể kết thúc câu.",
+   "좋다요": "좋다요 trộn dạng từ điển với 요; gốc từ 좋 dùng 아요, cho ra 좋아요.",
+   "좋어요": "좋어요 sai: gốc từ 좋 có ㅗ nên dùng 아요, cho ra 좋아요.",
+   "좋요": "좋요 thiếu nguyên âm nối; gốc từ cần thêm 아 trước 요: 좋아요.",
+   "크어요": "크어요 sai: ㅡ bị bỏ trước 어요, nên 크다 thành 커요.",
+   "크요": "크요 thiếu nguyên âm của đuôi; ㅡ bị bỏ và thêm 어, cho ra 커요.",
+   "큰요": "큰요 gắn 요 vào dạng bổ nghĩa danh từ 큰; để kết thúc câu hãy dùng 커요."
+  }
  },
  "and-wa-gwa-hago": {
   "t": "와 / 과 / 하고 – 'và, cùng' nối danh từ",
@@ -347,11 +490,59 @@
  },
  "past-asseo-eosseoyo": {
   "t": "-았어요 / -었어요 – quá khứ",
-  "x": "Sau nguyên âm gốc ㅏ, ㅗ dùng 았어요, còn lại dùng 었어요; 하다 thành 했어요. Nguyên âm được rút gọn: 가다 → 갔어요, 오다 → 왔어요, 보다 → 봤어요, 마시다 → 마셨어요. \"어제 영화를 봤어요.\" (Hôm qua tôi đã xem phim.) \"아침에 빵을 먹었어요.\" (Sáng nay tôi đã ăn bánh mì.) \"주말에 청소했어요.\" (Cuối tuần tôi đã dọn nhà.) Gốc bất quy tắc cũng biến đổi: 춥다 → 추웠어요. Với danh từ thì dùng 이었어요 / 였어요."
+  "x": "Dùng 았어요 sau nguyên âm ㅏ hoặc ㅗ của gốc từ, còn lại dùng 었어요; 하다 thành 했어요. Nguyên âm hợp nhất: 가다 → 갔어요, 오다 → 왔어요, 보다 → 봤어요, 마시다 → 마셨어요. \"어제 영화를 봤어요.\" (Hôm qua tôi đã xem phim.) \"아침에 빵을 먹었어요.\" (Buổi sáng tôi đã ăn bánh mì.) \"주말에 청소했어요.\" (Cuối tuần tôi đã dọn dẹp.) Gốc từ bất quy tắc cũng đổi: 춥다 → 추웠어요. Với danh từ là 이었어요 / 였어요. Các từ chỉ thời gian như 어제 hay 지난주 thường đi kèm: \"지난주에 한국에 갔어요.\" (Tuần trước tôi đã đi Hàn Quốc.)",
+  "mw": [
+   "Khi nói, nguyên âm hợp nhất: 보다 thành 봤어요, không phải 보았어요.",
+   "하다 thành 했어요, không phải 하었어요."
+  ],
+  "ow": {
+   "가고": "가고 nghĩa là 'đi rồi ...'; nó nối các mệnh đề, không phải đuôi quá khứ.",
+   "가요": "가요 là thì hiện tại; câu này nói về quá khứ nên cần 갔어요.",
+   "갈게요": "갈게요 nghĩa là 'tôi sẽ đi' (một lời hứa); nó không diễn tả quá khứ.",
+   "공부할게요": "공부할게요 nghĩa là 'tôi sẽ học' (một lời hứa); nó không diễn tả quá khứ.",
+   "공부할래요": "공부할래요 nghĩa là 'tôi muốn học'; nó không diễn tả quá khứ.",
+   "공부해요": "공부해요 là thì hiện tại; câu này nói về quá khứ nên cần 공부했어요.",
+   "마셔요": "마셔요 là thì hiện tại; câu này nói về quá khứ nên cần 마셨어요.",
+   "마실게요": "마실게요 nghĩa là 'tôi sẽ uống' (một lời hứa); nó không diễn tả quá khứ.",
+   "마실래요": "마실래요 nghĩa là 'tôi muốn uống'; nó không diễn tả quá khứ.",
+   "먹어요": "먹어요 là thì hiện tại; câu này nói về quá khứ nên cần 먹었어요.",
+   "먹으면": "먹으면 nghĩa là 'nếu tôi ăn'; đó là điều kiện, không phải đuôi quá khứ.",
+   "먹을래요": "먹을래요 nghĩa là 'tôi muốn ăn'; nó không diễn tả quá khứ.",
+   "보고": "보고 nghĩa là 'nhìn rồi ...'; nó nối các mệnh đề, không phải đuôi quá khứ.",
+   "볼게요": "볼게요 nghĩa là 'tôi sẽ xem' (một lời hứa); nó không diễn tả quá khứ.",
+   "봐요": "봐요 là thì hiện tại; câu này nói về quá khứ nên cần 봤어요.",
+   "써요": "써요 là thì hiện tại; câu này nói về quá khứ nên cần 썼어요.",
+   "쓸게요": "쓸게요 nghĩa là 'tôi sẽ viết' (một lời hứa); nó không diễn tả quá khứ.",
+   "쓸래요": "쓸래요 nghĩa là 'tôi muốn viết'; nó không diễn tả quá khứ."
+  }
  },
  "future-l-geoyeyo": {
   "t": "-(으)ㄹ 거예요 – sẽ",
-  "x": "Dùng để nói kế hoạch hoặc dự đoán. Sau nguyên âm thêm ㄹ 거예요 (가다 → 갈 거예요), sau patchim thêm 을 거예요 (먹다 → 먹을 거예요); gốc có ㄹ chỉ thêm 거예요 (살 거예요). \"내일 친구를 만날 거예요.\" (Mai tôi sẽ gặp bạn.) \"저녁에 책을 읽을 거예요.\" (Tối nay tôi sẽ đọc sách.) \"내일은 추울 거예요.\" (Chắc ngày mai trời lạnh.) Còn khi hứa với người nghe thì -(으)ㄹ게요 hợp hơn."
+  "x": "Dùng để nói kế hoạch hoặc dự đoán. Sau nguyên âm thêm ㄹ 거예요 (가다 → 갈 거예요), sau phụ âm thêm 을 거예요 (먹다 → 먹을 거예요); gốc từ kết thúc bằng ㄹ chỉ thêm 거예요 (살 거예요). \"내일 친구를 만날 거예요.\" (Ngày mai tôi sẽ gặp bạn.) \"저녁에 책을 읽을 거예요.\" (Buổi tối tôi sẽ đọc sách.) \"내일은 추울 거예요.\" (Ngày mai có lẽ sẽ lạnh.) Với lời hứa dành cho người nghe, -(으)ㄹ게요 hợp hơn. Luôn viết 거예요, không bao giờ viết 거이에요. Phủ định thêm 안 hoặc dùng -지 않을 거예요.",
+  "mw": [
+   "Gốc từ kết thúc bằng ㄹ như 만들다 chỉ thêm 거예요: 만들 거예요.",
+   "Viết 거예요, không phải 거이에요; sau nguyên âm đuôi là 예요."
+  ],
+  "ow": {
+   "만나": "만나 chỉ là gốc từ; trước 거예요 cần thêm ㄹ, thành 만날.",
+   "만나서": "만나서 nghĩa là 'gặp nên ...'; nó nối các mệnh đề và không thể đứng trước 거예요.",
+   "만났": "만났 là gốc từ thì quá khứ; thì tương lai với 거예요 cần 만날.",
+   "만드": "만드 là gốc từ bị rút gọn; trước 거예요, gốc ㄹ của 만들다 giữ ㄹ, thành 만들.",
+   "만들는": "만들는 lẫn với dạng bổ nghĩa thì hiện tại; thì tương lai cần 만들 + 거예요.",
+   "만들을": "만들을 thêm 을 vào gốc từ vốn đã kết thúc bằng ㄹ; gốc ㄹ không nhận 을: 만들 거예요.",
+   "먹": "먹 chỉ là gốc từ; trước 거예요, gốc kết thúc bằng phụ âm cần 을, thành 먹을.",
+   "먹고": "먹고 nghĩa là 'ăn rồi ...'; nó nối các mệnh đề và không thể đứng trước 거예요.",
+   "먹었": "먹었 là gốc từ thì quá khứ; thì tương lai với 거예요 cần 먹을.",
+   "보": "보 chỉ là gốc từ; trước 거예요, gốc kết thúc bằng nguyên âm cần ㄹ, thành 볼.",
+   "보고": "보고 nghĩa là 'nhìn rồi ...'; nó nối các mệnh đề và không thể đứng trước 거예요.",
+   "봤": "봤 là gốc từ thì quá khứ; thì tương lai với 거예요 cần 볼.",
+   "자고": "자고 nghĩa là 'ngủ rồi ...'; nó nối các mệnh đề và không thể đứng trước 거예요.",
+   "자는": "자는 là dạng bổ nghĩa thì hiện tại; thì tương lai cần 잘 + 거예요.",
+   "자서": "자서 nghĩa là 'ngủ nên ...'; nó nêu lý do và không thể đứng trước 거예요.",
+   "하": "하 chỉ là gốc từ; trước 거예요 cần thêm ㄹ, thành 할.",
+   "하고": "하고 nghĩa là 'làm rồi ...'; nó nối các mệnh đề và không thể đứng trước 거예요.",
+   "했는": "했는 là dạng bổ nghĩa thì quá khứ; thì tương lai cần 할 + 거예요."
+  }
  },
  "progressive-go-itda": {
   "t": "-고 있어요 – đang làm",
@@ -439,7 +630,25 @@
  },
  "possessive-eui": {
   "t": "의 / 제 / 내 – sở hữu",
-  "x": "의 nối người sở hữu với vật, theo trật tự chủ sở hữu + 의 + vật, ngược với tiếng Việt. Khi là tiểu từ, nó thường đọc như 에. \"이것은 선생님의 책이에요.\" (Đây là sách của thầy.) 저의 rút thành 제 (lịch sự), 나의 thành 내 (thân mật): \"제 이름은 민아예요.\" (Tên tôi là Mina.) Văn nói hay bỏ 의 giữa hai danh từ: \"친구 집에 가요.\" (Tôi đến nhà bạn.) Với gia đình, nhà, trường, người Hàn thường nói 우리 (của chúng tôi) thay cho 'của tôi'."
+  "x": "의 nối người sở hữu với vật được sở hữu, theo thứ tự người sở hữu + 의 + vật. Khi là trợ từ, nó thường được đọc như 에. \"이것은 선생님의 책이에요.\" (Đây là sách của thầy giáo.) 저의 rút thành 제 (lịch sự) và 나의 thành 내 (thân mật): \"제 이름은 민아예요.\" (Tên tôi là Mina.) Khi nói, 의 thường bị bỏ giữa hai danh từ: \"친구 집에 가요.\" (Tôi đến nhà bạn.) Với gia đình, nhà và trường, người Hàn hay nói 우리, nghĩa là 'chúng ta', nơi tiếng Việt nói 'của tôi'. Đừng nhầm 제 (của tôi) với 제가 (tôi, làm chủ ngữ).",
+  "mw": [
+   "의 nối người sở hữu với vật: 선생님의 책, không phải 선생님를 책.",
+   "'Của tôi' là 제 trước danh từ; 저가 / 제가 nghĩa là 'tôi' làm chủ ngữ."
+  ],
+  "ow": {
+   "나가": "나가 là dạng chủ ngữ hiếm gặp của 'tôi'; nó không có nghĩa 'của tôi' trước danh từ.",
+   "나는": "나는 nghĩa là 'tôi' làm chủ đề; nó không có nghĩa 'của tôi' trước danh từ.",
+   "나를": "나를 nghĩa là 'tôi' làm tân ngữ; nó không có nghĩa 'của tôi' trước danh từ.",
+   "내가": "내가 nghĩa là 'tôi' làm chủ ngữ; muốn nói 'của tôi' hãy dùng 내 không có 가.",
+   "를": "를 đánh dấu tân ngữ; nó không nối người sở hữu với vật.",
+   "에": "에 đánh dấu nơi chốn hoặc thời gian; nó không nối người sở hữu với vật.",
+   "에게": "에게 đánh dấu người nhận một thứ gì đó; nó không nối người sở hữu với vật.",
+   "을": "을 đánh dấu tân ngữ; nó không nối người sở hữu với vật.",
+   "이": "이 đánh dấu chủ ngữ; nó không nối người sở hữu với vật.",
+   "저는": "저는 nghĩa là 'tôi' làm chủ đề; muốn nói 'của tôi' hãy dùng 제 trước danh từ.",
+   "저를": "저를 nghĩa là 'tôi' làm tân ngữ; muốn nói 'của tôi' hãy dùng 제 trước danh từ.",
+   "제가": "제가 nghĩa là 'tôi' làm chủ ngữ; muốn nói 'của tôi' hãy dùng 제 không có 가."
+  }
  },
  "direction-ro": {
   "t": "(으)로 – về hướng; bằng",
