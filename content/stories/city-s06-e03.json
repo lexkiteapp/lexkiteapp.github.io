@@ -1,0 +1,560 @@
+{
+ "id": "city-s06-e03",
+ "kind": "comic",
+ "series": "city-s06",
+ "no": 3,
+ "level": "A1",
+ "title": "The Dog Next Door",
+ "summary": "A matching paw print leads Emma and James to a neighbour's house, and to a second golden dog.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S06 - The Neighbour’s Dog"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 6 cover art",
+  "img": "cover-c519a990",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "A Knock at the Door",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Can you hear that sound?",
+     "img": "c1-p01-4b65a204",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Yes, I hear a dog.",
+     "img": "c1-p02-492e519b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can I knock on the door?",
+     "img": "c1-p03-b347a4ea",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Knock gently, please.",
+     "img": "c1-p04-235c1981",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can hear a dog!",
+     "img": "c1-p05-51b5b17e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That sound is a tail on wood.",
+     "img": "c1-p06-4fcdae6b",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Hello! I can open the door.",
+     "img": "c1-p07-82853fab",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is Buddy his name?",
+     "img": "c1-p08-74e31930",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "No, his name is Max.",
+     "img": "c1-p09-7484bac4",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "His coat looks the same!",
+     "img": "c1-p10-51651895",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "But his tail is different.",
+     "img": "c1-p11-19e0ac95",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Look at his red collar.",
+     "img": "c1-p12-1281a107",
+     "h": 720
+    }
+   ],
+   "words": [
+    "hear",
+    "sound",
+    "knock",
+    "tail",
+    "open",
+    "name",
+    "coat",
+    "same",
+    "different",
+    "gently"
+   ],
+   "quiz": [
+    {
+     "q": "What color is the door?",
+     "options": [
+      "Blue",
+      "Pink",
+      "Green"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Blue\"."
+    },
+    {
+     "q": "What is the dog’s name?",
+     "options": [
+      "Buddy",
+      "Max",
+      "Leo"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"No, his name is Max.\""
+    },
+    {
+     "q": "What color is Max’s collar?",
+     "options": [
+      "Teal",
+      "Blue",
+      "Red"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"Look at his red collar.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What color is the collar?"
+   },
+   "say": {
+    "q": "Ask to knock.",
+    "a": [
+     "Can I knock on the door?",
+     "Can I knock?"
+    ]
+   }
+  },
+  {
+   "title": "Two Paw Prints",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Buddy has a darker coat.",
+     "img": "c2-p01-0d91fafa",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The photo shows a teal collar.",
+     "img": "c2-p02-d88cf2b1",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Max has a different collar.",
+     "img": "c2-p03-a3d7993f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can you see the same paw print?",
+     "img": "c2-p04-88677d7b",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Max can make that print.",
+     "img": "c2-p05-68d59b42",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The prints look the same.",
+     "img": "c2-p06-e5849eb7",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "A print cannot tell his name.",
+     "img": "c2-p07-3e6d2710",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "I have a photo for you.",
+     "img": "c2-p08-1dce1bf0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you show us the photo?",
+     "img": "c2-p09-306b8014",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "This dog has a darker coat.",
+     "img": "c2-p10-9d9b0125",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That is Buddy's tail!",
+     "img": "c2-p11-5cf10eea",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Where is that blue bell?",
+     "img": "c2-p12-8c9167a6",
+     "h": 720
+    }
+   ],
+   "words": [
+    "coat",
+    "photo",
+    "different",
+    "same",
+    "name",
+    "tail",
+    "bell"
+   ],
+   "quiz": [
+    {
+     "q": "What does Max have?",
+     "options": [
+      "A teal collar",
+      "A round silver tag",
+      "A blue bell"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A round silver tag\"."
+    },
+    {
+     "q": "Can the prints show a name?",
+     "options": [
+      "Yes",
+      "Only at night",
+      "No"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"No\"."
+    },
+    {
+     "q": "What is behind Buddy in the photo?",
+     "options": [
+      "A blue bell",
+      "A car",
+      "A bowl"
+     ],
+     "answer": 0,
+     "explain": "James says, \"Where is that blue bell?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is behind Buddy in the photo?"
+   },
+   "say": {
+    "q": "Ask to see a photo.",
+    "a": [
+     "Can you show us the photo?",
+     "Can I see the photo?"
+    ]
+   }
+  },
+  {
+   "title": "The Photo",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "The bell is next to the park.",
+     "img": "c3-p01-cde05e5e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Did you hear the bell today?",
+     "img": "c3-p02-72fa3153",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, I know that sound.",
+     "img": "c3-p03-e340ea30",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Buddy likes that sound.",
+     "img": "c3-p04-d3718b47",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "The shop has another photo.",
+     "img": "c3-p05-a566982f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is the shop open now?",
+     "img": "c3-p06-9f9d79fa",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, the shop is open.",
+     "img": "c3-p07-31fab00f",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can we go there next?",
+     "img": "c3-p08-c90b0d2a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you for your help.",
+     "img": "c3-p09-3b9ebe9c",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Max, sit next to me.",
+     "img": "c3-p10-ef3f0a0f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Your tail is very busy!",
+     "img": "c3-p11-01ad5029",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let's find Buddy now.",
+     "img": "c3-p12-cc14e1ae",
+     "h": 810
+    }
+   ],
+   "words": [
+    "next",
+    "hear",
+    "sound",
+    "photo",
+    "shop",
+    "open",
+    "tail",
+    "bell"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the bell?",
+     "options": [
+      "In a bag",
+      "At home",
+      "Next to the park"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"The bell is next to the park.\""
+    },
+    {
+     "q": "Where is another photo?",
+     "options": [
+      "The shop",
+      "The bus",
+      "The hotel"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"The shop has another photo.\""
+    },
+    {
+     "q": "What does Max do?",
+     "options": [
+      "Runs away",
+      "Sits",
+      "Sleeps"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Sits\"."
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "Is the shop door open or closed?"
+   },
+   "say": {
+    "q": "Ask if a shop is open.",
+    "a": [
+     "Is the shop open now?",
+     "Is the shop open?"
+    ]
+   }
+  },
+  {
+   "title": "Another Golden Dog",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "The shop is next to this house.",
+     "img": "c4-p01-94dbd6e3",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look at that open door.",
+     "img": "c4-p02-58cea82a",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We can knock on the frame.",
+     "img": "c4-p03-25e6c14d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, I hear a dog.",
+     "img": "c4-p04-856c94f7",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is it the same sound?",
+     "img": "c4-p05-3f1ed5ee",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "No, it sounds different.",
+     "img": "c4-p06-e3fea732",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look at that golden coat!",
+     "img": "c4-p07-f1ae5648",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can you see his tail?",
+     "img": "c4-p08-d2c18cdb",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I can see a red collar.",
+     "img": "c4-p09-364f12d6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That is Max again!",
+     "img": "c4-p10-11e9cc13",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Wait, another dog is behind him.",
+     "img": "c4-p11-bc9db6e4",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is that Buddy next to Max?",
+     "img": "c4-p12-eae47076",
+     "h": 810
+    }
+   ],
+   "words": [
+    "next",
+    "shop",
+    "open",
+    "knock",
+    "hear",
+    "same",
+    "sound",
+    "different",
+    "coat",
+    "tail",
+    "frame",
+    "golden"
+   ],
+   "quiz": [
+    {
+     "q": "Where do they go?",
+     "options": [
+      "The airport",
+      "The shop",
+      "The station"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"The shop\"."
+    },
+    {
+     "q": "Who has the red collar?",
+     "options": [
+      "Buddy",
+      "Victor",
+      "Max"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Max\"."
+    },
+    {
+     "q": "How many dogs are at the end?",
+     "options": [
+      "Two",
+      "Three",
+      "One"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Two\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "How many golden dogs can you see?"
+   },
+   "say": {
+    "q": "Ask about a dog’s tail.",
+    "a": [
+     "Can you see his tail?",
+     "Can you see the tail?"
+    ]
+   }
+  }
+ ]
+}

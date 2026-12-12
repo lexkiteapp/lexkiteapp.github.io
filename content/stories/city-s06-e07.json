@@ -1,0 +1,570 @@
+{
+ "id": "city-s06-e07",
+ "kind": "comic",
+ "series": "city-s06",
+ "no": 7,
+ "level": "A2",
+ "title": "A Familiar Sound",
+ "summary": "The sound of a blue bell guides Emma and James along a familiar route to the garden.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S06 - The Neighbour’s Dog"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 6 cover art",
+  "img": "cover-43ea5346",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "James": "carlos",
+  "Emma": "ama",
+  "Maya": "ama",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Ring Outside",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "That sound is familiar, isn't it?",
+     "img": "c1-p01-f42b3862",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Listen carefully before we choose a direction.",
+     "img": "c1-p02-f134803c",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "The bell usually rings when the wind blows.",
+     "img": "c1-p03-3130595d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I can hear the wind in that branch.",
+     "img": "c1-p04-3d8212c2",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The sound comes from the left, I think.",
+     "img": "c1-p05-8b1d8155",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's stay quiet and listen again.",
+     "img": "c1-p06-70090e70",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Do you recognize the bell from the picture?",
+     "img": "c1-p07-f7ca8fde",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, that blue bell looks familiar.",
+     "img": "c1-p08-8483c9aa",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Which direction leads to the garden entrance?",
+     "img": "c1-p09-eed815fa",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Turn left at the corner of the wall.",
+     "img": "c1-p10-eb26da34",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is this the route Nora usually takes?",
+     "img": "c1-p11-8cb698b6",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, but that entrance is sometimes closed.",
+     "img": "c1-p12-10de61f5",
+     "h": 720
+    }
+   ],
+   "words": [
+    "familiar",
+    "sound",
+    "direction",
+    "listen",
+    "bell",
+    "wind",
+    "branch",
+    "quiet",
+    "recognize",
+    "entrance",
+    "corner",
+    "route"
+   ],
+   "quiz": [
+    {
+     "q": "What makes the bell ring?",
+     "options": [
+      "Wind",
+      "A car",
+      "A phone"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"The bell usually rings when the wind blows.\""
+    },
+    {
+     "q": "Which way does Maya point?",
+     "options": [
+      "Right",
+      "Left",
+      "Back"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Left\"."
+    },
+    {
+     "q": "What may be closed?",
+     "options": [
+      "Shop",
+      "Window",
+      "Entrance"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"Yes, but that entrance is sometimes closed.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What color is the bell in the photo?"
+   },
+   "say": {
+    "q": "Ask which way to go.",
+    "a": [
+     "Which direction should we take?",
+     "Which way should we go?"
+    ]
+   }
+  },
+  {
+   "title": "The Wrong Ring",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Listen, there's another sound around the corner.",
+     "img": "c2-p01-04867db3",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "That bell sounds different from the first one.",
+     "img": "c2-p02-df636ed0",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I recognize that sound now.",
+     "img": "c2-p03-28fdd570",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "A bicycle bell, not our garden bell!",
+     "img": "c2-p04-8a506306",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The wind is getting stronger here.",
+     "img": "c2-p05-93fe9d44",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Watch that branch above the path.",
+     "img": "c2-p06-20a6e9b7",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "This route is quite muddy.",
+     "img": "c2-p07-ec02a656",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "My shoes have chosen a different color.",
+     "img": "c2-p08-e2426d20",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let's find a quiet place to listen.",
+     "img": "c2-p09-ff518dd3",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Which direction did the bicycle come from?",
+     "img": "c2-p10-8a4cbb9d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "From the corner beside that wooden bench.",
+     "img": "c2-p11-a1452df5",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Look, a familiar blue shape behind the leaves.",
+     "img": "c2-p12-76859da3",
+     "h": 720
+    }
+   ],
+   "words": [
+    "sound",
+    "listen",
+    "corner",
+    "bell",
+    "recognize",
+    "wind",
+    "branch",
+    "route",
+    "quiet",
+    "direction",
+    "familiar",
+    "beside",
+    "bench"
+   ],
+   "quiz": [
+    {
+     "q": "What made the second ringing sound?",
+     "options": [
+      "A dog",
+      "A bicycle",
+      "A phone"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A bicycle\"."
+    },
+    {
+     "q": "What happened to James’s shoes?",
+     "options": [
+      "They broke",
+      "They disappeared",
+      "They got muddy"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"They got muddy\"."
+    },
+    {
+     "q": "What color is the shape?",
+     "options": [
+      "Blue",
+      "Red",
+      "White"
+     ],
+     "answer": 0,
+     "explain": "James says, \"Look, a familiar blue shape behind the leaves.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What color is visible behind the leaves?"
+   },
+   "say": {
+    "q": "Suggest listening somewhere quiet.",
+    "a": [
+     "Let’s find a quiet place to listen.",
+     "Can we listen somewhere quiet?"
+    ]
+   }
+  },
+  {
+   "title": "The Old Bell",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "That's the bell from Nora's photo!",
+     "img": "c3-p01-acf0f60d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I recognize the little curved handle.",
+     "img": "c3-p02-46434478",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "The wind moves that branch against the bell.",
+     "img": "c3-p03-c72b4692",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Victor, is this a familiar route for Buddy?",
+     "img": "c3-p04-8264325c",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Nora used to walk him along this route.",
+     "img": "c3-p05-c187e1a4",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Could Buddy recognize the sound from here?",
+     "img": "c3-p06-4bd3baeb",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, he often stopped at this corner.",
+     "img": "c3-p07-f4a876ee",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Why is the entrance locked today?",
+     "img": "c3-p08-b0dd63d0",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "This entrance is closed for repairs.",
+     "img": "c3-p09-8ae48a0e",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is there another direction we can try?",
+     "img": "c3-p10-654c5437",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Follow the wall until the next corner.",
+     "img": "c3-p11-0e0604b1",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, there are fresh paw prints here.",
+     "img": "c3-p12-f6b72a90",
+     "h": 720
+    }
+   ],
+   "words": [
+    "bell",
+    "recognize",
+    "wind",
+    "branch",
+    "familiar",
+    "route",
+    "sound",
+    "corner",
+    "entrance",
+    "direction",
+    "curve",
+    "handle"
+   ],
+   "quiz": [
+    {
+     "q": "Who explains the bell?",
+     "options": [
+      "Maya",
+      "Leo",
+      "Victor"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Victor\"."
+    },
+    {
+     "q": "Why is the gate closed?",
+     "options": [
+      "Repairs",
+      "A party",
+      "Snow"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"This entrance is closed for repairs.\""
+    },
+    {
+     "q": "What does Emma find?",
+     "options": [
+      "A key",
+      "Paw prints",
+      "A phone"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Wait, there are fresh paw prints here.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is visible in the mud?"
+   },
+   "say": {
+    "q": "Ask about another way in.",
+    "a": [
+     "Is there another entrance?",
+     "Can we try another route?"
+    ]
+   }
+  },
+  {
+   "title": "Around the Wall",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "These prints follow the wall toward the entrance.",
+     "img": "c4-p01-4389c83f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let's keep quiet in case Buddy is nearby.",
+     "img": "c4-p02-e6af738e",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "The usual route ends beside the old shed.",
+     "img": "c4-p03-643fa4c4",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I hear a familiar sound again.",
+     "img": "c4-p04-50d075cf",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Listen, that sounds like a dog breathing.",
+     "img": "c4-p05-464a8ef8",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "The garden is usually quiet after rain.",
+     "img": "c4-p06-3a85f338",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Could you open this entrance for us?",
+     "img": "c4-p07-ea9310e6",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Of course, I have the garden key.",
+     "img": "c4-p08-8db3eccd",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The prints turn here, not toward the street.",
+     "img": "c4-p09-a6c4a56f",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Buddy may have followed his usual walk.",
+     "img": "c4-p10-c9c880ff",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Stay here while I unlock the gate.",
+     "img": "c4-p11-520184b9",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look, there's a golden tail beside the shed!",
+     "img": "c4-p12-98a7e4e8",
+     "h": 720
+    }
+   ],
+   "words": [
+    "entrance",
+    "quiet",
+    "route",
+    "familiar",
+    "sound",
+    "listen",
+    "nearby",
+    "beside",
+    "golden"
+   ],
+   "quiz": [
+    {
+     "q": "Where does the usual route end?",
+     "options": [
+      "At the shed",
+      "At the airport",
+      "At the shop"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"The usual route ends beside the old shed.\""
+    },
+    {
+     "q": "Who has the key?",
+     "options": [
+      "Emma",
+      "Victor",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Victor\"."
+    },
+    {
+     "q": "What does Emma see?",
+     "options": [
+      "A red ball",
+      "A blue bag",
+      "A golden tail"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Look, there's a golden tail beside the shed!\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is visible beside the shed?"
+   },
+   "say": {
+    "q": "Ask someone to open a gate.",
+    "a": [
+     "Could you open this entrance for us?",
+     "Could you open the gate, please?"
+    ]
+   }
+  }
+ ]
+}

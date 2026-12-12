@@ -1,0 +1,554 @@
+{
+ "id": "city-s06-e06",
+ "kind": "comic",
+ "series": "city-s06",
+ "no": 6,
+ "level": "A2",
+ "title": "The Missing Collar",
+ "summary": "A bone-shaped tag at the community centre shows that Buddy has lost his collar.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S06 - The Neighbour’s Dog"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 6 cover art",
+  "img": "cover-0447eb55",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "James": "carlos",
+  "Emma": "ama",
+  "Maya": "ama"
+ },
+ "chapters": [
+  {
+   "title": "A Tiny Bone",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "This tag looks like Buddy's tag.",
+     "img": "c1-p01-d3607025",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can you check the shape against this photo?",
+     "img": "c1-p02-d7679949",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The shape is exactly the same.",
+     "img": "c1-p03-a2319bc0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is a scratch near the edge.",
+     "img": "c1-p04-0aaf10b0",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I remember that scratch on his tag.",
+     "img": "c1-p05-a912cd7b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could his collar be loose?",
+     "img": "c1-p06-2b2ec983",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Perhaps the ring broke when he ran.",
+     "img": "c1-p07-2b05c262",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should keep the tag safe.",
+     "img": "c1-p08-b114b51e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's report this at the reception desk.",
+     "img": "c1-p09-730e6ac1",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Someone inside might have seen Buddy.",
+     "img": "c1-p10-1fedc186",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can you check whether the door is open?",
+     "img": "c1-p11-a2ab2956",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, and there is a dog bowl inside!",
+     "img": "c1-p12-9b3a6746",
+     "h": 720
+    }
+   ],
+   "words": [
+    "tag",
+    "shape",
+    "check",
+    "loose",
+    "ring",
+    "safe",
+    "report"
+   ],
+   "quiz": [
+    {
+     "q": "What did James find?",
+     "options": [
+      "A brass tag",
+      "A key",
+      "A ball"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A brass tag\"."
+    },
+    {
+     "q": "What is broken?",
+     "options": [
+      "The door",
+      "The ring",
+      "The bowl"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"The ring\"."
+    },
+    {
+     "q": "What is inside?",
+     "options": [
+      "A cat",
+      "A bench",
+      "A dog bowl"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Yes, and there is a dog bowl inside!\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is visible through the door?"
+   },
+   "say": {
+    "q": "Ask someone to check the shape.",
+    "a": [
+     "Can you check the shape?",
+     "Could you check this shape?"
+    ]
+   }
+  },
+  {
+   "title": "At the Desk",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "Welcome! Are you here to report something?",
+     "img": "c2-p01-be47d607",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We need to report a missing dog.",
+     "img": "c2-p02-20862076",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Could you describe his collar?",
+     "img": "c2-p03-51bc117f",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "It is teal, with a brass tag.",
+     "img": "c2-p04-a15da054",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Let me check our lost property box.",
+     "img": "c2-p05-1d9330eb",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is that a loose ring beside the keys?",
+     "img": "c2-p06-e1ff25fe",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, someone found it near the entrance.",
+     "img": "c2-p07-acdf5c5c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Does the ring fit this broken tag?",
+     "img": "c2-p08-9fb033bb",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "The shape matches, but we cannot be sure.",
+     "img": "c2-p09-152196eb",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we leave our contact details?",
+     "img": "c2-p10-44bdd148",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Of course, please wait while I check.",
+     "img": "c2-p11-85a03746",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That bowl is much bigger than my cup.",
+     "img": "c2-p12-4c1f52b3",
+     "h": 720
+    }
+   ],
+   "words": [
+    "report",
+    "describe",
+    "tag",
+    "check",
+    "loose",
+    "ring",
+    "shape",
+    "contact",
+    "beside"
+   ],
+   "quiz": [
+    {
+     "q": "Who is at reception?",
+     "options": [
+      "Leo",
+      "Maya",
+      "Nora"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Maya\"."
+    },
+    {
+     "q": "What is beside the keys?",
+     "options": [
+      "A ball",
+      "A collar",
+      "A ring"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Is that a loose ring beside the keys?\""
+    },
+    {
+     "q": "What does James hold?",
+     "options": [
+      "A paper cup",
+      "A bag",
+      "A lead"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A paper cup\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is James holding?"
+   },
+   "say": {
+    "q": "Report a missing dog.",
+    "a": [
+     "We need to report a missing dog.",
+     "Our dog is missing."
+    ]
+   }
+  },
+  {
+   "title": "The Visitor",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "A visitor left something here this morning.",
+     "img": "c3-p01-d1aa5e36",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Did the visitor describe the dog?",
+     "img": "c3-p02-ce91cb90",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "She said he had a golden coat.",
+     "img": "c3-p03-49bc6249",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Did she mention a loose collar?",
+     "img": "c3-p04-570ff8ec",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, it was caught on a low branch.",
+     "img": "c3-p05-bfc413b0",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Was the dog safe when she saw him?",
+     "img": "c3-p06-24bc4c7a",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, he was walking calmly without it.",
+     "img": "c3-p07-900551fc",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you describe where the branch was?",
+     "img": "c3-p08-7e9f1736",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Near the garden wall, beside the wooden bench.",
+     "img": "c3-p09-8da5be83",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Could we contact the visitor?",
+     "img": "c3-p10-22052258",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I can contact her with your permission.",
+     "img": "c3-p11-38de86cf",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Wait, is that Buddy's collar in the bag?",
+     "img": "c3-p12-4e40b5ff",
+     "h": 720
+    }
+   ],
+   "words": [
+    "visitor",
+    "describe",
+    "loose",
+    "safe",
+    "contact",
+    "golden",
+    "beside",
+    "bench"
+   ],
+   "quiz": [
+    {
+     "q": "What color is the dog?",
+     "options": [
+      "Black",
+      "White",
+      "Golden"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Golden\"."
+    },
+    {
+     "q": "Where was the collar caught?",
+     "options": [
+      "On a branch",
+      "On a door",
+      "On a chair"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"Yes, it was caught on a low branch.\""
+    },
+    {
+     "q": "What is in the bag?",
+     "options": [
+      "A bowl",
+      "A teal collar",
+      "A ball"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A teal collar\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What emerges from the bag?"
+   },
+   "say": {
+    "q": "Ask to contact the visitor.",
+    "a": [
+     "Could we contact the visitor?",
+     "Can we contact her?"
+    ]
+   }
+  },
+  {
+   "title": "The Empty Collar",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "Here it is, with a broken ring.",
+     "img": "c4-p01-8ac23ab2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The scratch matches the mark in our photo.",
+     "img": "c4-p02-b963e033",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The loose buckle explains how it came off.",
+     "img": "c4-p03-dfd58006",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We can keep both pieces safe here.",
+     "img": "c4-p04-857aeb23",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Please report any news to us immediately.",
+     "img": "c4-p05-a5259320",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "At least Buddy is not trapped there.",
+     "img": "c4-p06-d5bcee09",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The visitor heard a bell near the garden.",
+     "img": "c4-p07-591103c3",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can you describe that sound?",
+     "img": "c4-p08-fda5c74a",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "She said it was a short, bright ring.",
+     "img": "c4-p09-5fa96855",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "That sounds like the blue bell!",
+     "img": "c4-p10-4cf10c28",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should follow the sound, not the collar.",
+     "img": "c4-p11-6a3a43bd",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Listen! Is that the bell outside?",
+     "img": "c4-p12-f6f86412",
+     "h": 720
+    }
+   ],
+   "words": [
+    "ring",
+    "loose",
+    "safe",
+    "report",
+    "visitor",
+    "describe",
+    "trap"
+   ],
+   "quiz": [
+    {
+     "q": "What is loose?",
+     "options": [
+      "A shoe",
+      "The buckle",
+      "A door"
+     ],
+     "answer": 1,
+     "explain": "James says, \"The loose buckle explains how it came off.\""
+    },
+    {
+     "q": "What did the visitor hear?",
+     "options": [
+      "A car",
+      "A phone",
+      "A bell"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"The visitor heard a bell near the garden.\""
+    },
+    {
+     "q": "Where do they look next?",
+     "options": [
+      "Garden path",
+      "Airport",
+      "Kitchen"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Garden path\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Where is James looking?"
+   },
+   "say": {
+    "q": "Ask for a description of a sound.",
+    "a": [
+     "Can you describe that sound?",
+     "What did it sound like?"
+    ]
+   }
+  }
+ ]
+}

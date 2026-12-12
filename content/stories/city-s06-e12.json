@@ -1,0 +1,565 @@
+{
+ "id": "city-s06-e12",
+ "kind": "comic",
+ "series": "city-s06",
+ "no": 12,
+ "level": "B1",
+ "title": "A Friend for Life",
+ "summary": "Buddy is home, and the whole neighbourhood gathers to celebrate a friend for life.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S06 - The Neighbour’s Dog"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 6 cover art",
+  "img": "cover-aa26f287",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Nora": "ama",
+  "James": "carlos",
+  "Emma": "ama",
+  "Maya": "ama",
+  "Victor": "carlos",
+  "Iris": "ama"
+ },
+ "chapters": [
+  {
+   "title": "Together Again",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "What a wonderful reunion after such a long week!",
+     "img": "c1-p01-f986c38a",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "His affection for you hasn't changed at all.",
+     "img": "c1-p02-36c58953",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Let me reassure you both: Buddy looks very happy.",
+     "img": "c1-p03-aa74bae7",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I'm grateful you trusted us, even after our mistake.",
+     "img": "c1-p04-de81fe7e",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Our bond is stronger than one difficult afternoon.",
+     "img": "c1-p05-c4cfae93",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We learned how important a safe routine can be.",
+     "img": "c1-p06-9f10df88",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Your commitment means more than a perfect week.",
+     "img": "c1-p07-c6cf8b62",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We couldn't have managed without our neighbors' support.",
+     "img": "c1-p08-95f7c724",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Let's celebrate with tea before we go home.",
+     "img": "c1-p09-d3b8b567",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Buddy seems ready to celebrate with his red ball.",
+     "img": "c1-p10-fc27be2f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "He certainly knows how to share his affection.",
+     "img": "c1-p11-2828627d",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "This reunion is exactly what I hoped for.",
+     "img": "c1-p12-e1c0eca5",
+     "h": 720
+    }
+   ],
+   "words": [
+    "reunion",
+    "reassure",
+    "grateful",
+    "bond",
+    "routine",
+    "commitment",
+    "support",
+    "celebrate",
+    "share"
+   ],
+   "quiz": [
+    {
+     "q": "Who returns?",
+     "options": [
+      "Nora",
+      "Leo",
+      "Maya"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Nora\"."
+    },
+    {
+     "q": "What did they repair?",
+     "options": [
+      "A bowl",
+      "The latch",
+      "A suitcase"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"The latch\"."
+    },
+    {
+     "q": "What does Buddy want?",
+     "options": [
+      "A bell",
+      "A photo",
+      "His red ball"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Buddy seems ready to celebrate with his red ball.\""
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What color is the ball?"
+   },
+   "say": {
+    "q": "Welcome a friend home.",
+    "a": [
+     "What a wonderful reunion!",
+     "I am grateful you are home."
+    ]
+   }
+  },
+  {
+   "title": "Tea and Thanks",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I want to celebrate everyone who helped us.",
+     "img": "c2-p01-21064697",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "That's what friendship is for, especially during difficult moments.",
+     "img": "c2-p02-238fa32e",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We should share the story with Nora properly.",
+     "img": "c2-p03-cdf480c0",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "I'm grateful for your support when I was away.",
+     "img": "c2-p04-90b66f92",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Buddy knew where he would belong, even without his collar.",
+     "img": "c2-p05-058a6e89",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "That garden has always been part of our family bond.",
+     "img": "c2-p06-28bc966e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Did you and Iris share the work there?",
+     "img": "c2-p07-24360eaa",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, and our friendship grew alongside the flowers.",
+     "img": "c2-p08-dc8eceb6",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Iris is waiting at the garden for another reunion.",
+     "img": "c2-p09-c62fc7fd",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "That news makes me even more grateful.",
+     "img": "c2-p10-7aa0fda3",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We can reassure Iris that Buddy is safely home.",
+     "img": "c2-p11-3fc9e845",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let's celebrate there tomorrow, when everyone has rested.",
+     "img": "c2-p12-8a6635b1",
+     "h": 720
+    }
+   ],
+   "words": [
+    "celebrate",
+    "friendship",
+    "share",
+    "grateful",
+    "support",
+    "belong",
+    "bond",
+    "reunion",
+    "reassure",
+    "alongside"
+   ],
+   "quiz": [
+    {
+     "q": "What do they drink?",
+     "options": [
+      "Tea",
+      "Juice",
+      "Soup"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Tea\"."
+    },
+    {
+     "q": "Who is waiting at the garden?",
+     "options": [
+      "Leo",
+      "Iris",
+      "Max"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"Iris is waiting at the garden for another reunion.\""
+    },
+    {
+     "q": "What is in the old photo?",
+     "options": [
+      "A train",
+      "A shop",
+      "Nora and Iris"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Nora and Iris\"."
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What object shows the sisters together?"
+   },
+   "say": {
+    "q": "Thank someone for their support.",
+    "a": [
+     "I am grateful for your support.",
+     "Your friendship means a lot to me."
+    ]
+   }
+  },
+  {
+   "title": "The Blue Bell",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "Iris, this reunion feels like coming home again.",
+     "img": "c3-p01-d005bbbd",
+     "h": 720
+    },
+    {
+     "who": "Iris",
+     "text": "Our friendship with this garden never really ended.",
+     "img": "c3-p02-feef7a0a",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Buddy remembers our old walking routine perfectly.",
+     "img": "c3-p03-ee36c051",
+     "h": 720
+    },
+    {
+     "who": "Iris",
+     "text": "His affection for this place explains his little adventure.",
+     "img": "c3-p04-49da3b1c",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "The bell helped him find somewhere familiar to rest.",
+     "img": "c3-p05-33a8f766",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We should reassure visitors that the garden gate stays closed.",
+     "img": "c3-p06-b410c779",
+     "h": 720
+    },
+    {
+     "who": "Iris",
+     "text": "Everyone should feel they belong in this garden.",
+     "img": "c3-p07-52a5e0fc",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "We can share the garden work again, if you like.",
+     "img": "c3-p08-b6743dcd",
+     "h": 720
+    },
+    {
+     "who": "Iris",
+     "text": "I'd love that; our bond deserves a little attention too.",
+     "img": "c3-p09-0ee82cbb",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "My commitment is to water plants, not my shoes.",
+     "img": "c3-p10-c2188f73",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Your shoes deserve some support after yesterday's adventure.",
+     "img": "c3-p11-18e283c6",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "This is a lovely way to celebrate our reunion.",
+     "img": "c3-p12-b0d1de95",
+     "h": 720
+    }
+   ],
+   "words": [
+    "reunion",
+    "friendship",
+    "routine",
+    "reassure",
+    "belong",
+    "share",
+    "bond",
+    "commitment",
+    "support",
+    "celebrate"
+   ],
+   "quiz": [
+    {
+     "q": "What sound guided Buddy?",
+     "options": [
+      "A blue bell",
+      "A car horn",
+      "A phone"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A blue bell\"."
+    },
+    {
+     "q": "What do the sisters share?",
+     "options": [
+      "A suitcase",
+      "Garden work",
+      "A bicycle"
+     ],
+     "answer": 1,
+     "explain": "Nora says, \"We can share the garden work again, if you like.\""
+    },
+    {
+     "q": "What does James joke about?",
+     "options": [
+      "His hat",
+      "His phone",
+      "His shoes"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"His shoes\"."
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What hangs at the garden entrance?"
+   },
+   "say": {
+    "q": "Invite someone to share a task.",
+    "a": [
+     "We can share the garden work.",
+     "Would you like to help me water the plants?"
+    ]
+   }
+  },
+  {
+   "title": "A Friend for Life",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "Buddy's daily routine will be easier with your help.",
+     "img": "c4-p01-d02cd77b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We would love to share the occasional walk.",
+     "img": "c4-p02-e6c396b8",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "A regular schedule makes that commitment easier to keep.",
+     "img": "c4-p03-5c39327e",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Your support gives me time to visit Iris more often.",
+     "img": "c4-p04-606b352a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I hope Buddy knows he will always belong with us.",
+     "img": "c4-p05-2908d04d",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "His affection is rather obvious when you hold that ball.",
+     "img": "c4-p06-6b7f45d2",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I think our bond depends on my throwing skills.",
+     "img": "c4-p07-20b9c744",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let me reassure you: your throwing skills are improving.",
+     "img": "c4-p08-f3e98439",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Real friendship means caring, even when things go wrong.",
+     "img": "c4-p09-87ccb4ab",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Our commitment is to check every gate before playing.",
+     "img": "c4-p10-e11f0e63",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I'm grateful this little adventure brought us closer together.",
+     "img": "c4-p11-99adecda",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "You will always belong here, my friends.",
+     "img": "c4-p12-9c226256",
+     "h": 720
+    }
+   ],
+   "words": [
+    "routine",
+    "share",
+    "commitment",
+    "support",
+    "belong",
+    "bond",
+    "reassure",
+    "friendship",
+    "grateful",
+    "occasional"
+   ],
+   "quiz": [
+    {
+     "q": "How will they help Nora?",
+     "options": [
+      "Share walks",
+      "Buy a car",
+      "Move away"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Share walks\"."
+    },
+    {
+     "q": "What must they check before playing?",
+     "options": [
+      "The clock",
+      "The gate",
+      "The suitcase"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Our commitment is to check every gate before playing.\""
+    },
+    {
+     "q": "What is the main lesson?",
+     "options": [
+      "Never visit neighbors",
+      "Dogs need no care",
+      "Friendship means caring"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"Real friendship means caring, even when things go wrong.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is beside Buddy in the final panel?"
+   },
+   "say": {
+    "q": "Make a promise to help a friend.",
+    "a": [
+     "I will help you whenever I can.",
+     "We can share the walking routine."
+    ]
+   }
+  }
+ ]
+}

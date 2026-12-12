@@ -180,6 +180,7 @@ Sau mốc reset 00:00 UTC (hạn mức D1 miễn phí làm mới), thứ tự: v
 | `scripts/vocab-img/cards.mjs` – thẻ nghĩa vimg | `dist/lexicon.json` | vocab-img |
 | `scripts/vocab-img/publish.mjs` – đăng ảnh vimg | `dist/lexicon.json` | vocab-img |
 | `scripts/vocab-img/spot.mjs` – kiểm mẫu ảnh | `dist/lexicon.json` | vocab-img |
+| `scripts/vocab-img/coverage.mjs` – đo độ phủ ảnh theo nghĩa (chỉ đọc, 0 credit) | `loadAllPlus` | vocab-img |
 | `scripts/vocab-img/scene.mjs` – vẽ ảnh nghĩa | `dist/lexicon.json` | vocab-img-scene |
 | `scripts/vocab-img/muse.mjs` – nạp ảnh Muse theo nghĩa | `dist/lexicon.json` | vocab-img-scene |
 | `scripts/vocab-img/scene-gen.mjs` – vẽ ảnh nghĩa | `dist/lexicon.json` | vocab-img-scene |
