@@ -1320,43 +1320,221 @@
  },
  "only-man": {
   "t": "만 – chỉ",
-  "x": "Gắn 만 sau danh từ để giới hạn; chỉ có một dạng. Thường thay cho 이 / 가, 을 / 를, nhưng đứng sau 에, 에서: \"저는 물만 마셔요.\" (Tôi chỉ uống nước.) \"한 시간만 기다려 주세요.\" (Đợi giúp tôi đúng một tiếng thôi.) \"주말에만 요리해요.\" (Tôi chỉ nấu ăn vào cuối tuần.) Động từ vẫn ở dạng khẳng định. So với 밖에: cùng nghĩa nhưng bắt buộc đi với phủ định và hàm ý 'ít quá': \"물밖에 없어요.\" (Chẳng có gì ngoài nước.)"
+  "x": "Gắn 만 vào danh từ để giới hạn phạm vi; 만 chỉ có một dạng, không đổi sau phụ âm. Trong hầu hết trường hợp, 만 thay cho 이 / 가 và 을 / 를, nhưng đứng sau 에 hoặc 에서 chứ không thay thế chúng: \"저는 물만 마셔요.\" (Tôi chỉ uống nước.) \"한 시간만 기다려 주세요.\" (Xin hãy đợi đúng một tiếng thôi.) \"주말에만 요리해요.\" (Tôi chỉ nấu ăn vào cuối tuần.) Động từ giữ ở dạng khẳng định. So sánh với 밖에: nghĩa tương tự nhưng bắt buộc đi với động từ phủ định và gợi ý 'không đủ': \"물밖에 없어요.\" (Chẳng có gì ngoài nước.) 만 cũng có thể đi sau số: \"한 번만 더 해요.\" (Để tôi thử thêm đúng một lần nữa.)",
+  "mw": [
+   "만 thay cho trợ từ chủ ngữ hoặc tân ngữ nên đừng giữ lại: 물만, không phải 물이만.",
+   "만 đứng sau 에 và không thay thế nó: 주말에만, không phải 주말만에."
+  ],
+  "ow": {
+   "에": "에 chỉ thời gian hoặc nơi chốn, không có nghĩa 'chỉ'; câu này cần trợ từ giới hạn 만.",
+   "이": "이 là trợ từ chủ ngữ; nó không giới hạn danh từ thành 'chỉ', điều mà 만 làm được.",
+   "에서": "에서 chỉ nơi diễn ra hành động; nó không có nghĩa 'chỉ', nên cần dùng 만.",
+   "을": "을 là trợ từ tân ngữ; nó đánh dấu tân ngữ và không có nghĩa 'chỉ'. Cần dùng 만.",
+   "를": "를 là trợ từ tân ngữ; nó đánh dấu tân ngữ và không có nghĩa 'chỉ'. Cần dùng 만.",
+   "로": "로 chỉ phương hướng, phương tiện hoặc công cụ; nó không diễn đạt được 'chỉ', cần dùng 만.",
+   "에게": "에게 chỉ người nhận; nó không có nghĩa 'chỉ', nên cần dùng 만."
+  }
  },
  "every-mada": {
   "t": "마다 – mỗi",
-  "x": "Gắn 마다 sau danh từ, có hay không có patchim, để nói 'mỗi, mọi': \"날마다 운동해요.\" (Ngày nào tôi cũng tập thể dục.) \"주말마다 부모님께 전화해요.\" (Cuối tuần nào tôi cũng gọi cho bố mẹ.) \"사람마다 생각이 달라요.\" (Mỗi người nghĩ một khác.) 날마다 gần nghĩa với 매일. Đã dùng từ có 매 thì không thêm 마다: nói 매주 hoặc 주마다, không nói 매주마다. Sau từ chỉ thời gian, nó thường thay cho 에."
+  "x": "Gắn 마다 vào danh từ, có hay không có patchim đều được, để nói 'mỗi' hoặc 'từng': \"날마다 운동해요.\" (Tôi tập thể dục mỗi ngày.) \"주말마다 부모님께 전화해요.\" (Cuối tuần nào tôi cũng gọi cho bố mẹ.) \"사람마다 생각이 달라요.\" (Mỗi người nghĩ một khác.) Đi sau một thời điểm hoặc khoảng thời gian, nó diễn tả sự lặp lại đều đặn: \"이 버스는 십 분마다 와요.\" (Xe buýt này cứ mười phút lại đến một chuyến.) 날마다 gần với 매일. Với từ có 매 thì đừng thêm 마다: nói 매주 hoặc 주마다, không nói 매주마다. Sau từ chỉ thời gian, nó thay cho 에, dù trong vài cụm vẫn có thể có 에.",
+  "mw": [
+   "마다 và 매 đều nghĩa là 'mỗi'; chỉ dùng một: 매주 hoặc 주마다, không phải 매주마다.",
+   "마다 gắn thẳng vào danh từ, không kèm trợ từ chủ ngữ: 사람마다, không phải 사람이마다."
+  ],
+  "ow": {
+   "도": "도 nghĩa là 'cũng'; nó thêm một đối tượng nhưng không nói 'mỗi', điều cần đến 마다.",
+   "만": "만 nghĩa là 'chỉ'; nó giới hạn danh từ chứ không nói 'mỗi', điều cần đến 마다.",
+   "부터": "부터 nghĩa là 'từ' một điểm bắt đầu; nó không lặp lại hành động mỗi lần, nên cần dùng 마다.",
+   "까지": "까지 nghĩa là 'đến'; nó đánh dấu điểm kết thúc chứ không có nghĩa 'mỗi', nên cần dùng 마다.",
+   "을": "을 là trợ từ tân ngữ; nó không biến danh từ thành 'mỗi', điều cần đến 마다.",
+   "에게": "에게 chỉ người nhận; nó không có nghĩa 'mỗi', nên cần dùng 마다.",
+   "에서": "에서 chỉ nơi diễn ra hành động; nó không có nghĩa 'mỗi', nên cần dùng 마다.",
+   "한테": "한테 chỉ người nhận trong khẩu ngữ; nó không có nghĩa 'mỗi', nên cần dùng 마다.",
+   "보다": "보다 nghĩa là 'hơn' trong so sánh; nó không có nghĩa 'mỗi', nên cần dùng 마다."
+  }
  },
  "like-cheoreom": {
   "t": "처럼 / 같이 – giống như",
-  "x": "Gắn 처럼 hoặc 같이 sau danh từ để ví von cách thức hay dáng vẻ; mỗi từ chỉ có một dạng: \"엄마처럼 요리하고 싶어요.\" (Tôi muốn nấu ăn giỏi như mẹ.) \"눈같이 하얘요.\" (Trắng như tuyết.) \"가수처럼 노래해요.\" (Bạn hát như ca sĩ.) Viết liền danh từ thì 같이 là tiểu từ; viết rời nghĩa là 'cùng nhau': \"친구와 같이 가요.\" (Tôi đi cùng bạn.) Khi đứng trước danh từ thì dùng 같은: 가수 같은 목소리."
+  "x": "Gắn 처럼 hoặc 같이 vào danh từ để so sánh cách thức hay hình dáng; cả hai chỉ có một dạng và không đổi theo patchim: \"엄마처럼 요리하고 싶어요.\" (Tôi muốn nấu ăn như mẹ.) \"눈같이 하얘요.\" (Trắng như tuyết.) \"가수처럼 노래해요.\" (Bạn hát như ca sĩ vậy.) Viết liền với danh từ thì 같이 là trợ từ; viết tách ra thì nghĩa là 'cùng nhau': \"친구와 같이 가요.\" (Tôi đi cùng với bạn.) Trước danh từ thì dùng 같은: 가수 같은 목소리. Cả 처럼 và 같이 đều mô tả hành động được làm thế nào, nên sau chúng là động từ hoặc tính từ.",
+  "mw": [
+   "처럼 là một từ gắn vào danh từ, không chèn 요 lịch sự vào giữa: 엄마처럼 요리하고, không phải 엄마처럼요 요리하고.",
+   "Trước động từ dùng phó từ 처럼 hoặc 같이; 같은 chỉ dùng để bổ nghĩa cho danh từ: 가수처럼 노래해요."
+  ],
+  "ow": {
+   "를": "를 là trợ từ tân ngữ; nó đánh dấu đối tượng của hành động và không có nghĩa 'như', điều cần đến 처럼.",
+   "에서": "에서 chỉ nơi diễn ra hành động; nó không có nghĩa 'như', nên cần dùng 처럼 hoặc 같이.",
+   "에": "에 chỉ thời gian hoặc nơi chốn; nó không có nghĩa 'như', nên cần dùng 처럼 hoặc 같이.",
+   "처럼요": "처럼요 thêm 요 lịch sự vào giữa câu; trợ từ 처럼 phải nối thẳng với động từ.",
+   "까지": "까지 nghĩa là 'đến'; nó không dùng để so sánh, nên cần dùng 처럼 hoặc 같이.",
+   "의": "의 là trợ từ sở hữu ('của'); nó không có nghĩa 'như', nên cần dùng 처럼 hoặc 같이.",
+   "부터": "부터 nghĩa là 'từ'; nó không dùng để so sánh, nên cần dùng 처럼 hoặc 같이.",
+   "같은": "같은 bổ nghĩa cho danh từ ('giống như'); trước động từ hoặc tính từ cần dạng phó từ 처럼 hoặc 같이."
+  }
  },
  "lets-biida": {
   "t": "-(으)ㅂ시다 / -자 – chúng ta hãy",
-  "x": "-(으)ㅂ시다 là lời đề nghị trang trọng: sau nguyên âm dùng ㅂ시다 (갑시다), sau patchim dùng 읍시다 (먹읍시다); gốc ㄹ thì bỏ ㄹ (만듭시다). -자 là lối thân mật, gắn vào mọi gốc (가자, 먹자). \"같이 갑시다.\" (Chúng ta cùng đi.) \"잠깐 쉽시다.\" (Nghỉ một lát nào.) \"내일 또 만나자.\" (Mai gặp lại nhé.) Không dùng -(으)ㅂ시다 với người lớn tuổi hay cấp trên; hãy nói 같이 가실래요?"
+  "x": "-(으)ㅂ시다 là lời đề nghị trang trọng: ㅂ시다 sau nguyên âm (갑시다, 합시다), 읍시다 sau phụ âm (먹읍시다); thân từ có ㄹ thì bỏ ㄹ (만들다 → 만듭시다, 쉬다 → 쉽시다). -자 mang tính thân mật và gắn được vào mọi thân từ (가자, 먹자, 공부하자). \"같이 갑시다.\" (Chúng ta cùng đi nhé.) \"잠깐 쉽시다.\" (Mình nghỉ một lát nhé.) \"내일 또 만나자.\" (Mai mình lại gặp nhau nhé.) Đừng dùng -(으)ㅂ시다 với người lớn tuổi hay cấp trên, và cũng đừng dùng -자; hãy nói 같이 가실래요? Các dạng này chỉ rủ cùng làm việc gì đó, không phải câu hỏi.",
+  "mw": [
+   "Sau phụ âm, lời đề nghị trang trọng là 읍시다, không phải ㅂ시다: 먹읍시다.",
+   "-자 và -(으)ㅂ시다 là hai đuôi câu riêng biệt; đừng ghép chúng: 공부하자 hoặc 공부합시다."
+  ],
+  "ow": {
+   "까요": "까요 hỏi 'chúng ta nhé?'; đây là đuôi câu hỏi, trong khi câu này là một lời rủ thẳng.",
+   "세요": "세요 là đuôi câu lịch sự dùng để nhờ hoặc nói; nó không có nghĩa 'hãy cùng'.",
+   "어요": "어요 là đuôi câu trần thuật lịch sự thông thường; nó không có nghĩa 'hãy cùng'.",
+   "습니다": "습니다 là đuôi trần thuật trang trọng; nó nêu sự việc chứ không rủ rê.",
+   "먹어시다": "먹어시다 không phải một dạng có thật; thân từ có phụ âm đi với 읍시다: 먹읍시다.",
+   "먹읍까요": "먹읍까요 ghép 읍 và 까요, đây không phải dạng có thật; để rủ, hãy nói 먹읍시다.",
+   "먹읍세요": "먹읍세요 không phải một dạng có thật; để rủ, hãy nói 먹읍시다.",
+   "공부하세요": "공부하세요 lịch sự bảo người nghe học; nó không rủ cùng học.",
+   "공부합니까": "공부합니까 là câu hỏi trang trọng, không phải lời rủ; câu này đề nghị cùng học.",
+   "공부합니다": "공부합니다 nêu một sự việc; nó không rủ cùng làm việc gì.",
+   "합니까": "합니까 là câu hỏi trang trọng; cuộc họp được bắt đầu bằng một lời đề nghị nên 합시다 phù hợp.",
+   "하십니까": "하십니까 là câu hỏi kính ngữ trang trọng; ở đây người nói đề nghị nên cần 합시다.",
+   "해서": "해서 nghĩa là 'và vì vậy' hoặc 'vì' và nối các mệnh đề; nó không dùng để rủ.",
+   "쉬세요": "쉬세요 lịch sự bảo người nghe nghỉ; câu này rủ cùng nghỉ nên dùng 쉽시다.",
+   "쉬읍시다": "쉬읍시다 thêm 읍 vào thân từ kết thúc bằng nguyên âm; thân từ nguyên âm đi với ㅂ시다: 쉽시다.",
+   "쉽니까": "쉽니까 là câu hỏi trang trọng ('bạn có nghỉ không?'), không phải lời rủ; cần dùng 쉽시다."
+  }
  },
  "honorific-verbs": {
   "t": "드시다 / 주무시다 / 계시다 – động từ kính ngữ",
-  "x": "Một số động từ có từ riêng để tôn kính chủ ngữ: 먹다 / 마시다 → 드시다, 자다 → 주무시다, 있다 (ở đâu) → 계시다. Nói lịch sự: 드세요, 주무세요, 계세요. \"할아버지는 방에 계세요.\" (Ông đang ở trong phòng.) \"할머니가 주무세요.\" (Bà đang ngủ.) \"많이 드세요.\" (Mời ăn nhiều vào ạ.) Tuyệt đối không dùng cho bản thân. Khi người được kính trọng 'có' cái gì, dùng 있으시다, không dùng 계시다."
+  "x": "Một số động từ có từ kính ngữ riêng dành cho chủ ngữ: 먹다 / 마시다 → 드시다, 자다 → 주무시다, 있다 (ở đâu đó) → 계시다. Trong lời nói lịch sự: 드세요, 주무세요, 계세요. \"할아버지는 방에 계세요.\" (Ông đang ở trong phòng.) \"할머니가 주무세요.\" (Bà đang ngủ.) \"많이 드세요.\" (Xin mời ăn nhiều.) Không bao giờ dùng cho chính mình. Khi người đáng kính sở hữu thứ gì, dùng 있으시다 chứ không phải 계시다. Ở thì quá khứ, thêm 시 trước 었: 드셨어요, 주무셨어요. Dạng trang trọng là 계십니다. Nếu chỉ thêm 시 vào 먹다 thì được 먹으세요, đúng ngữ pháp nhưng kém kính trọng hơn.",
+  "mw": [
+   "Với người đáng kính ở đâu đó, dùng 계세요, không dùng 있어요.",
+   "Với việc ăn, từ kính ngữ là 드세요; 먹으세요 đúng ngữ pháp nhưng kém kính trọng hơn."
+  ],
+  "ow": {
+   "있어요": "있어요 là dạng thường; với ông đáng kính đang ở đâu đó, hãy dùng 계세요.",
+   "있으세요": "있으세요 nghĩa là người đáng kính 'có' thứ gì; để nói ở một nơi, dùng 계세요.",
+   "있다": "있다 là dạng từ điển ở văn phong thường; người đáng kính ở đâu đó cần dùng 계세요.",
+   "잤어요": "잤어요 là quá khứ thông thường; với mẹ đáng kính đang ngủ, hãy dùng 주무세요.",
+   "잔다": "잔다 là dạng thân mật thông thường; nó không thể hiện sự kính trọng với mẹ, nên dùng 주무세요.",
+   "자고": "자고 là dạng nối thông thường; nó không thể hiện sự kính trọng, và câu cần 주무세요.",
+   "먹었어요": "먹었어요 là quá khứ thông thường; khi hỏi thầy cô, hãy dùng kính ngữ 드셨어요.",
+   "먹었어": "먹었어 là quá khứ thân mật; quá suồng sã với thầy cô, người cần được nói 드셨어요.",
+   "먹겠어요": "먹겠어요 diễn tả ý định hoặc phỏng đoán và không kính trọng; với thầy cô hãy nói 드셨어요.",
+   "마셔": "마셔 là dạng thân mật của 마시다; với bà hãy dùng kính ngữ 드세요.",
+   "먹어": "먹어 là dạng thân mật của 먹다; với người đáng kính hãy dùng 드세요.",
+   "먹어요": "먹어요 là dạng lịch sự thông thường; với người đáng kính hãy dùng kính ngữ 드세요.",
+   "자요": "자요 là dạng lịch sự thông thường; với bố đáng kính hãy dùng 주무셨어요 (kính ngữ quá khứ).",
+   "주무세요": "주무세요 là kính ngữ hiện tại; đêm qua là quá khứ nên cần 주무셨어요.",
+   "계셨습니다": "계셨습니다 là kính ngữ quá khứ của 있다; câu nói 'bây giờ đang ở văn phòng' nên cần 계십니다.",
+   "있습니다": "있습니다 là dạng thường trang trọng; với giám đốc công ty hãy dùng kính ngữ 계십니다.",
+   "있으십니다": "있으십니다 nghĩa là người đáng kính có thứ gì; để nói đang ở văn phòng, dùng 계십니다."
+  }
  },
  "humble-deurida": {
   "t": "드리다 / 께 – cho, biếu (khiêm nhường)",
-  "x": "Khi đưa cái gì cho người đáng kính, dùng 드리다 thay cho 주다 và 께 thay cho 에게 / 한테. Cách này hạ mình để tôn người nhận: \"할머니께 선물을 드렸어요.\" (Tôi đã biếu bà món quà.) \"선생님께 말씀드렸어요.\" (Tôi đã thưa với thầy cô.) \"차 한 잔 드릴게요.\" (Để tôi mời một tách trà.) Đừng nhầm 드리다 (biếu, khiêm nhường) với 드시다 (ăn uống, kính ngữ). Khi người đáng kính cho mình thì nói 주시다."
+  "x": "Khi đưa thứ gì cho người đáng kính, dùng 드리다 thay cho 주다 và 께 thay cho 에게 / 한테. Cách này hạ thấp người cho và tôn người nhận: \"할머니께 선물을 드렸어요.\" (Tôi đã tặng bà một món quà.) \"선생님께 말씀드렸어요.\" (Tôi đã thưa với thầy.) \"차 한 잔 드릴게요.\" (Tôi mời bạn một tách trà nhé.) Nó cũng gắn được vào động từ bổ trợ: 도와 드릴까요? (Tôi giúp bạn nhé?) Đừng nhầm 드리다 (cho, khiêm nhường) với 드시다 (ăn hoặc uống, kính ngữ). Khi người đáng kính cho bạn, hãy nói 주시다.",
+  "mw": [
+   "Với người đáng kính dùng 께 và 드리다: 할머니께 드렸어요, không phải 할머니에게 줬어요.",
+   "드리다 dùng cho hành động của bạn hướng tới họ; 주셨어요 sẽ biến họ thành người cho."
+  ],
+  "ow": {
+   "주셨어요": "주셨어요 là kính ngữ của 주다 và nghĩa là người đáng kính đã cho; ở đây bạn là người cho, nên dùng 드렸어요.",
+   "줬다": "줬다 là quá khứ thông thường của 주다; với bà cần dùng 드렸어요 khiêm nhường.",
+   "줬어요": "줬어요 là quá khứ lịch sự của 주다; với người đáng kính cần dùng 드렸어요 khiêm nhường.",
+   "에게": "에게 là trợ từ thông thường chỉ người nhận; với thầy cô hoặc bố mẹ hãy dùng kính ngữ 께.",
+   "에서": "에서 chỉ nơi chốn hoặc nguồn gốc; nó không đánh dấu người bạn chào hỏi, điều cần đến 께.",
+   "한테": "한테 là trợ từ thân mật chỉ người nhận; với người đáng kính hãy dùng 께.",
+   "줄게요": "줄게요 hứa cho ở văn phong thường; với người đáng kính hãy dùng 드릴게요.",
+   "주세요": "주세요 nhờ người nghe cho; ở đây bạn đề nghị giúp, nên dùng 드릴게요.",
+   "드리셨어요": "드리셨어요 trộn 드리다 khiêm nhường với 시 kính ngữ; bạn không thể tôn vinh chính mình, nên dùng 드렸어요.",
+   "께서": "께서 là trợ từ chủ ngữ kính ngữ; ở đây bố mẹ là người nhận cuộc gọi, nên cần 께.",
+   "를": "를 là trợ từ tân ngữ; bố mẹ là người nhận cuộc gọi, nên cần kính ngữ 께.",
+   "주실까요": "주실까요 hỏi liệu người đáng kính có cho không; bạn đề nghị xách túi, nên dùng 드릴까요.",
+   "줄래": "줄래 là câu hỏi thân mật 'bạn cho nhé?'; với giáo sư, bạn là người đề nghị nên dùng 드릴까요."
+  }
  },
  "informal-banmal": {
   "t": "반말 – lối nói suồng sã",
-  "x": "반말 thường chỉ cần bỏ 요 khỏi dạng lịch sự: 먹어요 → 먹어, 가요 → 가. 이에요 / 예요 thành 이야 / 야, và 저 thành 나. Dùng với bạn thân cùng tuổi, người ít tuổi hơn và trẻ con: \"밥 먹어?\" (Đang ăn cơm à?) \"이건 내 가방이야.\" (Đây là cặp của tớ.) \"내일 보자.\" (Mai gặp nhé.) Tiếng 'ừ' thân mật là 응, không phải 네. Nói 반말 với người lạ hoặc người lớn tuổi hơn khi chưa được đồng ý bị xem là vô lễ."
+  "x": "반말 thường chỉ bỏ 요 khỏi dạng lịch sự: 먹어요 → 먹어, 가요 → 가. 이에요 / 예요 thành 이야 / 야, và 저 thành 나. Dùng với bạn thân cùng tuổi, người nhỏ tuổi hơn và trẻ em: \"밥 먹어?\" (Cậu ăn cơm chưa?) \"이건 내 가방이야.\" (Đây là cặp của tớ.) \"내일 보자.\" (Mai gặp nhé.) 'Vâng' thân mật là 응, không phải 네. Dùng 반말 với người lạ hoặc người lớn tuổi khi chưa được đồng ý nghe rất thất lễ. Nhiều người hỏi trước 말 놓아도 돼요?, nên hãy hỏi trước khi chuyển. Câu mệnh lệnh cũng bỏ 요: 앉아, 와, 해. Các từ khiêm nhường 저 và 제 nhường chỗ cho 나 và 내.",
+  "mw": [
+   "반말 bỏ 요 lịch sự: 밥 먹어?, không phải 밥 먹어요?.",
+   "Trong 반말, 'của tôi' là 내, không phải 제 khiêm nhường: 내 가방이야."
+  ],
+  "ow": {
+   "세요": "세요 là đuôi kính ngữ lịch sự; 반말 với bạn bỏ nó và dùng dạng -어 trơn.",
+   "습니까": "습니까 là câu hỏi lịch sự trang trọng; 반말 dùng dạng -어 trơn.",
+   "요": "요 là đuôi lịch sự mà 반말 bỏ đi; câu cần đuôi động từ trơn.",
+   "옵니다": "옵니다 là câu trần thuật trang trọng; nói thân mật với em nhỏ cần dạng trơn 와.",
+   "오세요": "오세요 là lời nhờ kính ngữ lịch sự; với em nhỏ hãy dùng dạng trơn 와.",
+   "오십시오": "오십시오 là lời nhờ rất trang trọng; với em nhỏ hãy dùng dạng trơn 와.",
+   "갑니다": "갑니다 là câu trần thuật trang trọng; câu thân mật dùng dạng trơn 가.",
+   "가세요": "가세요 là dạng kính ngữ lịch sự; câu thân mật dùng dạng trơn 가.",
+   "가십시오": "가십시오 là lời nhờ rất trang trọng; câu thân mật dùng dạng trơn 가.",
+   "해요": "해요 là dạng lịch sự; 반말 bỏ 요 và dùng dạng trơn 해.",
+   "하세요": "하세요 là dạng kính ngữ lịch sự; với bạn hãy dùng dạng trơn 해.",
+   "합니까": "합니까 là câu hỏi trang trọng; với bạn hãy dùng dạng trơn 해.",
+   "앉아요": "앉아요 là dạng lịch sự; với em nhỏ, 반말 dùng dạng trơn 앉아.",
+   "앉으십시오": "앉으십시오 là lời nhờ rất trang trọng; với em nhỏ hãy dùng dạng trơn 앉아.",
+   "앉으세요": "앉으세요 là lời nhờ kính ngữ lịch sự; với em nhỏ hãy dùng dạng trơn 앉아.",
+   "먹습니다": "먹습니다 là câu trần thuật trang trọng; với bạn thân, 반말 dùng dạng trơn 먹어.",
+   "먹어요": "먹어요 là dạng lịch sự; với bạn thân, 반말 bỏ 요 và dùng dạng trơn 먹어.",
+   "드세요": "드세요 là lời mời kính ngữ dành cho người khác ăn; người nói đang nói về bữa ăn của mình, nên dùng 먹어."
+  }
  },
  "request-julrae": {
   "t": "-아 / -어 줄래요? – ...giúp được không?",
-  "x": "Chia dạng -아 / -어 rồi thêm 줄래요, hỏi người nghe có sẵn lòng làm giúp không: 닫아 줄래요, 도와 줄래요, 해 줄래요. \"문 좀 닫아 줄래요?\" (Bạn đóng cửa giúp mình được không?) \"이것 좀 도와 줄래요?\" (Giúp mình việc này nhé?) Cách nói thân thiện, lịch sự vừa phải, hợp với người bằng hoặc kém tuổi. Với người lớn hay khách hàng thì dùng -아 / -어 주시겠어요 cho cung kính hơn. Thêm 좀 để lời nhờ nhẹ nhàng."
+  "x": "Tạo dạng -아 / -어 rồi thêm 줄래요 để hỏi xem người nghe có sẵn lòng làm giúp bạn không: 닫아 줄래요, 도와 줄래요, 해 줄래요. \"문 좀 닫아 줄래요?\" (Bạn đóng giúp tôi cái cửa được không?) \"이것 좀 도와 줄래요?\" (Bạn giúp tôi việc này được không?) Cách nói này thân thiện và lịch sự, hợp với người bằng tuổi hoặc nhỏ tuổi hơn. Với bạn thân hãy bỏ 요 và nói 줄래: \"전화 좀 받아 줄래?\" (Cậu nghe giúp tớ cuộc điện thoại nhé?) Với người lớn tuổi hoặc khách hàng, dùng -아 / -어 주시겠어요, kính trọng hơn. Thêm 좀 làm câu mềm hơn. Câu lên giọng ở cuối vì là câu hỏi.",
+  "mw": [
+   "Đừng ghép 주세요 và 줄래요; chọn một đuôi câu: 닫아 줄래요?",
+   "줄게요 là đề nghị làm giúp người khác; để nhờ họ, dùng 줄래요."
+  ],
+  "ow": {
+   "주세": "주세 chỉ là một phần của 주세요; để hỏi sự sẵn lòng, đuôi câu cần là 줄래요.",
+   "줄게요": "줄게요 nghĩa là 'tôi sẽ làm giúp bạn'; nhờ người khác cần dùng 줄래요.",
+   "줘서요": "줘서요 nêu lý do ('vì tôi đã cho'); nó không dùng để nhờ vả.",
+   "주러요": "주러요 không phải đuôi câu có thật; dạng nhờ vả là 줄래요.",
+   "줘서": "줘서 nghĩa là 'vì đã cho'; đây là mệnh đề lý do chứ không phải lời nhờ.",
+   "주러": "주러 nghĩa là 'để cho'; nó nêu mục đích chứ không phải lời nhờ, nên cần 줄래요.",
+   "줄게": "줄게 nghĩa là 'tớ sẽ làm giúp' trong khẩu ngữ; nhờ người khác cần dùng 줄래."
+  }
  },
  "soft-neunde": {
   "t": "-는데요 / -(으)ㄴ데요 – đuôi làm mềm câu",
-  "x": "Động từ, 있다, 없다 và dạng quá khứ dùng 는데요; tính từ dùng ㄴ데요 hoặc 은데요; danh từ dùng 인데요. Đuôi này để ngỏ câu, đưa bối cảnh và chờ phản ứng, nhờ đó lời từ chối hay thông tin nghe nhẹ hơn: \"지금 바쁜데요.\" (Giờ tôi đang bận ạ...) \"저는 잘 모르는데요.\" (Tôi cũng không rõ lắm...) \"여보세요, 민수 씨 있는데요.\" (A lô, anh Minsu có ở đây ạ, nhưng...) Không viết 바쁘는데요 vì 바쁘다 là tính từ."
+  "x": "Động từ, 있다, 없다 và dạng quá khứ đi với 는데요; tính từ đi với ㄴ데요 hoặc 은데요; danh từ đi với 인데요. Đuôi câu này để câu bỏ ngỏ, cung cấp bối cảnh và chờ phản ứng, nên lời từ chối hay sự thật nghe nhẹ nhàng: \"지금 바쁜데요.\" (Bây giờ tôi đang bận ạ...) \"저는 잘 모르는데요.\" (Tôi không rõ lắm ạ...) \"여보세요, 민수 씨 있는데요.\" (A lô, anh Minsu có ở đây ạ...) Đừng viết 바쁘는데요: 바쁘다 là tính từ. Ngữ điệu rất quan trọng: giọng hơi lên sẽ mời người nghe đáp lại, và đuôi câu này thường dùng để mở đầu cuộc trò chuyện.",
+  "mw": [
+   "바쁘다 là tính từ nên đi với ㄴ데요: 바쁜데요, không phải 바쁘는데요.",
+   "Động từ đi với 는데요 đầy đủ 는: 오는데요, không phải 온데요."
+  ],
+  "ow": {
+   "서": "서 nêu lý do khi gắn vào một số thân từ (-아서); đuôi câu làm mềm ở đây là 데요.",
+   "다": "다 là đuôi trần thuật trơn; câu được bỏ ngỏ nhờ đuôi làm mềm 데요.",
+   "요": "요 một mình chỉ làm câu lịch sự, không thêm sắc thái làm mềm; 데요 mới có.",
+   "게": "게 biến tính từ thành phó từ; đuôi bỏ ngỏ, làm mềm ở đây là 데요.",
+   "데다": "데다 không phải đuôi câu có thật sau thân tính từ; đuôi làm mềm là 데요.",
+   "데도": "데도 nghĩa là 'dù' và nối hai mệnh đề; đuôi làm mềm là 데요.",
+   "데서": "데서 nghĩa là 'ở nơi' (ví dụ 가는 데서); đuôi làm mềm là 데요."
+  }
  },
  "surprise-neyo": {
   "t": "-네요 – cảm thán khi nhận ra",
-  "x": "Thêm 네요 vào gốc khi bạn vừa nhận ra điều gì và bày tỏ cảm nhận. Gốc có ㄹ thì bỏ ㄹ (멀다 → 머네요); quá khứ là -았네요 / -었네요. \"한국어를 잘하시네요.\" (Ồ, bạn nói tiếng Hàn giỏi quá!) \"밖에 눈이 오네요.\" (Ngoài trời đang có tuyết kìa.) \"벌써 열두 시네요.\" (Đã mười hai giờ rồi cơ à.) Chỉ dùng cho điều mình cảm nhận ngay lúc này, không dùng cho chuyện đã biết từ lâu hay kế hoạch của bản thân."
+  "x": "Thêm 네요 vào bất kỳ thân từ nào khi bạn vừa nhận ra điều gì đó và phản ứng với nó. Thân từ có ㄹ thì bỏ ㄹ (멀다 → 머네요); quá khứ là -았네요 / -었네요, với cách rút gọn thông thường (크다 → 컸네요). \"한국어를 잘하시네요.\" (Ồ, bạn nói tiếng Hàn giỏi quá!) \"밖에 눈이 오네요.\" (Nhìn kìa, tuyết đang rơi.) \"벌써 열두 시네요.\" (Đã mười hai giờ rồi.) Dùng cho điều bạn đang trải nghiệm ngay lúc này, không dùng cho điều đã biết từ lâu, cũng không dùng cho kế hoạch của chính mình. Giọng điệu ấm áp, thường thể hiện sự ngưỡng mộ hay hơi ngạc nhiên. Thân từ không cần thêm 다 hay 어: 덥네요, 맛있네요.",
+  "mw": [
+   "네요 gắn thẳng vào thân từ; đừng thêm 다 hay 어: 좋네요, không phải 좋다요.",
+   "Quá khứ là dạng rút gọn 컸네요, không phải 크었네요."
+  ],
+  "ow": {
+   "습니다": "습니다 là câu trần thuật trang trọng nêu sự thật; nó không mang sắc thái vừa nhận ra điều gì.",
+   "다요": "다요 không phải đuôi câu có thật; đuôi diễn tả sự nhận ra 네요 gắn thẳng vào thân từ.",
+   "어서": "어서 nêu lý do ('vì'); nó không diễn tả việc nhận ra điều gì.",
+   "아서": "아서 nêu lý do ('vì'); nó không diễn tả việc nhận ra điều gì.",
+   "어요": "어요 là câu trần thuật lịch sự thông thường; nó không mang sắc thái vừa nhận ra điều gì.",
+   "덥다요": "덥다요 không phải đuôi câu có thật; đuôi diễn tả sự nhận ra gắn thẳng vào thân từ: 덥네요.",
+   "덥아요": "덥아요 bỏ qua quy tắc bất quy tắc ㅂ; 덥다 thành 더워요, và để nói vừa nhận ra thì cần 덥네요.",
+   "덥어요": "덥어요 bỏ qua quy tắc bất quy tắc ㅂ; 덥다 thành 더워요, và để nói vừa nhận ra thì cần 덥네요.",
+   "오다요": "오다요 không phải đuôi câu có thật; đuôi diễn tả sự nhận ra 네요 gắn thẳng vào thân từ: 오네요.",
+   "오아요": "오아요 không phải dạng rút gọn có thật; 오다 thành 와요, và để nói vừa nhận ra thì cần 오네요.",
+   "컸다요": "컸다요 không phải đuôi câu có thật; dạng quá khứ diễn tả sự nhận ra là 컸네요.",
+   "컸아요": "컸아요 không phải dạng có thật; dạng quá khứ diễn tả sự nhận ra là 컸네요.",
+   "크었네요": "크었네요 bỏ qua cách rút gọn của 크 + 었; dạng đúng là 컸네요.",
+   "맛있으네요": "맛있으네요 thêm 으 ở chỗ không cần; 네요 gắn thẳng vào thân từ: 맛있네요.",
+   "맛있다요": "맛있다요 không phải đuôi câu có thật; đuôi diễn tả sự nhận ra là 맛있네요.",
+   "맛있아요": "맛있아요 không phải dạng có thật; 맛있다 đi với 어요, và để nói vừa nhận ra thì cần 맛있네요."
+  }
  },
  "guess-l-geot-gata": {
   "t": "-(으)ㄹ 것 같아요 – có lẽ, chắc là",

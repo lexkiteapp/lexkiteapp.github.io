@@ -1320,43 +1320,221 @@
  },
  "only-man": {
   "t": "만 – sadece",
-  "x": "Sınırlamak için isme 만 ekleyin; tek biçimlidir. Çoğunlukla 이 / 가 ve 을 / 를'nin yerini alır, 에 veya 에서'den sonra gelir: \"저는 물만 마셔요.\" (Sadece su içerim.) \"한 시간만 기다려 주세요.\" (Lütfen sadece bir saat bekleyin.) \"주말에만 요리해요.\" (Yalnız hafta sonu yemek yaparım.) Fiil olumlu kalır. 밖에 aynı anlamdadır ama olumsuz fiil ister ve 'yetersiz' sezdirir: \"물밖에 없어요.\" (Sudan başka bir şey yok.)"
+  "x": "Bir ismi sınırlamak için ona 만 ekleyin; tek biçimi vardır ve ünsüzden sonra değişmez. Çoğu konuşmada 이 / 가 ve 을 / 를 yerine geçer, ama 에 veya 에서 yerine geçmez, onları izler: \"저는 물만 마셔요.\" (Sadece su içiyorum.) \"한 시간만 기다려 주세요.\" (Lütfen sadece bir saat bekleyin.) \"주말에만 요리해요.\" (Sadece hafta sonları yemek yapıyorum.) Fiil olumlu kalır. Aynı anlama gelen ama olumsuz fiil isteyen ve 'yetersiz' izlenimi veren 밖에 ile karşılaştırın: \"물밖에 없어요.\" (Sudan başka bir şey yok.) 만 bir sayıdan sonra da gelebilir: \"한 번만 더 해요.\" (Bir kez daha deneyeyim.)",
+  "mw": [
+   "만 özne veya nesne ekinin yerine geçer, bu yüzden onu tutmayın: 물이만 değil, 물만.",
+   "만 에'yi izler, onun yerine geçmez: 주말만에 değil, 주말에만."
+  ],
+  "ow": {
+   "에": "에 zamanı veya yeri belirtir ama 'sadece' anlamına gelmez; cümlede sınırlayan 만 eki gerekir.",
+   "이": "이 bir özne ekidir; ismi 'sadece' diye sınırlayamaz, bunu 만 yapar.",
+   "에서": "에서 eylemin nerede olduğunu belirtir; 'sadece' anlamına gelmez, bu yüzden 만 gerekir.",
+   "을": "을 bir nesne ekidir; nesneyi işaretler, 'sadece' anlamına gelmez. 만 gerekir.",
+   "를": "를 bir nesne ekidir; nesneyi işaretler, 'sadece' anlamına gelmez. 만 gerekir.",
+   "로": "로 yönü, aracı veya gereci belirtir; 'sadece' anlamını veremez, bunun için 만 gerekir.",
+   "에게": "에게 alan kişiyi belirtir; 'sadece' anlamına gelmez, bu yüzden 만 gerekir."
+  }
  },
  "every-mada": {
   "t": "마다 – her",
-  "x": "'Her' anlamı için, son ünsüz olsun olmasın isme 마다 ekleyin: \"날마다 운동해요.\" (Her gün spor yaparım.) \"주말마다 부모님께 전화해요.\" (Her hafta sonu ailemi ararım.) \"사람마다 생각이 달라요.\" (Herkes farklı düşünür.) 날마다 매일'e yakındır. 매 ile başlayan sözcüklere ayrıca 마다 eklemeyin: 매주 veya 주마다, 매주마다 değil. Zaman sözcüklerinden sonra 에'nin yerini alır; bazı öbeklerde 에 ardından gelebilir."
+  "x": "Ünsüzle bitsin bitmesin bir isme 마다 ekleyerek 'her' veya 'her biri' anlamı verin: \"날마다 운동해요.\" (Her gün spor yapıyorum.) \"주말마다 부모님께 전화해요.\" (Her hafta sonu anne babamı arıyorum.) \"사람마다 생각이 달라요.\" (Her insan farklı düşünür.) Günün bir vaktinden ya da bir aralıktan sonra düzenli tekrar bildirir: \"이 버스는 십 분마다 와요.\" (Bu otobüs on dakikada bir gelir.) 날마다 anlamca 매일'e yakındır. 매 sözcükleriyle ayrıca 마다 eklemeyin: 매주 veya 주마다deyin, 매주마다 demeyin. Zaman sözcüklerinden sonra 에 yerine geçer, ancak bazı kalıplarda 에 de gelebilir.",
+  "mw": [
+   "마다 ve 매 ikisi de 'her' demektir; yalnızca birini kullanın: 매주 veya 주마다, 매주마다 değil.",
+   "마다 doğrudan isme eklenir, özne eki almaz: 사람이마다 değil, 사람마다."
+  ],
+  "ow": {
+   "도": "도 'da/de' anlamına gelir; bir öğe ekler ama 'her' demez, bunun için 마다 gerekir.",
+   "만": "만 'sadece' anlamına gelir; ismi sınırlar, 'her' demez. 'Her' için 마다 gerekir.",
+   "부터": "부터 bir başlangıç noktasını belirtir ('-den'); eylemi her seferinde tekrarlamaz, bu yüzden 마다 gerekir.",
+   "까지": "까지 'e kadar' demektir; bir bitiş noktası belirtir, 'her' anlamı vermez. 마다 gerekir.",
+   "을": "을 bir nesne ekidir; ismi 'her' anlamına çeviremez, bunun için 마다 gerekir.",
+   "에게": "에게 alan kişiyi belirtir; 'her' anlamına gelmez, bu yüzden 마다 gerekir.",
+   "에서": "에서 eylemin nerede olduğunu belirtir; 'her' anlamına gelmez, bu yüzden 마다 gerekir.",
+   "한테": "한테 konuşma dilinde alan kişiyi belirtir; 'her' anlamına gelmez, bu yüzden 마다 gerekir.",
+   "보다": "보다 karşılaştırmada 'den daha' demektir; 'her' anlamına gelmez, bu yüzden 마다 gerekir."
+  }
  },
  "like-cheoreom": {
   "t": "처럼 / 같이 – gibi",
-  "x": "Tavır veya görünüş karşılaştırmak için isme 처럼 veya 같이 ekleyin; ikisi de tek biçimlidir: \"엄마처럼 요리하고 싶어요.\" (Annem gibi yemek yapmak istiyorum.) \"눈같이 하얘요.\" (Kar gibi beyaz.) \"가수처럼 노래해요.\" (Şarkıcı gibi söylüyorsun.) İsimle bitişik yazılan 같이 ektir; ayrı yazılınca 'birlikte' demektir: \"친구와 같이 가요.\" (Arkadaşımla birlikte gidiyorum.) İsimden önce 같은 kullanılır: 가수 같은 목소리."
+  "x": "Tarz veya görünüşü karşılaştırmak için isme 처럼 ya da 같이 ekleyin; ikisinin de tek biçimi vardır ve ünsüze göre değişmez: \"엄마처럼 요리하고 싶어요.\" (Annem gibi yemek yapmak istiyorum.) \"눈같이 하얘요.\" (Kar gibi beyaz.) \"가수처럼 노래해요.\" (Bir şarkıcı gibi şarkı söylüyorsunuz.) İsimle bitişik yazıldığında 같이 bir ektir; ayrı yazılırsa 'birlikte' anlamına gelir: \"친구와 같이 가요.\" (Bir arkadaşla birlikte gidiyorum.) İsimden önce 같은 kullanılır: 가수 같은 목소리. 처럼 ve 같이 eylemin nasıl yapıldığını anlatır, bu yüzden arkasından fiil veya sıfat gelir.",
+  "mw": [
+   "처럼 isme bitişik tek sözcüktür, ortasına nezaket eki 요 girmez: 엄마처럼 요리하고, 엄마처럼요 요리하고 değil.",
+   "Fiilden önce 처럼 veya 같이 zarfı kullanılır; 같은 yalnızca ismi nitelemek içindir: 가수처럼 노래해요."
+  ],
+  "ow": {
+   "를": "를 bir nesne ekidir; üzerinde işlem yapılanı işaretler, 'gibi' anlamına gelmez. 처럼 gerekir.",
+   "에서": "에서 eylemin nerede olduğunu belirtir; 'gibi' anlamına gelmez, bu yüzden 처럼 veya 같이 gerekir.",
+   "에": "에 zamanı veya yeri belirtir; 'gibi' anlamına gelmez, bu yüzden 처럼 veya 같이 gerekir.",
+   "처럼요": "처럼요 cümlenin ortasına nezaket eki 요 ekler; 처럼 eki doğrudan fiile bağlanmalıdır.",
+   "까지": "까지 'e kadar' demektir; şeyleri karşılaştırmaz, bu yüzden 처럼 veya 같이 gerekir.",
+   "의": "의 bir iyelik ekidir ('-nin'); 'gibi' anlamına gelmez, bu yüzden 처럼 veya 같이 gerekir.",
+   "부터": "부터 'den itibaren' demektir; şeyleri karşılaştırmaz, bu yüzden 처럼 veya 같이 gerekir.",
+   "같은": "같은 bir ismi niteler ('benzer'); fiil veya sıfattan önce zarf biçimi 처럼 ya da 같이 gerekir."
+  }
  },
  "lets-biida": {
   "t": "-(으)ㅂ시다 / -자 – haydi",
-  "x": "-(으)ㅂ시다 resmi bir öneridir: ünlüden sonra ㅂ시다 (갑시다), ünsüzden sonra 읍시다 (먹읍시다); ㄹ kökleri ㄹ'yi düşürür (만듭시다). -자 samimidir, her köke gelir (가자, 먹자). \"같이 갑시다.\" (Birlikte gidelim.) \"잠깐 쉽시다.\" (Biraz dinlenelim.) \"내일 또 만나자.\" (Yarın yine buluşalım.) Büyüklere veya üstlere -(으)ㅂ시다 demeyin; yerine 같이 가실래요? deyin."
+  "x": "-(으)ㅂ시다 resmî bir öneridir: ünlüden sonra ㅂ시다 (갑시다, 합시다), ünsüzden sonra 읍시다 (먹읍시다); ㄹ ile biten gövdeler ㄹ'yi düşürür (만들다 → 만듭시다, 쉬다 → 쉽시다). -자 samimidir ve her gövdeye gelir (가자, 먹자, 공부하자). \"같이 갑시다.\" (Birlikte gidelim.) \"잠깐 쉽시다.\" (Biraz dinlenelim.) \"내일 또 만나자.\" (Yarın yine buluşalım.) -(으)ㅂ시다'yı büyüklere ya da üstlere söylemeyin, -자'yı da kullanmayın; bunun yerine 같이 가실래요? deyin. Bu biçimler yalnızca birlikte bir şey yapmayı önerir; soru değildir.",
+  "mw": [
+   "Ünsüzden sonra resmî öneri 읍시다'dır, ㅂ시다 değil: 먹읍시다.",
+   "-자 ve -(으)ㅂ시다 ayrı iki ektir; birleştirmeyin: 공부하자 veya 공부합시다."
+  ],
+  "ow": {
+   "까요": "까요 'yapalım mı?' diye sorar; bir soru ekidir, oysa cümle düz bir öneridir.",
+   "세요": "세요 nazik rica ya da bildirme ekidir; 'yapalım' anlamına gelmez.",
+   "어요": "어요 sade nazik bildirme ekidir; 'yapalım' anlamına gelmez.",
+   "습니다": "습니다 resmî bildirme ekidir; bir olguyu söyler, öneri sunmaz.",
+   "먹어시다": "먹어시다 gerçek bir biçim değildir; ünsüzle biten gövde 읍시다 alır: 먹읍시다.",
+   "먹읍까요": "먹읍까요 읍 ile 까요'yu birleştirir, gerçek bir biçim değildir; öneri için 먹읍시다 deyin.",
+   "먹읍세요": "먹읍세요 gerçek bir biçim değildir; öneri için 먹읍시다 deyin.",
+   "공부하세요": "공부하세요 dinleyiciden nazikçe ders çalışmasını ister; birlikte çalışmayı önermez.",
+   "공부합니까": "공부합니까 resmî bir sorudur, öneri değildir; cümle birlikte çalışmayı önerir.",
+   "공부합니다": "공부합니다 bir olguyu bildirir; birlikte bir şey yapmayı önermez.",
+   "합니까": "합니까 resmî bir sorudur; toplantı bir öneriyle başlatılıyor, bu yüzden 합시다 uygundur.",
+   "하십니까": "하십니까 resmî saygı bildiren bir sorudur; burada konuşan öneri sunuyor, bu yüzden 합시다 gerekir.",
+   "해서": "해서 've bu yüzden' ya da 'çünkü' demektir ve cümleleri bağlar; öneri sunmaz.",
+   "쉬세요": "쉬세요 dinleyiciye nazikçe dinlenmesini söyler; cümle birlikte dinlenmeyi önerir, bu yüzden 쉽시다.",
+   "쉬읍시다": "쉬읍시다 ünlüyle biten gövdeye 읍 ekler; ünlüyle biten gövde ㅂ시다 alır: 쉽시다.",
+   "쉽니까": "쉽니까 resmî bir sorudur ('dinleniyor musunuz?'), öneri değildir; 쉽시다 gerekir."
+  }
  },
  "honorific-verbs": {
   "t": "드시다 / 주무시다 / 계시다 – saygı fiilleri",
-  "x": "Bazı fiillerin özneye saygı için ayrı sözcüğü vardır: 먹다 / 마시다 → 드시다, 자다 → 주무시다, 있다 (bir yerde olmak) → 계시다. Kibar konuşmada: 드세요, 주무세요, 계세요. \"할아버지는 방에 계세요.\" (Dedem odasında.) \"할머니가 주무세요.\" (Ninem uyuyor.) \"많이 드세요.\" (Bol bol yiyin, afiyet olsun.) Kendiniz için kullanmayın. Saygı duyulan biri bir şeye sahipse 계시다 değil 있으시다 denir."
+  "x": "Bazı fiillerin özne için saygılı ayrı bir sözcüğü vardır: 먹다 / 마시다 → 드시다, 자다 → 주무시다, 있다 (bir yerde olmak) → 계시다. Nazik konuşmada: 드세요, 주무세요, 계세요. \"할아버지는 방에 계세요.\" (Büyükbaba odasında.) \"할머니가 주무세요.\" (Büyükannem uyuyor.) \"많이 드세요.\" (Lütfen bol bol yiyin.) Bunları asla kendiniz için kullanmayın. Saygı duyulan birinin bir şeyi olduğunda 계시다 değil, 있으시다 denir. Geçmiş zamanda 었'den önce 시 eklenir: 드셨어요, 주무셨어요. Resmî biçim 계십니다'tir. 먹다'ya yalnızca 시 eklerseniz 먹으세요 olur; dil bilgisi doğrudur ama daha az saygılı duyulur.",
+  "mw": [
+   "Bir yerde bulunan saygın biri için 있어요 değil, 계세요 kullanın.",
+   "Yemek için saygılı sözcük 드세요'dur; 먹으세요 dil bilgisi açısından doğrudur ama daha az saygılıdır."
+  ],
+  "ow": {
+   "있어요": "있어요 sade biçimdir; bir yerde bulunan saygın büyükbaba için 계세요 kullanın.",
+   "있으세요": "있으세요 saygın birinin bir şeyi 'olduğu' anlamına gelir; bir yerde bulunmak için 계세요 kullanılır.",
+   "있다": "있다 sade düzeyde sözlük biçimidir; bir yerde bulunan saygın biri için 계세요 gerekir.",
+   "잤어요": "잤어요 sade geçmiş zamandır; şu an uyuyan saygın annen için 주무세요 kullan.",
+   "잔다": "잔다 sade, samimi biçimdir; annene saygı göstermez, bu yüzden 주무세요 kullanılır.",
+   "자고": "자고 sade bağlama biçimidir; saygı göstermez, cümlede 주무세요 gerekir.",
+   "먹었어요": "먹었어요 sade geçmiş zamandır; öğretmene sorarken saygılı 드셨어요 kullanın.",
+   "먹었어": "먹었어 samimi geçmiş zamandır; öğretmen için fazla sadedir, 드셨어요 gerekir.",
+   "먹겠어요": "먹겠어요 irade ya da tahmin bildirir ve saygılı değildir; öğretmene 드셨어요 deyin.",
+   "마셔": "마셔 마시다'nın samimi biçimidir; büyükanneye saygılı 드세요 deyin.",
+   "먹어": "먹어 먹다'nın samimi biçimidir; saygın biri için 드세요 kullanın.",
+   "먹어요": "먹어요 sade nazik biçimdir; saygın biri için saygılı 드세요 kullanın.",
+   "자요": "자요 sade nazik biçimdir; saygın babanız için 주무셨어요 (geçmiş saygılı) kullanın.",
+   "주무세요": "주무세요 şimdiki zaman saygılı biçimidir; dün gece geçmiştir, bu yüzden 주무셨어요 gerekir.",
+   "계셨습니다": "계셨습니다 있다'nın geçmiş saygılı biçimidir; cümle 'şimdi ofiste' diyor, bu yüzden 계십니다 gerekir.",
+   "있습니다": "있습니다 resmî sade biçimdir; şirket başkanı için saygılı 계십니다 kullanın.",
+   "있으십니다": "있으십니다 saygın kişinin bir şeyi olduğu anlamına gelir; ofiste bulunmak için 계십니다 kullanılır."
+  }
  },
  "humble-deurida": {
   "t": "드리다 / 께 – alçakgönüllü verme",
-  "x": "Saygı duyulan birine bir şey verirken 주다 yerine 드리다, 에게 / 한테 yerine 께 kullanılır. Bu vereni alçaltır, alanı yüceltir: \"할머니께 선물을 드렸어요.\" (Nineme hediye verdim.) \"선생님께 말씀드렸어요.\" (Öğretmenime söyledim.) \"차 한 잔 드릴게요.\" (Size bir fincan çay vereyim.) 드리다 (verme, alçakgönüllü) ile 드시다 (yeme içme, saygı) karıştırılmamalı. Saygın kişi size verirse 주시다 denir."
+  "x": "Saygı duyulan birine bir şey verirken 주다 yerine 드리다, 에게 / 한테 yerine 께 kullanın. Bu, verenin kendini alçaltması ve alanı yüceltmesidir: \"할머니께 선물을 드렸어요.\" (Büyükanneme hediye verdim.) \"선생님께 말씀드렸어요.\" (Öğretmenime söyledim.) \"차 한 잔 드릴게요.\" (Size bir fincan çay getireyim.) Yardımcı fiillere de eklenir: 도와 드릴까요? (Size yardım edeyim mi?) Alçakgönüllü 드리다 (vermek) ile saygılı 드시다 (yemek ya da içmek) karıştırılmamalıdır. Saygın biri size bir şey verdiğinde 주시다 denir.",
+  "mw": [
+   "Saygın biri için 께 ve 드리다 kullanın: 할머니께 드렸어요, 할머니에게 줬어요 değil.",
+   "드리다 sizin ona yönelik eyleminiz içindir; 주셨어요 onu veren yapar."
+  ],
+  "ow": {
+   "주셨어요": "주셨어요 주다'nın saygılı biçimidir ve saygın kişinin verdiği anlamına gelir; burada veren sizsiniz, bu yüzden 드렸어요.",
+   "줬다": "줬다 주다'nın sade geçmiş zamanıdır; büyükanneye alçakgönüllü 드렸어요 gerekir.",
+   "줬어요": "줬어요 주다'nın nazik geçmiş zamanıdır; saygın birine alçakgönüllü 드렸어요 gerekir.",
+   "에게": "에게 alan için sade ektir; öğretmen ya da ebeveyn için saygılı 께 kullanın.",
+   "에서": "에서 bir yeri ya da kaynağı belirtir; selamladığınız kişiyi belirtmez, bunun için 께 gerekir.",
+   "한테": "한테 alan için samimi ektir; saygın biri için 께 kullanın.",
+   "줄게요": "줄게요 sade konuşmada vereceğini söyler; saygın birine 드릴게요 deyin.",
+   "주세요": "주세요 dinleyiciden vermesini ister; burada yardım teklif ediyorsunuz, bu yüzden 드릴게요.",
+   "드리셨어요": "드리셨어요 alçakgönüllü 드리다 ile saygılı 시'yi karıştırır; kendinizi yüceltemezsiniz, bu yüzden 드렸어요.",
+   "께서": "께서 saygılı özne ekidir; burada ebeveynler aramayı alan taraftır, bu yüzden 께 gerekir.",
+   "를": "를 bir nesne ekidir; ebeveynler aramanın alıcısıdır, bu yüzden saygılı 께 gerekir.",
+   "주실까요": "주실까요 saygın kişinin verip vermeyeceğini sorar; siz çantayı taşımayı teklif ediyorsunuz, bu yüzden 드릴까요.",
+   "줄래": "줄래 'verir misin?' anlamında samimi bir sorudur; profesöre teklif sunuyorsunuz, bu yüzden 드릴까요."
+  }
  },
  "informal-banmal": {
   "t": "반말 – samimi konuşma",
-  "x": "반말 genellikle kibar biçimden 요'yu atmaktır: 먹어요 → 먹어, 가요 → 가. 이에요 / 예요 이야 / 야, 저 ise 나 olur. Yaşıt yakın arkadaşlar, küçükler ve çocuklarla kullanılır: \"밥 먹어?\" (Yemek mi yiyorsun?) \"이건 내 가방이야.\" (Bu benim çantam.) \"내일 보자.\" (Yarın görüşürüz.) Samimi 'evet' 네 değil 응'dir. Anlaşmadan yabancıya veya büyüğe 반말 kullanmak kaba gelir."
+  "x": "반말 genellikle nazik biçimden 요'yu atmaktan ibarettir: 먹어요 → 먹어, 가요 → 가. 이에요 / 예요 이야 / 야 olur, 저 ise 나 olur. Yakın, yaşıt arkadaşlarla, küçüklerle ve çocuklarla kullanılır: \"밥 먹어?\" (Yemek yiyor musun?) \"이건 내 가방이야.\" (Bu benim çantam.) \"내일 보자.\" (Yarın görüşürüz.) Samimi 'evet' 네 değil, 응'dır. Anlaşmadan yabancıya veya yaşça büyüğe 반말 kullanmak kaba durur. Birçok kişi önce 말 놓아도 돼요? der, bu yüzden geçmeden önce sorun. Emirlerde de 요 düşer: 앉아, 와, 해. Alçakgönüllü 저 ve 제 yerini 나 ve 내'ye bırakır.",
+  "mw": [
+   "반말 nazik 요'yu atar: 밥 먹어?, 밥 먹어요? değil.",
+   "반말'da 'benim' alçakgönüllü 제 değil, 내'dir: 내 가방이야."
+  ],
+  "ow": {
+   "세요": "세요 nazik saygılı sondur; arkadaşla 반말 bunu atar ve yalın -어 biçimini kullanır.",
+   "습니까": "습니까 resmî nazik bir sorudur; 반말 yalın -어 biçimini kullanır.",
+   "요": "요 반말'ın attığı nazik sondur; cümle yalın fiil sonunu gerektirir.",
+   "옵니다": "옵니다 resmî bir bildirimdir; küçük kardeşle samimi konuşmak için yalın 와 gerekir.",
+   "오세요": "오세요 nazik saygılı rica biçimidir; küçük kardeşe yalın 와 deyin.",
+   "오십시오": "오십시오 çok resmî bir ricadır; küçük kardeşe yalın 와 deyin.",
+   "갑니다": "갑니다 resmî bir bildirimdir; samimi bildirim yalın 가 kullanır.",
+   "가세요": "가세요 nazik saygılı biçimdir; samimi bildirim yalın 가 kullanır.",
+   "가십시오": "가십시오 çok resmî bir ricadır; samimi bildirim yalın 가 kullanır.",
+   "해요": "해요 nazik biçimdir; 반말 요'yu atar ve yalın 해 kullanır.",
+   "하세요": "하세요 nazik saygılı biçimdir; arkadaşa yalın 해 deyin.",
+   "합니까": "합니까 resmî bir sorudur; arkadaşa yalın 해 deyin.",
+   "앉아요": "앉아요 nazik biçimdir; küçük kardeşe 반말 yalın 앉아 kullanır.",
+   "앉으십시오": "앉으십시오 çok resmî bir ricadır; küçük kardeşe yalın 앉아 deyin.",
+   "앉으세요": "앉으세요 nazik saygılı rica biçimidir; küçük kardeşe yalın 앉아 deyin.",
+   "먹습니다": "먹습니다 resmî bir bildirimdir; yakın arkadaşa 반말 yalın 먹어 kullanır.",
+   "먹어요": "먹어요 nazik biçimdir; yakın arkadaşa 반말 요'yu atar ve yalın 먹어 kullanır.",
+   "드세요": "드세요 başkasının yemesi için saygılı rica biçimidir; konuşan kendi yemeğinden söz ediyor, bu yüzden 먹어."
+  }
  },
  "request-julrae": {
   "t": "-아 / -어 줄래요? – yapar mısın?",
-  "x": "-아 / -어 biçimine 줄래요 eklenince dinleyenin sizin için bir şey yapmaya istekli olup olmadığı sorulur: 닫아 줄래요, 도와 줄래요, 해 줄래요. \"문 좀 닫아 줄래요?\" (Kapıyı kapatır mısın?) \"이것 좀 도와 줄래요?\" (Bunda yardım eder misin?) Dostça ve kibardır, yaşıt veya küçüklere uygundur. Büyüklere ve müşterilere daha saygılı olan -아 / -어 주시겠어요 kullanın. 좀 eklemek yumuşatır."
+  "x": "-아 / -어 biçimini yapın ve 줄래요 ekleyin; dinleyicinin sizin için bir şey yapmaya gönüllü olup olmadığını sorar: 닫아 줄래요, 도와 줄래요, 해 줄래요. \"문 좀 닫아 줄래요?\" (Kapıyı kapatır mısınız?) \"이것 좀 도와 줄래요?\" (Bu konuda bana yardım eder misiniz?) Samimi ve naziktir, yaşıtlarınız ya da küçükler için uygundur. Yakın arkadaşlarla 요 düşer ve 줄래 denir: \"전화 좀 받아 줄래?\" (Telefona bakar mısın?) Büyüklerle ya da müşterilerle daha saygılı olan -아 / -어 주시겠어요 kullanın. 좀 eklemek sesi yumuşatır. Bir soru olduğu için yükselen tonla biter.",
+  "mw": [
+   "주세요 ile 줄래요'yu birleştirmeyin; tek bir son seçin: 닫아 줄래요?",
+   "줄게요 karşı tarafa bir şey yapmayı teklif eder; ondan istemek için 줄래요 kullanın."
+  ],
+  "ow": {
+   "주세": "주세 yalnızca 주세요'nun bir parçasıdır; gönüllülüğü sormak için 줄래요 sonu gerekir.",
+   "줄게요": "줄게요 'senin için yaparım' demektir; birinden rica etmek için 줄래요 gerekir.",
+   "줘서요": "줘서요 bir neden bildirir ('verdiğim için'); bir iyilik istemez.",
+   "주러요": "주러요 gerçek bir son değildir; rica biçimi 줄래요'dur.",
+   "줘서": "줘서 'verdiğim için' demektir; neden cümleciğidir, rica değildir.",
+   "주러": "주러 'vermek için' demektir; amaç bildirir, rica değildir, bu yüzden 줄래요 gerekir.",
+   "줄게": "줄게 samimi konuşmada 'senin için yaparım' demektir; birinden rica etmek için 줄래 gerekir."
+  }
  },
  "soft-neunde": {
   "t": "-는데요 / -(으)ㄴ데요 – yumuşatma eki",
-  "x": "Fiiller, 있다, 없다 ve geçmiş biçimler 는데요; sıfatlar ㄴ데요 veya 은데요; isimler 인데요 alır. Cümleyi açık bırakır, arka plan verip tepki bekler; böylece ret veya bilgi yumuşak duyulur: \"지금 바쁜데요.\" (Şu an meşgulüm de...) \"저는 잘 모르는데요.\" (Pek bilmiyorum ki...) \"여보세요, 민수 씨 있는데요.\" (Alo, Minsu burada ama...) 바쁘는데요 yazmayın: 바쁘다 sıfattır."
+  "x": "Fiiller, 있다, 없다 ve geçmiş biçimler 는데요; sıfatlar ㄴ데요 veya 은데요; isimler 인데요 alır. Cümleyi açık bırakır, fon bilgisi verir ve bir tepki bekler; böylece ret ya da olgu yumuşak duyulur: \"지금 바쁜데요.\" (Şu an meşgulüm de...) \"저는 잘 모르는데요.\" (Pek emin değilim de...) \"여보세요, 민수 씨 있는데요.\" (Alo, Minsu burada ama...) 바쁘는데요 yazmayın: 바쁘다 bir sıfattır. Tonlama önemlidir: hafif yükselen ton cevap bekler ve aynı son sohbeti başlatmak için de sık kullanılır.",
+  "mw": [
+   "바쁘다 bir sıfattır, bu yüzden ㄴ데요 alır: 바쁜데요, 바쁘는데요 değil.",
+   "Fiil tam 는 ile 는데요 alır: 오는데요, 온데요 değil."
+  ],
+  "ow": {
+   "서": "서 bazı gövdelere eklenince neden bildirir (-아서); buradaki yumuşatıcı son 데요'dur.",
+   "다": "다 düz bildirme sonudur; cümleyi açık bırakan yumuşatıcı 데요 gerekir.",
+   "요": "요 tek başına cümleyi naziklendirir ama yumuşatma tonu katmaz; bunu 데요 yapar.",
+   "게": "게 sıfatı zarfa çevirir; buradaki açık, yumuşatıcı son 데요'dur.",
+   "데다": "데다 sıfat gövdesinden sonra gerçek bir son değildir; yumuşatıcı son 데요'dur.",
+   "데도": "데도 'olduğu halde' demektir ve iki cümleciği bağlar; yumuşatıcı son 데요'dur.",
+   "데서": "데서 'bir yerde' demektir (örn. 가는 데서); yumuşatıcı son 데요'dur."
+  }
  },
  "surprise-neyo": {
   "t": "-네요 – fark etme, şaşırma",
-  "x": "Bir şeyi yeni fark edip tepki verirken herhangi bir köke 네요 ekleyin. ㄹ kökleri ㄹ'yi düşürür (멀다 → 머네요); geçmişi -았네요 / -었네요. \"한국어를 잘하시네요.\" (Aa, Koreceniz çok iyi!) \"밖에 눈이 오네요.\" (Bak, kar yağıyor.) \"벌써 열두 시네요.\" (Saat on iki olmuş bile.) Şu an yaşadığınız şeyler için kullanın; uzun süredir bilinen gerçekler veya kendi planlarınız için değil."
+  "x": "Az önce bir şeyi fark edip ona tepki verirken her gövdeye 네요 ekleyin. ㄹ gövdeler ㄹ'yi düşürür (멀다 → 머네요); geçmiş -았네요 / -었네요'dir ve olağan kaynaşma olur (크다 → 컸네요). \"한국어를 잘하시네요.\" (Vay, Korece'yi iyi konuşuyorsunuz!) \"밖에 눈이 오네요.\" (Bakın, kar yağıyor.) \"벌써 열두 시네요.\" (Saat şimdiden on iki olmuş.) Şu an yaşadığınız şeyler için kullanın; uzun zamandır bildiğiniz olgular ve kendi planlarınız için kullanmayın. Ton sıcaktır ve çoğu kez hayranlık ya da hafif şaşkınlık gösterir. Gövdeye ek 다 veya 어 gerekmez: 덥네요, 맛있네요.",
+  "mw": [
+   "네요 doğrudan gövdeye eklenir; 다 veya 어 eklemeyin: 좋네요, 좋다요 değil.",
+   "Geçmiş biçim kaynaşmış 컸네요'dur, 크었네요 değil."
+  ],
+  "ow": {
+   "습니다": "습니다 olguyu resmî biçimde bildirir; şimdi bir şeyi fark etme anlamını taşımaz.",
+   "다요": "다요 gerçek bir son değildir; fark etme sonu 네요 doğrudan gövdeye eklenir.",
+   "어서": "어서 neden bildirir ('çünkü'); bir şeyi fark etmeyi anlatmaz.",
+   "아서": "아서 neden bildirir ('çünkü'); bir şeyi fark etmeyi anlatmaz.",
+   "어요": "어요 sade nazik bildirimdir; bir şeyi fark etme anlamını taşımaz.",
+   "덥다요": "덥다요 gerçek bir son değildir; fark etme sonu doğrudan gövdeye eklenir: 덥네요.",
+   "덥아요": "덥아요 ㅂ düzensizliğini yok sayar; 덥다 더워요 olur, fark etmek için 덥네요 gerekir.",
+   "덥어요": "덥어요 ㅂ düzensizliğini yok sayar; 덥다 더워요 olur, fark etmek için 덥네요 gerekir.",
+   "오다요": "오다요 gerçek bir son değildir; fark etme sonu 네요 doğrudan gövdeye eklenir: 오네요.",
+   "오아요": "오아요 gerçek bir kaynaşma değildir; 오다 와요 olur, fark etmek için 오네요 gerekir.",
+   "컸다요": "컸다요 gerçek bir son değildir; geçmiş fark etme biçimi 컸네요'dur.",
+   "컸아요": "컸아요 gerçek bir biçim değildir; geçmiş fark etme biçimi 컸네요'dur.",
+   "크었네요": "크었네요 크 + 었 kaynaşmasını atlar; doğru biçim 컸네요'dur.",
+   "맛있으네요": "맛있으네요 gerekmeyen yere 으 ekler; 네요 doğrudan eklenir: 맛있네요.",
+   "맛있다요": "맛있다요 gerçek bir son değildir; fark etme sonu 맛있네요'dur.",
+   "맛있아요": "맛있아요 gerçek bir biçim değildir; 맛있다 어요 alır, fark etmek için 맛있네요 gerekir."
+  }
  },
  "guess-l-geot-gata": {
   "t": "-(으)ㄹ 것 같아요 – galiba",

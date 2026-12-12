@@ -1320,43 +1320,221 @@
  },
  "only-man": {
   "t": "만 – hanya",
-  "x": "Tempelkan 만 pada nomina untuk membatasi; hanya satu bentuk. Biasanya menggantikan 이 / 가 dan 을 / 를, tetapi mengikuti 에 atau 에서: \"저는 물만 마셔요.\" (Saya hanya minum air.) \"한 시간만 기다려 주세요.\" (Tolong tunggu satu jam saja.) \"주말에만 요리해요.\" (Saya memasak hanya di akhir pekan.) Verbanya tetap positif. Bandingkan 밖에, artinya sama tetapi butuh verba negatif dan menyiratkan 'kurang': \"물밖에 없어요.\" (Tidak ada apa-apa selain air.)"
+  "x": "Tambahkan 만 pada nomina untuk membatasinya; bentuknya satu dan tidak berubah setelah konsonan. Dalam sebagian besar ujaran, 만 menggantikan 이 / 가 dan 을 / 를, tetapi diletakkan setelah 에 atau 에서, bukan menggantikannya: \"저는 물만 마셔요.\" (Saya hanya minum air.) \"한 시간만 기다려 주세요.\" (Tolong tunggu satu jam saja.) \"주말에만 요리해요.\" (Saya memasak hanya di akhir pekan.) Verbanya tetap afirmatif. Bandingkan dengan 밖에, yang artinya sama tetapi wajib diikuti verba negatif dan terkesan 'tidak cukup': \"물밖에 없어요.\" (Tidak ada apa-apa selain air.) 만 juga bisa mengikuti angka: \"한 번만 더 해요.\" (Biar saya coba sekali lagi saja.)",
+  "mw": [
+   "만 menggantikan partikel subjek atau objek, jadi jangan dipertahankan: 물만, bukan 물이만.",
+   "만 mengikuti 에 dan tidak menggantikannya: 주말에만, bukan 주말만에."
+  ],
+  "ow": {
+   "에": "에 menandai waktu atau tempat, tetapi tidak berarti 'hanya'; kalimat ini memerlukan partikel pembatas 만.",
+   "이": "이 adalah partikel subjek; ia tidak bisa membatasi nomina menjadi 'hanya', sedangkan 만 bisa.",
+   "에서": "에서 menandai tempat suatu tindakan berlangsung; ia tidak berarti 'hanya', jadi 만 diperlukan.",
+   "을": "을 adalah partikel objek; ia menandai objek dan tidak berarti 'hanya'. Yang diperlukan adalah 만.",
+   "를": "를 adalah partikel objek; ia menandai objek dan tidak berarti 'hanya'. Yang diperlukan adalah 만.",
+   "로": "로 menandai arah, cara, atau alat; ia tidak bisa menyatakan 'hanya', yang memerlukan 만.",
+   "에게": "에게 menandai orang yang menerima; ia tidak berarti 'hanya', jadi 만 diperlukan."
+  }
  },
  "every-mada": {
   "t": "마다 – setiap",
-  "x": "Tempelkan 마다 pada nomina, dengan atau tanpa konsonan akhir, artinya 'setiap': \"날마다 운동해요.\" (Saya berolahraga setiap hari.) \"주말마다 부모님께 전화해요.\" (Setiap akhir pekan saya menelepon orang tua.) \"사람마다 생각이 달라요.\" (Tiap orang berpikir berbeda.) 날마다 mirip 매일. Pada kata 매 jangan tambah 마다: 매주 atau 주마다, bukan 매주마다. Menggantikan 에 setelah kata waktu, meski dalam beberapa frasa 에 bisa menyusul."
+  "x": "Tambahkan 마다 pada nomina, baik dengan maupun tanpa konsonan akhir, untuk menyatakan 'setiap' atau 'masing-masing': \"날마다 운동해요.\" (Saya berolahraga setiap hari.) \"주말마다 부모님께 전화해요.\" (Saya menelepon orang tua setiap akhir pekan.) \"사람마다 생각이 달라요.\" (Setiap orang berpikir berbeda.) Setelah waktu atau selang, ia menyatakan pengulangan teratur: \"이 버스는 십 분마다 와요.\" (Bus ini datang setiap sepuluh menit.) 날마다 hampir sama dengan 매일. Pada kata berawalan 매, jangan menambah 마다 lagi: katakan 매주 atau 주마다, bukan 매주마다. Setelah kata waktu, 마다 menggantikan 에.",
+  "mw": [
+   "마다 dan 매 sama-sama berarti 'setiap'; pakai salah satu saja: 매주 atau 주마다, bukan 매주마다.",
+   "마다 langsung melekat pada nomina, tanpa partikel subjek: 사람마다, bukan 사람이마다."
+  ],
+  "ow": {
+   "도": "도 berarti 'juga'; ia menambah satu hal tetapi tidak menyatakan 'setiap', yang memerlukan 마다.",
+   "만": "만 berarti 'hanya'; ia membatasi nomina dan tidak menyatakan 'setiap', yang memerlukan 마다.",
+   "부터": "부터 berarti 'dari' titik awal; ia tidak mengulang tindakan setiap kali, jadi 마다 diperlukan.",
+   "까지": "까지 berarti 'sampai'; ia menandai titik akhir dan tidak berarti 'setiap', jadi 마다 diperlukan.",
+   "을": "을 adalah partikel objek; ia tidak bisa mengubah nomina menjadi 'setiap', yang memerlukan 마다.",
+   "에게": "에게 menandai orang yang menerima; ia tidak berarti 'setiap', jadi 마다 diperlukan.",
+   "에서": "에서 menandai tempat suatu tindakan berlangsung; ia tidak berarti 'setiap', jadi 마다 diperlukan.",
+   "한테": "한테 menandai orang yang menerima dalam percakapan; ia tidak berarti 'setiap', jadi 마다 diperlukan.",
+   "보다": "보다 berarti 'daripada' dalam perbandingan; ia tidak berarti 'setiap', jadi 마다 diperlukan."
+  }
  },
  "like-cheoreom": {
   "t": "처럼 / 같이 – seperti",
-  "x": "Tempelkan 처럼 atau 같이 pada nomina untuk membandingkan cara atau rupa; keduanya satu bentuk: \"엄마처럼 요리하고 싶어요.\" (Saya ingin memasak seperti ibu.) \"눈같이 하얘요.\" (Putih seperti salju.) \"가수처럼 노래해요.\" (Kamu bernyanyi seperti penyanyi.) Ditulis serangkai dengan nomina, 같이 adalah partikel; terpisah berarti 'bersama': \"친구와 같이 가요.\" (Saya pergi bersama teman.) Sebelum nomina pakai 같은: 가수 같은 목소리."
+  "x": "Tambahkan 처럼 atau 같이 pada nomina untuk membandingkan cara atau penampilan; keduanya hanya punya satu bentuk dan tidak berubah karena konsonan: \"엄마처럼 요리하고 싶어요.\" (Saya ingin memasak seperti ibu saya.) \"눈같이 하얘요.\" (Putih seperti salju.) \"가수처럼 노래해요.\" (Kamu bernyanyi seperti penyanyi.) Jika ditulis menyatu dengan nomina, 같이 adalah partikel; jika ditulis terpisah, artinya 'bersama': \"친구와 같이 가요.\" (Saya pergi bersama teman.) Sebelum nomina, pakai 같은: 가수 같은 목소리. 처럼 dan 같이 menjelaskan cara verba dilakukan, sehingga verba atau adjektiva mengikutinya.",
+  "mw": [
+   "처럼 adalah satu kata yang melekat pada nomina, tanpa 요 sopan di tengah: 엄마처럼 요리하고, bukan 엄마처럼요 요리하고.",
+   "Sebelum verba pakai adverbia 처럼 atau 같이; 같은 hanya untuk menerangkan nomina: 가수처럼 노래해요."
+  ],
+  "ow": {
+   "를": "를 adalah partikel objek; ia menandai apa yang dikenai tindakan dan tidak berarti 'seperti', yang memerlukan 처럼.",
+   "에서": "에서 menandai tempat suatu tindakan berlangsung; ia tidak berarti 'seperti', jadi 처럼 atau 같이 diperlukan.",
+   "에": "에 menandai waktu atau tempat; ia tidak berarti 'seperti', jadi 처럼 atau 같이 diperlukan.",
+   "처럼요": "처럼요 menyisipkan 요 sopan di tengah kalimat; partikel 처럼 seharusnya langsung terhubung dengan verba.",
+   "까지": "까지 berarti 'sampai'; ia tidak membandingkan hal-hal, jadi 처럼 atau 같이 diperlukan.",
+   "의": "의 adalah partikel kepemilikan ('milik'); ia tidak berarti 'seperti', jadi 처럼 atau 같이 diperlukan.",
+   "부터": "부터 berarti 'dari'; ia tidak membandingkan hal-hal, jadi 처럼 atau 같이 diperlukan.",
+   "같은": "같은 menerangkan nomina ('yang serupa'); sebelum verba atau adjektiva diperlukan bentuk adverbia 처럼 atau 같이."
+  }
  },
  "lets-biida": {
   "t": "-(으)ㅂ시다 / -자 – ayo",
-  "x": "-(으)ㅂ시다 adalah ajakan formal: ㅂ시다 setelah vokal (갑시다), 읍시다 setelah konsonan (먹읍시다); batang ㄹ kehilangan ㄹ (만듭시다). -자 santai dan menempel pada batang apa pun (가자, 먹자). \"같이 갑시다.\" (Ayo pergi bersama.) \"잠깐 쉽시다.\" (Ayo istirahat sebentar.) \"내일 또 만나자.\" (Ayo bertemu lagi besok.) Jangan pakai -(으)ㅂ시다 kepada yang lebih tua atau atasan; katakan 같이 가실래요? saja."
+  "x": "-(으)ㅂ시다 adalah ajakan formal: ㅂ시다 setelah vokal (갑시다, 합시다), 읍시다 setelah konsonan (먹읍시다); batang berakhiran ㄹ menghilangkan ㄹ (만들다 → 만듭시다, 쉬다 → 쉽시다). -자 bersifat santai dan melekat pada batang apa pun (가자, 먹자, 공부하자). \"같이 갑시다.\" (Mari pergi bersama.) \"잠깐 쉽시다.\" (Mari istirahat sebentar.) \"내일 또 만나자.\" (Ayo bertemu lagi besok.) Jangan pakai -(으)ㅂ시다 kepada orang yang lebih tua atau atasan, dan -자 pun tidak boleh; pakai 같이 가실래요? sebagai gantinya. Bentuk-bentuk ini hanya mengajak melakukan sesuatu bersama; bukan pertanyaan.",
+  "mw": [
+   "Setelah konsonan, ajakan formalnya 읍시다, bukan ㅂ시다: 먹읍시다.",
+   "-자 dan -(으)ㅂ시다 adalah dua akhiran terpisah; jangan digabung: 공부하자 atau 공부합시다."
+  ],
+  "ow": {
+   "까요": "까요 menanyakan 'bagaimana kalau kita?'; ia akhiran tanya, sedangkan kalimat ini ajakan biasa.",
+   "세요": "세요 adalah akhiran permintaan atau pernyataan sopan; ia tidak berarti 'mari'.",
+   "어요": "어요 adalah akhiran pernyataan sopan biasa; ia tidak berarti 'mari'.",
+   "습니다": "습니다 adalah akhiran pernyataan formal; ia menyatakan fakta dan tidak mengajak.",
+   "먹어시다": "먹어시다 bukan bentuk yang benar; batang berkonsonan memakai 읍시다: 먹읍시다.",
+   "먹읍까요": "먹읍까요 menggabungkan 읍 dan 까요, yang bukan bentuk yang benar; untuk mengajak, katakan 먹읍시다.",
+   "먹읍세요": "먹읍세요 bukan bentuk yang benar; untuk mengajak, katakan 먹읍시다.",
+   "공부하세요": "공부하세요 meminta lawan bicara belajar dengan sopan; ia tidak mengajak belajar bersama.",
+   "공부합니까": "공부합니까 adalah pertanyaan formal, bukan ajakan; kalimat ini mengajak belajar bersama.",
+   "공부합니다": "공부합니다 menyatakan fakta; ia tidak mengajak melakukan sesuatu bersama.",
+   "합니까": "합니까 adalah pertanyaan formal; rapat dibuka dengan ajakan, jadi 합시다 yang cocok.",
+   "하십니까": "하십니까 adalah pertanyaan hormat yang formal; di sini pembicara mengajak, jadi 합시다 diperlukan.",
+   "해서": "해서 berarti 'lalu' atau 'karena' dan menghubungkan klausa; ia tidak mengajak.",
+   "쉬세요": "쉬세요 menyuruh lawan bicara beristirahat dengan sopan; kalimat ini mengajak beristirahat bersama, jadi 쉽시다.",
+   "쉬읍시다": "쉬읍시다 menambahkan 읍 pada batang vokal; batang vokal memakai ㅂ시다: 쉽시다.",
+   "쉽니까": "쉽니까 adalah pertanyaan formal ('apakah Anda istirahat?'), bukan ajakan; 쉽시다 diperlukan."
+  }
  },
  "honorific-verbs": {
   "t": "드시다 / 주무시다 / 계시다 – verba hormat",
-  "x": "Beberapa verba punya kata hormat tersendiri untuk subjek: 먹다 / 마시다 → 드시다, 자다 → 주무시다, 있다 (berada) → 계시다. Dalam bahasa sopan: 드세요, 주무세요, 계세요. \"할아버지는 방에 계세요.\" (Kakek ada di kamarnya.) \"할머니가 주무세요.\" (Nenek sedang tidur.) \"많이 드세요.\" (Silakan makan yang banyak.) Jangan pakai untuk diri sendiri. Bila orang yang dihormati memiliki sesuatu, pakai 있으시다, bukan 계시다."
+  "x": "Beberapa verba punya kata hormat tersendiri untuk subjek: 먹다 / 마시다 → 드시다, 자다 → 주무시다, 있다 (berada di suatu tempat) → 계시다. Dalam ujaran sopan: 드세요, 주무세요, 계세요. \"할아버지는 방에 계세요.\" (Kakek ada di kamarnya.) \"할머니가 주무세요.\" (Nenek sedang tidur.) \"많이 드세요.\" (Silakan makan yang banyak.) Jangan pernah memakainya untuk diri sendiri. Jika orang yang dihormati memiliki sesuatu, katakan 있으시다, bukan 계시다. Pada kala lampau, tambahkan 시 sebelum 었: 드셨어요, 주무셨어요. Bentuk formalnya 계십니다. Jika hanya menambah 시 pada 먹다, Anda mendapat 먹으세요, yang tata bahasanya benar tetapi kurang hormat.",
+  "mw": [
+   "Untuk orang yang dihormati yang berada di suatu tempat, pakai 계세요, bukan 있어요.",
+   "Untuk makan, kata hormatnya 드세요; 먹으세요 benar secara tata bahasa tetapi kurang hormat."
+  ],
+  "ow": {
+   "있어요": "있어요 adalah bentuk biasa; untuk kakek yang dihormati yang berada di suatu tempat, pakai 계세요.",
+   "있으세요": "있으세요 berarti orang yang dihormati 'memiliki' sesuatu; untuk berada di suatu tempat dipakai 계세요.",
+   "있다": "있다 adalah bentuk kamus dalam tingkat tutur biasa; orang yang dihormati yang berada di suatu tempat memerlukan 계세요.",
+   "잤어요": "잤어요 adalah lampau biasa; untuk ibu yang dihormati yang sedang tidur, pakai 주무세요.",
+   "잔다": "잔다 adalah bentuk santai biasa; ia tidak menunjukkan rasa hormat kepada ibu Anda, jadi dipakai 주무세요.",
+   "자고": "자고 adalah bentuk penghubung biasa; ia tidak menunjukkan hormat, dan kalimat ini memerlukan 주무세요.",
+   "먹었어요": "먹었어요 adalah lampau biasa; saat bertanya kepada guru, pakai bentuk hormat 드셨어요.",
+   "먹었어": "먹었어 adalah lampau santai; terlalu biasa untuk seorang guru, yang memerlukan 드셨어요.",
+   "먹겠어요": "먹겠어요 menyatakan kemauan atau dugaan dan tidak hormat; kepada guru katakan 드셨어요.",
+   "마셔": "마셔 adalah bentuk santai dari 마시다; kepada nenek pakai bentuk hormat 드세요.",
+   "먹어": "먹어 adalah bentuk santai dari 먹다; kepada orang yang dihormati pakai 드세요.",
+   "먹어요": "먹어요 adalah bentuk sopan biasa; untuk orang yang dihormati pakai bentuk hormat 드세요.",
+   "자요": "자요 adalah bentuk sopan biasa; untuk ayah Anda yang dihormati pakai 주무셨어요 (hormat lampau).",
+   "주무세요": "주무세요 adalah hormat kala kini; tadi malam sudah lampau, jadi 주무셨어요 diperlukan.",
+   "계셨습니다": "계셨습니다 adalah hormat lampau dari 있다; kalimat ini berkata 'sekarang ada di kantor', yang memerlukan 계십니다.",
+   "있습니다": "있습니다 adalah bentuk biasa yang formal; untuk direktur perusahaan pakai bentuk hormat 계십니다.",
+   "있으십니다": "있으십니다 berarti orang yang dihormati memiliki sesuatu; untuk berada di kantor dipakai 계십니다."
+  }
  },
  "humble-deurida": {
   "t": "드리다 / 께 – memberi (merendah)",
-  "x": "Saat memberi sesuatu kepada orang yang dihormati, pakai 드리다 sebagai ganti 주다 dan 께 sebagai ganti 에게 / 한테. Ini merendahkan pemberi dan menghormati penerima: \"할머니께 선물을 드렸어요.\" (Saya memberi hadiah kepada nenek.) \"선생님께 말씀드렸어요.\" (Saya sudah memberi tahu guru.) \"차 한 잔 드릴게요.\" (Saya ambilkan secangkir teh.) Jangan tertukar 드리다 (memberi, merendah) dengan 드시다 (makan atau minum, hormat). Bila orang terhormat memberi kepada Anda, pakai 주시다."
+  "x": "Saat memberikan sesuatu kepada orang yang dihormati, pakai 드리다 sebagai ganti 주다 dan 께 sebagai ganti 에게 / 한테. Ini merendahkan pemberi dan menghormati penerima: \"할머니께 선물을 드렸어요.\" (Saya memberikan hadiah kepada nenek saya.) \"선생님께 말씀드렸어요.\" (Saya sudah menyampaikannya kepada guru saya.) \"차 한 잔 드릴게요.\" (Saya buatkan secangkir teh untuk Anda.) Ia juga bisa melekat pada verba bantu: 도와 드릴까요? (Perlu saya bantu?) Jangan tertukar antara 드리다 (memberi, merendah) dan 드시다 (makan atau minum, hormat). Jika orang yang dihormati memberi kepada Anda, katakan 주시다.",
+  "mw": [
+   "Untuk orang yang dihormati pakai 께 dan 드리다: 할머니께 드렸어요, bukan 할머니에게 줬어요.",
+   "드리다 untuk tindakan Anda sendiri kepada mereka; 주셨어요 akan menjadikan mereka pemberinya."
+  ],
+  "ow": {
+   "주셨어요": "주셨어요 adalah bentuk hormat dari 주다 dan berarti orang yang dihormati yang memberi; di sini Andalah pemberinya, jadi 드렸어요.",
+   "줬다": "줬다 adalah lampau biasa dari 주다; kepada nenek diperlukan bentuk merendah 드렸어요.",
+   "줬어요": "줬어요 adalah lampau sopan dari 주다; kepada orang yang dihormati diperlukan bentuk merendah 드렸어요.",
+   "에게": "에게 adalah partikel biasa untuk penerima; untuk guru atau orang tua pakai 께 yang hormat.",
+   "에서": "에서 menandai tempat atau asal; ia tidak menandai orang yang Anda sapa, yang memerlukan 께.",
+   "한테": "한테 adalah partikel santai untuk penerima; untuk orang yang dihormati pakai 께.",
+   "줄게요": "줄게요 berjanji memberi dalam ujaran biasa; kepada orang yang dihormati pakai 드릴게요.",
+   "주세요": "주세요 meminta lawan bicara memberi; di sini Anda menawarkan bantuan, jadi 드릴게요.",
+   "드리셨어요": "드리셨어요 mencampur 드리다 yang merendah dengan 시 yang hormat; Anda tidak bisa menghormati diri sendiri, jadi 드렸어요.",
+   "께서": "께서 adalah partikel subjek hormat; di sini orang tua yang menerima telepon, jadi 께 diperlukan.",
+   "를": "를 adalah partikel objek; orang tua adalah penerima telepon, jadi 께 yang hormat diperlukan.",
+   "주실까요": "주실까요 menanyakan apakah orang yang dihormati akan memberi; Anda menawarkan membawakan tas, jadi 드릴까요.",
+   "줄래": "줄래 adalah pertanyaan santai 'maukah kamu memberi?'; kepada profesor Anda menawarkan, jadi 드릴까요."
+  }
  },
  "informal-banmal": {
   "t": "반말 – bahasa santai",
-  "x": "반말 biasanya cukup membuang 요 dari bentuk sopan: 먹어요 → 먹어, 가요 → 가. 이에요 / 예요 menjadi 이야 / 야, dan 저 menjadi 나. Dipakai dengan teman sebaya yang akrab, yang lebih muda, dan anak-anak: \"밥 먹어?\" (Lagi makan?) \"이건 내 가방이야.\" (Ini tasku.) \"내일 보자.\" (Sampai besok.) 'Ya' santai adalah 응, bukan 네. Memakai 반말 kepada orang asing atau lebih tua tanpa persetujuan terdengar kasar."
+  "x": "반말 biasanya hanya menghilangkan 요 dari bentuk sopan: 먹어요 → 먹어, 가요 → 가. 이에요 / 예요 menjadi 이야 / 야, dan 저 menjadi 나. Pakai dengan teman dekat sebaya, orang yang lebih muda, dan anak-anak: \"밥 먹어?\" (Kamu makan?) \"이건 내 가방이야.\" (Ini tas saya.) \"내일 보자.\" (Sampai besok.) 'Ya' yang santai adalah 응, bukan 네. Memakai 반말 kepada orang asing atau orang yang lebih tua tanpa persetujuan terdengar kasar. Banyak penutur bertanya dulu 말 놓아도 돼요?, jadi tanyakan sebelum beralih. Perintah juga menghilangkan 요: 앉아, 와, 해. 저 dan 제 yang merendah berganti menjadi 나 dan 내.",
+  "mw": [
+   "반말 menghilangkan 요 yang sopan: 밥 먹어?, bukan 밥 먹어요?.",
+   "Dalam 반말, 'milik saya' adalah 내, bukan 제 yang merendah: 내 가방이야."
+  ],
+  "ow": {
+   "세요": "세요 adalah akhiran hormat yang sopan; 반말 dengan teman menghilangkannya dan memakai bentuk -어 polos.",
+   "습니까": "습니까 adalah pertanyaan sopan yang formal; 반말 memakai bentuk -어 polos.",
+   "요": "요 adalah akhiran sopan yang dihilangkan 반말; kalimat ini memerlukan akhiran verba polos.",
+   "옵니다": "옵니다 adalah pernyataan formal; berbicara santai kepada adik memerlukan 와 polos.",
+   "오세요": "오세요 adalah permintaan hormat yang sopan; kepada adik pakai 와 polos.",
+   "오십시오": "오십시오 adalah permintaan yang sangat formal; kepada adik pakai 와 polos.",
+   "갑니다": "갑니다 adalah pernyataan formal; pernyataan santai memakai 가 polos.",
+   "가세요": "가세요 adalah bentuk hormat yang sopan; pernyataan santai memakai 가 polos.",
+   "가십시오": "가십시오 adalah permintaan yang sangat formal; pernyataan santai memakai 가 polos.",
+   "해요": "해요 adalah bentuk sopan; 반말 menghilangkan 요 dan memakai 해 polos.",
+   "하세요": "하세요 adalah bentuk hormat yang sopan; kepada teman pakai 해 polos.",
+   "합니까": "합니까 adalah pertanyaan formal; kepada teman pakai 해 polos.",
+   "앉아요": "앉아요 adalah bentuk sopan; kepada adik, 반말 memakai 앉아 polos.",
+   "앉으십시오": "앉으십시오 adalah permintaan yang sangat formal; kepada adik pakai 앉아 polos.",
+   "앉으세요": "앉으세요 adalah permintaan hormat yang sopan; kepada adik pakai 앉아 polos.",
+   "먹습니다": "먹습니다 adalah pernyataan formal; kepada teman dekat, 반말 memakai 먹어 polos.",
+   "먹어요": "먹어요 adalah bentuk sopan; kepada teman dekat, 반말 menghilangkan 요 dan memakai 먹어 polos.",
+   "드세요": "드세요 adalah permintaan hormat untuk orang lain yang makan; pembicara membicarakan makannya sendiri, jadi 먹어."
+  }
  },
  "request-julrae": {
   "t": "-아 / -어 줄래요? – maukah?",
-  "x": "Buat bentuk -아 / -어 lalu tambah 줄래요, menanyakan kesediaan pendengar melakukan sesuatu untuk Anda: 닫아 줄래요, 도와 줄래요, 해 줄래요. \"문 좀 닫아 줄래요?\" (Maukah menutup pintunya?) \"이것 좀 도와 줄래요?\" (Bisa bantu saya dengan ini?) Ramah dan sopan, cocok untuk sebaya atau yang lebih muda. Kepada orang tua atau pelanggan, pakai -아 / -어 주시겠어요 yang lebih hormat. Menambah 좀 membuatnya lebih halus."
+  "x": "Buat bentuk -아 / -어 lalu tambahkan 줄래요 untuk menanyakan apakah lawan bicara bersedia melakukan sesuatu untuk Anda: 닫아 줄래요, 도와 줄래요, 해 줄래요. \"문 좀 닫아 줄래요?\" (Maukah kamu menutup pintu?) \"이것 좀 도와 줄래요?\" (Bisakah kamu membantu saya dengan ini?) Bentuk ini ramah dan sopan, cocok untuk orang sebaya atau yang lebih muda. Dengan teman dekat, hilangkan 요 dan katakan 줄래: \"전화 좀 받아 줄래?\" (Maukah kamu mengangkat telepon?) Kepada orang yang lebih tua atau pelanggan, pakai -아 / -어 주시겠어요, yang lebih hormat. Menambah 좀 membuatnya lebih halus. Ia berakhir dengan nada naik karena merupakan pertanyaan.",
+  "mw": [
+   "Jangan gabungkan 주세요 dan 줄래요; pilih satu akhiran: 닫아 줄래요?",
+   "줄게요 menawarkan melakukan sesuatu untuk orang lain; untuk memintanya, pakai 줄래요."
+  ],
+  "ow": {
+   "주세": "주세 hanya bagian dari 주세요; untuk menanyakan kesediaan, akhirannya memerlukan 줄래요.",
+   "줄게요": "줄게요 berarti 'saya akan melakukannya untukmu'; meminta orang lain memerlukan 줄래요.",
+   "줘서요": "줘서요 menyatakan alasan ('karena saya memberi'); ia tidak meminta bantuan.",
+   "주러요": "주러요 bukan akhiran yang benar; bentuk permintaannya adalah 줄래요.",
+   "줘서": "줘서 berarti 'karena saya memberi'; ia klausa alasan dan bukan permintaan.",
+   "주러": "주러 berarti 'untuk memberi'; ia menyatakan tujuan, bukan permintaan, jadi 줄래요 diperlukan.",
+   "줄게": "줄게 berarti 'saya akan melakukannya untukmu' dalam ujaran santai; meminta orang memerlukan 줄래."
+  }
  },
  "soft-neunde": {
   "t": "-는데요 / -(으)ㄴ데요 – akhiran pelunak",
-  "x": "Verba, 있다, 없다, dan bentuk lampau memakai 는데요; adjektiva ㄴ데요 atau 은데요; nomina 인데요. Kalimat dibiarkan terbuka, memberi latar dan menunggu reaksi, sehingga penolakan atau fakta terdengar lembut: \"지금 바쁜데요.\" (Saya sedang sibuk, sih...) \"저는 잘 모르는데요.\" (Saya kurang tahu...) \"여보세요, 민수 씨 있는데요.\" (Halo, Minsu ada, tapi...) Jangan tulis 바쁘는데요: 바쁘다 adalah adjektiva."
+  "x": "Verba, 있다, 없다, dan bentuk lampau memakai 는데요; adjektiva memakai ㄴ데요 atau 은데요; nomina memakai 인데요. Akhiran ini membiarkan kalimat menggantung, memberi latar dan menunggu tanggapan, sehingga penolakan atau fakta terdengar lembut: \"지금 바쁜데요.\" (Saya sedang sibuk sekarang, sih...) \"저는 잘 모르는데요.\" (Saya kurang tahu, sih...) \"여보세요, 민수 씨 있는데요.\" (Halo, Minsu ada, tetapi...) Jangan menulis 바쁘는데요: 바쁘다 adalah adjektiva. Intonasi penting: nada sedikit naik mengundang balasan, dan akhiran yang sama sering dipakai untuk membuka percakapan.",
+  "mw": [
+   "바쁘다 adalah adjektiva, jadi memakai ㄴ데요: 바쁜데요, bukan 바쁘는데요.",
+   "Verba memakai 는데요 dengan 는 utuh: 오는데요, bukan 온데요."
+  ],
+  "ow": {
+   "서": "서 menyatakan alasan jika ditambahkan pada beberapa batang (-아서); akhiran pelembut di sini adalah 데요.",
+   "다": "다 adalah akhiran pernyataan biasa; kalimat ini dibiarkan menggantung dengan 데요 yang melembutkan.",
+   "요": "요 saja membuat kalimat sopan, tetapi tidak menambah nuansa melembutkan; 데요 yang menambahnya.",
+   "게": "게 mengubah adjektiva menjadi adverbia; akhiran yang menggantung dan melembutkan di sini adalah 데요.",
+   "데다": "데다 bukan akhiran yang benar setelah batang adjektiva; akhiran pelembutnya adalah 데요.",
+   "데도": "데도 berarti 'meskipun' dan menghubungkan dua klausa; akhiran pelembutnya adalah 데요.",
+   "데서": "데서 berarti 'di tempat' (misalnya 가는 데서); akhiran pelembutnya adalah 데요."
+  }
  },
  "surprise-neyo": {
   "t": "-네요 – baru sadar, terkejut",
-  "x": "Tambahkan 네요 pada batang apa pun ketika baru menyadari sesuatu dan bereaksi. Batang ㄹ kehilangan ㄹ (멀다 → 머네요); lampaunya -았네요 / -었네요. \"한국어를 잘하시네요.\" (Wah, bahasa Korea Anda bagus!) \"밖에 눈이 오네요.\" (Lihat, di luar turun salju.) \"벌써 열두 시네요.\" (Sudah jam dua belas.) Untuk hal yang dialami saat ini, bukan fakta yang sudah lama diketahui, dan bukan rencana sendiri."
+  "x": "Tambahkan 네요 pada batang apa pun saat Anda baru menyadari sesuatu dan menanggapinya. Batang berakhiran ㄹ menghilangkan ㄹ (멀다 → 머네요); kala lampaunya -았네요 / -었네요, dengan kontraksi yang biasa (크다 → 컸네요). \"한국어를 잘하시네요.\" (Wah, Anda pandai berbahasa Korea!) \"밖에 눈이 오네요.\" (Lihat, salju turun.) \"벌써 열두 시네요.\" (Sudah jam dua belas.) Pakai untuk hal yang Anda alami saat ini, bukan untuk fakta yang sudah lama diketahui, dan bukan untuk rencana sendiri. Nadanya hangat dan sering menunjukkan kekaguman atau sedikit keterkejutan. Batang tidak memerlukan tambahan 다 atau 어: 덥네요, 맛있네요.",
+  "mw": [
+   "네요 langsung melekat pada batang; jangan menambah 다 atau 어: 좋네요, bukan 좋다요.",
+   "Kala lampaunya adalah 컸네요 yang terkontraksi, bukan 크었네요."
+  ],
+  "ow": {
+   "습니다": "습니다 adalah pernyataan fakta yang formal; ia tidak membawa kesan baru menyadari sesuatu.",
+   "다요": "다요 bukan akhiran yang benar; akhiran menyadari 네요 langsung melekat pada batang.",
+   "어서": "어서 menyatakan alasan ('karena'); ia tidak mengungkapkan menyadari sesuatu.",
+   "아서": "아서 menyatakan alasan ('karena'); ia tidak mengungkapkan menyadari sesuatu.",
+   "어요": "어요 adalah pernyataan sopan biasa; ia tidak membawa kesan menyadari sesuatu.",
+   "덥다요": "덥다요 bukan akhiran yang benar; akhiran menyadari langsung melekat pada batang: 덥네요.",
+   "덥아요": "덥아요 mengabaikan ketakteraturan ㅂ; 덥다 menjadi 더워요, dan menyadari memerlukan 덥네요.",
+   "덥어요": "덥어요 mengabaikan ketakteraturan ㅂ; 덥다 menjadi 더워요, dan menyadari memerlukan 덥네요.",
+   "오다요": "오다요 bukan akhiran yang benar; akhiran menyadari 네요 langsung melekat pada batang: 오네요.",
+   "오아요": "오아요 bukan kontraksi yang benar; 오다 menjadi 와요, dan menyadari memerlukan 오네요.",
+   "컸다요": "컸다요 bukan akhiran yang benar; bentuk menyadari kala lampau adalah 컸네요.",
+   "컸아요": "컸아요 bukan bentuk yang benar; bentuk menyadari kala lampau adalah 컸네요.",
+   "크었네요": "크었네요 melewatkan kontraksi 크 + 었; bentuk yang benar adalah 컸네요.",
+   "맛있으네요": "맛있으네요 menambah 으 yang tidak perlu; 네요 langsung melekat: 맛있네요.",
+   "맛있다요": "맛있다요 bukan akhiran yang benar; akhiran menyadari adalah 맛있네요.",
+   "맛있아요": "맛있아요 bukan bentuk yang benar; 맛있다 memakai 어요, dan menyadari memerlukan 맛있네요."
+  }
  },
  "guess-l-geot-gata": {
   "t": "-(으)ㄹ 것 같아요 – mungkin",
