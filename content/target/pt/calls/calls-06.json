@@ -1,0 +1,3282 @@
+[
+ {
+  "id": "pt-padaria",
+  "em": "🥖",
+  "lv": "A1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Na padaria",
+  "tr": "At the bakery",
+  "role": "a bakery clerk",
+  "words": [
+   "pão",
+   "queijo",
+   "leite",
+   "bolo",
+   "quero",
+   "por favor"
+  ],
+  "phrases": [
+   [
+    "Quero dois pães, por favor.",
+    "I want two rolls, please."
+   ],
+   [
+    "Quanto é?",
+    "How much is it?"
+   ],
+   [
+    "Mais nada, obrigado.",
+    "Nothing else, thanks."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Bom dia! O que você quer?",
+    "o": [
+     "Bom dia! Quero pão.",
+     "Quero dois pães, por favor.",
+     "Eu quero um bolo."
+    ],
+    "min": 2,
+    "kw": [
+     "quero",
+     "pao",
+     "bolo"
+    ],
+    "br": [
+     [
+      "pao|paes",
+      "Pão fresquinho, muito bem."
+     ],
+     [
+      "bolo",
+      "O bolo está ótimo."
+     ]
+    ],
+    "re": "Muito bem!",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Quer mais alguma coisa?",
+    "o": [
+     "Quero também leite.",
+     "Sim, um queijo, por favor.",
+     "Não, mais nada, obrigado."
+    ],
+    "min": 2,
+    "kw": [
+     "leite",
+     "queijo",
+     "nada"
+    ],
+    "br": [
+     [
+      "leite",
+      "Leite está aqui."
+     ],
+     [
+      "queijo",
+      "Queijo é ótimo com pão."
+     ],
+     [
+      "nada",
+      "Tudo bem."
+     ]
+    ],
+    "re": "Certo.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Você quer pagar em dinheiro ou no cartão?",
+    "o": [
+     "No cartão, por favor.",
+     "Eu pago em dinheiro.",
+     "Prefiro pagar no cartão."
+    ],
+    "min": 2,
+    "kw": [
+     "cartao",
+     "dinheiro"
+    ],
+    "br": [
+     [
+      "cartao",
+      "Certo, no cartão."
+     ],
+     [
+      "dinheiro",
+      "Certo, em dinheiro."
+     ]
+    ],
+    "re": "Tudo bem.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "São dez reais. Aqui está o pão. Tenha um bom dia!",
+    "o": [
+     "Obrigado! Tenha um bom dia também.",
+     "Obrigada, até logo!",
+     "Muito obrigado, tchau!"
+    ],
+    "min": 2,
+    "kw": [
+     "obrigad",
+     "tchau",
+     "dia"
+    ],
+    "br": [
+     [
+      "obrigad",
+      "De nada!"
+     ],
+     [
+      "tchau|logo",
+      "Até logo!"
+     ]
+    ],
+    "re": "De nada!",
+    "next": "end"
+   }
+  },
+  "end": "Até a próxima! Volte sempre."
+ },
+ {
+  "id": "pt-minha-casa",
+  "em": "🏠",
+  "lv": "A1",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Minha casa",
+  "tr": "My home",
+  "role": "a new friend visiting your home",
+  "words": [
+   "casa",
+   "sala",
+   "cozinha",
+   "quarto",
+   "grande",
+   "moro"
+  ],
+  "phrases": [
+   [
+    "Eu moro em um apartamento.",
+    "I live in an apartment."
+   ],
+   [
+    "Minha casa é pequena.",
+    "My house is small."
+   ],
+   [
+    "Tem dois quartos.",
+    "It has two bedrooms."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Oi! Onde você mora?",
+    "o": [
+     "Eu moro em São Paulo.",
+     "Moro em um apartamento.",
+     "Eu moro em uma casa pequena."
+    ],
+    "min": 2,
+    "kw": [
+     "moro",
+     "apartamento",
+     "casa"
+    ],
+    "br": [
+     [
+      "apartamento",
+      "Que legal, apartamento!"
+     ],
+     [
+      "casa",
+      "Casa é bom!"
+     ]
+    ],
+    "re": "Que legal!",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Sua casa é grande ou pequena?",
+    "o": [
+     "Minha casa é pequena.",
+     "Ela é grande e bonita.",
+     "É um apartamento pequeno."
+    ],
+    "min": 2,
+    "kw": [
+     "grande",
+     "pequen"
+    ],
+    "br": [
+     [
+      "grande",
+      "Que bom! Espaço é ótimo."
+     ],
+     [
+      "pequen",
+      "Pequena é aconchegante."
+     ]
+    ],
+    "re": "Entendi.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Quantos quartos tem?",
+    "o": [
+     "Tem dois quartos.",
+     "Tem um quarto e uma sala.",
+     "Tem três quartos."
+    ],
+    "min": 2,
+    "kw": [
+     "quarto",
+     "sala"
+    ],
+    "br": [
+     [
+      "dois",
+      "Dois quartos, muito bem."
+     ],
+     [
+      "tres",
+      "Três quartos, que ótimo!"
+     ],
+     [
+      "um",
+      "Um quarto é suficiente."
+     ]
+    ],
+    "re": "Certo.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Qual é o seu lugar preferido da casa?",
+    "o": [
+     "Eu gosto da cozinha.",
+     "Meu lugar preferido é a sala.",
+     "Eu gosto do meu quarto."
+    ],
+    "min": 3,
+    "kw": [
+     "cozinha",
+     "sala",
+     "quarto"
+    ],
+    "br": [
+     [
+      "cozinha",
+      "Eu também amo a cozinha!"
+     ],
+     [
+      "sala",
+      "A sala é ótima para descansar."
+     ],
+     [
+      "quarto",
+      "O quarto é bem tranquilo."
+     ]
+    ],
+    "re": "Que bom!",
+    "next": "end"
+   }
+  },
+  "end": "Obrigada por me contar! Sua casa parece ótima."
+ },
+ {
+  "id": "pt-hotel-reserva",
+  "em": "🏨",
+  "lv": "A2",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Reservando um quarto de hotel",
+  "tr": "Booking a hotel room",
+  "role": "a hotel receptionist",
+  "words": [
+   "reserva",
+   "quarto",
+   "diária",
+   "café da manhã",
+   "hóspede",
+   "chave"
+  ],
+  "phrases": [
+   [
+    "Eu tenho uma reserva no meu nome.",
+    "I have a reservation under my name."
+   ],
+   [
+    "O café da manhã está incluído?",
+    "Is breakfast included?"
+   ],
+   [
+    "Qual é a senha do wi-fi?",
+    "What is the wi-fi password?"
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Boa tarde! Você tem uma reserva?",
+    "o": [
+     "Boa tarde! Sim, tenho uma reserva no meu nome.",
+     "Tenho, sim. Reservei um quarto para três noites.",
+     "Não tenho reserva. Vocês têm um quarto livre?"
+    ],
+    "min": 5,
+    "kw": [
+     "reserva",
+     "quarto",
+     "noites"
+    ],
+    "br": [
+     [
+      "nao tenho",
+      "Vamos verificar se há um quarto livre."
+     ],
+     [
+      "reserv",
+      "Perfeito, vou procurar seu nome."
+     ]
+    ],
+    "re": "Um momento, por favor.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Encontrei! Você prefere uma cama de casal ou duas camas de solteiro?",
+    "o": [
+     "Prefiro uma cama de casal.",
+     "Quero duas camas de solteiro, por favor.",
+     "Uma cama de casal está ótimo."
+    ],
+    "min": 4,
+    "kw": [
+     "casal",
+     "solteiro",
+     "cama"
+    ],
+    "br": [
+     [
+      "casal",
+      "Cama de casal, anotado."
+     ],
+     [
+      "solteiro",
+      "Duas camas, anotado."
+     ]
+    ],
+    "re": "Anotado.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "A diária é de duzentos reais. O café da manhã está incluído.",
+    "o": [
+     "Ótimo! A que horas começa o café da manhã?",
+     "Está bom. Posso pagar com cartão?",
+     "Perfeito. Tem wi-fi no quarto?"
+    ],
+    "min": 4,
+    "kw": [
+     "cafe",
+     "cartao",
+     "wi-?fi",
+     "horas"
+    ],
+    "br": [
+     [
+      "cafe|horas",
+      "O café é servido das seis às dez horas."
+     ],
+     [
+      "cartao",
+      "Sim, aceitamos todos os cartões."
+     ],
+     [
+      "wi",
+      "Sim, o wi-fi é grátis no hotel inteiro."
+     ]
+    ],
+    "re": "Certo.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Esta é a chave do quarto 305, no terceiro andar. Precisa de mais alguma coisa?",
+    "o": [
+     "Não, obrigado. Onde fica o elevador?",
+     "Sim, preciso de uma toalha extra.",
+     "Só uma pergunta: a que horas é o check-out?"
+    ],
+    "min": 4,
+    "kw": [
+     "elevador",
+     "toalha",
+     "check",
+     "horas"
+    ],
+    "br": [
+     [
+      "elevador",
+      "O elevador fica à direita."
+     ],
+     [
+      "toalha",
+      "Vou mandar uma toalha agora."
+     ],
+     [
+      "horas|check",
+      "O check-out é até o meio-dia."
+     ]
+    ],
+    "re": "Perfeito.",
+    "next": "end"
+   }
+  },
+  "end": "Tenha uma ótima estadia!"
+ },
+ {
+  "id": "pt-farmacia",
+  "em": "💊",
+  "lv": "A2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Na farmácia",
+  "tr": "At the pharmacy",
+  "role": "a pharmacist",
+  "words": [
+   "remédio",
+   "dor de cabeça",
+   "febre",
+   "comprimido",
+   "receita",
+   "xarope"
+  ],
+  "phrases": [
+   [
+    "Estou com dor de cabeça.",
+    "I have a headache."
+   ],
+   [
+    "Preciso de um remédio para tosse.",
+    "I need a cough medicine."
+   ],
+   [
+    "Quantas vezes por dia?",
+    "How many times a day?"
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Boa tarde! Como posso ajudar?",
+    "o": [
+     "Boa tarde! Estou com dor de cabeça.",
+     "Estou com tosse e um pouco de febre.",
+     "Preciso de um remédio para dor de garganta."
+    ],
+    "min": 4,
+    "kw": [
+     "dor",
+     "tosse",
+     "febre",
+     "remedio"
+    ],
+    "br": [
+     [
+      "cabeca",
+      "Dor de cabeça é bem comum."
+     ],
+     [
+      "tosse|febre",
+      "Vamos ver o que ajuda."
+     ],
+     [
+      "garganta",
+      "Garganta irritada incomoda."
+     ]
+    ],
+    "re": "Entendi.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Há quantos dias você está assim?",
+    "o": [
+     "Estou assim há dois dias.",
+     "Desde ontem de manhã.",
+     "Faz três dias que estou mal."
+    ],
+    "min": 3,
+    "kw": [
+     "dias",
+     "ontem",
+     "desde"
+    ],
+    "br": [
+     [
+      "dois|tres|dias",
+      "Já faz alguns dias, então."
+     ],
+     [
+      "ontem",
+      "Começou ontem, então."
+     ]
+    ],
+    "re": "Certo.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Você tem alergia a algum remédio?",
+    "o": [
+     "Não, não tenho alergia.",
+     "Sim, tenho alergia a penicilina.",
+     "Não sei, acho que não."
+    ],
+    "min": 3,
+    "kw": [
+     "alergia",
+     "nao"
+    ],
+    "br": [
+     [
+      "penicilina",
+      "Então vou evitar esse tipo de remédio."
+     ],
+     [
+      "nao",
+      "Ótimo, então não há problema."
+     ]
+    ],
+    "re": "Tudo bem.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Tome um comprimido a cada oito horas, após comer.",
+    "o": [
+     "Quantos dias eu devo tomar?",
+     "Posso tomar com água?",
+     "Obrigado. Preciso de receita?"
+    ],
+    "min": 4,
+    "kw": [
+     "dias",
+     "agua",
+     "receita"
+    ],
+    "br": [
+     [
+      "dias",
+      "Por três dias, no máximo."
+     ],
+     [
+      "agua",
+      "Sim, com um copo de água."
+     ],
+     [
+      "receita",
+      "Não precisa de receita para esse."
+     ]
+    ],
+    "re": "Combinado.",
+    "next": "end"
+   }
+  },
+  "end": "Melhoras! Descanse bastante."
+ },
+ {
+  "id": "pt-festa-junina",
+  "em": "🎉",
+  "lv": "B1",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Festa junina",
+  "tr": "June festival",
+  "role": "a friend inviting you to a festa junina",
+  "words": [
+   "quadrilha",
+   "fogueira",
+   "canjica",
+   "bandeirinhas",
+   "tradição",
+   "milho"
+  ],
+  "phrases": [
+   [
+    "Eu nunca fui a uma festa junina.",
+    "I have never been to a festa junina."
+   ],
+   [
+    "Eu gostaria de experimentar a canjica.",
+    "I would like to try canjica."
+   ],
+   [
+    "É uma tradição que vem do interior.",
+    "It is a tradition from the countryside."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "No sábado vai ter uma festa junina na escola do meu primo. Você já foi a alguma?",
+    "o": [
+     "Nunca fui, mas tenho muita curiosidade.",
+     "Já fui uma vez, quando morava no Nordeste.",
+     "Não conheço, pode me explicar como é?"
+    ],
+    "min": 6,
+    "kw": [
+     "nunca",
+     "curiosidade",
+     "explicar",
+     "fui"
+    ],
+    "br": [
+     [
+      "nunca|nao conheco",
+      "Então você vai adorar a novidade!"
+     ],
+     [
+      "ja fui",
+      "Que bom! Então você conhece a tradição."
+     ]
+    ],
+    "re": "Vai ser divertido.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "É uma festa tradicional de junho, com comidas típicas, danças e fogueira. Que comida você gostaria de experimentar?",
+    "o": [
+     "Eu gostaria de experimentar a canjica.",
+     "Quero provar a pamonha e o bolo de fubá.",
+     "Acho que vou comer de tudo um pouco."
+    ],
+    "min": 6,
+    "kw": [
+     "canjica",
+     "milho",
+     "bolo",
+     "tudo"
+    ],
+    "br": [
+     [
+      "canjica",
+      "A canjica é doce e muito gostosa."
+     ],
+     [
+      "milho",
+      "O milho é a estrela da festa."
+     ],
+     [
+      "tudo",
+      "Gostei da animação!"
+     ]
+    ],
+    "re": "Boa escolha.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Todo mundo vai de roupa de caipira. Você tem alguma roupa assim?",
+    "o": [
+     "Não tenho, mas posso pegar emprestada.",
+     "Tenho uma camisa xadrez e um chapéu de palha.",
+     "Acho que vou comprar algo simples."
+    ],
+    "min": 6,
+    "kw": [
+     "camisa",
+     "chapeu",
+     "emprestad",
+     "comprar"
+    ],
+    "br": [
+     [
+      "xadrez|chapeu",
+      "Perfeito, já está quase pronto!"
+     ],
+     [
+      "emprestad",
+      "Posso emprestar uma roupa minha."
+     ],
+     [
+      "comprar",
+      "Há lojas com roupas baratas hoje."
+     ]
+    ],
+    "re": "Combinado.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Depois tem a quadrilha, uma dança em grupo. Você vai dançar com a gente?",
+    "o": [
+     "Vou tentar, mas não sei dançar bem.",
+     "Claro! Vou me divertir bastante com os meus amigos.",
+     "Prefiro assistir, mas vou aplaudir todo mundo."
+    ],
+    "min": 6,
+    "kw": [
+     "dancar",
+     "divertir",
+     "assistir",
+     "tentar"
+    ],
+    "br": [
+     [
+      "tentar|nao sei",
+      "Não se preocupe, alguém vai ajudar."
+     ],
+     [
+      "claro|divertir",
+      "Adorei o ânimo!"
+     ],
+     [
+      "assistir",
+      "Tudo bem, a plateia é importante."
+     ]
+    ],
+    "re": "Que legal!",
+    "next": "end"
+   }
+  },
+  "end": "Então combinado! Nos vemos no sábado."
+ },
+ {
+  "id": "pt-academia",
+  "em": "🏋️",
+  "lv": "B1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Começando na academia",
+  "tr": "Starting at the gym",
+  "role": "a personal trainer at a gym",
+  "words": [
+   "treino",
+   "musculação",
+   "alongamento",
+   "frequência",
+   "objetivo",
+   "hábito"
+  ],
+  "phrases": [
+   [
+    "Faz um mês que eu não pratico exercício.",
+    "I haven't exercised for a month."
+   ],
+   [
+    "Meu objetivo é ter mais energia.",
+    "My goal is to have more energy."
+   ],
+   [
+    "Posso treinar três vezes por semana.",
+    "I can train three times a week."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Seja bem-vindo à academia! Qual é o seu objetivo com o treino?",
+    "o": [
+     "Quero perder peso e ter mais energia.",
+     "Meu objetivo é ganhar força e melhorar a saúde.",
+     "Preciso aliviar o estresse do trabalho."
+    ],
+    "min": 6,
+    "kw": [
+     "peso",
+     "energia",
+     "forca",
+     "estresse"
+    ],
+    "br": [
+     [
+      "peso",
+      "Perder peso é possível com constância."
+     ],
+     [
+      "energia|forca",
+      "Ótimo, isso vem com o tempo."
+     ],
+     [
+      "estresse",
+      "O exercício ajuda bastante nisso."
+     ]
+    ],
+    "re": "Entendi.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Você pratica algum exercício atualmente?",
+    "o": [
+     "Faz um ano que eu não pratico nada.",
+     "Eu caminho às vezes, mas sem regularidade.",
+     "Antigamente eu jogava futebol com os amigos."
+    ],
+    "min": 6,
+    "kw": [
+     "caminho",
+     "futebol",
+     "ano",
+     "nada"
+    ],
+    "br": [
+     [
+      "nada|ano",
+      "Então vamos começar com calma."
+     ],
+     [
+      "caminho",
+      "Caminhar já é um bom começo."
+     ],
+     [
+      "futebol",
+      "O futebol ajuda muito no condicionamento."
+     ]
+    ],
+    "re": "Certo.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Quantas vezes por semana você pode treinar?",
+    "o": [
+     "Posso treinar três vezes por semana.",
+     "Só consigo ir aos fins de semana.",
+     "Acho que consigo vir de manhã, antes do trabalho."
+    ],
+    "min": 6,
+    "kw": [
+     "vezes",
+     "semana",
+     "manha",
+     "fins"
+    ],
+    "br": [
+     [
+      "tres",
+      "Três vezes é uma boa frequência."
+     ],
+     [
+      "fins",
+      "Dois dias já ajudam, mas o ideal é mais."
+     ],
+     [
+      "manha",
+      "Cedo é o melhor horário, sem fila."
+     ]
+    ],
+    "re": "Anotado.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Você tem alguma dor ou problema de saúde que eu deva saber?",
+    "o": [
+     "Tenho um pouco de dor no joelho esquerdo.",
+     "Não, estou bem. Fiz exames recentemente.",
+     "Às vezes sinto dor nas costas."
+    ],
+    "min": 6,
+    "kw": [
+     "dor",
+     "joelho",
+     "costas",
+     "exames"
+    ],
+    "br": [
+     [
+      "joelho",
+      "Vamos cuidar para não forçar o joelho."
+     ],
+     [
+      "costas",
+      "Vamos incluir alongamento para as costas."
+     ],
+     [
+      "exames",
+      "Ótimo, então vamos começar."
+     ]
+    ],
+    "re": "Obrigado por avisar.",
+    "next": "end"
+   }
+  },
+  "end": "Combinado! Amanhã começamos o primeiro treino."
+ },
+ {
+  "id": "pt-home-office",
+  "em": "💻",
+  "lv": "B1",
+  "kind": "chat",
+  "who": "ama",
+  "title": "Trabalhando de casa",
+  "tr": "Working from home",
+  "role": "a colleague who works remotely",
+  "words": [
+   "home office",
+   "reunião",
+   "prazo",
+   "distração",
+   "rotina",
+   "produtivo"
+  ],
+  "phrases": [
+   [
+    "Eu me concentro melhor em casa.",
+    "I concentrate better at home."
+   ],
+   [
+    "Às vezes sinto falta dos colegas.",
+    "Sometimes I miss my colleagues."
+   ],
+   [
+    "Criei uma rotina para trabalhar.",
+    "I created a routine for working."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Você trabalha de casa agora, não é? Como está sendo essa experiência?",
+    "o": [
+     "Está sendo bem melhor do que eu imaginava.",
+     "No começo foi difícil, mas já me acostumei.",
+     "Gosto muito, porque economizo tempo no trânsito."
+    ],
+    "min": 6,
+    "kw": [
+     "melhor",
+     "dificil",
+     "acostumei",
+     "transito"
+    ],
+    "br": [
+     [
+      "transito|economizo",
+      "Realmente, o trânsito cansa muito."
+     ],
+     [
+      "dificil|acostumei",
+      "Todo mundo sofre no começo."
+     ],
+     [
+      "melhor",
+      "Que bom ouvir isso!"
+     ]
+    ],
+    "re": "Entendi.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "E como é a sua rotina? Você consegue manter horários?",
+    "o": [
+     "Acordo às sete e começo a trabalhar às oito.",
+     "Criei uma rotina com pausas para o almoço e um café.",
+     "Continuo tentando organizar melhor os meus horários."
+    ],
+    "min": 6,
+    "kw": [
+     "rotina",
+     "acordo",
+     "pausas",
+     "horarios"
+    ],
+    "br": [
+     [
+      "acordo|oito",
+      "Boa disciplina!"
+     ],
+     [
+      "pausas|rotina",
+      "Pausas fazem muita diferença."
+     ],
+     [
+      "tentando",
+      "É normal, leva um tempo."
+     ]
+    ],
+    "re": "Certo.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "O que mais atrapalha sua concentração em casa?",
+    "o": [
+     "O barulho dos vizinhos e do celular.",
+     "Às vezes, as tarefas domésticas me distraem.",
+     "Quase nada, porque tenho um quarto só para o trabalho."
+    ],
+    "min": 6,
+    "kw": [
+     "barulho",
+     "tarefas",
+     "quarto",
+     "celular"
+    ],
+    "br": [
+     [
+      "barulho|celular",
+      "Fones de ouvido ajudam bastante."
+     ],
+     [
+      "tarefas",
+      "É fácil querer lavar a louça de repente."
+     ],
+     [
+      "quarto",
+      "Ter um espaço próprio ajuda muito."
+     ]
+    ],
+    "re": "Faz sentido.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Você sente falta do escritório e dos colegas?",
+    "o": [
+     "Sinto, principalmente do almoço com a equipe.",
+     "Um pouco, mas prefiro trabalhar em silêncio.",
+     "Sim, por isso vou ao escritório uma vez por semana."
+    ],
+    "min": 6,
+    "kw": [
+     "sinto",
+     "almoco",
+     "silencio",
+     "escritorio"
+    ],
+    "br": [
+     [
+      "sinto|almoco",
+      "Contato com a equipe faz falta mesmo."
+     ],
+     [
+      "silencio",
+      "O silêncio ajuda a produzir mais."
+     ],
+     [
+      "semana",
+      "Um modelo híbrido parece equilibrado."
+     ]
+    ],
+    "re": "Entendo.",
+    "next": "end"
+   }
+  },
+  "end": "Foi ótimo conversar! Boa sorte com o trabalho."
+ },
+ {
+  "id": "pt-transporte-publico",
+  "em": "🚇",
+  "lv": "B2",
+  "kind": "chat",
+  "who": "carlos",
+  "title": "Debatendo o transporte público",
+  "tr": "Debating public transport",
+  "role": "a neighbor who commutes every day",
+  "words": [
+   "trânsito",
+   "metrô",
+   "tarifa",
+   "investimento",
+   "superlotado",
+   "mobilidade"
+  ],
+  "phrases": [
+   [
+    "Se houvesse mais linhas, muita gente deixaria o carro em casa.",
+    "If there were more lines, many people would leave their car at home."
+   ],
+   [
+    "Acho fundamental que o governo invista mais.",
+    "I think it is essential for the government to invest more."
+   ],
+   [
+    "Embora seja caro, compensa.",
+    "Although it is expensive, it pays off."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Você pega o metrô todos os dias, não é? Qual é a sua opinião sobre o transporte público da cidade?",
+    "o": [
+     "Acho que melhorou, embora ainda seja superlotado nos horários de pico.",
+     "Na minha opinião, falta investimento, principalmente nos bairros afastados.",
+     "Funciona razoavelmente, mas depende muito da região onde a pessoa mora."
+    ],
+    "min": 8,
+    "kw": [
+     "opiniao",
+     "investimento",
+     "superlotado",
+     "pico"
+    ],
+    "br": [
+     [
+      "investimento|falta",
+      "Concordo, o investimento é insuficiente."
+     ],
+     [
+      "superlotado|pico",
+      "Nos horários de pico é realmente difícil."
+     ],
+     [
+      "razoavelmente|regiao",
+      "É verdade, a desigualdade entre regiões é grande."
+     ]
+    ],
+    "re": "Interessante.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Muita gente prefere o carro. Por que você acha que isso acontece?",
+    "o": [
+     "Acho que as pessoas desconfiam da pontualidade dos ônibus.",
+     "Provavelmente porque o carro oferece mais conforto e segurança.",
+     "Em parte, porque a cidade foi planejada em torno do carro."
+    ],
+    "min": 8,
+    "kw": [
+     "pontualidade",
+     "conforto",
+     "seguranca",
+     "planejada"
+    ],
+    "br": [
+     [
+      "pontualidade",
+      "A falta de pontualidade afasta as pessoas."
+     ],
+     [
+      "conforto|seguranca",
+      "Conforto e segurança pesam muito na escolha."
+     ],
+     [
+      "planejada",
+      "Verdade, o planejamento urbano privilegiou o carro."
+     ]
+    ],
+    "re": "Faz sentido.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "E se a tarifa fosse gratuita? Isso resolveria o problema?",
+    "o": [
+     "Ajudaria, mas só se houvesse também mais linhas e mais ônibus.",
+     "Acho que não resolveria sozinho, porque o dinheiro precisaria vir de algum lugar.",
+     "Se fosse gratuita, mais pessoas usariam, mas a qualidade poderia cair."
+    ],
+    "min": 8,
+    "kw": [
+     "gratuita",
+     "linhas",
+     "dinheiro",
+     "qualidade"
+    ],
+    "br": [
+     [
+      "linhas|onibus",
+      "Sem ampliar a rede, a gratuidade não basta."
+     ],
+     [
+      "dinheiro",
+      "O financiamento é a questão central."
+     ],
+     [
+      "qualidade",
+      "Esse é um risco real."
+     ]
+    ],
+    "re": "Ponto importante.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "O que você faria se fosse prefeito para melhorar a mobilidade?",
+    "o": [
+     "Eu investiria em corredores de ônibus e em ciclovias seguras.",
+     "Faria o possível para integrar ônibus, metrô e trem em um só bilhete.",
+     "Se eu fosse prefeito, reduziria a tarifa e ampliaria os horários noturnos."
+    ],
+    "min": 8,
+    "kw": [
+     "investiria",
+     "corredores",
+     "bilhete",
+     "tarifa"
+    ],
+    "br": [
+     [
+      "corredores|ciclovias",
+      "Corredores exclusivos agilizam muito o trajeto."
+     ],
+     [
+      "bilhete|integrar",
+      "A integração tarifária faria diferença."
+     ],
+     [
+      "tarifa|noturnos",
+      "Seria uma medida bem popular."
+     ]
+    ],
+    "re": "Boa proposta.",
+    "next": "end"
+   }
+  },
+  "end": "Foi uma ótima conversa. Quem sabe um dia o sistema melhora."
+ },
+ {
+  "id": "pt-carnaval",
+  "em": "🎭",
+  "lv": "B2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Carnaval: tradição ou turismo?",
+  "tr": "Carnival: tradition or tourism?",
+  "role": "a cultural journalist interviewing you",
+  "words": [
+   "bloco",
+   "fantasia",
+   "patrimônio",
+   "turismo",
+   "manifestação",
+   "comercialização"
+  ],
+  "phrases": [
+   [
+    "Receio que a festa esteja perdendo a essência.",
+    "I fear the festival is losing its essence."
+   ],
+   [
+    "Se não houvesse turistas, muitos blocos não existiriam.",
+    "If there were no tourists, many blocos would not exist."
+   ],
+   [
+    "É preciso preservar a tradição.",
+    "The tradition needs to be preserved."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Para você, o que o carnaval representa para a cultura brasileira?",
+    "o": [
+     "Para mim, é uma das maiores manifestações populares do país.",
+     "Representa a mistura de culturas que formou o Brasil.",
+     "Acho que é uma festa que une pessoas de todas as classes sociais."
+    ],
+    "min": 8,
+    "kw": [
+     "manifestacao",
+     "culturas",
+     "classes",
+     "populares"
+    ],
+    "br": [
+     [
+      "manifestacao|populares",
+      "Realmente, tem raízes populares fortes."
+     ],
+     [
+      "culturas",
+      "A mistura de influências é marcante."
+     ],
+     [
+      "classes",
+      "Ele reúne gente muito diferente."
+     ]
+    ],
+    "re": "Interessante.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Alguns dizem que o carnaval virou um grande negócio. Você concorda?",
+    "o": [
+     "Em parte, sim: hoje os patrocinadores decidem muita coisa.",
+     "Concordo, embora o lado comercial também gere empregos.",
+     "Discordo, porque os blocos de rua mantêm o espírito original."
+    ],
+    "min": 8,
+    "kw": [
+     "patrocinadores",
+     "negocio",
+     "empregos",
+     "blocos"
+    ],
+    "br": [
+     [
+      "patrocinadores|negocio",
+      "A comercialização preocupa muita gente."
+     ],
+     [
+      "empregos",
+      "Os empregos temporários são relevantes."
+     ],
+     [
+      "blocos|original",
+      "Os blocos de rua são mesmo o coração da festa."
+     ]
+    ],
+    "re": "Entendo.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Os turistas ajudam ou atrapalham a festa?",
+    "o": [
+     "Ajudam economicamente, mas podem encarecer tudo para os moradores.",
+     "Se não houvesse turistas, muitos blocos não teriam como se sustentar.",
+     "Depende: o problema não é o turista, é a falta de regras."
+    ],
+    "min": 8,
+    "kw": [
+     "turistas",
+     "economicamente",
+     "regras",
+     "moradores"
+    ],
+    "br": [
+     [
+      "economicamente|moradores",
+      "O equilíbrio entre os dois lados é delicado."
+     ],
+     [
+      "sustentar",
+      "O apoio financeiro realmente conta."
+     ],
+     [
+      "regras",
+      "Regras claras evitariam muitos conflitos."
+     ]
+    ],
+    "re": "Boa observação.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "O que você faria para preservar a essência do carnaval?",
+    "o": [
+     "Eu daria mais apoio aos blocos pequenos e às escolas de samba.",
+     "Propunha que os moradores participassem das decisões sobre a festa.",
+     "Investiria em educação cultural, para que os jovens conheçam a história."
+    ],
+    "min": 8,
+    "kw": [
+     "apoio",
+     "blocos",
+     "educacao",
+     "historia"
+    ],
+    "br": [
+     [
+      "apoio|blocos",
+      "Apoiar os pequenos blocos é essencial."
+     ],
+     [
+      "moradores|decisoes",
+      "A participação local daria mais legitimidade."
+     ],
+     [
+      "educacao|historia",
+      "Educar também preserva a tradição."
+     ]
+    ],
+    "re": "Obrigada pela reflexão.",
+    "next": "end"
+   }
+  },
+  "end": "Muito obrigada! Foi uma entrevista excelente."
+ },
+ {
+  "id": "pt-alimentacao",
+  "em": "🥗",
+  "lv": "B2",
+  "kind": "chat",
+  "who": "carlos",
+  "title": "Alimentação saudável",
+  "tr": "Healthy eating",
+  "role": "a nutritionist talking with you",
+  "words": [
+   "ultraprocessado",
+   "equilibrada",
+   "hábito",
+   "porção",
+   "saciedade",
+   "açúcar"
+  ],
+  "phrases": [
+   [
+    "Se eu comesse menos açúcar, teria mais disposição.",
+    "If I ate less sugar, I would have more energy."
+   ],
+   [
+    "É importante que a dieta seja equilibrada.",
+    "It is important that the diet be balanced."
+   ],
+   [
+    "Não adianta fazer dieta radical.",
+    "There is no point in a radical diet."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Como você descreveria a sua alimentação hoje em dia?",
+    "o": [
+     "Procuro comer bem, mas com o trabalho acabo recorrendo a lanches rápidos.",
+     "Acho que como razoavelmente, embora exagere nos doces.",
+     "Não é das melhores, porque quase não tenho tempo para cozinhar."
+    ],
+    "min": 8,
+    "kw": [
+     "lanches",
+     "doces",
+     "cozinhar",
+     "tempo"
+    ],
+    "br": [
+     [
+      "lanches|rapidos",
+      "Lanches rápidos costumam ser ultraprocessados."
+     ],
+     [
+      "doces|exagere",
+      "O açúcar escondido engana muita gente."
+     ],
+     [
+      "cozinhar|tempo",
+      "A falta de tempo é o obstáculo mais comum."
+     ]
+    ],
+    "re": "Entendi.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Muita gente tenta fazer dietas radicais. O que pensa sobre isso?",
+    "o": [
+     "Acho que não adianta, porque a pessoa acaba voltando aos antigos hábitos.",
+     "Considero perigoso, exceto se houver acompanhamento profissional adequado.",
+     "Penso que mudar aos poucos funciona melhor do que cortar tudo de uma vez."
+    ],
+    "min": 8,
+    "kw": [
+     "habitos",
+     "perigoso",
+     "aos poucos",
+     "acompanhamento"
+    ],
+    "br": [
+     [
+      "habitos|adianta",
+      "O efeito sanfona é muito comum."
+     ],
+     [
+      "perigoso|acompanhamento",
+      "Sem orientação, há riscos reais."
+     ],
+     [
+      "aos poucos",
+      "Mudanças graduais duram mais."
+     ]
+    ],
+    "re": "Concordo.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Se você pudesse mudar um único hábito agora, qual seria?",
+    "o": [
+     "Eu trocaria os refrigerantes por água, para reduzir o açúcar.",
+     "Eu começaria a preparar marmitas para a semana inteira.",
+     "Eu comeria mais verduras e frutas em todas as refeições."
+    ],
+    "min": 8,
+    "kw": [
+     "refrigerantes",
+     "marmitas",
+     "verduras",
+     "frutas"
+    ],
+    "br": [
+     [
+      "refrigerante|agua",
+      "Cortar refrigerantes já faz grande diferença."
+     ],
+     [
+      "marmita",
+      "Marmitas ajudam a controlar as porções."
+     ],
+     [
+      "verduras|frutas",
+      "Fibras trazem saciedade e energia."
+     ]
+    ],
+    "re": "Ótima escolha.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Algumas pessoas dizem que comer bem é caro. Você concorda?",
+    "o": [
+     "Em parte, mas comida de verdade costuma sair mais barata que os industrializados.",
+     "Concordo, sobretudo quando se compra frutas fora da estação.",
+     "Depende: o feijão com arroz é barato e muito nutritivo."
+    ],
+    "min": 8,
+    "kw": [
+     "caro",
+     "barata",
+     "feijao",
+     "estacao"
+    ],
+    "br": [
+     [
+      "feijao|arroz",
+      "O básico brasileiro é muito completo."
+     ],
+     [
+      "estacao|caro",
+      "Comprar produtos da estação ajuda a economizar."
+     ],
+     [
+      "barata|industrializados",
+      "Planejar a compra reduz o gasto."
+     ]
+    ],
+    "re": "Faz sentido.",
+    "next": "end"
+   }
+  },
+  "end": "Ótimo! Com pequenas mudanças, os resultados aparecem."
+ },
+ {
+  "id": "pt-contrato-servicos",
+  "em": "📑",
+  "lv": "C1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Revisando um contrato de prestação de serviços",
+  "tr": "Reviewing a service contract",
+  "role": "a lawyer reviewing a contract with a client",
+  "words": [
+   "cláusula",
+   "rescisão",
+   "multa",
+   "prazo",
+   "vigência",
+   "foro",
+   "obrigação",
+   "aditivo"
+  ],
+  "phrases": [
+   [
+    "Gostaria de rever a cláusula que trata da rescisão.",
+    "I would like to review the termination clause."
+   ],
+   [
+    "Caso haja descumprimento, a multa será aplicada.",
+    "If there is a breach, the penalty will apply."
+   ],
+   [
+    "Convém formalizar a alteração por meio de um aditivo.",
+    "It is advisable to formalize the change through an addendum."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Li o contrato com atenção. Qual cláusula o senhor gostaria de discutir primeiro?",
+    "o": [
+     "Gostaria de começar pela cláusula de rescisão, que me parece muito desfavorável.",
+     "Preocupa-me a multa prevista em caso de rescisão antecipada, pois é desproporcional.",
+     "Primeiro, quero entender a cláusula sobre o prazo de vigência do contrato."
+    ],
+    "min": 8,
+    "kw": [
+     "clausula",
+     "rescisao",
+     "multa",
+     "prazo"
+    ],
+    "br": [
+     [
+      "rescis",
+      "Realmente, essa cláusula merece cuidado."
+     ],
+     [
+      "multa",
+      "A multa é, de fato, um ponto sensível."
+     ],
+     [
+      "prazo|vigencia",
+      "O prazo precisa estar bem definido."
+     ]
+    ],
+    "re": "Entendo a sua preocupação.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "O que o senhor sugere para equilibrar as obrigações das duas partes?",
+    "o": [
+     "Sugiro que a multa seja reduzida e que o aviso passe a ser de trinta dias.",
+     "Seria razoável que ambas as partes tivessem o mesmo direito de rescindir o contrato.",
+     "Proponho limitar a multa a um valor proporcional ao tempo restante do contrato."
+    ],
+    "min": 9,
+    "kw": [
+     "sugiro",
+     "proporcional",
+     "aviso",
+     "direito"
+    ],
+    "br": [
+     [
+      "sugir|propon",
+      "É uma proposta sensata, e a outra parte tende a aceitá-la."
+     ],
+     [
+      "proporcional",
+      "A proporcionalidade é um bom argumento jurídico."
+     ],
+     [
+      "direito",
+      "A reciprocidade é essencial."
+     ]
+    ],
+    "re": "Anotei a sua sugestão.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "E se a outra parte não aceitar essas alterações?",
+    "o": [
+     "Se não as aceitar, preferirei não assinar, pois o risco seria excessivo para a empresa.",
+     "Caso a outra parte resista, poderemos propor uma cláusula de revisão após seis meses.",
+     "Quando eles responderem, avaliaremos se vale a pena negociar ponto por ponto."
+    ],
+    "min": 9,
+    "kw": [
+     "caso",
+     "aceitar",
+     "assinar",
+     "negociar"
+    ],
+    "br": [
+     [
+      "assinar",
+      "Prudente. Não convém assinar com dúvidas."
+     ],
+     [
+      "revis",
+      "Uma cláusula de revisão é uma boa solução intermediária."
+     ],
+     [
+      "negoci",
+      "Negociar ponto por ponto costuma funcionar."
+     ]
+    ],
+    "re": "É uma posição compreensível.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Há algum aspecto do foro ou da lei aplicável que o preocupe?",
+    "o": [
+     "Prefiro que eventuais litígios sejam resolvidos na minha cidade, e não na do contratante.",
+     "Gostaria de prever a arbitragem como forma de solução de conflitos.",
+     "Quem for prejudicado deverá poder recorrer sem custos excessivos."
+    ],
+    "min": 9,
+    "kw": [
+     "foro",
+     "litigios",
+     "arbitragem",
+     "conflitos"
+    ],
+    "br": [
+     [
+      "foro|cidade",
+      "A escolha do foro pode pesar muito."
+     ],
+     [
+      "arbitragem",
+      "A arbitragem é mais rápida, ainda que custe mais."
+     ],
+     [
+      "recorrer|custos",
+      "Os custos do processo são mesmo relevantes."
+     ]
+    ],
+    "re": "Ponto relevante, vou incluí-lo.",
+    "next": "n5"
+   },
+   "n5": {
+    "m": "Podemos então formalizar essas mudanças. Como o senhor prefere proceder?",
+    "o": [
+     "Prefiro que as alterações constem de um aditivo, assinado por ambas as partes.",
+     "Enviarei a minuta revisada amanhã, para que o senhor a aprove antes da assinatura.",
+     "Assim que tudo estiver acordado, assinaremos o documento na presença de testemunhas."
+    ],
+    "min": 9,
+    "kw": [
+     "aditivo",
+     "minuta",
+     "assinatura",
+     "testemunhas"
+    ],
+    "br": [
+     [
+      "aditivo",
+      "Um aditivo resolve a questão com segurança."
+     ],
+     [
+      "minuta",
+      "Aguardarei a minuta."
+     ],
+     [
+      "assina|testemunha",
+      "Perfeito, é o procedimento adequado."
+     ]
+    ],
+    "re": "Combinado, então.",
+    "next": "end"
+   }
+  },
+  "end": "Muito bem! Assim que a minuta chegar, revisaremos juntos. Foi uma conversa produtiva."
+ },
+ {
+  "id": "pt-selecao-mestrado",
+  "em": "🎓",
+  "lv": "C1",
+  "kind": "role",
+  "who": "ama",
+  "title": "Defendendo um projeto de pesquisa na seleção de mestrado",
+  "tr": "Defending a research project at a master’s admission",
+  "role": "a member of a master’s admission panel",
+  "words": [
+   "pesquisa",
+   "hipótese",
+   "metodologia",
+   "orientador",
+   "referencial",
+   "relevância",
+   "dissertação",
+   "bolsa"
+  ],
+  "phrases": [
+   [
+    "A hipótese central do meu projeto é a seguinte.",
+    "The central hypothesis of my project is as follows."
+   ],
+   [
+    "Pretendo adotar uma abordagem qualitativa.",
+    "I intend to adopt a qualitative approach."
+   ],
+   [
+    "Esta pesquisa contribui para preencher uma lacuna.",
+    "This research helps fill a gap."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Conte-nos qual é o tema do seu projeto e por que ele é relevante.",
+    "o": [
+     "Meu projeto investiga o impacto da leitura precoce no desempenho escolar, tema ainda pouco estudado.",
+     "Pretendo analisar como a migração interna transforma as identidades culturais nas periferias.",
+     "O tema é relevante porque preenche uma lacuna na literatura sobre educação no campo."
+    ],
+    "min": 9,
+    "kw": [
+     "projeto",
+     "tema",
+     "relevante",
+     "lacuna"
+    ],
+    "br": [
+     [
+      "lacuna",
+      "De fato, a literatura ainda é escassa nessa área."
+     ],
+     [
+      "impacto|analis",
+      "Um tema pertinente."
+     ],
+     [
+      "relevan",
+      "Gostamos de projetos com impacto social."
+     ]
+    ],
+    "re": "Interessante, prossiga.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Qual é a sua hipótese e que metodologia o senhor pretende adotar?",
+    "o": [
+     "Minha hipótese é que o hábito de leitura influencia diretamente o rendimento, e adotarei uma abordagem mista.",
+     "Pretendo realizar entrevistas em profundidade e, depois, cruzar os dados com indicadores oficiais.",
+     "A metodologia combinará análise documental e observação em sala de aula."
+    ],
+    "min": 9,
+    "kw": [
+     "hipotese",
+     "metodologia",
+     "entrevistas",
+     "dados"
+    ],
+    "br": [
+     [
+      "hipotese",
+      "Uma hipótese clara facilita o trabalho."
+     ],
+     [
+      "entrevista",
+      "As entrevistas exigem um cuidado ético considerável."
+     ],
+     [
+      "documental|observa",
+      "Combinar métodos fortalece os resultados."
+     ]
+    ],
+    "re": "Compreendo o desenho da pesquisa.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Quais autores sustentam o seu referencial teórico?",
+    "o": [
+     "Baseio-me sobretudo em Paulo Freire, mas dialogo também com autores contemporâneos.",
+     "O referencial combina a sociologia da educação com estudos recentes sobre letramento.",
+     "Continuo aprofundando as leituras, e meu futuro orientador poderá me indicar outras obras."
+    ],
+    "min": 9,
+    "kw": [
+     "referencial",
+     "freire",
+     "autores",
+     "leituras"
+    ],
+    "br": [
+     [
+      "freire",
+      "Uma escolha sólida e consagrada."
+     ],
+     [
+      "sociologia|letramento",
+      "Uma combinação promissora."
+     ],
+     [
+      "orientador",
+      "O orientador certamente ajudará nesse ponto."
+     ]
+    ],
+    "re": "Entendo a sua abordagem teórica.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Que dificuldades o senhor prevê ao longo da pesquisa?",
+    "o": [
+     "Prevejo dificuldade para obter autorização das escolas, mas já iniciei os primeiros contatos.",
+     "O maior desafio será conciliar o trabalho de campo com o meu emprego atual.",
+     "Se os dados forem insuficientes, ajustarei o recorte da amostra."
+    ],
+    "min": 9,
+    "kw": [
+     "dificuldade",
+     "autorizacao",
+     "desafio",
+     "amostra"
+    ],
+    "br": [
+     [
+      "autoriza",
+      "Os trâmites costumam ser demorados."
+     ],
+     [
+      "emprego|conciliar",
+      "Muitos candidatos enfrentam esse dilema."
+     ],
+     [
+      "amostra|dados",
+      "Ajustar o recorte é prudente."
+     ]
+    ],
+    "re": "Realismo é sempre bem-vindo.",
+    "next": "n5"
+   },
+   "n5": {
+    "m": "Por fim, o que o senhor espera do programa e da orientação?",
+    "o": [
+     "Espero aprofundar minha formação e, no futuro, tornar-me docente e pesquisador.",
+     "Desejo contar com uma orientação rigorosa, que me desafie a ir além do que já sei.",
+     "Pretendo concluir a dissertação no prazo e publicar ao menos um artigo."
+    ],
+    "min": 9,
+    "kw": [
+     "programa",
+     "orientacao",
+     "dissertacao",
+     "artigo"
+    ],
+    "br": [
+     [
+      "docente|pesquisador",
+      "Uma trajetória coerente."
+     ],
+     [
+      "orientacao|rigorosa",
+      "Daremos o melhor para isso."
+     ],
+     [
+      "dissertacao|artigo",
+      "Ótima meta."
+     ]
+    ],
+    "re": "Agradecemos o seu interesse.",
+    "next": "end"
+   }
+  },
+  "end": "Agradecemos a sua apresentação. O resultado será divulgado na próxima semana."
+ },
+ {
+  "id": "pt-gestao-crise",
+  "em": "📰",
+  "lv": "C1",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Gerenciando uma crise de imagem",
+  "tr": "Managing a reputation crisis",
+  "role": "a press officer advising a company in crisis",
+  "words": [
+   "crise",
+   "nota",
+   "porta-voz",
+   "reputação",
+   "transparência",
+   "retratação",
+   "imprensa",
+   "medida"
+  ],
+  "phrases": [
+   [
+    "Precisamos divulgar uma nota esclarecendo os fatos.",
+    "We need to release a statement clarifying the facts."
+   ],
+   [
+    "A transparência é a melhor estratégia neste momento.",
+    "Transparency is the best strategy right now."
+   ],
+   [
+    "Assumimos a responsabilidade e adotaremos medidas.",
+    "We take responsibility and will adopt measures."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "A notícia já circula em todos os portais. Qual deve ser a nossa primeira atitude?",
+    "o": [
+     "Devemos divulgar imediatamente uma nota oficial, reconhecendo o problema e prometendo apuração.",
+     "Antes de tudo, convém reunir os fatos para não divulgarmos informações imprecisas.",
+     "A prioridade é designar um porta-voz que fale em nome da empresa."
+    ],
+    "min": 9,
+    "kw": [
+     "nota",
+     "fatos",
+     "porta-voz",
+     "apuracao"
+    ],
+    "br": [
+     [
+      "nota",
+      "Uma nota rápida evita especulações."
+     ],
+     [
+      "fatos",
+      "Informação confiável vem antes de tudo."
+     ],
+     [
+      "porta-voz",
+      "Um único porta-voz transmite coerência."
+     ]
+    ],
+    "re": "Faz sentido.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Os jornalistas perguntam se a empresa sabia do problema. Como respondemos?",
+    "o": [
+     "Responderemos com transparência: a empresa tomou conhecimento há dois dias e agiu de imediato.",
+     "Não convém negar o que possa ser provado depois, pois isso destruiria a nossa credibilidade.",
+     "Diremos apenas o que for comprovado e prometeremos novas informações em breve."
+    ],
+    "min": 9,
+    "kw": [
+     "transparencia",
+     "conhecimento",
+     "credibilidade",
+     "comprovado"
+    ],
+    "br": [
+     [
+      "transparencia",
+      "A honestidade protege a reputação."
+     ],
+     [
+      "credibilidade",
+      "É a credibilidade que está em jogo."
+     ],
+     [
+      "comprovado|informac",
+      "Prometer atualizações é uma boa prática."
+     ]
+    ],
+    "re": "Concordo com essa linha.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Alguns diretores querem culpar um fornecedor. O senhor concorda?",
+    "o": [
+     "Discordo: apontar culpados agora soaria como fuga de responsabilidade.",
+     "Só o faria se houvesse provas inequívocas, e ainda assim com muita cautela.",
+     "A empresa deve assumir a sua parte e deixar as investigações esclarecerem o restante."
+    ],
+    "min": 9,
+    "kw": [
+     "culpar",
+     "responsabilidade",
+     "provas",
+     "investigacoes"
+    ],
+    "br": [
+     [
+      "discord|fuga",
+      "Assumir a responsabilidade é mais prudente."
+     ],
+     [
+      "provas",
+      "As provas devem vir primeiro."
+     ],
+     [
+      "investiga",
+      "Investigação independente reforça a confiança."
+     ]
+    ],
+    "re": "Ponto delicado, de fato.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Que medidas concretas podemos anunciar para recuperar a confiança do público?",
+    "o": [
+     "Podemos anunciar uma auditoria independente e a criação de um canal para denúncias.",
+     "Ofereceremos a devolução do valor aos clientes afetados, sem burocracia.",
+     "Se houver falhas internas, os responsáveis serão afastados e o processo será revisto."
+    ],
+    "min": 9,
+    "kw": [
+     "auditoria",
+     "canal",
+     "devolucao",
+     "afastados"
+    ],
+    "br": [
+     [
+      "auditoria",
+      "Uma auditoria independente tem peso."
+     ],
+     [
+      "devolu|clientes",
+      "Reparar o cliente é fundamental."
+     ],
+     [
+      "afastad|processo",
+      "Mostra seriedade."
+     ]
+    ],
+    "re": "Medidas bem-vindas.",
+    "next": "n5"
+   },
+   "n5": {
+    "m": "Como saberemos, nas próximas semanas, se a estratégia está funcionando?",
+    "o": [
+     "Acompanharemos o tom das menções na imprensa e a evolução das reclamações dos clientes.",
+     "Faremos uma pesquisa de opinião para medir a confiança antes e depois das medidas.",
+     "Reuniremos a equipe toda semana para ajustar a comunicação conforme a reação do público."
+    ],
+    "min": 9,
+    "kw": [
+     "menções",
+     "pesquisa",
+     "confianca",
+     "semana"
+    ],
+    "br": [
+     [
+      "mencoes|imprensa",
+      "O monitoramento é indispensável."
+     ],
+     [
+      "pesquisa|opiniao",
+      "Os números orientam as decisões."
+     ],
+     [
+      "reuni|semana",
+      "A rotina de avaliação é essencial."
+     ]
+    ],
+    "re": "Muito bem, é um plano consistente.",
+    "next": "end"
+   }
+  },
+  "end": "Excelente. Com essa postura, a empresa tem boas chances de recuperar a confiança do público."
+ },
+ {
+  "id": "pt-investidor-empresa",
+  "em": "💼",
+  "lv": "C1",
+  "kind": "role",
+  "who": "ama",
+  "title": "Apresentando uma empresa emergente a um investidor",
+  "tr": "Pitching a young company to an investor",
+  "role": "an investor evaluating a young company",
+  "words": [
+   "investimento",
+   "mercado",
+   "receita",
+   "escala",
+   "concorrência",
+   "retorno",
+   "rodada",
+   "proposta"
+  ],
+  "phrases": [
+   [
+    "Estamos em busca de uma rodada de investimento.",
+    "We are looking for an investment round."
+   ],
+   [
+    "O mercado tem um potencial de crescimento expressivo.",
+    "The market has significant growth potential."
+   ],
+   [
+    "Nosso diferencial é a tecnologia própria.",
+    "Our edge is our own technology."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Tenho poucos minutos. Explique-me o que a sua empresa faz e que problema resolve.",
+    "o": [
+     "Desenvolvemos uma plataforma que reduz em metade o desperdício de alimentos nos restaurantes.",
+     "Resolvemos um problema recorrente das pequenas lojas: a gestão de estoque, que hoje é manual.",
+     "Nosso diferencial é uma tecnologia própria, que prevê a demanda com grande precisão."
+    ],
+    "min": 9,
+    "kw": [
+     "plataforma",
+     "problema",
+     "estoque",
+     "tecnologia"
+    ],
+    "br": [
+     [
+      "plataforma|desperdicio",
+      "Um problema real, sem dúvida."
+     ],
+     [
+      "estoque|gestao",
+      "Um nicho que ainda é mal atendido."
+     ],
+     [
+      "tecnologia|diferencial",
+      "O diferencial precisa ser defensável."
+     ]
+    ],
+    "re": "Entendi a ideia geral.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Qual é o tamanho do mercado e quem são os seus concorrentes?",
+    "o": [
+     "O mercado movimenta bilhões por ano, e os concorrentes atuais são soluções caras e pouco flexíveis.",
+     "Embora haja concorrência, nenhuma empresa oferece a nossa integração com os sistemas já existentes.",
+     "Estimamos atingir dez por cento do mercado em três anos, caso o crescimento se mantenha."
+    ],
+    "min": 9,
+    "kw": [
+     "mercado",
+     "concorrentes",
+     "integracao",
+     "crescimento"
+    ],
+    "br": [
+     [
+      "mercado|bilhoes",
+      "Um mercado grande atrai mais concorrentes."
+     ],
+     [
+      "integra|oferece",
+      "A integração é um bom argumento."
+     ],
+     [
+      "dez por cento|tres anos",
+      "Uma meta ambiciosa, mas possível."
+     ]
+    ],
+    "re": "Números interessantes.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Como a empresa ganha dinheiro hoje, e quanto fatura?",
+    "o": [
+     "Cobramos uma assinatura mensal e já faturamos o suficiente para cobrir os custos operacionais.",
+     "Nossa receita cresceu quarenta por cento nos últimos seis meses, e a base de clientes triplicou.",
+     "Ainda não somos lucrativos, mas a margem por cliente melhora a cada trimestre."
+    ],
+    "min": 9,
+    "kw": [
+     "assinatura",
+     "receita",
+     "clientes",
+     "margem"
+    ],
+    "br": [
+     [
+      "assinatura",
+      "Receita recorrente é muito valorizada."
+     ],
+     [
+      "receita|cresceu",
+      "Um crescimento expressivo."
+     ],
+     [
+      "lucrativ|margem",
+      "A margem é o que mais me interessa."
+     ]
+    ],
+    "re": "Compreendo o modelo.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Para que servirá o dinheiro que o senhor pede?",
+    "o": [
+     "Pretendemos contratar engenheiros e expandir as operações para outros estados.",
+     "Metade do valor irá para o desenvolvimento do produto, e o restante, para a área comercial.",
+     "Com o investimento, poderemos alcançar a escala necessária para competir com as grandes."
+    ],
+    "min": 9,
+    "kw": [
+     "contratar",
+     "expandir",
+     "escala",
+     "valor"
+    ],
+    "br": [
+     [
+      "contrat|engenheiro",
+      "Equipe forte é meio caminho andado."
+     ],
+     [
+      "metade|restante",
+      "Bem distribuído."
+     ],
+     [
+      "escala|competir",
+      "A escala é o grande desafio."
+     ]
+    ],
+    "re": "Faz sentido.",
+    "next": "n5"
+   },
+   "n5": {
+    "m": "Que retorno posso esperar, e qual é a sua proposta de participação?",
+    "o": [
+     "Propomos oferecer quinze por cento da empresa em troca do investimento, com perspectiva de retorno em cinco anos.",
+     "Estamos abertos a negociar, desde que a visão do fundador seja preservada.",
+     "Se as metas forem atingidas, o retorno poderá superar o esperado nesse tipo de negócio."
+    ],
+    "min": 9,
+    "kw": [
+     "participacao",
+     "retorno",
+     "negociar",
+     "metas"
+    ],
+    "br": [
+     [
+      "quinze|participacao",
+      "Vou analisar essa proposta com a minha equipe."
+     ],
+     [
+      "negociar|fundador",
+      "Flexibilidade é positiva."
+     ],
+     [
+      "metas|retorno",
+      "As metas devem ser realistas."
+     ]
+    ],
+    "re": "Voltarei a falar com o senhor em breve.",
+    "next": "end"
+   }
+  },
+  "end": "Gostei da apresentação. Enviarei uma resposta até o fim da semana."
+ },
+ {
+  "id": "pt-comite-etica",
+  "em": "⚖️",
+  "lv": "C2",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Diante do comitê de ética",
+  "tr": "Before the ethics committee",
+  "role": "the chair of an ethics committee examining a research project",
+  "words": [
+   "consentimento",
+   "anonimização",
+   "finalidade",
+   "proporcionalidade",
+   "salvaguarda",
+   "vulnerável",
+   "mérito",
+   "ressalva"
+  ],
+  "phrases": [
+   [
+    "Convém distinguir dois planos.",
+    "We should distinguish two levels."
+   ],
+   [
+    "Sem prejulgar as suas conclusões, observo que...",
+    "Without prejudging your conclusions, I note that..."
+   ],
+   [
+    "Com mais razão ainda, o consentimento deve ser livre.",
+    "All the more reason for consent to be free."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Lemos o seu protocolo com atenção. O que justifica a coleta de dados tão sensíveis?",
+    "o": [
+     "A finalidade é estritamente médica: sem esses dados, nenhuma conclusão confiável seria possível.",
+     "O benefício esperado para os pacientes compensa amplamente os riscos, desde que estes sejam devidamente contidos.",
+     "Reduzimos a coleta ao mínimo indispensável, de modo que cada variável responda a uma pergunta precisa."
+    ],
+    "min": 11,
+    "kw": [
+     "finalidade",
+     "beneficio",
+     "minimo",
+     "riscos"
+    ],
+    "br": [
+     [
+      "finalidade",
+      "Uma finalidade bem delimitada é, com efeito, indispensável."
+     ],
+     [
+      "beneficio",
+      "Resta demonstrar que esse benefício não é meramente hipotético."
+     ],
+     [
+      "minimo",
+      "A sobriedade na coleta depõe a seu favor."
+     ]
+    ],
+    "re": "O comitê toma nota dessa justificativa.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Parte dos participantes é vulnerável. Como o senhor assegura que o consentimento seja realmente livre?",
+    "o": [
+     "O consentimento será colhido por pessoa alheia à equipe, sem qualquer pressão, e poderá ser retirado a qualquer momento.",
+     "Quem não compreender plenamente o termo contará com um representante legal que o assista.",
+     "Não haverá nenhuma contrapartida que possa induzir a adesão, de sorte que a participação seja genuinamente voluntária."
+    ],
+    "min": 11,
+    "kw": [
+     "consentimento",
+     "vulneravel",
+     "voluntaria",
+     "retirado"
+    ],
+    "br": [
+     [
+      "consentimento|livre",
+      "Um consentimento sem coação é o cerne da questão."
+     ],
+     [
+      "representante|assista",
+      "A presença de um representante é, de fato, uma salvaguarda."
+     ],
+     [
+      "contrapartida|voluntaria",
+      "Evitar incentivos indevidos é louvável."
+     ]
+    ],
+    "re": "Observação pertinente.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "E quanto ao anonimato? Os dados poderiam ser identificados novamente?",
+    "o": [
+     "O risco é remoto, mas não inexistente; por isso adotaremos um anonimato reforçado e acesso restrito.",
+     "Os dados serão dissociados da identidade dos participantes antes mesmo de chegarem aos analistas.",
+     "Reconheço que nenhuma técnica é infalível, razão pela qual preveremos auditorias periódicas."
+    ],
+    "min": 11,
+    "kw": [
+     "anonimizacao",
+     "reidentificacao",
+     "acesso",
+     "auditorias"
+    ],
+    "br": [
+     [
+      "anonimiza|remoto",
+      "Admitir o risco residual é um sinal de honestidade científica."
+     ],
+     [
+      "dissociad|analistas",
+      "A separação prévia é uma medida sensata."
+     ],
+     [
+      "infalivel|auditoria",
+      "Auditorias periódicas são bem-vindas."
+     ]
+    ],
+    "re": "Registramos a sua resposta.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Suponhamos que os resultados sejam desfavoráveis a um grupo. Que cautelas o senhor tomaria na divulgação?",
+    "o": [
+     "Publicaria os resultados com ressalvas claras, evitando generalizações que estigmatizem esse grupo.",
+     "Antes de qualquer divulgação, submeteria as conclusões a uma revisão independente.",
+     "Se houver risco de uso indevido, retardaria a publicação até que se definam salvaguardas adequadas."
+    ],
+    "min": 11,
+    "kw": [
+     "resultados",
+     "ressalvas",
+     "estigmatizem",
+     "revisao"
+    ],
+    "br": [
+     [
+      "ressalva|estigmat",
+      "A responsabilidade na divulgação é tão importante quanto o rigor."
+     ],
+     [
+      "revisao|independente",
+      "Uma revisão externa confere legitimidade."
+     ],
+     [
+      "uso indevido|retardaria",
+      "Prudência digna de nota."
+     ]
+    ],
+    "re": "Ponto delicado, que o comitê considerará.",
+    "next": "n5"
+   },
+   "n5": {
+    "m": "Por fim, caso surjam efeitos adversos inesperados, o que o senhor fará?",
+    "o": [
+     "Suspenderei imediatamente a coleta e comunicarei o comitê no prazo mais curto possível.",
+     "Os participantes afetados receberão toda a assistência necessária, sem qualquer ônus para eles.",
+     "Submeter-me-ei a qualquer deliberação do comitê, inclusive à interrupção definitiva de todo o estudo, se necessário."
+    ],
+    "min": 11,
+    "kw": [
+     "efeitos",
+     "suspenderei",
+     "assistencia",
+     "interrupcao"
+    ],
+    "br": [
+     [
+      "suspend|comunic",
+      "A pronta comunicação é um dever elementar."
+     ],
+     [
+      "assistencia|onus",
+      "O amparo aos participantes é inegociável."
+     ],
+     [
+      "submeter|interrup",
+      "A deferência ao comitê é louvável."
+     ]
+    ],
+    "re": "O comitê agradece a sua franqueza.",
+    "next": "end"
+   }
+  },
+  "end": "Agradecemos os esclarecimentos. O comitê deliberará e lhe comunicará a decisão no prazo regulamentar."
+ },
+ {
+  "id": "pt-discurso-paraninfo",
+  "em": "🎤",
+  "lv": "C2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Preparando um discurso de paraninfo",
+  "tr": "Preparing a graduation speech",
+  "role": "an experienced speechwriter mentoring you",
+  "words": [
+   "paraninfo",
+   "formandos",
+   "trajetória",
+   "legado",
+   "gratidão",
+   "ofício",
+   "vocação",
+   "homenagem"
+  ],
+  "phrases": [
+   [
+    "Permitam-me, antes de tudo, agradecer a todos.",
+    "Allow me, first of all, to thank everyone."
+   ],
+   [
+    "Que a vossa trajetória honre quem vos trouxe até aqui.",
+    "May your path honor those who brought you here."
+   ],
+   [
+    "Quando vos deparardes com a adversidade, lembrai-vos disto.",
+    "When you face adversity, remember this."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Honrada com o convite, a senhora será paraninfa. Como pretende abrir o discurso?",
+    "o": [
+     "Pretendo abrir com uma palavra de gratidão aos pais e aos mestres, que sustentaram esta jornada.",
+     "Começarei com uma breve lembrança do primeiro dia de aula, para que todos se reconheçam nela.",
+     "Abrirei com uma citação que sintetize o espírito desta turma, sem cair no lugar-comum."
+    ],
+    "min": 11,
+    "kw": [
+     "gratidao",
+     "jornada",
+     "abrir",
+     "turma"
+    ],
+    "br": [
+     [
+      "gratidao|pais",
+      "Começar pela gratidão cria cumplicidade com a plateia."
+     ],
+     [
+      "primeiro dia|lembranca",
+      "A memória comum aproxima o orador do público."
+     ],
+     [
+      "citacao|lugar-comum",
+      "Fugir do lugar-comum já é meio caminho andado."
+     ]
+    ],
+    "re": "Boa abertura.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Qual será a mensagem central? Evite a exortação vazia.",
+    "o": [
+     "A mensagem central é que a vocação não se descobre de repente, mas se constrói com perseverança.",
+     "Quero dizer que o êxito profissional só tem sentido quando serve a algo maior do que nós mesmos.",
+     "Pretendo lembrar que o conhecimento, sem ética, é um instrumento perigoso."
+    ],
+    "min": 11,
+    "kw": [
+     "mensagem",
+     "vocacao",
+     "etica",
+     "sentido"
+    ],
+    "br": [
+     [
+      "vocacao|perseveranca",
+      "Uma ideia que ressoa com quem está começando."
+     ],
+     [
+      "sentido|maior",
+      "A dimensão coletiva dá peso ao discurso."
+     ],
+     [
+      "etica|perigoso",
+      "Um alerta oportuno em uma cerimônia dessas."
+     ]
+    ],
+    "re": "Uma ideia sólida.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Como evitar que o discurso soe pomposo ou distante da realidade dos formandos?",
+    "o": [
+     "Recorrerei a episódios concretos e a algum humor discreto, para que a solenidade não sufoque a sinceridade.",
+     "Falarei com simplicidade, evitando a retórica rebuscada, mesmo que a ocasião a peça.",
+     "Reconhecerei as incertezas que os aguardam, em vez de lhes prometer um futuro sem sobressaltos."
+    ],
+    "min": 11,
+    "kw": [
+     "episodios",
+     "humor",
+     "simplicidade",
+     "incertezas"
+    ],
+    "br": [
+     [
+      "episodio|humor",
+      "Um pouco de leveza humaniza o orador."
+     ],
+     [
+      "simplicidade|retorica",
+      "A simplicidade é a forma mais refinada de eloquência."
+     ],
+     [
+      "incerteza|sobressalto",
+      "A franqueza respeita a inteligência da plateia."
+     ]
+    ],
+    "re": "Excelente cautela.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Há um momento de homenagem. A quem a senhora dedicará palavras especiais?",
+    "o": [
+     "Dedicarei algumas palavras aos funcionários anônimos, sem os quais esta universidade não funcionaria.",
+     "Homenagearei os colegas que não puderam estar aqui, pois também fazem parte desta história.",
+     "Quem ajudou a turma nos momentos difíceis merece ser lembrado pelo nome."
+    ],
+    "min": 11,
+    "kw": [
+     "homenagem",
+     "funcionarios",
+     "colegas",
+     "nome"
+    ],
+    "br": [
+     [
+      "funcionario|anonimo",
+      "Reconhecer quem costuma passar despercebido é um gesto nobre."
+     ],
+     [
+      "colegas|ausentes|historia",
+      "Uma lembrança comovente."
+     ],
+     [
+      "nome|dificil",
+      "Citar nomes torna a homenagem sincera."
+     ]
+    ],
+    "re": "Um gesto generoso.",
+    "next": "n5"
+   },
+   "n5": {
+    "m": "Como fechará? Um bom desfecho deve ecoar na memória.",
+    "o": [
+     "Encerrarei com um voto simples: que ajam sempre de modo que possam se orgulhar do que forem.",
+     "Concluirei retomando a imagem da abertura, para que o discurso se feche como um círculo.",
+     "Terminarei com um brinde aos formandos e ao futuro que lhes cabe construir."
+    ],
+    "min": 11,
+    "kw": [
+     "encerrarei",
+     "voto",
+     "circulo",
+     "brinde"
+    ],
+    "br": [
+     [
+      "voto|orgulhar",
+      "Um voto sóbrio comove mais do que um discurso inflamado."
+     ],
+     [
+      "circulo|abertura",
+      "A estrutura circular dá unidade ao texto."
+     ],
+     [
+      "brinde|futuro",
+      "Um fecho caloroso e elegante."
+     ]
+    ],
+    "re": "Será um belo discurso.",
+    "next": "end"
+   }
+  },
+  "end": "Parece-me um discurso memorável. Ensaie-o em voz alta, e verá como as palavras ganham ritmo."
+ },
+ {
+  "id": "pt-analise-poema",
+  "em": "📜",
+  "lv": "C2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Analisando um poema de Drummond",
+  "tr": "Analyzing a poem by Drummond",
+  "role": "a literature professor leading a seminar on a poem",
+  "words": [
+   "eu lírico",
+   "metáfora",
+   "ironia",
+   "ritmo",
+   "imagem",
+   "verso",
+   "ambiguidade",
+   "estranhamento"
+  ],
+  "phrases": [
+   [
+    "O eu lírico manifesta um desencanto profundo.",
+    "The lyrical self expresses deep disenchantment."
+   ],
+   [
+    "A ambiguidade do verso final convida a várias leituras.",
+    "The ambiguity of the last line invites several readings."
+   ],
+   [
+    "Esse recurso produz um efeito de estranhamento.",
+    "This device produces an effect of estrangement."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Tomemos “No meio do caminho”. Que impressão inicial lhe causa a repetição da pedra?",
+    "o": [
+     "A repetição obsessiva sugere que o eu lírico não consegue superar o obstáculo, nem mentalmente.",
+     "Causa-me um efeito hipnótico: a pedra deixa de ser objeto e passa a ser uma fixação.",
+     "Quanto mais o verso se repete, mais o sentido se esvazia, e é justamente isso que perturba."
+    ],
+    "min": 11,
+    "kw": [
+     "repeticao",
+     "pedra",
+     "obstaculo",
+     "fixacao"
+    ],
+    "br": [
+     [
+      "repeti|obsessiv",
+      "De fato, a repetição é o motor do poema."
+     ],
+     [
+      "hipnotic|fixacao",
+      "A fixação traduz uma angústia mal resolvida."
+     ],
+     [
+      "esvazia|sentido",
+      "O esvaziamento do sentido é uma chave de leitura fecunda."
+     ]
+    ],
+    "re": "Observação aguda.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "A pedra seria, então, uma metáfora? De quê, a seu ver?",
+    "o": [
+     "Pode simbolizar qualquer entrave existencial, e é na indefinição que reside a sua força.",
+     "Leio-a como a imagem do que não se pode contornar: a perda, a doença, a própria finitude.",
+     "Talvez seja menos uma metáfora do que uma presença concreta, que resiste a qualquer interpretação."
+    ],
+    "min": 11,
+    "kw": [
+     "metafora",
+     "entrave",
+     "finitude",
+     "indefinicao"
+    ],
+    "br": [
+     [
+      "entrave|indefini",
+      "A indefinição é deliberada e produtiva."
+     ],
+     [
+      "perda|finitude",
+      "Uma leitura de tom existencial, bastante defensável."
+     ],
+     [
+      "concreta|resiste",
+      "Uma leitura que recusa o simbolismo fácil."
+     ]
+    ],
+    "re": "Uma hipótese instigante.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Reparemos na linguagem. Como o poeta consegue tanto com palavras tão simples?",
+    "o": [
+     "O vocabulário despojado cria um contraste com a densidade da experiência que se quer expressar.",
+     "A simplicidade formal é uma escolha irônica: o poema zomba da pompa lírica tradicional.",
+     "O ritmo entrecortado imita o tropeço diante da pedra, e a forma reflete o conteúdo."
+    ],
+    "min": 11,
+    "kw": [
+     "vocabulario",
+     "ironia",
+     "ritmo",
+     "forma"
+    ],
+    "br": [
+     [
+      "despojad|contraste",
+      "A economia verbal é, precisamente, a sua riqueza."
+     ],
+     [
+      "ironi|pompa",
+      "O modernismo rejeitava a retórica empolada."
+     ],
+     [
+      "ritmo|tropeco",
+      "A forma mimetiza o sentido, como se espera de um bom poema."
+     ]
+    ],
+    "re": "Um bom ponto.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Há quem veja nesse poema uma provocação aos leitores da época. Concorda?",
+    "o": [
+     "Concordo: ao recusar o lirismo convencional, o poema desafiava as expectativas de um público habituado ao rebuscamento.",
+     "Em parte; a provocação existe, mas não esgota o poema, que permanece vivo mesmo sem o contexto polêmico.",
+     "Discordo, pois reduzir a obra a um gesto de ruptura empobrece a sua dimensão humana."
+    ],
+    "min": 11,
+    "kw": [
+     "provocacao",
+     "leitores",
+     "ruptura",
+     "contexto"
+    ],
+    "br": [
+     [
+      "concordo|expectativas",
+      "A recepção escandalizada de 1928 confirma essa leitura."
+     ],
+     [
+      "em parte|vivo",
+      "Uma obra que sobrevive ao seu contexto é, por definição, clássica."
+     ],
+     [
+      "discordo|humana",
+      "Uma ressalva legítima e bem fundamentada."
+     ]
+    ],
+    "re": "Posição defensável.",
+    "next": "n5"
+   },
+   "n5": {
+    "m": "Para concluir: o que faz desse poema algo que ainda nos interpela hoje?",
+    "o": [
+     "Todos nós carregamos uma pedra, e o poema nos lembra, sem retórica, que o obstáculo é parte do caminho.",
+     "Sua ambiguidade permite que cada leitor nele projete a própria experiência, e isso o torna perene.",
+     "A recusa da consolação confere ao poema uma honestidade rara, que não envelhece."
+    ],
+    "min": 11,
+    "kw": [
+     "pedra",
+     "ambiguidade",
+     "leitor",
+     "honestidade"
+    ],
+    "br": [
+     [
+      "pedra|obstaculo",
+      "Uma síntese elegante."
+     ],
+     [
+      "ambiguidade|projete",
+      "A abertura de sentido é a marca dos grandes textos."
+     ],
+     [
+      "consolacao|honestidade",
+      "Uma conclusão sóbria e justa."
+     ]
+    ],
+    "re": "Muito bem formulado.",
+    "next": "end"
+   }
+  },
+  "end": "Excelente análise. Quem lê assim já está escrevendo, a seu modo, a própria crítica literária."
+ },
+ {
+  "id": "pt-negociacao-diplomatica",
+  "em": "🕊️",
+  "lv": "C2",
+  "kind": "role",
+  "who": "carlos",
+  "title": "Negociação diplomática",
+  "tr": "Diplomatic negotiation",
+  "role": "a diplomat from a neighboring country in a delicate negotiation",
+  "words": [
+   "tratado",
+   "soberania",
+   "mediação",
+   "concessão",
+   "reciprocidade",
+   "impasse",
+   "cláusula",
+   "distensão"
+  ],
+  "phrases": [
+   [
+    "Estamos dispostos a examinar uma fórmula de compromisso.",
+    "We are willing to examine a compromise formula."
+   ],
+   [
+    "Tal concessão não poderia prescindir de reciprocidade.",
+    "Such a concession could not dispense with reciprocity."
+   ],
+   [
+    "Manifestamos o desejo de uma solução duradoura.",
+    "We express the wish for a lasting solution."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Excelência, agradeço a sua presença. Qual é a posição do seu governo sobre a questão das águas compartilhadas?",
+    "o": [
+     "Nosso governo preconiza uma gestão conjunta, que respeite a soberania de ambos os países.",
+     "Estamos dispostos a dialogar, desde que se reconheçam os direitos históricos de nossas populações ribeirinhas.",
+     "Defendemos uma solução negociada, que evite a escalada de tensões na fronteira."
+    ],
+    "min": 11,
+    "kw": [
+     "soberania",
+     "gestao",
+     "dialogo",
+     "fronteira"
+    ],
+    "br": [
+     [
+      "soberania|conjunta",
+      "A soberania é, de fato, um princípio que ambos prezamos."
+     ],
+     [
+      "direitos|ribeirinh",
+      "Os direitos históricos devem ser considerados."
+     ],
+     [
+      "negociada|tens",
+      "Compartilhamos a preocupação em reduzir as tensões."
+     ]
+    ],
+    "re": "Registramos a posição de Vossa Excelência.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Nosso país não admitirá limitações unilaterais ao uso do rio. Como Vossa Excelência responde?",
+    "o": [
+     "Compreendemos a preocupação, mas qualquer limitação deveria ser recíproca, não imposta por uma das partes.",
+     "Não se trata de limitar, mas de regular, em benefício de ambas as nações.",
+     "Se o impasse persistir, poderemos recorrer à mediação de um terceiro país de confiança mútua."
+    ],
+    "min": 11,
+    "kw": [
+     "limitacoes",
+     "reciproca",
+     "impasse",
+     "mediacao"
+    ],
+    "br": [
+     [
+      "reciproc",
+      "A reciprocidade é um princípio razoável."
+     ],
+     [
+      "regular|beneficio",
+      "Regular em benefício mútuo é uma formulação aceitável."
+     ],
+     [
+      "mediacao|terceiro",
+      "A mediação pode ser a via mais prudente."
+     ]
+    ],
+    "re": "Tomamos nota.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "Que concessões o seu governo estaria disposto a fazer?",
+    "o": [
+     "Poderíamos reduzir a captação durante os períodos de seca, caso a outra parte faça o mesmo.",
+     "Admitimos a criação de uma comissão técnica binacional, com poderes de fiscalização.",
+     "Ofereceremos acesso a nossos dados hidrológicos, o que reforçaria a confiança entre as partes."
+    ],
+    "min": 11,
+    "kw": [
+     "concessoes",
+     "captacao",
+     "comissao",
+     "dados"
+    ],
+    "br": [
+     [
+      "captacao|seca",
+      "Uma proposta concreta, que merece estudo."
+     ],
+     [
+      "comissao|fiscalizacao",
+      "Uma comissão paritária daria legitimidade ao acordo."
+     ],
+     [
+      "dados|confianca",
+      "A transparência é um passo decisivo."
+     ]
+    ],
+    "re": "Há aí elementos aproveitáveis.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Como assegurar que o acordo seja cumprido, uma vez firmado?",
+    "o": [
+     "Prevendo mecanismos de verificação e sanções proporcionais em caso de descumprimento.",
+     "Submetendo eventuais controvérsias a um tribunal arbitral, cuja decisão será vinculante.",
+     "Estabelecendo revisões periódicas, de modo que o tratado acompanhe a evolução das circunstâncias."
+    ],
+    "min": 11,
+    "kw": [
+     "acordo",
+     "verificacao",
+     "tribunal",
+     "revisoes"
+    ],
+    "br": [
+     [
+      "verifica|sancao",
+      "Sem verificação, o tratado não teria efeito prático."
+     ],
+     [
+      "tribunal|arbitral",
+      "A arbitragem confere previsibilidade."
+     ],
+     [
+      "revisoes|periodicas",
+      "A flexibilidade evita futuras rupturas."
+     ]
+    ],
+    "re": "Uma questão essencial.",
+    "next": "n5"
+   },
+   "n5": {
+    "m": "Podemos, então, lavrar uma declaração conjunta?",
+    "o": [
+     "Podemos, sim, desde que o texto final seja submetido à aprovação de ambas as chancelarias.",
+     "Proponho que a declaração reafirme os princípios e remeta os detalhes a uma negociação posterior.",
+     "Será uma honra firmá-la, e confio em que ela marque o início de uma nova etapa de distensão."
+    ],
+    "min": 11,
+    "kw": [
+     "declaracao",
+     "chancelarias",
+     "principios",
+     "distensao"
+    ],
+    "br": [
+     [
+      "chancelaria|aprovacao",
+      "O rito diplomático será respeitado."
+     ],
+     [
+      "principios|detalhes",
+      "Uma boa fórmula para destravar o processo."
+     ],
+     [
+      "honra|distensao",
+      "Que assim seja, Excelência."
+     ]
+    ],
+    "re": "Registro com satisfação a sua disposição.",
+    "next": "end"
+   }
+  },
+  "end": "Muito bem! Que este encontro seja lembrado como o começo de uma amizade duradoura entre as nossas nações."
+ },
+ {
+  "id": "pt-entrevista-imprensa",
+  "em": "🎙️",
+  "lv": "C2",
+  "kind": "role",
+  "who": "ama",
+  "title": "Entrevista de imprensa",
+  "tr": "Press interview",
+  "role": "a veteran journalist interviewing you at a press conference",
+  "words": [
+   "declaração",
+   "polêmica",
+   "esclarecer",
+   "apuração",
+   "ressalva",
+   "posicionamento",
+   "repercussão",
+   "transparência"
+  ],
+  "phrases": [
+   [
+    "Gostaria de esclarecer um ponto que foi mal interpretado.",
+    "I would like to clarify a point that was misunderstood."
+   ],
+   [
+    "Não me cabe comentar processos em andamento.",
+    "It is not for me to comment on ongoing cases."
+   ],
+   [
+    "Reitero que sempre agi dentro da lei.",
+    "I reiterate that I have always acted within the law."
+   ]
+  ],
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "m": "Obrigada por nos receber. Sua última declaração gerou grande repercussão. O que o senhor quis dizer?",
+    "o": [
+     "Minha declaração foi tirada do contexto; o que pretendi dizer é que o debate precisa de mais serenidade.",
+     "Reconheço que a escolha das palavras foi infeliz, e é por isso que peço desculpas a quem se sentiu ofendido.",
+     "Mantenho o essencial do que disse, mas gostaria de esclarecer o alcance da minha fala."
+    ],
+    "min": 11,
+    "kw": [
+     "declaracao",
+     "contexto",
+     "desculpas",
+     "esclarecer"
+    ],
+    "br": [
+     [
+      "contexto|serenidade",
+      "O contexto importa, mas o público julga o que ouviu."
+     ],
+     [
+      "desculpas|infeliz",
+      "Reconhecer um erro tem valor."
+     ],
+     [
+      "mantenho|alcance",
+      "Então o senhor não recua?"
+     ]
+    ],
+    "re": "Compreendo a explicação.",
+    "next": "n2"
+   },
+   "n2": {
+    "m": "Segundo documentos obtidos pela nossa reportagem, o senhor sabia do problema desde o ano passado. Procede?",
+    "o": [
+     "Desconheço o teor desses documentos, e prefiro não comentar antes de examiná-los com cuidado.",
+     "Não procede: tomei ciência dos fatos somente este mês, e posso demonstrá-lo.",
+     "Reitero que sempre agi dentro da lei, e colaborarei com qualquer apuração que se faça necessária."
+    ],
+    "min": 11,
+    "kw": [
+     "documentos",
+     "procede",
+     "apuracao",
+     "lei"
+    ],
+    "br": [
+     [
+      "desconheco|teor",
+      "O senhor se compromete a examiná-los?"
+     ],
+     [
+      "nao procede|demonstr",
+      "Poderia apresentar essa comprovação?"
+     ],
+     [
+      "lei|apura",
+      "Nossa reportagem acompanhará as apurações."
+     ]
+    ],
+    "re": "Entendo.",
+    "next": "n3"
+   },
+   "n3": {
+    "m": "O senhor admite que houve falha na fiscalização?",
+    "o": [
+     "Admito que houve falhas de processo, mas atribuí-las a uma única pessoa seria simplista.",
+     "Se alguma irregularidade for comprovada, caberá a quem de direito responder por ela.",
+     "Prefiro chamar de oportunidade de aprimoramento, ainda que isso soe a eufemismo."
+    ],
+    "min": 11,
+    "kw": [
+     "falha",
+     "fiscalizacao",
+     "irregularidade",
+     "eufemismo"
+    ],
+    "br": [
+     [
+      "falhas|processo",
+      "É uma admissão relevante."
+     ],
+     [
+      "comprovada|responder",
+      "Uma resposta cautelosa, a do senhor."
+     ],
+     [
+      "aprimoramento|eufemismo",
+      "O senhor mesmo reconhece o eufemismo."
+     ]
+    ],
+    "re": "Fica registrado.",
+    "next": "n4"
+   },
+   "n4": {
+    "m": "Há quem peça a sua renúncia. O que responde a essas vozes?",
+    "o": [
+     "Respeito as críticas, mas não renunciarei enquanto não se esclarecerem os fatos.",
+     "Se perder a confiança de quem me elegeu, serei o primeiro a deixar o cargo.",
+     "A pressão pública é legítima, porém decisões dessa gravidade não se tomam sob o calor do momento."
+    ],
+    "min": 11,
+    "kw": [
+     "renuncia",
+     "criticas",
+     "confianca",
+     "cargo"
+    ],
+    "br": [
+     [
+      "nao renunciarei",
+      "Uma posição firme, em tempos de pressão."
+     ],
+     [
+      "confianca|cargo",
+      "Uma frase que muitos guardarão."
+     ],
+     [
+      "pressao|calor",
+      "Prudência ou resistência, dirão os leitores."
+     ]
+    ],
+    "re": "Muito bem!",
+    "next": "n5"
+   },
+   "n5": {
+    "m": "Para encerrar, o que o senhor diria ao público que o acompanha com desconfiança?",
+    "o": [
+     "Pediria a esse público que julgue pelos fatos e não pelo ruído, e me comprometo com a transparência.",
+     "Reafirmo meu respeito pelas pessoas e prometo prestar contas dos próximos passos, quando houver novidades.",
+     "Peço apenas que me concedam tempo para provar, com atos e não com palavras, o meu compromisso."
+    ],
+    "min": 11,
+    "kw": [
+     "publico",
+     "fatos",
+     "transparencia",
+     "compromisso"
+    ],
+    "br": [
+     [
+      "fatos|ruido",
+      "Os fatos, de fato, falarão por si."
+     ],
+     [
+      "prestar contas|passos",
+      "Cobraremos esse compromisso."
+     ],
+     [
+      "tempo|atos",
+      "O tempo dirá, e os atos também."
+     ]
+    ],
+    "re": "Obrigada pela entrevista.",
+    "next": "end"
+   }
+  },
+  "end": "Agradeço a sua disponibilidade. Acompanharemos o desdobramento dos fatos com atenção."
+ }
+]

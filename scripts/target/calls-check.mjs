@@ -5,7 +5,7 @@ import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath }
 const ti = process.argv.indexOf('--tl'), TL = ti > 0 ? process.argv[ti + 1] : 'es', CK = {
   es: { name: 'es-419', c2: true, extra: [/(^|[^\p{L}])(tío|tía|molar|guay|chaval|móvil|coche|patata|gilipollas)(?=$|[^\p{L}])/iu] },
   fr: { name: 'fr', c2: true, extra: [] },
-  pt: { name: 'pt-BR', extra: [] },
+  pt: { name: 'pt-BR', c2: true, extra: [] },
   // ko (korean-course.md §2): câu mẫu của người học ở thể lịch sự (해요체 …요 / 합쇼체 …니다 / …니까); số từ đếm theo 어절 (khoảng trắng)
   ko: { name: 'ko', extra: [], end: /(요|니다|니까|세요|까요)[.?!]$/u, words: t => String(t).trim().split(/\s+/).filter(Boolean).length },
   // ja (japanese-course.md W4): không có LanguageTool → câu mẫu của người học PHẢI ở thể lịch sự (end), từ đếm bằng Intl.Segmenter (cùng engine web), nhánh regex theo kana đã chuẩn hoá (engine foldRe)
