@@ -2527,43 +2527,179 @@
  },
  "because-neun-baram-e": {
   "t": "-는 바람에 – yüzünden (kötü)",
-  "x": "Fiil köküne 는 바람에 ekleyin (ㄹ kökleri ㄹ'yi düşürür). Beklenmedik bir olay genellikle istenmeyen sonuca yol açar, geçmişte anlatılır: \"길이 막히는 바람에 늦었어요.\" (Trafik tıkanınca geç kaldım.) \"갑자기 비가 오는 바람에 옷이 젖었어요.\" (Ani yağmur yüzünden giysilerim ıslandı.) \"휴대폰이 꺼지는 바람에 연락을 못 했어요.\" (Telefonum kapanınca haber veremedim.) 는'den önce geçmiş eki, sonrasında emir veya plan gelmez."
+  "x": "Fiil gövdesine 는 바람에 ekleyin (ㄹ gövdelerinde ㄹ düşer). Beklenmedik bir olay, çoğunlukla istenmeyen bir sonuca yol açar ve geçmiş zamanda anlatılır: \"길이 막히는 바람에 늦었어요.\" (Trafik tıkandığı için geç kaldım.) \"갑자기 비가 오는 바람에 옷이 젖었어요.\" (Ani yağmur yüzünden giysilerim ıslandı.) \"휴대폰이 꺼지는 바람에 연락을 못 했어요.\" (Telefonum kapandığı için ulaşamadım.) 는'den önce geçmiş zaman eki gelmez; sonrasında emir ya da gelecek plan da gelmez. Burada 바람 'rüzgâr' ya da 'neden' demektir, bu yüzden önündeki fiil hep 는 biçimini alır.",
+  "mw": [
+   "바람에 öncesinde geçmiş zaman eki olmaz: 막히는 바람에, 막힌 바람에 değil.",
+   "Sonuç emir olamaz: 옷이 젖었어요, 우산을 가져가세요 değil."
+  ],
+  "ow": {
+   "덕분에": "덕분에 'sayesinde' demektir ve iyi bir sonucu över; 는 바람에 istenmeyen sonucu gösterir, bu yüzden 바람에 gerekir.",
+   "동안에": "동안에 'sırasında' demektir ve bir zaman aralığını belirtir; neden bildirmez, neden için 바람에 gerekir.",
+   "위해서": "위해서 'amacıyla' demektir ve amaç bildirir; neden bildirmez, neden için 바람에 gerekir."
+  }
  },
  "thanks-to-deokbune": {
   "t": "-(으)ㄴ 덕분에 – sayesinde",
-  "x": "Fiiller yapılmış iş için genellikle (으)ㄴ 덕분에, süren iş için 는 덕분에; isimler 덕분에 alır. Olumlu sonucu bir şeye bağlar: \"선생님이 도와주신 덕분에 합격했어요.\" (Öğretmenimin yardımı sayesinde geçtim.) \"덕분에 잘 지내요.\" (Sayenizde iyiyim.) \"날씨가 좋은 덕분에 즐겁게 여행했어요.\" (Güzel hava sayesinde gezi keyifliydi.) Kötü sonuç için -(으)ㄴ 탓에; kötü sonuçta 덕분에 alaycı gelir."
+  "x": "Fiiller, bitmiş iş için genellikle (으)ㄴ 덕분에, süren iş için 는 덕분에 alır; adlar doğrudan 덕분에 alır. Olumlu bir sonucun nedenini över: \"선생님이 도와주신 덕분에 합격했어요.\" (Öğretmenimin yardımı sayesinde sınavı geçtim.) \"덕분에 잘 지내요.\" (Sayenizde iyiyim.) \"날씨가 좋은 덕분에 즐겁게 여행했어요.\" (Hava güzel olduğu için gezi keyifliydi.) Kötü sonuç için -(으)ㄴ 탓에 kullanılır; kötü sonuçla 덕분에 alaycı durur. Yalın 덕분에 ayrıca 'Nasılsınız?' sorusuna kibar bir yanıttır.",
+  "mw": [
+   "İyi sonuç 덕분에 alır, suçlayan 탓에 almaz: 도와주신 덕분에.",
+   "Addan sonra 덕분에 özne eki olmadan doğrudan gelir: 친구들 덕분에."
+  ],
+  "ow": {
+   "탓에": "탓에 kötü bir sonucun nedenini suçlar; bu cümle iyi bir sonucu över, bunun için 덕분에 gerekir.",
+   "바람에": "바람에 beklenmedik, istenmeyen bir neden bildirir; minnet dolu bir övgü için 덕분에 gerekir.",
+   "때문에서": "때문에서 gerçek bir biçim değildir; 때문에 yansız bir neden bildirir, teşekkür için 덕분에 gerekir."
+  }
  },
  "blame-eun-tase": {
   "t": "-(으)ㄴ / 는 탓에 – yüzünden (suçlama)",
-  "x": "Geçmiş fiiller ve sıfatlar (으)ㄴ 탓에, şimdiki fiiller 는 탓에, isimler 탓에 alır. Kötü sonucun nedenini suçlama sezdirerek söyler: \"잠을 못 잔 탓에 하루 종일 피곤해요.\" (Uyuyamadığım için bütün gün yorgunum.) \"성격이 급한 탓에 자주 실수해요.\" (Aceleci olduğumdan sık hata yaparım.) \"비 탓에 행사가 취소됐어요.\" (Yağmur yüzünden etkinlik iptal oldu.) İyi sonuç için 덕분에. 탓하다 birini suçlamaktır."
+  "x": "Geçmiş fiil ve sıfatlar (으)ㄴ 탓에, şimdiki fiiller 는 탓에, adlar 탓에 alır. Kötü bir sonucun nedenini belirtir ve suçlama içerir: \"잠을 못 잔 탓에 하루 종일 피곤해요.\" (Uyuyamadığım için bütün gün yorgunum.) \"성격이 급한 탓에 자주 실수해요.\" (Sabırsız olduğum için sık hata yaparım.) \"비 탓에 행사가 취소됐어요.\" (Etkinlik yağmur yüzünden iptal edildi.) İyi sonuçlar için 덕분에 kullanılır. 탓하다 birini suçlamak demektir. 때문에'den farklı olarak 탓에 hep olumsuz sonuca yönelir.",
+  "mw": [
+   "Kötü sonuç 탓에 alır, över gibi duran 덕분에 almaz: 못 잔 탓에.",
+   "Addan sonra biçim 탓에'dir, 탓이 değil: 비 탓에 행사가 취소됐어요."
+  ],
+  "ow": {
+   "덕분에": "덕분에 iyi bir sonucu över; bu cümlede sonuç kötüdür, bunun için 탓에 gerekir.",
+   "동안에": "동안에 'sırasında' demektir ve zaman aralığı bildirir; suçlanan nedeni belirtmez, bunun için 탓에 gerekir.",
+   "위해서": "위해서 'amacıyla' demektir ve amaç bildirir; suçlanan nedeni belirtmez, bunun için 탓에 gerekir.",
+   "반면에": "반면에 'öte yandan' demektir ve karşıtlık gösterir; neden bildirmez, bunun için 탓에 gerekir."
+  }
  },
  "almost-eul-ppeonhada": {
   "t": "-(으)ㄹ 뻔했다 – az kalsın",
-  "x": "Ünlüden sonra ㄹ 뻔했어요 (갈 뻔), ünsüzden sonra 을 뻔했어요 (죽을 뻔); ㄹ kökleri 뻔했어요 (넘어질 뻔, 만들 뻔). Bir şey neredeyse olacaktı ama olmadı. Hep geçmiştedir: \"버스를 놓칠 뻔했어요.\" (Az kalsın otobüsü kaçırıyordum.) \"계단에서 넘어질 뻔했어요.\" (Merdivende düşeyazdım.) \"약속을 잊을 뻔했어요.\" (Randevuyu neredeyse unutuyordum.) Çoğu zaman 하마터면 ile gelir. Kısmen de olsa olan şeyler için kullanmayın."
+  "x": "Ünlüden sonra ㄹ 뻔했어요 (갈 뻔), ünsüzden sonra 을 뻔했어요 (죽을 뻔); ㄹ gövdeleri 뻔했어요 alır (넘어질 뻔, 만들 뻔). Bir şey neredeyse oldu ama olmadı. Her zaman geçmiş zamandadır: \"버스를 놓칠 뻔했어요.\" (Otobüsü kaçırmama ramak kaldı.) \"계단에서 넘어질 뻔했어요.\" (Merdivende neredeyse düşüyordum.) \"약속을 잊을 뻔했어요.\" (Randevuyu neredeyse unutuyordum.) Önünde sık sık 하마터면 gelir. Gerçekten olmuş, kısmen bile olsa, şeylerde kullanılmaz. 뻔'den önceki sıfat-fiil hep ㄹ / 을'dır, geçmiş ㄴ değil.",
+  "mw": [
+   "Hep geçmiş 뻔했어요 ile biter, şimdiki 뻔해요 ile değil.",
+   "뻔'den önceki sıfat-fiil ㄹ / 을'dır, geçmiş 은 değil: 잊을 뻔했어요."
+  ],
+  "ow": {
+   "뻔해요": "뻔해요 şimdiki zaman biçimidir (뻔하다 ayrıca 'besbelli' demektir); 'neredeyse' kalıbı hep geçmiştir: 뻔했어요.",
+   "뻔한다요": "뻔한다요 gerçek bir ek değildir; kalıp 뻔했어요'dır.",
+   "뻔하겠어요": "뻔하겠어요 gelecek hakkında tahmin bildirir; 'neredeyse' kalıbı hep geçmiştir: 뻔했어요.",
+   "잊은": "잊은 geçmiş sıfat-fiildir; 뻔'den önce sıfat-fiil ㄹ / 을 olur: 잊을.",
+   "잊는": "잊는 şimdiki sıfat-fiildir; 뻔'den önce sıfat-fiil ㄹ / 을 olur: 잊을.",
+   "잊던": "잊던 geriye dönük sıfat-fiildir; 뻔'den önce sıfat-fiil ㄹ / 을 olur: 잊을.",
+   "뻔합니다": "뻔합니다 resmî şimdiki zamandır; 'neredeyse' kalıbı hep geçmiştir: 뻔했어요.",
+   "번": "번 'kez' demektir (한 번); 'neredeyse' kalıbındaki 뻔 adı değildir.",
+   "편": "편 'taraf' demektir (-는 편이다); 'neredeyse' kalıbındaki 뻔 adı değildir.",
+   "뿐": "뿐 'yalnızca' demektir (-(으)ㄹ 뿐이다); 'neredeyse' kalıbındaki 뻔 adı değildir."
+  }
  },
  "not-only-eul-ppunman-anira": {
   "t": "-(으)ㄹ 뿐만 아니라 – sadece değil",
-  "x": "Ünlüden sonra ㄹ 뿐만 아니라, ünsüzden sonra 을 뿐만 아니라; ㄹ kökleri 뿐만 아니라; isimler 뿐만 아니라. İkinci kısım aynı türden bir şey daha ekler, çoğu zaman 도 ile: \"이 식당은 맛있을 뿐만 아니라 싸요.\" (Bu restoran lezzetli olmakla kalmaz, ucuzdur.) \"한국어뿐만 아니라 중국어도 해요.\" (Yalnız Korece değil, Çince de bilirim.) İki kısım aynı yönde olmalı. İsimden sonra 뿐 bitişiktir."
+  "x": "Ünlüden sonra ㄹ 뿐만 아니라, ünsüzden sonra 을 뿐만 아니라; ㄹ gövdeleri 뿐만 아니라 alır; adlar doğrudan 뿐만 아니라 alır. İkinci bölüm aynı türden bir şey ekler, çoğu kez 도 ile: \"이 식당은 맛있을 뿐만 아니라 싸요.\" (Bu lokanta yalnız lezzetli değil, ucuz da.) \"한국어뿐만 아니라 중국어도 해요.\" (Yalnız Korece değil, Çince de konuşurum.) İki bölüm aynı yöne işaret etmeli, ikisi de iyi ya da ikisi de kötü olmalı. Addan sonra 뿐 öncesinde boşluk bırakılmaz. Sabit kalıp 뿐만 아니라'dır, parçaları değiştirilemez.",
+  "mw": [
+   "Sabit ek 뿐만 아니라'dır; 뿐만 아니고 kullanılmaz: 맛있을 뿐만 아니라.",
+   "Ünsüzle biten gövde 을 alır, 는 almaz: 좋을 뿐만 아니라."
+  ],
+  "ow": {
+   "동안만": "동안만 'yalnızca bir süre için' demektir; 'yalnız ... değil' kalıbı için 뿐만 아니라 gerekir.",
+   "때문만": "때문만 'yalnızca ... yüzünden' demektir; 'yalnız ... değil' kalıbı için 뿐만 아니라 gerekir.",
+   "만큼만": "만큼만 'yalnızca ... kadar' demektir; 'yalnız ... değil' kalıbı için 뿐만 아니라 gerekir.",
+   "아니고서": "아니고서 '... olmadıkça' demektir; 'yalnız ... değil' kalıbı 아니라 ile biter.",
+   "말고서": "말고서 '... yerine' demektir; 'yalnız ... değil' kalıbı 아니라 ile biter.",
+   "않아": "않아 않다 (değil) fiilinin biçimidir; sabit kalıp 뿐만 아니라'dır.",
+   "좋았는": "좋았는 geçmiş ekini 는 ile karıştırır; 'yalnız ... değil' kalıbında 뿐만 아니라 öncesinde 좋을 gerekir.",
+   "좋는": "좋는 sıfatı fiil gibi kullanır; 뿐만 아니라 öncesinde sıfat-fiil 을 gerekir: 좋을.",
+   "좋아": "좋아 해요 tarzı bir biçimdir; 뿐만 아니라 öncesinde sıfat-fiil 을 gerekir: 좋을."
+  }
  },
  "on-top-of-neun-deda-ga": {
   "t": "-(으)ㄴ / 는 데다가 – üstüne üstlük",
-  "x": "Sıfatlar (으)ㄴ 데다가, şimdiki fiiller 는 데다가, isimler 인 데다가 alır. İlk gerçeğin üstüne aynı yönde ikincisini yığar; 가 sık düşer: \"이 집은 넓은 데다가 깨끗해요.\" (Bu ev geniş, üstelik temiz.) \"비가 오는 데다가 바람도 불어요.\" (Yağmur yağıyor, üstüne rüzgâr da var.) \"늦은 데다 길까지 몰랐어요.\" (Hem geciktim hem yolu bilmiyordum.) İyi ile kötüyü bağlamayın; bunun için -지만."
+  "x": "Sıfatlar (으)ㄴ 데다가, şimdiki fiiller 는 데다가, adlar 인 데다가 alır. Birincinin üstüne aynı yönde ikinci bir olgu ekler; 가 çoğu kez düşer: \"이 집은 넓은 데다가 깨끗해요.\" (Bu ev geniş, üstüne temiz.) \"비가 오는 데다가 바람도 불어요.\" (Yağmur yağıyor, üstüne rüzgâr da esiyor.) \"늦은 데다 길까지 몰랐어요.\" (Geç kaldım, üstüne yolu da bilmiyordum.) İyi bir noktayı kötüyle birleştirmeyin; bunun için -지만 kullanılır. Geçmiş bir olay geçmiş sıfat-fiil alır: 늦게 일어난 데다가.",
+  "mw": [
+   "데다가 doğrudan eklenir; 반면에다가 gerçek bir bağlaç değildir: 넓은 데다가.",
+   "İki olgu da aynı yöne işaret etmeli: 너무 긴 데다가 지루했어요, 재미있는 데다가 지루했어요 değil."
+  ],
+  "ow": {
+   "바람에다가": "바람에다가 gerçek bir bağlaç değildir; 'üstüne' kalıbı 데다가'dır.",
+   "탓에다가": "탓에다가 gerçek bir bağlaç değildir; 'üstüne' kalıbı 데다가'dır.",
+   "때문에다가": "때문에다가 gerçek bir bağlaç değildir; 'üstüne' kalıbı 데다가'dır.",
+   "대신에": "대신에 '... yerine' demektir; 'üstüne' kalıbı için 데다가 gerekir.",
+   "탓에": "탓에 kötü bir sonucun nedenini suçlar; ikinci bir olgu eklemek için 데다가 gerekir.",
+   "반면에": "반면에 'öte yandan' demektir ve karşıtlık kurar; aynı yönde ikinci olgu eklemek için 데다가 gerekir.",
+   "덕분에": "덕분에 bir nedeni över; aynı yönde ikinci olgu eklemek için 데다가 gerekir."
+  }
  },
  "in-state-eun-chaero": {
   "t": "-(으)ㄴ 채(로) – o haldeyken",
-  "x": "Ünlüden sonra ㄴ 채로, ünsüzden sonra 은 채로. İlk eylemin sonucu değişmeden ikinci eylem olur, çoğu zaman alışılmadık biçimde: \"불을 켜 놓은 채로 잠들었어요.\" (Işık açıkken uyuyakaldım.) \"신발을 신은 채 들어오지 마세요.\" (Ayakkabıyla içeri girmeyin.) \"안경을 쓴 채로 세수했어요.\" (Gözlükle yüzümü yıkadım.) Süren iki eylem için değildir, onun için -(으)면서. 가다 ve 오다 genellikle almaz."
+  "x": "Ünlüden sonra ㄴ 채로, ünsüzden sonra 은 채로. Birinci eylemin sonucu değişmeden dururken ikinci bir eylem olur, çoğu kez beklenmedik biçimde: \"불을 켜 놓은 채로 잠들었어요.\" (Işığı açık bırakıp uyuyakaldım.) \"신발을 신은 채 들어오지 마세요.\" (Ayakkabıyla içeri girmeyin.) \"안경을 쓴 채로 세수했어요.\" (Gözlükle yüzümü yıkadım.) Süren iki eylem için değildir; onu -(으)면서 yapar. 가다 ve 오다 genellikle bunu almaz. 로 düşebilir: yalnız 채 de yeterlidir.",
+  "mw": [
+   "Sıfat-fiil geçmiş ㄴ / 은'dır, şimdiki 는 değil: 놓은 채로.",
+   "채'den önce ünlüyle biten gövde yalnız ㄴ alır: 쓴 채로, 쓸 채로 değil."
+  ],
+  "ow": {
+   "논": "논 놀다 fiilinin geçmiş sıfat-fiilidir; 놓다 fiili için 놓은 gerekir.",
+   "놓는": "놓는 şimdiki sıfat-fiildir; 'o durumda bırakılmış' geçmiş sıfat-fiil 놓은 alır.",
+   "놓을": "놓을 gelecek sıfat-fiildir; 'o durumda bırakılmış' geçmiş sıfat-fiil 놓은 alır.",
+   "때로": "때로 'bazen' demektir; durum kalıbı için 채로 gerekir.",
+   "만큼로": "만큼로 gerçek bir biçim değildir; durum kalıbı için 채로 gerekir.",
+   "동안로": "동안로 gerçek bir biçim değildir; durum kalıbı için 채로 gerekir.",
+   "대": "대 burada bir ad değildir; durum kalıbı için 채 gerekir.",
+   "때": "때 'zaman' demektir; durum kalıbı için 채 gerekir.",
+   "만큼": "만큼 '... ölçüde' demektir; durum kalıbı için 채 gerekir.",
+   "쓸": "쓸 gelecek sıfat-fiildir; süren bir durum geçmiş sıfat-fiil 쓴 alır.",
+   "쓰던": "쓰던 geriye dönük sıfat-fiildir (takardı); süren bir durum 쓴 alır.",
+   "쓰는": "쓰는 şimdiki sıfat-fiildir; süren bir durum geçmiş sıfat-fiil 쓴 alır.",
+   "동안": "동안 'süresince' demektir; durum kalıbı için 채 gerekir.",
+   "무는": "무는 물다 (ısırmak) fiilinin şimdiki sıfat-fiilidir; süren bir durum geçmiş sıfat-fiil 문 alır.",
+   "물": "물 gelecek sıfat-fiil ya da 'su' adıdır; süren bir durum geçmiş sıfat-fiil 문 alır.",
+   "물던": "물던 geriye dönük sıfat-fiildir; süren bir durum geçmiş sıfat-fiil 문 alır."
+  }
  },
  "also-eul-gyeom": {
   "t": "-(으)ㄹ 겸 – hem de",
-  "x": "Ünlüden sonra ㄹ 겸, ünsüzden sonra 을 겸; ㄹ kökleri 겸. Bir eylem iki veya daha çok amaca hizmet eder: \"운동도 할 겸 걸어서 가요.\" (Spor da olsun diye yürüyerek giderim.) \"바람도 쐴 겸 공원에 갔어요.\" (Hem hava alayım diye parka gittim.) \"친구도 만날 겸 책도 살 겸 시내에 나갔어요.\" (Hem arkadaş görmek hem kitap almak için merkeze çıktım.) İsimler arasında 겸 'aynı zamanda' demektir: 거실 겸 침실."
+  "x": "Ünlüden sonra ㄹ 겸, ünsüzden sonra 을 겸; ㄹ gövdeleri 겸 alır. Tek eylem iki ya da daha çok amaca hizmet eder: \"운동도 할 겸 걸어서 가요.\" (Egzersiz de olsun diye yürüyerek giderim.) \"바람도 쐴 겸 공원에 갔어요.\" (Hava da almak için parka gittim.) \"친구도 만날 겸 책도 살 겸 시내에 나갔어요.\" (Hem arkadaşımı görmek hem kitap almak için şehir merkezine çıktım.) Adlar arasında 겸 'aynı zamanda ... olarak da' demektir: 거실 겸 침실. 겸'den önceki sıfat-fiil gelecek ㄹ / 을'dır ve ilk amaç genellikle 도 ile işaretlenir.",
+  "mw": [
+   "겸'den önceki sıfat-fiil ㄹ'dir, şimdiki 는 değil: 할 겸.",
+   "Fiil 겸'den önce ㄹ sıfat-fiilini ister: 만날 겸, 만나 겸 değil."
+  ],
+  "ow": {
+   "김": "김 는 김에 ('fırsattan yararlanarak') kalıbında kullanılır; çift amaç kalıbı için 겸 gerekir.",
+   "듯": "듯 '...mış gibi' demektir (-는 듯하다); çift amaç kalıbı için 겸 gerekir.",
+   "리": "리 -(으)ㄹ 리가 없다 ('olamaz') kalıbının parçasıdır; çift amaç kalıbı için 겸 gerekir.",
+   "채": "채 -(으)ㄴ 채 ('o durumda') kalıbında kullanılır; çift amaç kalıbı için 겸 gerekir."
+  }
  },
  "while-at-it-neun-gime": {
   "t": "-는 김에 – hazır ...-ken",
-  "x": "Fiiller ilk eylem sürerken 는 김에, bitmişse (으)ㄴ 김에 alır. Fırsattan yararlanıp ek bir şey yaparsınız: \"시장에 가는 김에 과일도 사 왔어요.\" (Pazara gitmişken meyve de aldım.) \"청소하는 김에 창문도 닦았어요.\" (Temizlik yaparken camları da sildim.) \"서울에 온 김에 친구를 만났어요.\" (Seul'e gelmişken bir arkadaşımla görüştüm.) İkinci eylem asıl amaç değildir."
+  "x": "Fiiller, ilk eylem sürerken 는 김에, bittiğinde (으)ㄴ 김에 alır. Bir fırsattan yararlanıp fazladan bir şey yaparsınız: \"시장에 가는 김에 과일도 사 왔어요.\" (Pazara giderken meyve de aldım.) \"청소하는 김에 창문도 닦았어요.\" (Temizlik yaparken pencereleri de sildim.) \"서울에 온 김에 친구를 만났어요.\" (Seul'e gelmişken bir arkadaşımla buluştum.) İkinci eylem asıl amaç değildi. 김 bir addır, bu yüzden 에 eki hep onu izler ve ikinci eylem küçük bir bonustur.",
+  "mw": [
+   "김'den sonra 에 eki gerekir: 가는 김에, 가는 김 değil.",
+   "Bitmiş ilk eylem (으)ㄴ 김에 alır, 채에 almaz: 온 김에."
+  ],
+  "ow": {
+   "뿐에": "뿐에 gerçek bir biçim değildir; 'fırsattan yararlanarak' kalıbı için 김에 gerekir.",
+   "채에": "채에 gerçek bir biçim değildir; 채 채로 olarak kullanılır, 'fırsattan yararlanarak' kalıbı için 김에 gerekir.",
+   "듯에": "듯에 gerçek bir biçim değildir; 'fırsattan yararlanarak' kalıbı için 김에 gerekir.",
+   "바람에": "바람에 beklenmedik, istenmeyen bir neden bildirir; 'fırsattan yararlanarak' kalıbı için 김에 gerekir.",
+   "만큼": "만큼 '... ölçüde' demektir; 'fırsattan yararlanarak' kalıbı için 김에 gerekir.",
+   "채로": "채로 'o durumda' demektir; 'fırsattan yararlanarak' kalıbı için 김에 gerekir.",
+   "지": "지 -지 않다 ve -지만 içinde görülür; 'fırsattan yararlanarak' kalıbı için 김에 gerekir.",
+   "적": "적 -(으)ㄴ 적이 있다 ('yapmışlığı var') içinde görülür; 'fırsattan yararlanarak' kalıbı için 김에 gerekir.",
+   "적에": "적에 '... sırasında' demektir (어릴 적에); 'fırsattan yararlanarak' kalıbı için 김에 gerekir."
+  }
  },
  "only-eul-ppunida": {
   "t": "-(으)ㄹ 뿐이다 – yalnızca o kadar",
-  "x": "Ünlüden sonra ㄹ 뿐, ünsüzden sonra 을 뿐; geçmiş -았을 / -었을 뿐; isimler doğrudan 뿐 alır. Sözü sınırlar, çoğu zaman önemini azaltmak için: \"저는 시키는 대로 했을 뿐이에요.\" (Sadece söyleneni yaptım.) \"그냥 궁금할 뿐이에요.\" (Yalnızca merak ediyorum.) \"남은 것은 기다림뿐이에요.\" (Geriye beklemekten başka bir şey yok.) Fiil ekinden sonra ayrı (할 뿐), isimden sonra bitişik (너뿐). 만 yalnız sınırlar; 뿐이다 'fazlası yok' ekler."
+  "x": "Ünlüden sonra ㄹ 뿐, ünsüzden sonra 을 뿐; geçmişi -았을 / -었을 뿐; adlar 뿐'ü doğrudan alır. Bir ifadeyi sınırlar, çoğu kez önemini küçültmek için: \"저는 시키는 대로 했을 뿐이에요.\" (Ben yalnızca söyleneni yaptım.) \"그냥 궁금할 뿐이에요.\" (Sadece merak ediyorum.) \"남은 것은 기다림뿐이에요.\" (Geriye kalan yalnızca beklemek.) Fiil ekinden sonra ayrı yazılır (할 뿐), addan sonra bitişik (너뿐). 만 yalnızca sınırlar; 뿐이다 'bundan fazlası yok' anlamını ekler. Geçmiş biçim ㄹ sıfat-fiilli 았을 / 었을 뿐이에요'dır.",
+  "mw": [
+   "Kibar ek 이에요'dur, 이다요 değil: 뿐이에요.",
+   "뿐'den önceki sıfat-fiil ㄹ / 을'dır, 던 değil: 들었을 뿐이에요."
+  ],
+  "ow": {
+   "뿐이다요": "뿐이다요 gerçek bir ek değildir; kibar biçim 뿐이에요'dur.",
+   "뿐이예요": "뿐이예요 sık görülen bir yazım yanlışıdır; 뿐'den sonra doğrusu 이에요'dur.",
+   "뿐해요": "뿐해요 gerçek bir ek değildir; kalıp 뿐이에요'dur.",
+   "물어봤던": "물어봤던 geriye dönük sıfat-fiildir; 뿐이에요 öncesinde sıfat-fiil ㄹ olur: 물어봤을.",
+   "물어봤는": "물어봤는 geçmiş ve şimdiki ekleri karıştırır; 뿐이에요 öncesinde sıfat-fiil ㄹ olur: 물어봤을.",
+   "들었는": "들었는 geçmiş ve şimdiki ekleri karıştırır; 뿐이에요 öncesinde sıfat-fiil ㄹ olur: 들었을.",
+   "들었던": "들었던 geriye dönük sıfat-fiildir; 뿐이에요 öncesinde sıfat-fiil ㄹ olur: 들었을.",
+   "듣었을": "듣었을 ㄷ düzensizliğini yok sayar; 듣다 ünlüden önce 들었을 olur.",
+   "했는 뿐이에요": "했는 geçmiş ve şimdiki ekleri karıştırır; 뿐이에요 öncesinde sıfat-fiil ㄹ olur: 했을 뿐이에요.",
+   "했던 뿐이에요": "했던 geriye dönük sıfat-fiildir; 뿐이에요 öncesinde sıfat-fiil ㄹ olur: 했을 뿐이에요.",
+   "했을 뿐해요": "해요 뿐'den sonra gelmez; kalıp 했을 뿐이에요'dır."
+  }
  },
  "pretend-neun-cheokhada": {
   "t": "-(으)ㄴ / 는 척하다 – -miş gibi yapmak",
