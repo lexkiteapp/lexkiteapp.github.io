@@ -649,7 +649,7 @@
     "why": "Put 吗 at the end of a statement to make a yes-no question; other words like 的 or 什么 do not do this."
    },
    {
-    "s": "你有手机___？",
+    "s": "你喜欢喝茶___？",
     "a": "吗",
     "o": [
      "谁",
@@ -657,8 +657,8 @@
      "的",
      "吗"
     ],
-    "en": "Do you have a phone?",
-    "why": "Put 吗 at the end of a statement to make a yes-no question; other words like 的 or 什么 do not do this."
+    "en": "Do you like drinking tea?",
+    "why": "Put 吗 at the end of a statement to make a yes-no question; words like 的 or 谁 do not do this."
    },
    {
     "s": "这是你的书___？",
@@ -2137,16 +2137,16 @@
     "why": "Dates go from the largest unit to the smallest as 月 + 号, and weekdays are 星期 plus the number, so the blank must follow that order and counting."
    },
    {
-    "s": "一个星期有___天。",
-    "a": "七",
+    "s": "今天是十二月十三___。",
+    "a": "号",
     "o": [
-     "五",
-     "六",
-     "七",
-     "八"
+     "点",
+     "号",
+     "个",
+     "岁"
     ],
-    "en": "A week has seven days.",
-    "why": "Dates go from the largest unit to the smallest as 月 + 号, and weekdays are 星期 plus the number, so the blank must follow that order and counting."
+    "en": "Today is December 13th.",
+    "why": "Dates go from the largest unit to the smallest as 月 + 号, so the day of the month takes 号, not 点 (o'clock)."
    },
    {
     "s": "今天是星期日，明天是星期___。",
@@ -3845,7 +3845,7 @@
     "why": "Clock hours are asked with 几点, using 几 for a small number before the measure word 点."
    },
    {
-    "s": "你的电话号码是___？",
+    "s": "这件衣服___钱？",
     "a": "多少",
     "o": [
      "几",
@@ -3853,8 +3853,8 @@
      "多少",
      "谁"
     ],
-    "en": "What is your phone number?",
-    "why": "Long numbers such as phone numbers are asked about with 多少, not 几."
+    "en": "How much is this piece of clothing?",
+    "why": "Asking a price uses 多少 + 钱, because 多少 suits amounts of any size; 几 is only for small numbers under ten."
    },
    {
     "s": "今天星期___？",
@@ -3991,7 +3991,7 @@
     "why": "请 is directly followed by a verb such as 坐 to invite someone politely."
    },
    {
-    "s": "请___我一杯水。",
+    "s": "请___我一杯咖啡。",
     "a": "给",
     "o": [
      "给",
@@ -3999,7 +3999,7 @@
      "有",
      "在"
     ],
-    "en": "Please give me a glass of water.",
+    "en": "Please give me a cup of coffee.",
     "why": "In a polite request, 请 comes first and is followed by an action verb like 给."
    },
    {
@@ -4589,7 +4589,7 @@
     "why": "The word after 在 must be a place, here 卧室 'bedroom', before the verb 睡觉."
    },
    {
-    "s": "你___哪儿工作？",
+    "s": "你___哪儿学习汉语？",
     "a": "在",
     "o": [
      "是",
@@ -4597,8 +4597,8 @@
      "吗",
      "在"
     ],
-    "en": "Where do you work?",
-    "why": "In questions about location, 在 + place word comes before the verb 工作."
+    "en": "Where do you study Chinese?",
+    "why": "In questions about location, 在 + place word comes before the verb 学习."
    },
    {
     "s": "孩子们在___玩游戏。",
