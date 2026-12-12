@@ -1,21 +1,21 @@
 {
  "_doc": "Sàn bảng World – CHỈ TĂNG (docs/WORLD-SCORECARD.md). world-scorecard.yml --raise trên main; scripts/test/world-scorecard.mjs chặn PR hạ/xoá sàn so với origin/main.",
  "floors": {
-  "content": 90,
+  "content": 93.8,
   "habit": 100,
   "personal": 60,
   "offline": 100,
   "shell": 10.7,
-  "perf": 97,
+  "perf": 98,
   "a11y": 99,
-  "stitch": 40.8,
+  "stitch": 41.9,
   "i18n": 100,
   "whyL1": 25.2,
   "exam": 77.5,
   "addon": 100,
   "aiLocal": 100,
   "noLimit": 100,
-  "learn": 94.3,
+  "learn": 94.9,
   "firstRun": 72.8,
   "todayTaps": 100,
   "gates": 68.9
@@ -23,73 +23,91 @@
  "seen": {
   "content": [
    87.8,
-   90
+   90,
+   93.8
   ],
   "learn": [
    94.2,
-   94.3
+   94.3,
+   94.9
   ],
   "firstRun": [
    77.8,
-   77.8
+   77.8,
+   100
   ],
   "todayTaps": [
+   100,
    100,
    100
   ],
   "habit": [
    100,
+   100,
    100
   ],
   "personal": [
+   60,
    60,
    60
   ],
   "offline": [
    100,
+   100,
    100
   ],
   "shell": [
    13.4,
-   13.4
+   13.4,
+   100
   ],
   "perf": [
    100,
-   100
+   100,
+   99
   ],
   "a11y": [
+   99,
    99,
    99
   ],
   "stitch": [
    40.8,
-   40.8
+   40.8,
+   41.9
   ],
   "i18n": [
+   100,
    100,
    100
   ],
   "gates": [
    77.8,
-   77.8
+   77.8,
+   88.9
   ],
   "whyL1": [
+   25.2,
    25.2,
    25.2
   ],
   "exam": [
    77.5,
+   77.5,
    77.5
   ],
   "addon": [
+   100,
    100,
    100
   ],
   "aiLocal": [
    100,
+   100,
    100
   ],
   "noLimit": [
+   100,
    100,
    100
   ]

@@ -1,26 +1,26 @@
 {
- "at": "2026-12-11T17:12:33.801Z",
+ "at": "2026-12-12T11:58:02.080Z",
  "workflows": {
   "npm-test": {
    "conclusion": "success",
-   "at": "2026-12-11T16:46:30Z",
-   "id": 48825229943
+   "at": "2026-12-12T07:55:59Z",
+   "id": 48949139253
   },
   "visual-qa": {
    "conclusion": "success",
-   "at": "2026-12-11T16:36:15Z",
-   "id": 48825215880
+   "at": "2026-12-12T00:40:55Z",
+   "id": 48906486793
   },
   "new-ui-qa": null,
   "mobile-qa": {
    "conclusion": "success",
-   "at": "2026-12-11T16:48:10Z",
-   "id": 48825215713
+   "at": "2026-12-12T00:54:53Z",
+   "id": 48906486870
   },
   "journey-e2e": {
    "conclusion": "success",
-   "at": "2026-12-11T16:56:14Z",
-   "id": 48825215881
+   "at": "2026-12-12T08:12:35Z",
+   "id": 48949139301
   },
   "stitch-quality-qc": {
    "conclusion": "success",
@@ -29,8 +29,8 @@
   },
   "ext-e2e": {
    "conclusion": "success",
-   "at": "2026-12-11T00:47:31Z",
-   "id": 48683409726
+   "at": "2026-12-11T19:03:14Z",
+   "id": 48850861797
   },
   "native-auth-e2e": {
    "conclusion": "success",
@@ -39,15 +39,15 @@
   },
   "qa-bot": {
    "conclusion": "success",
-   "at": "2026-12-11T16:55:10Z",
-   "id": 48825215962
+   "at": "2026-12-12T01:08:15Z",
+   "id": 48908377699
   }
  },
  "mobile": {
-  "maxLcp": 2411,
-  "maxCls": 0.0022,
-  "maxInp": 184,
-  "maxTbt": 45,
-  "at": "2026-12-11T16:42:24.583Z"
+  "maxLcp": 2410,
+  "maxCls": 0.0408,
+  "maxInp": 168,
+  "maxTbt": 46,
+  "at": "2026-12-12T00:49:13.969Z"
  }
 }
