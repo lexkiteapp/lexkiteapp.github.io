@@ -1,0 +1,561 @@
+{
+ "id": "city-s06-e08",
+ "kind": "comic",
+ "series": "city-s06",
+ "no": 8,
+ "level": "A2",
+ "title": "The Garden Behind the Wall",
+ "summary": "Behind the garden wall, the friends find Buddy resting beside an open shed.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S06 - The Neighbour’s Dog"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 6 cover art",
+  "img": "cover-e2dc7888",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Golden Tail",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "That tail looks familiar beside the shed.",
+     "img": "c1-p01-b57df579",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's approach slowly and keep our distance.",
+     "img": "c1-p02-30ea31f5",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The garden is safe, but the ground is slippery.",
+     "img": "c1-p03-1e9b94a3",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is that Buddy near the wooden fence?",
+     "img": "c1-p04-02dacbaf",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Buddy, come here if you feel comfortable.",
+     "img": "c1-p05-4670854a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "He looks tired, but his tail is moving.",
+     "img": "c1-p06-382a53f7",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Give him space to approach you.",
+     "img": "c1-p07-12b1b165",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I have a treat in my pocket.",
+     "img": "c1-p08-e2a051e0",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "He can smell the treat already.",
+     "img": "c1-p09-bf38f26c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Come closer, Buddy, there is no hurry.",
+     "img": "c1-p10-b48aefa3",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Stay inside the fence with him.",
+     "img": "c1-p11-0676fe49",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look, his collar is missing!",
+     "img": "c1-p12-70eb1718",
+     "h": 720
+    }
+   ],
+   "words": [
+    "familiar",
+    "shed",
+    "tail",
+    "approach",
+    "safe",
+    "fence",
+    "comfortable",
+    "treat",
+    "beside"
+   ],
+   "quiz": [
+    {
+     "q": "What is behind the shed?",
+     "options": [
+      "A golden tail",
+      "A bicycle",
+      "A cat"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A golden tail\"."
+    },
+    {
+     "q": "How does James approach?",
+     "options": [
+      "Quickly",
+      "Slowly",
+      "Running"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Let's approach slowly and keep our distance.\""
+    },
+    {
+     "q": "What is missing?",
+     "options": [
+      "A bowl",
+      "A gate",
+      "The collar"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Look, his collar is missing!\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is missing from Buddy’s neck?"
+   },
+   "say": {
+    "q": "Ask someone to approach slowly.",
+    "a": [
+     "Please approach slowly.",
+     "Let’s approach slowly."
+    ]
+   }
+  },
+  {
+   "title": "A Place to Rest",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "This shed gives dogs shelter from the rain.",
+     "img": "c2-p01-810f78c4",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Buddy found a comfortable place to rest.",
+     "img": "c2-p02-c1530554",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That bowl is empty; he needs water.",
+     "img": "c2-p03-87c7655a",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "I'll bring fresh water from the garden tap.",
+     "img": "c2-p04-1b99983d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "He seems tired after his long walk.",
+     "img": "c2-p05-766b5636",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's give him time to rest.",
+     "img": "c2-p06-7802c18e",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Here is fresh water for our visitor.",
+     "img": "c2-p07-ed91e5a6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "He looks more comfortable now.",
+     "img": "c2-p08-74c1791b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Another treat might be too much.",
+     "img": "c2-p09-705b256a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "His tail is moving much faster now.",
+     "img": "c2-p10-32cdbe4c",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "We should check his paws before leaving.",
+     "img": "c2-p11-427b0ba5",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "There's a little mud, but no visible injury.",
+     "img": "c2-p12-1f318335",
+     "h": 720
+    }
+   ],
+   "words": [
+    "shed",
+    "shelter",
+    "comfortable",
+    "rest",
+    "treat",
+    "tail",
+    "check",
+    "tap",
+    "visible"
+   ],
+   "quiz": [
+    {
+     "q": "Where can Buddy rest?",
+     "options": [
+      "Street",
+      "Shed",
+      "Shop"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Shed\"."
+    },
+    {
+     "q": "What does Victor bring?",
+     "options": [
+      "A ball",
+      "A lead",
+      "Water"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"I'll bring fresh water from the garden tap.\""
+    },
+    {
+     "q": "What is on Buddy’s paws?",
+     "options": [
+      "Mud",
+      "Paint",
+      "Snow"
+     ],
+     "answer": 0,
+     "explain": "James says, \"There's a little mud, but no visible injury.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What is in the bowl?"
+   },
+   "say": {
+    "q": "Suggest giving Buddy time to rest.",
+    "a": [
+     "Let’s give him time to rest.",
+     "He needs time to rest."
+    ]
+   }
+  },
+  {
+   "title": "The Garden Memory",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "This fence looks familiar to him.",
+     "img": "c3-p01-95b134ba",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Nora often brought him here to rest.",
+     "img": "c3-p02-9777f37a",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Does he recognize the sound of that bell?",
+     "img": "c3-p03-35127273",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, it rings near his favorite shelter.",
+     "img": "c3-p04-a2e6f250",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "He followed a familiar sound, not a stranger.",
+     "img": "c3-p05-e95f8840",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We should approach the fence with him slowly.",
+     "img": "c3-p06-e9445755",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Keep the gate closed while Buddy is here.",
+     "img": "c3-p07-4eccbac3",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "His collar cannot keep him safe now.",
+     "img": "c3-p08-9a23cafd",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We need a secure lead before leaving.",
+     "img": "c3-p09-39bf6b48",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I have a spare harness in the shed.",
+     "img": "c3-p10-5e0fb20d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "That sounds like a safe plan.",
+     "img": "c3-p11-c232c6a0",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's check the harness before using it.",
+     "img": "c3-p12-3d4da870",
+     "h": 720
+    }
+   ],
+   "words": [
+    "familiar",
+    "fence",
+    "rest",
+    "shelter",
+    "approach",
+    "safe",
+    "shed",
+    "check",
+    "secure",
+    "spare"
+   ],
+   "quiz": [
+    {
+     "q": "What sound does Buddy know?",
+     "options": [
+      "Phone",
+      "Car",
+      "Bell"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Does he recognize the sound of that bell?\""
+    },
+    {
+     "q": "What must stay closed?",
+     "options": [
+      "Gate",
+      "Window",
+      "Shop"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"Keep the gate closed while Buddy is here.\""
+    },
+    {
+     "q": "What does Victor have?",
+     "options": [
+      "A ticket",
+      "A harness",
+      "A coat"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A harness\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What does James hold?"
+   },
+   "say": {
+    "q": "Ask for a safe lead.",
+    "a": [
+     "We need a secure lead.",
+     "Do you have a secure lead?"
+    ]
+   }
+  },
+  {
+   "title": "A Picture for Nora",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "This harness should feel comfortable around his chest.",
+     "img": "c4-p01-1c644c31",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let Buddy approach it at his own speed.",
+     "img": "c4-p02-d67f4d63",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "A treat can help him feel relaxed.",
+     "img": "c4-p03-e835a53a",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Now we can check the fit carefully.",
+     "img": "c4-p04-d91cbcd8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "He can rest here while we call Nora.",
+     "img": "c4-p05-e8ec9dba",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I'll take a picture of his happy tail.",
+     "img": "c4-p06-268615a8",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Nora will recognize this familiar garden.",
+     "img": "c4-p07-b8c3c8c0",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "The shelter was her favorite place too.",
+     "img": "c4-p08-e3294f9b",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's send her a picture of Buddy.",
+     "img": "c4-p09-5d061207",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, there's another picture on the bench.",
+     "img": "c4-p10-914dab25",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Nora and Iris planted this garden together.",
+     "img": "c4-p11-7f4a78fa",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Nora needs to see this picture too.",
+     "img": "c4-p12-3b5ccdab",
+     "h": 720
+    }
+   ],
+   "words": [
+    "comfortable",
+    "approach",
+    "treat",
+    "check",
+    "rest",
+    "tail",
+    "picture",
+    "familiar",
+    "shelter",
+    "bench"
+   ],
+   "quiz": [
+    {
+     "q": "Who adjusts the harness?",
+     "options": [
+      "Victor",
+      "Emma",
+      "Nora"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Victor\"."
+    },
+    {
+     "q": "Who gets a picture?",
+     "options": [
+      "Leo",
+      "Nora",
+      "Maya"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Nora needs to see this picture too.\""
+    },
+    {
+     "q": "Who planted the garden with Nora?",
+     "options": [
+      "James",
+      "Emma",
+      "Iris"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"Nora and Iris planted this garden together.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What is beside the women in the old photo?"
+   },
+   "say": {
+    "q": "Suggest sending a picture.",
+    "a": [
+     "Let’s send her a picture.",
+     "We should send Nora a picture."
+    ]
+   }
+  }
+ ]
+}

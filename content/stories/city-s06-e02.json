@@ -1,0 +1,567 @@
+{
+ "id": "city-s06-e02",
+ "kind": "comic",
+ "series": "city-s06",
+ "no": 2,
+ "level": "A1",
+ "title": "Where Is Buddy?",
+ "summary": "Buddy is gone from the garden, and Emma and James follow a red ball and a paw print to find him.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S06 - The Neighbour’s Dog"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 6 cover art",
+  "img": "cover-1f502d1c",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "James": "carlos",
+  "Emma": "ama",
+  "Maya": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Empty Garden",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Look! The gate is open.",
+     "img": "c1-p01-6fc7061d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we find Buddy?",
+     "img": "c1-p02-564a0ebb",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Look under the garden bench.",
+     "img": "c1-p03-d3b38971",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "He is not under here.",
+     "img": "c1-p04-845e70bc",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Look behind the flower pots.",
+     "img": "c1-p05-29bcb4ff",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The garden is empty.",
+     "img": "c1-p06-abc6612c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can you close the gate?",
+     "img": "c1-p07-82a4ec2f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The street is very quiet.",
+     "img": "c1-p08-bd423990",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Here is his red ball.",
+     "img": "c1-p09-06586480",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Put the ball near the door.",
+     "img": "c1-p10-b72ba39e",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Let's find him together.",
+     "img": "c1-p11-02d8e206",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look! The gate latch is loose.",
+     "img": "c1-p12-17782e6a",
+     "h": 720
+    }
+   ],
+   "words": [
+    "look",
+    "find",
+    "garden",
+    "under",
+    "behind",
+    "street",
+    "red",
+    "ball",
+    "door",
+    "near",
+    "bench",
+    "pot",
+    "loose"
+   ],
+   "quiz": [
+    {
+     "q": "What is open?",
+     "options": [
+      "The gate",
+      "The window",
+      "The box"
+     ],
+     "answer": 0,
+     "explain": "James says, \"Look! The gate is open.\""
+    },
+    {
+     "q": "Where is the ball now?",
+     "options": [
+      "The park",
+      "The back door",
+      "The street"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"The back door\"."
+    },
+    {
+     "q": "What is loose?",
+     "options": [
+      "The lead",
+      "The bowl",
+      "The latch"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Look! The gate latch is loose.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is loose on the gate?"
+   },
+   "say": {
+    "q": "Ask where Buddy is.",
+    "a": [
+     "Where is Buddy?",
+     "Can we find Buddy?"
+    ]
+   }
+  },
+  {
+   "title": "A Neighbor Helps",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Let's look along the street.",
+     "img": "c2-p01-4e7347df",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is he behind that tree?",
+     "img": "c2-p02-43d7196d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "No, just a little cat.",
+     "img": "c2-p03-158e7ff8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you find his paw print?",
+     "img": "c2-p04-be9d76ce",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This paw print is very small.",
+     "img": "c2-p05-5545eae2",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Buddy has a big paw.",
+     "img": "c2-p06-f4393717",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Hello! Why are you here?",
+     "img": "c2-p07-aea0a4bd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can't find our dog.",
+     "img": "c2-p08-e5618ac9",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Look near the park.",
+     "img": "c2-p09-52e8e95c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Did you see him today?",
+     "img": "c2-p10-fce26ea8",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "I saw a dog near here.",
+     "img": "c2-p11-993a7373",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Was he near the red door?",
+     "img": "c2-p12-4e9a9892",
+     "h": 720
+    }
+   ],
+   "words": [
+    "look",
+    "street",
+    "behind",
+    "find",
+    "print",
+    "near",
+    "door",
+    "red"
+   ],
+   "quiz": [
+    {
+     "q": "What animal is behind the tree?",
+     "options": [
+      "A dog",
+      "A cat",
+      "A bird"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A cat\"."
+    },
+    {
+     "q": "Who opens the blue door?",
+     "options": [
+      "Nora",
+      "Leo",
+      "Maya"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Maya\"."
+    },
+    {
+     "q": "Where does Maya point?",
+     "options": [
+      "The hedge",
+      "The airport",
+      "The kitchen"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"The hedge\"."
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "Is the paw print big or small?"
+   },
+   "say": {
+    "q": "Ask if someone saw your dog.",
+    "a": [
+     "Did you see my dog?",
+     "Did you see him today?"
+    ]
+   }
+  },
+  {
+   "title": "The Red Ball",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "Yes, behind that green hedge.",
+     "img": "c3-p01-e1a35805",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Look under the hedge.",
+     "img": "c3-p02-2e53b32f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can see a red ball.",
+     "img": "c3-p03-f23e368c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "His ball is at home.",
+     "img": "c3-p04-623d4254",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "This ball has a white line.",
+     "img": "c3-p05-b5a1173f",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Many dogs play in this street.",
+     "img": "c3-p06-c4c03b43",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can we find more clues?",
+     "img": "c3-p07-b827d7f9",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look at this big paw print.",
+     "img": "c3-p08-d500d5e2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That print is very clear.",
+     "img": "c3-p09-6b0453ee",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The garden path is over there.",
+     "img": "c3-p10-aa8217e4",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let's look near the path.",
+     "img": "c3-p11-1de47b7d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Wait! I hear a bell.",
+     "img": "c3-p12-a093b616",
+     "h": 720
+    }
+   ],
+   "words": [
+    "behind",
+    "look",
+    "under",
+    "red",
+    "ball",
+    "street",
+    "find",
+    "print",
+    "garden",
+    "near",
+    "hedge",
+    "clue",
+    "path",
+    "bell"
+   ],
+   "quiz": [
+    {
+     "q": "What is under the hedge?",
+     "options": [
+      "A bowl",
+      "A lead",
+      "A red ball"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"I can see a red ball.\""
+    },
+    {
+     "q": "What color is the line?",
+     "options": [
+      "White",
+      "Blue",
+      "Green"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"This ball has a white line.\""
+    },
+    {
+     "q": "What does James hear?",
+     "options": [
+      "A car",
+      "A bell",
+      "A cat"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Wait! I hear a bell.\""
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "What is on the red ball?"
+   },
+   "say": {
+    "q": "Describe the ball.",
+    "a": [
+     "The ball is red.",
+     "It has a white line."
+    ]
+   }
+  },
+  {
+   "title": "The Blue Door",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The bell is near the park.",
+     "img": "c4-p01-c54961f5",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Look behind the park gate.",
+     "img": "c4-p02-b9acc0d4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Buddy is not in the garden.",
+     "img": "c4-p03-ec00863d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's look under this tree.",
+     "img": "c4-p04-bde9e39c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Here is another paw print.",
+     "img": "c4-p05-b59f3b04",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The print looks the same.",
+     "img": "c4-p06-aa2cd2ac",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can we follow this paw print?",
+     "img": "c4-p07-7ff10f5d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The street is this way.",
+     "img": "c4-p08-61a100f3",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look! There is a blue door.",
+     "img": "c4-p09-fa9971b7",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The paw print is near here.",
+     "img": "c4-p10-31b0064d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can you hear a dog?",
+     "img": "c4-p11-7ba179fd",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Look! Another print by the door.",
+     "img": "c4-p12-4260638d",
+     "h": 720
+    }
+   ],
+   "words": [
+    "near",
+    "look",
+    "behind",
+    "garden",
+    "under",
+    "print",
+    "street",
+    "door",
+    "bell"
+   ],
+   "quiz": [
+    {
+     "q": "What color is the bell?",
+     "options": [
+      "Blue",
+      "Red",
+      "Yellow"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Blue\"."
+    },
+    {
+     "q": "What do they follow?",
+     "options": [
+      "A bus",
+      "A bird",
+      "Paw prints"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Paw prints\"."
+    },
+    {
+     "q": "What color is the last door?",
+     "options": [
+      "Red",
+      "Blue",
+      "Pink"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Look! There is a blue door.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is on the doorstep?"
+   },
+   "say": {
+    "q": "Ask about a sound.",
+    "a": [
+     "Can you hear a dog?",
+     "Do you hear a dog?"
+    ]
+   }
+  }
+ ]
+}
