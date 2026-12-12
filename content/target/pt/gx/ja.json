@@ -678,5 +678,245 @@
  "ao-inves-de": {
   "t": "Em vez de, ao invés de",
   "x": "\"em vez de\"は「〜の代わりに」の意味です。\"em vez de sair\"。\"Ao invés de\"は「〜とは反対に」の意味で、もっと改まった言い方ですが、「〜の代わりに」の意味で使う人も多くいます。どちらも不定詞を取ります。\"Preferir ... a ...\"は比較を表します。例:\"Ele estudou em vez de sair.\"、\"Ela prefere café a chá.\""
+ },
+ "mais-que-perfeito-simples": {
+  "t": "単純大過去 (fora, dissera)",
+  "x": "単純大過去は「〜していた」を意味する一語の文語形です。作り方は、直説法完全過去の3人称複数形から -ram を取り -ra を付けます：\"falara\"、\"vendera\"、\"partira\"。不規則形：\"fora\"、\"dissera\"、\"fizera\"、\"pusera\"。別の過去の時点より前の出来事を表します：\"A professora já saíra quando cheguei.\" よくある間違い：接続法不完全過去（\"fosse\"）と混同すること、話し言葉で使うこと（話し言葉では\"tinha saído\"が普通）。別の例：\"O trem já partira quando chegamos.\""
+ },
+ "futuro-subj-composto": {
+  "t": "未来完了接続法 (tiver feito)",
+  "x": "未来完了接続法は、quando、assim que、se のあとで tiver（tiver, tivermos, tiverem）＋過去分詞を使います。ある行動が、別の未来の行動より前に完了することを表します：\"Quando você tiver terminado o relatório, fale com o chefe.\" よくある間違い：tiver の代わりに接続法現在 tenha や直説法 tem を使うこと。別の例：\"Assim que eles tiverem chegado, começaremos a reunião.\" 過去分詞は変化しません：\"Quando eu tiver visto o resultado, ligarei para você.\""
+ },
+ "seja-qual-for": {
+  "t": "Seja qual for, quem quer que, onde quer que",
+  "x": "Seja qual for、quem quer que、onde quer que、o que quer que は、接続法とともに 'どんな〜でも、誰が〜でも、どこで〜でも' を表します。形：seja qual for＋名詞（複数は sejam quais forem）；quem、onde、o que quer que＋接続法現在。例：\"Seja qual for o resultado, aceitaremos a decisão.\" と \"Onde quer que você esteja, lembre-se de nós.\" よくある間違い：quer que のあとで直説法を使うこと、複数名詞なのに for を単数のままにすること。別の例：\"Sejam quais forem as razões, ele deve pedir desculpas.\""
+ },
+ "por-mais-que": {
+  "t": "Por mais que / por menos que + 接続法",
+  "x": "Por mais que と por menos que は 'どれだけ〜しても' を意味し、努力しても結果が変わらないので接続法を取ります。形：por mais que＋接続法；por mais＋形容詞＋que＋接続法。例：\"Por mais que eu estude, não entendo essa regra.\" と \"Por mais difícil que seja, vamos terminar o projeto.\" よくある間違い：動詞を接続法でなく直説法にすること。別の例：\"Por mais que o preço suba, continuarei comprando aqui.\""
+ },
+ "conquanto-posto-que": {
+  "t": "Conquanto, posto que, bem que",
+  "x": "Conquanto、posto que、bem que は '〜だけれども' を意味する格式ばった譲歩の接続詞で、丁寧な書き言葉では接続法を取ります。形：conquanto＋接続法、主節は直説法。例：\"Conquanto o preço seja alto, o produto é excelente.\" と \"Posto que ele tenha pouco tempo, aceitou o desafio.\" よくある間違い：conquanto のあとで直説法を使うこと、接続法が 'だけれども' を示すのに posto que を '〜なので' と読むこと。別の例：\"Conquanto a proposta pareça interessante, não podemos aceitá-la.\""
+ },
+ "como-se-subj": {
+  "t": "Como se + 接続法不完全過去",
+  "x": "Como se は 'まるで〜のように' を意味し、現在や過去の非現実の状況には接続法不完全過去（-sse）を取ります。過去の非現実には tivesse＋過去分詞も使います。形：como se + fosse, tivesse, soubesse。例：\"Ele me trata como se eu fosse uma criança.\" よくある間違い：como se のあとで直説法を使うと、状況が現実のように聞こえます。別の例：\"Ele sorri como se nada tivesse acontecido.\" または：\"Ela passou por mim como se não me visse.\""
+ },
+ "talvez-oxala": {
+  "t": "Talvez, oxalá, tomara que + 接続法",
+  "x": "Talvez、oxalá、tomara que は疑いや希望を表し、接続法を取ります。形：talvez＋接続法；oxalá＋接続法；tomara que＋接続法。例：\"Talvez ela tenha razão neste caso.\" と \"Tomara que você passe no concurso.\" よくある間違い：oxalá や tomara que のあとで直説法を使うこと。未来への希望には接続法現在、過去には tenha＋過去分詞：\"Talvez eles tenham visto o aviso.\" 別の例：\"Oxalá todos estejam bem de saúde.\""
+ },
+ "nao-porque-subj": {
+  "t": "Não porque + 接続法 (否定された原因)",
+  "x": "Não porque＋接続法は、想定された原因を否定し、続く mas porque＋直説法が本当の理由を述べます。形：não porque＋接続法不完全過去、mas porque＋直説法。例：\"Ele saiu, não porque estivesse irritado, mas porque tinha pressa.\" 接続法は、その理由が主張ではなく退けられていることを示します。よくある間違い：否定部分で直説法を使うこと、mas を落とすこと。別の例：\"Aceitei o convite, não porque quisesse ir à festa, mas por educação.\" または：\"Moramos aqui, não porque gostássemos do bairro, mas porque o aluguel é barato.\""
+ },
+ "sem-que-a-menos-que": {
+  "t": "Sem que, a menos que, a não ser que",
+  "x": "Sem que、a menos que、a não ser que は常に接続法を取ります。sem que は2つの節で主語が異なる場合に使い、主語が同じなら sem＋不定詞です。形：接続詞＋接続法。例：\"Ela entrou na sala sem que os alunos percebessem.\" と \"Vamos ao parque, a não ser que chova amanhã.\" よくある間違い：直説法を使うこと、主語が同じなのに sem que を使うこと。別の例：\"Eu pagarei a conta, a menos que você queira pagar.\""
+ },
+ "nao-fosse": {
+  "t": "Não fosse / não fossem (se não fosse por)",
+  "x": "Não fosse と não fossem は '〜がなかったら' を意味し、過去の事実に反する条件を表し、条件法か teria＋過去分詞が続きます。形：não fosse＋単数名詞、não fossem＋複数名詞、そして teria＋過去分詞。例：\"Não fosse a chuva, teríamos ido à praia.\" よくある間違い：複数名詞なのに fosse を単数のままにすること。別の例：\"Não fossem os bombeiros, a casa teria queimado inteira.\" また：\"Se não fosse a professora, eu teria desistido do curso.\" 助けがなければ、過去の結果は打ち消されます。"
+ },
+ "condicional-mista": {
+  "t": "混合条件文 (tivesse + 条件法)",
+  "x": "混合条件文は、過去の非現実の原因と現在の結果を結びます。形：se＋\"tivesse\"＋過去分詞（過去の原因）、続いて条件法（現在の結果）。よくある間違い：se のあとで現在や未来を使うこと、条件法を se 節の中に入れること。例：\"Se eu tivesse estudado medicina, hoje seria médico.\" \"Se ela tivesse aceitado o emprego, hoje moraria em Curitiba.\" \"Se vocês tivessem vendido o carro, hoje andariam de ônibus.\" se 節は過去を振り返り、主節は今どうなっていたかを述べます。"
+ },
+ "caso-contrario": {
+  "t": "Caso contrário, do contrário, senão",
+  "x": "\"Caso contrário\"、\"do contrário\"、\"senão\" は 'さもないと' を意味し、最初の条件が満たされない場合の結果を示します。形：命令または文＋；caso contrário,＋結果（\"senão\" は結果の前にコンマ不要）。よくある間違い：se não を2語で書くこと（'もし〜でなければ' の意味）、ao contrário（'それどころか'）を使うこと。例：\"Chegue cedo; caso contrário, perderá a vaga.\" \"Saia agora; do contrário, você vai perder o ônibus.\" \"Estude hoje, senão você vai ser reprovado.\" 警告、規則、助言に使います。"
+ },
+ "passiva-agente-formal": {
+  "t": "受動態（por で動作主を示す）",
+  "x": "分析的受動態は、誰が何をしたかを伝えます：主語＋ser（能動の動詞の時制）＋過去分詞＋por＋動作主。過去分詞は主語に一致し、por は冠詞と結合します：pelo、pela、pelos、pelas。よくある間違い：過去分詞を変化させないこと、動作主の前に de や com を使うこと。例：\"A lei foi aprovada pelo Congresso na terça-feira.\" \"Os relatórios foram publicados pela comissão.\" \"A ponte será inaugurada pelo prefeito no sábado.\" ニュース、報告書、公文書に典型的です。"
+ },
+ "passiva-ficar-ir": {
+  "t": "結果の受動：ficar, ir, vir",
+  "x": "ficar、vir、ir と過去分詞は、結果や過程を表します。ficar＋過去分詞は持続する結果：\"A cidade ficou destruída.\" vir＋過去分詞は何かに伴うもの：\"O produto vem acompanhado de um manual.\" ir または vir＋sendo＋過去分詞は漸進的な過程：\"Os problemas vão sendo resolvidos aos poucos.\" 過去分詞は主語に一致します。よくある間違い：一致を忘れること。たとえば \"As ruas ficaram alagadas\" では alagadas は女性複数形でなければなりません。"
+ },
+ "se-indeterminacao": {
+  "t": "不定主語の se (precisa-se de)",
+  "x": "前置詞を取る動詞では、不定主語は動詞の3人称単数＋se で表します：動詞＋se＋前置詞＋名詞。前置詞のあとの名詞は主語ではないので、動詞は複数になりません。よくある間違い：名詞が複数だからと動詞を複数にすること。例：\"Precisa-se de motoristas com experiência.\" \"Trata-se de um problema sério.\" \"Neste hospital, cuida-se de pessoas doentes com carinho.\" この文体は掲示や格式ばった文章でよく使われます。"
+ },
+ "gerundio-adverbial": {
+  "t": "副詞的ジェルンディオ (Chegando em casa, ...)",
+  "x": "ジェルンディオ節（動詞＋-ndo）は文頭で時、原因、様態を示し、通常は主節と主語が同じです。形：ジェルンディオ＋補語、＋主節。よくある間違い：文頭でジェルンディオの代わりに不定詞を使うこと、主語が違うのにジェルンディオを使うこと。例：\"Chegando em casa, liguei para minha mãe.\" \"Sabendo da notícia, ela começou a chorar.\" \"Não conhecendo o caminho, o turista pediu ajuda.\" ジェルンディオ節のあとにコンマを打ちます。"
+ },
+ "participio-absoluto": {
+  "t": "過去分詞の絶対構文",
+  "x": "過去分詞の絶対節は、主動作より前に完了した出来事を示します：過去分詞＋名詞、＋主節。過去分詞は後ろの名詞の性と数に一致し、節は独自の主語を持ちます。よくある間違い：過去分詞を男性単数のままにすること。'X が終わったあとで' に相当します。例：\"Terminada a reunião, todos foram almoçar.\" \"Feitas as contas, restou pouco dinheiro.\" \"Dado o sinal, os corredores partiram.\" 格式ばった表現で、書き言葉の物語に典型的です。"
+ },
+ "reduzidas-infinitivo": {
+  "t": "不定詞の縮約節 (ao, por, sem)",
+  "x": "不定詞の縮約節は従属節を短くします：ao＋不定詞は '〜するとき、〜して' （時）、por＋不定詞は原因、sem＋不定詞は '〜しないで' を表します。形：前置詞＋不定詞、＋主節。よくある間違い：時の意味に por を使うこと、sem のあとに não を加えること。例：\"Ao sair de casa, lembrei que tinha esquecido a chave.\" \"Ela foi elogiada por ter chegado antes de todos.\" \"Saímos do cinema sem fazer barulho.\" 主語が異なる場合は不定詞を人称変化させます：\"Ao chegarem, os convidados sorriram.\""
+ },
+ "relativo-cujo": {
+  "t": "Cujo, cuja, cujos, cujas",
+  "x": "Cujo は '〜の' を意味し、所有者と所有物を結びます。所有者ではなく、所有物（直後の名詞）の性と数に一致します：cujo、cuja、cujos、cujas。直後に冠詞を付けません。よくある間違い：所有者に一致させること、cujo のあとに冠詞を付けること。例：\"O autor cujo livro li ganhou um prêmio.\" \"Conheço uma mulher cuja filha é cantora.\" \"A casa cujas janelas são azuis fica na esquina.\" 格式ばった文章で de quem や do qual の代わりに使います。"
+ },
+ "relativo-sem-antecedente": {
+  "t": "Tudo o que, quem, o que, aquilo que",
+  "x": "先行詞なしで使える関係代名詞があります。\"Tudo o que\"、\"aquilo que\"、\"o que\" は物を、\"quem\" は人を指し、\"quem\" は動詞が単数になります。形：tudo o que / aquilo que / o que / quem＋動詞。よくある間違い：物に quem、人に o que を使うこと。例：\"Tudo o que ele disse era verdade.\" \"Quem estuda com atenção aprende mais.\" \"Não entendi aquilo que você explicou.\" これらで物や人を一般的に語れます。"
+ },
+ "relativo-o-qual": {
+  "t": "O qual, a qual, os quais, as quais",
+  "x": "格式ばった関係詞 \"o qual\"、\"a qual\"、\"os quais\"、\"as quais\" は、置き換える名詞の性と数に一致します。形：前置詞＋冠詞形＋名詞。前置詞のあとや長い文で曖昧さを避けるのに便利です：\"A empresa para a qual trabalho abriu vagas.\" よくある間違い：性や数を誤ること。たとえば女性名詞に男性形を選ぶことです。別の例：\"Os amigos com os quais viajei são cariocas.\""
+ },
+ "proclise-atrativas": {
+  "t": "引き寄せる語による前接 (próclise)",
+  "x": "não、nunca、ninguém、que、já、ainda、embora、se（接続詞）などの引き寄せる語のあとでは、代名詞は動詞の前に置きます。形：引き寄せる語＋代名詞＋動詞：\"Ninguém me avisou do problema.\" この場合に動詞の後ろに代名詞を置くのがよくある間違いです。さらに例：\"Eu não me esqueci do prazo.\" と \"Embora ele se esforce, os resultados demoram.\" \"que\" のあとも同様です：\"O livro que me emprestaram é ótimo.\""
+ },
+ "colocacao-pronome-formal": {
+  "t": "後接 (ênclise) と格式ばった文章の代名詞",
+  "x": "格式ばった文章では、何も引き寄せるものがないとき、代名詞は動詞のあとにハイフンでつなぎます（ênclise）：節の頭、不定詞、ジェルンディオ、肯定命令法です。形：動詞-代名詞。例：\"Entregaram-nos os documentos.\" と \"Trata-se de um erro grave.\" 不定詞は lo、la、los、las の前で r が落ちます：\"É preciso recebê-los.\" よくある間違い：格式ばった文を代名詞で始めること。また：\"Comunico-lhes que o prazo foi prorrogado.\""
+ },
+ "perifrases-aspectuais": {
+  "t": "アスペクトの迂言法",
+  "x": "アスペクトの迂言法は、助動詞と不定詞やジェルンディオを組み合わせて、動作の段階を示します。\"Acabar de\"＋不定詞は '〜したばかり'、\"viver\"＋ジェルンディオは '〜し続ける'、\"deixar de\"＋不定詞は '〜をやめた'、\"voltar a\"＋不定詞は '再び〜した' を意味します。例：\"Acabei de ler o relatório.\" と \"Ela deixou de fumar.\" よくある間違い：つなぎの前置詞を落とす、または誤ること。また：\"Os preços vêm subindo desde janeiro.\""
+ },
+ "concordancia-verbal-avancada": {
+  "t": "動詞の一致：mais de um, haver",
+  "x": "動詞は主語に一致しますが、紛らわしい表現があります。\"Mais de um\" は単数を取ります：\"Mais de um aluno desistiu.\" 非人称の haver と fazer（時間）は単数のままです：\"Houve problemas.\" と \"Faz dois anos.\" \"Somos nós que fazemos\" では動詞は代名詞に一致し、\"Bastam dois ovos\" は複数名詞に一致します。よくある間違い：houveram や、時間の fazem と書くこと。また：\"Nenhum dos candidatos entregou a prova.\""
+ },
+ "concordancia-nominal-avancada": {
+  "t": "名詞の一致：meio, anexo, mesmo",
+  "x": "形容詞は名詞に一致しますが、特別な語があります。副詞の \"Meio\" は不変です：\"Ela está meio cansada.\" \"Anexo\"、\"mesmo\"、形容詞の \"bastante\" と \"quite\" は名詞に一致します：\"Seguem anexos os documentos.\" と \"Elas mesmas decidiram.\" 冠詞があるとき、\"proibida\" は一致します：\"É proibida a entrada.\" よくある間違い：meia cansada と書くこと、anexo を単数のままにすること。また：\"As alunas ficaram bastante cansadas.\""
+ },
+ "regencia-verbal": {
+  "t": "動詞の支配：assistir a, aspirar a",
+  "x": "前置詞によって意味が変わる動詞があります。\"Assistir a\" は '見る' です：\"Assisti ao filme ontem à noite.\" \"Aspirar a\" は '目指す' ですが、\"aspirar\"＋直接目的語は '吸い込む' です：\"Ele aspira o ar puro.\" \"Preferir\" は que ではなく a を取ります：\"Prefiro chá a café.\" 形：動詞＋前置詞＋補語。よくある間違い：obedecer や agradecer のように必要な前置詞を落とすこと。また：\"Todos devem obedecer às regras.\""
+ },
+ "regencia-nominal": {
+  "t": "名詞の支配：aversão a, ansioso por",
+  "x": "名詞や形容詞も決まった前置詞を要求します。形：名詞または形容詞＋前置詞＋補語。\"Aversão\" は a を取ります：\"Tenho aversão a multidões.\" \"Ansioso\" は por、\"capaz\" は de、\"grato\" は人の前で a を取ります：\"Estou ansioso por notícias.\" と \"Ele é capaz de resolver tudo.\" よくある間違い：英語や似た語からの類推で前置詞を選ぶこと。また：\"Ela é responsável pela equipe.\""
+ },
+ "crase-locucoes": {
+  "t": "Crase：慣用句と特別な場合",
+  "x": "Crase（à、às）は前置詞 a と冠詞 a、as の融合です。女性の副詞句にも現れます：\"à noite\"、\"à vista\"、\"às pressas\"。男性語や動詞の前、また \"a pé\" や \"a partir de\" のような句では crase を付けません。例：\"Ela saiu às pressas.\" と \"Fomos a pé.\" よくある間違い：男性名詞や不定詞の前に crase を付けること。また：\"Vire à direita no semáforo.\" 動詞の前では決して crase を使いません。"
+ },
+ "conectivos-adversativos": {
+  "t": "Contudo, entretanto, todavia, no entanto",
+  "x": "Contudo、todavia、entretanto、no entanto、porém は対比を示し、mas の格式ばった言い換えです。形：節＋セミコロンまたはピリオド＋接続詞＋コンマ＋節：\"O plano é bom; contudo, custa caro.\" 節の中でコンマに挟んで置くこともできます：\"O diretor, entretanto, aceitou.\" または \"No entanto, o preço subiu.\" よくある間違い：結論を示す portanto を対比に使うこと。また：\"Estudei muito; todavia, não passei.\""
+ },
+ "conectivos-aditivos-conclusivos": {
+  "t": "Ademais, outrossim, portanto, logo",
+  "x": "\"Ademais\" と \"outrossim\" は点を追加し、\"portanto\" と \"logo\" は結論を導きます。形：節＋セミコロン＋接続詞＋コンマ＋節。よくある間違い：\"portanto\" を対比に使うこと、接続詞のあとのコンマを落とすこと。対比には \"porém\" か \"contudo\" が必要です。例：\"O custo é alto; ademais, o prazo é curto.\" \"Não há provas; logo, ele será absolvido.\" \"É preciso votar o orçamento; outrossim, convém revisar as metas.\" これらのつなぎは格式ばった文章のものです。"
+ },
+ "se-reflexivo-valores": {
+  "t": "se の用法：再帰、相互、固有",
+  "x": "代名詞 \"se\" には複数の用法があります。再帰：主語が自分自身に行う、\"Ela se queixou do barulho.\" 相互：複数の主語がお互いに行う、\"Eles se abraçaram.\" 固有：queixar-se や arrepender-se のような動詞は常に代名詞を伴います。形：主語＋me/te/se/nos/vos/se＋動詞、主語の人称に合わせます。よくある間違い：代名詞を落とすこと、lhe を使うこと。別の例：\"Nós nos arrependemos da decisão.\""
+ },
+ "futuro-pret-conjectura": {
+  "t": "推量の条件法 (futuro do pretérito)",
+  "x": "条件法は、語り手のように、過去についての推測を表せます：\"Seriam umas dez horas quando ele chegou.\" 形：ser、ter、haver の条件法＋おおよその数量（umas、uns、cerca de）。話し手は事実を述べるのでなく見積もっており、文学的な文体に典型的です。よくある間違い：過去の推測に未来形を使うこと：Serão dez horas は、過去でなく現在についての推測です。他の例：\"O carro custaria uns trinta mil reais na época.\" \"O professor teria uns sessenta anos.\""
+ },
+ "futuro-pret-noticia": {
+  "t": "報道の条件法 (futuro do pretérito)",
+  "x": "報道では、条件法が事実を未確認として示します。形：teria/teriam＋過去分詞。しばしば \"segundo\" と情報源が付きます。\"O ministro teria renunciado ontem, segundo a imprensa.\" は、報じられたが未確認であることを意味します。よくある間違い：確認された事実に使うこと（確認済みなら単純過去 renunciou が正しい）。他の例：\"Dez pessoas teriam ficado feridas no acidente.\" \"O governo teria adotado novas medidas, mas ainda não confirmou.\""
+ },
+ "mesoclise": {
+  "t": "未来・条件法の mesóclise：far-se-á, dir-lhe-ei",
+  "x": "Mesóclise は、格式ばった文語のポルトガル語で、未来形や条件法の動詞の中に代名詞を入れます。形：不定詞＋ハイフン＋代名詞＋ハイフン＋語尾（-ei、-á、-emos、-ão）。例：dizer＋lhe＋ei で \"Dir-lhe-ei a verdade amanhã.\" よくある間違い：direi-lhe のように動詞のあとに置くこと（規範では認められません）。他の例：\"Far-se-á justiça.\" \"Realizar-se-á a cerimônia na próxima sexta-feira.\" 否定語や que のあとでは、\"não lhe direi\" を使います。"
+ },
+ "infinitivo-flexionado-estilo": {
+  "t": "屈折不定詞か否か：文体の選択",
+  "x": "屈折不定詞は人称語尾（-es、-mos、-em）を取り、不定詞が主動詞と異なる独自の主語を持つときに使います：\"É importante nós sairmos cedo.\" 形：前置詞または非人称表現＋主語＋不定詞＋語尾。明瞭さとリズムが増します。よくある間違い：複数の主語が示されているのに無変化のままにすること（eles chegar など）。他の例：\"Eu disse para eles chegarem cedo.\" \"Basta eles quererem para tudo mudar.\""
+ },
+ "subj-imperfeito-polidez": {
+  "t": "丁寧な依頼の接続法不完全過去",
+  "x": "非常に丁寧な依頼には、現在ではなく、gostaria que、queria que、seria bom que と接続法不完全過去を使います：\"Gostaria que o senhor me recebesse amanhã.\" 形：gostaria/queria que＋接続法不完全過去（完全過去 eles 形から：falaram、falassem）。格式ばった場面で語調を和らげます。よくある間違い：que のあとで直説法を使うこと（queria que você pode）。例：\"Queria que você enviasse o relatório até sexta.\" \"Gostaria que as senhoras deixassem os documentos aqui.\""
+ },
+ "subj-futuro-normas": {
+  "t": "法令・規則の未来接続法",
+  "x": "法律や規則では、quem、se、quando、que のあとで未来接続法を、結果には未来直説法を使います：\"Quem infringir a norma será punido.\" 形：quem/se/quando＋未来接続法、続いて未来直説法（será、pagará）。よくある間違い：条件に現在や不完全過去を使うこと（Quem infringe や Quem infringisse）。他の例：\"Se o candidato faltar à prova, será eliminado.\" \"Quem exceder o limite de velocidade pagará multa.\""
+ },
+ "inversao-enfatica": {
+  "t": "強調倒置：raras vezes se viu",
+  "x": "強調倒置は、否定的または限定的な副詞句（nunca、jamais、raras vezes、só depois）を前に出し、動詞を主語の前に置きます。形：副詞句＋動詞＋主語。代名詞 se は動詞の前に残ります。よくある間違い：前に出した副詞句のあとで通常の主語・動詞の順にして強調が失われること。書き言葉では文学的で力強く響きます。例：\"Raras vezes se viu tamanha coragem.\" \"Só depois da meia-noite chegaram os convidados.\" \"Tão grande foi a emoção que ninguém falou.\""
+ },
+ "pseudoclivada": {
+  "t": "擬似分裂文：o que ... é ...",
+  "x": "擬似分裂文は文を2つの部分で作り、重要な情報を最後に置きます。形：o que＋節＋ser＋焦点：\"O que me preocupa é o prazo.\" 焦点は quem や onde でも導入できます。よくある間違い：ser を省くこと（O que me preocupa o prazo）。ser の前の動詞が前置詞を必要とするとき、その前置詞は焦点の前に戻ります。例：\"Quem ganhou o prêmio foi minha irmã.\" \"O que a gente precisa é de mais tempo.\""
+ },
+ "nominalizacao": {
+  "t": "名詞化：動詞や形容詞から名詞へ",
+  "x": "名詞化は動詞や形容詞を名詞に変え、文章を凝縮して非人称的にします。形：冠詞＋名詞（-ção、-mento、-dade）＋de＋目的語。よくある間違い：冠詞のあとに名詞でなく動詞や形容詞を残すこと。例：\"A aprovação da lei dividiu o país.\" \"A construção do prédio durou dois anos.\" \"A simplicidade do projeto surpreendeu todos os professores.\" ニュースや報告書で、節全体を一つの名詞句に置き換えるのに使います。"
+ },
+ "formacao-palavras-erudita": {
+  "t": "学術的な接尾辞：-dade, -mento, -ção, -ismo",
+  "x": "学術的な接尾辞は語根から抽象名詞を作ります：-dade は性質、-mento は結果、-ção は動作、-ismo は主義です。形：語根＋接尾辞（綴りが少し変わります）。よくある間違い：冠詞のあとで名詞でなく形容詞を使うこと、存在しない接尾辞を作ること。例：\"A liberdade exige responsabilidade.\" \"O crescimento da economia surpreendeu os analistas.\" \"A dedicação do aluno impressionou o professor.\""
+ },
+ "diminutivos-aumentativos": {
+  "t": "指小辞と指大辞：-inho, -zinho, -ão",
+  "x": "指小辞（-inho、-zinho）は小ささや愛情を、指大辞（-ão）は大きさや強調を表します。形：語尾の母音を除いた名詞＋-inho；強勢のある母音、鼻音、子音で終わる語には -zinho（pão、pãozinho；flor、florzinha）。よくある間違い：綴りの誤り（berçinho でなく bercinho）。例：\"Moramos numa casinha ao lado do riacho.\" \"Comi um pãozinho quentinho com manteiga.\" \"Na fazenda havia um casarão enorme com vinte quartos.\""
+ },
+ "superlativo-sintetico": {
+  "t": "総合的最上級：belíssimo, fidelíssimo",
+  "x": "総合的最上級は形容詞に -íssimo を付け、性と数に一致します。形：語尾の母音を除いた形容詞＋-íssimo（belo、belíssima）。不規則な語根もあります：fiel、fidelíssimo；antigo、antiquíssimo；pobre、paupérrimo；amável、amabilíssimo。よくある間違い：アクセントや不規則な語根を忘れること。例：\"A paisagem era belíssima.\" \"Ele é um amigo fidelíssimo.\" \"O inverno foi friíssimo no sul do país.\""
+ },
+ "ironia-eufemismo": {
+  "t": "皮肉と婉曲表現",
+  "x": "皮肉は意図と反対のことを言い、悪い状況でよく que＋肯定的な語を使います。婉曲表現は不快なことを穏やかな語で和らげます。形：肯定的な言い方＋否定的な文脈、または厳しい事実への穏やかな語（morrer の代わりに falecer）。よくある間違い：文字通りに読むこと。文脈を確認してください。例：\"Que ótimo, perdi o voo!\" \"Meu avô faleceu na semana passada, e sentimos muito.\" \"Os resultados não foram exatamente brilhantes.\""
+ },
+ "ditados-proverbios": {
+  "t": "ことわざと格言",
+  "x": "ことわざ（ditado popular）は、しばしばリズムや韻を持ち、共通の知恵をまとめた決まり文句です。形：全体を覚え、正確な言葉を保つこと。ユーモアを込めて議論を締めくくるのに使います。よくある間違い：語を変えたり、他の言語から直訳したりすること。例：\"Água mole em pedra dura, tanto bate até que fura.\" \"Cada macaco no seu galho.\" \"A pressa é inimiga da perfeição.\" 格式ばった文章では控えめに使います。"
+ },
+ "variacao-regional": {
+  "t": "地域による違い：tu と você、アクセント",
+  "x": "ブラジルのポルトガル語は、呼びかけの形、語彙、アクセントが地域によって異なります。você が通常の形で、tu は南部や北部・北東部の一部で多く、a gente はよく nós の代わりになります。語も変わります：mandioca、macaxeira、aipim。よくある間違い：ある地域の形を誤りと呼ぶこと、格式ばった文章でまねること。例：\"No Sul muita gente diz tu, mas no resto do país se diz você.\" \"No Nordeste, muita gente chama a mandioca de macaxeira.\" \"O sotaque dos cariocas é bem diferente do sotaque dos gaúchos.\""
+ },
+ "polidez-indireta": {
+  "t": "間接的な丁寧さ：poderia, será que",
+  "x": "間接的な丁寧さは、条件法、接続法不完全過去、間接疑問で依頼や断りを和らげます。形：poderia / saberia / gostaria de＋不定詞、または será que＋節。よくある間違い：知らない人に現在形や命令形をそのまま使うと、唐突に聞こえます。例：\"Você poderia me ajudar com este relatório?\" \"Será que você poderia me emprestar o carro hoje?\" \"Eu agradeceria muito se você pudesse enviar o arquivo hoje.\""
+ },
+ "colocacoes-verbos-leves": {
+  "t": "連語と軽動詞：tomar uma decisão",
+  "x": "軽動詞は名詞と結びついて決まった連語を作り、各名詞は自分の動詞を選びます。形：tomar＋decisão、banho；fazer＋pergunta、pausa；levar＋susto；prestar＋atenção；dar＋palestra。よくある間違い：英語の動詞をまねること（決定に fazer を使うなど）。例：\"Ele tomou uma decisão difícil ontem à noite.\" \"A aluna fez uma pergunta ao professor.\" \"Os meninos tomaram um banho de mar ao amanhecer.\""
+ },
+ "aposto-parentetico": {
+  "t": "同格と挿入節",
+  "x": "同格や挿入節は追加情報を加え、両側をコンマで区切ります。それを除いても主文は成り立たなければなりません。形：名詞、同格または que 節、動詞。よくある間違い：コンマを片側だけにすること、限定節をコンマで囲むこと。例：\"Maria, a diretora, chegou cedo.\" \"Meu irmão, que mora em Curitiba, visita a gente no Natal.\" \"Belo Horizonte, a capital de Minas Gerais, fica nas montanhas.\""
+ },
+ "numeros-romanos-grandes": {
+  "t": "ローマ数字と大きな数",
+  "x": "ローマ数字は、X までは序数（君主、教皇、世紀）、XI 以降は基数で読みます：\"Dom Pedro II\" は 'segundo'、\"século V\" は 'quinto'、しかし \"século XXI\" は 'vinte e um' です。大きな数はドットを使い、\"milhão\" や \"bilhão\" は名詞の前で \"de\" を取ります。形：基数＋milhões/bilhões＋de＋名詞。よくある間違い：\"Pedro II\" を 'dois' と読むこと、\"de\" を落とすこと（\"dois milhões de pessoas\" など）。例：\"O século XXI começou em 2001.\""
+ },
+ "posicionamento-hedging": {
+  "t": "婉曲な言い方：ao que tudo indica, talvez",
+  "x": "意見を慎重に述べるには、決まった婉曲表現と適切な法を使います：\"Ao que tudo indica, a economia vai melhorar\" または \"Ao que parece, ele já saiu\" \"talvez\" や \"é possível que\" のような疑いの表現は接続法を要求します。形：talvez / é possível que＋接続法；ao que tudo indica＋直説法。よくある間違い：\"talvez\" のあとで直説法を使うこと、\"ao que tudo indica\" で動詞を複数にすること。例：\"Talvez ele venha à reunião amanhã.\""
+ },
+ "carta-formal": {
+  "t": "正式な手紙とビジネスメール",
+  "x": "正式な手紙は \"Prezado senhor,\" または \"Prezada senhora,\" で始め、\"Venho informar que...\" や \"Escrevo para confirmar...\" で目的を述べ、\"Atenciosamente,\" で結びます。依頼は \"solicito que\" や \"peço que\" のあとで接続法を使います：\"Solicito que o senhor envie o documento.\" 形：solicito / peço que＋接続法。よくある間違い：直説法を使うこと（\"peço que envia\"）、くだけた \"você\" と \"pra\" を使うこと。例：\"Agradeço a atenção dispensada ao meu pedido.\""
+ },
+ "estilo-jornalistico": {
+  "t": "報道文体：segundo fontes",
+  "x": "報道のポルトガル語は、\"segundo\"、\"de acordo com\"、\"fontes ligadas ao caso\" で情報の出所を示し、未確認の事実には条件法を使います：\"O ministro teria deixado o cargo.\" 形：segundo / de acordo com＋情報源、未確認のニュースには teria＋過去分詞。伝聞は \"afirmou que\" のあとに続きます。よくある間違い：未確認の事実を直説法で述べること、\"de acordo a\" と書くこと。例：\"Segundo fontes do governo, o acordo está próximo.\""
+ },
+ "subj-custe-o-que-custar": {
+  "t": "決まった接続法：custe o que custar",
+  "x": "同じ動詞を接続法で繰り返して '何があっても' を表す決まった句があります：\"Custe o que custar, vou terminar o curso.\" 型は、命令的接続法＋\"o que\"＋同じ動詞の未来接続法です：\"Aconteça o que acontecer\"、\"Haja o que houver\"、\"Doa a quem doer\"。よくある間違い：直説法現在を使うこと（\"custe o que custa\"）、後半で動詞を変えること。例：\"Seja quem for, ninguém entra sem convite.\""
+ },
+ "subj-reduplicado": {
+  "t": "接続法の反復：faça chuva ou faça sol",
+  "x": "'〜であろうとなかろうと' を言うには、\"ou\" または \"quer... quer\" の両側で接続法現在を繰り返します：\"Faça chuva ou faça sol, o jogo acontece.\" 形：接続法＋ou (não)＋同じ接続法、または \"quer\"＋接続法、\"quer\"＋接続法。よくある間違い：直説法を使うこと（\"faz chuva ou faz sol\"）、\"e\" を使うこと（\"ou\" の代わりに）。例：\"Quer chova, quer faça sol, a festa será ao ar livre.\" と \"Gostem ou não, os alunos farão a prova.\""
+ },
+ "gerundio-complemento": {
+  "t": "目的語に結びつくジェルンディオ：vi o menino brincando",
+  "x": "知覚動詞（ver、ouvir、encontrar、flagrar）のあとでは、目的語の後ろにジェルンディオを置いて、その人がそのときしていたことを示せます：\"Vi o menino brincando no jardim.\" 形：知覚動詞＋目的語＋ジェルンディオ。ジェルンディオは話し手でなく目的語を描写します。よくある間違い：定動詞（\"vi o menino brincou\"）や過去分詞（\"brincado\"）を使うこと。例：\"Ouvi a vizinha cantando uma canção antiga.\" と \"Encontrei meu irmão dormindo no sofá.\""
+ },
+ "posposicao-sujeito": {
+  "t": "主語の後置と焦点",
+  "x": "物語では、新しい情報に焦点を当てるため、主語を動詞の後ろに置けます：\"Chegou o momento de decidir.\" これは到着、出現、存在の動詞（chegar、surgir、entrar、nascer、passar）でよく見られます。後ろにあっても、動詞は主語に一致します：\"Surgiram novas dúvidas.\" 形：動詞＋主語、一致は保つ。よくある間違い：複数の主語の前で動詞を単数にすること（\"Surgiu novas dúvidas\"）。例：\"Entraram na sala dois homens de terno.\""
+ },
+ "elipse-zeugma": {
+  "t": "省略とゼウグマ",
+  "x": "省略とゼウグマは、すでに述べた動詞や語を省き、コンマで省いた箇所を示します：\"Ele pediu um café; ela, um chá.\" 形：最初の節は完全、2番目の節＝主語＋コンマ＋新しい補語。省略された語も一致を支配するので、冠詞や形容詞を合わせます：\"Ana comprou o vestido verde; Paula, a saia verde.\" よくある間違い：動詞を繰り返すこと、コンマを忘れること。例：\"Eu sou de Minas; ela, da Bahia.\""
+ },
+ "figuras-linguagem": {
+  "t": "隠喩、換喩、修辞表現",
+  "x": "修辞表現は、語を字義以外の意味で使います。隠喩は2つのものを等号で結びます：\"O tempo é um rio que nunca volta.\" 換喩は名前を関連するもので置き換えます（作者で作品、場所で人々）：\"Li Machado de Assis o verão inteiro.\" 擬人法は物に人間の行為を与えます：\"O vento sussurrava.\" 一致は字義どおりの名詞に従います：\"O Palácio do Planalto anunciou novas medidas.\" よくある間違い：修辞を字義どおりに読むこと、場所の背後にいる人々に動詞を一致させること。"
  }
 }

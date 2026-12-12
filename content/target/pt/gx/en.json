@@ -678,5 +678,245 @@
  "ao-inves-de": {
   "t": "Em vez de, ao invés de",
   "x": "\"em vez de\" means 'instead of': \"em vez de sair\". \"Ao invés de\" means 'the opposite of' and is more formal, though many use it for 'instead'. Both take an infinitive. \"Preferir ... a ...\" compares. Examples: \"Ele estudou em vez de sair.\", \"Ela prefere café a chá.\""
+ },
+ "mais-que-perfeito-simples": {
+  "t": "Mais-que-perfeito simples (fora, dissera)",
+  "x": "The simple pluperfect is a one-word literary form meaning 'had done'. Formula: third-person plural preterite minus -ram, plus -ra: \"falara\", \"vendera\", \"partira\". Irregular: \"fora\", \"dissera\", \"fizera\", \"pusera\". It places an event before another past moment: \"A professora já saíra quando cheguei.\" Common mistake: mixing it up with the imperfect subjunctive (\"fosse\") or using it in speech, where \"tinha saído\" is normal. Another example: \"O trem já partira quando chegamos.\""
+ },
+ "futuro-subj-composto": {
+  "t": "Futuro do subjuntivo composto (tiver feito)",
+  "x": "The compound future subjunctive uses tiver (tiver, tivermos, tiverem) + past participle after quando, assim que or se. It says an action will be complete before another future one: \"Quando você tiver terminado o relatório, fale com o chefe.\" Common mistake: using the present subjunctive tenha or the indicative tem instead of tiver. Another example: \"Assim que eles tiverem chegado, começaremos a reunião.\" The participle never changes: \"Quando eu tiver visto o resultado, ligarei para você.\""
+ },
+ "seja-qual-for": {
+  "t": "Seja qual for, quem quer que, onde quer que",
+  "x": "Seja qual for, quem quer que, onde quer que and o que quer que express 'whatever, whoever, wherever' with the subjunctive. Formula: seja qual for + noun (plural: sejam quais forem); quem, onde, o que quer que + present subjunctive. Example: \"Seja qual for o resultado, aceitaremos a decisão.\" and \"Onde quer que você esteja, lembre-se de nós.\" Common mistake: using the indicative after quer que, or leaving for singular with a plural noun. Another: \"Sejam quais forem as razões, ele deve pedir desculpas.\""
+ },
+ "por-mais-que": {
+  "t": "Por mais que / por menos que + subjuntivo",
+  "x": "Por mais que and por menos que mean 'no matter how much' and take the subjunctive, because the outcome stays the same despite the effort. Formula: por mais que + subjunctive; por mais + adjective + que + subjunctive. Example: \"Por mais que eu estude, não entendo essa regra.\" and \"Por mais difícil que seja, vamos terminar o projeto.\" Common mistake: putting the verb in the indicative instead of the subjunctive. Another: \"Por mais que o preço suba, continuarei comprando aqui.\""
+ },
+ "conquanto-posto-que": {
+  "t": "Conquanto, posto que, bem que",
+  "x": "Conquanto, posto que and bem que are formal concessives meaning 'although'; in careful writing they take the subjunctive. Formula: conquanto + subjunctive, then the main clause in the indicative. Example: \"Conquanto o preço seja alto, o produto é excelente.\" and \"Posto que ele tenha pouco tempo, aceitou o desafio.\" Common mistake: using the indicative after conquanto, or reading posto que as 'since' when the subjunctive signals 'although'. Another: \"Conquanto a proposta pareça interessante, não podemos aceitá-la.\""
+ },
+ "como-se-subj": {
+  "t": "Como se + imperfeito do subjuntivo",
+  "x": "Como se means 'as if' and takes the imperfect subjunctive (-sse) for an unreal present or past situation; for a past unreal one it also takes tivesse + participle. Formula: como se + fosse, tivesse, soubesse. Example: \"Ele me trata como se eu fosse uma criança.\" Common mistake: using the indicative after como se, which presents the situation as real. Another: \"Ele sorri como se nada tivesse acontecido.\" Or: \"Ela passou por mim como se não me visse.\""
+ },
+ "talvez-oxala": {
+  "t": "Talvez, oxalá, tomara que + subjuntivo",
+  "x": "Talvez, oxalá and tomara que express doubt or hope and take the subjunctive. Formula: talvez + subjunctive; oxalá + subjunctive; tomara que + subjunctive. Example: \"Talvez ela tenha razão neste caso.\" and \"Tomara que você passe no concurso.\" Common mistake: using the indicative after oxalá or tomara que. Use the present subjunctive for future hope, and tenha + participle for the past: \"Talvez eles tenham visto o aviso.\" Another: \"Oxalá todos estejam bem de saúde.\""
+ },
+ "nao-porque-subj": {
+  "t": "Não porque + subjuntivo (causa negada)",
+  "x": "Não porque + subjunctive denies a supposed cause, then mas porque + indicative gives the real one. Formula: não porque + imperfect subjunctive, mas porque + indicative. Example: \"Ele saiu, não porque estivesse irritado, mas porque tinha pressa.\" The subjunctive shows the reason is rejected, not asserted. Common mistake: using the indicative in the denied part, or dropping mas. Another: \"Aceitei o convite, não porque quisesse ir à festa, mas por educação.\" Or: \"Moramos aqui, não porque gostássemos do bairro, mas porque o aluguel é barato.\""
+ },
+ "sem-que-a-menos-que": {
+  "t": "Sem que, a menos que, a não ser que",
+  "x": "Sem que, a menos que and a não ser que always take the subjunctive. Sem que needs a different subject in each clause; with the same subject use sem + infinitive. Formula: conjunction + subjunctive. Example: \"Ela entrou na sala sem que os alunos percebessem.\" and \"Vamos ao parque, a não ser que chova amanhã.\" Common mistake: using the indicative, or sem que with the same subject. Another: \"Eu pagarei a conta, a menos que você queira pagar.\""
+ },
+ "nao-fosse": {
+  "t": "Não fosse / não fossem (se não fosse por)",
+  "x": "Não fosse and não fossem mean 'had it not been for' and set a contrary-to-fact past condition, followed by the conditional or teria + participle. Formula: não fosse + singular noun, não fossem + plural noun, then teria + participle. Example: \"Não fosse a chuva, teríamos ido à praia.\" Common mistake: keeping fosse singular with a plural noun. Another: \"Não fossem os bombeiros, a casa teria queimado inteira.\" Also: \"Se não fosse a professora, eu teria desistido do curso.\" Without the help, the past result is cancelled."
+ },
+ "condicional-mista": {
+  "t": "Condicional mista (tivesse + condicional)",
+  "x": "Mixed conditional links a past unreal cause to a present result. Formula: se + \"tivesse\" + participle (past cause), then the conditional (present result). Common mistake: using the present or future after se, or putting the conditional inside the se-clause. Examples: \"Se eu tivesse estudado medicina, hoje seria médico.\" \"Se ela tivesse aceitado o emprego, hoje moraria em Curitiba.\" \"Se vocês tivessem vendido o carro, hoje andariam de ônibus.\" The se-clause looks back; the main clause says how things would be now."
+ },
+ "caso-contrario": {
+  "t": "Caso contrário, do contrário, senão",
+  "x": "\"Caso contrário\", \"do contrário\" and \"senão\" mean 'otherwise' and name the consequence if the first condition fails. Formula: command or statement + ; caso contrário, + result (\"senão\" needs no comma before the result). Common mistake: writing se não in two words, which means 'if not', or using ao contrário, which means 'on the contrary'. Examples: \"Chegue cedo; caso contrário, perderá a vaga.\" \"Saia agora; do contrário, você vai perder o ônibus.\" \"Estude hoje, senão você vai ser reprovado.\" Use them in warnings, rules and advice."
+ },
+ "passiva-agente-formal": {
+  "t": "Voz passiva analítica com agente (por)",
+  "x": "The analytic passive reports who did what: subject + ser (in the tense of the active verb) + participle + por + agent. The participle agrees with the subject, and por merges with the article: pelo, pela, pelos, pelas. Common mistake: leaving the participle unchanged, or using de or com before the agent. Examples: \"A lei foi aprovada pelo Congresso na terça-feira.\" \"Os relatórios foram publicados pela comissão.\" \"A ponte será inaugurada pelo prefeito no sábado.\" It is typical of news, reports and official texts."
+ },
+ "passiva-ficar-ir": {
+  "t": "Passiva de resultado com ficar, ir e vir",
+  "x": "Ficar, vir and ir with a participle show results and processes. Ficar + participle states a lasting result: \"A cidade ficou destruída.\" Vir + participle shows what comes with something: \"O produto vem acompanhado de um manual.\" Ir or vir + sendo + participle shows a gradual process: \"Os problemas vão sendo resolvidos aos poucos.\" The participle agrees with the subject. Common mistake: forgetting agreement, as in \"As ruas ficaram alagadas\", where alagadas must be feminine plural."
+ },
+ "se-indeterminacao": {
+  "t": "Se com sujeito indeterminado (precisa-se de)",
+  "x": "With verbs that take a preposition, the indeterminate subject uses the verb in the 3rd person singular + se: verb + se + preposition + noun. The noun after the preposition is not the subject, so the verb never becomes plural. Common mistake: putting the verb in the plural because the noun is plural. Examples: \"Precisa-se de motoristas com experiência.\" \"Trata-se de um problema sério.\" \"Neste hospital, cuida-se de pessoas doentes com carinho.\" This style is common in notices and formal writing."
+ },
+ "gerundio-adverbial": {
+  "t": "Gerúndio adverbial (Chegando em casa, ...)",
+  "x": "A gerund clause (verb + -ndo) opens a sentence to show time, cause or manner, and it normally shares the subject of the main clause. Formula: gerund + complement, + main clause. Common mistake: using an infinitive instead of the gerund at the start, or using a gerund with a different subject. Examples: \"Chegando em casa, liguei para minha mãe.\" \"Sabendo da notícia, ela começou a chorar.\" \"Não conhecendo o caminho, o turista pediu ajuda.\" Put a comma after the gerund clause."
+ },
+ "participio-absoluto": {
+  "t": "Construção absoluta com particípio",
+  "x": "The absolute participle clause marks a completed event before the main action: participle + noun, + main clause. The participle agrees in gender and number with the noun that follows, and the clause has its own subject. Common mistake: leaving the participle in the masculine singular. It equals 'after X happened'. Examples: \"Terminada a reunião, todos foram almoçar.\" \"Feitas as contas, restou pouco dinheiro.\" \"Dado o sinal, os corredores partiram.\" It is formal and typical of written narrative."
+ },
+ "reduzidas-infinitivo": {
+  "t": "Orações reduzidas de infinitivo (ao, por, sem)",
+  "x": "Reduced infinitive clauses shorten subordinate clauses: ao + infinitive means 'when, on doing' (time), por + infinitive gives a cause, and sem + infinitive means 'without'. Formula: preposition + infinitive, + main clause. Common mistake: using por for a time idea, or adding não after sem. Examples: \"Ao sair de casa, lembrei que tinha esquecido a chave.\" \"Ela foi elogiada por ter chegado antes de todos.\" \"Saímos do cinema sem fazer barulho.\" With a different subject, inflect the infinitive: \"Ao chegarem, os convidados sorriram.\""
+ },
+ "relativo-cujo": {
+  "t": "Cujo, cuja, cujos, cujas",
+  "x": "Cujo means 'whose' and links an owner to the thing owned. It agrees in gender and number with the thing owned (the noun right after it), not with the owner: cujo, cuja, cujos, cujas. Never add an article after it. Common mistake: agreeing with the owner or adding an article after cujo. Examples: \"O autor cujo livro li ganhou um prêmio.\" \"Conheço uma mulher cuja filha é cantora.\" \"A casa cujas janelas são azuis fica na esquina.\" It replaces de quem or do qual in formal writing."
+ },
+ "relativo-sem-antecedente": {
+  "t": "Tudo o que, quem, o que, aquilo que",
+  "x": "Some relative pronouns stand without a noun before them. \"Tudo o que\", \"aquilo que\" and \"o que\" refer to things, and \"quem\" refers to people; \"quem\" takes the verb in the singular. Formula: tudo o que / aquilo que / o que / quem + verb. Common mistake: using quem for things or o que for people. Examples: \"Tudo o que ele disse era verdade.\" \"Quem estuda com atenção aprende mais.\" \"Não entendi aquilo que você explicou.\" These forms let you talk about things and people in general."
+ },
+ "relativo-o-qual": {
+  "t": "O qual, a qual, os quais, as quais",
+  "x": "The formal relatives \"o qual\", \"a qual\", \"os quais\" and \"as quais\" agree in gender and number with the noun they replace. Formula: preposition + article form + noun, useful after prepositions and in long sentences to avoid ambiguity: \"A empresa para a qual trabalho abriu vagas.\" Common mistake: using the wrong gender or number, such as picking a masculine form for a feminine noun. Another example: \"Os amigos com os quais viajei são cariocas.\""
+ },
+ "proclise-atrativas": {
+  "t": "Próclise com palavras atrativas",
+  "x": "After attractor words such as não, nunca, ninguém, que, já, ainda, embora and se (conjunction), the clitic goes before the verb. Formula: attractor + pronoun + verb: \"Ninguém me avisou do problema.\" Putting the pronoun after the verb in these cases is the common mistake. More examples: \"Eu não me esqueci do prazo.\" and \"Embora ele se esforce, os resultados demoram.\" Also after \"que\": \"O livro que me emprestaram é ótimo.\""
+ },
+ "colocacao-pronome-formal": {
+  "t": "Ênclise e pronome na escrita formal",
+  "x": "In formal writing the clitic follows the verb, joined by a hyphen (ênclise), when nothing attracts it: at the start of a clause, with infinitives, gerunds and affirmative imperatives. Formula: verb-pronoun, as in \"Entregaram-nos os documentos.\" and \"Trata-se de um erro grave.\" The infinitive loses its r before lo, la, los, las: \"É preciso recebê-los.\" Common mistake: opening a formal sentence with the pronoun. Also: \"Comunico-lhes que o prazo foi prorrogado.\""
+ },
+ "perifrases-aspectuais": {
+  "t": "Perífrases aspectuais",
+  "x": "Aspectual periphrases pair an auxiliary with an infinitive or gerund to show the phase of an action. \"Acabar de\" + infinitive means 'just finished'; \"viver\" + gerund means 'keeps doing'; \"deixar de\" + infinitive means 'stopped'; \"voltar a\" + infinitive means 'did again'. Examples: \"Acabei de ler o relatório.\" and \"Ela deixou de fumar.\" Common mistake: dropping the linking preposition or using the wrong one. Also: \"Os preços vêm subindo desde janeiro.\""
+ },
+ "concordancia-verbal-avancada": {
+  "t": "Concordância verbal: mais de um, haver",
+  "x": "The verb agrees with its subject, but some expressions are tricky. \"Mais de um\" takes the singular: \"Mais de um aluno desistiu.\" Impersonal haver and fazer (time) stay singular: \"Houve problemas.\" and \"Faz dois anos.\" With \"Somos nós que fazemos\", the verb agrees with the pronoun, and \"Bastam dois ovos\" agrees with the plural noun. Common mistake: writing houveram or fazem for time. Also: \"Nenhum dos candidatos entregou a prova.\""
+ },
+ "concordancia-nominal-avancada": {
+  "t": "Concordância nominal: meio, anexo, mesmo",
+  "x": "Adjectives agree with the noun, but some words are special. \"Meio\" as an adverb is invariable: \"Ela está meio cansada.\" \"Anexo\", \"mesmo\", \"bastante\" as an adjective and \"quite\" agree with the noun: \"Seguem anexos os documentos.\" and \"Elas mesmas decidiram.\" With an article, \"proibida\" agrees: \"É proibida a entrada.\" Common mistake: writing meia cansada or leaving anexo singular. Also: \"As alunas ficaram bastante cansadas.\""
+ },
+ "regencia-verbal": {
+  "t": "Regência verbal: assistir a, aspirar a",
+  "x": "Some verbs change meaning with the preposition. \"Assistir a\" means 'to watch': \"Assisti ao filme ontem à noite.\" \"Aspirar a\" means 'to aim for', but \"aspirar\" + direct object means 'to breathe in': \"Ele aspira o ar puro.\" \"Preferir\" takes a, not que: \"Prefiro chá a café.\" Formula: verb + preposition + complement. Common mistake: dropping the required preposition, as with obedecer and agradecer. Also: \"Todos devem obedecer às regras.\""
+ },
+ "regencia-nominal": {
+  "t": "Regência nominal: aversão a, ansioso por",
+  "x": "Nouns and adjectives also demand fixed prepositions. Formula: noun or adjective + preposition + complement. \"Aversão\" takes a: \"Tenho aversão a multidões.\" \"Ansioso\" takes por, \"capaz\" takes de, and \"grato\" takes a before a person: \"Estou ansioso por notícias.\" and \"Ele é capaz de resolver tudo.\" Common mistake: choosing the preposition by analogy with English or with a similar word. Also: \"Ela é responsável pela equipe.\""
+ },
+ "crase-locucoes": {
+  "t": "Crase em locuções e casos especiais",
+  "x": "Crase (à, às) joins the preposition a with the article a or as. It also appears in feminine adverbial phrases: \"à noite\", \"à vista\", \"às pressas\". There is no crase before masculine words, verbs, or in phrases like \"a pé\" and \"a partir de\". Examples: \"Ela saiu às pressas.\" and \"Fomos a pé.\" Common mistake: marking crase before a masculine noun or an infinitive. Also: \"Vire à direita no semáforo.\" Never use crase before verbs."
+ },
+ "conectivos-adversativos": {
+  "t": "Contudo, entretanto, todavia, no entanto",
+  "x": "Contudo, todavia, entretanto, no entanto and porém mark contrast and are formal alternatives to mas. Formula: clause + semicolon or period + connector + comma + clause: \"O plano é bom; contudo, custa caro.\" They can also sit inside a clause between commas: \"O diretor, entretanto, aceitou.\" or \"No entanto, o preço subiu.\" Common mistake: using portanto, which marks a conclusion, for contrast. Also: \"Estudei muito; todavia, não passei.\""
+ },
+ "conectivos-aditivos-conclusivos": {
+  "t": "Ademais, outrossim, portanto, logo",
+  "x": "\"Ademais\" and \"outrossim\" add a further point; \"portanto\" and \"logo\" introduce a conclusion. Formula: clause + semicolon + connector + comma + clause. A common mistake is using \"portanto\" to contrast, or dropping the comma after the connector; contrast needs \"porém\" or \"contudo\". Examples: \"O custo é alto; ademais, o prazo é curto.\" \"Não há provas; logo, ele será absolvido.\" \"É preciso votar o orçamento; outrossim, convém revisar as metas.\" These links belong to formal writing."
+ },
+ "se-reflexivo-valores": {
+  "t": "Os valores do se: reflexivo, recíproco, inerente",
+  "x": "The pronoun \"se\" has several values. Reflexive: the subject acts on itself, \"Ela se queixou do barulho.\" Reciprocal: a plural subject, each acting on the other, \"Eles se abraçaram.\" Inherent: verbs such as queixar-se and arrepender-se always take the pronoun. Formula: subject + me/te/se/nos/vos/se + verb, matching the subject's person. A common mistake is dropping the pronoun or using lhe instead of it. Another example: \"Nós nos arrependemos da decisão.\""
+ },
+ "futuro-pret-conjectura": {
+  "t": "Futuro do pretérito de conjetura",
+  "x": "The conditional can express a guess about the past, as a narrator would: \"Seriam umas dez horas quando ele chegou.\" Formula: conditional of ser, ter or haver + an approximate quantity (umas, uns, cerca de). The speaker estimates instead of stating a fact, which is typical of literary style. A common mistake is using the future for a past guess: Serão dez horas guesses about now, not about the past. Other examples: \"O carro custaria uns trinta mil reais na época.\" \"O professor teria uns sessenta anos.\""
+ },
+ "futuro-pret-noticia": {
+  "t": "Futuro do pretérito da notícia",
+  "x": "In journalism the conditional marks a fact as unconfirmed. Formula: teria/teriam + past participle, often with \"segundo\" and a source. \"O ministro teria renunciado ontem, segundo a imprensa.\" means that it was reported but not verified. A common mistake is using it for confirmed facts, where the plain past (renunciou) is correct. Other examples: \"Dez pessoas teriam ficado feridas no acidente.\" \"O governo teria adotado novas medidas, mas ainda não confirmou.\""
+ },
+ "mesoclise": {
+  "t": "Mesóclise do futuro: far-se-á, dir-lhe-ei",
+  "x": "Mesoclisis puts the pronoun inside a future or conditional verb, in formal and literary Portuguese. Formula: infinitive + hyphen + pronoun + hyphen + ending (-ei, -á, -emos, -ão). Example: dizer + lhe + ei gives \"Dir-lhe-ei a verdade amanhã.\" A common mistake is placing the pronoun after the verb, as in direi-lhe, which the norm does not accept. More examples: \"Far-se-á justiça.\" \"Realizar-se-á a cerimônia na próxima sexta-feira.\" After negatives or que, use \"não lhe direi\"."
+ },
+ "infinitivo-flexionado-estilo": {
+  "t": "Infinitivo flexionado ou não: escolha de estilo",
+  "x": "The inflected infinitive takes personal endings (-es, -mos, -em) and is used when the infinitive has its own subject, different from the main verb: \"É importante nós sairmos cedo.\" Formula: preposition or impersonal expression + subject + infinitive + ending. It adds clarity and rhythm. A common mistake is leaving it uninflected when a plural subject is expressed, as in eles chegar. More examples: \"Eu disse para eles chegarem cedo.\" \"Basta eles quererem para tudo mudar.\""
+ },
+ "subj-imperfeito-polidez": {
+  "t": "Imperfeito do subjuntivo em pedidos corteses",
+  "x": "For a very polite request, use gostaria que, queria que or seria bom que with the imperfect subjunctive, not the present: \"Gostaria que o senhor me recebesse amanhã.\" Formula: gostaria/queria que + imperfect subjunctive (from the preterite eles form: falaram, falassem). It softens the tone in formal contexts. A common mistake is using the indicative after que, as in queria que você pode. Examples: \"Queria que você enviasse o relatório até sexta.\" \"Gostaria que as senhoras deixassem os documentos aqui.\""
+ },
+ "subj-futuro-normas": {
+  "t": "Futuro do subjuntivo em leis e regulamentos",
+  "x": "Laws and regulations use the future subjunctive after quem, se, quando or que, and the future indicative in the result: \"Quem infringir a norma será punido.\" Formula: quem/se/quando + future subjunctive, then future indicative (será, pagará). A common mistake is using the present or imperfect in the condition, as in Quem infringe or Quem infringisse. Other examples: \"Se o candidato faltar à prova, será eliminado.\" \"Quem exceder o limite de velocidade pagará multa.\""
+ },
+ "inversao-enfatica": {
+  "t": "Inversão enfática: raras vezes se viu",
+  "x": "Emphatic inversion fronts a negative or restrictive adverbial (nunca, jamais, raras vezes, só depois) and puts the verb before the subject. Formula: adverbial + verb + subject. The pronoun se stays before the verb. A common mistake is keeping the usual subject-verb order after the fronted adverbial, which loses the emphasis. It sounds literary and strong in writing. Examples: \"Raras vezes se viu tamanha coragem.\" \"Só depois da meia-noite chegaram os convidados.\" \"Tão grande foi a emoção que ninguém falou.\""
+ },
+ "pseudoclivada": {
+  "t": "Pseudoclivada: o que ... é ...",
+  "x": "A pseudo-cleft builds a sentence in two parts and puts the key information last. Formula: o que + clause + ser + focus. \"O que me preocupa é o prazo.\" The focus can also be introduced by quem or onde. A common mistake is omitting ser, as in O que me preocupa o prazo. If the verb before ser needs a preposition, it returns before the focus. Examples: \"Quem ganhou o prêmio foi minha irmã.\" \"O que a gente precisa é de mais tempo.\""
+ },
+ "nominalizacao": {
+  "t": "Nominalização: verbo ou adjetivo em substantivo",
+  "x": "Nominalization turns a verb or adjective into a noun, so the text becomes denser and more impersonal. Formula: article + noun (-ção, -mento, -dade) + de + object. A common mistake is keeping the verb or the adjective after the article instead of using the noun. Examples: \"A aprovação da lei dividiu o país.\" \"A construção do prédio durou dois anos.\" \"A simplicidade do projeto surpreendeu todos os professores.\" Use it in news and reports to replace a whole clause with one noun phrase."
+ },
+ "formacao-palavras-erudita": {
+  "t": "Sufixos eruditos: -dade, -mento, -ção, -ismo",
+  "x": "Learned suffixes build abstract nouns from roots: -dade for a quality, -mento for a result, -ção for an action, -ismo for a doctrine. Formula: root + suffix, with small spelling changes. A common mistake is using the adjective instead of the noun after an article, or inventing a suffix that does not exist. Examples: \"A liberdade exige responsabilidade.\" \"O crescimento da economia surpreendeu os analistas.\" \"A dedicação do aluno impressionou o professor.\""
+ },
+ "diminutivos-aumentativos": {
+  "t": "Diminutivos e aumentativos: -inho, -zinho, -ão",
+  "x": "Diminutives (-inho, -zinho) show smallness or affection, and augmentatives (-ão) show large size or emphasis. Formula: noun without its final vowel + -inho; add -zinho to words ending in a stressed vowel, a nasal or a consonant (pão, pãozinho; flor, florzinha). A common mistake is a wrong spelling, such as berçinho instead of bercinho. Examples: \"Moramos numa casinha ao lado do riacho.\" \"Comi um pãozinho quentinho com manteiga.\" \"Na fazenda havia um casarão enorme com vinte quartos.\""
+ },
+ "superlativo-sintetico": {
+  "t": "Superlativo sintético: belíssimo, fidelíssimo",
+  "x": "The synthetic superlative adds -íssimo to an adjective and agrees in gender and number. Formula: adjective without its final vowel + -íssimo (belo, belíssima); some roots are irregular: fiel, fidelíssimo; antigo, antiquíssimo; pobre, paupérrimo; amável, amabilíssimo. A common mistake is forgetting the accent or the irregular root. Examples: \"A paisagem era belíssima.\" \"Ele é um amigo fidelíssimo.\" \"O inverno foi friíssimo no sul do país.\""
+ },
+ "ironia-eufemismo": {
+  "t": "Ironia e eufemismo",
+  "x": "Irony says the opposite of what is meant, often with que + a positive word in a bad situation; euphemism softens something unpleasant with a mild word. Formula: positive wording + negative context, or a gentle word for a harsh fact (falecer for morrer). A common mistake is reading it literally, so check the context. Examples: \"Que ótimo, perdi o voo!\" \"Meu avô faleceu na semana passada, e sentimos muito.\" \"Os resultados não foram exatamente brilhantes.\""
+ },
+ "ditados-proverbios": {
+  "t": "Ditados populares e provérbios",
+  "x": "A proverb (ditado popular) is a fixed saying that sums up common wisdom, often with rhythm or rhyme. Formula: learn it whole and keep the exact words; use it to close an argument with humour. A common mistake is changing a word or translating it literally from another language. Examples: \"Água mole em pedra dura, tanto bate até que fura.\" \"Cada macaco no seu galho.\" \"A pressa é inimiga da perfeição.\" Use them sparingly in formal writing."
+ },
+ "variacao-regional": {
+  "t": "Variação regional: tu e você, sotaques",
+  "x": "Brazilian Portuguese varies by region in address forms, vocabulary and accent. Você is the usual form, tu is frequent in the South and parts of the North and Northeast, and a gente often replaces nós. Words also change: mandioca, macaxeira, aipim. A common mistake is calling one regional form wrong, or copying it in formal writing. Examples: \"No Sul muita gente diz tu, mas no resto do país se diz você.\" \"No Nordeste, muita gente chama a mandioca de macaxeira.\" \"O sotaque dos cariocas é bem diferente do sotaque dos gaúchos.\""
+ },
+ "polidez-indireta": {
+  "t": "Polidez indireta: poderia, será que",
+  "x": "Indirect politeness softens requests and refusals with the conditional, the imperfect subjunctive or an indirect question. Formula: poderia / saberia / gostaria de + infinitive, or será que + clause. A common mistake is using a bare present or imperative with a stranger, which sounds abrupt. Examples: \"Você poderia me ajudar com este relatório?\" \"Será que você poderia me emprestar o carro hoje?\" \"Eu agradeceria muito se você pudesse enviar o arquivo hoje.\""
+ },
+ "colocacoes-verbos-leves": {
+  "t": "Colocações e verbos leves: tomar uma decisão",
+  "x": "Light verbs combine with a noun to form a fixed collocation, and each noun chooses its own verb. Formula: tomar + decisão, banho; fazer + pergunta, pausa; levar + susto; prestar + atenção; dar + palestra. A common mistake is copying the English verb, for example saying fazer for a decision. Examples: \"Ele tomou uma decisão difícil ontem à noite.\" \"A aluna fez uma pergunta ao professor.\" \"Os meninos tomaram um banho de mar ao amanhecer.\""
+ },
+ "aposto-parentetico": {
+  "t": "Aposto e orações parentéticas",
+  "x": "An apposition or parenthetical clause adds extra information and is set off by commas on both sides; the main sentence must still work without it. Formula: noun, appositive or que-clause, verb. A common mistake is using only one comma, or putting commas around a restrictive clause. Examples: \"Maria, a diretora, chegou cedo.\" \"Meu irmão, que mora em Curitiba, visita a gente no Natal.\" \"Belo Horizonte, a capital de Minas Gerais, fica nas montanhas.\""
+ },
+ "numeros-romanos-grandes": {
+  "t": "Algarismos romanos e números grandes",
+  "x": "Roman numerals are read as ordinals up to X (monarchs, popes, centuries) and as cardinals from XI on: \"Dom Pedro II\" is 'segundo', \"século V\" is 'quinto', but \"século XXI\" is 'vinte e um'. Big numbers use dots, and \"milhão\" or \"bilhão\" take \"de\" before a noun. Formula: cardinal + milhões/bilhões + de + noun. Common mistake: reading \"Pedro II\" as 'dois', or dropping \"de\" in \"dois milhões de pessoas\". Example: \"O século XXI começou em 2001.\""
+ },
+ "posicionamento-hedging": {
+  "t": "Atenuação: ao que tudo indica, talvez",
+  "x": "To state an opinion cautiously, use fixed hedging phrases and the right mood: \"Ao que tudo indica, a economia vai melhorar\" or \"Ao que parece, ele já saiu\". Doubt expressions such as \"talvez\" and \"é possível que\" require the subjunctive. Formula: talvez / é possível que + subjunctive; ao que tudo indica + indicative. Common mistake: using the indicative after \"talvez\", or making the verb plural in \"ao que tudo indica\". Example: \"Talvez ele venha à reunião amanhã.\""
+ },
+ "carta-formal": {
+  "t": "Carta formal e e-mail profissional",
+  "x": "A formal letter opens with \"Prezado senhor,\" or \"Prezada senhora,\", states the purpose with \"Venho informar que...\" or \"Escrevo para confirmar...\", and closes with \"Atenciosamente,\". Requests use the subjunctive after \"solicito que\" and \"peço que\": \"Solicito que o senhor envie o documento.\" Formula: solicito / peço que + subjunctive. Common mistake: using the indicative (\"peço que envia\") or the informal \"você\" with \"pra\". Example: \"Agradeço a atenção dispensada ao meu pedido.\""
+ },
+ "estilo-jornalistico": {
+  "t": "Estilo jornalístico: segundo fontes",
+  "x": "News Portuguese attributes information with \"segundo\", \"de acordo com\" and \"fontes ligadas ao caso\", and uses the conditional for unconfirmed facts: \"O ministro teria deixado o cargo.\" Formula: segundo / de acordo com + source, and teria + participle for unverified news. Reported statements follow \"afirmou que\". Common mistake: stating an unconfirmed fact in the indicative, or writing \"de acordo a\". Example: \"Segundo fontes do governo, o acordo está próximo.\""
+ },
+ "subj-custe-o-que-custar": {
+  "t": "Subjuntivo fixo: custe o que custar",
+  "x": "Some fixed phrases repeat the verb in the subjunctive to say 'no matter what': \"Custe o que custar, vou terminar o curso.\" The pattern is imperative-subjunctive + \"o que\" + future subjunctive of the same verb: \"Aconteça o que acontecer\", \"Haja o que houver\", \"Doa a quem doer\". Common mistake: using the present indicative (\"custe o que custa\") or changing the verb in the second part. Example: \"Seja quem for, ninguém entra sem convite.\""
+ },
+ "subj-reduplicado": {
+  "t": "Subjuntivo reduplicado: faça chuva ou faça sol",
+  "x": "To say 'no matter whether', repeat the present subjunctive on both sides of \"ou\" or \"quer... quer\": \"Faça chuva ou faça sol, o jogo acontece.\" Formula: subjunctive + ou (não) + same subjunctive, or \"quer\" + subjunctive, \"quer\" + subjunctive. Common mistake: using the indicative (\"faz chuva ou faz sol\") or using \"e\" instead of \"ou\". Examples: \"Quer chova, quer faça sol, a festa será ao ar livre.\" and \"Gostem ou não, os alunos farão a prova.\""
+ },
+ "gerundio-complemento": {
+  "t": "Gerúndio ligado ao objeto: vi o menino brincando",
+  "x": "After verbs of perception (ver, ouvir, encontrar, flagrar), a gerund can follow the object to show what that person was doing at that moment: \"Vi o menino brincando no jardim.\" Formula: perception verb + object + gerund. The gerund describes the object, not the speaker. Common mistake: using a finite verb (\"vi o menino brincou\") or a participle (\"brincado\"). Examples: \"Ouvi a vizinha cantando uma canção antiga.\" and \"Encontrei meu irmão dormindo no sofá.\""
+ },
+ "posposicao-sujeito": {
+  "t": "Posposição do sujeito e foco",
+  "x": "In narration, the subject can follow the verb to put new information in focus: \"Chegou o momento de decidir.\" This is common with verbs of arrival, appearance and existence (chegar, surgir, entrar, nascer, passar). The verb still agrees with the subject, even after it: \"Surgiram novas dúvidas.\" Formula: verb + subject, with agreement kept. Common mistake: leaving the verb singular before a plural subject (\"Surgiu novas dúvidas\"). Example: \"Entraram na sala dois homens de terno.\""
+ },
+ "elipse-zeugma": {
+  "t": "Elipse e zeugma",
+  "x": "Ellipsis and zeugma omit a verb or word already stated earlier, and a comma marks the gap: \"Ele pediu um café; ela, um chá.\" Formula: first clause complete; second clause = subject + comma + new complement. The omitted word still governs agreement, so articles and adjectives must fit: \"Ana comprou o vestido verde; Paula, a saia verde.\" Common mistake: repeating the verb, or forgetting the comma. Example: \"Eu sou de Minas; ela, da Bahia.\""
+ },
+ "figuras-linguagem": {
+  "t": "Metáfora, metonímia e figuras de linguagem",
+  "x": "Figures of speech use words beyond their literal sense. A metaphor equates two things: \"O tempo é um rio que nunca volta.\" Metonymy replaces a name with a related one (author for works, place for people): \"Li Machado de Assis o verão inteiro.\" Personification gives human acts to things: \"O vento sussurrava.\" Agreement follows the literal noun: \"O Palácio do Planalto anunciou novas medidas.\" Common mistake: reading figures literally or making the verb agree with the people behind the place."
  }
 }

@@ -678,5 +678,245 @@
  "ao-inves-de": {
   "t": "Em vez de, ao invés de",
   "x": "\"em vez de\" significa 'no lugar de': \"em vez de sair\". \"Ao invés de\" significa 'ao contrário de' e é mais formal, embora muitos o usem com o sentido de 'em vez de'. Ambos levam infinitivo. \"Preferir ... a ...\" estabelece uma comparação. Exemplos: \"Ele estudou em vez de sair.\", \"Ela prefere café a chá.\""
+ },
+ "mais-que-perfeito-simples": {
+  "t": "Mais-que-perfeito simples (fora, dissera)",
+  "x": "O mais-que-perfeito simples é uma forma literária de uma só palavra, que significa 'tinha feito'. Fórmula: terceira pessoa do plural do pretérito perfeito sem -ram, mais -ra: \"falara\", \"vendera\", \"partira\". Irregulares: \"fora\", \"dissera\", \"fizera\", \"pusera\". Situa um fato antes de outro momento do passado: \"A professora já saíra quando cheguei.\" Erro comum: confundi-lo com o imperfeito do subjuntivo (\"fosse\") ou usá-lo na fala, em que \"tinha saído\" é o normal. Outro exemplo: \"O trem já partira quando chegamos.\""
+ },
+ "futuro-subj-composto": {
+  "t": "Futuro do subjuntivo composto (tiver feito)",
+  "x": "O futuro do subjuntivo composto usa tiver (tiver, tivermos, tiverem) + particípio depois de quando, assim que ou se. Indica que uma ação estará concluída antes de outra, futura: \"Quando você tiver terminado o relatório, fale com o chefe.\" Erro comum: usar o presente do subjuntivo tenha ou o indicativo tem no lugar de tiver. Outro exemplo: \"Assim que eles tiverem chegado, começaremos a reunião.\" O particípio nunca varia: \"Quando eu tiver visto o resultado, ligarei para você.\""
+ },
+ "seja-qual-for": {
+  "t": "Seja qual for, quem quer que, onde quer que",
+  "x": "Seja qual for, quem quer que, onde quer que e o que quer que expressam 'qualquer que, quem quer que, onde quer que' com o subjuntivo. Fórmula: seja qual for + substantivo (plural: sejam quais forem); quem, onde, o que quer que + presente do subjuntivo. Exemplo: \"Seja qual for o resultado, aceitaremos a decisão.\" e \"Onde quer que você esteja, lembre-se de nós.\" Erro comum: usar o indicativo depois de quer que, ou deixar for no singular com substantivo plural. Outro: \"Sejam quais forem as razões, ele deve pedir desculpas.\""
+ },
+ "por-mais-que": {
+  "t": "Por mais que / por menos que + subjuntivo",
+  "x": "Por mais que e por menos que significam 'por mais que, por menos que' e exigem o subjuntivo, porque o resultado não muda apesar do esforço. Fórmula: por mais que + subjuntivo; por mais + adjetivo + que + subjuntivo. Exemplo: \"Por mais que eu estude, não entendo essa regra.\" e \"Por mais difícil que seja, vamos terminar o projeto.\" Erro comum: pôr o verbo no indicativo em vez do subjuntivo. Outro: \"Por mais que o preço suba, continuarei comprando aqui.\""
+ },
+ "conquanto-posto-que": {
+  "t": "Conquanto, posto que, bem que",
+  "x": "Conquanto, posto que e bem que são concessivas formais que significam 'embora'; na escrita cuidada, pedem o subjuntivo. Fórmula: conquanto + subjuntivo, depois a oração principal no indicativo. Exemplo: \"Conquanto o preço seja alto, o produto é excelente.\" e \"Posto que ele tenha pouco tempo, aceitou o desafio.\" Erro comum: usar o indicativo depois de conquanto, ou ler posto que como 'já que', quando o subjuntivo indica 'embora'. Outro: \"Conquanto a proposta pareça interessante, não podemos aceitá-la.\""
+ },
+ "como-se-subj": {
+  "t": "Como se + imperfeito do subjuntivo",
+  "x": "Como se significa 'como se' e pede o imperfeito do subjuntivo (-sse) para uma situação irreal no presente ou no passado; para um passado irreal, pede também tivesse + particípio. Fórmula: como se + fosse, tivesse, soubesse. Exemplo: \"Ele me trata como se eu fosse uma criança.\" Erro comum: usar o indicativo depois de como se, o que apresenta a situação como real. Outro: \"Ele sorri como se nada tivesse acontecido.\" Ou: \"Ela passou por mim como se não me visse.\""
+ },
+ "talvez-oxala": {
+  "t": "Talvez, oxalá, tomara que + subjuntivo",
+  "x": "Talvez, oxalá e tomara que expressam dúvida ou esperança e pedem o subjuntivo. Fórmula: talvez + subjuntivo; oxalá + subjuntivo; tomara que + subjuntivo. Exemplo: \"Talvez ela tenha razão neste caso.\" e \"Tomara que você passe no concurso.\" Erro comum: usar o indicativo depois de oxalá ou tomara que. Use o presente do subjuntivo para esperança futura e tenha + particípio para o passado: \"Talvez eles tenham visto o aviso.\" Outro: \"Oxalá todos estejam bem de saúde.\""
+ },
+ "nao-porque-subj": {
+  "t": "Não porque + subjuntivo (causa negada)",
+  "x": "Não porque + subjuntivo nega uma suposta causa, e mas porque + indicativo dá a causa real. Fórmula: não porque + imperfeito do subjuntivo, mas porque + indicativo. Exemplo: \"Ele saiu, não porque estivesse irritado, mas porque tinha pressa.\" O subjuntivo mostra que o motivo é rejeitado, não afirmado. Erro comum: usar o indicativo na parte negada, ou omitir o mas. Outro: \"Aceitei o convite, não porque quisesse ir à festa, mas por educação.\" Ou: \"Moramos aqui, não porque gostássemos do bairro, mas porque o aluguel é barato.\""
+ },
+ "sem-que-a-menos-que": {
+  "t": "Sem que, a menos que, a não ser que",
+  "x": "Sem que, a menos que e a não ser que pedem sempre o subjuntivo. Sem que exige sujeitos diferentes nas duas orações; com o mesmo sujeito, use sem + infinitivo. Fórmula: conjunção + subjuntivo. Exemplo: \"Ela entrou na sala sem que os alunos percebessem.\" e \"Vamos ao parque, a não ser que chova amanhã.\" Erro comum: usar o indicativo, ou sem que com o mesmo sujeito. Outro: \"Eu pagarei a conta, a menos que você queira pagar.\""
+ },
+ "nao-fosse": {
+  "t": "Não fosse / não fossem (se não fosse por)",
+  "x": "Não fosse e não fossem significam 'se não fosse por' e criam uma condição passada contrária ao fato, seguida do condicional ou de teria + particípio. Fórmula: não fosse + substantivo singular, não fossem + substantivo plural, depois teria + particípio. Exemplo: \"Não fosse a chuva, teríamos ido à praia.\" Erro comum: manter fosse no singular com substantivo plural. Outro: \"Não fossem os bombeiros, a casa teria queimado inteira.\" Também: \"Se não fosse a professora, eu teria desistido do curso.\" Sem a ajuda, o resultado passado é anulado."
+ },
+ "condicional-mista": {
+  "t": "Condicional mista (tivesse + condicional)",
+  "x": "A condicional mista liga uma causa passada irreal a um resultado no presente. Fórmula: se + \"tivesse\" + particípio (causa passada), depois o condicional (resultado presente). Erro comum: usar o presente ou o futuro depois de se, ou pôr o condicional dentro da oração com se. Exemplos: \"Se eu tivesse estudado medicina, hoje seria médico.\" \"Se ela tivesse aceitado o emprego, hoje moraria em Curitiba.\" \"Se vocês tivessem vendido o carro, hoje andariam de ônibus.\" A oração com se olha para trás; a principal diz como as coisas seriam agora."
+ },
+ "caso-contrario": {
+  "t": "Caso contrário, do contrário, senão",
+  "x": "\"Caso contrário\", \"do contrário\" e \"senão\" significam 'do contrário' e indicam a consequência se a primeira condição falhar. Fórmula: ordem ou afirmação + ; caso contrário, + resultado (\"senão\" não leva vírgula antes do resultado). Erro comum: escrever se não em duas palavras, que significa 'se não', ou usar ao contrário, que significa 'pelo contrário'. Exemplos: \"Chegue cedo; caso contrário, perderá a vaga.\" \"Saia agora; do contrário, você vai perder o ônibus.\" \"Estude hoje, senão você vai ser reprovado.\" Use-os em avisos, regras e conselhos."
+ },
+ "passiva-agente-formal": {
+  "t": "Voz passiva analítica com agente (por)",
+  "x": "A voz passiva analítica informa quem fez o quê: sujeito + ser (no tempo do verbo ativo) + particípio + por + agente. O particípio concorda com o sujeito, e por se funde com o artigo: pelo, pela, pelos, pelas. Erro comum: deixar o particípio invariável, ou usar de ou com antes do agente. Exemplos: \"A lei foi aprovada pelo Congresso na terça-feira.\" \"Os relatórios foram publicados pela comissão.\" \"A ponte será inaugurada pelo prefeito no sábado.\" É típica de notícias, relatórios e textos oficiais."
+ },
+ "passiva-ficar-ir": {
+  "t": "Passiva de resultado com ficar, ir e vir",
+  "x": "Ficar, vir e ir com particípio mostram resultados e processos. Ficar + particípio indica resultado duradouro: \"A cidade ficou destruída.\" Vir + particípio mostra o que acompanha algo: \"O produto vem acompanhado de um manual.\" Ir ou vir + sendo + particípio mostra um processo gradual: \"Os problemas vão sendo resolvidos aos poucos.\" O particípio concorda com o sujeito. Erro comum: esquecer a concordância, como em \"As ruas ficaram alagadas\", em que alagadas deve estar no feminino plural."
+ },
+ "se-indeterminacao": {
+  "t": "Se com sujeito indeterminado (precisa-se de)",
+  "x": "Com verbos que pedem preposição, o sujeito indeterminado usa o verbo na 3ª pessoa do singular + se: verbo + se + preposição + substantivo. O substantivo depois da preposição não é o sujeito, por isso o verbo nunca vai para o plural. Erro comum: pôr o verbo no plural porque o substantivo é plural. Exemplos: \"Precisa-se de motoristas com experiência.\" \"Trata-se de um problema sério.\" \"Neste hospital, cuida-se de pessoas doentes com carinho.\" Esse estilo é comum em avisos e na escrita formal."
+ },
+ "gerundio-adverbial": {
+  "t": "Gerúndio adverbial (Chegando em casa, ...)",
+  "x": "Uma oração de gerúndio (verbo + -ndo) abre a frase para indicar tempo, causa ou modo e normalmente tem o mesmo sujeito da oração principal. Fórmula: gerúndio + complemento, + oração principal. Erro comum: usar infinitivo em vez de gerúndio no início, ou usar gerúndio com sujeito diferente. Exemplos: \"Chegando em casa, liguei para minha mãe.\" \"Sabendo da notícia, ela começou a chorar.\" \"Não conhecendo o caminho, o turista pediu ajuda.\" Coloque vírgula depois da oração de gerúndio."
+ },
+ "participio-absoluto": {
+  "t": "Construção absoluta com particípio",
+  "x": "A oração absoluta de particípio marca um fato concluído antes da ação principal: particípio + substantivo, + oração principal. O particípio concorda em gênero e número com o substantivo seguinte, e a oração tem sujeito próprio. Erro comum: deixar o particípio no masculino singular. Equivale a 'depois que X aconteceu'. Exemplos: \"Terminada a reunião, todos foram almoçar.\" \"Feitas as contas, restou pouco dinheiro.\" \"Dado o sinal, os corredores partiram.\" É formal e típica da narrativa escrita."
+ },
+ "reduzidas-infinitivo": {
+  "t": "Orações reduzidas de infinitivo (ao, por, sem)",
+  "x": "As orações reduzidas de infinitivo abreviam subordinadas: ao + infinitivo significa 'quando, ao fazer' (tempo), por + infinitivo dá uma causa e sem + infinitivo significa 'sem'. Fórmula: preposição + infinitivo, + oração principal. Erro comum: usar por para ideia de tempo, ou acrescentar não depois de sem. Exemplos: \"Ao sair de casa, lembrei que tinha esquecido a chave.\" \"Ela foi elogiada por ter chegado antes de todos.\" \"Saímos do cinema sem fazer barulho.\" Com sujeito diferente, flexione o infinitivo: \"Ao chegarem, os convidados sorriram.\""
+ },
+ "relativo-cujo": {
+  "t": "Cujo, cuja, cujos, cujas",
+  "x": "Cujo significa 'de quem, do qual' e liga o possuidor à coisa possuída. Concorda em gênero e número com a coisa possuída (o substantivo logo depois dele), não com o possuidor: cujo, cuja, cujos, cujas. Nunca se põe artigo depois dele. Erro comum: concordar com o possuidor ou acrescentar artigo depois de cujo. Exemplos: \"O autor cujo livro li ganhou um prêmio.\" \"Conheço uma mulher cuja filha é cantora.\" \"A casa cujas janelas são azuis fica na esquina.\" Substitui de quem ou do qual na escrita formal."
+ },
+ "relativo-sem-antecedente": {
+  "t": "Tudo o que, quem, o que, aquilo que",
+  "x": "Alguns pronomes relativos aparecem sem substantivo antes deles. \"Tudo o que\", \"aquilo que\" e \"o que\" se referem a coisas, e \"quem\" se refere a pessoas; \"quem\" leva o verbo no singular. Fórmula: tudo o que / aquilo que / o que / quem + verbo. Erro comum: usar quem para coisas ou o que para pessoas. Exemplos: \"Tudo o que ele disse era verdade.\" \"Quem estuda com atenção aprende mais.\" \"Não entendi aquilo que você explicou.\" Essas formas permitem falar de coisas e pessoas em geral."
+ },
+ "relativo-o-qual": {
+  "t": "O qual, a qual, os quais, as quais",
+  "x": "Os relativos formais \"o qual\", \"a qual\", \"os quais\" e \"as quais\" concordam em gênero e número com o substantivo que substituem. Fórmula: preposição + forma com artigo + substantivo; úteis depois de preposições e em frases longas, para evitar ambiguidade: \"A empresa para a qual trabalho abriu vagas.\" Erro comum: usar gênero ou número errado, como escolher a forma masculina para um substantivo feminino. Outro exemplo: \"Os amigos com os quais viajei são cariocas.\""
+ },
+ "proclise-atrativas": {
+  "t": "Próclise com palavras atrativas",
+  "x": "Depois de palavras atrativas como não, nunca, ninguém, que, já, ainda, embora e se (conjunção), o pronome átono vai antes do verbo. Fórmula: atrativa + pronome + verbo: \"Ninguém me avisou do problema.\" Pôr o pronome depois do verbo nesses casos é o erro comum. Mais exemplos: \"Eu não me esqueci do prazo.\" e \"Embora ele se esforce, os resultados demoram.\" Também depois de \"que\": \"O livro que me emprestaram é ótimo.\""
+ },
+ "colocacao-pronome-formal": {
+  "t": "Ênclise e pronome na escrita formal",
+  "x": "Na escrita formal, o pronome átono vem depois do verbo, ligado por hífen (ênclise), quando nada o atrai: no início da oração, com infinitivos, gerúndios e imperativos afirmativos. Fórmula: verbo-pronome, como em \"Entregaram-nos os documentos.\" e \"Trata-se de um erro grave.\" O infinitivo perde o r antes de lo, la, los, las: \"É preciso recebê-los.\" Erro comum: iniciar uma frase formal com o pronome. Também: \"Comunico-lhes que o prazo foi prorrogado.\""
+ },
+ "perifrases-aspectuais": {
+  "t": "Perífrases aspectuais",
+  "x": "As perífrases aspectuais combinam um auxiliar com infinitivo ou gerúndio para mostrar a fase de uma ação. \"Acabar de\" + infinitivo significa 'acabou de fazer'; \"viver\" + gerúndio significa 'não para de fazer'; \"deixar de\" + infinitivo significa 'parou de'; \"voltar a\" + infinitivo significa 'fez de novo'. Exemplos: \"Acabei de ler o relatório.\" e \"Ela deixou de fumar.\" Erro comum: omitir a preposição de ligação ou usar a errada. Também: \"Os preços vêm subindo desde janeiro.\""
+ },
+ "concordancia-verbal-avancada": {
+  "t": "Concordância verbal: mais de um, haver",
+  "x": "O verbo concorda com o sujeito, mas algumas expressões são traiçoeiras. \"Mais de um\" leva o singular: \"Mais de um aluno desistiu.\" Haver impessoal e fazer (tempo) ficam no singular: \"Houve problemas.\" e \"Faz dois anos.\" Em \"Somos nós que fazemos\", o verbo concorda com o pronome, e \"Bastam dois ovos\" concorda com o substantivo plural. Erro comum: escrever houveram ou fazem para tempo. Também: \"Nenhum dos candidatos entregou a prova.\""
+ },
+ "concordancia-nominal-avancada": {
+  "t": "Concordância nominal: meio, anexo, mesmo",
+  "x": "Os adjetivos concordam com o substantivo, mas algumas palavras são especiais. \"Meio\" como advérbio é invariável: \"Ela está meio cansada.\" \"Anexo\", \"mesmo\", \"bastante\" como adjetivo e \"quite\" concordam com o substantivo: \"Seguem anexos os documentos.\" e \"Elas mesmas decidiram.\" Com artigo, \"proibida\" concorda: \"É proibida a entrada.\" Erro comum: escrever meia cansada ou deixar anexo no singular. Também: \"As alunas ficaram bastante cansadas.\""
+ },
+ "regencia-verbal": {
+  "t": "Regência verbal: assistir a, aspirar a",
+  "x": "Alguns verbos mudam de sentido com a preposição. \"Assistir a\" significa 'ver': \"Assisti ao filme ontem à noite.\" \"Aspirar a\" significa 'almejar', mas \"aspirar\" + objeto direto significa 'inalar': \"Ele aspira o ar puro.\" \"Preferir\" pede a, não que: \"Prefiro chá a café.\" Fórmula: verbo + preposição + complemento. Erro comum: omitir a preposição exigida, como com obedecer e agradecer. Também: \"Todos devem obedecer às regras.\""
+ },
+ "regencia-nominal": {
+  "t": "Regência nominal: aversão a, ansioso por",
+  "x": "Substantivos e adjetivos também exigem preposições fixas. Fórmula: substantivo ou adjetivo + preposição + complemento. \"Aversão\" pede a: \"Tenho aversão a multidões.\" \"Ansioso\" pede por, \"capaz\" pede de, e \"grato\" pede a diante de pessoa: \"Estou ansioso por notícias.\" e \"Ele é capaz de resolver tudo.\" Erro comum: escolher a preposição por analogia com o inglês ou com uma palavra parecida. Também: \"Ela é responsável pela equipe.\""
+ },
+ "crase-locucoes": {
+  "t": "Crase em locuções e casos especiais",
+  "x": "A crase (à, às) une a preposição a com o artigo a ou as. Aparece também em locuções adverbiais femininas: \"à noite\", \"à vista\", \"às pressas\". Não há crase antes de palavras masculinas, de verbos, nem em locuções como \"a pé\" e \"a partir de\". Exemplos: \"Ela saiu às pressas.\" e \"Fomos a pé.\" Erro comum: marcar crase antes de substantivo masculino ou de infinitivo. Também: \"Vire à direita no semáforo.\" Nunca use crase antes de verbos."
+ },
+ "conectivos-adversativos": {
+  "t": "Contudo, entretanto, todavia, no entanto",
+  "x": "Contudo, todavia, entretanto, no entanto e porém marcam contraste e são alternativas formais a mas. Fórmula: oração + ponto e vírgula ou ponto + conectivo + vírgula + oração: \"O plano é bom; contudo, custa caro.\" Também podem ficar dentro da oração, entre vírgulas: \"O diretor, entretanto, aceitou.\" ou \"No entanto, o preço subiu.\" Erro comum: usar portanto, que marca conclusão, para contraste. Também: \"Estudei muito; todavia, não passei.\""
+ },
+ "conectivos-aditivos-conclusivos": {
+  "t": "Ademais, outrossim, portanto, logo",
+  "x": "\"Ademais\" e \"outrossim\" acrescentam outro ponto; \"portanto\" e \"logo\" introduzem uma conclusão. Fórmula: oração + ponto e vírgula + conectivo + vírgula + oração. Um erro comum é usar \"portanto\" para contrastar, ou omitir a vírgula depois do conectivo; o contraste pede \"porém\" ou \"contudo\". Exemplos: \"O custo é alto; ademais, o prazo é curto.\" \"Não há provas; logo, ele será absolvido.\" \"É preciso votar o orçamento; outrossim, convém revisar as metas.\" Esses elos pertencem à escrita formal."
+ },
+ "se-reflexivo-valores": {
+  "t": "Os valores do se: reflexivo, recíproco, inerente",
+  "x": "O pronome \"se\" tem vários valores. Reflexivo: o sujeito age sobre si mesmo, \"Ela se queixou do barulho.\" Recíproco: sujeito plural, cada um agindo sobre o outro, \"Eles se abraçaram.\" Inerente: verbos como queixar-se e arrepender-se sempre levam o pronome. Fórmula: sujeito + me/te/se/nos/vos/se + verbo, de acordo com a pessoa do sujeito. Um erro comum é omitir o pronome ou usar lhe em seu lugar. Outro exemplo: \"Nós nos arrependemos da decisão.\""
+ },
+ "futuro-pret-conjectura": {
+  "t": "Futuro do pretérito de conjetura",
+  "x": "O futuro do pretérito pode expressar uma suposição sobre o passado, como faria um narrador: \"Seriam umas dez horas quando ele chegou.\" Fórmula: futuro do pretérito de ser, ter ou haver + quantidade aproximada (umas, uns, cerca de). O falante estima em vez de afirmar um fato, o que é típico do estilo literário. Erro comum: usar o futuro para uma suposição passada: Serão dez horas supõe sobre agora, não sobre o passado. Outros exemplos: \"O carro custaria uns trinta mil reais na época.\" \"O professor teria uns sessenta anos.\""
+ },
+ "futuro-pret-noticia": {
+  "t": "Futuro do pretérito da notícia",
+  "x": "No jornalismo, o futuro do pretérito marca um fato como não confirmado. Fórmula: teria/teriam + particípio, muitas vezes com \"segundo\" e uma fonte. \"O ministro teria renunciado ontem, segundo a imprensa.\" significa que foi noticiado, mas não verificado. Erro comum: usá-lo para fatos confirmados, em que o pretérito simples (renunciou) é o correto. Outros exemplos: \"Dez pessoas teriam ficado feridas no acidente.\" \"O governo teria adotado novas medidas, mas ainda não confirmou.\""
+ },
+ "mesoclise": {
+  "t": "Mesóclise do futuro: far-se-á, dir-lhe-ei",
+  "x": "A mesóclise coloca o pronome dentro de um verbo no futuro ou no condicional, no português formal e literário. Fórmula: infinitivo + hífen + pronome + hífen + terminação (-ei, -á, -emos, -ão). Exemplo: dizer + lhe + ei dá \"Dir-lhe-ei a verdade amanhã.\" Erro comum: pôr o pronome depois do verbo, como em direi-lhe, que a norma não aceita. Mais exemplos: \"Far-se-á justiça.\" \"Realizar-se-á a cerimônia na próxima sexta-feira.\" Depois de negativas ou que, use \"não lhe direi\"."
+ },
+ "infinitivo-flexionado-estilo": {
+  "t": "Infinitivo flexionado ou não: escolha de estilo",
+  "x": "O infinitivo flexionado recebe terminações pessoais (-es, -mos, -em) e é usado quando o infinitivo tem sujeito próprio, diferente do verbo principal: \"É importante nós sairmos cedo.\" Fórmula: preposição ou expressão impessoal + sujeito + infinitivo + terminação. Dá clareza e ritmo. Erro comum: deixá-lo sem flexão quando há sujeito plural expresso, como em eles chegar. Mais exemplos: \"Eu disse para eles chegarem cedo.\" \"Basta eles quererem para tudo mudar.\""
+ },
+ "subj-imperfeito-polidez": {
+  "t": "Imperfeito do subjuntivo em pedidos corteses",
+  "x": "Para um pedido muito educado, use gostaria que, queria que ou seria bom que com o imperfeito do subjuntivo, não com o presente: \"Gostaria que o senhor me recebesse amanhã.\" Fórmula: gostaria/queria que + imperfeito do subjuntivo (da forma eles do pretérito: falaram, falassem). Suaviza o tom em contextos formais. Erro comum: usar o indicativo depois de que, como em queria que você pode. Exemplos: \"Queria que você enviasse o relatório até sexta.\" \"Gostaria que as senhoras deixassem os documentos aqui.\""
+ },
+ "subj-futuro-normas": {
+  "t": "Futuro do subjuntivo em leis e regulamentos",
+  "x": "Leis e regulamentos usam o futuro do subjuntivo depois de quem, se, quando ou que, e o futuro do indicativo no resultado: \"Quem infringir a norma será punido.\" Fórmula: quem/se/quando + futuro do subjuntivo, depois futuro do indicativo (será, pagará). Erro comum: usar o presente ou o imperfeito na condição, como em Quem infringe ou Quem infringisse. Outros exemplos: \"Se o candidato faltar à prova, será eliminado.\" \"Quem exceder o limite de velocidade pagará multa.\""
+ },
+ "inversao-enfatica": {
+  "t": "Inversão enfática: raras vezes se viu",
+  "x": "A inversão enfática antepõe um adjunto adverbial negativo ou restritivo (nunca, jamais, raras vezes, só depois) e coloca o verbo antes do sujeito. Fórmula: adjunto adverbial + verbo + sujeito. O pronome se fica antes do verbo. Erro comum: manter a ordem normal sujeito-verbo depois do adjunto antecipado, o que perde a ênfase. Soa literário e forte na escrita. Exemplos: \"Raras vezes se viu tamanha coragem.\" \"Só depois da meia-noite chegaram os convidados.\" \"Tão grande foi a emoção que ninguém falou.\""
+ },
+ "pseudoclivada": {
+  "t": "Pseudoclivada: o que ... é ...",
+  "x": "A pseudoclivada constrói a frase em duas partes e deixa a informação principal para o fim. Fórmula: o que + oração + ser + foco. \"O que me preocupa é o prazo.\" O foco também pode ser introduzido por quem ou onde. Erro comum: omitir ser, como em O que me preocupa o prazo. Se o verbo antes de ser pede preposição, ela volta antes do foco. Exemplos: \"Quem ganhou o prêmio foi minha irmã.\" \"O que a gente precisa é de mais tempo.\""
+ },
+ "nominalizacao": {
+  "t": "Nominalização: verbo ou adjetivo em substantivo",
+  "x": "A nominalização transforma um verbo ou adjetivo em substantivo, deixando o texto mais denso e impessoal. Fórmula: artigo + substantivo (-ção, -mento, -dade) + de + objeto. Erro comum: manter o verbo ou o adjetivo depois do artigo em vez de usar o substantivo. Exemplos: \"A aprovação da lei dividiu o país.\" \"A construção do prédio durou dois anos.\" \"A simplicidade do projeto surpreendeu todos os professores.\" Use em notícias e relatórios para trocar uma oração inteira por um sintagma nominal."
+ },
+ "formacao-palavras-erudita": {
+  "t": "Sufixos eruditos: -dade, -mento, -ção, -ismo",
+  "x": "Sufixos eruditos formam substantivos abstratos a partir de radicais: -dade para qualidade, -mento para resultado, -ção para ação, -ismo para doutrina. Fórmula: radical + sufixo, com pequenas mudanças de grafia. Erro comum: usar o adjetivo em vez do substantivo depois de artigo, ou inventar um sufixo que não existe. Exemplos: \"A liberdade exige responsabilidade.\" \"O crescimento da economia surpreendeu os analistas.\" \"A dedicação do aluno impressionou o professor.\""
+ },
+ "diminutivos-aumentativos": {
+  "t": "Diminutivos e aumentativos: -inho, -zinho, -ão",
+  "x": "Os diminutivos (-inho, -zinho) indicam pequenez ou afeto, e os aumentativos (-ão) indicam tamanho grande ou ênfase. Fórmula: substantivo sem a vogal final + -inho; acrescente -zinho a palavras terminadas em vogal tônica, nasal ou consoante (pão, pãozinho; flor, florzinha). Erro comum: grafia errada, como berçinho em vez de bercinho. Exemplos: \"Moramos numa casinha ao lado do riacho.\" \"Comi um pãozinho quentinho com manteiga.\" \"Na fazenda havia um casarão enorme com vinte quartos.\""
+ },
+ "superlativo-sintetico": {
+  "t": "Superlativo sintético: belíssimo, fidelíssimo",
+  "x": "O superlativo sintético acrescenta -íssimo ao adjetivo e concorda em gênero e número. Fórmula: adjetivo sem a vogal final + -íssimo (belo, belíssima); alguns radicais são irregulares: fiel, fidelíssimo; antigo, antiquíssimo; pobre, paupérrimo; amável, amabilíssimo. Erro comum: esquecer o acento ou o radical irregular. Exemplos: \"A paisagem era belíssima.\" \"Ele é um amigo fidelíssimo.\" \"O inverno foi friíssimo no sul do país.\""
+ },
+ "ironia-eufemismo": {
+  "t": "Ironia e eufemismo",
+  "x": "A ironia diz o contrário do que se quer dizer, muitas vezes com que + palavra positiva numa situação ruim; o eufemismo suaviza algo desagradável com uma palavra amena. Fórmula: expressão positiva + contexto negativo, ou palavra suave para um fato duro (falecer em vez de morrer). Erro comum: ler ao pé da letra, por isso observe o contexto. Exemplos: \"Que ótimo, perdi o voo!\" \"Meu avô faleceu na semana passada, e sentimos muito.\" \"Os resultados não foram exatamente brilhantes.\""
+ },
+ "ditados-proverbios": {
+  "t": "Ditados populares e provérbios",
+  "x": "Um ditado popular é uma frase feita que resume a sabedoria comum, muitas vezes com ritmo ou rima. Fórmula: aprenda-o inteiro e mantenha as palavras exatas; use-o para encerrar um argumento com humor. Erro comum: trocar uma palavra ou traduzir literalmente de outra língua. Exemplos: \"Água mole em pedra dura, tanto bate até que fura.\" \"Cada macaco no seu galho.\" \"A pressa é inimiga da perfeição.\" Use com moderação na escrita formal."
+ },
+ "variacao-regional": {
+  "t": "Variação regional: tu e você, sotaques",
+  "x": "O português do Brasil varia por região nas formas de tratamento, no vocabulário e no sotaque. Você é a forma usual, tu é frequente no Sul e em partes do Norte e do Nordeste, e a gente costuma substituir nós. As palavras também mudam: mandioca, macaxeira, aipim. Erro comum: chamar uma forma regional de errada, ou copiá-la na escrita formal. Exemplos: \"No Sul muita gente diz tu, mas no resto do país se diz você.\" \"No Nordeste, muita gente chama a mandioca de macaxeira.\" \"O sotaque dos cariocas é bem diferente do sotaque dos gaúchos.\""
+ },
+ "polidez-indireta": {
+  "t": "Polidez indireta: poderia, será que",
+  "x": "A polidez indireta suaviza pedidos e recusas com o condicional, o imperfeito do subjuntivo ou uma pergunta indireta. Fórmula: poderia / saberia / gostaria de + infinitivo, ou será que + oração. Erro comum: usar o presente seco ou o imperativo com um desconhecido, o que soa abrupto. Exemplos: \"Você poderia me ajudar com este relatório?\" \"Será que você poderia me emprestar o carro hoje?\" \"Eu agradeceria muito se você pudesse enviar o arquivo hoje.\""
+ },
+ "colocacoes-verbos-leves": {
+  "t": "Colocações e verbos leves: tomar uma decisão",
+  "x": "Verbos leves se combinam com um substantivo e formam uma colocação fixa, e cada substantivo escolhe o seu verbo. Fórmula: tomar + decisão, banho; fazer + pergunta, pausa; levar + susto; prestar + atenção; dar + palestra. Erro comum: copiar o verbo do inglês, por exemplo dizer fazer para uma decisão. Exemplos: \"Ele tomou uma decisão difícil ontem à noite.\" \"A aluna fez uma pergunta ao professor.\" \"Os meninos tomaram um banho de mar ao amanhecer.\""
+ },
+ "aposto-parentetico": {
+  "t": "Aposto e orações parentéticas",
+  "x": "Um aposto ou oração parentética acrescenta informação extra e vem isolado por vírgulas dos dois lados; a frase principal deve continuar funcionando sem ele. Fórmula: substantivo, aposto ou oração com que, verbo. Erro comum: usar só uma vírgula, ou pôr vírgulas em torno de uma oração restritiva. Exemplos: \"Maria, a diretora, chegou cedo.\" \"Meu irmão, que mora em Curitiba, visita a gente no Natal.\" \"Belo Horizonte, a capital de Minas Gerais, fica nas montanhas.\""
+ },
+ "numeros-romanos-grandes": {
+  "t": "Algarismos romanos e números grandes",
+  "x": "Os algarismos romanos se leem como ordinais até X (monarcas, papas, séculos) e como cardinais a partir de XI: \"Dom Pedro II\" é 'segundo', \"século V\" é 'quinto', mas \"século XXI\" é 'vinte e um'. Números grandes usam pontos, e \"milhão\" ou \"bilhão\" levam \"de\" antes de um substantivo. Fórmula: cardinal + milhões/bilhões + de + substantivo. Erro comum: ler \"Pedro II\" como 'dois', ou omitir \"de\" em \"dois milhões de pessoas\". Exemplo: \"O século XXI começou em 2001.\""
+ },
+ "posicionamento-hedging": {
+  "t": "Atenuação: ao que tudo indica, talvez",
+  "x": "Para dar uma opinião com cautela, use expressões fixas de atenuação e o modo certo: \"Ao que tudo indica, a economia vai melhorar\" ou \"Ao que parece, ele já saiu\". Expressões de dúvida como \"talvez\" e \"é possível que\" exigem o subjuntivo. Fórmula: talvez / é possível que + subjuntivo; ao que tudo indica + indicativo. Erro comum: usar o indicativo depois de \"talvez\", ou pôr o verbo no plural em \"ao que tudo indica\". Exemplo: \"Talvez ele venha à reunião amanhã.\""
+ },
+ "carta-formal": {
+  "t": "Carta formal e e-mail profissional",
+  "x": "Uma carta formal abre com \"Prezado senhor,\" ou \"Prezada senhora,\", expõe o objetivo com \"Venho informar que...\" ou \"Escrevo para confirmar...\", e fecha com \"Atenciosamente,\". Os pedidos usam o subjuntivo depois de \"solicito que\" e \"peço que\": \"Solicito que o senhor envie o documento.\" Fórmula: solicito / peço que + subjuntivo. Erro comum: usar o indicativo (\"peço que envia\") ou o informal \"você\" com \"pra\". Exemplo: \"Agradeço a atenção dispensada ao meu pedido.\""
+ },
+ "estilo-jornalistico": {
+  "t": "Estilo jornalístico: segundo fontes",
+  "x": "O português jornalístico atribui informações com \"segundo\", \"de acordo com\" e \"fontes ligadas ao caso\", e usa o futuro do pretérito para fatos não confirmados: \"O ministro teria deixado o cargo.\" Fórmula: segundo / de acordo com + fonte, e teria + particípio para notícia não verificada. As declarações reproduzidas seguem \"afirmou que\". Erro comum: afirmar no indicativo um fato não confirmado, ou escrever \"de acordo a\". Exemplo: \"Segundo fontes do governo, o acordo está próximo.\""
+ },
+ "subj-custe-o-que-custar": {
+  "t": "Subjuntivo fixo: custe o que custar",
+  "x": "Algumas expressões fixas repetem o verbo no subjuntivo para dizer 'aconteça o que acontecer': \"Custe o que custar, vou terminar o curso.\" O padrão é subjuntivo com valor de imperativo + \"o que\" + futuro do subjuntivo do mesmo verbo: \"Aconteça o que acontecer\", \"Haja o que houver\", \"Doa a quem doer\". Erro comum: usar o presente do indicativo (\"custe o que custa\") ou trocar o verbo na segunda parte. Exemplo: \"Seja quem for, ninguém entra sem convite.\""
+ },
+ "subj-reduplicado": {
+  "t": "Subjuntivo reduplicado: faça chuva ou faça sol",
+  "x": "Para dizer 'tanto faz se', repita o presente do subjuntivo dos dois lados de \"ou\" ou de \"quer... quer\": \"Faça chuva ou faça sol, o jogo acontece.\" Fórmula: subjuntivo + ou (não) + o mesmo subjuntivo, ou \"quer\" + subjuntivo, \"quer\" + subjuntivo. Erro comum: usar o indicativo (\"faz chuva ou faz sol\") ou usar \"e\" em vez de \"ou\". Exemplos: \"Quer chova, quer faça sol, a festa será ao ar livre.\" e \"Gostem ou não, os alunos farão a prova.\""
+ },
+ "gerundio-complemento": {
+  "t": "Gerúndio ligado ao objeto: vi o menino brincando",
+  "x": "Depois de verbos de percepção (ver, ouvir, encontrar, flagrar), um gerúndio pode vir depois do objeto para mostrar o que essa pessoa fazia naquele momento: \"Vi o menino brincando no jardim.\" Fórmula: verbo de percepção + objeto + gerúndio. O gerúndio descreve o objeto, não quem fala. Erro comum: usar um verbo finito (\"vi o menino brincou\") ou um particípio (\"brincado\"). Exemplos: \"Ouvi a vizinha cantando uma canção antiga.\" e \"Encontrei meu irmão dormindo no sofá.\""
+ },
+ "posposicao-sujeito": {
+  "t": "Posposição do sujeito e foco",
+  "x": "Na narração, o sujeito pode vir depois do verbo para pôr em foco a informação nova: \"Chegou o momento de decidir.\" É comum com verbos de chegada, aparecimento e existência (chegar, surgir, entrar, nascer, passar). O verbo continua concordando com o sujeito, mesmo antes dele: \"Surgiram novas dúvidas.\" Fórmula: verbo + sujeito, mantendo a concordância. Erro comum: deixar o verbo no singular diante de sujeito plural (\"Surgiu novas dúvidas\"). Exemplo: \"Entraram na sala dois homens de terno.\""
+ },
+ "elipse-zeugma": {
+  "t": "Elipse e zeugma",
+  "x": "A elipse e o zeugma omitem um verbo ou palavra já dita antes, e uma vírgula marca a lacuna: \"Ele pediu um café; ela, um chá.\" Fórmula: primeira oração completa; segunda = sujeito + vírgula + novo complemento. A palavra omitida ainda rege a concordância, então artigos e adjetivos devem combinar: \"Ana comprou o vestido verde; Paula, a saia verde.\" Erro comum: repetir o verbo ou esquecer a vírgula. Exemplo: \"Eu sou de Minas; ela, da Bahia.\""
+ },
+ "figuras-linguagem": {
+  "t": "Metáfora, metonímia e figuras de linguagem",
+  "x": "As figuras de linguagem usam palavras além do sentido literal. A metáfora iguala duas coisas: \"O tempo é um rio que nunca volta.\" A metonímia troca um nome por outro relacionado (autor pela obra, lugar pelas pessoas): \"Li Machado de Assis o verão inteiro.\" A personificação dá ações humanas a coisas: \"O vento sussurrava.\" A concordância segue o substantivo literal: \"O Palácio do Planalto anunciou novas medidas.\" Erro comum: ler as figuras ao pé da letra ou concordar o verbo com as pessoas por trás do lugar."
  }
 }

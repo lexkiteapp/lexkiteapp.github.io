@@ -678,5 +678,245 @@
  "ao-inves-de": {
   "t": "Em vez de, ao invés de",
   "x": "\"em vez de\" 意思是\"而不是\"：\"em vez de sair\"。\"Ao invés de\" 意思是\"与……相反\"，更正式，不过许多人也用来表示\"而不是\"。两者都接动词原形。\"Preferir ... a ...\" 用于比较。例句：\"Ele estudou em vez de sair.\", \"Ela prefere café a chá.\""
+ },
+ "mais-que-perfeito-simples": {
+  "t": "简单过去完成时（fora, dissera）",
+  "x": "简单过去完成时是文学性的单词形式，意为'曾经做过'。构成：将简单过去时第三人称复数去掉 -ram，加 -ra：\"falara\", \"vendera\", \"partira\"。不规则：\"fora\", \"dissera\", \"fizera\", \"pusera\"。它表示发生在过去另一时间点之前的事：\"A professora já saíra quando cheguei.\" 常见错误：与未完成过去虚拟式（\"fosse\"）混淆，或在口语中使用，口语通常用 \"tinha saído\"。另一例：\"O trem já partira quando chegamos.\""
+ },
+ "futuro-subj-composto": {
+  "t": "复合将来虚拟式（tiver feito）",
+  "x": "复合将来虚拟式在 quando、assim que 或 se 之后使用 tiver（tiver, tivermos, tiverem）+ 过去分词，表示某个动作将在另一个将来动作之前完成：\"Quando você tiver terminado o relatório, fale com o chefe.\" 常见错误：用现在虚拟式 tenha 或陈述式 tem 代替 tiver。另一例：\"Assim que eles tiverem chegado, começaremos a reunião.\" 分词形式不变：\"Quando eu tiver visto o resultado, ligarei para você.\""
+ },
+ "seja-qual-for": {
+  "t": "Seja qual for、quem quer que、onde quer que",
+  "x": "Seja qual for、quem quer que、onde quer que 和 o que quer que 搭配虚拟式，表示'无论什么、无论谁、无论哪里'。公式：seja qual for + 名词（复数：sejam quais forem）；quem、onde、o que quer que + 现在虚拟式。例：\"Seja qual for o resultado, aceitaremos a decisão.\" 以及 \"Onde quer que você esteja, lembre-se de nós.\" 常见错误：在 quer que 之后用陈述式，或名词为复数时仍用单数 for。另一例：\"Sejam quais forem as razões, ele deve pedir desculpas.\""
+ },
+ "por-mais-que": {
+  "t": "Por mais que / por menos que + 虚拟式",
+  "x": "Por mais que 和 por menos que 意为'无论多么……'，后接虚拟式，因为不管付出多少努力，结果都不变。公式：por mais que + 虚拟式；por mais + 形容词 + que + 虚拟式。例：\"Por mais que eu estude, não entendo essa regra.\" 以及 \"Por mais difícil que seja, vamos terminar o projeto.\" 常见错误：动词用陈述式而不用虚拟式。另一例：\"Por mais que o preço suba, continuarei comprando aqui.\""
+ },
+ "conquanto-posto-que": {
+  "t": "Conquanto、posto que、bem que",
+  "x": "Conquanto、posto que 和 bem que 是正式的让步连词，意为'虽然'；在严谨的书面语中后接虚拟式。公式：conquanto + 虚拟式，主句用陈述式。例：\"Conquanto o preço seja alto, o produto é excelente.\" 以及 \"Posto que ele tenha pouco tempo, aceitou o desafio.\" 常见错误：在 conquanto 之后用陈述式，或把 posto que 理解为'因为'，而虚拟式表示的是'虽然'。另一例：\"Conquanto a proposta pareça interessante, não podemos aceitá-la.\""
+ },
+ "como-se-subj": {
+  "t": "Como se + 未完成过去虚拟式",
+  "x": "Como se 意为'好像、仿佛'，后接未完成过去虚拟式（-sse），表示与现在或过去事实不符的情况；表示与过去事实不符时也可用 tivesse + 过去分词。公式：como se + fosse, tivesse, soubesse。例：\"Ele me trata como se eu fosse uma criança.\" 常见错误：在 como se 之后用陈述式，那会把情况说成真实的。另一例：\"Ele sorri como se nada tivesse acontecido.\" 或：\"Ela passou por mim como se não me visse.\""
+ },
+ "talvez-oxala": {
+  "t": "Talvez、oxalá、tomara que + 虚拟式",
+  "x": "Talvez、oxalá 和 tomara que 表示怀疑或希望，后接虚拟式。公式：talvez + 虚拟式；oxalá + 虚拟式；tomara que + 虚拟式。例：\"Talvez ela tenha razão neste caso.\" 以及 \"Tomara que você passe no concurso.\" 常见错误：在 oxalá 或 tomara que 之后用陈述式。对将来的希望用现在虚拟式，对过去用 tenha + 过去分词：\"Talvez eles tenham visto o aviso.\" 另一例：\"Oxalá todos estejam bem de saúde.\""
+ },
+ "nao-porque-subj": {
+  "t": "Não porque + 虚拟式（否定原因）",
+  "x": "Não porque + 虚拟式否定一个被假定的原因，然后用 mas porque + 陈述式给出真正的原因。公式：não porque + 未完成过去虚拟式，mas porque + 陈述式。例：\"Ele saiu, não porque estivesse irritado, mas porque tinha pressa.\" 虚拟式表示该理由被否定而非被断言。常见错误：在被否定的部分用陈述式，或漏掉 mas。另一例：\"Aceitei o convite, não porque quisesse ir à festa, mas por educação.\" 或：\"Moramos aqui, não porque gostássemos do bairro, mas porque o aluguel é barato.\""
+ },
+ "sem-que-a-menos-que": {
+  "t": "Sem que、a menos que、a não ser que",
+  "x": "Sem que、a menos que 和 a não ser que 后面总是接虚拟式。sem que 要求两个分句的主语不同；主语相同时用 sem + 不定式。公式：连词 + 虚拟式。例：\"Ela entrou na sala sem que os alunos percebessem.\" 以及 \"Vamos ao parque, a não ser que chova amanhã.\" 常见错误：用陈述式，或主语相同时仍用 sem que。另一例：\"Eu pagarei a conta, a menos que você queira pagar.\""
+ },
+ "nao-fosse": {
+  "t": "Não fosse / não fossem（se não fosse por）",
+  "x": "Não fosse 和 não fossem 意为'要不是……'，表示与过去事实相反的条件，后接条件式或 teria + 过去分词。公式：não fosse + 单数名词，não fossem + 复数名词，然后 teria + 过去分词。例：\"Não fosse a chuva, teríamos ido à praia.\" 常见错误：名词为复数时仍用单数 fosse。另一例：\"Não fossem os bombeiros, a casa teria queimado inteira.\" 还有：\"Se não fosse a professora, eu teria desistido do curso.\" 没有那份帮助，过去的结果就被取消了。"
+ },
+ "condicional-mista": {
+  "t": "混合条件句（tivesse + 条件式）",
+  "x": "混合条件句把过去未发生的原因与现在的结果联系起来。公式：se + \"tivesse\" + 过去分词（过去的原因），然后用条件式（现在的结果）。常见错误：se 之后用现在时或将来时，或把条件式放进 se 分句。例：\"Se eu tivesse estudado medicina, hoje seria médico.\" \"Se ela tivesse aceitado o emprego, hoje moraria em Curitiba.\" \"Se vocês tivessem vendido o carro, hoje andariam de ônibus.\" se 分句回顾过去，主句说明现在会是什么样。"
+ },
+ "caso-contrario": {
+  "t": "Caso contrário、do contrário、senão",
+  "x": "\"Caso contrário\"、\"do contrário\" 和 \"senão\" 意为'否则'，说明第一个条件不成立时的后果。公式：命令或陈述 + ; caso contrário, + 结果（\"senão\" 在结果前不需要逗号）。常见错误：把 se não 写成两个词，那意为'如果不'；或用 ao contrário，那意为'相反'。例：\"Chegue cedo; caso contrário, perderá a vaga.\" \"Saia agora; do contrário, você vai perder o ônibus.\" \"Estude hoje, senão você vai ser reprovado.\" 用于警告、规则和建议。"
+ },
+ "passiva-agente-formal": {
+  "t": "带施动者的分析式被动语态（por）",
+  "x": "分析式被动语态说明谁做了什么：主语 + ser（与主动动词时态一致）+ 过去分词 + por + 施动者。分词与主语性数一致，por 与冠词合并：pelo, pela, pelos, pelas。常见错误：分词不变化，或在施动者前用 de 或 com。例：\"A lei foi aprovada pelo Congresso na terça-feira.\" \"Os relatórios foram publicados pela comissão.\" \"A ponte será inaugurada pelo prefeito no sábado.\" 常见于新闻、报告和官方文件。"
+ },
+ "passiva-ficar-ir": {
+  "t": "用 ficar、ir、vir 表示结果的被动结构",
+  "x": "ficar、vir 和 ir 加过去分词表示结果和过程。Ficar + 过去分词表示持续的结果：\"A cidade ficou destruída.\" Vir + 过去分词表示随附之物：\"O produto vem acompanhado de um manual.\" Ir 或 vir + sendo + 过去分词表示逐渐进行的过程：\"Os problemas vão sendo resolvidos aos poucos.\" 分词与主语性数一致。常见错误：忘记一致，如 \"As ruas ficaram alagadas\" 中 alagadas 必须是阴性复数。"
+ },
+ "se-indeterminacao": {
+  "t": "用 se 表示不确定主语（precisa-se de）",
+  "x": "对于带介词的动词，不确定主语用第三人称单数动词 + se：动词 + se + 介词 + 名词。介词后的名词不是主语，所以动词不会变成复数。常见错误：因名词是复数而把动词用成复数。例：\"Precisa-se de motoristas com experiência.\" \"Trata-se de um problema sério.\" \"Neste hospital, cuida-se de pessoas doentes com carinho.\" 这种句式常见于告示和正式文体。"
+ },
+ "gerundio-adverbial": {
+  "t": "副词性副动词（Chegando em casa, ...）",
+  "x": "副动词分句（动词 + -ndo）放在句首，表示时间、原因或方式，通常与主句共享主语。公式：副动词 + 补语，+ 主句。常见错误：句首用不定式代替副动词，或副动词与主句主语不同。例：\"Chegando em casa, liguei para minha mãe.\" \"Sabendo da notícia, ela começou a chorar.\" \"Não conhecendo o caminho, o turista pediu ajuda.\" 副动词分句后要加逗号。"
+ },
+ "participio-absoluto": {
+  "t": "过去分词独立结构",
+  "x": "过去分词独立结构表示在主句动作之前已完成的事件：过去分词 + 名词，+ 主句。分词与后面的名词在性数上一致，该分句有自己的主语。常见错误：分词一律用阳性单数。相当于'X 发生之后'。例：\"Terminada a reunião, todos foram almoçar.\" \"Feitas as contas, restou pouco dinheiro.\" \"Dado o sinal, os corredores partiram.\" 属于正式用法，多见于书面叙述。"
+ },
+ "reduzidas-infinitivo": {
+  "t": "不定式简略分句（ao, por, sem）",
+  "x": "不定式简略分句缩短从句：ao + 不定式表示'当……时'（时间），por + 不定式表示原因，sem + 不定式表示'没有'。公式：介词 + 不定式，+ 主句。常见错误：用 por 表示时间，或在 sem 之后加 não。例：\"Ao sair de casa, lembrei que tinha esquecido a chave.\" \"Ela foi elogiada por ter chegado antes de todos.\" \"Saímos do cinema sem fazer barulho.\" 主语不同时，不定式要变位：\"Ao chegarem, os convidados sorriram.\""
+ },
+ "relativo-cujo": {
+  "t": "Cujo、cuja、cujos、cujas",
+  "x": "Cujo 意为'其……的'，把所有者与所属之物联系起来。它与所属之物（紧随其后的名词）在性数上一致，而不是与所有者一致：cujo, cuja, cujos, cujas。后面绝不加冠词。常见错误：与所有者一致，或在 cujo 之后加冠词。例：\"O autor cujo livro li ganhou um prêmio.\" \"Conheço uma mulher cuja filha é cantora.\" \"A casa cujas janelas são azuis fica na esquina.\" 在正式书面语中代替 de quem 或 do qual。"
+ },
+ "relativo-sem-antecedente": {
+  "t": "Tudo o que、quem、o que、aquilo que",
+  "x": "有些关系代词可以不带前置名词单独使用。\"Tudo o que\"、\"aquilo que\" 和 \"o que\" 指事物，\"quem\" 指人，且 \"quem\" 的动词用单数。公式：tudo o que / aquilo que / o que / quem + 动词。常见错误：用 quem 指事物，或用 o que 指人。例：\"Tudo o que ele disse era verdade.\" \"Quem estuda com atenção aprende mais.\" \"Não entendi aquilo que você explicou.\" 这些形式让你能泛指事物和人。"
+ },
+ "relativo-o-qual": {
+  "t": "O qual、a qual、os quais、as quais",
+  "x": "正式的关系代词 \"o qual\"、\"a qual\"、\"os quais\" 和 \"as quais\" 与所替代的名词在性数上一致。公式：介词 + 带冠词形式 + 名词；用于介词之后以及长句中以避免歧义：\"A empresa para a qual trabalho abriu vagas.\" 常见错误：性或数用错，如阴性名词却选了阳性形式。另一例：\"Os amigos com os quais viajei são cariocas.\""
+ },
+ "proclise-atrativas": {
+  "t": "吸引词后的前置代词（próclise）",
+  "x": "在 não, nunca, ninguém, que, já, ainda, embora 和 se（连词）等吸引词之后，附着代词要放在动词之前。公式：吸引词 + 代词 + 动词：\"Ninguém me avisou do problema.\" 在这些情况下把代词放在动词后面是常见错误。更多例子：\"Eu não me esqueci do prazo.\" 和 \"Embora ele se esforce, os resultados demoram.\" 在 \"que\" 之后也一样：\"O livro que me emprestaram é ótimo.\""
+ },
+ "colocacao-pronome-formal": {
+  "t": "正式书面语中的后置代词（ênclise）",
+  "x": "在正式书面语中，没有吸引词时，附着代词放在动词之后并用连字符连接（ênclise）：用于分句开头、不定式、副动词和肯定命令式。公式：动词-代词，如 \"Entregaram-nos os documentos.\" 和 \"Trata-se de um erro grave.\" 不定式在 lo, la, los, las 之前去掉 r：\"É preciso recebê-los.\" 常见错误：正式句子以代词开头。另一例：\"Comunico-lhes que o prazo foi prorrogado.\""
+ },
+ "perifrases-aspectuais": {
+  "t": "体貌迂说结构",
+  "x": "体貌迂说结构把助动词与不定式或副动词搭配，表示动作所处的阶段。\"Acabar de\" + 不定式表示'刚刚做完'；\"viver\" + 副动词表示'一直在做'；\"deixar de\" + 不定式表示'不再做'；\"voltar a\" + 不定式表示'又做了'。例：\"Acabei de ler o relatório.\" 和 \"Ela deixou de fumar.\" 常见错误：漏掉连接介词或用错介词。另一例：\"Os preços vêm subindo desde janeiro.\""
+ },
+ "concordancia-verbal-avancada": {
+  "t": "动词一致：mais de um、haver",
+  "x": "动词要与主语一致，但有些表达容易出错。\"Mais de um\" 用单数：\"Mais de um aluno desistiu.\" 无人称的 haver 和表示时间的 fazer 保持单数：\"Houve problemas.\" 和 \"Faz dois anos.\" 在 \"Somos nós que fazemos\" 中，动词与代词一致；\"Bastam dois ovos\" 与复数名词一致。常见错误：写成 houveram，或表示时间时用 fazem。另一例：\"Nenhum dos candidatos entregou a prova.\""
+ },
+ "concordancia-nominal-avancada": {
+  "t": "名词性一致：meio、anexo、mesmo",
+  "x": "形容词与名词一致，但有些词比较特殊。作副词的 \"Meio\" 不变化：\"Ela está meio cansada.\" 作形容词的 \"Anexo\"、\"mesmo\"、\"bastante\" 以及 \"quite\" 与名词一致：\"Seguem anexos os documentos.\" 和 \"Elas mesmas decidiram.\" 有冠词时 \"proibida\" 要一致：\"É proibida a entrada.\" 常见错误：写成 meia cansada，或让 anexo 保持单数。另一例：\"As alunas ficaram bastante cansadas.\""
+ },
+ "regencia-verbal": {
+  "t": "动词支配：assistir a、aspirar a",
+  "x": "有些动词随介词不同而意思不同。\"Assistir a\" 意为'观看'：\"Assisti ao filme ontem à noite.\" \"Aspirar a\" 意为'渴望'，但 \"aspirar\" + 直接宾语意为'吸入'：\"Ele aspira o ar puro.\" \"Preferir\" 接 a 而不是 que：\"Prefiro chá a café.\" 公式：动词 + 介词 + 补语。常见错误：漏掉必需的介词，如 obedecer 和 agradecer。另一例：\"Todos devem obedecer às regras.\""
+ },
+ "regencia-nominal": {
+  "t": "名词支配：aversão a、ansioso por",
+  "x": "名词和形容词也要求固定的介词。公式：名词或形容词 + 介词 + 补语。\"Aversão\" 接 a：\"Tenho aversão a multidões.\" \"Ansioso\" 接 por，\"capaz\" 接 de，\"grato\" 在人之前接 a：\"Estou ansioso por notícias.\" 和 \"Ele é capaz de resolver tudo.\" 常见错误：按英语或相似的词来类推选择介词。另一例：\"Ela é responsável pela equipe.\""
+ },
+ "crase-locucoes": {
+  "t": "crase 在短语和特殊情况中的用法",
+  "x": "Crase（à, às）是介词 a 与冠词 a 或 as 的融合。它也出现在阴性副词短语中：\"à noite\", \"à vista\", \"às pressas\"。阳性词、动词前以及 \"a pé\" 和 \"a partir de\" 等短语中没有 crase。例：\"Ela saiu às pressas.\" 和 \"Fomos a pé.\" 常见错误：在阳性名词或不定式前标 crase。另一例：\"Vire à direita no semáforo.\" 动词前绝不用 crase。"
+ },
+ "conectivos-adversativos": {
+  "t": "Contudo、entretanto、todavia、no entanto",
+  "x": "Contudo, todavia, entretanto, no entanto 和 porém 表示转折，是 mas 的正式替代。公式：分句 + 分号或句号 + 连接词 + 逗号 + 分句：\"O plano é bom; contudo, custa caro.\" 它们也可以放在分句中间，前后加逗号：\"O diretor, entretanto, aceitou.\" 或 \"No entanto, o preço subiu.\" 常见错误：用表示结论的 portanto 来表示转折。另一例：\"Estudei muito; todavia, não passei.\""
+ },
+ "conectivos-aditivos-conclusivos": {
+  "t": "Ademais、outrossim、portanto、logo",
+  "x": "\"Ademais\" 和 \"outrossim\" 补充另一点；\"portanto\" 和 \"logo\" 引出结论。公式：分句 + 分号 + 连接词 + 逗号 + 分句。常见错误是用 \"portanto\" 表示转折，或漏掉连接词后的逗号；转折要用 \"porém\" 或 \"contudo\"。例：\"O custo é alto; ademais, o prazo é curto.\" \"Não há provas; logo, ele será absolvido.\" \"É preciso votar o orçamento; outrossim, convém revisar as metas.\" 这些连接词属于正式书面语。"
+ },
+ "se-reflexivo-valores": {
+  "t": "se 的多种用法：反身、相互、固有",
+  "x": "代词 \"se\" 有多种作用。反身：主语作用于自己，\"Ela se queixou do barulho.\" 相互：复数主语彼此作用，\"Eles se abraçaram.\" 固有：queixar-se 和 arrepender-se 等动词总是带这个代词。公式：主语 + me/te/se/nos/vos/se + 动词，与主语人称一致。常见错误是漏掉代词或误用 lhe。另一例：\"Nós nos arrependemos da decisão.\""
+ },
+ "futuro-pret-conjectura": {
+  "t": "表示推测的条件式（过去将来时）",
+  "x": "条件式可以像叙述者那样表达对过去的推测：\"Seriam umas dez horas quando ele chegou.\" 公式：ser、ter 或 haver 的条件式 + 大致数量（umas, uns, cerca de）。说话人是估计，而不是陈述事实，这是文学文体的特点。常见错误：用将来时表示对过去的推测：Serão dez horas 推测的是现在而非过去。其他例子：\"O carro custaria uns trinta mil reais na época.\" \"O professor teria uns sessenta anos.\""
+ },
+ "futuro-pret-noticia": {
+  "t": "新闻中的条件式（过去将来时）",
+  "x": "在新闻中，条件式表示某一事实尚未得到证实。公式：teria/teriam + 过去分词，常与 \"segundo\" 和消息来源连用。\"O ministro teria renunciado ontem, segundo a imprensa.\" 意思是有报道但未经核实。常见错误：用于已证实的事实，那时应使用普通过去时（renunciou）。其他例子：\"Dez pessoas teriam ficado feridas no acidente.\" \"O governo teria adotado novas medidas, mas ainda não confirmou.\""
+ },
+ "mesoclise": {
+  "t": "将来时的中置代词：far-se-á、dir-lhe-ei",
+  "x": "中置法（mesóclise）在正式和文学性葡萄牙语中，把代词放入将来时或条件式动词之内。公式：不定式 + 连字符 + 代词 + 连字符 + 词尾（-ei, -á, -emos, -ão）。例：dizer + lhe + ei 变成 \"Dir-lhe-ei a verdade amanhã.\" 常见错误是把代词放在动词后，如 direi-lhe，规范不接受。更多例子：\"Far-se-á justiça.\" \"Realizar-se-á a cerimônia na próxima sexta-feira.\" 在否定词或 que 之后，用 \"não lhe direi\"。"
+ },
+ "infinitivo-flexionado-estilo": {
+  "t": "屈折不定式与否：文体选择",
+  "x": "屈折不定式带有人称词尾（-es, -mos, -em），当不定式有自己的主语且与主动词不同时使用：\"É importante nós sairmos cedo.\" 公式：介词或无人称表达 + 主语 + 不定式 + 词尾。它使句子更清晰、更有节奏。常见错误：明明出现了复数主语却不变位，如 eles chegar。更多例子：\"Eu disse para eles chegarem cedo.\" \"Basta eles quererem para tudo mudar.\""
+ },
+ "subj-imperfeito-polidez": {
+  "t": "礼貌请求中的未完成过去虚拟式",
+  "x": "表示非常礼貌的请求时，用 gostaria que、queria que 或 seria bom que 加未完成过去虚拟式，而不是现在虚拟式：\"Gostaria que o senhor me recebesse amanhã.\" 公式：gostaria/queria que + 未完成过去虚拟式（来自简单过去时 eles 形式：falaram, falassem）。在正式场合它能缓和语气。常见错误：que 之后用陈述式，如 queria que você pode。例：\"Queria que você enviasse o relatório até sexta.\" \"Gostaria que as senhoras deixassem os documentos aqui.\""
+ },
+ "subj-futuro-normas": {
+  "t": "法律法规中的将来虚拟式",
+  "x": "法律和规章在 quem、se、quando 或 que 之后使用将来虚拟式，结果部分用将来陈述式：\"Quem infringir a norma será punido.\" 公式：quem/se/quando + 将来虚拟式，然后是将来陈述式（será, pagará）。常见错误：在条件中用现在时或未完成过去时，如 Quem infringe 或 Quem infringisse。其他例子：\"Se o candidato faltar à prova, será eliminado.\" \"Quem exceder o limite de velocidade pagará multa.\""
+ },
+ "inversao-enfatica": {
+  "t": "强调倒装：raras vezes se viu",
+  "x": "强调倒装把否定或限制性状语（nunca, jamais, raras vezes, só depois）提到句首，并使动词位于主语之前。公式：状语 + 动词 + 主语。代词 se 仍在动词之前。常见错误：在前置状语之后仍保持通常的主语-动词顺序，这会丧失强调效果。它在书面语中显得文学化而有力。例：\"Raras vezes se viu tamanha coragem.\" \"Só depois da meia-noite chegaram os convidados.\" \"Tão grande foi a emoção que ninguém falou.\""
+ },
+ "pseudoclivada": {
+  "t": "假拟分裂句：o que ... é ...",
+  "x": "假拟分裂句把句子分成两部分，并把关键信息放在最后。公式：o que + 分句 + ser + 焦点。\"O que me preocupa é o prazo.\" 焦点也可以由 quem 或 onde 引导。常见错误：漏掉 ser，如 O que me preocupa o prazo。如果 ser 前的动词需要介词，介词要回到焦点之前。例：\"Quem ganhou o prêmio foi minha irmã.\" \"O que a gente precisa é de mais tempo.\""
+ },
+ "nominalizacao": {
+  "t": "名词化：动词或形容词变名词",
+  "x": "名词化把动词或形容词变成名词，使文本更紧凑、更客观。公式：冠词 + 名词（-ção, -mento, -dade）+ de + 宾语。常见错误：在冠词后保留动词或形容词而不用名词。例：\"A aprovação da lei dividiu o país.\" \"A construção do prédio durou dois anos.\" \"A simplicidade do projeto surpreendeu todos os professores.\" 在新闻和报告中，用一个名词短语代替整个从句。"
+ },
+ "formacao-palavras-erudita": {
+  "t": "书面语后缀：-dade、-mento、-ção、-ismo",
+  "x": "书面语后缀由词根构成抽象名词：-dade 表示性质，-mento 表示结果，-ção 表示动作，-ismo 表示主义。公式：词根 + 后缀，拼写略有变化。常见错误：在冠词之后用形容词而不用名词，或自造不存在的后缀。例：\"A liberdade exige responsabilidade.\" \"O crescimento da economia surpreendeu os analistas.\" \"A dedicação do aluno impressionou o professor.\""
+ },
+ "diminutivos-aumentativos": {
+  "t": "指小词与指大词：-inho、-zinho、-ão",
+  "x": "指小词（-inho, -zinho）表示小或亲昵，指大词（-ão）表示体积大或强调。公式：去掉末尾元音的名词 + -inho；重读元音、鼻音或辅音结尾的词加 -zinho（pão, pãozinho; flor, florzinha）。常见错误：拼写错误，如把 bercinho 写成 berçinho。例：\"Moramos numa casinha ao lado do riacho.\" \"Comi um pãozinho quentinho com manteiga.\" \"Na fazenda havia um casarão enorme com vinte quartos.\""
+ },
+ "superlativo-sintetico": {
+  "t": "综合式最高级：belíssimo、fidelíssimo",
+  "x": "综合式最高级在形容词后加 -íssimo，并与性数一致。公式：去掉末尾元音的形容词 + -íssimo（belo, belíssima）；有些词根不规则：fiel, fidelíssimo; antigo, antiquíssimo; pobre, paupérrimo; amável, amabilíssimo。常见错误：忘记重音符号或不规则词根。例：\"A paisagem era belíssima.\" \"Ele é um amigo fidelíssimo.\" \"O inverno foi friíssimo no sul do país.\""
+ },
+ "ironia-eufemismo": {
+  "t": "反语与委婉语",
+  "x": "反语说的是与本意相反的话，常在糟糕的情境中用 que + 褒义词；委婉语用温和的词缓和令人不快的事。公式：褒义措辞 + 负面语境，或用温和的词表达严酷的事实（falecer 代替 morrer）。常见错误：按字面理解，所以要看语境。例：\"Que ótimo, perdi o voo!\" \"Meu avô faleceu na semana passada, e sentimos muito.\" \"Os resultados não foram exatamente brilhantes.\""
+ },
+ "ditados-proverbios": {
+  "t": "民间俗语与谚语",
+  "x": "谚语（ditado popular）是概括常识的固定说法，常有节奏或押韵。公式：整体记住并保持用词不变；用来幽默地结束一场争论。常见错误：改动其中的词，或从别的语言直译。例：\"Água mole em pedra dura, tanto bate até que fura.\" \"Cada macaco no seu galho.\" \"A pressa é inimiga da perfeição.\" 在正式写作中要少用。"
+ },
+ "variacao-regional": {
+  "t": "地域差异：tu 与 você、口音",
+  "x": "巴西葡萄牙语在称呼形式、词汇和口音上存在地域差异。Você 是通常形式，tu 在南部以及北部和东北部部分地区很常见，a gente 常常代替 nós。词汇也不同：mandioca, macaxeira, aipim。常见错误：说某个地区的形式是错的，或在正式写作中照搬。例：\"No Sul muita gente diz tu, mas no resto do país se diz você.\" \"No Nordeste, muita gente chama a mandioca de macaxeira.\" \"O sotaque dos cariocas é bem diferente do sotaque dos gaúchos.\""
+ },
+ "polidez-indireta": {
+  "t": "委婉礼貌：poderia、será que",
+  "x": "委婉礼貌用条件式、未完成过去虚拟式或间接疑问句来缓和请求和拒绝。公式：poderia / saberia / gostaria de + 不定式，或 será que + 分句。常见错误：对陌生人直接使用现在时或命令式，听起来生硬。例：\"Você poderia me ajudar com este relatório?\" \"Será que você poderia me emprestar o carro hoje?\" \"Eu agradeceria muito se você pudesse enviar o arquivo hoje.\""
+ },
+ "colocacoes-verbos-leves": {
+  "t": "搭配与轻动词：tomar uma decisão",
+  "x": "轻动词与名词结合构成固定搭配，每个名词有自己选择的动词。公式：tomar + decisão, banho；fazer + pergunta, pausa；levar + susto；prestar + atenção；dar + palestra。常见错误：照搬英语动词，例如说 fazer 一个 decisão。例：\"Ele tomou uma decisão difícil ontem à noite.\" \"A aluna fez uma pergunta ao professor.\" \"Os meninos tomaram um banho de mar ao amanhecer.\""
+ },
+ "aposto-parentetico": {
+  "t": "同位语与插入分句",
+  "x": "同位语或插入分句补充额外信息，前后用逗号隔开；去掉它之后主句仍须成立。公式：名词, 同位语或 que 分句, 动词。常见错误：只用一个逗号，或在限制性从句两边加逗号。例：\"Maria, a diretora, chegou cedo.\" \"Meu irmão, que mora em Curitiba, visita a gente no Natal.\" \"Belo Horizonte, a capital de Minas Gerais, fica nas montanhas.\""
+ },
+ "numeros-romanos-grandes": {
+  "t": "罗马数字与大数",
+  "x": "罗马数字在 X 以内读作序数（君主、教皇、世纪），从 XI 起读作基数：\"Dom Pedro II\" 读 'segundo'，\"século V\" 读 'quinto'，但 \"século XXI\" 读 'vinte e um'。大数用点分隔，\"milhão\" 或 \"bilhão\" 在名词前要加 \"de\"。公式：基数 + milhões/bilhões + de + 名词。常见错误：把 \"Pedro II\" 读成 'dois'，或漏掉 \"de\"，如 \"dois milhões de pessoas\"。例：\"O século XXI começou em 2001.\""
+ },
+ "posicionamento-hedging": {
+  "t": "委婉表态：ao que tudo indica、talvez",
+  "x": "要谨慎地表达看法，可使用固定的缓和用语和正确的语气：\"Ao que tudo indica, a economia vai melhorar\" 或 \"Ao que parece, ele já saiu\"。表示怀疑的表达如 \"talvez\" 和 \"é possível que\" 要求虚拟式。公式：talvez / é possível que + 虚拟式；ao que tudo indica + 陈述式。常见错误：在 \"talvez\" 之后用陈述式，或在 \"ao que tudo indica\" 中把动词用成复数。例：\"Talvez ele venha à reunião amanhã.\""
+ },
+ "carta-formal": {
+  "t": "正式信函与商务电子邮件",
+  "x": "正式信函以 \"Prezado senhor,\" 或 \"Prezada senhora,\" 开头，用 \"Venho informar que...\" 或 \"Escrevo para confirmar...\" 说明目的，并以 \"Atenciosamente,\" 结尾。请求在 \"solicito que\" 和 \"peço que\" 之后用虚拟式：\"Solicito que o senhor envie o documento.\" 公式：solicito / peço que + 虚拟式。常见错误：用陈述式（\"peço que envia\"），或使用非正式的 \"você\" 与 \"pra\"。例：\"Agradeço a atenção dispensada ao meu pedido.\""
+ },
+ "estilo-jornalistico": {
+  "t": "新闻文体：segundo fontes",
+  "x": "新闻葡萄牙语用 \"segundo\"、\"de acordo com\" 和 \"fontes ligadas ao caso\" 来标明消息来源，并对未经证实的事实使用条件式：\"O ministro teria deixado o cargo.\" 公式：segundo / de acordo com + 来源，未核实的消息用 teria + 过去分词。转述话语跟在 \"afirmou que\" 之后。常见错误：用陈述式陈述未经证实的事实，或写成 \"de acordo a\"。例：\"Segundo fontes do governo, o acordo está próximo.\""
+ },
+ "subj-custe-o-que-custar": {
+  "t": "固定虚拟式：custe o que custar",
+  "x": "一些固定短语重复使用虚拟式动词，表示'无论如何'：\"Custe o que custar, vou terminar o curso.\" 结构为命令式-虚拟式 + \"o que\" + 同一动词的将来虚拟式：\"Aconteça o que acontecer\", \"Haja o que houver\", \"Doa a quem doer\"。常见错误：用现在陈述式（\"custe o que custa\"），或在后半部分更换动词。例：\"Seja quem for, ninguém entra sem convite.\""
+ },
+ "subj-reduplicado": {
+  "t": "重复式虚拟式：faça chuva ou faça sol",
+  "x": "要表达'不管是否……'，在 \"ou\" 或 \"quer... quer\" 两边重复现在虚拟式：\"Faça chuva ou faça sol, o jogo acontece.\" 公式：虚拟式 + ou (não) + 相同的虚拟式，或 \"quer\" + 虚拟式，\"quer\" + 虚拟式。常见错误：用陈述式（\"faz chuva ou faz sol\"），或用 \"e\" 代替 \"ou\"。例：\"Quer chova, quer faça sol, a festa será ao ar livre.\" 以及 \"Gostem ou não, os alunos farão a prova.\""
+ },
+ "gerundio-complemento": {
+  "t": "与宾语相连的副动词：vi o menino brincando",
+  "x": "在感知动词（ver, ouvir, encontrar, flagrar）之后，副动词可以跟在宾语后面，表示那个人当时在做什么：\"Vi o menino brincando no jardim.\" 公式：感知动词 + 宾语 + 副动词。副动词描述的是宾语，而不是说话人。常见错误：用变位动词（\"vi o menino brincou\"）或过去分词（\"brincado\"）。例：\"Ouvi a vizinha cantando uma canção antiga.\" 以及 \"Encontrei meu irmão dormindo no sofá.\""
+ },
+ "posposicao-sujeito": {
+  "t": "主语后置与焦点",
+  "x": "在叙述中，主语可以放在动词之后，以突出新信息：\"Chegou o momento de decidir.\" 这在表示到来、出现和存在的动词（chegar, surgir, entrar, nascer, passar）中很常见。动词仍与主语一致，即使主语在后：\"Surgiram novas dúvidas.\" 公式：动词 + 主语，保持一致。常见错误：复数主语前动词仍用单数（\"Surgiu novas dúvidas\"）。例：\"Entraram na sala dois homens de terno.\""
+ },
+ "elipse-zeugma": {
+  "t": "省略与同轭法",
+  "x": "省略和同轭法省略前面已出现的动词或词语，并用逗号标出空缺：\"Ele pediu um café; ela, um chá.\" 公式：第一个分句完整；第二个分句 = 主语 + 逗号 + 新的补语。被省略的词仍决定一致关系，所以冠词和形容词必须相配：\"Ana comprou o vestido verde; Paula, a saia verde.\" 常见错误：重复动词，或忘记逗号。例：\"Eu sou de Minas; ela, da Bahia.\""
+ },
+ "figuras-linguagem": {
+  "t": "隐喻、转喻与修辞格",
+  "x": "修辞格用词超出字面意义。隐喻把两件事等同起来：\"O tempo é um rio que nunca volta.\" 转喻用相关的名称代替本名（作者代作品，地点代人）：\"Li Machado de Assis o verão inteiro.\" 拟人赋予事物人的行为：\"O vento sussurrava.\" 一致关系按字面上的名词：\"O Palácio do Planalto anunciou novas medidas.\" 常见错误：按字面理解修辞，或让动词与地点背后的人一致。"
  }
 }

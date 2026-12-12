@@ -678,5 +678,245 @@
  "ao-inves-de": {
   "t": "Em vez de, ao invés de",
   "x": "\"em vez de\" signifie « au lieu de » : \"em vez de sair\". \"Ao invés de\" signifie « au contraire de » et est plus formel, bien que beaucoup l'emploient pour « au lieu de ». Les deux prennent un infinitif. \"Preferir ... a ...\" compare. Exemples : \"Ele estudou em vez de sair.\", \"Ela prefere café a chá.\""
+ },
+ "mais-que-perfeito-simples": {
+  "t": "Plus-que-parfait simple (fora, dissera)",
+  "x": "Le plus-que-parfait simple est une forme littéraire d'un seul mot, qui signifie 'avait fait'. Formule : 3e personne du pluriel du prétérit sans -ram, plus -ra : \"falara\", \"vendera\", \"partira\". Irréguliers : \"fora\", \"dissera\", \"fizera\", \"pusera\". Il place un fait avant un autre moment passé : \"A professora já saíra quando cheguei.\" Erreur courante : le confondre avec l'imparfait du subjonctif (\"fosse\") ou l'utiliser à l'oral, où \"tinha saído\" est normal. Autre exemple : \"O trem já partira quando chegamos.\""
+ },
+ "futuro-subj-composto": {
+  "t": "Futur du subjonctif composé (tiver feito)",
+  "x": "Le futur du subjonctif composé emploie tiver (tiver, tivermos, tiverem) + participe passé après quando, assim que ou se. Il indique qu'une action sera terminée avant une autre action future : \"Quando você tiver terminado o relatório, fale com o chefe.\" Erreur courante : employer le subjonctif présent tenha ou l'indicatif tem au lieu de tiver. Autre exemple : \"Assim que eles tiverem chegado, começaremos a reunião.\" Le participe ne varie jamais : \"Quando eu tiver visto o resultado, ligarei para você.\""
+ },
+ "seja-qual-for": {
+  "t": "Seja qual for, quem quer que, onde quer que",
+  "x": "Seja qual for, quem quer que, onde quer que et o que quer que expriment 'quel que soit, qui que ce soit, où que' avec le subjonctif. Formule : seja qual for + nom (pluriel : sejam quais forem) ; quem, onde, o que quer que + subjonctif présent. Exemple : \"Seja qual for o resultado, aceitaremos a decisão.\" et \"Onde quer que você esteja, lembre-se de nós.\" Erreur courante : employer l'indicatif après quer que, ou laisser for au singulier avec un nom pluriel. Autre : \"Sejam quais forem as razões, ele deve pedir desculpas.\""
+ },
+ "por-mais-que": {
+  "t": "Por mais que / por menos que + subjonctif",
+  "x": "Por mais que et por menos que signifient 'on a beau' ou 'si peu que' et se construisent avec le subjonctif, car le résultat reste le même malgré l'effort. Formule : por mais que + subjonctif ; por mais + adjectif + que + subjonctif. Exemple : \"Por mais que eu estude, não entendo essa regra.\" et \"Por mais difícil que seja, vamos terminar o projeto.\" Erreur courante : mettre le verbe à l'indicatif au lieu du subjonctif. Autre : \"Por mais que o preço suba, continuarei comprando aqui.\""
+ },
+ "conquanto-posto-que": {
+  "t": "Conquanto, posto que, bem que",
+  "x": "Conquanto, posto que et bem que sont des concessives formelles qui signifient 'bien que' ; à l'écrit soigné, elles se construisent avec le subjonctif. Formule : conquanto + subjonctif, puis la principale à l'indicatif. Exemple : \"Conquanto o preço seja alto, o produto é excelente.\" et \"Posto que ele tenha pouco tempo, aceitou o desafio.\" Erreur courante : employer l'indicatif après conquanto, ou lire posto que comme 'puisque' alors que le subjonctif signale 'bien que'. Autre : \"Conquanto a proposta pareça interessante, não podemos aceitá-la.\""
+ },
+ "como-se-subj": {
+  "t": "Como se + imparfait du subjonctif",
+  "x": "Como se signifie 'comme si' et se construit avec l'imparfait du subjonctif (-sse) pour une situation irréelle au présent ou au passé ; pour un passé irréel, il prend aussi tivesse + participe. Formule : como se + fosse, tivesse, soubesse. Exemple : \"Ele me trata como se eu fosse uma criança.\" Erreur courante : employer l'indicatif après como se, ce qui présente la situation comme réelle. Autre : \"Ele sorri como se nada tivesse acontecido.\" Ou : \"Ela passou por mim como se não me visse.\""
+ },
+ "talvez-oxala": {
+  "t": "Talvez, oxalá, tomara que + subjonctif",
+  "x": "Talvez, oxalá et tomara que expriment le doute ou l'espoir et se construisent avec le subjonctif. Formule : talvez + subjonctif ; oxalá + subjonctif ; tomara que + subjonctif. Exemple : \"Talvez ela tenha razão neste caso.\" et \"Tomara que você passe no concurso.\" Erreur courante : employer l'indicatif après oxalá ou tomara que. Utilise le subjonctif présent pour un espoir futur, et tenha + participe pour le passé : \"Talvez eles tenham visto o aviso.\" Autre : \"Oxalá todos estejam bem de saúde.\""
+ },
+ "nao-porque-subj": {
+  "t": "Não porque + subjonctif (cause niée)",
+  "x": "Não porque + subjonctif nie une cause supposée, puis mas porque + indicatif donne la vraie. Formule : não porque + imparfait du subjonctif, mas porque + indicatif. Exemple : \"Ele saiu, não porque estivesse irritado, mas porque tinha pressa.\" Le subjonctif montre que la raison est rejetée, non affirmée. Erreur courante : employer l'indicatif dans la partie niée, ou omettre mas. Autre : \"Aceitei o convite, não porque quisesse ir à festa, mas por educação.\" Ou : \"Moramos aqui, não porque gostássemos do bairro, mas porque o aluguel é barato.\""
+ },
+ "sem-que-a-menos-que": {
+  "t": "Sem que, a menos que, a não ser que",
+  "x": "Sem que, a menos que et a não ser que se construisent toujours avec le subjonctif. Sem que exige un sujet différent dans chaque proposition ; avec le même sujet, utilise sem + infinitif. Formule : conjonction + subjonctif. Exemple : \"Ela entrou na sala sem que os alunos percebessem.\" et \"Vamos ao parque, a não ser que chova amanhã.\" Erreur courante : employer l'indicatif, ou sem que avec le même sujet. Autre : \"Eu pagarei a conta, a menos que você queira pagar.\""
+ },
+ "nao-fosse": {
+  "t": "Não fosse / não fossem (sans, n'eût été)",
+  "x": "Não fosse et não fossem signifient 'n'eût été' ou 'sans' et posent une condition passée contraire au fait, suivie du conditionnel ou de teria + participe. Formule : não fosse + nom singulier, não fossem + nom pluriel, puis teria + participe. Exemple : \"Não fosse a chuva, teríamos ido à praia.\" Erreur courante : laisser fosse au singulier avec un nom pluriel. Autre : \"Não fossem os bombeiros, a casa teria queimado inteira.\" Aussi : \"Se não fosse a professora, eu teria desistido do curso.\" Sans cette aide, le résultat passé est annulé."
+ },
+ "condicional-mista": {
+  "t": "Conditionnel mixte (tivesse + conditionnel)",
+  "x": "Le conditionnel mixte relie une cause passée irréelle à un résultat présent. Formule : se + \"tivesse\" + participe (cause passée), puis le conditionnel (résultat présent). Erreur courante : employer le présent ou le futur après se, ou mettre le conditionnel dans la proposition en se. Exemples : \"Se eu tivesse estudado medicina, hoje seria médico.\" \"Se ela tivesse aceitado o emprego, hoje moraria em Curitiba.\" \"Se vocês tivessem vendido o carro, hoje andariam de ônibus.\" La proposition en se regarde en arrière ; la principale dit ce qui serait maintenant."
+ },
+ "caso-contrario": {
+  "t": "Caso contrário, do contrário, senão",
+  "x": "\"Caso contrário\", \"do contrário\" et \"senão\" signifient 'sinon' et nomment la conséquence si la première condition échoue. Formule : ordre ou affirmation + ; caso contrário, + résultat (\"senão\" n'a pas de virgule avant le résultat). Erreur courante : écrire se não en deux mots, qui signifie 'si ... ne pas', ou employer ao contrário, qui signifie 'au contraire'. Exemples : \"Chegue cedo; caso contrário, perderá a vaga.\" \"Saia agora; do contrário, você vai perder o ônibus.\" \"Estude hoje, senão você vai ser reprovado.\" Emploie-les dans les avertissements, règles et conseils."
+ },
+ "passiva-agente-formal": {
+  "t": "Voix passive analytique avec agent (por)",
+  "x": "La voix passive analytique dit qui a fait quoi : sujet + ser (au temps du verbe actif) + participe + por + agent. Le participe s'accorde avec le sujet, et por fusionne avec l'article : pelo, pela, pelos, pelas. Erreur courante : laisser le participe invariable, ou employer de ou com devant l'agent. Exemples : \"A lei foi aprovada pelo Congresso na terça-feira.\" \"Os relatórios foram publicados pela comissão.\" \"A ponte será inaugurada pelo prefeito no sábado.\" Elle est typique des actualités, rapports et textes officiels."
+ },
+ "passiva-ficar-ir": {
+  "t": "Passif de résultat avec ficar, ir et vir",
+  "x": "Ficar, vir et ir avec un participe montrent des résultats et des processus. Ficar + participe indique un résultat durable : \"A cidade ficou destruída.\" Vir + participe montre ce qui accompagne quelque chose : \"O produto vem acompanhado de um manual.\" Ir ou vir + sendo + participe montre un processus graduel : \"Os problemas vão sendo resolvidos aos poucos.\" Le participe s'accorde avec le sujet. Erreur courante : oublier l'accord, comme dans \"As ruas ficaram alagadas\", où alagadas doit être au féminin pluriel."
+ },
+ "se-indeterminacao": {
+  "t": "Se à sujet indéterminé (precisa-se de)",
+  "x": "Avec les verbes qui exigent une préposition, le sujet indéterminé emploie le verbe à la 3e personne du singulier + se : verbe + se + préposition + nom. Le nom après la préposition n'est pas le sujet, donc le verbe ne passe jamais au pluriel. Erreur courante : mettre le verbe au pluriel parce que le nom est pluriel. Exemples : \"Precisa-se de motoristas com experiência.\" \"Trata-se de um problema sério.\" \"Neste hospital, cuida-se de pessoas doentes com carinho.\" Ce style est courant dans les avis et à l'écrit formel."
+ },
+ "gerundio-adverbial": {
+  "t": "Gérondif adverbial (Chegando em casa, ...)",
+  "x": "Une proposition au gérondif (verbe + -ndo) ouvre la phrase pour marquer le temps, la cause ou la manière, et partage normalement le sujet de la principale. Formule : gérondif + complément, + principale. Erreur courante : employer un infinitif au lieu du gérondif en début de phrase, ou un gérondif avec un sujet différent. Exemples : \"Chegando em casa, liguei para minha mãe.\" \"Sabendo da notícia, ela começou a chorar.\" \"Não conhecendo o caminho, o turista pediu ajuda.\" Mets une virgule après la proposition au gérondif."
+ },
+ "participio-absoluto": {
+  "t": "Construction absolue avec participe",
+  "x": "La proposition participiale absolue marque un fait achevé avant l'action principale : participe + nom, + principale. Le participe s'accorde en genre et en nombre avec le nom qui suit, et la proposition a son propre sujet. Erreur courante : laisser le participe au masculin singulier. Elle équivaut à 'après que X s'est produit'. Exemples : \"Terminada a reunião, todos foram almoçar.\" \"Feitas as contas, restou pouco dinheiro.\" \"Dado o sinal, os corredores partiram.\" Elle est formelle et typique du récit écrit."
+ },
+ "reduzidas-infinitivo": {
+  "t": "Propositions infinitives réduites (ao, por, sem)",
+  "x": "Les propositions infinitives réduites abrègent les subordonnées : ao + infinitif signifie 'lorsque, en faisant' (temps), por + infinitif donne une cause et sem + infinitif signifie 'sans'. Formule : préposition + infinitif, + principale. Erreur courante : employer por pour une idée de temps, ou ajouter não après sem. Exemples : \"Ao sair de casa, lembrei que tinha esquecido a chave.\" \"Ela foi elogiada por ter chegado antes de todos.\" \"Saímos do cinema sem fazer barulho.\" Avec un sujet différent, fléchis l'infinitif : \"Ao chegarem, os convidados sorriram.\""
+ },
+ "relativo-cujo": {
+  "t": "Cujo, cuja, cujos, cujas",
+  "x": "Cujo signifie 'dont le' et relie un possesseur à la chose possédée. Il s'accorde en genre et en nombre avec la chose possédée (le nom juste après), pas avec le possesseur : cujo, cuja, cujos, cujas. Ne mets jamais d'article après lui. Erreur courante : s'accorder avec le possesseur ou ajouter un article après cujo. Exemples : \"O autor cujo livro li ganhou um prêmio.\" \"Conheço uma mulher cuja filha é cantora.\" \"A casa cujas janelas são azuis fica na esquina.\" Il remplace de quem ou do qual à l'écrit formel."
+ },
+ "relativo-sem-antecedente": {
+  "t": "Tudo o que, quem, o que, aquilo que",
+  "x": "Certains pronoms relatifs s'emploient sans nom avant eux. \"Tudo o que\", \"aquilo que\" et \"o que\" renvoient à des choses, et \"quem\" à des personnes ; \"quem\" prend le verbe au singulier. Formule : tudo o que / aquilo que / o que / quem + verbe. Erreur courante : employer quem pour des choses ou o que pour des personnes. Exemples : \"Tudo o que ele disse era verdade.\" \"Quem estuda com atenção aprende mais.\" \"Não entendi aquilo que você explicou.\" Ces formes permettent de parler des choses et des personnes en général."
+ },
+ "relativo-o-qual": {
+  "t": "O qual, a qual, os quais, as quais",
+  "x": "Les relatifs formels \"o qual\", \"a qual\", \"os quais\" et \"as quais\" s'accordent en genre et en nombre avec le nom qu'ils remplacent. Formule : préposition + forme avec article + nom ; utiles après les prépositions et dans les phrases longues pour éviter l'ambiguïté : \"A empresa para a qual trabalho abriu vagas.\" Erreur courante : se tromper de genre ou de nombre, comme choisir la forme masculine pour un nom féminin. Autre exemple : \"Os amigos com os quais viajei são cariocas.\""
+ },
+ "proclise-atrativas": {
+  "t": "Proclise avec les mots attractifs",
+  "x": "Après des mots attractifs comme não, nunca, ninguém, que, já, ainda, embora et se (conjonction), le clitique se place avant le verbe. Formule : mot attractif + pronom + verbe : \"Ninguém me avisou do problema.\" Mettre le pronom après le verbe dans ces cas est l'erreur courante. Autres exemples : \"Eu não me esqueci do prazo.\" et \"Embora ele se esforce, os resultados demoram.\" Aussi après \"que\" : \"O livro que me emprestaram é ótimo.\""
+ },
+ "colocacao-pronome-formal": {
+  "t": "Enclise et pronom dans l'écrit formel",
+  "x": "À l'écrit formel, le clitique suit le verbe, relié par un trait d'union (enclise), quand rien ne l'attire : en début de proposition, avec les infinitifs, les gérondifs et les impératifs affirmatifs. Formule : verbe-pronom, comme dans \"Entregaram-nos os documentos.\" et \"Trata-se de um erro grave.\" L'infinitif perd son r devant lo, la, los, las : \"É preciso recebê-los.\" Erreur courante : commencer une phrase formelle par le pronom. Aussi : \"Comunico-lhes que o prazo foi prorrogado.\""
+ },
+ "perifrases-aspectuais": {
+  "t": "Périphrases aspectuelles",
+  "x": "Les périphrases aspectuelles associent un auxiliaire à un infinitif ou à un gérondif pour montrer la phase d'une action. \"Acabar de\" + infinitif signifie 'venir de faire' ; \"viver\" + gérondif signifie 'ne pas cesser de faire' ; \"deixar de\" + infinitif signifie 'cesser de' ; \"voltar a\" + infinitif signifie 'refaire'. Exemples : \"Acabei de ler o relatório.\" et \"Ela deixou de fumar.\" Erreur courante : omettre la préposition de liaison ou employer la mauvaise. Aussi : \"Os preços vêm subindo desde janeiro.\""
+ },
+ "concordancia-verbal-avancada": {
+  "t": "Accord du verbe : mais de um, haver",
+  "x": "Le verbe s'accorde avec son sujet, mais certaines expressions sont délicates. \"Mais de um\" prend le singulier : \"Mais de um aluno desistiu.\" Haver impersonnel et fazer (temps) restent au singulier : \"Houve problemas.\" et \"Faz dois anos.\" Dans \"Somos nós que fazemos\", le verbe s'accorde avec le pronom, et \"Bastam dois ovos\" s'accorde avec le nom pluriel. Erreur courante : écrire houveram ou fazem pour le temps. Aussi : \"Nenhum dos candidatos entregou a prova.\""
+ },
+ "concordancia-nominal-avancada": {
+  "t": "Accord nominal : meio, anexo, mesmo",
+  "x": "Les adjectifs s'accordent avec le nom, mais certains mots sont particuliers. \"Meio\" comme adverbe est invariable : \"Ela está meio cansada.\" \"Anexo\", \"mesmo\", \"bastante\" comme adjectif et \"quite\" s'accordent avec le nom : \"Seguem anexos os documentos.\" et \"Elas mesmas decidiram.\" Avec l'article, \"proibida\" s'accorde : \"É proibida a entrada.\" Erreur courante : écrire meia cansada ou laisser anexo au singulier. Aussi : \"As alunas ficaram bastante cansadas.\""
+ },
+ "regencia-verbal": {
+  "t": "Régime verbal : assistir a, aspirar a",
+  "x": "Certains verbes changent de sens selon la préposition. \"Assistir a\" signifie 'regarder' : \"Assisti ao filme ontem à noite.\" \"Aspirar a\" signifie 'aspirer à', mais \"aspirar\" + complément direct signifie 'inspirer' : \"Ele aspira o ar puro.\" \"Preferir\" se construit avec a, pas avec que : \"Prefiro chá a café.\" Formule : verbe + préposition + complément. Erreur courante : omettre la préposition requise, comme avec obedecer et agradecer. Aussi : \"Todos devem obedecer às regras.\""
+ },
+ "regencia-nominal": {
+  "t": "Régime nominal : aversão a, ansioso por",
+  "x": "Les noms et les adjectifs exigent aussi des prépositions fixes. Formule : nom ou adjectif + préposition + complément. \"Aversão\" prend a : \"Tenho aversão a multidões.\" \"Ansioso\" prend por, \"capaz\" prend de, et \"grato\" prend a devant une personne : \"Estou ansioso por notícias.\" et \"Ele é capaz de resolver tudo.\" Erreur courante : choisir la préposition par analogie avec une autre langue ou un mot voisin. Aussi : \"Ela é responsável pela equipe.\""
+ },
+ "crase-locucoes": {
+  "t": "Crase dans les locutions et cas spéciaux",
+  "x": "La crase (à, às) fusionne la préposition a avec l'article a ou as. Elle apparaît aussi dans des locutions adverbiales féminines : \"à noite\", \"à vista\", \"às pressas\". Il n'y a pas de crase devant un mot masculin, devant un verbe, ni dans des locutions comme \"a pé\" et \"a partir de\". Exemples : \"Ela saiu às pressas.\" et \"Fomos a pé.\" Erreur courante : marquer la crase devant un nom masculin ou un infinitif. Aussi : \"Vire à direita no semáforo.\" Jamais de crase devant un verbe."
+ },
+ "conectivos-adversativos": {
+  "t": "Contudo, entretanto, todavia, no entanto",
+  "x": "Contudo, todavia, entretanto, no entanto et porém marquent le contraste et sont des variantes formelles de mas. Formule : proposition + point-virgule ou point + connecteur + virgule + proposition : \"O plano é bom; contudo, custa caro.\" Ils peuvent aussi se placer dans la proposition entre virgules : \"O diretor, entretanto, aceitou.\" ou \"No entanto, o preço subiu.\" Erreur courante : employer portanto, qui marque la conclusion, pour le contraste. Aussi : \"Estudei muito; todavia, não passei.\""
+ },
+ "conectivos-aditivos-conclusivos": {
+  "t": "Ademais, outrossim, portanto, logo",
+  "x": "\"Ademais\" et \"outrossim\" ajoutent un point ; \"portanto\" et \"logo\" introduisent une conclusion. Formule : proposition + point-virgule + connecteur + virgule + proposition. Une erreur courante est d'employer \"portanto\" pour opposer, ou d'omettre la virgule après le connecteur ; l'opposition demande \"porém\" ou \"contudo\". Exemples : \"O custo é alto; ademais, o prazo é curto.\" \"Não há provas; logo, ele será absolvido.\" \"É preciso votar o orçamento; outrossim, convém revisar as metas.\" Ces liens relèvent de l'écrit formel."
+ },
+ "se-reflexivo-valores": {
+  "t": "Les valeurs de se : réfléchi, réciproque, inhérent",
+  "x": "Le pronom \"se\" a plusieurs valeurs. Réfléchi : le sujet agit sur lui-même, \"Ela se queixou do barulho.\" Réciproque : sujet pluriel, chacun agissant sur l'autre, \"Eles se abraçaram.\" Inhérent : des verbes comme queixar-se et arrepender-se prennent toujours le pronom. Formule : sujet + me/te/se/nos/vos/se + verbe, selon la personne du sujet. Une erreur courante est d'omettre le pronom ou d'employer lhe à sa place. Autre exemple : \"Nós nos arrependemos da decisão.\""
+ },
+ "futuro-pret-conjectura": {
+  "t": "Conditionnel de conjecture",
+  "x": "Le conditionnel peut exprimer une supposition sur le passé, comme le ferait un narrateur : \"Seriam umas dez horas quando ele chegou.\" Formule : conditionnel de ser, ter ou haver + quantité approximative (umas, uns, cerca de). Le locuteur estime au lieu d'affirmer un fait, ce qui est typique du style littéraire. Erreur courante : employer le futur pour une supposition passée : Serão dez horas suppose sur le présent, pas sur le passé. Autres exemples : \"O carro custaria uns trinta mil reais na época.\" \"O professor teria uns sessenta anos.\""
+ },
+ "futuro-pret-noticia": {
+  "t": "Conditionnel de l'information",
+  "x": "Dans le journalisme, le conditionnel signale un fait non confirmé. Formule : teria/teriam + participe passé, souvent avec \"segundo\" et une source. \"O ministro teria renunciado ontem, segundo a imprensa.\" signifie que c'est rapporté mais non vérifié. Erreur courante : l'employer pour des faits confirmés, où le prétérit simple (renunciou) est correct. Autres exemples : \"Dez pessoas teriam ficado feridas no acidente.\" \"O governo teria adotado novas medidas, mas ainda não confirmou.\""
+ },
+ "mesoclise": {
+  "t": "Mésoclise du futur : far-se-á, dir-lhe-ei",
+  "x": "La mésoclise place le pronom à l'intérieur d'un verbe au futur ou au conditionnel, en portugais formel et littéraire. Formule : infinitif + trait d'union + pronom + trait d'union + terminaison (-ei, -á, -emos, -ão). Exemple : dizer + lhe + ei donne \"Dir-lhe-ei a verdade amanhã.\" Erreur courante : placer le pronom après le verbe, comme dans direi-lhe, que la norme n'accepte pas. Autres exemples : \"Far-se-á justiça.\" \"Realizar-se-á a cerimônia na próxima sexta-feira.\" Après une négation ou que, emploie \"não lhe direi\"."
+ },
+ "infinitivo-flexionado-estilo": {
+  "t": "Infinitif fléchi ou non : choix de style",
+  "x": "L'infinitif fléchi prend des terminaisons personnelles (-es, -mos, -em) et s'emploie quand l'infinitif a son propre sujet, différent du verbe principal : \"É importante nós sairmos cedo.\" Formule : préposition ou expression impersonnelle + sujet + infinitif + terminaison. Il apporte clarté et rythme. Erreur courante : le laisser sans flexion quand un sujet pluriel est exprimé, comme dans eles chegar. Autres exemples : \"Eu disse para eles chegarem cedo.\" \"Basta eles quererem para tudo mudar.\""
+ },
+ "subj-imperfeito-polidez": {
+  "t": "Imparfait du subjonctif dans les demandes polies",
+  "x": "Pour une demande très polie, emploie gostaria que, queria que ou seria bom que avec l'imparfait du subjonctif, pas le présent : \"Gostaria que o senhor me recebesse amanhã.\" Formule : gostaria/queria que + imparfait du subjonctif (de la forme eles du prétérit : falaram, falassem). Il adoucit le ton dans les contextes formels. Erreur courante : employer l'indicatif après que, comme dans queria que você pode. Exemples : \"Queria que você enviasse o relatório até sexta.\" \"Gostaria que as senhoras deixassem os documentos aqui.\""
+ },
+ "subj-futuro-normas": {
+  "t": "Futur du subjonctif dans les lois et règlements",
+  "x": "Les lois et règlements emploient le futur du subjonctif après quem, se, quando ou que, et le futur de l'indicatif dans le résultat : \"Quem infringir a norma será punido.\" Formule : quem/se/quando + futur du subjonctif, puis futur de l'indicatif (será, pagará). Erreur courante : employer le présent ou l'imparfait dans la condition, comme dans Quem infringe ou Quem infringisse. Autres exemples : \"Se o candidato faltar à prova, será eliminado.\" \"Quem exceder o limite de velocidade pagará multa.\""
+ },
+ "inversao-enfatica": {
+  "t": "Inversion emphatique : raras vezes se viu",
+  "x": "L'inversion emphatique place en tête un complément adverbial négatif ou restrictif (nunca, jamais, raras vezes, só depois) et met le verbe avant le sujet. Formule : complément adverbial + verbe + sujet. Le pronom se reste avant le verbe. Erreur courante : garder l'ordre habituel sujet-verbe après le complément antéposé, ce qui fait perdre l'emphase. Elle sonne littéraire et forte à l'écrit. Exemples : \"Raras vezes se viu tamanha coragem.\" \"Só depois da meia-noite chegaram os convidados.\" \"Tão grande foi a emoção que ninguém falou.\""
+ },
+ "pseudoclivada": {
+  "t": "Pseudo-clivée : o que ... é ...",
+  "x": "La pseudo-clivée construit la phrase en deux parties et place l'information clé à la fin. Formule : o que + proposition + ser + focus. \"O que me preocupa é o prazo.\" Le focus peut aussi être introduit par quem ou onde. Erreur courante : omettre ser, comme dans O que me preocupa o prazo. Si le verbe avant ser demande une préposition, elle revient devant le focus. Exemples : \"Quem ganhou o prêmio foi minha irmã.\" \"O que a gente precisa é de mais tempo.\""
+ },
+ "nominalizacao": {
+  "t": "Nominalisation : du verbe ou de l'adjectif au nom",
+  "x": "La nominalisation transforme un verbe ou un adjectif en nom, ce qui rend le texte plus dense et impersonnel. Formule : article + nom (-ção, -mento, -dade) + de + complément. Erreur courante : garder le verbe ou l'adjectif après l'article au lieu d'employer le nom. Exemples : \"A aprovação da lei dividiu o país.\" \"A construção do prédio durou dois anos.\" \"A simplicidade do projeto surpreendeu todos os professores.\" Emploie-la dans les actualités et rapports pour remplacer toute une proposition par un groupe nominal."
+ },
+ "formacao-palavras-erudita": {
+  "t": "Suffixes savants : -dade, -mento, -ção, -ismo",
+  "x": "Les suffixes savants forment des noms abstraits à partir de radicaux : -dade pour une qualité, -mento pour un résultat, -ção pour une action, -ismo pour une doctrine. Formule : radical + suffixe, avec de petits changements d'orthographe. Erreur courante : employer l'adjectif au lieu du nom après un article, ou inventer un suffixe qui n'existe pas. Exemples : \"A liberdade exige responsabilidade.\" \"O crescimento da economia surpreendeu os analistas.\" \"A dedicação do aluno impressionou o professor.\""
+ },
+ "diminutivos-aumentativos": {
+  "t": "Diminutifs et augmentatifs : -inho, -zinho, -ão",
+  "x": "Les diminutifs (-inho, -zinho) marquent la petitesse ou l'affection, et les augmentatifs (-ão) la grande taille ou l'emphase. Formule : nom sans sa voyelle finale + -inho ; ajoute -zinho aux mots finissant par une voyelle tonique, une nasale ou une consonne (pão, pãozinho ; flor, florzinha). Erreur courante : une orthographe fautive, comme berçinho au lieu de bercinho. Exemples : \"Moramos numa casinha ao lado do riacho.\" \"Comi um pãozinho quentinho com manteiga.\" \"Na fazenda havia um casarão enorme com vinte quartos.\""
+ },
+ "superlativo-sintetico": {
+  "t": "Superlatif synthétique : belíssimo, fidelíssimo",
+  "x": "Le superlatif synthétique ajoute -íssimo à l'adjectif et s'accorde en genre et en nombre. Formule : adjectif sans sa voyelle finale + -íssimo (belo, belíssima) ; certains radicaux sont irréguliers : fiel, fidelíssimo ; antigo, antiquíssimo ; pobre, paupérrimo ; amável, amabilíssimo. Erreur courante : oublier l'accent ou le radical irrégulier. Exemples : \"A paisagem era belíssima.\" \"Ele é um amigo fidelíssimo.\" \"O inverno foi friíssimo no sul do país.\""
+ },
+ "ironia-eufemismo": {
+  "t": "Ironie et euphémisme",
+  "x": "L'ironie dit le contraire de ce que l'on pense, souvent avec que + un mot positif dans une mauvaise situation ; l'euphémisme adoucit une chose désagréable par un mot doux. Formule : formulation positive + contexte négatif, ou mot doux pour un fait dur (falecer pour morrer). Erreur courante : lire au sens littéral, donc vérifie le contexte. Exemples : \"Que ótimo, perdi o voo!\" \"Meu avô faleceu na semana passada, e sentimos muito.\" \"Os resultados não foram exatamente brilhantes.\""
+ },
+ "ditados-proverbios": {
+  "t": "Dictons populaires et proverbes",
+  "x": "Un proverbe (ditado popular) est une formule figée qui résume la sagesse commune, souvent avec rythme ou rime. Formule : apprends-le en entier et garde les mots exacts ; utilise-le pour clore un argument avec humour. Erreur courante : changer un mot ou le traduire littéralement d'une autre langue. Exemples : \"Água mole em pedra dura, tanto bate até que fura.\" \"Cada macaco no seu galho.\" \"A pressa é inimiga da perfeição.\" Emploie-les avec modération à l'écrit formel."
+ },
+ "variacao-regional": {
+  "t": "Variation régionale : tu et você, accents",
+  "x": "Le portugais du Brésil varie selon les régions dans les formes d'adresse, le vocabulaire et l'accent. Você est la forme usuelle, tu est fréquent dans le Sud et dans certaines parties du Nord et du Nordeste, et a gente remplace souvent nós. Les mots changent aussi : mandioca, macaxeira, aipim. Erreur courante : juger une forme régionale fausse, ou la copier à l'écrit formel. Exemples : \"No Sul muita gente diz tu, mas no resto do país se diz você.\" \"No Nordeste, muita gente chama a mandioca de macaxeira.\" \"O sotaque dos cariocas é bem diferente do sotaque dos gaúchos.\""
+ },
+ "polidez-indireta": {
+  "t": "Politesse indirecte : poderia, será que",
+  "x": "La politesse indirecte adoucit les demandes et les refus avec le conditionnel, l'imparfait du subjonctif ou une question indirecte. Formule : poderia / saberia / gostaria de + infinitif, ou será que + proposition. Erreur courante : employer le présent brut ou l'impératif avec un inconnu, ce qui paraît abrupt. Exemples : \"Você poderia me ajudar com este relatório?\" \"Será que você poderia me emprestar o carro hoje?\" \"Eu agradeceria muito se você pudesse enviar o arquivo hoje.\""
+ },
+ "colocacoes-verbos-leves": {
+  "t": "Collocations et verbes supports : tomar uma decisão",
+  "x": "Les verbes supports se combinent avec un nom pour former une collocation figée, et chaque nom choisit son propre verbe. Formule : tomar + decisão, banho ; fazer + pergunta, pausa ; levar + susto ; prestar + atenção ; dar + palestra. Erreur courante : calquer le verbe d'une autre langue, par exemple dire fazer pour une décision. Exemples : \"Ele tomou uma decisão difícil ontem à noite.\" \"A aluna fez uma pergunta ao professor.\" \"Os meninos tomaram um banho de mar ao amanhecer.\""
+ },
+ "aposto-parentetico": {
+  "t": "Apposition et propositions parenthétiques",
+  "x": "Une apposition ou une proposition parenthétique ajoute une information supplémentaire et est isolée par des virgules des deux côtés ; la phrase principale doit rester correcte sans elle. Formule : nom, apposition ou proposition en que, verbe. Erreur courante : n'utiliser qu'une seule virgule, ou mettre des virgules autour d'une proposition restrictive. Exemples : \"Maria, a diretora, chegou cedo.\" \"Meu irmão, que mora em Curitiba, visita a gente no Natal.\" \"Belo Horizonte, a capital de Minas Gerais, fica nas montanhas.\""
+ },
+ "numeros-romanos-grandes": {
+  "t": "Chiffres romains et grands nombres",
+  "x": "Les chiffres romains se lisent comme des ordinaux jusqu'à X (monarques, papes, siècles) et comme des cardinaux à partir de XI : \"Dom Pedro II\" se lit 'segundo', \"século V\" se lit 'quinto', mais \"século XXI\" se lit 'vingt et un'. Les grands nombres utilisent des points, et \"milhão\" ou \"bilhão\" prennent \"de\" devant un nom. Formule : cardinal + milhões/bilhões + de + nom. Erreur courante : lire \"Pedro II\" comme 'deux', ou omettre \"de\" dans \"dois milhões de pessoas\". Exemple : \"O século XXI começou em 2001.\""
+ },
+ "posicionamento-hedging": {
+  "t": "Atténuation : ao que tudo indica, talvez",
+  "x": "Pour donner un avis avec prudence, utilise des tournures d'atténuation figées et le bon mode : \"Ao que tudo indica, a economia vai melhorar\" ou \"Ao que parece, ele já saiu\". Les expressions de doute comme \"talvez\" et \"é possível que\" exigent le subjonctif. Formule : talvez / é possível que + subjonctif ; ao que tudo indica + indicatif. Erreur courante : employer l'indicatif après \"talvez\", ou mettre le verbe au pluriel dans \"ao que tudo indica\". Exemple : \"Talvez ele venha à reunião amanhã.\""
+ },
+ "carta-formal": {
+  "t": "Lettre formelle et courriel professionnel",
+  "x": "Une lettre formelle s'ouvre par \"Prezado senhor,\" ou \"Prezada senhora,\", expose l'objet avec \"Venho informar que...\" ou \"Escrevo para confirmar...\", et se termine par \"Atenciosamente,\". Les demandes emploient le subjonctif après \"solicito que\" et \"peço que\" : \"Solicito que o senhor envie o documento.\" Formule : solicito / peço que + subjonctif. Erreur courante : employer l'indicatif (\"peço que envia\") ou le \"você\" familier avec \"pra\". Exemple : \"Agradeço a atenção dispensada ao meu pedido.\""
+ },
+ "estilo-jornalistico": {
+  "t": "Style journalistique : selon des sources",
+  "x": "Le portugais journalistique attribue les informations avec \"segundo\", \"de acordo com\" et \"fontes ligadas ao caso\", et emploie le conditionnel pour les faits non confirmés : \"O ministro teria deixado o cargo.\" Formule : segundo / de acordo com + source, et teria + participe pour une information non vérifiée. Les propos rapportés suivent \"afirmou que\". Erreur courante : énoncer un fait non confirmé à l'indicatif, ou écrire \"de acordo a\". Exemple : \"Segundo fontes do governo, o acordo está próximo.\""
+ },
+ "subj-custe-o-que-custar": {
+  "t": "Subjonctif figé : custe o que custar",
+  "x": "Certaines expressions figées répètent le verbe au subjonctif pour dire 'quoi qu'il arrive' : \"Custe o que custar, vou terminar o curso.\" Le modèle est le subjonctif à valeur d'impératif + \"o que\" + futur du subjonctif du même verbe : \"Aconteça o que acontecer\", \"Haja o que houver\", \"Doa a quem doer\". Erreur courante : employer le présent de l'indicatif (\"custe o que custa\") ou changer le verbe dans la seconde partie. Exemple : \"Seja quem for, ninguém entra sem convite.\""
+ },
+ "subj-reduplicado": {
+  "t": "Subjonctif redoublé : faça chuva ou faça sol",
+  "x": "Pour dire 'que ... ou que ...', répète le subjonctif présent de chaque côté de \"ou\" ou de \"quer... quer\" : \"Faça chuva ou faça sol, o jogo acontece.\" Formule : subjonctif + ou (não) + même subjonctif, ou \"quer\" + subjonctif, \"quer\" + subjonctif. Erreur courante : employer l'indicatif (\"faz chuva ou faz sol\") ou employer \"e\" au lieu de \"ou\". Exemples : \"Quer chova, quer faça sol, a festa será ao ar livre.\" et \"Gostem ou não, os alunos farão a prova.\""
+ },
+ "gerundio-complemento": {
+  "t": "Gérondif lié à l'objet : vi o menino brincando",
+  "x": "Après les verbes de perception (ver, ouvir, encontrar, flagrar), un gérondif peut suivre le complément pour montrer ce que cette personne faisait à ce moment-là : \"Vi o menino brincando no jardim.\" Formule : verbe de perception + complément + gérondif. Le gérondif décrit le complément, pas celui qui parle. Erreur courante : employer un verbe conjugué (\"vi o menino brincou\") ou un participe (\"brincado\"). Exemples : \"Ouvi a vizinha cantando uma canção antiga.\" et \"Encontrei meu irmão dormindo no sofá.\""
+ },
+ "posposicao-sujeito": {
+  "t": "Postposition du sujet et focalisation",
+  "x": "Dans un récit, le sujet peut suivre le verbe pour mettre en relief l'information nouvelle : \"Chegou o momento de decidir.\" C'est courant avec les verbes d'arrivée, d'apparition et d'existence (chegar, surgir, entrar, nascer, passar). Le verbe s'accorde toujours avec le sujet, même placé avant lui : \"Surgiram novas dúvidas.\" Formule : verbe + sujet, en gardant l'accord. Erreur courante : laisser le verbe au singulier devant un sujet pluriel (\"Surgiu novas dúvidas\"). Exemple : \"Entraram na sala dois homens de terno.\""
+ },
+ "elipse-zeugma": {
+  "t": "Ellipse et zeugme",
+  "x": "L'ellipse et le zeugme omettent un verbe ou un mot déjà énoncé, et une virgule marque la lacune : \"Ele pediu um café; ela, um chá.\" Formule : première proposition complète ; la seconde = sujet + virgule + nouveau complément. Le mot omis régit encore l'accord, donc articles et adjectifs doivent convenir : \"Ana comprou o vestido verde; Paula, a saia verde.\" Erreur courante : répéter le verbe ou oublier la virgule. Exemple : \"Eu sou de Minas; ela, da Bahia.\""
+ },
+ "figuras-linguagem": {
+  "t": "Métaphore, métonymie et figures de style",
+  "x": "Les figures de style emploient les mots au-delà de leur sens littéral. La métaphore assimile deux choses : \"O tempo é um rio que nunca volta.\" La métonymie remplace un nom par un nom lié (l'auteur pour l'œuvre, le lieu pour les gens) : \"Li Machado de Assis o verão inteiro.\" La personnification prête des actes humains aux choses : \"O vento sussurrava.\" L'accord suit le nom littéral : \"O Palácio do Planalto anunciou novas medidas.\" Erreur courante : lire les figures au sens littéral ou accorder le verbe avec les gens derrière le lieu."
  }
 }

@@ -678,5 +678,245 @@
  "ao-inves-de": {
   "t": "Em vez de, ao invés de",
   "x": "\"em vez de\" berarti 'alih-alih': \"em vez de sair\". \"Ao invés de\" berarti 'kebalikan dari' dan lebih formal, meskipun banyak orang memakainya untuk 'alih-alih'. Keduanya diikuti infinitif. \"Preferir ... a ...\" membandingkan. Contoh: \"Ele estudou em vez de sair.\", \"Ela prefere café a chá.\""
+ },
+ "mais-que-perfeito-simples": {
+  "t": "Pluperfek sederhana (fora, dissera)",
+  "x": "Pluperfek sederhana adalah bentuk satu kata yang bersifat sastra, artinya 'sudah melakukan'. Rumus: preteritum orang ketiga jamak tanpa -ram, tambah -ra: \"falara\", \"vendera\", \"partira\". Tak beraturan: \"fora\", \"dissera\", \"fizera\", \"pusera\". Bentuk ini menempatkan peristiwa sebelum momen lampau lain: \"A professora já saíra quando cheguei.\" Kesalahan umum: tertukar dengan subjungtif imperfeito (\"fosse\") atau dipakai dalam percakapan, padahal yang lazim \"tinha saído\". Contoh lain: \"O trem já partira quando chegamos.\""
+ },
+ "futuro-subj-composto": {
+  "t": "Subjungtif futuro majemuk (tiver feito)",
+  "x": "Subjungtif futuro majemuk memakai tiver (tiver, tivermos, tiverem) + partisip setelah quando, assim que atau se. Bentuk ini menyatakan bahwa suatu tindakan akan selesai sebelum tindakan masa depan lain: \"Quando você tiver terminado o relatório, fale com o chefe.\" Kesalahan umum: memakai subjungtif presen tenha atau indikatif tem sebagai ganti tiver. Contoh lain: \"Assim que eles tiverem chegado, começaremos a reunião.\" Partisipnya tidak berubah: \"Quando eu tiver visto o resultado, ligarei para você.\""
+ },
+ "seja-qual-for": {
+  "t": "Seja qual for, quem quer que, onde quer que (subjungtif)",
+  "x": "Seja qual for, quem quer que, onde quer que dan o que quer que menyatakan 'apa pun, siapa pun, di mana pun' dengan subjungtif. Rumus: seja qual for + kata benda (jamak: sejam quais forem); quem, onde, o que quer que + subjungtif presen. Contoh: \"Seja qual for o resultado, aceitaremos a decisão.\" dan \"Onde quer que você esteja, lembre-se de nós.\" Kesalahan umum: memakai indikatif setelah quer que, atau for tunggal dengan kata benda jamak. Lainnya: \"Sejam quais forem as razões, ele deve pedir desculpas.\""
+ },
+ "por-mais-que": {
+  "t": "Por mais que / por menos que + subjungtif",
+  "x": "Por mais que dan por menos que berarti 'sebanyak apa pun' dan memakai subjungtif, karena hasilnya tetap sama meskipun sudah berusaha. Rumus: por mais que + subjungtif; por mais + adjektiva + que + subjungtif. Contoh: \"Por mais que eu estude, não entendo essa regra.\" dan \"Por mais difícil que seja, vamos terminar o projeto.\" Kesalahan umum: memakai indikatif, bukan subjungtif. Lainnya: \"Por mais que o preço suba, continuarei comprando aqui.\""
+ },
+ "conquanto-posto-que": {
+  "t": "Conquanto, posto que, bem que (walaupun)",
+  "x": "Conquanto, posto que dan bem que adalah konjungsi konsesif formal yang berarti 'walaupun'; dalam tulisan cermat memakai subjungtif. Rumus: conquanto + subjungtif, lalu klausa utama dalam indikatif. Contoh: \"Conquanto o preço seja alto, o produto é excelente.\" dan \"Posto que ele tenha pouco tempo, aceitou o desafio.\" Kesalahan umum: memakai indikatif setelah conquanto, atau membaca posto que sebagai 'karena', padahal subjungtif menandakan 'walaupun'. Lainnya: \"Conquanto a proposta pareça interessante, não podemos aceitá-la.\""
+ },
+ "como-se-subj": {
+  "t": "Como se + subjungtif imperfeito",
+  "x": "Como se berarti 'seolah-olah' dan memakai subjungtif imperfeito (-sse) untuk situasi tak nyata masa kini atau lampau; untuk yang lampau juga dengan tivesse + partisip. Rumus: como se + fosse, tivesse, soubesse. Contoh: \"Ele me trata como se eu fosse uma criança.\" Kesalahan umum: memakai indikatif setelah como se, yang menyajikan situasi itu sebagai nyata. Lainnya: \"Ele sorri como se nada tivesse acontecido.\" Atau: \"Ela passou por mim como se não me visse.\""
+ },
+ "talvez-oxala": {
+  "t": "Talvez, oxalá, tomara que + subjungtif",
+  "x": "Talvez, oxalá dan tomara que menyatakan keraguan atau harapan dan memakai subjungtif. Rumus: talvez + subjungtif; oxalá + subjungtif; tomara que + subjungtif. Contoh: \"Talvez ela tenha razão neste caso.\" dan \"Tomara que você passe no concurso.\" Kesalahan umum: memakai indikatif setelah oxalá atau tomara que. Pakai subjungtif presen untuk harapan masa depan, dan tenha + partisip untuk masa lampau: \"Talvez eles tenham visto o aviso.\" Lainnya: \"Oxalá todos estejam bem de saúde.\""
+ },
+ "nao-porque-subj": {
+  "t": "Não porque + subjungtif (sebab yang disangkal)",
+  "x": "Não porque + subjungtif menyangkal sebab yang disangka, lalu mas porque + indikatif menyebut sebab sebenarnya. Rumus: não porque + subjungtif imperfeito, mas porque + indikatif. Contoh: \"Ele saiu, não porque estivesse irritado, mas porque tinha pressa.\" Subjungtif menunjukkan alasan itu ditolak, bukan ditegaskan. Kesalahan umum: memakai indikatif pada bagian yang disangkal, atau menghilangkan mas. Lainnya: \"Aceitei o convite, não porque quisesse ir à festa, mas por educação.\" Atau: \"Moramos aqui, não porque gostássemos do bairro, mas porque o aluguel é barato.\""
+ },
+ "sem-que-a-menos-que": {
+  "t": "Sem que, a menos que, a não ser que (kecuali)",
+  "x": "Sem que, a menos que dan a não ser que selalu memakai subjungtif. Sem que membutuhkan subjek berbeda di tiap klausa; bila subjeknya sama, pakai sem + infinitif. Rumus: konjungsi + subjungtif. Contoh: \"Ela entrou na sala sem que os alunos percebessem.\" dan \"Vamos ao parque, a não ser que chova amanhã.\" Kesalahan umum: memakai indikatif, atau sem que dengan subjek yang sama. Lainnya: \"Eu pagarei a conta, a menos que você queira pagar.\""
+ },
+ "nao-fosse": {
+  "t": "Não fosse / não fossem (seandainya tidak ada)",
+  "x": "Não fosse dan não fossem berarti 'seandainya tidak ada' dan membentuk syarat lampau yang bertentangan dengan fakta, diikuti kondisional atau teria + partisip. Rumus: não fosse + kata benda tunggal, não fossem + kata benda jamak, lalu teria + partisip. Contoh: \"Não fosse a chuva, teríamos ido à praia.\" Kesalahan umum: tetap memakai fosse tunggal dengan kata benda jamak. Lainnya: \"Não fossem os bombeiros, a casa teria queimado inteira.\" Juga: \"Se não fosse a professora, eu teria desistido do curso.\" Tanpa bantuan itu, hasil lampau batal terjadi."
+ },
+ "condicional-mista": {
+  "t": "Kondisional campuran (tivesse + kondisional)",
+  "x": "Kondisional campuran menghubungkan sebab lampau yang tak nyata dengan hasil masa kini. Rumus: se + \"tivesse\" + partisip (sebab lampau), lalu kondisional (hasil masa kini). Kesalahan umum: memakai presen atau futuro setelah se, atau menaruh kondisional di klausa se. Contoh: \"Se eu tivesse estudado medicina, hoje seria médico.\" \"Se ela tivesse aceitado o emprego, hoje moraria em Curitiba.\" \"Se vocês tivessem vendido o carro, hoje andariam de ônibus.\" Klausa se menoleh ke belakang; klausa utama menyatakan keadaan sekarang."
+ },
+ "caso-contrario": {
+  "t": "Caso contrário, do contrário, senão (jika tidak)",
+  "x": "\"Caso contrário\", \"do contrário\" dan \"senão\" berarti 'jika tidak' dan menyebut akibat bila syarat pertama tidak terpenuhi. Rumus: perintah atau pernyataan + ; caso contrário, + akibat (\"senão\" tidak memakai koma sebelum akibat). Kesalahan umum: menulis se não terpisah, yang berarti 'jika tidak', atau memakai ao contrário, yang berarti 'sebaliknya'. Contoh: \"Chegue cedo; caso contrário, perderá a vaga.\" \"Saia agora; do contrário, você vai perder o ônibus.\" \"Estude hoje, senão você vai ser reprovado.\" Dipakai untuk peringatan, aturan dan saran."
+ },
+ "passiva-agente-formal": {
+  "t": "Pasif analitik dengan pelaku (por)",
+  "x": "Pasif analitik menyatakan siapa melakukan apa: subjek + ser (dalam kala verba aktif) + partisip + por + pelaku. Partisip menyesuaikan dengan subjek, dan por menyatu dengan artikel: pelo, pela, pelos, pelas. Kesalahan umum: partisip tidak disesuaikan, atau memakai de atau com sebelum pelaku. Contoh: \"A lei foi aprovada pelo Congresso na terça-feira.\" \"Os relatórios foram publicados pela comissão.\" \"A ponte será inaugurada pelo prefeito no sábado.\" Khas untuk berita, laporan dan teks resmi."
+ },
+ "passiva-ficar-ir": {
+  "t": "Pasif hasil dengan ficar, ir dan vir",
+  "x": "Ficar, vir dan ir dengan partisip menunjukkan hasil dan proses. Ficar + partisip menyatakan hasil yang bertahan: \"A cidade ficou destruída.\" Vir + partisip menunjukkan apa yang menyertai sesuatu: \"O produto vem acompanhado de um manual.\" Ir atau vir + sendo + partisip menunjukkan proses bertahap: \"Os problemas vão sendo resolvidos aos poucos.\" Partisip menyesuaikan dengan subjek. Kesalahan umum: lupa penyesuaian, seperti pada \"As ruas ficaram alagadas\", di mana alagadas harus feminin jamak."
+ },
+ "se-indeterminacao": {
+  "t": "Se dengan subjek tak tentu (precisa-se de)",
+  "x": "Pada verba yang memakai preposisi, subjek tak tentu memakai verba orang ketiga tunggal + se: verba + se + preposisi + kata benda. Kata benda setelah preposisi bukan subjek, sehingga verba tidak pernah menjadi jamak. Kesalahan umum: memakai verba jamak karena kata bendanya jamak. Contoh: \"Precisa-se de motoristas com experiência.\" \"Trata-se de um problema sério.\" \"Neste hospital, cuida-se de pessoas doentes com carinho.\" Gaya ini umum pada pengumuman dan tulisan formal."
+ },
+ "gerundio-adverbial": {
+  "t": "Gerundio adverbial (Chegando em casa, ...)",
+  "x": "Klausa gerundio (verba + -ndo) membuka kalimat untuk menunjukkan waktu, sebab atau cara, dan biasanya memiliki subjek yang sama dengan klausa utama. Rumus: gerundio + pelengkap, + klausa utama. Kesalahan umum: memakai infinitif sebagai pengganti gerundio di awal, atau gerundio dengan subjek berbeda. Contoh: \"Chegando em casa, liguei para minha mãe.\" \"Sabendo da notícia, ela começou a chorar.\" \"Não conhecendo o caminho, o turista pediu ajuda.\" Beri koma setelah klausa gerundio."
+ },
+ "participio-absoluto": {
+  "t": "Konstruksi absolut dengan partisip",
+  "x": "Klausa partisip absolut menandai peristiwa yang sudah selesai sebelum tindakan utama: partisip + kata benda, + klausa utama. Partisip menyesuaikan jenis dan jumlah dengan kata benda yang mengikutinya, dan klausa ini punya subjek sendiri. Kesalahan umum: membiarkan partisip dalam maskulin tunggal. Maknanya 'setelah X terjadi'. Contoh: \"Terminada a reunião, todos foram almoçar.\" \"Feitas as contas, restou pouco dinheiro.\" \"Dado o sinal, os corredores partiram.\" Bersifat formal dan khas narasi tertulis."
+ },
+ "reduzidas-infinitivo": {
+  "t": "Klausa infinitif tereduksi (ao, por, sem)",
+  "x": "Klausa infinitif tereduksi meringkas anak kalimat: ao + infinitif berarti 'ketika, saat melakukan' (waktu), por + infinitif menyatakan sebab, dan sem + infinitif berarti 'tanpa'. Rumus: preposisi + infinitif, + klausa utama. Kesalahan umum: memakai por untuk gagasan waktu, atau menambah não setelah sem. Contoh: \"Ao sair de casa, lembrei que tinha esquecido a chave.\" \"Ela foi elogiada por ter chegado antes de todos.\" \"Saímos do cinema sem fazer barulho.\" Dengan subjek berbeda, infinitif dikonjugasi: \"Ao chegarem, os convidados sorriram.\""
+ },
+ "relativo-cujo": {
+  "t": "Cujo, cuja, cujos, cujas (yang ... -nya)",
+  "x": "Cujo berarti 'yang ... -nya' dan menghubungkan pemilik dengan benda yang dimiliki. Ia menyesuaikan jenis dan jumlah dengan benda yang dimiliki (kata benda tepat setelahnya), bukan dengan pemiliknya: cujo, cuja, cujos, cujas. Jangan menambahkan artikel setelahnya. Kesalahan umum: menyesuaikan dengan pemilik atau menambah artikel setelah cujo. Contoh: \"O autor cujo livro li ganhou um prêmio.\" \"Conheço uma mulher cuja filha é cantora.\" \"A casa cujas janelas são azuis fica na esquina.\" Dalam tulisan formal ia menggantikan de quem atau do qual."
+ },
+ "relativo-sem-antecedente": {
+  "t": "Tudo o que, quem, o que, aquilo que (semua yang)",
+  "x": "Beberapa pronomina relatif berdiri tanpa kata benda di depannya. \"Tudo o que\", \"aquilo que\" dan \"o que\" merujuk pada benda, sedangkan \"quem\" merujuk pada orang; \"quem\" memakai verba tunggal. Rumus: tudo o que / aquilo que / o que / quem + verba. Kesalahan umum: memakai quem untuk benda atau o que untuk orang. Contoh: \"Tudo o que ele disse era verdade.\" \"Quem estuda com atenção aprende mais.\" \"Não entendi aquilo que você explicou.\" Bentuk ini dipakai untuk membicarakan benda dan orang secara umum."
+ },
+ "relativo-o-qual": {
+  "t": "O qual, a qual, os quais, as quais (yang mana)",
+  "x": "Pronomina relatif formal \"o qual\", \"a qual\", \"os quais\" dan \"as quais\" menyesuaikan jenis dan jumlah dengan kata benda yang digantikannya. Rumus: preposisi + bentuk artikel + kata benda, berguna setelah preposisi dan dalam kalimat panjang untuk menghindari ambiguitas: \"A empresa para a qual trabalho abriu vagas.\" Kesalahan umum: memakai jenis atau jumlah yang salah, misalnya bentuk maskulin untuk kata benda feminin. Contoh lain: \"Os amigos com os quais viajei são cariocas.\""
+ },
+ "proclise-atrativas": {
+  "t": "Próclise dengan kata penarik",
+  "x": "Setelah kata penarik seperti não, nunca, ninguém, que, já, ainda, embora dan se (konjungsi), klitik diletakkan sebelum verba. Rumus: kata penarik + pronomina + verba: \"Ninguém me avisou do problema.\" Menaruh pronomina setelah verba pada kasus ini adalah kesalahan umum. Contoh lain: \"Eu não me esqueci do prazo.\" dan \"Embora ele se esforce, os resultados demoram.\" Juga setelah \"que\": \"O livro que me emprestaram é ótimo.\""
+ },
+ "colocacao-pronome-formal": {
+  "t": "Ênclise dan pronomina dalam tulisan formal",
+  "x": "Dalam tulisan formal, klitik mengikuti verba, dihubungkan tanda hubung (ênclise), bila tidak ada yang menariknya: di awal klausa, dengan infinitif, gerundio dan imperatif afirmatif. Rumus: verba-pronomina, seperti \"Entregaram-nos os documentos.\" dan \"Trata-se de um erro grave.\" Infinitif kehilangan r sebelum lo, la, los, las: \"É preciso recebê-los.\" Kesalahan umum: membuka kalimat formal dengan pronomina. Juga: \"Comunico-lhes que o prazo foi prorrogado.\""
+ },
+ "perifrases-aspectuais": {
+  "t": "Perifrasa aspektual",
+  "x": "Perifrasa aspektual memasangkan verba bantu dengan infinitif atau gerundio untuk menunjukkan fase suatu tindakan. \"Acabar de\" + infinitif berarti 'baru saja selesai'; \"viver\" + gerundio berarti 'terus melakukan'; \"deixar de\" + infinitif berarti 'berhenti'; \"voltar a\" + infinitif berarti 'melakukan lagi'. Contoh: \"Acabei de ler o relatório.\" dan \"Ela deixou de fumar.\" Kesalahan umum: menghilangkan preposisi penghubung atau memakai yang salah. Juga: \"Os preços vêm subindo desde janeiro.\""
+ },
+ "concordancia-verbal-avancada": {
+  "t": "Kesesuaian verba: mais de um, haver",
+  "x": "Verba menyesuaikan dengan subjeknya, tetapi beberapa ungkapan rumit. \"Mais de um\" memakai tunggal: \"Mais de um aluno desistiu.\" Haver impersonal dan fazer (waktu) tetap tunggal: \"Houve problemas.\" dan \"Faz dois anos.\" Pada \"Somos nós que fazemos\", verba menyesuaikan dengan pronomina, dan \"Bastam dois ovos\" menyesuaikan dengan kata benda jamak. Kesalahan umum: menulis houveram atau fazem untuk waktu. Juga: \"Nenhum dos candidatos entregou a prova.\""
+ },
+ "concordancia-nominal-avancada": {
+  "t": "Kesesuaian nomina: meio, anexo, mesmo",
+  "x": "Adjektiva menyesuaikan dengan kata benda, tetapi beberapa kata istimewa. \"Meio\" sebagai adverbia tidak berubah: \"Ela está meio cansada.\" \"Anexo\", \"mesmo\", \"bastante\" sebagai adjektiva dan \"quite\" menyesuaikan dengan kata benda: \"Seguem anexos os documentos.\" dan \"Elas mesmas decidiram.\" Dengan artikel, \"proibida\" menyesuaikan: \"É proibida a entrada.\" Kesalahan umum: menulis meia cansada atau membiarkan anexo tunggal. Juga: \"As alunas ficaram bastante cansadas.\""
+ },
+ "regencia-verbal": {
+  "t": "Preposisi wajib pada verba: assistir a, aspirar a",
+  "x": "Beberapa verba berubah makna menurut preposisinya. \"Assistir a\" berarti 'menonton': \"Assisti ao filme ontem à noite.\" \"Aspirar a\" berarti 'bercita-cita', tetapi \"aspirar\" + objek langsung berarti 'menghirup': \"Ele aspira o ar puro.\" \"Preferir\" memakai a, bukan que: \"Prefiro chá a café.\" Rumus: verba + preposisi + pelengkap. Kesalahan umum: menghilangkan preposisi yang wajib, seperti pada obedecer dan agradecer. Juga: \"Todos devem obedecer às regras.\""
+ },
+ "regencia-nominal": {
+  "t": "Preposisi wajib pada nomina: aversão a, ansioso por",
+  "x": "Kata benda dan adjektiva juga menuntut preposisi tetap. Rumus: kata benda atau adjektiva + preposisi + pelengkap. \"Aversão\" memakai a: \"Tenho aversão a multidões.\" \"Ansioso\" memakai por, \"capaz\" memakai de, dan \"grato\" memakai a sebelum orang: \"Estou ansioso por notícias.\" dan \"Ele é capaz de resolver tudo.\" Kesalahan umum: memilih preposisi berdasarkan bahasa Inggris atau kata yang mirip. Juga: \"Ela é responsável pela equipe.\""
+ },
+ "crase-locucoes": {
+  "t": "Crase dalam frasa tetap dan kasus khusus",
+  "x": "Crase (à, às) menggabungkan preposisi a dengan artikel a atau as. Ia juga muncul dalam frasa keterangan feminin: \"à noite\", \"à vista\", \"às pressas\". Tidak ada crase sebelum kata maskulin, verba, atau dalam frasa seperti \"a pé\" dan \"a partir de\". Contoh: \"Ela saiu às pressas.\" dan \"Fomos a pé.\" Kesalahan umum: menandai crase sebelum kata benda maskulin atau infinitif. Juga: \"Vire à direita no semáforo.\" Jangan pernah memakai crase sebelum verba."
+ },
+ "conectivos-adversativos": {
+  "t": "Contudo, entretanto, todavia, no entanto (namun)",
+  "x": "Contudo, todavia, entretanto, no entanto dan porém menandai pertentangan dan merupakan alternatif formal untuk mas. Rumus: klausa + titik koma atau titik + penghubung + koma + klausa: \"O plano é bom; contudo, custa caro.\" Penghubung ini juga bisa berada di dalam klausa di antara koma: \"O diretor, entretanto, aceitou.\" atau \"No entanto, o preço subiu.\" Kesalahan umum: memakai portanto, yang menandai kesimpulan, untuk pertentangan. Juga: \"Estudei muito; todavia, não passei.\""
+ },
+ "conectivos-aditivos-conclusivos": {
+  "t": "Ademais, outrossim, portanto, logo (lagi pula, jadi)",
+  "x": "\"Ademais\" dan \"outrossim\" menambahkan hal lain; \"portanto\" dan \"logo\" memperkenalkan kesimpulan. Rumus: klausa + titik koma + penghubung + koma + klausa. Kesalahan umum adalah memakai \"portanto\" untuk pertentangan, atau menghilangkan koma setelah penghubung; pertentangan membutuhkan \"porém\" atau \"contudo\". Contoh: \"O custo é alto; ademais, o prazo é curto.\" \"Não há provas; logo, ele será absolvido.\" \"É preciso votar o orçamento; outrossim, convém revisar as metas.\" Penghubung ini milik tulisan formal."
+ },
+ "se-reflexivo-valores": {
+  "t": "Fungsi se: refleksif, resiprokal, inheren",
+  "x": "Pronomina \"se\" punya beberapa fungsi. Refleksif: subjek bertindak pada dirinya sendiri, \"Ela se queixou do barulho.\" Resiprokal: subjek jamak, masing-masing bertindak pada yang lain, \"Eles se abraçaram.\" Inheren: verba seperti queixar-se dan arrepender-se selalu memakai pronomina. Rumus: subjek + me/te/se/nos/vos/se + verba, sesuai orang subjek. Kesalahan umum: menghilangkan pronomina atau memakai lhe sebagai gantinya. Contoh lain: \"Nós nos arrependemos da decisão.\""
+ },
+ "futuro-pret-conjectura": {
+  "t": "Kondisional untuk dugaan",
+  "x": "Kondisional dapat menyatakan dugaan tentang masa lampau, seperti seorang narator: \"Seriam umas dez horas quando ele chegou.\" Rumus: kondisional dari ser, ter atau haver + jumlah perkiraan (umas, uns, cerca de). Pembicara memperkirakan, bukan menyatakan fakta, khas gaya sastra. Kesalahan umum: memakai futuro untuk dugaan masa lampau: Serão dez horas menduga saat ini, bukan masa lalu. Contoh lain: \"O carro custaria uns trinta mil reais na época.\" \"O professor teria uns sessenta anos.\""
+ },
+ "futuro-pret-noticia": {
+  "t": "Kondisional dalam berita",
+  "x": "Dalam jurnalisme, kondisional menandai suatu fakta belum terkonfirmasi. Rumus: teria/teriam + partisip, sering dengan \"segundo\" dan sumber. \"O ministro teria renunciado ontem, segundo a imprensa.\" berarti hal itu dilaporkan tetapi belum diverifikasi. Kesalahan umum: memakai untuk fakta yang sudah pasti, padahal preteritum biasa (renunciou) yang benar. Contoh lain: \"Dez pessoas teriam ficado feridas no acidente.\" \"O governo teria adotado novas medidas, mas ainda não confirmou.\""
+ },
+ "mesoclise": {
+  "t": "Mesóclise futuro: far-se-á, dir-lhe-ei",
+  "x": "Mesóclise menaruh pronomina di dalam verba futuro atau kondisional, dalam bahasa Portugis formal dan sastra. Rumus: infinitif + tanda hubung + pronomina + tanda hubung + akhiran (-ei, -á, -emos, -ão). Contoh: dizer + lhe + ei menjadi \"Dir-lhe-ei a verdade amanhã.\" Kesalahan umum: menaruh pronomina setelah verba, seperti direi-lhe, yang tidak diterima norma baku. Contoh lain: \"Far-se-á justiça.\" \"Realizar-se-á a cerimônia na próxima sexta-feira.\" Setelah negasi atau que, pakai \"não lhe direi\"."
+ },
+ "infinitivo-flexionado-estilo": {
+  "t": "Infinitif terkonjugasi atau tidak: pilihan gaya",
+  "x": "Infinitif terkonjugasi memakai akhiran persona (-es, -mos, -em) dan dipakai bila infinitif punya subjek sendiri yang berbeda dari verba utama: \"É importante nós sairmos cedo.\" Rumus: preposisi atau ungkapan impersonal + subjek + infinitif + akhiran. Ia menambah kejelasan dan irama. Kesalahan umum: membiarkannya tak terkonjugasi padahal ada subjek jamak, seperti eles chegar. Contoh lain: \"Eu disse para eles chegarem cedo.\" \"Basta eles quererem para tudo mudar.\""
+ },
+ "subj-imperfeito-polidez": {
+  "t": "Subjungtif imperfeito dalam permintaan sopan",
+  "x": "Untuk permintaan yang sangat sopan, pakai gostaria que, queria que atau seria bom que dengan subjungtif imperfeito, bukan presen: \"Gostaria que o senhor me recebesse amanhã.\" Rumus: gostaria/queria que + subjungtif imperfeito (dari bentuk eles preteritum: falaram, falassem). Ini melunakkan nada dalam konteks formal. Kesalahan umum: memakai indikatif setelah que, seperti queria que você pode. Contoh: \"Queria que você enviasse o relatório até sexta.\" \"Gostaria que as senhoras deixassem os documentos aqui.\""
+ },
+ "subj-futuro-normas": {
+  "t": "Subjungtif futuro dalam hukum dan peraturan",
+  "x": "Hukum dan peraturan memakai subjungtif futuro setelah quem, se, quando atau que, dan futuro indikatif pada hasilnya: \"Quem infringir a norma será punido.\" Rumus: quem/se/quando + subjungtif futuro, lalu futuro indikatif (será, pagará). Kesalahan umum: memakai presen atau imperfeito pada syarat, seperti Quem infringe atau Quem infringisse. Contoh lain: \"Se o candidato faltar à prova, será eliminado.\" \"Quem exceder o limite de velocidade pagará multa.\""
+ },
+ "inversao-enfatica": {
+  "t": "Inversi tegas: raras vezes se viu",
+  "x": "Inversi tegas menaruh keterangan negatif atau pembatas (nunca, jamais, raras vezes, só depois) di depan dan meletakkan verba sebelum subjek. Rumus: keterangan + verba + subjek. Pronomina se tetap sebelum verba. Kesalahan umum: mempertahankan urutan subjek-verba biasa setelah keterangan di depan, sehingga penekanan hilang. Terdengar sastra dan kuat dalam tulisan. Contoh: \"Raras vezes se viu tamanha coragem.\" \"Só depois da meia-noite chegaram os convidados.\" \"Tão grande foi a emoção que ninguém falou.\""
+ },
+ "pseudoclivada": {
+  "t": "Kalimat pseudo-belah: o que ... é ...",
+  "x": "Kalimat pseudo-belah menyusun kalimat dalam dua bagian dan menaruh informasi kunci di akhir. Rumus: o que + klausa + ser + fokus. \"O que me preocupa é o prazo.\" Fokus juga bisa dibuka dengan quem atau onde. Kesalahan umum: menghilangkan ser, seperti O que me preocupa o prazo. Bila verba sebelum ser memerlukan preposisi, preposisi itu kembali sebelum fokus. Contoh: \"Quem ganhou o prêmio foi minha irmã.\" \"O que a gente precisa é de mais tempo.\""
+ },
+ "nominalizacao": {
+  "t": "Nominalisasi: verba atau adjektiva menjadi kata benda",
+  "x": "Nominalisasi mengubah verba atau adjektiva menjadi kata benda, sehingga teks lebih padat dan impersonal. Rumus: artikel + kata benda (-ção, -mento, -dade) + de + objek. Kesalahan umum: mempertahankan verba atau adjektiva setelah artikel, bukan memakai kata benda. Contoh: \"A aprovação da lei dividiu o país.\" \"A construção do prédio durou dois anos.\" \"A simplicidade do projeto surpreendeu todos os professores.\" Pakai dalam berita dan laporan untuk menggantikan seluruh klausa dengan satu frasa nominal."
+ },
+ "formacao-palavras-erudita": {
+  "t": "Sufiks terpelajar: -dade, -mento, -ção, -ismo",
+  "x": "Sufiks terpelajar membentuk kata benda abstrak dari akar kata: -dade untuk sifat, -mento untuk hasil, -ção untuk tindakan, -ismo untuk doktrin. Rumus: akar + sufiks, dengan sedikit perubahan ejaan. Kesalahan umum: memakai adjektiva, bukan kata benda, setelah artikel, atau mengarang sufiks yang tidak ada. Contoh: \"A liberdade exige responsabilidade.\" \"O crescimento da economia surpreendeu os analistas.\" \"A dedicação do aluno impressionou o professor.\""
+ },
+ "diminutivos-aumentativos": {
+  "t": "Diminutif dan augmentatif: -inho, -zinho, -ão",
+  "x": "Diminutif (-inho, -zinho) menunjukkan kecil atau kasih sayang, dan augmentatif (-ão) menunjukkan ukuran besar atau penekanan. Rumus: kata benda tanpa vokal akhir + -inho; tambahkan -zinho pada kata yang berakhir dengan vokal bertekanan, nasal atau konsonan (pão, pãozinho; flor, florzinha). Kesalahan umum: ejaan salah, seperti berçinho, bukan bercinho. Contoh: \"Moramos numa casinha ao lado do riacho.\" \"Comi um pãozinho quentinho com manteiga.\" \"Na fazenda havia um casarão enorme com vinte quartos.\""
+ },
+ "superlativo-sintetico": {
+  "t": "Superlatif sintetik: belíssimo, fidelíssimo",
+  "x": "Superlatif sintetik menambahkan -íssimo pada adjektiva dan menyesuaikan jenis dan jumlah. Rumus: adjektiva tanpa vokal akhir + -íssimo (belo, belíssima); beberapa akar tak beraturan: fiel, fidelíssimo; antigo, antiquíssimo; pobre, paupérrimo; amável, amabilíssimo. Kesalahan umum: lupa aksen atau akar tak beraturan. Contoh: \"A paisagem era belíssima.\" \"Ele é um amigo fidelíssimo.\" \"O inverno foi friíssimo no sul do país.\""
+ },
+ "ironia-eufemismo": {
+  "t": "Ironi dan eufemisme",
+  "x": "Ironi mengatakan kebalikan dari maksud, sering dengan que + kata positif dalam situasi buruk; eufemisme melunakkan hal tak menyenangkan dengan kata halus. Rumus: ungkapan positif + konteks negatif, atau kata lembut untuk fakta keras (falecer untuk morrer). Kesalahan umum: membacanya secara harfiah, jadi periksa konteksnya. Contoh: \"Que ótimo, perdi o voo!\" \"Meu avô faleceu na semana passada, e sentimos muito.\" \"Os resultados não foram exatamente brilhantes.\""
+ },
+ "ditados-proverbios": {
+  "t": "Peribahasa dan pepatah populer",
+  "x": "Peribahasa (ditado popular) adalah ungkapan tetap yang merangkum kebijaksanaan umum, sering berirama atau berima. Rumus: hafalkan utuh dan jaga kata-katanya persis; pakai untuk menutup argumen dengan humor. Kesalahan umum: mengubah satu kata atau menerjemahkannya harfiah dari bahasa lain. Contoh: \"Água mole em pedra dura, tanto bate até que fura.\" \"Cada macaco no seu galho.\" \"A pressa é inimiga da perfeição.\" Pakai secukupnya dalam tulisan formal."
+ },
+ "variacao-regional": {
+  "t": "Variasi regional: tu dan você, aksen",
+  "x": "Bahasa Portugis Brasil bervariasi menurut wilayah dalam bentuk sapaan, kosakata dan aksen. Você adalah bentuk yang biasa, tu sering dipakai di Selatan dan sebagian Utara dan Timur Laut, dan a gente sering menggantikan nós. Kata juga berubah: mandioca, macaxeira, aipim. Kesalahan umum: menyebut satu bentuk regional salah, atau meniru-nya dalam tulisan formal. Contoh: \"No Sul muita gente diz tu, mas no resto do país se diz você.\" \"No Nordeste, muita gente chama a mandioca de macaxeira.\" \"O sotaque dos cariocas é bem diferente do sotaque dos gaúchos.\""
+ },
+ "polidez-indireta": {
+  "t": "Kesopanan tidak langsung: poderia, será que",
+  "x": "Kesopanan tidak langsung melunakkan permintaan dan penolakan dengan kondisional, subjungtif imperfeito atau pertanyaan tidak langsung. Rumus: poderia / saberia / gostaria de + infinitif, atau será que + klausa. Kesalahan umum: memakai presen polos atau imperatif kepada orang asing, yang terdengar kasar. Contoh: \"Você poderia me ajudar com este relatório?\" \"Será que você poderia me emprestar o carro hoje?\" \"Eu agradeceria muito se você pudesse enviar o arquivo hoje.\""
+ },
+ "colocacoes-verbos-leves": {
+  "t": "Kolokasi dan verba ringan: tomar uma decisão",
+  "x": "Verba ringan bergabung dengan kata benda membentuk kolokasi tetap, dan setiap kata benda memilih verbanya sendiri. Rumus: tomar + decisão, banho; fazer + pergunta, pausa; levar + susto; prestar + atenção; dar + palestra. Kesalahan umum: meniru verba bahasa Inggris, misalnya fazer untuk keputusan. Contoh: \"Ele tomou uma decisão difícil ontem à noite.\" \"A aluna fez uma pergunta ao professor.\" \"Os meninos tomaram um banho de mar ao amanhecer.\""
+ },
+ "aposto-parentetico": {
+  "t": "Aposisi dan klausa sisipan",
+  "x": "Aposisi atau klausa sisipan menambah informasi tambahan dan diapit koma di kedua sisi; kalimat utama harus tetap utuh tanpanya. Rumus: kata benda, aposisi atau klausa que, verba. Kesalahan umum: hanya memakai satu koma, atau memberi koma di sekitar klausa restriktif. Contoh: \"Maria, a diretora, chegou cedo.\" \"Meu irmão, que mora em Curitiba, visita a gente no Natal.\" \"Belo Horizonte, a capital de Minas Gerais, fica nas montanhas.\""
+ },
+ "numeros-romanos-grandes": {
+  "t": "Angka Romawi dan bilangan besar",
+  "x": "Angka Romawi dibaca sebagai bilangan tingkat sampai X (raja, paus, abad) dan sebagai bilangan pokok mulai XI: \"Dom Pedro II\" dibaca 'segundo', \"século V\" dibaca 'quinto', tetapi \"século XXI\" dibaca 'vinte e um'. Bilangan besar memakai titik, dan \"milhão\" atau \"bilhão\" memakai \"de\" sebelum kata benda. Rumus: bilangan pokok + milhões/bilhões + de + kata benda. Kesalahan umum: membaca \"Pedro II\" sebagai 'dois', atau menghilangkan \"de\" pada \"dois milhões de pessoas\". Contoh: \"O século XXI começou em 2001.\""
+ },
+ "posicionamento-hedging": {
+  "t": "Pelunakan: ao que tudo indica, talvez",
+  "x": "Untuk menyatakan pendapat dengan hati-hati, pakai frasa pelunak tetap dan modus yang tepat: \"Ao que tudo indica, a economia vai melhorar\" atau \"Ao que parece, ele já saiu\". Ungkapan keraguan seperti \"talvez\" dan \"é possível que\" memerlukan subjungtif. Rumus: talvez / é possível que + subjungtif; ao que tudo indica + indikatif. Kesalahan umum: memakai indikatif setelah \"talvez\", atau membuat verba jamak pada \"ao que tudo indica\". Contoh: \"Talvez ele venha à reunião amanhã.\""
+ },
+ "carta-formal": {
+  "t": "Surat formal dan e-mail profesional",
+  "x": "Surat formal dibuka dengan \"Prezado senhor,\" atau \"Prezada senhora,\", menyebut tujuan dengan \"Venho informar que...\" atau \"Escrevo para confirmar...\", dan ditutup dengan \"Atenciosamente,\". Permintaan memakai subjungtif setelah \"solicito que\" dan \"peço que\": \"Solicito que o senhor envie o documento.\" Rumus: solicito / peço que + subjungtif. Kesalahan umum: memakai indikatif (\"peço que envia\") atau \"você\" informal dengan \"pra\". Contoh: \"Agradeço a atenção dispensada ao meu pedido.\""
+ },
+ "estilo-jornalistico": {
+  "t": "Gaya jurnalistik: segundo fontes",
+  "x": "Bahasa Portugis berita mengaitkan informasi dengan \"segundo\", \"de acordo com\" dan \"fontes ligadas ao caso\", dan memakai kondisional untuk fakta yang belum terkonfirmasi: \"O ministro teria deixado o cargo.\" Rumus: segundo / de acordo com + sumber, dan teria + partisip untuk berita yang belum diverifikasi. Pernyataan yang dilaporkan mengikuti \"afirmou que\". Kesalahan umum: menyatakan fakta belum terkonfirmasi dengan indikatif, atau menulis \"de acordo a\". Contoh: \"Segundo fontes do governo, o acordo está próximo.\""
+ },
+ "subj-custe-o-que-custar": {
+  "t": "Subjungtif tetap: custe o que custar",
+  "x": "Beberapa frasa tetap mengulang verba dalam subjungtif untuk berarti 'apa pun yang terjadi': \"Custe o que custar, vou terminar o curso.\" Polanya imperatif-subjungtif + \"o que\" + subjungtif futuro dari verba yang sama: \"Aconteça o que acontecer\", \"Haja o que houver\", \"Doa a quem doer\". Kesalahan umum: memakai indikatif presen (\"custe o que custa\") atau mengganti verba di bagian kedua. Contoh: \"Seja quem for, ninguém entra sem convite.\""
+ },
+ "subj-reduplicado": {
+  "t": "Subjungtif berulang: faça chuva ou faça sol",
+  "x": "Untuk mengatakan 'entah ... atau', ulangi subjungtif presen di kedua sisi \"ou\" atau \"quer... quer\": \"Faça chuva ou faça sol, o jogo acontece.\" Rumus: subjungtif + ou (não) + subjungtif yang sama, atau \"quer\" + subjungtif, \"quer\" + subjungtif. Kesalahan umum: memakai indikatif (\"faz chuva ou faz sol\") atau memakai \"e\" sebagai ganti \"ou\". Contoh: \"Quer chova, quer faça sol, a festa será ao ar livre.\" dan \"Gostem ou não, os alunos farão a prova.\""
+ },
+ "gerundio-complemento": {
+  "t": "Gerundio pada objek: vi o menino brincando",
+  "x": "Setelah verba persepsi (ver, ouvir, encontrar, flagrar), gerundio dapat mengikuti objek untuk menunjukkan apa yang sedang dilakukan orang itu saat itu: \"Vi o menino brincando no jardim.\" Rumus: verba persepsi + objek + gerundio. Gerundio menggambarkan objek, bukan pembicara. Kesalahan umum: memakai verba finit (\"vi o menino brincou\") atau partisip (\"brincado\"). Contoh: \"Ouvi a vizinha cantando uma canção antiga.\" dan \"Encontrei meu irmão dormindo no sofá.\""
+ },
+ "posposicao-sujeito": {
+  "t": "Subjek setelah verba dan fokus",
+  "x": "Dalam narasi, subjek dapat mengikuti verba untuk menonjolkan informasi baru: \"Chegou o momento de decidir.\" Ini umum pada verba kedatangan, kemunculan dan keberadaan (chegar, surgir, entrar, nascer, passar). Verba tetap menyesuaikan dengan subjek, bahkan setelahnya: \"Surgiram novas dúvidas.\" Rumus: verba + subjek, dengan kesesuaian tetap. Kesalahan umum: membiarkan verba tunggal sebelum subjek jamak (\"Surgiu novas dúvidas\"). Contoh: \"Entraram na sala dois homens de terno.\""
+ },
+ "elipse-zeugma": {
+  "t": "Elipsis dan zeugma",
+  "x": "Elipsis dan zeugma menghilangkan verba atau kata yang sudah disebut sebelumnya, dan koma menandai celahnya: \"Ele pediu um café; ela, um chá.\" Rumus: klausa pertama lengkap; klausa kedua = subjek + koma + pelengkap baru. Kata yang dihilangkan tetap menentukan kesesuaian, jadi artikel dan adjektiva harus cocok: \"Ana comprou o vestido verde; Paula, a saia verde.\" Kesalahan umum: mengulang verba, atau lupa koma. Contoh: \"Eu sou de Minas; ela, da Bahia.\""
+ },
+ "figuras-linguagem": {
+  "t": "Metafora, metonimia dan majas",
+  "x": "Majas memakai kata melampaui makna harfiahnya. Metafora menyamakan dua hal: \"O tempo é um rio que nunca volta.\" Metonimia mengganti nama dengan nama terkait (pengarang untuk karya, tempat untuk orang): \"Li Machado de Assis o verão inteiro.\" Personifikasi memberi benda tindakan manusia: \"O vento sussurrava.\" Kesesuaian mengikuti kata benda harfiah: \"O Palácio do Planalto anunciou novas medidas.\" Kesalahan umum: membaca majas secara harfiah atau menyesuaikan verba dengan orang di balik tempat itu."
  }
 }
