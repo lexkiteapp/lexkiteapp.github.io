@@ -709,226 +709,226 @@
  },
  "si-variantes-hypothese": {
   "t": "Bedingungen ohne si",
-  "x": "Außer mit \"si\" lässt sich eine Bedingung ausdrücken mit \"en cas de\" plus Nomen, \"sauf si\" plus Indikativ, \"pour peu que\" und \"à condition que\" plus Subjonctif oder \"dans l'hypothèse où\" und \"au cas où\" plus Conditionnel: \"Au cas où il pleuvrait, prenez un parapluie\"."
+  "x": "Neben \"si\" lässt sich eine Bedingung ausdrücken mit \"en cas de\" plus Nomen, \"sauf si\" plus Indikativ ('es sei denn'), \"pour peu que\" und \"à condition que\" plus Subjonctif oder \"dans l'hypothèse où\" und \"au cas où\" plus Konditional ('für den Fall'). Fehler: Subjonctif nach \"sauf si\"; sage \"sauf si tu viens\", nicht 'sauf si tu viennes'. Tipp: \"à condition de\" plus Infinitiv passt, wenn beide Sätze dasselbe Subjekt haben. Beispiele: \"Au cas où il pleuvrait, prenez un parapluie\", \"En cas de doute, appelez-moi\", \"Je viendrai à condition de finir tôt\"."
  },
  "passe-simple-reconnaissance": {
   "t": "Das Passé simple in Erzählungen",
-  "x": "Das \"passé simple\" erzählt abgeschlossene Ereignisse in Romanen, Geschichtsschreibung und Märchen; mündlich ersetzt es das \"passé composé\". Lerne die häufigen Formen erkennen: \"il fut\" (être), \"il eut\" (avoir), \"il fit\" (faire), \"il vit\" (voir), \"ils vinrent\" (venir), \"il entra\" (entrer)."
+  "x": "Das \"passé simple\" erzählt abgeschlossene Ereignisse in Romanen, Geschichtsbüchern und Märchen; in der Rede ersetzt es das \"passé composé\". Man muss es vor allem erkennen, besonders in der dritten Person: \"il fut\" (être), \"il eut\" (avoir), \"il fit\" (faire), \"il vit\" (voir), \"ils vinrent\" (venir), \"il entra\" (entrer). Verben auf -er bekommen \"-a\" und \"-èrent\"; viele andere \"-it\" und \"-irent\". Fehler: im Gespräch verwenden; sage \"hier, il est parti\", nicht 'hier, il partit'. Beispiele: \"Il ouvrit la porte\", \"Ils furent surpris\", \"Elle prit son manteau\"."
  },
  "passe-anterieur": {
   "t": "Das Passé antérieur",
-  "x": "Das \"passé antérieur\" (Passé simple von \"avoir\" oder \"être\" plus Partizip Perfekt) bezeichnet eine Handlung, die unmittelbar vor einem Passé simple abgeschlossen ist, nach \"quand\", \"lorsque\", \"dès que\" oder \"aussitôt que\": \"Dès qu'il eut fini, il sortit\". Es gehört zur schriftlichen Erzählung."
+  "x": "Das \"passé antérieur\" (passé simple von \"avoir\" oder \"être\" plus Partizip Perfekt) bezeichnet eine Handlung, die kurz vor einem passé simple abgeschlossen war, nach \"quand\", \"lorsque\", \"dès que\" oder \"aussitôt que\": \"Dès qu'il eut fini, il sortit\". Es gehört in die Schriftsprache; gesprochen sagt man \"dès qu'il a fini\". Mit \"être\" richtet sich das Partizip nach dem Subjekt. Fehler: Mischung mit dem passé composé; sage \"Quand elle fut partie, il pleura\", nicht 'Quand elle fut partie, il a pleuré'. Beispiele: \"Quand elle fut arrivée, il sourit\", \"Aussitôt qu'ils eurent dîné, ils dormirent\"."
  },
  "participe-compose-absolu": {
   "t": "Zusammengesetztes und absolutes Partizip",
-  "x": "\"ayant fait\" und \"étant parti\" zeigen eine Handlung, die vor der Haupthandlung abgeschlossen ist: \"Ayant fini son travail, il est parti\". Ein absoluter Partizipialsatz hat ein eigenes Subjekt: \"La nuit étant tombée, nous sommes rentrés\". Mit \"être\" wird das Partizip angeglichen: \"étant arrivées\"."
+  "x": "\"ayant fait\" und \"étant parti\" zeigen eine Handlung, die vor der Haupthandlung abgeschlossen war: \"Ayant fini son travail, il est parti\". Ein absoluter Satz hat eigenes Subjekt: \"La nuit étant tombée, nous sommes rentrés\". Mit \"être\" Angleichung: \"étant arrivées\"; mit \"avoir\" keine. Fehler: anderes gedachtes Subjekt als im Hauptsatz; sage \"Ayant fini, elle est partie\", nicht 'Ayant fini, la pluie a commencé'. Tipp: Reflexive behalten das Pronomen: \"s'étant levée\". Beispiele: \"Ayant mangé, ils sont sortis\", \"Les invités étant partis, elle a rangé\"."
  },
  "adjectif-verbal-participe": {
   "t": "Verbaladjektiv oder Participe présent",
-  "x": "Das Participe présent ist unveränderlich und behält Verbergänzungen; das Verbaladjektiv wird angeglichen und beschreibt. Die Schreibung kann abweichen: \"fatiguant\" / \"fatigant\", \"provoquant\" / \"provocant\", \"différant\" / \"différent\", \"négligeant\" / \"négligent\". Vergleiche \"des journées fatigantes\" und \"un travail fatiguant tout le monde\"."
+  "x": "Das Partizip Präsens ist unveränderlich und behält seine Ergänzungen; das Verbaladjektiv richtet sich und beschreibt. Die Schreibung kann abweichen: \"fatiguant\" / \"fatigant\", \"provoquant\" / \"provocant\", \"différant\" / \"différent\", \"négligeant\" / \"négligent\". Vergleiche \"des journées fatigantes\" und \"un travail fatiguant tout le monde\". Fehler: das Partizip angleichen; sage \"des enfants fatiguant leurs parents\", nicht 'des enfants fatiguants leurs parents'. Tipp: nur das Adjektiv verträgt \"très\". Beispiele: \"Elle est très fatigante\", \"Ces élèves négligeant leurs devoirs échouent\"."
  },
  "passif-se-voir-se-faire": {
   "t": "Se voir, se faire, se laisser + Infinitiv",
-  "x": "Um ein schwerfälliges Passiv zu vermeiden, nimm \"se voir\", \"se faire\" oder \"se laisser\" plus Infinitiv: \"Il s'est vu refuser l'accès\", \"Elle s'est fait voler son sac\", \"Il s'est laissé convaincre\". In \"s'est fait\" wird das Partizip \"fait\" vor einem Infinitiv nie angeglichen."
+  "x": "Um ein schwerfälliges Passiv zu vermeiden, nimm \"se voir\", \"se faire\" oder \"se laisser\" plus Infinitiv: \"Il s'est vu refuser l'accès\", \"Elle s'est fait voler son sac\", \"Il s'est laissé convaincre\". \"Se faire\" deutet oft ein unerwünschtes Ereignis an, \"se laisser\" ein Nachgeben. In \"s'est fait\" wird das Partizip \"fait\" vor einem Infinitiv nie angeglichen. Fehler: es angleichen; sage \"elle s'est fait voler\", nicht 'elle s'est faite voler'. Beispiele: \"Il s'est fait renvoyer\", \"Elle s'est vu offrir un poste\", \"Ils se sont fait voler leur voiture\"."
  },
  "relatives-prepositions-lequel": {
   "t": "Präposition + lequel",
-  "x": "Nach einer Präposition, die sich auf eine Sache bezieht, steht \"lequel\", \"laquelle\", \"lesquels\" oder \"lesquelles\": \"la table sur laquelle j'écris\". Mit \"à\" und \"de\" verschmelzen sie: \"auquel\", \"duquel\". Nach einer zusammengesetzten Präposition auf \"de\" sagt man \"à côté duquel\", \"au cours de laquelle\"."
+  "x": "Nach einer Präposition, die sich auf eine Sache bezieht, steht \"lequel\", \"laquelle\", \"lesquels\" oder \"lesquelles\": \"la table sur laquelle j'écris\". Mit \"à\" und \"de\" verschmelzen sie: \"auquel\", \"duquel\". Nach einer zusammengesetzten Präposition auf \"de\" sagt man \"à côté duquel\", \"au cours de laquelle\". Nur Maskulin und Plural verschmelzen; \"à laquelle\" bleibt. Fehler: \"que\" nach einer Präposition; sage \"la ville dans laquelle je vis\", nicht 'la ville dans que je vis'. Beispiele: \"le projet auquel je pense\", \"les raisons pour lesquelles il part\", \"le café à côté duquel nous habitons\"."
  },
  "relatif-ce-a-quoi": {
   "t": "Ce à quoi, ce dont, tout ce qui",
-  "x": "Um sich auf einen Gedanken zu beziehen, setze \"ce\" vor das Relativpronomen: \"ce qui\" (Subjekt), \"ce que\" (Objekt), \"ce dont\" (mit \"de\"), \"ce à quoi\" (mit \"à\"), \"ce sur quoi\" (mit \"sur\"). Mit \"tout\" sagst du 'alles': \"tout ce qui brille\", \"tout ce que je sais\"."
+  "x": "Um sich auf eine Idee zu beziehen, setze \"ce\" vor das Relativpronomen: \"ce qui\" (Subjekt), \"ce que\" (Objekt), \"ce dont\" (mit \"de\"), \"ce à quoi\" (mit \"à\"), \"ce sur quoi\" (mit \"sur\"). Mit \"tout\" heißt es 'alles': \"tout ce qui brille\", \"tout ce que je sais\". Diese Formen verweisen nicht auf ein Nomen, sondern auf eine Sache, eine Idee oder einen ganzen Satz. Fehler: \"ce que\", obwohl das Verb \"de\" braucht; sage \"ce dont j'ai besoin\", nicht 'ce que j'ai besoin'. Beispiele: \"Je ne comprends pas ce qui se passe\", \"C'est ce à quoi je rêve\", \"Voilà ce sur quoi nous comptons\"."
  },
  "mise-en-relief-ce-qui": {
   "t": "Ce qui ... c'est",
-  "x": "Um ein Element hervorzuheben, teile den Satz: \"Ce qui me plaît, c'est le calme\", \"Ce que je veux, c'est dormir\", \"Ce dont j'ai peur, c'est l'échec\". Vor einem Nebensatz steht \"c'est que\", nach einem Gefühlsausdruck oft mit Subjonctif: \"Ce qui m'étonne, c'est qu'il soit venu\"."
+  "x": "Um ein Element hervorzuheben, teile den Satz: \"Ce qui me plaît, c'est le calme\", \"Ce que je veux, c'est dormir\", \"Ce dont j'ai peur, c'est l'échec\". Vor einem Nebensatz steht \"c'est que\", oft mit Subjonctif nach einem Ausdruck des Gefühls: \"Ce qui m'étonne, c'est qu'il soit venu\". Das Relativwort entspricht seiner Funktion: \"qui\" ist Subjekt, \"que\" Objekt, \"dont\" gehört zu \"de\". Fehler: \"qui\" für ein Objekt; sage \"Ce que je veux, c'est dormir\", nicht 'Ce qui je veux, c'est dormir'. Beispiele: \"Ce qui compte, c'est la santé\", \"Ce que j'aime, c'est voyager\"."
  },
  "detachement-reprise": {
   "t": "Herausstellung mit Wiederaufnahmepronomen",
-  "x": "Gesprochenes und lebhaftes Französisch zieht oft ein Element an den Anfang oder ans Ende und nimmt es mit einem Pronomen auf: \"Ce film, je l'ai adoré\", \"Les risques, nous les connaissons\", \"Elle est géniale, ton idée\". Bei \"à\" nimm \"y\" oder \"lui\"; bei \"de\" nimm \"en\": \"Des soucis, j'en ai\"."
+  "x": "Das lebendige gesprochene Französisch stellt ein Element an den Anfang oder ans Ende und wiederholt es mit einem Pronomen: \"Ce film, je l'ai adoré\", \"Les risques, nous les connaissons\", \"Elle est géniale, ton idée\". Mit \"à\" nimm \"y\" oder \"lui\"; mit \"de\" nimm \"en\": \"Des soucis, j'en ai\". \"lui\" gilt für Personen, \"y\" für Sachen. Fehler: das wiederaufnehmende Pronomen vergessen; sage \"Ce film, je l'ai vu\", nicht 'Ce film, j'ai vu'. Tipp: Ein Komma markiert beim Schreiben die Pause. Beispiele: \"Ta sœur, je lui téléphone demain\", \"À ce projet, j'y pense\", \"De ce problème, nous en parlerons\"."
  },
  "inversion-stylistique": {
   "t": "Stilistische Inversion",
-  "x": "In gepflegter Schriftsprache kann ein Nomen als Subjekt nach \"que\" oder \"où\" hinter dem Verb stehen (\"le livre qu'a écrit mon père\", \"la ville où est né Victor Hugo\") sowie in Redebegleitsätzen: \"« Non », répondit le directeur\". Ein Pronomen als Subjekt wird dort mit Bindestrich angehängt: \"dit-il\"."
+  "x": "In gepflegter Schriftsprache kann ein Nomen als Subjekt nach \"que\" oder \"où\" hinter dem Verb stehen (\"le livre qu'a écrit mon père\", \"la ville où est né Victor Hugo\") sowie in Redeeinleitungen: \"« Non », répondit le directeur\". Ein Pronomen als Subjekt bekommt dort einen Bindestrich: \"dit-il\". Fehler: ein Pronomen nach \"que\" invertieren; sage \"le livre que j'ai lu\", nicht 'le livre qu'ai lu je'. Tipp: Endet das Verb auf einen Vokal, steht \"-t-\": \"a-t-il dit\", \"répondit-elle\". Beispiele: \"« Merci », dit-elle\", \"Voici la maison où vivait ma grand-mère\", \"la chanson que chante Marie\"."
  },
  "ne-seul-litteraire": {
   "t": "Ne ohne pas",
-  "x": "In gepflegtem Französisch kann \"ne\" allein \"oser\", \"cesser\", \"pouvoir\" und \"savoir\" vor einem Infinitiv verneinen: \"Je n'ose le croire\", \"Il ne cesse de pleuvoir\", \"Je ne saurais vous le dire\". Im Alltag würdest du \"pas\" hinzufügen."
+  "x": "In gepflegtem Französisch kann \"ne\" allein \"oser\", \"cesser\", \"pouvoir\" und \"savoir\" vor einem Infinitiv verneinen: \"Je n'ose le croire\", \"Il ne cesse de pleuvoir\", \"Je ne saurais vous le dire\". In der Alltagssprache käme \"pas\" hinzu. Der Konditional von \"savoir\" bedeutet oft 'ich kann nicht'. Fehler: \"ne\" allein mit anderen Verben; sage \"Je ne mange pas\", nicht 'Je ne mange'. Tipp: \"ne\" allein hat sich auch in einigen festen Wendungen erhalten, etwa \"si je ne me trompe\". Beispiele: \"Il n'ose parler\", \"Je ne puis venir\", \"Elle ne cesse de rire\"."
  },
  "negation-restrictive-ne-que": {
   "t": "Ne ... que, ne ... guère",
-  "x": "\"ne ... que\" bedeutet 'nur' und umschließt das Verb, wobei \"que\" vor dem eingeschränkten Element steht: \"Je n'ai que dix euros\". \"ne ... guère\" bedeutet 'kaum' und \"ne ... point\" ist ein literarisches 'nicht'. Nach \"ne ... que\" werden Artikel nicht zu \"de\": \"Il ne boit que de l'eau\"."
+  "x": "\"ne ... que\" bedeutet 'nur' und umschließt das Verb; \"que\" steht vor dem eingeschränkten Element: \"Je n'ai que dix euros\". \"ne ... guère\" heißt 'kaum', \"ne ... point\" ist ein literarisches 'nicht'. Nach \"ne ... que\" werden Artikel nicht zu \"de\": \"Il ne boit que de l'eau\". Nach einer echten Verneinung schon: \"Il ne boit pas d'eau\". Fehler: \"de\" nach \"que\"; sage \"Je n'ai que des amis\", nicht 'Je n'ai que d'amis'. Tipp: \"seulement\" ist das alltägliche Synonym. Beispiele: \"Il ne reste que du pain\", \"Nous n'avons guère le temps\", \"Elle ne lit que des romans\"."
  },
  "adjectif-sens-position": {
   "t": "Die Stellung ändert die Bedeutung",
-  "x": "Manche Adjektive ändern je nach Stellung ihre Bedeutung. \"un grand homme\" ist ein bedeutender Mann, \"un homme grand\" ein großgewachsener. \"mon ancien patron\" ist mein ehemaliger Chef, \"un meuble ancien\" ein antikes Möbelstück. Vergleiche auch \"ma propre chambre\" (eigen) und \"ma chambre propre\" (sauber), \"un pauvre enfant\" (bedauernswert) und \"un enfant pauvre\" (mittellos)."
+  "x": "Manche Adjektive ändern ihre Bedeutung je nach Stellung. \"un grand homme\" ist ein großer Mann im Sinne von bedeutend, \"un homme grand\" ein großgewachsener. \"mon ancien patron\" ist mein früherer Chef, \"un meuble ancien\" ein antikes Möbel. Vgl. auch \"ma propre chambre\" (eigen) und \"ma chambre propre\" (sauber), \"un pauvre enfant\" (bedauernswert) und \"un enfant pauvre\" (mittellos). Vor dem Nomen ist der Sinn oft übertragen, danach wörtlich. Fehler: sage \"une chambre propre\" für 'ein sauberes Zimmer', nicht 'une propre chambre'. Beispiele: \"un cher ami\", \"une robe chère\", \"un seul homme\"."
  },
  "articles-omission": {
   "t": "Artikel weglassen",
-  "x": "Kein Artikel steht nach \"en\" (\"en avion\"), nach \"sans\" und \"avec\" bei abstrakten Nomen (\"sans peine\", \"avec soin\"), vor Berufen nach \"être\" oder \"devenir\" (\"Elle est médecin\") und oft in Aufzählungen, Sprichwörtern und Titeln: \"Pierre qui roule n'amasse pas mousse\"."
+  "x": "Kein Artikel steht nach \"en\" (\"en avion\"), nach \"sans\" und \"avec\" bei abstrakten Nomen (\"sans peine\", \"avec soin\"), vor einem Beruf nach \"être\" oder \"devenir\" (\"Elle est médecin\") und oft in Aufzählungen, Sprichwörtern und Titeln: \"Pierre qui roule n'amasse pas mousse\". Fehler: \"un\" vor einem bloßen Beruf; sage \"Il est professeur\", nicht 'Il est un professeur'. Tipp: Mit \"c'est\" kehrt der Artikel zurück: \"C'est un médecin\". Beispiele: \"Nous voyageons en train\", \"Elle répond sans hésitation\", \"Il devient ingénieur\"."
  },
  "indefinis-n-importe": {
   "t": "N'importe qui, quoi, où, quand, comment",
-  "x": "\"n'importe\" plus Fragewort bedeutet 'irgend- ..., egal ...': \"n'importe qui\" (irgendwer), \"n'importe quoi\" (irgendetwas oder Unsinn), \"n'importe où\", \"n'importe quand\", \"n'importe comment\" (achtlos). \"n'importe quel\" richtet sich nach seinem Nomen: \"n'importe quelle heure\"."
+  "x": "\"n'importe\" plus Fragewort bedeutet 'irgendein ... gleich welcher': \"n'importe qui\" ('irgendjemand'), \"n'importe quoi\" ('irgendetwas', in der Rede auch 'Unsinn'), \"n'importe où\", \"n'importe quand\", \"n'importe comment\" ('nachlässig'). Vor einem Nomen steht \"n'importe quel\", das sich angleicht: \"n'importe quelle heure\". Fehler: ein bloßes Fragewort für 'irgendein'; sage \"je viens n'importe quand\", nicht 'je viens quand'. Tipp: \"n'importe lequel\" für eine Auswahl. Beispiele: \"n'importe qui peut venir\", \"Ne dis pas n'importe quoi\", \"n'importe quelle heure\"."
  },
  "pronoms-indefinis-quiconque": {
   "t": "Quiconque, nul, autrui",
-  "x": "Gepflegte Schriftsprache nutzt \"quiconque\" (wer auch immer), \"nul ... ne\" (niemand) und \"autrui\" (die anderen, meist nach Präposition): \"Quiconque ment sera puni\", \"Nul n'est censé ignorer la loi\", \"le respect d'autrui\". \"chacun\" bedeutet jeder Einzelne, \"certains\" manche Leute."
+  "x": "Gepflegtes Schreiben nutzt \"quiconque\" ('wer auch immer', 'jeder, der'), \"nul ... ne\" ('niemand') und \"autrui\" ('die anderen', meist nach einer Präposition): \"Quiconque ment sera puni\", \"Nul n'est censé ignorer la loi\", \"le respect d'autrui\". \"chacun\" heißt 'jeder einzelne' und \"certains\" 'manche'. Fehler: \"pas\" zu \"nul ... ne\" hinzufügen; sage \"Nul ne le sait\", nicht 'nul ne le sait pas'. Tipp: \"quiconque\" braucht kein Bezugswort, das Verb steht im Maskulin Singular; \"chacun\" passt zu \"son\" oder \"sa\". Beispiele: \"Quiconque ment sera puni\", \"le respect d'autrui\", \"chacun prend son livre\"."
  },
  "articulateurs-argumentation": {
   "t": "Eine Argumentation gliedern",
-  "x": "Ordne Gedanken mit Konnektoren: \"d'abord\", \"ensuite\", \"enfin\" für die Reihenfolge; \"d'une part ... d'autre part\" für zwei Seiten; \"en outre\" und \"de plus\" zum Ergänzen; \"en revanche\" für einen Gegensatz; \"par conséquent\" für eine Folge; \"en somme\" zum Abschluss."
+  "x": "Ordne Ideen mit Konnektoren: \"d'abord\", \"ensuite\", \"enfin\" für die Reihenfolge; \"d'une part ... d'autre part\" für zwei Seiten; \"en outre\" und \"de plus\" zum Hinzufügen; \"en revanche\" für den Gegensatz; \"par conséquent\" für die Folge; \"en somme\" zum Schluss. Fehler: eine Aufzählung beginnen und nie beenden; nach \"d'abord\" folgen \"ensuite\" und \"enfin\", und kombiniere \"d'une part\" mit \"d'autre part\". Tipp: Setze den Konnektor an den Satzanfang, gefolgt von einem Komma. Beispiele: \"D'abord, il faut lire\", \"En revanche, le prix est élevé\", \"Par conséquent, nous partons\"."
  },
  "lettre-formelle": {
   "t": "Formelle Briefe",
-  "x": "Ein formeller Brief beginnt mit \"Madame, Monsieur,\" und verwendet \"vous\". Typische Bitten: \"Je vous prie de bien vouloir ...\", \"Je vous serais reconnaissant de ...\". Anlagen: \"Veuillez trouver ci-joint ...\". Er endet mit einer festen Grußformel wie \"Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées\"."
+  "x": "Ein formeller Brief beginnt mit \"Madame, Monsieur,\" und verwendet \"vous\". Bitten: \"Je vous prie de bien vouloir ...\", \"Je vous serais reconnaissant de ...\". Anlagen: \"Veuillez trouver ci-joint ...\". Er endet mit einer festen Formel wie \"Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées\". Fehler: ein kurzer Schluss nach englischer Art; verwende die volle Formel, nicht 'Sincèrement'. Tipp: \"ci-joint\" gleicht sich nach einem Nomen an: \"la pièce ci-jointe\". Beispiele: \"Je vous prie de bien vouloir m'envoyer un devis\", \"Veuillez trouver ci-joint mon CV\"."
  },
  "registre-courant-soutenu": {
   "t": "Alltags- und gehobenes Register",
-  "x": "Formelles Französisch wählt andere Wörter und Strukturen: \"demeurer\" für \"habiter\", \"solliciter\" für \"demander\", \"nous vous prions de patienter\" für \"attendez\", \"toutefois\" für \"mais\", Inversion in Fragen: \"Souhaitez-vous un reçu ?\". Passe das Register der Situation an."
+  "x": "Gehobenes Französisch wählt andere Wörter und Strukturen: \"demeurer\" statt \"habiter\", \"solliciter\" statt \"demander\", \"nous vous prions de patienter\" statt \"attendez\", \"toutefois\" statt \"mais\", Inversion in Fragen: \"Souhaitez-vous un reçu ?\". Fehler: Register in einem Text mischen; sage bei einer Bank oder in einem Bewerbungsbrief \"Souhaitez-vous un reçu ?\", nicht 'Tu veux un reçu ?'. Tipp: Formelles Schreiben behält \"vous\" und meidet Umgangssprache. Beispiele: \"Je sollicite un rendez-vous\", \"Toutefois, il reste un doute\", \"Nous vous prions de patienter\"."
  },
  "euphonie": {
   "t": "L'on, -t- und Elision",
-  "x": "Französisch vermeidet aufeinanderprallende Laute. Füge \"-t-\" ein, wenn ein auf Vokal endendes Verb vor \"il\", \"elle\" oder \"on\" steht: \"Va-t-il venir ?\". Im gepflegten Stil schreibt man \"l'on\" nach \"que\", \"si\" oder \"et\". \"ma\", \"ta\", \"sa\" werden vor Vokal zu \"mon\", \"ton\", \"son\": \"mon amie\"."
+  "x": "Das Französische meidet Missklang. Füge \"-t-\" ein, wenn ein Verb auf Vokal vor \"il\", \"elle\" oder \"on\" steht: \"Va-t-il venir ?\". Schreibe in gepflegtem Stil \"l'on\" nach \"que\", \"si\" oder \"et\". \"ma\", \"ta\", \"sa\" werden vor Vokal zu \"mon\", \"ton\", \"son\": \"mon amie\". Fehler: Verb und Pronomen ohne Einschub verbinden; sage \"Va-t-il venir ?\", nicht 'Va-il venir ?'. Tipp: Das \"-t-\" ist nur eine Schreibbrücke zwischen zwei Bindestrichen, nicht Teil des Verbs, und \"l'on\" ist nur \"on\" nach einem Vokal, also optional. Beispiele: \"Parle-t-elle français ?\", \"si l'on veut\", \"mon amie\"."
  },
  "concession-quoique-malgre": {
   "t": "Quoique, malgré, en dépit de",
-  "x": "\"quoique\" und \"bien que\" verlangen den Subjonctif: \"Quoiqu'il soit tard\". \"malgré\" und \"en dépit de\" stehen mit einem Nomen: \"malgré la pluie\". \"tandis que\" und \"alors que\" stehen mit Indikativ und stellen zwei Tatsachen gegenüber: \"Il dort tandis que je travaille\"."
+  "x": "\"quoique\" und \"bien que\" verlangen den Subjonctif: \"Quoiqu'il soit tard\". \"malgré\" und \"en dépit de\" verlangen ein Nomen: \"malgré la pluie\". \"tandis que\" und \"alors que\" verlangen den Indikativ und kontrastieren zwei Fakten: \"Il dort tandis que je travaille\". Fehler: ein Satz nach \"malgré\"; sage \"malgré la pluie\", nicht 'malgré il pleut'. Tipp: \"quoique\" ist ein Wort und elidiert vor \"il\", \"elle\", \"on\", \"un\"; \"quoi que\" in zwei Wörtern heißt 'was auch immer' (auch Subjonctif). Beispiele: \"Bien qu'il soit fatigué, il travaille\", \"en dépit de la fatigue\", \"Il dort tandis que je travaille\"."
  },
  "but-cause-gerundif-participe": {
   "t": "Gérondif und Partizip für Grund und Art",
-  "x": "Das Gérondif, \"en\" plus Participe présent, hat dasselbe Subjekt wie das Hauptverb und drückt Zeit, Art oder Bedingung aus: \"En lisant, on apprend\". Das Partizip allein gibt oft einen Grund an: \"Sachant qu'il pleuvrait, j'ai pris un parapluie\". \"tout en\" bezeichnet zwei gleichzeitige oder gegensätzliche Handlungen."
+  "x": "Das Gérondif \"en\" plus Partizip Präsens teilt das Subjekt des Hauptverbs und drückt Zeit, Art und Weise oder Bedingung aus: \"En lisant, on apprend\". Das Partizip allein gibt oft einen Grund an: \"Sachant qu'il pleuvrait, j'ai pris un parapluie\". \"tout en\" markiert zwei gleichzeitige oder gegensätzliche Handlungen. Fehler: \"en\" mit einem Infinitiv; sage \"en lisant\", nicht 'en lire'. Das Gérondif ändert nie seine Form, und nur drei Verben sind unregelmäßig: \"étant\", \"ayant\", \"sachant\". Beispiele: \"En lisant, on apprend\", \"Il chante tout en cuisinant\", \"Ayant fini, elle est partie\"."
  },
  "proportion-plus-moins": {
   "t": "Plus ... plus, d'autant plus que",
-  "x": "Für proportionale Veränderungen stehen \"plus\", \"moins\" oder \"mieux\" am Anfang beider Satzteile ohne \"que\": \"Plus on lit, plus on comprend\". \"d'autant plus ... que\" bedeutet 'umso mehr, als': \"Je suis d'autant plus content que je ne m'y attendais pas\"."
+  "x": "Für eine proportionale Veränderung stelle \"plus\", \"moins\" oder \"mieux\" an den Anfang beider Sätze ohne \"que\": \"Plus on lit, plus on comprend\". \"d'autant plus ... que\" bedeutet 'umso mehr, als': \"Je suis d'autant plus content que je ne m'y attendais pas\". Fehler: das englische 'the more ... the more' mit Artikel nachbilden; sage \"plus on lit, plus on comprend\", nicht 'le plus on lit, le plus on comprend'. Tipp: \"d'autant moins ... que\" liefert das Gegenteil, 'umso weniger'. Beispiele: \"Plus on s'entraîne, mieux on joue\", \"d'autant plus que\"."
  },
  "hypotheses-discours-indirect": {
   "t": "Nuancierte indirekte Rede",
-  "x": "Wähle das Redeverb, um eine Haltung zu zeigen: \"annoncer\" (ankündigen), \"prétendre\" (behaupten, mit Zweifel), \"soutenir\" (vertreten), \"reconnaître\" (zugeben). Nach bejahtem Verb steht der Indikativ; ein verneintes Meinungsverb oder \"nier\" verlangt oft den Subjonctif: \"Il nie qu'il soit coupable\". Ein Redeverb in der Vergangenheit verschiebt die Zeiten."
+  "x": "Das Einleitungsverb zeigt die Haltung: \"annoncer\" ('ankündigen'), \"prétendre\" ('behaupten', mit Zweifel), \"soutenir\" ('beteuern'), \"reconnaître\" ('zugeben'). Nach einem bejahten Verb steht der Indikativ; ein verneintes Verb der Meinung oder \"nier\" oft Subjonctif: \"Il nie qu'il soit coupable\". Steht das Einleitungsverb in der Vergangenheit: Präsens wird imparfait, Futur Konditional. Fehler: \"prétendre\" als 'vorgeben' lesen; es heißt 'behaupten'; 'vorgeben' ist \"faire semblant\". Beispiele: \"Il annonce son départ\", \"Elle prétend tout savoir\", \"Il reconnaît son erreur\"."
  },
  "passe-simple-subjonctif-imparfait": {
   "t": "Subjonctif imparfait und plus-que-parfait",
-  "x": "Klassische Prosa nutzt den Subjonctif imparfait (\"qu'il parlât\", \"qu'on entendît\") und den Subjonctif plus-que-parfait (\"qu'il eût parlé\", \"qu'elle fût venue\"). Der Zirkumflex unterscheidet \"il eût\" und \"il fût\" vom Passé simple \"il eut\", \"il fut\". Lerne, sie zu lesen."
+  "x": "Klassische Prosa nutzt den Subjonctif imparfait (\"qu'il parlât\", \"qu'on entendît\") und den Subjonctif plus-que-parfait (\"qu'il eût parlé\", \"qu'elle fût venue\"). Der Zirkumflex unterscheidet \"il eût\" und \"il fût\" vom passé simple \"il eut\", \"il fut\". Fehler: den Zirkumflex weglassen; sage \"il eût fini\", nicht 'il eut fini', wenn der Subjonctif gemeint ist. Tipp: Sie folgen einem Hauptverb in der Vergangenheit oder einem Konditional; heute steht stattdessen der Subjonctif présent. Beispiele: \"Il fallait qu'il parlât\", \"Je doutais qu'elle fût venue\", \"bien qu'il eût parlé\"."
  },
  "conditionnel-passe-2e-forme": {
   "t": "Zweite Form des Conditionnel passé",
-  "x": "Literarisches Französisch kann das Conditionnel passé durch eine Form ersetzen, die dem Subjonctif plus-que-parfait gleicht: \"j'eusse aimé\" bedeutet \"j'aurais aimé\", \"il fût venu\" bedeutet \"il serait venu\". Sie kann in beiden Satzteilen stehen: \"S'il eût su, il fût resté\"."
+  "x": "Literarisch kann das Konditional der Vergangenheit durch die Form des Subjonctif plus-que-parfait ersetzt werden: \"j'eusse aimé\" bedeutet \"j'aurais aimé\", \"il fût venu\" bedeutet \"il serait venu\". Auch in beiden Teilen: \"S'il eût su, il fût resté\". Fehler: diese Form im Alltag; dort gilt \"j'aurais aimé\", \"j'eusse aimé\" nur für Lektüre und formelles Schreiben. Tipp: Gebildet aus \"eusse\", \"eût\" oder \"fusse\", \"fût\" plus Partizip; \"S'il eût su\" ersetzt \"S'il avait su\". Beispiele: \"j'eusse aimé voir cela\", \"il fût venu\", \"S'il eût su, il fût resté\"."
  },
  "inversion-hypothese-litteraire": {
   "t": "Inversion für Annahmen",
-  "x": "In gehobenem Französisch kann die Umstellung von Verb und Subjekt 'selbst wenn' ausdrücken: \"fût-il malade\" (selbst wenn er krank wäre), \"dût-il en souffrir\" (selbst wenn er darunter leiden müsste), \"eût-il raison\" (selbst wenn er recht gehabt hätte). Der Hauptsatz folgt, meist im Conditionnel oder Futur."
+  "x": "Gehoben drückt die Inversion von Verb und Subjekt 'selbst wenn' aus: \"fût-il malade\" ('selbst wenn er krank wäre'), \"dût-il en souffrir\" ('selbst wenn er leiden müsste'), \"eût-il raison\" ('selbst wenn er recht gehabt hätte'). Der Hauptsatz steht meist im Konditional oder Futur. Fehler: \"si\" hinzufügen; sage \"fût-il malade\", nicht 'si fût-il malade'. Tipp: Üblich sind nur \"être\", \"devoir\" und \"avoir\", dazu die feste Wendung \"fût-ce\" ('und sei es'). Beispiele: \"Fût-il malade, il viendra\", \"dût-il en souffrir, il partira\", \"fût-ce pour un instant\"."
  },
  "subj-valeurs-hypothese-sans-si": {
   "t": "Annahme und Einräumung ohne si",
-  "x": "\"que\" plus Subjonctif kann \"si\" ersetzen oder Alternativen ausdrücken: \"Qu'il vienne, et je lui dirai tout\", \"Qu'il pleuve ou qu'il vente, nous partirons\". Dagegen leiten \"sans doute que\" und \"peut-être que\" eine Vermutung mit Indikativ oder Conditionnel ein."
+  "x": "\"que\" plus Subjonctif kann \"si\" ersetzen oder Alternativen ausdrücken: \"Qu'il vienne, et je lui dirai tout\", \"Qu'il pleuve ou qu'il vente, nous partirons\". Dagegen leiten \"sans doute que\" und \"peut-être que\" eine Vermutung mit Indikativ oder Konditional ein. Fehler: Subjonctif nach \"peut-être que\"; sage \"peut-être que tu as raison\", nicht 'peut-être que tu aies raison'. Tipp: Der \"que\"-Satz steht an erster Stelle. Beispiele: \"Qu'il vienne, et je lui dirai tout\", \"Qu'il pleuve ou qu'il vente, nous partirons\"."
  },
  "ps-succession-recits": {
   "t": "Passé simple und Imparfait beim Erzählen",
-  "x": "In einer schriftlichen Erzählung schildert das \"imparfait\" die Szene und Gewohnheiten, während das \"passé simple\" die aufeinanderfolgenden Ereignisse nennt, die die Handlung vorantreiben: \"Le soleil brillait ; soudain, un cri retentit\". Bleib bei einer Logik: Hintergrund gegen Vordergrund."
+  "x": "In schriftlicher Erzählung setzt das \"imparfait\" die Szene und beschreibt Gewohnheiten, das \"passé simple\" liefert die aufeinanderfolgenden Ereignisse: \"Le soleil brillait ; soudain, un cri retentit\". Fehler: das passé simple für eine Beschreibung; sage \"Il faisait beau\", nicht 'Il fit beau'. Tipp: Das passé simple steht meist in der dritten Person (\"il parla\", \"ils finirent\"); gesprochen gilt das passé composé. Beispiele: \"Elle ouvrit la porte\", \"Il pleuvait quand elle entra\", \"Le soleil brillait ; soudain, un cri retentit\"."
  },
  "present-historique": {
   "t": "Historisches und erzählendes Präsens",
-  "x": "Das Präsens kann Vergangenes lebendig erzählen, in Geschichtstexten und Geschichten: \"En 1969, un homme marche sur la Lune\". Einmal gewählt, bleib in der Erzählung beim Präsens; ein späteres Ereignis kann im Futur stehen: \"Il ignore qu'il deviendra célèbre\"."
+  "x": "Das historische Präsens setzt Vergangenes ins Präsens, um es lebendig zu machen, in Geschichtsbüchern und Erzählungen: \"En 1969, un homme marche sur la Lune\". Hast du es gewählt, bleibe im Präsens; frühere Ereignisse stehen im \"passé composé\", ein späteres kann im Futur stehen: \"Il ignore qu'il deviendra célèbre\". Fehler: grundloser Zeitenwechsel; sage \"Il entre, il regarde, il sourit\", nicht 'Il entre, il regardait, il sourira'. Tipp: Es macht einen Bericht schneller. Beispiele: \"En 1789, le peuple prend la Bastille\", \"Napoléon meurt en 1821\", \"Soudain, la porte s'ouvre\"."
  },
  "futur-valeurs-modales": {
   "t": "Modale Verwendungen des Futurs",
-  "x": "Das Futur drückt mehr als Zeit aus: eine Vermutung (\"On sonne : ce sera le facteur\"), einen höflichen oder bestimmten Befehl (\"Vous voudrez bien signer ici\"), eine Abschwächung (\"Je vous avouerai que j'hésite\"). Das Futur antérieur kann Vermutungen über Vergangenes äußern: \"Il aura oublié\"."
+  "x": "Das Futur drückt mehr als Zeit aus: eine Vermutung über die Gegenwart: \"On sonne : ce sera le facteur\"; einen höflichen, aber bestimmten Befehl: \"Vous voudrez bien signer ici\"; oder Abschwächung: \"Je vous avouerai que j'hésite\". Das futur antérieur vermutet über die Vergangenheit: \"Il aura oublié\". Fehler: schroffer Imperativ statt Höflichkeit; sage \"Vous voudrez bien patienter\", nicht 'Patientez'. Tipp: Die Vermutung ist mit \"être\" am häufigsten. Beispiele: \"Il est en retard : il aura raté son train\", \"Ce sera un cadeau de Paul\", \"Vous voudrez bien patienter\"."
  },
  "imparfait-valeurs-stylistiques": {
   "t": "Stilistische Verwendungen des Imparfait",
-  "x": "Das Imparfait kann beschreiben, was beinahe geschah (\"Un pas de plus et je tombais\"), eine Bitte mildern (\"Je voulais vous demander un service\"), nach \"si\" einen Vorschlag machen (\"Si on sortait ?\") oder ein genaues Ereignis mit literarischer Wirkung erzählen: \"Deux ans plus tard, il mourait\"."
+  "x": "Das \"imparfait\" hat besondere Werte. Es zeigt, was beinahe geschehen wäre: \"Un pas de plus et je tombais\"; es mildert eine Bitte: \"Je voulais vous demander un service\"; nach \"si\" macht es einen Vorschlag: \"Si on sortait ?\"; und literarisch gibt es einem Ereignis dramatische Wirkung: \"Deux ans plus tard, il mourait\". Fehler: zu direkt; sage \"Je voulais vous demander un service\", nicht 'Je veux un service'. Tipp: Das höfliche imparfait bezieht sich auf die Gegenwart. Beispiele: \"Un peu plus et il ratait son train\", \"Je venais vous voir\", \"Si on mangeait ensemble ?\""
  },
  "infinitif-narration-exclamation": {
   "t": "Erzählender und ausrufender Infinitiv",
-  "x": "In lebhafter Erzählung ersetzt \"et\" plus Subjekt plus \"de\" plus Infinitiv ein Verb der Vergangenheit: \"Et lui de répondre qu'il n'en savait rien\". Der Infinitiv kann auch Überraschung oder Empörung ausdrücken: \"Moi, mentir ! Jamais !\", \"Dire qu'il était si jeune !\"."
+  "x": "In lebhafter Erzählung ersetzt \"et\" plus Subjekt plus \"de\" plus Infinitiv ein Verb der Vergangenheit und beschleunigt die Geschichte: \"Et lui de répondre qu'il n'en savait rien\". Der Ausrufe-Infinitiv ohne konjugiertes Verb drückt Überraschung oder Empörung aus: \"Moi, mentir ! Jamais !\", \"Dire qu'il était si jeune !\". Fehler: \"de\" in der Erzählung vergessen; sage \"Et elle de rire\", nicht 'Et elle rire'. Tipp: Beides ist literarisch oder sehr expressiv, meide es also in formellen Berichten. Beispiele: \"Et les enfants de crier\", \"Elle, partir sans me prévenir !\", \"Dire que nous étions là !\""
  },
  "apposition-detachement": {
   "t": "Abgesetzte Adjektive und Appositionen",
-  "x": "Ein abgesetztes Adjektiv, Partizip oder Nomen ergänzt Informationen über das Subjekt und richtet sich nach ihm: \"Ravie, elle accepta\", \"Paris, capitale de la France, attire les foules\". Das abgesetzte Element muss sich auf das Subjekt des Satzes beziehen."
+  "x": "Ein abgetrenntes Adjektiv, Partizip oder Nomen liefert eine Information zum Subjekt, wird durch Kommas abgesetzt und gleicht sich ihm an: \"Ravie, elle accepta\", \"Paris, capitale de la France, attire les foules\". Das abgetrennte Element muss sich auf das Subjekt des Satzes beziehen. Fehler: es an ein anderes Nomen binden; sage \"Fatigué, il s'est couché\", nicht 'Fatigué, la porte était fermée'. Tipp: Ein Nomen in der Apposition steht meist ohne Artikel. Beispiele: \"Surpris, les enfants se turent\", \"Mon frère, médecin, travaille à Lyon\", \"Les voisins, fatigués, sont partis\"."
  },
  "phrases-nominales": {
   "t": "Nominalsätze",
-  "x": "Ein Nominalsatz hat kein konjugiertes Verb. Er schafft Rhythmus, eine Momentaufnahme oder eine Schlagzeilenwirkung: \"Nuit noire. Pas un bruit.\", \"Hausse des prix en mars\". Handlungen werden zu Nomen: \"arriver\" ergibt \"arrivée\", \"partir\" ergibt \"départ\", \"baisser\" ergibt \"baisse\"."
+  "x": "Ein Nominalsatz hat kein konjugiertes Verb. Er schafft Rhythmus, Momentaufnahme oder Schlagzeilenstil: \"Nuit noire. Pas un bruit.\", \"Hausse des prix en mars\". Handlungen werden zu Nomen: \"arriver\" ergibt \"arrivée\", \"partir\" ergibt \"départ\", \"baisser\" ergibt \"baisse\". Fehler: ein Verb ergänzen; sage \"Hausse des prix\", nicht 'Les prix sont en hausse', wenn du den knappen Pressestil willst. Tipp: gut in Beschreibungen, Tagebüchern, Anzeigen und Schlagzeilen, nicht in formellen Briefen. Beispiele: \"Retour du soleil\", \"Silence dans la salle\", \"Arrivée du président à midi\"."
  },
  "chiasme-parallelisme": {
   "t": "Parallelismus und Chiasmus",
-  "x": "Der Parallelismus wiederholt dieselbe Struktur für Ausgewogenheit: \"Tel père, tel fils\". Der Chiasmus spiegelt sie, ABBA: \"Il faut manger pour vivre et non vivre pour manger\". Beide machen eine Formulierung in Reden und Essays einprägsam."
+  "x": "Der Parallelismus wiederholt dieselbe Struktur für Gleichgewicht und Rhythmus: \"Tel père, tel fils\". Der Chiasmus spiegelt sie in der Folge ABBA: \"Il faut manger pour vivre et non vivre pour manger\". Beide machen eine Formel in Reden, Sprichwörtern und Essays einprägsam, und der Chiasmus fügt oft eine Wendung im Sinn hinzu. Fehler: die Symmetrie brechen; sage \"Plus on est de fous, plus on rit\", nicht 'Plus on est de fous, on rit plus'. Tipp: Halte beide Teile gleich lang. Beispiele: \"Tel maître, tel valet\", \"Plus je te vois, plus je t'aime\", \"Blanc bonnet et bonnet blanc\"."
  },
  "concession-litteraire-si-que": {
   "t": "Si ... que, tout ... que",
-  "x": "\"si\" plus Adjektiv plus \"que\" verlangt den Subjonctif: \"si riche qu'il soit\". \"tout\" plus Adjektiv oder Nomen plus \"que\" steht meist mit Indikativ: \"tout savant qu'il est\". Beides bedeutet 'so ... auch'. Vor einem femininen Adjektiv mit Anfangskonsonant wird \"tout\" angeglichen: \"toute puissante qu'elle est\"."
+  "x": "\"si\" plus Adjektiv plus \"que\" verlangt den Subjonctif: \"si riche qu'il soit\". \"tout\" plus Adjektiv oder Nomen plus \"que\" verlangt meist den Indikativ: \"tout savant qu'il est\". Beide bedeuten 'so ... auch' oder 'obwohl'. Vor einem femininen Adjektiv, das mit Konsonant beginnt, gleicht sich \"tout\" an: \"toute puissante qu'elle est\". Fehler: Indikativ nach \"si ... que\"; sage \"si fort qu'il soit\", nicht 'si fort qu'il est'. Tipp: Beide sind literarisch; in der Rede nimm \"même s'il est riche\". Beispiele: \"si fatigué que tu sois\", \"tout jeune qu'il est\", \"toute petite qu'elle est\"."
  },
  "proposition-participiale": {
   "t": "Partizipialsätze",
-  "x": "Ein Partizipialsatz hat ein eigenes Subjekt, das sich von dem des Hauptsatzes unterscheidet: \"Le repas terminé, ils sortirent\", \"La pluie ayant cessé, on reprit la route\". Manche sind fest: \"cela dit\", \"ce point réglé\", \"toutes choses égales\". Das Partizip richtet sich nach seinem eigenen Subjekt."
+  "x": "Ein Partizipialsatz hat ein eigenes Subjekt, verschieden vom Hauptsatz: \"Le repas terminé, ils sortirent\", \"La pluie ayant cessé, on reprit la route\". Manche sind fest: \"cela dit\", \"ce point réglé\", \"toutes choses égales\". Das Partizip richtet sich nach seinem Subjekt. Fehler: dieses Subjekt weglassen; sage \"La pluie ayant cessé, on partit\", nicht 'Ayant cessé, on partit', denn dann hätte 'on' aufgehört. Tipp: Er ist formell und schriftlich. Beispiele: \"Les invités partis, elle rangea\", \"Son travail fini, il rentra\", \"Les portes fermées, le silence revint\"."
  },
  "pronoms-demonstratifs-litteraires": {
   "t": "Celui, celle, ceux",
-  "x": "\"celui\", \"celle\", \"ceux\", \"celles\" ersetzen ein Nomen und brauchen eine Ergänzung: \"de\", \"qui\", \"que\", \"dont\". Allein erhalten sie \"-ci\" oder \"-là\". Schriftlich verweist \"celui-ci\" auf das zuletzt Genannte ('Letzteres') und \"celui-là\" auf das zuerst Genannte ('Ersteres')."
+  "x": "\"celui\", \"celle\", \"ceux\", \"celles\" ersetzen ein Nomen und brauchen eine Ergänzung: \"de\", \"qui\", \"que\", \"dont\". Allein stehen sie mit \"-ci\" oder \"-là\". Im Schriftlichen bezieht sich \"celui-ci\" auf das zuletzt Genannte ('letzteres') und \"celui-là\" auf das zuerst Genannte ('ersteres'). Fehler: die Ergänzung weglassen; sage \"Je prends celui qui est rouge\", nicht 'Je prends celui rouge'. Tipp: Jede Form richtet sich in Genus und Numerus nach dem ersetzten Nomen. Beispiele: \"Mon livre et celui de Paul\", \"Ceux qui travaillent réussissent\", \"Voici deux robes : celle-ci est plus chère\"."
  },
  "pronom-neutre-le-attribut": {
   "t": "Das neutrale le",
-  "x": "Das unveränderliche \"le\" kann ein Adjektiv, ein Nomen ohne Artikel oder einen ganzen Gedanken ersetzen, unabhängig von Genus und Numerus: \"Êtes-vous satisfaite ? Je le suis\", \"Ils sont prudents et le resteront\", \"Elle viendra, je le sais\"."
+  "x": "Das unveränderliche \"le\" kann ein Adjektiv, ein Nomen ohne Artikel oder einen ganzen Gedanken ersetzen, unabhängig von Genus und Numerus: \"Êtes-vous satisfaite ? Je le suis\", \"Ils sont prudents et le resteront\", \"Elle viendra, je le sais\". Fehler: es dem Subjekt angleichen; sage \"Elles le sont\", nicht 'Elles les sont' oder 'Elles la sont'. Tipp: Es steht oft nach \"être\", \"rester\" oder \"devenir\". Beispiele: \"Elles sont médecins et le resteront\", \"Il est plus grand qu'on ne le pense\", \"Vous êtes fatiguées ? Nous le sommes aussi\"."
  },
  "possessif-article-parties-corps": {
   "t": "Artikel bei Körperteilen",
-  "x": "Bei Körperteilen steht im Französischen meist der bestimmte Artikel, oft mit einem Reflexiv- oder indirekten Pronomen, das den Besitzer anzeigt: \"Je me brosse les dents\", \"Il lui a pris la main\", \"Elle a les yeux bleus\". In \"Elle s'est lavé les mains\" wird das Partizip nicht angeglichen."
+  "x": "Bei Körperteilen verwendet das Französische meist den bestimmten Artikel, oft mit einem Reflexiv- oder indirekten Pronomen, das den Besitzer zeigt: \"Je me brosse les dents\", \"Il lui a pris la main\", \"Elle a les yeux bleus\". In \"Elle s'est lavé les mains\" wird das Partizip nicht angeglichen, weil das direkte Objekt nach dem Verb steht. Fehler: ein Possessivum wie im Deutschen oder Englischen; sage \"Je me lave les mains\", nicht 'Je lave mes mains'. Tipp: Dasselbe Muster gilt bei Schmerz: \"avoir mal à\". Beispiele: \"Il a mal à la tête\", \"Elle lève la main\", \"Il m'a serré la main\"."
  },
  "accord-participe-fait-laisse": {
   "t": "Angleichung: fait, laissé, unpersönliche Verben",
-  "x": "\"fait\" vor einem Infinitiv wird nie angeglichen: \"la maison qu'il a fait construire\". Die Rechtschreibreform von 1990 erlaubt auch unveränderliches \"laissé\" vor Infinitiv. Das Partizip eines unpersönlichen Verbs ist unveränderlich: \"les chaleurs qu'il a fait\", \"les efforts qu'il a fallu\"."
+  "x": "\"fait\" vor einem Infinitiv wird nie angeglichen: \"la maison qu'il a fait construire\". Die Rechtschreibreform von 1990 erlaubt auch ein unveränderliches \"laissé\" vor einem Infinitiv. Das Partizip eines unpersönlichen Verbs ist unveränderlich: \"les chaleurs qu'il a fait\", \"les efforts qu'il a fallu\". Fehler: \"fait\" dem Objekt angleichen; sage \"les robes qu'elle a fait faire\", nicht 'les robes qu'elle a faites faire'. Beispiele: \"les maisons qu'il a fait bâtir\", \"les orages qu'il y a eu\"."
  },
  "accord-participe-coute-vecu": {
   "t": "Angleichung bei coûté, valu, vécu, couru",
-  "x": "Gibt die Ergänzung Preis, Dauer oder Entfernung an, bleibt das Partizip unveränderlich: \"les cent euros que ce livre a coûté\", \"les années qu'il a vécu ailleurs\". In übertragener, echt direkter Bedeutung wird es angeglichen: \"les efforts que cela m'a coûtés\", \"les épreuves qu'il a vécues\", \"les risques courus\"."
+  "x": "Drückt die Ergänzung Preis, Dauer oder Entfernung aus, ist das Partizip unveränderlich: \"les cent euros que ce livre a coûté\", \"les années qu'il a vécu ailleurs\". Im übertragenen, wirklich direkten Sinn wird es angeglichen: \"les efforts que cela m'a coûtés\", \"les épreuves qu'il a vécues\", \"les risques courus\". Fehler: im Preissinn angleichen; sage \"les mille euros que cette montre a coûté\", nicht 'les mille euros que cette montre a coûtés'. Tipp: Passt die Frage 'wie viel?', ist es unveränderlich. Beispiele: \"les risques qu'ils ont courus\", \"les efforts que ce travail m'a coûtés\"."
  },
  "accord-adjectifs-couleur": {
   "t": "Farb- und zusammengesetzte Adjektive",
-  "x": "Zusammengesetzte Farben sind unveränderlich (\"des yeux bleu clair\"), ebenso von Nomen abgeleitete (\"des gants marron\", \"orange\"), außer \"rose\", \"mauve\" und einigen anderen, die angeglichen werden. \"demi\" vor dem Nomen ist unveränderlich (\"une demi-heure\"); danach richtet es sich im Genus (\"une heure et demie\")."
+  "x": "Zusammengesetzte Farbwörter sind unveränderlich (\"des yeux bleu clair\"), ebenso Farben, die von Nomen stammen (\"des gants marron\", \"orange\"), außer \"rose\", \"mauve\" und wenigen anderen, die sich angleichen. \"demi\" vor einem Nomen ist unveränderlich (\"une demi-heure\"); danach gleicht es sich im Genus an (\"une heure et demie\"). Fehler: -s an Farben aus Nomen hängen; sage \"des robes orange\", nicht 'des robes oranges'. Tipp: \"demi\" nach dem Nomen nimmt nie einen Plural: \"deux heures et demie\". Beispiele: \"des chemises vert foncé\", \"des pulls roses\", \"deux heures et demie\"."
  },
  "accord-sujet-collectif": {
   "t": "Kongruenz bei Sammelbegriffen",
-  "x": "Nach \"la plupart des\" und \"beaucoup de\" plus Nomen im Plural steht das Verb im Plural. Nach einem Sammelbegriff wie \"une foule de\" oder \"un groupe de\" richtet es sich nach dem betonten Wort. \"plus d'un\" verlangt den Singular, \"moins de deux\" dagegen den Plural."
+  "x": "Nach \"la plupart des\" und \"beaucoup de\" plus Nomen im Plural steht das Verb im Plural. Nach einem Kollektivum wie \"une foule de\" oder \"un groupe de\" richtet es sich nach dem betonten Wort: Singular für die Gruppe als Einheit, Plural für ihre Mitglieder. \"plus d'un\" verlangt den Singular, \"moins de deux\" den Plural. Fehler: ein Verb im Singular nach \"beaucoup de\"; sage \"beaucoup de gens pensent\", nicht 'beaucoup de gens pense'. Beispiele: \"Un groupe d'amis est arrivé\", \"Une foule de gens attendaient\", \"Plus d'un candidat a échoué\"."
  },
  "quelque-quel-que-orthographe": {
   "t": "Quelque, quelques, quel que",
-  "x": "Schreibe \"quel que\" vor \"être\" in zwei Wörtern und gleiche \"quel\" an das Subjekt an (\"quelle que soit la raison\"). \"quelque(s)\" vor einem Nomen bedeutet 'einige': \"quelques jours\". Vor einer Zahl bedeutet \"quelque\" 'etwa' und ist unveränderlich: \"quelque deux cents personnes\"."
+  "x": "Schreibe \"quel que\" vor \"être\" in zwei Wörtern und gleiche \"quel\" dem Subjekt an (\"quelle que soit la raison\"). \"quelque(s)\" vor einem Nomen bedeutet 'einige': \"quelques jours\". Vor einer Zahl bedeutet \"quelque\" 'ungefähr' und ist unveränderlich: \"quelque deux cents personnes\". Gegensatz: Auf \"quel que\" folgt ein Verb im Subjonctif, auf \"quelque\" ein Nomen oder eine Zahl. Fehler: ein Wort vor einem Verb; sage \"quel que soit le prix\", nicht 'quelque soit le prix'. Beispiele: \"quels que soient vos choix\", \"quelques amis\", \"quelque vingt ans\"."
  },
  "registre-litteraire-vocabulaire": {
   "t": "Gehobener Wortschatz",
-  "x": "Essays und Reden bevorzugen präzise Wörter: \"demeurer\" für \"rester\", \"néanmoins\" für \"mais\", \"s'avérer\" für sich erweisen, \"susciter\" für hervorrufen. \"voire\" bedeutet 'ja sogar' und \"d'ailleurs\" 'übrigens'. Präzision zählt mehr als seltene Wörter."
+  "x": "Essays und Reden bevorzugen präzise Wörter: \"demeurer\" statt \"rester\", \"néanmoins\" statt \"mais\", \"s'avérer\" 'sich erweisen', \"susciter\" 'hervorrufen'. \"voire\" bedeutet 'ja sogar' und \"d'ailleurs\" 'übrigens'. Präzision zählt mehr als seltene Wörter. Gegensatz: \"demeurer\" und \"rester\" bedeuten beide 'bleiben', aber \"demeurer\" klingt schriftlich und formell. Fehler: formelle Wörter im lockeren Gespräch; sage \"on reste à la maison\", nicht 'nous demeurons ici ce soir'. Beispiele: \"Il demeure convaincu\", \"Le projet s'est avéré difficile\", \"Elle a suscité l'intérêt, voire l'admiration\"."
  },
  "ironie-litote": {
   "t": "Litotes, Euphemismus und Ironie",
-  "x": "Die Litotes sagt weniger, um mehr zu meinen, oft durch Verneinung des Gegenteils: \"Ce n'est pas mauvais\" heißt, dass es sehr gut ist. Der Euphemismus beschönigt (\"il nous a quittés\" für 'er ist gestorben'). Ironie sagt das Gegenteil des Gemeinten: \"Bravo, quelle réussite !\" nach einem Misserfolg."
+  "x": "Die Litotes sagt weniger, um mehr zu meinen, oft durch Verneinung des Gegenteils: \"Ce n'est pas mauvais\" heißt, es ist sehr gut. Der Euphemismus mildert Hartes (\"il nous a quittés\" für 'er ist gestorben'). Die Ironie sagt das Gegenteil des Gemeinten: \"Bravo, quelle réussite !\" nach einem Misserfolg. Gegensatz: Litotes untertreibt in Richtung der Wahrheit, Ironie kehrt sie um; Ton und Kontext entscheiden. Fehler: Litotes als Kritik lesen; \"Ce n'est pas mal\" heißt 'ziemlich gut', nicht 'schlecht'. Beispiele: \"Il n'est pas bête\", \"Elle s'est éteinte hier\", \"Quel beau temps !\" im Regen."
  },
  "cohesion-anaphores": {
   "t": "Textzusammenhang durch anaphorische Nomen",
-  "x": "Um Sätze zu verbinden, greife einen Gedanken mit Demonstrativbegleiter plus Oberbegriff auf: \"Les prix montent. Cette hausse inquiète\". Wähle ein passendes Nomen: \"ce phénomène\", \"cette mesure\", \"cette décision\", \"ces propos\". So vermeidest du Wiederholungen und zeigst deinen Standpunkt."
+  "x": "Verknüpfe Sätze, indem du einen Gedanken mit Demonstrativum plus allgemeinem Nomen aufgreifst: \"Les prix montent. Cette hausse inquiète\". Wähle ein passendes Nomen: \"ce phénomène\", \"cette mesure\", \"cette décision\", \"ces propos\". Es richtet sich nach dem Nomen: \"ce\" maskulin, \"cette\" feminin, \"ces\" Plural. Fehler: dasselbe Wort wiederholen; sage \"Le maire a démissionné. Cette décision a surpris\", nicht 'Le maire a démissionné. Le maire a surpris'. Beispiele: \"Il a menti. Ce geste a choqué\", \"Ces propos ont déplu\"."
  },
  "prepositions-locutions-formelles": {
   "t": "Formelle Präpositionalausdrücke",
-  "x": "Formelles Französisch nutzt \"au regard de\" (im Hinblick auf), \"eu égard à\" (in Anbetracht), \"en vertu de\" (kraft), \"quant à\" (was ... betrifft), \"à l'encontre de\" (gegen), \"faute de\" (mangels). \"à\" und \"de\" verschmelzen mit \"le\" und \"les\": \"quant aux résultats\"."
+  "x": "Formelles Französisch nutzt \"au regard de\" 'im Licht von', \"eu égard à\" 'in Anbetracht', \"en vertu de\" 'kraft', \"quant à\" 'was ... betrifft', \"à l'encontre de\" 'entgegen', \"faute de\" 'aus Mangel an'. \"à\" und \"de\" verschmelzen mit \"le\" und \"les\": \"quant aux résultats\". Gegensatz: \"faute de\" nimmt ein Nomen ohne Artikel (\"faute de temps\"), die anderen behalten den Artikel. Fehler: die Verschmelzung auslassen; sage \"eu égard au contexte\", nicht 'eu égard à le contexte'. Beispiele: \"au regard du budget\", \"en vertu de la loi\", \"à l'encontre des règles\"."
  },
  "de-vs-des-pluriel": {
   "t": "De oder des vor Adjektiv im Plural",
-  "x": "In gepflegtem Französisch wird \"des\" zu \"de\" vor einem Adjektiv im Plural, das vor dem Nomen steht: \"de belles fleurs\", \"d'autres idées\". \"des\" bleibt, wenn das Adjektiv folgt (\"des fleurs rouges\"), und bei festen Verbindungen wie \"des petits pois\" oder \"des jeunes gens\"."
+  "x": "In gepflegtem Französisch wird \"des\" vor einem Adjektiv im Plural, das vor dem Nomen steht, zu \"de\": \"de belles fleurs\", \"d'autres idées\". \"des\" bleibt, wenn das Adjektiv folgt (\"des fleurs rouges\"), und bei festen Verbindungen wie \"des petits pois\" oder \"des jeunes gens\". Gegensatz: Nur der unbestimmte Artikel im Plural ändert sich; \"les\" und \"ces\" bleiben. Fehler: \"de\" nach dem Nomen; sage \"des fleurs rouges\", nicht 'de fleurs rouges'. Die Alltagssprache sagt oft \"des belles fleurs\", die Schrift bevorzugt \"de\". Beispiele: \"de grands arbres\", \"d'anciens amis\", \"des livres intéressants\"."
  },
  "pronom-on-valeurs": {
   "t": "Die Bedeutungen von on",
-  "x": "\"on\" kann 'wir' (umgangssprachlich), 'man' oder 'jemand' bedeuten. Das Verb steht immer in der 3. Person Singular, doch wenn \"on\" 'wir' bedeutet, können Adjektive und Partizipien mit \"être\" an die gemeinten Personen angeglichen werden: \"Mon frère et moi, on est partis\". Das Possessivum zum allgemeinen \"on\" ist \"son\"."
+  "x": "\"on\" kann 'wir' (umgangssprachlich), 'man' oder 'jemand' bedeuten. Das Verb steht immer in der dritten Person Singular, doch wenn \"on\" 'wir' meint, können sich Adjektive und Partizipien mit \"être\" nach den gemeinten Personen richten: \"Mon frère et moi, on est partis\". Das passende Possessivum für allgemeines \"on\" ist \"son\". Gegensatz: Bei 'wir' sind auch \"notre\" und \"nos\" möglich. Fehler: ein Verb im Plural; sage \"on part demain\", nicht 'on partent demain'. Beispiele: \"On est arrivées hier\" (von Frauen gesagt), \"On doit respecter son voisin\", \"On a perdu nos clés\"."
  },
  "emphase-pronoms-toniques": {
   "t": "Betonte Pronomen",
-  "x": "Betonte Pronomen (moi, toi, lui, elle, nous, vous, eux, elles) heben hervor oder vergleichen: \"Moi, je reste\", \"plus grand que lui\". 'Ich auch' und 'ich auch nicht' heißen \"moi aussi\" und \"moi non plus\". \"soi\" bezieht sich auf ein unbestimmtes Subjekt: \"Chacun pour soi\"."
+  "x": "Die betonten Pronomen (\"moi\", \"toi\", \"lui\", \"elle\", \"nous\", \"vous\", \"eux\", \"elles\") heben hervor oder vergleichen: \"Moi, je reste\", \"plus grand que lui\". 'Ich auch' und 'ich auch nicht' heißen \"moi aussi\" und \"moi non plus\". \"soi\" bezieht sich auf ein unbestimmtes Subjekt: \"Chacun pour soi\". Fehler: ein Subjektpronomen nach \"c'est\"; sage \"c'est moi\", nicht 'c'est je'. Tipp: \"soi\" passt zu \"on\", \"chacun\" oder \"personne\", \"lui\" dagegen zu \"il\". Beispiele: \"C'est moi\", \"Eux, ils habitent à Lyon\", \"On doit penser à soi\"."
  },
  "question-inversion-complexe": {
   "t": "Komplexe formelle Fragen",
-  "x": "Bei einem Nomen als Subjekt bleibt es in formellen Fragen vor dem Verb und wird durch ein Pronomen wiederholt: \"Pourquoi le train est-il en retard ?\", \"La directrice viendra-t-elle ?\". Das Pronomen richtet sich nach dem Nomen, und \"-t-\" trennt zwei Vokale."
+  "x": "Bei einem Nomen als Subjekt bleibt in formellen Fragen das Nomen vor dem Verb und wird durch ein Pronomen wieder aufgenommen: \"Pourquoi le train est-il en retard ?\", \"La directrice viendra-t-elle ?\". Das Pronomen richtet sich nach dem Nomen, und \"-t-\" trennt zwei Vokale. Gegensatz: Ein Pronomen als Subjekt wird direkt invertiert (\"Viendra-t-elle ?\"), ein Nomen nie. Fehler: das Nomen selbst invertieren; sage \"Le train est-il arrivé ?\", nicht 'Est le train arrivé ?'. Beispiele: \"Marie a-t-elle appelé ?\", \"Les clients sont-ils satisfaits ?\"."
  },
  "style-direct-libre": {
   "t": "Erlebte Rede",
-  "x": "Die erlebte Rede gibt Gedanken ohne Redeverb oder \"que\" wieder: Die Zeiten verschieben sich wie in der indirekten Rede (Imparfait, Conditionnel), Fragen und Ausrufe behalten aber ihre Form: \"Il hésita. Que ferait-il sans elle ?\". Erzählerstimme und Gedanken der Figur verschmelzen."
+  "x": "Die erlebte Rede gibt Gedanken ohne Einleitungsverb und ohne \"que\" wieder: Die Zeiten verschieben sich wie in der indirekten Rede (imparfait, Konditional), aber Fragen und Ausrufe behalten ihre Form: \"Il hésita. Que ferait-il sans elle ?\". Stimme des Erzählers und Gedanke der Figur verschmelzen. Gegensatz: Die direkte Rede hat Anführungszeichen und das Präsens, die indirekte braucht ein Verb wie \"se demander\". Fehler: ein Verb und \"que\" hinzufügen; sage \"Elle était fatiguée. Quand dormirait-elle ?\", nicht 'Elle pensa qu'elle était fatiguée'. Beispiele: \"Demain, il partirait enfin\"."
  }
 }

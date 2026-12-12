@@ -709,226 +709,226 @@
  },
  "si-variantes-hypothese": {
   "t": "เงื่อนไขที่ไม่ใช้ si",
-  "x": "นอกจาก \"si\" ยังบอกเงื่อนไขได้ด้วย \"en cas de\" ตามด้วยคำนาม, \"sauf si\" ตามด้วย indicative, \"pour peu que\" และ \"à condition que\" ตามด้วย subjunctive หรือ \"dans l'hypothèse où\" และ \"au cas où\" ตามด้วย conditional: \"Au cas où il pleuvrait, prenez un parapluie\""
+  "x": "นอกจาก \"si\" แล้ว ยังบอกเงื่อนไขได้ด้วย \"en cas de\" + นาม, \"sauf si\" + indicatif ('เว้นแต่'), \"pour peu que\" และ \"à condition que\" + subjonctif, หรือ \"dans l'hypothèse où\" และ \"au cas où\" + conditionnel ('เผื่อว่า') ข้อผิดพลาดที่พบบ่อย: ใช้ subjonctif หลัง \"sauf si\" ให้พูดว่า \"sauf si tu viens\" ไม่ใช่ 'sauf si tu viennes' เคล็ดลับ: ถ้าสองอนุประโยคมีประธานเดียวกัน ใช้ \"à condition de\" + infinitif ได้ ตัวอย่าง: \"Au cas où il pleuvrait, prenez un parapluie\", \"En cas de doute, appelez-moi\", \"Je viendrai à condition de finir tôt\""
  },
  "passe-simple-reconnaissance": {
   "t": "Passé simple ในการเล่าเรื่อง",
-  "x": "\"passé simple\" เล่าเหตุการณ์ที่จบแล้วในนวนิยาย ประวัติศาสตร์ และนิทาน ในภาษาพูดใช้ \"passé composé\" แทน ควรจำรูปที่พบบ่อย: \"il fut\" (être), \"il eut\" (avoir), \"il fit\" (faire), \"il vit\" (voir), \"ils vinrent\" (venir), \"il entra\" (entrer)"
+  "x": "\"passé simple\" ใช้เล่าเหตุการณ์ที่จบแล้วในนิยาย ประวัติศาสตร์ และนิทาน ส่วนในการพูดใช้ \"passé composé\" แทน ส่วนใหญ่คุณแค่ต้องจำให้ได้ โดยเฉพาะบุรุษที่สาม: \"il fut\" (être), \"il eut\" (avoir), \"il fit\" (faire), \"il vit\" (voir), \"ils vinrent\" (venir), \"il entra\" (entrer) กริยากลุ่ม -er ลงท้าย \"-a\" และ \"-èrent\" กริยาอื่นหลายตัวลงท้าย \"-it\" และ \"-irent\" ข้อผิดพลาดที่พบบ่อย: ใช้ในบทสนทนา ให้พูดว่า \"hier, il est parti\" ไม่ใช่ 'hier, il partit' ตัวอย่าง: \"Il ouvrit la porte\", \"Ils furent surpris\", \"Elle prit son manteau\""
  },
  "passe-anterieur": {
   "t": "Passé antérieur",
-  "x": "\"passé antérieur\" (passé simple ของ \"avoir\" หรือ \"être\" ตามด้วย past participle) บอกการกระทำที่เสร็จก่อน passé simple เพียงเล็กน้อย ใช้หลัง \"quand\", \"lorsque\", \"dès que\" หรือ \"aussitôt que\": \"Dès qu'il eut fini, il sortit\" เป็นรูปของการเล่าเรื่องในภาษาเขียน"
+  "x": "\"passé antérieur\" (passé simple ของ \"avoir\" หรือ \"être\" + กริยาช่อง 3) บอกการกระทำที่เสร็จก่อนการกระทำใน passé simple ใช้หลัง \"quand\", \"lorsque\", \"dès que\" หรือ \"aussitôt que\": \"Dès qu'il eut fini, il sortit\" ใช้ในเรื่องเล่าที่เขียน ส่วนในการพูดจะพูดว่า \"dès qu'il a fini\" กับ \"être\" กริยาช่อง 3 ต้องสอดคล้องกับประธาน ข้อผิดพลาดที่พบบ่อย: ปนกับ passé composé ให้พูดว่า \"Quand elle fut partie, il pleura\" ไม่ใช่ 'Quand elle fut partie, il a pleuré' ตัวอย่าง: \"Quand elle fut arrivée, il sourit\", \"Aussitôt qu'ils eurent dîné, ils dormirent\""
  },
  "participe-compose-absolu": {
   "t": "Participle ประสมและอนุประโยคอิสระ",
-  "x": "\"ayant fait\" และ \"étant parti\" แสดงการกระทำที่เสร็จก่อนกริยาหลัก: \"Ayant fini son travail, il est parti\" อนุประโยคแบบ absolute มีประธานของตัวเอง: \"La nuit étant tombée, nous sommes rentrés\" เมื่อใช้ \"être\" participle ต้องผันตาม: \"étant arrivées\""
+  "x": "\"ayant fait\" และ \"étant parti\" บอกการกระทำที่เสร็จก่อนการกระทำหลัก: \"Ayant fini son travail, il est parti\" อนุประโยคแบบ absolu มีประธานของตัวเอง: \"La nuit étant tombée, nous sommes rentrés\" กับ \"être\" กริยาช่อง 3 ต้องสอดคล้อง: \"étant arrivées\" กับ \"avoir\" ไม่สอดคล้องกับประธาน ข้อผิดพลาดที่พบบ่อย: ประธานแฝงของ participe ไม่ตรงกับประธานประโยคหลัก ให้พูดว่า \"Ayant fini, elle est partie\" ไม่ใช่ 'Ayant fini, la pluie a commencé' เคล็ดลับ: กริยา pronominal คงสรรพนามไว้: \"s'étant levée\" ตัวอย่าง: \"Ayant mangé, ils sont sortis\", \"Les invités étant partis, elle a rangé\""
  },
  "adjectif-verbal-participe": {
   "t": "คุณศัพท์จากกริยาหรือ present participle",
-  "x": "Present participle ไม่ผันรูปและยังรับส่วนขยายแบบกริยา ส่วนคุณศัพท์จากกริยาผันตามคำนามและใช้บรรยาย การสะกดอาจต่างกัน: \"fatiguant\" / \"fatigant\", \"provoquant\" / \"provocant\", \"différant\" / \"différent\", \"négligeant\" / \"négligent\" เปรียบเทียบ \"des journées fatigantes\" กับ \"un travail fatiguant tout le monde\""
+  "x": "participe présent ไม่เปลี่ยนรูปและมีส่วนขยายแบบกริยาได้ ส่วน adjectif verbal ต้องสอดคล้องและใช้บรรยาย การสะกดอาจต่างกัน: \"fatiguant\" / \"fatigant\", \"provoquant\" / \"provocant\", \"différant\" / \"différent\", \"négligeant\" / \"négligent\" เทียบ \"des journées fatigantes\" กับ \"un travail fatiguant tout le monde\" ข้อผิดพลาดที่พบบ่อย: ทำให้ participe สอดคล้อง ให้พูดว่า \"des enfants fatiguant leurs parents\" ไม่ใช่ 'des enfants fatiguants leurs parents' เคล็ดลับ: เฉพาะคุณศัพท์เท่านั้นที่ใช้กับ \"très\" ได้ ตัวอย่าง: \"Elle est très fatigante\", \"Ces élèves négligeant leurs devoirs échouent\""
  },
  "passif-se-voir-se-faire": {
   "t": "Se voir, se faire, se laisser + infinitive",
-  "x": "เพื่อเลี่ยงกรรมวาจกที่เยิ่นเย้อ ใช้ \"se voir\", \"se faire\" หรือ \"se laisser\" ตามด้วย infinitive: \"Il s'est vu refuser l'accès\", \"Elle s'est fait voler son sac\", \"Il s'est laissé convaincre\" ใน \"s'est fait\" คำ \"fait\" หน้า infinitive ไม่ผันตามเลย"
+  "x": "เพื่อเลี่ยง passif ที่ดูหนัก ให้ใช้ \"se voir\", \"se faire\" หรือ \"se laisser\" + infinitif: \"Il s'est vu refuser l'accès\", \"Elle s'est fait voler son sac\", \"Il s'est laissé convaincre\" \"Se faire\" มักสื่อถึงเหตุการณ์ที่ไม่พึงประสงค์ ส่วน \"se laisser\" สื่อว่ายอมตาม ใน \"s'est fait\" กริยาช่อง 3 \"fait\" ไม่สอดคล้องเมื่ออยู่หน้า infinitif ข้อผิดพลาดที่พบบ่อย: ทำให้สอดคล้อง ให้พูดว่า \"elle s'est fait voler\" ไม่ใช่ 'elle s'est faite voler' ตัวอย่าง: \"Il s'est fait renvoyer\", \"Elle s'est vu offrir un poste\", \"Ils se sont fait voler leur voiture\""
  },
  "relatives-prepositions-lequel": {
   "t": "บุพบท + lequel",
-  "x": "หลังบุพบทที่อ้างถึงสิ่งของ ใช้ \"lequel\", \"laquelle\", \"lesquels\" หรือ \"lesquelles\": \"la table sur laquelle j'écris\" เมื่ออยู่กับ \"à\" และ \"de\" จะรวมรูป: \"auquel\", \"duquel\" หลังบุพบทหลายคำที่ลงท้ายด้วย \"de\" ให้ใช้ \"à côté duquel\", \"au cours de laquelle\""
+  "x": "หลังบุพบทที่อ้างถึงสิ่งของ ให้ใช้ \"lequel\", \"laquelle\", \"lesquels\" หรือ \"lesquelles\": \"la table sur laquelle j'écris\" เมื่อมี \"à\" และ \"de\" จะรวมเสียงกัน: \"auquel\", \"duquel\" หลังบุพบทประกอบที่ลงท้ายด้วย \"de\" ให้พูดว่า \"à côté duquel\", \"au cours de laquelle\" เฉพาะรูปเพศชายและพหูพจน์เท่านั้นที่รวมเสียง \"à laquelle\" คงเดิม ข้อผิดพลาดที่พบบ่อย: ใช้ \"que\" หลังบุพบท ให้พูดว่า \"la ville dans laquelle je vis\" ไม่ใช่ 'la ville dans que je vis' ตัวอย่าง: \"le projet auquel je pense\", \"les raisons pour lesquelles il part\", \"le café à côté duquel nous habitons\""
  },
  "relatif-ce-a-quoi": {
   "t": "Ce à quoi, ce dont, tout ce qui",
-  "x": "การอ้างถึงความคิดให้ใส่ \"ce\" หน้าคำสัมพันธ์: \"ce qui\" (ประธาน), \"ce que\" (กรรม), \"ce dont\" (กับ \"de\"), \"ce à quoi\" (กับ \"à\"), \"ce sur quoi\" (กับ \"sur\") เติม \"tout\" เพื่อหมายถึง 'ทุกอย่าง': \"tout ce qui brille\", \"tout ce que je sais\""
+  "x": "เมื่ออ้างถึงความคิดหรือสิ่งที่ไม่ใช่นามเฉพาะ ให้ใส่ \"ce\" หน้าสรรพนามเชื่อม: \"ce qui\" (ประธาน), \"ce que\" (กรรม), \"ce dont\" (กับ \"de\"), \"ce à quoi\" (กับ \"à\"), \"ce sur quoi\" (กับ \"sur\") เติม \"tout\" แปลว่า 'ทุกสิ่ง': \"tout ce qui brille\", \"tout ce que je sais\" รูปเหล่านี้ไม่ชี้ไปที่นามตัวใด แต่ชี้ไปที่สิ่งของ ความคิด หรือทั้งประโยค ข้อผิดพลาดที่พบบ่อย: ใช้ \"ce que\" ทั้งที่กริยาต้องใช้ \"de\" ให้พูดว่า \"ce dont j'ai besoin\" ไม่ใช่ 'ce que j'ai besoin' ตัวอย่าง: \"Je ne comprends pas ce qui se passe\", \"C'est ce à quoi je rêve\", \"Voilà ce sur quoi nous comptons\""
  },
  "mise-en-relief-ce-qui": {
   "t": "Ce qui ... c'est",
-  "x": "เพื่อเน้นส่วนใดให้แยกประโยคออก: \"Ce qui me plaît, c'est le calme\", \"Ce que je veux, c'est dormir\", \"Ce dont j'ai peur, c'est l'échec\" หน้าอนุประโยคใช้ \"c'est que\" และมักใช้ subjunctive หลังคำแสดงความรู้สึก: \"Ce qui m'étonne, c'est qu'il soit venu\""
+  "x": "เพื่อเน้นส่วนใดส่วนหนึ่ง ให้แยกประโยคเป็นสองท่อน: \"Ce qui me plaît, c'est le calme\", \"Ce que je veux, c'est dormir\", \"Ce dont j'ai peur, c'est l'échec\" หากตามด้วยอนุประโยคใช้ \"c'est que\" มักใช้ subjonctif หลังสำนวนแสดงความรู้สึก: \"Ce qui m'étonne, c'est qu'il soit venu\" สรรพนามเชื่อมต้องตรงกับหน้าที่: \"qui\" เป็นประธาน \"que\" เป็นกรรม \"dont\" ใช้กับ \"de\" ข้อผิดพลาดที่พบบ่อย: ใช้ \"qui\" กับกรรม ให้พูดว่า \"Ce que je veux, c'est dormir\" ไม่ใช่ 'Ce qui je veux, c'est dormir' ตัวอย่าง: \"Ce qui compte, c'est la santé\", \"Ce que j'aime, c'est voyager\""
  },
  "detachement-reprise": {
   "t": "การแยกส่วนประโยคและใช้สรรพนามซ้ำ",
-  "x": "ภาษาพูดที่มีชีวิตชีวามักย้ายส่วนหนึ่งไปไว้ต้นหรือท้ายประโยคแล้วใช้สรรพนามแทนซ้ำ: \"Ce film, je l'ai adoré\", \"Les risques, nous les connaissons\", \"Elle est géniale, ton idée\" กับ \"à\" ใช้ \"y\" หรือ \"lui\" กับ \"de\" ใช้ \"en\": \"Des soucis, j'en ai\""
+  "x": "ภาษาฝรั่งเศสแบบพูดและมีชีวิตชีวามักย้ายส่วนหนึ่งไปไว้หน้าหรือท้ายประโยค แล้วย้ำด้วยสรรพนาม: \"Ce film, je l'ai adoré\", \"Les risques, nous les connaissons\", \"Elle est géniale, ton idée\" กับ \"à\" ใช้ \"y\" หรือ \"lui\" กับ \"de\" ใช้ \"en\": \"Des soucis, j'en ai\" ใช้ \"lui\" กับคน และ \"y\" กับสิ่งของ ข้อผิดพลาดที่พบบ่อย: ลืมสรรพนามที่ย้ำ ให้พูดว่า \"Ce film, je l'ai vu\" ไม่ใช่ 'Ce film, j'ai vu' เคล็ดลับ: ในการเขียนใช้เครื่องหมายจุลภาคแทนการหยุดเสียง ตัวอย่าง: \"Ta sœur, je lui téléphone demain\", \"À ce projet, j'y pense\", \"De ce problème, nous en parlerons\""
  },
  "inversion-stylistique": {
   "t": "การสลับประธานเชิงลีลา",
-  "x": "ในภาษาเขียนประณีต ประธานคำนามอาจอยู่หลังกริยาเมื่อตามหลัง \"que\" หรือ \"où\" (\"le livre qu'a écrit mon père\", \"la ville où est né Victor Hugo\") และในวลีบอกผู้พูด: \"« Non », répondit le directeur\" ถ้าประธานเป็นสรรพนามให้ใส่ยัติภังค์: \"dit-il\""
+  "x": "ในงานเขียนที่พิถีพิถัน ประธานที่เป็นนามวางหลังกริยาได้หลัง \"que\" หรือ \"où\" (\"le livre qu'a écrit mon père\", \"la ville où est né Victor Hugo\") และในคำบอกผู้พูด: \"« Non », répondit le directeur\" ประธานที่เป็นสรรพนามในคำบอกผู้พูดต้องมีขีดกลาง: \"dit-il\" ข้อผิดพลาดที่พบบ่อย: สลับที่ประธานสรรพนามหลัง \"que\" ให้พูดว่า \"le livre que j'ai lu\" ไม่ใช่ 'le livre qu'ai lu je' เคล็ดลับ: เมื่อกริยาลงท้ายด้วยสระ ให้เติม \"-t-\": \"a-t-il dit\", \"répondit-elle\" ตัวอย่าง: \"« Merci », dit-elle\", \"Voici la maison où vivait ma grand-mère\", \"la chanson que chante Marie\""
  },
  "ne-seul-litteraire": {
   "t": "Ne ที่ไม่มี pas",
-  "x": "ในภาษาฝรั่งเศสประณีต \"ne\" คำเดียวใช้ปฏิเสธ \"oser\", \"cesser\", \"pouvoir\" และ \"savoir\" หน้า infinitive ได้: \"Je n'ose le croire\", \"Il ne cesse de pleuvoir\", \"Je ne saurais vous le dire\" ในภาษาพูดทั่วไปจะเติม \"pas\""
+  "x": "ในภาษาที่พิถีพิถัน \"ne\" ตัวเดียวใช้ปฏิเสธ \"oser\", \"cesser\", \"pouvoir\" และ \"savoir\" ก่อน infinitif ได้: \"Je n'ose le croire\", \"Il ne cesse de pleuvoir\", \"Je ne saurais vous le dire\" ในชีวิตประจำวันจะเติม \"pas\" conditionnel ของ \"savoir\" มักแปลว่า 'ฉันไม่สามารถ' ข้อผิดพลาดที่พบบ่อย: ใช้ \"ne\" ตัวเดียวกับกริยาอื่น ให้พูดว่า \"Je ne mange pas\" ไม่ใช่ 'Je ne mange' เคล็ดลับ: \"ne\" ตัวเดียวยังเหลืออยู่ในสำนวนตายตัวบางแบบ เช่น \"si je ne me trompe\" ตัวอย่าง: \"Il n'ose parler\", \"Je ne puis venir\", \"Elle ne cesse de rire\""
  },
  "negation-restrictive-ne-que": {
   "t": "Ne ... que, ne ... guère",
-  "x": "\"ne ... que\" แปลว่า 'เพียง' โดยครอบกริยา และวาง \"que\" หน้าส่วนที่ถูกจำกัด: \"Je n'ai que dix euros\" ส่วน \"ne ... guère\" แปลว่า 'แทบไม่' และ \"ne ... point\" คือ 'ไม่' แบบวรรณกรรม หลัง \"ne ... que\" คำนำหน้านามไม่เปลี่ยนเป็น \"de\": \"Il ne boit que de l'eau\""
+  "x": "\"ne ... que\" แปลว่า 'เพียง' คร่อมกริยา โดย \"que\" อยู่หน้าส่วนที่ถูกจำกัด: \"Je n'ai que dix euros\" \"ne ... guère\" แปลว่า 'แทบไม่' และ \"ne ... point\" เป็น 'ไม่' แบบวรรณกรรม หลัง \"ne ... que\" article ไม่เปลี่ยนเป็น \"de\": \"Il ne boit que de l'eau\" แต่หลังการปฏิเสธจริงจะเปลี่ยน: \"Il ne boit pas d'eau\" ข้อผิดพลาดที่พบบ่อย: ใช้ \"de\" หลัง \"que\" ให้พูดว่า \"Je n'ai que des amis\" ไม่ใช่ 'Je n'ai que d'amis' เคล็ดลับ: \"seulement\" เป็นคำพ้องความหมายที่ใช้ในชีวิตประจำวัน ตัวอย่าง: \"Il ne reste que du pain\", \"Nous n'avons guère le temps\", \"Elle ne lit que des romans\""
  },
  "adjectif-sens-position": {
   "t": "ตำแหน่งเปลี่ยนความหมาย",
-  "x": "คุณศัพท์บางคำเปลี่ยนความหมายตามตำแหน่ง \"un grand homme\" คือคนยิ่งใหญ่ \"un homme grand\" คือคนตัวสูง \"mon ancien patron\" คืออดีตหัวหน้า \"un meuble ancien\" คือของโบราณ เปรียบเทียบ \"ma propre chambre\" (ของตัวเอง) กับ \"ma chambre propre\" (สะอาด) และ \"un pauvre enfant\" (น่าสงสาร) กับ \"un enfant pauvre\" (ยากจน)"
+  "x": "คุณศัพท์บางตัวเปลี่ยนความหมายตามตำแหน่ง \"un grand homme\" คือมหาบุรุษ ส่วน \"un homme grand\" คือผู้ชายตัวสูง \"mon ancien patron\" คือเจ้านายเก่าของฉัน ส่วน \"un meuble ancien\" คือเฟอร์นิเจอร์โบราณ เทียบ \"ma propre chambre\" (ของตัวเอง) กับ \"ma chambre propre\" (สะอาด) และ \"un pauvre enfant\" (น่าสงสาร) กับ \"un enfant pauvre\" (ยากจน) หน้านาม ความหมายมักเป็นเชิงอุปมา หลังนามเป็นความหมายตรงตัว ข้อผิดพลาดที่พบบ่อย: 'ห้องที่สะอาด' ให้พูดว่า \"une chambre propre\" ไม่ใช่ 'une propre chambre' ตัวอย่าง: \"un cher ami\", \"une robe chère\", \"un seul homme\""
  },
  "articles-omission": {
   "t": "การละคำนำหน้านาม",
-  "x": "ไม่ใช้คำนำหน้านามหลัง \"en\" (\"en avion\"), หลัง \"sans\" และ \"avec\" กับนามธรรม (\"sans peine\", \"avec soin\"), หน้าอาชีพหลัง \"être\" หรือ \"devenir\" (\"Elle est médecin\") และมักละในรายการ สุภาษิต และชื่อเรื่อง: \"Pierre qui roule n'amasse pas mousse\""
+  "x": "ไม่ใช้ article หลัง \"en\" (\"en avion\"), หลัง \"sans\" และ \"avec\" กับนามนามธรรม (\"sans peine\", \"avec soin\"), ก่อนอาชีพหลัง \"être\" หรือ \"devenir\" (\"Elle est médecin\") และมักไม่ใช้ในรายการ สุภาษิต และชื่อเรื่อง: \"Pierre qui roule n'amasse pas mousse\" ข้อผิดพลาดที่พบบ่อย: ใส่ \"un\" หน้าอาชีพเปล่า ๆ ให้พูดว่า \"Il est professeur\" ไม่ใช่ 'Il est un professeur' เคล็ดลับ: กับ \"c'est\" article จะกลับมา: \"C'est un médecin\" ตัวอย่าง: \"Nous voyageons en train\", \"Elle répond sans hésitation\", \"Il devient ingénieur\""
  },
  "indefinis-n-importe": {
   "t": "N'importe qui, quoi, où, quand, comment",
-  "x": "\"n'importe\" ตามด้วยคำคำถามแปลว่า '... ก็ได้': \"n'importe qui\" (ใครก็ได้), \"n'importe quoi\" (อะไรก็ได้ หรือเรื่องไร้สาระ), \"n'importe où\", \"n'importe quand\", \"n'importe comment\" (อย่างลวก ๆ) ส่วน \"n'importe quel\" ผันตามคำนาม: \"n'importe quelle heure\""
+  "x": "\"n'importe\" + คำถาม แปลว่า 'อะไรก็ได้' โดยไม่เลือกเจาะจง: \"n'importe qui\" ('ใครก็ได้'), \"n'importe quoi\" ('อะไรก็ได้' หรือ 'เหลวไหล' ในภาษาพูด), \"n'importe où\", \"n'importe quand\", \"n'importe comment\" ('อย่างลวก ๆ') หน้านามใช้ \"n'importe quel\" ซึ่งต้องสอดคล้องกับนาม: \"n'importe quelle heure\" ข้อผิดพลาดที่พบบ่อย: ใช้คำถามเปล่า ๆ แทน 'ใดก็ได้' ให้พูดว่า \"je viens n'importe quand\" ไม่ใช่ 'je viens quand' เคล็ดลับ: \"n'importe lequel\" ใช้เมื่อเลือกจากสิ่งของหลายอย่าง ตัวอย่าง: \"n'importe qui peut venir\", \"Ne dis pas n'importe quoi\", \"n'importe quelle heure\""
  },
  "pronoms-indefinis-quiconque": {
   "t": "Quiconque, nul, autrui",
-  "x": "ภาษาเขียนประณีตใช้ \"quiconque\" (ผู้ใดก็ตามที่), \"nul ... ne\" (ไม่มีผู้ใด) และ \"autrui\" (ผู้อื่น มักอยู่หลังบุพบท): \"Quiconque ment sera puni\", \"Nul n'est censé ignorer la loi\", \"le respect d'autrui\" ส่วน \"chacun\" คือแต่ละคน \"certains\" คือบางคน"
+  "x": "ภาษาเขียนที่พิถีพิถันใช้ \"quiconque\" ('ใครก็ตามที่'), \"nul ... ne\" ('ไม่มีใคร') และ \"autrui\" ('คนอื่น' มักอยู่หลังบุพบท'): \"Quiconque ment sera puni\", \"Nul n'est censé ignorer la loi\", \"le respect d'autrui\" \"chacun\" แปลว่า 'แต่ละคน' และ \"certains\" แปลว่า 'บางคน' ข้อผิดพลาดที่พบบ่อย: เติม \"pas\" ใน \"nul ... ne\" ให้พูดว่า \"Nul ne le sait\" ไม่ใช่ 'nul ne le sait pas' เคล็ดลับ: \"quiconque\" ไม่ต้องมีคำนำหน้า และใช้กริยาเอกพจน์เพศชาย ส่วน \"chacun\" คู่กับ \"son\" หรือ \"sa\" ตัวอย่าง: \"Quiconque ment sera puni\", \"le respect d'autrui\", \"chacun prend son livre\""
  },
  "articulateurs-argumentation": {
   "t": "การจัดโครงสร้างข้อโต้แย้ง",
-  "x": "เรียบเรียงความคิดด้วยคำเชื่อม: \"d'abord\", \"ensuite\", \"enfin\" บอกลำดับ, \"d'une part ... d'autre part\" บอกสองด้าน, \"en outre\" และ \"de plus\" เพิ่มเติม, \"en revanche\" แสดงความต่าง, \"par conséquent\" บอกผล, \"en somme\" สรุป"
+  "x": "จัดระเบียบความคิดด้วยคำเชื่อม: \"d'abord\", \"ensuite\", \"enfin\" บอกลำดับ; \"d'une part ... d'autre part\" บอกสองด้าน; \"en outre\" และ \"de plus\" ใช้เพิ่มข้อมูล; \"en revanche\" ใช้เปรียบต่าง; \"par conséquent\" บอกผลลัพธ์; \"en somme\" ใช้สรุป ข้อผิดพลาดที่พบบ่อย: เปิดรายการแล้วไม่ปิด หลัง \"d'abord\" ต้องมี \"ensuite\" และ \"enfin\" ไม่ใช่ขั้นตอนเดียว และ \"d'une part\" ต้องคู่กับ \"d'autre part\" เคล็ดลับ: วางคำเชื่อมต้นประโยค แล้วตามด้วยจุลภาค ตัวอย่าง: \"D'abord, il faut lire\", \"En revanche, le prix est élevé\", \"Par conséquent, nous partons\""
  },
  "lettre-formelle": {
   "t": "จดหมายทางการ",
-  "x": "จดหมายทางการขึ้นต้นด้วย \"Madame, Monsieur,\" และใช้ \"vous\" คำขอที่พบบ่อย: \"Je vous prie de bien vouloir ...\", \"Je vous serais reconnaissant de ...\" เอกสารแนบ: \"Veuillez trouver ci-joint ...\" จบด้วยคำลงท้ายตายตัว เช่น \"Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées\""
+  "x": "จดหมายทางการขึ้นต้นด้วย \"Madame, Monsieur,\" และใช้ \"vous\" สำนวนขอร้องทั่วไป: \"Je vous prie de bien vouloir ...\", \"Je vous serais reconnaissant de ...\" การแนบเอกสาร: \"Veuillez trouver ci-joint ...\" ปิดท้ายด้วยประโยคตายตัว เช่น \"Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées\" ข้อผิดพลาดที่พบบ่อย: ลงท้ายสั้น ๆ แบบอังกฤษ ให้ใช้ประโยคปิดท้ายแบบเต็ม ไม่ใช่ 'Sincèrement' เคล็ดลับ: \"ci-joint\" ต้องสอดคล้องเมื่ออยู่หลังนาม: \"la pièce ci-jointe\" ตัวอย่าง: \"Je vous prie de bien vouloir m'envoyer un devis\", \"Veuillez trouver ci-joint mon CV\""
  },
  "registre-courant-soutenu": {
   "t": "ระดับภาษาทั่วไปและทางการ",
-  "x": "ภาษาฝรั่งเศสทางการเลือกคำและโครงสร้างต่างออกไป: \"demeurer\" แทน \"habiter\", \"solliciter\" แทน \"demander\", \"nous vous prions de patienter\" แทน \"attendez\", \"toutefois\" แทน \"mais\" และสลับประธานในคำถาม: \"Souhaitez-vous un reçu ?\" ควรเลือกระดับภาษาให้เหมาะกับสถานการณ์"
+  "x": "ภาษาฝรั่งเศสแบบทางการเลือกใช้คำและโครงสร้างอีกแบบ: \"demeurer\" แทน \"habiter\", \"solliciter\" แทน \"demander\", \"nous vous prions de patienter\" แทน \"attendez\", \"toutefois\" แทน \"mais\", และสลับที่ประธานในประโยคคำถาม: \"Souhaitez-vous un reçu ?\" ต้องเลือกระดับภาษาให้เหมาะกับสถานการณ์ ข้อผิดพลาดที่พบบ่อย: ปนระดับภาษาในข้อความเดียว ในธนาคารหรือจดหมายสมัครงานให้พูดว่า \"Souhaitez-vous un reçu ?\" ไม่ใช่ 'Tu veux un reçu ?' เคล็ดลับ: งานเขียนทางการคง \"vous\" และเลี่ยงคำสแลง ตัวอย่าง: \"Je sollicite un rendez-vous\", \"Toutefois, il reste un doute\", \"Nous vous prions de patienter\""
  },
  "euphonie": {
   "t": "L'on, -t- และการละเสียง",
-  "x": "ภาษาฝรั่งเศสเลี่ยงเสียงที่ชนกัน แทรก \"-t-\" เมื่อกริยาลงท้ายด้วยสระอยู่หน้า \"il\", \"elle\" หรือ \"on\": \"Va-t-il venir ?\" ในภาษาประณีตเขียน \"l'on\" หลัง \"que\", \"si\" หรือ \"et\" และ \"ma\", \"ta\", \"sa\" เปลี่ยนเป็น \"mon\", \"ton\", \"son\" หน้าสระ: \"mon amie\""
+  "x": "ภาษาฝรั่งเศสเลี่ยงเสียงที่ชนกัน ให้แทรก \"-t-\" เมื่อกริยาที่ลงท้ายด้วยสระอยู่หน้า \"il\", \"elle\" หรือ \"on\": \"Va-t-il venir ?\" ในสำนวนพิถีพิถันเขียน \"l'on\" หลัง \"que\", \"si\" หรือ \"et\" \"ma\", \"ta\", \"sa\" เปลี่ยนเป็น \"mon\", \"ton\", \"son\" หน้าสระ: \"mon amie\" ข้อผิดพลาดที่พบบ่อย: เขียนกริยากับสรรพนามติดกันเฉย ๆ ให้พูดว่า \"Va-t-il venir ?\" ไม่ใช่ 'Va-il venir ?' เคล็ดลับ: \"-t-\" เป็นเพียงตัวเชื่อมการสะกดระหว่างขีดกลางสองตัว ไม่ใช่ส่วนของกริยา และ \"l'on\" ก็คือ \"on\" หลังเสียงสระ จึงไม่บังคับ ตัวอย่าง: \"Parle-t-elle français ?\", \"si l'on veut\", \"mon amie\""
  },
  "concession-quoique-malgre": {
   "t": "Quoique, malgré, en dépit de",
-  "x": "\"quoique\" และ \"bien que\" ใช้ subjunctive: \"Quoiqu'il soit tard\" ส่วน \"malgré\" และ \"en dépit de\" ตามด้วยคำนาม: \"malgré la pluie\" และ \"tandis que\" กับ \"alors que\" ใช้ indicative เพื่อเทียบข้อเท็จจริงสองอย่างที่ต่างกัน: \"Il dort tandis que je travaille\""
+  "x": "\"quoique\" และ \"bien que\" ใช้กับ subjonctif: \"Quoiqu'il soit tard\" \"malgré\" และ \"en dépit de\" ตามด้วยนาม: \"malgré la pluie\" \"tandis que\" และ \"alors que\" ใช้กับ indicatif และเทียบสองข้อเท็จจริง: \"Il dort tandis que je travaille\" ข้อผิดพลาดที่พบบ่อย: วางอนุประโยคหลัง \"malgré\" ให้พูดว่า \"malgré la pluie\" ไม่ใช่ 'malgré il pleut' เคล็ดลับ: \"quoique\" เป็นคำเดียวและตัดสระหน้า \"il\", \"elle\", \"on\", \"un\" ส่วน \"quoi que\" สองคำแปลว่า 'ไม่ว่าอะไร' และใช้กับ subjonctif เช่นกัน ตัวอย่าง: \"Bien qu'il soit fatigué, il travaille\", \"en dépit de la fatigue\", \"Il dort tandis que je travaille\""
  },
  "but-cause-gerundif-participe": {
   "t": "Gerund และ participle บอกเหตุและวิธี",
-  "x": "Gerund คือ \"en\" กับ present participle มีประธานเดียวกับกริยาหลัก บอกเวลา วิธี หรือเงื่อนไข: \"En lisant, on apprend\" ส่วน participle เดี่ยวมักบอกเหตุ: \"Sachant qu'il pleuvrait, j'ai pris un parapluie\" และ \"tout en\" บอกการกระทำสองอย่างที่เกิดพร้อมกันหรือขัดกัน"
+  "x": "gérondif คือ \"en\" + participe présent ใช้ประธานเดียวกับกริยาหลัก และบอกเวลา วิธีการ หรือเงื่อนไข: \"En lisant, on apprend\" participe เดี่ยว ๆ มักบอกสาเหตุ: \"Sachant qu'il pleuvrait, j'ai pris un parapluie\" \"tout en\" บ่งบอกการกระทำสองอย่างที่เกิดพร้อมกันหรือขัดกัน ข้อผิดพลาดที่พบบ่อย: ใช้ \"en\" กับ infinitif ให้พูดว่า \"en lisant\" ไม่ใช่ 'en lire' gérondif ไม่เปลี่ยนรูปเลย และมีกริยาผิดปกติเพียงสามตัว: \"étant\", \"ayant\", \"sachant\" ตัวอย่าง: \"En lisant, on apprend\", \"Il chante tout en cuisinant\", \"Ayant fini, elle est partie\""
  },
  "proportion-plus-moins": {
   "t": "Plus ... plus, d'autant plus que",
-  "x": "การเปลี่ยนแปลงตามสัดส่วนให้วาง \"plus\", \"moins\" หรือ \"mieux\" ต้นอนุประโยคทั้งสองโดยไม่ใช้ \"que\": \"Plus on lit, plus on comprend\" ส่วน \"d'autant plus ... que\" แปลว่า 'ยิ่ง ... เพราะ': \"Je suis d'autant plus content que je ne m'y attendais pas\""
+  "x": "เมื่อบอกการเปลี่ยนแปลงตามสัดส่วน ให้วาง \"plus\", \"moins\" หรือ \"mieux\" ต้นทั้งสองอนุประโยคโดยไม่มี \"que\": \"Plus on lit, plus on comprend\" \"d'autant plus ... que\" แปลว่า 'ยิ่งเพราะว่า': \"Je suis d'autant plus content que je ne m'y attendais pas\" ข้อผิดพลาดที่พบบ่อย: ลอกแบบอังกฤษ 'the more ... the more' แล้วใส่ article ให้พูดว่า \"plus on lit, plus on comprend\" ไม่ใช่ 'le plus on lit, le plus on comprend' เคล็ดลับ: \"d'autant moins ... que\" ให้ความหมายตรงข้าม คือ 'ยิ่งน้อยลง' ตัวอย่าง: \"Plus on s'entraîne, mieux on joue\", \"d'autant plus que\""
  },
  "hypotheses-discours-indirect": {
   "t": "คำพูดรายงานที่แฝงท่าที",
-  "x": "เลือกกริยารายงานเพื่อแสดงท่าที: \"annoncer\" (ประกาศ), \"prétendre\" (อ้าง แฝงความสงสัย), \"soutenir\" (ยืนยัน), \"reconnaître\" (ยอมรับ) หลังกริยาบอกเล่าใช้ indicative ส่วนกริยาแสดงความเห็นที่ถูกปฏิเสธหรือ \"nier\" มักใช้ subjunctive: \"Il nie qu'il soit coupable\" กริยารายงานในอดีตทำให้กาลเลื่อน"
+  "x": "เลือกกริยารายงานเพื่อแสดงทัศนคติ: \"annoncer\" ('ประกาศ'), \"prétendre\" ('อ้างว่า' แฝงความสงสัย), \"soutenir\" ('ยืนยัน'), \"reconnaître\" ('ยอมรับ') หลังกริยาบอกเล่าใช้ indicatif ส่วนกริยาแสดงความเห็นที่ถูกปฏิเสธหรือ \"nier\" มักใช้ subjonctif: \"Il nie qu'il soit coupable\" เมื่อกริยารายงานเป็นอดีต กาลจะเลื่อน: ปัจจุบันเป็น imparfait, อนาคตเป็น conditionnel ข้อผิดพลาดที่พบบ่อย: เข้าใจ \"prétendre\" ว่า 'แกล้งทำ' จริง ๆ แปลว่า 'อ้างว่า' ส่วน 'แกล้งทำ' คือ \"faire semblant\" ตัวอย่าง: \"Il annonce son départ\", \"Elle prétend tout savoir\", \"Il reconnaît son erreur\""
  },
  "passe-simple-subjonctif-imparfait": {
   "t": "Imperfect และ pluperfect subjunctive",
-  "x": "ร้อยแก้วคลาสสิกใช้ imperfect subjunctive (\"qu'il parlât\", \"qu'on entendît\") และ pluperfect subjunctive (\"qu'il eût parlé\", \"qu'elle fût venue\") เครื่องหมาย circumflex ช่วยแยก \"il eût\" และ \"il fût\" จาก passé simple \"il eut\", \"il fut\" ควรฝึกอ่านให้เข้าใจ"
+  "x": "ร้อยแก้วคลาสสิกใช้ subjonctif imparfait (\"qu'il parlât\", \"qu'on entendît\") และ subjonctif plus-que-parfait (\"qu'il eût parlé\", \"qu'elle fût venue\") เครื่องหมาย circumflex แยก \"il eût\" และ \"il fût\" ออกจาก passé simple \"il eut\", \"il fut\" ควรฝึกอ่านให้ออก ข้อผิดพลาดที่พบบ่อย: ลืม circumflex ให้เขียน \"il eût fini\" ไม่ใช่ 'il eut fini' เมื่อหมายถึง subjonctif เคล็ดลับ: ใช้หลังกริยาหลักอดีตหรือ conditionnel ส่วนภาษาพูดสมัยใหม่ใช้ subjonctif présent แทน ตัวอย่าง: \"Il fallait qu'il parlât\", \"Je doutais qu'elle fût venue\", \"bien qu'il eût parlé\""
  },
  "conditionnel-passe-2e-forme": {
   "t": "conditionnel passé รูปที่สอง",
-  "x": "ภาษาวรรณกรรมอาจใช้รูปที่เหมือน plus-que-parfait du subjonctif แทน conditionnel passé: \"j'eusse aimé\" หมายถึง \"j'aurais aimé\" และ \"il fût venu\" หมายถึง \"il serait venu\" รูปนี้ใช้ได้ทั้งสองอนุประโยค: \"S'il eût su, il fût resté\""
+  "x": "ภาษาฝรั่งเศสเชิงวรรณกรรมอาจใช้รูปที่เหมือนกับ subjonctif plus-que-parfait แทน conditionnel passé: \"j'eusse aimé\" หมายถึง \"j'aurais aimé\", \"il fût venu\" หมายถึง \"il serait venu\" ใช้ได้ทั้งสองอนุประโยค: \"S'il eût su, il fût resté\" ข้อผิดพลาดที่พบบ่อย: ใช้รูปนี้ในชีวิตประจำวัน ในที่นั้นให้คง \"j'aurais aimé\" และสงวน \"j'eusse aimé\" ไว้สำหรับการอ่านและงานเขียนทางการ เคล็ดลับ: สร้างจาก \"eusse\", \"eût\" หรือ \"fusse\", \"fût\" + กริยาช่อง 3 และ \"S'il eût su\" ใช้แทน \"S'il avait su\" ตัวอย่าง: \"j'eusse aimé voir cela\", \"il fût venu\", \"S'il eût su, il fût resté\""
  },
  "inversion-hypothese-litteraire": {
   "t": "การสลับประธานเพื่อสมมติ",
-  "x": "ในภาษาฝรั่งเศสชั้นสูง การสลับกริยากับประธานอาจแปลว่า 'แม้ว่า': \"fût-il malade\" (แม้เขาจะป่วย), \"dût-il en souffrir\" (แม้เขาจะต้องทุกข์เพราะเรื่องนั้น), \"eût-il raison\" (แม้เขาจะเป็นฝ่ายถูกในตอนนั้น) ประโยคหลักตามมา มักเป็น conditional หรืออนาคต"
+  "x": "ในภาษาระดับสูง การสลับที่กริยากับประธานแสดงความหมาย 'ต่อให้' ได้: \"fût-il malade\" ('ต่อให้เขาป่วย'), \"dût-il en souffrir\" ('ต่อให้เขาต้องเจ็บปวด'), \"eût-il raison\" ('ต่อให้เขาถูก') ประโยคหลักตามมา มักเป็น conditionnel หรืออนาคต ข้อผิดพลาดที่พบบ่อย: เติม \"si\" ให้พูดว่า \"fût-il malade\" ไม่ใช่ 'si fût-il malade' เคล็ดลับ: กริยาเป็น subjonctif imparfait และที่พบบ่อยมีแค่ \"être\", \"devoir\" และ \"avoir\" กับสำนวนตายตัว \"fût-ce\" ('ต่อให้เป็น') ตัวอย่าง: \"Fût-il malade, il viendra\", \"dût-il en souffrir, il partira\", \"fût-ce pour un instant\""
  },
  "subj-valeurs-hypothese-sans-si": {
   "t": "สมมติและยอมความโดยไม่ใช้ si",
-  "x": "\"que\" กับ subjunctive ใช้แทน \"si\" หรือบอกทางเลือกได้: \"Qu'il vienne, et je lui dirai tout\", \"Qu'il pleuve ou qu'il vente, nous partirons\" ในทางกลับกัน \"sans doute que\" และ \"peut-être que\" นำข้อสันนิษฐานที่ใช้ indicative หรือ conditional"
+  "x": "\"que\" + subjonctif ใช้แทน \"si\" หรือบอกทางเลือกได้: \"Qu'il vienne, et je lui dirai tout\", \"Qu'il pleuve ou qu'il vente, nous partirons\" ในทางตรงข้าม \"sans doute que\" และ \"peut-être que\" นำสมมติฐานด้วย indicatif หรือ conditionnel ข้อผิดพลาดที่พบบ่อย: ใช้ subjonctif หลัง \"peut-être que\" ให้พูดว่า \"peut-être que tu as raison\" ไม่ใช่ 'peut-être que tu aies raison' เคล็ดลับ: อนุประโยค \"que\" อยู่ต้นประโยค ตัวอย่าง: \"Qu'il vienne, et je lui dirai tout\", \"Qu'il pleuve ou qu'il vente, nous partirons\""
  },
  "ps-succession-recits": {
   "t": "Passé simple กับ imparfait ในเรื่องเล่า",
-  "x": "ในเรื่องเล่าที่เป็นภาษาเขียน \"imparfait\" วางฉากและบรรยายกิจวัตร ส่วน \"passé simple\" ให้เหตุการณ์ต่อเนื่องที่ขับเคลื่อนเรื่อง: \"Le soleil brillait ; soudain, un cri retentit\" ยึดหลักเดียว คือแยกฉากหลังกับเหตุการณ์หน้าฉาก"
+  "x": "ในเรื่องเล่าที่เขียน \"imparfait\" วางฉากและบรรยายนิสัย ส่วน \"passé simple\" บอกเหตุการณ์ต่อเนื่องที่ขับเคลื่อนเรื่อง: \"Le soleil brillait ; soudain, un cri retentit\" ให้ยึดตรรกะเดียว คือฉากหลังกับเหตุการณ์หลัก ข้อผิดพลาดที่พบบ่อย: ใช้ passé simple บรรยายสภาพ ให้พูดว่า \"Il faisait beau\" ไม่ใช่ 'Il fit beau' เคล็ดลับ: passé simple ส่วนใหญ่ใช้บุรุษที่สาม เช่น \"il parla\", \"ils finirent\" ส่วนในการพูดใช้ passé composé แทน ตัวอย่าง: \"Elle ouvrit la porte\", \"Il pleuvait quand elle entra\", \"Le soleil brillait ; soudain, un cri retentit\""
  },
  "present-historique": {
   "t": "ปัจจุบันกาลเชิงประวัติศาสตร์",
-  "x": "ปัจจุบันกาลใช้เล่าเหตุการณ์อดีตให้มีชีวิตชีวาได้ ทั้งในประวัติศาสตร์และเรื่องเล่า: \"En 1969, un homme marche sur la Lune\" เมื่อเลือกแล้วให้เล่าเป็นปัจจุบันกาลต่อเนื่อง เหตุการณ์ที่เกิดภายหลังอาจใช้อนาคตกาล: \"Il ignore qu'il deviendra célèbre\""
+  "x": "présent historique ใช้กาลปัจจุบันเล่าเหตุการณ์ในอดีตให้ดูสมจริง ใช้ในหนังสือประวัติศาสตร์และการเล่าเรื่อง: \"En 1969, un homme marche sur la Lune\" เมื่อเลือกใช้แล้วให้เล่าเป็นปัจจุบันตลอด เหตุการณ์ก่อนหน้าใช้ \"passé composé\" และเหตุการณ์ที่ตามมาใช้อนาคตได้: \"Il ignore qu'il deviendra célèbre\" ข้อผิดพลาดที่พบบ่อย: สลับกาลโดยไม่มีเหตุผล ให้พูดว่า \"Il entre, il regarde, il sourit\" ไม่ใช่ 'Il entre, il regardait, il sourira' เคล็ดลับ: ช่วยให้เรื่องเล่าเร็วขึ้น ตัวอย่าง: \"En 1789, le peuple prend la Bastille\", \"Napoléon meurt en 1821\", \"Soudain, la porte s'ouvre\""
  },
  "futur-valeurs-modales": {
   "t": "ความหมายเชิงมาลาของอนาคตกาล",
-  "x": "อนาคตกาลบอกได้มากกว่าเวลา: การคาดเดา (\"On sonne : ce sera le facteur\"), คำสั่งแบบสุภาพหรือเด็ดขาด (\"Vous voudrez bien signer ici\"), การพูดให้เบาลง (\"Je vous avouerai que j'hésite\") ส่วน future perfect ใช้คาดเดาเรื่องอดีตได้: \"Il aura oublié\""
+  "x": "กาลอนาคตแสดงได้มากกว่าเวลา ใช้เดาเรื่องปัจจุบัน: \"On sonne : ce sera le facteur\" ใช้สั่งอย่างสุภาพแต่หนักแน่น: \"Vous voudrez bien signer ici\" หรือใช้ลดทอนน้ำเสียงให้นุ่มลง: \"Je vous avouerai que j'hésite\" futur antérieur ใช้เดาเรื่องอดีต: \"Il aura oublié\" ข้อผิดพลาดที่พบบ่อย: ใช้ประโยคคำสั่งตรง ๆ ในที่ที่ต้องสุภาพ ให้พูดว่า \"Vous voudrez bien patienter\" ไม่ใช่ 'Patientez' เคล็ดลับ: การใช้เดามักใช้กับ \"être\" ตัวอย่าง: \"Il est en retard : il aura raté son train\", \"Ce sera un cadeau de Paul\", \"Vous voudrez bien patienter\""
  },
  "imparfait-valeurs-stylistiques": {
   "t": "การใช้ imparfait เชิงลีลา",
-  "x": "Imparfait บอกสิ่งที่เกือบเกิดขึ้น (\"Un pas de plus et je tombais\"), ทำให้คำขอนุ่มนวล (\"Je voulais vous demander un service\"), ชวนหลัง \"si\" (\"Si on sortait ?\") หรือเล่าเหตุการณ์เจาะจงให้มีรสวรรณกรรม: \"Deux ans plus tard, il mourait\""
+  "x": "นอกจากใช้บรรยาย \"imparfait\" ยังมีความหมายพิเศษ ใช้บอกสิ่งที่เกือบจะเกิด: \"Un pas de plus et je tombais\" ใช้ทำให้คำขอนุ่มนวล: \"Je voulais vous demander un service\" หลัง \"si\" ใช้เสนอแนะ: \"Si on sortait ?\" และในเรื่องเล่าเชิงวรรณกรรมให้เหตุการณ์ดูน่าตื่นเต้น: \"Deux ans plus tard, il mourait\" ข้อผิดพลาดที่พบบ่อย: พูดตรงเกินไป ให้พูดว่า \"Je voulais vous demander un service\" ไม่ใช่ 'Je veux un service' เคล็ดลับ: imparfait แบบสุภาพหมายถึงปัจจุบัน ตัวอย่าง: \"Un peu plus et il ratait son train\", \"Je venais vous voir\", \"Si on mangeait ensemble ?\""
  },
  "infinitif-narration-exclamation": {
   "t": "Infinitive แบบเล่าเรื่องและอุทาน",
-  "x": "ในการเล่าเรื่องที่มีชีวิตชีวา \"et\" ตามด้วยประธาน \"de\" และ infinitive ใช้แทนกริยาอดีต: \"Et lui de répondre qu'il n'en savait rien\" นอกจากนี้ infinitive ยังแสดงความประหลาดใจหรือความขุ่นเคืองได้: \"Moi, mentir ! Jamais !\", \"Dire qu'il était si jeune !\""
+  "x": "ในการเล่าเรื่องที่มีชีวิตชีวา \"et\" + ประธาน + \"de\" + infinitif ใช้แทนกริยาอดีตและทำให้เรื่องเร็วขึ้น: \"Et lui de répondre qu'il n'en savait rien\" infinitif แบบอุทาน ซึ่งไม่มีกริยาผันรูป แสดงความประหลาดใจหรือความไม่พอใจ: \"Moi, mentir ! Jamais !\", \"Dire qu'il était si jeune !\" ข้อผิดพลาดที่พบบ่อย: ลืม \"de\" ในการเล่าเรื่อง ให้พูดว่า \"Et elle de rire\" ไม่ใช่ 'Et elle rire' เคล็ดลับ: ทั้งสองแบบเป็นภาษาวรรณกรรมหรือแสดงอารมณ์มาก จึงควรเลี่ยงในรายงานทางการ ตัวอย่าง: \"Et les enfants de crier\", \"Elle, partir sans me prévenir !\", \"Dire que nous étions là !\""
  },
  "apposition-detachement": {
   "t": "คุณศัพท์แยกและวลีขยายนาม",
-  "x": "คุณศัพท์ participle หรือคำนามที่แยกออกมาให้ข้อมูลเพิ่มเกี่ยวกับประธานและผันตามประธาน: \"Ravie, elle accepta\", \"Paris, capitale de la France, attire les foules\" ส่วนที่แยกออกมาต้องอ้างถึงประธานของประโยค"
+  "x": "คุณศัพท์ participe หรือนามที่แยกออกมาเพิ่มข้อมูลเกี่ยวกับประธาน คั่นด้วยจุลภาค และสอดคล้องกับประธาน: \"Ravie, elle accepta\", \"Paris, capitale de la France, attire les foules\" ส่วนที่แยกออกมาต้องอ้างถึงประธานของประโยค ข้อผิดพลาดที่พบบ่อย: ไปโยงกับนามอื่น ให้พูดว่า \"Fatigué, il s'est couché\" ไม่ใช่ 'Fatigué, la porte était fermée' เคล็ดลับ: นามที่เป็น apposition มักไม่มี article ตัวอย่าง: \"Surpris, les enfants se turent\", \"Mon frère, médecin, travaille à Lyon\", \"Les voisins, fatigués, sont partis\""
  },
  "phrases-nominales": {
   "t": "ประโยคนามวลี",
-  "x": "ประโยคนามวลีไม่มีกริยาที่ผัน ใช้สร้างจังหวะ ภาพฉับพลัน หรือลีลาพาดหัวข่าว: \"Nuit noire. Pas un bruit.\", \"Hausse des prix en mars\" การกระทำกลายเป็นคำนาม: \"arriver\" เป็น \"arrivée\", \"partir\" เป็น \"départ\", \"baisser\" เป็น \"baisse\""
+  "x": "ประโยคนามไม่มีกริยาผันรูป ให้จังหวะ ภาพนิ่ง หรือเอฟเฟกต์พาดหัวข่าว: \"Nuit noire. Pas un bruit.\", \"Hausse des prix en mars\" การกระทำกลายเป็นนาม: \"arriver\" เป็น \"arrivée\", \"partir\" เป็น \"départ\", \"baisser\" เป็น \"baisse\" ข้อผิดพลาดที่พบบ่อย: ใส่กริยาในพาดหัว ให้พูดว่า \"Hausse des prix\" ไม่ใช่ 'Les prix sont en hausse' เมื่อต้องการสไตล์ข่าวสั้น เคล็ดลับ: ใช้ในงานบรรยาย ไดอารี โฆษณา และพาดหัวข่าว แต่ไม่ใช้ในจดหมายทางการ ตัวอย่าง: \"Retour du soleil\", \"Silence dans la salle\", \"Arrivée du président à midi\""
  },
  "chiasme-parallelisme": {
   "t": "โครงสร้างคู่ขนานและไขว้กลับ",
-  "x": "โครงสร้างคู่ขนานซ้ำรูปแบบเดิมเพื่อความสมดุล: \"Tel père, tel fils\" ส่วน chiasmus สะท้อนกลับแบบ ABBA: \"Il faut manger pour vivre et non vivre pour manger\" ทั้งสองทำให้ถ้อยคำน่าจดจำในสุนทรพจน์และเรียงความ"
+  "x": "parallélisme ซ้ำโครงสร้างเดิมเพื่อความสมดุลและจังหวะ: \"Tel père, tel fils\" chiasme สะท้อนโครงสร้างเป็นรูป ABBA: \"Il faut manger pour vivre et non vivre pour manger\" ทั้งสองแบบทำให้ประโยคจำง่ายในสุนทรพจน์ สุภาษิต และเรียงความ และ chiasme มักเพิ่มมิติทางความหมาย ข้อผิดพลาดที่พบบ่อย: ทำลายความสมมาตร ให้พูดว่า \"Plus on est de fous, plus on rit\" ไม่ใช่ 'Plus on est de fous, on rit plus' เคล็ดลับ: ให้สองส่วนยาวเท่ากัน ตัวอย่าง: \"Tel maître, tel valet\", \"Plus je te vois, plus je t'aime\", \"Blanc bonnet et bonnet blanc\""
  },
  "concession-litteraire-si-que": {
   "t": "Si ... que, tout ... que",
-  "x": "\"si\" ตามด้วยคุณศัพท์และ \"que\" ใช้ subjunctive: \"si riche qu'il soit\" ส่วน \"tout\" ตามด้วยคุณศัพท์หรือคำนามและ \"que\" มักใช้ indicative: \"tout savant qu'il est\" ทั้งสองแปลว่า 'ไม่ว่าจะ ... เพียงใด' หน้าคุณศัพท์เพศหญิงที่ขึ้นต้นด้วยพยัญชนะ \"tout\" ต้องผันตาม: \"toute puissante qu'elle est\""
+  "x": "\"si\" + คุณศัพท์ + \"que\" ใช้กับ subjonctif: \"si riche qu'il soit\" \"tout\" + คุณศัพท์หรือนาม + \"que\" มักใช้กับ indicatif: \"tout savant qu'il est\" ทั้งสองแบบแปลว่า 'ไม่ว่า ... เพียงใด' หรือ 'แม้ว่า ...' หน้าคุณศัพท์เพศหญิงที่ขึ้นต้นด้วยพยัญชนะ \"tout\" ต้องสอดคล้อง: \"toute puissante qu'elle est\" ข้อผิดพลาดที่พบบ่อย: ใช้ indicatif หลัง \"si ... que\" ให้พูดว่า \"si fort qu'il soit\" ไม่ใช่ 'si fort qu'il est' เคล็ดลับ: ทั้งสองแบบเป็นภาษาวรรณกรรม ในการพูดให้ใช้ \"même s'il est riche\" ตัวอย่าง: \"si fatigué que tu sois\", \"tout jeune qu'il est\", \"toute petite qu'elle est\""
  },
  "proposition-participiale": {
   "t": "อนุประโยค participle",
-  "x": "อนุประโยค participle มีประธานของตัวเองซึ่งต่างจากประธานประโยคหลัก: \"Le repas terminé, ils sortirent\", \"La pluie ayant cessé, on reprit la route\" บางวลีเป็นสำนวนตายตัว: \"cela dit\", \"ce point réglé\", \"toutes choses égales\" participle ผันตามประธานของตัวเอง"
+  "x": "อนุประโยค participe มีประธานของตัวเองซึ่งต่างจากประธานประโยคหลัก: \"Le repas terminé, ils sortirent\", \"La pluie ayant cessé, on reprit la route\" บางแบบเป็นสำนวนตายตัว: \"cela dit\", \"ce point réglé\", \"toutes choses égales\" participe สอดคล้องกับประธานของตัวเอง ข้อผิดพลาดที่พบบ่อย: ตัดประธานนั้นออก ให้พูดว่า \"La pluie ayant cessé, on partit\" ไม่ใช่ 'Ayant cessé, on partit' ซึ่งทำให้เข้าใจผิดว่า 'on' เป็นผู้หยุด เคล็ดลับ: เป็นภาษาทางการและภาษาเขียน ตัวอย่าง: \"Les invités partis, elle rangea\", \"Son travail fini, il rentra\", \"Les portes fermées, le silence revint\""
  },
  "pronoms-demonstratifs-litteraires": {
   "t": "Celui, celle, ceux",
-  "x": "\"celui\", \"celle\", \"ceux\", \"celles\" ใช้แทนคำนามและต้องมีส่วนขยาย: \"de\", \"qui\", \"que\", \"dont\" ถ้าใช้เดี่ยวต้องเติม \"-ci\" หรือ \"-là\" ในภาษาเขียน \"celui-ci\" หมายถึงสิ่งที่กล่าวถึงล่าสุด ('อย่างหลัง') และ \"celui-là\" หมายถึงสิ่งแรก ('อย่างแรก')"
+  "x": "\"celui\", \"celle\", \"ceux\", \"celles\" แทนนามและต้องมีส่วนเติมเต็ม: \"de\", \"qui\", \"que\", \"dont\" ถ้าอยู่เดี่ยว ๆ จะเติม \"-ci\" หรือ \"-là\" ในภาษาเขียน \"celui-ci\" หมายถึงสิ่งที่พูดถึงล่าสุด ('อันหลัง') และ \"celui-là\" หมายถึงสิ่งแรก ('อันแรก') ข้อผิดพลาดที่พบบ่อย: ลืมส่วนเติมเต็ม ให้พูดว่า \"Je prends celui qui est rouge\" ไม่ใช่ 'Je prends celui rouge' เคล็ดลับ: ทุกรูปสอดคล้องเพศและพจน์กับนามที่มันแทน ตัวอย่าง: \"Mon livre et celui de Paul\", \"Ceux qui travaillent réussissent\", \"Voici deux robes : celle-ci est plus chère\""
  },
  "pronom-neutre-le-attribut": {
   "t": "สรรพนาม le แบบกลาง",
-  "x": "\"le\" ที่ไม่ผันรูปใช้แทนคุณศัพท์ คำนามที่ไม่มีคำนำหน้า หรือความคิดทั้งหมดได้ ไม่ว่าเพศหรือพจน์ใด: \"Êtes-vous satisfaite ? Je le suis\", \"Ils sont prudents et le resteront\", \"Elle viendra, je le sais\""
+  "x": "\"le\" ที่ไม่เปลี่ยนรูปแทนคุณศัพท์ นามที่ไม่มี article หรือทั้งความคิดได้ ไม่ว่าเพศหรือพจน์ใด: \"Êtes-vous satisfaite ? Je le suis\", \"Ils sont prudents et le resteront\", \"Elle viendra, je le sais\" ข้อผิดพลาดที่พบบ่อย: ทำให้สอดคล้องกับประธาน ให้พูดว่า \"Elles le sont\" ไม่ใช่ 'Elles les sont' หรือ 'Elles la sont' เคล็ดลับ: มักตามหลัง \"être\", \"rester\" หรือ \"devenir\" ตัวอย่าง: \"Elles sont médecins et le resteront\", \"Il est plus grand qu'on ne le pense\", \"Vous êtes fatiguées ? Nous le sommes aussi\""
  },
  "possessif-article-parties-corps": {
   "t": "คำนำหน้านามกับอวัยวะ",
-  "x": "กับอวัยวะ ภาษาฝรั่งเศสมักใช้คำนำหน้านามเฉพาะ โดยมีสรรพนามสะท้อนหรือกรรมรองบอกเจ้าของ: \"Je me brosse les dents\", \"Il lui a pris la main\", \"Elle a les yeux bleus\" ใน \"Elle s'est lavé les mains\" participle ไม่ผันตาม"
+  "x": "กับอวัยวะร่างกาย ภาษาฝรั่งเศสมักใช้ article ระบุเฉพาะ และมักมีสรรพนามสะท้อนหรือกรรมรองบอกเจ้าของ: \"Je me brosse les dents\", \"Il lui a pris la main\", \"Elle a les yeux bleus\" ใน \"Elle s'est lavé les mains\" กริยาช่อง 3 ไม่สอดคล้อง เพราะกรรมตรงอยู่หลังกริยา ข้อผิดพลาดที่พบบ่อย: ใช้คำแสดงความเป็นเจ้าของแบบอังกฤษ ให้พูดว่า \"Je me lave les mains\" ไม่ใช่ 'Je lave mes mains' เคล็ดลับ: รูปแบบเดียวกันใช้กับอาการเจ็บ: \"avoir mal à\" ตัวอย่าง: \"Il a mal à la tête\", \"Elle lève la main\", \"Il m'a serré la main\""
  },
  "accord-participe-fait-laisse": {
   "t": "การผันของ fait, laissé และกริยาไร้บุคคล",
-  "x": "\"fait\" ที่ตามด้วย infinitive ไม่ผันตามเลย: \"la maison qu'il a fait construire\" การปฏิรูปการสะกดปี 1990 ยังอนุญาตให้ \"laissé\" หน้า infinitive ไม่ผันได้ participle ของกริยาไร้บุคคลไม่ผันรูป: \"les chaleurs qu'il a fait\", \"les efforts qu'il a fallu\""
+  "x": "\"fait\" ที่ตามด้วย infinitif ไม่สอดคล้อง: \"la maison qu'il a fait construire\" การปฏิรูปการสะกดปี 1990 ยังอนุญาตให้ \"laissé\" ไม่เปลี่ยนรูปก่อน infinitif กริยาช่อง 3 ของกริยา impersonnel ไม่เปลี่ยนรูป: \"les chaleurs qu'il a fait\", \"les efforts qu'il a fallu\" ข้อผิดพลาดที่พบบ่อย: ทำให้ \"fait\" สอดคล้องกับกรรม ให้พูดว่า \"les robes qu'elle a fait faire\" ไม่ใช่ 'les robes qu'elle a faites faire' ตัวอย่าง: \"les maisons qu'il a fait bâtir\", \"les orages qu'il y a eu\""
  },
  "accord-participe-coute-vecu": {
   "t": "การผันของ coûté, valu, vécu, couru",
-  "x": "เมื่อส่วนขยายบอกราคา ระยะเวลา หรือระยะทาง participle ไม่ผันรูป: \"les cent euros que ce livre a coûté\", \"les années qu'il a vécu ailleurs\" ในความหมายเปรียบเทียบที่มีกรรมตรงจริงจะผันตาม: \"les efforts que cela m'a coûtés\", \"les épreuves qu'il a vécues\", \"les risques courus\""
+  "x": "เมื่อส่วนเติมเต็มบอกราคา ระยะเวลา หรือระยะทาง กริยาช่อง 3 ไม่เปลี่ยนรูป: \"les cent euros que ce livre a coûté\", \"les années qu'il a vécu ailleurs\" ในความหมายเชิงเปรียบเทียบที่เป็นกรรมตรงจริง ๆ จะสอดคล้อง: \"les efforts que cela m'a coûtés\", \"les épreuves qu'il a vécues\", \"les risques courus\" ข้อผิดพลาดที่พบบ่อย: ทำให้สอดคล้องในความหมายเรื่องราคา ให้พูดว่า \"les mille euros que cette montre a coûté\" ไม่ใช่ 'les mille euros que cette montre a coûtés' เคล็ดลับ: ถ้าถามว่า 'เท่าไร?' ได้ ก็ไม่เปลี่ยนรูป ตัวอย่าง: \"les risques qu'ils ont courus\", \"les efforts que ce travail m'a coûtés\""
  },
  "accord-adjectifs-couleur": {
   "t": "คุณศัพท์บอกสีและคุณศัพท์ประสม",
-  "x": "สีประสมไม่ผันรูป (\"des yeux bleu clair\") เช่นเดียวกับสีที่มาจากคำนาม (\"des gants marron\", \"orange\") ยกเว้น \"rose\", \"mauve\" และอีกไม่กี่คำที่ผันตาม \"demi\" หน้าคำนามไม่ผัน (\"une demi-heure\") แต่เมื่ออยู่หลังจะผันตามเพศ (\"une heure et demie\")"
+  "x": "สีประกอบไม่เปลี่ยนรูป (\"des yeux bleu clair\") รวมทั้งสีที่มาจากนาม (\"des gants marron\", \"orange\") ยกเว้น \"rose\", \"mauve\" และอีกไม่กี่คำที่สอดคล้อง \"demi\" หน้านามไม่เปลี่ยนรูป (\"une demi-heure\") ส่วนหลังนามจะสอดคล้องเรื่องเพศ (\"une heure et demie\") ข้อผิดพลาดที่พบบ่อย: เติม -s ให้สีที่มาจากนาม ให้พูดว่า \"des robes orange\" ไม่ใช่ 'des robes oranges' เคล็ดลับ: \"demi\" หลังนามไม่เป็นพหูพจน์: \"deux heures et demie\" ตัวอย่าง: \"des chemises vert foncé\", \"des pulls roses\", \"deux heures et demie\""
  },
  "accord-sujet-collectif": {
   "t": "การผันกับประธานรวมหมู่",
-  "x": "หลัง \"la plupart des\" และ \"beaucoup de\" ที่ตามด้วยนามพหูพจน์ กริยาเป็นพหูพจน์ หลังคำรวมหมู่เช่น \"une foule de\" หรือ \"un groupe de\" กริยาผันตามคำที่ต้องการเน้น \"plus d'un\" ใช้เอกพจน์ แต่ \"moins de deux\" ใช้พหูพจน์"
+  "x": "หลัง \"la plupart des\" และ \"beaucoup de\" + นามพหูพจน์ กริยาเป็นพหูพจน์ หลังคำรวม เช่น \"une foule de\" หรือ \"un groupe de\" กริยาสอดคล้องกับคำที่คุณเน้น: เอกพจน์เมื่อมองกลุ่มเป็นหน่วยเดียว พหูพจน์เมื่อเน้นสมาชิก \"plus d'un\" ใช้เอกพจน์ ส่วน \"moins de deux\" ใช้พหูพจน์ ข้อผิดพลาดที่พบบ่อย: ใช้กริยาเอกพจน์หลัง \"beaucoup de\" ให้พูดว่า \"beaucoup de gens pensent\" ไม่ใช่ 'beaucoup de gens pense' ตัวอย่าง: \"Un groupe d'amis est arrivé\", \"Une foule de gens attendaient\", \"Plus d'un candidat a échoué\""
  },
  "quelque-quel-que-orthographe": {
   "t": "Quelque, quelques, quel que",
-  "x": "เขียน \"quel que\" เป็นสองคำหน้า \"être\" และผัน \"quel\" ตามประธาน (\"quelle que soit la raison\") \"quelque(s)\" หน้าคำนามแปลว่า 'บาง' เช่น \"quelques jours\" หน้าตัวเลข \"quelque\" แปลว่า 'ประมาณ' และไม่ผันรูป: \"quelque deux cents personnes\""
+  "x": "ก่อน \"être\" เขียน \"quel que\" เป็นสองคำ และ \"quel\" สอดคล้องกับประธาน (\"quelle que soit la raison\") \"quelque(s)\" หน้านามแปลว่า 'บาง': \"quelques jours\" หน้าตัวเลข \"quelque\" แปลว่า 'ประมาณ' และไม่เปลี่ยนรูป: \"quelque deux cents personnes\" เทียบกัน: \"quel que\" ตามด้วยกริยา subjonctif ส่วน \"quelque\" ตามด้วยนามหรือตัวเลข ข้อผิดพลาดที่พบบ่อย: เขียนเป็นคำเดียวหน้ากริยา ให้พูดว่า \"quel que soit le prix\" ไม่ใช่ 'quelque soit le prix' ตัวอย่าง: \"quels que soient vos choix\", \"quelques amis\", \"quelque vingt ans\""
  },
  "registre-litteraire-vocabulaire": {
   "t": "คำศัพท์ระดับสูง",
-  "x": "เรียงความและสุนทรพจน์นิยมคำที่แม่นยำ: \"demeurer\" แทน \"rester\", \"néanmoins\" แทน \"mais\", \"s'avérer\" แปลว่าปรากฏว่า, \"susciter\" แปลว่าก่อให้เกิด \"voire\" แปลว่า 'หรือแม้กระทั่ง' และ \"d'ailleurs\" แปลว่า 'อีกอย่าง' ความแม่นยำสำคัญกว่าคำหายาก"
+  "x": "เรียงความและสุนทรพจน์นิยมคำที่แม่นยำ: \"demeurer\" แทน \"rester\", \"néanmoins\" แทน \"mais\", \"s'avérer\" ('ปรากฏว่า'), \"susciter\" ('ปลุกเร้า') \"voire\" แปลว่า 'หรือแม้กระทั่ง' และ \"d'ailleurs\" แปลว่า 'อีกอย่าง' ความแม่นยำสำคัญกว่าคำหายาก เทียบกัน: \"demeurer\" และ \"rester\" แปลว่า 'อยู่ต่อ' เหมือนกัน แต่ \"demeurer\" ฟังเป็นภาษาเขียนและเป็นทางการ ข้อผิดพลาดที่พบบ่อย: ใช้คำทางการในการสนทนาทั่วไป ให้พูดว่า \"on reste à la maison\" ไม่ใช่ 'nous demeurons ici ce soir' ตัวอย่าง: \"Il demeure convaincu\", \"Le projet s'est avéré difficile\", \"Elle a suscité l'intérêt, voire l'admiration\""
  },
  "ironie-litote": {
   "t": "การพูดน้อยกินความมากและการประชด",
-  "x": "Litotes พูดน้อยแต่หมายมาก มักโดยปฏิเสธสิ่งตรงข้าม: \"Ce n'est pas mauvais\" แปลว่าดีมาก การใช้คำรื่นหูทำให้นุ่มนวล (\"il nous a quittés\" แทน 'เขาตายแล้ว') การประชดพูดตรงข้ามกับที่หมาย: \"Bravo, quelle réussite !\" หลังทำพลาด"
+  "x": "litote พูดน้อยเพื่อสื่อมาก มักด้วยการปฏิเสธสิ่งตรงข้าม: \"Ce n'est pas mauvais\" หมายความว่าดีมาก euphémisme ทำให้ความจริงที่หนักหนานุ่มลง (\"il nous a quittés\" แทน 'เขาเสียชีวิต') ironie พูดตรงข้ามกับที่หมายถึง: \"Bravo, quelle réussite !\" หลังความล้มเหลว เทียบกัน: litote พูดเบาแต่ยังคงทิศทางของความจริง ส่วน ironie กลับทิศ น้ำเสียงและบริบทบอกว่าเป็นแบบไหน ข้อผิดพลาดที่พบบ่อย: ตีความ litote เป็นคำตำหนิ \"Ce n'est pas mal\" แปลว่า 'ค่อนข้างดี' ไม่ใช่ 'แย่' ตัวอย่าง: \"Il n'est pas bête\", \"Elle s'est éteinte hier\", \"Quel beau temps !\" ตอนฝนตก"
  },
  "cohesion-anaphores": {
   "t": "การเชื่อมความด้วยคำนามอ้างย้อน",
-  "x": "เชื่อมประโยคโดยสรุปความคิดด้วยคำชี้เฉพาะกับคำนามกว้าง ๆ: \"Les prix montent. Cette hausse inquiète\" เลือกคำนามให้ตรงกับความคิด: \"ce phénomène\", \"cette mesure\", \"cette décision\", \"ces propos\" ช่วยเลี่ยงการซ้ำและแสดงมุมมองของผู้เขียน"
+  "x": "เพื่อเชื่อมประโยค ให้หยิบความคิดมาพูดซ้ำด้วยคำชี้เฉพาะ + นามทั่วไป: \"Les prix montent. Cette hausse inquiète\" เลือกนามที่เข้ากับความคิด: \"ce phénomène\", \"cette mesure\", \"cette décision\", \"ces propos\" ช่วยเลี่ยงการซ้ำคำและแสดงมุมมองของคุณ คำชี้เฉพาะสอดคล้องกับนาม: \"ce\" เพศชาย \"cette\" เพศหญิง \"ces\" พหูพจน์ ข้อผิดพลาดที่พบบ่อย: ซ้ำคำเดิม ให้พูดว่า \"Le maire a démissionné. Cette décision a surpris\" ไม่ใช่ 'Le maire a démissionné. Le maire a surpris' ตัวอย่าง: \"Il a menti. Ce geste a choqué\", \"Ces propos ont déplu\""
  },
  "prepositions-locutions-formelles": {
   "t": "วลีบุพบททางการ",
-  "x": "ภาษาฝรั่งเศสทางการใช้ \"au regard de\" (เมื่อพิจารณาตาม), \"eu égard à\" (โดยคำนึงถึง), \"en vertu de\" (โดยอาศัยอำนาจของ), \"quant à\" (ส่วนในเรื่อง), \"à l'encontre de\" (ขัดกับ), \"faute de\" (เพราะขาด) โดย \"à\" และ \"de\" รวมรูปกับ \"le\" และ \"les\": \"quant aux résultats\""
+  "x": "ภาษาฝรั่งเศสแบบทางการใช้ \"au regard de\" 'เมื่อพิจารณา', \"eu égard à\" 'โดยคำนึงถึง', \"en vertu de\" 'ตามอำนาจของ', \"quant à\" 'ส่วนเรื่อง', \"à l'encontre de\" 'ขัดต่อ', \"faute de\" 'เพราะขาด' \"à\" และ \"de\" รวมเสียงกับ \"le\" และ \"les\": \"quant aux résultats\" เทียบกัน: \"faute de\" ตามด้วยนามเปล่า ๆ (\"faute de temps\") ส่วนที่เหลือคง article ไว้ ข้อผิดพลาดที่พบบ่อย: ข้ามการรวมเสียง ให้พูดว่า \"eu égard au contexte\" ไม่ใช่ 'eu égard à le contexte' ตัวอย่าง: \"au regard du budget\", \"en vertu de la loi\", \"à l'encontre des règles\""
  },
  "de-vs-des-pluriel": {
   "t": "De หรือ des หน้าคุณศัพท์พหูพจน์",
-  "x": "ในภาษาประณีต \"des\" เปลี่ยนเป็น \"de\" หน้าคุณศัพท์พหูพจน์ที่อยู่หน้าคำนาม: \"de belles fleurs\", \"d'autres idées\" คง \"des\" ไว้เมื่อคุณศัพท์อยู่ข้างหลัง (\"des fleurs rouges\") และกับคำประสมตายตัว เช่น \"des petits pois\" หรือ \"des jeunes gens\""
+  "x": "ในภาษาที่พิถีพิถัน \"des\" เปลี่ยนเป็น \"de\" ก่อนคุณศัพท์พหูพจน์ที่วางหน้านาม: \"de belles fleurs\", \"d'autres idées\" คง \"des\" ไว้เมื่อคุณศัพท์อยู่หลังนาม (\"des fleurs rouges\") และกับคำประสมตายตัว เช่น \"des petits pois\" หรือ \"des jeunes gens\" เทียบกัน: มีแต่ article ไม่ระบุพหูพจน์ที่เปลี่ยน \"les\" และ \"ces\" คงเดิม ข้อผิดพลาดที่พบบ่อย: ใช้ \"de\" เมื่อคุณศัพท์อยู่หลังนาม ให้พูดว่า \"des fleurs rouges\" ไม่ใช่ 'de fleurs rouges' ภาษาพูดมักพูดว่า \"des belles fleurs\" แต่การเขียนนิยม \"de\" ตัวอย่าง: \"de grands arbres\", \"d'anciens amis\", \"des livres intéressants\""
  },
  "pronom-on-valeurs": {
   "t": "หน้าที่ของ on",
-  "x": "\"on\" แปลว่า 'เรา' (ไม่ทางการ), 'ผู้คน' หรือ 'ใครบางคน' กริยาเป็นบุรุษที่สามเอกพจน์เสมอ แต่เมื่อ \"on\" หมายถึง 'เรา' คุณศัพท์และ participle ที่ใช้กับ \"être\" อาจผันตามคนที่หมายถึง: \"Mon frère et moi, on est partis\" คำแสดงเจ้าของของ \"on\" ที่หมายถึงคนทั่วไปคือ \"son\""
+  "x": "\"on\" อาจหมายถึง 'เรา' (แบบไม่เป็นทางการ), 'คนเรา' หรือ 'ใครสักคน' กริยาเป็นบุรุษที่สามเอกพจน์เสมอ แต่เมื่อ \"on\" หมายถึง 'เรา' คุณศัพท์และกริยาช่อง 3 ที่ใช้กับ \"être\" อาจสอดคล้องกับคนที่หมายถึง: \"Mon frère et moi, on est partis\" คำแสดงความเป็นเจ้าของที่คู่กับ \"on\" แบบทั่วไปคือ \"son\" เทียบกัน: เมื่อหมายถึง 'เรา' ใช้ \"notre\" และ \"nos\" ได้เช่นกัน ข้อผิดพลาดที่พบบ่อย: ใช้กริยาพหูพจน์ ให้พูดว่า \"on part demain\" ไม่ใช่ 'on partent demain' ตัวอย่าง: \"On est arrivées hier\" (ผู้หญิงพูด), \"On doit respecter son voisin\", \"On a perdu nos clés\""
  },
  "emphase-pronoms-toniques": {
   "t": "สรรพนามเน้น",
-  "x": "สรรพนามเน้น (moi, toi, lui, elle, nous, vous, eux, elles) ใช้เน้นหรือเปรียบเทียบ: \"Moi, je reste\", \"plus grand que lui\" พูดว่า 'ฉันด้วย' และ 'ฉันก็ไม่เหมือนกัน' ด้วย \"moi aussi\" และ \"moi non plus\" ส่วน \"soi\" อ้างถึงประธานไม่เจาะจง: \"Chacun pour soi\""
+  "x": "สรรพนามเน้น (\"moi\", \"toi\", \"lui\", \"elle\", \"nous\", \"vous\", \"eux\", \"elles\") ใช้เน้นหรือเปรียบเทียบ: \"Moi, je reste\", \"plus grand que lui\" พูดว่า 'ฉันก็เหมือนกัน' และ 'ฉันก็ไม่เหมือนกัน' ด้วย \"moi aussi\" และ \"moi non plus\" \"soi\" อ้างถึงประธานที่ไม่เจาะจง: \"Chacun pour soi\" ข้อผิดพลาดที่พบบ่อย: ใช้สรรพนามประธานหลัง \"c'est\" ให้พูดว่า \"c'est moi\" ไม่ใช่ 'c'est je' เคล็ดลับ: \"soi\" คู่กับ \"on\", \"chacun\" หรือ \"personne\" ส่วน \"lui\" คู่กับ \"il\" ตัวอย่าง: \"C'est moi\", \"Eux, ils habitent à Lyon\", \"On doit penser à soi\""
  },
  "question-inversion-complexe": {
   "t": "คำถามทางการแบบซับซ้อน",
-  "x": "เมื่อประธานเป็นคำนาม คำถามทางการคงคำนามไว้หน้ากริยาแล้วใช้สรรพนามแทนซ้ำ: \"Pourquoi le train est-il en retard ?\", \"La directrice viendra-t-elle ?\" สรรพนามสอดคล้องกับคำนาม และ \"-t-\" ใช้คั่นสระสองตัว"
+  "x": "เมื่อประธานเป็นนาม คำถามทางการคงนามไว้หน้ากริยา แล้วย้ำด้วยสรรพนาม: \"Pourquoi le train est-il en retard ?\", \"La directrice viendra-t-elle ?\" สรรพนามสอดคล้องกับนาม และ \"-t-\" คั่นสระสองตัว เทียบกัน: ประธานที่เป็นสรรพนามสลับที่ได้โดยตรง (\"Viendra-t-elle ?\") แต่นามไม่เคยสลับ ข้อผิดพลาดที่พบบ่อย: สลับที่ตัวนามเอง ให้พูดว่า \"Le train est-il arrivé ?\" ไม่ใช่ 'Est le train arrivé ?' ตัวอย่าง: \"Marie a-t-elle appelé ?\", \"Les clients sont-ils satisfaits ?\""
  },
  "style-direct-libre": {
   "t": "การถ่ายทอดความคิดแบบอ้อมอิสระ",
-  "x": "การถ่ายทอดความคิดแบบอ้อมอิสระ (style indirect libre) รายงานความคิดโดยไม่มีกริยารายงานหรือ \"que\" กาลเลื่อนเหมือนคำพูดรายงาน (imparfait, conditionnel) แต่คำถามและคำอุทานคงรูปเดิม: \"Il hésita. Que ferait-il sans elle ?\" เสียงผู้เล่ากับความคิดตัวละครหลอมรวมกัน"
+  "x": "style indirect libre รายงานความคิดโดยไม่มีกริยารายงานหรือ \"que\": กาลเลื่อนเหมือนคำพูดทางอ้อม (imparfait, conditionnel) แต่คำถามและคำอุทานคงรูปเดิม: \"Il hésita. Que ferait-il sans elle ?\" เสียงผู้เล่าและความคิดของตัวละครผสานกัน เทียบกัน: คำพูดทางตรงใช้เครื่องหมายอัญประกาศและกาลปัจจุบัน ส่วนคำพูดทางอ้อมต้องมีกริยา เช่น \"se demander\" ข้อผิดพลาดที่พบบ่อย: เติมกริยาและ \"que\" ให้พูดว่า \"Elle était fatiguée. Quand dormirait-elle ?\" ไม่ใช่ 'Elle pensa qu'elle était fatiguée' ตัวอย่าง: \"Demain, il partirait enfin\""
  }
 }
