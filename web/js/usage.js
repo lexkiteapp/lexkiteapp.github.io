@@ -107,6 +107,8 @@
 .us-meta{margin:.35rem 0 0;font-size:13px;font-weight:700;color:var(--primary-text);display:flex;align-items:center;gap:.4rem}.us-meta i{width:6px;height:6px;border-radius:50%;background:var(--primary-text);flex:none}
 .us-hero{padding:1rem}.us-hero .us-mean{font-size:13.5px;margin-top:.6rem}
 .us-tipref{background:var(--gold-soft);border-color:var(--gold-text)}.us-tipref p{color:var(--gold-text)}
+.us-clr{position:absolute;inset-inline-end:3.9rem;width:28px;height:28px;display:grid;place-items:center;border:0;background:none;color:var(--muted);cursor:pointer;padding:0}.us-clr .material-symbols-rounded{font-size:18px}.us-ref #usQ{padding-inline-end:6.4rem}
+.us-jump{margin:0 -.2rem;padding:.1rem .2rem}.us-jump a{min-height:40px;font-size:13px;padding:.3rem .8rem}.us-jump a:first-child{background:var(--heading);color:var(--bg);border-color:var(--heading)}
 @media (prefers-reduced-motion:reduce){.us-cat,.us-chips a,.us-chips button{transition:none}.us-cat:hover,.us-chips a:hover{transform:none}}`;
     document.head.appendChild(s);
   }
@@ -173,6 +175,8 @@
     view.onclick = e => {
       const s = e.target.closest && e.target.closest('[data-usay]'); if (s) { e.preventDefault(); speak(s.dataset.usay, accent()); return; }
       const v = e.target.closest && e.target.closest('[data-usave]'); if (v) { e.preventDefault(); doSave(v); return; }
+      const cl = e.target.closest && e.target.closest('[data-clr]'); if (cl) { e.preventDefault(); const q = $('#usQ'); if (q) { q.value = ''; q.focus(); } return; }
+      const sh = e.target.closest && e.target.closest('[data-share]'); if (sh) { e.preventDefault(); const u = location.href; if (navigator.share) navigator.share({ title: document.title, url: u }).catch(() => {}); else if (navigator.clipboard) navigator.clipboard.writeText(u).then(() => toast(t('Đã sao chép')), () => {}); return; }
       const bm = e.target.closest && e.target.closest('[data-bm]'); if (bm) { e.preventDefault(); const q = view.querySelector('.us-queue [data-usave]'); if (q && !q.disabled) doSave(q); }
     };
     App.onCleanup(() => { view.onclick = null; clearTimeout(settleT); });
@@ -183,7 +187,7 @@
   function searchBox(val, tag) {
     return `<div class="us-search${tag ? ' us-ref' : ''}"><form class="search" id="usForm" role="search" autocomplete="off">${tag ? '<span class="material-symbols-rounded us-si" aria-hidden="true">search</span>' : ''}
       <input class="input" id="usQ" value="${esc(val)}" placeholder="${t('Gõ một từ, ví dụ: interested, depend, stop')}" aria-label="${t('Tìm cách dùng của từ')}" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="usList" spellcheck="false" autocapitalize="off" autocorrect="off" lang="en">
-      ${tag ? `<span class="us-tag">${esc(tag)}</span>` : ''}<button class="btn primary lg${tag ? ' us-go' : ''}"${tag ? ' tabindex="-1" aria-hidden="true"' : ''}>${t('Xem')}</button></form><ul class="us-list" id="usList" role="listbox" aria-label="${t('Gợi ý từ')}" hidden></ul></div>`;
+      ${tag ? `<button type="button" class="us-clr" data-clr aria-label="${t('Xóa ô tìm')}"><span class="material-symbols-rounded" aria-hidden="true">cancel</span></button><span class="us-tag">${esc(tag)}</span>` : ''}<button class="btn primary lg${tag ? ' us-go' : ''}"${tag ? ' tabindex="-1" aria-hidden="true"' : ''}>${t('Xem')}</button></form><ul class="us-list" id="usList" role="listbox" aria-label="${t('Gợi ý từ')}" hidden></ul></div>`;
   }
   function bindSearch() {
     const inp = $('#usQ'), list = $('#usList'); if (!inp) return;
@@ -469,7 +473,7 @@
     const jump = jumpSecs.length > 2 ? `<nav class="us-jump" aria-label="${t('Đi tới mục')}">${jumpSecs.map(([id, n]) => `<a href="#/usage/${enc(key)}" data-jump="${id === 'rl' ? 'usRl' : 'us-' + id}">${esc(n)}</a>`).join('')}</nav>` : '';
     const qPhrase = e0 && x0 ? e0.key + ' ' + x0.h : key;
     const queue = !idOnly ? `<section class="card us-sec us-queue" aria-label="${t('Lưu vào sổ')}"><b lang="en" translate="no">${esc(qPhrase)}</b>${saveBtn(qPhrase, x0 ? x0.vi : lib ? lib.vi : '', x0 ? x0.en : lib ? lib.def : '', x0 && x0.ex[0] ? exText(x0.ex[0]) : '', true)}</section>` : '';
-    put(searchBox(idOnly ? '' : key, tagTxt) + (nearW.length ? `<div class="us-near"><span>${t('Từ liên quan')}:</span>${nearW.map(w => wordLink(w)).join('')}</div>` : '') + '<!--ustabs-->' + jump + back() + tip
+    put(searchBox(idOnly ? '' : key, tagTxt) + (nearW.length ? `<div class="us-near"><span>${t('Gần giống')}:</span>${nearW.map(w => wordLink(w)).join('')}</div>` : '') + '<!--ustabs-->' + jump + back() + tip
       + `<section class="card us-hero" aria-labelledby="usW"><div class="us-top"><div style="min-width:0">
           <div class="us-wr"><h2 class="us-word" id="usW" lang="en" translate="no">${esc(title)}</h2>${lib && lib.ipa ? `<small class="us-ipa" lang="en" translate="no">${esc(lib.ipa)}</small>` : ''}</div>
           <p class="us-meta"><i aria-hidden="true"></i>${[...pos.map(p => esc(posName(p))), ...(lib && lib.level ? [esc(String(lib.level))] : [])].join(' • ')}</p></div>

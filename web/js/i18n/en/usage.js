@@ -100,4 +100,7 @@
 "Từ liên quan": "Related words",
 "Chưa có ghi chú cách dùng riêng cho “{w}”. Dưới đây là những gì Lexkite biết về từ này và các từ gần giống.": "There are no usage notes for “{w}” yet. Here is what Lexkite knows about this word, plus similar words.",
 "Có thể bạn muốn xem": "You might be looking for",
+'Tra cứu thực hành': 'Practical reference',
+'Gần giống': 'Similar',
+'Xóa ô tìm': 'Clear search',
 }); })(typeof self !== 'undefined' ? self : this);
