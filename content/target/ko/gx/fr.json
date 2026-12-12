@@ -1096,7 +1096,31 @@
  },
  "adnominal-adj": {
   "t": "형용사 + -(으)ㄴ + nom",
-  "x": "Pour placer un adjectif devant un nom, ajoutez ㄴ après voyelle (예쁘다 → 예쁜), 은 après consonne (작다 → 작은). \"예쁜 꽃을 샀어요.\" (J'ai acheté de jolies fleurs.) \"작은 방에 살아요.\" (J'habite une petite chambre.) Les irréguliers en ㅂ donnent 운 (춥다 → 추운), les radicaux en ㄹ le perdent (길다 → 긴). Les adjectifs en 있다 / 없다 prennent 는 : \"재미있는 책이에요.\" (C'est un livre intéressant.) Pas de forme en 해요 devant un nom."
+  "x": "Pour placer un adjectif devant un nom, ajoutez ㄴ après une voyelle (예쁘다 → 예쁜, 크다 → 큰) et 은 après une consonne (작다 → 작은, 좋다 → 좋은). \"예쁜 꽃을 샀어요.\" (J'ai acheté une jolie fleur.) \"작은 방에 살아요.\" (J'habite dans une petite chambre.) Les verbes irréguliers en ㅂ donnent 운 (춥다 → 추운, 맵다 → 매운) ; les radicaux en ㄹ perdent ㄹ (길다 → 긴). Les adjectifs en 있다 ou 없다 prennent 는 : \"재미있는 책이에요.\" (C'est un livre intéressant.) Ne mettez jamais la forme en 해요 ni la forme du dictionnaire (예뻐, 예쁘다) directement devant un nom. Sans nom, cette même forme est une fin de phrase normale : \"꽃이 예뻐요.\"",
+  "mw": [
+   "Devant un nom, le radical a besoin de ㄴ : 예쁜 꽃, et non 예쁘 꽃.",
+   "Les radicaux irréguliers en ㅂ passent à 운, et non à 은 : 추운 날씨, et non 춥은 날씨."
+  ],
+  "ow": {
+   "예쁠은": "예쁠은 mélange le modificateur du futur ㄹ et 은 ; devant un nom, un adjectif prend seulement ㄴ : 예쁜.",
+   "예뻐": "예뻐 est la forme de liaison de style 해요 ; devant un nom, il faut le modificateur 예쁜.",
+   "예쁘": "예쁘 est le radical nu et ne peut pas précéder un nom ; ajoutez ㄴ pour obtenir 예쁜.",
+   "클은": "클은 mélange ㄹ et 은 ; le radical 크 prend seulement ㄴ, ce qui donne 큰.",
+   "커": "커 est la forme en 해요 de 크다 ; devant un nom, il faut 큰.",
+   "크": "크 est le radical nu et ne peut pas modifier un nom ; ajoutez ㄴ pour obtenir 큰.",
+   "좋을은": "좋을은 empile deux terminaisons ; un radical à consonne finale prend seulement 은 devant un nom : 좋은.",
+   "좋아": "좋아 est la forme en 해요 de 좋다 ; devant un nom, il faut 좋은.",
+   "좋": "좋 est le radical nu et ne peut pas modifier un nom ; ajoutez 은 pour obtenir 좋은.",
+   "맵은": "맵은 ignore l'irrégularité en ㅂ ; 맵다 change ㅂ en 우 devant une voyelle, ce qui donne 매운.",
+   "맵는": "맵는 emploie le modificateur verbal du présent 는 ; les adjectifs prennent ㄴ / 은 (irrégulier en ㅂ : 매운).",
+   "매워": "매워 est la forme en 해요 de 맵다 ; devant un nom, il faut 매운.",
+   "작아": "작아 est la forme en 해요 de 작다 ; devant un nom, il faut 작은.",
+   "작다": "작다 est la forme du dictionnaire ; elle ne peut pas précéder un nom sans devenir 작은.",
+   "작는": "작는 emploie à tort le modificateur verbal 는 ; après une consonne, les adjectifs prennent 은 : 작은.",
+   "슬프다": "슬프다 est la forme du dictionnaire ; devant un nom, elle devient 슬픈.",
+   "슬퍼": "슬퍼 est la forme en 해요 de 슬프다 ; devant un nom, il faut 슬픈.",
+   "슬프는": "슬프는 emploie à tort le modificateur verbal 는 ; après une voyelle, les adjectifs prennent ㄴ : 슬픈."
+  }
  },
  "adnominal-present": {
   "t": "동사 + -는 + nom",
@@ -1116,39 +1140,183 @@
  },
  "adnominal-past": {
   "t": "동사 + -(으)ㄴ + nom – passé",
-  "x": "Pour une action achevée qui décrit un nom, ajoutez ㄴ après voyelle (보다 → 본), 은 après consonne (먹다 → 먹은). Les radicaux en ㄹ le perdent (만들다 → 만든) ; 듣다 donne 들은. \"어제 본 영화가 재미있었어요.\" (Le film que j'ai vu hier était amusant.) \"아침에 먹은 빵이 맛있었어요.\" (Le pain de ce matin était bon.) La même forme exprime le présent avec un adjectif (작은) mais le passé avec un verbe. Pas de 았 / 었 devant."
+  "x": "Pour décrire un nom par une action déjà faite, ajoutez ㄴ après une voyelle (보다 → 본, 사다 → 산) et 은 après une consonne (먹다 → 먹은, 찍다 → 찍은). Les radicaux en ㄹ perdent ㄹ (만들다 → 만든), et l'irrégulier en ㄷ change 듣다 en 들은. \"어제 본 영화가 재미있었어요.\" (Le film que j'ai vu hier était amusant.) \"아침에 먹은 빵이 맛있었어요.\" (Le pain que j'ai mangé ce matin était bon.) La terminaison a la même forme que pour l'adjectif, mais avec un verbe elle indique le passé, avec un adjectif le présent. N'ajoutez jamais 았 ou 었 avant : 먹었은 est faux. Comparez 먹는 (maintenant) et 먹을 (pas encore).",
+  "mw": [
+   "Après un radical à voyelle, le modificateur passé est seulement ㄴ : 본, et non 보은.",
+   "Les radicaux en ㄹ perdent ㄹ devant ㄴ : 만든, et non 만들은."
+  ],
+  "ow": {
+   "보는": "보는 est le modificateur du présent ; un film vu hier demande le modificateur du passé 본.",
+   "보": "보 est le radical nu et ne peut pas précéder un nom ; ajoutez ㄴ pour obtenir 본.",
+   "볼": "볼 est le modificateur du futur ; un événement passé demande 본.",
+   "만들": "만들 est le modificateur du futur (une chose à faire) ; le plat déjà préparé demande 만든.",
+   "만드는": "만드는 est le modificateur du présent ; pour un plat déjà préparé, il faut 만든.",
+   "만들은": "만들은 ajoute 은 à un radical en ㄹ ; les radicaux en ㄹ perdent ㄹ et prennent ㄴ : 만든.",
+   "사는": "사는 est le modificateur du présent (acheter maintenant, ou habiter) ; un sac acheté hier demande 산.",
+   "사은": "사은 ajoute 은 à un radical à voyelle ; un tel radical prend seulement ㄴ : 산.",
+   "살": "살 est le modificateur du futur (va acheter, ou habiter) ; un achat passé demande 산.",
+   "먹운": "먹운 n'est pas une vraie forme ; un radical à consonne prend 은 au modificateur passé : 먹은.",
+   "먹는": "먹는 est le modificateur du présent ; un déjeuner déjà mangé demande le modificateur passé 먹은.",
+   "먹을": "먹을 est le modificateur du futur ; pour un plat déjà mangé, il faut 먹은.",
+   "찍는": "찍는 est le modificateur du présent ; une photo déjà prise demande 찍은.",
+   "찍운": "찍운 n'est pas une vraie forme ; un radical à consonne prend 은 au modificateur passé : 찍은.",
+   "찍을": "찍을 est le modificateur du futur ; une photo déjà prise demande 찍은."
+  }
  },
  "adnominal-future": {
   "t": "동사 + -(으)ㄹ + nom – à faire",
-  "x": "Pour ce qui n'est pas encore fait, ajoutez ㄹ après voyelle (할), 을 après consonne (먹을) ; les radicaux en ㄹ restent tels quels (살 집). \"내일 먹을 음식을 준비해요.\" (Je prépare à manger pour demain.) \"오늘은 할 일이 많아요.\" (J'ai beaucoup à faire aujourd'hui.) \"마실 물 있어요?\" (Il y a de l'eau à boire ?) Signifie souvent « à faire » ou « pour faire », pas un futur strict. Comparez 먹는 (qu'on mange) et 먹은 (mangé)."
+  "x": "Pour une action pas encore faite, ajoutez ㄹ après une voyelle (하다 → 할, 보다 → 볼) et 을 après une consonne (먹다 → 먹을, 입다 → 입을) ; les radicaux en ㄹ restent tels quels (살다 → 살). \"내일 먹을 음식을 준비해요.\" (Je prépare de quoi manger demain.) \"오늘은 할 일이 많아요.\" (J'ai beaucoup à faire aujourd'hui.) \"마실 물 있어요?\" (Y a-t-il de l'eau à boire ?) Cette forme signifie souvent ‘à faire’ ou ‘pour faire’, pas seulement le futur. Comparez 먹는 (en train de manger), 먹은 (mangé) et 먹던 (avait l'habitude de manger). N'écrivez jamais 하을 ni 가을 pour un radical à voyelle : on y ajoute 을 alors que ㄹ suffit.",
+  "mw": [
+   "Une action pas encore faite demande le modificateur du futur : 먹을 음식, et non 먹는 음식.",
+   "Un radical à voyelle prend seulement ㄹ : 할 일, et non 하을 일."
+  ],
+  "ow": {
+   "먹을은": "먹을은 empile deux terminaisons ; devant le nom, le modificateur du futur est seulement 먹을.",
+   "먹던": "먹던 est le modificateur rétrospectif (avait l'habitude de manger) ; un repas préparé pour demain demande 먹을.",
+   "먹은": "먹은 est le modificateur du passé ; un plat qui reste à manger demande 먹을.",
+   "한": "한 est le modificateur du passé de 하다 ; une tâche encore à faire demande 할.",
+   "하던": "하던 est le modificateur rétrospectif (avait l'habitude de faire) ; ce qui reste à faire demande 할.",
+   "하을": "하을 ajoute 을 à un radical à voyelle ; un tel radical prend seulement ㄹ : 할.",
+   "본": "본 est le modificateur du passé ; un film pas encore regardé demande 볼.",
+   "보던": "보던 est le modificateur rétrospectif ; un film pas encore regardé demande 볼.",
+   "보을": "보을 ajoute 을 à un radical à voyelle ; un tel radical prend seulement ㄹ : 볼.",
+   "입던": "입던 est le modificateur rétrospectif (vêtements portés autrefois) ; des vêtements pour demain demandent 입을.",
+   "입은": "입은 est le modificateur du passé (vêtements déjà portés) ; des vêtements pour demain demandent 입을.",
+   "살던": "살던 est le modificateur rétrospectif (où j'habitais) ; un futur logement demande 살.",
+   "산": "산 est le modificateur du passé de 사다 ou 살다 ; une maison où habiter plus tard demande 살.",
+   "살을": "살을 ajoute 을 à un radical en ㄹ ; ces radicaux prennent seulement ㄹ, donc 살 reste tel quel.",
+   "가을": "가을 signifie ‘automne’ et ressemble aussi à 가 + 을 ; un radical à voyelle prend seulement ㄹ : 갈.",
+   "가던": "가던 est le modificateur rétrospectif (où j'allais) ; un lieu encore indécis demande 갈.",
+   "간": "간 est le modificateur du passé ; un lieu pas encore décidé demande le modificateur du futur 갈."
+  }
  },
  "nominalizer-gi": {
   "t": "-기 – transformer un verbe en nom",
-  "x": "Ajoutez 기 à tout radical pour former un nom : 읽기, 걷기, 말하기. Il désigne souvent des activités en général, des loisirs ou les points d'une liste, et prend des particules : \"저는 책 읽기를 좋아해요.\" (J'aime lire.) \"한국어 말하기가 어려워요.\" (Parler coréen est difficile.) \"요리하기를 배워요.\" (J'apprends à cuisiner.) On le trouve dans des tournures figées : -기 전에, -기 때문에, -기로 하다. Pour une action concrète que l'on voit ou vit, -는 것 est plus sûr."
+  "x": "Ajoutez 기 à n'importe quel radical verbal pour former un nom : 읽기, 걷기, 말하기. Il désigne des activités comme idées générales, des loisirs ou des éléments de liste, et prend ensuite des particules : \"저는 책 읽기를 좋아해요.\" (J'aime lire des livres.) \"한국어 말하기가 어려워요.\" (Parler coréen est difficile.) \"제 취미는 사진 찍기예요.\" (Mon passe-temps est de prendre des photos.) Il apparaît aussi dans des tournures figées : -기 전에, -기 때문에, -기로 하다, -기 시작하다. La forme est la même pour tous les verbes, sans changement selon la consonne finale. -는 것 est souvent plus sûr pour une action concrète que l'on voit ou vit.",
+  "mw": [
+   "La terminaison nominale est 기 et une particule la suit : 읽기를, et non 읽는를.",
+   "음 est une autre terminaison nominale et ne se combine pas ainsi : 말하기가, et non 말하음가."
+  ],
+  "ow": {
+   "고": "고 signifie \"et\" et relie des propositions ; il ne transforme pas un verbe en nom.",
+   "는": "는 est le modificateur du présent ou une particule de thème ; seul, il ne peut pas faire d'un verbe un nom.",
+   "음": "음 est une terminaison nominale plus rare, employée dans les avis et à l'écrit ; cette phrase courante demande 기.",
+   "지": "지 fait partie de -지 않다 (ne pas) et -지 못하다 ; il ne fait pas du verbe un nom.",
+   "게": "게 transforme un adjectif en adverbe (-게) ; ici il faut une forme nominale : 기."
+  }
  },
  "nominalizer-neun-geot": {
   "t": "-는 것 – le fait de",
-  "x": "Ajoutez 는 것 au radical verbal (les radicaux en ㄹ le perdent : 만드는 것). Toute la proposition devient un nom : \"저는 책을 읽는 것을 좋아해요.\" (J'aime lire.) \"아침에 일어나는 것이 힘들어요.\" (Se lever le matin est dur.) À l'oral, on contracte : 것이 → 게, 것을 → 걸, 것은 → 건. \"노래하는 게 재미있어요.\" (Chanter, c'est amusant.) 것 signifie aussi « chose » : 먹는 것 peut vouloir dire « nourriture » ; le contexte tranche."
+  "x": "Ajoutez 는 것 à un radical verbal (les radicaux en ㄹ perdent ㄹ : 만드는 것). Toute une proposition devient ainsi un nom : \"저는 책을 읽는 것을 좋아해요.\" (J'aime lire des livres.) \"아침에 일어나는 것이 힘들어요.\" (Se lever le matin est dur.) À l'oral, on abrège : 것이 → 게, 것을 → 걸, 것은 → 건. \"노래하는 게 재미있어요.\" (Chanter est amusant.) 것 signifie aussi ‘chose’, donc 먹는 것 peut vouloir dire ‘nourriture’ ; le contexte tranche. N'ajoutez pas de particule à la forme courte : 게 contient déjà 이, et 걸 contient déjà 을. Comparez avec -기, plus abstrait.",
+  "mw": [
+   "Le nom à employer est 것, et non 수 : 읽는 것을 좋아해요.",
+   "La forme courte 게 contient déjà la particule 이, n'en ajoutez pas une autre : 일어나는 게, et non 일어나는 걸이."
+  ],
+  "ow": {
+   "수": "수 est le nom de -(으)ㄹ 수 있다 (pouvoir) ; il ne signifie pas ‘l'acte de faire’, il faut donc 것.",
+   "줄": "줄 apparaît dans -(으)ㄹ 줄 알다 (savoir faire) ; ce n'est pas le nom pour ‘l'acte de’.",
+   "중": "중 signifie ‘au milieu de’ (공부하는 중) ; il ne transforme pas un verbe en nom.",
+   "데": "데 est un nom pour ‘lieu ou situation’ (-는 데 필요하다) ; il ne convient pas à ‘mon passe-temps est de prendre des photos’.",
+   "게": "게 est la forme courte de 것이 (sujet) ; cette phrase demande la forme de l'objet 걸.",
+   "거에": "거에 signifierait ‘à la chose’ avec une particule locative ; l'objet de 싫어하다 demande 걸.",
+   "거의": "거의 signifie ‘presque’ ; c'est un autre mot, pas la forme courte de 것을.",
+   "걸": "걸 est la forme courte de 것을 (objet) ; cette phrase contient 힘들다, qui demande la forme du sujet 게.",
+   "거를": "거를 est une graphie familière de 것을, mais la forme courte parlée est 걸."
+  }
  },
  "adverb-ge": {
   "t": "-게 – forme adverbiale, « -ment »",
-  "x": "Ajoutez 게 au radical d'un adjectif, sans changement après consonne : 맛있게, 크게, 예쁘게. Décrit la manière d'agir : \"음식을 맛있게 먹었어요.\" (Je me suis régalé.) \"크게 말해 주세요.\" (Parlez fort, s'il vous plaît.) \"방을 깨끗하게 청소했어요.\" (J'ai bien nettoyé la chambre.) Certains mots ont leur propre adverbe, à apprendre : 많이, 빨리, 일찍, et 잘 pour « bien ». « Aller vite » se dit donc 빨리 가요."
+  "x": "Ajoutez 게 à un radical d'adjectif, sans changement selon la consonne finale : 맛있게, 크게, 예쁘게. Il décrit la manière de faire une action : \"음식을 맛있게 먹었어요.\" (J'ai bien savouré le repas.) \"크게 말해 주세요.\" (Parlez fort, s'il vous plaît.) \"방을 깨끗하게 청소했어요.\" (J'ai nettoyé la chambre à fond.) Certains mots ont leur propre adverbe, à apprendre : 많이, 빨리, 일찍, et 잘 pour ‘bien’. Beaucoup d'adjectifs en 하다 prennent 히 ou 이 : 조용히, 깨끗이. On dit donc 빨리 가요 pour ‘aller vite’. Le motif -게 되다 signifie ‘en venir à’ et relève d'un autre emploi.",
+  "mw": [
+   "Utilisez 게 pour transformer l'adjectif en adverbe : 맛있게 먹었어요, et non 맛있는 먹었어요.",
+   "조용하다 prend 히, et non 게 : 조용히 해 주세요."
+  ],
+  "ow": {
+   "는": "는 fait modifier un nom par un adjectif (맛있는 음식) ; le verbe 먹다 demande la forme adverbiale 게.",
+   "어": "어 fait partie de la terminaison de style 해요 et ne peut pas se fixer ici au radical pour former un adverbe.",
+   "지": "지 apparaît dans -지 않다 (ne pas) ; il ne transforme pas un adjectif en adverbe.",
+   "로": "로 est une particule (par, vers) ; il ne forme pas d'adverbe à partir de 예쁘다 ou 조용하다.",
+   "이": "이 forme des adverbes à partir de certains mots (깨끗이), mais 조용하다 prend la forme 히.",
+   "히": "히 s'emploie avec certains adjectifs en 하다 (조용히), mais 크다 prend 게 : 크게.",
+   "고": "고 signifie ‘et’ et relie des propositions ; il ne fait pas de 크다 un adverbe.",
+   "기": "기 est la terminaison nominale (-기) ; il ne forme pas d'adverbe décrivant un verbe.",
+   "은": "은 est le modificateur d'adjectif ou une particule de thème ; devant le verbe 일어나다, il faut l'adverbe 늦게.",
+   "게": "게 transforme 맛있다, 예쁘다 ou 크다 en adverbes, mais 조용하다 prend 히 : 조용히."
+  }
  },
  "superlative-jeil": {
   "t": "더 / 가장 / 제일 – plus, le plus",
-  "x": "더 veut dire « plus » ; 가장 et 제일, « le plus ». Ils précèdent l'adjectif, l'adverbe ou le verbe et ne changent jamais : \"저는 겨울을 제일 좋아해요.\" (C'est l'hiver que je préfère.) \"이게 더 싸요.\" (Celui-ci est moins cher.) \"한국에서 가장 높은 산이에요.\" (C'est la plus haute montagne de Corée.) 제일 est un peu plus oral, 가장 un peu plus écrit. Pas 더 pour « le plus ». Pour préciser l'ensemble, 중에서 : \"과일 중에서 뭐가 제일 좋아요?\" (Quel fruit préférez-vous ?)"
+  "x": "더 signifie ‘plus’ ; 가장 et 제일 signifient ‘le plus’. Ils se placent devant l'adjectif, l'adverbe ou le groupe verbal et ne changent jamais de forme : \"저는 겨울을 제일 좋아해요.\" (J'aime l'hiver par-dessus tout.) \"이게 더 싸요.\" (Celui-ci est moins cher.) \"한국에서 가장 높은 산이에요.\" (C'est la plus haute montagne de Corée.) 제일 est un peu plus oral, 가장 un peu plus écrit. N'employez pas 더 pour ‘le plus’. Pour nommer l'ensemble, utilisez 중에서 : \"과일 중에서 뭐가 제일 좋아요?\" (Quel fruit préférez-vous ?) Pour comparer deux éléments, 보다 s'emploie avec 더 : \"어제보다 오늘이 더 추워요.\" (Il fait plus froid aujourd'hui qu'hier.)",
+  "mw": [
+   "Comparer deux choses avec 보다 demande 더, et non 제일 : 어제보다 더 추워요.",
+   "Choisir un élément dans tout un groupe (중에서) demande 가장 ou 제일, et non 더 : 딸기를 가장 좋아해요."
+  ],
+  "ow": {
+   "별로": "별로 signifie ‘pas très’ et demande un verbe négatif ; il ne peut pas exprimer ‘le plus’.",
+   "전혀": "전혀 signifie ‘pas du tout’ et demande un verbe négatif ; il ne peut pas exprimer ‘le plus’.",
+   "그다지": "그다지 signifie ‘pas tellement’ et demande un verbe négatif ; il ne peut pas exprimer ‘le plus’.",
+   "가장": "가장 signifie ‘le plus’ ; cette phrase compare seulement deux jours avec 보다, il faut donc 더.",
+   "더": "더 signifie ‘plus’ et compare deux choses ; un choix parmi tout un groupe demande 가장 ou 제일."
+  }
  },
  "frequency-adverbs": {
   "t": "자주 / 가끔 / 항상 – la fréquence",
-  "x": "항상 et 늘 signifient « toujours », 자주 « souvent », 가끔 « parfois », 별로 et 전혀 « pas très » et « jamais ». Ils précèdent généralement le verbe : \"저는 매일 운동해요.\" (Je fais du sport tous les jours.) \"주말에는 자주 산에 가요.\" (Le week-end, je vais souvent en montagne.) \"가끔 혼자 영화를 봐요.\" (Je vais parfois seul au cinéma.) 별로 et 전혀 exigent une négation : \"술은 전혀 안 마셔요.\" (Je ne bois jamais d'alcool.) Pour le nombre de fois, 번 : 일주일에 두 번."
+  "x": "항상 et 늘 signifient ‘toujours’, 자주 ‘souvent’, 가끔 ‘parfois’, 별로 et 전혀 ‘pas beaucoup’ et ‘jamais’. Ils se placent d'ordinaire devant le verbe : \"저는 매일 운동해요.\" (Je fais du sport tous les jours.) \"주말에는 자주 산에 가요.\" (Le week-end, je vais souvent en montagne.) \"가끔 혼자 영화를 봐요.\" (Je regarde parfois un film seul.) 별로 et 전혀 exigent une négation : \"술은 전혀 안 마셔요.\" (Je ne bois jamais d'alcool.) 매일 signifie ‘tous les jours’ : c'est un mot de temps, pas de degré. Pour dire combien de fois, utilisez 번 : 일주일에 두 번. L'ordre des mots est souple, mais l'adverbe reste près du verbe.",
+  "mw": [
+   "전혀 exige un verbe négatif : 전혀 안 마셔요, et non 전혀 마셔요.",
+   "별로 exige aussi une négation : 별로 안 마셔요, et non 별로 마셔요."
+  ],
+  "ow": {
+   "내일": "내일 signifie ‘demain’ ; c'est un mot de temps et il n'indique pas la fréquence d'une action.",
+   "어제": "어제 signifie ‘hier’ ; c'est un jour précis et non un mot de fréquence.",
+   "오늘밤": "오늘밤 signifie ‘ce soir’ ; c'est un moment précis et non un mot de fréquence.",
+   "왜": "왜 signifie ‘pourquoi’ ; c'est un mot interrogatif et non un adverbe de fréquence.",
+   "어디": "어디 signifie ‘où’ ; c'est un mot interrogatif et non un adverbe de fréquence.",
+   "언제": "언제 signifie ‘quand’ ; c'est un mot interrogatif et il ne veut pas dire ‘à quelle fréquence’.",
+   "뭐": "뭐 signifie ‘quoi’ ; c'est un mot interrogatif et non un adverbe de fréquence.",
+   "매일": "매일 signifie ‘tous les jours’ ; la phrase décrit quelque chose de très rare, il ne convient donc pas.",
+   "자주": "자주 signifie ‘souvent’ ; la phrase décrit des faits rares ou toujours vrais, il ne convient donc pas.",
+   "항상": "항상 signifie ‘toujours’ ; la phrase dit que cela n'arrive que rarement, il ne convient donc pas.",
+   "가끔": "가끔 signifie ‘parfois’ ; la phrase dit que l'ami est à l'heure à chaque fois, il ne convient donc pas.",
+   "전혀": "전혀 signifie ‘jamais’ et exige une négation ; la phrase est affirmative et demande un autre adverbe.",
+   "별로": "별로 signifie ‘pas beaucoup’ et exige une négation ; la phrase est affirmative et demande un autre adverbe."
+  }
  },
  "degree-adverbs": {
   "t": "아주 / 너무 / 조금 – le degré",
-  "x": "아주 et 정말 signifient « très, vraiment », 너무 « trop » (et familièrement « tellement »), 조금 ou 좀 « un peu ». Ils précèdent le mot qu'ils modifient : \"이 음식은 아주 맛있어요.\" (Ce plat est très bon.) \"가방이 너무 무거워요.\" (Le sac est trop lourd.) \"조금 피곤해요.\" (Je suis un peu fatigué.) 좀 adoucit aussi les demandes : 이것 좀 보세요. Avec un verbe d'action, « beaucoup » se dit 많이, pas 아주 : \"비가 많이 와요.\" (Il pleut beaucoup.)"
+  "x": "아주 et 정말 signifient ‘très, vraiment’, 너무 ‘trop’ (et, à l'oral familier, ‘tellement’), 조금 ou 좀 ‘un peu’. Placez-les devant le mot qu'ils modifient : \"이 음식은 아주 맛있어요.\" (Ce plat est très bon.) \"가방이 너무 무거워요.\" (Le sac est trop lourd.) \"조금 피곤해요.\" (Je suis un peu fatigué.) 너무 porte souvent une nuance légèrement négative de ‘plus qu'il ne faut’ ; il convient donc quand une conséquence suit, comme ne pas pouvoir acheter quelque chose. 좀 adoucit aussi les demandes : 이것 좀 보세요. Avec les verbes d'action, ‘beaucoup’ se dit 많이, pas 아주 : \"비가 많이 와요.\" (Il pleut beaucoup.)",
+  "mw": [
+   "아주 ne va pas avec un verbe d'action comme 오다 ; employez 많이 : 비가 많이 와요.",
+   "많이 va avec les verbes, pas avec les adjectifs ; devant 맛있다, employez 아주 : 아주 맛있어요."
+  ],
+  "ow": {
+   "내일": "내일 signifie ‘demain’ ; c'est un mot de temps et il ne peut pas exprimer l'intensité d'un adjectif.",
+   "누구": "누구 signifie ‘qui’ ; c'est un mot interrogatif et il ne peut pas exprimer le degré.",
+   "어제": "어제 signifie ‘hier’ ; c'est un mot de temps et il ne peut pas exprimer le degré.",
+   "어디": "어디 signifie ‘où’ ; c'est un mot interrogatif et il ne peut pas exprimer le degré.",
+   "별로": "별로 signifie ‘pas très’ et exige une négation ; une description affirmative demande 아주.",
+   "전혀": "전혀 signifie ‘pas du tout’ et exige une négation ; une description affirmative demande 아주.",
+   "안": "안 est l'adverbe de négation simple ; il rendrait la phrase négative, alors que le sens voulu est positif.",
+   "아주": "아주 signifie ‘très’ ; ce serait trop fort quand le locuteur veut seulement une petite quantité : 조금.",
+   "너무": "너무 signifie ‘trop’ ; pour une petite portion, il faut 조금.",
+   "못": "못 signifie ‘ne pas pouvoir’ et va avec les verbes ; il n'intensifie pas un adjectif comme 좋았어요."
+  }
  },
  "connectors-adverbs": {
   "t": "그리고 / 그래서 / 그런데 / 하지만",
-  "x": "Ils ouvrent une nouvelle phrase. 그리고 « et », 그래서 « donc », 그런데 « mais, au fait », 하지만 « cependant ». \"비가 왔어요. 그래서 집에 있었어요.\" (Il a plu. Je suis donc resté chez moi.) \"밥을 먹었어요. 그리고 산책했어요.\" (J'ai mangé. Et je me suis promené.) \"가고 싶어요. 하지만 시간이 없어요.\" (Je veux y aller. Mais je n'ai pas le temps.) 그런데 peut aussi changer de sujet. 그래서 ne peut introduire un ordre ; utilisez 그러니까. Dans une même phrase, -고, -아서 ou -지만."
+  "x": "Ces mots ouvrent une nouvelle phrase. 그리고 ‘et’, 그래서 ‘donc’, 그런데 ‘mais, au fait’, 하지만 ‘cependant’. \"비가 왔어요. 그래서 집에 있었어요.\" (Il a plu. Donc je suis resté à la maison.) \"밥을 먹었어요. 그리고 산책했어요.\" (J'ai mangé. Puis je me suis promené.) \"가고 싶어요. 하지만 시간이 없어요.\" (Je veux y aller. Mais je n'ai pas le temps.) 그런데 peut aussi changer de sujet. 그래서 ne peut pas introduire un ordre ; employez 그러니까. Dans une seule phrase, utilisez -고, -아서 ou -지만. Choisissez le connecteur selon le rapport entre les deux phrases : ajout, cause, contraste ou nouveau sujet.",
+  "mw": [
+   "Une cause et son résultat demandent 그래서, et non 그리고 : 비가 왔어요. 그래서 집에 있었어요.",
+   "Deux faits contrastés demandent 하지만, et non 그래서 : 맛있어요. 하지만 비싸요."
+  ],
+  "ow": {
+   "하지만": "하지만 signifie ‘cependant’ et marque le contraste ; ici la seconde phrase exprime un résultat ou un ajout.",
+   "그러면": "그러면 signifie ‘alors, dans ce cas’ et ouvre une condition ou l'étape suivante ; il n'énonce pas un résultat déjà survenu.",
+   "그렇지만": "그렇지만 signifie ‘néanmoins’ et marque le contraste ; ici la seconde phrase exprime un résultat ou un ajout.",
+   "그래서": "그래서 signifie ‘donc’ et marque un résultat ; ici la seconde phrase ajoute un fait ou marque un contraste.",
+   "그러니까": "그러니까 signifie ‘donc, par conséquent’ et s'emploie avant un ordre ou une opinion ; il ne convient pas à un simple constat de résultat.",
+   "왜냐하면": "왜냐하면 signifie ‘parce que’ et introduit une raison, qui vient après le résultat ; ici il inverserait la logique."
+  }
  },
  "only-man": {
   "t": "만 – seulement",
