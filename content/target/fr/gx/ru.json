@@ -237,239 +237,239 @@
  },
  "adverbes-ment": {
   "t": "Наречия на -ment",
-  "x": "Добавьте \"-ment\" к женской форме прилагательного: \"lent\" даёт \"lentement\", \"heureux\" даёт \"heureusement\". После гласной добавляйте к мужской: \"vrai\" даёт \"vraiment\". \"-ent\" превращается в \"-emment\": \"prudent\" даёт \"prudemment\". Примеры: \"lentement\", \"vraiment\", \"prudemment\"."
+  "x": "Большинство наречий образа действия оканчиваются на \"-ment\": суффикс добавляют к женской форме прилагательного, так \"lent\" даёт \"lentement\", а \"heureux\" даёт \"heureusement\". После гласной его добавляют к мужской форме: \"vrai\" даёт \"vraiment\". Прилагательные на \"-ent\" меняются на \"-emment\": \"prudent\" даёт \"prudemment\". Наречие стоит после глагола: \"il parle lentement\". Частая ошибка: добавлять \"-ment\" к мужской форме \"lent\"; говорите \"lentement\", а не 'lentment'. Совет: \"bien\" и \"mal\" - наречия без \"-ment\". Примеры: \"lentement\", \"vraiment\", \"prudemment\"."
  },
  "prep-pays-villes": {
   "t": "Страны и города",
-  "x": "Города: \"à Paris\", \"de Paris\". Страны женского рода: \"en France\", \"de France\". Страны мужского рода: \"au Japon\", \"du Japon\". Страны во мн. числе: \"aux États-Unis\", \"des États-Unis\". Примеры: \"en France\", \"au Japon\", \"aux États-Unis\", \"à Paris\"."
+  "x": "Предлог зависит от типа места. Города берут \"à\" ('в, на') и \"de\" ('из'): \"à Paris\", \"de Paris\". Страны женского рода, чаще на -e, берут \"en\" и \"de\": \"en France\", \"de France\". Страны мужского рода берут \"au\" и \"du\": \"au Japon\", \"du Japon\". Страны во множественном числе берут \"aux\" и \"des\": \"aux États-Unis\", \"des États-Unis\". Частая ошибка: \"à\" со страной; говорите \"j'habite en France\", а не 'j'habite à France'. Совет: страны мужского рода на гласную тоже берут \"en\": \"en Iran\". Примеры: \"en France\", \"au Japon\", \"aux États-Unis\", \"à Paris\"."
  },
  "depuis-pendant-il-y-a": {
   "t": "depuis, pendant, il y a",
-  "x": "\"depuis\" + настоящее время: то, что ещё продолжается (\"j'habite ici depuis deux ans\"). \"pendant\" + срок: как долго это длилось (\"j'ai dormi pendant huit heures\"). \"il y a\" + срок: как давно это было (\"il est parti il y a une heure\"). Примеры: \"depuis deux ans\", \"pendant trois heures\", \"il y a une heure\"."
+  "x": "Три выражения по-разному измеряют время. \"depuis\" + настоящее: действие ещё продолжается (\"j'habite ici depuis deux ans\"). \"pendant\" + срок: как долго это длилось (\"j'ai dormi pendant huit heures\"). \"il y a\" + срок: как давно это было (\"il est parti il y a une heure\"). Частая ошибка: ставить прошедшее время с \"depuis\", как в английском; говорите \"j'habite ici depuis deux ans\", а не 'j'ai habité ici depuis deux ans'. Совет: \"depuis\" может указывать и на начальный момент: \"depuis lundi\". Примеры: \"depuis deux ans\", \"pendant trois heures\", \"il y a une heure\"."
  },
  "passe-recent": {
   "t": "Недавнее прошлое: venir de",
-  "x": "Спрягайте \"venir\" в настоящем и добавьте \"de\" + инфинитив: \"je viens de finir\", \"nous venons de partir\". Перед гласным \"de\" превращается в \"d'\": \"il vient d'arriver\". Примеры: \"je viens de manger\", \"ils viennent de partir\"."
+  "x": "Ближайшее прошедшее: что-то только что произошло. Спрягайте \"venir\" в настоящем и добавьте \"de\" + инфинитив: \"je viens de finir\", \"nous venons de partir\". Перед гласной \"de\" становится \"d'\": \"il vient d'arriver\". В отличие от passé composé, которое просто сообщает о завершённом, \"venir de\" подчёркивает, что это было мгновение назад. Частая ошибка: пропуск \"de\"; говорите \"je viens de manger\", а не 'je viens manger', что значит 'я прихожу поесть'. Совет: с имперфектом это значит 'только что (было)': \"il venait d'arriver\". Примеры: \"je viens de manger\", \"ils viennent de partir\"."
  },
  "imperatif-negatif": {
   "t": "Отрицательное повелительное",
-  "x": "Поставьте \"ne … pas\" вокруг глагола в повелительном наклонении: \"ne pars pas !\", \"ne partons pas !\", \"ne partez pas !\". Местоимения остаются перед глаголом: \"ne le fais pas !\". Примеры: \"ne parle pas\", \"ne partez pas\"."
+  "x": "Чтобы запретить, поставьте \"ne … pas\" вокруг глагола в повелительном наклонении: \"ne pars pas !\", \"ne partons pas !\", \"ne partez pas !\". Формы глагола те же, что в утвердительном императиве (tu, nous, vous). Местоимения остаются перед глаголом: \"ne le fais pas !\", тогда как в утверждении они стоят после него: \"fais-le\". Частая ошибка: пропуск \"ne\"; говорите \"ne parle pas\", а не 'parle pas', что лишь разговорный сленг. Совет: перед гласной \"ne\" становится \"n'\": \"n'oublie pas\". Примеры: \"ne parle pas\", \"ne partez pas\", \"n'oublie pas\"."
  },
  "imperatif-pronoms": {
   "t": "Повелительное с местоимениями",
-  "x": "В утвердительном повелительном местоимение стоит после глагола через дефис: \"regarde-moi\", \"parlez-nous\", \"dis-lui\". \"me\" превращается в \"moi\". В отрицании порядок обычный: \"ne me regarde pas\". Примеры: \"regarde-moi\", \"dis-lui\", \"donne-le-moi\"."
+  "x": "В утвердительном императиве местоимение стоит после глагола через дефис: \"regarde-moi\", \"parlez-nous\", \"dis-lui\". После глагола \"me\" превращается в \"moi\", а \"te\" в \"toi\": \"lève-toi\". При двух местоимениях прямое идёт первым: \"donne-le-moi\". Отрицание сохраняет обычный порядок: \"ne me regarde pas\". Частая ошибка: ставить местоимение перед глаголом в утверждении; говорите \"regarde-moi\", а не 'me regarde'. Совет: \"moi\" сокращается перед \"en\": \"donne-m'en\". Примеры: \"regarde-moi\", \"dis-lui\", \"donne-le-moi\"."
  },
  "rel-qui-que": {
   "t": "qui и que",
-  "x": "\"qui\" заменяет подлежащее: \"la femme qui habite ici\". \"que\" заменяет прямое дополнение: \"le film que nous regardons\". Перед гласным \"que\" превращается в \"qu'\": \"le livre qu'il lit\". Примеры: \"l'homme qui parle\", \"le livre que je lis\"."
+  "x": "Относительное местоимение соединяет две части предложения и избегает повтора существительного. \"qui\" заменяет подлежащее: \"la femme qui habite ici\". \"que\" заменяет прямое дополнение: \"le film que nous regardons\". Перед гласной \"que\" становится \"qu'\": \"le livre qu'il lit\", но \"qui\" никогда не элидируется. Частая ошибка: \"que\" вместо подлежащего; говорите \"l'homme qui parle\", а не 'l'homme que parle'. Совет: в сложном времени причастие согласуется с дополнением при \"que\": \"les fleurs que j'ai achetées\". Примеры: \"l'homme qui parle\", \"le livre que je lis\", \"la femme qui habite ici\"."
  },
  "rel-ou": {
   "t": "où: где, когда",
-  "x": "\"où\" связывает место или время с придаточной частью: \"la maison où elle habite\", \"le jour où nous sommes partis\". Работает и для места, и для времени. Примеры: \"la ville où j'habite\", \"le jour où\"."
+  "x": "\"où\" связывает место или время с придаточным: \"la maison où elle habite\", \"le jour où nous sommes partis\". Оно подходит и для места, и для времени, поэтому после существительного отдельного слова для 'когда' не нужно. Это и вопросительное слово 'где?': \"où vas-tu ?\". Частая ошибка: \"quand\" после существительного времени; говорите \"le jour où nous sommes partis\", а не 'le jour quand nous sommes partis'. Совет: у \"où\" гравис; \"ou\" без него значит 'или'. Примеры: \"la ville où j'habite\", \"le jour où\", \"la maison où elle habite\"."
  },
  "il-faut": {
   "t": "il faut",
-  "x": "\"il faut\" + инфинитив значит «нужно»: \"il faut partir\". \"il faut\" + существительное значит «требуется»: \"il faut du temps\". Отрицание \"il ne faut pas\" значит «нельзя». Это безличный глагол: только \"il\". Примеры: \"il faut travailler\", \"il faut du temps\"."
+  "x": "\"il faut\" + инфинитив значит 'нужно, надо': \"il faut partir\". \"il faut\" + существительное значит 'требуется': \"il faut du temps\". Отрицание \"il ne faut pas\" значит 'нельзя', а не 'не нужно'. Это безличный глагол: только \"il\". Частая ошибка: другое подлежащее; говорите \"il faut partir\", а не 'nous faut partir'. Совет: чтобы указать, кому что нужно, добавьте косвенное местоимение: \"il nous faut du temps\" значит 'нам нужно время'. Для 'не обязательно' по-французски говорят \"il n'est pas nécessaire de\". Примеры: \"il faut travailler\", \"il faut du temps\", \"il ne faut pas fumer\"."
  },
  "neg-jamais-plus-rien": {
   "t": "jamais, plus, rien, personne",
-  "x": "Они заменяют \"pas\": \"ne … jamais\" (никогда), \"ne … plus\" (больше не), \"ne … rien\" (ничего), \"ne … personne\" (никого). \"rien\" и \"personne\" могут быть и подлежащим: \"personne ne vient\". Примеры: \"je ne mange jamais\", \"il ne travaille plus\", \"nous ne voyons personne\"."
+  "x": "Они заменяют \"pas\": \"ne … jamais\" ('никогда'), \"ne … plus\" ('больше не'), \"ne … rien\" ('ничего'), \"ne … personne\" ('никого'). \"rien\" и \"personne\" могут быть и подлежащим: \"personne ne vient\". В passé composé \"jamais\", \"plus\" и \"rien\" стоят между вспомогательным глаголом и причастием (\"il n'a rien dit\"), а \"personne\" после него (\"je n'ai vu personne\"). Частая ошибка: добавлять \"pas\"; говорите \"je ne mange jamais\", а не 'je ne mange jamais pas'. Совет: в речи \"ne\" часто опускают. Примеры: \"je ne mange jamais\", \"il ne travaille plus\", \"nous ne voyons personne\"."
  },
  "quantite-de": {
   "t": "Количество + de",
-  "x": "После слов количества ставьте \"de\" без артикля: \"beaucoup de travail\", \"un peu de sucre\", \"assez de temps\", \"trop de monde\", \"peu de gens\", \"une bouteille d'eau\". Примеры: \"beaucoup de travail\", \"un peu de sucre\", \"trop de monde\"."
+  "x": "После слов количества ставят \"de\" без артикля: \"beaucoup de travail\", \"un peu de sucre\", \"assez de temps\", \"trop de monde\", \"peu de gens\", \"une bouteille d'eau\". Контраст: без слова количества используется partitif, \"du pain\", а со словом количества говорят \"beaucoup de pain\". Частая ошибка: сохранять артикль; говорите \"beaucoup de travail\", а не 'beaucoup du travail'. Совет: перед гласной \"de\" становится \"d'\": \"beaucoup d'amis\". Примеры: \"beaucoup de travail\", \"un peu de sucre\", \"trop de monde\"."
  },
  "c-est-il-est": {
   "t": "c'est или il est?",
-  "x": "Используйте \"il est\" / \"elle est\" только с прилагательным или профессией: \"il est médecin\", \"elle est gentille\". Используйте \"c'est\", когда есть артикль или притяжательное: \"c'est un médecin\", \"c'est mon frère\". Примеры: \"c'est un médecin\", \"il est médecin\", \"elle est gentille\"."
+  "x": "\"il est\" / \"elle est\" + прилагательное или профессия без артикля: \"il est médecin\", \"elle est gentille\". \"c'est\" ставят, когда есть артикль или притяжательное слово: \"c'est un médecin\", \"c'est mon frère\". \"c'est\" вводит и имя или ударное местоимение: \"c'est Paul\", \"c'est moi\". Частая ошибка: \"il est\" перед артиклем; говорите \"c'est un médecin\", а не 'il est un médecin'. Совет: для общей мысли или только что названного \"c'est\" + прилагательное остаётся в мужском роде: \"c'est facile\". Примеры: \"c'est un médecin\", \"il est médecin\", \"elle est gentille\"."
  },
  "q-inversion": {
   "t": "Инверсия",
-  "x": "В аккуратной речи глагол ставится перед подлежащим-местоимением через дефис: \"parlez-vous ?\", \"où vas-tu ?\", \"que font-ils ?\". Если глагол оканчивается на гласную, добавьте \"-t-\": \"aime-t-il ?\". Примеры: \"parlez-vous\", \"où vas-tu\", \"que font-ils\"."
+  "x": "В аккуратной речи, чаще письменной или официальной, глагол переходит перед подлежащим-местоимением и соединяется дефисом: \"parlez-vous ?\", \"où vas-tu ?\", \"que font-ils ?\". Если глагол оканчивается на гласную, добавляется \"-t-\": \"aime-t-il ?\". В повседневной речи предпочитают \"est-ce que\" или повышение интонации: \"tu parles français ?\". Частая ошибка: инверсия с существительным; говорите \"Marie parle-t-elle ?\", а не 'parle Marie ?'. Совет: существительное остаётся впереди, а местоимение добавляется после глагола. Примеры: \"parlez-vous\", \"où vas-tu\", \"que font-ils\"."
  },
  "q-qui-que-quoi": {
   "t": "Кто и что",
-  "x": "\"qui\" спрашивает о людях, \"que\" и \"qu'est-ce que\" о вещах: \"qu'est-ce que tu fais ?\". После предлога используйте \"qui\" (люди) или \"quoi\" (вещи): \"avec qui ?\", \"de quoi parles-tu ?\". Примеры: \"qui est-ce ?\", \"qu'est-ce que tu fais ?\", \"de quoi parles-tu ?\"."
+  "x": "\"qui\" спрашивает о людях, \"que\" и \"qu'est-ce que\" о вещах: \"qu'est-ce que tu fais ?\". После предлога ставят \"qui\" (люди) или \"quoi\" (вещи): \"avec qui ?\", \"de quoi parles-tu ?\". Заметьте: \"que\" требует инверсии (\"que fais-tu ?\"), а \"qu'est-ce que\" сохраняет обычный порядок слов. Частая ошибка: \"que\" после предлога; говорите \"de quoi parles-tu ?\", а не 'de que parles-tu ?'. Совет: одиночное \"quoi\" разговорное: \"tu fais quoi ?\". Примеры: \"qui est-ce ?\", \"qu'est-ce que tu fais ?\", \"de quoi parles-tu ?\"."
  },
  "adj-irreguliers": {
   "t": "beau, nouveau, vieux",
-  "x": "У этих трёх есть особая форма перед гласным в мужском роде: \"beau\" даёт \"bel\", \"nouveau\" даёт \"nouvel\", \"vieux\" даёт \"vieil\". Женский род: \"belle\", \"nouvelle\", \"vieille\". Множественное число: \"beaux\", \"nouveaux\", \"vieux\". Примеры: \"un bel homme\", \"une nouvelle voiture\", \"un vieil ami\"."
+  "x": "У этих трёх особая форма перед существительным мужского рода в единственном числе, начинающимся с гласной: \"beau\" даёт \"bel\", \"nouveau\" даёт \"nouvel\", \"vieux\" даёт \"vieil\". Женский род: \"belle\", \"nouvelle\", \"vieille\". Множественное число: \"beaux\", \"nouveaux\", \"vieux\". Перед согласной остаётся обычная мужская форма: \"un beau garçon\". Частая ошибка: \"beau\" перед гласной; говорите \"un bel homme\", а не 'un beau homme'. Совет: все три обычно стоят перед существительным, как в \"un vieil ami\". Примеры: \"un bel homme\", \"une nouvelle voiture\", \"un vieil ami\"."
  },
  "connecteurs-temps": {
   "t": "Сначала, потом, наконец",
-  "x": "\"d'abord\" (сначала), \"ensuite\" или \"puis\" (потом), \"après\" (после), \"enfin\" (наконец) выстраивают действия по порядку: \"d'abord je mange, puis je pars, enfin j'arrive\". Примеры: \"d'abord\", \"ensuite\", \"puis\", \"enfin\"."
+  "x": "Слова последовательности упорядочивают действия: \"d'abord\" ('сначала'), \"ensuite\" или \"puis\" ('потом'), \"après\" ('после'), \"enfin\" ('наконец'). \"d'abord je mange, puis je pars, enfin j'arrive\". \"ensuite\" и \"puis\" близки по смыслу; \"puis\" легче в коротких цепочках, а \"ensuite\" подходит для длинных шагов. Частая ошибка: 'alors' в значении 'потом'; говорите \"puis je pars\", а не 'alors je pars', ведь \"alors\" значит 'поэтому'. Совет: в речи очень частотно \"et puis\". Примеры: \"d'abord\", \"ensuite\", \"puis\", \"enfin\"."
  },
  "si-present-futur": {
   "t": "si + présent, futur",
-  "x": "Для реальной возможности: \"si\" + настоящее время в условии, будущее (или повелительное) в следствии. \"si tu viens, je serai content\", \"si vous avez le temps, appelez-moi\". Никогда не ставьте будущее после \"si\". Перед \"il\" получается \"s'il\". Примеры: \"si tu viens, nous mangerons\", \"s'il pleut, je resterai\"."
+  "x": "Для реальной, вероятной возможности ставят \"si\" + настоящее в условии, а в следствии будущее или императив: \"si tu viens, je serai content\", \"si vous avez le temps, appelez-moi\". Порядок можно поменять: \"je resterai s'il pleut\". Перед \"il\" и \"ils\" \"si\" становится \"s'il\" или \"s'ils\", но никогда перед \"elle\". Частая ошибка: будущее после \"si\"; говорите \"si tu viens, nous mangerons\", а не 'si tu viendras, nous mangerons'. Примеры: \"si tu viens, nous mangerons\", \"s'il pleut, je resterai\"."
  },
  "savoir-connaitre": {
   "t": "savoir или connaître?",
-  "x": "\"savoir\" для фактов и умений: \"je sais nager\", \"je sais où il habite\". \"connaître\" для знакомства с людьми, местами и вещами: \"je connais Marie\", \"je connais cette ville\". Примеры: \"je sais nager\", \"je connais Paris\"."
+  "x": "\"savoir\" - для фактов, сведений и выученных умений: \"je sais nager\", \"je sais où il habite\". \"connaître\" - для знакомства с людьми, местами и вещами, которые вы встречали или посещали: \"je connais Marie\", \"je connais cette ville\". \"savoir\" ставят перед придаточным или инфинитивом, а \"connaître\" перед существительным. Частая ошибка: \"savoir\" с человеком; говорите \"je connais Marie\", а не 'je sais Marie'. Совет: \"savoir\" + инфинитив значит 'уметь'. Примеры: \"je sais nager\", \"je connais Paris\"."
  },
  "pres-irreguliers-2": {
   "t": "Ещё неправильные глаголы",
-  "x": "Учите их группами: \"lire\" (\"nous lisons\"), \"dire\" (\"vous dites\"), \"écrire\" (\"ils écrivent\"), \"voir\" (\"nous voyons\"), \"boire\" (\"ils boivent\"). Форма \"nous\" помогает образовать imparfait. Примеры: \"nous lisons\", \"vous dites\", \"ils écrivent\"."
+  "x": "Эти частые глаголы неправильные, поэтому учите их группами: \"lire\" (\"nous lisons\"), \"dire\" (\"vous dites\"), \"écrire\" (\"ils écrivent\"), \"voir\" (\"nous voyons\"), \"boire\" (\"ils boivent\"). Форма \"nous\" помогает построить imparfait: \"nous lisons\" даёт \"je lisais\". Частая ошибка: правильные окончания; говорите \"vous dites\", а не 'vous disez'. Совет: \"boire\" меняет основу: \"nous buvons\", но \"ils boivent\". Примеры: \"nous lisons\", \"vous dites\", \"ils écrivent\"."
  },
  "meteo-il": {
   "t": "Погода",
-  "x": "Используйте \"il fait\" + прилагательное (\"il fait beau, froid, chaud\") и глагол для дождя и снега (\"il pleut\", \"il neige\"). Подлежащее \"il\" пустое и не меняется. Вопрос: \"quel temps fait-il ?\". Примеры: \"il fait beau\", \"il pleut\", \"il neige\"."
+  "x": "\"il fait\" + прилагательное для состояния погоды (\"il fait beau, froid, chaud\") и один глагол для дождя и снега (\"il pleut\", \"il neige\"). Подлежащее \"il\" пустое и неизменное, поэтому множественного числа нет. Спрашивают \"quel temps fait-il ?\" и отвечают тем же глаголом. Частая ошибка: переводить 'it is sunny' через \"être\"; говорите \"il fait beau\", а не 'il est beau'. Совет: для ветра или тумана используйте \"il y a\": \"il y a du vent\". Примеры: \"il fait beau\", \"il pleut\", \"il neige\"."
  },
  "profession-sans-article": {
   "t": "Профессия без артикля",
-  "x": "После \"être\" профессия, национальность или религия идут без артикля: \"il est médecin\", \"elle est française\". С прилагательным нужен \"c'est un\": \"c'est un bon médecin\". Примеры: \"elle est infirmière\", \"il est professeur\"."
+  "x": "После \"être\" профессия, национальность или религия ведут себя как прилагательное, поэтому артикля нет: \"il est médecin\", \"elle est française\". Когда добавляется прилагательное или иное описание, переходите на \"c'est un\": \"c'est un bon médecin\". Частая ошибка: добавлять артикль, как в английском; говорите \"il est médecin\", а не 'il est un médecin'. Совет: женский род обычно добавляет -e, а у некоторых профессий меняется больше, как в \"elle est infirmière\". Примеры: \"elle est infirmière\", \"il est professeur\"."
  },
  "subj-il-faut-que": {
   "t": "Subjonctif: il faut que",
-  "x": "После \"il faut que\" ставится subjonctif. Правильные глаголы: возьмите основу \"ils\" настоящего времени и добавьте \"-e, -es, -e, -ions, -iez, -ent\": \"ils partent\" даёт \"que je parte\". Формы \"nous\" и \"vous\" похожи на imparfait. Примеры: \"il faut que tu viennes\", \"il faut que je parte\"."
+  "x": "После \"il faut que\" ставят сослагательное. Правильные глаголы берут основу настоящего времени \"ils\" и добавляют \"-e, -es, -e, -ions, -iez, -ent\": \"ils partent\" даёт \"que je parte\". Формы \"nous\" и \"vous\" похожи на imparfait: \"que nous partions\". Частая ошибка: изъявительное после \"que\"; говорите \"il faut que tu viennes\", а не 'il faut que tu viens'. Совет: если подлежащее не названо, достаточно \"il faut\" + инфинитив: \"il faut partir\". Примеры: \"il faut que tu viennes\", \"il faut que je parte\"."
  },
  "subj-vouloir-que": {
   "t": "vouloir que + subjonctif",
-  "x": "Если подлежащее меняется, \"vouloir que\", \"préférer que\", \"aimer mieux que\" и \"demander que\" требуют subjonctif: \"je veux que tu viennes\". Если подлежащее то же, используйте инфинитив: \"je veux venir\". Примеры: \"je veux que tu viennes\", \"elle veut que nous partions\"."
+  "x": "Когда подлежащее меняется, \"vouloir que\", \"préférer que\", \"aimer mieux que\" и \"demander que\" требуют сослагательного: \"je veux que tu viennes\". Если подлежащее одно и то же, берут инфинитив без \"que\". Частая ошибка: повторять подлежащее; говорите \"je veux venir\", а не 'je veux que je vienne'. Совет: \"espérer que\" - исключение, оно требует изъявительного: \"j'espère que tu viendras\". Примеры: \"je veux que tu viennes\", \"je veux venir\", \"elle veut que nous partions\"."
  },
  "subj-irreguliers": {
   "t": "Неправильный subjonctif",
-  "x": "Выучите наизусть: \"être\" (\"que je sois\"), \"avoir\" (\"que j'aie, qu'il ait\"), \"aller\" (\"que j'aille\"), \"faire\" (\"que je fasse\"), \"pouvoir\" (\"que je puisse\"), \"savoir\" (\"que je sache\"), \"vouloir\" (\"que je veuille\"). Примеры: \"que je sois\", \"qu'il ait\", \"que nous allions\", \"qu'ils fassent\"."
+  "x": "У этих глаголов неправильные основы сослагательного, их надо выучить: \"être\" (\"que je sois\"), \"avoir\" (\"que j'aie, qu'il ait\"), \"aller\" (\"que j'aille\"), \"faire\" (\"que je fasse\"), \"pouvoir\" (\"que je puisse\"), \"savoir\" (\"que je sache\"), \"vouloir\" (\"que je veuille\"). У \"être\" и \"avoir\" неправильны ещё и окончания. Частая ошибка: настоящее время; говорите \"il faut que je sois à l'heure\", а не 'il faut que je suis à l'heure'. Совет: \"nous\" и \"vous\" часто похожи на imparfait: \"que nous allions\". Примеры: \"que je sois\", \"qu'il ait\", \"que nous allions\", \"qu'ils fassent\"."
  },
  "subj-emotions": {
   "t": "Чувства + subjonctif",
-  "x": "После выражений эмоций (\"être content que\", \"être triste que\", \"regretter que\", \"avoir peur que\", \"être surpris que\") ставится subjonctif, если подлежащее меняется. Примеры: \"je suis content que tu sois là\", \"elle regrette que nous partions\"."
+  "x": "После выражений эмоций (\"être content que\", \"être triste que\", \"regretter que\", \"avoir peur que\", \"être surpris que\") ставят сослагательное, когда подлежащее меняется. Если подлежащее то же, берут \"de\" + инфинитив: \"je suis content de partir\". Частая ошибка: изъявительное после чувства; говорите \"je suis content que tu sois là\", а не 'je suis content que tu es là'. Совет: \"être heureux que\" и \"être désolé que\" работают так же. Примеры: \"je suis content que tu sois là\", \"elle regrette que nous partions\"."
  },
  "subj-vs-indic": {
   "t": "Indicatif или subjonctif?",
-  "x": "Уверенность требует indicatif: \"je pense que\", \"je sais que\", \"il est sûr que\". Сомнение, отрицание и воля требуют subjonctif: \"je ne pense pas que\", \"je doute que\", \"il faut que\". \"Penser que\" в вопросе допускает оба варианта. Примеры: \"je pense qu'il a raison\", \"je ne pense pas qu'il ait raison\"."
+  "x": "Уверенность требует изъявительного: \"je pense que\", \"je sais que\", \"il est sûr que\". Сомнение, отрицание и воля требуют сослагательного: \"je ne pense pas que\", \"je doute que\", \"il faut que\". \"Penser que\" в вопросе допускает оба, и сослагательное выражает больше сомнения. Частая ошибка: сослагательное после утвердительного мнения; говорите \"je pense qu'il a raison\", а не 'je pense qu'il ait raison'. Совет: \"il est probable que\" требует изъявительного, а \"il est possible que\" сослагательного. Примеры: \"je pense qu'il a raison\", \"je ne pense pas qu'il ait raison\"."
  },
  "subj-conjonctions": {
   "t": "Союзы + subjonctif",
-  "x": "Некоторые союзы всегда требуют subjonctif: \"pour que\" (чтобы), \"avant que\" (прежде чем), \"bien que\" (хотя), \"à condition que\" (при условии, что), \"jusqu'à ce que\" (пока не). \"après que\" требует indicatif. Примеры: \"pour que tu comprennes\", \"avant que tu partes\", \"bien qu'il soit fatigué\"."
+  "x": "Некоторые союзы всегда требуют сослагательного: \"pour que\" ('чтобы'), \"avant que\" ('прежде чем'), \"bien que\" ('хотя'), \"à condition que\" ('при условии, что'), \"jusqu'à ce que\" ('пока не'). \"après que\" требует изъявительного: \"après que tu es parti\". Частая ошибка: изъявительное после \"avant que\"; говорите \"avant que tu partes\", а не 'avant que tu pars'. Совет: при одном подлежащем берут \"pour\" или \"avant de\" + инфинитив: \"avant de partir\". Примеры: \"pour que tu comprennes\", \"avant que tu partes\", \"bien qu'il soit fatigué\"."
  },
  "si-imparfait-cond": {
   "t": "si + imparfait, conditionnel",
-  "x": "Для воображаемых или маловероятных ситуаций: \"si\" + imparfait, а в следствии условное наклонение. \"si j'étais riche, je voyagerais\". Никогда не ставьте условное после \"si\". Примеры: \"si j'avais de l'argent\", \"j'achèterais une maison\"."
+  "x": "Для воображаемых или маловероятных ситуаций ставят \"si\" + imparfait, а в следствии conditionnel: \"si j'étais riche, je voyagerais\". Conditionnel - это основа будущего времени плюс окончания imparfait (-ais, -ais, -ait, -ions, -iez, -aient). После \"si\" кондиционал не ставят никогда. Частая ошибка: двойной кондиционал; говорите \"si j'avais de l'argent, j'achèterais\", а не 'si j'aurais de l'argent'. Совет: перед \"il\" \"si\" становится \"s'il\": \"s'il faisait beau, nous sortirions\". Примеры: \"si j'avais de l'argent\", \"j'achèterais une maison\"."
  },
  "cond-usage": {
   "t": "Условное: советы и желания",
-  "x": "\"conditionnel\" используют для советов (\"tu devrais\"), желаний (\"j'aimerais\") и вежливых предложений (\"on pourrait\"). С \"devoir\", \"pouvoir\" и \"vouloir\" оно очень частое. Примеры: \"tu devrais dormir\", \"nous aimerions voyager\"."
+  "x": "\"conditionnel\" даёт совет (\"tu devrais\"), выражает желания (\"j'aimerais\") и вежливые предложения (\"on pourrait\"). С \"devoir\", \"pouvoir\" и \"vouloir\" он очень частотен. Он мягче настоящего, поэтому вежливее. Частая ошибка: просить в настоящем времени, что звучит резко; говорите \"je voudrais un café\", а не 'je veux un café'. Совет: он строится от основы будущего времени с окончаниями imparfait, как в \"tu devrais\" и \"nous aimerions\". Примеры: \"tu devrais dormir\", \"nous aimerions voyager\"."
  },
  "cond-passe-regret": {
   "t": "Сожаления о прошлом",
-  "x": "Для того, чего не случилось: \"si\" + plus-que-parfait, conditionnel passé. \"si tu avais étudié, tu aurais réussi\". Conditionnel passé: \"avoir\" или \"être\" в условном наклонении + причастие. Примеры: \"si j'avais su\", \"je serais venu\"."
+  "x": "Для того, чего не случилось, ставят \"si\" + plus-que-parfait, а в следствии conditionnel passé: \"si tu avais étudié, tu aurais réussi\". Conditionnel passé - это \"avoir\" или \"être\" в кондиционале + причастие прошедшего времени; он выражает сожаление или упрёк о прошлом. Частая ошибка: кондиционал после \"si\"; говорите \"si tu avais étudié\", а не 'si tu aurais étudié'. Совет: у глаголов с \"être\" причастие согласуется: \"elle serait venue\". Примеры: \"si j'avais su\", \"je serais venu\"."
  },
  "plus-que-parfait-forme": {
   "t": "Plus-que-parfait: образование",
-  "x": "Вспомогательный глагол в \"imparfait\" + причастие: \"j'avais mangé\", \"elle était partie\", \"nous nous étions levés\". Выбор между \"avoir\" и \"être\" и согласование те же, что в passé composé. Примеры: \"j'avais fini\", \"nous étions partis\", \"elle avait mangé\"."
+  "x": "\"plus-que-parfait\" - это \"imparfait\" глагола \"avoir\" или \"être\" + причастие прошедшего времени: \"j'avais mangé\", \"elle était partie\", \"nous nous étions levés\". Выбор между \"avoir\" и \"être\" и согласование те же, что в \"passé composé\". Частая ошибка: вспомогательный глагол в настоящем; говорите \"j'avais fini\", а не 'j'ai fini', когда имеете в виду 'я уже закончил'. В отрицании \"ne\" и \"pas\" окружают вспомогательный глагол: \"il n'avait pas dormi\". Примеры: \"j'avais fini\", \"nous étions partis\", \"elle avait mangé\"."
  },
  "plus-que-parfait-usage": {
   "t": "Plus-que-parfait: употребление",
-  "x": "Используйте \"plus-que-parfait\" для действия, предшествовавшего другому действию в прошлом или моменту в прошлом: \"quand je suis arrivé, il était déjà parti\". Он часто объясняет причину: \"il était fatigué, il n'avait pas dormi\". Примеры: \"le film avait déjà commencé\", \"il n'avait pas dormi\"."
+  "x": "Используйте \"plus-que-parfait\" для действия, случившегося раньше другого прошлого действия или прошлого момента: \"quand je suis arrivé, il était déjà parti\". Он часто объясняет причину: \"il était fatigué, il n'avait pas dormi\". \"passé composé\" рассказывает об основных событиях по порядку; \"plus-que-parfait\" делает шаг назад. Частая ошибка: \"imparfait\" для более раннего действия; говорите \"il avait déjà mangé\", а не 'il mangeait déjà', чтобы сказать 'он уже поел'. Слово \"déjà\" часто на него указывает. Примеры: \"le film avait déjà commencé\", \"il n'avait pas dormi\"."
  },
  "di-present": {
   "t": "Косвенная речь (настоящее)",
-  "x": "С \"dire que\", \"répondre que\", \"expliquer que\" в настоящем времени время придаточной не меняется, меняются только местоимения и слова вроде \"mon\": \"« j'ai faim »\" → \"il dit qu'il a faim\". Примеры: \"il dit qu'il est fatigué\", \"elle répond qu'elle ne sait pas\"."
+  "x": "С \"dire que\", \"répondre que\" или \"expliquer que\" в настоящем время придаточного не меняется; меняются лишь местоимения и слова вроде \"mon\": \"« j'ai faim »\" даёт \"il dit qu'il a faim\". Прямая речь сохраняет слова говорящего, косвенная их приспосабливает. Частая ошибка: пропуск \"que\", как в английском пропускают 'that'; говорите \"il dit qu'il est fatigué\", а не 'il dit il est fatigué'. Заметьте: перед гласной \"que\" становится \"qu'\", а \"mon\" становится \"son\": \"elle dit que son frère arrive\". Примеры: \"il dit qu'il est fatigué\", \"elle répond qu'elle ne sait pas\"."
  },
  "di-questions": {
   "t": "Косвенные вопросы",
-  "x": "Вопросы «да/нет» вводятся через \"si\": \"il demande si tu viens\". Вопросительные слова остаются: \"où, quand, comment, pourquoi\". \"Qu'est-ce que\" превращается в \"ce que\", \"qu'est-ce qui\" в \"ce qui\". Порядок слов как в утверждении. Примеры: \"il demande si je viens\", \"elle demande où j'habite\"."
+  "x": "Вопросы да/нет вводятся через \"si\": \"il demande si tu viens\". Вопросительные слова остаются: \"où, quand, comment, pourquoi\". \"Qu'est-ce que\" становится \"ce que\", \"qu'est-ce qui\" становится \"ce qui\". Порядок слов как в утверждении, без инверсии и без \"est-ce que\". Частая ошибка: сохранять порядок вопроса; говорите \"il demande où j'habite\", а не 'il demande où habites-tu'. Заметьте: \"si\" становится \"s'\" только перед \"il\" или \"ils\": \"elle demande s'il vient\". Примеры: \"il demande si je viens\", \"elle demande où j'habite\"."
  },
  "di-passe": {
   "t": "Косвенная речь (прошедшее)",
-  "x": "После \"a dit que\" времена сдвигаются назад: настоящее становится \"imparfait\", futur становится \"conditionnel\", passé composé становится \"plus-que-parfait\". Слова времени тоже меняются: \"demain\" становится \"le lendemain\". Примеры: \"il a dit qu'il était fatigué\", \"elle a répondu qu'elle viendrait\"."
+  "x": "После \"a dit que\" времена сдвигаются назад: настоящее становится \"imparfait\", будущее становится \"conditionnel\", passé composé становится \"plus-que-parfait\". Слова времени тоже меняются: \"demain\" становится \"le lendemain\", \"hier\" становится \"la veille\". Частая ошибка: сохранять исходное время; говорите \"il a dit qu'il viendrait\", а не 'il a dit qu'il viendra'. Слова места тоже сдвигаются: \"ici\" становится \"là\", \"aujourd'hui\" становится \"ce jour-là\". Примеры: \"il a dit qu'il était fatigué\", \"elle a répondu qu'elle viendrait\"."
  },
  "gerondif-formation": {
   "t": "Gérondif: образование",
-  "x": "Возьмите форму \"nous\" настоящего времени, отбросьте \"-ons\", добавьте \"-ant\" и поставьте \"en\" перед ним: \"nous travaillons\" даёт \"en travaillant\". Исключения: \"être\" даёт \"en étant\", \"avoir\" даёт \"en ayant\", \"savoir\" даёт \"en sachant\". Примеры: \"en travaillant\", \"en lisant\", \"en finissant\"."
+  "x": "Возьмите форму \"nous\" настоящего времени, отбросьте \"-ons\", добавьте \"-ant\" и поставьте \"en\" перед ней: \"nous travaillons\" даёт \"en travaillant\". Исключения: \"être\" даёт \"en étant\", \"avoir\" даёт \"en ayant\", \"savoir\" даёт \"en sachant\". Частая ошибка: инфинитив после \"en\", как в английском с 'by'; говорите \"en tombant\", а не 'en tomber'. Жеронд не меняется по роду и числу, а возвратное местоимение остаётся: \"en se levant\". Примеры: \"en travaillant\", \"en lisant\", \"en finissant\"."
  },
  "gerondif-usage": {
   "t": "Gérondif: употребление",
-  "x": "\"gérondif\" показывает, что два действия происходят одновременно (\"il chante en travaillant\"), способ действия (\"on apprend en lisant\") или условие (\"en tournant à gauche, vous verrez la poste\"). У обоих глаголов одно подлежащее. Примеры: \"on apprend en lisant\", \"il s'est blessé en jouant\"."
+  "x": "\"gérondif\" говорит, что два действия происходят одновременно (\"il chante en travaillant\"), как что-то делается (\"on apprend en lisant\") или об условии (\"en tournant à gauche, vous verrez la poste\"). У обоих глаголов одно подлежащее. Частая ошибка: инфинитив после \"en\"; говорите \"il chante en travaillant\", а не 'il chante en travailler'. Чтобы подчеркнуть, что два действия накладываются, добавьте \"tout\": \"tout en marchant, il téléphone\". Примеры: \"on apprend en lisant\", \"il s'est blessé en jouant\"."
  },
  "rel-dont": {
   "t": "dont: о котором, чей",
-  "x": "\"dont\" заменяет \"de\" + существительное: \"je parle de ce livre\" → \"le livre dont je parle\". Также значит «чей»: \"la fille dont le père est médecin\". И после \"avoir besoin de\": \"ce dont j'ai besoin\". Примеры: \"le livre dont je parle\", \"la fille dont le père est médecin\"."
+  "x": "\"dont\" заменяет \"de\" + существительное: \"je parle de ce livre\" даёт \"le livre dont je parle\". Оно значит и 'чей': \"la fille dont le père est médecin\". Также после \"avoir besoin de\": \"ce dont j'ai besoin\". Сравните \"que\", заменяющее прямое дополнение: \"le livre que je lis\". Частая ошибка: повторять \"de\"; говорите \"le livre dont je parle\", а не 'le livre dont je parle de'. После \"dont\" идёт подлежащее + глагол или, для 'чей', существительное с артиклем. Примеры: \"le livre dont je parle\", \"la fille dont le père est médecin\"."
  },
  "rel-ce-qui-ce-que": {
   "t": "ce qui, ce que, ce dont",
-  "x": "Когда перед ним нет существительного, используйте \"ce qui\" (подлежащее), \"ce que\" (дополнение) и \"ce dont\" (с \"de\"): \"ce qui se passe\", \"ce que tu veux\", \"ce dont j'ai besoin\". Примеры: \"ce que tu veux\", \"ce qui se passe\", \"ce dont j'ai besoin\"."
+  "x": "Когда существительного впереди нет, ставят \"ce qui\" (подлежащее), \"ce que\" (дополнение) и \"ce dont\" (с \"de\"): \"ce qui se passe\", \"ce que tu veux\", \"ce dont j'ai besoin\". При существительном впереди берут просто \"qui\", \"que\" или \"dont\": \"le livre que tu veux\". Частая ошибка: путать подлежащее и дополнение; говорите \"ce que tu dis\", а не 'ce qui tu dis'. Чтобы выбрать, смотрите, что следует: сразу глагол - \"ce qui\", подлежащее - \"ce que\". Примеры: \"ce que tu veux\", \"ce qui se passe\", \"ce dont j'ai besoin\"."
  },
  "pronoms-ordre": {
   "t": "Два местоимения подряд",
-  "x": "Порядок перед глаголом: \"me, te, nous, vous\" + \"le, la, les\" + \"lui, leur\" + \"y\" + \"en\". \"me le\", \"te la\", \"nous les\", но \"le lui\", \"les leur\": \"je le lui donne\". Примеры: \"je le lui donne\", \"elle me les envoie\"."
+  "x": "Порядок перед глаголом: \"me, te, nous, vous\" + \"le, la, les\" + \"lui, leur\" + \"y\" + \"en\". \"me le\", \"te la\", \"nous les\", но \"le lui\", \"les leur\": \"je le lui donne\". Частая ошибка: \"lui\" перед \"le\"; говорите \"je le lui donne\", а не 'je lui le donne'. В сложных временах оба местоимения стоят перед вспомогательным глаголом: \"je le lui ai donné\". В отрицании \"ne\" идёт первым, а \"pas\" после глагола: \"je ne le lui donne pas\". Примеры: \"je le lui donne\", \"elle me les envoie\"."
  },
  "y-en-ensemble": {
   "t": "il y en a",
-  "x": "Когда есть и \"y\", и \"en\", \"y\" стоит первым: \"il y en a\", \"il n'y en a plus\". \"en\" сохраняет количество: \"il y en a trois\". Примеры: \"il y en a\", \"nous y en avons\"."
+  "x": "Когда есть и \"y\", и \"en\", \"y\" идёт первым: \"il y en a\", \"il n'y en a plus\". \"en\" сохраняет количество: \"il y en a trois\". Здесь \"y\" - это 'там' из \"il y a\", а \"en\" заменяет считаемое, так что 'их там три' по-французски \"il y en a trois\". Частая ошибка: обратный порядок; говорите \"il y en a\", а не 'il y a en'. С числом число остаётся после глагола: \"il y en a deux\". Примеры: \"il y en a\", \"nous y en avons\"."
  },
  "imperatif-ordre-pronoms": {
   "t": "Повелительное: порядок местоимений",
-  "x": "Утверждение: глагол + прямое дополнение (\"le, la, les\") + косвенное (\"moi, lui, nous, leur\") + \"y\" / \"en\": \"donne-le-moi\", \"dis-le-lui\". \"moi\" превращается в \"m'\" перед \"en\": \"donne-m'en\". Отрицание: обычный порядок, \"ne me le donne pas\". Примеры: \"donne-le-moi\", \"dis-le-lui\", \"donne-m'en\"."
+  "x": "Утверждение: глагол + прямое дополнение (\"le, la, les\") + косвенное (\"moi, lui, nous, leur\") + \"y\" / \"en\": \"donne-le-moi\", \"dis-le-lui\". \"moi\" становится \"m'\" перед \"en\": \"donne-m'en\". Отрицание: обычный порядок, \"ne me le donne pas\". Частая ошибка: \"me\" после утвердительной команды; говорите \"donne-le-moi\", а не 'donne-me-le'. Дефисы связывают все элементы после глагола, а в отрицании дефисов нет и стоят \"me\" и \"te\". Примеры: \"donne-le-moi\", \"dis-le-lui\", \"donne-m'en\"."
  },
  "pronoms-possessifs": {
   "t": "Притяжательные местоимения",
-  "x": "Они заменяют притяжательное + существительное и согласуются с ним: \"le mien, la mienne, les miens, les miennes\", \"le tien\", \"le sien\", \"le nôtre\", \"le vôtre\", \"le leur\". \"Où est ma clé ? — Voici la mienne.\" Примеры: \"le mien\", \"la tienne\", \"les nôtres\"."
+  "x": "Они заменяют притяжательное слово + существительное и согласуются с существительным: \"le mien, la mienne, les miens, les miennes\", \"le tien\", \"le sien\", \"le nôtre\", \"le vôtre\", \"le leur\". \"Où est ma clé ? — Voici la mienne.\" В отличие от \"mon, ma, mes\", они никогда не стоят перед существительным. Частая ошибка: пропуск артикля; говорите \"c'est la mienne\", а не 'c'est mienne'. С \"à\" и \"de\" артикль сливается: \"je pense au tien\", \"je parle du mien\". Примеры: \"le mien\", \"la tienne\", \"les nôtres\"."
  },
  "pronoms-demonstratifs": {
   "t": "celui, celle, ceux, celles",
-  "x": "Они значат «тот, та, те» и за ними следуют \"de\", \"qui\", \"que\" или \"-ci / -là\": \"celui de gauche\", \"celle qui est ici\", \"ceux de Marc\", \"celles-là\". Примеры: \"celui de gauche\", \"celle qui est ici\", \"ceux de Marc\"."
+  "x": "Они заменяют 'тот, те' и за ними следуют \"de\", \"qui\", \"que\" или \"-ci / -là\": \"celui de gauche\", \"celle qui est ici\", \"ceux de Marc\", \"celles-là\". Они согласуются с заменяемым существительным: \"celui\" - мужской род единственное число, \"celle\" - женский единственное, \"ceux\" и \"celles\" - множественное. Частая ошибка: употреблять их одни; говорите \"celle qui est ici\", а не 'celle est ici'. С \"-ci\" и \"-là\" они значат 'этот' и 'тот': \"celui-ci\", \"celui-là\". Примеры: \"celui de gauche\", \"celle qui est ici\", \"ceux de Marc\"."
  },
  "pronoms-indefinis": {
   "t": "Неопределённые местоимения",
-  "x": "\"quelqu'un\" (кто-то), \"quelque chose\" (что-то), \"personne\" (никто), \"rien\" (ничего), \"chacun\" (каждый), \"plusieurs\" (несколько). Перед прилагательным нужен \"de\": \"quelque chose de bon\". Примеры: \"quelqu'un\", \"quelque chose de sucré\", \"chacun\"."
+  "x": "\"quelqu'un\" ('кто-то'), \"quelque chose\" ('что-то'), \"personne\" ('никто'), \"rien\" ('ничто'), \"chacun\" ('каждый'), \"plusieurs\" ('несколько'). Перед прилагательным ставят \"de\": \"quelque chose de bon\". \"personne\" и \"rien\" требуют \"ne\" при глаголе: \"je ne vois personne\". Частая ошибка: пропуск \"de\"; говорите \"quelque chose de bon\", а не 'quelque chose bon'. \"chacun\" берёт глагол в единственном числе, \"plusieurs\" во множественном. Примеры: \"quelqu'un\", \"quelque chose de sucré\", \"chacun\"."
  },
  "adj-indefinis": {
   "t": "chaque, plusieurs, quelques",
-  "x": "\"chaque\" + существительное в ед. числе (каждый), \"plusieurs\" и \"quelques\" + существительное во мн. числе (несколько). \"tout\" согласуется: \"tout le monde\", \"toute la journée\", \"tous les jours\", \"toutes les semaines\". Примеры: \"chaque élève\", \"plusieurs voitures\", \"toute la journée\"."
+  "x": "\"chaque\" + существительное в единственном числе значит 'каждый', \"plusieurs\" и \"quelques\" + мн. число значат 'несколько'. \"tout\" согласуется с существительным: \"tout le monde\", \"toute la journée\", \"tous les jours\", \"toutes les semaines\". \"chaque\" не берёт \"s\", а \"plusieurs\" не стоит с единственным. Частая ошибка: \"chaque\" во множественном; говорите \"chaque élève\", а не 'chaques élèves'. Совет: \"chaque\" - по одному, \"tous les\" - всех вместе. Примеры: \"chaque élève\", \"plusieurs voitures\", \"toute la journée\"."
  },
  "pc-accord-cod": {
   "t": "Согласование причастия с avoir",
-  "x": "С \"avoir\" причастие согласуется с прямым дополнением только если оно стоит перед глаголом: \"j'ai acheté des fleurs\", но \"les fleurs que j'ai achetées\", \"je les ai vues\". Примеры: \"les fleurs que j'ai achetées\", \"je les ai vues\"."
+  "x": "С \"avoir\" причастие согласуется в роде и числе с прямым дополнением, только когда оно стоит перед глаголом: \"j'ai acheté des fleurs\", но \"les fleurs que j'ai achetées\", \"je les ai vues\". Дополнение обычно - местоимение (\"le, la, les\"), \"que\" или вопросительное слово. Если дополнение после глагола, причастие неизменно. Частая ошибка: согласовать со следующим дополнением; говорите \"j'ai acheté des fleurs\", а не 'j'ai achetées des fleurs'. Совет: задайте вопрос 'что?' после глагола; если ответ уже раньше, согласуйте. Примеры: \"les fleurs que j'ai achetées\", \"je les ai vues\"."
  },
  "passif-forme": {
   "t": "Страдательный залог",
-  "x": "\"être\" (в нужном времени) + причастие, согласованное с подлежащим + \"par\": \"la lettre est écrite par Paul\", \"les maisons ont été détruites par le feu\". Дополнение действительного предложения становится подлежащим. Примеры: \"le roman est écrit par\", \"la porte est ouverte par\"."
+  "x": "Пассив - это \"être\" (в нужном времени) + причастие, причём причастие согласуется с подлежащим; деятель вводится через \"par\": \"la lettre est écrite par Paul\", \"les maisons ont été détruites par le feu\". Дополнение активного предложения становится подлежащим, а время \"être\" совпадает со временем активного глагола. Частая ошибка: оставлять причастие неизменным; говорите \"elle est invitée\", а не 'elle est invité'. Совет: если деятель неизвестен или неважен, опустите \"par\" и деятеля. Примеры: \"le roman est écrit par\", \"la porte est ouverte par\"."
  },
  "se-passif": {
   "t": "Страдательный залог с se",
-  "x": "Глагол в 3-м лице с \"se\" получает пассивное значение без деятеля: \"le vin se vend ici\", \"ça ne se dit pas\", \"cela se voit\". Очень част в речи и в правилах. Примеры: \"ça se dit\", \"ce produit se vend partout\"."
+  "x": "Глагол в третьем лице с \"se\" может иметь пассивное значение, не называя, кто действует: \"le vin se vend ici\", \"ça ne se dit pas\", \"cela se voit\". Подлежащее обычно вещь, не человек, и глагол согласуется с ним: \"ces livres se vendent bien\". Сравните \"on vend du vin ici\", где \"on\" - деятель, и более длинный пассив \"le vin est vendu ici\". Частая ошибка: употреблять для действующего человека; говорите \"il est invité\", а не 'il se invite'. Совет: очень частотно в речи, правилах и инструкциях. Примеры: \"ça se dit\", \"ce produit se vend partout\"."
  },
  "etre-en-train-de": {
   "t": "être en train de",
-  "x": "\"être en train de\" + инфинитив подчёркивает, что действие идёт прямо сейчас: \"je suis en train de lire\". Это аналог английского -ing, когда нужно подчеркнуть: \"ne l'appelle pas, il est en train de dormir\". Примеры: \"je suis en train de manger\", \"ils sont en train de partir\"."
+  "x": "\"être en train de\" + инфинитив подчёркивает, что действие идёт прямо сейчас: \"je suis en train de lire\". Это аналог английского '-ing', когда хотят настоять: \"ne l'appelle pas, il est en train de dormir\". Простое настоящее \"je lis\" тоже верно; длинная форма добавляет акцент. Частая ошибка: употреблять для привычек; говорите \"je lis tous les soirs\", а не 'je suis en train de lire tous les soirs'. Совет: \"être\" меняется по подлежащему, \"de\" никогда. Примеры: \"je suis en train de manger\", \"ils sont en train de partir\"."
  },
  "pc-avoir-transitif": {
   "t": "Один глагол, два вспомогательных",
-  "x": "Когда у \"sortir, monter, descendre, passer, rentrer, retourner\" есть прямое дополнение, вспомогательный глагол \"avoir\": \"j'ai sorti la voiture\", \"elle a monté les escaliers\". Без дополнения \"être\": \"elle est sortie\". Примеры: \"il a sorti la valise\", \"elle a monté les escaliers\"."
+  "x": "Когда у \"sortir, monter, descendre, passer, rentrer, retourner\" есть прямое дополнение, вспомогательный глагол \"avoir\": \"j'ai sorti la voiture\", \"elle a monté les escaliers\". Без дополнения они берут \"être\", и причастие согласуется с подлежащим: \"elle est sortie\". Меняется и значение: 'вынуть' с \"avoir\", 'выйти' с \"être\". Частая ошибка: \"être\" перед дополнением; говорите \"j'ai descendu la valise\", а не 'je suis descendu la valise'. Совет: с \"avoir\" причастие согласуется только с дополнением перед глаголом. Примеры: \"il a sorti la valise\", \"elle a monté les escaliers\"."
  },
  "futur-anterieur": {
   "t": "Futur antérieur",
-  "x": "\"avoir\" или \"être\" в futur simple + причастие: \"j'aurai fini\", \"elle sera partie\". Описывает действие, завершённое до другого будущего действия: \"quand j'aurai fini, je t'appellerai\". Примеры: \"quand j'aurai fini\", \"dès qu'elle sera arrivée\"."
+  "x": "\"avoir\" или \"être\" в futur simple + причастие: \"j'aurai fini\", \"elle sera partie\". Оно описывает действие, которое завершится раньше другого будущего действия или момента: \"quand j'aurai fini, je t'appellerai\". Выбор вспомогательного глагола и согласование причастия те же, что в passé composé. Частая ошибка: два раза futur simple; говорите \"quand j'aurai fini, je partirai\", а не 'quand je finirai, je partirai', если окончание идёт первым. Примеры: \"quand j'aurai fini\", \"dès qu'elle sera arrivée\"."
  },
  "quand-futur": {
   "t": "quand + будущее",
-  "x": "В отличие от русского и английского, французский ставит будущее после \"quand\", \"dès que\", \"lorsque\" и \"aussitôt que\", если действие в будущем: \"dès qu'il arrivera, nous partirons\". \"Si\" исключение: после него будущего не бывает. Примеры: \"quand je serai grand\", \"dès qu'il arrivera\"."
+  "x": "В отличие от английского, будущее ставят после \"quand\", \"dès que\", \"lorsque\" и \"aussitôt que\", когда действие в будущем: \"dès qu'il arrivera, nous partirons\". По-английски 'when he arrives', а по-французски \"quand il arrivera\". \"Si\" - исключение: после него никогда не бывает будущего, ставьте настоящее: \"s'il vient, je partirai\". Частая ошибка: копировать английское настоящее; говорите \"quand je serai grand\", а не 'quand je suis grand'. Совет: если первое действие должно завершиться до второго, берите futur antérieur. Примеры: \"quand je serai grand\", \"dès qu'il arrivera\"."
  },
  "connecteurs-cause-consequence": {
   "t": "Причина и следствие",
-  "x": "\"car\" и \"parce que\" дают причину, \"comme\" и \"puisque\" открывают предложение известной причиной: \"comme il pleut, je reste\". \"donc\" и \"alors\" дают следствие: \"il pleut, donc je reste\". Примеры: \"donc\", \"car\", \"comme\", \"puisque\"."
+  "x": "\"car\" и \"parce que\" дают причину; \"comme\" и \"puisque\" начинают фразу с уже известной причины: \"comme il pleut, je reste\". \"donc\" и \"alors\" дают результат: \"il pleut, donc je reste\". \"car\" скорее письменный стиль и не начинает предложение, а \"parce que\" может отвечать на \"pourquoi ?\". \"puisque\" значит 'раз', когда слушатель уже знает факт. Частая ошибка: начинать с \"car\"; говорите \"comme il pleut, je reste\", а не 'car il pleut, je reste'. Совет: \"donc\" может стоять после глагола. Примеры: \"donc\", \"car\", \"comme\", \"puisque\"."
  },
  "connecteurs-opposition": {
   "t": "Противопоставление",
-  "x": "\"mais\", \"pourtant\" и \"cependant\" противопоставляют две мысли. \"alors que\" сравнивает два факта: \"elle aime le thé, alors que son mari préfère le café\". \"malgré\" + существительное значит «несмотря на»: \"malgré la pluie\". Примеры: \"pourtant\", \"alors que\", \"malgré la pluie\"."
+  "x": "\"mais\", \"pourtant\" и \"cependant\" противопоставляют две мысли, \"pourtant\" - самое сильное ('однако'). \"alors que\" сопоставляет два факта: \"elle aime le thé, alors que son mari préfère le café\". \"malgré\" + существительное значит 'несмотря на': \"malgré la pluie\". За \"malgré\" идёт существительное, никогда не полное предложение. Частая ошибка: \"que\" после \"malgré\"; говорите \"malgré la pluie, il sort\", а не 'malgré qu'il pleut'. Совет: \"alors que\" может значить и 'в то время как', а для придаточного берите \"bien que\" + сослагательное. Примеры: \"pourtant\", \"alors que\", \"malgré la pluie\"."
  },
  "but-pour-afin-de": {
   "t": "Цель",
-  "x": "При одном подлежащем: \"pour\" или \"afin de\" + инфинитив: \"je travaille pour gagner de l'argent\". При разных подлежащих: \"pour que\" или \"afin que\" + subjonctif: \"il parle lentement pour que nous comprenions\". Примеры: \"pour gagner de l'argent\", \"afin de rentrer\", \"pour que nous comprenions\"."
+  "x": "При одном подлежащем: \"pour\" или \"afin de\" + инфинитив: \"je travaille pour gagner de l'argent\". При разных подлежащих: \"pour que\" или \"afin que\" + сослагательное: \"il parle lentement pour que nous comprenions\". \"afin de\" более официально. Частая ошибка: инфинитив при разных подлежащих; говорите \"il parle pour que nous comprenions\", а не 'il parle pour nous comprendre'. Совет: для отрицательной цели берите \"pour ne pas\" или \"de peur de\". Примеры: \"pour gagner de l'argent\", \"afin de rentrer\", \"pour que nous comprenions\"."
  },
  "neg-ne-que-ni": {
   "t": "ne … que, ni … ni, aucun",
-  "x": "\"ne … que\" значит «только»: \"je n'ai que dix euros\". \"ne … ni … ni\" значит «ни … ни»: \"elle ne mange ni viande ni poisson\". \"ne … aucun\" значит «ни один»: \"il n'a aucun ami\". Примеры: \"je n'ai que dix euros\", \"ni viande ni poisson\", \"aucun ami\"."
+  "x": "\"ne … que\" значит 'только': \"je n'ai que dix euros\". \"ne … ni … ni\" значит 'ни … ни': \"elle ne mange ni viande ni poisson\". \"ne … aucun\" значит 'ни одного': \"il n'a aucun ami\". \"ne … que\" ограничительно, а не отрицательно: то, что после \"que\", всё же есть. Частая ошибка: \"pas\" или \"de\" после \"ni\"; говорите \"je n'ai ni frère ni sœur\", а не 'je n'ai pas ni frère'. Совет: после \"ne … ni … ni\" артикли \"un, une, des\" и \"du\" обычно исчезают. \"aucun\" в единственном числе и согласуется: \"aucune idée\". Примеры: \"je n'ai que dix euros\", \"ni viande ni poisson\", \"aucun ami\"."
  },
  "neg-infinitif": {
   "t": "Отрицательный инфинитив",
-  "x": "Обе части отрицания стоят вместе перед инфинитивом: \"ne pas partir\", \"ne plus fumer\", \"ne jamais mentir\". \"Il m'a demandé de ne pas fumer\". Примеры: \"ne pas fumer\", \"ne plus travailler\", \"ne jamais mentir\"."
+  "x": "Обе части отрицания стоят вместе перед инфинитивом: \"ne pas partir\", \"ne plus fumer\", \"ne jamais mentir\". \"Il m'a demandé de ne pas fumer\". Порядок слов отличается от спрягаемого глагола, где \"ne\" и \"pas\" окружают глагол: \"je ne fume pas\". При инфинитиве местоимения стоят после отрицания: \"ne pas le faire\". Частая ошибка: разрывать отрицание вокруг инфинитива; говорите \"je préfère ne pas partir\", а не 'je préfère partir pas'. Совет: используется в инструкциях, советах и надписях, например \"ne pas toucher\". Примеры: \"ne pas fumer\", \"ne plus travailler\", \"ne jamais mentir\"."
  },
  "q-lequel": {
   "t": "Lequel: который из",
-  "x": "\"lequel\" заменяет \"quel\" + существительное и согласуется: \"lequel\" (м. ед.), \"laquelle\" (ж. ед.), \"lesquels\" (м. мн.), \"lesquelles\" (ж. мн.). \"Quel sac ? Lequel ?\" После \"à\" и \"de\": \"auquel\", \"duquel\". Примеры: \"lequel\", \"laquelle\", \"lesquels\"."
+  "x": "\"lequel\" заменяет \"quel\" + существительное и согласуется с ним: \"lequel\" (м. ед.), \"laquelle\" (ж. ед.), \"lesquels\" (м. мн.), \"lesquelles\" (ж. мн.). \"Quel sac ? Lequel ?\" Значит 'какой именно' и стоит один, без существительного. После \"à\" и \"de\" сливается: \"auquel\", \"duquel\", \"auxquels\", \"desquelles\"; женский единственный остаётся \"à laquelle\", \"de laquelle\". Частая ошибка: оставлять просто \"quel\"; говорите \"lequel est le tien ?\", а не 'quel est le tien ?' при выборе среди предметов. Совет: \"Parmi ces robes, laquelle préfères-tu ?\" Примеры: \"lequel\", \"laquelle\", \"lesquels\"."
  },
  "exclamations": {
   "t": "Восклицания",
