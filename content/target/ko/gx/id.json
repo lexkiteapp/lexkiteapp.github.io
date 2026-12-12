@@ -145,15 +145,45 @@
  },
  "negation-ji-anayo": {
   "t": "-지 않아요 – negasi panjang",
-  "x": "Tambahkan 지 않아요 pada batang verba atau adjektiva apa pun, dengan atau tanpa konsonan akhir: 먹다 → 먹지 않아요, 가다 → 가지 않아요. \"저는 고기를 먹지 않아요.\" (Saya tidak makan daging.) \"이 가방은 비싸지 않아요.\" (Tas ini tidak mahal.) \"별로 어렵지 않아요.\" (Tidak terlalu sulit.) Artinya sama dengan 안, tetapi terdengar lebih cermat dan tertulis, serta enak untuk kata panjang. Kala ditempel pada 않: 가지 않았어요."
+  "x": "Tambahkan 지 않아요 pada batang verba atau adjektiva apa pun, dengan atau tanpa konsonan akhir: 먹다 → 먹지 않아요, 가다 → 가지 않아요. \"저는 고기를 먹지 않아요.\" (Saya tidak makan daging.) \"이 가방은 비싸지 않아요.\" (Tas ini tidak mahal.) \"별로 어렵지 않아요.\" (Tidak terlalu sulit.) Artinya sama dengan 안, tetapi terdengar lebih cermat dan tertulis. Pada verba 하다, 지 diletakkan setelah 하: 공부하지 않아요, sedangkan bentuk pendeknya 공부 안 해요. Kala ditempel pada 않: 가지 않았어요. Untuk nomina, 지 않아요 tidak dipakai; gunakan 이 / 가 아니에요.",
+  "mw": [
+   "지 않아요 memerlukan 지 tepat setelah batang kata; akhiran seperti 게 atau 고 tidak bisa menggantikannya.",
+   "Verba dan adjektiva memakai bentuk yang sama; menambahkan 고 berarti \"dan\", bukan \"tidak\"."
+  ],
+  "ow": {
+   "게": "게 mengubah adjektiva menjadi adverbia atau berarti \"agar\"; ia tidak bisa membentuk negasi dengan 않아요.",
+   "고": "고 berarti \"dan\" atau \"lalu\"; untuk negasi diperlukan 지 sebelum 않아요.",
+   "서": "서 muncul dalam 아서 / 어서 \"karena\"; ia tidak menempel pada batang kata sebelum 않아요."
+  }
  },
  "negation-mot": {
   "t": "못 + verba – tidak bisa",
-  "x": "못 sebelum verba berarti tidak mampu melakukannya karena kurang keterampilan atau keadaan: \"저는 수영을 못 해요.\" (Saya tidak bisa berenang.) \"어제는 잠을 못 잤어요.\" (Kemarin saya tidak bisa tidur.) Pada nomina + 하다 posisinya di tengah: 운전 못 해요. Bedakan dengan 안, yang berarti tidak atau memilih tidak: \"술은 안 마셔요.\" (Saya tidak minum alkohol.) 못 tidak dipakai dengan adjektiva. Bentuk panjangnya -지 못해요."
+  "x": "못 sebelum verba berarti tidak mampu melakukannya karena kurang keterampilan atau keadaan: \"저는 수영을 못 해요.\" (Saya tidak bisa berenang.) \"어제는 잠을 못 잤어요.\" (Kemarin saya tidak bisa tidur.) Pada nomina + 하다, 못 diletakkan di tengah: 운전 못 해요. Bedakan dengan 안, yang berarti tidak melakukan atau memilih tidak melakukan: \"술은 안 마셔요.\" (Saya tidak minum alkohol.) 못 hanya dipakai dengan verba, tidak dengan adjektiva: untuk 좋아요 katakan 안 좋아요. Bentuk panjangnya -지 못해요: 읽지 못해요.",
+  "mw": [
+   "Letakkan 못 sebelum verba untuk menyatakan tidak bisa melakukannya; 아니 tidak berarti \"tidak bisa\".",
+   "못 hanya untuk verba; dengan adjektiva seperti 좋아요, pakai 안 atau 지 않아요."
+  ],
+  "ow": {
+   "말": "말 berasal dari 말다, seperti dalam 가지 마세요 \"jangan pergi\"; ia tidak berarti \"tidak bisa\" sebelum verba.",
+   "아니": "아니 berarti \"tidak\" atau berasal dari 아니다 \"bukan\"; ia tidak berarti \"tidak bisa\" sebelum verba.",
+   "않": "않 hanya muncul dalam bentuk panjang 지 않아요; sendirian sebelum verba ia bukan kata.",
+   "없": "없 berasal dari 없다 \"tidak ada\"; ia tidak dapat menegasikan verba tindakan di sini."
+  }
  },
  "question-yo": {
   "t": "…요? – tanya ya/tidak lewat intonasi",
-  "x": "Dalam gaya sopan 해요, pernyataan menjadi pertanyaan cukup dengan menaikkan nada di akhir. Tidak perlu partikel tambahan atau perubahan urutan kata: \"학생이에요?\" (Apakah kamu pelajar?) \"지금 시간 있어요?\" (Sekarang ada waktu?) \"김치를 좋아해요?\" (Kamu suka kimchi?) Jawab dengan 네 atau 아니요. Setelah pertanyaan negatif, 네 membenarkan pertanyaannya: untuk 'Kamu tidak pergi?', 네 berarti 'Benar, saya tidak'."
+  "x": "Dalam gaya sopan 해요, pernyataan menjadi pertanyaan cukup dengan menaikkan nada di akhir. Tidak perlu partikel tambahan atau perubahan urutan kata: \"학생이에요?\" (Apakah kamu pelajar?) \"지금 시간 있어요?\" (Sekarang ada waktu?) \"김치를 좋아해요?\" (Kamu suka kimchi?) Dalam tulisan, hanya tanda tanya yang menunjukkan perbedaannya. Jawab dengan 네 atau 아니요. Setelah pertanyaan negatif, 네 membenarkan pertanyaannya sendiri, jadi untuk \"Kamu tidak pergi?\", 네 berarti \"Benar, saya tidak pergi\".",
+  "mw": [
+   "Dalam gaya 해요, pertahankan 요 dan naikkan nada; jangan beralih ke 다 atau 까.",
+   "Jangan menambah 어요 pada bentuk yang sudah berakhir 어: yang benar 마셔 + 요, bukan 마셔어요."
+  ],
+  "ow": {
+   "까": "까 milik bentuk formal -ㅂ니까 atau -(으)ㄹ까요; ia tidak bisa menggantikan 요 dalam pertanyaan gaya 해요.",
+   "다": "다 mengakhiri pernyataan datar dan bentuk kamus; pertanyaan sopan memerlukan 요.",
+   "라": "라 muncul dalam kutipan dan 이라고; di sini ia bukan akhiran tanya.",
+   "어요": "어요 akan mengulang 어 yang sudah ada pada verba (마셔 + 어요); yang ditambahkan hanya 요.",
+   "지": "지 meminta persetujuan (\"kan?\") dan tidak menempel setelah 에 atau 해 sebagai akhiran tanya sopan; pakailah 요."
+  }
  },
  "wh-words": {
   "t": "뭐, 어디, 누구, 언제 – kata tanya",
@@ -173,7 +203,19 @@
  },
  "counters-gae-myeong": {
   "t": "개, 명, 마리, 잔 – kata bantu bilangan",
-  "x": "Urutannya nomina, angka asli, kata bantu bilangan. 개 untuk benda, 명 orang, 마리 hewan, 잔 cangkir atau gelas: \"학생이 세 명 있어요.\" (Ada tiga murid.) \"고양이 두 마리를 키워요.\" (Saya memelihara dua kucing.) \"빵 한 개 주세요.\" (Tolong satu roti.) \"물을 네 잔 마셨어요.\" (Saya minum empat gelas air.) Pakai 한, 두, 세, 네 sebelum kata bantu, jangan 하나 개. Untuk orang yang dihormati pakai 분, bukan 명."
+  "x": "Urutannya: nomina, angka asli Korea, kata bantu bilangan. 개 untuk benda, 명 orang, 마리 hewan, 잔 cangkir atau gelas: \"학생이 세 명 있어요.\" (Ada tiga murid.) \"고양이 두 마리를 키워요.\" (Saya memelihara dua kucing.) \"빵 한 개 주세요.\" (Tolong satu roti.) \"물을 네 잔 마셨어요.\" (Saya minum empat gelas air.) Pakai 한, 두, 세, 네 sebelum kata bantu, jangan 하나 개. Untuk orang yang dihormati pakai 분, bukan 명. Untuk buku pakai 권, dan untuk mobil, bus, atau mesin pakai 대.",
+  "mw": [
+   "Angka asli dipendekkan sebelum kata bantu bilangan: 한, 두, 세, 네, bukan 하나 atau 둘 plus kata bantu.",
+   "Kata bantu bilangan tidak bisa saling menggantikan: 명 untuk orang, 마리 untuk hewan, 개 untuk benda, 잔 untuk cangkir."
+  ],
+  "ow": {
+   "개": "개 menghitung benda; orang, hewan, dan minuman punya kata bantu sendiri (명, 마리, 잔).",
+   "권": "권 menghitung buku dan jilid; ia tidak cocok untuk orang, hewan, atau minuman.",
+   "대": "대 menghitung mesin dan kendaraan seperti mobil dan komputer, bukan orang atau hewan.",
+   "마리": "마리 menghitung hewan; ia tidak cocok untuk orang, benda, atau cangkir.",
+   "명": "명 menghitung orang; ia tidak cocok untuk hewan, benda, atau minuman.",
+   "잔": "잔 menghitung cangkir atau gelas minuman; ia tidak cocok untuk orang atau hewan."
+  }
  },
  "clock-time": {
   "t": "시 / 분 – menyebut jam",
@@ -189,7 +231,19 @@
  },
  "demonstratives": {
   "t": "이 / 그 / 저 – ini, itu, yang di sana",
-  "x": "이 dekat pembicara, 그 dekat pendengar atau sudah disebut, 저 jauh dari keduanya. Letaknya sebelum nomina: \"이 사람은 제 친구예요.\" (Orang ini teman saya.) \"그 책은 재미있어요.\" (Buku itu menarik.) Untuk 'benda', pakai 이것, 그것, 저것, sering diucapkan 이거, 그거, 저거: \"저거 뭐예요?\" (Itu yang di sana apa?) 이, 그, 저 tidak bisa berdiri sendiri; perlu nomina atau 것."
+  "x": "이 dekat pembicara, 그 dekat pendengar atau sudah disebut, 저 jauh dari keduanya. Letaknya sebelum nomina: \"이 사람은 제 친구예요.\" (Orang ini teman saya.) \"그 책은 재미있어요.\" (Buku itu menarik.) Untuk \"benda\", pakai 이것, 그것, 저것, yang sering diucapkan 이거, 그거, 저거: \"저거 뭐예요?\" (Itu yang di sana apa?) 이, 그, 저 tidak bisa berdiri sendiri sebagai \"yang ini\"; perlu nomina atau 것. Demikian pula 이것 sudah berupa nomina utuh, jadi jangan menaruh nomina lain setelahnya: katakan 이 가방, bukan 이것 가방.",
+  "mw": [
+   "이, 그, 저 memerlukan nomina sesudahnya; untuk \"yang ini\", pakai 이것, 그것, atau 저것.",
+   "Pilih menurut jarak: 이 dekat Anda, 그 dekat pendengar atau sudah disebut, 저 jauh dari keduanya."
+  ],
+  "ow": {
+   "그": "그 harus diikuti nomina; ia tidak bisa berdiri sendiri sebagai \"yang itu\".",
+   "그것": "그것 berarti \"benda itu\" dan menggantikan nomina; ia tidak bisa berada sebelum nomina lain.",
+   "이": "이 \"ini\" menunjuk sesuatu yang dekat dengan pembicara dan memerlukan nomina sesudahnya.",
+   "이것": "이것 berarti \"benda ini\" dan berdiri sendiri; ia tidak bisa langsung diikuti nomina.",
+   "저": "저 \"yang di sana\" memerlukan nomina sesudahnya dan menunjuk hal yang jauh dari keduanya.",
+   "저것": "저것 berdiri sendiri sebagai \"benda yang di sana\"; ia tidak bisa berada sebelum nomina lain."
+  }
  },
  "here-there": {
   "t": "여기 / 거기 / 저기 – sini, situ, sana",
@@ -205,7 +259,19 @@
  },
  "connector-go": {
   "t": "-고 – dan, lalu",
-  "x": "Tambahkan 고 pada batang verba atau adjektiva, ada atau tidak konsonan akhir: 먹고, 가고, 싸고. Merangkai fakta atau tindakan: \"저는 밥을 먹고 공부해요.\" (Saya makan lalu belajar.) \"이 식당은 싸고 맛있어요.\" (Restoran ini murah dan enak.) \"어제는 청소하고 빨래했어요.\" (Kemarin saya bersih-bersih dan mencuci.) Biasanya hanya verba terakhir yang membawa kala. Untuk menghubungkan nomina, pakai 하고 atau 와 / 과, bukan -고."
+  "x": "Tambahkan 고 pada batang verba atau adjektiva, ada atau tidak konsonan akhir: 먹고, 가고, 싸고. Bentuk ini merangkai fakta atau tindakan secara berurutan: \"저는 밥을 먹고 공부해요.\" (Saya makan lalu belajar.) \"이 식당은 싸고 맛있어요.\" (Restoran ini murah dan enak.) \"어제는 청소하고 빨래했어요.\" (Kemarin saya bersih-bersih dan mencuci.) Biasanya hanya verba terakhir yang membawa kala. Untuk menghubungkan nomina, pakai 하고 atau 와 / 과, bukan -고. Untuk alasan, pakai -아서 / -어서: itu sambungan yang berbeda.",
+  "mw": [
+   "Tambahkan 고 pada batang kata polos; 게 atau 다 tidak bisa menghubungkan dua klausa dengan \"dan\".",
+   "Untuk menghubungkan nomina pakai 하고 atau 와 / 과; -고 menghubungkan verba dan adjektiva, bukan nomina."
+  ],
+  "ow": {
+   "게": "게 mengubah adjektiva menjadi adverbia atau berarti \"agar\"; ia tidak berarti \"dan\".",
+   "다": "다 adalah akhiran kamus atau akhiran datar; \"dan\" penghubung memerlukan 고 pada batang kata.",
+   "러": "러 berarti \"untuk (tujuan)\" dan harus diikuti 가다 atau 오다.",
+   "면": "면 berarti \"jika\"; ia membentuk syarat, bukan daftar atau urutan.",
+   "서": "서 menyatakan sebab atau urutan lewat 아서 / 어서; ia tidak bisa menempel pada batang polos seperti 먹.",
+   "지": "지 muncul dalam 지 않아요 atau 지만; ia tidak berarti \"dan\"."
+  }
  },
  "past-asseo-eosseoyo": {
   "t": "-았어요 / -었어요 – lampau",
@@ -217,7 +283,18 @@
  },
  "progressive-go-itda": {
   "t": "-고 있어요 – sedang",
-  "x": "Tambahkan 고 있어요 pada batang verba untuk tindakan yang sedang berlangsung atau berulang akhir-akhir ini. Konsonan akhir tidak berpengaruh: \"지금 책을 읽고 있어요.\" (Saya sedang membaca buku.) \"동생은 자고 있어요.\" (Adik saya sedang tidur.) \"요즘 요리를 배우고 있어요.\" (Belakangan ini saya sedang belajar memasak.) Tidak dipakai dengan adjektiva. Untuk keadaan hasil seperti duduk atau terbuka, bahasa Korea memakai -아 / -어 있어요."
+  "x": "Tambahkan 고 있어요 pada batang verba untuk tindakan yang sedang berlangsung atau kegiatan yang berulang akhir-akhir ini. Konsonan akhir tidak berpengaruh: \"지금 책을 읽고 있어요.\" (Saya sedang membaca buku.) \"동생은 자고 있어요.\" (Adik saya sedang tidur.) \"요즘 요리를 배우고 있어요.\" (Belakangan ini saya sedang belajar memasak.) Untuk orang yang dihormati pakai 고 계세요: \"아버지는 주무시고 계세요.\" Tidak dipakai dengan adjektiva. Untuk keadaan hasil seperti duduk atau terbuka, bahasa Korea memakai -아 / -어 있어요.",
+  "mw": [
+   "Pakai 고 untuk \"sedang melakukan\"; 러 berarti \"untuk\" dan dipakai dengan verba gerak.",
+   "면 berarti \"jika\"; tindakan yang sedang berlangsung dinyatakan dengan 고 있어요."
+  ],
+  "ow": {
+   "러": "러 berarti \"untuk (tujuan)\" dan diikuti 가다 atau 오다, bukan 있어요.",
+   "면": "면 berarti \"jika\" atau \"kalau\"; ia tidak menyatakan tindakan yang berlangsung.",
+   "서": "서 menunjukkan sebab atau urutan lewat 아서 / 어서; ia bukan bentuk progresif.",
+   "아서": "아서 / 어서 berarti \"karena\" atau \"lalu\"; ia tidak bisa digabung dengan 있어요 untuk \"sedang melakukan\".",
+   "지만": "지만 berarti \"tetapi\" dan mempertentangkan dua gagasan; ia tidak menyatakan tindakan yang sedang berlangsung."
+  }
  },
  "want-go-sipda": {
   "t": "-고 싶어요 – ingin",
@@ -235,7 +312,16 @@
  },
  "please-juseyo": {
   "t": "-아 / -어 주세요 – tolong",
-  "x": "Dipakai untuk meminta seseorang melakukan sesuatu bagi kita. Buat bentuk -아 / -어 dari verba, lalu tambahkan 주세요: 말하다 → 말해 주세요, 돕다 → 도와 주세요. \"천천히 말해 주세요.\" (Tolong bicara pelan-pelan.) \"여기에 이름을 써 주세요.\" (Tolong tulis nama di sini.) \"사진 좀 찍어 주세요.\" (Tolong fotokan.) Menambahkan 좀 membuatnya lebih halus. Untuk meminta benda: nomina + 주세요: \"물 주세요.\" (Minta air.)"
+  "x": "Dipakai untuk meminta seseorang melakukan sesuatu bagi kita. Buat bentuk -아 / -어 dari verba, lalu tambahkan 주세요: 말하다 → 말해 주세요, 돕다 → 도와 주세요. \"천천히 말해 주세요.\" (Tolong bicara pelan-pelan.) \"여기에 이름을 써 주세요.\" (Tolong tulis nama di sini.) \"사진 좀 찍어 주세요.\" (Tolong fotokan saya.) Menambahkan 좀 membuatnya lebih halus. Untuk meminta benda, pakai nomina + 주세요: \"물 주세요.\" (Minta air.) Kepada teman dekat, 세요 boleh dibuang menjadi 줘; kepada orang asing, 해 주시겠어요? terdengar lebih sopan.",
+  "mw": [
+   "Akhirannya 주세요, dengan 세 dan tanpa 시; 주시요 bukan bentuk bahasa Korea.",
+   "Tambahkan 아 / 어 hanya pada verba utama, lalu 주세요; jangan menambah 어 lagi pada 주다."
+  ],
+  "ow": {
+   "주세": "주세 berhenti sebelum 요 di akhir, jadi belum menjadi kalimat sopan yang utuh; akhiran lengkapnya 주세요.",
+   "주시요": "주시요 bukan bentuk yang benar; permintaan sopan yang tepat adalah 주세요.",
+   "주어세요": "주어세요 menambahkan 어 kedua; setelah bentuk 아 / 어 dari verba utama, cukup ucapkan 주세요."
+  }
  },
  "honorific-euseyo": {
   "t": "-(으)세요 – permintaan sopan, honorifik",
@@ -259,11 +345,33 @@
  },
  "to-ege-hante": {
   "t": "에게 / 한테 – kepada orang",
-  "x": "Menandai orang atau hewan penerima. Keduanya satu bentuk untuk semua nomina; 한테 lisan, 에게 lebih tertulis: \"친구에게 선물을 줘요.\" (Saya memberi hadiah kepada teman.) \"동생한테 전화했어요.\" (Saya menelepon adik.) Untuk penerima yang dihormati pakai 께: \"선생님께 편지를 써요.\" (Saya menulis surat kepada guru.) Tempat dan benda memakai 에, bukan 에게: \"회사에 전화해요.\" (Saya menelepon kantor.) 'Dari seseorang' adalah 에게서 atau 한테서."
+  "x": "Menandai orang atau hewan penerima sesuatu. Keduanya satu bentuk untuk semua nomina; 한테 lisan, 에게 lebih tertulis: \"친구에게 선물을 줘요.\" (Saya memberi hadiah kepada teman.) \"동생한테 전화했어요.\" (Saya menelepon adik.) Untuk penerima yang dihormati pakai 께: \"선생님께 편지를 써요.\" (Saya menulis surat kepada guru.) Tempat dan benda memakai 에, bukan 에게: \"회사에 전화해요.\" (Saya menelepon kantor.) \"Dari seseorang\" adalah 에게서 atau 한테서: \"친구한테서 선물을 받았어요.\" (Saya menerima hadiah dari teman.)",
+  "mw": [
+   "Tempat dan benda memakai 에, bukan 에게: 회사에 전화해요.",
+   "에서 menandai tempat tindakan berlangsung; penerima hadiah memakai 에게, 한테, atau 께."
+  ],
+  "ow": {
+   "가": "가 menandai subjek, sehingga temanlah yang menjadi pemberi, bukan penerima.",
+   "를": "를 menandai hal yang dikenai tindakan langsung; orang yang menerima memerlukan 에게, 한테, atau 께.",
+   "에서": "에서 menandai tempat tindakan atau titik berangkat; ia tidak menandai penerima.",
+   "의": "의 berarti \"milik\" dan membentuk kepemilikan; ia tidak bisa menandai siapa yang menerima sesuatu.",
+   "이": "이 menandai subjek; penerima suatu tindakan memakai 에게, 한테, atau 께."
+  }
  },
  "from-until": {
   "t": "부터 / 까지 – dari, sampai",
-  "x": "부터 menandai titik awal dan 까지 titik akhir; keduanya tidak berubah oleh konsonan akhir: \"아홉 시부터 여섯 시까지 일해요.\" (Saya bekerja dari jam sembilan sampai jam enam.) \"내일부터 운동할 거예요.\" (Mulai besok saya akan berolahraga.) Untuk jarak antartempat pakai 에서 … 까지: \"집에서 학교까지 걸어가요.\" (Saya berjalan dari rumah ke sekolah.) 부터 terutama soal waktu atau urutan. 까지 berarti terus sampai, dan juga tenggat: \"금요일까지 보내 주세요.\" (Tolong kirim paling lambat Jumat.)"
+  "x": "부터 menandai titik awal dan 까지 titik akhir; keduanya tidak berubah oleh konsonan akhir: \"아홉 시부터 여섯 시까지 일해요.\" (Saya bekerja dari jam sembilan sampai jam enam.) \"내일부터 운동할 거예요.\" (Mulai besok saya akan berolahraga.) Untuk jarak antartempat pakai 에서 … 까지: \"집에서 학교까지 걸어가요.\" (Saya berjalan dari rumah ke sekolah.) 부터 terutama soal waktu atau urutan. 까지 berarti terus sampai, dan juga tenggat: \"금요일까지 보내 주세요.\" (Tolong kirim paling lambat Jumat.)",
+  "mw": [
+   "부터 menandai awal dan 까지 menandai akhir; jika dibalik, artinya ikut terbalik.",
+   "Batas waktu tidak ditandai dengan 를 atau 에게; pakai 부터 dan 까지 (atau 에서 … 까지 untuk tempat)."
+  ],
+  "ow": {
+   "까지": "까지 menandai titik akhir; di sini titik awal, \"dari kapan\", memerlukan 부터.",
+   "를": "를 menandai objek; waktu awal atau akhir memerlukan 부터 atau 까지.",
+   "부터": "부터 menandai titik awal; di sini titik akhir, \"sampai kapan\", memerlukan 까지.",
+   "에게": "에게 menandai orang penerima; batas waktu dan tempat memakai 부터 atau 까지.",
+   "이": "이 menandai subjek, bukan titik awal atau titik akhir."
+  }
  },
  "more-than-boda": {
   "t": "보다 – daripada",

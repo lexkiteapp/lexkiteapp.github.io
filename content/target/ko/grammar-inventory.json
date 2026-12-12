@@ -351,7 +351,28 @@
    "example": "저는 고기를 먹지 않아요.",
    "example_en": "I don't eat meat.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간 + 지 않아요",
+   "mistakes": [
+    {
+     "wrong": "저는 고기를 먹게 않아요.",
+     "right": "저는 고기를 먹지 않아요."
+    },
+    {
+     "wrong": "오늘은 춥고 않아요.",
+     "right": "오늘은 춥지 않아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 고기를 먹지 않아요.",
+     "en": "I don't eat meat."
+    },
+    {
+     "s": "이 가방은 비싸지 않아요.",
+     "en": "This bag isn't expensive."
+    }
+   ]
   },
   {
    "id": "negation-mot",
@@ -362,7 +383,28 @@
    "example": "저는 수영을 못 해요.",
    "example_en": "I can't swim.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "못 + V · V 어간 + 지 못해요",
+   "mistakes": [
+    {
+     "wrong": "저는 한국어를 아니 읽어요.",
+     "right": "저는 한국어를 못 읽어요."
+    },
+    {
+     "wrong": "날씨가 못 좋아요.",
+     "right": "날씨가 안 좋아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 수영을 못 해요.",
+     "en": "I can't swim."
+    },
+    {
+     "s": "어제는 잠을 못 잤어요.",
+     "en": "I couldn't sleep yesterday."
+    }
+   ]
   },
   {
    "id": "question-yo",
@@ -373,7 +415,28 @@
    "example": "학생이에요?",
    "example_en": "Are you a student?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "해요체 문장 + 요 (끝을 올림 ↗)",
+   "mistakes": [
+    {
+     "wrong": "학생이에다?",
+     "right": "학생이에요?"
+    },
+    {
+     "wrong": "커피 마셔어요?",
+     "right": "커피 마셔요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "학생이에요?",
+     "en": "Are you a student?"
+    },
+    {
+     "s": "지금 시간 있어요?",
+     "en": "Do you have time now?"
+    }
+   ]
   },
   {
    "id": "wh-words",
@@ -428,7 +491,28 @@
    "example": "학생이 세 명 있어요.",
    "example_en": "There are three students.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 고유어 수 + 단위 (명 · 개 · 마리 · 잔)",
+   "mistakes": [
+    {
+     "wrong": "학생이 하나 명 있어요.",
+     "right": "학생이 한 명 있어요."
+    },
+    {
+     "wrong": "고양이가 두 개 있어요.",
+     "right": "고양이가 두 마리 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "학생이 세 명 있어요.",
+     "en": "There are three students."
+    },
+    {
+     "s": "물을 네 잔 마셨어요.",
+     "en": "I drank four glasses of water."
+    }
+   ]
   },
   {
    "id": "clock-time",
@@ -472,7 +556,28 @@
    "example": "이 사람은 제 친구예요.",
    "example_en": "This person is my friend.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "이 / 그 / 저 + N · 이것 / 그것 / 저것 (이거 · 그거 · 저거)",
+   "mistakes": [
+    {
+     "wrong": "이것 사람은 제 친구예요.",
+     "right": "이 사람은 제 친구예요."
+    },
+    {
+     "wrong": "저 뭐예요?",
+     "right": "저것은 뭐예요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 사람은 제 친구예요.",
+     "en": "This person is my friend."
+    },
+    {
+     "s": "저것은 뭐예요?",
+     "en": "What is that over there?"
+    }
+   ]
   },
   {
    "id": "here-there",
@@ -516,7 +621,28 @@
    "example": "저는 밥을 먹고 공부해요.",
    "example_en": "I eat and then study.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간 + 고 (그리고 · 그리고 나서)",
+   "mistakes": [
+    {
+     "wrong": "저는 밥을 먹게 공부해요.",
+     "right": "저는 밥을 먹고 공부해요."
+    },
+    {
+     "wrong": "이 식당은 싸다 맛있어요.",
+     "right": "이 식당은 싸고 맛있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 밥을 먹고 공부해요.",
+     "en": "I eat and then study."
+    },
+    {
+     "s": "이 식당은 싸고 맛있어요.",
+     "en": "This restaurant is cheap and tasty."
+    }
+   ]
   },
   {
    "id": "past-asseo-eosseoyo",
@@ -549,7 +675,28 @@
    "example": "지금 책을 읽고 있어요.",
    "example_en": "I am reading a book now.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 고 있어요 (높임: 고 계세요)",
+   "mistakes": [
+    {
+     "wrong": "지금 책을 읽러 있어요.",
+     "right": "지금 책을 읽고 있어요."
+    },
+    {
+     "wrong": "저는 지금 한국어를 공부하면 있어요.",
+     "right": "저는 지금 한국어를 공부하고 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "지금 책을 읽고 있어요.",
+     "en": "I am reading a book now."
+    },
+    {
+     "s": "동생은 자고 있어요.",
+     "en": "My younger sibling is sleeping."
+    }
+   ]
   },
   {
    "id": "want-go-sipda",
@@ -592,7 +739,28 @@
    "example": "천천히 말해 주세요.",
    "example_en": "Please speak slowly.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 아/어 + 주세요 · N + 주세요",
+   "mistakes": [
+    {
+     "wrong": "천천히 말해 주시요.",
+     "right": "천천히 말해 주세요."
+    },
+    {
+     "wrong": "문을 열어 주어세요.",
+     "right": "문을 열어 주세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "천천히 말해 주세요.",
+     "en": "Please speak slowly."
+    },
+    {
+     "s": "사진 좀 찍어 주세요.",
+     "en": "Please take a photo for me."
+    }
+   ]
   },
   {
    "id": "honorific-euseyo",
@@ -658,7 +826,28 @@
    "example": "친구에게 선물을 줘요.",
    "example_en": "I give a gift to my friend.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(사람·동물) + 에게 / 한테 · 높임 + 께",
+   "mistakes": [
+    {
+     "wrong": "친구에서 선물을 줘요.",
+     "right": "친구에게 선물을 줘요."
+    },
+    {
+     "wrong": "회사에게 전화해요.",
+     "right": "회사에 전화해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "친구에게 선물을 줘요.",
+     "en": "I give a gift to my friend."
+    },
+    {
+     "s": "동생한테 전화했어요.",
+     "en": "I called my younger sibling."
+    }
+   ]
   },
   {
    "id": "from-until",
@@ -669,7 +858,28 @@
    "example": "아홉 시부터 여섯 시까지 일해요.",
    "example_en": "I work from nine o'clock to six o'clock.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 부터 (시작) · N + 까지 (끝)",
+   "mistakes": [
+    {
+     "wrong": "아홉 시를 여섯 시까지 일해요.",
+     "right": "아홉 시부터 여섯 시까지 일해요."
+    },
+    {
+     "wrong": "내일에게 운동할 거예요.",
+     "right": "내일부터 운동할 거예요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "아홉 시부터 여섯 시까지 일해요.",
+     "en": "I work from nine o'clock to six o'clock."
+    },
+    {
+     "s": "집에서 학교까지 걸어서 십 분 걸려요.",
+     "en": "It takes ten minutes on foot from home to school."
+    }
+   ]
   },
   {
    "id": "more-than-boda",
