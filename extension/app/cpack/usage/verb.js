@@ -548,4 +548,9 @@ x She gave a present [to] her teacher.
 @v contact
 + o | liên hệ – không giới từ | get in touch with | Please contact [our office] for details.
 ! Please contact with us. => Please contact us. | *contact sb* (danh từ: *in contact with*). | *contact sb* (noun: *in contact with*).
+@v depend
++ o | + danh từ / đại từ: *depend on* + N | depend on + noun / pronoun | The success of this program [depends on|depends of] active student participation.
++ ping | + giới từ *on* + V-ing | depend on + -ing (gerund) | Securing the scholarship [depends on|depends] submitting the essay early.
++ wh | + mệnh đề wh- / whether | depend on + wh- clause (whether / how / what) | The cost depends on [how many nights|how many night] you decide to stay.
+# *depend* luôn cần *on/upon* trước tân ngữ; sau *on* có thể là danh từ, V-ing hoặc mệnh đề wh-. | *depend* always needs *on/upon* before its object; after *on* use a noun, a gerund or a wh- clause.
 `; })(typeof self !== 'undefined' ? self : this);
