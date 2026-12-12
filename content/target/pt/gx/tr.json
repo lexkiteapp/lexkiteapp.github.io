@@ -678,5 +678,245 @@
  "ao-inves-de": {
   "t": "Em vez de, ao invés de",
   "x": "\"em vez de\" '-mek yerine' demektir: \"em vez de sair\". \"Ao invés de\" 'tersine' demektir ve daha resmîdir, ancak birçok kişi onu 'yerine' anlamında kullanır. İkisi de mastar alır. \"Preferir ... a ...\" karşılaştırır. Örnekler: \"Ele estudou em vez de sair.\", \"Ela prefere café a chá.\""
+ },
+ "mais-que-perfeito-simples": {
+  "t": "Basit mais-que-perfeito (fora, dissera)",
+  "x": "Basit mais-que-perfeito, 'yapmıştı' anlamında tek sözcüklü edebî bir biçimdir. Formül: pretérito 3. çoğul kişi eksi -ram, artı -ra: \"falara\", \"vendera\", \"partira\". Düzensizler: \"fora\", \"dissera\", \"fizera\", \"pusera\". Olayı başka bir geçmiş andan önceye yerleştirir: \"A professora já saíra quando cheguei.\" Sık hata: imperfeito do subjuntivo (\"fosse\") ile karıştırmak veya konuşmada kullanmak; konuşmada \"tinha saído\" normaldir. Bir örnek daha: \"O trem já partira quando chegamos.\""
+ },
+ "futuro-subj-composto": {
+  "t": "Bileşik gelecek subjuntivo (tiver feito)",
+  "x": "Bileşik gelecek subjuntivo, quando, assim que veya se'den sonra tiver (tiver, tivermos, tiverem) + geçmiş ortaç kullanır. Bir eylemin başka bir gelecek eylemden önce tamamlanmış olacağını söyler: \"Quando você tiver terminado o relatório, fale com o chefe.\" Sık hata: tiver yerine şimdiki subjuntivo tenha ya da indikatif tem kullanmak. Bir örnek daha: \"Assim que eles tiverem chegado, começaremos a reunião.\" Ortaç hiç değişmez: \"Quando eu tiver visto o resultado, ligarei para você.\""
+ },
+ "seja-qual-for": {
+  "t": "Seja qual for, quem quer que (her ne olursa)",
+  "x": "Seja qual for, quem quer que, onde quer que ve o que quer que, subjuntivo ile 'her ne olursa, kim olursa, nerede olursa' anlamını verir. Formül: seja qual for + isim (çoğul: sejam quais forem); quem, onde, o que quer que + şimdiki subjuntivo. Örnek: \"Seja qual for o resultado, aceitaremos a decisão.\" ve \"Onde quer que você esteja, lembre-se de nós.\" Sık hata: quer que'den sonra indikatif kullanmak ya da çoğul isimle for'u tekil bırakmak. Bir örnek daha: \"Sejam quais forem as razões, ele deve pedir desculpas.\""
+ },
+ "por-mais-que": {
+  "t": "Por mais que / por menos que + subjuntivo",
+  "x": "Por mais que ve por menos que 'ne kadar ... olsa da' anlamına gelir ve subjuntivo alır, çünkü çabaya rağmen sonuç değişmez. Formül: por mais que + subjuntivo; por mais + sıfat + que + subjuntivo. Örnek: \"Por mais que eu estude, não entendo essa regra.\" ve \"Por mais difícil que seja, vamos terminar o projeto.\" Sık hata: fiili subjuntivo yerine indikatifte kullanmak. Bir örnek daha: \"Por mais que o preço suba, continuarei comprando aqui.\""
+ },
+ "conquanto-posto-que": {
+  "t": "Conquanto, posto que, bem que (her ne kadar)",
+  "x": "Conquanto, posto que ve bem que, 'her ne kadar' anlamında resmî karşıtlık bağlaçlarıdır; özenli yazıda subjuntivo alır. Formül: conquanto + subjuntivo, ardından ana cümle indikatifte. Örnek: \"Conquanto o preço seja alto, o produto é excelente.\" ve \"Posto que ele tenha pouco tempo, aceitou o desafio.\" Sık hata: conquanto'dan sonra indikatif kullanmak veya subjuntivo 'her ne kadar' anlamı verirken posto que'yi 'çünkü' sanmak. Bir örnek daha: \"Conquanto a proposta pareça interessante, não podemos aceitá-la.\""
+ },
+ "como-se-subj": {
+  "t": "Como se + imperfeito do subjuntivo",
+  "x": "Como se 'sanki' demektir ve gerçek dışı bir şimdiki ya da geçmiş durum için imperfeito do subjuntivo (-sse) alır; gerçek dışı geçmiş için ayrıca tivesse + ortaç alır. Formül: como se + fosse, tivesse, soubesse. Örnek: \"Ele me trata como se eu fosse uma criança.\" Sık hata: como se'den sonra indikatif kullanmak; bu durumu gerçekmiş gibi gösterir. Bir örnek daha: \"Ele sorri como se nada tivesse acontecido.\" Ya da: \"Ela passou por mim como se não me visse.\""
+ },
+ "talvez-oxala": {
+  "t": "Talvez, oxalá, tomara que + subjuntivo",
+  "x": "Talvez, oxalá ve tomara que şüphe veya umut bildirir ve subjuntivo alır. Formül: talvez + subjuntivo; oxalá + subjuntivo; tomara que + subjuntivo. Örnek: \"Talvez ela tenha razão neste caso.\" ve \"Tomara que você passe no concurso.\" Sık hata: oxalá veya tomara que'den sonra indikatif kullanmak. Gelecek umudu için şimdiki subjuntivo, geçmiş için tenha + ortaç kullan: \"Talvez eles tenham visto o aviso.\" Bir örnek daha: \"Oxalá todos estejam bem de saúde.\""
+ },
+ "nao-porque-subj": {
+  "t": "Não porque + subjuntivo (reddedilen neden)",
+  "x": "Não porque + subjuntivo varsayılan bir nedeni reddeder, ardından mas porque + indikatif asıl nedeni verir. Formül: não porque + imperfeito do subjuntivo, mas porque + indikatif. Örnek: \"Ele saiu, não porque estivesse irritado, mas porque tinha pressa.\" Subjuntivo, nedenin onaylanmadığını, reddedildiğini gösterir. Sık hata: reddedilen kısımda indikatif kullanmak ya da mas'ı atlamak. Bir örnek daha: \"Aceitei o convite, não porque quisesse ir à festa, mas por educação.\" Ya da: \"Moramos aqui, não porque gostássemos do bairro, mas porque o aluguel é barato.\""
+ },
+ "sem-que-a-menos-que": {
+  "t": "Sem que, a menos que, a não ser que (koşullar)",
+  "x": "Sem que, a menos que ve a não ser que her zaman subjuntivo alır. Sem que'de iki cümlenin özneleri farklı olmalıdır; özne aynıysa sem + mastar kullanılır. Formül: bağlaç + subjuntivo. Örnek: \"Ela entrou na sala sem que os alunos percebessem.\" ve \"Vamos ao parque, a não ser que chova amanhã.\" Sık hata: indikatif kullanmak veya özne aynıyken sem que kullanmak. Bir örnek daha: \"Eu pagarei a conta, a menos que você queira pagar.\""
+ },
+ "nao-fosse": {
+  "t": "Não fosse / não fossem (se não fosse por)",
+  "x": "Não fosse ve não fossem 'olmasaydı' anlamına gelir; geçmişte gerçek dışı bir koşul kurar, ardından koşullu kip veya teria + ortaç gelir. Formül: não fosse + tekil isim, não fossem + çoğul isim, ardından teria + ortaç. Örnek: \"Não fosse a chuva, teríamos ido à praia.\" Sık hata: çoğul isimle fosse'yi tekil bırakmak. Bir örnek daha: \"Não fossem os bombeiros, a casa teria queimado inteira.\" Ayrıca: \"Se não fosse a professora, eu teria desistido do curso.\" Yardım olmasaydı geçmişteki sonuç ortadan kalkardı."
+ },
+ "condicional-mista": {
+  "t": "Karma koşul (tivesse + koşullu)",
+  "x": "Karma koşul, geçmişteki gerçek dışı bir nedeni şimdiki bir sonuca bağlar. Formül: se + \"tivesse\" + ortaç (geçmiş neden), ardından condicional (şimdiki sonuç). Sık hata: se'den sonra şimdiki veya gelecek zaman kullanmak ya da koşullu kipi se cümlesinin içine koymak. Örnekler: \"Se eu tivesse estudado medicina, hoje seria médico.\" \"Se ela tivesse aceitado o emprego, hoje moraria em Curitiba.\" \"Se vocês tivessem vendido o carro, hoje andariam de ônibus.\" Se cümlesi geriye bakar; ana cümle şimdi durumun nasıl olacağını söyler."
+ },
+ "caso-contrario": {
+  "t": "Caso contrário, do contrário, senão (yoksa)",
+  "x": "\"Caso contrário\", \"do contrário\" ve \"senão\" 'yoksa' anlamına gelir ve ilk koşul gerçekleşmezse sonucu belirtir. Formül: emir veya tümce + ; caso contrário, + sonuç (\"senão\" için sonuçtan önce virgül gerekmez). Sık hata: 'değilse' anlamına gelen se não'yu iki sözcük yazmak veya 'tam tersine' demek olan ao contrário'yu kullanmak. Örnekler: \"Chegue cedo; caso contrário, perderá a vaga.\" \"Saia agora; do contrário, você vai perder o ônibus.\" \"Estude hoje, senão você vai ser reprovado.\" Uyarılarda, kurallarda ve öğütlerde kullan."
+ },
+ "passiva-agente-formal": {
+  "t": "Yapanlı analitik edilgen (por)",
+  "x": "Analitik edilgen kimin ne yaptığını bildirir: özne + ser (etken fiilin zamanında) + ortaç + por + yapan. Ortaç özneyle uyumlanır, por da tanımlıkla birleşir: pelo, pela, pelos, pelas. Sık hata: ortacı değiştirmeden bırakmak veya yapandan önce de ya da com kullanmak. Örnekler: \"A lei foi aprovada pelo Congresso na terça-feira.\" \"Os relatórios foram publicados pela comissão.\" \"A ponte será inaugurada pelo prefeito no sábado.\" Haber, rapor ve resmî metinlerde yaygındır."
+ },
+ "passiva-ficar-ir": {
+  "t": "ficar, ir ve vir ile sonuç edilgeni",
+  "x": "Ficar, vir ve ir ortaçla birlikte sonuçları ve süreçleri gösterir. Ficar + ortaç kalıcı bir sonucu bildirir: \"A cidade ficou destruída.\" Vir + ortaç bir şeyle birlikte gelen şeyi gösterir: \"O produto vem acompanhado de um manual.\" Ir veya vir + sendo + ortaç kademeli bir süreci gösterir: \"Os problemas vão sendo resolvidos aos poucos.\" Ortaç özneyle uyumlanır. Sık hata: uyumu unutmak; \"As ruas ficaram alagadas\" cümlesinde alagadas dişil çoğul olmalıdır."
+ },
+ "se-indeterminacao": {
+  "t": "Belirsiz özneli se (precisa-se de)",
+  "x": "Edat alan fiillerde belirsiz özne, fiilin 3. tekil kişisi + se ile kurulur: fiil + se + edat + isim. Edattan sonraki isim özne değildir, bu yüzden fiil asla çoğul olmaz. Sık hata: isim çoğul diye fiili çoğul yapmak. Örnekler: \"Precisa-se de motoristas com experiência.\" \"Trata-se de um problema sério.\" \"Neste hospital, cuida-se de pessoas doentes com carinho.\" Bu üslup ilanlarda ve resmî yazıda yaygındır."
+ },
+ "gerundio-adverbial": {
+  "t": "Zarf işlevli gerundio (Chegando em casa, ...)",
+  "x": "Başa gelen gerundio tümcesi (fiil + -ndo) zaman, neden veya biçim bildirir ve normalde ana cümleyle aynı özneyi paylaşır. Formül: gerundio + tümleç, + ana cümle. Sık hata: başta gerundio yerine mastar kullanmak veya farklı özneyle gerundio kullanmak. Örnekler: \"Chegando em casa, liguei para minha mãe.\" \"Sabendo da notícia, ela começou a chorar.\" \"Não conhecendo o caminho, o turista pediu ajuda.\" Gerundio tümcesinden sonra virgül koy."
+ },
+ "participio-absoluto": {
+  "t": "Ortaçlı mutlak yapı",
+  "x": "Mutlak ortaç tümcesi, ana eylemden önce tamamlanmış bir olayı belirtir: ortaç + isim, + ana cümle. Ortaç, ardından gelen isimle cinsiyet ve sayıda uyumlanır; tümcenin kendi öznesi vardır. Sık hata: ortacı eril tekilde bırakmak. 'X olduktan sonra' anlamına gelir. Örnekler: \"Terminada a reunião, todos foram almoçar.\" \"Feitas as contas, restou pouco dinheiro.\" \"Dado o sinal, os corredores partiram.\" Resmîdir ve yazılı anlatıma özgüdür."
+ },
+ "reduzidas-infinitivo": {
+  "t": "Mastarlı indirgenmiş tümceler (ao, por, sem)",
+  "x": "İndirgenmiş mastar tümceleri yan cümleleri kısaltır: ao + mastar 'iken, yapınca' (zaman), por + mastar neden, sem + mastar 'olmadan' anlamı verir. Formül: edat + mastar, + ana cümle. Sık hata: zaman için por kullanmak veya sem'den sonra não eklemek. Örnekler: \"Ao sair de casa, lembrei que tinha esquecido a chave.\" \"Ela foi elogiada por ter chegado antes de todos.\" \"Saímos do cinema sem fazer barulho.\" Özne farklıysa mastar çekimlenir: \"Ao chegarem, os convidados sorriram.\""
+ },
+ "relativo-cujo": {
+  "t": "Cujo, cuja, cujos, cujas (kimin)",
+  "x": "Cujo 'kimin, hangisinin' anlamına gelir ve sahibi sahip olunan şeye bağlar. Sahiple değil, sahip olunan şeyle (hemen ardından gelen isim) cinsiyet ve sayıda uyumlanır: cujo, cuja, cujos, cujas. Ardından asla tanımlık eklenmez. Sık hata: sahiple uyumlamak veya cujo'dan sonra tanımlık eklemek. Örnekler: \"O autor cujo livro li ganhou um prêmio.\" \"Conheço uma mulher cuja filha é cantora.\" \"A casa cujas janelas são azuis fica na esquina.\" Resmî yazıda de quem veya do qual yerine geçer."
+ },
+ "relativo-sem-antecedente": {
+  "t": "Tudo o que, quem, o que, aquilo que (her şey, kim)",
+  "x": "Bazı ilgi adılları önlerinde isim olmadan kullanılır. \"Tudo o que\", \"aquilo que\" ve \"o que\" şeyler için, \"quem\" ise insanlar için kullanılır; \"quem\" fiili tekil alır. Formül: tudo o que / aquilo que / o que / quem + fiil. Sık hata: şeyler için quem ya da insanlar için o que kullanmak. Örnekler: \"Tudo o que ele disse era verdade.\" \"Quem estuda com atenção aprende mais.\" \"Não entendi aquilo que você explicou.\" Bu biçimler şeyler ve insanlar hakkında genel konuşmanı sağlar."
+ },
+ "relativo-o-qual": {
+  "t": "O qual, a qual, os quais, as quais (ilgi adılı)",
+  "x": "Resmî ilgi adılları \"o qual\", \"a qual\", \"os quais\" ve \"as quais\" yerine geçtikleri isimle cinsiyet ve sayıda uyumlanır. Formül: edat + tanımlıklı biçim + isim; edatlardan sonra ve uzun cümlelerde belirsizliği önlemek için yararlıdır: \"A empresa para a qual trabalho abriu vagas.\" Sık hata: yanlış cinsiyet veya sayı seçmek, örneğin dişil isim için eril biçim almak. Bir örnek daha: \"Os amigos com os quais viajei são cariocas.\""
+ },
+ "proclise-atrativas": {
+  "t": "Çekici sözcüklerle proclise",
+  "x": "não, nunca, ninguém, que, já, ainda, embora ve se (bağlaç) gibi çekici sözcüklerden sonra klitik fiilden önce gelir. Formül: çekici sözcük + adıl + fiil: \"Ninguém me avisou do problema.\" Bu durumlarda adılı fiilden sonra koymak sık yapılan hatadır. Daha fazla örnek: \"Eu não me esqueci do prazo.\" ve \"Embora ele se esforce, os resultados demoram.\" Ayrıca \"que\" sonrasında: \"O livro que me emprestaram é ótimo.\""
+ },
+ "colocacao-pronome-formal": {
+  "t": "Resmî yazıda ênclise ve adıl",
+  "x": "Resmî yazıda hiçbir şey çekmiyorsa klitik fiilin ardından tireyle gelir (ênclise): cümle başında, mastar, gerundio ve olumlu emir ile. Formül: fiil-adıl, \"Entregaram-nos os documentos.\" ve \"Trata-se de um erro grave.\" gibi. Mastar, lo, la, los, las öncesinde r'sini kaybeder: \"É preciso recebê-los.\" Sık hata: resmî bir cümleye adılla başlamak. Ayrıca: \"Comunico-lhes que o prazo foi prorrogado.\""
+ },
+ "perifrases-aspectuais": {
+  "t": "Görünüş perifrazları",
+  "x": "Görünüş perifrazları, eylemin evresini göstermek için bir yardımcı fiili mastar veya gerundio ile eşler. \"Acabar de\" + mastar 'az önce bitirdi'; \"viver\" + gerundio 'sürekli yapıyor'; \"deixar de\" + mastar 'bıraktı'; \"voltar a\" + mastar 'tekrar yaptı' demektir. Örnekler: \"Acabei de ler o relatório.\" ve \"Ela deixou de fumar.\" Sık hata: bağlayıcı edatı atmak ya da yanlışını kullanmak. Ayrıca: \"Os preços vêm subindo desde janeiro.\""
+ },
+ "concordancia-verbal-avancada": {
+  "t": "Fiil uyumu: mais de um, haver",
+  "x": "Fiil özneyle uyumlanır, ancak bazı ifadeler zordur. \"Mais de um\" tekil alır: \"Mais de um aluno desistiu.\" Kişisiz haver ve fazer (zaman) tekil kalır: \"Houve problemas.\" ve \"Faz dois anos.\" \"Somos nós que fazemos\" kalıbında fiil adılla, \"Bastam dois ovos\" kalıbında çoğul isimle uyumlanır. Sık hata: houveram yazmak veya zaman için fazem kullanmak. Ayrıca: \"Nenhum dos candidatos entregou a prova.\""
+ },
+ "concordancia-nominal-avancada": {
+  "t": "İsim uyumu: meio, anexo, mesmo",
+  "x": "Sıfatlar isimle uyumlanır, ancak bazı sözcükler özeldir. Zarf olarak \"Meio\" değişmezdir: \"Ela está meio cansada.\" \"Anexo\", \"mesmo\", sıfat olarak \"bastante\" ve \"quite\" isimle uyumlanır: \"Seguem anexos os documentos.\" ve \"Elas mesmas decidiram.\" Tanımlıkla \"proibida\" uyumlanır: \"É proibida a entrada.\" Sık hata: meia cansada yazmak ya da anexo'yu tekil bırakmak. Ayrıca: \"As alunas ficaram bastante cansadas.\""
+ },
+ "regencia-verbal": {
+  "t": "Fiil rejimi: assistir a, aspirar a",
+  "x": "Bazı fiillerin anlamı edatla değişir. \"Assistir a\" 'izlemek' demektir: \"Assisti ao filme ontem à noite.\" \"Aspirar a\" 'hedeflemek', \"aspirar\" + doğrudan nesne ise 'içine çekmek' demektir: \"Ele aspira o ar puro.\" \"Preferir\" que değil a alır: \"Prefiro chá a café.\" Formül: fiil + edat + tümleç. Sık hata: obedecer ve agradecer'deki gibi gerekli edatı atmak. Ayrıca: \"Todos devem obedecer às regras.\""
+ },
+ "regencia-nominal": {
+  "t": "İsim rejimi: aversão a, ansioso por",
+  "x": "İsimler ve sıfatlar da belirli edatlar ister. Formül: isim veya sıfat + edat + tümleç. \"Aversão\" a alır: \"Tenho aversão a multidões.\" \"Ansioso\" por, \"capaz\" de alır; \"grato\" kişiden önce a alır: \"Estou ansioso por notícias.\" ve \"Ele é capaz de resolver tudo.\" Sık hata: edatı İngilizceye veya benzer bir sözcüğe benzeterek seçmek. Ayrıca: \"Ela é responsável pela equipe.\""
+ },
+ "crase-locucoes": {
+  "t": "Kalıplarda ve özel durumlarda crase",
+  "x": "Crase (à, às), a edatını a veya as tanımlığıyla birleştirir. Dişil zarf kalıplarında da görülür: \"à noite\", \"à vista\", \"às pressas\". Eril sözcüklerden, fiillerden ve \"a pé\" ile \"a partir de\" gibi kalıplardan önce crase olmaz. Örnekler: \"Ela saiu às pressas.\" ve \"Fomos a pé.\" Sık hata: eril isimden veya mastardan önce crase işareti koymak. Ayrıca: \"Vire à direita no semáforo.\" Fiillerden önce asla crase kullanma."
+ },
+ "conectivos-adversativos": {
+  "t": "Contudo, entretanto, todavia, no entanto (ancak)",
+  "x": "Contudo, todavia, entretanto, no entanto ve porém karşıtlık belirtir ve mas'ın resmî karşılıklarıdır. Formül: cümle + noktalı virgül veya nokta + bağlaç + virgül + cümle: \"O plano é bom; contudo, custa caro.\" Virgüller arasında cümlenin içinde de durabilirler: \"O diretor, entretanto, aceitou.\" veya \"No entanto, o preço subiu.\" Sık hata: sonuç bildiren portanto'yu karşıtlık için kullanmak. Ayrıca: \"Estudei muito; todavia, não passei.\""
+ },
+ "conectivos-aditivos-conclusivos": {
+  "t": "Ademais, outrossim, portanto, logo (ayrıca, bu nedenle)",
+  "x": "\"Ademais\" ve \"outrossim\" bir nokta daha ekler; \"portanto\" ve \"logo\" sonuç bildirir. Formül: cümle + noktalı virgül + bağlaç + virgül + cümle. Sık hata: karşıtlık için \"portanto\" kullanmak veya bağlaçtan sonra virgülü atmak; karşıtlık için \"porém\" veya \"contudo\" gerekir. Örnekler: \"O custo é alto; ademais, o prazo é curto.\" \"Não há provas; logo, ele será absolvido.\" \"É preciso votar o orçamento; outrossim, convém revisar as metas.\" Bu bağlar resmî yazıya aittir."
+ },
+ "se-reflexivo-valores": {
+  "t": "se'nin değerleri: dönüşlü, karşılıklı, ayrılmaz",
+  "x": "\"se\" adılının birkaç değeri vardır. Dönüşlü: özne kendi üzerine eylemde bulunur, \"Ela se queixou do barulho.\" Karşılıklı: çoğul özne, her biri diğerine eylemde bulunur, \"Eles se abraçaram.\" Ayrılmaz: queixar-se ve arrepender-se gibi fiiller her zaman adıl alır. Formül: özne + me/te/se/nos/vos/se + fiil, öznenin kişisine uygun. Sık hata: adılı atmak veya yerine lhe kullanmak. Bir örnek daha: \"Nós nos arrependemos da decisão.\""
+ },
+ "futuro-pret-conjectura": {
+  "t": "Tahmin bildiren futuro do pretérito",
+  "x": "Koşullu kip, bir anlatıcı gibi geçmiş hakkında tahmin bildirebilir: \"Seriam umas dez horas quando ele chegou.\" Formül: ser, ter veya haver'in koşulu + yaklaşık miktar (umas, uns, cerca de). Konuşan olguyu belirtmek yerine tahmin eder; bu edebî üsluba özgüdür. Sık hata: geçmiş tahmini için gelecek zaman kullanmak: Serão dez horas şimdi hakkında tahmindir, geçmiş hakkında değil. Diğer örnekler: \"O carro custaria uns trinta mil reais na época.\" \"O professor teria uns sessenta anos.\""
+ },
+ "futuro-pret-noticia": {
+  "t": "Haberde futuro do pretérito",
+  "x": "Gazetecilikte koşullu kip bir olguyu doğrulanmamış olarak işaretler. Formül: teria/teriam + ortaç, çoğunlukla \"segundo\" ve bir kaynakla. \"O ministro teria renunciado ontem, segundo a imprensa.\" bunun haber verildiğini ama doğrulanmadığını anlatır. Sık hata: doğrulanmış olgular için kullanmak; orada düz geçmiş (renunciou) doğrudur. Diğer örnekler: \"Dez pessoas teriam ficado feridas no acidente.\" \"O governo teria adotado novas medidas, mas ainda não confirmou.\""
+ },
+ "mesoclise": {
+  "t": "Gelecekte mesóclise: far-se-á, dir-lhe-ei",
+  "x": "Mesóclise, resmî ve edebî Portekizcede adılı gelecek veya koşullu bir fiilin içine yerleştirir. Formül: mastar + tire + adıl + tire + ek (-ei, -á, -emos, -ão). Örnek: dizer + lhe + ei, \"Dir-lhe-ei a verdade amanhã.\" verir. Sık hata: adılı direi-lhe gibi fiilin ardına koymak; norm bunu kabul etmez. Daha fazla örnek: \"Far-se-á justiça.\" \"Realizar-se-á a cerimônia na próxima sexta-feira.\" Olumsuzluklardan veya que'den sonra \"não lhe direi\" kullan."
+ },
+ "infinitivo-flexionado-estilo": {
+  "t": "Çekimli veya çekimsiz mastar: üslup seçimi",
+  "x": "Çekimli mastar kişi ekleri alır (-es, -mos, -em) ve mastarın ana fiilden farklı kendi öznesi olduğunda kullanılır: \"É importante nós sairmos cedo.\" Formül: edat veya kişisiz ifade + özne + mastar + ek. Açıklık ve ritim katar. Sık hata: çoğul özne belirtilmişken mastarı eksiz bırakmak, eles chegar gibi. Daha fazla örnek: \"Eu disse para eles chegarem cedo.\" \"Basta eles quererem para tudo mudar.\""
+ },
+ "subj-imperfeito-polidez": {
+  "t": "Kibar isteklerde imperfeito do subjuntivo",
+  "x": "Çok kibar bir istek için şimdiki değil, imperfeito do subjuntivo ile gostaria que, queria que veya seria bom que kullan: \"Gostaria que o senhor me recebesse amanhã.\" Formül: gostaria/queria que + imperfeito do subjuntivo (pretérito eles biçiminden: falaram, falassem). Resmî ortamlarda tonu yumuşatır. Sık hata: que'den sonra indikatif kullanmak, queria que você pode gibi. Örnekler: \"Queria que você enviasse o relatório até sexta.\" \"Gostaria que as senhoras deixassem os documentos aqui.\""
+ },
+ "subj-futuro-normas": {
+  "t": "Yasa ve yönetmeliklerde gelecek subjuntivo",
+  "x": "Yasalar ve yönetmelikler quem, se, quando veya que'den sonra futuro do subjuntivo, sonuçta ise futuro do indicativo kullanır: \"Quem infringir a norma será punido.\" Formül: quem/se/quando + futuro do subjuntivo, ardından futuro do indicativo (será, pagará). Sık hata: koşulda şimdiki veya imperfeito kullanmak, Quem infringe ya da Quem infringisse gibi. Diğer örnekler: \"Se o candidato faltar à prova, será eliminado.\" \"Quem exceder o limite de velocidade pagará multa.\""
+ },
+ "inversao-enfatica": {
+  "t": "Vurgulu devrik yapı: raras vezes se viu",
+  "x": "Vurgulu devrik yapı, olumsuz veya sınırlayıcı bir zarf tümleci (nunca, jamais, raras vezes, só depois) öne çıkarır ve fiili öznenin önüne koyar. Formül: zarf tümleci + fiil + özne. Se adılı fiilden önce kalır. Sık hata: öne alınan zarftan sonra olağan özne-fiil sırasını korumak; vurgu kaybolur. Yazıda edebî ve güçlü duyulur. Örnekler: \"Raras vezes se viu tamanha coragem.\" \"Só depois da meia-noite chegaram os convidados.\" \"Tão grande foi a emoção que ninguém falou.\""
+ },
+ "pseudoclivada": {
+  "t": "Sözde yarık cümle: o que ... é ...",
+  "x": "Sözde yarık cümle, cümleyi iki parçadan kurar ve ana bilgiyi sona koyar. Formül: o que + tümce + ser + odak. \"O que me preocupa é o prazo.\" Odak quem veya onde ile de getirilebilir. Sık hata: ser'i atmak, O que me preocupa o prazo gibi. ser'den önceki fiil edat istiyorsa edat odağın önüne döner. Örnekler: \"Quem ganhou o prêmio foi minha irmã.\" \"O que a gente precisa é de mais tempo.\""
+ },
+ "nominalizacao": {
+  "t": "Adlaştırma: fiil veya sıfattan isme",
+  "x": "Adlaştırma, bir fiili veya sıfatı isme çevirir; metin daha yoğun ve kişisiz olur. Formül: tanımlık + isim (-ção, -mento, -dade) + de + nesne. Sık hata: isim yerine tanımlıktan sonra fiili veya sıfatı bırakmak. Örnekler: \"A aprovação da lei dividiu o país.\" \"A construção do prédio durou dois anos.\" \"A simplicidade do projeto surpreendeu todos os professores.\" Haberlerde ve raporlarda bütün bir cümleyi tek bir isim öbeğiyle değiştirmek için kullan."
+ },
+ "formacao-palavras-erudita": {
+  "t": "Bilgince ekler: -dade, -mento, -ção, -ismo",
+  "x": "Bilgince ekler köklerden soyut isimler türetir: nitelik için -dade, sonuç için -mento, eylem için -ção, öğreti için -ismo. Formül: kök + ek, küçük yazım değişiklikleriyle. Sık hata: tanımlıktan sonra isim yerine sıfat kullanmak ya da var olmayan bir ek uydurmak. Örnekler: \"A liberdade exige responsabilidade.\" \"O crescimento da economia surpreendeu os analistas.\" \"A dedicação do aluno impressionou o professor.\""
+ },
+ "diminutivos-aumentativos": {
+  "t": "Küçültme ve büyütme: -inho, -zinho, -ão",
+  "x": "Küçültme ekleri (-inho, -zinho) küçüklüğü veya sevgiyi, büyütme eki (-ão) büyük boyutu veya vurguyu gösterir. Formül: son ünlüsüz isim + -inho; vurgulu ünlü, genizsi ses veya ünsüzle biten sözcüklere -zinho eklenir (pão, pãozinho; flor, florzinha). Sık hata: bercinho yerine berçinho gibi yanlış yazım. Örnekler: \"Moramos numa casinha ao lado do riacho.\" \"Comi um pãozinho quentinho com manteiga.\" \"Na fazenda havia um casarão enorme com vinte quartos.\""
+ },
+ "superlativo-sintetico": {
+  "t": "Sentetik üstünlük: belíssimo, fidelíssimo",
+  "x": "Sentetik üstünlük derecesi, sıfata -íssimo ekler ve cinsiyet ile sayıda uyumlanır. Formül: son ünlüsüz sıfat + -íssimo (belo, belíssima); bazı kökler düzensizdir: fiel, fidelíssimo; antigo, antiquíssimo; pobre, paupérrimo; amável, amabilíssimo. Sık hata: vurguyu veya düzensiz kökü unutmak. Örnekler: \"A paisagem era belíssima.\" \"Ele é um amigo fidelíssimo.\" \"O inverno foi friíssimo no sul do país.\""
+ },
+ "ironia-eufemismo": {
+  "t": "İroni ve örtmece",
+  "x": "İroni, kastedilenin tersini söyler; kötü bir durumda çoğu zaman que + olumlu bir sözcükle yapılır. Örtmece, hoş olmayan bir şeyi yumuşak bir sözcükle yumuşatır. Formül: olumlu ifade + olumsuz bağlam veya sert bir olgu için nazik sözcük (morrer yerine falecer). Sık hata: sözlük anlamıyla okumak; bağlama bak. Örnekler: \"Que ótimo, perdi o voo!\" \"Meu avô faleceu na semana passada, e sentimos muito.\" \"Os resultados não foram exatamente brilhantes.\""
+ },
+ "ditados-proverbios": {
+  "t": "Halk deyişleri ve atasözleri",
+  "x": "Atasözü (ditado popular), ortak bilgeliği özetleyen, çoğunlukla ritimli veya uyaklı sabit bir sözdür. Formül: bütün olarak öğren ve tam sözcükleri koru; bir tartışmayı mizahla bitirmek için kullan. Sık hata: bir sözcüğü değiştirmek veya başka bir dilden birebir çevirmek. Örnekler: \"Água mole em pedra dura, tanto bate até que fura.\" \"Cada macaco no seu galho.\" \"A pressa é inimiga da perfeição.\" Resmî yazıda ölçülü kullan."
+ },
+ "variacao-regional": {
+  "t": "Bölgesel değişim: tu ve você, aksanlar",
+  "x": "Brezilya Portekizcesi hitap biçimlerinde, sözcük dağarcığında ve aksanda bölgeye göre değişir. Você olağan biçimdir, tu Güney'de ve Kuzey ile Kuzeydoğu'nun bazı yerlerinde sık görülür, a gente ise çoğu zaman nós'un yerini alır. Sözcükler de değişir: mandioca, macaxeira, aipim. Sık hata: bir bölgesel biçime yanlış demek veya onu resmî yazıda kopyalamak. Örnekler: \"No Sul muita gente diz tu, mas no resto do país se diz você.\" \"No Nordeste, muita gente chama a mandioca de macaxeira.\" \"O sotaque dos cariocas é bem diferente do sotaque dos gaúchos.\""
+ },
+ "polidez-indireta": {
+  "t": "Dolaylı kibarlık: poderia, será que",
+  "x": "Dolaylı kibarlık, istekleri ve retleri koşullu kip, imperfeito do subjuntivo veya dolaylı soruyla yumuşatır. Formül: poderia / saberia / gostaria de + mastar veya será que + tümce. Sık hata: bir yabancıyla yalın şimdiki zaman veya emir kullanmak; ani duyulur. Örnekler: \"Você poderia me ajudar com este relatório?\" \"Será que você poderia me emprestar o carro hoje?\" \"Eu agradeceria muito se você pudesse enviar o arquivo hoje.\""
+ },
+ "colocacoes-verbos-leves": {
+  "t": "Eşdizimler ve hafif fiiller: tomar uma decisão",
+  "x": "Hafif fiiller bir isimle birleşip sabit bir eşdizim oluşturur ve her isim kendi fiilini seçer. Formül: tomar + decisão, banho; fazer + pergunta, pausa; levar + susto; prestar + atenção; dar + palestra. Sık hata: İngilizce fiili kopyalamak, örneğin karar için fazer demek. Örnekler: \"Ele tomou uma decisão difícil ontem à noite.\" \"A aluna fez uma pergunta ao professor.\" \"Os meninos tomaram um banho de mar ao amanhecer.\""
+ },
+ "aposto-parentetico": {
+  "t": "Ek ad ve araya girmiş tümceler",
+  "x": "Ek ad veya araya girmiş tümce ek bilgi verir ve iki yanından virgülle ayrılır; ana cümle onsuz da işlemelidir. Formül: isim, ek ad veya que tümcesi, fiil. Sık hata: tek virgül kullanmak ya da sınırlayıcı tümceyi virgüllerle çevrelemek. Örnekler: \"Maria, a diretora, chegou cedo.\" \"Meu irmão, que mora em Curitiba, visita a gente no Natal.\" \"Belo Horizonte, a capital de Minas Gerais, fica nas montanhas.\""
+ },
+ "numeros-romanos-grandes": {
+  "t": "Roma rakamları ve büyük sayılar",
+  "x": "Roma rakamları X'e kadar sıra sayısı (hükümdarlar, papalar, yüzyıllar), XI'den itibaren asıl sayı olarak okunur: \"Dom Pedro II\" 'segundo', \"século V\" 'quinto', ancak \"século XXI\" 'vinte e um' okunur. Büyük sayılarda noktalar kullanılır ve \"milhão\" ya da \"bilhão\" bir isimden önce \"de\" alır. Formül: asıl sayı + milhões/bilhões + de + isim. Sık hata: \"Pedro II\" ifadesini 'dois' diye okumak ya da \"de\" sözcüğünü atmak: \"dois milhões de pessoas\". Örnek: \"O século XXI começou em 2001.\""
+ },
+ "posicionamento-hedging": {
+  "t": "Yumuşatma: ao que tudo indica, talvez",
+  "x": "Görüşü ihtiyatla belirtmek için sabit yumuşatma kalıplarını ve doğru kipi kullan: \"Ao que tudo indica, a economia vai melhorar\" veya \"Ao que parece, ele já saiu\". \"talvez\" ve \"é possível que\" gibi şüphe ifadeleri subjuntivo ister. Formül: talvez / é possível que + subjuntivo; ao que tudo indica + indikatif. Sık hata: \"talvez\" sonrasında indikatif kullanmak ya da \"ao que tudo indica\" içinde fiili çoğul yapmak. Örnek: \"Talvez ele venha à reunião amanhã.\""
+ },
+ "carta-formal": {
+  "t": "Resmî mektup ve iş e-postası",
+  "x": "Resmî mektup \"Prezado senhor,\" veya \"Prezada senhora,\" ile açılır, amacı \"Venho informar que...\" veya \"Escrevo para confirmar...\" ile belirtir ve \"Atenciosamente,\" ile kapanır. İstekler \"solicito que\" ve \"peço que\" sonrasında subjuntivo ister: \"Solicito que o senhor envie o documento.\" Formül: solicito / peço que + subjuntivo. Sık hata: indikatif (\"peço que envia\") veya resmî olmayan \"você\" ile \"pra\" kullanmak. Örnek: \"Agradeço a atenção dispensada ao meu pedido.\""
+ },
+ "estilo-jornalistico": {
+  "t": "Gazetecilik üslubu: segundo fontes",
+  "x": "Haber Portekizcesi bilgiyi \"segundo\", \"de acordo com\" ve \"fontes ligadas ao caso\" ile kaynağa dayandırır ve doğrulanmamış olgular için koşullu kip kullanır: \"O ministro teria deixado o cargo.\" Formül: segundo / de acordo com + kaynak ve doğrulanmamış haber için teria + ortaç. Aktarılan sözler \"afirmou que\" ifadesini izler. Sık hata: doğrulanmamış olguyu indikatifle yazmak veya \"de acordo a\" yazmak. Örnek: \"Segundo fontes do governo, o acordo está próximo.\""
+ },
+ "subj-custe-o-que-custar": {
+  "t": "Sabit subjuntivo: custe o que custar",
+  "x": "Bazı sabit kalıplar 'ne olursa olsun' anlamı için fiili subjuntivoda tekrarlar: \"Custe o que custar, vou terminar o curso.\" Kalıp: emir-subjuntivo + \"o que\" + aynı fiilin futuro do subjuntivosu: \"Aconteça o que acontecer\", \"Haja o que houver\", \"Doa a quem doer\". Sık hata: şimdiki zaman indikatifi (\"custe o que custa\") kullanmak veya ikinci kısımda fiili değiştirmek. Örnek: \"Seja quem for, ninguém entra sem convite.\""
+ },
+ "subj-reduplicado": {
+  "t": "Tekrarlı subjuntivo: faça chuva ou faça sol",
+  "x": "'Olsun olmasın' anlamı için presente do subjuntivo'yu \"ou\" veya \"quer... quer\" kalıbının iki yanında tekrarla: \"Faça chuva ou faça sol, o jogo acontece.\" Formül: subjuntivo + ou (não) + aynı subjuntivo veya \"quer\" + subjuntivo, \"quer\" + subjuntivo. Sık hata: indikatif (\"faz chuva ou faz sol\") ya da \"e\" kullanıp \"ou\" kullanmamak. Örnekler: \"Quer chova, quer faça sol, a festa será ao ar livre.\" ve \"Gostem ou não, os alunos farão a prova.\""
+ },
+ "gerundio-complemento": {
+  "t": "Nesneye bağlı gerundio: vi o menino brincando",
+  "x": "Algı fiillerinden (ver, ouvir, encontrar, flagrar) sonra gerundio nesneyi izleyerek o kişinin o anda ne yaptığını gösterebilir: \"Vi o menino brincando no jardim.\" Formül: algı fiili + nesne + gerundio. Gerundio nesneyi betimler, konuşanı değil. Sık hata: çekimli fiil (\"vi o menino brincou\") veya ortaç (\"brincado\") kullanmak. Örnekler: \"Ouvi a vizinha cantando uma canção antiga.\" ve \"Encontrei meu irmão dormindo no sofá.\""
+ },
+ "posposicao-sujeito": {
+  "t": "Öznenin sona alınması ve odak",
+  "x": "Anlatımda özne, yeni bilgiyi öne çıkarmak için fiilin ardından gelebilir: \"Chegou o momento de decidir.\" Bu, varış, ortaya çıkış ve varoluş fiillerinde yaygındır (chegar, surgir, entrar, nascer, passar). Fiil, kendisinden sonra gelse bile özneyle uyumlanır: \"Surgiram novas dúvidas.\" Formül: fiil + özne, uyum korunur. Sık hata: çoğul özneden önce fiili tekil bırakmak (\"Surgiu novas dúvidas\"). Örnek: \"Entraram na sala dois homens de terno.\""
+ },
+ "elipse-zeugma": {
+  "t": "Eksilti ve zeugma",
+  "x": "Eksilti ve zeugma, daha önce söylenmiş bir fiili veya sözcüğü atar; boşluğu virgül belirtir: \"Ele pediu um café; ela, um chá.\" Formül: ilk cümle tam; ikinci cümle = özne + virgül + yeni tümleç. Atılan sözcük uyumu yine belirler, bu yüzden tanımlıklar ve sıfatlar uymalıdır: \"Ana comprou o vestido verde; Paula, a saia verde.\" Sık hata: fiili tekrarlamak veya virgülü unutmak. Örnek: \"Eu sou de Minas; ela, da Bahia.\""
+ },
+ "figuras-linguagem": {
+  "t": "Eğretileme, düzdeğişmece ve söz sanatları",
+  "x": "Söz sanatları sözcükleri gerçek anlamlarının ötesinde kullanır. Eğretileme iki şeyi eşitler: \"O tempo é um rio que nunca volta.\" Düzdeğişmece, bir adı ilişkili bir adla değiştirir (eser yerine yazar, insanlar yerine yer): \"Li Machado de Assis o verão inteiro.\" Kişileştirme, şeylere insan eylemleri yükler: \"O vento sussurrava.\" Uyum gerçek isme göre olur: \"O Palácio do Planalto anunciou novas medidas.\" Sık hata: söz sanatlarını sözlük anlamıyla okumak veya fiili yerin ardındaki insanlarla uyumlamak."
  }
 }

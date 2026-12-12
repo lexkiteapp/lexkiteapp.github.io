@@ -678,5 +678,245 @@
  "ao-inves-de": {
   "t": "Em vez de وao invés de",
   "x": "\"em vez de\" تعني «بدلًا من»: \"em vez de sair\". و\"Ao invés de\" تعني «عكس» وهي أكثر رسمية، مع أن كثيرين يستخدمونها بمعنى «بدلًا من». وكلتاهما تأخذ مصدرًا. و\"Preferir ... a ...\" للمقارنة. أمثلة: \"Ele estudou em vez de sair.\"، \"Ela prefere café a chá.\""
+ },
+ "mais-que-perfeito-simples": {
+  "t": "الماضي التام البسيط (fora, dissera)",
+  "x": "الماضي التام البسيط (pluperfect) صيغة أدبية من كلمة واحدة بمعنى 'كان قد فعل'. القاعدة: صيغة الماضي (preterite) للغائبين الجمع مع حذف -ram وإضافة -ra: \"falara\"، \"vendera\"، \"partira\". الشاذ: \"fora\"، \"dissera\"، \"fizera\"، \"pusera\". تضع الحدث قبل لحظة ماضية أخرى: \"A professora já saíra quando cheguei.\" الخطأ الشائع: خلطها بالمضارع الافتراضي الناقص (\"fosse\") أو استعمالها في الكلام، حيث الشائع \"tinha saído\". مثال آخر: \"O trem já partira quando chegamos.\""
+ },
+ "futuro-subj-composto": {
+  "t": "Futuro do subjuntivo composto (tiver feito)",
+  "x": "يتكون المستقبل الافتراضي المركب من tiver (tiver, tivermos, tiverem) + اسم المفعول بعد quando أو assim que أو se. ويفيد أن فعلًا سيكتمل قبل فعل مستقبلي آخر: \"Quando você tiver terminado o relatório, fale com o chefe.\" الخطأ الشائع: استعمال الافتراضي الحاضر tenha أو الإخباري tem بدل tiver. مثال آخر: \"Assim que eles tiverem chegado, começaremos a reunião.\" ولا يتغير اسم المفعول أبدًا: \"Quando eu tiver visto o resultado, ligarei para você.\""
+ },
+ "seja-qual-for": {
+  "t": "Seja qual for, quem quer que, onde quer que",
+  "x": "تعبّر seja qual for وquem quer que وonde quer que وo que quer que عن 'أيًّا كان، مهما كان، أينما كان' مع الصيغة الافتراضية. القاعدة: seja qual for + اسم (للجمع: sejam quais forem)؛ quem وonde وo que quer que + الافتراضي الحاضر. مثال: \"Seja qual for o resultado, aceitaremos a decisão.\" و\"Onde quer que você esteja, lembre-se de nós.\" الخطأ الشائع: استعمال الإخباري بعد quer que، أو إبقاء for مفردًا مع اسم جمع. آخر: \"Sejam quais forem as razões, ele deve pedir desculpas.\""
+ },
+ "por-mais-que": {
+  "t": "Por mais que / por menos que + subjuntivo",
+  "x": "تعني por mais que وpor menos que 'مهما بلغ' وتأخذان الافتراضي، لأن النتيجة تبقى كما هي رغم الجهد. القاعدة: por mais que + افتراضي؛ por mais + صفة + que + افتراضي. مثال: \"Por mais que eu estude, não entendo essa regra.\" و\"Por mais difícil que seja, vamos terminar o projeto.\" الخطأ الشائع: وضع الفعل في الإخباري بدل الافتراضي. آخر: \"Por mais que o preço suba, continuarei comprando aqui.\""
+ },
+ "conquanto-posto-que": {
+  "t": "Conquanto, posto que, bem que",
+  "x": "conquanto وposto que وbem que أدوات تنازل رسمية بمعنى 'مع أن'، وتأخذ الافتراضي في الكتابة الدقيقة. القاعدة: conquanto + افتراضي، ثم الجملة الرئيسية بالإخباري. مثال: \"Conquanto o preço seja alto, o produto é excelente.\" و\"Posto que ele tenha pouco tempo, aceitou o desafio.\" الخطأ الشائع: استعمال الإخباري بعد conquanto، أو فهم posto que بمعنى 'لأن' بينما يدل الافتراضي على 'مع أن'. آخر: \"Conquanto a proposta pareça interessante, não podemos aceitá-la.\""
+ },
+ "como-se-subj": {
+  "t": "Como se + imperfeito do subjuntivo",
+  "x": "تعني como se 'كأنّ' وتأخذ الافتراضي الناقص (-sse) لموقف غير واقعي في الحاضر أو الماضي؛ وللماضي غير الواقعي تأخذ أيضًا tivesse + اسم المفعول. القاعدة: como se + fosse, tivesse, soubesse. مثال: \"Ele me trata como se eu fosse uma criança.\" الخطأ الشائع: استعمال الإخباري بعد como se، فيبدو الموقف واقعيًا. آخر: \"Ele sorri como se nada tivesse acontecido.\" أو: \"Ela passou por mim como se não me visse.\""
+ },
+ "talvez-oxala": {
+  "t": "Talvez, oxalá, tomara que + subjuntivo",
+  "x": "تعبّر talvez وoxalá وtomara que عن الشك أو الأمل وتأخذ الافتراضي. القاعدة: talvez + افتراضي؛ oxalá + افتراضي؛ tomara que + افتراضي. مثال: \"Talvez ela tenha razão neste caso.\" و\"Tomara que você passe no concurso.\" الخطأ الشائع: استعمال الإخباري بعد oxalá أو tomara que. استعمل الافتراضي الحاضر لأمل المستقبل، وtenha + اسم المفعول للماضي: \"Talvez eles tenham visto o aviso.\" آخر: \"Oxalá todos estejam bem de saúde.\""
+ },
+ "nao-porque-subj": {
+  "t": "Não porque + subjuntivo (causa negada)",
+  "x": "تنفي não porque + الافتراضي سببًا مفترضًا، ثم تذكر mas porque + الإخباري السبب الحقيقي. القاعدة: não porque + افتراضي ناقص، mas porque + إخباري. مثال: \"Ele saiu, não porque estivesse irritado, mas porque tinha pressa.\" يدل الافتراضي على أن السبب مرفوض لا مؤكَّد. الخطأ الشائع: استعمال الإخباري في الجزء المنفي، أو حذف mas. آخر: \"Aceitei o convite, não porque quisesse ir à festa, mas por educação.\" أو: \"Moramos aqui, não porque gostássemos do bairro, mas porque o aluguel é barato.\""
+ },
+ "sem-que-a-menos-que": {
+  "t": "Sem que, a menos que, a não ser que",
+  "x": "تأخذ sem que وa menos que وa não ser que الافتراضي دائمًا. تتطلب sem que فاعلًا مختلفًا في كل جملة؛ ومع الفاعل نفسه نستعمل sem + المصدر. القاعدة: أداة ربط + افتراضي. مثال: \"Ela entrou na sala sem que os alunos percebessem.\" و\"Vamos ao parque, a não ser que chova amanhã.\" الخطأ الشائع: استعمال الإخباري، أو sem que مع الفاعل نفسه. آخر: \"Eu pagarei a conta, a menos que você queira pagar.\""
+ },
+ "nao-fosse": {
+  "t": "Não fosse / não fossem (se não fosse por)",
+  "x": "تعني não fosse وnão fossem 'لولا' وتضعان شرطًا ماضيًا مخالفًا للواقع، يتبعه الشرطي أو teria + اسم المفعول. القاعدة: não fosse + اسم مفرد، não fossem + اسم جمع، ثم teria + اسم المفعول. مثال: \"Não fosse a chuva, teríamos ido à praia.\" الخطأ الشائع: إبقاء fosse مفردًا مع اسم جمع. آخر: \"Não fossem os bombeiros, a casa teria queimado inteira.\" وأيضًا: \"Se não fosse a professora, eu teria desistido do curso.\" من دون المساعدة تُلغى النتيجة الماضية."
+ },
+ "condicional-mista": {
+  "t": "Condicional mista (tivesse + condicional)",
+  "x": "الشرط المختلط يربط سببًا ماضيًا غير واقعي بنتيجة حاضرة. القاعدة: se + \"tivesse\" + اسم المفعول (السبب الماضي)، ثم الشرطي (النتيجة الحاضرة). الخطأ الشائع: استعمال الحاضر أو المستقبل بعد se، أو وضع الشرطي داخل جملة se. أمثلة: \"Se eu tivesse estudado medicina, hoje seria médico.\" \"Se ela tivesse aceitado o emprego, hoje moraria em Curitiba.\" \"Se vocês tivessem vendido o carro, hoje andariam de ônibus.\" جملة se تنظر إلى الماضي، والجملة الرئيسية تصف كيف ستكون الأمور الآن."
+ },
+ "caso-contrario": {
+  "t": "Caso contrário, do contrário, senão",
+  "x": "\"Caso contrário\" و\"do contrário\" و\"senão\" تعني 'وإلا' وتذكر النتيجة إن لم يتحقق الشرط الأول. القاعدة: أمر أو عبارة + ؛ caso contrário، + النتيجة (\"senão\" لا تحتاج فاصلة قبل النتيجة). الخطأ الشائع: كتابة se não في كلمتين وتعني 'إن لم'، أو استعمال ao contrário وتعني 'على العكس'. أمثلة: \"Chegue cedo; caso contrário, perderá a vaga.\" \"Saia agora; do contrário, você vai perder o ônibus.\" \"Estude hoje, senão você vai ser reprovado.\" استعملها في التحذيرات والقواعد والنصائح."
+ },
+ "passiva-agente-formal": {
+  "t": "Voz passiva analítica com agente (por)",
+  "x": "المبني للمجهول التحليلي يبيّن من فعل ماذا: الفاعل النحوي + ser (بزمن الفعل المعلوم) + اسم المفعول + por + المنفِّذ. يتطابق اسم المفعول مع المبتدأ، ويندمج por مع أداة التعريف: pelo, pela, pelos, pelas. الخطأ الشائع: ترك اسم المفعول دون تطابق، أو استعمال de أو com قبل المنفِّذ. أمثلة: \"A lei foi aprovada pelo Congresso na terça-feira.\" \"Os relatórios foram publicados pela comissão.\" \"A ponte será inaugurada pelo prefeito no sábado.\" وهو نمط الأخبار والتقارير والنصوص الرسمية."
+ },
+ "passiva-ficar-ir": {
+  "t": "Passiva de resultado com ficar, ir e vir",
+  "x": "تدل ficar وvir وir مع اسم المفعول على النتائج والعمليات. ficar + اسم المفعول يبيّن نتيجة دائمة: \"A cidade ficou destruída.\" vir + اسم المفعول يبيّن ما يأتي مع الشيء: \"O produto vem acompanhado de um manual.\" ir أو vir + sendo + اسم المفعول يدل على عملية تدريجية: \"Os problemas vão sendo resolvidos aos poucos.\" ويتطابق اسم المفعول مع الفاعل. الخطأ الشائع: نسيان التطابق، كما في \"As ruas ficaram alagadas\" حيث يجب أن تكون alagadas مؤنثة جمع."
+ },
+ "se-indeterminacao": {
+  "t": "Se com sujeito indeterminado (precisa-se de)",
+  "x": "مع الأفعال التي تتعدى بحرف جر، يُعبَّر عن الفاعل غير المحدد بالفعل في الغائب المفرد + se: فعل + se + حرف جر + اسم. الاسم بعد حرف الجر ليس الفاعل، لذلك لا يصير الفعل جمعًا. الخطأ الشائع: وضع الفعل في الجمع لأن الاسم جمع. أمثلة: \"Precisa-se de motoristas com experiência.\" \"Trata-se de um problema sério.\" \"Neste hospital, cuida-se de pessoas doentes com carinho.\" هذا الأسلوب شائع في الإعلانات والكتابة الرسمية."
+ },
+ "gerundio-adverbial": {
+  "t": "Gerúndio adverbial (Chegando em casa, ...)",
+  "x": "تفتتح جملة الجيرند (فعل + -ndo) الجملة لبيان الزمان أو السبب أو الكيفية، وتشترك عادةً في الفاعل مع الجملة الرئيسية. القاعدة: جيرند + متمم، + الجملة الرئيسية. الخطأ الشائع: استعمال المصدر بدل الجيرند في البداية، أو استعمال جيرند مع فاعل مختلف. أمثلة: \"Chegando em casa, liguei para minha mãe.\" \"Sabendo da notícia, ela começou a chorar.\" \"Não conhecendo o caminho, o turista pediu ajuda.\" ضع فاصلة بعد جملة الجيرند."
+ },
+ "participio-absoluto": {
+  "t": "Construção absoluta com particípio",
+  "x": "تدل جملة اسم المفعول المطلقة على حدث تمّ قبل الفعل الرئيسي: اسم المفعول + اسم، + الجملة الرئيسية. يتطابق اسم المفعول في الجنس والعدد مع الاسم الذي يليه، ولها فاعلها الخاص. الخطأ الشائع: ترك اسم المفعول بصيغة المذكر المفرد. وهي تعادل 'بعد أن حدث كذا'. أمثلة: \"Terminada a reunião, todos foram almoçar.\" \"Feitas as contas, restou pouco dinheiro.\" \"Dado o sinal, os corredores partiram.\" وهي رسمية وشائعة في السرد المكتوب."
+ },
+ "reduzidas-infinitivo": {
+  "t": "Orações reduzidas de infinitivo (ao, por, sem)",
+  "x": "تختصر جمل المصدر المختزلة الجمل الفرعية: ao + المصدر تعني 'عند' (الزمان)، وpor + المصدر تعطي السبب، وsem + المصدر تعني 'دون'. القاعدة: حرف جر + المصدر، + الجملة الرئيسية. الخطأ الشائع: استعمال por لفكرة الزمان، أو إضافة não بعد sem. أمثلة: \"Ao sair de casa, lembrei que tinha esquecido a chave.\" \"Ela foi elogiada por ter chegado antes de todos.\" \"Saímos do cinema sem fazer barulho.\" ومع فاعل مختلف نصرّف المصدر: \"Ao chegarem, os convidados sorriram.\""
+ },
+ "relativo-cujo": {
+  "t": "Cujo, cuja, cujos, cujas",
+  "x": "تعني cujo 'الذي ... ـه' وتربط المالك بالمملوك. وتتطابق في الجنس والعدد مع المملوك (الاسم الذي يليها مباشرة) لا مع المالك: cujo, cuja, cujos, cujas. ولا تُضف بعدها أداة تعريف أبدًا. الخطأ الشائع: التطابق مع المالك أو إضافة أداة تعريف بعد cujo. أمثلة: \"O autor cujo livro li ganhou um prêmio.\" \"Conheço uma mulher cuja filha é cantora.\" \"A casa cujas janelas são azuis fica na esquina.\" وتحل محل de quem أو do qual في الكتابة الرسمية."
+ },
+ "relativo-sem-antecedente": {
+  "t": "Tudo o que, quem, o que, aquilo que",
+  "x": "بعض الضمائر الموصولة تأتي بلا اسم قبلها. \"Tudo o que\" و\"aquilo que\" و\"o que\" تشير إلى الأشياء، و\"quem\" إلى الأشخاص؛ و\"quem\" يأخذ الفعل مفردًا. القاعدة: tudo o que / aquilo que / o que / quem + فعل. الخطأ الشائع: استعمال quem للأشياء أو o que للأشخاص. أمثلة: \"Tudo o que ele disse era verdade.\" \"Quem estuda com atenção aprende mais.\" \"Não entendi aquilo que você explicou.\" تتيح لك هذه الصيغ الحديث عن الأشياء والأشخاص بوجه عام."
+ },
+ "relativo-o-qual": {
+  "t": "O qual, a qual, os quais, as quais",
+  "x": "الموصولات الرسمية \"o qual\" و\"a qual\" و\"os quais\" و\"as quais\" تتطابق في الجنس والعدد مع الاسم الذي تحل محله. القاعدة: حرف جر + صيغة التعريف + اسم، وهي مفيدة بعد حروف الجر وفي الجمل الطويلة لتجنب الغموض: \"A empresa para a qual trabalho abriu vagas.\" الخطأ الشائع: اختيار جنس أو عدد خاطئ، كاختيار صيغة مذكرة لاسم مؤنث. مثال آخر: \"Os amigos com os quais viajei são cariocas.\""
+ },
+ "proclise-atrativas": {
+  "t": "Próclise com palavras atrativas",
+  "x": "بعد كلمات الجذب مثل não وnunca وninguém وque وjá وainda وembora وse (أداة ربط) يأتي الضمير الملتصق قبل الفعل. القاعدة: كلمة جذب + ضمير + فعل: \"Ninguém me avisou do problema.\" ووضع الضمير بعد الفعل في هذه الحالات هو الخطأ الشائع. أمثلة أخرى: \"Eu não me esqueci do prazo.\" و\"Embora ele se esforce, os resultados demoram.\" وبعد \"que\" أيضًا: \"O livro que me emprestaram é ótimo.\""
+ },
+ "colocacao-pronome-formal": {
+  "t": "Ênclise e pronome na escrita formal",
+  "x": "في الكتابة الرسمية يلي الضمير الملتصق الفعل ويتصل به بشرطة (ênclise) حين لا شيء يجذبه: في بداية الجملة ومع المصدر والجيرند والأمر المثبت. القاعدة: فعل-ضمير، كما في \"Entregaram-nos os documentos.\" و\"Trata-se de um erro grave.\" يفقد المصدر راءه قبل lo وla وlos وlas: \"É preciso recebê-los.\" الخطأ الشائع: بدء جملة رسمية بالضمير. وأيضًا: \"Comunico-lhes que o prazo foi prorrogado.\""
+ },
+ "perifrases-aspectuais": {
+  "t": "Perífrases aspectuais",
+  "x": "تقرن العبارات الفعلية الجهوية فعلًا مساعدًا بمصدر أو جيرند لبيان مرحلة الحدث. \"Acabar de\" + مصدر تعني 'للتو انتهى'؛ \"viver\" + جيرند تعني 'يظل يفعل'؛ \"deixar de\" + مصدر تعني 'توقف عن'؛ \"voltar a\" + مصدر تعني 'عاد فعل'. أمثلة: \"Acabei de ler o relatório.\" و\"Ela deixou de fumar.\" الخطأ الشائع: حذف حرف الجر الرابط أو استعمال حرف خاطئ. وأيضًا: \"Os preços vêm subindo desde janeiro.\""
+ },
+ "concordancia-verbal-avancada": {
+  "t": "Concordância verbal: mais de um, haver",
+  "x": "يتطابق الفعل مع فاعله، لكن بعض التعابير صعبة. \"Mais de um\" تأخذ المفرد: \"Mais de um aluno desistiu.\" وhaver وfazer غير الشخصيين (للزمن) يبقيان مفردين: \"Houve problemas.\" و\"Faz dois anos.\" في \"Somos nós que fazemos\" يتطابق الفعل مع الضمير، وفي \"Bastam dois ovos\" مع الاسم الجمع. الخطأ الشائع: كتابة houveram أو fazem للزمن. وأيضًا: \"Nenhum dos candidatos entregou a prova.\""
+ },
+ "concordancia-nominal-avancada": {
+  "t": "Concordância nominal: meio, anexo, mesmo",
+  "x": "تتطابق الصفات مع الاسم، لكن بعض الكلمات خاصة. \"Meio\" كظرف لا تتغير: \"Ela está meio cansada.\" \"Anexo\" و\"mesmo\" و\"bastante\" كصفة و\"quite\" تتطابق مع الاسم: \"Seguem anexos os documentos.\" و\"Elas mesmas decidiram.\" ومع أداة التعريف تتطابق \"proibida\": \"É proibida a entrada.\" الخطأ الشائع: كتابة meia cansada أو ترك anexo مفردًا. وأيضًا: \"As alunas ficaram bastante cansadas.\""
+ },
+ "regencia-verbal": {
+  "t": "Regência verbal: assistir a, aspirar a",
+  "x": "بعض الأفعال يتغير معناها مع حرف الجر. \"Assistir a\" تعني 'يشاهد': \"Assisti ao filme ontem à noite.\" \"Aspirar a\" تعني 'يطمح إلى'، لكن \"aspirar\" مع مفعول مباشر تعني 'يستنشق': \"Ele aspira o ar puro.\" \"Preferir\" تأخذ a لا que: \"Prefiro chá a café.\" القاعدة: فعل + حرف جر + متمم. الخطأ الشائع: حذف حرف الجر المطلوب، كما في obedecer وagradecer. وأيضًا: \"Todos devem obedecer às regras.\""
+ },
+ "regencia-nominal": {
+  "t": "Regência nominal: aversão a, ansioso por",
+  "x": "تتطلب الأسماء والصفات أيضًا حروف جر ثابتة. القاعدة: اسم أو صفة + حرف جر + متمم. \"Aversão\" تأخذ a: \"Tenho aversão a multidões.\" و\"Ansioso\" تأخذ por، و\"capaz\" تأخذ de، و\"grato\" تأخذ a قبل الشخص: \"Estou ansioso por notícias.\" و\"Ele é capaz de resolver tudo.\" الخطأ الشائع: اختيار حرف الجر قياسًا على الإنجليزية أو على كلمة مشابهة. وأيضًا: \"Ela é responsável pela equipe.\""
+ },
+ "crase-locucoes": {
+  "t": "Crase em locuções e casos especiais",
+  "x": "تجمع crase (à, às) حرف الجر a مع أداة التعريف a أو as. وتظهر أيضًا في العبارات الظرفية المؤنثة: \"à noite\"، \"à vista\"، \"às pressas\". ولا crase قبل الكلمات المذكرة أو الأفعال أو في عبارات مثل \"a pé\" و\"a partir de\". أمثلة: \"Ela saiu às pressas.\" و\"Fomos a pé.\" الخطأ الشائع: وضع crase قبل اسم مذكر أو مصدر. وأيضًا: \"Vire à direita no semáforo.\" لا تضع crase قبل الأفعال أبدًا."
+ },
+ "conectivos-adversativos": {
+  "t": "Contudo, entretanto, todavia, no entanto",
+  "x": "contudo وtodavia وentretanto وno entanto وporém تدل على التضاد وهي بدائل رسمية لـ mas. القاعدة: جملة + فاصلة منقوطة أو نقطة + أداة الربط + فاصلة + جملة: \"O plano é bom; contudo, custa caro.\" ويمكن أن تقع داخل الجملة بين فاصلتين: \"O diretor, entretanto, aceitou.\" أو \"No entanto, o preço subiu.\" الخطأ الشائع: استعمال portanto، وهي للاستنتاج، للدلالة على التضاد. وأيضًا: \"Estudei muito; todavia, não passei.\""
+ },
+ "conectivos-aditivos-conclusivos": {
+  "t": "Ademais, outrossim, portanto, logo",
+  "x": "\"Ademais\" و\"outrossim\" تضيفان نقطة أخرى؛ و\"portanto\" و\"logo\" تقدّمان استنتاجًا. القاعدة: جملة + فاصلة منقوطة + أداة الربط + فاصلة + جملة. الخطأ الشائع: استعمال \"portanto\" للتضاد، أو حذف الفاصلة بعد أداة الربط؛ فالتضاد يحتاج \"porém\" أو \"contudo\". أمثلة: \"O custo é alto; ademais, o prazo é curto.\" \"Não há provas; logo, ele será absolvido.\" \"É preciso votar o orçamento; outrossim, convém revisar as metas.\" هذه الروابط من الكتابة الرسمية."
+ },
+ "se-reflexivo-valores": {
+  "t": "Os valores do se: reflexivo, recíproco, inerente",
+  "x": "للضمير \"se\" قيم عدة. الانعكاسي: الفاعل يفعل في نفسه، \"Ela se queixou do barulho.\" التبادلي: فاعل جمع، كل منهم يفعل في الآخر، \"Eles se abraçaram.\" الملازم: أفعال مثل queixar-se وarrepender-se تأخذ الضمير دائمًا. القاعدة: فاعل + me/te/se/nos/vos/se + فعل، بما يوافق شخص الفاعل. الخطأ الشائع: حذف الضمير أو استعمال lhe بدلًا منه. مثال آخر: \"Nós nos arrependemos da decisão.\""
+ },
+ "futuro-pret-conjectura": {
+  "t": "Futuro do pretérito de conjetura",
+  "x": "يمكن للشرطي أن يعبّر عن تخمين بشأن الماضي، كما يفعل الراوي: \"Seriam umas dez horas quando ele chegou.\" القاعدة: الشرطي من ser أو ter أو haver + كمية تقريبية (umas, uns, cerca de). المتكلم يقدّر بدل أن يقرّر واقعة، وهذا نموذجي للأسلوب الأدبي. الخطأ الشائع: استعمال المستقبل لتخمين ماضٍ: Serão dez horas تخمين عن الآن لا عن الماضي. أمثلة أخرى: \"O carro custaria uns trinta mil reais na época.\" \"O professor teria uns sessenta anos.\""
+ },
+ "futuro-pret-noticia": {
+  "t": "Futuro do pretérito da notícia",
+  "x": "في الصحافة يدل الشرطي على أن الخبر غير مؤكد. القاعدة: teria/teriam + اسم المفعول، غالبًا مع \"segundo\" ومصدر الخبر. \"O ministro teria renunciado ontem, segundo a imprensa.\" تعني أنه نُقل ولم يتم التحقق منه. الخطأ الشائع: استعماله لوقائع مؤكدة، حيث الصواب الماضي البسيط (renunciou). أمثلة أخرى: \"Dez pessoas teriam ficado feridas no acidente.\" \"O governo teria adotado novas medidas, mas ainda não confirmou.\""
+ },
+ "mesoclise": {
+  "t": "Mesóclise do futuro: far-se-á, dir-lhe-ei",
+  "x": "تضع mesóclise الضمير داخل فعل المستقبل أو الشرطي في البرتغالية الرسمية والأدبية. القاعدة: المصدر + شرطة + ضمير + شرطة + النهاية (-ei, -á, -emos, -ão). مثال: dizer + lhe + ei تعطي \"Dir-lhe-ei a verdade amanhã.\" الخطأ الشائع: وضع الضمير بعد الفعل مثل direi-lhe، وهو ما لا يقبله المعيار. أمثلة أخرى: \"Far-se-á justiça.\" \"Realizar-se-á a cerimônia na próxima sexta-feira.\" وبعد النفي أو que استعمل \"não lhe direi\"."
+ },
+ "infinitivo-flexionado-estilo": {
+  "t": "Infinitivo flexionado ou não: escolha de estilo",
+  "x": "يأخذ المصدر المصرَّف نهايات شخصية (-es, -mos, -em) ويُستعمل حين يكون للمصدر فاعله الخاص المختلف عن الفعل الرئيسي: \"É importante nós sairmos cedo.\" القاعدة: حرف جر أو تعبير غير شخصي + فاعل + مصدر + نهاية. يضيف وضوحًا وإيقاعًا. الخطأ الشائع: ترك المصدر دون تصريف حين يُذكر فاعل جمع، مثل eles chegar. أمثلة أخرى: \"Eu disse para eles chegarem cedo.\" \"Basta eles quererem para tudo mudar.\""
+ },
+ "subj-imperfeito-polidez": {
+  "t": "Imperfeito do subjuntivo em pedidos corteses",
+  "x": "للطلب شديد التهذيب استعمل gostaria que أو queria que أو seria bom que مع الافتراضي الناقص لا الحاضر: \"Gostaria que o senhor me recebesse amanhã.\" القاعدة: gostaria/queria que + افتراضي ناقص (من صيغة eles في الماضي: falaram, falassem). يلطّف النبرة في السياقات الرسمية. الخطأ الشائع: استعمال الإخباري بعد que، مثل queria que você pode. أمثلة: \"Queria que você enviasse o relatório até sexta.\" \"Gostaria que as senhoras deixassem os documentos aqui.\""
+ },
+ "subj-futuro-normas": {
+  "t": "Futuro do subjuntivo em leis e regulamentos",
+  "x": "تستعمل القوانين واللوائح الافتراضي المستقبل بعد quem أو se أو quando أو que، والإخباري المستقبل في النتيجة: \"Quem infringir a norma será punido.\" القاعدة: quem/se/quando + افتراضي مستقبل، ثم إخباري مستقبل (será, pagará). الخطأ الشائع: استعمال الحاضر أو الناقص في الشرط، مثل Quem infringe أو Quem infringisse. أمثلة أخرى: \"Se o candidato faltar à prova, será eliminado.\" \"Quem exceder o limite de velocidade pagará multa.\""
+ },
+ "inversao-enfatica": {
+  "t": "Inversão enfática: raras vezes se viu",
+  "x": "يقدّم الانقلاب التوكيدي ظرفًا سلبيًا أو حصريًا (nunca, jamais, raras vezes, só depois) ويضع الفعل قبل الفاعل. القاعدة: ظرف + فعل + فاعل. يبقى الضمير se قبل الفعل. الخطأ الشائع: إبقاء ترتيب الفاعل ثم الفعل المعتاد بعد الظرف المقدَّم، فيضيع التوكيد. يبدو أدبيًا وقويًا في الكتابة. أمثلة: \"Raras vezes se viu tamanha coragem.\" \"Só depois da meia-noite chegaram os convidados.\" \"Tão grande foi a emoção que ninguém falou.\""
+ },
+ "pseudoclivada": {
+  "t": "Pseudoclivada: o que ... é ...",
+  "x": "تبني الجملة المشقوقة الزائفة الجملة في جزأين وتضع المعلومة الأهم في الآخر. القاعدة: o que + جملة + ser + البؤرة. \"O que me preocupa é o prazo.\" ويمكن أن تبدأ البؤرة بـ quem أو onde. الخطأ الشائع: حذف ser، مثل O que me preocupa o prazo. وإذا كان الفعل قبل ser يتطلب حرف جر فإنه يعود قبل البؤرة. أمثلة: \"Quem ganhou o prêmio foi minha irmã.\" \"O que a gente precisa é de mais tempo.\""
+ },
+ "nominalizacao": {
+  "t": "Nominalização: verbo ou adjetivo em substantivo",
+  "x": "التسمية تحوّل الفعل أو الصفة إلى اسم، فيصير النص أكثف وأكثر حيادًا. القاعدة: أداة تعريف + اسم (-ção, -mento, -dade) + de + مفعول. الخطأ الشائع: إبقاء الفعل أو الصفة بعد أداة التعريف بدل الاسم. أمثلة: \"A aprovação da lei dividiu o país.\" \"A construção do prédio durou dois anos.\" \"A simplicidade do projeto surpreendeu todos os professores.\" استعملها في الأخبار والتقارير لتعويض جملة كاملة بعبارة اسمية واحدة."
+ },
+ "formacao-palavras-erudita": {
+  "t": "Sufixos eruditos: -dade, -mento, -ção, -ismo",
+  "x": "تبني اللواحق العلمية أسماء مجردة من الجذور: -dade للصفة، -mento للنتيجة، -ção للفعل، -ismo للمذهب. القاعدة: جذر + لاحقة، مع تغييرات إملائية صغيرة. الخطأ الشائع: استعمال الصفة بدل الاسم بعد أداة التعريف، أو اختراع لاحقة غير موجودة. أمثلة: \"A liberdade exige responsabilidade.\" \"O crescimento da economia surpreendeu os analistas.\" \"A dedicação do aluno impressionou o professor.\""
+ },
+ "diminutivos-aumentativos": {
+  "t": "Diminutivos e aumentativos: -inho, -zinho, -ão",
+  "x": "التصغير (-inho, -zinho) يدل على الصغر أو المودة، والتكبير (-ão) يدل على الحجم الكبير أو التوكيد. القاعدة: اسم بلا حركته الأخيرة + -inho؛ وأضف -zinho للكلمات المنتهية بحركة منبورة أو أنفية أو حرف ساكن (pão, pãozinho; flor, florzinha). الخطأ الشائع: إملاء خاطئ، مثل berçinho بدل bercinho. أمثلة: \"Moramos numa casinha ao lado do riacho.\" \"Comi um pãozinho quentinho com manteiga.\" \"Na fazenda havia um casarão enorme com vinte quartos.\""
+ },
+ "superlativo-sintetico": {
+  "t": "Superlativo sintético: belíssimo, fidelíssimo",
+  "x": "يضيف التفضيل التركيبي -íssimo إلى الصفة ويتطابق في الجنس والعدد. القاعدة: صفة بلا حركتها الأخيرة + -íssimo (belo, belíssima)؛ وبعض الجذور شاذة: fiel, fidelíssimo؛ antigo, antiquíssimo؛ pobre, paupérrimo؛ amável, amabilíssimo. الخطأ الشائع: نسيان علامة النبر أو الجذر الشاذ. أمثلة: \"A paisagem era belíssima.\" \"Ele é um amigo fidelíssimo.\" \"O inverno foi friíssimo no sul do país.\""
+ },
+ "ironia-eufemismo": {
+  "t": "Ironia e eufemismo",
+  "x": "السخرية تقول عكس المقصود، غالبًا بـ que + كلمة إيجابية في موقف سيئ؛ والتلطيف يخفف أمرًا مزعجًا بكلمة لطيفة. القاعدة: صياغة إيجابية + سياق سلبي، أو كلمة رقيقة لواقعة قاسية (falecer بدل morrer). الخطأ الشائع: قراءتها حرفيًا، فتحقق من السياق. أمثلة: \"Que ótimo, perdi o voo!\" \"Meu avô faleceu na semana passada, e sentimos muito.\" \"Os resultados não foram exatamente brilhantes.\""
+ },
+ "ditados-proverbios": {
+  "t": "Ditados populares e provérbios",
+  "x": "المثل الشعبي (ditado popular) قول ثابت يلخّص حكمة شائعة، وغالبًا بإيقاع أو سجع. القاعدة: احفظه كاملًا وحافظ على ألفاظه بالضبط؛ واستعمله لختام جدال بروح الدعابة. الخطأ الشائع: تغيير كلمة أو ترجمته حرفيًا من لغة أخرى. أمثلة: \"Água mole em pedra dura, tanto bate até que fura.\" \"Cada macaco no seu galho.\" \"A pressa é inimiga da perfeição.\" استعملها باعتدال في الكتابة الرسمية."
+ },
+ "variacao-regional": {
+  "t": "Variação regional: tu e você, sotaques",
+  "x": "تختلف البرتغالية البرازيلية بحسب المنطقة في صيغ المخاطبة والمفردات واللكنة. você هي الصيغة المعتادة، وtu شائعة في الجنوب وأجزاء من الشمال والشمال الشرقي، وغالبًا تحل a gente محل nós. وتتغير الكلمات أيضًا: mandioca, macaxeira, aipim. الخطأ الشائع: وصف صيغة إقليمية بأنها خاطئة، أو تقليدها في الكتابة الرسمية. أمثلة: \"No Sul muita gente diz tu, mas no resto do país se diz você.\" \"No Nordeste, muita gente chama a mandioca de macaxeira.\" \"O sotaque dos cariocas é bem diferente do sotaque dos gaúchos.\""
+ },
+ "polidez-indireta": {
+  "t": "Polidez indireta: poderia, será que",
+  "x": "تلطّف اللباقة غير المباشرة الطلبات والرفض بالشرطي أو الافتراضي الناقص أو السؤال غير المباشر. القاعدة: poderia / saberia / gostaria de + مصدر، أو será que + جملة. الخطأ الشائع: استعمال الحاضر المجرد أو الأمر مع شخص غريب، وهو يبدو فظًّا. أمثلة: \"Você poderia me ajudar com este relatório?\" \"Será que você poderia me emprestar o carro hoje?\" \"Eu agradeceria muito se você pudesse enviar o arquivo hoje.\""
+ },
+ "colocacoes-verbos-leves": {
+  "t": "Colocações e verbos leves: tomar uma decisão",
+  "x": "تتحد الأفعال الخفيفة مع اسم لتكوين متلازمة لفظية ثابتة، وكل اسم يختار فعله. القاعدة: tomar + decisão, banho؛ fazer + pergunta, pausa؛ levar + susto؛ prestar + atenção؛ dar + palestra. الخطأ الشائع: نسخ الفعل الإنجليزي، كقول fazer مع القرار. أمثلة: \"Ele tomou uma decisão difícil ontem à noite.\" \"A aluna fez uma pergunta ao professor.\" \"Os meninos tomaram um banho de mar ao amanhecer.\""
+ },
+ "aposto-parentetico": {
+  "t": "Aposto e orações parentéticas",
+  "x": "البدل أو الجملة الاعتراضية يضيف معلومة إضافية ويُفصل بفاصلتين من الجانبين؛ ويجب أن تظل الجملة الأساسية سليمة بدونه. القاعدة: اسم، بدل أو جملة que، فعل. الخطأ الشائع: استعمال فاصلة واحدة فقط، أو وضع فاصلتين حول جملة تقييدية. أمثلة: \"Maria, a diretora, chegou cedo.\" \"Meu irmão, que mora em Curitiba, visita a gente no Natal.\" \"Belo Horizonte, a capital de Minas Gerais, fica nas montanhas.\""
+ },
+ "numeros-romanos-grandes": {
+  "t": "Algarismos romanos e números grandes",
+  "x": "تُقرأ الأرقام الرومانية كأعداد ترتيبية حتى X (الملوك والبابوات والقرون) وكأعداد أصلية من XI فما فوق: \"Dom Pedro II\" تُقرأ 'segundo' و\"século V\" تُقرأ 'quinto' لكن \"século XXI\" تُقرأ 'vinte e um'. وتستعمل الأعداد الكبيرة النقاط، وتأخذ \"milhão\" أو \"bilhão\" كلمة \"de\" قبل الاسم. القاعدة: عدد أصلي + milhões/bilhões + \"de\" + اسم. الخطأ الشائع: قراءة \"Pedro II\" بمعنى 'dois'، أو حذف de في \"dois milhões de pessoas\". مثال: \"O século XXI começou em 2001.\""
+ },
+ "posicionamento-hedging": {
+  "t": "Atenuação: ao que tudo indica, talvez",
+  "x": "لإبداء رأي بحذر استعمل عبارات تلطيف ثابتة والصيغة الصحيحة: \"Ao que tudo indica, a economia vai melhorar\" أو \"Ao que parece, ele já saiu\". وتتطلب تعابير الشك مثل \"talvez\" و\"é possível que\" الافتراضي. القاعدة: talvez / é possível que + افتراضي؛ ao que tudo indica + إخباري. الخطأ الشائع: استعمال الإخباري بعد \"talvez\"، أو جعل الفعل جمعًا في \"ao que tudo indica\". مثال: \"Talvez ele venha à reunião amanhã.\""
+ },
+ "carta-formal": {
+  "t": "Carta formal e e-mail profissional",
+  "x": "تبدأ الرسالة الرسمية بـ \"Prezado senhor,\" أو \"Prezada senhora,\"، وتذكر الغرض بـ \"Venho informar que...\" أو \"Escrevo para confirmar...\"، وتُختم بـ \"Atenciosamente,\". وتأخذ الطلبات الافتراضي بعد \"solicito que\" و\"peço que\": \"Solicito que o senhor envie o documento.\" القاعدة: solicito / peço que + افتراضي. الخطأ الشائع: استعمال الإخباري (\"peço que envia\") أو \"você\" غير الرسمية مع \"pra\". مثال: \"Agradeço a atenção dispensada ao meu pedido.\""
+ },
+ "estilo-jornalistico": {
+  "t": "Estilo jornalístico: segundo fontes",
+  "x": "تنسب البرتغالية الإخبارية المعلومات بـ \"segundo\" و\"de acordo com\" و\"fontes ligadas ao caso\"، وتستعمل الشرطي للوقائع غير المؤكدة: \"O ministro teria deixado o cargo.\" القاعدة: segundo / de acordo com + مصدر، وteria + اسم المفعول للأخبار غير المتحقق منها. وتأتي الأقوال المنقولة بعد \"afirmou que\". الخطأ الشائع: ذكر واقعة غير مؤكدة بالإخباري، أو كتابة \"de acordo a\". مثال: \"Segundo fontes do governo, o acordo está próximo.\""
+ },
+ "subj-custe-o-que-custar": {
+  "t": "Subjuntivo fixo: custe o que custar",
+  "x": "بعض العبارات الثابتة تكرر الفعل في الافتراضي لتعني 'مهما كان': \"Custe o que custar, vou terminar o curso.\" والنمط: أمر-افتراضي + \"o que\" + الافتراضي المستقبل للفعل نفسه: \"Aconteça o que acontecer\"، \"Haja o que houver\"، \"Doa a quem doer\". الخطأ الشائع: استعمال الإخباري الحاضر (\"custe o que custa\") أو تغيير الفعل في الجزء الثاني. مثال: \"Seja quem for, ninguém entra sem convite.\""
+ },
+ "subj-reduplicado": {
+  "t": "Subjuntivo reduplicado: faça chuva ou faça sol",
+  "x": "للقول 'سواء أكان كذا أم لا' كرّر الافتراضي الحاضر على جانبي \"ou\" أو \"quer... quer\": \"Faça chuva ou faça sol, o jogo acontece.\" القاعدة: افتراضي + ou (não) + الافتراضي نفسه، أو \"quer\" + افتراضي، \"quer\" + افتراضي. الخطأ الشائع: استعمال الإخباري (\"faz chuva ou faz sol\") أو استعمال \"e\" بدل \"ou\". أمثلة: \"Quer chova, quer faça sol, a festa será ao ar livre.\" و\"Gostem ou não, os alunos farão a prova.\""
+ },
+ "gerundio-complemento": {
+  "t": "Gerúndio ligado ao objeto: vi o menino brincando",
+  "x": "بعد أفعال الإدراك (ver, ouvir, encontrar, flagrar) يمكن للجيرند أن يلي المفعول ليبيّن ما كان ذلك الشخص يفعله في تلك اللحظة: \"Vi o menino brincando no jardim.\" القاعدة: فعل إدراك + مفعول + جيرند. يصف الجيرند المفعول لا المتكلم. الخطأ الشائع: استعمال فعل مصرَّف (\"vi o menino brincou\") أو اسم مفعول (\"brincado\"). أمثلة: \"Ouvi a vizinha cantando uma canção antiga.\" و\"Encontrei meu irmão dormindo no sofá.\""
+ },
+ "posposicao-sujeito": {
+  "t": "Posposição do sujeito e foco",
+  "x": "في السرد يمكن أن يلي الفاعل الفعل لإبراز معلومة جديدة: \"Chegou o momento de decidir.\" وهذا شائع مع أفعال الوصول والظهور والوجود (chegar, surgir, entrar, nascer, passar). ويظل الفعل متطابقًا مع الفاعل حتى لو جاء بعده: \"Surgiram novas dúvidas.\" القاعدة: فعل + فاعل مع بقاء التطابق. الخطأ الشائع: إبقاء الفعل مفردًا قبل فاعل جمع (\"Surgiu novas dúvidas\"). مثال: \"Entraram na sala dois homens de terno.\""
+ },
+ "elipse-zeugma": {
+  "t": "Elipse e zeugma",
+  "x": "يحذف الحذف والزيوغما فعلًا أو كلمة ذُكرت سابقًا، وتدل الفاصلة على الفراغ: \"Ele pediu um café; ela, um chá.\" القاعدة: الجملة الأولى كاملة؛ والثانية = فاعل + فاصلة + متمم جديد. الكلمة المحذوفة تحكم التطابق، فيجب أن تلائمها أدوات التعريف والصفات: \"Ana comprou o vestido verde; Paula, a saia verde.\" الخطأ الشائع: تكرار الفعل أو نسيان الفاصلة. مثال: \"Eu sou de Minas; ela, da Bahia.\""
+ },
+ "figuras-linguagem": {
+  "t": "Metáfora, metonímia e figuras de linguagem",
+  "x": "الصور البلاغية تستعمل الكلمات خارج معناها الحرفي. الاستعارة تساوي بين شيئين: \"O tempo é um rio que nunca volta.\" والمجاز المرسل يستبدل اسمًا باسم مرتبط به (المؤلف لأعماله، المكان لأهله): \"Li Machado de Assis o verão inteiro.\" والتشخيص يعطي الأشياء أفعالًا إنسانية: \"O vento sussurrava.\" ويتبع التطابق الاسم الحرفي: \"O Palácio do Planalto anunciou novas medidas.\" الخطأ الشائع: قراءة الصور حرفيًا أو مطابقة الفعل مع الناس الذين وراء المكان."
  }
 }

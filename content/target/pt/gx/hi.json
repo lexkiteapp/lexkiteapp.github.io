@@ -678,5 +678,245 @@
  "ao-inves-de": {
   "t": "Em vez de, ao invés de",
   "x": "\"em vez de\" का मतलब 'की जगह' है: \"em vez de sair\"। \"Ao invés de\" का मतलब 'के उलट' है और ज़्यादा औपचारिक है, हालाँकि कई लोग इसे 'की जगह' के लिए भी लगाते हैं। दोनों क्रिया का मूल रूप लेते हैं। \"Preferir ... a ...\" तुलना करता है। उदाहरण: \"Ele estudou em vez de sair.\", \"Ela prefere café a chá.\""
+ },
+ "mais-que-perfeito-simples": {
+  "t": "Mais-que-perfeito simples (fora, dissera)",
+  "x": "सरल पूर्ण भूतकाल (pluperfect) एक शब्द का साहित्यिक रूप है, जिसका अर्थ 'किया था' है। सूत्र: तीसरे पुरुष बहुवचन के preterite से -ram हटाकर -ra जोड़ें: \"falara\", \"vendera\", \"partira\"। अनियमित रूप: \"fora\", \"dissera\", \"fizera\", \"pusera\"। यह किसी घटना को दूसरे बीते क्षण से पहले रखता है: \"A professora já saíra quando cheguei.\" आम गलती: इसे imperfect subjunctive (\"fosse\") से मिला देना या बोलचाल में प्रयोग करना, जहाँ \"tinha saído\" सामान्य है। एक और उदाहरण: \"O trem já partira quando chegamos.\""
+ },
+ "futuro-subj-composto": {
+  "t": "Futuro do subjuntivo composto (tiver feito)",
+  "x": "संयुक्त भविष्य subjunctive में quando, assim que या se के बाद tiver (tiver, tivermos, tiverem) + भूतकालिक कृदंत आता है। यह बताता है कि कोई क्रिया दूसरी भावी क्रिया से पहले पूरी हो चुकी होगी: \"Quando você tiver terminado o relatório, fale com o chefe.\" आम गलती: tiver की जगह वर्तमान subjunctive tenha या indicative tem का प्रयोग। एक और उदाहरण: \"Assim que eles tiverem chegado, começaremos a reunião.\" कृदंत कभी नहीं बदलता: \"Quando eu tiver visto o resultado, ligarei para você.\""
+ },
+ "seja-qual-for": {
+  "t": "Seja qual for, quem quer que, onde quer que",
+  "x": "Seja qual for, quem quer que, onde quer que और o que quer que subjunctive के साथ 'जो भी, जो कोई भी, जहाँ कहीं भी' का भाव देते हैं। सूत्र: seja qual for + संज्ञा (बहुवचन: sejam quais forem); quem, onde, o que quer que + वर्तमान subjunctive। उदाहरण: \"Seja qual for o resultado, aceitaremos a decisão.\" और \"Onde quer que você esteja, lembre-se de nós.\" आम गलती: quer que के बाद indicative लगाना, या बहुवचन संज्ञा के साथ for को एकवचन रखना। एक और: \"Sejam quais forem as razões, ele deve pedir desculpas.\""
+ },
+ "por-mais-que": {
+  "t": "Por mais que / por menos que + subjuntivo",
+  "x": "Por mais que और por menos que का अर्थ 'चाहे जितना' है और इनके साथ subjunctive आता है, क्योंकि प्रयास के बावजूद नतीजा वही रहता है। सूत्र: por mais que + subjunctive; por mais + विशेषण + que + subjunctive। उदाहरण: \"Por mais que eu estude, não entendo essa regra.\" और \"Por mais difícil que seja, vamos terminar o projeto.\" आम गलती: क्रिया को subjunctive की जगह indicative में रखना। एक और: \"Por mais que o preço suba, continuarei comprando aqui.\""
+ },
+ "conquanto-posto-que": {
+  "t": "Conquanto, posto que, bem que",
+  "x": "Conquanto, posto que और bem que औपचारिक विरोधसूचक संयोजक हैं, जिनका अर्थ 'यद्यपि' है; सावधान लेखन में इनके साथ subjunctive आता है। सूत्र: conquanto + subjunctive, फिर मुख्य उपवाक्य indicative में। उदाहरण: \"Conquanto o preço seja alto, o produto é excelente.\" और \"Posto que ele tenha pouco tempo, aceitou o desafio.\" आम गलती: conquanto के बाद indicative लगाना, या posto que को 'चूँकि' पढ़ लेना, जबकि subjunctive 'यद्यपि' का संकेत देता है। एक और: \"Conquanto a proposta pareça interessante, não podemos aceitá-la.\""
+ },
+ "como-se-subj": {
+  "t": "Como se + imperfeito do subjuntivo",
+  "x": "Como se का अर्थ 'मानो' है और यह अवास्तविक वर्तमान या भूत स्थिति के लिए imperfect subjunctive (-sse) लेता है; अवास्तविक भूत के लिए tivesse + कृदंत भी आता है। सूत्र: como se + fosse, tivesse, soubesse। उदाहरण: \"Ele me trata como se eu fosse uma criança.\" आम गलती: como se के बाद indicative लगाना, जो स्थिति को वास्तविक दिखाता है। एक और: \"Ele sorri como se nada tivesse acontecido.\" या: \"Ela passou por mim como se não me visse.\""
+ },
+ "talvez-oxala": {
+  "t": "Talvez, oxalá, tomara que + subjuntivo",
+  "x": "Talvez, oxalá और tomara que संदेह या आशा जताते हैं और subjunctive लेते हैं। सूत्र: talvez + subjunctive; oxalá + subjunctive; tomara que + subjunctive। उदाहरण: \"Talvez ela tenha razão neste caso.\" और \"Tomara que você passe no concurso.\" आम गलती: oxalá या tomara que के बाद indicative लगाना। भावी आशा के लिए वर्तमान subjunctive और भूत के लिए tenha + कृदंत लगाएँ: \"Talvez eles tenham visto o aviso.\" एक और: \"Oxalá todos estejam bem de saúde.\""
+ },
+ "nao-porque-subj": {
+  "t": "Não porque + subjuntivo (causa negada)",
+  "x": "Não porque + subjunctive किसी मानी गई वजह को नकारता है, फिर mas porque + indicative असली वजह बताता है। सूत्र: não porque + imperfect subjunctive, mas porque + indicative। उदाहरण: \"Ele saiu, não porque estivesse irritado, mas porque tinha pressa.\" Subjunctive दिखाता है कि वजह नकारी जा रही है, बताई नहीं जा रही। आम गलती: नकारे गए भाग में indicative लगाना, या mas छोड़ देना। एक और: \"Aceitei o convite, não porque quisesse ir à festa, mas por educação.\" या: \"Moramos aqui, não porque gostássemos do bairro, mas porque o aluguel é barato.\""
+ },
+ "sem-que-a-menos-que": {
+  "t": "Sem que, a menos que, a não ser que",
+  "x": "Sem que, a menos que और a não ser que के साथ हमेशा subjunctive आता है। Sem que में दोनों उपवाक्यों के कर्ता अलग होने चाहिए; एक ही कर्ता हो तो sem + infinitive लगाएँ। सूत्र: संयोजक + subjunctive। उदाहरण: \"Ela entrou na sala sem que os alunos percebessem.\" और \"Vamos ao parque, a não ser que chova amanhã.\" आम गलती: indicative लगाना, या एक ही कर्ता के साथ sem que लगाना। एक और: \"Eu pagarei a conta, a menos que você queira pagar.\""
+ },
+ "nao-fosse": {
+  "t": "Não fosse / não fossem (se não fosse por)",
+  "x": "Não fosse और não fossem का अर्थ 'यदि ... न होता' है; ये भूतकाल की तथ्य-विरुद्ध शर्त बनाते हैं, जिसके बाद conditional या teria + कृदंत आता है। सूत्र: não fosse + एकवचन संज्ञा, não fossem + बहुवचन संज्ञा, फिर teria + कृदंत। उदाहरण: \"Não fosse a chuva, teríamos ido à praia.\" आम गलती: बहुवचन संज्ञा के साथ fosse को एकवचन रखना। एक और: \"Não fossem os bombeiros, a casa teria queimado inteira.\" साथ ही: \"Se não fosse a professora, eu teria desistido do curso.\" मदद के बिना बीता नतीजा रद्द हो जाता है।"
+ },
+ "condicional-mista": {
+  "t": "Condicional mista (tivesse + condicional)",
+  "x": "मिश्रित conditional बीते अवास्तविक कारण को वर्तमान परिणाम से जोड़ता है। सूत्र: se + \"tivesse\" + कृदंत (बीता कारण), फिर conditional (वर्तमान परिणाम)। आम गलती: se के बाद वर्तमान या भविष्य लगाना, या conditional को se-उपवाक्य के भीतर रखना। उदाहरण: \"Se eu tivesse estudado medicina, hoje seria médico.\" \"Se ela tivesse aceitado o emprego, hoje moraria em Curitiba.\" \"Se vocês tivessem vendido o carro, hoje andariam de ônibus.\" Se-उपवाक्य अतीत की ओर देखता है; मुख्य उपवाक्य बताता है कि अब हालात कैसे होते।"
+ },
+ "caso-contrario": {
+  "t": "Caso contrário, do contrário, senão",
+  "x": "\"Caso contrário\", \"do contrário\" और \"senão\" का अर्थ 'वरना' है और पहली शर्त न मानने के परिणाम को बताते हैं। सूत्र: आदेश या कथन + ; caso contrário, + परिणाम (\"senão\" के परिणाम से पहले अल्पविराम नहीं लगता)। आम गलती: se não दो शब्दों में लिखना, जिसका अर्थ 'यदि नहीं' है, या ao contrário लगाना, जिसका अर्थ 'इसके विपरीत' है। उदाहरण: \"Chegue cedo; caso contrário, perderá a vaga.\" \"Saia agora; do contrário, você vai perder o ônibus.\" \"Estude hoje, senão você vai ser reprovado.\" इनका प्रयोग चेतावनी, नियम और सलाह में करें।"
+ },
+ "passiva-agente-formal": {
+  "t": "Voz passiva analítica com agente (por)",
+  "x": "विश्लेषणात्मक कर्मवाच्य बताता है कि किसने क्या किया: कर्ता + ser (सक्रिय क्रिया के काल में) + कृदंत + por + कर्ता। कृदंत कर्ता के अनुसार बदलता है, और por निश्चयवाचक के साथ मिल जाता है: pelo, pela, pelos, pelas। आम गलती: कृदंत को न बदलना, या कर्ता से पहले de या com लगाना। उदाहरण: \"A lei foi aprovada pelo Congresso na terça-feira.\" \"Os relatórios foram publicados pela comissão.\" \"A ponte será inaugurada pelo prefeito no sábado.\" यह समाचारों, रिपोर्टों और सरकारी पाठों की शैली है।"
+ },
+ "passiva-ficar-ir": {
+  "t": "Passiva de resultado com ficar, ir e vir",
+  "x": "Ficar, vir और ir कृदंत के साथ परिणाम और प्रक्रियाएँ दर्शाते हैं। Ficar + कृदंत स्थायी परिणाम बताता है: \"A cidade ficou destruída.\" Vir + कृदंत बताता है कि किसी चीज़ के साथ क्या आता है: \"O produto vem acompanhado de um manual.\" Ir या vir + sendo + कृदंत धीमी प्रक्रिया दिखाता है: \"Os problemas vão sendo resolvidos aos poucos.\" कृदंत कर्ता के अनुसार बदलता है। आम गलती: मेल भूल जाना, जैसे \"As ruas ficaram alagadas\" में alagadas स्त्रीलिंग बहुवचन होना चाहिए।"
+ },
+ "se-indeterminacao": {
+  "t": "Se com sujeito indeterminado (precisa-se de)",
+  "x": "सप्रसर्ग क्रियाओं के साथ अनिश्चित कर्ता में क्रिया तीसरे पुरुष एकवचन में + se आता है: क्रिया + se + पूर्वसर्ग + संज्ञा। पूर्वसर्ग के बाद की संज्ञा कर्ता नहीं है, इसलिए क्रिया कभी बहुवचन नहीं होती। आम गलती: संज्ञा बहुवचन होने से क्रिया को बहुवचन कर देना। उदाहरण: \"Precisa-se de motoristas com experiência.\" \"Trata-se de um problema sério.\" \"Neste hospital, cuida-se de pessoas doentes com carinho.\" यह शैली सूचनाओं और औपचारिक लेखन में आम है।"
+ },
+ "gerundio-adverbial": {
+  "t": "Gerúndio adverbial (Chegando em casa, ...)",
+  "x": "Gerund उपवाक्य (क्रिया + -ndo) वाक्य के आरंभ में समय, कारण या ढंग दिखाता है, और सामान्यतः मुख्य उपवाक्य का कर्ता वही रहता है। सूत्र: gerund + पूरक, + मुख्य उपवाक्य। आम गलती: आरंभ में gerund की जगह infinitive लगाना, या अलग कर्ता के साथ gerund लगाना। उदाहरण: \"Chegando em casa, liguei para minha mãe.\" \"Sabendo da notícia, ela começou a chorar.\" \"Não conhecendo o caminho, o turista pediu ajuda.\" Gerund उपवाक्य के बाद अल्पविराम लगाएँ।"
+ },
+ "participio-absoluto": {
+  "t": "Construção absoluta com particípio",
+  "x": "निरपेक्ष कृदंत उपवाक्य मुख्य क्रिया से पहले पूरी हुई घटना बताता है: कृदंत + संज्ञा, + मुख्य उपवाक्य। कृदंत अपने बाद की संज्ञा के लिंग और वचन के अनुसार बदलता है, और उपवाक्य का अपना कर्ता होता है। आम गलती: कृदंत को पुल्लिंग एकवचन में छोड़ना। यह 'X हो जाने के बाद' के बराबर है। उदाहरण: \"Terminada a reunião, todos foram almoçar.\" \"Feitas as contas, restou pouco dinheiro.\" \"Dado o sinal, os corredores partiram.\" यह औपचारिक है और लिखित कथा में आम है।"
+ },
+ "reduzidas-infinitivo": {
+  "t": "Orações reduzidas de infinitivo (ao, por, sem)",
+  "x": "संक्षिप्त infinitive उपवाक्य अधीनस्थ उपवाक्यों को छोटा करते हैं: ao + infinitive का अर्थ 'जब, करते समय' (समय), por + infinitive कारण बताता है, और sem + infinitive का अर्थ 'बिना' है। सूत्र: पूर्वसर्ग + infinitive, + मुख्य उपवाक्य। आम गलती: समय के भाव के लिए por लगाना, या sem के बाद não जोड़ना। उदाहरण: \"Ao sair de casa, lembrei que tinha esquecido a chave.\" \"Ela foi elogiada por ter chegado antes de todos.\" \"Saímos do cinema sem fazer barulho.\" कर्ता अलग हो तो infinitive को बदलें: \"Ao chegarem, os convidados sorriram.\""
+ },
+ "relativo-cujo": {
+  "t": "Cujo, cuja, cujos, cujas",
+  "x": "Cujo का अर्थ 'जिसका' है और यह स्वामी को स्वामित्व वाली वस्तु से जोड़ता है। यह स्वामी के नहीं, बल्कि स्वामित्व वाली वस्तु (ठीक बाद की संज्ञा) के लिंग और वचन के अनुसार बदलता है: cujo, cuja, cujos, cujas। इसके बाद निश्चयवाचक कभी न लगाएँ। आम गलती: स्वामी के अनुसार मेल बिठाना या cujo के बाद निश्चयवाचक जोड़ना। उदाहरण: \"O autor cujo livro li ganhou um prêmio.\" \"Conheço uma mulher cuja filha é cantora.\" \"A casa cujas janelas são azuis fica na esquina.\" औपचारिक लेखन में यह de quem या do qual की जगह लेता है।"
+ },
+ "relativo-sem-antecedente": {
+  "t": "Tudo o que, quem, o que, aquilo que",
+  "x": "कुछ संबंधवाचक सर्वनाम अपने से पहले संज्ञा के बिना आते हैं। \"Tudo o que\", \"aquilo que\" और \"o que\" वस्तुओं के लिए हैं, और \"quem\" व्यक्तियों के लिए; \"quem\" के साथ क्रिया एकवचन में आती है। सूत्र: tudo o que / aquilo que / o que / quem + क्रिया। आम गलती: वस्तुओं के लिए quem या व्यक्तियों के लिए o que लगाना। उदाहरण: \"Tudo o que ele disse era verdade.\" \"Quem estuda com atenção aprende mais.\" \"Não entendi aquilo que você explicou.\" इन रूपों से आप वस्तुओं और व्यक्तियों के बारे में सामान्य बात कह सकते हैं।"
+ },
+ "relativo-o-qual": {
+  "t": "O qual, a qual, os quais, as quais",
+  "x": "औपचारिक संबंधवाचक \"o qual\", \"a qual\", \"os quais\" और \"as quais\" अपनी जगह आने वाली संज्ञा के लिंग और वचन के अनुसार बदलते हैं। सूत्र: पूर्वसर्ग + निश्चयवाचक रूप + संज्ञा; ये पूर्वसर्गों के बाद और लंबे वाक्यों में अस्पष्टता से बचने के लिए उपयोगी हैं: \"A empresa para a qual trabalho abriu vagas.\" आम गलती: ग़लत लिंग या वचन चुनना, जैसे स्त्रीलिंग संज्ञा के लिए पुल्लिंग रूप। एक और उदाहरण: \"Os amigos com os quais viajei são cariocas.\""
+ },
+ "proclise-atrativas": {
+  "t": "Próclise com palavras atrativas",
+  "x": "não, nunca, ninguém, que, já, ainda, embora और se (संयोजक) जैसे आकर्षक शब्दों के बाद क्लिटिक सर्वनाम क्रिया से पहले आता है। सूत्र: आकर्षक शब्द + सर्वनाम + क्रिया: \"Ninguém me avisou do problema.\" ऐसे मामलों में सर्वनाम को क्रिया के बाद रखना आम गलती है। और उदाहरण: \"Eu não me esqueci do prazo.\" और \"Embora ele se esforce, os resultados demoram.\" \"que\" के बाद भी: \"O livro que me emprestaram é ótimo.\""
+ },
+ "colocacao-pronome-formal": {
+  "t": "Ênclise e pronome na escrita formal",
+  "x": "औपचारिक लेखन में, जब कुछ भी क्लिटिक को आकर्षित न करे, तब वह क्रिया के बाद हाइफ़न से जुड़ता है (ênclise): उपवाक्य के आरंभ में, infinitive, gerund और विधिवाचक आज्ञार्थ के साथ। सूत्र: क्रिया-सर्वनाम, जैसे \"Entregaram-nos os documentos.\" और \"Trata-se de um erro grave.\" lo, la, los, las से पहले infinitive का r हट जाता है: \"É preciso recebê-los.\" आम गलती: औपचारिक वाक्य को सर्वनाम से शुरू करना। साथ ही: \"Comunico-lhes que o prazo foi prorrogado.\""
+ },
+ "perifrases-aspectuais": {
+  "t": "Perífrases aspectuais",
+  "x": "पक्षीय क्रियापद-समूह सहायक क्रिया को infinitive या gerund से जोड़कर क्रिया का चरण दिखाते हैं। \"Acabar de\" + infinitive का अर्थ 'अभी-अभी किया'; \"viver\" + gerund का अर्थ 'करता ही रहता है'; \"deixar de\" + infinitive का अर्थ 'छोड़ दिया'; \"voltar a\" + infinitive का अर्थ 'फिर से किया'। उदाहरण: \"Acabei de ler o relatório.\" और \"Ela deixou de fumar.\" आम गलती: जोड़ने वाला पूर्वसर्ग छोड़ना या ग़लत पूर्वसर्ग लगाना। साथ ही: \"Os preços vêm subindo desde janeiro.\""
+ },
+ "concordancia-verbal-avancada": {
+  "t": "Concordância verbal: mais de um, haver",
+  "x": "क्रिया अपने कर्ता के अनुसार चलती है, पर कुछ अभिव्यक्तियाँ कठिन हैं। \"Mais de um\" के साथ एकवचन आता है: \"Mais de um aluno desistiu.\" अवैयक्तिक haver और fazer (समय) एकवचन रहते हैं: \"Houve problemas.\" और \"Faz dois anos.\" \"Somos nós que fazemos\" में क्रिया सर्वनाम के अनुसार चलती है, और \"Bastam dois ovos\" बहुवचन संज्ञा के अनुसार। आम गलती: houveram लिखना, या समय के लिए fazem लगाना। साथ ही: \"Nenhum dos candidatos entregou a prova.\""
+ },
+ "concordancia-nominal-avancada": {
+  "t": "Concordância nominal: meio, anexo, mesmo",
+  "x": "विशेषण संज्ञा के अनुसार बदलते हैं, पर कुछ शब्द विशेष हैं। \"Meio\" क्रियाविशेषण के रूप में अपरिवर्तित रहता है: \"Ela está meio cansada.\" \"Anexo\", \"mesmo\", विशेषण के रूप में \"bastante\" और \"quite\" संज्ञा के अनुसार बदलते हैं: \"Seguem anexos os documentos.\" और \"Elas mesmas decidiram.\" निश्चयवाचक के साथ \"proibida\" मेल खाता है: \"É proibida a entrada.\" आम गलती: meia cansada लिखना या anexo को एकवचन छोड़ना। साथ ही: \"As alunas ficaram bastante cansadas.\""
+ },
+ "regencia-verbal": {
+  "t": "Regência verbal: assistir a, aspirar a",
+  "x": "कुछ क्रियाओं का अर्थ पूर्वसर्ग के साथ बदल जाता है। \"Assistir a\" का अर्थ 'देखना' है: \"Assisti ao filme ontem à noite.\" \"Aspirar a\" का अर्थ 'लक्ष्य रखना' है, पर सीधे कर्म के साथ \"aspirar\" का अर्थ 'साँस में भरना' है: \"Ele aspira o ar puro.\" \"Preferir\" के साथ a आता है, que नहीं: \"Prefiro chá a café.\" सूत्र: क्रिया + पूर्वसर्ग + पूरक। आम गलती: ज़रूरी पूर्वसर्ग छोड़ना, जैसे obedecer और agradecer में। साथ ही: \"Todos devem obedecer às regras.\""
+ },
+ "regencia-nominal": {
+  "t": "Regência nominal: aversão a, ansioso por",
+  "x": "संज्ञाएँ और विशेषण भी निश्चित पूर्वसर्ग माँगते हैं। सूत्र: संज्ञा या विशेषण + पूर्वसर्ग + पूरक। \"Aversão\" के साथ a आता है: \"Tenho aversão a multidões.\" \"Ansioso\" के साथ por, \"capaz\" के साथ de, और व्यक्ति से पहले \"grato\" के साथ a आता है: \"Estou ansioso por notícias.\" और \"Ele é capaz de resolver tudo.\" आम गलती: अंग्रेज़ी या मिलते-जुलते शब्द की तरह पूर्वसर्ग चुनना। साथ ही: \"Ela é responsável pela equipe.\""
+ },
+ "crase-locucoes": {
+  "t": "Crase em locuções e casos especiais",
+  "x": "Crase (à, às) पूर्वसर्ग a को निश्चयवाचक a या as से जोड़ता है। यह स्त्रीलिंग क्रियाविशेषण पदबंधों में भी आता है: \"à noite\", \"à vista\", \"às pressas\"। पुल्लिंग शब्दों, क्रियाओं या \"a pé\" और \"a partir de\" जैसे पदबंधों के पहले crase नहीं लगता। उदाहरण: \"Ela saiu às pressas.\" और \"Fomos a pé.\" आम गलती: पुल्लिंग संज्ञा या infinitive से पहले crase लगाना। साथ ही: \"Vire à direita no semáforo.\" क्रियाओं से पहले कभी crase न लगाएँ।"
+ },
+ "conectivos-adversativos": {
+  "t": "Contudo, entretanto, todavia, no entanto",
+  "x": "Contudo, todavia, entretanto, no entanto और porém विरोध जताते हैं और mas के औपचारिक विकल्प हैं। सूत्र: उपवाक्य + अर्धविराम या पूर्णविराम + संयोजक + अल्पविराम + उपवाक्य: \"O plano é bom; contudo, custa caro.\" ये अल्पविरामों के बीच उपवाक्य के भीतर भी आ सकते हैं: \"O diretor, entretanto, aceitou.\" या \"No entanto, o preço subiu.\" आम गलती: विरोध के लिए portanto लगाना, जो निष्कर्ष बताता है। साथ ही: \"Estudei muito; todavia, não passei.\""
+ },
+ "conectivos-aditivos-conclusivos": {
+  "t": "Ademais, outrossim, portanto, logo",
+  "x": "\"Ademais\" और \"outrossim\" एक और बिंदु जोड़ते हैं; \"portanto\" और \"logo\" निष्कर्ष लाते हैं। सूत्र: उपवाक्य + अर्धविराम + संयोजक + अल्पविराम + उपवाक्य। आम गलती: विरोध के लिए \"portanto\" लगाना या संयोजक के बाद अल्पविराम छोड़ना; विरोध के लिए \"porém\" या \"contudo\" चाहिए। उदाहरण: \"O custo é alto; ademais, o prazo é curto.\" \"Não há provas; logo, ele será absolvido.\" \"É preciso votar o orçamento; outrossim, convém revisar as metas.\" ये संयोजक औपचारिक लेखन के हैं।"
+ },
+ "se-reflexivo-valores": {
+  "t": "Os valores do se: reflexivo, recíproco, inerente",
+  "x": "सर्वनाम \"se\" के कई अर्थ हैं। आत्मवाचक: कर्ता स्वयं पर क्रिया करता है, \"Ela se queixou do barulho.\" परस्परवाचक: बहुवचन कर्ता, हर कोई दूसरे पर क्रिया करता है, \"Eles se abraçaram.\" अंतर्निहित: queixar-se और arrepender-se जैसी क्रियाएँ हमेशा सर्वनाम लेती हैं। सूत्र: कर्ता + me/te/se/nos/vos/se + क्रिया, कर्ता के पुरुष के अनुरूप। आम गलती: सर्वनाम छोड़ना या उसकी जगह lhe लगाना। एक और उदाहरण: \"Nós nos arrependemos da decisão.\""
+ },
+ "futuro-pret-conjectura": {
+  "t": "Futuro do pretérito de conjetura",
+  "x": "Conditional अतीत के बारे में अनुमान जता सकता है, जैसा कथावाचक करता है: \"Seriam umas dez horas quando ele chegou.\" सूत्र: ser, ter या haver का conditional + अनुमानित मात्रा (umas, uns, cerca de)। वक्ता तथ्य बताने की जगह अंदाज़ा लगाता है, जो साहित्यिक शैली की पहचान है। आम गलती: बीते अनुमान के लिए भविष्यकाल लगाना: Serão dez horas अब के बारे में अनुमान है, अतीत के बारे में नहीं। और उदाहरण: \"O carro custaria uns trinta mil reais na época.\" \"O professor teria uns sessenta anos.\""
+ },
+ "futuro-pret-noticia": {
+  "t": "Futuro do pretérito da notícia",
+  "x": "पत्रकारिता में conditional किसी तथ्य को अपुष्ट बताता है। सूत्र: teria/teriam + भूतकालिक कृदंत, अक्सर \"segundo\" और स्रोत के साथ। \"O ministro teria renunciado ontem, segundo a imprensa.\" का मतलब है कि ख़बर आई है पर उसकी पुष्टि नहीं हुई। आम गलती: पुष्ट तथ्यों के लिए इसका प्रयोग, जहाँ सादा भूतकाल (renunciou) सही है। और उदाहरण: \"Dez pessoas teriam ficado feridas no acidente.\" \"O governo teria adotado novas medidas, mas ainda não confirmou.\""
+ },
+ "mesoclise": {
+  "t": "Mesóclise do futuro: far-se-á, dir-lhe-ei",
+  "x": "औपचारिक और साहित्यिक पुर्तगाली में mesóclise सर्वनाम को भविष्य या conditional क्रिया के भीतर रखती है। सूत्र: infinitive + हाइफ़न + सर्वनाम + हाइफ़न + प्रत्यय (-ei, -á, -emos, -ão)। उदाहरण: dizer + lhe + ei से बनता है \"Dir-lhe-ei a verdade amanhã.\" आम गलती: सर्वनाम को क्रिया के बाद रखना, जैसे direi-lhe, जिसे मानक स्वीकार नहीं करता। और उदाहरण: \"Far-se-á justiça.\" \"Realizar-se-á a cerimônia na próxima sexta-feira.\" निषेध या que के बाद \"não lhe direi\" लगाएँ।"
+ },
+ "infinitivo-flexionado-estilo": {
+  "t": "Infinitivo flexionado ou não: escolha de estilo",
+  "x": "विभक्त infinitive व्यक्ति-प्रत्यय (-es, -mos, -em) लेता है और तब प्रयुक्त होता है जब infinitive का अपना कर्ता मुख्य क्रिया से अलग हो: \"É importante nós sairmos cedo.\" सूत्र: पूर्वसर्ग या अवैयक्तिक अभिव्यक्ति + कर्ता + infinitive + प्रत्यय। यह स्पष्टता और लय जोड़ता है। आम गलती: बहुवचन कर्ता के स्पष्ट होने पर भी उसे बिना विभक्ति छोड़ना, जैसे eles chegar। और उदाहरण: \"Eu disse para eles chegarem cedo.\" \"Basta eles quererem para tudo mudar.\""
+ },
+ "subj-imperfeito-polidez": {
+  "t": "Imperfeito do subjuntivo em pedidos corteses",
+  "x": "बहुत विनम्र अनुरोध के लिए वर्तमान की जगह imperfect subjunctive के साथ gostaria que, queria que या seria bom que लगाएँ: \"Gostaria que o senhor me recebesse amanhã.\" सूत्र: gostaria/queria que + imperfect subjunctive (preterite के eles रूप से: falaram, falassem)। यह औपचारिक संदर्भों में लहजा नरम करता है। आम गलती: que के बाद indicative लगाना, जैसे queria que você pode। उदाहरण: \"Queria que você enviasse o relatório até sexta.\" \"Gostaria que as senhoras deixassem os documentos aqui.\""
+ },
+ "subj-futuro-normas": {
+  "t": "Futuro do subjuntivo em leis e regulamentos",
+  "x": "कानून और नियम quem, se, quando या que के बाद future subjunctive और परिणाम में future indicative का प्रयोग करते हैं: \"Quem infringir a norma será punido.\" सूत्र: quem/se/quando + future subjunctive, फिर future indicative (será, pagará)। आम गलती: शर्त में वर्तमान या imperfect लगाना, जैसे Quem infringe या Quem infringisse। और उदाहरण: \"Se o candidato faltar à prova, será eliminado.\" \"Quem exceder o limite de velocidade pagará multa.\""
+ },
+ "inversao-enfatica": {
+  "t": "Inversão enfática: raras vezes se viu",
+  "x": "बलाघात-सूचक उलटाव निषेधात्मक या सीमित क्रियाविशेषण (nunca, jamais, raras vezes, só depois) को आगे लाता है और क्रिया को कर्ता से पहले रखता है। सूत्र: क्रियाविशेषण + क्रिया + कर्ता। सर्वनाम se क्रिया से पहले रहता है। आम गलती: आगे लाए गए क्रियाविशेषण के बाद सामान्य कर्ता-क्रिया क्रम रखना, जिससे ज़ोर खो जाता है। लेखन में यह साहित्यिक और प्रबल लगता है। उदाहरण: \"Raras vezes se viu tamanha coragem.\" \"Só depois da meia-noite chegaram os convidados.\" \"Tão grande foi a emoção que ninguém falou.\""
+ },
+ "pseudoclivada": {
+  "t": "Pseudoclivada: o que ... é ...",
+  "x": "Pseudo-cleft वाक्य को दो भागों में बनाता है और मुख्य जानकारी अंत में रखता है। सूत्र: o que + उपवाक्य + ser + केंद्र। \"O que me preocupa é o prazo.\" केंद्र को quem या onde से भी शुरू किया जा सकता है। आम गलती: ser छोड़ना, जैसे O que me preocupa o prazo। ser से पहले की क्रिया को पूर्वसर्ग चाहिए तो वह केंद्र से पहले लौट आता है। उदाहरण: \"Quem ganhou o prêmio foi minha irmã.\" \"O que a gente precisa é de mais tempo.\""
+ },
+ "nominalizacao": {
+  "t": "Nominalização: verbo ou adjetivo em substantivo",
+  "x": "संज्ञाकरण क्रिया या विशेषण को संज्ञा बनाता है, जिससे पाठ सघन और अवैयक्तिक हो जाता है। सूत्र: निश्चयवाचक + संज्ञा (-ção, -mento, -dade) + de + कर्म। आम गलती: निश्चयवाचक के बाद संज्ञा की जगह क्रिया या विशेषण रखना। उदाहरण: \"A aprovação da lei dividiu o país.\" \"A construção do prédio durou dois anos.\" \"A simplicidade do projeto surpreendeu todos os professores.\" समाचारों और रिपोर्टों में पूरे उपवाक्य की जगह एक संज्ञा-पदबंध रखने के लिए इसका प्रयोग करें।"
+ },
+ "formacao-palavras-erudita": {
+  "t": "Sufixos eruditos: -dade, -mento, -ção, -ismo",
+  "x": "विद्वत्तापूर्ण प्रत्यय मूल शब्दों से भाववाचक संज्ञाएँ बनाते हैं: गुण के लिए -dade, परिणाम के लिए -mento, क्रिया के लिए -ção, सिद्धांत के लिए -ismo। सूत्र: मूल + प्रत्यय, वर्तनी में छोटे बदलावों के साथ। आम गलती: निश्चयवाचक के बाद संज्ञा की जगह विशेषण लगाना, या ऐसा प्रत्यय गढ़ना जो मौजूद नहीं है। उदाहरण: \"A liberdade exige responsabilidade.\" \"O crescimento da economia surpreendeu os analistas.\" \"A dedicação do aluno impressionou o professor.\""
+ },
+ "diminutivos-aumentativos": {
+  "t": "Diminutivos e aumentativos: -inho, -zinho, -ão",
+  "x": "लघुतावाचक (-inho, -zinho) छोटापन या स्नेह दिखाते हैं, और वृद्धिवाचक (-ão) बड़ा आकार या ज़ोर। सूत्र: अंतिम स्वर के बिना संज्ञा + -inho; बलयुक्त स्वर, नासिक्य या व्यंजन पर समाप्त शब्दों में -zinho जोड़ें (pão, pãozinho; flor, florzinha)। आम गलती: ग़लत वर्तनी, जैसे bercinho की जगह berçinho। उदाहरण: \"Moramos numa casinha ao lado do riacho.\" \"Comi um pãozinho quentinho com manteiga.\" \"Na fazenda havia um casarão enorme com vinte quartos.\""
+ },
+ "superlativo-sintetico": {
+  "t": "Superlativo sintético: belíssimo, fidelíssimo",
+  "x": "संश्लिष्ट उत्तमावस्था विशेषण में -íssimo जोड़ती है और लिंग-वचन के अनुसार बदलती है। सूत्र: अंतिम स्वर के बिना विशेषण + -íssimo (belo, belíssima); कुछ मूल अनियमित हैं: fiel, fidelíssimo; antigo, antiquíssimo; pobre, paupérrimo; amável, amabilíssimo। आम गलती: उच्चारण-चिह्न या अनियमित मूल भूल जाना। उदाहरण: \"A paisagem era belíssima.\" \"Ele é um amigo fidelíssimo.\" \"O inverno foi friíssimo no sul do país.\""
+ },
+ "ironia-eufemismo": {
+  "t": "Ironia e eufemismo",
+  "x": "व्यंग्य जो कहा जाए उसका उलटा कहता है, अक्सर बुरी स्थिति में que + सकारात्मक शब्द के साथ; सौम्योक्ति अप्रिय बात को नरम शब्द से हल्का करती है। सूत्र: सकारात्मक शब्द + नकारात्मक संदर्भ, या कठोर तथ्य के लिए कोमल शब्द (morrer की जगह falecer)। आम गलती: इसे शाब्दिक पढ़ना, इसलिए संदर्भ जाँचें। उदाहरण: \"Que ótimo, perdi o voo!\" \"Meu avô faleceu na semana passada, e sentimos muito.\" \"Os resultados não foram exatamente brilhantes.\""
+ },
+ "ditados-proverbios": {
+  "t": "Ditados populares e provérbios",
+  "x": "कहावत (ditado popular) एक निश्चित उक्ति है जो सामान्य ज्ञान का सार देती है, अक्सर लय या तुक के साथ। सूत्र: उसे पूरा सीखें और शब्द ज्यों के त्यों रखें; बहस को हास्य के साथ समाप्त करने के लिए प्रयोग करें। आम गलती: कोई शब्द बदलना या उसे किसी दूसरी भाषा से शाब्दिक अनुवाद करना। उदाहरण: \"Água mole em pedra dura, tanto bate até que fura.\" \"Cada macaco no seu galho.\" \"A pressa é inimiga da perfeição.\" औपचारिक लेखन में इन्हें कम प्रयोग करें।"
+ },
+ "variacao-regional": {
+  "t": "Variação regional: tu e você, sotaques",
+  "x": "ब्राज़ीली पुर्तगाली संबोधन-रूपों, शब्दावली और लहजे में क्षेत्र के अनुसार बदलती है। Você सामान्य रूप है, tu दक्षिण और उत्तर-उत्तरपूर्व के कुछ हिस्सों में आम है, और a gente अक्सर nós की जगह लेता है। शब्द भी बदलते हैं: mandioca, macaxeira, aipim। आम गलती: किसी क्षेत्रीय रूप को ग़लत कहना, या औपचारिक लेखन में उसकी नकल करना। उदाहरण: \"No Sul muita gente diz tu, mas no resto do país se diz você.\" \"No Nordeste, muita gente chama a mandioca de macaxeira.\" \"O sotaque dos cariocas é bem diferente do sotaque dos gaúchos.\""
+ },
+ "polidez-indireta": {
+  "t": "Polidez indireta: poderia, será que",
+  "x": "अप्रत्यक्ष शिष्टता conditional, imperfect subjunctive या अप्रत्यक्ष प्रश्न से अनुरोधों और इनकार को नरम करती है। सूत्र: poderia / saberia / gostaria de + infinitive, या será que + उपवाक्य। आम गलती: अजनबी से सीधे वर्तमान या आज्ञार्थ बोलना, जो रूखा लगता है। उदाहरण: \"Você poderia me ajudar com este relatório?\" \"Será que você poderia me emprestar o carro hoje?\" \"Eu agradeceria muito se você pudesse enviar o arquivo hoje.\""
+ },
+ "colocacoes-verbos-leves": {
+  "t": "Colocações e verbos leves: tomar uma decisão",
+  "x": "हल्की क्रियाएँ संज्ञा के साथ मिलकर निश्चित सहप्रयोग बनाती हैं, और हर संज्ञा अपनी क्रिया चुनती है। सूत्र: tomar + decisão, banho; fazer + pergunta, pausa; levar + susto; prestar + atenção; dar + palestra। आम गलती: अंग्रेज़ी क्रिया की नकल, जैसे decisão के लिए fazer कहना। उदाहरण: \"Ele tomou uma decisão difícil ontem à noite.\" \"A aluna fez uma pergunta ao professor.\" \"Os meninos tomaram um banho de mar ao amanhecer.\""
+ },
+ "aposto-parentetico": {
+  "t": "Aposto e orações parentéticas",
+  "x": "अपोज़िशन या मध्यवर्ती उपवाक्य अतिरिक्त जानकारी जोड़ता है और दोनों ओर अल्पविराम से अलग होता है; उसके बिना भी मुख्य वाक्य पूरा रहना चाहिए। सूत्र: संज्ञा, अपोज़िशन या que-उपवाक्य, क्रिया। आम गलती: सिर्फ़ एक अल्पविराम लगाना, या प्रतिबंधात्मक उपवाक्य के आसपास अल्पविराम लगाना। उदाहरण: \"Maria, a diretora, chegou cedo.\" \"Meu irmão, que mora em Curitiba, visita a gente no Natal.\" \"Belo Horizonte, a capital de Minas Gerais, fica nas montanhas.\""
+ },
+ "numeros-romanos-grandes": {
+  "t": "Algarismos romanos e números grandes",
+  "x": "रोमन अंक X तक क्रमवाचक और XI से संख्यावाचक के रूप में पढ़े जाते हैं (सम्राट, पोप, शताब्दियाँ): \"Dom Pedro II\" को 'segundo' पढ़ते हैं, \"século V\" को 'quinto', पर \"século XXI\" को 'vinte e um'। बड़ी संख्याओं में बिंदु लगते हैं, और \"milhão\" या \"bilhão\" के बाद संज्ञा से पहले \"de\" आता है। सूत्र: संख्यावाचक + milhões/bilhões + \"de\" + संज्ञा। आम गलती: \"Pedro II\" को 'dois' पढ़ना, या \"dois milhões de pessoas\" में de छोड़ना। उदाहरण: \"O século XXI começou em 2001.\""
+ },
+ "posicionamento-hedging": {
+  "t": "Atenuação: ao que tudo indica, talvez",
+  "x": "सावधानी से राय रखने के लिए निश्चित नरम वाक्यांश और सही भाव (mood) प्रयोग करें: \"Ao que tudo indica, a economia vai melhorar\" या \"Ao que parece, ele já saiu\"। संदेह की अभिव्यक्तियाँ जैसे \"talvez\" और \"é possível que\" subjunctive माँगती हैं। सूत्र: talvez / é possível que + subjunctive; ao que tudo indica + indicative। आम गलती: \"talvez\" के बाद indicative लगाना, या \"ao que tudo indica\" में क्रिया को बहुवचन बनाना। उदाहरण: \"Talvez ele venha à reunião amanhã.\""
+ },
+ "carta-formal": {
+  "t": "Carta formal e e-mail profissional",
+  "x": "औपचारिक पत्र \"Prezado senhor,\" या \"Prezada senhora,\" से शुरू होता है, \"Venho informar que...\" या \"Escrevo para confirmar...\" से उद्देश्य बताता है, और \"Atenciosamente,\" से समाप्त होता है। अनुरोधों में \"solicito que\" और \"peço que\" के बाद subjunctive आता है: \"Solicito que o senhor envie o documento.\" सूत्र: solicito / peço que + subjunctive। आम गलती: indicative (\"peço que envia\") या pra के साथ अनौपचारिक \"você\" और \"pra\" का प्रयोग। उदाहरण: \"Agradeço a atenção dispensada ao meu pedido.\""
+ },
+ "estilo-jornalistico": {
+  "t": "Estilo jornalístico: segundo fontes",
+  "x": "समाचार पुर्तगाली जानकारी का स्रोत \"segundo\", \"de acordo com\" और \"fontes ligadas ao caso\" से बताती है, और अपुष्ट तथ्यों के लिए conditional का प्रयोग करती है: \"O ministro teria deixado o cargo.\" सूत्र: segundo / de acordo com + स्रोत, और अपुष्ट ख़बर के लिए teria + कृदंत। उद्धृत कथन \"afirmou que\" के बाद आते हैं। आम गलती: अपुष्ट तथ्य को indicative में कहना, या \"de acordo a\" लिखना। उदाहरण: \"Segundo fontes do governo, o acordo está próximo.\""
+ },
+ "subj-custe-o-que-custar": {
+  "t": "Subjuntivo fixo: custe o que custar",
+  "x": "कुछ निश्चित अभिव्यक्तियाँ 'चाहे जो हो जाए' कहने के लिए क्रिया को subjunctive में दोहराती हैं: \"Custe o que custar, vou terminar o curso.\" ढाँचा है: आज्ञार्थ-subjunctive + \"o que\" + उसी क्रिया का future subjunctive: \"Aconteça o que acontecer\", \"Haja o que houver\", \"Doa a quem doer\"। आम गलती: वर्तमान indicative लगाना (\"custe o que custa\") या दूसरे भाग में क्रिया बदल देना। उदाहरण: \"Seja quem for, ninguém entra sem convite.\""
+ },
+ "subj-reduplicado": {
+  "t": "Subjuntivo reduplicado: faça chuva ou faça sol",
+  "x": "'चाहे ... हो या न हो' कहने के लिए \"ou\" या \"quer... quer\" के दोनों ओर वर्तमान subjunctive दोहराएँ: \"Faça chuva ou faça sol, o jogo acontece.\" सूत्र: subjunctive + ou (não) + वही subjunctive, या \"quer\" + subjunctive, \"quer\" + subjunctive। आम गलती: indicative लगाना (\"faz chuva ou faz sol\") या \"ou\" की जगह \"e\" लगाना। उदाहरण: \"Quer chova, quer faça sol, a festa será ao ar livre.\" और \"Gostem ou não, os alunos farão a prova.\""
+ },
+ "gerundio-complemento": {
+  "t": "Gerúndio ligado ao objeto: vi o menino brincando",
+  "x": "बोध-क्रियाओं (ver, ouvir, encontrar, flagrar) के बाद कर्म के पीछे gerund आ सकता है, जो उस क्षण उस व्यक्ति का काम दिखाता है: \"Vi o menino brincando no jardim.\" सूत्र: बोध-क्रिया + कर्म + gerund। Gerund कर्म का वर्णन करता है, वक्ता का नहीं। आम गलती: सीमित क्रिया (\"vi o menino brincou\") या कृदंत (\"brincado\") लगाना। उदाहरण: \"Ouvi a vizinha cantando uma canção antiga.\" और \"Encontrei meu irmão dormindo no sofá.\""
+ },
+ "posposicao-sujeito": {
+  "t": "Posposição do sujeito e foco",
+  "x": "कथा में नई जानकारी पर ज़ोर देने के लिए कर्ता क्रिया के बाद आ सकता है: \"Chegou o momento de decidir.\" यह आगमन, प्रकट होने और अस्तित्व की क्रियाओं (chegar, surgir, entrar, nascer, passar) के साथ आम है। क्रिया बाद में आने वाले कर्ता के साथ भी मेल रखती है: \"Surgiram novas dúvidas.\" सूत्र: क्रिया + कर्ता, मेल बनाए रखते हुए। आम गलती: बहुवचन कर्ता से पहले क्रिया को एकवचन रखना (\"Surgiu novas dúvidas\")। उदाहरण: \"Entraram na sala dois homens de terno.\""
+ },
+ "elipse-zeugma": {
+  "t": "Elipse e zeugma",
+  "x": "Ellipsis और zeugma पहले कही जा चुकी क्रिया या शब्द को छोड़ देते हैं, और अल्पविराम खाली जगह को दर्शाता है: \"Ele pediu um café; ela, um chá.\" सूत्र: पहला उपवाक्य पूरा; दूसरा उपवाक्य = कर्ता + अल्पविराम + नया पूरक। छोड़ा गया शब्द मेल को तय करता है, इसलिए निश्चयवाचक और विशेषण फिट होने चाहिए: \"Ana comprou o vestido verde; Paula, a saia verde.\" आम गलती: क्रिया दोहराना या अल्पविराम भूल जाना। उदाहरण: \"Eu sou de Minas; ela, da Bahia.\""
+ },
+ "figuras-linguagem": {
+  "t": "Metáfora, metonímia e figuras de linguagem",
+  "x": "अलंकार शब्दों को उनके शाब्दिक अर्थ से परे प्रयोग करते हैं। रूपक दो चीज़ों को बराबर रखता है: \"O tempo é um rio que nunca volta.\" Metonymy नाम की जगह संबंधित नाम रखती है (लेखक के लिए कृतियाँ, स्थान के लिए लोग): \"Li Machado de Assis o verão inteiro.\" मानवीकरण चीज़ों को मानवीय कार्य देता है: \"O vento sussurrava.\" मेल शाब्दिक संज्ञा के अनुसार होता है: \"O Palácio do Planalto anunciou novas medidas.\" आम गलती: अलंकारों को शाब्दिक पढ़ना या क्रिया को स्थान के पीछे के लोगों से मिलाना।"
  }
 }

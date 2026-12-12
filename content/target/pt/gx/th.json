@@ -678,5 +678,245 @@
  "ao-inves-de": {
   "t": "Em vez de, ao invés de",
   "x": "\"em vez de\" แปลว่า 'แทนที่จะ': \"em vez de sair\" \"Ao invés de\" แปลว่า 'ตรงกันข้ามกับ' และเป็นทางการกว่า แม้หลายคนใช้แทน 'แทนที่จะ' ทั้งสองตามด้วย infinitive \"Preferir ... a ...\" ใช้เปรียบเทียบ ตัวอย่าง: \"Ele estudou em vez de sair.\", \"Ela prefere café a chá.\""
+ },
+ "mais-que-perfeito-simples": {
+  "t": "Mais-que-perfeito simples (fora, dissera)",
+  "x": "Mais-que-perfeito simples เป็นรูปแบบวรรณกรรมคำเดียว แปลว่า 'ได้ทำไปแล้ว' สูตร: รูป preterite บุรุษที่ 3 พหูพจน์ ตัด -ram แล้วเติม -ra: \"falara\", \"vendera\", \"partira\" รูปไม่ปกติ: \"fora\", \"dissera\", \"fizera\", \"pusera\" ใช้บอกเหตุการณ์ที่เกิดก่อนอีกจุดหนึ่งในอดีต: \"A professora já saíra quando cheguei.\" ข้อผิดพลาดที่พบบ่อย: สับสนกับ imperfect subjunctive (\"fosse\") หรือใช้ในภาษาพูด ซึ่งปกติใช้ \"tinha saído\" อีกตัวอย่าง: \"O trem já partira quando chegamos.\""
+ },
+ "futuro-subj-composto": {
+  "t": "Futuro do subjuntivo composto (tiver feito)",
+  "x": "Futuro do subjuntivo composto ใช้ tiver (tiver, tivermos, tiverem) + past participle หลัง quando, assim que หรือ se เพื่อบอกว่าการกระทำหนึ่งจะเสร็จสิ้นก่อนอีกการกระทำหนึ่งในอนาคต: \"Quando você tiver terminado o relatório, fale com o chefe.\" ข้อผิดพลาดที่พบบ่อย: ใช้ present subjunctive tenha หรือ indicative tem แทน tiver อีกตัวอย่าง: \"Assim que eles tiverem chegado, começaremos a reunião.\" participle ไม่เปลี่ยนรูป: \"Quando eu tiver visto o resultado, ligarei para você.\""
+ },
+ "seja-qual-for": {
+  "t": "Seja qual for, quem quer que, onde quer que",
+  "x": "Seja qual for, quem quer que, onde quer que และ o que quer que ใช้ subjunctive แสดงความหมาย 'ไม่ว่า...ก็ตาม' สูตร: seja qual for + คำนาม (พหูพจน์: sejam quais forem); quem, onde, o que quer que + present subjunctive ตัวอย่าง: \"Seja qual for o resultado, aceitaremos a decisão.\" และ \"Onde quer que você esteja, lembre-se de nós.\" ข้อผิดพลาดที่พบบ่อย: ใช้ indicative หลัง quer que หรือใช้ for เอกพจน์กับคำนามพหูพจน์ อีกตัวอย่าง: \"Sejam quais forem as razões, ele deve pedir desculpas.\""
+ },
+ "por-mais-que": {
+  "t": "Por mais que / por menos que + subjuntivo",
+  "x": "Por mais que และ por menos que แปลว่า 'ไม่ว่าจะมากเพียงใด' และใช้ subjunctive เพราะผลลัพธ์ไม่เปลี่ยนแม้จะพยายาม สูตร: por mais que + subjunctive; por mais + คำคุณศัพท์ + que + subjunctive ตัวอย่าง: \"Por mais que eu estude, não entendo essa regra.\" และ \"Por mais difícil que seja, vamos terminar o projeto.\" ข้อผิดพลาดที่พบบ่อย: ใช้กริยา indicative แทน subjunctive อีกตัวอย่าง: \"Por mais que o preço suba, continuarei comprando aqui.\""
+ },
+ "conquanto-posto-que": {
+  "t": "Conquanto, posto que, bem que",
+  "x": "Conquanto, posto que และ bem que เป็นคำเชื่อมแสดงการยอมรับแบบเป็นทางการ แปลว่า 'แม้ว่า' ในการเขียนที่พิถีพิถันใช้กับ subjunctive สูตร: conquanto + subjunctive แล้วอนุประโยคหลักใช้ indicative ตัวอย่าง: \"Conquanto o preço seja alto, o produto é excelente.\" และ \"Posto que ele tenha pouco tempo, aceitou o desafio.\" ข้อผิดพลาดที่พบบ่อย: ใช้ indicative หลัง conquanto หรืออ่าน posto que ว่า 'เนื่องจาก' ทั้งที่ subjunctive บ่งว่า 'แม้ว่า' อีกตัวอย่าง: \"Conquanto a proposta pareça interessante, não podemos aceitá-la.\""
+ },
+ "como-se-subj": {
+  "t": "Como se + imperfeito do subjuntivo",
+  "x": "Como se แปลว่า 'ราวกับว่า' และใช้ imperfect subjunctive (-sse) กับสถานการณ์ที่ไม่เป็นจริงในปัจจุบันหรืออดีต ส่วนสถานการณ์ไม่จริงในอดีตใช้ tivesse + participle ด้วย สูตร: como se + fosse, tivesse, soubesse ตัวอย่าง: \"Ele me trata como se eu fosse uma criança.\" ข้อผิดพลาดที่พบบ่อย: ใช้ indicative หลัง como se ซึ่งทำให้สถานการณ์ดูเป็นเรื่องจริง อีกตัวอย่าง: \"Ele sorri como se nada tivesse acontecido.\" หรือ: \"Ela passou por mim como se não me visse.\""
+ },
+ "talvez-oxala": {
+  "t": "Talvez, oxalá, tomara que + subjuntivo",
+  "x": "Talvez, oxalá และ tomara que แสดงความสงสัยหรือความหวัง และใช้ subjunctive สูตร: talvez + subjunctive; oxalá + subjunctive; tomara que + subjunctive ตัวอย่าง: \"Talvez ela tenha razão neste caso.\" และ \"Tomara que você passe no concurso.\" ข้อผิดพลาดที่พบบ่อย: ใช้ indicative หลัง oxalá หรือ tomara que ความหวังในอนาคตใช้ present subjunctive ส่วนอดีตใช้ tenha + participle: \"Talvez eles tenham visto o aviso.\" อีกตัวอย่าง: \"Oxalá todos estejam bem de saúde.\""
+ },
+ "nao-porque-subj": {
+  "t": "Não porque + subjuntivo (causa negada)",
+  "x": "Não porque + subjunctive ปฏิเสธสาเหตุที่คิดกัน แล้ว mas porque + indicative บอกสาเหตุที่แท้จริง สูตร: não porque + imperfect subjunctive, mas porque + indicative ตัวอย่าง: \"Ele saiu, não porque estivesse irritado, mas porque tinha pressa.\" subjunctive แสดงว่าเหตุผลนั้นถูกปฏิเสธ ไม่ใช่ยืนยัน ข้อผิดพลาดที่พบบ่อย: ใช้ indicative ในส่วนที่ปฏิเสธ หรือตัด mas ออก อีกตัวอย่าง: \"Aceitei o convite, não porque quisesse ir à festa, mas por educação.\" หรือ: \"Moramos aqui, não porque gostássemos do bairro, mas porque o aluguel é barato.\""
+ },
+ "sem-que-a-menos-que": {
+  "t": "Sem que, a menos que, a não ser que",
+  "x": "Sem que, a menos que และ a não ser que ใช้กับ subjunctive เสมอ Sem que ต้องมีประธานต่างกันในแต่ละอนุประโยค ถ้าประธานเดียวกันให้ใช้ sem + infinitive สูตร: คำเชื่อม + subjunctive ตัวอย่าง: \"Ela entrou na sala sem que os alunos percebessem.\" และ \"Vamos ao parque, a não ser que chova amanhã.\" ข้อผิดพลาดที่พบบ่อย: ใช้ indicative หรือใช้ sem que เมื่อประธานเดียวกัน อีกตัวอย่าง: \"Eu pagarei a conta, a menos que você queira pagar.\""
+ },
+ "nao-fosse": {
+  "t": "Não fosse / não fossem (se não fosse por)",
+  "x": "Não fosse และ não fossem แปลว่า 'ถ้าไม่ใช่เพราะ' ใช้ตั้งเงื่อนไขในอดีตที่ขัดกับความจริง ตามด้วย conditional หรือ teria + participle สูตร: não fosse + คำนามเอกพจน์, não fossem + คำนามพหูพจน์ แล้วตามด้วย teria + participle ตัวอย่าง: \"Não fosse a chuva, teríamos ido à praia.\" ข้อผิดพลาดที่พบบ่อย: คง fosse เอกพจน์กับคำนามพหูพจน์ อีกตัวอย่าง: \"Não fossem os bombeiros, a casa teria queimado inteira.\" และ: \"Se não fosse a professora, eu teria desistido do curso.\" หากไม่มีความช่วยเหลือ ผลในอดีตก็ถูกยกเลิก"
+ },
+ "condicional-mista": {
+  "t": "Condicional mista (tivesse + condicional)",
+  "x": "Condicional mista เชื่อมสาเหตุในอดีตที่ไม่เป็นจริงกับผลในปัจจุบัน สูตร: se + \"tivesse\" + participle (สาเหตุในอดีต) แล้วตามด้วย conditional (ผลในปัจจุบัน) ข้อผิดพลาดที่พบบ่อย: ใช้ปัจจุบันหรืออนาคตหลัง se หรือใส่ conditional ไว้ในอนุประโยค se ตัวอย่าง: \"Se eu tivesse estudado medicina, hoje seria médico.\" \"Se ela tivesse aceitado o emprego, hoje moraria em Curitiba.\" \"Se vocês tivessem vendido o carro, hoje andariam de ônibus.\" อนุประโยค se มองย้อนอดีต ส่วนอนุประโยคหลักบอกว่าตอนนี้จะเป็นอย่างไร"
+ },
+ "caso-contrario": {
+  "t": "Caso contrário, do contrário, senão",
+  "x": "\"Caso contrário\", \"do contrário\" และ \"senão\" แปลว่า 'มิฉะนั้น' และบอกผลที่ตามมาหากเงื่อนไขแรกไม่เป็นจริง สูตร: คำสั่งหรือข้อความ + ; caso contrário, + ผล (\"senão\" ไม่ต้องมีจุลภาคก่อนผล) ข้อผิดพลาดที่พบบ่อย: เขียน se não สองคำ ซึ่งแปลว่า 'ถ้าไม่' หรือใช้ ao contrário ซึ่งแปลว่า 'ตรงกันข้าม' ตัวอย่าง: \"Chegue cedo; caso contrário, perderá a vaga.\" \"Saia agora; do contrário, você vai perder o ônibus.\" \"Estude hoje, senão você vai ser reprovado.\" ใช้ในคำเตือน กฎ และคำแนะนำ"
+ },
+ "passiva-agente-formal": {
+  "t": "Voz passiva analítica com agente (por)",
+  "x": "Passive analítica บอกว่าใครทำอะไร: ประธาน + ser (ตามกาลของกริยาประโยคกรรตุวาจก) + participle + por + ผู้กระทำ participle ต้องสอดคล้องกับประธาน และ por รวมกับคำนำหน้านาม: pelo, pela, pelos, pelas ข้อผิดพลาดที่พบบ่อย: ไม่เปลี่ยนรูป participle หรือใช้ de หรือ com ก่อนผู้กระทำ ตัวอย่าง: \"A lei foi aprovada pelo Congresso na terça-feira.\" \"Os relatórios foram publicados pela comissão.\" \"A ponte será inaugurada pelo prefeito no sábado.\" พบบ่อยในข่าว รายงาน และเอกสารทางการ"
+ },
+ "passiva-ficar-ir": {
+  "t": "Passiva de resultado com ficar, ir e vir",
+  "x": "Ficar, vir และ ir กับ participle แสดงผลลัพธ์และกระบวนการ Ficar + participle บอกผลลัพธ์ที่คงอยู่: \"A cidade ficou destruída.\" Vir + participle บอกสิ่งที่มาพร้อมกับบางอย่าง: \"O produto vem acompanhado de um manual.\" Ir หรือ vir + sendo + participle แสดงกระบวนการที่ค่อยเป็นค่อยไป: \"Os problemas vão sendo resolvidos aos poucos.\" participle ต้องสอดคล้องกับประธาน ข้อผิดพลาดที่พบบ่อย: ลืมความสอดคล้อง เช่น \"As ruas ficaram alagadas\" ซึ่ง alagadas ต้องเป็นเพศหญิงพหูพจน์"
+ },
+ "se-indeterminacao": {
+  "t": "Se com sujeito indeterminado (precisa-se de)",
+  "x": "กับกริยาที่ต้องมีบุพบท ประธานไม่ระบุใช้กริยาบุรุษที่ 3 เอกพจน์ + se: กริยา + se + บุพบท + คำนาม คำนามหลังบุพบทไม่ใช่ประธาน กริยาจึงไม่เปลี่ยนเป็นพหูพจน์ ข้อผิดพลาดที่พบบ่อย: ใช้กริยาพหูพจน์เพราะคำนามเป็นพหูพจน์ ตัวอย่าง: \"Precisa-se de motoristas com experiência.\" \"Trata-se de um problema sério.\" \"Neste hospital, cuida-se de pessoas doentes com carinho.\" สไตล์นี้พบบ่อยในประกาศและงานเขียนทางการ"
+ },
+ "gerundio-adverbial": {
+  "t": "Gerúndio adverbial (Chegando em casa, ...)",
+  "x": "อนุประโยค gerund (กริยา + -ndo) ใช้ขึ้นต้นประโยคเพื่อบอกเวลา เหตุผล หรือวิธีการ และโดยปกติมีประธานเดียวกับประโยคหลัก สูตร: gerund + ส่วนเติมเต็ม, + ประโยคหลัก ข้อผิดพลาดที่พบบ่อย: ใช้ infinitive แทน gerund ตอนต้น หรือใช้ gerund กับประธานที่ต่างกัน ตัวอย่าง: \"Chegando em casa, liguei para minha mãe.\" \"Sabendo da notícia, ela começou a chorar.\" \"Não conhecendo o caminho, o turista pediu ajuda.\" ใส่จุลภาคหลังอนุประโยค gerund"
+ },
+ "participio-absoluto": {
+  "t": "Construção absoluta com particípio",
+  "x": "อนุประโยค absolute participle บอกเหตุการณ์ที่เสร็จสิ้นก่อนการกระทำหลัก: participle + คำนาม, + ประโยคหลัก participle สอดคล้องทั้งเพศและพจน์กับคำนามที่ตามมา และอนุประโยคมีประธานของตัวเอง ข้อผิดพลาดที่พบบ่อย: ใช้ participle เป็นเพศชายเอกพจน์เสมอ เทียบเท่า 'หลังจาก X เกิดขึ้น' ตัวอย่าง: \"Terminada a reunião, todos foram almoçar.\" \"Feitas as contas, restou pouco dinheiro.\" \"Dado o sinal, os corredores partiram.\" เป็นแบบทางการ พบบ่อยในการเล่าเรื่องแบบเขียน"
+ },
+ "reduzidas-infinitivo": {
+  "t": "Orações reduzidas de infinitivo (ao, por, sem)",
+  "x": "Reduced infinitive clause ย่ออนุประโยครอง: ao + infinitive แปลว่า 'เมื่อ, ขณะที่' (เวลา), por + infinitive บอกเหตุผล และ sem + infinitive แปลว่า 'โดยไม่' สูตร: บุพบท + infinitive, + ประโยคหลัก ข้อผิดพลาดที่พบบ่อย: ใช้ por กับความหมายเรื่องเวลา หรือเติม não หลัง sem ตัวอย่าง: \"Ao sair de casa, lembrei que tinha esquecido a chave.\" \"Ela foi elogiada por ter chegado antes de todos.\" \"Saímos do cinema sem fazer barulho.\" หากประธานต่างกัน ให้ผัน infinitive: \"Ao chegarem, os convidados sorriram.\""
+ },
+ "relativo-cujo": {
+  "t": "Cujo, cuja, cujos, cujas",
+  "x": "Cujo แปลว่า 'ซึ่งเป็นของ' และเชื่อมเจ้าของกับสิ่งที่เป็นเจ้าของ สอดคล้องกับเพศและพจน์ของสิ่งที่ถูกครอบครอง (คำนามที่ตามหลังทันที) ไม่ใช่ของเจ้าของ: cujo, cuja, cujos, cujas ห้ามใส่คำนำหน้านามหลังมัน ข้อผิดพลาดที่พบบ่อย: สอดคล้องกับเจ้าของ หรือใส่คำนำหน้านามหลัง cujo ตัวอย่าง: \"O autor cujo livro li ganhou um prêmio.\" \"Conheço uma mulher cuja filha é cantora.\" \"A casa cujas janelas são azuis fica na esquina.\" ใช้แทน de quem หรือ do qual ในงานเขียนทางการ"
+ },
+ "relativo-sem-antecedente": {
+  "t": "Tudo o que, quem, o que, aquilo que",
+  "x": "Relative pronoun บางตัวใช้ได้โดยไม่มีคำนามนำหน้า \"Tudo o que\", \"aquilo que\" และ \"o que\" หมายถึงสิ่งของ ส่วน \"quem\" หมายถึงคน และ \"quem\" ใช้กริยาเอกพจน์ สูตร: tudo o que / aquilo que / o que / quem + กริยา ข้อผิดพลาดที่พบบ่อย: ใช้ quem กับสิ่งของ หรือ o que กับคน ตัวอย่าง: \"Tudo o que ele disse era verdade.\" \"Quem estuda com atenção aprende mais.\" \"Não entendi aquilo que você explicou.\" รูปแบบเหล่านี้ช่วยให้พูดถึงสิ่งของและคนโดยทั่วไป"
+ },
+ "relativo-o-qual": {
+  "t": "O qual, a qual, os quais, as quais",
+  "x": "Relative pronoun ทางการ \"o qual\", \"a qual\", \"os quais\" และ \"as quais\" สอดคล้องกับเพศและพจน์ของคำนามที่ใช้แทน สูตร: บุพบท + รูปนำหน้านาม + คำนาม มีประโยชน์หลังบุพบทและในประโยคยาวเพื่อเลี่ยงความกำกวม: \"A empresa para a qual trabalho abriu vagas.\" ข้อผิดพลาดที่พบบ่อย: ใช้เพศหรือพจน์ผิด เช่น เลือกรูปเพศชายกับคำนามเพศหญิง อีกตัวอย่าง: \"Os amigos com os quais viajei são cariocas.\""
+ },
+ "proclise-atrativas": {
+  "t": "Próclise com palavras atrativas",
+  "x": "หลังคำดึงดูด เช่น não, nunca, ninguém, que, já, ainda, embora และ se (คำสันธาน) คำสรรพนามเชื่อม (clitic) ต้องอยู่หน้ากริยา สูตร: คำดึงดูด + สรรพนาม + กริยา: \"Ninguém me avisou do problema.\" การวางสรรพนามหลังกริยาในกรณีเหล่านี้เป็นข้อผิดพลาดที่พบบ่อย ตัวอย่างเพิ่มเติม: \"Eu não me esqueci do prazo.\" และ \"Embora ele se esforce, os resultados demoram.\" และหลัง \"que\": \"O livro que me emprestaram é ótimo.\""
+ },
+ "colocacao-pronome-formal": {
+  "t": "Ênclise e pronome na escrita formal",
+  "x": "ในงานเขียนทางการ คำสรรพนามเชื่อมตามหลังกริยาและต่อด้วยยัติภังค์ (ênclise) เมื่อไม่มีสิ่งใดดึงดูด: ต้นอนุประโยค กับ infinitive, gerund และ imperative ยืนยัน สูตร: กริยา-สรรพนาม เช่น \"Entregaram-nos os documentos.\" และ \"Trata-se de um erro grave.\" infinitive ตัด r ก่อน lo, la, los, las: \"É preciso recebê-los.\" ข้อผิดพลาดที่พบบ่อย: เริ่มประโยคทางการด้วยสรรพนาม อีกตัวอย่าง: \"Comunico-lhes que o prazo foi prorrogado.\""
+ },
+ "perifrases-aspectuais": {
+  "t": "Perífrases aspectuais",
+  "x": "Aspectual periphrasis จับคู่กริยาช่วยกับ infinitive หรือ gerund เพื่อแสดงช่วงของการกระทำ \"Acabar de\" + infinitive แปลว่า 'เพิ่งทำเสร็จ'; \"viver\" + gerund แปลว่า 'ทำอยู่เรื่อยๆ'; \"deixar de\" + infinitive แปลว่า 'เลิกทำ'; \"voltar a\" + infinitive แปลว่า 'ทำอีกครั้ง' ตัวอย่าง: \"Acabei de ler o relatório.\" และ \"Ela deixou de fumar.\" ข้อผิดพลาดที่พบบ่อย: ตัดบุพบทเชื่อมออก หรือใช้บุพบทผิด อีกตัวอย่าง: \"Os preços vêm subindo desde janeiro.\""
+ },
+ "concordancia-verbal-avancada": {
+  "t": "Concordância verbal: mais de um, haver",
+  "x": "กริยาสอดคล้องกับประธาน แต่บางสำนวนมีเงื่อนไขพิเศษ \"Mais de um\" ใช้เอกพจน์: \"Mais de um aluno desistiu.\" haver แบบไม่มีประธาน และ fazer (บอกเวลา) คงเอกพจน์: \"Houve problemas.\" และ \"Faz dois anos.\" กับ \"Somos nós que fazemos\" กริยาสอดคล้องกับสรรพนาม และ \"Bastam dois ovos\" สอดคล้องกับคำนามพหูพจน์ ข้อผิดพลาดที่พบบ่อย: เขียน houveram หรือ fazem กับเวลา อีกตัวอย่าง: \"Nenhum dos candidatos entregou a prova.\""
+ },
+ "concordancia-nominal-avancada": {
+  "t": "Concordância nominal: meio, anexo, mesmo",
+  "x": "คำคุณศัพท์สอดคล้องกับคำนาม แต่บางคำพิเศษ \"Meio\" ที่เป็นคำวิเศษณ์ไม่เปลี่ยนรูป: \"Ela está meio cansada.\" \"Anexo\", \"mesmo\", \"bastante\" ที่เป็นคำคุณศัพท์ และ \"quite\" สอดคล้องกับคำนาม: \"Seguem anexos os documentos.\" และ \"Elas mesmas decidiram.\" เมื่อมีคำนำหน้านาม \"proibida\" สอดคล้อง: \"É proibida a entrada.\" ข้อผิดพลาดที่พบบ่อย: เขียน meia cansada หรือคง anexo เป็นเอกพจน์ อีกตัวอย่าง: \"As alunas ficaram bastante cansadas.\""
+ },
+ "regencia-verbal": {
+  "t": "Regência verbal: assistir a, aspirar a",
+  "x": "กริยาบางตัวเปลี่ยนความหมายตามบุพบท \"Assistir a\" แปลว่า 'ดู': \"Assisti ao filme ontem à noite.\" \"Aspirar a\" แปลว่า 'มุ่งหวัง' แต่ \"aspirar\" + กรรมตรง แปลว่า 'สูดเข้า': \"Ele aspira o ar puro.\" \"Preferir\" ใช้ a ไม่ใช่ que: \"Prefiro chá a café.\" สูตร: กริยา + บุพบท + ส่วนเติมเต็ม ข้อผิดพลาดที่พบบ่อย: ตัดบุพบทที่จำเป็นออก เช่นกับ obedecer และ agradecer อีกตัวอย่าง: \"Todos devem obedecer às regras.\""
+ },
+ "regencia-nominal": {
+  "t": "Regência nominal: aversão a, ansioso por",
+  "x": "คำนามและคำคุณศัพท์ก็ต้องใช้บุพบทตายตัวเช่นกัน สูตร: คำนามหรือคำคุณศัพท์ + บุพบท + ส่วนเติมเต็ม \"Aversão\" ใช้ a: \"Tenho aversão a multidões.\" \"Ansioso\" ใช้ por, \"capaz\" ใช้ de และ \"grato\" ใช้ a ก่อนบุคคล: \"Estou ansioso por notícias.\" และ \"Ele é capaz de resolver tudo.\" ข้อผิดพลาดที่พบบ่อย: เลือกบุพบทตามภาษาอังกฤษหรือคำที่คล้ายกัน อีกตัวอย่าง: \"Ela é responsável pela equipe.\""
+ },
+ "crase-locucoes": {
+  "t": "Crase em locuções e casos especiais",
+  "x": "Crase (à, às) คือการรวมบุพบท a กับคำนำหน้านาม a หรือ as และปรากฏในวลีวิเศษณ์เพศหญิงด้วย: \"à noite\", \"à vista\", \"às pressas\" ไม่มี crase หน้าคำเพศชาย กริยา หรือในวลีอย่าง \"a pé\" และ \"a partir de\" ตัวอย่าง: \"Ela saiu às pressas.\" และ \"Fomos a pé.\" ข้อผิดพลาดที่พบบ่อย: ใส่ crase หน้าคำนามเพศชายหรือ infinitive อีกตัวอย่าง: \"Vire à direita no semáforo.\" ห้ามใช้ crase หน้ากริยา"
+ },
+ "conectivos-adversativos": {
+  "t": "Contudo, entretanto, todavia, no entanto",
+  "x": "Contudo, todavia, entretanto, no entanto และ porém แสดงความขัดแย้งและเป็นทางเลือกทางการแทน mas สูตร: อนุประโยค + semicolon หรือจุด + ตัวเชื่อม + จุลภาค + อนุประโยค: \"O plano é bom; contudo, custa caro.\" วางไว้กลางอนุประโยคระหว่างจุลภาคได้ด้วย: \"O diretor, entretanto, aceitou.\" หรือ \"No entanto, o preço subiu.\" ข้อผิดพลาดที่พบบ่อย: ใช้ portanto ซึ่งแสดงข้อสรุป เพื่อแสดงความขัดแย้ง อีกตัวอย่าง: \"Estudei muito; todavia, não passei.\""
+ },
+ "conectivos-aditivos-conclusivos": {
+  "t": "Ademais, outrossim, portanto, logo",
+  "x": "\"Ademais\" และ \"outrossim\" เพิ่มประเด็นอีกข้อ ส่วน \"portanto\" และ \"logo\" นำเข้าสู่ข้อสรุป สูตร: อนุประโยค + semicolon + ตัวเชื่อม + จุลภาค + อนุประโยค ข้อผิดพลาดที่พบบ่อยคือใช้ \"portanto\" เพื่อแสดงความขัดแย้ง หรือตัดจุลภาคหลังตัวเชื่อม ความขัดแย้งต้องใช้ \"porém\" หรือ \"contudo\" ตัวอย่าง: \"O custo é alto; ademais, o prazo é curto.\" \"Não há provas; logo, ele será absolvido.\" \"É preciso votar o orçamento; outrossim, convém revisar as metas.\" ตัวเชื่อมเหล่านี้เป็นของงานเขียนทางการ"
+ },
+ "se-reflexivo-valores": {
+  "t": "Os valores do se: reflexivo, recíproco, inerente",
+  "x": "สรรพนาม \"se\" มีหลายหน้าที่ Reflexive: ประธานกระทำต่อตัวเอง \"Ela se queixou do barulho.\" Reciprocal: ประธานพหูพจน์ต่างฝ่ายต่างกระทำต่อกัน \"Eles se abraçaram.\" Inherent: กริยา เช่น queixar-se และ arrepender-se ต้องมีสรรพนามเสมอ สูตร: ประธาน + me/te/se/nos/vos/se + กริยา ให้ตรงกับบุรุษของประธาน ข้อผิดพลาดที่พบบ่อยคือตัดสรรพนามออกหรือใช้ lhe แทน อีกตัวอย่าง: \"Nós nos arrependemos da decisão.\""
+ },
+ "futuro-pret-conjectura": {
+  "t": "Futuro do pretérito de conjetura",
+  "x": "Conditional ใช้แสดงการคาดเดาเรื่องอดีตได้ แบบที่ผู้เล่าเรื่องใช้: \"Seriam umas dez horas quando ele chegou.\" สูตร: conditional ของ ser, ter หรือ haver + ปริมาณโดยประมาณ (umas, uns, cerca de) ผู้พูดประมาณการแทนที่จะบอกข้อเท็จจริง ซึ่งเป็นลักษณะของสไตล์วรรณกรรม ข้อผิดพลาดที่พบบ่อยคือใช้ future กับการคาดเดาอดีต: Serão dez horas คาดเดาเรื่องตอนนี้ ไม่ใช่อดีต ตัวอย่างอื่น: \"O carro custaria uns trinta mil reais na época.\" \"O professor teria uns sessenta anos.\""
+ },
+ "futuro-pret-noticia": {
+  "t": "Futuro do pretérito da notícia",
+  "x": "ในงานข่าว conditional ใช้ระบุว่าข้อเท็จจริงยังไม่ได้รับการยืนยัน สูตร: teria/teriam + past participle มักมี \"segundo\" และแหล่งข่าว \"O ministro teria renunciado ontem, segundo a imprensa.\" หมายความว่ามีรายงานแต่ยังไม่ได้ตรวจสอบ ข้อผิดพลาดที่พบบ่อยคือใช้กับข้อเท็จจริงที่ยืนยันแล้ว ซึ่งควรใช้อดีตธรรมดา (renunciou) ตัวอย่างอื่น: \"Dez pessoas teriam ficado feridas no acidente.\" \"O governo teria adotado novas medidas, mas ainda não confirmou.\""
+ },
+ "mesoclise": {
+  "t": "Mesóclise do futuro: far-se-á, dir-lhe-ei",
+  "x": "Mesoclisis วางสรรพนามไว้ภายในกริยา future หรือ conditional ในภาษาโปรตุเกสทางการและวรรณกรรม สูตร: infinitive + ยัติภังค์ + สรรพนาม + ยัติภังค์ + ส่วนลงท้าย (-ei, -á, -emos, -ão) ตัวอย่าง: dizer + lhe + ei ได้ \"Dir-lhe-ei a verdade amanhã.\" ข้อผิดพลาดที่พบบ่อยคือวางสรรพนามหลังกริยา เช่น direi-lhe ซึ่งตามมาตรฐานไม่ยอมรับ ตัวอย่างอื่น: \"Far-se-á justiça.\" \"Realizar-se-á a cerimônia na próxima sexta-feira.\" หลัง negative หรือ que ใช้ \"não lhe direi\""
+ },
+ "infinitivo-flexionado-estilo": {
+  "t": "Infinitivo flexionado ou não: escolha de estilo",
+  "x": "Inflected infinitive รับส่วนลงท้ายตามบุรุษ (-es, -mos, -em) และใช้เมื่อ infinitive มีประธานของตัวเองที่ต่างจากกริยาหลัก: \"É importante nós sairmos cedo.\" สูตร: บุพบทหรือสำนวนไร้ประธาน + ประธาน + infinitive + ส่วนลงท้าย ช่วยให้ชัดเจนและมีจังหวะ ข้อผิดพลาดที่พบบ่อยคือไม่ผัน เมื่อมีประธานพหูพจน์ปรากฏ เช่น eles chegar ตัวอย่างอื่น: \"Eu disse para eles chegarem cedo.\" \"Basta eles quererem para tudo mudar.\""
+ },
+ "subj-imperfeito-polidez": {
+  "t": "Imperfeito do subjuntivo em pedidos corteses",
+  "x": "สำหรับคำขอที่สุภาพมาก ใช้ gostaria que, queria que หรือ seria bom que กับ imperfect subjunctive ไม่ใช่ present: \"Gostaria que o senhor me recebesse amanhã.\" สูตร: gostaria/queria que + imperfect subjunctive (มาจากรูป preterite eles: falaram, falassem) ช่วยทำให้น้ำเสียงนุ่มนวลในบริบททางการ ข้อผิดพลาดที่พบบ่อยคือใช้ indicative หลัง que เช่น queria que você pode ตัวอย่าง: \"Queria que você enviasse o relatório até sexta.\" \"Gostaria que as senhoras deixassem os documentos aqui.\""
+ },
+ "subj-futuro-normas": {
+  "t": "Futuro do subjuntivo em leis e regulamentos",
+  "x": "กฎหมายและระเบียบใช้ future subjunctive หลัง quem, se, quando หรือ que และใช้ future indicative ในผลลัพธ์: \"Quem infringir a norma será punido.\" สูตร: quem/se/quando + future subjunctive แล้ว future indicative (será, pagará) ข้อผิดพลาดที่พบบ่อยคือใช้ present หรือ imperfect ในเงื่อนไข เช่น Quem infringe หรือ Quem infringisse ตัวอย่างอื่น: \"Se o candidato faltar à prova, será eliminado.\" \"Quem exceder o limite de velocidade pagará multa.\""
+ },
+ "inversao-enfatica": {
+  "t": "Inversão enfática: raras vezes se viu",
+  "x": "Emphatic inversion ย้ายวลีวิเศษณ์ปฏิเสธหรือจำกัด (nunca, jamais, raras vezes, só depois) ไปไว้ต้นประโยค แล้วกริยาอยู่หน้าประธาน สูตร: วลีวิเศษณ์ + กริยา + ประธาน สรรพนาม se คงอยู่หน้ากริยา ข้อผิดพลาดที่พบบ่อยคือคงลำดับ ประธาน-กริยา ตามปกติหลังวลีวิเศษณ์ที่ย้ายมา ซึ่งทำให้เสียน้ำหนัก ฟังดูเป็นวรรณกรรมและหนักแน่นในการเขียน ตัวอย่าง: \"Raras vezes se viu tamanha coragem.\" \"Só depois da meia-noite chegaram os convidados.\" \"Tão grande foi a emoção que ninguém falou.\""
+ },
+ "pseudoclivada": {
+  "t": "Pseudoclivada: o que ... é ...",
+  "x": "Pseudo-cleft สร้างประโยคสองส่วนและวางข้อมูลสำคัญไว้ท้ายสุด สูตร: o que + อนุประโยค + ser + จุดเน้น \"O que me preocupa é o prazo.\" จุดเน้นอาจนำด้วย quem หรือ onde ได้ด้วย ข้อผิดพลาดที่พบบ่อยคือตัด ser เช่น O que me preocupa o prazo ถ้ากริยาก่อน ser ต้องมีบุพบท บุพบทจะกลับมาก่อนจุดเน้น ตัวอย่าง: \"Quem ganhou o prêmio foi minha irmã.\" \"O que a gente precisa é de mais tempo.\""
+ },
+ "nominalizacao": {
+  "t": "Nominalização: verbo ou adjetivo em substantivo",
+  "x": "Nominalization เปลี่ยนกริยาหรือคำคุณศัพท์เป็นคำนาม ทำให้ข้อความกระชับขึ้นและไม่มีตัวบุคคล สูตร: คำนำหน้านาม + คำนาม (-ção, -mento, -dade) + de + กรรม ข้อผิดพลาดที่พบบ่อยคือคงกริยาหรือคำคุณศัพท์หลังคำนำหน้านามแทนการใช้คำนาม ตัวอย่าง: \"A aprovação da lei dividiu o país.\" \"A construção do prédio durou dois anos.\" \"A simplicidade do projeto surpreendeu todos os professores.\" ใช้ในข่าวและรายงานเพื่อแทนอนุประโยคทั้งอนุประโยคด้วยวลีนามเดียว"
+ },
+ "formacao-palavras-erudita": {
+  "t": "Sufixos eruditos: -dade, -mento, -ção, -ismo",
+  "x": "คำปัจจัยแบบวิชาการสร้างคำนามนามธรรมจากรากศัพท์: -dade สำหรับคุณภาพ, -mento สำหรับผลลัพธ์, -ção สำหรับการกระทำ, -ismo สำหรับลัทธิ สูตร: รากศัพท์ + ปัจจัย โดยมีการเปลี่ยนตัวสะกดเล็กน้อย ข้อผิดพลาดที่พบบ่อยคือใช้คำคุณศัพท์แทนคำนามหลังคำนำหน้านาม หรือคิดปัจจัยที่ไม่มีอยู่จริง ตัวอย่าง: \"A liberdade exige responsabilidade.\" \"O crescimento da economia surpreendeu os analistas.\" \"A dedicação do aluno impressionou o professor.\""
+ },
+ "diminutivos-aumentativos": {
+  "t": "Diminutivos e aumentativos: -inho, -zinho, -ão",
+  "x": "Diminutive (-inho, -zinho) แสดงความเล็กหรือความรักใคร่ และ augmentative (-ão) แสดงขนาดใหญ่หรือการเน้น สูตร: คำนามตัดสระท้าย + -inho; เติม -zinho กับคำที่ลงท้ายด้วยสระเน้นเสียง เสียงนาสิก หรือพยัญชนะ (pão, pãozinho; flor, florzinha) ข้อผิดพลาดที่พบบ่อยคือสะกดผิด เช่น berçinho แทน bercinho ตัวอย่าง: \"Moramos numa casinha ao lado do riacho.\" \"Comi um pãozinho quentinho com manteiga.\" \"Na fazenda havia um casarão enorme com vinte quartos.\""
+ },
+ "superlativo-sintetico": {
+  "t": "Superlativo sintético: belíssimo, fidelíssimo",
+  "x": "Synthetic superlative เติม -íssimo ที่คำคุณศัพท์ และสอดคล้องกับเพศและพจน์ สูตร: คำคุณศัพท์ตัดสระท้าย + -íssimo (belo, belíssima) บางรากไม่ปกติ: fiel, fidelíssimo; antigo, antiquíssimo; pobre, paupérrimo; amável, amabilíssimo ข้อผิดพลาดที่พบบ่อยคือลืมเครื่องหมายเน้นเสียงหรือรากศัพท์ไม่ปกติ ตัวอย่าง: \"A paisagem era belíssima.\" \"Ele é um amigo fidelíssimo.\" \"O inverno foi friíssimo no sul do país.\""
+ },
+ "ironia-eufemismo": {
+  "t": "Ironia e eufemismo",
+  "x": "Irony พูดตรงกันข้ามกับสิ่งที่หมายถึง มักใช้ que + คำเชิงบวกในสถานการณ์แย่ ส่วน euphemism ทำให้สิ่งไม่น่ายินดีนุ่มนวลลงด้วยคำเบาๆ สูตร: ถ้อยคำเชิงบวก + บริบทเชิงลบ หรือคำสุภาพแทนข้อเท็จจริงที่รุนแรง (falecer แทน morrer) ข้อผิดพลาดที่พบบ่อยคืออ่านตามตัวอักษร ดังนั้นต้องตรวจบริบท ตัวอย่าง: \"Que ótimo, perdi o voo!\" \"Meu avô faleceu na semana passada, e sentimos muito.\" \"Os resultados não foram exatamente brilhantes.\""
+ },
+ "ditados-proverbios": {
+  "t": "Ditados populares e provérbios",
+  "x": "สุภาษิต (ditado popular) คือคำพูดตายตัวที่สรุปภูมิปัญญาทั่วไป มักมีจังหวะหรือสัมผัส สูตร: จำทั้งวลีและคงคำให้ตรง ใช้ปิดการโต้แย้งอย่างมีอารมณ์ขัน ข้อผิดพลาดที่พบบ่อยคือเปลี่ยนคำ หรือแปลตรงตัวจากภาษาอื่น ตัวอย่าง: \"Água mole em pedra dura, tanto bate até que fura.\" \"Cada macaco no seu galho.\" \"A pressa é inimiga da perfeição.\" ใช้อย่างประหยัดในงานเขียนทางการ"
+ },
+ "variacao-regional": {
+  "t": "Variação regional: tu e você, sotaques",
+  "x": "ภาษาโปรตุเกสบราซิลต่างกันไปตามภูมิภาคทั้งรูปแบบการเรียกขาน คำศัพท์ และสำเนียง Você เป็นรูปปกติ tu พบบ่อยในภาคใต้และบางส่วนของภาคเหนือและตะวันออกเฉียงเหนือ และ a gente มักแทน nós คำศัพท์ก็เปลี่ยน: mandioca, macaxeira, aipim ข้อผิดพลาดที่พบบ่อยคือบอกว่ารูปท้องถิ่นหนึ่งผิด หรือลอกมาใช้ในงานเขียนทางการ ตัวอย่าง: \"No Sul muita gente diz tu, mas no resto do país se diz você.\" \"No Nordeste, muita gente chama a mandioca de macaxeira.\" \"O sotaque dos cariocas é bem diferente do sotaque dos gaúchos.\""
+ },
+ "polidez-indireta": {
+  "t": "Polidez indireta: poderia, será que",
+  "x": "ความสุภาพทางอ้อมทำให้คำขอและการปฏิเสธนุ่มนวลด้วย conditional, imperfect subjunctive หรือคำถามทางอ้อม สูตร: poderia / saberia / gostaria de + infinitive หรือ será que + อนุประโยค ข้อผิดพลาดที่พบบ่อยคือใช้ present เปล่าๆ หรือ imperative กับคนแปลกหน้า ซึ่งฟังห้วน ตัวอย่าง: \"Você poderia me ajudar com este relatório?\" \"Será que você poderia me emprestar o carro hoje?\" \"Eu agradeceria muito se você pudesse enviar o arquivo hoje.\""
+ },
+ "colocacoes-verbos-leves": {
+  "t": "Colocações e verbos leves: tomar uma decisão",
+  "x": "Light verb รวมกับคำนามเป็นคำปรากฏร่วมตายตัว และคำนามแต่ละคำเลือกกริยาของตัวเอง สูตร: tomar + decisão, banho; fazer + pergunta, pausa; levar + susto; prestar + atenção; dar + palestra ข้อผิดพลาดที่พบบ่อยคือลอกกริยาภาษาอังกฤษ เช่น พูดว่า fazer กับ decisão ตัวอย่าง: \"Ele tomou uma decisão difícil ontem à noite.\" \"A aluna fez uma pergunta ao professor.\" \"Os meninos tomaram um banho de mar ao amanhecer.\""
+ },
+ "aposto-parentetico": {
+  "t": "Aposto e orações parentéticas",
+  "x": "Apposition หรืออนุประโยคแทรกเพิ่มข้อมูลพิเศษ และคั่นด้วยจุลภาคทั้งสองข้าง ประโยคหลักต้องยังอ่านรู้เรื่องเมื่อไม่มีส่วนนี้ สูตร: คำนาม, appositive หรืออนุประโยค que, กริยา ข้อผิดพลาดที่พบบ่อยคือใช้จุลภาคเพียงตัวเดียว หรือใส่จุลภาครอบอนุประโยคจำกัดความ ตัวอย่าง: \"Maria, a diretora, chegou cedo.\" \"Meu irmão, que mora em Curitiba, visita a gente no Natal.\" \"Belo Horizonte, a capital de Minas Gerais, fica nas montanhas.\""
+ },
+ "numeros-romanos-grandes": {
+  "t": "Algarismos romanos e números grandes",
+  "x": "เลขโรมันอ่านเป็นเลขลำดับที่จนถึง X (กษัตริย์ สันตะปาปา ศตวรรษ) และอ่านเป็นเลขนับตั้งแต่ XI ขึ้นไป: \"Dom Pedro II\" คือ 'segundo', \"século V\" คือ 'quinto' แต่ \"século XXI\" คือ 'vinte e um' เลขใหญ่ใช้จุด และ \"milhão\" หรือ \"bilhão\" ต้องมี \"de\" ก่อนคำนาม สูตร: เลขนับ + milhões/bilhões + de + คำนาม ข้อผิดพลาดที่พบบ่อย: อ่าน \"Pedro II\" เป็น 'dois' หรือตัด \"de\" ใน \"dois milhões de pessoas\" ตัวอย่าง: \"O século XXI começou em 2001.\""
+ },
+ "posicionamento-hedging": {
+  "t": "Atenuação: ao que tudo indica, talvez",
+  "x": "หากต้องการแสดงความเห็นอย่างระมัดระวัง ให้ใช้วลีลดความหนักแน่นตายตัวและแบบ (mood) ที่ถูกต้อง: \"Ao que tudo indica, a economia vai melhorar\" หรือ \"Ao que parece, ele já saiu\" สำนวนแสดงความสงสัย เช่น \"talvez\" และ \"é possível que\" ต้องใช้ subjunctive สูตร: talvez / é possível que + subjunctive; ao que tudo indica + indicative ข้อผิดพลาดที่พบบ่อย: ใช้ indicative หลัง \"talvez\" หรือทำให้กริยาเป็นพหูพจน์ใน \"ao que tudo indica\" ตัวอย่าง: \"Talvez ele venha à reunião amanhã.\""
+ },
+ "carta-formal": {
+  "t": "Carta formal e e-mail profissional",
+  "x": "จดหมายทางการเปิดด้วย \"Prezado senhor,\" หรือ \"Prezada senhora,\" ระบุวัตถุประสงค์ด้วย \"Venho informar que...\" หรือ \"Escrevo para confirmar...\" และปิดด้วย \"Atenciosamente,\" คำขอใช้ subjunctive หลัง \"solicito que\" และ \"peço que\": \"Solicito que o senhor envie o documento.\" สูตร: solicito / peço que + subjunctive ข้อผิดพลาดที่พบบ่อย: ใช้ indicative (\"peço que envia\") หรือ \"você\" แบบไม่เป็นทางการกับ \"pra\" ตัวอย่าง: \"Agradeço a atenção dispensada ao meu pedido.\""
+ },
+ "estilo-jornalistico": {
+  "t": "Estilo jornalístico: segundo fontes",
+  "x": "ภาษาโปรตุเกสในข่าวระบุที่มาของข้อมูลด้วย \"segundo\", \"de acordo com\" และ \"fontes ligadas ao caso\" และใช้ conditional กับข้อเท็จจริงที่ยังไม่ยืนยัน: \"O ministro teria deixado o cargo.\" สูตร: segundo / de acordo com + แหล่งข่าว และ teria + participle สำหรับข่าวที่ยังไม่ตรวจสอบ คำพูดที่รายงานตามหลัง \"afirmou que\" ข้อผิดพลาดที่พบบ่อย: ระบุข้อเท็จจริงที่ยังไม่ยืนยันด้วย indicative หรือเขียน \"de acordo a\" ตัวอย่าง: \"Segundo fontes do governo, o acordo está próximo.\""
+ },
+ "subj-custe-o-que-custar": {
+  "t": "Subjuntivo fixo: custe o que custar",
+  "x": "สำนวนตายตัวบางอย่างซ้ำกริยาใน subjunctive เพื่อบอกว่า 'ไม่ว่าอะไรก็ตาม': \"Custe o que custar, vou terminar o curso.\" รูปแบบคือ imperative-subjunctive + \"o que\" + future subjunctive ของกริยาเดียวกัน: \"Aconteça o que acontecer\", \"Haja o que houver\", \"Doa a quem doer\" ข้อผิดพลาดที่พบบ่อย: ใช้ present indicative (\"custe o que custa\") หรือเปลี่ยนกริยาในส่วนที่สอง ตัวอย่าง: \"Seja quem for, ninguém entra sem convite.\""
+ },
+ "subj-reduplicado": {
+  "t": "Subjuntivo reduplicado: faça chuva ou faça sol",
+  "x": "หากต้องการพูดว่า 'ไม่ว่าจะ...หรือไม่' ให้ซ้ำ present subjunctive ทั้งสองข้างของ \"ou\" หรือ \"quer... quer\": \"Faça chuva ou faça sol, o jogo acontece.\" สูตร: subjunctive + ou (não) + subjunctive ตัวเดิม หรือ \"quer\" + subjunctive, \"quer\" + subjunctive ข้อผิดพลาดที่พบบ่อย: ใช้ indicative (\"faz chuva ou faz sol\") หรือใช้ \"e\" แทน \"ou\" ตัวอย่าง: \"Quer chova, quer faça sol, a festa será ao ar livre.\" และ \"Gostem ou não, os alunos farão a prova.\""
+ },
+ "gerundio-complemento": {
+  "t": "Gerúndio ligado ao objeto: vi o menino brincando",
+  "x": "หลังกริยาการรับรู้ (ver, ouvir, encontrar, flagrar) gerund ตามหลังกรรมได้ เพื่อบอกว่าคนนั้นกำลังทำอะไรอยู่ในขณะนั้น: \"Vi o menino brincando no jardim.\" สูตร: กริยาการรับรู้ + กรรม + gerund gerund อธิบายกรรม ไม่ใช่ผู้พูด ข้อผิดพลาดที่พบบ่อย: ใช้กริยาที่ผัน (\"vi o menino brincou\") หรือ participle (\"brincado\") ตัวอย่าง: \"Ouvi a vizinha cantando uma canção antiga.\" และ \"Encontrei meu irmão dormindo no sofá.\""
+ },
+ "posposicao-sujeito": {
+  "t": "Posposição do sujeito e foco",
+  "x": "ในการเล่าเรื่อง ประธานอาจตามหลังกริยาเพื่อเน้นข้อมูลใหม่: \"Chegou o momento de decidir.\" พบบ่อยกับกริยาแสดงการมาถึง การปรากฏ และการมีอยู่ (chegar, surgir, entrar, nascer, passar) กริยายังสอดคล้องกับประธาน แม้ประธานจะอยู่หลัง: \"Surgiram novas dúvidas.\" สูตร: กริยา + ประธาน โดยคงความสอดคล้องไว้ ข้อผิดพลาดที่พบบ่อย: ปล่อยกริยาเป็นเอกพจน์หน้าประธานพหูพจน์ (\"Surgiu novas dúvidas\") ตัวอย่าง: \"Entraram na sala dois homens de terno.\""
+ },
+ "elipse-zeugma": {
+  "t": "Elipse e zeugma",
+  "x": "Ellipsis และ zeugma ละกริยาหรือคำที่กล่าวไปแล้ว และจุลภาคบอกช่องว่าง: \"Ele pediu um café; ela, um chá.\" สูตร: อนุประโยคแรกสมบูรณ์; อนุประโยคที่สอง = ประธาน + จุลภาค + ส่วนเติมเต็มใหม่ คำที่ละไว้ยังกำหนดความสอดคล้อง ดังนั้นคำนำหน้านามและคำคุณศัพท์ต้องเข้ากัน: \"Ana comprou o vestido verde; Paula, a saia verde.\" ข้อผิดพลาดที่พบบ่อย: ซ้ำกริยา หรือลืมจุลภาค ตัวอย่าง: \"Eu sou de Minas; ela, da Bahia.\""
+ },
+ "figuras-linguagem": {
+  "t": "Metáfora, metonímia e figuras de linguagem",
+  "x": "Figure of speech ใช้คำเกินความหมายตามตัวอักษร Metaphor เทียบสองสิ่งว่าเป็นสิ่งเดียวกัน: \"O tempo é um rio que nunca volta.\" Metonymy แทนชื่อด้วยสิ่งที่เกี่ยวข้อง (ผู้เขียนแทนผลงาน สถานที่แทนคน): \"Li Machado de Assis o verão inteiro.\" Personification ให้สิ่งของทำสิ่งที่คนทำ: \"O vento sussurrava.\" ความสอดคล้องตามคำนามตามตัวอักษร: \"O Palácio do Planalto anunciou novas medidas.\" ข้อผิดพลาดที่พบบ่อย: ตีความตามตัวอักษร หรือให้กริยาสอดคล้องกับคนที่อยู่เบื้องหลังสถานที่"
  }
 }

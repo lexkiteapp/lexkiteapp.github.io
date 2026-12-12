@@ -678,5 +678,245 @@
  "ao-inves-de": {
   "t": "Em vez de, ao invés de",
   "x": "\"em vez de\" значит «вместо»: \"em vez de sair\". \"Ao invés de\" значит «наоборот, в противоположность» и более формально, хотя многие используют его как «вместо». Оба берут инфинитив. \"Preferir ... a ...\" сравнивает. Примеры: \"Ele estudou em vez de sair.\", \"Ela prefere café a chá.\""
+ },
+ "mais-que-perfeito-simples": {
+  "t": "Простой плюсквамперфект (fora, dissera)",
+  "x": "Простой плюсквамперфект — литературная однословная форма со значением 'сделал раньше'. Формула: 3 л. мн. ч. претерита без -ram + -ra: \"falara\", \"vendera\", \"partira\". Неправильные: \"fora\", \"dissera\", \"fizera\", \"pusera\". Событие предшествует другому прошлому моменту: \"A professora já saíra quando cheguei.\" Ошибка: путать с имперфектом сослагательного (\"fosse\") или использовать в речи, где обычно \"tinha saído\". Ещё пример: \"O trem já partira quando chegamos.\""
+ },
+ "futuro-subj-composto": {
+  "t": "Составное будущее сослагательного (tiver feito)",
+  "x": "Составное будущее сослагательного образуется из tiver (tiver, tivermos, tiverem) + причастие после quando, assim que или se. Оно означает, что действие завершится до другого будущего: \"Quando você tiver terminado o relatório, fale com o chefe.\" Ошибка: использовать tenha или индикатив tem вместо tiver. Ещё пример: \"Assim que eles tiverem chegado, começaremos a reunião.\" Причастие не изменяется: \"Quando eu tiver visto o resultado, ligarei para você.\""
+ },
+ "seja-qual-for": {
+  "t": "Seja qual for, quem quer que, onde quer que",
+  "x": "Seja qual for, quem quer que, onde quer que и o que quer que выражают 'какой бы ни, кто бы ни, где бы ни' с сослагательным. Формула: seja qual for + существительное (мн.: sejam quais forem); quem, onde, o que quer que + presente do subjuntivo. Пример: \"Seja qual for o resultado, aceitaremos a decisão.\" и \"Onde quer que você esteja, lembre-se de nós.\" Ошибка: индикатив после quer que или for в ед. числе при мн. существительном. Ещё: \"Sejam quais forem as razões, ele deve pedir desculpas.\""
+ },
+ "por-mais-que": {
+  "t": "Por mais que / por menos que + сослагательное",
+  "x": "Por mais que и por menos que значат 'сколько бы ни' и требуют сослагательного, потому что результат не меняется несмотря на усилия. Формула: por mais que + subjuntivo; por mais + прилагательное + que + subjuntivo. Пример: \"Por mais que eu estude, não entendo essa regra.\" и \"Por mais difícil que seja, vamos terminar o projeto.\" Ошибка: глагол в индикативе вместо сослагательного. Ещё: \"Por mais que o preço suba, continuarei comprando aqui.\""
+ },
+ "conquanto-posto-que": {
+  "t": "Conquanto, posto que, bem que (уступительные)",
+  "x": "Conquanto, posto que и bem que — формальные уступительные союзы со значением 'хотя'; в тщательной письменной речи требуют сослагательного. Формула: conquanto + subjuntivo, затем главная часть в индикативе. Пример: \"Conquanto o preço seja alto, o produto é excelente.\" и \"Posto que ele tenha pouco tempo, aceitou o desafio.\" Ошибка: индикатив после conquanto или понимание posto que как 'так как', когда сослагательное значит 'хотя'. Ещё: \"Conquanto a proposta pareça interessante, não podemos aceitá-la.\""
+ },
+ "como-se-subj": {
+  "t": "Como se + имперфект сослагательного",
+  "x": "Como se значит 'как будто' и требует imperfeito do subjuntivo (-sse) для нереальной ситуации в настоящем или прошлом; для нереального прошлого также tivesse + причастие. Формула: como se + fosse, tivesse, soubesse. Пример: \"Ele me trata como se eu fosse uma criança.\" Ошибка: индикатив после como se, который подаёт ситуацию как реальную. Ещё: \"Ele sorri como se nada tivesse acontecido.\" Или: \"Ela passou por mim como se não me visse.\""
+ },
+ "talvez-oxala": {
+  "t": "Talvez, oxalá, tomara que + сослагательное",
+  "x": "Talvez, oxalá и tomara que выражают сомнение или надежду и требуют сослагательного. Формула: talvez + subjuntivo; oxalá + subjuntivo; tomara que + subjuntivo. Пример: \"Talvez ela tenha razão neste caso.\" и \"Tomara que você passe no concurso.\" Ошибка: индикатив после oxalá или tomara que. Для надежды на будущее — presente do subjuntivo, для прошлого — tenha + причастие: \"Talvez eles tenham visto o aviso.\" Ещё: \"Oxalá todos estejam bem de saúde.\""
+ },
+ "nao-porque-subj": {
+  "t": "Não porque + сослагательное (отрицаемая причина)",
+  "x": "Não porque + subjuntivo отрицает предполагаемую причину, а mas porque + индикатив называет настоящую. Формула: não porque + imperfeito do subjuntivo, mas porque + индикатив. Пример: \"Ele saiu, não porque estivesse irritado, mas porque tinha pressa.\" Сослагательное показывает, что причина отвергается, а не утверждается. Ошибка: индикатив в отрицаемой части или пропуск mas. Ещё: \"Aceitei o convite, não porque quisesse ir à festa, mas por educação.\" Или: \"Moramos aqui, não porque gostássemos do bairro, mas porque o aluguel é barato.\""
+ },
+ "sem-que-a-menos-que": {
+  "t": "Sem que, a menos que, a não ser que (условия)",
+  "x": "Sem que, a menos que и a não ser que всегда требуют сослагательного. Sem que нужно разное подлежащее в каждой части; при одном подлежащем используйте sem + инфинитив. Формула: союз + subjuntivo. Пример: \"Ela entrou na sala sem que os alunos percebessem.\" и \"Vamos ao parque, a não ser que chova amanhã.\" Ошибка: индикатив или sem que при одном подлежащем. Ещё: \"Eu pagarei a conta, a menos que você queira pagar.\""
+ },
+ "nao-fosse": {
+  "t": "Não fosse / não fossem (se não fosse por)",
+  "x": "Não fosse и não fossem значат 'если бы не' и задают нереальное условие в прошлом; далее идёт условное или teria + причастие. Формула: não fosse + ед. сущ., não fossem + мн. сущ., затем teria + причастие. Пример: \"Não fosse a chuva, teríamos ido à praia.\" Ошибка: fosse в ед. числе при мн. существительном. Ещё: \"Não fossem os bombeiros, a casa teria queimado inteira.\" Также: \"Se não fosse a professora, eu teria desistido do curso.\" Без помощи результат в прошлом отменяется."
+ },
+ "condicional-mista": {
+  "t": "Смешанное условное (tivesse + условное)",
+  "x": "Смешанное условное связывает нереальную причину в прошлом с результатом в настоящем. Формула: se + \"tivesse\" + причастие (причина в прошлом), затем condicional (результат в настоящем). Ошибка: настоящее или будущее после se либо условное внутри придаточной с se. Примеры: \"Se eu tivesse estudado medicina, hoje seria médico.\" \"Se ela tivesse aceitado o emprego, hoje moraria em Curitiba.\" \"Se vocês tivessem vendido o carro, hoje andariam de ônibus.\" Придаточная с se смотрит назад, главная — как было бы сейчас."
+ },
+ "caso-contrario": {
+  "t": "Caso contrário, do contrário, senão (иначе)",
+  "x": "\"Caso contrário\", \"do contrário\" и \"senão\" значат 'иначе' и называют последствие, если первое условие не выполнено. Формула: команда или утверждение + ; caso contrário, + результат (после \"senão\" запятая перед результатом не нужна). Ошибка: писать se não в два слова, что значит 'если не', или использовать ao contrário, что значит 'наоборот'. Примеры: \"Chegue cedo; caso contrário, perderá a vaga.\" \"Saia agora; do contrário, você vai perder o ônibus.\" \"Estude hoje, senão você vai ser reprovado.\" Используйте в предупреждениях, правилах и советах."
+ },
+ "passiva-agente-formal": {
+  "t": "Аналитический пассив с деятелем (por)",
+  "x": "Аналитический пассив сообщает, кто что сделал: подлежащее + ser (во времени активного глагола) + причастие + por + деятель. Причастие согласуется с подлежащим, а por сливается с артиклем: pelo, pela, pelos, pelas. Ошибка: оставлять причастие неизменным или ставить de или com перед деятелем. Примеры: \"A lei foi aprovada pelo Congresso na terça-feira.\" \"Os relatórios foram publicados pela comissão.\" \"A ponte será inaugurada pelo prefeito no sábado.\" Типичен для новостей, отчётов и официальных текстов."
+ },
+ "passiva-ficar-ir": {
+  "t": "Пассив результата с ficar, ir и vir",
+  "x": "Ficar, vir и ir с причастием показывают результаты и процессы. Ficar + причастие — устойчивый результат: \"A cidade ficou destruída.\" Vir + причастие — что сопровождает предмет: \"O produto vem acompanhado de um manual.\" Ir или vir + sendo + причастие — постепенный процесс: \"Os problemas vão sendo resolvidos aos poucos.\" Причастие согласуется с подлежащим. Ошибка: забыть согласование, как в \"As ruas ficaram alagadas\", где alagadas — ж. р. мн. ч."
+ },
+ "se-indeterminacao": {
+  "t": "Se при неопределённом подлежащем (precisa-se de)",
+  "x": "С глаголами, требующими предлога, неопределённое подлежащее выражается глаголом в 3 л. ед. ч. + se: глагол + se + предлог + существительное. Существительное после предлога — не подлежащее, поэтому глагол не ставится во мн. число. Ошибка: глагол во мн. числе из-за мн. существительного. Примеры: \"Precisa-se de motoristas com experiência.\" \"Trata-se de um problema sério.\" \"Neste hospital, cuida-se de pessoas doentes com carinho.\" Этот стиль характерен для объявлений и формальных текстов."
+ },
+ "gerundio-adverbial": {
+  "t": "Адвербиальный герундий (Chegando em casa, ...)",
+  "x": "Герундиальный оборот (глагол + -ndo) в начале предложения указывает время, причину или способ и обычно имеет то же подлежащее, что и главная часть. Формула: герундий + дополнение, + главная часть. Ошибка: инфинитив вместо герундия в начале или герундий с другим подлежащим. Примеры: \"Chegando em casa, liguei para minha mãe.\" \"Sabendo da notícia, ela começou a chorar.\" \"Não conhecendo o caminho, o turista pediu ajuda.\" После герундиального оборота ставится запятая."
+ },
+ "participio-absoluto": {
+  "t": "Абсолютная конструкция с причастием",
+  "x": "Абсолютный причастный оборот отмечает завершённое событие до главного действия: причастие + существительное, + главная часть. Причастие согласуется в роде и числе со следующим за ним существительным, у оборота своё подлежащее. Ошибка: оставить причастие в м. р. ед. ч. Соответствует 'после того как произошло X'. Примеры: \"Terminada a reunião, todos foram almoçar.\" \"Feitas as contas, restou pouco dinheiro.\" \"Dado o sinal, os corredores partiram.\" Формальная конструкция, типична для письменного повествования."
+ },
+ "reduzidas-infinitivo": {
+  "t": "Сокращённые инфинитивные обороты (ao, por, sem)",
+  "x": "Сокращённые инфинитивные обороты сокращают придаточные: ao + инфинитив значит 'когда, делая' (время), por + инфинитив даёт причину, sem + инфинитив — 'без'. Формула: предлог + инфинитив, + главная часть. Ошибка: por для времени или добавление não после sem. Примеры: \"Ao sair de casa, lembrei que tinha esquecido a chave.\" \"Ela foi elogiada por ter chegado antes de todos.\" \"Saímos do cinema sem fazer barulho.\" При другом подлежащем инфинитив спрягается: \"Ao chegarem, os convidados sorriram.\""
+ },
+ "relativo-cujo": {
+  "t": "Cujo, cuja, cujos, cujas (чей)",
+  "x": "Cujo значит 'чей, которого' и связывает владельца с принадлежащим. Оно согласуется в роде и числе с принадлежащим (существительным сразу после него), а не с владельцем: cujo, cuja, cujos, cujas. После него артикль не ставится. Ошибка: согласовывать с владельцем или ставить артикль после cujo. Примеры: \"O autor cujo livro li ganhou um prêmio.\" \"Conheço uma mulher cuja filha é cantora.\" \"A casa cujas janelas são azuis fica na esquina.\" В формальной речи заменяет de quem или do qual."
+ },
+ "relativo-sem-antecedente": {
+  "t": "Tudo o que, quem, o que, aquilo que (всё, кто)",
+  "x": "Некоторые относительные местоимения стоят без существительного перед ними. \"Tudo o que\", \"aquilo que\" и \"o que\" относятся к вещам, а \"quem\" — к людям; \"quem\" требует глагол в единственном числе. Формула: tudo o que / aquilo que / o que / quem + глагол. Ошибка: quem для вещей или o que для людей. Примеры: \"Tudo o que ele disse era verdade.\" \"Quem estuda com atenção aprende mais.\" \"Não entendi aquilo que você explicou.\" Эти формы позволяют говорить о вещах и людях вообще."
+ },
+ "relativo-o-qual": {
+  "t": "O qual, a qual, os quais, as quais (который)",
+  "x": "Формальные относительные \"o qual\", \"a qual\", \"os quais\" и \"as quais\" согласуются в роде и числе с существительным, которое заменяют. Формула: предлог + форма с артиклем + существительное; полезны после предлогов и в длинных предложениях, чтобы избежать двусмысленности: \"A empresa para a qual trabalho abriu vagas.\" Ошибка: неверный род или число, например м. форма при ж. существительном. Ещё пример: \"Os amigos com os quais viajei são cariocas.\""
+ },
+ "proclise-atrativas": {
+  "t": "Проклиза после слов-аттракторов",
+  "x": "После слов-аттракторов, таких как não, nunca, ninguém, que, já, ainda, embora и se (союз), клитик стоит перед глаголом. Формула: аттрактор + местоимение + глагол: \"Ninguém me avisou do problema.\" Частая ошибка — ставить местоимение после глагола в этих случаях. Ещё примеры: \"Eu não me esqueci do prazo.\" и \"Embora ele se esforce, os resultados demoram.\" Также после \"que\": \"O livro que me emprestaram é ótimo.\""
+ },
+ "colocacao-pronome-formal": {
+  "t": "Энклиза и местоимение в формальном письме",
+  "x": "В формальном письме клитик следует за глаголом через дефис (энклиза), когда ничто его не притягивает: в начале предложения, с инфинитивами, герундиями и утвердительным императивом. Формула: глагол-местоимение, как в \"Entregaram-nos os documentos.\" и \"Trata-se de um erro grave.\" Инфинитив теряет r перед lo, la, los, las: \"É preciso recebê-los.\" Ошибка: начинать формальное предложение с местоимения. Также: \"Comunico-lhes que o prazo foi prorrogado.\""
+ },
+ "perifrases-aspectuais": {
+  "t": "Аспектуальные перифразы",
+  "x": "Аспектуальные перифразы соединяют вспомогательный глагол с инфинитивом или герундием, показывая фазу действия. \"Acabar de\" + инфинитив — 'только что закончил'; \"viver\" + герундий — 'постоянно делает'; \"deixar de\" + инфинитив — 'перестал'; \"voltar a\" + инфинитив — 'снова сделал'. Примеры: \"Acabei de ler o relatório.\" и \"Ela deixou de fumar.\" Ошибка: пропускать связующий предлог или брать не тот. Также: \"Os preços vêm subindo desde janeiro.\""
+ },
+ "concordancia-verbal-avancada": {
+  "t": "Согласование глагола: mais de um, haver",
+  "x": "Глагол согласуется с подлежащим, но некоторые выражения коварны. \"Mais de um\" требует единственного числа: \"Mais de um aluno desistiu.\" Безличные haver и fazer (о времени) остаются в ед. числе: \"Houve problemas.\" и \"Faz dois anos.\" В \"Somos nós que fazemos\" глагол согласуется с местоимением, а \"Bastam dois ovos\" — с существительным во мн. числе. Ошибка: houveram или fazem о времени. Также: \"Nenhum dos candidatos entregou a prova.\""
+ },
+ "concordancia-nominal-avancada": {
+  "t": "Согласование имён: meio, anexo, mesmo",
+  "x": "Прилагательные согласуются с существительным, но некоторые слова особые. \"Meio\" как наречие неизменяемо: \"Ela está meio cansada.\" \"Anexo\", \"mesmo\", \"bastante\" как прилагательное и \"quite\" согласуются с существительным: \"Seguem anexos os documentos.\" и \"Elas mesmas decidiram.\" С артиклем \"proibida\" согласуется: \"É proibida a entrada.\" Ошибка: писать meia cansada или оставлять anexo в ед. числе. Также: \"As alunas ficaram bastante cansadas.\""
+ },
+ "regencia-verbal": {
+  "t": "Глагольное управление: assistir a, aspirar a",
+  "x": "Некоторые глаголы меняют значение с предлогом. \"Assistir a\" значит 'смотреть': \"Assisti ao filme ontem à noite.\" \"Aspirar a\" — 'стремиться к', а \"aspirar\" + прямое дополнение — 'вдыхать': \"Ele aspira o ar puro.\" \"Preferir\" требует a, а не que: \"Prefiro chá a café.\" Формула: глагол + предлог + дополнение. Ошибка: пропуск нужного предлога, как с obedecer и agradecer. Также: \"Todos devem obedecer às regras.\""
+ },
+ "regencia-nominal": {
+  "t": "Именное управление: aversão a, ansioso por",
+  "x": "Существительные и прилагательные тоже требуют определённых предлогов. Формула: существительное или прилагательное + предлог + дополнение. \"Aversão\" требует a: \"Tenho aversão a multidões.\" \"Ansioso\" требует por, \"capaz\" — de, а \"grato\" — a перед лицом: \"Estou ansioso por notícias.\" и \"Ele é capaz de resolver tudo.\" Ошибка: выбирать предлог по аналогии с английским или похожим словом. Также: \"Ela é responsável pela equipe.\""
+ },
+ "crase-locucoes": {
+  "t": "Краза в оборотах и особых случаях",
+  "x": "Краза (à, às) соединяет предлог a с артиклем a или as. Она встречается и в женских наречных оборотах: \"à noite\", \"à vista\", \"às pressas\". Краза не ставится перед словами мужского рода, глаголами и в оборотах вроде \"a pé\" и \"a partir de\". Примеры: \"Ela saiu às pressas.\" и \"Fomos a pé.\" Ошибка: ставить кразу перед существительным мужского рода или инфинитивом. Также: \"Vire à direita no semáforo.\" Никогда не ставьте кразу перед глаголами."
+ },
+ "conectivos-adversativos": {
+  "t": "Contudo, entretanto, todavia, no entanto (однако)",
+  "x": "Contudo, todavia, entretanto, no entanto и porém выражают противопоставление и являются формальными заменами mas. Формула: часть + точка с запятой или точка + союз + запятая + часть: \"O plano é bom; contudo, custa caro.\" Они могут стоять и внутри предложения между запятыми: \"O diretor, entretanto, aceitou.\" или \"No entanto, o preço subiu.\" Ошибка: использовать portanto, выражающее вывод, для противопоставления. Также: \"Estudei muito; todavia, não passei.\""
+ },
+ "conectivos-aditivos-conclusivos": {
+  "t": "Ademais, outrossim, portanto, logo (к тому же, итак)",
+  "x": "\"Ademais\" и \"outrossim\" добавляют ещё один довод; \"portanto\" и \"logo\" вводят вывод. Формула: часть + точка с запятой + союз + запятая + часть. Частая ошибка — использовать \"portanto\" для противопоставления или пропускать запятую после союза; для противопоставления нужны \"porém\" или \"contudo\". Примеры: \"O custo é alto; ademais, o prazo é curto.\" \"Não há provas; logo, ele será absolvido.\" \"É preciso votar o orçamento; outrossim, convém revisar as metas.\" Эти связки принадлежат формальному письму."
+ },
+ "se-reflexivo-valores": {
+  "t": "Значения se: возвратное, взаимное, неотъемлемое",
+  "x": "Местоимение \"se\" имеет несколько значений. Возвратное: подлежащее действует на себя, \"Ela se queixou do barulho.\" Взаимное: подлежащее во мн. числе, каждый действует на другого, \"Eles se abraçaram.\" Неотъемлемое: глаголы вроде queixar-se и arrepender-se всегда берут местоимение. Формула: подлежащее + me/te/se/nos/vos/se + глагол, по лицу подлежащего. Ошибка: пропускать местоимение или использовать вместо него lhe. Ещё пример: \"Nós nos arrependemos da decisão.\""
+ },
+ "futuro-pret-conjectura": {
+  "t": "Условное наклонение как догадка о прошлом",
+  "x": "Условное наклонение может выражать догадку о прошлом, как у рассказчика: \"Seriam umas dez horas quando ele chegou.\" Формула: condicional от ser, ter или haver + приблизительное количество (umas, uns, cerca de). Говорящий оценивает, а не утверждает факт, что типично для литературного стиля. Ошибка: будущее время для догадки о прошлом: Serão dez horas — догадка о настоящем. Другие примеры: \"O carro custaria uns trinta mil reais na época.\" \"O professor teria uns sessenta anos.\""
+ },
+ "futuro-pret-noticia": {
+  "t": "Условное наклонение в новостях",
+  "x": "В журналистике condicional помечает факт как неподтверждённый. Формула: teria/teriam + причастие, часто с \"segundo\" и источником. \"O ministro teria renunciado ontem, segundo a imprensa.\" значит, что об этом сообщили, но не проверили. Ошибка: использовать его для подтверждённых фактов, где верно простое прошедшее (renunciou). Другие примеры: \"Dez pessoas teriam ficado feridas no acidente.\" \"O governo teria adotado novas medidas, mas ainda não confirmou.\""
+ },
+ "mesoclise": {
+  "t": "Мезоклиза будущего: far-se-á, dir-lhe-ei",
+  "x": "Мезоклиза помещает местоимение внутрь формы будущего или условного в формальном и литературном португальском. Формула: инфинитив + дефис + местоимение + дефис + окончание (-ei, -á, -emos, -ão). Пример: dizer + lhe + ei даёт \"Dir-lhe-ei a verdade amanhã.\" Ошибка: ставить местоимение после глагола, как в direi-lhe, что норма не допускает. Ещё примеры: \"Far-se-á justiça.\" \"Realizar-se-á a cerimônia na próxima sexta-feira.\" После отрицаний или que — \"não lhe direi\"."
+ },
+ "infinitivo-flexionado-estilo": {
+  "t": "Спрягаемый инфинитив или нет: выбор стиля",
+  "x": "Спрягаемый инфинитив принимает личные окончания (-es, -mos, -em) и используется, когда у инфинитива своё подлежащее, отличное от главного глагола: \"É importante nós sairmos cedo.\" Формула: предлог или безличное выражение + подлежащее + инфинитив + окончание. Он добавляет ясность и ритм. Ошибка: оставлять инфинитив без окончания при выраженном мн. подлежащем, как в eles chegar. Ещё примеры: \"Eu disse para eles chegarem cedo.\" \"Basta eles quererem para tudo mudar.\""
+ },
+ "subj-imperfeito-polidez": {
+  "t": "Имперфект сослагательного в вежливых просьбах",
+  "x": "Для очень вежливой просьбы используйте gostaria que, queria que или seria bom que с imperfeito do subjuntivo, а не с настоящим: \"Gostaria que o senhor me recebesse amanhã.\" Формула: gostaria/queria que + imperfeito do subjuntivo (от формы претерита eles: falaram, falassem). Смягчает тон в формальных ситуациях. Ошибка: индикатив после que, как в queria que você pode. Примеры: \"Queria que você enviasse o relatório até sexta.\" \"Gostaria que as senhoras deixassem os documentos aqui.\""
+ },
+ "subj-futuro-normas": {
+  "t": "Будущее сослагательного в законах и правилах",
+  "x": "Законы и правила используют futuro do subjuntivo после quem, se, quando или que, а в результате — будущее индикатива: \"Quem infringir a norma será punido.\" Формула: quem/se/quando + futuro do subjuntivo, затем futuro do indicativo (será, pagará). Ошибка: настоящее или имперфект в условии, как Quem infringe или Quem infringisse. Другие примеры: \"Se o candidato faltar à prova, será eliminado.\" \"Quem exceder o limite de velocidade pagará multa.\""
+ },
+ "inversao-enfatica": {
+  "t": "Эмфатическая инверсия: raras vezes se viu",
+  "x": "Эмфатическая инверсия выносит вперёд отрицательное или ограничительное обстоятельство (nunca, jamais, raras vezes, só depois) и ставит глагол перед подлежащим. Формула: обстоятельство + глагол + подлежащее. Местоимение se остаётся перед глаголом. Ошибка: сохранять обычный порядок подлежащее-глагол после вынесенного обстоятельства, теряя выразительность. В письме звучит литературно и сильно. Примеры: \"Raras vezes se viu tamanha coragem.\" \"Só depois da meia-noite chegaram os convidados.\" \"Tão grande foi a emoção que ninguém falou.\""
+ },
+ "pseudoclivada": {
+  "t": "Псевдорасщепление: o que ... é ...",
+  "x": "Псевдорасщеплённое предложение строится из двух частей и ставит главную информацию в конец. Формула: o que + часть + ser + фокус. \"O que me preocupa é o prazo.\" Фокус может вводиться и через quem или onde. Ошибка: пропуск ser, как в O que me preocupa o prazo. Если глагол перед ser требует предлога, он возвращается перед фокусом. Примеры: \"Quem ganhou o prêmio foi minha irmã.\" \"O que a gente precisa é de mais tempo.\""
+ },
+ "nominalizacao": {
+  "t": "Номинализация: глагол или прилагательное в имя",
+  "x": "Номинализация превращает глагол или прилагательное в существительное, и текст становится плотнее и безличнее. Формула: артикль + существительное (-ção, -mento, -dade) + de + дополнение. Ошибка: оставлять глагол или прилагательное после артикля вместо существительного. Примеры: \"A aprovação da lei dividiu o país.\" \"A construção do prédio durou dois anos.\" \"A simplicidade do projeto surpreendeu todos os professores.\" Используйте в новостях и отчётах, чтобы заменить целую часть одним именным оборотом."
+ },
+ "formacao-palavras-erudita": {
+  "t": "Книжные суффиксы: -dade, -mento, -ção, -ismo",
+  "x": "Книжные суффиксы образуют отвлечённые существительные от корней: -dade для качества, -mento для результата, -ção для действия, -ismo для учения. Формула: корень + суффикс с небольшими орфографическими изменениями. Ошибка: после артикля ставить прилагательное вместо существительного или выдумывать несуществующий суффикс. Примеры: \"A liberdade exige responsabilidade.\" \"O crescimento da economia surpreendeu os analistas.\" \"A dedicação do aluno impressionou o professor.\""
+ },
+ "diminutivos-aumentativos": {
+  "t": "Уменьшительные и увеличительные: -inho, -zinho, -ão",
+  "x": "Уменьшительные (-inho, -zinho) показывают малость или ласку, а увеличительные (-ão) — большой размер или усиление. Формула: существительное без конечной гласной + -inho; -zinho добавляется к словам на ударную гласную, носовую или согласную (pão, pãozinho; flor, florzinha). Ошибка: неверное написание, например berçinho вместо bercinho. Примеры: \"Moramos numa casinha ao lado do riacho.\" \"Comi um pãozinho quentinho com manteiga.\" \"Na fazenda havia um casarão enorme com vinte quartos.\""
+ },
+ "superlativo-sintetico": {
+  "t": "Синтетический превосходный: belíssimo, fidelíssimo",
+  "x": "Синтетическая превосходная степень добавляет -íssimo к прилагательному и согласуется в роде и числе. Формула: прилагательное без конечной гласной + -íssimo (belo, belíssima); некоторые корни неправильные: fiel, fidelíssimo; antigo, antiquíssimo; pobre, paupérrimo; amável, amabilíssimo. Ошибка: забыть ударение или неправильный корень. Примеры: \"A paisagem era belíssima.\" \"Ele é um amigo fidelíssimo.\" \"O inverno foi friíssimo no sul do país.\""
+ },
+ "ironia-eufemismo": {
+  "t": "Ирония и эвфемизм",
+  "x": "Ирония говорит противоположное тому, что имеется в виду, часто с que + положительное слово в плохой ситуации; эвфемизм смягчает неприятное мягким словом. Формула: положительная формулировка + негативный контекст или мягкое слово для жёсткого факта (falecer вместо morrer). Ошибка: понимать буквально, поэтому проверяйте контекст. Примеры: \"Que ótimo, perdi o voo!\" \"Meu avô faleceu na semana passada, e sentimos muito.\" \"Os resultados não foram exatamente brilhantes.\""
+ },
+ "ditados-proverbios": {
+  "t": "Народные поговорки и пословицы",
+  "x": "Пословица (ditado popular) — устойчивое изречение, подытоживающее житейскую мудрость, часто с ритмом или рифмой. Формула: учите целиком и сохраняйте точные слова; используйте, чтобы с юмором завершить спор. Ошибка: менять слово или переводить дословно с другого языка. Примеры: \"Água mole em pedra dura, tanto bate até que fura.\" \"Cada macaco no seu galho.\" \"A pressa é inimiga da perfeição.\" В формальном письме используйте их умеренно."
+ },
+ "variacao-regional": {
+  "t": "Региональные различия: tu и você, акценты",
+  "x": "Бразильский португальский различается по регионам формами обращения, лексикой и акцентом. Você — обычная форма, tu часто встречается на юге и в части севера и северо-востока, а a gente нередко заменяет nós. Меняются и слова: mandioca, macaxeira, aipim. Ошибка: называть одну региональную форму неверной или копировать её в формальном письме. Примеры: \"No Sul muita gente diz tu, mas no resto do país se diz você.\" \"No Nordeste, muita gente chama a mandioca de macaxeira.\" \"O sotaque dos cariocas é bem diferente do sotaque dos gaúchos.\""
+ },
+ "polidez-indireta": {
+  "t": "Косвенная вежливость: poderia, será que",
+  "x": "Косвенная вежливость смягчает просьбы и отказы с помощью условного, имперфекта сослагательного или косвенного вопроса. Формула: poderia / saberia / gostaria de + инфинитив или será que + часть. Ошибка: использовать голое настоящее или императив с незнакомцем — это звучит резко. Примеры: \"Você poderia me ajudar com este relatório?\" \"Será que você poderia me emprestar o carro hoje?\" \"Eu agradeceria muito se você pudesse enviar o arquivo hoje.\""
+ },
+ "colocacoes-verbos-leves": {
+  "t": "Коллокации и лёгкие глаголы: tomar uma decisão",
+  "x": "Лёгкие глаголы сочетаются с существительным в устойчивую коллокацию, и каждое существительное выбирает свой глагол. Формула: tomar + decisão, banho; fazer + pergunta, pausa; levar + susto; prestar + atenção; dar + palestra. Ошибка: копировать английский глагол, например говорить fazer для решения. Примеры: \"Ele tomou uma decisão difícil ontem à noite.\" \"A aluna fez uma pergunta ao professor.\" \"Os meninos tomaram um banho de mar ao amanhecer.\""
+ },
+ "aposto-parentetico": {
+  "t": "Приложение и вводные придаточные",
+  "x": "Приложение или вводное придаточное добавляет дополнительную информацию и выделяется запятыми с обеих сторон; основное предложение должно работать и без него. Формула: существительное, приложение или que-часть, глагол. Ошибка: одна запятая или запятые вокруг ограничительного придаточного. Примеры: \"Maria, a diretora, chegou cedo.\" \"Meu irmão, que mora em Curitiba, visita a gente no Natal.\" \"Belo Horizonte, a capital de Minas Gerais, fica nas montanhas.\""
+ },
+ "numeros-romanos-grandes": {
+  "t": "Римские цифры и большие числа",
+  "x": "Римские цифры читаются как порядковые до X (монархи, папы, века) и как количественные начиная с XI: \"Dom Pedro II\" — 'segundo', \"século V\" — 'quinto', но \"século XXI\" — 'vinte e um'. В больших числах используются точки, а \"milhão\" или \"bilhão\" требуют \"de\" перед существительным. Формула: количественное + milhões/bilhões + de + существительное. Ошибка: читать \"Pedro II\" как 'dois' или пропускать \"de\" в \"dois milhões de pessoas\". Пример: \"O século XXI começou em 2001.\""
+ },
+ "posicionamento-hedging": {
+  "t": "Смягчение: ao que tudo indica, talvez",
+  "x": "Чтобы осторожно высказать мнение, используйте устойчивые смягчающие обороты и верное наклонение: \"Ao que tudo indica, a economia vai melhorar\" или \"Ao que parece, ele já saiu\". Выражения сомнения вроде \"talvez\" и \"é possível que\" требуют сослагательного. Формула: talvez / é possível que + subjuntivo; ao que tudo indica + индикатив. Ошибка: индикатив после \"talvez\" или глагол во мн. числе в \"ao que tudo indica\". Пример: \"Talvez ele venha à reunião amanhã.\""
+ },
+ "carta-formal": {
+  "t": "Официальное письмо и деловой e-mail",
+  "x": "Официальное письмо начинается с \"Prezado senhor,\" или \"Prezada senhora,\", цель излагается словами \"Venho informar que...\" или \"Escrevo para confirmar...\", заканчивается \"Atenciosamente,\". Просьбы требуют сослагательного после \"solicito que\" и \"peço que\": \"Solicito que o senhor envie o documento.\" Формула: solicito / peço que + subjuntivo. Ошибка: индикатив (\"peço que envia\") или неформальное \"você\" с \"pra\". Пример: \"Agradeço a atenção dispensada ao meu pedido.\""
+ },
+ "estilo-jornalistico": {
+  "t": "Журналистский стиль: segundo fontes",
+  "x": "Новостной португальский указывает источник словами \"segundo\", \"de acordo com\" и \"fontes ligadas ao caso\" и использует condicional для неподтверждённых фактов: \"O ministro teria deixado o cargo.\" Формула: segundo / de acordo com + источник и teria + причастие для непроверенных новостей. Передача слов следует за \"afirmou que\". Ошибка: излагать неподтверждённый факт в индикативе или писать \"de acordo a\". Пример: \"Segundo fontes do governo, o acordo está próximo.\""
+ },
+ "subj-custe-o-que-custar": {
+  "t": "Устойчивое сослагательное: custe o que custar",
+  "x": "Некоторые устойчивые обороты повторяют глагол в сослагательном, выражая 'во что бы то ни стало': \"Custe o que custar, vou terminar o curso.\" Схема: императив-сослагательное + \"o que\" + futuro do subjuntivo того же глагола: \"Aconteça o que acontecer\", \"Haja o que houver\", \"Doa a quem doer\". Ошибка: настоящее индикатива (\"custe o que custa\") или другой глагол во второй части. Пример: \"Seja quem for, ninguém entra sem convite.\""
+ },
+ "subj-reduplicado": {
+  "t": "Удвоенное сослагательное: faça chuva ou faça sol",
+  "x": "Чтобы сказать 'независимо от того, ...', повторите presente do subjuntivo по обе стороны от \"ou\" или \"quer... quer\": \"Faça chuva ou faça sol, o jogo acontece.\" Формула: subjuntivo + ou (não) + то же subjuntivo или \"quer\" + subjuntivo, \"quer\" + subjuntivo. Ошибка: индикатив (\"faz chuva ou faz sol\") или \"e\" вместо \"ou\". Примеры: \"Quer chova, quer faça sol, a festa será ao ar livre.\" и \"Gostem ou não, os alunos farão a prova.\""
+ },
+ "gerundio-complemento": {
+  "t": "Герундий при дополнении: vi o menino brincando",
+  "x": "После глаголов восприятия (ver, ouvir, encontrar, flagrar) герундий может следовать за дополнением и показывать, что этот человек делал в тот момент: \"Vi o menino brincando no jardim.\" Формула: глагол восприятия + дополнение + герундий. Герундий описывает дополнение, а не говорящего. Ошибка: личная форма глагола (\"vi o menino brincou\") или причастие (\"brincado\"). Примеры: \"Ouvi a vizinha cantando uma canção antiga.\" и \"Encontrei meu irmão dormindo no sofá.\""
+ },
+ "posposicao-sujeito": {
+  "t": "Постпозиция подлежащего и фокус",
+  "x": "В повествовании подлежащее может следовать за глаголом, чтобы выделить новую информацию: \"Chegou o momento de decidir.\" Это типично для глаголов прибытия, появления и существования (chegar, surgir, entrar, nascer, passar). Глагол по-прежнему согласуется с подлежащим, даже стоящим после него: \"Surgiram novas dúvidas.\" Формула: глагол + подлежащее, согласование сохраняется. Ошибка: оставлять глагол в ед. числе перед подлежащим во мн. числе (\"Surgiu novas dúvidas\"). Пример: \"Entraram na sala dois homens de terno.\""
+ },
+ "elipse-zeugma": {
+  "t": "Эллипсис и зевгма",
+  "x": "Эллипсис и зевгма опускают глагол или слово, уже упомянутые ранее, а запятая отмечает пропуск: \"Ele pediu um café; ela, um chá.\" Формула: первая часть полная; вторая = подлежащее + запятая + новое дополнение. Опущенное слово по-прежнему определяет согласование, поэтому артикли и прилагательные должны подходить: \"Ana comprou o vestido verde; Paula, a saia verde.\" Ошибка: повторять глагол или забывать запятую. Пример: \"Eu sou de Minas; ela, da Bahia.\""
+ },
+ "figuras-linguagem": {
+  "t": "Метафора, метонимия и фигуры речи",
+  "x": "Фигуры речи используют слова вне их прямого смысла. Метафора приравнивает две вещи: \"O tempo é um rio que nunca volta.\" Метонимия заменяет название связанным (автор вместо произведений, место вместо людей): \"Li Machado de Assis o verão inteiro.\" Олицетворение приписывает вещам человеческие действия: \"O vento sussurrava.\" Согласование следует за буквальным существительным: \"O Palácio do Planalto anunciou novas medidas.\" Ошибка: понимать фигуры буквально или согласовывать глагол с людьми за местом."
  }
 }

@@ -20702,6 +20702,7326 @@
     "en": "I prefer reading a book to watching television at night.",
     "why": "Preferir ... a ... compares two options."
    }
+  ],
+  "mais-que-perfeito-simples": [
+   {
+    "s": "A professora já ___ da sala quando cheguei.",
+    "a": "saíra",
+    "o": [
+     "sairá",
+     "saísse",
+     "sair",
+     "saíra"
+    ],
+    "en": "The teacher had already left the room when I arrived.",
+    "why": "Saíra is the simple pluperfect: it marks an action finished before another past moment."
+   },
+   {
+    "s": "Quando chegamos ao cinema, o filme já ___.",
+    "a": "começara",
+    "o": [
+     "começará",
+     "começara",
+     "começasse",
+     "começar"
+    ],
+    "en": "When we got to the cinema, the movie had already started.",
+    "why": "Começara (pluperfect) shows the start came before our arrival."
+   },
+   {
+    "s": "Ela contou que já ___ ao Rio duas vezes.",
+    "a": "fora",
+    "o": [
+     "irá",
+     "fosse",
+     "for",
+     "fora"
+    ],
+    "en": "She said she had already been to Rio twice.",
+    "why": "Fora is the simple pluperfect of ir, meaning had gone or had been."
+   },
+   {
+    "s": "O diretor disse que já ___ tudo ao gerente.",
+    "a": "dissera",
+    "o": [
+     "dirá",
+     "dissera",
+     "disser",
+     "dissesse"
+    ],
+    "en": "The director said he had already told the manager everything.",
+    "why": "Dissera is the irregular pluperfect of dizer, for an action before the reporting."
+   },
+   {
+    "s": "A aluna já ___ a prova quando o sinal tocou.",
+    "a": "entregara",
+    "o": [
+     "entregará",
+     "entregasse",
+     "entregar",
+     "entregara"
+    ],
+    "en": "The student had already handed in the test when the bell rang.",
+    "why": "Entregara is the pluperfect: the handing in preceded the bell."
+   },
+   {
+    "s": "Ele nunca ___ tão cansado antes daquela viagem.",
+    "a": "estivera",
+    "o": [
+     "estará",
+     "estivera",
+     "estivesse",
+     "estiver"
+    ],
+    "en": "He had never been so tired before that trip.",
+    "why": "Estivera is the pluperfect of estar, for a state before a past point."
+   },
+   {
+    "s": "A vizinha já ___ a mesa quando os convidados chegaram.",
+    "a": "pusera",
+    "o": [
+     "porá",
+     "pusesse",
+     "pusera",
+     "pôr"
+    ],
+    "en": "The neighbor had already set the table when the guests arrived.",
+    "why": "Pusera is the irregular pluperfect of pôr."
+   },
+   {
+    "s": "Eu soube que ela já ___ os documentos.",
+    "a": "trouxera",
+    "o": [
+     "trará",
+     "trouxesse",
+     "trazer",
+     "trouxera"
+    ],
+    "en": "I found out that she had already brought the documents.",
+    "why": "Trouxera is the pluperfect of trazer, past before my finding out."
+   },
+   {
+    "s": "Ninguém sabia que ele já ___ a cidade.",
+    "a": "deixara",
+    "o": [
+     "deixará",
+     "deixara",
+     "deixasse",
+     "deixar"
+    ],
+    "en": "Nobody knew that he had already left the city.",
+    "why": "Deixara is the regular pluperfect: stem of deixaram plus -ra."
+   },
+   {
+    "s": "O trem já ___ quando chegamos à estação.",
+    "a": "partira",
+    "o": [
+     "partirá",
+     "partisse",
+     "partira",
+     "partir"
+    ],
+    "en": "The train had already left when we reached the station.",
+    "why": "Partira (pluperfect) marks the departure before our arrival."
+   }
+  ],
+  "futuro-subj-composto": [
+   {
+    "s": "Quando você ___ terminado o relatório, fale com o chefe.",
+    "a": "tiver",
+    "o": [
+     "tinha",
+     "tenha",
+     "tem",
+     "tiver"
+    ],
+    "en": "When you have finished the report, talk to the boss.",
+    "why": "After quando with a future sense, tiver + participle shows completion first."
+   },
+   {
+    "s": "Assim que eles ___ chegado, começaremos a reunião.",
+    "a": "tiverem",
+    "o": [
+     "tinham",
+     "tiverem",
+     "tenham",
+     "têm"
+    ],
+    "en": "As soon as they have arrived, we will start the meeting.",
+    "why": "Plural subject: tiverem + participle, future subjunctive compound."
+   },
+   {
+    "s": "Se você ___ estudado bastante, passará na prova.",
+    "a": "tiver",
+    "o": [
+     "tinha",
+     "tivesse",
+     "tiver",
+     "teve"
+    ],
+    "en": "If you have studied enough, you will pass the exam.",
+    "why": "Se + tiver + participle is the future subjunctive for a real future condition."
+   },
+   {
+    "s": "Quando nós ___ pagado a dívida, compraremos um carro.",
+    "a": "tivermos",
+    "o": [
+     "tínhamos",
+     "tenhamos",
+     "tivemos",
+     "tivermos"
+    ],
+    "en": "When we have paid off the debt, we will buy a car.",
+    "why": "First person plural future subjunctive of ter is tivermos."
+   },
+   {
+    "s": "Quando a Ana tiver lido o livro, ela o ___.",
+    "a": "devolverá",
+    "o": [
+     "devolverá",
+     "devolveu",
+     "devolvia",
+     "devolva"
+    ],
+    "en": "When Ana has read the book, she will return it.",
+    "why": "The main clause takes the future tense; the subordinate uses tiver + lido."
+   },
+   {
+    "s": "Só viajaremos quando as provas ___ terminado.",
+    "a": "tiverem",
+    "o": [
+     "tinham",
+     "tiverem",
+     "tenham",
+     "tiver"
+    ],
+    "en": "We will only travel when the exams have finished.",
+    "why": "The plural subject provas requires tiverem, not tiver."
+   },
+   {
+    "s": "Quando o verão ___ acabado, voltarei às aulas.",
+    "a": "tiver",
+    "o": [
+     "teve",
+     "tenha",
+     "tiver",
+     "tinha"
+    ],
+    "en": "When the summer has ended, I will go back to classes.",
+    "why": "Tiver + participle: the end of summer comes before the return."
+   },
+   {
+    "s": "Assim que eu ___ jantado, lavarei a louça.",
+    "a": "tiver",
+    "o": [
+     "tinha",
+     "tive",
+     "tenha",
+     "tiver"
+    ],
+    "en": "As soon as I have had dinner, I will wash the dishes.",
+    "why": "Assim que with a future meaning takes tiver + participle."
+   },
+   {
+    "s": "Quando você tiver ___ o trabalho, descanse um pouco.",
+    "a": "feito",
+    "o": [
+     "feito",
+     "fazer",
+     "fez",
+     "fazendo"
+    ],
+    "en": "When you have done the work, rest a little.",
+    "why": "Tiver is followed by the past participle, here feito."
+   },
+   {
+    "s": "Quando eu tiver ___ o resultado, ligarei para você.",
+    "a": "visto",
+    "o": [
+     "ver",
+     "visto",
+     "vi",
+     "vendo"
+    ],
+    "en": "When I have seen the result, I will call you.",
+    "why": "The compound form needs the participle visto after tiver."
+   }
+  ],
+  "seja-qual-for": [
+   {
+    "s": "Seja ___ for o resultado, aceitaremos a decisão.",
+    "a": "qual",
+    "o": [
+     "quem",
+     "quando",
+     "qual",
+     "onde"
+    ],
+    "en": "Whatever the result is, we will accept the decision.",
+    "why": "Seja qual for is the fixed pattern for whatever, before a noun."
+   },
+   {
+    "s": "Sejam quais ___ as razões, ele deve pedir desculpas.",
+    "a": "forem",
+    "o": [
+     "for",
+     "são",
+     "foram",
+     "forem"
+    ],
+    "en": "Whatever the reasons are, he must apologize.",
+    "why": "The plural quais requires the plural future subjunctive forem."
+   },
+   {
+    "s": "Quem quer que ___, diga que estou em reunião.",
+    "a": "telefone",
+    "o": [
+     "telefone",
+     "telefona",
+     "telefonou",
+     "telefonará"
+    ],
+    "en": "Whoever calls, say that I am in a meeting.",
+    "why": "Quem quer que is followed by the subjunctive, never the indicative."
+   },
+   {
+    "s": "Onde quer que você ___, lembre-se de nós.",
+    "a": "esteja",
+    "o": [
+     "está",
+     "esteja",
+     "estava",
+     "estará"
+    ],
+    "en": "Wherever you are, remember us.",
+    "why": "Onde quer que takes the present subjunctive esteja."
+   },
+   {
+    "s": "O que quer que ele ___, ninguém acredita nele.",
+    "a": "diga",
+    "o": [
+     "diz",
+     "disse",
+     "diga",
+     "dirá"
+    ],
+    "en": "Whatever he says, nobody believes him.",
+    "why": "O que quer que requires the subjunctive diga."
+   },
+   {
+    "s": "Sejam ___ forem os motivos, a regra vale para todos.",
+    "a": "quais",
+    "o": [
+     "quem",
+     "onde",
+     "como",
+     "quais"
+    ],
+    "en": "Whatever the reasons are, the rule applies to everyone.",
+    "why": "Sejam quais forem is the fixed subjunctive phrase for whatever."
+   },
+   {
+    "s": "Seja ___ for o preço, eu comprarei esta casa.",
+    "a": "qual",
+    "o": [
+     "qual",
+     "quem",
+     "onde",
+     "como"
+    ],
+    "en": "Whatever the price is, I will buy this house.",
+    "why": "The fixed expression is seja qual for + noun."
+   },
+   {
+    "s": "Como quer que ___, o contrato será assinado hoje.",
+    "a": "seja",
+    "o": [
+     "é",
+     "seja",
+     "foi",
+     "será"
+    ],
+    "en": "However it may be, the contract will be signed today.",
+    "why": "Como quer que seja is a fixed subjunctive expression."
+   },
+   {
+    "s": "Quem quer que ___ o prêmio, merece parabéns.",
+    "a": "ganhe",
+    "o": [
+     "ganha",
+     "ganhou",
+     "ganhe",
+     "ganhará"
+    ],
+    "en": "Whoever wins the prize deserves congratulations.",
+    "why": "Quem quer que needs the present subjunctive ganhe."
+   },
+   {
+    "s": "Aonde quer que ___, ela leva um caderno.",
+    "a": "vá",
+    "o": [
+     "vai",
+     "foi",
+     "irá",
+     "vá"
+    ],
+    "en": "Wherever she goes, she takes a notebook.",
+    "why": "Aonde quer que is followed by the subjunctive vá."
+   }
+  ],
+  "por-mais-que": [
+   {
+    "s": "Por mais que eu ___, não entendo essa regra.",
+    "a": "estude",
+    "o": [
+     "estude",
+     "estudo",
+     "estudei",
+     "estudarei"
+    ],
+    "en": "No matter how much I study, I do not understand this rule.",
+    "why": "Por mais que always takes the subjunctive."
+   },
+   {
+    "s": "Por mais difícil que ___, vamos terminar o projeto.",
+    "a": "seja",
+    "o": [
+     "é",
+     "seja",
+     "foi",
+     "será"
+    ],
+    "en": "No matter how difficult it is, we will finish the project.",
+    "why": "Por mais + adjective + que requires the subjunctive seja."
+   },
+   {
+    "s": "Por menos que você ___, sempre ajuda os outros.",
+    "a": "tenha",
+    "o": [
+     "tem",
+     "teve",
+     "tenha",
+     "terá"
+    ],
+    "en": "However little you have, you always help others.",
+    "why": "Por menos que also needs the subjunctive tenha."
+   },
+   {
+    "s": "Por mais que a Maria ___, o filho não obedece.",
+    "a": "grite",
+    "o": [
+     "grita",
+     "gritou",
+     "gritará",
+     "grite"
+    ],
+    "en": "No matter how much Maria shouts, her son does not obey.",
+    "why": "The concession is expressed by the present subjunctive grite."
+   },
+   {
+    "s": "Por mais que eles ___, o time não vence.",
+    "a": "treinem",
+    "o": [
+     "treinem",
+     "treinam",
+     "treinaram",
+     "treinarão"
+    ],
+    "en": "No matter how much they train, the team does not win.",
+    "why": "Plural subject: treinem, present subjunctive."
+   },
+   {
+    "s": "Por mais cansada que ___, ela nunca falta ao trabalho.",
+    "a": "esteja",
+    "o": [
+     "está",
+     "esteja",
+     "estava",
+     "estará"
+    ],
+    "en": "No matter how tired she is, she never misses work.",
+    "why": "The pattern por mais + adjective + que takes esteja."
+   },
+   {
+    "s": "Por mais que nós ___, o trânsito não melhora.",
+    "a": "reclamemos",
+    "o": [
+     "reclamamos",
+     "reclamávamos",
+     "reclamemos",
+     "reclamaremos"
+    ],
+    "en": "No matter how much we complain, the traffic does not improve.",
+    "why": "First person plural subjunctive is reclamemos, not the indicative."
+   },
+   {
+    "s": "Por mais que você ___, ninguém vai acreditar nessa história.",
+    "a": "explique",
+    "o": [
+     "explica",
+     "explicou",
+     "explicará",
+     "explique"
+    ],
+    "en": "No matter how much you explain, nobody will believe this story.",
+    "why": "Por mais que is followed by the subjunctive explique."
+   },
+   {
+    "s": "Por mais que o preço ___, continuarei comprando aqui.",
+    "a": "suba",
+    "o": [
+     "suba",
+     "sobe",
+     "subiu",
+     "subirá"
+    ],
+    "en": "No matter how much the price goes up, I will keep buying here.",
+    "why": "The subjunctive suba expresses the conceded effect."
+   },
+   {
+    "s": "Por mais que o médico ___, ele não para de fumar.",
+    "a": "avise",
+    "o": [
+     "avisa",
+     "avise",
+     "avisou",
+     "avisará"
+    ],
+    "en": "No matter how much the doctor warns him, he does not stop smoking.",
+    "why": "Por mais que requires the subjunctive avise."
+   }
+  ],
+  "conquanto-posto-que": [
+   {
+    "s": "Conquanto o preço ___ alto, o produto é excelente.",
+    "a": "seja",
+    "o": [
+     "é",
+     "foi",
+     "seja",
+     "será"
+    ],
+    "en": "Although the price is high, the product is excellent.",
+    "why": "Conquanto takes the subjunctive seja."
+   },
+   {
+    "s": "Posto que ele ___ pouco tempo, aceitou o desafio.",
+    "a": "tenha",
+    "o": [
+     "tem",
+     "teve",
+     "terá",
+     "tenha"
+    ],
+    "en": "Although he has little time, he accepted the challenge.",
+    "why": "Concessive posto que is followed by the subjunctive tenha."
+   },
+   {
+    "s": "Conquanto os resultados ___ positivos, ainda há muito a fazer.",
+    "a": "sejam",
+    "o": [
+     "sejam",
+     "são",
+     "foram",
+     "serão"
+    ],
+    "en": "Although the results are positive, there is still much to do.",
+    "why": "Plural subject: sejam, the subjunctive after conquanto."
+   },
+   {
+    "s": "Conquanto ela ___ cansada, continuou trabalhando.",
+    "a": "estivesse",
+    "o": [
+     "estava",
+     "estivesse",
+     "esteve",
+     "está"
+    ],
+    "en": "Although she was tired, she kept working.",
+    "why": "Past concession needs the imperfect subjunctive estivesse."
+   },
+   {
+    "s": "Posto que o prazo ___ curto, a equipe entregou tudo.",
+    "a": "fosse",
+    "o": [
+     "era",
+     "foi",
+     "fosse",
+     "seria"
+    ],
+    "en": "Although the deadline was short, the team delivered everything.",
+    "why": "Imperfect subjunctive fosse follows the concessive posto que."
+   },
+   {
+    "s": "Conquanto ele ___ muito, não conseguiu convencê-los.",
+    "a": "tentasse",
+    "o": [
+     "tentou",
+     "tentava",
+     "tentaria",
+     "tentasse"
+    ],
+    "en": "Although he tried hard, he could not convince them.",
+    "why": "Conquanto requires the imperfect subjunctive tentasse here."
+   },
+   {
+    "s": "Conquanto a proposta ___ interessante, não podemos aceitá-la.",
+    "a": "pareça",
+    "o": [
+     "pareça",
+     "parece",
+     "parecia",
+     "parecerá"
+    ],
+    "en": "Although the proposal seems interesting, we cannot accept it.",
+    "why": "The present subjunctive pareça follows conquanto."
+   },
+   {
+    "s": "Posto que eles ___ cedo, chegaram atrasados.",
+    "a": "saíssem",
+    "o": [
+     "saíram",
+     "saíssem",
+     "saíam",
+     "sairão"
+    ],
+    "en": "Although they left early, they arrived late.",
+    "why": "Past concession: imperfect subjunctive saíssem."
+   },
+   {
+    "s": "Conquanto o diretor ___ razão, ninguém o apoiou.",
+    "a": "tivesse",
+    "o": [
+     "tinha",
+     "teve",
+     "tivesse",
+     "teria"
+    ],
+    "en": "Although the director was right, nobody supported him.",
+    "why": "Conquanto is followed by the imperfect subjunctive tivesse."
+   },
+   {
+    "s": "Conquanto ainda ___ dúvidas, o grupo aprovou o plano.",
+    "a": "haja",
+    "o": [
+     "há",
+     "havia",
+     "houve",
+     "haja"
+    ],
+    "en": "Although there are still doubts, the group approved the plan.",
+    "why": "Haja is the present subjunctive of haver after conquanto."
+   }
+  ],
+  "como-se-subj": [
+   {
+    "s": "Ele me trata como se eu ___ uma criança.",
+    "a": "fosse",
+    "o": [
+     "fosse",
+     "sou",
+     "era",
+     "seja"
+    ],
+    "en": "He treats me as if I were a child.",
+    "why": "Como se takes the imperfect subjunctive fosse for an unreal comparison."
+   },
+   {
+    "s": "Ela gasta como se o dinheiro nunca ___ acabar.",
+    "a": "pudesse",
+    "o": [
+     "pode",
+     "pudesse",
+     "podia",
+     "poderá"
+    ],
+    "en": "She spends as if the money could never run out.",
+    "why": "Como se requires the imperfect subjunctive pudesse."
+   },
+   {
+    "s": "Os dois se abraçaram como se ___ amigos há anos.",
+    "a": "fossem",
+    "o": [
+     "são",
+     "eram",
+     "fossem",
+     "serão"
+    ],
+    "en": "The two hugged as if they had been friends for years.",
+    "why": "Plural subject: fossem, imperfect subjunctive."
+   },
+   {
+    "s": "Ele opina como se ___ o assunto.",
+    "a": "conhecesse",
+    "o": [
+     "conhece",
+     "conhecia",
+     "conhecerá",
+     "conhecesse"
+    ],
+    "en": "He gives his opinion as if he knew the subject.",
+    "why": "The unreal situation takes conhecesse, not the indicative."
+   },
+   {
+    "s": "O menino corria como se ___ fugindo de alguém.",
+    "a": "estivesse",
+    "o": [
+     "estivesse",
+     "estava",
+     "esteve",
+     "estará"
+    ],
+    "en": "The boy ran as if he were running away from someone.",
+    "why": "Como se is followed by the imperfect subjunctive estivesse."
+   },
+   {
+    "s": "Ela passou por mim como se não me ___.",
+    "a": "visse",
+    "o": [
+     "viu",
+     "visse",
+     "via",
+     "verá"
+    ],
+    "en": "She walked past me as if she did not see me.",
+    "why": "Visse is the imperfect subjunctive of ver after como se."
+   },
+   {
+    "s": "Ele sorri como se nada ___ acontecido.",
+    "a": "tivesse",
+    "o": [
+     "tinha",
+     "teve",
+     "tivesse",
+     "tenha"
+    ],
+    "en": "He smiles as if nothing had happened.",
+    "why": "For a past unreal situation use tivesse + participle after como se."
+   },
+   {
+    "s": "Vocês agem como se não ___ nenhum problema.",
+    "a": "existisse",
+    "o": [
+     "existe",
+     "existia",
+     "existiu",
+     "existisse"
+    ],
+    "en": "You act as if there were no problem.",
+    "why": "Existisse is the imperfect subjunctive required by como se."
+   },
+   {
+    "s": "A casa estava limpa como se ninguém ___ ali.",
+    "a": "morasse",
+    "o": [
+     "morasse",
+     "mora",
+     "morava",
+     "morará"
+    ],
+    "en": "The house was clean as if nobody lived there.",
+    "why": "Como se takes morasse, the imperfect subjunctive."
+   },
+   {
+    "s": "Eles dançavam como se ninguém os ___.",
+    "a": "observasse",
+    "o": [
+     "observa",
+     "observasse",
+     "observava",
+     "observou"
+    ],
+    "en": "They danced as if nobody were watching them.",
+    "why": "Observasse is the imperfect subjunctive after como se."
+   }
+  ],
+  "talvez-oxala": [
+   {
+    "s": "Talvez eles ___ a resposta certa hoje.",
+    "a": "tenham",
+    "o": [
+     "tinham",
+     "ter",
+     "tenham",
+     "terão"
+    ],
+    "en": "Perhaps they have the right answer today.",
+    "why": "Talvez is followed by the subjunctive tenham to express doubt."
+   },
+   {
+    "s": "Oxalá ___ sol amanhã para o passeio.",
+    "a": "faça",
+    "o": [
+     "faz",
+     "fez",
+     "fará",
+     "faça"
+    ],
+    "en": "Let us hope it is sunny tomorrow for the outing.",
+    "why": "Oxalá expresses hope and takes the subjunctive faça."
+   },
+   {
+    "s": "Tomara que você ___ no concurso.",
+    "a": "passe",
+    "o": [
+     "passe",
+     "passa",
+     "passou",
+     "passará"
+    ],
+    "en": "I hope you pass the exam.",
+    "why": "Tomara que requires the present subjunctive passe."
+   },
+   {
+    "s": "Talvez nós ___ viajar no próximo mês.",
+    "a": "possamos",
+    "o": [
+     "poder",
+     "possamos",
+     "podendo",
+     "pudermos"
+    ],
+    "en": "Perhaps we can travel next month.",
+    "why": "Talvez + present subjunctive possamos expresses possibility."
+   },
+   {
+    "s": "Oxalá todos ___ bem de saúde neste ano.",
+    "a": "estejam",
+    "o": [
+     "estão",
+     "estavam",
+     "estejam",
+     "estarão"
+    ],
+    "en": "May everyone be in good health this year.",
+    "why": "Oxalá takes the subjunctive; the plural form is estejam."
+   },
+   {
+    "s": "Tomara que o time ___ o campeonato.",
+    "a": "ganhe",
+    "o": [
+     "ganha",
+     "ganhou",
+     "ganhará",
+     "ganhe"
+    ],
+    "en": "I hope the team wins the championship.",
+    "why": "Tomara que is followed by the subjunctive ganhe."
+   },
+   {
+    "s": "Talvez eles ___ visto o aviso.",
+    "a": "tenham",
+    "o": [
+     "tenham",
+     "ter",
+     "tendo",
+     "tiverem"
+    ],
+    "en": "Perhaps they have seen the notice.",
+    "why": "For a past doubt use tenham + participle after talvez."
+   },
+   {
+    "s": "Oxalá a chuva ___ logo.",
+    "a": "pare",
+    "o": [
+     "para",
+     "pare",
+     "parou",
+     "parará"
+    ],
+    "en": "May the rain stop soon.",
+    "why": "Oxalá requires the subjunctive pare."
+   },
+   {
+    "s": "Tomara que ela ___ do presente.",
+    "a": "goste",
+    "o": [
+     "gosta",
+     "gostou",
+     "goste",
+     "gostará"
+    ],
+    "en": "I hope she likes the gift.",
+    "why": "Tomara que takes the subjunctive goste."
+   },
+   {
+    "s": "Talvez o diretor ___ mudar de ideia amanhã.",
+    "a": "queira",
+    "o": [
+     "querer",
+     "querendo",
+     "quiser",
+     "queira"
+    ],
+    "en": "Perhaps the director will want to change his mind tomorrow.",
+    "why": "Talvez + present subjunctive queira expresses doubt."
+   }
+  ],
+  "nao-porque-subj": [
+   {
+    "s": "Ele saiu, não porque ___ cansado, mas porque tinha pressa.",
+    "a": "estivesse",
+    "o": [
+     "estivesse",
+     "estar",
+     "estando",
+     "estiver"
+    ],
+    "en": "He left, not because he was tired, but because he was in a hurry.",
+    "why": "The denied cause takes the imperfect subjunctive estivesse."
+   },
+   {
+    "s": "Fiz o curso, não porque ___ obrigada, mas porque gosto de aprender.",
+    "a": "fosse",
+    "o": [
+     "ser",
+     "fosse",
+     "sendo",
+     "for"
+    ],
+    "en": "I took the course, not because I was required to, but because I like learning.",
+    "why": "Não porque is followed by the subjunctive fosse."
+   },
+   {
+    "s": "Ela vendeu a casa, não porque ___ de dinheiro, mas porque queria mudar.",
+    "a": "precisasse",
+    "o": [
+     "precisar",
+     "precisando",
+     "precisasse",
+     "precisarem"
+    ],
+    "en": "She sold the house, not because she needed money, but because she wanted a change.",
+    "why": "The rejected reason uses the imperfect subjunctive precisasse."
+   },
+   {
+    "s": "Não vim, não porque ___ medo, mas porque estava doente.",
+    "a": "tivesse",
+    "o": [
+     "ter",
+     "tendo",
+     "tiver",
+     "tivesse"
+    ],
+    "en": "I did not come, not because I was afraid, but because I was sick.",
+    "why": "Tivesse is the subjunctive for the denied cause."
+   },
+   {
+    "s": "Aceitei o convite, não porque ___ ir à festa, mas por educação.",
+    "a": "quisesse",
+    "o": [
+     "quisesse",
+     "querer",
+     "querendo",
+     "quiser"
+    ],
+    "en": "I accepted the invitation, not because I wanted to go to the party, but out of politeness.",
+    "why": "The denied cause requires quisesse."
+   },
+   {
+    "s": "A empresa demitiu o gerente, não porque ele ___ erros, mas porque precisava reduzir custos.",
+    "a": "cometesse",
+    "o": [
+     "cometer",
+     "cometesse",
+     "cometendo",
+     "cometerem"
+    ],
+    "en": "The company fired the manager, not because he made mistakes, but because it needed to cut costs.",
+    "why": "Não porque takes the subjunctive cometesse; the real reason follows in the indicative."
+   },
+   {
+    "s": "Ele revisou o texto, não porque ___ da equipe, mas por hábito.",
+    "a": "duvidasse",
+    "o": [
+     "duvidar",
+     "duvidando",
+     "duvidasse",
+     "duvidarem"
+    ],
+    "en": "He reviewed the text, not because he doubted the team, but out of habit.",
+    "why": "Duvidasse is the subjunctive for the rejected cause."
+   },
+   {
+    "s": "Viajamos de ônibus, não porque o avião ___ caro, mas porque gostamos da estrada.",
+    "a": "custasse",
+    "o": [
+     "custar",
+     "custando",
+     "custarem",
+     "custasse"
+    ],
+    "en": "We traveled by bus, not because the plane was expensive, but because we like the road.",
+    "why": "The denied reason uses custasse, the imperfect subjunctive."
+   },
+   {
+    "s": "Ele me ajudou, não porque eu ___ ajuda, mas porque é generoso.",
+    "a": "pedisse",
+    "o": [
+     "pedisse",
+     "pedir",
+     "pedindo",
+     "pedirem"
+    ],
+    "en": "He helped me, not because I asked for help, but because he is generous.",
+    "why": "Pedisse is the subjunctive after não porque."
+   },
+   {
+    "s": "Moramos aqui, não porque ___ do bairro, mas porque o aluguel é barato.",
+    "a": "gostássemos",
+    "o": [
+     "gostar",
+     "gostássemos",
+     "gostando",
+     "gostarem"
+    ],
+    "en": "We live here, not because we like the neighborhood, but because the rent is cheap.",
+    "why": "Gostássemos agrees with nós and is subjunctive."
+   }
+  ],
+  "sem-que-a-menos-que": [
+   {
+    "s": "Ela entrou na sala sem que os alunos ___.",
+    "a": "percebessem",
+    "o": [
+     "perceberam",
+     "percebiam",
+     "percebessem",
+     "percebem"
+    ],
+    "en": "She came into the room without the students noticing.",
+    "why": "Sem que always takes the subjunctive percebessem."
+   },
+   {
+    "s": "Não vou à festa, a menos que você ___ comigo.",
+    "a": "vá",
+    "o": [
+     "vai",
+     "irá",
+     "foi",
+     "vá"
+    ],
+    "en": "I will not go to the party unless you come with me.",
+    "why": "A menos que requires the present subjunctive vá."
+   },
+   {
+    "s": "Vamos ao parque, ___ chova muito amanhã.",
+    "a": "a menos que",
+    "o": [
+     "a menos que",
+     "em vez de",
+     "por causa de",
+     "a fim de"
+    ],
+    "en": "We will go to the park unless it rains a lot tomorrow.",
+    "why": "A menos que is followed by the subjunctive and means unless."
+   },
+   {
+    "s": "Ele passou o dia em casa sem que ninguém o ___.",
+    "a": "procurasse",
+    "o": [
+     "procurou",
+     "procurasse",
+     "procurava",
+     "procura"
+    ],
+    "en": "He spent the day at home without anyone looking for him.",
+    "why": "Sem que needs the imperfect subjunctive procurasse."
+   },
+   {
+    "s": "Não terminaremos o trabalho a menos que todos nos ___.",
+    "a": "ajudem",
+    "o": [
+     "ajudam",
+     "ajudaram",
+     "ajudem",
+     "ajudarão"
+    ],
+    "en": "We will not finish the work unless everyone helps us.",
+    "why": "A menos que takes the subjunctive ajudem."
+   },
+   {
+    "s": "Ninguém entra aqui sem que o porteiro ___ a entrada.",
+    "a": "autorize",
+    "o": [
+     "autoriza",
+     "autorizou",
+     "autorizará",
+     "autorize"
+    ],
+    "en": "Nobody comes in here unless the doorman authorizes the entry.",
+    "why": "Sem que is followed by the subjunctive autorize."
+   },
+   {
+    "s": "Eu pagarei a conta, ___ você queira pagar.",
+    "a": "a menos que",
+    "o": [
+     "a menos que",
+     "em vez de",
+     "por causa de",
+     "a fim de"
+    ],
+    "en": "I will pay the bill unless you want to pay.",
+    "why": "A menos que takes the subjunctive queira."
+   },
+   {
+    "s": "Ela saiu da reunião sem que o chefe ___.",
+    "a": "notasse",
+    "o": [
+     "notou",
+     "notasse",
+     "notava",
+     "nota"
+    ],
+    "en": "She left the meeting without the boss noticing.",
+    "why": "The subordinate verb after sem que is the subjunctive notasse."
+   },
+   {
+    "s": "O voo será mantido, a menos que ___ tempestade.",
+    "a": "haja",
+    "o": [
+     "há",
+     "houve",
+     "haja",
+     "haverá"
+    ],
+    "en": "The flight will go ahead unless there is a storm.",
+    "why": "A menos que takes the subjunctive haja."
+   },
+   {
+    "s": "Os meninos brincaram a tarde toda sem que os pais ___.",
+    "a": "reclamassem",
+    "o": [
+     "reclamaram",
+     "reclamavam",
+     "reclamam",
+     "reclamassem"
+    ],
+    "en": "The boys played all afternoon without their parents complaining.",
+    "why": "Sem que requires the imperfect subjunctive reclamassem."
+   }
+  ],
+  "nao-fosse": [
+   {
+    "s": "Não ___ a chuva, teríamos ido à praia.",
+    "a": "fosse",
+    "o": [
+     "fosse",
+     "fossem",
+     "foi",
+     "for"
+    ],
+    "en": "Had it not been for the rain, we would have gone to the beach.",
+    "why": "The singular noun chuva takes fosse in this contrary-to-fact condition."
+   },
+   {
+    "s": "Não ___ os vizinhos, a festa teria acabado cedo.",
+    "a": "fossem",
+    "o": [
+     "fosse",
+     "fossem",
+     "foram",
+     "forem"
+    ],
+    "en": "Had it not been for the neighbors, the party would have ended early.",
+    "why": "The plural noun vizinhos requires fossem."
+   },
+   {
+    "s": "Não fosse o seu apoio, nós ___ fracassado.",
+    "a": "teríamos",
+    "o": [
+     "teremos",
+     "tivemos",
+     "teríamos",
+     "tivermos"
+    ],
+    "en": "Had it not been for your support, we would have failed.",
+    "why": "The main clause takes the conditional teríamos + participle."
+   },
+   {
+    "s": "Não fosse o trânsito, ela ___ chegado a tempo.",
+    "a": "teria",
+    "o": [
+     "terá",
+     "tem",
+     "tiver",
+     "teria"
+    ],
+    "en": "Had it not been for the traffic, she would have arrived on time.",
+    "why": "Teria + participle follows the não fosse clause."
+   },
+   {
+    "s": "Se não ___ pelo meu irmão, eu não teria estudado.",
+    "a": "fosse",
+    "o": [
+     "fosse",
+     "for",
+     "foi",
+     "seja"
+    ],
+    "en": "If it had not been for my brother, I would not have studied.",
+    "why": "Se não fosse por expresses a past contrary-to-fact cause."
+   },
+   {
+    "s": "Não ___ os bombeiros, a casa teria queimado inteira.",
+    "a": "fossem",
+    "o": [
+     "fosse",
+     "fossem",
+     "foram",
+     "forem"
+    ],
+    "en": "Had it not been for the firefighters, the whole house would have burned down.",
+    "why": "Plural bombeiros requires fossem."
+   },
+   {
+    "s": "Não fosse a ponte nova, os moradores ___ ficado isolados.",
+    "a": "teriam",
+    "o": [
+     "terão",
+     "têm",
+     "teriam",
+     "tiveram"
+    ],
+    "en": "Had it not been for the new bridge, the residents would have been cut off.",
+    "why": "The conditional teriam agrees with the plural moradores."
+   },
+   {
+    "s": "___ fosse o cansaço, eu teria ido ao cinema.",
+    "a": "Não",
+    "o": [
+     "Sem",
+     "Nem",
+     "Nunca",
+     "Não"
+    ],
+    "en": "Had it not been for the tiredness, I would have gone to the movies.",
+    "why": "The pattern is não fosse + noun, meaning had it not been for."
+   },
+   {
+    "s": "Se não fosse ___ professora, eu teria desistido do curso.",
+    "a": "a",
+    "o": [
+     "a",
+     "à",
+     "as",
+     "na"
+    ],
+    "en": "If it were not for the teacher, I would have dropped out of the course.",
+    "why": "Fosse is followed by the noun phrase a professora with no preposition."
+   },
+   {
+    "s": "Não fosse a pressa, tudo ___ mais fácil.",
+    "a": "seria",
+    "o": [
+     "será",
+     "seria",
+     "é",
+     "foi"
+    ],
+    "en": "Had it not been for the rush, everything would be easier.",
+    "why": "The conditional seria completes the contrary-to-fact condition."
+   }
+  ],
+  "condicional-mista": [
+   {
+    "s": "Se eu tivesse estudado mais, hoje ___ aprovado.",
+    "a": "estaria",
+    "o": [
+     "estive",
+     "estarei",
+     "estaria",
+     "estivesse"
+    ],
+    "en": "If I had studied more, I would be approved today.",
+    "why": "The present result of a past unreal cause takes the conditional (estaria)."
+   },
+   {
+    "s": "Se ela ___ aceitado o emprego, hoje moraria em Curitiba.",
+    "a": "tivesse",
+    "o": [
+     "teria",
+     "tenha",
+     "tinha",
+     "tivesse"
+    ],
+    "en": "If she had accepted the job, she would live in Curitiba today.",
+    "why": "The se-clause needs tivesse + participle for the unreal past cause."
+   },
+   {
+    "s": "Se nós tivéssemos economizado, agora ___ uma casa própria.",
+    "a": "teríamos",
+    "o": [
+     "teríamos",
+     "tivemos",
+     "temos",
+     "tivéssemos"
+    ],
+    "en": "If we had saved money, we would have a house of our own now.",
+    "why": "The main clause expresses the present result with the conditional (teríamos)."
+   },
+   {
+    "s": "Se você tivesse ___ o médico, estaria melhor hoje.",
+    "a": "procurado",
+    "o": [
+     "procurar",
+     "procurado",
+     "procurando",
+     "procure"
+    ],
+    "en": "If you had seen the doctor, you would be better today.",
+    "why": "Tivesse is followed by the participle (procurado)."
+   },
+   {
+    "s": "Se eles tivessem chegado na hora, não ___ tão nervosos agora.",
+    "a": "estariam",
+    "o": [
+     "estiveram",
+     "estavam",
+     "estariam",
+     "estarão"
+    ],
+    "en": "If they had arrived on time, they would not be so nervous now.",
+    "why": "The present consequence is in the conditional (estariam)."
+   },
+   {
+    "s": "Se meu avô tivesse estudado inglês, hoje ___ com os turistas.",
+    "a": "falaria",
+    "o": [
+     "falou",
+     "falará",
+     "falasse",
+     "falaria"
+    ],
+    "en": "If my grandfather had studied English, he would talk with the tourists today.",
+    "why": "The main clause uses the conditional (falaria) for the present result."
+   },
+   {
+    "s": "Se o time tivesse treinado mais, hoje ___ o campeão.",
+    "a": "seria",
+    "o": [
+     "seria",
+     "foi",
+     "será",
+     "fosse"
+    ],
+    "en": "If the team had trained more, it would be the champion today.",
+    "why": "The result clause takes the conditional (seria), not a past or future form."
+   },
+   {
+    "s": "Se vocês tivessem vendido o carro, hoje ___ de ônibus.",
+    "a": "andariam",
+    "o": [
+     "andaram",
+     "andariam",
+     "andarão",
+     "andassem"
+    ],
+    "en": "If you had sold the car, you would travel by bus today.",
+    "why": "A present result of a past unreal cause needs the conditional (andariam)."
+   },
+   {
+    "s": "Se eu tivesse aprendido a dirigir, hoje ___ ao trabalho de carro.",
+    "a": "iria",
+    "o": [
+     "fui",
+     "irei",
+     "iria",
+     "fosse"
+    ],
+    "en": "If I had learned to drive, I would go to work by car today.",
+    "why": "The conditional (iria) closes the mixed conditional."
+   },
+   {
+    "s": "Se a empresa tivesse investido em tecnologia, hoje ___ mais clientes.",
+    "a": "teria",
+    "o": [
+     "terá",
+     "teve",
+     "tivesse",
+     "teria"
+    ],
+    "en": "If the company had invested in technology, it would have more clients today.",
+    "why": "The main clause takes the conditional (teria), while tivesse stays in the se-clause."
+   }
+  ],
+  "caso-contrario": [
+   {
+    "s": "Feche a janela; ___, a chuva vai molhar tudo.",
+    "a": "do contrário",
+    "o": [
+     "do contrário",
+     "ao contrário",
+     "por contrário",
+     "em contrário"
+    ],
+    "en": "Close the window; otherwise, the rain will get everything wet.",
+    "why": "Do contrário means 'otherwise'; ao contrário means 'on the contrary'."
+   },
+   {
+    "s": "Estude hoje, ___ você vai ser reprovado.",
+    "a": "senão",
+    "o": [
+     "embora",
+     "senão",
+     "conforme",
+     "quando"
+    ],
+    "en": "Study today, otherwise you will fail.",
+    "why": "Senão introduces the consequence of not doing the first action."
+   },
+   {
+    "s": "Pague a conta hoje; ___ contrário, a luz será cortada.",
+    "a": "caso",
+    "o": [
+     "ao",
+     "em",
+     "caso",
+     "por"
+    ],
+    "en": "Pay the bill today; otherwise, the power will be cut off.",
+    "why": "The fixed phrase is caso contrário, meaning 'otherwise'."
+   },
+   {
+    "s": "Leve um casaco, ___ você vai passar frio.",
+    "a": "senão",
+    "o": [
+     "enquanto",
+     "embora",
+     "conforme",
+     "senão"
+    ],
+    "en": "Take a coat, otherwise you will be cold.",
+    "why": "Senão (one word) means 'otherwise' and links the warning to the advice."
+   },
+   {
+    "s": "Confirme sua presença até sexta; ___, perderá a reserva.",
+    "a": "do contrário",
+    "o": [
+     "do contrário",
+     "ao contrário",
+     "pelo contrário",
+     "no entanto"
+    ],
+    "en": "Confirm your attendance by Friday; otherwise, you will lose the reservation.",
+    "why": "Do contrário introduces the result if the condition is not met."
+   },
+   {
+    "s": "Siga as instruções do manual; ___, o aparelho pode queimar.",
+    "a": "caso contrário",
+    "o": [
+     "ao contrário",
+     "caso contrário",
+     "pelo contrário",
+     "em contrário"
+    ],
+    "en": "Follow the instructions in the manual; otherwise, the device may burn out.",
+    "why": "Caso contrário means 'otherwise'; the other options do not."
+   },
+   {
+    "s": "Saia agora; ___, você vai perder o ônibus.",
+    "a": "do contrário",
+    "o": [
+     "pelo contrário",
+     "ao contrário",
+     "do contrário",
+     "em contrário"
+    ],
+    "en": "Leave now; otherwise, you will miss the bus.",
+    "why": "Do contrário states the consequence of not leaving now."
+   },
+   {
+    "s": "Desligue o forno agora; ___, o bolo vai queimar.",
+    "a": "caso contrário",
+    "o": [
+     "ao contrário",
+     "pelo contrário",
+     "por contrário",
+     "caso contrário"
+    ],
+    "en": "Turn off the oven now; otherwise, the cake will burn.",
+    "why": "Caso contrário is the 'otherwise' phrase; ao contrário means 'on the contrary'."
+   },
+   {
+    "s": "Anote o endereço, ___ você pode esquecer onde fica.",
+    "a": "senão",
+    "o": [
+     "senão",
+     "quando",
+     "embora",
+     "conforme"
+    ],
+    "en": "Write down the address, otherwise you may forget where it is.",
+    "why": "Senão links advice to the bad result of ignoring it."
+   },
+   {
+    "s": "Responda ao e-mail hoje; ___, o cliente procurará outra empresa.",
+    "a": "caso contrário",
+    "o": [
+     "ao contrário",
+     "caso contrário",
+     "pelo contrário",
+     "em contrário"
+    ],
+    "en": "Reply to the email today; otherwise, the client will look for another company.",
+    "why": "Caso contrário introduces the consequence of not replying."
+   }
+  ],
+  "passiva-agente-formal": [
+   {
+    "s": "O projeto foi aprovado ___ Senado ontem à noite.",
+    "a": "pelo",
+    "o": [
+     "por",
+     "do",
+     "pelo",
+     "ao"
+    ],
+    "en": "The project was approved by the Senate last night.",
+    "why": "The agent is introduced by por + o, which contracts to pelo."
+   },
+   {
+    "s": "As provas foram corrigidas ___ professores do curso.",
+    "a": "pelos",
+    "o": [
+     "pelas",
+     "pelo",
+     "pela",
+     "pelos"
+    ],
+    "en": "The tests were corrected by the teachers of the course.",
+    "why": "The masculine plural agent needs pelos."
+   },
+   {
+    "s": "Os relatórios ___ publicados pela comissão ontem.",
+    "a": "foram",
+    "o": [
+     "foram",
+     "foi",
+     "será",
+     "seriam"
+    ],
+    "en": "The reports were published by the committee yesterday.",
+    "why": "Ser agrees with the plural subject and is in the past (foram)."
+   },
+   {
+    "s": "A ponte será inaugurada ___ prefeito no sábado.",
+    "a": "pelo",
+    "o": [
+     "de",
+     "pelo",
+     "em",
+     "com"
+    ],
+    "en": "The bridge will be inaugurated by the mayor on Saturday.",
+    "why": "The agent of the passive takes por + o (pelo)."
+   },
+   {
+    "s": "A cantora foi aplaudida ___ plateia durante dez minutos.",
+    "a": "pela",
+    "o": [
+     "pelo",
+     "da",
+     "pela",
+     "na"
+    ],
+    "en": "The singer was applauded by the audience for ten minutes.",
+    "why": "Plateia is feminine, so the agent takes pela."
+   },
+   {
+    "s": "A reunião foi ___ pelo diretor.",
+    "a": "convocada",
+    "o": [
+     "convocado",
+     "convocados",
+     "convocar",
+     "convocada"
+    ],
+    "en": "The meeting was called by the director.",
+    "why": "The participle agrees with the feminine singular subject (convocada)."
+   },
+   {
+    "s": "Os dois ladrões foram presos ___ polícia.",
+    "a": "pela",
+    "o": [
+     "pela",
+     "de",
+     "em",
+     "com"
+    ],
+    "en": "The two thieves were arrested by the federal police.",
+    "why": "The agent is introduced by por + a, contracted to pela."
+   },
+   {
+    "s": "A decisão foi tomada ___ todos os ministros.",
+    "a": "por",
+    "o": [
+     "pelo",
+     "por",
+     "pela",
+     "de"
+    ],
+    "en": "The decision was made by all the ministers.",
+    "why": "Before todos, the agent takes plain por, with no contraction."
+   },
+   {
+    "s": "Os erros foram ___ pelo revisor do jornal.",
+    "a": "corrigidos",
+    "o": [
+     "corrigido",
+     "corrigida",
+     "corrigidos",
+     "corrigir"
+    ],
+    "en": "The mistakes were corrected by the newspaper's proofreader.",
+    "why": "The participle agrees with the masculine plural subject (corrigidos)."
+   },
+   {
+    "s": "Os convites foram enviados ___ organizadoras da festa.",
+    "a": "pelas",
+    "o": [
+     "pelos",
+     "das",
+     "nas",
+     "pelas"
+    ],
+    "en": "The invitations were sent by the organizers of the party.",
+    "why": "The feminine plural agent needs pelas."
+   }
+  ],
+  "passiva-ficar-ir": [
+   {
+    "s": "A casa ___ destruída depois do incêndio.",
+    "a": "ficou",
+    "o": [
+     "ficou",
+     "ficar",
+     "ficando",
+     "fique"
+    ],
+    "en": "The house was left destroyed after the fire.",
+    "why": "Ficou + participle expresses the resulting state."
+   },
+   {
+    "s": "Os convidados ficaram ___ com a notícia.",
+    "a": "emocionados",
+    "o": [
+     "emocionado",
+     "emocionados",
+     "emocionar",
+     "emocionando"
+    ],
+    "en": "The guests were moved by the news.",
+    "why": "The participle agrees with the masculine plural subject (emocionados)."
+   },
+   {
+    "s": "O produto ___ acompanhado de um manual de instruções.",
+    "a": "vem",
+    "o": [
+     "tem",
+     "faz",
+     "vem",
+     "põe"
+    ],
+    "en": "The product comes with an instruction manual.",
+    "why": "Vir + acompanhado is the fixed way to say that something comes with something."
+   },
+   {
+    "s": "Os problemas vão ___ resolvidos aos poucos.",
+    "a": "sendo",
+    "o": [
+     "sido",
+     "tendo",
+     "estando",
+     "sendo"
+    ],
+    "en": "The problems are being solved little by little.",
+    "why": "Ir + sendo + participle shows a gradual process."
+   },
+   {
+    "s": "A janela ficou ___ a noite toda.",
+    "a": "aberta",
+    "o": [
+     "aberta",
+     "aberto",
+     "abrir",
+     "abrindo"
+    ],
+    "en": "The window stayed open all night.",
+    "why": "The participle agrees with the feminine singular subject (aberta)."
+   },
+   {
+    "s": "As lojas ___ fechadas durante a pandemia.",
+    "a": "ficaram",
+    "o": [
+     "ficou",
+     "ficaram",
+     "ficar",
+     "ficando"
+    ],
+    "en": "The shops stayed closed during the pandemic.",
+    "why": "Ficar agrees with the plural subject (ficaram) and links to the participle."
+   },
+   {
+    "s": "O relatório vem ___ de gráficos e tabelas.",
+    "a": "acompanhado",
+    "o": [
+     "acompanhar",
+     "acompanhando",
+     "acompanhado",
+     "acompanhada"
+    ],
+    "en": "The report comes accompanied by charts and tables.",
+    "why": "Vem + participle, agreeing with the masculine singular subject (acompanhado)."
+   },
+   {
+    "s": "Nós ___ aliviados com o resultado do exame.",
+    "a": "ficamos",
+    "o": [
+     "ficam",
+     "ficarem",
+     "ficando",
+     "ficamos"
+    ],
+    "en": "We were relieved with the result of the exam.",
+    "why": "Ficar agrees with nós (ficamos) before the participle."
+   },
+   {
+    "s": "Essas ideias vêm ___ discutidas há muitos anos.",
+    "a": "sendo",
+    "o": [
+     "sendo",
+     "sido",
+     "tendo",
+     "ser"
+    ],
+    "en": "These ideas have been discussed for many years.",
+    "why": "Vir + sendo + participle shows a process that continues up to now."
+   },
+   {
+    "s": "As ruas ficaram ___ depois da chuva forte.",
+    "a": "alagadas",
+    "o": [
+     "alagados",
+     "alagadas",
+     "alagar",
+     "alagando"
+    ],
+    "en": "The streets were flooded after the heavy rain.",
+    "why": "The participle agrees with the feminine plural subject (alagadas)."
+   }
+  ],
+  "se-indeterminacao": [
+   {
+    "s": "___ de funcionários com experiência em vendas.",
+    "a": "Precisa-se",
+    "o": [
+     "Precisam-se",
+     "Precisamos-se",
+     "Precisa-se",
+     "Precisar-se"
+    ],
+    "en": "Employees with sales experience are needed.",
+    "why": "With a prepositioned verb the form stays singular: precisa-se de."
+   },
+   {
+    "s": "Neste hospital, ___ de pessoas doentes com carinho.",
+    "a": "cuida-se",
+    "o": [
+     "cuidam-se",
+     "cuidamos-se",
+     "cuidar-se",
+     "cuida-se"
+    ],
+    "en": "In this hospital, sick people are cared for with kindness.",
+    "why": "Cuidar de takes a preposition, so the verb stays singular (cuida-se)."
+   },
+   {
+    "s": "Trata-se ___ um problema muito sério.",
+    "a": "de",
+    "o": [
+     "de",
+     "em",
+     "com",
+     "a"
+    ],
+    "en": "It is a very serious problem.",
+    "why": "Tratar-se requires the preposition de."
+   },
+   {
+    "s": "Aqui ___ bem, longe do barulho da cidade.",
+    "a": "vive-se",
+    "o": [
+     "vivem-se",
+     "vive-se",
+     "viver-se",
+     "vivemos-se"
+    ],
+    "en": "One lives well here, far from the noise of the city.",
+    "why": "An indeterminate subject takes the 3rd person singular + se (vive-se)."
+   },
+   {
+    "s": "Nesta empresa, confia-se ___ trabalho em equipe.",
+    "a": "no",
+    "o": [
+     "do",
+     "com",
+     "no",
+     "pelo"
+    ],
+    "en": "In this company, people trust teamwork.",
+    "why": "Confiar takes em, so the preposition is em + o = no."
+   },
+   {
+    "s": "Na reunião, ___ de cortes no orçamento da escola.",
+    "a": "falou-se",
+    "o": [
+     "falaram-se",
+     "falarem-se",
+     "falamos-se",
+     "falou-se"
+    ],
+    "en": "In the meeting, people spoke of cuts to the school budget.",
+    "why": "Falar de keeps the verb in the singular (falou-se), even before a plural noun."
+   },
+   {
+    "s": "Na cidade, ___ da honestidade do prefeito.",
+    "a": "duvida-se",
+    "o": [
+     "duvida-se",
+     "duvidam-se",
+     "duvidar-se",
+     "duvidamos-se"
+    ],
+    "en": "In the city, people doubt the mayor's honesty.",
+    "why": "Duvidar de requires a preposition, so the verb is singular + se."
+   },
+   {
+    "s": "No jornal, ___ de repórteres com formação em jornalismo.",
+    "a": "necessita-se",
+    "o": [
+     "necessitam-se",
+     "necessita-se",
+     "necessitar-se",
+     "necessitamos-se"
+    ],
+    "en": "The newspaper needs reporters with a journalism degree.",
+    "why": "Necessitar de is prepositioned, so the verb stays singular."
+   },
+   {
+    "s": "Nesta casa, ___ em Deus e na família.",
+    "a": "acredita-se",
+    "o": [
+     "acreditam-se",
+     "acreditar-se",
+     "acredita-se",
+     "acreditamos-se"
+    ],
+    "en": "In this house, people believe in God and in family.",
+    "why": "Acreditar em takes a preposition, so the verb is singular + se."
+   },
+   {
+    "s": "Hoje em dia, ___ cada vez mais de saúde mental.",
+    "a": "fala-se",
+    "o": [
+     "falam-se",
+     "falar-se",
+     "falamos-se",
+     "fala-se"
+    ],
+    "en": "Nowadays, people talk more and more about mental health.",
+    "why": "Falar de gives an indeterminate subject: singular verb + se."
+   }
+  ],
+  "gerundio-adverbial": [
+   {
+    "s": "___ em casa, liguei para minha mãe.",
+    "a": "Chegando",
+    "o": [
+     "Chegando",
+     "Chegar",
+     "Chegado",
+     "Chegue"
+    ],
+    "en": "Arriving home, I called my mother.",
+    "why": "A gerund clause opens the sentence and expresses time."
+   },
+   {
+    "s": "___ da notícia, ela começou a chorar.",
+    "a": "Sabendo",
+    "o": [
+     "Saber",
+     "Sabendo",
+     "Sabido",
+     "Sabe"
+    ],
+    "en": "Knowing about the news, she started to cry.",
+    "why": "The gerund (sabendo) expresses cause with the same subject."
+   },
+   {
+    "s": "___ a janela, senti o ar frio da manhã.",
+    "a": "Abrindo",
+    "o": [
+     "Abrir",
+     "Aberto",
+     "Abrindo",
+     "Abre"
+    ],
+    "en": "Opening the window, I felt the cold morning air.",
+    "why": "The gerund shows an action simultaneous with the main verb."
+   },
+   {
+    "s": "Não ___ o caminho, o turista pediu ajuda.",
+    "a": "conhecendo",
+    "o": [
+     "conhecer",
+     "conhecido",
+     "conhece",
+     "conhecendo"
+    ],
+    "en": "Not knowing the way, the tourist asked for help.",
+    "why": "The gerund (conhecendo) gives the cause, and não negates it."
+   },
+   {
+    "s": "Ela ficou horas na biblioteca, ___ para o exame.",
+    "a": "estudando",
+    "o": [
+     "estudando",
+     "estudar",
+     "estudado",
+     "estuda"
+    ],
+    "en": "She stayed in the library for hours, studying for the exam.",
+    "why": "The gerund (estudando) shows the manner of the action."
+   },
+   {
+    "s": "___ muito, o atleta chegou cansado ao fim da prova.",
+    "a": "Correndo",
+    "o": [
+     "Correr",
+     "Correndo",
+     "Corrido",
+     "Corre"
+    ],
+    "en": "Running a lot, the athlete reached the end of the race tired.",
+    "why": "The gerund (correndo) gives the cause with the athlete as subject."
+   },
+   {
+    "s": "___ o jantar, ele ouvia música no rádio.",
+    "a": "Preparando",
+    "o": [
+     "Preparar",
+     "Preparam",
+     "Preparando",
+     "Prepara"
+    ],
+    "en": "Preparing dinner, he listened to music on the radio.",
+    "why": "The gerund expresses an action happening at the same time."
+   },
+   {
+    "s": "___ cedo, conseguimos evitar o trânsito.",
+    "a": "Saindo",
+    "o": [
+     "Sair",
+     "Saia",
+     "Saímos",
+     "Saindo"
+    ],
+    "en": "Leaving early, we managed to avoid the traffic.",
+    "why": "The gerund (saindo) gives the condition or cause of the result."
+   },
+   {
+    "s": "___ o resultado, a equipe comemorou muito.",
+    "a": "Vendo",
+    "o": [
+     "Vendo",
+     "Ver",
+     "Vi",
+     "Vê"
+    ],
+    "en": "Seeing the result, the team celebrated a lot.",
+    "why": "The gerund (vendo) opens the clause and shares the subject."
+   },
+   {
+    "s": "___ em casa, ela economiza o tempo do trajeto.",
+    "a": "Trabalhando",
+    "o": [
+     "Trabalhar",
+     "Trabalhando",
+     "Trabalhado",
+     "Trabalha"
+    ],
+    "en": "Working at home, she saves the travel time.",
+    "why": "The gerund expresses the manner or cause of the saving."
+   }
+  ],
+  "participio-absoluto": [
+   {
+    "s": "___ a reunião, todos foram almoçar.",
+    "a": "Terminada",
+    "o": [
+     "Terminado",
+     "Terminadas",
+     "Terminada",
+     "Termine"
+    ],
+    "en": "Once the meeting was over, everyone went to lunch.",
+    "why": "The participle agrees with the feminine singular noun reunião."
+   },
+   {
+    "s": "___ as contas, restou pouco dinheiro no fim do mês.",
+    "a": "Feitas",
+    "o": [
+     "Feito",
+     "Fazem",
+     "Faz",
+     "Feitas"
+    ],
+    "en": "Once the sums were done, little money was left at the end of the month.",
+    "why": "The participle agrees with the feminine plural noun contas."
+   },
+   {
+    "s": "___ o sinal, os corredores partiram rapidamente.",
+    "a": "Dado",
+    "o": [
+     "Dado",
+     "Dada",
+     "Dados",
+     "Dar"
+    ],
+    "en": "Once the signal was given, the runners set off quickly.",
+    "why": "The participle agrees with the masculine singular noun sinal."
+   },
+   {
+    "s": "___ as provas, os alunos saíram da sala.",
+    "a": "Entregues",
+    "o": [
+     "Entregue",
+     "Entregues",
+     "Entregar",
+     "Entregado"
+    ],
+    "en": "Once the tests were handed in, the students left the room.",
+    "why": "The participle agrees with the feminine plural noun provas."
+   },
+   {
+    "s": "___ a lei, o governo organizou uma cerimônia.",
+    "a": "Aprovada",
+    "o": [
+     "Aprovado",
+     "Aprovar",
+     "Aprovada",
+     "Aprovam"
+    ],
+    "en": "Once the law was approved, the government held a ceremony.",
+    "why": "The participle agrees with the feminine singular noun lei."
+   },
+   {
+    "s": "___ os convidados, a festa finalmente começou.",
+    "a": "Chegados",
+    "o": [
+     "Chegado",
+     "Chegam",
+     "Chegar",
+     "Chegados"
+    ],
+    "en": "Once the guests had arrived, the party finally began.",
+    "why": "The participle agrees with the masculine plural noun convidados."
+   },
+   {
+    "s": "___ o jantar, a família foi à sala assistir ao filme.",
+    "a": "Servido",
+    "o": [
+     "Servido",
+     "Servir",
+     "Servindo",
+     "Servida"
+    ],
+    "en": "Once dinner was served, the family went to the living room to watch the film.",
+    "why": "The participle agrees with the masculine singular noun jantar."
+   },
+   {
+    "s": "___ as janelas, o vento já não entrava na casa.",
+    "a": "Fechadas",
+    "o": [
+     "Fechado",
+     "Fechadas",
+     "Fechar",
+     "Fechem"
+    ],
+    "en": "With the windows closed, the wind no longer came into the house.",
+    "why": "The participle agrees with the feminine plural noun janelas."
+   },
+   {
+    "s": "___ a data do exame, os estudantes começaram a revisar.",
+    "a": "Marcada",
+    "o": [
+     "Marcado",
+     "Marcar",
+     "Marcada",
+     "Marcam"
+    ],
+    "en": "Once the exam date was set, the students began to review.",
+    "why": "The participle agrees with the feminine singular noun data."
+   },
+   {
+    "s": "___ os documentos, o juiz proferiu a sentença.",
+    "a": "Lidos",
+    "o": [
+     "Lido",
+     "Ler",
+     "Leem",
+     "Lidos"
+    ],
+    "en": "Once the documents were read, the judge issued the sentence.",
+    "why": "The participle agrees with the masculine plural noun documentos."
+   }
+  ],
+  "reduzidas-infinitivo": [
+   {
+    "s": "___ sair de casa, lembrei que tinha esquecido a chave.",
+    "a": "Ao",
+    "o": [
+     "Ao",
+     "Por",
+     "Sem",
+     "Até"
+    ],
+    "en": "When leaving the house, I remembered that I had forgotten the key.",
+    "why": "Ao + infinitive expresses the moment an action happens."
+   },
+   {
+    "s": "Ela foi elogiada ___ chegar sempre no horário.",
+    "a": "por",
+    "o": [
+     "com",
+     "por",
+     "sem",
+     "até"
+    ],
+    "en": "She was praised for always arriving on time.",
+    "why": "Por + infinitive gives the reason in a reduced clause."
+   },
+   {
+    "s": "Ele pediu perdão ___ esquecer o aniversário da amiga.",
+    "a": "por",
+    "o": [
+     "em",
+     "de",
+     "por",
+     "com"
+    ],
+    "en": "He apologised for forgetting his friend's birthday.",
+    "why": "Por + infinitive gives the reason in a reduced clause."
+   },
+   {
+    "s": "Agradeço ___ ajudar a nossa família nos momentos difíceis.",
+    "a": "por",
+    "o": [
+     "em",
+     "ao",
+     "de",
+     "por"
+    ],
+    "en": "I thank you for helping our family in difficult times.",
+    "why": "Agradecer por + infinitive names what we are thankful for."
+   },
+   {
+    "s": "Ela entrou na sala ___ bater à porta.",
+    "a": "sem",
+    "o": [
+     "sem",
+     "até",
+     "por",
+     "com"
+    ],
+    "en": "She entered the room without knocking on the door.",
+    "why": "Sem + infinitive means 'without doing'."
+   },
+   {
+    "s": "O jogador foi expulso ___ agredir o árbitro.",
+    "a": "por",
+    "o": [
+     "de",
+     "por",
+     "até",
+     "com"
+    ],
+    "en": "The player was sent off for attacking the referee.",
+    "why": "Por + infinitive gives the cause of the punishment."
+   },
+   {
+    "s": "___ ligar o computador, vi que a tela estava quebrada.",
+    "a": "Ao",
+    "o": [
+     "Em",
+     "De",
+     "Ao",
+     "Com"
+    ],
+    "en": "When I turned on the computer, I saw that the screen was broken.",
+    "why": "Ao + infinitive marks the moment of the discovery."
+   },
+   {
+    "s": "Ele saiu da sala ___ dizer uma palavra.",
+    "a": "sem",
+    "o": [
+     "em",
+     "de",
+     "com",
+     "sem"
+    ],
+    "en": "He left the room without saying a word.",
+    "why": "Sem + infinitive expresses an action not done."
+   },
+   {
+    "s": "___ abrir o armário, encontrei cartas antigas.",
+    "a": "Ao",
+    "o": [
+     "Ao",
+     "Em",
+     "De",
+     "Com"
+    ],
+    "en": "On opening the cupboard, I found old letters.",
+    "why": "Ao + infinitive expresses time, 'upon doing'."
+   },
+   {
+    "s": "Ele trabalha todos os dias ___ reclamar.",
+    "a": "sem",
+    "o": [
+     "até",
+     "sem",
+     "por",
+     "com"
+    ],
+    "en": "He works every day without complaining.",
+    "why": "Sem + infinitive describes the manner 'without doing'."
+   }
+  ],
+  "relativo-cujo": [
+   {
+    "s": "O professor ___ livro li ganhou um prêmio.",
+    "a": "cujo",
+    "o": [
+     "cuja",
+     "cujos",
+     "cujo",
+     "cujas"
+    ],
+    "en": "The teacher whose book I read won a prize.",
+    "why": "Cujo agrees with the masculine singular noun livro."
+   },
+   {
+    "s": "Conheço uma mulher ___ filha é cantora.",
+    "a": "cuja",
+    "o": [
+     "cujo",
+     "cujos",
+     "cujas",
+     "cuja"
+    ],
+    "en": "I know a woman whose daughter is a singer.",
+    "why": "Cuja agrees with the feminine singular noun filha."
+   },
+   {
+    "s": "O vizinho ___ filhos tocam violino mudou-se ontem.",
+    "a": "cujos",
+    "o": [
+     "cujos",
+     "cuja",
+     "cujo",
+     "cujas"
+    ],
+    "en": "The neighbor whose children play the violin moved yesterday.",
+    "why": "Cujos agrees with the masculine plural noun filhos, not with the owner."
+   },
+   {
+    "s": "A casa ___ janelas são azuis fica na esquina.",
+    "a": "cujas",
+    "o": [
+     "cujo",
+     "cujas",
+     "cuja",
+     "cujos"
+    ],
+    "en": "The house whose windows are blue is on the corner.",
+    "why": "Cujas agrees with the feminine plural noun janelas."
+   },
+   {
+    "s": "Li um artigo ___ autor é um jornalista famoso.",
+    "a": "cujo",
+    "o": [
+     "cujos",
+     "cuja",
+     "cujo",
+     "cujas"
+    ],
+    "en": "I read an article whose author is a famous journalist.",
+    "why": "Cujo agrees with the masculine singular noun autor."
+   },
+   {
+    "s": "Esta é a empresa ___ sede fica em Curitiba.",
+    "a": "cuja",
+    "o": [
+     "cujo",
+     "cujas",
+     "cujos",
+     "cuja"
+    ],
+    "en": "This is the company whose headquarters is in Curitiba.",
+    "why": "Cuja agrees with the feminine singular noun sede."
+   },
+   {
+    "s": "Encontrei os alunos ___ notas foram as melhores da turma.",
+    "a": "cujas",
+    "o": [
+     "cujas",
+     "cujo",
+     "cuja",
+     "cujos"
+    ],
+    "en": "I met the students whose grades were the best in the class.",
+    "why": "Cujas agrees with notas (feminine plural), not with alunos."
+   },
+   {
+    "s": "É um filme ___ final surpreendeu todo o público.",
+    "a": "cujo",
+    "o": [
+     "cuja",
+     "cujo",
+     "cujos",
+     "cujas"
+    ],
+    "en": "It is a film whose ending surprised the whole audience.",
+    "why": "Cujo agrees with the masculine singular noun final."
+   },
+   {
+    "s": "Conheci um escritor ___ obras já foram traduzidas.",
+    "a": "cujas",
+    "o": [
+     "cujo",
+     "cuja",
+     "cujas",
+     "cujos"
+    ],
+    "en": "I met a writer whose works have already been translated.",
+    "why": "Cujas agrees with the feminine plural noun obras, not with the writer."
+   },
+   {
+    "s": "A cidade ___ praias são famosas recebe muitos turistas.",
+    "a": "cujas",
+    "o": [
+     "cuja",
+     "cujo",
+     "cujos",
+     "cujas"
+    ],
+    "en": "The city whose beaches are famous receives many tourists.",
+    "why": "Cujas agrees with the feminine plural noun praias."
+   }
+  ],
+  "relativo-sem-antecedente": [
+   {
+    "s": "Tudo ___ ele disse era verdade.",
+    "a": "o que",
+    "o": [
+     "o que",
+     "a que",
+     "em que",
+     "por que"
+    ],
+    "en": "Everything he said was true.",
+    "why": "Tudo o que is the relative pronoun for 'everything that'."
+   },
+   {
+    "s": "___ estuda com atenção aprende mais depressa.",
+    "a": "Quem",
+    "o": [
+     "Que",
+     "Quem",
+     "Qual",
+     "Quanto"
+    ],
+    "en": "Whoever studies carefully learns faster.",
+    "why": "Quem means 'whoever' for people with no antecedent."
+   },
+   {
+    "s": "Não entendi aquilo ___ você explicou na aula.",
+    "a": "que",
+    "o": [
+     "quem",
+     "onde",
+     "que",
+     "cujo"
+    ],
+    "en": "I did not understand what you explained in class.",
+    "why": "Aquilo is followed by que to mean 'that which'."
+   },
+   {
+    "s": "Ela contou a todos ___ tinha acontecido na viagem.",
+    "a": "o que",
+    "o": [
+     "que o",
+     "a que",
+     "em que",
+     "o que"
+    ],
+    "en": "She told everyone what had happened on the trip.",
+    "why": "O que means 'what' with no noun before it."
+   },
+   {
+    "s": "Aprecio ___ trabalha com honestidade e respeito.",
+    "a": "quem",
+    "o": [
+     "quem",
+     "que",
+     "onde",
+     "cujo"
+    ],
+    "en": "I appreciate those who work with honesty and respect.",
+    "why": "Quem refers to people in general and takes a singular verb."
+   },
+   {
+    "s": "Você pode levar tudo ___ quiser para a viagem.",
+    "a": "o que",
+    "o": [
+     "em que",
+     "o que",
+     "a que",
+     "por que"
+    ],
+    "en": "You can take everything you want for the trip.",
+    "why": "Tudo o que links 'everything' to the verb that follows."
+   },
+   {
+    "s": "Esqueça ___ ele disse e comece de novo.",
+    "a": "aquilo que",
+    "o": [
+     "aquilo em",
+     "aquilo de",
+     "aquilo que",
+     "aquilo por"
+    ],
+    "en": "Forget what he said and start over.",
+    "why": "Aquilo que means 'that which', with no noun before it."
+   },
+   {
+    "s": "___ tem pressa não deve ficar na fila.",
+    "a": "Quem",
+    "o": [
+     "Que",
+     "Cujo",
+     "Onde",
+     "Quem"
+    ],
+    "en": "Whoever is in a hurry should not stay in the line.",
+    "why": "Quem is the pronoun for 'whoever', a person in general."
+   },
+   {
+    "s": "Os moradores agradeceram a ___ ajudou na reforma.",
+    "a": "quem",
+    "o": [
+     "quem",
+     "que",
+     "onde",
+     "cujo"
+    ],
+    "en": "The residents thanked whoever helped with the renovation.",
+    "why": "A quem means 'to whoever' and needs no antecedent."
+   },
+   {
+    "s": "Ninguém sabe ___ aconteceu naquela noite.",
+    "a": "o que",
+    "o": [
+     "a que",
+     "o que",
+     "em que",
+     "de que"
+    ],
+    "en": "Nobody knows what happened that night.",
+    "why": "O que is the relative 'what' with no antecedent."
+   }
+  ],
+  "relativo-o-qual": [
+   {
+    "s": "A empresa para ___ trabalho abriu novas vagas.",
+    "a": "a qual",
+    "o": [
+     "o qual",
+     "as quais",
+     "a qual",
+     "os quais"
+    ],
+    "en": "The company for which I work opened new positions.",
+    "why": "'Empresa' is feminine singular, so after 'para' the pronoun is 'a qual'."
+   },
+   {
+    "s": "Os projetos sobre ___ falamos ontem foram aprovados.",
+    "a": "os quais",
+    "o": [
+     "o qual",
+     "a qual",
+     "as quais",
+     "os quais"
+    ],
+    "en": "The projects we talked about yesterday were approved.",
+    "why": "'Projetos' is masculine plural, so the pronoun is 'os quais'."
+   },
+   {
+    "s": "A rua na ___ moro é muito tranquila.",
+    "a": "qual",
+    "o": [
+     "qual",
+     "quais",
+     "cujo",
+     "quem"
+    ],
+    "en": "The street on which I live is very quiet.",
+    "why": "'Na qual' (em + a qual) agrees with feminine singular 'rua'."
+   },
+   {
+    "s": "As pessoas com ___ conversei gostaram da proposta.",
+    "a": "as quais",
+    "o": [
+     "a qual",
+     "as quais",
+     "o qual",
+     "os quais"
+    ],
+    "en": "The people with whom I spoke liked the proposal.",
+    "why": "'Pessoas' is feminine plural, so the pronoun is 'as quais'."
+   },
+   {
+    "s": "O prédio em frente ao ___ fica o banco é muito antigo.",
+    "a": "qual",
+    "o": [
+     "quais",
+     "quem",
+     "qual",
+     "cujo"
+    ],
+    "en": "The building in front of which the bank stands is very old.",
+    "why": "'Ao qual' agrees with masculine singular 'prédio'."
+   },
+   {
+    "s": "O diretor, ___ chegou cedo, abriu a reunião.",
+    "a": "o qual",
+    "o": [
+     "a qual",
+     "os quais",
+     "as quais",
+     "o qual"
+    ],
+    "en": "The director, who arrived early, opened the meeting.",
+    "why": "'O qual' replaces masculine singular 'diretor' in an explanatory clause."
+   },
+   {
+    "s": "Ela tem duas irmãs, a mais velha das ___ mora em Recife.",
+    "a": "quais",
+    "o": [
+     "quais",
+     "qual",
+     "quem",
+     "cujas"
+    ],
+    "en": "She has two sisters, the oldest of whom lives in Recife.",
+    "why": "'Das quais' refers back to the plural 'irmãs'."
+   },
+   {
+    "s": "A tese, à ___ dediquei dois anos, foi publicada.",
+    "a": "qual",
+    "o": [
+     "quais",
+     "qual",
+     "quem",
+     "cujo"
+    ],
+    "en": "The thesis, to which I devoted two years, was published.",
+    "why": "'À qual' (a + a qual) agrees with feminine singular 'tese'."
+   },
+   {
+    "s": "As leis, segundo ___ todos são iguais, protegem o cidadão.",
+    "a": "as quais",
+    "o": [
+     "o qual",
+     "a qual",
+     "as quais",
+     "os quais"
+    ],
+    "en": "The laws, according to which everyone is equal, protect the citizen.",
+    "why": "'Leis' is feminine plural, so 'as quais' is required."
+   },
+   {
+    "s": "Os alunos, entre ___ estava o meu filho, foram premiados.",
+    "a": "os quais",
+    "o": [
+     "o qual",
+     "a qual",
+     "as quais",
+     "os quais"
+    ],
+    "en": "The students, among whom was my son, were awarded.",
+    "why": "'Alunos' is masculine plural, so 'os quais' follows 'entre'."
+   }
+  ],
+  "proclise-atrativas": [
+   {
+    "s": "Eu cheguei atrasado porque ninguém ___ explicou o caminho.",
+    "a": "me",
+    "o": [
+     "me",
+     "te",
+     "se",
+     "nos"
+    ],
+    "en": "I arrived late because nobody explained the way to me.",
+    "why": "'Ninguém' attracts the clitic before the verb, and 'me' matches 'eu'."
+   },
+   {
+    "s": "Nós ainda ___ lembramos do primeiro dia de aula.",
+    "a": "nos",
+    "o": [
+     "me",
+     "nos",
+     "se",
+     "te"
+    ],
+    "en": "We still remember our first day of school.",
+    "why": "The adverb 'ainda' attracts the pronoun, and 'nos' matches 'nós'."
+   },
+   {
+    "s": "Embora ele ___ esforce muito, os resultados demoram.",
+    "a": "se",
+    "o": [
+     "me",
+     "nos",
+     "se",
+     "te"
+    ],
+    "en": "Although he tries hard, the results take time.",
+    "why": "After the conjunction 'embora' the reflexive 'se' goes before the verb."
+   },
+   {
+    "s": "O cliente reclamou, mas ninguém ___ respondeu até agora.",
+    "a": "lhe",
+    "o": [
+     "me",
+     "nos",
+     "se",
+     "lhe"
+    ],
+    "en": "The customer complained, but nobody has answered him so far.",
+    "why": "'Ninguém' attracts the pronoun, and 'lhe' refers to the customer."
+   },
+   {
+    "s": "Pedro, sei que ninguém ___ ajudou com a mudança.",
+    "a": "te",
+    "o": [
+     "te",
+     "me",
+     "nos",
+     "se"
+    ],
+    "en": "Pedro, I know nobody helped you with the move.",
+    "why": "'Que' and 'ninguém' attract the clitic, and 'te' refers to Pedro."
+   },
+   {
+    "s": "Todos ___ queixaram do barulho durante a madrugada.",
+    "a": "se",
+    "o": [
+     "me",
+     "se",
+     "nos",
+     "te"
+    ],
+    "en": "Everyone complained about the noise during the early hours.",
+    "why": "'Todos' attracts the pronoun, and 'se' agrees with the third person plural verb."
+   },
+   {
+    "s": "O gerente chegou e todos ___ cumprimentaram com um sorriso.",
+    "a": "o",
+    "o": [
+     "me",
+     "te",
+     "o",
+     "nos"
+    ],
+    "en": "The manager arrived and everyone greeted him with a smile.",
+    "why": "'Todos' attracts the pronoun, and 'o' stands for the manager."
+   },
+   {
+    "s": "A professora entrou e os alunos logo ___ cumprimentaram.",
+    "a": "a",
+    "o": [
+     "me",
+     "lhe",
+     "nos",
+     "a"
+    ],
+    "en": "The teacher came in and the students soon greeted her.",
+    "why": "'Logo' attracts the pronoun, and 'a' stands for the teacher."
+   },
+   {
+    "s": "Eu avisei os colegas, mas ninguém ___ respondeu.",
+    "a": "lhes",
+    "o": [
+     "lhes",
+     "me",
+     "nos",
+     "se"
+    ],
+    "en": "I notified my colleagues, but nobody answered them.",
+    "why": "'Ninguém' attracts the pronoun, and 'lhes' refers to the plural colleagues."
+   },
+   {
+    "s": "Eu nunca ___ esquecerei daquela viagem a Salvador.",
+    "a": "me",
+    "o": [
+     "se",
+     "me",
+     "nos",
+     "te"
+    ],
+    "en": "I will never forget that trip to Salvador.",
+    "why": "'Nunca' attracts the clitic, and 'me' matches the subject 'eu'."
+   }
+  ],
+  "colocacao-pronome-formal": [
+   {
+    "s": "___ os documentos na secretaria ontem.",
+    "a": "Entregaram-nos",
+    "o": [
+     "Entregaram-no",
+     "Entregaram-os",
+     "Entregaram-nos",
+     "Entregaram-nas"
+    ],
+    "en": "They handed us the documents at the office yesterday.",
+    "why": "A sentence-initial verb takes the pronoun after it, and 'nos' means 'to us'."
+   },
+   {
+    "s": "Os clientes chegam hoje, e é preciso ___ com atenção.",
+    "a": "recebê-los",
+    "o": [
+     "recebê-lo",
+     "recebê-las",
+     "recebê-nos",
+     "recebê-los"
+    ],
+    "en": "The customers arrive today, and we must receive them attentively.",
+    "why": "With the infinitive the pronoun joins after the verb, and 'os' matches 'clientes'."
+   },
+   {
+    "s": "Neste prédio ___ salas comerciais para pequenas empresas.",
+    "a": "alugam-se",
+    "o": [
+     "alugam-se",
+     "aluga-se",
+     "aluguem-se",
+     "alugarem-se"
+    ],
+    "en": "In this building, commercial rooms are rented to small businesses.",
+    "why": "The passive 'se' follows the verb, which agrees with plural 'salas'."
+   },
+   {
+    "s": "___ de um erro grave de cálculo.",
+    "a": "Trata-se",
+    "o": [
+     "Tratam-se",
+     "Trata-se",
+     "Tratar-se",
+     "Trata-lhe"
+    ],
+    "en": "It is a serious calculation error.",
+    "why": "Impersonal 'tratar-se de' stays singular, with the clitic after the verb."
+   },
+   {
+    "s": "Antes de assinar o contrato, ___ com atenção.",
+    "a": "leia-o",
+    "o": [
+     "leia-lo",
+     "leiam-o",
+     "leia-o",
+     "leiam-lo"
+    ],
+    "en": "Before signing the contract, read it carefully.",
+    "why": "Affirmative imperative takes the pronoun after the verb, and 'o' replaces 'contrato'."
+   },
+   {
+    "s": "O gerente ouviu os clientes, ___ com paciência.",
+    "a": "atendendo-os",
+    "o": [
+     "atendendo-as",
+     "atendendo-nos",
+     "atendendo-me",
+     "atendendo-os"
+    ],
+    "en": "The manager listened to the customers, attending to them patiently.",
+    "why": "With the gerund the pronoun follows the verb, and 'os' matches 'clientes'."
+   },
+   {
+    "s": "Prezados clientes, ___ que o prazo foi prorrogado.",
+    "a": "comunico-lhes",
+    "o": [
+     "comunico-lhes",
+     "comunico-lhe",
+     "comunico-os",
+     "comunico-me"
+    ],
+    "en": "Dear customers, I inform you that the deadline was extended.",
+    "why": "In formal letters the pronoun follows the verb, and 'lhes' is plural indirect object."
+   },
+   {
+    "s": "Maria chegou de viagem, e fomos ao aeroporto para ___.",
+    "a": "recebê-la",
+    "o": [
+     "recebê-lo",
+     "recebê-la",
+     "recebê-las",
+     "recebê-los"
+    ],
+    "en": "Maria arrived from a trip, and we went to the airport to meet her.",
+    "why": "The infinitive takes 'la' for feminine singular 'Maria'."
+   },
+   {
+    "s": "Nós fizemos o pedido, e ___ o motivo da recusa.",
+    "a": "explicaram-nos",
+    "o": [
+     "explicaram-me",
+     "explicaram-no",
+     "explicaram-nos",
+     "explicaram-nas"
+    ],
+    "en": "We made the request, and they explained the reason for the refusal to us.",
+    "why": "The pronoun follows the verb in formal style, and 'nos' matches 'nós'."
+   },
+   {
+    "s": "___ de um motorista com experiência.",
+    "a": "Precisa-se",
+    "o": [
+     "Precisam-se",
+     "Precisa-lhe",
+     "Preciso-se",
+     "Precisa-se"
+    ],
+    "en": "A driver with experience is needed.",
+    "why": "Indeterminate 'se' with a verb plus 'de' keeps the verb singular, with enclisis."
+   }
+  ],
+  "perifrases-aspectuais": [
+   {
+    "s": "Eu ___ de ler o relatório agora há pouco.",
+    "a": "acabei",
+    "o": [
+     "acabei",
+     "comecei",
+     "continuei",
+     "passei"
+    ],
+    "en": "I just finished reading the report a moment ago.",
+    "why": "'Acabar de' + infinitive expresses an action that has just ended."
+   },
+   {
+    "s": "Meu irmão vive ___ do trânsito da cidade.",
+    "a": "reclamando",
+    "o": [
+     "reclamar",
+     "reclamando",
+     "reclamado",
+     "reclamou"
+    ],
+    "en": "My brother is always complaining about the city traffic.",
+    "why": "'Viver' + gerund expresses a habit that keeps repeating."
+   },
+   {
+    "s": "Ela deixou ___ fumar há dois anos.",
+    "a": "de",
+    "o": [
+     "a",
+     "por",
+     "de",
+     "em"
+    ],
+    "en": "She stopped smoking two years ago.",
+    "why": "'Deixar de' + infinitive means the action stopped."
+   },
+   {
+    "s": "Ele voltou ___ estudar francês depois das férias.",
+    "a": "a",
+    "o": [
+     "de",
+     "por",
+     "em",
+     "a"
+    ],
+    "en": "He started studying French again after the holidays.",
+    "why": "'Voltar a' + infinitive means doing something again."
+   },
+   {
+    "s": "Os preços ___ subindo desde janeiro.",
+    "a": "vêm",
+    "o": [
+     "vêm",
+     "vem",
+     "veem",
+     "vimos"
+    ],
+    "en": "Prices have been rising since January.",
+    "why": "'Vir' + gerund shows a process that continues, and 'preços' needs the plural 'vêm'."
+   },
+   {
+    "s": "Ela costuma ___ cedo aos domingos.",
+    "a": "acordar",
+    "o": [
+     "acordando",
+     "acordar",
+     "acordou",
+     "acordaria"
+    ],
+    "en": "She usually wakes up early on Sundays.",
+    "why": "'Costumar' is followed by an infinitive to express a habit."
+   },
+   {
+    "s": "O ônibus ainda não passou, mas está ___ chegar.",
+    "a": "para",
+    "o": [
+     "de",
+     "em",
+     "para",
+     "com"
+    ],
+    "en": "The bus has not gone by yet, but it is about to arrive.",
+    "why": "'Estar para' + infinitive means about to happen."
+   },
+   {
+    "s": "Depois da reforma, a loja passou a ___ aos sábados.",
+    "a": "abrir",
+    "o": [
+     "abrindo",
+     "abriu",
+     "aberto",
+     "abrir"
+    ],
+    "en": "After the renovation, the store started opening on Saturdays.",
+    "why": "'Passar a' + infinitive marks the start of a new state."
+   },
+   {
+    "s": "Eles continuam ___ o mesmo erro nos relatórios.",
+    "a": "cometendo",
+    "o": [
+     "cometendo",
+     "cometer",
+     "cometido",
+     "cometem"
+    ],
+    "en": "They keep making the same mistake in the reports.",
+    "why": "'Continuar' + gerund shows that the action goes on."
+   },
+   {
+    "s": "Neste momento, nós ___ revisando o contrato.",
+    "a": "estamos",
+    "o": [
+     "estão",
+     "estamos",
+     "estou",
+     "estar"
+    ],
+    "en": "At the moment, we are reviewing the contract.",
+    "why": "'Estar' + gerund shows an action in progress, and it must agree with 'nós'."
+   }
+  ],
+  "concordancia-verbal-avancada": [
+   {
+    "s": "Mais de um aluno ___ durante a prova.",
+    "a": "desistiu",
+    "o": [
+     "desistiram",
+     "desistem",
+     "desistiu",
+     "desistindo"
+    ],
+    "en": "More than one student gave up during the exam.",
+    "why": "'Mais de um' takes the singular verb."
+   },
+   {
+    "s": "Já ___ dois anos que moro neste bairro.",
+    "a": "faz",
+    "o": [
+     "fazem",
+     "fizeram",
+     "fazemos",
+     "faz"
+    ],
+    "en": "It has been two years since I moved to this neighborhood.",
+    "why": "'Fazer' referring to time is impersonal and stays singular."
+   },
+   {
+    "s": "Na semana passada ___ várias reuniões no escritório.",
+    "a": "houve",
+    "o": [
+     "houve",
+     "houveram",
+     "haviam",
+     "houvemos"
+    ],
+    "en": "Last week there were several meetings at the office.",
+    "why": "Haver meaning exist is impersonal and stays singular."
+   },
+   {
+    "s": "Mais de dez candidatos ___ a mesma vaga.",
+    "a": "disputaram",
+    "o": [
+     "disputou",
+     "disputaram",
+     "disputa",
+     "disputando"
+    ],
+    "en": "More than ten candidates competed for the same position.",
+    "why": "After 'mais de dez' the verb agrees with the plural noun."
+   },
+   {
+    "s": "Eu e meus colegas ___ ao parque no domingo.",
+    "a": "fomos",
+    "o": [
+     "foram",
+     "foi",
+     "fomos",
+     "vão"
+    ],
+    "en": "My colleagues and I went to the park on Sunday.",
+    "why": "A compound subject including 'eu' takes the first person plural."
+   },
+   {
+    "s": "Somos nós que ___ o trabalho pesado aqui.",
+    "a": "fazemos",
+    "o": [
+     "fazem",
+     "faz",
+     "fazer",
+     "fazemos"
+    ],
+    "en": "We are the ones who do the heavy work here.",
+    "why": "After 'que' the verb agrees with the pronoun 'nós'."
+   },
+   {
+    "s": "Para essa receita, ___ dois ovos e um pouco de leite.",
+    "a": "bastam",
+    "o": [
+     "bastam",
+     "basta",
+     "bastou",
+     "bastaria"
+    ],
+    "en": "For this recipe, two eggs and a little milk are enough.",
+    "why": "'Bastar' agrees with the plural subject 'dois ovos'."
+   },
+   {
+    "s": "Nenhum dos candidatos ___ a prova a tempo.",
+    "a": "entregou",
+    "o": [
+     "entregaram",
+     "entregou",
+     "entregam",
+     "entregando"
+    ],
+    "en": "None of the candidates handed in the exam on time.",
+    "why": "'Nenhum' is singular, so the verb stays singular."
+   },
+   {
+    "s": "Neste bairro ___ três escolas públicas.",
+    "a": "existem",
+    "o": [
+     "existe",
+     "existia",
+     "existem",
+     "existiu"
+    ],
+    "en": "There are three public schools in this neighborhood.",
+    "why": "'Existir' is personal and agrees with the plural 'escolas'."
+   },
+   {
+    "s": "Ela e eu ___ amigas desde a infância.",
+    "a": "somos",
+    "o": [
+     "são",
+     "é",
+     "sou",
+     "somos"
+    ],
+    "en": "She and I have been friends since childhood.",
+    "why": "A compound subject with 'eu' takes the first person plural."
+   }
+  ],
+  "concordancia-nominal-avancada": [
+   {
+    "s": "É ___ a entrada de menores sem acompanhante.",
+    "a": "proibida",
+    "o": [
+     "proibida",
+     "proibido",
+     "proibidas",
+     "proibidos"
+    ],
+    "en": "The entry of minors without an adult is forbidden.",
+    "why": "With the article 'a', 'proibida' agrees with 'entrada'."
+   },
+   {
+    "s": "Ela estava ___ cansada depois do treino.",
+    "a": "meio",
+    "o": [
+     "meia",
+     "meio",
+     "meios",
+     "meias"
+    ],
+    "en": "She was a bit tired after the workout.",
+    "why": "'Meio' is an adverb here ('a bit') and stays invariable."
+   },
+   {
+    "s": "Seguem ___ os documentos solicitados pelo banco.",
+    "a": "anexos",
+    "o": [
+     "anexo",
+     "anexas",
+     "anexos",
+     "anexa"
+    ],
+    "en": "The documents requested by the bank are attached.",
+    "why": "'Anexo' is an adjective and agrees with masculine plural 'documentos'."
+   },
+   {
+    "s": "Elas ___ prepararam o jantar para os convidados.",
+    "a": "mesmas",
+    "o": [
+     "mesmo",
+     "mesmos",
+     "mesma",
+     "mesmas"
+    ],
+    "en": "They themselves prepared the dinner for the guests.",
+    "why": "'Mesmo' as reinforcement agrees with feminine plural 'elas'."
+   },
+   {
+    "s": "Paguei as contas o mais cedo ___.",
+    "a": "possível",
+    "o": [
+     "possível",
+     "possíveis",
+     "provável",
+     "prováveis"
+    ],
+    "en": "I paid the bills as early as possible.",
+    "why": "In 'o mais cedo possível' the adjective stays singular, agreeing with 'o mais cedo'."
+   },
+   {
+    "s": "Ela disse que estava muito ___ pela ajuda.",
+    "a": "grata",
+    "o": [
+     "grato",
+     "grata",
+     "gratas",
+     "gratos"
+    ],
+    "en": "She said she was very grateful for the help.",
+    "why": "'Grata' agrees with the feminine singular subject 'ela'."
+   },
+   {
+    "s": "As alunas ficaram ___ cansadas depois da prova.",
+    "a": "bastante",
+    "o": [
+     "bastantes",
+     "bastantas",
+     "bastante",
+     "bastanta"
+    ],
+    "en": "The students were rather tired after the exam.",
+    "why": "'Bastante' as an adverb ('rather') is invariable."
+   },
+   {
+    "s": "Hoje havia ___ pessoas no cinema do que ontem.",
+    "a": "menos",
+    "o": [
+     "menas",
+     "menor",
+     "meno",
+     "menos"
+    ],
+    "en": "Today there were fewer people at the cinema than yesterday.",
+    "why": "'Menos' is invariable and never takes a feminine form."
+   },
+   {
+    "s": "Os dois sócios estão ___ com o banco.",
+    "a": "quites",
+    "o": [
+     "quites",
+     "quite",
+     "quitas",
+     "quito"
+    ],
+    "en": "The two partners are even with the bank.",
+    "why": "'Quite' agrees in number, so plural 'sócios' requires 'quites'."
+   },
+   {
+    "s": "O professor e a diretora ficaram ___ com o resultado.",
+    "a": "satisfeitos",
+    "o": [
+     "satisfeita",
+     "satisfeitos",
+     "satisfeitas",
+     "satisfeito"
+    ],
+    "en": "The teacher and the principal were satisfied with the result.",
+    "why": "A mixed-gender subject takes the masculine plural."
+   }
+  ],
+  "regencia-verbal": [
+   {
+    "s": "Assisti ___ filme ontem à noite.",
+    "a": "ao",
+    "o": [
+     "o",
+     "no",
+     "ao",
+     "do"
+    ],
+    "en": "I watched the film last night.",
+    "why": "'Assistir' meaning 'watch' takes the preposition 'a', here 'ao'."
+   },
+   {
+    "s": "Ela aspira ___ uma vaga na universidade pública.",
+    "a": "a",
+    "o": [
+     "de",
+     "em",
+     "por",
+     "a"
+    ],
+    "en": "She aspires to a place at the public university.",
+    "why": "'Aspirar a' means to aim for something."
+   },
+   {
+    "s": "Prefiro estudar de manhã ___ estudar à noite.",
+    "a": "a",
+    "o": [
+     "a",
+     "que",
+     "do",
+     "de"
+    ],
+    "en": "I prefer studying in the morning to studying at night.",
+    "why": "'Preferir' is followed by 'a', not 'que' or 'do que'."
+   },
+   {
+    "s": "Todos devem obedecer ___ regras de trânsito.",
+    "a": "às",
+    "o": [
+     "as",
+     "às",
+     "nas",
+     "das"
+    ],
+    "en": "Everyone must obey the traffic rules.",
+    "why": "'Obedecer' takes 'a', and with feminine plural 'regras' it becomes 'às'."
+   },
+   {
+    "s": "Ela agradeceu ___ vizinhos pela ajuda.",
+    "a": "aos",
+    "o": [
+     "os",
+     "dos",
+     "aos",
+     "nos"
+    ],
+    "en": "She thanked the neighbors for the help.",
+    "why": "'Agradecer' takes 'a' before the person thanked."
+   },
+   {
+    "s": "Meu irmão implica ___ tudo que eu faço.",
+    "a": "com",
+    "o": [
+     "de",
+     "em",
+     "por",
+     "com"
+    ],
+    "en": "My brother picks on everything I do.",
+    "why": "'Implicar' in this sense takes 'com'."
+   },
+   {
+    "s": "Ela se esqueceu ___ senha do banco.",
+    "a": "da",
+    "o": [
+     "da",
+     "a",
+     "na",
+     "pela"
+    ],
+    "en": "She forgot her bank password.",
+    "why": "The pronominal 'esquecer-se' takes 'de', here 'da'."
+   },
+   {
+    "s": "Ele aspira ___ ar puro da montanha todas as manhãs.",
+    "a": "o",
+    "o": [
+     "ao",
+     "o",
+     "no",
+     "do"
+    ],
+    "en": "He breathes in the pure mountain air every morning.",
+    "why": "'Aspirar' meaning 'breathe in' is transitive and takes no preposition."
+   },
+   {
+    "s": "Todos confiam ___ treinador do nosso time.",
+    "a": "no",
+    "o": [
+     "o",
+     "ao",
+     "no",
+     "do"
+    ],
+    "en": "Everyone trusts our team coach.",
+    "why": "'Confiar' takes 'em', here 'no'."
+   },
+   {
+    "s": "Eles se queixaram ___ barulho da obra durante a noite.",
+    "a": "do",
+    "o": [
+     "o",
+     "ao",
+     "pelo",
+     "do"
+    ],
+    "en": "They complained about the noise from the construction work during the night.",
+    "why": "'Queixar-se' takes 'de', here 'do'."
+   }
+  ],
+  "regencia-nominal": [
+   {
+    "s": "Tenho aversão ___ multidões e lugares barulhentos.",
+    "a": "a",
+    "o": [
+     "a",
+     "de",
+     "com",
+     "em"
+    ],
+    "en": "I have an aversion to crowds and noisy places.",
+    "why": "'Aversão' takes the preposition 'a'."
+   },
+   {
+    "s": "Estou ansioso ___ notícias da minha sobrinha.",
+    "a": "por",
+    "o": [
+     "de",
+     "por",
+     "a",
+     "em"
+    ],
+    "en": "I am eager for news about my niece.",
+    "why": "'Ansioso' takes 'por'."
+   },
+   {
+    "s": "Sou muito grato ___ você pela ajuda.",
+    "a": "a",
+    "o": [
+     "de",
+     "em",
+     "a",
+     "com"
+    ],
+    "en": "I am very grateful to you for the help.",
+    "why": "'Grato' takes 'a' before the person."
+   },
+   {
+    "s": "Ela tem medo ___ altura desde criança.",
+    "a": "de",
+    "o": [
+     "a",
+     "com",
+     "por",
+     "de"
+    ],
+    "en": "She has been afraid of heights since childhood.",
+    "why": "'Medo' takes the preposition 'de'."
+   },
+   {
+    "s": "Esse produto é prejudicial ___ saúde das crianças.",
+    "a": "à",
+    "o": [
+     "à",
+     "a",
+     "na",
+     "da"
+    ],
+    "en": "This product is harmful to the health of children.",
+    "why": "'Prejudicial' takes 'a', and with feminine 'saúde' it becomes 'à'."
+   },
+   {
+    "s": "Ela tem interesse ___ aprender japonês.",
+    "a": "em",
+    "o": [
+     "de",
+     "em",
+     "a",
+     "com"
+    ],
+    "en": "She is interested in learning Japanese.",
+    "why": "'Interesse' takes 'em' before an infinitive."
+   },
+   {
+    "s": "Ele é capaz ___ resolver o problema sozinho.",
+    "a": "de",
+    "o": [
+     "a",
+     "em",
+     "de",
+     "por"
+    ],
+    "en": "He is able to solve the problem alone.",
+    "why": "'Capaz' takes 'de'."
+   },
+   {
+    "s": "Esse livro é semelhante ___ outro que li.",
+    "a": "a",
+    "o": [
+     "de",
+     "com",
+     "em",
+     "a"
+    ],
+    "en": "This book is similar to another one I read.",
+    "why": "'Semelhante' takes 'a'."
+   },
+   {
+    "s": "Ela é responsável ___ equipe de vendas.",
+    "a": "pela",
+    "o": [
+     "pela",
+     "da",
+     "na",
+     "à"
+    ],
+    "en": "She is responsible for the sales team.",
+    "why": "'Responsável' takes 'por', here 'pela'."
+   },
+   {
+    "s": "Ele está muito orgulhoso ___ resultado do filho.",
+    "a": "do",
+    "o": [
+     "ao",
+     "do",
+     "no",
+     "em"
+    ],
+    "en": "He is very proud of his son's result.",
+    "why": "'Orgulhoso' takes 'de', here 'do'."
+   }
+  ],
+  "crase-locucoes": [
+   {
+    "s": "Ela saiu ___ pressas para não perder o ônibus.",
+    "a": "às",
+    "o": [
+     "as",
+     "à",
+     "às",
+     "a"
+    ],
+    "en": "She left in a hurry so as not to miss the bus.",
+    "why": "'Às pressas' is a feminine plural adverbial phrase with crase."
+   },
+   {
+    "s": "Os alunos estão ___ espera do resultado da prova.",
+    "a": "à",
+    "o": [
+     "a",
+     "às",
+     "as",
+     "à"
+    ],
+    "en": "The students are waiting for the exam result.",
+    "why": "'À espera de' is a fixed phrase with crase."
+   },
+   {
+    "s": "A obra começa ___ partir de segunda-feira.",
+    "a": "a",
+    "o": [
+     "a",
+     "à",
+     "às",
+     "as"
+    ],
+    "en": "The work starts from Monday on.",
+    "why": "'A partir de' has no crase because there is no article."
+   },
+   {
+    "s": "Hoje vou ao trabalho ___ pé.",
+    "a": "a",
+    "o": [
+     "à",
+     "a",
+     "às",
+     "as"
+    ],
+    "en": "Today I am going to work on foot.",
+    "why": "'A pé' has no crase because 'pé' is masculine."
+   },
+   {
+    "s": "A reunião começa ___ duas horas da tarde.",
+    "a": "às",
+    "o": [
+     "as",
+     "à",
+     "às",
+     "na"
+    ],
+    "en": "The meeting starts at two in the afternoon.",
+    "why": "Clock times take crase: 'às duas horas'."
+   },
+   {
+    "s": "Vire ___ direita no segundo semáforo.",
+    "a": "à",
+    "o": [
+     "a",
+     "às",
+     "as",
+     "à"
+    ],
+    "en": "Turn right at the second traffic light.",
+    "why": "'À direita' is a feminine adverbial phrase with crase."
+   },
+   {
+    "s": "Pagamos o carro ___ vista e ganhamos desconto.",
+    "a": "à",
+    "o": [
+     "à",
+     "a",
+     "às",
+     "as"
+    ],
+    "en": "We paid for the car in cash and got a discount.",
+    "why": "'À vista' is a feminine adverbial phrase with crase."
+   },
+   {
+    "s": "Entreguei a carta ___ professora de português.",
+    "a": "à",
+    "o": [
+     "a",
+     "à",
+     "às",
+     "as"
+    ],
+    "en": "I handed the letter to the Portuguese teacher.",
+    "why": "The preposition 'a' plus the article 'a' before 'professora' gives crase."
+   },
+   {
+    "s": "Voltamos ___ casa depois do jantar.",
+    "a": "a",
+    "o": [
+     "à",
+     "às",
+     "a",
+     "as"
+    ],
+    "en": "We went back home after dinner.",
+    "why": "'Casa' without a determiner takes no crase."
+   },
+   {
+    "s": "Aos domingos, ___ vezes, visitamos meus avós.",
+    "a": "às",
+    "o": [
+     "as",
+     "à",
+     "a",
+     "às"
+    ],
+    "en": "On Sundays, sometimes, we visit my grandparents.",
+    "why": "'Às vezes' is a fixed phrase with crase."
+   }
+  ],
+  "conectivos-adversativos": [
+   {
+    "s": "O plano é bom; ___, custa caro.",
+    "a": "contudo",
+    "o": [
+     "contudo",
+     "portanto",
+     "porque",
+     "logo"
+    ],
+    "en": "The plan is good; however, it is expensive.",
+    "why": "'Contudo' marks contrast, while the other options mark conclusion or cause."
+   },
+   {
+    "s": "Estudei muito; ___, não passei na prova.",
+    "a": "todavia",
+    "o": [
+     "portanto",
+     "todavia",
+     "assim",
+     "pois"
+    ],
+    "en": "I studied a lot; nevertheless, I did not pass the exam.",
+    "why": "'Todavia' expresses contrast between studying and failing."
+   },
+   {
+    "s": "A proposta é interessante. ___, precisa de ajustes.",
+    "a": "No entanto",
+    "o": [
+     "Por isso",
+     "Ou seja",
+     "No entanto",
+     "Em suma"
+    ],
+    "en": "The proposal is interesting. However, it needs adjustments.",
+    "why": "'No entanto' introduces a contrasting idea."
+   },
+   {
+    "s": "O ministro negou o pedido; o diretor, ___, aceitou a proposta.",
+    "a": "entretanto",
+    "o": [
+     "portanto",
+     "logo",
+     "pois",
+     "entretanto"
+    ],
+    "en": "The minister denied the request; the director, however, accepted the proposal.",
+    "why": "'Entretanto' can sit between commas to mark contrast."
+   },
+   {
+    "s": "Ela queria viajar. ___, o dinheiro não era suficiente.",
+    "a": "Porém",
+    "o": [
+     "Porém",
+     "Portanto",
+     "Porque",
+     "Pois"
+    ],
+    "en": "She wanted to travel. However, the money was not enough.",
+    "why": "'Porém' marks contrast with the previous sentence."
+   },
+   {
+    "s": "Os resultados foram positivos; ___, ainda há muito a melhorar.",
+    "a": "no entanto",
+    "o": [
+     "por isso",
+     "no entanto",
+     "ou seja",
+     "em suma"
+    ],
+    "en": "The results were positive; however, there is still much to improve.",
+    "why": "'No entanto' marks contrast after a semicolon."
+   },
+   {
+    "s": "Ele é rico; ___, vive com simplicidade.",
+    "a": "contudo",
+    "o": [
+     "portanto",
+     "porque",
+     "contudo",
+     "então"
+    ],
+    "en": "He is rich; however, he lives simply.",
+    "why": "'Contudo' introduces an unexpected contrast."
+   },
+   {
+    "s": "O clima estava ruim; ___, o voo saiu no horário.",
+    "a": "todavia",
+    "o": [
+     "portanto",
+     "porque",
+     "pois",
+     "todavia"
+    ],
+    "en": "The weather was bad; nevertheless, the flight left on time.",
+    "why": "'Todavia' opposes bad weather and the on-time departure."
+   },
+   {
+    "s": "O time jogou bem. ___, perdeu a partida.",
+    "a": "Entretanto",
+    "o": [
+     "Entretanto",
+     "Portanto",
+     "Porque",
+     "Logo"
+    ],
+    "en": "The team played well. However, it lost the match.",
+    "why": "'Entretanto' contrasts playing well with losing."
+   },
+   {
+    "s": "A prova era difícil; ___, todos os alunos passaram.",
+    "a": "no entanto",
+    "o": [
+     "por isso",
+     "no entanto",
+     "ou seja",
+     "em suma"
+    ],
+    "en": "The exam was difficult; however, all the students passed.",
+    "why": "'No entanto' contrasts difficulty with success."
+   }
+  ],
+  "conectivos-aditivos-conclusivos": [
+   {
+    "s": "O projeto é caro; ___, o prazo é curto.",
+    "a": "ademais",
+    "o": [
+     "porém",
+     "contudo",
+     "ademais",
+     "todavia"
+    ],
+    "en": "The project is expensive; moreover, the deadline is short.",
+    "why": "Ademais adds a second point; the other connectors express contrast."
+   },
+   {
+    "s": "Todos os votos foram contados; ___, o resultado é oficial.",
+    "a": "portanto",
+    "o": [
+     "porém",
+     "contudo",
+     "entretanto",
+     "portanto"
+    ],
+    "en": "All the votes have been counted; therefore, the result is official.",
+    "why": "Portanto introduces a conclusion; the others signal contrast."
+   },
+   {
+    "s": "Não há provas; ___, o réu deve ser absolvido.",
+    "a": "logo",
+    "o": [
+     "logo",
+     "porém",
+     "contudo",
+     "todavia"
+    ],
+    "en": "There is no evidence; hence, the defendant must be acquitted.",
+    "why": "Logo introduces a conclusion drawn from the first clause."
+   },
+   {
+    "s": "O diretor aprovou o plano; ___, elogiou a equipe.",
+    "a": "outrossim",
+    "o": [
+     "portanto",
+     "outrossim",
+     "porém",
+     "contudo"
+    ],
+    "en": "The director approved the plan; furthermore, he praised the team.",
+    "why": "Outrossim adds a further fact; the other options give a result or a contrast."
+   },
+   {
+    "s": "O motorista estava cansado; ___, parou para descansar.",
+    "a": "portanto",
+    "o": [
+     "ademais",
+     "porém",
+     "portanto",
+     "contudo"
+    ],
+    "en": "The driver was tired; therefore, he stopped to rest.",
+    "why": "Stopping is the consequence of being tired, so a conclusive connector is needed."
+   },
+   {
+    "s": "O hotel é confortável; ___, oferece café da manhã gratuito.",
+    "a": "ademais",
+    "o": [
+     "porém",
+     "contudo",
+     "entretanto",
+     "ademais"
+    ],
+    "en": "The hotel is comfortable; moreover, it offers a free breakfast.",
+    "why": "The second clause adds a positive point, so ademais fits, not a contrast."
+   },
+   {
+    "s": "As provas são frágeis; ___, não há como condenar o acusado.",
+    "a": "portanto",
+    "o": [
+     "portanto",
+     "porém",
+     "contudo",
+     "todavia"
+    ],
+    "en": "The evidence is weak; therefore, there is no way to convict the accused.",
+    "why": "The second clause follows logically from the first, so a conclusive connector is needed."
+   },
+   {
+    "s": "Os ônibus estavam lotados; ___, cheguei atrasado ao trabalho.",
+    "a": "logo",
+    "o": [
+     "porém",
+     "logo",
+     "contudo",
+     "entretanto"
+    ],
+    "en": "The buses were packed; hence, I arrived late to work.",
+    "why": "Arriving late is the result of the packed buses, so logo fits."
+   },
+   {
+    "s": "É preciso votar o orçamento; ___, convém revisar as metas.",
+    "a": "outrossim",
+    "o": [
+     "porém",
+     "contudo",
+     "outrossim",
+     "todavia"
+    ],
+    "en": "The budget must be voted on; furthermore, the goals should be reviewed.",
+    "why": "The sentence adds another task, so the additive outrossim is needed."
+   },
+   {
+    "s": "O prazo terminou ontem; ___, a inscrição não é mais possível.",
+    "a": "logo",
+    "o": [
+     "porém",
+     "contudo",
+     "outrossim",
+     "logo"
+    ],
+    "en": "The deadline ended yesterday; hence, registration is no longer possible.",
+    "why": "The impossibility of registering is a conclusion, which logo introduces."
+   }
+  ],
+  "se-reflexivo-valores": [
+   {
+    "s": "Ela ___ queixou do barulho a noite toda.",
+    "a": "se",
+    "o": [
+     "se",
+     "lhe",
+     "a",
+     "o"
+    ],
+    "en": "She complained about the noise all night.",
+    "why": "Queixar-se is an inherent pronominal verb; with ela it takes se."
+   },
+   {
+    "s": "Os dois irmãos ___ abraçaram no aeroporto.",
+    "a": "se",
+    "o": [
+     "lhes",
+     "se",
+     "nos",
+     "me"
+    ],
+    "en": "The two brothers hugged each other at the airport.",
+    "why": "A plural third-person subject acting on each other takes reciprocal se."
+   },
+   {
+    "s": "Nós ___ arrependemos da decisão.",
+    "a": "nos",
+    "o": [
+     "se",
+     "me",
+     "nos",
+     "te"
+    ],
+    "en": "We regretted the decision.",
+    "why": "With nós the pronoun must be nos."
+   },
+   {
+    "s": "Eu ___ queixei do atendimento ontem.",
+    "a": "me",
+    "o": [
+     "se",
+     "nos",
+     "te",
+     "me"
+    ],
+    "en": "I complained about the service yesterday.",
+    "why": "With eu the pronoun must be me."
+   },
+   {
+    "s": "Você ___ esqueceu da reunião de hoje?",
+    "a": "se",
+    "o": [
+     "se",
+     "te",
+     "me",
+     "nos"
+    ],
+    "en": "Did you forget about today's meeting?",
+    "why": "Você takes third-person forms, so the pronoun is se."
+   },
+   {
+    "s": "Os vizinhos ___ cumprimentam todas as manhãs.",
+    "a": "se",
+    "o": [
+     "lhes",
+     "se",
+     "nos",
+     "os"
+    ],
+    "en": "The neighbors greet each other every morning.",
+    "why": "Reciprocal action between third-person plural subjects uses se."
+   },
+   {
+    "s": "Marina e eu ___ conhecemos na faculdade.",
+    "a": "nos",
+    "o": [
+     "se",
+     "me",
+     "nos",
+     "lhes"
+    ],
+    "en": "Marina and I met at university.",
+    "why": "The subject Marina e eu equals nós, so the pronoun is nos."
+   },
+   {
+    "s": "O jogador ___ machucou durante o treino.",
+    "a": "se",
+    "o": [
+     "lhe",
+     "me",
+     "nos",
+     "se"
+    ],
+    "en": "The player got hurt during training.",
+    "why": "The subject acts on himself, so the reflexive se is needed."
+   },
+   {
+    "s": "Eles ___ arrependeram de ter mentido.",
+    "a": "se",
+    "o": [
+     "se",
+     "nos",
+     "me",
+     "lhes"
+    ],
+    "en": "They regretted having lied.",
+    "why": "Arrepender-se takes the pronoun that matches eles, which is se."
+   },
+   {
+    "s": "Eu ___ lembro bem daquele verão.",
+    "a": "me",
+    "o": [
+     "se",
+     "me",
+     "nos",
+     "te"
+    ],
+    "en": "I remember that summer well.",
+    "why": "Lembrar-se with eu takes me."
+   }
+  ],
+  "futuro-pret-conjectura": [
+   {
+    "s": "___ umas dez horas quando ele chegou.",
+    "a": "Seriam",
+    "o": [
+     "Serão",
+     "Foram",
+     "Seriam",
+     "Seria"
+    ],
+    "en": "It must have been around ten o'clock when he arrived.",
+    "why": "Horas is plural and the guess is about the past, so seriam is needed."
+   },
+   {
+    "s": "Naquela época, ele ___ uns trinta anos.",
+    "a": "teria",
+    "o": [
+     "terá",
+     "tem",
+     "teve",
+     "teria"
+    ],
+    "en": "At that time he must have been about thirty years old.",
+    "why": "The conditional teria expresses a guess about a past age."
+   },
+   {
+    "s": "A sala ___ uns vinte metros quadrados, pelo que me lembro.",
+    "a": "teria",
+    "o": [
+     "teria",
+     "terá",
+     "tem",
+     "tenha"
+    ],
+    "en": "The room must have been about twenty square meters, as far as I remember.",
+    "why": "The conditional estimates a past measurement."
+   },
+   {
+    "s": "Na festa, ___ umas cinquenta pessoas, segundo a anfitriã.",
+    "a": "haveria",
+    "o": [
+     "haverá",
+     "haveria",
+     "há",
+     "haja"
+    ],
+    "en": "At the party there must have been about fifty people, according to the hostess.",
+    "why": "Haveria is the conditional used to estimate a past quantity."
+   },
+   {
+    "s": "Naquele dia, o prejuízo ___ de uns dois mil reais.",
+    "a": "seria",
+    "o": [
+     "será",
+     "é",
+     "seria",
+     "seja"
+    ],
+    "en": "That day the loss must have been about two thousand reais.",
+    "why": "The conditional seria estimates a past amount."
+   },
+   {
+    "s": "O carro ___ uns trinta mil reais na época.",
+    "a": "custaria",
+    "o": [
+     "custará",
+     "custa",
+     "custe",
+     "custaria"
+    ],
+    "en": "The car must have cost about thirty thousand reais at the time.",
+    "why": "Custaria is the conditional of conjecture about a past price."
+   },
+   {
+    "s": "___ três da tarde quando o telefone tocou.",
+    "a": "Seriam",
+    "o": [
+     "Seriam",
+     "Serão",
+     "Sejam",
+     "Fossem"
+    ],
+    "en": "It must have been about three in the afternoon when the phone rang.",
+    "why": "The plural noun horas requires seriam, in the conditional of conjecture."
+   },
+   {
+    "s": "A multidão ___ de umas mil pessoas, calculei.",
+    "a": "seria",
+    "o": [
+     "será",
+     "seria",
+     "fosse",
+     "é"
+    ],
+    "en": "The crowd must have been about a thousand people, I figured.",
+    "why": "Seria is the conditional that estimates a past quantity."
+   },
+   {
+    "s": "A viagem ___ umas duas horas naquele tempo.",
+    "a": "duraria",
+    "o": [
+     "durará",
+     "dura",
+     "duraria",
+     "dure"
+    ],
+    "en": "The trip must have lasted about two hours back then.",
+    "why": "Duraria expresses a past guess; the other forms do not fit a past time."
+   },
+   {
+    "s": "O professor ___ uns sessenta anos, a julgar pelos cabelos brancos.",
+    "a": "teria",
+    "o": [
+     "terá",
+     "tem",
+     "tenha",
+     "teria"
+    ],
+    "en": "The teacher must have been about sixty, judging by his white hair.",
+    "why": "Teria expresses an estimate about the past."
+   }
+  ],
+  "futuro-pret-noticia": [
+   {
+    "s": "O ministro ___ renunciado ontem, segundo a imprensa.",
+    "a": "teria",
+    "o": [
+     "teria",
+     "seria",
+     "faria",
+     "iria"
+    ],
+    "en": "The minister reportedly resigned yesterday, according to the press.",
+    "why": "Teria + participle marks the news as unconfirmed."
+   },
+   {
+    "s": "Segundo testemunhas, o suspeito teria ___ pela janela.",
+    "a": "fugido",
+    "o": [
+     "fugir",
+     "fugido",
+     "fugindo",
+     "fugiu"
+    ],
+    "en": "According to witnesses, the suspect reportedly fled through the window.",
+    "why": "After teria the verb must be a past participle."
+   },
+   {
+    "s": "O incêndio ___ começado na cozinha, afirmam os bombeiros.",
+    "a": "teria",
+    "o": [
+     "faria",
+     "iria",
+     "teria",
+     "ficaria"
+    ],
+    "en": "The fire reportedly started in the kitchen, the firefighters say.",
+    "why": "Teria + começado forms the conditional of rumour."
+   },
+   {
+    "s": "A empresa teria ___ cem funcionários na semana passada, diz o jornal.",
+    "a": "demitido",
+    "o": [
+     "demitir",
+     "demitindo",
+     "demitiu",
+     "demitido"
+    ],
+    "en": "The company reportedly dismissed a hundred employees last week, the newspaper says.",
+    "why": "The compound conditional needs the participle demitido."
+   },
+   {
+    "s": "O atacante teria ___ o contrato com um clube espanhol.",
+    "a": "assinado",
+    "o": [
+     "assinado",
+     "assinar",
+     "assinando",
+     "assinou"
+    ],
+    "en": "The striker reportedly signed the contract with a Spanish club.",
+    "why": "Teria is followed by the participle assinado."
+   },
+   {
+    "s": "Os dois países ___ firmado um acordo secreto, segundo o relatório.",
+    "a": "teriam",
+    "o": [
+     "teria",
+     "teriam",
+     "tiveram",
+     "terão"
+    ],
+    "en": "The two countries reportedly signed a secret agreement, according to the report.",
+    "why": "The plural subject requires teriam, to mark the report as unconfirmed."
+   },
+   {
+    "s": "Segundo fontes, a cantora ___ se casado em segredo.",
+    "a": "teria",
+    "o": [
+     "seria",
+     "faria",
+     "teria",
+     "iria"
+    ],
+    "en": "According to sources, the singer reportedly got married in secret.",
+    "why": "Only teria combines with the participle to report an unconfirmed fact."
+   },
+   {
+    "s": "O governo teria ___ novas medidas, mas ainda não confirmou.",
+    "a": "adotado",
+    "o": [
+     "adotar",
+     "adotando",
+     "adotou",
+     "adotado"
+    ],
+    "en": "The government reportedly adopted new measures, but has not confirmed it yet.",
+    "why": "The participle adotado completes teria."
+   },
+   {
+    "s": "Dez pessoas ___ ficado feridas no acidente, informa a polícia.",
+    "a": "teriam",
+    "o": [
+     "teriam",
+     "teria",
+     "tiveram",
+     "terão"
+    ],
+    "en": "Ten people reportedly were injured in the accident, the police say.",
+    "why": "Dez pessoas is plural, so teriam is needed."
+   },
+   {
+    "s": "O prefeito teria ___ do cargo por motivos de saúde, diz a rádio.",
+    "a": "saído",
+    "o": [
+     "sair",
+     "saído",
+     "saindo",
+     "saiu"
+    ],
+    "en": "The mayor reportedly left office for health reasons, the radio says.",
+    "why": "After teria the participle saído is required."
+   }
+  ],
+  "mesoclise": [
+   {
+    "s": "Amanhã, ___ justiça aos prejudicados.",
+    "a": "far-se-á",
+    "o": [
+     "fará-se",
+     "far-se-ia",
+     "far-se-á",
+     "far-se-ão"
+    ],
+    "en": "Tomorrow, justice will be done for those harmed.",
+    "why": "The future of fazer with se is mesoclitic: far-se-á."
+   },
+   {
+    "s": "Se houver provas, ___ a decisão ao tribunal.",
+    "a": "comunicar-se-á",
+    "o": [
+     "comunicará-se",
+     "comunicar-se-ão",
+     "comunicar-se-ei",
+     "comunicar-se-á"
+    ],
+    "en": "If there is evidence, the decision will be communicated to the court.",
+    "why": "The pronoun goes inside the future verb, agreeing with the singular a decisão."
+   },
+   {
+    "s": "___ a verdade amanhã, sem rodeios.",
+    "a": "Dir-lhe-ei",
+    "o": [
+     "Dir-lhe-ei",
+     "Direi-lhe",
+     "Dir-lhe-ia",
+     "Dir-lhe-emos"
+    ],
+    "en": "I will tell you the truth tomorrow, without beating around the bush.",
+    "why": "The future with a clitic requires mesoclisis: dir-lhe-ei."
+   },
+   {
+    "s": "___ a cerimônia na próxima sexta-feira.",
+    "a": "Realizar-se-á",
+    "o": [
+     "Realizará-se",
+     "Realizar-se-á",
+     "Realizar-se-ão",
+     "Realizar-se-ei"
+    ],
+    "en": "The ceremony will take place next Friday.",
+    "why": "Mesoclisis with a singular subject: realizar-se-á."
+   },
+   {
+    "s": "___ os documentos na segunda-feira.",
+    "a": "Entregar-se-ão",
+    "o": [
+     "Entregarão-se",
+     "Entregar-se-á",
+     "Entregar-se-ão",
+     "Entregar-se-ei"
+    ],
+    "en": "The documents will be handed in on Monday.",
+    "why": "The plural os documentos requires the ending -ão inside the mesoclitic verb."
+   },
+   {
+    "s": "Se chover, ___ o jogo para domingo.",
+    "a": "adiar-se-á",
+    "o": [
+     "adiará-se",
+     "adiar-se-ia",
+     "adiar-se-ão",
+     "adiar-se-á"
+    ],
+    "en": "If it rains, the game will be postponed to Sunday.",
+    "why": "The future is mesoclitic and singular to agree with o jogo."
+   },
+   {
+    "s": "Os jurados ___ o prêmio no fim do ano.",
+    "a": "conceder-lhe-ão",
+    "o": [
+     "conceder-lhe-ão",
+     "concederão-lhe",
+     "conceder-lhe-ia",
+     "conceder-lhe-á"
+    ],
+    "en": "The jurors will grant him the prize at the end of the year.",
+    "why": "The plural subject needs -ão, and the pronoun goes inside the verb."
+   },
+   {
+    "s": "___, nos próximos anos, o efeito da reforma.",
+    "a": "Ver-se-á",
+    "o": [
+     "Verá-se",
+     "Ver-se-á",
+     "Ver-se-ão",
+     "Ver-se-ei"
+    ],
+    "en": "The effect of the reform will be seen in the coming years.",
+    "why": "The singular o efeito requires the mesoclitic ver-se-á."
+   },
+   {
+    "s": "Em breve, ___ novas regras para o uso da biblioteca.",
+    "a": "divulgar-se-ão",
+    "o": [
+     "divulgarão-se",
+     "divulgar-se-á",
+     "divulgar-se-ão",
+     "divulgar-se-ei"
+    ],
+    "en": "Soon, new rules for using the library will be published.",
+    "why": "The plural novas regras requires the ending -ão inside the verb."
+   },
+   {
+    "s": "Na próxima sessão, ___ a ata da última reunião.",
+    "a": "ler-se-á",
+    "o": [
+     "lerá-se",
+     "ler-se-ão",
+     "ler-se-ei",
+     "ler-se-á"
+    ],
+    "en": "At the next session, the minutes of the last meeting will be read.",
+    "why": "Singular a ata requires the mesoclitic ler-se-á."
+   }
+  ],
+  "infinitivo-flexionado-estilo": [
+   {
+    "s": "É importante nós ___ cedo para evitar o trânsito.",
+    "a": "sairmos",
+    "o": [
+     "sairmos",
+     "saímos",
+     "saiam",
+     "sair"
+    ],
+    "en": "It is important for us to leave early to avoid traffic.",
+    "why": "The infinitive has its own subject nós, so it takes the ending -mos."
+   },
+   {
+    "s": "Os alunos foram elogiados por ___ tão dedicados.",
+    "a": "serem",
+    "o": [
+     "ser",
+     "serem",
+     "são",
+     "sejam"
+    ],
+    "en": "The students were praised for being so dedicated.",
+    "why": "The plural subject is shown by the inflected infinitive serem."
+   },
+   {
+    "s": "Eu disse para eles ___ cedo.",
+    "a": "chegarem",
+    "o": [
+     "chegar",
+     "chegaram",
+     "chegarem",
+     "cheguem"
+    ],
+    "en": "I told them to arrive early.",
+    "why": "Eles is a different subject, so the infinitive takes -em."
+   },
+   {
+    "s": "Não é fácil nós ___ todos de acordo.",
+    "a": "ficarmos",
+    "o": [
+     "ficar",
+     "ficamos",
+     "fiquem",
+     "ficarmos"
+    ],
+    "en": "It is not easy for us all to agree.",
+    "why": "The expressed subject nós calls for ficarmos."
+   },
+   {
+    "s": "Foi bom vocês ___ conosco ontem.",
+    "a": "virem",
+    "o": [
+     "virem",
+     "vir",
+     "vieram",
+     "venham"
+    ],
+    "en": "It was good that you came with us yesterday.",
+    "why": "The subject vocês requires the inflected infinitive virem."
+   },
+   {
+    "s": "Apesar de eles ___ cansados, o jogo continuou.",
+    "a": "estarem",
+    "o": [
+     "estar",
+     "estarem",
+     "estão",
+     "estejam"
+    ],
+    "en": "Although they were tired, the game went on.",
+    "why": "After apesar de, an expressed plural subject takes estarem."
+   },
+   {
+    "s": "Basta eles ___ para tudo mudar.",
+    "a": "quererem",
+    "o": [
+     "querer",
+     "querem",
+     "quererem",
+     "queiram"
+    ],
+    "en": "They only have to want it for everything to change.",
+    "why": "The subject eles takes the inflected infinitive quererem."
+   },
+   {
+    "s": "Ao ___ os diretores, a secretária fechou a porta.",
+    "a": "saírem",
+    "o": [
+     "sair",
+     "saem",
+     "saíam",
+     "saírem"
+    ],
+    "en": "When the directors left, the secretary closed the door.",
+    "why": "The subject os diretores differs from the main one, so saírem is inflected."
+   },
+   {
+    "s": "Convém vocês ___ o contrato antes da reunião.",
+    "a": "lerem",
+    "o": [
+     "lerem",
+     "ler",
+     "leem",
+     "leiam"
+    ],
+    "en": "You should read the contract before the meeting.",
+    "why": "The expressed subject vocês takes lerem."
+   },
+   {
+    "s": "Para nós ___ a prova, estudamos juntos a semana toda.",
+    "a": "passarmos",
+    "o": [
+     "passar",
+     "passarmos",
+     "passamos",
+     "passem"
+    ],
+    "en": "To pass the exam, we studied together all week.",
+    "why": "The expressed subject nós takes the inflected infinitive passarmos."
+   }
+  ],
+  "subj-imperfeito-polidez": [
+   {
+    "s": "Gostaria que o senhor me ___ amanhã de manhã.",
+    "a": "recebesse",
+    "o": [
+     "recebe",
+     "receberia",
+     "recebesse",
+     "recebeu"
+    ],
+    "en": "I would like you to see me tomorrow morning.",
+    "why": "After gostaria que a polite request takes the imperfect subjunctive."
+   },
+   {
+    "s": "Eu queria que você ___ o relatório até sexta.",
+    "a": "enviasse",
+    "o": [
+     "envia",
+     "enviará",
+     "enviou",
+     "enviasse"
+    ],
+    "en": "I would like you to send the report by Friday.",
+    "why": "Queria que requires the imperfect subjunctive enviasse."
+   },
+   {
+    "s": "Gostaríamos que a diretora nos ___ por alguns minutos.",
+    "a": "atendesse",
+    "o": [
+     "atendesse",
+     "atende",
+     "atendeu",
+     "atenderia"
+    ],
+    "en": "We would like the director to see us for a few minutes.",
+    "why": "The polite wish needs the imperfect subjunctive atendesse."
+   },
+   {
+    "s": "Seria ótimo que vocês ___ conosco no jantar.",
+    "a": "ficassem",
+    "o": [
+     "ficam",
+     "ficassem",
+     "ficaram",
+     "ficarão"
+    ],
+    "en": "It would be great if you stayed with us for dinner.",
+    "why": "Seria ótimo que is followed by the imperfect subjunctive."
+   },
+   {
+    "s": "Queria que o senhor ___ um instante, por favor.",
+    "a": "esperasse",
+    "o": [
+     "espera",
+     "esperou",
+     "esperasse",
+     "esperaria"
+    ],
+    "en": "I would like you to wait a moment, please.",
+    "why": "A courteous request with queria que uses esperasse."
+   },
+   {
+    "s": "Gostaria que você me ___ uma informação, por favor.",
+    "a": "desse",
+    "o": [
+     "dá",
+     "deu",
+     "daria",
+     "desse"
+    ],
+    "en": "I would like you to give me some information, please.",
+    "why": "The imperfect subjunctive of dar is desse."
+   },
+   {
+    "s": "Eu preferia que a reunião ___ às nove horas.",
+    "a": "começasse",
+    "o": [
+     "começasse",
+     "começa",
+     "começou",
+     "começará"
+    ],
+    "en": "I would prefer the meeting to start at nine.",
+    "why": "Preferia que requires the imperfect subjunctive."
+   },
+   {
+    "s": "Gostaria que as senhoras ___ os documentos aqui.",
+    "a": "deixassem",
+    "o": [
+     "deixam",
+     "deixassem",
+     "deixaram",
+     "deixarão"
+    ],
+    "en": "I would like the ladies to leave the documents here.",
+    "why": "A formal request uses the imperfect subjunctive deixassem."
+   },
+   {
+    "s": "Se não for incômodo, queria que você ___ a porta.",
+    "a": "fechasse",
+    "o": [
+     "fecha",
+     "fechou",
+     "fechasse",
+     "fecharia"
+    ],
+    "en": "If it is no bother, I would like you to close the door.",
+    "why": "The imperfect subjunctive fechasse softens the request."
+   },
+   {
+    "s": "Gostaria que o senhor nos ___ um momento.",
+    "a": "concedesse",
+    "o": [
+     "concede",
+     "concedeu",
+     "concederia",
+     "concedesse"
+    ],
+    "en": "I would like you to grant us a moment.",
+    "why": "Gostaria que calls for the imperfect subjunctive concedesse."
+   }
+  ],
+  "subj-futuro-normas": [
+   {
+    "s": "Quem ___ a norma será punido.",
+    "a": "infringir",
+    "o": [
+     "infringir",
+     "infringiu",
+     "infringisse",
+     "infringia"
+    ],
+    "en": "Whoever breaches the rule will be punished.",
+    "why": "Rules use the future subjunctive after quem."
+   },
+   {
+    "s": "Se o candidato ___ à prova, será eliminado.",
+    "a": "faltar",
+    "o": [
+     "faltou",
+     "faltar",
+     "faltasse",
+     "faltaria"
+    ],
+    "en": "If the candidate misses the exam, he will be eliminated.",
+    "why": "Se with a future outcome takes the future subjunctive."
+   },
+   {
+    "s": "Os funcionários que ___ o regulamento receberão advertência.",
+    "a": "descumprirem",
+    "o": [
+     "descumprir",
+     "descumpra",
+     "descumprirem",
+     "descumprissem"
+    ],
+    "en": "Employees who breach the regulations will receive a warning.",
+    "why": "The plural subject requires the future subjunctive descumprirem."
+   },
+   {
+    "s": "Quando o contribuinte ___ o imposto, receberá o comprovante.",
+    "a": "pagar",
+    "o": [
+     "pagou",
+     "pagasse",
+     "pagaria",
+     "pagar"
+    ],
+    "en": "When the taxpayer pays the tax, he will receive the receipt.",
+    "why": "Quando with a future outcome takes the future subjunctive."
+   },
+   {
+    "s": "Aquele que ___ falsa informação responderá por crime.",
+    "a": "prestar",
+    "o": [
+     "prestar",
+     "prestou",
+     "prestasse",
+     "prestaria"
+    ],
+    "en": "Anyone who gives false information will answer for a crime.",
+    "why": "A general rule uses the future subjunctive after aquele que."
+   },
+   {
+    "s": "Quem ___ o limite de velocidade pagará multa.",
+    "a": "exceder",
+    "o": [
+     "excedeu",
+     "exceder",
+     "excedesse",
+     "excederia"
+    ],
+    "en": "Whoever exceeds the speed limit will pay a fine.",
+    "why": "The condition is a future subjunctive, followed by a future indicative."
+   },
+   {
+    "s": "Se o locatário ___ o aluguel, o contrato será rescindido.",
+    "a": "atrasar",
+    "o": [
+     "atrasou",
+     "atrasasse",
+     "atrasar",
+     "atrasaria"
+    ],
+    "en": "If the tenant is late with the rent, the contract will be terminated.",
+    "why": "Se plus future outcome requires the future subjunctive atrasar."
+   },
+   {
+    "s": "Os participantes que ___ a inscrição até sexta terão desconto.",
+    "a": "fizerem",
+    "o": [
+     "fizer",
+     "fizessem",
+     "façam",
+     "fizerem"
+    ],
+    "en": "Participants who register by Friday will get a discount.",
+    "why": "The plural subject needs the future subjunctive fizerem."
+   },
+   {
+    "s": "Quem ___ no prédio deverá seguir as regras do condomínio.",
+    "a": "entrar",
+    "o": [
+     "entrar",
+     "entrou",
+     "entrasse",
+     "entraria"
+    ],
+    "en": "Whoever enters the building must follow the condominium rules.",
+    "why": "The rule is stated with quem plus future subjunctive."
+   },
+   {
+    "s": "Se alguém ___ a sala sem autorização, será advertido.",
+    "a": "ocupar",
+    "o": [
+     "ocupou",
+     "ocupar",
+     "ocupasse",
+     "ocuparia"
+    ],
+    "en": "If anyone occupies the room without authorization, he will be warned.",
+    "why": "Se with a future result takes the future subjunctive."
+   }
+  ],
+  "inversao-enfatica": [
+   {
+    "s": "Raras vezes ___ viu tamanha coragem.",
+    "a": "se",
+    "o": [
+     "lhe",
+     "me",
+     "se",
+     "te"
+    ],
+    "en": "Rarely has such courage been seen.",
+    "why": "The passive pronoun se goes before the verb after a fronted adverbial."
+   },
+   {
+    "s": "Só depois da meia-noite ___ os convidados.",
+    "a": "chegaram",
+    "o": [
+     "chegou",
+     "chegar",
+     "chegando",
+     "chegaram"
+    ],
+    "en": "Only after midnight did the guests arrive.",
+    "why": "With inversion the verb agrees with the plural subject that follows it."
+   },
+   {
+    "s": "Nunca ___ o povo tamanha alegria.",
+    "a": "viu",
+    "o": [
+     "viu",
+     "ver",
+     "vendo",
+     "visto"
+    ],
+    "en": "The people had never seen such joy.",
+    "why": "After nunca, the finite verb comes before the subject."
+   },
+   {
+    "s": "Naquele ano, poucas vezes ___ tanta gente reunida na praça.",
+    "a": "se viu",
+    "o": [
+     "se verá",
+     "se viu",
+     "nos viu",
+     "se vê"
+    ],
+    "en": "That year, rarely was so large a crowd seen gathered in the square.",
+    "why": "The past tense with se before the verb matches the fronted adverbial."
+   },
+   {
+    "s": "Só com muito esforço ___ o resultado desejado.",
+    "a": "veio",
+    "o": [
+     "vir",
+     "vindo",
+     "veio",
+     "vierem"
+    ],
+    "en": "Only with much effort did the desired result come.",
+    "why": "After the fronted adverbial the finite verb veio comes before the subject."
+   },
+   {
+    "s": "Tão grande ___ a emoção que ninguém falou.",
+    "a": "foi",
+    "o": [
+     "foram",
+     "ser",
+     "fosse",
+     "foi"
+    ],
+    "en": "So great was the emotion that nobody spoke.",
+    "why": "The verb ser agrees with the singular subject a emoção."
+   },
+   {
+    "s": "Raramente ___ o prefeito a eventos tão discretos.",
+    "a": "comparecia",
+    "o": [
+     "comparecia",
+     "comparecer",
+     "comparecendo",
+     "compareciam"
+    ],
+    "en": "The mayor rarely attended such low-key events.",
+    "why": "The singular verb agrees with o prefeito, placed after it for emphasis."
+   },
+   {
+    "s": "Em nenhum momento ___ a equipe em desistir.",
+    "a": "pensou",
+    "o": [
+     "pensar",
+     "pensou",
+     "pensando",
+     "pensado"
+    ],
+    "en": "At no point did the team think about giving up.",
+    "why": "The finite verb pensou must precede the subject a equipe."
+   },
+   {
+    "s": "Tão ___ foi a surpresa que ninguém reagiu.",
+    "a": "grande",
+    "o": [
+     "grandes",
+     "grandemente",
+     "grande",
+     "grandioso"
+    ],
+    "en": "So great was the surprise that nobody reacted.",
+    "why": "Grande agrees with a surpresa, which is feminine singular."
+   },
+   {
+    "s": "Aqui ___ os maiores poetas do país.",
+    "a": "nasceram",
+    "o": [
+     "nasceu",
+     "nascer",
+     "nascendo",
+     "nasceram"
+    ],
+    "en": "Here were born the greatest poets of the country.",
+    "why": "The verb comes before the plural subject and agrees with it."
+   }
+  ],
+  "pseudoclivada": [
+   {
+    "s": "O que me preocupa ___ o prazo.",
+    "a": "é",
+    "o": [
+     "é",
+     "são",
+     "ser",
+     "sendo"
+    ],
+    "en": "What worries me is the deadline.",
+    "why": "Ser links the o que clause to the singular focus o prazo."
+   },
+   {
+    "s": "___ ele mais gosta de passar o domingo é na praia.",
+    "a": "Onde",
+    "o": [
+     "Que",
+     "Onde",
+     "Quem",
+     "Quando"
+    ],
+    "en": "Where he most likes to spend Sunday is at the beach.",
+    "why": "Onde introduces the place focus na praia."
+   },
+   {
+    "s": "Quem ganhou o prêmio ___ minha irmã.",
+    "a": "foi",
+    "o": [
+     "foram",
+     "ser",
+     "foi",
+     "sendo"
+    ],
+    "en": "The one who won the prize was my sister.",
+    "why": "Ser links the quem clause to the singular focus."
+   },
+   {
+    "s": "O que mais surpreendeu ___ a rapidez da resposta.",
+    "a": "foi",
+    "o": [
+     "foram",
+     "ser",
+     "sendo",
+     "foi"
+    ],
+    "en": "What surprised me most was the speed of the answer.",
+    "why": "Ser agrees with the singular focus a rapidez."
+   },
+   {
+    "s": "O que eu quero é ___ em paz.",
+    "a": "viver",
+    "o": [
+     "viver",
+     "vivo",
+     "vivendo",
+     "vivi"
+    ],
+    "en": "What I want is to live in peace.",
+    "why": "After é the focus is an infinitive."
+   },
+   {
+    "s": "O que a gente precisa é ___ mais tempo.",
+    "a": "de",
+    "o": [
+     "em",
+     "de",
+     "por",
+     "com"
+    ],
+    "en": "What we need is more time.",
+    "why": "Precisar de keeps its preposition before the focus."
+   },
+   {
+    "s": "O que importa ___ o resultado.",
+    "a": "é",
+    "o": [
+     "são",
+     "ser",
+     "é",
+     "sendo"
+    ],
+    "en": "What matters is the result.",
+    "why": "In a pseudo-cleft the verb ser links the focus to the o que clause."
+   },
+   {
+    "s": "Os que mais perderam com a crise ___ os pequenos comerciantes.",
+    "a": "foram",
+    "o": [
+     "foi",
+     "ser",
+     "sendo",
+     "foram"
+    ],
+    "en": "Those who lost the most in the crisis were the small shopkeepers.",
+    "why": "Ser agrees with the plural focus os pequenos comerciantes."
+   },
+   {
+    "s": "O ___ ele fez foi pedir desculpas ao grupo.",
+    "a": "que",
+    "o": [
+     "que",
+     "quem",
+     "onde",
+     "como"
+    ],
+    "en": "What he did was apologize to the group.",
+    "why": "O que opens the pseudo-cleft, followed by the verb ser."
+   },
+   {
+    "s": "O que mais quero hoje é ___ e dormir.",
+    "a": "descansar",
+    "o": [
+     "descanso",
+     "descansar",
+     "descansando",
+     "descansei"
+    ],
+    "en": "What I most want today is to rest and sleep.",
+    "why": "After é the parallel focus is an infinitive."
+   }
+  ],
+  "nominalizacao": [
+   {
+    "s": "A ___ da lei dividiu o país.",
+    "a": "aprovação",
+    "o": [
+     "aprovar",
+     "aprovado",
+     "aprovação",
+     "aprovou"
+    ],
+    "en": "The approval of the law divided the country.",
+    "why": "After the article a noun is needed, so the verb forms do not fit."
+   },
+   {
+    "s": "A ___ do prédio durou dois anos.",
+    "a": "construção",
+    "o": [
+     "construir",
+     "construído",
+     "construiu",
+     "construção"
+    ],
+    "en": "The construction of the building took two years.",
+    "why": "The noun construção is the subject; verb forms cannot follow the article."
+   },
+   {
+    "s": "Com a ___ dos preços, as famílias economizaram mais.",
+    "a": "redução",
+    "o": [
+     "redução",
+     "reduzir",
+     "reduzido",
+     "reduziu"
+    ],
+    "en": "With the reduction in prices, families saved more.",
+    "why": "Com a needs a noun; redução is the noun from reduzir."
+   },
+   {
+    "s": "A ___ do projeto surpreendeu todos os professores.",
+    "a": "simplicidade",
+    "o": [
+     "simples",
+     "simplicidade",
+     "simplesmente",
+     "simplificar"
+    ],
+    "en": "The simplicity of the project surprised all the teachers.",
+    "why": "The adjective simples becomes the abstract noun simplicidade."
+   },
+   {
+    "s": "A ___ de novos médicos é urgente.",
+    "a": "contratação",
+    "o": [
+     "contratar",
+     "contratado",
+     "contratação",
+     "contratando"
+    ],
+    "en": "The hiring of new doctors is urgent.",
+    "why": "The noun contratação turns the action into a subject."
+   },
+   {
+    "s": "A ___ do rio preocupa os moradores da cidade.",
+    "a": "poluição",
+    "o": [
+     "poluir",
+     "poluído",
+     "poluindo",
+     "poluição"
+    ],
+    "en": "The pollution of the river worries the residents of the city.",
+    "why": "Poluição is the noun; the other forms are verb forms."
+   },
+   {
+    "s": "A ___ da reunião foi anunciada ontem.",
+    "a": "suspensão",
+    "o": [
+     "suspensão",
+     "suspender",
+     "suspenso",
+     "suspendendo"
+    ],
+    "en": "The suspension of the meeting was announced yesterday.",
+    "why": "The feminine noun suspensão agrees with anunciada."
+   },
+   {
+    "s": "Houve a ___ de todos os documentos antes da entrega.",
+    "a": "verificação",
+    "o": [
+     "verificar",
+     "verificação",
+     "verificado",
+     "verificando"
+    ],
+    "en": "All the documents were checked before delivery.",
+    "why": "After a the noun verificação is required, not a verb form."
+   },
+   {
+    "s": "A ___ dos alunos melhorou muito este ano.",
+    "a": "participação",
+    "o": [
+     "participar",
+     "participado",
+     "participação",
+     "participando"
+    ],
+    "en": "The students' participation improved a lot this year.",
+    "why": "Participação is the noun that can be the subject of melhorou."
+   },
+   {
+    "s": "A ___ do problema exige muita calma.",
+    "a": "solução",
+    "o": [
+     "resolver",
+     "resolvido",
+     "resolvendo",
+     "solução"
+    ],
+    "en": "The solution of the problem requires a lot of calm.",
+    "why": "Solução is the noun form of the idea of resolver."
+   }
+  ],
+  "formacao-palavras-erudita": [
+   {
+    "s": "A ___ de expressão exige responsabilidade.",
+    "a": "liberdade",
+    "o": [
+     "liberdade",
+     "libertação",
+     "libertador",
+     "libertar"
+    ],
+    "en": "Freedom of expression demands responsibility.",
+    "why": "The suffix -dade forms the quality noun liberdade from livre."
+   },
+   {
+    "s": "O ___ é uma doutrina que valoriza o indivíduo.",
+    "a": "individualismo",
+    "o": [
+     "individualidade",
+     "individualismo",
+     "individualização",
+     "individualmente"
+    ],
+    "en": "Individualism is a doctrine that values the individual.",
+    "why": "The suffix -ismo names a doctrine and the noun is masculine."
+   },
+   {
+    "s": "O ___ da economia surpreendeu os analistas.",
+    "a": "crescimento",
+    "o": [
+     "crescer",
+     "crescido",
+     "crescimento",
+     "crescendo"
+    ],
+    "en": "The growth of the economy surprised the analysts.",
+    "why": "The suffix -mento gives the result noun crescimento."
+   },
+   {
+    "s": "A ___ dos moradores ajudou muito a vizinhança.",
+    "a": "solidariedade",
+    "o": [
+     "solidário",
+     "solidarizar",
+     "solidariamente",
+     "solidariedade"
+    ],
+    "en": "The residents' solidarity helped the neighbourhood a lot.",
+    "why": "The adjective solidário becomes the abstract noun solidariedade."
+   },
+   {
+    "s": "A ___ das crianças contagiou toda a família.",
+    "a": "felicidade",
+    "o": [
+     "felicidade",
+     "feliz",
+     "felizmente",
+     "felicitar"
+    ],
+    "en": "The children's happiness spread to the whole family.",
+    "why": "The suffix -dade turns feliz into felicidade."
+   },
+   {
+    "s": "A ___ do aluno impressionou o professor.",
+    "a": "dedicação",
+    "o": [
+     "dedicado",
+     "dedicação",
+     "dedicar",
+     "dedicando"
+    ],
+    "en": "The student's dedication impressed the teacher.",
+    "why": "The suffix -ção gives the action noun dedicação."
+   },
+   {
+    "s": "O ___ dos funcionários melhorou o clima da empresa.",
+    "a": "relacionamento",
+    "o": [
+     "relacionado",
+     "relacionar",
+     "relacionamento",
+     "relacionando"
+    ],
+    "en": "The relationship among the employees improved the atmosphere at the company.",
+    "why": "The suffix -mento forms the noun relacionamento from relacionar."
+   },
+   {
+    "s": "O ___ dos partidos dividiu os eleitores.",
+    "a": "radicalismo",
+    "o": [
+     "radicalizar",
+     "radicalmente",
+     "radicalizado",
+     "radicalismo"
+    ],
+    "en": "The radicalism of the parties divided the voters.",
+    "why": "The suffix -ismo forms the noun radicalismo from radical."
+   },
+   {
+    "s": "A ___ do rio assustou os moradores da cidade.",
+    "a": "profundidade",
+    "o": [
+     "profundidade",
+     "profundo",
+     "profundamente",
+     "aprofundar"
+    ],
+    "en": "The depth of the river frightened the residents of the city.",
+    "why": "The suffix -dade turns profundo into the noun profundidade."
+   },
+   {
+    "s": "A ___ da lei garante igualdade a todos.",
+    "a": "aplicação",
+    "o": [
+     "aplicado",
+     "aplicação",
+     "aplicar",
+     "aplicando"
+    ],
+    "en": "The application of the law guarantees equality for everyone.",
+    "why": "The suffix -ção gives the noun aplicação from aplicar."
+   }
+  ],
+  "diminutivos-aumentativos": [
+   {
+    "s": "Moramos numa ___ ao lado do riacho.",
+    "a": "casinha",
+    "o": [
+     "casinho",
+     "casita",
+     "casinha",
+     "casão"
+    ],
+    "en": "We live in a little house next to the stream.",
+    "why": "Casa becomes casinha, keeping the feminine gender."
+   },
+   {
+    "s": "Comi um ___ quentinho com manteiga.",
+    "a": "pãozinho",
+    "o": [
+     "pãinho",
+     "paozinho",
+     "pãozito",
+     "pãozinho"
+    ],
+    "en": "I ate a warm little bread roll with butter.",
+    "why": "Pão ends in a nasal, so it takes -zinho and keeps the tilde."
+   },
+   {
+    "s": "A menina ganhou uma ___ de pano no aniversário.",
+    "a": "bonequinha",
+    "o": [
+     "bonequinha",
+     "bonequinho",
+     "bonequito",
+     "bonequão"
+    ],
+    "en": "The girl got a little rag doll for her birthday.",
+    "why": "Boneca becomes bonequinha: c changes to qu before -inha, and the gender stays feminine."
+   },
+   {
+    "s": "O bebê dormiu cedo no seu ___ macio.",
+    "a": "bercinho",
+    "o": [
+     "berçinho",
+     "bercinho",
+     "bercito",
+     "bercão"
+    ],
+    "en": "The baby went to sleep early in his soft little cot.",
+    "why": "Berço loses the cedilla before i, giving bercinho."
+   },
+   {
+    "s": "Na fazenda havia um ___ enorme com vinte quartos.",
+    "a": "casarão",
+    "o": [
+     "casinha",
+     "casita",
+     "casarão",
+     "casinho"
+    ],
+    "en": "On the farm there was a huge mansion with twenty rooms.",
+    "why": "The augmentative casarão fits the size enorme; the others are small or have the wrong gender."
+   },
+   {
+    "s": "Minha avó faz um ___ gostoso todas as tardes.",
+    "a": "cafezinho",
+    "o": [
+     "cafêzinho",
+     "cafeinho",
+     "cafezito",
+     "cafezinho"
+    ],
+    "en": "My grandmother makes a delicious little coffee every afternoon.",
+    "why": "Café ends in a stressed vowel, so it takes -zinho without a written accent."
+   },
+   {
+    "s": "Ela mora numa ___ tranquila do interior.",
+    "a": "cidadezinha",
+    "o": [
+     "cidadezinha",
+     "cidadinha",
+     "cidadezita",
+     "cidadão"
+    ],
+    "en": "She lives in a quiet little town in the countryside.",
+    "why": "Cidade ends in a vowel with a final syllable that keeps the z: cidadezinha."
+   },
+   {
+    "s": "Os ___ brincam no quintal até anoitecer.",
+    "a": "cachorrinhos",
+    "o": [
+     "cachorrinho",
+     "cachorrinhos",
+     "cachorrinha",
+     "cachorrinhas"
+    ],
+    "en": "The little dogs play in the yard until nightfall.",
+    "why": "The plural masculine cachorrinhos agrees with Os and brincam."
+   },
+   {
+    "s": "O bebê mexeu o ___ e sorriu para a mãe.",
+    "a": "pezinho",
+    "o": [
+     "pézinho",
+     "peinho",
+     "pezinho",
+     "pezito"
+    ],
+    "en": "The baby moved his little foot and smiled at his mother.",
+    "why": "Pé takes -zinho and loses its written accent: pezinho."
+   },
+   {
+    "s": "A menina colheu uma ___ amarela no jardim.",
+    "a": "florzinha",
+    "o": [
+     "florinho",
+     "florzito",
+     "florzão",
+     "florzinha"
+    ],
+    "en": "The girl picked a little yellow flower in the garden.",
+    "why": "Flor ends in a consonant, so it takes -zinha; florzinha is feminine."
+   }
+  ],
+  "superlativo-sintetico": [
+   {
+    "s": "A paisagem era ___ ao entardecer.",
+    "a": "belíssima",
+    "o": [
+     "belíssima",
+     "belíssimo",
+     "belíssimas",
+     "belíssimos"
+    ],
+    "en": "The scenery was extremely beautiful at dusk.",
+    "why": "Paisagem is feminine singular, so the form is belíssima."
+   },
+   {
+    "s": "Ele é um amigo ___ e nunca me abandonou.",
+    "a": "fidelíssimo",
+    "o": [
+     "fielíssimo",
+     "fidelíssimo",
+     "fidelíssima",
+     "fidelissimo"
+    ],
+    "en": "He is an extremely loyal friend and never abandoned me.",
+    "why": "Fiel takes the Latin root fidel- and the accent: fidelíssimo."
+   },
+   {
+    "s": "O inverno foi ___ no sul do país.",
+    "a": "friíssimo",
+    "o": [
+     "friíssima",
+     "frioíssimo",
+     "friíssimo",
+     "friozíssimo"
+    ],
+    "en": "The winter was extremely cold in the south of the country.",
+    "why": "Frio drops the o and takes -íssimo: friíssimo."
+   },
+   {
+    "s": "Visitamos um mosteiro ___ no interior de Minas Gerais.",
+    "a": "antiquíssimo",
+    "o": [
+     "antiquíssima",
+     "antigíssimo",
+     "antíquissimo",
+     "antiquíssimo"
+    ],
+    "en": "We visited a very ancient monastery in the interior of Minas Gerais.",
+    "why": "Antigo has the irregular superlative antiquíssimo, masculine for mosteiro."
+   },
+   {
+    "s": "A cidade era ___ e não tinha nem hospital.",
+    "a": "paupérrima",
+    "o": [
+     "paupérrima",
+     "paupérrimo",
+     "paupérrimas",
+     "paupérrimos"
+    ],
+    "en": "The town was extremely poor and did not even have a hospital.",
+    "why": "Pobre has the irregular superlative paupérrimo, feminine here."
+   },
+   {
+    "s": "O garçom foi ___ com todos os turistas.",
+    "a": "amabilíssimo",
+    "o": [
+     "amabilíssima",
+     "amabilíssimo",
+     "amabilíssimos",
+     "amabilíssimas"
+    ],
+    "en": "The waiter was extremely kind to all the tourists.",
+    "why": "Amável gives amabilíssimo, masculine singular for garçom."
+   },
+   {
+    "s": "Meu irmão ganhou um celular ___ no aniversário.",
+    "a": "novíssimo",
+    "o": [
+     "novíssima",
+     "novíssimos",
+     "novíssimo",
+     "novíssimas"
+    ],
+    "en": "My brother got a brand-new phone for his birthday.",
+    "why": "Novo gives novíssimo, agreeing with celular."
+   },
+   {
+    "s": "Essa receita é ___ e leva poucos ingredientes.",
+    "a": "simplicíssima",
+    "o": [
+     "simplicíssimo",
+     "simplicíssimos",
+     "simplicíssimas",
+     "simplicíssima"
+    ],
+    "en": "This recipe is extremely simple and needs few ingredients.",
+    "why": "Simples has the superlative simplicíssimo, feminine for receita."
+   },
+   {
+    "s": "Agradeço ___ a ajuda de vocês.",
+    "a": "muitíssimo",
+    "o": [
+     "muitíssimo",
+     "muitosíssimo",
+     "muitoíssimo",
+     "muitésimo"
+    ],
+    "en": "I thank you very, very much for your help.",
+    "why": "The adverb muito has the superlative muitíssimo."
+   },
+   {
+    "s": "Ele era um homem ___ e muito generoso.",
+    "a": "riquíssimo",
+    "o": [
+     "rico",
+     "riquíssimo",
+     "ricão",
+     "riqueza"
+    ],
+    "en": "He was an extremely rich and very generous man.",
+    "why": "The -íssimo form riquíssimo is the absolute superlative of rico."
+   }
+  ],
+  "ironia-eufemismo": [
+   {
+    "s": "Que ___, perdi o voo e a mala!",
+    "a": "ótimo",
+    "o": [
+     "ótimas",
+     "ótimos",
+     "ótimo",
+     "ótima"
+    ],
+    "en": "Great, I missed the flight and lost the suitcase!",
+    "why": "The ironic exclamation Que ótimo is invariable and means the opposite of good."
+   },
+   {
+    "s": "O time está passando por um momento ___.",
+    "a": "delicado",
+    "o": [
+     "delicada",
+     "delicados",
+     "delicadas",
+     "delicado"
+    ],
+    "en": "The team is going through a delicate moment.",
+    "why": "Delicado softens a bad situation and agrees with momento."
+   },
+   {
+    "s": "A empresa ___ trezentos funcionários para reduzir custos.",
+    "a": "dispensou",
+    "o": [
+     "dispensou",
+     "dispensar",
+     "dispensado",
+     "dispensando"
+    ],
+    "en": "The company let three hundred employees go to cut costs.",
+    "why": "Dispensou is a softer way to say demitiu and needs a finite verb."
+   },
+   {
+    "s": "Meu avô ___ na semana passada, e sentimos muito.",
+    "a": "faleceu",
+    "o": [
+     "faleceram",
+     "faleceu",
+     "falecer",
+     "falecido"
+    ],
+    "en": "My grandfather passed away last week, and we are very sorry.",
+    "why": "Faleceu is the gentle euphemism for morreu, third person singular."
+   },
+   {
+    "s": "Passamos por um período de ___ financeiras.",
+    "a": "dificuldades",
+    "o": [
+     "dificuldade",
+     "difícil",
+     "dificuldades",
+     "difíceis"
+    ],
+    "en": "We are going through a period of financial difficulties.",
+    "why": "Dificuldades financeiras is a mild way to say we have no money."
+   },
+   {
+    "s": "Trabalhei o fim de semana todo; que ___ descanso!",
+    "a": "bom",
+    "o": [
+     "boa",
+     "boas",
+     "bons",
+     "bom"
+    ],
+    "en": "I worked the whole weekend; what a rest that was!",
+    "why": "The ironic Que bom descanso agrees with masculine descanso."
+   },
+   {
+    "s": "Ele chegou duas horas atrasado; que homem ___!",
+    "a": "pontual",
+    "o": [
+     "pontual",
+     "pontuais",
+     "pontualmente",
+     "pontualidade"
+    ],
+    "en": "He arrived two hours late; what a punctual man!",
+    "why": "The adjective pontual is used ironically for someone who is late."
+   },
+   {
+    "s": "Os resultados não foram exatamente ___.",
+    "a": "brilhantes",
+    "o": [
+     "brilhante",
+     "brilhantes",
+     "brilhando",
+     "brilhar"
+    ],
+    "en": "The results were not exactly brilliant.",
+    "why": "Brilhantes agrees with resultados and understates how bad they were."
+   },
+   {
+    "s": "Minha irmã está ___ um bebê para o mês de junho.",
+    "a": "esperando",
+    "o": [
+     "esperar",
+     "esperado",
+     "esperando",
+     "esperou"
+    ],
+    "en": "My sister is expecting a baby for the month of June.",
+    "why": "Esperando um bebê is the usual soft expression for being pregnant."
+   },
+   {
+    "s": "Esperei cinco horas na fila, e o atendimento foi muito ___.",
+    "a": "rápido",
+    "o": [
+     "rápida",
+     "rápidos",
+     "rápidas",
+     "rápido"
+    ],
+    "en": "I waited five hours in line, and the service was very fast.",
+    "why": "Said ironically, rápido means the opposite and agrees with atendimento."
+   }
+  ],
+  "ditados-proverbios": [
+   {
+    "s": "Água mole em pedra dura, tanto bate até que ___.",
+    "a": "fura",
+    "o": [
+     "fura",
+     "furo",
+     "furar",
+     "furou"
+    ],
+    "en": "Constant dripping wears away the stone.",
+    "why": "The proverb ends with the present indicative fura."
+   },
+   {
+    "s": "Rir é o melhor ___.",
+    "a": "remédio",
+    "o": [
+     "remédios",
+     "remédio",
+     "remédia",
+     "remedeio"
+    ],
+    "en": "Laughter is the best medicine.",
+    "why": "The proverb ends with the singular masculine noun remédio after o melhor."
+   },
+   {
+    "s": "Em casa de ferreiro, o espeto é ___.",
+    "a": "de pau",
+    "o": [
+     "de ferro",
+     "de aço",
+     "de pau",
+     "de vidro"
+    ],
+    "en": "The cobbler's children go barefoot.",
+    "why": "The proverb says the blacksmith's skewer is made of wood."
+   },
+   {
+    "s": "Mais vale um pássaro na mão do que dois ___.",
+    "a": "voando",
+    "o": [
+     "voar",
+     "voaram",
+     "voado",
+     "voando"
+    ],
+    "en": "A bird in the hand is worth two in the bush.",
+    "why": "The fixed form uses the gerund voando."
+   },
+   {
+    "s": "Quem ___ seus males espanta.",
+    "a": "canta",
+    "o": [
+     "canta",
+     "cantam",
+     "cantar",
+     "cantando"
+    ],
+    "en": "He who sings drives his troubles away.",
+    "why": "Quem takes a singular verb: canta."
+   },
+   {
+    "s": "Cada macaco no seu ___.",
+    "a": "galho",
+    "o": [
+     "galhos",
+     "galho",
+     "galha",
+     "galhas"
+    ],
+    "en": "Everyone should stay in their own place.",
+    "why": "The proverb ends with the singular masculine galho after seu."
+   },
+   {
+    "s": "Não adianta chorar o leite ___.",
+    "a": "derramado",
+    "o": [
+     "derramar",
+     "derramando",
+     "derramado",
+     "derramada"
+    ],
+    "en": "There is no use crying over spilt milk.",
+    "why": "The participle derramado agrees with leite."
+   },
+   {
+    "s": "De grão em grão, a galinha enche o ___.",
+    "a": "papo",
+    "o": [
+     "papos",
+     "papa",
+     "pasto",
+     "papo"
+    ],
+    "en": "Little by little, the hen fills her crop.",
+    "why": "The fixed ending is enche o papo."
+   },
+   {
+    "s": "A pressa é inimiga da ___.",
+    "a": "perfeição",
+    "o": [
+     "perfeição",
+     "perfeito",
+     "perfeita",
+     "perfeitamente"
+    ],
+    "en": "Haste is the enemy of perfection.",
+    "why": "After da (de + a) a feminine noun is needed: perfeição."
+   },
+   {
+    "s": "Deus ajuda quem cedo ___.",
+    "a": "madruga",
+    "o": [
+     "madrugam",
+     "madruga",
+     "madrugando",
+     "madrugaram"
+    ],
+    "en": "God helps those who rise early.",
+    "why": "Quem takes a singular present verb: madruga."
+   }
+  ],
+  "variacao-regional": [
+   {
+    "s": "No Sul muita gente diz tu, mas no resto do país se diz ___.",
+    "a": "você",
+    "o": [
+     "vocês",
+     "vós",
+     "você",
+     "ele"
+    ],
+    "en": "In the South many people say tu, but in the rest of the country people say você.",
+    "why": "The contrast is between tu and the usual form você."
+   },
+   {
+    "s": "No Nordeste, muita gente chama a mandioca de ___.",
+    "a": "macaxeira",
+    "o": [
+     "macaxeiro",
+     "macaxeiras",
+     "macaxera",
+     "macaxeira"
+    ],
+    "en": "In the Northeast many people call cassava macaxeira.",
+    "why": "Macaxeira is the Northeastern word for mandioca."
+   },
+   {
+    "s": "No Rio Grande do Sul, um menino é chamado de ___.",
+    "a": "guri",
+    "o": [
+     "guri",
+     "guria",
+     "guris",
+     "gurias"
+    ],
+    "en": "In Rio Grande do Sul a boy is called a guri.",
+    "why": "Guri is the Southern word for a boy, singular masculine."
+   },
+   {
+    "s": "Em Minas Gerais, é comum dizer ___ no lugar de coisa.",
+    "a": "trem",
+    "o": [
+     "trens",
+     "trem",
+     "tren",
+     "trêm"
+    ],
+    "en": "In Minas Gerais it is common to say trem instead of coisa.",
+    "why": "Trem is the Minas word used for any thing."
+   },
+   {
+    "s": "No Sul, a tangerina costuma ser chamada de ___.",
+    "a": "bergamota",
+    "o": [
+     "bergamotas",
+     "bergamoto",
+     "bergamota",
+     "berganota"
+    ],
+    "en": "In the South the tangerine is usually called bergamota.",
+    "why": "Bergamota is the Southern regional name for the tangerine."
+   },
+   {
+    "s": "No dia a dia, muitos brasileiros dizem ___ no lugar de nós.",
+    "a": "a gente",
+    "o": [
+     "o gente",
+     "as gentes",
+     "a gentes",
+     "a gente"
+    ],
+    "en": "In everyday speech many Brazilians say a gente instead of nós.",
+    "why": "A gente is a feminine singular expression used with a third person verb."
+   },
+   {
+    "s": "No Sul, o tratamento por ___ é muito comum entre amigos.",
+    "a": "tu",
+    "o": [
+     "tu",
+     "nós",
+     "eles",
+     "elas"
+    ],
+    "en": "In the South, addressing friends as tu is very common.",
+    "why": "Tu is the second person pronoun typical of the South."
+   },
+   {
+    "s": "O sotaque dos cariocas é bem diferente do sotaque dos ___.",
+    "a": "gaúchos",
+    "o": [
+     "gaúcho",
+     "gaúchos",
+     "gaúcha",
+     "gaúchas"
+    ],
+    "en": "The accent of the people of Rio is quite different from that of the gaúchos.",
+    "why": "The plural masculine gaúchos agrees with sotaque dos."
+   },
+   {
+    "s": "Muitos paulistas chamam a tangerina de ___.",
+    "a": "mexerica",
+    "o": [
+     "mexerico",
+     "mexericas",
+     "mexerica",
+     "mexericar"
+    ],
+    "en": "Many people from São Paulo call the tangerine mexerica.",
+    "why": "Mexerica is the regional word for tangerina in the Southeast."
+   },
+   {
+    "s": "A língua muda de região para região, e isso é chamado de variação ___.",
+    "a": "regional",
+    "o": [
+     "regionais",
+     "regionalmente",
+     "região",
+     "regional"
+    ],
+    "en": "Language changes from region to region, and this is called regional variation.",
+    "why": "The adjective regional modifies the feminine noun variação."
+   }
+  ],
+  "polidez-indireta": [
+   {
+    "s": "Você ___ me ajudar com este relatório?",
+    "a": "poderia",
+    "o": [
+     "poderia",
+     "poder",
+     "podendo",
+     "podido"
+    ],
+    "en": "Could you help me with this report?",
+    "why": "The conditional poderia makes the request polite."
+   },
+   {
+    "s": "___ que você poderia me emprestar o carro hoje?",
+    "a": "Será",
+    "o": [
+     "Seja",
+     "Será",
+     "Sendo",
+     "Serão"
+    ],
+    "en": "I wonder whether you could lend me the car today.",
+    "why": "Será que opens an indirect, tentative question."
+   },
+   {
+    "s": "Gostaria de ___ um favor, se não for incômodo.",
+    "a": "pedir",
+    "o": [
+     "pedindo",
+     "pedido",
+     "pedir",
+     "pedi"
+    ],
+    "en": "I would like to ask a favour, if it is no bother.",
+    "why": "After Gostaria de the infinitive pedir is needed."
+   },
+   {
+    "s": "Eu ___ muito grato se o senhor pudesse me receber.",
+    "a": "ficaria",
+    "o": [
+     "fiquei",
+     "ficarei",
+     "fico",
+     "ficaria"
+    ],
+    "en": "I would be very grateful if you could see me.",
+    "why": "The conditional ficaria matches the imperfect subjunctive pudesse."
+   },
+   {
+    "s": "O senhor ___ me dizer onde fica o banheiro?",
+    "a": "saberia",
+    "o": [
+     "saberia",
+     "saber",
+     "sabendo",
+     "sabido"
+    ],
+    "en": "Would you know how to tell me where the restroom is?",
+    "why": "The conditional saberia is a polite way to ask for information."
+   },
+   {
+    "s": "Infelizmente, não ___ possível ajudar neste momento.",
+    "a": "seria",
+    "o": [
+     "sendo",
+     "seria",
+     "foi",
+     "fosse"
+    ],
+    "en": "Unfortunately, it would not be possible to help at the moment.",
+    "why": "The conditional seria softens the refusal."
+   },
+   {
+    "s": "Você se ___ de abrir a janela, por favor?",
+    "a": "importaria",
+    "o": [
+     "importar",
+     "importando",
+     "importaria",
+     "importado"
+    ],
+    "en": "Would you mind opening the window, please?",
+    "why": "Você se importaria de plus infinitive is the polite request pattern."
+   },
+   {
+    "s": "Eu ___ muito se você pudesse enviar o arquivo hoje.",
+    "a": "agradeceria",
+    "o": [
+     "agradeço",
+     "agradeci",
+     "agradecerei",
+     "agradeceria"
+    ],
+    "en": "I would be very grateful if you could send the file today.",
+    "why": "The conditional agradeceria pairs with the imperfect subjunctive pudesse."
+   },
+   {
+    "s": "Agradeço o convite, mas infelizmente não ___ comparecer.",
+    "a": "poderei",
+    "o": [
+     "poderei",
+     "poder",
+     "podendo",
+     "podido"
+    ],
+    "en": "Thank you for the invitation, but unfortunately I will not be able to attend.",
+    "why": "After não a finite verb form is needed: poderei."
+   },
+   {
+    "s": "Desculpe ___ interromper, mas tenho uma dúvida.",
+    "a": "por",
+    "o": [
+     "de",
+     "por",
+     "em",
+     "com"
+    ],
+    "en": "Sorry for interrupting, but I have a question.",
+    "why": "Desculpe por plus infinitive is the polite apology."
+   }
+  ],
+  "colocacoes-verbos-leves": [
+   {
+    "s": "Ele ___ uma decisão difícil ontem à noite.",
+    "a": "tomou",
+    "o": [
+     "fez",
+     "deu",
+     "tomou",
+     "pegou"
+    ],
+    "en": "He made a difficult decision last night.",
+    "why": "The natural collocation is tomar uma decisão."
+   },
+   {
+    "s": "A aluna ___ uma pergunta ao professor.",
+    "a": "fez",
+    "o": [
+     "tomou",
+     "deu",
+     "teve",
+     "fez"
+    ],
+    "en": "The student asked the teacher a question.",
+    "why": "The natural collocation is fazer uma pergunta."
+   },
+   {
+    "s": "Precisamos ___ atenção aos detalhes do contrato.",
+    "a": "prestar",
+    "o": [
+     "prestar",
+     "fazer",
+     "tomar",
+     "pegar"
+    ],
+    "en": "We need to pay attention to the details of the contract.",
+    "why": "The natural collocation is prestar atenção."
+   },
+   {
+    "s": "A empresa ___ um grande lucro no último ano.",
+    "a": "teve",
+    "o": [
+     "pegou",
+     "teve",
+     "tomou",
+     "passou"
+    ],
+    "en": "The company made a large profit last year.",
+    "why": "The natural collocation here is ter lucro."
+   },
+   {
+    "s": "Ela ___ um susto quando ouviu o barulho.",
+    "a": "levou",
+    "o": [
+     "fez",
+     "tomou",
+     "levou",
+     "pegou"
+    ],
+    "en": "She got a fright when she heard the noise.",
+    "why": "The natural collocation is levar um susto."
+   },
+   {
+    "s": "O professor ___ uma palestra sobre o clima.",
+    "a": "deu",
+    "o": [
+     "tomou",
+     "pegou",
+     "levou",
+     "deu"
+    ],
+    "en": "The teacher gave a talk about the climate.",
+    "why": "The natural collocation is dar uma palestra."
+   },
+   {
+    "s": "Vamos ___ uma pausa de dez minutos.",
+    "a": "fazer",
+    "o": [
+     "fazer",
+     "tomar",
+     "pegar",
+     "levar"
+    ],
+    "en": "Let us take a ten-minute break.",
+    "why": "The natural collocation is fazer uma pausa."
+   },
+   {
+    "s": "Os meninos ___ um banho de mar ao amanhecer.",
+    "a": "tomaram",
+    "o": [
+     "fizeram",
+     "tomaram",
+     "pegaram",
+     "levaram"
+    ],
+    "en": "The boys had a swim in the sea at dawn.",
+    "why": "The natural collocation is tomar banho."
+   },
+   {
+    "s": "Os dois ___ um acordo durante a conversa.",
+    "a": "fecharam",
+    "o": [
+     "tomaram",
+     "deram",
+     "fecharam",
+     "pegaram"
+    ],
+    "en": "The two of them reached an agreement during the conversation.",
+    "why": "The natural collocation is fechar um acordo."
+   },
+   {
+    "s": "Ele ___ a verdade sobre o acidente à polícia.",
+    "a": "disse",
+    "o": [
+     "fez",
+     "deu",
+     "tomou",
+     "disse"
+    ],
+    "en": "He told the police the truth about the accident.",
+    "why": "The natural collocation is dizer a verdade."
+   }
+  ],
+  "aposto-parentetico": [
+   {
+    "s": "Maria, a ___, chegou cedo.",
+    "a": "diretora",
+    "o": [
+     "diretora",
+     "diretor",
+     "diretores",
+     "diretoras"
+    ],
+    "en": "Maria, the director, arrived early.",
+    "why": "The appositive a diretora agrees with feminine Maria."
+   },
+   {
+    "s": "Meu irmão, ___ mora em Curitiba, visita meus pais no Natal.",
+    "a": "que",
+    "o": [
+     "quem",
+     "que",
+     "onde",
+     "cujo"
+    ],
+    "en": "My brother, who lives in Curitiba, visits my parents at Christmas.",
+    "why": "A non-restrictive relative clause is set off by commas and uses que."
+   },
+   {
+    "s": "Os alunos, ___ estavam cansados, saíram mais cedo.",
+    "a": "que",
+    "o": [
+     "quem",
+     "cujos",
+     "que",
+     "onde"
+    ],
+    "en": "The students, who were tired, left early.",
+    "why": "Que is the relative pronoun for people as the subject."
+   },
+   {
+    "s": "A escritora, ___ obra é conhecida no mundo todo, visitou a escola.",
+    "a": "cuja",
+    "o": [
+     "que",
+     "qual",
+     "onde",
+     "cuja"
+    ],
+    "en": "The writer, whose work is known all over the world, visited the school.",
+    "why": "Cuja expresses possession and agrees with obra."
+   },
+   {
+    "s": "Meu primo, ___ engenheiro de Recife, trabalha comigo.",
+    "a": "um",
+    "o": [
+     "um",
+     "uma",
+     "uns",
+     "umas"
+    ],
+    "en": "My cousin, an engineer from Recife, works with me.",
+    "why": "The appositive um engenheiro agrees with masculine singular primo."
+   },
+   {
+    "s": "O museu, ___ foi inaugurado em 1990, recebe muitos visitantes.",
+    "a": "o qual",
+    "o": [
+     "a qual",
+     "o qual",
+     "os quais",
+     "as quais"
+    ],
+    "en": "The museum, which was opened in 1990, receives many visitors.",
+    "why": "O qual agrees with masculine singular museu."
+   },
+   {
+    "s": "A reunião, ___ minha opinião, foi desnecessária.",
+    "a": "na",
+    "o": [
+     "no",
+     "nas",
+     "na",
+     "nos"
+    ],
+    "en": "The meeting, in my opinion, was unnecessary.",
+    "why": "The fixed phrase is na minha opinião, with feminine opinião."
+   },
+   {
+    "s": "O novo diretor, como ___ anunciado ontem, começa na segunda-feira.",
+    "a": "foi",
+    "o": [
+     "foram",
+     "será",
+     "sendo",
+     "foi"
+    ],
+    "en": "The new director, as was announced yesterday, starts on Monday.",
+    "why": "The parenthetical como foi anunciado needs a past singular verb."
+   },
+   {
+    "s": "Belo Horizonte, ___ capital de Minas Gerais, fica nas montanhas.",
+    "a": "a",
+    "o": [
+     "a",
+     "o",
+     "as",
+     "os"
+    ],
+    "en": "Belo Horizonte, the capital of Minas Gerais, lies in the mountains.",
+    "why": "The appositive a capital agrees with feminine singular."
+   },
+   {
+    "s": "Nosso professor, ___ por todos, chegou atrasado ao evento.",
+    "a": "admirado",
+    "o": [
+     "admirada",
+     "admirado",
+     "admirados",
+     "admirando"
+    ],
+    "en": "Our teacher, admired by everyone, arrived late to the event.",
+    "why": "The participle admirado agrees with masculine singular professor."
+   }
+  ],
+  "numeros-romanos-grandes": [
+   {
+    "s": "Dom Pedro II foi o ___ imperador do Brasil.",
+    "a": "segundo",
+    "o": [
+     "dois",
+     "segunda",
+     "segundo",
+     "duas"
+    ],
+    "en": "Dom Pedro II was the second emperor of Brazil.",
+    "why": "Roman numerals up to X are read as ordinals, and imperador is masculine."
+   },
+   {
+    "s": "A cidade tem cerca de dois ___ de habitantes.",
+    "a": "milhões",
+    "o": [
+     "milhão",
+     "mil",
+     "milésimos",
+     "milhões"
+    ],
+    "en": "The city has about two million inhabitants.",
+    "why": "After a number above one, milhão takes the plural milhões, followed by de."
+   },
+   {
+    "s": "Em 2001 começou o século ___.",
+    "a": "XXI",
+    "o": [
+     "XXI",
+     "XX",
+     "XXII",
+     "XIX"
+    ],
+    "en": "In 2001 the 21st century began.",
+    "why": "Years 2001 to 2100 belong to the twenty-first century, XXI."
+   },
+   {
+    "s": "A Independência do Brasil aconteceu no século ___.",
+    "a": "XIX",
+    "o": [
+     "XVIII",
+     "XIX",
+     "XX",
+     "XXI"
+    ],
+    "en": "Brazil's independence took place in the 19th century.",
+    "why": "1822 falls in the nineteenth century, written XIX."
+   },
+   {
+    "s": "O número 1.250 lê-se mil duzentos e ___.",
+    "a": "cinquenta",
+    "o": [
+     "cinco",
+     "quinze",
+     "cinquenta",
+     "quinhentos"
+    ],
+    "en": "The number 1,250 is read one thousand two hundred and fifty.",
+    "why": "The last part, 50, is read cinquenta; Portuguese puts e before the final element."
+   },
+   {
+    "s": "O algarismo romano X corresponde ao número ___.",
+    "a": "dez",
+    "o": [
+     "cem",
+     "cinco",
+     "mil",
+     "dez"
+    ],
+    "en": "The Roman numeral X corresponds to the number ten.",
+    "why": "X stands for ten, C for one hundred, V for five and M for one thousand."
+   },
+   {
+    "s": "O século XXI pertence ao terceiro ___.",
+    "a": "milênio",
+    "o": [
+     "milênio",
+     "milênios",
+     "milenar",
+     "milésimo"
+    ],
+    "en": "The 21st century belongs to the third millennium.",
+    "why": "Terceiro is singular masculine, so it needs the noun milênio."
+   },
+   {
+    "s": "A população é de cinco milhões e trezentas ___ pessoas.",
+    "a": "mil",
+    "o": [
+     "milhão",
+     "mil",
+     "milhões",
+     "milhar"
+    ],
+    "en": "The population is five million three hundred thousand people.",
+    "why": "Mil is invariable and has no plural, so trezentas mil is correct."
+   },
+   {
+    "s": "A rainha Elizabeth ___ reinou por mais de setenta anos.",
+    "a": "II",
+    "o": [
+     "I",
+     "III",
+     "II",
+     "IV"
+    ],
+    "en": "Queen Elizabeth II reigned for more than seventy years.",
+    "why": "The second queen of that name is written with the Roman numeral II."
+   },
+   {
+    "s": "O século XV terminou em ___.",
+    "a": "1500",
+    "o": [
+     "1400",
+     "1600",
+     "1501",
+     "1500"
+    ],
+    "en": "The 15th century ended in 1500.",
+    "why": "The fifteenth century runs from 1401 to 1500."
+   }
+  ],
+  "posicionamento-hedging": [
+   {
+    "s": "Ao que tudo ___, a economia vai melhorar.",
+    "a": "indica",
+    "o": [
+     "indica",
+     "indicam",
+     "indicando",
+     "indicar"
+    ],
+    "en": "Everything suggests the economy will improve.",
+    "why": "The fixed phrase uses the singular indica, because tudo is the subject."
+   },
+   {
+    "s": "Talvez ele ___ à reunião amanhã.",
+    "a": "venha",
+    "o": [
+     "vem",
+     "venha",
+     "veio",
+     "vindo"
+    ],
+    "en": "Maybe he will come to the meeting tomorrow.",
+    "why": "Talvez requires the present subjunctive, venha."
+   },
+   {
+    "s": "Tudo ___ a crer que o preço vai cair.",
+    "a": "leva",
+    "o": [
+     "levam",
+     "levar",
+     "leva",
+     "levando"
+    ],
+    "en": "Everything leads one to believe that the price will fall.",
+    "why": "Tudo is singular, so the verb is leva."
+   },
+   {
+    "s": "É possível que o projeto ___ adiado.",
+    "a": "seja",
+    "o": [
+     "é",
+     "será",
+     "foi",
+     "seja"
+    ],
+    "en": "It is possible that the project will be postponed.",
+    "why": "É possível que takes the subjunctive, seja."
+   },
+   {
+    "s": "Os dados sugerem que a inflação ___ desacelerar no próximo ano.",
+    "a": "deve",
+    "o": [
+     "deve",
+     "devem",
+     "dever",
+     "devendo"
+    ],
+    "en": "The data suggest that inflation should slow down next year.",
+    "why": "Inflação is singular, and deve softens the claim."
+   },
+   {
+    "s": "Ao que ___, ele já saiu de casa.",
+    "a": "parece",
+    "o": [
+     "parecem",
+     "parece",
+     "pareça",
+     "parecer"
+    ],
+    "en": "It seems he has already left home.",
+    "why": "The hedge ao que parece is fixed and uses the indicative singular."
+   },
+   {
+    "s": "Aparentemente, o erro ___ de um problema no sistema.",
+    "a": "decorre",
+    "o": [
+     "decorrem",
+     "decorrer",
+     "decorre",
+     "decorrendo"
+    ],
+    "en": "Apparently, the error stems from a problem in the system.",
+    "why": "Erro is singular, so the verb is decorre."
+   },
+   {
+    "s": "Tudo parece indicar ___ a safra será boa.",
+    "a": "que",
+    "o": [
+     "se",
+     "como",
+     "quando",
+     "que"
+    ],
+    "en": "Everything seems to indicate that the harvest will be good.",
+    "why": "Indicar introduces its clause with que."
+   },
+   {
+    "s": "Provavelmente ___ chover no fim de semana.",
+    "a": "vai",
+    "o": [
+     "vai",
+     "vão",
+     "ir",
+     "indo"
+    ],
+    "en": "It will probably rain at the weekend.",
+    "why": "Chover is impersonal, so the auxiliary stays singular."
+   },
+   {
+    "s": "Não se pode descartar que a empresa ___ prejuízo este ano.",
+    "a": "tenha",
+    "o": [
+     "tem",
+     "tenha",
+     "terá",
+     "teve"
+    ],
+    "en": "We cannot rule out that the company will have a loss this year.",
+    "why": "Não se pode descartar que is followed by the subjunctive."
+   }
+  ],
+  "carta-formal": [
+   {
+    "s": "Prezados senhores, ___ informar que o pedido foi aprovado.",
+    "a": "venho",
+    "o": [
+     "vir",
+     "vindo",
+     "venho",
+     "vim"
+    ],
+    "en": "Dear Sirs, I am writing to inform you that the request was approved.",
+    "why": "The formula venho + infinitive opens a formal statement of purpose."
+   },
+   {
+    "s": "Agradeço a atenção ___ ao meu pedido.",
+    "a": "dispensada",
+    "o": [
+     "dispensado",
+     "dispensados",
+     "dispensar",
+     "dispensada"
+    ],
+    "en": "I thank you for the attention given to my request.",
+    "why": "The participle agrees with atenção, which is feminine singular."
+   },
+   {
+    "s": "Segue em ___ o contrato assinado.",
+    "a": "anexo",
+    "o": [
+     "anexo",
+     "anexos",
+     "anexar",
+     "anexando"
+    ],
+    "en": "The signed contract is attached.",
+    "why": "The phrase em anexo is invariable."
+   },
+   {
+    "s": "Solicito que o senhor ___ o documento até sexta-feira.",
+    "a": "envie",
+    "o": [
+     "envia",
+     "envie",
+     "enviar",
+     "enviou"
+    ],
+    "en": "I request that you send the document by Friday.",
+    "why": "Solicito que requires the present subjunctive, envie."
+   },
+   {
+    "s": "Ficamos ___ disposição para qualquer esclarecimento.",
+    "a": "à",
+    "o": [
+     "a",
+     "há",
+     "à",
+     "às"
+    ],
+    "en": "We remain at your disposal for any clarification.",
+    "why": "The feminine noun disposição with the preposition a requires the crase, à."
+   },
+   {
+    "s": "Peço que Vossa Senhoria ___ o meu pedido.",
+    "a": "analise",
+    "o": [
+     "analisa",
+     "analisar",
+     "analisará",
+     "analise"
+    ],
+    "en": "I ask that Your Honour analyse my request.",
+    "why": "Peço que takes the subjunctive, analise."
+   },
+   {
+    "s": "Em resposta ___ seu e-mail de ontem, informo que o pedido segue em análise.",
+    "a": "ao",
+    "o": [
+     "ao",
+     "à",
+     "aos",
+     "às"
+    ],
+    "en": "In reply to your e-mail of yesterday, I inform you that the request is under review.",
+    "why": "E-mail is masculine singular, so a + o gives ao."
+   },
+   {
+    "s": "Prezado Sr. Almeida, escrevo ___ confirmar a nossa reunião.",
+    "a": "para",
+    "o": [
+     "por",
+     "para",
+     "de",
+     "em"
+    ],
+    "en": "Dear Mr. Almeida, I am writing to confirm our meeting.",
+    "why": "Para introduces the purpose of the message."
+   },
+   {
+    "s": "Solicitamos que os senhores ___ o formulário preenchido.",
+    "a": "devolvam",
+    "o": [
+     "devolvem",
+     "devolver",
+     "devolvam",
+     "devolveram"
+    ],
+    "en": "We ask that you return the completed form.",
+    "why": "Solicitamos que needs the subjunctive, devolvam."
+   },
+   {
+    "s": "Caso haja dúvidas, ___ em contato conosco.",
+    "a": "entre",
+    "o": [
+     "entra",
+     "entrar",
+     "entrou",
+     "entre"
+    ],
+    "en": "If there are any doubts, get in touch with us.",
+    "why": "The polite imperative uses the subjunctive form entre."
+   }
+  ],
+  "estilo-jornalistico": [
+   {
+    "s": "Segundo a polícia, o suspeito ___ preso ontem à noite.",
+    "a": "foi",
+    "o": [
+     "foi",
+     "será",
+     "seja",
+     "fosse"
+    ],
+    "en": "According to the police, the suspect was arrested last night.",
+    "why": "The passive foi preso reports a completed past event."
+   },
+   {
+    "s": "O ministro ___ deixado o cargo, segundo fontes do governo.",
+    "a": "teria",
+    "o": [
+     "tenha",
+     "teria",
+     "tendo",
+     "ter"
+    ],
+    "en": "The minister would have left his post, according to government sources.",
+    "why": "The conditional teria marks the information as unconfirmed."
+   },
+   {
+    "s": "O prefeito afirmou que a obra ___ concluída em março.",
+    "a": "será",
+    "o": [
+     "seja",
+     "fosse",
+     "será",
+     "sido"
+    ],
+    "en": "The mayor said the work will be finished in March.",
+    "why": "Afirmar que introduces a statement in the indicative."
+   },
+   {
+    "s": "Fontes ___ ao caso confirmaram a informação.",
+    "a": "ligadas",
+    "o": [
+     "ligados",
+     "ligada",
+     "ligar",
+     "ligadas"
+    ],
+    "en": "Sources linked to the case confirmed the information.",
+    "why": "The participle agrees with fontes, feminine plural."
+   },
+   {
+    "s": "A informação ainda não foi ___ oficialmente.",
+    "a": "confirmada",
+    "o": [
+     "confirmada",
+     "confirmado",
+     "confirmar",
+     "confirmando"
+    ],
+    "en": "The information has not yet been officially confirmed.",
+    "why": "The passive participle agrees with informação, feminine singular."
+   },
+   {
+    "s": "Segundo a testemunha, o carro ___ em alta velocidade.",
+    "a": "andava",
+    "o": [
+     "andasse",
+     "andava",
+     "andar",
+     "andado"
+    ],
+    "en": "According to the witness, the car was going at high speed.",
+    "why": "The imperfect andava describes the ongoing scene in the indicative."
+   },
+   {
+    "s": "A decisão foi tomada ___ unanimidade, informou o tribunal.",
+    "a": "por",
+    "o": [
+     "de",
+     "com",
+     "por",
+     "sob"
+    ],
+    "en": "The decision was taken unanimously, the court said.",
+    "why": "The usual expression is por unanimidade."
+   },
+   {
+    "s": "Procurada pela reportagem, a empresa ___ não comentar o caso.",
+    "a": "preferiu",
+    "o": [
+     "preferem",
+     "preferindo",
+     "preferir",
+     "preferiu"
+    ],
+    "en": "Contacted by the reporters, the company preferred not to comment on the case.",
+    "why": "Empresa is singular and the event is past, so preferiu."
+   },
+   {
+    "s": "Os dados, ___ pelo instituto, mostram queda no desemprego.",
+    "a": "divulgados",
+    "o": [
+     "divulgados",
+     "divulgado",
+     "divulgada",
+     "divulgando"
+    ],
+    "en": "The data, released by the institute, show a drop in unemployment.",
+    "why": "The participle agrees with dados, masculine plural."
+   },
+   {
+    "s": "Segundo o IBGE, a inflação ___ 0,5% em março.",
+    "a": "subiu",
+    "o": [
+     "subir",
+     "subiu",
+     "subindo",
+     "subido"
+    ],
+    "en": "According to the IBGE, inflation rose 0.5% in March.",
+    "why": "News reports the finished fact in the simple past, subiu."
+   }
+  ],
+  "subj-custe-o-que-custar": [
+   {
+    "s": "Custe o que ___, vou terminar o curso.",
+    "a": "custar",
+    "o": [
+     "custa",
+     "custou",
+     "custar",
+     "custando"
+    ],
+    "en": "Whatever it costs, I will finish the course.",
+    "why": "The phrase repeats the verb in the future subjunctive, custar."
+   },
+   {
+    "s": "Doa a quem ___, vamos dizer a verdade.",
+    "a": "doer",
+    "o": [
+     "dói",
+     "doeu",
+     "doendo",
+     "doer"
+    ],
+    "en": "No matter who it hurts, we will tell the truth.",
+    "why": "The fixed phrase ends with the future subjunctive doer."
+   },
+   {
+    "s": "Seja ___ for, ninguém entra sem convite.",
+    "a": "quem",
+    "o": [
+     "quem",
+     "qual",
+     "quanto",
+     "onde"
+    ],
+    "en": "Whoever it is, nobody gets in without an invitation.",
+    "why": "Seja quem for is the fixed phrase for 'whoever'."
+   },
+   {
+    "s": "Haja o que ___, o evento não será cancelado.",
+    "a": "houver",
+    "o": [
+     "haver",
+     "houver",
+     "há",
+     "houve"
+    ],
+    "en": "Come what may, the event will not be cancelled.",
+    "why": "Haja o que houver pairs the present and future subjunctive of haver."
+   },
+   {
+    "s": "Pense o que ___, eu não vou mudar de ideia.",
+    "a": "quiser",
+    "o": [
+     "quer",
+     "queira",
+     "quiser",
+     "quis"
+    ],
+    "en": "Think what you like, I will not change my mind.",
+    "why": "The second verb is the future subjunctive, quiser."
+   },
+   {
+    "s": "Diga o que ___, ninguém vai acreditar nele.",
+    "a": "disser",
+    "o": [
+     "diz",
+     "disse",
+     "dizer",
+     "disser"
+    ],
+    "en": "Whatever he says, nobody will believe him.",
+    "why": "The pattern needs the future subjunctive, disser."
+   },
+   {
+    "s": "Venha o que ___, estaremos preparados.",
+    "a": "vier",
+    "o": [
+     "vier",
+     "vem",
+     "vir",
+     "venha"
+    ],
+    "en": "Come what may, we will be prepared.",
+    "why": "The future subjunctive of vir is vier."
+   },
+   {
+    "s": "Seja como ___, o prazo termina hoje.",
+    "a": "for",
+    "o": [
+     "foi",
+     "for",
+     "é",
+     "fosse"
+    ],
+    "en": "However it may be, the deadline ends today.",
+    "why": "Seja como for uses the future subjunctive of ser, for."
+   },
+   {
+    "s": "Queira ou não ___, ele terá de pagar a multa.",
+    "a": "queira",
+    "o": [
+     "quer",
+     "quis",
+     "queira",
+     "querer"
+    ],
+    "en": "Whether he wants to or not, he will have to pay the fine.",
+    "why": "The doubled subjunctive repeats queira."
+   },
+   {
+    "s": "Aconteça o que ___, nunca desista dos seus sonhos.",
+    "a": "acontecer",
+    "o": [
+     "acontece",
+     "aconteceu",
+     "acontecendo",
+     "acontecer"
+    ],
+    "en": "Whatever happens, never give up on your dreams.",
+    "why": "The second verb is the future subjunctive, acontecer."
+   }
+  ],
+  "subj-reduplicado": [
+   {
+    "s": "Faça chuva ou ___ sol, o jogo acontece.",
+    "a": "faça",
+    "o": [
+     "faça",
+     "faz",
+     "fez",
+     "fará"
+    ],
+    "en": "Rain or shine, the game goes ahead.",
+    "why": "The subjunctive faça is repeated after ou."
+   },
+   {
+    "s": "___ ou não fale, ele já tomou a decisão.",
+    "a": "Fale",
+    "o": [
+     "Falar",
+     "Fale",
+     "Falou",
+     "Falava"
+    ],
+    "en": "Whether he speaks or not, he has already made the decision.",
+    "why": "The subjunctive is repeated: fale ou não fale."
+   },
+   {
+    "s": "Gostem ou ___, os alunos terão de fazer a prova.",
+    "a": "não",
+    "o": [
+     "nem",
+     "sim",
+     "não",
+     "também"
+    ],
+    "en": "Whether they like it or not, the students will have to take the test.",
+    "why": "The ellipsis ou não completes the reduplicated pattern."
+   },
+   {
+    "s": "Chova ___ faça sol, vamos à praia.",
+    "a": "ou",
+    "o": [
+     "e",
+     "mas",
+     "nem",
+     "ou"
+    ],
+    "en": "Rain or shine, we are going to the beach.",
+    "why": "The alternation is expressed by ou."
+   },
+   {
+    "s": "Quer chova, ___ faça sol, a festa será ao ar livre.",
+    "a": "quer",
+    "o": [
+     "quer",
+     "ou",
+     "e",
+     "mas"
+    ],
+    "en": "Whether it rains or the sun shines, the party will be outdoors.",
+    "why": "The pattern quer... quer pairs two subjunctives."
+   },
+   {
+    "s": "Estude ou não ___, ele passa de ano.",
+    "a": "estude",
+    "o": [
+     "estuda",
+     "estude",
+     "estudou",
+     "estudar"
+    ],
+    "en": "Whether he studies or not, he passes the year.",
+    "why": "The verb is repeated in the present subjunctive, estude."
+   },
+   {
+    "s": "Aceitem ou não ___ a proposta, a decisão está tomada.",
+    "a": "aceitem",
+    "o": [
+     "aceitam",
+     "aceitaram",
+     "aceitem",
+     "aceitar"
+    ],
+    "en": "Whether they accept the proposal or not, the decision has been made.",
+    "why": "The plural subjunctive aceitem is repeated."
+   },
+   {
+    "s": "___ ele ou não, terá de participar da reunião.",
+    "a": "Queira",
+    "o": [
+     "Quer",
+     "Queria",
+     "Quis",
+     "Queira"
+    ],
+    "en": "Whether he likes it or not, he will have to take part in the meeting.",
+    "why": "The subjunctive queira is repeated as queira ou não."
+   },
+   {
+    "s": "Concordem ou não ___, a regra continua valendo.",
+    "a": "concordem",
+    "o": [
+     "concordem",
+     "concordam",
+     "concordaram",
+     "concordar"
+    ],
+    "en": "Whether they agree or not, the rule remains in force.",
+    "why": "The plural subjunctive concordem is repeated."
+   },
+   {
+    "s": "Queira ou não ___, ela já tomou a decisão.",
+    "a": "queira",
+    "o": [
+     "quer",
+     "queira",
+     "quis",
+     "querer"
+    ],
+    "en": "Whether she wants to or not, she has already made the decision.",
+    "why": "The subjunctive queira is repeated."
+   }
+  ],
+  "gerundio-complemento": [
+   {
+    "s": "Vi o menino ___ no jardim.",
+    "a": "brincando",
+    "o": [
+     "brincou",
+     "brincado",
+     "brincando",
+     "brincaria"
+    ],
+    "en": "I saw the boy playing in the garden.",
+    "why": "The gerund brincando shows what the boy was doing."
+   },
+   {
+    "s": "Ouvi a vizinha ___ uma canção antiga.",
+    "a": "cantando",
+    "o": [
+     "cantou",
+     "cantada",
+     "cantaria",
+     "cantando"
+    ],
+    "en": "I heard the neighbor singing an old song.",
+    "why": "A gerund after the object describes the ongoing action."
+   },
+   {
+    "s": "Encontrei meu irmão ___ no sofá.",
+    "a": "dormindo",
+    "o": [
+     "dormindo",
+     "dormiu",
+     "dormido",
+     "dormirá"
+    ],
+    "en": "I found my brother sleeping on the sofa.",
+    "why": "The gerund dormindo describes the object, my brother."
+   },
+   {
+    "s": "Eu a vi ___ na estação, mas não a cumprimentei.",
+    "a": "chorando",
+    "o": [
+     "chorou",
+     "chorando",
+     "chorado",
+     "chorará"
+    ],
+    "en": "I saw her crying at the station, but I did not greet her.",
+    "why": "The gerund chorando describes her state at that moment."
+   },
+   {
+    "s": "Flagramos o gato ___ o peixe da mesa.",
+    "a": "roubando",
+    "o": [
+     "roubou",
+     "roubado",
+     "roubando",
+     "roubaria"
+    ],
+    "en": "We caught the cat stealing the fish from the table.",
+    "why": "Flagrar takes an object plus a gerund."
+   },
+   {
+    "s": "Observei os pássaros ___ sobre o lago.",
+    "a": "voando",
+    "o": [
+     "voaram",
+     "voado",
+     "voariam",
+     "voando"
+    ],
+    "en": "I watched the birds flying over the lake.",
+    "why": "The gerund voando describes the ongoing action of the birds."
+   },
+   {
+    "s": "Deixei as crianças ___ na sala quando saí.",
+    "a": "estudando",
+    "o": [
+     "estudando",
+     "estudaram",
+     "estudado",
+     "estudariam"
+    ],
+    "en": "I left the children studying in the living room when I went out.",
+    "why": "The gerund shows what the children were doing."
+   },
+   {
+    "s": "Pegaram o ladrão ___ pela janela.",
+    "a": "fugindo",
+    "o": [
+     "fugiu",
+     "fugindo",
+     "fugido",
+     "fugirá"
+    ],
+    "en": "They caught the thief escaping through the window.",
+    "why": "The gerund fugindo shows the thief in the act."
+   },
+   {
+    "s": "Vimos o avião ___ na pista.",
+    "a": "pousando",
+    "o": [
+     "pousou",
+     "pousado",
+     "pousando",
+     "pousaria"
+    ],
+    "en": "We saw the plane landing on the runway.",
+    "why": "The gerund pousando describes the plane while we watched."
+   },
+   {
+    "s": "Encontrei a professora ___ os trabalhos dos alunos.",
+    "a": "corrigindo",
+    "o": [
+     "corrigiu",
+     "corrigido",
+     "corrigiria",
+     "corrigindo"
+    ],
+    "en": "I found the teacher grading the students' papers.",
+    "why": "The gerund corrigindo describes the teacher at that moment."
+   }
+  ],
+  "posposicao-sujeito": [
+   {
+    "s": "___ o momento de decidir.",
+    "a": "Chegou",
+    "o": [
+     "Chegou",
+     "Chegaram",
+     "Chegando",
+     "Chegar"
+    ],
+    "en": "The moment to decide has arrived.",
+    "why": "The subject o momento is singular and follows the verb."
+   },
+   {
+    "s": "___ novas dúvidas durante a reunião.",
+    "a": "Surgiram",
+    "o": [
+     "Surgiu",
+     "Surgiram",
+     "Surgindo",
+     "Surgir"
+    ],
+    "en": "New doubts arose during the meeting.",
+    "why": "The postposed subject dúvidas is plural, so the verb is plural."
+   },
+   {
+    "s": "___ três dias para o fim do prazo.",
+    "a": "Faltam",
+    "o": [
+     "Faltou",
+     "Faltaria",
+     "Faltam",
+     "Faltando"
+    ],
+    "en": "Three days remain until the end of the deadline.",
+    "why": "The verb agrees with the postposed plural subject três dias."
+   },
+   {
+    "s": "___ na sala dois homens de terno.",
+    "a": "Entraram",
+    "o": [
+     "Entrou",
+     "Entrando",
+     "Entrar",
+     "Entraram"
+    ],
+    "en": "Two men in suits came into the room.",
+    "why": "Homens is plural and follows the verb, which must agree."
+   },
+   {
+    "s": "Naquela rua ___ três famílias de imigrantes.",
+    "a": "moravam",
+    "o": [
+     "moravam",
+     "morava",
+     "morando",
+     "morar"
+    ],
+    "en": "Three immigrant families lived on that street.",
+    "why": "The postposed subject três famílias is plural."
+   },
+   {
+    "s": "Do fundo da sala ___ um grito.",
+    "a": "veio",
+    "o": [
+     "vieram",
+     "veio",
+     "vindo",
+     "vir"
+    ],
+    "en": "A scream came from the back of the room.",
+    "why": "Um grito is singular, so the verb is singular."
+   },
+   {
+    "s": "Por esse caminho ___ os peregrinos.",
+    "a": "passavam",
+    "o": [
+     "passava",
+     "passando",
+     "passavam",
+     "passar"
+    ],
+    "en": "The pilgrims used to pass along this path.",
+    "why": "Os peregrinos is plural and comes after the verb."
+   },
+   {
+    "s": "Dessa discussão ___ muitas ideias novas.",
+    "a": "nasceram",
+    "o": [
+     "nasceu",
+     "nascendo",
+     "nascer",
+     "nasceram"
+    ],
+    "en": "Many new ideas were born from that discussion.",
+    "why": "The plural subject muitas ideias requires the plural verb."
+   },
+   {
+    "s": "___ dois anos desde a sua partida.",
+    "a": "Passaram",
+    "o": [
+     "Passaram",
+     "Passou",
+     "Passando",
+     "Passar"
+    ],
+    "en": "Two years have passed since his departure.",
+    "why": "Dois anos is plural, so the verb is plural."
+   },
+   {
+    "s": "Na festa ___ muitos convidados famosos.",
+    "a": "estavam",
+    "o": [
+     "estava",
+     "estavam",
+     "estando",
+     "estar"
+    ],
+    "en": "Many famous guests were at the party.",
+    "why": "Muitos convidados is the plural subject placed after the verb."
+   }
+  ],
+  "elipse-zeugma": [
+   {
+    "s": "Ele pediu um café; ela, ___ chá.",
+    "a": "um",
+    "o": [
+     "uma",
+     "uns",
+     "um",
+     "umas"
+    ],
+    "en": "He ordered a coffee; she, a tea.",
+    "why": "Chá is masculine singular, so the article is um."
+   },
+   {
+    "s": "Eu moro em Curitiba; meus pais, ___ Salvador.",
+    "a": "em",
+    "o": [
+     "no",
+     "na",
+     "ao",
+     "em"
+    ],
+    "en": "I live in Curitiba; my parents, in Salvador.",
+    "why": "The omitted verb moram takes em, with no article before the city name."
+   },
+   {
+    "s": "Ana comprou o vestido verde; Paula, a saia ___.",
+    "a": "verde",
+    "o": [
+     "verde",
+     "verdes",
+     "verda",
+     "verdo"
+    ],
+    "en": "Ana bought the green dress; Paula, the green skirt.",
+    "why": "The adjective verde is invariable in the singular."
+   },
+   {
+    "s": "Pedro estuda medicina; Lúcia, ___.",
+    "a": "direito",
+    "o": [
+     "direita",
+     "direito",
+     "direitos",
+     "direitas"
+    ],
+    "en": "Pedro studies medicine; Lúcia, law.",
+    "why": "Direito, the field of law, is masculine singular."
+   },
+   {
+    "s": "Ele trouxe o vinho e ela, ___ queijo.",
+    "a": "o",
+    "o": [
+     "a",
+     "os",
+     "o",
+     "as"
+    ],
+    "en": "He brought the wine and she, the cheese.",
+    "why": "Queijo is masculine singular, so the article is o."
+   },
+   {
+    "s": "Os alunos entregaram os trabalhos; os professores, as ___.",
+    "a": "notas",
+    "o": [
+     "nota",
+     "notar",
+     "notado",
+     "notas"
+    ],
+    "en": "The students handed in the papers; the teachers, the grades.",
+    "why": "The article as requires the feminine plural notas."
+   },
+   {
+    "s": "Eu sou de Minas; ela, ___ Bahia.",
+    "a": "da",
+    "o": [
+     "da",
+     "de",
+     "na",
+     "em"
+    ],
+    "en": "I am from Minas; she, from Bahia.",
+    "why": "The preposition de plus the article a gives da before Bahia."
+   },
+   {
+    "s": "Uns preferem o mar; outros, ___ montanha.",
+    "a": "a",
+    "o": [
+     "o",
+     "a",
+     "as",
+     "os"
+    ],
+    "en": "Some prefer the sea; others, the mountains.",
+    "why": "Montanha is feminine singular, so the article is a."
+   },
+   {
+    "s": "Eu chego às oito; você, às ___.",
+    "a": "nove",
+    "o": [
+     "nova",
+     "noves",
+     "nove",
+     "novo"
+    ],
+    "en": "I arrive at eight; you, at nine.",
+    "why": "The hour is expressed with the numeral nove."
+   },
+   {
+    "s": "O primeiro trabalha de dia; o segundo, ___ noite.",
+    "a": "à",
+    "o": [
+     "a",
+     "há",
+     "às",
+     "à"
+    ],
+    "en": "The first works by day; the second, at night.",
+    "why": "The feminine noun noite requires the crase in à noite."
+   }
+  ],
+  "figuras-linguagem": [
+   {
+    "s": "O Palácio do Planalto ___ novas medidas ontem.",
+    "a": "anunciou",
+    "o": [
+     "anunciou",
+     "anunciaram",
+     "anunciando",
+     "anunciar"
+    ],
+    "en": "The Planalto Palace announced new measures yesterday.",
+    "why": "The metonymy uses a singular noun, so the verb is singular."
+   },
+   {
+    "s": "O tempo é um rio ___ nunca volta.",
+    "a": "que",
+    "o": [
+     "quem",
+     "que",
+     "onde",
+     "qual"
+    ],
+    "en": "Time is a river that never returns.",
+    "why": "The relative pronoun que links rio to its clause in the metaphor."
+   },
+   {
+    "s": "Ela adora Drummond e já leu ___ obra.",
+    "a": "toda a",
+    "o": [
+     "todo o",
+     "todas as",
+     "toda a",
+     "todos os"
+    ],
+    "en": "She loves Drummond and has already read all of his work.",
+    "why": "Obra is feminine singular, so the form is toda a."
+   },
+   {
+    "s": "Já pedi mil vezes que você ___ a porta.",
+    "a": "feche",
+    "o": [
+     "fecha",
+     "fechar",
+     "fechou",
+     "feche"
+    ],
+    "en": "I have asked a thousand times for you to close the door.",
+    "why": "The hyperbole mil vezes is followed by que and the subjunctive feche."
+   },
+   {
+    "s": "Meu avô ___ no ano passado.",
+    "a": "faleceu",
+    "o": [
+     "faleceu",
+     "faleceram",
+     "falecendo",
+     "falecer"
+    ],
+    "en": "My grandfather passed away last year.",
+    "why": "Falecer is a euphemism for morrer, and the verb is singular and past."
+   },
+   {
+    "s": "O vento ___ pela janela durante a noite inteira.",
+    "a": "sussurrava",
+    "o": [
+     "sussurravam",
+     "sussurrava",
+     "sussurrando",
+     "sussurrar"
+    ],
+    "en": "The wind whispered through the window all night long.",
+    "why": "Personification gives the singular noun vento a human act."
+   },
+   {
+    "s": "Ela é pobre de dinheiro, mas ___ de amigos.",
+    "a": "rica",
+    "o": [
+     "rico",
+     "ricas",
+     "rica",
+     "ricos"
+    ],
+    "en": "She is poor in money but rich in friends.",
+    "why": "The antithesis needs rica, which agrees with ela."
+   },
+   {
+    "s": "O estádio inteiro ___ o hino com a seleção.",
+    "a": "cantou",
+    "o": [
+     "cantando",
+     "cantado",
+     "cantar",
+     "cantou"
+    ],
+    "en": "The whole stadium sang the anthem with the national team.",
+    "why": "Estádio stands for the crowd and takes a singular verb."
+   },
+   {
+    "s": "As férias ___ voando e já acabaram.",
+    "a": "passaram",
+    "o": [
+     "passaram",
+     "passou",
+     "passando",
+     "passar"
+    ],
+    "en": "The vacation flew by and is already over.",
+    "why": "The metaphor passar voando keeps the verb in the plural with férias."
+   },
+   {
+    "s": "Ele tem cinco ___ para alimentar em casa.",
+    "a": "bocas",
+    "o": [
+     "boca",
+     "bocas",
+     "bocar",
+     "bocando"
+    ],
+    "en": "He has five mouths to feed at home.",
+    "why": "The synecdoche bocas stands for people and needs the plural."
+   }
   ]
  }
 }

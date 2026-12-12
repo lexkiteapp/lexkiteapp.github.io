@@ -678,5 +678,245 @@
  "ao-inves-de": {
   "t": "Em vez de, ao invés de",
   "x": "\"em vez de\"는 '~대신에'라는 뜻이에요: \"em vez de sair\". \"Ao invés de\"는 '~와 반대로'라는 뜻이고 더 격식 있지만, 많은 사람이 '~대신에'로도 써요. 둘 다 동사 원형을 취해요. \"Preferir ... a ...\"는 비교를 나타내요. 예: \"Ele estudou em vez de sair.\", \"Ela prefere café a chá.\""
+ },
+ "mais-que-perfeito-simples": {
+  "t": "단순 대과거 (fora, dissera)",
+  "x": "단순 대과거는 '했었다'를 뜻하는 한 단어짜리 문어체 형태입니다. 만드는 법: 직설법 완료과거 3인칭 복수형에서 -ram을 빼고 -ra를 붙입니다: \"falara\", \"vendera\", \"partira\". 불규칙형: \"fora\", \"dissera\", \"fizera\", \"pusera\". 다른 과거 시점보다 앞선 사건을 나타냅니다: \"A professora já saíra quando cheguei.\" 흔한 실수: 접속법 불완전과거(\"fosse\")와 혼동하거나 회화에서 쓰는 것(회화에서는 \"tinha saído\"가 보통). 다른 예: \"O trem já partira quando chegamos.\""
+ },
+ "futuro-subj-composto": {
+  "t": "복합 미래 접속법 (tiver feito)",
+  "x": "복합 미래 접속법은 quando, assim que, se 뒤에서 tiver(tiver, tivermos, tiverem) + 과거분사를 씁니다. 어떤 행동이 다른 미래 행동보다 먼저 끝날 것임을 나타냅니다: \"Quando você tiver terminado o relatório, fale com o chefe.\" 흔한 실수: tiver 대신 접속법 현재 tenha나 직설법 tem을 쓰는 것. 다른 예: \"Assim que eles tiverem chegado, começaremos a reunião.\" 과거분사는 변하지 않습니다: \"Quando eu tiver visto o resultado, ligarei para você.\""
+ },
+ "seja-qual-for": {
+  "t": "Seja qual for, quem quer que, onde quer que",
+  "x": "Seja qual for, quem quer que, onde quer que, o que quer que는 접속법과 함께 '무엇이든, 누구든, 어디서든'을 나타냅니다. 형식: seja qual for + 명사(복수는 sejam quais forem); quem, onde, o que quer que + 접속법 현재. 예: \"Seja qual for o resultado, aceitaremos a decisão.\" 그리고 \"Onde quer que você esteja, lembre-se de nós.\" 흔한 실수: quer que 뒤에 직설법을 쓰거나, 복수 명사인데 for를 단수로 두는 것. 또 다른 예: \"Sejam quais forem as razões, ele deve pedir desculpas.\""
+ },
+ "por-mais-que": {
+  "t": "Por mais que / por menos que + 접속법",
+  "x": "Por mais que와 por menos que는 '아무리 ~해도'를 뜻하며, 노력해도 결과가 같으므로 접속법을 씁니다. 형식: por mais que + 접속법; por mais + 형용사 + que + 접속법. 예: \"Por mais que eu estude, não entendo essa regra.\" 그리고 \"Por mais difícil que seja, vamos terminar o projeto.\" 흔한 실수: 동사를 접속법이 아닌 직설법으로 쓰는 것. 다른 예: \"Por mais que o preço suba, continuarei comprando aqui.\""
+ },
+ "conquanto-posto-que": {
+  "t": "Conquanto, posto que, bem que",
+  "x": "Conquanto, posto que, bem que는 '비록 ~이지만'을 뜻하는 격식체 양보 접속사로, 정중한 글에서는 접속법을 씁니다. 형식: conquanto + 접속법, 주절은 직설법. 예: \"Conquanto o preço seja alto, o produto é excelente.\" 그리고 \"Posto que ele tenha pouco tempo, aceitou o desafio.\" 흔한 실수: conquanto 뒤에 직설법을 쓰거나, 접속법이 '비록 ~이지만'을 나타내는데 posto que를 '~이므로'로 읽는 것. 다른 예: \"Conquanto a proposta pareça interessante, não podemos aceitá-la.\""
+ },
+ "como-se-subj": {
+  "t": "Como se + 접속법 불완전과거",
+  "x": "Como se는 '마치 ~처럼'이라는 뜻이며, 현재나 과거의 비현실 상황에는 접속법 불완전과거(-sse)를 씁니다. 과거의 비현실에는 tivesse + 과거분사도 씁니다. 형식: como se + fosse, tivesse, soubesse. 예: \"Ele me trata como se eu fosse uma criança.\" 흔한 실수: como se 뒤에 직설법을 쓰면 상황이 현실처럼 들립니다. 다른 예: \"Ele sorri como se nada tivesse acontecido.\" 또는: \"Ela passou por mim como se não me visse.\""
+ },
+ "talvez-oxala": {
+  "t": "Talvez, oxalá, tomara que + 접속법",
+  "x": "Talvez, oxalá, tomara que는 의심이나 희망을 나타내며 접속법을 씁니다. 형식: talvez + 접속법; oxalá + 접속법; tomara que + 접속법. 예: \"Talvez ela tenha razão neste caso.\" 그리고 \"Tomara que você passe no concurso.\" 흔한 실수: oxalá나 tomara que 뒤에 직설법을 쓰는 것. 미래에 대한 희망에는 접속법 현재, 과거에는 tenha + 과거분사를 씁니다: \"Talvez eles tenham visto o aviso.\" 다른 예: \"Oxalá todos estejam bem de saúde.\""
+ },
+ "nao-porque-subj": {
+  "t": "Não porque + 접속법 (부정된 원인)",
+  "x": "Não porque + 접속법은 추정된 원인을 부정하고, 이어지는 mas porque + 직설법이 진짜 이유를 말합니다. 형식: não porque + 접속법 불완전과거, mas porque + 직설법. 예: \"Ele saiu, não porque estivesse irritado, mas porque tinha pressa.\" 접속법은 그 이유가 주장되는 것이 아니라 배제됨을 보여 줍니다. 흔한 실수: 부정되는 부분에 직설법을 쓰거나 mas를 빼는 것. 다른 예: \"Aceitei o convite, não porque quisesse ir à festa, mas por educação.\" 또는: \"Moramos aqui, não porque gostássemos do bairro, mas porque o aluguel é barato.\""
+ },
+ "sem-que-a-menos-que": {
+  "t": "Sem que, a menos que, a não ser que",
+  "x": "Sem que, a menos que, a não ser que는 항상 접속법을 씁니다. sem que는 두 절의 주어가 달라야 하며, 주어가 같으면 sem + 부정사를 씁니다. 형식: 접속사 + 접속법. 예: \"Ela entrou na sala sem que os alunos percebessem.\" 그리고 \"Vamos ao parque, a não ser que chova amanhã.\" 흔한 실수: 직설법을 쓰거나, 주어가 같은데 sem que를 쓰는 것. 다른 예: \"Eu pagarei a conta, a menos que você queira pagar.\""
+ },
+ "nao-fosse": {
+  "t": "Não fosse / não fossem (se não fosse por)",
+  "x": "Não fosse와 não fossem은 '~이 없었다면'이라는 뜻으로 과거 사실과 반대되는 조건을 나타내며, 조건법이나 teria + 과거분사가 뒤따릅니다. 형식: não fosse + 단수 명사, não fossem + 복수 명사, 그다음 teria + 과거분사. 예: \"Não fosse a chuva, teríamos ido à praia.\" 흔한 실수: 복수 명사인데 fosse를 단수로 두는 것. 다른 예: \"Não fossem os bombeiros, a casa teria queimado inteira.\" 또한: \"Se não fosse a professora, eu teria desistido do curso.\" 도움이 없었다면 과거의 결과는 사라집니다."
+ },
+ "condicional-mista": {
+  "t": "혼합 조건문 (tivesse + 조건법)",
+  "x": "혼합 조건문은 과거의 비현실적 원인과 현재의 결과를 연결합니다. 형식: se + \"tivesse\" + 과거분사(과거의 원인), 그다음 조건법(현재의 결과). 흔한 실수: se 뒤에 현재나 미래를 쓰거나, 조건법을 se 절 안에 넣는 것. 예: \"Se eu tivesse estudado medicina, hoje seria médico.\" \"Se ela tivesse aceitado o emprego, hoje moraria em Curitiba.\" \"Se vocês tivessem vendido o carro, hoje andariam de ônibus.\" se 절은 과거를 돌아보고, 주절은 지금 어떠할지를 말합니다."
+ },
+ "caso-contrario": {
+  "t": "Caso contrário, do contrário, senão",
+  "x": "\"Caso contrário\", \"do contrário\", \"senão\"은 '그렇지 않으면'을 뜻하며, 첫 번째 조건이 충족되지 않을 때의 결과를 나타냅니다. 형식: 명령 또는 진술 + ; caso contrário, + 결과(\"senão\"는 결과 앞에 쉼표가 필요 없음). 흔한 실수: se não을 두 단어로 쓰는 것('만약 ~이 아니면'의 뜻), ao contrário('반대로')를 쓰는 것. 예: \"Chegue cedo; caso contrário, perderá a vaga.\" \"Saia agora; do contrário, você vai perder o ônibus.\" \"Estude hoje, senão você vai ser reprovado.\" 경고, 규칙, 조언에 씁니다."
+ },
+ "passiva-agente-formal": {
+  "t": "ser 수동태와 행위자 (por)",
+  "x": "분석적 수동태는 누가 무엇을 했는지 전합니다: 주어 + ser(능동 동사의 시제) + 과거분사 + por + 행위자. 과거분사는 주어와 일치하고, por는 관사와 결합합니다: pelo, pela, pelos, pelas. 흔한 실수: 과거분사를 변화시키지 않거나, 행위자 앞에 de나 com을 쓰는 것. 예: \"A lei foi aprovada pelo Congresso na terça-feira.\" \"Os relatórios foram publicados pela comissão.\" \"A ponte será inaugurada pelo prefeito no sábado.\" 뉴스, 보고서, 공문서에 전형적입니다."
+ },
+ "passiva-ficar-ir": {
+  "t": "결과 수동: ficar, ir, vir",
+  "x": "ficar, vir, ir와 과거분사는 결과와 과정을 나타냅니다. ficar + 과거분사는 지속되는 결과: \"A cidade ficou destruída.\" vir + 과거분사는 무언가에 딸려 오는 것: \"O produto vem acompanhado de um manual.\" ir 또는 vir + sendo + 과거분사는 점진적 과정: \"Os problemas vão sendo resolvidos aos poucos.\" 과거분사는 주어와 일치합니다. 흔한 실수: 일치를 잊는 것. 예를 들어 \"As ruas ficaram alagadas\"에서 alagadas는 여성 복수형이어야 합니다."
+ },
+ "se-indeterminacao": {
+  "t": "부정 주어의 se (precisa-se de)",
+  "x": "전치사를 취하는 동사에서 부정(不定) 주어는 동사 3인칭 단수 + se로 나타냅니다: 동사 + se + 전치사 + 명사. 전치사 뒤의 명사는 주어가 아니므로 동사는 복수가 되지 않습니다. 흔한 실수: 명사가 복수라고 동사를 복수로 쓰는 것. 예: \"Precisa-se de motoristas com experiência.\" \"Trata-se de um problema sério.\" \"Neste hospital, cuida-se de pessoas doentes com carinho.\" 이 문체는 공고문과 격식체 글에서 흔합니다."
+ },
+ "gerundio-adverbial": {
+  "t": "부사적 제룬디우 (Chegando em casa, ...)",
+  "x": "제룬디우 절(동사 + -ndo)은 문장 앞에서 시간, 원인, 방법을 나타내며, 보통 주절과 주어가 같습니다. 형식: 제룬디우 + 보어, + 주절. 흔한 실수: 문장 앞에서 제룬디우 대신 부정사를 쓰거나, 주어가 다른데 제룬디우를 쓰는 것. 예: \"Chegando em casa, liguei para minha mãe.\" \"Sabendo da notícia, ela começou a chorar.\" \"Não conhecendo o caminho, o turista pediu ajuda.\" 제룬디우 절 뒤에는 쉼표를 찍습니다."
+ },
+ "participio-absoluto": {
+  "t": "과거분사 독립 구문",
+  "x": "과거분사 독립절은 주된 행동보다 먼저 완료된 사건을 나타냅니다: 과거분사 + 명사, + 주절. 과거분사는 뒤따르는 명사의 성과 수에 일치하며, 절은 자체 주어를 가집니다. 흔한 실수: 과거분사를 남성 단수로 두는 것. 'X가 끝난 뒤에'와 같습니다. 예: \"Terminada a reunião, todos foram almoçar.\" \"Feitas as contas, restou pouco dinheiro.\" \"Dado o sinal, os corredores partiram.\" 격식체이며 문어체 서술에 전형적입니다."
+ },
+ "reduzidas-infinitivo": {
+  "t": "부정사 축약절 (ao, por, sem)",
+  "x": "부정사 축약절은 종속절을 줄입니다: ao + 부정사는 '~할 때, ~하면서'(시간), por + 부정사는 원인, sem + 부정사는 '~하지 않고'를 뜻합니다. 형식: 전치사 + 부정사, + 주절. 흔한 실수: 시간 개념에 por를 쓰거나 sem 뒤에 não를 덧붙이는 것. 예: \"Ao sair de casa, lembrei que tinha esquecido a chave.\" \"Ela foi elogiada por ter chegado antes de todos.\" \"Saímos do cinema sem fazer barulho.\" 주어가 다르면 부정사를 인칭 변화시킵니다: \"Ao chegarem, os convidados sorriram.\""
+ },
+ "relativo-cujo": {
+  "t": "Cujo, cuja, cujos, cujas",
+  "x": "Cujo는 '~의'를 뜻하며 소유자와 소유물을 연결합니다. 소유자가 아니라 소유물(바로 뒤의 명사)의 성과 수에 일치합니다: cujo, cuja, cujos, cujas. 뒤에 관사를 붙이지 않습니다. 흔한 실수: 소유자에 일치시키거나 cujo 뒤에 관사를 붙이는 것. 예: \"O autor cujo livro li ganhou um prêmio.\" \"Conheço uma mulher cuja filha é cantora.\" \"A casa cujas janelas são azuis fica na esquina.\" 격식체 글에서 de quem이나 do qual 대신 씁니다."
+ },
+ "relativo-sem-antecedente": {
+  "t": "Tudo o que, quem, o que, aquilo que",
+  "x": "일부 관계대명사는 앞에 명사 없이 쓰입니다. \"Tudo o que\", \"aquilo que\", \"o que\"는 사물을, \"quem\"는 사람을 가리키며, \"quem\"는 동사를 단수로 씁니다. 형식: tudo o que / aquilo que / o que / quem + 동사. 흔한 실수: 사물에 quem을, 사람에 o que를 쓰는 것. 예: \"Tudo o que ele disse era verdade.\" \"Quem estuda com atenção aprende mais.\" \"Não entendi aquilo que você explicou.\" 이 형태로 사물과 사람에 대해 일반적으로 말할 수 있습니다."
+ },
+ "relativo-o-qual": {
+  "t": "O qual, a qual, os quais, as quais",
+  "x": "격식체 관계사 \"o qual\", \"a qual\", \"os quais\", \"as quais\"는 대신하는 명사의 성과 수에 일치합니다. 형식: 전치사 + 관사형 + 명사. 전치사 뒤나 긴 문장에서 모호함을 피할 때 유용합니다: \"A empresa para a qual trabalho abriu vagas.\" 흔한 실수: 성이나 수를 잘못 고르는 것, 예를 들어 여성 명사에 남성형을 고르는 것. 다른 예: \"Os amigos com os quais viajei são cariocas.\""
+ },
+ "proclise-atrativas": {
+  "t": "유인어 뒤의 전접 (próclise)",
+  "x": "não, nunca, ninguém, que, já, ainda, embora, se(접속사) 같은 유인어 뒤에서는 대명사가 동사 앞에 옵니다. 형식: 유인어 + 대명사 + 동사: \"Ninguém me avisou do problema.\" 이런 경우 대명사를 동사 뒤에 두는 것이 흔한 실수입니다. 더 많은 예: \"Eu não me esqueci do prazo.\" 그리고 \"Embora ele se esforce, os resultados demoram.\" \"que\" 뒤에서도 마찬가지입니다: \"O livro que me emprestaram é ótimo.\""
+ },
+ "colocacao-pronome-formal": {
+  "t": "후접 (ênclise)과 격식체 글의 대명사",
+  "x": "격식체 글에서 아무것도 끌어당기지 않을 때 대명사는 하이픈으로 동사 뒤에 붙습니다(ênclise): 절의 첫머리, 부정사, 제룬디우, 긍정 명령법입니다. 형식: 동사-대명사. 예: \"Entregaram-nos os documentos.\" 그리고 \"Trata-se de um erro grave.\" 부정사는 lo, la, los, las 앞에서 r이 사라집니다: \"É preciso recebê-los.\" 흔한 실수: 격식체 문장을 대명사로 시작하는 것. 또한: \"Comunico-lhes que o prazo foi prorrogado.\""
+ },
+ "perifrases-aspectuais": {
+  "t": "상(相) 우언법",
+  "x": "상 우언법은 조동사와 부정사 또는 제룬디우를 짝지어 행동의 단계를 나타냅니다. \"Acabar de\" + 부정사는 '방금 ~했다', \"viver\" + 제룬디우는 '계속 ~한다', \"deixar de\" + 부정사는 '그만두었다', \"voltar a\" + 부정사는 '다시 했다'를 뜻합니다. 예: \"Acabei de ler o relatório.\" 그리고 \"Ela deixou de fumar.\" 흔한 실수: 연결 전치사를 빼거나 잘못 쓰는 것. 또한: \"Os preços vêm subindo desde janeiro.\""
+ },
+ "concordancia-verbal-avancada": {
+  "t": "동사 일치: mais de um, haver",
+  "x": "동사는 주어와 일치하지만 까다로운 표현이 있습니다. \"Mais de um\"는 단수를 씁니다: \"Mais de um aluno desistiu.\" 비인칭 haver와 fazer(시간)는 단수로 남습니다: \"Houve problemas.\" 그리고 \"Faz dois anos.\" \"Somos nós que fazemos\"에서는 동사가 대명사와 일치하고, \"Bastam dois ovos\"는 복수 명사와 일치합니다. 흔한 실수: houveram이나 시간의 fazem을 쓰는 것. 또한: \"Nenhum dos candidatos entregou a prova.\""
+ },
+ "concordancia-nominal-avancada": {
+  "t": "명사 일치: meio, anexo, mesmo",
+  "x": "형용사는 명사와 일치하지만 특별한 단어가 있습니다. 부사인 \"Meio\"는 불변입니다: \"Ela está meio cansada.\" \"Anexo\", \"mesmo\", 형용사로 쓰인 \"bastante\"와 \"quite\"는 명사와 일치합니다: \"Seguem anexos os documentos.\" 그리고 \"Elas mesmas decidiram.\" 관사가 있으면 \"proibida\"는 일치합니다: \"É proibida a entrada.\" 흔한 실수: meia cansada라고 쓰거나 anexo를 단수로 두는 것. 또한: \"As alunas ficaram bastante cansadas.\""
+ },
+ "regencia-verbal": {
+  "t": "동사 지배: assistir a, aspirar a",
+  "x": "일부 동사는 전치사에 따라 뜻이 바뀝니다. \"Assistir a\"는 '보다'입니다: \"Assisti ao filme ontem à noite.\" \"Aspirar a\"는 '목표로 하다'이지만, \"aspirar\" + 직접목적어는 '들이마시다'입니다: \"Ele aspira o ar puro.\" \"Preferir\"는 que가 아니라 a를 취합니다: \"Prefiro chá a café.\" 형식: 동사 + 전치사 + 보어. 흔한 실수: obedecer, agradecer처럼 필요한 전치사를 빼는 것. 또한: \"Todos devem obedecer às regras.\""
+ },
+ "regencia-nominal": {
+  "t": "명사 지배: aversão a, ansioso por",
+  "x": "명사와 형용사도 정해진 전치사를 요구합니다. 형식: 명사 또는 형용사 + 전치사 + 보어. \"Aversão\"는 a를 취합니다: \"Tenho aversão a multidões.\" \"Ansioso\"는 por, \"capaz\"는 de, \"grato\"는 사람 앞에서 a를 취합니다: \"Estou ansioso por notícias.\" 그리고 \"Ele é capaz de resolver tudo.\" 흔한 실수: 영어나 비슷한 단어를 따라 전치사를 고르는 것. 또한: \"Ela é responsável pela equipe.\""
+ },
+ "crase-locucoes": {
+  "t": "Crase: 관용구와 특수한 경우",
+  "x": "Crase(à, às)는 전치사 a와 관사 a 또는 as가 합쳐진 것입니다. 여성 부사구에도 나타납니다: \"à noite\", \"à vista\", \"às pressas\". 남성 단어나 동사 앞, 그리고 \"a pé\", \"a partir de\" 같은 구에서는 crase를 쓰지 않습니다. 예: \"Ela saiu às pressas.\" 그리고 \"Fomos a pé.\" 흔한 실수: 남성 명사나 부정사 앞에 crase를 표시하는 것. 또한: \"Vire à direita no semáforo.\" 동사 앞에는 crase를 절대 쓰지 않습니다."
+ },
+ "conectivos-adversativos": {
+  "t": "Contudo, entretanto, todavia, no entanto",
+  "x": "Contudo, todavia, entretanto, no entanto, porém은 대조를 나타내며 mas의 격식체 대체어입니다. 형식: 절 + 세미콜론 또는 마침표 + 접속어 + 쉼표 + 절: \"O plano é bom; contudo, custa caro.\" 절 안에서 쉼표 사이에 놓을 수도 있습니다: \"O diretor, entretanto, aceitou.\" 또는 \"No entanto, o preço subiu.\" 흔한 실수: 결론을 나타내는 portanto를 대조에 쓰는 것. 또한: \"Estudei muito; todavia, não passei.\""
+ },
+ "conectivos-aditivos-conclusivos": {
+  "t": "Ademais, outrossim, portanto, logo",
+  "x": "\"Ademais\"와 \"outrossim\"는 내용을 덧붙이고, \"portanto\"와 \"logo\"는 결론을 이끕니다. 형식: 절 + 세미콜론 + 접속어 + 쉼표 + 절. 흔한 실수: \"portanto\"를 대조에 쓰거나 접속어 뒤의 쉼표를 빼는 것. 대조에는 \"porém\"나 \"contudo\"가 필요합니다. 예: \"O custo é alto; ademais, o prazo é curto.\" \"Não há provas; logo, ele será absolvido.\" \"É preciso votar o orçamento; outrossim, convém revisar as metas.\" 이런 연결어는 격식체 글에 속합니다."
+ },
+ "se-reflexivo-valores": {
+  "t": "se의 용법: 재귀, 상호, 고유",
+  "x": "대명사 \"se\"에는 여러 용법이 있습니다. 재귀: 주어가 자기 자신에게 행동함, \"Ela se queixou do barulho.\" 상호: 복수 주어가 서로에게 행동함, \"Eles se abraçaram.\" 고유: queixar-se, arrepender-se 같은 동사는 항상 대명사를 취합니다. 형식: 주어 + me/te/se/nos/vos/se + 동사, 주어의 인칭에 맞춥니다. 흔한 실수: 대명사를 빼거나 lhe를 쓰는 것. 다른 예: \"Nós nos arrependemos da decisão.\""
+ },
+ "futuro-pret-conjectura": {
+  "t": "추측의 조건법 (futuro do pretérito)",
+  "x": "조건법은 서술자처럼 과거에 대한 추측을 나타낼 수 있습니다: \"Seriam umas dez horas quando ele chegou.\" 형식: ser, ter, haver의 조건법 + 대략적인 수량(umas, uns, cerca de). 화자는 사실을 말하는 대신 어림잡으며, 문학적 문체에 전형적입니다. 흔한 실수: 과거 추측에 미래형을 쓰는 것: Serão dez horas는 과거가 아니라 현재에 대한 추측입니다. 다른 예: \"O carro custaria uns trinta mil reais na época.\" \"O professor teria uns sessenta anos.\""
+ },
+ "futuro-pret-noticia": {
+  "t": "보도의 조건법 (futuro do pretérito)",
+  "x": "언론에서 조건법은 사실이 미확인임을 나타냅니다. 형식: teria/teriam + 과거분사, 흔히 \"segundo\"와 출처가 함께 옵니다. \"O ministro teria renunciado ontem, segundo a imprensa.\"는 보도되었으나 확인되지 않았다는 뜻입니다. 흔한 실수: 확인된 사실에 쓰는 것(확인된 경우 단순과거 renunciou가 맞음). 다른 예: \"Dez pessoas teriam ficado feridas no acidente.\" \"O governo teria adotado novas medidas, mas ainda não confirmou.\""
+ },
+ "mesoclise": {
+  "t": "미래 조건법 mesóclise: far-se-á, dir-lhe-ei",
+  "x": "Mesóclise는 격식체와 문학적 포르투갈어에서 미래형이나 조건법 동사 안에 대명사를 넣습니다. 형식: 부정사 + 하이픈 + 대명사 + 하이픈 + 어미(-ei, -á, -emos, -ão). 예: dizer + lhe + ei는 \"Dir-lhe-ei a verdade amanhã.\" 흔한 실수: direi-lhe처럼 대명사를 동사 뒤에 두는 것(규범에서 인정하지 않음). 더 많은 예: \"Far-se-á justiça.\" \"Realizar-se-á a cerimônia na próxima sexta-feira.\" 부정어나 que 뒤에서는 \"não lhe direi\"를 씁니다."
+ },
+ "infinitivo-flexionado-estilo": {
+  "t": "굴절 부정사 사용 여부: 문체 선택",
+  "x": "굴절 부정사는 인칭 어미(-es, -mos, -em)를 취하며, 부정사가 주동사와 다른 자체 주어를 가질 때 씁니다: \"É importante nós sairmos cedo.\" 형식: 전치사 또는 비인칭 표현 + 주어 + 부정사 + 어미. 명확성과 리듬을 더해 줍니다. 흔한 실수: 복수 주어가 있는데 굴절시키지 않는 것(eles chegar 등). 다른 예: \"Eu disse para eles chegarem cedo.\" \"Basta eles quererem para tudo mudar.\""
+ },
+ "subj-imperfeito-polidez": {
+  "t": "정중한 부탁의 접속법 불완전과거",
+  "x": "매우 정중한 부탁에는 현재가 아니라 gostaria que, queria que, seria bom que와 접속법 불완전과거를 씁니다: \"Gostaria que o senhor me recebesse amanhã.\" 형식: gostaria/queria que + 접속법 불완전과거(완료과거 eles형에서: falaram, falassem). 격식 있는 상황에서 어조를 부드럽게 합니다. 흔한 실수: que 뒤에 직설법을 쓰는 것(queria que você pode). 예: \"Queria que você enviasse o relatório até sexta.\" \"Gostaria que as senhoras deixassem os documentos aqui.\""
+ },
+ "subj-futuro-normas": {
+  "t": "법령과 규정의 미래 접속법",
+  "x": "법과 규정에서는 quem, se, quando, que 뒤에 미래 접속법을, 결과에는 미래 직설법을 씁니다: \"Quem infringir a norma será punido.\" 형식: quem/se/quando + 미래 접속법, 그다음 미래 직설법(será, pagará). 흔한 실수: 조건에 현재나 불완전과거를 쓰는 것(Quem infringe나 Quem infringisse). 다른 예: \"Se o candidato faltar à prova, será eliminado.\" \"Quem exceder o limite de velocidade pagará multa.\""
+ },
+ "inversao-enfatica": {
+  "t": "강조 도치: raras vezes se viu",
+  "x": "강조 도치는 부정적이거나 제한적인 부사구(nunca, jamais, raras vezes, só depois)를 앞에 놓고 동사를 주어 앞에 둡니다. 형식: 부사구 + 동사 + 주어. 대명사 se는 동사 앞에 그대로 둡니다. 흔한 실수: 앞에 놓은 부사구 뒤에 평소의 주어-동사 순서를 유지해 강조가 사라지는 것. 글에서 문학적이고 강하게 들립니다. 예: \"Raras vezes se viu tamanha coragem.\" \"Só depois da meia-noite chegaram os convidados.\" \"Tão grande foi a emoção que ninguém falou.\""
+ },
+ "pseudoclivada": {
+  "t": "의사분열문: o que ... é ...",
+  "x": "의사분열문은 문장을 두 부분으로 만들고 핵심 정보를 마지막에 둡니다. 형식: o que + 절 + ser + 초점: \"O que me preocupa é o prazo.\" 초점은 quem이나 onde로 도입할 수도 있습니다. 흔한 실수: ser를 빼는 것(O que me preocupa o prazo). ser 앞의 동사가 전치사를 요구하면 그 전치사가 초점 앞에 돌아옵니다. 예: \"Quem ganhou o prêmio foi minha irmã.\" \"O que a gente precisa é de mais tempo.\""
+ },
+ "nominalizacao": {
+  "t": "명사화: 동사나 형용사를 명사로",
+  "x": "명사화는 동사나 형용사를 명사로 바꾸어 글을 더 압축적이고 비인칭적으로 만듭니다. 형식: 관사 + 명사(-ção, -mento, -dade) + de + 목적어. 흔한 실수: 관사 뒤에 명사 대신 동사나 형용사를 그대로 두는 것. 예: \"A aprovação da lei dividiu o país.\" \"A construção do prédio durou dois anos.\" \"A simplicidade do projeto surpreendeu todos os professores.\" 뉴스와 보고서에서 절 전체를 하나의 명사구로 바꿀 때 씁니다."
+ },
+ "formacao-palavras-erudita": {
+  "t": "학술적 접미사: -dade, -mento, -ção, -ismo",
+  "x": "학술적 접미사는 어근에서 추상명사를 만듭니다: -dade는 성질, -mento는 결과, -ção는 행동, -ismo는 주의(主義)입니다. 형식: 어근 + 접미사, 철자가 약간 바뀝니다. 흔한 실수: 관사 뒤에 명사 대신 형용사를 쓰거나, 존재하지 않는 접미사를 만드는 것. 예: \"A liberdade exige responsabilidade.\" \"O crescimento da economia surpreendeu os analistas.\" \"A dedicação do aluno impressionou o professor.\""
+ },
+ "diminutivos-aumentativos": {
+  "t": "지소사와 지대사: -inho, -zinho, -ão",
+  "x": "지소사(-inho, -zinho)는 작음이나 애정을, 지대사(-ão)는 큰 크기나 강조를 나타냅니다. 형식: 마지막 모음을 뺀 명사 + -inho; 강세 모음, 비음, 자음으로 끝나는 단어에는 -zinho(pão, pãozinho; flor, florzinha). 흔한 실수: 철자 오류(bercinho 대신 berçinho). 예: \"Moramos numa casinha ao lado do riacho.\" \"Comi um pãozinho quentinho com manteiga.\" \"Na fazenda havia um casarão enorme com vinte quartos.\""
+ },
+ "superlativo-sintetico": {
+  "t": "종합 최상급: belíssimo, fidelíssimo",
+  "x": "종합 최상급은 형용사에 -íssimo를 붙이며 성과 수에 일치합니다. 형식: 마지막 모음을 뺀 형용사 + -íssimo(belo, belíssima); 일부 어근은 불규칙합니다: fiel, fidelíssimo; antigo, antiquíssimo; pobre, paupérrimo; amável, amabilíssimo. 흔한 실수: 악센트나 불규칙 어근을 잊는 것. 예: \"A paisagem era belíssima.\" \"Ele é um amigo fidelíssimo.\" \"O inverno foi friíssimo no sul do país.\""
+ },
+ "ironia-eufemismo": {
+  "t": "반어와 완곡어법",
+  "x": "반어는 의도와 반대로 말하며, 나쁜 상황에서 que + 긍정적 단어를 자주 씁니다. 완곡어법은 불쾌한 것을 부드러운 말로 완화합니다. 형식: 긍정적 표현 + 부정적 맥락, 또는 가혹한 사실에 대한 부드러운 말(morrer 대신 falecer). 흔한 실수: 문자 그대로 읽는 것이므로 맥락을 확인하세요. 예: \"Que ótimo, perdi o voo!\" \"Meu avô faleceu na semana passada, e sentimos muito.\" \"Os resultados não foram exatamente brilhantes.\""
+ },
+ "ditados-proverbios": {
+  "t": "속담과 격언",
+  "x": "속담(ditado popular)은 흔히 리듬이나 운을 가진, 공통된 지혜를 요약한 고정 표현입니다. 형식: 통째로 외우고 정확한 단어를 유지합니다. 유머를 섞어 논쟁을 마무리할 때 씁니다. 흔한 실수: 단어를 바꾸거나 다른 언어에서 직역하는 것. 예: \"Água mole em pedra dura, tanto bate até que fura.\" \"Cada macaco no seu galho.\" \"A pressa é inimiga da perfeição.\" 격식체 글에서는 아껴 씁니다."
+ },
+ "variacao-regional": {
+  "t": "지역 변이: tu와 você, 억양",
+  "x": "브라질 포르투갈어는 호칭 형태, 어휘, 억양이 지역마다 다릅니다. Você가 일반적인 형태이고, tu는 남부와 북부·북동부 일부에서 흔하며, a gente가 nós를 대신하는 경우가 많습니다. 단어도 달라집니다: mandioca, macaxeira, aipim. 흔한 실수: 한 지역 형태를 틀렸다고 하거나 격식체 글에서 따라 쓰는 것. 예: \"No Sul muita gente diz tu, mas no resto do país se diz você.\" \"No Nordeste, muita gente chama a mandioca de macaxeira.\" \"O sotaque dos cariocas é bem diferente do sotaque dos gaúchos.\""
+ },
+ "polidez-indireta": {
+  "t": "간접 공손법: poderia, será que",
+  "x": "간접 공손법은 조건법, 접속법 불완전과거, 간접 의문문으로 부탁과 거절을 부드럽게 합니다. 형식: poderia / saberia / gostaria de + 부정사, 또는 será que + 절. 흔한 실수: 낯선 사람에게 현재형이나 명령형을 그대로 쓰면 퉁명스럽게 들립니다. 예: \"Você poderia me ajudar com este relatório?\" \"Será que você poderia me emprestar o carro hoje?\" \"Eu agradeceria muito se você pudesse enviar o arquivo hoje.\""
+ },
+ "colocacoes-verbos-leves": {
+  "t": "연어와 경동사: tomar uma decisão",
+  "x": "경동사는 명사와 결합해 고정된 연어를 이루며, 각 명사는 자기 동사를 고릅니다. 형식: tomar + decisão, banho; fazer + pergunta, pausa; levar + susto; prestar + atenção; dar + palestra. 흔한 실수: 영어 동사를 그대로 옮기는 것(결정에 fazer를 쓰는 등). 예: \"Ele tomou uma decisão difícil ontem à noite.\" \"A aluna fez uma pergunta ao professor.\" \"Os meninos tomaram um banho de mar ao amanhecer.\""
+ },
+ "aposto-parentetico": {
+  "t": "동격과 삽입절",
+  "x": "동격이나 삽입절은 추가 정보를 더하며 양쪽을 쉼표로 구분합니다. 이를 빼도 주문장이 성립해야 합니다. 형식: 명사, 동격 또는 que 절, 동사. 흔한 실수: 쉼표를 한쪽에만 찍거나, 제한절을 쉼표로 감싸는 것. 예: \"Maria, a diretora, chegou cedo.\" \"Meu irmão, que mora em Curitiba, visita a gente no Natal.\" \"Belo Horizonte, a capital de Minas Gerais, fica nas montanhas.\""
+ },
+ "numeros-romanos-grandes": {
+  "t": "로마 숫자와 큰 수",
+  "x": "로마 숫자는 X까지는 서수(군주, 교황, 세기)로, XI부터는 기수로 읽습니다: \"Dom Pedro II\"는 'segundo', \"século V\"는 'quinto', 그러나 \"século XXI\"는 'vinte e um'입니다. 큰 수는 점을 쓰고, \"milhão\"나 \"bilhão\"는 명사 앞에서 \"de\"를 취합니다. 형식: 기수 + milhões/bilhões + de + 명사. 흔한 실수: \"Pedro II\"를 'dois'로 읽거나 \"de\"를 \"dois milhões de pessoas\"에서 빼는 것. 예: \"O século XXI começou em 2001.\""
+ },
+ "posicionamento-hedging": {
+  "t": "완화 표현: ao que tudo indica, talvez",
+  "x": "의견을 조심스럽게 말하려면 고정된 완화 표현과 알맞은 법을 씁니다: \"Ao que tudo indica, a economia vai melhorar\" 또는 \"Ao que parece, ele já saiu\" \"talvez\"와 \"é possível que\" 같은 의심 표현은 접속법을 요구합니다. 형식: talvez / é possível que + 접속법; ao que tudo indica + 직설법. 흔한 실수: \"talvez\" 뒤에 직설법을 쓰거나 \"ao que tudo indica\"에서 동사를 복수로 쓰는 것. 예: \"Talvez ele venha à reunião amanhã.\""
+ },
+ "carta-formal": {
+  "t": "격식 있는 편지와 업무 이메일",
+  "x": "격식 있는 편지는 \"Prezado senhor,\" 또는 \"Prezada senhora,\"로 시작하고, \"Venho informar que...\"나 \"Escrevo para confirmar...\"로 목적을 밝히며, \"Atenciosamente,\"로 끝맺습니다. 부탁은 \"solicito que\"와 \"peço que\" 뒤에 접속법을 씁니다: \"Solicito que o senhor envie o documento.\" 형식: solicito / peço que + 접속법. 흔한 실수: 직설법을 쓰는 것(\"peço que envia\"), 또는 격식 없는 \"você\"와 \"pra\"를 쓰는 것. 예: \"Agradeço a atenção dispensada ao meu pedido.\""
+ },
+ "estilo-jornalistico": {
+  "t": "언론 문체: segundo fontes",
+  "x": "뉴스 포르투갈어는 \"segundo\", \"de acordo com\", \"fontes ligadas ao caso\"로 정보의 출처를 밝히고, 미확인 사실에는 조건법을 씁니다: \"O ministro teria deixado o cargo.\" 형식: segundo / de acordo com + 출처, 미확인 뉴스에는 teria + 과거분사. 전언은 \"afirmou que\" 뒤에 옵니다. 흔한 실수: 미확인 사실을 직설법으로 말하거나 \"de acordo a\"라고 쓰는 것. 예: \"Segundo fontes do governo, o acordo está próximo.\""
+ },
+ "subj-custe-o-que-custar": {
+  "t": "고정 접속법: custe o que custar",
+  "x": "같은 동사를 접속법으로 반복해 '무슨 일이 있어도'를 뜻하는 고정 표현이 있습니다: \"Custe o que custar, vou terminar o curso.\" 형식: 명령적 접속법 + \"o que\" + 같은 동사의 미래 접속법입니다: \"Aconteça o que acontecer\", \"Haja o que houver\", \"Doa a quem doer\". 흔한 실수: 직설법 현재를 쓰는 것(\"custe o que custa\"), 또는 뒷부분에서 동사를 바꾸는 것. 예: \"Seja quem for, ninguém entra sem convite.\""
+ },
+ "subj-reduplicado": {
+  "t": "접속법 반복: faça chuva ou faça sol",
+  "x": "'~이든 아니든'을 말하려면 \"ou\" 또는 \"quer... quer\"의 양쪽에서 접속법 현재를 반복합니다: \"Faça chuva ou faça sol, o jogo acontece.\" 형식: 접속법 + ou (não) + 같은 접속법, 또는 \"quer\" + 접속법, \"quer\" + 접속법. 흔한 실수: 직설법을 쓰는 것(\"faz chuva ou faz sol\"), 또는 \"e\"를 쓰는 것(\"ou\" 대신). 예: \"Quer chova, quer faça sol, a festa será ao ar livre.\" 그리고 \"Gostem ou não, os alunos farão a prova.\""
+ },
+ "gerundio-complemento": {
+  "t": "목적어에 붙는 제룬디우: vi o menino brincando",
+  "x": "지각 동사(ver, ouvir, encontrar, flagrar) 뒤에서는 목적어 다음에 제룬디우를 두어 그 사람이 그때 하고 있던 일을 나타낼 수 있습니다: \"Vi o menino brincando no jardim.\" 형식: 지각 동사 + 목적어 + 제룬디우. 제룬디우는 화자가 아니라 목적어를 묘사합니다. 흔한 실수: 정동사(\"vi o menino brincou\")나 과거분사(\"brincado\")를 쓰는 것. 예: \"Ouvi a vizinha cantando uma canção antiga.\" 그리고 \"Encontrei meu irmão dormindo no sofá.\""
+ },
+ "posposicao-sujeito": {
+  "t": "주어 후치와 초점",
+  "x": "서술에서는 새로운 정보에 초점을 두기 위해 주어를 동사 뒤에 둘 수 있습니다: \"Chegou o momento de decidir.\" 이는 도착, 출현, 존재의 동사(chegar, surgir, entrar, nascer, passar)에서 흔합니다. 뒤에 있어도 동사는 주어와 일치합니다: \"Surgiram novas dúvidas.\" 형식: 동사 + 주어, 일치는 유지. 흔한 실수: 복수 주어 앞에서 동사를 단수로 두는 것(\"Surgiu novas dúvidas\"). 예: \"Entraram na sala dois homens de terno.\""
+ },
+ "elipse-zeugma": {
+  "t": "생략과 겸용법 (zeugma)",
+  "x": "생략과 겸용법은 앞에서 이미 나온 동사나 단어를 생략하고, 쉼표로 빈자리를 표시합니다: \"Ele pediu um café; ela, um chá.\" 형식: 첫 절은 완전하게, 둘째 절 = 주어 + 쉼표 + 새 보어. 생략된 단어가 여전히 일치를 지배하므로 관사와 형용사가 맞아야 합니다: \"Ana comprou o vestido verde; Paula, a saia verde.\" 흔한 실수: 동사를 반복하거나 쉼표를 잊는 것. 예: \"Eu sou de Minas; ela, da Bahia.\""
+ },
+ "figuras-linguagem": {
+  "t": "은유, 환유, 비유적 표현",
+  "x": "비유적 표현은 단어를 문자 그대로의 뜻을 넘어 사용합니다. 은유는 두 가지를 같다고 놓습니다: \"O tempo é um rio que nunca volta.\" 환유는 이름을 관련된 것으로 바꿉니다(작가로 작품을, 장소로 사람들을): \"Li Machado de Assis o verão inteiro.\" 의인법은 사물에 사람의 행동을 부여합니다: \"O vento sussurrava.\" 일치는 문자 그대로의 명사를 따릅니다: \"O Palácio do Planalto anunciou novas medidas.\" 흔한 실수: 비유를 문자 그대로 읽거나, 장소 뒤의 사람들에 맞춰 동사를 일치시키는 것."
  }
 }
