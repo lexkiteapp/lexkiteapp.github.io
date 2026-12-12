@@ -1097,7 +1097,28 @@
    "example": "같이 밥 먹을까요?",
    "example_en": "Shall we eat together?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ까요? · V 어간(받침○) + 을까요?",
+   "mistakes": [
+    {
+     "wrong": "같이 밥 먹까요?",
+     "right": "같이 밥 먹을까요?"
+    },
+    {
+     "wrong": "창문을 열을까요?",
+     "right": "창문을 열까요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "같이 밥 먹을까요?",
+     "en": "Shall we eat together?"
+    },
+    {
+     "s": "창문을 열까요?",
+     "en": "Shall I open the window?"
+    }
+   ]
   },
   {
    "id": "also-do",
@@ -1300,7 +1321,28 @@
    "example": "감사합니다.",
    "example_en": "Thank you.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간(받침×) + ㅂ니다 · 어간(받침○) + 습니다 · 질문 -ㅂ니까 / -습니까",
+   "mistakes": [
+    {
+     "wrong": "저는 학생습니다.",
+     "right": "저는 학생입니다."
+    },
+    {
+     "wrong": "밥을 먹읍니다.",
+     "right": "밥을 먹습니다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "감사합니다.",
+     "en": "Thank you."
+    },
+    {
+     "s": "저는 회사원입니다.",
+     "en": "I am an office worker."
+    }
+   ]
   },
   {
    "id": "batchim-reading",
@@ -1333,7 +1375,28 @@
    "example": "어제는 학교에 안 갔어요.",
    "example_en": "I did not go to school yesterday.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "안 + 과거형 · V 어간 + 지 않았어요 · 못 + 과거형",
+   "mistakes": [
+    {
+     "wrong": "어제는 학교에 안았어요.",
+     "right": "어제는 학교에 안 갔어요."
+    },
+    {
+     "wrong": "아침을 먹지 안았어요.",
+     "right": "아침을 먹지 않았어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어제는 학교에 안 갔어요.",
+     "en": "I did not go to school yesterday."
+    },
+    {
+     "s": "아침을 먹지 않았어요.",
+     "en": "I didn't eat breakfast."
+    }
+   ]
   },
   {
    "id": "past-copula",
@@ -1344,7 +1407,28 @@
    "example": "어제는 제 생일이었어요.",
    "example_en": "Yesterday was my birthday.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침○) + 이었어요 · N(받침×) + 였어요 · 부정 N + 이/가 아니었어요",
+   "mistakes": [
+    {
+     "wrong": "어제는 제 생일였어요.",
+     "right": "어제는 제 생일이었어요."
+    },
+    {
+     "wrong": "아버지는 요리사이었어요.",
+     "right": "아버지는 요리사였어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어제는 제 생일이었어요.",
+     "en": "Yesterday was my birthday."
+    },
+    {
+     "s": "아버지는 요리사였어요.",
+     "en": "My father was a cook."
+    }
+   ]
   },
   {
    "id": "reason-aseo-eoseo",
@@ -1355,7 +1439,28 @@
    "example": "비가 와서 집에 있었어요.",
    "example_en": "It rained, so I stayed home.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간 + 아서(ㅏ·ㅗ) · 어서(그 외) · 해서(하다)",
+   "mistakes": [
+    {
+     "wrong": "배가 고팠아서 빵을 먹었어요.",
+     "right": "배가 고파서 빵을 먹었어요."
+    },
+    {
+     "wrong": "피곤하서 일찍 잤어요.",
+     "right": "피곤해서 일찍 잤어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 와서 집에 있었어요.",
+     "en": "It rained, so I stayed home."
+    },
+    {
+     "s": "길이 복잡해서 늦었어요.",
+     "en": "The roads were crowded, so I was late."
+    }
+   ]
   },
   {
    "id": "reason-eunikka",
@@ -1366,7 +1471,28 @@
    "example": "시간이 없으니까 택시를 타요.",
    "example_en": "Since there is no time, let's take a taxi.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간(받침×) + 니까 · 어간(받침○) + 으니까",
+   "mistakes": [
+    {
+     "wrong": "시간이 없니까 택시를 탑시다.",
+     "right": "시간이 없으니까 택시를 탑시다."
+    },
+    {
+     "wrong": "춥으니까 옷을 입으세요.",
+     "right": "추우니까 옷을 입으세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "시간이 없으니까 택시를 타요.",
+     "en": "There's no time, so let's take a taxi."
+    },
+    {
+     "s": "추우니까 창문을 닫아 주세요.",
+     "en": "It's cold, so please close the window."
+    }
+   ]
   },
   {
    "id": "contrast-jiman",
@@ -1377,7 +1503,28 @@
    "example": "김치는 맵지만 맛있어요.",
    "example_en": "Kimchi is spicy but delicious.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간 + 지만 · N + 이지만 · 하지만 (문장 앞)",
+   "mistakes": [
+    {
+     "wrong": "김치는 맵으지만 맛있어요.",
+     "right": "김치는 맵지만 맛있어요."
+    },
+    {
+     "wrong": "저는 학생지만 바빠요.",
+     "right": "저는 학생이지만 바빠요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "김치는 맵지만 맛있어요.",
+     "en": "Kimchi is spicy but delicious."
+    },
+    {
+     "s": "한국어는 어렵지만 재미있어요.",
+     "en": "Korean is hard but fun."
+    }
+   ]
   },
   {
    "id": "condition-eumyeon",
@@ -1388,7 +1535,28 @@
    "example": "시간이 있으면 같이 가요.",
    "example_en": "If you have time, let's go together.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간(받침×·ㄹ) + 면 · 어간(받침○) + 으면",
+   "mistakes": [
+    {
+     "wrong": "시간이 있면 같이 가요.",
+     "right": "시간이 있으면 같이 가요."
+    },
+    {
+     "wrong": "추우으면 옷을 입으세요.",
+     "right": "추우면 옷을 입으세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "시간이 있으면 같이 가요.",
+     "en": "If you have time, let's go together."
+    },
+    {
+     "s": "모르면 물어보세요.",
+     "en": "If you don't know, please ask."
+    }
+   ]
   },
   {
    "id": "ability-l-su-itda",
@@ -1421,7 +1589,28 @@
    "example": "여기에 앉아도 돼요?",
    "example_en": "May I sit here?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 아도 · 어도 · 해도 + 돼요 (괜찮아요)",
+   "mistakes": [
+    {
+     "wrong": "여기에 앉고 돼요?",
+     "right": "여기에 앉아도 돼요?"
+    },
+    {
+     "wrong": "사진을 찍어도 되요.",
+     "right": "사진을 찍어도 돼요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "여기에 앉아도 돼요?",
+     "en": "May I sit here?"
+    },
+    {
+     "s": "사진을 찍어도 돼요.",
+     "en": "You may take photos."
+    }
+   ]
   },
   {
    "id": "prohibition-myeon-an-dwae",
@@ -1465,7 +1654,28 @@
    "example": "이 음식을 먹어 보세요.",
    "example_en": "Try eating this food.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 아 · 어 · 해 + 보세요 · 봤어요",
+   "mistakes": [
+    {
+     "wrong": "이 음식을 먹어 보서요.",
+     "right": "이 음식을 먹어 보세요."
+    },
+    {
+     "wrong": "이 음식을 먹어 봐세요.",
+     "right": "이 음식을 먹어 보세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 음식을 먹어 보세요.",
+     "en": "Try eating this food."
+    },
+    {
+     "s": "제주도에 가 봤어요.",
+     "en": "I have been to Jeju."
+    }
+   ]
   },
   {
    "id": "purpose-eureo",
