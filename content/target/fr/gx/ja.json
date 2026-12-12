@@ -237,239 +237,239 @@
  },
  "adverbes-ment": {
   "t": "-ment の副詞",
-  "x": "形容詞の女性形に\"-ment\"を付けます。\"lent\"は\"lentement\"、\"heureux\"は\"heureusement\"。母音で終わる形容詞は男性形に付けます。\"vrai\"は\"vraiment\"。\"-ent\"は\"-emment\"になります。\"prudent\"は\"prudemment\"。例:\"lentement\"、\"vraiment\"、\"prudemment\"。"
+  "x": "様態の副詞の多くは \"-ment\" で終わります。女性形の形容詞に付けて、\"lent\" は \"lentement\"、\"heureux\" は \"heureusement\" になります。母音で終わる形容詞は男性形に付けます(\"vrai\" は \"vraiment\")。\"-ent\" の形容詞は \"-emment\" に変わります(\"prudent\" は \"prudemment\")。副詞は動詞の後に置きます(\"il parle lentement\")。よくある間違い：\"lent\" の男性形に \"-ment\" を付けること。'lentment' ではなく \"lentement\" と言います。ヒント：\"bien\" と \"mal\" は \"-ment\" のない副詞です。例：\"lentement\", \"vraiment\", \"prudemment\"。"
  },
  "prep-pays-villes": {
   "t": "国と都市",
-  "x": "都市は\"à Paris\"、\"de Paris\"。女性名詞の国は\"en France\"、\"de France\"。男性名詞の国は\"au Japon\"、\"du Japon\"。複数形の国は\"aux États-Unis\"、\"des États-Unis\"です。例:\"en France\"、\"au Japon\"、\"aux États-Unis\"、\"à Paris\"。"
+  "x": "前置詞は場所の種類で決まります。都市は \"à\"(〜へ、〜で)と \"de\"(〜から)：\"à Paris\", \"de Paris\"。女性名詞の国(多くは -e で終わる)は \"en\" と \"de\"：\"en France\", \"de France\"。男性名詞の国は \"au\" と \"du\"：\"au Japon\", \"du Japon\"。複数形の国は \"aux\" と \"des\"：\"aux États-Unis\", \"des États-Unis\"。よくある間違い：国に \"à\" を使うこと。'j'habite à France' ではなく \"j'habite en France\" と言います。ヒント：母音で始まる男性名詞の国も \"en\" を使います：\"en Iran\"。例：\"en France\", \"au Japon\", \"aux États-Unis\", \"à Paris\"。"
  },
  "depuis-pendant-il-y-a": {
   "t": "depuis, pendant, il y a",
-  "x": "\"depuis\" + 現在形は、今も続いていることを表します(\"j'habite ici depuis deux ans\")。\"pendant\" + 期間は、どのくらい続いたかを表します(\"j'ai dormi pendant huit heures\")。\"il y a\" + 期間は、どのくらい前かを表します(\"il est parti il y a une heure\")。例:\"depuis deux ans\"、\"pendant trois heures\"、\"il y a une heure\"。"
+  "x": "3つの表現は時間の測り方が違います。\"depuis\" + 現在形：今も続いていること(\"j'habite ici depuis deux ans\")。\"pendant\" + 期間：続いた長さ(\"j'ai dormi pendant huit heures\")。\"il y a\" + 期間：どれだけ前か(\"il est parti il y a une heure\")。よくある間違い：英語のように \"depuis\" と過去形を使うこと。'j'ai habité ici depuis deux ans' ではなく \"j'habite ici depuis deux ans\" と言います。ヒント：\"depuis\" は起点も取れます：\"depuis lundi\"。例：\"depuis deux ans\", \"pendant trois heures\", \"il y a une heure\"。"
  },
  "passe-recent": {
   "t": "近接過去:venir de",
-  "x": "\"venir\"を現在形にして\"de\" + 不定詞を続けます。\"je viens de finir\"、\"nous venons de partir\"。母音の前では\"de\"は\"d'\"になります。\"il vient d'arriver\"。例:\"je viens de manger\"、\"ils viennent de partir\"。"
+  "x": "近接過去は、何かをたった今したことを表します。\"venir\" を現在形にして \"de\" + 不定詞を続けます：\"je viens de finir\", \"nous venons de partir\"。母音の前では \"de\" は \"d'\" になります：\"il vient d'arriver\"。完了した行為を述べるだけの複合過去に比べ、\"venir de\" は'ついさっき'を強調します。よくある間違い：\"de\" を落とすこと。'je viens manger'(食べに来る)ではなく \"je viens de manger\" と言います。ヒント：半過去では'〜したところだった'の意味になります：\"il venait d'arriver\"。例：\"je viens de manger\", \"ils viennent de partir\"。"
  },
  "imperatif-negatif": {
   "t": "否定の命令",
-  "x": "命令形の動詞を\"ne … pas\"で挟みます。\"ne pars pas !\"、\"ne partons pas !\"、\"ne partez pas !\"。代名詞は動詞の前のままです。\"ne le fais pas !\"。例:\"ne parle pas\"、\"ne partez pas\"。"
+  "x": "禁止するには、命令形の動詞を \"ne … pas\" で挟みます：\"ne pars pas !\", \"ne partons pas !\", \"ne partez pas !\"。動詞の形は肯定命令(tu, nous, vous)と同じです。代名詞は動詞の前に置きます：\"ne le fais pas !\"。肯定では動詞の後です：\"fais-le\"。よくある間違い：\"ne\" を忘れること。'parle pas' は口語のくだけた形にすぎません。\"ne parle pas\" と言います。ヒント：母音の前では \"ne\" は \"n'\" になります：\"n'oublie pas\"。例：\"ne parle pas\", \"ne partez pas\", \"n'oublie pas\"。"
  },
  "imperatif-pronoms": {
   "t": "代名詞を伴う命令",
-  "x": "肯定命令では、代名詞は動詞の後ろにハイフンで付きます。\"regarde-moi\"、\"parlez-nous\"、\"dis-lui\"。\"me\"は\"moi\"になります。否定は通常の語順のままです。\"ne me regarde pas\"。例:\"regarde-moi\"、\"dis-lui\"、\"donne-le-moi\"。"
+  "x": "肯定命令では、代名詞はハイフンで動詞の後に付きます：\"regarde-moi\", \"parlez-nous\", \"dis-lui\"。\"me\" は動詞の後で \"moi\"、\"te\" は \"toi\" になります：\"lève-toi\"。代名詞が2つのときは直接目的語が先です：\"donne-le-moi\"。否定では通常の語順です：\"ne me regarde pas\"。よくある間違い：肯定で代名詞を動詞の前に置くこと。'me regarde' ではなく \"regarde-moi\" と言います。ヒント：\"en\" の前では \"moi\" は縮約されます：\"donne-m'en\"。例：\"regarde-moi\", \"dis-lui\", \"donne-le-moi\"。"
  },
  "rel-qui-que": {
   "t": "qui と que",
-  "x": "\"qui\"は主語の代わりです。\"la femme qui habite ici\"。\"que\"は直接目的語の代わりです。\"le film que nous regardons\"。母音の前では\"que\"は\"qu'\"になります。\"le livre qu'il lit\"。例:\"l'homme qui parle\"、\"le livre que je lis\"。"
+  "x": "関係代名詞は2つの節をつなぎ、名詞の繰り返しを避けます。\"qui\" は主語の代わりです：\"la femme qui habite ici\"。\"que\" は直接目的語の代わりです：\"le film que nous regardons\"。\"que\" は母音の前で \"qu'\" になります：\"le livre qu'il lit\"。ただし \"qui\" は決してエリジオンしません。よくある間違い：主語に \"que\" を使うこと。'l'homme que parle' ではなく \"l'homme qui parle\" と言います。ヒント：複合時制では、過去分詞は \"que\" が導く目的語に一致します：\"les fleurs que j'ai achetées\"。例：\"l'homme qui parle\", \"le livre que je lis\", \"la femme qui habite ici\"。"
  },
  "rel-ou": {
   "t": "où:場所・時",
-  "x": "\"où\"は、場所や時を節につなぎます。\"la maison où elle habite\"、\"le jour où nous sommes partis\"。場所にも時にも使えます。例:\"la ville où j'habite\"、\"le jour où\"。"
+  "x": "\"où\" は場所や時を節に結びつけます：\"la maison où elle habite\", \"le jour où nous sommes partis\"。場所にも時にも使えるので、名詞の後の'〜とき'に別の語は要りません。疑問詞'どこ?'にもなります：\"où vas-tu ?\"。よくある間違い：時を表す名詞の後に \"quand\" を使うこと。'le jour quand nous sommes partis' ではなく \"le jour où nous sommes partis\" と言います。ヒント：\"où\" にはグラーヴアクセントが付きます。アクセントのない \"ou\" は'または'の意味です。例：\"la ville où j'habite\", \"le jour où\", \"la maison où elle habite\"。"
  },
  "il-faut": {
   "t": "il faut",
-  "x": "\"il faut\" + 不定詞は「〜しなければならない」の意味です。\"il faut partir\"。\"il faut\" + 名詞は「〜が必要だ」の意味です。\"il faut du temps\"。否定の\"il ne faut pas\"は「〜してはいけない」です。非人称動詞なので\"il\"だけを使います。例:\"il faut travailler\"、\"il faut du temps\"。"
+  "x": "\"il faut\" + 不定詞は'〜しなければならない'の意味です：\"il faut partir\"。\"il faut\" + 名詞は'〜が必要だ'の意味です：\"il faut du temps\"。否定の \"il ne faut pas\" は'〜してはいけない'で、'〜しなくてよい'ではありません。非人称動詞なので主語は \"il\" だけです。よくある間違い：他の主語を付けること。'nous faut partir' ではなく \"il faut partir\" と言います。ヒント：誰が必要とするかは間接目的語の代名詞で示します：\"il nous faut du temps\" は'私たちには時間が必要だ'。'〜しなくてもよい'は \"il n'est pas nécessaire de\" を使います。例：\"il faut travailler\", \"il faut du temps\", \"il ne faut pas fumer\"。"
  },
  "neg-jamais-plus-rien": {
   "t": "jamais, plus, rien, personne",
-  "x": "\"pas\"の代わりに使います。\"ne … jamais\"(決して〜ない)、\"ne … plus\"(もう〜ない)、\"ne … rien\"(何も〜ない)、\"ne … personne\"(だれも〜ない)。\"rien\"と\"personne\"は主語にもなれます。\"personne ne vient\"。例:\"je ne mange jamais\"、\"il ne travaille plus\"、\"nous ne voyons personne\"。"
+  "x": "これらは \"pas\" の代わりに使います：\"ne … jamais\"(決して〜ない)、\"ne … plus\"(もう〜ない)、\"ne … rien\"(何も〜ない)、\"ne … personne\"(誰も〜ない)。\"rien\" と \"personne\" は主語にもなれます：\"personne ne vient\"。複合過去では、\"jamais\", \"plus\", \"rien\" は助動詞と過去分詞の間に入ります(\"il n'a rien dit\")が、\"personne\" は後に来ます(\"je n'ai vu personne\")。よくある間違い：\"pas\" を足すこと。'je ne mange jamais pas' ではなく \"je ne mange jamais\" と言います。ヒント：話し言葉では \"ne\" がよく落ちます。例：\"je ne mange jamais\", \"il ne travaille plus\", \"nous ne voyons personne\"。"
  },
  "quantite-de": {
   "t": "量 + de",
-  "x": "量を表す語のあとは冠詞なしで\"de\"を使います。\"beaucoup de travail\"、\"un peu de sucre\"、\"assez de temps\"、\"trop de monde\"、\"peu de gens\"、\"une bouteille d'eau\"。例:\"beaucoup de travail\"、\"un peu de sucre\"、\"trop de monde\"。"
+  "x": "量を表す語の後は冠詞なしで \"de\" を使います：\"beaucoup de travail\", \"un peu de sucre\", \"assez de temps\", \"trop de monde\", \"peu de gens\", \"une bouteille d'eau\"。対比：量の語がなければ部分冠詞で \"du pain\" ですが、量の語があれば \"beaucoup de pain\" と言います。よくある間違い：冠詞を残すこと。'beaucoup du travail' ではなく \"beaucoup de travail\" と言います。ヒント：母音の前で \"de\" は \"d'\" になります：\"beaucoup d'amis\"。例：\"beaucoup de travail\", \"un peu de sucre\", \"trop de monde\"。"
  },
  "c-est-il-est": {
   "t": "c'est?il est?",
-  "x": "形容詞や職業だけが続くときは\"il est\"・\"elle est\"を使います。\"il est médecin\"、\"elle est gentille\"。冠詞や所有形容詞が付くときは\"c'est\"を使います。\"c'est un médecin\"、\"c'est mon frère\"。例:\"c'est un médecin\"、\"il est médecin\"、\"elle est gentille\"。"
+  "x": "形容詞や職業だけが続くときは \"il est\" / \"elle est\" を使います：\"il est médecin\", \"elle est gentille\"。冠詞や所有形容詞があるときは \"c'est\" を使います：\"c'est un médecin\", \"c'est mon frère\"。\"c'est\" は名前や強勢形の代名詞も導きます：\"c'est Paul\", \"c'est moi\"。よくある間違い：冠詞の前で \"il est\" を使うこと。'il est un médecin' ではなく \"c'est un médecin\" と言います。ヒント：一般的な事柄や今話題に出たことを指すときは、\"c'est\" + 形容詞で形容詞は男性形のままです：\"c'est facile\"。例：\"c'est un médecin\", \"il est médecin\", \"elle est gentille\"。"
  },
  "q-inversion": {
   "t": "倒置",
-  "x": "丁寧な言い方では、動詞が主語代名詞の前に来て、ハイフンでつながります。\"parlez-vous ?\"、\"où vas-tu ?\"、\"que font-ils ?\"。動詞が母音で終わるときは\"-t-\"を入れます。\"aime-t-il ?\"。例:\"parlez-vous\"、\"où vas-tu\"、\"que font-ils\"。"
+  "x": "丁寧な表現(主に書き言葉や改まった話し言葉)では、動詞を主語代名詞の前に出し、ハイフンでつなぎます：\"parlez-vous ?\", \"où vas-tu ?\", \"que font-ils ?\"。動詞が母音で終わるときは \"-t-\" を入れます：\"aime-t-il ?\"。日常会話では \"est-ce que\" か上昇イントネーションが好まれます：\"tu parles français ?\"。よくある間違い：名詞の主語を倒置すること。'parle Marie ?' ではなく \"Marie parle-t-elle ?\" と言います。ヒント：名詞は先頭に残し、動詞の後に代名詞を加えます。例：\"parlez-vous\", \"où vas-tu\", \"que font-ils\"。"
  },
  "q-qui-que-quoi": {
   "t": "だれ・何",
-  "x": "\"qui\"は人について、\"que\"と\"qu'est-ce que\"はものについて尋ねます。\"qu'est-ce que tu fais ?\"。前置詞のあとは、人なら\"qui\"、ものなら\"quoi\"です。\"avec qui ?\"、\"de quoi parles-tu ?\"。例:\"qui est-ce ?\"、\"qu'est-ce que tu fais ?\"、\"de quoi parles-tu ?\"。"
+  "x": "\"qui\" は人について、\"que\" と \"qu'est-ce que\" は物についてたずねます：\"qu'est-ce que tu fais ?\"。前置詞の後では、人には \"qui\"、物には \"quoi\" を使います：\"avec qui ?\", \"de quoi parles-tu ?\"。\"que\" は倒置が必要です(\"que fais-tu ?\")が、\"qu'est-ce que\" は通常の語順のままです。よくある間違い：前置詞の後に \"que\" を使うこと。'de que parles-tu ?' ではなく \"de quoi parles-tu ?\" と言います。ヒント：\"quoi\" だけを文末に置くのはくだけた言い方です：\"tu fais quoi ?\"。例：\"qui est-ce ?\", \"qu'est-ce que tu fais ?\", \"de quoi parles-tu ?\"。"
  },
  "adj-irreguliers": {
   "t": "beau, nouveau, vieux",
-  "x": "この3つは、母音で始まる男性名詞の前で特別な形になります。\"beau\"は\"bel\"、\"nouveau\"は\"nouvel\"、\"vieux\"は\"vieil\"。女性形は\"belle\"、\"nouvelle\"、\"vieille\"。複数形は\"beaux\"、\"nouveaux\"、\"vieux\"です。例:\"un bel homme\"、\"une nouvelle voiture\"、\"un vieil ami\"。"
+  "x": "この3語は、母音で始まる男性単数名詞の前で特別な形になります：\"beau\" は \"bel\"、\"nouveau\" は \"nouvel\"、\"vieux\" は \"vieil\"。女性形は \"belle\", \"nouvelle\", \"vieille\"。複数形は \"beaux\", \"nouveaux\", \"vieux\"。子音の前では通常の男性形のままです：\"un beau garçon\"。よくある間違い：母音の前で \"beau\" を使うこと。'un beau homme' ではなく \"un bel homme\" と言います。ヒント：3語とも普通は名詞の前に置きます。\"un vieil ami\" のように。例：\"un bel homme\", \"une nouvelle voiture\", \"un vieil ami\"。"
  },
  "connecteurs-temps": {
   "t": "まず、次に、最後に",
-  "x": "\"d'abord\"(まず)、\"ensuite\"や\"puis\"(次に)、\"après\"(そのあと)、\"enfin\"(最後に)で、行動を順番に並べます。\"d'abord je mange, puis je pars, enfin j'arrive\"。例:\"d'abord\"、\"ensuite\"、\"puis\"、\"enfin\"。"
+  "x": "順序を表す語で行為を順番に並べます：\"d'abord\"(まず)、\"ensuite\" または \"puis\"(次に)、\"après\"(その後)、\"enfin\"(最後に)。\"d'abord je mange, puis je pars, enfin j'arrive\"。\"ensuite\" と \"puis\" は意味が近く、短い連続では \"puis\" が軽く、長い手順には \"ensuite\" が合います。よくある間違い：'それから'に 'alors' を使うこと。\"alors\" は'だから'の意味なので、'alors je pars' ではなく \"puis je pars\" と言います。ヒント：話し言葉では \"et puis\" がとてもよく使われます。例：\"d'abord\", \"ensuite\", \"puis\", \"enfin\"。"
  },
  "si-present-futur": {
   "t": "si + 現在形、未来形",
-  "x": "実現しうる可能性には、条件に\"si\" + 現在形、結果に未来形(または命令形)を使います。\"si tu viens, je serai content\"、\"si vous avez le temps, appelez-moi\"。\"si\"のあとに未来形は置きません。\"il\"の前では\"s'il\"です。例:\"si tu viens, nous mangerons\"、\"s'il pleut, je resterai\"。"
+  "x": "実現可能性の高い仮定には、条件に \"si\" + 現在形、結果に未来形か命令形を使います：\"si tu viens, je serai content\", \"si vous avez le temps, appelez-moi\"。順序は逆でもかまいません：\"je resterai s'il pleut\"。\"il\" や \"ils\" の前で \"si\" は \"s'il\", \"s'ils\" になりますが、\"elle\" の前ではなりません。よくある間違い：\"si\" の後に未来形を置くこと。'si tu viendras, nous mangerons' ではなく \"si tu viens, nous mangerons\" と言います。例：\"si tu viens, nous mangerons\", \"s'il pleut, je resterai\"。"
  },
  "savoir-connaitre": {
   "t": "savoir?connaître?",
-  "x": "\"savoir\"は事実や技能に使います。\"je sais nager\"、\"je sais où il habite\"。\"connaître\"は人・場所・ものを知っている(面識がある)ときに使います。\"je connais Marie\"、\"je connais cette ville\"。例:\"je sais nager\"、\"je connais Paris\"。"
+  "x": "\"savoir\" は事実、情報、習得した技能に使います：\"je sais nager\", \"je sais où il habite\"。\"connaître\" は、会った人や訪れた場所、見知った物に'なじみがある'ことを表します：\"je connais Marie\", \"je connais cette ville\"。節や不定詞の前では \"savoir\"、名詞の前では \"connaître\" を使います。よくある間違い：人に \"savoir\" を使うこと。'je sais Marie' ではなく \"je connais Marie\" と言います。ヒント：\"savoir\" + 不定詞は'〜のしかたを知っている'の意味です。例：\"je sais nager\", \"je connais Paris\"。"
  },
  "pres-irreguliers-2": {
   "t": "ほかの不規則動詞",
-  "x": "グループで覚えましょう。\"lire\"(\"nous lisons\")、\"dire\"(\"vous dites\")、\"écrire\"(\"ils écrivent\")、\"voir\"(\"nous voyons\")、\"boire\"(\"ils boivent\")。\"nous\"の形は半過去を作るときに役立ちます。例:\"nous lisons\"、\"vous dites\"、\"ils écrivent\"。"
+  "x": "これらはよく使う不規則動詞なので、まとめて覚えましょう：\"lire\"(\"nous lisons\")、\"dire\"(\"vous dites\")、\"écrire\"(\"ils écrivent\")、\"voir\"(\"nous voyons\")、\"boire\"(\"ils boivent\")。\"nous\" の形は半過去を作る助けになります：\"nous lisons\" から \"je lisais\"。よくある間違い：規則的な語尾を付けること。'vous disez' ではなく \"vous dites\" と言います。ヒント：\"boire\" は語幹が変わります。\"nous buvons\" ですが \"ils boivent\" です。例：\"nous lisons\", \"vous dites\", \"ils écrivent\"。"
  },
  "meteo-il": {
   "t": "天気",
-  "x": "\"il fait\" + 形容詞(\"il fait beau, froid, chaud\")を使い、雨や雪には動詞を使います(\"il pleut\"、\"il neige\")。主語の\"il\"には意味がなく、形は変わりません。疑問は\"quel temps fait-il ?\"。例:\"il fait beau\"、\"il pleut\"、\"il neige\"。"
+  "x": "状態には \"il fait\" + 形容詞を使い(\"il fait beau, froid, chaud\")、雨や雪には動詞1語を使います(\"il pleut\", \"il neige\")。主語の \"il\" は形式的なもので変化せず、複数形はありません。\"quel temps fait-il ?\" とたずね、同じ動詞で答えます。よくある間違い：'晴れている'を \"être\" で言うこと。'il est beau' ではなく \"il fait beau\" と言います。ヒント：風や霧には \"il y a\" を使います：\"il y a du vent\"。例：\"il fait beau\", \"il pleut\", \"il neige\"。"
  },
  "profession-sans-article": {
   "t": "職業には冠詞なし",
-  "x": "\"être\"のあとでは、職業・国籍・宗教に冠詞を付けません。\"il est médecin\"、\"elle est française\"。形容詞が付くときは、代わりに\"c'est un\"を使います。\"c'est un bon médecin\"。例:\"elle est infirmière\"、\"il est professeur\"。"
+  "x": "\"être\" の後では、職業・国籍・宗教は形容詞のように扱われ、冠詞を付けません：\"il est médecin\", \"elle est française\"。形容詞などの説明を加えたら \"c'est un\" に切り替えます：\"c'est un bon médecin\"。よくある間違い：英語のように冠詞を付けること。'il est un médecin' ではなく \"il est médecin\" と言います。ヒント：女性形は普通 -e を付けますが、職業によってはもっと変わります。\"elle est infirmière\" のように。例：\"elle est infirmière\", \"il est professeur\"。"
  },
  "subj-il-faut-que": {
   "t": "接続法:il faut que",
-  "x": "\"il faut que\"のあとは接続法を使います。規則動詞は、\"ils\"の現在形の語幹に\"-e, -es, -e, -ions, -iez, -ent\"を付けます。\"ils partent\"から\"que je parte\"になります。\"nous\"と\"vous\"の形は半過去に似ています。例:\"il faut que tu viennes\"、\"il faut que je parte\"。"
+  "x": "\"il faut que\" の後は接続法を使います。規則動詞は \"ils\" の現在形の語幹に \"-e, -es, -e, -ions, -iez, -ent\" を付けます：\"ils partent\" から \"que je parte\"。\"nous\" と \"vous\" の形は半過去に似ています：\"que nous partions\"。よくある間違い：\"que\" の後に直説法を使うこと。'il faut que tu viens' ではなく \"il faut que tu viennes\" と言います。ヒント：主語を示さないなら \"il faut\" + 不定詞で足ります：\"il faut partir\"。例：\"il faut que tu viennes\", \"il faut que je parte\"。"
  },
  "subj-vouloir-que": {
   "t": "vouloir que + 接続法",
-  "x": "主語が変わるとき、\"vouloir que\"、\"préférer que\"、\"aimer mieux que\"、\"demander que\"は接続法を取ります。\"je veux que tu viennes\"。主語が同じなら不定詞を使います。\"je veux venir\"。例:\"je veux que tu viennes\"、\"elle veut que nous partions\"。"
+  "x": "主語が変わるとき、\"vouloir que\", \"préférer que\", \"aimer mieux que\", \"demander que\" は接続法を取ります：\"je veux que tu viennes\"。主語が同じなら \"que\" なしで不定詞を使います。よくある間違い：主語を繰り返すこと。'je veux que je vienne' ではなく \"je veux venir\" と言います。ヒント：\"espérer que\" は例外で、直説法を取ります：\"j'espère que tu viendras\"。例：\"je veux que tu viennes\", \"je veux venir\", \"elle veut que nous partions\"。"
  },
  "subj-irreguliers": {
   "t": "不規則な接続法",
-  "x": "丸ごと覚えましょう。\"être\"(\"que je sois\")、\"avoir\"(\"que j'aie, qu'il ait\")、\"aller\"(\"que j'aille\")、\"faire\"(\"que je fasse\")、\"pouvoir\"(\"que je puisse\")、\"savoir\"(\"que je sache\")、\"vouloir\"(\"que je veuille\")。例:\"que je sois\"、\"qu'il ait\"、\"que nous allions\"、\"qu'ils fassent\"。"
+  "x": "これらの動詞は接続法の語幹が不規則なので、暗記しましょう：\"être\"(\"que je sois\")、\"avoir\"(\"que j'aie, qu'il ait\")、\"aller\"(\"que j'aille\")、\"faire\"(\"que je fasse\")、\"pouvoir\"(\"que je puisse\")、\"savoir\"(\"que je sache\")、\"vouloir\"(\"que je veuille\")。\"être\" と \"avoir\" は語尾も不規則です。よくある間違い：現在形を使うこと。'il faut que je suis à l'heure' ではなく \"il faut que je sois à l'heure\" と言います。ヒント：\"nous\" と \"vous\" は半過去に似た形が多いです：\"que nous allions\"。例：\"que je sois\", \"qu'il ait\", \"que nous allions\", \"qu'ils fassent\"。"
  },
  "subj-emotions": {
   "t": "感情 + 接続法",
-  "x": "感情を表す表現(\"être content que\"、\"être triste que\"、\"regretter que\"、\"avoir peur que\"、\"être surpris que\")のあとは、主語が変わるとき接続法を使います。例:\"je suis content que tu sois là\"、\"elle regrette que nous partions\"。"
+  "x": "感情を表す表現(\"être content que\", \"être triste que\", \"regretter que\", \"avoir peur que\", \"être surpris que\")の後では、主語が変わるときに接続法を使います。主語が同じなら \"de\" + 不定詞です：\"je suis content de partir\"。よくある間違い：感情の後に直説法を使うこと。'je suis content que tu es là' ではなく \"je suis content que tu sois là\" と言います。ヒント：\"être heureux que\" や \"être désolé que\" も同じです。例：\"je suis content que tu sois là\", \"elle regrette que nous partions\"。"
  },
  "subj-vs-indic": {
   "t": "直説法?接続法?",
-  "x": "確信には直説法を使います。\"je pense que\"、\"je sais que\"、\"il est sûr que\"。疑い・否定・意志には接続法を使います。\"je ne pense pas que\"、\"je doute que\"、\"il faut que\"。疑問文の\"Penser que\"はどちらも取れます。例:\"je pense qu'il a raison\"、\"je ne pense pas qu'il ait raison\"。"
+  "x": "確信には直説法を使います：\"je pense que\", \"je sais que\", \"il est sûr que\"。疑い、否定、意志には接続法を使います：\"je ne pense pas que\", \"je doute que\", \"il faut que\"。疑問文の \"Penser que\" はどちらも取れ、接続法のほうが疑いが強くなります。よくある間違い：肯定の意見の後に接続法を使うこと。'je pense qu'il ait raison' ではなく \"je pense qu'il a raison\" と言います。ヒント：\"il est probable que\" は直説法ですが、\"il est possible que\" は接続法です。例：\"je pense qu'il a raison\", \"je ne pense pas qu'il ait raison\"。"
  },
  "subj-conjonctions": {
   "t": "接続詞 + 接続法",
-  "x": "いつも接続法を取る接続詞があります。\"pour que\"(〜するために)、\"avant que\"(〜する前に)、\"bien que\"(〜だけれども)、\"à condition que\"(〜という条件で)、\"jusqu'à ce que\"(〜まで)。\"après que\"は直説法を取ります。例:\"pour que tu comprennes\"、\"avant que tu partes\"、\"bien qu'il soit fatigué\"。"
+  "x": "いつも接続法を取る接続詞があります：\"pour que\"(〜するように)、\"avant que\"(〜する前に)、\"bien que\"(〜だけれども)、\"à condition que\"(〜という条件で)、\"jusqu'à ce que\"(〜まで)。\"après que\" は直説法です：\"après que tu es parti\"。よくある間違い：\"avant que\" の後に直説法を使うこと。'avant que tu pars' ではなく \"avant que tu partes\" と言います。ヒント：主語が同じなら \"pour\" や \"avant de\" + 不定詞を使います：\"avant de partir\"。例：\"pour que tu comprennes\", \"avant que tu partes\", \"bien qu'il soit fatigué\"。"
  },
  "si-imparfait-cond": {
   "t": "si + 半過去、条件法",
-  "x": "想像上の、またはありそうにない状況には、\"si\" + 半過去、結果に条件法を使います。\"si j'étais riche, je voyagerais\"。\"si\"のあとに条件法は使いません。例:\"si j'avais de l'argent\"、\"j'achèterais une maison\"。"
+  "x": "想像上の、またはありそうにない状況には、\"si\" + 半過去、結果に条件法を使います：\"si j'étais riche, je voyagerais\"。条件法は未来形の語幹に半過去の語尾(-ais, -ais, -ait, -ions, -iez, -aient)を付けたものです。\"si\" の後に条件法を使ってはいけません。よくある間違い：条件法を重ねること。'si j'aurais de l'argent' ではなく \"si j'avais de l'argent, j'achèterais\" と言います。ヒント：\"il\" の前で \"si\" は \"s'il\" になります：\"s'il faisait beau, nous sortirions\"。例：\"si j'avais de l'argent\", \"j'achèterais une maison\"。"
  },
  "cond-usage": {
   "t": "条件法:助言と願い",
-  "x": "\"conditionnel\"(条件法)は、助言(\"tu devrais\")、願い(\"j'aimerais\")、丁寧な提案(\"on pourrait\")に使います。\"devoir\"、\"pouvoir\"、\"vouloir\"とともに非常によく使われます。例:\"tu devrais dormir\"、\"nous aimerions voyager\"。"
+  "x": "\"conditionnel\" は助言(\"tu devrais\")、願望(\"j'aimerais\")、丁寧な提案(\"on pourrait\")を表します。\"devoir\", \"pouvoir\", \"vouloir\" とともにとてもよく使われます。現在形より和らいだ言い方なので、より丁寧に聞こえます。よくある間違い：現在形で注文すると、ぶっきらぼうに聞こえます。'je veux un café' ではなく \"je voudrais un café\" と言います。ヒント：\"tu devrais\", \"nous aimerions\" のように、未来形の語幹に半過去の語尾を付けて作ります。例：\"tu devrais dormir\", \"nous aimerions voyager\"。"
  },
  "cond-passe-regret": {
   "t": "過去への後悔",
-  "x": "実現しなかったことには、\"si\" + 大過去、結果に条件法過去を使います。\"si tu avais étudié, tu aurais réussi\"。条件法過去は、条件法の\"avoir\"か\"être\" + 過去分詞です。例:\"si j'avais su\"、\"je serais venu\"。"
+  "x": "実現しなかったことには、\"si\" + 大過去、結果に条件法過去を使います：\"si tu avais étudié, tu aurais réussi\"。条件法過去は、条件法の \"avoir\" か \"être\" + 過去分詞で、過去についての後悔や非難を表します。よくある間違い：\"si\" の後に条件法を使うこと。'si tu aurais étudié' ではなく \"si tu avais étudié\" と言います。ヒント：\"être\" を取る動詞では、過去分詞が一致します：\"elle serait venue\"。例：\"si j'avais su\", \"je serais venu\"。"
  },
  "plus-que-parfait-forme": {
   "t": "大過去:作り方",
-  "x": "\"imparfait\"(半過去)の助動詞 + 過去分詞です。\"j'avais mangé\"、\"elle était partie\"、\"nous nous étions levés\"。\"avoir\"か\"être\"かの選び方と一致の規則は、複合過去と同じです。例:\"j'avais fini\"、\"nous étions partis\"、\"elle avait mangé\"。"
+  "x": "\"plus-que-parfait\"(大過去)は、\"avoir\" か \"être\" の \"imparfait\" + 過去分詞です：\"j'avais mangé\", \"elle était partie\", \"nous nous étions levés\"。\"avoir\" と \"être\" の選び方や一致の規則は \"passé composé\" と同じです。よくある間違い：現在形の助動詞を使うこと。'終えていた'の意味なら、'j'ai fini' ではなく \"j'avais fini\" と言います。否定では \"ne\" と \"pas\" が助動詞を挟みます：\"il n'avait pas dormi\"。例：\"j'avais fini\", \"nous étions partis\", \"elle avait mangé\"。"
  },
  "plus-que-parfait-usage": {
   "t": "大過去:使い方",
-  "x": "別の過去の行動や、過去のある時点より前に起きた行動には\"plus-que-parfait\"(大過去)を使います。\"quand je suis arrivé, il était déjà parti\"。原因を説明することも多いです。\"il était fatigué, il n'avait pas dormi\"。例:\"le film avait déjà commencé\"、\"il n'avait pas dormi\"。"
+  "x": "\"plus-que-parfait\" は、別の過去の行為や過去のある時点より前に起きた行為に使います：\"quand je suis arrivé, il était déjà parti\"。原因の説明にもよく使われます：\"il était fatigué, il n'avait pas dormi\"。\"passé composé\" は主な出来事を順に語り、\"plus-que-parfait\" はさかのぼります。よくある間違い：先に起きた行為に \"imparfait\" を使うこと。'もう食べていた'は、'il mangeait déjà' ではなく \"il avait déjà mangé\" と言います。\"déjà\" が目印になることがよくあります。例：\"le film avait déjà commencé\", \"il n'avait pas dormi\"。"
  },
  "di-present": {
   "t": "間接話法(現在)",
-  "x": "\"dire que\"、\"répondre que\"、\"expliquer que\"が現在形のときは、伝える内容の時制は変わりません。変わるのは代名詞や\"mon\"のような語だけです。\"« j'ai faim »\"は\"il dit qu'il a faim\"になります。例:\"il dit qu'il est fatigué\"、\"elle répond qu'elle ne sait pas\"。"
+  "x": "現在形の \"dire que\", \"répondre que\", \"expliquer que\" の後では、伝達される節の時制は変わらず、代名詞と \"mon\" のような語だけが変わります：\"« j'ai faim »\" から \"il dit qu'il a faim\"。直接話法は話し手の言葉をそのまま使い、間接話法はそれを調整します。よくある間違い：英語の 'that' のように \"que\" を落とすこと。'il dit il est fatigué' ではなく \"il dit qu'il est fatigué\" と言います。\"que\" は母音の前で \"qu'\" になり、\"mon\" は \"son\" になります：\"elle dit que son frère arrive\"。例：\"il dit qu'il est fatigué\", \"elle répond qu'elle ne sait pas\"。"
  },
  "di-questions": {
   "t": "間接疑問文",
-  "x": "はい・いいえの疑問文には\"si\"を使います。\"il demande si tu viens\"。疑問詞はそのままです。\"où, quand, comment, pourquoi\"。\"Qu'est-ce que\"は\"ce que\"、\"qu'est-ce qui\"は\"ce qui\"になります。語順は平叙文と同じです。例:\"il demande si je viens\"、\"elle demande où j'habite\"。"
+  "x": "はい・いいえで答える疑問文は \"si\" を使います：\"il demande si tu viens\"。疑問詞はそのままです：\"où, quand, comment, pourquoi\"。\"Qu'est-ce que\" は \"ce que\"、\"qu'est-ce qui\" は \"ce qui\" になります。語順は平叙文と同じで、倒置も \"est-ce que\" もありません。よくある間違い：疑問文の語順のままにすること。'il demande où habites-tu' ではなく \"il demande où j'habite\" と言います。\"si\" が \"s'\" になるのは \"il\" や \"ils\" の前だけです：\"elle demande s'il vient\"。例：\"il demande si je viens\", \"elle demande où j'habite\"。"
  },
  "di-passe": {
   "t": "間接話法(過去)",
-  "x": "\"a dit que\"のあとは時制が一つ過去にずれます。現在は\"imparfait\"(半過去)、未来は\"conditionnel\"(条件法)、複合過去は\"plus-que-parfait\"(大過去)になります。時を表す語も変わります。\"demain\"は\"le lendemain\"になります。例:\"il a dit qu'il était fatigué\"、\"elle a répondu qu'elle viendrait\"。"
+  "x": "\"a dit que\" の後では時制が一つ過去にずれます。現在は \"imparfait\"、未来は \"conditionnel\"、複合過去は \"plus-que-parfait\" になります。時を表す語も変わります：\"demain\" は \"le lendemain\"、\"hier\" は \"la veille\"。よくある間違い：元の時制のままにすること。'il a dit qu'il viendra' ではなく \"il a dit qu'il viendrait\" と言います。場所を表す語も変わります：\"ici\" は \"là\"、\"aujourd'hui\" は \"ce jour-là\" になります。例：\"il a dit qu'il était fatigué\", \"elle a répondu qu'elle viendrait\"。"
  },
  "gerondif-formation": {
   "t": "ジェロンディフ:作り方",
-  "x": "現在形の\"nous\"の形から\"-ons\"を取り、\"-ant\"を付けて、前に\"en\"を置きます。\"nous travaillons\"から\"en travaillant\"になります。例外:\"être\"は\"en étant\"、\"avoir\"は\"en ayant\"、\"savoir\"は\"en sachant\"です。例:\"en travaillant\"、\"en lisant\"、\"en finissant\"。"
+  "x": "現在形の \"nous\" の形から \"-ons\" を取り、\"-ant\" を付け、前に \"en\" を置きます：\"nous travaillons\" から \"en travaillant\"。例外：\"être\" は \"en étant\"、\"avoir\" は \"en ayant\"、\"savoir\" は \"en sachant\"。よくある間違い：英語の 'by' のように \"en\" の後に不定詞を使うこと。'en tomber' ではなく \"en tombant\" と言います。ジェロンディフは性数で変化せず、再帰代名詞は残ります：\"en se levant\"。例：\"en travaillant\", \"en lisant\", \"en finissant\"。"
  },
  "gerondif-usage": {
   "t": "ジェロンディフ:使い方",
-  "x": "\"gérondif\"(ジェロンディフ)は、2つの行動が同時に起きること(\"il chante en travaillant\")、方法(\"on apprend en lisant\")、条件(\"en tournant à gauche, vous verrez la poste\")を表します。2つの動詞の主語は同じです。例:\"on apprend en lisant\"、\"il s'est blessé en jouant\"。"
+  "x": "\"gérondif\" は、2つの行為が同時に起こること(\"il chante en travaillant\")、やり方(\"on apprend en lisant\")、条件(\"en tournant à gauche, vous verrez la poste\")を表します。2つの動詞の主語は同じです。よくある間違い：\"en\" の後に不定詞を置くこと。'il chante en travailler' ではなく \"il chante en travaillant\" と言います。2つの行為が重なることを強めるには \"tout\" を加えます：\"tout en marchant, il téléphone\"。例：\"on apprend en lisant\", \"il s'est blessé en jouant\"。"
  },
  "rel-dont": {
   "t": "dont:〜の",
-  "x": "\"dont\"は\"de\" + 名詞の代わりです。\"je parle de ce livre\"は\"le livre dont je parle\"になります。「〜の」の意味にもなります。\"la fille dont le père est médecin\"。\"avoir besoin de\"のあとにも使います。\"ce dont j'ai besoin\"。例:\"le livre dont je parle\"、\"la fille dont le père est médecin\"。"
+  "x": "\"dont\" は \"de\" + 名詞の代わりをします：\"je parle de ce livre\" から \"le livre dont je parle\"。'その〜の'の意味にもなります：\"la fille dont le père est médecin\"。\"avoir besoin de\" の後でも使います：\"ce dont j'ai besoin\"。直接目的語の代わりをする \"que\" と比べましょう：\"le livre que je lis\"。よくある間違い：\"de\" を繰り返すこと。'le livre dont je parle de' ではなく \"le livre dont je parle\" と言います。\"dont\" の後は主語 + 動詞、'その〜の'では冠詞付きの名詞が来ます。例：\"le livre dont je parle\", \"la fille dont le père est médecin\"。"
  },
  "rel-ce-qui-ce-que": {
   "t": "ce qui, ce que, ce dont",
-  "x": "前に名詞がないときは、\"ce qui\"(主語)、\"ce que\"(目的語)、\"ce dont\"(\"de\"を伴うとき)を使います。\"ce qui se passe\"、\"ce que tu veux\"、\"ce dont j'ai besoin\"。例:\"ce que tu veux\"、\"ce qui se passe\"、\"ce dont j'ai besoin\"。"
+  "x": "前に名詞がないときは、\"ce qui\"(主語)、\"ce que\"(目的語)、\"ce dont\"(\"de\" を伴う)を使います：\"ce qui se passe\", \"ce que tu veux\", \"ce dont j'ai besoin\"。前に名詞があれば、\"qui\", \"que\", \"dont\" だけを使います：\"le livre que tu veux\"。よくある間違い：主語と目的語を混同すること。'ce qui tu dis' ではなく \"ce que tu dis\" と言います。選ぶには後ろを見ます。すぐ後に動詞が来れば \"ce qui\"、主語が来れば \"ce que\" です。例：\"ce que tu veux\", \"ce qui se passe\", \"ce dont j'ai besoin\"。"
  },
  "pronoms-ordre": {
   "t": "代名詞が2つ並ぶとき",
-  "x": "動詞の前の順番は、\"me, te, nous, vous\" + \"le, la, les\" + \"lui, leur\" + \"y\" + \"en\"です。\"me le\"、\"te la\"、\"nous les\"ですが、\"le lui\"、\"les leur\"となります。\"je le lui donne\"。例:\"je le lui donne\"、\"elle me les envoie\"。"
+  "x": "動詞の前の順序は、\"me, te, nous, vous\" + \"le, la, les\" + \"lui, leur\" + \"y\" + \"en\" です。\"me le\", \"te la\", \"nous les\" ですが、\"le lui\", \"les leur\" となります：\"je le lui donne\"。よくある間違い：\"lui\" を \"le\" の前に置くこと。'je lui le donne' ではなく \"je le lui donne\" と言います。複合時制では、両方の代名詞が助動詞の前に来ます：\"je le lui ai donné\"。否定では \"ne\" が先頭、\"pas\" は動詞の後です：\"je ne le lui donne pas\"。例：\"je le lui donne\", \"elle me les envoie\"。"
  },
  "y-en-ensemble": {
   "t": "il y en a",
-  "x": "\"y\"と\"en\"が両方あるときは、\"y\"が先です。\"il y en a\"、\"il n'y en a plus\"。\"en\"は数量を保ちます。\"il y en a trois\"。例:\"il y en a\"、\"nous y en avons\"。"
+  "x": "\"y\" と \"en\" が両方あるときは \"y\" が先です：\"il y en a\", \"il n'y en a plus\"。\"en\" は数量を保ちます：\"il y en a trois\"。ここで \"y\" は \"il y a\" の'そこに'にあたり、\"en\" は数えられる物の代わりなので、'それが3つある'は \"il y en a trois\" です。よくある間違い：順序を逆にすること。'il y a en' ではなく \"il y en a\" と言います。数がある場合、数は動詞の後に残ります：\"il y en a deux\"。例：\"il y en a\", \"nous y en avons\"。"
  },
  "imperatif-ordre-pronoms": {
   "t": "命令:代名詞の順序",
-  "x": "肯定では、動詞 + 直接目的語(\"le, la, les\") + 間接目的語(\"moi, lui, nous, leur\") + \"y\" / \"en\"の順です。\"donne-le-moi\"、\"dis-le-lui\"。\"en\"の前では\"moi\"は\"m'\"になります。\"donne-m'en\"。否定は通常の語順です。\"ne me le donne pas\"。例:\"donne-le-moi\"、\"dis-le-lui\"、\"donne-m'en\"。"
+  "x": "肯定命令：動詞 + 直接目的語(\"le, la, les\") + 間接目的語(\"moi, lui, nous, leur\") + \"y\" / \"en\"：\"donne-le-moi\", \"dis-le-lui\"。\"en\" の前で \"moi\" は \"m'\" になります：\"donne-m'en\"。否定は通常の語順です：\"ne me le donne pas\"。よくある間違い：肯定命令の後に \"me\" を使うこと。'donne-me-le' ではなく \"donne-le-moi\" と言います。動詞の後の要素はすべてハイフンでつなぎますが、否定ではハイフンがなく \"me\" と \"te\" を使います。例：\"donne-le-moi\", \"dis-le-lui\", \"donne-m'en\"。"
  },
  "pronoms-possessifs": {
   "t": "所有代名詞",
-  "x": "所有形容詞 + 名詞の代わりになり、名詞に一致します。\"le mien, la mienne, les miens, les miennes\"、\"le tien\"、\"le sien\"、\"le nôtre\"、\"le vôtre\"、\"le leur\"。\"Où est ma clé ? — Voici la mienne.\"(私の鍵はどこ?— これが私のです。)例:\"le mien\"、\"la tienne\"、\"les nôtres\"。"
+  "x": "所有形容詞 + 名詞の代わりをし、名詞に一致します：\"le mien, la mienne, les miens, les miennes\"、\"le tien\"、\"le sien\"、\"le nôtre\"、\"le vôtre\"、\"le leur\"。\"Où est ma clé ? — Voici la mienne.\" \"mon, ma, mes\" と違い、名詞の前には決して置きません。よくある間違い：冠詞を落とすこと。'c'est mienne' ではなく \"c'est la mienne\" と言います。\"à\" や \"de\" とは冠詞が縮約します：\"je pense au tien\", \"je parle du mien\"。例：\"le mien\", \"la tienne\", \"les nôtres\"。"
  },
  "pronoms-demonstratifs": {
   "t": "celui, celle, ceux, celles",
-  "x": "「〜のもの」にあたり、\"de\"、\"qui\"、\"que\"、\"-ci / -là\"が続きます。\"celui de gauche\"、\"celle qui est ici\"、\"ceux de Marc\"、\"celles-là\"。例:\"celui de gauche\"、\"celle qui est ici\"、\"ceux de Marc\"。"
+  "x": "'〜のもの'にあたり、\"de\", \"qui\", \"que\", \"-ci / -là\" が続きます：\"celui de gauche\", \"celle qui est ici\", \"ceux de Marc\", \"celles-là\"。代わりをする名詞に一致します。\"celui\" は男性単数、\"celle\" は女性単数、\"ceux\" と \"celles\" は複数です。よくある間違い：単独で使うこと。'celle est ici' ではなく \"celle qui est ici\" と言います。\"-ci\" と \"-là\" が付くと'これ''あれ'の意味になります：\"celui-ci\", \"celui-là\"。例：\"celui de gauche\", \"celle qui est ici\", \"ceux de Marc\"。"
  },
  "pronoms-indefinis": {
   "t": "不定代名詞",
-  "x": "\"quelqu'un\"(だれか)、\"quelque chose\"(何か)、\"personne\"(だれも)、\"rien\"(何も)、\"chacun\"(それぞれ)、\"plusieurs\"(いくつか)。形容詞の前では\"de\"を使います。\"quelque chose de bon\"。例:\"quelqu'un\"、\"quelque chose de sucré\"、\"chacun\"。"
+  "x": "\"quelqu'un\"(誰か)、\"quelque chose\"(何か)、\"personne\"(誰も〜ない)、\"rien\"(何も〜ない)、\"chacun\"(それぞれ)、\"plusieurs\"(いくつか)。形容詞の前では \"de\" を使います：\"quelque chose de bon\"。\"personne\" と \"rien\" は動詞に \"ne\" が必要です：\"je ne vois personne\"。よくある間違い：\"de\" を落とすこと。'quelque chose bon' ではなく \"quelque chose de bon\" と言います。\"chacun\" は単数の動詞、\"plusieurs\" は複数の動詞を取ります。例：\"quelqu'un\", \"quelque chose de sucré\", \"chacun\"。"
  },
  "adj-indefinis": {
   "t": "chaque, plusieurs, quelques",
-  "x": "\"chaque\" + 単数名詞(それぞれの)、\"plusieurs\"と\"quelques\" + 複数名詞(いくつかの)。\"tout\"は一致します。\"tout le monde\"、\"toute la journée\"、\"tous les jours\"、\"toutes les semaines\"。例:\"chaque élève\"、\"plusieurs voitures\"、\"toute la journée\"。"
+  "x": "\"chaque\" + 単数名詞は'それぞれの'、\"plusieurs\" と \"quelques\" + 複数名詞は'いくつかの''少しの'の意味です。\"tout\" は名詞に一致します：\"tout le monde\", \"toute la journée\", \"tous les jours\", \"toutes les semaines\"。\"chaque\" には \"s\" が付かず複数形もなく、\"plusieurs\" は単数名詞とは使いません。よくある間違い：\"chaque\" を複数に使うこと。'chaques élèves' ではなく \"chaque élève\" と言います。ヒント：\"chaque\" は一つずつを強調し、\"tous les\" は全部まとめてを表します。例：\"chaque élève\", \"plusieurs voitures\", \"toute la journée\"。"
  },
  "pc-accord-cod": {
   "t": "avoir のときの過去分詞の一致",
-  "x": "\"avoir\"のときは、直接目的語が動詞の前にあるときだけ、過去分詞が一致します。\"j'ai acheté des fleurs\"ですが、\"les fleurs que j'ai achetées\"、\"je les ai vues\"となります。例:\"les fleurs que j'ai achetées\"、\"je les ai vues\"。"
+  "x": "\"avoir\" の場合、過去分詞は、直接目的語が動詞の前にあるときだけ、その性数に一致します：\"j'ai acheté des fleurs\" ですが \"les fleurs que j'ai achetées\", \"je les ai vues\"。目的語は普通 \"le, la, les\" の代名詞、\"que\"、または疑問詞です。目的語が動詞の後にあれば過去分詞は不変です。よくある間違い：後ろの目的語に一致させること。'j'ai achetées des fleurs' ではなく \"j'ai acheté des fleurs\" と言います。ヒント：動詞の後に'何を?'と問い、答えがすでに前にあれば一致させます。例：\"les fleurs que j'ai achetées\", \"je les ai vues\"。"
  },
  "passif-forme": {
   "t": "受動態",
-  "x": "\"être\"(必要な時制) + 主語に一致する過去分詞 + \"par\"です。\"la lettre est écrite par Paul\"、\"les maisons ont été détruites par le feu\"。能動文の目的語が主語になります。例:\"le roman est écrit par\"、\"la porte est ouverte par\"。"
+  "x": "受動態は、必要な時制の \"être\" + 過去分詞で、過去分詞は主語に一致します。行為者は \"par\" で導きます：\"la lettre est écrite par Paul\", \"les maisons ont été détruites par le feu\"。能動文の目的語が主語になり、\"être\" の時制は能動文の動詞の時制と合わせます。よくある間違い：過去分詞を不変のままにすること。'elle est invité' ではなく \"elle est invitée\" と言います。ヒント：行為者が不明か重要でないときは、\"par\" と行為者を省きます。例：\"le roman est écrit par\", \"la porte est ouverte par\"。"
  },
  "se-passif": {
   "t": "se による受動",
-  "x": "三人称の動詞に\"se\"を付けると、行為者なしの受動の意味になります。\"le vin se vend ici\"、\"ça ne se dit pas\"、\"cela se voit\"。会話や規則の説明でとてもよく使います。例:\"ça se dit\"、\"ce produit se vend partout\"。"
+  "x": "\"se\" を伴う三人称の動詞は、誰がするかを示さずに受動の意味を表せます：\"le vin se vend ici\", \"ça ne se dit pas\", \"cela se voit\"。主語は普通は物で、人ではなく、動詞はそれに一致します：\"ces livres se vendent bien\"。\"on\" が行為者である \"on vend du vin ici\" や、長い受動態 \"le vin est vendu ici\" と比べましょう。よくある間違い：行為する人に使うこと。'il se invite' ではなく \"il est invité\" と言います。ヒント：話し言葉、規則、説明書でとてもよく使われます。例：\"ça se dit\", \"ce produit se vend partout\"。"
  },
  "etre-en-train-de": {
   "t": "être en train de",
-  "x": "\"être en train de\" + 不定詞は、動作がまさに今進行中であることを強調します。\"je suis en train de lire\"。強調したいときの「〜しているところだ」にあたります。\"ne l'appelle pas, il est en train de dormir\"。例:\"je suis en train de manger\"、\"ils sont en train de partir\"。"
+  "x": "\"être en train de\" + 不定詞は、行為がまさに今進行中であることを強調します：\"je suis en train de lire\"。強調したいときの英語の '-ing' にあたります：\"ne l'appelle pas, il est en train de dormir\"。単純な現在形 \"je lis\" も正しく、長い形は強調を加えます。よくある間違い：習慣に使うこと。'je suis en train de lire tous les soirs' ではなく \"je lis tous les soirs\" と言います。ヒント：\"être\" は主語に応じて変わりますが、\"de\" は変わりません。例：\"je suis en train de manger\", \"ils sont en train de partir\"。"
  },
  "pc-avoir-transitif": {
   "t": "同じ動詞、2つの助動詞",
-  "x": "\"sortir, monter, descendre, passer, rentrer, retourner\"に直接目的語があるときは、助動詞は\"avoir\"です。\"j'ai sorti la voiture\"、\"elle a monté les escaliers\"。目的語がなければ\"être\"です。\"elle est sortie\"。例:\"il a sorti la valise\"、\"elle a monté les escaliers\"。"
+  "x": "\"sortir, monter, descendre, passer, rentrer, retourner\" に直接目的語があるときは、助動詞は \"avoir\" です：\"j'ai sorti la voiture\", \"elle a monté les escaliers\"。目的語がなければ \"être\" を使い、過去分詞は主語に一致します：\"elle est sortie\"。意味も変わり、\"avoir\" では'取り出す'、\"être\" では'出かける'です。よくある間違い：目的語の前でも \"être\" のままにすること。'je suis descendu la valise' ではなく \"j'ai descendu la valise\" と言います。ヒント：\"avoir\" では、過去分詞は動詞の前にある目的語にだけ一致します。例：\"il a sorti la valise\", \"elle a monté les escaliers\"。"
  },
  "futur-anterieur": {
   "t": "前未来",
-  "x": "単純未来の\"avoir\"か\"être\" + 過去分詞です。\"j'aurai fini\"、\"elle sera partie\"。別の未来の行動より前に完了している行動を表します。\"quand j'aurai fini, je t'appellerai\"。例:\"quand j'aurai fini\"、\"dès qu'elle sera arrivée\"。"
+  "x": "未来形の \"avoir\" か \"être\" + 過去分詞です：\"j'aurai fini\", \"elle sera partie\"。別の未来の行為や時点より前に完了する行為を表します：\"quand j'aurai fini, je t'appellerai\"。助動詞の選び方と過去分詞の一致は複合過去と同じです。よくある間違い：単純未来を2回使うこと。終えるのが先なら、'quand je finirai, je partirai' ではなく \"quand j'aurai fini, je partirai\" と言います。例：\"quand j'aurai fini\", \"dès qu'elle sera arrivée\"。"
  },
  "quand-futur": {
   "t": "quand + 未来形",
-  "x": "英語と違い、未来の行動なら\"quand\"、\"dès que\"、\"lorsque\"、\"aussitôt que\"のあとでも未来形を使います。\"dès qu'il arrivera, nous partirons\"。\"Si\"は例外で、未来形を取りません。例:\"quand je serai grand\"、\"dès qu'il arrivera\"。"
+  "x": "英語と違い、行為が未来のときは、\"quand\", \"dès que\", \"lorsque\", \"aussitôt que\" の後でも未来形を使います：\"dès qu'il arrivera, nous partirons\"。英語では 'when he arrives' ですが、フランス語では \"quand il arrivera\" です。\"Si\" は例外で、未来形を取らず現在形を使います：\"s'il vient, je partirai\"。よくある間違い：英語の現在形をまねること。未来の意味なら、'quand je suis grand' ではなく \"quand je serai grand\" と言います。ヒント：最初の行為が2番目より先に終わるなら、前未来を使います。例：\"quand je serai grand\", \"dès qu'il arrivera\"。"
  },
  "connecteurs-cause-consequence": {
   "t": "原因と結果",
-  "x": "\"car\"と\"parce que\"は理由を表します。\"comme\"と\"puisque\"は、既知の理由を文頭に置きます。\"comme il pleut, je reste\"。\"donc\"と\"alors\"は結果を表します。\"il pleut, donc je reste\"。例:\"donc\"、\"car\"、\"comme\"、\"puisque\"。"
+  "x": "\"car\" と \"parce que\" は理由を述べます。\"comme\" と \"puisque\" は、すでに知られている理由を文頭で示します：\"comme il pleut, je reste\"。\"donc\" と \"alors\" は結果を示します：\"il pleut, donc je reste\"。\"car\" は書き言葉的で文頭には置かず、\"parce que\" は \"pourquoi ?\" への答えになります。\"puisque\" は、聞き手がすでに知っている事実について'〜なのだから'の意味です。よくある間違い：\"car\" で文を始めること。'car il pleut, je reste' ではなく \"comme il pleut, je reste\" と言います。ヒント：\"donc\" は動詞の後にも置けます。例：\"donc\", \"car\", \"comme\", \"puisque\"。"
  },
  "connecteurs-opposition": {
   "t": "対比",
-  "x": "\"mais\"、\"pourtant\"、\"cependant\"は2つの考えを対立させます。\"alors que\"は2つの事実を比べます。\"elle aime le thé, alors que son mari préfère le café\"。\"malgré\" + 名詞は「〜にもかかわらず」です。\"malgré la pluie\"。例:\"pourtant\"、\"alors que\"、\"malgré la pluie\"。"
+  "x": "\"mais\", \"pourtant\", \"cependant\" は2つの考えを対立させ、\"pourtant\" が最も強く('yet')です。\"alors que\" は2つの事実を対比します：\"elle aime le thé, alors que son mari préfère le café\"。\"malgré\" + 名詞は'〜にもかかわらず'です：\"malgré la pluie\"。\"malgré\" の後は名詞で、節は来ません。よくある間違い：\"malgré\" の後に \"que\" を足すこと。'malgré qu'il pleut' ではなく \"malgré la pluie, il sort\" と言います。ヒント：\"alors que\" は時の'〜の間'も表せます。節には \"bien que\" + 接続法を使います。例：\"pourtant\", \"alors que\", \"malgré la pluie\"。"
  },
  "but-pour-afin-de": {
   "t": "目的",
-  "x": "主語が同じなら、\"pour\"か\"afin de\" + 不定詞を使います。\"je travaille pour gagner de l'argent\"。主語が違うなら、\"pour que\"か\"afin que\" + 接続法です。\"il parle lentement pour que nous comprenions\"。例:\"pour gagner de l'argent\"、\"afin de rentrer\"、\"pour que nous comprenions\"。"
+  "x": "主語が同じなら、\"pour\" か \"afin de\" + 不定詞です：\"je travaille pour gagner de l'argent\"。主語が違うなら、\"pour que\" か \"afin que\" + 接続法です：\"il parle lentement pour que nous comprenions\"。\"afin de\" のほうが改まった言い方です。よくある間違い：主語が違うのに不定詞を使うこと。'il parle pour nous comprendre' ではなく \"il parle pour que nous comprenions\" と言います。ヒント：否定の目的には \"pour ne pas\" か \"de peur de\" を使います。例：\"pour gagner de l'argent\", \"afin de rentrer\", \"pour que nous comprenions\"。"
  },
  "neg-ne-que-ni": {
   "t": "ne … que, ni … ni, aucun",
-  "x": "\"ne … que\"は「〜しかない」の意味です。\"je n'ai que dix euros\"。\"ne … ni … ni\"は「〜も〜もない」の意味です。\"elle ne mange ni viande ni poisson\"。\"ne … aucun\"は「ひとつも〜ない」の意味です。\"il n'a aucun ami\"。例:\"je n'ai que dix euros\"、\"ni viande ni poisson\"、\"aucun ami\"。"
+  "x": "\"ne … que\" は'〜しかない'の意味です：\"je n'ai que dix euros\"。\"ne … ni … ni\" は'〜も〜もない'の意味です：\"elle ne mange ni viande ni poisson\"。\"ne … aucun\" は'一つも〜ない'の意味です：\"il n'a aucun ami\"。\"ne … que\" は限定であって否定ではなく、\"que\" の後のものは存在します。よくある間違い：\"ni\" の後に \"pas\" や \"de\" を足すこと。'je n'ai pas ni frère' ではなく \"je n'ai ni frère ni sœur\" と言います。ヒント：\"ne … ni … ni\" の後では、\"un, une, des\" や \"du\" などの冠詞は普通なくなります。\"aucun\" は単数で一致します：\"aucune idée\"。例：\"je n'ai que dix euros\", \"ni viande ni poisson\", \"aucun ami\"。"
  },
  "neg-infinitif": {
   "t": "不定詞の否定",
-  "x": "否定の2つの部分は、不定詞の前にまとめて置きます。\"ne pas partir\"、\"ne plus fumer\"、\"ne jamais mentir\"。\"Il m'a demandé de ne pas fumer\"。例:\"ne pas fumer\"、\"ne plus travailler\"、\"ne jamais mentir\"。"
+  "x": "不定詞の前では、否定の2つの部分を並べて置きます：\"ne pas partir\", \"ne plus fumer\", \"ne jamais mentir\"。\"Il m'a demandé de ne pas fumer\"。活用した動詞では \"ne\" と \"pas\" が動詞を挟む(\"je ne fume pas\")ので、語順が違います。不定詞では、代名詞は否定の後に来ます：\"ne pas le faire\"。よくある間違い：否定を不定詞の前後に分けること。'je préfère partir pas' ではなく \"je préfère ne pas partir\" と言います。ヒント：指示、助言、掲示に使われます。\"ne pas toucher\" のように。例：\"ne pas fumer\", \"ne plus travailler\", \"ne jamais mentir\"。"
  },
  "q-lequel": {
   "t": "Lequel:どれ",
-  "x": "\"lequel\"は\"quel\" + 名詞の代わりで、一致します。\"lequel\"(男性単数)、\"laquelle\"(女性単数)、\"lesquels\"(男性複数)、\"lesquelles\"(女性複数)。\"Quel sac ? Lequel ?\"。\"à\"と\"de\"のあとは\"auquel\"、\"duquel\"です。例:\"lequel\"、\"laquelle\"、\"lesquels\"。"
+  "x": "\"lequel\" は \"quel\" + 名詞の代わりをし、それに一致します：\"lequel\"(男性単数)、\"laquelle\"(女性単数)、\"lesquels\"(男性複数)、\"lesquelles\"(女性複数)。\"Quel sac ? Lequel ?\" 'どれ'の意味で、単独で使い、後ろに名詞は来ません。\"à\" と \"de\" の後では縮約します：\"auquel\", \"duquel\", \"auxquels\", \"desquelles\"。女性単数は \"à laquelle\", \"de laquelle\" のままです。よくある間違い：\"quel\" だけを使うこと。物の中から選ぶなら、'quel est le tien ?' ではなく \"lequel est le tien ?\" と言います。ヒント：\"Parmi ces robes, laquelle préfères-tu ?\" 例：\"lequel\", \"laquelle\", \"lesquels\"。"
  },
  "exclamations": {
   "t": "感嘆文",
