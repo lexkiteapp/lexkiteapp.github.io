@@ -110,7 +110,20 @@
  },
  "have-itda": {
   "t": "N이 / 가 있어요 – punya",
-  "x": "Bahasa Korea biasanya menyatakan 'punya' dengan 있어요: pemilik memakai 은 / 는 dan benda yang dimiliki 이 / 가 (이 setelah konsonan, 가 setelah vokal). \"저는 언니가 있어요.\" (Saya punya kakak perempuan.) \"저는 시간이 있어요.\" (Saya punya waktu.) \"우산이 없어요.\" (Saya tidak punya payung.) Kesalahan umum: memberi 을 / 를 pada benda milik. Untuk orang yang dihormati yang memiliki sesuatu, katakan 있으세요, bukan 계세요."
+  "x": "Bahasa Korea biasanya menyatakan 'punya' dengan 있어요: pemilik memakai 은 / 는 dan benda yang dimiliki memakai 이 / 가 (이 setelah konsonan akhir, 가 setelah vokal). \"저는 언니가 있어요.\" (Saya punya kakak perempuan.) \"저는 시간이 있어요.\" (Saya punya waktu.) \"우산이 없어요.\" (Saya tidak punya payung.) Kesalahan umum: memberi 을 / 를 pada benda yang dimiliki. Lawannya 없어요, bukan 안 있어요: \"돈이 없어요.\" (Saya tidak punya uang.) Untuk orang yang dihormati, katakan 있으세요, bukan 계세요.",
+  "mw": [
+   "Benda yang dimiliki memakai 이 / 가, bukan 을 / 를: 언니가 있어요.",
+   "Untuk menyatakan tidak punya, pakai 없어요, bukan 안 있어요."
+  ],
+  "ow": {
+   "가요": "가요 berarti 'pergi'; kata ini tidak menyatakan ada atau tidaknya sesuatu.",
+   "돼요": "돼요 berarti 'menjadi'; punya atau tidak punya sesuatu dinyatakan dengan 있어요 atau 없어요.",
+   "먹어요": "먹어요 berarti 'makan'; kata ini tidak bisa menyatakan bahwa seseorang memiliki orang atau benda.",
+   "없어요": "없어요 berarti 'tidak ada'; konteks di sini menunjukkan bendanya ada, jadi yang tepat 있어요.",
+   "와요": "와요 berarti 'datang'; kata ini tidak menyatakan ada atau tidaknya sesuatu.",
+   "이에요": "이에요 berarti 'adalah' dan menghubungkan dua nomina; punya atau tidak punya perlu 있어요 atau 없어요.",
+   "있어요": "있어요 berarti 'ada'; konteks di sini menunjukkan sebaliknya, jadi diperlukan 없어요."
+  }
  },
  "polite-ayo-eoyo": {
   "t": "-아요 / -어요 – kala kini sopan",
@@ -187,11 +200,39 @@
  },
  "wh-words": {
   "t": "뭐, 어디, 누구, 언제 – kata tanya",
-  "x": "뭐 berarti 'apa', 어디 'di mana', 누구 'siapa', 언제 'kapan'. Kata tanya tetap di posisi tempat jawabannya berada: \"이름이 뭐예요?\" (Siapa namamu?) \"어디에 가요?\" (Mau ke mana?) \"이 사람은 누구예요?\" (Orang ini siapa?) \"생일이 언제예요?\" (Kapan ulang tahunmu?) Sebagai subjek, 누구 ditambah 가 menjadi 누가. Sebelum 예요, pakai 뭐 sehingga menjadi 뭐예요, bukan 뭐이에요."
+  "x": "뭐 berarti 'apa', 어디 'di mana', 누구 'siapa', 언제 'kapan'. Berbeda dengan bahasa Indonesia, kata tanya tetap berada di tempat jawabannya: \"이름이 뭐예요?\" (Siapa namamu?) \"어디에 가요?\" (Mau ke mana?) \"이 사람은 누구예요?\" (Orang ini siapa?) \"생일이 언제예요?\" (Kapan ulang tahunmu?) Sebagai subjek, 누구 + 가 menjadi 누가. Sebelum 예요, pakai 뭐 sehingga menjadi 뭐예요, bukan 뭐이에요. Untuk menjawab, ganti kata tanya dengan informasinya: \"생일이 삼월이에요.\" (Ulang tahun saya bulan Maret.)",
+  "mw": [
+   "Setelah 뭐 pakai 예요, bukan 이에요: katakan 뭐예요.",
+   "Sebagai subjek, 누구 + 가 menjadi 누가; 누구가 tidak dipakai."
+  ],
+  "ow": {
+   "누가": "누가 berarti 'siapa' sebagai subjek; kata ini menanyakan siapa yang melakukan sesuatu, bukan apa, di mana, atau kapan.",
+   "어디": "어디 menanyakan tempat, jadi hanya cocok jika jawabannya berupa lokasi.",
+   "언제": "언제 menanyakan waktu; jawabannya berupa hari, bulan, atau tahun.",
+   "뭐": "뭐 berarti 'apa' dan jawabannya berupa nama benda, bukan orang, tempat, atau waktu.",
+   "누구": "누구 menanyakan orang, jadi jawabannya harus seseorang, bukan benda, tempat, atau waktu.",
+   "얼마": "얼마 menanyakan jumlah atau harga, bukan benda, tempat, orang, atau waktu.",
+   "어떻게": "어떻게 menanyakan cara atau metode, bukan benda, tempat, orang, atau waktu."
+  }
  },
  "wh-words-2": {
   "t": "왜, 어떻게, 얼마 – mengapa, bagaimana, berapa",
-  "x": "왜 menanyakan alasan, 어떻게 menanyakan cara, dan 얼마 menanyakan jumlah, biasanya harga. \"왜 한국어를 공부해요?\" (Mengapa kamu belajar bahasa Korea?) \"집에 어떻게 가요?\" (Bagaimana cara pulangmu?) \"이거 얼마예요?\" (Ini berapa?) Jawaban atas 왜 sering memakai -아서 / -어서. Jangan tertukar 어떻게 (bagaimana caranya) dengan 어때요 yang meminta pendapat: \"이 옷 어때요?\" (Bagaimana menurutmu baju ini?)"
+  "x": "왜 menanyakan alasan, 어떻게 menanyakan cara atau metode, dan 얼마 menanyakan jumlah, biasanya harga. \"왜 한국어를 공부해요?\" (Mengapa kamu belajar bahasa Korea?) \"집에 어떻게 가요?\" (Bagaimana cara pulang ke rumah?) \"이거 얼마예요?\" (Ini berapa?) Jawaban atas 왜 sering memakai -아서 / -어서. Jangan tertukar 어떻게 (bagaimana caranya) dengan 어때요 yang meminta pendapat: \"이 옷 어때요?\" (Bagaimana menurutmu baju ini?) Di toko, 얼마예요? adalah pertanyaan kunci; setelah vokal memakai 예요, bukan 이에요.",
+  "mw": [
+   "Untuk harga pakai 얼마예요, bukan 어떻게; 어떻게 menanyakan cara.",
+   "Setelah vokal akhiran yang dipakai 예요: 얼마예요, bukan 얼마이에요."
+  ],
+  "ow": {
+   "누구": "누구 menanyakan orang, jadi tidak cocok untuk pertanyaan tentang alasan, cara, atau harga.",
+   "어디": "어디 menanyakan tempat, jadi tidak cocok untuk pertanyaan tentang alasan, cara, atau harga.",
+   "얼마": "얼마 menanyakan jumlah atau harga, bukan alasan atau cara.",
+   "어떻게": "어떻게 menanyakan cara atau metode, bukan alasan atau harga.",
+   "왜": "왜 menanyakan alasan, bukan harga atau cara.",
+   "몇": "몇 berarti 'berapa banyak' dan harus diikuti kata penggolong; di sini ia bukan kata tanya yang berdiri sendiri.",
+   "무엇": "무엇 berarti 'apa' tentang benda; ia tidak menanyakan alasan, cara, atau harga.",
+   "누가": "누가 menanyakan siapa yang melakukan sesuatu; ia tidak menanyakan alasan, cara, atau harga.",
+   "언제": "언제 menanyakan waktu, jadi tidak cocok untuk pertanyaan tentang harga atau alasan."
+  }
  },
  "sino-numbers": {
   "t": "일, 이, 삼 – angka Sino-Korea",
@@ -247,7 +288,23 @@
  },
  "here-there": {
   "t": "여기 / 거기 / 저기 – sini, situ, sana",
-  "x": "Kata tempat ini sejajar dengan 이, 그, 저: 여기 dekat saya, 거기 dekat kamu atau tempat yang sudah disebut, 저기 di sana. \"여기에 앉으세요.\" (Silakan duduk di sini.) \"저기에 은행이 있어요.\" (Di sana ada bank.) \"거기에서 뭐 해요?\" (Sedang apa di situ?) Pakai 에 untuk posisi atau tujuan dan 에서 untuk kegiatan. Kepada pelayan, 저기요 berarti 'permisi'. Untuk tempat yang hanya dibicarakan, pilih 거기, bukan 저기."
+  "x": "Ini adalah kata tempat yang sejajar dengan 이, 그, 저: 여기 dekat saya, 거기 dekat kamu atau tempat yang sudah disebut, 저기 di sana. \"여기에 앉으세요.\" (Silakan duduk di sini.) \"저기에 은행이 있어요.\" (Di sana ada bank.) \"거기에서 뭐 해요?\" (Sedang apa di situ?) Pakai 에 untuk posisi atau tujuan dan 에서 untuk kegiatan. Kepada pelayan, 저기요 berarti 'permisi'. Untuk tempat yang hanya dibicarakan, pilih 거기, bukan 저기. Dalam percakapan 에 sering dihilangkan: 여기 앉으세요.",
+  "mw": [
+   "Kata tempatnya 여기, 거기, dan 저기; 이기 dan 그기 bukan kata bahasa Korea.",
+   "Pakai 저기 untuk tempat dan 저것 untuk benda: 저기에 있어요, bukan 저것에 있어요."
+  ],
+  "ow": {
+   "그기": "그기 bukan kata bahasa Korea; kata tempat untuk dekat lawan bicara adalah 거기.",
+   "이기": "이기 bukan kata bahasa Korea; kata tempat untuk dekat pembicara adalah 여기.",
+   "저것": "저것 berarti 'benda itu'; ia menyebut benda, bukan tempat.",
+   "그것": "그것 berarti 'benda itu'; ia menyebut benda, bukan tempat.",
+   "이것": "이것 berarti 'benda ini'; ia menyebut benda, bukan tempat.",
+   "이분": "이분 berarti 'orang ini' (hormat); ia menyebut orang, bukan tempat.",
+   "저기": "저기 berarti 'di sana', jauh dari keduanya; kalimat ini membutuhkan jarak yang berbeda.",
+   "여기": "여기 berarti 'di sini', dekat pembicara; kalimat ini membutuhkan jarak yang berbeda.",
+   "그분": "그분 berarti 'orang itu' (hormat); ia menyebut orang, bukan tempat.",
+   "저분": "저분 berarti 'orang yang di sana' (hormat); ia menyebut orang, bukan tempat."
+  }
  },
  "adjectives-haeyo": {
   "t": "형용사 + 아요 / 어요 – menggambarkan",
@@ -255,7 +312,22 @@
  },
  "and-wa-gwa-hago": {
   "t": "와 / 과 / 하고 – 'dan, dengan' antarnomina",
-  "x": "Menghubungkan nomina. 과 setelah konsonan, 와 setelah vokal (kebalikan dari pola banyak partikel); 하고 cocok untuk nomina apa pun dan lebih lisan. \"저는 빵과 우유를 먹어요.\" (Saya makan roti dan susu.) \"개와 고양이를 좋아해요.\" (Saya suka anjing dan kucing.) \"친구하고 영화를 봐요.\" (Saya menonton film dengan teman.) Tidak bisa menghubungkan verba atau kalimat; untuk itu pakai -고 atau 그리고."
+  "x": "Partikel ini menghubungkan nomina. 과 mengikuti konsonan akhir, 와 mengikuti vokal (kebalikan dari pola banyak partikel); 하고 cocok untuk nomina apa pun dan lebih bersifat lisan. \"저는 빵과 우유를 먹어요.\" (Saya makan roti dan susu.) \"개와 고양이를 좋아해요.\" (Saya suka anjing dan kucing.) \"친구하고 영화를 봐요.\" (Saya menonton film dengan teman.) Tidak bisa menghubungkan verba atau kalimat; untuk itu pakai -고 atau 그리고. Dalam tulisan 와 / 과 umum dipakai; dalam percakapan orang sering memilih 하고 atau (이)랑.",
+  "mw": [
+   "Setelah vokal pakai 와, setelah konsonan akhir pakai 과; 하고 bisa dipakai setelah keduanya.",
+   "Letakkan penanda objek hanya setelah nomina terakhir: 빵과 우유를, bukan 빵을과 우유를."
+  ],
+  "ow": {
+   "를": "를 menandai objek; untuk menghubungkan dua nomina diperlukan 와, 과, atau 하고.",
+   "와": "와 mengikuti vokal; setelah konsonan akhir diperlukan 과 (atau 하고).",
+   "이": "이 menandai subjek; ia tidak menghubungkan dua nomina.",
+   "가": "가 menandai subjek; ia tidak menghubungkan dua nomina.",
+   "의": "의 berarti 'milik' dan menyatakan kepemilikan; ia tidak berarti 'dan' atau 'dengan'.",
+   "과": "과 mengikuti konsonan akhir; setelah vokal diperlukan 와 (atau 하고).",
+   "은": "은 menandai topik; ia tidak menghubungkan dua nomina.",
+   "을": "을 menandai objek; untuk menghubungkan dua nomina diperlukan 와, 과, atau 하고.",
+   "는": "는 menandai topik; ia tidak menghubungkan dua nomina."
+  }
  },
  "connector-go": {
   "t": "-고 – dan, lalu",
@@ -325,7 +397,22 @@
  },
  "honorific-euseyo": {
   "t": "-(으)세요 – permintaan sopan, honorifik",
-  "x": "Setelah vokal tambahkan 세요 (가다 → 가세요), setelah konsonan 으세요 (앉다 → 앉으세요); batang ㄹ kehilangan ㄹ (만들다 → 만드세요). Sebagai perintah artinya 'silakan' yang santun: \"여기 앉으세요.\" (Silakan duduk di sini.) Dalam pernyataan atau pertanyaan, menghormati subjek: \"어머니는 책을 읽으세요.\" (Ibu sedang membaca buku.) \"어디 가세요?\" (Mau ke mana?) Jangan pakai untuk diri sendiri. 먹다 punya bentuk khusus 드세요."
+  "x": "Setelah vokal tambahkan 세요 (가다 → 가세요), setelah konsonan 으세요 (앉다 → 앉으세요); batang ㄹ menghilangkan ㄹ (만들다 → 만드세요). Sebagai perintah artinya 'silakan' yang santun: \"여기 앉으세요.\" (Silakan duduk di sini.) Dalam pernyataan atau pertanyaan, bentuk ini menghormati subjek: \"어머니는 책을 읽으세요.\" (Ibu sedang membaca.) \"어디 가세요?\" (Mau ke mana?) Jangan pakai untuk diri sendiri. 먹다 punya bentuk khusus 드세요. Perintah biasa 먹어라 tidak sopan kepada orang yang lebih tua. Untuk 'adalah', bentuk hormatnya (이)세요: \"선생님이세요.\" (Beliau guru.)",
+  "mw": [
+   "Setelah batang berkonsonan tambahkan 으세요: 앉으세요, bukan 앉세요.",
+   "Jangan pakai 세요 untuk diri sendiri; bentuk ini menghormati orang lain."
+  ],
+  "ow": {
+   "아": "아 bukan bagian dari akhiran honorifik; setelah batang berkonsonan penghubungnya 으, seperti pada 앉으세요.",
+   "어": "어 bukan bagian dari akhiran honorifik; setelah batang berkonsonan penghubungnya 으, seperti pada 읽으세요.",
+   "이": "이 adalah partikel subjek, bukan penghubung verba; sebelum 세요 batang berkonsonan memakai 으.",
+   "시요": "시요 bukan akhiran yang sebenarnya; bentuk sopan honorifiknya 세요.",
+   "어세요": "어세요 mencampur 어 dan 세요; bentuk honorifiknya 세요 setelah vokal atau 으세요 setelah konsonan.",
+   "으세요": "으세요 untuk batang berakhiran konsonan; 오다 berakhiran vokal, jadi bentuknya 오세요.",
+   "들으세요": "들으세요 berasal dari 듣다 'mendengarkan'; minum obat memakai bentuk honorifik 드세요.",
+   "드셨어요": "드셨어요 adalah honorifik lampau; kalimat ini meminta dengan sopan, jadi pakai 드세요.",
+   "먹어라": "먹어라 adalah perintah biasa yang tidak sopan kepada ibu; pakai honorifik 드세요."
+  }
  },
  "lets-ayo-eulkkayo": {
   "t": "-(으)ㄹ까요? – bagaimana kalau?",
@@ -333,7 +420,22 @@
  },
  "also-do": {
   "t": "도 – juga",
-  "x": "Tempelkan 도 pada nomina untuk arti 'juga'. Hanya satu bentuk dan menggantikan 은 / 는, 이 / 가, dan 을 / 를: \"친구가 학생이에요. 저도 학생이에요.\" (Teman saya pelajar. Saya juga pelajar.) \"빵을 먹어요. 우유도 마셔요.\" (Saya makan roti. Saya juga minum susu.) Partikel lain tetap di depannya, seperti 에도 dan 에서도: \"주말에도 일해요.\" (Akhir pekan pun saya bekerja.) Letakkan 도 tepat setelah hal yang ditambahkan; 저는도 salah."
+  "x": "Tempelkan 도 pada nomina untuk arti 'juga'. Bentuknya hanya satu dan menggantikan 은 / 는, 이 / 가, serta 을 / 를: \"친구가 학생이에요. 저도 학생이에요.\" (Teman saya pelajar. Saya juga pelajar.) \"빵을 먹어요. 우유도 마셔요.\" (Saya makan roti. Saya juga minum susu.) Partikel lain tetap di depannya, seperti 에도 dan 에서도: \"주말에도 일해요.\" (Akhir pekan pun saya bekerja.) Letakkan 도 tepat setelah hal yang ditambahkan; 저는도 salah. Kalimat kedua biasanya mengulang verba kalimat pertama.",
+  "mw": [
+   "도 menggantikan 은 / 는, 이 / 가, atau 을 / 를; jangan ditumpuk: katakan 저도, bukan 저는도.",
+   "도 diletakkan tepat setelah hal yang ditambahkan: 커피도 마셔요, bukan 커피를도 마셔요."
+  ],
+  "ow": {
+   "가": "가 menandai subjek; ia tidak berarti 'juga', jadi tidak bisa menambahkan hal kedua.",
+   "를": "를 menandai objek; ia tidak berarti 'juga'.",
+   "에게": "에게 menandai orang yang menerima sesuatu; ia tidak berarti 'juga'.",
+   "로": "로 menyatakan arah atau alat; ia tidak berarti 'juga'.",
+   "에": "에 menandai tempat atau waktu; ia tidak berarti 'juga'.",
+   "이": "이 menandai subjek; ia tidak berarti 'juga'.",
+   "으로": "으로 menyatakan arah atau alat; ia tidak berarti 'juga'.",
+   "을": "을 menandai objek; ia tidak berarti 'juga'.",
+   "의": "의 berarti 'milik' dan menyatakan kepemilikan; ia tidak berarti 'juga'."
+  }
  },
  "possessive-eui": {
   "t": "의 / 제 / 내 – kepemilikan",
@@ -341,7 +443,21 @@
  },
  "direction-ro": {
   "t": "(으)로 – ke arah; dengan alat",
-  "x": "Pakai 로 setelah vokal atau ㄹ (지하철로), dan 으로 setelah konsonan lain (손으로). Menunjukkan arah, alat, cara, atau bahan: \"지하철로 가요.\" (Saya naik kereta bawah tanah.) \"오른쪽으로 가세요.\" (Silakan ke kanan.) \"한국어로 말해요.\" (Saya bicara dalam bahasa Korea.) Bandingkan: 에 menyatakan tujuan itu sendiri, (으)로 menekankan arah. Berjalan kaki bukan 발로 melainkan 걸어서. Kesalahan umum 지하철으로; setelah ㄹ pakai 로."
+  "x": "Pakai 로 setelah vokal atau ㄹ (지하철로), dan 으로 setelah konsonan lain (손으로). Menunjukkan arah, alat, cara, atau bahan: \"지하철로 가요.\" (Saya pergi naik kereta bawah tanah.) \"오른쪽으로 가세요.\" (Silakan ke kanan.) \"한국어로 말해요.\" (Saya bicara dalam bahasa Korea.) Bandingkan dengan 에: 에 menyatakan tujuan itu sendiri, (으)로 menekankan arah. Berjalan kaki bukan 발로 melainkan 걸어서. Kesalahan umum 지하철으로; setelah ㄹ pakai 로. Perhatikan 쪽 berakhiran ㄱ, jadi 오른쪽으로.",
+  "mw": [
+   "Setelah vokal atau ㄹ pakai 로; 으로 hanya untuk konsonan akhir lain.",
+   "Nomina berakhiran ㄱ seperti 쪽 memakai 으로: 오른쪽으로."
+  ],
+  "ow": {
+   "과": "과 berarti 'dan' atau 'dengan'; tidak menyatakan arah atau alat.",
+   "를": "를 menandai objek; arah atau alat memerlukan (으)로.",
+   "이": "이 menandai subjek; arah atau alat memerlukan (으)로.",
+   "에게": "에게 menandai orang yang menerima sesuatu, bukan arah atau alat.",
+   "로": "로 mengikuti vokal atau ㄹ; setelah konsonan akhir lain bentuknya 으로.",
+   "으로": "으로 mengikuti konsonan akhir selain ㄹ; setelah vokal atau ㄹ diperlukan 로.",
+   "와": "와 berarti 'dan' atau 'dengan'; tidak menyatakan arah atau alat.",
+   "한테": "한테 menandai orang yang menerima sesuatu, bukan arah atau alat."
+  }
  },
  "to-ege-hante": {
   "t": "에게 / 한테 – kepada orang",
@@ -375,7 +491,20 @@
  },
  "more-than-boda": {
   "t": "보다 – daripada",
-  "x": "Tempelkan 보다 pada hal yang dijadikan pembanding; hanya satu bentuk. Perbandingan sering ditambah 더 (lebih) atau 덜 (kurang): \"오늘이 어제보다 더 추워요.\" (Hari ini lebih dingin daripada kemarin.) \"버스보다 지하철이 빨라요.\" (Kereta bawah tanah lebih cepat daripada bus.) \"저는 여름보다 겨울이 좋아요.\" (Saya lebih suka musim dingin daripada musim panas.) 더 opsional. Perhatikan posisi: 보다 mengikuti standar pembanding, jadi A보다 B berarti B lebih daripada A."
+  "x": "Tempelkan 보다 pada hal yang dijadikan pembanding; bentuknya hanya satu. Perbandingan sering ditambah 더 (lebih) atau 덜 (kurang): \"오늘이 어제보다 더 추워요.\" (Hari ini lebih dingin daripada kemarin.) \"버스보다 지하철이 빨라요.\" (Kereta bawah tanah lebih cepat daripada bus.) \"저는 여름보다 겨울이 좋아요.\" (Saya lebih suka musim dingin daripada musim panas.) 더 bersifat opsional. Perhatikan posisinya: A보다 B berarti B lebih daripada A, bukan sebaliknya. Partikel lain seperti 에게, 과, atau 를 tidak bisa menggantikan 보다.",
+  "mw": [
+   "보다 menempel pada hal yang dibandingkan: 어제보다 berarti 'daripada kemarin'.",
+   "에게, 과, dan 를 tidak membandingkan; untuk 'daripada' pakai 보다."
+  ],
+  "ow": {
+   "에게": "에게 menandai orang yang menerima sesuatu; perbandingan memerlukan 보다.",
+   "과": "과 berarti 'dan' atau 'dengan'; ia menghubungkan hal-hal tetapi tidak membandingkannya.",
+   "를": "를 menandai objek; tolok ukur perbandingan memakai 보다.",
+   "한테": "한테 menandai orang yang menerima sesuatu; tidak bisa berarti 'daripada'.",
+   "을": "을 menandai objek; tolok ukur perbandingan memakai 보다.",
+   "의": "의 berarti 'milik' dan menyatakan kepemilikan; tidak bisa menyatakan 'daripada'.",
+   "께": "께 adalah bentuk hormat untuk 'kepada' orang yang dihormati; ia tidak membandingkan."
+  }
  },
  "formal-nida": {
   "t": "-ㅂ니다 / -습니다 – sopan resmi",
@@ -895,7 +1024,20 @@
  },
  "negation-ani": {
   "t": "N이 / 가 아니에요 – bukan",
-  "x": "Negatif dari 이에요 / 예요. Nomina memakai 이 setelah konsonan, 가 setelah vokal, diikuti 아니에요: \"저는 학생이 아니에요.\" (Saya bukan pelajar.) \"이건 제 가방이 아니에요.\" (Ini bukan tas saya.) \"저 사람은 의사가 아니에요.\" (Orang itu bukan dokter.) Untuk mengoreksi pakai 아니라: \"커피가 아니라 차예요.\" (Bukan kopi, melainkan teh.) Jangan pernah bilang 안 이에요. Ejaannya 아니에요, bukan 아니예요."
+  "x": "Bentuk negatif dari 이에요 / 예요. Nomina memakai 이 setelah konsonan akhir, 가 setelah vokal, diikuti 아니에요: \"저는 학생이 아니에요.\" (Saya bukan pelajar.) \"이건 제 가방이 아니에요.\" (Ini bukan tas saya.) \"저 사람은 의사가 아니에요.\" (Orang itu bukan dokter.) Untuk mengoreksi, pakai 아니라: \"커피가 아니라 차예요.\" (Bukan kopi, melainkan teh.) Jangan pernah mengatakan 안 이에요. Perhatikan ejaan 아니에요, bukan 아니예요. Untuk menjawab 'tidak' pada pertanyaan, katakan 아니요. 아니에요 sudah berarti 'bukan', jadi tidak perlu 안.",
+  "mw": [
+   "Nomina sebelum 아니에요 memakai 이 / 가, bukan 을 / 를.",
+   "Tulis 아니에요, bukan 아니예요; 아니에요 adalah satu-satunya ejaan yang benar."
+  ],
+  "ow": {
+   "가": "가 mengikuti nomina berakhiran vokal; setelah konsonan akhir diperlukan 이.",
+   "를": "를 menandai objek; sebelum 아니에요 diperlukan partikel subjek 이 / 가.",
+   "의": "의 berarti 'milik' dan menghubungkan dua nomina; tidak bisa berdiri sebelum 아니에요.",
+   "은": "은 menandai topik; tepat sebelum 아니에요 nomina memakai 이 / 가.",
+   "이": "이 mengikuti nomina berakhiran konsonan; setelah vokal diperlukan 가.",
+   "을": "을 menandai objek; sebelum 아니에요 diperlukan partikel subjek 이 / 가.",
+   "에": "에 menandai tempat atau waktu, bukan nomina yang dinegasikan."
+  }
  },
  "not-only-eul-ppundeoreo": {
   "t": "-(으)ㄹ뿐더러 – tidak hanya… tetapi juga",

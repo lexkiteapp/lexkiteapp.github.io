@@ -265,7 +265,28 @@
    "example": "저는 언니가 있어요.",
    "example_en": "I have an older sister.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N은/는 + N이/가 + 있어요 · 없어요",
+   "mistakes": [
+    {
+     "wrong": "저는 언니를 있어요.",
+     "right": "저는 언니가 있어요."
+    },
+    {
+     "wrong": "우산이 안 있어요.",
+     "right": "우산이 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 언니가 있어요.",
+     "en": "I have an older sister."
+    },
+    {
+     "s": "우산이 없어요.",
+     "en": "I don't have an umbrella."
+    }
+   ]
   },
   {
    "id": "polite-ayo-eoyo",
@@ -447,7 +468,28 @@
    "example": "이름이 뭐예요?",
    "example_en": "What is your name?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "뭐 · 어디 · 누구(누가) · 언제 + 예요 / 이에요 / 해요",
+   "mistakes": [
+    {
+     "wrong": "이름이 뭐이에요?",
+     "right": "이름이 뭐예요?"
+    },
+    {
+     "wrong": "누구가 왔어요?",
+     "right": "누가 왔어요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "이름이 뭐예요?",
+     "en": "What is your name?"
+    },
+    {
+     "s": "생일이 언제예요?",
+     "en": "When is your birthday?"
+    }
+   ]
   },
   {
    "id": "wh-words-2",
@@ -458,7 +500,28 @@
    "example": "왜 한국어를 공부해요?",
    "example_en": "Why do you study Korean?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "왜 + 문장 · 어떻게 + 동사 · N + 얼마예요",
+   "mistakes": [
+    {
+     "wrong": "이거 어떻게예요?",
+     "right": "이거 얼마예요?"
+    },
+    {
+     "wrong": "이거 얼마이에요?",
+     "right": "이거 얼마예요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "왜 한국어를 공부해요?",
+     "en": "Why do you study Korean?"
+    },
+    {
+     "s": "이거 얼마예요?",
+     "en": "How much is this?"
+    }
+   ]
   },
   {
    "id": "sino-numbers",
@@ -588,7 +651,28 @@
    "example": "여기에 앉으세요.",
    "example_en": "Please sit here.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "여기 (이) · 거기 (그) · 저기 (저) + 에 / 에서",
+   "mistakes": [
+    {
+     "wrong": "이기에 앉으세요.",
+     "right": "여기에 앉으세요."
+    },
+    {
+     "wrong": "저것에 은행이 있어요.",
+     "right": "저기에 은행이 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "여기에 앉으세요.",
+     "en": "Please sit here."
+    },
+    {
+     "s": "저기에 은행이 있어요.",
+     "en": "There is a bank over there."
+    }
+   ]
   },
   {
    "id": "adjectives-haeyo",
@@ -610,7 +694,28 @@
    "example": "저는 빵과 우유를 먹어요.",
    "example_en": "I eat bread and milk.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침○) + 과 · N(받침×) + 와 · N + 하고",
+   "mistakes": [
+    {
+     "wrong": "저는 빵와 우유를 먹어요.",
+     "right": "저는 빵과 우유를 먹어요."
+    },
+    {
+     "wrong": "저는 사과과 바나나를 샀어요.",
+     "right": "저는 사과와 바나나를 샀어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 빵과 우유를 먹어요.",
+     "en": "I eat bread and milk."
+    },
+    {
+     "s": "친구하고 영화를 봐요.",
+     "en": "I watch a movie with a friend."
+    }
+   ]
   },
   {
    "id": "connector-go",
@@ -771,7 +876,28 @@
    "example": "여기 앉으세요.",
    "example_en": "Please sit here.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + 세요 · V 어간(받침○) + 으세요 · 먹다 → 드세요",
+   "mistakes": [
+    {
+     "wrong": "여기 앉세요.",
+     "right": "여기 앉으세요."
+    },
+    {
+     "wrong": "저는 학교에 가세요.",
+     "right": "저는 학교에 가요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "여기 앉으세요.",
+     "en": "Please sit here."
+    },
+    {
+     "s": "어디 가세요?",
+     "en": "Where are you going?"
+    }
+   ]
   },
   {
    "id": "lets-ayo-eulkkayo",
@@ -793,7 +919,28 @@
    "example": "친구가 학생이에요. 저도 학생이에요.",
    "example_en": "My friend is a student. I am a student too.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 도 (은/는 · 이/가 · 을/를 대신)",
+   "mistakes": [
+    {
+     "wrong": "저는도 학생이에요.",
+     "right": "저도 학생이에요."
+    },
+    {
+     "wrong": "저는 커피를도 마셔요.",
+     "right": "저는 커피도 마셔요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "친구가 학생이에요. 저도 학생이에요.",
+     "en": "My friend is a student. I am a student too."
+    },
+    {
+     "s": "빵을 먹어요. 우유도 마셔요.",
+     "en": "I eat bread. I drink milk too."
+    }
+   ]
   },
   {
    "id": "possessive-eui",
@@ -815,7 +962,28 @@
    "example": "지하철로 가요.",
    "example_en": "I go by subway.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침× · ㄹ) + 로 · N(받침○) + 으로",
+   "mistakes": [
+    {
+     "wrong": "지하철으로 가요.",
+     "right": "지하철로 가요."
+    },
+    {
+     "wrong": "오른쪽로 가세요.",
+     "right": "오른쪽으로 가세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "지하철로 가요.",
+     "en": "I go by subway."
+    },
+    {
+     "s": "오른쪽으로 가세요.",
+     "en": "Please go to the right."
+    }
+   ]
   },
   {
    "id": "to-ege-hante",
@@ -890,7 +1058,28 @@
    "example": "오늘이 어제보다 더 추워요.",
    "example_en": "Today is colder than yesterday.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 보다 (+ 더) · A보다 B가 + 형용사",
+   "mistakes": [
+    {
+     "wrong": "오늘이 어제에게 더 추워요.",
+     "right": "오늘이 어제보다 더 추워요."
+    },
+    {
+     "wrong": "커피를 차가 좋아요.",
+     "right": "커피보다 차가 좋아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "오늘이 어제보다 더 추워요.",
+     "en": "Today is colder than yesterday."
+    },
+    {
+     "s": "버스보다 지하철이 빨라요.",
+     "en": "The subway is faster than the bus."
+    }
+   ]
   },
   {
    "id": "formal-nida",
@@ -2320,7 +2509,28 @@
    "example": "저는 학생이 아니에요.",
    "example_en": "I am not a student.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침○) + 이 아니에요 · N(받침×) + 가 아니에요",
+   "mistakes": [
+    {
+     "wrong": "저는 학생을 아니에요.",
+     "right": "저는 학생이 아니에요."
+    },
+    {
+     "wrong": "저는 학생이 아니예요.",
+     "right": "저는 학생이 아니에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 학생이 아니에요.",
+     "en": "I am not a student."
+    },
+    {
+     "s": "이건 제 가방이 아니에요.",
+     "en": "This is not my bag."
+    }
+   ]
   },
   {
    "id": "not-only-eul-ppundeoreo",
