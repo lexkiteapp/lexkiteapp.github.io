@@ -135,3 +135,9 @@ Gốc: lượt fill 41205453283 vẽ 1.469 ảnh, nhận 145 (9,9 %). Trượt �
 
 ## Nạp ảnh tự tạo (Muse)
 Tên tệp `<từ>__<loại>.png` (vuông, ≥ 384 px). `bash scripts/vocab-img/muse-upload.sh "<thư mục>"` đẩy vào release nháp `vimg-muse-inbox` rồi chạy `vocab-img-scene.yml` mode `muse` (giám khảo + job đăng của lượt fill, `src.by = Muse`). Ảnh trượt: `content/lexicon/vimg-muse.json`  + bảng ở Summary của lượt chạy; thay tệp cùng tên rồi chạy lại.
+
+## Đăng ô khái niệm hư từ (concept-publish, 12/12)
+Hư từ (det/conj/prep/pron) không vẽ AI: `concept.mjs` sinh SVG tất định → đường đăng RIÊNG `scripts/vocab-img/concept-publish.mjs` (không qua giám khảo cảnh của `scene-publish.mjs`; ảnh AI vẫn phải qua giám khảo).
+- **Kiểm tất định thay giám khảo** (`validate`): khung 384×384, không script/image/href, thẻ cân, màu trong bảng, họ sơ đồ không chữ, ô chữ đúng 1 chữ = từ đích, chữ tương phản WCAG ≥ 4.5, SVG ≤ 6 KB.
+- **Lô ~40 ô/PR**: `--prep <dir> --batch 40` (A1→C2) → CI `scene_final.py --dir <dir>` (rsvg-convert, WebP+AVIF ≤ 6 KB) → `--stage <dir> --to <out>` đẩy tệp vào kho media GitHub (`infra/media-repos.json`, như ảnh cảnh; R2 đóng băng không ảnh hưởng) → `--index <dir>` ghi `src.tier = concept`, `kind = concept` vào `img.json`.
+- **Mốc chỉ-đi-lên**: `scripts/test/vocab-img-concept.mjs` (`CONCEPT_MIN`) + `vocab-img-coverage.mjs` (`withImg`). Mỗi lô đăng xong nâng cả hai theo số đo mới. Còn thiếu 125 ô (đo 12/12: 19 det · 18 conj · 55 prep · 33 pron).

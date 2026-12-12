@@ -62,6 +62,7 @@ node scripts/test/turbo-words.mjs
 node scripts/test/vocab-img-strict.mjs
 node scripts/test/vocab-img-muse.mjs
 node scripts/test/vocab-img-coverage.mjs
+node scripts/test/vocab-img-concept.mjs
 node scripts/test/criteria.mjs
 node scripts/test/quiz.mjs
 node scripts/test/notices.mjs
