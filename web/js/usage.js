@@ -464,7 +464,7 @@
     const e0 = r.p[0], x0 = e0 && e0.items[0], tagTxt = idOnly ? '' : posName(pos[0] || '').toUpperCase();
     const wrongOf = m => { const tk = String(m.w).split(/\s+/), i = tk.findIndex(z => U.norm(z).startsWith(key.slice(0, 4))); return i >= 0 && tk[i + 1] ? tk[i + 1].replace(/[^\w'-]/g, '') : ''; };
     const m0 = mis[0], nv = m0 && wrongOf(m0);
-    const tip = m0 ? `<div class="us-tipref"><span class="material-symbols-rounded" aria-hidden="true">lightbulb</span><p><b>${t('Lỗi hay gặp')}:</b> <s lang="en" translate="no">${esc(m0.w)}</s> → <b lang="en" translate="no">${esc(m0.r)}</b></p></div>` : '';
+    const tip = m0 ? `<div class="us-tipref"><span class="material-symbols-rounded" aria-hidden="true">lightbulb</span><p><b>${t('Lỗi hay gặp')}:</b> <s lang="en" translate="no">${esc(m0.w)}</s> → <b lang="en" translate="no">${esc(m0.r)}</b>${m0.vi || m0.en ? `. ${tx(m0.vi, m0.en)}` : ''}</p></div>` : '';
     const rule = e0 && x0 ? `<section class="card us-sec us-rule" aria-labelledby="usRl"><div class="us-rh"><span class="us-n" aria-hidden="true">1</span><h2 id="usRl">${t('Giới từ đi kèm')}</h2></div>
         <div class="us-form"><div><span lang="en" translate="no">${esc(e0.key)}</span> <b lang="en" translate="no">${e0.items.slice(0, 2).map(x => esc(x.h)).join(' / ').toUpperCase()}</b>${nv ? `<i class="us-nv" lang="en" translate="no">✗ ${esc(nv)}</i>` : ''}</div><p>${mean(x0.vi, x0.en)}</p></div>
         ${x0.ex[0] ? `<div class="us-quote"><span class="material-symbols-rounded" aria-hidden="true">format_quote</span><div>${exHtml(x0.ex[0])}</div></div>` : ''}</section>` : '';
