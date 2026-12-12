@@ -1,0 +1,48 @@
+# Ô khái niệm hư từ (concept-publish.mjs): SVG tất định → WebP+AVIF ≤ 6 KB. KHÔNG AI, KHÔNG R2, KHÔNG secret (chỉ GITHUB_TOKEN mặc định, đọc).
+# Chỉ chạy tay theo lô: kiểm tất định (--check) → --prep → scene_final.py (rsvg-convert) → artifact `vimg-concept` {final/*.webp|avif, result.json, img-index.patch}.
+# Đăng vào kho media m4 + img.json là bước SAU (cần khoá triển khai kho media – chủ duyệt riêng, docs/VOCAB-IMG-STYLE.md › Đăng ô khái niệm hư từ).
+name: Ảnh từ vựng (ô khái niệm hư từ)
+on:
+  workflow_dispatch:
+    inputs:
+      batch: { description: 'số ô trong lô (A1→C2, ≤ 40)', default: '40' }
+permissions:
+  contents: read
+concurrency: { group: vocab-img-concept, cancel-in-progress: false }
+jobs:
+  raster:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: ./.github/actions/apt
+        with: { packages: librsvg2-bin fonts-dejavu-core }
+      - run: pip install -q pillow==11.3.0 pillow-avif-plugin==1.4.6 'numpy<2'
+        timeout-minutes: 8
+      - name: Kiểm tất định mọi hư từ còn thiếu
+        run: node scripts/vocab-img/concept-publish.mjs --check
+      - name: Chọn lô + vẽ SVG → WebP/AVIF ≤ 6 KB
+        env: { BATCH: '${{ github.event.inputs.batch }}' }
+        run: |
+          B=$(( ${BATCH:-40} > 40 ? 40 : ${BATCH:-40} ))
+          node scripts/vocab-img/concept-publish.mjs --prep m --batch "$B"
+          python3 scripts/vocab-img/scene_final.py --dir m | tail -2
+          node -e 'const r=require("./m/result.json").items,v=Object.values(r),ok=v.filter(x=>x.pass);console.log(`ô đạt ${ok.length}/${v.length}`);if(ok.length!==v.length){console.error("✗ có ô không qua mã hoá ≤ 6 KB");process.exit(1)}'
+      - name: Bản vá img.json (chưa đăng – chỉ để soát)
+        run: |
+          mkdir -p .stage && node scripts/vocab-img/concept-publish.mjs --stage m --to .stage
+          cp content/lexicon/img.json $RUNNER_TEMP/img.before
+          node scripts/vocab-img/concept-publish.mjs --index m
+          git diff --stat content/lexicon/img.json | tail -1
+          git diff content/lexicon/img.json > m/img-index.patch
+          git checkout content/lexicon/img.json
+      - name: Cổng độ phủ + ô khái niệm (số đo lô này)
+        run: |
+          node scripts/test/vocab-img-concept.mjs
+          node scripts/vocab-img/coverage.mjs | head -1
+      - uses: actions/upload-artifact@v4
+        with: { name: vimg-concept, retention-days: 14, path: "m/final/\nm/result.json\nm/targets.json\nm/img-index.patch" }
