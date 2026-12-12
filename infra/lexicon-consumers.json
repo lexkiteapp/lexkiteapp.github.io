@@ -167,6 +167,11 @@
    "via": "loadAllPlus",
    "job": "vocab-img"
   },
+  "scripts/vocab-img/concept-publish.mjs": {
+   "what": "đăng ô khái niệm hư từ (SVG tất định, 0 credit)",
+   "via": "loadAllPlus",
+   "job": "vocab-img"
+  },
   "scripts/vocab-img/scene.mjs": {
    "what": "vẽ ảnh nghĩa",
    "via": "dist/lexicon.json",
