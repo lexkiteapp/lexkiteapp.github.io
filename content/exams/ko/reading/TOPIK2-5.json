@@ -1,0 +1,677 @@
+{
+ "v": 1,
+ "exam": "TOPIK II",
+ "lv": "TOPIK2",
+ "batch": 5,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ko-TOPIK2-5-ko2-kimchi-1-1",
+   "ko-TOPIK2-5-ko2-bulguk-1-1",
+   "ko-TOPIK2-5-ko2-bulguk-2-2",
+   "ko-TOPIK2-5-ko2-bulguk-3-2",
+   "ko-TOPIK2-5-ko2-bulguk-5-1",
+   "ko-TOPIK2-5-ko2-pansori-3-1"
+  ],
+  "by": "Claude (AI tự soát: đúng một đáp án, evidence, why khớp nhãn; chưa có người soát)",
+  "date": "2026-12-12"
+ },
+ "passages": [
+  {
+   "pid": "ko2-kimchi-1",
+   "type": "short",
+   "text": "김치는 한국의 전통 발효식품이다. 소금에 절인 배추나, 무 등을 고춧가루, 파, 마늘 등의 양념에 버무린 뒤 발효시켜 만든다. 한국의 국민 음식 가운데 하나로 여겨진다. 한국식 식사에서 빠지지 않는 부식이며, 지방에 따라 재료와 조리 방법가에 따라 많은 종류가 있다. 다양한 한국 요리에 식재료로 사용되기도 한다. 겨울내 먹기 위하여 김치를 한꺼번에 많이 담그는 것은 김장이라 하며, 그렇게 담근 김장 김치는 겨울에 얼지 않고 더운 여름에는 시원하게 유지하기 위해 옹기라 불리는 큰 토기 발효 용기에 땅속에 보관했다. 또한 야외에 장독대라고 불리는 용기에 보관된다. 현대에는 가정용 김치냉장고가 더 많이 사용된다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "김치",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EA%B9%80%EC%B9%98&oldid=42974352",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42974352,
+    "edit": "trích 8 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-5-ko2-kimchi-1-1",
+     "section": "read",
+     "type": "short",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "김장은 여름에 시원하게 먹으려고 담그는 김치이다.",
+      "김장 김치는 얼지 않도록 냉장고에만 보관해 왔다.",
+      "김장은 겨울에 먹으려고 김치를 한꺼번에 많이 담그는 것이다.",
+      "김장은 지방마다 같은 재료와 같은 방법으로 똑같이 담근다."
+     ],
+     "answer": 2,
+     "evidence": "겨울내 먹기 위하여 김치를 한꺼번에 많이 담그는 것은 김장이라 하며",
+     "why": {
+      "en": "(3) “겨울내 먹기 위하여 김치를 한꺼번에 많이 담그는 것은 김장이라 하며” – Gimjang means making a large amount of kimchi at once to eat through the winter.",
+      "vi": "(3) “겨울내 먹기 위하여 김치를 한꺼번에 많이 담그는 것은 김장이라 하며” – Gimjang là việc muối thật nhiều kimchi một lần để ăn suốt mùa đông.",
+      "es": "(3) “겨울내 먹기 위하여 김치를 한꺼번에 많이 담그는 것은 김장이라 하며” – El gimjang consiste en preparar mucho kimchi de una vez para comer todo el invierno.",
+      "pt": "(3) “겨울내 먹기 위하여 김치를 한꺼번에 많이 담그는 것은 김장이라 하며” – O gimjang é fazer muito kimchi de uma só vez para comer durante o inverno.",
+      "fr": "(3) “겨울내 먹기 위하여 김치를 한꺼번에 많이 담그는 것은 김장이라 하며” – Le gimjang consiste à préparer beaucoup de kimchi d’un coup pour tout l’hiver.",
+      "de": "(3) “겨울내 먹기 위하여 김치를 한꺼번에 많이 담그는 것은 김장이라 하며” – Gimjang heißt, auf einmal viel Kimchi für den ganzen Winter einzulegen.",
+      "id": "(3) “겨울내 먹기 위하여 김치를 한꺼번에 많이 담그는 것은 김장이라 하며” – Gimjang adalah membuat banyak kimchi sekaligus untuk dimakan sepanjang musim dingin.",
+      "th": "(3) “겨울내 먹기 위하여 김치를 한꺼번에 많이 담그는 것은 김장이라 하며” – คิมจังคือการดองกิมจิครั้งละมาก ๆ เพื่อกินตลอดฤดูหนาว",
+      "zh": "(3) “겨울내 먹기 위하여 김치를 한꺼번에 많이 담그는 것은 김장이라 하며” – 腌泡菜是为了过冬一次性腌很多泡菜。",
+      "ja": "(3) “겨울내 먹기 위하여 김치를 한꺼번에 많이 담그는 것은 김장이라 하며” – キムジャンは、冬に食べるためにキムチを一度にたくさん漬けることです。",
+      "ko": "(3) “겨울내 먹기 위하여 김치를 한꺼번에 많이 담그는 것은 김장이라 하며” – 김장은 겨우내 먹으려고 김치를 한꺼번에 많이 담그는 거예요.",
+      "hi": "(3) “겨울내 먹기 위하여 김치를 한꺼번에 많이 담그는 것은 김장이라 하며” – किमजांग का मतलब है सर्दी भर खाने के लिए एक बार में बहुत किमची बनाना।",
+      "ar": "(3) “겨울내 먹기 위하여 김치를 한꺼번에 많이 담그는 것은 김장이라 하며” – الكيمجانغ هو تحضير كمية كبيرة من الكيمتشي دفعة واحدة لتؤكل طوال الشتاء.",
+      "ru": "(3) “겨울내 먹기 위하여 김치를 한꺼번에 많이 담그는 것은 김장이라 하며” – Кимчан — это заготовка большого количества кимчи сразу на всю зиму.",
+      "tr": "(3) “겨울내 먹기 위하여 김치를 한꺼번에 많이 담그는 것은 김장이라 하며” – Kimjang, kışın yemek için kimchiyi bir defada çok miktarda yapmaktır."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-kimchi-2",
+   "type": "medium",
+   "text": "\"김치\"의 첫 어형은 16세기 서적에서 발견된다. 신라에서는 불교가 도입되서 채식이 유행하고, 발효 채소도 즐겨먹었던 것으로 보인다. 조선 시대에는 김치의 종류와 제조법이 더욱 다양해지고 궁중과 민간에서 김치를 생산하고 저장하는 체계도 발전하였다. 한양 도성 주변에서 김치의 주요 재료인 무와 배추 등 채소가 대량으로 재배되었다. 한편 신대륙 작물인 고추가 16세기 말 조선에 전래된 이후 17세기부터 점차 민간에 보급되면서 김치의 제조법에도 변화가 나타났다. 이 밖에도 동치미, 배추김치, 동가김치, 전복김치, 굴김치 등 다양한 김치 제조법이 소개되어 있다. 이처럼 조선 후기에는 고추와 젓갈 등 다양한 재료를 이용한 김치가 발전하였는데, 특히 젓갈은 지역마다 생산되는 수산물과 식생활 환경에 따라 종류와 제조법이 다양해졌으며, 이에 따라 각 지역의 자연환경과 식문화가 반영된 고유한 김치문화가 형성되었다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "김치",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EA%B9%80%EC%B9%98&oldid=42974352",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42974352,
+    "edit": "trích 7 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-5-ko2-kimchi-2-1",
+     "section": "read",
+     "type": "medium",
+     "q": "조선 후기에 김치가 발전한 배경으로 맞는 것을 고르십시오.",
+     "options": [
+      "고추와 젓갈 같은 다양한 재료를 이용하게 되었기 때문이다.",
+      "신라에서 불교가 들어와 채식이 널리 유행하게 되었기 때문이다.",
+      "한양 밖에서는 무와 배추를 재배할 수 없었기 때문이다.",
+      "고추가 16세기 초에 이미 널리 보급되었기 때문이다."
+     ],
+     "answer": 0,
+     "evidence": "조선 후기에는 고추와 젓갈 등 다양한 재료를 이용한 김치가 발전하였는데",
+     "why": {
+      "en": "(1) “조선 후기에는 고추와 젓갈 등 다양한 재료를 이용한 김치가 발전하였는데” – late Joseon kimchi developed by using varied ingredients such as chili pepper and salted seafood.",
+      "vi": "(1) “조선 후기에는 고추와 젓갈 등 다양한 재료를 이용한 김치가 발전하였는데” – cuối thời Joseon, kimchi phát triển nhờ dùng nhiều nguyên liệu như ớt và mắm.",
+      "es": "(1) “조선 후기에는 고추와 젓갈 등 다양한 재료를 이용한 김치가 발전하였는데” – a fines de Joseon el kimchi se desarrolló con ingredientes variados como chile y salazones.",
+      "pt": "(1) “조선 후기에는 고추와 젓갈 등 다양한 재료를 이용한 김치가 발전하였는데” – no fim de Joseon o kimchi evoluiu com ingredientes variados como pimenta e frutos do mar salgados.",
+      "fr": "(1) “조선 후기에는 고추와 젓갈 등 다양한 재료를 이용한 김치가 발전하였는데” – à la fin de Joseon, le kimchi s’est développé avec des ingrédients variés comme le piment et les saumures.",
+      "de": "(1) “조선 후기에는 고추와 젓갈 등 다양한 재료를 이용한 김치가 발전하였는데” – in später Joseon-Zeit entwickelte sich Kimchi mit Zutaten wie Chili und Salzfisch.",
+      "id": "(1) “조선 후기에는 고추와 젓갈 등 다양한 재료를 이용한 김치가 발전하였는데” – pada akhir Joseon kimchi berkembang dengan bahan beragam seperti cabai dan ikan asin.",
+      "th": "(1) “조선 후기에는 고추와 젓갈 등 다양한 재료를 이용한 김치가 발전하였는데” – ปลายสมัยโชซอนกิมจิพัฒนาขึ้นด้วยวัตถุดิบหลากหลาย เช่น พริกและของหมักเค็ม",
+      "zh": "(1) “조선 후기에는 고추와 젓갈 등 다양한 재료를 이용한 김치가 발전하였는데” – 朝鲜后期泡菜因使用辣椒和腌制海鲜等多种材料而发展。",
+      "ja": "(1) “조선 후기에는 고추와 젓갈 등 다양한 재료를 이용한 김치가 발전하였는데” – 朝鮮後期には唐辛子や塩辛などさまざまな材料を使ったキムチが発展しました。",
+      "ko": "(1) “조선 후기에는 고추와 젓갈 등 다양한 재료를 이용한 김치가 발전하였는데” – 조선 후기에는 고추와 젓갈 같은 여러 재료를 쓴 김치가 발전했어요.",
+      "hi": "(1) “조선 후기에는 고추와 젓갈 등 다양한 재료를 이용한 김치가 발전하였는데” – जोसोन के अंत में मिर्च और नमकीन समुद्री उत्पाद जैसी कई सामग्री से किमची विकसित हुई।",
+      "ar": "(1) “조선 후기에는 고추와 젓갈 등 다양한 재료를 이용한 김치가 발전하였는데” – في أواخر جوسون تطوّر الكيمتشي باستخدام مكونات متنوعة كالفلفل والمخللات البحرية.",
+      "ru": "(1) “조선 후기에는 고추와 젓갈 등 다양한 재료를 이용한 김치가 발전하였는데” – в позднем Чосоне кимчи развивалось благодаря разным ингредиентам — перцу, солёным морепродуктам.",
+      "tr": "(1) “조선 후기에는 고추와 젓갈 등 다양한 재료를 이용한 김치가 발전하였는데” – geç Joseon’da biber ve tuzlu deniz ürünleri gibi çeşitli malzemelerle kimchi gelişti."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-5-ko2-kimchi-2-2",
+     "section": "read",
+     "type": "medium",
+     "q": "고추가 김치에 미친 영향으로 맞는 것을 고르십시오.",
+     "options": [
+      "고추 때문에 김치를 더 이상 발효시키지 않게 되었다.",
+      "고추는 신라 시대부터 김치에 쓰였다.",
+      "고추가 들어온 뒤 무와 배추는 더 이상 쓰이지 않게 되었다.",
+      "17세기부터 민간에 퍼지면서 김치 만드는 방법이 달라졌다."
+     ],
+     "answer": 3,
+     "evidence": "17세기부터 점차 민간에 보급되면서 김치의 제조법에도 변화가 나타났다",
+     "why": {
+      "en": "(4) “17세기부터 점차 민간에 보급되면서 김치의 제조법에도 변화가 나타났다” – from the 17th century chili spread among ordinary people and changed how kimchi was made.",
+      "vi": "(4) “17세기부터 점차 민간에 보급되면서 김치의 제조법에도 변화가 나타났다” – từ thế kỷ 17 ớt lan trong dân gian và làm thay đổi cách làm kimchi.",
+      "es": "(4) “17세기부터 점차 민간에 보급되면서 김치의 제조법에도 변화가 나타났다” – desde el siglo XVII el chile se difundió entre el pueblo y cambió la forma de hacer kimchi.",
+      "pt": "(4) “17세기부터 점차 민간에 보급되면서 김치의 제조법에도 변화가 나타났다” – a partir do século XVII a pimenta se espalhou entre o povo e mudou o preparo do kimchi.",
+      "fr": "(4) “17세기부터 점차 민간에 보급되면서 김치의 제조법에도 변화가 나타났다” – dès le XVIIe siècle, le piment se répand dans le peuple et change la façon de faire le kimchi.",
+      "de": "(4) “17세기부터 점차 민간에 보급되면서 김치의 제조법에도 변화가 나타났다” – ab dem 17. Jahrhundert verbreitete sich Chili im Volk und veränderte die Zubereitung von Kimchi.",
+      "id": "(4) “17세기부터 점차 민간에 보급되면서 김치의 제조법에도 변화가 나타났다” – sejak abad ke-17 cabai menyebar di masyarakat dan mengubah cara membuat kimchi.",
+      "th": "(4) “17세기부터 점차 민간에 보급되면서 김치의 제조법에도 변화가 나타났다” – ตั้งแต่ศตวรรษที่ 17 พริกแพร่หลายในหมู่ประชาชนและเปลี่ยนวิธีทำกิมจิ",
+      "zh": "(4) “17세기부터 점차 민간에 보급되면서 김치의 제조법에도 변화가 나타났다” – 从17世纪起辣椒逐渐传到民间，泡菜的做法也随之改变。",
+      "ja": "(4) “17세기부터 점차 민간에 보급되면서 김치의 제조법에도 변화가 나타났다” – 17世紀から唐辛子が庶民に広まり、キムチの作り方に変化が現れました。",
+      "ko": "(4) “17세기부터 점차 민간에 보급되면서 김치의 제조법에도 변화가 나타났다” – 17세기부터 고추가 민간에 퍼지며 김치 만드는 법이 달라졌어요.",
+      "hi": "(4) “17세기부터 점차 민간에 보급되면서 김치의 제조법에도 변화가 나타났다” – 17वीं सदी से मिर्च आम लोगों में फैली और किमची बनाने का तरीका बदल गया।",
+      "ar": "(4) “17세기부터 점차 민간에 보급되면서 김치의 제조법에도 변화가 나타났다” – منذ القرن السابع عشر انتشر الفلفل بين العامة فتغيّرت طريقة صنع الكيمتشي.",
+      "ru": "(4) “17세기부터 점차 민간에 보급되면서 김치의 제조법에도 변화가 나타났다” – с XVII века перец распространился в народе и изменил способ приготовления кимчи.",
+      "tr": "(4) “17세기부터 점차 민간에 보급되면서 김치의 제조법에도 변화가 나타났다” – 17. yüzyıldan itibaren biber halka yayıldı ve kimchinin yapılışı değişti."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-bulguk-1",
+   "type": "medium",
+   "text": "1995년 유네스코 세계문화유산으로 석굴암과 함께 지정되었다. 불국사는 대한불교조계종 제11교구 본사이다. 대표적인 소속 말사는 분황사, 기림사, 골굴사, 불영사 등이 있고, 대표적인 암자로는 석굴암 등이 있다. 신라인들은 경주 토함산을 호국의 산으로 신성시 했기에, 안개를 토하듯 뱉어내는 토함산에 최고의 사찰을 짓고 싶어 했다. 그 결과물이 바로 불국사와 석굴암이다. 흔히 재상 김대성이 창건하였다고 알려져 있지만, 사실은 신라 법흥왕의 어머니인 영제부인이 528년에 창건하였고, 삼국통일 후에 재상 김대성이 크게 중창하여 오늘날의 모습을 갖추었다. 지금은 토함산을 둘러서 석굴암으로 바로 가는 도로가 있지만, 아주 옛날에는 경주 시민들이 소풍을 가면 불국사 등산로로 석굴암을 갔었다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "불국사",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EB%B6%88%EA%B5%AD%EC%82%AC&oldid=42683390",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42683390,
+    "edit": "trích 7 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-5-ko2-bulguk-1-1",
+     "section": "read",
+     "type": "medium",
+     "q": "불국사를 처음 세운 사람으로 이 글에서 말하는 것을 고르십시오.",
+     "options": [
+      "법흥왕의 어머니인 영제부인이 528년에 창건했다.",
+      "재상 김대성이 삼국통일 전에 처음부터 혼자 창건했다.",
+      "삼국통일 후에 경덕왕이 처음 세웠다.",
+      "경주 시민들이 소풍을 가며 세웠다."
+     ],
+     "answer": 0,
+     "evidence": "사실은 신라 법흥왕의 어머니인 영제부인이 528년에 창건하였고",
+     "why": {
+      "en": "(1) “사실은 신라 법흥왕의 어머니인 영제부인이 528년에 창건하였고” – in fact Yeongje, mother of King Beopheung, founded it in 528.",
+      "vi": "(1) “사실은 신라 법흥왕의 어머니인 영제부인이 528년에 창건하였고” – thực ra bà Yeongje, mẹ vua Beopheung, đã lập chùa vào năm 528.",
+      "es": "(1) “사실은 신라 법흥왕의 어머니인 영제부인이 528년에 창건하였고” – en realidad la fundó en 528 Yeongje, madre del rey Beopheung.",
+      "pt": "(1) “사실은 신라 법흥왕의 어머니인 영제부인이 528년에 창건하였고” – na verdade foi fundado em 528 por Yeongje, mãe do rei Beopheung.",
+      "fr": "(1) “사실은 신라 법흥왕의 어머니인 영제부인이 528년에 창건하였고” – en fait, c’est Yeongje, mère du roi Beopheung, qui l’a fondé en 528.",
+      "de": "(1) “사실은 신라 법흥왕의 어머니인 영제부인이 528년에 창건하였고” – tatsächlich gründete es 528 Yeongje, die Mutter von König Beopheung.",
+      "id": "(1) “사실은 신라 법흥왕의 어머니인 영제부인이 528년에 창건하였고” – sebenarnya Yeongje, ibu Raja Beopheung, mendirikannya pada 528.",
+      "th": "(1) “사실은 신라 법흥왕의 어머니인 영제부인이 528년에 창건하였고” – ความจริงคือพระมารดาของพระเจ้าบอบฮึง คือยองเจ ทรงสร้างเมื่อ ค.ศ. 528",
+      "zh": "(1) “사실은 신라 법흥왕의 어머니인 영제부인이 528년에 창건하였고” – 其实是法兴王的母亲迎帝夫人在528年创建的。",
+      "ja": "(1) “사실은 신라 법흥왕의 어머니인 영제부인이 528년에 창건하였고” – 実は新羅の法興王の母である迎帝夫人が528年に創建しました。",
+      "ko": "(1) “사실은 신라 법흥왕의 어머니인 영제부인이 528년에 창건하였고” – 사실은 법흥왕의 어머니 영제부인이 528년에 세웠어요.",
+      "hi": "(1) “사실은 신라 법흥왕의 어머니인 영제부인이 528년에 창건하였고” – असल में इसे 528 में राजा बेओपहुंग की माँ येओंगजे ने बनवाया था।",
+      "ar": "(1) “사실은 신라 법흥왕의 어머니인 영제부인이 528년에 창건하였고” – في الحقيقة أسّستها يونغجي والدة الملك بوبهونغ عام 528.",
+      "ru": "(1) “사실은 신라 법흥왕의 어머니인 영제부인이 528년에 창건하였고” – на самом деле его основала в 528 году Ёнчже, мать вана Попхына.",
+      "tr": "(1) “사실은 신라 법흥왕의 어머니인 영제부인이 528년에 창건하였고” – Aslında 528’de Kral Beopheung’un annesi Yeongje kurmuştur."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-5-ko2-bulguk-1-2",
+     "section": "read",
+     "type": "medium",
+     "q": "신라인들이 토함산에 사찰을 지으려 한 이유를 고르십시오.",
+     "options": [
+      "토함산이 경주 시내에서 가장 가까운 산이었기 때문이다.",
+      "석굴암으로 가는 도로가 이미 있었기 때문이다.",
+      "토함산을 나라를 지키는 신성한 산으로 여겼기 때문이다.",
+      "유네스코에 등록하기 위해서였기 때문이다."
+     ],
+     "answer": 2,
+     "evidence": "신라인들은 경주 토함산을 호국의 산으로 신성시 했기에",
+     "why": {
+      "en": "(3) “신라인들은 경주 토함산을 호국의 산으로 신성시 했기에” – the Silla people held Tohamsan as a sacred mountain protecting the nation.",
+      "vi": "(3) “신라인들은 경주 토함산을 호국의 산으로 신성시 했기에” – người Silla coi núi Tohamsan là ngọn núi thiêng bảo vệ đất nước.",
+      "es": "(3) “신라인들은 경주 토함산을 호국의 산으로 신성시 했기에” – los de Silla veneraban el monte Tohamsan como montaña sagrada que protegía el país.",
+      "pt": "(3) “신라인들은 경주 토함산을 호국의 산으로 신성시 했기에” – o povo de Silla venerava o monte Tohamsan como montanha sagrada que protegia o país.",
+      "fr": "(3) “신라인들은 경주 토함산을 호국의 산으로 신성시 했기에” – les gens de Silla vénéraient le mont Tohamsan comme montagne sacrée protégeant le pays.",
+      "de": "(3) “신라인들은 경주 토함산을 호국의 산으로 신성시 했기에” – die Silla-Leute verehrten den Tohamsan als heiligen, das Land schützenden Berg.",
+      "id": "(3) “신라인들은 경주 토함산을 호국의 산으로 신성시 했기에” – orang Silla menganggap Gunung Tohamsan sebagai gunung suci pelindung negara.",
+      "th": "(3) “신라인들은 경주 토함산을 호국의 산으로 신성시 했기에” – ชาวชิลลาถือว่าภูเขาทฮัมซานเป็นภูเขาศักดิ์สิทธิ์ที่ปกป้องประเทศ",
+      "zh": "(3) “신라인들은 경주 토함산을 호국의 산으로 신성시 했기에” – 新罗人把吐含山视为守护国家的神圣之山。",
+      "ja": "(3) “신라인들은 경주 토함산을 호국의 산으로 신성시 했기에” – 新羅の人々は吐含山を護国の山として神聖視しました。",
+      "ko": "(3) “신라인들은 경주 토함산을 호국의 산으로 신성시 했기에” – 신라 사람들은 토함산을 나라를 지키는 신성한 산으로 여겼어요.",
+      "hi": "(3) “신라인들은 경주 토함산을 호국의 산으로 신성시 했기에” – सिल्ला के लोग तोहामसान को देश की रक्षा करने वाला पवित्र पर्वत मानते थे।",
+      "ar": "(3) “신라인들은 경주 토함산을 호국의 산으로 신성시 했기에” – اعتبر أهل سيلا جبل توهامسان جبلًا مقدسًا يحمي البلاد.",
+      "ru": "(3) “신라인들은 경주 토함산을 호국의 산으로 신성시 했기에” – жители Силла считали гору Тхамхамсан священной, защищающей страну.",
+      "tr": "(3) “신라인들은 경주 토함산을 호국의 산으로 신성시 했기에” – Sillalılar Tohamsan’ı ülkeyi koruyan kutsal dağ saydı."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-bulguk-2",
+   "type": "long",
+   "text": "불국사의 창건에 대해서는 여러 기록이 전해지며, 내용에 차이가 있다. 김대성은 공사를 완공하지 못하고 사망하였으며, 이후 국가가 이어받아 약 30여 년 만에 완성하였다. 당시 불국사는 대웅전, 다보탑·석가탑, 청운교·백운교, 극락전, 무설전, 비로전 등 주요 건물을 포함하여 약 80여 종, 2,000칸 규모의 장대한 가람을 이루었다고 전한다. 불국사는 임진왜란 시기인 1593년 5월 왜군의 방화와 파괴로 인해 큰 피해를 입었다. 당시 의병과 승군의 활동으로 불국사가 전란에 휘말리면서 약 2,000여 칸에 달하는 대가람이 전소되었다고 전한다. 1805년 비로전 중수를 끝으로 중수 기록은 더 이상 나타나지 않는다. 조선 후기 국운의 쇠퇴와 함께 불국사의 사운도 약화되어 많은 건물이 파손되거나 도난당하는 등 어려움을 겪었다. 일제강점기인 1924년 불국사에서는 대규모 개수공사가 실시되어 다보탑의 해체 보수와 법당의 중수가 이루어졌다. 그러나 이 과정에서 다보탑 속에 있던 사리장치가 행방불명되었으며, 유물의 복원과 보존에 대한 철저한 검증이 이루어지지 않아 일제의 문화정책 속에서 수난을 겪었다. 광복 이후인 1966년 석가탑의 해체 복원 등 부분적인 보수가 있었고, 1969년에는 불국사 복원위원회가 구성되었다. 1970년 2월 공사에 착수하여 1973년 6월 대규모 복원 공사가 완료되었다. 이 공사로 주춧돌과 빈터만 남아 있던 무설전, 관음전, 비로전, 경루, 회랑 등이 복원되었으며, 대웅전, 극락전, 범영루, 자하문 등이 새롭게 단장되었다. 2008년 12월부터 2009년 12월까지 다보탑 해체 수리 작업이 진행되었고, 2012년부터 시작된 석가탑 해체 복원 작업은 2015년에 마무리되었다. 이 과정에서 사리장엄구가 다시 봉안되었다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "불국사",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EB%B6%88%EA%B5%AD%EC%82%AC&oldid=42683390",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42683390,
+    "edit": "trích 14 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-5-ko2-bulguk-2-1",
+     "section": "read",
+     "type": "long",
+     "q": "임진왜란 때 불국사에 일어난 일을 고르십시오.",
+     "options": [
+      "의병과 승군의 활약 덕분에 불국사는 한 채도 피해를 입지 않았다.",
+      "왜군의 방화로 큰 피해를 입고 대부분의 건물이 불탔다.",
+      "이때 처음으로 석가탑이 해체 복원되었다.",
+      "국가가 약 30년에 걸쳐 새로 완성했다."
+     ],
+     "answer": 1,
+     "evidence": "1593년 5월 왜군의 방화와 파괴로 인해 큰 피해를 입었다",
+     "why": {
+      "en": "(2) “1593년 5월 왜군의 방화와 파괴로 인해 큰 피해를 입었다” – in May 1593 Japanese troops burned and wrecked it, causing great damage.",
+      "vi": "(2) “1593년 5월 왜군의 방화와 파괴로 인해 큰 피해를 입었다” – tháng 5 năm 1593 quân Nhật đốt phá khiến chùa bị thiệt hại nặng.",
+      "es": "(2) “1593년 5월 왜군의 방화와 파괴로 인해 큰 피해를 입었다” – en mayo de 1593 las tropas japonesas lo quemaron y destruyeron, causando grandes daños.",
+      "pt": "(2) “1593년 5월 왜군의 방화와 파괴로 인해 큰 피해를 입었다” – em maio de 1593 as tropas japonesas o incendiaram e destruíram, causando grandes danos.",
+      "fr": "(2) “1593년 5월 왜군의 방화와 파괴로 인해 큰 피해를 입었다” – en mai 1593, les troupes japonaises l’incendièrent et le détruisirent gravement.",
+      "de": "(2) “1593년 5월 왜군의 방화와 파괴로 인해 큰 피해를 입었다” – im Mai 1593 steckten japanische Truppen es in Brand und richteten schwere Schäden an.",
+      "id": "(2) “1593년 5월 왜군의 방화와 파괴로 인해 큰 피해를 입었다” – pada Mei 1593 pasukan Jepang membakar dan merusaknya dengan parah.",
+      "th": "(2) “1593년 5월 왜군의 방화와 파괴로 인해 큰 피해를 입었다” – เดือนพฤษภาคม 1593 ทหารญี่ปุ่นเผาและทำลายจนเสียหายหนัก",
+      "zh": "(2) “1593년 5월 왜군의 방화와 파괴로 인해 큰 피해를 입었다” – 1593年5月，日军纵火破坏，使其遭受重创。",
+      "ja": "(2) “1593년 5월 왜군의 방화와 파괴로 인해 큰 피해를 입었다” – 1593年5月、日本軍の放火と破壊により大きな被害を受けました。",
+      "ko": "(2) “1593년 5월 왜군의 방화와 파괴로 인해 큰 피해를 입었다” – 1593년 5월 왜군이 불을 지르고 부수어 큰 피해를 입었어요.",
+      "hi": "(2) “1593년 5월 왜군의 방화와 파괴로 인해 큰 피해를 입었다” – मई 1593 में जापानी सेना ने आग लगाकर और तोड़फोड़ करके भारी नुकसान पहुँचाया।",
+      "ar": "(2) “1593년 5월 왜군의 방화와 파괴로 인해 큰 피해를 입었다” – في مايو 1593 أحرقته القوات اليابانية ودمرته فلحق به ضرر كبير.",
+      "ru": "(2) “1593년 5월 왜군의 방화와 파괴로 인해 큰 피해를 입었다” – в мае 1593 года японские войска сожгли и разрушили его, нанеся большой ущерб.",
+      "tr": "(2) “1593년 5월 왜군의 방화와 파괴로 인해 큰 피해를 입었다” – Mayıs 1593’te Japon askerleri yakıp yıktı ve büyük zarar gördü."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-5-ko2-bulguk-2-2",
+     "section": "read",
+     "type": "long",
+     "q": "1970년대 복원 공사에 대한 설명으로 맞는 것을 고르십시오.",
+     "options": [
+      "1924년에 시작해 1966년에 마무리되었다.",
+      "2008년 12월에 시작해 2015년에 석가탑 복원과 함께 마무리되었다.",
+      "1969년에 복원위원회 없이 곧바로 끝났다.",
+      "1970년에 시작해 1973년에 대규모 복원이 마무리되었다."
+     ],
+     "answer": 3,
+     "evidence": "1970년 2월 공사에 착수하여 1973년 6월 대규모 복원 공사가 완료되었다",
+     "why": {
+      "en": "(4) “1970년 2월 공사에 착수하여 1973년 6월 대규모 복원 공사가 완료되었다” – work began in February 1970 and the large-scale restoration finished in June 1973.",
+      "vi": "(4) “1970년 2월 공사에 착수하여 1973년 6월 대규모 복원 공사가 완료되었다” – công trình khởi công tháng 2/1970 và trùng tu quy mô lớn hoàn tất tháng 6/1973.",
+      "es": "(4) “1970년 2월 공사에 착수하여 1973년 6월 대규모 복원 공사가 완료되었다” – las obras comenzaron en febrero de 1970 y la gran restauración terminó en junio de 1973.",
+      "pt": "(4) “1970년 2월 공사에 착수하여 1973년 6월 대규모 복원 공사가 완료되었다” – as obras começaram em fevereiro de 1970 e a grande restauração terminou em junho de 1973.",
+      "fr": "(4) “1970년 2월 공사에 착수하여 1973년 6월 대규모 복원 공사가 완료되었다” – les travaux débutèrent en février 1970 et la grande restauration s’acheva en juin 1973.",
+      "de": "(4) “1970년 2월 공사에 착수하여 1973년 6월 대규모 복원 공사가 완료되었다” – die Arbeiten begannen im Februar 1970, die große Restaurierung endete im Juni 1973.",
+      "id": "(4) “1970년 2월 공사에 착수하여 1973년 6월 대규모 복원 공사가 완료되었다” – pekerjaan dimulai Februari 1970 dan pemugaran besar selesai Juni 1973.",
+      "th": "(4) “1970년 2월 공사에 착수하여 1973년 6월 대규모 복원 공사가 완료되었다” – เริ่มงานเดือนกุมภาพันธ์ 1970 และบูรณะครั้งใหญ่เสร็จเดือนมิถุนายน 1973",
+      "zh": "(4) “1970년 2월 공사에 착수하여 1973년 6월 대규모 복원 공사가 완료되었다” – 工程1970年2月动工，1973年6月大规模修复完成。",
+      "ja": "(4) “1970년 2월 공사에 착수하여 1973년 6월 대규모 복원 공사가 완료되었다” – 1970年2月に着工し、1973年6月に大規模な復元工事が完了しました。",
+      "ko": "(4) “1970년 2월 공사에 착수하여 1973년 6월 대규모 복원 공사가 완료되었다” – 1970년 2월에 공사를 시작해 1973년 6월에 대규모 복원을 마쳤어요.",
+      "hi": "(4) “1970년 2월 공사에 착수하여 1973년 6월 대규모 복원 공사가 완료되었다” – फ़रवरी 1970 में काम शुरू हुआ और जून 1973 में बड़ा जीर्णोद्धार पूरा हुआ।",
+      "ar": "(4) “1970년 2월 공사에 착수하여 1973년 6월 대규모 복원 공사가 완료되었다” – بدأ العمل في فبراير 1970 وانتهى الترميم الكبير في يونيو 1973.",
+      "ru": "(4) “1970년 2월 공사에 착수하여 1973년 6월 대규모 복원 공사가 완료되었다” – работы начались в феврале 1970 года, а масштабная реставрация завершилась в июне 1973 года.",
+      "tr": "(4) “1970년 2월 공사에 착수하여 1973년 6월 대규모 복원 공사가 완료되었다” – Çalışma Şubat 1970’te başladı, büyük restorasyon Haziran 1973’te tamamlandı."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-5-ko2-bulguk-2-3",
+     "section": "read",
+     "type": "long",
+     "q": "1924년 개수공사 과정에서 일어난 일을 고르십시오.",
+     "options": [
+      "다보탑 속의 사리장치가 행방불명되었다.",
+      "다보탑 속의 사리장엄구가 다시 봉안되었다.",
+      "석가탑이 완전히 새로 지어졌다.",
+      "불국사의 건물이 모두 전소되었다."
+     ],
+     "answer": 0,
+     "evidence": "다보탑 속에 있던 사리장치가 행방불명되었으며",
+     "why": {
+      "en": "(1) “다보탑 속에 있던 사리장치가 행방불명되었으며” – the reliquary inside Dabotap went missing.",
+      "vi": "(1) “다보탑 속에 있던 사리장치가 행방불명되었으며” – bộ pháp khí xá lợi trong tháp Dabotap bị thất lạc.",
+      "es": "(1) “다보탑 속에 있던 사리장치가 행방불명되었으며” – el relicario del interior de Dabotap desapareció.",
+      "pt": "(1) “다보탑 속에 있던 사리장치가 행방불명되었으며” – o relicário dentro de Dabotap desapareceu.",
+      "fr": "(1) “다보탑 속에 있던 사리장치가 행방불명되었으며” – le reliquaire à l’intérieur de Dabotap a disparu.",
+      "de": "(1) “다보탑 속에 있던 사리장치가 행방불명되었으며” – das Reliquiar im Inneren von Dabotap ging verloren.",
+      "id": "(1) “다보탑 속에 있던 사리장치가 행방불명되었으며” – wadah relik di dalam Dabotap hilang.",
+      "th": "(1) “다보탑 속에 있던 사리장치가 행방불명되었으며” – ที่เก็บพระธาตุภายในเจดีย์ทาโบทับสูญหายไป",
+      "zh": "(1) “다보탑 속에 있던 사리장치가 행방불명되었으며” – 多宝塔内的舍利装置下落不明。",
+      "ja": "(1) “다보탑 속에 있던 사리장치가 행방불명되었으며” – 多宝塔の中にあった舎利装置が行方不明になりました。",
+      "ko": "(1) “다보탑 속에 있던 사리장치가 행방불명되었으며” – 다보탑 안의 사리 장치가 어디 갔는지 알 수 없게 되었어요.",
+      "hi": "(1) “다보탑 속에 있던 사리장치가 행방불명되었으며” – दाबोतप के अंदर रखा अवशेष-पात्र लापता हो गया।",
+      "ar": "(1) “다보탑 속에 있던 사리장치가 행방불명되었으며” – فُقد حافظ الآثار المقدسة الموجود داخل برج دابوتاب.",
+      "ru": "(1) “다보탑 속에 있던 사리장치가 행방불명되었으며” – реликварий внутри пагоды Дабот пропал.",
+      "tr": "(1) “다보탑 속에 있던 사리장치가 행방불명되었으며” – Dabotap’ın içindeki emanet kabı kayboldu."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-bulguk-3",
+   "type": "medium",
+   "text": "줄거리에 따르면, 모량리의 여자 경조가 아들 대성을 부자인 복안의 집에서 머슴으로 살게 하였고, 대성은 법회에 밭을 보시하며 내세의 복을 기원하였다. 이후 대성이 죽자 그의 영혼이 국재 김문량의 집에 다시 태어났으며, 태어난 아이의 손에는 ‘대성’이라 새겨진 금간자가 있어 이름을 대성이라 하였다. 그는 장성하여 사냥을 하던 중 곰을 잡았고, 꿈에 곰이 나타나 사찰을 지어 달라고 요구하자 장수사를 세웠다. 대성은 현생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 창건하였으며, 신림과 표훈 두 성사를 청해 머물게 하였다. 사찰 기록에는 김대성이 경덕왕 10년에 불국사를 짓기 시작하여 혜공왕 때 사망하자 국가가 공사를 이어 완성했다고 전한다. 불국사 설화는 이러한 요소들을 결합하여 전생과 현생의 부모에 대한 효행을 주제로 한 창건 연기 설화로 재편된 것으로 추정된다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "불국사",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EB%B6%88%EA%B5%AD%EC%82%AC&oldid=42683390",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42683390,
+    "edit": "trích 6 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-5-ko2-bulguk-3-1",
+     "section": "read",
+     "type": "medium",
+     "q": "설화에 따라 대성이 불국사와 석불사를 지은 이유를 고르십시오.",
+     "options": [
+      "왕의 명령을 받았기 때문이었다.",
+      "꿈에 나타난 곰의 부탁을 기념하기 위해서였다.",
+      "현생의 부모와 전생의 부모를 위해서였다.",
+      "가난한 사람들에게 집을 주기 위해서였다."
+     ],
+     "answer": 2,
+     "evidence": "대성은 현생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 창건하였으며",
+     "why": {
+      "en": "(3) “대성은 현생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 창건하였으며” – Daeseong built Bulguksa for his present parents and Seokbulsa for his past-life parents.",
+      "vi": "(3) “대성은 현생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 창건하였으며” – Daeseong dựng Bulguksa cho cha mẹ kiếp này và Seokbulsa cho cha mẹ kiếp trước.",
+      "es": "(3) “대성은 현생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 창건하였으며” – Daeseong construyó Bulguksa por sus padres actuales y Seokbulsa por los de su vida anterior.",
+      "pt": "(3) “대성은 현생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 창건하였으며” – Daeseong construiu Bulguksa pelos pais desta vida e Seokbulsa pelos da vida anterior.",
+      "fr": "(3) “대성은 현생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 창건하였으며” – Daeseong bâtit Bulguksa pour ses parents actuels et Seokbulsa pour ceux de sa vie antérieure.",
+      "de": "(3) “대성은 현생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 창건하였으며” – Daeseong baute Bulguksa für seine jetzigen und Seokbulsa für seine früheren Eltern.",
+      "id": "(3) “대성은 현생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 창건하였으며” – Daeseong membangun Bulguksa untuk orang tua kini dan Seokbulsa untuk orang tua kehidupan lampau.",
+      "th": "(3) “대성은 현생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 창건하였으며” – แทซองสร้างพุลกุกซาเพื่อพ่อแม่ชาตินี้ และซอกพุลซาเพื่อพ่อแม่ชาติก่อน",
+      "zh": "(3) “대성은 현생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 창건하였으며” – 大成为今生父母建了佛国寺，为前世父母建了石佛寺。",
+      "ja": "(3) “대성은 현생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 창건하였으며” – 大成は現世の両親のために仏国寺を、前世の両親のために石仏寺を創建しました。",
+      "ko": "(3) “대성은 현생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 창건하였으며” – 대성은 이번 생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 세웠어요.",
+      "hi": "(3) “대성은 현생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 창건하였으며” – डेसोंग ने इस जन्म के माता-पिता के लिए बुल्गुक्सा और पिछले जन्म के माता-पिता के लिए सोकबुल्सा बनवाया।",
+      "ar": "(3) “대성은 현생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 창건하였으며” – بنى داي سونغ بولغوكسا لوالديه الحاليين وسوكبولسا لوالديه في حياته السابقة.",
+      "ru": "(3) “대성은 현생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 창건하였으며” – Тэсон построил Пульгукса для нынешних родителей, а Соккульса — для родителей прошлой жизни.",
+      "tr": "(3) “대성은 현생의 부모를 위해 불국사를, 전생의 부모를 위해 석불사를 창건하였으며” – Daeseong, Bulguksa’yı bu hayattaki, Seokbulsa’yı önceki hayattaki ebeveynleri için yaptırdı."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-5-ko2-bulguk-3-2",
+     "section": "read",
+     "type": "medium",
+     "q": "사찰 기록에 따른 불국사 건립 과정으로 맞는 것을 고르십시오.",
+     "options": [
+      "김대성이 혜공왕 때까지 혼자서 모든 공사를 완성했다.",
+      "혜공왕이 경덕왕 10년에 건립을 시작했다.",
+      "신림과 표훈이 공사를 대신 끝냈다.",
+      "김대성이 죽은 뒤 국가가 공사를 이어 완성했다."
+     ],
+     "answer": 3,
+     "evidence": "혜공왕 때 사망하자 국가가 공사를 이어 완성했다고 전한다",
+     "why": {
+      "en": "(4) “혜공왕 때 사망하자 국가가 공사를 이어 완성했다고 전한다” – after he died in King Hyegong’s reign, the state continued and completed the work.",
+      "vi": "(4) “혜공왕 때 사망하자 국가가 공사를 이어 완성했다고 전한다” – sau khi ông mất dưới thời vua Hyegong, nhà nước tiếp tục và hoàn thành công trình.",
+      "es": "(4) “혜공왕 때 사망하자 국가가 공사를 이어 완성했다고 전한다” – tras su muerte bajo el rey Hyegong, el Estado continuó y terminó la obra.",
+      "pt": "(4) “혜공왕 때 사망하자 국가가 공사를 이어 완성했다고 전한다” – após sua morte no reinado de Hyegong, o Estado continuou e concluiu a obra.",
+      "fr": "(4) “혜공왕 때 사망하자 국가가 공사를 이어 완성했다고 전한다” – après sa mort sous le roi Hyegong, l’État poursuivit et acheva les travaux.",
+      "de": "(4) “혜공왕 때 사망하자 국가가 공사를 이어 완성했다고 전한다” – nach seinem Tod unter König Hyegong setzte der Staat den Bau fort und beendete ihn.",
+      "id": "(4) “혜공왕 때 사망하자 국가가 공사를 이어 완성했다고 전한다” – setelah ia wafat pada masa Raja Hyegong, negara melanjutkan dan menyelesaikan pembangunan.",
+      "th": "(4) “혜공왕 때 사망하자 국가가 공사를 이어 완성했다고 전한다” – เมื่อเขาเสียชีวิตสมัยพระเจ้าเฮกง รัฐสานต่อจนแล้วเสร็จ",
+      "zh": "(4) “혜공왕 때 사망하자 국가가 공사를 이어 완성했다고 전한다” – 他在惠恭王时去世后，由国家接着完成了工程。",
+      "ja": "(4) “혜공왕 때 사망하자 국가가 공사를 이어 완성했다고 전한다” – 恵恭王の時に亡くなると、国家が工事を引き継いで完成させたと伝えられます。",
+      "ko": "(4) “혜공왕 때 사망하자 국가가 공사를 이어 완성했다고 전한다” – 혜공왕 때 그가 죽자 나라에서 공사를 이어 마무리했다고 해요.",
+      "hi": "(4) “혜공왕 때 사망하자 국가가 공사를 이어 완성했다고 전한다” – ह्येगोंग के शासन में उनकी मृत्यु होने पर राज्य ने काम जारी रखकर पूरा किया।",
+      "ar": "(4) “혜공왕 때 사망하자 국가가 공사를 이어 완성했다고 전한다” – بعد وفاته في عهد الملك هيغونغ واصلت الدولة العمل وأتمّته.",
+      "ru": "(4) “혜공왕 때 사망하자 국가가 공사를 이어 완성했다고 전한다” – после его смерти при ване Хегоне государство продолжило и завершило строительство.",
+      "tr": "(4) “혜공왕 때 사망하자 국가가 공사를 이어 완성했다고 전한다” – Kral Hyegong döneminde ölünce devlet inşaatı sürdürüp tamamladı."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-bulguk-4",
+   "type": "medium",
+   "text": "재상 김대성이 불국사를 중창하고 석굴암을 창건하였다는 내용은 삼국유사의 내용을 따르고 있다. 하지만 불국사와 석굴암의 규모를 보면, 한 나라의 국력을 쏟아부어야 할 정도이다. 이걸 왕이 아닌 재상이 건축했다고 보기에는 무리가 있다. 원래 불국사는 경덕왕이 아버지 성덕왕을 기리기 위해 중창하였고, 석굴암도 마찬가지로 이유로 창건하였다고 한다. 하지만 아들 혜공왕이 시해당하면서 통일신라의 왕위는 순수한 진골 혈통과 단절되어 버렸다. 후에 왕위에 오른 원성왕은 성덕왕과 경덕왕의 사당까지 없애버린다. 자신과 혈통이 다른 왕들을 추모하는 절을 그대로 둘 수 없었기에, 창건자를 재상 김대성으로 만들어 소문을 내었다고 한다. 이것이 일연이 삼국유사를 저술하던 고려시대는 물론, 현재까지 이어져오고 있다는 설이다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "불국사",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EB%B6%88%EA%B5%AD%EC%82%AC&oldid=42683390",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42683390,
+    "edit": "trích 8 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-5-ko2-bulguk-4-1",
+     "section": "read",
+     "type": "medium",
+     "q": "불국사를 김대성이 지었다고 보기 어려운 이유를 고르십시오.",
+     "options": [
+      "삼국유사에 김대성이라는 이름이 전혀 나오지 않고 기록도 없기 때문이다.",
+      "규모가 한 나라의 국력을 쏟아부어야 할 정도로 크기 때문이다.",
+      "불국사가 작은 암자에 불과했기 때문이다.",
+      "김대성이 왕의 아들이었기 때문이다."
+     ],
+     "answer": 1,
+     "evidence": "불국사와 석굴암의 규모를 보면, 한 나라의 국력을 쏟아부어야 할 정도이다",
+     "why": {
+      "en": "(2) “불국사와 석굴암의 규모를 보면, 한 나라의 국력을 쏟아부어야 할 정도이다” – judging by the scale of Bulguksa and Seokguram, it would take a nation’s whole strength.",
+      "vi": "(2) “불국사와 석굴암의 규모를 보면, 한 나라의 국력을 쏟아부어야 할 정도이다” – xét quy mô Bulguksa và Seokguram, phải dồn cả quốc lực mới làm nổi.",
+      "es": "(2) “불국사와 석굴암의 규모를 보면, 한 나라의 국력을 쏟아부어야 할 정도이다” – por la escala de Bulguksa y Seokguram, haría falta todo el poder de un país.",
+      "pt": "(2) “불국사와 석굴암의 규모를 보면, 한 나라의 국력을 쏟아부어야 할 정도이다” – pela escala de Bulguksa e Seokguram, seria preciso todo o poder de uma nação.",
+      "fr": "(2) “불국사와 석굴암의 규모를 보면, 한 나라의 국력을 쏟아부어야 할 정도이다” – vu l’ampleur de Bulguksa et Seokguram, il faudrait toute la puissance d’un pays.",
+      "de": "(2) “불국사와 석굴암의 규모를 보면, 한 나라의 국력을 쏟아부어야 할 정도이다” – nach Größe von Bulguksa und Seokguram wäre die ganze Kraft eines Landes nötig.",
+      "id": "(2) “불국사와 석굴암의 규모를 보면, 한 나라의 국력을 쏟아부어야 할 정도이다” – dari skala Bulguksa dan Seokguram, dibutuhkan seluruh kekuatan negara.",
+      "th": "(2) “불국사와 석굴암의 규모를 보면, 한 나라의 국력을 쏟아부어야 할 정도이다” – จากขนาดของพุลกุกซาและซอกกูรัม ต้องใช้กำลังทั้งประเทศ",
+      "zh": "(2) “불국사와 석굴암의 규모를 보면, 한 나라의 국력을 쏟아부어야 할 정도이다” – 从佛国寺和石窟庵的规模看，需要倾尽一国之力。",
+      "ja": "(2) “불국사와 석굴암의 규모를 보면, 한 나라의 국력을 쏟아부어야 할 정도이다” – 仏国寺と石窟庵の規模を見ると、一国の国力を注ぎ込むほどです。",
+      "ko": "(2) “불국사와 석굴암의 규모를 보면, 한 나라의 국력을 쏟아부어야 할 정도이다” – 불국사와 석굴암의 규모를 보면 나라의 힘을 쏟아야 할 정도예요.",
+      "hi": "(2) “불국사와 석굴암의 규모를 보면, 한 나라의 국력을 쏟아부어야 할 정도이다” – बुल्गुक्सा और सोकगुरम के पैमाने को देखें तो इसमें पूरे देश की ताक़त लगनी चाहिए।",
+      "ar": "(2) “불국사와 석굴암의 규모를 보면, 한 나라의 국력을 쏟아부어야 할 정도이다” – بالنظر إلى حجم بولغوكسا وسوكغورام يلزم تسخير قوة دولة كاملة.",
+      "ru": "(2) “불국사와 석굴암의 규모를 보면, 한 나라의 국력을 쏟아부어야 할 정도이다” – судя по масштабу Пульгукса и Соккурама, потребовалась бы мощь целой страны.",
+      "tr": "(2) “불국사와 석굴암의 규모를 보면, 한 나라의 국력을 쏟아부어야 할 정도이다” – Bulguksa ve Seokguram’ın ölçeğine bakılırsa bir ülkenin tüm gücü gerekirdi."
+     }
+    },
+    {
+     "id": "ko-TOPIK2-5-ko2-bulguk-4-2",
+     "section": "read",
+     "type": "medium",
+     "q": "원성왕이 한 일로 이 글에서 말하는 것을 고르십시오.",
+     "options": [
+      "성덕왕과 경덕왕의 사당까지 없애 버렸다.",
+      "성덕왕을 기리기 위해 불국사를 크게 다시 중창했다.",
+      "일연에게 삼국유사를 쓰게 했다.",
+      "혜공왕을 위해 새 사찰을 세웠다."
+     ],
+     "answer": 0,
+     "evidence": "후에 왕위에 오른 원성왕은 성덕왕과 경덕왕의 사당까지 없애버린다",
+     "why": {
+      "en": "(1) “후에 왕위에 오른 원성왕은 성덕왕과 경덕왕의 사당까지 없애버린다” – King Wonseong, who later took the throne, even destroyed the shrines of Seongdeok and Gyeongdeok.",
+      "vi": "(1) “후에 왕위에 오른 원성왕은 성덕왕과 경덕왕의 사당까지 없애버린다” – vua Wonseong lên ngôi sau đó còn phá cả miếu thờ của Seongdeok và Gyeongdeok.",
+      "es": "(1) “후에 왕위에 오른 원성왕은 성덕왕과 경덕왕의 사당까지 없애버린다” – el rey Wonseong, que subió después al trono, hasta destruyó los santuarios de Seongdeok y Gyeongdeok.",
+      "pt": "(1) “후에 왕위에 오른 원성왕은 성덕왕과 경덕왕의 사당까지 없애버린다” – o rei Wonseong, que subiu depois ao trono, destruiu até os santuários de Seongdeok e Gyeongdeok.",
+      "fr": "(1) “후에 왕위에 오른 원성왕은 성덕왕과 경덕왕의 사당까지 없애버린다” – le roi Wonseong, monté plus tard sur le trône, détruisit même les sanctuaires de Seongdeok et Gyeongdeok.",
+      "de": "(1) “후에 왕위에 오른 원성왕은 성덕왕과 경덕왕의 사당까지 없애버린다” – König Wonseong, der später den Thron bestieg, zerstörte sogar die Schreine von Seongdeok und Gyeongdeok.",
+      "id": "(1) “후에 왕위에 오른 원성왕은 성덕왕과 경덕왕의 사당까지 없애버린다” – Raja Wonseong yang kemudian naik takhta bahkan menghancurkan kuil Seongdeok dan Gyeongdeok.",
+      "th": "(1) “후에 왕위에 오른 원성왕은 성덕왕과 경덕왕의 사당까지 없애버린다” – พระเจ้าวอนซอง ผู้ขึ้นครองราชย์ต่อมา ทำลายแม้แต่ศาลของพระเจ้าซองด็อกและคย็องด็อก",
+      "zh": "(1) “후에 왕위에 오른 원성왕은 성덕왕과 경덕왕의 사당까지 없애버린다” – 后来即位的元圣王甚至毁掉了圣德王和景德王的祠堂。",
+      "ja": "(1) “후에 왕위에 오른 원성왕은 성덕왕과 경덕왕의 사당까지 없애버린다” – 後に王位に就いた元聖王は、聖徳王と景徳王の祠堂まで取り壊しました。",
+      "ko": "(1) “후에 왕위에 오른 원성왕은 성덕왕과 경덕왕의 사당까지 없애버린다” – 나중에 왕이 된 원성왕은 성덕왕과 경덕왕의 사당까지 없애 버렸어요.",
+      "hi": "(1) “후에 왕위에 오른 원성왕은 성덕왕과 경덕왕의 사당까지 없애버린다” – बाद में गद्दी पर बैठे वोनसोंग ने सोंगदोक और ग्योंगदोक के मंदिर भी नष्ट कर दिए।",
+      "ar": "(1) “후에 왕위에 오른 원성왕은 성덕왕과 경덕왕의 사당까지 없애버린다” – الملك وونسونغ الذي تولى العرش لاحقًا هدم حتى معابد سونغدوك وغيونغدوك.",
+      "ru": "(1) “후에 왕위에 오른 원성왕은 성덕왕과 경덕왕의 사당까지 없애버린다” – позднее взошедший на престол ван Вонсон уничтожил даже святилища Сондока и Кёндока.",
+      "tr": "(1) “후에 왕위에 오른 원성왕은 성덕왕과 경덕왕의 사당까지 없애버린다” – Sonradan tahta çıkan Wonseong, Seongdeok ve Gyeongdeok’un tapınaklarını bile yok etti."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-bulguk-5",
+   "type": "short",
+   "text": "석가탑은 석가모니여래를 상징한다. 또한 석가탑의 또 다른 이름은 무영탑으로 그림자가 없는 탑이라는 뜻이다. 다보탑은 다보여래를 상징한다. 목조건축의 복잡한 구조를 석조로 표현하면서도 산만하지 않게 구성한 점, 4각·8각·원형을 조화롭게 결합한 점 등은 통일신라 석조미술의 정수를 보여준다. 1925년 일제강점기에 탑이 완전히 해체·보수되었으나 이에 관한 기록은 남아 있지 않다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "불국사",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%EB%B6%88%EA%B5%AD%EC%82%AC&oldid=42683390",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42683390,
+    "edit": "trích 5 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-5-ko2-bulguk-5-1",
+     "section": "read",
+     "type": "short",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "다보탑은 석가모니여래와 다보여래를 함께 상징하는 탑이다.",
+      "석가탑은 1925년 이전에 한 번도 해체되지 않았다.",
+      "무영탑은 다보탑의 다른 이름이다.",
+      "석가탑의 다른 이름인 무영탑은 그림자가 없는 탑이라는 뜻이다."
+     ],
+     "answer": 3,
+     "evidence": "석가탑의 또 다른 이름은 무영탑으로 그림자가 없는 탑이라는 뜻이다",
+     "why": {
+      "en": "(4) “석가탑의 또 다른 이름은 무영탑으로 그림자가 없는 탑이라는 뜻이다” – Seokgatap’s other name, Muyeongtap, means the pagoda without a shadow.",
+      "vi": "(4) “석가탑의 또 다른 이름은 무영탑으로 그림자가 없는 탑이라는 뜻이다” – tên khác của Seokgatap là Muyeongtap, nghĩa là tháp không có bóng.",
+      "es": "(4) “석가탑의 또 다른 이름은 무영탑으로 그림자가 없는 탑이라는 뜻이다” – el otro nombre de Seokgatap, Muyeongtap, significa «pagoda sin sombra».",
+      "pt": "(4) “석가탑의 또 다른 이름은 무영탑으로 그림자가 없는 탑이라는 뜻이다” – o outro nome de Seokgatap, Muyeongtap, significa «pagode sem sombra».",
+      "fr": "(4) “석가탑의 또 다른 이름은 무영탑으로 그림자가 없는 탑이라는 뜻이다” – l’autre nom de Seokgatap, Muyeongtap, signifie « pagode sans ombre ».",
+      "de": "(4) “석가탑의 또 다른 이름은 무영탑으로 그림자가 없는 탑이라는 뜻이다” – der andere Name von Seokgatap, Muyeongtap, bedeutet „Pagode ohne Schatten“.",
+      "id": "(4) “석가탑의 또 다른 이름은 무영탑으로 그림자가 없는 탑이라는 뜻이다” – nama lain Seokgatap, Muyeongtap, berarti pagoda tanpa bayangan.",
+      "th": "(4) “석가탑의 또 다른 이름은 무영탑으로 그림자가 없는 탑이라는 뜻이다” – อีกชื่อของซอกกาทับคือมูยองทับ แปลว่าเจดีย์ไร้เงา",
+      "zh": "(4) “석가탑의 또 다른 이름은 무영탑으로 그림자가 없는 탑이라는 뜻이다” – 释迦塔的另一个名字“无影塔”意思是没有影子的塔。",
+      "ja": "(4) “석가탑의 또 다른 이름은 무영탑으로 그림자가 없는 탑이라는 뜻이다” – 釈迦塔の別名・無影塔は「影のない塔」という意味です。",
+      "ko": "(4) “석가탑의 또 다른 이름은 무영탑으로 그림자가 없는 탑이라는 뜻이다” – 석가탑의 다른 이름 무영탑은 그림자가 없는 탑이라는 뜻이에요.",
+      "hi": "(4) “석가탑의 또 다른 이름은 무영탑으로 그림자가 없는 탑이라는 뜻이다” – सोकगाताप का दूसरा नाम मुयोंगताप है, जिसका अर्थ है बिना परछाईं वाला स्तूप।",
+      "ar": "(4) “석가탑의 또 다른 이름은 무영탑으로 그림자가 없는 탑이라는 뜻이다” – الاسم الآخر لسوكغاتاب هو موييونغتاب ومعناه الباغودا بلا ظل.",
+      "ru": "(4) “석가탑의 또 다른 이름은 무영탑으로 그림자가 없는 탑이라는 뜻이다” – другое название Соккатхап — Муёнтхап, «пагода без тени».",
+      "tr": "(4) “석가탑의 또 다른 이름은 무영탑으로 그림자가 없는 탑이라는 뜻이다” – Seokgatap’ın diğer adı Muyeongtap, “gölgesiz pagoda” demektir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-pansori-1",
+   "type": "short",
+   "text": "‘판소리’는 ‘판’과 ‘소리’의 합성어로 ‘소리’는 ‘음악’을 말하고 ‘판’은 ‘여러 사람이 모인 곳’ 또는 ‘상황과 장면’을 뜻하는 것으로 ‘많은 청중들이 모인 놀이판에서 부르는 노래’라는 뜻이다. 판소리는 소리꾼이 병풍을 두르고 돗자리를 펼친 마당이나 공연장에서 짧게는 세 시간, 길게는 여섯 시간 정도 걸리는 긴 이야기를 몸짓을 섞어가며 고수의 북 반주에 맞춰 노래하는 한국 전통음악의 하나이다. 일정한 극적 내용을 광대 혼자 육성과 몸짓의 창극조로 한국 향토의 선율을 토대로 여러 가지 장단에 따라 변화시켜 연행하는 것이다. 1964년 대한민국 국가무형문화재 제5호로 지정되었으며, 2003년 11월 7일에는 유네스코 인류구전 및 무형유산 걸작으로 선정되었다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "판소리",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%ED%8C%90%EC%86%8C%EB%A6%AC&oldid=42645584",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42645584,
+    "edit": "trích 4 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-5-ko2-pansori-1-1",
+     "section": "read",
+     "type": "short",
+     "q": "이 글의 내용과 같은 것을 고르십시오.",
+     "options": [
+      "판소리는 1964년에 유네스코 세계유산으로 처음 지정되었다.",
+      "판소리는 2003년에 유네스코 인류구전 및 무형유산 걸작으로 선정되었다.",
+      "판소리는 소리꾼 여러 명이 무대에서 함께 부르는 합창이다.",
+      "판소리는 한 곡이 보통 삼십 분 안에 모두 끝난다."
+     ],
+     "answer": 1,
+     "evidence": "2003년 11월 7일에는 유네스코 인류구전 및 무형유산 걸작으로 선정되었다",
+     "why": {
+      "en": "(2) “2003년 11월 7일에는 유네스코 인류구전 및 무형유산 걸작으로 선정되었다” – Pansori was selected as a UNESCO Masterpiece of the Oral and Intangible Heritage on 7 November 2003.",
+      "vi": "(2) “2003년 11월 7일에는 유네스코 인류구전 및 무형유산 걸작으로 선정되었다” – Pansori được UNESCO chọn là Kiệt tác di sản truyền khẩu và phi vật thể ngày 7/11/2003.",
+      "es": "(2) “2003년 11월 7일에는 유네스코 인류구전 및 무형유산 걸작으로 선정되었다” – El pansori fue elegido Obra Maestra del Patrimonio Oral e Inmaterial de la UNESCO el 7 de noviembre de 2003.",
+      "pt": "(2) “2003년 11월 7일에는 유네스코 인류구전 및 무형유산 걸작으로 선정되었다” – O pansori foi escolhido Obra-Prima do Patrimônio Oral e Imaterial pela UNESCO em 7 de novembro de 2003.",
+      "fr": "(2) “2003년 11월 7일에는 유네스코 인류구전 및 무형유산 걸작으로 선정되었다” – Le pansori a été proclamé chef-d’œuvre du patrimoine oral et immatériel par l’UNESCO le 7 novembre 2003.",
+      "de": "(2) “2003년 11월 7일에는 유네스코 인류구전 및 무형유산 걸작으로 선정되었다” – Pansori wurde am 7. November 2003 von der UNESCO zum Meisterwerk des mündlichen und immateriellen Erbes erklärt.",
+      "id": "(2) “2003년 11월 7일에는 유네스코 인류구전 및 무형유산 걸작으로 선정되었다” – Pansori dipilih UNESCO sebagai Mahakarya Warisan Lisan dan Takbenda pada 7 November 2003.",
+      "th": "(2) “2003년 11월 7일에는 유네스코 인류구전 및 무형유산 걸작으로 선정되었다” – พันโซรีได้รับเลือกจากยูเนสโกเป็นผลงานชิ้นเอกมรดกวัฒนธรรมทางวาจาและที่จับต้องไม่ได้เมื่อ 7 พ.ย. 2003",
+      "zh": "(2) “2003년 11월 7일에는 유네스코 인류구전 및 무형유산 걸작으로 선정되었다” – 2003年11月7日，盘索里被联合国教科文组织评为人类口头和非物质遗产代表作。",
+      "ja": "(2) “2003년 11월 7일에는 유네스코 인류구전 및 무형유산 걸작으로 선정되었다” – パンソリは2003年11月7日にユネスコの人類の口承及び無形遺産の傑作に選ばれました。",
+      "ko": "(2) “2003년 11월 7일에는 유네스코 인류구전 및 무형유산 걸작으로 선정되었다” – 판소리는 2003년 11월 7일 유네스코 인류구전 및 무형유산 걸작으로 뽑혔어요.",
+      "hi": "(2) “2003년 11월 7일에는 유네스코 인류구전 및 무형유산 걸작으로 선정되었다” – पंसोरी को 7 नवंबर 2003 को यूनेस्को ने मौखिक एवं अमूर्त विरासत की उत्कृष्ट कृति चुना।",
+      "ar": "(2) “2003년 11월 7일에는 유네스코 인류구전 및 무형유산 걸작으로 선정되었다” – اختارت اليونسكو البانسوري في 7 نوفمبر 2003 تحفة من التراث الشفهي وغير المادي.",
+      "ru": "(2) “2003년 11월 7일에는 유네스코 인류구전 및 무형유산 걸작으로 선정되었다” – Пхансори 7 ноября 2003 года ЮНЕСКО признала шедевром устного и нематериального наследия.",
+      "tr": "(2) “2003년 11월 7일에는 유네스코 인류구전 및 무형유산 걸작으로 선정되었다” – Pansori, 7 Kasım 2003’te UNESCO tarafından Sözlü ve Somut Olmayan Mirasın Başyapıtı seçildi."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-pansori-2",
+   "type": "short",
+   "text": "판소리는 지방에 따라 동편제와 서편제 외에도 중고제로 나눌 수 있다. 동편제는 섬진강 동쪽인 운봉, 구례, 순창, 흥덕 지역을 기반으로 웅장하고 씩씩하며, 기교를 부리지 않고 선천적인 음량을 소박하게 드러내는 특징을 지녔다. 아니리가 길게 발달하지 않았고, 발림도 별로 없고 목을 내는 통성에 의지하여 연행하는 소리재이다. 서편제는 섬진강 서쪽인 광주 나주, 해남, 보성 등지에서 전승되는 유파의 소리를 지칭하며 박유전의 법제를 표준으로 삼은 것이다. 음악적 특징은 계면조를 주로 써서 슬프고 원망스런 느낌을 애절하게 잘 그려내며, 정교하면서도 화려하고 감칠맛 나는 소리를 그려낸다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "판소리",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%ED%8C%90%EC%86%8C%EB%A6%AC&oldid=42645584",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42645584,
+    "edit": "trích 5 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-5-ko2-pansori-2-1",
+     "section": "read",
+     "type": "short",
+     "q": "동편제의 특징으로 맞는 것을 고르십시오.",
+     "options": [
+      "기교를 부리지 않고 타고난 음량을 소박하게 드러낸다.",
+      "계면조를 주로 써서 슬픈 느낌을 애절하게 그려내는 유파이다.",
+      "광주와 나주 같은 섬진강 서쪽 지역에서 전해지는 정교하고 화려한 유파이다.",
+      "소리가 중간적이어서 처음에는 낮고 평평한 음성으로 시작하는 유파이다."
+     ],
+     "answer": 0,
+     "evidence": "기교를 부리지 않고 선천적인 음량을 소박하게 드러내는 특징을 지녔다",
+     "why": {
+      "en": "(1) “기교를 부리지 않고 선천적인 음량을 소박하게 드러내는 특징을 지녔다” – Dongpyeonje shows the natural voice simply, without showy technique.",
+      "vi": "(1) “기교를 부리지 않고 선천적인 음량을 소박하게 드러내는 특징을 지녔다” – Dongpyeonje phô bày âm lượng tự nhiên một cách mộc mạc, không dùng kỹ xảo.",
+      "es": "(1) “기교를 부리지 않고 선천적인 음량을 소박하게 드러내는 특징을 지녔다” – el dongpyeonje muestra la voz natural con sencillez, sin artificio.",
+      "pt": "(1) “기교를 부리지 않고 선천적인 음량을 소박하게 드러내는 특징을 지녔다” – o dongpyeonje mostra a voz natural com simplicidade, sem artifícios.",
+      "fr": "(1) “기교를 부리지 않고 선천적인 음량을 소박하게 드러내는 특징을 지녔다” – le dongpyeonje fait entendre la voix naturelle simplement, sans artifice.",
+      "de": "(1) “기교를 부리지 않고 선천적인 음량을 소박하게 드러내는 특징을 지녔다” – Dongpyeonje zeigt die natürliche Stimme schlicht und ohne Kunstgriffe.",
+      "id": "(1) “기교를 부리지 않고 선천적인 음량을 소박하게 드러내는 특징을 지녔다” – dongpyeonje menampilkan suara alami dengan sederhana tanpa teknik berlebihan.",
+      "th": "(1) “기교를 부리지 않고 선천적인 음량을 소박하게 드러내는 특징을 지녔다” – ดงพโยนเจแสดงเสียงตามธรรมชาติอย่างเรียบง่าย ไม่ใช้เทคนิคโอ้อวด",
+      "zh": "(1) “기교를 부리지 않고 선천적인 음량을 소박하게 드러내는 특징을 지녔다” – 东便制不耍技巧，朴素地展现天生的音量。",
+      "ja": "(1) “기교를 부리지 않고 선천적인 음량을 소박하게 드러내는 특징을 지녔다” – 東便制は技巧を凝らさず、生まれつきの声量を素朴に表します。",
+      "ko": "(1) “기교를 부리지 않고 선천적인 음량을 소박하게 드러내는 특징을 지녔다” – 동편제는 기교 없이 타고난 소리 크기를 소박하게 드러내요.",
+      "hi": "(1) “기교를 부리지 않고 선천적인 음량을 소박하게 드러내는 특징을 지녔다” – डोंगप्योनजे बिना दिखावटी तकनीक के स्वाभाविक आवाज़ को सादगी से प्रस्तुत करता है।",
+      "ar": "(1) “기교를 부리지 않고 선천적인 음량을 소박하게 드러내는 특징을 지녔다” – يُظهر الدونغبيونجي الصوت الطبيعي ببساطة دون تصنّع.",
+      "ru": "(1) “기교를 부리지 않고 선천적인 음량을 소박하게 드러내는 특징을 지녔다” – тонпхёнже просто показывает природный голос, без показной техники.",
+      "tr": "(1) “기교를 부리지 않고 선천적인 음량을 소박하게 드러내는 특징을 지녔다” – Dongpyeonje doğal sesi gösterişsiz teknikle sade biçimde duyurur."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "ko2-pansori-3",
+   "type": "short",
+   "text": "노래하는 부분을 소리, 말로하는 부분을 아니리, 연극적 동작을 하는데 이를 발림 혹은 너름새라고 한다. 고수는 광대의 소리에 북을 쳐서 반주하면서, 소리 중간중간에 '얼씨구', '좋다' 따위의 추임새를 하는 또 다른 중요한 연행자이다. 청중은 조용히 듣고 있기보다는 ‘추임새’를 넣어 준다.",
+   "src": {
+    "kind": "wikipedia",
+    "work": "판소리",
+    "url": "https://ko.wikipedia.org/w/index.php?title=%ED%8C%90%EC%86%8C%EB%A6%AC&oldid=42645584",
+    "license": "CC BY-SA 4.0",
+    "date": "2026-12-12",
+    "rev": 42645584,
+    "edit": "trích 3 câu nguyên văn, giữ thứ tự gốc; bỏ các câu xen giữa (có chữ Hán/Latin, ngoặc hoặc chi tiết phụ); xuống dòng theo đoạn"
+   },
+   "items": [
+    {
+     "id": "ko-TOPIK2-5-ko2-pansori-3-1",
+     "section": "read",
+     "type": "short",
+     "q": "고수에 대한 설명으로 맞는 것을 고르십시오.",
+     "options": [
+      "소리와 말로 이야기를 이끌어 가는 주인공 가수이다.",
+      "청중이 조용히 듣도록 분위기를 만드는 사람이다.",
+      "북으로 반주하면서 중간중간 추임새를 넣는 연행자이다.",
+      "연극적 동작인 발림을 주로 담당하는 사람이다."
+     ],
+     "answer": 2,
+     "evidence": "고수는 광대의 소리에 북을 쳐서 반주하면서, 소리 중간중간에 '얼씨구', '좋다' 따위의 추임새를 하는 또 다른 중요한 연행자이다",
+     "why": {
+      "en": "(3) “고수는 광대의 소리에 북을 쳐서 반주하면서, 소리 중간중간에 '얼씨구', '좋다' 따위의 추임새를 하는 또 다른 중요한 연행자이다” – the gosu is a key performer who accompanies on the drum and shouts encouragement between phrases.",
+      "vi": "(3) “고수는 광대의 소리에 북을 쳐서 반주하면서, 소리 중간중간에 '얼씨구', '좋다' 따위의 추임새를 하는 또 다른 중요한 연행자이다” – gosu là người biểu diễn quan trọng đệm trống và hô lời cổ vũ giữa các câu hát.",
+      "es": "(3) “고수는 광대의 소리에 북을 쳐서 반주하면서, 소리 중간중간에 '얼씨구', '좋다' 따위의 추임새를 하는 또 다른 중요한 연행자이다” – el gosu es un intérprete clave que acompaña con el tambor y anima entre frases.",
+      "pt": "(3) “고수는 광대의 소리에 북을 쳐서 반주하면서, 소리 중간중간에 '얼씨구', '좋다' 따위의 추임새를 하는 또 다른 중요한 연행자이다” – o gosu é um intérprete essencial que acompanha no tambor e anima entre as frases.",
+      "fr": "(3) “고수는 광대의 소리에 북을 쳐서 반주하면서, 소리 중간중간에 '얼씨구', '좋다' 따위의 추임새를 하는 또 다른 중요한 연행자이다” – le gosu est un interprète essentiel qui accompagne au tambour et lance des encouragements.",
+      "de": "(3) “고수는 광대의 소리에 북을 쳐서 반주하면서, 소리 중간중간에 '얼씨구', '좋다' 따위의 추임새를 하는 또 다른 중요한 연행자이다” – der Gosu ist ein wichtiger Mitwirkender, der auf der Trommel begleitet und zwischendurch anfeuert.",
+      "id": "(3) “고수는 광대의 소리에 북을 쳐서 반주하면서, 소리 중간중간에 '얼씨구', '좋다' 따위의 추임새를 하는 또 다른 중요한 연행자이다” – gosu adalah pelaku penting yang mengiringi dengan gendang dan menyelipkan seruan semangat.",
+      "th": "(3) “고수는 광대의 소리에 북을 쳐서 반주하면서, 소리 중간중간에 '얼씨구', '좋다' 따위의 추임새를 하는 또 다른 중요한 연행자이다” – โกซูเป็นผู้แสดงสำคัญที่ตีกลองประกอบและร้องให้กำลังใจระหว่างท่อน",
+      "zh": "(3) “고수는 광대의 소리에 북을 쳐서 반주하면서, 소리 중간중간에 '얼씨구', '좋다' 따위의 추임새를 하는 또 다른 중요한 연행자이다” – 鼓手是重要的表演者，用鼓伴奏并在间隙喊“好”助兴。",
+      "ja": "(3) “고수는 광대의 소리에 북을 쳐서 반주하면서, 소리 중간중간에 '얼씨구', '좋다' 따위의 추임새를 하는 또 다른 중요한 연행자이다” – 鼓手は太鼓で伴奏しつつ、合間に掛け声を入れる重要な演者です。",
+      "ko": "(3) “고수는 광대의 소리에 북을 쳐서 반주하면서, 소리 중간중간에 '얼씨구', '좋다' 따위의 추임새를 하는 또 다른 중요한 연행자이다” – 고수는 북으로 반주하며 중간중간 추임새를 넣는 중요한 연행자예요.",
+      "hi": "(3) “고수는 광대의 소리에 북을 쳐서 반주하면서, 소리 중간중간에 '얼씨구', '좋다' 따위의 추임새를 하는 또 다른 중요한 연행자이다” – गोसू एक महत्वपूर्ण कलाकार है जो ढोल से संगत करता और बीच-बीच में उत्साह बढ़ाता है।",
+      "ar": "(3) “고수는 광대의 소리에 북을 쳐서 반주하면서, 소리 중간중간에 '얼씨구', '좋다' 따위의 추임새를 하는 또 다른 중요한 연행자이다” – الغوسو مؤدٍّ مهم يرافق بالطبل ويطلق عبارات التشجيع بين المقاطع.",
+      "ru": "(3) “고수는 광대의 소리에 북을 쳐서 반주하면서, 소리 중간중간에 '얼씨구', '좋다' 따위의 추임새를 하는 또 다른 중요한 연행자이다” – косу — важный исполнитель: аккомпанирует на барабане и подбадривает возгласами.",
+      "tr": "(3) “고수는 광대의 소리에 북을 쳐서 반주하면서, 소리 중간중간에 '얼씨구', '좋다' 따위의 추임새를 하는 또 다른 중요한 연행자이다” – Gosu, davulla eşlik edip aralarda nida atan önemli bir icracıdır."
+     }
+    }
+   ]
+  }
+ ]
+}
