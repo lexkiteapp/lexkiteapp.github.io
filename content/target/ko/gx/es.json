@@ -607,7 +607,28 @@
  },
  "lets-ayo-eulkkayo": {
   "t": "-(으)ㄹ까요? – ¿y si…?",
-  "x": "Propone hacer algo o pide la opinión del oyente. Tras vocal añade ㄹ까요 (가다 → 갈까요) y tras consonante 을까요 (먹다 → 먹을까요); las raíces en ㄹ añaden 까요 (만들까요). \"같이 밥 먹을까요?\" (¿Comemos juntos?) \"창문을 열까요?\" (¿Abro la ventana?) \"내일 날씨가 좋을까요?\" (¿Crees que mañana hará buen tiempo?) A una propuesta se responde con -아요 / -어요 o -(으)ㅂ시다, sin repetir -(으)ㄹ까요."
+  "x": "Propone hacer algo o pide la opinión del oyente. Tras vocal añade ㄹ까요 (가다 → 갈까요), tras consonante 을까요 (먹다 → 먹을까요); las raíces en ㄹ añaden 까요 (만들까요). \"같이 밥 먹을까요?\" (¿Comemos juntos?) \"창문을 열까요?\" (¿Abro la ventana?) \"내일 날씨가 좋을까요?\" (¿Crees que mañana hará buen tiempo?) A una propuesta se responde con -아요 / -어요 o -(으)ㅂ시다, sin repetir -(으)ㄹ까요. Con 우리 o 같이 significa 'y si lo hacemos'. La respuesta 좋아요 acepta la oferta.",
+  "mw": [
+   "Tras una raíz con consonante añade 을까요: 먹을까요, no 먹까요.",
+   "Las raíces en ㄹ no llevan 을: 열까요, no 열을까요."
+  ],
+  "ow": {
+   "나": "나 es una sílaba suelta; para decir «¿nos vemos?» la raíz 만나 necesita ㄹ까요, y da 만날까요.",
+   "나을": "나을 mezcla la raíz 나 con 을; en 만나다, la raíz termina en vocal y toma ㄹ, así que da 만날까요.",
+   "난": "난 es la contracción de 나는 o una terminación modificadora; no forma la pregunta 까요.",
+   "는": "는 es una partícula de tema o un modificador de presente; no puede ir antes de 까요 para preguntar «¿y si lo hacemos?».",
+   "를": "를 marca el objeto; no puede colocarse antes de 까요.",
+   "보": "보 es solo una raíz; antes de 까요 una raíz con vocal necesita ㄹ, y da 볼까요.",
+   "보는": "보는 es la forma modificadora de presente; no puede ir antes de 까요.",
+   "본": "본 es la forma modificadora de pasado; no puede ir antes de 까요.",
+   "여": "여 es solo una parte de la raíz; 열다 es una raíz en ㄹ, así que 열 + 까요 da 열까요.",
+   "연": "연 es la forma modificadora de pasado de 열다; no puede ir antes de 까요.",
+   "열을": "열을 añade 을 a una raíz en ㄹ; estas raíces solo toman 까요, y dan 열까요.",
+   "은": "은 es una partícula de tema o un modificador de pasado; no puede ir antes de 까요.",
+   "찍": "찍 es solo una raíz; antes de 까요 una raíz con consonante necesita 을, y da 찍을까요.",
+   "찍는": "찍는 es la forma modificadora de presente; no puede ir antes de 까요.",
+   "찍은": "찍은 es la forma modificadora de pasado; no puede ir antes de 까요."
+  }
  },
  "also-do": {
   "t": "도 – también",
@@ -717,7 +738,30 @@
  },
  "formal-nida": {
   "t": "-ㅂ니다 / -습니다 – cortés formal",
-  "x": "El estilo formal de noticias, discursos, negocios y ejército. Tras vocal añade ㅂ니다 (가다 → 갑니다) y tras consonante 습니다 (먹다 → 먹습니다); las raíces en ㄹ la pierden (살다 → 삽니다). Las preguntas acaban en -ㅂ니까 / -습니까. \"감사합니다.\" (Gracias.) \"저는 회사원입니다.\" (Soy oficinista.) \"지금 시작하겠습니다.\" (Vamos a comenzar.) La charla diaria suele usar 해요체; mezclar ambos es normal, pero no dentro de una misma cláusula."
+  "x": "El estilo formal de noticias, discursos, negocios y ejército. Tras vocal añade ㅂ니다 (가다 → 갑니다), tras consonante 습니다 (먹다 → 먹습니다); las raíces en ㄹ pierden la ㄹ (살다 → 삽니다). Las preguntas acaban en -ㅂ니까 / -습니까. \"감사합니다.\" (Gracias.) \"저는 회사원입니다.\" (Soy oficinista.) \"지금 시작하겠습니다.\" (Vamos a comenzar ahora.) La charla diaria suele usar 해요체; mezclar ambos estilos en una conversación es normal, pero no dentro de una misma cláusula. La forma del sustantivo es 입니다 y su pregunta es 입니까?",
+  "mw": [
+   "Tras vocal añade ㅂ니다: 학생입니다, no 학생습니다.",
+   "Tras consonante añade 습니다: 먹습니다, no 먹읍니다."
+  ],
+  "ow": {
+   "갑니까": "갑니까 es la pregunta formal «¿va usted?»; esta frase es una afirmación, así que necesita 갑니다.",
+   "갑니다": "갑니다 significa «ir» en estilo formal; este hueco necesita otro verbo, así que revisa el significado.",
+   "갑시다": "갑시다 significa «vayamos»; es una propuesta, no una afirmación.",
+   "되십니다": "되십니다 es un verbo honorífico sobre otra persona; no encaja en una frase sobre uno mismo.",
+   "되십시오": "되십시오 es una orden formal; no es una afirmación simple.",
+   "됩시다": "됩시다 significa «seamos»; es una propuesta, no una afirmación.",
+   "이십시오": "이십시오 es una orden formal; no es una afirmación de identidad.",
+   "읽습니까": "읽습니까 es una pregunta formal; esta frase es una afirmación, así que necesita 읽습니다.",
+   "읽으십시오": "읽으십시오 es la orden formal «lea, por favor»; no es una afirmación.",
+   "읽읍시다": "읽읍시다 es una propuesta formal, «leamos»; no es una afirmación.",
+   "입니까": "입니까 es la pregunta formal «¿es?»; esta frase es una afirmación, así que necesita 입니다.",
+   "입시다": "입시다 significa «vistámonos»; es una propuesta y no significa «es».",
+   "주십니까": "주십니까 es una pregunta formal honorífica, «¿me lo daría?»; no es una afirmación.",
+   "줍니다": "줍니다 significa «dar» en estilo formal; este hueco necesita otro verbo.",
+   "하다요": "하다요 mezcla la forma de diccionario 하다 con 요; la forma formal es 합니다.",
+   "하며": "하며 significa «haciendo y...»; une cláusulas y no es una terminación de frase.",
+   "합니까": "합니까 es la pregunta formal «¿hace usted?»; esta frase es una afirmación, así que necesita 합니다."
+  }
  },
  "batchim-reading": {
   "t": "받침 – consonantes finales",
@@ -729,27 +773,117 @@
  },
  "past-negative": {
   "t": "안 …았어요, -지 않았어요 – no (pasado)",
-  "x": "El pasado se niega de dos formas: 안 antes del verbo en pasado, o raíz + 지 않았어요. El tiempo va en el último verbo, así que 지 no cambia. \"어제는 학교에 안 갔어요.\" (Ayer no fui a la escuela.) \"아침을 먹지 않았어요.\" (No desayuné.) \"숙제를 안 했어요.\" (No hice los deberes.) La forma larga es algo más formal. Si intentaste o quisiste pero no pudiste, usa 못: \"표가 없어서 못 봤어요.\" (No había entradas, así que no pude verlo.)"
+  "x": "El pasado se niega de dos formas: 안 antes del verbo en pasado, o raíz + 지 않았어요. El tiempo va en el último verbo, así que 지 no cambia. \"어제는 학교에 안 갔어요.\" (Ayer no fui a la escuela.) \"아침을 먹지 않았어요.\" (No desayuné.) \"숙제를 안 했어요.\" (No hice los deberes.) La forma larga es algo más formal. Si lo intentaste o quisiste pero no pudiste, usa 못: \"표가 없어서 못 봤어요.\" (No había entradas, así que no pude verlo.) Con verbos en 하다, 안 va antes de 하다: 공부 안 했어요.",
+  "mw": [
+   "Pon 안 como palabra separada antes del verbo en pasado: 안 갔어요, no 안았어요.",
+   "La forma larga es 지 않았어요; la terminación de pasado 았 va en 않, no en el verbo."
+  ],
+  "ow": {
+   "게": "게 convierte un adjetivo en adverbio; no forma la negación 지 않았어요.",
+   "고": "고 significa «y» y une cláusulas; no forma la negación 지 않았어요.",
+   "다": "다 es la terminación de diccionario; antes de 않았어요 se necesita 지.",
+   "서": "서 da una razón, como en 아서 / 어서; no forma la negación 지 않았어요.",
+   "아니": "아니 forma parte de 아니다 «no ser»; niega sustantivos, no verbos.",
+   "아니었어요": "아니었어요 significa «no era» y niega un sustantivo; aquí el verbo necesita 안 o 지 않았어요.",
+   "아니요": "아니요 significa «no» como respuesta; no es una forma negativa de un verbo.",
+   "안았어요": "안았어요 significaría «abracé» (de 안다); la negación 안 es una palabra separada antes del verbo.",
+   "않": "않 es solo una parte de 않았어요; necesita 지 delante: 먹지 않았어요.",
+   "없": "없 es la raíz de 없다 «no haber»; no sirve para negar otros verbos.",
+   "없었어요": "없었어요 significa «no había»; no sirve para negar otros verbos."
+  }
  },
  "past-copula": {
   "t": "이었어요 / 였어요 – fui, era",
-  "x": "Es el pasado de 이에요 / 예요. Añade 이었어요 tras consonante final y 였어요 tras vocal: \"어제는 제 생일이었어요.\" (Ayer fue mi cumpleaños.) \"아버지는 요리사였어요.\" (Mi padre era cocinero.) \"첫 수업은 월요일이었어요.\" (La primera clase fue el lunes.) La negación es 이 / 가 아니었어요: \"제 실수가 아니었어요.\" (No fue error mío.) No uses aquí 있었어요, que significa 'había'."
+  "x": "Es el pasado de 이에요 / 예요. Añade 이었어요 tras consonante final y 였어요 tras vocal: \"어제는 제 생일이었어요.\" (Ayer fue mi cumpleaños.) \"아버지는 요리사였어요.\" (Mi padre era cocinero.) \"첫 수업은 월요일이었어요.\" (La primera clase fue el lunes.) La negación es 이 / 가 아니었어요: \"제 실수가 아니었어요.\" (No fue error mío.) No uses aquí 있었어요, que significa 'había'. Tras vocal, 이었어요 suele acortarse a 였어요 al hablar. El estilo llano es 이었다 / 였다. Para negar el pasado, cambia 이에요 por 아니었어요.",
+  "mw": [
+   "Tras consonante final usa 이었어요: 생일이었어요, no 생일였어요.",
+   "Tras vocal usa 였어요: 요리사였어요, no 요리사이었어요."
+  ],
+  "ow": {
+   "였다요": "였다요 mezcla el pasado llano 였다 con 요; la forma cortés es 였어요.",
+   "였어서": "였어서 significa «porque era»; da una razón y no termina la frase.",
+   "였어요": "였어요 va tras vocal; tras consonante final se necesita 이었어요.",
+   "예요": "예요 es el presente; la frase se refiere al pasado, así que necesita 였어요 o 이었어요.",
+   "이다요": "이다요 mezcla la forma de diccionario 이다 con 요; la forma cortés de pasado es 이었어요.",
+   "이었어요": "이었어요 va tras consonante final; tras vocal se necesita 였어요.",
+   "이에요": "이에요 es el presente; la frase se refiere al pasado, así que necesita 이었어요.",
+   "이였어요": "이였어요 es una falta de ortografía frecuente; escribe 이었어요 tras consonante y 였어요 tras vocal."
+  }
  },
  "reason-aseo-eoseo": {
   "t": "-아서 / -어서 – porque, así que",
-  "x": "Usa 아서 tras ㅏ o ㅗ y 어서 en los demás casos; 하다 pasa a 해서. Da la razón o causa de lo que sigue: \"비가 와서 집에 있었어요.\" (Llovió, así que me quedé en casa.) \"길이 복잡해서 늦었어요.\" (Había atasco y llegué tarde.) \"만나서 반가워요.\" (Encantado de conocerte.) Nunca pongas 았 / 었 delante: di 먹어서, no 먹었어서. La oración siguiente no puede ser una orden ni una propuesta; para eso usa -(으)니까."
+  "x": "Usa 아서 tras ㅏ o ㅗ y 어서 en los demás casos; 하다 pasa a 해서. Da la razón o causa de lo que sigue: \"비가 와서 집에 있었어요.\" (Llovió, así que me quedé en casa.) \"길이 복잡해서 늦었어요.\" (Había atasco y llegué tarde.) \"만나서 반가워요.\" (Encantado de conocerte.) Nunca pongas 았 / 었 delante: di 먹어서, no 먹었어서. La oración siguiente no puede ser una orden ni una propuesta; para eso usa -(으)니까. Tras un sustantivo va 이어서 / 여서: 학생이어서. El pasado de la razón se expresa solo en el verbo final.",
+  "mw": [
+   "No pongas el pasado 았 / 었 antes de 아서: di 고파서, no 고팠아서.",
+   "하다 pasa a 해서, no a 하서: 피곤해서."
+  ],
+  "ow": {
+   "는데": "는데 introduce un contexto o un contraste; no expresa una razón clara como 아서 / 어서.",
+   "니까": "니까 necesita 으 o una raíz con vocal delante y se usa para consejos; aquí la frase necesita 아서 / 어서.",
+   "아서": "아서 va tras raíces con ㅏ o ㅗ; esta raíz toma 어서 o 해서.",
+   "어서": "어서 va tras raíces sin ㅏ ni ㅗ; esta raíz toma 아서.",
+   "으니까": "으니까 va tras raíz con consonante y se usa antes de consejos o peticiones; aquí encaja una razón simple con 아서 / 어서.",
+   "으러": "으러 significa «para» (finalidad) y necesita después un verbo de movimiento; no da una razón.",
+   "으려고": "으려고 significa «con la intención de»; no da una razón.",
+   "지만": "지만 significa «pero»; expresa contraste, no una razón.",
+   "피곤아서": "피곤아서 es incorrecto: 피곤하다 es un adjetivo en 하다, así que pasa a 피곤해서.",
+   "피곤하서": "피곤하서 es incorrecto: 하 + 아서 se funde en 해서, y da 피곤해서.",
+   "피곤하지만": "피곤하지만 significa «cansado, pero»; expresa contraste, no una razón."
+  }
  },
  "reason-eunikka": {
   "t": "-(으)니까 – como, ya que",
-  "x": "Tras vocal añade 니까 (가니까) y tras consonante 으니까 (없으니까); las raíces en ㄹ la pierden (사니까) y 춥다 da 추우니까. Da una razón en la que se apoya el hablante, a menudo antes de consejos o peticiones: \"시간이 없으니까 택시를 타요.\" (No hay tiempo, cojamos un taxi.) \"추우니까 창문을 닫아 주세요.\" (Hace frío, cierre la ventana, por favor.) A diferencia de -아서, admite el pasado: 갔으니까. Evítalo para disculpas o gracias; di 늦어서 미안해요."
+  "x": "Tras vocal añade 니까 (가니까), tras consonante 으니까 (없으니까); las raíces en ㄹ pierden la ㄹ (사니까) y 춥다 da 추우니까. Da una razón en la que se apoya el hablante, a menudo antes de consejos, peticiones o propuestas: \"시간이 없으니까 택시를 타요.\" (No hay tiempo, cojamos un taxi.) \"추우니까 창문을 닫아 주세요.\" (Hace frío, cierre la ventana, por favor.) A diferencia de -아서, admite el pasado: 갔으니까. Evítalo para disculpas o gracias; di 늦어서 미안해요 (perdona que llegue tarde).",
+  "mw": [
+   "Tras una raíz con consonante añade 으니까: 없으니까, no 없니까.",
+   "Las raíces en ㅂ cambian a 우: 추우니까, no 춥으니까."
+  ],
+  "ow": {
+   "니까": "니까 va tras raíz con vocal; tras una raíz con consonante como 없 se necesita 으니까.",
+   "다가": "다가 significa «mientras hacía, y entonces...»; no da una razón como 으니까.",
+   "아서": "아서 da una razón, pero no admite después una propuesta ni una orden; aquí encaja 으니까.",
+   "어서": "어서 da una razón, pero no admite después una propuesta ni una orden; aquí encaja 으니까.",
+   "으니까": "으니까 va tras raíz con consonante; tras una raíz con vocal se necesita 니까."
+  }
  },
  "contrast-jiman": {
   "t": "-지만 – pero",
-  "x": "Añade 지만 a cualquier raíz verbal o adjetiva, sin cambios por consonante final. Une dos hechos opuestos: \"김치는 맵지만 맛있어요.\" (El kimchi pica pero está rico.) \"한국어는 어렵지만 재미있어요.\" (El coreano es difícil pero divertido.) El pasado va delante: \"어제는 바빴지만 오늘은 한가해요.\" (Ayer estuve ocupado, pero hoy estoy libre.) Con sustantivos di 이지만 o 지만: 학생이지만. Para empezar una oración nueva, usa 하지만 o 그렇지만, no 지만 solo."
+  "x": "Añade 지만 a cualquier raíz verbal o adjetiva, sin cambios por consonante final. Une dos hechos opuestos: \"김치는 맵지만 맛있어요.\" (El kimchi pica pero está rico.) \"한국어는 어렵지만 재미있어요.\" (El coreano es difícil pero divertido.) El pasado va delante: \"어제는 바빴지만 오늘은 한가해요.\" (Ayer estuve ocupado, pero hoy estoy libre.) Con sustantivos di 이지만 o 지만: 학생이지만. Para empezar una oración nueva, usa 하지만 o 그렇지만, no 지만 solo. No añadas 으 antes de 지만.",
+  "mw": [
+   "지만 se une directamente a la raíz, sin 으: 맵지만.",
+   "Tras un sustantivo usa 이지만: 학생이지만, no 학생지만."
+  ],
+  "ow": {
+   "거나": "거나 significa «o»; ofrece una opción, no un contraste.",
+   "니까": "니까 da una razón; no expresa contraste como 지만.",
+   "도록": "도록 significa «para que»; expresa un objetivo, no un contraste.",
+   "든지": "든지 significa «o» o «lo que sea»; no expresa contraste.",
+   "려고": "려고 significa «con la intención de»; no expresa contraste.",
+   "면": "면 significa «si»; plantea una condición, no un contraste.",
+   "서": "서 da una razón, como en 아서 / 어서; no expresa contraste.",
+   "으면": "으면 significa «si»; plantea una condición, no un contraste."
+  }
  },
  "condition-eumyeon": {
   "t": "-(으)면 – si, cuando",
-  "x": "Tras vocal o ㄹ añade 면 (가면, 살면) y tras otras consonantes 으면 (있으면); las raíces en ㅂ cambian, como en 추우면. Pone una condición o un 'siempre que' general: \"시간이 있으면 같이 가요.\" (Si tienes tiempo, vayamos juntos.) \"봄이 되면 꽃이 펴요.\" (Cuando llega la primavera, brotan las flores.) \"모르면 물어보세요.\" (Si no sabe, pregunte.) Para un hecho único pasado ('cuando hice'), no uses 면; usa -(으)ㄹ 때 o -았더니."
+  "x": "Tras vocal o ㄹ añade 면 (가면, 살면), tras otras consonantes 으면 (있으면); las raíces en ㅂ cambian, como en 추우면. Pone una condición o un 'siempre que' general: \"시간이 있으면 같이 가요.\" (Si tienes tiempo, vayamos juntos.) \"봄이 되면 꽃이 펴요.\" (Cuando llega la primavera, brotan las flores.) \"모르면 물어보세요.\" (Si no sabe, pregunte.) Para un hecho único pasado ('cuando lo hice'), no uses 면; usa -(으)ㄹ 때 o -았더니. La cláusula del resultado puede ser una petición o una propuesta.",
+  "mw": [
+   "Tras raíz con consonante añade 으면: 있으면, no 있면.",
+   "Tras vocal o ㄹ añade solo 면: 오면, no 오으면."
+  ],
+  "ow": {
+   "도록": "도록 significa «para que»; expresa un objetivo, no una condición.",
+   "러": "러 forma parte de 으러 «para» (finalidad); no plantea una condición.",
+   "면": "면 va tras raíz con vocal o ㄹ; tras una raíz con consonante se necesita 으면.",
+   "서": "서 da una razón, como en 아서 / 어서; no plantea una condición.",
+   "아도": "아도 significa «aunque»; es concesivo, no plantea una condición simple.",
+   "아서": "아서 da una razón; no plantea una condición.",
+   "으니까": "으니까 da una razón; no plantea una condición.",
+   "으러": "으러 significa «para» (finalidad); necesita un verbo de movimiento y no plantea una condición.",
+   "으려고": "으려고 significa «con la intención de»; no plantea una condición.",
+   "으면": "으면 va tras raíz con consonante; tras una raíz con vocal o ㄹ se necesita 면.",
+   "지만": "지만 significa «pero»; expresa contraste, no una condición."
+  }
  },
  "ability-l-su-itda": {
   "t": "-(으)ㄹ 수 있어요 / 없어요 – poder, no poder",
@@ -761,7 +895,16 @@
  },
  "permission-eodo-dwae": {
   "t": "-아도 / -어도 돼요 – se puede",
-  "x": "Forma el -아 / -어 (아 tras ㅏ o ㅗ, 어 en los demás, 해 en 하다) y añade 도 돼요, literalmente 'aunque lo hagas, está bien'. \"여기에 앉아도 돼요?\" (¿Puedo sentarme aquí?) \"사진을 찍어도 돼요.\" (Puede hacer fotos.) \"내일 전화해도 돼요?\" (¿Puedo llamar mañana?) Acepta con 네, 돼요; niega con cortesía con -(으)면 안 돼요. Se escribe 돼요, de 되어요; 되요 está mal. 괜찮아요 puede sustituir a 돼요."
+  "x": "Forma el -아 / -어 (아 tras ㅏ o ㅗ, 어 en los demás, 해 en 하다) y añade 도 돼요, literalmente 'aunque lo hagas, está bien'. \"여기에 앉아도 돼요?\" (¿Puedo sentarme aquí?) \"사진을 찍어도 돼요.\" (Puede hacer fotos.) \"내일 전화해도 돼요?\" (¿Puedo llamar mañana?) Acepta con 네, 돼요; niega con cortesía con -(으)면 안 돼요. Ojo con la ortografía 돼요, de 되어요; 되요 está mal. 괜찮아요 puede sustituir a 돼요. En tiendas y oficinas se suele responder 네, 괜찮아요.",
+  "mw": [
+   "Usa la forma -아 / -어 más 도: 앉아도 돼요, no 앉고 돼요.",
+   "Escribe 돼요, no 되요; 돼요 viene de 되어요."
+  ],
+  "ow": {
+   "고": "고 significa «y» y une cláusulas; el permiso necesita la forma -아 / -어 más 도.",
+   "면": "면 significa «si»; el permiso necesita 도 tras la forma -아 / -어, y 면 aparece en la negativa 면 안 돼요.",
+   "서": "서 da una razón o una secuencia; el permiso necesita 도 tras la forma -아 / -어."
+  }
  },
  "prohibition-myeon-an-dwae": {
   "t": "-(으)면 안 돼요 – no se debe",
@@ -777,7 +920,17 @@
  },
  "try-eo-bwayo": {
   "t": "-아 / -어 보세요 – probar a",
-  "x": "Toma la forma -아 / -어 y añade 보다 ('ver'): probar algo para ver cómo es: 먹어 보세요, 가 보세요, 해 보세요. \"이 음식을 먹어 보세요.\" (Pruebe esta comida.) \"이 신발을 신어 보세요.\" (Pruébese estos zapatos.) En pasado suele significar 'ya he probado': \"제주도에 가 봤어요.\" (He estado en Jeju.) No lo confundas con -고 보니, que significa 'después de hacerlo, me di cuenta'."
+  "x": "Toma la forma -아 / -어 y añade 보다 ('ver'): probar algo para ver cómo es: 먹어 보세요, 가 보세요, 해 보세요. \"이 음식을 먹어 보세요.\" (Pruebe esta comida.) \"이 신발을 신어 보세요.\" (Pruébese estos zapatos.) En pasado suele significar 'ya lo he probado': \"제주도에 가 봤어요.\" (He estado en Jeju.) No lo confundas con -고 보니, que significa 'después de hacerlo, me di cuenta'. Escribe 보 y la terminación 세요 juntos: 보세요, nunca 봐세요. 해 보세요 significa 'pruébalo'.",
+  "mw": [
+   "La petición cortés es 보세요, no 보서요; la terminación honorífica es 세요.",
+   "No añadas 세요 a la forma 봐: 보세요, no 봐세요."
+  ],
+  "ow": {
+   "보서요": "보서요 es una falta de ortografía; la terminación honorífica es 세요, y da 보세요.",
+   "보셔요요": "보셔요요 duplica el 요 cortés; basta con 보셔요 o 보세요.",
+   "보요": "보요 omite el honorífico 세; la forma de petición es 보세요.",
+   "봐세요": "봐세요 une 세요 a la forma 봐; el honorífico se une a la raíz 보, y da 보세요."
+  }
  },
  "purpose-eureo": {
   "t": "-(으)러 가요 – ir a (hacer algo)",

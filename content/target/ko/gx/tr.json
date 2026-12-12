@@ -607,7 +607,28 @@
  },
  "lets-ayo-eulkkayo": {
   "t": "-(으)ㄹ까요? – yapalım mı?",
-  "x": "Bir şey önerir veya dinleyenin fikrini sorar. Ünlüden sonra ㄹ까요 (가다 → 갈까요), ünsüzden sonra 을까요 (먹다 → 먹을까요); ㄹ kökleri 까요 alır (만들까요). \"같이 밥 먹을까요?\" (Birlikte yemek yiyelim mi?) \"창문을 열까요?\" (Pencereyi açayım mı?) \"내일 날씨가 좋을까요?\" (Yarın hava güzel olur mu dersin?) Öneriye -(으)ㄹ까요'yu tekrarlayarak değil, -아요 / -어요 veya -(으)ㅂ시다 ile yanıt verin."
+  "x": "Bir şey önerir veya dinleyenin görüşünü sorar. Ünlüden sonra ㄹ까요 (가다 → 갈까요), ünsüzden sonra 을까요 (먹다 → 먹을까요); ㄹ kökleri 까요 alır (만들까요). \"같이 밥 먹을까요?\" (Birlikte yemek yiyelim mi?) \"창문을 열까요?\" (Pencereyi açayım mı?) \"내일 날씨가 좋을까요?\" (Sence yarın hava güzel olur mu?) Öneriye -(으)ㄹ까요'yu tekrarlayarak değil, -아요 / -어요 veya -(으)ㅂ시다 ile yanıt verin. 우리 veya 같이 ile 'yapalım mı' anlamı verir. 좋아요 yanıtı öneriyi kabul eder.",
+  "mw": [
+   "Ünsüzle biten kökten sonra 을까요 gelir: 먹을까요, 먹까요 değil.",
+   "ㄹ kökleri 을 almaz: 열까요, 열을까요 değil."
+  ],
+  "ow": {
+   "나": "나 çıplak bir hecedir; 'buluşalım mı' demek için 만나 köküne ㄹ까요 eklenir: 만날까요.",
+   "나을": "나을 kök 나 ile 을'ı karıştırır; ünlüyle biten 만나다 kökü ㄹ alır: 만날까요.",
+   "난": "난 나는'nun kısaltması veya bir sıfat-fiil ekidir; 까요 sorusunu kurmaz.",
+   "는": "는 konu ekidir veya şimdiki zaman sıfat-fiilidir; 'yapalım mı' demek için 까요'dan önce kullanılamaz.",
+   "를": "를 nesne ekidir; 까요'dan önce gelemez.",
+   "보": "보 çıplak bir köktür; ünlüyle biten kök 까요'dan önce ㄹ alır: 볼까요.",
+   "보는": "보는 şimdiki zaman sıfat-fiil biçimidir; 까요'dan önce kullanılamaz.",
+   "본": "본 geçmiş zaman sıfat-fiil biçimidir; 까요'dan önce kullanılamaz.",
+   "여": "여 kökün yalnızca bir parçasıdır; 열다 bir ㄹ köküdür, bu yüzden 열 + 까요 = 열까요.",
+   "연": "연 열다'nın geçmiş sıfat-fiil biçimidir; 까요'dan önce kullanılamaz.",
+   "열을": "열을 bir ㄹ köküne 을 ekler; ㄹ kökleri yalnızca 까요 alır: 열까요.",
+   "은": "은 konu ekidir veya geçmiş sıfat-fiilidir; 까요'dan önce kullanılamaz.",
+   "찍": "찍 çıplak bir köktür; ünsüzle biten kök 까요'dan önce 을 alır: 찍을까요.",
+   "찍는": "찍는 şimdiki zaman sıfat-fiil biçimidir; 까요'dan önce kullanılamaz.",
+   "찍은": "찍은 geçmiş zaman sıfat-fiil biçimidir; 까요'dan önce kullanılamaz."
+  }
  },
  "also-do": {
   "t": "도 – de, da",
@@ -717,7 +738,30 @@
  },
  "formal-nida": {
   "t": "-ㅂ니다 / -습니다 – resmi kibar",
-  "x": "Haberlerde, konuşmalarda, iş hayatında ve orduda kullanılan resmi üslup. Ünlüden sonra ㅂ니다 (가다 → 갑니다), ünsüzden sonra 습니다 (먹다 → 먹습니다); ㄹ kökleri ㄹ'yi düşürür (살다 → 삽니다). Sorular -ㅂ니까 / -습니까 ile biter. \"감사합니다.\" (Teşekkür ederim.) \"저는 회사원입니다.\" (Şirket çalışanıyım.) \"지금 시작하겠습니다.\" (Şimdi başlıyoruz.) Günlük sohbette 해요체 kullanılır; bir konuşmada ikisini karıştırmak normaldir, aynı cümlecikte değil."
+  "x": "Haberlerde, konuşmalarda, iş hayatında ve orduda kullanılan resmi üslup. Ünlüden sonra ㅂ니다 (가다 → 갑니다), ünsüzden sonra 습니다 (먹다 → 먹습니다); ㄹ kökleri ㄹ'yi düşürür (살다 → 삽니다). Sorular -ㅂ니까 / -습니까 ile biter. \"감사합니다.\" (Teşekkür ederim.) \"저는 회사원입니다.\" (Ben bir şirket çalışanıyım.) \"지금 시작하겠습니다.\" (Şimdi başlıyoruz.) Günlük sohbette genellikle 해요체 kullanılır; bir konuşmada ikisini karıştırmak normaldir, ama aynı cümlecikte karıştırılmaz. İsim biçimi 입니다, sorusu 입니까?'dır.",
+  "mw": [
+   "Ünlüden sonra ㅂ니다 gelir: 학생입니다, 학생습니다 değil.",
+   "Ünsüzden sonra 습니다 gelir: 먹습니다, 먹읍니다 değil."
+  ],
+  "ow": {
+   "갑니까": "갑니까 resmi 'gidiyor musunuz?' sorusudur; bu cümle bir bildirimdir, bu yüzden 갑니다 gerekir.",
+   "갑니다": "갑니다 resmi üslupta 'gitmek' demektir; bu boşluk başka bir fiil istiyor, anlama dikkat edin.",
+   "갑시다": "갑시다 'gidelim' demektir; bildirim değil, öneridir.",
+   "되십니다": "되십니다 başkası için kullanılan saygılı bir fiildir; kendinizle ilgili bir bildirime uymaz.",
+   "되십시오": "되십시오 resmi bir emirdir; düz bir bildirim değildir.",
+   "됩시다": "됩시다 'olalım' demektir; bildirim değil, öneridir.",
+   "이십시오": "이십시오 resmi bir emirdir; kimlik bildiren bir cümle değildir.",
+   "읽습니까": "읽습니까 resmi bir sorudur; bu cümle bir bildirimdir, bu yüzden 읽습니다 gerekir.",
+   "읽으십시오": "읽으십시오 'lütfen okuyun' anlamında resmi bir emirdir; bildirim değildir.",
+   "읽읍시다": "읽읍시다 'okuyalım' anlamında resmi bir öneridir; bildirim değildir.",
+   "입니까": "입니까 resmi 'mi?' sorusudur; bu cümle bir bildirimdir, bu yüzden 입니다 gerekir.",
+   "입시다": "입시다 'giyelim' demektir; bir öneridir ve 'dır, -im' anlamı taşımaz.",
+   "주십니까": "주십니까 'verir misiniz?' anlamında saygılı resmi bir sorudur; bildirim değildir.",
+   "줍니다": "줍니다 resmi üslupta 'vermek' demektir; bu boşluk başka bir fiil istiyor.",
+   "하다요": "하다요 sözlük biçimi 하다 ile 요'yu karıştırır; resmi biçim 합니다'dir.",
+   "하며": "하며 'yapıp ...' demektir; cümlecikleri bağlar, cümle sonu eki değildir.",
+   "합니까": "합니까 resmi 'yapıyor musunuz?' sorusudur; bu cümle bir bildirimdir, bu yüzden 합니다 gerekir."
+  }
  },
  "batchim-reading": {
   "t": "받침 – son ünsüzler",
@@ -729,27 +773,117 @@
  },
  "past-negative": {
   "t": "안 …았어요, -지 않았어요 – yapmadı",
-  "x": "Geçmiş iki yolla olumsuz yapılır: geçmiş fiilden önce 안 veya kök + 지 않았어요. Zaman son fiile gelir, 지 değişmez. \"어제는 학교에 안 갔어요.\" (Dün okula gitmedim.) \"아침을 먹지 않았어요.\" (Kahvaltı yapmadım.) \"숙제를 안 했어요.\" (Ödevi yapmadım.) Uzun biçim biraz daha resmidir. Denediyseniz veya istediyseniz ama yapamadıysanız 못 kullanın: \"표가 없어서 못 봤어요.\" (Bilet yoktu, izleyemedim.)"
+  "x": "Geçmişi iki yolla olumsuz yaparsınız: geçmiş fiilden önce 안 koyarak ya da kök + 지 않았어요 ile. Zaman eki son fiile gelir, bu yüzden 지 değişmez. \"어제는 학교에 안 갔어요.\" (Dün okula gitmedim.) \"아침을 먹지 않았어요.\" (Kahvaltı yapmadım.) \"숙제를 안 했어요.\" (Ödevi yapmadım.) Uzun biçim biraz daha resmidir. Denediyseniz ya da istediyseniz ama yapamadıysanız 못 kullanın: \"표가 없어서 못 봤어요.\" (Bilet yoktu, bu yüzden izleyemedim.) 하다 fiillerinde 안, 하다'dan önce gelir: 공부 안 했어요.",
+  "mw": [
+   "안 geçmiş fiilden önce ayrı bir sözcük olarak gelir: 안 갔어요, 안았어요 değil.",
+   "Uzun biçim 지 않았어요'dur; geçmiş eki 았 fiile değil, 않'a eklenir."
+  ],
+  "ow": {
+   "게": "게 sıfatı zarfa çevirir; 지 않았어요 olumsuzunu kurmaz.",
+   "고": "고 've' demektir ve cümlecikleri bağlar; 지 않았어요 olumsuzunu kurmaz.",
+   "다": "다 sözlük biçimi sonudur; 않았어요'dan önce 지 gerekir.",
+   "서": "서 -아서 / -어서'deki gibi sebep bildirir; 지 않았어요 olumsuzunu kurmaz.",
+   "아니": "아니 아니다 ('değil olmak') fiilinin bir parçasıdır; fiilleri değil, isimleri olumsuzlar.",
+   "아니었어요": "아니었어요 'değildi' demektir ve isimleri olumsuzlar; buradaki fiil için 안 veya 지 않았어요 gerekir.",
+   "아니요": "아니요 bir cevap olarak 'hayır' demektir; fiilin olumsuz biçimi değildir.",
+   "안았어요": "안았어요 (안다'dan) 'kucakladı' demek olur; olumsuz 안 fiilden önce gelen ayrı bir sözcüktür.",
+   "않": "않 yalnızca 않았어요'nun bir parçasıdır; önünde 지 gerekir: 먹지 않았어요.",
+   "없": "없, 없다 'yok' fiilinin köküdür; başka fiilleri olumsuzlamaz.",
+   "없었어요": "없었어요 'yoktu' demektir; başka fiilleri olumsuzlamaz."
+  }
  },
  "past-copula": {
   "t": "이었어요 / 였어요 – idi",
-  "x": "이에요 / 예요'nun geçmişidir. Son ünsüzden sonra 이었어요, ünlüden sonra 였어요: \"어제는 제 생일이었어요.\" (Dün doğum günümdü.) \"아버지는 요리사였어요.\" (Babam aşçıydı.) \"첫 수업은 월요일이었어요.\" (İlk ders pazartesiydi.) Olumsuzu 이 / 가 아니었어요: \"제 실수가 아니었어요.\" (Benim hatam değildi.) Burada 'vardı' anlamındaki 있었어요 kullanılmaz."
+  "x": "Bu, 이에요 / 예요'nun geçmişidir. Son ünsüzden sonra 이었어요, ünlüden sonra 였어요 ekleyin: \"어제는 제 생일이었어요.\" (Dün benim doğum günümdü.) \"아버지는 요리사였어요.\" (Babam aşçıydı.) \"첫 수업은 월요일이었어요.\" (İlk ders pazartesiydi.) Olumsuzu 이 / 가 아니었어요'dur: \"제 실수가 아니었어요.\" (Benim hatam değildi.) Burada 'vardı' anlamına gelen 있었어요 kullanılmaz. Ünlüden sonra 이었어요 konuşmada genellikle 였어요'ya kısalır. Düz üslupta 이었다 / 였다 kullanılır; bu biçimler arkadaşlarla veya yazıda sık görülür.",
+  "mw": [
+   "Son ünsüzden sonra 이었어요 gelir: 생일이었어요, 생일였어요 değil.",
+   "Ünlüden sonra 였어요 gelir: 요리사였어요, 요리사이었어요 değil."
+  ],
+  "ow": {
+   "였다요": "였다요 düz geçmiş 였다 ile 요'yu karıştırır; kibar biçim 였어요'dur.",
+   "였어서": "였어서 'olduğu için' demektir; sebep bildirir ve cümleyi bitirmez.",
+   "였어요": "였어요 ünlüden sonra gelir; son ünsüzden sonra 이었어요 gerekir.",
+   "예요": "예요 şimdiki zamandır; cümle geçmişten söz ediyor, bu yüzden 였어요 veya 이었어요 gerekir.",
+   "이다요": "이다요 sözlük biçimi 이다 ile 요'yu karıştırır; kibar geçmiş biçim 이었어요'dur.",
+   "이었어요": "이었어요 son ünsüzden sonra gelir; ünlüden sonra 였어요 gerekir.",
+   "이에요": "이에요 şimdiki zamandır; cümle geçmişten söz ediyor, bu yüzden 이었어요 gerekir.",
+   "이였어요": "이였어요 sık yapılan bir yazım hatasıdır; ünsüzden sonra 이었어요, ünlüden sonra 였어요 yazın."
+  }
  },
  "reason-aseo-eoseo": {
   "t": "-아서 / -어서 – çünkü, bu yüzden",
-  "x": "ㅏ veya ㅗ'dan sonra 아서, değilse 어서; 하다 해서 olur. Ardından gelen için neden bildirir: \"비가 와서 집에 있었어요.\" (Yağmur yağdığı için evde kaldım.) \"길이 복잡해서 늦었어요.\" (Yollar kalabalıktı, geç kaldım.) \"만나서 반가워요.\" (Tanıştığımıza memnun oldum.) Öncesine 았 / 었 gelmez: 먹었어서 değil 먹어서. Sonraki cümle emir veya öneri olamaz; bunun için -(으)니까."
+  "x": "ㅏ veya ㅗ'dan sonra 아서, diğer durumlarda 어서 kullanın; 하다 해서 olur. Ardından gelen durumun sebebini bildirir: \"비가 와서 집에 있었어요.\" (Yağmur yağdığı için evde kaldım.) \"길이 복잡해서 늦었어요.\" (Yollar kalabalık olduğu için geç kaldım.) \"만나서 반가워요.\" (Tanıştığımıza memnun oldum.) Öncesine asla 았 / 었 gelmez: 먹어서 deyin, 먹었어서 değil. Sonraki cümlecik emir veya öneri olamaz; bunun için -(으)니까 kullanın. 이어서 / 여서 isimden sonra gelir: 학생이어서. Sebebin geçmişi yalnızca son fiille anlatılır.",
+  "mw": [
+   "아서'dan önce geçmiş eki 았 / 었 koymayın: 고파서 deyin, 고팠아서 değil.",
+   "하다 해서 olur, 하서 değil: 피곤해서."
+  ],
+  "ow": {
+   "는데": "는데 bir zemin veya karşıtlık kurar; 아서 / 어서 gibi açık bir sebep bildirmez.",
+   "니까": "니까 ünlüyle biten kök ister ve öğüt için kullanılır; burada 아서 / 어서 gerekir.",
+   "아서": "아서 ㅏ veya ㅗ ile biten köklerden sonra gelir; bu kök 어서 veya 해서 alır.",
+   "어서": "어서 ㅏ veya ㅗ ile bitmeyen köklerden sonra gelir; bu kök 아서 alır.",
+   "으니까": "으니까 ünsüzle biten kökten sonra gelir ve öğüt veya ricadan önce kullanılır; burada düz sebep için 아서 / 어서 uygundur.",
+   "으러": "으러 'amacıyla' demektir ve ardından hareket fiili ister; sebep bildirmez.",
+   "으려고": "으려고 'niyetiyle' demektir; sebep bildirmez.",
+   "지만": "지만 'ama' demektir; karşıtlık kurar, sebep bildirmez.",
+   "피곤아서": "피곤아서 yanlıştır: 피곤하다 bir 하다 sıfatıdır, bu yüzden 피곤해서 olur.",
+   "피곤하서": "피곤하서 yanlıştır: 하 + 아서 birleşip 해서 olur, yani 피곤해서.",
+   "피곤하지만": "피곤하지만 'yorgun ama' demektir; karşıtlık kurar, sebep bildirmez."
+  }
  },
  "reason-eunikka": {
   "t": "-(으)니까 – madem, çünkü",
-  "x": "Ünlüden sonra 니까 (가니까), ünsüzden sonra 으니까 (없으니까); ㄹ kökleri ㄹ'yi düşürür (사니까), 춥다 추우니까 olur. Konuşanın dayandığı sebebi verir, çoğu zaman öğüt, rica veya öneriden önce: \"시간이 없으니까 택시를 타요.\" (Vakit yok, taksiye binelim.) \"추우니까 창문을 닫아 주세요.\" (Soğuk, lütfen pencereyi kapatın.) -아서'dan farklı olarak geçmişten sonra gelebilir: 갔으니까. Özür ve teşekkürde kullanmayın; 늦어서 미안해요 deyin."
+  "x": "Ünlüden sonra 니까 (가니까), ünsüzden sonra 으니까 (없으니까); ㄹ kökleri ㄹ'yi düşürür (사니까), 춥다 추우니까 olur. Konuşanın dayandığı sebebi bildirir, çoğu zaman öğüt, rica veya önerilerden önce: \"시간이 없으니까 택시를 타요.\" (Vakit yok, taksiye binelim.) \"추우니까 창문을 닫아 주세요.\" (Hava soğuk, lütfen pencereyi kapatın.) -아서'dan farklı olarak geçmiş zamandan sonra gelebilir: 갔으니까. Özür ve teşekkürde kullanmayın; 늦어서 미안해요 (Geç kaldığım için üzgünüm) deyin.",
+  "mw": [
+   "Ünsüzle biten kökten sonra 으니까 gelir: 없으니까, 없니까 değil.",
+   "ㅂ kökleri 우 olur: 추우니까, 춥으니까 değil."
+  ],
+  "ow": {
+   "니까": "니까 ünlüyle biten kökten sonra gelir; 없 gibi ünsüzle biten kökten sonra 으니까 gerekir.",
+   "다가": "다가 'yaparken, sonra ...' demektir; 으니까 gibi sebep bildirmez.",
+   "아서": "아서 sebep bildirir ama ardından öneri veya emir gelemez; burada 으니까 uygundur.",
+   "어서": "어서 sebep bildirir ama ardından öneri veya emir gelemez; burada 으니까 uygundur.",
+   "으니까": "으니까 ünsüzle biten kökten sonra gelir; ünlüyle biten kökten sonra 니까 gerekir."
+  }
  },
  "contrast-jiman": {
   "t": "-지만 – ama",
-  "x": "Her fiil veya sıfat köküne 지만 ekleyin; son ünsüz değişiklik yaratmaz. İki karşıt gerçeği bağlar: \"김치는 맵지만 맛있어요.\" (Kimçi acı ama lezzetli.) \"한국어는 어렵지만 재미있어요.\" (Korece zor ama eğlenceli.) Geçmiş biçimler önüne gelir: \"어제는 바빴지만 오늘은 한가해요.\" (Dün meşguldüm ama bugün boşum.) İsimlerde 이지만 veya 지만: 학생이지만. Yeni cümleye çıplak 지만 ile değil 하지만 veya 그렇지만 ile başlayın."
+  "x": "Her fiil veya sıfat köküne 지만 ekleyin; son ünsüz için değişiklik olmaz. İki karşıt olguyu birbirine bağlar: \"김치는 맵지만 맛있어요.\" (Kimçi acı ama lezzetli.) \"한국어는 어렵지만 재미있어요.\" (Korece zor ama eğlenceli.) Geçmiş biçimler önüne gelir: \"어제는 바빴지만 오늘은 한가해요.\" (Dün meşguldüm ama bugün boşum.) İsimlerle 이지만 veya 지만 deyin: 학생이지만. Yeni bir cümleye başlarken çıplak 지만 yerine 하지만 veya 그렇지만 kullanın. 지만'dan önce 으 eklemeyin.",
+  "mw": [
+   "지만 doğrudan köke eklenir, 으 gelmez: 맵지만.",
+   "İsimden sonra 이지만 kullanılır: 학생이지만, 학생지만 değil."
+  ],
+  "ow": {
+   "거나": "거나 'veya' demektir; bir seçenek sunar, karşıtlık kurmaz.",
+   "니까": "니까 sebep bildirir; 지만 gibi karşıtlık kurmaz.",
+   "도록": "도록 'ki ... olsun' demektir; bir amaç bildirir, karşıtlık kurmaz.",
+   "든지": "든지 'veya' ya da 'her ne olursa' demektir; karşıtlık kurmaz.",
+   "려고": "려고 'niyetiyle' demektir; karşıtlık kurmaz.",
+   "면": "면 'eğer' demektir; bir koşul kurar, karşıtlık değil.",
+   "서": "서 -아서 / -어서'deki gibi sebep bildirir; karşıtlık kurmaz.",
+   "으면": "으면 'eğer' demektir; bir koşul kurar, karşıtlık değil."
+  }
  },
  "condition-eumyeon": {
   "t": "-(으)면 – eğer, -ince",
-  "x": "Ünlü veya ㄹ'den sonra 면 (가면, 살면), diğer ünsüzlerden sonra 으면 (있으면); ㅂ kökleri değişir: 추우면. Koşul veya genel bir 'her -dığında' bildirir: \"시간이 있으면 같이 가요.\" (Vaktin varsa birlikte gidelim.) \"봄이 되면 꽃이 펴요.\" (Bahar gelince çiçekler açar.) \"모르면 물어보세요.\" (Bilmiyorsanız sorun.) Geçmişteki tek bir olay için ('yaptığımda') 면 değil -(으)ㄹ 때 veya -았더니 kullanın."
+  "x": "Ünlü veya ㄹ'den sonra 면 (가면, 살면), diğer ünsüzlerden sonra 으면 (있으면); ㅂ kökleri değişir, örneğin 추우면. Bir koşul ya da genel bir 'her ... dığında' anlamı bildirir: \"시간이 있으면 같이 가요.\" (Vaktin varsa birlikte gidelim.) \"봄이 되면 꽃이 펴요.\" (Bahar gelince çiçekler açar.) \"모르면 물어보세요.\" (Bilmiyorsanız lütfen sorun.) Geçmişteki tek bir olay için ('yaptığımda') 면 kullanmayın; -(으)ㄹ 때 veya -았더니 kullanın. Sonuç cümleciği rica ya da öneri olabilir.",
+  "mw": [
+   "Ünsüzle biten kökten sonra 으면 gelir: 있으면, 있면 değil.",
+   "Ünlü veya ㄹ'den sonra yalnızca 면 gelir: 오면, 오으면 değil."
+  ],
+  "ow": {
+   "도록": "도록 'ki ... olsun' demektir; bir amaç bildirir, koşul değil.",
+   "러": "러 으러 'amacıyla' ekinin bir parçasıdır; koşul kurmaz.",
+   "면": "면 ünlü veya ㄹ ile biten kökten sonra gelir; ünsüzle biten kökten sonra 으면 gerekir.",
+   "서": "서 -아서 / -어서'deki gibi sebep bildirir; koşul kurmaz.",
+   "아도": "아도 'olsa bile' demektir; bir ödün bildirir, düz koşul kurmaz.",
+   "아서": "아서 sebep bildirir; koşul kurmaz.",
+   "으니까": "으니까 sebep bildirir; koşul kurmaz.",
+   "으러": "으러 'amacıyla' demektir; hareket fiili ister ve koşul kurmaz.",
+   "으려고": "으려고 'niyetiyle' demektir; koşul kurmaz.",
+   "으면": "으면 ünsüzle biten kökten sonra gelir; ünlü veya ㄹ ile biten kökten sonra 면 gerekir.",
+   "지만": "지만 'ama' demektir; karşıtlık kurar, koşul kurmaz."
+  }
  },
  "ability-l-su-itda": {
   "t": "-(으)ㄹ 수 있어요 / 없어요 – -ebilmek",
@@ -761,7 +895,16 @@
  },
  "permission-eodo-dwae": {
   "t": "-아도 / -어도 돼요 – izin",
-  "x": "-아 / -어 biçimini kurun (ㅏ veya ㅗ'dan sonra 아, değilse 어, 하다 için 해) ve 도 돼요 ekleyin; sözcük anlamı 'yapsan da olur'. \"여기에 앉아도 돼요?\" (Buraya oturabilir miyim?) \"사진을 찍어도 돼요.\" (Fotoğraf çekebilirsiniz.) \"내일 전화해도 돼요?\" (Yarın arayabilir miyim?) Onay: 네, 돼요; kibar ret: -(으)면 안 돼요. Yazımı 되어요'dan gelen 돼요'dur; 되요 yanlıştır. 괜찮아요 돼요'nun yerini tutabilir."
+  "x": "-아 / -어 biçimini kurun (ㅏ veya ㅗ'dan sonra 아, diğerlerinde 어, 하다 için 해) ve 도 돼요 ekleyin; sözcük anlamı 'yapsan bile olur'. \"여기에 앉아도 돼요?\" (Buraya oturabilir miyim?) \"사진을 찍어도 돼요.\" (Fotoğraf çekebilirsiniz.) \"내일 전화해도 돼요?\" (Yarın arayabilir miyim?) Onaylamak için 네, 돼요; kibarca reddetmek için -(으)면 안 돼요. Yazımına dikkat: 돼요, 되어요'dan gelir; 되요 yanlıştır. 괜찮아요 돼요'nun yerini tutabilir. Dükkân ve ofislerde bu soruya çoğunlukla 네, 괜찮아요 denir.",
+  "mw": [
+   "-아 / -어 biçimine 도 ekleyin: 앉아도 돼요, 앉고 돼요 değil.",
+   "돼요 yazın, 되요 değil; 돼요 되어요'dan gelir."
+  ],
+  "ow": {
+   "고": "고 've' demektir ve cümlecikleri bağlar; izin için -아 / -어 biçimine 도 eklenmelidir.",
+   "면": "면 'eğer' demektir; izin için -아 / -어 biçiminden sonra 도 gerekir, 면 ise 면 안 돼요 retinde görülür.",
+   "서": "서 sebep veya sıra bildirir; izin için -아 / -어 biçiminden sonra 도 gerekir."
+  }
  },
  "prohibition-myeon-an-dwae": {
   "t": "-(으)면 안 돼요 – yasak",
@@ -777,7 +920,17 @@
  },
  "try-eo-bwayo": {
   "t": "-아 / -어 보세요 – deneyin",
-  "x": "-아 / -어 biçimine 보다 ('görmek') eklenince nasıl olduğunu anlamak için denemek anlamı çıkar: 먹어 보세요, 가 보세요, 해 보세요. \"이 음식을 먹어 보세요.\" (Bu yemeği deneyin.) \"이 신발을 신어 보세요.\" (Bu ayakkabıyı deneyin.) Geçmişte çoğu zaman 'daha önce denedim' demektir: \"제주도에 가 봤어요.\" (Jeju'ya gitmiştim.) 'Yaptıktan sonra fark ettim' anlamındaki -고 보니 ile karıştırmayın."
+  "x": "-아 / -어 biçimini alıp 보다 ('görmek') ekleyin; nasıl olduğunu anlamak için bir şeyi denemek demektir: 먹어 보세요, 가 보세요, 해 보세요. \"이 음식을 먹어 보세요.\" (Bu yemeği deneyin.) \"이 신발을 신어 보세요.\" (Bu ayakkabıyı deneyin.) Geçmişte çoğu zaman 'daha önce denedim' anlamına gelir: \"제주도에 가 봤어요.\" (Jeju'ya gittim.) 'Yaptıktan sonra fark ettim' anlamındaki -고 보니 ile karıştırmayın. 보 ile 세요'yu birlikte yazın: 보세요, asla 봐세요 değil. 해 보세요 'bir deneyin' demektir.",
+  "mw": [
+   "Kibar rica 보세요'dur, 보서요 değil; saygı eki 세요'dur.",
+   "봐 biçimine 세요 eklemeyin: 보세요, 봐세요 değil."
+  ],
+  "ow": {
+   "보서요": "보서요 bir yazım hatasıdır; saygı eki 세요'dur ve doğru biçim 보세요'dur.",
+   "보셔요요": "보셔요요 kibar 요'yu ikiye katlar; 보셔요 veya 보세요 yeterlidir.",
+   "보요": "보요 saygı ekindeki 세'yi atlar; rica biçimi 보세요'dur.",
+   "봐세요": "봐세요 세요'yu 봐 biçimine ekler; saygı eki 보 köküne gelir ve 보세요 olur."
+  }
  },
  "purpose-eureo": {
   "t": "-(으)러 가요 – amacıyla gitmek",
