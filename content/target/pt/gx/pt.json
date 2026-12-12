@@ -229,231 +229,231 @@
  },
  "ha-tempo": {
   "t": "Há + tempo: duração",
-  "x": "\"há\" + expressão de tempo indica duração ou tempo decorrido: \"há dois anos\". Com o presente, expressa duração: \"Eu moro aqui há dois anos\". Com o passado, indica tempo decorrido: \"Cheguei há dois anos\". Exemplos: \"Ela estuda português há muito tempo.\", \"Há três dias que não chove.\""
+  "x": "\"há\" + expressão de tempo significa 'durante' (duração) ou 'atrás' (ponto no passado): \"há dois anos\". Com verbo no presente indica duração: \"Eu moro aqui há dois anos\" (moro aqui faz dois anos). Com verbo no passado significa 'atrás': \"Cheguei há dois anos\". Erro comum: usar \"desde\" com um período de tempo, como em \"desde dois anos\"; diga \"há dois anos\", não \"desde dois anos\". Dica: \"desde\" exige um ponto de partida: \"desde 2022\". Exemplos: \"Ela estuda português há muito tempo.\", \"Há três dias que não chove.\", \"Moro aqui desde 2022.\""
  },
  "porque": {
   "t": "Porque / por que / por quê",
-  "x": "\"por que\" (duas palavras) inicia uma pergunta: \"Por que você está triste?\". \"Porque\" (uma palavra) responde: \"Porque estou cansado\". \"Por quê\" com acento é usado no fim da pergunta: \"Você saiu, por quê?\". \"Porquê\" é um substantivo. Exemplos: \"Eu estou cansado porque trabalhei muito.\", \"Por que você está triste?\""
+  "x": "\"por que\" (duas palavras) abre uma pergunta: \"Por que você está triste?\". \"Porque\" (uma palavra) dá o motivo: \"Porque estou cansado\". \"Por quê\" com acento se usa no fim da pergunta: \"Você saiu, por quê?\". \"Porquê\" é um substantivo que significa 'o motivo'. Erro comum: responder com duas palavras; diga \"Porque estou cansado\", não \"Por que estou cansado\". Dica: \"por que\" também aparece dentro de frases: \"Não sei por que ela saiu\". Exemplos: \"Eu estou cansado porque trabalhei muito.\", \"Por que você está triste?\", \"Não sei por que ela saiu.\""
  },
  "if-clause-simple": {
   "t": "Se + presente",
-  "x": "\"se\" + presente dá uma condição real, e o resultado fica no presente ou no futuro próximo: \"Se chover, eu fico em casa\". No Brasil, a oração com \"se\" usa o futuro do subjuntivo. Para hábitos, o presente também serve. Exemplos: \"Se você estudar, vai passar.\", \"Se eu puder, eu ajudo.\""
+  "x": "\"se\" + verbo indica uma condição real e possível. Para fatos futuros, o português do Brasil usa o verbo depois de \"se\" no futuro do subjuntivo, e o resultado fica no presente ou no futuro próximo: \"Se chover, eu fico em casa\". Para hábitos e fatos gerais, o presente também serve: \"Se chove, a rua alaga\". Erro comum: usar o futuro depois de \"se\", como em \"Se você estudará\"; diga \"Se você estudar\", não \"Se você estudará\". Dica: o resultado costuma levar \"vai\" + infinitivo. Exemplos: \"Se você estudar, vai passar.\", \"Se eu puder, eu ajudo.\", \"Se chover amanhã, ficamos em casa.\""
  },
  "imperative-negative": {
   "t": "Imperativo negativo",
-  "x": "Coloque \"não\" antes da forma do subjuntivo: \"Não fale alto\", \"Não coma tanto doce\". Para \"você\", a forma negativa é \"não\" + a mesma forma do afirmativo. Para \"vocês\": \"Não falem\". Exemplos: \"Não abra a janela.\", \"Não fale alto aqui.\""
+  "x": "Coloque \"não\" antes da forma do subjuntivo: \"Não fale alto\", \"Não coma tanto doce\". Para \"você\", a ordem negativa usa a mesma forma do subjuntivo da afirmativa, então basta acrescentar \"não\". Para \"vocês\", use o plural: \"Não falem\". Erro comum: usar o infinitivo como ordem direta, como em \"Não falar alto\"; diga \"Não fale alto\", não \"Não falar alto\". Dica: os pronomes oblíquos normalmente vão antes do verbo: \"Não me diga\". Exemplos: \"Não abra a janela.\", \"Não fale alto aqui.\", \"Não esqueça a chave.\""
  },
  "ficar": {
   "t": "Ficar: estado, mudança e lugar",
-  "x": "\"ficar\" tem vários sentidos: permanecer (\"Eu fico em casa\"), tornar-se (\"Ela ficou feliz\") e estar localizado (\"O supermercado fica perto daqui\"). Costuma substituir \"ser/estar\" para indicar posição. Exemplos: \"Ela ficou feliz com a notícia.\", \"O supermercado fica perto daqui.\""
+  "x": "\"ficar\" tem vários sentidos: 'permanecer' (\"Eu fico em casa\"), 'tornar-se' (\"Ela ficou feliz\") e 'estar localizado' (\"O supermercado fica perto daqui\"). Para a localização de lugares fixos, costuma substituir \"ser/estar\". Erro comum: usar \"ficar\" para profissão ou identidade; diga \"Ela é médica\", não \"Ela fica médica\". Dica: \"ficar\" + adjetivo destaca mudança de estado: \"ficar cansado\" significa 'ficar com cansaço'. Exemplos: \"Ela ficou feliz com a notícia.\", \"O supermercado fica perto daqui.\", \"Eu fiquei em casa ontem.\""
  },
  "ja-ainda": {
   "t": "Já, ainda, ainda não",
-  "x": "\"já\" indica que algo aconteceu antes, inclusive nas perguntas: \"Você já comeu?\". \"Ainda\" indica continuidade, e \"ainda não\" indica que algo não aconteceu até agora: \"Ela ainda não chegou\". Ficam antes do verbo. Exemplos: \"Eu já terminei o trabalho.\", \"Ela ainda não chegou.\""
+  "x": "\"já\" significa 'a esta altura' e, em perguntas, 'até agora': \"Você já comeu?\". \"Ainda\" indica continuidade, e \"ainda não\" indica que algo não aconteceu até agora: \"Ela ainda não chegou\". Em geral vêm antes do verbo: \"Eu já tinha saído\". Erro comum: usar \"já não\" para 'ainda não'; diga \"ainda não\", não \"já não\". Dica: \"já não\" significa 'não mais': \"Ele já não mora aqui\". Exemplos: \"Eu já terminei o trabalho.\", \"Ela ainda não chegou.\", \"Eles ainda moram aqui.\""
  },
  "degree-demais": {
   "t": "Muito, demais, bem, bastante",
-  "x": "\"demais\" vai depois do adjetivo ou do verbo e indica excesso: \"quente demais\". \"Muito\" vai antes: \"muito quente\". \"Bem\" pode intensificar (\"bem pequeno\") e \"bastante\" indica quantidade considerável. Não diga \"muito demais\". Exemplos: \"Este café está quente demais.\", \"Ela canta muito bem.\""
+  "x": "\"demais\" vem depois do adjetivo ou do verbo e significa 'em excesso': \"quente demais\". \"Muito\" vem antes e indica intensidade: \"muito quente\". \"Bem\" pode reforçar (\"bem pequeno\") e \"bastante\" significa 'consideravelmente': \"bastante útil\". Não se diz \"muito demais\". Erro comum: juntar as duas palavras; diga \"quente demais\" ou \"muito quente\", não \"muito demais\". Dica: depois de um verbo, \"demais\" significa 'bastante': \"Ele fala demais\". Exemplos: \"Este café está quente demais.\", \"Ela canta muito bem.\", \"Eu gostei bastante do filme.\""
  },
  "all-each": {
   "t": "Todo, toda, cada, todos",
-  "x": "\"todo dia\" significa 'cada dia' (sem artigo). \"Todo o dia\" significa 'o dia inteiro'. \"Cada\" é invariável e usado com o singular: \"cada aluno\". \"Todos os alunos\" abrange o grupo inteiro. Exemplos: \"Todo dia eu estudo.\", \"Todos os alunos chegaram.\""
+  "x": "\"todo dia\" significa 'cada dia' (sem artigo). \"Todo o dia\" significa 'o dia inteiro'. \"Cada\" é invariável e usado com o singular: \"cada aluno\". \"Todos os alunos\" significa 'a totalidade dos alunos'; o plural \"todos\" antes de substantivo exige artigo. Erro comum: usar substantivo no plural depois de \"cada\"; diga \"cada aluno\", não \"cada alunos\". Dica: \"toda semana\" e \"todo mês\" seguem o mesmo padrão de \"todo dia\". Exemplos: \"Todo dia eu estudo.\", \"Todos os alunos chegaram.\", \"Cada aluno tem um livro.\""
  },
  "indefinites": {
   "t": "Alguém, ninguém, algo, nada",
-  "x": "\"alguém\" indica uma pessoa não identificada e \"ninguém\" a ausência de pessoas. \"algo\" indica uma coisa não identificada e \"nada\" a ausência de coisas. Depois do verbo, usa-se a dupla negação: \"Não vi ninguém\", \"Não tem nada\". Antes do verbo não é preciso \"não\". Exemplos: \"Alguém está na porta.\", \"Não tem nada na geladeira.\""
+  "x": "\"alguém\" significa 'uma pessoa qualquer' e \"ninguém\", 'nenhuma pessoa'. \"algo\" significa 'uma coisa' e \"nada\", 'coisa nenhuma'. Depois do verbo, use a dupla negação: \"Não vi ninguém\", \"Não tem nada\". Antes do verbo, não precisa de \"não\": \"Ninguém chegou\". Erro comum: omitir \"não\" depois do verbo, como em \"Vi ninguém\"; diga \"Não vi ninguém\", não \"Vi ninguém\". Dica: em perguntas e ofertas use \"alguém\" e \"algo\": \"Você quer algo?\". Exemplos: \"Alguém está na porta.\", \"Não tem nada na geladeira.\", \"Ninguém sabe a resposta.\""
  },
  "relative-que": {
   "t": "Pronome relativo: que",
-  "x": "\"que\" liga um substantivo a uma oração e substitui pessoas ou coisas, como sujeito ou objeto: \"o livro que eu li\". Não repita o pronome objeto (\"o livro que eu li ele\" está errado). Nunca omita o \"que\". Exemplos: \"A casa que eles compraram é grande.\", \"Eu conheço a moça que mora aqui.\""
+  "x": "\"que\" liga um substantivo a uma oração e vale para pessoas ou coisas, como sujeito ou objeto: \"o livro que eu li\". O pronome relativo já substitui o substantivo, então não o repita. Erro comum: acrescentar um pronome objeto, como em \"o livro que eu li ele\"; diga \"o livro que eu li\", não \"o livro que eu li ele\". Não omita \"que\", como o inglês às vezes faz ('the book I read'). Dica: depois de preposição use \"de que\" ou \"em que\". Exemplos: \"A casa que eles compraram é grande.\", \"Eu conheço a moça que mora aqui.\", \"O filme de que gostei é novo.\""
  },
  "relative-onde": {
   "t": "Onde / em que: lugar",
-  "x": "\"onde\" liga a oração a um lugar: \"a cidade onde eu nasci\". A alternativa \"em que\" funciona da mesma forma: \"a casa em que moro\". \"Onde\" não se usa para tempo. Exemplos: \"O restaurante onde jantamos é caro.\", \"Esta é a cidade onde eu nasci.\""
+  "x": "\"onde\" indica lugar e liga a um local: \"a cidade onde eu nasci\". A alternativa \"em que\" funciona igual: \"a casa em que moro\". \"Onde\" não se usa para tempo; com substantivo de tempo use \"em que\". Erro comum: usar \"onde\" depois de palavra de tempo, como em \"o dia onde nos conhecemos\"; diga \"o dia em que nos conhecemos\", não \"o dia onde nos conhecemos\". Dica: com verbos de movimento use \"aonde\": \"Aonde você vai?\". Exemplos: \"O restaurante onde jantamos é caro.\", \"Esta é a cidade onde eu nasci.\", \"Aonde vocês vão?\""
  },
  "polite-poderia": {
   "t": "Poderia, gostaria: cortesia",
-  "x": "O condicional \"poderia\" e \"gostaria\" suavizam um pedido: \"Poderia me ajudar, por favor?\". O imperfeito \"podia\" também é comum na fala. Essas formas soam mais respeitosas do que \"pode\". Exemplos: \"Eu gostaria de reservar uma mesa.\", \"Podia repetir, por favor?\""
+  "x": "O condicional \"poderia\" e \"gostaria\" suaviza um pedido: \"Poderia me ajudar, por favor?\". O imperfeito \"podia\" também é comum na fala. Essas formas soam mais respeitosas que \"pode\". Use \"gostaria de\" + infinitivo para desejos. Erro comum: pedir a um desconhecido com \"quero\" seco, como em \"Quero um café\"; diga \"Gostaria de um café\", não \"Quero um café\". Dica: acrescente \"por favor\" e, na fala formal, \"o senhor\" ou \"a senhora\". Exemplos: \"Eu gostaria de reservar uma mesa.\", \"Podia repetir, por favor?\", \"Poderia abrir a janela, por favor?\""
  },
  "doer-sentir": {
   "t": "Doer e sentir",
-  "x": "\"doer\" concorda com o que dói: \"Minha cabeça dói\", \"Meus pés doem\". A pessoa não é o sujeito. \"Sentir\" indica sensação: \"Eu sinto dor nas costas\". Atenção: \"eu sinto\". Exemplos: \"Minha cabeça dói.\", \"Meus pés doem muito.\""
+  "x": "\"doer\" significa 'causar dor' e concorda com o que dói: \"Minha cabeça dói\", \"Meus pés doem\". A pessoa não é o sujeito; a parte do corpo é. \"Sentir\" significa 'perceber': \"Eu sinto dor nas costas\". Note: \"eu sinto\". Erro comum: tornar a pessoa o sujeito, como em \"Eu dói a cabeça\"; diga \"Minha cabeça dói\", não \"Eu dói a cabeça\". Dica: para uma queixa geral use \"estar com dor de\" + substantivo: \"Estou com dor de garganta\". Exemplos: \"Minha cabeça dói.\", \"Meus pés doem muito.\", \"Estou com dor de garganta.\""
  },
  "weather": {
   "t": "Clima: está, faz",
-  "x": "Use \"está\" para o estado do tempo: \"Está chovendo\", \"Está nublado\". Use \"faz\" para temperatura e sol: \"Faz frio\", \"Faz calor\", \"Faz sol\". O verbo fica no singular. Use \"vai fazer\" para o futuro. Exemplos: \"Hoje está chovendo.\", \"Faz muito frio no inverno.\""
+  "x": "Use \"está\" para o estado do tempo: \"Está chovendo\", \"Está nublado\". Use \"faz\" para temperatura e sol: \"Faz frio\", \"Faz calor\", \"Faz sol\". O verbo fica no singular. Use \"vai fazer\" para o futuro: \"Vai fazer calor amanhã\". Erro comum: usar \"ser\" para o tempo, como em \"É chovendo\"; diga \"Está chovendo\", não \"É chovendo\". Dica: \"chover\" não tem sujeito: \"Choveu muito ontem\". Exemplos: \"Hoje está chovendo.\", \"Faz muito frio no inverno.\", \"Amanhã vai fazer sol.\""
  },
  "dates": {
   "t": "Datas: dia, mês e ano",
-  "x": "Diga \"dia\" + cardinal + \"de\" + mês: \"dia cinco de maio\". O primeiro dia usa \"primeiro\": \"dia primeiro de maio\". Os anos se dizem como um único número: \"mil novecentos e noventa\". Use \"em\" com o ano. Exemplos: \"Hoje é dia cinco de maio.\", \"Eu nasci em mil novecentos e noventa.\""
+  "x": "Diga \"dia\" + cardinal + \"de\" + mês: \"dia cinco de maio\". O primeiro dia usa \"primeiro\": \"dia primeiro de maio\". Os anos se dizem como um só número: \"mil novecentos e noventa\". Use \"em\" para o ano. Erro comum: usar ordinal depois do primeiro dia, como em \"dia quinto de maio\"; diga \"dia cinco de maio\", não \"dia quinto de maio\". Dica: em português os meses não se escrevem com inicial maiúscula. Exemplos: \"Hoje é dia cinco de maio.\", \"Eu nasci em mil novecentos e noventa.\", \"Meu aniversário é dia dez de junho.\""
  },
  "too-also": {
   "t": "Também, tampouco, nem",
-  "x": "\"também\" indica adição: \"Eu também gosto\". \"Também não\" indica adição negativa: \"Eu também não\". \"Nem\" significa 'nem mesmo' ou 'e não': \"Eles nem telefonaram\". Não use \"também\" sozinho para concordar com uma negação. Exemplos: \"Eu também gosto de música.\", \"Ela não come carne e eu também não.\""
+  "x": "\"também\" significa 'igualmente': \"Eu também gosto\". Para concordar com uma frase negativa, use \"Também não\", que significa 'nem eu': \"Eu também não\". \"Nem\" significa 'sequer' ou 'e não': \"Eles nem telefonaram\". Erro comum: responder a uma negativa com \"Eu também\"; diga \"Eu também não\", não \"Eu também\". Dica: \"nem ... nem\" liga duas negações, como em \"Não bebo nem fumo\"; \"tampouco\" é um 'nem' mais formal. Exemplos: \"Eu também gosto de música.\", \"Ela não come carne e eu também não.\""
  },
  "as-as": {
   "t": "Tão ... quanto: igualdade",
-  "x": "Compare iguais com \"tão\" + adjetivo + \"quanto\" (ou \"como\"): \"tão alta quanto eu\". Com verbos ou substantivos, use \"tanto ... quanto\": \"Eu falo tanto quanto ela\". \"Tanto\" concorda com o substantivo. Exemplos: \"Ela é tão alta quanto eu.\", \"Este livro é tão bom quanto o outro.\""
+  "x": "Compare coisas iguais com \"tão\" + adjetivo + \"quanto\" (ou \"como\"): \"tão alta quanto eu\". Com verbos ou substantivos use \"tanto ... quanto\": \"Eu falo tanto quanto ela\". \"Tanto\" concorda com o substantivo: \"tantas amigas quanto ele\". Erro comum: usar \"tanto\" antes de adjetivo; diga \"tão alta\", não \"tanto alta\". Dica: para comparação de desigualdade use \"mais ... do que\", como em \"mais alto do que eu\". Exemplos: \"Ela é tão alta quanto eu.\", \"Este livro é tão bom quanto o outro.\""
  },
  "no-na-contractions": {
   "t": "Num, numa, nesse, naquele",
-  "x": "\"em\" se funde com artigos e demonstrativos: \"num\" (em + um), \"numa\", \"nesse\" (em + esse), \"naquele\" (em + aquele), \"neste\". Essas contrações são obrigatórias na escrita comum. Exemplos: \"Ele mora num apartamento pequeno.\", \"A chave está nessa gaveta.\""
+  "x": "\"em\" se funde com artigos e demonstrativos: \"num\" (em + um), \"numa\", \"nesse\" (em + esse), \"naquele\" (em + aquele), \"neste\". Essas contrações são obrigatórias na escrita normal. Compare \"em\" + \"o\" = \"no\" e \"em\" + \"a\" = \"na\", que funcionam do mesmo modo. Erro comum: escrever as partes separadas; diga \"nesse\", não \"em esse\". Dica: \"de\" se contrai da mesma forma: \"desse\", \"daquele\", \"dele\". Exemplos: \"Ele mora num apartamento pequeno.\", \"A chave está nessa gaveta.\""
  },
  "pelo-pela": {
   "t": "Pelo, pela (por + o/a)",
-  "x": "\"por\" + \"o/a/os/as\" se contrai em \"pelo\", \"pela\", \"pelos\", \"pelas\". Indica 'através de', 'por meio de' ou 'em favor de': \"pelo parque\". Escreve-se numa só palavra, sem apóstrofo. Exemplos: \"Eu passo pelo parque todo dia.\", \"Obrigado pelo presente.\""
+  "x": "\"por\" + \"o/a/os/as\" se contrai em \"pelo\", \"pela\", \"pelos\", \"pelas\". Significa 'através de', 'por meio de' ou 'em favor de': \"pelo parque\". Escreve-se numa só palavra, sem apóstrofo. Erro comum: escrever \"por o parque\"; diga \"pelo parque\", não \"por o parque\". Dica: as mesmas formas aparecem em expressões fixas como \"pela manhã\" ('de manhã') e \"pelo menos\" ('no mínimo'). Exemplos: \"Eu passo pelo parque todo dia.\", \"Obrigado pelo presente.\""
  },
  "vocabulary-family": {
   "t": "Família e profissões",
-  "x": "Palavras básicas: \"pai, mãe, irmão, irmã, avô, avó, tio, tia, primo, prima\". As profissões não levam artigo depois de \"ser\": \"Meu pai é engenheiro\". Muitas profissões mudam conforme o gênero: \"professor, professora\". Exemplos: \"Minha irmã estuda medicina.\", \"O irmão do meu pai é meu tio.\""
+  "x": "Palavras básicas: \"pai, mãe, irmão, irmã, avô, avó, tio, tia, primo, prima\". Profissões não levam artigo depois de \"ser\": \"Meu pai é engenheiro\". Muitas profissões mudam conforme o gênero: \"professor, professora\". Erro comum: confundir \"avô\" ('pai do pai ou da mãe') e \"avó\" ('mãe do pai ou da mãe'), que só diferem no acento; diga \"minha avó\" para a avó, não \"minha avô\". Dica: \"os avós\" significa 'avô e avó' e \"os pais\" significa 'pai e mãe'. Exemplos: \"Minha irmã estuda medicina.\", \"O irmão do meu pai é meu tio.\""
  },
  "pret-com-ser-estar": {
   "t": "Foi / era / esteve",
-  "x": "No passado, \"ser\" e \"estar\" mantêm a mesma distinção: \"O filme foi muito bom\" (fato concluído), \"Estava muito frio\" (estado em andamento), \"Eu estive doente\" (período concluído). Use o imperfeito para descrições de cenário. Exemplos: \"Ontem estava muito frio.\", \"Eu estive doente semana passada.\""
+  "x": "No passado, \"ser\" e \"estar\" mantêm a mesma distinção: \"O filme foi muito bom\" (evento concluído), \"Estava muito frio\" (estado em curso), \"Eu estive doente\" (período encerrado). Use o imperfeito para descrições de fundo. Erro comum: usar \"ser\" para um estado temporário, como em \"Eu fui doente\"; diga \"Eu estive doente\", não \"Eu fui doente\". Dica: \"era\" descreve traços duradouros ou cenário: \"Ele era muito alto\". Exemplos: \"Ontem estava muito frio.\", \"Eu estive doente semana passada.\""
  },
  "stative-gostava": {
   "t": "Gostava / queria: estados no passado",
-  "x": "Para sentimentos, desejos e preferências no passado, o português usa o imperfeito: \"Eu gostava de futebol\", \"Ela queria ser médica\". São estados em andamento, e não fatos pontuais. Compare com o perfeito \"quis\" (tentou e quis), que tem outro sentido. Exemplos: \"Eu gostava de jogar futebol.\", \"Nós preferíamos o campo.\""
+  "x": "Para sentimentos, desejos e preferências no passado, o português usa o imperfeito: \"Eu gostava de futebol\", \"Ela queria ser médica\". São estados contínuos, não eventos. Compare com o perfeito \"quis\", que marca um único momento: \"Ela não quis ir\" significa 'ela se recusou a ir'. Erro comum: usar o perfeito para uma preferência duradoura; diga \"Eu gostava de futebol\", não \"Eu gostei de futebol\". Dica: \"preferir\" e \"adorar\" se comportam do mesmo modo. Exemplos: \"Eu gostava de jogar futebol.\", \"Nós preferíamos o campo.\""
  },
  "pronoun-ele-ela-object": {
   "t": "Ele / ela depois do verbo",
-  "x": "Na fala cotidiana do Brasil, \"ele\" e \"ela\" substituem \"o/a\" como objeto: \"Eu vi ela\". A escrita prefere \"Eu a vi\". \"A gente\" também aparece como objeto: \"chamou a gente\". Isso é informal. Exemplos: \"Você conhece ele?\", \"Ela chamou a gente para jantar.\""
+  "x": "Na fala cotidiana brasileira, \"ele\" e \"ela\" substituem \"o/a\" como objeto: \"Eu vi ela\". A escrita prefere \"Eu a vi\". \"A gente\" também aparece como objeto: \"chamou a gente\". Isso é informal. Erro comum: usar \"ele/ela\" como objeto numa redação formal; diga \"Eu a vi\", não \"Eu vi ela\". Dica: com \"você\" não há problema em nenhum registro: \"Eu vi você\". Depois de preposição, \"ele\" e \"ela\" estão sempre corretos: \"com ela\". Exemplos: \"Você conhece ele?\", \"Ela chamou a gente para jantar.\""
  },
  "a-gente": {
   "t": "A gente: nós",
-  "x": "Na fala, \"a gente\" equivale a 'nós' e leva o verbo na terceira pessoa do singular: \"A gente vai\". É mais informal do que \"nós\". Como objeto, usa-se \"a gente\" e, como reflexivo, \"se\": \"A gente se vê\". Exemplos: \"A gente vai ao cinema hoje.\", \"A gente mora perto da praia.\""
+  "x": "Na fala, \"a gente\" significa 'nós' e leva o verbo na terceira pessoa do singular: \"A gente vai\". É mais informal que \"nós\". A forma de objeto é \"a gente\" e a reflexiva é \"se\": \"A gente se vê\". Erro comum: usar verbo no plural, como em \"A gente vamos\"; diga \"A gente vai\", não \"A gente vamos\". Dica: na escrita formal prefira \"nós\", que leva \"vamos\". Exemplos: \"A gente vai ao cinema hoje.\", \"A gente mora perto da praia.\""
  },
  "future-simple": {
   "t": "Futuro do presente",
-  "x": "O futuro do presente acrescenta terminações ao infinitivo inteiro: \"farei\", \"chegarão\", \"viajaremos\". Aparece na escrita e na fala formal; na fala diária, \"ir\" + infinitivo é mais comum. Terminações: -ei, -á, -emos, -ão. Exemplos: \"Amanhã eu farei o relatório.\", \"Nós viajaremos em julho.\""
+  "x": "O futuro simples acrescenta terminações ao infinitivo inteiro: \"farei\", \"chegarão\", \"viajaremos\". Aparece na escrita e na fala formal; na fala diária \"ir\" + infinitivo é mais comum: \"vou fazer\". Terminações: -ei, -á, -emos, -ão. Erro comum: juntar as terminações ao radical irregular; diga \"farei\", não \"fazerei\". Dica: \"dizer\" e \"trazer\" são irregulares do mesmo modo: \"direi\", \"trarei\". Exemplos: \"Amanhã eu farei o relatório.\", \"Nós viajaremos em julho.\""
  },
  "conditional": {
   "t": "Condicional: futuro do pretérito",
-  "x": "Acrescente -ia, -ia, -íamos, -iam ao infinitivo: \"compraria\". Usa-se para desejos educados, hipóteses e futuro do passado: \"Ela disse que viria\". Raízes irregulares: \"faria\", \"diria\", \"traria\". Exemplos: \"Eu compraria uma casa se tivesse dinheiro.\", \"Nós iríamos à praia se fizesse sol.\""
+  "x": "Acrescente -ia, -ia, -íamos, -iam ao infinitivo: \"compraria\". Usa-se para desejos educados, hipóteses e o futuro do pretérito: \"Ela disse que viria\". Radicais irregulares: \"faria\", \"diria\", \"traria\". Erro comum: regularizar esses verbos; diga \"faria\", não \"fazeria\". Dica: o condicional deixa os pedidos educados, como em \"Você poderia me ajudar?\". Combine-o com o imperfeito do subjuntivo depois de \"se\". Exemplos: \"Eu compraria uma casa se tivesse dinheiro.\", \"Nós iríamos à praia se fizesse sol.\""
  },
  "present-subjunctive": {
   "t": "Presente do subjuntivo",
-  "x": "O subjuntivo aparece com \"que\" depois de verbos de desejo, dúvida, emoção e necessidade: \"Espero que você venha\". Forma-se a partir da raiz de \"eu\": os verbos em -ar recebem -e, os demais recebem -a. Irregulares: \"seja\", \"tenha\", \"vá\". Exemplos: \"Eu quero que ela fale comigo.\", \"É importante que nós estudemos mais.\""
+  "x": "O subjuntivo aparece depois de verbos de desejo, dúvida, emoção e necessidade com \"que\": \"Espero que você venha\". Forma-se a partir do radical de \"eu\": verbos em -ar levam -e, os demais levam -a. Irregulares: \"seja\", \"tenha\", \"vá\". Erro comum: usar o indicativo depois de um desejo; diga \"Espero que você venha\", não \"Espero que você vem\". Dica: a certeza pede o indicativo: \"Sei que você vem\". Exemplos: \"Eu quero que ela fale comigo.\", \"É importante que nós estudemos mais.\""
  },
  "subjunctive-talvez": {
   "t": "Talvez + subjuntivo",
-  "x": "\"talvez\" leva o subjuntivo quando vem antes do verbo: \"Talvez ele venha\". Depois do verbo, o indicativo é possível, mas menos comum. O mesmo vale para \"quem sabe\". Exemplos: \"Talvez nós saiamos mais cedo.\", \"Talvez ela tenha razão.\""
+  "x": "\"talvez\" ('quem sabe') pede o subjuntivo quando vem antes do verbo: \"Talvez ele venha\". Depois do verbo, o indicativo é possível, mas menos comum. O mesmo vale para \"quem sabe\". Erro comum: usar o indicativo logo depois de \"talvez\"; diga \"Talvez ele venha\", não \"Talvez ele vem\". Dica: \"quem sabe\" também funciona como sugestão esperançosa: \"Quem sabe a gente se encontre amanhã?\". Exemplos: \"Talvez nós saiamos mais cedo.\", \"Talvez ela tenha razão.\""
  },
  "subjunctive-quando": {
   "t": "Quando / assim que + futuro do subjuntivo",
-  "x": "Depois de \"quando\" ou \"assim que\" com sentido de futuro, use o futuro do subjuntivo: \"Quando eu tiver tempo\". O indicativo fica para fatos passados ou habituais. Exemplos: \"Assim que ele chegar, começamos.\", \"Quando vocês vierem, vamos jantar.\""
+  "x": "Depois de \"quando\" ou \"assim que\" para um fato futuro, use o futuro do subjuntivo: \"Quando eu tiver tempo\". O indicativo é só para fatos passados ou habituais. Erro comum: usar o presente para um fato futuro; diga \"Quando eu tiver tempo\", não \"Quando eu tenho tempo\". Dica: forme-o a partir da forma \"eles\" do perfeito: tire -ram e acrescente -r, então \"vieram\" dá \"vier\". \"Se\" leva a mesma forma. Exemplos: \"Assim que ele chegar, começamos.\", \"Quando vocês vierem, vamos jantar.\""
  },
  "imperfect-subjunctive": {
   "t": "Imperfeito do subjuntivo: se eu tivesse",
-  "x": "Forma-se a partir da forma \"eles\" do perfeito: tire -ram e acrescente -sse: \"tiveram\" dá \"tivesse\". Vem depois de \"se\" nas hipóteses e combina com o condicional: \"Se eu tivesse tempo, eu viajaria\". Exemplos: \"Se ela soubesse, ela diria.\", \"Se nós pudéssemos, iríamos.\""
+  "x": "Forme-o a partir da forma \"eles\" do perfeito: tire -ram e acrescente -sse: \"tiveram\" dá \"tivesse\". Segue \"se\" nas hipóteses e combina com o condicional: \"Se eu tivesse tempo, eu viajaria\". Erro comum: pôr o condicional depois de \"se\"; diga \"Se eu tivesse tempo\", não \"Se eu teria tempo\". Dica: a forma \"nós\" leva acento: \"pudéssemos\". Exemplos: \"Se ela soubesse, ela diria.\", \"Se nós pudéssemos, iríamos.\""
  },
  "present-perfect": {
   "t": "Pretérito perfeito composto: tenho feito",
-  "x": "\"ter\" no presente + particípio expressa ações repetidas ou contínuas até agora: \"Eu tenho estudado muito\". Não se usa para fatos únicos e concluídos: diga \"Eu estudei ontem\". Exemplos: \"Ela tem trabalhado demais.\", \"Nós temos viajado bastante.\""
+  "x": "\"ter\" no presente + particípio (\"tenho feito\", \"temos falado\") expressa ações repetidas ou contínuas até agora: \"Eu tenho estudado muito\". Não se usa para um fato único e concluído, ao contrário do inglês 'I have done': diga \"Eu estudei ontem\". Erro comum: usá-lo para um só fato encerrado, como em \"Eu tenho comido ontem\"; diga \"Eu comi ontem\", não \"Eu tenho comido ontem\". Dica: aqui o particípio nunca varia: \"Elas têm trabalhado\". Exemplos: \"Ela tem trabalhado demais.\", \"Nós temos viajado bastante.\", \"Eles têm chegado tarde.\""
  },
  "past-perfect": {
   "t": "Mais-que-perfeito composto",
-  "x": "\"ter\" no imperfeito + particípio: \"tinha saído\". Situa uma ação antes de outro fato passado: \"Eu já tinha saído quando ele ligou\". Substitui a forma formal \"saíra\". Exemplos: \"Ela tinha terminado o trabalho.\", \"Nós já tínhamos comido.\""
+  "x": "\"ter\" no imperfeito + particípio: \"tinha saído\". Situa uma ação antes de outro fato passado: \"Eu já tinha saído quando ele ligou\". Substitui o formal \"saíra\", usado sobretudo na escrita; na fala a forma composta é a normal. Não use \"ter\" no presente para isso. Erro comum: \"Eu já tenho saído quando ele ligou\"; diga \"Eu já tinha saído quando ele ligou\". Dica: \"já\" e \"ainda não\" costumam acompanhá-lo. Exemplos: \"Ela tinha terminado o trabalho.\", \"Nós já tínhamos comido.\", \"Eles ainda não tinham chegado.\""
  },
  "passive-ser": {
   "t": "Voz passiva com ser",
-  "x": "Forma: \"ser\" + particípio que concorda com o sujeito: \"O livro foi escrito por ela\". O agente vem depois de \"por\". O tempo do verbo \"ser\" indica o tempo da frase. Os particípios concordam: \"A casa foi vendida\". Exemplos: \"A casa foi vendida ontem.\", \"Os alunos foram avisados ontem.\""
+  "x": "Forma: \"ser\" + particípio concordando com o sujeito: \"O livro foi escrito por ela\". O agente vem depois de \"por\". O tempo de \"ser\" dá o tempo da frase. Os particípios concordam: \"A casa foi vendida\". Compare \"estar\" + particípio, que mostra um estado resultante: \"A porta está fechada\". Erro comum: deixar o particípio invariável, como em \"As casas foram vendido\"; diga \"As casas foram vendidas\". Dica: essa passiva é comum em notícias e na escrita; a fala prefere a ativa. Exemplos: \"A casa foi vendida ontem.\", \"Os alunos foram avisados ontem.\", \"A carta foi enviada por ele.\""
  },
  "passive-se": {
   "t": "Passiva com se",
-  "x": "\"se\" + verbo na terceira pessoa forma uma passiva sem agente: \"Vende-se casa\", \"Alugam-se quartos\". O verbo concorda com o substantivo que vem depois. É comum em placas e anúncios. Exemplos: \"Vende-se casa.\", \"Aqui fala-se português.\""
+  "x": "\"se\" + verbo na terceira pessoa forma uma passiva sem agente: \"Vende-se casa\", \"Alugam-se quartos\". O verbo concorda com o substantivo que segue. Compare a passiva com \"ser\", que pode indicar o agente com \"por\"; esta forma não pode. Erro comum: deixar o verbo no singular antes de substantivo plural, como em \"Aluga-se quartos\"; diga \"Alugam-se quartos\". Dica: é comum em placas e anúncios. Exemplos: \"Vende-se casa.\", \"Aqui fala-se português.\", \"Precisa-se de vendedores.\""
  },
  "personal-infinitive": {
   "t": "Infinitivo pessoal",
-  "x": "O infinitivo pode receber terminações para indicar o próprio sujeito: \"para nós chegarmos\". Terminações: -, -es, -, -mos, -des, -em. Usa-se depois de preposições e de expressões impessoais quando o sujeito é diferente. Exemplos: \"É melhor eles saírem logo.\", \"Antes de irmos, vamos pagar.\""
+  "x": "O infinitivo pode receber terminações para indicar seu próprio sujeito: \"para nós chegarmos\". Terminações: nenhuma para eu e ele/ela, depois -es, -mos, -des, -em. Usa-se depois de preposições e expressões impessoais quando o sujeito é diferente; com o mesmo sujeito, use o infinitivo simples. Erro comum: \"É melhor eles sair logo\"; diga \"É melhor eles saírem logo\", não \"eles sair\". Dica: nos verbos regulares, as formas de eu e ele são iguais ao infinitivo simples. Exemplos: \"É melhor eles saírem logo.\", \"Antes de irmos, vamos pagar.\", \"Ela pediu para nós esperarmos.\""
  },
  "gerund-adverbial": {
   "t": "Gerúndio: modo e simultaneidade",
-  "x": "O gerúndio (-ndo) indica como ou enquanto algo acontece: \"Ela estudou ouvindo música\". Também serve para sequências: \"Chegando em casa, eu ligo\". O sujeito é o mesmo do verbo principal. Exemplos: \"Ele respondeu sorrindo.\", \"Ela estudou ouvindo música.\""
+  "x": "O gerúndio (-ndo) diz como ou enquanto algo acontece: \"Ela estudou ouvindo música\". Também serve para sequências: \"Chegando em casa, eu ligo\". O sujeito é o mesmo do verbo principal. O português do Brasil não usa \"a\" + infinitivo aqui. Erro comum: \"Ela estudou a ouvir música\"; diga \"Ela estudou ouvindo música\", não \"a ouvir\". Dica: o gerúndio nunca concorda em gênero ou número; também forma \"estou fazendo\". Exemplos: \"Ele respondeu sorrindo.\", \"Ela estudou ouvindo música.\", \"Saímos conversando.\""
  },
  "relatives-cujo": {
   "t": "Cujo, em que, o qual",
-  "x": "\"cujo\" significa 'de quem' e concorda com o substantivo que vem depois, e não com o possuidor: \"o autor cujo livro li\". Nunca use artigo depois de \"cujo\". \"Em que\" e \"com quem\" levam preposição. Exemplos: \"A casa em que moro é antiga.\", \"A moça com quem falei é médica.\""
+  "x": "\"cujo\" significa 'de quem' ou 'do qual' e concorda com o substantivo seguinte, não com o possuidor: \"o autor cujo livro li\". Nunca use artigo depois de \"cujo\". \"Em que\" e \"com quem\" levam preposição: \"em que\" para lugares e tempos, \"com quem\" para pessoas. Erro comum: \"o autor cujo o livro li\"; diga \"o autor cujo livro li\". Dica: concorda em gênero e número: \"a moça cujas amigas vieram\". A escrita formal também tem \"o qual\" depois de preposição: \"a razão pela qual\". Exemplos: \"A casa em que moro é antiga.\", \"A moça com quem falei é médica.\""
  },
  "reported-speech": {
   "t": "Discurso indireto",
-  "x": "Os tempos verbais recuam: \"Ele disse que estava cansado\" (de \"Estou cansado\"). O presente vira imperfeito, o perfeito vira mais-que-perfeito e o futuro vira condicional. As perguntas indiretas usam \"se\": \"Eu perguntei se ela queria café\". Exemplos: \"Ela falou que viria amanhã.\", \"Eu perguntei se ela queria café.\""
+  "x": "Os tempos recuam: \"Ele disse que estava cansado\" (de \"Estou cansado\"). O presente vira imperfeito, o perfeito vira mais-que-perfeito, o futuro vira condicional. As perguntas indiretas usam \"se\": \"Eu perguntei se ela queria café\". Erro comum: usar \"que\" numa pergunta de sim ou não, como em \"Eu perguntei que ela queria café\"; diga \"Eu perguntei se ela queria café\". Dica: pronomes e marcas de tempo também mudam: \"amanhã\" vira \"no dia seguinte\". Exemplos: \"Ela falou que viria amanhã.\", \"Eu perguntei se ela queria café.\""
  },
  "clitic-placement": {
   "t": "Colocação dos pronomes oblíquos",
-  "x": "No Brasil, na fala, o pronome geralmente vem antes do verbo: \"Eu te ligo\". Depois de \"não\", também vem antes: \"Não me diga isso\". Com \"ir\" + infinitivo, vai antes do infinitivo: \"Vou te mandar\". Exemplos: \"Eu te ligo amanhã.\", \"Vou te mandar uma mensagem.\""
+  "x": "No Brasil, na fala o pronome costuma ir antes do verbo: \"Eu te ligo\". Depois de \"não\" também vai antes: \"Não me diga isso\". Com \"ir\" + infinitivo, vai antes do infinitivo: \"Vou te mandar\". A ordem enclítica (\"ligo-te\") é do português europeu. Erro comum: copiá-la, como em \"Eu ligo-te amanhã\"; diga \"Eu te ligo amanhã\". Dica: a escrita formal ainda pode pôr o pronome depois do verbo, mas a fala brasileira cotidiana não. Exemplos: \"Eu te ligo amanhã.\", \"Vou te mandar uma mensagem.\", \"Ela me ajudou ontem.\""
  },
  "pronoun-o-a": {
   "t": "Pronomes o, a, lo, la, no, na",
-  "x": "\"o\" e \"a\" substituem um objeto direto: \"Eu o vi\". Depois de infinitivo em -r, o \"r\" cai e se acrescenta \"lo/la\": \"comprá-lo\". Depois de terminações em -m, usa-se \"no/na\": \"viram-no\". Essas formas são formais. Exemplos: \"Vou comprá-lo amanhã.\", \"Ela a convidou para a festa.\""
+  "x": "\"o\" e \"a\" substituem um objeto direto: \"Eu o vi\". Depois de infinitivo em -r, o \"r\" cai e se acrescenta \"lo/la\": \"comprá-lo\". Depois de terminações em -m, usa-se \"no/na\": \"viram-no\". Isso é formal; na fala, os brasileiros costumam dizer \"vi ele\" ou \"vou comprar ele\". Erro comum: manter o \"r\", como em \"Vou comprar-lo\"; diga \"Vou comprá-lo\". Dica: o acento fica na vogal tônica: \"fazê-lo\". Exemplos: \"Vou comprá-lo amanhã.\", \"Ela a convidou para a festa.\", \"Eles a viram ontem.\""
  },
  "contrast-embora": {
   "t": "Embora, apesar de",
-  "x": "\"embora\" leva o subjuntivo: \"Embora chova, vamos sair\". \"Apesar de\" leva substantivo ou infinitivo: \"Apesar de estar cansado\". Ambos expressam concessão. Exemplos: \"Ela saiu, mesmo com chuva.\", \"Apesar de estar cansado, ele trabalhou.\""
+  "x": "\"embora\" leva o subjuntivo: \"Embora chova, vamos sair\". \"Apesar de\" leva substantivo ou infinitivo: \"Apesar de estar cansado\". Ambos significam 'ainda que' ou 'a despeito de'. Erro comum: usar o indicativo depois de \"embora\", como em \"Embora chove\"; diga \"Embora chova\", não \"chove\". Dica: antes de substantivo pode-se dizer \"apesar da chuva\"; \"mesmo com\" é a opção informal. Exemplos: \"Ela saiu, mesmo com chuva.\", \"Apesar de estar cansado, ele trabalhou.\", \"Embora ela more longe, vem sempre.\""
  },
  "cause-ja-que": {
   "t": "Já que, como, por causa de",
-  "x": "\"já que\" e \"como\" (no início da frase) introduzem uma causa conhecida: \"Já que você está aqui\". \"Por causa de\" leva substantivo: \"por causa da chuva\". \"Como\" antes do verbo equivale a 'visto que'. Exemplos: \"Ficamos em casa por causa da chuva.\", \"Como estava cansado, ele dormiu cedo.\""
+  "x": "\"já que\" e \"como\" (no início) introduzem uma causa conhecida: \"Já que você está aqui\". \"Por causa de\" leva substantivo: \"por causa da chuva\". \"Como\" antes do verbo significa 'visto que'. Erro comum: pôr \"por causa de\" antes de verbo, como em \"por causa de chovia\"; diga \"porque chovia\" ou \"por causa da chuva\". Dica: \"como\" no meio da frase significa 'de que modo' ou 'enquanto', então use-o para causa só no início. Exemplos: \"Ficamos em casa por causa da chuva.\", \"Como estava cansado, ele dormiu cedo.\""
  },
  "consequence-por-isso": {
   "t": "Por isso, portanto, então",
-  "x": "Estas palavras ligam um resultado a uma causa: \"por isso\", \"portanto\", \"então\". \"Logo\" também significa 'portanto': \"Penso, logo existo\". Coloque-as depois de ponto e vírgula ou vírgula. Exemplos: \"Estava chovendo; por isso ficamos em casa.\", \"Ele estudou muito, então passou.\""
+  "x": "Estes ligam um resultado a uma causa: \"por isso\" ('é por esse motivo'), \"portanto\" ('logo'), \"então\" ('assim'). \"Logo\" também significa 'portanto': \"Penso, logo existo\". Coloque-os depois de ponto e vírgula ou vírgula. \"Então\" é o mais comum na fala. Erro comum: usar \"por isso\" para a causa, como em \"Ficamos em casa por isso estava chovendo\"; diga \"porque estava chovendo\". Dica: \"por isso\" são duas palavras. Exemplos: \"Estava chovendo; por isso ficamos em casa.\", \"Ele estudou muito, então passou.\", \"Chove; portanto, fico em casa.\""
  },
  "time-enquanto": {
   "t": "Enquanto, até que, depois que",
-  "x": "\"enquanto\" indica simultaneidade: \"Ela lê enquanto o café esfria\". \"Até que\" e \"depois que\" levam o futuro do subjuntivo em fatos futuros: \"até que você volte\", \"depois que terminar\". Exemplos: \"Vou esperar até que você volte.\", \"Eu saio depois que terminar.\""
+  "x": "\"enquanto\" significa 'ao mesmo tempo que': \"Ela lê enquanto o café esfria\". \"Até que\" e \"depois que\" levam o futuro do subjuntivo em fatos futuros: \"até que você volte\", \"depois que terminar\". Em fatos passados levam o indicativo: \"depois que ele chegou\". Erro comum: usar o presente do indicativo para um fato futuro, como em \"até que você volta\"; diga \"até que você volte\". Dica: \"enquanto\" também leva o subjuntivo no futuro: \"enquanto você quiser\". Exemplos: \"Vou esperar até que você volte.\", \"Eu saio depois que terminar.\""
  },
  "purpose-para-que": {
   "t": "Para que + subjuntivo",
-  "x": "\"para que\" expressa finalidade com sujeito diferente e leva o subjuntivo: \"Eu falo devagar para que você entenda\". Se o sujeito é o mesmo, use \"para\" + infinitivo. \"A fim de que\" é formal. Exemplos: \"Ela estuda para passar na prova.\", \"Eu falo devagar para que você entenda.\""
+  "x": "\"para que\" expressa finalidade com sujeito diferente e leva o subjuntivo: \"Eu falo devagar para que você entenda\". Se o sujeito é o mesmo, use \"para\" + infinitivo. \"A fim de que\" é formal. Erro comum: usar o indicativo, como em \"para que você entende\"; diga \"para que você entenda\". Dica: quando os dois sujeitos são iguais, \"para que\" está errado: \"Eu estudo para passar\", não \"para que eu passe\". Exemplos: \"Ela estuda para passar na prova.\", \"Eu falo devagar para que você entenda.\", \"Abri a janela para que o ar entre.\""
  },
  "acabar-de": {
   "t": "Acabar de + infinitivo",
-  "x": "\"acabar de\" + infinitivo indica uma ação recém-concluída: \"Eu acabei de chegar\". Usa-se no presente ou no perfeito. Não omita o \"de\". Exemplos: \"Ela acabou de sair.\", \"Nós acabamos de almoçar.\""
+  "x": "\"acabar de\" + infinitivo significa 'ter feito algo há pouco': \"Eu acabei de chegar\". Conjugue só \"acabar\"; o segundo verbo fica no infinitivo. Use o presente ou o pretérito perfeito. Não omita \"de\". Erro comum: \"Ela acabou sair\"; diga \"Ela acabou de sair\". Dica: o imperfeito \"acabava de\" significa 'tinha acabado de': \"Ele acabava de sair quando você ligou.\" Exemplos: \"Ela acabou de sair.\", \"Nós acabamos de almoçar.\", \"Eu acabo de ler o e-mail.\""
  },
  "continuar-voltar-a": {
   "t": "Continuar a, voltar a, deixar de",
-  "x": "\"continuar a\" indica prosseguimento, \"voltar a\" indica repetição e \"deixar de\" indica interrupção: \"Eu deixei de fumar\". Cada um leva infinitivo e preposição. No Brasil, \"continuar\" muitas vezes dispensa o \"a\". Exemplos: \"Ele voltou a trabalhar ontem.\", \"Ela continua a estudar de noite.\""
+  "x": "\"continuar a\" significa 'seguir fazendo', \"voltar a\" significa 'fazer de novo' e \"deixar de\" significa 'parar': \"Eu deixei de fumar\". Cada um se liga ao infinitivo por sua própria preposição. No Brasil, \"continuar\" costuma perder o \"a\" e levar o gerúndio: \"continua estudando\". Erro comum: \"deixar a fumar\" ou \"voltar de trabalhar\"; diga \"deixar de fumar\" e \"voltar a trabalhar\". Dica: \"parar de\" também significa 'parar' e é muito comum. Exemplos: \"Ele voltou a trabalhar ontem.\", \"Ela continua a estudar de noite.\""
  },
  "ficar-participio": {
   "t": "Ficar + particípio / adjetivo",
-  "x": "\"ficar\" + adjetivo ou particípio indica mudança de estado: \"Ela ficou surpresa\". O particípio concorda com o sujeito. Expressa 'tornar-se' ou 'permanecer'. Exemplos: \"A loja ficou fechada o dia todo.\", \"Eu fiquei preocupado com você.\""
+  "x": "\"ficar\" + adjetivo ou particípio mostra mudança de estado: \"Ela ficou surpresa\". O particípio concorda com o sujeito em gênero e número: \"As lojas ficaram fechadas\". Expressa 'tornar-se' ou 'permanecer em certo estado', ao contrário de \"ser\" ou \"estar\", que só descrevem. Erro comum: \"Ela ficou surpreso\"; diga \"Ela ficou surpresa\". Dica: \"ficar\" também significa 'permanecer': \"Eu fico em casa\". Exemplos: \"A loja ficou fechada o dia todo.\", \"Eu fiquei preocupado com você.\""
  },
  "impersonal-haver": {
   "t": "Haver impessoal: havia, houve",
-  "x": "\"haver\" indica existência e fica no singular: \"Havia muita gente\", \"Houve um acidente\". Não concorda com o substantivo. Use \"havia\" para o cenário e \"houve\" para os acontecimentos. Na fala, usam-se \"tem\" e \"tinha\". Exemplos: \"Ontem houve um acidente.\", \"Vai haver uma reunião amanhã.\""
+  "x": "\"haver\" significa 'existir' e fica no singular: \"Havia muita gente\", \"Houve um acidente\". Não concorda com o substantivo, mesmo plural. Use \"havia\" para o cenário e \"houve\" para eventos. Na fala usam-se \"tem\" e \"tinha\". Erro comum: \"Houveram muitos acidentes\"; diga \"Houve muitos acidentes\". Dica: no futuro, \"vai haver\" e \"haverá\" também ficam no singular. Exemplos: \"Ontem houve um acidente.\", \"Vai haver uma reunião amanhã.\", \"Havia dois gatos no jardim.\""
  },
  "pronominal-verbs": {
   "t": "Verbos pronominais",
-  "x": "Alguns verbos sempre levam pronome: \"arrepender-se\", \"queixar-se\", \"esquecer-se de\". O pronome concorda com o sujeito: \"Eu me arrependi\". Esses verbos costumam levar preposição. Exemplos: \"Ela se queixou do barulho.\", \"Nós nos esquecemos da hora.\""
+  "x": "Alguns verbos exigem um pronome que concorda com o sujeito: \"arrepender-se\", \"queixar-se\", \"esquecer-se de\". Compare \"Eu me arrependi\", \"ele se arrependeu\", \"nós nos arrependemos\". Esses verbos costumam levar preposição, como \"de\" depois de \"esquecer-se\". Erro comum: omitir o pronome, como em \"Eu arrependi\"; diga \"Eu me arrependi\". Dica: \"esquecer\" sem o pronome também está correto: \"Eu esqueci a hora\". Exemplos: \"Ela se queixou do barulho.\", \"Nós nos esquecemos da hora.\", \"Ele se arrependeu.\""
  },
  "imperative-subjunctive": {
   "t": "Imperativo com você / vocês",
-  "x": "O imperativo de \"você\" e \"vocês\" vem do presente do subjuntivo: \"venha\", \"façam\", \"diga\". Acrescente \"por favor\" para suavizar. Não use a forma de \"tu\" no Brasil. Exemplos: \"Venha cá, por favor.\", \"Façam silêncio!\""
+  "x": "O imperativo de \"você\" e \"vocês\" vem do presente do subjuntivo: \"venha\", \"façam\", \"diga\". O negativo usa as mesmas formas: \"não venha\", \"não façam\". Acrescente \"por favor\" para suavizar. Na maior parte do Brasil a forma \"tu\" não é usada. Erro comum: \"Fazem silêncio!\" como ordem; diga \"Façam silêncio!\". Dica: na fala casual também se ouve \"Vem cá\", mas \"venha\" é mais seguro na escrita. Exemplos: \"Venha cá, por favor.\", \"Façam silêncio!\", \"Diga a verdade.\""
  },
  "the-more": {
   "t": "Quanto mais ... mais",
-  "x": "\"quanto mais ... mais\" indica proporção crescente: \"Quanto mais eu estudo, mais eu aprendo\". \"Quanto menos\" é o oposto. Não se acrescenta \"o\" como no inglês \"the\". Exemplos: \"Quanto mais cedo, melhor.\", \"Quanto menos tempo, mais pressa.\""
+  "x": "\"quanto mais ... mais\" expressa proporção crescente: \"Quanto mais eu estudo, mais eu aprendo\". \"Quanto menos\" é o oposto. Não acrescente \"o\" como no inglês 'the'. Erro comum: \"O mais eu estudo, o mais eu aprendo\"; diga \"Quanto mais eu estudo, mais eu aprendo\". Dica: nos ditos curtos pode-se omitir os verbos, e o padrão funciona igualmente com adjetivos, advérbios e substantivos. Exemplos: \"Quanto mais cedo, melhor.\", \"Quanto menos tempo, mais pressa.\", \"Quanto mais eu leio, mais gosto.\""
  },
  "superlative-absolute": {
   "t": "Superlativo absoluto: -íssimo",
-  "x": "Acrescente -íssimo ao adjetivo para indicar grau máximo: \"gostoso\" dá \"gostosíssimo\", \"difícil\" dá \"dificílimo\". Concorda em gênero e número: \"-íssima\", \"-íssimos\". Muitos têm raiz irregular: \"simpático\" dá \"simpaticíssimo\". Exemplos: \"Este bolo é gostosíssimo.\", \"A prova foi dificílima.\""
+  "x": "Acrescente -íssimo ao adjetivo para dar a ideia de 'muito': \"gostoso\" dá \"gostosíssimo\", \"difícil\" dá \"dificílimo\". Ele concorda: \"-íssima\", \"-íssimos\". Muitos têm raiz irregular: \"simpático\" dá \"simpaticíssimo\". Erro comum: acrescentar também \"muito\", como em \"muito bonitíssimo\"; diga \"bonitíssimo\". Dica: \"muito\" + adjetivo é a opção mais simples: \"muito bonito\". Exemplos: \"Este bolo é gostosíssimo.\", \"A prova foi dificílima.\", \"Meus primos são simpaticíssimos.\""
  },
  "diminutives": {
   "t": "Diminutivos e aumentativos",
-  "x": "\"-inho/-inha\" indicam tamanho pequeno ou carinho: \"cachorrinho\", \"casinha\". \"-ão\" indica tamanho grande: \"carrão\". O plural de \"-zinho\" é \"-zinhos\". Também expressam afeto. Exemplos: \"Eu tenho um cachorrinho.\", \"Ele comprou um carrão.\""
+  "x": "\"-inho/-inha\" tornam as coisas pequenas ou queridas: \"cachorrinho\", \"casinha\". \"-ão\" as torna grandes: \"carrão\". Depois de vogal tônica ou consoante, use \"-zinho\": \"pão\" dá \"pãozinho\", \"flor\" dá \"florzinha\". O plural de \"-zinho\" é \"-zinhos\": \"pãezinhos\". Erro comum: \"pãinho\"; diga \"pãozinho\". Dica: os diminutivos também mostram carinho ou suavizam um pedido, como em \"um minutinho\". Exemplos: \"Eu tenho um cachorrinho.\", \"Ele comprou um carrão.\", \"Quer um cafezinho?\""
  },
  "ir-vir-trazer-levar": {
   "t": "Ir, vir, trazer, levar",
-  "x": "\"ir\" indica movimento para longe e \"vir\" movimento em direção a quem fala. \"levar\" indica ir com algo para lá e \"trazer\" indica vir com algo para cá: \"Pode trazer o livro?\". \"Vir\" é irregular: \"eu venho\", \"você vem\". Exemplos: \"Eu vou levar minha mãe ao médico.\", \"Venha para cá, por favor.\""
+  "x": "\"ir\" indica afastar-se, \"vir\" indica aproximar-se de quem fala. \"levar\" é carregar para longe, \"trazer\" é carregar para cá: \"Pode trazer o livro?\". \"Vir\" é irregular: \"eu venho\", \"você vem\". Erro comum: responder a um chamado com \"Eu venho\"; diga \"Já vou\", pois o português usa \"ir\" para chegar até a outra pessoa. Dica: \"eu vou\" e \"você vai\" são o presente de \"ir\". Exemplos: \"Eu vou levar minha mãe ao médico.\", \"Venha para cá, por favor.\", \"Você pode trazer água?\""
  },
  "opinion-acho-que": {
   "t": "Opinião: acho que",
-  "x": "\"acho que\" + indicativo expressa opinião: \"Eu acho que ele tem razão\". \"Na minha opinião\" é outra forma. \"Concordar com\" pede a preposição \"com\": \"Concordo com você\". Com a negativa \"não acho que\", use o subjuntivo. Exemplos: \"Na minha opinião, o filme é bom.\", \"Concordo com você.\""
+  "x": "\"acho que\" + indicativo dá uma opinião: \"Eu acho que ele tem razão\". \"Na minha opinião\" é outra forma. \"Concordar com\" leva \"com\": \"Concordo com você\". Com \"não acho que\" negativo, use o subjuntivo: \"Não acho que ele tenha razão\". Erro comum: \"Eu concordo você\"; diga \"Concordo com você\". Dica: \"Na minha opinião\" abre a frase e é seguido de vírgula. Exemplos: \"Na minha opinião, o filme é bom.\", \"Concordo com você.\", \"Acho que vai chover.\""
  },
  "apologies": {
   "t": "Desculpas e cortesia",
-  "x": "\"Desculpe\" (ou \"desculpa\") serve para pedir perdão, \"com licença\" para pedir passagem e \"sinto muito\" para expressar pesar. \"Obrigado\" concorda com quem fala: a mulher diz \"obrigada\". Use \"por favor\" nos pedidos. Exemplos: \"Desculpe o atraso.\", \"Com licença, posso passar?\""
+  "x": "\"Desculpe\" (ou \"desculpa\") pede perdão, \"com licença\" pede passagem e \"sinto muito\" expressa pesar. \"Obrigado\" concorda com quem fala: uma mulher diz \"obrigada\". Use \"por favor\" nos pedidos. Erro comum: uma mulher dizer \"obrigado\"; diga \"obrigada\". Dica: \"Desculpe\" é mais educado, \"desculpa\" mais casual; uma resposta comum é \"Não tem problema\" ou \"De nada\" depois de um agradecimento. Exemplos: \"Desculpe o atraso.\", \"Com licença, posso passar?\", \"Sinto muito pela sua perda.\""
  },
  "future-subjunctive-se": {
   "t": "Se + futuro do subjuntivo",

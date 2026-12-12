@@ -229,231 +229,231 @@
  },
  "ha-tempo": {
   "t": "Há + เวลา: ระยะเวลา",
-  "x": "\"há\" + สำนวนเวลา แปลว่า 'เมื่อ...ที่แล้ว' หรือ 'มา...แล้ว': \"há dois anos\" กับปัจจุบันบอกระยะเวลา: \"Eu moro aqui há dois anos\" (ฉันอยู่ที่นี่มาสองปีแล้ว) กับอดีตแปลว่า 'ที่แล้ว': \"Cheguei há dois anos\" ตัวอย่าง: \"Ela estuda português há muito tempo.\", \"Há três dias que não chove.\""
+  "x": "\"há\" + คำบอกเวลา หมายถึง 'เป็นเวลา' (ระยะเวลา) หรือ 'เมื่อ...ที่แล้ว' (จุดในอดีต): \"há dois anos\" กับกริยาปัจจุบันจะบอกระยะเวลา: \"Eu moro aqui há dois anos\" (ฉันอยู่ที่นี่มาสองปีแล้ว) กับกริยาอดีตจะแปลว่า 'ที่แล้ว': \"Cheguei há dois anos\" ข้อผิดพลาดที่พบบ่อย: ใช้ \"desde\" กับช่วงเวลา เช่น \"desde dois anos\" ให้พูดว่า \"há dois anos\" เคล็ดลับ: \"desde\" ต้องตามด้วยจุดเริ่มต้น: \"desde 2022\" ตัวอย่าง: \"Ela estuda português há muito tempo.\", \"Há três dias que não chove.\", \"Moro aqui desde 2022.\""
  },
  "porque": {
   "t": "Porque / por que / por quê",
-  "x": "\"por que\" (สองคำ) ขึ้นต้นคำถาม: \"Por que você está triste?\" \"Porque\" (คำเดียว) ใช้ตอบ: \"Porque estou cansado\" \"Por quê\" ที่มีเครื่องหมายเน้นเสียงใช้ท้ายคำถาม: \"Você saiu, por quê?\" \"Porquê\" เป็นคำนาม ตัวอย่าง: \"Eu estou cansado porque trabalhei muito.\", \"Por que você está triste?\""
+  "x": "\"por que\" (สองคำ) ใช้ขึ้นต้นคำถาม: \"Por que você está triste?\" ส่วน \"Porque\" (คำเดียว) บอกเหตุผล: \"Porque estou cansado\" \"Por quê\" ที่มีเครื่องหมายเน้นเสียงใช้ท้ายคำถาม: \"Você saiu, por quê?\" \"Porquê\" เป็นคำนาม แปลว่า 'เหตุผล' ข้อผิดพลาดที่พบบ่อย: ตอบด้วยสองคำ ให้พูดว่า \"Porque estou cansado\" ไม่ใช่ \"Por que estou cansado\" เคล็ดลับ: \"por que\" ใช้ในประโยคได้ด้วย: \"Não sei por que ela saiu\" ตัวอย่าง: \"Eu estou cansado porque trabalhei muito.\", \"Por que você está triste?\", \"Não sei por que ela saiu.\""
  },
  "if-clause-simple": {
   "t": "Se + ปัจจุบัน",
-  "x": "\"se\" + ปัจจุบัน ให้เงื่อนไขที่เป็นจริง และผลลัพธ์อยู่ในปัจจุบันหรืออนาคตอันใกล้: \"Se chover, eu fico em casa\" ในบราซิลอนุประโยคที่มี \"se\" ใช้ future subjunctive สำหรับนิสัยใช้ปัจจุบันได้เช่นกัน ตัวอย่าง: \"Se você estudar, vai passar.\", \"Se eu puder, eu ajudo.\""
+  "x": "\"se\" + กริยา แสดงเงื่อนไขที่เป็นจริงและเป็นไปได้ สำหรับเหตุการณ์ในอนาคต ภาษาโปรตุเกสบราซิลใช้กริยาในอนาคตซับจังก์ทีฟหลัง \"se\" และผลลัพธ์ใช้ปัจจุบันหรืออนาคตอันใกล้: \"Se chover, eu fico em casa\" สำหรับนิสัยและข้อเท็จจริงทั่วไป ใช้ปัจจุบันได้เช่นกัน: \"Se chove, a rua alaga\" ข้อผิดพลาดที่พบบ่อย: ใช้กาลอนาคตหลัง \"se\" เช่น \"Se você estudará\" ให้พูดว่า \"Se você estudar\" เคล็ดลับ: ส่วนผลลัพธ์มักใช้ \"vai\" + กริยาช่องเดิม ตัวอย่าง: \"Se você estudar, vai passar.\", \"Se eu puder, eu ajudo.\", \"Se chover amanhã, ficamos em casa.\""
  },
  "imperative-negative": {
   "t": "imperative แบบปฏิเสธ",
-  "x": "วาง \"não\" ไว้หน้ารูป subjunctive: \"Não fale alto\", \"Não coma tanto doce\" รูปปฏิเสธของ \"você\" ก็คือ \"não\" + รูปเดิมนั่นเอง สำหรับ \"vocês\": \"Não falem\" ตัวอย่าง: \"Não abra a janela.\", \"Não fale alto aqui.\""
+  "x": "วาง \"não\" หน้ากริยารูปซับจังก์ทีฟ: \"Não fale alto\", \"Não coma tanto doce\" สำหรับ \"você\" คำสั่งปฏิเสธใช้รูปซับจังก์ทีฟเดียวกับคำสั่งบอกเล่า จึงเพียงเติม \"não\" สำหรับ \"vocês\" ใช้พหูพจน์: \"Não falem\" ข้อผิดพลาดที่พบบ่อย: ใช้กริยาช่องเดิมสั่งตรง ๆ เช่น \"Não falar alto\" ให้พูดว่า \"Não fale alto\" เคล็ดลับ: สรรพนามกรรมมักอยู่หน้ากริยา: \"Não me diga\" ตัวอย่าง: \"Não abra a janela.\", \"Não fale alto aqui.\", \"Não esqueça a chave.\""
  },
  "ficar": {
   "t": "Ficar: สภาวะ การเปลี่ยนแปลง และที่ตั้ง",
-  "x": "\"ficar\" มีหลายความหมาย: 'อยู่' (\"Eu fico em casa\"), 'กลายเป็น' (\"Ela ficou feliz\") และ 'ตั้งอยู่' (\"O supermercado fica perto daqui\") มักใช้แทน \"ser/estar\" เมื่อบอกตำแหน่ง ตัวอย่าง: \"Ela ficou feliz com a notícia.\", \"O supermercado fica perto daqui.\""
+  "x": "\"ficar\" มีหลายความหมาย: 'อยู่' (\"Eu fico em casa\"), 'กลายเป็น' (\"Ela ficou feliz\") และ 'ตั้งอยู่' (\"O supermercado fica perto daqui\") ใช้บอกที่ตั้งของสถานที่ถาวรแทน \"ser/estar\" ได้บ่อย ข้อผิดพลาดที่พบบ่อย: ใช้ \"ficar\" กับอาชีพหรือตัวตน ให้พูดว่า \"Ela é médica\" ไม่ใช่ \"Ela fica médica\" เคล็ดลับ: \"ficar\" + คำคุณศัพท์ เน้นการเปลี่ยนสภาพ: \"ficar cansado\" แปลว่า 'เหนื่อย' ตัวอย่าง: \"Ela ficou feliz com a notícia.\", \"O supermercado fica perto daqui.\", \"Eu fiquei em casa ontem.\""
  },
  "ja-ainda": {
   "t": "Já, ainda, ainda não",
-  "x": "\"já\" แปลว่า 'แล้ว' หรือ 'หรือยัง' ในคำถาม: \"Você já comeu?\" \"Ainda\" แปลว่า 'ยัง' และ \"ainda não\" แปลว่า 'ยังไม่': \"Ela ainda não chegou\" วางไว้หน้ากริยา ตัวอย่าง: \"Eu já terminei o trabalho.\", \"Ela ainda não chegou.\""
+  "x": "\"já\" แปลว่า 'แล้ว' และในคำถามแปลว่า 'หรือยัง': \"Você já comeu?\" \"Ainda\" แปลว่า 'ยัง' และ \"ainda não\" แปลว่า 'ยังไม่': \"Ela ainda não chegou\" มักอยู่หน้ากริยา: \"Eu já tinha saído\" ข้อผิดพลาดที่พบบ่อย: ใช้ \"já não\" แทน 'ยังไม่' ให้พูดว่า \"ainda não\" ไม่ใช่ \"já não\" เคล็ดลับ: \"já não\" แปลว่า 'ไม่...อีกแล้ว': \"Ele já não mora aqui\" ตัวอย่าง: \"Eu já terminei o trabalho.\", \"Ela ainda não chegou.\", \"Eles ainda moram aqui.\""
  },
  "degree-demais": {
   "t": "Muito, demais, bem, bastante",
-  "x": "\"demais\" อยู่หลังคำคุณศัพท์หรือกริยา แปลว่า 'เกินไป': \"quente demais\" \"Muito\" อยู่ข้างหน้า: \"muito quente\" \"Bem\" อาจแปลว่า 'มาก' (\"bem pequeno\") และ \"bastante\" แปลว่า 'ค่อนข้าง' อย่าพูดว่า \"muito demais\" ตัวอย่าง: \"Este café está quente demais.\", \"Ela canta muito bem.\""
+  "x": "\"demais\" อยู่หลังคำคุณศัพท์หรือกริยา แปลว่า 'เกินไป': \"quente demais\" \"Muito\" อยู่หน้า แปลว่า 'มาก': \"muito quente\" \"Bem\" แปลว่า 'มาก' ได้ (\"bem pequeno\") และ \"bastante\" แปลว่า 'ค่อนข้าง': \"bastante útil\" อย่าพูดว่า \"muito demais\" ข้อผิดพลาดที่พบบ่อย: ใช้สองคำซ้อนกัน ให้พูดว่า \"quente demais\" หรือ \"muito quente\" ไม่ใช่ \"muito demais\" เคล็ดลับ: หลังกริยา \"demais\" แปลว่า 'มาก': \"Ele fala demais\" ตัวอย่าง: \"Este café está quente demais.\", \"Ela canta muito bem.\", \"Eu gostei bastante do filme.\""
  },
  "all-each": {
   "t": "Todo, toda, cada, todos",
-  "x": "\"todo dia\" แปลว่า 'ทุกวัน' (ไม่มีคำนำหน้านาม) \"Todo o dia\" แปลว่า 'ทั้งวัน' \"Cada\" ไม่เปลี่ยนรูปและใช้กับเอกพจน์: \"cada aluno\" \"Todos os alunos\" แปลว่า 'นักเรียนทุกคน' ตัวอย่าง: \"Todo dia eu estudo.\", \"Todos os alunos chegaram.\""
+  "x": "\"todo dia\" แปลว่า 'ทุกวัน' (ไม่มีคำนำหน้านาม) \"Todo o dia\" แปลว่า 'ทั้งวัน' \"Cada\" ไม่เปลี่ยนรูปและใช้กับเอกพจน์: \"cada aluno\" \"Todos os alunos\" แปลว่า 'นักเรียนทุกคน' \"todos\" พหูพจน์ก่อนคำนามต้องมีคำนำหน้านาม ข้อผิดพลาดที่พบบ่อย: ใช้คำนามพหูพจน์หลัง \"cada\" ให้พูดว่า \"cada aluno\" ไม่ใช่ \"cada alunos\" เคล็ดลับ: \"toda semana\" และ \"todo mês\" ใช้แบบเดียวกับ \"todo dia\" ตัวอย่าง: \"Todo dia eu estudo.\", \"Todos os alunos chegaram.\", \"Cada aluno tem um livro.\""
  },
  "indefinites": {
   "t": "Alguém, ninguém, algo, nada",
-  "x": "\"alguém\" แปลว่า 'ใครสักคน' และ \"ninguém\" 'ไม่มีใคร' \"algo\" แปลว่า 'บางสิ่ง' และ \"nada\" 'ไม่มีอะไร' หลังกริยาให้ใช้การปฏิเสธซ้อน: \"Não vi ninguém\", \"Não tem nada\" ก่อนกริยาไม่ต้องมี \"não\" ตัวอย่าง: \"Alguém está na porta.\", \"Não tem nada na geladeira.\""
+  "x": "\"alguém\" แปลว่า 'ใครสักคน' และ \"ninguém\" แปลว่า 'ไม่มีใคร' \"algo\" แปลว่า 'บางสิ่ง' และ \"nada\" แปลว่า 'ไม่มีอะไร' หลังกริยาใช้ปฏิเสธซ้อน: \"Não vi ninguém\", \"Não tem nada\" หน้ากริยาไม่ต้องมี \"não\": \"Ninguém chegou\" ข้อผิดพลาดที่พบบ่อย: ละ \"não\" หลังกริยา เช่น \"Vi ninguém\" ให้พูดว่า \"Não vi ninguém\" เคล็ดลับ: ในคำถามและการเสนอใช้ \"alguém\" และ \"algo\": \"Você quer algo?\" ตัวอย่าง: \"Alguém está na porta.\", \"Não tem nada na geladeira.\", \"Ninguém sabe a resposta.\""
  },
  "relative-que": {
   "t": "สรรพนามสัมพันธ์: que",
-  "x": "\"que\" เชื่อมคำนามกับอนุประโยค ใช้แทนคนหรือสิ่งของ ทั้งประธานและกรรม: \"o livro que eu li\" อย่าซ้ำสรรพนามกรรม (\"o livro que eu li ele\" ผิด) และอย่าละ \"que\" แบบที่ภาษาอังกฤษบางครั้งทำ ตัวอย่าง: \"A casa que eles compraram é grande.\", \"Eu conheço a moça que mora aqui.\""
+  "x": "\"que\" เชื่อมคำนามกับอนุประโยค ใช้แทนคนหรือสิ่งของ ทั้งประธานและกรรม: \"o livro que eu li\" สรรพนามเชื่อมแทนคำนามไปแล้ว จึงไม่ต้องซ้ำ ข้อผิดพลาดที่พบบ่อย: เติมสรรพนามกรรม เช่น \"o livro que eu li ele\" ให้พูดว่า \"o livro que eu li\" ห้ามละ \"que\" แบบที่ภาษาอังกฤษบางครั้งทำ ('the book I read') เคล็ดลับ: หลังคำบุพบทใช้ \"de que\" หรือ \"em que\" ตัวอย่าง: \"A casa que eles compraram é grande.\", \"Eu conheço a moça que mora aqui.\", \"O filme de que gostei é novo.\""
  },
  "relative-onde": {
   "t": "Onde / em que: สถานที่",
-  "x": "\"onde\" แปลว่า 'ที่ไหน' และเชื่อมกับสถานที่: \"a cidade onde eu nasci\" ทางเลือก \"em que\" ใช้แบบเดียวกัน: \"a casa em que moro\" \"Onde\" ไม่ใช้กับเวลา ตัวอย่าง: \"O restaurante onde jantamos é caro.\", \"Esta é a cidade onde eu nasci.\""
+  "x": "\"onde\" แปลว่า 'ที่ไหน' และเชื่อมกับสถานที่: \"a cidade onde eu nasci\" \"em que\" ใช้แทนได้เหมือนกัน: \"a casa em que moro\" ไม่ใช้ \"Onde\" กับเวลา ถ้าเป็นคำนามบอกเวลาให้ใช้ \"em que\" ข้อผิดพลาดที่พบบ่อย: ใช้ \"onde\" หลังคำบอกเวลา เช่น \"o dia onde nos conhecemos\" ให้พูดว่า \"o dia em que nos conhecemos\" เคล็ดลับ: กับกริยาแสดงการเคลื่อนที่ใช้ \"aonde\": \"Aonde você vai?\" ตัวอย่าง: \"O restaurante onde jantamos é caro.\", \"Esta é a cidade onde eu nasci.\", \"Aonde vocês vão?\""
  },
  "polite-poderia": {
   "t": "Poderia, gostaria: ความสุภาพ",
-  "x": "conditional \"poderia\" และ \"gostaria\" ช่วยทำให้คำขอนุ่มนวลขึ้น: \"Poderia me ajudar, por favor?\" imperfect \"podia\" ก็พบบ่อยในภาษาพูด รูปเหล่านี้ฟังดูให้เกียรติกว่า \"pode\" ตัวอย่าง: \"Eu gostaria de reservar uma mesa.\", \"Podia repetir, por favor?\""
+  "x": "รูปเงื่อนไข \"poderia\" และ \"gostaria\" ทำให้คำขอนุ่มนวลขึ้น: \"Poderia me ajudar, por favor?\" รูปอดีตไม่สมบูรณ์ \"podia\" ก็พบบ่อยในภาษาพูด รูปเหล่านี้สุภาพกว่า \"pode\" ใช้ \"gostaria de\" + กริยาช่องเดิม เมื่อบอกความต้องการ ข้อผิดพลาดที่พบบ่อย: ขอกับคนแปลกหน้าด้วย \"quero\" ตรง ๆ ฟังห้วน เช่น \"Quero um café\" ให้พูดว่า \"Gostaria de um café\" เคล็ดลับ: เติม \"por favor\" และในภาษาทางการเติม \"o senhor\" หรือ \"a senhora\" ตัวอย่าง: \"Eu gostaria de reservar uma mesa.\", \"Podia repetir, por favor?\", \"Poderia abrir a janela, por favor?\""
  },
  "doer-sentir": {
   "t": "Doer และ sentir",
-  "x": "\"doer\" แปลว่า 'เจ็บ' และสอดคล้องกับสิ่งที่เจ็บ: \"Minha cabeça dói\", \"Meus pés doem\" บุคคลไม่ใช่ประธาน \"Sentir\" แปลว่า 'รู้สึก': \"Eu sinto dor nas costas\" สังเกต \"eu sinto\" ตัวอย่าง: \"Minha cabeça dói.\", \"Meus pés doem muito.\""
+  "x": "\"doer\" แปลว่า 'เจ็บ' และเปลี่ยนรูปตามสิ่งที่เจ็บ: \"Minha cabeça dói\", \"Meus pés doem\" ประธานไม่ใช่คน แต่เป็นส่วนของร่างกาย \"Sentir\" แปลว่า 'รู้สึก': \"Eu sinto dor nas costas\" โปรดสังเกต: \"eu sinto\" ข้อผิดพลาดที่พบบ่อย: ให้คนเป็นประธาน เช่น \"Eu dói a cabeça\" ให้พูดว่า \"Minha cabeça dói\" เคล็ดลับ: อาการทั่วไปใช้ \"estar com dor de\" + คำนาม: \"Estou com dor de garganta\" ตัวอย่าง: \"Minha cabeça dói.\", \"Meus pés doem muito.\", \"Estou com dor de garganta.\""
  },
  "weather": {
   "t": "อากาศ: está, faz",
-  "x": "ใช้ \"está\" กับสภาพ: \"Está chovendo\", \"Está nublado\" ใช้ \"faz\" กับอุณหภูมิและแสงแดด: \"Faz frio\", \"Faz calor\", \"Faz sol\" กริยาคงเป็นเอกพจน์ ใช้ \"vai fazer\" กับอนาคต ตัวอย่าง: \"Hoje está chovendo.\", \"Faz muito frio no inverno.\""
+  "x": "ใช้ \"está\" กับสภาพ: \"Está chovendo\", \"Está nublado\" ใช้ \"faz\" กับอุณหภูมิและแดด: \"Faz frio\", \"Faz calor\", \"Faz sol\" กริยาเป็นเอกพจน์เสมอ ใช้ \"vai fazer\" กับอนาคต: \"Vai fazer calor amanhã\" ข้อผิดพลาดที่พบบ่อย: ใช้ \"ser\" กับอากาศ เช่น \"É chovendo\" ให้พูดว่า \"Está chovendo\" เคล็ดลับ: \"chover\" ไม่มีประธาน: \"Choveu muito ontem\" ตัวอย่าง: \"Hoje está chovendo.\", \"Faz muito frio no inverno.\", \"Amanhã vai fazer sol.\""
  },
  "dates": {
   "t": "วันที่: วัน เดือน และปี",
-  "x": "พูดว่า \"dia\" + เลขนับ + \"de\" + เดือน: \"dia cinco de maio\" วันที่หนึ่งใช้ \"primeiro\": \"dia primeiro de maio\" ปีอ่านเป็นตัวเลขเดียว: \"mil novecentos e noventa\" ใช้ \"em\" กับปี ตัวอย่าง: \"Hoje é dia cinco de maio.\", \"Eu nasci em mil novecentos e noventa.\""
+  "x": "พูดว่า \"dia\" + เลขนับ + \"de\" + เดือน: \"dia cinco de maio\" วันที่หนึ่งใช้ \"primeiro\": \"dia primeiro de maio\" ปีอ่านเป็นตัวเลขตัวเดียว: \"mil novecentos e noventa\" ใช้ \"em\" กับปี ข้อผิดพลาดที่พบบ่อย: ใช้เลขลำดับหลังวันที่หนึ่ง เช่น \"dia quinto de maio\" ให้พูดว่า \"dia cinco de maio\" เคล็ดลับ: ชื่อเดือนในภาษาโปรตุเกสไม่ขึ้นต้นด้วยตัวพิมพ์ใหญ่ ตัวอย่าง: \"Hoje é dia cinco de maio.\", \"Eu nasci em mil novecentos e noventa.\", \"Meu aniversário é dia dez de junho.\""
  },
  "too-also": {
   "t": "Também, tampouco, nem",
-  "x": "\"também\" แปลว่า 'ด้วย' หรือ 'เช่นกัน': \"Eu também gosto\" \"Também não\" แปลว่า 'ก็ไม่เหมือนกัน': \"Eu também não\" \"Nem\" แปลว่า 'แม้แต่...ก็ไม่' หรือ 'ทั้งไม่': \"Eles nem telefonaram\" อย่าใช้ \"também\" ลำพังเพื่อเห็นด้วยในประโยคปฏิเสธ ตัวอย่าง: \"Eu também gosto de música.\", \"Ela não come carne e eu também não.\""
+  "x": "\"também\" แปลว่า 'ด้วย' หรือ 'เช่นกัน': \"Eu também gosto\" การเห็นด้วยกับประโยคปฏิเสธใช้ \"Também não\" แปลว่า 'ก็ไม่เหมือนกัน': \"Eu também não\" \"Nem\" แปลว่า 'แม้แต่...ก็ไม่' หรือ 'และไม่': \"Eles nem telefonaram\" ข้อผิดพลาดที่พบบ่อย: ตอบประโยคปฏิเสธด้วย \"Eu também\" ให้พูดว่า \"Eu também não\" เคล็ดลับ: \"nem ... nem\" เชื่อมการปฏิเสธสองอย่าง เช่น \"Não bebo nem fumo\" ส่วน \"tampouco\" เป็น 'และไม่' แบบทางการกว่า ตัวอย่าง: \"Eu também gosto de música.\", \"Ela não come carne e eu também não.\""
  },
  "as-as": {
   "t": "Tão ... quanto: ความเท่ากัน",
-  "x": "เปรียบเทียบสิ่งที่เท่ากันด้วย \"tão\" + คำคุณศัพท์ + \"quanto\" (หรือ \"como\"): \"tão alta quanto eu\" กับกริยาหรือคำนามใช้ \"tanto ... quanto\": \"Eu falo tanto quanto ela\" \"Tanto\" สอดคล้องกับคำนาม ตัวอย่าง: \"Ela é tão alta quanto eu.\", \"Este livro é tão bom quanto o outro.\""
+  "x": "เปรียบเทียบเท่ากันใช้ \"tão\" + คำคุณศัพท์ + \"quanto\" (หรือ \"como\"): \"tão alta quanto eu\" กับกริยาหรือคำนามใช้ \"tanto ... quanto\": \"Eu falo tanto quanto ela\" \"Tanto\" เปลี่ยนตามคำนาม: \"tantas amigas quanto ele\" ข้อผิดพลาดที่พบบ่อย: ใช้ \"tanto\" หน้าคำคุณศัพท์ ให้พูดว่า \"tão alta\" ไม่ใช่ \"tanto alta\" เคล็ดลับ: การเปรียบเทียบไม่เท่ากันใช้ \"mais ... do que\" เช่น \"mais alto do que eu\" ตัวอย่าง: \"Ela é tão alta quanto eu.\", \"Este livro é tão bom quanto o outro.\""
  },
  "no-na-contractions": {
   "t": "Num, numa, nesse, naquele",
-  "x": "\"em\" รวมกับคำนำหน้านามและคำชี้เฉพาะ: \"num\" (em + um), \"numa\", \"nesse\" (em + esse), \"naquele\" (em + aquele), \"neste\" การรวมเสียงเหล่านี้จำเป็นในการเขียนทั่วไป ตัวอย่าง: \"Ele mora num apartamento pequeno.\", \"A chave está nessa gaveta.\""
+  "x": "\"em\" รวมกับคำนำหน้านามและคำชี้เฉพาะ: \"num\" (em + um), \"numa\", \"nesse\" (em + esse), \"naquele\" (em + aquele), \"neste\" การหดคำเหล่านี้จำเป็นในการเขียนปกติ เทียบกับ \"em\" + \"o\" = \"no\" และ \"em\" + \"a\" = \"na\" ซึ่งใช้หลักเดียวกัน ข้อผิดพลาดที่พบบ่อย: เขียนแยกส่วน ให้เขียน \"nesse\" ไม่ใช่ \"em esse\" เคล็ดลับ: \"de\" หดแบบเดียวกัน: \"desse\", \"daquele\", \"dele\" ตัวอย่าง: \"Ele mora num apartamento pequeno.\", \"A chave está nessa gaveta.\""
  },
  "pelo-pela": {
   "t": "Pelo, pela (por + o/a)",
-  "x": "\"por\" + \"o/a/os/as\" รวมเป็น \"pelo\", \"pela\", \"pelos\", \"pelas\" แปลว่า 'ผ่าน' 'โดย' หรือ 'เพื่อ': \"pelo parque\" เขียนเป็นคำเดียว ไม่มี apostrophe ตัวอย่าง: \"Eu passo pelo parque todo dia.\", \"Obrigado pelo presente.\""
+  "x": "\"por\" + \"o/a/os/as\" หดเป็น \"pelo\", \"pela\", \"pelos\", \"pelas\" แปลว่า 'ผ่าน', 'โดย' หรือ 'เพื่อ': \"pelo parque\" เขียนเป็นคำเดียว ไม่มีเครื่องหมายอะพอสทรอฟี ข้อผิดพลาดที่พบบ่อย: เขียน \"por o parque\" ให้เขียน \"pelo parque\" เคล็ดลับ: รูปเหล่านี้พบในวลีตายตัว เช่น \"pela manhã\" ('ในตอนเช้า') และ \"pelo menos\" ('อย่างน้อย') ตัวอย่าง: \"Eu passo pelo parque todo dia.\", \"Obrigado pelo presente.\""
  },
  "vocabulary-family": {
   "t": "ครอบครัวและอาชีพ",
-  "x": "คำพื้นฐาน: \"pai, mãe, irmão, irmã, avô, avó, tio, tia, primo, prima\" อาชีพไม่มีคำนำหน้านามหลัง \"ser\": \"Meu pai é engenheiro\" อาชีพจำนวนมากเปลี่ยนตามเพศ: \"professor, professora\" ตัวอย่าง: \"Minha irmã estuda medicina.\", \"O irmão do meu pai é meu tio.\""
+  "x": "คำพื้นฐาน: \"pai, mãe, irmão, irmã, avô, avó, tio, tia, primo, prima\" อาชีพหลัง \"ser\" ไม่มีคำนำหน้านาม: \"Meu pai é engenheiro\" อาชีพจำนวนมากเปลี่ยนตามเพศ: \"professor, professora\" ข้อผิดพลาดที่พบบ่อย: สลับ \"avô\" ('ปู่ ตา') กับ \"avó\" ('ย่า ยาย') ซึ่งต่างกันแค่เครื่องหมายเน้นเสียง ให้พูดว่า \"minha avó\" สำหรับย่ายาย ไม่ใช่ \"minha avô\" เคล็ดลับ: \"os avós\" แปลว่า 'ปู่ย่าตายาย' และ \"os pais\" แปลว่า 'พ่อแม่' ตัวอย่าง: \"Minha irmã estuda medicina.\", \"O irmão do meu pai é meu tio.\""
  },
  "pret-com-ser-estar": {
   "t": "Foi / era / esteve",
-  "x": "ในอดีต \"ser\" และ \"estar\" ยังแยกความหมายเหมือนเดิม: \"O filme foi muito bom\" (เหตุการณ์ที่จบแล้ว), \"Estava muito frio\" (สภาวะที่ดำเนินอยู่), \"Eu estive doente\" (ช่วงเวลาที่จบแล้ว) ใช้ imperfect กับการบรรยายฉากหลัง ตัวอย่าง: \"Ontem estava muito frio.\", \"Eu estive doente semana passada.\""
+  "x": "ในอดีต \"ser\" และ \"estar\" ยังคงแยกความต่างเดิม: \"O filme foi muito bom\" (เหตุการณ์ที่จบแล้ว), \"Estava muito frio\" (สภาพที่ต่อเนื่อง), \"Eu estive doente\" (ช่วงเวลาที่จบแล้ว) ใช้อดีตไม่สมบูรณ์กับคำบรรยายฉากหลัง ข้อผิดพลาดที่พบบ่อย: ใช้ \"ser\" กับสภาพชั่วคราว เช่น \"Eu fui doente\" ให้พูดว่า \"Eu estive doente\" เคล็ดลับ: \"era\" บรรยายลักษณะถาวรหรือฉากหลัง: \"Ele era muito alto\" ตัวอย่าง: \"Ontem estava muito frio.\", \"Eu estive doente semana passada.\""
  },
  "stative-gostava": {
   "t": "Gostava / queria: สภาวะในอดีต",
-  "x": "ความรู้สึก ความปรารถนา และความชอบในอดีต ภาษาโปรตุเกสใช้ imperfect: \"Eu gostava de futebol\", \"Ela queria ser médica\" สิ่งเหล่านี้เป็นสภาวะที่ดำเนินอยู่ ไม่ใช่เหตุการณ์ เทียบกับ perfect \"quis\" (พยายามและอยากได้) ซึ่งมีความหมายต่างออกไป ตัวอย่าง: \"Eu gostava de jogar futebol.\", \"Nós preferíamos o campo.\""
+  "x": "ความรู้สึก ความต้องการ และความชอบในอดีต ภาษาโปรตุเกสใช้อดีตไม่สมบูรณ์: \"Eu gostava de futebol\", \"Ela queria ser médica\" สิ่งเหล่านี้เป็นสภาพต่อเนื่อง ไม่ใช่เหตุการณ์ เทียบกับอดีตสมบูรณ์ \"quis\" ซึ่งบอกช่วงเวลาเดียว: \"Ela não quis ir\" แปลว่า 'เธอปฏิเสธที่จะไป' ข้อผิดพลาดที่พบบ่อย: ใช้อดีตสมบูรณ์กับความชอบที่ยาวนาน ให้พูดว่า \"Eu gostava de futebol\" ไม่ใช่ \"Eu gostei de futebol\" เคล็ดลับ: \"preferir\" และ \"adorar\" ใช้แบบเดียวกัน ตัวอย่าง: \"Eu gostava de jogar futebol.\", \"Nós preferíamos o campo.\""
  },
  "pronoun-ele-ela-object": {
   "t": "Ele / ela หลังกริยา",
-  "x": "ในภาษาพูดประจำวันของบราซิล \"ele\" และ \"ela\" แทน \"o/a\" เป็นกรรม: \"Eu vi ela\" ภาษาเขียนนิยม \"Eu a vi\" \"A gente\" ก็ปรากฏเป็นกรรมได้: \"chamou a gente\" นี่เป็นภาษาไม่เป็นทางการ ตัวอย่าง: \"Você conhece ele?\", \"Ela chamou a gente para jantar.\""
+  "x": "ในภาษาพูดบราซิล \"ele\" และ \"ela\" ใช้แทน \"o/a\" เป็นกรรม: \"Eu vi ela\" ภาษาเขียนนิยม \"Eu a vi\" \"A gente\" ก็เป็นกรรมได้: \"chamou a gente\" นี่เป็นภาษาไม่เป็นทางการ ข้อผิดพลาดที่พบบ่อย: ใช้ \"ele/ela\" เป็นกรรมในเรียงความทางการ ให้พูดว่า \"Eu a vi\" ไม่ใช่ \"Eu vi ela\" เคล็ดลับ: กับ \"você\" ไม่มีปัญหาทั้งสองระดับ: \"Eu vi você\" หลังคำบุพบท \"ele\" และ \"ela\" ถูกต้องเสมอ: \"com ela\" ตัวอย่าง: \"Você conhece ele?\", \"Ela chamou a gente para jantar.\""
  },
  "a-gente": {
   "t": "A gente: พวกเรา",
-  "x": "ในภาษาพูด \"a gente\" แปลว่า 'พวกเรา' และใช้กริยาบุรุษที่สามเอกพจน์: \"A gente vai\" ไม่เป็นทางการกว่า \"nós\" รูปกรรมคือ \"a gente\" และสะท้อนคือ \"se\": \"A gente se vê\" ตัวอย่าง: \"A gente vai ao cinema hoje.\", \"A gente mora perto da praia.\""
+  "x": "ในภาษาพูด \"a gente\" แปลว่า 'เรา' และใช้กริยาบุรุษที่สามเอกพจน์: \"A gente vai\" ไม่เป็นทางการกว่า \"nós\" รูปกรรมคือ \"a gente\" และสะท้อนคือ \"se\": \"A gente se vê\" ข้อผิดพลาดที่พบบ่อย: ใช้กริยาพหูพจน์ เช่น \"A gente vamos\" ให้พูดว่า \"A gente vai\" เคล็ดลับ: ในภาษาเขียนทางการนิยม \"nós\" ซึ่งใช้ \"vamos\" ตัวอย่าง: \"A gente vai ao cinema hoje.\", \"A gente mora perto da praia.\""
  },
  "future-simple": {
   "t": "Future simple",
-  "x": "future simple เติมคำลงท้ายต่อท้าย infinitive ทั้งคำ: \"farei\", \"chegarão\", \"viajaremos\" ปรากฏในภาษาเขียนและภาษาพูดที่เป็นทางการ ส่วนในภาษาพูดประจำวันนิยม \"ir\" + infinitive มากกว่า คำลงท้าย: -ei, -á, -emos, -ão ตัวอย่าง: \"Amanhã eu farei o relatório.\", \"Nós viajaremos em julho.\""
+  "x": "อนาคตธรรมดาเติมท้ายคำลงท้ายกับกริยาช่องเดิมทั้งคำ: \"farei\", \"chegarão\", \"viajaremos\" พบในภาษาเขียนและภาษาพูดทางการ ในชีวิตประจำวันนิยม \"ir\" + กริยาช่องเดิม: \"vou fazer\" คำลงท้าย: -ei, -á, -emos, -ão ข้อผิดพลาดที่พบบ่อย: เติมคำลงท้ายกับรากที่ไม่ปกติ ให้พูดว่า \"farei\" ไม่ใช่ \"fazerei\" เคล็ดลับ: \"dizer\" และ \"trazer\" ไม่ปกติแบบเดียวกัน: \"direi\", \"trarei\" ตัวอย่าง: \"Amanhã eu farei o relatório.\", \"Nós viajaremos em julho.\""
  },
  "conditional": {
   "t": "Conditional: futuro do pretérito",
-  "x": "เติม -ia, -ia, -íamos, -iam ต่อท้าย infinitive: \"compraria\" ใช้แสดงความปรารถนาอย่างสุภาพ สมมติฐาน และอนาคตในอดีต: \"Ela disse que viria\" รากศัพท์ไม่ปกติ: \"faria\", \"diria\", \"traria\" ตัวอย่าง: \"Eu compraria uma casa se tivesse dinheiro.\", \"Nós iríamos à praia se fizesse sol.\""
+  "x": "เติม -ia, -ia, -íamos, -iam ท้ายกริยาช่องเดิม: \"compraria\" ใช้กับความปรารถนาที่สุภาพ สมมติฐาน และอนาคตในอดีต: \"Ela disse que viria\" รากไม่ปกติ: \"faria\", \"diria\", \"traria\" ข้อผิดพลาดที่พบบ่อย: ทำกริยาเหล่านี้ให้เป็นแบบปกติ ให้พูดว่า \"faria\" ไม่ใช่ \"fazeria\" เคล็ดลับ: เงื่อนไขทำให้คำขอสุภาพ เช่น \"Você poderia me ajudar?\" ใช้คู่กับอดีตไม่สมบูรณ์ซับจังก์ทีฟหลัง \"se\" ตัวอย่าง: \"Eu compraria uma casa se tivesse dinheiro.\", \"Nós iríamos à praia se fizesse sol.\""
  },
  "present-subjunctive": {
   "t": "Present subjunctive",
-  "x": "subjunctive ปรากฏหลังกริยาแสดงความปรารถนา ความสงสัย อารมณ์ และความจำเป็นพร้อม \"que\": \"Espero que você venha\" สร้างจากรากของรูป \"eu\": กริยา -ar เติม -e ส่วนอื่นเติม -a รูปไม่ปกติ: \"seja\", \"tenha\", \"vá\" ตัวอย่าง: \"Eu quero que ela fale comigo.\", \"É importante que nós estudemos mais.\""
+  "x": "ซับจังก์ทีฟใช้หลังกริยาแสดงความปรารถนา ความสงสัย อารมณ์ และความจำเป็น พร้อม \"que\": \"Espero que você venha\" สร้างจากรากของ \"eu\": กริยา -ar เติม -e กริยาอื่นเติม -a ที่ไม่ปกติ: \"seja\", \"tenha\", \"vá\" ข้อผิดพลาดที่พบบ่อย: ใช้อินดิเคทีฟหลังความปรารถนา ให้พูดว่า \"Espero que você venha\" ไม่ใช่ \"Espero que você vem\" เคล็ดลับ: ความแน่ใจใช้อินดิเคทีฟ: \"Sei que você vem\" ตัวอย่าง: \"Eu quero que ela fale comigo.\", \"É importante que nós estudemos mais.\""
  },
  "subjunctive-talvez": {
   "t": "Talvez + subjunctive",
-  "x": "\"talvez\" (บางที) ใช้ subjunctive เมื่ออยู่หน้ากริยา: \"Talvez ele venha\" หลังกริยาใช้ indicative ได้แต่พบน้อยกว่า \"quem sabe\" ก็เช่นเดียวกัน ตัวอย่าง: \"Talvez nós saiamos mais cedo.\", \"Talvez ela tenha razão.\""
+  "x": "\"talvez\" ('บางที') ใช้ซับจังก์ทีฟเมื่ออยู่หน้ากริยา: \"Talvez ele venha\" หลังกริยาใช้อินดิเคทีฟได้แต่พบน้อยกว่า \"quem sabe\" ก็เช่นเดียวกัน ข้อผิดพลาดที่พบบ่อย: ใช้อินดิเคทีฟทันทีหลัง \"talvez\" ให้พูดว่า \"Talvez ele venha\" ไม่ใช่ \"Talvez ele vem\" เคล็ดลับ: \"quem sabe\" ใช้เป็นข้อเสนอที่มีความหวังได้: \"Quem sabe a gente se encontre amanhã?\" ตัวอย่าง: \"Talvez nós saiamos mais cedo.\", \"Talvez ela tenha razão.\""
  },
  "subjunctive-quando": {
   "t": "Quando / assim que + future subjunctive",
-  "x": "หลัง \"quando\" หรือ \"assim que\" สำหรับเหตุการณ์ในอนาคต ให้ใช้ future subjunctive: \"Quando eu tiver tempo\" indicative ใช้กับเหตุการณ์ในอดีตหรือที่ทำเป็นประจำเท่านั้น ตัวอย่าง: \"Assim que ele chegar, começamos.\", \"Quando vocês vierem, vamos jantar.\""
+  "x": "หลัง \"quando\" หรือ \"assim que\" กับเหตุการณ์ในอนาคต ใช้อนาคตซับจังก์ทีฟ: \"Quando eu tiver tempo\" อินดิเคทีฟใช้กับเหตุการณ์ในอดีตหรือที่ทำเป็นนิสัยเท่านั้น ข้อผิดพลาดที่พบบ่อย: ใช้ปัจจุบันกับเหตุการณ์อนาคต ให้พูดว่า \"Quando eu tiver tempo\" ไม่ใช่ \"Quando eu tenho tempo\" เคล็ดลับ: สร้างจากรูป \"eles\" ของอดีตสมบูรณ์: ตัด -ram แล้วเติม -r ดังนั้น \"vieram\" เป็น \"vier\" \"Se\" ใช้รูปเดียวกัน ตัวอย่าง: \"Assim que ele chegar, começamos.\", \"Quando vocês vierem, vamos jantar.\""
  },
  "imperfect-subjunctive": {
   "t": "Imperfect subjunctive: se eu tivesse",
-  "x": "สร้างจากรูป \"eles\" ของ perfect โดยตัด -ram แล้วเติม -sse: \"tiveram\" เป็น \"tivesse\" ตามหลัง \"se\" ในสมมติฐาน และจับคู่กับ conditional: \"Se eu tivesse tempo, eu viajaria\" ตัวอย่าง: \"Se ela soubesse, ela diria.\", \"Se nós pudéssemos, iríamos.\""
+  "x": "สร้างจากรูป \"eles\" ของอดีตสมบูรณ์ ตัด -ram แล้วเติม -sse: \"tiveram\" เป็น \"tivesse\" ใช้ตามหลัง \"se\" ในสมมติฐานและคู่กับเงื่อนไข: \"Se eu tivesse tempo, eu viajaria\" ข้อผิดพลาดที่พบบ่อย: วางเงื่อนไขหลัง \"se\" ให้พูดว่า \"Se eu tivesse tempo\" ไม่ใช่ \"Se eu teria tempo\" เคล็ดลับ: รูป \"nós\" มีเครื่องหมายเน้นเสียง: \"pudéssemos\" ตัวอย่าง: \"Se ela soubesse, ela diria.\", \"Se nós pudéssemos, iríamos.\""
  },
  "present-perfect": {
   "t": "Pretérito perfeito composto: tenho feito",
-  "x": "\"ter\" ในปัจจุบัน + participle แสดงการกระทำที่ซ้ำหรือต่อเนื่องจนถึงปัจจุบัน: \"Eu tenho estudado muito\" ไม่ใช้กับเหตุการณ์ครั้งเดียวที่จบแล้ว ให้พูดว่า \"Eu estudei ontem\" ตัวอย่าง: \"Ela tem trabalhado demais.\", \"Nós temos viajado bastante.\""
+  "x": "\"ter\" ปัจจุบัน + past participle (\"tenho feito\", \"temos falado\") แสดงการกระทำที่ซ้ำหรือต่อเนื่องจนถึงปัจจุบัน: \"Eu tenho estudado muito\" ไม่ใช้กับเหตุการณ์ที่จบครั้งเดียว ต่างจากภาษาอังกฤษ 'I have done' ให้พูดว่า \"Eu estudei ontem\" ข้อผิดพลาดที่พบบ่อย: ใช้กับเหตุการณ์ที่จบครั้งเดียว เช่น \"Eu tenho comido ontem\" ให้พูดว่า \"Eu comi ontem\" เคล็ดลับ: past participle ไม่เปลี่ยนรูปที่นี่: \"Elas têm trabalhado\" ตัวอย่าง: \"Ela tem trabalhado demais.\", \"Nós temos viajado bastante.\", \"Eles têm chegado tarde.\""
  },
  "past-perfect": {
   "t": "Mais-que-perfeito composto",
-  "x": "\"ter\" ใน imperfect + participle: \"tinha saído\" วางการกระทำไว้ก่อนเหตุการณ์อดีตอีกเหตุการณ์หนึ่ง: \"Eu já tinha saído quando ele ligou\" ใช้แทนรูปทางการ \"saíra\" ตัวอย่าง: \"Ela tinha terminado o trabalho.\", \"Nós já tínhamos comido.\""
+  "x": "\"ter\" อดีตไม่สมบูรณ์ + past participle: \"tinha saído\" ใช้วางการกระทำก่อนเหตุการณ์อดีตอีกอย่าง: \"Eu já tinha saído quando ele ligou\" ใช้แทนรูปทางการ \"saíra\" ซึ่งส่วนใหญ่ใช้ในภาษาเขียน ในภาษาพูดรูปประกอบเป็นปกติ อย่าใช้ \"ter\" ปัจจุบันกับกรณีนี้ ข้อผิดพลาดที่พบบ่อย: \"Eu já tenho saído quando ele ligou\" ให้พูดว่า \"Eu já tinha saído quando ele ligou\" เคล็ดลับ: มักใช้คู่กับ \"já\" และ \"ainda não\" ตัวอย่าง: \"Ela tinha terminado o trabalho.\", \"Nós já tínhamos comido.\", \"Eles ainda não tinham chegado.\""
  },
  "passive-ser": {
   "t": "Passive voice ด้วย ser",
-  "x": "รูปแบบ: \"ser\" + participle ที่สอดคล้องกับประธาน: \"O livro foi escrito por ela\" ผู้กระทำตามหลัง \"por\" กาลของ \"ser\" กำหนดกาลของประโยค participle สอดคล้องกัน: \"A casa foi vendida\" ตัวอย่าง: \"A casa foi vendida ontem.\", \"Os alunos foram avisados ontem.\""
+  "x": "รูปแบบ: \"ser\" + past participle ที่เปลี่ยนตามประธาน: \"O livro foi escrito por ela\" ผู้กระทำตามหลัง \"por\" กาลของ \"ser\" กำหนดกาลของประโยค past participle เปลี่ยนรูปตาม: \"A casa foi vendida\" เทียบ \"estar\" + past participle ซึ่งแสดงสภาพที่เป็นผล: \"A porta está fechada\" ข้อผิดพลาดที่พบบ่อย: ไม่เปลี่ยนรูป past participle เช่น \"As casas foram vendido\" ให้พูดว่า \"As casas foram vendidas\" เคล็ดลับ: ประโยคถูกกระทำแบบนี้พบในข่าวและภาษาเขียน ภาษาพูดนิยมประโยคกรรตุวาจก ตัวอย่าง: \"A casa foi vendida ontem.\", \"Os alunos foram avisados ontem.\", \"A carta foi enviada por ele.\""
  },
  "passive-se": {
   "t": "Passive ด้วย se",
-  "x": "\"se\" + กริยาบุรุษที่สามให้ passive ที่ไม่ระบุผู้กระทำ: \"Vende-se casa\", \"Alugam-se quartos\" กริยาสอดคล้องกับคำนามที่ตามมา พบบ่อยบนป้ายและในโฆษณา ตัวอย่าง: \"Vende-se casa.\", \"Aqui fala-se português.\""
+  "x": "\"se\" + กริยาบุรุษที่สาม ให้ประโยคถูกกระทำโดยไม่ระบุผู้กระทำ: \"Vende-se casa\", \"Alugam-se quartos\" กริยาเปลี่ยนรูปตามคำนามที่ตามมา เทียบกับประโยคถูกกระทำแบบ \"ser\" ที่ระบุผู้กระทำด้วย \"por\" ได้ รูปนี้ทำไม่ได้ ข้อผิดพลาดที่พบบ่อย: ใช้กริยาเอกพจน์หน้าคำนามพหูพจน์ เช่น \"Aluga-se quartos\" ให้พูดว่า \"Alugam-se quartos\" เคล็ดลับ: พบบ่อยบนป้ายและในโฆษณา ตัวอย่าง: \"Vende-se casa.\", \"Aqui fala-se português.\", \"Precisa-se de vendedores.\""
  },
  "personal-infinitive": {
   "t": "Personal infinitive",
-  "x": "infinitive เติมคำลงท้ายเพื่อบอกประธานของตัวเองได้: \"para nós chegarmos\" คำลงท้าย: -, -es, -, -mos, -des, -em ใช้หลังบุพบทและสำนวนไม่ระบุประธานเมื่อประธานต่างกัน ตัวอย่าง: \"É melhor eles saírem logo.\", \"Antes de irmos, vamos pagar.\""
+  "x": "กริยาช่องเดิมเติมคำลงท้ายเพื่อบอกประธานของตัวเองได้: \"para nós chegarmos\" คำลงท้าย: ไม่มีสำหรับ eu และ ele/ela จากนั้น -es, -mos, -des, -em ใช้หลังคำบุพบทและสำนวนที่ไม่มีประธานเมื่อประธานต่างกัน ถ้าประธานเดียวกันใช้กริยาช่องเดิมธรรมดา ข้อผิดพลาดที่พบบ่อย: \"É melhor eles sair logo\" ให้พูดว่า \"É melhor eles saírem logo\" ไม่ใช่ \"eles sair\" เคล็ดลับ: กริยาปกติ รูป eu และ ele เหมือนกริยาช่องเดิมธรรมดา ตัวอย่าง: \"É melhor eles saírem logo.\", \"Antes de irmos, vamos pagar.\", \"Ela pediu para nós esperarmos.\""
  },
  "gerund-adverbial": {
   "t": "Gerund: วิธีการและการเกิดพร้อมกัน",
-  "x": "gerund (-ndo) บอกว่าทำอย่างไรหรือขณะที่เกิดอะไรขึ้น: \"Ela estudou ouvindo música\" ใช้กับลำดับเหตุการณ์ด้วย: \"Chegando em casa, eu ligo\" ประธานเหมือนกับกริยาหลัก ตัวอย่าง: \"Ele respondeu sorrindo.\", \"Ela estudou ouvindo música.\""
+  "x": "เจอรันด์ (-ndo) บอกว่าเกิดขึ้นอย่างไรหรือในขณะที่: \"Ela estudou ouvindo música\" ใช้กับเหตุการณ์ต่อเนื่องด้วย: \"Chegando em casa, eu ligo\" ประธานเดียวกับกริยาหลัก ภาษาโปรตุเกสบราซิลไม่ใช้ \"a\" + กริยาช่องเดิมในที่นี้ ข้อผิดพลาดที่พบบ่อย: \"Ela estudou a ouvir música\" ให้พูดว่า \"Ela estudou ouvindo música\" ไม่ใช่ \"a ouvir\" เคล็ดลับ: เจอรันด์ไม่เปลี่ยนตามเพศหรือพจน์ และใช้สร้าง \"estou fazendo\" ด้วย ตัวอย่าง: \"Ele respondeu sorrindo.\", \"Ela estudou ouvindo música.\", \"Saímos conversando.\""
  },
  "relatives-cujo": {
   "t": "Cujo, em que, o qual",
-  "x": "\"cujo\" แปลว่า 'ซึ่ง...ของ' และสอดคล้องกับคำนามที่ตามมา ไม่ใช่เจ้าของ: \"o autor cujo livro li\" ห้ามใช้คำนำหน้านามหลัง \"cujo\" \"Em que\" และ \"com quem\" ใช้กับบุพบท ตัวอย่าง: \"A casa em que moro é antiga.\", \"A moça com quem falei é médica.\""
+  "x": "\"cujo\" แปลว่า 'ซึ่ง...ของ' และเปลี่ยนตามคำนามที่ตามมา ไม่ใช่เจ้าของ: \"o autor cujo livro li\" ห้ามใช้คำนำหน้านามหลัง \"cujo\" \"Em que\" และ \"com quem\" มีคำบุพบท: \"em que\" กับสถานที่และเวลา \"com quem\" กับคน ข้อผิดพลาดที่พบบ่อย: \"o autor cujo o livro li\" ให้พูดว่า \"o autor cujo livro li\" เคล็ดลับ: เปลี่ยนตามเพศและพจน์: \"a moça cujas amigas vieram\" ภาษาเขียนทางการมี \"o qual\" หลังคำบุพบทด้วย: \"a razão pela qual\" ตัวอย่าง: \"A casa em que moro é antiga.\", \"A moça com quem falei é médica.\""
  },
  "reported-speech": {
   "t": "Reported speech",
-  "x": "กาลถอยหลัง: \"Ele disse que estava cansado\" (จาก \"Estou cansado\") ปัจจุบันเป็น imperfect, perfect เป็น past perfect, อนาคตเป็น conditional คำถามอ้อมใช้ \"se\": \"Eu perguntei se ela queria café\" ตัวอย่าง: \"Ela falou que viria amanhã.\", \"Eu perguntei se ela queria café.\""
+  "x": "กาลถอยหลัง: \"Ele disse que estava cansado\" (จาก \"Estou cansado\") ปัจจุบันกลายเป็นอดีตไม่สมบูรณ์ อดีตสมบูรณ์กลายเป็นอดีตสมบูรณ์ประกอบ อนาคตกลายเป็นเงื่อนไข คำถามทางอ้อมใช้ \"se\": \"Eu perguntei se ela queria café\" ข้อผิดพลาดที่พบบ่อย: ใช้ \"que\" กับคำถามใช่หรือไม่ เช่น \"Eu perguntei que ela queria café\" ให้พูดว่า \"Eu perguntei se ela queria café\" เคล็ดลับ: สรรพนามและคำบอกเวลาก็เปลี่ยนด้วย: \"amanhã\" กลายเป็น \"no dia seguinte\" ตัวอย่าง: \"Ela falou que viria amanhã.\", \"Eu perguntei se ela queria café.\""
  },
  "clitic-placement": {
   "t": "ตำแหน่งของ clitic",
-  "x": "ในบราซิลสรรพนามมักอยู่หน้ากริยาในภาษาพูด: \"Eu te ligo\" หลัง \"não\" ก็อยู่ข้างหน้าเช่นกัน: \"Não me diga isso\" กับ \"ir\" + infinitive จะอยู่หน้า infinitive: \"Vou te mandar\" ตัวอย่าง: \"Eu te ligo amanhã.\", \"Vou te mandar uma mensagem.\""
+  "x": "ในบราซิล ภาษาพูดมักวางสรรพนามหน้ากริยา: \"Eu te ligo\" หลัง \"não\" ก็วางไว้หน้าเช่นกัน: \"Não me diga isso\" กับ \"ir\" + กริยาช่องเดิม วางไว้หน้ากริยาช่องเดิม: \"Vou te mandar\" ลำดับต่อท้าย (\"ligo-te\") เป็นภาษาโปรตุเกสแบบยุโรป ข้อผิดพลาดที่พบบ่อย: ลอกแบบนั้น เช่น \"Eu ligo-te amanhã\" ให้พูดว่า \"Eu te ligo amanhã\" เคล็ดลับ: ภาษาเขียนทางการอาจยังวางสรรพนามหลังกริยา แต่ภาษาพูดบราซิลในชีวิตประจำวันไม่ทำ ตัวอย่าง: \"Eu te ligo amanhã.\", \"Vou te mandar uma mensagem.\", \"Ela me ajudou ontem.\""
  },
  "pronoun-o-a": {
   "t": "สรรพนาม o, a, lo, la, no, na",
-  "x": "\"o\" และ \"a\" แทนกรรมตรง: \"Eu o vi\" หลัง infinitive ที่ลงท้าย -r จะตัด \"r\" ออกแล้วเติม \"lo/la\": \"comprá-lo\" หลังคำลงท้าย -m ใช้ \"no/na\": \"viram-no\" รูปเหล่านี้เป็นทางการ ตัวอย่าง: \"Vou comprá-lo amanhã.\", \"Ela a convidou para a festa.\""
+  "x": "\"o\" และ \"a\" ใช้แทนกรรมตรง: \"Eu o vi\" หลังกริยาช่องเดิมที่ลงท้าย -r ตัด \"r\" แล้วเติม \"lo/la\": \"comprá-lo\" หลังคำลงท้าย -m ใช้ \"no/na\": \"viram-no\" รูปเหล่านี้เป็นทางการ ในภาษาพูดชาวบราซิลมักพูดว่า \"vi ele\" หรือ \"vou comprar ele\" ข้อผิดพลาดที่พบบ่อย: คง \"r\" ไว้ เช่น \"Vou comprar-lo\" ให้พูดว่า \"Vou comprá-lo\" เคล็ดลับ: เครื่องหมายเน้นเสียงอยู่ที่สระที่ออกเสียงหนัก: \"fazê-lo\" ตัวอย่าง: \"Vou comprá-lo amanhã.\", \"Ela a convidou para a festa.\", \"Eles a viram ontem.\""
  },
  "contrast-embora": {
   "t": "Embora, apesar de",
-  "x": "\"embora\" ใช้ subjunctive: \"Embora chova, vamos sair\" \"Apesar de\" ตามด้วยคำนามหรือ infinitive: \"Apesar de estar cansado\" ทั้งสองแปลว่า 'ถึงแม้' หรือ 'แม้ว่า' ตัวอย่าง: \"Ela saiu, mesmo com chuva.\", \"Apesar de estar cansado, ele trabalhou.\""
+  "x": "\"embora\" ใช้ซับจังก์ทีฟ: \"Embora chova, vamos sair\" \"Apesar de\" ตามด้วยคำนามหรือกริยาช่องเดิม: \"Apesar de estar cansado\" ทั้งสองแปลว่า 'ถึงแม้' หรือ 'แม้จะ' ข้อผิดพลาดที่พบบ่อย: ใช้อินดิเคทีฟหลัง \"embora\" เช่น \"Embora chove\" ให้พูดว่า \"Embora chova\" ไม่ใช่ \"chove\" เคล็ดลับ: หน้าคำนามพูดว่า \"apesar da chuva\" ได้ ส่วน \"mesmo com\" เป็นทางเลือกแบบไม่เป็นทางการ ตัวอย่าง: \"Ela saiu, mesmo com chuva.\", \"Apesar de estar cansado, ele trabalhou.\", \"Embora ela more longe, vem sempre.\""
  },
  "cause-ja-que": {
   "t": "Já que, como, por causa de",
-  "x": "\"já que\" และ \"como\" (ต้นประโยค) นำสาเหตุที่รู้กันอยู่แล้ว: \"Já que você está aqui\" \"Por causa de\" ตามด้วยคำนาม: \"por causa da chuva\" \"Como\" ก่อนกริยาแปลว่า 'เพราะ' ตัวอย่าง: \"Ficamos em casa por causa da chuva.\", \"Como estava cansado, ele dormiu cedo.\""
+  "x": "\"já que\" และ \"como\" (ต้นประโยค) นำสาเหตุที่ทราบกันแล้ว: \"Já que você está aqui\" \"Por causa de\" ตามด้วยคำนาม: \"por causa da chuva\" \"Como\" หน้ากริยาแปลว่า 'เนื่องจาก' ข้อผิดพลาดที่พบบ่อย: วาง \"por causa de\" หน้ากริยา เช่น \"por causa de chovia\" ให้พูดว่า \"porque chovia\" หรือ \"por causa da chuva\" เคล็ดลับ: \"como\" กลางประโยคแปลว่า 'อย่างไร' หรือ 'เหมือน' จึงใช้บอกสาเหตุเฉพาะต้นประโยค ตัวอย่าง: \"Ficamos em casa por causa da chuva.\", \"Como estava cansado, ele dormiu cedo.\""
  },
  "consequence-por-isso": {
   "t": "Por isso, portanto, então",
-  "x": "คำเหล่านี้เชื่อมผลกับสาเหตุ: \"por isso\" (นั่นคือเหตุผล), \"portanto\" (ดังนั้น), \"então\" (เพราะฉะนั้น) \"Logo\" ก็แปลว่า 'ดังนั้น': \"Penso, logo existo\" วางหลังเครื่องหมายอัฒภาคหรือจุลภาค ตัวอย่าง: \"Estava chovendo; por isso ficamos em casa.\", \"Ele estudou muito, então passou.\""
+  "x": "คำเหล่านี้เชื่อมผลกับเหตุ: \"por isso\" ('ด้วยเหตุนี้'), \"portanto\" ('ดังนั้น'), \"então\" ('เลย') \"Logo\" ก็แปลว่า 'ดังนั้น': \"Penso, logo existo\" วางหลังเครื่องหมายอัฒภาคหรือจุลภาค \"Então\" พบบ่อยที่สุดในภาษาพูด ข้อผิดพลาดที่พบบ่อย: ใช้ \"por isso\" กับสาเหตุ เช่น \"Ficamos em casa por isso estava chovendo\" ให้พูดว่า \"porque estava chovendo\" เคล็ดลับ: \"por isso\" เป็นสองคำ ตัวอย่าง: \"Estava chovendo; por isso ficamos em casa.\", \"Ele estudou muito, então passou.\", \"Chove; portanto, fico em casa.\""
  },
  "time-enquanto": {
   "t": "Enquanto, até que, depois que",
-  "x": "\"enquanto\" แปลว่า 'ขณะที่': \"Ela lê enquanto o café esfria\" \"Até que\" และ \"depois que\" ใช้ future subjunctive กับเหตุการณ์ในอนาคต: \"até que você volte\", \"depois que terminar\" ตัวอย่าง: \"Vou esperar até que você volte.\", \"Eu saio depois que terminar.\""
+  "x": "\"enquanto\" แปลว่า 'ในขณะที่': \"Ela lê enquanto o café esfria\" \"Até que\" และ \"depois que\" ใช้อนาคตซับจังก์ทีฟกับเหตุการณ์ในอนาคต: \"até que você volte\", \"depois que terminar\" กับเหตุการณ์ในอดีตใช้อินดิเคทีฟ: \"depois que ele chegou\" ข้อผิดพลาดที่พบบ่อย: ใช้ปัจจุบันอินดิเคทีฟกับอนาคต เช่น \"até que você volta\" ให้พูดว่า \"até que você volte\" เคล็ดลับ: \"enquanto\" ก็ใช้ซับจังก์ทีฟกับอนาคต: \"enquanto você quiser\" ตัวอย่าง: \"Vou esperar até que você volte.\", \"Eu saio depois que terminar.\""
  },
  "purpose-para-que": {
   "t": "Para que + subjunctive",
-  "x": "\"para que\" แสดงจุดประสงค์เมื่อประธานต่างกันและใช้ subjunctive: \"Eu falo devagar para que você entenda\" ถ้าประธานเดียวกันให้ใช้ \"para\" + infinitive \"A fim de que\" เป็นทางการ ตัวอย่าง: \"Ela estuda para passar na prova.\", \"Eu falo devagar para que você entenda.\""
+  "x": "\"para que\" แสดงจุดประสงค์เมื่อประธานต่างกัน และใช้ซับจังก์ทีฟ: \"Eu falo devagar para que você entenda\" ถ้าประธานเดียวกันใช้ \"para\" + กริยาช่องเดิม \"A fim de que\" เป็นทางการ ข้อผิดพลาดที่พบบ่อย: ใช้อินดิเคทีฟ เช่น \"para que você entende\" ให้พูดว่า \"para que você entenda\" เคล็ดลับ: เมื่อประธานทั้งสองเหมือนกัน \"para que\" ผิด: \"Eu estudo para passar\" ไม่ใช่ \"para que eu passe\" ตัวอย่าง: \"Ela estuda para passar na prova.\", \"Eu falo devagar para que você entenda.\", \"Abri a janela para que o ar entre.\""
  },
  "acabar-de": {
   "t": "Acabar de + infinitive",
-  "x": "\"acabar de\" + infinitive แปลว่า 'เพิ่งทำ...เสร็จ': \"Eu acabei de chegar\" ใช้ปัจจุบันหรือ perfect ไม่ใช่แบบ 'have just' ในภาษาอังกฤษ อย่าละ \"de\" ตัวอย่าง: \"Ela acabou de sair.\", \"Nós acabamos de almoçar.\""
+  "x": "\"acabar de\" + กริยาช่องเดิม แปลว่า 'เพิ่งทำบางอย่างเสร็จ': \"Eu acabei de chegar\" ผันเฉพาะ \"acabar\" กริยาตัวที่สองคงเป็นกริยาช่องเดิม ภาษาโปรตุเกสใช้ปัจจุบันหรืออดีตสมบูรณ์ ไม่มีรูปแบบอย่าง 'have just' ในภาษาอังกฤษ อย่าตัด \"de\" ข้อผิดพลาดที่พบบ่อย: \"Ela acabou sair\" ให้พูดว่า \"Ela acabou de sair\" เคล็ดลับ: อดีตไม่สมบูรณ์ \"acabava de\" แปลว่า 'เพิ่งจะ...ไปแล้ว': \"Ele acabava de sair quando você ligou.\" ตัวอย่าง: \"Ela acabou de sair.\", \"Nós acabamos de almoçar.\", \"Eu acabo de ler o e-mail.\""
  },
  "continuar-voltar-a": {
   "t": "Continuar a, voltar a, deixar de",
-  "x": "\"continuar a\" แปลว่า 'ทำต่อไป', \"voltar a\" 'กลับไปทำอีก', \"deixar de\" 'เลิกทำ': \"Eu deixei de fumar\" แต่ละตัวตามด้วย infinitive และบุพบท ในบราซิล \"continuar\" มักละ \"a\" ด้วย ตัวอย่าง: \"Ele voltou a trabalhar ontem.\", \"Ela continua a estudar de noite.\""
+  "x": "\"continuar a\" แปลว่า 'ทำต่อไป', \"voltar a\" แปลว่า 'กลับไปทำอีก' และ \"deixar de\" แปลว่า 'เลิก': \"Eu deixei de fumar\" แต่ละคำเชื่อมกับกริยาช่องเดิมด้วยคำบุพบทของตัวเอง ในบราซิล \"continuar\" มักละ \"a\" และตามด้วยเจอรันด์: \"continua estudando\" ข้อผิดพลาดที่พบบ่อย: \"deixar a fumar\" หรือ \"voltar de trabalhar\" ให้พูดว่า \"deixar de fumar\" และ \"voltar a trabalhar\" เคล็ดลับ: \"parar de\" ก็แปลว่า 'หยุด' และใช้บ่อยมาก ตัวอย่าง: \"Ele voltou a trabalhar ontem.\", \"Ela continua a estudar de noite.\""
  },
  "ficar-participio": {
   "t": "Ficar + participle / คำคุณศัพท์",
-  "x": "\"ficar\" + คำคุณศัพท์หรือ participle แสดงการเปลี่ยนสภาวะ: \"Ela ficou surpresa\" participle สอดคล้องกับประธาน แสดงความหมาย 'กลายเป็น' 'ถูกทิ้งไว้' ตัวอย่าง: \"A loja ficou fechada o dia todo.\", \"Eu fiquei preocupado com você.\""
+  "x": "\"ficar\" + คำคุณศัพท์หรือ past participle แสดงการเปลี่ยนสภาพ: \"Ela ficou surpresa\" past participle เปลี่ยนตามเพศและพจน์ของประธาน: \"As lojas ficaram fechadas\" แปลว่า 'กลายเป็น' หรือ 'อยู่ในสภาพหนึ่ง' ต่างจาก \"ser\" หรือ \"estar\" ที่เพียงบรรยาย ข้อผิดพลาดที่พบบ่อย: \"Ela ficou surpreso\" ให้พูดว่า \"Ela ficou surpresa\" เคล็ดลับ: \"ficar\" ยังแปลว่า 'อยู่': \"Eu fico em casa\" ตัวอย่าง: \"A loja ficou fechada o dia todo.\", \"Eu fiquei preocupado com você.\""
  },
  "impersonal-haver": {
   "t": "Impersonal haver: havia, houve",
-  "x": "\"haver\" แปลว่า 'มี' (there is/was) และคงเป็นเอกพจน์: \"Havia muita gente\", \"Houve um acidente\" ไม่สอดคล้องกับคำนาม ใช้ \"havia\" กับฉากหลัง และ \"houve\" กับเหตุการณ์ ในภาษาพูดใช้ \"tem\" และ \"tinha\" แทน ตัวอย่าง: \"Ontem houve um acidente.\", \"Vai haver uma reunião amanhã.\""
+  "x": "\"haver\" แปลว่า 'มี' และเป็นเอกพจน์เสมอ: \"Havia muita gente\", \"Houve um acidente\" ไม่เปลี่ยนตามคำนาม แม้เป็นพหูพจน์ ใช้ \"havia\" กับฉากหลังและ \"houve\" กับเหตุการณ์ ในภาษาพูดใช้ \"tem\" และ \"tinha\" แทน ข้อผิดพลาดที่พบบ่อย: \"Houveram muitos acidentes\" ให้พูดว่า \"Houve muitos acidentes\" เคล็ดลับ: ในอนาคต \"vai haver\" และ \"haverá\" ก็เป็นเอกพจน์ ตัวอย่าง: \"Ontem houve um acidente.\", \"Vai haver uma reunião amanhã.\", \"Havia dois gatos no jardim.\""
  },
  "pronominal-verbs": {
   "t": "กริยา pronominal",
-  "x": "กริยาบางตัวต้องมีสรรพนามเสมอ: \"arrepender-se\", \"queixar-se\", \"esquecer-se de\" สรรพนามสอดคล้องกับประธาน: \"Eu me arrependi\" กริยาเหล่านี้มักตามด้วยบุพบท ตัวอย่าง: \"Ela se queixou do barulho.\", \"Nós nos esquecemos da hora.\""
+  "x": "กริยาบางตัวต้องมีสรรพนามที่สอดคล้องกับประธาน: \"arrepender-se\", \"queixar-se\", \"esquecer-se de\" เปรียบเทียบ \"Eu me arrependi\", \"ele se arrependeu\", \"nós nos arrependemos\" กริยาเหล่านี้มักมีคำบุพบท เช่น \"de\" หลัง \"esquecer-se\" ข้อผิดพลาดที่พบบ่อย: ละสรรพนาม เช่น \"Eu arrependi\" ให้พูดว่า \"Eu me arrependi\" เคล็ดลับ: \"esquecer\" ที่ไม่มีสรรพนามก็ถูกต้อง: \"Eu esqueci a hora\" ตัวอย่าง: \"Ela se queixou do barulho.\", \"Nós nos esquecemos da hora.\", \"Ele se arrependeu.\""
  },
  "imperative-subjunctive": {
   "t": "Imperative กับ você / vocês",
-  "x": "imperative ของ \"você\" และ \"vocês\" มาจาก present subjunctive: \"venha\", \"façam\", \"diga\" เติม \"por favor\" เพื่อให้นุ่มนวล อย่าใช้รูป \"tu\" ในบราซิล ตัวอย่าง: \"Venha cá, por favor.\", \"Façam silêncio!\""
+  "x": "คำสั่งสำหรับ \"você\" และ \"vocês\" มาจากซับจังก์ทีฟปัจจุบัน: \"venha\", \"façam\", \"diga\" ปฏิเสธใช้รูปเดียวกัน: \"não venha\", \"não façam\" เติม \"por favor\" ให้นุ่มนวล ในบราซิลส่วนใหญ่ไม่ใช้รูป \"tu\" ข้อผิดพลาดที่พบบ่อย: \"Fazem silêncio!\" เป็นคำสั่ง ให้พูดว่า \"Façam silêncio!\" เคล็ดลับ: ในภาษาพูดสบาย ๆ ได้ยิน \"Vem cá\" ด้วย แต่ในภาษาเขียน \"venha\" ปลอดภัยกว่า ตัวอย่าง: \"Venha cá, por favor.\", \"Façam silêncio!\", \"Diga a verdade.\""
  },
  "the-more": {
   "t": "Quanto mais ... mais",
-  "x": "\"quanto mais ... mais\" แปลว่า 'ยิ่ง...ยิ่ง': \"Quanto mais eu estudo, mais eu aprendo\" \"Quanto menos\" ตรงข้ามกัน อย่าเติม \"o\" แบบ 'the' ในภาษาอังกฤษ ตัวอย่าง: \"Quanto mais cedo, melhor.\", \"Quanto menos tempo, mais pressa.\""
+  "x": "\"quanto mais ... mais\" แปลว่า 'ยิ่ง...ยิ่ง': \"Quanto mais eu estudo, mais eu aprendo\" \"Quanto menos\" ตรงข้ามกัน อย่าเติม \"o\" แบบ 'the' ในภาษาอังกฤษ ข้อผิดพลาดที่พบบ่อย: \"O mais eu estudo, o mais eu aprendo\" ให้พูดว่า \"Quanto mais eu estudo, mais eu aprendo\" เคล็ดลับ: ในสุภาษิตสั้น ๆ ละกริยาได้ และรูปแบบนี้ใช้กับคำคุณศัพท์ คำวิเศษณ์ และคำนามได้เหมือนกัน ตัวอย่าง: \"Quanto mais cedo, melhor.\", \"Quanto menos tempo, mais pressa.\", \"Quanto mais eu leio, mais gosto.\""
  },
  "superlative-absolute": {
   "t": "Absolute superlative: -íssimo",
-  "x": "เติม -íssimo ต่อท้ายคำคุณศัพท์เพื่อแปลว่า 'มาก': \"gostoso\" เป็น \"gostosíssimo\", \"difícil\" เป็น \"dificílimo\" สอดคล้องกับคำนาม: \"-íssima\", \"-íssimos\" หลายคำมีรากไม่ปกติ: \"simpático\" เป็น \"simpaticíssimo\" ตัวอย่าง: \"Este bolo é gostosíssimo.\", \"A prova foi dificílima.\""
+  "x": "เติม -íssimo ท้ายคำคุณศัพท์เพื่อแปลว่า 'มาก': \"gostoso\" เป็น \"gostosíssimo\", \"difícil\" เป็น \"dificílimo\" เปลี่ยนตามเพศและพจน์: \"-íssima\", \"-íssimos\" หลายคำมีรากไม่ปกติ: \"simpático\" เป็น \"simpaticíssimo\" ข้อผิดพลาดที่พบบ่อย: เติม \"muito\" ด้วย เช่น \"muito bonitíssimo\" ให้พูดว่า \"bonitíssimo\" เคล็ดลับ: \"muito\" + คำคุณศัพท์ เป็นทางเลือกที่เรียบง่ายกว่า: \"muito bonito\" ตัวอย่าง: \"Este bolo é gostosíssimo.\", \"A prova foi dificílima.\", \"Meus primos são simpaticíssimos.\""
  },
  "diminutives": {
   "t": "Diminutive และ augmentative",
-  "x": "\"-inho/-inha\" ทำให้สิ่งของเล็กหรือน่ารัก: \"cachorrinho\", \"casinha\" \"-ão\" ทำให้ใหญ่: \"carrão\" พหูพจน์ของ \"-zinho\" คือ \"-zinhos\" ยังแสดงความรักใคร่ด้วย ตัวอย่าง: \"Eu tenho um cachorrinho.\", \"Ele comprou um carrão.\""
+  "x": "\"-inho/-inha\" ทำให้เล็กหรือน่ารัก: \"cachorrinho\", \"casinha\" \"-ão\" ทำให้ใหญ่: \"carrão\" หลังสระที่ออกเสียงหนักหรือพยัญชนะ ใช้ \"-zinho\": \"pão\" เป็น \"pãozinho\", \"flor\" เป็น \"florzinha\" พหูพจน์ของ \"-zinho\" คือ \"-zinhos\": \"pãezinhos\" ข้อผิดพลาดที่พบบ่อย: \"pãinho\" ให้พูดว่า \"pãozinho\" เคล็ดลับ: คำย่อยังแสดงความรักหรือทำให้คำขอนุ่มนวล เช่น \"um minutinho\" ตัวอย่าง: \"Eu tenho um cachorrinho.\", \"Ele comprou um carrão.\", \"Quer um cafezinho?\""
  },
  "ir-vir-trazer-levar": {
   "t": "Ir, vir, trazer, levar",
-  "x": "\"ir\" คือไปจากที่นี่ \"vir\" คือมาหาผู้พูด \"levar\" คือเอาไป \"trazer\" คือเอามาที่นี่: \"Pode trazer o livro?\" \"Vir\" เป็นกริยาไม่ปกติ: \"eu venho\", \"você vem\" ตัวอย่าง: \"Eu vou levar minha mãe ao médico.\", \"Venha para cá, por favor.\""
+  "x": "\"ir\" แปลว่าไปที่อื่น \"vir\" แปลว่ามาหาผู้พูด \"levar\" แปลว่าพาไป \"trazer\" แปลว่านำมาที่นี่: \"Pode trazer o livro?\" \"Vir\" ไม่ปกติ: \"eu venho\", \"você vem\" ข้อผิดพลาดที่พบบ่อย: ตอบเมื่อถูกเรียกว่า \"Eu venho\" ให้พูดว่า \"Já vou\" เพราะภาษาโปรตุเกสใช้ \"ir\" เมื่อไปหาอีกฝ่าย เคล็ดลับ: \"eu vou\" และ \"você vai\" เป็นปัจจุบันของ \"ir\" ตัวอย่าง: \"Eu vou levar minha mãe ao médico.\", \"Venha para cá, por favor.\", \"Você pode trazer água?\""
  },
  "opinion-acho-que": {
   "t": "ความคิดเห็น: acho que",
-  "x": "\"acho que\" + indicative แสดงความคิดเห็น: \"Eu acho que ele tem razão\" \"Na minha opinião\" เป็นอีกวิธีหนึ่ง \"Concordar com\" ต้องมี \"com\": \"Concordo com você\" ในรูปปฏิเสธ \"não acho que\" ให้ใช้ subjunctive ตัวอย่าง: \"Na minha opinião, o filme é bom.\", \"Concordo com você.\""
+  "x": "\"acho que\" + อินดิเคทีฟ แสดงความเห็น: \"Eu acho que ele tem razão\" \"Na minha opinião\" เป็นอีกวิธีหนึ่ง \"Concordar com\" ต้องมี \"com\": \"Concordo com você\" กับ \"não acho que\" ที่เป็นปฏิเสธ ใช้ซับจังก์ทีฟ: \"Não acho que ele tenha razão\" ข้อผิดพลาดที่พบบ่อย: \"Eu concordo você\" ให้พูดว่า \"Concordo com você\" เคล็ดลับ: \"Na minha opinião\" ขึ้นต้นประโยคและตามด้วยจุลภาค ตัวอย่าง: \"Na minha opinião, o filme é bom.\", \"Concordo com você.\", \"Acho que vai chover.\""
  },
  "apologies": {
   "t": "การขอโทษและมารยาท",
-  "x": "\"Desculpe\" (หรือ \"desculpa\") ใช้ขอโทษ \"com licença\" ใช้ขอทาง และ \"sinto muito\" แสดงความเสียใจ \"Obrigado\" สอดคล้องกับผู้พูด: ผู้หญิงพูดว่า \"obrigada\" ใช้ \"por favor\" เมื่อขอร้อง ตัวอย่าง: \"Desculpe o atraso.\", \"Com licença, posso passar?\""
+  "x": "\"Desculpe\" (หรือ \"desculpa\") ใช้ขอโทษ \"com licença\" ใช้ขอทาง และ \"sinto muito\" แสดงความเสียใจ \"Obrigado\" เปลี่ยนตามเพศผู้พูด: ผู้หญิงพูดว่า \"obrigada\" ใช้ \"por favor\" กับคำขอ ข้อผิดพลาดที่พบบ่อย: ผู้หญิงพูดว่า \"obrigado\" ให้พูดว่า \"obrigada\" เคล็ดลับ: \"Desculpe\" สุภาพกว่า \"desculpa\" เป็นกันเองกว่า คำตอบที่ใช้บ่อยคือ \"Não tem problema\" หรือ \"De nada\" หลังขอบคุณ ตัวอย่าง: \"Desculpe o atraso.\", \"Com licença, posso passar?\", \"Sinto muito pela sua perda.\""
  },
  "future-subjunctive-se": {
   "t": "Se + future subjunctive",
