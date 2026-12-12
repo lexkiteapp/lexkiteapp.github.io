@@ -108,11 +108,6 @@
 .us-hero{padding:1rem}.us-hero .us-mean{font-size:13.5px;margin-top:.6rem}
 .us-tipref{background:var(--gold-soft);border-color:var(--gold-text)}.us-tipref p{color:var(--gold-text)}
 .us-clr{position:absolute;inset-inline-end:3.9rem;width:28px;height:28px;display:grid;place-items:center;border:0;background:none;color:var(--muted);cursor:pointer;padding:0}.us-clr .material-symbols-rounded{font-size:18px}.us-ref #usQ{padding-inline-end:6.4rem}
-.us-jump{margin:0 -.2rem;padding:.1rem .2rem}.us-jump a{min-height:40px;font-size:13px;padding:.3rem .8rem}.us-jump a:first-child{background:var(--heading);color:var(--bg);border-color:var(--heading)}
-.us-near{height:28px;margin:0}.us-near a{height:28px;min-height:0;padding:0 .55rem;font-size:12px}
-.us-jump a{height:34px;min-height:0}.us-ref #usQ{height:46px;min-height:0}.us-hero{min-height:149px;display:flex;flex-direction:column;justify-content:center}
-.us-tipref{padding:.8rem 1rem;min-height:92px;align-items:center}
-.us-hero{padding:1rem 1.1rem}
 @media (prefers-reduced-motion:reduce){.us-cat,.us-chips a,.us-chips button{transition:none}.us-cat:hover,.us-chips a:hover{transform:none}}`;
     document.head.appendChild(s);
   }
@@ -468,7 +463,7 @@
     const e0 = r.p[0], x0 = e0 && e0.items[0], tagTxt = idOnly ? '' : posName(pos[0] || '').toUpperCase();
     const wrongOf = m => { const tk = String(m.w).split(/\s+/), i = tk.findIndex(z => U.norm(z).startsWith(key.slice(0, 4))); return i >= 0 && tk[i + 1] ? tk[i + 1].replace(/[^\w'-]/g, '') : ''; };
     const m0 = mis[0], nv = m0 && wrongOf(m0);
-    const tip = m0 ? `<div class="us-tipref"><span class="material-symbols-rounded" aria-hidden="true">lightbulb</span><p><b>${t('Lỗi hay gặp')}:</b> <s lang="en" translate="no">${esc(m0.w)}</s> → <b lang="en" translate="no">${esc(m0.r)}</b>${m0.vi || m0.en ? `. ${tx(m0.vi, m0.en)}` : ''}</p></div>` : '';
+    const tip = m0 ? `<div class="us-tipref"><span class="material-symbols-rounded" aria-hidden="true">lightbulb</span><p><b>${t('Lỗi hay gặp')}:</b> <s lang="en" translate="no">${esc(m0.w)}</s> → <b lang="en" translate="no">${esc(m0.r)}</b></p></div>` : '';
     const rule = e0 && x0 ? `<section class="card us-sec us-rule" aria-labelledby="usRl"><div class="us-rh"><span class="us-n" aria-hidden="true">1</span><h2 id="usRl">${t('Giới từ đi kèm')}</h2></div>
         <div class="us-form"><div><span lang="en" translate="no">${esc(e0.key)}</span> <b lang="en" translate="no">${e0.items.slice(0, 2).map(x => esc(x.h)).join(' / ').toUpperCase()}</b>${nv ? `<i class="us-nv" lang="en" translate="no">✗ ${esc(nv)}</i>` : ''}</div><p>${mean(x0.vi, x0.en)}</p></div>
         ${x0.ex[0] ? `<div class="us-quote"><span class="material-symbols-rounded" aria-hidden="true">format_quote</span><div>${exHtml(x0.ex[0])}</div></div>` : ''}</section>` : '';
@@ -482,7 +477,7 @@
           <div class="us-wr"><h2 class="us-word" id="usW" lang="en" translate="no">${esc(title)}</h2>${lib && lib.ipa ? `<small class="us-ipa" lang="en" translate="no">${esc(lib.ipa)}</small>` : ''}</div>
           <p class="us-meta"><i aria-hidden="true"></i>${[...pos.map(p => esc(posName(p))), ...(lib && lib.level ? [esc(String(lib.level))] : [])].join(' • ')}</p></div>
           <div class="us-acts" style="margin:0">${idOnly ? '' : sayBtn(key)}</div></div>
-        ${meanTxt || x0 ? `<p class="us-mean">${meanTxt ? esc(meanTxt) : mean(x0.vi, x0.en)}</p>` : ''}</section>`
+        ${meanTxt ? `<p class="us-mean">${esc(meanTxt)}</p>` : ''}</section>`
       + rule + (misSec ? sec(...misSec) : '') + ref.join('') + queue + (pS ? sec(...pS) : '')
       + sections.map(s => sec(...s)).join('')
       + `<div id="usNotes"></div>`
