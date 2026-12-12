@@ -1939,43 +1939,169 @@
  },
  "switch-daga": {
   "t": "-다가 – di tengah-tengah lalu beralih",
-  "x": "Tambahkan 다가 pada batang verba. Suatu tindakan terputus atau hal lain terjadi di tengahnya: \"길을 걷다가 친구를 만났어요.\" (Saat berjalan, saya bertemu teman.) \"공부하다가 잠이 들었어요.\" (Saya tertidur saat belajar.) \"비가 오다가 그쳤어요.\" (Tadinya hujan, lalu berhenti.) Subjek kedua klausa biasanya sama. -았다가 / -었다가 berarti tindakan pertama selesai dulu sebelum dibalik, seperti 갔다가 왔어요, 'pergi lalu kembali'."
+  "x": "Tambahkan 다가 pada batang verba, tanpa perubahan untuk konsonan akhir. Sebuah tindakan terhenti, atau ada hal lain terjadi di tengahnya: \"길을 걷다가 친구를 만났어요.\" (Saat berjalan di jalan, saya bertemu teman.) \"공부하다가 잠이 들었어요.\" (Saya tertidur saat belajar.) \"비가 오다가 그쳤어요.\" (Tadi hujan, lalu berhenti.) Subjeknya biasanya sama di kedua klausa. -았다가 / -었다가 berarti tindakan pertama selesai sebelum berbalik, seperti 갔다가 왔어요, 'pergi lalu kembali'. Dalam percakapan, 다가 sering disingkat menjadi 다.",
+  "mw": [
+   "Tindakan yang terhenti memakai 다가, bukan -어서: 걷다가 만났어요.",
+   "다가 dilekatkan pada batang kata; 게 akan mengubahnya menjadi adverbia: 공부하다가 잠이 들었어요."
+  ],
+  "ow": {
+   "서": "서 menyatakan alasan atau urutan (-아서); ia tidak menunjukkan tindakan yang terhenti oleh tindakan lain, yang membutuhkan 다가.",
+   "게": "게 mengubah adjektiva menjadi adverbia dan tidak dapat menandai tindakan yang terhenti; yang dibutuhkan adalah 다가.",
+   "지": "지 muncul dalam -지 않다 dan -지만; ia tidak menunjukkan tindakan yang terhenti, yang membutuhkan 다가."
+  }
  },
  "finish-eo-beorida": {
   "t": "-아 / -어 버리다 – tuntas",
-  "x": "Tambahkan 버리다 pada bentuk -아 / -어. Menekankan tindakan selesai sepenuhnya, dengan rasa lega atau sesal: \"케이크를 다 먹어 버렸어요.\" (Kuenya saya habiskan.) \"지갑을 잃어 버렸어요.\" (Dompet saya hilang.) \"숙제를 다 해 버려서 시원해요.\" (PR sudah beres semua, lega.) 잃어버리다 biasanya ditulis serangkai di kamus. Jangan pakai untuk tindakan netral tanpa perasaan tertentu."
+  "x": "Tambahkan 버리다 pada bentuk -아 / -어. Pola ini menekankan bahwa suatu tindakan benar-benar selesai, disertai rasa lega atau penyesalan: \"케이크를 다 먹어 버렸어요.\" (Saya menghabiskan seluruh kuenya.) \"지갑을 잃어 버렸어요.\" (Dompet saya hilang.) \"숙제를 다 해 버려서 시원해요.\" (PR-nya sudah beres semua, lega sekali.) 잃어버리다 biasanya ditulis serangkai dalam kamus. Jangan dipakai untuk tindakan netral tanpa perasaan tertentu. Bentuk lampau 버렸어요 menunjukkan tindakan yang telah tuntas, sedangkan 버릴게요 berjanji menyelesaikannya; 버려요 adalah bentuk sekarang.",
+  "mw": [
+   "Gunakan bentuk -아 / -어 sebelum 버리다, bukan -고: 먹어 버렸어요.",
+   "Bentuk lampau sopannya 버렸어요; 버렸다요 bukan akhiran yang benar."
+  ],
+  "ow": {
+   "버려요": "버려요 adalah bentuk kini; kalimat ini tentang kemarin, sehingga dibutuhkan bentuk lampau 버렸어요.",
+   "버릴게요": "버릴게요 menjanjikan tindakan di masa depan; peristiwa lampau yang sudah selesai membutuhkan 버렸어요.",
+   "버리고": "버리고 berarti 'membuang dan ...' dan menghubungkan klausa; kalimat ini membutuhkan bentuk tuntas 버렸어요.",
+   "버렸어요": "버렸어요 adalah bentuk lampau; kalimat ini berarti 'saya akan melakukannya nanti', yang membutuhkan 버릴게요.",
+   "버렸지요": "버렸지요 meminta konfirmasi (seperti 'kan?'); kalimat ini membutuhkan pernyataan biasa 버렸어요."
+  }
  },
  "offer-eo-deurilkkayo": {
   "t": "-아 / -어 드릴까요? – mau saya ...kan?",
-  "x": "Ambil bentuk -아 / -어 lalu tambah 드릴까요, bentuk merendah dari 주다: tawaran sopan melakukan sesuatu untuk pendengar. \"제가 도와 드릴까요?\" (Mau saya bantu?) \"사진 찍어 드릴까요?\" (Mau saya fotokan?) \"짐을 들어 드릴까요?\" (Boleh saya bawakan tasnya?) Pelakunya pembicara. Untuk meminta lawan bicara, pakai -아 / -어 주시겠어요; jika tertukar, siapa membantu siapa jadi terbalik."
+  "x": "Ambil bentuk -아 / -어 lalu tambahkan 드릴까요, bentuk rendah hati dari 주다: tawaran sopan untuk melakukan sesuatu bagi lawan bicara. \"제가 도와 드릴까요?\" (Mau saya bantu?) \"사진 찍어 드릴까요?\" (Mau saya fotokan?) \"짐을 들어 드릴까요?\" (Boleh saya bawakan tasnya?) Pembicaralah yang bertindak. Untuk meminta orang lain melakukannya bagi Anda, gunakan -아 / -어 주시겠어요; jika tertukar, arah bantuannya terbalik. Dengan teman dan yang lebih muda, 줄까요 biasa tidak masalah, tetapi kepada orang yang lebih tua dan pelanggan gunakan 드릴까요.",
+  "mw": [
+   "Kepada orang yang dihormati gunakan 드릴까요, bukan 줄까요 yang biasa: 도와 드릴까요?",
+   "Untuk menawarkan bantuan Anda sendiri gunakan 드릴까요; 주세요 berarti meminta lawan bicara melakukannya untuk Anda."
+  ],
+  "ow": {
+   "드리고": "드리고 berarti 'memberi dan ...' dan menghubungkan klausa; tawaran diakhiri dengan pertanyaan 드릴까요.",
+   "줄까요": "줄까요 adalah bentuk biasa untuk teman atau yang lebih muda; kepada orang yang dihormati gunakan 드릴까요.",
+   "주세요": "주세요 meminta lawan bicara memberi atau melakukan sesuatu untuk Anda; tawaran dari Anda membutuhkan 드릴까요.",
+   "주실까요": "주실까요 menanyakan apakah lawan bicara akan melakukan sesuatu untuk Anda; tawaran dari Anda membutuhkan 드릴까요.",
+   "드실까요": "드실까요 menanyakan apakah lawan bicara akan makan atau minum; tawaran membantu membutuhkan 드릴까요.",
+   "드세요": "드세요 adalah bentuk hormat untuk makan atau minum; tawaran membantu membutuhkan 드릴까요."
+  }
  },
  "worry-eulkka-bwa": {
   "t": "-(으)ㄹ까 봐 – takut kalau",
-  "x": "Setelah vokal ㄹ까 봐 (갈까 봐), setelah konsonan 을까 봐 (먹을까 봐); batang ㄹ cukup 까 봐. Klausa pertama kekhawatiran, kedua apa yang dilakukan atau dirasakan karenanya: \"늦을까 봐 택시를 탔어요.\" (Saya naik taksi karena takut terlambat.) \"아이가 깰까 봐 조용히 말했어요.\" (Saya bicara pelan takut anak terbangun.) \"비가 올까 봐 우산을 가져왔어요.\" (Saya bawa payung kalau-kalau hujan.) Hanya untuk hasil yang tidak diinginkan."
+  "x": "Setelah vokal tambahkan ㄹ까 봐 (갈까 봐), setelah konsonan 을까 봐 (먹을까 봐); batang berakhiran ㄹ memakai 까 봐 (걸릴까 봐). Klausa pertama berisi kekhawatiran, klausa kedua tindakan atau perasaan akibatnya: \"늦을까 봐 택시를 탔어요.\" (Saya naik taksi karena takut terlambat.) \"아이가 깰까 봐 조용히 말했어요.\" (Saya bicara pelan agar anak tidak terbangun.) \"비가 올까 봐 우산을 가져왔어요.\" (Saya membawa payung kalau-kalau hujan.) Hanya untuk hal yang tidak diinginkan. 봐 adalah bentuk 아 / 어 dari 보다 dan ditulis terpisah. Kalimat juga bisa diakhiri 걱정돼요.",
+  "mw": [
+   "봐 sudah menghubungkan klausa; jangan tambahkan 서: 늦을까 봐 택시를 탔어요.",
+   "Setelah batang berakhiran ㄹ bentuknya ㄹ까, bukan 리까: 걸릴까 봐."
+  ],
+  "ow": {
+   "서": "서 menyatakan alasan (-아서); pola kekhawatiran dibangun dari 까 봐 dan tidak memakai 서.",
+   "까지": "까지 berarti 'sampai'; ia tidak menyatakan kekhawatiran, yang membutuhkan 까 봐.",
+   "면서": "면서 berarti 'sambil'; ia tidak menyatakan kekhawatiran, yang membutuhkan 까 봐.",
+   "지": "지 muncul dalam -지 않다 dan -지만; ia tidak menyatakan kekhawatiran, yang membutuhkan 까 봐.",
+   "게": "게 mengubah adjektiva menjadi adverbia; ia tidak menyatakan kekhawatiran, yang membutuhkan 까 봐.",
+   "본": "본 adalah pewatas lampau dari 보다; pola kekhawatiran membutuhkan bentuk 봐.",
+   "보면": "보면 berarti 'kalau melihat'; pola kekhawatiran membutuhkan bentuk 봐.",
+   "보고": "보고 berarti 'melihat dan ...'; pola kekhawatiran membutuhkan bentuk 봐.",
+   "걸려서": "걸려서 menyatakan sebab ('karena tergantung' atau 'tersangkut'); pola kekhawatiran membutuhkan 걸릴까.",
+   "걸렸을": "걸렸을 adalah bentuk dugaan lampau; pola kekhawatiran membutuhkan 걸릴까 yang berbentuk mendatang.",
+   "걸릴게": "걸릴게 berjanji atau mengumumkan; pola kekhawatiran membutuhkan 걸릴까 yang berbentuk pertanyaan."
+  }
  },
  "in-order-to-gi-wihae": {
   "t": "-기 위해서 – untuk, agar",
-  "x": "Tambahkan 기 위해(서) pada batang verba; dengan nomina 을 / 를 위해(서), artinya 'untuk'. Menyatakan tujuan dengan agak formal: \"건강해지기 위해서 운동해요.\" (Saya berolahraga agar sehat.) \"집을 사기 위해 돈을 모아요.\" (Saya menabung untuk membeli rumah.) \"가족을 위해 요리해요.\" (Saya memasak untuk keluarga.) Dipakai dengan verba tindakan; adjektiva diberi -아지다 dulu, seperti 건강해지다. Beda dari -(으)러, verba berikutnya tidak harus gerak."
+  "x": "Tambahkan 기 위해(서) pada batang verba; dengan nomina gunakan 을 / 를 위해(서), artinya 'untuk'. Pola ini menyatakan tujuan dengan nada agak formal: \"건강해지기 위해서 운동해요.\" (Saya berolahraga supaya sehat.) \"집을 사기 위해 돈을 모아요.\" (Saya menabung untuk membeli rumah.) \"가족을 위해 요리해요.\" (Saya memasak untuk keluarga.) Pola ini dipakai dengan verba tindakan; untuk adjektiva, tambahkan dulu -아지다, seperti 건강해지다. Berbeda dengan -(으)러, verba berikutnya tidak harus gerakan. Sebelum nomina bentuk pewatasnya 기 위한: \"환경을 보호하기 위한 캠페인.\" (Kampanye untuk melindungi lingkungan.)",
+  "mw": [
+   "기 때문에 menyatakan alasan, bukan tujuan; untuk tujuan gunakan 기 위해서.",
+   "위해 atau 위해서 langsung mengikuti 기; 위해요 tidak dipakai di tengah kalimat."
+  ],
+  "ow": {
+   "때문에서": "때문에서 bukan bentuk yang benar; 때문에 berarti 'karena' dan menyatakan alasan, sedangkan pola tujuan adalah 기 위해서.",
+   "위한서": "위한서 bukan bentuk yang benar; 위한 mewatasi nomina dan 위해서 menghubungkan tujuan dengan verba.",
+   "위해요": "위해요 tidak dipakai untuk menghubungkan dua klausa; penghubungnya adalah 위해 atau 위해서.",
+   "때문에": "때문에 berarti 'karena' dan menyatakan alasan, bukan tujuan; pola tujuan adalah 기 위해서.",
+   "위한": "위한 mewatasi nomina (위한 캠페인); sebelum verba seperti 운동해요 dibutuhkan penghubung 위해서.",
+   "위해서": "위해서 menghubungkan tujuan dengan verba; sebelum nomina (캠페인) dibutuhkan bentuk pewatas 위한.",
+   "위해": "위해 menghubungkan tujuan dengan verba secara biasa; sebelum nomina seperti 캠페인 dibutuhkan bentuk pewatas 위한.",
+   "위하여": "위하여 adalah varian formal dari 위해 yang dipakai dalam tulisan dan pidato; di sini yang dituju adalah 위해서 sehari-hari."
+  }
  },
  "so-that-dorok": {
   "t": "-도록 – supaya; sampai",
-  "x": "Tambahkan 도록 pada batang apa pun, tanpa perubahan karena konsonan akhir. Menyatakan hasil yang dituju atau sejauh mana sesuatu: \"잘 들리도록 크게 말해 주세요.\" (Tolong bicara keras supaya terdengar.) \"늦지 않도록 일찍 출발해요.\" (Ayo berangkat awal supaya tidak terlambat.) \"밤이 새도록 이야기했어요.\" (Kami mengobrol sampai pagi.) Subjek kedua klausa boleh berbeda. Mirip -게; -(으)려고 menyatakan niat pembicara sendiri."
+  "x": "Tambahkan 도록 pada batang kata apa pun, tanpa perubahan untuk konsonan akhir. Pola ini menyatakan hasil yang dituju, atau sejauh mana sesuatu berlangsung: \"잘 들리도록 크게 말해 주세요.\" (Tolong bicara keras supaya terdengar.) \"늦지 않도록 일찍 출발해요.\" (Ayo berangkat lebih awal supaya tidak terlambat.) \"밤이 새도록 이야기했어요.\" (Kami mengobrol sampai pagi.) Kedua klausa boleh memiliki subjek berbeda. Maknanya dekat dengan -게; sedangkan -(으)려고 menyatakan niat pembicara sendiri. Bentuk negatifnya -지 않도록, tidak pernah -지 않아도록.",
+  "mw": [
+   "Lekatkan 도록 langsung pada batang kata; 게로 tidak dipakai untuk ini: 들리도록.",
+   "Bentuk negatifnya 지 않도록, bukan 지 않아도록: 늦지 않도록."
+  ],
+  "ow": {
+   "게로": "게로 bukan akhiran yang benar; tujuan dinyatakan dengan 도록 (atau 게 yang lebih sederhana).",
+   "도로": "도로 adalah nomina yang berarti 'jalan raya'; akhiran tujuan ditulis 도록.",
+   "록도": "록도 adalah ejaan yang terbalik; akhiran yang benar adalah 도록.",
+   "지만": "지만 berarti 'tetapi' dan mempertentangkan klausa; ia tidak menunjukkan tujuan atau batas, yang membutuhkan 도록.",
+   "던데": "던데 mengingat pengalaman lampau dengan perasaan yang tertinggal; ia tidak menunjukkan tujuan, yang membutuhkan 도록.",
+   "거나": "거나 berarti 'atau'; ia tidak menunjukkan tujuan atau batas, yang membutuhkan 도록.",
+   "던": "던 adalah pewatas retrospektif ('dulu biasa ...'); ia tidak menunjukkan tujuan, yang membutuhkan 도록.",
+   "든지": "든지 berarti 'entah ... atau'; ia tidak menunjukkan tujuan atau batas, yang membutuhkan 도록."
+  }
  },
  "when-eul-ttae": {
   "t": "-(으)ㄹ 때 – ketika",
-  "x": "Setelah vokal ㄹ 때 (갈 때), setelah konsonan 을 때 (먹을 때); batang ㄹ cukup 때 (살 때). Menandai waktu suatu tindakan atau keadaan: \"밥을 먹을 때 텔레비전을 봐요.\" (Saya menonton TV saat makan.) \"어릴 때 부산에 살았어요.\" (Waktu kecil saya tinggal di Busan.) \"학교에 갔을 때 비가 왔어요.\" (Saat saya sampai di sekolah, hujan turun.) 갈 때 saat di jalan, 갔을 때 setelah tiba. Dengan nomina: 방학 때."
+  "x": "Setelah vokal tambahkan ㄹ 때 (갈 때), setelah konsonan 을 때 (먹을 때); batang berakhiran ㄹ memakai 때 (살 때). Pola ini menandai waktu suatu tindakan atau keadaan: \"밥을 먹을 때 텔레비전을 봐요.\" (Saya menonton TV saat makan.) \"어릴 때 부산에 살았어요.\" (Waktu kecil saya tinggal di Busan.) \"학교에 갔을 때 비가 왔어요.\" (Ketika saya sampai di sekolah, hujan turun.) 갈 때 berarti di perjalanan, 갔을 때 berarti setelah tiba. Dengan nomina cukup 때: 방학 때. 때 adalah nomina, sehingga pewatas berakhiran ㄹ harus mendahuluinya, dan partikel 에 bersifat opsional.",
+  "mw": [
+   "Pewatas sebelum 때 adalah ㄹ / 을, bukan 는 yang menyatakan kini: 먹을 때.",
+   "Batang berakhiran vokal hanya memakai ㄹ sebelum 때: 어릴 때, bukan 어리을 때."
+  ],
+  "ow": {
+   "도": "도 berarti 'juga' dan tidak dapat menggantikan nomina 때 ('waktu') dalam pola waktu ini.",
+   "전": "전 berarti 'sebelum' (먹기 전에); ia menandai waktu yang lebih awal, bukan saat sesuatu terjadi.",
+   "후": "후 berarti 'sesudah' (먹은 후에); ia menandai waktu yang lebih akhir, bukan saat sesuatu terjadi.",
+   "수": "수 termasuk dalam -(으)ㄹ 수 있다 (bisa); pola waktu membutuhkan nomina 때.",
+   "뿐": "뿐 berarti 'hanya' (-(으)ㄹ 뿐이다); pola waktu membutuhkan nomina 때.",
+   "줄": "줄 termasuk dalam -(으)ㄹ 줄 알다 (tahu cara); pola waktu membutuhkan nomina 때."
+  }
  },
  "during-neun-dongan": {
   "t": "-는 동안 – selama",
-  "x": "Tambahkan 는 동안 pada batang verba (batang ㄹ membuang ㄹ); dengan nomina 동안: 방학 동안. Menyatakan rentang waktu saat hal lain terjadi, subjeknya boleh berbeda: \"제가 자는 동안 비가 왔어요.\" (Hujan turun selama saya tidur.) \"기다리는 동안 책을 읽었어요.\" (Saya membaca buku sambil menunggu.) \"한 달 동안 여행했어요.\" (Saya bepergian selama sebulan.) -(으)면서 menuntut subjek sama dan tindakan benar-benar serentak."
+  "x": "Tambahkan 는 동안 pada batang verba (batang berakhiran ㄹ menghilangkan ㄹ); dengan nomina gunakan 동안: 방학 동안. Pola ini mencakup rentang waktu tempat hal lain terjadi, dan subjeknya boleh berbeda: \"제가 자는 동안 비가 왔어요.\" (Hujan turun selagi saya tidur.) \"기다리는 동안 책을 읽었어요.\" (Saya membaca buku sambil menunggu.) \"한 달 동안 여행했어요.\" (Saya bepergian selama sebulan.) -(으)면서 membutuhkan subjek yang sama dan tindakan yang benar-benar bersamaan. 동안 adalah nomina, sehingga verba sebelumnya memakai pewatas 는, dan nomina boleh diikuti 동안에.",
+  "mw": [
+   "동안 berarti 'selama'; 때문 berarti 'karena': 자는 동안, bukan 자는 때문에.",
+   "Setelah 동안 partikelnya 에 (atau tanpa partikel), bukan 에서: 방학 동안에 아르바이트를 했어요."
+  ],
+  "ow": {
+   "사이에서": "사이에서 berarti 'di antara' dan menandai ruang atau hubungan; rentang waktu membutuhkan 동안.",
+   "때문": "때문 berarti 'karena'; rentang waktu membutuhkan 동안.",
+   "후에": "후에 berarti 'setelah'; rentang waktu tempat sesuatu terjadi membutuhkan 동안.",
+   "대신": "대신 berarti 'sebagai ganti'; rentang waktu membutuhkan 동안.",
+   "덕분": "덕분 berarti 'berkat'; rentang waktu membutuhkan 동안."
+  }
  },
  "know-how-eul-jul-alda": {
   "t": "-(으)ㄹ 줄 알다 / 모르다 – tahu cara",
-  "x": "Setelah vokal ㄹ 줄 (할 줄), setelah konsonan 을 줄 (읽을 줄); batang ㄹ cukup 줄 (만들 줄). 알아요 berarti tahu caranya, 몰라요 tidak: \"저는 김치를 만들 줄 알아요.\" (Saya bisa membuat kimchi.) \"저는 운전할 줄 몰라요.\" (Saya tidak bisa menyetir.) \"자전거를 탈 줄 알아요?\" (Kamu bisa naik sepeda?) Ini soal keterampilan yang dipelajari, sedangkan -(으)ㄹ 수 있다 juga mencakup keadaan."
+  "x": "Setelah vokal tambahkan ㄹ 줄 (할 줄), setelah konsonan 을 줄 (읽을 줄); batang berakhiran ㄹ memakai 줄 (만들 줄). 알아요 berarti Anda tahu caranya, 몰라요 berarti tidak: \"저는 김치를 만들 줄 알아요.\" (Saya bisa membuat kimchi.) \"저는 운전할 줄 몰라요.\" (Saya tidak bisa menyetir.) \"자전거를 탈 줄 알아요?\" (Apakah kamu bisa naik sepeda?) Pola ini tentang keterampilan yang dipelajari, sedangkan -(으)ㄹ 수 있다 juga mencakup keadaan. Nomina 줄 harus diikuti 알다 atau 모르다; 수 있다 dan 줄 알다 tidak dapat saling menggantikan.",
+  "mw": [
+   "Nomina untuk keterampilan yang dipelajari adalah 줄 (bukan 수) sebelum 알다: 만들 줄 알아요.",
+   "Gunakan pewatas mendatang ㄹ sebelum 줄, bukan 는 yang menyatakan kini: 수영할 줄 몰라요."
+  ],
+  "ow": {
+   "것": "것 berarti 'hal' (-(으)ㄹ 것 같다, -는 것); pola bisa-melakukan membutuhkan 줄 sebelum 알다 / 모르다.",
+   "때": "때 berarti 'waktu' (-(으)ㄹ 때); pola bisa-melakukan membutuhkan 줄 sebelum 알다 / 모르다.",
+   "수": "수 termasuk dalam -(으)ㄹ 수 있다 (bisa) dan tidak berpadu dengan 알다 / 모르다; pola bisa-melakukan membutuhkan 줄.",
+   "데": "데 berarti 'tempat atau situasi' (-는 데); pola bisa-melakukan membutuhkan 줄 sebelum 알다 / 모르다."
+  }
  },
  "probably-eul-tende": {
   "t": "-(으)ㄹ 텐데 – pasti ..., jadi",
-  "x": "Setelah vokal ㄹ 텐데 (올 텐데), setelah konsonan 을 텐데 (좋을 텐데); batang ㄹ cukup 텐데. Dugaan kuat sebagai latar pertanyaan, saran, atau kekhawatiran: \"지금 바쁠 텐데 괜찮아요?\" (Pasti sedang sibuk, tidak apa-apa?) \"배고플 텐데 먼저 드세요.\" (Pasti lapar, silakan makan dulu.) \"길이 막힐 텐데 지하철을 탑시다.\" (Jalan pasti macet, ayo naik kereta bawah tanah.) Dugaan lampau: -았을 / -었을 텐데."
+  "x": "Setelah vokal tambahkan ㄹ 텐데 (올 텐데), setelah konsonan 을 텐데 (좋을 텐데); batang berakhiran ㄹ memakai 텐데. Pola ini menyatakan dugaan kuat sebagai latar bagi pertanyaan, saran, atau kekhawatiran: \"지금 바쁠 텐데 괜찮아요?\" (Anda pasti sedang sibuk, apakah tidak apa-apa?) \"배고플 텐데 먼저 드세요.\" (Anda pasti lapar, silakan makan dulu.) \"길이 막힐 텐데 지하철을 탑시다.\" (Jalanan pasti macet, jadi ayo naik kereta bawah tanah.) Dugaan lampau adalah -았을 / -었을 텐데. 텐데 adalah kontraksi dari 터인데, sehingga pewatas sebelum 터 selalu ㄹ.",
+  "mw": [
+   "Sebelum 텐데 pewatasnya hanya ㄹ / 을, bukan ㄴ yang menyatakan kini: 바쁠 텐데.",
+   "Bahkan untuk verba, pewatasnya ㄹ, bukan 는: 막힐 텐데."
+  ],
+  "ow": {
+   "터인데요": "터인데요 adalah bentuk formal yang tidak dikontraksi dan jarang dipakai dalam percakapan; bentuk sehari-harinya 텐데.",
+   "테고": "테고 bukan bentuk yang benar; akhiran dugaan-plus-latar adalah 텐데.",
+   "텐서": "텐서 bukan akhiran yang benar; akhiran dugaan-plus-latar adalah 텐데.",
+   "막히는 텐데": "막히는 텐데 memakai pewatas kini 는; sebelum 텐데 pewatasnya selalu ㄹ: 막힐 텐데.",
+   "막힌 텐데": "막힌 텐데 memakai pewatas lampau ㄴ; sebelum 텐데 pewatasnya selalu ㄹ: 막힐 텐데.",
+   "막혔을 텐데": "막혔을 텐데 menduga hal yang sudah lampau; kalimat ini menduga hal mendatang, sehingga 막힐 텐데.",
+   "피곤한 텐데": "피곤한 텐데 memakai pewatas kini ㄴ; sebelum 텐데 pewatasnya selalu ㄹ: 피곤할 텐데.",
+   "피곤하는 텐데": "피곤하는 텐데 memperlakukan adjektiva seperti verba; sebelum 텐데 pewatasnya ㄹ: 피곤할 텐데.",
+   "많는 텐데": "많는 텐데 memperlakukan adjektiva seperti verba; sebelum 텐데 pewatasnya 을: 많을 텐데.",
+   "많은 텐데": "많은 텐데 memakai pewatas kini 은; sebelum 텐데 pewatasnya 을: 많을 텐데."
+  }
  },
  "you-know-janayo": {
   "t": "-잖아요 – kan sudah tahu",
