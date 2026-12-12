@@ -87,7 +87,7 @@ w.fetch = async u => { const m = /(packs\/pt\/[\w-]+\.json)\?v=\w+$/.exec(String
 App.loadCss = async () => {}; loaded.length = 0;
 ok(w.Target.homeOf('pt') === '#/practice/ptd' && w.Target.table('pt').ready !== false && !w.Target.enabled('pt'), 'Target.pt: home #/practice/ptd, sẵn sàng nhưng mặc định tắt');
 await App.ptday(); await tick(80);
-ok($('.tp-today a.tp-go[href="#/practice/ptd?d=1"]') && w.PTX.dy.g.length === 170, 'hub lộ trình pt: 170 ngày, nút Bắt đầu ngày 1');
+ok($('.tp-today a.tp-go[href="#/practice/ptd?d=1"]') && w.PTX.dy.g.length === 230, 'hub lộ trình pt: 230 ngày, nút Bắt đầu ngày 1');
 await App.ptday('5'); await tick(80);
 const d5 = w.PTX.dyp(4, w.PTX.dy);
 ok($('#ds-g') && $(`a[href^="#/practice/pt?lv=A1&p=${d5[2]}"]`) && $('a[href^="#/practice/ptp?tp="]') && $(`a[href="#/call/${d5[6]}"]`), 'ngày 5: ngữ pháp + phát âm + cuộc gọi ' + d5[6]);
