@@ -1,239 +1,239 @@
 {
  "etre-present": {
   "t": "Être: ser o estar",
-  "x": "\"être\" significa 'ser' o 'estar': \"je suis\", \"tu es\", \"il est\", \"nous sommes\", \"vous êtes\", \"ils sont\". Sirve para identidad, origen, profesión y descripción. Apréndelo de memoria: es el verbo más frecuente del francés. Ejemplos: \"je suis\", \"nous sommes\", \"ils sont\""
+  "x": "\"être\" significa 'ser, estar': \"je suis\", \"tu es\", \"il est\", \"nous sommes\", \"vous êtes\", \"ils sont\". Se usa para identidad, origen, profesión y descripción, uniendo el sujeto con un sustantivo o adjetivo: \"elle est médecin\". No lo confundas con \"avoir\", que da la edad y el hambre. Error común: usar être para la edad, como 'I am twenty'; el francés dice \"j'ai vingt ans\". Aprende las formas de memoria, es el verbo más frecuente del francés. Ejemplos: \"je suis\", \"nous sommes\", \"ils sont\"."
  },
  "avoir-present": {
   "t": "Avoir: tener",
-  "x": "\"avoir\" significa 'tener': \"j'ai\", \"tu as\", \"il a\", \"nous avons\", \"vous avez\", \"ils ont\". Más adelante también forma el passé composé. Fíjate en la elisión \"j'ai\" ante sonido vocálico. Ejemplos: \"j'ai\", \"elle a\", \"nous avons\""
+  "x": "\"avoir\" significa 'tener, haber': \"j'ai\", \"tu as\", \"il a\", \"nous avons\", \"vous avez\", \"ils ont\". Además de la posesión, expresa edad, hambre, sed y miedo: \"j'ai vingt ans\", \"elle a faim\". También forma después el passé composé. Observa la elisión \"j'ai\" ante sonido vocálico. Error común: usar \"être\" para la edad, como 'I am twenty'; el francés dice literalmente 'tengo veinte años'. No omitas la s final de \"tu as\". Ejemplos: \"j'ai\", \"elle a\", \"nous avons\"."
  },
  "il-y-a": {
   "t": "Il y a: hay",
-  "x": "\"il y a\" presenta algo que existe, en singular o plural, y nunca cambia: \"il y a un livre\", \"il y a des livres\". Negación: \"il n'y a pas de livre\". La pregunta es \"y a-t-il\" o \"est-ce qu'il y a\". Ejemplos: \"il y a un café\", \"il n'y a pas de lait\""
+  "x": "\"il y a\" presenta algo que existe, en singular o plural, y nunca cambia: \"il y a un livre\", \"il y a des livres\". Negativa: \"il n'y a pas de livre\". La pregunta es \"y a-t-il\" o \"est-ce qu'il y a\". Sirve para decir que algo existe en un lugar; usa \"c'est\" para identificar algo ya señalado. Error común: poner el verbo en plural como el inglés 'there are'; di \"il y a des livres\". Mantén \"de\" tras la negación. Ejemplos: \"il y a un café\", \"il n'y a pas de lait\"."
  },
  "art-defini": {
   "t": "Artículos definidos",
-  "x": "\"le\" (masculino), \"la\" (femenino), \"l'\" (ante vocal) y \"les\" (plural) equivalen a 'el, la, los, las'. El francés también los usa para ideas generales: \"j'aime la musique\" significa 'me gusta la música'. Ejemplos: \"le café\", \"la pomme\", \"les enfants\""
+  "x": "\"le\" (masculino), \"la\" (femenino), \"l'\" (ante vocal) y \"les\" (plural) significan 'el, la, los, las'. El francés también los usa para ideas generales: \"j'aime la musique\" significa 'me gusta la música'. Usa el artículo definido para algo concreto que ambos conocen, o para toda una categoría tras verbos de gusto; usa \"un\" o \"une\" para algo nuevo. Error común: omitir el artículo como en inglés; di \"j'aime les chats\", no 'j'aime chats'. Ojo: \"l'\" vale para ambos géneros. Ejemplos: \"le café\", \"la pomme\", \"les enfants\"."
  },
  "art-indefini": {
   "t": "Artículos indefinidos",
-  "x": "\"un\" (masculino), \"une\" (femenino) y \"des\" (plural) significan 'un, una, unos, unas'. Presentan algo nuevo: \"j'ai un frère et des cousins\". Ojo: \"des\" a veces no se traduce al español. Ejemplos: \"un frère\", \"une sœur\", \"des amis\""
+  "x": "\"un\" (masculino), \"une\" (femenino) y \"des\" (plural) significan 'un, una, unos, unas'. Introducen algo nuevo: \"j'ai un frère et des cousins\". \"des\" a menudo no se traduce en inglés. Una vez conocida la cosa, pasa a \"le\", \"la\" o \"les\". Error común: omitir \"des\" ante sustantivos plurales, como en inglés; di \"j'ai des amis\", no 'j'ai amis'. Elige el artículo según el género del sustantivo, así \"une\" va con \"sœur\". Ejemplos: \"un frère\", \"une sœur\", \"des amis\"."
  },
  "gender-nouns": {
   "t": "¿Masculino o femenino?",
-  "x": "Todo sustantivo es masculino o femenino. Las terminaciones ayudan: \"-tion\", \"-té\", \"-ette\" suelen ser femeninas; \"-ment\", \"-age\", \"-eau\" suelen ser masculinas. Aprende siempre el sustantivo con su artículo: \"la ville\", \"le village\". Ejemplos: \"le village\", \"la ville\", \"la question\""
+  "x": "Todo sustantivo es masculino o femenino. Las terminaciones ayudan: \"-tion\", \"-té\", \"-ette\" son casi siempre femeninas; \"-ment\", \"-age\", \"-eau\", casi siempre masculinas. Aprende siempre el sustantivo con su artículo: \"la ville\", \"le village\". Las terminaciones son tendencias, no leyes: \"la plage\" es femenino y \"le musée\" masculino. Error común: adivinar el género por el inglés o por el significado y escribir 'le question'; lo correcto es \"la question\". Ejemplos: \"le village\", \"la ville\", \"la question\"."
  },
  "plural-regular": {
   "t": "Plural: añade -s",
-  "x": "La mayoría de plurales añaden \"-s\", que no se pronuncia: \"un ami\", \"des amis\". Los que ya acaban en \"-s\", \"-x\" o \"-z\" no cambian: \"un pays\", \"des pays\". Solo el artículo y la liaison indican el plural. Ejemplos: \"deux sœurs\", \"trois amis\""
+  "x": "La mayoría de los plurales añaden \"-s\", que no se pronuncia: \"un ami\", \"des amis\". Los sustantivos que ya acaban en \"-s\", \"-x\" o \"-z\" no cambian: \"un pays\", \"des pays\". Al oír, solo el artículo y la ligazón indican el plural. Al escribir, añade la s al sustantivo y también a su adjetivo. Error común: olvidar la s escrita por ser muda, como 'trois ami'; escribe \"trois amis\". Compara \"un nez\" y \"des nez\", que no cambian. Ejemplos: \"deux sœurs\", \"trois amis\"."
  },
  "plural-irregular": {
   "t": "Plurales irregulares",
-  "x": "Los sustantivos en \"-al\" pasan a \"-aux\": \"un journal\", \"des journaux\". Los acabados en \"-eau\" y \"-eu\" añaden \"-x\": \"un bateau\", \"des bateaux\", \"un jeu\", \"des jeux\". Memoriza pocas excepciones como \"un festival, des festivals\". Ejemplos: \"des journaux\", \"des bateaux\", \"des cheveux\""
+  "x": "Los sustantivos en \"-al\" cambian a \"-aux\": \"un journal\", \"des journaux\". Los acabados en \"-eau\" y \"-eu\" añaden \"-x\": \"un bateau\", \"des bateaux\", \"un jeu\", \"des jeux\". Aprende las pocas excepciones como \"un festival, des festivals\". Los demás usan la \"-s\" regular. Error común: añadir solo s, como 'des journals' o 'des bateaus'; escribe \"des journaux\" y \"des bateaux\". Además \"un cheval\" da \"des chevaux\". Ejemplos: \"des journaux\", \"des bateaux\", \"des cheveux\"."
  },
  "elision-basic": {
   "t": "Elisión ante vocal",
-  "x": "Las palabras cortas \"le\", \"la\", \"je\", \"ne\", \"de\", \"que\", \"se\" pierden la vocal ante vocal o h muda y llevan apóstrofo: \"l'école\", \"j'aime\", \"n'aime pas\", \"qu'elle\". \"les\" y \"un\" nunca se elidan. Ejemplos: \"l'école\", \"j'aime\", \"qu'elle\""
+  "x": "Las palabras cortas \"le\", \"la\", \"je\", \"ne\", \"de\", \"que\", \"se\" pierden la vocal ante vocal o h muda y llevan apóstrofo: \"l'école\", \"j'aime\", \"n'aime pas\", \"qu'elle\". \"les\" y \"un\" nunca se elidan. Ante consonante, conserva la palabra entera: \"je parle\". Error común: no hacer la elisión, como 'je aime' o 'le hôtel'; escribe \"j'aime\" y \"l'hôtel\". La h muda elide, pero la h aspirada no: \"le haricot\". Ejemplos: \"l'école\", \"j'aime\", \"qu'elle\"."
  },
  "contractions-au-du": {
   "t": "au, aux, du, des",
-  "x": "\"à + le\" pasa a \"au\", \"à + les\" a \"aux\", \"de + le\" a \"du\", \"de + les\" a \"des\". Con \"la\" y \"l'\" no cambia nada: \"à la gare\", \"de la gare\". Nunca escribas \"à le\" ni \"de le\". Ejemplos: \"au marché\", \"aux voisins\", \"du professeur\""
+  "x": "\"à + le\" pasa a \"au\", \"à + les\" a \"aux\", \"de + le\" a \"du\", \"de + les\" a \"des\". Con \"la\" y \"l'\" no cambia nada: \"à la gare\", \"de la gare\". Nunca escribas \"à le\" ni \"de le\". Usa siempre la contracción, hablando y escribiendo. Error común: confundir \"du\" 'del' con el partitivo 'algo de'; lo decide el contexto, y \"du professeur\" es 'del profesor'. Otro fallo es cambiar \"à l'école\", que se mantiene. Ejemplos: \"au marché\", \"aux voisins\", \"du professeur\"."
  },
  "partitif": {
   "t": "Partitivo: un poco de",
-  "x": "Para hablar de una cantidad de algo incontable usa \"du\" (masculino), \"de la\" (femenino), \"de l'\" (vocal) o \"des\" (plural): \"je prends du café\". En español muchas veces no hay palabra; en francés siempre. Ejemplos: \"du pain\", \"de la salade\", \"des légumes\""
+  "x": "Para hablar de una cantidad de algo incontable, usa \"du\" (masculino), \"de la\" (femenino), \"de l'\" (vocal) o \"des\" (plural): \"je prends du café\". El español a menudo no pone nada aquí; el francés siempre lo exige. Úsalo para 'algo de' una masa; usa \"le\", \"la\" o \"les\" para hablar de la cosa en general. Error común: omitirlo, como 'je mange pain'; di \"je mange du pain\". Tras una negación pasa a \"de\": \"je ne mange pas de pain\". Ejemplos: \"du pain\", \"de la salade\", \"des légumes\"."
  },
  "de-negation": {
   "t": "Negación + de",
-  "x": "Tras \"ne… pas\", \"jamais\", \"plus\" el artículo indefinido o partitivo pasa a \"de\": \"j'ai un chat\" pasa a \"je n'ai pas de chat\". Excepción: tras \"être\" se mantiene el artículo: \"ce n'est pas un chat\". Ejemplos: \"pas de voiture\", \"jamais de viande\""
+  "x": "Tras \"ne… pas\", \"jamais\", \"plus\", el artículo indefinido o partitivo pasa a \"de\": \"j'ai un chat\" se convierte en \"je n'ai pas de chat\". Excepción: tras \"être\" se mantiene el artículo: \"ce n'est pas un chat\". Ante vocal, \"de\" pasa a \"d'\": \"il n'a pas d'amis\". Error común: mantener el artículo, como 'je n'ai pas un chat'; di \"je n'ai pas de chat\". La regla no vale para artículos definidos: \"je n'aime pas le café\". Ejemplos: \"pas de voiture\", \"jamais de viande\"."
  },
  "adj-agreement": {
   "t": "Concordancia del adjetivo",
-  "x": "Los adjetivos concuerdan con el sustantivo: \"-e\" para el femenino y \"-s\" para el plural. \"grand\", \"grande\", \"grands\", \"grandes\". Los que acaban en -e no cambian en femenino: \"un garçon sympa\", \"une fille sympa\". Ejemplos: \"elle est grande\", \"ils sont petits\""
+  "x": "Los adjetivos concuerdan con el sustantivo: añade \"-e\" para el femenino y \"-s\" para el plural. \"grand\", \"grande\", \"grands\", \"grandes\". Los que ya acaban en -e no cambian en femenino, y \"sympa\" nunca cambia: \"un garçon sympa\", \"une fille sympa\". La concordancia también rige tras \"être\", donde el adjetivo concuerda con el sujeto. Error común: dejarlo en masculino, como 'elle est grand'; escribe \"elle est grande\". Ejemplos: \"elle est grande\", \"ils sont petits\"."
  },
  "adj-position": {
   "t": "¿Dónde va el adjetivo?",
-  "x": "La mayoría van detrás del sustantivo: \"une robe bleue\". Unos pocos, cortos y muy comunes, van delante: belleza, edad, bondad, tamaño (\"beau, jeune, bon, grand, petit\"): \"un petit chien\". \"beau\" tiene las formas \"bel\" y \"belle\". Ejemplos: \"une belle maison\", \"une maison blanche\""
+  "x": "La mayoría de los adjetivos van tras el sustantivo: \"une robe bleue\". Unos pocos, cortos y comunes, van antes: belleza, edad, bondad, tamaño (\"beau, jeune, bon, grand, petit\"): \"un petit chien\". \"beau\" tiene las formas \"bel\" y \"belle\". Los colores y las nacionalidades siempre van detrás: \"un livre français\". Error común: copiar el orden inglés, como 'une bleue robe'; escribe \"une robe bleue\". Usa \"bel\" ante sonido vocálico masculino: \"un bel arbre\". Ejemplos: \"une belle maison\", \"une maison blanche\"."
  },
  "possessifs": {
   "t": "Posesivos: mon, ma, mes",
-  "x": "El posesivo concuerda con lo poseído, no con el poseedor: \"mon père\", \"ma mère\", \"mes parents\". Ante vocal, los femeninos llevan \"mon\": \"mon amie\". Otros: \"notre/nos\", \"votre/vos\", \"leur/leurs\". Ejemplos: \"mon père\", \"ma mère\", \"leurs chats\""
+  "x": "El posesivo concuerda con lo poseído, no con el poseedor: \"mon père\", \"ma mère\", \"mes parents\". Ante vocal, los sustantivos femeninos llevan \"mon\": \"mon amie\". Otros: \"notre/nos\", \"votre/vos\", \"leur/leurs\". Así 'su madre' de él y de ella es igual: \"sa mère\". Error común: elegir por el género del poseedor, como 'son mère'; di \"sa mère\". Usa \"ton\" y \"ta\" con tu, y \"votre\" con vous. Ejemplos: \"mon père\", \"ma mère\", \"leurs chats\"."
  },
  "demonstratifs": {
   "t": "Este, ese: ce, cette, ces",
-  "x": "\"ce\" (masculino), \"cet\" (masculino ante vocal), \"cette\" (femenino) y \"ces\" (plural) significan 'este' o 'ese'. Añade \"-ci\" o \"-là\" para contrastar: \"ce livre-ci\", \"ce livre-là\". Ejemplos: \"ce livre\", \"cette veste\", \"ces enfants\""
+  "x": "\"ce\" (masculino), \"cet\" (masculino ante vocal o h muda), \"cette\" (femenino) y \"ces\" (plural, ambos géneros) significan 'este' o 'ese' y deben concordar con el sustantivo. Añade \"-ci\" (cerca) o \"-là\" (lejos) para contrastar: \"ce livre-ci\", \"ce livre-là\". Ejemplos: \"ce livre\", \"cette veste\", \"ces enfants\". Error común: escribir 'ce arbre' o 'ce ami'. Ante sonido vocálico usa \"cet arbre\", \"cet ami\"; un sustantivo femenino lleva \"cette amie\". No confundas \"ces\" (estos) con \"ses\" (sus)."
  },
  "pres-er": {
   "t": "Présent: verbos en -er",
-  "x": "Quita \"-er\" y añade \"-e, -es, -e, -ons, -ez, -ent\": \"parler\" da \"je parle\", \"tu parles\", \"il parle\", \"nous parlons\", \"vous parlez\", \"ils parlent\". Cerca del 90 % de los verbos franceses siguen este modelo. Ejemplos: \"je parle\", \"nous parlons\", \"ils parlent\""
+  "x": "Quita \"-er\" y añade \"-e, -es, -e, -ons, -ez, -ent\": \"parler\" da \"je parle\", \"tu parles\", \"il parle\", \"nous parlons\", \"vous parlez\", \"ils parlent\". Cerca del 90 por ciento de los verbos franceses sigue este modelo. Las terminaciones -e, -es y -ent suenan igual, solo cambia la ortografía. Error común: dejar el infinitivo, como 'je parler'; di \"je parle\". Ante vocal, \"je\" pasa a \"j'\": \"j'aime\", \"j'habite\". Ejemplos: \"je parle\", \"nous parlons\", \"ils parlent\"."
  },
  "pres-ir-re": {
   "t": "Présent: verbos en -ir y -re",
-  "x": "Los verbos regulares en \"-ir\" añaden \"-is, -is, -it, -issons, -issez, -issent\": \"finir\", \"je finis\", \"nous finissons\". Los verbos en \"-re\" añaden \"-s, -s, -, -ons, -ez, -ent\": \"vendre\", \"je vends\", \"il vend\". Ejemplos: \"je finis\", \"nous finissons\", \"je vends\""
+  "x": "Los verbos regulares en \"-ir\" añaden \"-is, -is, -it, -issons, -issez, -issent\": \"finir\", \"je finis\", \"nous finissons\". Los verbos en \"-re\" añaden \"-s, -s, -, -ons, -ez, -ent\": \"vendre\", \"je vends\", \"il vend\". Observa que \"il vend\" no lleva -t. Error común: omitir -iss- en el plural, como 'nous finons'; lo correcto es \"nous finissons\". Otros modelos: \"choisir\" da \"elle choisit\" y \"attendre\" da \"tu attends\". Ejemplos: \"je finis\", \"nous finissons\", \"je vends\"."
  },
  "pres-irreguliers": {
   "t": "Verbos irregulares comunes",
-  "x": "Aprende \"aller\" (\"je vais, nous allons\"), \"faire\" (\"je fais, vous faites\"), \"prendre\" (\"je prends, ils prennent\") y \"venir\" (\"je viens, ils viennent\"). Ojo con \"vous faites\" y \"ils font\": rompen el modelo. Ejemplos: \"je vais\", \"nous faisons\", \"ils prennent\", \"vous venez\""
+  "x": "Aprende \"aller\" (\"je vais, nous allons\"), \"faire\" (\"je fais, vous faites\"), \"prendre\" (\"je prends, ils prennent\") y \"venir\" (\"je viens, ils viennent\"). Atención a \"vous faites\" y \"ils font\", que rompen el patrón. Error común: regularizar, como 'vous faisez' o 'ils faisent'; di \"vous faites\" y \"ils font\". Además \"aller\" tiene \"ils vont\", no 'ils allent'. Estos cuatro verbos son muy frecuentes: memorízalos enteros. Ejemplos: \"je vais\", \"nous faisons\", \"ils prennent\", \"vous venez\"."
  },
  "tu-vous": {
   "t": "¿Tu o vous?",
-  "x": "Usa \"tu\" con amigos, familia, niños y compañeros. Usa \"vous\" con desconocidos, mayores, en tiendas y en el trabajo, y siempre al hablar con varias personas. Si dudas, empieza con \"vous\". Ejemplos: \"tu viens\", \"vous venez\""
+  "x": "Usa \"tu\" con amigos, familia, niños e iguales. Usa \"vous\" con desconocidos, mayores, en tiendas y en el trabajo, y siempre al hablar a varias personas. En caso de duda, empieza con \"vous\"; la otra persona puede proponer \"tu\". El verbo debe concordar: \"vous\" lleva la forma \"-ez\" incluso para una sola persona. Error común: 'vous viens' o 'tu venez'. Di \"tu viens\" y \"vous venez\". Petición cortés: \"Vous avez l'heure, s'il vous plaît ?\" Ejemplos: \"tu viens\", \"vous venez\"."
  },
  "on-nous": {
   "t": "On = nosotros",
-  "x": "En el francés cotidiano \"on\" sustituye a \"nous\", pero el verbo va en tercera persona del singular: \"on va au cinéma\". \"On\" también significa 'la gente en general': \"en France, on mange du pain\". Ejemplos: \"on va\", \"on mange\""
+  "x": "En el francés cotidiano \"on\" sustituye a \"nous\", pero el verbo queda en tercera persona del singular: \"on va au cinéma\". \"On\" también significa 'la gente en general': \"en France, on mange du pain\". Usa \"nous\" en la escritura formal y para enfatizar, \"on\" al hablar. Error común: usar un verbo plural tras \"on\", como 'on allons' o 'on vont'; lo correcto es \"on va\" y \"on mange\". Otro ejemplo: \"on parle français ici\". Ojo: \"on\" es siempre singular, aunque designe a varias personas. Ejemplos: \"on va\", \"on mange\"."
  },
  "neg-ne-pas": {
   "t": "Negación: ne … pas",
-  "x": "Pon \"ne\" antes del verbo y \"pas\" después: \"je ne parle pas\". Ante vocal \"ne\" pasa a \"n'\": \"il n'aime pas\". Al hablar a menudo se omite \"ne\", pero escríbelo en francés correcto. Ejemplos: \"je ne parle pas\", \"il n'aime pas\""
+  "x": "Pon \"ne\" antes del verbo y \"pas\" después: \"je ne parle pas\". Ante vocal \"ne\" pasa a \"n'\": \"il n'aime pas\". Al hablar, \"ne\" suele omitirse, pero escríbelo en francés correcto. Error común: poner \"pas\" en mal sitio, como 'je ne pas parle'; la pareja rodea el verbo conjugado. Con un pronombre delante, queda dentro de la pareja: \"je ne le vois pas\". Tras una negación, \"un\", \"une\" y \"des\" suelen pasar a \"de\": \"je n'ai pas de frère\". Ejemplos: \"je ne parle pas\", \"il n'aime pas\"."
  },
  "q-est-ce-que": {
   "t": "Preguntas de sí o no",
-  "x": "Lo más fácil: mantén el orden y sube la voz, o escribe el signo de interrogación: \"tu viens ?\". Más formal: pon \"est-ce que\" delante: \"est-ce que tu viens ?\". Ante vocal pasa a \"est-ce qu'\": \"est-ce qu'elle vient ?\". Ejemplos: \"tu aimes le thé ?\", \"est-ce que vous avez\""
+  "x": "Lo más fácil: mantén el orden de las palabras y sube la voz, o escribe un signo de interrogación: \"tu viens ?\". Más formal: pon \"est-ce que\" delante: \"est-ce que tu viens ?\". Ante vocal pasa a \"est-ce qu'\": \"est-ce qu'elle vient ?\". La escritura formal usa la inversión: \"viens-tu ?\". Error común: 'est-ce que il vient'. Elídelo: \"est-ce qu'il vient ?\". No combines inversión con \"est-ce que\". Ejemplos: \"tu aimes le thé ?\", \"est-ce que vous avez\" más un sustantivo, como en \"est-ce que vous avez faim ?\""
  },
  "q-mots-interrogatifs": {
   "t": "Palabras interrogativas",
-  "x": "\"où\" (dónde), \"quand\" (cuándo), \"comment\" (cómo), \"combien\" (cuánto), \"pourquoi\" (por qué), \"qui\" (quién). Van al principio: \"où est la gare ?\". Responde a \"pourquoi\" con \"parce que\". Ejemplos: \"où\", \"quand\", \"combien\", \"pourquoi\""
+  "x": "\"où\" (dónde), \"quand\" (cuándo), \"comment\" (cómo), \"combien\" (cuánto), \"pourquoi\" (por qué), \"qui\" (quién). Van al principio: \"où est la gare ?\". Añade \"est-ce que\" para una pregunta más completa: \"quand est-ce que tu pars ?\". Responde a \"pourquoi\" con \"parce que\", que pasa a \"parce qu'\" ante vocal. Error común: escribir \"ou\" (o) en lugar de \"où\" (dónde); el acento importa. Evita también responder a 'pourquoi' con 'pour que'. Ejemplos: \"où\", \"quand\", \"combien\", \"pourquoi\"."
  },
  "q-quel": {
   "t": "Quel: qué, cuál",
-  "x": "\"quel\" concuerda con el sustantivo: \"quel\" (m. sing.), \"quelle\" (f. sing.), \"quels\" (m. pl.), \"quelles\" (f. pl.). Puede ir detrás del sustantivo con \"être\": \"quel est ton nom ?\" Ejemplos: \"quelle heure\", \"quels films\""
+  "x": "\"quel\" concuerda con el sustantivo: \"quel\" (m. sg.), \"quelle\" (f. sg.), \"quels\" (m. pl.), \"quelles\" (f. pl.). Puede ir tras el sustantivo con \"être\": \"quel est ton nom ?\" Usa \"quel\" ante un sustantivo para preguntar 'qué' o 'cuál'; para un 'qué' solo con verbo, usa \"qu'est-ce que\". Error común: no concordar, como 'quel heure'. Di \"quelle heure est-il ?\" y \"quelles chaussures\". La -s final de \"quels\" y \"quelles\" es muda: escucha el sustantivo para saber género y número. Ejemplos: \"quelle heure\", \"quels films\"."
  },
  "futur-proche": {
   "t": "Futuro próximo: aller + infinitivo",
-  "x": "Conjuga \"aller\" en presente y añade un infinitivo: \"je vais travailler\", \"nous allons manger\". Negación: \"je ne vais pas partir\". Es la forma habitual de hablar de planes al hablar. Ejemplos: \"je vais manger\", \"elle va partir\""
+  "x": "Conjuga \"aller\" en presente y añade un infinitivo: \"je vais travailler\", \"nous allons manger\". Negativa: \"je ne vais pas partir\". Es la forma habitual de hablar de planes; el futuro simple (\"je partirai\") suena más formal o lejano. Error común: conjugar el segundo verbo, como 'je vais mangeons' o 'nous allons mangeons'. Solo cambia \"aller\"; el segundo verbo queda en infinitivo: \"elle ne va pas partir\". Ejemplos: \"je vais manger\", \"elle va partir\"."
  },
  "pres-pronominaux": {
   "t": "Verbos pronominales",
-  "x": "Estos verbos llevan un pronombre que concuerda con el sujeto: \"je me\", \"tu te\", \"il se\", \"nous nous\", \"vous vous\", \"ils se\". Ejemplos: \"se lever\", \"se coucher\", \"s'habiller\". Negación: \"je ne me lève pas\". Ejemplos: \"je me lève\", \"elle se couche\""
+  "x": "Estos verbos llevan un pronombre que concuerda con el sujeto: \"je me\", \"tu te\", \"il se\", \"nous nous\", \"vous vous\", \"ils se\". Ejemplos: \"se lever\", \"se coucher\", \"s'habiller\". Negativa: \"je ne me lève pas\". Ante vocal, el pronombre se elide: \"je m'habille\", \"tu t'habilles\". Error común: omitir el pronombre, como 'je lève à sept heures'. Eso significa 'levanto algo'; di \"je me lève\". Compara \"je lève la main\" con \"je me lève\". Ejemplos: \"je me lève\", \"elle se couche\"."
  },
  "imperatif-present": {
   "t": "Imperativo",
-  "x": "Usa las formas del presente de \"tu\", \"nous\", \"vous\" sin el pronombre: \"tu parles\" da \"parle !\", \"nous parlons\" da \"parlons !\", \"vous parlez\" da \"parlez !\". Los verbos en \"-er\" pierden la -s final en \"tu\". Irregulares: \"sois, soyons, soyez\", \"aie, ayons, ayez\". Ejemplos: \"parle !\", \"parlons !\", \"parlez !\""
+  "x": "Usa las formas de presente de \"tu\", \"nous\", \"vous\" sin el pronombre: \"tu parles\" da \"parle !\", \"nous parlons\" da \"parlons !\", \"vous parlez\" da \"parlez !\". Los verbos en \"-er\" pierden la -s final en la forma \"tu\". Irregulares: \"sois, soyons, soyez\", \"aie, ayons, ayez\". Error común: mantener la -s, como 'parles !'; di \"parle !\". Negativa: \"ne parle pas !\". Usa \"tu\" con un amigo, \"vous\" por cortesía o con un grupo, y \"nous\" para 'vamos a': \"mangeons !\". Además \"aller\" da \"va !\", no 'vas !'. Ejemplos: \"parle !\", \"parlons !\", \"parlez !\"."
  },
  "modaux-pouvoir-vouloir": {
   "t": "vouloir, pouvoir, devoir",
-  "x": "Estos tres verbos van seguidos de infinitivo: \"je veux manger\", \"tu peux venir\", \"nous devons partir\". Son irregulares: \"je veux, nous voulons\", \"je peux, nous pouvons\", \"je dois, nous devons\". Ejemplos: \"je veux partir\", \"tu peux\", \"nous devons\""
+  "x": "Estos tres verbos van seguidos de un infinitivo: \"je veux manger\", \"tu peux venir\", \"nous devons partir\". Son irregulares: \"je veux, nous voulons\", \"je peux, nous pouvons\", \"je dois, nous devons\". Usa \"vouloir\" para deseos, \"pouvoir\" para capacidad o permiso, \"devoir\" para obligación. Error común: añadir 'de' o 'à' antes del infinitivo; di \"je veux partir\". La negación rodea al modal: \"je ne peux pas venir\". Ejemplos: \"je veux partir\", \"tu peux\", \"nous devons\"."
  },
  "prep-lieu": {
   "t": "¿Dónde está?",
-  "x": "Palabras de lugar comunes: \"dans\" (en, dentro de), \"sur\" (sobre), \"sous\" (bajo), \"devant\" (delante de), \"derrière\" (detrás de), \"entre\" (entre), \"à côté de\" (al lado de), \"près de\" (cerca de). Tras \"de\", recuerda las contracciones: \"à côté du parc\". Ejemplos: \"sur la table\", \"sous la table\", \"entre la poste et la banque\""
+  "x": "Palabras de lugar comunes: \"dans\" (en), \"sur\" (sobre), \"sous\" (bajo), \"devant\" (delante de), \"derrière\" (detrás de), \"entre\" (entre), \"à côté de\" (al lado de), \"près de\" (cerca de). Tras \"de\", recuerda las contracciones: \"à côté du parc\". Error común: 'à côté de le parc' o 'près de les gares'. Funde \"de le\" en \"du\" y \"de les\" en \"des\": \"près des gares\". Usa \"dans\" para el interior de un recipiente, \"sur\" para una superficie. Ejemplos: \"sur la table\", \"sous la table\", \"entre la poste et la banque\"."
  },
  "prep-a-chez-de": {
   "t": "à, chez, de",
-  "x": "\"à\" va con ciudades y lugares: \"je vais à Lyon\". \"chez\" va con personas o su tienda o casa: \"chez le dentiste\", \"chez moi\". \"de\" indica de dónde vienes: \"je viens de Lyon\". Ejemplos: \"chez Marie\", \"à Lyon\", \"de la gare\""
+  "x": "\"à\" va con ciudades y lugares: \"je vais à Lyon\". \"chez\" va con personas o su tienda o casa: \"chez le dentiste\", \"chez moi\". \"de\" indica de dónde vienes: \"je viens de Lyon\". Usa \"à\" para un lugar y \"chez\" para una persona: \"chez Marie\" significa 'en casa de Marie'. Error común: poner \"à\" ante una persona; di \"chez le dentiste\", no 'à le dentiste'. Recuerda que \"à le\" pasa a \"au\" y \"de le\" a \"du\". Ejemplos: \"chez Marie\", \"à Lyon\", \"de la gare\"."
  },
  "nombres": {
   "t": "Números",
-  "x": "Formas especiales: \"soixante-dix\" (70), \"quatre-vingts\" (80, con -s), \"quatre-vingt-dix\" (90). \"et\" aparece en 21, 31, 41, 51, 61 y 71, pero no en 81 ni 91. Los guiones unen decenas y unidades. Ejemplos: \"vingt et un\", \"soixante-dix\", \"quatre-vingts\""
+  "x": "Formas especiales: \"soixante-dix\" (70), \"quatre-vingts\" (80, con -s), \"quatre-vingt-dix\" (90). \"et\" aparece en 21, 31, 41, 51, 61 y 71, pero no en 81 ni 91. Los guiones unen decenas y unidades. \"quatre-vingts\" pierde la -s cuando sigue otro número: \"quatre-vingt-trois\". Los alumnos suelen añadir \"et\" a 81; di \"quatre-vingt-un\". Bélgica y Suiza usan 'septante' y 'nonante', pero en Francia usa 70 y 90 como se muestra. Ejemplos: \"vingt et un\", \"soixante-dix\", \"quatre-vingts\"."
  },
  "heure-date": {
   "t": "Hora y fechas",
-  "x": "Usa \"il est\" + hora: \"il est trois heures et quart\". \"midi\" y \"minuit\" llevan \"et demi\"; las demás horas, \"et demie\". Fechas: \"le 5 mai\"; solo el día 1 es ordinal: \"le premier mai\". La hora lleva \"à\": \"à neuf heures\". Ejemplos: \"huit heures et demie\", \"le cinq mai\""
+  "x": "Usa \"il est\" + hora: \"il est trois heures et quart\". \"midi\" y \"minuit\" llevan \"et demi\", las demás horas \"et demie\". Fechas: \"le 5 mai\"; solo el día 1 es ordinal: \"le premier mai\". Las horas llevan \"à\": \"à neuf heures\". Usa \"il est\" para decir la hora y \"à\" para decir cuándo ocurre algo: \"le film commence à huit heures\". Error común: 'huit heures et demi'; 'heures' es femenino, así que escribe \"et demie\". Di \"le cinq mai\", no 'le cinquième mai'. Ejemplos: \"huit heures et demie\", \"le cinq mai\"."
  },
  "c-est-ce-sont": {
   "t": "C'est, ce sont",
-  "x": "Usa \"c'est\" + sustantivo singular y \"ce sont\" + sustantivo plural para presentar o identificar: \"c'est un livre\", \"ce sont des livres\". Al hablar, \"c'est\" también es común con plurales. Pregunta: \"qu'est-ce que c'est ?\" Ejemplos: \"c'est mon frère\", \"ce sont mes amis\""
+  "x": "Usa \"c'est\" + sustantivo singular y \"ce sont\" + sustantivo plural para presentar o identificar: \"c'est un livre\", \"ce sont des livres\". Al hablar, \"c'est\" también es común con plurales. Pregunta: \"qu'est-ce que c'est ?\" Usa \"c'est\" ante un sustantivo con artículo, pero \"il est\" ante una profesión sin artículo: \"il est médecin\". Error común: 'c'est médecin'; di \"c'est un médecin\" o \"il est médecin\". Usa \"ce sont\" en escritura cuidada ante plurales. Ejemplos: \"c'est mon frère\", \"ce sont mes amis\"."
  },
  "gouts-aimer": {
   "t": "Gustos y preferencias",
-  "x": "Tras \"aimer\", \"adorer\", \"détester\" y \"préférer\" usa el artículo definido, no el partitivo: \"j'aime le café\", \"elle adore les chats\". Añade \"beaucoup\": \"j'aime beaucoup la musique\". Ejemplos: \"j'aime le chocolat\", \"je déteste les épinards\""
+  "x": "Tras \"aimer\", \"adorer\", \"détester\" y \"préférer\" usa el artículo definido, no el partitivo: \"j'aime le café\", \"elle adore les chats\". Añade \"beaucoup\": \"j'aime beaucoup la musique\". El artículo expresa un gusto general, 'el café en general'. El partitivo es para una cantidad que comes o bebes ahora: \"je bois du café\". Error común: copiar el inglés y decir 'j'aime du café'; usa \"le café\". Además, mantén \"beaucoup\" tras el verbo, nunca antes. Ejemplos: \"j'aime le chocolat\", \"je déteste les épinards\"."
  },
  "adv-intensite": {
   "t": "¿Cuánto?",
-  "x": "\"très\" va antes de adjetivos y adverbios: \"très bien\". \"beaucoup\" va después de los verbos: \"il travaille beaucoup\". Ante un sustantivo usa \"beaucoup de\": \"beaucoup de fruits\". \"un peu\" y \"trop\" funcionan como \"beaucoup\". Ejemplos: \"très grand\", \"il mange beaucoup\", \"un peu\""
+  "x": "\"très\" va antes de adjetivos y adverbios: \"très bien\". \"beaucoup\" va tras los verbos: \"il travaille beaucoup\". Ante un sustantivo usa \"beaucoup de\": \"beaucoup de fruits\". \"un peu\" y \"trop\" funcionan como \"beaucoup\". Error común: usar \"très\" con un verbo: di \"il mange beaucoup\", no 'il mange très'. Tampoco uses \"beaucoup\" ante un adjetivo; usa \"très grand\". Con sustantivos añade \"de\": \"un peu de lait\", \"trop de bruit\". Ejemplos: \"très grand\", \"il mange beaucoup\", \"un peu\"."
  },
  "avoir-expressions": {
   "t": "Expresiones con avoir",
-  "x": "El francés usa \"avoir\", no \"être\", para la edad y muchas sensaciones del cuerpo: \"j'ai vingt ans\", \"j'ai faim\", \"j'ai soif\", \"j'ai chaud\", \"j'ai froid\", \"j'ai peur\", \"j'ai sommeil\". Añade \"très\": \"j'ai très faim\". Ejemplos: \"j'ai faim\", \"elle a vingt ans\", \"il a froid\""
+  "x": "El francés usa \"avoir\", no \"être\", para la edad y muchas sensaciones del cuerpo: \"j'ai vingt ans\", \"j'ai faim\", \"j'ai soif\", \"j'ai chaud\", \"j'ai froid\", \"j'ai peur\", \"j'ai sommeil\". Añade \"très\": \"j'ai très faim\". Usa \"être\" para otros estados, como \"je suis fatigué\", pero \"avoir\" para estas expresiones fijas. Error común: traducir literalmente 'I am hungry' con \"être\"; di \"j'ai faim\". Nunca omitas \"ans\" al dar la edad: \"elle a vingt ans\". Ejemplos: \"j'ai faim\", \"elle a vingt ans\", \"il a froid\"."
  },
  "clause-et-mais-parce-que": {
   "t": "Palabras de enlace",
-  "x": "\"et\" suma, \"ou\" da a elegir, \"mais\" contrasta, \"parce que\" da una razón. Ante vocal \"parce que\" pasa a \"parce qu'\": \"parce qu'il pleut\". \"donc\" indica la consecuencia. Ejemplos: \"et\", \"mais\", \"parce que\""
+  "x": "\"et\" suma, \"ou\" da a elegir, \"mais\" contrasta, \"parce que\" da una razón. Ante vocal \"parce que\" pasa a \"parce qu'\": \"parce qu'il pleut\". \"donc\" da un resultado. Usa \"parce que\" para responder a \"pourquoi\" y \"donc\" para la consecuencia: \"il pleut, donc je reste ici\". Error común: mantener \"que\" ante vocal; escribe \"parce qu'elle est fatiguée\", con apóstrofo y sin espacio. No confundas \"ou\" ('o') con \"où\" ('dónde'). Ejemplos: \"et\", \"mais\", \"parce que\"."
  },
  "pc-avoir": {
   "t": "Passé composé con avoir",
-  "x": "La mayoría de los verbos forman el pasado con \"avoir\" en presente + participio: \"j'ai mangé\", \"tu as fini\", \"il a vendu\". Participios: \"-er\" da \"-é\", \"-ir\" da \"-i\", \"-re\" da \"-u\". Ejemplos: \"j'ai mangé\", \"nous avons fini\""
+  "x": "La mayoría de los verbos forman el pasado con \"avoir\" en presente + participio: \"j'ai mangé\", \"tu as fini\", \"il a vendu\". Participios: \"-er\" da \"-é\", \"-ir\" da \"-i\", \"-re\" da \"-u\". Usa el passé composé para acciones terminadas; el imparfait es para hábitos y trasfondo. Error común: omitir el auxiliar o usar el infinitivo; di \"j'ai mangé\", no 'j'ai manger'. Con \"avoir\" el participio no concuerda con el sujeto: \"elle a vendu sa voiture\". Ejemplos: \"j'ai mangé\", \"nous avons fini\"."
  },
  "pc-etre": {
   "t": "Passé composé con être",
-  "x": "Unos quince verbos usan \"être\": \"aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner, passer\" y todos los pronominales. Una regla mnemotécnica es la lista llamada \"DR MRS VANDERTRAMP\". Ejemplos: \"je suis allé\", \"elle est partie\""
+  "x": "Unos quince verbos usan \"être\": \"aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner, passer\" y todos los verbos pronominales. Una regla mnemotécnica es la lista llamada \"DR MRS VANDERTRAMP\". La mayoría de los demás verbos llevan \"avoir\", así que aprende esta lista en bloque. Error común: decir 'j'ai allé'; di \"je suis allé\". Algunos de estos verbos llevan \"avoir\" si tienen complemento directo: \"j'ai sorti le chien\". Ejemplos: \"je suis allé\", \"elle est partie\"."
  },
  "pc-accord-etre": {
   "t": "Concordancia del participio con être",
-  "x": "Con \"être\" el participio concuerda con el sujeto: \"-e\" para el femenino y \"-s\" para el plural. \"il est parti\", \"elle est partie\", \"ils sont partis\", \"elles sont parties\". Ejemplos: \"elle est partie\", \"ils sont venus\", \"elles sont allées\""
+  "x": "Con \"être\" el participio concuerda con el sujeto: añade \"-e\" para el femenino y \"-s\" para el plural. \"il est parti\", \"elle est partie\", \"ils sont partis\", \"elles sont parties\". Con \"avoir\" no hay concordancia con el sujeto: \"elle a mangé\". Error común: olvidar la -e cuando el sujeto es una mujer; escribe \"elle est partie\", no 'elle est parti'. Un grupo mixto lleva el masculino plural: \"Marie et Paul sont partis\". Ejemplos: \"elle est partie\", \"ils sont venus\", \"elles sont allées\"."
  },
  "pc-pronominaux": {
   "t": "Pronominales en pasado",
-  "x": "Los verbos pronominales llevan \"être\", con el pronombre delante: \"je me suis levé\", \"elle s'est couchée\", \"ils se sont promenés\". El participio suele concordar con el sujeto. Ejemplos: \"je me suis levé\", \"elle s'est couchée\""
+  "x": "Los verbos pronominales llevan \"être\", con el pronombre delante: \"je me suis levé\", \"elle s'est couchée\", \"ils se sont promenés\". El participio suele concordar con el sujeto, porque el pronombre es el complemento directo. No concuerda si sigue un complemento directo: \"elle s'est lavé les mains\". Error común: usar \"avoir\"; di \"je me suis levé\", no 'j'ai me levé'. En la negativa, \"ne\" y \"pas\" rodean el pronombre y el auxiliar: \"elle ne s'est pas couchée\". Ejemplos: \"je me suis levé\", \"elle s'est couchée\"."
  },
  "pc-negation": {
   "t": "Pasado negativo",
-  "x": "Pon \"ne … pas\" alrededor del auxiliar, no del participio: \"je n'ai pas mangé\", \"elle n'est pas venue\". Igual con \"jamais\", \"plus\", \"rien\": \"il n'a rien dit\". Ejemplos: \"je n'ai pas mangé\", \"il n'est jamais venu\""
+  "x": "Pon \"ne … pas\" alrededor del auxiliar, no del participio: \"je n'ai pas mangé\", \"elle n'est pas venue\". Igual con \"jamais\", \"plus\", \"rien\": \"il n'a rien dit\". Así \"ne\" va antes del auxiliar, \"pas\" justo después y el participio al final. Error común: poner \"pas\" tras el participio; di \"je n'ai pas fini\". Solo \"personne\" va tras el participio: \"je n'ai vu personne\". Ejemplos: \"je n'ai pas mangé\", \"il n'est jamais venu\"."
  },
  "pc-participes-irreguliers": {
   "t": "Participios irregulares",
-  "x": "Formas imprescindibles: \"avoir\" da \"eu\", \"être\" da \"été\", \"faire\" da \"fait\", \"prendre\" da \"pris\", \"voir\" da \"vu\", \"dire\" da \"dit\", \"écrire\" da \"écrit\", \"mettre\" da \"mis\", \"pouvoir\" da \"pu\", \"vouloir\" da \"voulu\". Ejemplos: \"j'ai eu\", \"j'ai été\", \"il a fait\", \"elle a pris\""
+  "x": "Formas imprescindibles: \"avoir\" da \"eu\", \"être\" da \"été\", \"faire\" da \"fait\", \"prendre\" da \"pris\", \"voir\" da \"vu\", \"dire\" da \"dit\", \"écrire\" da \"écrit\", \"mettre\" da \"mis\", \"pouvoir\" da \"pu\", \"vouloir\" da \"voulu\". Hay que aprenderlas de memoria; ambos llevan \"avoir\" en el passé composé. Error común: una terminación regular como 'j'ai prendu'; di \"j'ai pris\". Ejemplos: \"j'ai eu\", \"j'ai été\", \"il a fait\", \"elle a pris\"."
  },
  "imparfait-formation": {
   "t": "Imparfait: formas",
-  "x": "Toma la forma \"nous\" del presente, quita \"-ons\" y añade \"-ais, -ais, -ait, -ions, -iez, -aient\": \"nous parlons\" da \"je parlais\". Solo \"être\" es irregular: \"j'étais, nous étions\". Ejemplos: \"je jouais\", \"nous allions\", \"il était\""
+  "x": "Toma la forma \"nous\" del presente, quita \"-ons\" y añade \"-ais, -ais, -ait, -ions, -iez, -aient\": \"nous parlons\" da \"je parlais\". Solo \"être\" es irregular: \"j'étais, nous étions\". Usa el imparfait para hábitos, descripciones y trasfondo en pasado, y el passé composé para un hecho terminado. Error común: formar la raíz con \"je\", no con \"nous\"; para \"manger\" escribe \"je mangeais\", conservando la e antes de -a. Ejemplos: \"je jouais\", \"nous allions\", \"il était\"."
  },
  "imparfait-usage": {
   "t": "Imparfait: cuándo usarlo",
-  "x": "Usa el \"imparfait\" para el fondo de una historia: tiempo, sentimientos, descripciones y hábitos repetidos. \"Il faisait beau\", \"j'étais fatigué\", \"chaque été, nous allions à la mer\". Ejemplos: \"il faisait beau\", \"je jouais\", \"nous habitions\""
+  "x": "Usa el \"imparfait\" para el trasfondo de una historia: tiempo, sentimientos, descripciones y hábitos repetidos. Fórmula: forma nous del presente sin -ons, más -ais, -ais, -ait, -ions, -iez, -aient. \"Il faisait beau\", \"j'étais fatigué\", \"chaque été, nous allions à la mer\". No tiene principio ni fin fijos, a diferencia de un hecho único terminado, que lleva passé composé. Error común: usar el presente para un hábito pasado, como \"chaque été, nous allons à la mer\" dentro de un relato. Corrección: \"chaque été, nous allions à la mer\". Ejemplos: \"il faisait beau\", \"je jouais\", \"nous habitions\"."
  },
  "impf-vs-pc": {
   "t": "¿Imparfait o passé composé?",
-  "x": "\"Imparfait\": lo que estaba pasando, el escenario. \"Passé composé\": lo que ocurrió, un hecho que hace avanzar la historia. \"Je lisais quand le téléphone a sonné\": la lectura estaba en curso y el timbre la interrumpió. Ejemplos: \"je dormais\", \"le téléphone a sonné\""
+  "x": "\"Imparfait\": lo que ocurría, el escenario. \"Passé composé\": lo que pasó, un hecho que hace avanzar la historia. \"Je lisais quand le téléphone a sonné\": la lectura estaba en curso y el timbre la interrumpió. Pauta: imparfait para la acción larga en curso, passé composé para la acción breve que irrumpe. Error común: poner ambos en el mismo tiempo, como \"je lisais quand le téléphone sonnait\". Corrección: \"je lisais quand le téléphone a sonné\". Un límite de tiempo claro como 'ayer' o 'tres veces' también indica passé composé. Ejemplos: \"je dormais\", \"le téléphone a sonné\"."
  },
  "futur-simple": {
   "t": "Futur simple",
-  "x": "Toma el infinitivo (quita la -e final de los verbos en \"-re\") y añade \"-ai, -as, -a, -ons, -ez, -ont\": \"parler\" da \"je parlerai\", \"prendre\" da \"je prendrai\". Ejemplos: \"je parlerai\", \"nous prendrons\", \"ils finiront\""
+  "x": "Toma el infinitivo (quita la -e final de los verbos en \"-re\") y añade \"-ai, -as, -a, -ons, -ez, -ont\": \"parler\" da \"je parlerai\", \"prendre\" da \"je prendrai\". Sirve para planes y predicciones; para algo muy cercano y seguro, \"aller\" más infinitivo es la alternativa habitual: \"je vais partir\". Error común: mantener la -e de los verbos en -re, como \"je prendrerai\". Corrección: \"je prendrai\". Otro fallo es olvidar la r antes de las terminaciones de los verbos en -er. Di \"nous parlerons\", no \"nous parlons\" para mañana. Ejemplos: \"je parlerai\", \"nous prendrons\", \"ils finiront\"."
  },
  "futur-irreguliers": {
   "t": "Raíces irregulares del futuro",
-  "x": "Las terminaciones son las mismas, pero cambia la raíz: \"aller\" da \"ir-\", \"être\" da \"ser-\", \"avoir\" da \"aur-\", \"faire\" da \"fer-\", \"venir\" da \"viendr-\", \"pouvoir\" da \"pourr-\", \"voir\" da \"verr-\", \"vouloir\" da \"voudr-\". Ejemplos: \"j'irai\", \"il fera\", \"ils viendront\""
+  "x": "Las terminaciones no cambian (-ai, -as, -a, -ons, -ez, -ont), pero sí la raíz: \"aller\" da \"ir-\", \"être\" da \"ser-\", \"avoir\" da \"aur-\", \"faire\" da \"fer-\", \"venir\" da \"viendr-\", \"pouvoir\" da \"pourr-\", \"voir\" da \"verr-\", \"vouloir\" da \"voudr-\". Toda raíz irregular acaba en -r, así que el futuro se oye fácilmente. Error común: formar el futuro desde el infinitivo, como \"je faire\" o \"j'allerai\". Corrección: \"je ferai\" y \"j'irai\". Ejemplos: \"j'irai\", \"il fera\", \"ils viendront\"."
  },
  "conditionnel-politesse": {
   "t": "Condicional de cortesía",
-  "x": "El \"conditionnel\" suaviza las peticiones: \"je voudrais\" (querría), \"pourriez-vous\" (podría usted), \"j'aimerais\" (me encantaría). Formación: raíz del futuro + terminaciones del imparfait \"-ais, -ais, -ait, -ions, -iez, -aient\". Ejemplos: \"je voudrais\", \"pourriez-vous\", \"nous aimerions\""
+  "x": "El \"conditionnel\" suaviza las peticiones: \"je voudrais\" (querría), \"pourriez-vous\" (podría usted), \"j'aimerais\" (me encantaría). Formación: raíz del futuro + terminaciones del imparfait \"-ais, -ais, -ait, -ions, -iez, -aient\". Compara \"je veux un café\", que suena brusco, con el cortés \"je voudrais un café\". Error común: usar las terminaciones del futuro, como \"je voudrai\". Corrección: \"je voudrais\", con la terminación -ais del imparfait. Tampoco confundas los dos sonidos: \"je parlerai\" (futuro) y \"je parlerais\" (condicional). Ejemplos: \"je voudrais\", \"pourriez-vous\", \"nous aimerions\"."
  },
  "cod-pronoms": {
   "t": "Pronombres de objeto directo",
-  "x": "\"le\", \"la\", \"l'\" y \"les\" sustituyen a un sustantivo sin preposición y van delante del verbo: \"je vois Paul\" da \"je le vois\". Negación: \"je ne le vois pas\". Ejemplos: \"je le vois\", \"elle la prend\", \"tu les aimes\""
+  "x": "\"le\", \"la\", \"l'\" y \"les\" sustituyen a un sustantivo sin preposición y van antes del verbo: \"je vois Paul\" pasa a \"je le vois\". Negativa: \"je ne le vois pas\". Elige según género y número: le para masculino, la para femenino, l' ante vocal, les para plural. Úsalos con verbos sin preposición (voir, prendre, aimer). Error común: poner el pronombre después del verbo, como \"je vois le\". Corrección: \"je le vois\". Ejemplos: \"je le vois\", \"elle la prend\", \"tu les aimes\"."
  },
  "coi-pronoms": {
   "t": "Pronombres de objeto indirecto",
-  "x": "Para personas tras \"à\", usa \"lui\" (le) y \"leur\" (les): \"je parle à Marie\" da \"je lui parle\", \"je téléphone à mes parents\" da \"je leur téléphone\". Aquí \"leur\" nunca lleva -s. Ejemplos: \"je lui parle\", \"elle leur écrit\""
+  "x": "Para personas tras \"à\", usa \"lui\" (le, a él o a ella) y \"leur\" (les, a ellos): \"je parle à Marie\" pasa a \"je lui parle\", \"je téléphone à mes parents\" pasa a \"je leur téléphone\". Aquí \"leur\" nunca lleva -s. Usa lui y leur solo con verbos seguidos de à (parler à, écrire à, donner à); los pronombres directos le, la, les son para verbos sin à. Error común: \"je leurs écris\". Corrección: \"je leur écris\". Otro fallo es \"je la parle\" para una persona. Corrección: \"je lui parle\". Ejemplos: \"je lui parle\", \"elle leur écrit\"."
  },
  "pronoms-me-te-nous-vous": {
   "t": "me, te, nous, vous",
-  "x": "Estos cuatro pronombres sirven como objeto directo e indirecto: \"il me voit\", \"il me parle\". Ante vocal \"me\" y \"te\" pasan a \"m'\" y \"t'\": \"je t'aime\", \"il m'écoute\". Ejemplos: \"il me voit\", \"elle nous parle\""
+  "x": "Estos cuatro pronombres sirven para el complemento directo y el indirecto: \"il me voit\", \"il me parle\". A diferencia de le, la, lui y leur, no cambian según la construcción del verbo, así que solo eliges la persona: me, te, nous, vous. Ante vocal \"me\" y \"te\" pasan a \"m'\" y \"t'\": \"je t'aime\", \"il m'écoute\". Error común: omitir la elisión, como \"je te aime\". Corrección: \"je t'aime\". Otro fallo es poner el pronombre tras el verbo: \"il voit me\". Corrección: \"il me voit\". Ejemplos: \"il me voit\", \"elle nous parle\"."
  },
  "y-pronom": {
   "t": "El pronombre y",
-  "x": "\"y\" sustituye a \"à\" + cosa o a un lugar: \"je vais à Rome\" da \"j'y vais\". Va delante del verbo: \"nous y allons\", \"je n'y vais pas\". También \"j'y pense\". Ejemplos: \"j'y vais\", \"nous y allons\""
+  "x": "\"y\" sustituye a \"à\" + cosa o lugar: \"je vais à Rome\" pasa a \"j'y vais\". Va antes del verbo: \"nous y allons\", \"je n'y vais pas\". También \"j'y pense\". Usa y solo para cosas y lugares. Para una persona tras à, usa lui o leur: \"je pense à Paul\" pasa a \"je pense à lui\". Error común: repetir el lugar, como \"je vais à Rome et j'aime aller à Rome\". Corrección: \"j'y vais\". Otro fallo es la elisión ausente: \"je y vais\" debe ser \"j'y vais\". Ejemplos: \"j'y vais\", \"nous y allons\"."
  },
  "en-pronom": {
   "t": "El pronombre en",
-  "x": "\"en\" sustituye a \"du, de la, des\" + sustantivo o a \"de\" + sustantivo. Se mantiene el número: \"j'ai deux frères\" da \"j'en ai deux\". Negación: \"je n'en veux pas\". Ejemplos: \"j'en veux\", \"nous en avons deux\""
+  "x": "\"en\" sustituye a \"du, de la, des\" + sustantivo o a \"de\" + sustantivo. Conserva el número: \"j'ai deux frères\" pasa a \"j'en ai deux\". Negativa: \"je n'en veux pas\", con elisión. Usa en para cantidades, porciones partitivas y cosas tras de (parler de, avoir besoin de). Compáralo con y, que sustituye a à + cosa. Error común: omitir el número, como \"j'ai deux frères\" abreviado en \"j'en ai\". Corrección: \"j'en ai deux\". Ejemplos: \"j'en veux\", \"nous en avons deux\"."
  },
  "pronoms-toniques": {
   "t": "Pronombres tónicos",
-  "x": "Usa \"moi, toi, lui, elle, nous, vous, eux, elles\" tras preposiciones (\"avec moi\", \"chez eux\"), para enfatizar (\"moi, je\") y solos (\"Qui est là ? Moi !\"). También tras \"c'est\": \"c'est lui\". Ejemplos: \"avec moi\", \"chez lui\", \"eux\""
+  "x": "Usa \"moi, toi, lui, elle, nous, vous, eux, elles\" tras preposiciones (\"avec moi\", \"chez eux\"), para enfatizar (\"moi, je\") y solos (\"Qui est là ? Moi !\"). También tras \"c'est\": \"c'est lui\". No los uses en lugar de un sujeto antes del verbo. Error común: \"avec je\" o \"c'est il\". Corrección: \"avec moi\" y \"c'est lui\". Usa la forma tónica solo para personas; para cosas usa y o en. Ojo: \"eux\" es masculino plural y \"elles\" femenino plural. Ejemplos: \"avec moi\", \"chez lui\", \"eux\"."
  },
  "comparatifs": {
   "t": "Comparar: plus … que",
-  "x": "Usa \"plus … que\" (más), \"moins … que\" (menos) y \"aussi … que\" (tan … como) con un adjetivo o adverbio: \"elle est plus rapide que lui\". Con sustantivos, \"plus de … que\". Ejemplos: \"plus grand que\", \"moins cher que\", \"aussi rapide que\""
+  "x": "Usa \"plus … que\" (más), \"moins … que\" (menos) y \"aussi … que\" (tan … como) alrededor de un adjetivo o adverbio: \"elle est plus rapide que lui\". Con sustantivos usa \"plus de … que\". El adjetivo concuerda con el primer sujeto, no con lo comparado. Error común: usar \"comme\" o \"de\" tras un comparativo, como \"plus grand de lui\". Corrección: \"plus grand que lui\". Otro fallo es \"aussi que\" sin el adjetivo entre medias. Di \"aussi rapide que\". Ejemplos: \"plus grand que\", \"moins cher que\", \"aussi rapide que\"."
  },
  "superlatifs": {
   "t": "Superlativos",
-  "x": "Pon el artículo definido delante de \"plus\" o \"moins\": \"le plus grand\", \"la plus belle\", \"les moins chers\". Para 'de/en' usa \"de\": \"le plus grand de la classe\". Ejemplos: \"le plus grand\", \"la plus belle\", \"les moins chers\""
+  "x": "Pon el artículo definido antes de \"plus\" o \"moins\": \"le plus grand\", \"la plus belle\", \"les moins chers\". Para decir 'de' usa \"de\": \"le plus grand de la classe\". El artículo concuerda con el sustantivo: le, la o les. Compara el comparativo \"plus grand\", sin artículo, que necesita que. Error común: usar dans tras un superlativo, como \"le plus grand dans la classe\". Corrección: \"le plus grand de la classe\". Otro fallo es olvidar el artículo: \"c'est plus beau\" significa 'más bonito', no 'el más bonito'. Ejemplos: \"le plus grand\", \"la plus belle\", \"les moins chers\"."
  },
  "meilleur-mieux": {
   "t": "¿meilleur o mieux?",
-  "x": "\"bon\" pasa a \"meilleur\" (adjetivo, concuerda): \"une meilleure idée\". \"bien\" pasa a \"mieux\" (adverbio, invariable): \"elle chante mieux\". Nunca digas \"plus bon\" ni \"plus bien\". Ejemplos: \"meilleur\", \"mieux\", \"la meilleure idée\""
+  "x": "\"bon\" pasa a \"meilleur\" (adjetivo, concuerda): \"une meilleure idée\". \"bien\" pasa a \"mieux\" (adverbio, invariable): \"elle chante mieux\". Nunca digas \"plus bon\" ni \"plus bien\". Prueba: si puedes sustituirlo por bon o bien, elige según la categoría gramatical. Un sustantivo cercano indica adjetivo, así que meilleur. Un verbo indica adverbio, así que mieux. Error común: \"elle chante meilleur\". Corrección: \"elle chante mieux\". Ejemplos: \"meilleur\", \"mieux\", \"la meilleure idée\"."
  },
  "adverbes-ment": {
   "t": "Adverbios en -ment",

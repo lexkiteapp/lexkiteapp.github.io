@@ -1,239 +1,239 @@
 {
  "etre-present": {
   "t": "Être: быть",
-  "x": "\"être\" значит «быть»: \"je suis\", \"tu es\", \"il est\", \"nous sommes\", \"vous êtes\", \"ils sont\". Глагол нужен для личности, происхождения, профессии и описания. Выучите наизусть: это самый частый глагол французского. Примеры: \"je suis\", \"nous sommes\", \"ils sont\"."
+  "x": "\"être\" означает 'быть': \"je suis\", \"tu es\", \"il est\", \"nous sommes\", \"vous êtes\", \"ils sont\". Глагол связывает подлежащее с существительным или прилагательным: личность, происхождение, профессия, описание: \"elle est médecin\". Не путайте с \"avoir\", который передаёт возраст и голод. Частая ошибка: être для возраста, как 'мне двадцать'; по-французски \"j'ai vingt ans\". Выучите формы наизусть, это самый частотный глагол. Примеры: \"je suis\", \"nous sommes\", \"ils sont\"."
  },
  "avoir-present": {
   "t": "Avoir: иметь",
-  "x": "\"avoir\" значит «иметь»: \"j'ai\", \"tu as\", \"il a\", \"nous avons\", \"vous avez\", \"ils ont\". Он же образует passé composé (о нём позже). Обратите внимание на элизию \"j'ai\" перед гласным звуком. Примеры: \"j'ai\", \"elle a\", \"nous avons\"."
+  "x": "\"avoir\" означает 'иметь': \"j'ai\", \"tu as\", \"il a\", \"nous avons\", \"vous avez\", \"ils ont\". Помимо владения выражает возраст, голод, жажду и страх: \"j'ai vingt ans\", \"elle a faim\". Позже образует passé composé. Обратите внимание на элизию \"j'ai\" перед гласным. Частая ошибка: \"être\" для возраста, как 'я есть двадцать'; по-французски буквально 'я имею двадцать лет'. Не опускайте конечное s в \"tu as\". Примеры: \"j'ai\", \"elle a\", \"nous avons\"."
  },
  "il-y-a": {
   "t": "Il y a: есть, имеется",
-  "x": "\"il y a\" вводит то, что существует, в единственном и во множественном числе, и не меняется: \"il y a un livre\", \"il y a des livres\". Отрицание: \"il n'y a pas de livre\". Вопрос: \"y a-t-il\" или \"est-ce qu'il y a\". Примеры: \"il y a un café\", \"il n'y a pas de lait\"."
+  "x": "\"il y a\" вводит существующий предмет, в единственном или множественном числе, и не изменяется: \"il y a un livre\", \"il y a des livres\". Отрицание: \"il n'y a pas de livre\". Вопрос: \"y a-t-il\" или \"est-ce qu'il y a\". Им сообщают, что что-то есть в каком-то месте; \"c'est\" служит для указания на уже названный предмет. Частая ошибка: ставить глагол во множественное число, как в английском 'there are'; говорите \"il y a des livres\". После отрицания сохраняйте \"de\". Примеры: \"il y a un café\", \"il n'y a pas de lait\"."
  },
  "art-defini": {
   "t": "Определённые артикли",
-  "x": "\"le\" (муж. р.), \"la\" (жен. р.), \"l'\" (перед гласным) и \"les\" (мн. ч.) передают определённость, как «тот самый»; по-русски артикля нет. Во французском их ставят и для общих понятий: \"j'aime la musique\" значит «я люблю музыку». Примеры: \"le café\", \"la pomme\", \"les enfants\"."
+  "x": "\"le\" (м. р.), \"la\" (ж. р.), \"l'\" (перед гласным) и \"les\" (мн. ч.) являются определёнными артиклями. Французский употребляет их и для общих понятий: \"j'aime la musique\" означает 'я люблю музыку'. Определённый артикль нужен для конкретного предмета, известного обоим, или для целой категории после глаголов предпочтения; \"un\" или \"une\" вводят новое. Частая ошибка: пропуск артикля, как в английском; говорите \"j'aime les chats\", а не 'j'aime chats'. \"l'\" подходит для обоих родов. Примеры: \"le café\", \"la pomme\", \"les enfants\"."
  },
  "art-indefini": {
   "t": "Неопределённые артикли",
-  "x": "\"un\" (муж. р.), \"une\" (жен. р.) и \"des\" (мн. ч.) значат «какой-то, некий, несколько». Они вводят нечто новое: \"j'ai un frère et des cousins\". \"des\" по-русски часто не переводится. Примеры: \"un frère\", \"une sœur\", \"des amis\"."
+  "x": "\"un\" (м. р.), \"une\" (ж. р.) и \"des\" (мн. ч.) означают 'какой-то', 'некоторые'. Они вводят новое: \"j'ai un frère et des cousins\". \"des\" часто не переводится. Когда предмет уже известен, переходите на \"le\", \"la\" или \"les\". Частая ошибка: пропуск \"des\" перед существительными во множественном числе, как в английском; говорите \"j'ai des amis\", а не 'j'ai amis'. Артикль выбирайте по роду существительного: \"une\" сочетается с \"sœur\". Примеры: \"un frère\", \"une sœur\", \"des amis\"."
  },
  "gender-nouns": {
   "t": "Мужской или женский род?",
-  "x": "У каждого существительного есть род. Подсказывают окончания: \"-tion\", \"-té\", \"-ette\" чаще женские, \"-ment\", \"-age\", \"-eau\" чаще мужские. Всегда учите слово с артиклем: \"la ville\", \"le village\". Примеры: \"le village\", \"la ville\", \"la question\"."
+  "x": "Каждое существительное мужского или женского рода. Помогают окончания: \"-tion\", \"-té\", \"-ette\" в основном женские, \"-ment\", \"-age\", \"-eau\" в основном мужские. Всегда учите существительное с артиклем: \"la ville\", \"le village\". Окончания лишь тенденции, не законы: \"la plage\" женского рода, \"le musée\" мужского. Частая ошибка: угадывать род по английскому или по смыслу и писать 'le question'; правильно \"la question\". Примеры: \"le village\", \"la ville\", \"la question\"."
  },
  "plural-regular": {
   "t": "Множественное число: добавляем -s",
-  "x": "Обычно во мн. ч. добавляется \"-s\", но оно не произносится: \"un ami\", \"des amis\". Слова на \"-s\", \"-x\", \"-z\" не меняются: \"un pays\", \"des pays\". Множественное число выдают только артикль и liaison. Примеры: \"deux sœurs\", \"trois amis\"."
+  "x": "Большинство существительных образуют множественное число добавлением \"-s\", которое не произносится: \"un ami\", \"des amis\". Слова на \"-s\", \"-x\" или \"-z\" не меняются: \"un pays\", \"des pays\". На слух множественное число выдают только артикль и liaison. На письме добавляйте s и к существительному, и к прилагательному. Частая ошибка: забыть непроизносимое s, как в 'trois ami'; пишите \"trois amis\". Сравните \"un nez\" и \"des nez\": без изменений. Примеры: \"deux sœurs\", \"trois amis\"."
  },
  "plural-irregular": {
   "t": "Особые формы множественного числа",
-  "x": "Слова на \"-al\" меняются на \"-aux\": \"un journal\", \"des journaux\". Слова на \"-eau\" и \"-eu\" получают \"-x\": \"un bateau\", \"des bateaux\", \"un jeu\", \"des jeux\". Исключения (например \"un festival, des festivals\") просто запомните. Примеры: \"des journaux\", \"des bateaux\", \"des cheveux\"."
+  "x": "Существительные на \"-al\" меняются на \"-aux\": \"un journal\", \"des journaux\". Существительные на \"-eau\" и \"-eu\" принимают \"-x\": \"un bateau\", \"des bateaux\", \"un jeu\", \"des jeux\". Выучите немногие исключения, как \"un festival, des festivals\". Остальные существительные берут обычное \"-s\". Частая ошибка: добавлять только s, как в 'des journals' или 'des bateaus'; пишите \"des journaux\" и \"des bateaux\". Также \"un cheval\" даёт \"des chevaux\". Примеры: \"des journaux\", \"des bateaux\", \"des cheveux\"."
  },
  "elision-basic": {
   "t": "Элизия перед гласным",
-  "x": "Короткие слова \"le\", \"la\", \"je\", \"ne\", \"de\", \"que\", \"se\" теряют гласную перед гласным или немым h и получают апостроф: \"l'école\", \"j'aime\", \"n'aime pas\", \"qu'elle\". \"les\" и \"un\" никогда не элидируются. Примеры: \"l'école\", \"j'aime\", \"qu'elle\"."
+  "x": "Короткие слова \"le\", \"la\", \"je\", \"ne\", \"de\", \"que\", \"se\" теряют гласный перед гласным или немым h и получают апостроф: \"l'école\", \"j'aime\", \"n'aime pas\", \"qu'elle\". \"les\" и \"un\" никогда не элидируются. Перед согласным пишите слово полностью: \"je parle\". Частая ошибка: пропуск элизии, как в 'je aime' или 'le hôtel'; пишите \"j'aime\" и \"l'hôtel\". Немой h допускает элизию, придыхательный нет: \"le haricot\". Примеры: \"l'école\", \"j'aime\", \"qu'elle\"."
  },
  "contractions-au-du": {
   "t": "Слитные формы au, aux, du, des",
-  "x": "\"à + le\" превращается в \"au\", \"à + les\" в \"aux\", \"de + le\" в \"du\", \"de + les\" в \"des\". С \"la\" и \"l'\" ничего не меняется: \"à la gare\", \"de la gare\". Никогда не пишите \"à le\" или \"de le\". Примеры: \"au marché\", \"aux voisins\", \"du professeur\"."
+  "x": "\"à + le\" даёт \"au\", \"à + les\" даёт \"aux\", \"de + le\" даёт \"du\", \"de + les\" даёт \"des\". С \"la\" и \"l'\" ничего не меняется: \"à la gare\", \"de la gare\". Никогда не пишите \"à le\" или \"de le\". Слияние обязательно и в речи, и на письме. Частая ошибка: путать \"du\" в значении 'из, от' с партитивным 'немного'; решает контекст, а \"du professeur\" значит 'преподавателя'. Другая ошибка: менять \"à l'école\", оно остаётся как есть. Примеры: \"au marché\", \"aux voisins\", \"du professeur\"."
  },
  "partitif": {
   "t": "Партитивный артикль: «некоторое количество»",
-  "x": "Когда речь о неисчисляемом количестве, используйте \"du\" (муж.), \"de la\" (жен.), \"de l'\" (перед гласным) или \"des\" (мн.): \"je prends du café\". По-русски слова тут обычно нет, а во французском оно обязательно. Примеры: \"du pain\", \"de la salade\", \"des légumes\"."
+  "x": "Чтобы говорить о количестве того, что нельзя сосчитать, используйте \"du\" (м. р.), \"de la\" (ж. р.), \"de l'\" (перед гласным) или \"des\" (мн. ч.): \"je prends du café\". В русском часто нет слова, во французском оно обязательно. Партитив значит 'немного' вещества; \"le\", \"la\", \"les\" говорят о предмете вообще. Частая ошибка: пропуск, как в 'je mange pain'; говорите \"je mange du pain\". После отрицания он становится \"de\": \"je ne mange pas de pain\". Примеры: \"du pain\", \"de la salade\", \"des légumes\"."
  },
  "de-negation": {
   "t": "Отрицание + de",
-  "x": "После \"ne… pas\", \"jamais\", \"plus\" неопределённый и партитивный артикли превращаются в \"de\": \"j'ai un chat\" → \"je n'ai pas de chat\". Исключение: после \"être\" артикль сохраняется: \"ce n'est pas un chat\". Примеры: \"pas de voiture\", \"jamais de viande\"."
+  "x": "После \"ne… pas\", \"jamais\", \"plus\" неопределённый или партитивный артикль превращается в \"de\": \"j'ai un chat\" даёт \"je n'ai pas de chat\". Исключение: после \"être\" артикль сохраняется: \"ce n'est pas un chat\". Перед гласным \"de\" становится \"d'\": \"il n'a pas d'amis\". Частая ошибка: сохранять артикль, как в 'je n'ai pas un chat'; говорите \"je n'ai pas de chat\". К определённому артиклю правило не относится: \"je n'aime pas le café\". Примеры: \"pas de voiture\", \"jamais de viande\"."
  },
  "adj-agreement": {
   "t": "Согласование прилагательных",
-  "x": "Прилагательные согласуются с существительным: для женского рода добавляем \"-e\", для мн. числа \"-s\": \"grand\", \"grande\", \"grands\", \"grandes\". Прилагательные на -e в женском роде не меняются: \"un garçon sympa\", \"une fille sympa\". Примеры: \"elle est grande\", \"ils sont petits\"."
+  "x": "Прилагательные согласуются с существительным: для женского рода добавьте \"-e\", для множественного числа \"-s\". \"grand\", \"grande\", \"grands\", \"grandes\". Прилагательные на -e в женском роде не меняются, а \"sympa\" неизменяемо: \"un garçon sympa\", \"une fille sympa\". Согласование действует и после \"être\": прилагательное сходится с подлежащим. Частая ошибка: оставить мужской род, как в 'elle est grand'; пишите \"elle est grande\". Примеры: \"elle est grande\", \"ils sont petits\"."
  },
  "adj-position": {
   "t": "Где стоит прилагательное?",
-  "x": "Большинство прилагательных стоят после существительного: \"une robe bleue\". Несколько коротких частых ставятся перед ним: красота, возраст, качество, размер (\"beau, jeune, bon, grand, petit\"): \"un petit chien\". У \"beau\" есть формы \"bel\" и \"belle\". Примеры: \"une belle maison\", \"une maison blanche\"."
+  "x": "Большинство прилагательных стоят после существительного: \"une robe bleue\". Немногие короткие частотные стоят перед ним: красота, возраст, качество, размер (\"beau, jeune, bon, grand, petit\"): \"un petit chien\". У \"beau\" есть формы \"bel\" и \"belle\". Цвета и национальности всегда после: \"un livre français\". Частая ошибка: русский или английский порядок, как в 'une bleue robe'; пишите \"une robe bleue\". Перед мужским словом на гласный используйте \"bel\": \"un bel arbre\". Примеры: \"une belle maison\", \"une maison blanche\"."
  },
  "possessifs": {
   "t": "Притяжательные: mon, ma, mes",
-  "x": "Притяжательное согласуется с предметом, а не с владельцем: \"mon père\", \"ma mère\", \"mes parents\". Перед гласным женские слова берут \"mon\": \"mon amie\". Другие: \"notre/nos\", \"votre/vos\", \"leur/leurs\". Примеры: \"mon père\", \"ma mère\", \"leurs chats\"."
+  "x": "Притяжательное слово согласуется с предметом, а не с владельцем: \"mon père\", \"ma mère\", \"mes parents\". Перед гласным женские существительные берут \"mon\": \"mon amie\". Остальные: \"notre/nos\", \"votre/vos\", \"leur/leurs\". Поэтому и 'его мать', и 'её мать' передаются как \"sa mère\". Частая ошибка: выбор по роду владельца, как в 'son mère'; говорите \"sa mère\". С tu используйте \"ton\" и \"ta\", с vous \"votre\". Примеры: \"mon père\", \"ma mère\", \"leurs chats\"."
  },
  "demonstratifs": {
   "t": "Указательные: ce, cette, ces",
-  "x": "\"ce\" (муж.), \"cet\" (муж. перед гласным), \"cette\" (жен.) и \"ces\" (мн.) значат «этот» или «тот». Для противопоставления добавьте \"-ci\" или \"-là\": \"ce livre-ci\", \"ce livre-là\". Примеры: \"ce livre\", \"cette veste\", \"ces enfants\"."
+  "x": "\"ce\" (м. р.), \"cet\" (м. р. перед гласным или немым h), \"cette\" (ж. р.) и \"ces\" (мн. ч., оба рода) означают 'этот' или 'тот' и согласуются с существительным. Добавьте \"-ci\" (близко) или \"-là\" (далеко) для противопоставления: \"ce livre-ci\", \"ce livre-là\". Примеры: \"ce livre\", \"cette veste\", \"ces enfants\". Частая ошибка: 'ce arbre' или 'ce ami'. Перед гласным пишите \"cet arbre\", \"cet ami\"; женское слово берёт \"cette amie\". Не путайте \"ces\" (эти) и \"ses\" (его, её)."
  },
  "pres-er": {
   "t": "Présent: глаголы на -er",
-  "x": "Отбросьте \"-er\" и добавьте \"-e, -es, -e, -ons, -ez, -ent\": \"parler\" даёт \"je parle\", \"tu parles\", \"il parle\", \"nous parlons\", \"vous parlez\", \"ils parlent\". По этому образцу спрягается около 90 процентов французских глаголов. Примеры: \"je parle\", \"nous parlons\", \"ils parlent\"."
+  "x": "Отбросьте \"-er\" и добавьте \"-e, -es, -e, -ons, -ez, -ent\": \"parler\" даёт \"je parle\", \"tu parles\", \"il parle\", \"nous parlons\", \"vous parlez\", \"ils parlent\". Около 90 процентов французских глаголов спрягаются так. Окончания -e, -es и -ent звучат одинаково, различается только написание. Частая ошибка: оставить инфинитив, как в 'je parler'; говорите \"je parle\". Перед гласным \"je\" становится \"j'\": \"j'aime\", \"j'habite\". Примеры: \"je parle\", \"nous parlons\", \"ils parlent\"."
  },
  "pres-ir-re": {
   "t": "Présent: глаголы на -ir и -re",
-  "x": "Правильные глаголы на \"-ir\" получают \"-is, -is, -it, -issons, -issez, -issent\": \"finir\", \"je finis\", \"nous finissons\". Глаголы на \"-re\" получают \"-s, -s, -, -ons, -ez, -ent\": \"vendre\", \"je vends\", \"il vend\". Примеры: \"je finis\", \"nous finissons\", \"je vends\"."
+  "x": "Правильные глаголы на \"-ir\" берут \"-is, -is, -it, -issons, -issez, -issent\": \"finir\", \"je finis\", \"nous finissons\". Глаголы на \"-re\" берут \"-s, -s, -, -ons, -ez, -ent\": \"vendre\", \"je vends\", \"il vend\". Заметьте, что у \"il vend\" нет окончания -t. Частая ошибка: пропуск -iss- во множественном числе, как в 'nous finons'; правильно \"nous finissons\". Другие образцы: \"choisir\" даёт \"elle choisit\", а \"attendre\" даёт \"tu attends\". Примеры: \"je finis\", \"nous finissons\", \"je vends\"."
  },
  "pres-irreguliers": {
   "t": "Частые неправильные глаголы",
-  "x": "Выучите \"aller\" (\"je vais, nous allons\"), \"faire\" (\"je fais, vous faites\"), \"prendre\" (\"je prends, ils prennent\") и \"venir\" (\"je viens, ils viennent\"). Осторожно: \"vous faites\" и \"ils font\" выбиваются из правила. Примеры: \"je vais\", \"nous faisons\", \"ils prennent\", \"vous venez\"."
+  "x": "Выучите \"aller\" (\"je vais, nous allons\"), \"faire\" (\"je fais, vous faites\"), \"prendre\" (\"je prends, ils prennent\") и \"venir\" (\"je viens, ils viennent\"). Следите за \"vous faites\" и \"ils font\": они выбиваются из схемы. Частая ошибка: выравнивание, как в 'vous faisez' или 'ils faisent'; говорите \"vous faites\" и \"ils font\". У \"aller\" также \"ils vont\", а не 'ils allent'. Эти четыре глагола очень частотны, поэтому учите их целиком. Примеры: \"je vais\", \"nous faisons\", \"ils prennent\", \"vous venez\"."
  },
  "tu-vous": {
   "t": "Tu или vous?",
-  "x": "\"tu\" говорите друзьям, родным, детям и ровесникам. \"vous\" говорите незнакомым, старшим, в магазине и на работе, а также всегда, когда обращаетесь к нескольким людям. Сомневаетесь, начинайте с \"vous\". Примеры: \"tu viens\", \"vous venez\"."
+  "x": "\"tu\" употребляйте с друзьями, семьёй, детьми и ровесниками. \"vous\" с незнакомыми, старшими, в магазинах, на работе и всегда при обращении к нескольким людям. Сомневаетесь, начните с \"vous\"; собеседник сам предложит \"tu\". Глагол должен соответствовать: \"vous\" берёт форму на \"-ez\" даже к одному человеку. Частая ошибка: 'vous viens' или 'tu venez'. Говорите \"tu viens\" и \"vous venez\". Вежливая просьба: \"Vous avez l'heure, s'il vous plaît ?\" Примеры: \"tu viens\", \"vous venez\"."
  },
  "on-nous": {
   "t": "On = мы",
-  "x": "В повседневной речи \"on\" заменяет \"nous\", но глагол остаётся в 3-м лице ед. числа: \"on va au cinéma\". \"On\" также значит «люди вообще»: \"en France, on mange du pain\". Примеры: \"on va\", \"on mange\"."
+  "x": "В повседневном французском \"on\" заменяет \"nous\", но глагол остаётся в 3-м лице единственного числа: \"on va au cinéma\". \"On\" также значит 'люди вообще': \"en France, on mange du pain\". \"nous\" уместно в официальном письме и для акцента, \"on\" в речи. Частая ошибка: глагол во множественном числе после \"on\", как в 'on allons' или 'on vont'; правильно \"on va\" и \"on mange\". Ещё пример: \"on parle français ici\". Обратите внимание: \"on\" всегда единственного числа, даже если подразумевает нескольких людей. Примеры: \"on va\", \"on mange\"."
  },
  "neg-ne-pas": {
   "t": "Отрицание: ne … pas",
-  "x": "Ставьте \"ne\" перед глаголом, а \"pas\" после него: \"je ne parle pas\". Перед гласным \"ne\" превращается в \"n'\": \"il n'aime pas\". В разговорной речи \"ne\" часто опускают, но в письме он нужен. Примеры: \"je ne parle pas\", \"il n'aime pas\"."
+  "x": "Поставьте \"ne\" перед глаголом, а \"pas\" после него: \"je ne parle pas\". Перед гласным \"ne\" становится \"n'\": \"il n'aime pas\". В речи \"ne\" часто опускают, но в правильном письме оно нужно. Частая ошибка: \"pas\" не на месте, как в 'je ne pas parle'; пара охватывает спрягаемый глагол. Местоимение перед глаголом остаётся внутри пары: \"je ne le vois pas\". После отрицания \"un\", \"une\" и \"des\" обычно становятся \"de\": \"je n'ai pas de frère\". Примеры: \"je ne parle pas\", \"il n'aime pas\"."
  },
  "q-est-ce-que": {
   "t": "Вопросы «да/нет»",
-  "x": "Проще всего оставить порядок слов и повысить голос или поставить вопросительный знак: \"tu viens ?\". Формальнее: добавить \"est-ce que\" в начало: \"est-ce que tu viens ?\". Перед гласным получается \"est-ce qu'\": \"est-ce qu'elle vient ?\". Примеры: \"tu aimes le thé ?\", \"est-ce que vous avez\"."
+  "x": "Проще всего сохранить порядок слов и повысить голос или поставить вопросительный знак: \"tu viens ?\". Более формально: \"est-ce que\" в начале: \"est-ce que tu viens ?\". Перед гласным оно становится \"est-ce qu'\": \"est-ce qu'elle vient ?\". Официальное письмо использует инверсию: \"viens-tu ?\". Частая ошибка: 'est-ce que il vient'. Выполняйте элизию: \"est-ce qu'il vient ?\". Не сочетайте инверсию с \"est-ce que\". Примеры: \"tu aimes le thé ?\", \"est-ce que vous avez\" плюс существительное, как в \"est-ce que vous avez faim ?\""
  },
  "q-mots-interrogatifs": {
   "t": "Вопросительные слова",
-  "x": "\"où\" (где), \"quand\" (когда), \"comment\" (как), \"combien\" (сколько), \"pourquoi\" (почему), \"qui\" (кто). Они стоят в начале: \"où est la gare ?\". На \"pourquoi\" отвечают с помощью \"parce que\". Примеры: \"où\", \"quand\", \"combien\", \"pourquoi\"."
+  "x": "\"où\" (где), \"quand\" (когда), \"comment\" (как), \"combien\" (сколько), \"pourquoi\" (почему), \"qui\" (кто). Они стоят в начале: \"où est la gare ?\". Добавьте \"est-ce que\" для полного вопроса: \"quand est-ce que tu pars ?\". На \"pourquoi\" отвечают \"parce que\", которое перед гласным становится \"parce qu'\". Частая ошибка: писать \"ou\" (или) вместо \"où\" (где); акцент важен. Также не отвечайте на 'pourquoi' с 'pour que'. Примеры: \"où\", \"quand\", \"combien\", \"pourquoi\"."
  },
  "q-quel": {
   "t": "Quel: какой",
-  "x": "\"quel\" согласуется с существительным: \"quel\" (м. ед.), \"quelle\" (ж. ед.), \"quels\" (м. мн.), \"quelles\" (ж. мн.). Может стоять и после существительного, с глаголом «быть»: \"être\", \"quel est ton nom ?\". Примеры: \"quelle heure\", \"quels films\"."
+  "x": "\"quel\" согласуется с существительным: \"quel\" (м. р. ед.), \"quelle\" (ж. р. ед.), \"quels\" (м. р. мн.), \"quelles\" (ж. р. мн.). Оно может стоять после существительного при \"être\": \"quel est ton nom ?\" Перед существительным \"quel\" значит 'какой'; для простого 'что' при глаголе используйте \"qu'est-ce que\". Частая ошибка: нет согласования, как в 'quel heure'. Говорите \"quelle heure est-il ?\" и \"quelles chaussures\". Конечное -s в \"quels\" и \"quelles\" не произносится, поэтому род и число слышны по существительному. Примеры: \"quelle heure\", \"quels films\"."
  },
  "futur-proche": {
   "t": "Ближайшее будущее: aller + инфинитив",
-  "x": "Спрягайте \"aller\" в настоящем времени и добавьте инфинитив: \"je vais travailler\", \"nous allons manger\". Отрицание: \"je ne vais pas partir\". Это обычный способ говорить о планах в речи. Примеры: \"je vais manger\", \"elle va partir\"."
+  "x": "Проспрягайте \"aller\" в настоящем времени и добавьте инфинитив: \"je vais travailler\", \"nous allons manger\". Отрицание: \"je ne vais pas partir\". В речи это обычный способ говорить о планах; простое будущее (\"je partirai\") звучит официальнее или отстранённее. Частая ошибка: спрягать второй глагол, как в 'je vais mangeons' или 'nous allons mangeons'. Меняется только \"aller\"; второй глагол остаётся инфинитивом: \"elle ne va pas partir\". Примеры: \"je vais manger\", \"elle va partir\"."
  },
  "pres-pronominaux": {
   "t": "Возвратные глаголы",
-  "x": "У этих глаголов есть местоимение, согласованное с подлежащим: \"je me\", \"tu te\", \"il se\", \"nous nous\", \"vous vous\", \"ils se\". Примеры: \"se lever\", \"se coucher\", \"s'habiller\". Отрицание: \"je ne me lève pas\". Примеры: \"je me lève\", \"elle se couche\"."
+  "x": "У этих глаголов есть местоимение, согласованное с подлежащим: \"je me\", \"tu te\", \"il se\", \"nous nous\", \"vous vous\", \"ils se\". Примеры: \"se lever\", \"se coucher\", \"s'habiller\". Отрицание: \"je ne me lève pas\". Перед гласным местоимение элидируется: \"je m'habille\", \"tu t'habilles\". Частая ошибка: пропуск местоимения, как в 'je lève à sept heures'. Это значит 'я поднимаю'; говорите \"je me lève\". Сравните \"je lève la main\" и \"je me lève\". Примеры: \"je me lève\", \"elle se couche\"."
  },
  "imperatif-present": {
   "t": "Повелительное наклонение",
-  "x": "Берите формы настоящего времени для \"tu\", \"nous\", \"vous\" без местоимения: \"tu parles\" даёт \"parle !\", \"nous parlons\" даёт \"parlons !\", \"vous parlez\" даёт \"parlez !\". У глаголов на \"-er\" в форме \"tu\" пропадает конечное -s. Неправильные: \"sois, soyons, soyez\", \"aie, ayons, ayez\". Примеры: \"parle !\", \"parlons !\", \"parlez !\"."
+  "x": "Используйте формы настоящего времени для \"tu\", \"nous\", \"vous\" без местоимения: \"tu parles\" даёт \"parle !\", \"nous parlons\" даёт \"parlons !\", \"vous parlez\" даёт \"parlez !\". У глаголов на \"-er\" в форме \"tu\" отпадает конечное -s. Исключения: \"sois, soyons, soyez\", \"aie, ayons, ayez\". Частая ошибка: сохранить -s, как в 'parles !'; говорите \"parle !\". Отрицание: \"ne parle pas !\". Форма \"tu\" для друга, \"vous\" для вежливости или группы, \"nous\" для 'давайте': \"mangeons !\". Также \"aller\" даёт \"va !\", а не 'vas !'. Примеры: \"parle !\", \"parlons !\", \"parlez !\"."
  },
  "modaux-pouvoir-vouloir": {
   "t": "vouloir, pouvoir, devoir",
-  "x": "После этих трёх глаголов идёт инфинитив: \"je veux manger\", \"tu peux venir\", \"nous devons partir\". Они неправильные: \"je veux, nous voulons\", \"je peux, nous pouvons\", \"je dois, nous devons\". Примеры: \"je veux partir\", \"tu peux\", \"nous devons\"."
+  "x": "После этих трёх глаголов стоит инфинитив: \"je veux manger\", \"tu peux venir\", \"nous devons partir\". Они неправильные: \"je veux, nous voulons\", \"je peux, nous pouvons\", \"je dois, nous devons\". \"vouloir\" выражает желание, \"pouvoir\" возможность или разрешение, \"devoir\" долженствование. Частая ошибка: добавлять 'de' или 'à' перед инфинитивом; говорите \"je veux partir\". Отрицание охватывает модальный глагол: \"je ne peux pas venir\". Примеры: \"je veux partir\", \"tu peux\", \"nous devons\"."
  },
  "prep-lieu": {
   "t": "Где находится?",
-  "x": "Частые слова места: \"dans\" (в), \"sur\" (на), \"sous\" (под), \"devant\" (перед), \"derrière\" (за), \"entre\" (между), \"à côté de\" (рядом с), \"près de\" (около). После \"de\" помните о слитных формах: \"à côté du parc\". Примеры: \"sur la table\", \"sous la table\", \"entre la poste et la banque\"."
+  "x": "Частые слова места: \"dans\" (в), \"sur\" (на), \"sous\" (под), \"devant\" (перед), \"derrière\" (за), \"entre\" (между), \"à côté de\" (рядом с), \"près de\" (около). После \"de\" помните о слиянии: \"à côté du parc\". Частая ошибка: 'à côté de le parc' или 'près de les gares'. Сливайте \"de le\" в \"du\" и \"de les\" в \"des\": \"près des gares\". \"dans\" используйте для того, что внутри ёмкости, \"sur\" для поверхности. Примеры: \"sur la table\", \"sous la table\", \"entre la poste et la banque\"."
  },
  "prep-a-chez-de": {
   "t": "à, chez, de",
-  "x": "\"à\" употребляется с городами и местами: \"je vais à Lyon\". \"chez\" с людьми, их магазином или домом: \"chez le dentiste\", \"chez moi\". \"de\" показывает, откуда вы: \"je viens de Lyon\". Примеры: \"chez Marie\", \"à Lyon\", \"de la gare\"."
+  "x": "\"à\" употребляется с городами и местами: \"je vais à Lyon\". \"chez\" с людьми, их магазином или домом: \"chez le dentiste\", \"chez moi\". \"de\" указывает, откуда вы: \"je viens de Lyon\". \"à\" для места, \"chez\" для человека: \"chez Marie\" значит 'у Марии'. Частая ошибка: \"à\" перед человеком; говорите \"chez le dentiste\", а не 'à le dentiste'. Помните: \"à le\" становится \"au\", а \"de le\" становится \"du\". Примеры: \"chez Marie\", \"à Lyon\", \"de la gare\"."
  },
  "nombres": {
   "t": "Числительные",
-  "x": "Особые формы: \"soixante-dix\" (70), \"quatre-vingts\" (80, с -s), \"quatre-vingt-dix\" (90). \"et\" появляется в 21, 31, 41, 51, 61 и 71, но не в 81 и 91. Дефисы соединяют десятки и единицы. Примеры: \"vingt et un\", \"soixante-dix\", \"quatre-vingts\"."
+  "x": "Особые формы: \"soixante-dix\" (70), \"quatre-vingts\" (80, с -s), \"quatre-vingt-dix\" (90). \"et\" есть в 21, 31, 41, 51, 61 и 71, но не в 81 и 91. Дефисы соединяют десятки и единицы. \"quatre-vingts\" теряет -s, если дальше идёт число: \"quatre-vingt-trois\". Учащиеся часто добавляют \"et\" к 81; говорите \"quatre-vingt-un\". В Бельгии и Швейцарии 'septante' и 'nonante', но во Франции используйте 70 и 90 как показано. Примеры: \"vingt et un\", \"soixante-dix\", \"quatre-vingts\"."
  },
  "heure-date": {
   "t": "Время и даты",
-  "x": "Говорите \"il est\" + час: \"il est trois heures et quart\". \"midi\" и \"minuit\" берут \"et demi\", остальные часы \"et demie\". Даты: \"le 5 mai\", только первое число порядковое: \"le premier mai\". Для времени нужен \"à\": \"à neuf heures\". Примеры: \"huit heures et demie\", \"le cinq mai\"."
+  "x": "Время: \"il est\" + час: \"il est trois heures et quart\". \"midi\" и \"minuit\" берут \"et demi\", остальные часы \"et demie\". Даты: \"le 5 mai\", порядковое только первое число: \"le premier mai\". Время действия вводится \"à\": \"à neuf heures\". \"il est\" сообщает время, \"à\" говорит, когда что-то происходит: \"le film commence à huit heures\". Частая ошибка: 'huit heures et demi'; слово 'heures' женского рода, поэтому пишите \"et demie\". Говорите \"le cinq mai\", а не 'le cinquième mai'. Примеры: \"huit heures et demie\", \"le cinq mai\"."
  },
  "c-est-ce-sont": {
   "t": "C'est, ce sont",
-  "x": "\"c'est\" + существительное в ед. числе и \"ce sont\" + существительное во мн. числе: так представляют и определяют предмет: \"c'est un livre\", \"ce sont des livres\". В речи \"c'est\" часто употребляют и с множественным числом. Вопрос: \"qu'est-ce que c'est ?\". Примеры: \"c'est mon frère\", \"ce sont mes amis\"."
+  "x": "\"c'est\" + существительное в единственном числе и \"ce sont\" + существительное во множественном числе служат для представления и определения: \"c'est un livre\", \"ce sont des livres\". В речи \"c'est\" часто употребляют и с множественным числом. Вопрос: \"qu'est-ce que c'est ?\" \"c'est\" ставьте перед существительным с артиклем, а \"il est\" перед профессией без артикля: \"il est médecin\". Частая ошибка: 'c'est médecin'; говорите \"c'est un médecin\" или \"il est médecin\". \"ce sont\" уместно в аккуратной письменной речи. Примеры: \"c'est mon frère\", \"ce sont mes amis\"."
  },
  "gouts-aimer": {
   "t": "Что нравится, что нет",
-  "x": "После \"aimer\", \"adorer\", \"détester\" и \"préférer\" ставится определённый артикль, а не партитивный: \"j'aime le café\", \"elle adore les chats\". Добавьте \"beaucoup\": \"j'aime beaucoup la musique\". Примеры: \"j'aime le chocolat\", \"je déteste les épinards\"."
+  "x": "После \"aimer\", \"adorer\", \"détester\" и \"préférer\" ставьте определённый артикль, а не партитивный: \"j'aime le café\", \"elle adore les chats\". Добавьте \"beaucoup\": \"j'aime beaucoup la musique\". Артикль выражает общий вкус, 'кофе вообще'. Партитив нужен для количества, которое вы едите или пьёте сейчас: \"je bois du café\". Частая ошибка: копировать английский и говорить 'j'aime du café'; нужно \"le café\". Также \"beaucoup\" стоит после глагола, никогда перед ним. Примеры: \"j'aime le chocolat\", \"je déteste les épinards\"."
  },
  "adv-intensite": {
   "t": "Насколько?",
-  "x": "\"très\" стоит перед прилагательными и наречиями: \"très bien\". \"beaucoup\" стоит после глаголов: \"il travaille beaucoup\". Перед существительным нужно \"beaucoup de\": \"beaucoup de fruits\". \"un peu\" и \"trop\" ведут себя как \"beaucoup\". Примеры: \"très grand\", \"il mange beaucoup\", \"un peu\"."
+  "x": "\"très\" стоит перед прилагательными и наречиями: \"très bien\". \"beaucoup\" после глаголов: \"il travaille beaucoup\". Перед существительным используйте \"beaucoup de\": \"beaucoup de fruits\". \"un peu\" и \"trop\" работают как \"beaucoup\". Частая ошибка: \"très\" с глаголом: говорите \"il mange beaucoup\", а не 'il mange très'. \"beaucoup\" перед прилагательным тоже нельзя; используйте \"très grand\". С существительными добавляйте \"de\": \"un peu de lait\", \"trop de bruit\". Примеры: \"très grand\", \"il mange beaucoup\", \"un peu\"."
  },
  "avoir-expressions": {
   "t": "Выражения с avoir",
-  "x": "Для возраста и многих ощущений французы используют \"avoir\", а не \"être\": \"j'ai vingt ans\", \"j'ai faim\", \"j'ai soif\", \"j'ai chaud\", \"j'ai froid\", \"j'ai peur\", \"j'ai sommeil\". Добавьте \"très\": \"j'ai très faim\". Примеры: \"j'ai faim\", \"elle a vingt ans\", \"il a froid\"."
+  "x": "Французский использует \"avoir\", а не \"être\", для возраста и многих телесных ощущений: \"j'ai vingt ans\", \"j'ai faim\", \"j'ai soif\", \"j'ai chaud\", \"j'ai froid\", \"j'ai peur\", \"j'ai sommeil\". Добавьте \"très\": \"j'ai très faim\". \"être\" подходит для других состояний, как в \"je suis fatigué\", но для этих устойчивых выражений нужен \"avoir\". Частая ошибка: дословный перевод 'я голоден' с \"être\"; говорите \"j'ai faim\". Называя возраст, не опускайте \"ans\": \"elle a vingt ans\". Примеры: \"j'ai faim\", \"elle a vingt ans\", \"il a froid\"."
  },
  "clause-et-mais-parce-que": {
   "t": "Соединительные слова",
-  "x": "\"et\" добавляет, \"ou\" даёт выбор, \"mais\" противопоставляет, \"parce que\" объясняет причину. Перед гласным \"parce que\" превращается в \"parce qu'\": \"parce qu'il pleut\". \"donc\" даёт следствие. Примеры: \"et\", \"mais\", \"parce que\"."
+  "x": "\"et\" добавляет, \"ou\" даёт выбор, \"mais\" противопоставляет, \"parce que\" называет причину. Перед гласным \"parce que\" становится \"parce qu'\": \"parce qu'il pleut\". \"donc\" даёт следствие. \"parce que\" отвечает на \"pourquoi\", \"donc\" передаёт результат: \"il pleut, donc je reste ici\". Частая ошибка: сохранять \"que\" перед гласным; пишите \"parce qu'elle est fatiguée\", с апострофом и без пробела. Не путайте \"ou\" ('или') и \"où\" ('где'). Примеры: \"et\", \"mais\", \"parce que\"."
  },
  "pc-avoir": {
   "t": "Passé composé с avoir",
-  "x": "Большинство глаголов образуют прошедшее время с \"avoir\" в настоящем + причастие: \"j'ai mangé\", \"tu as fini\", \"il a vendu\". Причастия: \"-er\" даёт \"-é\", \"-ir\" даёт \"-i\", \"-re\" даёт \"-u\". Примеры: \"j'ai mangé\", \"nous avons fini\"."
+  "x": "Большинство глаголов образуют прошедшее время с \"avoir\" в настоящем + причастие прошедшего времени: \"j'ai mangé\", \"tu as fini\", \"il a vendu\". Причастия: \"-er\" даёт \"-é\", \"-ir\" даёт \"-i\", \"-re\" даёт \"-u\". Passé composé передаёт завершённые действия; imparfait для привычек и фона. Частая ошибка: пропустить вспомогательный глагол или использовать инфинитив; говорите \"j'ai mangé\", а не 'j'ai manger'. С \"avoir\" причастие не согласуется с подлежащим: \"elle a vendu sa voiture\". Примеры: \"j'ai mangé\", \"nous avons fini\"."
  },
  "pc-etre": {
   "t": "Passé composé с être",
-  "x": "Около пятнадцати глаголов берут \"être\": \"aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner, passer\" и все возвратные глаголы. Запомнить помогает список \"DR MRS VANDERTRAMP\". Примеры: \"je suis allé\", \"elle est partie\"."
+  "x": "Около пятнадцати глаголов используют \"être\": \"aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner, passer\" и все возвратные глаголы. Мнемоника называется \"DR MRS VANDERTRAMP\". Большинство остальных глаголов берут \"avoir\", поэтому выучите этот список блоком. Частая ошибка: 'j'ai allé'; говорите \"je suis allé\". Некоторые из этих глаголов берут \"avoir\" при прямом дополнении: \"j'ai sorti le chien\". Примеры: \"je suis allé\", \"elle est partie\"."
  },
  "pc-accord-etre": {
   "t": "Согласование причастия с être",
-  "x": "С \"être\" причастие согласуется с подлежащим: для жен. рода добавьте \"-e\", для мн. числа \"-s\": \"il est parti\", \"elle est partie\", \"ils sont partis\", \"elles sont parties\". Примеры: \"elle est partie\", \"ils sont venus\", \"elles sont allées\"."
+  "x": "С \"être\" причастие согласуется с подлежащим: для женского рода добавьте \"-e\", для множественного \"-s\". \"il est parti\", \"elle est partie\", \"ils sont partis\", \"elles sont parties\". С \"avoir\" нет согласования с подлежащим: \"elle a mangé\". Частая ошибка: забыть -e, когда подлежащее женщина; пишите \"elle est partie\", а не 'elle est parti'. Смешанная группа берёт мужской род мн. числа: \"Marie et Paul sont partis\". Примеры: \"elle est partie\", \"ils sont venus\", \"elles sont allées\"."
  },
  "pc-pronominaux": {
   "t": "Возвратные глаголы в прошедшем",
-  "x": "Возвратные глаголы берут \"être\", а местоимение стоит перед ним: \"je me suis levé\", \"elle s'est couchée\", \"ils se sont promenés\". Причастие обычно согласуется с подлежащим. Примеры: \"je me suis levé\", \"elle s'est couchée\"."
+  "x": "Возвратные глаголы берут \"être\", местоимение стоит перед ним: \"je me suis levé\", \"elle s'est couchée\", \"ils se sont promenés\". Причастие обычно согласуется с подлежащим, так как местоимение является прямым дополнением. Согласования нет, когда далее следует прямое дополнение: \"elle s'est lavé les mains\". Частая ошибка: использовать \"avoir\"; говорите \"je me suis levé\", а не 'j'ai me levé'. В отрицании \"ne\" и \"pas\" охватывают местоимение и вспомогательный глагол: \"elle ne s'est pas couchée\". Примеры: \"je me suis levé\", \"elle s'est couchée\"."
  },
  "pc-negation": {
   "t": "Отрицание в прошедшем",
-  "x": "\"ne … pas\" ставится вокруг вспомогательного глагола, а не причастия: \"je n'ai pas mangé\", \"elle n'est pas venue\". То же с \"jamais\", \"plus\", \"rien\": \"il n'a rien dit\". Примеры: \"je n'ai pas mangé\", \"il n'est jamais venu\"."
+  "x": "Поставьте \"ne … pas\" вокруг вспомогательного глагола, а не причастия: \"je n'ai pas mangé\", \"elle n'est pas venue\". Так же с \"jamais\", \"plus\", \"rien\": \"il n'a rien dit\". Итак, \"ne\" перед вспомогательным глаголом, \"pas\" сразу после него, причастие последним. Частая ошибка: ставить \"pas\" после причастия; говорите \"je n'ai pas fini\". Только \"personne\" идёт после причастия: \"je n'ai vu personne\". Примеры: \"je n'ai pas mangé\", \"il n'est jamais venu\"."
  },
  "pc-participes-irreguliers": {
   "t": "Неправильные причастия",
-  "x": "Обязательные формы: \"avoir\" даёт \"eu\", \"être\" даёт \"été\", \"faire\" даёт \"fait\", \"prendre\" даёт \"pris\", \"voir\" даёт \"vu\", \"dire\" даёт \"dit\", \"écrire\" даёт \"écrit\", \"mettre\" даёт \"mis\", \"pouvoir\" даёт \"pu\", \"vouloir\" даёт \"voulu\". Примеры: \"j'ai eu\", \"j'ai été\", \"il a fait\", \"elle a pris\"."
+  "x": "Обязательные формы: \"avoir\" даёт \"eu\", \"être\" даёт \"été\", \"faire\" даёт \"fait\", \"prendre\" даёт \"pris\", \"voir\" даёт \"vu\", \"dire\" даёт \"dit\", \"écrire\" даёт \"écrit\", \"mettre\" даёт \"mis\", \"pouvoir\" даёт \"pu\", \"vouloir\" даёт \"voulu\". Их нужно знать наизусть; в passé composé они берут \"avoir\". Частая ошибка: правильное окончание, как 'j'ai prendu'; говорите \"j'ai pris\". Примеры: \"j'ai eu\", \"j'ai été\", \"il a fait\", \"elle a pris\"."
  },
  "imparfait-formation": {
   "t": "Imparfait: образование",
-  "x": "Возьмите форму \"nous\" настоящего времени, отбросьте \"-ons\", добавьте \"-ais, -ais, -ait, -ions, -iez, -aient\": \"nous parlons\" даёт \"je parlais\". Неправилен только \"être\": \"j'étais, nous étions\". Примеры: \"je jouais\", \"nous allions\", \"il était\"."
+  "x": "Возьмите форму \"nous\" настоящего времени, отбросьте \"-ons\", добавьте \"-ais, -ais, -ait, -ions, -iez, -aient\": \"nous parlons\" даёт \"je parlais\". Неправильный только \"être\": \"j'étais, nous étions\". Imparfait употребляется для привычек, описаний и фона в прошлом, а passé composé для завершённого события. Частая ошибка: строить основу от \"je\", а не от \"nous\"; для \"manger\" пишите \"je mangeais\", сохраняя e перед -a. Примеры: \"je jouais\", \"nous allions\", \"il était\"."
  },
  "imparfait-usage": {
   "t": "Imparfait: когда использовать",
-  "x": "\"imparfait\" нужен для фона рассказа: погода, чувства, описания и повторяющиеся привычки. \"Il faisait beau\", \"j'étais fatigué\", \"chaque été, nous allions à la mer\". Примеры: \"il faisait beau\", \"je jouais\", \"nous habitions\"."
+  "x": "Используйте \"imparfait\" для фона рассказа: погода, чувства, описания и повторяющиеся привычки. Формула: форма nous настоящего времени без -ons плюс -ais, -ais, -ait, -ions, -iez, -aient. \"Il faisait beau\", \"j'étais fatigué\", \"chaque été, nous allions à la mer\". У него нет чёткого начала и конца, в отличие от единичного завершённого события, которое требует passé composé. Частая ошибка: настоящее время для прошлой привычки, как в \"chaque été, nous allons à la mer\" внутри рассказа. Исправление: \"chaque été, nous allions à la mer\". Примеры: \"il faisait beau\", \"je jouais\", \"nous habitions\"."
  },
  "impf-vs-pc": {
   "t": "Imparfait или passé composé?",
-  "x": "\"Imparfait\": что происходило, обстановка. \"Passé composé\": что случилось, одно событие, двигающее рассказ. \"Je lisais quand le téléphone a sonné\": чтение шло, звонок его прервал. Примеры: \"je dormais\", \"le téléphone a sonné\"."
+  "x": "\"Imparfait\": что происходило, обстановка. \"Passé composé\": что случилось, одно событие, движущее сюжет. \"Je lisais quand le téléphone a sonné\": чтение шло, звонок его прервал. Схема: imparfait для длительного действия, passé composé для короткого действия, которое вклинивается. Частая ошибка: оба глагола в одном времени, как в \"je lisais quand le téléphone sonnait\". Исправление: \"je lisais quand le téléphone a sonné\". Чёткий предел во времени, например 'вчера' или 'три раза', тоже указывает на passé composé. Примеры: \"je dormais\", \"le téléphone a sonné\"."
  },
  "futur-simple": {
   "t": "Futur simple",
-  "x": "Возьмите инфинитив (у глаголов на \"-re\" отбросьте конечное -e) и добавьте \"-ai, -as, -a, -ons, -ez, -ont\": \"parler\" даёт \"je parlerai\", \"prendre\" даёт \"je prendrai\". Примеры: \"je parlerai\", \"nous prendrons\", \"ils finiront\"."
+  "x": "Возьмите инфинитив (у глаголов на \"-re\" отбросьте конечное -e) и добавьте \"-ai, -as, -a, -ons, -ez, -ont\": \"parler\" даёт \"je parlerai\", \"prendre\" даёт \"je prendrai\". Используется для планов и предсказаний; для очень близкого, верного события обычная замена \"aller\" плюс инфинитив: \"je vais partir\". Частая ошибка: сохранить -e у глаголов на -re, как в \"je prendrerai\". Исправление: \"je prendrai\". Ещё ошибка: забыть r перед окончанием у глаголов на -er. Говорите \"nous parlerons\", а не \"nous parlons\" для завтра. Примеры: \"je parlerai\", \"nous prendrons\", \"ils finiront\"."
  },
  "futur-irreguliers": {
   "t": "Неправильные основы будущего",
-  "x": "Окончания те же, но основа меняется: \"aller\" даёт \"ir-\", \"être\" даёт \"ser-\", \"avoir\" даёт \"aur-\", \"faire\" даёт \"fer-\", \"venir\" даёт \"viendr-\", \"pouvoir\" даёт \"pourr-\", \"voir\" даёт \"verr-\", \"vouloir\" даёт \"voudr-\". Примеры: \"j'irai\", \"il fera\", \"ils viendront\"."
+  "x": "Окончания те же (-ai, -as, -a, -ons, -ez, -ont), но меняется основа: \"aller\" даёт \"ir-\", \"être\" даёт \"ser-\", \"avoir\" даёт \"aur-\", \"faire\" даёт \"fer-\", \"venir\" даёт \"viendr-\", \"pouvoir\" даёт \"pourr-\", \"voir\" даёт \"verr-\", \"vouloir\" даёт \"voudr-\". Каждая неправильная основа оканчивается на -r, поэтому будущее легко услышать. Частая ошибка: строить будущее от инфинитива, как в \"je faire\" или \"j'allerai\". Исправление: \"je ferai\" и \"j'irai\". Примеры: \"j'irai\", \"il fera\", \"ils viendront\"."
  },
  "conditionnel-politesse": {
   "t": "Вежливое условное наклонение",
-  "x": "\"conditionnel\" смягчает просьбы: \"je voudrais\" (я бы хотел), \"pourriez-vous\" (не могли бы вы), \"j'aimerais\" (мне бы очень хотелось). Образование: основа futur + окончания imparfait \"-ais, -ais, -ait, -ions, -iez, -aient\". Примеры: \"je voudrais\", \"pourriez-vous\", \"nous aimerions\"."
+  "x": "\"conditionnel\" смягчает просьбы: \"je voudrais\" (я хотел бы), \"pourriez-vous\" (не могли бы вы), \"j'aimerais\" (мне бы очень хотелось). Образование: основа futur + окончания imparfait \"-ais, -ais, -ait, -ions, -iez, -aient\". Сравните \"je veux un café\", что звучит резко, и вежливое \"je voudrais un café\". Частая ошибка: окончания будущего, как в \"je voudrai\". Исправление: \"je voudrais\", с окончанием imparfait -ais. Не путайте и звучание: \"je parlerai\" (будущее) и \"je parlerais\" (условное). Примеры: \"je voudrais\", \"pourriez-vous\", \"nous aimerions\"."
  },
  "cod-pronoms": {
   "t": "Прямое дополнение: местоимения",
-  "x": "\"le\", \"la\", \"l'\" и \"les\" заменяют существительное без предлога и стоят перед глаголом: \"je vois Paul\" → \"je le vois\". Отрицание: \"je ne le vois pas\". Примеры: \"je le vois\", \"elle la prend\", \"tu les aimes\"."
+  "x": "\"le\", \"la\", \"l'\" и \"les\" заменяют существительное без предлога и стоят перед глаголом: \"je vois Paul\" даёт \"je le vois\". Отрицание: \"je ne le vois pas\". Выбирайте по роду и числу: le для мужского, la для женского, l' перед гласным, les для множественного. Используйте их с глаголами без предлога (voir, prendre, aimer). Частая ошибка: ставить местоимение после глагола, как в \"je vois le\". Исправление: \"je le vois\". Примеры: \"je le vois\", \"elle la prend\", \"tu les aimes\"."
  },
  "coi-pronoms": {
   "t": "Косвенное дополнение: местоимения",
-  "x": "Для людей после \"à\" используйте \"lui\" (ему или ей) и \"leur\" (им): \"je parle à Marie\" → \"je lui parle\", \"je téléphone à mes parents\" → \"je leur téléphone\". \"leur\" здесь никогда не берёт -s. Примеры: \"je lui parle\", \"elle leur écrit\"."
+  "x": "Для людей после \"à\" используйте \"lui\" (ему или ей) и \"leur\" (им): \"je parle à Marie\" даёт \"je lui parle\", \"je téléphone à mes parents\" даёт \"je leur téléphone\". \"leur\" здесь никогда не берёт -s. Lui и leur только с глаголами с à (parler à, écrire à, donner à); прямые le, la, les для глаголов без à. Частая ошибка: \"je leurs écris\". Исправление: \"je leur écris\". Другая ошибка: \"je la parle\" о человеке. Исправление: \"je lui parle\". Примеры: \"je lui parle\", \"elle leur écrit\"."
  },
  "pronoms-me-te-nous-vous": {
   "t": "me, te, nous, vous",
-  "x": "Эти четыре местоимения подходят и для прямого, и для косвенного дополнения: \"il me voit\", \"il me parle\". Перед гласным \"me\" и \"te\" превращаются в \"m'\" и \"t'\": \"je t'aime\", \"il m'écoute\". Примеры: \"il me voit\", \"elle nous parle\"."
+  "x": "Эти четыре местоимения служат и прямым, и косвенным дополнением: \"il me voit\", \"il me parle\". В отличие от le, la, lui и leur они не зависят от конструкции глагола, поэтому выбирается только лицо: me, te, nous, vous. Перед гласным \"me\" и \"te\" становятся \"m'\" и \"t'\": \"je t'aime\", \"il m'écoute\". Частая ошибка: пропуск элизии, как в \"je te aime\". Исправление: \"je t'aime\". Другая ошибка: местоимение после глагола: \"il voit me\". Исправление: \"il me voit\". Примеры: \"il me voit\", \"elle nous parle\"."
  },
  "y-pronom": {
   "t": "Местоимение y",
-  "x": "\"y\" заменяет \"à\" + предмет или место: \"je vais à Rome\" → \"j'y vais\". Оно стоит перед глаголом: \"nous y allons\", \"je n'y vais pas\". Также \"j'y pense\". Примеры: \"j'y vais\", \"nous y allons\"."
+  "x": "\"y\" заменяет \"à\" + предмет или место: \"je vais à Rome\" даёт \"j'y vais\". Оно стоит перед глаголом: \"nous y allons\", \"je n'y vais pas\". Также \"j'y pense\". y только для предметов и мест. Для человека после à используйте lui или leur: \"je pense à Paul\" даёт \"je pense à lui\". Частая ошибка: повторять место, как в \"je vais à Rome et j'aime aller à Rome\". Исправление: \"j'y vais\". Другая ошибка: нет элизии: \"je y vais\" должно быть \"j'y vais\". Примеры: \"j'y vais\", \"nous y allons\"."
  },
  "en-pronom": {
   "t": "Местоимение en",
-  "x": "\"en\" заменяет \"du, de la, des\" + существительное или \"de\" + существительное. Количество сохраняется: \"j'ai deux frères\" → \"j'en ai deux\". Отрицание: \"je n'en veux pas\". Примеры: \"j'en veux\", \"nous en avons deux\"."
+  "x": "\"en\" заменяет \"du, de la, des\" + существительное или \"de\" + существительное. Сохраняйте число: \"j'ai deux frères\" даёт \"j'en ai deux\". Отрицание: \"je n'en veux pas\", с элизией. en для количеств, партитивных величин и предметов после de (parler de, avoir besoin de). Сравните с y, который заменяет à + предмет. Частая ошибка: опустить число, как в \"j'ai deux frères\", сокращённом до \"j'en ai\". Исправление: \"j'en ai deux\". Примеры: \"j'en veux\", \"nous en avons deux\"."
  },
  "pronoms-toniques": {
   "t": "Ударные местоимения",
-  "x": "Используйте \"moi, toi, lui, elle, nous, vous, eux, elles\" после предлогов (\"avec moi\", \"chez eux\"), для выделения (\"moi, je\") и отдельно (\"Qui est là ? Moi !\"). Также после \"c'est\": \"c'est lui\". Примеры: \"avec moi\", \"chez lui\", \"eux\"."
+  "x": "Используйте \"moi, toi, lui, elle, nous, vous, eux, elles\" после предлогов (\"avec moi\", \"chez eux\"), для выделения (\"moi, je\") и отдельно (\"Qui est là ? Moi !\"). Также после \"c'est\": \"c'est lui\". Не ставьте их вместо подлежащего перед глаголом. Частая ошибка: \"avec je\" или \"c'est il\". Исправление: \"avec moi\" и \"c'est lui\". Ударная форма только для людей; для вещей используйте y или en. \"eux\" мужского рода во множественном числе, \"elles\" женского. Примеры: \"avec moi\", \"chez lui\", \"eux\"."
  },
  "comparatifs": {
   "t": "Сравнение: plus … que",
-  "x": "Используйте \"plus … que\" (больше), \"moins … que\" (меньше) и \"aussi … que\" (так же … как) вокруг прилагательного или наречия: \"elle est plus rapide que lui\". Для существительных: \"plus de … que\". Примеры: \"plus grand que\", \"moins cher que\", \"aussi rapide que\"."
+  "x": "Используйте \"plus … que\" (больше), \"moins … que\" (меньше) и \"aussi … que\" (так же … как) вокруг прилагательного или наречия: \"elle est plus rapide que lui\". С существительными \"plus de … que\". Прилагательное согласуется с первым подлежащим, а не с тем, с чем сравнивают. Частая ошибка: \"comme\" или \"de\" после сравнительной степени, как в \"plus grand de lui\". Исправление: \"plus grand que lui\". Другая ошибка: \"aussi que\" без прилагательного между ними. Говорите \"aussi rapide que\". Примеры: \"plus grand que\", \"moins cher que\", \"aussi rapide que\"."
  },
  "superlatifs": {
   "t": "Превосходная степень",
-  "x": "Поставьте определённый артикль перед \"plus\" или \"moins\": \"le plus grand\", \"la plus belle\", \"les moins chers\". «Из» передаётся через \"de\": \"le plus grand de la classe\". Примеры: \"le plus grand\", \"la plus belle\", \"les moins chers\"."
+  "x": "Поставьте определённый артикль перед \"plus\" или \"moins\": \"le plus grand\", \"la plus belle\", \"les moins chers\". 'Из' передаётся через \"de\": \"le plus grand de la classe\". Артикль согласуется с существительным: le, la или les. Сравните сравнительную степень \"plus grand\", без артикля, которая требует que. Частая ошибка: dans после превосходной степени, как в \"le plus grand dans la classe\". Исправление: \"le plus grand de la classe\". Другая ошибка: забыть артикль: \"c'est plus beau\" значит 'красивее', а не 'самое красивое'. Примеры: \"le plus grand\", \"la plus belle\", \"les moins chers\"."
  },
  "meilleur-mieux": {
   "t": "meilleur или mieux?",
-  "x": "\"bon\" становится \"meilleur\" (прилагательное, согласуется): \"une meilleure idée\". \"bien\" становится \"mieux\" (наречие, не меняется): \"elle chante mieux\". Никогда не говорите \"plus bon\" или \"plus bien\". Примеры: \"meilleur\", \"mieux\", \"la meilleure idée\"."
+  "x": "\"bon\" даёт \"meilleur\" (прилагательное, согласуется): \"une meilleure idée\". \"bien\" даёт \"mieux\" (наречие, неизменяемо): \"elle chante mieux\". Никогда не говорите \"plus bon\" или \"plus bien\". Проверка: если можно заменить на bon или bien, выбирайте по части речи. Рядом существительное, значит прилагательное, то есть meilleur. Рядом глагол, значит наречие, то есть mieux. Частая ошибка: \"elle chante meilleur\". Исправление: \"elle chante mieux\". Примеры: \"meilleur\", \"mieux\", \"la meilleure idée\"."
  },
  "adverbes-ment": {
   "t": "Наречия на -ment",

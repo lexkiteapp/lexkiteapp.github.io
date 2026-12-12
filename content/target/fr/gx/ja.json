@@ -1,239 +1,239 @@
 {
  "etre-present": {
   "t": "Être:〜である",
-  "x": "\"être\"は「〜である」という意味です。\"je suis\"、\"tu es\"、\"il est\"、\"nous sommes\"、\"vous êtes\"、\"ils sont\"。身分・出身・職業・特徴を言うときに使います。フランス語でいちばんよく出る動詞なので、丸ごと覚えましょう。例:\"je suis\"、\"nous sommes\"、\"ils sont\"。"
+  "x": "\"être\" は '〜である' を意味します: \"je suis\", \"tu es\", \"il est\", \"nous sommes\", \"vous êtes\", \"ils sont\"。主語と名詞・形容詞を結び、身分・出身・職業・描写に使います: \"elle est médecin\"。年齢や空腹を表す \"avoir\" と混同しないでください。よくある間違い: 年齢に être を使い '私は二十歳である' と言うこと。フランス語では \"j'ai vingt ans\" と言います。最も頻出する動詞なので、活用は丸暗記しましょう。例: \"je suis\", \"nous sommes\", \"ils sont\"。"
  },
  "avoir-present": {
   "t": "Avoir:〜を持つ",
-  "x": "\"avoir\"は「持つ」という意味です。\"j'ai\"、\"tu as\"、\"il a\"、\"nous avons\"、\"vous avez\"、\"ils ont\"。あとで複合過去を作るときにも使います。母音の前では\"j'ai\"のようにエリジョンします。例:\"j'ai\"、\"elle a\"、\"nous avons\"。"
+  "x": "\"avoir\" は '持つ' を意味します: \"j'ai\", \"tu as\", \"il a\", \"nous avons\", \"vous avez\", \"ils ont\"。所有のほか、年齢・空腹・のどの渇き・恐れも表します: \"j'ai vingt ans\", \"elle a faim\"。後で複合過去も作ります。母音の前では \"j'ai\" のようにエリジオンします。よくある間違い: 年齢に \"être\" を使い '私は二十歳である' と言うこと。フランス語は文字通り '私は二十年を持つ' と言います。\"tu as\" の語末の s を落とさないこと。例: \"j'ai\", \"elle a\", \"nous avons\"。"
  },
  "il-y-a": {
   "t": "Il y a:〜がある・いる",
-  "x": "\"il y a\"は「〜がある・いる」と存在を表し、単数でも複数でも形は変わりません。\"il y a un livre\"、\"il y a des livres\"。否定は\"il n'y a pas de livre\"。疑問文は\"y a-t-il\"か\"est-ce qu'il y a\"です。例:\"il y a un café\"、\"il n'y a pas de lait\"。"
+  "x": "\"il y a\" は存在するものを導入し、単数でも複数でも形は変わりません: \"il y a un livre\", \"il y a des livres\"。否定: \"il n'y a pas de livre\"。疑問は \"y a-t-il\" または \"est-ce qu'il y a\"。ある場所に物が存在すると言うときに使い、すでに指し示したものを特定するには \"c'est\" を使います。よくある間違い: 英語の 'there are' のように動詞を複数にすること。\"il y a des livres\" と言います。否定のあとも \"de\" を保ちます。例: \"il y a un café\", \"il n'y a pas de lait\"。"
  },
  "art-defini": {
   "t": "定冠詞",
-  "x": "\"le\"(男性)、\"la\"(女性)、\"l'\"(母音の前)、\"les\"(複数)は「その」にあたります。フランス語では一般的なことにも使います。\"j'aime la musique\"は「音楽が好き」という意味です。例:\"le café\"、\"la pomme\"、\"les enfants\"。"
+  "x": "\"le\"(男性)、\"la\"(女性)、\"l'\"(母音の前)、\"les\"(複数)は 'その' を意味します。一般的な概念にも使います: \"j'aime la musique\" は '私は音楽が好きです' の意味です。両者が知っている特定のもの、または好みを表す動詞のあとの総称には定冠詞を、新しいものには \"un\" か \"une\" を使います。よくある間違い: 英語のように冠詞を省くこと。'j'aime chats' ではなく \"j'aime les chats\" と言います。\"l'\" は男女どちらにも使えます。例: \"le café\", \"la pomme\", \"les enfants\"。"
  },
  "art-indefini": {
   "t": "不定冠詞",
-  "x": "\"un\"(男性)、\"une\"(女性)、\"des\"(複数)は「ある」「いくつかの」の意味で、新しいものを出すときに使います。\"j'ai un frère et des cousins\"。\"des\"は日本語ではたいてい訳しません。例:\"un frère\"、\"une sœur\"、\"des amis\"。"
+  "x": "\"un\"(男性)、\"une\"(女性)、\"des\"(複数)は '一つの' や 'いくつかの' を意味します。新しいものを導入します: \"j'ai un frère et des cousins\"。\"des\" は英語では訳されないことが多いです。そのものが特定されたら \"le\"、\"la\"、\"les\" に切り替えます。よくある間違い: 英語のように複数名詞の前の \"des\" を省くこと。'j'ai amis' ではなく \"j'ai des amis\" と言います。冠詞は名詞の性で選ぶので、\"une\" は \"sœur\" と一緒に使います。例: \"un frère\", \"une sœur\", \"des amis\"。"
  },
  "gender-nouns": {
   "t": "男性?女性?",
-  "x": "名詞はすべて男性か女性です。語尾がヒントになります。\"-tion\"、\"-té\"、\"-ette\"はたいてい女性、\"-ment\"、\"-age\"、\"-eau\"はたいてい男性です。名詞は必ず冠詞と一緒に覚えましょう。\"la ville\"、\"le village\"。例:\"le village\"、\"la ville\"、\"la question\"。"
+  "x": "すべての名詞は男性か女性です。語尾が手がかりになります: \"-tion\", \"-té\", \"-ette\" はたいてい女性、\"-ment\", \"-age\", \"-eau\" はたいてい男性です。名詞は必ず冠詞と一緒に覚えましょう: \"la ville\", \"le village\"。語尾は傾向であって法則ではありません: \"la plage\" は女性、\"le musée\" は男性です。よくある間違い: 英語や意味から性を推測して 'le question' と書くこと。正しくは \"la question\" です。例: \"le village\", \"la ville\", \"la question\"。"
  },
  "plural-regular": {
   "t": "複数形:-sを付ける",
-  "x": "複数形はたいてい\"-s\"を付けますが、発音しません。\"un ami\"、\"des amis\"。すでに\"-s\"、\"-x\"、\"-z\"で終わる名詞は変わりません。\"un pays\"、\"des pays\"。複数かどうかは冠詞とリエゾンでわかります。例:\"deux sœurs\"、\"trois amis\"。"
+  "x": "ほとんどの複数形は \"-s\" を足しますが、発音されません: \"un ami\", \"des amis\"。すでに \"-s\"、\"-x\"、\"-z\" で終わる名詞は変わりません: \"un pays\", \"des pays\"。聞くときは冠詞とリエゾンだけが複数の手がかりです。書くときは名詞にも形容詞にも s を足します。よくある間違い: s が発音されないので書き忘れて 'trois ami' とすること。\"trois amis\" と書きます。\"un nez\" と \"des nez\" は同じ形のままです。例: \"deux sœurs\", \"trois amis\"。"
  },
  "plural-irregular": {
   "t": "不規則な複数形",
-  "x": "\"-al\"で終わる名詞は\"-aux\"になります。\"un journal\"、\"des journaux\"。\"-eau\"と\"-eu\"は\"-x\"を付けます。\"un bateau\"、\"des bateaux\"、\"un jeu\"、\"des jeux\"。\"un festival, des festivals\"のような例外も覚えましょう。例:\"des journaux\"、\"des bateaux\"、\"des cheveux\"。"
+  "x": "\"-al\" で終わる名詞は \"-aux\" になります: \"un journal\", \"des journaux\"。\"-eau\" と \"-eu\" で終わる名詞は \"-x\" を足します: \"un bateau\", \"des bateaux\", \"un jeu\", \"des jeux\"。\"un festival, des festivals\" のような少数の例外は覚えましょう。それ以外は通常の \"-s\" です。よくある間違い: s だけを足して 'des journals' や 'des bateaus' とすること。\"des journaux\" と \"des bateaux\" と書きます。また \"un cheval\" は \"des chevaux\" になります。例: \"des journaux\", \"des bateaux\", \"des cheveux\"。"
  },
  "elision-basic": {
   "t": "母音の前のエリジョン",
-  "x": "\"le\"、\"la\"、\"je\"、\"ne\"、\"de\"、\"que\"、\"se\"のような短い語は、母音や無音のhの前で母音が消えてアポストロフィになります。\"l'école\"、\"j'aime\"、\"n'aime pas\"、\"qu'elle\"。\"les\"と\"un\"はエリジョンしません。例:\"l'école\"、\"j'aime\"、\"qu'elle\"。"
+  "x": "短い語 \"le\", \"la\", \"je\", \"ne\", \"de\", \"que\", \"se\" は、母音や無音のhの前で母音を落としてアポストロフィになります: \"l'école\", \"j'aime\", \"n'aime pas\", \"qu'elle\"。\"les\" と \"un\" はエリジオンしません。子音の前では完全な形のままです: \"je parle\"。よくある間違い: エリジオンせず 'je aime' や 'le hôtel' と書くこと。\"j'aime\" と \"l'hôtel\" と書きます。無音のhはエリジオンしますが、有音のhはしません: \"le haricot\"。例: \"l'école\", \"j'aime\", \"qu'elle\"。"
  },
  "contractions-au-du": {
   "t": "au, aux, du, des",
-  "x": "\"à + le\"は\"au\"、\"à + les\"は\"aux\"、\"de + le\"は\"du\"、\"de + les\"は\"des\"になります。\"la\"と\"l'\"のときは変わりません。\"à la gare\"、\"de la gare\"。\"à le\"や\"de le\"とは書きません。例:\"au marché\"、\"aux voisins\"、\"du professeur\"。"
+  "x": "\"à + le\" は \"au\"、\"à + les\" は \"aux\"、\"de + le\" は \"du\"、\"de + les\" は \"des\" になります。\"la\" と \"l'\" の前では変わりません: \"à la gare\", \"de la gare\"。\"à le\" や \"de le\" とは決して書きません。話すときも書くときも必ず縮約します。よくある間違い: '〜の' を表す \"du\" と部分冠詞 '〜いくらか' を混同すること。文脈で決まり、\"du professeur\" は '先生の' です。もう一つの誤りは \"à l'école\" を変えることで、これはそのままです。例: \"au marché\", \"aux voisins\", \"du professeur\"。"
  },
  "partitif": {
   "t": "部分冠詞:いくらかの",
-  "x": "数えられないものの量を言うときは、\"du\"(男性)、\"de la\"(女性)、\"de l'\"(母音の前)、\"des\"(複数)を使います。\"je prends du café\"。日本語では何も付けませんが、フランス語では必ず付けます。例:\"du pain\"、\"de la salade\"、\"des légumes\"。"
+  "x": "数えられないものの量を言うには、\"du\"(男性)、\"de la\"(女性)、\"de l'\"(母音)、\"des\"(複数)を使います: \"je prends du café\"。英語ではここに語がないことが多いですが、フランス語では必ず付けます。塊の 'いくらか' には部分冠詞を、物事一般を言うには \"le\", \"la\", \"les\" を使います。よくある間違い: 省いて 'je mange pain' と言うこと。\"je mange du pain\" と言います。否定のあとは \"de\" になります: \"je ne mange pas de pain\"。例: \"du pain\", \"de la salade\", \"des légumes\"。"
  },
  "de-negation": {
   "t": "否定のあとの de",
-  "x": "\"ne… pas\"、\"jamais\"、\"plus\"のあとでは、不定冠詞や部分冠詞が\"de\"になります。\"j'ai un chat\"は\"je n'ai pas de chat\"になります。例外:\"être\"のあとは冠詞を残します。\"ce n'est pas un chat\"。例:\"pas de voiture\"、\"jamais de viande\"。"
+  "x": "\"ne… pas\"、\"jamais\"、\"plus\" のあとでは、不定冠詞や部分冠詞は \"de\" になります: \"j'ai un chat\" は \"je n'ai pas de chat\" になります。例外: \"être\" のあとでは冠詞を保ちます: \"ce n'est pas un chat\"。母音の前では \"de\" は \"d'\" になります: \"il n'a pas d'amis\"。よくある間違い: 冠詞を残して 'je n'ai pas un chat' とすること。\"je n'ai pas de chat\" と言います。この規則は定冠詞には当てはまりません: \"je n'aime pas le café\"。例: \"pas de voiture\", \"jamais de viande\"。"
  },
  "adj-agreement": {
   "t": "形容詞の一致",
-  "x": "形容詞は名詞に合わせて変化します。女性は\"-e\"、複数は\"-s\"を付けます。\"grand\"、\"grande\"、\"grands\"、\"grandes\"。-eで終わる形容詞は女性形も同じです。\"un garçon sympa\"、\"une fille sympa\"。例:\"elle est grande\"、\"ils sont petits\"。"
+  "x": "形容詞は名詞に一致します。女性には \"-e\"、複数には \"-s\" を足します。\"grand\", \"grande\", \"grands\", \"grandes\"。すでに -e で終わるものは女性形でも変わらず、\"sympa\" は常に不変です: \"un garçon sympa\", \"une fille sympa\"。\"être\" のあとでも、形容詞は主語に一致します。よくある間違い: 男性形のままにして 'elle est grand' とすること。\"elle est grande\" と書きます。例: \"elle est grande\", \"ils sont petits\"。"
  },
  "adj-position": {
   "t": "形容詞はどこに置く?",
-  "x": "形容詞は多くの場合、名詞の後ろに置きます。\"une robe bleue\"。短くてよく使う一部の形容詞(美・年齢・善悪・大きさ)は前に置きます。\"beau, jeune, bon, grand, petit\"。\"un petit chien\"。\"beau\"には\"bel\"と\"belle\"の形があります。例:\"une belle maison\"、\"une maison blanche\"。"
+  "x": "ほとんどの形容詞は名詞のあとに置きます: \"une robe bleue\"。短くてよく使う少数のものは前に置きます。美・年齢・善悪・大きさ(\"beau, jeune, bon, grand, petit\"): \"un petit chien\"。\"beau\" には \"bel\" と \"belle\" の形があります。色と国籍は常に後置です: \"un livre français\"。よくある間違い: 英語の語順で 'une bleue robe' とすること。\"une robe bleue\" と書きます。男性名詞が母音で始まるときは \"bel\" を使います: \"un bel arbre\"。例: \"une belle maison\", \"une maison blanche\"。"
  },
  "possessifs": {
   "t": "所有形容詞:mon, ma, mes",
-  "x": "所有形容詞は持ち主ではなく、持たれる物に合わせます。\"mon père\"、\"ma mère\"、\"mes parents\"。母音の前では女性名詞にも\"mon\"を使います。\"mon amie\"。ほかに\"notre/nos\"、\"votre/vos\"、\"leur/leurs\"。例:\"mon père\"、\"ma mère\"、\"leurs chats\"。"
+  "x": "所有形容詞は所有者ではなく所有されるものに一致します: \"mon père\", \"ma mère\", \"mes parents\"。母音の前では、女性名詞でも \"mon\" を使います: \"mon amie\"。ほかに \"notre/nos\", \"votre/vos\", \"leur/leurs\"。したがって '彼の母' も '彼女の母' も \"sa mère\" です。よくある間違い: 所有者の性で選んで 'son mère' とすること。\"sa mère\" と言います。tu には \"ton\" と \"ta\"、vous には \"votre\" を使います。例: \"mon père\", \"ma mère\", \"leurs chats\"。"
  },
  "demonstratifs": {
   "t": "この・その:ce, cette, ces",
-  "x": "\"ce\"(男性)、\"cet\"(母音の前の男性)、\"cette\"(女性)、\"ces\"(複数)は「この」「その」にあたります。\"-ci\"や\"-là\"を付けると対比できます。\"ce livre-ci\"、\"ce livre-là\"。例:\"ce livre\"、\"cette veste\"、\"ces enfants\"。"
+  "x": "\"ce\"(男性)、\"cet\"(母音または無音のhの前の男性)、\"cette\"(女性)、\"ces\"(複数、男女共通)は 'この' や 'あの' を意味し、名詞に一致させます。\"-ci\"(近い)や \"-là\"(遠い)を付けて対比できます: \"ce livre-ci\", \"ce livre-là\"。例: \"ce livre\", \"cette veste\", \"ces enfants\"。よくある間違い: 'ce arbre' や 'ce ami' と書くこと。母音の前では \"cet arbre\", \"cet ami\" を使い、女性名詞は \"cette amie\" です。\"ces\"(これらの)と \"ses\"(彼・彼女の)を混同しないこと。"
  },
  "pres-er": {
   "t": "現在形:-er動詞",
-  "x": "\"-er\"を取って\"-e, -es, -e, -ons, -ez, -ent\"を付けます。\"parler\"は\"je parle\"、\"tu parles\"、\"il parle\"、\"nous parlons\"、\"vous parlez\"、\"ils parlent\"になります。フランス語の動詞の約9割がこの型です。例:\"je parle\"、\"nous parlons\"、\"ils parlent\"。"
+  "x": "\"-er\" を取って \"-e, -es, -e, -ons, -ez, -ent\" を付けます: \"parler\" は \"je parle\", \"tu parles\", \"il parle\", \"nous parlons\", \"vous parlez\", \"ils parlent\" になります。フランス語の動詞の約90%がこのパターンです。語尾 -e, -es, -ent は同じ音なので、綴りだけが変わります。よくある間違い: 不定詞のままにして 'je parler' とすること。\"je parle\" と言います。母音の前では \"je\" は \"j'\" になります: \"j'aime\", \"j'habite\"。例: \"je parle\", \"nous parlons\", \"ils parlent\"。"
  },
  "pres-ir-re": {
   "t": "現在形:-ir動詞と-re動詞",
-  "x": "規則的な\"-ir\"動詞は\"-is, -is, -it, -issons, -issez, -issent\"を付けます。\"finir\"は\"je finis\"、\"nous finissons\"。\"-re\"動詞は\"-s, -s, -, -ons, -ez, -ent\"を付けます。\"vendre\"は\"je vends\"、\"il vend\"。例:\"je finis\"、\"nous finissons\"、\"je vends\"。"
+  "x": "規則的な \"-ir\" 動詞は \"-is, -is, -it, -issons, -issez, -issent\" を付けます: \"finir\", \"je finis\", \"nous finissons\"。\"-re\" 動詞は \"-s, -s, -, -ons, -ez, -ent\" を付けます: \"vendre\", \"je vends\", \"il vend\"。\"il vend\" には -t の語尾がないことに注意。よくある間違い: 複数形で -iss- を落として 'nous finons' とすること。正しくは \"nous finissons\" です。ほかの例: \"choisir\" は \"elle choisit\"、\"attendre\" は \"tu attends\" です。例: \"je finis\", \"nous finissons\", \"je vends\"。"
  },
  "pres-irreguliers": {
   "t": "よく使う不規則動詞",
-  "x": "\"aller\"(\"je vais, nous allons\")、\"faire\"(\"je fais, vous faites\")、\"prendre\"(\"je prends, ils prennent\")、\"venir\"(\"je viens, ils viennent\")を覚えましょう。\"vous faites\"と\"ils font\"は規則から外れるので注意。例:\"je vais\"、\"nous faisons\"、\"ils prennent\"、\"vous venez\"。"
+  "x": "\"aller\"(\"je vais, nous allons\")、\"faire\"(\"je fais, vous faites\")、\"prendre\"(\"je prends, ils prennent\")、\"venir\"(\"je viens, ils viennent\")を覚えましょう。\"vous faites\" と \"ils font\" はパターンから外れるので注意。よくある間違い: 規則化して 'vous faisez' や 'ils faisent' とすること。\"vous faites\" と \"ils font\" と言います。また \"aller\" は 'ils allent' ではなく \"ils vont\" です。この4つの動詞は非常に頻出なので、丸ごと暗記しましょう。例: \"je vais\", \"nous faisons\", \"ils prennent\", \"vous venez\"。"
  },
  "tu-vous": {
   "t": "tu?それとも vous?",
-  "x": "友だち・家族・子ども・同年代には\"tu\"を使います。知らない人・年上の人・お店や職場では\"vous\"を使い、複数の相手には必ず\"vous\"です。迷ったら\"vous\"から始めましょう。例:\"tu viens\"、\"vous venez\"。"
+  "x": "友人・家族・子ども・同年代には \"tu\" を使います。初対面の人・年上の人・店・職場、そして複数の人に話すときは必ず \"vous\" を使います。迷ったら \"vous\" で始めましょう。相手が \"tu\" を提案してくれます。動詞も合わせます: \"vous\" は一人に対してでも \"-ez\" の形を取ります。よくある間違い: 'vous viens' や 'tu venez'。\"tu viens\" と \"vous venez\" と言います。丁寧な依頼: \"Vous avez l'heure, s'il vous plaît ?\" 例: \"tu viens\", \"vous venez\"。"
  },
  "on-nous": {
   "t": "on = 私たち",
-  "x": "日常会話では\"On\"が\"nous\"の代わりになりますが、動詞は三人称単数のままです。\"on va au cinéma\"。\"on\"は「一般に人は」という意味にもなります。\"en France, on mange du pain\"。例:\"on va\"、\"on mange\"。"
+  "x": "日常のフランス語では \"on\" が \"nous\" の代わりをしますが、動詞は三人称単数のままです: \"on va au cinéma\"。\"On\" は '一般の人々' も意味します: \"en France, on mange du pain\"。改まった文章や強調には \"nous\" を、話し言葉には \"on\" を使います。よくある間違い: \"on\" のあとに複数の動詞を使い 'on allons' や 'on vont' とすること。正しくは \"on va\" と \"on mange\" です。ほかの例: \"on parle français ici\"。\"on\" は複数の人を指すときでも常に単数です。例: \"on va\", \"on mange\"。"
  },
  "neg-ne-pas": {
   "t": "否定:ne … pas",
-  "x": "動詞を\"ne\"と\"pas\"で挟みます。\"je ne parle pas\"。母音の前では\"ne\"は\"n'\"になります。\"il n'aime pas\"。会話では\"ne\"が省かれがちですが、書くときは正しく書きましょう。例:\"je ne parle pas\"、\"il n'aime pas\"。"
+  "x": "動詞の前に \"ne\"、後ろに \"pas\" を置きます: \"je ne parle pas\"。母音の前では \"ne\" は \"n'\" になります: \"il n'aime pas\"。話し言葉では \"ne\" がよく落ちますが、正しいフランス語では書きましょう。よくある間違い: \"pas\" の位置を誤り 'je ne pas parle' とすること。この二語は活用した動詞を挟みます。前に代名詞があるときは、その組の内側に入ります: \"je ne le vois pas\"。否定のあとで \"un\", \"une\", \"des\" はふつう \"de\" になります: \"je n'ai pas de frère\"。例: \"je ne parle pas\", \"il n'aime pas\"。"
  },
  "q-est-ce-que": {
   "t": "はい・いいえの疑問文",
-  "x": "いちばん簡単なのは、語順を変えずに語尾を上げる(書くときは?を付ける)方法です。\"tu viens ?\"。もう少し丁寧には、文頭に\"est-ce que\"を置きます。\"est-ce que tu viens ?\"。母音の前では\"est-ce qu'\"になります。\"est-ce qu'elle vient ?\"。例:\"tu aimes le thé ?\"、\"est-ce que vous avez\"。"
+  "x": "最も簡単なのは、語順を保ったまま声を上げるか、疑問符を付けることです: \"tu viens ?\"。より丁寧には前に \"est-ce que\" を置きます: \"est-ce que tu viens ?\"。母音の前では \"est-ce qu'\" になります: \"est-ce qu'elle vient ?\"。改まった文章では倒置を使います: \"viens-tu ?\"。よくある間違い: 'est-ce que il vient'。エリジオンして \"est-ce qu'il vient ?\" と言います。倒置と \"est-ce que\" を併用しないでください。例: \"tu aimes le thé ?\", \"est-ce que vous avez\" に名詞を続けて、\"est-ce que vous avez faim ?\" のように。"
  },
  "q-mots-interrogatifs": {
   "t": "疑問詞",
-  "x": "\"où\"(どこ)、\"quand\"(いつ)、\"comment\"(どのように)、\"combien\"(いくつ・いくら)、\"pourquoi\"(なぜ)、\"qui\"(だれ)。文頭に置きます。\"où est la gare ?\"。\"pourquoi\"には\"parce que\"で答えます。例:\"où\"、\"quand\"、\"combien\"、\"pourquoi\"。"
+  "x": "\"où\"(どこ)、\"quand\"(いつ)、\"comment\"(どう)、\"combien\"(いくら)、\"pourquoi\"(なぜ)、\"qui\"(誰)。文頭に置きます: \"où est la gare ?\"。より丁寧な疑問には \"est-ce que\" を足します: \"quand est-ce que tu pars ?\"。\"pourquoi\" には \"parce que\" で答え、母音の前では \"parce qu'\" になります。よくある間違い: \"ou\"(または)を \"où\"(どこ)の代わりに書くこと。アクセントが重要です。また 'pourquoi' に 'pour que' で答えないこと。例: \"où\", \"quand\", \"combien\", \"pourquoi\"。"
  },
  "q-quel": {
   "t": "Quel:どの・何の",
-  "x": "\"quel\"は名詞に合わせて変わります。\"quel\"(男性単数)、\"quelle\"(女性単数)、\"quels\"(男性複数)、\"quelles\"(女性複数)。\"être\"の前に置いて、主語の後に来ることもあります。\"quel est ton nom ?\"。例:\"quelle heure\"、\"quels films\"。"
+  "x": "\"quel\" は名詞に一致します: \"quel\"(男性単数)、\"quelle\"(女性単数)、\"quels\"(男性複数)、\"quelles\"(女性複数)。\"être\" のあとでは名詞の後ろに来ることもあります: \"quel est ton nom ?\" 名詞の前の \"quel\" は 'どの' や '何の' を尋ねます。動詞とともに単独で '何' を尋ねるには \"qu'est-ce que\" を使います。よくある間違い: 一致させず 'quel heure' とすること。\"quelle heure est-il ?\" や \"quelles chaussures\" と言います。\"quels\" と \"quelles\" の語末の -s は発音されないので、名詞を聞いて性数を判断します。例: \"quelle heure\", \"quels films\"。"
  },
  "futur-proche": {
   "t": "近未来:aller + 不定詞",
-  "x": "\"aller\"を現在形にして、不定詞を続けます。\"je vais travailler\"、\"nous allons manger\"。否定は\"je ne vais pas partir\"。話し言葉で予定を言うときの普通の形です。例:\"je vais manger\"、\"elle va partir\"。"
+  "x": "\"aller\" を現在形に活用し、不定詞を足します: \"je vais travailler\", \"nous allons manger\"。否定: \"je ne vais pas partir\"。話し言葉で予定を言う普通の方法です。単純未来(\"je partirai\")はより改まった、または遠い感じがします。よくある間違い: 二つ目の動詞を活用させて 'je vais mangeons' や 'nous allons mangeons' とすること。変わるのは \"aller\" だけで、二つ目の動詞は不定詞のままです: \"elle ne va pas partir\"。例: \"je vais manger\", \"elle va partir\"。"
  },
  "pres-pronominaux": {
   "t": "代名動詞",
-  "x": "この動詞には、主語に合わせた代名詞が付きます。\"je me\"、\"tu te\"、\"il se\"、\"nous nous\"、\"vous vous\"、\"ils se\"。\"se lever\"、\"se coucher\"、\"s'habiller\"。否定は\"je ne me lève pas\"。例:\"je me lève\"、\"elle se couche\"。"
+  "x": "この種の動詞には主語に一致する代名詞が付きます: \"je me\", \"tu te\", \"il se\", \"nous nous\", \"vous vous\", \"ils se\"。例: \"se lever\", \"se coucher\", \"s'habiller\"。否定: \"je ne me lève pas\"。母音の前では代名詞がエリジオンします: \"je m'habille\", \"tu t'habilles\"。よくある間違い: 代名詞を落として 'je lève à sept heures' とすること。これは '持ち上げる' の意味になります。\"je me lève\" と言います。\"je lève la main\" と \"je me lève\" を比べましょう。例: \"je me lève\", \"elle se couche\"。"
  },
  "imperatif-present": {
   "t": "命令法",
-  "x": "\"tu\"、\"nous\"、\"vous\"の現在形から主語を取ります。\"tu parles\"は\"parle !\"、\"nous parlons\"は\"parlons !\"、\"vous parlez\"は\"parlez !\"になります。\"-er\"動詞は\"tu\"の形で語末の-sを落とします。不規則:\"sois, soyons, soyez\"、\"aie, ayons, ayez\"。例:\"parle !\"、\"parlons !\"、\"parlez !\"。"
+  "x": "\"tu\", \"nous\", \"vous\" の現在形から代名詞を除いて使います: \"tu parles\" は \"parle !\"、\"nous parlons\" は \"parlons !\"、\"vous parlez\" は \"parlez !\" になります。\"-er\" 動詞は \"tu\" の形で語末の -s を落とします。不規則: \"sois, soyons, soyez\", \"aie, ayons, ayez\"。よくある間違い: -s を残して 'parles !' とすること。\"parle !\" と言います。否定: \"ne parle pas !\"。友人には \"tu\" の形、丁寧さや複数には \"vous\" の形、'〜しよう' には \"nous\" を使います: \"mangeons !\"。また \"aller\" は 'vas !' ではなく \"va !\" です。例: \"parle !\", \"parlons !\", \"parlez !\"。"
  },
  "modaux-pouvoir-vouloir": {
   "t": "vouloir, pouvoir, devoir",
-  "x": "この3つの動詞のあとには不定詞が来ます。\"je veux manger\"、\"tu peux venir\"、\"nous devons partir\"。どれも不規則です。\"je veux, nous voulons\"、\"je peux, nous pouvons\"、\"je dois, nous devons\"。例:\"je veux partir\"、\"tu peux\"、\"nous devons\"。"
+  "x": "この三つの動詞のあとには不定詞が続きます: \"je veux manger\", \"tu peux venir\", \"nous devons partir\"。不規則です: \"je veux, nous voulons\", \"je peux, nous pouvons\", \"je dois, nous devons\"。\"vouloir\" は願望、\"pouvoir\" は能力や許可、\"devoir\" は義務に使います。よくある間違い: 不定詞の前に 'de' や 'à' を足すこと。\"je veux partir\" と言います。否定は助動詞を挟みます: \"je ne peux pas venir\"。例: \"je veux partir\", \"tu peux\", \"nous devons\"。"
  },
  "prep-lieu": {
   "t": "どこにある?",
-  "x": "場所を表すよく使う語:\"dans\"(〜の中)、\"sur\"(〜の上)、\"sous\"(〜の下)、\"devant\"(〜の前)、\"derrière\"(〜の後ろ)、\"entre\"(〜の間)、\"à côté de\"(〜の隣)、\"près de\"(〜の近く)。\"de\"のあとは縮約に注意します。\"à côté du parc\"。例:\"sur la table\"、\"sous la table\"、\"entre la poste et la banque\"。"
+  "x": "場所を表すよく使う語: \"dans\"(〜の中)、\"sur\"(〜の上)、\"sous\"(〜の下)、\"devant\"(〜の前)、\"derrière\"(〜の後ろ)、\"entre\"(〜の間)、\"à côté de\"(〜の隣)、\"près de\"(〜の近く)。\"de\" のあとでは縮約に注意: \"à côté du parc\"。よくある間違い: 'à côté de le parc' や 'près de les gares'。\"de le\" は \"du\"、\"de les\" は \"des\" にします: \"près des gares\"。入れ物の中は \"dans\"、表面は \"sur\" を使います。例: \"sur la table\", \"sous la table\", \"entre la poste et la banque\"。"
  },
  "prep-a-chez-de": {
   "t": "à, chez, de",
-  "x": "\"à\"は町や場所に使います。\"je vais à Lyon\"。\"chez\"は人やその人の店・家に使います。\"chez le dentiste\"、\"chez moi\"。\"de\"は出身や出発点を表します。\"je viens de Lyon\"。例:\"chez Marie\"、\"à Lyon\"、\"de la gare\"。"
+  "x": "\"à\" は町や場所に使います: \"je vais à Lyon\"。\"chez\" は人、またはその人の店や家に使います: \"chez le dentiste\", \"chez moi\"。\"de\" はどこから来るかを表します: \"je viens de Lyon\"。場所には \"à\"、人には \"chez\" を使います: \"chez Marie\" は 'マリーの家で' の意味です。よくある間違いは人の前に \"à\" を置くことで、'à le dentiste' ではなく \"chez le dentiste\" と言います。\"à le\" は \"au\"、\"de le\" は \"du\" になることも覚えましょう。例: \"chez Marie\", \"à Lyon\", \"de la gare\"。"
  },
  "nombres": {
   "t": "数字",
-  "x": "特別な形:\"soixante-dix\"(70)、\"quatre-vingts\"(80、-sが付く)、\"quatre-vingt-dix\"(90)。\"et\"が入るのは21、31、41、51、61、71で、81と91には入りません。十の位と一の位はハイフンでつなぎます。例:\"vingt et un\"、\"soixante-dix\"、\"quatre-vingts\"。"
+  "x": "特別な形: \"soixante-dix\"(70)、\"quatre-vingts\"(80、-s 付き)、\"quatre-vingt-dix\"(90)。\"et\" は21、31、41、51、61、71に現れますが、81と91には現れません。十の位と一の位はハイフンでつなぎます。\"quatre-vingts\" は後ろに別の数が続くと -s を失います: \"quatre-vingt-trois\"。学習者は81に \"et\" を足しがちですが、\"quatre-vingt-un\" と言います。ベルギーやスイスでは 'septante' や 'nonante' を使いますが、フランスでは上のように70と90を使います。例: \"vingt et un\", \"soixante-dix\", \"quatre-vingts\"。"
  },
  "heure-date": {
   "t": "時刻と日付",
-  "x": "時刻は\"il est\" + 時間で言います。\"il est trois heures et quart\"。\"midi\"と\"minuit\"には\"et demi\"、ほかの時刻には\"et demie\"を付けます。日付は\"le 5 mai\"で、1日だけ序数です。\"le premier mai\"。時刻の「〜時に」は\"à\"です。\"à neuf heures\"。例:\"huit heures et demie\"、\"le cinq mai\"。"
+  "x": "\"il est\" + 時刻を使います: \"il est trois heures et quart\"。\"midi\" と \"minuit\" には \"et demi\"、その他の時刻には \"et demie\" を付けます。日付: \"le 5 mai\"。序数になるのは1日だけです: \"le premier mai\"。時刻には \"à\" を使います: \"à neuf heures\"。時刻を言うには \"il est\"、出来事がいつかを言うには \"à\" を使います: \"le film commence à huit heures\"。よくある間違いは 'huit heures et demi' で、'heures' は女性名詞なので \"et demie\" と書きます。'le cinquième mai' ではなく \"le cinq mai\" と言います。例: \"huit heures et demie\", \"le cinq mai\"。"
  },
  "c-est-ce-sont": {
   "t": "C'est, ce sont",
-  "x": "ものや人を紹介・特定するときは、単数名詞には\"c'est\"、複数名詞には\"ce sont\"を使います。\"c'est un livre\"、\"ce sont des livres\"。会話では複数でも\"c'est\"がよく使われます。疑問は\"qu'est-ce que c'est ?\"。例:\"c'est mon frère\"、\"ce sont mes amis\"。"
+  "x": "\"c'est\" + 単数名詞、\"ce sont\" + 複数名詞で、紹介や特定をします: \"c'est un livre\", \"ce sont des livres\"。話し言葉では複数でも \"c'est\" がよく使われます。疑問: \"qu'est-ce que c'est ?\" 冠詞の付いた名詞の前では \"c'est\" を使い、冠詞なしの職業の前では \"il est\" を使います: \"il est médecin\"。よくある間違いは 'c'est médecin' で、\"c'est un médecin\" または \"il est médecin\" と言います。丁寧な文章では複数の前に \"ce sont\" を使います。例: \"c'est mon frère\", \"ce sont mes amis\"。"
  },
  "gouts-aimer": {
   "t": "好きと嫌い",
-  "x": "\"aimer\"、\"adorer\"、\"détester\"、\"préférer\"のあとは、部分冠詞ではなく定冠詞を使います。\"j'aime le café\"、\"elle adore les chats\"。\"beaucoup\"を足すこともできます。\"j'aime beaucoup la musique\"。例:\"j'aime le chocolat\"、\"je déteste les épinards\"。"
+  "x": "\"aimer\", \"adorer\", \"détester\", \"préférer\" のあとは部分冠詞ではなく定冠詞を使います: \"j'aime le café\", \"elle adore les chats\"。\"beaucoup\" を足せます: \"j'aime beaucoup la musique\"。冠詞は '一般にコーヒー' という一般的な好みを表します。部分冠詞は今飲み食いする量に使います: \"je bois du café\"。よくある間違いは英語をまねて 'j'aime du café' と言うことで、\"le café\" を使います。また \"beaucoup\" は常に動詞のあとに置き、前には置きません。例: \"j'aime le chocolat\", \"je déteste les épinards\"。"
  },
  "adv-intensite": {
   "t": "どのくらい?",
-  "x": "\"très\"は形容詞や副詞の前に置きます。\"très bien\"。\"beaucoup\"は動詞の後ろです。\"il travaille beaucoup\"。名詞の前では\"beaucoup de\"を使います。\"beaucoup de fruits\"。\"un peu\"と\"trop\"も\"beaucoup\"と同じ使い方です。例:\"très grand\"、\"il mange beaucoup\"、\"un peu\"。"
+  "x": "\"très\" は形容詞と副詞の前に置きます: \"très bien\"。\"beaucoup\" は動詞のあとに置きます: \"il travaille beaucoup\"。名詞の前では \"beaucoup de\" を使います: \"beaucoup de fruits\"。\"un peu\" と \"trop\" は \"beaucoup\" と同じように働きます。よくある間違いは動詞に \"très\" を使うことで、'il mange très' ではなく \"il mange beaucoup\" と言います。形容詞の前にも \"beaucoup\" は使わず、\"très grand\" と言います。名詞には \"de\" を足します: \"un peu de lait\", \"trop de bruit\"。例: \"très grand\", \"il mange beaucoup\", \"un peu\"。"
  },
  "avoir-expressions": {
   "t": "avoir を使う表現",
-  "x": "フランス語では年齢や体の感覚の多くに、\"être\"ではなく\"avoir\"を使います。\"j'ai vingt ans\"、\"j'ai faim\"、\"j'ai soif\"、\"j'ai chaud\"、\"j'ai froid\"、\"j'ai peur\"、\"j'ai sommeil\"。\"très\"を足せます。\"j'ai très faim\"。例:\"j'ai faim\"、\"elle a vingt ans\"、\"il a froid\"。"
+  "x": "フランス語では、年齢や多くの身体感覚に \"avoir\" を使い、\"être\" は使いません: \"j'ai vingt ans\", \"j'ai faim\", \"j'ai soif\", \"j'ai chaud\", \"j'ai froid\", \"j'ai peur\", \"j'ai sommeil\"。\"très\" を足せます: \"j'ai très faim\"。ほかの状態には \"être\" を使い、\"je suis fatigué\" のように言いますが、これらの決まった表現には \"avoir\" です。よくある間違いは '私はお腹がすいている' を \"être\" で直訳することで、\"j'ai faim\" と言います。年齢を言うとき \"ans\" を落とさないこと: \"elle a vingt ans\"。例: \"j'ai faim\", \"elle a vingt ans\", \"il a froid\"。"
  },
  "clause-et-mais-parce-que": {
   "t": "つなぎの言葉",
-  "x": "\"et\"は追加、\"ou\"は選択、\"mais\"は対比、\"parce que\"は理由を表します。母音の前では\"parce que\"は\"parce qu'\"になります。\"parce qu'il pleut\"。\"donc\"は結果を表します。例:\"et\"、\"mais\"、\"parce que\"。"
+  "x": "\"et\" は付け加え、\"ou\" は選択、\"mais\" は対比、\"parce que\" は理由を表します。母音の前では \"parce que\" は \"parce qu'\" になります: \"parce qu'il pleut\"。\"donc\" は結果を表します。\"parce que\" は \"pourquoi\" に答えるのに使い、結果には \"donc\" を使います: \"il pleut, donc je reste ici\"。よくある間違いは母音の前で \"que\" を残すことで、アポストロフィを付けスペースなしで \"parce qu'elle est fatiguée\" と書きます。\"ou\"('または')と \"où\"('どこ')を混同しないこと。例: \"et\", \"mais\", \"parce que\"。"
  },
  "pc-avoir": {
   "t": "avoir を使う複合過去",
-  "x": "多くの動詞は、現在形の\"avoir\" + 過去分詞で過去を作ります。\"j'ai mangé\"、\"tu as fini\"、\"il a vendu\"。過去分詞は、\"-er\"が\"-é\"、\"-ir\"が\"-i\"、\"-re\"が\"-u\"になります。例:\"j'ai mangé\"、\"nous avons fini\"。"
+  "x": "多くの動詞は、\"avoir\" の現在形 + 過去分詞で過去を作ります: \"j'ai mangé\", \"tu as fini\", \"il a vendu\"。過去分詞: \"-er\" は \"-é\"、\"-ir\" は \"-i\"、\"-re\" は \"-u\" になります。完了した行為には passé composé を、習慣や背景には imparfait を使います。よくある間違いは助動詞を落とすか不定詞を使うことで、'j'ai manger' ではなく \"j'ai mangé\" と言います。\"avoir\" の場合、過去分詞は主語に一致しません: \"elle a vendu sa voiture\"。例: \"j'ai mangé\", \"nous avons fini\"。"
  },
  "pc-etre": {
   "t": "être を使う複合過去",
-  "x": "約15の動詞は\"être\"を使います。\"aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner, passer\"と、すべての代名動詞です。覚え方として\"DR MRS VANDERTRAMP\"という語呂合わせがあります。例:\"je suis allé\"、\"elle est partie\"。"
+  "x": "約15の動詞が \"être\" を使います: \"aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, retourner, passer\" と、すべての代名動詞です。覚え方に \"DR MRS VANDERTRAMP\" という一覧があります。ほかのほとんどの動詞は \"avoir\" を取るので、この一覧はひとまとめで覚えましょう。よくある間違いは 'j'ai allé' で、\"je suis allé\" と言います。これらの動詞の一部は直接目的語があると \"avoir\" を取ります: \"j'ai sorti le chien\"。例: \"je suis allé\", \"elle est partie\"。"
  },
  "pc-accord-etre": {
   "t": "être のときの過去分詞の一致",
-  "x": "\"être\"のときは、過去分詞が主語に一致します。女性は\"-e\"、複数は\"-s\"を付けます。\"il est parti\"、\"elle est partie\"、\"ils sont partis\"、\"elles sont parties\"。例:\"elle est partie\"、\"ils sont venus\"、\"elles sont allées\"。"
+  "x": "\"être\" では過去分詞が主語に一致します: 女性には \"-e\"、複数には \"-s\" を足します。\"il est parti\", \"elle est partie\", \"ils sont partis\", \"elles sont parties\"。\"avoir\" では主語との一致はありません: \"elle a mangé\"。よくある間違いは主語が女性のときに -e を忘れることで、'elle est parti' ではなく \"elle est partie\" と書きます。男女混合のグループは男性複数になります: \"Marie et Paul sont partis\"。例: \"elle est partie\", \"ils sont venus\", \"elles sont allées\"。"
  },
  "pc-pronominaux": {
   "t": "代名動詞の過去形",
-  "x": "代名動詞は\"être\"を使い、代名詞はその前に置きます。\"je me suis levé\"、\"elle s'est couchée\"、\"ils se sont promenés\"。過去分詞は通常、主語に一致します。例:\"je me suis levé\"、\"elle s'est couchée\"。"
+  "x": "代名動詞は \"être\" を取り、代名詞がその前に来ます: \"je me suis levé\", \"elle s'est couchée\", \"ils se sont promenés\"。代名詞が直接目的語なので、過去分詞はふつう主語に一致します。直接目的語があとに続くときは一致しません: \"elle s'est lavé les mains\"。よくある間違いは \"avoir\" を使うことで、'j'ai me levé' ではなく \"je me suis levé\" と言います。否定では \"ne\" と \"pas\" が代名詞と助動詞を挟みます: \"elle ne s'est pas couchée\"。例: \"je me suis levé\", \"elle s'est couchée\"。"
  },
  "pc-negation": {
   "t": "過去の否定",
-  "x": "\"ne … pas\"は過去分詞ではなく助動詞を挟みます。\"je n'ai pas mangé\"、\"elle n'est pas venue\"。\"jamais\"、\"plus\"、\"rien\"でも同じです。\"il n'a rien dit\"。例:\"je n'ai pas mangé\"、\"il n'est jamais venu\"。"
+  "x": "\"ne … pas\" は過去分詞ではなく助動詞を挟みます: \"je n'ai pas mangé\", \"elle n'est pas venue\"。\"jamais\", \"plus\", \"rien\" も同じです: \"il n'a rien dit\"。つまり \"ne\" は助動詞の前、\"pas\" はその直後、過去分詞は最後に来ます。よくある間違いは \"pas\" を過去分詞のあとに置くことで、\"je n'ai pas fini\" と言います。過去分詞のあとに来るのは \"personne\" だけです: \"je n'ai vu personne\"。例: \"je n'ai pas mangé\", \"il n'est jamais venu\"。"
  },
  "pc-participes-irreguliers": {
   "t": "不規則な過去分詞",
-  "x": "必ず覚えたい形:\"avoir\"は\"eu\"、\"être\"は\"été\"、\"faire\"は\"fait\"、\"prendre\"は\"pris\"、\"voir\"は\"vu\"、\"dire\"は\"dit\"、\"écrire\"は\"écrit\"、\"mettre\"は\"mis\"、\"pouvoir\"は\"pu\"、\"vouloir\"は\"voulu\"。例:\"j'ai eu\"、\"j'ai été\"、\"il a fait\"、\"elle a pris\"。"
+  "x": "覚えておくべき形: \"avoir\" は \"eu\"、\"être\" は \"été\"、\"faire\" は \"fait\"、\"prendre\" は \"pris\"、\"voir\" は \"vu\"、\"dire\" は \"dit\"、\"écrire\" は \"écrit\"、\"mettre\" は \"mis\"、\"pouvoir\" は \"pu\"、\"vouloir\" は \"voulu\" になります。これらは暗記が必要で、どれも passé composé では \"avoir\" を取ります。よくある間違いは 'j'ai prendu' のような規則的な語尾で、\"j'ai pris\" と言います。例: \"j'ai eu\", \"j'ai été\", \"il a fait\", \"elle a pris\"。"
  },
  "imparfait-formation": {
   "t": "半過去:作り方",
-  "x": "現在形の\"nous\"の形から\"-ons\"を取り、\"-ais, -ais, -ait, -ions, -iez, -aient\"を付けます。\"nous parlons\"から\"je parlais\"になります。不規則なのは\"être\"だけで、\"j'étais, nous étions\"です。例:\"je jouais\"、\"nous allions\"、\"il était\"。"
+  "x": "現在形の \"nous\" の形から \"-ons\" を取り、\"-ais, -ais, -ait, -ions, -iez, -aient\" を付けます: \"nous parlons\" は \"je parlais\" になります。不規則なのは \"être\" だけです: \"j'étais, nous étions\"。過去の習慣・描写・背景には imparfait を、完了した出来事には passé composé を使います。よくある間違いは語幹を \"je\" から作り、\"nous\" から作らないことです。\"manger\" は -a の前の e を残して \"je mangeais\" と書きます。例: \"je jouais\", \"nous allions\", \"il était\"。"
  },
  "imparfait-usage": {
   "t": "半過去:いつ使う?",
-  "x": "\"imparfait\"(半過去)は、物語の背景を表すときに使います。天気、気持ち、描写、繰り返される習慣などです。\"Il faisait beau\"、\"j'étais fatigué\"、\"chaque été, nous allions à la mer\"。例:\"il faisait beau\"、\"je jouais\"、\"nous habitions\"。"
+  "x": "物語の背景には \"imparfait\" を使います: 天気・気持ち・描写・繰り返される習慣です。作り方: 現在形の nous の形から -ons を取り、-ais, -ais, -ait, -ions, -iez, -aient を付けます。\"Il faisait beau\", \"j'étais fatigué\", \"chaque été, nous allions à la mer\"。始まりも終わりも決まっていない点が、完了した一回の出来事(passé composé)との違いです。よくある間違い: 物語の中で過去の習慣に現在形を使うこと。\"chaque été, nous allons à la mer\"。正しくは \"chaque été, nous allions à la mer\"。例: \"il faisait beau\", \"je jouais\", \"nous habitions\"。"
  },
  "impf-vs-pc": {
   "t": "半過去?複合過去?",
-  "x": "\"Imparfait\"(半過去)は、そのとき進行していたことや状況を表します。\"Passé composé\"(複合過去)は、物語を前に進める一回の出来事を表します。\"Je lisais quand le téléphone a sonné\"では、読んでいたことが続いていて、電話が鳴ってそれを中断しました。例:\"je dormais\"、\"le téléphone a sonné\"。"
+  "x": "\"Imparfait\": 進行していたこと、場面設定。\"Passé composé\": 起きたこと、物語を進める一つの出来事。\"Je lisais quand le téléphone a sonné\"、読書は進行中で、電話の音がそれを遮りました。型: 進行中の長い行為には imparfait、割り込む短い行為には passé composé。よくある間違い: 両方を同じ時制にすること、\"je lisais quand le téléphone sonnait\" のように。正しくは \"je lisais quand le téléphone a sonné\"。'昨日' や '三回' のような明確な時間の区切りも passé composé を示します。例: \"je dormais\", \"le téléphone a sonné\"。"
  },
  "futur-simple": {
   "t": "単純未来",
-  "x": "不定詞(\"-re\"の動詞は語末の-eを落とす)に\"-ai, -as, -a, -ons, -ez, -ont\"を付けます。\"parler\"は\"je parlerai\"、\"prendre\"は\"je prendrai\"になります。例:\"je parlerai\"、\"nous prendrons\"、\"ils finiront\"。"
+  "x": "不定詞(動詞が \"-re\" で終わるときは語末の -e を落とす)に \"-ai, -as, -a, -ons, -ez, -ont\" を付けます: \"parler\" は \"je parlerai\"、\"prendre\" は \"je prendrai\" になります。予定や予測に使います。ごく近い確実な出来事には、\"aller\" + 不定詞が普通の代わりです: \"je vais partir\"。よくある間違い: -re 動詞の -e を残すこと、\"je prendrerai\" のように。正しくは \"je prendrai\"。もう一つの誤りは -er 動詞で語尾の前の r を忘れることです。明日のことなら \"nous parlerons\" と言い、\"nous parlons\" は使いません。例: \"je parlerai\", \"nous prendrons\", \"ils finiront\"。"
  },
  "futur-irreguliers": {
   "t": "不規則な未来語幹",
-  "x": "語尾は同じですが、語幹が変わります。\"aller\"は\"ir-\"、\"être\"は\"ser-\"、\"avoir\"は\"aur-\"、\"faire\"は\"fer-\"、\"venir\"は\"viendr-\"、\"pouvoir\"は\"pourr-\"、\"voir\"は\"verr-\"、\"vouloir\"は\"voudr-\"です。例:\"j'irai\"、\"il fera\"、\"ils viendront\"。"
+  "x": "語尾は同じ(-ai, -as, -a, -ons, -ez, -ont)ですが、語幹が変わります: \"aller\" は \"ir-\"、\"être\" は \"ser-\"、\"avoir\" は \"aur-\"、\"faire\" は \"fer-\"、\"venir\" は \"viendr-\"、\"pouvoir\" は \"pourr-\"、\"voir\" は \"verr-\"、\"vouloir\" は \"voudr-\" になります。不規則な語幹はどれも -r で終わるので、未来形は聞き取りやすいです。よくある間違い: 不定詞から未来形を作ること、\"je faire\" や \"j'allerai\" のように。正しくは \"je ferai\" と \"j'irai\"。例: \"j'irai\", \"il fera\", \"ils viendront\"。"
  },
  "conditionnel-politesse": {
   "t": "丁寧な条件法",
-  "x": "\"conditionnel\"(条件法)を使うとお願いが柔らかくなります。\"je voudrais\"(〜したいのですが)、\"pourriez-vous\"(〜していただけますか)、\"j'aimerais\"(〜したいです)。作り方は、未来の語幹 + 半過去の語尾\"-ais, -ais, -ait, -ions, -iez, -aient\"です。例:\"je voudrais\"、\"pourriez-vous\"、\"nous aimerions\"。"
+  "x": "\"conditionnel\" は依頼を和らげます: \"je voudrais\"(〜したいのですが)、\"pourriez-vous\"(〜していただけますか)、\"j'aimerais\"(〜できたら嬉しいです)。作り方: 未来形の語幹 + 半過去の語尾 \"-ais, -ais, -ait, -ions, -iez, -aient\"。ぶっきらぼうな \"je veux un café\" と、丁寧な \"je voudrais un café\" を比べてみましょう。よくある間違い: 未来形の語尾を使うこと、\"je voudrai\" のように。正しくは \"je voudrais\" で、半過去の語尾 -ais を使います。二つの音も混同しないこと: \"je parlerai\"(未来)と \"je parlerais\"(条件法)。例: \"je voudrais\", \"pourriez-vous\", \"nous aimerions\"。"
  },
  "cod-pronoms": {
   "t": "直接目的語の代名詞",
-  "x": "\"le\"、\"la\"、\"l'\"、\"les\"は、前置詞なしの名詞の代わりになり、動詞の前に置きます。\"je vois Paul\"は\"je le vois\"になります。否定は\"je ne le vois pas\"。例:\"je le vois\"、\"elle la prend\"、\"tu les aimes\"。"
+  "x": "\"le\", \"la\", \"l'\", \"les\" は前置詞のない名詞の代わりをし、動詞の前に置かれます: \"je vois Paul\" は \"je le vois\" になります。否定: \"je ne le vois pas\"。性と数で選びます: 男性には le、女性には la、母音の前では l'、複数には les。前置詞のない動詞(voir, prendre, aimer)に使います。よくある間違い: 代名詞を動詞の後ろに置くこと、\"je vois le\" のように。正しくは \"je le vois\"。例: \"je le vois\", \"elle la prend\", \"tu les aimes\"。"
  },
  "coi-pronoms": {
   "t": "間接目的語の代名詞",
-  "x": "\"à\"のあとに来る人には、\"lui\"(彼・彼女に)と\"leur\"(彼らに)を使います。\"je parle à Marie\"は\"je lui parle\"、\"je téléphone à mes parents\"は\"je leur téléphone\"になります。ここでは\"leur\"に-sは付きません。例:\"je lui parle\"、\"elle leur écrit\"。"
+  "x": "\"à\" のあとの人には、\"lui\"(彼・彼女に)と \"leur\"(彼らに)を使います: \"je parle à Marie\" は \"je lui parle\"、\"je téléphone à mes parents\" は \"je leur téléphone\" になります。ここでは \"leur\" に -s は付きません。lui と leur は à を伴う動詞(parler à, écrire à, donner à)にだけ使い、直接目的語の le, la, les は à のない動詞に使います。よくある間違い: \"je leurs écris\"。正しくは \"je leur écris\"。もう一つの誤りは人に \"je la parle\" と言うこと。正しくは \"je lui parle\"。例: \"je lui parle\", \"elle leur écrit\"。"
  },
  "pronoms-me-te-nous-vous": {
   "t": "me, te, nous, vous",
-  "x": "この4つの代名詞は、直接目的語にも間接目的語にも使えます。\"il me voit\"、\"il me parle\"。母音の前では\"me\"と\"te\"は\"m'\"と\"t'\"になります。\"je t'aime\"、\"il m'écoute\"。例:\"il me voit\"、\"elle nous parle\"。"
+  "x": "この4つの代名詞は直接目的語にも間接目的語にも使えます: \"il me voit\", \"il me parle\"。le, la, lui, leur と違い、動詞の構文によって変わらないので、人称だけを選びます: me, te, nous, vous。母音の前では \"me\" と \"te\" は \"m'\" と \"t'\" になります: \"je t'aime\", \"il m'écoute\"。よくある間違い: エリジオンを忘れること、\"je te aime\" のように。正しくは \"je t'aime\"。もう一つの誤りは代名詞を動詞の後ろに置くこと: \"il voit me\"。正しくは \"il me voit\"。例: \"il me voit\", \"elle nous parle\"。"
  },
  "y-pronom": {
   "t": "代名詞 y",
-  "x": "\"y\"は、\"à\" + ものや場所の代わりになります。\"je vais à Rome\"は\"j'y vais\"になります。動詞の前に置きます。\"nous y allons\"、\"je n'y vais pas\"。\"j'y pense\"もあります。例:\"j'y vais\"、\"nous y allons\"。"
+  "x": "\"y\" は \"à\" + 物または場所の代わりをします: \"je vais à Rome\" は \"j'y vais\" になります。動詞の前に置きます: \"nous y allons\", \"je n'y vais pas\"。\"j'y pense\" もあります。y は物と場所にだけ使います。à のあとの人には lui か leur を使います: \"je pense à Paul\" は \"je pense à lui\" になります。よくある間違い: 場所を繰り返すこと、\"je vais à Rome et j'aime aller à Rome\" のように。正しくは \"j'y vais\"。もう一つの誤りはエリジオンの欠落で、\"je y vais\" は \"j'y vais\" にします。例: \"j'y vais\", \"nous y allons\"。"
  },
  "en-pronom": {
   "t": "代名詞 en",
-  "x": "\"en\"は、\"du, de la, des\" + 名詞、または\"de\" + 名詞の代わりになります。数は残します。\"j'ai deux frères\"は\"j'en ai deux\"になります。否定は\"je n'en veux pas\"。例:\"j'en veux\"、\"nous en avons deux\"。"
+  "x": "\"en\" は \"du, de la, des\" + 名詞、または \"de\" + 名詞の代わりをします。数は残します: \"j'ai deux frères\" は \"j'en ai deux\" になります。否定: \"je n'en veux pas\"、エリジオンがあります。数量・部分的な量・de のあとのもの(parler de, avoir besoin de)に en を使います。à + 物の代わりをする y と比べましょう。よくある間違い: 数を落とすこと、\"j'ai deux frères\" を \"j'en ai\" と短くするように。正しくは \"j'en ai deux\"。例: \"j'en veux\", \"nous en avons deux\"。"
  },
  "pronoms-toniques": {
   "t": "強勢形人称代名詞",
-  "x": "\"moi, toi, lui, elle, nous, vous, eux, elles\"は、前置詞のあと(\"avec moi\"、\"chez eux\")、強調(\"moi, je\")、単独の返答(\"Qui est là ? Moi !\")で使います。\"c'est\"のあとも同じです。\"c'est lui\"。例:\"avec moi\"、\"chez lui\"、\"eux\"。"
+  "x": "\"moi, toi, lui, elle, nous, vous, eux, elles\" は、前置詞のあと(\"avec moi\", \"chez eux\")、強調(\"moi, je\")、単独(\"Qui est là ? Moi !\")で使います。\"c'est\" のあとにも使います: \"c'est lui\"。動詞の前で主語の代わりに単独で使ってはいけません。よくある間違い: \"avec je\" や \"c'est il\"。正しくは \"avec moi\" と \"c'est lui\"。強勢形は人にだけ使い、物には y か en を使います。\"eux\" は男性複数、\"elles\" は女性複数です。例: \"avec moi\", \"chez lui\", \"eux\"。"
  },
  "comparatifs": {
   "t": "比べる:plus … que",
-  "x": "形容詞や副詞を挟んで\"plus … que\"(より〜)、\"moins … que\"(より〜でない)、\"aussi … que\"(同じくらい〜)を使います。\"elle est plus rapide que lui\"。名詞には\"plus de … que\"を使います。例:\"plus grand que\"、\"moins cher que\"、\"aussi rapide que\"。"
+  "x": "形容詞や副詞を挟んで \"plus … que\"(より〜)、\"moins … que\"(ほど〜ない)、\"aussi … que\"(同じくらい〜)を使います: \"elle est plus rapide que lui\"。名詞には \"plus de … que\" を使います。形容詞は比べられるものではなく、最初の主語に一致します。よくある間違い: 比較級のあとに \"comme\" や \"de\" を使うこと、\"plus grand de lui\" のように。正しくは \"plus grand que lui\"。もう一つの誤りは、間に形容詞のない \"aussi que\" です。\"aussi rapide que\" と言います。例: \"plus grand que\", \"moins cher que\", \"aussi rapide que\"。"
  },
  "superlatifs": {
   "t": "最上級",
-  "x": "\"plus\"や\"moins\"の前に定冠詞を置きます。\"le plus grand\"、\"la plus belle\"、\"les moins chers\"。「〜の中で」は\"de\"で言います。\"le plus grand de la classe\"。例:\"le plus grand\"、\"la plus belle\"、\"les moins chers\"。"
+  "x": "\"plus\" や \"moins\" の前に定冠詞を置きます: \"le plus grand\", \"la plus belle\", \"les moins chers\"。'〜の中で' は \"de\" で表します: \"le plus grand de la classe\"。冠詞は名詞に一致します: le, la, les。冠詞のない比較級 \"plus grand\" には que が必要な点と比べましょう。よくある間違い: 最上級のあとに dans を使うこと、\"le plus grand dans la classe\" のように。正しくは \"le plus grand de la classe\"。もう一つの誤りは冠詞を忘れることです。\"c'est plus beau\" は '最も美しい' ではなく 'より美しい' の意味です。例: \"le plus grand\", \"la plus belle\", \"les moins chers\"。"
  },
  "meilleur-mieux": {
   "t": "meilleur?mieux?",
-  "x": "\"bon\"は\"meilleur\"になります(形容詞なので一致します)。\"une meilleure idée\"。\"bien\"は\"mieux\"になります(副詞なので不変です)。\"elle chante mieux\"。\"plus bon\"や\"plus bien\"とは言いません。例:\"meilleur\"、\"mieux\"、\"la meilleure idée\"。"
+  "x": "\"bon\" は \"meilleur\"(形容詞、一致する)になります: \"une meilleure idée\"。\"bien\" は \"mieux\"(副詞、不変)になります: \"elle chante mieux\"。\"plus bon\" や \"plus bien\" とは決して言いません。判定法: bon か bien に置き換えられるなら、品詞で選びます。近くに名詞があれば形容詞なので meilleur、動詞なら副詞なので mieux です。よくある間違い: \"elle chante meilleur\"。正しくは \"elle chante mieux\"。例: \"meilleur\", \"mieux\", \"la meilleure idée\"。"
  },
  "adverbes-ment": {
   "t": "-ment の副詞",
