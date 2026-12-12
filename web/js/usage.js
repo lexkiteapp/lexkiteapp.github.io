@@ -110,9 +110,9 @@
 .us-clr{position:absolute;inset-inline-end:3.9rem;width:28px;height:28px;display:grid;place-items:center;border:0;background:none;color:var(--muted);cursor:pointer;padding:0}.us-clr .material-symbols-rounded{font-size:18px}.us-ref #usQ{padding-inline-end:6.4rem}
 .us-jump{margin:0 -.2rem;padding:.1rem .2rem}.us-jump a{min-height:40px;font-size:13px;padding:.3rem .8rem}.us-jump a:first-child{background:var(--heading);color:var(--bg);border-color:var(--heading)}
 .us-near{height:28px;margin:0}.us-near a{height:28px;min-height:0;padding:0 .55rem;font-size:12px}
-.us-jump a{height:38px;min-height:0}
+.us-jump a{height:34px;min-height:0}.us-ref #usQ{height:46px;min-height:0}.us-hero{min-height:165px;display:flex;flex-direction:column;justify-content:center}
 .us-tipref{padding:.8rem 1rem;min-height:92px;align-items:center}
-.us-hero{padding:1.1rem}
+.us-hero{padding:1rem 1.1rem}
 @media (prefers-reduced-motion:reduce){.us-cat,.us-chips a,.us-chips button{transition:none}.us-cat:hover,.us-chips a:hover{transform:none}}`;
     document.head.appendChild(s);
   }
