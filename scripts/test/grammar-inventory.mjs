@@ -62,6 +62,12 @@ expect('de: bản thật xanh', run(DE, TGT, 'de'), true);
 { const i = clone(DE); i.points[0].example = 'Im Jänner bin ich zu Hause.'; expect('de: ví dụ Áo/Thụy Sĩ', run(i, TGT, 'de'), false, /lệch chuẩn de/); }
 { const i = clone(DE); delete i.points[2].example_en; expect('de: thiếu example_en', run(i, TGT, 'de'), false, /thiếu example_en/); }
 { const i = clone(DE); i.points = i.points.slice(0, 150); expect('de: cắt dưới 165 điểm', run(i, TGT, 'de'), false, /< 165/); }
+// --tl zh (chinese-course.md W2a): kho zh xanh; ví dụ lẫn chữ Latinh/số, thiếu example_en, cắt dưới 165 điểm → đỏ
+const ZH = JSON.parse(fs.readFileSync('content/target/zh/grammar-inventory.json', 'utf8'));
+expect('zh: bản thật xanh', run(ZH, TGT, 'zh'), true);
+{ const i = clone(ZH); i.points[0].example = '我是 Tom。'; expect('zh: ví dụ lẫn chữ Latinh', run(i, TGT, 'zh'), false, /lệch chuẩn zh/); }
+{ const i = clone(ZH); delete i.points[2].example_en; expect('zh: thiếu example_en', run(i, TGT, 'zh'), false, /thiếu example_en/); }
+{ const i = clone(ZH); i.points = i.points.slice(0, 150); expect('zh: cắt dưới 165 điểm', run(i, TGT, 'zh'), false, /< 165/); }
 fs.rmSync(dir, { recursive: true, force: true });
 if (bad) { console.log(`✗ grammar-inventory test: ${bad} ca sai`); process.exit(1); }
 console.log(`✓ grammar-inventory test: cổng bắt đủ ${n} kiểu hỏng`);
