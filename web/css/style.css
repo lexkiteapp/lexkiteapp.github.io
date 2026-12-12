@@ -317,6 +317,7 @@ html[data-has-grade] { scroll-padding-bottom: 6.5rem; }
 @media (hover: hover) and (pointer: fine) { .option:hover { border-color: var(--primary); } }
 .option.picked { border-color: var(--primary); background: var(--primary-soft); }
 @media (hover: none), (pointer: coarse) { .kbd-hint, .options .kbd { display: none; } }
+@media (hover: none), (pointer: coarse) { .btn .kbd { display: none; } } /* phím gợi ý trong nút (vd ␣ ở game nhịp) */
 .option:active { transform: translateY(2px); border-bottom-width: 2.5px; box-shadow: 0 1px 0 color-mix(in srgb, var(--line) 75%, #000); }
 .option.right { border-color: var(--good); background: var(--good-soft); box-shadow: 0 3px 0 color-mix(in srgb, var(--good) 70%, #000); animation: popBounce .32s cubic-bezier(.34, 1.56, .64, 1); }
 .option.wrong { border-color: var(--again); background: var(--again-soft); box-shadow: 0 3px 0 color-mix(in srgb, var(--again) 70%, #000); animation: shakeWrong .35s ease-in-out; }
@@ -838,6 +839,14 @@ html.native, html.native body {
   overscroll-behavior: none;
 }
 /* 1. Safe-area trên/dưới & thanh bên */
+/* MỘT chủ cho khoảng tai thỏ (cổng scripts/test/safe-area.mjs): dải nền che thanh trạng thái khi nội dung trượt lên; màn ẩn thanh trên (focus) thì #view chừa,
+   khung bài học bên trong (.study-wrap, .lk-exitbar) không chừa thêm lần nữa. */
+html.native body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); background: var(--bg); z-index: 60; }
+html.native body.focus #view:not(:has(.pt-safe)) { padding-top: calc(env(safe-area-inset-top, 0px) + var(--sp-2)); }
+html.native .study-wrap { padding-top: 0; }
+/* thanh nút đáy của khung Stitch: chừa vạch home */
+html.native .st .fixed.bottom-0:not(.pb-safe) { padding-bottom: calc(var(--sp-3) + env(safe-area-inset-bottom, 0px)); }
+html.native body.focus .lk-exitbar, html.native body.bare .lk-exitbar { top: env(safe-area-inset-top, 0px); height: 56px; padding-top: var(--sp-2); }
 html.native .topbar { padding-top: max(.6rem, calc(env(safe-area-inset-top, 0px) + .35rem)); }
 /* Khung Stitch màn chào/thiết lập (không có… CSS-NOTES §19 */
 html.native body.bare.v2on #view { padding-top: env(safe-area-inset-top, 0px); }

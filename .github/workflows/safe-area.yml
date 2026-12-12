@@ -1,0 +1,66 @@
+# ci-policy: heavy-gate – việc nặng trên PR chờ npm test xanh (job `gate`, luật 11); PR chạy khi có nhãn ready/ready-heavy, còn lại chạy sau gộp (push main)
+# Cổng: chữ/nút không nằm trong thanh trạng thái hay vùng home, không tràn ngang (scripts/test/safe-area.mjs). Ảnh + report.md trong artifact.
+name: safe-area (app iPhone/Android)
+on:
+  pull_request:
+    paths: ['web/css/**', 'web/js/**', 'web/cpack/**', 'web/app/index.html', 'scripts/test/safe-area.mjs', 'scripts/ci/safe-area/**', '.github/workflows/safe-area.yml']
+  push:
+    branches: [main]
+    paths: ['web/css/**', 'web/js/**', 'web/cpack/**', 'web/app/index.html', 'scripts/test/safe-area.mjs', 'scripts/ci/safe-area/**', '.github/workflows/safe-area.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: safe-area-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name != 'push' }}
+jobs:
+  gate:
+    if: github.event_name != 'pull_request' || contains(github.event.pull_request.labels.*.name, 'ready-heavy') || contains(github.event.pull_request.labels.*.name, 'ready')
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions: { contents: read, checks: read, actions: read }
+    outputs: { go: '${{ steps.g.outputs.go }}' }
+    steps:
+      - id: g
+        env: { GH_TOKEN: '${{ github.token }}', EV: '${{ github.event_name }}', SHA: '${{ github.event.pull_request.head.sha }}', REPO: '${{ github.repository }}', READY: '${{ contains(github.event.pull_request.labels.*.name, ''ready'') }}', HEAVY: '${{ contains(github.event.pull_request.labels.*.name, ''ready-heavy'') }}', FIX: '${{ contains(github.event.pull_request.labels.*.name, ''main-red-fix'') }}' }
+        run: |
+          go=true
+          if [ "$EV" = pull_request ] && [ "$READY" != true ]; then
+            [ "$HEAVY" = true ] || go=false
+            if [ "$go" = true ]; then
+              n=$(gh api "repos/$REPO/commits/$SHA/check-runs?check_name=npm%20test&per_page=20" --jq '[.check_runs[] | select(.conclusion == "success")] | length' 2>/dev/null) || n=1
+              [ "${n:-1}" -ge 1 ] || go=false
+            fi
+          fi
+          # máy gác 3/4 (23/11): CÙNG workflow đang ĐỎ trên main → dừng sớm (gate đỏ, 0 job nặng); main-red-retry.mjs chạy lại 1 lần khi main xanh. PR nhãn main-red-fix không bị chặn.
+          wf=$(basename "${GITHUB_WORKFLOW_REF%%@*}"); red=
+          if [ "$go" = true ] && [ "$EV" = pull_request ] && [ "$FIX" != true ]; then
+            m=$(gh api "repos/$REPO/actions/workflows/$wf/runs?branch=main&event=push&status=completed&per_page=5" --jq '[.workflow_runs[] | select(.conclusion != "cancelled" and .conclusion != "skipped")][0].conclusion' 2>/dev/null) || m=
+            if [ "$m" = failure ]; then go=false; red=1; echo "::error title=main đỏ – chờ::$wf đang đỏ trên main – dừng sớm, tự chạy lại 1 lần khi main xanh"; fi
+          fi
+          echo "go=$go" >> "$GITHUB_OUTPUT"
+          [ -z "$red" ] || exit 1
+  safe-area:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 30
+    permissions: { contents: read, actions: write, checks: read }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - if: github.event_name == 'pull_request'
+        uses: $/.github/actions/fast-lane
+      - uses: $/.github/actions/no-prod
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: $/.github/actions/playwright-cache
+        with: { browsers: '--with-deps chromium' }
+      - name: Giả lập vùng an toàn
+        run: |
+          (cd scripts/ci/safe-area && npm ci --no-audit --no-fund && bash ../pw-install.sh --with-deps chromium)
+          (cd web && python3 -m http.server 8080 >/dev/null 2>&1 &) ; sleep 1
+          node scripts/test/safe-area.mjs http://localhost:8080 safearea-out
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: safe-area, path: safearea-out, retention-days: 5 }
