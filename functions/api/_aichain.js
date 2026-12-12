@@ -72,6 +72,8 @@ export function validOut(out, prompt) {
 export async function runChain(env, sys, prompt, o = {}) {
   const temp = o.temp ?? 0.2, rp = !!o.rp, use = { gemini: true, groq: true, wai: true, ...(o.use || {}) }, end = o.deadline || Date.now() + (rp ? 25e3 : 55e3);
   const left = () => end - Date.now(), diag = [];
+  // o.fit (functions/api/_aischema.js): chuẩn hoá theo lược đồ tác vụ; null = sai lược đồ → coi như model trả sai khuôn (thử model kế)
+  const fit = out => (validOut(out, prompt) ? (o.fit ? o.fit(out) : out) : null);
   const done = (out, model, route, tier) => ({ out, model, route, tier, diag: diag.join(' ') });
 
   if (use.gemini) {
@@ -90,7 +92,7 @@ export async function runChain(env, sys, prompt, o = {}) {
         if (!r.ok) { const t = (await r.text().catch(() => '')).slice(0, 400); diag.push(`gem…${c.key.slice(-4)}:${r.status}`); console.log('gemini', c.key.slice(-4), r.status, t.slice(0, 160)); await report(env, c.id, 'err', r.status, { text: t, retryAfter: r.headers.get('Retry-After') }); continue; }
         const j = await r.json().catch(() => null), text = gemText(j);
         const out = parseJSON(text);
-        if (validOut(out, prompt)) { await report(env, c.id, 'ok'); return done(out, used, 'gemini', 'high'); }
+        const ok = fit(out); if (ok) { await report(env, c.id, 'ok'); return done(ok, used, 'gemini', 'high'); }
         diag.push('gem:bad');
       }
     }
@@ -113,7 +115,7 @@ export async function runChain(env, sys, prompt, o = {}) {
           } catch (e) { diag.push('groq:net'); await report(env, c.id, 'err', 'net'); continue; }
           if (!r.ok) { const t = (await r.text().catch(() => '')).slice(0, 400); diag.push(`groq…${c.key.slice(-4)}:${r.status}`); await report(env, c.id, 'err', r.status, { text: t, retryAfter: r.headers.get('Retry-After') }); if (r.status === 404 || (r.status === 400 && /model/i.test(t))) { M.groqAt = 0; break; } continue; }
           const j = await r.json().catch(() => null), out = parseJSON((((j && j.choices) || [])[0] || { message: {} }).message.content);
-          if (validOut(out, prompt)) { await report(env, c.id, 'ok'); return done(out, 'groq/' + m, 'groq', 'high'); }
+          const ok = fit(out); if (ok) { await report(env, c.id, 'ok'); return done(ok, 'groq/' + m, 'groq', 'high'); }
           diag.push('groq:bad'); break; // model trả sai khuôn → model kế, không đốt thêm khóa
         }
       }
@@ -125,7 +127,7 @@ export async function runChain(env, sys, prompt, o = {}) {
       const res = await env.AI.run(WAI_MODEL, waiBody(sys, prompt, temp));
       await report(env, 'env:AI', 'ok');
       const raw = res && (res.response ?? (res.result && res.result.response)), out = raw && typeof raw === 'object' ? raw : parseJSON(raw);
-      if (validOut(out, prompt)) return done(out, 'workers-ai/llama-3.1-8b', 'wai', 'low');
+      const ok = fit(out); if (ok) return done(ok, 'workers-ai/llama-3.1-8b', 'wai', 'low');
       diag.push('wai:bad');
     } catch (e) { const m = String((e && e.message) || e); diag.push('wai:err'); await report(env, 'env:AI', 'err', /4006|neuron|daily free allocation|3040|capacity|rate/i.test(m) ? 429 : 'net', { text: /4006|neuron|daily/i.test(m) ? 'PerDay' : '' }); }
   }

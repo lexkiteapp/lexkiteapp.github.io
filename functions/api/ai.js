@@ -16,7 +16,8 @@ import { mixStmt, pruneStmt, WEAK } from './_aimix.js';
 import { once } from './_schema.js';
 import { readJSON, bodyFail } from './_body.js';
 import { humanGate } from './_human.js';
-import { pickSys, enforceHuman } from './_aitask.js';
+import { pickSys, enforceHuman, schemaNote } from './_aitask.js';
+import { fitFor } from './_aischema.js';
 
 const MAX_PROMPT = 14000;
 const CACHE_V = 'v2|'; // 03/11: đổi chuỗi model → bỏ đệm cũ (có câu chấm sai của Llama 8B)
@@ -83,7 +84,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const prompt = String(body.prompt || '');
   if (prompt.length < 40 || prompt.length > MAX_PROMPT) return json(request, 400, { error: 'size' });
   const pick = pickSys(body); if (pick.error) return json(request, 400, { error: pick.error });
-  const { sys, rp, imp } = pick; // 'import' = AI điền nghĩa cho Nhập tài liệu (tính năng `import`, đếm theo từ)
+  const sys = pick.sys + schemaNote(pick.task), { rp, imp } = pick; // schemaNote: CU4 – mô tả lược đồ JSON (máy chủ ghép, không đổi chữ máy khách) // 'import' = AI điền nghĩa cho Nhập tài liệu (tính năng `import`, đếm theo từ)
   const who = await claims((request.headers.get('Authorization') || '').replace(/^Bearer\s+/i, '')).catch(() => null);
   const hg = await humanGate(request, env, { who }); // đăng nhập → bỏ qua; khách → vé X-Lexkite-Human (web/js/human.js)
   if (!hg.ok && enforceHuman(env)) return json(request, hg.status, { error: hg.error });
@@ -102,8 +103,9 @@ export async function onRequestPost({ request, env, waitUntil }) {
     const day = new Date().toISOString().slice(0, 10), up = 'INSERT INTO ai_quota (id, day, n) VALUES (?1, ?2, 1) ON CONFLICT (id, day) DO UPDATE SET n = n + 1'; // '*' / '*rp': đồng hồ "AI hôm nay" ở Quản trị
     const weakSeen = () => { if (waitUntil && Date.now() - alertAt > 600e3) { alertAt = Date.now(); waitUntil(refreshAlerts(env).catch(() => {})); } };
     let r;
+    // fit (CU4): lược đồ rp/rpcoach – sai lược đồ → model kế → hết chuỗi: 'bận' (máy khách rơi về kịch bản)
     // chấm: nhiệt độ 0 – cùng bài ra cùng band (golden 03/11: 0,2 dao động ±0,5)
-    try { r = await runChain(env, sys, prompt, { temp: rp ? 0.7 : 0, rp, use }); }
+    try { r = await runChain(env, sys, prompt, { temp: rp ? 0.7 : 0, rp, use, fit: fitFor(pick.task, body.rp) }); }
     catch (e) {
       if (e.message !== 'no-model') throw e;
       console.log('ai busy', e.diag || ''); // xem bằng wrangler pages deployment tail – không trả về công khai
