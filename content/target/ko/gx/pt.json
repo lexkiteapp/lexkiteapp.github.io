@@ -1939,43 +1939,169 @@
  },
  "switch-daga": {
   "t": "-다가 – no meio de algo",
-  "x": "Acrescente 다가 ao radical do verbo. Uma ação é interrompida ou outra coisa acontece durante ela: \"길을 걷다가 친구를 만났어요.\" (Andando na rua, encontrei um amigo.) \"공부하다가 잠이 들었어요.\" (Peguei no sono estudando.) \"비가 오다가 그쳤어요.\" (Estava chovendo e parou.) O sujeito normalmente é o mesmo nas duas orações. -았다가 / -었다가 indica que a primeira ação foi concluída antes de ser revertida, como em 갔다가 왔어요, 'fui e voltei'."
+  "x": "Acrescente 다가 ao radical do verbo, sem alteração para consoantes finais. Uma ação é interrompida, ou algo diferente acontece durante ela: \"길을 걷다가 친구를 만났어요.\" (Enquanto caminhava pela rua, encontrei um amigo.) \"공부하다가 잠이 들었어요.\" (Adormeci enquanto estudava.) \"비가 오다가 그쳤어요.\" (Estava chovendo, depois parou.) O sujeito normalmente é o mesmo nas duas orações. -았다가 / -었다가 indica que a primeira ação foi concluída antes de se inverter, como em 갔다가 왔어요, 'foi e voltou'. Na fala, 다가 costuma ser reduzido a 다.",
+  "mw": [
+   "A ação interrompida leva 다가, não -어서: 걷다가 만났어요.",
+   "다가 se liga ao radical; 게 transformaria a palavra em advérbio: 공부하다가 잠이 들었어요."
+  ],
+  "ow": {
+   "서": "서 indica motivo ou sequência (-아서); não mostra uma ação interrompida por outra, o que exige 다가.",
+   "게": "게 transforma um adjetivo em advérbio e não marca uma ação interrompida; é preciso usar 다가.",
+   "지": "지 aparece em -지 않다 e -지만; não mostra uma ação interrompida, o que exige 다가."
+  }
  },
  "finish-eo-beorida": {
   "t": "-아 / -어 버리다 – por completo",
-  "x": "Acrescente 버리다 à forma -아 / -어. Enfatiza que a ação se completou de vez, com alívio ou pesar: \"케이크를 다 먹어 버렸어요.\" (Comi o bolo inteiro.) \"지갑을 잃어 버렸어요.\" (Perdi a carteira.) \"숙제를 다 해 버려서 시원해요.\" (Liquidei toda a lição, que alívio.) 잃어버리다 costuma aparecer junto nos dicionários. Não use com ações neutras em que não se quer passar nenhum sentimento."
+  "x": "Acrescente 버리다 à forma -아 / -어. Enfatiza que uma ação foi totalmente concluída, com alívio ou pesar: \"케이크를 다 먹어 버렸어요.\" (Comi o bolo inteiro.) \"지갑을 잃어 버렸어요.\" (Perdi a minha carteira.) \"숙제를 다 해 버려서 시원해요.\" (Terminei toda a lição de casa, que alívio.) 잃어버리다 costuma ser escrito como uma só palavra nos dicionários. Não use com ações neutras, em que não há sentimento. O passado 버렸어요 mostra uma ação concluída, enquanto 버릴게요 promete terminá-la; 버려요 é o presente.",
+  "mw": [
+   "Use a forma -아 / -어 antes de 버리다, não -고: 먹어 버렸어요.",
+   "O passado polido é 버렸어요; 버렸다요 não é uma terminação real."
+  ],
+  "ow": {
+   "버려요": "버려요 é o tempo presente; esta frase fala de ontem, então é preciso o passado 버렸어요.",
+   "버릴게요": "버릴게요 promete uma ação futura; um fato passado já concluído exige 버렸어요.",
+   "버리고": "버리고 significa 'jogar fora e ...' e liga orações; a frase precisa de 버렸어요, que indica conclusão.",
+   "버렸어요": "버렸어요 é o passado; esta frase diz 'farei isso depois', o que exige 버릴게요.",
+   "버렸지요": "버렸지요 pede confirmação (como 'não é?'); a frase precisa de uma afirmação simples, 버렸어요."
+  }
  },
  "offer-eo-deurilkkayo": {
   "t": "-아 / -어 드릴까요? – quer que eu…?",
-  "x": "Pegue a forma -아 / -어 e acrescente 드릴까요, versão humilde de 주다: oferta cortês de fazer algo pelo ouvinte. \"제가 도와 드릴까요?\" (Posso ajudar?) \"사진 찍어 드릴까요?\" (Quer que eu tire uma foto?) \"짐을 들어 드릴까요?\" (Posso levar sua mala?) Quem age é quem fala. Para pedir que o outro faça por você, use -아 / -어 주시겠어요; trocar as duas inverte quem ajuda quem."
+  "x": "Use a forma -아 / -어 e acrescente 드릴까요, a versão humilde de 주다: uma oferta cortês para fazer algo pelo ouvinte. \"제가 도와 드릴까요?\" (Posso ajudá-lo?) \"사진 찍어 드릴까요?\" (Quer que eu tire uma foto para você?) \"짐을 들어 드릴까요?\" (Posso carregar a sua bagagem?) Quem age é o falante. Para pedir que a outra pessoa faça algo por você, use -아 / -어 주시겠어요; confundi-los inverte quem ajuda quem. Com amigos e pessoas mais novas, 줄까요 é natural, mas com mais velhos e clientes use 드릴까요.",
+  "mw": [
+   "A uma pessoa respeitada use 드릴까요, não o simples 줄까요: 도와 드릴까요?",
+   "Para oferecer a sua própria ajuda use 드릴까요; 주세요 pediria que o ouvinte fizesse algo por você."
+  ],
+  "ow": {
+   "드리고": "드리고 significa 'dar e ...' e liga orações; uma oferta termina com a pergunta 드릴까요.",
+   "줄까요": "줄까요 é a versão simples para amigos ou pessoas mais novas; a uma pessoa respeitada use 드릴까요.",
+   "주세요": "주세요 pede que o ouvinte dê ou faça algo por você; uma oferta sua exige 드릴까요.",
+   "주실까요": "주실까요 pergunta se o ouvinte fará algo por você; uma oferta sua exige 드릴까요.",
+   "드실까요": "드실까요 pergunta se o ouvinte vai comer ou beber; uma oferta de ajuda exige 드릴까요.",
+   "드세요": "드세요 é o honorífico de comer ou beber; uma oferta de ajuda exige 드릴까요."
+  }
  },
  "worry-eulkka-bwa": {
   "t": "-(으)ㄹ까 봐 – com medo de que",
-  "x": "Após vogal acrescente ㄹ까 봐 (갈까 봐) e após consoante 을까 봐 (먹을까 봐); radicais em ㄹ recebem 까 봐. A primeira oração é um receio; a segunda, o que se faz ou sente por causa dele: \"늦을까 봐 택시를 탔어요.\" (Peguei um táxi com medo de me atrasar.) \"아이가 깰까 봐 조용히 말했어요.\" (Falei baixo para a criança não acordar.) \"비가 올까 봐 우산을 가져왔어요.\" (Trouxe guarda-chuva caso chovesse.) Só para resultados indesejados."
+  "x": "Depois de vogal acrescente ㄹ까 봐 (갈까 봐), depois de consoante 을까 봐 (먹을까 봐); radicais em ㄹ acrescentam 까 봐 (걸릴까 봐). A primeira oração é uma preocupação, a segunda o que você faz ou sente por causa dela: \"늦을까 봐 택시를 탔어요.\" (Peguei um táxi com medo de me atrasar.) \"아이가 깰까 봐 조용히 말했어요.\" (Falei baixo para a criança não acordar.) \"비가 올까 봐 우산을 가져왔어요.\" (Trouxe um guarda-chuva caso chovesse.) Use só para resultados indesejados. 봐 é a forma 아 / 어 de 보다 e escreve-se separado. Também pode terminar com 걱정돼요.",
+  "mw": [
+   "봐 já liga as orações; não acrescente 서: 늦을까 봐 택시를 탔어요.",
+   "Depois de radical em ㄹ a forma é ㄹ까, não 리까: 걸릴까 봐."
+  ],
+  "ow": {
+   "서": "서 indica motivo (-아서); o padrão de preocupação se baseia em 까 봐 e não leva 서.",
+   "까지": "까지 significa 'até'; não expressa preocupação, o que exige 까 봐.",
+   "면서": "면서 significa 'enquanto'; não expressa preocupação, o que exige 까 봐.",
+   "지": "지 aparece em -지 않다 e -지만; não expressa preocupação, o que exige 까 봐.",
+   "게": "게 transforma um adjetivo em advérbio; não expressa preocupação, o que exige 까 봐.",
+   "본": "본 é o modificador passado de 보다; o padrão de preocupação exige a forma 봐.",
+   "보면": "보면 significa 'se você ver'; o padrão de preocupação exige a forma 봐.",
+   "보고": "보고 significa 'ver e ...'; o padrão de preocupação exige a forma 봐.",
+   "걸려서": "걸려서 indica uma causa ('porque prendeu' ou 'pegou'); o padrão de preocupação exige 걸릴까.",
+   "걸렸을": "걸렸을 é uma forma de suposição no passado; o padrão de preocupação exige 걸릴까, voltado ao futuro.",
+   "걸릴게": "걸릴게 promete ou anuncia; o padrão de preocupação exige 걸릴까, com forma de pergunta."
+  }
  },
  "in-order-to-gi-wihae": {
   "t": "-기 위해서 – a fim de",
-  "x": "Acrescente 기 위해(서) ao radical do verbo; com substantivos use 을 / 를 위해(서), 'para'. Expressa um objetivo de modo um tanto formal: \"건강해지기 위해서 운동해요.\" (Me exercito para ficar saudável.) \"집을 사기 위해 돈을 모아요.\" (Junto dinheiro para comprar uma casa.) \"가족을 위해 요리해요.\" (Cozinho para a família.) Pede verbos de ação; com adjetivos, acrescente antes -아지다, como em 건강해지다. Diferente de -(으)러, o verbo seguinte não precisa ser de movimento."
+  "x": "Acrescente 기 위해(서) ao radical do verbo; com substantivos use 을 / 를 위해(서), que significa 'para'. Expressa um objetivo de modo um tanto formal: \"건강해지기 위해서 운동해요.\" (Faço exercício para ficar saudável.) \"집을 사기 위해 돈을 모아요.\" (Estou economizando para comprar uma casa.) \"가족을 위해 요리해요.\" (Cozinho para a minha família.) Aceita verbos de ação; com adjetivos, acrescente antes -아지다, como em 건강해지다. Diferente de -(으)러, o verbo seguinte não precisa ser de movimento. Antes de substantivo usa-se 기 위한: \"환경을 보호하기 위한 캠페인.\" (Uma campanha para proteger o meio ambiente.)",
+  "mw": [
+   "기 때문에 indica motivo, não objetivo; para um objetivo use 기 위해서.",
+   "위해 ou 위해서 vem logo depois de 기; 위해요 não se usa no meio da frase."
+  ],
+  "ow": {
+   "때문에서": "때문에서 não é uma forma real; 때문에 significa 'porque' e indica motivo, enquanto o padrão de objetivo é 기 위해서.",
+   "위한서": "위한서 não é uma forma real; 위한 modifica um substantivo e 위해서 liga um objetivo a um verbo.",
+   "위해요": "위해요 não se usa para ligar duas orações; o conector é 위해 ou 위해서.",
+   "때문에": "때문에 significa 'por causa de' e indica motivo, não objetivo; o padrão de objetivo é 기 위해서.",
+   "위한": "위한 modifica um substantivo (위한 캠페인); antes de um verbo como 운동해요 é preciso o conector 위해서.",
+   "위해서": "위해서 liga um objetivo a um verbo; antes de um substantivo (캠페인) é preciso a forma modificadora 위한.",
+   "위해": "위해 liga um objetivo a um verbo de modo simples; antes de um substantivo como 캠페인 é preciso a forma modificadora 위한.",
+   "위하여": "위하여 é uma variante formal de 위해, usada na escrita e em discursos; aqui o alvo é o 위해서 cotidiano."
+  }
  },
  "so-that-dorok": {
   "t": "-도록 – para que; até",
-  "x": "Acrescente 도록 a qualquer radical, sem mudança por consoante final. Indica o resultado visado ou até onde algo vai: \"잘 들리도록 크게 말해 주세요.\" (Fale alto para que se ouça bem.) \"늦지 않도록 일찍 출발해요.\" (Vamos sair cedo para não atrasar.) \"밤이 새도록 이야기했어요.\" (Conversamos até o dia raiar.) As duas orações podem ter sujeitos diferentes. Aproxima-se de -게; -(으)려고 expressa a intenção de quem fala."
+  "x": "Acrescente 도록 a qualquer radical, sem alteração para consoantes finais. Indica o resultado pretendido ou até onde algo chega: \"잘 들리도록 크게 말해 주세요.\" (Por favor, fale alto para que se possa ouvir.) \"늦지 않도록 일찍 출발해요.\" (Vamos sair cedo para não nos atrasarmos.) \"밤이 새도록 이야기했어요.\" (Conversamos até o amanhecer.) As duas orações podem ter sujeitos diferentes. É próximo de -게; já -(으)려고 expressa a intenção do próprio falante. Na negativa o padrão é -지 않도록, nunca -지 않아도록.",
+  "mw": [
+   "Ligue 도록 diretamente ao radical; 게로 não se usa para isso: 들리도록.",
+   "A negativa é 지 않도록, não 지 않아도록: 늦지 않도록."
+  ],
+  "ow": {
+   "게로": "게로 não é uma terminação real; o objetivo se expressa com 도록 (ou o mais simples 게).",
+   "도로": "도로 é um substantivo que significa 'estrada'; a terminação de objetivo escreve-se 도록.",
+   "록도": "록도 é uma grafia embaralhada; a terminação correta é 도록.",
+   "지만": "지만 significa 'mas' e contrasta orações; não mostra objetivo nem limite, o que exige 도록.",
+   "던데": "던데 recorda uma experiência passada com sentimento persistente; não mostra objetivo, o que exige 도록.",
+   "거나": "거나 significa 'ou'; não mostra objetivo nem limite, o que exige 도록.",
+   "던": "던 é o modificador retrospectivo (costumava ...); não mostra objetivo, o que exige 도록.",
+   "든지": "든지 significa 'quer ... quer'; não mostra objetivo nem limite, o que exige 도록."
+  }
  },
  "when-eul-ttae": {
   "t": "-(으)ㄹ 때 – quando",
-  "x": "Após vogal acrescente ㄹ 때 (갈 때) e após consoante 을 때 (먹을 때); radicais em ㄹ recebem 때 (살 때). Marca o momento de uma ação ou estado: \"밥을 먹을 때 텔레비전을 봐요.\" (Vejo TV quando como.) \"어릴 때 부산에 살았어요.\" (Quando pequeno, morei em Busan.) \"학교에 갔을 때 비가 왔어요.\" (Quando cheguei à escola, choveu.) 갈 때 é no caminho; 갔을 때 é depois de chegar. Com substantivos diga 때: 방학 때."
+  "x": "Depois de vogal acrescente ㄹ 때 (갈 때), depois de consoante 을 때 (먹을 때); radicais em ㄹ acrescentam 때 (살 때). Marca o momento de uma ação ou estado: \"밥을 먹을 때 텔레비전을 봐요.\" (Assisto TV quando como.) \"어릴 때 부산에 살았어요.\" (Quando eu era pequeno, morava em Busan.) \"학교에 갔을 때 비가 왔어요.\" (Quando cheguei à escola, chovia.) 갈 때 é a caminho, 갔을 때 é depois de chegar. Com substantivos diga 때: 방학 때. 때 é um substantivo, por isso um modificador em ㄹ vem antes dele, e a partícula 에 é opcional.",
+  "mw": [
+   "O modificador antes de 때 é ㄹ / 을, não o presente 는: 먹을 때.",
+   "Um radical vocálico leva só ㄹ antes de 때: 어릴 때, não 어리을 때."
+  ],
+  "ow": {
+   "도": "도 significa 'também' e não pode substituir o substantivo 때 ('momento') neste padrão de tempo.",
+   "전": "전 significa 'antes' (먹기 전에); marca um tempo anterior, não o momento em que algo acontece.",
+   "후": "후 significa 'depois' (먹은 후에); marca um tempo posterior, não o momento em que algo acontece.",
+   "수": "수 pertence a -(으)ㄹ 수 있다 (poder); o padrão de tempo exige o substantivo 때.",
+   "뿐": "뿐 significa 'apenas' (-(으)ㄹ 뿐이다); o padrão de tempo exige o substantivo 때.",
+   "줄": "줄 pertence a -(으)ㄹ 줄 알다 (saber fazer); o padrão de tempo exige o substantivo 때."
+  }
  },
  "during-neun-dongan": {
   "t": "-는 동안 – enquanto, durante",
-  "x": "Acrescente 는 동안 ao radical do verbo (radicais em ㄹ a perdem); com substantivos use 동안: 방학 동안. Abrange um período em que outra coisa acontece, e os sujeitos podem ser diferentes: \"제가 자는 동안 비가 왔어요.\" (Choveu enquanto eu dormia.) \"기다리는 동안 책을 읽었어요.\" (Li um livro enquanto esperava.) \"한 달 동안 여행했어요.\" (Viajei por um mês.) -(으)면서 exige o mesmo sujeito e ações realmente simultâneas."
+  "x": "Acrescente 는 동안 ao radical do verbo (radicais em ㄹ perdem o ㄹ); com substantivos use 동안: 방학 동안. Cobre um período em que algo mais acontece, e os sujeitos podem ser diferentes: \"제가 자는 동안 비가 왔어요.\" (Choveu enquanto eu dormia.) \"기다리는 동안 책을 읽었어요.\" (Li um livro enquanto esperava.) \"한 달 동안 여행했어요.\" (Viajei por um mês.) -(으)면서 exige o mesmo sujeito e ações realmente simultâneas. 동안 é um substantivo, então o verbo antes dele leva o modificador 는, e um substantivo pode ser seguido de 동안에.",
+  "mw": [
+   "동안 significa 'durante'; 때문 significa 'porque': 자는 동안, não 자는 때문에.",
+   "Depois de 동안 a partícula é 에 (ou nenhuma), não 에서: 방학 동안에 아르바이트를 했어요."
+  ],
+  "ow": {
+   "사이에서": "사이에서 significa 'entre' e marca espaço ou relação; o período de tempo exige 동안.",
+   "때문": "때문 significa 'porque'; o período de tempo exige 동안.",
+   "후에": "후에 significa 'depois'; o período durante o qual algo acontece exige 동안.",
+   "대신": "대신 significa 'em vez de'; o período de tempo exige 동안.",
+   "덕분": "덕분 significa 'graças a'; o período de tempo exige 동안."
+  }
  },
  "know-how-eul-jul-alda": {
   "t": "-(으)ㄹ 줄 알다 / 모르다 – saber fazer",
-  "x": "Após vogal acrescente ㄹ 줄 (할 줄) e após consoante 을 줄 (읽을 줄); radicais em ㄹ recebem 줄 (만들 줄). 알아요 é saber como; 몰라요, não saber: \"저는 김치를 만들 줄 알아요.\" (Sei fazer kimchi.) \"저는 운전할 줄 몰라요.\" (Não sei dirigir.) \"자전거를 탈 줄 알아요?\" (Sabe andar de bicicleta?) Trata de uma habilidade aprendida, enquanto -(으)ㄹ 수 있다 inclui também as circunstâncias."
+  "x": "Depois de vogal acrescente ㄹ 줄 (할 줄), depois de consoante 을 줄 (읽을 줄); radicais em ㄹ acrescentam 줄 (만들 줄). 알아요 significa que você sabe fazer, 몰라요 que não sabe: \"저는 김치를 만들 줄 알아요.\" (Sei fazer kimchi.) \"저는 운전할 줄 몰라요.\" (Não sei dirigir.) \"자전거를 탈 줄 알아요?\" (Você sabe andar de bicicleta?) Trata de uma habilidade aprendida, enquanto -(으)ㄹ 수 있다 também abrange circunstâncias. O substantivo 줄 deve ser seguido de 알다 ou 모르다; 수 있다 e 줄 알다 não são intercambiáveis.",
+  "mw": [
+   "O substantivo de uma habilidade aprendida é 줄 (não 수) antes de 알다: 만들 줄 알아요.",
+   "Use o modificador futuro ㄹ antes de 줄, não o presente 는: 수영할 줄 몰라요."
+  ],
+  "ow": {
+   "것": "것 significa 'coisa' (-(으)ㄹ 것 같다, -는 것); o padrão de saber fazer exige 줄 antes de 알다 / 모르다.",
+   "때": "때 significa 'momento' (-(으)ㄹ 때); o padrão de saber fazer exige 줄 antes de 알다 / 모르다.",
+   "수": "수 pertence a -(으)ㄹ 수 있다 (poder) e não se combina com 알다 / 모르다; o padrão de saber fazer exige 줄.",
+   "데": "데 significa 'lugar ou situação' (-는 데); o padrão de saber fazer exige 줄 antes de 알다 / 모르다."
+  }
  },
  "probably-eul-tende": {
   "t": "-(으)ㄹ 텐데 – deve…, então",
-  "x": "Após vogal acrescente ㄹ 텐데 (올 텐데) e após consoante 을 텐데 (좋을 텐데); radicais em ㄹ recebem 텐데. Apresenta um palpite forte como contexto para pergunta, sugestão ou preocupação: \"지금 바쁠 텐데 괜찮아요?\" (Você deve estar ocupado, tudo bem?) \"배고플 텐데 먼저 드세요.\" (Deve estar com fome, coma primeiro.) \"길이 막힐 텐데 지하철을 탑시다.\" (O trânsito deve estar ruim, vamos de metrô.) O palpite sobre o passado é -았을 / -었을 텐데."
+  "x": "Depois de vogal acrescente ㄹ 텐데 (올 텐데), depois de consoante 을 텐데 (좋을 텐데); radicais em ㄹ acrescentam 텐데. Expressa uma forte suposição como pano de fundo de uma pergunta, sugestão ou preocupação: \"지금 바쁠 텐데 괜찮아요?\" (Você deve estar ocupado agora, tudo bem?) \"배고플 텐데 먼저 드세요.\" (Você deve estar com fome, coma primeiro.) \"길이 막힐 텐데 지하철을 탑시다.\" (A estrada vai estar congestionada, vamos de metrô.) A suposição passada é -았을 / -었을 텐데. 텐데 é uma contração de 터인데, por isso o modificador antes de 터 é sempre ㄹ.",
+  "mw": [
+   "Antes de 텐데 o modificador é só ㄹ / 을, não o presente ㄴ: 바쁠 텐데.",
+   "Mesmo com verbo o modificador é ㄹ, não 는: 막힐 텐데."
+  ],
+  "ow": {
+   "터인데요": "터인데요 é a forma formal não contraída e raramente se usa na fala; a forma cotidiana é 텐데.",
+   "테고": "테고 não é uma forma real; a terminação de suposição com pano de fundo é 텐데.",
+   "텐서": "텐서 não é uma terminação real; a terminação de suposição com pano de fundo é 텐데.",
+   "막히는 텐데": "막히는 텐데 usa o modificador presente 는; antes de 텐데 o modificador é sempre ㄹ: 막힐 텐데.",
+   "막힌 텐데": "막힌 텐데 usa o modificador passado ㄴ; antes de 텐데 o modificador é sempre ㄹ: 막힐 텐데.",
+   "막혔을 텐데": "막혔을 텐데 supõe sobre o passado; esta frase supõe sobre o futuro, então 막힐 텐데.",
+   "피곤한 텐데": "피곤한 텐데 usa o modificador presente ㄴ; antes de 텐데 o modificador é sempre ㄹ: 피곤할 텐데.",
+   "피곤하는 텐데": "피곤하는 텐데 trata o adjetivo como verbo; antes de 텐데 o modificador é ㄹ: 피곤할 텐데.",
+   "많는 텐데": "많는 텐데 trata o adjetivo como verbo; antes de 텐데 o modificador é 을: 많을 텐데.",
+   "많은 텐데": "많은 텐데 usa o modificador presente 은; antes de 텐데 o modificador é 을: 많을 텐데."
+  }
  },
  "you-know-janayo": {
   "t": "-잖아요 – como você sabe",
