@@ -1919,7 +1919,28 @@
    "example": "예쁜 꽃을 샀어요.",
    "example_en": "I bought a pretty flower.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "A 어간(받침×) + ㄴ + N · 어간(받침○) + 은 + N · 있다/없다 → 는 · ㅂ불규칙 → 운",
+   "mistakes": [
+    {
+     "wrong": "예쁘 꽃을 샀어요.",
+     "right": "예쁜 꽃을 샀어요."
+    },
+    {
+     "wrong": "저는 춥은 날씨를 싫어해요.",
+     "right": "저는 추운 날씨를 싫어해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "예쁜 꽃을 샀어요.",
+     "en": "I bought a pretty flower."
+    },
+    {
+     "s": "작은 방에 살아요.",
+     "en": "I live in a small room."
+    }
+   ]
   },
   {
    "id": "adnominal-present",
@@ -1962,7 +1983,28 @@
    "example": "어제 본 영화가 재미있었어요.",
    "example_en": "The movie I saw yesterday was fun.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄴ + N · 어간(받침○) + 은 + N · ㄹ탈락(만들다 → 만든)",
+   "mistakes": [
+    {
+     "wrong": "어제 보은 영화가 재미있었어요.",
+     "right": "어제 본 영화가 재미있었어요."
+    },
+    {
+     "wrong": "어제 제가 만들은 음식이에요.",
+     "right": "어제 제가 만든 음식이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어제 본 영화가 재미있었어요.",
+     "en": "The movie I saw yesterday was fun."
+    },
+    {
+     "s": "아침에 먹은 빵이 맛있었어요.",
+     "en": "The bread I ate this morning was good."
+    }
+   ]
   },
   {
    "id": "adnominal-future",
@@ -1973,7 +2015,28 @@
    "example": "내일 먹을 음식을 준비해요.",
    "example_en": "I prepare the food I will eat tomorrow.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ + N · 어간(받침○) + 을 + N · ㄹ어간은 그대로 (살 집)",
+   "mistakes": [
+    {
+     "wrong": "내일 먹는 음식을 준비해요.",
+     "right": "내일 먹을 음식을 준비해요."
+    },
+    {
+     "wrong": "오늘은 하을 일이 많아요.",
+     "right": "오늘은 할 일이 많아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "내일 먹을 음식을 준비해요.",
+     "en": "I prepare the food I will eat tomorrow."
+    },
+    {
+     "s": "오늘은 할 일이 많아요.",
+     "en": "I have a lot to do today."
+    }
+   ]
   },
   {
    "id": "nominalizer-gi",
@@ -1984,7 +2047,28 @@
    "example": "저는 책 읽기를 좋아해요.",
    "example_en": "I like reading books.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 기 (+ 가 · 를 · 는 · 예요) · -기 전에 · -기 때문에 · -기로 하다",
+   "mistakes": [
+    {
+     "wrong": "저는 책 읽는를 좋아해요.",
+     "right": "저는 책 읽기를 좋아해요."
+    },
+    {
+     "wrong": "한국어 말하음가 어려워요.",
+     "right": "한국어 말하기가 어려워요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 책 읽기를 좋아해요.",
+     "en": "I like reading books."
+    },
+    {
+     "s": "한국어 말하기가 어려워요.",
+     "en": "Speaking Korean is difficult."
+    }
+   ]
   },
   {
    "id": "nominalizer-neun-geot",
@@ -1995,7 +2079,28 @@
    "example": "저는 책을 읽는 것을 좋아해요.",
    "example_en": "I like reading books.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 는 것 (+ 이 · 을 · 은 · 이에요) · 게 · 걸 · 건 (구어)",
+   "mistakes": [
+    {
+     "wrong": "저는 책을 읽는 수를 좋아해요.",
+     "right": "저는 책을 읽는 것을 좋아해요."
+    },
+    {
+     "wrong": "아침에 일어나는 걸이 힘들어요.",
+     "right": "아침에 일어나는 게 힘들어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 책을 읽는 것을 좋아해요.",
+     "en": "I like reading books."
+    },
+    {
+     "s": "아침에 일어나는 게 힘들어요.",
+     "en": "Getting up in the morning is hard."
+    }
+   ]
   },
   {
    "id": "adverb-ge",
@@ -2006,7 +2111,28 @@
    "example": "음식을 맛있게 먹었어요.",
    "example_en": "I ate the food deliciously.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "A 어간 + 게 + V · 하다 → 하게 · 히 (조용히, 깨끗이)",
+   "mistakes": [
+    {
+     "wrong": "음식을 맛있는 먹었어요.",
+     "right": "음식을 맛있게 먹었어요."
+    },
+    {
+     "wrong": "조용게 해 주세요.",
+     "right": "조용히 해 주세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "음식을 맛있게 먹었어요.",
+     "en": "I ate the food deliciously."
+    },
+    {
+     "s": "크게 말해 주세요.",
+     "en": "Please speak loudly."
+    }
+   ]
   },
   {
    "id": "superlative-jeil",
@@ -2017,7 +2143,28 @@
    "example": "저는 겨울을 제일 좋아해요.",
    "example_en": "I like winter the most.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "더 + A · V (more) · 가장 · 제일 + A · V (most) · N 중에서",
+   "mistakes": [
+    {
+     "wrong": "오늘이 어제보다 제일 추워요.",
+     "right": "오늘이 어제보다 더 추워요."
+    },
+    {
+     "wrong": "저는 과일 중에서 딸기를 더 좋아해요.",
+     "right": "저는 과일 중에서 딸기를 가장 좋아해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 겨울을 제일 좋아해요.",
+     "en": "I like winter the most."
+    },
+    {
+     "s": "이게 더 싸요.",
+     "en": "This one is cheaper."
+    }
+   ]
   },
   {
    "id": "frequency-adverbs",
@@ -2028,7 +2175,28 @@
    "example": "저는 매일 운동해요.",
    "example_en": "I exercise every day.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "항상 · 늘 > 자주 > 가끔 > 별로 · 전혀 + 안 / 못 + V",
+   "mistakes": [
+    {
+     "wrong": "저는 전혀 운동해요.",
+     "right": "저는 전혀 운동 안 해요."
+    },
+    {
+     "wrong": "저는 술을 별로 마셔요.",
+     "right": "저는 술을 별로 안 마셔요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 매일 운동해요.",
+     "en": "I exercise every day."
+    },
+    {
+     "s": "가끔 혼자 영화를 봐요.",
+     "en": "I sometimes watch movies alone."
+    }
+   ]
   },
   {
    "id": "degree-adverbs",
@@ -2039,7 +2207,28 @@
    "example": "이 음식은 아주 맛있어요.",
    "example_en": "This food is very delicious.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "아주 · 정말 · 너무 · 조금 · 좀 + A · V · 안 / 못 / 별로 + 안 + A",
+   "mistakes": [
+    {
+     "wrong": "비가 아주 와요.",
+     "right": "비가 많이 와요."
+    },
+    {
+     "wrong": "이 음식은 많이 맛있어요.",
+     "right": "이 음식은 아주 맛있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 음식은 아주 맛있어요.",
+     "en": "This food is very delicious."
+    },
+    {
+     "s": "조금 피곤해요.",
+     "en": "I'm a bit tired."
+    }
+   ]
   },
   {
    "id": "connectors-adverbs",
@@ -2050,7 +2239,28 @@
    "example": "비가 왔어요. 그래서 집에 있었어요.",
    "example_en": "It rained. So I stayed home.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "S1. 그리고 / 그래서 / 그런데 / 하지만 S2.",
+   "mistakes": [
+    {
+     "wrong": "비가 왔어요. 그리고 집에 있었어요.",
+     "right": "비가 왔어요. 그래서 집에 있었어요."
+    },
+    {
+     "wrong": "맛있어요. 그래서 비싸요.",
+     "right": "맛있어요. 하지만 비싸요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 왔어요. 그래서 집에 있었어요.",
+     "en": "It rained. So I stayed home."
+    },
+    {
+     "s": "가고 싶어요. 하지만 시간이 없어요.",
+     "en": "I want to go. But I have no time."
+    }
+   ]
   },
   {
    "id": "only-man",
