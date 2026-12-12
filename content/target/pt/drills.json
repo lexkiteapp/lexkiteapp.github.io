@@ -1655,7 +1655,7 @@
     "why": "Eu e meu irmão equals nós, so ir is vamos."
    },
    {
-    "s": "Hoje nós ___ à biblioteca para estudar.",
+    "s": "Hoje nós ___ à biblioteca com os amigos.",
     "a": "vamos",
     "o": [
      "vamos",
@@ -1663,8 +1663,8 @@
      "vai",
      "vou"
     ],
-    "en": "Today we are going to the library to study.",
-    "why": "The nós form of ir is vamos."
+    "en": "Today we are going to the library with our friends.",
+    "why": "With nós, the verb ir takes the form vamos."
    },
    {
     "s": "Meus pais ___ ao teatro no sábado.",
@@ -2789,7 +2789,7 @@
     "why": "\"a\" + \"as\" (feminine plural) gives \"às\"."
    },
    {
-    "s": "Meus tios vão ___ Estados Unidos no mês que vem.",
+    "s": "Meus tios vão ___ Estados Unidos em julho.",
     "a": "aos",
     "o": [
      "aos",
@@ -2797,8 +2797,8 @@
      "ao",
      "às"
     ],
-    "en": "My uncle and aunt are going to the United States next month.",
-    "why": "\"a\" + \"os\" (masculine plural) gives \"aos\"."
+    "en": "My uncle and aunt are going to the United States in July.",
+    "why": "A + os (the plural article of Estados Unidos) contracts to aos."
    }
   ],
   "prep-de-do": [
@@ -3387,16 +3387,16 @@
     "why": "A plural hour takes às."
    },
    {
-    "s": "Meu voo sai ___ uma hora da madrugada.",
-    "a": "à",
+    "s": "A reunião começa ___ duas horas em ponto.",
+    "a": "às",
     "o": [
-     "à",
      "às",
+     "à",
      "ás",
      "as"
     ],
-    "en": "My flight leaves at one in the morning.",
-    "why": "Uma hora is singular, so à."
+    "en": "The meeting starts at two o’clock sharp.",
+    "why": "Plural hours take às (a + as)."
    },
    {
     "s": "São seis e ___ da tarde, o sol já está baixo.",
@@ -3497,16 +3497,16 @@
     "why": "January is the first month of the year."
    },
    {
-    "s": "Depois de terça-feira vem ___.",
+    "s": "Entre terça-feira e quinta-feira fica ___.",
     "a": "quarta-feira",
     "o": [
      "quarta-feira",
      "segunda-feira",
-     "quinta-feira",
-     "sexta-feira"
+     "sexta-feira",
+     "sábado"
     ],
-    "en": "After Tuesday comes Wednesday.",
-    "why": "Wednesday comes right after Tuesday."
+    "en": "Between Tuesday and Thursday comes Wednesday.",
+    "why": "Wednesday is quarta-feira."
    },
    {
     "s": "No Brasil, o Natal é em ___.",
@@ -4831,7 +4831,7 @@
     "why": "Tem means there is and stays singular."
    },
    {
-    "s": "Hoje ___ muita gente na praia por causa do calor.",
+    "s": "Hoje ___ muita gente na praia, porque está calor.",
     "a": "tem",
     "o": [
      "têm",
@@ -4839,8 +4839,8 @@
      "tem",
      "temos"
     ],
-    "en": "Today there are many people at the beach because of the heat.",
-    "why": "Tem stays singular even with a plural idea."
+    "en": "Today there are a lot of people at the beach because it is hot.",
+    "why": "In Brazilian Portuguese, tem expresses existence."
    },
    {
     "s": "Ontem ___ um problema no trânsito perto da ponte.",
@@ -6807,7 +6807,7 @@
     "why": "Por marks exchange or price."
    },
    {
-    "s": "Vou ao mercado ___ comprar frutas e verduras.",
+    "s": "Este presente é ___ minha mãe.",
     "a": "para",
     "o": [
      "para",
@@ -6815,8 +6815,8 @@
      "de",
      "no"
     ],
-    "en": "I am going to the market to buy fruit and vegetables.",
-    "why": "Para marks purpose."
+    "en": "This gift is for my mother.",
+    "why": "Para marks the recipient."
    }
   ],
   "prep-com-sem": [
@@ -8471,7 +8471,7 @@
     "why": "With você, sentir in the present is sente."
    },
    {
-    "s": "Depois de tanto andar, minhas pernas ___ muito.",
+    "s": "Hoje as minhas costas ___ muito.",
     "a": "doem",
     "o": [
      "dói",
@@ -8479,8 +8479,8 @@
      "dou",
      "doo"
     ],
-    "en": "After walking so much, my legs hurt a lot.",
-    "why": "Doer agrees with the thing that hurts, and pernas is plural."
+    "en": "My back hurts a lot today.",
+    "why": "The plural subject costas takes doem."
    },
    {
     "s": "Quando eu corro muito, o joelho ___ depois.",
@@ -8982,7 +8982,7 @@
     "why": "Before a masculine singular noun, tanto agrees with trabalho."
    },
    {
-    "s": "Ele estuda ___ quanto os colegas, por isso tira boas notas.",
+    "s": "Ele estuda ___ quanto os colegas e tira boas notas.",
     "a": "tanto",
     "o": [
      "tão",
@@ -8990,8 +8990,8 @@
      "tantas",
      "tanta"
     ],
-    "en": "He studies as much as his classmates, so he gets good grades.",
-    "why": "With a verb, equality uses tanto ... quanto."
+    "en": "He studies as much as his classmates and gets good grades.",
+    "why": "Tanto ... quanto compares quantity with a verb."
    },
    {
     "s": "Nesta escola há ___ meninas quanto meninos.",
@@ -9334,16 +9334,16 @@
     "why": "A brother's son is a nephew, \"sobrinho\"."
    },
    {
-    "s": "Quem trabalha numa escola e ensina os alunos é o ___.",
-    "a": "professor",
+    "s": "A pessoa que cuida dos dentes é o ___.",
+    "a": "dentista",
     "o": [
      "professor",
      "dentista",
      "motorista",
      "cozinheiro"
     ],
-    "en": "The person who works at a school and teaches students is the teacher.",
-    "why": "A teacher teaches students at school."
+    "en": "The person who takes care of teeth is the dentist.",
+    "why": "A dentista works with teeth."
    },
    {
     "s": "A irmã da minha mãe é a minha ___.",
@@ -9931,7 +9931,7 @@
     "why": "Visitarei is the simple future with eu."
    },
    {
-    "s": "No ano que vem, a empresa ___ novos funcionários.",
+    "s": "Em dezembro, a empresa ___ novos funcionários.",
     "a": "contratará",
     "o": [
      "contratará",
@@ -9939,8 +9939,8 @@
      "contratei",
      "contrataria"
     ],
-    "en": "Next year, the company will hire new employees.",
-    "why": "The future simple ends in -á for ela or a singular subject."
+    "en": "In December, the company will hire new employees.",
+    "why": "The future simple of contratar with a singular subject is contratará."
    },
    {
     "s": "Amanhã nós ___ o contrato com o cliente.",
@@ -10333,7 +10333,7 @@
     "why": "\"Talvez\" before the verb takes the subjunctive \"tenham\"."
    },
    {
-    "s": "Talvez eu ___ um emprego novo no ano que vem.",
+    "s": "Talvez eu ___ um emprego novo em breve.",
     "a": "consiga",
     "o": [
      "consiga",
@@ -10341,8 +10341,8 @@
      "consegui",
      "conseguia"
     ],
-    "en": "Maybe I will get a new job next year.",
-    "why": "\"Talvez\" before the verb takes the subjunctive \"consiga\"."
+    "en": "Maybe I will get a new job soon.",
+    "why": "Talvez before the verb takes the subjunctive."
    }
   ],
   "subjunctive-quando": [
@@ -12029,15 +12029,16 @@
     "why": "\"já que\" introduces a known cause with the indicative."
    },
    {
-    "s": "Ela perdeu o voo ___ atraso do táxi.",
-    "a": "por causa do",
+    "s": "Ela perdeu o voo ___ o táxi atrasou muito.",
+    "a": "já que",
     "o": [
-     "mesmo com o",
-     "por causa do",
-     "apesar de o"
+     "já que",
+     "ainda que",
+     "mesmo que",
+     "para que"
     ],
-    "en": "She missed the flight because of the taxi's delay.",
-    "why": "\"por causa de\" + noun expresses a cause."
+    "en": "She missed the flight since the taxi was very late.",
+    "why": "Já que introduces a cause already known."
    },
    {
     "s": "___ você já está de saída, aproveite e leve o lixo.",
@@ -12137,16 +12138,16 @@
     "why": "Então links a result to its cause."
    },
    {
-    "s": "O trânsito estava parado; ___ chegamos tarde à reunião.",
-    "a": "portanto",
+    "s": "O trânsito estava parado, ___ chegamos tarde à reunião.",
+    "a": "por isso",
     "o": [
-     "embora",
-     "portanto",
-     "porém",
-     "porque"
+     "por isso",
+     "ainda que",
+     "para que",
+     "mesmo que"
     ],
-    "en": "The traffic was at a standstill; therefore we arrived late to the meeting.",
-    "why": "Portanto states a consequence."
+    "en": "The traffic was at a standstill, so we arrived late to the meeting.",
+    "why": "Por isso introduces a consequence."
    },
    {
     "s": "O restaurante estava lotado; ___ decidimos jantar em casa.",
@@ -12613,7 +12614,7 @@
     "why": "Deixar de + infinitive; deixou agrees with ele."
    },
    {
-    "s": "Depois de dois anos fora, meu tio ___ a morar no Brasil.",
+    "s": "Meu tio ___ a morar no Brasil no ano passado.",
     "a": "voltou",
     "o": [
      "deixou",
@@ -12621,8 +12622,8 @@
      "parou",
      "acabou"
     ],
-    "en": "After two years away, my uncle went back to living in Brazil.",
-    "why": "Voltar a means to do again."
+    "en": "My uncle went back to living in Brazil last year.",
+    "why": "Voltar a + infinitive means to do something again."
    },
    {
     "s": "Meu pai ___ de comer carne por motivos de saúde.",
@@ -13488,7 +13489,7 @@
     "why": "\"-ão\" makes the noun big."
    },
    {
-    "s": "Eu sempre tomo um café___ depois do almoço.",
+    "s": "Eu sempre tomo um cafe___ à tarde.",
     "a": "zinho",
     "o": [
      "inho",
@@ -13496,11 +13497,11 @@
      "zinho",
      "zão"
     ],
-    "en": "I always have a little coffee after lunch.",
-    "why": "\"café\" ends in a stressed vowel, so it takes \"-zinho\"."
+    "en": "I always have a little coffee in the afternoon.",
+    "why": "Words ending in a stressed vowel take -zinho in the diminutive."
    },
    {
-    "s": "Meu primo tem um pé___ enorme e não acha sapato.",
+    "s": "Meu primo tem um pe___ enorme e não acha sapato.",
     "a": "zão",
     "o": [
      "inho",
@@ -13508,8 +13509,8 @@
      "zinho",
      "zão"
     ],
-    "en": "My cousin has huge feet and cannot find shoes.",
-    "why": "\"pé\" ends in a stressed vowel, so the augmentative is \"-zão\"."
+    "en": "My cousin has a huge foot and cannot find shoes.",
+    "why": "The augmentative of pé is pezão."
    }
   ],
   "ir-vir-trazer-levar": [
@@ -13622,7 +13623,7 @@
     "why": "Vir means to come toward the speaker."
    },
    {
-    "s": "Nós ___ ao Rio de ônibus na semana que vem.",
+    "s": "Nós ___ ao Rio de ônibus no fim de semana.",
     "a": "vamos",
     "o": [
      "trazemos",
@@ -13630,8 +13631,8 @@
      "vamos",
      "vir"
     ],
-    "en": "We are going to Rio by bus next week.",
-    "why": "Ir means to go away from the speaker."
+    "en": "We are going to Rio by bus at the weekend.",
+    "why": "Ir is used for movement away from the speaker."
    }
   ],
   "opinion-acho-que": [
@@ -14353,7 +14354,7 @@
     "why": "Faz is used with a time expression and the present tense verb."
    },
    {
-    "s": "___ dois dias que ele não responde as mensagens.",
+    "s": "___ dois dias que ele não responde às mensagens.",
     "a": "Faz",
     "o": [
      "Fazem",
@@ -14362,7 +14363,7 @@
      "Faz"
     ],
     "en": "It has been two days since he answered the messages.",
-    "why": "Faz is invariable and expresses elapsed time."
+    "why": "Faz + time expresses elapsed time and stays singular."
    }
   ],
   "obligation-it-is-necessary": [
@@ -14596,7 +14597,7 @@
     "why": "Queria que takes the imperfect subjunctive."
    },
    {
-    "s": "Quem me dera que ela ___ aqui hoje.",
+    "s": "Quem me dera que ela ___ aqui hoje!",
     "a": "estivesse",
     "o": [
      "estivesse",
@@ -14604,8 +14605,8 @@
      "estará",
      "estava"
     ],
-    "en": "I wish she were here today.",
-    "why": "Quem me dera que takes the imperfect subjunctive."
+    "en": "If only she were here today!",
+    "why": "Quem me dera que is followed by the imperfect subjunctive."
    }
   ],
   "future-subjunctive-quando": [
@@ -16034,7 +16035,7 @@
     "why": "The inflected infinitive agrees with os colegas."
    },
    {
-    "s": "Depois de nós ___ jantado, fomos passear.",
+    "s": "Antes de nós ___ saído, a chuva parou.",
     "a": "termos",
     "o": [
      "terem",
@@ -16042,8 +16043,8 @@
      "temos",
      "tínhamos"
     ],
-    "en": "After we had dinner, we went for a walk.",
-    "why": "The inflected infinitive agrees with nós."
+    "en": "Before we had gone out, the rain stopped.",
+    "why": "The personal infinitive agrees with nós: termos."
    },
    {
     "s": "Foi estranho eles ___ saído sem avisar.",
@@ -16278,7 +16279,7 @@
     "why": "Ir a + a padaria contracts into à."
    },
    {
-    "s": "Eles voltaram ___ cidade natal depois de vinte anos.",
+    "s": "Eles voltaram ___ cidade natal no ano passado.",
     "a": "à",
     "o": [
      "a",
@@ -16286,8 +16287,8 @@
      "às",
      "à"
     ],
-    "en": "They returned to their hometown after twenty years.",
-    "why": "Voltar a + a cidade contracts into à."
+    "en": "They returned to their hometown last year.",
+    "why": "Voltar a + a cidade contracts to à."
    },
    {
     "s": "Ela chegou ___ pé, sem pressa.",
@@ -16388,7 +16389,7 @@
     "why": "Haver meaning exist stays singular: há."
    },
    {
-    "s": "Há dois anos que nós ___ nesta cidade.",
+    "s": "Meus pais e eu ___ nesta cidade.",
     "a": "moramos",
     "o": [
      "moramos",
@@ -16396,8 +16397,8 @@
      "mora",
      "moro"
     ],
-    "en": "We have lived in this city for two years.",
-    "why": "The verb agrees with the subject \"nós\"."
+    "en": "My parents and I live in this city.",
+    "why": "A compound subject including eu takes the nós form: moramos."
    },
    {
     "s": "A gente ___ no mesmo prédio desde 2020.",
@@ -16644,28 +16645,28 @@
     "why": "\"Custar os olhos da cara\" means to be very expensive."
    },
    {
-    "s": "Ele não quis dar o braço a ___ e continuou discutindo.",
-    "a": "torcer",
+    "s": "Ele tem um coração de ___ e ajuda todo mundo.",
+    "a": "ouro",
     "o": [
-     "cortar",
-     "quebrar",
-     "levantar",
-     "torcer"
+     "ouro",
+     "prata",
+     "ferro",
+     "vidro"
     ],
-    "en": "He refused to admit he was wrong and kept arguing.",
-    "why": "\"Dar o braço a torcer\" means to give in or admit being wrong."
+    "en": "He has a heart of gold and helps everyone.",
+    "why": "Coração de ouro means a very kind person."
    },
    {
-    "s": "Falar de novo sobre isso é chover no ___.",
-    "a": "molhado",
+    "s": "Meu irmão não tem papas na ___.",
+    "a": "língua",
     "o": [
-     "molhado",
-     "seco",
-     "rio",
-     "mar"
+     "língua",
+     "boca",
+     "mão",
+     "cabeça"
     ],
-    "en": "Talking about this again is stating the obvious.",
-    "why": "\"Chover no molhado\" means to repeat something pointless."
+    "en": "My brother does not mince his words.",
+    "why": "Não ter papas na língua means to speak frankly."
    },
    {
     "s": "Não vou engolir ___ de novo; chega!",
@@ -16876,7 +16877,7 @@
     "why": "É que is followed by a normal indicative verb: tem."
    },
    {
-    "s": "Foi na semana passada ___ eu comprei esta bicicleta.",
+    "s": "Foi ontem ___ comprei esta bicicleta.",
     "a": "que",
     "o": [
      "que",
@@ -16884,8 +16885,8 @@
      "onde",
      "quanto"
     ],
-    "en": "It was last week that I bought this bicycle.",
-    "why": "\"Foi ... que\" puts focus on one element."
+    "en": "It was yesterday that I bought this bicycle.",
+    "why": "The cleft structure é ... que highlights a part of the sentence."
    },
    {
     "s": "Foi a minha mãe ___ me ensinou a cozinhar.",
@@ -17498,7 +17499,7 @@
     "why": "Deve plus infinitive expresses a likely guess."
    },
    {
-    "s": "Pode ___ que o jogo seja adiado por causa da chuva.",
+    "s": "Pode ___ que o jogo seja adiado amanhã.",
     "a": "ser",
     "o": [
      "ser",
@@ -17506,8 +17507,8 @@
      "ter",
      "ir"
     ],
-    "en": "It may be that the game is postponed because of the rain.",
-    "why": "Pode ser que takes the subjunctive."
+    "en": "It may be that the game will be postponed tomorrow.",
+    "why": "Pode ser que expresses possibility and takes the subjunctive."
    },
    {
     "s": "___ que a loja já fechou, não há ninguém lá.",
@@ -18227,16 +18228,16 @@
     "why": "Cadê is the colloquial Brazilian way to ask where something is."
    },
    {
-    "s": "Eu vou ___ casa da minha avó amanhã.",
-    "a": "pra",
+    "s": "Na conversa informal, dizemos “___ gente vai” em vez de “nós vamos”.",
+    "a": "a",
     "o": [
-     "tá",
-     "pra",
-     "né",
-     "cadê"
+     "a",
+     "o",
+     "as",
+     "um"
     ],
-    "en": "I am going to my grandmother's house tomorrow.",
-    "why": "Pra is the spoken contraction of para."
+    "en": "In informal conversation, we say “a gente vai” instead of “nós vamos”.",
+    "why": "A gente replaces nós in informal speech."
    },
    {
     "s": "Você ___ com fome? Tem pizza na geladeira.",
@@ -18860,7 +18861,7 @@
     "why": "An adverb is formed with \"-mente\": \"calmamente\"."
    },
    {
-    "s": "___, o time venceu o campeonato depois de dez anos.",
+    "s": "___, o time venceu o campeonato este ano.",
     "a": "Finalmente",
     "o": [
      "Finalmente",
@@ -18868,8 +18869,8 @@
      "Finais",
      "Finalidade"
     ],
-    "en": "Finally, the team won the championship after ten years.",
-    "why": "The adverb is formed with \"-mente\": \"finalmente\"."
+    "en": "Finally, the team won the championship this year.",
+    "why": "The adverb is formed with the feminine adjective plus -mente."
    }
   ],
   "pres-irregular-sair-ver": [
@@ -20422,7 +20423,7 @@
     "why": "É necessário que takes the subjunctive."
    },
    {
-    "s": "É provável que ela ___ atrasada por causa do trânsito.",
+    "s": "É provável que ela ___ atrasada hoje.",
     "a": "chegue",
     "o": [
      "chega",
@@ -20430,7 +20431,7 @@
      "chegue",
      "chegará"
     ],
-    "en": "It is likely that she will arrive late because of the traffic.",
+    "en": "She will probably arrive late today.",
     "why": "É provável que takes the subjunctive."
    },
    {
