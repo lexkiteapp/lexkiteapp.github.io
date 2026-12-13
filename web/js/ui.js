@@ -83,7 +83,7 @@
     if (o && o.action) { const b = document.createElement('button'); b.type = 'button'; b.className = 'toast-act'; b.textContent = o.action; b.onclick = () => { if (!t._msg || t._msg[2] !== o) return; toastHide(t); try { o.onAction && o.onAction(); } catch (e) { /* bỏ qua */ } }; t.append(' ', b); }
     if (!toastLift(t)) { t.textContent = ''; t._msg = null; t.classList.remove('act'); toastDefer([msg, ms, o]); return; }
     t.classList.add('show');
-    // màn vẽ lại / cuộn / đổi cỡ / hiệu ứng vào xong → nút có thể dịch xuống dưới toast → đặt lại chỗ, hết chỗ thì hoãn (toast không bao giờ nằm đè nút)
+    // đặt lại chỗ khi màn vẽ lại/cuộn/đổi cỡ; hết chỗ thì hoãn (toast không đè nút)
     const relift = () => { if (t._msg && t.classList.contains('show') && !toastLift(t)) { const m = t._msg; toastHide(t); toastDefer(m); } };
     if (!toast._mo) {
       let q = 0; const sched = () => { if (q) return; q = 1; (g.requestAnimationFrame || setTimeout)(() => { q = 0; relift(); }); };
@@ -125,7 +125,7 @@
   // Toast có nút: con trỏ/focus ở trên → không tự ẩn (WCAG 2.2.1)
   function watchToast() { const t = $('#toast'); if (!t) return; const hold = () => { if (t._msg && t._msg[2] && t._msg[2].action) clearTimeout(toast._t); }, go = () => { if (t._msg && t._msg[2] && t._msg[2].action) toastTimer(t, t._msg[1]); }; t.addEventListener('pointerenter', hold); t.addEventListener('focusin', hold); t.addEventListener('pointerleave', go); t.addEventListener('focusout', go); }
   // Cờ trạng thái trên <html> thay `html/body:has(.x)` (:has() bị tính lại mỗi lần DOM đổi): 1 observer, chỉ ghi khi cờ đổi.
-  // .sel-bar luôn nằm sẵn trong DOM (ẩn bằng [hidden], js/sel-pop.js) → chỉ tính khi đang HIỆN; thiếu :not([hidden]) thì nút ⚑ Báo lỗi bị ẩn vĩnh viễn trên di động (05/12, scroll-perf webkit 'thanh dính đổi cỡ 44px').
+  // .sel-bar chỉ tính khi đang HIỆN (:not([hidden])) – thiếu thì nút ⚑ ẩn vĩnh viễn trên di động
   const FLAGS = { learn: '.learn-bar', grade: '.grade-bar', sheet: '.sheet-up', overlay: '.sel-bar:not([hidden]),.install-nudge,#modal:not([hidden]),dialog[open],.acct-pop' };
   function watchFlags() {
     const R = document.documentElement;
@@ -228,9 +228,10 @@
   let cdnFail = 0, cdnAt = 0; // tự hồi sau 60 s yên (không setTimeout: vector native)
   const AUDIO_BASES = g.AUDIO_BASES = ['https://audio.lexkite.com/audio/l/', 'https://lexkiteapp.github.io/lexkite-media-2/audio/l/', 'https://lexkiteapp.github.io/audio/l/'];
   const baseAt = () => Math.min(AUDIO_BASES.length - 1, (cdnFail && Date.now() - cdnAt > 60000 ? (cdnFail = 0) : cdnFail) >> 1);
-  const lk = k => k + (g.LISTEN_AUDIO_S2 && g.LISTEN_AUDIO_S2.has(k) ? '-s2' : ''); // -s2: câu đã render lại qua cổng ASR (docs/WORD-AUDIO.md, khóa mới, không ghi đè bản cũ)
-  g.audioUrl = k => AUDIO_BASES[Math.min(AUDIO_BASES.length - 1, (cdnFail && Date.now() - cdnAt > 60000 ? (cdnFail = 0) : cdnFail) >> 1)] + k + (g.LISTEN_AUDIO_S2 && g.LISTEN_AUDIO_S2.has(k) ? '-s2' : '') + '.mp3'; // dòng tự đủ (scripts/test/sentence-asr.mjs chạy riêng)
-  g.audioUrls = (k, kind = 'l') => AUDIO_BASES.slice(baseAt()).map(b => b.replace(/l\/$/, kind + '/') + (kind === 'l' ? lk(k) : k) + '.mp3'); // mọi gốc còn dùng được, theo thứ tự
+  const on3 = () => { try { return !/"audio_v3":\s*"?0/.test(localStorage.getItem('lk.cfg')) && localStorage.getItem('lk.v3') !== '0'; } catch (e) { return true; } };
+  const lk = (k, old) => k + (!old && on3() && g.LISTEN_AUDIO_S3 && g.LISTEN_AUDIO_S3.has(k) ? '-s3' : g.LISTEN_AUDIO_S2 && g.LISTEN_AUDIO_S2.has(k) ? '-s2' : ''); // -s3 giọng tự nhiên (TTS-BENCH.md) · -s2 qua cổng ASR; khóa mới, không ghi đè; tắt s3: lk.cfg.v.audio_v3=0 | lk.v3=0
+  g.audioUrl = k => AUDIO_BASES[Math.min(AUDIO_BASES.length - 1, (cdnFail && Date.now() - cdnAt > 60000 ? (cdnFail = 0) : cdnFail) >> 1)] + lk(k) + '.mp3'; // dòng tự đủ cùng dòng `const lk` (scripts/test/sentence-asr.mjs chạy riêng)
+  g.audioUrls = (k, kind = 'l') => { const u = (b, o) => b.replace(/l\/$/, kind + '/') + (kind === 'l' ? lk(k, o) : k) + '.mp3', bs = AUDIO_BASES.slice(baseAt()); return kind === 'l' && /-s3$/.test(lk(k)) ? [u(bs[0]), ...bs.map(b => u(b, 1))] : bs.map(b => u(b)); }; // -s3 lỗi → bản cũ
   g.audioFail = () => { cdnFail++; cdnAt = Date.now(); };
   g.audioHas = k => !g.LISTEN_AUDIO || g.LISTEN_AUDIO.has(k); // chỉ phát câu đã có giọng đọc (tránh 404)
   // Làm sạch chuỗi trước khi đọc (mọi chỗ gọi tts/speak): bỏ emoji, phiên âm /…/, nhãn UK/US, từ loại, nhãn mục ("💬 Ví dụ") –
@@ -253,7 +254,7 @@
   }
   // tts(text, accent, rate, opts) – opts/giọng/chuỗi dự phòng: docs/specs/kokoro-on-device.md §Chuỗi phát
   const SENT_GAP = 280;
-  // 30/11: 100/770 lượt giọng máy là 'load' (klocal.js chưa nạp lúc bấm nghe): nạp sẵn ở lần chạm đầu tiên (28 KB, lười, không đụng shell) thay vì đợi tới lúc rảnh
+  // nạp klocal.js ở lần chạm đầu (lười, 28 KB) – giảm lượt giọng máy "load"
   if (g.addEventListener && !g.__klPre) { g.__klPre = 1; g.addEventListener('pointerdown', () => { if (!g.KLocal && g.App && g.App.need) g.App.need('klocal').catch(() => {}); }, { once: true, passive: true }); }
   const kvOf = a => (g.Target ? g.Target.kokoroVoice(a) : a === 'en-US' ? 'af_heart' : 'bf_emma');
   function tts(text, accent = 'en-GB', rate, opts = {}) {
@@ -429,7 +430,7 @@
   function clearRecs() { Object.keys(recUrls).forEach(k => { URL.revokeObjectURL(recUrls[k]); delete recUrls[k]; }); }
   // ---------- Whisper trên máy (dự phòng khi trình duyệt không có nhận dạng giọng nói: Firefox, app Android…) ----------
   // Mô hình mã nguồn mở whisper-tiny.en (~40 MB, tải 1 lần khi người dùng đồng ý), chạy bằng WebAssembly – âm thanh không gửi đi đâu.
-  // Tiếng Anh: whisper-tiny.en. Ngôn ngữ khác: Whisper đa ngôn ngữ trên máy, tầng theo RAM (≥4 GB → base, còn lại tiny); model tải khi người dùng đồng ý.
+  // en: whisper-tiny.en; ngôn ngữ khác: Whisper đa ngôn ngữ trên máy (≥4 GB RAM → base, còn lại tiny), tải khi người dùng đồng ý
   const whisperP = {}, WLANG = { es: 'spanish', pt: 'portuguese', fr: 'french' };
   const whisperTl = accent => (g.Target && !g.Target.isEn(accent) && g.Target.tlOfAccent(accent)) || 'en';
   const whisperModel = tl => tl === 'en' ? 'onnx-community/whisper-tiny.en' : (navigator.deviceMemory >= 4 ? 'onnx-community/whisper-base' : 'onnx-community/whisper-tiny');

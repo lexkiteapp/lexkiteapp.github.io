@@ -63,3 +63,7 @@ def trim(x, sr, keep=0.03, thr_db=-42):
     if len(x) == 0: return x
     idx = np.where(np.abs(x) > 10 ** (thr_db / 20) * max(1e-6, float(np.abs(x).max())))[0]
     return x[max(0, idx[0] - int(sr * keep)): idx[-1] + int(sr * keep)] if len(idx) else x
+def spoken(t):
+    """Ký hiệu trình bày không đọc thành lời (bản Python của scripts/sentence-audio/speech.mjs `spoken`)."""
+    t = re.sub(r'^\s*/\s*', '', str(t)); t = re.sub(r'^\s*(?:→|⇒|=)\s*', '', t)
+    t = re.sub(r'\s*(?:→|⇒)\s*|\s+=\s+', ', ', t); return re.sub(r'\s+/\s+', ', ', t).strip()

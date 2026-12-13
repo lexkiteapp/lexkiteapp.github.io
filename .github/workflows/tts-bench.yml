@@ -3,6 +3,9 @@
 # Giấy phép: chỉ engine cho dùng thương mại (docs/TTS-BENCH.md §Giấy phép). Ma trận ≤ 6 job song song → chừa ≥ 16 runner (docs/CI-RUNNERS.md).
 name: TTS bench (giọng tự nhiên)
 on:
+  push:   # TẠM (gỡ trước khi gộp)
+    branches: [tts-v3-1016]
+    paths: ['scripts/tts-bench/**', 'scripts/audio-v3/**', '.github/workflows/tts-bench.yml']
   workflow_dispatch:
     inputs:
       engines: { description: 'Danh sách engine (cách nhau dấu phẩy)', default: 'kokoro,piper,kitten,styletts2,chatterbox,melo' }
@@ -15,7 +18,7 @@ jobs:
     outputs: { engines: '${{ steps.p.outputs.engines }}' }
     steps:
       - id: p
-        env: { E: "${{ github.event.inputs.engines || 'kokoro,piper,kitten,styletts2,chatterbox,melo' }}" }
+        env: { E: "${{ github.event.inputs.engines || 'kokoro' }}" }
         run: |
           [[ "$E" =~ ^[a-z0-9,]+$ ]] || { echo "engines không hợp lệ"; exit 1; }
           echo "engines=$(echo "$E" | tr ',' '\n' | grep -v '^$' | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
@@ -64,8 +67,41 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'tts-bench-${{ matrix.engine }}', path: .tts-bench/audio/, retention-days: 30, if-no-files-found: warn }
+  ab:
+    # Bản MỚI = đúng đường ống sản xuất audio-v3 (scripts/audio-v3/render.py: prosody + loudnorm 2 lượt + cổng) trên 12 câu → cấu hình `new-v3` cùng chấm với bản cũ.
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: ./.github/actions/setup-ffmpeg
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: audio-v3-hf-v1 }
+      - name: Cài Kokoro + Whisper + UTMOS
+        timeout-minutes: 20
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q 'kokoro>=0.9.4' num2words soundfile numpy 'faster-whisper==1.2.1' 'av==18.1.0' 'whisper-normalizer==0.1.12'
+      - name: Render 12 câu bằng đường ống sản xuất
+        env: { GITHUB_TOKEN: '${{ github.token }}' }   # torch.hub (UTMOS) gọi API GitHub
+        run: |
+          mkdir -p .v3 && node -e "const S=require('./scripts/tts-bench/sentences.json').items,V={ama:'af_heart',carlos:'am_michael'};require('fs').writeFileSync('.v3/todo.json',JSON.stringify(S.map(i=>({key:i.id,voice:V[i.who],text:i.text}))))"
+          python3 scripts/audio-v3/render.py --todo .v3/todo.json --out .v3/out --res .v3/res.json --minutes 40
+          mkdir -p .tts-bench/audio/new-v3
+          node -e "const fs=require('fs'),S=require('./scripts/tts-bench/sentences.json').items;for(const i of S){const f='.v3/out/'+i.id+'-s3.mp3';if(fs.existsSync(f)){fs.copyFileSync(f,'.tts-bench/audio/new-v3/'+i.id+'.mp3');fs.writeFileSync('.tts-bench/audio/new-v3/'+i.id+'.json',JSON.stringify({text:i.text,who:i.who,engine:'kokoro-v3'}))}}"
+          cat .v3/res.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: tts-bench-v3, path: '.tts-bench/audio/', retention-days: 30, if-no-files-found: warn }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: tts-bench-v3-gate, path: .v3/res.json, retention-days: 30, if-no-files-found: warn }
   score:
-    needs: gen
+    needs: [gen, ab]
     if: always() && needs.gen.result != 'cancelled'
     runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
     timeout-minutes: 90
@@ -84,7 +120,17 @@ jobs:
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           ls .tts-bench/audio
       - name: Chấm
+        env: { GITHUB_TOKEN: '${{ github.token }}' }   # torch.hub gọi API GitHub (tránh giới hạn ẩn danh)
         run: python3 scripts/tts-bench/score.py
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: 'Trang nghe mù A/B cũ ↔ mới (cần old-prod và new-v3)'
+        run: '[ -d .tts-bench/audio/old-prod ] && [ -d .tts-bench/audio/new-v3 ] && node scripts/audio-v3/ab-page.mjs .tts-bench/audio .tts-bench/score.json .tts-bench/ab-page || echo "thiếu old-prod hoặc new-v3 – bỏ qua trang A/B"'
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: tts-bench-score, path: .tts-bench/score.json, retention-days: 30 }
+        with:
+          name: tts-bench-score
+          path: |
+            .tts-bench/score.json
+            .tts-bench/ab-page/
+          retention-days: 30
