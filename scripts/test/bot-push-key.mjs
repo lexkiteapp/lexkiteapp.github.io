@@ -68,7 +68,7 @@ export function canRunOnMain(src) {
 
 /** Phân tích 1 lệnh push trên dòng → null | { main, url } */
 export function parsePush(line, onMain) {
-  const m = line.match(/\bgit((?:\s+-[cC]\s+(?:\S*"[^"]*"\S*|\S*'[^']*'\S*|\S+))*)\s+push\b([^;&|)\n]*)/); if (!m) return null;
+  const m = line.match(/\bgit((?:\s+-[cC]\s+(?:[^\s"']|"[^"]*"|'[^']*')+)*)\s+push\b([^;&|)\n]*)/); if (!m) return null;
   if (/-C\s/.test(m[1])) return { main: false, external: true };
   const toks = m[2].trim().split(/\s+/).filter(Boolean).map(t => t.replace(/^["']|["']$/g, '')).filter(t => !t.startsWith('-'));
   const url = /^https?:\/\//.test(toks[0] || '');
