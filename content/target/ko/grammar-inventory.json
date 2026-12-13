@@ -5503,7 +5503,28 @@
    "example": "실패할지언정 포기하지는 않겠습니다.",
    "example_en": "I may fail, but I will not give up.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ지언정 · 어간(받침○) + 을지언정 (+ 차라리 · 비록)",
+   "mistakes": [
+    {
+     "wrong": "실패할뿐더러 포기하지는 않겠습니다.",
+     "right": "실패할지언정 포기하지는 않겠습니다."
+    },
+    {
+     "wrong": "몸은 멀리 있을수록 마음은 늘 함께예요.",
+     "right": "몸은 멀리 있을지언정 마음은 늘 함께예요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "실패할지언정 포기하지는 않겠습니다.",
+     "en": "I may fail, but I will not give up."
+    },
+    {
+     "s": "몸은 멀리 있을지언정 마음은 늘 함께예요.",
+     "en": "We may be far apart, but our hearts are together."
+    }
+   ]
   },
   {
    "id": "while-also-neun-hanpyeon",
@@ -5514,7 +5535,28 @@
    "example": "그는 회사에 다니는 한편 대학원에서 공부도 해요.",
    "example_en": "He works at a company and also studies at graduate school.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 는 한편 · A + (으)ㄴ 한편 (+ 도 · 또한)",
+   "mistakes": [
+    {
+     "wrong": "그는 회사에 다니는 바람에 대학원에서 공부도 해요.",
+     "right": "그는 회사에 다니는 한편 대학원에서 공부도 해요."
+    },
+    {
+     "wrong": "새 제품이 인기를 끌는 한편 문제점도 지적되고 있어요.",
+     "right": "새 제품이 인기를 끄는 한편 문제점도 지적되고 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그는 회사에 다니는 한편 대학원에서 공부도 해요.",
+     "en": "He works at a company and also studies at graduate school."
+    },
+    {
+     "s": "정부는 물가를 안정시키는 한편 일자리도 늘리겠다고 밝혔어요.",
+     "en": "The government said it would stabilise prices and also add jobs."
+    }
+   ]
   },
   {
    "id": "in-step-eume-ttara",
@@ -5525,7 +5567,28 @@
    "example": "기술이 발달함에 따라 생활이 편리해졌어요.",
    "example_en": "As technology developed, life became more convenient.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + (으)ㅁ에 따라 · 함에 따라 · N + 에 따라 (= depending on)",
+   "mistakes": [
+    {
+     "wrong": "기술이 발달하기 마련 생활이 편리해졌어요.",
+     "right": "기술이 발달함에 따라 생활이 편리해졌어요."
+    },
+    {
+     "wrong": "나이가 들음에 따라 취미도 달라져요.",
+     "right": "나이가 듦에 따라 취미도 달라져요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "기술이 발달함에 따라 생활이 편리해졌어요.",
+     "en": "As technology developed, life became more convenient."
+    },
+    {
+     "s": "나이가 듦에 따라 취미도 달라져요.",
+     "en": "Hobbies change as we age."
+    }
+   ]
   },
   {
    "id": "now-that-neun-isang",
@@ -5536,7 +5599,28 @@
    "example": "약속한 이상 꼭 지켜야지요.",
    "example_en": "Now that you have promised, you really have to keep it.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 는 이상 · 은 이상 · A + (으)ㄴ 이상 · N + 인 이상",
+   "mistakes": [
+    {
+     "wrong": "약속한 채 꼭 지켜야지요.",
+     "right": "약속한 이상 꼭 지켜야지요."
+    },
+    {
+     "wrong": "이 회사에 다니던 이상 규칙을 따라야 합니다.",
+     "right": "이 회사에 다니는 이상 규칙을 따라야 합니다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "약속한 이상 꼭 지켜야지요.",
+     "en": "Now that you have promised, you really have to keep it."
+    },
+    {
+     "s": "학생인 이상 공부를 게을리하면 안 돼요.",
+     "en": "As a student you mustn't neglect study."
+    }
+   ]
   },
   {
    "id": "bound-to-gi-maryeon",
@@ -5547,7 +5631,28 @@
    "example": "누구나 실수하기 마련이에요.",
    "example_en": "Everyone is bound to make mistakes.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간 + 기 마련이다 · 게 마련이다 (일반적 사실)",
+   "mistakes": [
+    {
+     "wrong": "누구나 실수하기 마저이에요.",
+     "right": "누구나 실수하기 마련이에요."
+    },
+    {
+     "wrong": "겨울이 가면 봄이 오는 마련이다.",
+     "right": "겨울이 가면 봄이 오기 마련이다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "누구나 실수하기 마련이에요.",
+     "en": "Everyone is bound to make mistakes."
+    },
+    {
+     "s": "겨울이 가면 봄이 오기 마련이다.",
+     "en": "When winter goes, spring is bound to come."
+    }
+   ]
   },
   {
    "id": "so-much-that-eun-nameoji",
@@ -5558,7 +5663,28 @@
    "example": "너무 긴장한 나머지 제 이름을 잊어버렸어요.",
    "example_en": "I was so nervous that I forgot my own name.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + (으)ㄴ 나머지 (과도한 감정·행동 → 뜻밖의 결과)",
+   "mistakes": [
+    {
+     "wrong": "너무 긴장한 이상 제 이름을 잊어버렸어요.",
+     "right": "너무 긴장한 나머지 제 이름을 잊어버렸어요."
+    },
+    {
+     "wrong": "시험에만 신경을 쓸 나머지 건강을 해쳤어요.",
+     "right": "시험에만 신경을 쓴 나머지 건강을 해쳤어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "너무 긴장한 나머지 제 이름을 잊어버렸어요.",
+     "en": "I was so nervous that I forgot my own name."
+    },
+    {
+     "s": "너무 기쁜 나머지 눈물이 났어요.",
+     "en": "I was so happy that tears came."
+    }
+   ]
   },
   {
    "id": "plausible-eul-beophada",
@@ -5569,7 +5695,28 @@
    "example": "그 이야기는 사실일 법해요.",
    "example_en": "That story could well be true.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ 법하다 · 어간(받침○) + 을 법하다 · 법한데",
+   "mistakes": [
+    {
+     "wrong": "그 이야기는 사실일 법인해요.",
+     "right": "그 이야기는 사실일 법해요."
+    },
+    {
+     "wrong": "화를 낼 법을 한데 그는 웃기만 했어요.",
+     "right": "화를 낼 법한데 그는 웃기만 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그 이야기는 사실일 법해요.",
+     "en": "That story could well be true."
+    },
+    {
+     "s": "화를 낼 법한데 그는 웃기만 했어요.",
+     "en": "You'd expect anger, but he only smiled."
+    }
+   ]
   },
   {
    "id": "formal-reason-eumeuro",
@@ -5580,7 +5727,28 @@
    "example": "비가 많이 오므로 야외 행사를 취소합니다.",
    "example_en": "As it is raining heavily, the outdoor event is cancelled.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + 므로 · 어간(받침○) + 으므로 · 었으므로 (공식 이유)",
+   "mistakes": [
+    {
+     "wrong": "비가 많이 오느라 야외 행사를 취소합니다.",
+     "right": "비가 많이 오므로 야외 행사를 취소합니다."
+    },
+    {
+     "wrong": "위험하려고 들어가지 마십시오.",
+     "right": "위험하므로 들어가지 마십시오."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 많이 오므로 야외 행사를 취소합니다.",
+     "en": "As it is raining heavily, the outdoor event is cancelled."
+    },
+    {
+     "s": "위험하므로 들어가지 마십시오.",
+     "en": "It is dangerous; do not enter."
+    }
+   ]
   },
   {
    "id": "even-if-eul-mangjeong",
@@ -5591,7 +5759,28 @@
    "example": "굶을망정 남의 도움은 받지 않겠어요.",
    "example_en": "I would go hungry before I accepted help from others.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ망정 · 어간(받침○) + 을망정 (+ 비록 · 아무리 · 차라리)",
+   "mistakes": [
+    {
+     "wrong": "비록 가난하길망정 마음만은 부자예요.",
+     "right": "비록 가난할망정 마음만은 부자예요."
+    },
+    {
+     "wrong": "아무리 굶을수록 남의 물건에는 손대지 않겠어요.",
+     "right": "아무리 굶을망정 남의 물건에는 손대지 않겠어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비록 가난할망정 마음만은 부자예요.",
+     "en": "I may be poor, but at least my heart is rich."
+    },
+    {
+     "s": "굶을망정 남의 도움은 받지 않겠어요.",
+     "en": "I'd go hungry before accepting help from others."
+    }
+   ]
   },
   {
    "id": "besides-geoniwa",
@@ -5602,7 +5791,28 @@
    "example": "그 사람은 실력도 뛰어나거니와 성격도 좋습니다.",
    "example_en": "He is not only highly skilled but also good-natured.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간 + 거니와 · 었거니와 · N + (이)거니와 (+ 도 … 도)",
+   "mistakes": [
+    {
+     "wrong": "그 사람은 실력도 뛰어나거니는 성격도 좋습니다.",
+     "right": "그 사람은 실력도 뛰어나거니와 성격도 좋습니다."
+    },
+    {
+     "wrong": "이 책은 내용이 알차므로 디자인도 아름답습니다.",
+     "right": "이 책은 내용이 알차거니와 디자인도 아름답습니다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그 사람은 실력도 뛰어나거니와 성격도 좋습니다.",
+     "en": "He is not only highly skilled but also good-natured."
+    },
+    {
+     "s": "그는 노래도 잘하거니와 춤도 잘 춰요.",
+     "en": "He sings well and dances well too."
+    }
+   ]
   },
   {
    "id": "even-if-eun-deul",
