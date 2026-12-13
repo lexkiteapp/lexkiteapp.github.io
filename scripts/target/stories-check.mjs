@@ -48,8 +48,10 @@ const byLv = {}; for (const s of J.items || []) byLv[s.cefr] = (byLv[s.cefr] || 
 if ((J.items || []).length < MIN) bad.push(`cần ≥ ${MIN} truyện, có ${(J.items || []).length}`);
 if (process.env.LT_URL || process.argv.includes('--lt')) {
   if (!process.env.LT_URL) bad.push('thiếu LT_URL – cổng LanguageTool bắt buộc cho truyện ' + TL);
-  else { const u = [...new Set(texts.filter(Boolean))]; await ltPrefetch(process.env.LT_URL, TL_GEN[TL].lt, u);
-    for (const x of u) for (const m of await ltErrors(process.env.LT_URL, TL_GEN[TL].lt, x)) bad.push(`LanguageTool – ${m}: ${x}`); console.log(`LanguageTool: ${u.length} câu của truyện ${TL}`); }
+  else { // tên riêng nhân vật (Ama) không có trong từ điển LT → FR_SPELLING_RULE; hỏi LT với tên thay thế CÙNG giới (Emma) – ngữ pháp/chính tả phần còn lại vẫn kiểm đủ, không tắt luật, không bỏ câu
+    const NAME = { fr: [[/\bAma\b/g, 'Emma']] }[TL] || [], ask = x => NAME.reduce((t, [re, to]) => t.replace(re, to), x);
+    const u = [...new Set(texts.filter(Boolean))]; await ltPrefetch(process.env.LT_URL, TL_GEN[TL].lt, u.map(ask));
+    for (const x of u) for (const m of await ltErrors(process.env.LT_URL, TL_GEN[TL].lt, ask(x))) bad.push(`LanguageTool – ${m}: ${x}`); console.log(`LanguageTool: ${u.length} câu của truyện ${TL}`); }
 } else console.log('(bỏ qua LanguageTool – chưa có LT_URL; CI chạy đủ)');
 if (bad.length) { console.error(bad.join('\n')); console.error(`✗ ${bad.length} lỗi`); process.exit(1); }
 console.log(`✓ ${(J.items || []).length} truyện ${TL} OK`, JSON.stringify(byLv));
