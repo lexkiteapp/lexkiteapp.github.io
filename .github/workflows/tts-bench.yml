@@ -124,7 +124,7 @@ jobs:
         run: python3 scripts/tts-bench/score.py
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - name: Trang nghe mù A/B cũ ↔ mới (web/ab/tts: cần bản `old-prod` + `new-v3`)
+      - name: 'Trang nghe mù A/B cũ ↔ mới (cần old-prod và new-v3)'
         run: '[ -d .tts-bench/audio/old-prod ] && [ -d .tts-bench/audio/new-v3 ] && node scripts/audio-v3/ab-page.mjs .tts-bench/audio .tts-bench/score.json .tts-bench/ab-page || echo "thiếu old-prod hoặc new-v3 – bỏ qua trang A/B"'
       - uses: actions/upload-artifact@v4
         if: always()
