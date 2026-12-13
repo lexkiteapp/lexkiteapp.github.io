@@ -1,0 +1,562 @@
+{
+ "id": "city-s07-e09",
+ "kind": "comic",
+ "series": "city-s07",
+ "no": 9,
+ "level": "B1",
+ "title": "The Wind in the Market",
+ "summary": "A windy day rearranges a market stall, and an old photograph shows what really happened.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S07 - Case Files: Maple Street"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-49a0a93c",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Nora": "ama",
+  "Emma": "ama",
+  "Maya": "ama",
+  "Leo": "carlos",
+  "James": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Fallen Display",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "This vendor keeps photographs of our old neighborhood.",
+     "img": "c1-p01-05bda14d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Did you notice the fallen display?",
+     "img": "c1-p02-f9437bf6",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I am the vendor today, and something went wrong.",
+     "img": "c1-p03-79d48715",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I asked a volunteer to arrange the display.",
+     "img": "c1-p04-49c2b289",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I helped prepare it before the first customer arrived.",
+     "img": "c1-p05-de3790a6",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Could you explain why the frames are on the ground?",
+     "img": "c1-p06-915a053e",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I left them standing upright, not like this.",
+     "img": "c1-p07-d3a0cda5",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Do we have evidence of a mistake?",
+     "img": "c1-p08-39bce260",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should have checked before naming a suspect.",
+     "img": "c1-p09-ede8c4f9",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Let us count the frames before we move them.",
+     "img": "c1-p10-1510f9c3",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "One customer took a photograph earlier.",
+     "img": "c1-p11-b3b8c691",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That photograph might help us resolve this.",
+     "img": "c1-p12-ed2caff7",
+     "h": 810
+    }
+   ],
+   "words": [
+    "vendor",
+    "display",
+    "notice",
+    "customer",
+    "explain",
+    "evidence",
+    "mistake",
+    "suspect",
+    "photograph",
+    "resolve"
+   ],
+   "quiz": [
+    {
+     "q": "What fell?",
+     "options": [
+      "Picture frames",
+      "A bicycle",
+      "A chair"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Picture frames\"."
+    },
+    {
+     "q": "Who arranged the display?",
+     "options": [
+      "James",
+      "Leo",
+      "Nora"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Leo\"."
+    },
+    {
+     "q": "What might help?",
+     "options": [
+      "A ticket",
+      "A cup",
+      "A photograph"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"That photograph might help us resolve this.\""
+    }
+   ],
+   "clue": {
+    "at": 1,
+    "q": "What is lying beside the stand?"
+   },
+   "say": {
+    "q": "Ask why the frames fell.",
+    "a": [
+     "Could you explain why the frames fell?",
+     "Could you explain what happened?"
+    ]
+   }
+  },
+  {
+   "title": "A Moment in the Wind",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "Here is the photograph the customer shared with me.",
+     "img": "c2-p01-fe7511a4",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can we compare it with the display now?",
+     "img": "c2-p02-5b78376d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Notice the yellow pennants blowing sideways in this photograph.",
+     "img": "c2-p03-6871d4ad",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I did notice a sudden gust earlier.",
+     "img": "c2-p04-bbc60c8d",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "The cloth caught the wind like a sail.",
+     "img": "c2-p05-eb25ac87",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That is evidence, not just a guess.",
+     "img": "c2-p06-006750d1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "If we had watched the cloth, we might have understood sooner.",
+     "img": "c2-p07-d7603ed4",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Am I still your main suspect?",
+     "img": "c2-p08-bd10b44b",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "No, I made a mistake about you.",
+     "img": "c2-p09-2499cde6",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I should apologize for blaming you without evidence.",
+     "img": "c2-p10-1b392f89",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "No need to apologize again, just blame the wind next time.",
+     "img": "c2-p11-641bd08e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "It turned out that the wind moved the stand.",
+     "img": "c2-p12-da2c7529",
+     "h": 810
+    }
+   ],
+   "words": [
+    "customer",
+    "photograph",
+    "display",
+    "compare",
+    "notice",
+    "evidence",
+    "suspect",
+    "mistake",
+    "apologize"
+   ],
+   "quiz": [
+    {
+     "q": "What was blowing sideways?",
+     "options": [
+      "A door",
+      "Yellow pennants",
+      "A bicycle"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Notice the yellow pennants blowing sideways in this photograph.\""
+    },
+    {
+     "q": "What caused the fall?",
+     "options": [
+      "Leo",
+      "A customer",
+      "Wind"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Wind\"."
+    },
+    {
+     "q": "Who apologizes?",
+     "options": [
+      "Maya",
+      "James",
+      "Nora"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Maya\"."
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "What is blowing sideways in the photo?"
+   },
+   "say": {
+    "q": "Explain the cause of the fall.",
+    "a": [
+     "It turned out that the wind moved the stand.",
+     "The wind moved the stand."
+    ]
+   }
+  },
+  {
+   "title": "Putting Things Right",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "We can resolve this by securing the stand.",
+     "img": "c3-p01-12985e70",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let us compare these clips with the loose ones.",
+     "img": "c3-p02-1802e44d",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I can prepare the display again.",
+     "img": "c3-p03-a314026d",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The next customer deserves a tidy stall.",
+     "img": "c3-p04-ad94c2b9",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Did you notice this small sunflower in the old photograph?",
+     "img": "c3-p05-92c28775",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let me compare it with our six tokens.",
+     "img": "c3-p06-6a5a85d1",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The shape matches, even the carved center.",
+     "img": "c3-p07-7d72e810",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Could you explain why you collect these tokens?",
+     "img": "c3-p08-1eeba708",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "They appeared during six different neighborhood cases.",
+     "img": "c3-p09-65e2f6b2",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Perhaps the vendor who sold these frames remembers more.",
+     "img": "c3-p10-afca39a2",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I can explain where the photographs came from.",
+     "img": "c3-p11-48a7f1cd",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "We should have asked about the photographs first.",
+     "img": "c3-p12-83329996",
+     "h": 810
+    }
+   ],
+   "words": [
+    "resolve",
+    "compare",
+    "display",
+    "customer",
+    "photograph",
+    "notice",
+    "explain",
+    "vendor"
+   ],
+   "quiz": [
+    {
+     "q": "How is the stand secured?",
+     "options": [
+      "Ribbons",
+      "Books",
+      "Sandbags"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Sandbags\"."
+    },
+    {
+     "q": "What matches the tokens?",
+     "options": [
+      "A sunflower in a photo",
+      "A cup",
+      "A chair"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A sunflower in a photo\"."
+    },
+    {
+     "q": "Where are more photos?",
+     "options": [
+      "A bicycle",
+      "Wooden box",
+      "A bag"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Wooden box\"."
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What is beside the vintage photo?"
+   },
+   "say": {
+    "q": "Suggest a way to secure the stand.",
+    "a": [
+     "We can resolve this by securing the stand.",
+     "We can use sandbags."
+    ]
+   }
+  },
+  {
+   "title": "Someone in the Background",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "The original vendor donated this box years ago.",
+     "img": "c4-p01-603c75d8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could you explain why this photograph looks familiar?",
+     "img": "c4-p02-e2d5c6c4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Notice the woman behind the flower stall.",
+     "img": "c4-p03-625563fd",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "That is me, before my hair turned silver.",
+     "img": "c4-p04-b3adbde1",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "So our new suspect is a much younger Nora?",
+     "img": "c4-p05-7b1d9f86",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "You should not suspect someone for wearing a nice coat.",
+     "img": "c4-p06-1ca5f53e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should apologize if our questions make you uncomfortable.",
+     "img": "c4-p07-26f1a187",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "No mistake there, dear, I enjoy your curiosity.",
+     "img": "c4-p08-a9e3a1b7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "This photograph is evidence of an older sunflower tradition.",
+     "img": "c4-p09-2dff790c",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "To resolve that mystery, visit the tailor near the market.",
+     "img": "c4-p10-73c39c23",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could we compare the coat button with our tokens?",
+     "img": "c4-p11-066287b3",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, but some memories take time to explain.",
+     "img": "c4-p12-67ea7245",
+     "h": 810
+    }
+   ],
+   "words": [
+    "vendor",
+    "photograph",
+    "explain",
+    "notice",
+    "suspect",
+    "apologize",
+    "mistake",
+    "evidence",
+    "resolve",
+    "compare"
+   ],
+   "quiz": [
+    {
+     "q": "Who is in the old photo?",
+     "options": [
+      "Nora",
+      "Maya",
+      "Emma"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Nora\"."
+    },
+    {
+     "q": "What is on the coat?",
+     "options": [
+      "Silver bell",
+      "Sunflower button",
+      "Blue ribbon"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Sunflower button\"."
+    },
+    {
+     "q": "Where next?",
+     "options": [
+      "Airport",
+      "Park",
+      "Tailor"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Tailor\"."
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What motif is on the old coat button?"
+   },
+   "say": {
+    "q": "Ask about the familiar photograph.",
+    "a": [
+     "Could you explain why this photograph looks familiar?",
+     "Why does this photograph look familiar?"
+    ]
+   }
+  }
+ ]
+}
