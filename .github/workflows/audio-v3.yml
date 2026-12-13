@@ -11,8 +11,7 @@ on:
       shards: { description: 'Trần số shard (≤ 16)', default: '16' }
       retry_fail: { description: 'Thử lại câu từng trượt cổng', type: boolean, default: false }
 permissions:
-  contents: write
-  actions: read
+  contents: read
 concurrency:
   group: audio-v3-${{ github.ref }}
   cancel-in-progress: false
@@ -20,6 +19,7 @@ jobs:
   plan:
     runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
     timeout-minutes: 10
+    permissions: { contents: read, actions: read }   # shards.mjs đếm job đang chạy
     outputs:
       left: ${{ steps.c.outputs.left }}
       shards: ${{ steps.c.outputs.shards }}
@@ -71,14 +71,16 @@ jobs:
           LX_TIER: ${{ github.event.inputs.tier }}
           LX_LIMIT: ${{ github.event.inputs.limit || '600' }}
           LX_RETRY: ${{ github.event.inputs.retry_fail }}
+          SHARD: ${{ matrix.shard }}
+          TOTAL: ${{ strategy.job-total }}
         run: |
           [[ "$LX_TIER$LX_LIMIT" =~ ^[0-9]*$ ]] || exit 1
           A=""; [ -n "$LX_TIER" ] && A="--tier $LX_TIER"; [ "$LX_RETRY" = "true" ] && A="$A --retry-fail"
-          node scripts/audio-v3/todo.mjs $A --shard ${{ matrix.shard }}/${{ strategy.job-total }} --limit "$LX_LIMIT" --out .v3/todo.json
+          node scripts/audio-v3/todo.mjs $A --shard "$SHARD/$TOTAL" --limit "$LX_LIMIT" --out .v3/todo.json
       - name: Render + cổng chất lượng
-        env: { GITHUB_TOKEN: '${{ github.token }}' }   # torch.hub (UTMOS) gọi API GitHub
+        env: { GITHUB_TOKEN: '${{ github.token }}', SHARD: '${{ matrix.shard }}' }   # torch.hub (UTMOS) gọi API GitHub
         timeout-minutes: 200
-        run: python3 scripts/audio-v3/render.py --todo .v3/todo.json --out .media-out/audio/l --res .media-out/.v3/res-${{ matrix.shard }}.json --minutes 170
+        run: python3 scripts/audio-v3/render.py --todo .v3/todo.json --out .media-out/audio/l --res ".media-out/.v3/res-$SHARD.json" --minutes 170
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: 'av3-${{ matrix.shard }}', path: .media-out/, retention-days: 3, include-hidden-files: true }
@@ -105,21 +107,23 @@ jobs:
           mkdir -p ~/.ssh && chmod 700 ~/.ssh; ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
           printf '%s\n' "$K" > ~/.ssh/m2 && chmod 600 ~/.ssh/m2 && echo "MEDIA_KEY_M2=$HOME/.ssh/m2" >> "$GITHUB_ENV"
       - name: Đẩy mp3 -s3 lên kho media
+        env: { RUN_ID: '${{ github.run_id }}' }
         run: |
           [ -d .media-out/audio/l ] && ls .media-out/audio/l | head -1 | grep -q . || { echo "không có file mới"; exit 0; }
-          node scripts/media/push.mjs --src .media-out --kind audio --msg "audio/l: giọng tự nhiên -s3 (run ${{ github.run_id }})"
+          node scripts/media/push.mjs --src .media-out --kind audio --msg "audio/l: giọng tự nhiên -s3 (run $RUN_ID)"
       - name: Gộp chỉ mục -s3 + sổ trượt → main
         if: github.ref == 'refs/heads/main'
+        env: { LEFT: '${{ needs.plan.outputs.left }}' }
         run: |
           rm -f ~/.ssh/m2
-          bash scripts/ci/commit-regen.sh "Âm thanh: giọng tự nhiên -s3 (còn ${{ needs.plan.outputs.left }} câu trước lượt này) [CF-Pages-Skip]" \
+          bash scripts/ci/commit-regen.sh "Âm thanh: giọng tự nhiên -s3 (còn $LEFT câu trước lượt này) [CF-Pages-Skip]" \
             'node scripts/audio-v3/merge.mjs --src .media-out/audio/l .media-out/.v3/res-*.json' \
             web/audio/l/v3-fail.tsv web/cpack/audio/s3-index.js web/cpack/audio/s3-index-1.js web/cpack/audio/s3-index-2.js web/cpack/audio/s3-index-3.js extension/app/cpack/audio/s3-index.js extension/app/cpack/audio/s3-index-1.js extension/app/cpack/audio/s3-index-2.js extension/app/cpack/audio/s3-index-3.js
       - name: Chỉ mục → chính nhánh PR (dispatch ref=nhánh)
         if: github.ref != 'refs/heads/main'
-        env: { BR: '${{ github.ref_name }}' }
+        env: { BR: '${{ github.ref_name }}', LEFT: '${{ needs.plan.outputs.left }}' }
         run: |
           rm -f ~/.ssh/m2
-          bash scripts/ci/commit-regen-pr.sh "Âm thanh: giọng tự nhiên -s3 cho nhánh (còn ${{ needs.plan.outputs.left }} câu trước lượt này)" \
+          bash scripts/ci/commit-regen-pr.sh "Âm thanh: giọng tự nhiên -s3 cho nhánh (còn $LEFT câu trước lượt này)" \
             'node scripts/audio-v3/merge.mjs --src .media-out/audio/l .media-out/.v3/res-*.json' \
             web/audio/l/v3-fail.tsv web/cpack/audio/s3-index.js web/cpack/audio/s3-index-1.js web/cpack/audio/s3-index-2.js web/cpack/audio/s3-index-3.js extension/app/cpack/audio/s3-index.js extension/app/cpack/audio/s3-index-1.js extension/app/cpack/audio/s3-index-2.js extension/app/cpack/audio/s3-index-3.js
