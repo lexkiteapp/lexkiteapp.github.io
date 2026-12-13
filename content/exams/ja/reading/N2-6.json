@@ -1,0 +1,443 @@
+{
+ "v": 1,
+ "exam": "JLPT",
+ "lv": "N2",
+ "batch": 6,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ja-N2-6-n2-g1-1",
+   "ja-N2-6-n2-g2-1"
+  ],
+  "by": "Claude (AI tự soát: đúng một đáp án, evidence, why khớp nhãn; chưa có người soát)",
+  "date": "2026-12-13"
+ },
+ "passages": [
+  {
+   "pid": "n2-g1",
+   "type": "short",
+   "text": "ぼそぼそとしたひとりごとのような声だったけれども、それは明らかに彼の注意を引くように目論まれているのだと彼は知った。それらの言葉は父に向けてはうっかり言えない言葉に違いない。しかし彼ならばそれを耳にはさんで黙っているだろうし、そしてそれが結局小作人らにとって不為めにはならないのを小作人たちは知りぬいているらしかった。彼には父の態度と同様、小作人たちのこうした態度も快くなかった。東京を発つ時からなんとなくいらいらしていた心の底が、いよいよはっきり焦らつくのを彼は感じた。そして彼はすべてのことを思うままにぶちまけることのできない自分をその時も歯痒ゆく思った。",
+   "notes": [
+    {
+     "w": "歯痒ゆく",
+     "r": "はがゆく"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "親子",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card1143.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 24–24 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-6-n2-g1-1",
+     "section": "read",
+     "type": "short",
+     "q": "この場面で、「彼」は自分自身についてどのように感じていますか。",
+     "options": [
+      "思っていることを自由に口にできない自分を、もどかしく感じている",
+      "小作人たちの前で強く出られる自分に、満足を覚えている",
+      "父に何も言わずに東京を発った自分を、後悔している",
+      "小作人の言葉を聞き流してしまう自分を、恥ずかしく思っている"
+     ],
+     "answer": 0,
+     "evidence": "思うままにぶちまけることのできない自分をその時も歯痒ゆく思った",
+     "why": {
+      "en": "(1) He feels frustrated that he cannot say everything he thinks: 「思うままにぶちまけることのできない自分をその時も歯痒ゆく思った」",
+      "vi": "(1) Anh ta bực bội vì không thể nói hết những gì mình nghĩ: 「思うままにぶちまけることのできない自分をその時も歯痒ゆく思った」",
+      "es": "(1) Se siente impotente por no poder decir todo lo que piensa: 「思うままにぶちまけることのできない自分をその時も歯痒ゆく思った」",
+      "pt": "(1) Ele se sente impotente por não poder dizer tudo o que pensa: 「思うままにぶちまけることのできない自分をその時も歯痒ゆく思った」",
+      "fr": "(1) Il est frustré de ne pas pouvoir dire tout ce qu'il pense : 「思うままにぶちまけることのできない自分をその時も歯痒ゆく思った」",
+      "de": "(1) Er ärgert sich, nicht alles sagen zu können, was er denkt: 「思うままにぶちまけることのできない自分をその時も歯痒ゆく思った」",
+      "id": "(1) Ia kesal karena tidak bisa mengatakan semua yang dipikirkannya: 「思うままにぶちまけることのできない自分をその時も歯痒ゆく思った」",
+      "th": "(1) เขารู้สึกหงุดหงิดที่ไม่อาจพูดทุกอย่างที่คิดออกมาได้: 「思うままにぶちまけることのできない自分をその時も歯痒ゆく思った」",
+      "zh": "(1) 他因为不能把心里想的全都说出来而感到焦急懊恼：「思うままにぶちまけることのできない自分をその時も歯痒ゆく思った」",
+      "ja": "(1) 思っていることを自由に言えない自分をもどかしく感じている：「思うままにぶちまけることのできない自分をその時も歯痒ゆく思った」",
+      "ko": "(1) 생각하는 바를 마음껏 말하지 못하는 자신이 답답하다: 「思うままにぶちまけることのできない自分をその時も歯痒ゆく思った」",
+      "hi": "(1) वह जो सोचता है उसे खुलकर कह न पाने से खीझ रहा है: 「思うままにぶちまけることのできない自分をその時も歯痒ゆく思った」",
+      "ar": "(1) يشعر بالضيق لأنه لا يستطيع قول كل ما يفكر فيه: 「思うままにぶちまけることのできない自分をその時も歯痒ゆく思った」",
+      "ru": "(1) Он досадует, что не может высказать всё, что думает: 「思うままにぶちまけることのできない自分をその時も歯痒ゆく思った」",
+      "tr": "(1) Düşündüğü her şeyi söyleyemediği için bunalıyor: 「思うままにぶちまけることのできない自分をその時も歯痒ゆく思った」"
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-g2",
+   "type": "short",
+   "text": "然し兎に角あの土地は矢張り私に忘られないものとなってしまっている。この間も長く北海道にいたという人に会って話した時、あすこにいる間はいやな処だと思うことが度々あったが、離れて見ると何となくなつかしみの感ぜられる処だなといったら、その人も思っていたことを言い現わしてくれたというように、心から同意していた。長く住んでいた処はどんな処でもそういう気持を起させるものではあろうが、北海道という土地は特にそうした感じを与えるのではないかと私は思っている。",
+   "notes": [
+    {
+     "w": "矢張り",
+     "r": "やはり"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "北海道に就いての印象",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card50502.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 2–2 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-6-n2-g2-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は北海道という土地について、どのように考えていますか。",
+     "options": [
+      "住んでいる間も離れてからも、いやな処だという思いは変わらない",
+      "長く住んだ人にとって、離れてからなつかしく感じられる土地だ",
+      "長くいた人は、思っていたことを言い現わすのが難しくなる",
+      "北海道は他のどんな土地よりも、住みやすい処だと思う"
+     ],
+     "answer": 1,
+     "evidence": "北海道という土地は特にそうした感じを与えるのではないか",
+     "why": {
+      "en": "(2) Away from it, the place feels dear. The author thinks Hokkaido especially gives that feeling: 「北海道という土地は特にそうした感じを与えるのではないか」",
+      "vi": "(2) Rời xa rồi thì thấy nhớ. Tác giả cho rằng Hokkaido đặc biệt gợi cảm giác ấy: 「北海道という土地は特にそうした感じを与えるのではないか」",
+      "es": "(2) Una vez lejos, se siente nostalgia. El autor cree que Hokkaido da esa sensación en especial: 「北海道という土地は特にそうした感じを与えるのではないか」",
+      "pt": "(2) Longe dali, sente-se saudade. O autor acha que Hokkaido dá essa sensação em especial: 「北海道という土地は特にそうした感じを与えるのではないか」",
+      "fr": "(2) Une fois parti, on en a la nostalgie. L'auteur pense que Hokkaido donne surtout ce sentiment : 「北海道という土地は特にそうした感じを与えるのではないか」",
+      "de": "(2) Aus der Ferne wird der Ort vermisst. Der Autor meint, Hokkaido erwecke dieses Gefühl besonders: 「北海道という土地は特にそうした感じを与えるのではないか」",
+      "id": "(2) Setelah pergi, tempat itu dirindukan. Penulis mengira Hokkaido terutama memberi kesan itu: 「北海道という土地は特にそうした感じを与えるのではないか」",
+      "th": "(2) เมื่อจากมาแล้วจะรู้สึกคิดถึง ผู้เขียนคิดว่าฮอกไกโดให้ความรู้สึกนั้นเป็นพิเศษ: 「北海道という土地は特にそうした感じを与えるのではないか」",
+      "zh": "(2) 离开后会觉得怀念。作者认为北海道尤其给人这种感觉：「北海道という土地は特にそうした感じを与えるのではないか」",
+      "ja": "(2) 離れるとなつかしく感じられ、筆者は北海道が特にそうだと考えている：「北海道という土地は特にそうした感じを与えるのではないか」",
+      "ko": "(2) 떠나면 그리워진다. 필자는 홋카이도가 특히 그런 느낌을 준다고 생각한다: 「北海道という土地は特にそうした感じを与えるのではないか」",
+      "hi": "(2) दूर जाने पर जगह याद आती है। लेखक मानता है कि होक्काइदो खास तौर पर यह एहसास देता है: 「北海道という土地は特にそうした感じを与えるのではないか」",
+      "ar": "(2) بعد مغادرة المكان يحنّ المرء إليه. يرى الكاتب أن هوكايدو تمنح هذا الشعور بوجه خاص: 「北海道という土地は特にそうした感じを与えるのではないか」",
+      "ru": "(2) Вдали от места по нему скучают. Автор считает, что Хоккайдо особенно вызывает это чувство: 「北海道という土地は特にそうした感じを与えるのではないか」",
+      "tr": "(2) Uzaklaşınca yer özlenir. Yazar, Hokkaido'nun bu hissi özellikle verdiğini düşünüyor: 「北海道という土地は特にそうした感じを与えるのではないか」"
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-g4",
+   "type": "short",
+   "text": "母の芸術上の趣味は、自分でも短歌を作るくらいのことはするほどで、かなり豊かにもっている。今でも時々やっているが、若い時にはことに好んで腰折れを詠んでみずから娯んでいた。読書も好きであるが、これはハウスワイフということに制せられて、思うままにやらなかったようであるが、しかし暇があれば喜んで書物を手にする。私ども兄弟がそろってこういう方面に向かったことを考えると、母が文芸に一つの愛好心をもっていたことが影響しているだろうと思う。",
+   "notes": [
+    {
+     "w": "詠んで",
+     "r": "よんで"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "私の父と母",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card205.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 5–5 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-6-n2-g4-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は、自分たち兄弟が文芸の方面に向かった理由をどう考えていますか。",
+     "options": [
+      "母が子どもたちに文芸の勉強をするよう、強くすすめたから",
+      "母が短歌の会を作り、兄弟をそこに参加させていたから",
+      "母に文芸を愛する心があり、その影響を受けたのだろう",
+      "母が家事の合間に、読書の時間を子どもたちに与えてくれたから"
+     ],
+     "answer": 2,
+     "evidence": "母が文芸に一つの愛好心をもっていたことが影響しているだろうと思う",
+     "why": {
+      "en": "(3) The author says 「母が文芸に一つの愛好心をもっていたことが影響しているだろうと思う」. So the mother's love of literature is what he thinks influenced them.",
+      "vi": "(3) Tác giả viết 「母が文芸に一つの愛好心をもっていたことが影響しているだろうと思う」. Tức là tình yêu văn nghệ của mẹ được cho là đã ảnh hưởng đến anh em.",
+      "es": "(3) El autor escribe 「母が文芸に一つの愛好心をもっていたことが影響しているだろうと思う」. Es decir, el amor de la madre por la literatura los influyó.",
+      "pt": "(3) O autor escreve 「母が文芸に一つの愛好心をもっていたことが影響しているだろうと思う」. Ou seja, o amor da mãe pela literatura os influenciou.",
+      "fr": "(3) L'auteur écrit 「母が文芸に一つの愛好心をもっていたことが影響しているだろうと思う」. Donc l'amour de la mère pour la littérature les a influencés.",
+      "de": "(3) Der Autor schreibt 「母が文芸に一つの愛好心をもっていたことが影響しているだろうと思う」. Also hat die Liebe der Mutter zur Literatur sie beeinflusst.",
+      "id": "(3) Penulis menulis 「母が文芸に一つの愛好心をもっていたことが影響しているだろうと思う」. Jadi kecintaan ibu pada sastra dianggap memengaruhi mereka.",
+      "th": "(3) ผู้เขียนกล่าวว่า 「母が文芸に一つの愛好心をもっていたことが影響しているだろうと思う」 นั่นคือความรักวรรณกรรมของแม่มีอิทธิพลต่อพวกเขา",
+      "zh": "(3) 作者写道：「母が文芸に一つの愛好心をもっていたことが影響しているだろうと思う」。即母亲对文艺的喜爱影响了兄弟们。",
+      "ja": "(3) 筆者は「母が文芸に一つの愛好心をもっていたことが影響しているだろうと思う」と述べている。母の文芸好きが影響したと考えている。",
+      "ko": "(3) 필자는 「母が文芸に一つの愛好心をもっていたことが影響しているだろうと思う」라고 썼다. 어머니의 문예 사랑이 영향을 주었다고 본다.",
+      "hi": "(3) लेखक लिखते हैं: 「母が文芸に一つの愛好心をもっていたことが影響しているだろうと思う」। यानी माँ के साहित्य-प्रेम का प्रभाव पड़ा।",
+      "ar": "(3) يكتب الكاتب: 「母が文芸に一つの愛好心をもっていたことが影響しているだろうと思う」. أي أن حب الأم للأدب هو ما أثّر فيهم.",
+      "ru": "(3) Автор пишет: 「母が文芸に一つの愛好心をもっていたことが影響しているだろうと思う」. То есть на них повлияла любовь матери к литературе.",
+      "tr": "(3) Yazar şöyle yazıyor: 「母が文芸に一つの愛好心をもっていたことが影響しているだろうと思う」. Yani annenin edebiyat sevgisi onları etkilemiştir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-g5",
+   "type": "short",
+   "text": "ここは柔道の道場に使っていますが、時によると講談をやったり演説をやったりしますと云う相生さん自身の説明について、中を覗き込むと、なるほど道場にはちょうど好い建物がある。その奥に高座ができていて、いつでも寄席もしくは講演を開くような設備もある。講演てどんな講演ですかと聞き返したら、相生さんは、まあ内地から来られた人だとか何とかいうのを頼んでやりますと答えられた。ことによると、遠からぬうちに捕まって、ここへ引っ張り出されはしまいかと、その時すぐ気がついたが、真逆私はどうぞ廃しにして下さいと、頼まれもしないうちに断るのも失礼だと思って、はあなるほどと首肯いて通り過ぎた。",
+   "notes": [
+    {
+     "w": "云う",
+     "r": "いう"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "満韓ところどころ",
+    "author": "夏目漱石",
+    "died": 1916,
+    "url": "https://www.aozora.gr.jp/cards/000148/card781.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 118–118 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-6-n2-g5-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者が「はあなるほどと首肯いて通り過ぎた」のはなぜですか。",
+     "options": [
+      "講演を頼まれたら、喜んで引き受けたいと思ったから",
+      "まだ頼まれてもいないのに、先に断るのは失礼だと思ったから",
+      "道場の設備が思ったより立派で、すっかり感心したから",
+      "内地から来た人が講演をするのは当然だと納得したから"
+     ],
+     "answer": 1,
+     "evidence": "頼まれもしないうちに断るのも失礼だと思って",
+     "why": {
+      "en": "(2) The author fears being called to speak but thinks refusing before being asked is rude: 「頼まれもしないうちに断るのも失礼だと思って」.",
+      "vi": "(2) Tác giả lo bị gọi lên nói nhưng thấy từ chối khi chưa được nhờ là bất lịch sự: 「頼まれもしないうちに断るのも失礼だと思って」.",
+      "es": "(2) El autor teme que le pidan hablar, pero cree que rechazar antes de que se lo pidan es descortés: 「頼まれもしないうちに断るのも失礼だと思って」.",
+      "pt": "(2) O autor teme ser chamado a falar, mas acha rude recusar antes de ser convidado: 「頼まれもしないうちに断るのも失礼だと思って」.",
+      "fr": "(2) L'auteur craint d'être appelé à parler, mais juge impoli de refuser avant qu'on le lui demande : 「頼まれもしないうちに断るのも失礼だと思って」.",
+      "de": "(2) Der Autor fürchtet, zum Reden gebeten zu werden, hält Ablehnen vor einer Bitte aber für unhöflich: 「頼まれもしないうちに断るのも失礼だと思って」.",
+      "id": "(2) Penulis takut diminta berbicara, tetapi menolak sebelum diminta dianggap tidak sopan: 「頼まれもしないうちに断るのも失礼だと思って」.",
+      "th": "(2) ผู้เขียนกลัวถูกเรียกให้พูด แต่คิดว่าการปฏิเสธก่อนถูกขอเป็นการเสียมารยาท: 「頼まれもしないうちに断るのも失礼だと思って」",
+      "zh": "(2) 作者担心被拉上台演讲，但认为还没被请求就先拒绝很失礼：「頼まれもしないうちに断るのも失礼だと思って」。",
+      "ja": "(2) 筆者は講演を頼まれるかもと思うが、頼まれる前に断るのは失礼だと考えた：「頼まれもしないうちに断るのも失礼だと思って」。",
+      "ko": "(2) 필자는 강연을 부탁받을까 걱정했지만, 부탁받기 전에 거절하는 것은 실례라고 생각했다: 「頼まれもしないうちに断るのも失礼だと思って」.",
+      "hi": "(2) लेखक को बोलने के लिए बुलाए जाने का डर है, पर कहे जाने से पहले मना करना उसे अशिष्ट लगता है: 「頼まれもしないうちに断るのも失礼だと思って」।",
+      "ar": "(2) يخشى الكاتب أن يُطلب منه الحديث، لكنه يرى الرفض قبل الطلب أمرًا غير لائق: 「頼まれもしないうちに断るのも失礼だと思って」.",
+      "ru": "(2) Автор опасается, что его позовут выступать, но считает невежливым отказываться, пока не просили: 「頼まれもしないうちに断るのも失礼だと思って」.",
+      "tr": "(2) Yazar konuşmaya çağrılmaktan çekinir, ama istenmeden önce reddetmeyi kabalık sayar: 「頼まれもしないうちに断るのも失礼だと思って」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-g6",
+   "type": "short",
+   "text": "からすうりの花がおおかた開ききってしまうころになると、どこからともなく、ほとんどいっせいにたくさんの蛾が飛んで来てこの花をせせって歩く。無線電話で召集でもされたかと思うように一時にあちらからもこちらからも飛んで来るのである。これもおそらく蛾が一種の光度計を所有しているためであろうが、それにしても何町何番地のどの家のどの部分にからすうりの花が咲いているということを、前からちゃんと承知しており、またそこまでの通路をあらかじめすっかり研究しておいたかのように真一文字に飛んで来るのである。",
+   "notes": [
+    {
+     "w": "蛾",
+     "r": "が"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "からすうりの花と蛾",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2338.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 4–4 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-6-n2-g6-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は、からすうりの花に集まってくる蛾の様子をどのように述べていますか。",
+     "options": [
+      "蛾は花の甘い香りに引かれて、ばらばらの方向からゆっくり近づいて来る",
+      "蛾は人間が出す無線の合図に反応して、決まった場所へ集まって来る",
+      "蛾は昼のうちに花の場所を確かめておき、夕方に順番に飛んで来る",
+      "蛾は花の場所も道筋も前から知っていたかのように、一斉に真っすぐ飛んで来る"
+     ],
+     "answer": 3,
+     "evidence": "前からちゃんと承知しており、またそこまでの通路をあらかじめすっかり研究しておいた",
+     "why": {
+      "en": "(4) The author says the moths fly straight and all at once, as if they knew the flower's place and the route beforehand: 「前からちゃんと承知しており、またそこまでの通路をあらかじめすっかり研究しておいた」. The others do not match the passage.",
+      "vi": "(4) Tác giả nói bướm đêm bay thẳng tới cùng một lúc, như thể biết trước chỗ hoa và đường đi: 「前からちゃんと承知しており、またそこまでの通路をあらかじめすっかり研究しておいた」. Các lựa chọn khác không khớp đoạn văn.",
+      "es": "(4) El autor dice que las polillas vuelan en línea recta y a la vez, como si conocieran de antemano la flor y el camino: 「前からちゃんと承知しており、またそこまでの通路をあらかじめすっかり研究しておいた」. Las demás opciones no coinciden con el texto.",
+      "pt": "(4) O autor diz que as mariposas voam em linha reta e ao mesmo tempo, como se já conhecessem a flor e o caminho: 「前からちゃんと承知しており、またそこまでの通路をあらかじめすっかり研究しておいた」. As outras opções não combinam com o texto.",
+      "fr": "(4) L'auteur dit que les papillons de nuit arrivent tout droit et en même temps, comme s'ils connaissaient d'avance la fleur et le chemin : 「前からちゃんと承知しており、またそこまでの通路をあらかじめすっかり研究しておいた」. Les autres choix ne correspondent pas au texte.",
+      "de": "(4) Der Autor sagt, die Nachtfalter fliegen gleichzeitig geradewegs herbei, als kennten sie Blüte und Weg schon vorher: 「前からちゃんと承知しており、またそこまでの通路をあらかじめすっかり研究しておいた」. Die anderen Optionen passen nicht zum Text.",
+      "id": "(4) Penulis mengatakan ngengat terbang lurus dan serempak, seolah sudah lebih dulu tahu letak bunga dan jalannya: 「前からちゃんと承知しており、またそこまでの通路をあらかじめすっかり研究しておいた」. Pilihan lain tidak sesuai dengan teks.",
+      "th": "(4) ผู้เขียนบอกว่าผีเสื้อกลางคืนบินตรงมาพร้อมกัน ราวกับรู้ที่อยู่ของดอกไม้และเส้นทางล่วงหน้า: 「前からちゃんと承知しており、またそこまでの通路をあらかじめすっかり研究しておいた」 ตัวเลือกอื่นไม่ตรงกับเนื้อหา",
+      "zh": "(4) 作者说飞蛾像是事先就知道花的位置和路线一样，同时笔直地飞来：「前からちゃんと承知しており、またそこまでの通路をあらかじめすっかり研究しておいた」。其他选项与文章不符。",
+      "ja": "(4) 筆者は、蛾が花の場所も道筋も前から知っていたかのように一斉にまっすぐ飛んで来ると述べている：「前からちゃんと承知しており、またそこまでの通路をあらかじめすっかり研究しておいた」。他の選択肢は本文と合わない。",
+      "ko": "(4) 필자는 나방이 꽃의 위치와 길을 미리 알고 있었던 것처럼 한꺼번에 곧장 날아온다고 말한다: 「前からちゃんと承知しており、またそこまでの通路をあらかじめすっかり研究しておいた」. 다른 선택지는 본문과 맞지 않는다.",
+      "hi": "(4) लेखक कहता है कि पतंगे मानो फूल की जगह और रास्ता पहले से जानते हों, इस तरह एक साथ सीधे उड़ आते हैं: 「前からちゃんと承知しており、またそこまでの通路をあらかじめすっかり研究しておいた」। अन्य विकल्प पाठ से मेल नहीं खाते।",
+      "ar": "(4) يقول الكاتب إن الفراشات الليلية تطير مباشرة وفي وقت واحد كأنها تعرف مكان الزهرة وطريقها مسبقًا: 「前からちゃんと承知しており、またそこまでの通路をあらかじめすっかり研究しておいた」. الخيارات الأخرى لا تطابق النص.",
+      "ru": "(4) Автор говорит, что мотыльки летят прямо и одновременно, будто заранее знают место цветка и путь: 「前からちゃんと承知しており、またそこまでの通路をあらかじめすっかり研究しておいた」. Остальные варианты не соответствуют тексту.",
+      "tr": "(4) Yazar, güvelerin çiçeğin yerini ve yolunu önceden biliyormuş gibi aynı anda dosdoğru uçtuğunu söyler: 「前からちゃんと承知しており、またそこまでの通路をあらかじめすっかり研究しておいた」. Diğer seçenekler metinle uyuşmaz."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-g8",
+   "type": "short",
+   "text": "それで私は現在あるがままの相対性理論がどこまで保存されるかという事は一つの疑問になりうると思う。しかしこれに反して、どうしても疑問にならない唯一の確実な事実は、アインシュタインの相対性原理というものが現われ、研究され、少なくも大部分の当代の学界に明白な存在を認められたという事実である。これだけの事実はいかなる疑い深い人でも認めないわけにはいかないだろうと思う。",
+   "src": {
+    "kind": "aozora",
+    "work": "相対性原理側面観",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2343.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 31–31 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-6-n2-g8-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者が「どうしても疑問にならない唯一の確実な事実」と考えているのは何ですか。",
+     "options": [
+      "相対性原理が現れ、学界でその存在を認められたという事実",
+      "現在の形の相対性理論が今後もそのまま保存されるということ",
+      "疑い深い人々にも相対性理論の内容が正しく理解されたこと",
+      "相対性原理の研究が当時の学界の大部分から退けられたこと"
+     ],
+     "answer": 0,
+     "evidence": "大部分の当代の学界に明白な存在を認められた",
+     "why": {
+      "en": "(1) The author says it is certain that relativity was proposed, studied and its existence clearly recognized: 「大部分の当代の学界に明白な存在を認められた」.",
+      "vi": "(1) Tác giả khẳng định chắc chắn là thuyết tương đối đã xuất hiện, được nghiên cứu và được giới học thuật công nhận: 「大部分の当代の学界に明白な存在を認められた」.",
+      "es": "(1) El autor afirma como cierto que la relatividad surgió, se estudió y fue reconocida por el mundo académico: 「大部分の当代の学界に明白な存在を認められた」.",
+      "pt": "(1) O autor afirma ser certo que a relatividade surgiu, foi estudada e reconhecida pela academia: 「大部分の当代の学界に明白な存在を認められた」.",
+      "fr": "(1) L'auteur juge certain que la relativité est apparue, a été étudiée et reconnue par le monde savant : 「大部分の当代の学界に明白な存在を認められた」.",
+      "de": "(1) Der Autor hält für sicher, dass die Relativitätstheorie entstand, erforscht und von der Fachwelt anerkannt wurde: 「大部分の当代の学界に明白な存在を認められた」.",
+      "id": "(1) Penulis menegaskan pasti bahwa relativitas muncul, diteliti, dan diakui dunia akademik: 「大部分の当代の学界に明白な存在を認められた」.",
+      "th": "(1) ผู้เขียนยืนยันว่าแน่นอนว่าทฤษฎีสัมพัทธภาพเกิดขึ้น ถูกศึกษา และวงวิชาการยอมรับ: 「大部分の当代の学界に明白な存在を認められた」",
+      "zh": "(1) 作者认为确凿的事实是相对论出现、被研究并获得学界明确承认：「大部分の当代の学界に明白な存在を認められた」。",
+      "ja": "(1) 筆者は相対性原理が現れ、研究され、学界に存在を認められた事実を確実とする：「大部分の当代の学界に明白な存在を認められた」。",
+      "ko": "(1) 필자는 상대성 원리가 나타나 연구되고 학계에 존재를 인정받은 것을 확실한 사실로 본다: 「大部分の当代の学界に明白な存在を認められた」.",
+      "hi": "(1) लेखक के अनुसार निश्चित तथ्य यह है कि सापेक्षता सिद्धांत सामने आया, शोधित हुआ और विद्वानों ने माना: 「大部分の当代の学界に明白な存在を認められた」।",
+      "ar": "(1) يرى الكاتب أن المؤكد هو ظهور النسبية ودراستها واعتراف الأوساط العلمية بها: 「大部分の当代の学界に明白な存在を認められた」.",
+      "ru": "(1) Автор считает несомненным, что теория относительности появилась, изучалась и была признана учёными: 「大部分の当代の学界に明白な存在を認められた」.",
+      "tr": "(1) Yazar, görelilik kuramının ortaya çıktığını, incelendiğini ve bilim çevrelerince tanındığını kesin sayar: 「大部分の当代の学界に明白な存在を認められた」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-g9",
+   "type": "short",
+   "text": "踊る女の髪の毛のいろいろまちまちなのが当り前だがわれわれ日本人の眼には不思議である。近頃は日本人の顔がだんだんに西洋人に似てくるようで、銀座などを歩いているとあちらの映画スターに似たような顔つきをした男女を見かけることも珍しくないがただ髪の毛だけは、当り前のことだが皆申し合せたように真黒である。しかし、日本人の日常生活がだんだん西洋人のに近くなって一世紀二世紀と経つうちには髪の色もだんだん明るくなって行かないとも限らないであろう。",
+   "notes": [
+    {
+     "w": "一世紀二世紀と",
+     "r": "いっせいきにせいきと"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "マーカス・ショーとレビュー式教育",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card43258.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 13–13 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-6-n2-g9-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は、これから先の日本人の髪の色について、どのような可能性があると考えていますか。",
+     "options": [
+      "今の黒い色が変わらず、さらに濃くなっていく可能性",
+      "生活が西洋人に近づくにつれ、明るい色になっていく可能性",
+      "西洋人の映画スターをまねて、髪を染める人が増える可能性",
+      "髪の色よりも、顔つきのほうが先に西洋人に似てくる可能性"
+     ],
+     "answer": 1,
+     "evidence": "髪の色もだんだん明るくなって行かないとも限らない",
+     "why": {
+      "en": "(2) As daily life grows closer to Western life, hair color may gradually lighten: 「髪の色もだんだん明るくなって行かないとも限らない」.",
+      "vi": "(2) Khi đời sống ngày càng giống người phương Tây, màu tóc có thể dần sáng hơn: 「髪の色もだんだん明るくなって行かないとも限らない」.",
+      "es": "(2) A medida que la vida diaria se acerca a la occidental, el color del pelo podría aclararse poco a poco: 「髪の色もだんだん明るくなって行かないとも限らない」.",
+      "pt": "(2) À medida que a vida diária se aproxima da ocidental, a cor do cabelo pode ir ficando mais clara: 「髪の色もだんだん明るくなって行かないとも限らない」.",
+      "fr": "(2) À mesure que la vie quotidienne se rapproche de celle des Occidentaux, la couleur des cheveux pourrait s'éclaircir : 「髪の色もだんだん明るくなって行かないとも限らない」.",
+      "de": "(2) Wenn das Alltagsleben westlicher wird, könnte die Haarfarbe allmählich heller werden: 「髪の色もだんだん明るくなって行かないとも限らない」.",
+      "id": "(2) Seiring kehidupan sehari-hari makin mirip orang Barat, warna rambut bisa perlahan menjadi lebih terang: 「髪の色もだんだん明るくなって行かないとも限らない」.",
+      "th": "(2) เมื่อชีวิตประจำวันใกล้เคียงชาวตะวันตกมากขึ้น สีผมอาจค่อย ๆ สว่างขึ้น: 「髪の色もだんだん明るくなって行かないとも限らない」",
+      "zh": "(2) 随着日常生活越来越接近西方人，头发的颜色可能会逐渐变浅：「髪の色もだんだん明るくなって行かないとも限らない」。",
+      "ja": "(2) 生活が西洋人に近づけば、髪の色が次第に明るくなる可能性がある：「髪の色もだんだん明るくなって行かないとも限らない」。",
+      "ko": "(2) 일상생활이 서양인에 가까워지면 머리 색이 점차 밝아질 수 있다: 「髪の色もだんだん明るくなって行かないとも限らない」.",
+      "hi": "(2) दैनिक जीवन पश्चिमी लोगों जैसा होने पर बालों का रंग धीरे-धीरे हल्का हो सकता है: 「髪の色もだんだん明るくなって行かないとも限らない」.",
+      "ar": "(2) كلما اقتربت الحياة اليومية من حياة الغربيين قد يصبح لون الشعر أفتح تدريجيًا: 「髪の色もだんだん明るくなって行かないとも限らない」.",
+      "ru": "(2) По мере сближения быта с западным цвет волос может постепенно светлеть: 「髪の色もだんだん明るくなって行かないとも限らない」.",
+      "tr": "(2) Günlük yaşam Batılılara yaklaştıkça saç rengi yavaş yavaş açılabilir: 「髪の色もだんだん明るくなって行かないとも限らない」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-g10",
+   "type": "short",
+   "text": "ジャンの記録はすでに百年前にはある。もっともこの記録では、当時これが現存したものか、あるいは過去の事として書いたものか、あまり判然とはしない。そしてとにかくわれわれの現時はないと言われている。自分の幼時にこの事を話した老人は現に自分でこれを体験したかのごとく話したが、それは疑わしいとしても、この老人の頭の若かった時代にこの話がかなりの生々しい色彩をもって流布されていた事は確からしい。",
+   "notes": [
+    {
+     "w": "色彩",
+     "r": "しきさい"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "怪異考",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2344.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 12–12 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-6-n2-g10-1",
+     "section": "read",
+     "type": "short",
+     "q": "老人の話について、筆者はどのように考えていますか。",
+     "options": [
+      "老人が自分で体験したことなので、話の内容は間違いなく事実だと考えている",
+      "老人の話は疑わしいので、当時そのような話は広まっていなかったと考えている",
+      "百年前の記録に書かれているので、この話は今も現存していると考えている",
+      "老人の体験談は疑わしいが、話が当時かなり生々しく広まっていたのは確かだと考えている"
+     ],
+     "answer": 3,
+     "evidence": "この話がかなりの生々しい色彩をもって流布されていた事は確からしい",
+     "why": {
+      "en": "(4) The author doubts the old man's claim but says: 「この話がかなりの生々しい色彩をもって流布されていた事は確からしい」 The story was vividly circulated.",
+      "vi": "(4) Tác giả nghi ngờ lời ông lão nhưng nói: 「この話がかなりの生々しい色彩をもって流布されていた事は確からしい」 Câu chuyện từng lan truyền sống động.",
+      "es": "(4) El autor duda del anciano pero dice: 「この話がかなりの生々しい色彩をもって流布されていた事は確からしい」 La historia circulaba de forma vívida.",
+      "pt": "(4) O autor duvida do idoso, mas diz: 「この話がかなりの生々しい色彩をもって流布されていた事は確からしい」 A história circulava de forma vívida.",
+      "fr": "(4) L'auteur doute du vieil homme mais dit : 「この話がかなりの生々しい色彩をもって流布されていた事は確からしい」 L'histoire circulait de façon vivante.",
+      "de": "(4) Der Autor zweifelt den Alten an, sagt aber: 「この話がかなりの生々しい色彩をもって流布されていた事は確からしい」 Die Geschichte war lebhaft verbreitet.",
+      "id": "(4) Penulis meragukan lelaki tua itu, tetapi berkata: 「この話がかなりの生々しい色彩をもって流布されていた事は確からしい」 Kisahnya beredar dengan hidup.",
+      "th": "(4) ผู้เขียนสงสัยคำของชายชรา แต่กล่าวว่า 「この話がかなりの生々しい色彩をもって流布されていた事は確からしい」 เรื่องนี้แพร่หลายอย่างมีชีวิตชีวา",
+      "zh": "(4) 作者怀疑老人的说法，但写道：「この話がかなりの生々しい色彩をもって流布されていた事は確からしい」故事当时流传得相当生动。",
+      "ja": "(4) 老人の体験は疑わしいとしつつ、「この話がかなりの生々しい色彩をもって流布されていた事は確からしい」とあるので、この選択肢が正しい。",
+      "ko": "(4) 필자는 노인의 말을 의심하지만 「この話がかなりの生々しい色彩をもって流布されていた事は確からしい」라고 쓴다. 이야기가 생생히 퍼졌다는 뜻이다.",
+      "hi": "(4) लेखक वृद्ध की बात पर शक करता है, पर लिखता है: 「この話がかなりの生々しい色彩をもって流布されていた事は確からしい」 कहानी जीवंत रूप में फैली थी।",
+      "ar": "(4) يشك الكاتب في كلام الرجل المسن لكنه يقول: 「この話がかなりの生々しい色彩をもって流布されていた事は確からしい」 كانت القصة منتشرة بصورة حية.",
+      "ru": "(4) Автор сомневается в словах старика, но пишет: 「この話がかなりの生々しい色彩をもって流布されていた事は確からしい」 История ярко ходила в народе.",
+      "tr": "(4) Yazar yaşlı adamdan şüphe eder ama şöyle der: 「この話がかなりの生々しい色彩をもって流布されていた事は確からしい」 Hikâye canlı biçimde yayılmıştı."
+     }
+    }
+   ]
+  }
+ ]
+}
