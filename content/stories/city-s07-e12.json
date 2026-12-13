@@ -1,0 +1,561 @@
+{
+ "id": "city-s07-e12",
+ "kind": "comic",
+ "series": "city-s07",
+ "no": 12,
+ "level": "B1",
+ "title": "The Sunflower Fair",
+ "summary": "At the Sunflower Fair, the neighbours thank the quiet person behind the tokens.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S07 - Case Files: Maple Street"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-5a1a47c2",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Maya": "ama",
+  "Leo": "carlos",
+  "Victor": "carlos",
+  "Nora": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Final Token",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The fair looks wonderful. Shall we explore together?",
+     "img": "c1-p01-bd020398",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Our community certainly knows how to celebrate.",
+     "img": "c1-p02-a3912870",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "This fair is also a chance to appreciate our volunteers.",
+     "img": "c1-p03-87cb62c5",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "If we had more cake, I could celebrate twice.",
+     "img": "c1-p04-5adbee3a",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I brought the final token to the fair.",
+     "img": "c1-p05-5af9316b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you explain why the maker stayed anonymous?",
+     "img": "c1-p06-5f40a332",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The maker wanted to protect a generous tradition.",
+     "img": "c1-p07-c8e7a793",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should have asked about the tradition sooner.",
+     "img": "c1-p08-28f25173",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This tiny notch helped us solve the mystery.",
+     "img": "c1-p09-28fe1d87",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "That little flower holds a precious memory for me.",
+     "img": "c1-p10-0e948a40",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We can appreciate the gift without naming its maker.",
+     "img": "c1-p11-ebcbcd0b",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Could we talk somewhere quiet, together?",
+     "img": "c1-p12-e5850c05",
+     "h": 810
+    }
+   ],
+   "words": [
+    "fair",
+    "together",
+    "community",
+    "celebrate",
+    "appreciate",
+    "generous",
+    "tradition",
+    "solve",
+    "memory"
+   ],
+   "quiz": [
+    {
+     "q": "What did Victor bring?",
+     "options": [
+      "The final token",
+      "A bicycle",
+      "A cushion"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"I brought the final token to the fair.\""
+    },
+    {
+     "q": "What matches the mold?",
+     "options": [
+      "A blue cup",
+      "A notch on the token",
+      "A green ribbon"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A notch on the token\"."
+    },
+    {
+     "q": "Where does Nora want to talk?",
+     "options": [
+      "On stage",
+      "At the bakery",
+      "Somewhere quiet"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"Could we talk somewhere quiet, together?\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What small mark matches on both objects?"
+   },
+   "say": {
+    "q": "Ask why the maker stayed unknown.",
+    "a": [
+     "Could you explain why the maker stayed anonymous?"
+    ]
+   }
+  },
+  {
+   "title": "Nora’s Secret",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "It turned out that I was the anonymous giver.",
+     "img": "c2-p01-08ab0a2e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "You left every token? That was incredibly generous.",
+     "img": "c2-p02-1586e342",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I wanted our community to notice everyday kindness.",
+     "img": "c2-p03-8294679d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Now we can solve the last part of our mystery.",
+     "img": "c2-p04-b7fcd59d",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "My sister and I began this tradition years ago.",
+     "img": "c2-p05-a49fe64f",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Each flower carries a memory of someone helping.",
+     "img": "c2-p06-50f63624",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "She asked me to keep her identity anonymous.",
+     "img": "c2-p07-8f815844",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Thank you for your trust, Nora.",
+     "img": "c2-p08-28146149",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I appreciate your friendship more than any public applause.",
+     "img": "c2-p09-1e6e057a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should have respected your privacy from the start.",
+     "img": "c2-p10-71fc30a8",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Your generous gifts brought people together.",
+     "img": "c2-p11-23353485",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Let us celebrate quietly, without a speech.",
+     "img": "c2-p12-ce2138a3",
+     "h": 810
+    }
+   ],
+   "words": [
+    "generous",
+    "community",
+    "solve",
+    "tradition",
+    "memory",
+    "trust",
+    "appreciate",
+    "friendship",
+    "together",
+    "celebrate",
+    "applause"
+   ],
+   "quiz": [
+    {
+     "q": "Who left the tokens?",
+     "options": [
+      "Nora",
+      "Leo",
+      "James"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Nora\"."
+    },
+    {
+     "q": "Who kept her identity secret?",
+     "options": [
+      "Emma",
+      "Victor",
+      "Maya"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Victor\"."
+    },
+    {
+     "q": "What does Nora prefer?",
+     "options": [
+      "A public speech",
+      "A competition",
+      "A quiet celebration"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A quiet celebration\"."
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "How many tokens lie on the table?"
+   },
+   "say": {
+    "q": "Thank Nora for sharing her secret.",
+    "a": [
+     "Thank you for your trust, Nora."
+    ]
+   }
+  },
+  {
+   "title": "A Quiet Thank-you",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "We can celebrate your kindness without announcing your name.",
+     "img": "c3-p01-37fd092c",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Our community owes you a very quiet thank-you.",
+     "img": "c3-p02-56a03f66",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I appreciate that cake almost as much as your friendship.",
+     "img": "c3-p03-1e4e4de8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "If we had a bigger plate, Leo might share.",
+     "img": "c3-p04-2bf1230c",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "This final token belongs to everyone who helped.",
+     "img": "c3-p05-608a9a15",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Please keep it here as a memory of today.",
+     "img": "c3-p06-242a56b2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Your trust helped us solve more than little puzzles.",
+     "img": "c3-p07-7dd32c31",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "A generous gesture can change someone's entire day.",
+     "img": "c3-p08-3dd72ccc",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I learned that friendship sometimes means checking the facts.",
+     "img": "c3-p09-af1d2bd8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should have checked before blaming anyone.",
+     "img": "c3-p10-0791d627",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Let us keep this tradition alive together.",
+     "img": "c3-p11-3e688cd6",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Then our secret is safe, and our thanks are real.",
+     "img": "c3-p12-83ac7bab",
+     "h": 810
+    }
+   ],
+   "words": [
+    "celebrate",
+    "community",
+    "appreciate",
+    "friendship",
+    "memory",
+    "trust",
+    "solve",
+    "generous",
+    "tradition",
+    "together"
+   ],
+   "quiz": [
+    {
+     "q": "How do they thank Nora?",
+     "options": [
+      "Privately",
+      "Through a loudspeaker",
+      "With a contest"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Privately\"."
+    },
+    {
+     "q": "What does Nora leave on the table?",
+     "options": [
+      "A bicycle bell",
+      "The final token",
+      "Her glasses"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"This final token belongs to everyone who helped.\""
+    },
+    {
+     "q": "What did Leo learn?",
+     "options": [
+      "Hide the evidence",
+      "Avoid helping",
+      "Check the facts"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Check the facts\"."
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What is beside the seven tokens?"
+   },
+   "say": {
+    "q": "Suggest a way to continue the tradition.",
+    "a": [
+     "Let us keep this tradition alive together."
+    ]
+   }
+  },
+  {
+   "title": "One More Case",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "This fair has given us a wonderful memory.",
+     "img": "c4-p01-763da5d2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can celebrate friendship without solving another puzzle today.",
+     "img": "c4-p02-ced34f19",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I trust you both to continue helping our neighbors.",
+     "img": "c4-p03-925401de",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The old mold can stay with our community workshop.",
+     "img": "c4-p04-7848b09a",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I found a handmade gift beside the seed packet.",
+     "img": "c4-p05-6725fb77",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Could you explain why this paper has a key drawn on it?",
+     "img": "c4-p06-22101707",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Perhaps someone needs our help again.",
+     "img": "c4-p07-899113fa",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should have known our holiday would be short.",
+     "img": "c4-p08-bec69edb",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "A little mystery can bring people together.",
+     "img": "c4-p09-a455eb50",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can solve it tomorrow, one step at a time.",
+     "img": "c4-p10-c38f5476",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "First, let us appreciate the last piece of cake.",
+     "img": "c4-p11-1c17ea4e",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Too late. I call that a successful investigation!",
+     "img": "c4-p12-f3202151",
+     "h": 810
+    }
+   ],
+   "words": [
+    "fair",
+    "memory",
+    "celebrate",
+    "friendship",
+    "trust",
+    "community",
+    "together",
+    "solve",
+    "appreciate"
+   ],
+   "quiz": [
+    {
+     "q": "What is drawn on the paper?",
+     "options": [
+      "A key",
+      "A flower",
+      "A bicycle"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"Could you explain why this paper has a key drawn on it?\""
+    },
+    {
+     "q": "When will they investigate?",
+     "options": [
+      "Next year",
+      "Tomorrow",
+      "Immediately"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Tomorrow\"."
+    },
+    {
+     "q": "Who ate the last cake?",
+     "options": [
+      "Nora",
+      "Victor",
+      "Leo"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Leo\"."
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What pictogram appears on the paper?"
+   },
+   "say": {
+    "q": "Suggest when to investigate the new case.",
+    "a": [
+     "We can solve it tomorrow."
+    ]
+   }
+  }
+ ]
+}
