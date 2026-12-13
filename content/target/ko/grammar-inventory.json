@@ -5823,7 +5823,28 @@
    "example": "후회한들 소용없어요.",
    "example_en": "Even if you regret it, it is no use.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄴ들 · 어간(받침○) + 은들 · N + 인들 (ㄹ탈락: 안들·산들)",
+   "mistakes": [
+    {
+     "wrong": "후회하는들 소용없어요.",
+     "right": "후회한들 소용없어요."
+    },
+    {
+     "wrong": "아무리 좋은 약을 사는들 안 먹으면 효과가 없지요.",
+     "right": "아무리 좋은 약을 산들 안 먹으면 효과가 없지요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "후회한들 소용없어요.",
+     "en": "Even if you regret it, it is no use."
+    },
+    {
+     "s": "지금 가 본들 이미 문을 닫았을 거예요.",
+     "en": "Even if I go now, it will already be closed."
+    }
+   ]
   },
   {
    "id": "unable-da-motae",
@@ -5834,7 +5855,28 @@
    "example": "참다 못해 화를 냈어요.",
    "example_en": "Unable to hold back any longer, I lost my temper.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 다 못해 · 다가 못해 (+ 더니 · 까지 · 기까지 하다)",
+   "mistakes": [
+    {
+     "wrong": "그는 동생의 거짓말을 참았다 못해 화를 냈어요.",
+     "right": "그는 동생의 거짓말을 참다 못해 화를 냈어요."
+    },
+    {
+     "wrong": "한 시간을 기다리고 못해 제가 먼저 전화를 걸었어요.",
+     "right": "한 시간을 기다리다 못해 제가 먼저 전화를 걸었어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "참다 못해 화를 냈어요.",
+     "en": "Unable to hold back any longer, I lost my temper."
+    },
+    {
+     "s": "그의 태도는 불친절하다 못해 무례하기까지 했어요.",
+     "en": "His attitude was not just unfriendly but even rude."
+    }
+   ]
   },
   {
    "id": "keep-doing-noramyeon",
@@ -5845,7 +5887,28 @@
    "example": "이 길을 걷노라면 어린 시절이 떠올라요.",
    "example_en": "Walking down this road brings back my childhood.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 노라면 (시제 없음 · 이다 불가)",
+   "mistakes": [
+    {
+     "wrong": "이 길을 걷느라면 어린 시절이 떠올라요.",
+     "right": "이 길을 걷노라면 어린 시절이 떠올라요."
+    },
+    {
+     "wrong": "살아가노라서 좋은 날도 오겠지요.",
+     "right": "살아가노라면 좋은 날도 오겠지요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 길을 걷노라면 어린 시절이 떠올라요.",
+     "en": "Walking down this road brings back my childhood."
+    },
+    {
+     "s": "살아가노라면 좋은 날도 오겠지요.",
+     "en": "If we keep on living, good days will come too."
+    }
+   ]
   },
   {
    "id": "lest-eul-sera",
@@ -5856,7 +5919,28 @@
    "example": "아기가 깰세라 살금살금 걸었어요.",
    "example_en": "I walked on tiptoe so the baby would not wake.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ세라 · 어간(받침○) + 을세라 (시제 없음)",
+   "mistakes": [
+    {
+     "wrong": "아기가 깰까세라 살금살금 걸었어요.",
+     "right": "아기가 깰세라 살금살금 걸었어요."
+    },
+    {
+     "wrong": "넘어졌세라 아이의 손을 꼭 잡았어요.",
+     "right": "넘어질세라 아이의 손을 꼭 잡았어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "아기가 깰세라 살금살금 걸었어요.",
+     "en": "I walked on tiptoe so the baby would not wake."
+    },
+    {
+     "s": "넘어질세라 아이의 손을 꼭 잡았어요.",
+     "en": "I held the child's hand tightly so that he would not fall."
+    }
+   ]
   },
   {
    "id": "as-i-see-geondae",
@@ -5867,7 +5951,28 @@
    "example": "제가 보건대 이 계획은 무리가 있습니다.",
    "example_en": "In my view, this plan is unrealistic.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "생각하다·보다·듣다·바라다 어간 + 건대 (공식 서두)",
+   "mistakes": [
+    {
+     "wrong": "제가 보건데 이 계획은 무리가 있습니다.",
+     "right": "제가 보건대 이 계획은 무리가 있습니다."
+    },
+    {
+     "wrong": "생각하거든 그의 말이 옳은 듯합니다.",
+     "right": "생각하건대 그의 말이 옳은 듯합니다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "제가 보건대 이 계획은 무리가 있습니다.",
+     "en": "In my view, this plan is unrealistic."
+    },
+    {
+     "s": "바라건대 올해에는 모든 가정에 평화가 깃들기를.",
+     "en": "I hope that this year peace will settle on every family."
+    }
+   ]
   },
   {
    "id": "only-eul-ttareumida",
@@ -5878,7 +5983,28 @@
    "example": "도와주셔서 그저 감사할 따름입니다.",
    "example_en": "I can only say thank you for your help.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + (으)ㄹ 따름이다 · N + 일 따름이다 (+ 그저)",
+   "mistakes": [
+    {
+     "wrong": "도와주셔서 그저 감사하는 따름입니다.",
+     "right": "도와주셔서 그저 감사할 따름입니다."
+    },
+    {
+     "wrong": "이렇게 큰 상을 받다니 그저 영광인 따름입니다.",
+     "right": "이렇게 큰 상을 받다니 그저 영광일 따름입니다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "도와주셔서 그저 감사할 따름입니다.",
+     "en": "I can only say thank you for your help."
+    },
+    {
+     "s": "이제는 결과를 기다릴 따름입니다.",
+     "en": "All that is left now is to wait for the result."
+    }
+   ]
   },
   {
    "id": "to-the-point-eul-jigyeong",
@@ -5889,7 +6015,28 @@
    "example": "일이 너무 많아서 쓰러질 지경이에요.",
    "example_en": "I have so much work that I am about to collapse.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ 지경이다 · 어간(받침○) + 을 지경이다 (+ 아서 / 어서)",
+   "mistakes": [
+    {
+     "wrong": "일이 너무 많아서 쓰러질 겨를이에요.",
+     "right": "일이 너무 많아서 쓰러질 지경이에요."
+    },
+    {
+     "wrong": "배가 너무 고파서 죽 지경이에요.",
+     "right": "배가 너무 고파서 죽을 지경이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "일이 너무 많아서 쓰러질 지경이에요.",
+     "en": "I have so much work that I am about to collapse."
+    },
+    {
+     "s": "배가 너무 고파서 죽을 지경이에요.",
+     "en": "I am so hungry I could die."
+    }
+   ]
   },
   {
    "id": "good-thing-gie-mangjeongiji",
@@ -5900,7 +6047,28 @@
    "example": "우산을 가져왔기에 망정이지 비를 다 맞을 뻔했어요.",
    "example_en": "It's lucky I brought an umbrella; I'd have got soaked.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 았 / 었기에 망정이지 + 뻔했다 · 았을 거예요",
+   "mistakes": [
+    {
+     "wrong": "우산을 가져왔기에 망정은 비를 다 맞을 뻔했어요.",
+     "right": "우산을 가져왔기에 망정이지 비를 다 맞을 뻔했어요."
+    },
+    {
+     "wrong": "일찍 출발했기에 망정이지 비행기를 놓칠 뻔해요.",
+     "right": "일찍 출발했기에 망정이지 비행기를 놓칠 뻔했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "우산을 가져왔기에 망정이지 비를 다 맞을 뻔했어요.",
+     "en": "It's lucky I brought an umbrella; I'd have got soaked."
+    },
+    {
+     "s": "일찍 출발했기에 망정이지 비행기를 놓칠 뻔했어요.",
+     "en": "It's a good thing we left early; we nearly missed the flight."
+    }
+   ]
   }
  ]
 }

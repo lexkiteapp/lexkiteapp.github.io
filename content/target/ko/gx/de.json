@@ -3481,34 +3481,169 @@
  },
  "even-if-eun-deul": {
   "t": "-(으)ㄴ들 – selbst wenn; was nützt es",
-  "x": "Hänge ㄴ들 an Stämme auf Vokal und 은들 nach Konsonant; ㄹ-Stämme verlieren das ㄹ (알다 → 안들); Nomen nehmen 인들. Der erste Satz räumt ein, der zweite ist meist negativ oder eine rhetorische Frage: \"후회한들 소용없어요.\" (Selbst wenn du es bereust, nützt es nichts.) \"지금 가 본들 이미 문을 닫았을 거예요.\" (Selbst wenn ich jetzt hingehe, ist es schon geschlossen.) Oft mit 아무리 und mit 소용없다, 무슨 소용이에요 oder 어쩌겠어요. Klingt literarisch; gesprochen sagt man für „selbst wenn“ eher 어도 / 아도."
+  "x": "Hänge ㄴ들 an einen Stamm, der auf Vokal endet, und 은들 nach Konsonant; bei ㄹ-Stämmen fällt ㄹ weg (알다 → 안들); Nomen nehmen 인들. Der erste Satz ist ein Zugeständnis, der zweite meist eine verneinende oder rhetorische Antwort: \"후회한들 소용없어요.\" (Selbst wenn du es bereust, nützt es nichts.) \"지금 가 본들 이미 문을 닫았을 거예요.\" (Selbst wenn ich jetzt hingehe, hat es schon geschlossen.) Oft steht es mit 아무리 und mit 소용없다, 무슨 소용이에요 oder 어쩌겠어요. Es klingt literarisch; in der Umgangssprache sagt man 'selbst wenn' schlicht mit 어도 / 아도.",
+  "mw": [
+   "Die Endung nimmt das Attribut ㄴ, nicht 는: 후회한들.",
+   "Ein ㄹ-Stamm verliert ㄹ vor ㄴ들: 사다 wird hier zu 산들, nicht 사는들."
+  ],
+  "ow": {
+   "하는들": "하는들 verwendet das Präsens-Attribut 는; dieses Zugeständnis braucht das Attribut ㄴ, wie in 한들.",
+   "보는들": "보는들 verwendet das Präsens-Attribut 는; dieses Zugeständnis braucht das Attribut ㄴ, wie in 한들.",
+   "사는들": "사는들 verwendet das Präsens-Attribut 는; dieses Zugeständnis braucht das Attribut ㄴ, wie in 한들.",
+   "할들": "할들 verwendet das Zukunfts-Attribut ㄹ; dieses Zugeständnis braucht das Attribut ㄴ, wie in 한들.",
+   "볼들": "볼들 verwendet das Zukunfts-Attribut ㄹ; dieses Zugeständnis braucht das Attribut ㄴ, wie in 한들.",
+   "살들": "살들 verwendet das Zukunfts-Attribut ㄹ; dieses Zugeständnis braucht das Attribut ㄴ, wie in 한들.",
+   "보든들": "보든들 ist keine echte Form; dieses Zugeständnis braucht das Attribut ㄴ + 들, wie in 한들.",
+   "사든들": "사든들 ist keine echte Form; dieses Zugeständnis braucht das Attribut ㄴ + 들, wie in 한들.",
+   "하면서": "하면서 bedeutet 'während man etwas tut'; das Zugeständnis braucht ㄴ들 (후회한들).",
+   "이은들": "이은들 hängt 은 an ein Nomen, das auf Vokal endet; ein Nomen nimmt 인들 (부자인들).",
+   "이는들": "이는들 ist keine echte Form; ein Nomen nimmt 인들 (부자인들).",
+   "이라서": "이라서 bedeutet 'weil es ... ist'; das Zugeständnis braucht 인들 (부자인들)."
+  }
  },
  "unable-da-motae": {
   "t": "-다(가) 못해 – nicht mehr aushalten; so sehr, dass",
-  "x": "Hänge 다 못해 (oder 다가 못해) an den Stamm von Verb oder Adjektiv. Die Handlung oder der Zustand dauerte, bis der Sprecher es nicht mehr ertrug, und es folgte etwas Stärkeres; bei Adjektiven heißt es „nicht nur …, sondern sogar …“: \"참다 못해 화를 냈어요.\" (Ich konnte mich nicht mehr zurückhalten und wurde wütend.) \"그의 태도는 불친절하다 못해 무례하기까지 했어요.\" (Sein Verhalten war nicht nur unfreundlich, sondern sogar unhöflich.) Setze kein Vergangenheits-았 vor 다. Der zweite Satz ist eine stärkere Handlung oder ein stärkerer Zustand. 지 못해 („nicht … können“) ist ein anderes Muster."
+  "x": "Hänge 다 못해 (oder 다가 못해) an einen Verb- oder Adjektivstamm. Die Handlung oder der Zustand ging so lange, bis der Sprecher es nicht mehr aushielt, sodass etwas Stärkeres folgte; bei Adjektiven heißt es 'nicht nur ..., sondern sogar ...': \"참다 못해 화를 냈어요.\" (Ich konnte mich nicht länger zurückhalten und wurde wütend.) \"그의 태도는 불친절하다 못해 무례하기까지 했어요.\" (Sein Verhalten war nicht nur unfreundlich, sondern sogar unhöflich.) Setze kein Vergangenheits-았 vor 다. Der zweite Satz nennt eine stärkere Handlung oder einen stärkeren Zustand. 지 못해 ('nicht können') ist ein anderes Muster.",
+  "mw": [
+   "Vor 다 못해 steht keine Vergangenheitsendung: 참다 못해, nicht 참았다 못해.",
+   "Die Verbindung ist 다, nicht 고: 기다리다 못해."
+  ],
+  "ow": {
+   "아": "아 kann 다 in diesem Muster nicht ersetzen; der Stamm braucht 다 못해.",
+   "고": "고 kann 다 in diesem Muster nicht ersetzen; der Stamm braucht 다 못해.",
+   "면": "면 kann 다 in diesem Muster nicht ersetzen; der Stamm braucht 다 못해.",
+   "게": "게 kann 다 in diesem Muster nicht ersetzen; der Stamm braucht 다 못해.",
+   "았다 못해": "았다 못해 fügt vor 다 eine Zeit- oder Satzendung ein; der Stamm nimmt 다 direkt: 다 못해.",
+   "는다 못해": "는다 못해 fügt vor 다 eine Zeit- oder Satzendung ein; der Stamm nimmt 다 direkt: 다 못해.",
+   "아서 못해": "아서 못해 nennt einen Grund und bedeutet nicht 'nicht mehr aushalten können'; das Muster braucht 다 못해.",
+   "어서 못해": "어서 못해 nennt einen Grund und bedeutet nicht 'nicht mehr aushalten können'; das Muster braucht 다 못해.",
+   "아서": "아서 nennt einen Grund und bedeutet nicht 'nicht mehr aushalten können'; das Muster braucht 다 못해.",
+   "으면 못해": "으면 못해 ist kein echtes Muster; der Stamm braucht 다 못해.",
+   "고 못해": "고 못해 ist kein echtes Muster; der Stamm braucht 다 못해.",
+   "다가 못해": "다가 못해 ist eine zulässige, aber längere Variante; der Satz hier verlangt die kurze Form 다 못해."
+  }
  },
  "keep-doing-noramyeon": {
   "t": "-노라면 – wenn man weiter …; im Lauf der Zeit",
-  "x": "Hänge 노라면 an den Stamm eines Verbs (nicht mit 이다, ohne Tempus). Es sagt, dass sich bei fortgesetzter Handlung ein Ergebnis oder eine Einsicht einstellt, in literarischem Ton: \"이 길을 걷노라면 어린 시절이 떠올라요.\" (Wenn ich diesen Weg entlanggehe, denke ich an meine Kindheit.) \"살아가노라면 좋은 날도 오겠지요.\" (Wenn wir weiterleben, kommen auch wieder gute Tage.) Der Hauptsatz ist meist ein Gefühl, eine Erkenntnis oder eine Hoffnung. Das Subjekt ist der Sprecher oder Menschen allgemein. Gesprochen sagt man 다 보면."
+  "x": "Hänge 노라면 an einen Verbstamm (nicht an 이다, und ohne Zeitform). Es sagt, dass sich bei fortdauernder Handlung ein Ergebnis oder eine Einsicht einstellt, in literarischem Ton: \"이 길을 걷노라면 어린 시절이 떠올라요.\" (Wenn ich diese Straße entlanggehe, erinnere ich mich an meine Kindheit.) \"살아가노라면 좋은 날도 오겠지요.\" (Wenn wir weiterleben, kommen sicher auch gute Tage.) Der Hauptsatz drückt meist ein Gefühl, eine Einsicht oder eine hoffnungsvolle Erwartung aus. Handelnder ist der Sprecher oder man allgemein. In der gesprochenen Sprache nimmt man stattdessen 다 보면.",
+  "mw": [
+   "Die Endung ist 노라면; 느라면 ist eine Falschschreibung (느라 ist ein anderes Muster).",
+   "면 muss direkt auf 노라 folgen: 살아가노라면, nicht 살아가노라서."
+  ],
+  "ow": {
+   "노라서": "노라서 nennt einen Grund; das Muster 'wenn man ... weitermacht' braucht 노라면.",
+   "노라서는": "노라서는 nennt einen Grund; das Muster 'wenn man ... weitermacht' braucht 노라면.",
+   "느라면": "느라면 ist keine echte Form; das Muster ist 노라면.",
+   "노라야": "노라야 ist keine echte Form; das Muster ist 노라면.",
+   "노라는": "노라는 ist keine echte Form; das Muster ist 노라면.",
+   "노라다": "노라다 ist keine echte Form; das Muster ist 노라면.",
+   "노랍니다": "노랍니다 ist keine echte Form; das Muster ist 노라면.",
+   "라면": "라면 bedeutet nach einem Nomen 'wenn es ... ist'; nach einem Verbstamm braucht das Muster 노라면.",
+   "자마자": "자마자 bedeutet 'sobald'; das Muster 'wenn man ... weitermacht' braucht 노라면.",
+   "느라고": "느라고 bedeutet 'weil man mit ... beschäftigt ist'; das Muster braucht 노라면.",
+   "려다가": "려다가 bedeutet 'wollte gerade, aber'; das Muster braucht 노라면.",
+   "도록": "도록 bedeutet 'damit' oder 'bis'; das Muster braucht 노라면.",
+   "려거든": "려거든 bedeutet 'wenn du vorhast'; das Muster braucht 노라면.",
+   "려면": "려면 bedeutet 'wenn du vorhast'; das Muster braucht 노라면."
+  }
  },
  "lest-eul-sera": {
   "t": "-(으)ㄹ세라 – aus Angst, dass; damit nicht",
-  "x": "Nach Endkonsonant 을세라, nach Vokal ㄹ세라. Der Sprecher fürchtet, dass etwas Unerwünschtes eintritt; der Hauptsatz beschreibt deshalb eine vorsichtige Handlung, um das zu vermeiden: \"아기가 깰세라 살금살금 걸었어요.\" (Ich ging auf Zehenspitzen, damit das Baby nicht aufwachte.) \"넘어질세라 아이의 손을 꼭 잡았어요.\" (Ich hielt die Hand des Kindes fest, damit es nicht hinfiel.) Es ist literarisch. Der erste Satz bleibt in der einfachen Stammform (ohne Vergangenheit), der Hauptsatz ist eine reale Handlung, kein Befehl und kein Vorschlag. Gesprochen verwendet man (으)ㄹ까 봐."
+  "x": "Hänge 을세라 an einen Stamm mit Endkonsonant und ㄹ세라 nach Vokal. Der Sprecher fürchtet, dass etwas Unerwünschtes geschehen könnte, daher beschreibt der Hauptsatz ein vorsichtiges Handeln, um es zu verhindern: \"아기가 깰세라 살금살금 걸었어요.\" (Ich ging auf Zehenspitzen, damit das Baby nicht aufwacht.) \"넘어질세라 아이의 손을 꼭 잡았어요.\" (Ich hielt die Hand des Kindes fest, damit es nicht hinfällt.) Es ist literarisch. Der erste Satz bleibt in der schlichten Stammform (keine Vergangenheit), und der Hauptsatz ist eine echte Handlung, kein Befehl und kein Vorschlag. Gesprochen nimmt man (으)ㄹ까 봐.",
+  "mw": [
+   "Das Muster hat kein 까 und keine Vergangenheitsendung: 깰세라, nicht 깰까세라.",
+   "Nimm das Zukunfts-Attribut ㄹ, nicht das vergangene: 넘어질세라, nicht 넘어졌세라."
+  ],
+  "ow": {
+   "세라고": "세라고 fügt eine zusätzliche Endung an; das Muster endet bei 세라, angehängt an einen Stamm mit dem Attribut ㄹ.",
+   "세라서": "세라서 fügt eine zusätzliche Endung an; das Muster endet bei 세라, angehängt an einen Stamm mit dem Attribut ㄹ.",
+   "을세라": "을세라 steht nach einem Stamm mit Endkonsonant; dieser Stamm endet auf Vokal (oder ㄹ), also nimmt er ㄹ세라.",
+   "지세라": "지세라 ist keine echte Form; der Stamm braucht vor 세라 das Attribut ㄹ: 질세라.",
+   "질까세라": "질까세라 fügt fälschlich 까 hinzu; das Muster ist 질세라.",
+   "졌세라": "졌세라 setzt eine Vergangenheitsendung vor 세라; der Stamm bleibt ohne Zeitform: 질세라.",
+   "ㄹ세라": "ㄹ세라 steht nach Vokal; dieser Stamm endet auf Konsonant, also nimmt er 을세라.",
+   "을까세라": "을까세라 fügt fälschlich 까 hinzu; das Muster ist 을세라.",
+   "었세라": "었세라 setzt eine Vergangenheitsendung vor 세라; der Stamm bleibt ohne Zeitform: 을세라.",
+   "걸리세라": "걸리세라 fehlt das Attribut ㄹ; das Muster ist 걸릴세라.",
+   "걸렸세라": "걸렸세라 setzt eine Vergangenheitsendung vor 세라; der Stamm bleibt ohne Zeitform: 걸릴세라.",
+   "걸릴까세라": "걸릴까세라 fügt fälschlich 까 hinzu; das Muster ist 걸릴세라.",
+   "았세라": "았세라 setzt eine Vergangenheitsendung vor 세라; der Stamm bleibt ohne Zeitform: 을세라."
+  }
  },
  "as-i-see-geondae": {
   "t": "-건대 – meiner Ansicht nach; wie ich sehe",
-  "x": "Hänge 건대 an Verben des Denkens, Sehens, Hörens oder Hoffens (보다, 생각하다, 짐작하다, 바라다). Der Sprecher eröffnet mit seinem Standpunkt und gibt dann ein Urteil oder einen Wunsch, in förmlicher Rede und Schrift: \"제가 보건대 이 계획은 무리가 있습니다.\" (Meiner Ansicht nach ist dieser Plan unrealistisch.) \"바라건대 올해에는 모든 가정에 평화가 깃들기를.\" (Ich hoffe, dass in diesem Jahr Frieden in jede Familie einkehrt.) Es ist kein allgemeiner Konnektor. Schreibe 건대, nicht die häufige Fehlschreibung 건데. Typische Wendungen: 생각하건대, 보건대, 듣건대, 바라건대."
+  "x": "Hänge 건대 an ein Verb des Denkens, Sehens, Hörens oder Hoffens (보다, 생각하다, 짐작하다, 바라다). Der Sprecher eröffnet mit seinem Standpunkt und nennt dann ein Urteil oder einen Wunsch, in formeller Rede und Schrift: \"제가 보건대 이 계획은 무리가 있습니다.\" (Meiner Ansicht nach ist dieser Plan unrealistisch.) \"바라건대 올해에는 모든 가정에 평화가 깃들기를.\" (Ich hoffe, dass in diesem Jahr Frieden in jede Familie einkehrt.) Es ist kein allgemeines Satzverbindungsmuster. Schreibe 건대, nicht die häufige Falschschreibung 건데. Typische feste Wendungen: 생각하건대, 보건대, 듣건대, 바라건대.",
+  "mw": [
+   "Schreibe 건대, nicht 건데: 보건대.",
+   "거든 bedeutet 'wenn (es stimmt)'; die Eröffnung des Standpunkts des Sprechers ist 건대."
+  ],
+  "ow": {
+   "건데": "건데 ist eine häufige Falschschreibung; die geschriebene Form des Musters ist 건대.",
+   "거든": "거든 bedeutet in der Rede 'wenn' oder nennt einen Grund; die Standpunkt-Eröffnung ist 건대.",
+   "니까만": "니까만 ist kein echtes Muster; die Standpunkt-Eröffnung ist 건대.",
+   "기대": "기대 bedeutet 'Erwartung'; die an ein Verb gehängte Standpunkt-Eröffnung ist 건대.",
+   "거대": "거대 bedeutet 'riesig'; die an ein Verb gehängte Standpunkt-Eröffnung ist 건대.",
+   "건대는": "건대는 fügt eine Themapartikel hinzu; die Eröffnung ist einfach 건대.",
+   "도록": "도록 bedeutet 'damit' oder 'bis'; die Standpunkt-Eröffnung ist 건대."
+  }
  },
  "only-eul-ttareumida": {
   "t": "-(으)ㄹ 따름이다 – nur noch; nichts als",
-  "x": "Hänge (으)ㄹ 따름이다 an ein Verb oder Adjektiv, oder 일 따름이다 an ein Nomen. Der Sprecher hat nichts weiter zu sagen oder zu tun als dieses Gefühl oder diese Handlung; förmlich, oft mit 그저: \"도와주셔서 그저 감사할 따름입니다.\" (Ich kann nur Danke sagen für Ihre Hilfe.) \"이렇게 큰 상을 받다니 그저 영광일 따름입니다.\" (Einen so großen Preis zu erhalten, ist einfach eine Ehre.) Gleiche Bedeutung wie -(으)ㄹ 뿐이다, aber förmlicher, häufig in Reden und Dankesworten. Nicht für schlichte Tatsachen wie „es gibt nur eins“ verwenden."
+  "x": "Hänge (으)ㄹ 따름이다 an ein Verb oder Adjektiv, oder 일 따름이다 an ein Nomen. Der Sprecher hat nicht mehr zu sagen oder zu tun als dieses Gefühl oder diese Handlung; es ist formell und steht oft mit 그저: \"도와주셔서 그저 감사할 따름입니다.\" (Für Ihre Hilfe kann ich nur danken.) \"이렇게 큰 상을 받다니 그저 영광일 따름입니다.\" (Einen so großen Preis zu erhalten, ist wahrlich eine Ehre.) Es hat denselben Sinn wie -(으)ㄹ 뿐이다, klingt aber förmlicher und ist in Reden und Dankesworten üblich. Nimm es nicht für schlichte Tatsachen wie 'es gibt nur eins'.",
+  "mw": [
+   "Das Attribut vor 따름 ist das Zukunfts-ㄹ, nicht 는: 감사할 따름입니다.",
+   "Ein Nomen nimmt 일 (die ㄹ-Form von 이다), nicht 인: 영광일 따름입니다."
+  ],
+  "ow": {
+   "하는": "하는 ist das falsche Attribut oder Nominalisierung; vor 따름 braucht der Stamm das Attribut ㄹ, wie in 할.",
+   "했던": "했던 ist das falsche Attribut oder Nominalisierung; vor 따름 braucht der Stamm das Attribut ㄹ, wie in 할.",
+   "하기": "하기 ist das falsche Attribut oder Nominalisierung; vor 따름 braucht der Stamm das Attribut ㄹ, wie in 할.",
+   "인": "인 ist vor 따름 nicht die richtige Form von 이다; ein Nomen braucht 일.",
+   "이다": "이다 ist vor 따름 nicht die richtige Form von 이다; ein Nomen braucht 일.",
+   "임": "임 ist vor 따름 nicht die richtige Form von 이다; ein Nomen braucht 일.",
+   "때문": "때문 bedeutet 'weil'; das Muster 'nichts als' braucht 따름.",
+   "수록": "수록 bedeutet 'je mehr ..., desto mehr'; das Muster 'nichts als' braucht 따름.",
+   "적": "적 bedeutet 'Zeit' oder 'Erfahrung'; das Muster 'nichts als' braucht 따름."
+  }
  },
  "to-the-point-eul-jigyeong": {
   "t": "-(으)ㄹ 지경이다 – so weit, dass; kurz davor",
-  "x": "Hänge (으)ㄹ 지경이다 an ein Verb oder Adjektiv. Es beschreibt einen so extremen Zustand, dass gleich etwas Drastisches geschieht, meist mit einem Begründungssatz: \"일이 너무 많아서 쓰러질 지경이에요.\" (Ich habe so viel Arbeit, dass ich gleich zusammenbreche.) \"배가 너무 고파서 죽을 지경이에요.\" (Ich habe solchen Hunger, dass ich fast sterbe.) Die Vergangenheit 지경이었다 beschreibt, wie es damals war. Meist beschreibt es eine negative oder schwierige Lage, und 지경 ist ein Nomen, steht also nach dem Modifikator 을/ㄹ. Eine mildere Alternative ist 정도."
+  "x": "Hänge (으)ㄹ 지경이다 an ein Verb oder Adjektiv. Es beschreibt einen so extremen Zustand, dass gleich etwas Drastisches passiert, meist mit einem Begründungssatz: \"일이 너무 많아서 쓰러질 지경이에요.\" (Ich habe so viel Arbeit, dass ich gleich zusammenbreche.) \"배가 너무 고파서 죽을 지경이에요.\" (Ich habe so einen Hunger, dass ich fast sterbe.) Die Vergangenheit 지경이었다 beschreibt, wie es damals war. Es beschreibt meist eine negative oder schwierige Lage, und 지경 ist ein Nomen, daher steht davor das Attribut 을/ㄹ. Eine mildere Alternative ist 정도.",
+  "mw": [
+   "겨를 bedeutet 'Muße, freie Zeit'; das Nomen für den Extremzustand ist 지경.",
+   "Nach Konsonant lautet das Attribut 을: 죽을 지경이에요."
+  ],
+  "ow": {
+   "겨를": "겨를 bedeutet 'Muße' (-(으)ㄹ 겨를이 없다); das Nomen für den Extremzustand ist 지경.",
+   "수": "수 gehört zu -(으)ㄹ 수 있다 (können); das Nomen für den Extremzustand ist 지경.",
+   "리": "리 gehört zu -(으)ㄹ 리가 없다 (unmöglich); das Nomen für den Extremzustand ist 지경.",
+   "ㄹ": "ㄹ ist das Attribut für einen Stamm auf Vokal; dieser Stamm 죽 endet auf Konsonant, also nimmt er 을.",
+   "기": "기 ist eine Nominalisierung und passt nicht vor 지경; das Attribut ist ㄹ / 을.",
+   "으면": "으면 bedeutet 'wenn'; vor 지경 braucht der Stamm das Attribut ㄹ / 을.",
+   "듯": "듯 bedeutet 'als ob'; das Nomen für den Extremzustand ist 지경.",
+   "채": "채 bedeutet 'in diesem Zustand'; das Nomen für den Extremzustand ist 지경.",
+   "적": "적 bedeutet 'Zeit' oder 'Erfahrung'; das Nomen für den Extremzustand ist 지경."
+  }
  },
  "good-thing-gie-mangjeongiji": {
   "t": "-기에 망정이지 – ein Glück, dass …; sonst",
-  "x": "Hänge 기에 망정이지 an einen Stamm in Vergangenheit oder Gegenwart (았기에 망정이지 ist am häufigsten). Der erste Teil nennt eine glückliche Tatsache; der zweite sagt, was ohne sie geschehen wäre: \"우산을 가져왔기에 망정이지 비를 다 맞을 뻔했어요.\" (Zum Glück hatte ich einen Schirm dabei, sonst wäre ich nass geworden.) \"일찍 출발했기에 망정이지 비행기를 놓칠 뻔했어요.\" (Zum Glück sind wir früh losgefahren, sonst hätten wir den Flug verpasst.) Der zweite Satz ist meist 뻔했다 oder ein „sonst“-Satz. 었으니 망정이지 ist eine gesprochene Variante. Es drückt Erleichterung aus, keinen Vorwurf."
+  "x": "Hänge 기에 망정이지 an einen Stamm in Vergangenheit oder Gegenwart (am häufigsten ist 았기에 망정이지). Der erste Teil nennt einen glücklichen Umstand, der zweite sagt, was ohne ihn passiert wäre: \"우산을 가져왔기에 망정이지 비를 다 맞을 뻔했어요.\" (Zum Glück habe ich einen Schirm mitgebracht; sonst wäre ich nass geworden.) \"일찍 출발했기에 망정이지 비행기를 놓칠 뻔했어요.\" (Gut, dass wir früh losgefahren sind; wir hätten fast den Flug verpasst.) Der zweite Satz enthält meist 뻔했다 oder ein 'sonst'. 었으니 망정이지 ist eine gesprochene Variante. Sie drückt Erleichterung aus, keinen Vorwurf.",
+  "mw": [
+   "Die feste Wendung endet auf 망정이지, nicht 망정은: 가져왔기에 망정이지.",
+   "뻔했다 steht immer in der Vergangenheit: 놓칠 뻔했어요, nicht 뻔해요."
+  ],
+  "ow": {
+   "망정이라": "망정이라 ist nicht die feste Endung dieser Wendung; es muss 망정이지 heißen.",
+   "망정은": "망정은 ist nicht die feste Endung dieser Wendung; es muss 망정이지 heißen.",
+   "망정으로": "망정으로 ist nicht die feste Endung dieser Wendung; es muss 망정이지 heißen.",
+   "뻔해요": "뻔해요 ist nicht die richtige Form; dieser Satz mit 'beinahe passiert' steht in der Vergangenheit: 뻔했어요.",
+   "뻔하세요": "뻔하세요 ist nicht die richtige Form; dieser Satz mit 'beinahe passiert' steht in der Vergangenheit: 뻔했어요.",
+   "뻔했다요": "뻔했다요 ist nicht die richtige Form; dieser Satz mit 'beinahe passiert' steht in der Vergangenheit: 뻔했어요.",
+   "뻔하겠어요": "뻔하겠어요 ist nicht die richtige Form; dieser Satz mit 'beinahe passiert' steht in der Vergangenheit: 뻔했어요.",
+   "길에": "길에 bedeutet 'auf dem Weg zu'; der Satz mit dem glücklichen Umstand braucht 기에.",
+   "기도": "기도 bedeutet 'auch tun' oder 'sogar'; der Satz mit dem glücklichen Umstand braucht 기에.",
+   "더니": "더니 erinnert an eine beobachtete Veränderung; der Satz mit dem glücklichen Umstand braucht 기에.",
+   "기만": "기만 bedeutet 'nur tun'; der Satz mit dem glücklichen Umstand braucht 기에."
+  }
  }
 }
