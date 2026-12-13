@@ -218,7 +218,7 @@
      "type": "short",
      "q": "庄兵衛は、喜助について何に気がつきましたか。",
      "options": [
-      "ふつうの人ができない、満足して止まることをしている",
+      "ふつうの人には難しい、今あるもので満足することができている",
       "人は先のことを考えないので、喜助もなにも考えていない",
       "喜助はたくわえを多くするため、休まずはたらき続けている",
       "喜助は病気がなおらないので、これから先を心配している"
@@ -281,7 +281,7 @@
      "evidence": "その上条が明治十四年に自火で焼けた時、僕も焼け出された一人であった",
      "why": {
       "en": "(3) The narrator says 「その上条が明治十四年に自火で焼けた時」: the boarding house burned the next year, and he was burned out, so he remembers the year.",
-      "vi": "(3) Người kể nói 「その上条が明治十四年に自火で焼けた時」: năm sau nhà trọ bị cháy và anh cũng mất chỗ ở, nên anh nhớ rõ năm đó.",
+      "vi": "(3) Người kể nói 「その上条が明治十四年に自火で焼けた時」: năm sau nhà trọ bị cháy và anh cũng mất chỗ ở, nên anh nhớ rõ sự việc xảy ra vào năm trước vụ cháy.",
       "es": "(3) El narrador dice 「その上条が明治十四年に自火で焼けた時」: la pensión se incendió al año siguiente y él se quedó sin casa, por eso recuerda el año.",
       "pt": "(3) O narrador diz 「その上条が明治十四年に自火で焼けた時」: a pensão pegou fogo no ano seguinte e ele ficou desabrigado, por isso lembra o ano.",
       "fr": "(3) Le narrateur dit 「その上条が明治十四年に自火で焼けた時」 : la pension a brûlé l'année suivante et il a été sinistré, d'où son souvenir de l'année.",
@@ -359,8 +359,8 @@
    "text": "僕はいまだに泣き声を絶たない雌の河童に同情しましたから、そっと肩を抱えるようにし、部屋の隅の長椅子へつれていきました。そこには二歳か三歳かの河童が一匹、何も知らずに笑っているのです。僕は雌の河童の代わりに子どもの河童をあやしてやりました。するといつか僕の目にも涙のたまるのを感じました。僕が河童の国に住んでいるうちに涙というものをこぼしたのは前にもあとにもこの時だけです。",
    "notes": [
     {
-     "w": "雌の",
-     "r": "めすの"
+     "w": "雌",
+     "r": "めす"
     },
     {
      "w": "一匹",
@@ -471,12 +471,12 @@
    "text": "船のほうは、その通り陽気だが、波止場のほうはなかなかそうはいかない。どっちを見ても泣いている人が、大ぜいある。君のおかあさんも、泣いていられた。妹たちも泣いていたらしい。涙は見えなくとも、泣かないばかりの顔は、そこにもここにもある。ことに、フロックコオトに山高帽子をかぶった、年よりの異人が、手をあげて、船の方を招くようなまねをしていたのは、はなはだ小説らしい心もちがした。",
    "notes": [
     {
-     "w": "船のほ",
-     "r": "ふねのほ"
+     "w": "船",
+     "r": "ふね"
     },
     {
-     "w": "君のお",
-     "r": "きみのお"
+     "w": "君",
+     "r": "きみ"
     }
    ],
    "src": {
@@ -498,7 +498,7 @@
      "options": [
       "なみだをながしていたおかあさん",
       "ないていたいもうとたち",
-      "ぼうしの年よりの外国人",
+      "ぼうしをかぶった年よりの外国人",
       "小説をかいていた男の人"
      ],
      "answer": 2,
@@ -577,60 +577,6 @@
       "ar": "(4) يقول النص إنه عندما تكون إرادته قوية يُخرج صوتًا لطيفًا جدًا: 「いかにもやさしい声を出した」.",
       "ru": "(4) В тексте сказано, что при сильной воле он говорит очень мягким голосом: 「いかにもやさしい声を出した」.",
       "tr": "(4) Metin, iradesi güçlü olduğunda çok yumuşak bir ses çıkardığını söyler: 「いかにもやさしい声を出した」."
-     }
-    }
-   ]
-  },
-  {
-   "pid": "n3-gyunabe",
-   "type": "short",
-   "text": "箸のすばしこい本能の人は娘の親ではない。親でないのに、たまさか箸の運動に娘が成功しても叱りはしない。\n人は猿よりも進化している。\n四本の箸は、すばしこくなっている男の手と、すばしこくなろうとしている娘の手とに使役せられているのに、今二本の箸はとうとう動かずにしまった。\n永遠に渇している目は、依然として男の顔に注がれている。世に苦味走ったという質の男の顔に注がれている。",
-   "notes": [
-    {
-     "w": "箸",
-     "r": "はし"
-    }
-   ],
-   "src": {
-    "kind": "aozora",
-    "work": "牛鍋",
-    "author": "森鷗外",
-    "died": 1922,
-    "url": "https://www.aozora.gr.jp/cards/000129/card3615.html",
-    "license": "public-domain",
-    "date": "2026-12-13",
-    "edit": "trích nguyên văn đoạn 34–37 của bản Aozora (4 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
-   },
-   "items": [
-    {
-     "id": "ja-N3-2-n3-gyunabe-1",
-     "section": "read",
-     "type": "short",
-     "q": "この文章で、長い間ずっと同じところを見ている目は、だれの顔を見ていますか。",
-     "options": [
-      "娘の親の顔",
-      "男の人の顔",
-      "猿のような顔",
-      "自分の顔"
-     ],
-     "answer": 1,
-     "evidence": "依然として男の顔に注がれている",
-     "why": {
-      "en": "(2) The text says the eyes are still fixed on the man's face: 依然として男の顔に注がれている.",
-      "vi": "(2) Văn bản nói đôi mắt vẫn đang đổ dồn vào mặt người đàn ông: 依然として男の顔に注がれている.",
-      "es": "(2) El texto dice que los ojos siguen fijos en el rostro del hombre: 依然として男の顔に注がれている.",
-      "pt": "(2) O texto diz que os olhos continuam fixos no rosto do homem: 依然として男の顔に注がれている.",
-      "fr": "(2) Le texte dit que les yeux restent fixés sur le visage de l'homme : 依然として男の顔に注がれている.",
-      "de": "(2) Der Text sagt, dass die Augen weiterhin auf das Gesicht des Mannes gerichtet sind: 依然として男の顔に注がれている.",
-      "id": "(2) Teks menyebut mata itu masih tertuju pada wajah si pria: 依然として男の顔に注がれている.",
-      "th": "(2) ข้อความบอกว่าสายตายังจับจ้องที่ใบหน้าของผู้ชาย: 依然として男の顔に注がれている.",
-      "zh": "(2) 文中说目光依然落在男人的脸上：依然として男の顔に注がれている。",
-      "ja": "(2) 本文に「依然として男の顔に注がれている」とあり、目は男の人の顔に向いています。",
-      "ko": "(2) 본문에 눈이 여전히 남자의 얼굴에 쏠려 있다고 나옵니다: 依然として男の顔に注がれている.",
-      "hi": "(2) पाठ कहता है कि आँखें अब भी आदमी के चेहरे पर टिकी हैं: 依然として男の顔に注がれている.",
-      "ar": "(2) يقول النص إن العينين ما زالتا مثبتتين على وجه الرجل: 依然として男の顔に注がれている.",
-      "ru": "(2) В тексте сказано, что глаза по-прежнему устремлены на лицо мужчины: 依然として男の顔に注がれている.",
-      "tr": "(2) Metin gözlerin hâlâ adamın yüzüne dikili olduğunu söyler: 依然として男の顔に注がれている."
      }
     }
    ]
