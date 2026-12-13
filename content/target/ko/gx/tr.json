@@ -765,11 +765,59 @@
  },
  "batchim-reading": {
   "t": "받침 – son ünsüzler",
-  "x": "받침, hece bloğunun altındaki ünsüzdür. Sözcük sonunda veya başka ünsüzden önce yalnız yedi ses duyulur: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. Sondaki ㅅ, ㅈ, ㅊ, ㅌ, ㅎ ㄷ gibi, ㅍ ise ㅂ gibi okunur: 옷 옫, 앞 압 okunur. Patlamalı sesler açılmaz. Ekler de buna bağlıdır. Alıştırma: \"저는 한국어를 공부해요.\" (Korece çalışıyorum.) \"꽃 옆에 앉아요.\" (Çiçeğin yanına oturuyorum.)"
+  "x": "받침, hece bloğunun altındaki ünsüzdür. Kelime sonunda veya başka bir ünsüzden önce yalnızca yedi ses duyulur: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. Bu yüzden sonda ㅅ, ㅈ, ㅊ, ㅌ, ㅎ ㄷ gibi, ㅍ ise ㅂ gibi okunur: 옷 옫, 앞 ise 압 diye okunur. Ünsüzler patlatılmadan söylenir. Ekler de buna bağlıdır. Alıştırma: \"저는 한국어를 공부해요.\" (Kore dilini öğreniyorum.) \"꽃 옆에 앉아요.\" (Çiçeğin yanına oturuyorum.) Unutmayın: yazılan harf değişmez; yalnızca ses sadeleşir, bu yüzden yazım ile okunuş birbirinden farklıdır.",
+  "mw": [
+   "Yazım 옷 olarak kalır, ama kelime sonundaki ses 옷 değil, 옫 olur.",
+   "앞 sözcüğündeki sondaki ㅍ, ㅂ gibi okunur: 압, 아프 değil."
+  ],
+  "ow": {
+   "군": "군 ㄴ ile biter, bu farklı bir sestir; 한국어 için ㄱ ile biten bir hece gerekir: 국.",
+   "굴": "굴 ㄹ ile biter, bu farklı bir sestir; 한국어 için ㄱ ile biten bir hece gerekir: 국.",
+   "궁": "궁 ㅇ ile biter, bu farklı bir sestir; 한국어 için ㄱ ile biten bir hece gerekir: 국.",
+   "고": "고 heceyi kapatan bir ünsüze sahip değildir; 한국어 için ㄱ ile biten bir hece gerekir: 국.",
+   "규": "규 sondaki ünsüze sahip değildir ve ünlüsü farklıdır; 한국어 için 국 gerekir.",
+   "꾜": "꾜 gergin bir ünsüzle başlar ve sondaki ünsüzü yoktur; 학교 için 교 gerekir.",
+   "가": "가 farklı bir ek biçimidir; 꽃 (ünsüzle biten sözcük) sonrasında özne eki 이 olur.",
+   "는": "는 konu ekidir, özne eki değildir; cümlede 꽃 sonrasında 이 gerekir.",
+   "을": "을 nesne ekidir; cümlede 꽃 sonrasında özne eki 이 gerekir.",
+   "밤": "밤 ㅁ ile biter, bu yüzden başka bir sözcük (gece) olur; bibimbap için 밥 gerekir.",
+   "바": "바 sondaki ünsüze sahip değildir, bu yüzden pilav sözcüğü değildir; bibimbap için 밥 gerekir.",
+   "발": "발 ㄹ ile biter, bu yüzden ayak demektir; bibimbap için 밥 gerekir.",
+   "산": "산 ㄴ ile biter, bu yüzden dağ demektir; 책상 için 상 gerekir.",
+   "사": "사 sondaki ünsüze sahip değildir; 책상 için ㅇ ile biten bir hece gerekir: 상.",
+   "삼": "삼 ㅁ ile biter, bu yüzden üç demektir; 책상 için ㅇ ile biten bir hece gerekir: 상.",
+   "무": "무 sondaki ünsüze sahip değildir; 신문 için ㄴ ile biten bir hece gerekir: 문.",
+   "물": "물 ㄹ ile biter, bu yüzden su demektir; 신문 için ㄴ ile biten bir hece gerekir: 문.",
+   "묵": "묵 ㄱ ile biter, bu yüzden başka bir sözcük olur; 신문 için 문 gerekir."
+  }
  },
  "liaison-yeoneum": {
   "t": "연음 – sesleri bağlama",
-  "x": "Hece ünsüzle bitip sonraki hece sessiz ㅇ ile başlarsa ünsüz sonraki heceye geçer. 한국어 한구거, 음악 으막 gibi duyulur. Ekler bunu tetikler: \"'꽃이'는 꼬치라고 읽어요.\" ('꽃이' 꼬치 diye okunur.) \"옷을 입어요.\" (Giysi giyiyorum.) Burada sondaki ses değil özgün ünsüz geri gelir: 옷이 오시'dir. Sondaki ㅇ geçmez; ayrı anlamlı bir sözcükten önce ses önce nötrleşir: 옷 안 오단 olur."
+  "x": "Bir hece ünsüzle bitiyor ve sonraki hece sessiz ㅇ ile başlıyorsa, ünsüz sonraki heceye kayar. Bu yüzden 한국어 한구거, 음악 으막 gibi okunur. Ekler ve çekimler bunu tetikler: \"'꽃이'는 꼬치라고 읽어요.\" ('꽃이' 꼬치 diye okunur.) \"옷을 입어요.\" (Giysi giyiyorum.) Burada sondaki sadeleşmiş ses değil, asıl ünsüz geri gelir: 옷이 오시 olur. Sondaki ㅇ kaymaz; ayrı bir içerik sözcüğünden önce ise ses önce nötrleşir: 옷 안 오단 olur. Kısacası yazılış ile okunuş burada da farklıdır.",
+  "mw": [
+   "Ünlüyle başlayan ekle asıl ünsüz kayar: 꽃이 꼬치 olur, 꼬이 değil.",
+   "Kayan, nötr ㄷ değil asıl ㅅ ünsüzüdür: 옷이 오시 olur."
+  ],
+  "ow": {
+   "꼬이": "꼬이 sondaki ㅊ ünsüzünü tamamen düşürür; bağlama onu sonraki heceye taşır: 꼬치.",
+   "꼳이": "꼳이 nötrleşmiş ㄷ sesini kullanır ve onu kaydırmaz; ünlü ekle gerçek ünsüz kayar: 꼬치.",
+   "꼬츠": "꼬츠 ekin ünlüsünü yanlış verir; 이 eki ünlüsünü korur: 꼬치.",
+   "밥울": "밥울 ekini 울 yapar, bu Korece'de bir ek değildir; nesne eki 을 'dir ve okunuşu 바블 olur.",
+   "밥을": "밥을 yazımdır, okunuş değildir; bağlama ㅂ'yi sonraki heceye kaydırır: 바블.",
+   "바프": "바프 sondaki ㅂ'yi ㅍ diye okur ve eki düşürür; doğru okunuş 바블 'dür.",
+   "으막이": "으막이 bağlama olmayan yazım biçimidir; ㄱ sonraki heceye kayar: 으마기.",
+   "으마키": "으마키 ㄱ'yi ㅋ yapar, bu farklı bir sestir; doğru okunuş 으마기 'dir.",
+   "으막기": "으막기 ㄱ'yi ilk hecede tutar ve ikinciye de ekler; bağlama onu kaydırır: 으마기.",
+   "오치": "오치 ㅅ'yi ㅊ yapar, bu farklı bir sestir; 이 ile okunuş 오시 olur.",
+   "옷시": "옷시 sondaki ünsüzü koruyan yazıma benzer bir biçimdir; bağlama ㅅ'yi kaydırır: 오시.",
+   "옫이": "옫이 nötrleşmiş ㄷ sesini kullanır ve kaydırmaz; ünlü ekle gerçek ünsüz ㅅ kayar: 오시.",
+   "한굳어": "한굳어 ㄱ'yi ㄷ'ye nötrleştirir, bu yanlıştır; ㄱ sonraki heceye kayar: 한구거.",
+   "한국어": "한국어 yazımdır, okunuş değildir; bağlama ㄱ'yi sonraki heceye kaydırır: 한구거.",
+   "한구커": "한구커 sessiz ㅇ'yi ㅋ'ye çevirir; doğru okunuş 한구거 'dir.",
+   "나체": "나체 ㅈ'yi ㅊ yapar, bu farklı bir sestir; 에 ile okunuş 나제 olur.",
+   "낟에": "낟에 ㅈ'yi ㄷ'ye nötrleştirir ve kaydırmaz; gerçek ünsüz kayar: 나제.",
+   "나세": "나세 ㅈ'yi ㅅ yapar, bu farklı bir sestir; doğru okunuş 나제 'dir."
+  }
  },
  "past-negative": {
   "t": "안 …았어요, -지 않았어요 – yapmadı",

@@ -765,11 +765,59 @@
  },
  "batchim-reading": {
   "t": "받침 – phụ âm cuối (patchim)",
-  "x": "받침 là phụ âm nằm dưới đáy một ô âm tiết. Ở cuối từ hoặc trước phụ âm khác chỉ nghe được bảy âm: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. Vì thế ㅅ, ㅈ, ㅊ, ㅌ, ㅎ ở cuối đọc như ㄷ, còn ㅍ đọc như ㅂ: 옷 đọc là 옫, 앞 đọc là 압. Âm tắc không bật hơi ra. Việc chọn tiểu từ cũng phụ thuộc vào patchim. Luyện đọc: \"저는 한국어를 공부해요.\" (Tôi học tiếng Hàn.) \"꽃 옆에 앉아요.\" (Tôi ngồi cạnh hoa.)"
+  "x": "받침 là phụ âm nằm ở cuối (dưới) khối âm tiết. Ở cuối từ hoặc trước một phụ âm khác, chỉ nghe được bảy âm: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. Vì vậy ㅅ, ㅈ, ㅊ, ㅌ, ㅎ ở cuối đọc như ㄷ, còn ㅍ đọc như ㅂ: 옷 đọc là 옫, 앞 đọc là 압. Âm cuối không bật hơi. Trợ từ cũng phụ thuộc vào điều này. Luyện tập: \"저는 한국어를 공부해요.\" (Tôi học tiếng Hàn.) \"꽃 옆에 앉아요.\" (Tôi ngồi cạnh những bông hoa.) Hãy nhớ rằng chữ viết vẫn giữ nguyên; chỉ có âm được đơn giản hóa, nên chính tả và cách phát âm khác nhau.",
+  "mw": [
+   "Chính tả vẫn là 옷, nhưng âm ở cuối từ là 옫, không phải 옷.",
+   "ㅍ cuối trong 앞 được phát âm là ㅂ: 압, không phải 아프."
+  ],
+  "ow": {
+   "군": "군 kết thúc bằng ㄴ, là một âm khác; 한국어 cần âm tiết kết thúc bằng ㄱ: 국.",
+   "굴": "굴 kết thúc bằng ㄹ, là một âm khác; 한국어 cần âm tiết kết thúc bằng ㄱ: 국.",
+   "궁": "궁 kết thúc bằng ㅇ, là một âm khác; 한국어 cần âm tiết kết thúc bằng ㄱ: 국.",
+   "고": "고 không có phụ âm cuối; 한국어 cần âm tiết kết thúc bằng ㄱ: 국.",
+   "규": "규 không có phụ âm cuối và có nguyên âm khác; 한국어 cần 국.",
+   "꾜": "꾜 bắt đầu bằng phụ âm căng và không có phụ âm cuối; 학교 cần 교.",
+   "가": "가 là dạng trợ từ khác; sau 꽃 (kết thúc bằng phụ âm) trợ từ chủ ngữ là 이.",
+   "는": "는 là trợ từ chủ đề, không phải trợ từ chủ ngữ; câu cần 이 sau 꽃.",
+   "을": "을 là trợ từ tân ngữ; câu cần trợ từ chủ ngữ 이 sau 꽃.",
+   "밤": "밤 kết thúc bằng ㅁ nên thành một từ khác (đêm); bibimbap cần 밥.",
+   "바": "바 không có phụ âm cuối nên không phải từ chỉ cơm; bibimbap cần 밥.",
+   "발": "발 kết thúc bằng ㄹ nên có nghĩa là bàn chân; bibimbap cần 밥.",
+   "산": "산 kết thúc bằng ㄴ nên có nghĩa là núi; 책상 cần 상.",
+   "사": "사 không có phụ âm cuối; 책상 cần âm tiết kết thúc bằng ㅇ: 상.",
+   "삼": "삼 kết thúc bằng ㅁ nên có nghĩa là số ba; 책상 cần âm tiết kết thúc bằng ㅇ: 상.",
+   "무": "무 không có phụ âm cuối; 신문 cần âm tiết kết thúc bằng ㄴ: 문.",
+   "물": "물 kết thúc bằng ㄹ nên có nghĩa là nước; 신문 cần âm tiết kết thúc bằng ㄴ: 문.",
+   "묵": "묵 kết thúc bằng ㄱ nên thành một từ khác; 신문 cần 문."
+  }
  },
  "liaison-yeoneum": {
   "t": "연음 – nối âm",
-  "x": "Khi một âm tiết kết thúc bằng phụ âm và âm tiết sau bắt đầu bằng ㅇ câm, phụ âm đó chuyển sang đọc ở âm tiết sau. Vì vậy 한국어 đọc như 한구거, 음악 đọc như 으막. Tiểu từ và đuôi từ tạo ra hiện tượng này: \"'꽃이'는 꼬치라고 읽어요.\" ('꽃이' đọc là 꼬치.) \"옷을 입어요.\" (Tôi mặc quần áo.) Lúc này phụ âm giữ âm gốc, không đọc theo âm cuối: 옷이 là 오시. Patchim ㅇ không chuyển; còn trước một từ có nghĩa riêng thì đổi về âm đại diện trước: 옷 안 đọc là 오단."
+  "x": "Khi một âm tiết kết thúc bằng phụ âm và âm tiết sau bắt đầu bằng ㅇ câm, phụ âm đó chuyển sang âm tiết sau. Vì vậy 한국어 nghe như 한구거 và 음악 như 으막. Trợ từ và đuôi từ gây ra hiện tượng này: \"'꽃이'는 꼬치라고 읽어요.\" ('꽃이' được đọc là 꼬치.) \"옷을 입어요.\" (Tôi mặc quần áo.) Ở đây phụ âm gốc quay lại, không phải âm ở vị trí cuối: 옷이 là 오시. ㅇ cuối không chuyển đi, và trước một từ có nghĩa riêng thì âm được trung hòa trước: 옷 안 là 오단.",
+  "mw": [
+   "Với trợ từ bắt đầu bằng nguyên âm, phụ âm gốc chuyển sang: 꽃이 là 꼬치, không phải 꼬이.",
+   "Phụ âm gốc ㅅ chuyển đi, không phải âm trung hòa ㄷ: 옷이 là 오시."
+  ],
+  "ow": {
+   "꼬이": "꼬이 bỏ hẳn phụ âm cuối ㅊ; hiện tượng nối âm chuyển nó sang âm tiết sau: 꼬치.",
+   "꼳이": "꼳이 dùng âm trung hòa ㄷ và không chuyển nó đi; với trợ từ nguyên âm, phụ âm thật chuyển sang: 꼬치.",
+   "꼬츠": "꼬츠 cho trợ từ nguyên âm sai; trợ từ 이 giữ nguyên nguyên âm của nó: 꼬치.",
+   "밥울": "밥울 đổi trợ từ thành 울, không phải trợ từ tiếng Hàn; trợ từ tân ngữ là 을 và cách đọc là 바블.",
+   "밥을": "밥을 là chính tả, không phải cách đọc; nối âm chuyển ㅂ sang âm tiết sau: 바블.",
+   "바프": "바프 đọc ㅂ cuối thành ㅍ và bỏ mất trợ từ; cách đọc đúng là 바블.",
+   "으막이": "으막이 là dạng chính tả khi không nối âm; ㄱ chuyển sang âm tiết sau: 으마기.",
+   "으마키": "으마키 đổi ㄱ thành ㅋ, là một âm khác; cách đọc đúng là 으마기.",
+   "으막기": "으막기 giữ ㄱ ở âm tiết đầu và còn thêm nó vào âm tiết hai; nối âm chuyển nó đi: 으마기.",
+   "오치": "오치 biến ㅅ thành ㅊ, là một âm khác; với 이 cách đọc là 오시.",
+   "옷시": "옷시 là dạng giống chính tả, giữ phụ âm cuối; nối âm chuyển ㅅ sang: 오시.",
+   "옫이": "옫이 dùng âm trung hòa ㄷ và không chuyển nó đi; với trợ từ nguyên âm, phụ âm thật ㅅ chuyển sang: 오시.",
+   "한굳어": "한굳어 trung hòa ㄱ thành ㄷ, điều này sai; ㄱ chuyển sang âm tiết sau: 한구거.",
+   "한국어": "한국어 là chính tả, không phải cách đọc; nối âm chuyển ㄱ sang âm tiết sau: 한구거.",
+   "한구커": "한구커 đổi ㅇ câm thành ㅋ; cách đọc đúng là 한구거.",
+   "나체": "나체 biến ㅈ thành ㅊ, là một âm khác; với 에 cách đọc là 나제.",
+   "낟에": "낟에 trung hòa ㅈ thành ㄷ và không chuyển nó đi; phụ âm thật chuyển sang: 나제.",
+   "나세": "나세 biến ㅈ thành ㅅ, là một âm khác; cách đọc đúng là 나제."
+  }
  },
  "past-negative": {
   "t": "안 …았어요, -지 않았어요 – đã không",

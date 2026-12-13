@@ -765,11 +765,59 @@
  },
  "batchim-reading": {
   "t": "받침 – konsonan akhir",
-  "x": "받침 adalah konsonan di bagian bawah blok suku kata. Di akhir kata atau sebelum konsonan lain hanya terdengar tujuh bunyi: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. Jadi ㅅ, ㅈ, ㅊ, ㅌ, ㅎ di akhir terdengar seperti ㄷ, dan ㅍ seperti ㅂ: 옷 dibaca 옫, 앞 dibaca 압. Bunyi hambat tidak dilepas. Partikel juga bergantung padanya. Latihan: \"저는 한국어를 공부해요.\" (Saya belajar bahasa Korea.) \"꽃 옆에 앉아요.\" (Saya duduk di samping bunga.)"
+  "x": "받침 adalah konsonan di bagian bawah blok suku kata. Di akhir kata atau sebelum konsonan lain, hanya tujuh bunyi yang terdengar: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. Jadi ㅅ, ㅈ, ㅊ, ㅌ, ㅎ di akhir terdengar seperti ㄷ, dan ㅍ seperti ㅂ: 옷 dibaca 옫, 앞 dibaca 압. Bunyi penutup tidak dilepaskan. Partikel juga bergantung padanya. Berlatihlah: \"저는 한국어를 공부해요.\" (Saya belajar bahasa Korea.) \"꽃 옆에 앉아요.\" (Saya duduk di samping bunga.) Ingat bahwa huruf tulisnya tetap sama; hanya bunyinya yang disederhanakan, itulah sebabnya ejaan dan bunyi berbeda.",
+  "mw": [
+   "Ejaannya tetap 옷, tetapi bunyi di akhir kata adalah 옫, bukan 옷.",
+   "ㅍ akhir pada 앞 diucapkan ㅂ: 압, bukan 아프."
+  ],
+  "ow": {
+   "군": "군 berakhir dengan ㄴ, yaitu bunyi yang berbeda; 한국어 membutuhkan suku kata berakhir ㄱ: 국.",
+   "굴": "굴 berakhir dengan ㄹ, yaitu bunyi yang berbeda; 한국어 membutuhkan suku kata berakhir ㄱ: 국.",
+   "궁": "궁 berakhir dengan ㅇ, yaitu bunyi yang berbeda; 한국어 membutuhkan suku kata berakhir ㄱ: 국.",
+   "고": "고 tidak punya konsonan akhir; 한국어 membutuhkan suku kata berakhir ㄱ: 국.",
+   "규": "규 tidak punya konsonan akhir dan vokalnya berbeda; 한국어 membutuhkan 국.",
+   "꾜": "꾜 diawali konsonan tegang dan tidak punya konsonan akhir; 학교 membutuhkan 교.",
+   "가": "가 adalah bentuk partikel yang berbeda; setelah 꽃 (akhiran konsonan) penanda subjek adalah 이.",
+   "는": "는 adalah penanda topik, bukan penanda subjek; kalimat ini membutuhkan 이 setelah 꽃.",
+   "을": "을 adalah penanda objek; kalimat ini membutuhkan penanda subjek 이 setelah 꽃.",
+   "밤": "밤 berakhir dengan ㅁ, sehingga menjadi kata lain (malam); bibimbap membutuhkan 밥.",
+   "바": "바 tidak punya konsonan akhir, jadi bukan kata untuk nasi; bibimbap membutuhkan 밥.",
+   "발": "발 berakhir dengan ㄹ, sehingga artinya kaki; bibimbap membutuhkan 밥.",
+   "산": "산 berakhir dengan ㄴ, sehingga artinya gunung; 책상 membutuhkan 상.",
+   "사": "사 tidak punya konsonan akhir; 책상 membutuhkan suku kata berakhir ㅇ: 상.",
+   "삼": "삼 berakhir dengan ㅁ, sehingga artinya tiga; 책상 membutuhkan suku kata berakhir ㅇ: 상.",
+   "무": "무 tidak punya konsonan akhir; 신문 membutuhkan suku kata berakhir ㄴ: 문.",
+   "물": "물 berakhir dengan ㄹ, sehingga artinya air; 신문 membutuhkan suku kata berakhir ㄴ: 문.",
+   "묵": "묵 berakhir dengan ㄱ, sehingga menjadi kata lain; 신문 membutuhkan 문."
+  }
  },
  "liaison-yeoneum": {
   "t": "연음 – sambung bunyi",
-  "x": "Jika suku kata berakhir konsonan dan berikutnya diawali ㅇ bisu, konsonan itu pindah ke suku kata berikutnya. Jadi 한국어 terdengar 한구거 dan 음악 terdengar 으막. Partikel dan akhiran memicunya: \"'꽃이'는 꼬치라고 읽어요.\" ('꽃이' dibaca 꼬치.) \"옷을 입어요.\" (Saya memakai baju.) Di sini konsonan asli kembali, bukan bunyi posisi akhir: 옷이 menjadi 오시. ㅇ akhir tidak pindah, dan sebelum kata bermakna tersendiri bunyinya dinetralkan dulu: 옷 안 menjadi 오단."
+  "x": "Ketika sebuah suku kata berakhir dengan konsonan dan suku kata berikutnya diawali ㅇ yang tidak berbunyi, konsonan itu berpindah ke suku kata berikutnya. Jadi 한국어 terdengar seperti 한구거 dan 음악 seperti 으막. Partikel dan akhiran memicunya: \"'꽃이'는 꼬치라고 읽어요.\" ('꽃이' dibaca 꼬치.) \"옷을 입어요.\" (Saya memakai pakaian.) Di sini konsonan aslinya yang kembali, bukan bunyi posisi akhir: 옷이 menjadi 오시. ㅇ akhir tidak berpindah, dan sebelum kata isi yang terpisah bunyinya dinetralkan dulu: 옷 안 menjadi 오단.",
+  "mw": [
+   "Dengan partikel vokal, konsonan aslinya berpindah: 꽃이 menjadi 꼬치, bukan 꼬이.",
+   "Konsonan asli ㅅ yang berpindah, bukan bunyi netral ㄷ: 옷이 menjadi 오시."
+  ],
+  "ow": {
+   "꼬이": "꼬이 menghilangkan konsonan akhir ㅊ sepenuhnya; liaison memindahkannya ke suku kata berikutnya: 꼬치.",
+   "꼳이": "꼳이 memakai bunyi netral ㄷ dan tidak memindahkannya; dengan partikel vokal, konsonan aslinya yang berpindah: 꼬치.",
+   "꼬츠": "꼬츠 memberi partikel vokal yang salah; partikel 이 mempertahankan vokalnya: 꼬치.",
+   "밥울": "밥울 mengubah partikel menjadi 울, yang bukan partikel bahasa Korea; penanda objek adalah 을 dan bunyinya 바블.",
+   "밥을": "밥을 adalah ejaan, bukan cara baca; liaison memindahkan ㅂ ke suku kata berikutnya: 바블.",
+   "바프": "바프 membaca ㅂ akhir sebagai ㅍ dan menghilangkan partikel; cara bacanya 바블.",
+   "으막이": "으막이 adalah pola ejaan tanpa liaison; ㄱ berpindah ke suku kata berikutnya: 으마기.",
+   "으마키": "으마키 mengubah ㄱ menjadi ㅋ, yaitu bunyi yang berbeda; cara bacanya 으마기.",
+   "으막기": "으막기 mempertahankan ㄱ di suku kata pertama dan menambahkannya lagi di kedua; liaison memindahkannya: 으마기.",
+   "오치": "오치 mengubah ㅅ menjadi ㅊ, yaitu bunyi yang berbeda; dengan 이 cara bacanya 오시.",
+   "옷시": "옷시 adalah bentuk mirip ejaan yang mempertahankan konsonan akhir; liaison memindahkan ㅅ: 오시.",
+   "옫이": "옫이 memakai bunyi netral ㄷ dan tidak memindahkannya; dengan partikel vokal, konsonan asli ㅅ yang berpindah: 오시.",
+   "한굳어": "한굳어 menetralkan ㄱ menjadi ㄷ, itu salah; ㄱ berpindah ke suku kata berikutnya: 한구거.",
+   "한국어": "한국어 adalah ejaan, bukan cara baca; liaison memindahkan ㄱ ke suku kata berikutnya: 한구거.",
+   "한구커": "한구커 mengubah konsonan ㅇ menjadi ㅋ; cara bacanya 한구거.",
+   "나체": "나체 mengubah ㅈ menjadi ㅊ, yaitu bunyi yang berbeda; dengan 에 cara bacanya 나제.",
+   "낟에": "낟에 menetralkan ㅈ menjadi ㄷ dan tidak memindahkannya; konsonan aslinya yang berpindah: 나제.",
+   "나세": "나세 mengubah ㅈ menjadi ㅅ, yaitu bunyi yang berbeda; cara bacanya 나제."
+  }
  },
  "past-negative": {
   "t": "안 …았어요, -지 않았어요 – tidak (lampau)",

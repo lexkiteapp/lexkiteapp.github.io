@@ -765,11 +765,59 @@
  },
  "batchim-reading": {
   "t": "받침 – Endkonsonanten",
-  "x": "받침 ist der Konsonant unten im Silbenblock. Am Wortende oder vor einem Konsonanten hört man nur sieben Laute: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. ㅅ, ㅈ, ㅊ, ㅌ, ㅎ am Ende klingen also wie ㄷ, ㅍ wie ㅂ: 옷 liest man 옫, 앞 liest man 압. Verschlusslaute werden nicht gelöst. Auch Partikeln hängen davon ab. Übung: \"저는 한국어를 공부해요.\" (Ich lerne Koreanisch.) \"꽃 옆에 앉아요.\" (Ich sitze neben den Blumen.)"
+  "x": "Eine 받침 ist der Konsonant am Ende eines Silbenblocks. Am Wortende oder vor einem weiteren Konsonanten sind nur sieben Laute zu hören: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. Daher klingen ㅅ, ㅈ, ㅊ, ㅌ, ㅎ am Ende wie ㄷ und ㅍ wie ㅂ: 옷 liest man 옫, 앞 liest man 압. Verschlusslaute werden nicht gelöst. Auch Partikeln hängen davon ab. Übe: \"저는 한국어를 공부해요.\" (Ich lerne Koreanisch.) \"꽃 옆에 앉아요.\" (Ich sitze neben den Blumen.) Denk daran: Der geschriebene Buchstabe bleibt gleich, nur der Laut wird vereinfacht, deshalb unterscheiden sich Schreibung und Aussprache.",
+  "mw": [
+   "Die Schreibung bleibt 옷, aber der Laut am Wortende ist 옫, nicht 옷.",
+   "Das finale ㅍ in 앞 wird als ㅂ gesprochen: 압, nicht 아프."
+  ],
+  "ow": {
+   "군": "군 endet auf ㄴ, das ist ein anderer Laut; 한국어 braucht eine Silbe mit ㄱ am Ende: 국.",
+   "굴": "굴 endet auf ㄹ, das ist ein anderer Laut; 한국어 braucht eine Silbe mit ㄱ am Ende: 국.",
+   "궁": "궁 endet auf ㅇ, das ist ein anderer Laut; 한국어 braucht eine Silbe mit ㄱ am Ende: 국.",
+   "고": "고 hat keinen Endkonsonanten; 한국어 braucht eine Silbe mit ㄱ am Ende: 국.",
+   "규": "규 hat keinen Endkonsonanten und einen anderen Vokal; 한국어 braucht 국.",
+   "꾜": "꾜 beginnt mit einem gespannten Konsonanten und hat keinen Endkonsonanten; 학교 braucht 교.",
+   "가": "가 ist eine andere Partikelform; nach 꽃 (Konsonant am Ende) ist die Subjektpartikel 이.",
+   "는": "는 ist die Themapartikel, nicht die Subjektpartikel; der Satz braucht 이 nach 꽃.",
+   "을": "을 ist die Objektpartikel; der Satz braucht die Subjektpartikel 이 nach 꽃.",
+   "밤": "밤 endet auf ㅁ und ergibt daher ein anderes Wort (Nacht); Bibimbap braucht 밥.",
+   "바": "바 hat keinen Endkonsonanten und ist daher nicht das Wort für Reis; Bibimbap braucht 밥.",
+   "발": "발 endet auf ㄹ und bedeutet daher Fuß; Bibimbap braucht 밥.",
+   "산": "산 endet auf ㄴ und bedeutet daher Berg; 책상 braucht 상.",
+   "사": "사 hat keinen Endkonsonanten; 책상 braucht eine Silbe mit ㅇ am Ende: 상.",
+   "삼": "삼 endet auf ㅁ und bedeutet daher drei; 책상 braucht eine Silbe mit ㅇ am Ende: 상.",
+   "무": "무 hat keinen Endkonsonanten; 신문 braucht eine Silbe mit ㄴ am Ende: 문.",
+   "물": "물 endet auf ㄹ und bedeutet daher Wasser; 신문 braucht eine Silbe mit ㄴ am Ende: 문.",
+   "묵": "묵 endet auf ㄱ und ergibt daher ein anderes Wort; 신문 braucht 문."
+  }
  },
  "liaison-yeoneum": {
   "t": "연음 – Lautbindung",
-  "x": "Endet eine Silbe auf Konsonant und beginnt die nächste mit stummem ㅇ, rückt der Konsonant hinüber. 한국어 klingt wie 한구거, 음악 wie 으막. Partikeln und Endungen lösen das aus: \"'꽃이'는 꼬치라고 읽어요.\" ('꽃이' liest man 꼬치.) \"옷을 입어요.\" (Ich ziehe mich an.) Hier kehrt der ursprüngliche Konsonant zurück, nicht der Auslaut: 옷이 ist 오시. Auslautendes ㅇ wandert nicht, und vor einem eigenen Inhaltswort wird der Laut erst neutralisiert: 옷 안 ist 오단."
+  "x": "Wenn eine Silbe auf einen Konsonanten endet und die nächste mit stummem ㅇ beginnt, wandert der Konsonant in die nächste Silbe. So klingt 한국어 wie 한구거 und 음악 wie 으막. Partikeln und Endungen lösen das aus: \"'꽃이'는 꼬치라고 읽어요.\" ('꽃이' liest man 꼬치.) \"옷을 입어요.\" (Ich ziehe Kleidung an.) Hier kehrt der ursprüngliche Konsonant zurück, nicht der Laut der Endposition: 옷이 ist 오시. Finales ㅇ wandert nicht, und vor einem eigenständigen Inhaltswort wird der Laut zuerst neutralisiert: 옷 안 ist 오단.",
+  "mw": [
+   "Bei einer Vokalpartikel wandert der ursprüngliche Konsonant weiter: 꽃이 ist 꼬치, nicht 꼬이.",
+   "Der ursprüngliche Konsonant ㅅ wandert, nicht der neutrale Laut ㄷ: 옷이 ist 오시."
+  ],
+  "ow": {
+   "꼬이": "꼬이 lässt den Endkonsonanten ㅊ ganz weg; bei der Liaison wandert er in die nächste Silbe: 꼬치.",
+   "꼳이": "꼳이 benutzt den neutralisierten Laut ㄷ und verschiebt ihn nicht; bei einer Vokalpartikel wandert der echte Konsonant: 꼬치.",
+   "꼬츠": "꼬츠 gibt der Partikel den falschen Vokal; die Partikel 이 behält ihren Vokal: 꼬치.",
+   "밥울": "밥울 macht aus der Partikel 울, das keine koreanische Partikel ist; die Objektpartikel ist 을 und der Laut ist 바블.",
+   "밥을": "밥을 ist die Schreibung, nicht die Lesung; bei der Liaison wandert ㅂ in die nächste Silbe: 바블.",
+   "바프": "바프 liest das finale ㅂ als ㅍ und lässt die Partikel weg; die Lesung ist 바블.",
+   "으막이": "으막이 ist das Schreibmuster ohne Liaison; ㄱ wandert in die nächste Silbe: 으마기.",
+   "으마키": "으마키 macht aus ㄱ ein ㅋ, das ist ein anderer Laut; die Lesung ist 으마기.",
+   "으막기": "으막기 behält ㄱ in der ersten Silbe und fügt es zusätzlich der zweiten hinzu; bei der Liaison wandert es: 으마기.",
+   "오치": "오치 macht aus ㅅ ein ㅊ, das ist ein anderer Laut; mit 이 ist die Lesung 오시.",
+   "옷시": "옷시 ist eine schreibungsnahe Form, die den Endkonsonanten behält; bei der Liaison wandert ㅅ: 오시.",
+   "옫이": "옫이 benutzt den neutralisierten Laut ㄷ und verschiebt ihn nicht; bei einer Vokalpartikel wandert der echte Konsonant ㅅ: 오시.",
+   "한굳어": "한굳어 neutralisiert ㄱ zu ㄷ, das ist falsch; ㄱ wandert in die nächste Silbe: 한구거.",
+   "한국어": "한국어 ist die Schreibung, nicht die Lesung; bei der Liaison wandert ㄱ in die nächste Silbe: 한구거.",
+   "한구커": "한구커 macht aus dem stummen ㅇ ein ㅋ; die Lesung ist 한구거.",
+   "나체": "나체 macht aus ㅈ ein ㅊ, das ist ein anderer Laut; mit 에 ist die Lesung 나제.",
+   "낟에": "낟에 neutralisiert ㅈ zu ㄷ und verschiebt es nicht; der echte Konsonant wandert: 나제.",
+   "나세": "나세 macht aus ㅈ ein ㅅ, das ist ein anderer Laut; die Lesung ist 나제."
+  }
  },
  "past-negative": {
   "t": "안 …았어요, -지 않았어요 – nicht getan",

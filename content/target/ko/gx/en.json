@@ -765,11 +765,59 @@
  },
  "batchim-reading": {
   "t": "받침 – final consonants",
-  "x": "A 받침 is the consonant at the bottom of a syllable block. At the end of a word or before another consonant only seven sounds are heard: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. So ㅅ, ㅈ, ㅊ, ㅌ, ㅎ at the end sound like ㄷ, and ㅍ like ㅂ: 옷 is read 옫, 앞 is read 압. Stops are not released. Particles depend on it too. Practise: \"저는 한국어를 공부해요.\" (I study Korean.) \"꽃 옆에 앉아요.\" (I sit next to the flowers.)"
+  "x": "A 받침 is the consonant at the bottom of a syllable block. At the end of a word or before another consonant only seven sounds are heard: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. So ㅅ, ㅈ, ㅊ, ㅌ, ㅎ at the end sound like ㄷ, and ㅍ like ㅂ: 옷 is read 옫, 앞 is read 압. Stops are not released. Particles depend on it too. Practise: \"저는 한국어를 공부해요.\" (I study Korean.) \"꽃 옆에 앉아요.\" (I sit next to the flowers.) Remember that the written letter stays the same; only the sound is simplified, which is why spelling and sound differ.",
+  "mw": [
+   "The spelling stays 옷, but the sound at the end of a word is 옫, not 옷.",
+   "The final ㅍ in 앞 is pronounced ㅂ: 압, not 아프."
+  ],
+  "ow": {
+   "군": "군 ends in ㄴ, which is a different sound; 한국어 needs a syllable ending in ㄱ: 국.",
+   "굴": "굴 ends in ㄹ, which is a different sound; 한국어 needs a syllable ending in ㄱ: 국.",
+   "궁": "궁 ends in ㅇ, which is a different sound; 한국어 needs a syllable ending in ㄱ: 국.",
+   "고": "고 has no final consonant; 한국어 needs a syllable ending in ㄱ: 국.",
+   "규": "규 has no final consonant and a different vowel; 한국어 needs 국.",
+   "꾜": "꾜 starts with a tense consonant and has no final consonant; 학교 needs 교.",
+   "가": "가 is a different particle form; after 꽃 (a consonant ending) the subject marker is 이.",
+   "는": "는 is the topic marker, not the subject marker; the sentence needs 이 after 꽃.",
+   "을": "을 is the object marker; the sentence needs the subject marker 이 after 꽃.",
+   "밤": "밤 ends in ㅁ, so it makes a different word (night); bibimbap needs 밥.",
+   "바": "바 has no final consonant, so it is not the word for rice; bibimbap needs 밥.",
+   "발": "발 ends in ㄹ, so it means foot; bibimbap needs 밥.",
+   "산": "산 ends in ㄴ, so it means mountain; 책상 needs 상.",
+   "사": "사 has no final consonant; 책상 needs a syllable ending in ㅇ: 상.",
+   "삼": "삼 ends in ㅁ, so it means three; 책상 needs a syllable ending in ㅇ: 상.",
+   "무": "무 has no final consonant; 신문 needs a syllable ending in ㄴ: 문.",
+   "물": "물 ends in ㄹ, so it means water; 신문 needs a syllable ending in ㄴ: 문.",
+   "묵": "묵 ends in ㄱ, so it makes a different word; 신문 needs 문."
+  }
  },
  "liaison-yeoneum": {
   "t": "연음 – linking sounds",
-  "x": "When a syllable ends in a consonant and the next begins with silent ㅇ, the consonant moves over to the next syllable. So 한국어 sounds like 한구거 and 음악 like 으막. Particles and endings trigger it: \"'꽃이'는 꼬치라고 읽어요.\" ('꽃이' is read 꼬치.) \"옷을 입어요.\" (I put on clothes.) The original consonant returns here, not the final-position sound: 옷이 is 오시. Final ㅇ does not move, and before a separate content word the sound is first neutralised: 옷 안 is 오단."
+  "x": "When a syllable ends in a consonant and the next begins with silent ㅇ, the consonant moves over to the next syllable. So 한국어 sounds like 한구거 and 음악 like 으막. Particles and endings trigger it: \"'꽃이'는 꼬치라고 읽어요.\" ('꽃이' is read 꼬치.) \"옷을 입어요.\" (I put on clothes.) The original consonant returns here, not the final-position sound: 옷이 is 오시. Final ㅇ does not move, and before a separate content word the sound is first neutralised: 옷 안 is 오단.",
+  "mw": [
+   "With a vowel particle the original consonant moves over: 꽃이 is 꼬치, not 꼬이.",
+   "The original consonant ㅅ moves, not the neutral sound ㄷ: 옷이 is 오시."
+  ],
+  "ow": {
+   "꼬이": "꼬이 drops the final consonant ㅊ completely; liaison moves it to the next syllable: 꼬치.",
+   "꼳이": "꼳이 uses the neutralised sound ㄷ and does not move it; with a vowel particle the real consonant moves: 꼬치.",
+   "꼬츠": "꼬츠 gives the particle the wrong vowel; the particle 이 keeps its vowel: 꼬치.",
+   "밥울": "밥울 changes the particle to 울, which is not a Korean particle; the object marker is 을 and the sound is 바블.",
+   "밥을": "밥을 is the spelling, not the reading; liaison moves ㅂ to the next syllable: 바블.",
+   "바프": "바프 reads the final ㅂ as ㅍ and drops the particle; the reading is 바블.",
+   "으막이": "으막이 is the spelling pattern without liaison; ㄱ moves to the next syllable: 으마기.",
+   "으마키": "으마키 changes ㄱ to ㅋ, which is a different sound; the reading is 으마기.",
+   "으막기": "으막기 keeps ㄱ in the first syllable and also adds it to the second; liaison moves it: 으마기.",
+   "오치": "오치 turns ㅅ into ㅊ, which is a different sound; with 이 the reading is 오시.",
+   "옷시": "옷시 is a spelling-like form that keeps the final consonant; liaison moves ㅅ: 오시.",
+   "옫이": "옫이 uses the neutralised sound ㄷ and does not move it; with a vowel particle the real consonant ㅅ moves: 오시.",
+   "한굳어": "한굳어 neutralises ㄱ into ㄷ, which is wrong; ㄱ moves to the next syllable: 한구거.",
+   "한국어": "한국어 is the spelling, not the reading; liaison moves ㄱ to the next syllable: 한구거.",
+   "한구커": "한구커 changes the vowel consonant ㅇ into ㅋ; the reading is 한구거.",
+   "나체": "나체 turns ㅈ into ㅊ, which is a different sound; with 에 the reading is 나제.",
+   "낟에": "낟에 neutralises ㅈ into ㄷ and does not move it; the real consonant moves: 나제.",
+   "나세": "나세 turns ㅈ into ㅅ, which is a different sound; the reading is 나제."
+  }
  },
  "past-negative": {
   "t": "안 …았어요, -지 않았어요 – did not",

@@ -765,11 +765,59 @@
  },
  "batchim-reading": {
   "t": "받침 – consonantes finales",
-  "x": "El 받침 es la consonante de la parte inferior de un bloque silábico. Al final de palabra o ante consonante solo se oyen siete sonidos: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. Así, ㅅ, ㅈ, ㅊ, ㅌ y ㅎ finales suenan como ㄷ, y ㅍ como ㅂ: 옷 se lee 옫 y 앞 se lee 압. Las oclusivas no se sueltan. Las partículas también dependen de él. Practica: \"저는 한국어를 공부해요.\" (Estudio coreano.) \"꽃 옆에 앉아요.\" (Me siento junto a las flores.)"
+  "x": "Una 받침 es la consonante que va debajo del bloque silábico. Al final de palabra o ante otra consonante solo se oyen siete sonidos: ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ. Así, ㅅ, ㅈ, ㅊ, ㅌ, ㅎ finales suenan como ㄷ, y ㅍ como ㅂ: 옷 se lee 옫, 앞 se lee 압. Las oclusivas no se sueltan. Las partículas dependen de ello. Practica: \"저는 한국어를 공부해요.\" (Estudio coreano.) \"꽃 옆에 앉아요.\" (Me siento junto a las flores.) Recuerda que la letra escrita no cambia; solo se simplifica el sonido, por eso ortografía y pronunciación difieren.",
+  "mw": [
+   "La ortografía sigue siendo 옷, pero el sonido a final de palabra es 옫, no 옷.",
+   "La ㅍ final de 앞 se pronuncia ㅂ: 압, no 아프."
+  ],
+  "ow": {
+   "군": "군 termina en ㄴ, que es un sonido distinto; 한국어 necesita una sílaba que termine en ㄱ: 국.",
+   "굴": "굴 termina en ㄹ, que es un sonido distinto; 한국어 necesita una sílaba que termine en ㄱ: 국.",
+   "궁": "궁 termina en ㅇ, que es un sonido distinto; 한국어 necesita una sílaba que termine en ㄱ: 국.",
+   "고": "고 no tiene consonante final; 한국어 necesita una sílaba que termine en ㄱ: 국.",
+   "규": "규 no tiene consonante final y lleva otra vocal; 한국어 necesita 국.",
+   "꾜": "꾜 empieza con consonante tensa y no tiene consonante final; 학교 necesita 교.",
+   "가": "가 es otra forma de partícula; tras 꽃 (termina en consonante) el marcador de sujeto es 이.",
+   "는": "는 es el marcador de tema, no el de sujeto; la oración necesita 이 después de 꽃.",
+   "을": "을 es el marcador de objeto; la oración necesita el marcador de sujeto 이 después de 꽃.",
+   "밤": "밤 termina en ㅁ, así que forma otra palabra (noche); el bibimbap necesita 밥.",
+   "바": "바 no tiene consonante final, así que no es la palabra para arroz; el bibimbap necesita 밥.",
+   "발": "발 termina en ㄹ, así que significa pie; el bibimbap necesita 밥.",
+   "산": "산 termina en ㄴ, así que significa montaña; 책상 necesita 상.",
+   "사": "사 no tiene consonante final; 책상 necesita una sílaba que termine en ㅇ: 상.",
+   "삼": "삼 termina en ㅁ, así que significa tres; 책상 necesita una sílaba que termine en ㅇ: 상.",
+   "무": "무 no tiene consonante final; 신문 necesita una sílaba que termine en ㄴ: 문.",
+   "물": "물 termina en ㄹ, así que significa agua; 신문 necesita una sílaba que termine en ㄴ: 문.",
+   "묵": "묵 termina en ㄱ, así que forma otra palabra; 신문 necesita 문."
+  }
  },
  "liaison-yeoneum": {
   "t": "연음 – enlace de sonidos",
-  "x": "Cuando una sílaba acaba en consonante y la siguiente empieza con ㅇ muda, la consonante pasa a la siguiente. Así, 한국어 suena 한구거 y 음악 suena 으막. Lo provocan partículas y terminaciones: \"'꽃이'는 꼬치라고 읽어요.\" ('꽃이' se lee 꼬치.) \"옷을 입어요.\" (Me pongo la ropa.) Aquí vuelve la consonante original, no el sonido final: 옷이 es 오시. La ㅇ final no se mueve, y ante una palabra con significado propio el sonido se neutraliza antes: 옷 안 es 오단."
+  "x": "Cuando una sílaba termina en consonante y la siguiente empieza con ㅇ muda, la consonante pasa a la sílaba siguiente. Así, 한국어 suena 한구거 y 음악 suena 으막. Las partículas y las terminaciones lo provocan: \"'꽃이'는 꼬치라고 읽어요.\" ('꽃이' se lee 꼬치.) \"옷을 입어요.\" (Me pongo ropa.) Aquí regresa la consonante original, no el sonido de posición final: 옷이 es 오시. La ㅇ final no se desplaza, y ante otra palabra independiente el sonido se neutraliza primero: 옷 안 es 오단.",
+  "mw": [
+   "Con una partícula vocálica pasa la consonante original: 꽃이 es 꼬치, no 꼬이.",
+   "Pasa la ㅅ original, no el sonido neutro ㄷ: 옷이 es 오시."
+  ],
+  "ow": {
+   "꼬이": "꼬이 elimina por completo la consonante final ㅊ; el enlace la pasa a la sílaba siguiente: 꼬치.",
+   "꼳이": "꼳이 usa el sonido neutralizado ㄷ y no lo desplaza; con una partícula vocálica pasa la consonante real: 꼬치.",
+   "꼬츠": "꼬츠 da a la partícula una vocal equivocada; la partícula 이 conserva su vocal: 꼬치.",
+   "밥울": "밥울 cambia la partícula a 울, que no es una partícula coreana; el marcador de objeto es 을 y el sonido es 바블.",
+   "밥을": "밥을 es la ortografía, no la lectura; el enlace pasa la ㅂ a la sílaba siguiente: 바블.",
+   "바프": "바프 lee la ㅂ final como ㅍ y omite la partícula; la lectura es 바블.",
+   "으막이": "으막이 es el patrón escrito sin enlace; la ㄱ pasa a la sílaba siguiente: 으마기.",
+   "으마키": "으마키 cambia ㄱ por ㅋ, que es un sonido distinto; la lectura es 으마기.",
+   "으막기": "으막기 mantiene ㄱ en la primera sílaba y además la añade a la segunda; el enlace la desplaza: 으마기.",
+   "오치": "오치 convierte ㅅ en ㅊ, que es un sonido distinto; con 이 la lectura es 오시.",
+   "옷시": "옷시 es una forma parecida a la escrita que mantiene la consonante final; el enlace desplaza la ㅅ: 오시.",
+   "옫이": "옫이 usa el sonido neutralizado ㄷ y no lo desplaza; con una partícula vocálica pasa la consonante real ㅅ: 오시.",
+   "한굳어": "한굳어 neutraliza ㄱ en ㄷ, lo cual es incorrecto; la ㄱ pasa a la sílaba siguiente: 한구거.",
+   "한국어": "한국어 es la ortografía, no la lectura; el enlace pasa la ㄱ a la sílaba siguiente: 한구거.",
+   "한구커": "한구커 cambia la ㅇ muda por ㅋ; la lectura es 한구거.",
+   "나체": "나체 convierte ㅈ en ㅊ, que es un sonido distinto; con 에 la lectura es 나제.",
+   "낟에": "낟에 neutraliza ㅈ en ㄷ y no la desplaza; pasa la consonante real: 나제.",
+   "나세": "나세 convierte ㅈ en ㅅ, que es un sonido distinto; la lectura es 나제."
+  }
  },
  "past-negative": {
   "t": "안 …았어요, -지 않았어요 – no (pasado)",
