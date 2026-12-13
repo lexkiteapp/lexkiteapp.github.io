@@ -1,0 +1,721 @@
+{
+ "v": 1,
+ "exam": "JLPT",
+ "lv": "N1",
+ "batch": 4,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ja-N1-4-n1-d1-1",
+   "ja-N1-4-n1-d2-1"
+  ],
+  "by": "Claude (AI tự soát: đúng một đáp án, evidence, why khớp nhãn; chưa có người soát)",
+  "date": "2026-12-13"
+ },
+ "passages": [
+  {
+   "pid": "n1-d1",
+   "type": "medium",
+   "text": "ジャンは卜占者にふさわしいようなものものしい学者めいた服装をし、目明きには見えないものが見え、目明きには考えられないものが考えられるとふれて回って、聖マルティンのおるすをあずかる予言者だと自分からいいだしました。さらぬだに守り本尊が町にないので心細く思っていた人々は、始めのうちこそジャンの広言をばかにしていましたが、そのいう事が一つ二つあたったりしてみると、なんだかたよりにしたい気持になって、しだいしだいに信者がふえ、ジャンはしまいにはたいそうな金持ちになって、町じゅう第一とも見えるような御殿を建ててそれに住まい、ぜいたくざんまいなくらしをするようになりましたが、その御殿もその中のいろいろなたから物も、聖マルティンの尊像がお山からお下りになったら、一まとめにして献上するのだといっていたものですから、だれもジャンのぜいたくざんまいをとがめ立てする人はありませんでした。そしてジャンはいつのまにか金の力で町のおもだった人を自分の手下のようにしてしまい、おそろしくえらい人間だということになってしまいました。そうなるとお金はひとりでのようにジャンのふところを目がけて集まって来ました。",
+   "notes": [
+    {
+     "w": "卜占者",
+     "r": "ぼくせんしゃ"
+    },
+    {
+     "w": "聖",
+     "r": "せい"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "かたわ者",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card56501.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 5–5 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-4-n1-d1-1",
+     "section": "read",
+     "type": "medium",
+     "q": "町の人々が次第にジャンを信じるようになったのは、なぜか。",
+     "options": [
+      "ジャンの服装が立派で、学者としての実績が広く知られていたから",
+      "守り本尊のいない不安のなかで、彼の言うことが何度か的中したから",
+      "聖マルティンが実際にジャンを通して人々に命じたと分かったから",
+      "ジャンが町の人々に金品を配り、暮らしを助けてくれたから"
+     ],
+     "answer": 1,
+     "evidence": "一つ二つあたったりしてみると、なんだかたよりにしたい気持になって",
+     "why": {
+      "en": "(2) With no patron saint in town, people felt uneasy; once a prediction or two came true they wanted to rely on him: 「一つ二つあたったりしてみると、なんだかたよりにしたい気持になって」.",
+      "vi": "(2) Thị trấn không có thần hộ mệnh nên dân bất an; khi một hai lời đoán trúng, họ muốn dựa vào ông ta: 「一つ二つあたったりしてみると、なんだかたよりにしたい気持になって」.",
+      "es": "(2) Sin santo protector en el pueblo, la gente estaba inquieta; al cumplirse una o dos predicciones quisieron confiar en él: 「一つ二つあたったりしてみると、なんだかたよりにしたい気持になって」.",
+      "pt": "(2) Sem santo protetor na cidade, o povo estava inseguro; ao se cumprirem uma ou duas previsões, quis confiar nele: 「一つ二つあたったりしてみると、なんだかたよりにしたい気持になって」.",
+      "fr": "(2) Sans saint protecteur en ville, les gens étaient inquiets ; dès que une ou deux prédictions se sont réalisées, ils ont voulu s'en remettre à lui : 「一つ二つあたったりしてみると、なんだかたよりにしたい気持になって」.",
+      "de": "(2) Ohne Schutzpatron in der Stadt waren die Leute verunsichert; als ein, zwei Vorhersagen eintrafen, wollten sie sich auf ihn verlassen: 「一つ二つあたったりしてみると、なんだかたよりにしたい気持になって」.",
+      "id": "(2) Tanpa santo pelindung di kota, warga cemas; setelah satu dua ramalan terbukti, mereka ingin bergantung padanya: 「一つ二つあたったりしてみると、なんだかたよりにしたい気持になって」.",
+      "th": "(2) เมืองไม่มีเทพผู้คุ้มครอง ผู้คนจึงกังวล เมื่อคำทำนายแม่นหนึ่งสองครั้งก็อยากพึ่งพาเขา: 「一つ二つあたったりしてみると、なんだかたよりにしたい気持になって」.",
+      "zh": "(2) 城里没有守护神，人们心中不安；一两次预言应验后便想依赖他：「一つ二つあたったりしてみると、なんだかたよりにしたい気持になって」。",
+      "ja": "(2) 町に守り本尊がなく心細かった人々は、予言が一つ二つ当たると頼りにしたくなった。「一つ二つあたったりしてみると、なんだかたよりにしたい気持になって」が根拠。",
+      "ko": "(2) 마을에 수호신이 없어 불안하던 사람들은 예언이 한두 번 맞자 그에게 의지하고 싶어졌다: 「一つ二つあたったりしてみると、なんだかたよりにしたい気持になって」.",
+      "hi": "(2) नगर में संरक्षक संत न होने से लोग बेचैन थे; एक-दो भविष्यवाणियाँ सच होते ही वे उस पर भरोसा करने लगे: 「一つ二つあたったりしてみると、なんだかたよりにしたい気持になって」.",
+      "ar": "(2) لم يكن في المدينة قديس حارس فشعر الناس بالقلق؛ وحين صدقت نبوءة أو نبوءتان أرادوا الاعتماد عليه: 「一つ二つあたったりしてみると、なんだかたよりにしたい気持になって」.",
+      "ru": "(2) В городе не было покровителя, люди тревожились; когда сбылись одно-два предсказания, они захотели положиться на него: 「一つ二つあたったりしてみると、なんだかたよりにしたい気持になって」.",
+      "tr": "(2) Kentte koruyucu aziz olmadığından halk kaygılıydı; bir iki kehanet çıkınca ona güvenmek istediler: 「一つ二つあたったりしてみると、なんだかたよりにしたい気持になって」."
+     }
+    },
+    {
+     "id": "ja-N1-4-n1-d1-2",
+     "section": "read",
+     "type": "medium",
+     "q": "だれもジャンのぜいたくをとがめなかったのは、なぜか。",
+     "options": [
+      "ジャンの権力を恐れ、人々が仕返しを心配していたから",
+      "人々が彼の富を、予言への当然の代価だと考えたから",
+      "御殿や宝は、聖マルティンの像が戻ったら差し出すと言っていたから",
+      "ジャンが財産の一部を、町の人々に分け与えると約束したから"
+     ],
+     "answer": 2,
+     "evidence": "聖マルティンの尊像がお山からお下りになったら、一まとめにして献上するのだといっていた",
+     "why": {
+      "en": "(3) He said the mansion and treasures would all be offered once Saint Martin's statue returned, so no one criticized his luxury: 「聖マルティンの尊像がお山からお下りになったら、一まとめにして献上する」.",
+      "vi": "(3) Ông ta nói dinh thự và báu vật sẽ dâng hết khi tượng thánh Martin trở về, nên không ai trách sự xa hoa: 「聖マルティンの尊像がお山からお下りになったら、一まとめにして献上する」.",
+      "es": "(3) Decía que la mansión y los tesoros se entregarían al volver la estatua de san Martín, así que nadie criticó su lujo: 「聖マルティンの尊像がお山からお下りになったら、一まとめにして献上する」.",
+      "pt": "(3) Dizia que a mansão e os tesouros seriam entregues quando a estátua de São Martinho voltasse, e ninguém criticou o luxo: 「聖マルティンの尊像がお山からお下りになったら、一まとめにして献上する」.",
+      "fr": "(3) Il disait que le palais et les trésors seraient offerts au retour de la statue de saint Martin ; personne ne critiqua son luxe : 「聖マルティンの尊像がお山からお下りになったら、一まとめにして献上する」.",
+      "de": "(3) Er sagte, Palast und Schätze würden bei der Rückkehr der Martinsstatue übergeben; so tadelte niemand seinen Luxus: 「聖マルティンの尊像がお山からお下りになったら、一まとめにして献上する」.",
+      "id": "(3) Ia berkata istana dan hartanya akan diserahkan saat patung Santo Martin turun, sehingga tak ada yang mencela kemewahannya: 「聖マルティンの尊像がお山からお下りになったら、一まとめにして献上する」.",
+      "th": "(3) เขาอ้างว่าคฤหาสน์และสมบัติจะถวายทั้งหมดเมื่อรูปเคารพนักบุญมาร์ตินลงจากเขา จึงไม่มีใครตำหนิความฟุ่มเฟือย: 「聖マルティンの尊像がお山からお下りになったら、一まとめにして献上する」.",
+      "zh": "(3) 他说宅邸和宝物待圣马丁像下山后会全部献上，所以无人指责他的奢华：「聖マルティンの尊像がお山からお下りになったら、一まとめにして献上する」。",
+      "ja": "(3) 御殿も宝も尊像が戻ったら献上すると言っていたため、誰も贅沢をとがめなかった。「聖マルティンの尊像がお山からお下りになったら、一まとめにして献上する」が根拠。",
+      "ko": "(3) 저택과 보물은 성 마르탱의 상이 산에서 내려오면 바친다고 했기에 아무도 사치를 나무라지 않았다: 「聖マルティンの尊像がお山からお下りになったら、一まとめにして献上する」.",
+      "hi": "(3) उसने कहा कि भवन और खज़ाने संत मार्टिन की मूर्ति लौटने पर अर्पित होंगे, इसलिए किसी ने उसकी विलासिता पर आपत्ति नहीं की: 「聖マルティンの尊像がお山からお下りになったら、一まとめにして献上する」.",
+      "ar": "(3) قال إن القصر والكنوز ستُقدَّم حين ينزل تمثال القديس مارتن من الجبل، فلم يعترض أحد على ترفه: 「聖マルティンの尊像がお山からお下りになったら、一まとめにして献上する」.",
+      "ru": "(3) Он говорил, что дворец и сокровища будут переданы, когда статуя святого Мартина спустится с горы, и никто не осуждал его роскошь: 「聖マルティンの尊像がお山からお下りになったら、一まとめにして献上する」.",
+      "tr": "(3) Köşkün ve hazinelerin Aziz Martin heykeli dağdan inince sunulacağını söylediği için kimse lüksünü eleştirmedi: 「聖マルティンの尊像がお山からお下りになったら、一まとめにして献上する」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-d2",
+   "type": "medium",
+   "text": "しばらく休んでいたら、手が抜けそうになった。下り出すと足を踏み外しかねぬ。けれども下りるだけ下りなければ、のめって逆さに頭を割るばかりだと思うと、どうか、こうか、段々を下り切る力が、どっかから出て来る。あの力の出所はとうてい分らない。しかしこの時は一度に出ないで、少しずつ、腕と腹と足へ煮染み出すように来たから、自分でも、ちゃんと自覚していた。ちょうど試験の前の晩徹夜をして、疲労の結果、うっとりして急に眼が覚めると、また五六頁は読めると同じ具合だと思う。こう云う勉強に限って、何を読んだか分らない癖に、とにかく読む事は読み通すものだが、それと同じく自分もたしかに降りたとは断言しにくいが、何しろ降りた事はたしかである。下読をする書物の内容は忘れても、頁の数は覚えているごとく、梯子段の数だけは明かに記憶していた。ちょうど十五あった。十五下り尽しても、まだ初さんが見えないには驚いた。しかし幸い一本道だったから、どぎまぎしながらも、細い穴を這い出すと、ようやく初さんがいた。しかも、例のように無敵な文句は並べずに、",
+   "notes": [
+    {
+     "w": "頁",
+     "r": "ページ"
+    },
+    {
+     "w": "云う",
+     "r": "いう"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "坑夫",
+    "author": "夏目漱石",
+    "died": 1916,
+    "url": "https://www.aozora.gr.jp/cards/000148/card774.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 794–794 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-4-n1-d2-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者は、梯子段を下り切る力が出たときの様子をどのように述べているか。",
+     "options": [
+      "一度にではなく、少しずつ体の各部に広がるように現れた。",
+      "危険を感じた瞬間に、全身へ一気にあふれ出してきた。",
+      "出所が自分でもはっきりと分かる形で、意識して振り絞った。",
+      "しばらく休んだことで、疲れがすっかり取れて元に戻った。"
+     ],
+     "answer": 0,
+     "evidence": "少しずつ、腕と腹と足へ煮染み出すように来た",
+     "why": {
+      "en": "(1) The strength did not come all at once but seeped gradually into arms, belly and legs: 「少しずつ、腕と腹と足へ煮染み出すように来た」.",
+      "vi": "(1) Sức lực không đến cùng một lúc mà thấm dần vào tay, bụng và chân: 「少しずつ、腕と腹と足へ煮染み出すように来た」.",
+      "es": "(1) La fuerza no llegó de golpe, sino que fue calando poco a poco en brazos, vientre y piernas: 「少しずつ、腕と腹と足へ煮染み出すように来た」.",
+      "pt": "(1) A força não veio de uma vez, mas foi se infiltrando aos poucos nos braços, na barriga e nas pernas: 「少しずつ、腕と腹と足へ煮染み出すように来た」.",
+      "fr": "(1) La force n'est pas venue d'un coup mais s'est infiltrée peu à peu dans les bras, le ventre et les jambes : 「少しずつ、腕と腹と足へ煮染み出すように来た」.",
+      "de": "(1) Die Kraft kam nicht auf einmal, sondern sickerte allmählich in Arme, Bauch und Beine: 「少しずつ、腕と腹と足へ煮染み出すように来た」.",
+      "id": "(1) Tenaga itu tidak muncul sekaligus, melainkan merembes sedikit demi sedikit ke lengan, perut, dan kaki: 「少しずつ、腕と腹と足へ煮染み出すように来た」.",
+      "th": "(1) แรงไม่ได้มาในครั้งเดียว แต่ค่อย ๆ ซึมเข้าสู่แขน ท้อง และขา: 「少しずつ、腕と腹と足へ煮染み出すように来た」.",
+      "zh": "(1) 力气不是一下子涌出，而是一点点渗入手臂、腹部和双腿：「少しずつ、腕と腹と足へ煮染み出すように来た」。",
+      "ja": "(1) 力は一度に出たのではなく、少しずつ体の各部へ広がった。「少しずつ、腕と腹と足へ煮染み出すように来た」が根拠。",
+      "ko": "(1) 힘은 한꺼번에 나온 것이 아니라 팔, 배, 다리로 조금씩 배어 나오듯 왔다: 「少しずつ、腕と腹と足へ煮染み出すように来た」.",
+      "hi": "(1) ताकत एक साथ नहीं आई, बल्कि धीरे-धीरे बाँहों, पेट और पैरों में रिसती गई: 「少しずつ、腕と腹と足へ煮染み出すように来た」.",
+      "ar": "(1) لم تأتِ القوة دفعة واحدة، بل تسربت تدريجيًا إلى الذراعين والبطن والساقين: 「少しずつ、腕と腹と足へ煮染み出すように来た」.",
+      "ru": "(1) Сила появилась не сразу, а понемногу просачивалась в руки, живот и ноги: 「少しずつ、腕と腹と足へ煮染み出すように来た」.",
+      "tr": "(1) Güç bir anda gelmedi, yavaş yavaş kollara, karna ve bacaklara sızdı: 「少しずつ、腕と腹と足へ煮染み出すように来た」."
+     }
+    },
+    {
+     "id": "ja-N1-4-n1-d2-2",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者は、梯子段を降りたことについて、どのように述べているか。",
+     "options": [
+      "降りている間の様子は、細かい点まで正確に説明できる。",
+      "途中で何度も休んだため、段の数は数え間違えたと思う。",
+      "降りたこと自体がたしかかどうか、自分でも判断できない。",
+      "降りた様子は曖昧だが、段の数だけははっきり覚えている。"
+     ],
+     "answer": 3,
+     "evidence": "梯子段の数だけは明かに記憶していた",
+     "why": {
+      "en": "(4) He says the climb is hazy, yet the number of rungs stays clear in memory, like page counts: 「梯子段の数だけは明かに記憶していた」.",
+      "vi": "(4) Ông nói việc xuống khá mơ hồ nhưng số bậc thang thì nhớ rõ, như nhớ số trang: 「梯子段の数だけは明かに記憶していた」.",
+      "es": "(4) Dice que el descenso es borroso, pero el número de peldaños lo recuerda con claridad, como el de páginas: 「梯子段の数だけは明かに記憶していた」.",
+      "pt": "(4) Diz que a descida é vaga, mas o número de degraus ficou claro na memória, como o de páginas: 「梯子段の数だけは明かに記憶していた」.",
+      "fr": "(4) La descente reste floue, mais le nombre de marches est clairement mémorisé, comme un nombre de pages : 「梯子段の数だけは明かに記憶していた」.",
+      "de": "(4) Der Abstieg bleibt vage, doch die Zahl der Sprossen ist klar erinnert, wie eine Seitenzahl: 「梯子段の数だけは明かに記憶していた」.",
+      "id": "(4) Proses turunnya samar, tetapi jumlah anak tangga diingat jelas, seperti jumlah halaman: 「梯子段の数だけは明かに記憶していた」.",
+      "th": "(4) การลงนั้นเลือนราง แต่จำนวนขั้นบันไดจำได้ชัดเจน เหมือนจำเลขหน้า: 「梯子段の数だけは明かに記憶していた」.",
+      "zh": "(4) 下去的过程模糊，唯独梯子的级数清楚记得，就像记得页数：「梯子段の数だけは明かに記憶していた」。",
+      "ja": "(4) 降りた様子は曖昧だが、梯子段の数は頁数のように明確に覚えている。「梯子段の数だけは明かに記憶していた」が根拠。",
+      "ko": "(4) 내려간 과정은 흐릿하지만 사다리 단의 수만은 쪽수처럼 또렷이 기억한다: 「梯子段の数だけは明かに記憶していた」.",
+      "hi": "(4) उतरना धुंधला है, पर सीढ़ियों की गिनती पन्नों की संख्या की तरह साफ याद है: 「梯子段の数だけは明かに記憶していた」.",
+      "ar": "(4) النزول غامض لكن عدد درجات السلم محفوظ بوضوح كعدد الصفحات: 「梯子段の数だけは明かに記憶していた」.",
+      "ru": "(4) Спуск помнится смутно, но число ступеней запомнилось ясно, как число страниц: 「梯子段の数だけは明かに記憶していた」.",
+      "tr": "(4) İniş bulanık ama merdiven basamaklarının sayısı sayfa sayısı gibi net hatırlanıyor: 「梯子段の数だけは明かに記憶していた」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-d3",
+   "type": "medium",
+   "text": "そんな不人情な立場に立って人を動かす事ができるかと聞くものがある。動かさんでもいいのである。隣りの御嬢さんも泣き、写す文章家も泣くから、読者は泣かねばならん仕儀となる。泣かなければ失敗の作となる。しかし筆者自身がぽろぽろ涙を落して書かぬ以上は御嬢さんが、どれほど泣かれても、読者がどれほど泣かれなくても失敗にはならん。小供が駄菓子を買いに出る。途中で犬に吠えられる。ワーと泣いて帰る。御母さんがいっしょになってワーと泣かぬ以上は、傍人が泣かんでも出来損いの御母さんとは云われぬ。御母さんは駄菓子を犬に取られるたびに泣き得るような平面に立って社会に生息していられるものではない。写生文家は思う。普通の小説家は泣かんでもの事を泣いている。世の中に泣くべき事がどれほどあると思う。隣りのお嬢さんが泣くのを拝見するのは面白い。これを記述するのも面白い。しかし同じように泣くのは御免蒙りたい。だからある男が泣く様を文章にかいた時にたとい読者が泣いてくれんでも失敗したとは思わない。むやみに泣かせるなどは幼稚だと思う。",
+   "notes": [
+    {
+     "w": "傍人",
+     "r": "ぼうじん"
+    },
+    {
+     "w": "云われ",
+     "r": "いわれ"
+    },
+    {
+     "w": "御免蒙り",
+     "r": "ごめんこうむり"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "写生文",
+    "author": "夏目漱石",
+    "died": 1916,
+    "url": "https://www.aozora.gr.jp/cards/000148/card796.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 7–7 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-4-n1-d3-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者は、読者が泣いてくれなくても失敗にならないのはなぜだと述べているか。",
+     "options": [
+      "読者が泣くかどうかは文章の巧拙だけで決まり、筆者の心情とは別の問題だから",
+      "筆者自身が泣きながら書いているのではなく、読者を泣かせるのが目的でもないから",
+      "読者の感情は人それぞれで、どんな文章を読んでも同じように泣く人はいないから",
+      "御嬢さんが泣く様子を正確に写しさえすれば、読者も必ず同じように泣くから"
+     ],
+     "answer": 1,
+     "evidence": "筆者自身がぽろぽろ涙を落して書かぬ以上は",
+     "why": {
+      "en": "(2) The writer does not weep while writing, so readers' tears are not the measure: 「筆者自身がぽろぽろ涙を落して書かぬ以上は」 it is no failure.",
+      "vi": "(2) Người viết không vừa khóc vừa viết nên việc độc giả không khóc không phải thất bại: 「筆者自身がぽろぽろ涙を落して書かぬ以上は」.",
+      "es": "(2) El autor no llora al escribir, así que que el lector no llore no es un fracaso: 「筆者自身がぽろぽろ涙を落して書かぬ以上は」.",
+      "pt": "(2) O autor não chora ao escrever, então o leitor não chorar não é fracasso: 「筆者自身がぽろぽろ涙を落して書かぬ以上は」.",
+      "fr": "(2) L'auteur ne pleure pas en écrivant ; que le lecteur ne pleure pas n'est donc pas un échec : 「筆者自身がぽろぽろ涙を落して書かぬ以上は」.",
+      "de": "(2) Der Autor weint beim Schreiben nicht selbst, also ist es kein Misserfolg, wenn der Leser nicht weint: 「筆者自身がぽろぽろ涙を落して書かぬ以上は」.",
+      "id": "(2) Penulis tidak menangis saat menulis, jadi pembaca tidak menangis bukan kegagalan: 「筆者自身がぽろぽろ涙を落して書かぬ以上は」.",
+      "th": "(2) ผู้เขียนไม่ได้ร้องไห้ไปเขียนไป การที่ผู้อ่านไม่ร้องไห้จึงไม่ใช่ความล้มเหลว: 「筆者自身がぽろぽろ涙を落して書かぬ以上は」",
+      "zh": "(2) 作者自己并非边流泪边写作,所以读者不哭也不算失败:「筆者自身がぽろぽろ涙を落して書かぬ以上は」。",
+      "ja": "(2) 筆者が涙を流して書いているのでない以上、読者が泣かなくても失敗ではない。「筆者自身がぽろぽろ涙を落して書かぬ以上は」とある。",
+      "ko": "(2) 필자 자신이 울면서 쓰는 것이 아니므로 독자가 울지 않아도 실패가 아니다: 「筆者自身がぽろぽろ涙を落して書かぬ以上は」.",
+      "hi": "(2) लेखक स्वयं रोते हुए नहीं लिखता, इसलिए पाठक के न रोने पर भी यह विफलता नहीं है: 「筆者自身がぽろぽろ涙を落して書かぬ以上は」।",
+      "ar": "(2) الكاتب لا يبكي أثناء الكتابة، فعدم بكاء القارئ ليس فشلاً: 「筆者自身がぽろぽろ涙を落して書かぬ以上は」.",
+      "ru": "(2) Автор не плачет, когда пишет, поэтому отсутствие слёз у читателя не провал: 「筆者自身がぽろぽろ涙を落して書かぬ以上は」.",
+      "tr": "(2) Yazar yazarken kendisi ağlamıyor; bu yüzden okurun ağlamaması başarısızlık sayılmaz: 「筆者自身がぽろぽろ涙を落して書かぬ以上は」."
+     }
+    },
+    {
+     "id": "ja-N1-4-n1-d3-2",
+     "section": "read",
+     "type": "medium",
+     "q": "写生文家は、普通の小説家をどのように見ているか。",
+     "options": [
+      "泣く必要のない事柄にまで、わざわざ感情を入れて泣いているように見ている",
+      "世の中の悲しい出来事を、冷静に観察して忠実に書き写しているように見ている",
+      "読者を泣かせる技術が足りず、御嬢さんの涙を十分に描けていないと見ている",
+      "子供や母親の悲しみを、写生文家よりもはるかに深く理解していると見ている"
+     ],
+     "answer": 0,
+     "evidence": "普通の小説家は泣かんでもの事を泣いている",
+     "why": {
+      "en": "(1) The shaseibun writer thinks ordinary novelists cry over things that need no tears: 「普通の小説家は泣かんでもの事を泣いている」.",
+      "vi": "(1) Nhà văn tả sinh cho rằng tiểu thuyết gia thông thường khóc cả những chuyện không đáng khóc: 「普通の小説家は泣かんでもの事を泣いている」.",
+      "es": "(1) El escritor de shaseibun cree que el novelista común llora por cosas que no lo merecen: 「普通の小説家は泣かんでもの事を泣いている」.",
+      "pt": "(1) O escritor de shaseibun acha que o romancista comum chora por coisas que não precisam de lágrimas: 「普通の小説家は泣かんでもの事を泣いている」.",
+      "fr": "(1) L'écrivain shaseibun pense que le romancier ordinaire pleure pour des choses qui n'en valent pas la peine : 「普通の小説家は泣かんでもの事を泣いている」.",
+      "de": "(1) Der Shaseibun-Autor meint, gewöhnliche Romanautoren weinten über Dinge, die keine Tränen verdienen: 「普通の小説家は泣かんでもの事を泣いている」.",
+      "id": "(1) Penulis shaseibun menilai novelis biasa menangisi hal yang tak perlu ditangisi: 「普通の小説家は泣かんでもの事を泣いている」.",
+      "th": "(1) นักเขียนชาเซบุนมองว่านักเขียนนวนิยายทั่วไปร้องไห้กับเรื่องที่ไม่จำเป็นต้องร้อง: 「普通の小説家は泣かんでもの事を泣いている」",
+      "zh": "(1) 写生文作家认为普通小说家为不必哭的事而哭:「普通の小説家は泣かんでもの事を泣いている」。",
+      "ja": "(1) 写生文家は、普通の小説家が泣く必要のないことまで泣いていると見ている。「普通の小説家は泣かんでもの事を泣いている」とある。",
+      "ko": "(1) 사생문가는 보통 소설가가 울 필요 없는 일에까지 울고 있다고 본다: 「普通の小説家は泣かんでもの事を泣いている」.",
+      "hi": "(1) शासेइबुन लेखक मानता है कि साधारण उपन्यासकार बिना ज़रूरत की बातों पर भी रोता है: 「普通の小説家は泣かんでもの事を泣いている」।",
+      "ar": "(1) يرى كاتب الشاسيبن أن الروائي العادي يبكي على أمور لا تستحق البكاء: 「普通の小説家は泣かんでもの事を泣いている」.",
+      "ru": "(1) Автор сясэйбун считает, что обычный романист плачет о том, о чём плакать не нужно: 「普通の小説家は泣かんでもの事を泣いている」.",
+      "tr": "(1) Shaseibun yazarı, sıradan romancının ağlamaya değmeyen şeylere ağladığını düşünür: 「普通の小説家は泣かんでもの事を泣いている」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-d4",
+   "type": "medium",
+   "text": "こういう点で何よりも最も代表的なものは短歌と俳句であろう。この二つの短詩形の中に盛られたものは、多くの場合において、日本の自然と日本人との包含によって生じた全機的有機体日本が最も雄弁にそれ自身を物語る声のレコードとして見ることのできるものである。これらの詩の中に現われた自然は科学者の取り扱うような、人間から切り離した自然とは全く趣を異にしたものである。また単に、普通にいわゆる背景として他所から借りて来て添加したものでもない。人は自然に同化し、自然は人間に消化され、人と自然が完全な全機的な有機体として生き動くときにおのずから発する楽音のようなものであると言ってもはなはだしい誇張ではあるまいと思われるのである。西洋人の詩にも漢詩にも、そうした傾向のものがいくらかはあるかもしれないが、浅学な私の知る範囲内では、外国の詩には自我と外界との対立がいつもあまりに明白に立っており、そこから理屈が生まれたり教訓が組み立てられたりする。万葉の短歌や蕉門の俳句におけるがごとく人と自然との渾然として融合したものを見いだすことは私にははなはだ困難なように思われるのである。",
+   "notes": [
+    {
+     "w": "蕉門",
+     "r": "しょうもん"
+    },
+    {
+     "w": "渾然",
+     "r": "こんぜん"
+    },
+    {
+     "w": "範囲",
+     "r": "はんい"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "日本人の自然観",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2510.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 93–93 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-4-n1-d4-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者は、短歌や俳句に現われた自然をどのようなものと考えているか。",
+     "options": [
+      "科学者が客観的に観察し、人間から離れた対象として描き出したもの",
+      "人間と自然が一体となり、全機的な有機体として生き動くなかで表れたもの",
+      "人間の心情を引き立てるために、背景として外から借りて添えたもの",
+      "人間の自我と鋭く対立し、そこから教訓を引き出すための材料となるもの"
+     ],
+     "answer": 1,
+     "evidence": "人間から切り離した自然とは全く趣を異にしたものである",
+     "why": {
+      "en": "(2) The nature in these poems is unlike a scientist's nature: 「人間から切り離した自然とは全く趣を異にしたもの」. Humans and nature live as one organism.",
+      "vi": "(2) Thiên nhiên trong các bài thơ này khác với thiên nhiên của nhà khoa học: 「人間から切り離した自然とは全く趣を異にしたもの」. Người và thiên nhiên sống như một thể hữu cơ.",
+      "es": "(2) La naturaleza de estos poemas no es la del científico: 「人間から切り離した自然とは全く趣を異にしたもの」. Persona y naturaleza viven como un solo organismo.",
+      "pt": "(2) A natureza nesses poemas não é a do cientista: 「人間から切り離した自然とは全く趣を異にしたもの」. Pessoa e natureza vivem como um só organismo.",
+      "fr": "(2) La nature de ces poèmes n'est pas celle du savant : 「人間から切り離した自然とは全く趣を異にしたもの」. L'homme et la nature vivent comme un seul organisme.",
+      "de": "(2) Die Natur dieser Gedichte ist nicht die des Wissenschaftlers: 「人間から切り離した自然とは全く趣を異にしたもの」. Mensch und Natur leben als ein Organismus.",
+      "id": "(2) Alam dalam puisi ini berbeda dari alam ilmuwan: 「人間から切り離した自然とは全く趣を異にしたもの」. Manusia dan alam hidup sebagai satu organisme.",
+      "th": "(2) ธรรมชาติในบทกวีเหล่านี้ต่างจากธรรมชาติของนักวิทยาศาสตร์: 「人間から切り離した自然とは全く趣を異にしたもの」 คนกับธรรมชาติมีชีวิตเป็นอินทรีย์เดียวกัน",
+      "zh": "(2) 这些诗中的自然不同于科学家的自然：「人間から切り離した自然とは全く趣を異にしたもの」。人与自然作为一个有机体共同生息。",
+      "ja": "(2) 科学者が扱う自然とは異なり、「人間から切り離した自然とは全く趣を異にしたもの」と述べ、人と自然が一つの有機体として生きるとする。",
+      "ko": "(2) 이 시들의 자연은 과학자의 자연과 다르다: 「人間から切り離した自然とは全く趣を異にしたもの」. 사람과 자연이 하나의 유기체로 살아 움직인다.",
+      "hi": "(2) इन कविताओं की प्रकृति वैज्ञानिक की प्रकृति से भिन्न है: 「人間から切り離した自然とは全く趣を異にしたもの」। मनुष्य और प्रकृति एक जीव-तंत्र की तरह जीते हैं।",
+      "ar": "(2) الطبيعة في هذه القصائد تختلف عن طبيعة العالِم: 「人間から切り離した自然とは全く趣を異にしたもの」. الإنسان والطبيعة يعيشان ككائن عضوي واحد.",
+      "ru": "(2) Природа в этих стихах не похожа на природу учёного: 「人間から切り離した自然とは全く趣を異にしたもの」. Человек и природа живут как единый организм.",
+      "tr": "(2) Bu şiirlerdeki doğa bilim insanının doğasından farklıdır: 「人間から切り離した自然とは全く趣を異にしたもの」. İnsan ve doğa tek bir organizma olarak yaşar."
+     }
+    },
+    {
+     "id": "ja-N1-4-n1-d4-2",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者は、外国の詩について、どのような傾向があると述べているか。",
+     "options": [
+      "自然を題材とした作品がほとんどなく、人間の営みだけが描かれる",
+      "人と自然が融合した作品が、日本の短詩と同じくらい数多く見られる",
+      "自然を科学的に観察する態度が強く、理屈を排した感動が表現される",
+      "自我と外界の対立が明白で、そこから理屈や教訓が生まれやすい"
+     ],
+     "answer": 3,
+     "evidence": "外国の詩には自我と外界との対立がいつもあまりに明白に立っており",
+     "why": {
+      "en": "(4) The author says foreign poems have a clear opposition between self and world: 「外国の詩には自我と外界との対立がいつもあまりに明白に立っており」, giving rise to reasoning and lessons.",
+      "vi": "(4) Tác giả nói thơ nước ngoài luôn có sự đối lập rõ giữa cái tôi và ngoại giới: 「外国の詩には自我と外界との対立がいつもあまりに明白に立っており」, từ đó sinh lý lẽ và bài học.",
+      "es": "(4) El autor dice que en la poesía extranjera el yo y el mundo se oponen con claridad: 「外国の詩には自我と外界との対立がいつもあまりに明白に立っており」, y de ahí surgen razonamientos y lecciones.",
+      "pt": "(4) O autor diz que a poesia estrangeira mostra clara oposição entre o eu e o mundo: 「外国の詩には自我と外界との対立がいつもあまりに明白に立っており」, daí surgem raciocínios e lições.",
+      "fr": "(4) L'auteur dit que la poésie étrangère oppose nettement le moi et le monde : 「外国の詩には自我と外界との対立がいつもあまりに明白に立っており」, d'où raisonnements et leçons.",
+      "de": "(4) Der Autor sagt, fremde Dichtung zeige einen klaren Gegensatz von Ich und Außenwelt: 「外国の詩には自我と外界との対立がいつもあまりに明白に立っており」, daraus entstehen Argumente und Lehren.",
+      "id": "(4) Penulis berkata puisi asing selalu menampakkan pertentangan jelas antara diri dan dunia luar: 「外国の詩には自我と外界との対立がいつもあまりに明白に立っており」, sehingga lahir penalaran dan ajaran.",
+      "th": "(4) ผู้เขียนกล่าวว่ากวีนิพนธ์ต่างประเทศมีความขัดแย้งระหว่างตัวตนกับโลกภายนอกชัดเจน: 「外国の詩には自我と外界との対立がいつもあまりに明白に立っており」 จึงเกิดเหตุผลและบทเรียน",
+      "zh": "(4) 作者说外国诗中自我与外界的对立总是十分明显：「外国の詩には自我と外界との対立がいつもあまりに明白に立っており」，由此产生道理和教训。",
+      "ja": "(4) 筆者は外国の詩に自我と外界の対立が明白にあると述べ、「外国の詩には自我と外界との対立がいつもあまりに明白に立っており」、そこから理屈や教訓が生まれるとする。",
+      "ko": "(4) 필자는 외국 시에 자아와 외계의 대립이 뚜렷하다고 말한다: 「外国の詩には自我と外界との対立がいつもあまりに明白に立っており」. 거기서 이치와 교훈이 생긴다.",
+      "hi": "(4) लेखक कहता है कि विदेशी कविता में स्व और बाहरी जगत का विरोध स्पष्ट रहता है: 「外国の詩には自我と外界との対立がいつもあまりに明白に立っており」। इससे तर्क और उपदेश बनते हैं।",
+      "ar": "(4) يقول الكاتب إن الشعر الأجنبي يظهر تعارضًا واضحًا بين الذات والعالم: 「外国の詩には自我と外界との対立がいつもあまりに明白に立っており」، فينشأ منه منطق وعِبَر.",
+      "ru": "(4) Автор говорит, что в зарубежной поэзии ясно противопоставлены «я» и внешний мир: 「外国の詩には自我と外界との対立がいつもあまりに明白に立っており」, отсюда рассуждения и поучения.",
+      "tr": "(4) Yazar, yabancı şiirde benlik ile dış dünya arasındaki karşıtlığın açık olduğunu söyler: 「外国の詩には自我と外界との対立がいつもあまりに明白に立っており」; buradan akıl yürütme ve dersler doğar."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-d5",
+   "type": "short",
+   "text": "音と光との回折や透過に関する差違はトーキーでもすでにいろいろに利用されている。酒場で悪漢が密談している間に、隣室で球突きのゲームをとる声と球の音が聞こえている。その音が急に高くなったと思うとドアーが開いて女が現われるというようなのは、これは、光が届かぬのに音の届く場合である。これに反して、ガラス窓の向こうで男女が何か小声で話しているのをこっちから見ているという種類のは、光を透過して音を遮断した場合である。この種類の特殊な効果の可能性もまだ現在のトーキーでことごとくされているとは思われない。",
+   "notes": [
+    {
+     "w": "遮断",
+     "r": "しゃだん"
+    },
+    {
+     "w": "特殊",
+     "r": "とくしゅ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "耳と目",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card42769.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 12–12 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-4-n1-d5-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は、ガラス窓の向こうで男女が小声で話しているのを見る場面を、どのような場合の例として挙げているか。",
+     "options": [
+      "光は届くが、音はこちらに届かない場合",
+      "音は届くが、光はこちらに届かない場合",
+      "光も音も、ともにこちらに届いている場合",
+      "光も音も、ともにこちらに届かない場合"
+     ],
+     "answer": 0,
+     "evidence": "光を透過して音を遮断した場合である",
+     "why": {
+      "en": "(1) The glass-window scene is given as the case where light passes through but sound is blocked: 「光を透過して音を遮断した場合である」.",
+      "vi": "(1) Cảnh nhìn qua cửa kính được nêu là trường hợp ánh sáng xuyên qua nhưng âm thanh bị chặn: 「光を透過して音を遮断した場合である」.",
+      "es": "(1) La escena de la ventana de cristal es el caso en que la luz pasa pero el sonido se bloquea: 「光を透過して音を遮断した場合である」.",
+      "pt": "(1) A cena da janela de vidro é o caso em que a luz passa, mas o som é bloqueado: 「光を透過して音を遮断した場合である」.",
+      "fr": "(1) La scène derrière la vitre illustre le cas où la lumière passe mais le son est arrêté : 「光を透過して音を遮断した場合である」.",
+      "de": "(1) Die Szene hinter der Glasscheibe ist der Fall, dass Licht durchdringt, der Ton aber abgeschnitten wird: 「光を透過して音を遮断した場合である」.",
+      "id": "(1) Adegan di balik jendela kaca adalah kasus cahaya menembus tetapi suara terhalang: 「光を透過して音を遮断した場合である」.",
+      "th": "(1) ฉากที่มองผ่านหน้าต่างกระจกคือกรณีที่แสงผ่านได้แต่เสียงถูกกั้นไว้: 「光を透過して音を遮断した場合である」.",
+      "zh": "(1) 隔着玻璃窗看人说话，是光线透过而声音被隔断的情形：「光を透過して音を遮断した場合である」。",
+      "ja": "(1) ガラス窓越しの場面は、光は通るが音が遮られる場合の例である：「光を透過して音を遮断した場合である」。",
+      "ko": "(1) 유리창 너머 장면은 빛은 통과하지만 소리는 차단되는 경우의 예이다: 「光を透過して音を遮断した場合である」.",
+      "hi": "(1) शीशे की खिड़की वाला दृश्य उस स्थिति का उदाहरण है जहाँ प्रकाश गुज़रता है पर ध्वनि रुक जाती है: 「光を透過して音を遮断した場合である」.",
+      "ar": "(1) مشهد النافذة الزجاجية مثال على حالة يمرّ فيها الضوء ويُحجب الصوت: 「光を透過して音を遮断した場合である」.",
+      "ru": "(1) Сцена за стеклом — случай, когда свет проходит, а звук блокируется: 「光を透過して音を遮断した場合である」.",
+      "tr": "(1) Cam pencere arkasındaki sahne, ışığın geçtiği ama sesin kesildiği durumdur: 「光を透過して音を遮断した場合である」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-d6",
+   "type": "short",
+   "text": "若し本能的生活が体験せられたなら、それを体験した人は必ず人間の意志の絶対自由を経験したに違いない。本能の生活は一元的であってそれを牽制すべき何等の対象もない。それはそれ自身の必然な意志によって、必然の道を踏み進んで行く。意志の自由とは結局意志そのものの必然性をいうのではないか。意志の欲求を認めなければ、その自由不自由の問題は起らない。意志の欲求を認め、その意志の欲求が必然的であるのを認め、本能的境地に置かれた意志は本能そのものであって、それを遮る何者もないことを知ったなら、私達のいう意志の自由はそのまま肯定せられなければならぬ。",
+   "notes": [
+    {
+     "w": "牽制",
+     "r": "けんせい"
+    },
+    {
+     "w": "遮る",
+     "r": "さえぎる"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "惜みなく愛は奪う",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card1144.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 165–165 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-4-n1-d6-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は、意志の自由とは何だと考えているか。",
+     "options": [
+      "意志が本能に逆らい、対立する欲求を抑え込むことができる力",
+      "意志がそれ自身の必然に従って、妨げなく進むという必然性",
+      "本能的な生活では意志が働かないため、問題にならないという状態",
+      "意志が複数の欲求のうち、どれかを選べるという能力"
+     ],
+     "answer": 1,
+     "evidence": "意志の自由とは結局意志そのものの必然性をいうのではないか",
+     "why": {
+      "en": "(2) Instinctive will advances by its own necessity with nothing to check it, so freedom of will is just this necessity itself: 「意志そのものの必然性」.",
+      "vi": "(2) Ý chí bản năng tiến theo tất yếu của chính nó, không gì cản trở, nên tự do ý chí chính là tính tất yếu ấy: 「意志そのものの必然性」.",
+      "es": "(2) La voluntad instintiva avanza por su propia necesidad sin nada que la frene; la libertad de la voluntad es esa misma necesidad: 「意志そのものの必然性」.",
+      "pt": "(2) A vontade instintiva avança por sua própria necessidade sem nada que a detenha; a liberdade da vontade é essa mesma necessidade: 「意志そのものの必然性」.",
+      "fr": "(2) La volonté instinctive avance par sa propre nécessité sans rien pour l'entraver ; la liberté de la volonté est cette nécessité même : 「意志そのものの必然性」.",
+      "de": "(2) Der instinktive Wille schreitet aus eigener Notwendigkeit ungehindert voran; Willensfreiheit ist eben diese Notwendigkeit selbst: 「意志そのものの必然性」.",
+      "id": "(2) Kehendak naluriah maju menurut keniscayaannya sendiri tanpa penghalang; kebebasan kehendak adalah keniscayaan itu sendiri: 「意志そのものの必然性」.",
+      "th": "(2) เจตจำนงตามสัญชาตญาณก้าวไปตามความจำเป็นของตัวเองโดยไม่มีสิ่งใดขวาง เสรีภาพของเจตจำนงจึงคือความจำเป็นนั้นเอง: 「意志そのものの必然性」.",
+      "zh": "(2) 本能的意志依自身的必然前进，没有任何阻碍，所以意志自由就是这种必然性本身：「意志そのものの必然性」。",
+      "ja": "(2) 本能的な意志は妨げるものなく自らの必然に従って進む。したがって意志の自由とは必然性そのものだと筆者は述べる。「意志そのものの必然性」が根拠。",
+      "ko": "(2) 본능적 의지는 가로막는 것 없이 스스로의 필연에 따라 나아가므로, 의지의 자유란 바로 그 필연성이다: 「意志そのものの必然性」.",
+      "hi": "(2) सहज वृत्ति की इच्छा बिना रुकावट अपनी ही अनिवार्यता से आगे बढ़ती है, इसलिए इच्छा की स्वतंत्रता यही अनिवार्यता है: 「意志そのものの必然性」.",
+      "ar": "(2) تسير الإرادة الغريزية وفق ضرورتها الخاصة بلا عائق، فحرية الإرادة هي هذه الضرورة نفسها: 「意志そのものの必然性」.",
+      "ru": "(2) Инстинктивная воля идёт по собственной необходимости без помех, поэтому свобода воли и есть эта необходимость: 「意志そのものの必然性」.",
+      "tr": "(2) Içgüdüsel irade, önünde engel olmadan kendi zorunluluğuyla ilerler; iradenin özgürlüğü bu zorunluluğun ta kendisidir: 「意志そのものの必然性」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-d7",
+   "type": "short",
+   "text": "私は兄さんの頭が、私より判然と整っている事について、今でも少しの疑いを挟さむ余地はないと思います。しかし人間としての今の兄さんは、故に較べると、どこか乱れているようです。そうしてその乱れる原因を考えて見ると、判然と整った彼の頭の働きそのものから来ているのです。私から云えば、整った頭には敬意を表したいし、また乱れた心には疑いをおきたいのですが、兄さんから見れば、整った頭、取りも直さず乱れた心なのです。私はそれで迷います。頭は確である、しかし気はことによると少し変かも知れない。信用はできる、しかし信用はできない。こう云ったらあなたはそれを満足な報道として受け取られるでしょうか。それよりほかに云いようのない私は、自分自身ですでに困ってしまったのです。",
+   "notes": [
+    {
+     "w": "較べる",
+     "r": "くらべる"
+    },
+    {
+     "w": "云えば",
+     "r": "いえば"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "行人",
+    "author": "夏目漱石",
+    "died": 1916,
+    "url": "https://www.aozora.gr.jp/cards/000148/card775.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 2613–2613 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-4-n1-d7-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は、兄さんの心が乱れている原因をどのように考えているか。",
+     "options": [
+      "判然と整った彼の頭の働きがあること自体が、心の乱れを生んでいる",
+      "兄さんが以前から筆者に対して抱いてきた疑いが、心を乱している",
+      "周囲の人々から信用されないことが、兄さんの気を変にしている",
+      "筆者より頭の働きが劣っていることを、兄さん自身が悩んでいる"
+     ],
+     "answer": 0,
+     "evidence": "判然と整った彼の頭の働きそのものから来ているのです",
+     "why": {
+      "en": "(1) The author says the brother's disorder of mind comes from his clearly well-ordered mind itself: 「判然と整った彼の頭の働きそのものから来ているのです」.",
+      "vi": "(1) Tác giả cho rằng nguyên nhân khiến tâm trí anh trai rối loạn chính là sự minh mẫn của đầu óc anh: 「判然と整った彼の頭の働きそのものから来ているのです」.",
+      "es": "(1) El autor dice que el desorden del ánimo del hermano proviene de su mente claramente ordenada: 「判然と整った彼の頭の働きそのものから来ているのです」.",
+      "pt": "(1) O autor diz que a desordem do ânimo do irmão vem da própria mente claramente ordenada dele: 「判然と整った彼の頭の働きそのものから来ているのです」.",
+      "fr": "(1) L'auteur dit que le trouble de l'esprit du frère provient de son intelligence nettement ordonnée elle-même : 「判然と整った彼の頭の働きそのものから来ているのです」.",
+      "de": "(1) Der Autor sagt, die Verwirrung im Gemüt des Bruders komme von seinem klar geordneten Verstand selbst: 「判然と整った彼の頭の働きそのものから来ているのです」.",
+      "id": "(1) Penulis mengatakan bahwa kekacauan batin sang kakak berasal dari pikirannya yang tertata jelas itu sendiri: 「判然と整った彼の頭の働きそのものから来ているのです」.",
+      "th": "(1) ผู้เขียนกล่าวว่าความสับสนในใจของพี่ชายมาจากความเป็นระเบียบชัดเจนของความคิดของเขาเอง: 「判然と整った彼の頭の働きそのものから来ているのです」.",
+      "zh": "(1) 作者认为哥哥心绪紊乱的原因正是来自他条理分明的头脑本身：「判然と整った彼の頭の働きそのものから来ているのです」。",
+      "ja": "(1) 筆者は、兄さんの心の乱れは、判然と整った頭の働きそのものから来ていると述べている。「判然と整った彼の頭の働きそのものから来ているのです」が根拠。",
+      "ko": "(1) 필자는 형의 마음이 어지러운 원인이 분명하게 정돈된 그의 두뇌 활동 자체에서 온다고 말한다: 「判然と整った彼の頭の働きそのものから来ているのです」.",
+      "hi": "(1) लेखक कहता है कि भाई के मन की उथल-पुथल का कारण उसके स्पष्ट रूप से व्यवस्थित दिमाग से ही आता है: 「判然と整った彼の頭の働きそのものから来ているのです」.",
+      "ar": "(1) يقول الكاتب إن اضطراب نفس الأخ ينبع من عقله المنظّم بوضوح نفسه: 「判然と整った彼の頭の働きそのものから来ているのです」.",
+      "ru": "(1) Автор считает, что смятение в душе брата происходит от самого его чётко упорядоченного ума: 「判然と整った彼の頭の働きそのものから来ているのです」.",
+      "tr": "(1) Yazar, ağabeyin ruhundaki karışıklığın, açıkça düzenli olan zihninin kendisinden kaynaklandığını söyler: 「判然と整った彼の頭の働きそのものから来ているのです」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-d8",
+   "type": "short",
+   "text": "こう思うと、なんだかその手紙が待たれるような気がする。その人が待たれるような気がする。あのお雪さんは度々この部屋へ来た。いくら親しくしても、気が置かれて、帰ったあとでほっと息を衝く。あの奥さんは始めて顔を見た時から気が置けない。この部屋へでもずっと這入って来て、どんなにか自然らしく振舞うだろう。何を話そうかと気苦労をするような事はあるまい。話なんぞはしなくても分かっているというような風をするだろう。",
+   "notes": [
+    {
+     "w": "振舞う",
+     "r": "ふるまう"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "青年",
+    "author": "森鷗外",
+    "died": 1922,
+    "url": "https://www.aozora.gr.jp/cards/000129/card2522.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 451–451 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-4-n1-d8-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は「あの奥さん」についてどう感じているか。",
+     "options": [
+      "初対面のときから遠慮が先に立ち、訪ねてくると疲れてしまう人",
+      "お雪さんより頻繁にこの部屋を訪れ、いつも話し相手になる人",
+      "手紙の返事が遅く、待たされるたびに気をもませる人",
+      "初対面から遠慮が要らず、部屋に来ても気苦労なく自然に過ごせる人"
+     ],
+     "answer": 3,
+     "evidence": "始めて顔を見た時から気が置けない",
+     "why": {
+      "en": "(4) The author feels at ease with her from the first meeting and imagines her acting naturally: 「始めて顔を見た時から気が置けない」.",
+      "vi": "(4) Tác giả thấy thoải mái với bà ấy từ lần đầu gặp và hình dung bà cư xử tự nhiên: 「始めて顔を見た時から気が置けない」.",
+      "es": "(4) El autor se siente cómodo con ella desde el primer encuentro y la imagina actuando con naturalidad: 「始めて顔を見た時から気が置けない」.",
+      "pt": "(4) O autor sente-se à vontade com ela desde o primeiro encontro e imagina-a agindo com naturalidade: 「始めて顔を見た時から気が置けない」.",
+      "fr": "(4) L'auteur est à l'aise avec elle dès la première rencontre et l'imagine naturelle : 「始めて顔を見た時から気が置けない」.",
+      "de": "(4) Der Autor fühlt sich ihr gegenüber schon seit der ersten Begegnung unbefangen und stellt sie sich natürlich vor: 「始めて顔を見た時から気が置けない」.",
+      "id": "(4) Penulis merasa nyaman dengannya sejak pertemuan pertama dan membayangkannya bersikap wajar: 「始めて顔を見た時から気が置けない」.",
+      "th": "(4) ผู้เขียนรู้สึกสบายใจกับเธอตั้งแต่พบครั้งแรกและนึกภาพว่าเธอจะวางตัวเป็นธรรมชาติ: 「始めて顔を見た時から気が置けない」.",
+      "zh": "(4) 作者从初次见面起就与她相处自在,并想象她举止自然:「始めて顔を見た時から気が置けない」。",
+      "ja": "(4) 初対面から気を遣わずにいられる相手で、部屋に来ても自然に振る舞うと想像している:「始めて顔を見た時から気が置けない」。",
+      "ko": "(4) 필자는 첫 대면부터 그녀가 편하며 자연스럽게 행동할 것이라 상상한다: 「始めて顔を見た時から気が置けない」.",
+      "hi": "(4) लेखक उससे पहली मुलाकात से ही सहज महसूस करता है और उसके स्वाभाविक व्यवहार की कल्पना करता है: 「始めて顔を見た時から気が置けない」.",
+      "ar": "(4) يشعر الكاتب بالراحة معها منذ اللقاء الأول ويتخيلها تتصرف بطبيعية: 「始めて顔を見た時から気が置けない」.",
+      "ru": "(4) Автору легко с ней с первой встречи, он представляет её естественной: 「始めて顔を見た時から気が置けない」.",
+      "tr": "(4) Yazar onunla ilk görüşmeden beri rahattır ve onu doğal davranırken hayal eder: 「始めて顔を見た時から気が置けない」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-d9",
+   "type": "short",
+   "text": "自動車が玄関のような処へついて、そこからＮ君の後へついて上がって行こうとすると、玄関にいる人達が、そこからはいけないからあちらへ廻れという。それで停車場の改札口のような処を通り抜けて、恐ろしく長い廊下のような処に出た。それからその廊下の横の一室へ案内されて、そこで外套と帽子を置いた。室には、人はたった一人居たきりであるが、壁には数え切れないほど沢山の外套と帽子が掛け列ねてあった。その帽子外套の列が、どういうものか自分にはよほど遠い世界の帽子外套の列であるような気がして、軽い圧迫を感じさせられた。",
+   "notes": [
+    {
+     "w": "廻れ",
+     "r": "まわれ"
+    },
+    {
+     "w": "外套",
+     "r": "がいとう"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "議会の印象",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card43251.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 7–7 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-4-n1-d9-1",
+     "section": "read",
+     "type": "short",
+     "q": "壁に掛け列ねられた帽子と外套の列に対して、筆者はどのように感じたか。",
+     "options": [
+      "数の多さに圧倒され、自分もここで認められたいと強く願った",
+      "見慣れた服装ばかりで、懐かしさと安心感を覚えた",
+      "自分とは縁遠い世界のものに思え、かすかな重苦しさを覚えた",
+      "持ち主が誰かわからず、不審に思って落ち着かなかった"
+     ],
+     "answer": 2,
+     "evidence": "どういうものか自分にはよほど遠い世界の帽子外套の列であるような気がして",
+     "why": {
+      "en": "(3) The narrator feels the rows of hats and coats belong to a world far from his own and senses mild pressure: 「自分にはよほど遠い世界の帽子外套の列であるような気がして」.",
+      "vi": "(3) Tác giả thấy hàng mũ và áo khoác như thuộc về thế giới rất xa lạ với mình và cảm thấy hơi bị đè nén: 「自分にはよほど遠い世界の帽子外套の列であるような気がして」.",
+      "es": "(3) El narrador siente que las filas de sombreros y abrigos pertenecen a un mundo muy lejano al suyo y siente una leve opresión: 「自分にはよほど遠い世界の帽子外套の列であるような気がして」.",
+      "pt": "(3) O narrador sente que as fileiras de chapéus e casacos pertencem a um mundo distante do seu e sente leve opressão: 「自分にはよほど遠い世界の帽子外套の列であるような気がして」.",
+      "fr": "(3) Le narrateur sent que les rangées de chapeaux et de manteaux appartiennent à un monde éloigné du sien et éprouve une légère oppression : 「自分にはよほど遠い世界の帽子外套の列であるような気がして」.",
+      "de": "(3) Der Erzähler empfindet die Reihen von Hüten und Mänteln als Teil einer fernen Welt und spürt leichten Druck: 「自分にはよほど遠い世界の帽子外套の列であるような気がして」.",
+      "id": "(3) Narator merasa deretan topi dan mantel itu milik dunia yang jauh dari dirinya dan merasa sedikit tertekan: 「自分にはよほど遠い世界の帽子外套の列であるような気がして」.",
+      "th": "(3) ผู้เล่ารู้สึกว่าแถวหมวกและเสื้อคลุมเป็นของโลกที่ห่างไกลจากตน และรู้สึกอึดอัดเล็กน้อย: 「自分にはよほど遠い世界の帽子外套の列であるような気がして」.",
+      "zh": "(3) 叙述者觉得那一排排帽子和外套属于离自己很遥远的世界,感到些许压迫:「自分にはよほど遠い世界の帽子外套の列であるような気がして」。",
+      "ja": "(3) 筆者は帽子外套の列を自分とは遠い世界のものと感じ、軽い圧迫を覚えた:「自分にはよほど遠い世界の帽子外套の列であるような気がして」。",
+      "ko": "(3) 화자는 모자와 외투의 행렬이 자신과 먼 세계의 것처럼 느껴져 가벼운 압박감을 받았다: 「自分にはよほど遠い世界の帽子外套の列であるような気がして」.",
+      "hi": "(3) लेखक को टोपियों और कोटों की क़तार अपने से बहुत दूर की दुनिया की लगी और हल्का दबाव महसूस हुआ: 「自分にはよほど遠い世界の帽子外套の列であるような気がして」.",
+      "ar": "(3) شعر الراوي أن صفوف القبعات والمعاطف تنتمي إلى عالم بعيد عنه وأحس بضغط خفيف: 「自分にはよほど遠い世界の帽子外套の列であるような気がして」.",
+      "ru": "(3) Рассказчику ряды шляп и пальто показались принадлежащими далёкому от него миру, и он ощутил лёгкое давление: 「自分にはよほど遠い世界の帽子外套の列であるような気がして」.",
+      "tr": "(3) Anlatıcı şapka ve palto sıralarını kendisine çok uzak bir dünyaya ait buldu ve hafif bir baskı hissetti: 「自分にはよほど遠い世界の帽子外套の列であるような気がして」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-d10",
+   "type": "short",
+   "text": "私はこの学校は初めてで――エー来るのは初めてだけれども、御依頼を受けたのは決して初めてではありません。二、三年前、田中さんから頼まれたのです。その頃頼みに来て下さった方はもう御卒業なさったでしょう。それ以来十数回の御依頼を受けましたが、みんな御断りしました。断るのが面白いからではなく、やむをえないからで、このやむをえない事が度重なって御気の毒なので、その結果今日やって来ました。言わば根くらべで根がつきて出て来たようなしまつであります。だから面白い御話も出来兼ねます。今からとにかく一時間ばかり御話します。それ故、題なんかありません。",
+   "notes": [
+    {
+     "w": "出来兼ねます",
+     "r": "できかねます"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "無題",
+    "author": "夏目漱石",
+    "died": 1916,
+    "url": "https://www.aozora.gr.jp/cards/000148/card786.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 1–1 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-4-n1-d10-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者が今日この学校で話すことになった事情として、最も適切なものはどれか。",
+     "options": [
+      "この学校から初めて依頼を受け、ぜひ話してみたいと思ったから。",
+      "田中さんとの約束を果たすため、卒業生に会いに来たから。",
+      "依頼を何度も断り続けたことが心苦しくなり、ついに応じたから。",
+      "断ることが面白くなくなり、話す題も決まったから。"
+     ],
+     "answer": 2,
+     "evidence": "このやむをえない事が度重なって御気の毒なので、その結果今日やって来ました",
+     "why": {
+      "en": "(3) Having had to refuse many requests, the author felt sorry and finally came: 「このやむをえない事が度重なって御気の毒なので、その結果今日やって来ました」",
+      "vi": "(3) Vì phải từ chối nhiều lời mời nên áy náy, cuối cùng tác giả đã đến: 「このやむをえない事が度重なって御気の毒なので、その結果今日やって来ました」",
+      "es": "(3) Tras rechazar muchas invitaciones, el autor se sintió mal y por fin vino: 「このやむをえない事が度重なって御気の毒なので、その結果今日やって来ました」",
+      "pt": "(3) Depois de recusar muitos convites, o autor sentiu-se mal e por fim veio: 「このやむをえない事が度重なって御気の毒なので、その結果今日やって来ました」",
+      "fr": "(3) Après avoir refusé de nombreuses invitations, l'auteur, désolé, est enfin venu : 「このやむをえない事が度重なって御気の毒なので、その結果今日やって来ました」",
+      "de": "(3) Nach vielen Absagen tat es dem Autor leid, und er kam schließlich doch: 「このやむをえない事が度重なって御気の毒なので、その結果今日やって来ました」",
+      "id": "(3) Karena berkali-kali menolak dan merasa tidak enak, penulis akhirnya datang: 「このやむをえない事が度重なって御気の毒なので、その結果今日やって来ました」",
+      "th": "(3) เพราะปฏิเสธคำเชิญหลายครั้งจนรู้สึกเกรงใจ ในที่สุดผู้เขียนจึงมา: 「このやむをえない事が度重なって御気の毒なので、その結果今日やって来ました」",
+      "zh": "(3) 因多次拒绝邀请而心里过意不去,作者终于前来: 「このやむをえない事が度重なって御気の毒なので、その結果今日やって来ました」",
+      "ja": "(3) 何度も断ったことが気の毒になり、結果として来ることになった。「このやむをえない事が度重なって御気の毒なので、その結果今日やって来ました」",
+      "ko": "(3) 여러 번 거절해 미안한 마음이 쌓여 결국 오게 되었다: 「このやむをえない事が度重なって御気の毒なので、その結果今日やって来ました」",
+      "hi": "(3) कई बार निमंत्रण ठुकराने से संकोच हुआ, इसलिए लेखक आखिरकार आए: 「このやむをえない事が度重なって御気の毒なので、その結果今日やって来ました」",
+      "ar": "(3) بعد رفض دعوات كثيرة شعر الكاتب بالحرج فجاء أخيرًا: 「このやむをえない事が度重なって御気の毒なので、その結果今日やって来ました」",
+      "ru": "(3) Многократно отказывая, автор почувствовал неловкость и наконец пришёл: 「このやむをえない事が度重なって御気の毒なので、その結果今日やって来ました」",
+      "tr": "(3) Çok kez reddettiği için mahcup olan yazar sonunda geldi: 「このやむをえない事が度重なって御気の毒なので、その結果今日やって来ました」"
+     }
+    }
+   ]
+  }
+ ]
+}

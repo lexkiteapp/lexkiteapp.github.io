@@ -1,4 +1,3 @@
-# ci-policy: queue – nhóm toàn cục: 1 lượt chạy + 1 lượt chờ (lượt chờ mới thay cũ); huỷ lượt đang chạy phí runner đã dùng, comment tư vấn vẫn cần
 # gate-impact (17/11, điều phối): PR đổi tệp CỔNG → chạy cổng MỚI trên head các PR đang mở, comment danh sách PR sẽ đỏ (xem scripts/ci/gate-impact.mjs, docs/CI-RUNNERS.md § gate-impact).
 # Chỉ chạy khi PR đụng tệp cổng (path filter); song song ≤ 4, mỗi PR 1 job nhẹ; concurrency huỷ lượt cũ của cùng PR. Bước chạy test của PR khác KHÔNG có token; token chỉ ở job report (mã từ main).
 name: gate-impact
@@ -13,11 +12,11 @@ on:
       - '.github/workflows/**'
 permissions:
   contents: read
-# 18/11: 146/347 job đang xếp hàng của cả repo là gate-impact (21 PR cổng × ≤20 job mỗi PR) → mọi PR khác chờ runner. Nhóm TOÀN CỤC: tối đa 1 lượt chạy + 1 lượt chờ (lượt chờ mới nhất thay lượt chờ cũ,
-# GitHub tự huỷ); lượt đang chạy không bị huỷ (đã tốn runner, vẫn comment). Chỉ là comment tư vấn, không phải cổng → PR bị thay lượt chờ sẽ được đo ở lần push kế.
+# 13/12: nhóm THEO PR + huỷ lượt cũ của cùng PR. Trước đây nhóm toàn cục `gate-impact` (1 chạy + 1 chờ, #1592): lượt chờ của PR A bị lượt PR B thay → lượt của A (head hiện tại!) kết thúc `cancelled` và không bao giờ chạy lại → #4074/#4102/#4103 đỏ giả, phải rerun tay.
+# Giờ `cancelled` chỉ còn trên sha CŨ của chính PR đó (đã có push mới). Trần runner giữ bằng: ≤ MAX_PRS (5) PR mỗi lượt, matrix max-parallel 3, chỉ PR đụng tệp cổng (path filter).
 concurrency:
-  group: gate-impact
-  cancel-in-progress: false
+  group: gate-impact-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
 jobs:
   select:
     if: github.event.pull_request.head.repo.full_name == github.repository
