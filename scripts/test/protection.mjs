@@ -133,6 +133,7 @@ ok(/gh run list --workflow blog-publish\.yml --status success/.test(bp) && !/blo
 ok(/commit-regen\.sh/.test(step(cp, 'Commit sổ đăng ký')) && /release addon[\s\S]*release landing[\s\S]*ots\.mjs stamp/.test(step(cp, 'Commit sổ đăng ký')), 'content-protect: sổ sinh lại trên main mới nhất (commit-regen.sh) gồm release addon/landing + OTS');
 ok(/push:[\s\S]*'extension\/manifest\.json'[\s\S]*'content\/landing\/\*\*'/.test(cp) && /release addon/.test(cp) && /release landing/.test(cp), 'content-protect: push add-on lên bản/landing → ghi mốc phát hành');
 ok(/if: github\.event_name != 'push'/.test(step(cp, 'Dò bản sao chép')) && /if: github\.event_name != 'push'/.test(step(cp, 'WAF chống cào')), 'content-protect: lần chạy do push không dò bản sao/WAF');
+{ const ev = fs.readFileSync('.github/workflows/content-evidence.yml', 'utf8'); ok(/git diff --quiet HEAD origin\/main -- content\/protection\/registry\.jsonl/.test(ev) && ev.indexOf('git diff --quiet HEAD origin/main') < ev.indexOf('push-main.sh "Evidence'), 'content-evidence: sổ băm trên main đổi giữa chừng → không đẩy (13/12: ghi đè mất 8 mục publish)'); }
 ok(!/ots stamp|ots\.mjs stamp/.test(fs.readFileSync('package.json', 'utf8') + fs.readFileSync('scripts/test/suite.txt', 'utf8')), 'OTS không chạy cục bộ trong npm test (chỉ CI)');
 if (fs.existsSync(OTS_DIR)) {
   const hashes = new Set(readRegistry().map(e => e.hash)), fl = fs.readdirSync(OTS_DIR).filter(f => !f.startsWith('.'));
