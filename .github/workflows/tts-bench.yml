@@ -34,6 +34,9 @@ jobs:
         with: { node-version: 22 }
       - uses: actions/cache@v4
         with: { path: ~/.cache/huggingface, key: 'tts-bench-hf-${{ matrix.engine }}-v1' }
+      - uses: ./.github/actions/apt
+        if: matrix.engine == 'styletts2' || matrix.engine == 'melo'
+        with: { packages: espeak-ng }
       - name: Cài engine ${{ matrix.engine }}
         env: { ENGINE: '${{ matrix.engine }}' }
         run: |
@@ -45,9 +48,9 @@ jobs:
               pip install -q 'piper-tts==1.3.0'; mkdir -p /tmp/piper
               for v in en/en_US/lessac/high/en_US-lessac-high en/en_US/ryan/high/en_US-ryan-high; do for e in onnx onnx.json; do curl -fsSL --retry 5 --retry-all-errors -o "/tmp/piper/$(basename $v).$e" "https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/$v.$e"; done; done ;;
             kitten) pip install -q 'kittentts @ https://github.com/KittenML/KittenTTS/releases/download/0.8/kittentts-0.8.0-py3-none-any.whl' || pip install -q 'git+https://github.com/KittenML/KittenTTS' ;;
-            styletts2) sudo timeout 600 apt-get install -y -qq espeak-ng >/dev/null || true; pip install -q styletts2 ;;
+            styletts2) pip install -q styletts2 ;;
             chatterbox) pip install -q chatterbox-tts ;;
-            melo) sudo timeout 600 apt-get install -y -qq espeak-ng >/dev/null || true; pip install -q 'git+https://github.com/myshell-ai/MeloTTS.git' && python -m unidic download && python -c "import nltk;nltk.download('averaged_perceptron_tagger_eng');nltk.download('cmudict')" ;;
+            melo) pip install -q 'git+https://github.com/myshell-ai/MeloTTS.git' && python -m unidic download && python -c "import nltk;nltk.download('averaged_perceptron_tagger_eng');nltk.download('cmudict')" ;;
             *) echo "engine lạ"; exit 1 ;;
           esac
       - name: Sinh 12 câu (plain + prosody)
