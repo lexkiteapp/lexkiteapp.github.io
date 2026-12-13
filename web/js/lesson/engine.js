@@ -4,7 +4,8 @@
 (function (g) {
   const DAY = 864e5;
   const norm = s => String(s || '').toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9' -]+/g, ' ').replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
-  const toks = s => String(s || '').replace(/[“”"]/g, '').split(/\s+/).map(x => x.replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu, '')).filter(Boolean);
+  const toks = s => { s = String(s || '').replace(/[“”"]/g, ''); if (!/\s/.test(s.trim()) && /\p{Script=Han}/u.test(s)) return [...s.replace(/[^\p{Script=Han}\p{N}]/gu, '')]; // câu tiếng Trung không cách từ: mỗi chữ một ô xếp câu
+    return s.split(/\s+/).map(x => x.replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu, '')).filter(Boolean); };
   const tight = s => norm(String(s || '').normalize('NFD').replace(/[\u0300-\u0302\u0308\u0327]/g, '').replace(/([a-z])[-‐‑](?=[a-z])/gi, '$1'));
   const same = (a, b) => norm(a) === norm(b);
   // Bộ sinh ngẫu nhiên có hạt giống (test/demo lặp lại được)

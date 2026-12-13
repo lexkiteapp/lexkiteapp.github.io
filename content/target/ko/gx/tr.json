@@ -4211,5 +4211,295 @@
    "산 말까": "Bu geçerli bir biçim değildir; yapı -(으)ㄹ까 말까'dır: fiil gövdesi artı ㄹ까, sonra 말까.",
    "만든 말까": "Bu geçerli bir biçim değildir; yapı -(으)ㄹ까 말까'dır: fiil gövdesi artı ㄹ까, sonra 말까."
   }
+ },
+ "depends-gi-narumida": {
+  "t": "-기 나름이다 – nasıl yaptığına bağlı",
+  "x": "Sonucun eylemin nasıl yapıldığına bağlı olduğunu söylemek için fiil köküne 기 나름이다 ekleyin: 생각하다 → 생각하기 나름이에요. 기'den önce zaman eki ya da ㄴ/는 gelmez; düzensiz fiiller sözlük kökünde kalır (만들기, 듣기, 짓기). \"행복은 생각하기 나름이에요.\" (Mutluluk nasıl düşündüğüne bağlıdır.) \"맛은 만들기 나름이에요.\" (Lezzet nasıl yaptığına bağlıdır.) Basit bir etken için N에 달려 있다 ('N'ye bağlıdır') kullanılır: \"성공은 노력에 달려 있어요.\" (Başarı çabaya bağlıdır.) 'Yaptığın gibi' için -는 대로 gerekir.",
+  "mw": [
+   "기 çıplak köke eklenir; 생각하는 나름이다 yanlıştır, doğrusu 생각하기 나름이에요.",
+   "ㄹ, 기'den önce korunur; bu yüzden 만들으기 geçersizdir, doğrusu 만들기 나름이에요.",
+   "키운 gibi geçmiş zaman biçimi 나름이다'den önce gelemez; 키우기 나름이에요 kullanın."
+  ],
+  "ow": {
+   "생각하는": "생각하는 sıfat-fiil biçimidir ve 나름이다'den önce gelemez; 기 gerekir, yani 생각하기.",
+   "생각한": "생각한 geçmiş zamanlı sıfat-fiildir ve 나름이다'den önce gelemez; doğrusu 생각하기.",
+   "생각하면": "생각하면 'düşünürsen' demektir; 기 나름이다 kalıbına girmez, 생각하기 gerekir.",
+   "키운": "키운 geçmiş zamanlı sıfat-fiildir ve 나름이다'den önce gelemez; 키우기 gerekir.",
+   "키우는": "키우는 sıfat-fiil biçimidir ve 나름이다'den önce gelemez; kalıp 키우기 ister.",
+   "키워서": "키워서 'büyütüp, bu yüzden' demektir; 나름이라고'dan önce gelmez, 키우기 gerekir.",
+   "만들으기": "만들으기 ㄹ'den sonra gereksiz bir 으 ekler; 만들다 doğrudan 기 alır, yani 만들기.",
+   "만드기": "만드기 ㄹ'yi yanlışlıkla düşürür; ㄹ kalır, doğrusu 만들기.",
+   "만든": "만든 geçmiş zamanlı sıfat-fiildir ve 나름이에요'dan önce gelemez; 만들기 kullanın.",
+   "들기": "들기 ㄷ'yi yanlışlıkla ㄹ'ye çevirir; bu değişim yalnızca ünlüden önce olur, doğrusu 듣기.",
+   "들으기": "들으기 기'den önce 으 ekler, ancak 기 bağlayıcı ünlü istemez; doğrusu 듣기.",
+   "들었기": "들었기 geçmiş zaman eki ekler, oysa 기 나름이다 çıplak kök 듣기'yi alır.",
+   "쓰는": "쓰는 sıfat-fiil biçimidir ve 나름이라서'dan önce gelemez; kalıp 쓰기 ister.",
+   "쓴": "쓴 geçmiş zamanlı sıfat-fiildir ve 나름이라서'dan önce gelemez; kalıp 쓰기 ister.",
+   "써서": "써서 'kullanıp, bu yüzden' demektir; 기 나름이다 kalıbına girmez, 쓰기 gerekir.",
+   "지기": "지기 짓다'nın ㅅ'sini yanlışlıkla düşürür; ㅅ yalnızca ünlüden önce düşer, doğrusu 짓기.",
+   "지으기": "지으기 ㅅ değişimini 기'den önce uygular, ama 기 ünsüzle başlar; doğrusu 짓기.",
+   "짓는": "짓는 sıfat-fiil biçimidir ve 나름이라서'dan önce gelemez; kalıp 짓기 ister."
+  }
+ },
+ "do-then-switch-assda-ga": {
+  "t": "-았다가/-었다가 – yaptı, sonra (sonuç tersine döndü)",
+  "x": "ㅏ ya da ㅗ ile biten köklere 았다가, diğerlerine 었다가 ekleyin; özne baştan sona aynıdır: 가다 → 갔다가, 사다 → 샀다가, 입다 → 입었다가, 켜다 → 켰다가, 쓰다 → 썼다가. İlk eylem tamamlanmıştır; sonraki eylem onu tersine çevirir, iptal eder ya da onunla çelişir. \"옷을 샀다가 환불했어요.\" (Kıyafet aldım ama sonra iade ettim.) \"불을 켰다가 껐어요.\" (Işığı açtım, sonra kapattım.) Düz -다가 süren bir eylemin yarıda kesilmesini anlatır; burada uygun değildir.",
+  "mw": [
+   "İlk eylem bitmiştir; bu yüzden geçmiş 았/었 ile 샀다가 kullanılır, düz 사다가 değil.",
+   "켜다 ile 었 birleşip 켰 olur; bu yüzden 켜었다가 yanlıştır, doğrusu 켰다가.",
+   "Burada 다가'dan önce şimdiki zaman 는/ㄴ gelemez; biten eylem için 입었다가'daki gibi 았/었 kullanın."
+  ],
+  "ow": {
+   "사다가": "사다가 geçmiş zaman eki taşımaz; 'satın alırken' anlamına gelir, tamamlanmış bir alışveriş değildir.",
+   "산다가": "산다가 다가'dan önce şimdiki zaman ㄴ'sini koyar, bu hiç olmaz; tamamlanmış alışveriş 샀다가'dır.",
+   "살다가": "살다가 살다 'yaşamak' fiilinden gelir; 'yaşarken, sonra' der, satın almayı değil.",
+   "열면서": "열면서 'açarken' demektir, eşzamanlı bir eylemi anlatır; geri alınan bir eylemi değil.",
+   "열으다가": "열으다가 열다'ya gereksiz bir 으 ekler; kök 열 olarak kalır, biçim 열었다가'dır.",
+   "열었어서": "열었어서 geçerli bir ek değildir; 어서 geçmiş 었'dan sonra gelmez, 열었다가 kullanın.",
+   "키었다가": "키었다가 켜다'nın yanlış yazımıdır; doğru kaynaşmış biçim 켰다가'dır.",
+   "켜었다가": "켜었다가 ünlüleri kaynaştırmaz; 켜다 ile 었 birleşip 켰다가 olmalıdır.",
+   "켠다가": "켠다가 다가'dan önce şimdiki zaman ㄴ'sini koyar, bu hiç olmaz; biçim 켰다가'dır.",
+   "쓰었다가": "쓰었다가 ㅡ düşmesini atlar; 쓰다 ile 었 birleşip 썼다가 olmalıdır.",
+   "쓴다가": "쓴다가 다가'dan önce şimdiki zaman ㄴ'sini koyar, bu hiç olmaz; biçim 썼다가'dır.",
+   "쓸다가": "쓸다가 쓰다'dan değil 쓸다 'süpürmek'ten gelir ve anlamı değiştirir.",
+   "가았다가": "가았다가 가 ile 았'ı kaynaştırmaz; doğru birleşik biçim 갔다가'dır.",
+   "간다가": "간다가 다가'dan önce şimdiki zaman ㄴ'sini koyar, bu hiç olmaz; biçim 갔다가'dır.",
+   "갔는다가": "갔는다가 geçmiş 갔'tan sonra fazladan 는 ekler; 다가 doğrudan eklenir: 갔다가.",
+   "벗어었다가": "벗어었다가 어'yi iki kez ekler; kök 었'ı doğrudan alır, yani 벗었다가.",
+   "벗은다가": "벗은다가 geçmiş sıfat-fiil 은'yi 다가 ile karıştırır, bu hiç olmaz; 벗었다가 kullanın.",
+   "벗었다고": "벗었다고 aktarma ekidir, 'çıkardı, sonra' bağlacı değildir; 벗었다가 kullanın."
+  }
+ },
+ "even-joecha": {
+  "t": "조차 – bile (uç örnek)",
+  "x": "조차'yı doğrudan isme ekleyin: 이름 → 이름조차, 한 잔 → 한 잔조차. Fiille önce 기 ekleyin: 일어나기조차. 에게'den sonra en sonda gelir: 가족에게조차. 이/가 ve 을/를'nın yerini alır; olumsuz ya da zor bir yüklem ister. \"이름조차 몰라요.\" (Adını bile bilmiyorum.) \"가족에게조차 말하지 못했어요.\" (Ailemize bile söyleyemedim.) \"일어나기조차 힘들어요.\" (Kalkmak bile zor.) Resmî ve yazı dilindedir. Düz olumlu cümlede kullanılmaz.",
+  "mw": [
+   "조차 olumsuz ya da zor bir yüklem ister; olumlu cümle yanlıştır, 못 마셨어요 kullanın.",
+   "조차 이/가'nın yerini alır; bu yüzden 이름이조차 yanlış, 이름조차 doğrudur.",
+   "조차 에게 ekinden sonra gelir; sıra 가족에게조차'dır, 가족조차에게 değil."
+  ],
+  "ow": {
+   "이름이조차": "이름이조차 özne eki 이'yi 조차'dan önce yığar; biçim 이름조차'dır.",
+   "이름마다": "이름마다 'her isim için' demektir; 'ismi bile' anlamına gelmez.",
+   "이름처럼": "이름처럼 'isim gibi' demektir; uç bir örneği belirtemez.",
+   "가족조차에게": "가족조차에게 조차'yı 에게'den önce koyar; doğru sıra 가족에게조차'dır.",
+   "가족에게서조차": "가족에게서조차 bir kaynağı ('aileden') belirtir, oysa fiil bir alıcı ister: 가족에게조차.",
+   "가족에게마다": "가족에게마다 'her aile üyesine' demektir; 'aileye bile' anlamına gelmez.",
+   "한 잔마다": "한 잔마다 'her bardakla' demektir; 'tek bardak bile değil' anlamına gelmez.",
+   "한 잔이조차": "한 잔이조차 özne eki 이'yi 조차'dan önce yığar; biçim 한 잔조차'dır.",
+   "한 잔처럼": "한 잔처럼 'bir bardak gibi' demektir; 'tek bardak bile değil'i anlatamaz.",
+   "전문가가조차": "전문가가조차 özne eki 가'yı 조차'dan önce yığar; biçim 전문가조차'dır.",
+   "전문가에게": "전문가에게 'uzmana' demektir; buradaki uç örnek anlamına uymaz.",
+   "전문가끼리": "전문가끼리 'uzmanlar arasında' demektir; 'uzman bile' anlamına gelmez.",
+   "우산이조차": "우산이조차 özne eki 이'yi 조차'dan önce yığar; biçim 우산조차'dır.",
+   "우산조차가": "우산조차가 조차'dan sonra 가 ekler; burada 조차 tek başına durur, 우산조차 kullanın.",
+   "우산마다": "우산마다 'her şemsiye' demektir; 'şemsiye bile yok' anlamına gelmez.",
+   "일어나조차": "일어나조차 기'yi atlar; fiil 조차'dan önce 기 ister, yani 일어나기조차.",
+   "일어나서조차": "일어나서조차 bağlaç 서'yi kullanır; 조차 isim biçimi 일어나기조차'yı ister.",
+   "일어나는조차": "일어나는조차 isimsiz çıplak bir sıfat-fiil bırakır; 일어나기조차 olmalıdır."
+  }
+ },
+ "every-time-eul-ttaemada": {
+  "t": "-(으)ㄹ 때마다 – her … -diğinde",
+  "x": "Ünlüyle biten köke ㄹ 때마다, ünsüzle biten köke 을 때마다 ekleyin: 보다 → 볼 때마다, 먹다 → 먹을 때마다. ㄹ'li kökler yalnızca ㄹ'sini korur (만들다 → 만들 때마다), ㄷ düzensiz fiiller değişir (듣다 → 들을 때마다). Ana cümle tek bir olay değil, alışılmış bir sonucu şimdiki ya da geçmiş zamanda verir. \"볼 때마다 웃어요.\" (Her gördüğümde gülerim.) \"갈 때마다 비가 왔어요.\" (Her gittiğimde yağmur yağdı.) Fiillerle de sıfatlarla da kullanılır (힘들 때마다). Tek bir durumu anlatan ㄹ 때 ('-diğinde') ile karıştırmayın.",
+  "mw": [
+   "듣다 ㄷ düzensiz bir fiildir; bu yüzden 듣을 때마다 yanlıştır, ünlüden önce 들을 때마다 olur.",
+   "만들다 gibi ㄹ'li fiiller 을 almaz; 만들을 때마다 yanlıştır, 만들 때마다 deyin.",
+   "때까지 'e kadar' demektir ve tekrarı anlatamaz; 'her seferinde' için 때마다 kullanın."
+  ],
+  "ow": {
+   "보을 때마다": "보을 diye bir biçim yoktur; ünlüyle biten 보- kökünden sonra ek ㄹ'dir, yani 볼 때마다.",
+   "보면 때마다": "보면 때마다 면 'eğer'i 마다 ile karıştırır; kalıp 볼 때마다 ister.",
+   "볼 때까지": "볼 때까지 'görene kadar' demektir, 'her gördüğümde' değil.",
+   "만들을 때마다": "만들을 ㄹ'li köke 을 ekler; ㄹ'li fiiller yalnızca ㄹ'siz 때마다 alır, yani 만들 때마다.",
+   "만들어서 때마다": "만들어서 때마다 bir kalıp değildir; 마다 때'den sonra gelir: 만들 때마다.",
+   "만들 때까지": "만들 때까지 'o yapana kadar' demektir ve tekrar anlamını bozar.",
+   "듣을 때마다": "듣을 ㄷ düzensizliğini yok sayar; ünlüden önce 듣다 → 들을 때마다 olur.",
+   "들으면 때마다": "들으면 때마다 면 'eğer'i 마다 ile karıştırır; kalıp 들을 때마다 ister.",
+   "들을 때까지": "들을 때까지 'duyana kadar' demektir, 'her duyduğumda' değil.",
+   "가을 때마다": "가을 'sonbahar' demektir; fiil biçimi 갈 때마다'dır.",
+   "가면 때마다": "가면 때마다 면 'eğer'i 마다 ile karıştırır; kalıp 갈 때마다 ister.",
+   "갈 때까지": "갈 때까지 'gidene kadar' demektir ve tekrarlanan bir alışkanlığı anlatmaz.",
+   "만나을 때마다": "만나을 ünlüyle biten köke yanlışlıkla 을 ekler; 만날 때마다 kullanın.",
+   "만나서 때마다": "만나서 때마다 bir kalıp değildir; 마다 때'den sonra gelir: 만날 때마다.",
+   "만날 때까지": "만날 때까지 'buluşana kadar' demektir, 'her buluştuğumuzda' değil.",
+   "힘드를 때마다": "힘드를 kökün ㄹ'sini yanlışlıkla düşürür; 힘들다 onu korur: 힘들 때마다.",
+   "힘들면 때마다": "힘들면 때마다 면 'eğer'i 마다 ile karıştırır; kalıp 힘들 때마다 ister.",
+   "힘들어서 때마다": "힘들어서 때마다 bir kalıp değildir; 마다 때'den sonra gelir: 힘들 때마다."
+  }
+ },
+ "if-i-do-jani": {
+  "t": "-자니 – yapsam…, (ikilem)",
+  "x": "자니'yi doğrudan fiil köküne ekleyin ve her birinin bir sakıncası olan iki seçenek verin: 'A'yı yapsam sorun; yapmasam (안 V-자니) başka sorun.' Her iki yarıda da konuşan aynı birinci kişidir. 자 ünsüzle başladığı için düzensiz fiiller temel biçimde kalır: 듣자니, 돕자니; ㄹ'li kökler ㄹ'yi korur (만들자니). \"가자니 멀고 안 가자니 섭섭해요.\" (Gitsem uzak, gitmesem üzülürüm.) \"먹자니 살찌고 안 먹자니 배고파요.\" (Yesem kilo alırım, yemesem açım.) -(으)려니'nin aksine gerçek seçenekleri tartar.",
+  "mw": [
+   "İkinci seçenek birincisinin aynasıdır; 안 가자니 yazın, anlamı değiştiren 안 가려니 değil.",
+   "ㄹ, 자니'den önce korunur; kök 만들 kalır, 만드자니 yanlıştır, 만들자니 kullanın.",
+   "ㄷ düzensiz kökler ünsüzden önce ㄷ'yi korur; 들자니 yanlış, 듣자니 doğrudur."
+  ],
+  "ow": {
+   "가려고": "가려고 'gitmek için' demektir; bu yüzden ikilem çiftinde bir seçeneği tartamaz.",
+   "가자마자": "가자마자 'gider gitmez' demektir; bu bir zaman bağıdır, ikilem değil.",
+   "가자고": "가자고 'gidelim' önerisi ya da aktarımıdır; seçeneği tartmaz.",
+   "먹자마자": "먹자마자 'yer yemez' demektir; bu bir zaman bağıdır, ikilem değil.",
+   "먹으려고": "먹으려고 'yemek için' demektir; sakıncalı bir seçimi sunamaz.",
+   "먹자고": "먹자고 'yiyelim' önerisi ya da aktarımıdır; seçeneği tartmaz.",
+   "듣자마자": "듣자마자 'duyar duymaz' demektir; bu bir zaman bağıdır, ikilem değil.",
+   "들자니": "들자니 ㄷ'yi yanlışlıkla ㄹ'ye çevirir; ㄷ yalnızca ünlüden önce değişir, doğrusu 듣자니.",
+   "들으려고": "들으려고 'dinlemek için' demektir; ikilemde bir seçeneği tartamaz.",
+   "만드자니": "만드자니 ㄹ'yi yanlışlıkla düşürür; ㄹ 자니'den önce kalır, biçim 만들자니'dir.",
+   "만들려고": "만들려고 'yapmak için' demektir; ikilemde bir seçeneği tartamaz.",
+   "만들자고": "만들자고 'yapalım' önerisi ya da aktarımıdır; seçeneği tartmaz.",
+   "쉬자고": "쉬자고 'dinlenelim' önerisi ya da aktarımıdır; seçeneği tartmaz.",
+   "쉬려고": "쉬려고 'dinlenmek için' demektir; ikilem çiftinde bir seçeneği tartamaz.",
+   "쉬자마자": "쉬자마자 'dinlenir dinlenmez' demektir; bu bir zaman bağıdır, ikilem değil.",
+   "도우자니": "도우자니 ㅂ düzensizliğini çok erken uygular; ㅂ yalnızca ünlüden önce 우 olur.",
+   "돕자마자": "돕자마자 'yardım eder etmez' demektir; bu bir zaman bağıdır, ikilem değil.",
+   "돕자고": "돕자고 'yardım edelim' önerisi ya da aktarımıdır; seçeneği tartmaz."
+  }
+ },
+ "might-eul-su-do-itda": {
+  "t": "-(으)ㄹ 수도 있다 – olabilir / belki",
+  "x": "Bir şey mümkün ama kesin değilse kullanın. Son ünsüzü olmayan köke -ㄹ, son ünsüzü olan köke -을 ekleyin: \"올 수도 있어요\" (gelebilir/yağabilir), \"먹을 수도 있어요\" (yiyebilirim). ㄹ'li kökler ㄹ'yi korur (\"만들 수도 있어요\"), ㅂ düzensiz fiiller değişir: 춥다 → \"추울 수도 있어요\" (soğuk olabilir). Geçmişe dair tahmin için 았/었을: \"도착했을 수도 있어요\" (varmış olabilirler). Yeti ya da izin bildiren -(으)ㄹ 수 있다'den farklıdır.",
+  "mw": [
+   "Gelecek tahmini ㄹ kullanır, geçmiş ㄴ değil: 올 수도 있어요, 온 수도 있어요 değil.",
+   "만들다 gibi ㄹ'li kökler 을 almaz; biçim 만들 수도 있어요'dır, 만들을 수도 있어요 değil.",
+   "Zaten olmuş bir şeye dair tahmin 았/었을 ister; 벌써 ile 도착했을 수도 있어요."
+  ],
+  "ow": {
+   "오는 수도 있으니까": "오는 수도 있다 'bazen olur' demektir, şu anki bir olasılık değil; 올 수도 있으니까 kullanın.",
+   "온 수도 있으니까": "온 geçmiş sıfat-fiildir ve burada 수도'dan önce gelemez; biçim 올 수도 있으니까'dır.",
+   "올 것도 있으니까": "올 것도 있으니까 kalıp değildir; olasılık biçimi 올 수도 있으니까'dır.",
+   "만들을 수도 있어요": "만들다 zaten ㄹ ile biter, bu yüzden 을 eklemek yanlıştır; biçim 만들 수도 있어요'dır.",
+   "만든 수도 있어요": "만든 geçmiş sıfat-fiildir ve gelecekteki 'belki' için 수도'dan önce uygun değildir; 만들 수도 있어요 kullanın.",
+   "만들 수도 있었어요": "있었어요 geçmiştir ve 시간이 있으면 gelecek koşuluyla çelişir; 있어요 kullanın.",
+   "도착한 수도 있어요": "도착한 수도 있어요 geçerli bir tahmin biçimi değildir; geçmiş tahmini için 도착했을 수도 있어요 gerekir.",
+   "도착했는 수도 있어요": "도착했는 geçmişi şimdiki sıfat-fiil 는 ile karıştırır; biçim 도착했을 수도 있어요'dır.",
+   "도착했을 것도 있어요": "도착했을 것도 있어요 kalıp değildir; biçim 도착했을 수도 있어요'dır.",
+   "춥을 수도 있으니까": "춥다 ㅂ düzensizdir; ㅂ, ㄹ'den önce 우 olur: 추울 수도 있으니까.",
+   "추운 수도 있으니까": "추운 şimdiki sıfat-fiildir ve 수도'dan önce gelemez; biçim 추울 수도 있으니까'dır.",
+   "춥는 수도 있으니까": "춥는 yanlıştır, çünkü sıfatlar 는 almaz; biçim 추울 수도 있으니까'dır.",
+   "들은 수도 있어요": "들은 수도 있어요 geçerli bir tahmin biçimi değildir; geçmiş tahmini için 들었을 수도 있어요 gerekir.",
+   "듣었을 수도 있어요": "듣었을 ㄷ düzensizliğini yok sayar; 듣다 ünlüden önce 들었 olur.",
+   "들었는 수도 있어요": "들었는 geçmişi şimdiki sıfat-fiil 는 ile karıştırır; biçim 들었을 수도 있어요'dır.",
+   "잃어버려 수도 있어서": "잃어버려 수도 ㄹ ekini eksik bırakır; biçim 잃어버릴 수도 있어서'dır.",
+   "잃어버리을 수도 있어서": "Ünlüyle biten kök yalnızca ㄹ alır, 을 almaz; biçim 잃어버릴 수도 있어서'dır.",
+   "잃어버린 수도 있어서": "잃어버린 geçmiş sıfat-fiildir ve gelecekteki 'belki'yi anlatmaz; 잃어버릴 수도 있어서 kullanın."
+  }
+ },
+ "on-the-way-neun-gire": {
+  "t": "-는 길에 – giderken / dışarıdayken",
+  "x": "O yolculuk sırasında başka bir şeyin olduğunu ya da yapıldığını söylemek için hareket fiilinin köküne 는 길에 ekleyin: 가다 → 가는 길에, 오다 → 오는 길에, 돌아오다 → 돌아오는 길에, 출근하다 → 출근하는 길에. Yolculuk bir yere de olsa dönüş de olsa hep 는 kalır; geçmiş ya da gelecek biçimi almaz. Yalnızca hareket fiilleriyle kullanılır. \"집에 오는 길에 빵을 샀어요.\" (Eve gelirken ekmek aldım.) \"나가는 길에 문 좀 닫아 주세요.\" (Çıkarken kapıyı kapatır mısınız?) Hareket olmayan fiil için -는 김에 kullanın.",
+  "mw": [
+   "Yolculuk sürüyor; bu yüzden 길에'den önce şimdiki 는 gelir: 간 길에 yanlış, 가는 길에 doğrudur.",
+   "길에, 길 'yol' sözcüğündeki yer ekidir; 길이 cümleleri bağlayamaz, 가는 길에 deyin.",
+   "청소하다 hareket fiili değildir, bu yüzden -는 길에 olmaz; fırsattan yararlanmak için -는 김에 kullanın."
+  ],
+  "ow": {
+   "간 길에": "간 길에 süren bir yolculukta geçmiş 은 kullanır; biçim 가는 길에'dir.",
+   "가는 길이": "가는 길이 길'i özne yapar; cümle bağı için 에 eki gerekir: 가는 길에.",
+   "가러 길에": "가러 길에 geçerli bir kalıp değildir; amaç eki -러 hiçbir zaman 길에 ile birleşmez, 가는 길에 kullanın.",
+   "돌아온 길에": "돌아온 길에 geçmiş sıfat-fiil kullanır; süren dönüş için 돌아오는 길에 gerekir.",
+   "돌아오는 길이": "돌아오는 길이 길'i özne yapar; bağ için 돌아오는 길에'deki gibi 에 eki gerekir.",
+   "돌아오러 길에": "돌아오러 길에 geçerli bir kalıp değildir; amaç eki -러 hiçbir zaman 길에 ile birleşmez, 돌아오는 길에 kullanın.",
+   "출근한 길에": "출근한 길에 geçmiş sıfat-fiil kullanır; süren işe gidiş için 출근하는 길에 gerekir.",
+   "출근하는 길이": "출근하는 길이 길'i özne yapar; bağ için 출근하는 길에'deki gibi 에 eki gerekir.",
+   "출근하러 길에": "출근하러 길에 geçerli bir kalıp değildir; amaç eki -러 hiçbir zaman 길에 ile birleşmez, 출근하는 길에 kullanın.",
+   "나갈 길에": "나갈 길에 gelecek sıfat-fiil kullanır; -는 길에 şimdiki 나가는 길에 ister.",
+   "나가는 길이": "나가는 길이 길'i özne yapar; bağ için 나가는 길에'deki gibi 에 eki gerekir.",
+   "나가러 길에": "나가러 길에 geçerli bir kalıp değildir; amaç eki -러 hiçbir zaman 길에 ile birleşmez, 나가는 길에 kullanın.",
+   "내려온 길에": "내려온 길에 geçmiş sıfat-fiil kullanır; süren iniş için 내려오는 길에 gerekir.",
+   "내려오는 길이": "내려오는 길이 길'i özne yapar; bağ için 내려오는 길에'deki gibi 에 eki gerekir.",
+   "내려올 길에": "내려올 길에 gelecek sıfat-fiil kullanır; -는 길에 şimdiki 내려오는 길에 ister.",
+   "걸어간 길에": "걸어간 길에 geçmiş sıfat-fiil kullanır; süren yürüyüş için 걸어가는 길에 gerekir.",
+   "걸어가는 길이": "걸어가는 길이 길'i özne yapar; bağ için 걸어가는 길에'deki gibi 에 eki gerekir.",
+   "걸어갈 길에": "걸어갈 길에 gelecek sıfat-fiil kullanır; -는 길에 şimdiki 걸어가는 길에 ister."
+  }
+ },
+ "rather-than-eul-ba-eneun": {
+  "t": "-(으)ㄹ 바에는 – -mektense",
+  "x": "Son ünsüzü olmayan ya da ㄹ ile biten fiil köküne ㄹ 바에는 (고생하다 → 고생할 바에는, 살다 → 살 바에는), diğer ünsüzlerden sonra 을 바에는 ekleyin (입다 → 입을 바에는). Düzensiz fiiller önce değişir: 돕다 → 도울, 듣다 → 들을. İlk seçenek daha kötüdür; bu yüzden ikinci kısımda genellikle 차라리 ile -겠어요 ya da -는 게 낫다 bulunur. \"이렇게 고생할 바에는 차라리 그만두겠어요.\" (Böyle çekeceğime bırakırım.) \"들을 바에는 책을 읽겠어요.\" (Dinleyeceğime kitap okurum.)",
+  "mw": [
+   "Ek ㄹ olmalıdır, 는 değil: 고생할 바에는 deyin, 고생하는 바에는 değil; ilk seçenek yalnızca hayal edilir.",
+   "ㄹ'li kökler fazladan 을 almadan yalnızca ㄹ alır; 살다 → 살 바에는, 살을 바에는 değil.",
+   "듣다 ㄷ düzensizdir ve ㄷ ünlüden önce ㄹ olur; 들을 바에는 kullanın, 듣을 바에는 değil."
+  ],
+  "ow": {
+   "사는 바에는": "사는 바에는 şimdiki 는 kullanır, oysa 바에는 ㄹ ekini ister; 살다 → 살 바에는.",
+   "살은 바에는": "살은 바에는 geçmiş ㄴ ekini kullanır, oysa 바에는 ㄹ ister; biçim 살 바에는'dir.",
+   "살을 바에는": "살을 바에는 ㄹ'yi korur ve 을 ekler; ㄹ'li kökler yalnızca ㄹ alır: 살 바에는.",
+   "도을 바에는": "도을 바에는 ㅂ'yi 우'ya çevirmeden düşürür; ㅂ düzensiz biçimi 도울 바에는'dir.",
+   "돕을 바에는": "돕을 바에는 ㅂ düzensizliğini yok sayar; ünlüden önce ㅂ 우 olur: 도울 바에는.",
+   "도운 바에는": "도운 바에는 geçmiş ㄴ ekini kullanır, oysa 바에는 ㄹ ister: 도울 바에는.",
+   "듣을 바에는": "듣을 바에는 ㄷ düzensizliğini yok sayar; ünlüden önce ㄷ ㄹ olur: 들을 바에는.",
+   "듣는 바에는": "듣는 바에는 şimdiki 는 kullanır, oysa 바에는 ㄹ ister: 들을 바에는.",
+   "들은 바에는": "들은 바에는 geçmiş ㄴ ekini kullanır, oysa 바에는 ㄹ ister: 들을 바에는.",
+   "고생하는 바에는": "고생하는 바에는 şimdiki 는 kullanır, oysa 바에는 ㄹ ister: 고생할 바에는.",
+   "고생한 바에는": "고생한 바에는 geçmiş ㄴ ekini kullanır, oysa 바에는 ㄹ ister: 고생할 바에는.",
+   "고생할 만큼은": "고생할 만큼은 'çektiğin kadar' demektir; A yerine B'yi seçmeyi anlatamaz.",
+   "입을 만큼은": "입을 만큼은 'giyebildiğin kadar' demektir; A yerine B'yi seçmeyi anlatamaz.",
+   "입는 바에는": "입는 바에는 şimdiki 는 kullanır, oysa 바에는 ㄹ ister: 입을 바에는.",
+   "입기 전에는": "입기 전에는 'giymeden önce' demektir; B'yi A'ya tercih etme anlamı taşımaz.",
+   "있는 바에는": "있는 바에는 şimdiki 는 kullanır, oysa 바에는 ㄹ ister: 있을 바에는.",
+   "있은 바에는": "있은 바에는 geçmiş ㄴ ekini kullanır, oysa 바에는 ㄹ ister: 있을 바에는.",
+   "있을 바에서는": "있을 바에서는 sabit 는 ekini 서는 ile değiştirir; kalıp 있을 바에는'dir."
+  }
+ },
+ "realization-neun-gunyo": {
+  "t": "-군요 / -는군요 – demek öyle! / ne de…!",
+  "x": "Yeni fark ettiğiniz ya da öğrendiğiniz bir şey için kullanın. Fiiller 는군요 alır (오다 → 오는군요, ㄹ'li kökler ㄹ'yi düşürür: 만들다 → 만드는군요), sıfatlar 군요 (예쁘다 → 예쁘군요), isimler (이)군요 (형이군요). Geçmiş için 았/었 doğrudan 군요'dan önce gelir (왔군요), gelecek çıkarımı için 겠군요. \"눈이 오는군요.\" (Aa, kar yağıyor.) \"정말 예쁘군요.\" (Gerçekten çok güzel.) \"벌써 열두 시가 됐군요.\" (Saat çoktan on iki olmuş.) 았/었'dan sonra 는 eklemeyin; yalnızca yeni bilgi içindir.",
+  "mw": [
+   "오다 fiildir, bu yüzden şimdiki zaman 는 ister: 오는군요; düz 군요 yalnızca sıfatlar ve 이다 içindir.",
+   "좋다 sıfattır, 는 olmadan düz 군요 alır; 좋는군요 geçerli bir biçim değildir.",
+   "Geçmiş olay 았/었'ı doğrudan 군요'dan önce alır: 왔군요; 았는군요 hiç olmaz."
+  ],
+  "ow": {
+   "오군요": "오군요 fiile sıfat ekini ekler; fiilin şimdiki biçimi 오는군요'dur.",
+   "온군요": "온군요 geçmiş sıfat-fiil artı 군요'dur, geçerli bir ek değildir; şu an yağan kar için 오는군요.",
+   "오는건요": "오는건요 'gelene gelince' demektir, fark ediş ünlemi değildir; 오는군요 kullanın.",
+   "오는군요": "오는군요 şimdiki biçimdir; gece yağan yağmur için geçmiş 왔군요 gerekir.",
+   "예쁜군요": "예쁜군요 군요'dan önce sıfat-fiil ㄴ'yi koyar; sıfatlar 군요'yu köke ekler: 예쁘군요.",
+   "예쁘는군요": "예쁘는군요 sıfata fiil eki 는'yü ekler; sıfatlar düz 군요 alır.",
+   "예뻤는군요": "예뻤는군요 geçmiş 었'dan sonra 는 ekler, bu hiç olmaz; çanta şimdi güzel, bu yüzden 예쁘군요.",
+   "형군요": "형군요 ünsüzle biten isimden sonra 이'yi düşürür; 이 gerekir: 형이군요.",
+   "형인군요": "형인군요 군요'dan önce sıfat-fiil 인'i kullanır; fark ediş biçimi 형이군요'dur.",
+   "형이는군요": "형이는군요 isme fiil eki 는'yü ekler; 형이군요 kullanın.",
+   "왔는군요": "왔는군요 geçmiş 았'dan sonra 는 ekler; geçmiş biçim yalnızca 왔군요'dur.",
+   "오겠군요": "오겠군요 geleceğe dair bir tahmindir; ıslak yollardan çıkan geçmiş olay için 왔군요 gerekir.",
+   "만들으시는군요": "만들으시는군요 만들다'nın ㄹ'sini korur; ㄹ 시'den önce düşer, yani 만드시는군요.",
+   "만들시는군요": "만들시는군요 ㄹ'yi 시'den önce korur, bu olmaz; biçim 만드시는군요'dur.",
+   "만드신군요": "만드신군요 fiil eki 는'yü atar ve 신'i sıfat-fiil sanar; 만드시는군요 kullanın.",
+   "도착하군요": "도착하군요 fiil eki 는'dan yoksundur; yarına dair bir ifade 겠 ister: 도착하겠군요.",
+   "도착한군요": "도착한군요 geçerli bir ek değildir; yarın için çıkarım 도착하겠군요 ister.",
+   "도착했군요": "도착했군요 geçmiş zamandır; yarınki varış gelecek çıkarımıdır, yani 도착하겠군요."
+  }
+ },
+ "to-the-extent-eul-jeongdoro": {
+  "t": "-(으)ㄹ 정도로 – ... derecede",
+  "x": "Ünlü ya da ㄹ ile biten köke -ㄹ, diğer ünsüzle biten köke -을, sonra 정도로 ekleyin: 울다 → 울 정도로, 믿다 → 믿을 정도로, 막히다 → 막힐 정도로. İkinci cümle bir şeyin ne kadar güçlü olduğunu gösterir. İsim de doğrudan 정도로'dan önce gelebilir. \"숨이 막힐 정도로 더웠어요.\" (Nefes alınamayacak kadar sıcaktı.) \"믿을 수 없을 정도로 맛있어요.\" (İnanılmaz derecede lezzetli.) \"사막 정도로 더워요.\" (Çöl kadar sıcak.) 울을 정도로 ya da 막히을 정도로 yazmayın.",
+  "mw": [
+   "울다 ㄹ'li bir köktür, yalnızca ㄹ alır: 울 정도로 deyin, 울을 정도로 değil.",
+   "막히다 ünlüyle biter, bu yüzden ㄹ alın ve 막힐 정도로 yazın, 막히을 정도로 değil.",
+   "없다 ünsüzle biter, bu yüzden tam 을 ister: 없을 정도로, 없으 정도로 değil."
+  ],
+  "ow": {
+   "울을 정도로": "울을 ㄹ'li köke fazladan 을 ekler; ㄹ'li kökler yalnızca ㄹ alır: 울 정도로.",
+   "울 정도를": "정도를 ifadeyi nesne yapar, bu yüzden dereceyi anlatamaz; 울 정도로 kullanın.",
+   "울 정도도": "정도도 'dereceyi bile' demektir ve cümleleri bağlamaz; 울 정도로 kullanın.",
+   "믿을 수 없은 정도로": "없은 burada geçerli bir sıfat-fiil değildir; derece cümlesi 없을 ister: 없을 정도로.",
+   "믿을 수 없을 정도가": "정도가 ifadeyi özne yapar, sonraki fiilin bağı kalmaz; 정도로 kullanın.",
+   "믿을 수 없을 정도에": "정도에 bir nokta ya da zamanı belirtir, burada dereceyi gösteremez; 정도로 kullanın.",
+   "숨이 막히을 정도로": "막히을 ünlüyle biten köke yanlışlıkla 을 ekler; ünlüyle biten kök ㄹ alır: 막힐 정도로.",
+   "숨이 막히 정도로": "막히 çıplak bir köktür, 정도'yu niteleyemez; biçim 막힐 정도로 olmalıdır.",
+   "숨이 막힐 정도를": "정도를 nesne yapar ve 더웠어요 bağsız kalır; 막힐 정도로 kullanın.",
+   "사막 정도가": "정도가 ifadeyi özne yapar, 덥대요 bağsız kalır; 사막 정도로 kullanın.",
+   "사막 정도를": "정도를 nesne yapar, bu da sıfat 덥다 ile uyuşmaz; 사막 정도로 kullanın.",
+   "사막 정도에": "정도에 bir nokta ya da zamanı belirtir, burada dereceyi göstermez; 사막 정도로 kullanın.",
+   "얼을 정도로": "얼을 ㄹ'li köke fazladan 을 ekler; ㄹ'li kökler yalnızca ㄹ alır: 얼 정도로.",
+   "얼 정도가": "정도가 ifadeyi özne yapar, 추웠어요 ile bağ kurulamaz; 정도로 kullanın.",
+   "얼 정도에": "정도에 bir nokta ya da zamanı belirtir, burada dereceyi gösteremez; 얼 정도로 kullanın.",
+   "없으 정도로": "없으 eksik bir biçimdir; ünsüzle biten kök tam 을 ister: 없을 정도로.",
+   "없을 정도를": "정도를 nesne yapar ve 바빠요 bağsız kalır; 없을 정도로 kullanın.",
+   "없을 정도에": "정도에 bir nokta ya da zamanı belirtir, burada dereceyi göstermez; 없을 정도로 kullanın."
+  }
  }
 }

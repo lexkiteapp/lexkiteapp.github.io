@@ -1,0 +1,558 @@
+{
+ "id": "city-s09-e11",
+ "kind": "comic",
+ "series": "city-s09",
+ "no": 11,
+ "level": "B1",
+ "title": "The Door for Everyone",
+ "summary": "At the final gate the friends learn that the island opens for cooperation, not for magic words alone.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S09 - Island of Seven Words"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-b57b7858",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Leo": "carlos",
+  "Victor": "carlos",
+  "Iris": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Familiar Leaves",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "That emblem matches our compass.",
+     "img": "c1-p01-9aa5b3f2",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Could you explain this design?",
+     "img": "c1-p02-75c16b3c",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The emblem appears on the harbour panel too.",
+     "img": "c1-p03-7357ff73",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We might discover who made it.",
+     "img": "c1-p04-9962f784",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The purpose of this gate is still unclear.",
+     "img": "c1-p05-59b07413",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Does the design include two speakers?",
+     "img": "c1-p06-41d5073d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We need to cooperate again.",
+     "img": "c1-p07-4255b429",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's discover what happens together.",
+     "img": "c1-p08-cea5aefd",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Could you support me with the map?",
+     "img": "c1-p09-833122ea",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This path should welcome everyone.",
+     "img": "c1-p10-fc5277a9",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The ramp provides access without steps.",
+     "img": "c1-p11-f3a6cefc",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Someone wanted to include more visitors.",
+     "img": "c1-p12-2e7d40da",
+     "h": 810
+    }
+   ],
+   "words": [
+    "design",
+    "explain",
+    "discover",
+    "purpose",
+    "include",
+    "cooperate",
+    "together",
+    "support",
+    "welcome",
+    "access"
+   ],
+   "quiz": [
+    {
+     "q": "What matches the compass?",
+     "options": [
+      "Leaf emblem",
+      "Orange flag",
+      "Blue cup"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Leaf emblem\"."
+    },
+    {
+     "q": "How many speaker stations are visible?",
+     "options": [
+      "One",
+      "Two",
+      "Four"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Two\"."
+    },
+    {
+     "q": "What provides step-free access?",
+     "options": [
+      "Stairs",
+      "Boat",
+      "Ramp"
+     ],
+     "answer": 2,
+     "explain": "James says, \"The ramp provides access without steps.\""
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "What emblem is on the phone photo?"
+   },
+   "say": {
+    "q": "Ask about a design.",
+    "a": [
+     "Could you explain this design?"
+    ]
+   }
+  },
+  {
+   "title": "Two Voices",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "If we cooperate, we can open it.",
+     "img": "c2-p01-41005cc1",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could you explain where we should go?",
+     "img": "c2-p02-5e57f684",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Follow the ramp towards the courtyard.",
+     "img": "c2-p03-14dfc313",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The lights respond when you speak together.",
+     "img": "c2-p04-4b9fc1cb",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can support each other with directions.",
+     "img": "c2-p05-ccf8401a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The purpose is to exchange useful information.",
+     "img": "c2-p06-be400f07",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "We should include a friendly greeting.",
+     "img": "c2-p07-8dcb9c33",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Welcome to our island adventure!",
+     "img": "c2-p08-3e6c7bff",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Thanks, but where is the sandwich shop?",
+     "img": "c2-p09-77d14861",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can invent a sandwich shop later.",
+     "img": "c2-p10-74e82c9f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The gate is opening for us together.",
+     "img": "c2-p11-21a19a3b",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I can see Victor beyond the gate.",
+     "img": "c2-p12-4831b50e",
+     "h": 810
+    }
+   ],
+   "words": [
+    "cooperate",
+    "explain",
+    "together",
+    "support",
+    "purpose",
+    "include",
+    "welcome",
+    "invent"
+   ],
+   "quiz": [
+    {
+     "q": "What makes the lights respond?",
+     "options": [
+      "A key",
+      "A useful exchange",
+      "A flag"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"The purpose is to exchange useful information.\""
+    },
+    {
+     "q": "What does Leo joke about?",
+     "options": [
+      "A compass",
+      "A boat",
+      "A sandwich shop"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"Thanks, but where is the sandwich shop?\""
+    },
+    {
+     "q": "Who stands beyond the gate?",
+     "options": [
+      "Victor",
+      "Maya",
+      "Nora"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"I can see Victor beyond the gate.\""
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "How many lights glow?"
+   },
+   "say": {
+    "q": "Explain the benefit of cooperation.",
+    "a": [
+     "If we cooperate, we can open it."
+    ]
+   }
+  },
+  {
+   "title": "The Makers",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "Welcome! You have reached our learning courtyard.",
+     "img": "c3-p01-40ad3ba6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Did you invent this trail, Victor?",
+     "img": "c3-p02-01fbca28",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I helped Iris design the gates.",
+     "img": "c3-p03-303300d4",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "We wanted to include people learning English.",
+     "img": "c3-p04-511131fd",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could you explain the emblem?",
+     "img": "c3-p05-74e10506",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "The two leaves represent growing together.",
+     "img": "c3-p06-6a8138be",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The purpose was to support new learners.",
+     "img": "c3-p07-8b918b10",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "We designed ramps so that everyone could access them.",
+     "img": "c3-p08-d95f0b3b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Did you invent the speaking system too?",
+     "img": "c3-p09-252e277b",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "We built it to recognise useful exchanges.",
+     "img": "c3-p10-0c8f0b86",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "You discover more when you ask questions.",
+     "img": "c3-p11-0bf050ec",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Now the harbour panel makes sense.",
+     "img": "c3-p12-3ab41221",
+     "h": 720
+    }
+   ],
+   "words": [
+    "welcome",
+    "invent",
+    "design",
+    "include",
+    "explain",
+    "together",
+    "purpose",
+    "support",
+    "access",
+    "discover"
+   ],
+   "quiz": [
+    {
+     "q": "Who designed the trail?",
+     "options": [
+      "Victor and Iris",
+      "Emma and Leo",
+      "James and Nora"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Victor and Iris\"."
+    },
+    {
+     "q": "What do the leaves represent?",
+     "options": [
+      "Two boats",
+      "Growing together",
+      "Two doors"
+     ],
+     "answer": 1,
+     "explain": "Iris says, \"The two leaves represent growing together.\""
+    },
+    {
+     "q": "What helps people reach the gates?",
+     "options": [
+      "Flags",
+      "Cups",
+      "Ramps"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Ramps\"."
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What feature is on the model?"
+   },
+   "say": {
+    "q": "Explain the purpose of the trail.",
+    "a": [
+     "The purpose was to support new learners."
+    ]
+   }
+  },
+  {
+   "title": "A Door for Everyone",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "Could we invent another challenge for visitors?",
+     "img": "c4-p01-66a626bb",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "You could design a simple question about directions.",
+     "img": "c4-p02-77442175",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Make sure everyone has access to the clues.",
+     "img": "c4-p03-428ef5fd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should welcome people who need more time.",
+     "img": "c4-p04-09da8b89",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can explain the route without giving answers.",
+     "img": "c4-p05-98ae5002",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Let's cooperate and make a useful guide.",
+     "img": "c4-p06-d502e413",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "You helped us discover a better approach.",
+     "img": "c4-p07-f858e41c",
+     "h": 810
+    },
+    {
+     "who": "Iris",
+     "text": "Your ideas will support the next visitors.",
+     "img": "c4-p08-389dbe17",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The ferry leaves soon, doesn't it?",
+     "img": "c4-p09-c13094cc",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, take the lower path to the pier.",
+     "img": "c4-p10-f01b23ce",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should share our guide before leaving.",
+     "img": "c4-p11-4cd94ceb",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Together, we can help the next group.",
+     "img": "c4-p12-0a69731c",
+     "h": 810
+    }
+   ],
+   "words": [
+    "invent",
+    "design",
+    "access",
+    "welcome",
+    "explain",
+    "cooperate",
+    "discover",
+    "support",
+    "together"
+   ],
+   "quiz": [
+    {
+     "q": "What will they make?",
+     "options": [
+      "A lantern",
+      "A guide",
+      "A compass"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"Let's cooperate and make a useful guide.\""
+    },
+    {
+     "q": "Where should they go next?",
+     "options": [
+      "Tower",
+      "Garden",
+      "Pier"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Pier\"."
+    },
+    {
+     "q": "Who will benefit from the guide?",
+     "options": [
+      "Future visitors",
+      "Only Victor",
+      "Nobody"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Future visitors\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is approaching the pier?"
+   },
+   "say": {
+    "q": "Explain how to guide visitors.",
+    "a": [
+     "We can explain the route without giving answers."
+    ]
+   }
+  }
+ ]
+}

@@ -88,7 +88,7 @@ for i, b in enumerate(BEATS):
         _nz = lambda x_: ' '.join(re.findall(r"[a-z0-9']+", x_.lower().replace('’', "'")))
         if _nz(ct_) and _nz(ct_) in _nz(TEXT[b['line']]) and SPEC.get('key_line'):   # owner 23/10 never duplicate the caption: the card shows the short KEY instead
             _a, _b, _bad, _good = key_tokens(SPEC['wrong_line'], SPEC['key_line']); _ia = [i_ for i_, x_ in enumerate(_a) if x_ in _bad]; _ib = [i_ for i_, x_ in enumerate(_b) if x_ in _good]
-            _kw = ' '.join(_a[max(0, _ia[0] - 1):_ia[-1] + 1]) if _ia else ''; _kr = ' '.join(_b[max(0, _ib[0] - 1):_ib[-1] + 1]) if _ib else ''
+            _kw = ' '.join(_a[max(0, _ia[0] - 1):_ia[-1] + 1][-4:]) if _ia else ''; _kr = ' '.join(_b[max(0, _ib[0] - 1):_ib[-1] + 1][-4:]) if _ib else ''   # <= 4 words (the span ends at the taught slot): 'there is a lot of traffic' -> 'a lot of traffic' (else the caption-duplicate assert below kills the whole episode)
             if c['kind'] == 'x' and _kw: ct_ = _kw
             elif c['kind'] == 'v' and _kr: ct_ = _kr
             elif c.get('label') == 'WHY': ct_ = re.sub(r'-ING\b', '-ing', SPEC['series'][1])
