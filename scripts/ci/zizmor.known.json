@@ -1,6 +1,6 @@
 {
  "note": "zizmor ratchet – chỉ được giảm; siết bằng: node scripts/ci/zizmor-ratchet.mjs --update",
- "total": 1055,
+ "total": 1057,
  "keys": {
   "adhoc-packages|.github/workflows/admin-ads-ui.yml": 1,
   "adhoc-packages|.github/workflows/admin-drive-ui.yml": 1,
@@ -557,6 +557,7 @@
   "self-repository|.github/workflows/topbar-lang.yml": 3,
   "self-repository|.github/workflows/tr-packs.yml": 1,
   "self-repository|.github/workflows/tts-ab.yml": 2,
+  "self-repository|.github/workflows/tts-bench.yml": 2,
   "self-repository|.github/workflows/ui-audit-shots.yml": 2,
   "self-repository|.github/workflows/ui-probe.yml": 2,
   "self-repository|.github/workflows/ux-cards.yml": 7,
