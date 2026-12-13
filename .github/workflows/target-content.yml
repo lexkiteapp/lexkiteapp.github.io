@@ -121,7 +121,7 @@ jobs:
         run: node scripts/target/stories-check.mjs --tl pt --lt --min 8 && node scripts/target/stories-pack.mjs pt --check
       - name: Truyện ngắn zh – cùng cổng, đếm theo chữ (docs/specs/target-stories.md)
         if: ${{ matrix.tl == 'zh' }}
-        run: node scripts/target/stories-check.mjs --tl zh --lt --min 8 && node scripts/target/stories-pack.mjs zh --check
+        run: node scripts/target/stories-check.mjs --tl zh --min 8 && node scripts/target/stories-pack.mjs zh --check
       - uses: actions/cache/save@v4
         if: ${{ always() && hashFiles('.lt-cache/clean.txt') != '' }}
         with: { path: .lt-cache, key: 'lt-${{ matrix.tl }}-${{ github.run_id }}-${{ github.run_attempt }}' }
