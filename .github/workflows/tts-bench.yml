@@ -1,0 +1,90 @@
+# Bench giọng đọc MIỄN PHÍ (LX-1016 "Âm thanh dở quá"): 12 câu cố định × engine × (plain | prosody) + bản cũ đang sản xuất.
+# Chấm UTMOS22 + WER Whisper small.en + ngữ điệu f0 (scripts/tts-bench/score.py). Chỉ workflow_dispatch; KHÔNG đẩy kho media, KHÔNG commit audio.
+# Giấy phép: chỉ engine cho dùng thương mại (docs/TTS-BENCH.md §Giấy phép). Ma trận ≤ 6 job song song → chừa ≥ 16 runner (docs/CI-RUNNERS.md).
+name: TTS bench (giọng tự nhiên)
+on:
+  workflow_dispatch:
+    inputs:
+      engines: { description: 'Danh sách engine (cách nhau dấu phẩy)', default: 'kokoro,piper,kitten,styletts2,chatterbox,melo' }
+permissions: { contents: read }
+concurrency: { group: tts-bench, cancel-in-progress: false }
+jobs:
+  plan:
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 5
+    outputs: { engines: '${{ steps.p.outputs.engines }}' }
+    steps:
+      - id: p
+        env: { E: "${{ github.event.inputs.engines || 'kokoro,piper,kitten,styletts2,chatterbox,melo' }}" }
+        run: |
+          [[ "$E" =~ ^[a-z0-9,]+$ ]] || { echo "engines không hợp lệ"; exit 1; }
+          echo "engines=$(echo "$E" | tr ',' '\n' | grep -v '^$' | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+  gen:
+    needs: plan
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 90
+    strategy: { max-parallel: 6, fail-fast: false, matrix: { engine: '${{ fromJSON(needs.plan.outputs.engines) }}' } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: ./.github/actions/setup-ffmpeg
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: 'tts-bench-hf-${{ matrix.engine }}-v1' }
+      - uses: ./.github/actions/apt
+        if: matrix.engine == 'styletts2' || matrix.engine == 'melo'
+        with: { packages: espeak-ng }
+      - name: Cài engine ${{ matrix.engine }}
+        env: { ENGINE: '${{ matrix.engine }}' }
+        run: |
+          pip install -q numpy num2words soundfile
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          case "$ENGINE" in
+            kokoro) pip install -q 'kokoro>=0.9.4' ;;
+            piper)
+              pip install -q 'piper-tts==1.3.0'; mkdir -p /tmp/piper
+              for v in en/en_US/lessac/high/en_US-lessac-high en/en_US/ryan/high/en_US-ryan-high; do for e in onnx onnx.json; do curl -fsSL --retry 5 --retry-all-errors -o "/tmp/piper/$(basename $v).$e" "https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/$v.$e"; done; done ;;
+            kitten) pip install -q 'kittentts @ https://github.com/KittenML/KittenTTS/releases/download/0.8/kittentts-0.8.0-py3-none-any.whl' || pip install -q 'git+https://github.com/KittenML/KittenTTS' ;;
+            styletts2) pip install -q styletts2 ;;
+            chatterbox) pip install -q chatterbox-tts ;;
+            melo) pip install -q 'git+https://github.com/myshell-ai/MeloTTS.git' && python -m unidic download && python -c "import nltk;nltk.download('averaged_perceptron_tagger_eng');nltk.download('cmudict')" ;;
+            *) echo "engine lạ"; exit 1 ;;
+          esac
+      - name: Sinh 12 câu (plain + prosody)
+        env: { ENGINE: '${{ matrix.engine }}' }
+        run: python3 scripts/tts-bench/gen.py --engine "$ENGINE"
+      - name: Bản cũ đang sản xuất (kokoro-js q8 + squeeze + mp3 64k)
+        if: matrix.engine == 'kokoro'
+        run: |
+          bash scripts/ci/npm-retry.sh i --no-save --no-audit --no-fund --prefix /tmp/kk kokoro-js@1 >/dev/null
+          NODE_PATH=/tmp/kk/node_modules node scripts/tts-bench/old.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'tts-bench-${{ matrix.engine }}', path: .tts-bench/audio/, retention-days: 30, if-no-files-found: warn }
+  score:
+    needs: gen
+    if: always() && needs.gen.result != 'cancelled'
+    runs-on: ${{ vars.PW_RUNNER || 'ubuntu-24.04' }}
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: ./.github/actions/setup-ffmpeg
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'tts-bench-*', path: .tts-bench/audio, merge-multiple: true }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: whisper-small-en-ct2 }
+      - run: |
+          pip install -q 'faster-whisper==1.2.1' 'av==18.1.0' 'whisper-normalizer==0.1.12' numpy librosa
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          ls .tts-bench/audio
+      - name: Chấm
+        run: python3 scripts/tts-bench/score.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: tts-bench-score, path: .tts-bench/score.json, retention-days: 30 }
