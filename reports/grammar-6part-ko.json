@@ -1,13 +1,13 @@
 {
  "tl": "ko",
- "points": 230,
- "migrated": 230,
- "passing": 230,
+ "points": 240,
+ "migrated": 240,
+ "passing": 240,
  "notMigrated": 0,
  "exercises": {
   "rule": "≥ 8 bài, ≥ 7 dạng (chỉ báo cáo – máy bài tập ko mới có dạng cloze)",
   "met": 0,
-  "ofMigrated": 230,
+  "ofMigrated": 240,
   "typesAvailable": [
    "cloze"
   ]
@@ -242,7 +242,17 @@
   "only-after-go-seoya",
   "or-geona",
   "until-eul-ttaekkaji",
-  "warning-daga-neun"
+  "warning-daga-neun",
+  "also-gido-hada",
+  "amid-neun-gaunde",
+  "because-ilaseo",
+  "depends-neun-de",
+  "dont-ji-malda",
+  "from-egeseo-hanteseo",
+  "likely-gi-sipsangida",
+  "plan-eul-yejeongida",
+  "rather-boda-neun",
+  "surprise-dani"
  ],
  "errors": 0
 }

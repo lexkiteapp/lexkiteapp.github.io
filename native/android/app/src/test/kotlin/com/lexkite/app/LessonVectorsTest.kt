@@ -65,7 +65,7 @@ class LessonVectorsTest {
         this@json.alt?.let { put("alt", it.json(true)) }
         choice?.let { put("choice", it) }; spoke?.let { put("spoke", it) }
         pairs?.let { p -> put("pairs", buildJsonArray { p.forEach { m -> add(if (m.card != null) ref(m.card) else buildJsonObject { put("word", m.word); put("mean", m.mean ?: "") }) } }) }
-        free?.let { put("free", it) }; who?.let { put("who", it) }; radio?.let { put("radio", it) }
+        free?.let { put("free", it) }; who?.let { put("who", it) }; radio?.let { put("radio", it) }; gl?.let { put("gl", it) }
         ipos?.let { m -> put("ipos", buildJsonObject { m.forEach { (k, x) -> put(k, x) } }) }; pics?.let { put("pics", it) }
     }
 
@@ -78,7 +78,7 @@ class LessonVectorsTest {
             (j["blank"] as? JsonObject)?.let { Found(it.getValue("i").jsonPrimitive.long.toInt(), it.getValue("n").jsonPrimitive.long.toInt(), it.a("toks").map { x -> x.s() }, it.s("form")) },
             st("answer").orEmpty(), sl("options"), sl("tiles"), st("prompt"), st("tr"), st("def"), j["len"]?.jsonPrimitive?.long?.toInt(), st("first"), sl("bank"),
             (j["alt"] as? JsonObject)?.let { a -> parseItem(JsonObject(a + mapOf("id" to JsonPrimitive(0), "word" to JsonPrimitive("")))) }, bo("choice"), bo("spoke"), (j["pairs"] as? JsonArray)?.map { e -> if (e is JsonPrimitive) cardOf(e.content).let { c -> MatchPair(c.s("word"), null, c) } else e.jsonObject.let { o -> MatchPair(o.s("word"), o.s("mean")) } }, bo("free"), st("who"), bo("radio"),
-            (j["ipos"] as? JsonObject)?.mapValues { it.value.s() }, bo("pics"))
+            (j["ipos"] as? JsonObject)?.mapValues { it.value.s() }, bo("pics"), st("gl"))
     }
     private fun JsonObject.s(k: String) = getValue(k).jsonPrimitive.content
 
