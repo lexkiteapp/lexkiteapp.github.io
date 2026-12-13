@@ -3040,35 +3040,157 @@
  },
  "need-eul-piryoga-itda": {
   "t": "-(으)ㄹ 필요가 있다 – hacer falta",
-  "x": "Tras vocal añade ㄹ 필요가 있어요 y tras consonante 을 필요가 있어요; las raíces en ㄹ añaden 필요가. Recomienda algo como necesario, de modo más objetivo que -아야 해요: \"이 일은 다시 확인할 필요가 있어요.\" (Esto hay que revisarlo otra vez.) \"충분히 쉴 필요가 있어요.\" (Necesita descansar bien.) La negación -(으)ㄹ 필요가 없어요 significa 'no hace falta': \"걱정할 필요 없어요.\" (No hay de qué preocuparse.) Es distinto de -(으)면 안 돼요, que prohíbe."
+  "x": "Tras vocal añade ㄹ 필요가 있어요, tras consonante 을 필요가 있어요; los verbos con raíz en ㄹ añaden 필요가. Recomienda algo como necesario, de forma más objetiva que -아야 해요: \"이 일은 다시 확인할 필요가 있어요.\" (Hay que volver a comprobar esto.) \"충분히 쉴 필요가 있어요.\" (Necesitas descansar bien.) La forma negativa -(으)ㄹ 필요가 없어요 significa 'no hace falta': \"걱정할 필요 없어요.\" (No hace falta preocuparse.) Es distinta de -(으)면 안 돼요, que prohíbe. 필요 es un sustantivo, así que la partícula 가 se mantiene con 있다 o 없다.",
+  "mw": [
+   "El sujeto de 있다 / 없다 lleva 가, no 를: 필요가 있어요.",
+   "Usa 가 después de 필요, no 에: 필요가 없어요."
+  ],
+  "ow": {
+   "필요를": "필요를 pone marca de objeto al sustantivo; 있다 y 없다 llevan la marca de sujeto, es decir, 필요가.",
+   "필요에": "필요에 marca un propósito o un lugar; 있다 y 없다 llevan la marca de sujeto, es decir, 필요가.",
+   "필요로": "필요로 marca un medio o una razón; 있다 y 없다 llevan la marca de sujeto, es decir, 필요가."
+  }
  },
  "causative-ge-hada": {
   "t": "-게 하다 – hacer o dejar que",
-  "x": "Añade 게 하다 a la raíz, sin cambios por consonante final. Alguien causa o permite que otro haga algo. Esa persona lleva 이 / 가, 에게 o 을 / 를: \"선생님이 학생들에게 책을 읽게 하셨어요.\" (El profesor hizo leer el libro a los alumnos.) \"엄마가 아이를 일찍 자게 해요.\" (Mamá hace que el niño se acueste pronto.) \"그 소식이 저를 기쁘게 했어요.\" (La noticia me alegró.) La negación -지 못하게 하다 significa 'prohibir'. Los causativos con sufijo, como 먹이다, sugieren hacerlo directamente."
+  "x": "Añade 게 하다 a la raíz, sin cambios con consonante final. Alguien hace que otra persona haga algo, o se lo permite. La persona lleva 이 / 가, 에게 o 을 / 를: \"선생님이 학생들에게 책을 읽게 하셨어요.\" (El profesor hizo que los alumnos leyeran un libro.) \"엄마가 아이를 일찍 자게 해요.\" (Mamá hace que el niño se acueste temprano.) \"그 소식이 저를 기쁘게 했어요.\" (La noticia me alegró.) La negativa -지 못하게 하다 significa 'prohibir'. Los causativos con sufijo, como 먹이다, sugieren hacerlo directamente. El causante es el sujeto; quien actúa se marca con 에게 o 을 / 를.",
+  "mw": [
+   "려고 expresa tu propia intención; hacer que otra persona actúe requiere 게 하다: 읽게 하셨어요.",
+   "러 significa 'para' y exige un verbo de movimiento; hacer que alguien actúe requiere 게 했어요."
+  ],
+  "ow": {
+   "려고": "려고 expresa la intención del propio hablante; hacer que otra persona actúe requiere 게 하다.",
+   "면서": "면서 une dos acciones simultáneas; hacer que otra persona actúe requiere 게 하다.",
+   "러": "러 significa 'para' tras un verbo de ir o venir; hacer que otra persona actúe requiere 게 하다."
+  }
  },
  "taking-eo-gajigo": {
   "t": "-아 / -어 가지고 – así que; y con eso",
-  "x": "Toma la forma -아 / -어 y añade 가지고. Equivale coloquialmente a -아서 / -어서, para una razón o para hacer algo y usar el resultado: \"너무 피곤해 가지고 쓰러졌어요.\" (Estaba tan cansado que me desplomé.) \"돈을 모아 가지고 여행 갈 거예요.\" (Ahorraré y con eso me iré de viaje.) \"늦게 일어나 가지고 지각했어요.\" (Me levanté tarde y llegué tarde.) Resérvalo para la conversación, no para redacciones ni discursos formales. No lleva pasado delante."
+  "x": "Toma la forma -아 / -어 y añade 가지고. Es un equivalente coloquial de -아서 / -어서, para una causa o para hacer una cosa y usar su resultado: \"너무 피곤해 가지고 쓰러졌어요.\" (Estaba tan cansado que me desplomé.) \"돈을 모아 가지고 여행 갈 거예요.\" (Ahorraré dinero y me iré de viaje con él.) \"늦게 일어나 가지고 지각했어요.\" (Me levanté tarde, así que llegué tarde.) Resérvalo para la conversación, no para ensayos ni habla formal. Ningún marcador de pasado va antes. 가지고 viene de 가지다, 'sostener', y se escribe separado del verbo.",
+  "mw": [
+   "La grafía es 가지고; 가저고 no existe.",
+   "Ningún marcador de pasado va antes de 가지고: 막혀 가지고, no 막혔어 가지고."
+  ],
+  "ow": {
+   "갖고서요": "갖고서요 es otro patrón ('teniéndolo') con terminación cortés; el patrón coloquial de causa es 아 / 어 가지고.",
+   "가저고": "가저고 es una falta de ortografía; la forma correcta es 가지고.",
+   "가지서": "가지서 mezcla 가지고 con -아서; el patrón coloquial es 가지고.",
+   "가지니": "가지니 significa 'como tengo' y no es el patrón de causa; usa 가지고.",
+   "가지면": "가지면 significa 'si tienes'; el patrón coloquial de causa es 가지고.",
+   "가져서": "가져서 significa 'porque tengo', con el verbo 가지다; el patrón coloquial de causa es 가지고."
+  }
  },
  "looks-as-if-eun-deushada": {
   "t": "-(으)ㄴ / 는 듯하다 – da la impresión",
-  "x": "Adjetivos y verbos en pasado llevan (으)ㄴ 듯해요, verbos en presente 는 듯해요 y conjeturas (으)ㄹ 듯해요. Es una conjetura por la apariencia, algo más formal y literaria que -것 같아요: \"그 사람은 화가 난 듯해요.\" (Él parece enfadado.) \"밖에 비가 오는 듯해요.\" (Parece que fuera llueve.) \"내일은 좀 추울 듯해요.\" (Mañana parece que hará algo de frío.) La forma -듯이 significa 'tal como' y es otro uso."
+  "x": "Los adjetivos y los verbos en pasado llevan (으)ㄴ 듯해요, los verbos en presente 는 듯해요 y las conjeturas (으)ㄹ 듯해요. Es una suposición basada en las apariencias, algo más formal y literaria que -것 같아요: \"그 사람은 화가 난 듯해요.\" (Parece que está enfadado.) \"밖에 비가 오는 듯해요.\" (Parece que llueve fuera.) \"내일은 좀 추울 듯해요.\" (Mañana probablemente haga algo de frío.) La forma -듯이 significa 'tal como, igual que' y es otro uso. 듯 también puede ir solo ante 하다 en forma más corta: 서로 아는 듯 해요.",
+  "mw": [
+   "La terminación es 듯해요, no 듯이요: 화가 난 듯해요.",
+   "No añadas 다요 a 듯하다; la forma cortés es 듯해요."
+  ],
+  "ow": {
+   "듯에요": "듯에요 no es una terminación cortés correcta; el patrón de suposición termina en 듯해요.",
+   "듯이요": "듯이요 no es una terminación cortés correcta; el patrón de suposición termina en 듯해요.",
+   "듯하다요": "듯하다요 no es una terminación cortés correcta; el patrón de suposición termina en 듯해요.",
+   "듯한": "듯한 es un modificador que debe ir seguido de un sustantivo; la oración termina en 듯해요.",
+   "듯하고": "듯하고 une oraciones y no puede cerrar la frase; la oración necesita 듯해요.",
+   "듯이": "듯이 significa 'tal como', que es otro uso; la suposición necesita 듯해요.",
+   "김": "김 aparece en -(으)ㄴ 김에 (aprovechando que); la suposición necesita 듯해요.",
+   "채": "채 aparece en -(으)ㄴ 채 (en ese estado); la suposición necesita 듯해요.",
+   "뿐": "뿐 significa 'solo'; la suposición necesita 듯해요.",
+   "피곤하게": "피곤하게 es un adverbio; antes de 듯해요 el adjetivo necesita el modificador ㄴ: 피곤한.",
+   "피곤하는": "피곤하는 usa el modificador verbal 는 con un adjetivo; un adjetivo lleva ㄴ: 피곤한.",
+   "피곤해": "피곤해 es una forma simple en 해; antes de 듯해요 el adjetivo necesita el modificador ㄴ: 피곤한."
+  }
  },
  "plain-form-handa": {
   "t": "-ㄴ다 / -는다 – estilo llano escrito",
-  "x": "Se usa en diarios, artículos, ensayos y carteles. Verbos: ㄴ다 tras vocal (간다), 는다 tras consonante (먹는다); las raíces en ㄹ la pierden (산다). Adjetivos, 있다 y 없다 quedan como en el diccionario (작다); los sustantivos llevan (이)다. \"나는 매일 아침 운동한다.\" (Hago ejercicio cada mañana.) \"겨울은 춥다.\" (El invierno es frío.) \"오늘은 월요일이다.\" (Hoy es lunes.) No escribas 예쁜다. Dicho a alguien suena seco o como hablar solo."
+  "x": "Se usa en diarios, artículos, ensayos y carteles. Verbos: ㄴ다 tras vocal (간다), 는다 tras consonante (먹는다); los de raíz en ㄹ pierden la ㄹ (산다). Los adjetivos, 있다 y 없다 conservan la forma de diccionario (작다); los sustantivos llevan (이)다. \"나는 매일 아침 운동한다.\" (Hago ejercicio cada mañana.) \"겨울은 춥다.\" (El invierno es frío.) \"오늘은 월요일이다.\" (Hoy es lunes.) No escribas 예쁜다. Al hablar con otras personas suena brusco o como hablar solo. No lo mezcles con terminaciones 요 o 습니다 en el mismo texto.",
+  "mw": [
+   "Un diario usa el estilo llano 한다, no el cortés 합니다.",
+   "Un adjetivo conserva la forma de diccionario: 춥다, no 춥는다."
+  ],
+  "ow": {
+   "해요": "해요 es una terminación hablada cortés o formal, o no es una forma real; un diario usa la forma llana 한다.",
+   "합니다": "합니다 es una terminación hablada cortés o formal, o no es una forma real; un diario usa la forma llana 한다.",
+   "하다요": "하다요 es una terminación hablada cortés o formal, o no es una forma real; un diario usa la forma llana 한다.",
+   "가요": "가요 es una terminación hablada cortés o formal, o no es una forma real; un diario usa la forma llana 간다.",
+   "가다요": "가다요 es una terminación hablada cortés o formal, o no es una forma real; un diario usa la forma llana 간다.",
+   "갑니다": "갑니다 es una terminación hablada cortés o formal, o no es una forma real; un diario usa la forma llana 간다.",
+   "읽습니다": "읽습니다 es una terminación hablada cortés o formal, o no es una forma real; un diario usa la forma llana 읽는다.",
+   "읽다요": "읽다요 es una terminación hablada cortés o formal, o no es una forma real; un diario usa la forma llana 읽는다.",
+   "읽어요": "읽어요 es una terminación hablada cortés o formal, o no es una forma real; un diario usa la forma llana 읽는다.",
+   "써요": "써요 es una terminación hablada cortés o formal; un diario usa la forma llana 쓴다.",
+   "씁니다": "씁니다 es una terminación hablada cortés o formal; un diario usa la forma llana 쓴다.",
+   "쓰는다": "쓰는다 olvida que los verbos acabados en ㅡ añaden ㄴ다 tras vocal; la forma llana es 쓴다.",
+   "좋는다": "좋는다 trata un adjetivo como un verbo; un adjetivo conserva la forma de diccionario 좋다.",
+   "좋습니다": "좋습니다 es una terminación hablada formal; un diario usa la forma llana 좋다.",
+   "좋아요": "좋아요 es una terminación hablada cortés; un diario usa la forma llana 좋다.",
+   "먹음니다": "먹음니다 es una falta de ortografía de una terminación formal; la forma llana es 먹는다.",
+   "먹은다": "먹은다 usa 은 en lugar de 는; un verbo con consonante final lleva 는다: 먹는다.",
+   "먹겁니다": "먹겁니다 no es una forma real; el presente llano es 먹는다."
+  }
  },
  "plain-past-eossda": {
   "t": "-았다 / -었다 – pasado escrito",
-  "x": "El pasado del estilo llano escrito: 았다 tras ㅏ o ㅗ, 었다 en los demás y 했다 para 하다; los sustantivos llevan 이었다 / 였다. Verbos y adjetivos se comportan igual. \"나는 어제 영화를 봤다.\" (Ayer vi una película.) \"날씨가 정말 좋았다.\" (Hizo un tiempo muy bueno.) \"그곳은 작은 마을이었다.\" (Aquello era un pueblo pequeño.) El futuro o la conjetura es -(으)ㄹ 것이다. Mantén un mismo estilo en todo el texto; no cueles terminaciones en -어요."
+  "x": "Es el pasado del estilo escrito llano: 았다 tras ㅏ o ㅗ, 었다 en los demás casos, 했다 para 하다; los sustantivos llevan 이었다 / 였다. Verbos y adjetivos se comportan igual aquí. \"나는 어제 영화를 봤다.\" (Ayer vi una película.) \"날씨가 정말 좋았다.\" (El tiempo era realmente bueno.) \"그곳은 작은 마을이었다.\" (Era un pueblo pequeño.) El futuro o la conjetura es -(으)ㄹ 것이다. Mantén un solo estilo en todo el texto; no cuelues terminaciones -어요. Contracciones como 보았다 → 봤다 y 오았다 → 왔다 son normales.",
+  "mw": [
+   "Un diario usa el pasado llano 봤다, no el cortés 봤어요.",
+   "오 + 았다 se contrae en 왔다; 오았다 no se escribe."
+  ],
+  "ow": {
+   "보았다요": "보았다요 es una forma cortés, formal o no estándar; un diario usa el pasado llano 봤다.",
+   "봤습니다": "봤습니다 es una forma cortés, formal o no estándar; un diario usa el pasado llano 봤다.",
+   "봤어요": "봤어요 es una forma cortés, formal o no estándar; un diario usa el pasado llano 봤다.",
+   "오았다요": "오았다요 es una forma cortés, formal o no estándar; un diario usa el pasado llano 왔다.",
+   "왔습니다": "왔습니다 es una forma cortés, formal o no estándar; un diario usa el pasado llano 왔다.",
+   "왔어요": "왔어요 es una forma cortés, formal o no estándar; un diario usa el pasado llano 왔다.",
+   "먹았다요": "먹았다요 es una forma cortés, formal o no estándar; un diario usa el pasado llano 먹었다.",
+   "먹었어요": "먹었어요 es una forma cortés, formal o no estándar; un diario usa el pasado llano 먹었다.",
+   "먹었습니다": "먹었습니다 es una forma cortés, formal o no estándar; un diario usa el pasado llano 먹었다.",
+   "내린다": "내린다 es presente o una forma cortés o formal; una entrada de diario en pasado usa 내렸다.",
+   "내렸어요": "내렸어요 es presente o una forma cortés o formal; una entrada de diario en pasado usa 내렸다.",
+   "내렸습니다": "내렸습니다 es presente o una forma cortés o formal; una entrada de diario en pasado usa 내렸다.",
+   "갔어요": "갔어요 es presente o una forma cortés o formal; una entrada de diario en pasado usa 갔다.",
+   "간다": "간다 es presente o una forma cortés o formal; una entrada de diario en pasado usa 갔다.",
+   "갔습니다": "갔습니다 es presente o una forma cortés o formal; una entrada de diario en pasado usa 갔다.",
+   "읽었어요": "읽었어요 es una forma cortés, una vocal incorrecta o el presente; una entrada de diario en pasado usa 읽었다.",
+   "읽았다": "읽았다 es una forma cortés, una vocal incorrecta o el presente; una entrada de diario en pasado usa 읽었다.",
+   "읽는다": "읽는다 es una forma cortés, una vocal incorrecta o el presente; una entrada de diario en pasado usa 읽었다."
+  }
  },
  "as-euroseo": {
   "t": "(으)로서 / (으)로써 – como; mediante",
-  "x": "Usa 으로 tras consonante distinta de ㄹ, y 로 tras vocal o ㄹ. 로서 marca un papel o condición; 로써, un medio o instrumento, a menudo con cosas abstractas o -(으)ㅁ: \"저는 학생으로서 최선을 다해요.\" (Como estudiante, doy lo mejor de mí.) \"부모로서 걱정이 돼요.\" (Como padre, me preocupa.) \"대화로써 문제를 해결해요.\" (Resolvemos los problemas mediante el diálogo.) Un error clásico es confundir 서 y 써; si puedes decir 'usando', elige 써."
+  "x": "Usa 으로 tras consonante distinta de ㄹ, 로 tras vocal o ㄹ. 로서 marca un papel o condición; 로써 marca un medio o instrumento, a menudo con cosas abstractas o con -(으)ㅁ: \"저는 학생으로서 최선을 다해요.\" (Como estudiante, hago lo mejor que puedo.) \"부모로서 걱정이 돼요.\" (Como padre, me preocupo.) \"대화로써 문제를 해결해요.\" (Resolvemos los problemas mediante el diálogo.) Un error clásico de ortografía es confundir 서 y 써; si puedes decir 'usando', elige 써. En el habla ambos suelen acortarse a 로.",
+  "mw": [
+   "Una herramienta o medio lleva 로써 ('usando'), no 로서: 칼로써.",
+   "Un papel o condición lleva 으로서 ('como'), no 으로써: 학생으로서."
+  ],
+  "ow": {
+   "에서": "에서 marca dónde ocurre algo; la idea de 'como' o 'por medio de' necesita (으)로서 o (으)로써.",
+   "에게서": "에게서 marca una persona de origen (de); la idea de 'como' o 'por medio de' necesita (으)로서 o (으)로써.",
+   "으로써": "으로써 significa 'por medio de', no 'en el papel de'; un papel o condición necesita (으)로서.",
+   "으로서": "으로서 significa 'en el papel de', no 'por medio de'; una herramienta o medio necesita (으)로써.",
+   "로써": "로써 significa 'por medio de', no 'en el papel de'; un papel o condición necesita (으)로서.",
+   "에게": "에게 marca a la persona que recibe; la idea de 'como' o 'por medio de' necesita (으)로서 o (으)로써.",
+   "의": "의 marca posesión; la idea de 'como' o 'por medio de' necesita (으)로서 o (으)로써.",
+   "로서": "로서 significa 'en el papel de', no 'por medio de'; una herramienta o medio necesita (으)로써."
+  }
  },
  "about-e-daehaeseo": {
   "t": "에 대해서 / 에 관해서 – sobre",
-  "x": "Se une a un sustantivo; no cambia de forma. Indica el tema del que se habla, se piensa o se estudia: \"한국 문화에 대해서 이야기했어요.\" (Hablamos sobre la cultura coreana.) \"환경 문제에 관해서 발표해요.\" (Hago una exposición sobre problemas ambientales.) \"그 사람에 대해 잘 몰라요.\" (No sé mucho de esa persona.) 서 puede omitirse. 관해서 es más formal. Ante un sustantivo usa 에 대한 o 에 관한: 역사에 대한 책, no 대해서 책."
+  "x": "Se une a un sustantivo; la forma nunca cambia. Indica el tema de lo que se habla, piensa o estudia: \"한국 문화에 대해서 이야기했어요.\" (Hablamos sobre la cultura coreana.) \"환경 문제에 관해서 발표해요.\" (Hago una presentación sobre los problemas medioambientales.) \"그 사람에 대해 잘 몰라요.\" (No sé mucho sobre esa persona.) 서 puede omitirse. 관해서 es más formal. Ante un sustantivo usa 에 대한 o 에 관한: 역사에 대한 책, no 대해서 책. La partícula antes de 대해서 es siempre 에, nunca 에게 ni 를.",
+  "mw": [
+   "La partícula de tema es 에, no 에게: 문화에 대해서.",
+   "Ante un sustantivo usa el modificador 에 대한: 역사에 대한 책."
+  ],
+  "ow": {
+   "에게 대해서": "에게 marca a la persona que recibe; el tema de lo que se habla lleva 에: 에 대해서.",
+   "로 대해서": "로 marca dirección o medio; el tema de lo que se habla lleva 에: 에 대해서.",
+   "를 대해서": "를 marca un objeto directo; el tema de lo que se habla lleva 에: 에 대해서.",
+   "로 관해서": "로 marca dirección o medio; el tema de una charla formal lleva 에: 에 관해서.",
+   "를 관해서": "를 marca un objeto directo; el tema de una charla formal lleva 에: 에 관해서.",
+   "에게 관해서": "에게 marca a la persona que recibe; el tema de una charla formal lleva 에: 에 관해서."
+  }
  },
  "negation-ani": {
   "t": "N이 / 가 아니에요 – no es",
@@ -3089,11 +3211,51 @@
  },
  "not-only-eul-ppundeoreo": {
   "t": "-(으)ㄹ뿐더러 – no solo… sino también",
-  "x": "Añade 을뿐더러 tras consonante final y ㄹ뿐더러 tras vocal; la raíz en ㄹ solo añade 뿐더러. Se escribe junto. Suma un segundo hecho en la misma dirección, a menudo con 도: \"이 식당은 음식이 맛있을뿐더러 값도 싸요.\" (La comida es rica y además barata.) \"그는 영어를 잘할뿐더러 중국어도 잘해요.\" (Habla bien inglés y también chino.) Los dos hechos deben ser positivos o negativos, y la segunda oración no suele ser una orden."
+  "x": "Añade 을뿐더러 tras consonante final y ㄹ뿐더러 tras vocal; una raíz en ㄹ solo añade 뿐더러. Se escribe como una sola palabra. Se suma un segundo hecho en la misma dirección, a menudo con 도: \"이 식당은 음식이 맛있을뿐더러 값도 싸요.\" (La comida no solo está rica, sino que es barata.) \"그는 영어를 잘할뿐더러 중국어도 잘해요.\" (No solo habla bien inglés, sino también chino.) Ambos hechos deben ser buenos o ambos malos, y la segunda cláusula normalmente no es una orden ni una sugerencia. Es común en la escritura y en los discursos.",
+  "mw": [
+   "El patrón significa 'no solo … sino también'; 기는커녕 significa 'lejos de' e invierte el sentido.",
+   "지언정 significa 'aunque', una concesión; añadir otro hecho necesita 을뿐더러."
+  ],
+  "ow": {
+   "을지언정": "을지언정 es una concesión ('aunque'); añadir otro hecho del mismo tipo necesita 을뿐더러.",
+   "지언정": "지언정 es una concesión ('aunque'); añadir otro hecho del mismo tipo necesita 뿐더러.",
+   "을망정": "을망정 es una concesión ('aunque'); añadir otro hecho del mismo tipo necesita 을뿐더러.",
+   "기는커녕": "기는커녕 significa 'lejos de' e invierte la expectativa; añadir otro hecho necesita 뿐더러.",
+   "편리하기는커녕": "편리하기는커녕 significa 'lejos de' e invierte la expectativa; añadir otro hecho necesita 편리할뿐더러.",
+   "해롭기는커녕": "해롭기는커녕 significa 'lejos de' e invierte la expectativa; añadir otro hecho necesita 해로울뿐더러.",
+   "가볍기는커녕": "가볍기는커녕 significa 'lejos de' e invierte la expectativa; añadir otro hecho necesita 가벼울뿐더러.",
+   "드는커녕": "드는커녕 significa 'lejos de' e invierte la expectativa; añadir otro hecho necesita 들뿐더러.",
+   "편리할지언정": "편리할지언정 es una concesión ('aunque'); añadir otro hecho del mismo tipo necesita 편리할뿐더러.",
+   "편리할망정": "편리할망정 es una concesión ('aunque'); añadir otro hecho del mismo tipo necesita 편리할뿐더러.",
+   "해로울지언정": "해로울지언정 es una concesión ('aunque'); añadir otro hecho del mismo tipo necesita 해로울뿐더러.",
+   "가벼울지언정": "가벼울지언정 es una concesión ('aunque'); añadir otro hecho del mismo tipo necesita 가벼울뿐더러.",
+   "들지언정": "들지언정 es una concesión ('aunque'); añadir otro hecho del mismo tipo necesita 들뿐더러.",
+   "해롭을뿐더러": "해롭을뿐더러 ignora la irregularidad de ㅂ; la forma correcta es 해로울뿐더러.",
+   "가볍을뿐더러": "가볍을뿐더러 ignora la irregularidad de ㅂ; la forma correcta es 가벼울뿐더러.",
+   "뻔": "뻔 aparece en -(으)ㄹ 뻔하다 (estuvo a punto de); añadir otro hecho necesita 뿐더러.",
+   "줄": "줄 aparece en -(으)ㄹ 줄 알다 (saber cómo hacer); añadir otro hecho necesita 뿐더러.",
+   "들을뿐더러": "들을뿐더러 añade 을 por error a una raíz acabada en ㄹ; la forma es 들뿐더러."
+  }
  },
  "far-from-gineun-keonyeong": {
   "t": "은/는커녕 · -기는커녕 – ni mucho menos; ni siquiera",
-  "x": "Tras un sustantivo usa 은커녕 / 는커녕; tras un verbo, 기는커녕. Lo primero era la expectativa mayor y ni algo menor ocurrió: \"바빠서 여행은커녕 산책도 못 해요.\" (No puedo ni pasear, y menos viajar.) \"도와주기는커녕 방해만 했어요.\" (Lejos de ayudar, solo estorbó.) La segunda parte suele ser negativa o contraria a lo esperado, con 도, 조차 u 오히려."
+  "x": "Tras un sustantivo usa 은커녕 / 는커녕; tras un verbo usa 기는커녕. El primer elemento era la expectativa más alta, y ni siquiera ocurrió algo menor: \"바빠서 여행은커녕 산책도 못 해요.\" (Olvídate de viajar, ni siquiera puedo dar un paseo.) \"도와주기는커녕 방해만 했어요.\" (Lejos de ayudar, solo estorbaron.) La segunda cláusula suele ser negativa o lo contrario de lo esperado, a menudo con 도, 조차 u 오히려. Escribe 커녕 pegado a la partícula, sin espacio.",
+  "mw": [
+   "커녕 va pegado a 은 / 는 sin espacio: 여행은커녕.",
+   "Tras una raíz verbal usa 기는커녕; 조차 no lo sustituye: 도와주기는커녕."
+  ],
+  "ow": {
+   "마저": "마저 significa 'incluso' (lo último) y no puede expresar el sentido de 'lejos de'; el patrón necesita 커녕.",
+   "조차": "조차 significa 'incluso' en una oración negativa, pero no puede expresar el sentido de 'lejos de'; el patrón necesita 커녕.",
+   "부터": "부터 significa 'desde, empezando por'; el patrón de 'lejos de' necesita 커녕.",
+   "기에는": "기에는 significa 'con el fin de' o 'teniendo en cuenta'; el patrón de 'lejos de' necesita 기는커녕.",
+   "기만큼": "기만큼 no es un patrón real; el patrón de 'lejos de' necesita 기는커녕.",
+   "기에서": "기에서 no es un patrón real; el patrón de 'lejos de' necesita 기는커녕.",
+   "는커녕": "는커녕 se une a un sustantivo acabado en vocal; este sustantivo acaba en consonante, así que lleva 은커녕 (y tras un verbo 기는커녕).",
+   "을커녕": "을커녕 no es una forma real; tras un sustantivo el patrón es 은커녕 o 는커녕.",
+   "이커녕": "이커녕 no es una forma real; tras un sustantivo el patrón es 은커녕 o 는커녕.",
+   "은커녕": "은커녕 se une a un sustantivo acabado en consonante; este sustantivo acaba en vocal, así que lleva 는커녕."
+  }
  },
  "even-though-eul-jieonjeong": {
   "t": "-(으)ㄹ지언정 – aunque; antes… que",

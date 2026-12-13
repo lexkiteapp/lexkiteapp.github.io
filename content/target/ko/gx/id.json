@@ -3040,35 +3040,157 @@
  },
  "need-eul-piryoga-itda": {
   "t": "-(으)ㄹ 필요가 있다 – perlu",
-  "x": "Setelah vokal ㄹ 필요가 있어요, setelah konsonan 을 필요가 있어요; batang ㄹ 필요가. Menyarankan sesuatu sebagai keperluan, lebih objektif daripada -아야 해요: \"이 일은 다시 확인할 필요가 있어요.\" (Hal ini perlu dicek lagi.) \"충분히 쉴 필요가 있어요.\" (Perlu istirahat cukup.) Negatif -(으)ㄹ 필요가 없어요 berarti 'tidak perlu': \"걱정할 필요 없어요.\" (Tidak perlu khawatir.) Beda dengan -(으)면 안 돼요 yang melarang."
+  "x": "Setelah vokal tambahkan ㄹ 필요가 있어요, setelah konsonan 을 필요가 있어요; batang berakhiran ㄹ cukup menambah 필요가. Pola ini menyatakan sesuatu perlu dilakukan, lebih objektif daripada -아야 해요: \"이 일은 다시 확인할 필요가 있어요.\" (Hal ini perlu diperiksa lagi.) \"충분히 쉴 필요가 있어요.\" (Kamu perlu istirahat yang cukup.) Bentuk negatif -(으)ㄹ 필요가 없어요 berarti 'tidak perlu': \"걱정할 필요 없어요.\" (Tidak perlu khawatir.) Ini berbeda dari -(으)면 안 돼요 yang berarti melarang. 필요 adalah kata benda, jadi partikel 가 tetap dipakai dengan 있다 atau 없다.",
+  "mw": [
+   "Subjek dari 있다 / 없다 memakai 가, bukan 를: 필요가 있어요.",
+   "Pakai 가 setelah 필요, bukan 에: 필요가 없어요."
+  ],
+  "ow": {
+   "필요를": "필요를 memberi penanda objek pada kata benda; 있다 dan 없다 memakai penanda subjek, jadi 필요가.",
+   "필요에": "필요에 menandai tujuan atau tempat; 있다 dan 없다 memakai penanda subjek, jadi 필요가.",
+   "필요로": "필요로 menandai sarana atau alasan; 있다 dan 없다 memakai penanda subjek, jadi 필요가."
+  }
  },
  "causative-ge-hada": {
   "t": "-게 하다 – menyuruh, membiarkan",
-  "x": "Tambahkan 게 하다 pada batang, tanpa perubahan karena konsonan akhir. Seseorang menyebabkan atau mengizinkan orang lain melakukan sesuatu. Orang itu memakai 이 / 가, 에게, atau 을 / 를: \"선생님이 학생들에게 책을 읽게 하셨어요.\" (Guru menyuruh murid membaca buku.) \"엄마가 아이를 일찍 자게 해요.\" (Ibu menyuruh anak tidur awal.) \"그 소식이 저를 기쁘게 했어요.\" (Kabar itu membuat saya senang.) -지 못하게 하다 berarti 'melarang'. Kausatif sufiks seperti 먹이다 menyiratkan melakukannya langsung."
+  "x": "Tambahkan 게 하다 pada batang kata, tanpa perubahan untuk batang berakhiran konsonan. Seseorang menyuruh atau mengizinkan orang lain melakukan sesuatu. Orangnya ditandai 이 / 가, 에게 atau 을 / 를: \"선생님이 학생들에게 책을 읽게 하셨어요.\" (Guru menyuruh para murid membaca buku.) \"엄마가 아이를 일찍 자게 해요.\" (Ibu membuat anak tidur lebih awal.) \"그 소식이 저를 기쁘게 했어요.\" (Kabar itu membuat saya senang.) Bentuk negatif -지 못하게 하다 berarti 'melarang'. Kausatif sufiks seperti 먹이다 menyiratkan tindakan langsung. Penyebabnya adalah subjek; yang disuruh ditandai 에게 atau 을 / 를.",
+  "mw": [
+   "려고 menyatakan niat sendiri; menyuruh orang lain bertindak memerlukan 게 하다: 읽게 하셨어요.",
+   "러 berarti 'untuk' dan memerlukan kata kerja gerak; menyebabkan seseorang bertindak memakai 게 했어요."
+  ],
+  "ow": {
+   "려고": "려고 menyatakan niat pembicara sendiri; menyuruh orang lain bertindak memerlukan 게 하다.",
+   "면서": "면서 menghubungkan dua tindakan yang terjadi bersamaan; menyuruh orang lain bertindak memerlukan 게 하다.",
+   "러": "러 berarti 'untuk' setelah kata kerja pergi atau datang; menyuruh orang lain bertindak memerlukan 게 하다."
+  }
  },
  "taking-eo-gajigo": {
   "t": "-아 / -어 가지고 – jadi; lalu dengan itu",
-  "x": "Ambil bentuk -아 / -어 lalu tambah 가지고. Padanan lisan -아서 / -어서, untuk alasan atau melakukan sesuatu lalu memakai hasilnya: \"너무 피곤해 가지고 쓰러졌어요.\" (Saking lelahnya saya ambruk.) \"돈을 모아 가지고 여행 갈 거예요.\" (Saya akan menabung lalu pakai untuk jalan-jalan.) \"늦게 일어나 가지고 지각했어요.\" (Bangun kesiangan, jadi terlambat.) Hanya untuk percakapan, bukan esai atau pidato formal. Tanpa penanda lampau sebelumnya."
+  "x": "Ambil bentuk -아 / -어 lalu tambahkan 가지고. Ini adalah padanan percakapan dari -아서 / -어서, untuk menyatakan alasan atau melakukan satu hal lalu memakai hasilnya: \"너무 피곤해 가지고 쓰러졌어요.\" (Saya begitu lelah sampai pingsan.) \"돈을 모아 가지고 여행 갈 거예요.\" (Saya akan menabung lalu pergi berlibur dengan uang itu.) \"늦게 일어나 가지고 지각했어요.\" (Saya bangun kesiangan, jadi terlambat.) Pakai dalam percakapan, bukan dalam esai atau ragam formal. Penanda lampau tidak boleh ada sebelumnya. 가지고 berasal dari 가지다, 'memegang', dan ditulis terpisah dari kata kerjanya.",
+  "mw": [
+   "Ejaannya 가지고; 가저고 tidak ada.",
+   "Penanda lampau tidak boleh ada sebelum 가지고: 막혀 가지고, bukan 막혔어 가지고."
+  ],
+  "ow": {
+   "갖고서요": "갖고서요 adalah pola lain ('sambil memegangnya') dengan akhiran sopan; pola alasan percakapan adalah 아 / 어 가지고.",
+   "가저고": "가저고 adalah salah ejaan; bentuk yang benar adalah 가지고.",
+   "가지서": "가지서 mencampur 가지고 dengan -아서; pola percakapan yang benar adalah 가지고.",
+   "가지니": "가지니 berarti 'karena saya memegang' dan bukan pola alasan; pakai 가지고.",
+   "가지면": "가지면 berarti 'kalau kamu punya'; pola alasan percakapan adalah 가지고.",
+   "가져서": "가져서 berarti 'karena saya memegang' dengan kata kerja 가지다; pola alasan percakapan adalah 가지고."
+  }
  },
  "looks-as-if-eun-deushada": {
   "t": "-(으)ㄴ / 는 듯하다 – tampaknya",
-  "x": "Adjektiva dan verba lampau (으)ㄴ 듯해요, verba kini 는 듯해요, dugaan (으)ㄹ 듯해요. Dugaan dari penampakan, sedikit lebih formal dan sastra daripada -것 같아요: \"그 사람은 화가 난 듯해요.\" (Tampaknya dia marah.) \"밖에 비가 오는 듯해요.\" (Tampaknya di luar hujan.) \"내일은 좀 추울 듯해요.\" (Besok sepertinya agak dingin.) Bentuk -듯이 berarti 'seperti, sebagaimana' dan pemakaiannya berbeda."
+  "x": "Kata sifat dan kata kerja lampau memakai (으)ㄴ 듯해요, kata kerja sekarang 는 듯해요, dugaan (으)ㄹ 듯해요. Ini dugaan berdasarkan penampilan, sedikit lebih formal dan sastrawi daripada -것 같아요: \"그 사람은 화가 난 듯해요.\" (Dia tampak seperti sedang marah.) \"밖에 비가 오는 듯해요.\" (Sepertinya di luar sedang hujan.) \"내일은 좀 추울 듯해요.\" (Besok sepertinya agak dingin.) Bentuk -듯이 berarti 'sama seperti' dan merupakan pemakaian yang berbeda. 듯 juga bisa berdiri sendiri sebelum 하다 dalam bentuk lebih pendek: 서로 아는 듯 해요.",
+  "mw": [
+   "Akhirannya 듯해요, bukan 듯이요: 화가 난 듯해요.",
+   "Jangan menambah 다요 pada 듯하다; bentuk sopannya 듯해요."
+  ],
+  "ow": {
+   "듯에요": "듯에요 bukan akhiran sopan yang benar; pola dugaan berakhir dengan 듯해요.",
+   "듯이요": "듯이요 bukan akhiran sopan yang benar; pola dugaan berakhir dengan 듯해요.",
+   "듯하다요": "듯하다요 bukan akhiran sopan yang benar; pola dugaan berakhir dengan 듯해요.",
+   "듯한": "듯한 adalah pewatas yang harus diikuti kata benda; kalimat ini berakhir dengan 듯해요.",
+   "듯하고": "듯하고 menghubungkan klausa dan tidak bisa mengakhiri kalimat; kalimat ini memerlukan 듯해요.",
+   "듯이": "듯이 berarti 'sama seperti', pemakaian yang berbeda; dugaan memerlukan 듯해요.",
+   "김": "김 muncul dalam -(으)ㄴ 김에 (sekalian); dugaan memerlukan 듯해요.",
+   "채": "채 muncul dalam -(으)ㄴ 채 (dalam keadaan itu); dugaan memerlukan 듯해요.",
+   "뿐": "뿐 berarti 'hanya'; dugaan memerlukan 듯해요.",
+   "피곤하게": "피곤하게 adalah kata keterangan; sebelum 듯해요 kata sifat memerlukan pewatas ㄴ: 피곤한.",
+   "피곤하는": "피곤하는 memakai pewatas kata kerja 는 pada kata sifat; kata sifat memakai ㄴ: 피곤한.",
+   "피곤해": "피곤해 adalah bentuk 해 biasa; sebelum 듯해요 kata sifat memerlukan pewatas ㄴ: 피곤한."
+  }
  },
  "plain-form-handa": {
   "t": "-ㄴ다 / -는다 – gaya tulis polos",
-  "x": "Dipakai di buku harian, artikel, esai, dan papan tanda. Verba: ㄴ다 setelah vokal (간다), 는다 setelah konsonan (먹는다); batang ㄹ membuang ㄹ (산다). Adjektiva, 있다, dan 없다 tetap bentuk kamus (작다); nomina (이)다. \"나는 매일 아침 운동한다.\" (Saya berolahraga tiap pagi.) \"겨울은 춥다.\" (Musim dingin itu dingin.) \"오늘은 월요일이다.\" (Hari ini Senin.) Jangan tulis 예쁜다. Diucapkan kepada orang, terdengar ketus atau seperti bicara sendiri."
+  "x": "Dipakai dalam buku harian, artikel, esai, dan papan tulisan. Kata kerja: ㄴ다 setelah vokal (간다), 는다 setelah konsonan (먹는다); batang berakhiran ㄹ menghilangkan ㄹ (산다). Kata sifat, 있다 dan 없다 tetap berbentuk kamus (작다); kata benda memakai (이)다. \"나는 매일 아침 운동한다.\" (Saya berolahraga setiap pagi.) \"겨울은 춥다.\" (Musim dingin itu dingin.) \"오늘은 월요일이다.\" (Hari ini hari Senin.) Jangan menulis 예쁜다. Dalam percakapan dengan orang lain terdengar kasar atau seperti bicara sendiri. Jangan dicampur dengan akhiran 요 atau 습니다 dalam satu teks.",
+  "mw": [
+   "Buku harian memakai bentuk polos 한다, bukan bentuk sopan 합니다.",
+   "Kata sifat tetap berbentuk kamus: 춥다, bukan 춥는다."
+  ],
+  "ow": {
+   "해요": "해요 adalah akhiran sopan atau formal lisan, atau bukan bentuk yang benar; buku harian memakai bentuk polos 한다.",
+   "합니다": "합니다 adalah akhiran sopan atau formal lisan, atau bukan bentuk yang benar; buku harian memakai bentuk polos 한다.",
+   "하다요": "하다요 adalah akhiran sopan atau formal lisan, atau bukan bentuk yang benar; buku harian memakai bentuk polos 한다.",
+   "가요": "가요 adalah akhiran sopan atau formal lisan, atau bukan bentuk yang benar; buku harian memakai bentuk polos 간다.",
+   "가다요": "가다요 adalah akhiran sopan atau formal lisan, atau bukan bentuk yang benar; buku harian memakai bentuk polos 간다.",
+   "갑니다": "갑니다 adalah akhiran sopan atau formal lisan, atau bukan bentuk yang benar; buku harian memakai bentuk polos 간다.",
+   "읽습니다": "읽습니다 adalah akhiran sopan atau formal lisan, atau bukan bentuk yang benar; buku harian memakai bentuk polos 읽는다.",
+   "읽다요": "읽다요 adalah akhiran sopan atau formal lisan, atau bukan bentuk yang benar; buku harian memakai bentuk polos 읽는다.",
+   "읽어요": "읽어요 adalah akhiran sopan atau formal lisan, atau bukan bentuk yang benar; buku harian memakai bentuk polos 읽는다.",
+   "써요": "써요 adalah akhiran sopan lisan; buku harian memakai bentuk polos 쓴다.",
+   "씁니다": "씁니다 adalah akhiran sopan lisan; buku harian memakai bentuk polos 쓴다.",
+   "쓰는다": "쓰는다 lupa bahwa kata kerja berakhiran ㅡ menambah ㄴ다 setelah vokal; bentuk polosnya 쓴다.",
+   "좋는다": "좋는다 memperlakukan kata sifat seperti kata kerja; kata sifat tetap berbentuk kamus 좋다.",
+   "좋습니다": "좋습니다 adalah akhiran formal lisan; buku harian memakai bentuk polos 좋다.",
+   "좋아요": "좋아요 adalah akhiran sopan lisan; buku harian memakai bentuk polos 좋다.",
+   "먹음니다": "먹음니다 adalah salah ejaan akhiran formal; bentuk polosnya 먹는다.",
+   "먹은다": "먹은다 memakai 은 dan bukan 는; kata kerja berakhiran konsonan memakai 는다: 먹는다.",
+   "먹겁니다": "먹겁니다 bukan bentuk yang benar; bentuk polos sekarang adalah 먹는다."
+  }
  },
  "plain-past-eossda": {
   "t": "-았다 / -었다 – lampau tulis",
-  "x": "Lampau gaya tulis polos: 았다 setelah ㅏ atau ㅗ, selain itu 었다, 했다 untuk 하다; nomina 이었다 / 였다. Verba dan adjektiva sama di sini. \"나는 어제 영화를 봤다.\" (Kemarin saya menonton film.) \"날씨가 정말 좋았다.\" (Cuacanya sangat bagus.) \"그곳은 작은 마을이었다.\" (Tempat itu desa kecil.) Masa depan atau dugaan: -(으)ㄹ 것이다. Pertahankan satu gaya dalam satu tulisan; jangan selipkan akhiran -어요."
+  "x": "Bentuk lampau gaya tulis polos: 았다 setelah ㅏ atau ㅗ, 었다 untuk lainnya, 했다 untuk 하다; kata benda memakai 이었다 / 였다. Kata kerja dan kata sifat berperilaku sama di sini. \"나는 어제 영화를 봤다.\" (Kemarin saya menonton film.) \"날씨가 정말 좋았다.\" (Cuacanya sangat bagus.) \"그곳은 작은 마을이었다.\" (Tempat itu desa kecil.) Masa depan atau dugaan memakai -(으)ㄹ 것이다. Pertahankan satu gaya dalam satu tulisan; jangan menyelipkan akhiran -어요. Kontraksi seperti 보았다 → 봤다 dan 오았다 → 왔다 itu lazim.",
+  "mw": [
+   "Buku harian memakai bentuk lampau polos 봤다, bukan bentuk sopan 봤어요.",
+   "오 + 았다 berkontraksi menjadi 왔다; 오았다 tidak ditulis."
+  ],
+  "ow": {
+   "보았다요": "보았다요 adalah bentuk sopan, formal, atau tidak baku; buku harian memakai bentuk lampau polos 봤다.",
+   "봤습니다": "봤습니다 adalah bentuk sopan, formal, atau tidak baku; buku harian memakai bentuk lampau polos 봤다.",
+   "봤어요": "봤어요 adalah bentuk sopan, formal, atau tidak baku; buku harian memakai bentuk lampau polos 봤다.",
+   "오았다요": "오았다요 adalah bentuk sopan, formal, atau tidak baku; buku harian memakai bentuk lampau polos 왔다.",
+   "왔습니다": "왔습니다 adalah bentuk sopan, formal, atau tidak baku; buku harian memakai bentuk lampau polos 왔다.",
+   "왔어요": "왔어요 adalah bentuk sopan, formal, atau tidak baku; buku harian memakai bentuk lampau polos 왔다.",
+   "먹았다요": "먹았다요 adalah bentuk sopan, formal, atau tidak baku; buku harian memakai bentuk lampau polos 먹었다.",
+   "먹었어요": "먹었어요 adalah bentuk sopan, formal, atau tidak baku; buku harian memakai bentuk lampau polos 먹었다.",
+   "먹었습니다": "먹었습니다 adalah bentuk sopan, formal, atau tidak baku; buku harian memakai bentuk lampau polos 먹었다.",
+   "내린다": "내린다 adalah bentuk sekarang atau bentuk sopan atau formal; catatan harian lampau memakai 내렸다.",
+   "내렸어요": "내렸어요 adalah bentuk sekarang atau bentuk sopan atau formal; catatan harian lampau memakai 내렸다.",
+   "내렸습니다": "내렸습니다 adalah bentuk sekarang atau bentuk sopan atau formal; catatan harian lampau memakai 내렸다.",
+   "갔어요": "갔어요 adalah bentuk sekarang atau bentuk sopan atau formal; catatan harian lampau memakai 갔다.",
+   "간다": "간다 adalah bentuk sekarang atau bentuk sopan atau formal; catatan harian lampau memakai 갔다.",
+   "갔습니다": "갔습니다 adalah bentuk sekarang atau bentuk sopan atau formal; catatan harian lampau memakai 갔다.",
+   "읽었어요": "읽었어요 adalah bentuk sopan, vokal yang salah, atau bentuk sekarang; catatan harian lampau memakai 읽었다.",
+   "읽았다": "읽았다 adalah bentuk sopan, vokal yang salah, atau bentuk sekarang; catatan harian lampau memakai 읽었다.",
+   "읽는다": "읽는다 adalah bentuk sopan, vokal yang salah, atau bentuk sekarang; catatan harian lampau memakai 읽었다."
+  }
  },
  "as-euroseo": {
   "t": "(으)로서 / (으)로써 – sebagai; dengan",
-  "x": "으로 setelah konsonan selain ㄹ, 로 setelah vokal atau ㄹ. 로서 menandai peran atau status; 로써 menandai cara atau sarana, sering dengan hal abstrak atau -(으)ㅁ: \"저는 학생으로서 최선을 다해요.\" (Sebagai pelajar, saya berusaha sebaik mungkin.) \"부모로서 걱정이 돼요.\" (Sebagai orang tua, saya khawatir.) \"대화로써 문제를 해결해요.\" (Kami menyelesaikan masalah lewat dialog.) Salah eja klasik: menukar 서 dan 써; jika bisa dibilang 'dengan menggunakan', pilih 써."
+  "x": "Pakai 으로 setelah konsonan selain ㄹ, 로 setelah vokal atau ㄹ. 로서 menandai peran atau status; 로써 menandai sarana atau alat, sering dengan hal abstrak atau -(으)ㅁ: \"저는 학생으로서 최선을 다해요.\" (Sebagai pelajar, saya berusaha sebaik mungkin.) \"부모로서 걱정이 돼요.\" (Sebagai orang tua, saya khawatir.) \"대화로써 문제를 해결해요.\" (Kita menyelesaikan masalah melalui dialog.) Kesalahan ejaan klasik adalah menukar 서 dan 써; jika bisa dikatakan 'menggunakan', pilih 써. Dalam percakapan keduanya sering dipendekkan menjadi 로.",
+  "mw": [
+   "Alat atau sarana memakai 로써 ('dengan memakai'), bukan 로서: 칼로써.",
+   "Peran atau status memakai 으로서 ('sebagai'), bukan 으로써: 학생으로서."
+  ],
+  "ow": {
+   "에서": "에서 menandai tempat terjadinya sesuatu; makna 'sebagai' atau 'dengan cara' memerlukan (으)로서 atau (으)로써.",
+   "에게서": "에게서 menandai orang sebagai sumber (dari); makna 'sebagai' atau 'dengan cara' memerlukan (으)로서 atau (으)로써.",
+   "으로써": "으로써 berarti 'dengan cara', bukan 'dalam peran sebagai'; peran atau status memerlukan (으)로서.",
+   "으로서": "으로서 berarti 'dalam peran sebagai', bukan 'dengan cara'; alat atau sarana memerlukan (으)로써.",
+   "로써": "로써 berarti 'dengan cara', bukan 'dalam peran sebagai'; peran atau status memerlukan (으)로서.",
+   "에게": "에게 menandai orang penerima; makna 'sebagai' atau 'dengan cara' memerlukan (으)로서 atau (으)로써.",
+   "의": "의 menandai kepemilikan; makna 'sebagai' atau 'dengan cara' memerlukan (으)로서 atau (으)로써.",
+   "로서": "로서 berarti 'dalam peran sebagai', bukan 'dengan cara'; alat atau sarana memerlukan (으)로써."
+  }
  },
  "about-e-daehaeseo": {
   "t": "에 대해서 / 에 관해서 – tentang",
-  "x": "Tempelkan pada nomina; bentuknya tidak berubah. Menyebut topik pembicaraan, pemikiran, atau studi: \"한국 문화에 대해서 이야기했어요.\" (Kami membicarakan budaya Korea.) \"환경 문제에 관해서 발표해요.\" (Saya presentasi tentang masalah lingkungan.) \"그 사람에 대해 잘 몰라요.\" (Saya tidak banyak tahu tentang dia.) 서 boleh dihilangkan. 관해서 lebih formal. Sebelum nomina pakai 에 대한 atau 에 관한: 역사에 대한 책, bukan 대해서 책."
+  "x": "Dilekatkan pada kata benda; bentuknya tidak pernah berubah. Pola ini menyebut topik pembicaraan, pemikiran, atau pelajaran: \"한국 문화에 대해서 이야기했어요.\" (Kami berbicara tentang budaya Korea.) \"환경 문제에 관해서 발표해요.\" (Saya presentasi mengenai masalah lingkungan.) \"그 사람에 대해 잘 몰라요.\" (Saya tidak begitu tahu tentang orang itu.) 서 boleh dihilangkan. 관해서 lebih formal. Sebelum kata benda pakai 에 대한 atau 에 관한: 역사에 대한 책, bukan 대해서 책. Partikel sebelum 대해서 selalu 에, tidak pernah 에게 atau 를.",
+  "mw": [
+   "Partikel topik adalah 에, bukan 에게: 문화에 대해서.",
+   "Sebelum kata benda pakai pewatas 에 대한: 역사에 대한 책."
+  ],
+  "ow": {
+   "에게 대해서": "에게 menandai orang penerima; topik pembicaraan memakai 에: 에 대해서.",
+   "로 대해서": "로 menandai arah atau sarana; topik pembicaraan memakai 에: 에 대해서.",
+   "를 대해서": "를 menandai objek langsung; topik pembicaraan memakai 에: 에 대해서.",
+   "로 관해서": "로 menandai arah atau sarana; topik pembicaraan formal memakai 에: 에 관해서.",
+   "를 관해서": "를 menandai objek langsung; topik pembicaraan formal memakai 에: 에 관해서.",
+   "에게 관해서": "에게 menandai orang penerima; topik pembicaraan formal memakai 에: 에 관해서."
+  }
  },
  "negation-ani": {
   "t": "N이 / 가 아니에요 – bukan",
@@ -3089,11 +3211,51 @@
  },
  "not-only-eul-ppundeoreo": {
   "t": "-(으)ㄹ뿐더러 – tidak hanya… tetapi juga",
-  "x": "Pakai 을뿐더러 setelah konsonan akhir dan ㄹ뿐더러 setelah vokal; akar berakhiran ㄹ cukup tambah 뿐더러. Ditulis serangkai. Menambah fakta kedua yang searah, sering dengan 도: \"이 식당은 음식이 맛있을뿐더러 값도 싸요.\" (Makanannya enak dan juga murah.) \"그는 영어를 잘할뿐더러 중국어도 잘해요.\" (Dia pandai bahasa Inggris dan juga Mandarin.) Kedua fakta sama-sama baik atau buruk, dan klausa kedua biasanya bukan perintah."
+  "x": "Lekatkan 을뿐더러 setelah konsonan akhir dan ㄹ뿐더러 setelah vokal; batang berakhiran ㄹ cukup menambah 뿐더러. Ditulis sebagai satu kata. Fakta kedua yang searah ditambahkan, sering dengan 도: \"이 식당은 음식이 맛있을뿐더러 값도 싸요.\" (Makanan restoran ini tidak hanya enak tetapi juga murah.) \"그는 영어를 잘할뿐더러 중국어도 잘해요.\" (Dia tidak hanya pandai bahasa Inggris tetapi juga bahasa Mandarin.) Kedua fakta harus sama-sama baik atau sama-sama buruk, dan klausa kedua biasanya bukan perintah atau ajakan. Pola ini umum dalam tulisan dan pidato.",
+  "mw": [
+   "Pola ini berarti 'bukan hanya … tetapi juga'; 기는커녕 berarti 'jauh dari' dan membalikkan makna.",
+   "지언정 berarti 'meskipun', sebuah konsesi; menambah fakta lain memerlukan 을뿐더러."
+  ],
+  "ow": {
+   "을지언정": "을지언정 adalah konsesi ('meskipun'); menambah fakta lain yang sejenis memerlukan 을뿐더러.",
+   "지언정": "지언정 adalah konsesi ('meskipun'); menambah fakta lain yang sejenis memerlukan 뿐더러.",
+   "을망정": "을망정 adalah konsesi ('meskipun'); menambah fakta lain yang sejenis memerlukan 을뿐더러.",
+   "편리할지언정": "편리할지언정 adalah konsesi ('meskipun'); menambah fakta lain yang sejenis memerlukan 편리할뿐더러.",
+   "편리할망정": "편리할망정 adalah konsesi ('meskipun'); menambah fakta lain yang sejenis memerlukan 편리할뿐더러.",
+   "해로울지언정": "해로울지언정 adalah konsesi ('meskipun'); menambah fakta lain yang sejenis memerlukan 해로울뿐더러.",
+   "가벼울지언정": "가벼울지언정 adalah konsesi ('meskipun'); menambah fakta lain yang sejenis memerlukan 가벼울뿐더러.",
+   "들지언정": "들지언정 adalah konsesi ('meskipun'); menambah fakta lain yang sejenis memerlukan 들뿐더러.",
+   "기는커녕": "기는커녕 berarti 'jauh dari' dan membalikkan harapan; menambah fakta lain memerlukan 뿐더러.",
+   "편리하기는커녕": "편리하기는커녕 berarti 'jauh dari' dan membalikkan harapan; menambah fakta lain memerlukan 편리할뿐더러.",
+   "해롭기는커녕": "해롭기는커녕 berarti 'jauh dari' dan membalikkan harapan; menambah fakta lain memerlukan 해로울뿐더러.",
+   "가볍기는커녕": "가볍기는커녕 berarti 'jauh dari' dan membalikkan harapan; menambah fakta lain memerlukan 가벼울뿐더러.",
+   "드는커녕": "드는커녕 berarti 'jauh dari' dan membalikkan harapan; menambah fakta lain memerlukan 들뿐더러.",
+   "해롭을뿐더러": "해롭을뿐더러 mengabaikan ㅂ tak beraturan; bentuk yang benar adalah 해로울뿐더러.",
+   "가볍을뿐더러": "가볍을뿐더러 mengabaikan ㅂ tak beraturan; bentuk yang benar adalah 가벼울뿐더러.",
+   "뻔": "뻔 muncul dalam -(으)ㄹ 뻔하다 (nyaris melakukan); menambah fakta lain memerlukan 뿐더러.",
+   "줄": "줄 muncul dalam -(으)ㄹ 줄 알다 (tahu cara); menambah fakta lain memerlukan 뿐더러.",
+   "들을뿐더러": "들을뿐더러 keliru menambah 을 pada batang berakhiran ㄹ; bentuknya 들뿐더러."
+  }
  },
  "far-from-gineun-keonyeong": {
   "t": "은/는커녕 · -기는커녕 – jangankan; alih-alih",
-  "x": "Setelah nomina pakai 은커녕 / 는커녕, setelah verba 기는커녕. Hal pertama adalah harapan lebih tinggi, dan yang lebih kecil pun tidak terjadi: \"바빠서 여행은커녕 산책도 못 해요.\" (Jangankan liburan, jalan-jalan saja tak bisa.) \"도와주기는커녕 방해만 했어요.\" (Alih-alih membantu, dia malah mengganggu.) Bagian kedua biasanya negatif atau berlawanan, dengan 도, 조차, atau 오히려."
+  "x": "Setelah kata benda pakai 은커녕 / 는커녕; setelah kata kerja pakai 기는커녕. Hal pertama adalah harapan yang lebih tinggi, dan bahkan hal yang lebih kecil pun tidak terjadi: \"바빠서 여행은커녕 산책도 못 해요.\" (Jangankan berlibur, jalan-jalan pun saya tidak sempat.) \"도와주기는커녕 방해만 했어요.\" (Jangankan membantu, mereka malah mengganggu.) Klausa kedua biasanya negatif atau kebalikan dari yang diharapkan, sering dengan 도, 조차, atau 오히려. Tulis 커녕 menempel pada partikel, tanpa spasi.",
+  "mw": [
+   "커녕 menempel pada 은 / 는 tanpa spasi: 여행은커녕.",
+   "Setelah batang kata kerja pakai 기는커녕; 조차 tidak menggantikannya: 도와주기는커녕."
+  ],
+  "ow": {
+   "마저": "마저 berarti 'bahkan' (yang terakhir) dan tidak bisa membawa makna 'jangankan'; pola ini memerlukan 커녕.",
+   "조차": "조차 berarti 'bahkan' dalam kalimat negatif tetapi tidak bisa membawa makna 'jangankan'; pola ini memerlukan 커녕.",
+   "부터": "부터 berarti 'dari, mulai dari'; pola 'jangankan' memerlukan 커녕.",
+   "기에는": "기에는 berarti 'untuk tujuan' atau 'mengingat'; pola 'jangankan' memerlukan 기는커녕.",
+   "기만큼": "기만큼 bukan pola yang benar; pola 'jangankan' memerlukan 기는커녕.",
+   "기에서": "기에서 bukan pola yang benar; pola 'jangankan' memerlukan 기는커녕.",
+   "는커녕": "는커녕 dilekatkan pada kata benda berakhiran vokal; kata benda ini berakhiran konsonan, jadi memakai 은커녕 (dan setelah kata kerja 기는커녕).",
+   "을커녕": "을커녕 bukan bentuk yang benar; setelah kata benda polanya 은커녕 atau 는커녕.",
+   "이커녕": "이커녕 bukan bentuk yang benar; setelah kata benda polanya 은커녕 atau 는커녕.",
+   "은커녕": "은커녕 dilekatkan pada kata benda berakhiran konsonan; kata benda ini berakhiran vokal, jadi memakai 는커녕."
+  }
  },
  "even-though-eul-jieonjeong": {
   "t": "-(으)ㄹ지언정 – sekalipun; lebih baik… daripada",

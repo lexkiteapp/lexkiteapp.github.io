@@ -5151,7 +5151,28 @@
    "example": "이 일은 다시 확인할 필요가 있어요.",
    "example_en": "There is a need to check this again.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ 필요가 있다 · 어간(받침○) + 을 필요가 있다 · V + ㄹ 필요(가) 없다",
+   "mistakes": [
+    {
+     "wrong": "이 일은 다시 확인할 필요를 있어요.",
+     "right": "이 일은 다시 확인할 필요가 있어요."
+    },
+    {
+     "wrong": "그렇게까지 할 필요에 없어요.",
+     "right": "그렇게까지 할 필요가 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 일은 다시 확인할 필요가 있어요.",
+     "en": "There is a need to check this again."
+    },
+    {
+     "s": "걱정할 필요 없어요.",
+     "en": "There's no need to worry."
+    }
+   ]
   },
   {
    "id": "causative-ge-hada",
@@ -5162,7 +5183,28 @@
    "example": "선생님이 학생들에게 책을 읽게 해요.",
    "example_en": "The teacher has the students read a book.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 게 하다 · (사람)에게 / 을 / 를 + V + 게 하다 · V + 지 못하게 하다",
+   "mistakes": [
+    {
+     "wrong": "선생님이 학생들에게 책을 읽려고 하셨어요.",
+     "right": "선생님이 학생들에게 책을 읽게 하셨어요."
+    },
+    {
+     "wrong": "엄마가 동생을 일찍 자러 했어요.",
+     "right": "엄마가 동생을 일찍 자게 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "선생님이 학생들에게 책을 읽게 하셨어요.",
+     "en": "The teacher had the students read a book."
+    },
+    {
+     "s": "엄마가 아이를 일찍 자게 해요.",
+     "en": "Mom makes the child go to bed early."
+    }
+   ]
   },
   {
    "id": "taking-eo-gajigo",
@@ -5173,7 +5215,28 @@
    "example": "너무 피곤해 가지고 쓰러졌어요.",
    "example_en": "I was so tired that I collapsed.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 아 / 어 + 가지고 · 해 가지고 (colloquial -아서 / -어서)",
+   "mistakes": [
+    {
+     "wrong": "너무 피곤해 가저고 쓰러졌어요.",
+     "right": "너무 피곤해 가지고 쓰러졌어요."
+    },
+    {
+     "wrong": "길이 많이 막혔어 가지고 늦었어요.",
+     "right": "길이 많이 막혀 가지고 늦었어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "너무 피곤해 가지고 쓰러졌어요.",
+     "en": "I was so tired that I collapsed."
+    },
+    {
+     "s": "돈을 모아 가지고 여행 갈 거예요.",
+     "en": "I'll save up and go travelling with it."
+    }
+   ]
   },
   {
    "id": "looks-as-if-eun-deushada",
@@ -5184,7 +5247,28 @@
    "example": "그 사람은 화가 난 듯해요.",
    "example_en": "He seems to be angry.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "A + (으)ㄴ 듯하다 · V + 는 듯하다 · 추측 + (으)ㄹ 듯하다 · 과거 + 은 듯하다",
+   "mistakes": [
+    {
+     "wrong": "그 사람은 화가 난 듯이요.",
+     "right": "그 사람은 화가 난 듯해요."
+    },
+    {
+     "wrong": "비가 올 듯하다요.",
+     "right": "비가 올 듯해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그 사람은 화가 난 듯해요.",
+     "en": "He looks as if he is angry."
+    },
+    {
+     "s": "밖에 비가 오는 듯해요.",
+     "en": "It appears to be raining outside."
+    }
+   ]
   },
   {
    "id": "plain-form-handa",
@@ -5195,7 +5279,28 @@
    "example": "나는 매일 아침 운동한다.",
    "example_en": "I exercise every morning.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + ㄴ다 · 는다 · A·있다·없다 + 다 · N + (이)다 (일기·기사체)",
+   "mistakes": [
+    {
+     "wrong": "나는 매일 아침 운동합니다.",
+     "right": "나는 매일 아침 운동한다."
+    },
+    {
+     "wrong": "겨울은 춥는다.",
+     "right": "겨울은 춥다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "나는 매일 아침 운동한다.",
+     "en": "I exercise every morning."
+    },
+    {
+     "s": "겨울은 춥다.",
+     "en": "Winter is cold."
+    }
+   ]
   },
   {
    "id": "plain-past-eossda",
@@ -5206,7 +5311,28 @@
    "example": "나는 어제 영화를 봤다.",
    "example_en": "I watched a movie yesterday.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 았다 · 었다 · 했다 · N + 이었다 / 였다",
+   "mistakes": [
+    {
+     "wrong": "나는 어제 영화를 봤어요 (일기).",
+     "right": "나는 어제 영화를 봤다."
+    },
+    {
+     "wrong": "그는 일찍 집에 오았다.",
+     "right": "그는 일찍 집에 왔다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "나는 어제 영화를 봤다.",
+     "en": "I watched a movie yesterday."
+    },
+    {
+     "s": "날씨가 정말 좋았다.",
+     "en": "The weather was really nice."
+    }
+   ]
   },
   {
    "id": "as-euroseo",
@@ -5217,7 +5343,28 @@
    "example": "저는 학생으로서 최선을 다해요.",
    "example_en": "As a student, I do my best.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + (으)로서 (자격·신분) · N + (으)로써 (수단·도구)",
+   "mistakes": [
+    {
+     "wrong": "칼로서 과일을 잘라요.",
+     "right": "칼로써 과일을 잘라요."
+    },
+    {
+     "wrong": "저는 학생으로써 최선을 다해요.",
+     "right": "저는 학생으로서 최선을 다해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 학생으로서 최선을 다해요.",
+     "en": "As a student, I do my best."
+    },
+    {
+     "s": "대화로써 문제를 해결해요.",
+     "en": "We solve problems through dialogue."
+    }
+   ]
   },
   {
    "id": "about-e-daehaeseo",
@@ -5228,7 +5375,28 @@
    "example": "한국 문화에 대해서 이야기했어요.",
    "example_en": "We talked about Korean culture.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 에 대해서 · 에 대해 · 에 관해서 · 에 관해 (명사 앞: 에 대한 · 에 관한)",
+   "mistakes": [
+    {
+     "wrong": "한국 문화에게 대해서 이야기했어요.",
+     "right": "한국 문화에 대해서 이야기했어요."
+    },
+    {
+     "wrong": "역사에 대해서 책을 읽었어요.",
+     "right": "역사에 대한 책을 읽었어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "한국 문화에 대해서 이야기했어요.",
+     "en": "We talked about Korean culture."
+    },
+    {
+     "s": "환경 문제에 관해서 발표해요.",
+     "en": "I give a presentation on environmental issues."
+    }
+   ]
   },
   {
    "id": "negation-ani",
@@ -5271,7 +5439,28 @@
    "example": "이 식당은 음식이 맛있을뿐더러 값도 싸요.",
    "example_en": "The food here is not only tasty but also cheap.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "A·V 어간(받침×) + ㄹ뿐더러 · 어간(받침○) + 을뿐더러 · (도·까지)",
+   "mistakes": [
+    {
+     "wrong": "이 식당은 음식이 맛있기는커녕 값도 싸요.",
+     "right": "이 식당은 음식이 맛있을뿐더러 값도 싸요."
+    },
+    {
+     "wrong": "그는 영어를 잘할지언정 중국어도 잘해요.",
+     "right": "그는 영어를 잘할뿐더러 중국어도 잘해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 식당은 음식이 맛있을뿐더러 값도 싸요.",
+     "en": "The food here is not only tasty but also cheap."
+    },
+    {
+     "s": "그는 영어를 잘할뿐더러 중국어도 잘해요.",
+     "en": "He speaks not only English but also Chinese well."
+    }
+   ]
   },
   {
    "id": "far-from-gineun-keonyeong",
@@ -5282,7 +5471,28 @@
    "example": "바빠서 여행은커녕 산책도 못 해요.",
    "example_en": "I am so busy that I cannot even take a walk, let alone travel.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 은커녕 · 는커녕 · V 어간 + 기는커녕 (+ 도 · 조차 · 오히려)",
+   "mistakes": [
+    {
+     "wrong": "바빠서 여행은 커녕 산책도 못 해요.",
+     "right": "바빠서 여행은커녕 산책도 못 해요."
+    },
+    {
+     "wrong": "그 사람은 도와주기조차 오히려 방해만 했어요.",
+     "right": "그 사람은 도와주기는커녕 오히려 방해만 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "바빠서 여행은커녕 산책도 못 해요.",
+     "en": "I am so busy that I cannot even take a walk, let alone travel."
+    },
+    {
+     "s": "도와주기는커녕 방해만 했어요.",
+     "en": "Far from helping, they only got in the way."
+    }
+   ]
   },
   {
    "id": "even-though-eul-jieonjeong",
