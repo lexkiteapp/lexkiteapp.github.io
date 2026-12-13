@@ -1,0 +1,84 @@
+# Render lại câu bằng Kokoro-82M (Python, CÙNG giọng như sản xuất) + xử lý prosody + cổng chất lượng (chỉ CI – audio-v3.yml, docs/TTS-BENCH.md).
+#   python3 scripts/audio-v3/render.py --todo .v3/todo.json --out .media-out/audio/l --res .v3/res.json [--minutes 150]
+# Mỗi câu: spoken() → normalize() (số/tiền/giờ/viết tắt thành chữ) → câu ≤ 22 chữ đọc NGUYÊN khối, câu dài tách cụm ý + nghỉ theo dấu câu (bench: tách mọi câu làm hẹp ngữ điệu)
+# → gọt lặng mép → chuẩn hoá −16 LUFS 2 lượt (đỉnh ≤ −1,5 dBTP) → mp3 mono 24 kHz 64 kbps `<khóa>-s3.mp3`.
+# Cổng (KHÔNG nới): UTMOS ≥ 3,5 · WER ≤ 10 % (cùng chuẩn hoá bench; câu ≤ 3 chữ: đúng từ) · lặng đầu/cuối ≤ 0,35 s · nghỉ giữa câu ≤ 0,8 s · không clip · tốc độ 0,9–5 chữ/s (không cắt cụt).
+# Trượt → file bị xoá, KHÔNG xuất bản (giữ bản cũ). Kết quả cuối từng khóa: ok | fail:<lý do> trong --res.
+import argparse, json, os, re, subprocess, sys, time
+import numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
+sys.path.insert(0, os.path.join(ROOT, 'scripts', 'tts-bench')); sys.path.insert(0, os.path.join(ROOT, 'scripts', 'word-audio'))
+from prosody import normalize, chunks, assemble, spoken, trim
+ap = argparse.ArgumentParser(); ap.add_argument('--todo', required=True); ap.add_argument('--out', default='.media-out/audio/l'); ap.add_argument('--res', default='.v3/res.json')
+ap.add_argument('--minutes', type=float, default=150); ap.add_argument('--selftest', action='store_true'); a = ap.parse_args()
+MOS_MIN, WER_MAX, EDGE_MAX, GAP_MAX, WPS = 3.5, 0.10, 0.35, 0.8, (0.9, 5.0)
+from whisper_normalizer.english import EnglishTextNormalizer
+N = EnglishTextNormalizer()
+def gate(ref, heard, mos, x16, sr=16000):
+    """→ '' nếu đạt, ngược lại lý do. x16: pcm 16 kHz của file mp3 đã chuẩn hoá."""
+    r, h = N(ref).split(), N(heard).split(); d = list(range(len(h) + 1))
+    for i, x in enumerate(r, 1):
+        p, d[0] = d[0], i
+        for j, y in enumerate(h, 1): p, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, p + (x != y))
+    w = d[-1] / max(1, len(r))
+    if w > WER_MAX and not (len(r) <= 3 and ''.join(r) == ''.join(h)): return f'WER {w:.2f}: "{heard[:60]}"'
+    if mos < MOS_MIN: return f'MOS {mos:.2f}'
+    if np.abs(x16).max() >= 0.999: return 'clip'
+    e = np.sqrt(np.convolve(x16 ** 2, np.ones(160) / 160, 'same')[::160]); db = 20 * np.log10(e + 1e-9) - 20 * np.log10(e.max() + 1e-9); on = np.where(db > -40)[0]
+    if not len(on): return 'im lặng'
+    lead, tail = on[0] / 100, (len(db) - 1 - on[-1]) / 100
+    if lead > EDGE_MAX or tail > EDGE_MAX: return f'lặng mép {lead:.2f}/{tail:.2f}'
+    run, gap = 0, 0
+    for v in db[on[0]:on[-1] + 1]:
+        run = run + 1 if v <= -40 else 0; gap = max(gap, run)
+    if gap / 100 > GAP_MAX: return f'nghỉ giữa câu {gap / 100:.2f}s'
+    sp = (on[-1] - on[0] + 1) / 100; nw = len(ref.split())
+    if nw >= 4 and not WPS[0] <= nw / sp <= WPS[1]: return f'tốc độ {nw / sp:.1f} chữ/s'
+    return ''
+if a.selftest:                                                   # cổng phải bắt được: lặng dài, câu cụt, im lặng; và cho qua câu bình thường
+    t = np.arange(16000 * 3) / 16000; v = (np.sin(2 * np.pi * 150 * t) * (0.5 + 0.4 * np.sin(2 * np.pi * 3 * t))).astype(np.float32) * 0.5
+    ok = gate('one two three four five six', 'one two three four five six', 4.2, v); assert ok == '' or 'tốc độ' in ok, ok
+    assert gate('hello there my friend', 'goodbye', 4.2, v).startswith('WER'); assert gate('hello', 'hello', 2.0, v).startswith('MOS')
+    assert 'lặng mép' in gate('hello there friend ok', 'hello there friend ok', 4.2, np.concatenate([np.zeros(16000, np.float32), v])), 'lặng đầu'
+    print('selftest ok'); sys.exit(0)
+import torch
+from kokoro import KPipeline
+from asr_lib import hear
+utmos = torch.hub.load('tarepan/SpeechMOS:v1.2.0', 'utmos22_strong', trust_repo=True).eval()
+P = {}
+def pipe(voice):
+    L = 'b' if voice[0] == 'b' else 'a'
+    if L not in P: P[L] = KPipeline(lang_code=L, repo_id='hexgrad/Kokoro-82M')
+    return P[L]
+def synth(text, voice):
+    return np.concatenate([np.asarray(au.detach().cpu().numpy() if hasattr(au, 'detach') else au, np.float32).reshape(-1) for _, _, au in pipe(voice)(text, voice=voice, speed=1.0) if au is not None])
+def render(text, voice):
+    t = normalize(spoken(text)); cs = chunks(t, whole_up_to=22)
+    return assemble([(synth(c, voice), g) for c, _, g in cs], 24000)
+def encode(pcm, dst):
+    raw = np.asarray(pcm, np.float32).tobytes(); F = ['ffmpeg', '-v', 'info', '-hide_banner', '-nostats', '-y', '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-']
+    m = subprocess.run(F + ['-af', 'loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], input=raw, capture_output=True).stderr.decode()
+    j = json.loads(m[m.rindex('{'):m.rindex('}') + 1])
+    af = f"loudnorm=I=-16:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', '24000', '-ac', '1', '-i', '-', '-af', af, '-ac', '1', '-ar', '24000', '-b:a', '64k', dst], input=raw, check=True)
+def pcm16(f):
+    return np.frombuffer(subprocess.check_output(['ffmpeg', '-v', 'error', '-i', f, '-f', 'f32le', '-ac', '1', '-ar', '16000', '-']), np.float32).copy()
+todo = json.load(open(a.todo)); os.makedirs(a.out, exist_ok=True); os.makedirs(os.path.dirname(a.res) or '.', exist_ok=True)
+res = json.load(open(a.res)) if os.path.exists(a.res) else {}; deadline = time.time() + a.minutes * 60; n = ok = 0
+for it in todo:
+    k = it['key']
+    if k in res: continue
+    if time.time() > deadline: break                       # chưa làm → không có kết quả → lượt sau làm lại
+    dst = f'{a.out}/{k}-s3.mp3'
+    try:
+        encode(render(it['text'], it['voice']), dst); x = pcm16(dst)
+        with torch.no_grad(): mos = float(utmos(torch.from_numpy(x)[None], 16000)[0])
+        why = gate(normalize(spoken(it['text'])), hear(dst), mos, x)
+    except Exception as e: why = f'lỗi {type(e).__name__}: {str(e)[:80]}'
+    if why:
+        if os.path.exists(dst): os.remove(dst)
+        res[k] = 'fail:' + why
+    else: res[k] = 'ok'; ok += 1
+    n += 1
+    if n % 25 == 0: json.dump(res, open(a.res, 'w')); print(f'{n}/{len(todo)} · đạt {ok}', flush=True)
+json.dump(res, open(a.res, 'w')); print(f'✓ {n} câu · đạt {ok} · trượt {n - ok}')
