@@ -1,0 +1,15 @@
+{"_doc":"12 câu thử cố định của phép đo giọng (docs/TTS-BENCH.md). who = nhân vật (ama nữ / carlos nam). yn = câu hỏi có/không (đo độ lên giọng cuối câu).",
+"items":[
+{"id":"s01","cat":"question-yn","who":"ama","yn":true,"text":"Are you coming to the party tonight?"},
+{"id":"s02","cat":"question-wh","who":"carlos","text":"What time does the library open on Sundays?"},
+{"id":"s03","cat":"exclaim","who":"ama","text":"That's amazing! I can't believe you passed the exam!"},
+{"id":"s04","cat":"long-commas","who":"carlos","text":"When I arrived at the station, tired, hungry, and a little bit lost, the friendly clerk smiled and pointed me to the right platform."},
+{"id":"s05","cat":"numbers","who":"ama","text":"The meeting is at 7:45 a.m. on March 3rd, and the ticket costs $1,250.99."},
+{"id":"s06","cat":"names","who":"carlos","text":"Dr. Alvarez flew from Edinburgh to Johannesburg with Priya and Tomasz last Thursday."},
+{"id":"s07","cat":"dialogue","who":"ama","yn":true,"text":"\"Where are you going?\" she asked. \"To the market,\" he said. \"Do you want anything?\""},
+{"id":"s08","cat":"choice","who":"carlos","text":"Would you like tea, coffee, or just a glass of water?"},
+{"id":"s09","cat":"contrast","who":"ama","text":"It's not that I don't like it; it's just that I've seen it twice already."},
+{"id":"s10","cat":"short-yn","who":"carlos","yn":true,"text":"Is this seat taken?"},
+{"id":"s11","cat":"emotion","who":"ama","text":"Oh no, I forgot my keys again. What am I going to do?"},
+{"id":"s12","cat":"paragraph","who":"carlos","text":"Every Saturday, Mia takes the early train to her grandmother's village. The ride is only forty minutes, but it feels like a small holiday. \"Is that a cat?\" she asked the old man. He smiled and shook his head."}
+]}
