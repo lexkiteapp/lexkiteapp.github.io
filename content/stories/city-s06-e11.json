@@ -1,0 +1,561 @@
+{
+ "id": "city-s06-e11",
+ "kind": "comic",
+ "series": "city-s06",
+ "no": 11,
+ "level": "B1",
+ "title": "One More Walk",
+ "summary": "A small parcel and a better routine lead to one more walk, and a visitor at the gate.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S06 - The Neighbour’s Dog"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 6 cover art",
+  "img": "cover-2779d4dd",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Maya": "ama",
+  "Nora": "ama"
+ },
+ "chapters": [
+  {
+   "title": "A Small Parcel",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Nora arranged a delivery for us this morning.",
+     "img": "c1-p01-4302fd89",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "An unexpected gift, or another job for us?",
+     "img": "c1-p02-11717830",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "The delivery contains a new teal lead and identification tag.",
+     "img": "c1-p03-6f853f29",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We should attach the tag to his harness, not the lead.",
+     "img": "c1-p04-1de6557e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let me adjust the harness before we attach anything.",
+     "img": "c1-p05-a97904eb",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "His identification tag is ready, with Nora's details on the reverse.",
+     "img": "c1-p06-8bcb770b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I appreciate how carefully Nora planned this.",
+     "img": "c1-p07-46dbe495",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The delivery also came with a spare clip.",
+     "img": "c1-p08-3d12916e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "This is a useful reminder to check every fastening.",
+     "img": "c1-p09-6a164e17",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We can adjust the strap without making it too tight.",
+     "img": "c1-p10-96254e07",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let's attach the identification tag securely before our walk.",
+     "img": "c1-p11-7c96e540",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That little bone looks familiar again.",
+     "img": "c1-p12-d806562a",
+     "h": 720
+    }
+   ],
+   "words": [
+    "delivery",
+    "unexpected",
+    "identification",
+    "attach",
+    "adjust",
+    "appreciate",
+    "reminder",
+    "familiar",
+    "reverse"
+   ],
+   "quiz": [
+    {
+     "q": "What arrives?",
+     "options": [
+      "A new lead and tag",
+      "A new bowl",
+      "A blue bell"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"The delivery contains a new teal lead and identification tag.\""
+    },
+    {
+     "q": "Where do they put the tag?",
+     "options": [
+      "On the gate",
+      "On the harness",
+      "On the parcel"
+     ],
+     "answer": 1,
+     "explain": "James says, \"We should attach the tag to his harness, not the lead.\""
+    },
+    {
+     "q": "What do they check?",
+     "options": [
+      "The weather",
+      "The phone",
+      "The fastening"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"This is a useful reminder to check every fastening.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What shape is the new tag?"
+   },
+   "say": {
+    "q": "Explain how to prepare a dog for a walk.",
+    "a": [
+     "I would check the harness and attach the lead.",
+     "I would check the identification tag."
+    ]
+   }
+  },
+  {
+   "title": "A Better Routine",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Our walking schedule should stay close to Nora's usual routine.",
+     "img": "c2-p01-eae63504",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I'll set a reminder for the next walk.",
+     "img": "c2-p02-a6f1b230",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We should adjust our schedule if the weather changes.",
+     "img": "c2-p03-aeff9593",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I appreciate having a familiar route to follow.",
+     "img": "c2-p04-5b30b3e3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Buddy seems to hesitate whenever we reach a gate.",
+     "img": "c2-p05-f93873ce",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Give him time to build his confidence again.",
+     "img": "c2-p06-ab055d18",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "He can hear something familiar beyond that hedge.",
+     "img": "c2-p07-e24a07f9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Don't hesitate to stop if he seems uncomfortable.",
+     "img": "c2-p08-5bead29c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "His confidence is returning, one step at a time.",
+     "img": "c2-p09-22a33fe0",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "That repaired latch is a reminder of what we learned.",
+     "img": "c2-p10-93788465",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We have a schedule, but Buddy has his own plans.",
+     "img": "c2-p11-a7d667f5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I appreciate his very serious interest in that leaf.",
+     "img": "c2-p12-d92b1bf8",
+     "h": 720
+    }
+   ],
+   "words": [
+    "schedule",
+    "reminder",
+    "adjust",
+    "appreciate",
+    "familiar",
+    "hesitate",
+    "confidence",
+    "hedge"
+   ],
+   "quiz": [
+    {
+     "q": "Why do they stop?",
+     "options": [
+      "Buddy hesitates",
+      "They lose the lead",
+      "It starts snowing"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Buddy hesitates\"."
+    },
+    {
+     "q": "What does Emma set?",
+     "options": [
+      "A trap",
+      "A reminder",
+      "A bell"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"I'll set a reminder for the next walk.\""
+    },
+    {
+     "q": "What does Buddy sniff?",
+     "options": [
+      "A shoe",
+      "A parcel",
+      "A leaf"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A leaf\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What does Buddy sniff at the end?"
+   },
+   "say": {
+    "q": "Suggest a flexible walking routine.",
+    "a": [
+     "We should adjust our schedule when it rains.",
+     "We can stop if the dog seems uncomfortable."
+    ]
+   }
+  },
+  {
+   "title": "Friends Along the Way",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "What an unexpected pleasure to see Buddy again!",
+     "img": "c3-p01-11f78286",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We appreciate everything you did to help us.",
+     "img": "c3-p02-5ca79512",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "His new identification tag looks lovely.",
+     "img": "c3-p03-7efef842",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Nora sent it with a lead in a delivery.",
+     "img": "c3-p04-0f2354ec",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Does he still hesitate near the old garden entrance?",
+     "img": "c3-p05-6873ca20",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Sometimes, but his confidence is growing every day.",
+     "img": "c3-p06-e28b08f4",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "A familiar voice can help him feel comfortable.",
+     "img": "c3-p07-5040274d",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We should attach the lead before opening any gate.",
+     "img": "c3-p08-f67281ed",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "That's a good reminder for everyone who cares for him.",
+     "img": "c3-p09-f001d68f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Nora's arrival is planned for tomorrow afternoon.",
+     "img": "c3-p10-0ef449a4",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "I hope her schedule leaves time for a visit.",
+     "img": "c3-p11-02a5beb3",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We can adjust our plans to welcome her home.",
+     "img": "c3-p12-14e068ad",
+     "h": 720
+    }
+   ],
+   "words": [
+    "unexpected",
+    "appreciate",
+    "identification",
+    "delivery",
+    "hesitate",
+    "confidence",
+    "familiar",
+    "attach",
+    "reminder",
+    "arrival",
+    "schedule",
+    "adjust"
+   ],
+   "quiz": [
+    {
+     "q": "Who greets Buddy?",
+     "options": [
+      "Nora",
+      "Maya",
+      "Iris"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Maya\"."
+    },
+    {
+     "q": "When is Nora expected?",
+     "options": [
+      "Tomorrow afternoon",
+      "Next week",
+      "Last night"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"Nora's arrival is planned for tomorrow afternoon.\""
+    },
+    {
+     "q": "What helps Buddy feel comfortable?",
+     "options": [
+      "A loud horn",
+      "A strange gate",
+      "A familiar voice"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"A familiar voice can help him feel comfortable.\""
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "What color is the new lead?"
+   },
+   "say": {
+    "q": "Thank a neighbor for helping you.",
+    "a": [
+     "I appreciate everything you did to help us.",
+     "Thank you for helping us find Buddy."
+    ]
+   }
+  },
+  {
+   "title": "Someone at the Gate",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Buddy's confidence makes this walk feel completely different.",
+     "img": "c4-p01-b3fc3f94",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "We can finish before the next feeding time.",
+     "img": "c4-p02-e4f334f4",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, there's an unexpected visitor near our gate.",
+     "img": "c4-p03-f9269d14",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Could that be Nora's arrival, a day early?",
+     "img": "c4-p04-8a6c68bd",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Buddy knows that familiar face immediately.",
+     "img": "c4-p05-212f2933",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "I managed to change my schedule and return early.",
+     "img": "c4-p06-cc03c548",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Your unexpected arrival is the best surprise today.",
+     "img": "c4-p07-95327089",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "I appreciate the care you have given him.",
+     "img": "c4-p08-1fad31e9",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "He may hesitate for a moment; let's give him space.",
+     "img": "c4-p09-87e0e7f4",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "His identification tag is back where it belongs.",
+     "img": "c4-p10-a0cf7370",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Your arrival deserves a proper welcome inside the garden.",
+     "img": "c4-p11-11f530a5",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "First, may I say hello to my little friend?",
+     "img": "c4-p12-93b8f0e5",
+     "h": 720
+    }
+   ],
+   "words": [
+    "confidence",
+    "unexpected",
+    "arrival",
+    "familiar",
+    "schedule",
+    "appreciate",
+    "hesitate",
+    "identification"
+   ],
+   "quiz": [
+    {
+     "q": "Who arrives early?",
+     "options": [
+      "Victor",
+      "Leo",
+      "Nora"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Could that be Nora's arrival, a day early?\""
+    },
+    {
+     "q": "Why do they give Buddy space?",
+     "options": [
+      "To let him approach calmly",
+      "To hide the tag",
+      "To leave him alone outside"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"To let him approach calmly\"."
+    },
+    {
+     "q": "What does Nora carry?",
+     "options": [
+      "A bicycle",
+      "A small suitcase",
+      "A watering can"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A small suitcase\"."
+    }
+   ],
+   "clue": {
+    "at": 3,
+    "q": "What is beside Nora at the gate?"
+   },
+   "say": {
+    "q": "Welcome someone who has arrived early.",
+    "a": [
+     "Your arrival is a wonderful surprise.",
+     "I'm so glad you could return early."
+    ]
+   }
+  }
+ ]
+}

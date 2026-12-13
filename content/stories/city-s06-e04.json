@@ -1,0 +1,561 @@
+{
+ "id": "city-s06-e04",
+ "kind": "comic",
+ "series": "city-s06",
+ "no": 4,
+ "level": "A1",
+ "title": "A Little Help",
+ "summary": "A wall, an old picture and a shelter give Emma and James clues on the road to find Buddy.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S06 - The Neighbour’s Dog"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 6 cover art",
+  "img": "cover-d7127b31",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Victor": "carlos",
+  "Maya": "ama"
+ },
+ "chapters": [
+  {
+   "title": "Not Buddy",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Can you see behind that wall?",
+     "img": "c1-p01-a2413056",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "That dog has a purple collar.",
+     "img": "c1-p02-105b898a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Oh, that is not Buddy.",
+     "img": "c1-p03-b7aca9d4",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Can I help you again?",
+     "img": "c1-p04-baaecd83",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Please show us the shop.",
+     "img": "c1-p05-2849e09e",
+     "h": 720
+    },
+    {
+     "who": "Victor",
+     "text": "Go left at this wall.",
+     "img": "c1-p06-ad3a3f69",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The shop is on our left.",
+     "img": "c1-p07-931a9b33",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's ask someone inside.",
+     "img": "c1-p08-79a5765d",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Hello! Do you need help?",
+     "img": "c1-p09-b893ee31",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can you help us find Buddy?",
+     "img": "c1-p10-542efe1c",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Please show me his picture.",
+     "img": "c1-p11-e0fa74f7",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can you see this blue bell?",
+     "img": "c1-p12-94439a36",
+     "h": 720
+    }
+   ],
+   "words": [
+    "wall",
+    "help",
+    "show",
+    "left",
+    "ask",
+    "picture",
+    "bell"
+   ],
+   "quiz": [
+    {
+     "q": "What color is the second collar?",
+     "options": [
+      "Purple",
+      "Teal",
+      "Red"
+     ],
+     "answer": 0,
+     "explain": "James says, \"That dog has a purple collar.\""
+    },
+    {
+     "q": "Who is in the shop?",
+     "options": [
+      "Nora",
+      "Maya",
+      "Leo"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Maya\"."
+    },
+    {
+     "q": "What is in the picture?",
+     "options": [
+      "A bus",
+      "A cup",
+      "A blue bell"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Can you see this blue bell?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What color is the bell in the picture?"
+   },
+   "say": {
+    "q": "Ask for help.",
+    "a": [
+     "Can you help us find Buddy?",
+     "Can you help us?"
+    ]
+   }
+  },
+  {
+   "title": "The Old Picture",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "That is an old picture.",
+     "img": "c2-p01-7d3c1ba6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can you show me the bell?",
+     "img": "c2-p02-56734c60",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Look at the old stone wall.",
+     "img": "c2-p03-8ec3cb12",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is that a road behind it?",
+     "img": "c2-p04-be8360c5",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, the road goes right.",
+     "img": "c2-p05-8a7ec551",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can we bring this picture?",
+     "img": "c2-p06-52e858f8",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Bring a photo on your phone.",
+     "img": "c2-p07-55bcee94",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "My phone is in my bag.",
+     "img": "c2-p08-2d8be174",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is that your lunch bag?",
+     "img": "c2-p09-d0237ffb",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "No, my bag is here.",
+     "img": "c2-p10-dc6c9361",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Ask me if you need anything.",
+     "img": "c2-p11-c6fb0aab",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Look, there is Nora!",
+     "img": "c2-p12-90769a26",
+     "h": 720
+    }
+   ],
+   "words": [
+    "picture",
+    "old",
+    "show",
+    "wall",
+    "road",
+    "right",
+    "bring",
+    "bag",
+    "ask",
+    "bell"
+   ],
+   "quiz": [
+    {
+     "q": "What does Maya show?",
+     "options": [
+      "A ticket",
+      "An old picture",
+      "A bowl"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"That is an old picture.\""
+    },
+    {
+     "q": "Where is Emma’s phone?",
+     "options": [
+      "On a chair",
+      "In a lunch bag",
+      "In her teal bag"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"In her teal bag\"."
+    },
+    {
+     "q": "Who is in the picture?",
+     "options": [
+      "Nora",
+      "Leo",
+      "Max"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Nora\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Who is beside the bell in the picture?"
+   },
+   "say": {
+    "q": "Ask to see a picture.",
+    "a": [
+     "Can you show me the picture?",
+     "Can I see the picture?"
+    ]
+   }
+  },
+  {
+   "title": "Which Road?",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Nora knows this old garden.",
+     "img": "c3-p01-cb88e0f1",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Ask Nora about the garden.",
+     "img": "c3-p02-8d2b1dde",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can ask her later.",
+     "img": "c3-p03-1e6dacd8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Which road is it?",
+     "img": "c3-p04-4763e16f",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Take the road on the right.",
+     "img": "c3-p05-748e415f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Then turn left here?",
+     "img": "c3-p06-76240513",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, left by the park.",
+     "img": "c3-p07-92db0932",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you show us outside?",
+     "img": "c3-p08-b0822d0e",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Of course, I can help.",
+     "img": "c3-p09-8a63b7f6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Oh, I can feel rain.",
+     "img": "c3-p10-fe28a0ee",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Bring this umbrella for the rain.",
+     "img": "c3-p11-688f028e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Thank you for your help.",
+     "img": "c3-p12-0705fd38",
+     "h": 720
+    }
+   ],
+   "words": [
+    "old",
+    "ask",
+    "road",
+    "right",
+    "left",
+    "show",
+    "help",
+    "rain",
+    "bring"
+   ],
+   "quiz": [
+    {
+     "q": "Which road do they take?",
+     "options": [
+      "The left road",
+      "The middle road",
+      "The right road"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"Take the road on the right.\""
+    },
+    {
+     "q": "What starts outside?",
+     "options": [
+      "Rain",
+      "Snow",
+      "Sunshine"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Rain\"."
+    },
+    {
+     "q": "What does Maya lend them?",
+     "options": [
+      "A coat",
+      "An umbrella",
+      "A ball"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"An umbrella\"."
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What does Maya offer?"
+   },
+   "say": {
+    "q": "Ask for directions.",
+    "a": [
+     "Which road is it?",
+     "Which road do we take?"
+    ]
+   }
+  },
+  {
+   "title": "Under the Shelter",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The rain is getting heavy.",
+     "img": "c4-p01-8fd5e61b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Keep your bag under this.",
+     "img": "c4-p02-fadece58",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can you see the old wall?",
+     "img": "c4-p03-e1c26e68",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "The road is on the right.",
+     "img": "c4-p04-90a9bac5",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Let's go right, then left.",
+     "img": "c4-p05-187aa934",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Did you bring Buddy's lead?",
+     "img": "c4-p06-8a359faf",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, it is in my bag.",
+     "img": "c4-p07-d848c07c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We need shelter from the rain.",
+     "img": "c4-p08-6eefa65a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Look at the picture again.",
+     "img": "c4-p09-adb51b07",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That wall looks the same!",
+     "img": "c4-p10-f524babe",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can you see that blue bell?",
+     "img": "c4-p11-87355f96",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Wait, something is under the shelter.",
+     "img": "c4-p12-9d369dbb",
+     "h": 720
+    }
+   ],
+   "words": [
+    "rain",
+    "bag",
+    "wall",
+    "old",
+    "right",
+    "road",
+    "left",
+    "bring",
+    "picture",
+    "shelter",
+    "bell"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the lead?",
+     "options": [
+      "On a bench",
+      "In Emma’s bag",
+      "At home"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"In Emma’s bag\"."
+    },
+    {
+     "q": "What color is the bell?",
+     "options": [
+      "Red",
+      "Yellow",
+      "Blue"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Can you see that blue bell?\""
+    },
+    {
+     "q": "What is under the shelter?",
+     "options": [
+      "Teal fabric",
+      "A sandwich",
+      "A phone"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Teal fabric\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What color is the fabric?"
+   },
+   "say": {
+    "q": "Ask about the bell.",
+    "a": [
+     "Can you see that blue bell?",
+     "Can you see the bell?"
+    ]
+   }
+  }
+ ]
+}
