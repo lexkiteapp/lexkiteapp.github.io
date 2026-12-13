@@ -115,7 +115,7 @@ Tra json: `node -e "const g=require('./docs/codemap.json');console.log(g.nodes['
 
 ## Workflows (287) theo trigger – tên + mô tả đủ: json `workflows`
 Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.workflows.filter(w=>/regex/.test(w.file)).map(w=>w.file+' ['+w.triggers+'] '+w.desc).join('\n'))"`
-[cron,manual] 63 · [push:main,pr,manual] 58 · [manual] 57 · [push:main,manual] 23 · [push:main,cron,manual] 21 · [pr,manual] 14 · [push,manual] 12 · [pr,cron,manual] 9 · [push:main,pr,cron,manual] 6 · [cron,manual,after-wf] 4 · [pr] 3 · [call] 2 · [manual,call] 2 · [push] 2 · [?] 1 · [after-wf] 1 · [manual,after-wf] 1 · [manual,after-wf,call] 1 · [pr,call] 1 · [pr,cron,manual,after-wf] 1 · [push,cron,manual] 1 · [push:main,cron,manual,after-wf] 1 · [push:main,pr] 1 · [push:main,pr,manual,after-wf,call] 1 · [push:main,pr,manual,call] 1
+[cron,manual] 63 · [manual] 57 · [push:main,pr,manual] 57 · [push:main,manual] 23 · [push:main,cron,manual] 21 · [pr,manual] 14 · [push,manual] 12 · [pr,cron,manual] 9 · [push:main,pr,cron,manual] 7 · [cron,manual,after-wf] 4 · [pr] 3 · [call] 2 · [manual,call] 2 · [push] 2 · [?] 1 · [after-wf] 1 · [manual,after-wf] 1 · [manual,after-wf,call] 1 · [pr,call] 1 · [pr,cron,manual,after-wf] 1 · [push,cron,manual] 1 · [push:main,cron,manual,after-wf] 1 · [push:main,pr] 1 · [push:main,pr,manual,after-wf,call] 1 · [push:main,pr,manual,call] 1
 
 ## Test (753) → vùng phủ – tên + file đích đủ: json `tests`
 Tra: `node -e "const g=require('./docs/codemap.json');console.log(g.tests.filter(t=>/regex|vùng/.test(t.test+t.area)).map(t=>t.file+' → '+t.targets).join('\n'))"`
