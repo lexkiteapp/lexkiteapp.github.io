@@ -3481,34 +3481,169 @@
  },
  "even-if-eun-deul": {
   "t": "-(으)ㄴ들 – mesmo que; de que adianta",
-  "x": "Junte ㄴ들 a radicais terminados em vogal e 은들 depois de consoante; radicais em ㄹ perdem o ㄹ (알다 → 안들); substantivos usam 인들. A primeira oração concede e a segunda costuma ser negativa ou uma pergunta retórica: \"후회한들 소용없어요.\" (Mesmo que você se arrependa, não adianta.) \"지금 가 본들 이미 문을 닫았을 거예요.\" (Mesmo que eu vá agora, já estará fechado.) Costuma vir com 아무리 e com 소용없다, 무슨 소용이에요 ou 어쩌겠어요. Soa literário; na fala usa-se 어도 / 아도 para 'mesmo que'."
+  "x": "Junte ㄴ들 a um radical terminado em vogal e 은들 depois de consoante; os radicais em ㄹ perdem o ㄹ (알다 → 안들); os substantivos usam 인들. A primeira oração é uma concessão e a segunda costuma ser uma resposta negativa ou retórica: \"후회한들 소용없어요.\" (Mesmo que você se arrependa, não adianta nada.) \"지금 가 본들 이미 문을 닫았을 거예요.\" (Mesmo que eu vá agora, já estará fechado.) Aparece muitas vezes com 아무리 e com 소용없다, 무슨 소용이에요 ou 어쩌겠어요. Tem tom literário; na fala, a forma simples de dizer 'mesmo que' é 어도 / 아도.",
+  "mw": [
+   "A terminação usa o modificador ㄴ, não 는: 후회한들.",
+   "Um radical em ㄹ perde o ㄹ antes de ㄴ들: aqui 사다 fica 산들, e não 사는들."
+  ],
+  "ow": {
+   "하는들": "하는들 usa o modificador de presente 는; esta concessão exige o modificador ㄴ, como em 한들.",
+   "보는들": "보는들 usa o modificador de presente 는; esta concessão exige o modificador ㄴ, como em 한들.",
+   "사는들": "사는들 usa o modificador de presente 는; esta concessão exige o modificador ㄴ, como em 한들.",
+   "할들": "할들 usa o modificador de futuro ㄹ; esta concessão exige o modificador ㄴ, como em 한들.",
+   "볼들": "볼들 usa o modificador de futuro ㄹ; esta concessão exige o modificador ㄴ, como em 한들.",
+   "살들": "살들 usa o modificador de futuro ㄹ; esta concessão exige o modificador ㄴ, como em 한들.",
+   "보든들": "보든들 não é uma forma real; esta concessão exige o modificador ㄴ + 들, como em 한들.",
+   "사든들": "사든들 não é uma forma real; esta concessão exige o modificador ㄴ + 들, como em 한들.",
+   "하면서": "하면서 significa 'enquanto faz'; a concessão exige ㄴ들 (후회한들).",
+   "이은들": "이은들 junta 은 a um substantivo terminado em vogal; o substantivo usa 인들 (부자인들).",
+   "이는들": "이는들 não é uma forma real; o substantivo usa 인들 (부자인들).",
+   "이라서": "이라서 significa 'porque é'; a concessão exige 인들 (부자인들)."
+  }
  },
  "unable-da-motae": {
   "t": "-다(가) 못해 – não aguentar mais; a ponto de",
-  "x": "Junte 다 못해 (ou 다가 못해) ao radical de verbo ou adjetivo. A ação ou o estado se prolongou até o falante não suportar mais, e veio algo mais forte; com adjetivos significa 'não só … como até …': \"참다 못해 화를 냈어요.\" (Sem conseguir me conter mais, perdi a paciência.) \"그의 태도는 불친절하다 못해 무례하기까지 했어요.\" (A atitude dele não era só pouco simpática, era até grosseira.) Não coloque o passado 았 antes de 다. A segunda oração é uma ação ou estado mais forte. 지 못해 ('não conseguir …') é outro padrão."
+  "x": "Junte 다 못해 (ou 다가 못해) ao radical de um verbo ou adjetivo. A ação ou o estado durou até o falante não aguentar mais, e então veio algo mais forte; com adjetivos significa 'não só … como até …': \"참다 못해 화를 냈어요.\" (Sem conseguir me conter mais, perdi a paciência.) \"그의 태도는 불친절하다 못해 무례하기까지 했어요.\" (A atitude dele era não só pouco amável, mas até rude.) Não coloque o passado 았 antes de 다. A segunda oração traz uma ação ou um estado mais forte. 지 못해 ('não conseguir …') é outro padrão.",
+  "mw": [
+   "Nenhuma marca de passado vem antes de 다 못해: 참다 못해, e não 참았다 못해.",
+   "A ligação é 다, não 고: 기다리다 못해."
+  ],
+  "ow": {
+   "아": "아 não pode substituir 다 neste padrão; o radical precisa de 다 못해.",
+   "고": "고 não pode substituir 다 neste padrão; o radical precisa de 다 못해.",
+   "면": "면 não pode substituir 다 neste padrão; o radical precisa de 다 못해.",
+   "게": "게 não pode substituir 다 neste padrão; o radical precisa de 다 못해.",
+   "았다 못해": "았다 못해 acrescenta um tempo ou terminação antes de 다; o radical recebe 다 diretamente: 다 못해.",
+   "는다 못해": "는다 못해 acrescenta um tempo ou terminação antes de 다; o radical recebe 다 diretamente: 다 못해.",
+   "아서 못해": "아서 못해 dá uma razão e não significa 'não aguentar mais'; o padrão exige 다 못해.",
+   "어서 못해": "어서 못해 dá uma razão e não significa 'não aguentar mais'; o padrão exige 다 못해.",
+   "아서": "아서 dá uma razão e não significa 'não aguentar mais'; o padrão exige 다 못해.",
+   "으면 못해": "으면 못해 não é um padrão real; o radical precisa de 다 못해.",
+   "고 못해": "고 못해 não é um padrão real; o radical precisa de 다 못해.",
+   "다가 못해": "다가 못해 é uma variante aceitável, porém mais longa; a frase pede a forma curta 다 못해."
+  }
  },
  "keep-doing-noramyeon": {
   "t": "-노라면 – se se continua …; ao longo de",
-  "x": "Junte 노라면 ao radical de um verbo (não com 이다 e sem tempo). Diz que, se a ação continuar, virá um resultado ou uma constatação, em tom literário: \"이 길을 걷노라면 어린 시절이 떠올라요.\" (Andando por esta rua, lembro-me da infância.) \"살아가노라면 좋은 날도 오겠지요.\" (Se continuarmos vivendo, dias bons também virão.) A oração principal costuma ser um sentimento, uma percepção ou uma esperança. O sujeito é o falante ou as pessoas em geral. Na fala usa-se 다 보면."
+  "x": "Junte 노라면 ao radical de um verbo (não de 이다, e sem tempo verbal). Indica que, se a ação continuar, virá um resultado ou uma descoberta, em tom literário: \"이 길을 걷노라면 어린 시절이 떠올라요.\" (Caminhando por esta rua, lembro-me da infância.) \"살아가노라면 좋은 날도 오겠지요.\" (Se continuarmos vivendo, dias bons também virão.) A oração principal costuma ser um sentimento, uma reflexão ou uma expectativa esperançosa. O sujeito é o falante ou as pessoas em geral. Na fala usa-se 다 보면.",
+  "mw": [
+   "A terminação é 노라면; 느라면 é um erro de grafia (느라 é outro padrão).",
+   "면 deve vir logo depois de 노라: 살아가노라면, e não 살아가노라서."
+  ],
+  "ow": {
+   "노라서": "노라서 dá uma razão; o padrão 'se continuar a fazer …' exige 노라면.",
+   "노라서는": "노라서는 dá uma razão; o padrão 'se continuar a fazer …' exige 노라면.",
+   "느라면": "느라면 não é uma forma real; o padrão é 노라면.",
+   "노라야": "노라야 não é uma forma real; o padrão é 노라면.",
+   "노라는": "노라는 não é uma forma real; o padrão é 노라면.",
+   "노라다": "노라다 não é uma forma real; o padrão é 노라면.",
+   "노랍니다": "노랍니다 não é uma forma real; o padrão é 노라면.",
+   "라면": "라면 significa 'se for' depois de um substantivo; depois de um radical verbal o padrão exige 노라면.",
+   "자마자": "자마자 significa 'assim que'; o padrão 'se continuar a fazer …' exige 노라면.",
+   "느라고": "느라고 significa 'por estar ocupado fazendo'; o padrão exige 노라면.",
+   "려다가": "려다가 significa 'ia fazer, mas'; o padrão exige 노라면.",
+   "도록": "도록 significa 'para que' ou 'até'; o padrão exige 노라면.",
+   "려거든": "려거든 significa 'se você pretende'; o padrão exige 노라면.",
+   "려면": "려면 significa 'se você pretende'; o padrão exige 노라면."
+  }
  },
  "lest-eul-sera": {
   "t": "-(으)ㄹ세라 – com medo de que; para que não",
-  "x": "Use 을세라 depois de consoante final e ㄹ세라 depois de vogal. O falante teme que algo indesejado aconteça, então a oração principal descreve uma ação cuidadosa para evitá-lo: \"아기가 깰세라 살금살금 걸었어요.\" (Andei na ponta dos pés para o bebê não acordar.) \"넘어질세라 아이의 손을 꼭 잡았어요.\" (Segurei firme a mão da criança para ela não cair.) É literário. A primeira oração fica na forma simples (sem passado) e a principal é uma ação real, não uma ordem nem uma sugestão. Na fala usa-se (으)ㄹ까 봐."
+  "x": "Junte 을세라 depois de consoante final e ㄹ세라 depois de vogal. O falante teme que algo indesejado aconteça, por isso a oração principal descreve uma ação cuidadosa para evitá-lo: \"아기가 깰세라 살금살금 걸었어요.\" (Andei na ponta dos pés para o bebê não acordar.) \"넘어질세라 아이의 손을 꼭 잡았어요.\" (Segurei firme a mão da criança para que ela não caísse.) É literário. A primeira oração fica na forma simples do radical (sem passado), e a oração principal é uma ação real, não uma ordem nem uma sugestão. Na fala use (으)ㄹ까 봐.",
+  "mw": [
+   "O padrão não tem 까 nem marca de passado: 깰세라, e não 깰까세라.",
+   "Use o modificador de futuro ㄹ, não o passado: 넘어질세라, e não 넘어졌세라."
+  ],
+  "ow": {
+   "세라고": "세라고 acrescenta uma terminação a mais; o padrão termina em 세라, ligado a um radical com o modificador ㄹ.",
+   "세라서": "세라서 acrescenta uma terminação a mais; o padrão termina em 세라, ligado a um radical com o modificador ㄹ.",
+   "을세라": "을세라 usa-se depois de radical com consoante final; este radical termina em vogal (ou ㄹ), por isso recebe ㄹ세라.",
+   "지세라": "지세라 não é uma forma real; o radical precisa do modificador ㄹ antes de 세라: 질세라.",
+   "질까세라": "질까세라 acrescenta 까 por engano; o padrão é 질세라.",
+   "졌세라": "졌세라 coloca uma marca de passado antes de 세라; o radical fica sem tempo verbal: 질세라.",
+   "ㄹ세라": "ㄹ세라 usa-se depois de vogal; este radical termina em consoante, por isso recebe 을세라.",
+   "을까세라": "을까세라 acrescenta 까 por engano; o padrão é 을세라.",
+   "었세라": "었세라 coloca uma marca de passado antes de 세라; o radical fica sem tempo verbal: 을세라.",
+   "걸리세라": "걸리세라 não tem o modificador ㄹ; o padrão é 걸릴세라.",
+   "걸렸세라": "걸렸세라 coloca uma marca de passado antes de 세라; o radical fica sem tempo verbal: 걸릴세라.",
+   "걸릴까세라": "걸릴까세라 acrescenta 까 por engano; o padrão é 걸릴세라.",
+   "았세라": "았세라 coloca uma marca de passado antes de 세라; o radical fica sem tempo verbal: 을세라."
+  }
  },
  "as-i-see-geondae": {
   "t": "-건대 – a meu ver; a julgar por",
-  "x": "Junte 건대 a verbos de pensar, ver, ouvir ou desejar (보다, 생각하다, 짐작하다, 바라다). O falante abre com seu ponto de vista e depois dá um julgamento ou desejo, em linguagem formal, falada ou escrita: \"제가 보건대 이 계획은 무리가 있습니다.\" (A meu ver, este plano é pouco realista.) \"바라건대 올해에는 모든 가정에 평화가 깃들기를.\" (Espero que este ano a paz chegue a todos os lares.) Não é um conector geral. Escreve-se 건대, e não com o erro comum 건데. Fórmulas típicas: 생각하건대, 보건대, 듣건대, 바라건대."
+  "x": "Junte 건대 a um verbo de pensar, ver, ouvir ou esperar (보다, 생각하다, 짐작하다, 바라다). O falante abre com o seu ponto de vista e depois dá um juízo ou um desejo, na fala formal e na escrita: \"제가 보건대 이 계획은 무리가 있습니다.\" (Na minha opinião, este plano é irrealista.) \"바라건대 올해에는 모든 가정에 평화가 깃들기를.\" (Espero que, neste ano, a paz habite todas as famílias.) Não é um conectivo geral. Escreva 건대, e não o erro comum 건데. Expressões fixas típicas: 생각하건대, 보건대, 듣건대, 바라건대.",
+  "mw": [
+   "Escreva 건대, e não 건데: 보건대.",
+   "거든 significa 'se (for verdade)'; o que abre o ponto de vista do falante é 건대."
+  ],
+  "ow": {
+   "건데": "건데 é um erro de grafia comum; a forma escrita do padrão é 건대.",
+   "거든": "거든 significa 'se' ou dá uma razão na fala; o que abre o ponto de vista é 건대.",
+   "니까만": "니까만 não é um padrão real; o que abre o ponto de vista é 건대.",
+   "기대": "기대 significa 'expectativa'; o que abre o ponto de vista, ligado a um verbo, é 건대.",
+   "거대": "거대 significa 'enorme'; o que abre o ponto de vista, ligado a um verbo, é 건대.",
+   "건대는": "건대는 acrescenta uma partícula de tópico; o que abre o ponto de vista é simplesmente 건대.",
+   "도록": "도록 significa 'para que' ou 'até'; o que abre o ponto de vista é 건대."
+  }
  },
  "only-eul-ttareumida": {
   "t": "-(으)ㄹ 따름이다 – só posso; apenas",
-  "x": "Junte (으)ㄹ 따름이다 a um verbo ou adjetivo, ou 일 따름이다 a um substantivo. O falante não tem nada além deste sentimento ou ação; é formal e costuma vir com 그저: \"도와주셔서 그저 감사할 따름입니다.\" (Só posso agradecer pela sua ajuda.) \"이렇게 큰 상을 받다니 그저 영광일 따름입니다.\" (Receber um prêmio tão grande é simplesmente uma honra.) Tem o mesmo sentido de -(으)ㄹ 뿐이다, mas é mais formal e comum em discursos e agradecimentos. Não use para fatos simples como 'só há um'."
+  "x": "Junte (으)ㄹ 따름이다 a um verbo ou adjetivo, ou 일 따름이다 a um substantivo. O falante não tem mais nada a dizer ou a fazer além deste sentimento ou ação; é formal e costuma vir com 그저: \"도와주셔서 그저 감사할 따름입니다.\" (Só posso agradecer pela sua ajuda.) \"이렇게 큰 상을 받다니 그저 영광일 따름입니다.\" (Receber um prêmio tão grande é realmente uma honra.) Tem o mesmo sentido de -(으)ㄹ 뿐이다, mas soa mais formal, e é comum em discursos e agradecimentos. Não o use para fatos simples como 'só há um'.",
+  "mw": [
+   "O modificador antes de 따름 é o ㄹ de futuro, não 는: 감사할 따름입니다.",
+   "Um substantivo usa 일 (a forma ㄹ de 이다), não 인: 영광일 따름입니다."
+  ],
+  "ow": {
+   "하는": "하는 é o modificador ou nominalizador errado; antes de 따름 o radical precisa do modificador ㄹ, como em 할.",
+   "했던": "했던 é o modificador ou nominalizador errado; antes de 따름 o radical precisa do modificador ㄹ, como em 할.",
+   "하기": "하기 é o modificador ou nominalizador errado; antes de 따름 o radical precisa do modificador ㄹ, como em 할.",
+   "인": "인 não é a forma certa de 이다 antes de 따름; o substantivo precisa de 일.",
+   "이다": "이다 não é a forma certa de 이다 antes de 따름; o substantivo precisa de 일.",
+   "임": "임 não é a forma certa de 이다 antes de 따름; o substantivo precisa de 일.",
+   "때문": "때문 significa 'por causa de'; o padrão 'nada além de' exige 따름.",
+   "수록": "수록 significa 'quanto mais … mais'; o padrão 'nada além de' exige 따름.",
+   "적": "적 significa 'vez' ou 'experiência'; o padrão 'nada além de' exige 따름."
+  }
  },
  "to-the-point-eul-jigyeong": {
   "t": "-(으)ㄹ 지경이다 – a ponto de; ao ponto de",
-  "x": "Junte (으)ㄹ 지경이다 a um verbo ou adjetivo. Descreve um estado tão extremo que algo drástico está prestes a acontecer, normalmente com uma oração de causa: \"일이 너무 많아서 쓰러질 지경이에요.\" (Tenho tanto trabalho que estou prestes a desabar.) \"배가 너무 고파서 죽을 지경이에요.\" (Estou com tanta fome que vou morrer.) O passado 지경이었다 descreve como estavam as coisas. Costuma descrever uma situação negativa ou difícil, e 지경 é um substantivo, por isso vem depois do modificador 을/ㄹ. Uma alternativa suave é 정도."
+  "x": "Junte (으)ㄹ 지경이다 a um verbo ou adjetivo. Descreve um estado tão extremo que algo drástico está prestes a acontecer, geralmente com uma oração de causa: \"일이 너무 많아서 쓰러질 지경이에요.\" (Tenho tanto trabalho que estou prestes a desabar.) \"배가 너무 고파서 죽을 지경이에요.\" (Estou com tanta fome que quase morro.) O passado 지경이었다 descreve como as coisas estavam. Geralmente descreve uma situação negativa ou difícil, e 지경 é um substantivo, por isso vem depois do modificador 을/ㄹ. Uma alternativa mais branda é 정도.",
+  "mw": [
+   "겨를 significa 'folga, tempo livre'; o substantivo do estado extremo é 지경.",
+   "Depois de consoante o modificador é 을: 죽을 지경이에요."
+  ],
+  "ow": {
+   "겨를": "겨를 significa 'folga' (-(으)ㄹ 겨를이 없다); o substantivo do estado extremo é 지경.",
+   "수": "수 pertence a -(으)ㄹ 수 있다 (poder); o substantivo do estado extremo é 지경.",
+   "리": "리 pertence a -(으)ㄹ 리가 없다 (de jeito nenhum); o substantivo do estado extremo é 지경.",
+   "ㄹ": "ㄹ é o modificador de radical terminado em vogal; este radical 죽 termina em consoante, por isso recebe 을.",
+   "기": "기 é um nominalizador e não combina com 지경; o modificador é ㄹ / 을.",
+   "으면": "으면 significa 'se'; antes de 지경 o radical precisa do modificador ㄹ / 을.",
+   "듯": "듯 significa 'como se'; o substantivo do estado extremo é 지경.",
+   "채": "채 significa 'no mesmo estado'; o substantivo do estado extremo é 지경.",
+   "적": "적 significa 'vez' ou 'experiência'; o substantivo do estado extremo é 지경."
+  }
  },
  "good-thing-gie-mangjeongiji": {
   "t": "-기에 망정이지 – ainda bem que …; se não fosse",
-  "x": "Junte 기에 망정이지 a um radical no passado ou presente (았기에 망정이지 é o mais comum). A primeira parte cita um fato afortunado; a segunda diz o que teria acontecido sem ele: \"우산을 가져왔기에 망정이지 비를 다 맞을 뻔했어요.\" (Ainda bem que trouxe guarda-chuva; teria me molhado todo.) \"일찍 출발했기에 망정이지 비행기를 놓칠 뻔했어요.\" (Ainda bem que saímos cedo; quase perdemos o voo.) A segunda oração costuma ser 뻔했다 ou uma frase de 'se não'. 었으니 망정이지 é uma variante falada. Expressa alívio, não censura."
+  "x": "Junte 기에 망정이지 a um radical de passado ou presente (았기에 망정이지 é o mais comum). A primeira parte indica um fato afortunado; a segunda diz o que teria acontecido sem ele: \"우산을 가져왔기에 망정이지 비를 다 맞을 뻔했어요.\" (Ainda bem que trouxe o guarda-chuva; senão teria me molhado todo.) \"일찍 출발했기에 망정이지 비행기를 놓칠 뻔했어요.\" (Ainda bem que saímos cedo; quase perdemos o voo.) A segunda oração costuma ser 뻔했다 ou uma frase com 'se não'. 었으니 망정이지 é uma variante falada. Expressa alívio, não censura.",
+  "mw": [
+   "A expressão fixa termina em 망정이지, não 망정은: 가져왔기에 망정이지.",
+   "뻔했다 é sempre passado: 놓칠 뻔했어요, e não 뻔해요."
+  ],
+  "ow": {
+   "망정이라": "망정이라 não é a terminação fixa desta expressão; deve ser 망정이지.",
+   "망정은": "망정은 não é a terminação fixa desta expressão; deve ser 망정이지.",
+   "망정으로": "망정으로 não é a terminação fixa desta expressão; deve ser 망정이지.",
+   "뻔해요": "뻔해요 não é a forma certa; esta oração de 'quase aconteceu' fica no passado: 뻔했어요.",
+   "뻔하세요": "뻔하세요 não é a forma certa; esta oração de 'quase aconteceu' fica no passado: 뻔했어요.",
+   "뻔했다요": "뻔했다요 não é a forma certa; esta oração de 'quase aconteceu' fica no passado: 뻔했어요.",
+   "뻔하겠어요": "뻔하겠어요 não é a forma certa; esta oração de 'quase aconteceu' fica no passado: 뻔했어요.",
+   "길에": "길에 significa 'a caminho de'; a oração do fato afortunado exige 기에.",
+   "기도": "기도 significa 'também fazer' ou 'até'; a oração do fato afortunado exige 기에.",
+   "더니": "더니 recorda uma mudança observada; a oração do fato afortunado exige 기에.",
+   "기만": "기만 significa 'só fazer'; a oração do fato afortunado exige 기에."
+  }
  }
 }
