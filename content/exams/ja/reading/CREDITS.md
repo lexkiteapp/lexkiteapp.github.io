@@ -4,6 +4,15 @@
 
 | Đoạn | Cấp | Tác phẩm / bài | Nguồn, giấy phép | URL | Ngày lấy | Sửa đổi |
 |---|---|---|---|---|---|---|
+| n1-a10 | N1 | 蓄音機 | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card2446.html | 2026-12-13 | trích nguyên văn đoạn 36–36 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
+| n1-a2 | N1 | 俳句の精神 | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card2513.html | 2026-12-13 | trích nguyên văn đoạn 24–26 của bản Aozora (3 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
+| n1-a3 | N1 | 丸善と三越 | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card2437.html | 2026-12-13 | trích nguyên văn đoạn 32–32 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
+| n1-a4 | N1 | ねずみと猫 | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card2335.html | 2026-12-13 | trích nguyên văn đoạn 44–44 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
+| n1-a5 | N1 | 片信 | 有島武郎 (mất 1923), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000025/card208.html | 2026-12-13 | trích nguyên văn đoạn 4–5 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
+| n1-a6 | N1 | 備忘録 | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card2455.html | 2026-12-13 | trích nguyên văn đoạn 59–61 của bản Aozora (3 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
+| n1-a7 | N1 | 三斜晶系 | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card2501.html | 2026-12-13 | trích nguyên văn đoạn 27–31 của bản Aozora (5 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
+| n1-a8 | N1 | レーリー卿（Lord Rayleigh） | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card43083.html | 2026-12-13 | trích nguyên văn đoạn 33–34 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
+| n1-a9 | N1 | 明暗 | 夏目漱石 (mất 1916), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000148/card782.html | 2026-12-13 | trích nguyên văn đoạn 3191–3192 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
 | n1-anai | N1 | 案内者 | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card2444.html | 2026-12-13 | trích nguyên văn đoạn 1–1 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
 | n1-bakuhatsu | N1 | 小爆発二件 | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card2507.html | 2026-12-13 | trích nguyên văn đoạn 11–12 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
 | n1-gakki | N1 | 日本楽器の名称 | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card2456.html | 2026-12-13 | trích nguyên văn đoạn 13–15 của bản Aozora (3 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
