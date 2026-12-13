@@ -5,10 +5,10 @@
 name: Stitch quality QC
 on:
   pull_request:
-    paths: ['brand/stitch/v2q/**', 'brand/stitch/v3/**', 'scripts/test/stitch-quality-qc.mjs', 'scripts/lib/pixel-contrast.mjs', '.github/workflows/stitch-quality-qc.yml']
+    paths: ['brand/stitch/v2q/**', 'brand/stitch/v3/**', 'infra/offrepo.lock.json', 'scripts/media/offrepo.mjs', 'scripts/test/stitch-quality-qc.mjs', 'scripts/lib/pixel-contrast.mjs', '.github/workflows/stitch-quality-qc.yml']
   push:
     branches: [main, stitch-quality]   # canh cả main (trước đây 0 lượt trên main)
-    paths: ['brand/stitch/v2q/**', 'brand/stitch/v3/**', 'scripts/test/stitch-quality-qc.mjs', 'scripts/lib/pixel-contrast.mjs', '.github/workflows/stitch-quality-qc.yml']
+    paths: ['brand/stitch/v2q/**', 'brand/stitch/v3/**', 'infra/offrepo.lock.json', 'scripts/media/offrepo.mjs', 'scripts/test/stitch-quality-qc.mjs', 'scripts/lib/pixel-contrast.mjs', '.github/workflows/stitch-quality-qc.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -62,6 +62,9 @@ jobs:
       - name: Vẽ + chấm từng mẫu (sáng/tối)
         run: node scripts/test/stitch-quality-qc.mjs brand/stitch/v2q out/stitch-quality-qc
       # Kho v3 (scripts/stitch/batch.mjs): chấm MỌI màn (--all) + tràn ngang/chạm ≥44px (--strict-layout); chỉ màn PASS/PICK gác đỏ.
+      - name: Tải kho Stitch v3 từ kho ngoài (infra/offrepo.lock.json) – lỗi/lệch sha256 = đỏ
+        if: always()
+        run: node scripts/media/offrepo.mjs pull stitch-v3
       - name: Kho Stitch v3 (tương phản · tràn · chạm 44px)
         if: always()
         run: node scripts/test/stitch-quality-qc.mjs brand/stitch/v3 out/stitch-quality-qc/v3 --all --strict-layout
