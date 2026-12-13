@@ -5,6 +5,7 @@ import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath }
 import { MEAN_LANGS, TL_RULES, ltErrors, ltPrefetch } from './lib.mjs'; import { TL_GEN } from './tl-gen.mjs';
 const arg = k => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : ''; };
 const TL = arg('--tl') || 'fr', MIN = +(arg('--min') || 1), ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+if (!/^[a-z]{2}$/.test(TL)) { console.error('✗ --tl phải là mã 2 chữ cái'); process.exit(2); }
 const F = path.join(ROOT, `content/target/${TL}/stories.json`);
 if (!fs.existsSync(F)) { console.error(`✗ thiếu ${path.relative(ROOT, F)}`); process.exit(1); }
 const J = JSON.parse(fs.readFileSync(F, 'utf8')), bad = [], R = TL_RULES[TL] || {}, ids = new Set();
@@ -19,7 +20,7 @@ const trOk = (e, T, what) => { // bản dịch đủ ngôn ngữ, đúng chữ v
 const texts = [];
 for (const s of J.items || []) {
   const e = m => bad.push(`${s.id}: ${m}`);
-  if (!new RegExp(`^${TL}-[a-z0-9-]+$`).test(s.id || '') || ids.has(s.id)) e('id sai/trùng'); ids.add(s.id);
+  if (!(typeof s.id === 'string' && s.id.startsWith(TL + '-') && /^[a-z0-9-]+$/.test(s.id)) || ids.has(s.id)) e('id sai/trùng'); ids.add(s.id);
   if (s.kind !== 'story') e('kind phải là story'); if (!CEFR.includes(s.cefr)) e('cefr'); if (!s.em || !s.title) e('thiếu em/title');
   trOk(e, s.titleTr, 'titleTr'); texts.push(s.title);
   const L = s.lines || [];
