@@ -76,6 +76,7 @@ jobs:
           A=""; [ -n "$LX_TIER" ] && A="--tier $LX_TIER"; [ "$LX_RETRY" = "true" ] && A="$A --retry-fail"
           node scripts/audio-v3/todo.mjs $A --shard ${{ matrix.shard }}/${{ strategy.job-total }} --limit "$LX_LIMIT" --out .v3/todo.json
       - name: Render + cổng chất lượng
+        env: { GITHUB_TOKEN: '${{ github.token }}' }   # torch.hub (UTMOS) gọi API GitHub
         timeout-minutes: 200
         run: python3 scripts/audio-v3/render.py --todo .v3/todo.json --out .media-out/audio/l --res .media-out/.v3/res-${{ matrix.shard }}.json --minutes 170
       - uses: actions/upload-artifact@v4

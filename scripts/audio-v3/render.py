@@ -14,13 +14,15 @@ ap.add_argument('--minutes', type=float, default=150); ap.add_argument('--selfte
 MOS_MIN, WER_MAX, EDGE_MAX, GAP_MAX, WPS = 3.5, 0.10, 0.35, 0.8, (0.9, 5.0)
 from whisper_normalizer.english import EnglishTextNormalizer
 N = EnglishTextNormalizer()
-def gate(ref, heard, mos, x16, sr=16000):
-    """→ '' nếu đạt, ngược lại lý do. x16: pcm 16 kHz của file mp3 đã chuẩn hoá."""
-    r, h = N(ref).split(), N(heard).split(); d = list(range(len(h) + 1))
+def _wer(ref, hyp):
+    r, h = N(ref).split(), N(hyp).split(); d = list(range(len(h) + 1))
     for i, x in enumerate(r, 1):
         p, d[0] = d[0], i
         for j, y in enumerate(h, 1): p, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, p + (x != y))
-    w = d[-1] / max(1, len(r))
+    return d[-1] / max(1, len(r)), r, h
+def gate(ref, heard, mos, x16, orig=None, sr=16000):
+    """→ '' nếu đạt, ngược lại lý do. x16: pcm 16 kHz của file mp3 đã chuẩn hoá. WER lấy bản tốt hơn của (chữ đã đọc thành lời, chữ gốc có số/ký hiệu): Whisper viết "7:45", "$1,250" bằng chữ số."""
+    w, r, h = min((_wer(x, heard) for x in (ref, orig or ref)), key=lambda t: t[0])
     if w > WER_MAX and not (len(r) <= 3 and ''.join(r) == ''.join(h)): return f'WER {w:.2f}: "{heard[:60]}"'
     if mos < MOS_MIN: return f'MOS {mos:.2f}'
     if np.abs(x16).max() >= 0.999: return 'clip'
@@ -73,7 +75,7 @@ for it in todo:
     try:
         encode(render(it['text'], it['voice']), dst); x = pcm16(dst)
         with torch.no_grad(): mos = float(utmos(torch.from_numpy(x)[None], 16000)[0])
-        why = gate(normalize(spoken(it['text'])), hear(dst), mos, x)
+        why = gate(normalize(spoken(it['text'])), hear(dst), mos, x, orig=spoken(it['text']))
     except Exception as e: why = f'lỗi {type(e).__name__}: {str(e)[:80]}'
     if why:
         if os.path.exists(dst): os.remove(dst)

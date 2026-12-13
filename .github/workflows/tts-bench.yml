@@ -87,6 +87,7 @@ jobs:
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q 'kokoro>=0.9.4' num2words soundfile numpy 'faster-whisper==1.2.1' 'av==18.1.0' 'whisper-normalizer==0.1.12'
       - name: Render 12 câu bằng đường ống sản xuất
+        env: { GITHUB_TOKEN: '${{ github.token }}' }   # torch.hub (UTMOS) gọi API GitHub
         run: |
           mkdir -p .v3 && node -e "const S=require('./scripts/tts-bench/sentences.json').items,V={ama:'af_heart',carlos:'am_michael'};require('fs').writeFileSync('.v3/todo.json',JSON.stringify(S.map(i=>({key:i.id,voice:V[i.who],text:i.text}))))"
           python3 scripts/audio-v3/render.py --todo .v3/todo.json --out .v3/out --res .v3/res.json --minutes 40
@@ -119,6 +120,7 @@ jobs:
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           ls .tts-bench/audio
       - name: Chấm
+        env: { GITHUB_TOKEN: '${{ github.token }}' }   # torch.hub gọi API GitHub (tránh giới hạn ẩn danh)
         run: python3 scripts/tts-bench/score.py
       - uses: actions/upload-artifact@v4
         if: always()
