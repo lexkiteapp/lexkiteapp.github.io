@@ -31,7 +31,7 @@ export function checkImg(img, senses) {
 
 // src = {tier, lic, by?, ref?}: có src thì bắt buộc tier + lic; ảnh chụp (tier photo) bắt buộc by (ghi công) và lic Pixabay|Pexels;
 // wiki (Wikimedia Commons qua Wikidata P18) bắt buộc by + ref (trang tệp) và lic CC0|PD|CC BY[-SA] x; icon: Apache-2.0 (Noto) | CC BY-SA 4.0 (OpenMoji)
-const TIER = ['icon', 'photo', 'wiki', 'ai'], LIC = ['Apache-2.0', 'CC BY-SA 4.0', 'Pixabay', 'Pexels', 'own'], WLIC = /^(CC0|PD|CC BY(-SA)?( \d(\.\d)?)?)$/;
+const TIER = ['icon', 'photo', 'wiki', 'ai', 'concept'], LIC = ['Apache-2.0', 'CC BY-SA 4.0', 'Pixabay', 'Pexels', 'own'], WLIC = /^(CC0|PD|CC BY(-SA)?( \d(\.\d)?)?)$/;
 export function checkSrc(src, at, photo) {
   if (src === undefined) return [];
   const bad = [];

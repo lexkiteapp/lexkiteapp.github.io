@@ -265,7 +265,28 @@
    "example": "저는 언니가 있어요.",
    "example_en": "I have an older sister.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N은/는 + N이/가 + 있어요 · 없어요",
+   "mistakes": [
+    {
+     "wrong": "저는 언니를 있어요.",
+     "right": "저는 언니가 있어요."
+    },
+    {
+     "wrong": "우산이 안 있어요.",
+     "right": "우산이 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 언니가 있어요.",
+     "en": "I have an older sister."
+    },
+    {
+     "s": "우산이 없어요.",
+     "en": "I don't have an umbrella."
+    }
+   ]
   },
   {
    "id": "polite-ayo-eoyo",
@@ -276,7 +297,28 @@
    "example": "지금 커피를 마셔요.",
    "example_en": "I am drinking coffee now.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간 + 아요(ㅏ·ㅗ) · 어요(그 외) · 하다 → 해요",
+   "mistakes": [
+    {
+     "wrong": "저는 밥을 먹아요.",
+     "right": "저는 밥을 먹어요."
+    },
+    {
+     "wrong": "주말에 일하어요.",
+     "right": "주말에 일해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "지금 커피를 마셔요.",
+     "en": "I am drinking coffee now."
+    },
+    {
+     "s": "아침에 빵을 먹어요.",
+     "en": "I eat bread in the morning."
+    }
+   ]
   },
   {
    "id": "hada-haeyo",
@@ -351,7 +393,28 @@
    "example": "저는 고기를 먹지 않아요.",
    "example_en": "I don't eat meat.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간 + 지 않아요",
+   "mistakes": [
+    {
+     "wrong": "저는 고기를 먹게 않아요.",
+     "right": "저는 고기를 먹지 않아요."
+    },
+    {
+     "wrong": "오늘은 춥고 않아요.",
+     "right": "오늘은 춥지 않아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 고기를 먹지 않아요.",
+     "en": "I don't eat meat."
+    },
+    {
+     "s": "이 가방은 비싸지 않아요.",
+     "en": "This bag isn't expensive."
+    }
+   ]
   },
   {
    "id": "negation-mot",
@@ -362,7 +425,28 @@
    "example": "저는 수영을 못 해요.",
    "example_en": "I can't swim.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "못 + V · V 어간 + 지 못해요",
+   "mistakes": [
+    {
+     "wrong": "저는 한국어를 아니 읽어요.",
+     "right": "저는 한국어를 못 읽어요."
+    },
+    {
+     "wrong": "날씨가 못 좋아요.",
+     "right": "날씨가 안 좋아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 수영을 못 해요.",
+     "en": "I can't swim."
+    },
+    {
+     "s": "어제는 잠을 못 잤어요.",
+     "en": "I couldn't sleep yesterday."
+    }
+   ]
   },
   {
    "id": "question-yo",
@@ -373,7 +457,28 @@
    "example": "학생이에요?",
    "example_en": "Are you a student?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "해요체 문장 + 요 (끝을 올림 ↗)",
+   "mistakes": [
+    {
+     "wrong": "학생이에다?",
+     "right": "학생이에요?"
+    },
+    {
+     "wrong": "커피 마셔어요?",
+     "right": "커피 마셔요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "학생이에요?",
+     "en": "Are you a student?"
+    },
+    {
+     "s": "지금 시간 있어요?",
+     "en": "Do you have time now?"
+    }
+   ]
   },
   {
    "id": "wh-words",
@@ -384,7 +489,28 @@
    "example": "이름이 뭐예요?",
    "example_en": "What is your name?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "뭐 · 어디 · 누구(누가) · 언제 + 예요 / 이에요 / 해요",
+   "mistakes": [
+    {
+     "wrong": "이름이 뭐이에요?",
+     "right": "이름이 뭐예요?"
+    },
+    {
+     "wrong": "누구가 왔어요?",
+     "right": "누가 왔어요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "이름이 뭐예요?",
+     "en": "What is your name?"
+    },
+    {
+     "s": "생일이 언제예요?",
+     "en": "When is your birthday?"
+    }
+   ]
   },
   {
    "id": "wh-words-2",
@@ -395,7 +521,28 @@
    "example": "왜 한국어를 공부해요?",
    "example_en": "Why do you study Korean?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "왜 + 문장 · 어떻게 + 동사 · N + 얼마예요",
+   "mistakes": [
+    {
+     "wrong": "이거 어떻게예요?",
+     "right": "이거 얼마예요?"
+    },
+    {
+     "wrong": "이거 얼마이에요?",
+     "right": "이거 얼마예요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "왜 한국어를 공부해요?",
+     "en": "Why do you study Korean?"
+    },
+    {
+     "s": "이거 얼마예요?",
+     "en": "How much is this?"
+    }
+   ]
   },
   {
    "id": "sino-numbers",
@@ -406,7 +553,28 @@
    "example": "저는 이 층에 살아요.",
    "example_en": "I live on the second floor.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "일 · 이 · 삼 … 십 · 백 · 천 · 만 (층 · 번 · 분 · 월 · 원 앞)",
+   "mistakes": [
+    {
+     "wrong": "저는 둘 층에 살아요.",
+     "right": "저는 이 층에 살아요."
+    },
+    {
+     "wrong": "일만 원이에요.",
+     "right": "만 원이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 이 층에 살아요.",
+     "en": "I live on the second floor."
+    },
+    {
+     "s": "십 분 기다렸어요.",
+     "en": "I waited ten minutes."
+    }
+   ]
   },
   {
    "id": "native-numbers",
@@ -417,7 +585,28 @@
    "example": "사과가 세 개 있어요.",
    "example_en": "There are three apples.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "하나·한 · 둘·두 · 셋·세 · 넷·네 · 스물·스무 + 개 · 명 · 잔 · 살",
+   "mistakes": [
+    {
+     "wrong": "사과가 셋 개 있어요.",
+     "right": "사과가 세 개 있어요."
+    },
+    {
+     "wrong": "저는 이십 살이에요.",
+     "right": "저는 스무 살이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "사과가 세 개 있어요.",
+     "en": "There are three apples."
+    },
+    {
+     "s": "커피 한 잔 주세요.",
+     "en": "One cup of coffee, please."
+    }
+   ]
   },
   {
    "id": "counters-gae-myeong",
@@ -428,7 +617,28 @@
    "example": "학생이 세 명 있어요.",
    "example_en": "There are three students.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 고유어 수 + 단위 (명 · 개 · 마리 · 잔)",
+   "mistakes": [
+    {
+     "wrong": "학생이 하나 명 있어요.",
+     "right": "학생이 한 명 있어요."
+    },
+    {
+     "wrong": "고양이가 두 개 있어요.",
+     "right": "고양이가 두 마리 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "학생이 세 명 있어요.",
+     "en": "There are three students."
+    },
+    {
+     "s": "물을 네 잔 마셨어요.",
+     "en": "I drank four glasses of water."
+    }
+   ]
   },
   {
    "id": "clock-time",
@@ -439,7 +649,28 @@
    "example": "지금 세 시 삼십 분이에요.",
    "example_en": "It is 3:30 now.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(고유어) + 시 · N(한자어) + 분 · 반",
+   "mistakes": [
+    {
+     "wrong": "지금 삼 시예요.",
+     "right": "지금 세 시예요."
+    },
+    {
+     "wrong": "오 시 삼십 분이에요.",
+     "right": "다섯 시 삼십 분이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "지금 세 시 삼십 분이에요.",
+     "en": "It is 3:30 now."
+    },
+    {
+     "s": "일곱 시 반에 일어나요.",
+     "en": "I get up at half past seven."
+    }
+   ]
   },
   {
    "id": "dates-days",
@@ -450,7 +681,28 @@
    "example": "오늘은 삼 월 오 일이에요.",
    "example_en": "Today is March 5th.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N년 N월 N일 · 요일 (월·화·수·목·금·토·일요일)",
+   "mistakes": [
+    {
+     "wrong": "오늘은 삼 달 오 일이에요.",
+     "right": "오늘은 삼 월 오 일이에요."
+    },
+    {
+     "wrong": "육월 이십 일이에요.",
+     "right": "유월 이십 일이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "오늘은 삼 월 오 일이에요.",
+     "en": "Today is March 5th."
+    },
+    {
+     "s": "금요일에 시험이 있어요.",
+     "en": "There is a test on Friday."
+    }
+   ]
   },
   {
    "id": "price-won",
@@ -461,7 +713,28 @@
    "example": "이 빵은 이천 원이에요.",
    "example_en": "This bread is 2,000 won.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(한자어) + 원 · 만 · 천 · 백",
+   "mistakes": [
+    {
+     "wrong": "이 빵은 두 천 원이에요.",
+     "right": "이 빵은 이천 원이에요."
+    },
+    {
+     "wrong": "일만 원이에요.",
+     "right": "만 원이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 빵은 이천 원이에요.",
+     "en": "This bread is 2,000 won."
+    },
+    {
+     "s": "모두 이만 오천 원이에요.",
+     "en": "It is 25,000 won altogether."
+    }
+   ]
   },
   {
    "id": "demonstratives",
@@ -472,7 +745,28 @@
    "example": "이 사람은 제 친구예요.",
    "example_en": "This person is my friend.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "이 / 그 / 저 + N · 이것 / 그것 / 저것 (이거 · 그거 · 저거)",
+   "mistakes": [
+    {
+     "wrong": "이것 사람은 제 친구예요.",
+     "right": "이 사람은 제 친구예요."
+    },
+    {
+     "wrong": "저 뭐예요?",
+     "right": "저것은 뭐예요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 사람은 제 친구예요.",
+     "en": "This person is my friend."
+    },
+    {
+     "s": "저것은 뭐예요?",
+     "en": "What is that over there?"
+    }
+   ]
   },
   {
    "id": "here-there",
@@ -483,7 +777,28 @@
    "example": "여기에 앉으세요.",
    "example_en": "Please sit here.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "여기 (이) · 거기 (그) · 저기 (저) + 에 / 에서",
+   "mistakes": [
+    {
+     "wrong": "이기에 앉으세요.",
+     "right": "여기에 앉으세요."
+    },
+    {
+     "wrong": "저것에 은행이 있어요.",
+     "right": "저기에 은행이 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "여기에 앉으세요.",
+     "en": "Please sit here."
+    },
+    {
+     "s": "저기에 은행이 있어요.",
+     "en": "There is a bank over there."
+    }
+   ]
   },
   {
    "id": "adjectives-haeyo",
@@ -494,7 +809,28 @@
    "example": "이 집은 커요.",
    "example_en": "This house is big.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "형용사 어간 + 아요 · 어요 · 해요 (≠ 이에요)",
+   "mistakes": [
+    {
+     "wrong": "이 집은 크어요.",
+     "right": "이 집은 커요."
+    },
+    {
+     "wrong": "이 집은 커 이에요.",
+     "right": "이 집은 커요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 집은 커요.",
+     "en": "This house is big."
+    },
+    {
+     "s": "날씨가 좋아요.",
+     "en": "The weather is nice."
+    }
+   ]
   },
   {
    "id": "and-wa-gwa-hago",
@@ -505,7 +841,28 @@
    "example": "저는 빵과 우유를 먹어요.",
    "example_en": "I eat bread and milk.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침○) + 과 · N(받침×) + 와 · N + 하고",
+   "mistakes": [
+    {
+     "wrong": "저는 빵와 우유를 먹어요.",
+     "right": "저는 빵과 우유를 먹어요."
+    },
+    {
+     "wrong": "저는 사과과 바나나를 샀어요.",
+     "right": "저는 사과와 바나나를 샀어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 빵과 우유를 먹어요.",
+     "en": "I eat bread and milk."
+    },
+    {
+     "s": "친구하고 영화를 봐요.",
+     "en": "I watch a movie with a friend."
+    }
+   ]
   },
   {
    "id": "connector-go",
@@ -516,7 +873,28 @@
    "example": "저는 밥을 먹고 공부해요.",
    "example_en": "I eat and then study.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간 + 고 (그리고 · 그리고 나서)",
+   "mistakes": [
+    {
+     "wrong": "저는 밥을 먹게 공부해요.",
+     "right": "저는 밥을 먹고 공부해요."
+    },
+    {
+     "wrong": "이 식당은 싸다 맛있어요.",
+     "right": "이 식당은 싸고 맛있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 밥을 먹고 공부해요.",
+     "en": "I eat and then study."
+    },
+    {
+     "s": "이 식당은 싸고 맛있어요.",
+     "en": "This restaurant is cheap and tasty."
+    }
+   ]
   },
   {
    "id": "past-asseo-eosseoyo",
@@ -527,7 +905,28 @@
    "example": "어제 영화를 봤어요.",
    "example_en": "I watched a movie yesterday.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간 + 았어요(ㅏ·ㅗ) · 었어요(그 외) · 하다 → 했어요",
+   "mistakes": [
+    {
+     "wrong": "어제 영화를 보았어요.",
+     "right": "어제 영화를 봤어요."
+    },
+    {
+     "wrong": "어제 일하었어요.",
+     "right": "어제 일했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어제 영화를 봤어요.",
+     "en": "I watched a movie yesterday."
+    },
+    {
+     "s": "아침에 빵을 먹었어요.",
+     "en": "I ate bread in the morning."
+    }
+   ]
   },
   {
    "id": "future-l-geoyeyo",
@@ -538,7 +937,28 @@
    "example": "내일 친구를 만날 거예요.",
    "example_en": "I will meet a friend tomorrow.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ 거예요 · V 어간(받침○) + 을 거예요",
+   "mistakes": [
+    {
+     "wrong": "내일 친구를 만나을 거예요.",
+     "right": "내일 친구를 만날 거예요."
+    },
+    {
+     "wrong": "저녁에 먹을 거이에요.",
+     "right": "저녁에 먹을 거예요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "내일 친구를 만날 거예요.",
+     "en": "I will meet a friend tomorrow."
+    },
+    {
+     "s": "저녁에 책을 읽을 거예요.",
+     "en": "I will read this evening."
+    }
+   ]
   },
   {
    "id": "progressive-go-itda",
@@ -549,7 +969,28 @@
    "example": "지금 책을 읽고 있어요.",
    "example_en": "I am reading a book now.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 고 있어요 (높임: 고 계세요)",
+   "mistakes": [
+    {
+     "wrong": "지금 책을 읽러 있어요.",
+     "right": "지금 책을 읽고 있어요."
+    },
+    {
+     "wrong": "저는 지금 한국어를 공부하면 있어요.",
+     "right": "저는 지금 한국어를 공부하고 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "지금 책을 읽고 있어요.",
+     "en": "I am reading a book now."
+    },
+    {
+     "s": "동생은 자고 있어요.",
+     "en": "My younger sibling is sleeping."
+    }
+   ]
   },
   {
    "id": "want-go-sipda",
@@ -592,7 +1033,28 @@
    "example": "천천히 말해 주세요.",
    "example_en": "Please speak slowly.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 아/어 + 주세요 · N + 주세요",
+   "mistakes": [
+    {
+     "wrong": "천천히 말해 주시요.",
+     "right": "천천히 말해 주세요."
+    },
+    {
+     "wrong": "문을 열어 주어세요.",
+     "right": "문을 열어 주세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "천천히 말해 주세요.",
+     "en": "Please speak slowly."
+    },
+    {
+     "s": "사진 좀 찍어 주세요.",
+     "en": "Please take a photo for me."
+    }
+   ]
   },
   {
    "id": "honorific-euseyo",
@@ -603,7 +1065,28 @@
    "example": "여기 앉으세요.",
    "example_en": "Please sit here.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + 세요 · V 어간(받침○) + 으세요 · 먹다 → 드세요",
+   "mistakes": [
+    {
+     "wrong": "여기 앉세요.",
+     "right": "여기 앉으세요."
+    },
+    {
+     "wrong": "저는 학교에 가세요.",
+     "right": "저는 학교에 가요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "여기 앉으세요.",
+     "en": "Please sit here."
+    },
+    {
+     "s": "어디 가세요?",
+     "en": "Where are you going?"
+    }
+   ]
   },
   {
    "id": "lets-ayo-eulkkayo",
@@ -614,7 +1097,28 @@
    "example": "같이 밥 먹을까요?",
    "example_en": "Shall we eat together?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ까요? · V 어간(받침○) + 을까요?",
+   "mistakes": [
+    {
+     "wrong": "같이 밥 먹까요?",
+     "right": "같이 밥 먹을까요?"
+    },
+    {
+     "wrong": "창문을 열을까요?",
+     "right": "창문을 열까요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "같이 밥 먹을까요?",
+     "en": "Shall we eat together?"
+    },
+    {
+     "s": "창문을 열까요?",
+     "en": "Shall I open the window?"
+    }
+   ]
   },
   {
    "id": "also-do",
@@ -625,7 +1129,28 @@
    "example": "친구가 학생이에요. 저도 학생이에요.",
    "example_en": "My friend is a student. I am a student too.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 도 (은/는 · 이/가 · 을/를 대신)",
+   "mistakes": [
+    {
+     "wrong": "저는도 학생이에요.",
+     "right": "저도 학생이에요."
+    },
+    {
+     "wrong": "저는 커피를도 마셔요.",
+     "right": "저는 커피도 마셔요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "친구가 학생이에요. 저도 학생이에요.",
+     "en": "My friend is a student. I am a student too."
+    },
+    {
+     "s": "빵을 먹어요. 우유도 마셔요.",
+     "en": "I eat bread. I drink milk too."
+    }
+   ]
   },
   {
    "id": "possessive-eui",
@@ -636,7 +1161,28 @@
    "example": "이것은 선생님의 책이에요.",
    "example_en": "This is the teacher's book.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(소유자) + 의 + N · 저의 → 제 · 나의 → 내",
+   "mistakes": [
+    {
+     "wrong": "이것은 선생님를 책이에요.",
+     "right": "이것은 선생님의 책이에요."
+    },
+    {
+     "wrong": "저가 이름은 민아예요.",
+     "right": "제 이름은 민아예요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이것은 선생님의 책이에요.",
+     "en": "This is the teacher's book."
+    },
+    {
+     "s": "제 이름은 민아예요.",
+     "en": "My name is Mina."
+    }
+   ]
   },
   {
    "id": "direction-ro",
@@ -647,7 +1193,28 @@
    "example": "지하철로 가요.",
    "example_en": "I go by subway.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침× · ㄹ) + 로 · N(받침○) + 으로",
+   "mistakes": [
+    {
+     "wrong": "지하철으로 가요.",
+     "right": "지하철로 가요."
+    },
+    {
+     "wrong": "오른쪽로 가세요.",
+     "right": "오른쪽으로 가세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "지하철로 가요.",
+     "en": "I go by subway."
+    },
+    {
+     "s": "오른쪽으로 가세요.",
+     "en": "Please go to the right."
+    }
+   ]
   },
   {
    "id": "to-ege-hante",
@@ -658,7 +1225,28 @@
    "example": "친구에게 선물을 줘요.",
    "example_en": "I give a gift to my friend.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(사람·동물) + 에게 / 한테 · 높임 + 께",
+   "mistakes": [
+    {
+     "wrong": "친구에서 선물을 줘요.",
+     "right": "친구에게 선물을 줘요."
+    },
+    {
+     "wrong": "회사에게 전화해요.",
+     "right": "회사에 전화해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "친구에게 선물을 줘요.",
+     "en": "I give a gift to my friend."
+    },
+    {
+     "s": "동생한테 전화했어요.",
+     "en": "I called my younger sibling."
+    }
+   ]
   },
   {
    "id": "from-until",
@@ -669,7 +1257,28 @@
    "example": "아홉 시부터 여섯 시까지 일해요.",
    "example_en": "I work from nine o'clock to six o'clock.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 부터 (시작) · N + 까지 (끝)",
+   "mistakes": [
+    {
+     "wrong": "아홉 시를 여섯 시까지 일해요.",
+     "right": "아홉 시부터 여섯 시까지 일해요."
+    },
+    {
+     "wrong": "내일에게 운동할 거예요.",
+     "right": "내일부터 운동할 거예요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "아홉 시부터 여섯 시까지 일해요.",
+     "en": "I work from nine o'clock to six o'clock."
+    },
+    {
+     "s": "집에서 학교까지 걸어서 십 분 걸려요.",
+     "en": "It takes ten minutes on foot from home to school."
+    }
+   ]
   },
   {
    "id": "more-than-boda",
@@ -680,7 +1289,28 @@
    "example": "오늘이 어제보다 더 추워요.",
    "example_en": "Today is colder than yesterday.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 보다 (+ 더) · A보다 B가 + 형용사",
+   "mistakes": [
+    {
+     "wrong": "오늘이 어제에게 더 추워요.",
+     "right": "오늘이 어제보다 더 추워요."
+    },
+    {
+     "wrong": "커피를 차가 좋아요.",
+     "right": "커피보다 차가 좋아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "오늘이 어제보다 더 추워요.",
+     "en": "Today is colder than yesterday."
+    },
+    {
+     "s": "버스보다 지하철이 빨라요.",
+     "en": "The subway is faster than the bus."
+    }
+   ]
   },
   {
    "id": "formal-nida",
@@ -691,7 +1321,28 @@
    "example": "감사합니다.",
    "example_en": "Thank you.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간(받침×) + ㅂ니다 · 어간(받침○) + 습니다 · 질문 -ㅂ니까 / -습니까",
+   "mistakes": [
+    {
+     "wrong": "저는 학생습니다.",
+     "right": "저는 학생입니다."
+    },
+    {
+     "wrong": "밥을 먹읍니다.",
+     "right": "밥을 먹습니다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "감사합니다.",
+     "en": "Thank you."
+    },
+    {
+     "s": "저는 회사원입니다.",
+     "en": "I am an office worker."
+    }
+   ]
   },
   {
    "id": "batchim-reading",
@@ -702,7 +1353,28 @@
    "example": "저는 한국어를 공부해요.",
    "example_en": "I study Korean.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "받침 → 대표음 7개: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ · ㅅ ㅈ ㅊ ㅌ ㅎ → [ㄷ] · ㅍ → [ㅂ] · ㅋ ㄲ → [ㄱ]",
+   "mistakes": [
+    {
+     "wrong": "옷 → 읽기: 옷",
+     "right": "옷 → 읽기: 옫"
+    },
+    {
+     "wrong": "앞 → 읽기: 아프",
+     "right": "앞 → 읽기: 압"
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 한국어를 공부해요.",
+     "en": "I study Korean."
+    },
+    {
+     "s": "꽃 옆에 앉아요.",
+     "en": "I sit next to the flowers."
+    }
+   ]
   },
   {
    "id": "liaison-yeoneum",
@@ -713,7 +1385,28 @@
    "example": "'꽃이'는 꼬치라고 읽어요.",
    "example_en": "A noun plus a particle is read with liaison.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "받침 + ㅇ(초성) → 받침이 다음 음절 첫소리로 이동 · 홑받침 연음 · 겹받침/쌍받침: 대표음화 후 연음",
+   "mistakes": [
+    {
+     "wrong": "꽃이 → 읽기: 꼬이",
+     "right": "꽃이 → 읽기: 꼬치"
+    },
+    {
+     "wrong": "옷이 → 읽기: 옫이",
+     "right": "옷이 → 읽기: 오시"
+    }
+   ],
+   "examples": [
+    {
+     "s": "'꽃이'는 꼬치라고 읽어요.",
+     "en": "A noun plus a particle is read with liaison."
+    },
+    {
+     "s": "옷을 입어요.",
+     "en": "I put on clothes."
+    }
+   ]
   },
   {
    "id": "past-negative",
@@ -724,7 +1417,28 @@
    "example": "어제는 학교에 안 갔어요.",
    "example_en": "I did not go to school yesterday.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "안 + 과거형 · V 어간 + 지 않았어요 · 못 + 과거형",
+   "mistakes": [
+    {
+     "wrong": "어제는 학교에 안았어요.",
+     "right": "어제는 학교에 안 갔어요."
+    },
+    {
+     "wrong": "아침을 먹지 안았어요.",
+     "right": "아침을 먹지 않았어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어제는 학교에 안 갔어요.",
+     "en": "I did not go to school yesterday."
+    },
+    {
+     "s": "아침을 먹지 않았어요.",
+     "en": "I didn't eat breakfast."
+    }
+   ]
   },
   {
    "id": "past-copula",
@@ -735,7 +1449,28 @@
    "example": "어제는 제 생일이었어요.",
    "example_en": "Yesterday was my birthday.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침○) + 이었어요 · N(받침×) + 였어요 · 부정 N + 이/가 아니었어요",
+   "mistakes": [
+    {
+     "wrong": "어제는 제 생일였어요.",
+     "right": "어제는 제 생일이었어요."
+    },
+    {
+     "wrong": "아버지는 요리사이었어요.",
+     "right": "아버지는 요리사였어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어제는 제 생일이었어요.",
+     "en": "Yesterday was my birthday."
+    },
+    {
+     "s": "아버지는 요리사였어요.",
+     "en": "My father was a cook."
+    }
+   ]
   },
   {
    "id": "reason-aseo-eoseo",
@@ -746,7 +1481,28 @@
    "example": "비가 와서 집에 있었어요.",
    "example_en": "It rained, so I stayed home.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간 + 아서(ㅏ·ㅗ) · 어서(그 외) · 해서(하다)",
+   "mistakes": [
+    {
+     "wrong": "배가 고팠아서 빵을 먹었어요.",
+     "right": "배가 고파서 빵을 먹었어요."
+    },
+    {
+     "wrong": "피곤하서 일찍 잤어요.",
+     "right": "피곤해서 일찍 잤어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 와서 집에 있었어요.",
+     "en": "It rained, so I stayed home."
+    },
+    {
+     "s": "길이 복잡해서 늦었어요.",
+     "en": "The roads were crowded, so I was late."
+    }
+   ]
   },
   {
    "id": "reason-eunikka",
@@ -757,7 +1513,28 @@
    "example": "시간이 없으니까 택시를 타요.",
    "example_en": "Since there is no time, let's take a taxi.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간(받침×) + 니까 · 어간(받침○) + 으니까",
+   "mistakes": [
+    {
+     "wrong": "시간이 없니까 택시를 탑시다.",
+     "right": "시간이 없으니까 택시를 탑시다."
+    },
+    {
+     "wrong": "춥으니까 옷을 입으세요.",
+     "right": "추우니까 옷을 입으세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "시간이 없으니까 택시를 타요.",
+     "en": "There's no time, so let's take a taxi."
+    },
+    {
+     "s": "추우니까 창문을 닫아 주세요.",
+     "en": "It's cold, so please close the window."
+    }
+   ]
   },
   {
    "id": "contrast-jiman",
@@ -768,7 +1545,28 @@
    "example": "김치는 맵지만 맛있어요.",
    "example_en": "Kimchi is spicy but delicious.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간 + 지만 · N + 이지만 · 하지만 (문장 앞)",
+   "mistakes": [
+    {
+     "wrong": "김치는 맵으지만 맛있어요.",
+     "right": "김치는 맵지만 맛있어요."
+    },
+    {
+     "wrong": "저는 학생지만 바빠요.",
+     "right": "저는 학생이지만 바빠요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "김치는 맵지만 맛있어요.",
+     "en": "Kimchi is spicy but delicious."
+    },
+    {
+     "s": "한국어는 어렵지만 재미있어요.",
+     "en": "Korean is hard but fun."
+    }
+   ]
   },
   {
    "id": "condition-eumyeon",
@@ -779,7 +1577,28 @@
    "example": "시간이 있으면 같이 가요.",
    "example_en": "If you have time, let's go together.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간(받침×·ㄹ) + 면 · 어간(받침○) + 으면",
+   "mistakes": [
+    {
+     "wrong": "시간이 있면 같이 가요.",
+     "right": "시간이 있으면 같이 가요."
+    },
+    {
+     "wrong": "추우으면 옷을 입으세요.",
+     "right": "추우면 옷을 입으세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "시간이 있으면 같이 가요.",
+     "en": "If you have time, let's go together."
+    },
+    {
+     "s": "모르면 물어보세요.",
+     "en": "If you don't know, please ask."
+    }
+   ]
   },
   {
    "id": "ability-l-su-itda",
@@ -790,7 +1609,28 @@
    "example": "저는 한국어를 말할 수 있어요.",
    "example_en": "I can speak Korean.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ 수 있어요 · 어간(받침○) + 을 수 있어요 · 수 없어요",
+   "mistakes": [
+    {
+     "wrong": "저는 한국어를 말하수 있어요.",
+     "right": "저는 한국어를 말할 수 있어요."
+    },
+    {
+     "wrong": "오늘은 갈수 없어요.",
+     "right": "오늘은 갈 수 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 한국어를 말할 수 있어요.",
+     "en": "I can speak Korean."
+    },
+    {
+     "s": "오늘은 갈 수 없어요.",
+     "en": "I can't go today."
+    }
+   ]
   },
   {
    "id": "obligation-eoya-hae",
@@ -801,7 +1641,28 @@
    "example": "내일 일찍 일어나야 해요.",
    "example_en": "I must wake up early tomorrow.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V/A 어간 + 아야 · 어야 · 해야 + 해요 · 돼요",
+   "mistakes": [
+    {
+     "wrong": "숙제를 해아야 해요.",
+     "right": "숙제를 해야 해요."
+    },
+    {
+     "wrong": "여권이 있어도 해요.",
+     "right": "여권이 있어야 해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "내일 일찍 일어나야 해요.",
+     "en": "I must wake up early tomorrow."
+    },
+    {
+     "s": "약을 먹어야 돼요.",
+     "en": "You need to take medicine."
+    }
+   ]
   },
   {
    "id": "permission-eodo-dwae",
@@ -812,7 +1673,28 @@
    "example": "여기에 앉아도 돼요?",
    "example_en": "May I sit here?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 아도 · 어도 · 해도 + 돼요 (괜찮아요)",
+   "mistakes": [
+    {
+     "wrong": "여기에 앉고 돼요?",
+     "right": "여기에 앉아도 돼요?"
+    },
+    {
+     "wrong": "사진을 찍어도 되요.",
+     "right": "사진을 찍어도 돼요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "여기에 앉아도 돼요?",
+     "en": "May I sit here?"
+    },
+    {
+     "s": "사진을 찍어도 돼요.",
+     "en": "You may take photos."
+    }
+   ]
   },
   {
    "id": "prohibition-myeon-an-dwae",
@@ -823,7 +1705,28 @@
    "example": "여기서 담배를 피우면 안 돼요.",
    "example_en": "You must not smoke here.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×·ㄹ) + 면 안 돼요 · 어간(받침○) + 으면 안 돼요",
+   "mistakes": [
+    {
+     "wrong": "여기서 담배를 피우으면 안 돼요.",
+     "right": "여기서 담배를 피우면 안 돼요."
+    },
+    {
+     "wrong": "수업에 늦면 안 돼요.",
+     "right": "수업에 늦으면 안 돼요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "여기서 담배를 피우면 안 돼요.",
+     "en": "You must not smoke here."
+    },
+    {
+     "s": "수업에 늦으면 안 돼요.",
+     "en": "You mustn't be late for class."
+    }
+   ]
   },
   {
    "id": "intention-ryeogo",
@@ -834,7 +1737,28 @@
    "example": "저는 내년에 한국에 가려고 해요.",
    "example_en": "I intend to go to Korea next year.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×·ㄹ) + 려고 해요 · 어간(받침○) + 으려고 해요",
+   "mistakes": [
+    {
+     "wrong": "저는 내년에 한국에 가으려고 해요.",
+     "right": "저는 내년에 한국에 가려고 해요."
+    },
+    {
+     "wrong": "저녁에 김밥을 만들으려고 해요.",
+     "right": "저녁에 김밥을 만들려고 해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 내년에 한국에 가려고 해요.",
+     "en": "I intend to go to Korea next year."
+    },
+    {
+     "s": "저녁에는 김밥을 만들려고 해요.",
+     "en": "I plan to make gimbap tonight."
+    }
+   ]
   },
   {
    "id": "experience-eun-jeok",
@@ -845,7 +1769,28 @@
    "example": "저는 한국에 간 적이 있어요.",
    "example_en": "I have been to Korea.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄴ 적이 있어요 · 어간(받침○) + 은 적이 있어요 · 적이 없어요",
+   "mistakes": [
+    {
+     "wrong": "저는 한국에 가은 적이 있어요.",
+     "right": "저는 한국에 간 적이 있어요."
+    },
+    {
+     "wrong": "저는 한국에 간 때가 있어요.",
+     "right": "저는 한국에 간 적이 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 한국에 간 적이 있어요.",
+     "en": "I have been to Korea."
+    },
+    {
+     "s": "홍어를 먹은 적이 없어요.",
+     "en": "I have never eaten skate."
+    }
+   ]
   },
   {
    "id": "try-eo-bwayo",
@@ -856,7 +1801,28 @@
    "example": "이 음식을 먹어 보세요.",
    "example_en": "Try eating this food.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 아 · 어 · 해 + 보세요 · 봤어요",
+   "mistakes": [
+    {
+     "wrong": "이 음식을 먹어 보서요.",
+     "right": "이 음식을 먹어 보세요."
+    },
+    {
+     "wrong": "이 음식을 먹어 봐세요.",
+     "right": "이 음식을 먹어 보세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 음식을 먹어 보세요.",
+     "en": "Try eating this food."
+    },
+    {
+     "s": "제주도에 가 봤어요.",
+     "en": "I have been to Jeju."
+    }
+   ]
   },
   {
    "id": "purpose-eureo",
@@ -867,7 +1833,28 @@
    "example": "저는 책을 사러 가요.",
    "example_en": "I am going to buy a book.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×·ㄹ) + 러 가요 · 어간(받침○) + 으러 가요",
+   "mistakes": [
+    {
+     "wrong": "저는 책을 사려 가요.",
+     "right": "저는 책을 사러 가요."
+    },
+    {
+     "wrong": "점심을 먹려고 가요.",
+     "right": "점심을 먹으러 가요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 책을 사러 가요.",
+     "en": "I am going to buy a book."
+    },
+    {
+     "s": "점심 먹으러 갑시다.",
+     "en": "Let's go and have lunch."
+    }
+   ]
   },
   {
    "id": "while-eumyeonseo",
@@ -878,7 +1865,28 @@
    "example": "음악을 들으면서 공부해요.",
    "example_en": "I study while listening to music.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×·ㄹ) + 면서 · 어간(받침○) + 으면서",
+   "mistakes": [
+    {
+     "wrong": "밥을 먹면서 이야기해요.",
+     "right": "밥을 먹으면서 이야기해요."
+    },
+    {
+     "wrong": "음악을 듣으면서 공부해요.",
+     "right": "음악을 들으면서 공부해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "음악을 들으면서 공부해요.",
+     "en": "I study while listening to music."
+    },
+    {
+     "s": "걸으면서 전화하지 마세요.",
+     "en": "Please don't phone while walking."
+    }
+   ]
   },
   {
    "id": "before-gi-jeone",
@@ -889,7 +1897,28 @@
    "example": "자기 전에 이를 닦아요.",
    "example_en": "I brush my teeth before sleeping.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 기 전에 · N + 전에",
+   "mistakes": [
+    {
+     "wrong": "자는 전에 이를 닦아요.",
+     "right": "자기 전에 이를 닦아요."
+    },
+    {
+     "wrong": "먹었기 전에 손을 씻어요.",
+     "right": "먹기 전에 손을 씻어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "자기 전에 이를 닦아요.",
+     "en": "I brush my teeth before sleeping."
+    },
+    {
+     "s": "먹기 전에 손을 씻으세요.",
+     "en": "Wash your hands before eating."
+    }
+   ]
   },
   {
    "id": "after-eun-hue",
@@ -900,7 +1929,28 @@
    "example": "밥을 먹은 후에 커피를 마셔요.",
    "example_en": "I drink coffee after eating.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄴ 후에 · 어간(받침○) + 은 후에 · 어간 + 고 나서",
+   "mistakes": [
+    {
+     "wrong": "밥을 먹었은 후에 커피를 마셔요.",
+     "right": "밥을 먹은 후에 커피를 마셔요."
+    },
+    {
+     "wrong": "숙제를 하고 낫서 놀아요.",
+     "right": "숙제를 하고 나서 놀아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "밥을 먹은 후에 커피를 마셔요.",
+     "en": "I drink coffee after eating."
+    },
+    {
+     "s": "숙제를 하고 나서 놀아요.",
+     "en": "I play after finishing homework."
+    }
+   ]
   },
   {
    "id": "adnominal-adj",
@@ -911,7 +1961,28 @@
    "example": "예쁜 꽃을 샀어요.",
    "example_en": "I bought a pretty flower.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "A 어간(받침×) + ㄴ + N · 어간(받침○) + 은 + N · 있다/없다 → 는 · ㅂ불규칙 → 운",
+   "mistakes": [
+    {
+     "wrong": "예쁘 꽃을 샀어요.",
+     "right": "예쁜 꽃을 샀어요."
+    },
+    {
+     "wrong": "저는 춥은 날씨를 싫어해요.",
+     "right": "저는 추운 날씨를 싫어해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "예쁜 꽃을 샀어요.",
+     "en": "I bought a pretty flower."
+    },
+    {
+     "s": "작은 방에 살아요.",
+     "en": "I live in a small room."
+    }
+   ]
   },
   {
    "id": "adnominal-present",
@@ -922,7 +1993,28 @@
    "example": "지금 먹는 음식이 맛있어요.",
    "example_en": "The food I am eating now is delicious.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 는 + N · ㄹ 어간은 ㄹ 탈락",
+   "mistakes": [
+    {
+     "wrong": "지금 먹은 음식이 맛있어요.",
+     "right": "지금 먹는 음식이 맛있어요."
+    },
+    {
+     "wrong": "서울에 살는 친구가 있어요.",
+     "right": "서울에 사는 친구가 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "지금 먹는 음식이 맛있어요.",
+     "en": "The food I'm eating now is tasty."
+    },
+    {
+     "s": "서울에 사는 친구가 있어요.",
+     "en": "I have a friend who lives in Seoul."
+    }
+   ]
   },
   {
    "id": "adnominal-past",
@@ -933,7 +2025,28 @@
    "example": "어제 본 영화가 재미있었어요.",
    "example_en": "The movie I saw yesterday was fun.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄴ + N · 어간(받침○) + 은 + N · ㄹ탈락(만들다 → 만든)",
+   "mistakes": [
+    {
+     "wrong": "어제 보은 영화가 재미있었어요.",
+     "right": "어제 본 영화가 재미있었어요."
+    },
+    {
+     "wrong": "어제 제가 만들은 음식이에요.",
+     "right": "어제 제가 만든 음식이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어제 본 영화가 재미있었어요.",
+     "en": "The movie I saw yesterday was fun."
+    },
+    {
+     "s": "아침에 먹은 빵이 맛있었어요.",
+     "en": "The bread I ate this morning was good."
+    }
+   ]
   },
   {
    "id": "adnominal-future",
@@ -944,7 +2057,28 @@
    "example": "내일 먹을 음식을 준비해요.",
    "example_en": "I prepare the food I will eat tomorrow.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ + N · 어간(받침○) + 을 + N · ㄹ어간은 그대로 (살 집)",
+   "mistakes": [
+    {
+     "wrong": "내일 먹는 음식을 준비해요.",
+     "right": "내일 먹을 음식을 준비해요."
+    },
+    {
+     "wrong": "오늘은 하을 일이 많아요.",
+     "right": "오늘은 할 일이 많아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "내일 먹을 음식을 준비해요.",
+     "en": "I prepare the food I will eat tomorrow."
+    },
+    {
+     "s": "오늘은 할 일이 많아요.",
+     "en": "I have a lot to do today."
+    }
+   ]
   },
   {
    "id": "nominalizer-gi",
@@ -955,7 +2089,28 @@
    "example": "저는 책 읽기를 좋아해요.",
    "example_en": "I like reading books.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 기 (+ 가 · 를 · 는 · 예요) · -기 전에 · -기 때문에 · -기로 하다",
+   "mistakes": [
+    {
+     "wrong": "저는 책 읽는를 좋아해요.",
+     "right": "저는 책 읽기를 좋아해요."
+    },
+    {
+     "wrong": "한국어 말하음가 어려워요.",
+     "right": "한국어 말하기가 어려워요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 책 읽기를 좋아해요.",
+     "en": "I like reading books."
+    },
+    {
+     "s": "한국어 말하기가 어려워요.",
+     "en": "Speaking Korean is difficult."
+    }
+   ]
   },
   {
    "id": "nominalizer-neun-geot",
@@ -966,7 +2121,28 @@
    "example": "저는 책을 읽는 것을 좋아해요.",
    "example_en": "I like reading books.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 는 것 (+ 이 · 을 · 은 · 이에요) · 게 · 걸 · 건 (구어)",
+   "mistakes": [
+    {
+     "wrong": "저는 책을 읽는 수를 좋아해요.",
+     "right": "저는 책을 읽는 것을 좋아해요."
+    },
+    {
+     "wrong": "아침에 일어나는 걸이 힘들어요.",
+     "right": "아침에 일어나는 게 힘들어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 책을 읽는 것을 좋아해요.",
+     "en": "I like reading books."
+    },
+    {
+     "s": "아침에 일어나는 게 힘들어요.",
+     "en": "Getting up in the morning is hard."
+    }
+   ]
   },
   {
    "id": "adverb-ge",
@@ -977,7 +2153,28 @@
    "example": "음식을 맛있게 먹었어요.",
    "example_en": "I ate the food deliciously.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "A 어간 + 게 + V · 하다 → 하게 · 히 (조용히, 깨끗이)",
+   "mistakes": [
+    {
+     "wrong": "음식을 맛있는 먹었어요.",
+     "right": "음식을 맛있게 먹었어요."
+    },
+    {
+     "wrong": "조용게 해 주세요.",
+     "right": "조용히 해 주세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "음식을 맛있게 먹었어요.",
+     "en": "I ate the food deliciously."
+    },
+    {
+     "s": "크게 말해 주세요.",
+     "en": "Please speak loudly."
+    }
+   ]
   },
   {
    "id": "superlative-jeil",
@@ -988,7 +2185,28 @@
    "example": "저는 겨울을 제일 좋아해요.",
    "example_en": "I like winter the most.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "더 + A · V (more) · 가장 · 제일 + A · V (most) · N 중에서",
+   "mistakes": [
+    {
+     "wrong": "오늘이 어제보다 제일 추워요.",
+     "right": "오늘이 어제보다 더 추워요."
+    },
+    {
+     "wrong": "저는 과일 중에서 딸기를 더 좋아해요.",
+     "right": "저는 과일 중에서 딸기를 가장 좋아해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 겨울을 제일 좋아해요.",
+     "en": "I like winter the most."
+    },
+    {
+     "s": "이게 더 싸요.",
+     "en": "This one is cheaper."
+    }
+   ]
   },
   {
    "id": "frequency-adverbs",
@@ -999,7 +2217,28 @@
    "example": "저는 매일 운동해요.",
    "example_en": "I exercise every day.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "항상 · 늘 > 자주 > 가끔 > 별로 · 전혀 + 안 / 못 + V",
+   "mistakes": [
+    {
+     "wrong": "저는 전혀 운동해요.",
+     "right": "저는 전혀 운동 안 해요."
+    },
+    {
+     "wrong": "저는 술을 별로 마셔요.",
+     "right": "저는 술을 별로 안 마셔요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 매일 운동해요.",
+     "en": "I exercise every day."
+    },
+    {
+     "s": "가끔 혼자 영화를 봐요.",
+     "en": "I sometimes watch movies alone."
+    }
+   ]
   },
   {
    "id": "degree-adverbs",
@@ -1010,7 +2249,28 @@
    "example": "이 음식은 아주 맛있어요.",
    "example_en": "This food is very delicious.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "아주 · 정말 · 너무 · 조금 · 좀 + A · V · 안 / 못 / 별로 + 안 + A",
+   "mistakes": [
+    {
+     "wrong": "비가 아주 와요.",
+     "right": "비가 많이 와요."
+    },
+    {
+     "wrong": "이 음식은 많이 맛있어요.",
+     "right": "이 음식은 아주 맛있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 음식은 아주 맛있어요.",
+     "en": "This food is very delicious."
+    },
+    {
+     "s": "조금 피곤해요.",
+     "en": "I'm a bit tired."
+    }
+   ]
   },
   {
    "id": "connectors-adverbs",
@@ -1021,7 +2281,28 @@
    "example": "비가 왔어요. 그래서 집에 있었어요.",
    "example_en": "It rained. So I stayed home.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "S1. 그리고 / 그래서 / 그런데 / 하지만 S2.",
+   "mistakes": [
+    {
+     "wrong": "비가 왔어요. 그리고 집에 있었어요.",
+     "right": "비가 왔어요. 그래서 집에 있었어요."
+    },
+    {
+     "wrong": "맛있어요. 그래서 비싸요.",
+     "right": "맛있어요. 하지만 비싸요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 왔어요. 그래서 집에 있었어요.",
+     "en": "It rained. So I stayed home."
+    },
+    {
+     "s": "가고 싶어요. 하지만 시간이 없어요.",
+     "en": "I want to go. But I have no time."
+    }
+   ]
   },
   {
    "id": "only-man",
@@ -1032,7 +2313,28 @@
    "example": "저는 물만 마셔요.",
    "example_en": "I drink only water.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 만 (+ V 긍정) · N + 에만 · 에서만 · N + 밖에 + V 부정",
+   "mistakes": [
+    {
+     "wrong": "저는 물이만 마셔요.",
+     "right": "저는 물만 마셔요."
+    },
+    {
+     "wrong": "주말만에 쉬어요.",
+     "right": "주말에만 쉬어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 물만 마셔요.",
+     "en": "I drink only water."
+    },
+    {
+     "s": "한 시간만 기다려 주세요.",
+     "en": "Please wait just one hour."
+    }
+   ]
   },
   {
    "id": "every-mada",
@@ -1043,7 +2345,28 @@
    "example": "날마다 운동해요.",
    "example_en": "I exercise every day.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 마다 (+ V) · 시간 N + 마다 · 매 + N (not both)",
+   "mistakes": [
+    {
+     "wrong": "저는 매주마다 운동해요.",
+     "right": "저는 매주 운동해요."
+    },
+    {
+     "wrong": "사람이마다 생각이 달라요.",
+     "right": "사람마다 생각이 달라요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "날마다 운동해요.",
+     "en": "I exercise every day."
+    },
+    {
+     "s": "사람마다 생각이 달라요.",
+     "en": "Each person thinks differently."
+    }
+   ]
   },
   {
    "id": "like-cheoreom",
@@ -1054,7 +2377,28 @@
    "example": "엄마처럼 요리하고 싶어요.",
    "example_en": "I want to cook like my mom.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 처럼 · N + 같이 + V · N + 같은 + N",
+   "mistakes": [
+    {
+     "wrong": "저는 엄마처럼요 요리하고 싶어요.",
+     "right": "저는 엄마처럼 요리하고 싶어요."
+    },
+    {
+     "wrong": "가수 같은 노래해요.",
+     "right": "가수처럼 노래해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "엄마처럼 요리하고 싶어요.",
+     "en": "I want to cook like my mom."
+    },
+    {
+     "s": "눈같이 하얘요.",
+     "en": "It is white as snow."
+    }
+   ]
   },
   {
    "id": "lets-biida",
@@ -1065,7 +2409,28 @@
    "example": "같이 갑시다.",
    "example_en": "Let's go together.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㅂ시다 · 어간(받침○) + 읍시다 · V + 자 (반말) · ㄹ탈락",
+   "mistakes": [
+    {
+     "wrong": "빨리 먹시다.",
+     "right": "빨리 먹읍시다."
+    },
+    {
+     "wrong": "우리 같이 공부합시자.",
+     "right": "우리 같이 공부하자."
+    }
+   ],
+   "examples": [
+    {
+     "s": "같이 갑시다.",
+     "en": "Let's go together."
+    },
+    {
+     "s": "내일 또 만나자.",
+     "en": "Let's meet again tomorrow."
+    }
+   ]
   },
   {
    "id": "honorific-verbs",
@@ -1076,7 +2441,28 @@
    "example": "할아버지는 방에 계세요.",
    "example_en": "My grandfather is in his room.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "먹다·마시다 → 드시다 · 자다 → 주무시다 · 있다 → 계시다 · (있다 → 있으시다: 소유)",
+   "mistakes": [
+    {
+     "wrong": "할아버지는 방에 있어요.",
+     "right": "할아버지는 방에 계세요."
+    },
+    {
+     "wrong": "할머니, 많이 먹으세요.",
+     "right": "할머니, 많이 드세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "할아버지는 방에 계세요.",
+     "en": "My grandfather is in his room."
+    },
+    {
+     "s": "많이 드세요.",
+     "en": "Please eat plenty."
+    }
+   ]
   },
   {
    "id": "humble-deurida",
@@ -1087,7 +2473,28 @@
    "example": "할머니께 선물을 드렸어요.",
    "example_en": "I gave a gift to my grandmother.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(윗사람) + 께 + N + 드리다 · 말씀드리다 · V-아/어 드리다",
+   "mistakes": [
+    {
+     "wrong": "할머니에게 선물을 줬어요.",
+     "right": "할머니께 선물을 드렸어요."
+    },
+    {
+     "wrong": "선생님께 인사해 주셨어요.",
+     "right": "선생님께 인사드렸어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "할머니께 선물을 드렸어요.",
+     "en": "I gave a gift to my grandmother."
+    },
+    {
+     "s": "차 한 잔 드릴게요.",
+     "en": "I'll get you a cup of tea."
+    }
+   ]
   },
   {
    "id": "informal-banmal",
@@ -1098,7 +2505,28 @@
    "example": "친구한테 \"밥 먹어?\"라고 말해요.",
    "example_en": "I say \"Did you eat?\" to a friend.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "-아요 / -어요 → -아 / -어 · 이에요 / 예요 → 이야 / 야 · 저 → 나 · 네 → 응",
+   "mistakes": [
+    {
+     "wrong": "친구한테 \"밥 먹어요?\"라고 말해요.",
+     "right": "친구한테 \"밥 먹어?\"라고 말해요."
+    },
+    {
+     "wrong": "이건 제 가방이야.",
+     "right": "이건 내 가방이야."
+    }
+   ],
+   "examples": [
+    {
+     "s": "친구한테 \"밥 먹어?\"라고 말해요.",
+     "en": "I say \"Did you eat?\" to a friend."
+    },
+    {
+     "s": "내일 보자.",
+     "en": "See you tomorrow."
+    }
+   ]
   },
   {
    "id": "request-julrae",
@@ -1109,7 +2537,28 @@
    "example": "문 좀 닫아 줄래요?",
    "example_en": "Would you close the door?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V-아 / 어 + 줄래요 (?) · V-아 / 어 + 줄래 (반말) · 좀",
+   "mistakes": [
+    {
+     "wrong": "문 좀 닫아 주세 줄래요?",
+     "right": "문 좀 닫아 줄래요?"
+    },
+    {
+     "wrong": "이것 좀 도와 줄게요?",
+     "right": "이것 좀 도와 줄래요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "문 좀 닫아 줄래요?",
+     "en": "Would you close the door?"
+    },
+    {
+     "s": "이것 좀 도와 줄래요?",
+     "en": "Could you help me with this?"
+    }
+   ]
   },
   {
    "id": "soft-neunde",
@@ -1120,7 +2569,28 @@
    "example": "지금 바쁜데요.",
    "example_en": "I am busy now, though.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·있다·없다 + 는데요 · A(받침×) + ㄴ데요 · A(받침○) + 은데요 · N + (이)ㄴ데요",
+   "mistakes": [
+    {
+     "wrong": "지금 바쁘는데요.",
+     "right": "지금 바쁜데요."
+    },
+    {
+     "wrong": "비가 온데요.",
+     "right": "비가 오는데요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "지금 바쁜데요.",
+     "en": "I am busy now, though."
+    },
+    {
+     "s": "저는 잘 모르는데요.",
+     "en": "I don't really know, though."
+    }
+   ]
   },
   {
    "id": "surprise-neyo",
@@ -1131,7 +2601,28 @@
    "example": "한국어를 잘하시네요.",
    "example_en": "Wow, you speak Korean well.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간 + 네요 · 았네요 / 었네요 (과거) · N + (이)네요",
+   "mistakes": [
+    {
+     "wrong": "오늘은 날씨가 좋다요.",
+     "right": "오늘은 날씨가 좋네요."
+    },
+    {
+     "wrong": "아이가 벌써 크었네요.",
+     "right": "아이가 벌써 컸네요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "한국어를 잘하시네요.",
+     "en": "Wow, you speak Korean well."
+    },
+    {
+     "s": "밖에 눈이 오네요.",
+     "en": "Look, it's snowing."
+    }
+   ]
   },
   {
    "id": "guess-l-geot-gata",
@@ -1142,7 +2633,28 @@
    "example": "내일 비가 올 것 같아요.",
    "example_en": "It will probably rain tomorrow.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ 것 같아요 · 어간(받침○) + 을 것 같아요 · N + 일 것 같아요",
+   "mistakes": [
+    {
+     "wrong": "내일 비가 오 것 같아요.",
+     "right": "내일 비가 올 것 같아요."
+    },
+    {
+     "wrong": "이 음식은 맛있 것 같아요.",
+     "right": "이 음식은 맛있을 것 같아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "내일 비가 올 것 같아요.",
+     "en": "It will probably rain tomorrow."
+    },
+    {
+     "s": "오늘은 좀 늦을 것 같아요.",
+     "en": "I'm afraid I'll be a bit late today."
+    }
+   ]
   },
   {
    "id": "state-eo-itda",
@@ -1153,7 +2665,28 @@
    "example": "문이 열려 있어요.",
    "example_en": "The door is open.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(자동사·피동) -아 / -어 + 있어요 · 계세요 (존대) · cf. 입고 있어요",
+   "mistakes": [
+    {
+     "wrong": "문이 열고 있어요.",
+     "right": "문이 열려 있어요."
+    },
+    {
+     "wrong": "저는 지금 의자에 앉고 있어요.",
+     "right": "저는 지금 의자에 앉아 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "문이 열려 있어요.",
+     "en": "The door is open."
+    },
+    {
+     "s": "할머니가 의자에 앉아 있어요.",
+     "en": "Grandma is sitting on the chair."
+    }
+   ]
   },
   {
    "id": "irregular-b",
@@ -1164,7 +2697,28 @@
    "example": "오늘은 추워요.",
    "example_en": "It is cold today.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "춥다 → 추워요 · 덥다 → 더워요 · 돕다 → 도와요 · 입다 · 좁다 · 잡다 (규칙)",
+   "mistakes": [
+    {
+     "wrong": "오늘은 춥어요.",
+     "right": "오늘은 추워요."
+    },
+    {
+     "wrong": "친구를 도워요.",
+     "right": "친구를 도와요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "오늘은 추워요.",
+     "en": "It is cold today."
+    },
+    {
+     "s": "김치가 매워요.",
+     "en": "The kimchi is spicy."
+    }
+   ]
   },
   {
    "id": "irregular-d",
@@ -1175,7 +2729,28 @@
    "example": "저는 음악을 들어요.",
    "example_en": "I listen to music.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "듣다 → 들어요 · 걷다 → 걸어요 · 묻다(ask) → 물어요 · 받다 · 닫다 · 묻다(bury) (규칙)",
+   "mistakes": [
+    {
+     "wrong": "저는 음악을 듣어요.",
+     "right": "저는 음악을 들어요."
+    },
+    {
+     "wrong": "모르는 것은 선생님께 묻어 보세요.",
+     "right": "모르는 것은 선생님께 물어 보세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 음악을 들어요.",
+     "en": "I listen to music."
+    },
+    {
+     "s": "공원에서 걸었어요.",
+     "en": "I walked in the park."
+    }
+   ]
   },
   {
    "id": "irregular-eu",
@@ -1186,7 +2761,28 @@
    "example": "요즘 너무 바빠요.",
    "example_en": "I am too busy these days.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "바쁘다 → 바빠요 · 아프다 → 아파요 · 예쁘다 → 예뻐요 · 쓰다 → 써요 · 크다 → 커요",
+   "mistakes": [
+    {
+     "wrong": "요즘 너무 바쁘어요.",
+     "right": "요즘 너무 바빠요."
+    },
+    {
+     "wrong": "배가 고프어요.",
+     "right": "배가 고파요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "요즘 너무 바빠요.",
+     "en": "I'm very busy these days."
+    },
+    {
+     "s": "머리가 아파요.",
+     "en": "I have a headache."
+    }
+   ]
   },
   {
    "id": "irregular-reu",
@@ -1197,7 +2793,28 @@
    "example": "저는 그 사람을 몰라요.",
    "example_en": "I don't know that person.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "모르다 → 몰라요 · 부르다 → 불러요 · 다르다 → 달라요 · 빠르다 → 빨라요 · 자르다 → 잘라요 · 고르다 → 골랐어요",
+   "mistakes": [
+    {
+     "wrong": "저는 그 사람을 모르아요.",
+     "right": "저는 그 사람을 몰라요."
+    },
+    {
+     "wrong": "노래를 부르어요.",
+     "right": "노래를 불러요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 그 사람을 몰라요.",
+     "en": "I don't know that person."
+    },
+    {
+     "s": "지하철이 더 빨라요.",
+     "en": "The subway is faster."
+    }
+   ]
   },
   {
    "id": "quote-indirect-dago",
@@ -1208,7 +2825,28 @@
    "example": "친구가 내일 온다고 해요.",
    "example_en": "My friend says he will come tomorrow.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + ㄴ다고 · 는다고 · A · 있다 · 과거 + 다고 · N + (이)라고 + 해요",
+   "mistakes": [
+    {
+     "wrong": "친구가 내일 오는다고 해요.",
+     "right": "친구가 내일 온다고 해요."
+    },
+    {
+     "wrong": "민수 씨가 바쁘라고 했어요.",
+     "right": "민수 씨가 바쁘다고 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "친구가 내일 온다고 해요.",
+     "en": "My friend says he will come tomorrow."
+    },
+    {
+     "s": "그 식당이 맛있다고 해요.",
+     "en": "I hear that restaurant is good."
+    }
+   ]
   },
   {
    "id": "quote-indirect-question",
@@ -1219,7 +2857,28 @@
    "example": "동생이 어디에 가느냐고 물어봤어요.",
    "example_en": "My sibling asked where I was going.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 느냐고 · A + (으)냐고 · N + (이)냐고 · 과거 -았냐고 / -었냐고 + 물어봤어요",
+   "mistakes": [
+    {
+     "wrong": "동생이 어디에 가요냐고 물어봤어요.",
+     "right": "동생이 어디에 가냐고 물어봤어요."
+    },
+    {
+     "wrong": "친구가 밥 먹었냐고요 했어요.",
+     "right": "친구가 밥 먹었냐고 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "동생이 어디에 가느냐고 물어봤어요.",
+     "en": "My sibling asked where I was going."
+    },
+    {
+     "s": "친구가 밥 먹었냐고 했어요.",
+     "en": "My friend asked if I had eaten."
+    }
+   ]
   },
   {
    "id": "quote-indirect-command",
@@ -1230,7 +2889,28 @@
    "example": "선생님이 책을 읽으라고 하셨어요.",
    "example_en": "The teacher told us to read the book.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(받침×·ㄹ) + 라고 · V(받침○) + 으라고 · V + 지 말라고 · 주다 → 달라고",
+   "mistakes": [
+    {
+     "wrong": "선생님이 책을 읽라고 하셨어요.",
+     "right": "선생님이 책을 읽으라고 하셨어요."
+    },
+    {
+     "wrong": "경찰이 주차하지 마라고 했어요.",
+     "right": "경찰이 주차하지 말라고 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "선생님이 책을 읽으라고 하셨어요.",
+     "en": "The teacher told us to read the book."
+    },
+    {
+     "s": "엄마가 일찍 오라고 했어요.",
+     "en": "Mom told me to come early."
+    }
+   ]
   },
   {
    "id": "quote-indirect-suggest",
@@ -1241,7 +2921,28 @@
    "example": "친구가 같이 영화를 보자고 했어요.",
    "example_en": "My friend suggested watching a movie together.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 자고 + 해요 · V + 지 말자고 해요 (부정)",
+   "mistakes": [
+    {
+     "wrong": "친구가 저에게 같이 영화를 보라고 했어요.",
+     "right": "친구가 같이 영화를 보자고 했어요."
+    },
+    {
+     "wrong": "동생이 놀러 가자지 말자고 했어요.",
+     "right": "동생이 놀러 가지 말자고 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "친구가 같이 영화를 보자고 했어요.",
+     "en": "My friend suggested watching a movie together."
+    },
+    {
+     "s": "동료가 점심을 먹자고 해요.",
+     "en": "My coworker says let's have lunch."
+    }
+   ]
   },
   {
    "id": "seems-neun-geot-gata",
@@ -1252,7 +2953,28 @@
    "example": "비가 오는 것 같아요.",
    "example_en": "It seems to be raining.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 는 것 같아요 · V(과거) · A(받침×) + ㄴ 것 같아요 · A(받침○) + 은 것 같아요 · N + 인 것 같아요",
+   "mistakes": [
+    {
+     "wrong": "비가 오는 것 같다요.",
+     "right": "비가 오는 것 같아요."
+    },
+    {
+     "wrong": "이 신발은 저한테 좀 작는 것 같아요.",
+     "right": "이 신발은 저한테 좀 작은 것 같아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 오는 것 같아요.",
+     "en": "It seems to be raining."
+    },
+    {
+     "s": "친구가 벌써 간 것 같아요.",
+     "en": "I think my friend has already left."
+    }
+   ]
   },
   {
    "id": "even-if-eodo",
@@ -1263,7 +2985,28 @@
    "example": "비가 와도 갈 거예요.",
    "example_en": "I'll go even if it rains.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 아도 · 어도 · 해도 · N + 이어도 / 여도 · 이라도 / 라도 · 아무리 + ...아도",
+   "mistakes": [
+    {
+     "wrong": "비가 오도 갈 거예요.",
+     "right": "비가 와도 갈 거예요."
+    },
+    {
+     "wrong": "아무리 바빠서도 밥은 먹어요.",
+     "right": "아무리 바빠도 밥은 먹어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 와도 갈 거예요.",
+     "en": "I'll go even if it rains."
+    },
+    {
+     "s": "아무리 바빠도 아침은 먹어요.",
+     "en": "However busy I am, I eat breakfast."
+    }
+   ]
   },
   {
    "id": "even-though-neundedo",
@@ -1274,7 +3017,28 @@
    "example": "아픈데도 학교에 갔어요.",
    "example_en": "I went to school even though I was sick.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·있다·없다 + 는데도 · A + (으)ㄴ데도 · N + 인데도",
+   "mistakes": [
+    {
+     "wrong": "아프는데도 학교에 갔어요.",
+     "right": "아픈데도 학교에 갔어요."
+    },
+    {
+     "wrong": "비가 오는데도 우산을 가져가세요.",
+     "right": "비가 오는데도 사람이 많아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "아픈데도 학교에 갔어요.",
+     "en": "I went to school even though I was sick."
+    },
+    {
+     "s": "많이 먹는데도 살이 안 쪄요.",
+     "en": "I eat a lot yet don't gain weight."
+    }
+   ]
   },
   {
    "id": "background-neunde",
@@ -1285,7 +3049,28 @@
    "example": "한국어를 공부하는데 너무 어려워요.",
    "example_en": "I study Korean, but it is too hard.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·있다·없다·과거 + 는데 · A + (으)ㄴ데 · N + 인데 + (질문 · 부탁 · 대조)",
+   "mistakes": [
+    {
+     "wrong": "한국어를 공부하는데는 너무 어려워요.",
+     "right": "한국어를 공부하는데 너무 어려워요."
+    },
+    {
+     "wrong": "저는 학생인 동생은 회사원이에요.",
+     "right": "저는 학생인데 동생은 회사원이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "한국어를 공부하는데 너무 어려워요.",
+     "en": "I'm studying Korean, and it's so hard."
+    },
+    {
+     "s": "날씨가 좋은데 산책할까요?",
+     "en": "The weather's nice, shall we walk?"
+    }
+   ]
   },
   {
    "id": "because-gi-ttaemune",
@@ -1296,7 +3081,28 @@
    "example": "비가 오기 때문에 못 갔어요.",
    "example_en": "I couldn't go because it rained.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 기 때문에 · 았기 / 었기 때문에 · N + 때문에 · N + (이)기 때문에",
+   "mistakes": [
+    {
+     "wrong": "비가 오기 때에 못 갔어요.",
+     "right": "비가 오기 때문에 못 갔어요."
+    },
+    {
+     "wrong": "학생 때문에 할인을 받아요.",
+     "right": "학생이기 때문에 할인을 받아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 오기 때문에 못 갔어요.",
+     "en": "I couldn't go because it was raining."
+    },
+    {
+     "s": "시험 때문에 바빠요.",
+     "en": "I'm busy because of the exam."
+    }
+   ]
   },
   {
    "id": "become-ge-doeda",
@@ -1307,7 +3113,28 @@
    "example": "한국에서 일하게 됐어요.",
    "example_en": "I came to work in Korea.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 게 되다 · 게 됐어요 · 게 될 거예요",
+   "mistakes": [
+    {
+     "wrong": "한국에서 일하고 됐어요.",
+     "right": "한국에서 일하게 됐어요."
+    },
+    {
+     "wrong": "그 사람을 알게 되요.",
+     "right": "그 사람을 알게 돼요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "한국에서 일하게 됐어요.",
+     "en": "I came to work in Korea."
+    },
+    {
+     "s": "매운 음식을 좋아하게 됐어요.",
+     "en": "I've come to like spicy food."
+    }
+   ]
   },
   {
    "id": "become-eojida",
@@ -1318,7 +3145,28 @@
    "example": "날씨가 따뜻해졌어요.",
    "example_en": "The weather has become warm.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "A 어간 + 아지다 · 어지다 · 해지다 · ㅂ불규칙 + 워지다",
+   "mistakes": [
+    {
+     "wrong": "날씨가 따뜻하졌어요.",
+     "right": "날씨가 따뜻해졌어요."
+    },
+    {
+     "wrong": "한국어가 쉬어졌어요.",
+     "right": "한국어가 쉬워졌어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "날씨가 따뜻해졌어요.",
+     "en": "The weather has become warm."
+    },
+    {
+     "s": "한국어가 점점 쉬워져요.",
+     "en": "Korean is getting easier."
+    }
+   ]
   },
   {
    "id": "decide-gi-ro-hada",
@@ -1329,7 +3177,28 @@
    "example": "내년에 한국에 가기로 했어요.",
    "example_en": "I decided to go to Korea next year.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 기로 하다 · 기로 했어요 · 지 않기로 했어요 · 안 V-기로 했어요",
+   "mistakes": [
+    {
+     "wrong": "내년에 한국에 가기를 했어요.",
+     "right": "내년에 한국에 가기로 했어요."
+    },
+    {
+     "wrong": "매일 운동하려고로 했어요.",
+     "right": "매일 운동하기로 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "내년에 한국에 가기로 했어요.",
+     "en": "I decided to go to Korea next year."
+    },
+    {
+     "s": "친구와 주말에 만나기로 했어요.",
+     "en": "My friend and I agreed to meet this weekend."
+    }
+   ]
   },
   {
    "id": "consider-eulkka-hada",
@@ -1340,7 +3209,28 @@
    "example": "주말에 여행을 갈까 해요.",
    "example_en": "I am thinking of taking a trip this weekend.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ까 하다 · 어간(받침○) + 을까 하다 · ㄹ어간 + 까 하다",
+   "mistakes": [
+    {
+     "wrong": "주말에 여행을 가는까 해요.",
+     "right": "주말에 여행을 갈까 해요."
+    },
+    {
+     "wrong": "저녁에 밥을 먹까 해요.",
+     "right": "저녁에 밥을 먹을까 해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "주말에 여행을 갈까 해요.",
+     "en": "I am thinking of taking a trip this weekend."
+    },
+    {
+     "s": "저녁에는 국수를 먹을까 해요.",
+     "en": "I'm considering noodles tonight."
+    }
+   ]
   },
   {
    "id": "hope-eosseumyeon-jokesseoyo",
@@ -1351,7 +3241,28 @@
    "example": "비가 그쳤으면 좋겠어요.",
    "example_en": "I hope the rain stops.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 았으면 · 었으면 · 했으면 + 좋겠어요",
+   "mistakes": [
+    {
+     "wrong": "비가 그치으면 좋겠어요.",
+     "right": "비가 그쳤으면 좋겠어요."
+    },
+    {
+     "wrong": "방학이 더 길으면 좋겠어요.",
+     "right": "방학이 더 길었으면 좋겠어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 그쳤으면 좋겠어요.",
+     "en": "I hope the rain stops."
+    },
+    {
+     "s": "방학이 더 길었으면 좋겠어요.",
+     "en": "I wish the vacation were longer."
+    }
+   ]
   },
   {
    "id": "switch-daga",
@@ -1362,7 +3273,28 @@
    "example": "길을 걷다가 친구를 만났어요.",
    "example_en": "While walking down the street I met a friend.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 다가 · 았다가 / 었다가 (완료 후 반대) · 같은 주어",
+   "mistakes": [
+    {
+     "wrong": "길을 걸어서 친구를 만났어요.",
+     "right": "길을 걷다가 친구를 만났어요."
+    },
+    {
+     "wrong": "공부하게 잠이 들었어요.",
+     "right": "공부하다가 잠이 들었어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "길을 걷다가 친구를 만났어요.",
+     "en": "While walking down the street I met a friend."
+    },
+    {
+     "s": "공부하다가 잠이 들었어요.",
+     "en": "I fell asleep while studying."
+    }
+   ]
   },
   {
    "id": "finish-eo-beorida",
@@ -1373,7 +3305,28 @@
    "example": "케이크를 다 먹어 버렸어요.",
    "example_en": "I ate the whole cake.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 아 / 어 + 버리다 · 버렸어요 · 버릴게요 · 잃어버리다",
+   "mistakes": [
+    {
+     "wrong": "케이크를 다 먹고 버렸어요.",
+     "right": "케이크를 다 먹어 버렸어요."
+    },
+    {
+     "wrong": "지갑을 잃어 버렸다요.",
+     "right": "지갑을 잃어 버렸어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "케이크를 다 먹어 버렸어요.",
+     "en": "I ate the whole cake."
+    },
+    {
+     "s": "남은 숙제는 제가 다 해 버릴게요.",
+     "en": "I will get all the remaining homework done."
+    }
+   ]
   },
   {
    "id": "offer-eo-deurilkkayo",
@@ -1384,7 +3337,28 @@
    "example": "제가 도와 드릴까요?",
    "example_en": "Shall I help you?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 아 / 어 + 드릴까요? · 제가 + V + 아 / 어 드릴까요?",
+   "mistakes": [
+    {
+     "wrong": "선생님, 제가 도와 줄까요?",
+     "right": "선생님, 제가 도와 드릴까요?"
+    },
+    {
+     "wrong": "선생님, 제가 문을 열어 주세요.",
+     "right": "선생님, 제가 문을 열어 드릴까요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "제가 도와 드릴까요?",
+     "en": "Shall I help you?"
+    },
+    {
+     "s": "짐을 들어 드릴까요?",
+     "en": "May I carry your bag?"
+    }
+   ]
   },
   {
    "id": "worry-eulkka-bwa",
@@ -1395,7 +3369,28 @@
    "example": "늦을까 봐 택시를 탔어요.",
    "example_en": "I took a taxi in case I would be late.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ까 봐 · 어간(받침○) + 을까 봐 · ㄹ어간 + 까 봐",
+   "mistakes": [
+    {
+     "wrong": "늦을까 봐서 택시를 탔어요.",
+     "right": "늦을까 봐 택시를 탔어요."
+    },
+    {
+     "wrong": "감기에 걸리까 봐 옷을 입었어요.",
+     "right": "감기에 걸릴까 봐 옷을 입었어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "늦을까 봐 택시를 탔어요.",
+     "en": "I took a taxi in case I would be late."
+    },
+    {
+     "s": "아이가 깰까 봐 조용히 말했어요.",
+     "en": "I spoke quietly so the child wouldn't wake."
+    }
+   ]
   },
   {
    "id": "in-order-to-gi-wihae",
@@ -1406,7 +3401,28 @@
    "example": "건강해지기 위해서 운동해요.",
    "example_en": "I exercise to become healthy.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 기 위해(서) · N + 을 / 를 위해(서) · V + 기 위한 + N",
+   "mistakes": [
+    {
+     "wrong": "건강해지기 때문에 운동해요.",
+     "right": "건강해지기 위해서 운동해요."
+    },
+    {
+     "wrong": "한국에서 일하기 위해요 한국어를 배워요.",
+     "right": "한국에서 일하기 위해서 한국어를 배워요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "건강해지기 위해서 운동해요.",
+     "en": "I exercise to become healthy."
+    },
+    {
+     "s": "가족을 위해 요리해요.",
+     "en": "I cook for my family."
+    }
+   ]
   },
   {
    "id": "so-that-dorok",
@@ -1417,7 +3433,28 @@
    "example": "잘 들리도록 크게 말해 주세요.",
    "example_en": "Please speak loudly so that it can be heard well.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간 + 도록 · 지 않도록 · (밤이 새도록)",
+   "mistakes": [
+    {
+     "wrong": "잘 들리게로 크게 말해 주세요.",
+     "right": "잘 들리도록 크게 말해 주세요."
+    },
+    {
+     "wrong": "늦지 않아도록 일찍 나왔어요.",
+     "right": "늦지 않도록 일찍 나왔어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "잘 들리도록 크게 말해 주세요.",
+     "en": "Please speak loudly so that it can be heard well."
+    },
+    {
+     "s": "늦지 않도록 일찍 출발해요.",
+     "en": "Let's leave early so as not to be late."
+    }
+   ]
   },
   {
    "id": "when-eul-ttae",
@@ -1428,7 +3465,28 @@
    "example": "밥을 먹을 때 텔레비전을 봐요.",
    "example_en": "I watch TV when I eat.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ 때 · 어간(받침○) + 을 때 · ㄹ어간 + 때 · N + 때 · 았을 / 었을 때",
+   "mistakes": [
+    {
+     "wrong": "밥을 먹는 때 텔레비전을 봐요.",
+     "right": "밥을 먹을 때 텔레비전을 봐요."
+    },
+    {
+     "wrong": "어리을 때 서울에 살았어요.",
+     "right": "어릴 때 서울에 살았어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "밥을 먹을 때 텔레비전을 봐요.",
+     "en": "I watch TV when I eat."
+    },
+    {
+     "s": "어릴 때 부산에 살았어요.",
+     "en": "When I was little I lived in Busan."
+    }
+   ]
   },
   {
    "id": "during-neun-dongan",
@@ -1439,7 +3497,28 @@
    "example": "제가 자는 동안 비가 왔어요.",
    "example_en": "It rained while I was sleeping.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 는 동안 · N + 동안 · A + (으)ㄴ 동안",
+   "mistakes": [
+    {
+     "wrong": "제가 자는 때문에 비가 왔어요.",
+     "right": "제가 자는 동안 비가 왔어요."
+    },
+    {
+     "wrong": "방학 동안에서 아르바이트를 했어요.",
+     "right": "방학 동안에 아르바이트를 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "제가 자는 동안 비가 왔어요.",
+     "en": "It rained while I was sleeping."
+    },
+    {
+     "s": "한 달 동안 여행했어요.",
+     "en": "I travelled for a month."
+    }
+   ]
   },
   {
    "id": "know-how-eul-jul-alda",
@@ -1450,7 +3529,28 @@
    "example": "저는 김치를 만들 줄 알아요.",
    "example_en": "I know how to make kimchi.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ 줄 알다 · 어간(받침○) + 을 줄 알다 · 줄 모르다 · ㄹ어간 + 줄",
+   "mistakes": [
+    {
+     "wrong": "저는 김치를 만들 수 알아요.",
+     "right": "저는 김치를 만들 줄 알아요."
+    },
+    {
+     "wrong": "수영하는 줄 몰라요.",
+     "right": "수영할 줄 몰라요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 김치를 만들 줄 알아요.",
+     "en": "I know how to make kimchi."
+    },
+    {
+     "s": "저는 운전할 줄 몰라요.",
+     "en": "I don't know how to drive."
+    }
+   ]
   },
   {
    "id": "probably-eul-tende",
@@ -1461,7 +3561,28 @@
    "example": "지금 바쁠 텐데 괜찮아요?",
    "example_en": "You must be busy now; is it okay?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ 텐데 · 어간(받침○) + 을 텐데 · 았을 / 었을 텐데 · N + 일 텐데",
+   "mistakes": [
+    {
+     "wrong": "지금 바쁜 텐데 괜찮아요?",
+     "right": "지금 바쁠 텐데 괜찮아요?"
+    },
+    {
+     "wrong": "길이 막히는 텐데 지하철을 타세요.",
+     "right": "길이 막힐 텐데 지하철을 타세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "지금 바쁠 텐데 괜찮아요?",
+     "en": "You must be busy now; is it okay?"
+    },
+    {
+     "s": "배고플 텐데 먼저 드세요.",
+     "en": "You must be hungry, please eat first."
+    }
+   ]
   },
   {
    "id": "you-know-janayo",
@@ -1472,7 +3593,28 @@
    "example": "어제 말했잖아요.",
    "example_en": "I told you yesterday, remember?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간 + 잖아요 · 았잖아요 / 었잖아요 · N + (이)잖아요",
+   "mistakes": [
+    {
+     "wrong": "김치는 맵잖아서요.",
+     "right": "김치는 맵잖아요."
+    },
+    {
+     "wrong": "오늘은 쉬는 날이잖다요.",
+     "right": "오늘은 쉬는 날이잖아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어제 말했잖아요.",
+     "en": "I told you yesterday, remember?"
+    },
+    {
+     "s": "오늘은 일요일이잖아요.",
+     "en": "It's Sunday, after all."
+    }
+   ]
   },
   {
    "id": "reason-geodeunyo",
@@ -1483,7 +3625,28 @@
    "example": "저는 지금 바빠요. 일이 많거든요.",
    "example_en": "I'm busy now. I have a lot of work, you see.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간 + 거든요 · 았거든요 / 었거든요 · N + (이)거든요",
+   "mistakes": [
+    {
+     "wrong": "저는 지금 바빠요. 일이 많거든.",
+     "right": "저는 지금 바빠요. 일이 많거든요."
+    },
+    {
+     "wrong": "오늘 못 가요. 약속이 있거든데요.",
+     "right": "오늘 못 가요. 약속이 있거든요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 지금 바빠요. 일이 많거든요.",
+     "en": "I'm busy now. I have a lot of work, you see."
+    },
+    {
+     "s": "못 갔어요. 감기에 걸렸거든요.",
+     "en": "I couldn't go. I had caught a cold."
+    }
+   ]
   },
   {
    "id": "promise-eulgeyo",
@@ -1494,7 +3657,28 @@
    "example": "제가 할게요.",
    "example_en": "I will do it.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ게요 · 어간(받침○) + 을게요 · ㄹ어간 + 게요 (1인칭 약속)",
+   "mistakes": [
+    {
+     "wrong": "내일 다시 올께요.",
+     "right": "내일 다시 올게요."
+    },
+    {
+     "wrong": "제가 하는게요.",
+     "right": "제가 할게요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "제가 할게요.",
+     "en": "I'll do it."
+    },
+    {
+     "s": "내일 다시 전화할게요.",
+     "en": "I'll call again tomorrow."
+    }
+   ]
   },
   {
    "id": "want-eulraeyo",
@@ -1505,7 +3689,28 @@
    "example": "저는 커피 마실래요.",
    "example_en": "I'll have coffee.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ래요 · 어간(받침○) + 을래요 · ㄹ어간 + 래요 (의사·제안)",
+   "mistakes": [
+    {
+     "wrong": "저는 커피 마실께요.",
+     "right": "저는 커피 마실래요."
+    },
+    {
+     "wrong": "뭐 먹는래요?",
+     "right": "뭐 먹을래요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 커피 마실래요.",
+     "en": "I'll have coffee."
+    },
+    {
+     "s": "같이 산책할래요?",
+     "en": "Do you want to go for a walk together?"
+    }
+   ]
   },
   {
    "id": "seems-eun-ga-boda",
@@ -1516,7 +3721,28 @@
    "example": "비가 오나 봐요.",
    "example_en": "It seems to be raining.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·있다·과거 + 나 봐요 · A + (으)ㄴ가 봐요 · N + 인가 봐요",
+   "mistakes": [
+    {
+     "wrong": "민수 씨가 많이 피곤한나 봐요.",
+     "right": "민수 씨가 많이 피곤한가 봐요."
+    },
+    {
+     "wrong": "비가 오은가 봐요.",
+     "right": "비가 오나 봐요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 오나 봐요.",
+     "en": "It seems to be raining."
+    },
+    {
+     "s": "민수 씨가 많이 바쁜가 봐요.",
+     "en": "Minsu must be very busy."
+    }
+   ]
   },
   {
    "id": "the-more-eulsurok",
@@ -1527,7 +3753,28 @@
    "example": "한국어는 공부할수록 재미있어요.",
    "example_en": "The more I study Korean, the more fun it is.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×·ㄹ) + ㄹ수록 · 어간(받침○) + 을수록 · -(으)면 -(으)ㄹ수록",
+   "mistakes": [
+    {
+     "wrong": "한국어는 공부하면록 재미있어요.",
+     "right": "한국어는 공부할수록 재미있어요."
+    },
+    {
+     "wrong": "산은 높이 올라가수록 공기가 차가워져요.",
+     "right": "산은 높이 올라갈수록 공기가 차가워져요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "한국어는 공부할수록 재미있어요.",
+     "en": "The more I study Korean, the more fun it is."
+    },
+    {
+     "s": "그 노래는 들을수록 좋아요.",
+     "en": "The more I hear that song, the more I like it."
+    }
+   ]
   },
   {
    "id": "or-ina",
@@ -1538,7 +3785,28 @@
    "example": "커피나 차를 마실래요?",
    "example_en": "Would you like coffee or tea?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침×) + 나 · N(받침○) + 이나 · 수량 + (이)나 · V + 거나",
+   "mistakes": [
+    {
+     "wrong": "커피이나 차를 마실래요?",
+     "right": "커피나 차를 마실래요?"
+    },
+    {
+     "wrong": "밥나 먹을까요?",
+     "right": "밥이나 먹을까요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "커피나 차를 마실래요?",
+     "en": "Would you like coffee or tea?"
+    },
+    {
+     "s": "사과를 열 개나 먹었어요.",
+     "en": "I ate as many as ten apples."
+    }
+   ]
   },
   {
    "id": "even-ilado",
@@ -1549,7 +3817,28 @@
    "example": "바쁘면 전화라도 해 주세요.",
    "example_en": "If you're busy, at least call me.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침×) + 라도 · N(받침○) + 이라도 · 의문사 + (이)라도",
+   "mistakes": [
+    {
+     "wrong": "바쁘면 전화이라도 해 주세요.",
+     "right": "바쁘면 전화라도 해 주세요."
+    },
+    {
+     "wrong": "시간이 없으면 물라도 마셔요.",
+     "right": "시간이 없으면 물이라도 마셔요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "바쁘면 전화라도 해 주세요.",
+     "en": "If you're busy, at least call me."
+    },
+    {
+     "s": "잠깐이라도 쉬세요.",
+     "en": "Rest, even just for a moment."
+    }
+   ]
   },
   {
    "id": "nothing-but-bakke",
@@ -1560,7 +3849,28 @@
    "example": "돈이 천 원밖에 없어요.",
    "example_en": "I have only 1,000 won.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 밖에 + 없다 · 안 + V · 못 + V · 모르다",
+   "mistakes": [
+    {
+     "wrong": "돈이 천 원밖에 있어요.",
+     "right": "돈이 천 원밖에 없어요."
+    },
+    {
+     "wrong": "한 시간밖에 잤어요.",
+     "right": "한 시간밖에 못 잤어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "돈이 천 원밖에 없어요.",
+     "en": "I have only 1,000 won."
+    },
+    {
+     "s": "한국어는 조금밖에 몰라요.",
+     "en": "I know only a little Korean."
+    }
+   ]
   },
   {
    "id": "passive-i-hi-li-gi",
@@ -1571,7 +3881,28 @@
    "example": "문이 열렸어요.",
    "example_en": "The door was opened. (It opened.)",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "보다 → 보이다 · 닫다 → 닫히다 · 열다 → 열리다 · 안다 → 안기다 (이 / 가 + 피동) · N + 에게 / 에",
+   "mistakes": [
+    {
+     "wrong": "문이 열었어요.",
+     "right": "문이 열렸어요."
+    },
+    {
+     "wrong": "도둑이 경찰에게 잡았어요.",
+     "right": "도둑이 경찰에게 잡혔어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "문이 열렸어요.",
+     "en": "The door was opened. (It opened.)"
+    },
+    {
+     "s": "산이 잘 보여요.",
+     "en": "The mountain can be seen clearly."
+    }
+   ]
   },
   {
    "id": "causative-i-hi-gi",
@@ -1582,7 +3913,28 @@
    "example": "엄마가 아이에게 밥을 먹여요.",
    "example_en": "Mom feeds the child.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 이 · 히 · 리 · 기 · 우 + 다 · 먹다 → 먹이다 · 입다 → 입히다 · 울다 → 울리다 · 웃다 → 웃기다 · 자다 → 재우다",
+   "mistakes": [
+    {
+     "wrong": "엄마가 아이에게 밥을 먹어요.",
+     "right": "엄마가 아이에게 밥을 먹여요."
+    },
+    {
+     "wrong": "아빠가 아기를 자워요.",
+     "right": "아빠가 아기를 재워요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "엄마가 아이에게 밥을 먹여요.",
+     "en": "Mom feeds the child."
+    },
+    {
+     "s": "친구가 저를 웃겼어요.",
+     "en": "My friend made me laugh."
+    }
+   ]
   },
   {
    "id": "irregular-s",
@@ -1593,7 +3945,28 @@
    "example": "감기가 나았어요.",
    "example_en": "My cold got better.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "낫다 → 나아요 · 짓다 → 지어요 · 붓다 → 부어요 · 잇다 → 이어요 · 젓다 → 저어요 · 웃다 · 씻다 · 벗다 (규칙)",
+   "mistakes": [
+    {
+     "wrong": "감기가 낫었어요.",
+     "right": "감기가 나았어요."
+    },
+    {
+     "wrong": "집을 짓았어요.",
+     "right": "집을 지었어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "감기가 나았어요.",
+     "en": "My cold got better."
+    },
+    {
+     "s": "할아버지가 집을 지었어요.",
+     "en": "Grandfather built a house."
+    }
+   ]
   },
   {
    "id": "irregular-h",
@@ -1604,7 +3977,28 @@
    "example": "네, 그래요.",
    "example_en": "Yes, it is so.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "그렇다 → 그래요 · 파랗다 → 파래요 · 까맣다 → 까매요 · 빨갛다 → 빨개요 · 하얗다 → 하얘요 · 어떻다 → 어때요",
+   "mistakes": [
+    {
+     "wrong": "하늘이 파라요.",
+     "right": "하늘이 파래요."
+    },
+    {
+     "wrong": "색이 어떻아요?",
+     "right": "색이 어때요?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "네, 그래요.",
+     "en": "Yes, it is so."
+    },
+    {
+     "s": "하늘이 파래요.",
+     "en": "The sky is blue."
+    }
+   ]
   },
   {
    "id": "irregular-l",
@@ -1615,7 +4009,28 @@
    "example": "어디에 사세요?",
    "example_en": "Where do you live?",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "ㄹ어간 + ㄴ · ㅂ · ㅅ · 오 → ㄹ 탈락 · 살다 → 사세요 · 삽니다 · 사는 · 만들다 → 만드세요 · 만드는",
+   "mistakes": [
+    {
+     "wrong": "어디에 살세요?",
+     "right": "어디에 사세요?"
+    },
+    {
+     "wrong": "저는 빵을 만들는 사람이에요.",
+     "right": "저는 빵을 만드는 사람이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어디에 사세요?",
+     "en": "Where do you live?"
+    },
+    {
+     "s": "저는 빵을 만드는 사람이에요.",
+     "en": "I am someone who makes bread."
+    }
+   ]
   },
   {
    "id": "tend-to-eun-pyeonida",
@@ -1626,7 +4041,28 @@
    "example": "저는 말이 많은 편이에요.",
    "example_en": "I tend to talk a lot.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "A + (으)ㄴ 편이에요 · V + 는 편이에요 · 잘 · 자주 + V + 는 편이에요",
+   "mistakes": [
+    {
+     "wrong": "저는 말이 많는 편이에요.",
+     "right": "저는 말이 많은 편이에요."
+    },
+    {
+     "wrong": "저는 매운 음식을 잘 먹은 편이에요.",
+     "right": "저는 매운 음식을 잘 먹는 편이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 말이 많은 편이에요.",
+     "en": "I tend to talk a lot."
+    },
+    {
+     "s": "저는 일찍 일어나는 편이에요.",
+     "en": "I tend to get up early."
+    }
+   ]
   },
   {
    "id": "in-the-middle-neun-jung",
@@ -1637,7 +4073,28 @@
    "example": "지금 밥을 먹는 중이에요.",
    "example_en": "I'm in the middle of eating.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 는 중이에요 · N + 중이에요 · 는 중이었어요 (과거)",
+   "mistakes": [
+    {
+     "wrong": "지금 밥을 먹은 중이에요.",
+     "right": "지금 밥을 먹는 중이에요."
+    },
+    {
+     "wrong": "지금 회의하는 중이다요.",
+     "right": "지금 회의하는 중이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "지금 밥을 먹는 중이에요.",
+     "en": "I'm in the middle of eating."
+    },
+    {
+     "s": "집에 가는 중이에요.",
+     "en": "I'm on my way home."
+    }
+   ]
   },
   {
    "id": "sequence-aseo",
@@ -1648,7 +4105,28 @@
    "example": "집에 가서 쉬었어요.",
    "example_en": "I went home and rested.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 아서 / 어서 (순차) · 가서 · 와서 · 만나서 · 시제 없음 · 같은 주어",
+   "mistakes": [
+    {
+     "wrong": "집에 갔어서 쉬었어요.",
+     "right": "집에 가서 쉬었어요."
+    },
+    {
+     "wrong": "손을 씻어서 잤어요.",
+     "right": "손을 씻고 잤어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "집에 가서 쉬었어요.",
+     "en": "I went home and rested."
+    },
+    {
+     "s": "사과를 씻어서 먹어요.",
+     "en": "I wash the apple and eat it."
+    }
+   ]
   },
   {
    "id": "if-you-intend-eulyeomyeon",
@@ -1659,7 +4137,28 @@
    "example": "한국에 가려면 비자가 필요해요.",
    "example_en": "If you want to go to Korea, you need a visa.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×·ㄹ) + 려면 · 어간(받침○) + 으려면 + ...아야 해요 · 필요해요",
+   "mistakes": [
+    {
+     "wrong": "한국에 가으려면 비자가 필요해요.",
+     "right": "한국에 가려면 비자가 필요해요."
+    },
+    {
+     "wrong": "좋은 자리에 앉려면 일찍 가는 게 좋아요.",
+     "right": "좋은 자리에 앉으려면 일찍 가는 게 좋아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "한국에 가려면 비자가 필요해요.",
+     "en": "If you want to go to Korea, you need a visa."
+    },
+    {
+     "s": "표를 사려면 줄을 서야 해요.",
+     "en": "If you want a ticket, you have to queue."
+    }
+   ]
   },
   {
    "id": "worth-eulmanhada",
@@ -1670,7 +4169,28 @@
    "example": "이 영화는 볼 만해요.",
    "example_en": "This movie is worth watching.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ 만하다 · 어간(받침○) + 을 만하다 · 볼 만해요 · 먹을 만해요 · 만한 + N",
+   "mistakes": [
+    {
+     "wrong": "이 영화는 볼 만하다요.",
+     "right": "이 영화는 볼 만해요."
+    },
+    {
+     "wrong": "이 영화는 볼 만에요.",
+     "right": "이 영화는 볼 만해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 영화는 볼 만해요.",
+     "en": "This movie is worth watching."
+    },
+    {
+     "s": "부산은 가 볼 만해요.",
+     "en": "Busan is worth a visit."
+    }
+   ]
   },
   {
    "id": "leave-as-is-eo-nota",
@@ -1681,7 +4201,28 @@
    "example": "창문을 열어 놓았어요.",
    "example_en": "I left the window open.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V(타동사) + 아 / 어 + 놓다 · 놓았어요 · 놓으세요 · 두다 · cf. 열려 있다",
+   "mistakes": [
+    {
+     "wrong": "창문을 열고 놓았어요.",
+     "right": "창문을 열어 놓았어요."
+    },
+    {
+     "wrong": "전화번호를 적아 놓으세요.",
+     "right": "전화번호를 적어 놓으세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "창문을 열어 놓았어요.",
+     "en": "I left the window open."
+    },
+    {
+     "s": "저녁을 만들어 놓았어요.",
+     "en": "I've made dinner ahead."
+    }
+   ]
   },
   {
    "id": "because-neun-baram-e",
@@ -1692,7 +4233,28 @@
    "example": "길이 막히는 바람에 늦었어요.",
    "example_en": "I was late because the road was jammed.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 는 바람에 + 과거 (뜻밖의 나쁜 결과) · ㄹ어간 ㄹ탈락",
+   "mistakes": [
+    {
+     "wrong": "길이 막힌 바람에 늦었어요.",
+     "right": "길이 막히는 바람에 늦었어요."
+    },
+    {
+     "wrong": "비가 오는 바람에 우산을 가져가세요.",
+     "right": "비가 오는 바람에 옷이 젖었어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "길이 막히는 바람에 늦었어요.",
+     "en": "I was late because the road was jammed."
+    },
+    {
+     "s": "휴대폰이 꺼지는 바람에 연락을 못 했어요.",
+     "en": "My phone died, so I couldn't get in touch."
+    }
+   ]
   },
   {
    "id": "thanks-to-deokbune",
@@ -1703,7 +4265,28 @@
    "example": "선생님이 도와주신 덕분에 합격했어요.",
    "example_en": "Thanks to the teacher's help, I passed.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + (으)ㄴ 덕분에 · 는 덕분에 · N + 덕분에 · 덕분에 잘 지내요",
+   "mistakes": [
+    {
+     "wrong": "선생님이 도와주신 탓에 합격했어요.",
+     "right": "선생님이 도와주신 덕분에 합격했어요."
+    },
+    {
+     "wrong": "친구들이 덕분에 한국 생활이 즐거워요.",
+     "right": "친구들 덕분에 한국 생활이 즐거워요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "선생님이 도와주신 덕분에 합격했어요.",
+     "en": "Thanks to the teacher's help, I passed."
+    },
+    {
+     "s": "덕분에 잘 지내요.",
+     "en": "I'm doing well, thank you."
+    }
+   ]
   },
   {
    "id": "blame-eun-tase",
@@ -1714,7 +4297,28 @@
    "example": "잠을 못 잔 탓에 하루 종일 피곤해요.",
    "example_en": "I'm tired all day because I couldn't sleep.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + (으)ㄴ 탓에 · 는 탓에 · N + 탓에 · 탓하다",
+   "mistakes": [
+    {
+     "wrong": "잠을 못 잔 덕분에 하루 종일 피곤해요.",
+     "right": "잠을 못 잔 탓에 하루 종일 피곤해요."
+    },
+    {
+     "wrong": "비 탓이 행사가 취소됐어요.",
+     "right": "비 탓에 행사가 취소됐어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "잠을 못 잔 탓에 하루 종일 피곤해요.",
+     "en": "I'm tired all day because I couldn't sleep."
+    },
+    {
+     "s": "비 탓에 행사가 취소됐어요.",
+     "en": "The event was cancelled due to rain."
+    }
+   ]
   },
   {
    "id": "almost-eul-ppeonhada",
@@ -1725,7 +4329,28 @@
    "example": "버스를 놓칠 뻔했어요.",
    "example_en": "I almost missed the bus.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ 뻔했어요 · 어간(받침○) + 을 뻔했어요 · 하마터면 + ... 뻔했어요",
+   "mistakes": [
+    {
+     "wrong": "버스를 놓칠 뻔해요.",
+     "right": "버스를 놓칠 뻔했어요."
+    },
+    {
+     "wrong": "약속을 잊은 뻔했어요.",
+     "right": "약속을 잊을 뻔했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "버스를 놓칠 뻔했어요.",
+     "en": "I almost missed the bus."
+    },
+    {
+     "s": "약속을 잊을 뻔했어요.",
+     "en": "I almost forgot the appointment."
+    }
+   ]
   },
   {
    "id": "not-only-eul-ppunman-anira",
@@ -1736,7 +4361,28 @@
    "example": "이 식당은 맛있을 뿐만 아니라 싸요.",
    "example_en": "This restaurant is not only delicious but also cheap.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ 뿐만 아니라 · 어간(받침○) + 을 뿐만 아니라 · N + 뿐만 아니라 + ...도",
+   "mistakes": [
+    {
+     "wrong": "이 식당은 맛있을 뿐만 아니고 싸요.",
+     "right": "이 식당은 맛있을 뿐만 아니라 싸요."
+    },
+    {
+     "wrong": "운동은 몸에 좋는 뿐만 아니라 기분에도 도움이 돼요.",
+     "right": "운동은 몸에 좋을 뿐만 아니라 기분에도 도움이 돼요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 식당은 맛있을 뿐만 아니라 싸요.",
+     "en": "This restaurant is not only delicious but also cheap."
+    },
+    {
+     "s": "한국어뿐만 아니라 중국어도 해요.",
+     "en": "I speak not just Korean but Chinese too."
+    }
+   ]
   },
   {
    "id": "on-top-of-neun-deda-ga",
@@ -1747,7 +4393,28 @@
    "example": "이 집은 넓은 데다가 깨끗해요.",
    "example_en": "This house is spacious and, on top of that, clean.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "A + (으)ㄴ 데다가 · V + 는 데다가 · N + 인 데다가 · 데다 (가 생략)",
+   "mistakes": [
+    {
+     "wrong": "이 집은 넓은 반면에다가 깨끗해요.",
+     "right": "이 집은 넓은 데다가 깨끗해요."
+    },
+    {
+     "wrong": "그 영화는 재미있는 데다가 지루했어요.",
+     "right": "그 영화는 너무 긴 데다가 지루했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 집은 넓은 데다가 깨끗해요.",
+     "en": "This house is spacious and, on top of that, clean."
+    },
+    {
+     "s": "비가 오는 데다가 바람도 불어요.",
+     "en": "It's raining, and windy on top of that."
+    }
+   ]
   },
   {
    "id": "in-state-eun-chaero",
@@ -1758,7 +4425,28 @@
    "example": "불을 켜 놓은 채로 잠들었어요.",
    "example_en": "I fell asleep with the light on.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + (으)ㄴ 채(로) · 놓은 채로 · 신은 채 · 쓴 채로",
+   "mistakes": [
+    {
+     "wrong": "불을 켜 놓는 채로 잠들었어요.",
+     "right": "불을 켜 놓은 채로 잠들었어요."
+    },
+    {
+     "wrong": "안경을 쓸 채로 세수를 했어요.",
+     "right": "안경을 쓴 채로 세수를 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "불을 켜 놓은 채로 잠들었어요.",
+     "en": "I fell asleep with the light on."
+    },
+    {
+     "s": "신발을 신은 채 들어오지 마세요.",
+     "en": "Don't come in with your shoes on."
+    }
+   ]
   },
   {
    "id": "also-eul-gyeom",
@@ -1769,7 +4457,28 @@
    "example": "운동도 할 겸 걸어서 가요.",
    "example_en": "I walk there to get some exercise as well.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ 겸 · 어간(받침○) + 을 겸 · V + ㄹ 겸 V + ㄹ 겸 · N 겸 N",
+   "mistakes": [
+    {
+     "wrong": "운동도 하는 겸 걸어서 가요.",
+     "right": "운동도 할 겸 걸어서 가요."
+    },
+    {
+     "wrong": "친구도 만나 겸 서울에 갔어요.",
+     "right": "친구도 만날 겸 서울에 갔어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "운동도 할 겸 걸어서 가요.",
+     "en": "I walk there to get some exercise as well."
+    },
+    {
+     "s": "바람도 쐴 겸 공원에 갔어요.",
+     "en": "I went to the park, also to get some air."
+    }
+   ]
   },
   {
    "id": "while-at-it-neun-gime",
@@ -1780,7 +4489,28 @@
    "example": "시장에 가는 김에 과일도 사 왔어요.",
    "example_en": "While going to the market, I also bought some fruit.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 는 김에 · (으)ㄴ 김에 · 말이 나온 김에",
+   "mistakes": [
+    {
+     "wrong": "시장에 가는 김 과일도 사 왔어요.",
+     "right": "시장에 가는 김에 과일도 사 왔어요."
+    },
+    {
+     "wrong": "서울에 오는 채에 친구를 만났어요.",
+     "right": "서울에 온 김에 친구를 만났어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "시장에 가는 김에 과일도 사 왔어요.",
+     "en": "While going to the market, I also bought some fruit."
+    },
+    {
+     "s": "서울에 온 김에 친구를 만났어요.",
+     "en": "Since I was in Seoul anyway, I met a friend."
+    }
+   ]
   },
   {
    "id": "only-eul-ppunida",
@@ -1791,7 +4521,28 @@
    "example": "저는 시키는 대로 했을 뿐이에요.",
    "example_en": "I only did as I was told.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간 + (으)ㄹ 뿐이에요 · 았을 / 었을 뿐이에요 · N + 뿐이에요",
+   "mistakes": [
+    {
+     "wrong": "저는 시키는 대로 했을 뿐이다요.",
+     "right": "저는 시키는 대로 했을 뿐이에요."
+    },
+    {
+     "wrong": "저는 이름만 들었던 뿐이에요.",
+     "right": "저는 이름만 들었을 뿐이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 시키는 대로 했을 뿐이에요.",
+     "en": "I only did as I was told."
+    },
+    {
+     "s": "그냥 궁금할 뿐이에요.",
+     "en": "I'm just curious."
+    }
+   ]
   },
   {
    "id": "pretend-neun-cheokhada",
@@ -1802,7 +4553,28 @@
    "example": "저는 자는 척했어요.",
    "example_en": "I pretended to be asleep.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 는 척하다 · 과거 V·A + (으)ㄴ 척하다 · N + 인 척하다 · 체하다",
+   "mistakes": [
+    {
+     "wrong": "저는 자는 척한다요.",
+     "right": "저는 자는 척했어요."
+    },
+    {
+     "wrong": "그는 모르는 척에요.",
+     "right": "그는 모르는 척했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 자는 척했어요.",
+     "en": "I pretended to be asleep."
+    },
+    {
+     "s": "알면서 모르는 척하지 마세요.",
+     "en": "Don't act as if you don't know."
+    }
+   ]
   },
   {
    "id": "no-way-eul-riga-eopda",
@@ -1813,7 +4585,28 @@
    "example": "그 사람이 거짓말을 할 리가 없어요.",
    "example_en": "There is no way he would lie.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ 리가 없다 · 어간(받침○) + 을 리가 없다 · 았을 / 었을 리가 없다 · ㄹ 리가 있어요?",
+   "mistakes": [
+    {
+     "wrong": "그 사람이 거짓말을 할 리를 없어요.",
+     "right": "그 사람이 거짓말을 할 리가 없어요."
+    },
+    {
+     "wrong": "벌써 도착했는 리가 없어요.",
+     "right": "벌써 도착했을 리가 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그 사람이 거짓말을 할 리가 없어요.",
+     "en": "There is no way he would lie."
+    },
+    {
+     "s": "벌써 끝났을 리가 없어요.",
+     "en": "It can't have finished already."
+    }
+   ]
   },
   {
    "id": "no-choice-eul-subakke-eopda",
@@ -1824,7 +4617,28 @@
    "example": "비가 와서 취소할 수밖에 없어요.",
    "example_en": "It's raining, so we have no choice but to cancel.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ 수밖에 없다 · 어간(받침○) + 을 수밖에 없다 · 었을 수밖에 없다",
+   "mistakes": [
+    {
+     "wrong": "비가 와서 취소할 수를 없어요.",
+     "right": "비가 와서 취소할 수밖에 없어요."
+    },
+    {
+     "wrong": "혼자 갈 수밖에 있어요.",
+     "right": "혼자 갈 수밖에 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 와서 취소할 수밖에 없어요.",
+     "en": "It's raining, so we have no choice but to cancel."
+    },
+    {
+     "s": "막차가 끊겨서 걸을 수밖에 없었어요.",
+     "en": "The last bus had gone, so I had to walk."
+    }
+   ]
   },
   {
    "id": "cannot-help-ji-aneul-su-eopda",
@@ -1835,7 +4649,28 @@
    "example": "그 소식에 놀라지 않을 수 없었어요.",
    "example_en": "I couldn't help being surprised by the news.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 지 않을 수 없다 · 지 않을 수 없었어요 · cf. -(으)ㄹ 수밖에 없다",
+   "mistakes": [
+    {
+     "wrong": "그 소식에 놀라지 않는 수 없었어요.",
+     "right": "그 소식에 놀라지 않을 수 없었어요."
+    },
+    {
+     "wrong": "웃지 않아서 수 없었어요.",
+     "right": "웃지 않을 수 없었어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그 소식에 놀라지 않을 수 없었어요.",
+     "en": "I couldn't help being surprised by the news."
+    },
+    {
+     "s": "그의 노력을 칭찬하지 않을 수 없어요.",
+     "en": "One has to praise his effort."
+    }
+   ]
   },
   {
    "id": "as-eun-daero",
@@ -1846,7 +4681,28 @@
    "example": "제가 말한 대로 하세요.",
    "example_en": "Please do as I said.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + (으)ㄴ 대로 · 는 대로 (곧) · N + 대로 · 계획대로",
+   "mistakes": [
+    {
+     "wrong": "제가 말한 때로 하세요.",
+     "right": "제가 말한 대로 하세요."
+    },
+    {
+     "wrong": "도착했는 대로 연락할게요.",
+     "right": "도착하는 대로 연락할게요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "제가 말한 대로 하세요.",
+     "en": "Please do as I said."
+    },
+    {
+     "s": "도착하는 대로 전화할게요.",
+     "en": "I'll call as soon as I arrive."
+    }
+   ]
   },
   {
    "id": "as-much-as-eun-mankeum",
@@ -1857,7 +4713,28 @@
    "example": "노력한 만큼 결과가 나와요.",
    "example_en": "Results come in proportion to the effort.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 는 만큼 · V·A(과거) + (으)ㄴ 만큼 · N + 만큼 · 그만큼",
+   "mistakes": [
+    {
+     "wrong": "노력한 동안 결과가 나와요.",
+     "right": "노력한 만큼 결과가 나와요."
+    },
+    {
+     "wrong": "먹고 싶은 만큼을 드세요.",
+     "right": "먹고 싶은 만큼 드세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "노력한 만큼 결과가 나와요.",
+     "en": "Results come in proportion to the effort."
+    },
+    {
+     "s": "먹는 만큼 운동해야 해요.",
+     "en": "You should exercise as much as you eat."
+    }
+   ]
   },
   {
    "id": "enough-to-eul-mankeum",
@@ -1868,7 +4745,28 @@
    "example": "눈물이 날 만큼 웃었어요.",
    "example_en": "I laughed so hard that I cried.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ 만큼 · 어간(받침○) + 을 만큼 · ㄹ어간 + 만큼 · = ㄹ 정도로",
+   "mistakes": [
+    {
+     "wrong": "눈물이 날 때문 웃었어요.",
+     "right": "눈물이 날 만큼 웃었어요."
+    },
+    {
+     "wrong": "목이 아플 채로 큰 소리로 응원했어요.",
+     "right": "목이 아플 만큼 큰 소리로 응원했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "눈물이 날 만큼 웃었어요.",
+     "en": "I laughed so hard that I cried."
+    },
+    {
+     "s": "놀랄 만큼 조용했어요.",
+     "en": "It was surprisingly quiet."
+    }
+   ]
   },
   {
    "id": "retrospective-deora",
@@ -1879,7 +4777,28 @@
    "example": "어제 보니까 그 사람이 참 친절하더라.",
    "example_en": "When I looked yesterday, that person was really kind.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간 + 더라 · N + (이)더라 · 더라고요 (존댓말)",
+   "mistakes": [
+    {
+     "wrong": "그 영화 정말 재미있다라.",
+     "right": "그 영화 정말 재미있더라."
+    },
+    {
+     "wrong": "거기는 사람이 많드라.",
+     "right": "거기는 사람이 많더라."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어제 보니까 그 사람이 참 친절하더라.",
+     "en": "I saw yesterday he's really kind."
+    },
+    {
+     "s": "그 영화 정말 재미있더라.",
+     "en": "That film turned out to be really fun."
+    }
+   ]
   },
   {
    "id": "retrospective-deon",
@@ -1890,7 +4809,28 @@
    "example": "제가 어릴 때 살던 집이에요.",
    "example_en": "It is the house I used to live in as a child.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 던 + N · 았던 / 었던 + N (이미 끝난 것)",
+   "mistakes": [
+    {
+     "wrong": "제가 어릴 때 사는 집이에요.",
+     "right": "제가 어릴 때 살던 집이에요."
+    },
+    {
+     "wrong": "어제 마시는 커피가 아직 책상 위에 있어요.",
+     "right": "어제 마시던 커피가 아직 책상 위에 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "제가 어릴 때 살던 집이에요.",
+     "en": "It is the house I used to live in as a child."
+    },
+    {
+     "s": "아까 마시던 커피가 어디 있어요?",
+     "en": "Where's the coffee I was drinking?"
+    }
+   ]
   },
   {
    "id": "found-out-eossdeoni",
@@ -1901,7 +4841,28 @@
    "example": "집에 왔더니 아무도 없었어요.",
    "example_en": "When I came home, nobody was there.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 았더니 · 었더니 · 했더니 (나의 행동 → 발견·결과)",
+   "mistakes": [
+    {
+     "wrong": "집에 왔더라 아무도 없었어요.",
+     "right": "집에 왔더니 아무도 없었어요."
+    },
+    {
+     "wrong": "약을 먹었으러 나았어요.",
+     "right": "약을 먹었더니 나았어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "집에 왔더니 아무도 없었어요.",
+     "en": "When I came home, nobody was there."
+    },
+    {
+     "s": "창문을 열었더니 바람이 들어왔어요.",
+     "en": "I opened the window and a breeze came in."
+    }
+   ]
   },
   {
    "id": "regret-eul-geol-geuraetda",
@@ -1912,7 +4873,28 @@
    "example": "일찍 올 걸 그랬어요.",
    "example_en": "I should have come early.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ 걸 그랬어요 · 어간(받침○) + 을 걸 그랬어요 · V + 지 말 걸 그랬어요",
+   "mistakes": [
+    {
+     "wrong": "일찍 올 껄 그랬어요.",
+     "right": "일찍 올 걸 그랬어요."
+    },
+    {
+     "wrong": "그 말은 하지 않을 걸 그랬어요.",
+     "right": "그 말은 하지 말 걸 그랬어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "일찍 올 걸 그랬어요.",
+     "en": "I should have come early."
+    },
+    {
+     "s": "우산을 가져올 걸 그랬어요.",
+     "en": "I should have brought an umbrella."
+    }
+   ]
   },
   {
    "id": "if-had-eossdeollamyeon",
@@ -1923,7 +4905,28 @@
    "example": "일찍 갔더라면 만났을 거예요.",
    "example_en": "If I had gone early, I would have met him.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 았더라면 · 었더라면 · 했더라면 + (았을 / 었을 거예요 · 았을 / 었을 텐데)",
+   "mistakes": [
+    {
+     "wrong": "일찍 가는데 만났을 거예요.",
+     "right": "일찍 갔더라면 만났을 거예요."
+    },
+    {
+     "wrong": "조금만 더 공부할수록 합격했을 거예요.",
+     "right": "조금만 더 공부했더라면 합격했을 거예요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "일찍 갔더라면 만났을 거예요.",
+     "en": "If I had gone early, I would have met him."
+    },
+    {
+     "s": "조금만 더 공부했더라면 합격했을 텐데.",
+     "en": "Had I studied a bit more, I'd have passed."
+    }
+   ]
   },
   {
    "id": "supposing-neundamyeon",
@@ -1934,7 +4937,28 @@
    "example": "제가 부자라면 집을 살 거예요.",
    "example_en": "If I were rich, I would buy a house.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + ㄴ다면 · 는다면 · A · 과거 + 다면 · N + (이)라면 · 만약 + ...다면",
+   "mistakes": [
+    {
+     "wrong": "만약 시간이 있다면서 같이 갈게요.",
+     "right": "만약 시간이 있다면 같이 갈게요."
+    },
+    {
+     "wrong": "제가 부자이면서 집을 살 거예요.",
+     "right": "제가 부자라면 집을 살 거예요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "제가 부자라면 집을 살 거예요.",
+     "en": "If I were rich, I would buy a house."
+    },
+    {
+     "s": "시간이 있다면 세계 여행을 하고 싶어요.",
+     "en": "If I had time, I'd want to travel the world."
+    }
+   ]
   },
   {
    "id": "might-eul-jido-moreuda",
@@ -1945,7 +4969,28 @@
    "example": "내일 비가 올지도 몰라요.",
    "example_en": "It might rain tomorrow.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ지도 몰라요 · 어간(받침○) + 을지도 몰라요 · 았을지도 / 었을지도 몰라요",
+   "mistakes": [
+    {
+     "wrong": "내일 비가 올 지도 몰라요.",
+     "right": "내일 비가 올지도 몰라요."
+    },
+    {
+     "wrong": "시험이 어려울지도 모라요.",
+     "right": "시험이 어려울지도 몰라요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "내일 비가 올지도 몰라요.",
+     "en": "It might rain tomorrow."
+    },
+    {
+     "s": "제가 틀렸을지도 몰라요.",
+     "en": "I could be wrong."
+    }
+   ]
   },
   {
    "id": "whether-eun-ji",
@@ -1956,7 +5001,28 @@
    "example": "어디에 가는지 몰라요.",
    "example_en": "I don't know where he is going.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·있다·없다 + 는지 · A + (으)ㄴ지 · N + (이)ㄴ지 · 과거 + 았는지 / 었는지 · 추측 + ㄹ지",
+   "mistakes": [
+    {
+     "wrong": "어디에 가는게 몰라요.",
+     "right": "어디에 가는지 몰라요."
+    },
+    {
+     "wrong": "시험이 얼마나 어렵는지 걱정이에요.",
+     "right": "시험이 얼마나 어려울지 걱정이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어디에 가는지 몰라요.",
+     "en": "I don't know where they are going."
+    },
+    {
+     "s": "얼마나 비싼지 알아요?",
+     "en": "Do you know how expensive it is?"
+    }
+   ]
   },
   {
    "id": "concession-gineun-hajiman",
@@ -1967,7 +5033,28 @@
    "example": "맛있기는 하지만 비싸요.",
    "example_en": "It is delicious, but expensive.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 기는 하지만 · 기는 했지만 · 긴 하지만 · 맛있기는 맛있지만",
+   "mistakes": [
+    {
+     "wrong": "맛있기는 하다 비싸요.",
+     "right": "맛있기는 하지만 비싸요."
+    },
+    {
+     "wrong": "어제 시험공부를 하기는 하지만 많이는 못 했어요.",
+     "right": "어제 시험공부를 하기는 했지만 많이는 못 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "맛있기는 하지만 비싸요.",
+     "en": "It is tasty, but it is expensive."
+    },
+    {
+     "s": "가고 싶기는 하지만 시간이 없어요.",
+     "en": "I do want to go, but I have no time."
+    }
+   ]
   },
   {
    "id": "whereas-eun-banmyeone",
@@ -1978,7 +5065,28 @@
    "example": "형은 조용한 반면에 동생은 활발해요.",
    "example_en": "My older brother is quiet, whereas my younger sibling is lively.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "A + (으)ㄴ 반면에 · V + 는 반면에 · N + 인 반면에 · 과거 + 은 / 었던 반면에",
+   "mistakes": [
+    {
+     "wrong": "형은 조용하면서 동생은 활발해요.",
+     "right": "형은 조용한 반면에 동생은 활발해요."
+    },
+    {
+     "wrong": "이 가게는 싼 바람에 맛이 없어요.",
+     "right": "이 가게는 싼 반면에 맛이 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "형은 조용한 반면에 동생은 활발해요.",
+     "en": "My older brother is quiet, whereas my younger sibling is lively."
+    },
+    {
+     "s": "월급은 많은 반면에 일이 힘들어요.",
+     "en": "The pay is good, but on the other hand the work is hard."
+    }
+   ]
   },
   {
    "id": "despite-eumedo-bulguhago",
@@ -1989,7 +5097,28 @@
    "example": "비가 많이 왔음에도 불구하고 사람들이 많이 왔어요.",
    "example_en": "Despite the rain, many people came.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + (으)ㅁ에도 불구하고 · N + 에도 불구하고 · -는데도 불구하고",
+   "mistakes": [
+    {
+     "wrong": "비가 왔음에도 때문에 사람들이 많이 왔어요.",
+     "right": "비가 왔음에도 불구하고 사람들이 많이 왔어요."
+    },
+    {
+     "wrong": "실패했음으로 불구하고 포기하지 않았어요.",
+     "right": "실패했음에도 불구하고 포기하지 않았어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 많이 왔음에도 불구하고 사람들이 많이 왔어요.",
+     "en": "Despite the rain, many people came."
+    },
+    {
+     "s": "바쁜 일정에도 불구하고 참석해 주셔서 감사합니다.",
+     "en": "Thank you for attending despite your busy schedule."
+    }
+   ]
   },
   {
    "id": "as-long-as-neun-han",
@@ -2000,7 +5129,28 @@
    "example": "제가 살아 있는 한 도와줄게요.",
    "example_en": "I will help you as long as I live.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·있다·없다 + 는 한 · A + (으)ㄴ 한 · 지 않는 한 (= unless)",
+   "mistakes": [
+    {
+     "wrong": "제가 살아 있는 때문 도와줄게요.",
+     "right": "제가 살아 있는 한 도와줄게요."
+    },
+    {
+     "wrong": "포기하지 않는 뿐 기회는 있어요.",
+     "right": "포기하지 않는 한 기회는 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "제가 살아 있는 한 도와줄게요.",
+     "en": "I will help you as long as I live."
+    },
+    {
+     "s": "포기하지 않는 한 기회는 있어요.",
+     "en": "As long as you don't give up, there is a chance."
+    }
+   ]
   },
   {
    "id": "in-case-eul-gyeongu",
@@ -2011,7 +5161,28 @@
    "example": "문제가 생길 경우에 연락하세요.",
    "example_en": "Please contact me in case a problem arises.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ 경우에 · 어간(받침○) + 을 경우에 · 은 경우 · N + 의 경우",
+   "mistakes": [
+    {
+     "wrong": "문제가 생길 때문에 연락하세요.",
+     "right": "문제가 생길 경우에 연락하세요."
+    },
+    {
+     "wrong": "비가 오는 경우에는 행사를 실내에서 해요.",
+     "right": "비가 올 경우에는 행사를 실내에서 해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "문제가 생길 경우에 연락하세요.",
+     "en": "Please contact me in case a problem arises."
+    },
+    {
+     "s": "비가 올 경우에는 행사를 실내에서 해요.",
+     "en": "If it rains, the event is held indoors."
+    }
+   ]
   },
   {
    "id": "need-eul-piryoga-itda",
@@ -2022,7 +5193,28 @@
    "example": "이 일은 다시 확인할 필요가 있어요.",
    "example_en": "There is a need to check this again.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ 필요가 있다 · 어간(받침○) + 을 필요가 있다 · V + ㄹ 필요(가) 없다",
+   "mistakes": [
+    {
+     "wrong": "이 일은 다시 확인할 필요를 있어요.",
+     "right": "이 일은 다시 확인할 필요가 있어요."
+    },
+    {
+     "wrong": "그렇게까지 할 필요에 없어요.",
+     "right": "그렇게까지 할 필요가 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 일은 다시 확인할 필요가 있어요.",
+     "en": "There is a need to check this again."
+    },
+    {
+     "s": "걱정할 필요 없어요.",
+     "en": "There's no need to worry."
+    }
+   ]
   },
   {
    "id": "causative-ge-hada",
@@ -2033,7 +5225,28 @@
    "example": "선생님이 학생들에게 책을 읽게 해요.",
    "example_en": "The teacher has the students read a book.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 게 하다 · (사람)에게 / 을 / 를 + V + 게 하다 · V + 지 못하게 하다",
+   "mistakes": [
+    {
+     "wrong": "선생님이 학생들에게 책을 읽려고 하셨어요.",
+     "right": "선생님이 학생들에게 책을 읽게 하셨어요."
+    },
+    {
+     "wrong": "엄마가 동생을 일찍 자러 했어요.",
+     "right": "엄마가 동생을 일찍 자게 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "선생님이 학생들에게 책을 읽게 하셨어요.",
+     "en": "The teacher had the students read a book."
+    },
+    {
+     "s": "엄마가 아이를 일찍 자게 해요.",
+     "en": "Mom makes the child go to bed early."
+    }
+   ]
   },
   {
    "id": "taking-eo-gajigo",
@@ -2044,7 +5257,28 @@
    "example": "너무 피곤해 가지고 쓰러졌어요.",
    "example_en": "I was so tired that I collapsed.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 아 / 어 + 가지고 · 해 가지고 (colloquial -아서 / -어서)",
+   "mistakes": [
+    {
+     "wrong": "너무 피곤해 가저고 쓰러졌어요.",
+     "right": "너무 피곤해 가지고 쓰러졌어요."
+    },
+    {
+     "wrong": "길이 많이 막혔어 가지고 늦었어요.",
+     "right": "길이 많이 막혀 가지고 늦었어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "너무 피곤해 가지고 쓰러졌어요.",
+     "en": "I was so tired that I collapsed."
+    },
+    {
+     "s": "돈을 모아 가지고 여행 갈 거예요.",
+     "en": "I'll save up and go travelling with it."
+    }
+   ]
   },
   {
    "id": "looks-as-if-eun-deushada",
@@ -2055,7 +5289,28 @@
    "example": "그 사람은 화가 난 듯해요.",
    "example_en": "He seems to be angry.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "A + (으)ㄴ 듯하다 · V + 는 듯하다 · 추측 + (으)ㄹ 듯하다 · 과거 + 은 듯하다",
+   "mistakes": [
+    {
+     "wrong": "그 사람은 화가 난 듯이요.",
+     "right": "그 사람은 화가 난 듯해요."
+    },
+    {
+     "wrong": "비가 올 듯하다요.",
+     "right": "비가 올 듯해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그 사람은 화가 난 듯해요.",
+     "en": "He looks as if he is angry."
+    },
+    {
+     "s": "밖에 비가 오는 듯해요.",
+     "en": "It appears to be raining outside."
+    }
+   ]
   },
   {
    "id": "plain-form-handa",
@@ -2066,7 +5321,28 @@
    "example": "나는 매일 아침 운동한다.",
    "example_en": "I exercise every morning.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + ㄴ다 · 는다 · A·있다·없다 + 다 · N + (이)다 (일기·기사체)",
+   "mistakes": [
+    {
+     "wrong": "나는 매일 아침 운동합니다.",
+     "right": "나는 매일 아침 운동한다."
+    },
+    {
+     "wrong": "겨울은 춥는다.",
+     "right": "겨울은 춥다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "나는 매일 아침 운동한다.",
+     "en": "I exercise every morning."
+    },
+    {
+     "s": "겨울은 춥다.",
+     "en": "Winter is cold."
+    }
+   ]
   },
   {
    "id": "plain-past-eossda",
@@ -2077,7 +5353,28 @@
    "example": "나는 어제 영화를 봤다.",
    "example_en": "I watched a movie yesterday.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 았다 · 었다 · 했다 · N + 이었다 / 였다",
+   "mistakes": [
+    {
+     "wrong": "나는 어제 영화를 봤어요 (일기).",
+     "right": "나는 어제 영화를 봤다."
+    },
+    {
+     "wrong": "그는 일찍 집에 오았다.",
+     "right": "그는 일찍 집에 왔다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "나는 어제 영화를 봤다.",
+     "en": "I watched a movie yesterday."
+    },
+    {
+     "s": "날씨가 정말 좋았다.",
+     "en": "The weather was really nice."
+    }
+   ]
   },
   {
    "id": "as-euroseo",
@@ -2088,7 +5385,28 @@
    "example": "저는 학생으로서 최선을 다해요.",
    "example_en": "As a student, I do my best.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + (으)로서 (자격·신분) · N + (으)로써 (수단·도구)",
+   "mistakes": [
+    {
+     "wrong": "칼로서 과일을 잘라요.",
+     "right": "칼로써 과일을 잘라요."
+    },
+    {
+     "wrong": "저는 학생으로써 최선을 다해요.",
+     "right": "저는 학생으로서 최선을 다해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 학생으로서 최선을 다해요.",
+     "en": "As a student, I do my best."
+    },
+    {
+     "s": "대화로써 문제를 해결해요.",
+     "en": "We solve problems through dialogue."
+    }
+   ]
   },
   {
    "id": "about-e-daehaeseo",
@@ -2099,7 +5417,28 @@
    "example": "한국 문화에 대해서 이야기했어요.",
    "example_en": "We talked about Korean culture.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 에 대해서 · 에 대해 · 에 관해서 · 에 관해 (명사 앞: 에 대한 · 에 관한)",
+   "mistakes": [
+    {
+     "wrong": "한국 문화에게 대해서 이야기했어요.",
+     "right": "한국 문화에 대해서 이야기했어요."
+    },
+    {
+     "wrong": "역사에 대해서 책을 읽었어요.",
+     "right": "역사에 대한 책을 읽었어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "한국 문화에 대해서 이야기했어요.",
+     "en": "We talked about Korean culture."
+    },
+    {
+     "s": "환경 문제에 관해서 발표해요.",
+     "en": "I give a presentation on environmental issues."
+    }
+   ]
   },
   {
    "id": "negation-ani",
@@ -2110,7 +5449,28 @@
    "example": "저는 학생이 아니에요.",
    "example_en": "I am not a student.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N(받침○) + 이 아니에요 · N(받침×) + 가 아니에요",
+   "mistakes": [
+    {
+     "wrong": "저는 학생을 아니에요.",
+     "right": "저는 학생이 아니에요."
+    },
+    {
+     "wrong": "저는 학생이 아니예요.",
+     "right": "저는 학생이 아니에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 학생이 아니에요.",
+     "en": "I am not a student."
+    },
+    {
+     "s": "이건 제 가방이 아니에요.",
+     "en": "This is not my bag."
+    }
+   ]
   },
   {
    "id": "not-only-eul-ppundeoreo",
@@ -2121,7 +5481,28 @@
    "example": "이 식당은 음식이 맛있을뿐더러 값도 싸요.",
    "example_en": "The food here is not only tasty but also cheap.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "A·V 어간(받침×) + ㄹ뿐더러 · 어간(받침○) + 을뿐더러 · (도·까지)",
+   "mistakes": [
+    {
+     "wrong": "이 식당은 음식이 맛있기는커녕 값도 싸요.",
+     "right": "이 식당은 음식이 맛있을뿐더러 값도 싸요."
+    },
+    {
+     "wrong": "그는 영어를 잘할지언정 중국어도 잘해요.",
+     "right": "그는 영어를 잘할뿐더러 중국어도 잘해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 식당은 음식이 맛있을뿐더러 값도 싸요.",
+     "en": "The food here is not only tasty but also cheap."
+    },
+    {
+     "s": "그는 영어를 잘할뿐더러 중국어도 잘해요.",
+     "en": "He speaks not only English but also Chinese well."
+    }
+   ]
   },
   {
    "id": "far-from-gineun-keonyeong",
@@ -2132,7 +5513,28 @@
    "example": "바빠서 여행은커녕 산책도 못 해요.",
    "example_en": "I am so busy that I cannot even take a walk, let alone travel.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "N + 은커녕 · 는커녕 · V 어간 + 기는커녕 (+ 도 · 조차 · 오히려)",
+   "mistakes": [
+    {
+     "wrong": "바빠서 여행은 커녕 산책도 못 해요.",
+     "right": "바빠서 여행은커녕 산책도 못 해요."
+    },
+    {
+     "wrong": "그 사람은 도와주기조차 오히려 방해만 했어요.",
+     "right": "그 사람은 도와주기는커녕 오히려 방해만 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "바빠서 여행은커녕 산책도 못 해요.",
+     "en": "I am so busy that I cannot even take a walk, let alone travel."
+    },
+    {
+     "s": "도와주기는커녕 방해만 했어요.",
+     "en": "Far from helping, they only got in the way."
+    }
+   ]
   },
   {
    "id": "even-though-eul-jieonjeong",
@@ -2143,7 +5545,28 @@
    "example": "실패할지언정 포기하지는 않겠습니다.",
    "example_en": "I may fail, but I will not give up.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ지언정 · 어간(받침○) + 을지언정 (+ 차라리 · 비록)",
+   "mistakes": [
+    {
+     "wrong": "실패할뿐더러 포기하지는 않겠습니다.",
+     "right": "실패할지언정 포기하지는 않겠습니다."
+    },
+    {
+     "wrong": "몸은 멀리 있을수록 마음은 늘 함께예요.",
+     "right": "몸은 멀리 있을지언정 마음은 늘 함께예요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "실패할지언정 포기하지는 않겠습니다.",
+     "en": "I may fail, but I will not give up."
+    },
+    {
+     "s": "몸은 멀리 있을지언정 마음은 늘 함께예요.",
+     "en": "We may be far apart, but our hearts are together."
+    }
+   ]
   },
   {
    "id": "while-also-neun-hanpyeon",
@@ -2154,7 +5577,28 @@
    "example": "그는 회사에 다니는 한편 대학원에서 공부도 해요.",
    "example_en": "He works at a company and also studies at graduate school.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 는 한편 · A + (으)ㄴ 한편 (+ 도 · 또한)",
+   "mistakes": [
+    {
+     "wrong": "그는 회사에 다니는 바람에 대학원에서 공부도 해요.",
+     "right": "그는 회사에 다니는 한편 대학원에서 공부도 해요."
+    },
+    {
+     "wrong": "새 제품이 인기를 끌는 한편 문제점도 지적되고 있어요.",
+     "right": "새 제품이 인기를 끄는 한편 문제점도 지적되고 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그는 회사에 다니는 한편 대학원에서 공부도 해요.",
+     "en": "He works at a company and also studies at graduate school."
+    },
+    {
+     "s": "정부는 물가를 안정시키는 한편 일자리도 늘리겠다고 밝혔어요.",
+     "en": "The government said it would stabilise prices and also add jobs."
+    }
+   ]
   },
   {
    "id": "in-step-eume-ttara",
@@ -2165,7 +5609,28 @@
    "example": "기술이 발달함에 따라 생활이 편리해졌어요.",
    "example_en": "As technology developed, life became more convenient.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + (으)ㅁ에 따라 · 함에 따라 · N + 에 따라 (= depending on)",
+   "mistakes": [
+    {
+     "wrong": "기술이 발달하기 마련 생활이 편리해졌어요.",
+     "right": "기술이 발달함에 따라 생활이 편리해졌어요."
+    },
+    {
+     "wrong": "나이가 들음에 따라 취미도 달라져요.",
+     "right": "나이가 듦에 따라 취미도 달라져요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "기술이 발달함에 따라 생활이 편리해졌어요.",
+     "en": "As technology developed, life became more convenient."
+    },
+    {
+     "s": "나이가 듦에 따라 취미도 달라져요.",
+     "en": "Hobbies change as we age."
+    }
+   ]
   },
   {
    "id": "now-that-neun-isang",
@@ -2176,7 +5641,28 @@
    "example": "약속한 이상 꼭 지켜야지요.",
    "example_en": "Now that you have promised, you really have to keep it.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + 는 이상 · 은 이상 · A + (으)ㄴ 이상 · N + 인 이상",
+   "mistakes": [
+    {
+     "wrong": "약속한 채 꼭 지켜야지요.",
+     "right": "약속한 이상 꼭 지켜야지요."
+    },
+    {
+     "wrong": "이 회사에 다니던 이상 규칙을 따라야 합니다.",
+     "right": "이 회사에 다니는 이상 규칙을 따라야 합니다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "약속한 이상 꼭 지켜야지요.",
+     "en": "Now that you have promised, you really have to keep it."
+    },
+    {
+     "s": "학생인 이상 공부를 게을리하면 안 돼요.",
+     "en": "As a student you mustn't neglect study."
+    }
+   ]
   },
   {
    "id": "bound-to-gi-maryeon",
@@ -2187,7 +5673,28 @@
    "example": "누구나 실수하기 마련이에요.",
    "example_en": "Everyone is bound to make mistakes.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간 + 기 마련이다 · 게 마련이다 (일반적 사실)",
+   "mistakes": [
+    {
+     "wrong": "누구나 실수하기 마저이에요.",
+     "right": "누구나 실수하기 마련이에요."
+    },
+    {
+     "wrong": "겨울이 가면 봄이 오는 마련이다.",
+     "right": "겨울이 가면 봄이 오기 마련이다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "누구나 실수하기 마련이에요.",
+     "en": "Everyone is bound to make mistakes."
+    },
+    {
+     "s": "겨울이 가면 봄이 오기 마련이다.",
+     "en": "When winter goes, spring is bound to come."
+    }
+   ]
   },
   {
    "id": "so-much-that-eun-nameoji",
@@ -2198,7 +5705,28 @@
    "example": "너무 긴장한 나머지 제 이름을 잊어버렸어요.",
    "example_en": "I was so nervous that I forgot my own name.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + (으)ㄴ 나머지 (과도한 감정·행동 → 뜻밖의 결과)",
+   "mistakes": [
+    {
+     "wrong": "너무 긴장한 이상 제 이름을 잊어버렸어요.",
+     "right": "너무 긴장한 나머지 제 이름을 잊어버렸어요."
+    },
+    {
+     "wrong": "시험에만 신경을 쓸 나머지 건강을 해쳤어요.",
+     "right": "시험에만 신경을 쓴 나머지 건강을 해쳤어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "너무 긴장한 나머지 제 이름을 잊어버렸어요.",
+     "en": "I was so nervous that I forgot my own name."
+    },
+    {
+     "s": "너무 기쁜 나머지 눈물이 났어요.",
+     "en": "I was so happy that tears came."
+    }
+   ]
   },
   {
    "id": "plausible-eul-beophada",
@@ -2209,7 +5737,28 @@
    "example": "그 이야기는 사실일 법해요.",
    "example_en": "That story could well be true.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ 법하다 · 어간(받침○) + 을 법하다 · 법한데",
+   "mistakes": [
+    {
+     "wrong": "그 이야기는 사실일 법인해요.",
+     "right": "그 이야기는 사실일 법해요."
+    },
+    {
+     "wrong": "화를 낼 법을 한데 그는 웃기만 했어요.",
+     "right": "화를 낼 법한데 그는 웃기만 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그 이야기는 사실일 법해요.",
+     "en": "That story could well be true."
+    },
+    {
+     "s": "화를 낼 법한데 그는 웃기만 했어요.",
+     "en": "You'd expect anger, but he only smiled."
+    }
+   ]
   },
   {
    "id": "formal-reason-eumeuro",
@@ -2220,7 +5769,28 @@
    "example": "비가 많이 오므로 야외 행사를 취소합니다.",
    "example_en": "As it is raining heavily, the outdoor event is cancelled.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + 므로 · 어간(받침○) + 으므로 · 었으므로 (공식 이유)",
+   "mistakes": [
+    {
+     "wrong": "비가 많이 오느라 야외 행사를 취소합니다.",
+     "right": "비가 많이 오므로 야외 행사를 취소합니다."
+    },
+    {
+     "wrong": "위험하려고 들어가지 마십시오.",
+     "right": "위험하므로 들어가지 마십시오."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 많이 오므로 야외 행사를 취소합니다.",
+     "en": "As it is raining heavily, the outdoor event is cancelled."
+    },
+    {
+     "s": "위험하므로 들어가지 마십시오.",
+     "en": "It is dangerous; do not enter."
+    }
+   ]
   },
   {
    "id": "even-if-eul-mangjeong",
@@ -2231,7 +5801,28 @@
    "example": "굶을망정 남의 도움은 받지 않겠어요.",
    "example_en": "I would go hungry before I accepted help from others.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ망정 · 어간(받침○) + 을망정 (+ 비록 · 아무리 · 차라리)",
+   "mistakes": [
+    {
+     "wrong": "비록 가난하길망정 마음만은 부자예요.",
+     "right": "비록 가난할망정 마음만은 부자예요."
+    },
+    {
+     "wrong": "아무리 굶을수록 남의 물건에는 손대지 않겠어요.",
+     "right": "아무리 굶을망정 남의 물건에는 손대지 않겠어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비록 가난할망정 마음만은 부자예요.",
+     "en": "I may be poor, but at least my heart is rich."
+    },
+    {
+     "s": "굶을망정 남의 도움은 받지 않겠어요.",
+     "en": "I'd go hungry before accepting help from others."
+    }
+   ]
   },
   {
    "id": "besides-geoniwa",
@@ -2242,7 +5833,28 @@
    "example": "그 사람은 실력도 뛰어나거니와 성격도 좋습니다.",
    "example_en": "He is not only highly skilled but also good-natured.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간 + 거니와 · 었거니와 · N + (이)거니와 (+ 도 … 도)",
+   "mistakes": [
+    {
+     "wrong": "그 사람은 실력도 뛰어나거니는 성격도 좋습니다.",
+     "right": "그 사람은 실력도 뛰어나거니와 성격도 좋습니다."
+    },
+    {
+     "wrong": "이 책은 내용이 알차므로 디자인도 아름답습니다.",
+     "right": "이 책은 내용이 알차거니와 디자인도 아름답습니다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그 사람은 실력도 뛰어나거니와 성격도 좋습니다.",
+     "en": "He is not only highly skilled but also good-natured."
+    },
+    {
+     "s": "그는 노래도 잘하거니와 춤도 잘 춰요.",
+     "en": "He sings well and dances well too."
+    }
+   ]
   },
   {
    "id": "even-if-eun-deul",
@@ -2253,7 +5865,28 @@
    "example": "후회한들 소용없어요.",
    "example_en": "Even if you regret it, it is no use.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄴ들 · 어간(받침○) + 은들 · N + 인들 (ㄹ탈락: 안들·산들)",
+   "mistakes": [
+    {
+     "wrong": "후회하는들 소용없어요.",
+     "right": "후회한들 소용없어요."
+    },
+    {
+     "wrong": "아무리 좋은 약을 사는들 안 먹으면 효과가 없지요.",
+     "right": "아무리 좋은 약을 산들 안 먹으면 효과가 없지요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "후회한들 소용없어요.",
+     "en": "Even if you regret it, it is no use."
+    },
+    {
+     "s": "지금 가 본들 이미 문을 닫았을 거예요.",
+     "en": "Even if I go now, it will already be closed."
+    }
+   ]
   },
   {
    "id": "unable-da-motae",
@@ -2264,7 +5897,28 @@
    "example": "참다 못해 화를 냈어요.",
    "example_en": "Unable to hold back any longer, I lost my temper.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 다 못해 · 다가 못해 (+ 더니 · 까지 · 기까지 하다)",
+   "mistakes": [
+    {
+     "wrong": "그는 동생의 거짓말을 참았다 못해 화를 냈어요.",
+     "right": "그는 동생의 거짓말을 참다 못해 화를 냈어요."
+    },
+    {
+     "wrong": "한 시간을 기다리고 못해 제가 먼저 전화를 걸었어요.",
+     "right": "한 시간을 기다리다 못해 제가 먼저 전화를 걸었어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "참다 못해 화를 냈어요.",
+     "en": "Unable to hold back any longer, I lost my temper."
+    },
+    {
+     "s": "그의 태도는 불친절하다 못해 무례하기까지 했어요.",
+     "en": "His attitude was not just unfriendly but even rude."
+    }
+   ]
   },
   {
    "id": "keep-doing-noramyeon",
@@ -2275,7 +5929,28 @@
    "example": "이 길을 걷노라면 어린 시절이 떠올라요.",
    "example_en": "Walking down this road brings back my childhood.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간 + 노라면 (시제 없음 · 이다 불가)",
+   "mistakes": [
+    {
+     "wrong": "이 길을 걷느라면 어린 시절이 떠올라요.",
+     "right": "이 길을 걷노라면 어린 시절이 떠올라요."
+    },
+    {
+     "wrong": "살아가노라서 좋은 날도 오겠지요.",
+     "right": "살아가노라면 좋은 날도 오겠지요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 길을 걷노라면 어린 시절이 떠올라요.",
+     "en": "Walking down this road brings back my childhood."
+    },
+    {
+     "s": "살아가노라면 좋은 날도 오겠지요.",
+     "en": "If we keep on living, good days will come too."
+    }
+   ]
   },
   {
    "id": "lest-eul-sera",
@@ -2286,7 +5961,28 @@
    "example": "아기가 깰세라 살금살금 걸었어요.",
    "example_en": "I walked on tiptoe so the baby would not wake.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ세라 · 어간(받침○) + 을세라 (시제 없음)",
+   "mistakes": [
+    {
+     "wrong": "아기가 깰까세라 살금살금 걸었어요.",
+     "right": "아기가 깰세라 살금살금 걸었어요."
+    },
+    {
+     "wrong": "넘어졌세라 아이의 손을 꼭 잡았어요.",
+     "right": "넘어질세라 아이의 손을 꼭 잡았어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "아기가 깰세라 살금살금 걸었어요.",
+     "en": "I walked on tiptoe so the baby would not wake."
+    },
+    {
+     "s": "넘어질세라 아이의 손을 꼭 잡았어요.",
+     "en": "I held the child's hand tightly so that he would not fall."
+    }
+   ]
   },
   {
    "id": "as-i-see-geondae",
@@ -2297,7 +5993,28 @@
    "example": "제가 보건대 이 계획은 무리가 있습니다.",
    "example_en": "In my view, this plan is unrealistic.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "생각하다·보다·듣다·바라다 어간 + 건대 (공식 서두)",
+   "mistakes": [
+    {
+     "wrong": "제가 보건데 이 계획은 무리가 있습니다.",
+     "right": "제가 보건대 이 계획은 무리가 있습니다."
+    },
+    {
+     "wrong": "생각하거든 그의 말이 옳은 듯합니다.",
+     "right": "생각하건대 그의 말이 옳은 듯합니다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "제가 보건대 이 계획은 무리가 있습니다.",
+     "en": "In my view, this plan is unrealistic."
+    },
+    {
+     "s": "바라건대 올해에는 모든 가정에 평화가 깃들기를.",
+     "en": "I hope that this year peace will settle on every family."
+    }
+   ]
   },
   {
    "id": "only-eul-ttareumida",
@@ -2308,7 +6025,28 @@
    "example": "도와주셔서 그저 감사할 따름입니다.",
    "example_en": "I can only say thank you for your help.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + (으)ㄹ 따름이다 · N + 일 따름이다 (+ 그저)",
+   "mistakes": [
+    {
+     "wrong": "도와주셔서 그저 감사하는 따름입니다.",
+     "right": "도와주셔서 그저 감사할 따름입니다."
+    },
+    {
+     "wrong": "이렇게 큰 상을 받다니 그저 영광인 따름입니다.",
+     "right": "이렇게 큰 상을 받다니 그저 영광일 따름입니다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "도와주셔서 그저 감사할 따름입니다.",
+     "en": "I can only say thank you for your help."
+    },
+    {
+     "s": "이제는 결과를 기다릴 따름입니다.",
+     "en": "All that is left now is to wait for the result."
+    }
+   ]
   },
   {
    "id": "to-the-point-eul-jigyeong",
@@ -2319,7 +6057,28 @@
    "example": "일이 너무 많아서 쓰러질 지경이에요.",
    "example_en": "I have so much work that I am about to collapse.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ 지경이다 · 어간(받침○) + 을 지경이다 (+ 아서 / 어서)",
+   "mistakes": [
+    {
+     "wrong": "일이 너무 많아서 쓰러질 겨를이에요.",
+     "right": "일이 너무 많아서 쓰러질 지경이에요."
+    },
+    {
+     "wrong": "배가 너무 고파서 죽 지경이에요.",
+     "right": "배가 너무 고파서 죽을 지경이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "일이 너무 많아서 쓰러질 지경이에요.",
+     "en": "I have so much work that I am about to collapse."
+    },
+    {
+     "s": "배가 너무 고파서 죽을 지경이에요.",
+     "en": "I am so hungry I could die."
+    }
+   ]
   },
   {
    "id": "good-thing-gie-mangjeongiji",
@@ -2330,7 +6089,28 @@
    "example": "우산을 가져왔기에 망정이지 비를 다 맞을 뻔했어요.",
    "example_en": "It's lucky I brought an umbrella; I'd have got soaked.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 았 / 었기에 망정이지 + 뻔했다 · 았을 거예요",
+   "mistakes": [
+    {
+     "wrong": "우산을 가져왔기에 망정은 비를 다 맞을 뻔했어요.",
+     "right": "우산을 가져왔기에 망정이지 비를 다 맞을 뻔했어요."
+    },
+    {
+     "wrong": "일찍 출발했기에 망정이지 비행기를 놓칠 뻔해요.",
+     "right": "일찍 출발했기에 망정이지 비행기를 놓칠 뻔했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "우산을 가져왔기에 망정이지 비를 다 맞을 뻔했어요.",
+     "en": "It's lucky I brought an umbrella; I'd have got soaked."
+    },
+    {
+     "s": "일찍 출발했기에 망정이지 비행기를 놓칠 뻔했어요.",
+     "en": "It's a good thing we left early; we nearly missed the flight."
+    }
+   ]
   }
  ]
 }

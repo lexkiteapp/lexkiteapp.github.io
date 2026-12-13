@@ -113,6 +113,9 @@ jobs:
       - name: Cuộc gọi AI fr (W4) – 24 cuộc A1–C1, một xưng hô tu|vous mỗi cuộc, LanguageTool 0 lỗi trên lời nói/câu mẫu/phản hồi
         if: ${{ matrix.tl == 'fr' }}
         run: node scripts/target/calls-check.mjs --tl fr --lt
+      - name: Truyện ngắn fr – lược đồ + 15 ngôn ngữ + người nói khớp câu hỏi, LanguageTool 0 lỗi (docs/specs/target-stories.md)
+        if: ${{ matrix.tl == 'fr' }}
+        run: node scripts/target/stories-check.mjs --tl fr --lt --min 8
       - uses: actions/cache/save@v4
         if: ${{ always() && hashFiles('.lt-cache/clean.txt') != '' }}
         with: { path: .lt-cache, key: 'lt-${{ matrix.tl }}-${{ github.run_id }}-${{ github.run_attempt }}' }

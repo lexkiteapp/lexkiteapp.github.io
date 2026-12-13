@@ -51,7 +51,8 @@ broken('8 thiếu văn bản nguồn đã lưu', B => {}, /thiếu content/, { s
 broken('8 lô reviewed thiếu review', B => { delete B.review; }, /review/);
 broken('8 CREDITS.md cũ', B => {}, /CREDITS/, { credits: 'cũ' });
 // gói: chỉ lô reviewed
-{ const s = clone(); s[N].status = 'draft'; delete s[N].review; const p = pack(s); ok(!Object.keys(p.files).length && !Object.keys(p.ui).length, 'lô draft không vào gói'); }
+{ const s = clone(); for (const n in s) { s[n].status = 'draft'; delete s[n].review; } const p = pack(s); ok(!Object.keys(p.files).length && !Object.keys(p.ui).length, 'lô draft không vào gói'); }
+{ const s = clone(); s[N].status = 'draft'; delete s[N].review; const d = pack(s).files['x-TOPIK2-dk.js'] || ''; ok(!s[N].passages.some(p => d.includes(JSON.stringify(p.pid))), 'lô draft không vào gói (kể cả khi lô khác cùng cấp reviewed)'); }
 { const p = pack(all); ok(p.files['x-TOPIK2-dk.js']?.startsWith('self.KOX=') && p.lv.TOPIK2.dk === 1 && !p.lv.TOPIK1 && L15.every(l => Object.keys(p.ui[l].dkwhy).length === st.TOPIK2.items), 'gói TOPIK2: x-TOPIK2-dk.js (KOX) + cờ dk + dkwhy 15 ngôn ngữ, TOPIK1 không có'); }
 ok(fs.readFileSync('web/packs/tl/ko/drill/x-TOPIK2.js', 'utf8').includes('"dk":1') && !fs.readFileSync('web/packs/tl/ko/drill/x-TOPIK1.js', 'utf8').includes('"dk"'), 'x-TOPIK2.js có cờ dk, x-TOPIK1.js không (UI suy đường dẫn x-TOPIK2-dk.js trong cpack, web/js không đổi)');
 

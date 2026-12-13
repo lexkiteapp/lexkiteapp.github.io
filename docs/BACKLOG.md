@@ -6,6 +6,7 @@
 Thứ tự = ưu tiên. Quy trình làm theo [PLAYBOOK.md](archive/PLAYBOOK.md), chuẩn công nghệ theo [TECH-RADAR.md](TECH-RADAR.md).
 
 ## Đang làm / làm tiếp
+- **City S06 còn mở (13/12/2026)**: 68/144 câu quiz (12 tập) dùng `explain` dự phòng dạng `The answer is "…".` (script gốc không có lời giải) – viết lại lời giải đúng nghĩa cho từng câu (không nới cổng content-qa); danh sách = câu có `explain` bắt đầu bằng `The answer is` trong `content/stories/city-s06-e*.json`.
 Đã xong thêm 15/10 tối: gói bảo mật (rate-limit biên, headers A+), gia cố kiến trúc (32 nhóm đồng bộ, persist, đệm từ điển IndexedDB, pull 2 bước, onCleanup), SEO blog (liên kết nội bộ + bản quyền), tinh chỉnh add-on (loa + chấm FSRS, ô tra, bóng đổ, cuộn), ảnh minh họa qua proxy /api/img, nghĩa theo từ loại.
 00000. ✓ **Ngữ pháp thi cử** (2.6.214–215) – (1) tab lọc Tất cả · Trọng tâm IELTS 7.0+ (15 bài) · TOEIC Part 5&6 (12 bài) kèm tiến độ nhóm; (2) "✍️ Thử thách tự đặt câu" trong mỗi bài – kiểm tra bằng regex structures.js, đúng → tô xanh +15 XP + lưu câu; (3) add-on: bôi đen câu nhận diện cấu trúc → nút "📖 Học bài: …" mở #/grammar/<id>.
 0000. ✓ **Đợt toàn cầu** (chia sẻ bộ thẻ, gạch chân học thuật, phím tắt YouTube A/S/D). Ghi chú gốc: (1) Chia sẻ bộ thẻ qua link nén (#/deck?share=…) + xem trước + "Thêm vào lộ trình FSRS"; (2) add-on gạch chân từ học thuật B2–C2 (AWL/NAWL/CEFR) trên mọi trang, bật mặc định, tắt được; (3) phím tắt phụ đề YouTube A (câu trước) / D (câu sau) / S (lặp câu) / Space.

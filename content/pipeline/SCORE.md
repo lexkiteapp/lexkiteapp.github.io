@@ -54,7 +54,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | bài B2 | 30 / 27 | 100% | 8 |
 | bài C1 | 20 / 15 | 100% | 8 |
 | bài C2 (chưa làm) | 16 / 10 | 100% | 8 |
-| trắc nghiệm | 3008 / 3000 | 100% | 20 |
+| trắc nghiệm | 3043 / 3000 | 100% | 20 |
 | tự luận | 3016 / 3000 | 100% | 20 |
 | kho điểm ngữ pháp | 300 / 300 | 100% | 12 |
 | điểm đã có bài đúng cấp | 300 / 300 | 100% | 12 |
@@ -116,7 +116,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | đáp án cân bằng vị trí (lệch ≤ 3 %) | 100 / 100 | 100% | 15 |
 | đáp án đúng không lộ qua độ dài (≤ 10 %) | 100 / 100 | 100% | 20 |
-| lời giải riêng từng câu (rập khuôn ≤ 2 %) | 97.9 / 100 | 98% | 15 |
+| lời giải riêng từng câu (rập khuôn ≤ 2 %) | 98 / 100 | 98% | 15 |
 | không trùng câu / đáp án nhiễu trùng | 95.1 / 100 | 95% | 15 |
 | qua giám khảo LLM (mẫu ≥ 1.500) (chưa làm) | 94.4 / 100 | 94% | 35 |
 

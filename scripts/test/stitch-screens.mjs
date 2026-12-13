@@ -91,7 +91,8 @@ export const SCREENS = {
   tests: 'tests',
   'today-new': 'home',
   topic: 'topic/education',
-  usage: 'usage/depend', // D7: trang từ (Stitch usage-{light,dark}); đặt CUỐI để không xô lệch shard
+  usage: 'usage/depend',
+  verb: 'verb/go', // D8: trang động từ (Stitch verb-{light,dark}); cuối danh sách để không xô lệch shard // D7: trang từ (Stitch usage-{light,dark}); đặt CUỐI để không xô lệch shard
   'vocab-hub': 'vocab',
   welcome: 'welcome',
   'welcome-desk': 'welcome',
@@ -142,6 +143,7 @@ export const V2REF = {
   'today-new': 'today-new',
   topic: 'topic',
   usage: 'usage',
+  verb: 'verb',
   'vocab-hub': 'vocab-hub',
   welcome: 'welcome',
   'welcome-desk': 'welcome-desk',
@@ -222,6 +224,7 @@ export const FINAL = [
 ];
 export const READY = Object.fromEntries(FINAL.filter(f => f.k && f.ready).map(f => [f.k, f.ready]));
 READY['word-intro'] = '.wi-card';
+READY.verb = '.v2s-verb'; // D8
 READY.usage = '.v2s-learn-usage'; // D7: trang từ chưa vẽ xong = đỏ
 Object.assign(READY, { diary: '.vd .txt', score: '.s30 .txt', 'speak-sit': '.v2s-pas-sit', 'speak-drill': '.v2s-pas-drill', 'onb-goal': '.v2s-onb-goal', 'onb-level': '.v2s-onb-level', 'onb-target': '.v2s-onb-target', 'onb-pace': '.v2s-onb-pace', 'onb-ready': '.v2s-onb-ready', welcome: ':is(.v2s-welcome, .v2s-welcome-desk)', 'welcome-desk': ':is(.v2s-welcome, .v2s-welcome-desk)' }); // welcome: điện thoại/máy tính cùng route, chọn khung theo độ rộng // 2 màn Nói (cờ lk.speak=1): trang lỗi/không tải gói = ĐỎ, không xanh giả
 

@@ -1,0 +1,585 @@
+{
+ "v": 1,
+ "exam": "JLPT",
+ "lv": "N3",
+ "batch": 2,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ja-N3-2-n3-umare-1",
+   "ja-N3-2-n3-aru-1"
+  ],
+  "by": "Claude (AI tự soát: đúng một đáp án, evidence, why khớp nhãn; chưa có người soát)",
+  "date": "2026-12-13"
+ },
+ "passages": [
+  {
+   "pid": "n3-umare",
+   "type": "medium",
+   "text": "私ノ町ノ知的素養ノイクブンナリトモアル青年デモ、自分トイウモノニツイテ思イヲメグラス人ハ少ナイヨウデス。青年ノ多クハ小サクサカシクオサマッテイルモノカ、ツマラナク時ヲ無為ニ送ッテイマス。デスガ私ハ私ノ故郷ダカラ好キデス。\nイロイロナモノガ私ノ心ヲオドラセマス。私ノスケッチニ取ルベキトコロノアルモノガアルデショウカ。\n私ハナントナクコンナツマラヌモノヲあなたニ見テモラウノガハズカシイノデス。\n山ハ絵ノ具ヲドッシリ付ケテ、山ガ地上カラ空ヘモレアガッテイルヨウニカイテミタイモノダト思ッテイマス。私ノスケッチデハ私ノ感ジガドウモ出ナイデコマリマス。私ノ山ハ私ガ実際ニ感ジルヨリモアマリ平面ノヨウデス。樹木モドウモ物体感ニトボシク思ワレマス。",
+   "notes": [
+    {
+     "w": "故郷",
+     "r": "こきょう"
+    },
+    {
+     "w": "樹木",
+     "r": "じゅもく"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "生まれいずる悩み",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card1111.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 54–57 của bản Aozora (4 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-2-n3-umare-1",
+     "section": "read",
+     "type": "medium",
+     "q": "私はどうして自分の町が好きですか。",
+     "options": [
+      "町に有名な人が多いから",
+      "町の山がとてもきれいだから",
+      "自分のふるさとだから",
+      "町に勉強する青年が多いから"
+     ],
+     "answer": 2,
+     "evidence": "デスガ私ハ私ノ故郷ダカラ好キデス。",
+     "why": {
+      "en": "(3) the writer likes the town because it is the home place。「私ノ故郷ダカラ好キデス」",
+      "vi": "(3) người viết thích thị trấn vì đó là quê hương。「私ノ故郷ダカラ好キデス」",
+      "es": "(3) al autor le gusta el pueblo porque es su tierra natal。「私ノ故郷ダカラ好キデス」",
+      "pt": "(3) o autor gosta da cidade porque é a sua terra natal。「私ノ故郷ダカラ好キデス」",
+      "fr": "(3) l'auteur aime la ville parce que c'est son pays natal。「私ノ故郷ダカラ好キデス」",
+      "de": "(3) der Autor mag die Stadt, weil es seine Heimat ist。「私ノ故郷ダカラ好キデス」",
+      "id": "(3) penulis menyukai kota itu karena itu kampung halamannya。「私ノ故郷ダカラ好キデス」",
+      "th": "(3) ผู้เขียนชอบเมืองนี้เพราะเป็นบ้านเกิดของตน。「私ノ故郷ダカラ好キデス」",
+      "zh": "(3) 作者喜欢这个城镇，因为这是他的故乡。「私ノ故郷ダカラ好キデス」",
+      "ja": "(3) 自分のふるさとだから好きだと書いています。「私ノ故郷ダカラ好キデス」",
+      "ko": "(3) 글쓴이는 고향이기 때문에 이 마을을 좋아한다。「私ノ故郷ダカラ好キデス」",
+      "hi": "(3) लेखक को यह शहर इसलिए पसंद है क्योंकि यह उसका अपना गाँव-घर है。「私ノ故郷ダカラ好キデス」",
+      "ar": "(3) يحب الكاتب البلدة لأنها موطنه。「私ノ故郷ダカラ好キデス」",
+      "ru": "(3) автор любит город, потому что это его родина。「私ノ故郷ダカラ好キデス」",
+      "tr": "(3) yazar kenti sever çünkü burası memleketidir。「私ノ故郷ダカラ好キデス」"
+     }
+    },
+    {
+     "id": "ja-N3-2-n3-umare-2",
+     "section": "read",
+     "type": "medium",
+     "q": "山の絵をかくとき、どんなことで困っていますか。",
+     "options": [
+      "山がひらたくて、感じが出ない",
+      "色がとても濃すぎて山が重く見える",
+      "木ばかりで山がほとんど見えない",
+      "絵の具が足りなくて最後までかけない"
+     ],
+     "answer": 0,
+     "evidence": "私ノ山ハ私ガ実際ニ感ジルヨリモアマリ平面ノヨウデス。",
+     "why": {
+      "en": "(1) the writer says the mountain looks flatter than he really feels it。「アマリ平面ノヨウデス」",
+      "vi": "(1) người viết nói ngọn núi trông phẳng hơn so với cảm nhận thật。「アマリ平面ノヨウデス」",
+      "es": "(1) el autor dice que la montaña se ve más plana de lo que siente。「アマリ平面ノヨウデス」",
+      "pt": "(1) o autor diz que a montanha parece mais plana do que ele sente。「アマリ平面ノヨウデス」",
+      "fr": "(1) l'auteur dit que la montagne paraît plus plate qu'il ne la ressent。「アマリ平面ノヨウデス」",
+      "de": "(1) der Autor sagt, der Berg wirke flacher, als er ihn empfindet。「アマリ平面ノヨウデス」",
+      "id": "(1) penulis berkata gunung tampak lebih datar daripada yang ia rasakan。「アマリ平面ノヨウデス」",
+      "th": "(1) ผู้เขียนบอกว่าภูเขาดูแบนกว่าที่รู้สึกจริง。「アマリ平面ノヨウデス」",
+      "zh": "(1) 作者说山看起来比实际感受的更平。「アマリ平面ノヨウデス」",
+      "ja": "(1) 山が感じるよりも平面のようだと書いています。「アマリ平面ノヨウデス」",
+      "ko": "(1) 글쓴이는 산이 실제로 느끼는 것보다 평평해 보인다고 한다。「アマリ平面ノヨウデス」",
+      "hi": "(1) लेखक कहता है कि पहाड़ महसूस होने से ज़्यादा सपाट दिखता है。「アマリ平面ノヨウデス」",
+      "ar": "(1) يقول الكاتب إن الجبل يبدو أكثر تسطحاً مما يشعر به。「アマリ平面ノヨウデス」",
+      "ru": "(1) автор говорит, что гора выглядит более плоской, чем он чувствует。「アマリ平面ノヨウデス」",
+      "tr": "(1) yazar dağın hissettiğinden daha düz göründüğünü söyler。「アマリ平面ノヨウデス」"
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-aru",
+   "type": "medium",
+   "text": "葉子はそのままそこにすわり込んで布巾をちゃぶ台にあてがったまま考えた。ほんとうはこれはとうに葉子のほうからいい出すべき事だったのだ。妹たちのいないすきか、寝てからの暇をうかがって、倉地と会うのは、始めのうちこそあいびきのような興味を起こさせないでもないと思ったのと、葉子は自分の通って来たような道はどうしても妹たちには通らせたくないところから、自分の裏面をうかがわせまいという心持ちとで、今までついずるずるに妹たちを倉地に近づかせないで置いたのだったが、倉地の言葉を聞いてみると、そうしておくのが少し延び過ぎたと気がついた。また新しい局面を二人の間に開いて行くにもこれは悪い事ではない。葉子は決心した。",
+   "notes": [
+    {
+     "w": "布巾",
+     "r": "ふきん"
+    },
+    {
+     "w": "倉地",
+     "r": "くらち"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "或る女",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card202.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 476–476 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-2-n3-aru-1",
+     "section": "read",
+     "type": "medium",
+     "q": "葉子はどうして妹たちを倉地に近づかせなかったのですか。",
+     "options": [
+      "妹たちが倉地のことをきらっていたから",
+      "自分と同じ道を妹に歩かせたくないから",
+      "妹たちがまだ小さくて話ができないから",
+      "倉地が妹たちに会いたくないと言ったから"
+     ],
+     "answer": 1,
+     "evidence": "自分の通って来たような道はどうしても妹たちには通らせたくない",
+     "why": {
+      "en": "(2) The text says 葉子 \"自分の通って来たような道はどうしても妹たちには通らせたくない\", so she kept her sisters away from 倉地 to stop them from following her own path.",
+      "vi": "(2) Văn bản viết \"自分の通って来たような道はどうしても妹たちには通らせたくない\": 葉子 không muốn các em đi con đường giống mình nên giữ họ tránh xa 倉地.",
+      "es": "(2) El texto dice \"自分の通って来たような道はどうしても妹たちには通らせたくない\": 葉子 no quería que sus hermanas siguieran su mismo camino y por eso las mantuvo lejos de 倉地.",
+      "pt": "(2) O texto diz \"自分の通って来たような道はどうしても妹たちには通らせたくない\": 葉子 não queria que as irmãs seguissem o seu caminho e por isso as manteve longe de 倉地.",
+      "fr": "(2) Le texte dit \"自分の通って来たような道はどうしても妹たちには通らせたくない\" : 葉子 ne voulait pas que ses sœurs suivent son chemin, donc elle les a tenues éloignées de 倉地.",
+      "de": "(2) Im Text steht \"自分の通って来たような道はどうしても妹たちには通らせたくない\": 葉子 wollte nicht, dass ihre Schwestern ihren Weg gehen, und hielt sie deshalb von 倉地 fern.",
+      "id": "(2) Teks menyebut \"自分の通って来たような道はどうしても妹たちには通らせたくない\": 葉子 tidak ingin adik-adiknya menempuh jalan seperti dirinya, jadi ia menjauhkan mereka dari 倉地.",
+      "th": "(2) ข้อความบอกว่า \"自分の通って来たような道はどうしても妹たちには通らせたくない\" 葉子 ไม่อยากให้น้องๆ เดินทางเดียวกับตน จึงไม่ให้เข้าใกล้ 倉地",
+      "zh": "(2) 文中写道“自分の通って来たような道はどうしても妹たちには通らせたくない”，葉子不想让妹妹们走自己走过的路，所以一直不让她们接近倉地。",
+      "ja": "(2) 本文に「自分の通って来たような道はどうしても妹たちには通らせたくない」とあり、葉子は妹たちに自分と同じ道を歩ませたくなくて倉地に近づけなかった。",
+      "ko": "(2) 본문에 \"自分の通って来たような道はどうしても妹たちには通らせたくない\"라고 나오듯, 葉子는 동생들이 자신과 같은 길을 걷지 않기를 바라 倉地에게 가까이 못 오게 했다.",
+      "hi": "(2) पाठ में \"自分の通って来たような道はどうしても妹たちには通らせたくない\" लिखा है: 葉子 नहीं चाहती थी कि बहनें उसके जैसे रास्ते पर चलें, इसलिए उन्हें 倉地 से दूर रखा।",
+      "ar": "(2) يقول النص \"自分の通って来たような道はどうしても妹たちには通らせたくない\": لم تشأ 葉子 أن تسلك أخواتها طريقها، فأبعدتهن عن 倉地.",
+      "ru": "(2) В тексте: \"自分の通って来たような道はどうしても妹たちには通らせたくない\" — 葉子 не хотела, чтобы сёстры шли её путём, и держала их подальше от 倉地.",
+      "tr": "(2) Metinde \"自分の通って来たような道はどうしても妹たちには通らせたくない\" yazıyor: 葉子 kız kardeşlerinin kendi yolundan gitmesini istemedi, bu yüzden onları 倉地'dan uzak tuttu."
+     }
+    },
+    {
+     "id": "ja-N3-2-n3-aru-2",
+     "section": "read",
+     "type": "medium",
+     "q": "葉子は最後にどうすることに決めましたか。",
+     "options": [
+      "倉地ともう二度と会わないことにした",
+      "妹たちをよその家へ行かせることにした",
+      "これまでと同じようにしておくことにした",
+      "妹たちを倉地に会わせることにした"
+     ],
+     "answer": 3,
+     "evidence": "そうしておくのが少し延び過ぎたと気がついた",
+     "why": {
+      "en": "(4) 葉子 realizes \"少し延び過ぎた\" about keeping her sisters away, so she decides to let them meet 倉地.",
+      "vi": "(4) 葉子 nhận ra \"少し延び過ぎた\" việc giữ các em tránh xa, nên quyết định cho họ gặp 倉地.",
+      "es": "(4) 葉子 se da cuenta de que \"少し延び過ぎた\" mantener alejadas a sus hermanas, y decide dejar que conozcan a 倉地.",
+      "pt": "(4) 葉子 percebe que \"少し延び過ぎた\" manter as irmãs afastadas e decide deixá-las conhecer 倉地.",
+      "fr": "(4) 葉子 comprend que c'est \"少し延び過ぎた\" d'avoir tenu ses sœurs à l'écart et décide de les laisser rencontrer 倉地.",
+      "de": "(4) 葉子 merkt, dass es \"少し延び過ぎた\" war, die Schwestern fernzuhalten, und beschließt, sie 倉地 treffen zu lassen.",
+      "id": "(4) 葉子 sadar bahwa menjauhkan adik-adiknya sudah \"少し延び過ぎた\", lalu memutuskan mempertemukan mereka dengan 倉地.",
+      "th": "(4) 葉子 รู้ว่า \"少し延び過ぎた\" ที่ให้น้องๆ อยู่ห่างมานาน จึงตัดสินใจให้พวกเธอได้พบ 倉地",
+      "zh": "(4) 葉子意识到让妹妹们远离倉地已经“少し延び過ぎた”，于是决定让她们见倉地。",
+      "ja": "(4) 葉子は妹たちを遠ざけておくのが「少し延び過ぎた」と気づき、妹たちを倉地に会わせる決心をした。",
+      "ko": "(4) 葉子는 동생들을 떼어 놓은 기간이 \"少し延び過ぎた\"고 깨닫고, 동생들을 倉地에게 만나게 하기로 결심했다.",
+      "hi": "(4) 葉子 समझती है कि बहनों को दूर रखना \"少し延び過ぎた\" हो गया, इसलिए वह उन्हें 倉地 से मिलवाने का फैसला करती है।",
+      "ar": "(4) أدركت 葉子 أن إبعاد أخواتها \"少し延び過ぎた\"، فقررت أن تدعهن يلتقين بـ倉地.",
+      "ru": "(4) 葉子 понимает, что держать сестёр в стороне стало \"少し延び過ぎた\", и решает познакомить их с 倉地.",
+      "tr": "(4) 葉子 kız kardeşlerini uzak tutmanın \"少し延び過ぎた\" olduğunu fark eder ve onları 倉地 ile tanıştırmaya karar verir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-takase",
+   "type": "short",
+   "text": "庄兵衛はただ漠然と、人の一生というような事を思ってみた。人は身に病があると、この病がなかったらと思う。その日その日の食がないと、食ってゆかれたらと思う。万一の時に備えるたくわえがないと、少しでもたくわえがあったらと思う。たくわえがあっても、またそのたくわえがもっと多かったらと思う。かくのごとくに先から先へと考えてみれば、人はどこまで行って踏み止まることができるものやらわからない。それを今目の前で踏み止まって見せてくれるのがこの喜助だと、庄兵衛は気がついた。",
+   "notes": [
+    {
+     "w": "庄兵衛",
+     "r": "しょうべえ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "高瀬舟",
+    "author": "森鷗外",
+    "died": 1922,
+    "url": "https://www.aozora.gr.jp/cards/000129/card45245.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 28–28 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-2-n3-takase-1",
+     "section": "read",
+     "type": "short",
+     "q": "庄兵衛は、喜助について何に気がつきましたか。",
+     "options": [
+      "ふつうの人には難しい、今あるもので満足することができている",
+      "人は先のことを考えないので、喜助もなにも考えていない",
+      "喜助はたくわえを多くするため、休まずはたらき続けている",
+      "喜助は病気がなおらないので、これから先を心配している"
+     ],
+     "answer": 0,
+     "evidence": "それを今目の前で踏み止まって見せてくれるのがこの喜助だ",
+     "why": {
+      "en": "(1) Shobei notices that Kisuke is the one who stops, as people can hardly do: \"踏み止まって見せてくれる\" shows he stays content instead of wanting more.",
+      "vi": "(1) Shobei nhận ra Kisuke là người biết dừng lại mà người thường khó làm được; câu \"踏み止まって見せてくれる\" cho thấy điều đó.",
+      "es": "(1) Shobei se da cuenta de que Kisuke sabe detenerse, algo que la gente rara vez logra; la frase \"踏み止まって見せてくれる\" lo muestra.",
+      "pt": "(1) Shobei percebe que Kisuke sabe parar, algo difícil para as pessoas; a frase \"踏み止まって見せてくれる\" mostra isso.",
+      "fr": "(1) Shobei comprend que Kisuke sait s'arrêter, ce que presque personne ne fait ; la phrase \"踏み止まって見せてくれる\" le montre.",
+      "de": "(1) Shobei erkennt, dass Kisuke innehalten kann, was kaum jemand schafft; die Stelle \"踏み止まって見せてくれる\" zeigt das.",
+      "id": "(1) Shobei sadar bahwa Kisuke mampu berhenti, hal yang sulit bagi orang lain; frasa \"踏み止まって見せてくれる\" menunjukkannya.",
+      "th": "(1) โชเบะรู้ว่าคิซึเกะรู้จักหยุดพอ ซึ่งคนทั่วไปทำได้ยาก ประโยค \"踏み止まって見せてくれる\" แสดงเรื่องนี้",
+      "zh": "(1) 庄兵卫发觉喜助能够知足而止,这是一般人很难做到的;句中“踏み止まって見せてくれる”说明了这一点。",
+      "ja": "(1) 庄兵衛は、喜助が人にはむずかしい「踏み止まる」ことをしていると気づいた。本文の踏み止まって見せてくれるがその根拠。",
+      "ko": "(1) 쇼베는 기스케가 보통 사람이 어려워하는 멈춤을 해낸다고 깨닫습니다. \"踏み止まって見せてくれる\"가 근거입니다.",
+      "hi": "(1) शोबेई समझता है कि किसुके रुकना जानता है, जो लोगों के लिए कठिन है; वाक्यांश \"踏み止まって見せてくれる\" यही दिखाता है।",
+      "ar": "(1) يدرك شوبي أن كيسوكي يعرف متى يتوقف، وهذا صعب على الناس؛ عبارة \"踏み止まって見せてくれる\" تدل على ذلك.",
+      "ru": "(1) Сёбэй понимает, что Кисукэ умеет остановиться, что людям трудно; фраза \"踏み止まって見せてくれる\" это показывает.",
+      "tr": "(1) Shobei, Kisuke'nin insanların zor yaptığı şekilde durabildiğini fark eder; \"踏み止まって見せてくれる\" ifadesi bunu gösterir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-kari",
+   "type": "short",
+   "text": "古い話である。僕は偶然それが明治十三年の出来事だと云うことを記憶している。どうして年をはっきり覚えているかと云うと、その頃僕は東京大学の鉄門の真向いにあった、上条と云う下宿屋に、この話の主人公と壁一つ隔てた隣同士になって住んでいたからである。その上条が明治十四年に自火で焼けた時、僕も焼け出された一人であった。その火事のあった前年の出来事だと云うことを、僕は覚えているからである。",
+   "notes": [
+    {
+     "w": "云う",
+     "r": "いう"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "雁",
+    "author": "森鷗外",
+    "died": 1922,
+    "url": "https://www.aozora.gr.jp/cards/000129/card45224.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 2–2 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-2-n3-kari-1",
+     "section": "read",
+     "type": "short",
+     "q": "ぼくがその出来事の年をはっきりおぼえているのは、なぜですか。",
+     "options": [
+      "その年に、東京大学を卒業して下宿屋を出たから",
+      "その年に、主人公と同じ下宿屋ではたらき始めたから",
+      "次の年に、自分の下宿屋が火事で焼けたから",
+      "その年に、主人公とかべをへだてて話をしたから"
+     ],
+     "answer": 2,
+     "evidence": "その上条が明治十四年に自火で焼けた時、僕も焼け出された一人であった",
+     "why": {
+      "en": "(3) The narrator says 「その上条が明治十四年に自火で焼けた時」: the boarding house burned the next year, and he was burned out, so he remembers the year.",
+      "vi": "(3) Người kể nói 「その上条が明治十四年に自火で焼けた時」: năm sau nhà trọ bị cháy và anh cũng mất chỗ ở, nên anh nhớ rõ sự việc xảy ra vào năm trước vụ cháy.",
+      "es": "(3) El narrador dice 「その上条が明治十四年に自火で焼けた時」: la pensión se incendió al año siguiente y él se quedó sin casa, por eso recuerda el año.",
+      "pt": "(3) O narrador diz 「その上条が明治十四年に自火で焼けた時」: a pensão pegou fogo no ano seguinte e ele ficou desabrigado, por isso lembra o ano.",
+      "fr": "(3) Le narrateur dit 「その上条が明治十四年に自火で焼けた時」 : la pension a brûlé l'année suivante et il a été sinistré, d'où son souvenir de l'année.",
+      "de": "(3) Der Erzähler sagt 「その上条が明治十四年に自火で焼けた時」: die Pension brannte im Jahr darauf ab, er wurde ausgebombt, daher erinnert er sich an das Jahr.",
+      "id": "(3) Narator berkata 「その上条が明治十四年に自火で焼けた時」: pondokan terbakar tahun berikutnya dan ia kehilangan tempat tinggal, jadi ia ingat tahunnya.",
+      "th": "(3) ผู้เล่าบอกว่า 「その上条が明治十四年に自火で焼けた時」 หอพักไฟไหม้ในปีถัดมาและเขาต้องหนีไฟ จึงจำปีนั้นได้",
+      "zh": "(3) 叙述者说「その上条が明治十四年に自火で焼けた時」:第二年寄宿屋失火烧毁,他也无家可归,所以记得那一年。",
+      "ja": "(3) 「その上条が明治十四年に自火で焼けた時」とあるように、翌年に下宿屋が火事になり、自分も焼け出されたので年を覚えている。",
+      "ko": "(3) 화자는 「その上条が明治十四年に自火で焼けた時」라고 말한다. 이듬해 하숙집이 불타 그도 쫓겨나서 그 해를 기억한다.",
+      "hi": "(3) कथावाचक कहता है 「その上条が明治十四年に自火で焼けた時」: अगले साल बोर्डिंग हाउस जल गया और वह बेघर हो गया, इसलिए उसे वह साल याद है।",
+      "ar": "(3) يقول الراوي 「その上条が明治十四年に自火で焼けた時」: احترق السكن في العام التالي وتشرد هو أيضا، لذلك يتذكر السنة.",
+      "ru": "(3) Рассказчик говорит 「その上条が明治十四年に自火で焼けた時」: пансион сгорел на следующий год, и он остался без жилья, поэтому помнит год.",
+      "tr": "(3) Anlatıcı 「その上条が明治十四年に自火で焼けた時」 diyor: pansiyon ertesi yıl yandı ve o da evsiz kaldı, bu yüzden yılı hatırlıyor."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-taneko",
+   "type": "short",
+   "text": "たね子はがっかりして本を投げ出し、大きい樅の鏡台の前へ髪を結いに立って行った。が、洋食の食べかただけはどうしても気にかかってならなかった。……\nその次の午後、夫はたね子の心配を見かね、わざわざ彼女を銀座の裏のあるレストオランへつれて行った。たね子はテエブルに向かいながら、まずそこには彼等以外に誰もいないのに安心した。しかしこの店もはやらないのかと思うと、夫のボオナスにも影響した不景気を感ぜずにはいられなかった。",
+   "notes": [
+    {
+     "w": "樅",
+     "r": "もみ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "たね子の憂鬱",
+    "author": "芥川龍之介",
+    "died": 1927,
+    "url": "https://www.aozora.gr.jp/cards/000879/card164.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 29–30 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-2-n3-taneko-1",
+     "section": "read",
+     "type": "short",
+     "q": "たね子はレストオランで、なぜ安心しましたか。",
+     "options": [
+      "夫がずっとやさしく話してくれたから",
+      "店の人がとても親切にしてくれたから",
+      "食べ物の値段がとても安かったから",
+      "ほかにお客が一人もいなかったから"
+     ],
+     "answer": 3,
+     "evidence": "彼等以外に誰もいないのに安心した",
+     "why": {
+      "en": "(4) The text says there was no one but them (\"彼等以外に誰もいない\"), so she felt relieved. No other customers were there.",
+      "vi": "(4) Văn bản nói ngoài họ ra không có ai (\"彼等以外に誰もいない\") nên cô yên tâm. Không có khách nào khác.",
+      "es": "(4) El texto dice que no había nadie más que ellos (\"彼等以外に誰もいない\"), por eso se tranquilizó. No había otros clientes.",
+      "pt": "(4) O texto diz que não havia ninguém além deles (\"彼等以外に誰もいない\"), por isso ela ficou aliviada. Não havia outros clientes.",
+      "fr": "(4) Le texte dit qu'il n'y avait personne d'autre qu'eux (\"彼等以外に誰もいない\"), donc elle fut rassurée. Pas d'autres clients.",
+      "de": "(4) Im Text war außer ihnen niemand da (\"彼等以外に誰もいない\"), deshalb war sie erleichtert. Es gab keine anderen Gäste.",
+      "id": "(4) Teks menyebut tidak ada orang selain mereka (\"彼等以外に誰もいない\"), jadi ia lega. Tidak ada tamu lain.",
+      "th": "(4) ในเรื่องบอกว่าไม่มีใครอื่นนอกจากพวกเขา (\"彼等以外に誰もいない\") เธอจึงโล่งใจ ไม่มีลูกค้าคนอื่น",
+      "zh": "(4) 文中说除了他们以外没有别人（“彼等以外に誰もいない”），所以她放心了。店里没有其他客人。",
+      "ja": "(4) 「彼等以外に誰もいない」と書いてあるので、たね子は安心しました。ほかにお客がいなかったからです。",
+      "ko": "(4) 본문에 그들 외에는 아무도 없다(\"彼等以外に誰もいない\")고 해서 안심했습니다. 다른 손님이 없었습니다.",
+      "hi": "(4) पाठ में लिखा है कि उनके अलावा कोई नहीं था (\"彼等以外に誰もいない\"), इसलिए वह निश्चिंत हुई। कोई और ग्राहक नहीं था।",
+      "ar": "(4) يقول النص إنه لم يكن هناك أحد غيرهما (\"彼等以外に誰もいない\") فاطمأنت. لم يكن هناك زبائن آخرون.",
+      "ru": "(4) В тексте сказано, что кроме них никого не было (\"彼等以外に誰もいない\"), поэтому она успокоилась. Других посетителей не было.",
+      "tr": "(4) Metinde onlardan başka kimse yoktu (\"彼等以外に誰もいない\"), bu yüzden rahatladı. Başka müşteri yoktu."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-kappa",
+   "type": "short",
+   "text": "僕はいまだに泣き声を絶たない雌の河童に同情しましたから、そっと肩を抱えるようにし、部屋の隅の長椅子へつれていきました。そこには二歳か三歳かの河童が一匹、何も知らずに笑っているのです。僕は雌の河童の代わりに子どもの河童をあやしてやりました。するといつか僕の目にも涙のたまるのを感じました。僕が河童の国に住んでいるうちに涙というものをこぼしたのは前にもあとにもこの時だけです。",
+   "notes": [
+    {
+     "w": "雌",
+     "r": "めす"
+    },
+    {
+     "w": "一匹",
+     "r": "いっぴき"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "河童",
+    "author": "芥川龍之介",
+    "died": 1927,
+    "url": "https://www.aozora.gr.jp/cards/000879/card69.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 301–301 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-2-n3-kappa-1",
+     "section": "read",
+     "type": "short",
+     "q": "ぼくはなぜめすのかっぱをへやのすみへつれていきましたか。",
+     "options": [
+      "かっぱのこどもが笑っているのを見せたかったから",
+      "泣きやまないのがかわいそうだったから",
+      "へやがさわがしくて話ができなかったから",
+      "二歳の子どもがどこかへ行ってしまったから"
+     ],
+     "answer": 1,
+     "evidence": "僕はいまだに泣き声を絶たない雌の河童に同情しましたから",
+     "why": {
+      "en": "(2) He felt sympathy for the female kappa who kept crying: 「雌の河童に同情しました」.",
+      "vi": "(2) Anh thương cảm con kappa cái cứ khóc mãi: 「雌の河童に同情しました」.",
+      "es": "(2) Sintió compasión por la kappa hembra que no dejaba de llorar: 「雌の河童に同情しました」.",
+      "pt": "(2) Ele sentiu compaixão pela kappa fêmea que não parava de chorar: 「雌の河童に同情しました」.",
+      "fr": "(2) Il a eu pitié de la kappa femelle qui pleurait sans cesse : 「雌の河童に同情しました」.",
+      "de": "(2) Er hatte Mitleid mit der weiblichen Kappa, die nicht aufhörte zu weinen: 「雌の河童に同情しました」.",
+      "id": "(2) Ia kasihan pada kappa betina yang terus menangis: 「雌の河童に同情しました」.",
+      "th": "(2) เขาสงสารคัปปะตัวเมียที่ร้องไห้ไม่หยุด: 「雌の河童に同情しました」.",
+      "zh": "(2) 他同情一直哭泣的雌河童：「雌の河童に同情しました」。",
+      "ja": "(2) 泣きやまない雌の河童を気の毒に思ったからです：「雌の河童に同情しました」。",
+      "ko": "(2) 계속 우는 암컷 갓파가 불쌍해서였다: 「雌の河童に同情しました」.",
+      "hi": "(2) उसे लगातार रोती मादा कप्पा पर दया आई: 「雌の河童に同情しました」.",
+      "ar": "(2) شعر بالشفقة على الكابا الأنثى التي لم تتوقف عن البكاء: 「雌の河童に同情しました」.",
+      "ru": "(2) Ему стало жаль плачущую самку каппы: 「雌の河童に同情しました」.",
+      "tr": "(2) Durmadan ağlayan dişi kappaya acıdı: 「雌の河童に同情しました」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-seiza",
+   "type": "short",
+   "text": "意外なというごくごくささやかな眼だけの表情、かならずそうであるべきはずのその人ではなかったという表情、それが現われたと思うとすぐ消えた。園はとにもかくにもおぬいさんに微かながらも失望を感じさせたなと思った。それはまた当然なことでなければならない。園を星野以上に喜んで迎えるわけがおぬいさんにはあるはずがない。おまけにその日は星野が英語を教えに来べき日なのだ。",
+   "notes": [
+    {
+     "w": "迎える",
+     "r": "むかえる"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "星座",
+    "author": "有島武郎",
+    "died": 1923,
+    "url": "https://www.aozora.gr.jp/cards/000025/card216.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 84–84 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-2-n3-seiza-1",
+     "section": "read",
+     "type": "short",
+     "q": "園を見たとき、おぬいさんはどんな顔をしましたか。",
+     "options": [
+      "待っていた人ではなくて、がっかりした",
+      "来てくれて、とてもうれしそうだった",
+      "園が来ると分かっていて、おちついていた",
+      "英語を教えてもらえると思い、わらった"
+     ],
+     "answer": 0,
+     "evidence": "かならずそうであるべきはずのその人ではなかったという表情",
+     "why": {
+      "en": "(1) The text says her look showed he was not the person she expected (「その人ではなかったという表情」), so she felt let down.",
+      "vi": "(1) Văn bản nói nét mặt cô cho thấy đó không phải người cô mong đợi (「その人ではなかったという表情」), nên cô thất vọng.",
+      "es": "(1) El texto dice que su expresión mostraba que no era la persona esperada (「その人ではなかったという表情」), así que se sintió decepcionada.",
+      "pt": "(1) O texto diz que a expressão dela mostrava que não era a pessoa esperada (「その人ではなかったという表情」), então ela ficou decepcionada.",
+      "fr": "(1) Le texte dit que son expression montrait que ce n'était pas la personne attendue (「その人ではなかったという表情」) : elle est déçue.",
+      "de": "(1) Der Text sagt, ihr Blick zeigte, dass es nicht die erwartete Person war (「その人ではなかったという表情」), also war sie enttäuscht.",
+      "id": "(1) Teks menyebut ekspresinya menunjukkan bahwa itu bukan orang yang ia harapkan (「その人ではなかったという表情」), jadi ia kecewa.",
+      "th": "(1) ข้อความบอกว่าสีหน้าของเธอแสดงว่าไม่ใช่คนที่เธอรอ (「その人ではなかったという表情」) เธอจึงผิดหวัง",
+      "zh": "(1) 文中说她的表情显示来的不是她期待的那个人(「その人ではなかったという表情」),所以她感到失望。",
+      "ja": "(1) 本文に「その人ではなかったという表情」とあり、待っていた人ではなかったのでがっかりしたとわかります。",
+      "ko": "(1) 본문에 「その人ではなかったという表情」라고 있어, 기다리던 사람이 아니어서 실망했음을 알 수 있습니다.",
+      "hi": "(1) पाठ कहता है कि उसके चेहरे से लगा कि यह वह व्यक्ति नहीं था जिसकी उम्मीद थी (「その人ではなかったという表情」), इसलिए वह निराश हुई।",
+      "ar": "(1) يقول النص إن تعبيرها أظهر أنه ليس الشخص المتوقع (「その人ではなかったという表情」)، لذا شعرت بخيبة أمل.",
+      "ru": "(1) В тексте её выражение показывало, что это не тот, кого она ждала (「その人ではなかったという表情」), поэтому она разочарована.",
+      "tr": "(1) Metne göre ifadesi beklediği kişi olmadığını gösteriyor (「その人ではなかったという表情」), bu yüzden hayal kırıklığına uğradı."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-shuppan",
+   "type": "short",
+   "text": "船のほうは、その通り陽気だが、波止場のほうはなかなかそうはいかない。どっちを見ても泣いている人が、大ぜいある。君のおかあさんも、泣いていられた。妹たちも泣いていたらしい。涙は見えなくとも、泣かないばかりの顔は、そこにもここにもある。ことに、フロックコオトに山高帽子をかぶった、年よりの異人が、手をあげて、船の方を招くようなまねをしていたのは、はなはだ小説らしい心もちがした。",
+   "notes": [
+    {
+     "w": "船",
+     "r": "ふね"
+    },
+    {
+     "w": "君",
+     "r": "きみ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "出帆",
+    "author": "芥川龍之介",
+    "died": 1927,
+    "url": "https://www.aozora.gr.jp/cards/000879/card160.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 8–8 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-2-n3-shuppan-1",
+     "section": "read",
+     "type": "short",
+     "q": "はとばで、手をあげて、ふねのほうをまねくようにしていたのは、どんな人ですか。",
+     "options": [
+      "なみだをながしていたおかあさん",
+      "ないていたいもうとたち",
+      "ぼうしをかぶった年よりの外国人",
+      "小説をかいていた男の人"
+     ],
+     "answer": 2,
+     "evidence": "年よりの異人が、手をあげて、船の方を招くようなまねをしていた",
+     "why": {
+      "en": "(3) The text says an old foreigner was raising a hand as if beckoning the ship: \"年よりの異人が、手をあげて\".",
+      "vi": "(3) Bài viết nói một người nước ngoài lớn tuổi giơ tay như vẫy gọi con tàu: \"年よりの異人が、手をあげて\".",
+      "es": "(3) El texto dice que un anciano extranjero levantaba la mano como llamando al barco: \"年よりの異人が、手をあげて\".",
+      "pt": "(3) O texto diz que um estrangeiro idoso levantava a mão como se chamasse o navio: \"年よりの異人が、手をあげて\".",
+      "fr": "(3) Le texte dit qu'un vieil étranger levait la main comme pour appeler le navire : \"年よりの異人が、手をあげて\".",
+      "de": "(3) Im Text hebt ein alter Ausländer die Hand, als winke er das Schiff heran: \"年よりの異人が、手をあげて\".",
+      "id": "(3) Teks menyebut seorang orang asing tua mengangkat tangan seolah memanggil kapal: \"年よりの異人が、手をあげて\".",
+      "th": "(3) ในเนื้อหา ชาวต่างชาติสูงอายุยกมือเหมือนกวักเรียกเรือ: \"年よりの異人が、手をあげて\"",
+      "zh": "(3) 文中说一位年长的外国人举起手，像在招呼船：\"年よりの異人が、手をあげて\"。",
+      "ja": "(3) 本文に、年とった外国人が手をあげて船を招くようなまねをしていたとあります：\"年よりの異人が、手をあげて\"。",
+      "ko": "(3) 본문에서 나이 든 외국인이 손을 들어 배를 부르는 듯한 몸짓을 했다고 합니다: \"年よりの異人が、手をあげて\".",
+      "hi": "(3) पाठ में एक बुजुर्ग विदेशी हाथ उठाकर जहाज़ को बुलाने जैसा इशारा कर रहा था: \"年よりの異人が、手をあげて\".",
+      "ar": "(3) يذكر النص أن أجنبيًا مسنًا رفع يده كأنه يستدعي السفينة: \"年よりの異人が、手をあげて\".",
+      "ru": "(3) В тексте пожилой иностранец поднял руку, будто подзывая корабль: \"年よりの異人が、手をあげて\".",
+      "tr": "(3) Metinde yaşlı bir yabancı elini kaldırıp gemiyi çağırır gibi yapıyor: \"年よりの異人が、手をあげて\"."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-gesaku",
+   "type": "short",
+   "text": "市兵衛は煙管を一つ指の先でくるりとまわして見せながら、女のようにやさしい声を出した。この男は不思議な性格を持っている。というのは、外面の行為と内面の心意とが、たいていな場合は一致しない。しないどころか、いつでも正反対になって現われる。だから、彼は大いに強硬な意志を持っていると、必ずそれに反比例する、いかにもやさしい声を出した。",
+   "notes": [
+    {
+     "w": "市兵衛",
+     "r": "いちべえ"
+    },
+    {
+     "w": "外面の行為",
+     "r": "がいめんのこうい"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "戯作三昧",
+    "author": "芥川龍之介",
+    "died": 1927,
+    "url": "https://www.aozora.gr.jp/cards/000879/card38.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 86–86 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-2-n3-gesaku-1",
+     "section": "read",
+     "type": "short",
+     "q": "この男は強い気持ちを持っているとき、どんな声を出しますか。",
+     "options": [
+      "大きくて強い声",
+      "小さくて暗い声",
+      "とても速い声",
+      "やさしい声"
+     ],
+     "answer": 3,
+     "evidence": "いかにもやさしい声を出した",
+     "why": {
+      "en": "(4) The passage says that when he has a strong will, he uses a very gentle voice: 「いかにもやさしい声を出した」.",
+      "vi": "(4) Bài viết nói khi ông ta có ý chí mạnh thì lại phát ra giọng rất dịu dàng: 「いかにもやさしい声を出した」.",
+      "es": "(4) El texto dice que cuando tiene una voluntad fuerte, usa una voz muy suave: 「いかにもやさしい声を出した」.",
+      "pt": "(4) O texto diz que, quando tem uma vontade forte, ele usa uma voz muito suave: 「いかにもやさしい声を出した」.",
+      "fr": "(4) Le texte dit que lorsqu'il a une volonté forte, il prend une voix très douce : 「いかにもやさしい声を出した」.",
+      "de": "(4) Im Text steht, dass er bei starkem Willen eine sehr sanfte Stimme macht: 「いかにもやさしい声を出した」.",
+      "id": "(4) Teks menyebut bahwa saat kemauannya kuat, ia mengeluarkan suara yang sangat lembut: 「いかにもやさしい声を出した」.",
+      "th": "(4) เนื้อความบอกว่าเมื่อเขามีความตั้งใจแข็งแกร่ง เขาจะใช้เสียงที่อ่อนโยนมาก: 「いかにもやさしい声を出した」",
+      "zh": "(4) 文中说他意志强硬时，反而发出非常温柔的声音：「いかにもやさしい声を出した」。",
+      "ja": "(4) 本文に、強い意志を持つときほど「いかにもやさしい声を出した」とあります。",
+      "ko": "(4) 본문에 의지가 강할 때 오히려 매우 부드러운 목소리를 낸다고 나옵니다: 「いかにもやさしい声を出した」.",
+      "hi": "(4) पाठ कहता है कि मजबूत इरादे के समय वह बहुत कोमल आवाज़ निकालता है: 「いかにもやさしい声を出した」.",
+      "ar": "(4) يقول النص إنه عندما تكون إرادته قوية يُخرج صوتًا لطيفًا جدًا: 「いかにもやさしい声を出した」.",
+      "ru": "(4) В тексте сказано, что при сильной воле он говорит очень мягким голосом: 「いかにもやさしい声を出した」.",
+      "tr": "(4) Metin, iradesi güçlü olduğunda çok yumuşak bir ses çıkardığını söyler: 「いかにもやさしい声を出した」."
+     }
+    }
+   ]
+  }
+ ]
+}

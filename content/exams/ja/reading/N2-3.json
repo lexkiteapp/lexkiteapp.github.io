@@ -1,0 +1,834 @@
+{
+ "v": 1,
+ "exam": "JLPT",
+ "lv": "N2",
+ "batch": 3,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ja-N2-3-n2-radio-1",
+   "ja-N2-3-n2-jiga-1"
+  ],
+  "by": "Claude (AI tự soát: đúng một đáp án, evidence, why khớp nhãn; chưa có người soát)",
+  "date": "2026-12-13"
+ },
+ "passages": [
+  {
+   "pid": "n2-radio",
+   "type": "long",
+   "text": "それはとにかくモンタージュ芸術技法は使用するメディアムが何であっても可能である。たとえば食物でも巧みに取り合わせられた料理は一種のモンタージュ芸術と言われなくもない。そうだとすれば、ラジオによる音響放送の素材の適当なる取り合わせ、配列によって一種の芸術的モンタージュ放送を創作することが充分可能なわけであろう。\nもっとも、従来行なわれたラジオドラマふうのものの中には、やや前記のモンタージュに類する要素をいくぶんか備えたと思われるものもあるかもしれない。それはその創作者にそういうはっきりした意図はなかったにしろ、自然にそれと同様の効果をねらったものがあったかもしれない。しかし、もしこういう明白な意識を設定した上でその創作をするとすれば、かなり新しくておもしろい試みがいくらも行なわれうるのではないかと思われるのである。\nただ一つラジオの場合に他の場合と区別しなければならない本質的の相違のある点は、ラジオはだいたい現在の瞬間にある場所で発している音楽をほとんど同時に他の場所に放送しているというところにある。それゆえに、いろいろな時にいろいろな場所で進行した音響的シーンを勝手な順序や間隔をもってモンタージュ的に配置することができないように見える。しかしこれには蓄音機というものがあって、その盤がちょうど映画のフィルムのごとく記録的に保存されうるのであるから、これを使えばかなりいろいろの勝手な技法を活用することができてもいいわけである。\nそう言えば、全部をレコードにして編集し、その編集の結果をまた一つづきのレコードとしてしまえば、結局ラジオの必要はなくなるのではないかという議論が持ち出されるであろう。それはある意味では実際そうであるが、しかし必ずしもそうばかりではない。第一に、蓄音機の存在にかかわらず音楽放送が行なわれている事実がこれに対する一つの答弁であるが、そればかりではない、もっと重要なことがある。現在同刻に他所で起こりつつある出来事の音響効果の同時放送中に、過去における別の場所の音的シーンを適当に插入あるいはオーヴァーラップさせ、あるいはまたフェード・イン、フェード・アウトさせることによって、現在のシーンの効果を支配し調節するということができるとすれば、それは蓄音機だけの場合にては決して有り得ない一つの現象を出現させることになるからである。",
+   "notes": [
+    {
+     "w": "巧みに",
+     "r": "たくみに"
+    },
+    {
+     "w": "充分可能",
+     "r": "じゅうぶんかのう"
+    },
+    {
+     "w": "插入",
+     "r": "そうにゅう"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "ラジオ・モンタージュ",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2462.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 5–8 của bản Aozora (4 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-3-n2-radio-1",
+     "section": "read",
+     "type": "long",
+     "q": "筆者は、ラジオがほかのものと大きく違う点は何だと言っていますか。",
+     "options": [
+      "いま出ている音を、ほとんど同時に違う場所へ送っていること",
+      "音を何度でも記録して、あとから自由に編集し直せるということ",
+      "料理のようにいろいろな材料を上手に取り合わせられるということ",
+      "映画のように映像と音を一つにして多くの人に見せられること"
+     ],
+     "answer": 0,
+     "evidence": "ラジオはだいたい現在の瞬間にある場所で発している音楽をほとんど同時に他の場所に放送している",
+     "why": {
+      "en": "(1) The author says radio sends sounds from one place to another \"ほとんど同時に他の場所に放送している\", almost simultaneously. The other options describe records, cooking or film.",
+      "vi": "(1) Tác giả nói radio phát âm thanh ở nơi này tới nơi khác \"ほとんど同時に他の場所に放送している\", gần như cùng lúc. Các lựa chọn khác nói về đĩa, nấu ăn hay phim.",
+      "es": "(1) El autor dice que la radio transmite sonidos a otro lugar \"ほとんど同時に他の場所に放送している\", casi al mismo tiempo. Las demás opciones hablan de discos, cocina o cine.",
+      "pt": "(1) O autor diz que o rádio transmite sons a outro lugar \"ほとんど同時に他の場所に放送している\", quase ao mesmo tempo. As outras opções falam de discos, culinária ou cinema.",
+      "fr": "(1) L'auteur dit que la radio diffuse les sons vers un autre lieu \"ほとんど同時に他の場所に放送している\", presque en même temps. Les autres options parlent de disques, de cuisine ou de cinéma.",
+      "de": "(1) Der Autor sagt, das Radio sendet Klänge an einen anderen Ort \"ほとんど同時に他の場所に放送している\", fast gleichzeitig. Die anderen Optionen betreffen Platten, Kochen oder Film.",
+      "id": "(1) Penulis mengatakan radio menyiarkan suara ke tempat lain \"ほとんど同時に他の場所に放送している\", hampir bersamaan. Pilihan lain membahas piringan hitam, masakan, atau film.",
+      "th": "(1) ผู้เขียนบอกว่าวิทยุส่งเสียงไปยังอีกที่หนึ่ง \"ほとんど同時に他の場所に放送している\" คือเกือบพร้อมกัน ตัวเลือกอื่นพูดถึงแผ่นเสียง อาหาร หรือภาพยนตร์",
+      "zh": "(1) 作者说广播把声音\"ほとんど同時に他の場所に放送している\",即几乎同时传送到别处。其他选项说的是唱片、料理或电影。",
+      "ja": "(1) 筆者は、ラジオは音を「ほとんど同時に他の場所に放送している」点が違うと述べています。ほかの選択肢はレコード、料理、映画の話です。",
+      "ko": "(1) 필자는 라디오가 소리를 \"ほとんど同時に他の場所に放送している\", 즉 거의 동시에 다른 장소로 보낸다고 말합니다. 다른 보기는 음반, 요리, 영화 이야기입니다.",
+      "hi": "(1) लेखक कहता है कि रेडियो ध्वनि को दूसरी जगह \"ほとんど同時に他の場所に放送している\", यानी लगभग उसी समय भेजता है। अन्य विकल्प रिकॉर्ड, खाना या फ़िल्म के बारे में हैं।",
+      "ar": "(1) يقول الكاتب إن الراديو يبث الصوت إلى مكان آخر \"ほとんど同時に他の場所に放送している\" أي في الوقت نفسه تقريبا. الخيارات الأخرى تتحدث عن الأسطوانات أو الطبخ أو السينما.",
+      "ru": "(1) Автор говорит, что радио передаёт звук в другое место \"ほとんど同時に他の場所に放送している\", почти одновременно. Другие варианты о пластинках, кулинарии или кино.",
+      "tr": "(1) Yazar, radyonun sesi başka bir yere \"ほとんど同時に他の場所に放送している\", yani neredeyse aynı anda ilettiğini söyler. Diğer seçenekler plak, yemek veya film hakkındadır."
+     }
+    },
+    {
+     "id": "ja-N2-3-n2-radio-2",
+     "section": "read",
+     "type": "long",
+     "q": "筆者は、レコードがあることでラジオにどんなことができると考えていますか。",
+     "options": [
+      "音楽の放送をやめて、レコードだけを流せるようになる",
+      "いま起きている出来事を、少しも変えずにそのまま伝えられる",
+      "いろいろな時や場所の音を、自由につなぐ方法が使える",
+      "映画のフィルムを使って、音と映像を同時に放送できる"
+     ],
+     "answer": 2,
+     "evidence": "これを使えばかなりいろいろの勝手な技法を活用することができてもいいわけである",
+     "why": {
+      "en": "(3) Records can be kept like film, so the author says radio can use \"勝手な技法を活用することができて\", freely arranging sounds from different times and places.",
+      "vi": "(3) Đĩa có thể lưu giữ như phim, nên tác giả nói radio có thể \"勝手な技法を活用することができて\", tức sắp xếp tự do âm thanh từ nhiều thời điểm và nơi chốn.",
+      "es": "(3) Los discos se conservan como la película, así que el autor dice que la radio puede \"勝手な技法を活用することができて\", ordenando libremente sonidos de distintos tiempos y lugares.",
+      "pt": "(3) Os discos se conservam como o filme, então o autor diz que o rádio pode \"勝手な技法を活用することができて\", organizando livremente sons de épocas e lugares diferentes.",
+      "fr": "(3) Les disques se conservent comme un film, donc l'auteur dit que la radio peut \"勝手な技法を活用することができて\", en agençant librement des sons de moments et de lieux différents.",
+      "de": "(3) Platten lassen sich wie Filme aufbewahren, daher sagt der Autor, das Radio könne \"勝手な技法を活用することができて\" und Klänge verschiedener Zeiten und Orte frei anordnen.",
+      "id": "(3) Piringan hitam bisa disimpan seperti film, jadi penulis berkata radio dapat \"勝手な技法を活用することができて\", yaitu menyusun bebas suara dari waktu dan tempat berbeda.",
+      "th": "(3) แผ่นเสียงเก็บไว้ได้เหมือนฟิล์ม ผู้เขียนจึงว่าวิทยุสามารถ \"勝手な技法を活用することができて\" คือเรียงเสียงจากต่างเวลาต่างสถานที่ได้อย่างอิสระ",
+      "zh": "(3) 唱片可以像胶片一样保存,所以作者说广播能够\"勝手な技法を活用することができて\",自由编排不同时间和地点的声音。",
+      "ja": "(3) レコードはフィルムのように保存できるので、ラジオも「勝手な技法を活用することができて」、いろいろな時や場所の音を自由につなげると述べています。",
+      "ko": "(3) 음반은 필름처럼 보존할 수 있으므로, 필자는 라디오가 \"勝手な技法を活用することができて\", 즉 여러 때와 장소의 소리를 자유롭게 이을 수 있다고 봅니다.",
+      "hi": "(3) रिकॉर्ड फ़िल्म की तरह सुरक्षित रहते हैं, इसलिए लेखक कहता है कि रेडियो \"勝手な技法を活用することができて\", यानी अलग समय और जगह की ध्वनियाँ स्वतंत्र रूप से जोड़ सकता है।",
+      "ar": "(3) تُحفظ الأسطوانات مثل الفيلم، لذا يرى الكاتب أن الراديو يستطيع \"勝手な技法を活用することができて\" أي ترتيب أصوات من أزمنة وأماكن مختلفة بحرية.",
+      "ru": "(3) Пластинки хранятся как плёнка, поэтому автор считает, что радио может \"勝手な技法を活用することができて\", свободно сочетая звуки разных времён и мест.",
+      "tr": "(3) Plaklar film gibi saklanabilir; bu yüzden yazar radyonun \"勝手な技法を活用することができて\", yani farklı zaman ve yerlerin seslerini serbestçe dizebileceğini söyler."
+     }
+    },
+    {
+     "id": "ja-N2-3-n2-radio-3",
+     "section": "read",
+     "type": "long",
+     "q": "全部をレコードにすればラジオはいらないという意見について、筆者はどう考えていますか。",
+     "options": [
+      "レコードは音がよくないので、ラジオのほうがすぐれていると考えている",
+      "今の放送に前の音を入れて効果を変えられるのは、ラジオだけだ",
+      "その意見は正しいので、ラジオはいずれなくなってしまうと考えている",
+      "音楽の放送はレコードでは絶対にできないので、ラジオが必要だと考えている"
+     ],
+     "answer": 1,
+     "evidence": "現在同刻に他所で起こりつつある出来事の音響効果の同時放送中に、過去における別の場所の音的シーンを適当に插入あるいはオーヴァーラップさせ",
+     "why": {
+      "en": "(2) The author says that during a live broadcast one can insert \"過去における別の場所の音的シーン\" to adjust the present scene, which records alone cannot do.",
+      "vi": "(2) Tác giả nói trong lúc phát sóng trực tiếp có thể chèn \"過去における別の場所の音的シーン\" để điều chỉnh cảnh hiện tại, điều mà chỉ đĩa thì không làm được.",
+      "es": "(2) El autor dice que durante una emisión en directo se puede insertar \"過去における別の場所の音的シーン\" para ajustar la escena actual, algo imposible solo con discos.",
+      "pt": "(2) O autor diz que durante uma transmissão ao vivo se pode inserir \"過去における別の場所の音的シーン\" para ajustar a cena atual, algo impossível só com discos.",
+      "fr": "(2) L'auteur dit qu'en direct on peut insérer \"過去における別の場所の音的シーン\" pour régler la scène présente, ce que les disques seuls ne permettent pas.",
+      "de": "(2) Der Autor sagt, in der Live-Sendung kann man \"過去における別の場所の音的シーン\" einfügen, um die gegenwärtige Szene zu steuern, was Platten allein nicht können.",
+      "id": "(2) Penulis mengatakan saat siaran langsung dapat disisipkan \"過去における別の場所の音的シーン\" untuk mengatur adegan kini, yang tak bisa dilakukan piringan hitam saja.",
+      "th": "(2) ผู้เขียนบอกว่าระหว่างการแพร่ภาพสดสามารถแทรก \"過去における別の場所の音的シーン\" เพื่อปรับฉากปัจจุบัน ซึ่งแผ่นเสียงอย่างเดียวทำไม่ได้",
+      "zh": "(2) 作者说在现场广播中可以插入\"過去における別の場所の音的シーン\"来调节当前场景的效果,这是只靠唱片做不到的。",
+      "ja": "(2) 筆者は、同時放送の途中に「過去における別の場所の音的シーン」を入れて今の場面の効果を調節できるのは、ラジオだけだと述べています。",
+      "ko": "(2) 필자는 생방송 도중에 \"過去における別の場所の音的シーン\"을 끼워 넣어 현재 장면의 효과를 조절할 수 있다고 하며, 이는 음반만으로는 불가능합니다.",
+      "hi": "(2) लेखक कहता है कि सीधे प्रसारण के दौरान \"過去における別の場所の音的シーン\" जोड़कर वर्तमान दृश्य का प्रभाव नियंत्रित किया जा सकता है, जो केवल रिकॉर्ड से संभव नहीं।",
+      "ar": "(2) يقول الكاتب إنه أثناء البث المباشر يمكن إدراج \"過去における別の場所の音的シーン\" لضبط المشهد الحاضر، وهذا لا تفعله الأسطوانات وحدها.",
+      "ru": "(2) Автор говорит, что в прямом эфире можно вставить \"過去における別の場所の音的シーン\" и так регулировать текущую сцену, чего одни пластинки не могут.",
+      "tr": "(2) Yazar, canlı yayın sırasında \"過去における別の場所の音的シーン\" eklenerek mevcut sahnenin etkisinin ayarlanabileceğini, bunun yalnızca plakla yapılamayacağını söyler."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-jiga",
+   "type": "long",
+   "text": "それでも少しずつは似てくるようであった。時としては描きながら近くで見ると非常によくなって、ほとんどもう手をつける所がないような気がして愉快になる。しかし画架からはずして長押の上に立てかけて下から見上げるとまるで見違えるような変な顔になっているのでびっくりする。どうかすると片方の小鼻が途方もなくたれ下がっているのを手近で見る時には少しも気づかなかったりする。\n不思議な事にはこのように毎日見つめている絵の中の顔がだんだんに頭の中にしみ込んで来てそれがとにかく一人の生きた人間になって来る。それは自分のようでもあるしまた他人のようでもある。時としては絵の顔のほうがほんとうの自分で鏡の中のがうそのような気がする。特に鏡と画面とから離れて空で考える時には、鏡の顔はいつでも影が薄くて絵の顔のほうが強い強い実在となって頭の中に浮かんで来るのである。これではだめだと思った。絵を見つめる時間をなるべく減じて鏡を見る時を長くしなければいけないと思った。\n絵の中にいる人間とかいている自分との間には知らず知らずの間に一種の同情のようなものが生じて来るような気がしだした。画像が口をゆがめて来ると、なんだか自分も口をゆがめなくてはいられなくなるようであった。自分が目を細くしていると画像もいつのまにかそうするように思われた。絵の顔が気持ちのいい日はなんだか愉快であるが、そうでない日は自分もきげんがよくなかった。\n調子のごくごくいい日にはいいかげんに交ぜる絵の具の色や調子がおもしろいようにうまくはまって行く。絵の具のほうですっかり合点してよろしくやってくれるのを、自分はただそこまで運んでくっつけてやっているだけのような気がする。こんな時にはかなり無雑作に勢いよく筆をたたきつけるとおもしろいように目が生きて来たり頬の肉が盛り上がったりする。絵の具と筆が勝手気ままに絵をかいて行くのを自分はあっけに取られて見ているような気がするのである。こんな時には愉快に興奮する。庭を見ても家内の人々の顔を見ても愉快に見え、そうして不思議に腹がよくへって来る。",
+   "notes": [
+    {
+     "w": "非常に",
+     "r": "ひじょうに"
+    },
+    {
+     "w": "愉快",
+     "r": "ゆかい"
+    },
+    {
+     "w": "興奮",
+     "r": "こうふん"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "自画像",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2438.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 29–32 của bản Aozora (4 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-3-n2-jiga-1",
+     "section": "read",
+     "type": "long",
+     "q": "絵を立てかけて下から見上げると、筆者はどうなりますか。",
+     "options": [
+      "近くで見たときよりもずっとよく見えて、うれしくなる",
+      "どこも直すところがないと分かって、安心する",
+      "片方の小鼻がたれ下がっていることに、すぐ気づく",
+      "思っていたのとちがう変な顔に見えて、おどろく"
+     ],
+     "answer": 3,
+     "evidence": "まるで見違えるような変な顔になっているのでびっくりする",
+     "why": {
+      "en": "(4) Seen from below, the face looks like \"見違えるような変な顔\", so he is startled.",
+      "vi": "(4) Nhìn từ dưới lên, mặt trông như \"見違えるような変な顔\" nên ông giật mình.",
+      "es": "(4) Visto desde abajo, el rostro parece \"見違えるような変な顔\" y se sorprende.",
+      "pt": "(4) Visto de baixo, o rosto parece \"見違えるような変な顔\" e ele se assusta.",
+      "fr": "(4) Vu d'en bas, le visage devient \"見違えるような変な顔\" et il est surpris.",
+      "de": "(4) Von unten gesehen wirkt das Gesicht wie \"見違えるような変な顔\", und er erschrickt.",
+      "id": "(4) Dilihat dari bawah, wajahnya tampak \"見違えるような変な顔\" sehingga ia terkejut.",
+      "th": "(4) เมื่อมองจากข้างล่าง ใบหน้าดูเป็น \"見違えるような変な顔\" เขาจึงตกใจ",
+      "zh": "(4) 从下往上看，脸变成了\"見違えるような変な顔\"，所以他吃了一惊。",
+      "ja": "(4) 下から見ると「見違えるような変な顔」になっていて、筆者はびっくりします。",
+      "ko": "(4) 아래에서 올려다보면 얼굴이 \"見違えるような変な顔\"가 되어 있어 그는 놀랍니다.",
+      "hi": "(4) नीचे से देखने पर चेहरा \"見違えるような変な顔\" जैसा लगता है, इसलिए वह चौंक जाता है।",
+      "ar": "(4) عند النظر من الأسفل يبدو الوجه \"見違えるような変な顔\" فيندهش.",
+      "ru": "(4) Снизу лицо выглядит как \"見違えるような変な顔\", и он удивляется.",
+      "tr": "(4) Aşağıdan bakınca yüz \"見違えるような変な顔\" gibi görünür ve şaşırır."
+     }
+    },
+    {
+     "id": "ja-N2-3-n2-jiga-2",
+     "section": "read",
+     "type": "long",
+     "q": "筆者が、これではだめだと思ったのはなぜですか。",
+     "options": [
+      "鏡を見る時間が長すぎて、絵を見つめる時間が足りなくなっているから",
+      "絵の顔のほうが頭に強く残って、鏡の顔より本当らしく思えるから",
+      "絵の中の顔が自分にも他人にも似ていなくて、気持ちが悪いから",
+      "鏡の顔がだんだん変わって、自分の顔だと分からなくなったから"
+     ],
+     "answer": 1,
+     "evidence": "鏡の顔はいつでも影が薄くて絵の顔のほうが強い強い実在となって頭の中に浮かんで来る",
+     "why": {
+      "en": "(2) The picture's face is a \"強い強い実在\" in his mind, while the mirror face is faint.",
+      "vi": "(2) Mặt trong tranh là \"強い強い実在\" trong đầu ông, còn mặt trong gương thì mờ nhạt.",
+      "es": "(2) El rostro del cuadro es una \"強い強い実在\" en su mente y el del espejo es débil.",
+      "pt": "(2) O rosto do quadro é uma \"強い強い実在\" na mente dele e o do espelho é fraco.",
+      "fr": "(2) Le visage du tableau est une \"強い強い実在\" dans son esprit, celui du miroir est pâle.",
+      "de": "(2) Das Gesicht im Bild ist in seinem Kopf eine \"強い強い実在\", das im Spiegel blass.",
+      "id": "(2) Wajah di lukisan adalah \"強い強い実在\" di kepalanya, sedangkan wajah di cermin samar.",
+      "th": "(2) ใบหน้าในภาพเป็น \"強い強い実在\" ในหัวของเขา ส่วนใบหน้าในกระจกจางกว่า",
+      "zh": "(2) 画中的脸在他脑中是\"強い強い実在\"，而镜中的脸很淡。",
+      "ja": "(2) 絵の顔が頭の中で「強い強い実在」になり、鏡の顔は影が薄いからです。",
+      "ko": "(2) 그림 속 얼굴이 머릿속에서 \"強い強い実在\"가 되고 거울 속 얼굴은 흐릿하기 때문입니다.",
+      "hi": "(2) चित्र का चेहरा उसके मन में \"強い強い実在\" है, जबकि दर्पण का चेहरा फीका है।",
+      "ar": "(2) وجه اللوحة \"強い強い実在\" في ذهنه بينما وجه المرآة باهت.",
+      "ru": "(2) Лицо на картине в его голове \"強い強い実在\", а лицо в зеркале бледное.",
+      "tr": "(2) Resimdeki yüz zihninde \"強い強い実在\" olurken aynadaki yüz silik kalır."
+     }
+    },
+    {
+     "id": "ja-N2-3-n2-jiga-3",
+     "section": "read",
+     "type": "long",
+     "q": "調子のごくごくいい日の筆者について、正しいものはどれですか。",
+     "options": [
+      "絵の具と筆が勝手に絵をかくようで、おどろきつつ楽しくなる",
+      "むずかしい色をよく考えてまぜ、ていねいに筆を動かして満足する",
+      "勢いよく筆を動かしすぎて、目やほおをうまくかけず、いらいらする",
+      "絵の具をうまくまぜられず、ただ見ているだけで何もできなくなる"
+     ],
+     "answer": 0,
+     "evidence": "絵の具と筆が勝手気ままに絵をかいて行くのを自分はあっけに取られて見ているような気がする",
+     "why": {
+      "en": "(1) Paints and brush draw freely while he watches \"あっけに取られて見ている\" and feels excited.",
+      "vi": "(1) Màu và cọ tự vẽ còn ông \"あっけに取られて見ている\" và thấy hào hứng.",
+      "es": "(1) Pintura y pincel dibujan solos y él mira \"あっけに取られて見ている\", entusiasmado.",
+      "pt": "(1) Tinta e pincel desenham sozinhos e ele olha \"あっけに取られて見ている\", animado.",
+      "fr": "(1) Peinture et pinceau dessinent seuls, il regarde \"あっけに取られて見ている\", enthousiaste.",
+      "de": "(1) Farbe und Pinsel malen von selbst, er sieht \"あっけに取られて見ている\" zu und freut sich.",
+      "id": "(1) Cat dan kuas melukis sendiri, ia \"あっけに取られて見ている\" dan merasa gembira.",
+      "th": "(1) สีและพู่กันวาดเอง เขา \"あっけに取られて見ている\" และรู้สึกตื่นเต้นสนุก",
+      "zh": "(1) 颜料和画笔自己作画，他\"あっけに取られて見ている\"，感到兴奋愉快。",
+      "ja": "(1) 絵の具と筆が絵をかき、「あっけに取られて見ている」ようで楽しくなります。",
+      "ko": "(1) 물감과 붓이 저절로 그리고 그는 \"あっけに取られて見ている\" 듯 즐거워집니다.",
+      "hi": "(1) रंग और ब्रश खुद चित्र बनाते हैं और वह \"あっけに取られて見ている\" जैसा खुश होता है।",
+      "ar": "(1) الألوان والفرشاة ترسم وحدها وهو \"あっけに取られて見ている\" ويشعر بالمتعة.",
+      "ru": "(1) Краски и кисть рисуют сами, он \"あっけに取られて見ている\" и радуется.",
+      "tr": "(1) Boya ve fırça kendiliğinden çizer, o \"あっけに取られて見ている\" ve keyiflenir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-chi",
+   "type": "medium",
+   "text": "読書もとよりはなはだ必要である、ただ一を読んで十を疑い百を考うる事が必要である。人間の知識を一歩進めんとする者は現在の知識の境界線まで進むを要する事はもちろんである。すでに境界線に立って線外の自然をつかまんとするものは、いたずらに目をふさいで迷想するだけではだめである。目を開いて自然その物を凝視しなければならぬ。これを手に取って右転左転して見なければならぬ。そうして大いに疑わねばならぬ。この際にただ注意すべき事は色めがねをかけて見ない事である。自分が色めがねをかけているかいないかを確かめるためには、さらに翻って既知の自然を省みまた大いに疑わなければならぬ事はもちろんである。\n疑わぬ人ははなはだ多い。欠レ知のはなはだしきものでまた無知のはなはだしきものである。雨の降る日は天気が悪いというのは事実である、雨が降って天気のよい日のある事を知る人の少ないゆえんである。一に一加えて二となるはあたりまえである。それだから一に一加えて二にならぬ事を知る人が少ない。",
+   "notes": [
+    {
+     "w": "凝視",
+     "r": "ぎょうし"
+    },
+    {
+     "w": "既知",
+     "r": "きち"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "知と疑い",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card1694.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 8–9 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-3-n2-chi-1",
+     "section": "read",
+     "type": "medium",
+     "q": "自然を調べようとする者に必要なこととして、筆者が述べているのはどれか。",
+     "options": [
+      "本をたくさん読んで、知識を多く覚えること",
+      "昔の人の説を信じて、そのとおり研究すること",
+      "自然をよく見て、試しながら大いに疑うこと",
+      "自分の考えに合うように、自然を見ること"
+     ],
+     "answer": 2,
+     "evidence": "目を開いて自然その物を凝視しなければならぬ",
+     "why": {
+      "en": "(3) The author says one must open one's eyes and look hard at nature itself (目を開いて自然その物を…), then handle it and doubt greatly. Reading alone or trusting others is not enough.",
+      "vi": "(3) Tác giả nói phải mở mắt nhìn chăm chú vào chính tự nhiên (目を開いて自然その物を…), rồi thử và nghi ngờ nhiều. Chỉ đọc sách hay tin người xưa là chưa đủ.",
+      "es": "(3) El autor dice que hay que abrir los ojos y mirar la naturaleza misma (目を開いて自然その物を…), probar y dudar mucho. Leer o creer a otros no basta.",
+      "pt": "(3) O autor diz que é preciso abrir os olhos e olhar a própria natureza (目を開いて自然その物を…), testar e duvidar muito. Só ler ou confiar nos outros não basta.",
+      "fr": "(3) L'auteur dit qu'il faut ouvrir les yeux et regarder la nature elle-même (目を開いて自然その物を…), l'éprouver et douter beaucoup. Lire ou croire autrui ne suffit pas.",
+      "de": "(3) Der Autor sagt, man müsse die Augen öffnen und die Natur selbst betrachten (目を開いて自然その物を…), sie ausprobieren und stark zweifeln. Nur Lesen genügt nicht.",
+      "id": "(3) Penulis mengatakan harus membuka mata dan mengamati alam itu sendiri (目を開いて自然その物を…), mencobanya dan banyak meragukan. Hanya membaca atau percaya orang lain tidak cukup.",
+      "th": "(3) ผู้เขียนบอกว่าต้องลืมตาและมองธรรมชาติเอง (目を開いて自然その物を…) ลองทำและสงสัยให้มาก การอ่านหรือเชื่อผู้อื่นอย่างเดียวไม่พอ",
+      "zh": "(3) 作者说必须睁开眼睛,直接观察自然本身(目を開いて自然その物を…),动手试验并大加怀疑。光读书或相信前人是不够的。",
+      "ja": "(3) 筆者は「目を開いて自然その物を」見て、手に取って試し、大いに疑う必要があると述べている。読むだけ、人を信じるだけでは足りない。",
+      "ko": "(3) 필자는 눈을 뜨고 자연 그 자체를 보고(目を開いて自然その物を…) 직접 시험하며 크게 의심해야 한다고 말한다. 읽기만 하거나 남을 믿는 것으로는 부족하다.",
+      "hi": "(3) लेखक कहता है कि आँखें खोलकर स्वयं प्रकृति को देखना (目を開いて自然その物を…), परखना और खूब संदेह करना चाहिए। केवल पढ़ना या दूसरों पर भरोसा काफ़ी नहीं।",
+      "ar": "(3) يقول الكاتب إنه يجب فتح العينين والنظر إلى الطبيعة نفسها (目を開いて自然その物を…) وتجربتها والشك كثيرًا. القراءة وحدها لا تكفي.",
+      "ru": "(3) Автор говорит, что надо открыть глаза и смотреть на саму природу (目を開いて自然その物を…), пробовать и сильно сомневаться. Одного чтения или веры другим мало.",
+      "tr": "(3) Yazar, gözleri açıp doğanın kendisine bakmak gerektiğini (目を開いて自然その物を…), onu deneyip çok şüphe etmek gerektiğini söyler. Yalnız okumak veya başkasına inanmak yetmez."
+     }
+    },
+    {
+     "id": "ja-N2-3-n2-chi-2",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者が雨の日の例で言いたいことは何か。",
+     "options": [
+      "雨の日は天気が悪いということを、だれもが正しく知っていること",
+      "天気についての研究は、ほかのどんな研究よりもむずかしいこと",
+      "事実を知っている人が多ければ多いほど、世の中はよくなること",
+      "当たり前と思って疑わぬ人は、ほかの場合を知らないこと"
+     ],
+     "answer": 3,
+     "evidence": "雨が降って天気のよい日のある事を知る人の少ないゆえんである",
+     "why": {
+      "en": "(4) People who take it for granted that rain means bad weather rarely know days when it rains yet the weather is fine (天気のよい日のある事を知る人の少ない). Not doubting means not knowing other cases.",
+      "vi": "(4) Người coi việc mưa là trời xấu là đương nhiên ít biết có ngày mưa mà trời vẫn đẹp (天気のよい日のある事を知る人の少ない). Không nghi ngờ nghĩa là không biết trường hợp khác.",
+      "es": "(4) Quien da por hecho que lluvia es mal tiempo rara vez sabe que hay días con lluvia y buen tiempo (天気のよい日のある事を知る人の少ない). No dudar es ignorar otros casos.",
+      "pt": "(4) Quem acha natural que chuva seja mau tempo raramente sabe que há dias de chuva com bom tempo (天気のよい日のある事を知る人の少ない). Não duvidar é ignorar outros casos.",
+      "fr": "(4) Qui juge naturel que pluie égale mauvais temps sait rarement qu'il existe des jours de pluie et beau temps (天気のよい日のある事を知る人の少ない). Ne pas douter, c'est ignorer d'autres cas.",
+      "de": "(4) Wer Regen selbstverständlich mit schlechtem Wetter gleichsetzt, kennt selten Regentage mit gutem Wetter (天気のよい日のある事を知る人の少ない). Wer nicht zweifelt, kennt andere Fälle nicht.",
+      "id": "(4) Orang yang menganggap hujan pasti cuaca buruk jarang tahu ada hari hujan dengan cuaca baik (天気のよい日のある事を知る人の少ない). Tidak meragukan berarti tidak tahu kasus lain.",
+      "th": "(4) คนที่คิดว่าฝนตกคืออากาศไม่ดีเป็นเรื่องธรรมดา มักไม่รู้ว่ามีวันฝนตกแต่อากาศดี (天気のよい日のある事を知る人の少ない) ไม่สงสัยจึงไม่รู้กรณีอื่น",
+      "zh": "(4) 把下雨就是坏天气当作理所当然的人,很少知道有下雨却天气好的日子(天気のよい日のある事を知る人の少ない)。不怀疑就不了解其他情况。",
+      "ja": "(4) 雨は悪天気と決めてかかる人は「天気のよい日のある事を知る人の少ない」。疑わない人は、ほかの場合を知らないままになるという例である。",
+      "ko": "(4) 비가 오면 날씨가 나쁘다고 당연히 여기는 사람은 비가 와도 날씨가 좋은 날이 있음을 잘 모른다(天気のよい日のある事を知る人の少ない). 의심하지 않으면 다른 경우를 모른다.",
+      "hi": "(4) जो मानता है कि बारिश यानी खराब मौसम, वह शायद ही जानता है कि बारिश में भी अच्छा मौसम हो सकता है (天気のよい日のある事を知る人の少ない)। संदेह न करने से दूसरे मामले अज्ञात रहते हैं।",
+      "ar": "(4) من يعتبر المطر طقسًا سيئًا بديهيًا قلّما يعرف أن هناك أيامًا ممطرة بطقس جيد (天気のよい日のある事を知る人の少ない). عدم الشك يعني الجهل بالحالات الأخرى.",
+      "ru": "(4) Кто считает дождь плохой погодой само собой разумеющимся, редко знает о днях с дождём и хорошей погодой (天気のよい日のある事を知る人の少ない). Не сомневаться значит не знать другие случаи.",
+      "tr": "(4) Yağmuru kötü hava sayan kişi, yağmurlu ama güzel havalı günler olduğunu nadiren bilir (天気のよい日のある事を知る人の少ない). Şüphe etmemek, diğer durumları bilmemektir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-bkyo",
+   "type": "medium",
+   "text": "一度Ｓ軒に呼ばれて昼飯をいっしょにごちそうになったときなども、なんであったか忘れたが学問には関係のないおどけた冗談を言ったりして珍しい笑顔を見せたこともあった。\nある日少しゆっくり話したいことがあるから来てくれと言って来たのでさっそく行ってみると、寝巻のまま寝台の上に横になっていた。少しからだのぐあいが悪いからベッドで話すことをゆるしてくれという。それから、きょうはどうもドイツ語や英語で話すのは大儀で苦しいからフランス語で話したいが聞いてくれるかという。自分はフランス語はいちばん不得手だがしかしごくゆっくり話してくれればだいたいの事だけはわかるつもりだと言ったら、それで結構だと言ってぽつぽつ話しだしたが、その話の内容は実に予想のほかのものであった。\n自分にわかっただけの要点はおおよそ次のようなものであったと思う。しかし、聞き違え、覚え違いがどれだけあるか、今となってはもうそれを確かめる道はなくなってしまったわけである。",
+   "notes": [
+    {
+     "w": "軒",
+     "r": "けん"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "Ｂ教授の死",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2515.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 8–10 của bản Aozora (3 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-3-n2-bkyo-1",
+     "section": "read",
+     "type": "medium",
+     "q": "昼ごはんに呼ばれたとき、相手はどんな様子でしたか。",
+     "options": [
+      "学問と関係ない冗談を言い、珍しく笑った。",
+      "学問の話ばかりして、少しも笑わなかった。",
+      "食事の間ずっと黙って、機嫌が悪そうだった。",
+      "冗談を言ったが、まわりの人はだれも笑わなかった。"
+     ],
+     "answer": 0,
+     "evidence": "学問には関係のないおどけた冗談を言ったりして珍しい笑顔を見せたこともあった",
+     "why": {
+      "en": "(1) He told jokes unrelated to study and showed a rare smile: 「珍しい笑顔を見せた」.",
+      "vi": "(1) Ông nói đùa không liên quan học thuật và hiếm khi mỉm cười: 「珍しい笑顔を見せた」.",
+      "es": "(1) Hizo bromas ajenas al estudio y mostró una sonrisa poco común: 「珍しい笑顔を見せた」.",
+      "pt": "(1) Fez piadas alheias ao estudo e mostrou um sorriso raro: 「珍しい笑顔を見せた」.",
+      "fr": "(1) Il a plaisanté hors du sujet d'étude et a eu un rare sourire : 「珍しい笑顔を見せた」.",
+      "de": "(1) Er scherzte abseits der Wissenschaft und zeigte ein seltenes Lächeln: 「珍しい笑顔を見せた」.",
+      "id": "(1) Ia bercanda di luar urusan studi dan menunjukkan senyum langka: 「珍しい笑顔を見せた」.",
+      "th": "(1) เขาพูดตลกที่ไม่เกี่ยวกับวิชาการและยิ้มให้เห็นยาก: 「珍しい笑顔を見せた」.",
+      "zh": "(1) 他说了与学问无关的玩笑，露出难得的笑容：「珍しい笑顔を見せた」。",
+      "ja": "(1) 学問と関係のない冗談を言い、「珍しい笑顔を見せた」と書かれている。",
+      "ko": "(1) 학문과 무관한 농담을 하며 드문 미소를 보였다: 「珍しい笑顔を見せた」.",
+      "hi": "(1) उन्होंने पढ़ाई से असंबंधित मज़ाक किया और दुर्लभ मुस्कान दिखाई: 「珍しい笑顔を見せた」.",
+      "ar": "(1) مزح بما لا علاقة له بالدراسة وأظهر ابتسامة نادرة: 「珍しい笑顔を見せた」.",
+      "ru": "(1) Он шутил не о науке и редко улыбнулся: 「珍しい笑顔を見せた」.",
+      "tr": "(1) Dersle ilgisiz şakalar yaptı ve nadir bir gülümseme gösterdi: 「珍しい笑顔を見せた」."
+     }
+    },
+    {
+     "id": "ja-N2-3-n2-bkyo-2",
+     "section": "read",
+     "type": "medium",
+     "q": "相手がフランス語で話したいと言ったのはなぜですか。",
+     "options": [
+      "フランス語がいちばん得意で話しやすいから",
+      "きょうはほかの言葉で話すのが苦しいから",
+      "筆者がフランス語を勉強したがっていたから",
+      "ほかの人に話の内容を聞かれたくなかったから"
+     ],
+     "answer": 1,
+     "evidence": "きょうはどうもドイツ語や英語で話すのは大儀で苦しいからフランス語で話したい",
+     "why": {
+      "en": "(2) He found German and English tiring that day: 「大儀で苦しい」, so he chose French.",
+      "vi": "(2) Hôm đó nói tiếng Đức, Anh thấy mệt nhọc: 「大儀で苦しい」, nên chọn tiếng Pháp.",
+      "es": "(2) Ese día hablar alemán o inglés le cansaba: 「大儀で苦しい」, así que eligió el francés.",
+      "pt": "(2) Naquele dia falar alemão ou inglês cansava: 「大儀で苦しい」, então escolheu o francês.",
+      "fr": "(2) Ce jour-là, l'allemand et l'anglais le fatiguaient : 「大儀で苦しい」, d'où le français.",
+      "de": "(2) An dem Tag war Deutsch und Englisch anstrengend: 「大儀で苦しい」, daher Französisch.",
+      "id": "(2) Hari itu bahasa Jerman dan Inggris melelahkan: 「大儀で苦しい」, jadi ia pilih Prancis.",
+      "th": "(2) วันนั้นการพูดเยอรมันและอังกฤษเหนื่อยลำบาก: 「大儀で苦しい」 จึงเลือกฝรั่งเศส.",
+      "zh": "(2) 那天说德语、英语很吃力：「大儀で苦しい」，所以选了法语。",
+      "ja": "(2) その日はドイツ語や英語が「大儀で苦しい」ため、フランス語を選んだ。",
+      "ko": "(2) 그날은 독일어와 영어가 힘들었다: 「大儀で苦しい」, 그래서 프랑스어를 택했다.",
+      "hi": "(2) उस दिन जर्मन-अंग्रेज़ी बोलना थकाऊ था: 「大儀で苦しい」, इसलिए फ़्रेंच चुनी।",
+      "ar": "(2) كان الكلام بالألمانية والإنجليزية متعبًا ذلك اليوم: 「大儀で苦しい」، فاختار الفرنسية.",
+      "ru": "(2) В тот день немецкий и английский утомляли: 「大儀で苦しい」, поэтому французский.",
+      "tr": "(2) O gün Almanca ve İngilizce yorucuydu: 「大儀で苦しい」, bu yüzden Fransızca seçti."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-nika",
+   "type": "medium",
+   "text": "近代画家の絵には随分つまらないのや乱暴なのがあるが、しかしどんな変なものでもどこかのびやかな自由さを持っている。フランス人がフランス人の絵を描いているせいだろうかと思う。これを日本人が真似したところでそののびやかさ自由さが出るはずがない。素人にはこれほど自明的な事はないと思われる事が専門の画家にはどうして感ぜられないかという気がする。\nモロオの絵がある。この人もオリジナルな人である。この人の習作や沢山の未成の絵を並べて、そして一夜漬けの模造品を雑作もなく塗り上げる人達に見せるのもいいかと思う。\nジョコンダの絵と、ルウベンスの模写が出ている。模写の出来る絵と出来ない絵とがあるとすれば、この二つはその代表者だと思う。ジョコンダの模写を見ると本物の価値が始めてよく分るし、ルウベンスの模写を見ると、ルウベンスの大幅が到る処のギャレリイにのさばっている理由が明白になると思う。\nマイヨオルのものの見えないのが物足りない。何か訳があって出ないのではないかを心配する。フランス人と日本人との心持のピッタリ接触し得る接触点を示すものがマイヨオルのプラスティックであるかと思う。ロダンなどは、ほんとうは日本人に背中を向けておりはしないか。",
+   "notes": [
+    {
+     "w": "随分",
+     "r": "ずいぶん"
+    },
+    {
+     "w": "一夜漬け",
+     "r": "いちやづけ"
+    },
+    {
+     "w": "到る処",
+     "r": "いたるところ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "二科会その他",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card43283.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 20–23 của bản Aozora (4 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-3-n2-nika-1",
+     "section": "read",
+     "type": "medium",
+     "q": "どんなに変な絵でものびやかな自由さがあるのは、なぜだと筆者は考えていますか。",
+     "options": [
+      "画家がほかの人の意見をよく聞いているから",
+      "日本の絵を長い時間かけて勉強しているから",
+      "描く前に何度も練習を重ねているから",
+      "フランス人が自分たちの絵を描くから"
+     ],
+     "answer": 3,
+     "evidence": "フランス人がフランス人の絵を描いているせいだろうか",
+     "why": {
+      "en": "(4) The author wonders if it is because the French paint French subjects (フランス人がフランス人の絵を描いている).",
+      "vi": "(4) Tác giả nghĩ có lẽ vì người Pháp vẽ thứ hội họa của chính người Pháp (フランス人がフランス人の絵を描いている).",
+      "es": "(4) El autor piensa que quizá se debe a que los franceses pintan a los franceses (フランス人がフランス人の絵を描いている).",
+      "pt": "(4) O autor acha que talvez seja porque franceses pintam franceses (フランス人がフランス人の絵を描いている).",
+      "fr": "(4) L'auteur se demande si c'est parce que les Français peignent des Français (フランス人がフランス人の絵を描いている).",
+      "de": "(4) Der Autor vermutet, dass Franzosen eben Franzosen malen (フランス人がフランス人の絵を描いている).",
+      "id": "(4) Penulis mengira mungkin karena orang Prancis melukis orang Prancis (フランス人がフランス人の絵を描いている).",
+      "th": "(4) ผู้เขียนคิดว่าอาจเป็นเพราะคนฝรั่งเศสวาดภาพคนฝรั่งเศสเอง (フランス人がフランス人の絵を描いている)",
+      "zh": "(4) 作者认为也许是因为法国人在画法国人自己（フランス人がフランス人の絵を描いている）。",
+      "ja": "(4) 筆者は、フランス人が自分たちを描くからだと考えています（フランス人がフランス人の絵を描いている）。",
+      "ko": "(4) 필자는 프랑스인이 프랑스인을 그리기 때문일 것이라 봅니다 (フランス人がフランス人の絵を描いている).",
+      "hi": "(4) लेखक सोचता है कि शायद फ्रांसीसी लोग फ्रांसीसी को ही चित्रित करते हैं (フランス人がフランス人の絵を描いている)।",
+      "ar": "(4) يظن الكاتب أن السبب أن الفرنسيين يرسمون الفرنسيين (フランス人がフランス人の絵を描いている).",
+      "ru": "(4) Автор думает, что, возможно, французы пишут именно французов (フランス人がフランス人の絵を描いている).",
+      "tr": "(4) Yazar, belki de Fransızlar Fransızları çizdiği için olduğunu düşünüyor (フランス人がフランス人の絵を描いている)."
+     }
+    },
+    {
+     "id": "ja-N2-3-n2-nika-2",
+     "section": "read",
+     "type": "medium",
+     "q": "ジョコンダの絵の写しを見ると、どんなことが分かると言っていますか。",
+     "options": [
+      "写しをする人の数が増えていること",
+      "日本人は絵のまねが上手だということ",
+      "本物の絵の価値がよく分かること",
+      "どの絵も同じように美しいということ"
+     ],
+     "answer": 2,
+     "evidence": "ジョコンダの模写を見ると本物の価値が始めてよく分る",
+     "why": {
+      "en": "(3) Seeing the copy, one first grasps the original's value (本物の価値が始めてよく分る).",
+      "vi": "(3) Nhìn bản sao mới hiểu rõ giá trị của bản gốc (本物の価値が始めてよく分る).",
+      "es": "(3) Al ver la copia, por primera vez se comprende el valor del original (本物の価値が始めてよく分る).",
+      "pt": "(3) Vendo a cópia, só então se entende o valor do original (本物の価値が始めてよく分る).",
+      "fr": "(3) En voyant la copie, on comprend enfin la valeur de l'original (本物の価値が始めてよく分る).",
+      "de": "(3) Erst die Kopie lässt den Wert des Originals erkennen (本物の価値が始めてよく分る).",
+      "id": "(3) Dengan melihat tiruannya, barulah nilai aslinya terasa (本物の価値が始めてよく分る).",
+      "th": "(3) เมื่อดูภาพจำลองจึงเข้าใจคุณค่าของของจริงเป็นครั้งแรก (本物の価値が始めてよく分る)",
+      "zh": "(3) 看了临摹之后，才第一次真正明白真品的价值（本物の価値が始めてよく分る）。",
+      "ja": "(3) 模写を見て初めて本物の価値がよく分かると述べています（本物の価値が始めてよく分る）。",
+      "ko": "(3) 모사를 보아야 비로소 진품의 가치를 잘 알게 됩니다 (本物の価値が始めてよく分る).",
+      "hi": "(3) नकल देखकर ही असली की कीमत पहली बार समझ आती है (本物の価値が始めてよく分る)।",
+      "ar": "(3) برؤية النسخة يُفهم قدر الأصل لأول مرة (本物の価値が始めてよく分る).",
+      "ru": "(3) Увидев копию, впервые по-настоящему понимаешь ценность оригинала (本物の価値が始めてよく分る).",
+      "tr": "(3) Kopyayı görünce asıl eserin değeri ilk kez anlaşılıyor (本物の価値が始めてよく分る)."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-zuihitsu",
+   "type": "short",
+   "text": "少なくも、自分の場合には、いつもただその時に思ったことをその通りに書いてゆくだけであるから、色々間違ったことを書いたり、また前に書いたことと自家撞着するように見えることを平気で書いたりしている場合がずいぶん多いことであろうと思われる。読者のうちにはそういうことに気がついている人は多いであろうが、わざわざ著者に手紙をよこしたりあるいは人伝てに注意をしてくれる人は存外きわめて稀である。",
+   "notes": [
+    {
+     "w": "自家撞着",
+     "r": "じかどうちゃく"
+    },
+    {
+     "w": "稀",
+     "r": "まれ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "随筆難",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card4361.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 2–2 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-3-n2-zuihitsu-1",
+     "section": "read",
+     "type": "short",
+     "q": "この文章で筆者が言いたいことは何ですか。",
+     "options": [
+      "読者は間違いを見つけると、必ず手紙で知らせてくれる。",
+      "気づく読者は多いのに、知らせてくれる人は少ない。",
+      "前に書いたことと違うことは、絶対に書かないようにしている。",
+      "思ったことをそのまま書くのはやめて、よく考えてから書きたい。"
+     ],
+     "answer": 1,
+     "evidence": "わざわざ著者に手紙をよこしたりあるいは人伝てに注意をしてくれる人は存外きわめて稀である",
+     "why": {
+      "en": "(2) The author says many readers notice mistakes, yet people who actually tell him, as in 「きわめて稀である」, are very few.",
+      "vi": "(2) Tác giả nói nhiều độc giả nhận ra lỗi, nhưng người thật sự báo cho ông thì rất hiếm, như câu 「きわめて稀である」.",
+      "es": "(2) El autor dice que muchos lectores notan los errores, pero quienes de verdad se lo comunican son muy pocos: 「きわめて稀である」.",
+      "pt": "(2) O autor diz que muitos leitores percebem os erros, mas quem realmente avisa é muito raro: 「きわめて稀である」.",
+      "fr": "(2) L'auteur dit que beaucoup de lecteurs voient les erreurs, mais que ceux qui le lui signalent sont très rares : 「きわめて稀である」.",
+      "de": "(2) Der Autor sagt, viele Leser bemerken Fehler, aber wer es ihm wirklich mitteilt, ist sehr selten: 「きわめて稀である」.",
+      "id": "(2) Penulis mengatakan banyak pembaca menyadari kesalahan, tetapi yang benar-benar memberi tahu sangat jarang: 「きわめて稀である」.",
+      "th": "(2) ผู้เขียนบอกว่าผู้อ่านจำนวนมากสังเกตเห็นข้อผิดพลาด แต่คนที่แจ้งจริง ๆ นั้นหายากมาก ตามที่ว่า 「きわめて稀である」",
+      "zh": "(2) 作者说许多读者会发现错误,但真正告知他的人极少,见「きわめて稀である」。",
+      "ja": "(2) 気づく人は多いと言いながら、知らせてくれる人は「きわめて稀である」と書いているので、これが正しい。",
+      "ko": "(2) 저자는 실수를 알아차리는 독자는 많지만 실제로 알려 주는 사람은 매우 드물다고 한다: 「きわめて稀である」.",
+      "hi": "(2) लेखक कहता है कि कई पाठक गलतियाँ पहचानते हैं, पर सचमुच बताने वाले बहुत कम हैं: 「きわめて稀である」।",
+      "ar": "(2) يقول الكاتب إن كثيرًا من القراء يلاحظون الأخطاء، لكن من يخبره فعلًا قليل جدًا: 「きわめて稀である」.",
+      "ru": "(2) Автор говорит, что многие читатели замечают ошибки, но по-настоящему сообщают о них очень редко: 「きわめて稀である」.",
+      "tr": "(2) Yazar, birçok okurun hataları fark ettiğini ama gerçekten haber verenlerin çok az olduğunu söyler: 「きわめて稀である」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-sapporo",
+   "type": "short",
+   "text": "平泉の旧跡はなるほど景勝の地である。都市というものの発達するに恰好な条件を具えていて、しかもそれが極めて小規模な地形であるのは面白いと思われた。鎌倉やまたこの平泉などのこうした地形を見ると、昔の日本の人口の少なかった程度が推測されるような気がするのである。昔のこれらの都市の面積と今の東京の面積との比が昔の日本の人口と今の人口との比に近いものを与えはしないかという想像が起る。",
+   "notes": [
+    {
+     "w": "恰好な",
+     "r": "かっこうな"
+    },
+    {
+     "w": "鎌倉",
+     "r": "かまくら"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "札幌まで",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card42260.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 4–4 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-3-n2-sapporo-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者はひらいずみやかまくらの地形を見て、どんなことを考えましたか。",
+     "options": [
+      "昔の日本は人口が少なかったのだろうと考えた。",
+      "昔の都市は今の東京よりずっと大きかったと考えた。",
+      "ひらいずみは都市を作るのに悪い場所だと考えた。",
+      "今の日本の人口は昔とあまり変わらないと考えた。"
+     ],
+     "answer": 0,
+     "evidence": "昔の日本の人口の少なかった程度が推測されるような気がする",
+     "why": {
+      "en": "(1) The author says the land shapes make him feel how small Japan's population was in \"昔の日本の人口の少なかった程度が推測される\".",
+      "vi": "(1) Tác giả nói địa hình khiến ông cảm thấy dân số Nhật xưa rất ít: \"昔の日本の人口の少なかった程度が推測される\".",
+      "es": "(1) El autor siente que la población del Japón antiguo era pequeña: \"昔の日本の人口の少なかった程度が推測される\".",
+      "pt": "(1) O autor sente que a população do Japão antigo era pequena: \"昔の日本の人口の少なかった程度が推測される\".",
+      "fr": "(1) L'auteur sent que la population du Japon ancien était faible : \"昔の日本の人口の少なかった程度が推測される\".",
+      "de": "(1) Der Autor spürt, dass Japans Bevölkerung früher klein war: \"昔の日本の人口の少なかった程度が推測される\".",
+      "id": "(1) Penulis merasa penduduk Jepang dahulu sedikit: \"昔の日本の人口の少なかった程度が推測される\".",
+      "th": "(1) ผู้เขียนรู้สึกว่าประชากรญี่ปุ่นในอดีตมีน้อย: \"昔の日本の人口の少なかった程度が推測される\"",
+      "zh": "(1) 作者觉得古代日本人口很少，原文说\"昔の日本の人口の少なかった程度が推測される\"。",
+      "ja": "(1) 筆者は地形から、昔の日本は人口が少なかったと感じている。「昔の日本の人口の少なかった程度が推測される」とある。",
+      "ko": "(1) 필자는 옛 일본의 인구가 적었다고 느낀다: \"昔の日本の人口の少なかった程度が推測される\".",
+      "hi": "(1) लेखक को लगता है कि पुराने जापान की जनसंख्या कम थी: \"昔の日本の人口の少なかった程度が推測される\".",
+      "ar": "(1) يشعر الكاتب أن سكان اليابان قديماً كانوا قلة: \"昔の日本の人口の少なかった程度が推測される\".",
+      "ru": "(1) Автор чувствует, что население древней Японии было малым: \"昔の日本の人口の少なかった程度が推測される\".",
+      "tr": "(1) Yazar eski Japonya'nın nüfusunun az olduğunu hissediyor: \"昔の日本の人口の少なかった程度が推測される\"."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-gitei",
+   "type": "short",
+   "text": "家族は天にも地にも妻一人で、それもまだ結婚してから、ようやく二年ばかりしか経たない頃でございました。妻は校長の遠縁のもので、幼い時に両親に別れてから私の所へ片づくまで、ずっと校長夫婦が娘のように面倒を見てくれた女でございます。名は小夜と申しまして、私の口から申し上げますのも、異なものでございますが、至って素直な、はにかみ易い――その代りまた無口過ぎて、どこか影の薄いような、寂しい生れつきでございました。が、私には似たもの夫婦で、たといこれと申すほどの花々しい楽しさはございませんでも、まず安らかなその日その日を、送る事が出来たのでございます。",
+   "notes": [
+    {
+     "w": "家族",
+     "r": "かぞく"
+    },
+    {
+     "w": "遠縁",
+     "r": "とおえん"
+    },
+    {
+     "w": "校長夫婦",
+     "r": "こうちょうふうふ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "疑惑",
+    "author": "芥川龍之介",
+    "died": 1927,
+    "url": "https://www.aozora.gr.jp/cards/000879/card39.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 22–22 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-3-n2-gitei-1",
+     "section": "read",
+     "type": "short",
+     "q": "語り手は、妻の性格をどのように話していますか。",
+     "options": [
+      "明るくて話し好きで、いつもまわりの人たちを笑わせるような人",
+      "気が強くて、思ったことをだれにでもはっきり言う人",
+      "素直で恥ずかしがりやだが、無口で少しさびしい感じの人",
+      "しっかりしていて、仕事でも夫をよく助けてくれる人"
+     ],
+     "answer": 2,
+     "evidence": "素直な、はにかみ易い――その代りまた無口過ぎて",
+     "why": {
+      "en": "(3) The wife is described as 素直な、はにかみ易い and too quiet, with a lonely nature, so she is shy and reserved.",
+      "vi": "(3) Người vợ được tả là 素直な、はにかみ易い, quá ít nói và có bản tính cô đơn, nên là người ngoan, hay e thẹn và lặng lẽ.",
+      "es": "(3) La esposa se describe como 素直な、はにかみ易い, muy callada y de carácter solitario: es dócil, tímida y reservada.",
+      "pt": "(3) A esposa é descrita como 素直な、はにかみ易い, muito calada e de natureza solitária: dócil, tímida e reservada.",
+      "fr": "(3) L'épouse est décrite comme 素直な、はにかみ易い, trop silencieuse et solitaire : docile, timide et réservée.",
+      "de": "(3) Die Frau wird als 素直な、はにかみ易い beschrieben, zu schweigsam und einsam veranlagt: folgsam, schüchtern und zurückhaltend.",
+      "id": "(3) Istri digambarkan 素直な、はにかみ易い, terlalu pendiam dan berwatak sepi, jadi ia penurut, pemalu, dan pendiam.",
+      "th": "(3) ภรรยาถูกบรรยายว่า 素直な、はにかみ易い พูดน้อยเกินไปและมีนิสัยเหงา จึงเป็นคนว่านอนสอนง่าย ขี้อาย และเงียบ",
+      "zh": "(3) 文中说妻子是「素直な、はにかみ易い」，又过于沉默、天性寂寞，所以是温顺、害羞、安静的人。",
+      "ja": "(3) 妻は「素直な、はにかみ易い」うえに無口過ぎて寂しい生れつきだと述べられているので、素直で恥ずかしがりやな人です。",
+      "ko": "(3) 아내는 素直な、はにかみ易い 사람이고 너무 말이 없으며 쓸쓸한 천성이라고 하므로, 순하고 수줍음 많은 사람입니다.",
+      "hi": "(3) पत्नी को 素直な、はにかみ易い बताया गया है, बहुत चुप और अकेली प्रकृति की; यानी वह सीधी, शर्मीली और शांत है।",
+      "ar": "(3) وُصفت الزوجة بأنها 素直な、はにかみ易い وصامتة جدًا وذات طبع وحيد، فهي مطيعة وخجولة وهادئة.",
+      "ru": "(3) Жена описана как 素直な、はにかみ易い, слишком молчаливая и одинокая по натуре: покладистая, застенчивая и сдержанная.",
+      "tr": "(3) Eş, 素直な、はにかみ易い diye anlatılıyor; çok sessiz ve yalnız yaradılışlı, yani uysal, utangaç ve çekingen biri."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-hana",
+   "type": "short",
+   "text": "湯は寺の湯屋で、毎日沸かしている。そこで弟子の僧は、指も入れられないような熱い湯を、すぐに提に入れて、湯屋から汲んで来た。しかしじかにこの提へ鼻を入れるとなると、湯気に吹かれて顔を火傷する惧がある。そこで折敷へ穴をあけて、それを提の蓋にして、その穴から鼻を湯の中へ入れる事にした。鼻だけはこの熱い湯の中へ浸しても、少しも熱くないのである。しばらくすると弟子の僧が云った。",
+   "notes": [
+    {
+     "w": "惧",
+     "r": "おそれ"
+    },
+    {
+     "w": "浸して",
+     "r": "ひたして"
+    },
+    {
+     "w": "云った",
+     "r": "いった"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "鼻",
+    "author": "芥川龍之介",
+    "died": 1927,
+    "url": "https://www.aozora.gr.jp/cards/000879/card42.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 12–12 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-3-n2-hana-1",
+     "section": "read",
+     "type": "short",
+     "q": "弟子が、おしきにあなをあけて、そのあなから鼻をお湯に入れるようにしたのは、なぜですか。",
+     "options": [
+      "お湯が冷めてしまうのを防いで、長くあたたかくしておきたかったから",
+      "お湯のにおいがとても強くて、鼻に入れるのがいやだったから",
+      "お寺のきまりで、鼻をお湯につけることになっていたから",
+      "湯気にあたって顔にやけどをするおそれがあると考えたから"
+     ],
+     "answer": 3,
+     "evidence": "湯気に吹かれて顔を火傷する惧がある",
+     "why": {
+      "en": "(4) The text says there is a risk of burning the face from steam (湯気に吹かれて顔を火傷する惧がある), so a lid with a hole was made.",
+      "vi": "(4) Bài nói có nguy cơ bị bỏng mặt vì hơi nước (湯気に吹かれて顔を火傷する惧がある), nên người ta làm nắp có lỗ.",
+      "es": "(4) El texto dice que hay riesgo de quemarse la cara con el vapor (湯気に吹かれて顔を火傷する惧がある), por eso se hizo una tapa con un agujero.",
+      "pt": "(4) O texto diz que há risco de queimar o rosto com o vapor (湯気に吹かれて顔を火傷する惧がある), por isso fizeram uma tampa com um buraco.",
+      "fr": "(4) Le texte indique un risque de se brûler le visage avec la vapeur (湯気に吹かれて顔を火傷する惧がある), d'où le couvercle percé d'un trou.",
+      "de": "(4) Der Text nennt die Gefahr, sich im Dampf das Gesicht zu verbrühen (湯気に吹かれて顔を火傷する惧がある); darum wurde ein Deckel mit Loch gemacht.",
+      "id": "(4) Teks menyebut ada risiko wajah melepuh karena uap (湯気に吹かれて顔を火傷する惧がある), sehingga dibuat tutup berlubang.",
+      "th": "(4) ข้อความบอกว่ามีความเสี่ยงที่หน้าจะลวกจากไอน้ำ (湯気に吹かれて顔を火傷する惧がある) จึงทำฝาที่เจาะรู",
+      "zh": "(4) 文中说被蒸汽吹到有烫伤脸的危险(湯気に吹かれて顔を火傷する惧がある),所以做了带孔的盖子。",
+      "ja": "(4) 本文に「湯気に吹かれて顔を火傷する惧がある」とあり、やけどを心配して穴のあるふたを作ったと分かる。",
+      "ko": "(4) 본문에 증기에 얼굴을 데일 우려가 있다(湯気に吹かれて顔を火傷する惧がある)고 하여 구멍 뚫린 뚜껑을 만들었다.",
+      "hi": "(4) पाठ में भाप से चेहरा जलने का खतरा बताया गया है (湯気に吹かれて顔を火傷する惧がある), इसलिए छेद वाला ढक्कन बनाया गया।",
+      "ar": "(4) يذكر النص خطر حرق الوجه بالبخار (湯気に吹かれて顔を火傷する惧がある)، ولذلك صُنع غطاء بثقب.",
+      "ru": "(4) В тексте сказано, что паром можно обжечь лицо (湯気に吹かれて顔を火傷する惧がある), поэтому сделали крышку с отверстием.",
+      "tr": "(4) Metin, buharın yüzü yakma riskinden söz eder (湯気に吹かれて顔を火傷する惧がある); bu yüzden delikli bir kapak yapıldı."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n2-uteno",
+   "type": "short",
+   "text": "作者の本当の顔を知っている場合には、歌によって呼び出される作者の心像の顔は無論ちゃんと始めから与えられたものである。それにもかかわらず、作者によってはその心像の顔が非常に近く明瞭に浮ぶのと、なんだか遠い処にぼんやり霞を隔てて見るように思われるのとあるように思う。場合によってその作者の顔が出て来ないで、百人一首の中の画像が出て来たり西洋の詩人の顔が出て来たりする事もある。どうかすると一人の作者の顔が男になったり女になったりする事さえある。",
+   "notes": [
+    {
+     "w": "非常に",
+     "r": "ひじょうに"
+    },
+    {
+     "w": "明瞭に",
+     "r": "めいりょうに"
+    },
+    {
+     "w": "霞",
+     "r": "かすみ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "宇都野さんの歌",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card46413.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 2–2 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-3-n2-uteno-1",
+     "section": "read",
+     "type": "short",
+     "q": "作者の顔の浮かび方について、筆者はどう思っているか。",
+     "options": [
+      "どの作者の顔も、いつも同じようにはっきりと思い浮かぶ。",
+      "作者によって、顔がはっきり浮かんだり、ぼんやりしたりする。",
+      "本当の顔を知らない作者の顔は、まったく思い浮かばなくなってしまう。",
+      "作者の顔は、歌を読むたびに必ず男の顔だけになってしまう。"
+     ],
+     "answer": 1,
+     "evidence": "作者によってはその心像の顔が非常に近く明瞭に浮ぶのと、なんだか遠い処にぼんやり霞を隔てて見るように思われるのとあるように思う",
+     "why": {
+      "en": "(2) The author says that for some writers the face appears clearly and near, for others it is dim, as seen through haze: 「ぼんやり霞を隔てて見るように」. So it differs by author.",
+      "vi": "(2) Người viết cho biết gương mặt của một số tác giả thơ hiện lên rõ và gần, còn của một số khác thì mờ như nhìn qua sương: 「ぼんやり霞を隔てて見るように」. Tức là tùy từng tác giả.",
+      "es": "(2) El autor dice que con algunos escritores el rostro aparece nítido y cercano, y con otros borroso, como visto a través de la niebla: 「ぼんやり霞を隔てて見るように」. Depende del autor.",
+      "pt": "(2) O autor diz que, para alguns escritores, o rosto surge nítido e próximo, e para outros fica turvo, como visto através da névoa: 「ぼんやり霞を隔てて見るように」. Varia conforme o autor.",
+      "fr": "(2) L'auteur explique que le visage de certains écrivains apparaît net et proche, celui d'autres reste flou, comme derrière la brume : 「ぼんやり霞を隔てて見るように」. Cela dépend de l'auteur.",
+      "de": "(2) Der Autor schreibt, bei manchen Dichtern erscheine das Gesicht klar und nah, bei anderen verschwommen wie durch Dunst: 「ぼんやり霞を隔てて見るように」. Es hängt vom Dichter ab.",
+      "id": "(2) Penulis mengatakan bahwa pada sebagian pengarang wajahnya muncul jelas dan dekat, pada yang lain buram seperti terlihat lewat kabut: 「ぼんやり霞を隔てて見るように」. Tergantung pengarangnya.",
+      "th": "(2) ผู้เขียนบอกว่าสำหรับนักเขียนบางคน ใบหน้าปรากฏชัดและใกล้ แต่บางคนเลือนราง เหมือนมองผ่านหมอก: 「ぼんやり霞を隔てて見るように」 จึงต่างกันไปตามผู้แต่ง",
+      "zh": "(2) 作者说,有的作者的脸浮现得清楚而近,有的则模糊,像隔着雾去看:「ぼんやり霞を隔てて見るように」。所以因作者而异。",
+      "ja": "(2) 筆者は、作者によって顔が近くはっきり浮かぶ場合と、「ぼんやり霞を隔てて見るように」遠くに感じる場合があると述べている。作者ごとに違う。",
+      "ko": "(2) 필자는 작가에 따라 얼굴이 가깝고 또렷하게 떠오르기도 하고, 안개를 사이에 두고 보듯 흐릿하기도 하다고 말한다: 「ぼんやり霞を隔てて見るように」. 작가마다 다르다.",
+      "hi": "(2) लेखक कहता है कि कुछ रचनाकारों का चेहरा साफ़ और पास उभरता है, कुछ का धुंध के पार जैसा धुंधला: 「ぼんやり霞を隔てて見るように」. यह रचनाकार पर निर्भर है।",
+      "ar": "(2) يقول الكاتب إن وجه بعض المؤلفين يظهر واضحًا وقريبًا، وبعضهم يبدو باهتًا كأنه خلف الضباب: 「ぼんやり霞を隔てて見るように」. فهو يختلف باختلاف المؤلف.",
+      "ru": "(2) Автор говорит, что лицо одних авторов возникает чётко и близко, а других размыто, будто сквозь дымку: 「ぼんやり霞を隔てて見るように」. Это зависит от автора.",
+      "tr": "(2) Yazar, bazı şairlerin yüzünün net ve yakın, bazılarınınki ise sisin ardından bakılıyormuş gibi bulanık göründüğünü söyler: 「ぼんやり霞を隔てて見るように」. Yazara göre değişir."
+     }
+    }
+   ]
+  }
+ ]
+}

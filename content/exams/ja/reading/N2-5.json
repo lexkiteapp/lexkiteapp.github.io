@@ -1,0 +1,70 @@
+{
+ "v": 1,
+ "exam": "JLPT",
+ "lv": "N2",
+ "batch": 5,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ja-N2-5-n2-gyunabe-1"
+  ],
+  "by": "Claude (AI tự soát; ChatGPT soát bản ngữ 13/12: xếp lại từ N3 lên N2; chưa có người soát)",
+  "date": "2026-12-13"
+ },
+ "passages": [
+  {
+   "pid": "n2-gyunabe",
+   "type": "short",
+   "text": "箸のすばしこい本能の人は娘の親ではない。親でないのに、たまさか箸の運動に娘が成功しても叱りはしない。\n人は猿よりも進化している。\n四本の箸は、すばしこくなっている男の手と、すばしこくなろうとしている娘の手とに使役せられているのに、今二本の箸はとうとう動かずにしまった。\n永遠に渇している目は、依然として男の顔に注がれている。世に苦味走ったという質の男の顔に注がれている。",
+   "notes": [
+    {
+     "w": "箸",
+     "r": "はし"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "牛鍋",
+    "author": "森鷗外",
+    "died": 1922,
+    "url": "https://www.aozora.gr.jp/cards/000129/card3615.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 34–37 của bản Aozora (4 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N2-5-n2-gyunabe-1",
+     "section": "read",
+     "type": "short",
+     "q": "この文章で、長い間ずっと同じところを見ている目は、だれの顔を見ていますか。",
+     "options": [
+      "娘の親の顔",
+      "男の人の顔",
+      "猿のような顔",
+      "自分の顔"
+     ],
+     "answer": 1,
+     "evidence": "依然として男の顔に注がれている",
+     "why": {
+      "en": "(2) The text says the eyes are still fixed on the man's face: 依然として男の顔に注がれている.",
+      "vi": "(2) Văn bản nói đôi mắt vẫn đang đổ dồn vào mặt người đàn ông: 依然として男の顔に注がれている.",
+      "es": "(2) El texto dice que los ojos siguen fijos en el rostro del hombre: 依然として男の顔に注がれている.",
+      "pt": "(2) O texto diz que os olhos continuam fixos no rosto do homem: 依然として男の顔に注がれている.",
+      "fr": "(2) Le texte dit que les yeux restent fixés sur le visage de l'homme : 依然として男の顔に注がれている.",
+      "de": "(2) Der Text sagt, dass die Augen weiterhin auf das Gesicht des Mannes gerichtet sind: 依然として男の顔に注がれている.",
+      "id": "(2) Teks menyebut mata itu masih tertuju pada wajah si pria: 依然として男の顔に注がれている.",
+      "th": "(2) ข้อความบอกว่าสายตายังจับจ้องที่ใบหน้าของผู้ชาย: 依然として男の顔に注がれている.",
+      "zh": "(2) 文中说目光依然落在男人的脸上：依然として男の顔に注がれている。",
+      "ja": "(2) 本文に「依然として男の顔に注がれている」とあり、目は男の人の顔に向いています。",
+      "ko": "(2) 본문에 눈이 여전히 남자의 얼굴에 쏠려 있다고 나옵니다: 依然として男の顔に注がれている.",
+      "hi": "(2) पाठ कहता है कि आँखें अब भी आदमी के चेहरे पर टिकी हैं: 依然として男の顔に注がれている.",
+      "ar": "(2) يقول النص إن العينين ما زالتا مثبتتين على وجه الرجل: 依然として男の顔に注がれている.",
+      "ru": "(2) В тексте сказано, что глаза по-прежнему устремлены на лицо мужчины: 依然として男の顔に注がれている.",
+      "tr": "(2) Metin gözlerin hâlâ adamın yüzüne dikili olduğunu söyler: 依然として男の顔に注がれている."
+     }
+    }
+   ]
+  }
+ ]
+}

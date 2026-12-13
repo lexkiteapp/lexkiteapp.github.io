@@ -149,7 +149,7 @@ export function reading(T) {
       const d = by[B.lv] = by[B.lv] || { e: [], cr: {} };
       for (const p of B.passages) {
         d.e.push([p.pid, p.type, p.text, p.notes || [], p.items.map(i => [i.q, i.options, i.answer, i.id])]);
-        d.cr[p.pid] = T.cred.shown(p.src);
+        d.cr[p.pid] = T.cred.shown(p.src, p.text);
         for (const i of p.items) for (const l of L15) why[l][i.id] = i.why[l] || i.why.en;
       }
     }

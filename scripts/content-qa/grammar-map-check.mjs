@@ -20,7 +20,7 @@ import { FORMS as JA_TENSES } from '../target/conj-ja.mjs';
 if (process.argv.includes('--cefrj')) { await (await import('./cefrj-grammar.mjs')).run(process.argv.slice(2)); process.exit(0); }
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const P = f => path.resolve(ROOT, f), rd = f => fs.readFileSync(P(f), 'utf8');
-const TL = arg('--tl'), TL_TENSES = { es: ES_TENSES, fr: FR_TENSES, ja: JA_TENSES, ko: [], pt: [], de: [] }, MIN_TL = { ko: 165, pt: 165, de: 165 }[TL] || 200; // ko/pt: chuẩn điểm số target (content-score TSTD.grammar = 165), chưa có bộ chia thì tenses rỗng
+const TL = arg('--tl'), TL_TENSES = { es: ES_TENSES, fr: FR_TENSES, ja: JA_TENSES, ko: [], pt: [], de: [], zh: [], fi: [] }, MIN_TL = { ko: 165, pt: 165, de: 165, zh: 165, fi: 165 }[TL] || 200; // ko/pt: chuẩn điểm số target (content-score TSTD.grammar = 165), chưa có bộ chia thì tenses rỗng
 const INV = arg('--inv', TL ? `content/target/${TL}/grammar-inventory.json` : 'content/framework/grammar-inventory.json'), TGT = arg('--targets', 'content/pipeline/targets.json'), REPORT = arg('--report', TL ? `reports/grammar-inventory-${TL}.json` : 'reports/grammar-inventory.json');
 if (TL && !TL_TENSES[TL]) { console.log(`✗ tl "${TL}" chưa có bộ chia động từ / luật`); process.exit(2); }
 const LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], base = l => (String(l || '').match(/[ABC][12]/) || [])[0];
@@ -64,7 +64,7 @@ if (LTL && process.env.LT_URL) { await ltPrefetch(process.env.LT_URL, LTL, [...p
 else if (LTL && process.env.CI) E(`thiếu LT_URL – cổng LanguageTool bắt buộc cho ${TL}`);
 else if (LTL) console.log(`(bỏ qua LanguageTool – chưa có LT_URL; CI chạy đủ)`);
 // Q3 (dispatch-queue): ngôn ngữ đã viết lại "Can do" → không đuôi (4 từ cuối) nào lặp ≥ 3 lần; thêm ngôn ngữ vào danh sách khi xong Q3 của nó
-const CANDO_TAIL = new Set(['pt', 'ko']);
+const CANDO_TAIL = new Set(['pt', 'ko', 'zh', 'fi']);
 if (TL && CANDO_TAIL.has(TL)) {
   const tails = new Map();
   for (const p of pts.values()) { const t = String(p.can_do_en || '').toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, '').split(/\s+/).filter(Boolean).slice(-4).join(' '); tails.set(t, [...(tails.get(t) || []), p.id]); }

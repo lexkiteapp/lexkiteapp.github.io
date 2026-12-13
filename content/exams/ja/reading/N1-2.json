@@ -1,0 +1,855 @@
+{
+ "v": 1,
+ "exam": "JLPT",
+ "lv": "N1",
+ "batch": 2,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ja-N1-2-n1-sanshiro-1",
+   "ja-N1-2-n1-hakodate-1"
+  ],
+  "by": "Claude (AI tự soát: đúng một đáp án, evidence, why khớp nhãn; chưa có người soát)",
+  "date": "2026-12-13"
+ },
+ "passages": [
+  {
+   "pid": "n1-sanshiro",
+   "type": "medium",
+   "text": "女とは京都からの相乗りである。乗った時から三四郎の目についた。第一色が黒い。三四郎は九州から山陽線に移って、だんだん京大阪へ近づいて来るうちに、女の色が次第に白くなるのでいつのまにか故郷を遠のくような哀れを感じていた。それでこの女が車室にはいって来た時は、なんとなく異性の味方を得た心持ちがした。この女の色はじっさい九州色であった。\n三輪田のお光さんと同じ色である。国を立つまぎわまでは、お光さんは、うるさい女であった。そばを離れるのが大いにありがたかった。けれども、こうしてみると、お光さんのようなのもけっして悪くはない。\nただ顔だちからいうと、この女のほうがよほど上等である。口に締まりがある。目がはっきりしている。額がお光さんのようにだだっ広くない。なんとなくいい心持ちにできあがっている。それで三四郎は五分に一度ぐらいは目を上げて女の方を見ていた。時々は女と自分の目がゆきあたることもあった。じいさんが女の隣へ腰をかけた時などは、もっとも注意して、できるだけ長いあいだ、女の様子を見ていた。その時女はにこりと笑って、さあおかけと言ってじいさんに席を譲っていた。それからしばらくして、三四郎は眠くなって寝てしまったのである。",
+   "notes": [
+    {
+     "w": "三四郎",
+     "r": "さんしろう",
+     "gl": "明治の小説の主人公。ここは登場人物の見方で、人を外見で判断する基準ではない。"
+    },
+    {
+     "w": "京大阪",
+     "r": "きょうおおさか"
+    },
+    {
+     "w": "故郷",
+     "r": "こきょう"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "三四郎",
+    "author": "夏目漱石",
+    "died": 1916,
+    "url": "https://www.aozora.gr.jp/cards/000148/card794.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 3–5 của bản Aozora (3 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-2-n1-sanshiro-1",
+     "section": "read",
+     "type": "medium",
+     "q": "三四郎がこの女に好感を持ったのは、何が理由か。",
+     "options": [
+      "女の顔だちが故郷の知り合いにそっくりで驚いたから",
+      "女の色が故郷の九州の人と同じで心強かったから",
+      "女が京都からずっと三四郎に話しかけてきたから",
+      "女がじいさんに席を譲る姿を以前も見ていたから"
+     ],
+     "answer": 1,
+     "evidence": "この女の色はじっさい九州色であった",
+     "why": {
+      "en": "(2) The text says the woman's complexion was 九州色, the same as his homeland, and he felt he had gained an ally, so her skin color made him feel at ease.",
+      "vi": "(2) Văn bản nói màu da người phụ nữ là 九州色, giống quê nhà, nên anh thấy như có người đồng minh; vì thế đáp án này đúng.",
+      "es": "(2) El texto dice que el color de la mujer era 九州色, igual que el de su tierra, y por eso sintió que tenía una aliada.",
+      "pt": "(2) O texto diz que a cor da mulher era 九州色, igual à da sua terra, e por isso ele sentiu ter ganho uma aliada.",
+      "fr": "(2) Le texte dit que le teint de la femme était 九州色, comme celui de son pays, et il se sentit alors moins seul.",
+      "de": "(2) Im Text hat die Frau die 九州色, wie seine Heimat, und er fühlt sich dadurch wie bei einer Verbündeten.",
+      "id": "(2) Teks menyebut warna kulit wanita itu 九州色, sama dengan kampung halamannya, sehingga ia merasa punya sekutu.",
+      "th": "(2) ข้อความบอกว่าสีผิวของหญิงนั้นเป็น 九州色 เหมือนบ้านเกิด เขาจึงรู้สึกเหมือนมีพวก และอุ่นใจ",
+      "zh": "(2) 文中说这位女子的肤色是 九州色，与故乡相同，他因此觉得得到了同伴，所以安心。",
+      "ja": "(2) 本文に この女の色はじっさい九州色であった とあり、故郷と同じ色なので味方を得た心持ちになったと分かる。",
+      "ko": "(2) 본문에서 여자의 피부색이 九州色, 즉 고향과 같은 색이라 아군을 얻은 기분이 들었다고 한다.",
+      "hi": "(2) पाठ में कहा गया है कि स्त्री का रंग 九州色 था, यानी उसके गाँव जैसा, इसलिए उसे साथी मिलने जैसा सुकून हुआ।",
+      "ar": "(2) يذكر النص أن لون المرأة هو 九州色 مثل موطنه، فشعر كأنه وجد حليفاً، ولهذا اطمأن.",
+      "ru": "(2) В тексте цвет кожи женщины это 九州色, как на его родине, и он почувствовал себя так, будто обрёл союзника.",
+      "tr": "(2) Metne göre kadının teni 九州色, yani memleketi gibiydi ve bu yüzden kendini bir müttefik bulmuş gibi hissetti."
+     }
+    },
+    {
+     "id": "ja-N1-2-n1-sanshiro-2",
+     "section": "read",
+     "type": "medium",
+     "q": "三四郎は女とお光さんを比べて、どう考えているか。",
+     "options": [
+      "お光さんのほうが顔だちも口もとも上等で、女は劣ると思っている",
+      "お光さんは今もうるさい女なので、離れてよかったと思っている",
+      "女もお光さんも同じ色なので、顔だちもよく似ていると思っている",
+      "お光さんも悪くないが、顔だちは女のほうが上だと思っている"
+     ],
+     "answer": 3,
+     "evidence": "ただ顔だちからいうと、この女のほうがよほど上等である",
+     "why": {
+      "en": "(4) He says Omitsu is not bad at all, yet adds ただ顔だちからいうと, the woman is far finer; so he rates the woman higher in looks.",
+      "vi": "(4) Anh nói Omitsu cũng không tệ, nhưng thêm ただ顔だちからいうと, người phụ nữ này đẹp hơn hẳn; nên đáp án này đúng.",
+      "es": "(4) Dice que Omitsu tampoco está mal, pero añade ただ顔だちからいうと: la mujer es mucho mejor en facciones.",
+      "pt": "(4) Ele diz que Omitsu não é má, mas acrescenta ただ顔だちからいうと: a mulher é bem superior no rosto.",
+      "fr": "(4) Il dit qu'Omitsu n'est pas mal, mais ajoute ただ顔だちからいうと : la femme a des traits bien supérieurs.",
+      "de": "(4) Er findet Omitsu nicht schlecht, sagt aber ただ顔だちからいうと: Die Frau hat die weit schöneren Gesichtszüge.",
+      "id": "(4) Ia bilang Omitsu tidak buruk, tetapi menambahkan ただ顔だちからいうと: wajah wanita ini jauh lebih baik.",
+      "th": "(4) เขาว่าโอมิตสึก็ไม่เลว แต่เพิ่มว่า ただ顔だちからいうと หญิงคนนี้หน้าตาดีกว่ามาก",
+      "zh": "(4) 他说阿光也并不坏，但接着说 ただ顔だちからいうと，这位女子的相貌好得多。",
+      "ja": "(4) お光さんも悪くないとしつつ、ただ顔だちからいうと、この女のほうがよほど上等と述べている。",
+      "ko": "(4) 오미쓰도 나쁘지 않지만 ただ顔だちからいうと 이 여자가 훨씬 낫다고 말하고 있다.",
+      "hi": "(4) वह कहता है कि ओमित्सु बुरी नहीं, पर ただ顔だちからいうと यह स्त्री चेहरे में कहीं बेहतर है।",
+      "ar": "(4) يقول إن أوميتسو ليست سيئة، لكنه يضيف ただ顔だちからいうと أن هذه المرأة أفضل بكثير في ملامحها.",
+      "ru": "(4) Он говорит, что Омицу не так уж плоха, но добавляет ただ顔だちからいうと: эта женщина намного лучше лицом.",
+      "tr": "(4) Omitsu'nun kötü olmadığını söyler, ama ただ顔だちからいうと diyerek bu kadının yüzce çok daha iyi olduğunu belirtir."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-hakodate",
+   "type": "medium",
+   "text": "これほどの損害であるのに一般世間はもちろんのこと、為政の要路に当たる人々の大多数もこれについてほとんど全く無感覚であるかのように見えるのはいったいどういうわけであるか、実に不思議なようにも思われるのである。議会などでわずかばかりの予算の差額が問題になったり、またわずかな金のためにおおぜいの官吏の首を切ったり俸給を減らしたりするのも結構であるが、この火災による損失をいくぶんでも軽減することもたまには講究したらどんなものであろうかと思われる。この損失は全然無くすることは困難であるとしても半分なり三分の一なりに減少することは決して不可能ではないのである。\n火災による国家の損失を軽減してもなるほど直接現金は浮かび上がっては来ない。むしろかえって火災は金の動きの一つの原因とはなりうるかもしれない。このことが火災の損害に対する一般の無関心を説明する一つの要項であるには相違ないのであるが、しかしともかくも日本の国の富が年々二億円ずつ煙と灰になって消失しつつある事実を平気で見過ごすということは少なくも為政の要路に立つ人々の立場としてはあまりに申し訳のないことではないかと思われるのである。",
+   "notes": [
+    {
+     "w": "官吏",
+     "r": "かんり"
+    },
+    {
+     "w": "俸給",
+     "r": "ほうきゅう"
+    },
+    {
+     "w": "二億円",
+     "r": "におくえん"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "函館の大火について",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2493.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 21–22 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-2-n1-hakodate-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者が不思議だと感じていることは何か。",
+     "options": [
+      "火災の大損害に、国の要路に立つ人々が無関心に見えること",
+      "わずかな予算の増減が議会でたびたび大きな問題として取り上げられること",
+      "多くの官吏が火災を防げなかった責任を問われて職を失っていること",
+      "火災の損害が年々増えているのに保険の制度がまだ整っていないこと"
+     ],
+     "answer": 0,
+     "evidence": "為政の要路に当たる人々の大多数もこれについてほとんど全く無感覚であるかのように見えるのはいったいどういうわけであるか",
+     "why": {
+      "en": "(1) The author finds it strange that most people in positions of responsibility seem \"無感覚\" (numb) to the huge fire losses, as the passage states.",
+      "vi": "(1) Tác giả thấy lạ vì phần lớn người nắm trọng trách dường như \"無感覚\" (vô cảm) trước thiệt hại hỏa hoạn khổng lồ, như đoạn văn nêu.",
+      "es": "(1) El autor se extraña de que la mayoría de los responsables parezca \"無感覚\" (insensible) ante las enormes pérdidas por incendios, según el texto.",
+      "pt": "(1) O autor estranha que a maioria dos responsáveis pareça \"無感覚\" (insensível) diante das enormes perdas por incêndios, conforme o texto.",
+      "fr": "(1) L'auteur s'étonne que la plupart des responsables semblent \"無感覚\" (insensibles) aux énormes pertes dues aux incendies, comme le dit le texte.",
+      "de": "(1) Der Autor wundert sich, dass die meisten Verantwortlichen gegenüber den enormen Brandschäden \"無感覚\" (gefühllos) wirken, wie im Text steht.",
+      "id": "(1) Penulis heran bahwa sebagian besar pejabat tampak \"無感覚\" (mati rasa) terhadap kerugian kebakaran yang besar, seperti dinyatakan teks.",
+      "th": "(1) ผู้เขียนสงสัยว่าทำไมคนส่วนใหญ่ที่มีอำนาจดู \"無感覚\" (ไร้ความรู้สึก) ต่อความเสียหายจากไฟไหม้ที่มหาศาล ตามที่บทความกล่าว",
+      "zh": "(1) 作者感到不可思议的是，掌握要职的大多数人对巨大的火灾损失似乎\"無感覚\"（毫无感觉），文中已明确写出。",
+      "ja": "(1) 筆者は、為政の要路に当たる人々の大多数が火災の大損害に「無感覚」に見えることを不思議だと述べている。",
+      "ko": "(1) 필자는 책임 있는 위치의 대다수 사람들이 막대한 화재 손실에 \"無感覚\"(무감각)해 보이는 점을 이상하게 여긴다고 본문에 나온다.",
+      "hi": "(1) लेखक को आश्चर्य है कि ज़िम्मेदार पदों के अधिकतर लोग आग से हुए भारी नुकसान के प्रति \"無感覚\" (संवेदनहीन) दिखते हैं, जैसा पाठ में है।",
+      "ar": "(1) يستغرب الكاتب أن معظم أصحاب المسؤولية يبدون \"無感覚\" (عديمي الإحساس) تجاه خسائر الحرائق الضخمة كما يقول النص.",
+      "ru": "(1) Автора удивляет, что большинство ответственных лиц кажутся \"無感覚\" (бесчувственными) к огромным потерям от пожаров, как сказано в тексте.",
+      "tr": "(1) Yazar, sorumlu konumdaki çoğu kişinin büyük yangın kayıplarına karşı \"無感覚\" (duyarsız) görünmesini tuhaf bulur; metin böyle der."
+     }
+    },
+    {
+     "id": "ja-N1-2-n1-hakodate-2",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者は、火災の損害への一般の無関心の理由として何を挙げているか。",
+     "options": [
+      "火災の損害は保険などの制度によって、すでにほとんど補われているから",
+      "火災の被害は国の富に比べてごく小さく、気にするほどのものではないから",
+      "損失を減らしても現金は増えず、火災が金の動きを生むこともあるから",
+      "火災は避けられないものとして、国民が最初からあきらめているから"
+     ],
+     "answer": 2,
+     "evidence": "火災による国家の損失を軽減してもなるほど直接現金は浮かび上がっては来ない",
+     "why": {
+      "en": "(3) The passage says reducing losses does not directly bring cash, and fire may even move money: \"直接現金は浮かび上がっては来ない\".",
+      "vi": "(3) Đoạn văn nói giảm thiệt hại không trực tiếp mang lại tiền mặt, thậm chí hỏa hoạn còn tạo ra dòng tiền: \"直接現金は浮かび上がっては来ない\".",
+      "es": "(3) El texto dice que reducir las pérdidas no genera dinero directamente y que el fuego incluso mueve dinero: \"直接現金は浮かび上がっては来ない\".",
+      "pt": "(3) O texto diz que reduzir perdas não gera dinheiro direto e que o fogo até movimenta dinheiro: \"直接現金は浮かび上がっては来ない\".",
+      "fr": "(3) Le texte dit que réduire les pertes ne rapporte pas d'argent directement et que l'incendie peut même faire circuler l'argent : \"直接現金は浮かび上がっては来ない\".",
+      "de": "(3) Laut Text bringt weniger Verlust nicht direkt Bargeld, und Feuer kann sogar Geld in Bewegung setzen: \"直接現金は浮かび上がっては来ない\".",
+      "id": "(3) Teks menyatakan mengurangi kerugian tidak langsung menghasilkan uang tunai, bahkan kebakaran bisa menggerakkan uang: \"直接現金は浮かび上がっては来ない\".",
+      "th": "(3) บทความบอกว่าการลดความเสียหายไม่ได้ทำให้เงินสดเพิ่มโดยตรง และไฟไหม้อาจทำให้เงินหมุนเวียน: \"直接現金は浮かび上がっては来ない\"",
+      "zh": "(3) 文中说，减少损失并不会直接带来现金，火灾甚至可能带动资金流动：\"直接現金は浮かび上がっては来ない\"。",
+      "ja": "(3) 本文は「直接現金は浮かび上がっては来ない」と述べ、損失を減らしても現金は増えず、火災が金の動きを生むこともあるとしている。",
+      "ko": "(3) 본문은 손실을 줄여도 \"直接現金は浮かび上がっては来ない\"라며 현금이 직접 늘지 않고 화재가 돈의 흐름을 만들 수도 있다고 한다.",
+      "hi": "(3) पाठ कहता है कि नुकसान घटाने से सीधे नकद नहीं बढ़ता और आग से पैसे का चलन भी हो सकता है: \"直接現金は浮かび上がっては来ない\"।",
+      "ar": "(3) يقول النص إن تقليل الخسائر لا يجلب نقداً مباشراً وقد تحرّك الحرائق المال: \"直接現金は浮かび上がっては来ない\".",
+      "ru": "(3) В тексте сказано, что сокращение потерь не даёт прямых денег, а пожар даже запускает движение денег: \"直接現金は浮かび上がっては来ない\".",
+      "tr": "(3) Metin, kayıpları azaltmanın doğrudan nakit getirmediğini, yangının parayı hareketlendirebileceğini söyler: \"直接現金は浮かび上がっては来ない\"."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-urikoe",
+   "type": "medium",
+   "text": "売り声の滅びて行くのは何ゆえであるか、その理由は自分にはまだよくわからないが、しかし、滅びて行くのは確かな事実らしい。\n普通教育を受けた人間には、もはやまっ昼間町中を大きな声を立てて歩くのが気恥ずかしくてできなくなるのか、売り声で自分の存在を知らせるだけで、おとなしく買い手の来るのを受動的に待っているだけでは商売にならない世の中になったのか、あるいはまた行商ということ自身がもう今の時代にふさわしくない経済機関になって来たのか、あるいはそれらの理由が共同作用をしているのか、これはそう簡単な問題ではなさそうである。それはいずれにしても、今のうちにこれらの滅び行く物売りの声を音譜にとるなり蓄音機のレコードにとるなりなんらかの方法で記録し保存しておいて百年後の民俗学者や好事家に聞かせてやるのは、天然物や史跡などの保存と同様にかなり有意義な仕事ではないかという気がする。国粋保存の気運の向いて来たらしい今の機会に、内務省だか文部省だか、どこか適当な政府の機関でそういうアルキーヴスを作ってはどうであろうか。ついそんな空想も思い浮かべられるのである。",
+   "notes": [
+    {
+     "w": "音譜",
+     "r": "おんぷ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "物売りの声",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2514.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 22–23 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-2-n1-urikoe-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者は売り声が滅びていく理由について、どのように考えているか。",
+     "options": [
+      "経済の仕組みが変わったことだけが、唯一の原因だと確信している",
+      "教育を受けた人が声を出さなくなったことが主な原因だと考えている",
+      "行商そのものが法律で禁じられたことが原因だと断定している",
+      "いくつかの理由が考えられるが、まだはっきりとはわかっていない"
+     ],
+     "answer": 3,
+     "evidence": "その理由は自分にはまだよくわからない",
+     "why": {
+      "en": "(4) The author says the reason is still unclear to him (その理由は自分にはまだよくわからない) and lists several possible causes without settling on one.",
+      "vi": "(4) Tác giả nói mình vẫn chưa hiểu rõ lý do (その理由は自分にはまだよくわからない) và chỉ nêu nhiều nguyên nhân khả dĩ mà không khẳng định.",
+      "es": "(4) El autor dice que aún no entiende la razón (その理由は自分にはまだよくわからない) y enumera varias causas posibles sin decidirse por una.",
+      "pt": "(4) O autor diz que ainda não entende o motivo (その理由は自分にはまだよくわからない) e lista várias causas possíveis sem escolher uma.",
+      "fr": "(4) L'auteur dit ne pas encore comprendre la raison (その理由は自分にはまだよくわからない) et énumère plusieurs causes possibles sans trancher.",
+      "de": "(4) Der Autor sagt, er verstehe den Grund noch nicht (その理由は自分にはまだよくわからない) und nennt mehrere mögliche Ursachen, ohne sich festzulegen.",
+      "id": "(4) Penulis mengatakan alasannya belum ia pahami (その理由は自分にはまだよくわからない) dan hanya menyebut beberapa kemungkinan tanpa memastikan satu.",
+      "th": "(4) ผู้เขียนบอกว่ายังไม่เข้าใจเหตุผล (その理由は自分にはまだよくわからない) และเสนอสาเหตุที่เป็นไปได้หลายอย่างโดยไม่สรุปว่าเป็นอย่างใด",
+      "zh": "(4) 作者说自己还不清楚原因（その理由は自分にはまだよくわからない），只列举了几种可能的原因，并没有断定是哪一个。",
+      "ja": "(4) 筆者は「その理由は自分にはまだよくわからない」と述べ、複数の可能性を挙げるだけで一つに断定していない。",
+      "ko": "(4) 필자는 이유를 아직 잘 모르겠다(その理由は自分にはまだよくわからない)고 하며 여러 가능성을 들 뿐 하나로 단정하지 않는다.",
+      "hi": "(4) लेखक कहता है कि कारण उसे अभी ठीक से समझ नहीं आया (その理由は自分にはまだよくわからない) और कई संभावित कारण गिनाता है, किसी एक को तय नहीं करता।",
+      "ar": "(4) يقول الكاتب إنه لا يفهم السبب بعد (その理由は自分にはまだよくわからない) ويذكر عدة أسباب محتملة دون أن يحسم أحدها.",
+      "ru": "(4) Автор говорит, что причина ему ещё не ясна (その理由は自分にはまだよくわからない), и перечисляет несколько возможных причин, не выбирая одну.",
+      "tr": "(4) Yazar nedeni henüz tam anlamadığını söyler (その理由は自分にはまだよくわからない) ve birkaç olası nedeni sıralar, birini kesinleştirmez."
+     }
+    },
+    {
+     "id": "ja-N1-2-n1-urikoe-2",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者が提案している内容として、最も適切なものはどれか。",
+     "options": [
+      "売り声を現代の商売に取り入れて、行商をもう一度盛んにすること",
+      "売り声を記録して残し、将来の研究者などに聞かせること",
+      "売り声を禁止して、静かで落ち着いた町の環境を守ること",
+      "民俗学者を育てて、行商の歴史を詳しく研究させること"
+     ],
+     "answer": 1,
+     "evidence": "百年後の民俗学者や好事家に聞かせてやる",
+     "why": {
+      "en": "(2) He proposes recording the vendors' calls and preserving them so that scholars a century later can hear them (百年後の民俗学者や好事家に聞かせてやる).",
+      "vi": "(2) Ông đề xuất ghi âm và lưu giữ tiếng rao để một trăm năm sau các nhà dân tộc học có thể nghe (百年後の民俗学者や好事家に聞かせてやる).",
+      "es": "(2) Propone grabar y conservar los pregones para que los folcloristas de dentro de cien años puedan oírlos (百年後の民俗学者や好事家に聞かせてやる).",
+      "pt": "(2) Ele propõe gravar e conservar os pregões para que folcloristas daqui a cem anos possam ouvi-los (百年後の民俗学者や好事家に聞かせてやる).",
+      "fr": "(2) Il propose d'enregistrer et de conserver les cris des marchands pour que les folkloristes d'ici cent ans puissent les entendre (百年後の民俗学者や好事家に聞かせてやる).",
+      "de": "(2) Er schlägt vor, die Rufe aufzuzeichnen und zu bewahren, damit Volkskundler in hundert Jahren sie hören können (百年後の民俗学者や好事家に聞かせてやる).",
+      "id": "(2) Ia mengusulkan merekam dan menyimpan teriakan pedagang agar ahli folklor seratus tahun lagi dapat mendengarnya (百年後の民俗学者や好事家に聞かせてやる).",
+      "th": "(2) เขาเสนอให้บันทึกและเก็บรักษาเสียงร้องขายของ เพื่อให้นักคติชนอีกร้อยปีข้างหน้าได้ฟัง (百年後の民俗学者や好事家に聞かせてやる)",
+      "zh": "(2) 他提议把叫卖声记录并保存下来，让百年后的民俗学者听到（百年後の民俗学者や好事家に聞かせてやる）。",
+      "ja": "(2) 筆者は売り声を記録・保存し、「百年後の民俗学者や好事家に聞かせてやる」ことを提案している。",
+      "ko": "(2) 필자는 외치는 소리를 기록·보존하여 백 년 뒤의 민속학자에게 들려주자고 제안한다(百年後の民俗学者や好事家に聞かせてやる).",
+      "hi": "(2) वह फेरीवालों की आवाज़ों को रिकॉर्ड करके सहेजने का सुझाव देता है ताकि सौ साल बाद के लोकविज्ञानी सुन सकें (百年後の民俗学者や好事家に聞かせてやる)।",
+      "ar": "(2) يقترح تسجيل نداءات الباعة وحفظها ليسمعها علماء الفولكلور بعد مئة عام (百年後の民俗学者や好事家に聞かせてやる).",
+      "ru": "(2) Он предлагает записать и сохранить крики торговцев, чтобы фольклористы через сто лет могли их услышать (百年後の民俗学者や好事家に聞かせてやる).",
+      "tr": "(2) Satıcı seslerinin kaydedilip saklanmasını önerir; böylece yüz yıl sonraki halk bilimciler dinleyebilir (百年後の民俗学者や好事家に聞かせてやる)."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-gakki",
+   "type": "medium",
+   "text": "昔はあらゆる弦楽器がハープという一つの名で呼ばれたらしいという説がある。そういう事を頭においてだんだんに上記のいろいろの弦楽器の名前をローマ字書きに直して平面的あるいは立体的に並列させてみるとこれらはほとんど連続的な一つの系列を作る。これはたぶん偶然であるかもしれない。しかし万一そうでないかもしれない。かりに偶然でないとしたところでそれはこれらの名が擬音的であるために生ずる自然の一致であるか、あるいは伝統因果的関係から来るのか、たぶん両方であるか、これはなかなか容易にはわかりにくい問題であろう。\n笛の名でもニューギニアのムベイ。ニュージーランドのプー。マレイのプアン。ミンダナオのプアラ。マルケサスのプイフ。ビルマのプルエ。ピルウェ。スラヴのフバ。フィンランドのフィル。ラテンのピパ。などみんな擬音らしくもありまた関係があるらしくもある。オボーなどもこれと従兄弟である。\nおもしろい事には全然ちがった楽器の名前が同じような音から成り立っている例のかなり多いことである。たとえば笛のピパに対して弦楽器のピパすなわちビワがあり、弦楽器のタンブールに対して太鼓のタンブールがあるような類である。",
+   "notes": [
+    {
+     "w": "弦楽器",
+     "r": "げんがっき"
+    },
+    {
+     "w": "擬音的",
+     "r": "ぎおんてき"
+    },
+    {
+     "w": "笛",
+     "r": "ふえ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "日本楽器の名称",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2456.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 13–15 của bản Aozora (3 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-2-n1-gakki-1",
+     "section": "read",
+     "type": "medium",
+     "q": "弦楽器の名前の類似について、筆者はどう考えているか。",
+     "options": [
+      "すべて偶然の一致であり、系統的な関係は全くないと断定している。",
+      "伝統的な因果関係から生じたものだと、はっきり結論づけている。",
+      "偶然か擬音か伝統的関係か、容易に決めにくいと見ている。",
+      "名前が擬音的なので、必ず自然の一致であると主張している。"
+     ],
+     "answer": 2,
+     "evidence": "これはなかなか容易にはわかりにくい問題であろう",
+     "why": {
+      "en": "(3) The author says the similarity may be chance, natural onomatopoeic agreement, or a historical link, and that it is hard to tell: 「容易にはわかりにくい問題」.",
+      "vi": "(3) Tác giả nói sự giống nhau có thể do ngẫu nhiên, do tượng thanh hay do quan hệ truyền thừa, và khó phân biệt: 「容易にはわかりにくい問題」.",
+      "es": "(3) El autor dice que el parecido puede ser casual, onomatopéyico o de origen histórico, y que es difícil decidirlo: 「容易にはわかりにくい問題」.",
+      "pt": "(3) O autor diz que a semelhança pode ser acaso, onomatopeia ou vínculo histórico, e que é difícil decidir: 「容易にはわかりにくい問題」.",
+      "fr": "(3) L'auteur dit que la ressemblance peut être un hasard, une onomatopée ou un lien historique, et qu'il est difficile de trancher : 「容易にはわかりにくい問題」.",
+      "de": "(3) Der Autor sagt, die Ähnlichkeit könne Zufall, Lautmalerei oder historischer Zusammenhang sein, und das sei schwer zu entscheiden: 「容易にはわかりにくい問題」.",
+      "id": "(3) Penulis mengatakan kemiripan itu bisa kebetulan, onomatope, atau hubungan sejarah, dan sulit ditentukan: 「容易にはわかりにくい問題」.",
+      "th": "(3) ผู้เขียนบอกว่าความคล้ายอาจเป็นเรื่องบังเอิญ เสียงเลียนแบบ หรือความสัมพันธ์ทางประวัติศาสตร์ และตัดสินยาก: 「容易にはわかりにくい問題」",
+      "zh": "(3) 作者认为相似可能是偶然、拟声的自然一致或历史传承关系,难以轻易判断:「容易にはわかりにくい問題」。",
+      "ja": "(3) 筆者は偶然・擬音による一致・伝統的な関係のどれか、あるいは両方か、簡単には判断できないと述べている。「容易にはわかりにくい問題」とある。",
+      "ko": "(3) 필자는 유사성이 우연, 의성어에 의한 일치, 전통적 관계 중 무엇인지 쉽게 판단하기 어렵다고 말한다: 「容易にはわかりにくい問題」.",
+      "hi": "(3) लेखक कहता है कि समानता संयोग, ध्वन्यनुकरण या ऐतिहासिक संबंध हो सकती है और तय करना कठिन है: 「容易にはわかりにくい問題」।",
+      "ar": "(3) يقول الكاتب إن التشابه قد يكون صدفة أو محاكاة صوتية أو صلة تاريخية، ويصعب الحسم: 「容易にはわかりにくい問題」.",
+      "ru": "(3) Автор говорит, что сходство может быть случайным, звукоподражательным или историческим, и решить это трудно: 「容易にはわかりにくい問題」.",
+      "tr": "(3) Yazar, benzerliğin tesadüf, ses yansıması veya tarihsel bağ olabileceğini ve karar vermenin zor olduğunu söyler: 「容易にはわかりにくい問題」."
+     }
+    },
+    {
+     "id": "ja-N1-2-n1-gakki-2",
+     "section": "read",
+     "type": "medium",
+     "q": "最後の段落で、筆者が述べていることは何か。",
+     "options": [
+      "種類の違う楽器でも、名前が似た音でできている例がかなりある。",
+      "同じ種類の楽器は、地域が違っても必ず同じ名前で呼ばれるということ。",
+      "太鼓の名前は、すべて弦楽器の名前から生まれたものだということ。",
+      "笛の名前は、地域ごとにまったく異なる音でできているということ。"
+     ],
+     "answer": 0,
+     "evidence": "全然ちがった楽器の名前が同じような音から成り立っている例のかなり多いことである",
+     "why": {
+      "en": "(1) The last paragraph says names of quite different instruments are often made of similar sounds: 「全然ちがった楽器の名前が同じような音から」, e.g. flute and lute pipa.",
+      "vi": "(1) Đoạn cuối nói tên của các nhạc cụ hoàn toàn khác loại thường gồm âm giống nhau: 「全然ちがった楽器の名前が同じような音から」.",
+      "es": "(1) El último párrafo dice que instrumentos muy distintos suelen tener nombres de sonidos parecidos: 「全然ちがった楽器の名前が同じような音から」.",
+      "pt": "(1) O último parágrafo diz que instrumentos bem diferentes costumam ter nomes de sons parecidos: 「全然ちがった楽器の名前が同じような音から」.",
+      "fr": "(1) Le dernier paragraphe dit que des instruments très différents ont souvent des noms aux sons proches : 「全然ちがった楽器の名前が同じような音から」.",
+      "de": "(1) Der letzte Absatz sagt, dass ganz verschiedene Instrumente oft ähnlich klingende Namen haben: 「全然ちがった楽器の名前が同じような音から」.",
+      "id": "(1) Paragraf terakhir menyebut alat musik yang sangat berbeda sering bernama dari bunyi yang mirip: 「全然ちがった楽器の名前が同じような音から」.",
+      "th": "(1) ย่อหน้าสุดท้ายบอกว่าเครื่องดนตรีต่างชนิดกันมักมีชื่อจากเสียงคล้ายกัน: 「全然ちがった楽器の名前が同じような音から」",
+      "zh": "(1) 最后一段说,完全不同种类的乐器,名字常由相似的音构成:「全然ちがった楽器の名前が同じような音から」。",
+      "ja": "(1) 最後の段落で、全く違う種類の楽器の名前が似た音からできている例が多いと述べる。「全然ちがった楽器の名前が同じような音から」とある。",
+      "ko": "(1) 마지막 단락은 전혀 다른 악기의 이름이 비슷한 소리로 이루어진 예가 많다고 한다: 「全然ちがった楽器の名前が同じような音から」.",
+      "hi": "(1) अंतिम अनुच्छेद कहता है कि बिल्कुल अलग वाद्यों के नाम अक्सर मिलती-जुलती ध्वनियों से बने हैं: 「全然ちがった楽器の名前が同じような音から」।",
+      "ar": "(1) تقول الفقرة الأخيرة إن أسماء آلات مختلفة تماماً كثيراً ما تتكون من أصوات متشابهة: 「全然ちがった楽器の名前が同じような音から」.",
+      "ru": "(1) Последний абзац говорит, что названия совершенно разных инструментов часто состоят из похожих звуков: 「全然ちがった楽器の名前が同じような音から」.",
+      "tr": "(1) Son paragraf, tamamen farklı çalgıların adlarının sıklıkla benzer seslerden oluştuğunu söyler: 「全然ちがった楽器の名前が同じような音から」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-bakuhatsu",
+   "type": "medium",
+   "text": "こんな微量な降灰で空も別に暗いというほどでもないのであるが、しかしいつもの雨ではなくて灰が降っているのだという意識が、周囲の見慣れた景色を一種不思議な淒涼の雰囲気で色どるように思われた。宿屋も別荘もしんとして静まり返っているような気がした。\n八時半ごろ、すなわち爆発から約一時間後にはもう降灰は完全にやんでいた。九時ごろに出て空を仰いで見たら黒い噴煙の流れはもう見られないで、そのかわりに青白い煙草の薄けむりのようなものが浅間のほうから東南の空に向かってゆるやかに流れて行くのが見えた。最初の爆発にはあんなに多量の水蒸気を噴出したのが、一時間半後にはもうあまり水蒸気を含まない硫煙のようなものを噴出しているという事実が自分にはひどく不思議に思われた。この事実から考えると最初に出るあの多量の水蒸気は主として火口の表層に含まれていた水から生じたもので、爆発の原動力をなしたと思われる深層からのガスは案外水分の少ないものではないかという疑いが起こった。しかしこれはもっとよく研究してみなければほんとうの事はわからない。",
+   "notes": [
+    {
+     "w": "淒涼",
+     "r": "せいりょう"
+    },
+    {
+     "w": "硫煙",
+     "r": "りゅうえん"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "小爆発二件",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2507.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 11–12 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-2-n1-bakuhatsu-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者が、降灰の日の見慣れた景色を不思議な雰囲気だと感じたのはなぜか。",
+     "options": [
+      "降灰が多くて空が暗くなり、周囲が見えなくなっていたから",
+      "降っているのが雨ではなく灰だという意識が働いたから",
+      "宿屋や別荘から人々の話し声が聞こえてきて騒がしかったから",
+      "爆発の音が一時間たってもまだ遠くで鳴り続けていたから"
+     ],
+     "answer": 1,
+     "evidence": "しかしいつもの雨ではなくて灰が降っているのだという意識が",
+     "why": {
+      "en": "(2) The author says the usual scenery felt eerily desolate because of the awareness that it was ash, not rain, falling: 「灰が降っているのだという意識」. The sky was not actually dark.",
+      "vi": "(2) Tác giả thấy cảnh quen thuộc trở nên hiu quạnh lạ lùng vì ý thức rằng đang rơi tro chứ không phải mưa: 「灰が降っているのだという意識」. Bầu trời thực ra không tối.",
+      "es": "(2) El autor siente el paisaje habitual como extrañamente desolado porque sabe que cae ceniza y no lluvia: 「灰が降っているのだという意識」. El cielo no estaba realmente oscuro.",
+      "pt": "(2) O autor sente a paisagem habitual como estranhamente desolada porque sabe que cai cinza e não chuva: 「灰が降っているのだという意識」. O céu não estava realmente escuro.",
+      "fr": "(2) L'auteur trouve le paysage habituel étrangement désolé parce qu'il a conscience que ce sont des cendres, non la pluie : 「灰が降っているのだという意識」. Le ciel n'était pas vraiment sombre.",
+      "de": "(2) Der Autor empfindet die vertraute Landschaft als seltsam trostlos, weil ihm bewusst ist, dass Asche statt Regen fällt: 「灰が降っているのだという意識」. Der Himmel war nicht wirklich dunkel.",
+      "id": "(2) Penulis merasa pemandangan biasa menjadi aneh dan sunyi karena sadar yang turun adalah abu, bukan hujan: 「灰が降っているのだという意識」. Langit sebenarnya tidak gelap.",
+      "th": "(2) ผู้เขียนรู้สึกว่าทิวทัศน์คุ้นตากลายเป็นเงียบเหงาแปลกๆ เพราะตระหนักว่าที่ตกลงมาคือเถ้าถ่านไม่ใช่ฝน: 「灰が降っているのだという意識」 ท้องฟ้าไม่ได้มืดจริงๆ",
+      "zh": "(2) 作者觉得熟悉的景色带上了奇异的凄凉气氛,是因为意识到落下的不是雨而是灰:「灰が降っているのだという意識」。天空其实并不暗。",
+      "ja": "(2) 筆者は、いつもの雨ではなく灰が降っているという意識が景色を不思議に感じさせたと述べている。本文の「灰が降っているのだという意識」が根拠で、空は暗くなかった。",
+      "ko": "(2) 저자는 내리는 것이 비가 아니라 재라는 의식 때문에 익숙한 풍경이 묘하게 쓸쓸해 보였다고 한다: 「灰が降っているのだという意識」. 하늘은 실제로 어둡지 않았다.",
+      "hi": "(2) लेखक को परिचित दृश्य अजीब सूना लगा क्योंकि उसे एहसास था कि बारिश नहीं, राख गिर रही है: 「灰が降っているのだという意識」। आसमान वास्तव में अंधेरा नहीं था।",
+      "ar": "(2) يشعر الكاتب أن المشهد المألوف صار موحشًا بغرابة لأنه يدرك أن الرماد يسقط لا المطر: 「灰が降っているのだという意識」. لم تكن السماء مظلمة فعلًا.",
+      "ru": "(2) Автору привычный пейзаж показался странно унылым из-за осознания, что падает пепел, а не дождь: 「灰が降っているのだという意識」. Небо на самом деле не было тёмным.",
+      "tr": "(2) Yazar, alışıldık manzarayı garip biçimde ıssız bulur; çünkü yağan şeyin yağmur değil kül olduğunu bilir: 「灰が降っているのだという意識」. Gökyüzü gerçekte karanlık değildi."
+     }
+    },
+    {
+     "id": "ja-N1-2-n1-bakuhatsu-2",
+     "section": "read",
+     "type": "medium",
+     "q": "最初と一時間半後の噴出物の違いから、筆者が立てた推測はどれか。",
+     "options": [
+      "爆発の原動力は火口の表層の水であり、深層のガスは関係ないという推測",
+      "水蒸気が少なくなったのは、爆発が弱まって火口が乾いたためだという推測",
+      "最初の水蒸気も深層のガスから出たもので、水分は多かったという推測",
+      "爆発を起こした深層のガスは、意外に水分が少ないのではという推測"
+     ],
+     "answer": 3,
+     "evidence": "爆発の原動力をなしたと思われる深層からのガスは案外水分の少ないものではないかという疑い",
+     "why": {
+      "en": "(4) The author doubts that the gas from deep underground, the driving force of the blast, is surprisingly low in water: 「案外水分の少ないもの」. The first steam came from surface water.",
+      "vi": "(4) Tác giả ngờ rằng khí từ tầng sâu, động lực của vụ nổ, lại có ít nước một cách bất ngờ: 「案外水分の少ないもの」. Hơi nước ban đầu đến từ nước ở lớp bề mặt.",
+      "es": "(4) El autor sospecha que el gas profundo, causa de la explosión, tiene sorprendentemente poca agua: 「案外水分の少ないもの」. El primer vapor vino del agua superficial.",
+      "pt": "(4) O autor suspeita que o gás profundo, força motriz da explosão, tem surpreendentemente pouca água: 「案外水分の少ないもの」. O primeiro vapor veio da água superficial.",
+      "fr": "(4) L'auteur soupçonne que le gaz profond, moteur de l'explosion, contient étonnamment peu d'eau : 「案外水分の少ないもの」. La première vapeur venait de l'eau de surface.",
+      "de": "(4) Der Autor vermutet, dass das tiefe Gas, der Antrieb der Explosion, überraschend wenig Wasser enthält: 「案外水分の少ないもの」. Der erste Dampf stammte aus Oberflächenwasser.",
+      "id": "(4) Penulis menduga gas dari lapisan dalam, penggerak ledakan, ternyata sedikit airnya: 「案外水分の少ないもの」. Uap pertama berasal dari air di permukaan kawah.",
+      "th": "(4) ผู้เขียนสงสัยว่าก๊าซจากชั้นลึกซึ่งเป็นแรงขับของการระเบิดมีน้ำน้อยอย่างไม่คาดคิด: 「案外水分の少ないもの」 ไอน้ำแรกมาจากน้ำชั้นผิว",
+      "zh": "(4) 作者怀疑作为爆发原动力的深层气体含水意外地少:「案外水分の少ないもの」。最初的水蒸气来自火口表层的水。",
+      "ja": "(4) 筆者は、爆発の原動力である深層のガスは「案外水分の少ないもの」ではないかと疑っている。最初の水蒸気は火口表層の水から生じたと考えている。",
+      "ko": "(4) 저자는 폭발의 원동력인 심층 가스가 뜻밖에 수분이 적은 것이 아닐까 의심한다: 「案外水分の少ないもの」. 처음의 수증기는 표층의 물에서 나왔다.",
+      "hi": "(4) लेखक को संदेह है कि विस्फोट की प्रेरक शक्ति, गहरी परत की गैस, में आश्चर्यजनक रूप से कम पानी है: 「案外水分の少ないもの」। पहली भाप सतह के पानी से बनी।",
+      "ar": "(4) يشك الكاتب في أن الغاز العميق، القوة المحركة للانفجار، قليل الماء على نحو مفاجئ: 「案外水分の少ないもの」. جاء البخار الأول من ماء السطح.",
+      "ru": "(4) Автор подозревает, что глубинный газ, движущая сила взрыва, неожиданно беден водой: 「案外水分の少ないもの」. Первый пар возник из воды верхнего слоя.",
+      "tr": "(4) Yazar, patlamanın itici gücü olan derin gazın şaşırtıcı biçimde az su içerdiğinden şüphelenir: 「案外水分の少ないもの」. İlk buhar yüzey suyundan geldi."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-kokoro",
+   "type": "medium",
+   "text": "私はこういう事でよく先生から失望させられた。先生はそれに気が付いているようでもあり、また全く気が付かないようでもあった。私はまた軽微な失望を繰り返しながら、それがために先生から離れて行く気にはなれなかった。むしろそれとは反対で、不安に揺かされるたびに、もっと前へ進みたくなった。もっと前へ進めば、私の予期するあるものが、いつか眼の前に満足に現われて来るだろうと思った。私は若かった。けれどもすべての人間に対して、若い血がこう素直に働こうとは思わなかった。私はなぜ先生に対してだけこんな心持が起るのか解らなかった。それが先生の亡くなった今日になって、始めて解って来た。先生は始めから私を嫌っていたのではなかったのである。先生が私に示した時々の素気ない挨拶や冷淡に見える動作は、私を遠ざけようとする不快の表現ではなかったのである。傷ましい先生は、自分に近づこうとする人間に、近づくほどの価値のないものだから止せという警告を与えたのである。他の懐かしみに応じない先生は、他を軽蔑する前に、まず自分を軽蔑していたものとみえる。",
+   "notes": [
+    {
+     "w": "繰り返し",
+     "r": "くりかえし"
+    },
+    {
+     "w": "挨拶",
+     "r": "あいさつ"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "こころ",
+    "author": "夏目漱石",
+    "died": 1916,
+    "url": "https://www.aozora.gr.jp/cards/000148/card773.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 26–26 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-2-n1-kokoro-1",
+     "section": "read",
+     "type": "medium",
+     "q": "筆者が今になって理解した、先生の素気ない挨拶や冷淡な動作の意味は何か。",
+     "options": [
+      "私を嫌って遠ざけようとする不快の気持ちの表れ",
+      "若い私の未熟さを見抜き厳しく鍛えようとする意図",
+      "自分に近づく価値はないという警告",
+      "他人を軽蔑して関わりを避けようとする冷たさ"
+     ],
+     "answer": 2,
+     "evidence": "近づくほどの価値のないものだから止せという警告を与えたのである",
+     "why": {
+      "en": "(3) The narrator now realizes the teacher's cold manner was a warning that he was 'not worth getting close to' (近づくほどの価値のない).",
+      "vi": "(3) Giờ đây người kể hiểu thái độ lạnh nhạt của thầy là lời cảnh báo rằng thầy 'không đáng để lại gần' (近づくほどの価値のない).",
+      "es": "(3) Ahora el narrador comprende que la frialdad del maestro era una advertencia de que no valía la pena acercarse (近づくほどの価値のない).",
+      "pt": "(3) Agora o narrador entende que a frieza do mestre era um aviso de que não valia a pena se aproximar (近づくほどの価値のない).",
+      "fr": "(3) Le narrateur comprend maintenant que la froideur du maître était un avertissement : il ne valait pas la peine qu'on l'approche (近づくほどの価値のない).",
+      "de": "(3) Der Erzähler versteht nun, dass die Kälte des Lehrers eine Warnung war, dass es sich nicht lohne, ihm nahezukommen (近づくほどの価値のない).",
+      "id": "(3) Kini sang narator sadar sikap dingin guru adalah peringatan bahwa dirinya tidak layak didekati (近づくほどの価値のない).",
+      "th": "(3) ตอนนี้ผู้เล่าเข้าใจว่าท่าทีเย็นชาของอาจารย์เป็นคำเตือนว่าไม่คุ้มค่าที่จะเข้าใกล้ (近づくほどの価値のない)",
+      "zh": "(3) 叙述者如今明白，老师的冷淡是一种警告：自己不值得别人靠近（近づくほどの価値のない）。",
+      "ja": "(3) 冷淡な態度は、自分は近づく価値がないから止せという警告だったと今になって分かった（近づくほどの価値のない）。",
+      "ko": "(3) 화자는 이제 선생님의 냉담함이 가까이할 가치가 없으니 그만두라는 경고였음을 깨닫는다 (近づくほどの価値のない).",
+      "hi": "(3) अब वक्ता समझता है कि गुरु की ठंडक एक चेतावनी थी कि वे पास आने लायक़ नहीं हैं (近づくほどの価値のない)।",
+      "ar": "(3) يدرك الراوي الآن أن برود المعلم كان تحذيراً بأنه لا يستحق الاقتراب منه (近づくほどの価値のない).",
+      "ru": "(3) Теперь рассказчик понимает: холодность учителя была предостережением, что к нему не стоит приближаться (近づくほどの価値のない).",
+      "tr": "(3) Anlatıcı artık öğretmenin soğukluğunun, yaklaşmaya değmeyeceğine dair bir uyarı olduğunu anlıyor (近づくほどの価値のない)."
+     }
+    },
+    {
+     "id": "ja-N1-2-n1-kokoro-2",
+     "section": "read",
+     "type": "medium",
+     "q": "私は先生の態度に失望しながらも、なぜ先生から離れていかなかったのか。",
+     "options": [
+      "先生に近づけば望むものが現れると思ったから",
+      "先生の冷淡な態度に若さゆえの反発を覚えたから",
+      "先生から嫌われていないと早くから確信していたから",
+      "すべての人間に対して同じ気持ちを抱いていたから"
+     ],
+     "answer": 0,
+     "evidence": "もっと前へ進めば、私の予期するあるものが、いつか眼の前に満足に現われて来るだろうと思った",
+     "why": {
+      "en": "(1) He kept going because he thought that going further would let what he hoped for appear (もっと前へ進めば).",
+      "vi": "(1) Anh ta không rời đi vì nghĩ rằng tiến thêm thì điều mình mong đợi sẽ hiện ra (もっと前へ進めば).",
+      "es": "(1) No se alejó porque pensaba que avanzando más aparecería lo que esperaba (もっと前へ進めば).",
+      "pt": "(1) Ele não se afastou porque achava que, avançando mais, apareceria o que esperava (もっと前へ進めば).",
+      "fr": "(1) Il ne partait pas, pensant qu'en avançant davantage ce qu'il attendait apparaîtrait (もっと前へ進めば).",
+      "de": "(1) Er blieb, weil er glaubte, dass das Erhoffte erscheinen würde, wenn er weiterginge (もっと前へ進めば).",
+      "id": "(1) Ia tidak pergi karena mengira jika maju lagi, hal yang diharapkannya akan muncul (もっと前へ進めば).",
+      "th": "(1) เขาไม่จากไปเพราะคิดว่าถ้าก้าวไปข้างหน้าอีก สิ่งที่คาดหวังจะปรากฏ (もっと前へ進めば)",
+      "zh": "(1) 他没有离开，是因为认为再向前一步，所期待的东西就会出现（もっと前へ進めば）。",
+      "ja": "(1) もっと前へ進めば期待するものが現れると思ったから離れなかった（もっと前へ進めば）。",
+      "ko": "(1) 더 나아가면 기대하는 것이 나타나리라 생각했기에 떠나지 않았다 (もっと前へ進めば).",
+      "hi": "(1) वह नहीं गया क्योंकि उसे लगा कि और आगे बढ़ने पर उसकी अपेक्षित चीज़ सामने आएगी (もっと前へ進めば)।",
+      "ar": "(1) لم يبتعد لأنه ظن أنه إن تقدم أكثر سيظهر ما كان يتوقعه (もっと前へ進めば).",
+      "ru": "(1) Он не уходил, считая, что если пойти дальше, появится то, чего он ждал (もっと前へ進めば).",
+      "tr": "(1) Ayrılmadı çünkü daha ileri gidince beklediği şeyin ortaya çıkacağını düşündü (もっと前へ進めば)."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-zo",
+   "type": "long",
+   "text": "それでとうとう感情の背反が起こって来た時に、これが両方とも人間であるか、あるいはいっその事両方とも象である場合にはかえって始末がいいかもしれないが、困った事には一方が人間で一方が象であったのである。一方は口がきけてそして仲間がおおぜいいるのに、一方は全く口がきけなくてそしてただの一人ぼっちであった。これが大なる不幸のおもなる原因であったのである。\nけんかをする時にはだれでも少しぐらいは気が狂っている。そしてお互いに相手の事を、あいつは気違いだと触れ回ってもたいてい聞く人のほうで相手にしないから、結果はそれきりでなんらの後難をひき起こす恐れがない。\nところが現在の仮想的事件の場合においては、象が人間の言う事を聞かないから人間がおこった、それから象がおこったのであっても、その人間が仲間の人間にこの事件の顛末を話して聞かす時には、きっと象がおこった事実の記述のほうに念が入り過ぎて、つい象がおこるに至った原因のほうの説明を忘れがちになるのである。これを聞く人のほうでももちろん象の恐るべき行為で頭の中がいっぱいになってしまって、象をおこらせた人間の行為などはとても考えている余裕のないのが普通であろう。たまにはそこまで立ち入って考えうるだけの能力をもった人があっても、直接なんら利害の関係のない象のためにそれを考えてやるだけの暇をもたないのが通例であろう。\nそれで結局、なんらの異議もなくこの象は狂気しているという事が人間の仲間から仲間へと伝えられる。その間に象の狂暴な行為はいろいろに誤り伝えられるが、そのたびごとに少しずつ悪いほうへ悪いほうへと変化して行くのが通則である。\nこの善良な人間たちは暇に任せて象のその後の行動に注目する。そうして彼らの期待に合うような象の行為を発見する事の満足を求めようとするのである。その満足が得られない場合には、それが得られそうな機会を積極的に作る事さえいとわない。なるほどこいつは気違いだという事がふに落ちるまでは安心ができないのである。考えてみるとはなはだ不可思議な心理ではあるが、畢竟は人間がその所信に対する確証を求めようとするまじめな欲求にほかならないかもしれない。",
+   "notes": [
+    {
+     "w": "顛末",
+     "r": "てんまつ"
+    },
+    {
+     "w": "畢竟",
+     "r": "ひっきょう"
+    },
+    {
+     "w": "気違い",
+     "r": "きちがい",
+     "gl": "昔の差別的な言い方。今は使わない。"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "解かれた象",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2337.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 11–15 của bản Aozora (5 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-2-n1-zo-1",
+     "section": "read",
+     "type": "long",
+     "q": "筆者が、一方が人間で一方が象であることを困った事だと述べる理由はどれか。",
+     "options": [
+      "人間は仲間に訴えられるが、象は口がきけず独りきりだから",
+      "象のほうが力が強く、人間はいつも危険な目にあっているから",
+      "人間と象は互いの言葉が通じないので、けんかを避けられないから",
+      "人間は象に比べて数が少なく、周囲の助けを得にくい立場だから"
+     ],
+     "answer": 0,
+     "evidence": "一方は口がきけてそして仲間がおおぜいいるのに、一方は全く口がきけなくてそしてただの一人ぼっちであった",
+     "why": {
+      "en": "(1) it is the human who can speak and has many companions, while the elephant is mute and alone, which the author calls the main cause of the misfortune.",
+      "vi": "(1) con người nói được và có nhiều bạn bè, còn con voi hoàn toàn không nói được và đơn độc; tác giả coi đó là nguyên nhân chính của bất hạnh.",
+      "es": "(1) el humano habla y tiene muchos compañeros, mientras que el elefante es mudo y está solo; el autor ve ahí la causa principal de la desgracia.",
+      "pt": "(1) o humano fala e tem muitos companheiros, enquanto o elefante é mudo e está sozinho; o autor vê aí a principal causa da infelicidade.",
+      "fr": "(1) l'humain parle et a beaucoup de compagnons, alors que l'éléphant est muet et seul ; l'auteur y voit la cause principale du malheur.",
+      "de": "(1) der Mensch kann sprechen und hat viele Gefährten, der Elefant ist stumm und allein; darin sieht der Autor die Hauptursache des Unglücks.",
+      "id": "(1) manusia bisa bicara dan punya banyak kawan, sedangkan gajah bisu dan sendirian; penulis menyebutnya penyebab utama kemalangan.",
+      "th": "(1) มนุษย์พูดได้และมีพวกมาก ส่วนช้างพูดไม่ได้เลยและอยู่ตัวเดียว ผู้เขียนถือว่านี่คือสาเหตุหลักของความโชคร้าย",
+      "zh": "(1) 人能说话且同伴众多，而象完全不能说话、孤身一人；作者认为这是不幸的主要原因。",
+      "ja": "(1) 人間は口がきけて仲間も多いが、象は全く口がきけず一人ぼっちであり、これが不幸の主な原因だと述べている。",
+      "ko": "(1) 인간은 말을 할 수 있고 동료가 많지만 코끼리는 말을 못 하고 외톨이이며, 저자는 이를 불행의 주된 원인으로 본다.",
+      "hi": "(1) मनुष्य बोल सकता है और उसके बहुत साथी हैं, जबकि हाथी बोल नहीं सकता और अकेला है; लेखक इसे दुर्भाग्य का मुख्य कारण मानता है।",
+      "ar": "(1) الإنسان يتكلم وله رفاق كثيرون، أما الفيل فأبكم ووحيد، ويعدّ الكاتب ذلك السبب الرئيسي للمصيبة.",
+      "ru": "(1) человек умеет говорить и у него много сородичей, а слон нем и одинок; автор считает это главной причиной несчастья.",
+      "tr": "(1) insan konuşabilir ve çok yoldaşı vardır, fil ise dilsizdir ve yalnızdır; yazar bunu talihsizliğin başlıca nedeni sayar."
+     }
+    },
+    {
+     "id": "ja-N1-2-n1-zo-2",
+     "section": "read",
+     "type": "long",
+     "q": "象がおこった原因が人々にあまり考えられない理由として、筆者が挙げているのはどれか。",
+     "options": [
+      "象は人間の言う事を聞かないので、周囲のだれも同情しないから",
+      "聞く人は象のために時間を使うほど親切な人ばかりだから",
+      "聞く人は象の行為に気を取られ、原因を考える余裕がないから",
+      "話す人が事件の記述を意図的に短くして、原因を省いてしまうから"
+     ],
+     "answer": 2,
+     "evidence": "象の恐るべき行為で頭の中がいっぱいになってしまって",
+     "why": {
+      "en": "(3) listeners are so absorbed in the elephant's terrible deed that they have no room to consider what provoked it.",
+      "vi": "(3) người nghe bị chiếm hết tâm trí bởi hành vi đáng sợ của con voi nên không còn dư địa để nghĩ đến nguyên nhân khiến nó nổi giận.",
+      "es": "(3) los oyentes están tan absortos en el terrible acto del elefante que no les queda margen para pensar en lo que lo provocó.",
+      "pt": "(3) os ouvintes ficam tão absorvidos pelo ato terrível do elefante que não têm espaço para pensar no que o provocou.",
+      "fr": "(3) les auditeurs sont si absorbés par l'acte terrible de l'éléphant qu'ils n'ont plus de place pour songer à ce qui l'a provoqué.",
+      "de": "(3) die Zuhörer sind so von der schrecklichen Tat des Elefanten erfüllt, dass sie keinen Raum haben, über deren Anlass nachzudenken.",
+      "id": "(3) pendengar begitu terpaku pada tindakan mengerikan gajah sehingga tak ada ruang untuk memikirkan penyebabnya.",
+      "th": "(3) ผู้ฟังหมกมุ่นกับการกระทำน่ากลัวของช้างจนไม่มีที่ว่างให้คิดถึงสาเหตุที่ทำให้มันโกรธ",
+      "zh": "(3) 听的人满脑子都是象的可怕行为，无暇去思考是什么激怒了它。",
+      "ja": "(3) 聞く人は象の恐るべき行為で頭がいっぱいになり、原因を考える余裕がないと述べている。",
+      "ko": "(3) 듣는 사람은 코끼리의 무서운 행동으로 머릿속이 가득 차서 그 원인을 생각할 여유가 없다.",
+      "hi": "(3) सुनने वाले हाथी के भयानक कृत्य में इतने डूबे रहते हैं कि उसके कारण पर सोचने की गुंजाइश ही नहीं रहती।",
+      "ar": "(3) السامعون منشغلون بفعل الفيل المرعب إلى حد لا يتركون معه مجالا للتفكير في سبب غضبه.",
+      "ru": "(3) слушатели так поглощены ужасным поступком слона, что у них нет места подумать о причине его гнева.",
+      "tr": "(3) dinleyiciler filin korkunç davranışıyla o kadar dolar ki, onu öfkelendiren nedeni düşünmeye yer kalmaz."
+     }
+    },
+    {
+     "id": "ja-N1-2-n1-zo-3",
+     "section": "read",
+     "type": "long",
+     "q": "筆者は、人間が象の行動に注目し続ける心理を、結局どのようなものだと述べているか。",
+     "options": [
+      "象に危害を加えたいという、抑えきれない悪意",
+      "自分の信念を確かめたいという、まじめな欲求",
+      "象の苦しみを理解しようとする、やさしい好奇心",
+      "仲間から仲間へ噂を広めて楽しみたいという、軽い遊び心"
+     ],
+     "answer": 1,
+     "evidence": "人間がその所信に対する確証を求めようとするまじめな欲求にほかならないかもしれない",
+     "why": {
+      "en": "(2) the author calls it a sincere desire of humans to obtain confirmation of their own conviction.",
+      "vi": "(2) tác giả gọi đó là nhu cầu nghiêm túc của con người muốn tìm sự xác nhận cho niềm tin của mình.",
+      "es": "(2) el autor lo describe como un deseo sincero de los humanos de hallar confirmación de su propia convicción.",
+      "pt": "(2) o autor o descreve como um desejo sério dos humanos de obter confirmação de sua própria convicção.",
+      "fr": "(2) l'auteur y voit un désir sincère des humains d'obtenir la confirmation de leur propre conviction.",
+      "de": "(2) der Autor nennt es ein aufrichtiges Verlangen der Menschen, die Bestätigung ihrer eigenen Überzeugung zu finden.",
+      "id": "(2) penulis menyebutnya hasrat sungguh-sungguh manusia untuk mendapatkan bukti atas keyakinannya sendiri.",
+      "th": "(2) ผู้เขียนเรียกว่าเป็นความต้องการอย่างจริงจังของมนุษย์ที่จะหาหลักฐานยืนยันความเชื่อของตน",
+      "zh": "(2) 作者称这是人类想要为自己的信念寻求确证的认真欲望。",
+      "ja": "(2) 人間が自分の所信の確証を求めようとするまじめな欲求にほかならないかもしれないと述べている。",
+      "ko": "(2) 저자는 이것이 자신의 신념에 대한 확증을 구하려는 인간의 진지한 욕구일지 모른다고 말한다.",
+      "hi": "(2) लेखक इसे मनुष्य की अपनी धारणा की पुष्टि पाने की गंभीर इच्छा बताता है।",
+      "ar": "(2) يصفه الكاتب بأنه رغبة جادة لدى البشر في الحصول على تأكيد لقناعتهم.",
+      "ru": "(2) автор называет это серьёзным желанием людей получить подтверждение собственного убеждения.",
+      "tr": "(2) yazar bunu insanların kendi inancına kanıt arama yönündeki ciddi isteği olarak tanımlar."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-kazan",
+   "type": "short",
+   "text": "この統計の基礎的の材料として第一に必要なものは火山名の表である。しかしこの表を完全に作るということがかなりな難事業である。まずたくさんの山の中から火山を拾い出し、それを活火山と消火山に分類し、あるいは形態的にコニーデ、トロイデ、アスピーテ等に区別することは地質学者のほうで完成されているとしても、おのおのの山には多くの場合に二つ以上の名称がありまた一つの火山系の各峰がそれぞれ別々の名をもっているのをいかに取り扱うかの問題が起こる。",
+   "notes": [
+    {
+     "w": "拾い",
+     "r": "ひろい"
+    },
+    {
+     "w": "名称",
+     "r": "めいしょう"
+    },
+    {
+     "w": "各峰",
+     "r": "かくほう"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "火山の名について",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2348.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 2–2 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-2-n1-kazan-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者が火山名の表を完全に作ることを難事業だと考える理由として、最も適切なものはどれか。",
+     "options": [
+      "活火山と消火山を見分けられる地質学者が、まだほとんどいないから",
+      "山の形態による分類が、地質学者の間でもまだ完成していないから",
+      "火山の数があまりに多くて、すべての山を調べる時間が足りないから",
+      "山の名称が複数あり、各峰も別名をもつので扱いに迷うから"
+     ],
+     "answer": 3,
+     "evidence": "おのおのの山には多くの場合に二つ以上の名称がありまた一つの火山系の各峰がそれぞれ別々の名をもっている",
+     "why": {
+      "en": "(4) The text says each mountain often has \"二つ以上の名称\" and each peak has its own name, so handling them is the problem. Geologists' classification is said to be done.",
+      "vi": "(4) Văn bản nói mỗi ngọn núi thường có \"二つ以上の名称\" và mỗi đỉnh có tên riêng, nên cách xử lý là vấn đề. Tác giả đặt giả thiết rằng ngay cả khi việc phân loại của các nhà địa chất đã hoàn thành (完成されているとしても), vấn đề nhiều tên gọi vẫn còn.",
+      "es": "(4) El texto dice que cada montaña suele tener \"二つ以上の名称\" y cada pico su propio nombre, y el problema es cómo tratarlos. La clasificación de los geólogos ya está hecha.",
+      "pt": "(4) O texto diz que cada montanha costuma ter \"二つ以上の名称\" e cada pico tem nome próprio, e o problema é como tratá-los. A classificação dos geólogos já está concluída.",
+      "fr": "(4) Le texte dit que chaque montagne a souvent \"二つ以上の名称\" et que chaque pic a son propre nom ; le problème est de les traiter. La classification des géologues est achevée.",
+      "de": "(4) Der Text sagt, jeder Berg hat oft \"二つ以上の名称\" und jeder Gipfel einen eigenen Namen; das Problem ist der Umgang damit. Die Einteilung der Geologen gilt als fertig.",
+      "id": "(4) Teks menyebut setiap gunung sering punya \"二つ以上の名称\" dan tiap puncak bernama sendiri, sehingga cara menanganinya jadi masalah. Klasifikasi ahli geologi sudah selesai.",
+      "th": "(4) ข้อความบอกว่าภูเขาแต่ละลูกมักมี \"二つ以上の名称\" และแต่ละยอดมีชื่อของตนเอง จึงเป็นปัญหาว่าจะจัดการอย่างไร การจำแนกของนักธรณีวิทยาเสร็จแล้ว",
+      "zh": "(4) 文中说每座山常有\"二つ以上の名称\"，各山峰又各有名字，如何处理成了问题。地质学家的分类已经完成。",
+      "ja": "(4) 本文に「二つ以上の名称」とあり、各峰も別々の名をもつため、その扱いが問題になる。分類は地質学者が完成させている。",
+      "ko": "(4) 본문에 \"二つ以上の名称\"가 있고 각 봉우리도 제각각 이름이 있어 이를 어떻게 다룰지가 문제라고 한다. 지질학자의 분류는 이미 끝났다.",
+      "hi": "(4) पाठ कहता है कि हर पर्वत के प्रायः \"二つ以上の名称\" होते हैं और हर शिखर का अलग नाम है, इसलिए उन्हें संभालना समस्या है। भूवैज्ञानिकों का वर्गीकरण पूरा हो चुका है।",
+      "ar": "(4) يقول النص إن لكل جبل غالبًا \"二つ以上の名称\" ولكل قمة اسمها الخاص، فالمشكلة في كيفية التعامل معها. تصنيف الجيولوجيين مكتمل.",
+      "ru": "(4) В тексте сказано, что у горы часто \"二つ以上の名称\", а у каждого пика своё имя, поэтому проблема в том, как с ними обращаться. Классификация геологов уже завершена.",
+      "tr": "(4) Metin, her dağın çoğu zaman \"二つ以上の名称\" olduğunu ve her zirvenin ayrı adı bulunduğunu söyler; sorun bunları nasıl ele alacağımızdır. Jeologların sınıflaması tamamdır."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-tegami",
+   "type": "short",
+   "text": "二つともよく似た趣向なので、あるいは新しいほうが古い人のやったあとを踏襲したのではなかろうかという疑いさえさしはさめるくらいだが、それは自分にはどうでもよろしい。ただ自分もつい近ごろ、これと同様の経験をしたことがある。そのせいか今まではなるほど小説家だけあってうまくこしらえるなとばかり感心していたのが、それ以後実際世の中にはずいぶん似たことがたくさんあるものだという気になって、むしろ偶然の重複に咏嘆するような心持ちがいくぶんかあるので、つい二人の作をここに並べてあげたくなったのである。",
+   "notes": [
+    {
+     "w": "咏嘆する",
+     "r": "えいたんする"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "手紙",
+    "author": "夏目漱石",
+    "died": 1916,
+    "url": "https://www.aozora.gr.jp/cards/000148/card798.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 4–4 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-2-n1-tegami-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者が二人の作品をここに並べたくなった理由として、最も適切なものはどれか。",
+     "options": [
+      "新しいほうが古い人の作品を真似したことを証明したいから",
+      "自分も似た経験をして偶然の一致に心を動かされたから",
+      "古いほうの作品のほうが優れていると読者に示したいから",
+      "小説家が話を巧みに作る技術を読者に学ばせたいから"
+     ],
+     "answer": 1,
+     "evidence": "偶然の重複に咏嘆するような心持ちがいくぶんかあるので、つい二人の作をここに並べてあげたくなった",
+     "why": {
+      "en": "(2) The author says he feels something like wonder at \"偶然の重複\" after a similar experience himself, so he wanted to place the two works side by side.",
+      "vi": "(2) Tác giả nói mình có tâm trạng cảm thán trước \"偶然の重複\" sau khi tự trải qua điều tương tự, nên muốn đặt hai tác phẩm cạnh nhau.",
+      "es": "(2) El autor dice sentir asombro ante \"偶然の重複\" tras vivir algo parecido, por eso quiso poner las dos obras juntas.",
+      "pt": "(2) O autor diz sentir espanto diante de \"偶然の重複\" depois de viver algo parecido, por isso quis colocar as duas obras lado a lado.",
+      "fr": "(2) L'auteur dit éprouver de l'émerveillement devant \"偶然の重複\" après une expérience similaire, d'où l'envie de réunir les deux oeuvres.",
+      "de": "(2) Der Autor empfindet nach einer ähnlichen eigenen Erfahrung Staunen über \"偶然の重複\" und wollte deshalb beide Werke nebeneinander stellen.",
+      "id": "(2) Penulis merasa takjub pada \"偶然の重複\" setelah mengalami hal serupa sendiri, jadi ia ingin menyandingkan kedua karya itu.",
+      "th": "(2) ผู้เขียนรู้สึกทึ่งกับ \"偶然の重複\" หลังจากประสบเหตุการณ์คล้ายกันเอง จึงอยากนำสองผลงานมาวางเคียงกัน",
+      "zh": "(2) 作者自己有过类似经历后,对\"偶然の重複\"心生感叹,所以想把两部作品并列出来。",
+      "ja": "(2) 筆者は自分も似た経験をしたあと、偶然の重複に感嘆する気持ちがあり、それで二人の作を並べたくなったと述べている。",
+      "ko": "(2) 필자는 자신도 비슷한 경험을 한 뒤 \"偶然の重複\"에 감탄하는 마음이 생겨 두 작품을 나란히 놓고 싶어졌다.",
+      "hi": "(2) लेखक ने स्वयं समान अनुभव किया, इसलिए \"偶然の重複\" पर उसे विस्मय हुआ और वह दोनों कृतियों को साथ रखना चाहता था।",
+      "ar": "(2) يشعر الكاتب بالدهشة من \"偶然の重複\" بعد تجربة مشابهة مرّ بها، لذلك أراد وضع العملين جنبًا إلى جنب.",
+      "ru": "(2) Автор после похожего собственного опыта испытывает удивление перед \"偶然の重複\" и потому захотел поставить оба произведения рядом.",
+      "tr": "(2) Yazar benzer bir deneyim yaşadıktan sonra \"偶然の重複\" karşısında hayranlık duyuyor ve bu yüzden iki eseri yan yana koymak istedi."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n1-namari",
+   "type": "short",
+   "text": "近頃鉄道大臣官房研究所を見学する機会を得て、始めてこの大きなインスチチュートの内部の様子をかなり詳しく知ることが出来た。名前だけ聞いたところではたいそういかめしいお役所のような気がして、書類の山の中で事務や手続きや規則の研究をしている所かと想像していたのであるが、事実はまるで反対で、それは立派な応用科学研究所であって多数の実験室にはそれぞれ有為な学者が居て色々有益で興味のある研究をしているのであった。",
+   "notes": [
+    {
+     "w": "有益で",
+     "r": "ゆうえきで"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "鉛をかじる虫",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card42165.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 1–1 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N1-2-n1-namari-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者が見学して知った、このインスチチュートの実態はどのようなものか。",
+     "options": [
+      "書類を相手に事務や規則の研究を続けている、堅苦しい役所のような所である",
+      "名前から想像したとおり、手続きや制度の研究が中心になっている機関である",
+      "多数の実験室で学者が研究を進める、応用科学の研究所である",
+      "見学者にはほとんど内部を見せない、閉鎖的で近寄りがたい機関である"
+     ],
+     "answer": 2,
+     "evidence": "それは立派な応用科学研究所であって多数の実験室にはそれぞれ有為な学者が居て",
+     "why": {
+      "en": "(3) The author expected a stiff office, but found \"立派な応用科学研究所\": a real applied-science institute where scholars research in many laboratories.",
+      "vi": "(3) Tác giả tưởng là cơ quan hành chính khô khan, nhưng thực tế là \"立派な応用科学研究所\", nơi các học giả nghiên cứu trong nhiều phòng thí nghiệm.",
+      "es": "(3) El autor imaginaba una oficina burocrática, pero encontró \"立派な応用科学研究所\": un verdadero instituto de ciencia aplicada con muchos laboratorios.",
+      "pt": "(3) O autor imaginava uma repartição burocrática, mas encontrou \"立派な応用科学研究所\": um verdadeiro instituto de ciência aplicada com muitos laboratórios.",
+      "fr": "(3) L'auteur imaginait un bureau administratif, mais il découvre \"立派な応用科学研究所\" : un vrai institut de sciences appliquées avec de nombreux laboratoires.",
+      "de": "(3) Der Autor erwartete ein Amt voller Akten, fand aber \"立派な応用科学研究所\": ein echtes Institut für angewandte Wissenschaft mit vielen Labors.",
+      "id": "(3) Penulis mengira kantor birokratis, tetapi ternyata \"立派な応用科学研究所\": lembaga sains terapan sungguhan dengan banyak laboratorium.",
+      "th": "(3) ผู้เขียนคิดว่าเป็นสำนักงานราชการ แต่ความจริงคือ \"立派な応用科学研究所\" สถาบันวิทยาศาสตร์ประยุกต์ที่มีห้องทดลองมากมาย",
+      "zh": "(3) 作者以为是官僚机关,实际上是\"立派な応用科学研究所\",即有许多实验室、学者在其中做研究的应用科学研究所。",
+      "ja": "(3) 筆者は役所のような所を想像したが、実際は「立派な応用科学研究所」で、多数の実験室で学者が研究していた。",
+      "ko": "(3) 필자는 딱딱한 관청을 상상했지만 실제로는 \"立派な応用科学研究所\", 즉 여러 실험실에서 학자들이 연구하는 응용과학 연구소였다.",
+      "hi": "(3) लेखक ने नौकरशाही दफ़्तर सोचा था, पर असल में \"立派な応用科学研究所\" निकला, जहाँ कई प्रयोगशालाओं में विद्वान शोध करते हैं।",
+      "ar": "(3) توقّع الكاتب مكتبًا حكوميًا جامدًا لكنه وجد \"立派な応用科学研究所\"، معهدًا حقيقيًا للعلوم التطبيقية فيه مختبرات كثيرة.",
+      "ru": "(3) Автор ожидал бюрократическое учреждение, но увидел \"立派な応用科学研究所\": настоящий институт прикладной науки со множеством лабораторий.",
+      "tr": "(3) Yazar bürokratik bir daire bekliyordu ama \"立派な応用科学研究所\" buldu: birçok laboratuvarı olan gerçek bir uygulamalı bilim enstitüsü."
+     }
+    }
+   ]
+  }
+ ]
+}

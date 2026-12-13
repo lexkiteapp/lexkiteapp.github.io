@@ -48,6 +48,22 @@
   "s-z-sound": {
    "t": "s, ss, ç, z, x",
    "x": "s between vowels sounds like z: “casa”, “asa”. Double ss and ç sound like s: “assa”, “caça”. So “casa” (house) and “caça” (hunt) differ. At the start of a word s is /s/, and x can sound like z in “exame”. Spelling shows which sound to use."
+  },
+  "ch-j": {
+   "t": "ch and j",
+   "x": "“ch” and “x” sound like English sh: “chá” (tea), “chave” (key), “chato” (boring). “j” and “g” before e or i sound like the s in “measure”: “já” (already), “jogo” (game), “jato” (jet). Do not say j like English j. So “chato” and “jato” differ only by this one sound."
+  },
+  "final-r": {
+   "t": "Final r",
+   "x": "At the end of a verb, r is short and light, or even soft like an English h: “casar” (to marry), “falar” (to speak), “comer” (to eat), “partir” (to leave). Do not roll it. Compare “casar” and “casa”, or “caçar” (to hunt) and “caça”: the final r changes the word and the stress moves to the last syllable."
+  },
+  "final-e-o": {
+   "t": "Final e and o",
+   "x": "At the end of a word, an unstressed e sounds like i and an unstressed o sounds like u: “ele”, “pode”, “tarde”, “cidade”, “tudo”, “tipo”. Do not say a clear e or o at the end. So “pode” (can) sounds like “podi”, and “tipo” (type) ends like “tipu”. Compare “pode” and “pó” (dust)."
+  },
+  "diphthongs": {
+   "t": "Diphthongs ai, au, eu, oi",
+   "x": "A vowel followed by i or u glides into it in one syllable: “pai” (father), “pau” (stick), “meu” (my), “boi” (ox), “vou” (I go). Do not split them into two syllables. The glide changes the word: “pai” and “pau” differ only by the last sound, and “meu” differs from “mel” (honey), where l sounds like u."
   }
  }
 }

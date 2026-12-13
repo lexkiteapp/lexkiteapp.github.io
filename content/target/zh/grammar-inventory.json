@@ -1,0 +1,5404 @@
+{
+ "_doc": "Kho điểm ngữ pháp tiếng Trung phổ thông (giản thể, A1–B2 ≈ HSK 1–5) của LexKite. 100% tự soạn: tên điểm, câu \"Can …\" và ví dụ là của LexKite, không chép HSK/EGP hay giáo trình (CONTENT-RULES §1). tenses trống (không có bộ chia); lessons = id bài zh (chưa có → []); kiểm: node scripts/content-qa/grammar-map-check.mjs --tl zh; id điểm KHÔNG đổi/tái dùng. C1–C2 thêm ở lô sau (parity).",
+ "version": 1,
+ "areas": {
+  "wordorder": "Word order & sentence structure",
+  "pronoun": "Pronouns & demonstratives",
+  "measure": "Measure words",
+  "number": "Numbers, dates & time expressions",
+  "copula": "是, 有, 在 & existence",
+  "adj": "Adjectives & stative verbs",
+  "negation": "Negation",
+  "question": "Questions",
+  "aspect": "Aspect: 了, 过, 着, 在",
+  "complement": "Complements: result, direction, potential, degree",
+  "ba-bei": "把 and 被 sentences",
+  "comparison": "Comparison",
+  "modal": "Modal verbs & wishes",
+  "coverb": "Prepositions & coverbs",
+  "conjunction": "Connectors & clause linking",
+  "timeplace": "Time & place words",
+  "adverb": "Adverbs",
+  "particle": "Sentence particles & structural 的/地/得",
+  "pattern": "Set patterns & constructions",
+  "register": "Register, idioms & written style"
+ },
+ "points": [
+  {
+   "id": "copula-shi-basic",
+   "level": "A1",
+   "area": "copula",
+   "name": "是: identifying people and things",
+   "can_do_en": "Can say who or what someone or something is with 是.",
+   "example": "我是老师。",
+   "example_en": "I am a teacher.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 是 + Noun",
+   "mistakes": [
+    {
+     "wrong": "我是很高兴。",
+     "right": "我很高兴。"
+    },
+    {
+     "wrong": "她是不老师。",
+     "right": "她不是老师。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他是我的朋友。",
+     "en": "He is my friend."
+    },
+    {
+     "s": "这是一本书。",
+     "en": "This is a book."
+    }
+   ]
+  },
+  {
+   "id": "you-possession",
+   "level": "A1",
+   "area": "copula",
+   "name": "有: having and owning",
+   "can_do_en": "Can say what I have or own using 有.",
+   "example": "我有两个哥哥。",
+   "example_en": "I have two older brothers.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 有 + Object",
+   "mistakes": [
+    {
+     "wrong": "我是一只猫。",
+     "right": "我有一只猫。"
+    },
+    {
+     "wrong": "我有不钱。",
+     "right": "我没有钱。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "她有一辆新车。",
+     "en": "She has a new car."
+    },
+    {
+     "s": "你有时间吗？",
+     "en": "Do you have time?"
+    }
+   ]
+  },
+  {
+   "id": "meiyou-not-have",
+   "level": "A1",
+   "area": "negation",
+   "name": "没有: not having something",
+   "can_do_en": "Can say that I do not have something by using 没有 before the noun.",
+   "example": "我没有钱。",
+   "example_en": "I have no money.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 没有 + Object",
+   "mistakes": [
+    {
+     "wrong": "我不有姐姐。",
+     "right": "我没有姐姐。"
+    },
+    {
+     "wrong": "他不有时间。",
+     "right": "他没有时间。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他没有手机。",
+     "en": "He has no mobile phone."
+    },
+    {
+     "s": "我们今天没有课。",
+     "en": "We have no class today."
+    }
+   ]
+  },
+  {
+   "id": "zai-location",
+   "level": "A1",
+   "area": "copula",
+   "name": "在: saying where something is",
+   "can_do_en": "Can tell where a person or thing is located with 在.",
+   "example": "我的书在桌子上。",
+   "example_en": "My book is on the table.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 在 + Place",
+   "mistakes": [
+    {
+     "wrong": "我的妈妈是家。",
+     "right": "我的妈妈在家。"
+    },
+    {
+     "wrong": "书在是桌子上。",
+     "right": "书在桌子上。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他在学校。",
+     "en": "He is at school."
+    },
+    {
+     "s": "手机在包里。",
+     "en": "The phone is in the bag."
+    }
+   ]
+  },
+  {
+   "id": "svo-basic-order",
+   "level": "A1",
+   "area": "wordorder",
+   "name": "Basic Subject-Verb-Object order",
+   "can_do_en": "Can build simple statements with the subject first, then the verb, then the object.",
+   "example": "我喝茶。",
+   "example_en": "I drink tea.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + Verb + Object",
+   "mistakes": [
+    {
+     "wrong": "我茶喝。",
+     "right": "我喝茶。"
+    },
+    {
+     "wrong": "看电视弟弟。",
+     "right": "弟弟看电视。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "她吃米饭。",
+     "en": "She eats rice."
+    },
+    {
+     "s": "弟弟看电视。",
+     "en": "My younger brother watches TV."
+    }
+   ]
+  },
+  {
+   "id": "ma-yes-no-question",
+   "level": "A1",
+   "area": "question",
+   "name": "吗: turning a statement into a question",
+   "can_do_en": "Can ask a yes or no question by putting 吗 at the end of a statement.",
+   "example": "你是学生吗？",
+   "example_en": "Are you a student?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Statement + 吗？",
+   "mistakes": [
+    {
+     "wrong": "你吗是学生？",
+     "right": "你是学生吗？"
+    },
+    {
+     "wrong": "你是学生不？",
+     "right": "你是学生吗？"
+    }
+   ],
+   "examples": [
+    {
+     "s": "你喜欢咖啡吗？",
+     "en": "Do you like coffee?"
+    },
+    {
+     "s": "他在家吗？",
+     "en": "Is he at home?"
+    }
+   ]
+  },
+  {
+   "id": "ne-follow-up-question",
+   "level": "A1",
+   "area": "particle",
+   "name": "呢: asking back and where-is questions",
+   "can_do_en": "Can return a question to someone or ask where something is with 呢.",
+   "example": "我很好，你呢？",
+   "example_en": "I am fine, and you?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Topic + 呢？",
+   "mistakes": [
+    {
+     "wrong": "你好吗呢？",
+     "right": "你呢？"
+    },
+    {
+     "wrong": "我很好，你吗？",
+     "right": "我很好，你呢？"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我喝茶，你呢？",
+     "en": "I am drinking tea, and you?"
+    },
+    {
+     "s": "我的书呢？",
+     "en": "Where is my book?"
+    }
+   ]
+  },
+  {
+   "id": "question-words-what-who",
+   "level": "A1",
+   "area": "question",
+   "name": "Question words: 什么, 谁",
+   "can_do_en": "Can ask what something is or who someone is with 什么 and 谁.",
+   "example": "你想吃什么？",
+   "example_en": "What do you want to eat?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + Verb + 什么/谁？",
+   "mistakes": [
+    {
+     "wrong": "你想吃什么吗？",
+     "right": "你想吃什么？"
+    },
+    {
+     "wrong": "你叫谁？",
+     "right": "你叫什么？"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他是谁？",
+     "en": "Who is he?"
+    },
+    {
+     "s": "这是什么？",
+     "en": "What is this?"
+    }
+   ]
+  },
+  {
+   "id": "question-words-where-when",
+   "level": "A1",
+   "area": "question",
+   "name": "Question words: 哪儿, 什么时候",
+   "can_do_en": "Can ask about a place or a time with 哪儿 and 什么时候.",
+   "example": "你什么时候回家？",
+   "example_en": "When do you go home?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + (什么时候/在哪儿) + Verb？",
+   "mistakes": [
+    {
+     "wrong": "你去哪儿吗？",
+     "right": "你去哪儿？"
+    },
+    {
+     "wrong": "你什么时候吗回家？",
+     "right": "你什么时候回家？"
+    }
+   ],
+   "examples": [
+    {
+     "s": "你住在哪儿？",
+     "en": "Where do you live?"
+    },
+    {
+     "s": "商店什么时候开门？",
+     "en": "When does the shop open?"
+    }
+   ]
+  },
+  {
+   "id": "question-words-how-why",
+   "level": "A1",
+   "area": "question",
+   "name": "Question words: 怎么, 为什么",
+   "can_do_en": "Can ask how something is done or why with 怎么 and 为什么.",
+   "example": "这个字怎么读？",
+   "example_en": "How do you read this character?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "怎么 + Verb / 为什么 + Clause",
+   "mistakes": [
+    {
+     "wrong": "你为什么吗不吃？",
+     "right": "你为什么不吃？"
+    },
+    {
+     "wrong": "这个字为什么读？",
+     "right": "这个字怎么读？"
+    }
+   ],
+   "examples": [
+    {
+     "s": "你为什么哭？",
+     "en": "Why are you crying?"
+    },
+    {
+     "s": "去车站怎么走？",
+     "en": "How do I get to the station?"
+    }
+   ]
+  },
+  {
+   "id": "bu-negation",
+   "level": "A1",
+   "area": "negation",
+   "name": "不: negating verbs and adjectives",
+   "can_do_en": "Can make a verb or an adjective negative by putting 不 before it.",
+   "example": "我不喝咖啡。",
+   "example_en": "I do not drink coffee.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 不 + Verb/Adj",
+   "mistakes": [
+    {
+     "wrong": "我喝不咖啡。",
+     "right": "我不喝咖啡。"
+    },
+    {
+     "wrong": "我不是喝咖啡。",
+     "right": "我不喝咖啡。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他不累。",
+     "en": "He is not tired."
+    },
+    {
+     "s": "今天不热。",
+     "en": "It is not hot today."
+    }
+   ]
+  },
+  {
+   "id": "mei-negation-past",
+   "level": "A1",
+   "area": "negation",
+   "name": "没: negating past actions",
+   "can_do_en": "Can say an action did not happen by putting 没 before the verb.",
+   "example": "昨天我没去学校。",
+   "example_en": "I did not go to school yesterday.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 没 + Verb",
+   "mistakes": [
+    {
+     "wrong": "昨天我不去学校。",
+     "right": "昨天我没去学校。"
+    },
+    {
+     "wrong": "他没吃了早饭。",
+     "right": "他没吃早饭。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他没吃早饭。",
+     "en": "He did not eat breakfast."
+    },
+    {
+     "s": "我没看见她。",
+     "en": "I did not see her."
+    }
+   ]
+  },
+  {
+   "id": "de-possession",
+   "level": "A1",
+   "area": "particle",
+   "name": "的: showing possession",
+   "can_do_en": "Can link an owner and a thing with 的 to show that something belongs to someone.",
+   "example": "这是我朋友的书。",
+   "example_en": "This is my friend's book.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Owner + 的 + Noun",
+   "mistakes": [
+    {
+     "wrong": "这是我朋友书。",
+     "right": "这是我朋友的书。"
+    },
+    {
+     "wrong": "这是的我书。",
+     "right": "这是我的书。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "那是老师的电脑。",
+     "en": "That is the teacher's computer."
+    },
+    {
+     "s": "她的名字很好听。",
+     "en": "Her name sounds nice."
+    }
+   ]
+  },
+  {
+   "id": "measure-ge-general",
+   "level": "A1",
+   "area": "measure",
+   "name": "个: the general measure word",
+   "can_do_en": "Can count people and many everyday things using the measure word 个.",
+   "example": "我有三个问题。",
+   "example_en": "I have three questions.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Number + 个 + Noun",
+   "mistakes": [
+    {
+     "wrong": "我有三问题。",
+     "right": "我有三个问题。"
+    },
+    {
+     "wrong": "我有个三问题。",
+     "right": "我有三个问题。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "教室里有五个学生。",
+     "en": "There are five students in the classroom."
+    },
+    {
+     "s": "请给我一个杯子。",
+     "en": "Please give me a cup."
+    }
+   ]
+  },
+  {
+   "id": "measure-ben-bei-zhang",
+   "level": "A1",
+   "area": "measure",
+   "name": "Measure words: 本, 杯, 张",
+   "can_do_en": "Can count books, drinks and flat objects with 本, 杯 and 张.",
+   "example": "我想买两本书。",
+   "example_en": "I want to buy two books.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Number + 本/杯/张 + Noun",
+   "mistakes": [
+    {
+     "wrong": "我喝一个水。",
+     "right": "我喝一杯水。"
+    },
+    {
+     "wrong": "我想买两个书。",
+     "right": "我想买两本书。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "请给我一杯茶。",
+     "en": "Please give me a cup of tea."
+    },
+    {
+     "s": "桌子上有一张纸。",
+     "en": "There is a sheet of paper on the table."
+    }
+   ]
+  },
+  {
+   "id": "numbers-one-to-hundred",
+   "level": "A1",
+   "area": "number",
+   "name": "Numbers up to one hundred",
+   "can_do_en": "Can say and read numbers from one to one hundred in Chinese.",
+   "example": "我们班有二十八个人。",
+   "example_en": "There are twenty-eight people in our class.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "十 + 位 : 二十八 = 二 + 十 + 八",
+   "mistakes": [
+    {
+     "wrong": "我们班有二八个人。",
+     "right": "我们班有二十八个人。"
+    },
+    {
+     "wrong": "他今年三五岁。",
+     "right": "他今年三十五岁。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这本书九十块。",
+     "en": "This book is ninety yuan."
+    },
+    {
+     "s": "他今年三十五岁。",
+     "en": "He is thirty-five years old this year."
+    }
+   ]
+  },
+  {
+   "id": "liang-two-counting",
+   "level": "A1",
+   "area": "number",
+   "name": "两 versus 二 when counting",
+   "can_do_en": "Can choose 两 instead of 二 before measure words when counting things.",
+   "example": "我有两个孩子。",
+   "example_en": "I have two children.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "两 + Measure word + Noun",
+   "mistakes": [
+    {
+     "wrong": "我有二个孩子。",
+     "right": "我有两个孩子。"
+    },
+    {
+     "wrong": "我买了二本书。",
+     "right": "我买了两本书。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "桌子上有两杯水。",
+     "en": "There are two glasses of water on the table."
+    },
+    {
+     "s": "我买了两本书。",
+     "en": "I bought two books."
+    }
+   ]
+  },
+  {
+   "id": "dates-and-weekdays",
+   "level": "A1",
+   "area": "number",
+   "name": "Dates and days of the week",
+   "can_do_en": "Can state the month, the day and the weekday in the correct Chinese order.",
+   "example": "今天是五月三号，星期二。",
+   "example_en": "Today is the third of May, a Tuesday.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "月 + 号 + 星期",
+   "mistakes": [
+    {
+     "wrong": "今天是三号五月。",
+     "right": "今天是五月三号。"
+    },
+    {
+     "wrong": "今天五月是三号。",
+     "right": "今天是五月三号。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "明天星期六。",
+     "en": "Tomorrow is Saturday."
+    },
+    {
+     "s": "我的生日是十月十号。",
+     "en": "My birthday is on the tenth of October."
+    }
+   ]
+  },
+  {
+   "id": "clock-time-expressions",
+   "level": "A1",
+   "area": "number",
+   "name": "Telling the time",
+   "can_do_en": "Can tell the time on the clock with 点, 分 and 半.",
+   "example": "现在是八点半。",
+   "example_en": "It is half past eight now.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Number + 点 + Number + 分 / 半",
+   "mistakes": [
+    {
+     "wrong": "现在是半八点。",
+     "right": "现在是八点半。"
+    },
+    {
+     "wrong": "我起床七点。",
+     "right": "我七点起床。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我七点起床。",
+     "en": "I get up at seven."
+    },
+    {
+     "s": "电影九点十分开始。",
+     "en": "The film starts at ten past nine."
+    }
+   ]
+  },
+  {
+   "id": "hen-adjective-predicate",
+   "level": "A1",
+   "area": "adj",
+   "name": "很 with adjectives",
+   "can_do_en": "Can describe a subject by placing 很 before the adjective.",
+   "example": "这个菜很好吃。",
+   "example_en": "This dish is delicious.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 很 + Adj",
+   "mistakes": [
+    {
+     "wrong": "这个菜是很好吃。",
+     "right": "这个菜很好吃。"
+    },
+    {
+     "wrong": "天气冷很。",
+     "right": "天气很冷。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "天气很冷。",
+     "en": "The weather is very cold."
+    },
+    {
+     "s": "我的房间很小。",
+     "en": "My room is very small."
+    }
+   ]
+  },
+  {
+   "id": "ye-also",
+   "level": "A1",
+   "area": "adverb",
+   "name": "也: also",
+   "can_do_en": "Can say that someone does the same thing by putting 也 before the verb.",
+   "example": "我也是学生。",
+   "example_en": "I am a student too.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 也 + Verb",
+   "mistakes": [
+    {
+     "wrong": "我是也学生。",
+     "right": "我也是学生。"
+    },
+    {
+     "wrong": "也我是学生。",
+     "right": "我也是学生。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "她也喜欢音乐。",
+     "en": "She likes music too."
+    },
+    {
+     "s": "我妹妹也在这儿。",
+     "en": "My younger sister is here too."
+    }
+   ]
+  },
+  {
+   "id": "dou-all",
+   "level": "A1",
+   "area": "adverb",
+   "name": "都: all, both",
+   "can_do_en": "Can say that everyone or everything shares a quality by putting 都 before the verb.",
+   "example": "我们都想去。",
+   "example_en": "We all want to go.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Plural subject + 都 + Verb",
+   "mistakes": [
+    {
+     "wrong": "都我们想去。",
+     "right": "我们都想去。"
+    },
+    {
+     "wrong": "我们想去都。",
+     "right": "我们都想去。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他们都是老师。",
+     "en": "They are all teachers."
+    },
+    {
+     "s": "这些书我都有。",
+     "en": "I have all of these books."
+    }
+   ]
+  },
+  {
+   "id": "xiang-want-to",
+   "level": "A1",
+   "area": "modal",
+   "name": "想: wanting to do something",
+   "can_do_en": "Can express a wish to do something with 想 before a verb.",
+   "example": "我想喝水。",
+   "example_en": "I want to drink water.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 想 + Verb",
+   "mistakes": [
+    {
+     "wrong": "我想要喝水。",
+     "right": "我想喝水。"
+    },
+    {
+     "wrong": "我想会喝水。",
+     "right": "我想喝水。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "她想去北京。",
+     "en": "She wants to go to Beijing."
+    },
+    {
+     "s": "我不想吃肉。",
+     "en": "I do not want to eat meat."
+    }
+   ]
+  },
+  {
+   "id": "yao-want-need",
+   "level": "A1",
+   "area": "modal",
+   "name": "要: wanting or needing",
+   "can_do_en": "Can ask for an item or say I am going to do something with 要.",
+   "example": "我要一杯咖啡。",
+   "example_en": "I would like a cup of coffee.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 要 + Noun/Verb",
+   "mistakes": [
+    {
+     "wrong": "我要想一杯咖啡。",
+     "right": "我要一杯咖啡。"
+    },
+    {
+     "wrong": "我要的咖啡一杯。",
+     "right": "我要一杯咖啡。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "明天我要上班。",
+     "en": "Tomorrow I have to go to work."
+    },
+    {
+     "s": "你要什么颜色？",
+     "en": "What colour do you want?"
+    }
+   ]
+  },
+  {
+   "id": "hui-learned-skill",
+   "level": "A1",
+   "area": "modal",
+   "name": "会: skills you have learned",
+   "can_do_en": "Can say what skills I know by using 会 before a verb.",
+   "example": "我会说一点儿中文。",
+   "example_en": "I can speak a little Chinese.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 会 + Verb",
+   "mistakes": [
+    {
+     "wrong": "我会说中文很好。",
+     "right": "我中文说得很好。"
+    },
+    {
+     "wrong": "他会不开车。",
+     "right": "他不会开车。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他会开车。",
+     "en": "He can drive."
+    },
+    {
+     "s": "你会做饭吗？",
+     "en": "Can you cook?"
+    }
+   ]
+  },
+  {
+   "id": "neng-ability-permission",
+   "level": "A1",
+   "area": "modal",
+   "name": "能: ability and permission",
+   "can_do_en": "Can ask whether something is possible or allowed with 能.",
+   "example": "这儿能拍照吗？",
+   "example_en": "Can one take photos here?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 能 + Verb",
+   "mistakes": [
+    {
+     "wrong": "这儿能不能拍照吗？",
+     "right": "这儿能不能拍照？"
+    },
+    {
+     "wrong": "我今天能不喝酒。",
+     "right": "我今天不能喝酒。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "你明天能来吗？",
+     "en": "Can you come tomorrow?"
+    },
+    {
+     "s": "我今天不能喝酒。",
+     "en": "I cannot drink alcohol today."
+    }
+   ]
+  },
+  {
+   "id": "le-completed-action",
+   "level": "A1",
+   "area": "aspect",
+   "name": "了: finished actions",
+   "can_do_en": "Can say that an action has been completed by adding 了 after the verb.",
+   "example": "我吃了早饭。",
+   "example_en": "I had breakfast.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb + 了 + Object",
+   "mistakes": [
+    {
+     "wrong": "我吃早饭了了。",
+     "right": "我吃了早饭。"
+    },
+    {
+     "wrong": "他买了一件衣服了了。",
+     "right": "他买了一件衣服。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他买了一件衣服。",
+     "en": "He bought a piece of clothing."
+    },
+    {
+     "s": "我们看了电影。",
+     "en": "We watched a film."
+    }
+   ]
+  },
+  {
+   "id": "sentence-final-le-change",
+   "level": "A1",
+   "area": "particle",
+   "name": "了 at the end of a sentence",
+   "can_do_en": "Can show a new situation or a change by putting 了 at the end of the sentence.",
+   "example": "天黑了。",
+   "example_en": "It has gotten dark.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Clause + 了",
+   "mistakes": [
+    {
+     "wrong": "天黑很了。",
+     "right": "天黑了。"
+    },
+    {
+     "wrong": "我饿很了。",
+     "right": "我饿了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我饿了。",
+     "en": "I am hungry now."
+    },
+    {
+     "s": "现在九点了。",
+     "en": "It is nine o'clock already."
+    }
+   ]
+  },
+  {
+   "id": "zai-progressive",
+   "level": "A1",
+   "area": "aspect",
+   "name": "在 before a verb: ongoing actions",
+   "can_do_en": "Can say what I am doing right now by putting 在 before the verb.",
+   "example": "他在看书。",
+   "example_en": "He is reading a book.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 在 + Verb",
+   "mistakes": [
+    {
+     "wrong": "他是在看书。",
+     "right": "他在看书。"
+    },
+    {
+     "wrong": "妈妈在做着饭在。",
+     "right": "妈妈在做饭。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "妈妈在做饭。",
+     "en": "Mom is cooking."
+    },
+    {
+     "s": "我在等朋友。",
+     "en": "I am waiting for a friend."
+    }
+   ]
+  },
+  {
+   "id": "he-and-gen-with",
+   "level": "A1",
+   "area": "conjunction",
+   "name": "和 and 跟: and, with",
+   "can_do_en": "Can join two nouns with 和 or say who I do something with using 跟.",
+   "example": "我和朋友一起去。",
+   "example_en": "I am going together with a friend.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Noun + 和 + Noun / 跟 + Person + Verb",
+   "mistakes": [
+    {
+     "wrong": "我和去朋友。",
+     "right": "我跟朋友一起去。"
+    },
+    {
+     "wrong": "我和你去一起。",
+     "right": "我和你一起去。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我有一个哥哥和一个姐姐。",
+     "en": "I have an older brother and an older sister."
+    },
+    {
+     "s": "她跟我一起学中文。",
+     "en": "She studies Chinese with me."
+    }
+   ]
+  },
+  {
+   "id": "zhe-na-demonstratives",
+   "level": "A1",
+   "area": "pronoun",
+   "name": "这 and 那: this and that",
+   "can_do_en": "Can point to things near and far with 这 and 那.",
+   "example": "那是我的家。",
+   "example_en": "That is my home.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "这/那 + 是 + Noun",
+   "mistakes": [
+    {
+     "wrong": "这书很好。",
+     "right": "这本书很好。"
+    },
+    {
+     "wrong": "这人是谁？",
+     "right": "这个人是谁？"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这是我的手机。",
+     "en": "This is my phone."
+    },
+    {
+     "s": "那个人是谁？",
+     "en": "Who is that person?"
+    }
+   ]
+  },
+  {
+   "id": "ji-duoshao-how-many",
+   "level": "A1",
+   "area": "question",
+   "name": "几 and 多少: asking quantity",
+   "can_do_en": "Can ask about quantity with 几 for small numbers and 多少 for larger ones.",
+   "example": "你们班有多少个学生？",
+   "example_en": "How many students are in your class?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "几 + Measure word + Noun / 多少 + Noun",
+   "mistakes": [
+    {
+     "wrong": "你有几个钱？",
+     "right": "你有多少钱？"
+    },
+    {
+     "wrong": "这件衣服几钱？",
+     "right": "这件衣服多少钱？"
+    }
+   ],
+   "examples": [
+    {
+     "s": "你家有几口人？",
+     "en": "How many people are in your family?"
+    },
+    {
+     "s": "这件衣服多少钱？",
+     "en": "How much is this piece of clothing?"
+    }
+   ]
+  },
+  {
+   "id": "qing-polite-request",
+   "level": "A1",
+   "area": "pattern",
+   "name": "请: polite requests",
+   "can_do_en": "Can make a polite request or invitation by starting with 请.",
+   "example": "请坐。",
+   "example_en": "Please sit down.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "请 + Verb",
+   "mistakes": [
+    {
+     "wrong": "请你坐下来请。",
+     "right": "请坐。"
+    },
+    {
+     "wrong": "请再一遍说。",
+     "right": "请再说一遍。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "请喝茶。",
+     "en": "Please have some tea."
+    },
+    {
+     "s": "请再说一遍。",
+     "en": "Please say it once more."
+    }
+   ]
+  },
+  {
+   "id": "yidianr-a-little",
+   "level": "A1",
+   "area": "adj",
+   "name": "一点儿: a little bit",
+   "can_do_en": "Can ask for a small amount or soften an adjective with 一点儿.",
+   "example": "请说慢一点儿。",
+   "example_en": "Please speak a little slower.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Adj + 一点儿 / Verb + 一点儿 + Noun",
+   "mistakes": [
+    {
+     "wrong": "我想喝一点儿水吗。",
+     "right": "我想喝一点儿水。"
+    },
+    {
+     "wrong": "请说慢点一儿。",
+     "right": "请说慢一点儿。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我会说一点儿英语。",
+     "en": "I can speak a little English."
+    },
+    {
+     "s": "这个菜有一点儿辣。",
+     "en": "This dish is a bit spicy."
+    }
+   ]
+  },
+  {
+   "id": "zuoyou-approximate",
+   "level": "A1",
+   "area": "number",
+   "name": "左右: about, approximately",
+   "can_do_en": "Can give an approximate number or time by adding 左右 after it.",
+   "example": "我家离学校一公里左右。",
+   "example_en": "My home is about one kilometre from school.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Number + Measure word + 左右",
+   "mistakes": [
+    {
+     "wrong": "我家离学校左右一公里。",
+     "right": "我家离学校一公里左右。"
+    },
+    {
+     "wrong": "他左右三十岁。",
+     "right": "他三十岁左右。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他三十岁左右。",
+     "en": "He is around thirty years old."
+    },
+    {
+     "s": "我们八点左右出发。",
+     "en": "We will leave at around eight o'clock."
+    }
+   ]
+  },
+  {
+   "id": "hao-bu-hao-confirm",
+   "level": "A1",
+   "area": "question",
+   "name": "好吗: asking for agreement",
+   "can_do_en": "Can propose something and check that the other person agrees by adding 好吗.",
+   "example": "我们明天去，好吗？",
+   "example_en": "We will go tomorrow, all right?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Proposal，好吗？",
+   "mistakes": [
+    {
+     "wrong": "我们明天去，好吗吗？",
+     "right": "我们明天去，好吗？"
+    },
+    {
+     "wrong": "我们明天去，是吗好？",
+     "right": "我们明天去，好吗？"
+    }
+   ],
+   "examples": [
+    {
+     "s": "今天早点儿睡，好吗？",
+     "en": "Let's go to bed early today, okay?"
+    },
+    {
+     "s": "你来我家，好吗？",
+     "en": "Will you come to my place, okay?"
+    }
+   ]
+  },
+  {
+   "id": "time-before-verb",
+   "level": "A1",
+   "area": "timeplace",
+   "name": "Time words before the verb",
+   "can_do_en": "Can say when something happens by placing the time word before the verb.",
+   "example": "我每天早上七点起床。",
+   "example_en": "I get up at seven every morning.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + Time + Verb",
+   "mistakes": [
+    {
+     "wrong": "我起床每天早上七点。",
+     "right": "我每天早上七点起床。"
+    },
+    {
+     "wrong": "我去上海明天。",
+     "right": "我明天去上海。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他明天去上海。",
+     "en": "He is going to Shanghai tomorrow."
+    },
+    {
+     "s": "我们晚上看电影。",
+     "en": "We watch a film in the evening."
+    }
+   ]
+  },
+  {
+   "id": "place-before-verb",
+   "level": "A1",
+   "area": "timeplace",
+   "name": "在 + place before the verb",
+   "can_do_en": "Can say where an action happens by placing 在 and the place before the verb.",
+   "example": "我在公司工作。",
+   "example_en": "I work at a company.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 在 + Place + Verb",
+   "mistakes": [
+    {
+     "wrong": "我工作在公司。",
+     "right": "我在公司工作。"
+    },
+    {
+     "wrong": "他吃饭在家。",
+     "right": "他在家吃饭。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他在家吃饭。",
+     "en": "He eats at home."
+    },
+    {
+     "s": "孩子们在公园玩。",
+     "en": "The children play in the park."
+    }
+   ]
+  },
+  {
+   "id": "name-and-nationality",
+   "level": "A1",
+   "area": "pattern",
+   "name": "Introducing name and nationality",
+   "can_do_en": "Can give my name and where I come from using 叫 and 是 ... 人.",
+   "example": "我叫小明，是中国人。",
+   "example_en": "My name is Xiaoming, and I am Chinese.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 叫 + Name，是 + Country + 人",
+   "mistakes": [
+    {
+     "wrong": "我叫是小明。",
+     "right": "我叫小明。"
+    },
+    {
+     "wrong": "我叫是中国人。",
+     "right": "我是中国人。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "她叫王美，是北京人。",
+     "en": "Her name is Wang Mei, and she is from Beijing."
+    },
+    {
+     "s": "你是哪国人？",
+     "en": "Which country are you from?"
+    }
+   ]
+  },
+  {
+   "id": "zenmeyang-opinion",
+   "level": "A1",
+   "area": "pattern",
+   "name": "怎么样: asking for opinions",
+   "can_do_en": "Can ask for someone's opinion or a description of something with 怎么样.",
+   "example": "你觉得这家店怎么样？",
+   "example_en": "What do you think of this shop?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Topic + 怎么样？",
+   "mistakes": [
+    {
+     "wrong": "这家店怎么样吗？",
+     "right": "这家店怎么样？"
+    },
+    {
+     "wrong": "这家店是怎么样？",
+     "right": "这家店怎么样？"
+    }
+   ],
+   "examples": [
+    {
+     "s": "天气怎么样？",
+     "en": "How is the weather?"
+    },
+    {
+     "s": "你的工作怎么样？",
+     "en": "How is your work?"
+    }
+   ]
+  },
+  {
+   "id": "guo-past-experience",
+   "level": "A2",
+   "area": "aspect",
+   "name": "过: have done something before",
+   "can_do_en": "Can say that I have had a certain experience at least once in my life.",
+   "example": "我去过上海，可是没去过北京。",
+   "example_en": "I have been to Shanghai, but I have never been to Beijing.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + Verb + 过 (+ Object); negative: 没(有) + Verb + 过",
+   "mistakes": [
+    {
+     "wrong": "我没有吃过了寿司。",
+     "right": "我没吃过寿司。"
+    },
+    {
+     "wrong": "他去过北京了三次。",
+     "right": "他去过三次北京。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "你学过游泳吗？",
+     "en": "Have you ever learned to swim?"
+    },
+    {
+     "s": "我从来没坐过飞机。",
+     "en": "I have never taken a plane."
+    }
+   ]
+  },
+  {
+   "id": "zhe-continuing-state",
+   "level": "A2",
+   "area": "aspect",
+   "name": "着: a state that continues",
+   "can_do_en": "Can describe a state that is still going on, such as what someone wears or holds.",
+   "example": "门开着，灯也亮着。",
+   "example_en": "The door is open and the light is on too.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + Verb + 着 (+ Object); Verb1 + 着 + Verb2",
+   "mistakes": [
+    {
+     "wrong": "他穿着了一件红衣服。",
+     "right": "他穿着一件红衣服。"
+    },
+    {
+     "wrong": "我们站着了说话。",
+     "right": "我们站着说话。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "她手里拿着一本书。",
+     "en": "She is holding a book in her hand."
+    },
+    {
+     "s": "他笑着对我说话。",
+     "en": "He spoke to me with a smile."
+    }
+   ]
+  },
+  {
+   "id": "bi-comparison-basic",
+   "level": "A2",
+   "area": "comparison",
+   "name": "比: comparing two things",
+   "can_do_en": "Can compare two people or things by saying that one is more than the other.",
+   "example": "今天比昨天冷。",
+   "example_en": "Today is colder than yesterday.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "A + 比 + B + Adjective (+ 一点儿/得多)",
+   "mistakes": [
+    {
+     "wrong": "今天比昨天很冷。",
+     "right": "今天比昨天冷。"
+    },
+    {
+     "wrong": "我比他不高。",
+     "right": "我没有他高。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我的房间比你的大。",
+     "en": "My room is bigger than yours."
+    },
+    {
+     "s": "这个比那个便宜一点儿。",
+     "en": "This one is a little cheaper than that one."
+    }
+   ]
+  },
+  {
+   "id": "yibian-yibian-simultaneous",
+   "level": "A2",
+   "area": "pattern",
+   "name": "一边…一边…: two actions at once",
+   "can_do_en": "Can say that one person does two things during the same time.",
+   "example": "他一边走路，一边听音乐。",
+   "example_en": "He listens to music while walking.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 一边 + Verb1 + (Object)，一边 + Verb2 + (Object)",
+   "mistakes": [
+    {
+     "wrong": "他一边走路，听音乐。",
+     "right": "他一边走路，一边听音乐。"
+    },
+    {
+     "wrong": "一边他唱歌，一边他跳舞。",
+     "right": "他一边唱歌，一边跳舞。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "妈妈一边做饭，一边看电视。",
+     "en": "Mom watches TV while cooking."
+    },
+    {
+     "s": "你不要一边开车，一边打电话。",
+     "en": "Don't talk on the phone while driving."
+    }
+   ]
+  },
+  {
+   "id": "yinwei-suoyi-cause-result",
+   "level": "A2",
+   "area": "conjunction",
+   "name": "因为…所以…: reason and result",
+   "can_do_en": "Can give a reason first and then tell the result that follows from it.",
+   "example": "因为路上堵车，所以我来晚了。",
+   "example_en": "Because of the traffic jam, I arrived late.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "因为 + Reason，所以 + Result",
+   "mistakes": [
+    {
+     "wrong": "因为下雨，但是我们没出去。",
+     "right": "因为下雨，所以我们没出去。"
+    },
+    {
+     "wrong": "所以下雨，因为我们没出去。",
+     "right": "因为下雨，所以我们没出去。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "因为他生病了，所以今天没来上班。",
+     "en": "He is ill, so he did not come to work today."
+    },
+    {
+     "s": "我因为太累，所以早早就睡了。",
+     "en": "I was too tired, so I went to bed early."
+    }
+   ]
+  },
+  {
+   "id": "ruguo-jiu-condition",
+   "level": "A2",
+   "area": "conjunction",
+   "name": "如果…就…: if … then",
+   "can_do_en": "Can talk about a possible situation and what will happen if it comes true.",
+   "example": "如果明天不下雨，我们就去公园。",
+   "example_en": "If it does not rain tomorrow, we will go to the park.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "如果 + Condition，Subject + 就 + Result",
+   "mistakes": [
+    {
+     "wrong": "如果明天下雨，我们不就去公园。",
+     "right": "如果明天下雨，我们就不去公园。"
+    },
+    {
+     "wrong": "如果你有空，就我们一起去。",
+     "right": "如果你有空，我们就一起去。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "如果你想学，我就教你。",
+     "en": "If you want to learn, I will teach you."
+    },
+    {
+     "s": "如果钱不够，我就不买了。",
+     "en": "If the money is not enough, I won't buy it."
+    }
+   ]
+  },
+  {
+   "id": "suiran-danshi-concession",
+   "level": "A2",
+   "area": "conjunction",
+   "name": "虽然…但是…: although … yet",
+   "can_do_en": "Can admit one fact and then add a contrasting fact with a clear turn.",
+   "example": "虽然这件衣服很贵，但是我还是买了。",
+   "example_en": "Although this dress is expensive, I still bought it.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "虽然 + Clause1，但是/可是 + Clause2",
+   "mistakes": [
+    {
+     "wrong": "虽然天气冷，所以他还是出去跑步。",
+     "right": "虽然天气冷，但是他还是出去跑步。"
+    },
+    {
+     "wrong": "虽然他很累但是，他还在工作。",
+     "right": "虽然他很累，但是他还在工作。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "虽然我学得不久，但是我说得不错。",
+     "en": "Although I haven't studied long, I speak quite well."
+    },
+    {
+     "s": "虽然路很远，可是我们走得很开心。",
+     "en": "Although the road was long, we walked happily."
+    }
+   ]
+  },
+  {
+   "id": "de-degree-complement",
+   "level": "A2",
+   "area": "complement",
+   "name": "得: how well or how fast",
+   "can_do_en": "Can describe how well, how fast or how much someone does an action.",
+   "example": "她唱歌唱得很好。",
+   "example_en": "She sings very well.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + (Verb + Object) + Verb + 得 + Adjective",
+   "mistakes": [
+    {
+     "wrong": "她唱得歌很好。",
+     "right": "她唱歌唱得很好。"
+    },
+    {
+     "wrong": "他说汉语得很好。",
+     "right": "他汉语说得很好。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我哥哥跑得很快。",
+     "en": "My older brother runs very fast."
+    },
+    {
+     "s": "你昨天睡得好吗？",
+     "en": "Did you sleep well yesterday?"
+    }
+   ]
+  },
+  {
+   "id": "resultative-wan-finish",
+   "level": "A2",
+   "area": "complement",
+   "name": "Verb + 完: finishing an action",
+   "can_do_en": "Can say that an action has been completed to the end.",
+   "example": "我写完作业就去玩。",
+   "example_en": "I will go out to play once I finish my homework.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb + 完 (+ Object)，negative: 没 + Verb + 完",
+   "mistakes": [
+    {
+     "wrong": "我写作业完了。",
+     "right": "我写完作业了。"
+    },
+    {
+     "wrong": "我没写完了作业。",
+     "right": "我没写完作业。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "你吃完饭了吗？",
+     "en": "Have you finished eating?"
+    },
+    {
+     "s": "这本书我还没看完。",
+     "en": "I haven't finished reading this book yet."
+    }
+   ]
+  },
+  {
+   "id": "resultative-hao-dao-jian",
+   "level": "A2",
+   "area": "complement",
+   "name": "Verb + 好/到/见: result of an action",
+   "can_do_en": "Can show that an action reached its goal, for example found, seen or done well.",
+   "example": "我终于找到我的手机了。",
+   "example_en": "I finally found my phone.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb + 好/到/见 (+ Object); negative: 没 + Verb + 到",
+   "mistakes": [
+    {
+     "wrong": "我找我的钥匙到了。",
+     "right": "我找到我的钥匙了。"
+    },
+    {
+     "wrong": "我看了到他。",
+     "right": "我看到他了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "作业我已经做好了。",
+     "en": "I have already done my homework."
+    },
+    {
+     "s": "我没听见你说什么。",
+     "en": "I didn't hear what you said."
+    }
+   ]
+  },
+  {
+   "id": "simple-direction-lai-qu",
+   "level": "A2",
+   "area": "complement",
+   "name": "Verb + 来/去: direction toward or away",
+   "can_do_en": "Can show whether a movement comes toward the speaker or goes away from them.",
+   "example": "你上来吧，我在三楼。",
+   "example_en": "Come on up, I am on the third floor.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb + 来/去; place object goes before 来/去: Verb + Place + 来/去",
+   "mistakes": [
+    {
+     "wrong": "他回来家了。",
+     "right": "他回家来了。"
+    },
+    {
+     "wrong": "我们去上楼。",
+     "right": "我们上楼去。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "她下楼去买东西了。",
+     "en": "She went downstairs to buy something."
+    },
+    {
+     "s": "请你把书拿来。",
+     "en": "Please bring the book over."
+    }
+   ]
+  },
+  {
+   "id": "ba-basic-object-handling",
+   "level": "A2",
+   "area": "ba-bei",
+   "name": "把: doing something to an object",
+   "can_do_en": "Can say what someone does to a definite thing and what happens to it.",
+   "example": "请把门关上。",
+   "example_en": "Please close the door.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 把 + Object + Verb + Complement/了",
+   "mistakes": [
+    {
+     "wrong": "我把吃了苹果。",
+     "right": "我把苹果吃了。"
+    },
+    {
+     "wrong": "我把书看。",
+     "right": "我把书看完了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他把我的杯子打破了。",
+     "en": "He broke my cup."
+    },
+    {
+     "s": "我想把这些衣服洗干净。",
+     "en": "I want to wash these clothes clean."
+    }
+   ]
+  },
+  {
+   "id": "bei-passive-intro",
+   "level": "A2",
+   "area": "ba-bei",
+   "name": "被: something happens to the subject",
+   "can_do_en": "Can say that something was done to the subject by another person.",
+   "example": "我的自行车被朋友骑走了。",
+   "example_en": "My bike was ridden away by a friend.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Receiver + 被 + (Doer) + Verb + Complement/了",
+   "mistakes": [
+    {
+     "wrong": "我的杯子被打破。",
+     "right": "我的杯子被弟弟打破了。"
+    },
+    {
+     "wrong": "手机被我的哥哥拿。",
+     "right": "手机被我哥哥拿走了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他的钱包被偷了。",
+     "en": "His wallet was stolen."
+    },
+    {
+     "s": "我被老师叫到办公室去了。",
+     "en": "I was called to the office by the teacher."
+    }
+   ]
+  },
+  {
+   "id": "cong-dao-range",
+   "level": "A2",
+   "area": "coverb",
+   "name": "从…到…: from one point to another",
+   "can_do_en": "Can give a start and an end point in time or place.",
+   "example": "从星期一到星期五，我都要上班。",
+   "example_en": "From Monday to Friday, I have to work.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "从 + Start + 到 + End",
+   "mistakes": [
+    {
+     "wrong": "他从家走去学校。",
+     "right": "他从家走到学校。"
+    },
+    {
+     "wrong": "从这里到我家要二十分钟走。",
+     "right": "从这里到我家走路要二十分钟。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "从这儿到车站不太远。",
+     "en": "It is not too far from here to the station."
+    },
+    {
+     "s": "我每天从八点工作到五点。",
+     "en": "I work from eight to five every day."
+    }
+   ]
+  },
+  {
+   "id": "li-distance-from",
+   "level": "A2",
+   "area": "coverb",
+   "name": "离: distance between two places",
+   "can_do_en": "Can tell how far one place is from another place or from a time.",
+   "example": "我家离学校很近。",
+   "example_en": "My home is very close to the school.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "A + 离 + B + (很/不) + 远/近",
+   "mistakes": [
+    {
+     "wrong": "我家从学校很近。",
+     "right": "我家离学校很近。"
+    },
+    {
+     "wrong": "学校离我家不是远。",
+     "right": "学校离我家不远。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这儿离火车站有五公里。",
+     "en": "It is five kilometers from here to the train station."
+    },
+    {
+     "s": "离考试只有三天了。",
+     "en": "There are only three days until the exam."
+    }
+   ]
+  },
+  {
+   "id": "dui-toward-coverb",
+   "level": "A2",
+   "area": "coverb",
+   "name": "对: toward a person or thing",
+   "can_do_en": "Can say what attitude someone has toward a person or a thing.",
+   "example": "我对音乐很感兴趣。",
+   "example_en": "I am very interested in music.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 对 + Person/Thing + Verb/Adjective",
+   "mistakes": [
+    {
+     "wrong": "我很感兴趣对音乐。",
+     "right": "我对音乐很感兴趣。"
+    },
+    {
+     "wrong": "老师对我好很。",
+     "right": "老师对我很好。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他对我很客气。",
+     "en": "He is very polite to me."
+    },
+    {
+     "s": "这个工作对身体不好。",
+     "en": "This job is not good for your health."
+    }
+   ]
+  },
+  {
+   "id": "gei-for-to-coverb",
+   "level": "A2",
+   "area": "coverb",
+   "name": "给: to or for someone",
+   "can_do_en": "Can say that I do something for someone or to someone.",
+   "example": "我每个周末都给妈妈打电话。",
+   "example_en": "I call my mom every weekend.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 给 + Person + Verb (+ Object)",
+   "mistakes": [
+    {
+     "wrong": "我打电话给妈妈每个周末。",
+     "right": "我每个周末都给妈妈打电话。"
+    },
+    {
+     "wrong": "请你给说一下。",
+     "right": "请你给我说一下。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他给我买了一杯咖啡。",
+     "en": "He bought me a cup of coffee."
+    },
+    {
+     "s": "我想给朋友写一封信。",
+     "en": "I want to write a letter to a friend."
+    }
+   ]
+  },
+  {
+   "id": "gen-with-someone",
+   "level": "A2",
+   "area": "coverb",
+   "name": "跟: with someone",
+   "can_do_en": "Can say who I do something together with or talk to.",
+   "example": "我跟同事一起去吃午饭。",
+   "example_en": "I go to lunch together with my colleagues.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 跟 + Person + (一起) + Verb",
+   "mistakes": [
+    {
+     "wrong": "我去跟朋友一起。",
+     "right": "我跟朋友一起去。"
+    },
+    {
+     "wrong": "他说话跟我很有意思。",
+     "right": "他跟我说话很有意思。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "你可以跟我学汉语。",
+     "en": "You can learn Chinese with me."
+    },
+    {
+     "s": "我跟姐姐住在一起。",
+     "en": "I live together with my older sister."
+    }
+   ]
+  },
+  {
+   "id": "kuaiyao-le-about-to",
+   "level": "A2",
+   "area": "pattern",
+   "name": "快要…了: about to happen",
+   "can_do_en": "Can say that something is going to happen very soon.",
+   "example": "火车快要到了。",
+   "example_en": "The train is about to arrive.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 快要/就要 + Verb + 了",
+   "mistakes": [
+    {
+     "wrong": "火车快要到。",
+     "right": "火车快要到了。"
+    },
+    {
+     "wrong": "明天快要放假了。",
+     "right": "明天就要放假了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "天快要黑了，我们回家吧。",
+     "en": "It is getting dark soon, let's go home."
+    },
+    {
+     "s": "他们下个月就要结婚了。",
+     "en": "They are getting married next month."
+    }
+   ]
+  },
+  {
+   "id": "zhengzai-in-progress",
+   "level": "A2",
+   "area": "aspect",
+   "name": "正在: an action in progress",
+   "can_do_en": "Can say what I or others are doing right now or at a certain moment.",
+   "example": "我正在做饭，你等一下。",
+   "example_en": "I am cooking, wait a moment.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 正在/在 + Verb (+ Object) (+ 呢)",
+   "mistakes": [
+    {
+     "wrong": "我在正做饭。",
+     "right": "我正在做饭。"
+    },
+    {
+     "wrong": "昨天你打电话时，我正在洗澡了。",
+     "right": "昨天你打电话时，我正在洗澡。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他们正在开会。",
+     "en": "They are having a meeting."
+    },
+    {
+     "s": "孩子们在院子里玩呢。",
+     "en": "The children are playing in the yard."
+    }
+   ]
+  },
+  {
+   "id": "zai-you-repetition",
+   "level": "A2",
+   "area": "adverb",
+   "name": "再 and 又: repeating an action",
+   "can_do_en": "Can tell the difference between a repeat that will happen and one that already happened.",
+   "example": "我昨天又迟到了，明天不会再迟到了。",
+   "example_en": "I was late again yesterday and will not be late again tomorrow.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "又 + Verb + 了 (past repeat); 再 + Verb (future repeat)",
+   "mistakes": [
+    {
+     "wrong": "明天请又来一次。",
+     "right": "明天请再来一次。"
+    },
+    {
+     "wrong": "他昨天再来了。",
+     "right": "他昨天又来了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "请你再说一遍。",
+     "en": "Please say it one more time."
+    },
+    {
+     "s": "今天又下雨了。",
+     "en": "It is raining again today."
+    }
+   ]
+  },
+  {
+   "id": "hai-still-also-more",
+   "level": "A2",
+   "area": "adverb",
+   "name": "还: still and in addition",
+   "can_do_en": "Can say that something is still going on or that there is more to add.",
+   "example": "你还要别的吗？",
+   "example_en": "Do you want anything else?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 还 + Verb; 还没 + Verb (not yet)",
+   "mistakes": [
+    {
+     "wrong": "他还在工作了。",
+     "right": "他还在工作。"
+    },
+    {
+     "wrong": "我还要一杯茶也。",
+     "right": "我还要一杯茶。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他还没起床。",
+     "en": "He hasn't gotten up yet."
+    },
+    {
+     "s": "除了面条，我还想吃饺子。",
+     "en": "Besides noodles, I also want to eat dumplings."
+    }
+   ]
+  },
+  {
+   "id": "xian-ranhou-sequence",
+   "level": "A2",
+   "area": "pattern",
+   "name": "先…然后…: first, then",
+   "can_do_en": "Can say the order of two or more steps in a plan.",
+   "example": "我先洗手，然后吃饭。",
+   "example_en": "I wash my hands first, then eat.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "先 + Action1，然后/再 + Action2",
+   "mistakes": [
+    {
+     "wrong": "我然后先吃饭，洗手。",
+     "right": "我先洗手，然后吃饭。"
+    },
+    {
+     "wrong": "先洗手，然后先吃饭。",
+     "right": "先洗手，然后吃饭。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "你先做作业，然后再玩游戏。",
+     "en": "Do your homework first, then play games."
+    },
+    {
+     "s": "他先给我打了电话，然后才来的。",
+     "en": "He called me first, and only then came."
+    }
+   ]
+  },
+  {
+   "id": "yijing-already",
+   "level": "A2",
+   "area": "adverb",
+   "name": "已经…了: already done",
+   "can_do_en": "Can say that something has happened earlier than expected or is already so.",
+   "example": "他已经走了，你不用等了。",
+   "example_en": "He has already left, you don't need to wait.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 已经 + Verb/Adjective + 了",
+   "mistakes": [
+    {
+     "wrong": "他已经没走了。",
+     "right": "他还没走。"
+    },
+    {
+     "wrong": "我已经吃饭在。",
+     "right": "我已经吃过饭了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我已经学了两年汉语了。",
+     "en": "I have already studied Chinese for two years."
+    },
+    {
+     "s": "现在已经十二点了，快睡吧。",
+     "en": "It is already twelve o'clock, go to sleep."
+    }
+   ]
+  },
+  {
+   "id": "gang-just-now",
+   "level": "A2",
+   "area": "adverb",
+   "name": "刚: just happened",
+   "can_do_en": "Can say that something happened only a moment ago.",
+   "example": "我刚到家，还没吃饭。",
+   "example_en": "I just got home and haven't eaten yet.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 刚 + Verb (no time word after 刚)",
+   "mistakes": [
+    {
+     "wrong": "我刚到家了一个小时。",
+     "right": "我到家一个小时了。"
+    },
+    {
+     "wrong": "他刚昨天来。",
+     "right": "他昨天刚来。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "电影刚开始，你就来了。",
+     "en": "The movie just started and you arrived."
+    },
+    {
+     "s": "我刚学汉语，说得不太好。",
+     "en": "I just started learning Chinese, so I don't speak well."
+    }
+   ]
+  },
+  {
+   "id": "cai-late-or-hard",
+   "level": "A2",
+   "area": "adverb",
+   "name": "才: later or harder than expected",
+   "can_do_en": "Can say that something happened late, slowly or with difficulty.",
+   "example": "他十点才起床。",
+   "example_en": "He only gets up at ten o'clock.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Time/Number + 才 + Verb",
+   "mistakes": [
+    {
+     "wrong": "他十点起床才。",
+     "right": "他十点才起床。"
+    },
+    {
+     "wrong": "我六点才到了公司。",
+     "right": "我六点才到公司。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "等了一个小时，车才来。",
+     "en": "The bus only came after an hour of waiting."
+    },
+    {
+     "s": "这本书我三天才看完。",
+     "en": "It took me three whole days to finish this book."
+    }
+   ]
+  },
+  {
+   "id": "jiu-early-or-easy",
+   "level": "A2",
+   "area": "adverb",
+   "name": "就: sooner or easier than expected",
+   "can_do_en": "Can say that something happened early, quickly or easily.",
+   "example": "我七点就到公司了。",
+   "example_en": "I was already at the office at seven o'clock.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Time/Number + 就 + Verb (+ 了)",
+   "mistakes": [
+    {
+     "wrong": "我七点到就公司了。",
+     "right": "我七点就到公司了。"
+    },
+    {
+     "wrong": "他一个小时才写完了作业。",
+     "right": "他一个小时就写完作业了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他五分钟就做好了饭。",
+     "en": "He had the meal ready in just five minutes."
+    },
+    {
+     "s": "我看了一遍就懂了。",
+     "en": "I understood it after reading it once."
+    }
+   ]
+  },
+  {
+   "id": "yinggai-should",
+   "level": "A2",
+   "area": "modal",
+   "name": "应该: should and ought to",
+   "can_do_en": "Can give advice about what someone should do.",
+   "example": "你应该早点儿睡觉。",
+   "example_en": "You should go to bed earlier.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 应该 + Verb; negative: 不应该 + Verb",
+   "mistakes": [
+    {
+     "wrong": "你应该很早睡觉。",
+     "right": "你应该早点儿睡觉。"
+    },
+    {
+     "wrong": "我应该没去。",
+     "right": "我不应该去。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "你生病了，应该去看医生。",
+     "en": "You are sick, so you should see a doctor."
+    },
+    {
+     "s": "孩子不应该玩太久手机。",
+     "en": "Children should not play with a phone for too long."
+    }
+   ]
+  },
+  {
+   "id": "keyi-permission",
+   "level": "A2",
+   "area": "modal",
+   "name": "可以: asking and giving permission",
+   "can_do_en": "Can ask whether something is allowed and say that it is or is not allowed.",
+   "example": "这里可以拍照吗？",
+   "example_en": "Can I take photos here?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + (不)可以 + Verb (+ 吗)",
+   "mistakes": [
+    {
+     "wrong": "我可以进去不吗？",
+     "right": "我可以进去吗？"
+    },
+    {
+     "wrong": "这里没可以抽烟。",
+     "right": "这里不可以抽烟。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "你可以坐在这儿。",
+     "en": "You may sit here."
+    },
+    {
+     "s": "医院里不可以大声说话。",
+     "en": "You may not talk loudly in the hospital."
+    }
+   ]
+  },
+  {
+   "id": "bixu-must",
+   "level": "A2",
+   "area": "modal",
+   "name": "必须: must and have to",
+   "can_do_en": "Can say that something is a must and cannot be skipped.",
+   "example": "你必须带身份证才能进去。",
+   "example_en": "You must bring your ID card to be allowed in.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 必须 + Verb; prohibition: 不能/不可以 + Verb",
+   "mistakes": [
+    {
+     "wrong": "你必须没带护照。",
+     "right": "你必须带护照。"
+    },
+    {
+     "wrong": "你必须不迟到。",
+     "right": "你不能迟到。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "明天开会，你必须来。",
+     "en": "There is a meeting tomorrow, so you must come."
+    },
+    {
+     "s": "坐飞机必须提前到机场。",
+     "en": "You must get to the airport early to take a plane."
+    }
+   ]
+  },
+  {
+   "id": "yaoshi-jiu-supposition",
+   "level": "A2",
+   "area": "conjunction",
+   "name": "要是…就…: supposing that",
+   "can_do_en": "Can talk about a supposed situation in an informal way.",
+   "example": "要是你有时间，就来我家玩吧。",
+   "example_en": "If you have time, come over to my place.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "要是 + Condition，(Subject +) 就 + Result",
+   "mistakes": [
+    {
+     "wrong": "要是你有时间，但是来我家。",
+     "right": "要是你有时间，就来我家。"
+    },
+    {
+     "wrong": "你要是累，所以休息。",
+     "right": "你要是累了，就休息吧。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "要是我是你，我就不去。",
+     "en": "If I were you, I wouldn't go."
+    },
+    {
+     "s": "要是明天天气好，我们就去爬山。",
+     "en": "If the weather is good tomorrow, we will go hiking."
+    }
+   ]
+  },
+  {
+   "id": "yi-jiu-as-soon-as",
+   "level": "A2",
+   "area": "pattern",
+   "name": "一…就…: as soon as",
+   "can_do_en": "Can say that one action is followed right away by another.",
+   "example": "我一到家就给你打电话。",
+   "example_en": "I will call you as soon as I get home.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 一 + Verb1，就 + Verb2",
+   "mistakes": [
+    {
+     "wrong": "我一到家，给你打电话。",
+     "right": "我一到家，就给你打电话。"
+    },
+    {
+     "wrong": "一我到家就打电话。",
+     "right": "我一到家就打电话。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他一看书就想睡觉。",
+     "en": "He wants to sleep as soon as he reads."
+    },
+    {
+     "s": "孩子一听到音乐就笑了。",
+     "en": "The child laughed the moment he heard the music."
+    }
+   ]
+  },
+  {
+   "id": "shi-de-focus-past",
+   "level": "A2",
+   "area": "pattern",
+   "name": "是…的: focus on how, when or where",
+   "can_do_en": "Can ask and tell when, where or how a past event happened.",
+   "example": "你是什么时候来的？",
+   "example_en": "When did you come?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 是 + Time/Place/Way + Verb + 的",
+   "mistakes": [
+    {
+     "wrong": "我是昨天来了的。",
+     "right": "我是昨天来的。"
+    },
+    {
+     "wrong": "我是坐飞机来。",
+     "right": "我是坐飞机来的。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我是在北京学的汉语。",
+     "en": "I learned Chinese in Beijing."
+    },
+    {
+     "s": "这件衣服是我妈妈给我买的。",
+     "en": "My mother bought me this piece of clothing."
+    }
+   ]
+  },
+  {
+   "id": "bie-buyao-prohibition",
+   "level": "A2",
+   "area": "modal",
+   "name": "别 and 不要: do not",
+   "can_do_en": "Can tell someone not to do something or give a polite warning.",
+   "example": "别忘了带伞，外面下雨了。",
+   "example_en": "Don't forget your umbrella, it is raining outside.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "别/不要 + Verb (+ 了); 请别 + Verb",
+   "mistakes": [
+    {
+     "wrong": "别你说话。",
+     "right": "你别说话。"
+    },
+    {
+     "wrong": "不要吃了这么多。",
+     "right": "不要吃这么多。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "请别在这里抽烟。",
+     "en": "Please do not smoke here."
+    },
+    {
+     "s": "你别担心，我会帮你的。",
+     "en": "Don't worry, I will help you."
+    }
+   ]
+  },
+  {
+   "id": "youdian-vs-yidian",
+   "level": "A2",
+   "area": "adverb",
+   "name": "有点儿 and 一点儿: a bit",
+   "can_do_en": "Can say that something is a bit too much, or ask for a little more or less.",
+   "example": "这个菜有点儿咸。",
+   "example_en": "This dish is a bit salty.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "有点儿 + Adjective (negative feeling); Adjective + 一点儿",
+   "mistakes": [
+    {
+     "wrong": "这个有点儿很贵。",
+     "right": "这个有点儿贵。"
+    },
+    {
+     "wrong": "我想买有点儿便宜的。",
+     "right": "我想买便宜一点儿的。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "今天有点儿热，你多喝点儿水。",
+     "en": "It is a bit hot today, so drink more water."
+    },
+    {
+     "s": "请说慢一点儿。",
+     "en": "Please speak a little slower."
+    }
+   ]
+  },
+  {
+   "id": "de-clause-modifier",
+   "level": "A2",
+   "area": "particle",
+   "name": "的: a clause describing a noun",
+   "can_do_en": "Can describe a person or thing with a whole clause placed before it.",
+   "example": "我昨天买的衣服很漂亮。",
+   "example_en": "The clothes I bought yesterday are very pretty.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Clause + 的 + Noun",
+   "mistakes": [
+    {
+     "wrong": "我买衣服的很贵。",
+     "right": "我买的衣服很贵。"
+    },
+    {
+     "wrong": "这是我昨天看书。",
+     "right": "这是我昨天看的书。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他做的菜很好吃。",
+     "en": "The food he cooks is delicious."
+    },
+    {
+     "s": "那个正在唱歌的人是我同学。",
+     "en": "The person who is singing is my classmate."
+    }
+   ]
+  },
+  {
+   "id": "yuelaiyue-more-and-more",
+   "level": "A2",
+   "area": "pattern",
+   "name": "越来越: more and more",
+   "can_do_en": "Can say that something is gradually changing to a higher degree.",
+   "example": "天气越来越冷了。",
+   "example_en": "The weather is getting colder and colder.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 越来越 + Adjective/Verb (+ 了)",
+   "mistakes": [
+    {
+     "wrong": "天气越来越很冷。",
+     "right": "天气越来越冷了。"
+    },
+    {
+     "wrong": "我越来越喜欢了他。",
+     "right": "我越来越喜欢他了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他的汉语越来越好。",
+     "en": "His Chinese is getting better and better."
+    },
+    {
+     "s": "这里的人越来越多了。",
+     "en": "There are more and more people here."
+    }
+   ]
+  },
+  {
+   "id": "gen-yiyang-same-as",
+   "level": "A2",
+   "area": "comparison",
+   "name": "跟…一样: the same as",
+   "can_do_en": "Can say that two things are the same in some way.",
+   "example": "我的手机跟你的一样。",
+   "example_en": "My phone is the same as yours.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "A + 跟 + B + 一样 (+ Adjective); 不一样",
+   "mistakes": [
+    {
+     "wrong": "他跟我一样很高。",
+     "right": "他跟我一样高。"
+    },
+    {
+     "wrong": "我的书跟你的书是一样。",
+     "right": "我的书跟你的书一样。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这个跟那个一样大。",
+     "en": "This one is as big as that one."
+    },
+    {
+     "s": "我们的想法不一样。",
+     "en": "Our ideas are not the same."
+    }
+   ]
+  },
+  {
+   "id": "geng-even-more",
+   "level": "A2",
+   "area": "adverb",
+   "name": "更: even more",
+   "can_do_en": "Can say that one thing is even more than another already high one.",
+   "example": "今天比昨天更冷。",
+   "example_en": "Today is even colder than yesterday.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "A + 比 + B + 更 + Adjective; 更 + Adjective",
+   "mistakes": [
+    {
+     "wrong": "今天比昨天很更冷。",
+     "right": "今天比昨天更冷。"
+    },
+    {
+     "wrong": "他更比我高。",
+     "right": "他比我更高。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这个更好吃。",
+     "en": "This one tastes even better."
+    },
+    {
+     "s": "下个月会更忙。",
+     "en": "Next month will be even busier."
+    }
+   ]
+  },
+  {
+   "id": "you-you-both-and",
+   "level": "A2",
+   "area": "conjunction",
+   "name": "又…又…: both and",
+   "can_do_en": "Can describe two good or two bad qualities of one thing at the same time.",
+   "example": "这家饭店又好又便宜。",
+   "example_en": "This restaurant is both good and cheap.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 又 + Adjective1 + 又 + Adjective2",
+   "mistakes": [
+    {
+     "wrong": "这家饭店又好又很便宜。",
+     "right": "这家饭店又好又便宜。"
+    },
+    {
+     "wrong": "又他高又瘦。",
+     "right": "他又高又瘦。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "她又会唱歌又会跳舞。",
+     "en": "She can both sing and dance."
+    },
+    {
+     "s": "孩子又累又饿，想回家了。",
+     "en": "The child is both tired and hungry and wants to go home."
+    }
+   ]
+  },
+  {
+   "id": "duration-complement",
+   "level": "A2",
+   "area": "complement",
+   "name": "Verb + duration: how long",
+   "can_do_en": "Can say how long an action lasted or has been going on.",
+   "example": "我学了两年汉语。",
+   "example_en": "I studied Chinese for two years.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + Verb + 了 + Duration + (Object); Verb + Object + Verb + 了 + Duration",
+   "mistakes": [
+    {
+     "wrong": "我学汉语了两年。",
+     "right": "我学汉语学了两年。"
+    },
+    {
+     "wrong": "他每天跑步一个小时。",
+     "right": "他每天跑步跑一个小时。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我等了你半个小时。",
+     "en": "I waited for you for half an hour."
+    },
+    {
+     "s": "她看电视看了三个小时。",
+     "en": "She watched TV for three hours."
+    }
+   ]
+  },
+  {
+   "id": "haishi-alternative-question",
+   "level": "A2",
+   "area": "question",
+   "name": "还是: choosing between options",
+   "can_do_en": "Can ask which of two or more choices someone wants.",
+   "example": "你喝茶还是喝咖啡？",
+   "example_en": "Do you want tea or coffee?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "A 还是 B？",
+   "mistakes": [
+    {
+     "wrong": "你喝茶或者咖啡？",
+     "right": "你喝茶还是咖啡？"
+    },
+    {
+     "wrong": "你喝茶还是咖啡吗？",
+     "right": "你喝茶还是咖啡？"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我们坐地铁还是坐公共汽车？",
+     "en": "Shall we take the subway or the bus?"
+    },
+    {
+     "s": "你喜欢大的还是小的？",
+     "en": "Do you like the big one or the small one?"
+    }
+   ]
+  },
+  {
+   "id": "huozhe-or-statement",
+   "level": "A2",
+   "area": "conjunction",
+   "name": "或者: or in a statement",
+   "can_do_en": "Can offer or accept more than one possible option in a statement.",
+   "example": "周末我想看电影或者逛街。",
+   "example_en": "On the weekend I want to watch a movie or go shopping.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "A 或者 B (statements); 还是 is for questions",
+   "mistakes": [
+    {
+     "wrong": "周末你去公园还是去商店都可以。",
+     "right": "周末你去公园或者去商店都可以。"
+    },
+    {
+     "wrong": "你想喝茶或者咖啡？",
+     "right": "你想喝茶还是咖啡？"
+    }
+   ],
+   "examples": [
+    {
+     "s": "你可以打电话或者发信息。",
+     "en": "You can call or send a message."
+    },
+    {
+     "s": "明天或者后天我都有空。",
+     "en": "I am free tomorrow or the day after."
+    }
+   ]
+  },
+  {
+   "id": "shei-dou-any-all",
+   "level": "A2",
+   "area": "pronoun",
+   "name": "谁/什么/哪儿 + 都: anyone, anything",
+   "can_do_en": "Can say that nobody or everybody does something, or that nothing is wanted.",
+   "example": "这件事谁都知道。",
+   "example_en": "Everyone knows about this matter.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Question word + 都 + Verb; 什么都不 + Verb",
+   "mistakes": [
+    {
+     "wrong": "谁知道都这件事。",
+     "right": "这件事谁都知道。"
+    },
+    {
+     "wrong": "我什么不想吃。",
+     "right": "我什么都不想吃。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我哪儿都不想去。",
+     "en": "I don't want to go anywhere."
+    },
+    {
+     "s": "这个问题他什么都会。",
+     "en": "He can handle anything about this issue."
+    }
+   ]
+  },
+  {
+   "id": "ba-result-complement",
+   "level": "B1",
+   "area": "ba-bei",
+   "name": "把 construction with a result complement",
+   "can_do_en": "Can say what I finished doing to a specific thing using 把 and a result complement.",
+   "example": "我已经把作业写完了。",
+   "example_en": "I have already finished writing the homework.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 把 + Object + Verb + Result complement + 了",
+   "mistakes": [
+    {
+     "wrong": "我把作业写。",
+     "right": "我把作业写完了。"
+    },
+    {
+     "wrong": "我把窗户打开没有。",
+     "right": "我没把窗户打开。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "请你把桌子擦干净。",
+     "en": "Please wipe the table clean."
+    },
+    {
+     "s": "他把那杯水喝光了。",
+     "en": "He drank up that glass of water."
+    }
+   ]
+  },
+  {
+   "id": "ba-place-destination",
+   "level": "B1",
+   "area": "ba-bei",
+   "name": "把 with 在/到 and a destination",
+   "can_do_en": "Can describe where I put or take something by using 把 followed by 在 or 到 and a place.",
+   "example": "我把钥匙放在书包里了。",
+   "example_en": "I put the keys in my bag.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 把 + Object + Verb + 在/到 + Place",
+   "mistakes": [
+    {
+     "wrong": "我把钥匙放书包里了。",
+     "right": "我把钥匙放在书包里了。"
+    },
+    {
+     "wrong": "他把行李搬楼上去。",
+     "right": "他把行李搬到楼上去了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "请把车停在门口。",
+     "en": "Please park the car at the entrance."
+    },
+    {
+     "s": "妈妈把孩子送到了学校。",
+     "en": "Mom took the child to school."
+    }
+   ]
+  },
+  {
+   "id": "ba-give-transfer",
+   "level": "B1",
+   "area": "ba-bei",
+   "name": "把 with 给 for giving and handing over",
+   "can_do_en": "Can talk about handing, sending or returning something to someone with 把 and 给.",
+   "example": "他把新买的书送给了朋友。",
+   "example_en": "He gave the book he had just bought to a friend.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 把 + Object + Verb + 给 + Person",
+   "mistakes": [
+    {
+     "wrong": "他把礼物送了我。",
+     "right": "他把礼物送给了我。"
+    },
+    {
+     "wrong": "请把这张票给还他。",
+     "right": "请把这张票还给他。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "老师把试卷发给了大家。",
+     "en": "The teacher handed the test papers out to everyone."
+    },
+    {
+     "s": "我想把这件事告诉你。",
+     "en": "I would like to tell you about this matter."
+    }
+   ]
+  },
+  {
+   "id": "ba-negation-position",
+   "level": "B1",
+   "area": "negation",
+   "name": "Negating a 把 sentence",
+   "can_do_en": "Can say that I did not do something to an object by placing the negative before 把.",
+   "example": "我没把门关好，真对不起。",
+   "example_en": "I did not close the door properly, I am really sorry.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 没/不/别 + 把 + Object + Verb + Complement",
+   "mistakes": [
+    {
+     "wrong": "我把门没关好。",
+     "right": "我没把门关好。"
+    },
+    {
+     "wrong": "你把手机别忘在家里。",
+     "right": "你别把手机忘在家里。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他没把话说清楚。",
+     "en": "He did not make himself clear."
+    },
+    {
+     "s": "别把杯子放在边上。",
+     "en": "Do not put the cup on the edge."
+    }
+   ]
+  },
+  {
+   "id": "bei-passive-agent",
+   "level": "B1",
+   "area": "ba-bei",
+   "name": "被 passive with an agent",
+   "can_do_en": "Can say what happened to something and who did it using 被 and the doer.",
+   "example": "杯子被弟弟打碎了。",
+   "example_en": "The cup was broken by my younger brother.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Receiver + 被 + Agent + Verb + Complement/了",
+   "mistakes": [
+    {
+     "wrong": "杯子被打碎弟弟了。",
+     "right": "杯子被弟弟打碎了。"
+    },
+    {
+     "wrong": "杯子弟弟被打碎了。",
+     "right": "杯子被弟弟打碎了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我的作业被老师批评了。",
+     "en": "My homework was criticized by the teacher."
+    },
+    {
+     "s": "那棵树被大风吹倒了。",
+     "en": "That tree was blown down by the strong wind."
+    }
+   ]
+  },
+  {
+   "id": "bei-passive-no-agent",
+   "level": "B1",
+   "area": "ba-bei",
+   "name": "被 passive without naming the doer",
+   "can_do_en": "Can report an unlucky event when I do not know or care who caused it.",
+   "example": "我的钱包被偷了。",
+   "example_en": "My wallet was stolen.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Receiver + 被 + Verb + Complement + 了",
+   "mistakes": [
+    {
+     "wrong": "我的钱包被偷。",
+     "right": "我的钱包被偷了。"
+    },
+    {
+     "wrong": "我的钱包偷被了。",
+     "right": "我的钱包被偷了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这些花被踩坏了。",
+     "en": "These flowers were trampled."
+    },
+    {
+     "s": "电脑被修好了吗？",
+     "en": "Has the computer been fixed?"
+    }
+   ]
+  },
+  {
+   "id": "bei-negation",
+   "level": "B1",
+   "area": "negation",
+   "name": "Negating a 被 sentence",
+   "can_do_en": "Can say that something has not been affected by placing the negative before 被.",
+   "example": "这件事还没被大家发现。",
+   "example_en": "Nobody has noticed this matter yet.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Receiver + 没(有)/不 + 被 + (Agent) + Verb",
+   "mistakes": [
+    {
+     "wrong": "这件事被没发现。",
+     "right": "这件事没被发现。"
+    },
+    {
+     "wrong": "他被老师没批评过。",
+     "right": "他没被老师批评过。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我的计划没被接受。",
+     "en": "My plan was not accepted."
+    },
+    {
+     "s": "这个房间不会被打扫。",
+     "en": "This room will not be cleaned."
+    }
+   ]
+  },
+  {
+   "id": "rang-jiao-passive",
+   "level": "B1",
+   "area": "ba-bei",
+   "name": "让/叫 as a spoken passive marker",
+   "can_do_en": "Can use 让 or 叫 in everyday speech to say that something was done to me by someone.",
+   "example": "我的自行车让人骑走了。",
+   "example_en": "Someone rode my bicycle away.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Receiver + 让/叫 + Agent + Verb + Complement",
+   "mistakes": [
+    {
+     "wrong": "我的自行车让骑走了。",
+     "right": "我的自行车让人骑走了。"
+    },
+    {
+     "wrong": "雨伞叫他拿走。",
+     "right": "雨伞叫他拿走了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "衣服叫雨淋湿了。",
+     "en": "The clothes got soaked by the rain."
+    },
+    {
+     "s": "我的蛋糕让弟弟吃光了。",
+     "en": "My cake was eaten up by my younger brother."
+    }
+   ]
+  },
+  {
+   "id": "directional-chu-lai",
+   "level": "B1",
+   "area": "complement",
+   "name": "Compound directional 出来/出去",
+   "can_do_en": "Can describe taking or sending something out with 出来 and 出去 after a verb.",
+   "example": "他从包里拿出一本书来。",
+   "example_en": "He took a book out of his bag.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb + 出 + Object + 来/去 / Verb + 出来/出去",
+   "mistakes": [
+    {
+     "wrong": "他从包里拿来出一本书。",
+     "right": "他从包里拿出一本书来。"
+    },
+    {
+     "wrong": "他跑出来房间去了。",
+     "right": "他跑出房间去了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "请你把名字写出来。",
+     "en": "Please write your name out."
+    },
+    {
+     "s": "孩子们都跑出去玩了。",
+     "en": "The children have all run out to play."
+    }
+   ]
+  },
+  {
+   "id": "directional-shang-qu",
+   "level": "B1",
+   "area": "complement",
+   "name": "Compound directional 上去/下来 with a place",
+   "can_do_en": "Can describe movement up or down towards or away from a place using compound directions.",
+   "example": "孩子们爬上山去了。",
+   "example_en": "The children climbed up the mountain.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb + 上/下 + Place + 来/去",
+   "mistakes": [
+    {
+     "wrong": "孩子们爬山上去了。",
+     "right": "孩子们爬上山去了。"
+    },
+    {
+     "wrong": "他走下来楼去了。",
+     "right": "他走下楼去了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我们走上楼来吧。",
+     "en": "Let us walk upstairs."
+    },
+    {
+     "s": "小猫跳下桌子来了。",
+     "en": "The kitten jumped down from the table."
+    }
+   ]
+  },
+  {
+   "id": "qilai-start",
+   "level": "B1",
+   "area": "complement",
+   "name": "起来 for the start of an action",
+   "can_do_en": "Can say that an action or state has just begun by adding 起来 after the verb.",
+   "example": "听了这个笑话，大家都笑起来了。",
+   "example_en": "After hearing the joke, everyone started to laugh.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb/Adjective + 起来",
+   "mistakes": [
+    {
+     "wrong": "大家都起来笑了。",
+     "right": "大家都笑起来了。"
+    },
+    {
+     "wrong": "天气冷了起来。",
+     "right": "天气冷起来了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "天一黑，路灯就亮起来了。",
+     "en": "As soon as it got dark, the street lights came on."
+    },
+    {
+     "s": "听到音乐，她唱起歌来。",
+     "en": "Hearing the music, she began to sing."
+    }
+   ]
+  },
+  {
+   "id": "kanqilai-judgment",
+   "level": "B1",
+   "area": "pattern",
+   "name": "看起来 and 听起来 for impressions",
+   "can_do_en": "Can give my impression of how something looks, sounds or seems with 起来.",
+   "example": "这道菜看起来很好吃。",
+   "example_en": "This dish looks delicious.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "看/听/吃/闻 + 起来 + Adjective",
+   "mistakes": [
+    {
+     "wrong": "这道菜看起很好吃。",
+     "right": "这道菜看起来很好吃。"
+    },
+    {
+     "wrong": "这首歌起来听很好。",
+     "right": "这首歌听起来很好。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他看起来有点儿累。",
+     "en": "He looks a little tired."
+    },
+    {
+     "s": "这个办法听起来不错。",
+     "en": "This method sounds good."
+    }
+   ]
+  },
+  {
+   "id": "potential-de-bu",
+   "level": "B1",
+   "area": "complement",
+   "name": "Potential complements with 得 and 不",
+   "can_do_en": "Can say whether something can or cannot be achieved by inserting 得 or 不 into a complement.",
+   "example": "这么多菜，我一个人吃不完。",
+   "example_en": "With so many dishes, I cannot finish them by myself.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb + 得/不 + Result/Direction",
+   "mistakes": [
+    {
+     "wrong": "这么多菜，我一个人不吃完。",
+     "right": "这么多菜，我一个人吃不完。"
+    },
+    {
+     "wrong": "黑板上的字我看不清楚得。",
+     "right": "黑板上的字我看不清楚。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "你听得懂他说的话吗？",
+     "en": "Can you understand what he says?"
+    },
+    {
+     "s": "门太小，大桌子搬不进去。",
+     "en": "The door is too small, so the big table cannot be moved in."
+    }
+   ]
+  },
+  {
+   "id": "potential-de-liao",
+   "level": "B1",
+   "area": "complement",
+   "name": "Potential 得了/不了",
+   "can_do_en": "Can say that I am able or unable to manage something using 得了 or 不了.",
+   "example": "这个箱子太重，我一个人拿不了。",
+   "example_en": "This box is too heavy, I cannot carry it alone.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb + 得了 / 不了",
+   "mistakes": [
+    {
+     "wrong": "这个箱子太重，我一个人拿不能。",
+     "right": "这个箱子太重，我一个人拿不了。"
+    },
+    {
+     "wrong": "明天我去得不了。",
+     "right": "明天我去不了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这点儿事，我一个人做得了。",
+     "en": "I can handle this little matter by myself."
+    },
+    {
+     "s": "他累得连路都走不了了。",
+     "en": "He was so tired that he could not walk any more."
+    }
+   ]
+  },
+  {
+   "id": "lian-dou-emphasis",
+   "level": "B1",
+   "area": "pattern",
+   "name": "连…都/也 for emphasis",
+   "can_do_en": "Can stress a surprising extreme example by using 连 together with 都 or 也.",
+   "example": "他连自己的生日都忘了。",
+   "example_en": "He even forgot his own birthday.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "连 + Noun/Phrase + 都/也 + Verb",
+   "mistakes": [
+    {
+     "wrong": "他连自己的生日忘了。",
+     "right": "他连自己的生日都忘了。"
+    },
+    {
+     "wrong": "连这个字我也不认识都。",
+     "right": "连这个字我都不认识。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这道题连老师都做不出来。",
+     "en": "Even the teacher cannot work out this problem."
+    },
+    {
+     "s": "她连一句话也没说就走了。",
+     "en": "She left without saying a single word."
+    }
+   ]
+  },
+  {
+   "id": "chule-yiwai-exclusion",
+   "level": "B1",
+   "area": "conjunction",
+   "name": "除了…以外, 都 for exceptions",
+   "can_do_en": "Can name the one exception to a group by using 除了 and 都.",
+   "example": "除了小王以外，大家都来了。",
+   "example_en": "Everyone came except Xiao Wang.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "除了 + X + (以外)，+ 都 + Verb",
+   "mistakes": [
+    {
+     "wrong": "除了小王以外，大家来了。",
+     "right": "除了小王以外，大家都来了。"
+    },
+    {
+     "wrong": "除了周日以外，我天天不休息。",
+     "right": "除了周日以外，我天天都休息。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "除了鱼以外，他什么肉都不吃。",
+     "en": "He eats no meat at all except fish."
+    },
+    {
+     "s": "除了我，别人都同意。",
+     "en": "Everyone but me agrees."
+    }
+   ]
+  },
+  {
+   "id": "chule-yiwai-addition",
+   "level": "B1",
+   "area": "conjunction",
+   "name": "除了…以外, 还/也 for adding more",
+   "can_do_en": "Can add extra information beyond what has been named by using 除了 with 还 or 也.",
+   "example": "除了英语以外，他还会说法语。",
+   "example_en": "Besides English, he can also speak French.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "除了 + X + (以外)，+ 还/也 + Verb",
+   "mistakes": [
+    {
+     "wrong": "除了英语以外，他会说法语。",
+     "right": "除了英语以外，他还会说法语。"
+    },
+    {
+     "wrong": "除了英语以外，他还说会法语。",
+     "right": "除了英语以外，他还会说法语。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "除了看书，我还喜欢游泳。",
+     "en": "Besides reading, I also like swimming."
+    },
+    {
+     "s": "除了北京以外，我们还去了上海。",
+     "en": "Besides Beijing, we also went to Shanghai."
+    }
+   ]
+  },
+  {
+   "id": "budan-erqie",
+   "level": "B1",
+   "area": "conjunction",
+   "name": "不但…而且 for building up",
+   "can_do_en": "Can combine two qualities or facts, with the second adding more, using 不但 and 而且.",
+   "example": "她不但会唱歌，而且会跳舞。",
+   "example_en": "She can not only sing but also dance.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "不但 + A，而且 + (还/也) + B",
+   "mistakes": [
+    {
+     "wrong": "她不但会唱歌，但是会跳舞。",
+     "right": "她不但会唱歌，而且会跳舞。"
+    },
+    {
+     "wrong": "她不但会唱歌，而且不会跳舞。",
+     "right": "她不但会唱歌，而且还会跳舞。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这里不但风景美，而且空气好。",
+     "en": "The scenery here is beautiful, and the air is good too."
+    },
+    {
+     "s": "他不但学习好，而且很爱帮助别人。",
+     "en": "He not only studies well but also loves helping others."
+    }
+   ]
+  },
+  {
+   "id": "zhiyou-cai",
+   "level": "B1",
+   "area": "conjunction",
+   "name": "只有…才 for the only condition",
+   "can_do_en": "Can say that something happens only when one particular condition is met.",
+   "example": "只有多练习，才能说得流利。",
+   "example_en": "Only by practicing a lot can you speak fluently.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "只有 + Condition，才 + Result",
+   "mistakes": [
+    {
+     "wrong": "只有多练习，就能说得流利。",
+     "right": "只有多练习，才能说得流利。"
+    },
+    {
+     "wrong": "多练习，只有才能说得流利。",
+     "right": "只有多练习，才能说得流利。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "只有早点出发，才赶得上火车。",
+     "en": "Only if we leave early can we catch the train."
+    },
+    {
+     "s": "只有你亲自去，他才会相信。",
+     "en": "He will only believe it if you go in person."
+    }
+   ]
+  },
+  {
+   "id": "zhiyao-jiu",
+   "level": "B1",
+   "area": "conjunction",
+   "name": "只要…就 for a sufficient condition",
+   "can_do_en": "Can say that one easy condition is enough for a result by using 只要 and 就.",
+   "example": "只要你努力，就一定能成功。",
+   "example_en": "As long as you work hard, you will surely succeed.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "只要 + Condition，就 + Result",
+   "mistakes": [
+    {
+     "wrong": "只要你努力，才一定能成功。",
+     "right": "只要你努力，就一定能成功。"
+    },
+    {
+     "wrong": "只要你努力，一定成功就。",
+     "right": "只要你努力，就一定能成功。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "只要有时间，我就去看你。",
+     "en": "As long as I have time, I will come to see you."
+    },
+    {
+     "s": "只要多喝水，病就会好得快。",
+     "en": "As long as you drink more water, you will get better faster."
+    }
+   ]
+  },
+  {
+   "id": "wulun-dou",
+   "level": "B1",
+   "area": "conjunction",
+   "name": "无论…都 for no matter what",
+   "can_do_en": "Can say that a result stays the same whatever the situation is, using 无论 and 都.",
+   "example": "无论天气怎么样，我们都要去。",
+   "example_en": "No matter what the weather is like, we will go.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "无论 + Question word/A还是B，都 + Result",
+   "mistakes": [
+    {
+     "wrong": "无论天气怎么样，我们要去。",
+     "right": "无论天气怎么样，我们都要去。"
+    },
+    {
+     "wrong": "无论谁去，都我不管。",
+     "right": "无论谁去，我都不管。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "无论多忙，他每天都锻炼。",
+     "en": "However busy he is, he exercises every day."
+    },
+    {
+     "s": "无论你去不去，我都会去。",
+     "en": "Whether or not you go, I will go."
+    }
+   ]
+  },
+  {
+   "id": "ji-you-both",
+   "level": "B1",
+   "area": "conjunction",
+   "name": "既…又/也 for two qualities",
+   "can_do_en": "Can describe two qualities of the same thing at once using 既 and 又.",
+   "example": "这家餐厅的菜既好吃又便宜。",
+   "example_en": "The food in this restaurant is both tasty and cheap.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "既 + Adjective/Verb，又/也 + Adjective/Verb",
+   "mistakes": [
+    {
+     "wrong": "这家餐厅的菜既好吃和便宜。",
+     "right": "这家餐厅的菜既好吃又便宜。"
+    },
+    {
+     "wrong": "他既聪明，又不努力。",
+     "right": "他既聪明又努力。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "她既是我的老师，又是我的朋友。",
+     "en": "She is both my teacher and my friend."
+    },
+    {
+     "s": "这个房间既大又干净。",
+     "en": "This room is both big and clean."
+    }
+   ]
+  },
+  {
+   "id": "yue-yue-progressive",
+   "level": "B1",
+   "area": "pattern",
+   "name": "越…越 for increasing degree",
+   "can_do_en": "Can say that one thing grows as another does by using 越 twice.",
+   "example": "雨越下越大，我们只好回家了。",
+   "example_en": "The rain got heavier and heavier, so we had to go home.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 越 + Verb + 越 + Adjective/Verb",
+   "mistakes": [
+    {
+     "wrong": "雨越下大。",
+     "right": "雨越下越大。"
+    },
+    {
+     "wrong": "你越说，我越很生气。",
+     "right": "你越说，我越生气。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这个故事越听越有意思。",
+     "en": "The more I hear this story, the more interesting it gets."
+    },
+    {
+     "s": "他越着急，越说不清楚。",
+     "en": "The more anxious he gets, the less clearly he talks."
+    }
+   ]
+  },
+  {
+   "id": "yifangmian-lingyifangmian",
+   "level": "B1",
+   "area": "conjunction",
+   "name": "一方面…另一方面 for balancing two sides",
+   "can_do_en": "Can present two aspects of a situation using 一方面 and 另一方面.",
+   "example": "一方面要工作，另一方面还要照顾孩子，她很辛苦。",
+   "example_en": "On the one hand she has to work, on the other she must care for the child, so she has a hard time.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "一方面 + A，另一方面 + B",
+   "mistakes": [
+    {
+     "wrong": "一方面要工作，另外方面要照顾孩子。",
+     "right": "一方面要工作，另一方面要照顾孩子。"
+    },
+    {
+     "wrong": "一方面要工作，一方面就要照顾孩子。",
+     "right": "一方面要工作，另一方面要照顾孩子。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "一方面我想去，另一方面又怕太累。",
+     "en": "On the one hand I want to go, on the other I fear getting too tired."
+    },
+    {
+     "s": "一方面价格高，另一方面质量也不好。",
+     "en": "On the one hand the price is high, and on the other the quality is poor too."
+    }
+   ]
+  },
+  {
+   "id": "duilaishuo-viewpoint",
+   "level": "B1",
+   "area": "coverb",
+   "name": "对…来说 for a point of view",
+   "can_do_en": "Can give my view from a certain person's position using 对…来说.",
+   "example": "对我来说，这个问题很难。",
+   "example_en": "For me, this question is difficult.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "对 + Person + 来说，+ Statement",
+   "mistakes": [
+    {
+     "wrong": "对我说来，这个问题很难。",
+     "right": "对我来说，这个问题很难。"
+    },
+    {
+     "wrong": "我来说对，这个问题很难。",
+     "right": "对我来说，这个问题很难。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "对学生来说，时间最宝贵。",
+     "en": "For students, time is the most precious thing."
+    },
+    {
+     "s": "对老年人来说，健康最重要。",
+     "en": "For the elderly, health is the most important thing."
+    }
+   ]
+  },
+  {
+   "id": "guanyu-duiyu",
+   "level": "B1",
+   "area": "coverb",
+   "name": "关于 and 对于 for topics and targets",
+   "can_do_en": "Can introduce a topic with 关于 or an attitude toward something with 对于.",
+   "example": "关于旅行的计划，我们明天再谈。",
+   "example_en": "As for the travel plan, let us talk about it tomorrow.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "关于 + Topic，… / 对于 + Target，…",
+   "mistakes": [
+    {
+     "wrong": "关于这个问题我很感兴趣。",
+     "right": "我对这个问题很感兴趣。"
+    },
+    {
+     "wrong": "我们明天再谈关于旅行计划。",
+     "right": "关于旅行的计划，我们明天再谈。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "对于这件事，我没有意见。",
+     "en": "As for this matter, I have no opinion."
+    },
+    {
+     "s": "这是一本关于历史的书。",
+     "en": "This is a book about history."
+    }
+   ]
+  },
+  {
+   "id": "zhiyu-topic-shift",
+   "level": "B1",
+   "area": "pattern",
+   "name": "至于 for moving to another topic",
+   "can_do_en": "Can move on to a related second topic by using 至于.",
+   "example": "我可以参加，至于小李怎么想，我不知道。",
+   "example_en": "I can take part, as for what Xiao Li thinks, I do not know.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "…，至于 + New topic，+ Comment",
+   "mistakes": [
+    {
+     "wrong": "我同意你的看法，至于我不知道小李怎么想。",
+     "right": "我同意你的看法，至于小李怎么想，我不知道。"
+    },
+    {
+     "wrong": "至于是我，我明天有时间。",
+     "right": "至于我，明天有时间。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "价格没问题，至于时间，我们再商量。",
+     "en": "The price is no problem, as for the time, let us discuss it later."
+    },
+    {
+     "s": "我会准备饭菜，至于饮料，你来买吧。",
+     "en": "I will prepare the food, as for drinks, you buy them."
+    }
+   ]
+  },
+  {
+   "id": "shi-rang-causative",
+   "level": "B1",
+   "area": "modal",
+   "name": "使/让 for making something happen",
+   "can_do_en": "Can say that an event or news causes a feeling in people using 使 or 让.",
+   "example": "这个好消息让大家都很高兴。",
+   "example_en": "This good news made everybody very happy.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Cause + 使/让 + Person + Verb/Adjective",
+   "mistakes": [
+    {
+     "wrong": "这个消息让高兴大家。",
+     "right": "这个消息让大家高兴。"
+    },
+    {
+     "wrong": "这件事使很感动我。",
+     "right": "这件事使我很感动。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这次旅行使我学到了很多。",
+     "en": "This trip let me learn a lot."
+    },
+    {
+     "s": "他的话让我想起了小时候。",
+     "en": "His words reminded me of my childhood."
+    }
+   ]
+  },
+  {
+   "id": "de-adverbial-marker",
+   "level": "B1",
+   "area": "particle",
+   "name": "地 linking an adverbial to a verb",
+   "can_do_en": "Can describe how an action is done by adding 地 after a describing word.",
+   "example": "她高兴地跳了起来。",
+   "example_en": "She jumped up happily.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Adjective/Adverb + 地 + Verb",
+   "mistakes": [
+    {
+     "wrong": "她高兴的跳了起来。",
+     "right": "她高兴地跳了起来。"
+    },
+    {
+     "wrong": "他慢慢的走进教室。",
+     "right": "他慢慢地走进教室。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "孩子认真地写着作业。",
+     "en": "The child is writing homework carefully."
+    },
+    {
+     "s": "请你们安静地坐下。",
+     "en": "Please sit down quietly."
+    }
+   ]
+  },
+  {
+   "id": "de-long-modifier",
+   "level": "B1",
+   "area": "particle",
+   "name": "的 with a long modifier before a noun",
+   "can_do_en": "Can point out a particular thing by putting a full description with 的 before it.",
+   "example": "我昨天在书店买的那本书很有意思。",
+   "example_en": "The book I bought at the bookstore yesterday is very interesting.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + Verb phrase + 的 + Noun",
+   "mistakes": [
+    {
+     "wrong": "我买昨天在书店的那本书很有意思。",
+     "right": "我昨天在书店买的那本书很有意思。"
+    },
+    {
+     "wrong": "昨天买我的书很有意思。",
+     "right": "我昨天买的书很有意思。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "坐在窗边的那位先生是我的老师。",
+     "en": "The gentleman sitting by the window is my teacher."
+    },
+    {
+     "s": "这是妈妈为我准备的生日礼物。",
+     "en": "This is the birthday present Mom prepared for me."
+    }
+   ]
+  },
+  {
+   "id": "reduplication-adjective",
+   "level": "B1",
+   "area": "adj",
+   "name": "Reduplicated adjectives like 干干净净",
+   "can_do_en": "Can make a description more vivid by doubling an adjective.",
+   "example": "房间收拾得干干净净。",
+   "example_en": "The room was tidied up spotless.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "AA / AABB adjective + (的/地/得)",
+   "mistakes": [
+    {
+     "wrong": "房间收拾得干干净。",
+     "right": "房间收拾得干干净净。"
+    },
+    {
+     "wrong": "她高兴高兴地笑了。",
+     "right": "她高高兴兴地笑了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "她的眼睛大大的。",
+     "en": "Her eyes are nice and big."
+    },
+    {
+     "s": "孩子们快快乐乐地唱着歌。",
+     "en": "The children are singing happily."
+    }
+   ]
+  },
+  {
+   "id": "reduplication-verb",
+   "level": "B1",
+   "area": "aspect",
+   "name": "Verb reduplication for a short try",
+   "can_do_en": "Can soften a request or suggest a short try by repeating a verb.",
+   "example": "你先尝尝这个菜，看合不合口味。",
+   "example_en": "Taste this dish first and see whether you like it.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V + V / V + 了 + V / V + 一 + V",
+   "mistakes": [
+    {
+     "wrong": "我昨天看看了那本书。",
+     "right": "我昨天看了看那本书。"
+    },
+    {
+     "wrong": "你先想想一想。",
+     "right": "你先想一想。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我们坐下来聊聊吧。",
+     "en": "Let us sit down and chat a bit."
+    },
+    {
+     "s": "请你等一等，我马上来。",
+     "en": "Please wait a moment, I will be right there."
+    }
+   ]
+  },
+  {
+   "id": "nandao-rhetorical",
+   "level": "B1",
+   "area": "question",
+   "name": "难道 in rhetorical questions",
+   "can_do_en": "Can ask a challenging question that shows surprise or disbelief with 难道.",
+   "example": "难道你不知道今天放假吗？",
+   "example_en": "Don't you really know that today is a holiday?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "难道 + Statement + 吗？",
+   "mistakes": [
+    {
+     "wrong": "难道他没告诉你。",
+     "right": "难道他没告诉你吗？"
+    },
+    {
+     "wrong": "难道你不知道今天放假呢。",
+     "right": "难道你不知道今天放假吗？"
+    }
+   ],
+   "examples": [
+    {
+     "s": "难道你想一个人去吗？",
+     "en": "Surely you do not want to go alone?"
+    },
+    {
+     "s": "这么简单的事，难道你不会吗？",
+     "en": "Such a simple matter, can it be that you cannot do it?"
+    }
+   ]
+  },
+  {
+   "id": "shibushi-question",
+   "level": "B1",
+   "area": "question",
+   "name": "是不是 for checking an assumption",
+   "can_do_en": "Can check whether my guess is right by putting 是不是 before the verb or at the end.",
+   "example": "你是不是不舒服？",
+   "example_en": "Are you perhaps feeling unwell?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 是不是 + Predicate？ / Statement，是不是？",
+   "mistakes": [
+    {
+     "wrong": "你是不是不舒服吗？",
+     "right": "你是不是不舒服？"
+    },
+    {
+     "wrong": "你不舒服是不是吗？",
+     "right": "你不舒服，是不是？"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他是不是已经走了？",
+     "en": "Has he perhaps already left?"
+    },
+    {
+     "s": "今天很冷，是不是？",
+     "en": "It is very cold today, isn't it?"
+    }
+   ]
+  },
+  {
+   "id": "zenme-vs-weishenme",
+   "level": "B1",
+   "area": "question",
+   "name": "怎么 for manner and surprise, 为什么 for reason",
+   "can_do_en": "Can tell asking how to do something from asking why with 怎么 and 为什么.",
+   "example": "这个字怎么写？",
+   "example_en": "How do you write this character?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "怎么 + Verb (how) / 怎么 + Surprise / 为什么 + Verb (why)",
+   "mistakes": [
+    {
+     "wrong": "这个字为什么写？",
+     "right": "这个字怎么写？"
+    },
+    {
+     "wrong": "你怎么现在为什么才来？",
+     "right": "你怎么现在才来？"
+    }
+   ],
+   "examples": [
+    {
+     "s": "你为什么不喝咖啡？",
+     "en": "Why do you not drink coffee?"
+    },
+    {
+     "s": "你怎么哭了？",
+     "en": "How come you are crying?"
+    }
+   ]
+  },
+  {
+   "id": "bi-degree-difference",
+   "level": "B1",
+   "area": "comparison",
+   "name": "比 with 得多 and 一点儿 for the size of a gap",
+   "can_do_en": "Can say how big a difference is between two things using 比 and a degree word.",
+   "example": "这个房间比那个大得多。",
+   "example_en": "This room is much bigger than that one.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "A + 比 + B + Adjective + 一点儿/得多/Number",
+   "mistakes": [
+    {
+     "wrong": "这个房间比那个很大。",
+     "right": "这个房间比那个大得多。"
+    },
+    {
+     "wrong": "他比我高三厘米得多。",
+     "right": "他比我高三厘米。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "今天比昨天冷一点儿。",
+     "en": "Today is a little colder than yesterday."
+    },
+    {
+     "s": "这本书比那本厚多了。",
+     "en": "This book is much thicker than that one."
+    }
+   ]
+  },
+  {
+   "id": "buru-meiyou-comparison",
+   "level": "B1",
+   "area": "comparison",
+   "name": "不如 and 没有 for saying something is less",
+   "can_do_en": "Can say that one thing is not as good as another with 不如 or 没有.",
+   "example": "骑车不如坐地铁方便。",
+   "example_en": "Cycling is not as convenient as taking the subway.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "A + 不如 + B (+ Adjective) / A + 没有 + B + Adjective",
+   "mistakes": [
+    {
+     "wrong": "骑车不如坐地铁很方便。",
+     "right": "骑车不如坐地铁方便。"
+    },
+    {
+     "wrong": "弟弟没有哥哥比高。",
+     "right": "弟弟没有哥哥高。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "今年夏天没有去年热。",
+     "en": "This summer is not as hot as last year."
+    },
+    {
+     "s": "说得好不如做得好。",
+     "en": "Doing well is better than speaking well."
+    }
+   ]
+  },
+  {
+   "id": "beishu-multiples",
+   "level": "B1",
+   "area": "number",
+   "name": "Multiples with 倍",
+   "can_do_en": "Can compare amounts by saying one is a number of times the other.",
+   "example": "今年的学生人数是去年的两倍。",
+   "example_en": "This year the number of students is twice last year's.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "A + 是 + B + 的 + Number + 倍",
+   "mistakes": [
+    {
+     "wrong": "今年的学生人数比去年两倍。",
+     "right": "今年的学生人数是去年的两倍。"
+    },
+    {
+     "wrong": "这条路是那条路的长三倍。",
+     "right": "这条路是那条路的三倍长。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他的工资是我的三倍。",
+     "en": "His salary is three times mine."
+    },
+    {
+     "s": "这个城市的人口增加了一倍。",
+     "en": "This city's population has doubled."
+    }
+   ]
+  },
+  {
+   "id": "fenshu-fractions",
+   "level": "B1",
+   "area": "number",
+   "name": "Fractions with 分之",
+   "can_do_en": "Can state a part of a whole using fractions with 分之.",
+   "example": "班里有三分之二的学生是女生。",
+   "example_en": "Two thirds of the students in the class are girls.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Denominator + 分之 + Numerator",
+   "mistakes": [
+    {
+     "wrong": "班里有三分二的学生是女生。",
+     "right": "班里有三分之二的学生是女生。"
+    },
+    {
+     "wrong": "班里有二分之三的学生是女生。",
+     "right": "班里有三分之二的学生是女生。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我的工资四分之一用来交房租。",
+     "en": "A quarter of my salary goes to rent."
+    },
+    {
+     "s": "这次考试有五分之四的人通过了。",
+     "en": "Four fifths of the people passed this exam."
+    }
+   ]
+  },
+  {
+   "id": "chadianr-nearly",
+   "level": "B1",
+   "area": "adverb",
+   "name": "差点儿 for a near miss",
+   "can_do_en": "Can say that something nearly happened by using 差点儿.",
+   "example": "我差点儿迟到了，幸亏跑得快。",
+   "example_en": "I almost was late, luckily I ran fast.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 差点儿 + Verb + 了",
+   "mistakes": [
+    {
+     "wrong": "我差点儿到迟了。",
+     "right": "我差点儿迟到了。"
+    },
+    {
+     "wrong": "差点儿我了迟到。",
+     "right": "我差点儿迟到了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他差点儿摔倒了。",
+     "en": "He almost fell over."
+    },
+    {
+     "s": "我差点儿把手机忘在出租车上。",
+     "en": "I almost left my phone in the taxi."
+    }
+   ]
+  },
+  {
+   "id": "lai-qu-purpose",
+   "level": "B1",
+   "area": "coverb",
+   "name": "来/去 followed by a purpose",
+   "can_do_en": "Can say that I go or come somewhere in order to do something.",
+   "example": "我去图书馆借书。",
+   "example_en": "I am going to the library to borrow books.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 来/去 + Place + Verb + Object",
+   "mistakes": [
+    {
+     "wrong": "我去借书图书馆。",
+     "right": "我去图书馆借书。"
+    },
+    {
+     "wrong": "他来我家借书去。",
+     "right": "他来我家借书。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "明天我们去公园玩儿。",
+     "en": "Tomorrow we are going to the park to play."
+    },
+    {
+     "s": "他来北京学习汉语。",
+     "en": "He comes to Beijing to study Chinese."
+    }
+   ]
+  },
+  {
+   "id": "jiushi-zhishi-but",
+   "level": "B1",
+   "area": "conjunction",
+   "name": "就是 and 只是 for a small catch",
+   "can_do_en": "Can mention a small downside after praise by using 就是 or 只是.",
+   "example": "这件衣服很好看，就是有点儿贵。",
+   "example_en": "This coat looks nice, it is just a bit expensive.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Positive clause，就是/只是 + Small problem",
+   "mistakes": [
+    {
+     "wrong": "这件衣服很好看，就是有点儿很贵。",
+     "right": "这件衣服很好看，就是有点儿贵。"
+    },
+    {
+     "wrong": "这件衣服很好看，就是所以有点儿贵。",
+     "right": "这件衣服很好看，就是有点儿贵。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他人很好，只是不太爱说话。",
+     "en": "He is a nice person, he just does not talk much."
+    },
+    {
+     "s": "这里什么都好，就是太吵了。",
+     "en": "Everything here is good, it is just too noisy."
+    }
+   ]
+  },
+  {
+   "id": "even-if-jishi-ye",
+   "level": "B2",
+   "area": "conjunction",
+   "name": "即使…也: conceding a condition",
+   "can_do_en": "Can say that something stays true even under an extreme or unfavourable condition.",
+   "example": "即使明天下雨，我们也要去爬山。",
+   "example_en": "Even if it rains tomorrow, we will still go hiking.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "即使 + condition，Subject + 也 + Verb",
+   "mistakes": [
+    {
+     "wrong": "即使工作很忙，但是他每天都锻炼。",
+     "right": "即使工作很忙，他也每天都锻炼。"
+    },
+    {
+     "wrong": "即使他不说，我知道。",
+     "right": "即使他不说，我也知道。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "即使价格再高，很多人也愿意买。",
+     "en": "Even if the price is higher still, many people are willing to buy it."
+    },
+    {
+     "s": "即使你不喜欢，也请你试一试。",
+     "en": "Even if you don't like it, please give it a try."
+    }
+   ]
+  },
+  {
+   "id": "ningke-yebu",
+   "level": "B2",
+   "area": "pattern",
+   "name": "宁可…也不: preferring the lesser evil",
+   "can_do_en": "Can explain which unpleasant option I would accept in order to avoid an even worse one.",
+   "example": "我宁可走路去，也不想挤地铁。",
+   "example_en": "I would rather walk there than squeeze onto the subway.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 宁可 + choice A，也不 + choice B",
+   "mistakes": [
+    {
+     "wrong": "我宁可走路去，不如不想挤地铁。",
+     "right": "我宁可走路去，也不想挤地铁。"
+    },
+    {
+     "wrong": "他宁可饿着，也要吃这种东西。",
+     "right": "他宁可饿着，也不吃这种东西。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "她宁可少睡一会儿，也不愿意迟到。",
+     "en": "She would rather sleep a little less than be late."
+    },
+    {
+     "s": "我宁可自己慢慢做，也不想麻烦别人。",
+     "en": "I would rather do it slowly myself than trouble other people."
+    }
+   ]
+  },
+  {
+   "id": "yuqi-buru",
+   "level": "B2",
+   "area": "pattern",
+   "name": "与其…不如: comparing two choices",
+   "can_do_en": "Can argue that a second option is wiser than the first one I am rejecting.",
+   "example": "与其在家看电视，不如出去走走。",
+   "example_en": "Rather than watch TV at home, you had better go out for a walk.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "与其 + option A，不如 + option B",
+   "mistakes": [
+    {
+     "wrong": "与其在家看电视，也不出去走走。",
+     "right": "与其在家看电视，不如出去走走。"
+    },
+    {
+     "wrong": "与其等他不如，我们先走吧。",
+     "right": "与其等他，不如我们先走吧。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "与其抱怨工作太多，不如想办法提高效率。",
+     "en": "Instead of complaining about too much work, find ways to be more efficient."
+    },
+    {
+     "s": "与其花钱买便宜货，不如买一件好的。",
+     "en": "Rather than buy cheap things, you might as well buy one good one."
+    }
+   ]
+  },
+  {
+   "id": "hekuang-moreover",
+   "level": "B2",
+   "area": "conjunction",
+   "name": "何况: all the more so",
+   "can_do_en": "Can strengthen an argument by pointing to an even clearer case that follows from it.",
+   "example": "大人都搬不动，何况孩子呢？",
+   "example_en": "Even adults cannot move it, let alone children.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "A 都/也 + …，何况 + B（更…）呢？",
+   "mistakes": [
+    {
+     "wrong": "孩子都搬不动，何况大人呢？",
+     "right": "大人都搬不动，何况孩子呢？"
+    },
+    {
+     "wrong": "他连一句话也不会说，何况他会写文章。",
+     "right": "他连一句话都说不好，何况写文章呢？"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这件事老师都不清楚，何况我们学生。",
+     "en": "Even the teacher is unclear about this, let alone us students."
+    },
+    {
+     "s": "平时都很难约到他，何况是节假日。",
+     "en": "It is hard to book him even on ordinary days, never mind holidays."
+    }
+   ]
+  },
+  {
+   "id": "yimian-miandei",
+   "level": "B2",
+   "area": "conjunction",
+   "name": "以免 / 免得: preventing a bad result",
+   "can_do_en": "Can state a precaution I take so that an unwanted outcome does not happen.",
+   "example": "出门前检查一下钥匙，以免忘在家里。",
+   "example_en": "Check your keys before leaving, so as not to leave them at home.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Action，以免/免得 + unwanted result",
+   "mistakes": [
+    {
+     "wrong": "以免忘在家里，出门前检查一下钥匙。",
+     "right": "出门前检查一下钥匙，以免忘在家里。"
+    },
+    {
+     "wrong": "我提前出发，以免我想迟到。",
+     "right": "我提前出发，以免迟到。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "多穿点衣服，免得感冒。",
+     "en": "Wear more clothes so you don't catch a cold."
+    },
+    {
+     "s": "你把地址写下来，免得到时候找不到。",
+     "en": "Write the address down so you won't be unable to find it later."
+    }
+   ]
+  },
+  {
+   "id": "yibian-purpose",
+   "level": "B2",
+   "area": "conjunction",
+   "name": "以便: stating a purpose",
+   "can_do_en": "Can state the goal an action is meant to make easier to reach in formal speech or writing.",
+   "example": "请留下电话，以便我们联系您。",
+   "example_en": "Please leave your phone number so that we can contact you.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Action，以便 + intended purpose",
+   "mistakes": [
+    {
+     "wrong": "以便我们联系您，请留下电话。",
+     "right": "请留下电话，以便我们联系您。"
+    },
+    {
+     "wrong": "他早点睡觉，以便累了。",
+     "right": "他早点睡觉，以便明天精神好。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他把资料整理好，以便明天开会用。",
+     "en": "He organized the materials so they can be used in tomorrow's meeting."
+    },
+    {
+     "s": "公司提供了地图，以便客人顺利到达。",
+     "en": "The company provided a map so that guests can arrive smoothly."
+    }
+   ]
+  },
+  {
+   "id": "yaobushi-hypothetical",
+   "level": "B2",
+   "area": "conjunction",
+   "name": "要不是: if it were not for",
+   "can_do_en": "Can say what would have happened differently if a certain fact had not been the case.",
+   "example": "要不是你提醒我，我就忘了今天开会。",
+   "example_en": "If you hadn't reminded me, I would have forgotten today's meeting.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "要不是 + fact，(Subject) 就 + result 了",
+   "mistakes": [
+    {
+     "wrong": "不是你提醒我，我就忘了。",
+     "right": "要不是你提醒我，我就忘了。"
+    },
+    {
+     "wrong": "要不是下雨了，我们就不去爬山。",
+     "right": "要不是下雨，我们就去爬山了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "要不是他帮忙，这件事不会这么顺利。",
+     "en": "Without his help, this matter would not have gone so smoothly."
+    },
+    {
+     "s": "要不是路上堵车，我早就到了。",
+     "en": "If it weren't for the traffic, I would have arrived long ago."
+    }
+   ]
+  },
+  {
+   "id": "naipa-even-if",
+   "level": "B2",
+   "area": "conjunction",
+   "name": "哪怕: even if (emphatic)",
+   "can_do_en": "Can use an emphatic concession to show my determination whatever the circumstances.",
+   "example": "哪怕只有一个人来，我也会认真讲。",
+   "example_en": "Even if only one person comes, I will still teach carefully.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "哪怕 + extreme case，Subject + 也/都 + Verb",
+   "mistakes": [
+    {
+     "wrong": "哪怕只有一个人来，所以我也认真讲。",
+     "right": "哪怕只有一个人来，我也会认真讲。"
+    },
+    {
+     "wrong": "哪怕天气很冷，可是他也每天跑步。",
+     "right": "哪怕天气很冷，他也每天跑步。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "哪怕再难，我们也不能放弃。",
+     "en": "However hard it gets, we cannot give up."
+    },
+    {
+     "s": "哪怕只剩一分钟，他都想再试一次。",
+     "en": "Even with one minute left, he wanted to try once more."
+    }
+   ]
+  },
+  {
+   "id": "guran-danshi",
+   "level": "B2",
+   "area": "conjunction",
+   "name": "固然…但是: granting a point",
+   "can_do_en": "Can admit that one point is true before presenting a stronger contrasting point.",
+   "example": "这家店的东西固然贵，但是质量确实好。",
+   "example_en": "The things in this shop are admittedly expensive, but the quality really is good.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "A 固然 + …，但是/可是 + B",
+   "mistakes": [
+    {
+     "wrong": "固然这家店的东西贵，所以质量好。",
+     "right": "这家店的东西固然贵，但是质量确实好。"
+    },
+    {
+     "wrong": "坚持固然很难，因为值得。",
+     "right": "坚持固然很难，但是值得。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "网上购物固然方便，但是也有风险。",
+     "en": "Shopping online is admittedly convenient, but it also carries risks."
+    },
+    {
+     "s": "他的方法固然不错，可是不适合所有人。",
+     "en": "His method is certainly good, but it does not suit everyone."
+    }
+   ]
+  },
+  {
+   "id": "suizhe-development",
+   "level": "B2",
+   "area": "coverb",
+   "name": "随着: along with a change",
+   "can_do_en": "Can describe how one development goes together with another change in society or daily life.",
+   "example": "随着生活水平的提高，人们越来越注意健康。",
+   "example_en": "As living standards rise, people pay more and more attention to health.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "随着 + development，(Subject) + 越来越/逐渐 + change",
+   "mistakes": [
+    {
+     "wrong": "随着我很忙，没时间运动。",
+     "right": "随着工作越来越忙，我没时间运动。"
+    },
+    {
+     "wrong": "随着手机，大家的生活变化了。",
+     "right": "随着手机的普及，大家的生活变化了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "随着城市的发展，交通变得更方便了。",
+     "en": "As the city develops, transportation has become more convenient."
+    },
+    {
+     "s": "随着年龄的增长，他的想法也变了。",
+     "en": "As he grows older, his way of thinking has changed too."
+    }
+   ]
+  },
+  {
+   "id": "tongguo-means",
+   "level": "B2",
+   "area": "coverb",
+   "name": "通过: by means of / through",
+   "can_do_en": "Can name the method or experience by which a result was reached, with a proper subject.",
+   "example": "通过每天练习，他的口语进步了很多。",
+   "example_en": "Through daily practice, his spoken Chinese improved a lot.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "通过 + means，Subject + result",
+   "mistakes": [
+    {
+     "wrong": "通过每天练习，让他的口语进步了很多。",
+     "right": "通过每天练习，他的口语进步了很多。"
+    },
+    {
+     "wrong": "通过这次旅行，使我们成了好朋友。",
+     "right": "通过这次旅行，我们成了好朋友。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "通过朋友介绍，我找到了这份工作。",
+     "en": "Through a friend's introduction, I found this job."
+    },
+    {
+     "s": "通过比较，我们发现第二种办法更省钱。",
+     "en": "Through comparison, we found that the second way saves more money."
+    }
+   ]
+  },
+  {
+   "id": "youyu-jianyu-reason",
+   "level": "B2",
+   "area": "conjunction",
+   "name": "由于 / 鉴于: formal reasons",
+   "can_do_en": "Can give a formal reason for a situation or decision using written-style connectors.",
+   "example": "由于天气不好，航班推迟了。",
+   "example_en": "Because of bad weather, the flight was delayed.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "由于/鉴于 + reason，(所以) + result",
+   "mistakes": [
+    {
+     "wrong": "由于天气不好，因为航班推迟了。",
+     "right": "由于天气不好，航班推迟了。"
+    },
+    {
+     "wrong": "由于他生病，所以因此没来。",
+     "right": "由于他生病，所以没来。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "鉴于目前的情况，公司决定暂停招聘。",
+     "en": "In view of the current situation, the company decided to suspend hiring."
+    },
+    {
+     "s": "由于大家的努力，计划提前完成了。",
+     "en": "Thanks to everyone's effort, the plan was completed ahead of schedule."
+    }
+   ]
+  },
+  {
+   "id": "zhisuoyi-shiyinwei",
+   "level": "B2",
+   "area": "conjunction",
+   "name": "之所以…是因为: result first, cause after",
+   "can_do_en": "Can state a result first and then explain its cause for emphasis.",
+   "example": "我之所以学中文，是因为我想在北京工作。",
+   "example_en": "The reason I study Chinese is that I want to work in Beijing.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 之所以 + result，是因为 + cause",
+   "mistakes": [
+    {
+     "wrong": "我之所以学中文，所以我想在北京工作。",
+     "right": "我之所以学中文，是因为我想在北京工作。"
+    },
+    {
+     "wrong": "之所以他迟到，因为路上堵车。",
+     "right": "他之所以迟到，是因为路上堵车。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "她之所以成功，是因为从不放弃。",
+     "en": "The reason she succeeded is that she never gave up."
+    },
+    {
+     "s": "这里之所以安静，是因为附近没有工厂。",
+     "en": "The reason it is quiet here is that there are no factories nearby."
+    }
+   ]
+  },
+  {
+   "id": "duiyu-jiu-eryan",
+   "level": "B2",
+   "area": "coverb",
+   "name": "对于 / 就…而言: from a viewpoint",
+   "can_do_en": "Can state an opinion from a particular person's or group's point of view.",
+   "example": "就我个人而言，这个办法不太合适。",
+   "example_en": "As far as I am concerned, this method is not very suitable.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "对于/就 + person/topic + 而言/来说，comment",
+   "mistakes": [
+    {
+     "wrong": "就而言我个人，这个办法不太合适。",
+     "right": "就我个人而言，这个办法不太合适。"
+    },
+    {
+     "wrong": "对于学生而言，对他们来说作业太多了。",
+     "right": "对于学生而言，作业太多了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "对于老年人而言，安全最重要。",
+     "en": "For elderly people, safety matters most."
+    },
+    {
+     "s": "就这个城市而言，房价还算合理。",
+     "en": "As far as this city goes, housing prices are fairly reasonable."
+    }
+   ]
+  },
+  {
+   "id": "ba-dangzuo-kancheng",
+   "level": "B2",
+   "area": "ba-bei",
+   "name": "把…当作 / 看成: treating as",
+   "can_do_en": "Can say that I regard one thing or person as another with the extended ba pattern.",
+   "example": "他把这本旧书当作最好的礼物。",
+   "example_en": "He treats this old book as the best gift.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 把 + A + 当作/看成/当成 + B",
+   "mistakes": [
+    {
+     "wrong": "他当作这本旧书最好的礼物。",
+     "right": "他把这本旧书当作最好的礼物。"
+    },
+    {
+     "wrong": "我一直把你看自己的亲人。",
+     "right": "我一直把你看成自己的亲人。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "很多人把工作看成生活的全部。",
+     "en": "Many people regard work as the whole of life."
+    },
+    {
+     "s": "老师把每个学生都当作自己的孩子。",
+     "en": "The teacher treats every student as her own child."
+    }
+   ]
+  },
+  {
+   "id": "bei-suo-wei-suo",
+   "level": "B2",
+   "area": "ba-bei",
+   "name": "被…所 / 为…所: literary passive",
+   "can_do_en": "Can use the written passive with suo to say that something is admired, known or affected by people.",
+   "example": "他的勇敢为大家所称赞。",
+   "example_en": "His courage is praised by everyone.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "A + 为/被 + B + 所 + Verb",
+   "mistakes": [
+    {
+     "wrong": "他的勇敢为大家称赞所。",
+     "right": "他的勇敢为大家所称赞。"
+    },
+    {
+     "wrong": "这位作家被所读者喜爱。",
+     "right": "这位作家被读者所喜爱。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这座古城被无数游客所向往。",
+     "en": "This ancient town is longed for by countless tourists."
+    },
+    {
+     "s": "他的想法不为人所理解。",
+     "en": "His ideas are not understood by people."
+    }
+   ]
+  },
+  {
+   "id": "fei-buke-must",
+   "level": "B2",
+   "area": "modal",
+   "name": "非…不可: absolutely must",
+   "can_do_en": "Can express that something has to be done or will inevitably happen.",
+   "example": "这件事非你亲自去不可。",
+   "example_en": "You absolutely must go in person for this matter.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "非 + Verb phrase + 不可",
+   "mistakes": [
+    {
+     "wrong": "这件事非你亲自去可。",
+     "right": "这件事非你亲自去不可。"
+    },
+    {
+     "wrong": "要想学好，非多练习不能。",
+     "right": "要想学好，非多练习不可。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "天这么黑，看来非下雨不可。",
+     "en": "The sky is so dark that it is bound to rain."
+    },
+    {
+     "s": "他的脾气这么大，非吃亏不可。",
+     "en": "With such a temper, he is bound to lose out."
+    }
+   ]
+  },
+  {
+   "id": "budebu-forced",
+   "level": "B2",
+   "area": "modal",
+   "name": "不得不: having no choice",
+   "can_do_en": "Can say that circumstances forced me to take an action I did not want to take.",
+   "example": "路被封了，我们不得不绕道走。",
+   "example_en": "The road was closed, so we had no choice but to take a detour.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 不得不 + Verb",
+   "mistakes": [
+    {
+     "wrong": "路被封了，我们不得绕道走。",
+     "right": "路被封了，我们不得不绕道走。"
+    },
+    {
+     "wrong": "他生病了，不得不没去上班。",
+     "right": "他生病了，不得不请假。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "时间太紧，我不得不放弃这个计划。",
+     "en": "Time was too tight, so I had to give up this plan."
+    },
+    {
+     "s": "公司搬家了，她不得不换一份工作。",
+     "en": "The company moved, so she had to change jobs."
+    }
+   ]
+  },
+  {
+   "id": "bujin-involuntary",
+   "level": "B2",
+   "area": "adverb",
+   "name": "不禁: cannot help but",
+   "can_do_en": "Can describe a reaction that I or someone else could not hold back.",
+   "example": "听到这个好消息，我不禁笑了起来。",
+   "example_en": "Hearing this good news, I could not help laughing.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 不禁 + Verb（+ 起来）",
+   "mistakes": [
+    {
+     "wrong": "听到这个好消息，不禁我笑了起来。",
+     "right": "听到这个好消息，我不禁笑了起来。"
+    },
+    {
+     "wrong": "看到老照片，他想不禁起了童年。",
+     "right": "看到老照片，他不禁想起了童年。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "走进老房子，她不禁想起了外婆。",
+     "en": "Walking into the old house, she could not help thinking of her grandmother."
+    },
+    {
+     "s": "看到孩子们的表演，大家不禁鼓起了掌。",
+     "en": "Watching the children perform, everyone could not help applauding."
+    }
+   ]
+  },
+  {
+   "id": "nanmian-inevitable",
+   "level": "B2",
+   "area": "adverb",
+   "name": "难免: hard to avoid",
+   "can_do_en": "Can say that a result is understandable or unavoidable in a given situation.",
+   "example": "第一次做饭，难免会紧张。",
+   "example_en": "Cooking for the first time, it is hard to avoid feeling nervous.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "situation，Subject + 难免 + 会 + result",
+   "mistakes": [
+    {
+     "wrong": "第一次做饭，很难免会紧张。",
+     "right": "第一次做饭，难免会紧张。"
+    },
+    {
+     "wrong": "刚到新城市，难免没想家。",
+     "right": "刚到新城市，难免会想家。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "人在压力大的时候，难免会发脾气。",
+     "en": "When under heavy pressure, people inevitably lose their temper."
+    },
+    {
+     "s": "初学者难免会犯一些错误。",
+     "en": "Beginners inevitably make some mistakes."
+    }
+   ]
+  },
+  {
+   "id": "weibi-not-necessarily",
+   "level": "B2",
+   "area": "adverb",
+   "name": "未必: not necessarily",
+   "can_do_en": "Can politely doubt a general claim by saying it is not necessarily true.",
+   "example": "贵的东西未必好用。",
+   "example_en": "Expensive things are not necessarily easy to use.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 未必 + Verb/Adj",
+   "mistakes": [
+    {
+     "wrong": "贵的东西不未必好用。",
+     "right": "贵的东西未必好用。"
+    },
+    {
+     "wrong": "他没未必知道这件事。",
+     "right": "他未必知道这件事。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "成绩好的人未必会教书。",
+     "en": "People with good grades do not necessarily know how to teach."
+    },
+    {
+     "s": "今天的会议未必能按时结束。",
+     "en": "Today's meeting may well not end on time."
+    }
+   ]
+  },
+  {
+   "id": "hebi-why-bother",
+   "level": "B2",
+   "area": "adverb",
+   "name": "何必: no need to",
+   "can_do_en": "Can suggest that a worry or an effort is unnecessary using a rhetorical question.",
+   "example": "只是一点小事，何必生气呢？",
+   "example_en": "It is only a small matter, so why get angry?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "何必 + Verb phrase + 呢？",
+   "mistakes": [
+    {
+     "wrong": "只是一点小事，为什么必生气呢？",
+     "right": "只是一点小事，何必生气呢？"
+    },
+    {
+     "wrong": "你必何自己去，让他去吧。",
+     "right": "你何必自己去，让他去吧。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这么晚了，你何必再跑一趟？",
+     "en": "It is so late, so why bother making another trip?"
+    },
+    {
+     "s": "大家都是朋友，何必客气呢？",
+     "en": "We are all friends, so why stand on ceremony?"
+    }
+   ]
+  },
+  {
+   "id": "faner-contrary",
+   "level": "B2",
+   "area": "adverb",
+   "name": "反而: contrary to expectation",
+   "can_do_en": "Can point out an outcome that goes against what one would expect.",
+   "example": "吃了药，他的病反而更重了。",
+   "example_en": "After taking the medicine, his illness actually got worse.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "expected result 不但没…，反而 + opposite result",
+   "mistakes": [
+    {
+     "wrong": "吃了药，他的病反而好了。",
+     "right": "吃了药，他的病反而更重了。"
+    },
+    {
+     "wrong": "下雨了，反而我们去公园。",
+     "right": "下雨了，我们反而更想去公园。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他不但没生气，反而笑了起来。",
+     "en": "Not only did he not get angry, he actually began to laugh."
+    },
+    {
+     "s": "越着急，事情反而越做不好。",
+     "en": "The more anxious you are, the worse the work actually turns out."
+    }
+   ]
+  },
+  {
+   "id": "pianpian-unluckily",
+   "level": "B2",
+   "area": "adverb",
+   "name": "偏偏: just when, stubbornly",
+   "can_do_en": "Can express annoyance at bad timing or at someone doing the opposite on purpose.",
+   "example": "我正要出门，偏偏下起雨来了。",
+   "example_en": "Just as I was about to go out, it started to rain, of all times.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "situation，偏偏 + unwelcome event",
+   "mistakes": [
+    {
+     "wrong": "我正要出门，偏偏天气特别好。",
+     "right": "我正要出门，偏偏下起雨来了。"
+    },
+    {
+     "wrong": "大家都劝他休息，偏偏他要继续休息。",
+     "right": "大家都劝他休息，他偏偏要继续工作。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "我想早点睡，偏偏邻居在唱歌。",
+     "en": "I wanted to sleep early, but of all times the neighbour was singing."
+    },
+    {
+     "s": "你越不让他去，他偏偏要去。",
+     "en": "The more you stop him, the more he insists on going."
+    }
+   ]
+  },
+  {
+   "id": "bijing-after-all",
+   "level": "B2",
+   "area": "adverb",
+   "name": "毕竟: after all",
+   "can_do_en": "Can give a final reason that makes a situation understandable.",
+   "example": "他毕竟还是个孩子，别要求太高。",
+   "example_en": "After all he is still a child, so don't expect too much.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 毕竟 + reason，conclusion",
+   "mistakes": [
+    {
+     "wrong": "他是毕竟孩子，别要求太高。",
+     "right": "他毕竟还是个孩子，别要求太高。"
+    },
+    {
+     "wrong": "是第一次毕竟，做成这样已经不错了。",
+     "right": "毕竟是第一次，做成这样已经不错了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "毕竟是老朋友，他不会不帮你的。",
+     "en": "After all you are old friends, so he won't refuse to help you."
+    },
+    {
+     "s": "这台电脑毕竟用了十年，慢一点很正常。",
+     "en": "After all this computer has been used for ten years, so being slow is normal."
+    }
+   ]
+  },
+  {
+   "id": "jiujing-actually",
+   "level": "B2",
+   "area": "question",
+   "name": "究竟: what on earth",
+   "can_do_en": "Can press for the real answer to a question that has stayed unclear.",
+   "example": "你究竟想吃什么？",
+   "example_en": "What on earth do you want to eat?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 究竟 + question word/A 还是 B？",
+   "mistakes": [
+    {
+     "wrong": "你究竟想吃什么吗？",
+     "right": "你究竟想吃什么？"
+    },
+    {
+     "wrong": "我究竟知道他的名字。",
+     "right": "我不知道他究竟叫什么名字。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这件事究竟是谁做的？",
+     "en": "Who on earth did this?"
+    },
+    {
+     "s": "你究竟是喜欢这里，还是不喜欢？",
+     "en": "Do you actually like it here or not?"
+    }
+   ]
+  },
+  {
+   "id": "jianzhi-simply",
+   "level": "B2",
+   "area": "adverb",
+   "name": "简直: simply, virtually",
+   "can_do_en": "Can exaggerate a feeling or description to make it vivid.",
+   "example": "这里的风景简直像画一样。",
+   "example_en": "The scenery here is simply like a painting.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 简直 + 像/是/Adj（exaggeration）",
+   "mistakes": [
+    {
+     "wrong": "这里的风景简直一般。",
+     "right": "这里的风景简直像画一样。"
+    },
+    {
+     "wrong": "他跑得简直有一点快。",
+     "right": "他跑得简直比汽车还快。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "今天太热了，简直像在蒸笼里一样。",
+     "en": "It is so hot today, it is simply like being in a steamer."
+    },
+    {
+     "s": "他的字写得简直没法看。",
+     "en": "His handwriting is simply impossible to read."
+    }
+   ]
+  },
+  {
+   "id": "genben-yagenr",
+   "level": "B2",
+   "area": "negation",
+   "name": "根本 / 压根儿: not at all",
+   "can_do_en": "Can strongly deny that something happened or is true at all.",
+   "example": "我根本没听说过这件事。",
+   "example_en": "I have never heard of this matter at all.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 根本/压根儿 + 没/不 + Verb",
+   "mistakes": [
+    {
+     "wrong": "我根本听说过这件事。",
+     "right": "我根本没听说过这件事。"
+    },
+    {
+     "wrong": "他压根儿很想去。",
+     "right": "他压根儿不想去。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "他根本不知道会议改时间了。",
+     "en": "He had no idea at all that the meeting time had changed."
+    },
+    {
+     "s": "我压根儿没打算买那件衣服。",
+     "en": "I never planned to buy that piece of clothing at all."
+    }
+   ]
+  },
+  {
+   "id": "fanshi-dou",
+   "level": "B2",
+   "area": "pattern",
+   "name": "凡是…都: every, without exception",
+   "can_do_en": "Can state a rule that covers everything or everyone in a group.",
+   "example": "凡是来过这里的人，都忘不了它。",
+   "example_en": "Everyone who has been here cannot forget it.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "凡是 + group，都 + Verb",
+   "mistakes": [
+    {
+     "wrong": "凡是来过这里的人，也忘不了它。",
+     "right": "凡是来过这里的人，都忘不了它。"
+    },
+    {
+     "wrong": "凡是规定，大家要遵守。",
+     "right": "凡是规定，大家都要遵守。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "凡是认识他的人，都说他很热心。",
+     "en": "Everyone who knows him says he is warm-hearted."
+    },
+    {
+     "s": "凡是答应过的事，他都会做到。",
+     "en": "Whatever he has promised, he will do."
+    }
+   ]
+  },
+  {
+   "id": "yidan-once",
+   "level": "B2",
+   "area": "conjunction",
+   "name": "一旦: once, if ever",
+   "can_do_en": "Can say that once something happens, a significant consequence follows.",
+   "example": "一旦养成习惯，就很难改了。",
+   "example_en": "Once a habit forms, it is hard to change.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "一旦 + situation，就 + result",
+   "mistakes": [
+    {
+     "wrong": "一旦养成习惯，但是很难改。",
+     "right": "一旦养成习惯，就很难改了。"
+    },
+    {
+     "wrong": "你一旦答应了，所以要做到。",
+     "right": "你一旦答应了，就要做到。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "一旦发现问题，请马上告诉我。",
+     "en": "Once you spot a problem, please tell me immediately."
+    },
+    {
+     "s": "机会一旦错过，就不会再来了。",
+     "en": "Once an opportunity is missed, it will not come again."
+    }
+   ]
+  },
+  {
+   "id": "yi-wei-take-as",
+   "level": "B2",
+   "area": "pattern",
+   "name": "以…为: taking as, with as",
+   "can_do_en": "Can describe what something takes as its basis, aim or characteristic in a formal way.",
+   "example": "他以教书为乐，从不觉得累。",
+   "example_en": "He takes joy in teaching and never feels tired.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 以 + A + 为 + B",
+   "mistakes": [
+    {
+     "wrong": "他为教书以乐，从不觉得累。",
+     "right": "他以教书为乐，从不觉得累。"
+    },
+    {
+     "wrong": "这家店以为服务周到特色。",
+     "right": "这家店以服务周到为特色。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这个城市以美食闻名，以热情为荣。",
+     "en": "This city is famous for its food and takes pride in its warmth."
+    },
+    {
+     "s": "我们以安全为第一原则。",
+     "en": "We take safety as our first principle."
+    }
+   ]
+  },
+  {
+   "id": "bingfei-bingbu",
+   "level": "B2",
+   "area": "negation",
+   "name": "并非 / 并不: not at all, not actually",
+   "can_do_en": "Can correct a wrong impression by firmly denying it.",
+   "example": "这并非我的本意，请你相信我。",
+   "example_en": "This was not my intention at all, please believe me.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 并非/并不 + 是 + …",
+   "mistakes": [
+    {
+     "wrong": "我并没是故意的。",
+     "right": "我并不是故意的。"
+    },
+    {
+     "wrong": "这并没非我的本意。",
+     "right": "这并非我的本意。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "学外语并不像大家想的那么难。",
+     "en": "Learning a foreign language is not as hard as people think."
+    },
+    {
+     "s": "成功并非一朝一夕的事。",
+     "en": "Success is not a matter of a single day."
+    }
+   ]
+  },
+  {
+   "id": "shier-shier",
+   "level": "B2",
+   "area": "pattern",
+   "name": "时而…时而: now…now",
+   "can_do_en": "Can describe a situation that keeps alternating between two states.",
+   "example": "海面时而平静，时而波涛汹涌。",
+   "example_en": "The sea is calm at times and stormy at others.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 时而 + A，时而 + B",
+   "mistakes": [
+    {
+     "wrong": "海面时而平静，而时而波涛汹涌。",
+     "right": "海面时而平静，时而波涛汹涌。"
+    },
+    {
+     "wrong": "他说话时而快，时候慢。",
+     "right": "他说话时而快，时而慢。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "天气时而晴朗，时而下雨。",
+     "en": "The weather is sunny at times and rainy at others."
+    },
+    {
+     "s": "她时而大笑，时而沉默。",
+     "en": "She laughs loudly at times and falls silent at others."
+    }
+   ]
+  },
+  {
+   "id": "zhi-literary-of",
+   "level": "B2",
+   "area": "register",
+   "name": "之: literary \"of\" and fractions",
+   "can_do_en": "Can read and use the written particle for possession, one-of phrases and fractions.",
+   "example": "北京是中国最古老的城市之一。",
+   "example_en": "Beijing is one of the oldest cities in China.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "A 之一 / 三分之一 / A 之 B",
+   "mistakes": [
+    {
+     "wrong": "北京是中国最古老的之一城市。",
+     "right": "北京是中国最古老的城市之一。"
+    },
+    {
+     "wrong": "全班有三之一的人喜欢读书。",
+     "right": "全班有三分之一的人喜欢读书。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这是我们生活中不可缺少的东西之一。",
+     "en": "This is one of the indispensable things in our lives."
+    },
+    {
+     "s": "三分之二的学生通过了考试。",
+     "en": "Two thirds of the students passed the exam."
+    }
+   ]
+  },
+  {
+   "id": "qi-literary-his-its",
+   "level": "B2",
+   "area": "register",
+   "name": "其: written \"his, her, its, their\"",
+   "can_do_en": "Can recognise and use the written pronoun for possession in formal writing.",
+   "example": "这家公司以其优质服务而闻名。",
+   "example_en": "This company is famous for its high-quality service.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "以其 + noun / 使其 + Verb / 鼓励其 + Verb",
+   "mistakes": [
+    {
+     "wrong": "这家公司以它的其优质服务而闻名。",
+     "right": "这家公司以其优质服务而闻名。"
+    },
+    {
+     "wrong": "我们要解决问题，而不是回避其。",
+     "right": "我们要解决问题，而不是回避它。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "老师表扬了他，并鼓励其继续努力。",
+     "en": "The teacher praised him and encouraged him to keep trying."
+    },
+    {
+     "s": "这座桥因其独特的设计而受到欢迎。",
+     "en": "This bridge is popular because of its unique design."
+    }
+   ]
+  },
+  {
+   "id": "quyu-tend-to",
+   "level": "B2",
+   "area": "register",
+   "name": "趋于: tending toward",
+   "can_do_en": "Can describe a gradual trend toward a state, in news or report style.",
+   "example": "经过几个月的努力，局势渐渐趋于稳定。",
+   "example_en": "After months of effort, the situation is gradually becoming stable.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + (渐渐) 趋于 + 稳定/平静/一致",
+   "mistakes": [
+    {
+     "wrong": "局势趋于很稳定。",
+     "right": "局势渐渐趋于稳定。"
+    },
+    {
+     "wrong": "他的情绪渐渐趋于地平静。",
+     "right": "他的情绪渐渐趋于平静。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "市场的价格趋于平稳。",
+     "en": "Market prices are tending toward stability."
+    },
+    {
+     "s": "两种意见逐渐趋于一致。",
+     "en": "The two opinions are gradually converging."
+    }
+   ]
+  },
+  {
+   "id": "riyi-increasingly",
+   "level": "B2",
+   "area": "adverb",
+   "name": "日益: day by day",
+   "can_do_en": "Can describe a trend that grows steadily stronger over time.",
+   "example": "网络购物日益普及。",
+   "example_en": "Online shopping is becoming more widespread day by day.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 日益 + Adj/Verb (growth)",
+   "mistakes": [
+    {
+     "wrong": "网络购物日益是普及。",
+     "right": "网络购物日益普及。"
+    },
+    {
+     "wrong": "污染问题日益很严重。",
+     "right": "污染问题日益严重。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "人们对环境问题日益关注。",
+     "en": "People are showing growing concern for environmental problems."
+    },
+    {
+     "s": "城市的交通日益拥挤。",
+     "en": "The city's traffic is getting more crowded by the day."
+    }
+   ]
+  },
+  {
+   "id": "result-diao-removal",
+   "level": "B2",
+   "area": "complement",
+   "name": "V + 掉: removing or finishing off",
+   "can_do_en": "Can show that something is removed, thrown away or used up by adding a resultative.",
+   "example": "他把过期的牛奶倒掉了。",
+   "example_en": "He poured out the expired milk.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Subject + 把 + Object + Verb + 掉 + 了",
+   "mistakes": [
+    {
+     "wrong": "我听掉了他的话。",
+     "right": "我听完了他的话。"
+    },
+    {
+     "wrong": "我把这些旧书卖掉了在网上。",
+     "right": "我在网上把这些旧书卖掉了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "请把黑板上的字擦掉。",
+     "en": "Please wipe the writing off the blackboard."
+    },
+    {
+     "s": "他把不用的东西都扔掉了。",
+     "en": "He threw away all the things he no longer used."
+    }
+   ]
+  },
+  {
+   "id": "result-kai-spread",
+   "level": "B2",
+   "area": "complement",
+   "name": "V + 开: spreading or opening up",
+   "can_do_en": "Can express opening, spreading out or letting go with a verb plus a directional ending.",
+   "example": "这个好消息很快就在全校传开了。",
+   "example_en": "This good news soon spread throughout the school.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb + 开（打开/传开/想开/躲开）",
+   "mistakes": [
+    {
+     "wrong": "这个好消息很快就传开在全校了。",
+     "right": "这个好消息很快就在全校传开了。"
+    },
+    {
+     "wrong": "他想开不这件事。",
+     "right": "他想不开这件事。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "别想不开，一切都会好的。",
+     "en": "Don't dwell on it, everything will be fine."
+    },
+    {
+     "s": "风一吹，窗户就被吹开了。",
+     "en": "With one gust of wind, the window blew open."
+    }
+   ]
+  },
+  {
+   "id": "result-shang-attach",
+   "level": "B2",
+   "area": "complement",
+   "name": "V + 上: reaching or attaching",
+   "can_do_en": "Can show that an action succeeds in reaching a target, closing something or starting a state.",
+   "example": "他爱上了这座城市。",
+   "example_en": "He fell in love with this city.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb + 上（关上/考上/爱上/穿上）",
+   "mistakes": [
+    {
+     "wrong": "他爱这座城市上了。",
+     "right": "他爱上了这座城市。"
+    },
+    {
+     "wrong": "她终于考了上理想的大学。",
+     "right": "她终于考上了理想的大学。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "请把门关上。",
+     "en": "Please close the door."
+    },
+    {
+     "s": "冬天到了，快穿上厚衣服。",
+     "en": "Winter has come, so put on thick clothes quickly."
+    }
+   ]
+  },
+  {
+   "id": "qilai-abstract",
+   "level": "B2",
+   "area": "complement",
+   "name": "起来: judging by sensory impression",
+   "can_do_en": "Can give an opinion on how something seems when it is smelled, seen, said or done.",
+   "example": "这道菜闻起来很香，吃起来更香。",
+   "example_en": "This dish smells good, and tastes even better.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb + 起来 + Adj（看/闻/听/说/做）",
+   "mistakes": [
+    {
+     "wrong": "这道菜起来闻很香。",
+     "right": "这道菜闻起来很香。"
+    },
+    {
+     "wrong": "说容易起来，做难起来。",
+     "right": "说起来容易，做起来难。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "这件衣服看起来很贵，其实不贵。",
+     "en": "This garment looks expensive, but actually isn't."
+    },
+    {
+     "s": "这个办法听起来不错，值得试一试。",
+     "en": "This method sounds good and is worth a try."
+    }
+   ]
+  },
+  {
+   "id": "xiaqu-continue",
+   "level": "B2",
+   "area": "complement",
+   "name": "下去: continuing an action",
+   "can_do_en": "Can encourage someone to keep going or say that a situation should not go on like this.",
+   "example": "不管多难，你都要坚持下去。",
+   "example_en": "No matter how hard it is, you must keep persisting.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb + 下去（说下去/坚持下去/这样下去）",
+   "mistakes": [
+    {
+     "wrong": "你都要坚持去下。",
+     "right": "你都要坚持下去。"
+    },
+    {
+     "wrong": "这个习惯不能再下去这样了。",
+     "right": "这个习惯不能再这样下去了。"
+    }
+   ],
+   "examples": [
+    {
+     "s": "你说下去，我听着呢。",
+     "en": "Go on, I am listening."
+    },
+    {
+     "s": "再这样下去，身体会垮的。",
+     "en": "If this continues, your health will break down."
+    }
+   ]
+  }
+ ]
+}

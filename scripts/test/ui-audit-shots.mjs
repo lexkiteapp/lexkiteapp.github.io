@@ -104,8 +104,8 @@ if (!EXT) for (const [nm, hash, wait] of [['usage', '#/usage', '#usQ'], ['usage-
 if (!EXT) for (const [nm, hash, wait] of [['city-entry', '#/stories', '.cm-entry'], ['city-eps', '#/stories/city', '.cm-ep img'], ['city-panel', '#/stories/city-s01-e02/0/2', '.cm-fig img'], ['city-end', '#/stories/city-s01-e02/0/12', '#cmQuiz']]) for (const vp of [VP_M, VP_D])
   CASES.push({ name: nm, hash, wait, vp, ls: { 'lk.city': '1' } });
 // seri có công tắc riêng (đang tắt cho mọi người): ghim máy để chụp
-if (!EXT) for (const [nm, hash, wait] of [['city2-eps', '#/stories/city/s02', '.cm-ses ~ .cm-eps img'], ['city2-panel', '#/stories/city-s02-e01/0/8', '.cm-fig img'], ['city2-b1', '#/stories/city-s02-e11/0/2', '.cm-fig img'], ['city4-eps', '#/stories/city/s04', '.cm-ses ~ .cm-eps img'], ['city4-panel', '#/stories/city-s04-e01/0/8', '.cm-fig img'], ['city4-b1', '#/stories/city-s04-e10/0/2', '.cm-fig img']]) for (const vp of [VP_M, VP_D])
-  CASES.push({ name: nm, hash, wait, vp, ls: { 'lk.city': '1', 'lk.city_s02': '1', 'lk.city_s04': '1' } });
+if (!EXT) for (const [nm, hash, wait] of [['city2-eps', '#/stories/city/s02', '.cm-ses ~ .cm-eps img'], ['city2-panel', '#/stories/city-s02-e01/0/8', '.cm-fig img'], ['city2-b1', '#/stories/city-s02-e11/0/2', '.cm-fig img'], ['city4-eps', '#/stories/city/s04', '.cm-ses ~ .cm-eps img'], ['city4-panel', '#/stories/city-s04-e01/0/8', '.cm-fig img'], ['city4-b1', '#/stories/city-s04-e10/0/2', '.cm-fig img'], ['city6-eps', '#/stories/city/s06', '.cm-ses ~ .cm-eps img'], ['city6-panel', '#/stories/city-s06-e02/0/8', '.cm-fig img'], ['city6-b1', '#/stories/city-s06-e09/0/2', '.cm-fig img']]) for (const vp of [VP_M, VP_D])
+  CASES.push({ name: nm, hash, wait, vp, ls: { 'lk.city': '1', 'lk.city_s02': '1', 'lk.city_s04': '1', 'lk.city_s06': '1' } });
 const browser = await chromium.launch();
 fs.mkdirSync(`${OUT}/cases`, { recursive: true });
 for (const c of CASES) for (const scheme of ['light', 'dark']) {

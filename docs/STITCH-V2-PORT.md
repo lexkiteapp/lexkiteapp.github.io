@@ -53,3 +53,7 @@ Code KHÔNG vẽ lại giao diện: bộ chuyển sinh khung, mình chỉ gắn 
 
 ## Sàn usage đặt lại 12/12 (sàn cũ không tái lập)
 Sàn usage ghi ở #3898 (vd. dark top 0,18 / mid 0,164 / cta 0,203; light cta 0,246) không tái lập ở bất kỳ commit nào của `ci-usage-1` (a7793d82, 0da2b6ef, ec9e84cf, cf17c894, cb17baa6) và main 72fe83e4; đo 3 lần trên cùng sha cho kết quả y hệt (CI tất định). Đặt lại sàn = điểm đo của main; từ đây chỉ nâng.
+
+## Bài học cổng SSIM (usage vòng 4, 12/12)
+- Điểm vùng (top/mid/low/cta) do **chiều cao thân trang** quyết định: thêm/bớt vài chục px ở đầu trang (phụ đề, hàng chip, thẻ mẹo) làm trôi cả đáy và kéo `cta`/`mid` tụt dưới sàn dù header tăng 0,35→0,71. Vòng 4 usage vì vậy bị bỏ (giữ như #3898).
+- Dựng màn mới: đo chiều cao từng khối của mẫu Stitch trước, khớp chiều cao khối rồi mới chỉnh chi tiết; không đổi chiều cao đầu trang sau khi đã khớp đáy.
