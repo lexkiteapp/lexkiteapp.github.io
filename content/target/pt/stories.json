@@ -147,7 +147,7 @@
     },
     {
      "who": "carlos",
-     "pt": "Fica oito reais, senhora.",
+     "pt": "São oito reais, senhora.",
      "tr": {
       "en": "That'll be eight reais, ma'am.",
       "vi": "Hết tám reais, thưa chị.",
@@ -246,7 +246,7 @@
       "Suco"
      ],
      "answer": 0,
-     "why": "Ama : « Bom dia! Um café gelado, por favor. » → Café gelado",
+     "why": "Ama: “Bom dia! Um café gelado, por favor.” → Café gelado",
      "qTr": {
       "en": "What does Ama want to drink?",
       "vi": "Ama muốn uống gì?",
@@ -274,7 +274,7 @@
       "Dez reais"
      ],
      "answer": 0,
-     "why": "Carlos : « Fica oito reais, senhora. » → Oito reais",
+     "why": "Carlos: “São oito reais, senhora.” → Oito reais",
      "qTr": {
       "en": "How much does Ama pay?",
       "vi": "Ama trả bao nhiêu tiền?",
@@ -640,7 +640,7 @@
       "Salvador"
      ],
      "answer": 0,
-     "why": "Carlos : « Eu sou brasileiro. Moro em São Paulo. » → São Paulo",
+     "why": "Carlos: “Eu sou brasileiro. Moro em São Paulo.” → São Paulo",
      "qTr": {
       "en": "Where does Carlos live?",
       "vi": "Carlos sống ở đâu?",
@@ -668,7 +668,7 @@
       "Trinta anos"
      ],
      "answer": 0,
-     "why": "Carlos : « Tenho vinte e cinco anos. E você? » → Vinte e cinco anos",
+     "why": "Carlos: “Tenho vinte e cinco anos. E você?” → Vinte e cinco anos",
      "qTr": {
       "en": "How old is Carlos?",
       "vi": "Carlos bao nhiêu tuổi?",
@@ -696,7 +696,7 @@
       "Estudante"
      ],
      "answer": 0,
-     "why": "Ama : « Eu sou professora. E você? » → Professora",
+     "why": "Ama: “Eu sou professora. E você?” → Professora",
      "qTr": {
       "en": "What is Ama's job?",
       "vi": "Nghề nghiệp của Ama là gì?",
@@ -983,7 +983,7 @@
     },
     {
      "who": "carlos",
-     "pt": "Fica dez reais, moça.",
+     "pt": "São dez reais, moça.",
      "tr": {
       "en": "That's ten reais, miss.",
       "vi": "Hết mười reais, cô.",
@@ -1053,7 +1053,7 @@
       "Dez reais"
      ],
      "answer": 0,
-     "why": "Carlos : « Quatro reais o quilo. » → Quatro reais",
+     "why": "Carlos: “Quatro reais o quilo.” → Quatro reais",
      "qTr": {
       "en": "How much is a kilo of apples?",
       "vi": "Một ký táo giá bao nhiêu?",
@@ -1090,7 +1090,7 @@
       "Quatro reais"
      ],
      "answer": 0,
-     "why": "Carlos : « Fica dez reais, moça. » → Dez reais",
+     "why": "Carlos: “São dez reais, moça.” → Dez reais",
      "qTr": {
       "en": "How much does Ama pay in total?",
       "vi": "Tổng cộng Ama trả bao nhiêu tiền?",
@@ -1456,7 +1456,7 @@
       "Só uma irmã"
      ],
      "answer": 0,
-     "why": "Ama : « Tenho, sim. Um irmão e uma irmã. » → Um irmão e uma irmã",
+     "why": "Ama: “Tenho, sim. Um irmão e uma irmã.” → Um irmão e uma irmã",
      "qTr": {
       "en": "Who is in Ama's family?",
       "vi": "Trong gia đình Ama có những ai?",
@@ -1484,7 +1484,7 @@
       "Em Lima"
      ],
      "answer": 0,
-     "why": "Ama : « Eles moram em Hanói, no Vietnã. » → Em Hanói",
+     "why": "Ama: “Eles moram em Hanói, no Vietnã.” → Em Hanói",
      "qTr": {
       "en": "Where do Ama's parents live?",
       "vi": "Bố mẹ của Ama sống ở đâu?",
@@ -1512,7 +1512,7 @@
       "Garçom"
      ],
      "answer": 0,
-     "why": "Carlos : « Meu pai é cozinheiro. Minha mãe é médica. » → Cozinheiro",
+     "why": "Carlos: “Meu pai é cozinheiro. Minha mãe é médica.” → Cozinheiro",
      "qTr": {
       "en": "What is Carlos's father's job?",
       "vi": "Bố của Carlos làm nghề gì?",
@@ -1869,7 +1869,7 @@
       "Às cinco"
      ],
      "answer": 0,
-     "why": "Ama : « Já? O filme começa às quatro. » → Às quatro",
+     "why": "Ama: “Já? O filme começa às quatro.” → Às quatro",
      "qTr": {
       "en": "What time does the movie start?",
       "vi": "Mấy giờ phim bắt đầu?",
@@ -1906,7 +1906,7 @@
       "Na padaria"
      ],
      "answer": 0,
-     "why": "Carlos : « Na frente do cinema, às três e meia. » → Na frente do cinema",
+     "why": "Carlos: “Na frente do cinema, às três e meia.” → Na frente do cinema",
      "qTr": {
       "en": "Where do they meet?",
       "vi": "Họ gặp nhau ở đâu?",
@@ -2263,7 +2263,7 @@
       "Vinte minutos"
      ],
      "answer": 0,
-     "why": "Carlos : « Não, são dez minutos a pé. » → Dez minutos",
+     "why": "Carlos: “Não, são dez minutos a pé.” → Dez minutos",
      "qTr": {
       "en": "How many minutes on foot is it to the bus station?",
       "vi": "Đi bộ đến bến xe mất bao nhiêu phút?",
@@ -2300,7 +2300,7 @@
       "Em frente"
      ],
      "answer": 0,
-     "why": "Carlos : « Sim, siga em frente. No sinal, vire à esquerda. » → À esquerda",
+     "why": "Carlos: “Sim, siga em frente. No sinal, vire à esquerda.” → À esquerda",
      "qTr": {
       "en": "Which way does Ama turn at the traffic light?",
       "vi": "Ama rẽ hướng nào ở đèn giao thông?",
@@ -2666,7 +2666,7 @@
       "No carro"
      ],
      "answer": 0,
-     "why": "Carlos : « Tenho, está na minha mochila. » → Na mochila",
+     "why": "Carlos: “Tenho, está na minha mochila.” → Na mochila",
      "qTr": {
       "en": "Where is Carlos's umbrella?",
       "vi": "Ô của Carlos ở đâu?",
@@ -2694,7 +2694,7 @@
       "Verde"
      ],
      "answer": 0,
-     "why": "Carlos : « Aqui, use meu casaco azul. » → Azul",
+     "why": "Carlos: “Aqui, use meu casaco azul.” → Azul",
      "qTr": {
       "en": "What color is Carlos's coat?",
       "vi": "Áo khoác của Carlos màu gì?",
@@ -2961,7 +2961,7 @@
     },
     {
      "who": "ama",
-     "pt": "Eu adoro esse livro! Muito obrigada.",
+     "pt": "Eu adoro esse livro! Muito obrigada!",
      "tr": {
       "en": "I love this book! Thank you so much.",
       "vi": "Mình rất thích cuốn sách này! Cảm ơn cậu nhiều.",
@@ -3080,7 +3080,7 @@
       "Trinta anos"
      ],
      "answer": 0,
-     "why": "Ama : « Não, eu tenho vinte e seis anos! » → Vinte e seis anos",
+     "why": "Ama: “Não, eu tenho vinte e seis anos!” → Vinte e seis anos",
      "qTr": {
       "en": "How old is Ama?",
       "vi": "Ama bao nhiêu tuổi?",
@@ -3108,7 +3108,7 @@
       "Uma caneta"
      ],
      "answer": 0,
-     "why": "Carlos : « Aqui está. É um livro. » → Um livro",
+     "why": "Carlos: “Aqui está. É um livro.” → Um livro",
      "qTr": {
       "en": "What is Carlos's present?",
       "vi": "Món quà của Carlos là gì?",
@@ -3136,7 +3136,7 @@
       "Bolo de baunilha"
      ],
      "answer": 0,
-     "why": "Carlos : « E tem um bolo de chocolate. » → Bolo de chocolate",
+     "why": "Carlos: “E tem um bolo de chocolate.” → Bolo de chocolate",
      "qTr": {
       "en": "What cake is there at the party?",
       "vi": "Ở bữa tiệc có loại bánh nào?",
@@ -3197,7 +3197,7 @@
        }
       },
       {
-       "pt": "Muito obrigada.",
+       "pt": "Muito obrigada!",
        "m": {
         "en": "Thank you so much.",
         "vi": "Cảm ơn cậu nhiều.",
