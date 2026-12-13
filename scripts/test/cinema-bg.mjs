@@ -5,6 +5,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { spawnSync } from 'node:child_process';
+// bộ nặng ở kho ngoài (infra/offrepo.lock.json): tải đúng commit ghim TRƯỚC khi chấm – tải lỗi/lệch sha256 = đỏ (không bỏ qua)
+if (spawnSync(process.execPath, ['scripts/media/offrepo.mjs', 'pull', 'cinema-bg'], { stdio: 'inherit' }).status !== 0) { console.error('✗ cinema-bg: không tải được bộ cinema-bg từ kho ngoài'); process.exit(1); }
 const D = 'web/cinema/bg', errs = [], M = JSON.parse(fs.readFileSync(`${D}/manifest.json`, 'utf8')), L = M.limits;
 const have = c => spawnSync(c, ['-version'], { stdio: 'ignore' }).status === 0, probe = have('ffprobe'), ffm = have('ffmpeg');
 const want = []; for (let n = 126; n <= 155; n++) if (n !== 148) want.push('FT' + n);

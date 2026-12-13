@@ -1,0 +1,565 @@
+{
+ "id": "city-s07-e01",
+ "kind": "comic",
+ "series": "city-s07",
+ "no": 1,
+ "level": "A1",
+ "title": "The Missing Cake",
+ "summary": "A cake vanishes from its stand at the bakery, and Emma and James follow a trail of small clues.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S07 - Case Files: Maple Street"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-17021a3f",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Leo": "carlos",
+  "James": "carlos",
+  "Victor": "carlos",
+  "Nora": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Mix-up",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Where is the cake?",
+     "img": "c1-p01-d5174e73",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The cake is not here.",
+     "img": "c1-p02-928f23e3",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Is it in that box?",
+     "img": "c1-p03-2c3dd26d",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "That box is empty.",
+     "img": "c1-p04-6c8f90cd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look at the table.",
+     "img": "c1-p05-de8ee4fd",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is a yellow bag.",
+     "img": "c1-p06-a7ae32a3",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "That bag is mine.",
+     "img": "c1-p07-74fe8d53",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Where is your cake?",
+     "img": "c1-p08-06442292",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "It is for my shop.",
+     "img": "c1-p09-9ed1e919",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is the shop open?",
+     "img": "c1-p10-89c6e97d",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, the door is open.",
+     "img": "c1-p11-444cde3a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look, there is some cream!",
+     "img": "c1-p12-e3b4c824",
+     "h": 810
+    }
+   ],
+   "words": [
+    "cake",
+    "where",
+    "here",
+    "box",
+    "table",
+    "look",
+    "bag",
+    "there",
+    "shop",
+    "door"
+   ],
+   "quiz": [
+    {
+     "q": "What is missing?",
+     "options": [
+      "A key",
+      "A cake",
+      "A cup"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A cake\"."
+    },
+    {
+     "q": "Whose bag is yellow?",
+     "options": [
+      "James’s",
+      "Emma’s",
+      "Leo’s"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Leo’s\"."
+    },
+    {
+     "q": "What is near the window?",
+     "options": [
+      "Cream",
+      "A shoe",
+      "A bell"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Cream\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What detail can you find in this picture?"
+   },
+   "say": {
+    "q": "Ask where the cake is.",
+    "a": [
+     "Where is the cake?",
+     "Can you find the cake?"
+    ]
+   }
+  },
+  {
+   "title": "A Small Surprise",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Look at the window.",
+     "img": "c2-p01-00444405",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The window is very warm.",
+     "img": "c2-p02-5e23444d",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "My cake was here.",
+     "img": "c2-p03-47ee644c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is it behind the door?",
+     "img": "c2-p04-4c85c674",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is a small table.",
+     "img": "c2-p05-85b36e75",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The table is empty.",
+     "img": "c2-p06-9068482d",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Can you find my cake?",
+     "img": "c2-p07-73254901",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can find it.",
+     "img": "c2-p08-8e9d2f40",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Where is the yellow bag?",
+     "img": "c2-p09-94f6c5d9",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The bag is right here.",
+     "img": "c2-p10-c79189ae",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I need that bag.",
+     "img": "c2-p11-fbc8ae15",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "What is in your box?",
+     "img": "c2-p12-e79f00d4",
+     "h": 720
+    }
+   ],
+   "words": [
+    "window",
+    "look",
+    "cake",
+    "here",
+    "door",
+    "table",
+    "there",
+    "find",
+    "bag",
+    "where",
+    "box"
+   ],
+   "quiz": [
+    {
+     "q": "How is the window?",
+     "options": [
+      "Wet",
+      "Cold",
+      "Warm"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"The window is very warm.\""
+    },
+    {
+     "q": "What is behind the door?",
+     "options": [
+      "A table",
+      "A bed",
+      "A bike"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A table\"."
+    },
+    {
+     "q": "Who brings a box?",
+     "options": [
+      "Maya",
+      "Victor",
+      "Nora"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Victor\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What detail can you find in this picture?"
+   },
+   "say": {
+    "q": "Offer to find the cake.",
+    "a": [
+     "We can find it.",
+     "Let me help you."
+    ]
+   }
+  },
+  {
+   "title": "A New Lead",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "There are cups in here.",
+     "img": "c3-p01-b68b0d26",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Please close the box here.",
+     "img": "c3-p02-be89c7da",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Look near the back door.",
+     "img": "c3-p03-3f6cf590",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Where is the back door?",
+     "img": "c3-p04-32bf11e8",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "It is behind the table.",
+     "img": "c3-p05-082359ec",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is another window.",
+     "img": "c3-p06-fca12801",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look at the window glass.",
+     "img": "c3-p07-2a9d185f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can see a cake!",
+     "img": "c3-p08-f2551781",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Where is it, Emma?",
+     "img": "c3-p09-f9233674",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "It is over there.",
+     "img": "c3-p10-da0699fc",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let us find the cake.",
+     "img": "c3-p11-df4c5116",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "My cake is here!",
+     "img": "c3-p12-b86e8355",
+     "h": 810
+    }
+   ],
+   "words": [
+    "here",
+    "there",
+    "box",
+    "door",
+    "look",
+    "where",
+    "table",
+    "window",
+    "cake",
+    "find"
+   ],
+   "quiz": [
+    {
+     "q": "What is in Victor’s box?",
+     "options": [
+      "Cups",
+      "Cake",
+      "Keys"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Cups\"."
+    },
+    {
+     "q": "Where do they look next?",
+     "options": [
+      "Hotel",
+      "Back door",
+      "Street"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"Look near the back door.\""
+    },
+    {
+     "q": "What does Emma see in the glass?",
+     "options": [
+      "A dog",
+      "A bus",
+      "A cake"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"I can see a cake!\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What detail can you find in this picture?"
+   },
+   "say": {
+    "q": "Ask what is in a box.",
+    "a": [
+     "What is in the box?",
+     "What is inside the box?"
+    ]
+   }
+  },
+  {
+   "title": "One More Question",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "The cake is safe now.",
+     "img": "c4-p01-27a7052e",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Why is it here?",
+     "img": "c4-p02-01436374",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "The window was too hot.",
+     "img": "c4-p03-335220f9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "You moved the cake.",
+     "img": "c4-p04-aff6513f",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, it is cool here.",
+     "img": "c4-p05-c4c5a984",
+     "h": 720
+    },
+    {
+     "who": "Leo",
+     "text": "Thank you for your help.",
+     "img": "c4-p06-69428ada",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I have some cake here?",
+     "img": "c4-p07-441f3df1",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "There is enough for you.",
+     "img": "c4-p08-931c60e3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look inside the empty box.",
+     "img": "c4-p09-efe8ed9a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I can find a flower.",
+     "img": "c4-p10-33f1b100",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is it from this shop?",
+     "img": "c4-p11-a8268a15",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Where does this flower come from?",
+     "img": "c4-p12-b0cb2e80",
+     "h": 810
+    }
+   ],
+   "words": [
+    "cake",
+    "here",
+    "window",
+    "there",
+    "box",
+    "look",
+    "find",
+    "shop",
+    "where"
+   ],
+   "quiz": [
+    {
+     "q": "Who moved the cake?",
+     "options": [
+      "Victor",
+      "Nora",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Nora\"."
+    },
+    {
+     "q": "Why did she move it?",
+     "options": [
+      "Too dark",
+      "Too small",
+      "Too hot"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"The window was too hot.\""
+    },
+    {
+     "q": "What is in the box?",
+     "options": [
+      "A flower token",
+      "A cup",
+      "A ticket"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A flower token\"."
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What detail can you find in this picture?"
+   },
+   "say": {
+    "q": "Ask why the cake is here.",
+    "a": [
+     "Why is it here?",
+     "Why is the cake here?"
+    ]
+   }
+  }
+ ]
+}

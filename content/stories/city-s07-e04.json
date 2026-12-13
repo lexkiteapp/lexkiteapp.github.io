@@ -1,0 +1,569 @@
+{
+ "id": "city-s07-e04",
+ "kind": "comic",
+ "series": "city-s07",
+ "no": 4,
+ "level": "A1",
+ "title": "The Sunflower Bookmark",
+ "summary": "Two blue books look alike, and a pressed flower bookmark leads to the reader.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S07 - Case Files: Maple Street"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-7a488632",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Maya": "ama",
+  "Emma": "ama",
+  "James": "carlos",
+  "Leo": "carlos",
+  "Nora": "ama"
+ },
+ "chapters": [
+  {
+   "title": "Two Blue Books",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "This book is on the wrong shelf.",
+     "img": "c1-p01-a611adff",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Where is its usual shelf?",
+     "img": "c1-p02-d84df714",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Here is the old book section.",
+     "img": "c1-p03-78927485",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is this the new book?",
+     "img": "c1-p04-2ad34a40",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "No, look at the first page.",
+     "img": "c1-p05-d54db9d3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I open this one?",
+     "img": "c1-p06-8c307895",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Please be quiet here.",
+     "img": "c1-p07-61a2de35",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can read quietly.",
+     "img": "c1-p08-00e1b845",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "People borrow both books here.",
+     "img": "c1-p09-85f12134",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Where is the library card?",
+     "img": "c1-p10-28d18ae1",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "You need a card to borrow books.",
+     "img": "c1-p11-6502af1d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I return this book now?",
+     "img": "c1-p12-1fab1851",
+     "h": 810
+    }
+   ],
+   "words": [
+    "book",
+    "shelf",
+    "old",
+    "new",
+    "page",
+    "open",
+    "quiet",
+    "read",
+    "borrow",
+    "card",
+    "return"
+   ],
+   "quiz": [
+    {
+     "q": "What is wrong?",
+     "options": [
+      "A book is misplaced",
+      "A chair is broken",
+      "A door is locked"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A book is misplaced\"."
+    },
+    {
+     "q": "What color are both books?",
+     "options": [
+      "Red",
+      "Blue",
+      "Green"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Blue\"."
+    },
+    {
+     "q": "What is needed to borrow books?",
+     "options": [
+      "A key",
+      "A flower",
+      "A card"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"You need a card to borrow books.\""
+    }
+   ],
+   "clue": {
+    "at": 0,
+    "q": "What emblem is on the first book?"
+   },
+   "say": {
+    "q": "Ask to open a book.",
+    "a": [
+     "Can I open this one?",
+     "Can I open this book?"
+    ]
+   }
+  },
+  {
+   "title": "The Reader",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "Can I borrow a book today?",
+     "img": "c2-p01-4cdc42fb",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Here is your card.",
+     "img": "c2-p02-a917b4bc",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I want to read the old book.",
+     "img": "c2-p03-184b5f88",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this your book?",
+     "img": "c2-p04-cd942459",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "No, mine has a tree inside.",
+     "img": "c2-p05-721794aa",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you open the first page?",
+     "img": "c2-p06-9c7c9ab7",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Here is the tree.",
+     "img": "c2-p07-38879735",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Please return it next week.",
+     "img": "c2-p08-51ac82cd",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Can I write in my notebook?",
+     "img": "c2-p09-f8035de9",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, but keep the library quiet.",
+     "img": "c2-p10-3a8e479f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Where is the new book shelf?",
+     "img": "c2-p11-85c22968",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let me check that shelf.",
+     "img": "c2-p12-305fb884",
+     "h": 810
+    }
+   ],
+   "words": [
+    "book",
+    "borrow",
+    "card",
+    "read",
+    "old",
+    "page",
+    "open",
+    "return",
+    "write",
+    "quiet",
+    "shelf",
+    "new"
+   ],
+   "quiz": [
+    {
+     "q": "Who wants a book?",
+     "options": [
+      "Leo",
+      "Nora",
+      "Victor"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Leo\"."
+    },
+    {
+     "q": "What picture identifies Leo’s book?",
+     "options": [
+      "A boat",
+      "A tree",
+      "A moon"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A tree\"."
+    },
+    {
+     "q": "Where can Leo write?",
+     "options": [
+      "On the wall",
+      "In the library book",
+      "In his notebook"
+     ],
+     "answer": 2,
+     "explain": "Leo says, \"Can I write in my notebook?\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What picture is inside Leo’s book?"
+   },
+   "say": {
+    "q": "Ask to borrow a book.",
+    "a": [
+     "Can I borrow a book today?",
+     "Can I borrow a book?"
+    ]
+   }
+  },
+  {
+   "title": "The Pressed Flower",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "Is this seat free?",
+     "img": "c3-p01-8dd29409",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, it is quiet here.",
+     "img": "c3-p02-4dd0c07c",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I read here after my park walk.",
+     "img": "c3-p03-9c2edba8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Do you know this old book?",
+     "img": "c3-p04-18012f28",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, I must return it today.",
+     "img": "c3-p05-ada96c1b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I open it for you?",
+     "img": "c3-p06-a79b9012",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Look at the last page.",
+     "img": "c3-p07-aabea118",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Here is a pressed flower.",
+     "img": "c3-p08-ad5c526c",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I use it when I read.",
+     "img": "c3-p09-adc2d333",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Did you write on this card?",
+     "img": "c3-p10-79504929",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "No, I write in my notebook.",
+     "img": "c3-p11-ef39193c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I put it on the shelf?",
+     "img": "c3-p12-c262052c",
+     "h": 810
+    }
+   ],
+   "words": [
+    "quiet",
+    "read",
+    "book",
+    "old",
+    "return",
+    "open",
+    "page",
+    "write",
+    "card",
+    "shelf",
+    "press"
+   ],
+   "quiz": [
+    {
+     "q": "Who recognizes the moon book?",
+     "options": [
+      "Nora",
+      "Leo",
+      "Victor"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Nora\"."
+    },
+    {
+     "q": "What is inside?",
+     "options": [
+      "A coin",
+      "A pressed flower",
+      "A key"
+     ],
+     "answer": 1,
+     "explain": "James says, \"Here is a pressed flower.\""
+    },
+    {
+     "q": "Where does Nora write?",
+     "options": [
+      "On the shelf",
+      "On the card",
+      "In her notebook"
+     ],
+     "answer": 2,
+     "explain": "Nora says, \"No, I write in my notebook.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What flower is on the bookmark?"
+   },
+   "say": {
+    "q": "Ask permission to open a book.",
+    "a": [
+     "Can I open it for you?",
+     "Can I open the book?"
+    ]
+   }
+  },
+  {
+   "title": "One More Sunflower",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "Here is the right shelf.",
+     "img": "c4-p01-dc66e1dc",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The new book goes over there.",
+     "img": "c4-p02-f48a530c",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I can return mine next week.",
+     "img": "c4-p03-08ea3473",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I see that card again?",
+     "img": "c4-p04-64f0155b",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Here is my old bookmark.",
+     "img": "c4-p05-55d25452",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We have three wooden flowers.",
+     "img": "c4-p06-6188588b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This flower looks the same.",
+     "img": "c4-p07-33172d8e",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I found it on a park bench.",
+     "img": "c4-p08-af05b16c",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Can you write that in your notebook?",
+     "img": "c4-p09-2aea48f2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, I can write it down.",
+     "img": "c4-p10-4359c992",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We need to read more clues.",
+     "img": "c4-p11-8856130b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Who put this flower in the book?",
+     "img": "c4-p12-cdad088d",
+     "h": 810
+    }
+   ],
+   "words": [
+    "shelf",
+    "book",
+    "new",
+    "return",
+    "card",
+    "old",
+    "write",
+    "read",
+    "bench",
+    "clue"
+   ],
+   "quiz": [
+    {
+     "q": "Where did Nora find the bookmark?",
+     "options": [
+      "On a park bench",
+      "In a shop",
+      "In a car"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"I found it on a park bench.\""
+    },
+    {
+     "q": "How many wooden flowers are shown?",
+     "options": [
+      "Two",
+      "Three",
+      "Four"
+     ],
+     "answer": 1,
+     "explain": "James says, \"We have three wooden flowers.\""
+    },
+    {
+     "q": "What links the clues?",
+     "options": [
+      "A blue ribbon",
+      "A key",
+      "A sunflower"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A sunflower\"."
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What shape appears on all three tokens?"
+   },
+   "say": {
+    "q": "Ask to see an item again.",
+    "a": [
+     "Can I see that card again?",
+     "Can I see the card again?"
+    ]
+   }
+  }
+ ]
+}

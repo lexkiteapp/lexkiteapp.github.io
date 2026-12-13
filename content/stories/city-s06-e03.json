@@ -128,7 +128,7 @@
       "Green"
      ],
      "answer": 0,
-     "explain": "The answer is \"Blue\"."
+     "explain": "Emma says, \"Can I knock on the door?\" The door in the panel is blue, and Victor opens it a moment later."
     },
     {
      "q": "What is the dog’s name?",
@@ -257,7 +257,7 @@
       "A blue bell"
      ],
      "answer": 1,
-     "explain": "The answer is \"A round silver tag\"."
+     "explain": "Victor says, \"Max has a different collar.\" The panel shows that Max wears a round silver tag, while Buddy's collar is teal."
     },
     {
      "q": "Can the prints show a name?",
@@ -267,7 +267,7 @@
       "No"
      ],
      "answer": 2,
-     "explain": "The answer is \"No\"."
+     "explain": "Emma says, \"A print cannot tell his name.\" A paw print only shows the shape of a paw, so it cannot show a dog's name."
     },
     {
      "q": "What is behind Buddy in the photo?",
@@ -407,7 +407,7 @@
       "Sleeps"
      ],
      "answer": 1,
-     "explain": "The answer is \"Sits\"."
+     "explain": "Victor says, \"Max, sit next to me.\" Max obeys, so he sits."
     }
    ],
    "clue": {
@@ -521,7 +521,7 @@
       "The station"
      ],
      "answer": 1,
-     "explain": "The answer is \"The shop\"."
+     "explain": "James says, \"The shop is next to this house.\" The shop is where Emma and James go next."
     },
     {
      "q": "Who has the red collar?",
@@ -531,7 +531,7 @@
       "Max"
      ],
      "answer": 2,
-     "explain": "The answer is \"Max\"."
+     "explain": "James says, \"I can see a red collar,\" and Emma answers, \"That is Max again!\" Max is the dog with the red collar."
     },
     {
      "q": "How many dogs are at the end?",
@@ -541,7 +541,7 @@
       "One"
      ],
      "answer": 0,
-     "explain": "The answer is \"Two\"."
+     "explain": "James says, \"Wait, another dog is behind him,\" and Emma asks, \"Is that Buddy next to Max?\" So there are two dogs at the end: Max and Buddy."
     }
    ],
    "clue": {

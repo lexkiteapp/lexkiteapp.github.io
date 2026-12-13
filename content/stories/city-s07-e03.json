@@ -1,0 +1,572 @@
+{
+ "id": "city-s07-e03",
+ "kind": "comic",
+ "series": "city-s07",
+ "no": 3,
+ "level": "A1",
+ "title": "The Missing Cushion",
+ "summary": "A bench cushion disappears from the park until a gardener finds it drying in the wind.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S07 - Case Files: Maple Street"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-bfe66c20",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Nora": "ama",
+  "Emma": "ama",
+  "James": "carlos",
+  "Leo": "carlos",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Empty Bench",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "Where is my seat cushion?",
+     "img": "c1-p01-25bbb57b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this your usual bench?",
+     "img": "c1-p02-0dd8ec23",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, I walk here every morning.",
+     "img": "c1-p03-b7c6f36b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The wind is strong today.",
+     "img": "c1-p04-18ccbc46",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is it under the bench?",
+     "img": "c1-p05-657da56a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is water under it.",
+     "img": "c1-p06-fecca0a2",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "My cushion was wet yesterday.",
+     "img": "c1-p07-61b771e3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I look behind the tree?",
+     "img": "c1-p08-71e5537c",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Please walk, not run.",
+     "img": "c1-p09-435de807",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look over there!",
+     "img": "c1-p10-8a0ffcd9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this from your seat?",
+     "img": "c1-p11-de50c472",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "No, my cushion is yellow.",
+     "img": "c1-p12-ca142c19",
+     "h": 810
+    }
+   ],
+   "words": [
+    "seat",
+    "bench",
+    "walk",
+    "wind",
+    "under",
+    "wet",
+    "tree",
+    "behind",
+    "run",
+    "over",
+    "cushion"
+   ],
+   "quiz": [
+    {
+     "q": "What is missing?",
+     "options": [
+      "A cushion",
+      "A vase",
+      "A bag"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A cushion\"."
+    },
+    {
+     "q": "What color is it?",
+     "options": [
+      "Green",
+      "Yellow",
+      "Red"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Yellow\"."
+    },
+    {
+     "q": "What is under the bench?",
+     "options": [
+      "A flower",
+      "A cushion",
+      "Water"
+     ],
+     "answer": 2,
+     "explain": "James says, \"There is water under it.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What color is the loose ribbon?"
+   },
+   "say": {
+    "q": "Ask where a missing item is.",
+    "a": [
+     "Where is my seat cushion?",
+     "Where is the cushion?"
+    ]
+   }
+  },
+  {
+   "title": "Gone with the Wind",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "The wind can move light things.",
+     "img": "c2-p01-24acdcc6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can I walk around the tree?",
+     "img": "c2-p02-f9ff6bf8",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look behind that flower bed.",
+     "img": "c2-p03-a8f84d71",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Here is a wet leaf.",
+     "img": "c2-p04-891cfc7f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That leaf cannot be our seat.",
+     "img": "c2-p05-92b443f1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is that yellow thing under the tree?",
+     "img": "c2-p06-3df6996c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "It is a dry flower.",
+     "img": "c2-p07-03843341",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Why do you run around the park?",
+     "img": "c2-p08-45f5ab62",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We need a yellow seat cushion.",
+     "img": "c2-p09-33dc47e5",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I saw one over there.",
+     "img": "c2-p10-c6363a0a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can we walk with you?",
+     "img": "c2-p11-ae56c35f",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, the park shed is near.",
+     "img": "c2-p12-1c126cf3",
+     "h": 810
+    }
+   ],
+   "words": [
+    "wind",
+    "tree",
+    "walk",
+    "behind",
+    "wet",
+    "seat",
+    "under",
+    "dry",
+    "park",
+    "run",
+    "over",
+    "leaf",
+    "cushion"
+   ],
+   "quiz": [
+    {
+     "q": "What does James find?",
+     "options": [
+      "A dry flower",
+      "A cushion",
+      "A vase"
+     ],
+     "answer": 0,
+     "explain": "James says, \"It is a dry flower.\""
+    },
+    {
+     "q": "Who joins them?",
+     "options": [
+      "Nora",
+      "Victor",
+      "Leo"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Leo\"."
+    },
+    {
+     "q": "Where does Leo point?",
+     "options": [
+      "Bakery",
+      "Park shed",
+      "Bank"
+     ],
+     "answer": 1,
+     "explain": "Leo says, \"Yes, the park shed is near.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What yellow object does James hold?"
+   },
+   "say": {
+    "q": "Ask to walk with someone.",
+    "a": [
+     "Can we walk with you?",
+     "Can I walk with you?"
+    ]
+   }
+  },
+  {
+   "title": "The Drying Cushion",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "Please do not run here.",
+     "img": "c3-p01-8e31b9b2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this your park shed?",
+     "img": "c3-p02-a69987a4",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, I help in the park.",
+     "img": "c3-p03-e98da0d2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Did the wind move a cushion?",
+     "img": "c3-p04-e01d030c",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I found it behind the bench.",
+     "img": "c3-p05-c93c86ba",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Was it wet?",
+     "img": "c3-p06-d7a3f3bf",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, I put it under this roof.",
+     "img": "c3-p07-4161b7e0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Here is the missing seat cushion!",
+     "img": "c3-p08-29f6b577",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is it dry now?",
+     "img": "c3-p09-38395285",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, it is dry.",
+     "img": "c3-p10-f2d4697d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can I take it over there?",
+     "img": "c3-p11-e27aeb9e",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, but walk slowly.",
+     "img": "c3-p12-308f5d65",
+     "h": 810
+    }
+   ],
+   "words": [
+    "run",
+    "park",
+    "wind",
+    "bench",
+    "behind",
+    "wet",
+    "under",
+    "seat",
+    "dry",
+    "over",
+    "walk",
+    "cushion"
+   ],
+   "quiz": [
+    {
+     "q": "Who found the cushion?",
+     "options": [
+      "Leo",
+      "Victor",
+      "Maya"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Victor\"."
+    },
+    {
+     "q": "Where was it found?",
+     "options": [
+      "Behind the bench",
+      "In a vase",
+      "Under a car"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"I found it behind the bench.\""
+    },
+    {
+     "q": "Why was it on the rack?",
+     "options": [
+      "To hide it",
+      "To sell it",
+      "To dry it"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"To dry it\"."
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "Where is the yellow cushion drying?"
+   },
+   "say": {
+    "q": "Ask whether something is dry.",
+    "a": [
+     "Is it dry now?",
+     "Is the cushion dry?"
+    ]
+   }
+  },
+  {
+   "title": "A Third Flower",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "Here is my favorite bench.",
+     "img": "c4-p01-93799494",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Here is your dry cushion.",
+     "img": "c4-p02-39ebd1b5",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Thank you for my seat.",
+     "img": "c4-p03-70042a8d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The wind is quiet now.",
+     "img": "c4-p04-3ea71bde",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We did not need to run.",
+     "img": "c4-p05-4e1ddeb5",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Can I walk with you later?",
+     "img": "c4-p06-8ec21dfe",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Of course, this park is lovely.",
+     "img": "c4-p07-1f544d96",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look over here, behind the cushion.",
+     "img": "c4-p08-56f2604b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is this another wooden flower?",
+     "img": "c4-p09-67729fa6",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "There was one in my vase.",
+     "img": "c4-p10-8c08d858",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Three flowers, but who put them here?",
+     "img": "c4-p11-ed953a73",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look under the bench once more.",
+     "img": "c4-p12-2f9a27bd",
+     "h": 810
+    }
+   ],
+   "words": [
+    "bench",
+    "dry",
+    "seat",
+    "wind",
+    "run",
+    "walk",
+    "park",
+    "over",
+    "behind",
+    "under",
+    "cushion"
+   ],
+   "quiz": [
+    {
+     "q": "What is returned?",
+     "options": [
+      "A cushion",
+      "A ribbon",
+      "A vase"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A cushion\"."
+    },
+    {
+     "q": "What is behind the cushion?",
+     "options": [
+      "A leaf",
+      "A wooden sunflower",
+      "A key"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A wooden sunflower\"."
+    },
+    {
+     "q": "How many tokens are shown?",
+     "options": [
+      "Two",
+      "Four",
+      "Three"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Three\"."
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What is on the bench behind the cushion?"
+   },
+   "say": {
+    "q": "Thank someone for returning an item.",
+    "a": [
+     "Thank you for my seat.",
+     "Thank you for my cushion."
+    ]
+   }
+  }
+ ]
+}

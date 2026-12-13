@@ -169,7 +169,7 @@
      "가",
      "를",
      "이",
-     "은"
+     "의"
     ],
     "en": "Who is coming? The teacher is coming.",
     "why": "선생님 ends in a consonant, so the subject marker is 이."
@@ -214,9 +214,10 @@
     "s": "지금 밖에 눈___ 내려요.",
     "a": "이",
     "o": [
-     "이",
+     "에게",
      "가",
-     "를"
+     "를",
+     "이"
     ],
     "en": "It is snowing outside now.",
     "why": "눈 ends in a consonant, so the subject of 내리다 takes 이."
@@ -241,7 +242,7 @@
     "o": [
      "를",
      "가",
-     "는",
+     "에게",
      "을"
     ],
     "en": "My friend watches a movie.",
@@ -328,7 +329,7 @@
      "가",
      "이",
      "에",
-     "에서"
+     "에게"
     ],
     "en": "I go to school.",
     "why": "The destination of 가다 takes 에, not 에서."
@@ -446,7 +447,7 @@
   ],
   "exist-itda-eopda": [
    {
-    "s": "집에 고양이가 한 마리 ___.",
+    "s": "집에 고양이가 한 마리 ___. 이름은 나비예요.",
     "a": "있어요",
     "o": [
      "있어요",
@@ -454,7 +455,7 @@
      "없어요",
      "이에요"
     ],
-    "en": "There is one cat at home.",
+    "en": "There is one cat at home. Its name is Nabi.",
     "why": "한 마리 says one cat exists, so 있어요 fits."
    },
    {
@@ -520,7 +521,7 @@
   ],
   "have-itda": [
    {
-    "s": "저는 언니가 한 명 ___.",
+    "s": "저는 언니가 한 명 ___. 이름은 지수예요.",
     "a": "있어요",
     "o": [
      "있어요",
@@ -528,7 +529,7 @@
      "이에요",
      "가요"
     ],
-    "en": "I have one older sister.",
+    "en": "I have one older sister. Her name is Jisu.",
     "why": "한 명 counts a sister I have, so 있어요 fits."
    },
    {
@@ -544,7 +545,7 @@
     "why": "The next sentence says they take the bus, so 없어요."
    },
    {
-    "s": "저는 한국 친구가 두 명 ___.",
+    "s": "저는 한국 친구가 두 명 ___. 두 사람 다 서울에 살아요.",
     "a": "있어요",
     "o": [
      "먹어요",
@@ -552,7 +553,7 @@
      "없어요",
      "이에요"
     ],
-    "en": "I have two Korean friends.",
+    "en": "I have two Korean friends. Both live in Seoul.",
     "why": "두 명 counts friends I have, so 있어요 fits."
    },
    {
@@ -561,7 +562,8 @@
     "o": [
      "없어요",
      "이에요",
-     "있어요"
+     "있어요",
+     "읽어요"
     ],
     "en": "I have no homework today, so I can play as much as I like.",
     "why": "Use 없어요 with 이/가 to say you do not have something."
@@ -572,7 +574,8 @@
     "o": [
      "있어요",
      "이에요",
-     "없어요"
+     "없어요",
+     "가요"
     ],
     "en": "My room has a big window, so it is very bright.",
     "why": "N이/가 있어요 says that something exists or that you have it."
@@ -595,7 +598,7 @@
     "s": "지금 커피를 ___.",
     "a": "마셔요",
     "o": [
-     "마시자",
+     "마시는",
      "마셔요",
      "마시고",
      "마시러"
@@ -1134,15 +1137,15 @@
     "why": "A price is asked with 얼마."
    },
    {
-    "s": "___ 가요?",
+    "s": "___ 가요? 버스로 가요.",
     "a": "어떻게",
     "o": [
      "몇",
      "어떻게",
-     "누구",
+     "무슨",
      "얼마"
     ],
-    "en": "How do you get there?",
+    "en": "How do you get there? I go by bus.",
     "why": "A way of getting somewhere is asked with 어떻게."
    },
    {
@@ -1154,7 +1157,7 @@
      "누구",
      "얼마"
     ],
-    "en": "Why did you not come to school today? I was sick.",
+    "en": "Why didn’t you come to school today? I was sick, so I couldn’t go.",
     "why": "An answer giving a reason with -아서 calls for the question word 왜."
    },
    {
@@ -1166,7 +1169,7 @@
      "어떻게",
      "누가"
     ],
-    "en": "How do you read this character? You read it as san.",
+    "en": "How do you read this Chinese character? It is read as san.",
     "why": "The manner of reading something is asked with 어떻게."
    },
    {
@@ -1261,8 +1264,8 @@
     "s": "사과가 ___ 개 있어요.",
     "a": "세",
     "o": [
-     "사",
      "삼",
+     "셋째",
      "세",
      "셋"
     ],
@@ -1276,7 +1279,7 @@
      "두",
      "하나",
      "둘",
-     "이"
+     "둘째"
     ],
     "en": "We are two people.",
     "why": "두 is native two before the counter 명."
@@ -1288,7 +1291,7 @@
      "하나",
      "한",
      "일",
-     "첫"
+     "첫째"
     ],
     "en": "One cup of coffee, please.",
     "why": "한 is native one before the counter 잔."
@@ -1298,8 +1301,9 @@
     "a": "스무",
     "o": [
      "스무",
-     "이십",
-     "스물"
+     "스물째",
+     "스물",
+     "스무째"
     ],
     "en": "My older sister is twenty years old this year.",
     "why": "스물 becomes 스무 before a counter such as 살."
@@ -1310,7 +1314,8 @@
     "o": [
      "사",
      "네",
-     "넷"
+     "넷",
+     "넷째"
     ],
     "en": "There are four pencils on the desk: one, two, three, and one more.",
     "why": "넷 drops its final consonant and becomes 네 before a counter."
@@ -1321,7 +1326,8 @@
     "o": [
      "하나",
      "한",
-     "일"
+     "일",
+     "첫째"
     ],
     "en": "I have one cat. Its name is Nabi.",
     "why": "Before a counter such as 마리, 하나 becomes 한."
@@ -1463,7 +1469,7 @@
     "why": "Minutes after the hour are counted with 분."
    },
    {
-    "s": "약속 시간은 오후 네 시가 아니라 ___ 시예요. 숫자 5를 보세요.",
+    "s": "약속은 오후 네 시보다 한 시간 늦은 ___ 시예요.",
     "a": "다섯",
     "o": [
      "닷새",
@@ -1471,13 +1477,13 @@
      "오",
      "다섯"
     ],
-    "en": "The appointment is not at four but at five; look at the number 5.",
+    "en": "The appointment is one hour later than four in the afternoon, at five.",
     "why": "Hours take native Korean numbers, so five o’clock is 다섯 시."
    }
   ],
   "dates-days": [
    {
-    "s": "오늘은 삼 ___ 오 일이에요.",
+    "s": "오늘은 삼___ 오 일이에요.",
     "a": "월",
     "o": [
      "개월",
@@ -1486,7 +1492,7 @@
      "일"
     ],
     "en": "Today is March 5th.",
-    "why": "Months use 월 after a Sino-Korean number: 삼 월."
+    "why": "Month names use Sino-Korean numbers plus 월, written together: 삼월."
    },
    {
     "s": "오늘은 목요일이에요. 내일은 ___이에요.",
@@ -1855,7 +1861,7 @@
      "과",
      "이"
     ],
-    "en": "I eat bread and milk.",
+    "en": "I have bread and milk.",
     "why": "빵 ends in a consonant, so the and-particle is 과."
    },
    {
@@ -1925,7 +1931,7 @@
     "a": "고",
     "o": [
      "게",
-     "면",
+     "지",
      "서",
      "고"
     ],
@@ -1949,7 +1955,7 @@
     "a": "고",
     "o": [
      "게",
-     "다",
+     "지",
      "고",
      "서"
     ],
@@ -2655,7 +2661,7 @@
      "의",
      "이"
     ],
-    "en": "What is the weather of Seoul like?",
+    "en": "What's the weather like in Seoul?",
     "why": "의 links two nouns so that the first one modifies the second."
    }
   ],
@@ -2673,12 +2679,12 @@
     "why": "지하철 ends in ㄹ, so the means marker is 로."
    },
    {
-    "s": "오른쪽___로 가세요.",
-    "a": "으",
+    "s": "오른쪽___ 가세요.",
+    "a": "으로",
     "o": [
      "로",
      "를",
-     "으",
+     "으로",
      "이"
     ],
     "en": "Please go to the right.",
@@ -2857,7 +2863,7 @@
     "why": "에서 marks the starting place and 까지 marks the end point."
    },
    {
-    "s": "내일___ 앞으로 매일 아침 운동할 거예요.",
+    "s": "내일___ 매일 아침 운동할 거예요.",
     "a": "부터",
     "o": [
      "를",
@@ -2865,14 +2871,14 @@
      "까지",
      "에게"
     ],
-    "en": "Starting tomorrow, I will exercise every morning from then on.",
+    "en": "Starting tomorrow, I will exercise every morning.",
     "why": "부터 marks when a repeated action begins."
    },
    {
     "s": "어제는 밤 열두 시___ 공부하고 잤어요.",
     "a": "까지",
     "o": [
-     "부터",
+     "에서",
      "를",
      "까지",
      "에게"
@@ -2892,7 +2898,7 @@
      "를"
     ],
     "en": "Today is colder than yesterday.",
-    "why": "어제 보다 compares than yesterday."
+    "why": "Attach 보다 directly to the noun used as the standard of comparison: 어제보다 (than yesterday)."
    },
    {
     "s": "형은 저___ 키가 커요.",
@@ -2904,7 +2910,7 @@
      "를"
     ],
     "en": "My older brother is taller than me.",
-    "why": "저보다 compares than me."
+    "why": "저보다 means “than me”; 보다 marks the standard of comparison."
    },
    {
     "s": "커피___ 차가 좋아요.",
@@ -2916,7 +2922,7 @@
      "보다"
     ],
     "en": "I like tea better than coffee.",
-    "why": "커피보다 compares than coffee."
+    "why": "커피보다 means “than coffee”; 보다 marks the less preferred item in this comparison."
    },
    {
     "s": "서울은 부산___ 더 커요.",
@@ -3022,7 +3028,8 @@
     "o": [
      "줍니다",
      "주십니까",
-     "주십시오"
+     "주십시오",
+     "주셨습니다"
     ],
     "en": "Dear guests, please wait a moment.",
     "why": "A formal polite request ends in 십시오."
@@ -3059,7 +3066,7 @@
     "o": [
      "가",
      "이",
-     "는",
+     "에",
      "을"
     ],
     "en": "The flower is pretty.",
@@ -3104,7 +3111,7 @@
   ],
   "liaison-yeoneum": [
    {
-    "s": "'꽃이'는 ___라고 읽어요.",
+    "s": "‘꽃이’는 ‘___’라고 읽어요.",
     "a": "꼬치",
     "o": [
      "꼬치",
@@ -3112,11 +3119,11 @@
      "꼳이",
      "꼬츠"
     ],
-    "en": "How do you read 꽃이 aloud?",
+    "en": "‘꽃이’ is pronounced ‘꼬치’.",
     "why": "꽃 plus 이 carries ㅊ over: 꼬치."
    },
    {
-    "s": "'밥을'은 ___이라고 읽어요.",
+    "s": "‘밥을’은 ‘___’이라고 읽어요.",
     "a": "바블",
     "o": [
      "밥울",
@@ -3124,11 +3131,11 @@
      "바블",
      "바프"
     ],
-    "en": "How do you read 밥을 aloud?",
+    "en": "‘밥을’ is pronounced ‘바블’.",
     "why": "밥 plus 을 carries ㅂ over: 바블."
    },
    {
-    "s": "'음악이'는 ___라고 읽어요.",
+    "s": "‘음악이’는 ‘___’라고 읽어요.",
     "a": "으마기",
     "o": [
      "으막이",
@@ -3136,11 +3143,11 @@
      "으막기",
      "으마기"
     ],
-    "en": "How do you read 음악이 aloud?",
+    "en": "‘음악이’ is pronounced ‘으마기’.",
     "why": "음악 plus 이 carries ㄱ over: 으마기."
    },
    {
-    "s": "'옷이'는 ___라고 읽어요.",
+    "s": "‘옷이’는 ‘___’라고 읽어요.",
     "a": "오시",
     "o": [
      "오시",
@@ -3148,11 +3155,11 @@
      "옷시",
      "옫이"
     ],
-    "en": "The word '옷이' is pronounced as shown.",
+    "en": "‘옷이’ is pronounced ‘오시’.",
     "why": "A final ㅅ moves to the next syllable as ㅅ before a vowel."
    },
    {
-    "s": "'한국어'는 ___라고 읽어요.",
+    "s": "‘한국어’는 ‘___’라고 읽어요.",
     "a": "한구거",
     "o": [
      "한굳어",
@@ -3160,11 +3167,11 @@
      "한구커",
      "한구거"
     ],
-    "en": "The word '한국어' is pronounced as shown.",
+    "en": "‘한국어’ is pronounced ‘한구거’.",
     "why": "A final ㄱ moves to the following empty initial position."
    },
    {
-    "s": "'낮에'는 ___라고 읽어요.",
+    "s": "‘낮에’는 ‘___’라고 읽어요.",
     "a": "나제",
     "o": [
      "나제",
@@ -3172,7 +3179,7 @@
      "낟에",
      "나세"
     ],
-    "en": "The word '낮에' is pronounced as shown.",
+    "en": "‘낮에’ is pronounced ‘나제’.",
     "why": "Before a vowel particle, final ㅈ carries over with its own sound."
    }
   ],
@@ -3181,7 +3188,7 @@
     "s": "어제는 학교에 ___ 갔어요.",
     "a": "안",
     "o": [
-     "아니",
+     "아닌",
      "않",
      "안",
      "없"
@@ -3366,7 +3373,7 @@
     "a": "피곤해서",
     "o": [
      "피곤하서",
-     "피곤하지만",
+     "피곤하러",
      "피곤해서",
      "피곤아서"
     ],
@@ -3395,7 +3402,7 @@
      "으려고"
     ],
     "en": "The weather was nice, so I took a walk.",
-    "why": "좋다 has the vowel ㅗ, and a past-tense result takes 아서 here."
+    "why": "The stem 좋- contains ㅗ, so it takes -아서 to express a reason: 좋아서."
    }
   ],
   "reason-eunikka": [
@@ -3412,7 +3419,7 @@
     "why": "으니까 gives the reason before the suggestion 탑시다."
    },
    {
-    "s": "추우___ 옷을 입으세요.",
+    "s": "추우___ 따뜻하게 옷을 입으세요.",
     "a": "니까",
     "o": [
      "니까",
@@ -3420,8 +3427,8 @@
      "아서",
      "어서"
     ],
-    "en": "Since it is cold, please put on clothes.",
-    "why": "춥다 ends in a vowel stem here, so 니까."
+    "en": "It's cold, so please dress warmly.",
+    "why": "춥다 is ㅂ-irregular: 춥- becomes 추우- before -니까, giving 추우니까."
    },
    {
     "s": "바쁘___ 나중에 전화할게요.",
@@ -3433,7 +3440,7 @@
      "어서"
     ],
     "en": "Since I am busy, I will call later.",
-    "why": "바쁘다 ends in a vowel, so 니까."
+    "why": "바쁘- ends in a vowel and takes -니까 to give 바쁘니까."
    },
    {
     "s": "비가 오___ 우산을 가져가세요.",
@@ -3464,7 +3471,7 @@
     "a": "으니까",
     "o": [
      "다가",
-     "아서",
+     "으러",
      "니까",
      "으니까"
     ],
@@ -3655,7 +3662,7 @@
      "만들은"
     ],
     "en": "I can make kimchi.",
-    "why": "만들다 drops ㄹ before ㄹ 수: 만들 수."
+    "why": "For a stem already ending in ㄹ, use the stem directly before 수 있다: 만들 수 있다."
    },
    {
     "s": "저는 매운 음식도 잘 먹을 ___ 있어요.",
@@ -3711,8 +3718,8 @@
     "s": "숙제를 해___ 돼요.",
     "a": "야",
     "o": [
-     "도",
-     "면",
+     "는",
+     "고요",
      "서",
      "야"
     ],
@@ -3806,16 +3813,16 @@
     "why": "열어도 돼요 asks permission to open."
    },
    {
-    "s": "이 옷을 한번 입어___ 돼요?",
+    "s": "이 옷을 한번 입어 봐___ 돼요?",
     "a": "도",
     "o": [
      "고",
      "서",
      "도",
-     "면"
+     "지"
     ],
     "en": "May I try on these clothes?",
-    "why": "Asking permission uses -아/어도 돼요."
+    "why": "입어 보다 means to try on; -아/어도 되다 asks permission, giving 입어 봐도 돼요?"
    },
    {
     "s": "이 컴퓨터를 잠깐 써___ 돼요?",
@@ -4106,7 +4113,7 @@
     "a": "보세요",
     "o": [
      "보세요",
-     "보셔요요",
+     "보요",
      "봐세요",
      "보서요"
     ],
@@ -4193,7 +4200,7 @@
     "o": [
      "으러",
      "지",
-     "려",
+     "는",
      "러"
     ],
     "en": "This evening I am going to a friend’s house to hang out.",
@@ -4255,7 +4262,8 @@
     "o": [
      "면서",
      "지만",
-     "도록"
+     "도록",
+     "고서"
     ],
     "en": "It is dangerous to talk on the phone while driving.",
     "why": "-(으)면서 links two actions done at the same time."
@@ -4266,7 +4274,8 @@
     "o": [
      "읽지만",
      "읽으면서",
-     "읽어서"
+     "읽어서",
+     "읽으러"
     ],
     "en": "My father drinks coffee while reading the newspaper every morning.",
     "why": "After a consonant stem such as 읽, use -으면서."
@@ -4277,7 +4286,8 @@
     "o": [
      "먹으면서",
      "먹으면",
-     "먹지만"
+     "먹지만",
+     "먹으러"
     ],
     "en": "We watched the movie while eating popcorn.",
     "why": "-으면서 shows that eating and watching happened together."
@@ -4531,7 +4541,7 @@
     "why": "읽는 is the present modifier of 읽다."
    },
    {
-    "s": "제가 좋아하___ 가수예요.",
+    "s": "제가 지금도 좋아하___ 가수예요.",
     "a": "는",
     "o": [
      "고",
@@ -4539,7 +4549,7 @@
      "은",
      "을"
     ],
-    "en": "It is the singer I like.",
+    "en": "She is a singer I still like even now.",
     "why": "좋아하다 plus 는 gives 좋아하는."
    },
    {
@@ -4675,7 +4685,7 @@
      "하던",
      "하을"
     ],
-    "en": "I have a lot to do this weekend.",
+    "en": "I have a lot to do next weekend.",
     "why": "다음 주말 requires the future modifier 할."
    },
    {
@@ -4687,7 +4697,7 @@
      "보을",
      "볼"
     ],
-    "en": "The movie to watch today is this one.",
+    "en": "This is the movie we will watch later.",
     "why": "이따가 requires the future modifier 볼."
    },
    {
@@ -4696,7 +4706,8 @@
     "o": [
      "입던",
      "입은",
-     "입을"
+     "입을",
+     "입었"
     ],
     "en": "I bought clothes to wear at tomorrow's party.",
     "why": "An action planned for 내일 takes the future modifier 입을."
@@ -4884,7 +4895,7 @@
      "게",
      "지"
     ],
-    "en": "I ate the food deliciously.",
+    "en": "I really enjoyed the food.",
     "why": "맛있다 plus 게 gives the adverb 맛있게."
    },
    {
@@ -5036,27 +5047,27 @@
     "why": "하루도 빠지지 않고 means every day: 매일."
    },
    {
-    "s": "___ 영화관에 가요.",
+    "s": "매주 가는 건 아니지만 한 달에 한두 번 ___ 영화관에 가요.",
     "a": "가끔",
     "o": [
      "가끔",
-     "왜",
-     "어디",
-     "언제"
+     "매일",
+     "항상",
+     "자주"
     ],
-    "en": "I go to the movies sometimes.",
+    "en": "I don’t go every week, but I go to the movies occasionally, once or twice a month.",
     "why": "가끔 means sometimes."
    },
    {
-    "s": "___ 일찍 일어나요.",
+    "s": "하루도 빠짐없이 ___ 일찍 일어나요.",
     "a": "항상",
     "o": [
-     "뭐",
-     "어디",
+     "가끔",
+     "거의",
      "항상",
-     "언제"
+     "별로"
     ],
-    "en": "I always wake up early.",
+    "en": "I always get up early, without missing a single day.",
     "why": "항상 means always."
    },
    {
@@ -5084,7 +5095,7 @@
     "why": "한 번도 늦은 적이 없다 calls for 항상, meaning every time."
    },
    {
-    "s": "저는 영화를 좋아해서 일주일에 네다섯 번이나 ___ 영화를 봐요.",
+    "s": "저는 영화를 좋아해서 ___ 봐요. 일주일에 네다섯 번이나 봐요.",
     "a": "자주",
     "o": [
      "가끔",
@@ -5098,39 +5109,39 @@
   ],
   "degree-adverbs": [
    {
-    "s": "이 음식은 ___ 맛있어요.",
+    "s": "이 음식은 ___ 맛있어요. 한 그릇 더 먹고 싶어요!",
     "a": "아주",
     "o": [
-     "내일",
-     "누구",
-     "어제",
+     "별로",
+     "전혀",
+     "그다지",
      "아주"
     ],
-    "en": "This food is very delicious.",
+    "en": "This food is very delicious. I want another bowl!",
     "why": "아주 means very."
    },
    {
-    "s": "커피가 ___ 뜨거워요.",
+    "s": "커피가 ___ 뜨거워서 지금은 마실 수 없어요.",
     "a": "너무",
     "o": [
-     "내일",
+     "별로",
      "너무",
-     "어디",
-     "어제"
+     "전혀",
+     "그다지"
     ],
-    "en": "The coffee is too hot.",
+    "en": "The coffee is too hot to drink right now.",
     "why": "너무 means too."
    },
    {
-    "s": "한국어를 ___ 해요.",
+    "s": "한국어를 ___ 해요. 아직 인사말만 알아요.",
     "a": "조금",
     "o": [
      "조금",
-     "내일",
-     "어디",
-     "어제"
+     "아주",
+     "전혀",
+     "매우"
     ],
-    "en": "I speak a little Korean.",
+    "en": "I speak a little Korean. I only know some greetings so far.",
     "why": "조금 means a little."
    },
    {
@@ -5146,15 +5157,15 @@
     "why": "너무 marks an excessive degree that causes a negative result."
    },
    {
-    "s": "배가 별로 안 고프니까 ___ 먹을게요.",
+    "s": "배가 별로 안 고프니까 ___ 먹을게요. 한두 숟가락이면 돼요.",
     "a": "조금",
     "o": [
-     "아주",
+     "많이",
      "별로",
      "조금",
-     "너무"
+     "실컷"
     ],
-    "en": "I am not very hungry, so I will eat just a little.",
+    "en": "I’m not very hungry, so I’ll eat a little. A spoonful or two will do.",
     "why": "조금 shows a small amount."
    },
    {
@@ -5172,7 +5183,7 @@
   ],
   "connectors-adverbs": [
    {
-    "s": "비가 왔어요. ___ 집에 있었어요.",
+    "s": "비가 왔어요. ___ 집에 있었어요. (원인과 결과)",
     "a": "그래서",
     "o": [
      "하지만",
@@ -5180,11 +5191,11 @@
      "그렇지만",
      "그래서"
     ],
-    "en": "It rained. So I stayed home.",
+    "en": "It rained. So I stayed home. (cause and result)",
     "why": "Rain causes staying home, so 그래서."
    },
    {
-    "s": "저는 학생이에요. ___ 동생도 학생이에요.",
+    "s": "저는 학생이에요. ___ 동생도 학생이에요. (내용 추가)",
     "a": "그리고",
     "o": [
      "그래서",
@@ -5192,11 +5203,11 @@
      "그리고",
      "하지만"
     ],
-    "en": "I am a student. And my sibling is also a student.",
+    "en": "I am a student. And my sibling is also a student. (addition)",
     "why": "그리고 adds a similar fact: and."
    },
    {
-    "s": "맛있어요. ___ 비싸요.",
+    "s": "맛있어요. ___ 비싸요. (대조)",
     "a": "하지만",
     "o": [
      "그래서",
@@ -5204,7 +5215,7 @@
      "그러면",
      "그러니까"
     ],
-    "en": "It is delicious. But it is expensive.",
+    "en": "It is delicious. But it is expensive. (contrast)",
     "why": "하지만 contrasts delicious with expensive."
    },
    {
@@ -5213,13 +5224,14 @@
     "o": [
      "왜냐하면",
      "그래서",
-     "하지만"
+     "하지만",
+     "그러면"
     ],
     "en": "I had a bad headache. So I took medicine.",
     "why": "그래서 links a cause to its result."
    },
    {
-    "s": "저는 아침에 운동을 해요. ___ 저녁에는 책을 읽어요.",
+    "s": "저는 아침에 운동을 해요. ___ 저녁에는 책을 읽어요. (내용 추가)",
     "a": "그리고",
     "o": [
      "그리고",
@@ -5227,11 +5239,11 @@
      "왜냐하면",
      "그러면"
     ],
-    "en": "I exercise in the morning. And I read in the evening.",
+    "en": "I exercise in the morning. And I read in the evening. (addition)",
     "why": "그리고 simply adds another fact."
    },
    {
-    "s": "정말 열심히 공부했어요. ___ 시험을 잘 못 봤어요.",
+    "s": "정말 열심히 공부했어요. ___ 시험을 잘 못 봤어요. (예상과 다른 결과)",
     "a": "하지만",
     "o": [
      "그래서",
@@ -5239,7 +5251,7 @@
      "왜냐하면",
      "그러면"
     ],
-    "en": "I studied really hard. But I did badly on the test.",
+    "en": "I studied really hard. But I did badly on the test. (unexpected result)",
     "why": "하지만 introduces a result that goes against expectation."
    }
   ],
@@ -5425,7 +5437,7 @@
      "까지",
      "에서"
     ],
-    "en": "It is clothing as white as snow.",
+    "en": "These clothes are as white as snow.",
     "why": "눈같이 means as white as snow."
    },
    {
@@ -5479,7 +5491,7 @@
     "why": "갑시다 is the ㅂ시다 suggestion of 가다."
    },
    {
-    "s": "우리 영화를 봅___.",
+    "s": "친구들에게 함께 영화를 보자고 제안해요. “우리 영화를 봅___!”",
     "a": "시다",
     "o": [
      "까요",
@@ -5487,8 +5499,8 @@
      "습니다",
      "시다"
     ],
-    "en": "Let's watch a movie.",
-    "why": "봅시다 is the suggestion of 보다."
+    "en": "I suggest to my friends that we watch a movie together: “Let’s watch a movie!”",
+    "why": "-ㅂ시다 forms a polite suggestion: 봅시다."
    },
    {
     "s": "빨리 ___.",
@@ -5541,19 +5553,19 @@
   ],
   "honorific-verbs": [
    {
-    "s": "할아버지는 방에 ___.",
+    "s": "높임말을 써요. “할아버지는 방에 ___.”",
     "a": "계세요",
     "o": [
      "계세요",
      "있어요",
-     "있으세요",
+     "있으려고",
      "있다"
     ],
-    "en": "My grandfather is in his room.",
-    "why": "For a grandfather 있다 becomes 계세요."
+    "en": "Use honorific language: My grandfather is in his room.",
+    "why": "When an honored person is present at a location, use 계시다; its polite form is 계세요."
    },
    {
-    "s": "어머니는 지금 ___.",
+    "s": "어머니를 높여 정중하게 말해요. “어머니는 지금 ___.”",
     "a": "주무세요",
     "o": [
      "잤어요",
@@ -5561,11 +5573,11 @@
      "잔다",
      "자고"
     ],
-    "en": "My mother is sleeping now.",
+    "en": "Speak respectfully and politely about your mother: “My mother is sleeping now.”",
     "why": "자다 becomes 주무시다 for respect: 주무세요."
    },
    {
-    "s": "선생님, 점심 ___?",
+    "s": "높임말을 써요. “선생님, 점심 ___?”",
     "a": "드셨어요",
     "o": [
      "먹었어요",
@@ -5573,11 +5585,11 @@
      "먹겠어요",
      "드셨어요"
     ],
-    "en": "Teacher, did you eat lunch?",
+    "en": "Use honorific language: Teacher, did you eat lunch?",
     "why": "먹다 becomes 드시다 for respect: 드셨어요."
    },
    {
-    "s": "할머니, 물 좀 ___. 날씨가 더워요.",
+    "s": "높임말을 써요. “할머니, 물 좀 ___. 날씨가 더워요.”",
     "a": "드세요",
     "o": [
      "마셔",
@@ -5585,11 +5597,11 @@
      "먹어",
      "먹어요"
     ],
-    "en": "Grandmother, please drink some water. It is hot.",
+    "en": "Use honorific language: Grandmother, please drink some water. It is hot.",
     "why": "To an elder, 마시다 or 먹다 is replaced by the honorific 드시다."
    },
    {
-    "s": "아버지께서는 어젯밤에 일찍 ___.",
+    "s": "높임말을 써요. “아버지께서는 어젯밤에 일찍 ___.”",
     "a": "주무셨어요",
     "o": [
      "주무셨어요",
@@ -5597,25 +5609,25 @@
      "잤어요",
      "주무세요"
     ],
-    "en": "My father went to bed early last night.",
+    "en": "Use honorific language: My father went to bed early last night.",
     "why": "With 께서 and a past time, 자다 becomes 주무셨어요."
    },
    {
-    "s": "사장님께서는 지금 사무실에 ___.",
+    "s": "높임말을 써요. “사장님께서는 지금 사무실에 ___.”",
     "a": "계십니다",
     "o": [
      "계셨습니다",
      "있습니다",
-     "있으십니다",
+     "있으려고",
      "계십니다"
     ],
-    "en": "The company president is in the office now.",
+    "en": "Use honorific language: The company president is in the office now.",
     "why": "Being somewhere is 계시다 for an honored person, in the present with 지금."
    }
   ],
   "humble-deurida": [
    {
-    "s": "할머니께 선물을 ___.",
+    "s": "높임말을 써요. “할머니께 선물을 ___.”",
     "a": "드렸어요",
     "o": [
      "주셨어요",
@@ -5623,11 +5635,11 @@
      "드렸어요",
      "줬어요"
     ],
-    "en": "I gave a gift to my grandmother.",
+    "en": "Use honorific language: I gave a gift to my grandmother.",
     "why": "주다 becomes 드리다 when giving to an elder."
    },
    {
-    "s": "선생님___ 인사드렸어요.",
+    "s": "높임말을 써요. “선생님___ 인사드렸어요.”",
     "a": "께",
     "o": [
      "께",
@@ -5635,11 +5647,11 @@
      "에서",
      "한테"
     ],
-    "en": "I greeted the teacher.",
+    "en": "Use honorific language: I greeted the teacher.",
     "why": "께 is the honorific particle for a teacher."
    },
    {
-    "s": "제가 도와 ___.",
+    "s": "교수님께 정중하게 말해요. “제가 도와 ___.”",
     "a": "드릴게요",
     "o": [
      "주셨어요",
@@ -5647,11 +5659,11 @@
      "주세요",
      "드릴게요"
     ],
-    "en": "I will help you.",
+    "en": "Speak politely to a professor: “I will help you.”",
     "why": "도와 드릴게요 is the humble offer."
    },
    {
-    "s": "제가 할아버지께 신문을 읽어 ___.",
+    "s": "높임말을 써요. “제가 할아버지께 신문을 읽어 ___.”",
     "a": "드렸어요",
     "o": [
      "드리셨어요",
@@ -5659,7 +5671,7 @@
      "줬어요",
      "드렸어요"
     ],
-    "en": "I read the newspaper to my grandfather.",
+    "en": "Use honorific language: I read the newspaper to my grandfather.",
     "why": "Your own action for an elder takes 드리다 without -시-."
    },
    {
@@ -5675,7 +5687,7 @@
     "why": "The honorific form of 에게 is 께; 께서 marks a subject."
    },
    {
-    "s": "교수님, 제가 가방을 들어 ___?",
+    "s": "높임말을 써요. “교수님, 제가 가방을 들어 ___?”",
     "a": "드릴까요",
     "o": [
      "주실까요",
@@ -5683,7 +5695,7 @@
      "드릴까요",
      "줄래"
     ],
-    "en": "Professor, shall I carry your bag for you?",
+    "en": "Use honorific language: Professor, shall I carry your bag for you?",
     "why": "Offer help to a superior with the humble 드릴까요."
    }
   ],
@@ -5842,7 +5854,7 @@
     "o": [
      "서",
      "다",
-     "요",
+     "을",
      "데요"
     ],
     "en": "I am busy now, though.",
@@ -5855,7 +5867,7 @@
      "데요",
      "게",
      "다",
-     "요"
+     "을"
     ],
     "en": "I don't really know, though.",
     "why": "모르는데요 softens the statement with 는데요."
@@ -5867,7 +5879,7 @@
      "게",
      "다",
      "데요",
-     "요"
+     "을"
     ],
     "en": "It's raining, you know.",
     "why": "오는데요 comments softly on the rain."
@@ -5914,7 +5926,7 @@
     "s": "한국어를 잘하시___.",
     "a": "네요",
     "o": [
-     "습니다",
+     "으려고",
      "다요",
      "어서",
      "네요"
@@ -5929,9 +5941,9 @@
      "네요",
      "다요",
      "아서",
-     "어요"
+     "으려고"
     ],
-    "en": "The weather is nice today.",
+    "en": "Oh, the weather is nice today!",
     "why": "좋네요 voices a fresh impression of the weather."
    },
    {
@@ -5952,7 +5964,8 @@
     "o": [
      "오네요",
      "오다요",
-     "오아요"
+     "오아요",
+     "오면서"
     ],
     "en": "Wow, it is really snowing a lot outside!",
     "why": "네요 attaches to the stem to show fresh surprise."
@@ -6085,8 +6098,8 @@
     "s": "의자에 앉아 ___.",
     "a": "있어요",
     "o": [
-     "줘요",
-     "해요",
+     "주고서",
+     "하면서",
      "있어요",
      "싶어요"
     ],
@@ -6097,8 +6110,8 @@
     "s": "동생은 지금 침대에 누워 ___.",
     "a": "있어요",
     "o": [
-     "버려요",
-     "줘요",
+     "달려고",
+     "주면서",
      "싶어요",
      "있어요"
     ],
@@ -6325,7 +6338,7 @@
      "슬프서"
     ],
     "en": "The movie was so sad that I cried.",
-    "why": "슬프다 drops ㅡ and takes 어 after the vowel ㅡ: 슬퍼서."
+    "why": "Drop the final ㅡ of 슬프-; the preceding vowel is ㅡ, not ㅏ or ㅗ, so use -어서: 슬퍼서."
    },
    {
     "s": "어제는 머리가 많이 ___.",
@@ -6411,7 +6424,7 @@
      "잘라요"
     ],
     "en": "I always cut my hair short in summer.",
-    "why": "자르다 doubles the ㄹ and becomes 잘라요."
+    "why": "In 르-irregular conjugation, add ㄹ to the preceding syllable and change 르 to 라 or 러. 자르다 becomes 잘라요."
    },
    {
     "s": "어제 백화점에서 어머니 선물을 ___.",
@@ -6461,7 +6474,7 @@
      "지고"
     ],
     "en": "The teacher said Korean is fun.",
-    "why": "Adjective 재미있다 plus 다고 reports a statement."
+    "why": "재미있다 is descriptive, so use -다고 to report a statement: 재미있다고."
    },
    {
     "s": "뉴스에서 주말에 눈이 ___ 해요.",
@@ -6503,15 +6516,15 @@
   "quote-indirect-question": [
    {
     "s": "동생이 어디에 가___ 물어봤어요.",
-    "a": "느냐고",
+    "a": "냐고",
     "o": [
      "라고",
-     "느냐고",
+     "냐고",
      "냐다고",
      "는다고"
     ],
     "en": "My sibling asked where I was going.",
-    "why": "가다 plus 느냐고 reports a question."
+    "why": "가다 + -냐고 reports the question \"어디에 가?\": 가냐고 (가느냐고 is also standard)."
    },
    {
     "s": "친구가 한국어가 어렵___ 물었어요.",
@@ -6527,15 +6540,15 @@
    },
    {
     "s": "엄마가 밥을 먹었___ 하셨어요.",
-    "a": "느냐고",
+    "a": "냐고",
     "o": [
      "라고",
      "냐다고",
-     "느냐고",
+     "냐고",
      "는다고"
     ],
     "en": "Mom asked if I had eaten.",
-    "why": "A past stem plus 느냐고 reports a question."
+    "why": "The past stem 먹었- + -냐고 reports the question \"밥 먹었어?\": 먹었냐고."
    },
    {
     "s": "친구가 저에게 주말에 뭐 할 거___ 물었어요.",
@@ -6547,19 +6560,19 @@
      "냐고"
     ],
     "en": "My friend asked me what I was going to do on the weekend.",
-    "why": "The noun 거 plus 이다 reports a question as 거냐고."
+    "why": "거냐고 is the conversational form of 것이냐고, used to report a question with the copula."
    },
    {
     "s": "의사 선생님이 요즘 담배를 피우___ 물으셨어요.",
-    "a": "느냐고",
+    "a": "냐고",
     "o": [
      "자고",
      "라고",
      "는다고",
-     "느냐고"
+     "냐고"
     ],
     "en": "The doctor asked whether I smoke these days.",
-    "why": "An action verb in a reported question takes 느냐고."
+    "why": "피우다 + -냐고 reports the question \"담배 피워요?\": 피우냐고 (피우느냐고 is also standard)."
    },
    {
     "s": "어머니께서 서울은 날씨가 춥___ 물어보셨어요.",
@@ -6884,7 +6897,7 @@
     "why": "아픈 plus 데도 means even though sick."
    },
    {
-    "s": "비가 오는___ 사람이 많아요.",
+    "s": "비가 오는___ 공원에 사람이 많아요.",
     "a": "데도",
     "o": [
      "데도",
@@ -6892,7 +6905,7 @@
      "서도",
      "아도"
     ],
-    "en": "There are many people even though it rains.",
+    "en": "Even though it is raining, there are many people in the park.",
     "why": "오는 plus 데도 means even though raining."
    },
    {
@@ -6946,7 +6959,7 @@
   ],
   "background-neunde": [
    {
-    "s": "한국어를 공부하는___ 너무 어려워요.",
+    "s": "요즘 한국어를 공부하는___ 너무 어려워요.",
     "a": "데",
     "o": [
      "니까요",
@@ -6954,7 +6967,7 @@
      "서",
      "데"
     ],
-    "en": "I study Korean, but it is too hard.",
+    "en": "I’m studying Korean these days, but it is very difficult.",
     "why": "공부하는데 sets a background before the contrast."
    },
    {
@@ -7011,7 +7024,7 @@
     "o": [
      "은데",
      "는데",
-     "는지",
+     "으면서",
      "는"
     ],
     "en": "I went to that restaurant yesterday, and it was really crowded.",
@@ -7025,7 +7038,7 @@
     "o": [
      "때문",
      "때문에",
-     "때에",
+     "보다",
      "위해"
     ],
     "en": "I couldn't go because it rained.",
@@ -7036,7 +7049,7 @@
     "a": "때문에",
     "o": [
      "때문",
-     "때에",
+     "보다",
      "때문에",
      "위해"
     ],
@@ -7049,7 +7062,7 @@
     "o": [
      "때문에",
      "때문",
-     "때에",
+     "보다",
      "위해"
     ],
     "en": "I went to the hospital because I was sick.",
@@ -7059,7 +7072,7 @@
     "s": "내일 시험이 있기 ___ 오늘은 못 놀아요.",
     "a": "때문에",
     "o": [
-     "때에",
+     "보다",
      "때문에",
      "위해",
      "때문"
@@ -7085,7 +7098,7 @@
     "o": [
      "때문",
      "때문에",
-     "때에",
+     "보다",
      "위한"
     ],
     "en": "Because I live alone abroad, I have to cook for myself.",
@@ -7099,7 +7112,7 @@
     "o": [
      "게",
      "고",
-     "면",
+     "지",
      "서"
     ],
     "en": "I came to work in Korea.",
@@ -7110,7 +7123,7 @@
     "a": "게",
     "o": [
      "고",
-     "면",
+     "는",
      "게",
      "서"
     ],
@@ -7122,7 +7135,7 @@
     "a": "게",
     "o": [
      "고",
-     "면",
+     "지",
      "서",
      "게"
     ],
@@ -7154,7 +7167,7 @@
     "why": "-게 되다 shows a situation decided by circumstances."
    },
    {
-    "s": "자주 만나다 보니 그 사람과 친하___ 됐어요.",
+    "s": "자주 만나다 보니 그 사람과 친하게 지내___ 됐어요.",
     "a": "게",
     "o": [
      "서",
@@ -7162,8 +7175,8 @@
      "게",
      "고"
     ],
-    "en": "After meeting often, I became close with that person.",
-    "why": "An adjective plus -게 되다 means a change of state."
+    "en": "After meeting often, I came to get along well with that person.",
+    "why": "-게 되다 describes a change that developed over time: 친하게 지내게 됐어요."
    }
   ],
   "become-eojida": [
@@ -7281,7 +7294,7 @@
     "s": "건강을 위해서 담배를 끊___ 했어요.",
     "a": "기로",
     "o": [
-     "는다고",
+     "으려는",
      "기에",
      "기로",
      "기를"
@@ -7306,7 +7319,7 @@
     "a": "기로",
     "o": [
      "기로",
-     "던가",
+     "으려는",
      "기를",
      "기에"
     ],
@@ -7355,7 +7368,7 @@
     "s": "올해부터는 아침 운동을 시작할___ 해요.",
     "a": "까",
     "o": [
-     "지",
+     "으로",
      "까",
      "게",
      "래"
@@ -7369,7 +7382,7 @@
     "o": [
      "까",
      "게",
-     "지",
+     "으로",
      "래"
     ],
     "en": "I am thinking of having bibimbap for lunch today.",
@@ -7379,7 +7392,7 @@
     "s": "이번 방학에는 제주도에 가 볼___ 해요.",
     "a": "까",
     "o": [
-     "지",
+     "으로",
      "까",
      "게",
      "래"
@@ -7467,7 +7480,7 @@
     "s": "길을 걷___ 친구를 만났어요.",
     "a": "다가",
     "o": [
-     "서",
+     "을",
      "다가",
      "게",
      "지"
@@ -7479,7 +7492,7 @@
     "s": "공부하___ 잠이 들었어요.",
     "a": "다가",
     "o": [
-     "서",
+     "으려고",
      "다가",
      "게",
      "지"
@@ -7491,7 +7504,7 @@
     "s": "운전하___ 전화를 받았어요.",
     "a": "다가",
     "o": [
-     "서",
+     "으려고",
      "게",
      "다가",
      "지"
@@ -7503,7 +7516,7 @@
     "s": "어젯밤에 영화를 보___ 갑자기 울었어요.",
     "a": "다가",
     "o": [
-     "서",
+     "으려고",
      "다가",
      "게",
      "지"
@@ -7518,7 +7531,7 @@
      "지",
      "다가",
      "게",
-     "서"
+     "으려고"
     ],
     "en": "I bit my tongue while eating in a hurry.",
     "why": "-다가 marks an action interrupted by another event."
@@ -7528,7 +7541,7 @@
     "a": "다가",
     "o": [
      "다가",
-     "서",
+     "으려고",
      "게",
      "지"
     ],
@@ -7595,7 +7608,7 @@
      "버렸지요"
     ],
     "en": "I will get all the remaining homework done later.",
-    "why": "버릴게요 states the speaker’s intention to finish something off."
+    "why": "-아/어 버리다 emphasizes completing an action fully; -ㄹ게요 expresses the speaker’s commitment to do it."
    },
    {
     "s": "어제 버스에서 졸다가 내릴 곳을 지나쳐 ___.",
@@ -7612,7 +7625,7 @@
   ],
   "offer-eo-deurilkkayo": [
    {
-    "s": "할머니, 제가 도와 ___?",
+    "s": "높임말로 도움을 제안해요. “할머니, 제가 도와 ___?”",
     "a": "드릴까요",
     "o": [
      "드릴까요",
@@ -7620,11 +7633,11 @@
      "줄까요",
      "주세요"
     ],
-    "en": "Grandma, shall I help you?",
+    "en": "Make a respectful offer: Grandma, shall I help you?",
     "why": "Offering help to a grandmother uses 드릴까요."
    },
    {
-    "s": "선생님, 문을 열어 ___?",
+    "s": "높임말로 도움을 제안해요. “선생님, 문을 열어 ___?”",
     "a": "드릴까요",
     "o": [
      "드리고",
@@ -7632,11 +7645,11 @@
      "드릴까요",
      "주세요"
     ],
-    "en": "Teacher, shall I open the door for you?",
+    "en": "Make a respectful offer: Teacher, shall I open the door for you?",
     "why": "Offering help to a teacher uses 드릴까요."
    },
    {
-    "s": "손님, 짐을 들어 ___?",
+    "s": "높임말로 도움을 제안해요. “손님, 짐을 들어 ___?”",
     "a": "드릴까요",
     "o": [
      "드리고",
@@ -7644,11 +7657,11 @@
      "줄까요",
      "주세요"
     ],
-    "en": "Sir, shall I carry your bag for you?",
+    "en": "Make a respectful offer: Sir, shall I carry your bag for you?",
     "why": "Offering help to a customer uses 드릴까요."
    },
    {
-    "s": "사장님, 커피는 제가 타 ___?",
+    "s": "높임말로 도움을 제안해요. “사장님, 커피는 제가 타 ___?”",
     "a": "드릴까요",
     "o": [
      "주실까요",
@@ -7656,11 +7669,11 @@
      "드릴까요",
      "드리고"
     ],
-    "en": "Sir, shall I make the coffee for you?",
+    "en": "Make a respectful offer: Sir, shall I make the coffee for you?",
     "why": "The humble 드릴까요 offers a favor to a superior."
    },
    {
-    "s": "어르신, 무거워 보이는데 제가 들어 ___?",
+    "s": "높임말로 도움을 제안해요. “어르신, 무거워 보이는데 제가 들어 ___?”",
     "a": "드릴까요",
     "o": [
      "드실까요",
@@ -7668,11 +7681,11 @@
      "줄까요",
      "드릴까요"
     ],
-    "en": "That looks heavy, so shall I carry it for you, sir?",
+    "en": "Make a respectful offer: That looks heavy, so shall I carry it for you, sir?",
     "why": "Use 드릴까요 when offering help to an elderly person."
    },
    {
-    "s": "고객님, 제가 택시를 불러 ___?",
+    "s": "높임말로 도움을 제안해요. “고객님, 제가 택시를 불러 ___?”",
     "a": "드릴까요",
     "o": [
      "드세요",
@@ -7680,7 +7693,7 @@
      "주실까요",
      "드릴까요"
     ],
-    "en": "Shall I call a taxi for you, ma'am?",
+    "en": "Make a respectful offer: Shall I call a taxi for you, ma'am?",
     "why": "Service staff offer help to customers with 드릴까요."
    }
   ],
@@ -7799,7 +7812,7 @@
     "s": "좋은 자리를 잡기 ___ 아침 일찍 갔어요.",
     "a": "위해서",
     "o": [
-     "때문에",
+     "때문인",
      "위해서",
      "위해요",
      "위한"
@@ -7823,7 +7836,7 @@
     "s": "꿈을 이루기 ___ 최선을 다하겠습니다.",
     "a": "위해",
     "o": [
-     "때문에",
+     "때문인",
      "위해",
      "위한",
      "위해요"
@@ -7874,7 +7887,7 @@
     "a": "도록",
     "o": [
      "도록",
-     "지만",
+     "으려고",
      "던데",
      "거나"
     ],
@@ -7885,7 +7898,7 @@
     "s": "뒤에 있는 사람도 볼 수 있___ 화면을 크게 해 주세요.",
     "a": "도록",
     "o": [
-     "지만",
+     "으려고",
      "도록",
      "거나",
      "던"
@@ -7897,7 +7910,7 @@
     "s": "우리는 새벽 두 시가 넘___ 이야기를 나눴어요.",
     "a": "도록",
     "o": [
-     "지만",
+     "은데요",
      "든지",
      "거나",
      "도록"
@@ -7911,7 +7924,7 @@
     "s": "밥을 먹을 ___ 텔레비전을 봐요.",
     "a": "때",
     "o": [
-     "도",
+     "에게",
      "전",
      "때",
      "후"
@@ -7994,7 +8007,7 @@
     "why": "자는 동안 means while sleeping."
    },
    {
-    "s": "한국에 있는 ___ 열심히 배웠어요.",
+    "s": "한국에 있는 ___ 한국어를 열심히 공부했어요.",
     "a": "동안",
     "o": [
      "사이에서",
@@ -8002,7 +8015,7 @@
      "때문",
      "후에"
     ],
-    "en": "I learned hard while I was in Korea.",
+    "en": "I studied Korean diligently while I was in Korea.",
     "why": "있는 동안 means while being in Korea."
    },
    {
@@ -8130,7 +8143,7 @@
   ],
   "probably-eul-tende": [
    {
-    "s": "지금 바쁠 ___ 괜찮아요?",
+    "s": "지금 바쁠 ___ 잠깐 통화해도 괜찮아요?",
     "a": "텐데",
     "o": [
      "텐데",
@@ -8138,7 +8151,7 @@
      "테고",
      "텐서"
     ],
-    "en": "You must be busy now; is it okay?",
+    "en": "You must be busy now; is it okay if we talk for a moment?",
     "why": "바쁠 텐데 expects the listener is busy."
    },
    {
@@ -8183,7 +8196,8 @@
     "o": [
      "피곤할 텐데",
      "피곤한 텐데",
-     "피곤하는 텐데"
+     "피곤하는 텐데",
+     "피곤하던 텐데"
     ],
     "en": "You must be tired from walking all day, so sit here.",
     "why": "텐데 follows the ㄹ form to state a presumption."
@@ -8194,7 +8208,8 @@
     "o": [
      "많는 텐데",
      "많은 텐데",
-     "많을 텐데"
+     "많을 텐데",
+     "많던 텐데"
     ],
     "en": "That restaurant will be busy on the weekend, so why not book?",
     "why": "A consonant stem takes 을 텐데."
@@ -8279,7 +8294,7 @@
     "s": "저는 지금 바빠요. 일이 많___.",
     "a": "거든요",
     "o": [
-     "거든",
+     "거든서",
      "거든다요",
      "거든요",
      "거든데요"
@@ -8291,7 +8306,7 @@
     "s": "오늘 못 가요. 약속이 있___.",
     "a": "거든요",
     "o": [
-     "거든",
+     "거든서",
      "거든다요",
      "거든데요",
      "거든요"
@@ -8304,7 +8319,7 @@
     "a": "거든요",
     "o": [
      "거든요",
-     "거든",
+     "거든서",
      "거든다요",
      "거든데요"
     ],
@@ -8312,16 +8327,16 @@
     "why": "맛있거든요 explains why I go often."
    },
    {
-    "s": "우산을 가져가세요. 오후에 비가 온대___.",
+    "s": "우산을 가져가세요. 오후에 비가 온다고 하___.",
     "a": "거든요",
     "o": [
      "거든데요",
-     "거든",
+     "거든서",
      "거든요",
      "거든다요"
     ],
     "en": "Take an umbrella, because they say it will rain this afternoon.",
-    "why": "거든요 politely adds the reason for what was just said."
+    "why": "온다고 하다 reports a forecast; 하거든요 gives the reason for the advice."
    },
    {
     "s": "먼저 갈게요. 아이가 기다리___.",
@@ -8330,7 +8345,7 @@
      "거든요",
      "거든데요",
      "거든다요",
-     "거든"
+     "거든서"
     ],
     "en": "I will leave first, since my child is waiting.",
     "why": "A polite explanation of a reason ends in 거든요."
@@ -8339,7 +8354,7 @@
     "s": "저는 커피를 안 마셔요. 밤에 잠이 안 오___.",
     "a": "거든요",
     "o": [
-     "거든",
+     "거든서",
      "거든요",
      "거든다요",
      "거든데요"
@@ -8466,7 +8481,7 @@
      "쉴께요",
      "쉴래요",
      "쉬을래요",
-     "쉴까요"
+     "쉬는래요"
     ],
     "en": "I would rather just rest at home today.",
     "why": "A vowel stem takes -ㄹ래요 to state what you want to do."
@@ -8475,7 +8490,7 @@
     "s": "주말에 저하고 같이 등산 ___?",
     "a": "갈래요",
     "o": [
-     "갈게요",
+     "가는래요",
      "갈께요",
      "갈래요",
      "가을래요"
@@ -8488,7 +8503,7 @@
     "a": "앉을래요",
     "o": [
      "앉을께요",
-     "앉을까요",
+     "앉아래요",
      "앉을래요",
      "앉는래요"
     ],
@@ -8662,7 +8677,7 @@
     "a": "나",
     "o": [
      "이나",
-     "가",
+     "에게",
      "에",
      "나"
     ],
@@ -8675,8 +8690,8 @@
     "o": [
      "이나",
      "나",
-     "를",
-     "가"
+     "에게",
+     "에서"
     ],
     "en": "Shall we have a meal or something?",
     "why": "밥 ends in a consonant, so 이나 is used."
@@ -8699,7 +8714,7 @@
     "o": [
      "이나",
      "를",
-     "는",
+     "에게",
      "나"
     ],
     "en": "Please come by bus or subway.",
@@ -8732,7 +8747,7 @@
     "why": "전화 ends in a vowel, so at least is 라도."
    },
    {
-    "s": "커피___ 마실래요?",
+    "s": "차가 다 떨어졌는데 커피___ 마실래요?",
     "a": "라도",
     "o": [
      "나도",
@@ -8740,7 +8755,7 @@
      "라도",
      "이라도"
     ],
-    "en": "Would you at least have coffee?",
+    "en": "We’re out of tea; would you like some coffee instead?",
     "why": "커피 ends in a vowel, so 라도 is used."
    },
    {
@@ -8909,7 +8924,8 @@
     "o": [
      "닫아요",
      "닫혔어요",
-     "닫았어요"
+     "닫았어요",
+     "닫히요"
     ],
     "en": "The door shut by itself because of the wind.",
     "why": "When the door is the subject, 닫다 takes the passive 히."
@@ -8920,7 +8936,8 @@
     "o": [
      "잡아요",
      "잡았어요",
-     "잡혔어요"
+     "잡혔어요",
+     "잡히요"
     ],
     "en": "The fleeing thief was caught by the police.",
     "why": "The one caught takes the passive 잡히다 with 에게."
@@ -8931,7 +8948,8 @@
     "o": [
      "보여요",
      "봐요",
-     "봤어요"
+     "봤어요",
+     "보이다요"
     ],
     "en": "Now that we are up the mountain, the sea is visible far off.",
     "why": "The thing seen is the subject of the passive 보이다."
@@ -8960,7 +8978,7 @@
      "웃으켰어요"
     ],
     "en": "I made my friend laugh.",
-    "why": "웃겼어요 means I made my friend laugh."
+    "why": "웃기다 is the causative of 웃다 (to laugh); 친구를 웃겼어요 means I made my friend laugh."
    },
    {
     "s": "아이를 ___.",
@@ -8980,7 +8998,8 @@
     "o": [
      "먹었어요",
      "먹혔어요",
-     "먹였어요"
+     "먹였어요",
+     "먹이였어요"
     ],
     "en": "The nurse gave the child medicine.",
     "why": "Making someone take medicine uses the causative 먹이다."
@@ -8991,7 +9010,8 @@
     "o": [
      "입혔어요",
      "입었어요",
-     "입어졌어요"
+     "입어졌어요",
+     "입히요"
     ],
     "en": "The dad dressed the baby in new clothes.",
     "why": "Putting clothes on someone else uses the causative 입히다."
@@ -9002,7 +9022,8 @@
     "o": [
      "울었어요",
      "울어졌어요",
-     "울렸어요"
+     "울렸어요",
+     "울리었서요"
     ],
     "en": "My brother took the toy and made the baby cry.",
     "why": "With an object 아기를, make cry is the causative 울리다."
@@ -9014,7 +9035,7 @@
     "a": "나았어요",
     "o": [
      "낫어요",
-     "났어요",
+     "낳았어요",
      "나았어요",
      "낫았어요"
     ],
@@ -9022,7 +9043,7 @@
     "why": "낫다 is ㅅ-irregular: 나았어요."
    },
    {
-    "s": "줄을 ___.",
+    "s": "두 줄을 ___.",
     "a": "이어요",
     "o": [
      "일어요",
@@ -9030,11 +9051,11 @@
      "잇어요",
      "이어요"
     ],
-    "en": "I connect the line.",
+    "en": "I join two pieces of string together.",
     "why": "잇다 is ㅅ-irregular: 이어요."
    },
    {
-    "s": "머리를 ___.",
+    "s": "고개를 ___.",
     "a": "저어요",
     "o": [
      "절어요",
@@ -9108,7 +9129,7 @@
     "why": "파랗다 is ㅎ-irregular: 파래요."
    },
    {
-    "s": "머리가 ___.",
+    "s": "머리카락이 ___.",
     "a": "까매요",
     "o": [
      "까매요",
@@ -9323,23 +9344,23 @@
     "o": [
      "중이에요",
      "중이다요",
-     "뿐이에요",
+     "중을요",
      "중에요"
     ],
     "en": "I am in a meeting.",
     "why": "회의하는 중이에요 means in a meeting."
    },
    {
-    "s": "길이 막히는 ___.",
+    "s": "지금 지하철을 기다리는 ___.",
     "a": "중이에요",
     "o": [
      "중이에요",
      "중이다요",
-     "뿐이에요",
+     "중을요",
      "중에요"
     ],
-    "en": "The traffic is jammed right now.",
-    "why": "막히는 중이에요 means jammed right now."
+    "en": "I am waiting for the subway right now.",
+    "why": "-는 중이에요 means that an action is currently in progress: 기다리는 중이에요."
    },
    {
     "s": "아빠는 지금 부엌에서 저녁을 만드는 ___.",
@@ -9448,7 +9469,7 @@
      "깎게",
      "깎아서"
     ],
-    "en": "I peeled the apple and ate it.",
+    "en": "I peeled an apple and ate it.",
     "why": "The vowel ㅏ takes -아서 to link a step to the next action."
    }
   ],
@@ -9466,7 +9487,7 @@
     "why": "가려면 means if you intend to go."
    },
    {
-    "s": "살을 빼___ 운동하세요.",
+    "s": "한국어 실력을 키우___ 매일 연습하세요.",
     "a": "려면",
     "o": [
      "려는",
@@ -9474,8 +9495,8 @@
      "려다",
      "려면"
     ],
-    "en": "If you want to lose weight, exercise.",
-    "why": "빼려면 means if you want to lose."
+    "en": "If you want to improve your Korean, practise every day.",
+    "why": "-(으)려면 introduces a goal and the action required to reach it."
    },
    {
     "s": "표를 사___ 여기로 오세요.",
@@ -9584,7 +9605,7 @@
      "만해서",
      "만해요"
     ],
-    "en": "This kimchi is not spicy, so even foreigners can enjoy it.",
+    "en": "This kimchi is not spicy, so even foreigners can manage to eat it.",
     "why": "먹을 만해요 says the food is good enough to eat."
    },
    {
@@ -9644,7 +9665,7 @@
      "켜러",
      "켜",
      "켜서",
-     "켜고"
+     "켜지"
     ],
     "en": "I turned on the air conditioner before the guests came.",
     "why": "놓다 follows the 아/어 form: 켜 놓다."
@@ -9653,7 +9674,7 @@
     "s": "잊지 않으려고 약속 시간을 달력에 ___ 놓았어요.",
     "a": "적어",
     "o": [
-     "적고",
+     "적으러",
      "적아",
      "적게",
      "적어"
@@ -9668,7 +9689,7 @@
      "끓여",
      "끓어",
      "끓이",
-     "끓이고"
+     "끓이러"
     ],
     "en": "I boiled water ahead of time to drink in the evening.",
     "why": "With an object, use 끓이다, which becomes 끓여 놓다."
@@ -9681,7 +9702,7 @@
     "o": [
      "덕분에",
      "바람에",
-     "동안에",
+     "정도로",
      "위해서"
     ],
     "en": "I was late because the road was jammed.",
@@ -9692,7 +9713,7 @@
     "a": "바람에",
     "o": [
      "덕분에",
-     "동안에",
+     "정도로",
      "바람에",
      "위해서"
     ],
@@ -9705,7 +9726,7 @@
     "o": [
      "바람에",
      "덕분에",
-     "동안에",
+     "정도로",
      "위해서"
     ],
     "en": "The game was cancelled because it suddenly rained.",
@@ -9716,7 +9737,7 @@
     "a": "바람에",
     "o": [
      "덕분에",
-     "동안에",
+     "정도로",
      "위해서",
      "바람에"
     ],
@@ -9728,7 +9749,7 @@
     "a": "바람에",
     "o": [
      "덕분에",
-     "동안에",
+     "정도로",
      "바람에",
      "위해서"
     ],
@@ -9741,7 +9762,7 @@
     "o": [
      "위해서",
      "바람에",
-     "동안에",
+     "정도로",
      "덕분에"
     ],
     "en": "I dropped the cup, and my new clothes got soaked.",
@@ -9783,7 +9804,7 @@
      "때문에서"
     ],
     "en": "Thanks to studying hard, my score went up.",
-    "why": "공부한 덕분에 gives a thankful cause."
+    "why": "공부한 덕분에 credits studying hard as the cause of the good result (the score went up); 덕분에 also works for one's own effort, while 탓에/바람에 mark bad results."
    },
    {
     "s": "날씨가 좋았던 ___ 즐겁게 여행했어요.",
@@ -9898,7 +9919,7 @@
   ],
   "almost-eul-ppeonhada": [
    {
-    "s": "버스를 놓칠 ___.",
+    "s": "아까 버스를 놓칠 ___. 다행히 그러지 않았어요.",
     "a": "뻔했어요",
     "o": [
      "뻔해요",
@@ -9906,11 +9927,11 @@
      "뻔하겠어요",
      "뻔했어요"
     ],
-    "en": "I almost missed the bus.",
+    "en": "I almost missed the bus earlier, but luckily I didn’t.",
     "why": "놓칠 뻔했어요 means almost missed."
    },
    {
-    "s": "넘어질 ___.",
+    "s": "아까 넘어질 ___. 다행히 그러지 않았어요.",
     "a": "뻔했어요",
     "o": [
      "뻔했어요",
@@ -9918,11 +9939,11 @@
      "뻔한다요",
      "뻔하겠어요"
     ],
-    "en": "I almost fell.",
+    "en": "I almost fell earlier, but luckily I didn’t.",
     "why": "넘어질 뻔했어요 means almost fell."
    },
    {
-    "s": "지갑을 잃어버릴 ___.",
+    "s": "아까 지갑을 잃어버릴 ___. 다행히 그러지 않았어요.",
     "a": "뻔했어요",
     "o": [
      "뻔해요",
@@ -9930,7 +9951,7 @@
      "뻔하겠어요",
      "뻔했어요"
     ],
-    "en": "I almost lost my wallet.",
+    "en": "I almost lost my wallet earlier, but luckily I didn’t.",
     "why": "잃어버릴 뻔했어요 means almost lost."
    },
    {
@@ -10123,7 +10144,7 @@
     "s": "불을 켜 ___ 채로 잠들었어요.",
     "a": "놓은",
     "o": [
-     "논",
+     "놓고",
      "놓는",
      "놓을",
      "놓은"
@@ -10149,7 +10170,7 @@
     "o": [
      "대",
      "채",
-     "때",
+     "도록",
      "만큼"
     ],
     "en": "I slept with the window open.",
@@ -10172,7 +10193,7 @@
     "a": "채로",
     "o": [
      "때로",
-     "동안",
+     "도록",
      "채로",
      "만큼"
     ],
@@ -10268,7 +10289,7 @@
   ],
   "while-at-it-neun-gime": [
    {
-    "s": "시장에 가는 ___ 과일도 사 왔어요.",
+    "s": "시장에 간 ___ 과일도 샀어요.",
     "a": "김에",
     "o": [
      "뿐에",
@@ -10276,8 +10297,8 @@
      "김에",
      "듯에"
     ],
-    "en": "While going to the market, I also bought some fruit.",
-    "why": "가는 김에 means while going."
+    "en": "Since I was at the market, I bought some fruit too.",
+    "why": "-은 김에 means taking advantage of an opportunity that has arisen: 간 김에."
    },
    {
     "s": "서울에 온 ___ 친구를 만났어요.",
@@ -10383,7 +10404,8 @@
     "o": [
      "물어봤을",
      "물어봤던",
-     "물어봤는"
+     "물어봤는",
+     "물어봤고"
     ],
     "en": "I only asked for directions. I meant nothing else.",
     "why": "뿐 follows the (으)ㄹ form, including after 았/었."
@@ -10463,7 +10485,7 @@
     "why": "Pretending is expressed with -는 척하다 or -(으)ㄴ 척하다."
    },
    {
-    "s": "어제 음식이 별로였지만 저는 맛있는 ___.",
+    "s": "어제 음식이 별로였지만 저는 맛있게 먹는 ___.",
     "a": "척했어요",
     "o": [
      "척한다요",
@@ -10471,8 +10493,8 @@
      "척했어요",
      "척이요"
     ],
-    "en": "The food was not great yesterday, but I pretended it was tasty.",
-    "why": "Pretending is expressed with -는 척하다 or -(으)ㄴ 척하다."
+    "en": "The food wasn’t great yesterday, but I pretended to enjoy eating it.",
+    "why": "먹는 척했어요: -는 척하다 after the action verb 먹다 means pretending; past 했어요 matches 어제."
    },
    {
     "s": "그 사람은 돈이 없으면서도 항상 부자인 ___.",
@@ -10575,15 +10597,15 @@
     "why": "취소할 수밖에 없어요 means no choice but to cancel."
    },
    {
-    "s": "혼자 갈 ___ 없어요.",
+    "s": "친구들이 모두 바빠서 혼자 갈 ___ 없어요.",
     "a": "수밖에",
     "o": [
      "수밖에",
-     "수를",
+     "수와",
      "수에",
      "수로"
     ],
-    "en": "I have no choice but to go alone.",
+    "en": "All my friends are busy, so I have no choice but to go alone.",
     "why": "갈 수밖에 없어요 means no choice but to go."
    },
    {
@@ -10752,7 +10774,7 @@
     "o": [
      "대로",
      "만큼",
-     "때로",
+     "경우로",
      "채로"
     ],
     "en": "I will head straight home as soon as class ends.",
@@ -10941,7 +10963,7 @@
      "드라",
      "더야"
     ],
-    "en": "When I looked yesterday, that person was really kind.",
+    "en": "When I saw that person yesterday, I found they were really kind.",
     "why": "친절하더라 reports what I saw yesterday."
    },
    {
@@ -10953,7 +10975,7 @@
      "더야",
      "더라"
     ],
-    "en": "That movie was really fun, I found.",
+    "en": "I found that movie really entertaining.",
     "why": "재미있더라 reports what I found."
    },
    {
@@ -10993,7 +11015,7 @@
     "why": "-더라 recalls something you felt yourself."
    },
    {
-    "s": "아까 보니까 민수는 벌써 집에 갔___.",
+    "s": "아까 민수 자리로 가 보니까 민수는 벌써 집에 갔___.",
     "a": "더라",
     "o": [
      "더라",
@@ -11001,7 +11023,7 @@
      "드라",
      "던"
     ],
-    "en": "I saw a while ago that Minsu had already gone home.",
+    "en": "When I went to Minsu’s desk earlier, I found that he had already gone home.",
     "why": "Past 았/었 plus 더라 reports a completed action you noticed."
    }
   ],
@@ -11011,9 +11033,9 @@
     "a": "던",
     "o": [
      "던",
-     "는",
+     "고",
      "은",
-     "을"
+     "게"
     ],
     "en": "It is the house I used to live in as a child.",
     "why": "살던 집 means the house I used to live in."
@@ -11022,9 +11044,9 @@
     "s": "전에 먹___ 음식이 생각나요.",
     "a": "던",
     "o": [
-     "는",
+     "고",
      "던",
-     "을",
+     "게",
      "으면"
     ],
     "en": "I am reminded of the food I used to eat before.",
@@ -11164,7 +11186,7 @@
      "줄"
     ],
     "en": "I should have come early.",
-    "why": "올걸 그랬어요 expresses regret."
+    "why": "올 걸 그랬어요: regret for not coming early; 걸 (것을) is written apart from 올."
    },
    {
     "s": "우산을 가져올 ___ 그랬어요.",
@@ -11176,7 +11198,7 @@
      "줄"
     ],
     "en": "I should have brought an umbrella.",
-    "why": "가져올걸 그랬어요 expresses regret."
+    "why": "가져올 걸 그랬어요: regret for not bringing an umbrella; 걸 is written apart from 가져올."
    },
    {
     "s": "더 열심히 공부할 ___ 그랬어요.",
@@ -11188,7 +11210,7 @@
      "걸"
     ],
     "en": "I should have studied harder.",
-    "why": "공부할걸 그랬어요 expresses regret."
+    "why": "공부할 걸 그랬어요: regret for not studying harder; 걸 is written apart from 공부할."
    },
    {
     "s": "표가 다 팔렸네요. 미리 예매할 ___ 그랬어요.",
@@ -11200,7 +11222,7 @@
      "껄"
     ],
     "en": "The tickets are sold out; I should have booked in advance.",
-    "why": "Regret about the past uses -(으)ㄹ 걸 그랬다."
+    "why": "예매할 걸 그랬어요: the tickets sold out, so the speaker regrets not booking ahead; 걸 is written apart."
    },
    {
     "s": "너무 피곤해요. 어제 일찍 잘 ___ 그랬어요.",
@@ -11212,7 +11234,7 @@
      "걸"
     ],
     "en": "I'm so tired; I should have gone to bed early yesterday.",
-    "why": "Regret about the past uses -(으)ㄹ 걸 그랬다."
+    "why": "잘 걸 그랬어요: being tired now, the speaker regrets not sleeping early; 걸 is written apart from 잘."
    },
    {
     "s": "그때 친구에게 먼저 사과할 ___ 그랬어요.",
@@ -11224,7 +11246,7 @@
      "수"
     ],
     "en": "I should have apologized to my friend first back then.",
-    "why": "Regret about the past uses -(으)ㄹ 걸 그랬다."
+    "why": "사과할 걸 그랬어요: regret for not apologising first back then; 걸 is written apart from 사과할."
    }
   ],
   "if-had-eossdeollamyeon": [
@@ -11273,7 +11295,7 @@
      "공부하는데",
      "공부하고도"
     ],
-    "en": "What a near miss; if you had studied a bit more, you would have passed.",
+    "en": "You narrowly failed. If you had studied a bit more, you would have passed.",
     "why": "았/었더라면 imagines a past condition that did not happen."
    },
    {
@@ -11364,15 +11386,15 @@
    },
    {
     "s": "만약 네가 ___ 그때 어떻게 했을 것 같아?",
-    "a": "나라면",
+    "a": "나였다면",
     "o": [
      "나이면서",
-     "나라면",
+     "나였다면",
      "나인데",
      "나고"
     ],
     "en": "If you were me, what do you think you would have done then?",
-    "why": "A noun takes -(이)라면 for a supposition."
+    "why": "For a counterfactual situation in the past, use the past copula with -다면: 나였다면."
    }
   ],
   "might-eul-jido-moreuda": [
@@ -11487,7 +11509,7 @@
     "why": "누구인지 알아요 asks if you know who."
    },
    {
-    "s": "그 가게가 오늘 문을 여는___ 전화해 볼게요.",
+    "s": "그 가게가 오늘 문을 여는___ 알아보려고 전화해 볼게요.",
     "a": "지",
     "o": [
      "서",
@@ -11495,7 +11517,7 @@
      "고",
      "지"
     ],
-    "en": "I will call to check whether that shop is open today.",
+    "en": "I will call to find out whether that shop is open today.",
     "why": "-는지 forms an indirect yes or no question."
    },
    {
@@ -11530,7 +11552,7 @@
     "o": [
      "하다",
      "하지만",
-     "하면",
+     "하던",
      "하게"
     ],
     "en": "It is delicious, but expensive.",
@@ -11541,12 +11563,12 @@
     "a": "하지만",
     "o": [
      "하다",
-     "하면",
+     "하던",
      "하지만",
      "하게"
     ],
     "en": "It is good, but too far.",
-    "why": "좋기는 하지만 means true, but far."
+    "why": "좋기는 하지만 admits that it is good, then adds the drawback: it is too far."
    },
    {
     "s": "예쁘기는 ___ 불편해요.",
@@ -11554,11 +11576,11 @@
     "o": [
      "하지만",
      "하다",
-     "하면",
+     "하던",
      "하게"
     ],
     "en": "It is pretty, but uncomfortable.",
-    "why": "예쁘기는 하지만 means true, but uncomfortable."
+    "why": "예쁘기는 하지만 admits that it is pretty, then adds the drawback: it is uncomfortable."
    },
    {
     "s": "지금 하는 일은 재미있기는 ___ 월급이 적어요.",
@@ -11566,7 +11588,7 @@
     "o": [
      "하러",
      "하게",
-     "하면",
+     "하던",
      "하지만"
     ],
     "en": "My current job is fun, but the pay is low.",
@@ -11611,7 +11633,7 @@
     "why": "조용한 반면에 contrasts quiet with lively."
    },
    {
-    "s": "이 가게는 싼 ___ 맛이 없어요.",
+    "s": "이 가게는 음식값이 싼 ___ 맛이 없어요.",
     "a": "반면에",
     "o": [
      "면서",
@@ -11619,7 +11641,7 @@
      "동안에",
      "바람에"
     ],
-    "en": "This shop is cheap, whereas the food is not good.",
+    "en": "The food is cheap at this place, but it does not taste good.",
     "why": "싼 반면에 contrasts cheap with bad taste."
    },
    {
@@ -11697,7 +11719,7 @@
     "why": "피곤함에도 불구하고 means despite being tired."
    },
    {
-    "s": "가격이 비싼데도 ___ 잘 팔려요.",
+    "s": "이 제품은 가격이 비싼데도 ___ 잘 팔려요.",
     "a": "불구하고",
     "o": [
      "덕분에",
@@ -11705,7 +11727,7 @@
      "바람에",
      "불구하고"
     ],
-    "en": "Despite the high price, it sells well.",
+    "en": "Despite its high price, this product sells well.",
     "why": "비싼데도 불구하고 means despite the price."
    },
    {
@@ -11759,7 +11781,7 @@
     "why": "있는 한 means as long as I live."
    },
    {
-    "s": "노력하는 ___ 꿈은 이루어져요.",
+    "s": "계속 노력하는 ___ 꿈을 이룰 가능성은 있어요.",
     "a": "한",
     "o": [
      "한",
@@ -11767,7 +11789,7 @@
      "수밖에",
      "뿐"
     ],
-    "en": "As long as you try, dreams come true.",
+    "en": "As long as you keep trying, there is a chance you will achieve your dream.",
     "why": "노력하는 한 means as long as you try."
    },
    {
@@ -11857,7 +11879,7 @@
     "why": "늦을 경우 means in case you are late."
    },
    {
-    "s": "화재가 발생할 ___에는 계단을 이용하세요.",
+    "s": "엘리베이터가 고장 날 ___에는 계단을 이용하세요.",
     "a": "경우",
     "o": [
      "채",
@@ -11865,7 +11887,7 @@
      "바람",
      "때문"
     ],
-    "en": "In case of fire, please use the stairs.",
+    "en": "If the elevator breaks down, please use the stairs.",
     "why": "ㄹ 경우에 sets out a possible situation."
    },
    {
@@ -12165,16 +12187,16 @@
     "why": "A sentence of conjecture ends with -(으)ㄹ 듯해요."
    },
    {
-    "s": "두 사람은 서로 잘 아는 ___ 해요.",
-    "a": "듯",
+    "s": "두 사람은 서로 잘 아는 ___.",
+    "a": "듯해요",
     "o": [
-     "김",
-     "채",
-     "듯",
-     "뿐"
+     "김에요",
+     "채로",
+     "듯해요",
+     "듯하다요"
     ],
     "en": "The two seem to know each other well.",
-    "why": "-는 듯하다 can split as -는 듯 해요 to show conjecture."
+    "why": "-는 듯하다 expresses a conjecture; the polite ending is 듯해요."
    },
    {
     "s": "목소리를 들으니 요즘 많이 ___ 듯해요.",
@@ -12191,7 +12213,7 @@
   ],
   "plain-form-handa": [
    {
-    "s": "일기: 나는 매일 아침 운동___.",
+    "s": "일기(해라체): 나는 매일 아침 운동___.",
     "a": "한다",
     "o": [
      "한다",
@@ -12203,7 +12225,7 @@
     "why": "운동하다 in the plain style is 운동한다."
    },
    {
-    "s": "일기: 동생은 학교에 ___.",
+    "s": "일기(해라체): 동생은 학교에 ___.",
     "a": "간다",
     "o": [
      "가요",
@@ -12215,7 +12237,7 @@
     "why": "가다 in the plain style is 간다."
    },
    {
-    "s": "일기: 그는 책을 ___.",
+    "s": "일기(해라체): 그는 책을 ___.",
     "a": "읽는다",
     "o": [
      "읽는다",
@@ -12227,7 +12249,7 @@
     "why": "읽다 in the plain style is 읽는다."
    },
    {
-    "s": "일기: 요즘 나는 밤마다 소설을 ___.",
+    "s": "일기(해라체): 요즘 나는 밤마다 소설을 ___.",
     "a": "쓴다",
     "o": [
      "쓴다",
@@ -12239,7 +12261,7 @@
     "why": "A vowel stem takes -ㄴ다 in the written plain style."
    },
    {
-    "s": "일기: 오늘은 날씨가 정말 ___.",
+    "s": "일기(해라체): 오늘은 날씨가 정말 ___.",
     "a": "좋다",
     "o": [
      "좋는다",
@@ -12251,7 +12273,7 @@
     "why": "Descriptive verbs keep the dictionary form in the plain style."
    },
    {
-    "s": "일기: 우리 가족은 주말마다 함께 저녁을 ___.",
+    "s": "일기(해라체): 우리 가족은 주말마다 함께 저녁을 ___.",
     "a": "먹는다",
     "o": [
      "먹는다",
@@ -12265,7 +12287,7 @@
   ],
   "plain-past-eossda": [
    {
-    "s": "일기: 나는 어제 영화를 ___.",
+    "s": "일기(해라체): 나는 어제 영화를 ___.",
     "a": "봤다",
     "o": [
      "보았다요",
@@ -12277,7 +12299,7 @@
     "why": "보다 in the plain past is 봤다."
    },
    {
-    "s": "일기: 그는 일찍 집에 ___.",
+    "s": "일기(해라체): 그는 일찍 집에 ___.",
     "a": "왔다",
     "o": [
      "오았다요",
@@ -12289,7 +12311,7 @@
     "why": "오다 in the plain past is 왔다."
    },
    {
-    "s": "일기: 우리는 밥을 ___.",
+    "s": "일기(해라체): 우리는 밥을 ___.",
     "a": "먹었다",
     "o": [
      "먹었다",
@@ -12301,7 +12323,7 @@
     "why": "먹다 in the plain past is 먹었다."
    },
    {
-    "s": "일기: 어제 아침에는 눈이 많이 ___. 길이 정말 미끄러웠다.",
+    "s": "일기(해라체): 어제 아침에는 눈이 많이 ___. 길이 정말 미끄러웠다.",
     "a": "내렸다",
     "o": [
      "내렸다",
@@ -12313,7 +12335,7 @@
     "why": "A diary in plain style uses the past ending -었다."
    },
    {
-    "s": "일기: 지난 주말에 나는 친구와 바다에 ___. 날씨가 아주 좋았다.",
+    "s": "일기(해라체): 지난 주말에 나는 친구와 바다에 ___. 날씨가 아주 좋았다.",
     "a": "갔다",
     "o": [
      "갔다",
@@ -12325,7 +12347,7 @@
     "why": "가다 in the plain written past is 갔다."
    },
    {
-    "s": "일기: 어젯밤에 나는 늦게까지 책을 ___. 그래서 지금 피곤하다.",
+    "s": "일기(해라체): 어젯밤에 나는 늦게까지 책을 ___. 그래서 지금 피곤하다.",
     "a": "읽었다",
     "o": [
      "읽었다",
@@ -12351,7 +12373,7 @@
     "why": "학생으로서 marks a role: as a student."
    },
    {
-    "s": "칼___ 과일을 잘라요.",
+    "s": "이 장인은 특수한 칼___ 정교한 조각을 완성합니다.",
     "a": "로써",
     "o": [
      "에서",
@@ -12359,8 +12381,8 @@
      "에게서",
      "으로서"
     ],
-    "en": "I cut fruit by using a knife.",
-    "why": "칼로써 marks a tool: using a knife."
+    "en": "This craftsperson completes intricate carvings using a special knife.",
+    "why": "-(으)로써 marks a means or instrument, here 칼로써 because 칼 ends in ㄹ."
    },
    {
     "s": "부모___ 아이를 사랑해요.",
@@ -12635,16 +12657,16 @@
   ],
   "far-from-gineun-keonyeong": [
    {
-    "s": "바빠서 여행은___ 산책도 못 해요.",
-    "a": "커녕",
+    "s": "바빠서 여행___ 산책도 못 해요.",
+    "a": "은커녕",
     "o": [
-     "마저",
-     "조차",
-     "커녕",
-     "부터"
+     "은마저",
+     "은조차",
+     "은커녕",
+     "은부터"
     ],
     "en": "I am so busy that I cannot even take a walk, let alone travel.",
-    "why": "여행은커녕 means let alone travel."
+    "why": "After a consonant, 은커녕 is attached to the noun to mean “let alone.”"
    },
    {
     "s": "그 사람은 도와주___ 오히려 방해만 했어요.",
@@ -12718,7 +12740,7 @@
      "을세라"
     ],
     "en": "I would rather starve than steal from others.",
-    "why": "굶을지언정 means would rather starve."
+    "why": "굶을지언정 means would rather starve. -(으)ㄹ지언정 is a literary concessive ending; a more common intermediate equivalent is -더라도."
    },
    {
     "s": "실패할___ 포기하지는 않겠습니다.",
@@ -12730,7 +12752,7 @@
      "만큼"
     ],
     "en": "I may fail, but I will not give up.",
-    "why": "실패할지언정 means may fail, but."
+    "why": "실패할지언정 means may fail, but. -(으)ㄹ지언정 is a literary concessive ending; a more common intermediate equivalent is -더라도."
    },
    {
     "s": "몸은 멀리 ___ 마음은 늘 함께예요.",
@@ -12742,7 +12764,7 @@
      "있을세라"
     ],
     "en": "We may be far apart, but our hearts are always together.",
-    "why": "있을지언정 means may be apart, but."
+    "why": "있을지언정 means may be apart, but. -(으)ㄹ지언정 is a literary concessive ending; a more common intermediate equivalent is -더라도."
    },
    {
     "s": "차라리 밤을 새울___ 오늘 일을 내일로 미루지는 않겠어요.",
@@ -12754,7 +12776,7 @@
      "세라"
     ],
     "en": "I would rather stay up all night than put off today’s work.",
-    "why": "(으)ㄹ지언정 concedes an extreme case to stress a firm choice."
+    "why": "(으)ㄹ지언정 concedes an extreme case to stress a firm choice. -(으)ㄹ지언정 is a literary concessive ending; a more common intermediate equivalent is -더라도."
    },
    {
     "s": "손해를 ___ 손님을 속이지는 않겠습니다.",
@@ -12766,7 +12788,7 @@
      "볼뿐더러"
     ],
     "en": "I would rather take a loss than cheat a customer.",
-    "why": "(으)ㄹ지언정 prefers a bad option over an unacceptable one."
+    "why": "(으)ㄹ지언정 prefers a bad option over an unacceptable one. -(으)ㄹ지언정 is a literary concessive ending; a more common intermediate equivalent is -더라도."
    },
    {
     "s": "가난하게 ___ 부끄러운 돈은 받지 않겠다.",
@@ -12777,8 +12799,8 @@
      "살뿐더러",
      "살지언정"
     ],
-    "en": "I may live in poverty, but I will not take shameful money.",
-    "why": "A ㄹ stem takes 지언정 directly to concede strongly."
+    "en": "Even if I live in poverty, I will not accept dishonestly earned money.",
+    "why": "A ㄹ stem takes 지언정 directly to concede strongly. -(으)ㄹ지언정 is a literary concessive ending; a more common intermediate equivalent is -더라도."
    }
   ],
   "while-also-neun-hanpyeon": [
@@ -12812,8 +12834,8 @@
     "o": [
      "끌는 한편",
      "끄는 한편",
-     "끄는 바람에",
-     "끄는 탓에"
+     "끄기 마련",
+     "끈 채로"
     ],
     "en": "While the new product is popular, problems with it are also being pointed out.",
     "why": "끄는 한편 means while also drawing attention."
@@ -12878,7 +12900,7 @@
      "들음에 의해"
     ],
     "en": "Hobbies change as people grow older.",
-    "why": "듦에 따라 means as one ages."
+    "why": "The ㄹ-final verb 들다 (to age) combines with -ㅁ to give 듦: 나이가 듦에 따라."
    },
    {
     "s": "인구가 감소___ 학교 수도 줄고 있어요.",
@@ -12911,7 +12933,7 @@
      "바뀌음에 따라",
      "바뀜에 따라",
      "바뀌기에 따라",
-     "바뀜에 의해"
+     "바뀐 채로"
     ],
     "en": "As the seasons change, the way people dress changes too.",
     "why": "A vowel stem takes -ㅁ before 에 따라: 바뀜에 따라."
@@ -12940,7 +12962,7 @@
      "듯"
     ],
     "en": "Now that you have promised, you really have to keep it.",
-    "why": "약속한 이상 means now that I promised."
+    "why": "약속한 이상 means “now that a promise has been made”; the subject is inferred from context."
    },
    {
     "s": "학생인 ___ 공부를 게을리하면 안 돼요.",
@@ -13065,7 +13087,7 @@
     "why": "-게 마련이다 is a variant of -기 마련이다."
    },
    {
-    "s": "아무리 큰 슬픔도 시간이 지나면 옅어지___ 마련이다.",
+    "s": "시간이 지나면 예전에 크게 걱정했던 일도 조금씩 잊히___ 마련이다.",
     "a": "기",
     "o": [
      "고",
@@ -13073,7 +13095,7 @@
      "기",
      "는"
     ],
-    "en": "However great, any sorrow is bound to fade with time.",
+    "en": "As time goes by, even things we once worried greatly about tend to fade from memory.",
     "why": "The stem takes -기 before 마련이다."
    }
   ],
@@ -13111,7 +13133,7 @@
      "쓸 겸",
      "쓸 뿐"
     ],
-    "en": "He focused so much on the exam that he damaged his health.",
+    "en": "They focused so much on the exam that their health suffered.",
     "why": "쓴 나머지 means focused so much that."
    },
    {
@@ -13147,34 +13169,34 @@
      "빠진 이상",
      "빠질 겸"
     ],
-    "en": "I got so absorbed in a game all night that I dozed off in class.",
+    "en": "I got so absorbed in gaming all night that I ended up dozing off in class.",
     "why": "-ㄴ 나머지 shows that overdoing something caused the outcome."
    }
   ],
   "plausible-eul-beophada": [
    {
-    "s": "그 이야기는 사실일 ___ 해요.",
-    "a": "법",
+    "s": "그 이야기는 사실일 ___.",
+    "a": "법해요",
     "o": [
-     "겸",
-     "채",
-     "리",
-     "법"
+     "법해요",
+     "겸해요",
+     "리해요",
+     "채해요"
     ],
     "en": "That story could well be true.",
-    "why": "사실일 법해요 means could well be true."
+    "why": "-(으)ㄹ 법하다 expresses that something seems plausible; the polite form is 법해요."
    },
    {
-    "s": "이쯤 되면 화를 낼 ___ 한데 그는 웃기만 했어요.",
-    "a": "법",
+    "s": "이쯤 되면 화를 낼 ___ 그는 웃기만 했어요.",
+    "a": "법한데",
     "o": [
-     "법",
-     "겸",
-     "리",
-     "채"
+     "법한데",
+     "겸한데",
+     "리한데",
+     "채한데"
     ],
     "en": "You would expect him to get angry at this point, but he just smiled.",
-    "why": "낼 법한데 means you would expect anger."
+    "why": "-(으)ㄹ 법한데 sets up an expectation before a contrast."
    },
    {
     "s": "한 번쯤 들어 봤을 ___ 이름이에요.",
@@ -13209,7 +13231,7 @@
      "겸",
      "법"
     ],
-    "en": "Something you would expect only in an old tale really happened.",
+    "en": "Something straight out of a fairy tale actually happened.",
     "why": "-(으)ㄹ 법한 describes something that seems likely in a setting."
    },
    {
@@ -13310,10 +13332,10 @@
      "하자마자"
     ],
     "en": "I may be poor, but at least my heart is rich.",
-    "why": "가난할망정 means may be poor, but."
+    "why": "가난할망정 means may be poor, but. -(으)ㄹ망정 is a relatively literary concessive ending; learners can first practise -더라도."
    },
    {
-    "s": "아무리 굶___ 남의 물건에는 손대지 않겠어요.",
+    "s": "차라리 굶___ 남의 물건에는 손대지 않겠어요.",
     "a": "을망정",
     "o": [
      "ㄹ망정",
@@ -13321,8 +13343,8 @@
      "는망정",
      "을수록"
     ],
-    "en": "I would go hungry before I touched other people's things.",
-    "why": "굶을망정 means would go hungry, but."
+    "en": "I would rather go hungry than take someone else’s belongings.",
+    "why": "굶을망정 means would go hungry, but. -(으)ㄹ망정 is a relatively literary concessive ending; learners can first practise -더라도."
    },
    {
     "s": "몸은 늙었___ 정신만은 젊은 시절 그대로예요.",
@@ -13334,7 +13356,7 @@
      "어서"
     ],
     "en": "My body may have grown old, but my mind is just as it was in my youth.",
-    "why": "늙었을망정 means may have grown old, but."
+    "why": "늙었을망정 means may have grown old, but. -(으)ㄹ망정 is a relatively literary concessive ending; learners can first practise -더라도."
    },
    {
     "s": "차라리 시험에 ___ 남의 답을 베끼지는 않겠어요.",
@@ -13346,7 +13368,7 @@
      "떨어지자마자"
     ],
     "en": "I would rather fail the exam than copy someone's answers.",
-    "why": "ㄹ망정 accepts a bad outcome over a worse act."
+    "why": "ㄹ망정 accepts a bad outcome over a worse act. -(으)ㄹ망정 is a relatively literary concessive ending; learners can first practise -더라도."
    },
    {
     "s": "비록 집은 ___ 가족들의 웃음소리는 끊이지 않아요.",
@@ -13358,7 +13380,7 @@
      "좁은망정"
     ],
     "en": "Our house may be small, but the family's laughter never stops.",
-    "why": "을망정 concedes a fact and stresses a contrasting one."
+    "why": "을망정 concedes a fact and stresses a contrasting one. -(으)ㄹ망정 is a relatively literary concessive ending; learners can first practise -더라도."
    },
    {
     "s": "차라리 밤을 ___ 맡은 일을 내일로 미루지는 않겠어요.",
@@ -13370,7 +13392,7 @@
      "새울망정"
     ],
     "en": "I would sooner stay up all night than put off my task.",
-    "why": "The concessive ending takes the ㄹ form: 새울망정."
+    "why": "The concessive ending takes the ㄹ form: 새울망정. -(으)ㄹ망정 is a relatively literary concessive ending; learners can first practise -더라도."
    }
   ],
   "besides-geoniwa": [
@@ -13384,7 +13406,7 @@
      "거니와"
     ],
     "en": "He is not only highly skilled but also good-natured.",
-    "why": "뛰어나거니와 means besides being skilled."
+    "why": "뛰어나거니와 means besides being skilled. -거니와 is mainly formal or literary; -뿐만 아니라 is more common in intermediate learning."
    },
    {
     "s": "이 책은 내용이 알차___ 디자인도 아름답습니다.",
@@ -13396,7 +13418,7 @@
      "거니와"
     ],
     "en": "This book is not only rich in content but also beautifully designed.",
-    "why": "알차거니와 means besides being rich."
+    "why": "알차거니와 means besides being rich. -거니와 is mainly formal or literary; -뿐만 아니라 is more common in intermediate learning."
    },
    {
     "s": "그는 노래를 잘하___ 춤도 잘 춰요.",
@@ -13408,7 +13430,7 @@
      "거니는"
     ],
     "en": "He sings well and dances well too.",
-    "why": "잘하거니와 means besides singing well."
+    "why": "잘하거니와 means besides singing well. -거니와 is mainly formal or literary; -뿐만 아니라 is more common in intermediate learning."
    },
    {
     "s": "이 식당은 음식도 맛있___ 가격도 저렴합니다.",
@@ -13420,7 +13442,7 @@
      "거니와"
     ],
     "en": "This restaurant has tasty food and, what's more, low prices.",
-    "why": "-거니와 adds a second fact of the same direction to the first."
+    "why": "-거니와 adds a second fact of the same direction to the first. -거니와 is mainly formal or literary; -뿐만 아니라 is more common in intermediate learning."
    },
    {
     "s": "그 동네는 교통도 편리하___ 주변 환경도 조용합니다.",
@@ -13432,7 +13454,7 @@
      "느라고"
     ],
     "en": "That area has convenient transport and quiet surroundings too.",
-    "why": "-거니와 adds a second fact of the same direction to the first."
+    "why": "-거니와 adds a second fact of the same direction to the first. -거니와 is mainly formal or literary; -뿐만 아니라 is more common in intermediate learning."
    },
    {
     "s": "그 배우는 외모도 훌륭하___ 연기력 또한 대단합니다.",
@@ -13444,7 +13466,7 @@
      "려고"
     ],
     "en": "That actor is not only good-looking but also a superb performer.",
-    "why": "-거니와 adds a second fact of the same direction to the first."
+    "why": "-거니와 adds a second fact of the same direction to the first. -거니와 is mainly formal or literary; -뿐만 아니라 is more common in intermediate learning."
    }
   ],
   "even-if-eun-deul": [
@@ -13458,7 +13480,7 @@
      "하면서"
     ],
     "en": "Even if you regret it, it is no use.",
-    "why": "후회한들 means even if you regret."
+    "why": "후회한들 means even if you regret. -(으)ㄴ들 is an emphatic, relatively literary concession; -아/어도 is a common intermediate alternative."
    },
    {
     "s": "지금 가 ___ 이미 문을 닫았을 거예요.",
@@ -13469,8 +13491,8 @@
      "볼들",
      "보든들"
     ],
-    "en": "Even if I go now, it will already be closed.",
-    "why": "가 본들 means even if I go."
+    "en": "Even if I go now, the place will probably already be closed.",
+    "why": "가 본들 means even if I go. -(으)ㄴ들 is an emphatic, relatively literary concession; -아/어도 is a common intermediate alternative."
    },
    {
     "s": "아무리 부자___ 건강을 잃으면 무슨 소용이겠어요?",
@@ -13482,7 +13504,7 @@
      "이라서"
     ],
     "en": "However rich you are, what good is it if you lose your health?",
-    "why": "부자인들 means however rich."
+    "why": "부자인들 means however rich. -(으)ㄴ들 is an emphatic, relatively literary concession; -아/어도 is a common intermediate alternative."
    },
    {
     "s": "이제 와서 사과___ 무슨 소용이 있겠어요?",
@@ -13494,7 +13516,7 @@
      "할들"
     ],
     "en": "What good would apologizing do at this late point?",
-    "why": "(으)ㄴ들 supposes an act and denies its effect."
+    "why": "(으)ㄴ들 supposes an act and denies its effect. -(으)ㄴ들 is an emphatic, relatively literary concession; -아/어도 is a common intermediate alternative."
    },
    {
     "s": "아무리 좋은 약을 ___ 안 먹으면 효과가 없지요.",
@@ -13506,7 +13528,7 @@
      "사는들"
     ],
     "en": "Even if you buy good medicine, it does nothing if you skip it.",
-    "why": "A vowel stem takes ㄴ들 to concede a supposed action."
+    "why": "A vowel stem takes ㄴ들 to concede a supposed action. -(으)ㄴ들 is an emphatic, relatively literary concession; -아/어도 is a common intermediate alternative."
    },
    {
     "s": "아무리 천재___ 노력 없이 성공할 수 있겠어요?",
@@ -13518,7 +13540,7 @@
      "이라서"
     ],
     "en": "Even a genius could hardly succeed without effort, right?",
-    "why": "A noun takes 인들, often followed by a rhetorical question."
+    "why": "A noun takes 인들, often followed by a rhetorical question. -(으)ㄴ들 is an emphatic, relatively literary concession; -아/어도 is a common intermediate alternative."
    }
   ],
   "unable-da-motae": [
@@ -13527,7 +13549,7 @@
     "a": "다",
     "o": [
      "다",
-     "아",
+     "으러",
      "고",
      "면"
     ],
@@ -13572,12 +13594,12 @@
    },
    {
     "s": "옆집의 시끄러운 소리를 듣___ 못해 직접 찾아갔어요.",
-    "a": "다 못해",
+    "a": "다",
     "o": [
-     "으면 못해",
-     "고 못해",
-     "다 못해",
-     "어서 못해"
+     "으면서",
+     "고서",
+     "다",
+     "으려고"
     ],
     "en": "Unable to stand the neighbor's noise any longer, I went over.",
     "why": "-다 못해 means one cannot go on with an action any longer."
@@ -13606,7 +13628,7 @@
      "노라면"
     ],
     "en": "Walking down this road brings back my childhood.",
-    "why": "걷노라면 means if one keeps walking."
+    "why": "걷노라면 means if one keeps walking. -노라면 is literary; -다 보면 commonly expresses a similar gradual result in everyday Korean."
    },
    {
     "s": "살아가___ 좋은 날도 오겠지요.",
@@ -13618,7 +13640,7 @@
      "느라면"
     ],
     "en": "If we keep on living, good days will come too.",
-    "why": "살아가노라면 means if we keep living."
+    "why": "살아가노라면 means if we keep living. -노라면 is literary; -다 보면 commonly expresses a similar gradual result in everyday Korean."
    },
    {
     "s": "혼자 책을 읽___ 시간 가는 줄 몰라요.",
@@ -13630,7 +13652,7 @@
      "노랍니다"
     ],
     "en": "When I read a book alone, I lose track of time.",
-    "why": "읽노라면 means if I keep reading."
+    "why": "읽노라면 means if I keep reading. -노라면 is literary; -다 보면 commonly expresses a similar gradual result in everyday Korean."
    },
    {
     "s": "매일 조금씩 연습하___ 언젠가는 잘하게 되겠지요.",
@@ -13642,7 +13664,7 @@
      "노라면"
     ],
     "en": "If you keep practicing a little every day, you will get good someday.",
-    "why": "-노라면 means that if an action continues, a result follows."
+    "why": "-노라면 means that if an action continues, a result follows. -노라면 is literary; -다 보면 commonly expresses a similar gradual result in everyday Korean."
    },
    {
     "s": "창밖에 내리는 눈을 바라보___ 마음이 차분해져요.",
@@ -13654,7 +13676,7 @@
      "려거든"
     ],
     "en": "As I keep watching the snow outside the window, I grow calm.",
-    "why": "-노라면 describes what happens as one goes on doing something."
+    "why": "-노라면 describes what happens as one goes on doing something. -노라면 is literary; -다 보면 commonly expresses a similar gradual result in everyday Korean."
    },
    {
     "s": "바쁘게 지내___ 슬픈 기억도 차차 잊히겠지요.",
@@ -13666,7 +13688,7 @@
      "느라고"
     ],
     "en": "If you keep yourself busy, the sad memories will gradually fade.",
-    "why": "-노라면 sets continuing action as the condition for a gradual result."
+    "why": "-노라면 sets continuing action as the condition for a gradual result. -노라면 is literary; -다 보면 commonly expresses a similar gradual result in everyday Korean."
    }
   ],
   "lest-eul-sera": [
@@ -13680,7 +13702,7 @@
      "을세라"
     ],
     "en": "I tiptoed so that the baby would not wake.",
-    "why": "깰세라 means lest the baby wake."
+    "why": "깰세라 means lest the baby wake. -(으)ㄹ세라 is mainly literary; -(으)ㄹ까 봐 is its more common conversational equivalent."
    },
    {
     "s": "넘어___ 아이의 손을 꼭 잡았어요.",
@@ -13692,7 +13714,7 @@
      "졌세라"
     ],
     "en": "I held the child's hand tightly so that he would not fall.",
-    "why": "넘어질세라 means lest he fall."
+    "why": "넘어질세라 means lest he fall. -(으)ㄹ세라 is mainly literary; -(으)ㄹ까 봐 is its more common conversational equivalent."
    },
    {
     "s": "보물을 잃___ 그는 가방을 품에 꼭 안았어요.",
@@ -13704,7 +13726,7 @@
      "었세라"
     ],
     "en": "Afraid of losing the treasure, he hugged the bag tightly to his chest.",
-    "why": "잃을세라 means lest he lose it."
+    "why": "잃을세라 means lest he lose it. -(으)ㄹ세라 is mainly literary; -(으)ㄹ까 봐 is its more common conversational equivalent."
    },
    {
     "s": "어머니는 아이가 감기에 ___ 이불을 꼭 덮어 주었다.",
@@ -13716,7 +13738,7 @@
      "걸릴까세라"
     ],
     "en": "The mother tucked the blanket in tightly for fear the child would catch a cold.",
-    "why": "-ㄹ세라 follows the stem 걸리 to express worry that something may happen."
+    "why": "-ㄹ세라 follows the stem 걸리 to express worry that something may happen. -(으)ㄹ세라 is mainly literary; -(으)ㄹ까 봐 is its more common conversational equivalent."
    },
    {
     "s": "그는 약속 시간에 늦___ 걸음을 재촉했다.",
@@ -13728,7 +13750,7 @@
      "을까세라"
     ],
     "en": "He quickened his pace, afraid of being late for the appointment.",
-    "why": "A consonant stem like 늦 takes -을세라."
+    "why": "A consonant stem like 늦 takes -을세라. -(으)ㄹ세라 is mainly literary; -(으)ㄹ까 봐 is its more common conversational equivalent."
    },
    {
     "s": "소중한 편지가 비에 젖___ 얼른 품속에 넣었다.",
@@ -13740,7 +13762,7 @@
      "ㄹ세라"
     ],
     "en": "I quickly tucked the precious letter inside my coat lest the rain soak it.",
-    "why": "젖다 ends in a consonant, so the lest ending is -을세라."
+    "why": "젖다 ends in a consonant, so the lest ending is -을세라. -(으)ㄹ세라 is mainly literary; -(으)ㄹ까 봐 is its more common conversational equivalent."
    }
   ],
   "as-i-see-geondae": [
@@ -13750,11 +13772,11 @@
     "o": [
      "건대",
      "건데",
-     "거든",
+     "도록",
      "니까만"
     ],
     "en": "In my view, this plan is unrealistic.",
-    "why": "보건대 means in my view."
+    "why": "보건대 means in my view. -건대 is formal and literary; -을/를 보면 or 제 생각에는 is more accessible in everyday Korean."
    },
    {
     "s": "생각하___ 그의 말이 옳은 듯합니다.",
@@ -13766,10 +13788,10 @@
      "건대"
     ],
     "en": "I think what he says seems right.",
-    "why": "생각하건대 means in my view."
+    "why": "생각하건대 means in my view. -건대 is formal and literary; -을/를 보면 or 제 생각에는 is more accessible in everyday Korean."
    },
    {
-    "s": "바라___ 올해에는 모든 가정에 평화가 깃들기를.",
+    "s": "바라___ 올해에는 모든 가정에 평화가 깃들기를!",
     "a": "건대",
     "o": [
      "건데",
@@ -13777,8 +13799,8 @@
      "건대는",
      "거든"
     ],
-    "en": "I hope that this year peace will settle on every family.",
-    "why": "바라건대 means I hope."
+    "en": "May peace come to every household this year!",
+    "why": "바라건대 means \"I hope / may it be\", a formal opener for a wish that ends in -기를. -건대 is formal and literary; in everyday Korean say ~기를 바랍니다."
    },
    {
     "s": "제가 살피___ 이번 결정은 시기상조인 듯합니다.",
@@ -13790,7 +13812,7 @@
      "건대"
     ],
     "en": "From what I have examined, this decision seems premature.",
-    "why": "-건대 introduces the basis of a formal judgment."
+    "why": "-건대 introduces the basis of a formal judgment. -건대 is formal and literary; -을/를 보면 or 제 생각에는 is more accessible in everyday Korean."
    },
    {
     "s": "듣___ 그 마을에는 아직도 옛 풍습이 남아 있다고 합니다.",
@@ -13802,7 +13824,7 @@
      "건대"
     ],
     "en": "From what I hear, old customs still survive in that village.",
-    "why": "듣건대 is the formal way to say from what one hears."
+    "why": "듣건대 is the formal way to say \"from what I hear\". -건대 is formal and literary; in everyday Korean 듣기로는 or 들은 바로는 is more common."
    },
    {
     "s": "돌이켜 보___ 그때의 선택은 옳았습니다.",
@@ -13814,7 +13836,7 @@
      "건데"
     ],
     "en": "Looking back, the choice made then was right.",
-    "why": "돌이켜 보건대 is a formal phrase for looking back."
+    "why": "돌이켜 보건대 is a formal phrase for looking back. -건대 is formal and literary; -을/를 보면 or 제 생각에는 is more accessible in everyday Korean."
    }
   ],
   "only-eul-ttareumida": [
@@ -13922,7 +13944,7 @@
     "o": [
      "리",
      "지경",
-     "듯",
+     "수록",
      "채"
     ],
     "en": "As the exam drew near, I was so anxious that I felt I was going mad.",
@@ -13987,11 +14009,11 @@
      "뻔하세요",
      "뻔했다요"
     ],
-    "en": "It's a good thing we left early; we nearly missed the flight.",
+    "en": "It was a good thing we left early; otherwise, we might have missed our flight.",
     "why": "출발했기에 망정이지 means it is good we left early."
    },
    {
-    "s": "그가 도와줬___ 망정이지 아니었으면 일을 끝내지 못했을 거예요.",
+    "s": "그가 도와줬___ 망정이지 일을 끝내지 못할 뻔했어요.",
     "a": "기에",
     "o": [
      "길에",
@@ -13999,7 +14021,7 @@
      "더니",
      "기에"
     ],
-    "en": "It's a good thing he helped; otherwise I could not have finished the work.",
+    "en": "It was lucky that he helped; otherwise, I might not have finished the work.",
     "why": "도와줬기에 망정이지 means it is good he helped."
    },
    {
@@ -14037,6 +14059,746 @@
     ],
     "en": "It is lucky someone was home, or there would have been a big fire.",
     "why": "The fixed pattern is 았/었기에 망정이지."
+   }
+  ],
+  "about-to-euryeoda-ga": [
+   {
+    "s": "커피를 마시___ 잠이 안 올까 봐 물을 마셨어요.",
+    "a": "려다가",
+    "o": [
+     "으려다가",
+     "들으려다가",
+     "려다가",
+     "듣으려다가"
+    ],
+    "en": "I was going to drink coffee, but worried I would not sleep, I drank water.",
+    "why": "마시다 ends in a vowel, so it takes 려다가 and the change of plan follows."
+   },
+   {
+    "s": "책을 읽___ 졸려서 그냥 잤어요.",
+    "a": "으려다가",
+    "o": [
+     "려다가",
+     "듣으려다가",
+     "들려다가",
+     "으려다가"
+    ],
+    "en": "I was going to read a book, but I felt sleepy and just went to bed.",
+    "why": "읽다 ends in a consonant, so 으려다가 is needed before the switch."
+   },
+   {
+    "s": "케이크를 직접 만___ 너무 바빠서 그냥 샀어요.",
+    "a": "들려다가",
+    "o": [
+     "들려다가",
+     "들으려다가",
+     "려다가",
+     "으려다가"
+    ],
+    "en": "I was going to bake the cake myself, but I was too busy and just bought one.",
+    "why": "만들다 is a ㄹ stem, which takes 려다가 without 으."
+   },
+   {
+    "s": "음악을 ___ 이어폰이 고장 나서 그만뒀어요.",
+    "a": "들으려다가",
+    "o": [
+     "듣으려다가",
+     "들으려다가",
+     "들려다가",
+     "열으려다가"
+    ],
+    "en": "I was going to listen to music, but my earphones were broken so I gave up.",
+    "why": "듣다 is ㄷ-irregular: the ㄷ becomes ㄹ before a vowel, giving 들으려다가."
+   },
+   {
+    "s": "친구를 ___ 오히려 일을 더 어렵게 만들었어요.",
+    "a": "도우려다가",
+    "o": [
+     "돕으려다가",
+     "들려다가",
+     "도우려다가",
+     "열으려다가"
+    ],
+    "en": "I tried to help my friend but ended up making things harder.",
+    "why": "돕다 is ㅂ-irregular: ㅂ turns into 우 before a vowel, giving 도우려다가."
+   },
+   {
+    "s": "창문을 ___ 너무 추워서 그만뒀어요.",
+    "a": "열려다가",
+    "o": [
+     "열으려다가",
+     "으려다가",
+     "려다가",
+     "열려다가"
+    ],
+    "en": "I was going to open the window, but it was too cold so I stopped.",
+    "why": "열다 is a ㄹ stem, so it takes 려다가 directly with no 으."
+   }
+  ],
+  "amounts-to-eun-saemida": [
+   {
+    "s": "숙제를 거의 다 했으니 끝낸 ___.",
+    "a": "셈이에요",
+    "o": [
+     "셈이에요",
+     "척해요",
+     "편",
+     "뻔"
+    ],
+    "en": "I have done almost all the homework, so I have as good as finished.",
+    "why": "After a past form 낸, 셈이에요 gives the 'as good as' judgment."
+   },
+   {
+    "s": "저는 밤까지 일해서 회사에서 사___.",
+    "a": "는 셈이에요",
+    "o": [
+     "은 셈이에요",
+     "는 셈이에요",
+     "을 셈이에요",
+     "ㄴ 셈이에요"
+    ],
+    "en": "I work until night, so I practically live at the office.",
+    "why": "A present verb takes 는 셈이에요 (사 + 는, ㄹ-stem)."
+   },
+   {
+    "s": "친구 집은 걸어서 3분이라 아주 가까___.",
+    "a": "운 셈이에요",
+    "o": [
+     "는 셈이에요",
+     "은 셈이에요",
+     "운 셈이에요",
+     "을 셈이에요"
+    ],
+    "en": "My friend's home is three minutes on foot, so it is quite close.",
+    "why": "An adjective takes (으)ㄴ, and 가깝다 (ㅂ irregular) gives 가까운 셈이에요."
+   },
+   {
+    "s": "저는 내년에도 한국어 공부를 계속할 ___.",
+    "a": "셈이에요",
+    "o": [
+     "척해요",
+     "뻔",
+     "편",
+     "셈이에요"
+    ],
+    "en": "I intend to keep studying Korean next year.",
+    "why": "(으)ㄹ 셈이에요 after 할 expresses an intention or plan."
+   },
+   {
+    "s": "하루 종일 돌아다녀서 거의 십 킬로미터를 걸___.",
+    "a": "은 셈이에요",
+    "o": [
+     "은 셈이에요",
+     "는 셈이에요",
+     "을 셈이에요",
+     "ㄴ 셈이에요"
+    ],
+    "en": "I wandered all day, so I have walked nearly ten kilometres.",
+    "why": "The past of 걷다 (ㄷ irregular) is 걸은, so 걸은 셈이에요."
+   },
+   {
+    "s": "시험을 망쳤지만 친구들 앞에서는 잘 본 ___ 했어요.",
+    "a": "척",
+    "o": [
+     "척해요",
+     "척",
+     "셈이에요",
+     "편"
+    ],
+    "en": "I failed the test but acted as if I had done well in front of friends.",
+    "why": "Pretending uses (으)ㄴ 척하다; 셈 is a judgment, not an act."
+   }
+  ],
+  "as-soon-as-jamaja": [
+   {
+    "s": "집에 오___ 샤워를 했어요.",
+    "a": "자마자",
+    "o": [
+     "자마자",
+     "았자마자",
+     "려고",
+     "느라고"
+    ],
+    "en": "I took a shower as soon as I got home.",
+    "why": "자마자 attaches to the bare stem 오 for 'right after'."
+   },
+   {
+    "s": "수업이 끝나___ 친구가 전화했어요.",
+    "a": "자마자",
+    "o": [
+     "았자마자",
+     "자마자",
+     "느라고",
+     "려고"
+    ],
+    "en": "My friend called as soon as class ended.",
+    "why": "The subjects can differ: class ended, then a friend called."
+   },
+   {
+    "s": "버스에서 내리___ 비가 오기 시작했어요.",
+    "a": "자마자",
+    "o": [
+     "았자마자",
+     "려고",
+     "자마자",
+     "느라고"
+    ],
+    "en": "It started to rain the moment I got off the bus.",
+    "why": "No tense before 자마자; the past is on 시작했어요."
+   },
+   {
+    "s": "눈을 뜨___ 휴대폰부터 봐요.",
+    "a": "자마자",
+    "o": [
+     "았자마자",
+     "려고",
+     "느라고",
+     "자마자"
+    ],
+    "en": "I check my phone the moment I open my eyes.",
+    "why": "자마자 also fits habits; the stem 뜨 takes it directly."
+   },
+   {
+    "s": "문을 ___ 고양이가 뛰어 들어왔어요.",
+    "a": "열자마자",
+    "o": [
+     "열자마자",
+     "여자마자",
+     "열려고",
+     "열었자마자"
+    ],
+    "en": "The cat ran in as soon as I opened the door.",
+    "why": "열다 keeps its ㄹ before 자마자: 열자마자."
+   },
+   {
+    "s": "그 소식을 ___ 그는 눈물을 흘렸어요.",
+    "a": "듣자마자",
+    "o": [
+     "들자마자",
+     "듣자마자",
+     "들으자마자",
+     "들었자마자"
+    ],
+    "en": "He burst into tears as soon as he heard the news.",
+    "why": "듣다 does not change before 자: 듣자마자, no 으."
+   }
+  ],
+  "busy-with-neurago": [
+   {
+    "s": "시험공부를 하___ 잠을 못 잤어요.",
+    "a": "느라고",
+    "o": [
+     "했느라고",
+     "느라서",
+     "느라고",
+     "는라고"
+    ],
+    "en": "I couldn't sleep because I was busy studying for the exam.",
+    "why": "Attach 느라고 to the plain stem, without any tense."
+   },
+   {
+    "s": "아이를 돌보___ 친구를 만나지 못했어요.",
+    "a": "느라",
+    "o": [
+     "했느라고",
+     "느라서",
+     "는라고",
+     "느라"
+    ],
+    "en": "I was busy looking after my child, so I couldn't meet my friend.",
+    "why": "느라 is the short form of 느라고 and takes the plain stem."
+   },
+   {
+    "s": "저녁을 ___ 전화를 못 받았어요.",
+    "a": "만드느라",
+    "o": [
+     "만드느라",
+     "만들느라",
+     "만들었느라",
+     "만드느라서"
+    ],
+    "en": "I was busy making dinner, so I missed the call.",
+    "why": "만들다 is a ㄹ stem, so ㄹ drops before 느라: 만드느라."
+   },
+   {
+    "s": "친구랑 ___ 숙제를 못 했어요.",
+    "a": "노느라",
+    "o": [
+     "놀느라",
+     "노느라",
+     "놀았느라",
+     "노느라서"
+    ],
+    "en": "I was busy playing with my friend, so I couldn't do my homework.",
+    "why": "놀다 drops its ㄹ before 느라, giving 노느라."
+   },
+   {
+    "s": "회사 일을 하___ 점심도 못 먹었어요.",
+    "a": "느라고",
+    "o": [
+     "했느라고",
+     "느라서",
+     "느라고",
+     "는라고"
+    ],
+    "en": "I was so busy working that I couldn't even eat lunch.",
+    "why": "The same person does both actions, and the result is negative."
+   },
+   {
+    "s": "비가 많이 ___ 길이 막혔어요.",
+    "a": "와서",
+    "o": [
+     "오느라고",
+     "왔느라고",
+     "오느라서",
+     "와서"
+    ],
+    "en": "Because it rained a lot, the roads were jammed.",
+    "why": "The subjects differ (rain, roads), so 느라고 cannot be used."
+   }
+  ],
+  "end-up-go-malda": [
+   {
+    "s": "참으려고 했지만 영화를 보다가 결국 울___.",
+    "a": "고 말았어요",
+    "o": [
+     "고 말겠어요",
+     "어 말았어요",
+     "고 말았어요",
+     "고 있어요"
+    ],
+    "en": "I tried to hold back, but I ended up crying during the movie.",
+    "why": "Past result against one's wish: 울고 말았어요."
+   },
+   {
+    "s": "이번 대회에서는 꼭 1등을 하___.",
+    "a": "고 말겠습니다",
+    "o": [
+     "고 말았습니다",
+     "어 말겠습니다",
+     "고 있습니다",
+     "고 말겠습니다"
+    ],
+    "en": "In this competition I will win first place no matter what.",
+    "why": "A resolve about the future takes 고 말겠습니다."
+   },
+   {
+    "s": "버스가 안 와서 결국 집까지 걷___.",
+    "a": "고 말았어요",
+    "o": [
+     "고 말았어요",
+     "어 말았어요",
+     "고 말겠어요",
+     "고 있어요"
+    ],
+    "en": "The bus did not come, so I ended up walking all the way home.",
+    "why": "Completed past result: 걷고 말았어요, attached with 고."
+   },
+   {
+    "s": "다이어트 중인데 밤에 라면을 먹___.",
+    "a": "고 말았어요",
+    "o": [
+     "게 말았어요",
+     "고 말았어요",
+     "어 말았어요",
+     "고 말겠어요"
+    ],
+    "en": "I was on a diet, but I ended up eating ramen at night.",
+    "why": "고 말다 shows an ending against one's intention; 게 말다 does not exist."
+   },
+   {
+    "s": "내일은 반드시 이 일을 끝내___.",
+    "a": "고 말겠어요",
+    "o": [
+     "고 말았어요",
+     "게 말겠어요",
+     "고 말겠어요",
+     "고 있어요"
+    ],
+    "en": "Tomorrow I will finish this work without fail.",
+    "why": "Tomorrow plus a firm will calls for 고 말겠어요."
+   },
+   {
+    "s": "아무리 어려워도 한국어를 끝까지 공부하___.",
+    "a": "고 말 거예요",
+    "o": [
+     "어 말 거예요",
+     "게 말 거예요",
+     "지 말 거예요",
+     "고 말 거예요"
+    ],
+    "en": "However hard it is, I will study Korean to the end.",
+    "why": "고 말 거예요 is the softer spoken form of a resolve."
+   }
+  ],
+  "futile-a-bwatja": [
+   {
+    "s": "지금 뛰어가 ___ 기차는 벌써 떠났을 거예요.",
+    "a": "봤자",
+    "o": [
+     "보려고",
+     "보자마자",
+     "봤자",
+     "설명하"
+    ],
+    "en": "Even if you run now, the train has probably already left.",
+    "why": "뛰어가 봤자 means that running is futile; the result is negative."
+   },
+   {
+    "s": "그 사람한테 부탁해 ___ 안 들어줄 거예요.",
+    "a": "봤자",
+    "o": [
+     "보려고",
+     "보자마자",
+     "설명한",
+     "봤자"
+    ],
+    "en": "Even if you ask him, he won't do it for you.",
+    "why": "해 봤자 introduces a pointless attempt followed by a negative result."
+   },
+   {
+    "s": "아무리 ___ 봤자 그는 이해하지 못해요.",
+    "a": "설명해",
+    "o": [
+     "설명해",
+     "설명하",
+     "설명한",
+     "설명하면"
+    ],
+    "en": "However much you explain, he won't understand.",
+    "why": "하다 verbs take 해 before 봤자: 설명해 봤자."
+   },
+   {
+    "s": "이 시간에 가게에 가 ___ 문이 닫혀 있을 거예요.",
+    "a": "봤자",
+    "o": [
+     "보자마자",
+     "봤자",
+     "보려고",
+     "듣어"
+    ],
+    "en": "Even if you go to the shop at this hour, it will be closed.",
+    "why": "가 봤자 plus a negative result expresses futility."
+   },
+   {
+    "s": "아무리 ___ 봤자 무슨 말인지 모를 거예요.",
+    "a": "들어",
+    "o": [
+     "듣어",
+     "들",
+     "들어",
+     "들은"
+    ],
+    "en": "However much you listen, you still won't know what is being said.",
+    "why": "듣다 is a ㄷ-irregular verb: 들어 봤자."
+   },
+   {
+    "s": "내가 ___ 봤자 별 도움이 안 될 거예요.",
+    "a": "도와",
+    "o": [
+     "돕어",
+     "도우어",
+     "돕아",
+     "도와"
+    ],
+    "en": "Even if I help, it won't be much use.",
+    "why": "돕다 is a ㅂ-irregular verb: 도와 봤자."
+   }
+  ],
+  "instead-eun-daesine": [
+   {
+    "s": "오늘은 버스 ___ 걸어서 갈게요.",
+    "a": "대신",
+    "o": [
+     "대신",
+     "반면에",
+     "때문에",
+     "처럼"
+    ],
+    "en": "Today I will walk instead of taking the bus.",
+    "why": "A noun takes 대신 directly to mean instead of it."
+   },
+   {
+    "s": "제가 숙제를 도와주___ 점심을 사 주세요.",
+    "a": "는 대신",
+    "o": [
+     "는 반면에",
+     "는 대신",
+     "은 대신",
+     "ㄴ 대신"
+    ],
+    "en": "I will help with your homework, so please buy me lunch.",
+    "why": "A verb takes 는 대신 for doing X in return."
+   },
+   {
+    "s": "이 방은 좀 작___ 월세가 싸요.",
+    "a": "은 대신",
+    "o": [
+     "는 대신",
+     "에 대해서",
+     "은 대신",
+     "는 반면에"
+    ],
+    "en": "This room is a bit small, but the rent is cheap.",
+    "why": "작다 is an adjective ending in a consonant, so 은 대신."
+   },
+   {
+    "s": "이 가방은 좀 무거___ 아주 튼튼해요.",
+    "a": "운 대신",
+    "o": [
+     "은 대신",
+     "는 대신",
+     "ㄴ 대신",
+     "운 대신"
+    ],
+    "en": "This bag is a bit heavy, but it is very sturdy.",
+    "why": "무겁다 is ㅂ-irregular and becomes 무거운 before 대신."
+   },
+   {
+    "s": "주말에 집에서 노___ 운동을 했어요.",
+    "a": "는 대신",
+    "o": [
+     "는 대신",
+     "은 대신",
+     "ㄴ 대신",
+     "에 대해서"
+    ],
+    "en": "Instead of lazing around at home on the weekend, I exercised.",
+    "why": "놀다 is a ㄹ verb; its present modifier is 노는, so 노는 대신."
+   },
+   {
+    "s": "오늘 회의는 부장님 ___ 제가 참석해요.",
+    "a": "대신",
+    "o": [
+     "반면에",
+     "대신",
+     "처럼",
+     "때문에"
+    ],
+    "en": "Today I will attend the meeting in place of the department head.",
+    "why": "대신 after a noun means in place of that person."
+   }
+  ],
+  "since-eun-ji": [
+   {
+    "s": "점심을 먹___ 두 시간이 됐어요.",
+    "a": "은 지",
+    "o": [
+     "은 지",
+     "은 적",
+     "은 후에",
+     "는 지"
+    ],
+    "en": "It has been two hours since I had lunch.",
+    "why": "먹은 지 plus a time word and 되다 states the time elapsed."
+   },
+   {
+    "s": "이 동네에서 ___ 십 년이 됐어요.",
+    "a": "산 지",
+    "o": [
+     "살은 지",
+     "산 지",
+     "산 적",
+     "사는 지"
+    ],
+    "en": "It has been ten years since I started living in this neighbourhood.",
+    "why": "살다 is a ㄹ stem, so ㄹ drops before ㄴ: 산 지."
+   },
+   {
+    "s": "이 빵을 ___ 한 시간이 됐어요.",
+    "a": "만든 지",
+    "o": [
+     "만들은 지",
+     "만든 적",
+     "만든 지",
+     "만든 후에"
+    ],
+    "en": "It has been an hour since I baked this bread.",
+    "why": "만들다 is a ㄹ stem and drops ㄹ: 만든 지, never 만들은 지."
+   },
+   {
+    "s": "고기를 ___ 오 분밖에 안 됐어요.",
+    "a": "구운 지",
+    "o": [
+     "굽은 지",
+     "구운 적",
+     "구운 후에",
+     "구운 지"
+    ],
+    "en": "It has only been five minutes since I grilled the meat.",
+    "why": "굽다 is ㅂ-irregular: 구운 지; 굽은 means bent."
+   },
+   {
+    "s": "그 소식을 들___ 벌써 일주일이 됐어요.",
+    "a": "은 지",
+    "o": [
+     "은 지",
+     "은 적",
+     "은 후에",
+     "는 지"
+    ],
+    "en": "It has already been a week since I heard that news.",
+    "why": "듣다 is ㄷ-irregular (들-); 은 지 then marks elapsed time."
+   },
+   {
+    "s": "이 옷을 안 입___ 오래됐어요.",
+    "a": "은 지",
+    "o": [
+     "은 적",
+     "은 지",
+     "은 후에",
+     "는 지"
+    ],
+    "en": "It has been a long time since I last wore these clothes.",
+    "why": "안 입은 지 오래됐어요 is the fixed way to say a long time without doing it."
+   }
+  ],
+  "upon-doing-da-boni": [
+   {
+    "s": "매일 한국 드라마를 보___ 한국어가 늘었어요.",
+    "a": "다 보니",
+    "o": [
+     "다 보니",
+     "다 보면",
+     "았다 보니",
+     "다 봐서"
+    ],
+    "en": "As I kept watching Korean dramas every day, my Korean improved.",
+    "why": "Repeated watching led to the result; 다 보니 fits."
+   },
+   {
+    "s": "친구와 이야기하___ 어느새 열두 시가 됐어요.",
+    "a": "다 보니까",
+    "o": [
+     "다 보면",
+     "다 보니까",
+     "았다 보니",
+     "다 봐서"
+    ],
+    "en": "While talking with my friend, I noticed it had become twelve o'clock.",
+    "why": "A realization arose while the talk continued: 다 보니까."
+   },
+   {
+    "s": "한국에서 오래 살___ 매운 음식에 익숙해졌어요.",
+    "a": "다 보니",
+    "o": [
+     "다 보면",
+     "았다 보니",
+     "다 보니",
+     "다 봐서"
+    ],
+    "en": "Having lived in Korea a long time, I got used to spicy food.",
+    "why": "The stem takes 다 보니 directly, never a past form."
+   },
+   {
+    "s": "일을 열심히 하___ 어느새 팀장이 됐어요.",
+    "a": "다 보니",
+    "o": [
+     "다 보면",
+     "았다 보니",
+     "다 봐서",
+     "다 보니"
+    ],
+    "en": "As I kept working hard, I ended up becoming team leader.",
+    "why": "Continued effort led to a result already reached: 다 보니."
+   },
+   {
+    "s": "같은 노래를 계속 듣___ 저절로 외우게 됐어요.",
+    "a": "다 보니까",
+    "o": [
+     "다 보니까",
+     "다 보면",
+     "았다 보니",
+     "다 봐서"
+    ],
+    "en": "Listening to the same song over and over, I ended up memorizing it.",
+    "why": "Repetition produced a result: 다 보니까 with a past result."
+   },
+   {
+    "s": "친구를 자주 만나___ 정이 많이 들었어요.",
+    "a": "다 보니",
+    "o": [
+     "다 보면",
+     "다 보니",
+     "다 봐서",
+     "았다 보니"
+    ],
+    "en": "Seeing my friend often, I grew very fond of them.",
+    "why": "Repeated meetings led to a result; 다 보니 fits."
+   }
+  ],
+  "will-so-eul-teni-kka": [
+   {
+    "s": "제가 짐을 가져갈 ___ 먼저 가세요.",
+    "a": "테니까",
+    "o": [
+     "수",
+     "뿐",
+     "테니까",
+     "줄"
+    ],
+    "en": "I'll carry the bags, so please go ahead.",
+    "why": "My own intention as the reason before a command takes 테니까."
+   },
+   {
+    "s": "내일은 비가 올 ___ 우산을 가져가세요.",
+    "a": "테니까",
+    "o": [
+     "수",
+     "뿐",
+     "줄",
+     "테니까"
+    ],
+    "en": "It will probably rain tomorrow, so take an umbrella.",
+    "why": "A firm guess about the future plus a command uses 올 테니까."
+   },
+   {
+    "s": "저녁은 제가 만들 ___ 걱정 말고 쉬세요.",
+    "a": "테니까",
+    "o": [
+     "테니까",
+     "수",
+     "뿐",
+     "줄"
+    ],
+    "en": "I'll make dinner, so don't worry and rest.",
+    "why": "The ㄹ stem 만들 just adds 테니까 to state what I will do."
+   },
+   {
+    "s": "오늘 밤은 ___ 따뜻하게 입으세요.",
+    "a": "추울 테니까",
+    "o": [
+     "춥을 테니까",
+     "추울 테니까",
+     "추울 뿐",
+     "들을 뿐"
+    ],
+    "en": "It will be cold tonight, so dress warmly.",
+    "why": "춥다 is ㅂ-irregular, so the stem becomes 추울 before 테니까."
+   },
+   {
+    "s": "제가 ___ 천천히 말해 주세요.",
+    "a": "들을 테니까",
+    "o": [
+     "듣을 테니까",
+     "들을 뿐",
+     "들을 테니까",
+     "춥을 테니까"
+    ],
+    "en": "I'll listen, so please speak slowly.",
+    "why": "듣다 is ㄷ-irregular, so the stem becomes 들을 before 테니까."
+   },
+   {
+    "s": "내일은 사람이 많을 ___ 일찍 출발합시다.",
+    "a": "테니까",
+    "o": [
+     "수",
+     "뿐",
+     "줄",
+     "테니까"
+    ],
+    "en": "There will be a lot of people tomorrow, so let's leave early.",
+    "why": "A strong guess as the reason before a suggestion uses 테니까."
    }
   ]
  }

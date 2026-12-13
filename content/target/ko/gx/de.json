@@ -43,7 +43,9 @@
    "은": "은 setzt ein Thema; um das Subjekt als neue Information hervorzuheben, nimm 이 oder 가.",
    "이": "이 steht nach einem Endkonsonanten; nach einem Vokal wie bei 비 oder 누 nimm 가.",
    "가": "가 steht nach einem Vokal; nach einem Endkonsonanten wie bei 님 nimm 이.",
-   "도": "도 bedeutet „auch“; nichts im Satz verlangt ein „auch“."
+   "도": "도 bedeutet „auch“; nichts im Satz verlangt ein „auch“.",
+   "의": "의 ist das Possessiv „von“; es verbindet zwei Nomen und markiert 선생님 nicht als den, der kommt – dafür braucht es 이.",
+   "에게": "에게 markiert eine Person, die etwas erhält („an jemanden“); es kann nicht das Subjekt markieren, und 눈 braucht hier 이."
   }
  },
  "object-eul-reul": {
@@ -58,9 +60,9 @@
    "에": "에 markiert einen Ort oder eine Zeit, nicht das, was man trinkt, sieht oder liest.",
    "이": "이 markiert das Subjekt; was die Handlung erfährt, braucht 을 oder 를.",
    "가": "가 markiert das Subjekt, aber der Film ist das, was angesehen wird: das Objekt.",
-   "는": "는 markiert ein Thema; das Objekt von 봐요 wird mit 를 markiert.",
    "을": "을 steht nach einem Endkonsonanten; nach einem Vokal wie bei 화 nimm 를.",
-   "에서": "에서 markiert, wo eine Handlung stattfindet, nicht das Objekt von 읽어요."
+   "에서": "에서 markiert, wo eine Handlung stattfindet, nicht das Objekt von 읽어요.",
+   "에게": "에게 bedeutet „an“ eine Person (indirektes Objekt); das Angesehene, 영화, ist das direkte Objekt und braucht 를."
   }
  },
  "place-e": {
@@ -75,7 +77,8 @@
    "를": "를 markiert ein Objekt; ein Ort, an dem man wohnt oder zu dem man geht, nimmt 에.",
    "에서": "에서 markiert den Ort einer Handlung oder einen Ausgangspunkt, kein Ziel und keinen Zeitpunkt.",
    "도": "도 bedeutet „auch“; allein markiert es weder Ort noch Zeit.",
-   "이": "이 markiert das Subjekt; ein Ziel wie 학교 nimmt 에."
+   "이": "이 markiert das Subjekt; ein Ziel wie 학교 nimmt 에.",
+   "에게": "에게 steht bei Personen oder Tieren („an jemanden“); 학교 ist ein Ort, daher braucht es die Zielpartikel 에."
   }
  },
  "place-eseo": {
@@ -122,7 +125,8 @@
    "없어요": "없어요 bedeutet „es gibt nicht“; hier zeigt der Kontext, dass die Sache existiert, also passt 있어요.",
    "와요": "와요 bedeutet „kommen“; es sagt nicht, ob etwas vorhanden ist.",
    "이에요": "이에요 bedeutet „ist“ und verbindet zwei Nomen; für Haben oder Nichthaben braucht man 있어요 oder 없어요.",
-   "있어요": "있어요 bedeutet „es gibt“; hier deutet der Kontext auf das Gegenteil, also braucht man 없어요."
+   "있어요": "있어요 bedeutet „es gibt“; hier deutet der Kontext auf das Gegenteil, also braucht man 없어요.",
+   "읽어요": "읽어요 bedeutet „lesen“; es sagt nicht, dass keine Hausaufgaben existieren, was der Satz braucht (없어요)."
   }
  },
  "polite-ayo-eoyo": {
@@ -141,7 +145,6 @@
    "들으러": "들으러 bedeutet „um zu hören“; danach braucht es ein Verb wie 가요.",
    "마시고": "마시고 bedeutet „trinken und ...“; es verbindet Sätze und ist keine Satzendung.",
    "마시러": "마시러 bedeutet „um zu trinken“; danach braucht es ein Bewegungsverb.",
-   "마시자": "마시자 ist ein lockerer Vorschlag „lass uns trinken“, nicht das höfliche Präsens.",
    "먹아요": "먹아요 ist falsch: Der Stamm 먹 hat ㅓ, also nimmt er 어요, nicht 아요.",
    "먹요": "먹요 lässt den Bindevokal weg; nach dem Stamm braucht es 어 vor 요: 먹어요.",
    "먹이요": "먹이요 ist hier keine passende Verbform; 먹이다 bedeutet „füttern“ und ändert die Bedeutung.",
@@ -150,7 +153,8 @@
    "일해서": "일해서 bedeutet „weil ich arbeite“; es nennt einen Grund und beendet den Satz nicht.",
    "좋고": "좋고 bedeutet „gut und ...“; es verbindet Sätze und ist keine Satzendung.",
    "좋아서": "좋아서 bedeutet „weil es gut ist“; es nennt einen Grund und beendet den Satz nicht.",
-   "좋은": "좋은 ist die Form vor einem Nomen, wie in 좋은 날; es beendet keinen Satz."
+   "좋은": "좋은 ist die Form vor einem Nomen, wie in 좋은 날; es beendet keinen Satz.",
+   "마시는": "마시는 ist eine Attributivform („trinkend“); sie kann keinen Satz beenden, der Satz braucht das höfliche 마셔요."
   }
  },
  "hada-haeyo": {
@@ -255,7 +259,8 @@
    "몇": "몇 fragt „wie viele“ und braucht danach ein Zählwort; es ist hier kein einfaches Fragewort.",
    "무엇": "무엇 fragt „was“ bei einer Sache; es fragt nicht nach Grund, Methode oder Preis.",
    "누가": "누가 fragt, wer etwas tut; es fragt nicht nach Grund, Methode oder Preis.",
-   "언제": "언제 fragt nach einer Zeit, passt also nicht zu einer Frage nach Preis oder Grund."
+   "언제": "언제 fragt nach einer Zeit, passt also nicht zu einer Frage nach Preis oder Grund.",
+   "무슨": "무슨 bedeutet „was für ein“ und steht vor einem Nomen; es kann nicht nach der Art des Gehens fragen – das ist 어떻게."
   }
  },
  "sino-numbers": {
@@ -296,11 +301,14 @@
    "삼": "삼 ist das sinokoreanische „drei“; zum Zählen von Dingen mit 개 nimmt man rein koreanische Zahlen.",
    "셋": "셋 ist die volle Form, die allein steht; vor einem Zählwort verkürzt sie sich zu 세.",
    "스물": "스물 ist die volle Form, die allein steht; vor einem Zählwort wie 살 verkürzt sie sich zu 스무.",
-   "이": "이 ist das sinokoreanische „zwei“; zum Zählen von Personen oder Dingen nimmt man rein koreanische Zahlen.",
-   "이십": "이십 ist das sinokoreanische „zwanzig“; das Alter mit 살 nimmt die rein koreanische Zahl 스물, die zu 스무 wird.",
    "일": "일 ist das sinokoreanische „eins“; zum Zählen von Tassen oder Dingen nimmt man rein koreanische Zahlen: 한.",
-   "첫": "첫 bedeutet „erste“ wie in 첫 번째; es ist nicht die einfache Zahl „eins“.",
-   "하나": "하나 ist die volle Form, die allein steht; vor einem Zählwort verkürzt sie sich zu 한."
+   "하나": "하나 ist die volle Form, die allein steht; vor einem Zählwort verkürzt sie sich zu 한.",
+   "첫째": "첫째 bedeutet „erster“ (Ordinalzahl); um „eine Tasse“ zu bestellen, braucht es die Zählform 한 vor 잔.",
+   "셋째": "셋째 bedeutet „dritter“ (Ordinalzahl); für das Zählen von Äpfeln braucht es die Grundzahl 세 vor dem Zähler 개.",
+   "스무째": "스무째 ist keine Standardform; für „zwanzig Jahre alt“ nimmt man 스무 vor 살, nicht ein Ordinalsuffix.",
+   "둘째": "둘째 bedeutet „zweiter“ (Ordinalzahl); für „zwei Personen“ braucht es die Zählform 두 vor 명.",
+   "넷째": "넷째 ist die Ordinalzahl „vierter“; für das Zählen von Stiften braucht es die Grundzahl 네 vor dem Zähler 자루.",
+   "스물째": "스물째 ist eine ordinalähnliche Form („zwanzigster“); vor dem Zähler 살 wird die native Zahl zu 스무 verkürzt."
   }
  },
  "counters-gae-myeong": {
@@ -483,7 +491,6 @@
    "게": "게 macht aus einem Adjektiv ein Adverb oder bedeutet „damit“; „und“ bedeutet es nicht.",
    "다": "다 ist die Wörterbuch- oder schlichte Endung; ein verbindendes „und“ braucht 고 am Stamm.",
    "러": "러 bedeutet „um zu“ und muss von 가다 oder 오다 gefolgt werden.",
-   "면": "면 bedeutet „wenn“; es bildet eine Bedingung, keine Aufzählung und keine Abfolge.",
    "서": "서 gibt über 아서 / 어서 einen Grund oder eine Abfolge an; es hängt nicht an einem bloßen Stamm wie 먹.",
    "지": "지 steht in 지 않아요 oder 지만; „und“ bedeutet es nicht."
   }
@@ -716,7 +723,8 @@
    "를": "를 markiert ein Objekt; einen Anfangs- oder Endzeitpunkt markiert man mit 부터 oder 까지.",
    "부터": "부터 markiert den Anfang; für das Ende, „bis wann“, braucht man hier 까지.",
    "에게": "에게 markiert eine Person, die etwas empfängt; Zeit- und Ortsgrenzen nehmen 부터 oder 까지.",
-   "이": "이 markiert ein Subjekt, keinen Anfangs- oder Endpunkt."
+   "이": "이 markiert ein Subjekt, keinen Anfangs- oder Endpunkt.",
+   "에서": "에서 markiert den Ort eines Geschehens oder „von“ einem Ort; für einen Zeitendpunkt („bis zwölf“) nimmt man 까지."
   }
  },
  "more-than-boda": {
@@ -760,7 +768,8 @@
    "줍니다": "줍니다 heißt „geben“ im förmlichen Stil; diese Lücke braucht ein anderes Verb.",
    "하다요": "하다요 mischt die Wörterbuchform 하다 mit 요; die förmliche Form ist 합니다.",
    "하며": "하며 heißt „tun und ...“; es verbindet Teilsätze und ist keine Satzendung.",
-   "합니까": "합니까 ist die förmliche Frage „tun Sie?“; dieser Satz ist eine Aussage, daher braucht er 합니다."
+   "합니까": "합니까 ist die förmliche Frage „tun Sie?“; dieser Satz ist eine Aussage, daher braucht er 합니다.",
+   "주셨습니다": "주셨습니다 ist Vergangenheit („gab“); die Bitte „bitte warten Sie einen Moment“ braucht den formellen Imperativ 주십시오."
   }
  },
  "batchim-reading": {
@@ -778,7 +787,6 @@
    "규": "규 hat keinen Endkonsonanten und einen anderen Vokal; 한국어 braucht 국.",
    "꾜": "꾜 beginnt mit einem gespannten Konsonanten und hat keinen Endkonsonanten; 학교 braucht 교.",
    "가": "가 ist eine andere Partikelform; nach 꽃 (Konsonant am Ende) ist die Subjektpartikel 이.",
-   "는": "는 ist die Themapartikel, nicht die Subjektpartikel; der Satz braucht 이 nach 꽃.",
    "을": "을 ist die Objektpartikel; der Satz braucht die Subjektpartikel 이 nach 꽃.",
    "밤": "밤 endet auf ㅁ und ergibt daher ein anderes Wort (Nacht); Bibimbap braucht 밥.",
    "바": "바 hat keinen Endkonsonanten und ist daher nicht das Wort für Reis; Bibimbap braucht 밥.",
@@ -788,7 +796,8 @@
    "삼": "삼 endet auf ㅁ und bedeutet daher drei; 책상 braucht eine Silbe mit ㅇ am Ende: 상.",
    "무": "무 hat keinen Endkonsonanten; 신문 braucht eine Silbe mit ㄴ am Ende: 문.",
    "물": "물 endet auf ㄹ und bedeutet daher Wasser; 신문 braucht eine Silbe mit ㄴ am Ende: 문.",
-   "묵": "묵 endet auf ㄱ und ergibt daher ein anderes Wort; 신문 braucht 문."
+   "묵": "묵 endet auf ㄱ und ergibt daher ein anderes Wort; 신문 braucht 문.",
+   "에": "에 markiert einen Ort oder eine Zeit; es passt nicht zum Subjekt 꽃, das nach dem Endkonsonanten ㅊ ein 이 braucht."
   }
  },
  "liaison-yeoneum": {
@@ -831,13 +840,13 @@
    "고": "고 heißt „und“ und verbindet Teilsätze; es bildet nicht die Verneinung 지 않았어요.",
    "다": "다 ist die Endung der Wörterbuchform; vor 않았어요 braucht man 지.",
    "서": "서 nennt einen Grund wie in 아서 / 어서; es bildet nicht die Verneinung 지 않았어요.",
-   "아니": "아니 ist ein Teil von 아니다 „nicht sein“; es verneint Nomen, keine Verben.",
    "아니었어요": "아니었어요 heißt „war nicht“ und verneint ein Nomen; das Verb hier braucht 안 oder 지 않았어요.",
    "아니요": "아니요 heißt „nein“ als Antwort; es ist keine Verneinungsform eines Verbs.",
    "안았어요": "안았어요 hieße „umarmte“ (von 안다); die Verneinung 안 ist ein eigenes Wort vor dem Verb.",
    "않": "않 ist nur ein Teil von 않았어요; davor braucht es 지: 먹지 않았어요.",
    "없": "없 ist der Stamm von 없다 „nicht vorhanden sein“; es verneint keine anderen Verben.",
-   "없었어요": "없었어요 heißt „es gab nicht“; es verneint keine anderen Verben."
+   "없었어요": "없었어요 heißt „es gab nicht“; es verneint keine anderen Verben.",
+   "아닌": "아닌 ist die Attributivform von 아니다 („nicht sein“); sie kann 갔어요 nicht verneinen – dafür braucht es 안."
   }
  },
  "past-copula": {
@@ -876,7 +885,7 @@
    "지만": "지만 heißt „aber“; es drückt einen Gegensatz aus, keinen Grund.",
    "피곤아서": "피곤아서 ist falsch: 피곤하다 ist ein 하다-Adjektiv und wird zu 피곤해서.",
    "피곤하서": "피곤하서 ist falsch: 하 + 아서 verschmilzt zu 해서, also 피곤해서.",
-   "피곤하지만": "피곤하지만 heißt „müde, aber“; es drückt einen Gegensatz aus, keinen Grund."
+   "피곤하러": "피곤하러 nutzt die Zweckendung -러, die nur an Bewegungsverben passt; „weil müde“ braucht 피곤해서."
   }
  },
  "reason-eunikka": {
@@ -891,7 +900,8 @@
    "다가": "다가 heißt „während man etwas tut, dann ...“; es nennt keinen Grund wie 으니까.",
    "아서": "아서 nennt einen Grund, darf aber nicht von einem Vorschlag oder Befehl gefolgt werden; hier passt 으니까.",
    "어서": "어서 nennt einen Grund, darf aber nicht von einem Vorschlag oder Befehl gefolgt werden; hier passt 으니까.",
-   "으니까": "으니까 steht nach Konsonantenstämmen; nach einem Vokalstamm braucht man 니까."
+   "으니까": "으니까 steht nach Konsonantenstämmen; nach einem Vokalstamm braucht man 니까.",
+   "으러": "으러 drückt einen Zweck bei Bewegungsverben aus („um zu tun“); es kann nach dem Stamm 좋 keinen Grund wie 으니까 nennen."
   }
  },
  "contrast-jiman": {
@@ -974,7 +984,9 @@
    "서": "서 nennt einen Grund oder eine Abfolge; für eine Pflicht braucht man 야.",
    "쉬아야": "쉬아야 ist falsch: Der Stamm 쉬 endet auf ㅣ und nimmt daher 어야, also 쉬어야.",
    "쉬어도": "쉬어도 bedeutet „auch wenn ich mich ausruhe“; es drückt Erlaubnis aus, keine Pflicht.",
-   "쉬어서": "쉬어서 bedeutet „ich ruhe mich aus, deshalb ...“; es nennt einen Grund, keine Pflicht."
+   "쉬어서": "쉬어서 bedeutet „ich ruhe mich aus, deshalb ...“; es nennt einen Grund, keine Pflicht.",
+   "는": "는 ist eine Themapartikel oder Attributivendung; sie kann nach 해 kein „müssen“ ausdrücken – dafür braucht es 야.",
+   "고요": "고요 bedeutet höflich „und“; Verpflichtung braucht 야 direkt nach 해, sodass 해야 돼요 entsteht."
   }
  },
  "permission-eodo-dwae": {
@@ -987,7 +999,8 @@
   "ow": {
    "고": "고 heißt „und“ und verbindet Teilsätze; eine Erlaubnis braucht die -아 / -어-Form plus 도.",
    "면": "면 heißt „wenn“; eine Erlaubnis braucht 도 nach der -아 / -어-Form, während 면 nur in der Ablehnung 면 안 돼요 vorkommt.",
-   "서": "서 nennt einen Grund oder eine Abfolge; eine Erlaubnis braucht 도 nach der -아 / -어-Form."
+   "서": "서 nennt einen Grund oder eine Abfolge; eine Erlaubnis braucht 도 nach der -아 / -어-Form.",
+   "지": "지 bildet kein „darf ich?“; 봐지 돼요 ist ungrammatisch, denn Erlaubnis braucht die Endung 도 nach 봐."
   }
  },
  "prohibition-myeon-an-dwae": {
@@ -1055,7 +1068,6 @@
   ],
   "ow": {
    "보서요": "보서요 ist ein Schreibfehler; die Höflichkeitsendung ist 세요, also 보세요.",
-   "보셔요요": "보셔요요 verdoppelt das höfliche 요; 보셔요 oder 보세요 genügt.",
    "보요": "보요 lässt das Höflichkeits-세 aus; die Aufforderungsform ist 보세요.",
    "봐세요": "봐세요 hängt 세요 an die Form 봐; die Höflichkeitsendung hängt am Stamm 보, also 보세요."
   }
@@ -1069,7 +1081,6 @@
   ],
   "ow": {
    "러고": "러고 ist keine echte Endung; der Zweck des Gehens wird mit 러 (nach Vokal) oder 으러 ausgedrückt.",
-   "려": "려 ist eine unvollständige Form von 려고 „mit der Absicht zu“; der Zweck des Gehens wird mit 러 ausgedrückt.",
    "려는": "려는 ist die Modifikatorform von 려고 „mit der Absicht zu“; der Zweck des Gehens wird mit 러 ausgedrückt.",
    "먹려고": "먹려고 ist doppelt falsch: Ein Konsonantenstamm braucht 으, und 려고 bedeutet „mit der Absicht zu“, nicht „um hinzugehen“.",
    "먹어러": "먹어러 hängt 러 an die -어-Form; 러 kommt direkt an den Stamm, also 먹으러.",
@@ -1078,7 +1089,8 @@
    "지": "지 bildet 지 않다 oder 지 마세요; es nennt nicht den Zweck des Gehens.",
    "찾는": "찾는 ist die Modifikatorform der Gegenwart; für den Zweck des Gehens braucht man 으러.",
    "찾아서": "찾아서 bedeutet „suchen und dann ...“; es nennt eine Abfolge oder einen Grund, nicht den Zweck des Gehens.",
-   "찾지": "찾지 bildet 찾지 않다 „nicht suchen“; es nennt nicht den Zweck des Gehens."
+   "찾지": "찾지 bildet 찾지 않다 „nicht suchen“; es nennt nicht den Zweck des Gehens.",
+   "는": "는 macht aus 놀 einen Modifikator („spielend“), aber 놀는 ist keine gültige Form; der Zweck vor 가요 braucht 러."
   }
  },
  "while-eumyeonseo": {
@@ -1100,7 +1112,9 @@
    "서": "서 nennt einen Grund oder eine Abfolge; es bedeutet nicht „während“.",
    "읽어서": "읽어서 bedeutet „lesen, deshalb ...“ oder „lesen und dann ...“; es bedeutet nicht „während“.",
    "읽지만": "읽지만 bedeutet „liest, aber“; es drückt einen Gegensatz aus und nicht „während“.",
-   "지만": "지만 bedeutet „aber“; es drückt einen Gegensatz aus und nicht „während“."
+   "지만": "지만 bedeutet „aber“; es drückt einen Gegensatz aus und nicht „während“.",
+   "읽으러": "읽으러 bedeutet „um zu lesen“ und passt zu Bewegungsverben; gleichzeitiges Lesen und Trinken braucht 읽으면서.",
+   "먹으러": "먹으러 bedeutet „um zu essen“ mit gehen/kommen; zwei gleichzeitige Handlungen brauchen 먹으면서."
   }
  },
  "before-gi-jeone": {
@@ -1235,7 +1249,8 @@
    "살을": "살을 hängt 을 an einen ㄹ-Stamm; ㄹ-Stämme nehmen nur ㄹ, also bleibt 살 unverändert.",
    "가을": "가을 bedeutet Herbst und sieht auch aus wie 가 + 을; ein Vokalstamm nimmt nur ㄹ: 갈.",
    "가던": "가던 ist der Retrospektivmodifikator (wohin ich früher ging); ein noch unbestimmter Ort braucht 갈.",
-   "간": "간 ist der Vergangenheitsmodifikator; ein noch nicht festgelegter Ort braucht den Zukunftsmodifikator 갈."
+   "간": "간 ist der Vergangenheitsmodifikator; ein noch nicht festgelegter Ort braucht den Zukunftsmodifikator 갈.",
+   "입었": "입었 ist ein Vergangenheitsstamm und kann 옷 nicht allein modifizieren; ein Zukunfts-/Absichtsmodifikator braucht 입을."
   }
  },
  "nominalizer-gi": {
@@ -1318,16 +1333,13 @@
    "내일": "내일 bedeutet 'morgen'; es ist ein Zeitwort und sagt nicht, wie oft etwas geschieht.",
    "어제": "어제 bedeutet 'gestern'; es ist ein einzelner Tag und kein Häufigkeitswort.",
    "오늘밤": "오늘밤 bedeutet 'heute Abend'; es ist ein einzelner Zeitpunkt und kein Häufigkeitswort.",
-   "왜": "왜 bedeutet 'warum'; es ist ein Fragewort und kein Häufigkeitsadverb.",
-   "어디": "어디 bedeutet 'wo'; es ist ein Fragewort und kein Häufigkeitsadverb.",
-   "언제": "언제 bedeutet 'wann'; es ist ein Fragewort und bedeutet nicht 'wie oft'.",
-   "뭐": "뭐 bedeutet 'was'; es ist ein Fragewort und kein Häufigkeitsadverb.",
    "매일": "매일 bedeutet 'jeden Tag'; der Satz beschreibt etwas sehr Seltenes, also passt es nicht.",
    "자주": "자주 bedeutet 'oft'; der Satz beschreibt seltene oder immer geltende Dinge, also passt es nicht.",
    "항상": "항상 bedeutet 'immer'; der Satz sagt, dass etwas nur selten geschieht, also passt es nicht.",
    "가끔": "가끔 bedeutet 'manchmal'; der Satz sagt, dass der Freund jedes Mal pünktlich ist, also passt es nicht.",
    "전혀": "전혀 bedeutet 'nie' und braucht eine Verneinung; der Satz ist positiv und verlangt ein anderes Adverb.",
-   "별로": "별로 bedeutet 'nicht viel' und braucht eine Verneinung; der Satz ist positiv und verlangt ein anderes Adverb."
+   "별로": "별로 bedeutet 'nicht viel' und braucht eine Verneinung; der Satz ist positiv und verlangt ein anderes Adverb.",
+   "거의": "거의 bedeutet „fast“ und steht mit Verneinung („fast nie“); „jeden Tag ohne Ausnahme“ braucht 항상."
   }
  },
  "degree-adverbs": {
@@ -1338,16 +1350,15 @@
    "많이 steht bei Verben, nicht bei Adjektiven; vor 맛있다 nimm 아주: 아주 맛있어요."
   ],
   "ow": {
-   "내일": "내일 bedeutet 'morgen'; es ist ein Zeitwort und kann nicht die Stärke eines Adjektivs angeben.",
-   "누구": "누구 bedeutet 'wer'; es ist ein Fragewort und kann keinen Grad ausdrücken.",
-   "어제": "어제 bedeutet 'gestern'; es ist ein Zeitwort und kann keinen Grad ausdrücken.",
-   "어디": "어디 bedeutet 'wo'; es ist ein Fragewort und kann keinen Grad ausdrücken.",
    "별로": "별로 bedeutet 'nicht sehr' und braucht eine Verneinung; eine positive Beschreibung braucht 아주.",
    "전혀": "전혀 bedeutet 'überhaupt nicht' und braucht eine Verneinung; eine positive Beschreibung braucht 아주.",
    "안": "안 ist das einfache Verneinungsadverb; es würde den Satz verneinen, gemeint ist aber etwas Positives.",
    "아주": "아주 bedeutet 'sehr'; es wäre zu stark, wenn die Sprecherin nur eine kleine Menge meint: 조금.",
-   "너무": "너무 bedeutet 'zu'; für eine kleine Portion braucht man 조금.",
-   "못": "못 bedeutet 'nicht können' und steht bei Verben; es verstärkt kein Adjektiv wie 좋았어요."
+   "못": "못 bedeutet 'nicht können' und steht bei Verben; es verstärkt kein Adjektiv wie 좋았어요.",
+   "많이": "많이 bedeutet „viel“; es widerspricht „nur ein oder zwei Löffel“, wofür 조금 nötig ist.",
+   "실컷": "실컷 bedeutet „nach Herzenslust“; es passt nicht zu „nicht hungrig, ein bis zwei Löffel“, wofür 조금 nötig ist.",
+   "매우": "매우 bedeutet „sehr“ und würde sagen, dass du sehr gut Koreanisch sprichst, im Widerspruch zu „nur Grüße“; nimm 조금.",
+   "그다지": "그다지 bedeutet „nicht sehr“ und braucht eine Verneinung; es widerspricht „noch eine Schüssel möchte“, wofür 아주 nötig ist."
   }
  },
  "connectors-adverbs": {
@@ -1455,7 +1466,6 @@
   ],
   "ow": {
    "있어요": "있어요 ist die schlichte Form; für einen respektierten Großvater, der irgendwo ist, nimm 계세요.",
-   "있으세요": "있으세요 bedeutet, dass eine respektierte Person etwas 'hat'; für das Sein an einem Ort nimmt man 계세요.",
    "있다": "있다 ist die Wörterbuchform im schlichten Register; eine respektierte Person, die irgendwo ist, braucht 계세요.",
    "잤어요": "잤어요 ist die schlichte Vergangenheit; für eine respektierte Mutter, die gerade schläft, nimm 주무세요.",
    "잔다": "잔다 ist die schlichte Umgangsform; sie zeigt deiner Mutter keinen Respekt, daher nimmt man 주무세요.",
@@ -1470,7 +1480,7 @@
    "주무세요": "주무세요 ist das ehrende Präsens; gestern Nacht liegt in der Vergangenheit, daher braucht es 주무셨어요.",
    "계셨습니다": "계셨습니다 ist die ehrende Vergangenheit von 있다; der Satz sagt 'ist jetzt im Büro', das braucht 계십니다.",
    "있습니다": "있습니다 ist die schlichte förmliche Form; für einen Firmenpräsidenten nimm das Ehrenwort 계십니다.",
-   "있으십니다": "있으십니다 bedeutet, dass die respektierte Person etwas hat; für das Sein im Büro nimmt man 계십니다."
+   "있으려고": "있으려고 bedeutet „mit der Absicht zu sein“; es ist keine honorative Satzendform – dafür braucht es 계세요."
   }
  },
  "humble-deurida": {
@@ -1551,11 +1561,11 @@
   "ow": {
    "서": "서 nennt bei manchen Stämmen einen Grund (-아서); die abschwächende Endung ist hier 데요.",
    "다": "다 ist die schlichte Aussageendung; der Satz bleibt mit der abschwächenden Endung 데요 offen.",
-   "요": "요 allein macht den Satz höflich, fügt aber keine abschwächende Nuance hinzu; 데요 tut das.",
    "게": "게 macht aus einem Adjektiv ein Adverb; die offene, abschwächende Endung ist hier 데요.",
    "데다": "데다 ist nach einem Adjektivstamm keine echte Endung; die abschwächende Endung ist 데요.",
    "데도": "데도 bedeutet 'obwohl' und verbindet zwei Sätze; die abschwächende Endung ist 데요.",
-   "데서": "데서 bedeutet 'an einem Ort' (z. B. 가는 데서); die abschwächende Endung ist 데요."
+   "데서": "데서 bedeutet 'an einem Ort' (z. B. 가는 데서); die abschwächende Endung ist 데요.",
+   "을": "을 ist eine Objektpartikel (oder Zukunftsmodifikator) und kann nicht auf 바쁜 folgen; die abschwächende Endung braucht 데요."
   }
  },
  "surprise-neyo": {
@@ -1566,11 +1576,9 @@
    "Die Vergangenheit ist das kontrahierte 컸네요, nicht 크었네요."
   ],
   "ow": {
-   "습니다": "습니다 ist eine förmliche Tatsachenaussage; es trägt nicht den Sinn, etwas gerade zu bemerken.",
    "다요": "다요 ist keine echte Endung; die Endung des Bemerkens 네요 wird direkt an den Stamm gehängt.",
    "어서": "어서 nennt einen Grund ('weil'); es drückt nicht aus, dass man etwas bemerkt.",
    "아서": "아서 nennt einen Grund ('weil'); es drückt nicht aus, dass man etwas bemerkt.",
-   "어요": "어요 ist eine schlichte höfliche Aussage; es trägt nicht den Sinn, etwas zu bemerken.",
    "덥다요": "덥다요 ist keine echte Endung; die Endung des Bemerkens wird direkt an den Stamm gehängt: 덥네요.",
    "덥아요": "덥아요 ignoriert das unregelmäßige ㅂ; 덥다 wird zu 더워요, und das Bemerken braucht 덥네요.",
    "덥어요": "덥어요 ignoriert das unregelmäßige ㅂ; 덥다 wird zu 더워요, und das Bemerken braucht 덥네요.",
@@ -1581,7 +1589,9 @@
    "크었네요": "크었네요 lässt die Kontraktion von 크 + 었 aus; die richtige Form ist 컸네요.",
    "맛있으네요": "맛있으네요 fügt ein unnötiges 으 hinzu; 네요 wird direkt angehängt: 맛있네요.",
    "맛있다요": "맛있다요 ist keine echte Endung; die Endung des Bemerkens ist 맛있네요.",
-   "맛있아요": "맛있아요 ist keine echte Form; 맛있다 nimmt 어요, und das Bemerken braucht 맛있네요."
+   "맛있아요": "맛있아요 ist keine echte Form; 맛있다 nimmt 어요, und das Bemerken braucht 맛있네요.",
+   "오면서": "오면서 bedeutet „während des Kommens“ und verbindet zwei Handlungen; der Satz braucht die Wahrnehmungsendung 오네요.",
+   "으려고": "으려고 bedeutet „mit der Absicht zu“; es kann kein Bemerken ausdrücken, wofür nach 잘하시 die Endung 네요 nötig ist."
   }
  },
  "guess-l-geot-gata": {
@@ -1610,7 +1620,11 @@
    "싶어요": "싶어요 drückt einen Wunsch aus (-고 싶다) und beschreibt keinen bestehenden Zustand.",
    "버려요": "버려요 bedeutet 'wegwerfen' und ist ein transitives Verb; es bildet hier keinen Zustand.",
    "주세요": "주세요 bittet jemanden zu geben; es vervollständigt das Zustandsmuster -아 / -어 있어요 nicht.",
-   "드려요": "드려요 bedeutet 'geben' (demütig); es beschreibt keinen bleibenden Zustand, daher braucht man 있어요."
+   "드려요": "드려요 bedeutet 'geben' (demütig); es beschreibt keinen bleibenden Zustand, daher braucht man 있어요.",
+   "달려고": "달려고 bedeutet „mit der Absicht zu rennen“; es kann 누워 nicht zu einem andauernden Zustand ergänzen, wofür 있어요 nötig ist.",
+   "주고서": "주고서 bedeutet „nach dem Geben“; es ergänzt 앉아 nicht zu einem andauernden Zustand, wofür 있어요 nötig ist.",
+   "하면서": "하면서 bedeutet „während des Tuns“; es kann nach 앉아 keinen Ergebniszustand zeigen, wofür 있어요 nötig ist.",
+   "주면서": "주면서 bedeutet „während des Gebens“; das Zustandsmuster 누워 있어요 braucht 있어요."
   }
  },
  "irregular-b": {
@@ -1861,8 +1875,8 @@
    "지": "지 kommt in -지 않다 und -지만 vor; es schafft nicht den Hintergrund wie 데.",
    "니": "니 kann 'als ich ... tat, stellte ich fest' bedeuten (-니); es schafft nicht den Hintergrund wie 데.",
    "은데": "은데 hängt an Adjektiven oder Nomen und steht nicht nach dem Vergangenheitsstamm 갔; die Vergangenheit nimmt 는데.",
-   "는지": "는지 bedeutet 'ob' und bildet eine indirekte Frage; es schafft nicht den Hintergrund wie 데.",
-   "는": "는 ist eine Themapartikel oder ein Modifikator; die verbindende Endung lautet 는데."
+   "는": "는 ist eine Themapartikel oder ein Modifikator; die verbindende Endung lautet 는데.",
+   "으면서": "으면서 bedeutet „während des Tuns“ und verlangt dasselbe Subjekt; die Szenerie vor „viele Menschen“ braucht 는데."
   }
  },
  "because-gi-ttaemune": {
@@ -1874,11 +1888,11 @@
   ],
   "ow": {
    "때문": "때문 ist nur richtig, wenn 입니다 folgt (때문입니다); vor einem Verb wie 못 갔어요 braucht es die Partikel 에: 때문에.",
-   "때에": "때에 bedeutet 'zur Zeit von' und zeigt Zeit, nicht Grund; das Muster für den Grund ist 때문에.",
    "위해": "위해 bedeutet 'um ... willen' und zeigt Zweck, nicht Ursache.",
    "동안": "동안 bedeutet 'während' und zeigt einen Zeitraum, keinen Grund.",
    "만큼": "만큼 bedeutet 'so viel wie' und vergleicht Mengen, nicht Ursachen.",
-   "위한": "위한 ist ein Modifikator mit der Bedeutung 'zum Zweck von'; er drückt keinen Grund aus wie 때문에."
+   "위한": "위한 ist ein Modifikator mit der Bedeutung 'zum Zweck von'; er drückt keinen Grund aus wie 때문에.",
+   "보다": "보다 bedeutet „als“ oder „eher als“; es kann nach 기 keinen Grund ausdrücken, wofür 때문에 nötig ist."
   }
  },
  "become-ge-doeda": {
@@ -1890,12 +1904,12 @@
   ],
   "ow": {
    "고": "고 bedeutet 'und' und verbindet Handlungen nacheinander; es zeigt keine durch Umstände entstandene Veränderung.",
-   "면": "면 bedeutet 'wenn' und drückt eine Bedingung aus; das Veränderungsmuster ist 게 되다.",
    "서": "서 nennt an einen Stamm gehängt einen Grund (-아서); es bildet nicht das Muster 게 되다.",
    "기": "기 ist die Nomenendung (-기); das Veränderungsmuster ist 게 되다.",
    "지": "지 kommt in -지 않다 und -지만 vor; es bildet nicht das Muster 게 되다.",
    "러": "러 bedeutet 'um zu' bei Bewegungsverben (가러 / 먹으러); es bildet nicht 게 되다.",
-   "어": "어 ist Teil der -아 / -어-Form und kann 게 vor 되다 nicht ersetzen."
+   "어": "어 ist Teil der -아 / -어-Form und kann 게 vor 되다 nicht ersetzen.",
+   "는": "는 ist eine Modifikatorendung; 좋아하는 되다 ist ungrammatisch, denn „anfangen zu mögen“ braucht 게 되다."
   }
  },
  "become-eojida": {
@@ -1938,7 +1952,7 @@
    "는다고": "는다고 gibt eine Aussage wieder; ein Entschluss, etwas zu tun, braucht 기로.",
    "려고로": "려고로 ist keine echte Form; Absicht ist 려고, Entschluss ist 기로.",
    "기에": "기에 bedeutet 'da, infolge von' und nennt einen Grund; ein Entschluss braucht 기로.",
-   "던가": "던가 ist eine zögernde Frageform; ein Entschluss braucht 기로."
+   "으려는": "으려는 bedeutet „mit der Absicht zu“; 끊으려는 하다 ist kein Muster, und ein Entschluss braucht 기로 하다."
   }
  },
  "consider-eulkka-hada": {
@@ -1952,9 +1966,9 @@
    "는데": "는데 schafft den Hintergrund für einen folgenden Satz; der vorläufige Plan braucht die fragähnliche Endung 까.",
    "지도": "지도 ist Teil von -지도 않다 / -지도 모르다; es drückt keinen vorläufigen Plan aus.",
    "면서": "면서 bedeutet 'während' und verbindet zwei Handlungen; es drückt keinen vorläufigen Plan aus.",
-   "지": "지 kommt in -지 않다 und -지만 vor; es drückt keinen vorläufigen Plan aus.",
    "게": "게 macht aus einem Adjektiv ein Adverb; ein vorläufiger Plan braucht die Endung 까.",
-   "래": "래 ist eine umgangssprachliche Berichtsendung ('er sagt, dass ...'); ein vorläufiger Plan braucht 까."
+   "래": "래 ist eine umgangssprachliche Berichtsendung ('er sagt, dass ...'); ein vorläufiger Plan braucht 까.",
+   "으로": "으로 ist eine Richtungs-/Mittelpartikel und kann nicht an einen Verbstamm treten; ein vorläufiger Plan braucht die Endung -(으)ㄹ까 하다, also 시작할까 해요."
   }
  },
  "hope-eosseumyeon-jokesseoyo": {
@@ -1993,9 +2007,10 @@
    "다가 wird an den Stamm gehängt; 게 würde daraus ein Adverb machen: 공부하다가 잠이 들었어요."
   ],
   "ow": {
-   "서": "서 nennt einen Grund oder eine Abfolge (-아서); es zeigt nicht, dass eine Handlung von einer anderen unterbrochen wird, dafür braucht man 다가.",
    "게": "게 macht aus einem Adjektiv ein Adverb und kann keine unterbrochene Handlung markieren; hier ist 다가 nötig.",
-   "지": "지 kommt in -지 않다 und -지만 vor; es zeigt keine unterbrochene Handlung, dafür braucht man 다가."
+   "지": "지 kommt in -지 않다 und -지만 vor; es zeigt keine unterbrochene Handlung, dafür braucht man 다가.",
+   "으려고": "으려고 drückt Absicht aus („um zu“), also hieße 공부하려고 잠이 들었어요, absichtlich einzuschlafen; eine unterbrochene Handlung braucht 다가.",
+   "을": "을 ist eine Objektpartikel oder Modifikatorendung und kann nicht auf einen Verbstamm folgen, um Sätze zu verbinden; ein Wechsel mitten in der Handlung braucht 걷다가."
   }
  },
  "finish-eo-beorida": {
@@ -2061,11 +2076,11 @@
    "때문에서": "때문에서 ist keine echte Form; 때문에 bedeutet 'weil' und nennt einen Grund, das Zielmuster ist 기 위해서.",
    "위한서": "위한서 ist keine echte Form; 위한 bestimmt ein Nomen, und 위해서 verbindet ein Ziel mit einem Verb.",
    "위해요": "위해요 verbindet keine zwei Teilsätze; die Verbindung lautet 위해 oder 위해서.",
-   "때문에": "때문에 bedeutet 'wegen' und nennt einen Grund, kein Ziel; das Zielmuster ist 기 위해서.",
    "위한": "위한 bestimmt ein Nomen (위한 캠페인); vor einem Verb wie 운동해요 braucht man den Konnektor 위해서.",
    "위해서": "위해서 verbindet ein Ziel mit einem Verb; vor einem Nomen (캠페인) braucht man die Modifikatorform 위한.",
    "위해": "위해 verbindet ein Ziel schlicht mit einem Verb; vor einem Nomen wie 캠페인 braucht man die Modifikatorform 위한.",
-   "위하여": "위하여 ist eine förmliche Variante von 위해, die in Schrift und Reden vorkommt; hier ist das alltägliche 위해서 gemeint."
+   "위하여": "위하여 ist eine förmliche Variante von 위해, die in Schrift und Reden vorkommt; hier ist das alltägliche 위해서 gemeint.",
+   "때문인": "때문인 bedeutet „aufgrund von sein“ und kann hier nicht auf 기 folgen; das Zielmuster ist 기 위해서, also 잡기 위해서."
   }
  },
  "so-that-dorok": {
@@ -2079,11 +2094,12 @@
    "게로": "게로 ist keine echte Endung; das Ziel wird mit 도록 (oder dem einfacheren 게) ausgedrückt.",
    "도로": "도로 ist ein Nomen mit der Bedeutung 'Straße'; die Zielendung schreibt man 도록.",
    "록도": "록도 ist eine vertauschte Schreibung; die Endung lautet 도록.",
-   "지만": "지만 bedeutet 'aber' und setzt Teilsätze in Gegensatz; es zeigt kein Ziel und keine Grenze, dafür braucht man 도록.",
    "던데": "던데 erinnert an ein vergangenes Erlebnis mit nachklingendem Gefühl; es zeigt kein Ziel, dafür braucht man 도록.",
    "거나": "거나 bedeutet 'oder'; es zeigt kein Ziel und keine Grenze, dafür braucht man 도록.",
    "던": "던 ist die retrospektive Modifikatorform (pflegte zu ...); es zeigt kein Ziel, dafür braucht man 도록.",
-   "든지": "든지 bedeutet 'ob ... oder'; es zeigt kein Ziel und keine Grenze, dafür braucht man 도록."
+   "든지": "든지 bedeutet 'ob ... oder'; es zeigt kein Ziel und keine Grenze, dafür braucht man 도록.",
+   "은데요": "은데요 gibt Hintergrund und beendet den Satz; es kann nicht den Grad oder die „bis“-Grenze ausdrücken, die 넘도록 zeigt.",
+   "으려고": "으려고 nennt die eigene Absicht des Sprechers („um zu“); damit jemand anderes eine Erkältung vermeidet oder bis zu einem Zeitpunkt geht, braucht es die Endung 도록."
   }
  },
  "when-eul-ttae": {
@@ -2099,7 +2115,8 @@
    "후": "후 bedeutet 'nach' (먹은 후에); es markiert eine spätere Zeit, nicht den Moment, in dem etwas geschieht.",
    "수": "수 gehört zu -(으)ㄹ 수 있다 (können); das Zeitmuster braucht das Nomen 때.",
    "뿐": "뿐 bedeutet 'nur' (-(으)ㄹ 뿐이다); das Zeitmuster braucht das Nomen 때.",
-   "줄": "줄 gehört zu -(으)ㄹ 줄 알다 (wissen, wie man etwas tut); das Zeitmuster braucht das Nomen 때."
+   "줄": "줄 gehört zu -(으)ㄹ 줄 알다 (wissen, wie man etwas tut); das Zeitmuster braucht das Nomen 때.",
+   "에게": "에게 ist eine Partikel für eine Person, die etwas erhält, und kann das Nomen 때 („Zeit“) nicht ersetzen; „wenn“ braucht 먹을 때."
   }
  },
  "during-neun-dongan": {
@@ -2148,7 +2165,9 @@
    "피곤한 텐데": "피곤한 텐데 verwendet den Präsensmodifikator ㄴ; vor 텐데 ist der Modifikator immer ㄹ: 피곤할 텐데.",
    "피곤하는 텐데": "피곤하는 텐데 behandelt das Adjektiv wie ein Verb; vor 텐데 ist der Modifikator ㄹ: 피곤할 텐데.",
    "많는 텐데": "많는 텐데 behandelt das Adjektiv wie ein Verb; vor 텐데 ist der Modifikator 을: 많을 텐데.",
-   "많은 텐데": "많은 텐데 verwendet den Präsensmodifikator 은; vor 텐데 ist der Modifikator 을: 많을 텐데."
+   "많은 텐데": "많은 텐데 verwendet den Präsensmodifikator 은; vor 텐데 ist der Modifikator 을: 많을 텐데.",
+   "피곤하던 텐데": "피곤하던 erinnert an einen vergangenen Zustand, während 텐데 den Zukunfts-/Vermutungsmodifikator 을 braucht (und 하다-Adjektive nehmen ㄹ): 피곤할 텐데.",
+   "많던 텐데": "많던 mischt das retrospektive 던 mit 텐데; die Vermutung über Gegenwart oder Zukunft braucht den Modifikator 을: 많을 텐데."
   }
  },
  "you-know-janayo": {
@@ -2172,9 +2191,9 @@
    "거든요 beendet den Satz und nimmt keine weitere Endung an: 있거든요, nicht 있거든데요."
   ],
   "ow": {
-   "거든": "거든 ist die lockere Form ohne 요; höfliches Sprechen braucht 거든요.",
    "거든다요": "거든다요 ist keine echte Endung; die höfliche Form ist 거든요.",
-   "거든데요": "거든데요 vermischt 거든 und -는데요; die erklärende Endung ist einfach 거든요."
+   "거든데요": "거든데요 vermischt 거든 und -는데요; die erklärende Endung ist einfach 거든요.",
+   "거든서": "거든서 ist keine echte Form; die erklärende Endung ist 거든요, und 서 kann daran nicht angehängt werden."
   }
  },
  "promise-eulgeyo": {
@@ -2224,9 +2243,9 @@
    "마실는데요": "마실는데요 ist keine echte Form; die Wunschendung lautet 마실래요.",
    "쉬을래요": "쉬을래요 fügt einem Vokalstamm 을 an; ein Vokalstamm nimmt nur ㄹ: 쉴래요.",
    "가을래요": "가을래요 fügt einem Vokalstamm 을 an; ein Vokalstamm nimmt nur ㄹ: 갈래요.",
-   "쉴까요": "쉴까요 fragt 'Sollen wir uns ausruhen?'; der Sprecher äußert einen Wunsch, dafür braucht man 쉴래요.",
-   "갈게요": "갈게요 ist ein Versprechen ('Ich gehe'); für Wunsch oder Einladung braucht man 갈래요.",
-   "앉을까요": "앉을까요 fragt 'Sollen wir uns setzen?'; der Sprecher äußert einen Wunsch, dafür braucht man 앉을래요."
+   "앉아래요": "앉아래요 verwendet fälschlich die Verbindung 아; 래요 braucht die 을-Form des Stamms: 앉을래요.",
+   "쉬는래요": "쉬는래요 fügt fälschlich den Modifikator 는 hinzu; die Absichtsendung tritt an den Stamm: 쉴래요.",
+   "가는래요": "가는래요 verwendet fälschlich den Präsensmodifikator 는; 래요 tritt direkt an den Stamm (갈래요, mit ㄹ)."
   }
  },
  "seems-eun-ga-boda": {
@@ -2285,9 +2304,10 @@
    "나": "나 steht nach einem Vokal; das Nomen hier endet auf einen Konsonanten, also braucht man 이나.",
    "은": "은 ist eine Themapartikel; sie drückt keine Auswahl ('oder') aus, dafür braucht man 나 / 이나.",
    "을": "을 ist eine Objektpartikel; sie drückt keine Auswahl ('oder') aus, dafür braucht man 나 / 이나.",
-   "는": "는 ist eine Themapartikel; sie drückt keine Auswahl ('oder') aus, dafür braucht man 나 / 이나.",
    "밖에": "밖에 bedeutet 'nichts als' und braucht ein verneintes Verb; hier ist der Satz positiv und bedeutet 'ganze'.",
-   "마다": "마다 bedeutet 'jeder'; es drückt weder 'oder' noch 'ganze' aus, dafür braucht man 나 / 이나."
+   "마다": "마다 bedeutet 'jeder'; es drückt weder 'oder' noch 'ganze' aus, dafür braucht man 나 / 이나.",
+   "에서": "에서 markiert einen Ort oder Ausgangspunkt und bedeutet kein „oder“; 밥 endet auf Konsonant, daher braucht es 이나.",
+   "에게": "에게 markiert eine Person, die etwas erhält, keine Auswahl; „oder“ nach einem Nomen auf Vokal braucht 나, also 영화나."
   }
  },
  "even-ilado": {
@@ -2344,7 +2364,10 @@
    "막이요": "막이요 ist keine korrekte Form; die richtige Form hier ist 막혀요.",
    "막히요": "막히요 ist keine korrekte Form; die richtige Form hier ist 막혀요.",
    "들리요": "들리요 ist keine korrekte Form; die richtige Form hier ist 들려요.",
-   "열려서요": "열려서요 bedeutet 'weil es sich öffnete' mit 서; der Satz braucht das schlichte Passiv in der Vergangenheit 열렸어요."
+   "열려서요": "열려서요 bedeutet 'weil es sich öffnete' mit 서; der Satz braucht das schlichte Passiv in der Vergangenheit 열렸어요.",
+   "보이다요": "보이다요 behält die Grundform 다 vor 요; das höfliche Präsens ist 보여요.",
+   "잡히요": "잡히요 hängt 요 an den bloßen Stamm und hat keine Vergangenheit; der Satz braucht 잡혔어요.",
+   "닫히요": "닫히요 hängt 요 direkt an den Passivstamm; das Passiv der Vergangenheit von 닫다 ist 닫혔어요 (닫히다 + 었어요)."
   }
  },
  "causative-i-hi-gi": {
@@ -2369,7 +2392,10 @@
    "입었어요": "입었어요 ist nicht die Kausativform; das Kausativ von 입다 ist 입히다, also 입혔어요.",
    "입어졌어요": "입어졌어요 ist nicht die Kausativform; das Kausativ von 입다 ist 입히다, also 입혔어요.",
    "울었어요": "울었어요 ist nicht die Kausativform; das Kausativ von 울다 ist 울리다, also 울렸어요.",
-   "울어졌어요": "울어졌어요 ist nicht die Kausativform; das Kausativ von 울다 ist 울리다, also 울렸어요."
+   "울어졌어요": "울어졌어요 ist nicht die Kausativform; das Kausativ von 울다 ist 울리다, also 울렸어요.",
+   "입히요": "입히요 hängt 요 an den bloßen Kausativstamm und hat keine Vergangenheit; 입히다 + 었어요 ergibt 입혔어요.",
+   "먹이였어요": "먹이였어요 ist eine falsche Konjugation; 먹이다 wird zu 먹였어요 zusammengezogen (이 + 었 wird 였).",
+   "울리었서요": "울리었서요 hat eine falsch geschriebene Endung; 울리다 + 었어요 wird zu 울렸어요 zusammengezogen."
   }
  },
  "irregular-s": {
@@ -2381,7 +2407,6 @@
   ],
   "ow": {
    "낫어요": "낫어요 ist keine korrekte Form; die richtige Form hier ist 나아요.",
-   "났어요": "났어요 ist keine korrekte Form; die richtige Form hier ist 나았어요.",
    "낫았어요": "낫았어요 ist keine korrekte Form; die richtige Form hier ist 나았어요.",
    "일어요": "일어요 folgt nicht der ㅅ-Unregelmäßigkeit; 잇다 verliert ㅅ und wird zu 이어요.",
    "잇아요": "잇아요 folgt nicht der ㅅ-Unregelmäßigkeit; 잇다 verliert ㅅ und wird zu 이어요.",
@@ -2396,7 +2421,8 @@
    "붓었어요": "붓었어요 folgt nicht der ㅅ-Unregelmäßigkeit; 붓다 verliert ㅅ und wird zu 부었어요.",
    "붓아요": "붓아요 folgt nicht der ㅅ-Unregelmäßigkeit; 붓다 verliert ㅅ und wird zu 부어요.",
    "붇어요": "붇어요 folgt nicht der ㅅ-Unregelmäßigkeit; 붓다 verliert ㅅ und wird zu 부어요.",
-   "붓어요": "붓어요 folgt nicht der ㅅ-Unregelmäßigkeit; 붓다 verliert ㅅ und wird zu 부어요."
+   "붓어요": "붓어요 folgt nicht der ㅅ-Unregelmäßigkeit; 붓다 verliert ㅅ und wird zu 부어요.",
+   "낳았어요": "낳았어요 stammt von 낳다 („gebären“), einem anderen Verb; 낫다 („besser werden“) verliert ㅅ und wird zu 나았어요."
   }
  },
  "irregular-h": {
@@ -2492,7 +2518,8 @@
    "동안이었어요": "동안이었어요 würde 'es war ein Zeitraum' bedeuten und wird nicht für eine laufende Handlung verwendet; nimm 중이었어요.",
    "적이었어요": "적이었어요 ist nach 는 keine echte Endung; 'war gerade dabei' braucht 중이었어요.",
    "중이에요": "중이에요 ist die Gegenwart; dieser Satz handelt von einem vergangenen Moment (gestern), also 중이었어요.",
-   "중에": "중에 bedeutet 'unter' oder 'während' (회의 중에); am Satzende braucht das Muster 중이에요."
+   "중에": "중에 bedeutet 'unter' oder 'während' (회의 중에); am Satzende braucht das Muster 중이에요.",
+   "중을요": "중을요 fügt 중 eine Objektpartikel und 요 hinzu; die höfliche Form von „mitten in“ ist 중이에요."
   }
  },
  "sequence-aseo": {
@@ -2564,13 +2591,13 @@
    "놓았서": "놓았서 ist keine echte Endung; die höfliche Form ist 놓았어요.",
    "켜러": "켜러 bedeutet 'um anzumachen' mit einer Bewegung; vor 놓았어요 braucht man die -아 / -어-Form 켜.",
    "켜서": "켜서 bedeutet 'anmachen und dann'; vor 놓았어요 braucht man die bloße -아 / -어-Form 켜.",
-   "켜고": "켜고 bedeutet 'anmachen und ...'; vor 놓았어요 braucht man die -아 / -어-Form 켜.",
-   "적고": "적고 bedeutet 'schreiben und ...'; vor 놓았어요 braucht man die -아 / -어-Form 적어.",
    "적아": "적아 verwendet 아 nach einem Vokal vom Typ ㅓ; 적다 nimmt 어: 적어.",
    "적게": "적게 bedeutet 'wenig' oder 'damit es aufgeschrieben wird'; vor 놓았어요 braucht man die -아 / -어-Form 적어.",
    "끓어": "끓어 ist die intransitive Form (das Wasser kocht); eine bewusste Handlung braucht das transitive 끓여.",
    "끓이": "끓이 ist der bloße Stamm von 끓이다; vor 놓았어요 braucht man die -아 / -어-Form 끓여.",
-   "끓이고": "끓이고 bedeutet 'kochen und ...'; vor 놓았어요 braucht man die -아 / -어-Form 끓여."
+   "적으러": "적으러 bedeutet „um zu schreiben“ und steht mit Bewegungsverben; -아/어 놓다 braucht die Verbindung 적어.",
+   "켜지": "켜지 ist der Stamm von 켜다 mit 지 (wie in 켜지 않다); -아/어 놓다 braucht die Verbindung 켜: 켜 놓았어요.",
+   "끓이러": "끓이러 bedeutet „um zu kochen“ und steht mit 가다/오다; 놓다 braucht die Verbindung 아/어: 끓여 놓았어요."
   }
  },
  "because-neun-baram-e": {
@@ -2582,8 +2609,8 @@
   ],
   "ow": {
    "덕분에": "덕분에 bedeutet 'dank' und würdigt ein gutes Ergebnis; 는 바람에 zeigt ein unerwünschtes Ergebnis, also braucht es 바람에.",
-   "동안에": "동안에 bedeutet 'während' und nennt einen Zeitraum; es gibt keine Ursache an, dafür braucht es 바람에.",
-   "위해서": "위해서 bedeutet 'um ... zu' und nennt einen Zweck; es gibt keine Ursache an, dafür braucht es 바람에."
+   "위해서": "위해서 bedeutet 'um ... zu' und nennt einen Zweck; es gibt keine Ursache an, dafür braucht es 바람에.",
+   "정도로": "정도로 bedeutet „in dem Maße, dass“; es nennt einen Grad, nicht die Ursache eines unerwünschten Ergebnisses, wofür 는 바람에 nötig ist."
   }
  },
  "thanks-to-deokbune": {
@@ -2677,22 +2704,21 @@
    "Vor 채 nimmt ein Vokalstamm nur ㄴ: 쓴 채로, nicht 쓸 채로."
   ],
   "ow": {
-   "논": "논 ist das vergangene Attribut des Verbs 놀다; das Verb 놓다 braucht 놓은.",
    "놓는": "놓는 ist das Präsens-Attribut; 'in diesem Zustand gelassen' nimmt das vergangene Attribut 놓은.",
    "놓을": "놓을 ist das Zukunfts-Attribut; 'in diesem Zustand gelassen' nimmt das vergangene Attribut 놓은.",
    "때로": "때로 bedeutet 'manchmal'; das Zustandsmuster braucht 채로.",
    "만큼로": "만큼로 ist keine echte Form; das Zustandsmuster braucht 채로.",
    "동안로": "동안로 ist keine echte Form; das Zustandsmuster braucht 채로.",
    "대": "대 ist hier kein Nomen; das Zustandsmuster braucht 채.",
-   "때": "때 bedeutet 'Zeit'; das Zustandsmuster braucht 채.",
    "만큼": "만큼 bedeutet 'in dem Maße, dass'; das Zustandsmuster braucht 채.",
    "쓸": "쓸 ist das Zukunfts-Attribut; ein bleibender Zustand nimmt das vergangene Attribut 쓴.",
    "쓰던": "쓰던 ist das retrospektive Attribut (früher getragen); ein bleibender Zustand nimmt 쓴.",
    "쓰는": "쓰는 ist das Präsens-Attribut; ein bleibender Zustand nimmt das vergangene Attribut 쓴.",
-   "동안": "동안 bedeutet 'während'; das Zustandsmuster braucht 채.",
    "무는": "무는 ist das Präsens-Attribut von 물다 (beißen); ein bleibender Zustand nimmt das vergangene Attribut 문.",
    "물": "물 ist das Zukunfts-Attribut oder das Nomen 'Wasser'; ein bleibender Zustand nimmt das vergangene Attribut 문.",
-   "물던": "물던 ist das retrospektive Attribut; ein bleibender Zustand nimmt das vergangene Attribut 문."
+   "물던": "물던 ist das retrospektive Attribut; ein bleibender Zustand nimmt das vergangene Attribut 문.",
+   "놓고": "놓고 ist die Verbindung „hinlegen und dann“; 채로 braucht davor einen Vergangenheitsmodifikator: 켜 놓은 채로.",
+   "도록": "도록 bedeutet „damit/bis“ und kann nicht auf 연 folgen; das Muster „in diesem Zustand“ ist 연 채(로)."
   }
  },
  "also-eul-gyeom": {
@@ -2746,7 +2772,8 @@
    "듣었을": "듣었을 ignoriert die ㄷ-Unregelmäßigkeit; 듣다 wird vor einem Vokal zu 들었을.",
    "했는 뿐이에요": "했는 mischt Vergangenheits- und Präsensmarkierung; vor 뿐이에요 steht das Attribut ㄹ: 했을 뿐이에요.",
    "했던 뿐이에요": "했던 ist das retrospektive Attribut; vor 뿐이에요 steht das Attribut ㄹ: 했을 뿐이에요.",
-   "했을 뿐해요": "해요 folgt nicht auf 뿐; das Muster lautet 했을 뿐이에요."
+   "했을 뿐해요": "해요 folgt nicht auf 뿐; das Muster lautet 했을 뿐이에요.",
+   "물어봤고": "물어봤고 ist eine Verbindung „fragte und ...“; 뿐이다 braucht einen Modifikator vor 뿐, also 물어봤을 뿐이에요."
   }
  },
  "pretend-neun-cheokhada": {
@@ -2785,7 +2812,8 @@
   "ow": {
    "수를": "수를 markiert 수 als Objekt; das Muster 'keine Wahl' braucht 수밖에 mit einem verneinten Verb.",
    "수에": "수에 markiert 수 mit einer Ortspartikel; das Muster 'keine Wahl' braucht 수밖에 mit einem verneinten Verb.",
-   "수로": "수로 markiert 수 mit einer Mittelpartikel; das Muster 'keine Wahl' braucht 수밖에 mit einem verneinten Verb."
+   "수로": "수로 markiert 수 mit einer Mittelpartikel; das Muster 'keine Wahl' braucht 수밖에 mit einem verneinten Verb.",
+   "수와": "수와 bedeutet „und (die) Art“ und verbindet Nomen; „keine andere Wahl als“ braucht 수밖에 mit einem verneinten Verb."
   }
  },
  "cannot-help-ji-aneul-su-eopda": {
@@ -2824,7 +2852,8 @@
    "동안": "동안 bedeutet 'während'; 'so, wie' braucht 대로.",
    "나오던": "나오던 ist die retrospektive Attributform (kam früher heraus); 'sobald' braucht das Präsens 나오는.",
    "나와": "나와 ist die -아 / -어-Form von 나오다; vor 대로 nimmt das Verb die Attributform 는: 나오는.",
-   "나오고": "나오고 bedeutet 'kommt heraus und ...'; vor 대로 nimmt das Verb die Attributform 는: 나오는."
+   "나오고": "나오고 bedeutet 'kommt heraus und ...'; vor 대로 nimmt das Verb die Attributform 는: 나오는.",
+   "경우로": "경우로 bedeutet „im Fall von“; „sobald“ nach einem Verbmodifikator braucht 대로, also 끝나는 대로."
   }
  },
  "as-much-as-eun-mankeum": {
@@ -2880,12 +2909,12 @@
   "ow": {
    "는": "는 ist die Präsens-Attributform; eine erinnerte vergangene Gewohnheit oder ein Zustand braucht 던.",
    "은": "은 ist die Vergangenheits-Attributform einer abgeschlossenen Handlung; eine erinnerte oder unvollendete Handlung braucht 던.",
-   "을": "을 ist die Futur-Attributform; eine erinnerte vergangene Handlung braucht 던.",
    "으면": "으면 bedeutet 'wenn'; vor einem Nomen braucht man die Attributform der Erinnerung 던.",
    "고": "고 bedeutet 'und' und verbindet Sätze; vor einem Nomen braucht man die Attributform der Erinnerung 던.",
    "면": "면 bedeutet 'wenn'; vor einem Nomen braucht man die Attributform der Erinnerung 던.",
    "서": "서 nennt einen Grund (-아서); vor einem Nomen braucht man die Attributform der Erinnerung 던.",
-   "지": "지 steht in -지 않다 und -지만; vor einem Nomen braucht man die Attributform der Erinnerung 던."
+   "지": "지 steht in -지 않다 und -지만; vor einem Nomen braucht man die Attributform der Erinnerung 던.",
+   "게": "게 macht ein Verb zu einem adverbähnlichen Satz und kann das Nomen 집 nicht modifizieren; erinnerte vergangene Zustände brauchen 살던 집."
   }
  },
  "found-out-eossdeoni": {
@@ -3016,11 +3045,11 @@
   ],
   "ow": {
    "하다": "하다 ist die Wörterbuchform und kann zwei Sätze nicht verbinden; das Muster braucht 하지만.",
-   "하면": "하면 bedeutet 'wenn' und drückt eine Bedingung aus; das einräumende Muster braucht 하지만.",
    "하게": "하게 macht aus 하다 ein Adverb; das einräumende Muster braucht 하지만.",
    "하러": "하러 bedeutet 'um zu'; das einräumende Muster braucht 하지만.",
    "했으면": "했으면 bedeutet 'wenn ich ... hätte' oder drückt einen Wunsch aus; das einräumende Muster braucht 했지만 oder 하지만.",
-   "해서": "해서 nennt einen Grund ('deshalb'); das einräumende Muster braucht 하지만."
+   "해서": "해서 nennt einen Grund ('deshalb'); das einräumende Muster braucht 하지만.",
+   "하던": "하던 ist ein retrospektiver Modifikator und verbindet keine zwei Sätze; die Einräumung braucht 하지만."
   }
  },
  "whereas-eun-banmyeone": {
@@ -3142,12 +3171,11 @@
    "듯한": "듯한 ist ein Modifikator, dem ein Nomen folgen muss; der Satz endet auf 듯해요.",
    "듯하고": "듯하고 verbindet Teilsätze und kann den Satz nicht beenden; der Satz braucht 듯해요.",
    "듯이": "듯이 bedeutet 'so wie' und ist eine andere Verwendung; die Vermutung braucht 듯해요.",
-   "김": "김 kommt in -(으)ㄴ 김에 ('bei der Gelegenheit') vor; die Vermutung braucht 듯해요.",
-   "채": "채 kommt in -(으)ㄴ 채 ('in diesem Zustand') vor; die Vermutung braucht 듯해요.",
-   "뿐": "뿐 bedeutet 'nur'; die Vermutung braucht 듯해요.",
    "피곤하게": "피곤하게 ist ein Adverb; vor 듯해요 braucht das Adjektiv den Modifikator ㄴ: 피곤한.",
    "피곤하는": "피곤하는 verwendet den Verbmodifikator 는 bei einem Adjektiv; ein Adjektiv nimmt ㄴ: 피곤한.",
-   "피곤해": "피곤해 ist eine einfache 해-Form; vor 듯해요 braucht das Adjektiv den Modifikator ㄴ: 피곤한."
+   "피곤해": "피곤해 ist eine einfache 해-Form; vor 듯해요 braucht das Adjektiv den Modifikator ㄴ: 피곤한.",
+   "김에요": "김에 bedeutet „bei der Gelegenheit“ und drückt keine Vermutung aus; das Vermutungsmuster ist 아는 듯해요.",
+   "채로": "채로 bedeutet „in diesem Zustand“ und drückt keine Vermutung aus; das Muster braucht 아는 듯해요."
   }
  },
  "plain-form-handa": {
@@ -3295,14 +3323,16 @@
   "ow": {
    "마저": "마저 bedeutet 'sogar' (das Letzte) und kann nicht die Bedeutung 'weit davon entfernt' tragen; das Muster braucht 커녕.",
    "조차": "조차 bedeutet 'sogar' in einem verneinten Satz, kann aber nicht die Bedeutung 'weit davon entfernt' tragen; das Muster braucht 커녕.",
-   "부터": "부터 bedeutet 'von, ab'; das Muster 'weit davon entfernt' braucht 커녕.",
    "기에는": "기에는 bedeutet 'zum Zweck von' oder 'angesichts von'; das Muster 'weit davon entfernt' braucht 기는커녕.",
    "기만큼": "기만큼 ist kein echtes Muster; das Muster 'weit davon entfernt' braucht 기는커녕.",
    "기에서": "기에서 ist kein echtes Muster; das Muster 'weit davon entfernt' braucht 기는커녕.",
    "는커녕": "는커녕 wird an ein Nomen auf Vokal angehängt; dieses Nomen endet auf Konsonant, also nimmt es 은커녕 (nach einem Verb 기는커녕).",
    "을커녕": "을커녕 ist keine echte Form; nach einem Nomen lautet das Muster 은커녕 oder 는커녕.",
    "이커녕": "이커녕 ist keine echte Form; nach einem Nomen lautet das Muster 은커녕 oder 는커녕.",
-   "은커녕": "은커녕 wird an ein Nomen auf Konsonant angehängt; dieses Nomen endet auf Vokal, also nimmt es 는커녕."
+   "은커녕": "은커녕 wird an ein Nomen auf Konsonant angehängt; dieses Nomen endet auf Vokal, also nimmt es 는커녕.",
+   "은마저": "은마저 verbindet 은 mit 마저 („sogar“); die Bedeutung „weit davon entfernt“ braucht 은커녕.",
+   "은부터": "은부터 verbindet 은 mit 부터 („ab“); es bedeutet nicht „weit davon entfernt“, wofür 은커녕 nötig ist.",
+   "은조차": "은조차 verbindet 은 mit 조차 („sogar“); es bedeutet nicht „weit davon entfernt“, wofür 은커녕 nötig ist."
   }
  },
  "even-though-eul-jieonjeong": {
@@ -3341,16 +3371,16 @@
   "ow": {
    "바람에": "바람에 nennt die Ursache eines unerwarteten, meist schlechten Ergebnisses; zwei parallele Tatsachen brauchen 한편.",
    "는 바람에": "는 바람에 nennt die Ursache eines unerwarteten, meist schlechten Ergebnisses; zwei parallele Tatsachen brauchen 한편.",
-   "끄는 바람에": "끄는 바람에 nennt die Ursache eines unerwarteten, meist schlechten Ergebnisses; zwei parallele Tatsachen brauchen 한편.",
    "고치는 바람에": "고치는 바람에 nennt die Ursache eines unerwarteten, meist schlechten Ergebnisses; zwei parallele Tatsachen brauchen 한편.",
    "나머지": "나머지 bedeutet 'als Folge eines Übermaßes' (-(으)ㄴ 나머지); zwei parallele Tatsachen brauchen 한편.",
    "법": "법 bedeutet 'Gesetz' oder 'Weise'; zwei parallele Tatsachen brauchen 한편.",
    "기 마련": "기 마련 nennt eine allgemeine Regel ('zwangsläufig'); zwei parallele Tatsachen brauchen 한편.",
    "고치기 마련": "고치기 마련 nennt eine allgemeine Regel ('zwangsläufig'); zwei parallele Tatsachen brauchen 고치는 한편.",
    "는 탓에": "는 탓에 macht etwas für ein schlechtes Ergebnis verantwortlich; zwei parallele Tatsachen brauchen 한편.",
-   "끄는 탓에": "끄는 탓에 macht etwas für ein schlechtes Ergebnis verantwortlich; zwei parallele Tatsachen brauchen 끄는 한편.",
    "고치는 탓에": "고치는 탓에 macht etwas für ein schlechtes Ergebnis verantwortlich; zwei parallele Tatsachen brauchen 고치는 한편.",
-   "끌는 한편": "끌는 한편 vergisst, dass ein ㄹ-Stamm vor 는 sein ㄹ verliert; die richtige Form ist 끄는 한편."
+   "끌는 한편": "끌는 한편 vergisst, dass ein ㄹ-Stamm vor 는 sein ㄹ verliert; die richtige Form ist 끄는 한편.",
+   "끈 채로": "끈 채로 bedeutet „im Zustand des Ausgeschaltethabens“ (끄다 = ausschalten); parallele Tatsachen brauchen 끄는 한편.",
+   "끄기 마련": "끄기 마련 sagt, dass etwas zwangsläufig geschieht; zwei parallele Tatsachen brauchen den Modifikator 끄는 한편."
   }
  },
  "in-step-eume-ttara": {
@@ -3369,10 +3399,10 @@
    "들음에 의해": "들음에 의해 ist kein echtes Muster; das Verb 들다 braucht 듦에 따라.",
    "바뀌음에 따라": "바뀌음에 따라 benutzt 음 nach einem Vokal; die Nomenform ist 바뀜에 따라.",
    "바뀌기에 따라": "바뀌기에 따라 benutzt das Nomen auf 기 und bedeutet 'je nachdem, wie es sich ändert'; eine parallele Veränderung braucht 바뀜에 따라.",
-   "바뀜에 의해": "바뀜에 의해 bedeutet 'durch die Änderung' (Urheber oder Ursache); eine parallele Veränderung braucht 바뀜에 따라.",
    "커지음에 따라": "커지음에 따라 benutzt 음 nach einem Vokal; die Nomenform ist 커짐에 따라.",
    "커진 채로": "커진 채로 bedeutet 'im Zustand des Gewachsenseins'; eine parallele Veränderung braucht 커짐에 따라.",
-   "커지기 마련": "커지기 마련 nennt eine allgemeine Regel ('zwangsläufig'); eine parallele Veränderung braucht 커짐에 따라."
+   "커지기 마련": "커지기 마련 nennt eine allgemeine Regel ('zwangsläufig'); eine parallele Veränderung braucht 커짐에 따라.",
+   "바뀐 채로": "바뀐 채로 bedeutet „im Zustand des Veränderthabens“; eine parallele Veränderung braucht 바뀜에 따라."
   }
  },
  "now-that-neun-isang": {
@@ -3458,7 +3488,13 @@
    "법에": "법에 setzt eine Partikel an das Nomen; das Muster braucht 법 direkt vor 하다.",
    "하도록": "하도록 bedeutet 'damit' und folgt nicht auf 법; der Kontrast braucht 법한데.",
    "하게": "하게 bildet ein Adverb und folgt nicht auf 법; der Kontrast braucht 법한데.",
-   "해서": "해서 bedeutet 'deshalb' und folgt nicht auf 법; der Kontrast braucht 법한데."
+   "해서": "해서 bedeutet 'deshalb' und folgt nicht auf 법; der Kontrast braucht 법한데.",
+   "채해요": "채 bedeutet „in diesem Zustand“ und wird hier nicht von 하다 gefolgt; das Plausibilitätsmuster braucht 법해요.",
+   "겸한데": "겸 bedeutet „zugleich als“ und kann nicht auf 화를 낼 folgen; das Plausibilitätsmuster braucht 법한데.",
+   "겸해요": "겸 bedeutet „zugleich als“ und passt nicht zu 사실일; das Plausibilitätsmuster braucht 법해요.",
+   "리한데": "리 kommt in -(으)ㄹ 리가 없다 vor („unmöglich“); das Plausibilitätsmuster braucht 법한데.",
+   "리해요": "리 kommt in -(으)ㄹ 리가 없다 vor („unmöglich“); das Plausibilitätsmuster braucht 법해요.",
+   "채한데": "채 bedeutet „in diesem Zustand“ und wird hier nicht von 하다 gefolgt; das Plausibilitätsmuster braucht 법한데."
   }
  },
  "formal-reason-eumeuro": {
@@ -3557,18 +3593,18 @@
    "Die Verbindung ist 다, nicht 고: 기다리다 못해."
   ],
   "ow": {
-   "아": "아 kann 다 in diesem Muster nicht ersetzen; der Stamm braucht 다 못해.",
    "고": "고 kann 다 in diesem Muster nicht ersetzen; der Stamm braucht 다 못해.",
    "면": "면 kann 다 in diesem Muster nicht ersetzen; der Stamm braucht 다 못해.",
    "게": "게 kann 다 in diesem Muster nicht ersetzen; der Stamm braucht 다 못해.",
    "았다 못해": "았다 못해 fügt vor 다 eine Zeit- oder Satzendung ein; der Stamm nimmt 다 direkt: 다 못해.",
    "는다 못해": "는다 못해 fügt vor 다 eine Zeit- oder Satzendung ein; der Stamm nimmt 다 direkt: 다 못해.",
    "아서 못해": "아서 못해 nennt einen Grund und bedeutet nicht 'nicht mehr aushalten können'; das Muster braucht 다 못해.",
-   "어서 못해": "어서 못해 nennt einen Grund und bedeutet nicht 'nicht mehr aushalten können'; das Muster braucht 다 못해.",
    "아서": "아서 nennt einen Grund und bedeutet nicht 'nicht mehr aushalten können'; das Muster braucht 다 못해.",
-   "으면 못해": "으면 못해 ist kein echtes Muster; der Stamm braucht 다 못해.",
-   "고 못해": "고 못해 ist kein echtes Muster; der Stamm braucht 다 못해.",
-   "다가 못해": "다가 못해 ist eine zulässige, aber längere Variante; der Satz hier verlangt die kurze Form 다 못해."
+   "다가 못해": "다가 못해 ist eine zulässige, aber längere Variante; der Satz hier verlangt die kurze Form 다 못해.",
+   "고서": "고서 bedeutet „nach dem Tun“; es kann 다 in 다 못해 nicht ersetzen, das Muster braucht 듣다 못해.",
+   "으면서": "으면서 bedeutet „während des Tuns“; es kann 다 in 다 못해 nicht ersetzen, daher braucht es 듣다 못해.",
+   "으려고": "으려고 bedeutet „mit der Absicht zu“; das Muster „nicht mehr ertragen können“ braucht 듣다 못해.",
+   "으러": "으러 bedeutet „um zu“ mit 가다/오다; das Muster „nicht länger ertragen können“ braucht 참다 못해."
   }
  },
  "keep-doing-noramyeon": {
@@ -3668,9 +3704,9 @@
    "ㄹ": "ㄹ ist das Attribut für einen Stamm auf Vokal; dieser Stamm 죽 endet auf Konsonant, also nimmt er 을.",
    "기": "기 ist eine Nominalisierung und passt nicht vor 지경; das Attribut ist ㄹ / 을.",
    "으면": "으면 bedeutet 'wenn'; vor 지경 braucht der Stamm das Attribut ㄹ / 을.",
-   "듯": "듯 bedeutet 'als ob'; das Nomen für den Extremzustand ist 지경.",
    "채": "채 bedeutet 'in diesem Zustand'; das Nomen für den Extremzustand ist 지경.",
-   "적": "적 bedeutet 'Zeit' oder 'Erfahrung'; das Nomen für den Extremzustand ist 지경."
+   "적": "적 bedeutet 'Zeit' oder 'Erfahrung'; das Nomen für den Extremzustand ist 지경.",
+   "수록": "수록 gehört zu -(으)ㄹ수록 („je mehr ...“) und ist kein Nomen; das Nomen für einen Extremzustand ist 지경."
   }
  },
  "good-thing-gie-mangjeongiji": {
@@ -3692,6 +3728,205 @@
    "기도": "기도 bedeutet 'auch tun' oder 'sogar'; der Satz mit dem glücklichen Umstand braucht 기에.",
    "더니": "더니 erinnert an eine beobachtete Veränderung; der Satz mit dem glücklichen Umstand braucht 기에.",
    "기만": "기만 bedeutet 'nur tun'; der Satz mit dem glücklichen Umstand braucht 기에."
+  }
+ },
+ "about-to-euryeoda-ga": {
+  "t": "-(으)려다가 – wollte … aber",
+  "x": "Nach Vokal- oder ㄹ-Stamm steht 려다가, nach Konsonantenstamm 으려다가. Man wollte A tun oder hatte damit begonnen, ließ es dann aber sein und tat etwas anderes oder wurde unterbrochen: \"버스를 타려다가 택시를 탔어요.\" (Ich wollte den Bus nehmen, nahm aber ein Taxi.) \"책을 읽으려다가 졸려서 잤어요.\" (Ich wollte lesen, wurde aber müde und schlief.) Die erste Handlung wird nie vollendet. Anders als -다가 (Wechsel mitten in einer laufenden Handlung) geht es um eine Absicht. Anders als -(으)려고 하다 braucht es einen Gegensatz im zweiten Satz; bei -(으)려던 참이다 (gerade im Begriff sein) ändert sich der Plan nicht.",
+  "mw": [
+   "타다가 heißt 'während man fährt', eine tatsächlich laufende Handlung; für 'wollte nur fahren' nimmt man 타려다가.",
+   "읽다 endet auf einen Konsonanten, also braucht die Endung 으: 읽으려다가. Nur Vokal- und ㄹ-Stämme nehmen 려다가.",
+   "열다 ist ein ㄹ-Stamm, daher kein 으: 열려다가. 열으려다가 behandelt ihn fälschlich wie einen Konsonantenstamm."
+  ],
+  "ow": {
+   "으려다가": "으려다가 steht nur nach Konsonantenstämmen; dieser Stamm endet auf Vokal oder ㄹ, daher darf kein 으 stehen.",
+   "려다가": "려다가 allein kann nicht nach einem Konsonantenstamm wie 읽- oder einem erst umzubildenden Stamm stehen; nötig ist 으려다가.",
+   "들으려다가": "들으려다가 hängt 으 an den ㄹ-Stamm 만들-; ein ㄹ-Stamm nimmt direkt 려다가, also 만들려다가.",
+   "듣으려다가": "듣으려다가 ignoriert die ㄷ-Unregelmäßigkeit; vor 으 wird der Stamm zu 들-, also 들으려다가.",
+   "들려다가": "들려다가 lässt das 으 weg, das ein ㄷ-unregelmäßiger Stamm nach der Wandlung zu 들- braucht; richtig ist 들으려다가.",
+   "돕으려다가": "돕으려다가 ignoriert die ㅂ-Unregelmäßigkeit; ㅂ wird hier zu 우, also 도우려다가.",
+   "열으려다가": "열으려다가 hängt fälschlich 으 an den ㄹ-Stamm 열-; ein ㄹ-Stamm nimmt direkt 려다가, also 열려다가."
+  }
+ },
+ "amounts-to-eun-saemida": {
+  "t": "-(으)ㄴ/는 셈이다 – läuft darauf hinaus / so gut wie",
+  "x": "Dieses Muster ist die Bilanz des Sprechers: Im Ganzen betrachtet kommt eine Sache etwa auf dasselbe hinaus wie eine andere. Nach Präsensverb steht 는 셈이에요, nach Vergangenheitsverb oder Adjektiv (으)ㄴ 셈이에요, für einen Plan (으)ㄹ 셈이에요. \"하루 종일 걸어서 거의 십 킬로미터를 걸은 셈이에요.\" (So kommt es auf etwa zehn Kilometer hinaus.) \"저는 내년에도 한국어를 공부할 셈이에요.\" (Ich habe vor, weiter zu lernen.) Anders als 는 편이다 (allgemeine Tendenz) und 는 척하다 (so tun als ob). Oft mit 거의 und 결국.",
+  "mw": [
+   "Für etwas bereits Erledigtes nimmt man die Vergangenheitsform 끝낸 셈이에요; 끝내는 셈이에요 klingt nach einer gegenwärtigen Handlung.",
+   "가깝다 ist ein ㅂ-unregelmäßiges Adjektiv und wird zu 가까운 셈이에요, nie 가깝는.",
+   "편이다 beschreibt eine allgemeine Tendenz; ein persönlicher Plan braucht (으)ㄹ 셈이에요."
+  ],
+  "ow": {
+   "척해요": "척해요 heißt 'so tun als ob'; hier geht es um ein Urteil, dass etwas auf etwas anderes hinausläuft.",
+   "는 셈이에요": "는 셈이에요 passt nur zu einem Präsensverbstamm, also nicht zu diesem Wort in der gegebenen Form.",
+   "을 셈이에요": "을 셈이에요 drückt eine Absicht aus, die nicht zur Aussage des Satzes passt.",
+   "은 셈이에요": "은 셈이에요 passt nicht zu diesem Stamm; prüfe, ob es ein Präsensverb, ein Plan oder eine Unregelmäßigkeit ist.",
+   "ㄴ 셈이에요": "ㄴ 셈이에요 gilt nur für Stämme ohne Endkonsonant; 걷다 wird zuerst zu 걸은.",
+   "셈이에요": "셈이에요 kann nicht nach der 'als ob'-Handlung stehen; für 'so tun als ob' braucht dieser Satz 척.",
+   "편": "편 gehört zu 는 편이다 (Tendenz) und kann 척 für 'so tun als ob' nicht ersetzen.",
+   "뻔": "뻔 gehört zu -(으)ㄹ 뻔했다 ('beinahe passiert'); es kann hier nicht auf den Modifikator folgen, um 'läuft auf … hinaus' zu sagen."
+  }
+ },
+ "as-soon-as-jamaja": {
+  "t": "-자마자 – sobald",
+  "x": "자마자 wird direkt an den Verbstamm gehängt, ein Endkonsonant ändert nichts: 오자마자, 먹자마자, 열자마자. Die zweite Handlung folgt der ersten ohne Pause. Davor steht nie ein Tempuszeichen; das Tempus steht nur am letzten Verb: \"집에 오자마자 샤워를 했어요.\" (Sobald ich nach Hause kam, duschte ich.) Die Subjekte beider Sätze dürfen verschieden sein: \"수업이 끝나자마자 친구가 전화했어요.\" (Sobald der Unterricht endete, rief mein Freund an.) Nur mit Verben. Anders als -는 대로 (Pläne, Bitten) nennt 자마자 Tatsachen; anders als -고 나서 betont es das Fehlen jeder Pause.",
+  "mw": [
+   "자마자 nimmt nie ein Vergangenheitszeichen; der bloße Stamm 도착하 plus 자마자 ist richtig, das Tempus steht am letzten Verb.",
+   "-는 대로 passt zu Zukunftsplänen oder Bitten; für ein vergangenes Ereignis unmittelbar nach einem anderen nimmt man 자마자.",
+   "자마자 hängt direkt am Stamm; eine Zukunfts-/ㄹ-Form wie 도착할 gibt es nicht, also 도착하자마자."
+  ],
+  "ow": {
+   "았자마자": "았자마자 setzt ein Vergangenheitszeichen vor 자마자, was nicht erlaubt ist; richtig ist der bloße Stamm plus 자마자.",
+   "려고": "려고 heißt 'um zu'; es drückt eine Absicht aus, nicht dass eine Handlung unmittelbar auf eine andere folgte.",
+   "느라고": "느라고 nennt den Grund für die Beschäftigung mit etwas; es heißt nicht, dass eine Handlung direkt auf eine andere folgt.",
+   "여자마자": "여자마자 lässt fälschlich das ㄹ von 열다 weg; ㄹ-Stämme behalten das ㄹ vor 자마자, also 열자마자.",
+   "열려고": "열려고 heißt 'um zu öffnen' und nennt einen Zweck, nicht dass die Katze gleich nach dem Öffnen der Tür hereinkam.",
+   "열었자마자": "열었자마자 setzt ein Vergangenheitszeichen vor 자마자, was nicht erlaubt ist; richtig ist 열자마자.",
+   "들자마자": "들자마자 wendet fälschlich die ㄷ-Unregelmäßigkeit an; 자 beginnt mit einem Konsonanten, daher bleibt 듣다 bei 듣자마자.",
+   "들으자마자": "들으자마자 fügt fälschlich 으 ein; 자마자 hängt direkt am Stamm 듣, also 듣자마자.",
+   "들었자마자": "들었자마자 setzt ein Vergangenheitszeichen vor 자마자, was nicht erlaubt ist; richtig ist 듣자마자."
+  }
+ },
+ "busy-with-neurago": {
+  "t": "-느라(고) – weil man damit beschäftigt ist",
+  "x": "느라(고) wird an einen Verbstamm gehängt und sagt, dass Zeit oder Mühe für eine Handlung ein meist negatives Ergebnis verursacht hat. Beide Sätze brauchen dasselbe Subjekt, innen steht kein Tempus: \"시험공부를 하느라고 잠을 못 잤어요.\" (Ich konnte nicht schlafen, weil ich mit Lernen beschäftigt war.) \"저녁을 만드느라 전화를 못 받았어요.\" (Ich habe den Anruf verpasst, weil ich mit dem Kochen beschäftigt war.) Ein ㄹ-Stamm verliert sein ㄹ (놀다 → 노느라고). Nur mit Handlungsverben, nicht mit Adjektiven; das Ergebnis darf kein Befehl oder Vorschlag sein. Für andere Gründe nimmt man 아서/어서 oder -기 때문에.",
+  "mw": [
+   "느라고 nimmt innen nie ein Vergangenheitstempus; es steht nur der Stamm, wie in 하느라고.",
+   "느라고 verbindet sich nur mit Handlungsverben; ein Adjektiv wie 바쁘다 braucht stattdessen 아서/어서.",
+   "Die Subjekte sind verschieden (Regen und Straßen), 느라고 braucht aber dasselbe Subjekt; hier passt 아서/어서."
+  ],
+  "ow": {
+   "했느라고": "했느라고 setzt ein Vergangenheitstempus in die Endung, was nie erlaubt ist; nimm den bloßen Stamm mit 느라고.",
+   "느라서": "느라서 gibt es als Endung nicht; die Form ist 느라(고), oder 아서/어서 für ein anderes Muster.",
+   "는라고": "는라고 ist eine falsche Mischung von Endungen; richtig ist 느라고, direkt am Stamm.",
+   "만들느라": "만들느라 behält das ㄹ von 만들다, aber ein ㄹ-Stamm verliert es vor 느라, also 만드느라.",
+   "만들었느라": "만들었느라 setzt ein Vergangenheitstempus in die Endung, was nicht erlaubt ist; die Form ist 만드느라.",
+   "만드느라서": "만드느라서 hängt eine falsche zusätzliche Endung an; richtig ist 만드느라 oder 만드느라고.",
+   "놀느라": "놀느라 behält das ㄹ von 놀다, aber ein ㄹ-Stamm verliert es vor 느라, also 노느라.",
+   "놀았느라": "놀았느라 setzt ein Vergangenheitstempus in die Endung, was nicht erlaubt ist; die Form ist 노느라.",
+   "노느라서": "노느라서 hängt eine falsche zusätzliche Endung an; richtig ist 노느라 oder 노느라고.",
+   "오느라고": "오느라고 braucht in beiden Sätzen dasselbe Subjekt, aber Regen und Straßen sind verschieden; hier passt 와서.",
+   "왔느라고": "왔느라고 setzt ein Vergangenheitstempus hinein, und die Subjekte sind außerdem verschieden; 와서 ist der richtige Grundmarker.",
+   "오느라서": "오느라서 ist keine echte Endung, und Regen und Straßen sind verschiedene Subjekte; richtig ist 와서."
+  }
+ },
+ "end-up-go-malda": {
+  "t": "-고 말다 – am Ende doch tun / schließlich tun",
+  "x": "고 말다 wird an den Verbstamm gehängt, ein Endkonsonant ändert nichts. In der Vergangenheit sagt 고 말았다, dass etwas schließlich geschah, meist gegen den eigenen Willen oder nach einem Kampf: \"참으려고 했지만 결국 울고 말았어요.\" (Ich wollte mich beherrschen, musste aber am Ende doch weinen.) Mit 고 말겠다 oder 고 말 거예요 drückt der Sprecher festen Willen aus: \"이번에는 꼭 합격하고 말겠습니다.\" (Diesmal schaffe ich es auf jeden Fall.) Es ist stärker und endgültiger als 아/어 버리다 (Erleichterung oder Bedauern über Abgeschlossenes) und anders als 게 되다, das nur sagt, dass es so kam, ohne dass jemand es wollte.",
+  "mw": [
+   "말다 verbindet sich mit dem Stamm über 고, nicht 아/어; für ein Ergebnis, das eben eintrat, schreibt man 자고 말았어요.",
+   "Die abgeschlossene Form 고 말았어요 kann keinen Plan für morgen ausdrücken; ein Entschluss braucht 고 말겠어요 oder 고 말 거예요.",
+   "게 되다 und 고 말다 sind verschiedene Muster; 게 말다 gibt es nicht, also heißt 'durchgefallen' 떨어지고 말았어요."
+  ],
+  "ow": {
+   "고 말겠어요": "고 말겠어요 drückt einen Entschluss für die Zukunft aus und kann nichts bereits Geschehenes beschreiben; nimm 고 말았어요.",
+   "어 말았어요": "말다 hängt mit 고 am Stamm, nie mit 어/아; 어 말았어요 ist kein echtes Muster (vgl. 어 버리다).",
+   "고 있어요": "고 있어요 ist das Progressiv (tut gerade), daher geht der Sinn eines ungewollten oder entschlossenen Endergebnisses verloren.",
+   "고 말았습니다": "고 말았습니다 ist Vergangenheit, aber dieser Satz blickt voraus und drückt einen Entschluss aus, braucht also 고 말겠습니다.",
+   "어 말겠습니다": "말다 hängt mit 고 am Stamm, nie mit 어/아; 어 말겠습니다 ist kein echtes Muster.",
+   "고 있습니다": "고 있습니다 ist das Progressiv und kann keinen festen Entschluss ausdrücken, etwas zu erreichen; nimm 고 말겠습니다.",
+   "게 말았어요": "게 말았어요 verwechselt 게 되다 (es kam dazu, dass) mit 고 말다; 말다 folgt auf 고, nicht auf 게.",
+   "고 말았어요": "고 말았어요 ist Vergangenheit, aber dieser Satz blickt voraus und drückt einen Entschluss aus, braucht also 고 말겠어요 oder 고 말 거예요.",
+   "게 말겠어요": "게 말겠어요 verwechselt 게 되다 mit 고 말다; ein Entschluss wird mit 고 말겠어요 ausgedrückt.",
+   "어 말 거예요": "말다 hängt mit 고 am Stamm, nie mit 어/아; 어 말 거예요 ist kein echtes Muster.",
+   "게 말 거예요": "게 말 거예요 verwechselt 게 되다 mit 고 말다; ein fester Entschluss ist 고 말 거예요.",
+   "지 말 거예요": "지 말 거예요 macht das Verb negativ ('werde nicht'), kann also kein entschlossenes 'ich ziehe es durch' ausdrücken."
+  }
+ },
+ "futile-a-bwatja": {
+  "t": "-아/어 봤자 – selbst wenn man es versucht, nutzlos",
+  "x": "아/어 봤자 wird an einen Verbstamm gehängt und sagt, dass selbst wenn jemand etwas tut, das Ergebnis nutzlos oder gering ist. 아 steht nach ㅏ oder ㅗ, sonst 어; 하다 wird zu 해 봤자. Der folgende Satz ist immer negativ oder pessimistisch: \"지금 가 봤자 가게는 이미 닫았을 거예요.\" (Selbst wenn du jetzt hingehst, ist der Laden schon zu.) \"화를 내 봤자 달라지는 건 없어요.\" (Sich aufzuregen ändert nichts.) Es ist gesprochen und etwas abschätzig; 봤자 bleibt unverändert, das Tempus steht also nicht daran. Schlichtes 아도/어도 ist neutral und erlaubt ein positives Ergebnis.",
+  "mw": [
+   "Nach 봤자 muss ein negatives Ergebnis folgen; ein hoffnungsvolles wie 'Sachen kaufen können' passt nicht.",
+   "봤자 ist bereits eine feste Form, daher ist das Vergangenheits-했자 falsch; der Stamm nimmt 아/어 und dann 봤자.",
+   "는데도 nennt eine reale Tatsache und kann hier nicht an 봐 gehängt werden; die hypothetische Vergeblichkeit braucht 아/어 봤자."
+  ],
+  "ow": {
+   "보려고": "보려고 heißt 'um zu versuchen' und nennt einen Zweck; es kann nicht ausdrücken, dass die Mühe vergeblich ist.",
+   "보자마자": "보자마자 heißt 'sobald man es tut' und kann daher keinen vergeblichen Versuch ausdrücken.",
+   "설명하": "설명하 ist ein unvollständiger Stamm; vor 봤자 braucht das 하다-Verb die Form 해, also 설명해.",
+   "설명한": "설명한 ist ein Vergangenheitsattribut und kann nicht vor 봤자 stehen; nötig ist die Verbindungsform 설명해.",
+   "설명하면": "설명하면 heißt 'wenn man erklärt' und kann nicht von 봤자 gefolgt werden; nimm 설명해 봤자.",
+   "듣어": "듣어 ignoriert die ㄷ-Unregelmäßigkeit, denn ㄷ wird vor Vokal zu ㄹ; richtig ist 들어.",
+   "들": "들 ist ein bloßer Stamm und kann nicht von 봤자 gefolgt werden; nötig ist die Verbindungsform 들어.",
+   "들은": "들은 ist ein Vergangenheitsattribut und kann nicht vor 봤자 stehen; nötig ist die Verbindungsform 들어.",
+   "돕어": "돕어 ignoriert die ㅂ-Unregelmäßigkeit; der Stamm 돕 wird vor 봤자 zu 도와.",
+   "도우어": "도우어 ist keine korrekte Form für 돕다; das ㅂ-unregelmäßige 돕다 wird hier zu 도와.",
+   "돕아": "돕아 ignoriert die ㅂ-Unregelmäßigkeit, denn 돕다 wird vor 아/어 zu 도와."
+  }
+ },
+ "instead-eun-daesine": {
+  "t": "-(으)ㄴ/는 대신(에) – anstelle von / als Ausgleich",
+  "x": "Drei Verwendungen. Nach einem Nomen heißt 대신(에) \"anstelle von\": \"커피 대신 녹차를 주세요.\" (Grünen Tee statt Kaffee, bitte.) Nach einem Verb heißt 는 대신(에) \"statt zu tun\" oder \"als Gegenleistung für\": \"제가 도와주는 대신 점심을 사 주세요.\" (Ich helfe, dafür lädst du mich zum Mittagessen ein.) Nach einem Adjektiv heißt 은/ㄴ 대신(에) Ausgleich, ein Nachteil, der durch einen Vorteil aufgewogen wird: \"방이 작은 대신 월세가 싸요.\" (Das Zimmer ist klein, dafür ist die Miete günstig.) Adjektive nehmen 은 nach Konsonant, ㄴ nach Vokal; ㅂ-unregelmäßige geben 운 (무거운 대신). Anders als 반면에, das nur kontrastiert, tauscht oder gleicht 대신 auch aus.",
+  "mw": [
+   "Vor 대신 steht kein 를; das Nomen steht direkt vor 대신, wie in 커피 대신.",
+   "작다 ist ein Adjektiv und nimmt 은 대신, nicht 는 대신; 는 gibt es nur bei Verben.",
+   "Ein Verbstamm wie 일하다 nimmt 는 대신, nicht 은 대신; 은 gehört zu Adjektiven."
+  ],
+  "ow": {
+   "반면에": "반면에 kontrastiert nur zwei Tatsachen und kann ein Nomen nicht ersetzen, daher braucht es hier 대신.",
+   "에 대해서": "에 대해서 heißt 'über' oder 'bezüglich' eines Themas, nicht 'anstelle von' oder 'als Ausgleich'.",
+   "는 대신": "는 대신 ist die Verbform; dieses Wort braucht die zu seinem Nomen oder Adjektivtyp passende Form.",
+   "는 반면에": "는 반면에 drückt schlichten Gegensatz aus, hier aber wird etwas als Gegenleistung oder anstelle von etwas anderem gegeben.",
+   "은 대신": "은 대신 ist die Adjektivform nach Konsonant; dieser Stamm ist ein Verb oder ein unregelmäßiger.",
+   "ㄴ 대신": "ㄴ 대신 hängt nur an Adjektivstämme auf Vokal und passt daher nicht zu diesem Stamm.",
+   "때문에": "때문에 bedeutet 'wegen' und nennt nach einem Nomen eine Ursache; es kann nicht 'anstelle dieses Nomens' ausdrücken.",
+   "처럼": "처럼 bedeutet 'wie' und vergleicht; es sagt nicht, dass eine Sache eine andere ersetzt."
+  }
+ },
+ "since-eun-ji": {
+  "t": "-(으)ㄴ 지 … 되다 – es ist … her, seit",
+  "x": "ㄴ 지 steht nach einem Verbstamm auf Vokal, 은 지 nach Konsonant; ㄹ-Stämme verlieren das ㄹ (만들다 → 만든 지), ㅂ/ㄷ-unregelmäßige Verben wandeln sich wie gewohnt (굽다 → 구운 지, 듣다 → 들은 지). Dann folgen eine Zeitangabe und 되다, 지나다 oder 넘다. \"한국어를 배운 지 일 년이 됐어요.\" (Ich lerne seit einem Jahr Koreanisch.) \"이사한 지 한 달이 지났어요.\" (Seit meinem Umzug ist ein Monat vergangen.) Für Nichtgetanes nimmt man 안 oder 못: \"안 만난 지 오래됐어요.\" (Wir haben uns lange nicht gesehen.) Das Zeitwort steht immer mit 되다, nicht mit -(으)ㄴ 적이 있다 oder -(으)ㄴ 후에.",
+  "mw": [
+   "-(으)ㄴ 적 heißt 'die Erfahrung gemacht haben'; die Zeit seit der Handlung zu zählen braucht -(으)ㄴ 지.",
+   "만들다 ist ein ㄹ-Stamm, das ㄹ fällt vor ㄴ weg; 만들은 ist keine gültige Form, sag 만든 지.",
+   "-(으)ㄴ 후에 heißt 'nachdem' und verbindet zwei Ereignisse; verstrichene Zeit mit 되다 braucht -(으)ㄴ 지."
+  ],
+  "ow": {
+   "은 적": "은 적 heißt 'hat es schon einmal getan'; verstrichene Zeit lässt sich damit nicht zählen, dafür braucht man 은 지.",
+   "은 후에": "은 후에 heißt 'nachdem' und verbindet Ereignisse; es steht nicht mit 되다 für verstrichene Zeit.",
+   "는 지": "는 지 ist ein eingebetteter 'ob'-Satz im Präsens; verstrichene Zeit braucht 은 지.",
+   "살은 지": "살은 지 behält das ㄹ von 살다; ㄹ-Stämme verlieren es vor ㄴ, also 산 지.",
+   "산 적": "산 적 heißt 'hat irgendwann einmal gewohnt'; die Jahre seit dem Umzug zu zählen braucht 산 지.",
+   "사는 지": "사는 지 heißt 'ob (jemand) wohnt'; verstrichene Zeit braucht die Vergangenheitsform 산 지.",
+   "만들은 지": "만들은 지 behält das ㄹ von 만들다; ㄹ-Stämme verlieren es vor ㄴ, also 만든 지.",
+   "만든 적": "만든 적 heißt 'hat es schon einmal gemacht'; die Zeit seit dem Backen zu zählen braucht 만든 지.",
+   "만든 후에": "만든 후에 heißt 'nach dem Machen'; es steht nicht mit 되다, um verstrichene Zeit zu zählen.",
+   "굽은 지": "굽은 ist die Form von 굽다 mit der Bedeutung 'krumm'; 굽다 'grillen' ist ㅂ-unregelmäßig und ergibt 구운 지.",
+   "구운 적": "구운 적 heißt 'hat schon einmal gegrillt'; die Minuten seit dem Grillen zu zählen braucht 구운 지.",
+   "구운 후에": "구운 후에 heißt 'nach dem Grillen'; es steht nicht mit 되다, um verstrichene Zeit zu zählen."
+  }
+ },
+ "upon-doing-da-boni": {
+  "t": "-다 보니(까) – als ich immer weitermachte …",
+  "x": "다 보니 (oder 다 보니까) wird direkt an den Verbstamm gehängt, ohne Tempuszeichen davor. Der erste Satz ist eine wiederholte oder andauernde Handlung, der zweite nennt ein Ergebnis oder eine Entdeckung daraus, meist in der Vergangenheit: \"매일 한국 드라마를 보다 보니 한국어가 늘었어요.\" (Weil ich ständig Dramen schaute, wurde mein Koreanisch besser.) \"이야기하다 보니 열두 시가 됐어요.\" (Beim Reden merkte ich, dass es zwölf Uhr war.) Der zweite Satz ist eine Tatsachenaussage, kein Befehl oder Vorschlag. Für ein künftiges oder allgemeines Ergebnis nimmt man 다 보면 (wenn man weitermacht).",
+  "mw": [
+   "다 보니 hängt am bloßen Stamm; ein Vergangenheits-았 vor 다 ist falsch, also 보다 보니.",
+   "다 보면 heißt 'wenn man weitermacht' und weist in die Zukunft; ein bereits erreichtes Ergebnis braucht 다 보니.",
+   "Der zweite Satz muss ein Ergebnis als Tatsache nennen; das höfliche Honorativ-세요 ist falsch, also 갔어요."
+  ],
+  "ow": {
+   "다 보면": "다 보면 heißt 'wenn man weitermacht' und blickt in die Zukunft; ein bereits erreichtes Ergebnis braucht 다 보니.",
+   "았다 보니": "다 보니 nimmt nie ein Vergangenheits-았 in sich auf; der Stamm hängt direkt daran, wie in 보다 보니.",
+   "다 봐서": "다 봐서 ist nicht das Muster für 'als ich so weitermachte, merkte ich'; die Entdeckung braucht 다 보니(까) mit 보니."
+  }
+ },
+ "will-so-eul-teni-kka": {
+  "t": "-(으)ㄹ 테니까 – ich werde …, also / da vermutlich",
+  "x": "을 테니까 steht nach Stämmen mit Endkonsonant, ㄹ 테니까 nach Vokalstämmen; ein ㄹ-Stamm nimmt nur 테니까, ㅂ/ㄷ-unregelmäßige wandeln sich zuerst (추울, 들을). Es nennt einen vorausblickenden Grund. Mit 'ich' als Subjekt drückt es die eigene Absicht aus: \"제가 짐을 가져갈 테니까 먼저 가세요.\" (Ich trage das Gepäck, gehen Sie schon vor.) Bei anderen Subjekten ist es eine feste Vermutung: \"내일은 비가 올 테니까 우산을 가져가세요.\" (Morgen regnet es vermutlich, nehmen Sie einen Schirm mit.) Der nächste Satz ist meist Befehl, Vorschlag oder Versprechen. Schlichtes -(으)니까 nennt eine Tatsache, -(으)ㄹ 텐데 lässt den Satz offen.",
+  "mw": [
+   "서 kann nicht von einem Befehl gefolgt werden; um vor 가세요 die eigene Absicht als Grund zu nennen, braucht man 가져갈 테니까.",
+   "춥다 ist ㅂ-unregelmäßig, also wird der Stamm vor 을 zu 추우 und die Form ist 추울 테니까, nicht 춥을 테니까.",
+   "Präsens 는 kann nicht vor 테니까 stehen; die Vermutung über morgen braucht die Zukunftsform 올 테니까."
+  ],
+  "ow": {
+   "수": "수 steht in -(으)ㄹ 수 있다 (können); es kann keinen Grund vor einem Befehl nennen, dafür braucht man 테니까.",
+   "뿐": "뿐 heißt nach -(으)ㄹ 'nur'; es kann keinen Grund vor einem Befehl nennen, dafür braucht man 테니까.",
+   "줄": "줄 steht in -(으)ㄹ 줄 알다 (wissen, wie man etwas tut); es kann keinen Grund nennen, dafür braucht man 테니까.",
+   "춥을 테니까": "춥을 테니까 ignoriert die ㅂ-Unregelmäßigkeit; richtig ist 추울 테니까.",
+   "추울 뿐": "추울 뿐 heißt 'nur kalt' und nennt keinen Grund; ein Grund vor einem Befehl braucht 추울 테니까.",
+   "듣을 테니까": "듣을 테니까 ignoriert die ㄷ-Unregelmäßigkeit; richtig ist 들을 테니까.",
+   "들을 뿐": "들을 뿐 heißt 'nur zuhören' und nennt keinen Grund; meine Absicht auszudrücken braucht 들을 테니까."
   }
  }
 }

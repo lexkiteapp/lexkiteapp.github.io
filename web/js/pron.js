@@ -61,6 +61,15 @@
       <ellipse cx="${tx}" cy="${ty + open / 3}" rx="18" ry="6" fill="#fb7185" opacity=".9"/>
       ${lines.map((l, i) => `<text x="100" y="${170 + i * 14}" text-anchor="middle" class="tl-ax">${esc(l)}</text>`).join('')}</svg>`;
   }
+  // Ảnh mặt cắt khoang miệng 44 âm (owner giao 13/12): WebP 480 px ở kho media (kind img → lexkite-media-4), gốc 1024 px ở lexkite-native-snapshots/pron-mouth. Không vào repo chính (size-guard); tải lười, lỗi → hình vẽ bằng mã.
+  // Số thứ tự theo bản prompt gốc (khác thứ tự sounds.js ở aʊ/əʊ và h/tʃ/dʒ) → tra theo id âm.
+  const MOUTH_NN = { 'iː': 1, 'ɪ': 2, e: 3, 'æ': 4, 'ɑː': 5, 'ɒ': 6, 'ɔː': 7, 'ʊ': 8, 'uː': 9, 'ʌ': 10, 'ɜː': 11, 'ə': 12, 'eɪ': 13, 'aɪ': 14, 'ɔɪ': 15, 'aʊ': 16, 'əʊ': 17, 'ɪə': 18, 'eə': 19, 'ʊə': 20, p: 21, b: 22, t: 23, d: 24, k: 25, 'ɡ': 26, f: 27, v: 28, 'θ': 29, 'ð': 30, s: 31, z: 32, 'ʃ': 33, 'ʒ': 34, h: 35, 'tʃ': 36, 'dʒ': 37, m: 38, n: 39, 'ŋ': 40, l: 41, r: 42, w: 43, j: 44 };
+  const MOUTH_CDN = 'https://lexkiteapp.github.io/lexkite-media-4/pron/mouth/';
+  const mouthPic = (x, m) => {
+    const n = MOUTH_NN[x.id], fb = mouthSvg(m) || `<div style="font-size:3.5rem">${x.emoji}</div>`;
+    return n ? `<div class="mouth-pic" data-fb="${esc(fb)}"><img class="mouth-img" style="display:block;width:100%;max-width:220px;height:auto;margin:0 auto;border-radius:16px;background:#fcf3e8" src="${MOUTH_CDN}${String(n).padStart(2, '0')}.webp" width="480" height="480" loading="lazy" decoding="async" alt="${esc(t('Khẩu hình') + ' ' + x.ipa)}"></div>` : fb;
+  };
+  const mouthFallback = root => $$('.mouth-pic img', root).forEach(im => { const f = () => { const b = im.parentNode; if (b && b.dataset.fb != null) b.outerHTML = b.dataset.fb; }; im.addEventListener('error', f, { once: true }); if (im.complete && !im.naturalWidth) f(); });
   const placeVi = k => ({ lips: t('hai môi'), teeth: t('môi – răng'), 'tongue-teeth': t('lưỡi – răng'), ridge: t('lợi trên'), 'post-ridge': t('sau lợi'), palate: t('vòm miệng'), back: t('cuống lưỡi'), throat: t('thanh hầu'), 'lips-back': t('môi + ngạc mềm') })[k];
   const mannerVi = (k, lat) => lat ? t('âm tiếp cận bên') : ({ stop: t('âm tắc'), fricative: t('âm xát'), affricate: t('âm tắc – xát'), nasal: t('âm mũi'), approximant: t('âm tiếp cận') })[k];
 
@@ -79,7 +88,7 @@
             <div class="row" style="margin-top:.4rem">${m.voiced != null ? `<span class="chip" style="background:rgba(255,255,255,.2);color:#fff">${m.voiced ? t('hữu thanh (rung cổ)') : t('vô thanh (không rung)')}</span>` : ''}${m.long && !m.to ? `<span class="chip" style="background:rgba(255,255,255,.2);color:#fff">${t('âm dài ː')}</span>` : ''}${m.to ? `<span class="chip" style="background:rgba(255,255,255,.2);color:#fff">${t('nguyên âm đôi')}</span>` : ''}${m.place ? `<span class="chip" style="background:rgba(255,255,255,.2);color:#fff">${placeVi(m.place) || m.place}</span><span class="chip" style="background:rgba(255,255,255,.2);color:#fff">${mannerVi(m.manner, m.lateral) || m.manner || ''}</span>${m.aspirated ? `<span class="chip" style="background:rgba(255,255,255,.2);color:#fff">${t('bật hơi đầu từ')}</span>` : ''}` : ''}</div></div></div>
           <p style="margin:.8rem 0 0;opacity:.95">${esc(L(x, 'how'))}</p>
         </div>
-        <div class="card" style="text-align:center">${mouthSvg(m) || `<div style="font-size:3.5rem">${x.emoji}</div>`}</div>
+        <div class="card" style="text-align:center">${mouthPic(x, m)}</div>
       </div>
       ${x.rules ? `<div class="card"><h3>📋 ${t('Quy tắc')}</h3><div class="grid g3">${x.rules.map(r => `<div class="sortbox"><b style="font-size:1.2rem">${esc(r.label)}</b><div class="small muted">${esc(r.when)}</div><div class="row center" style="margin-top:.4rem">${(r.ex || []).map(w => `<button class="chip" data-speak="${esc(w)}" style="border:0;cursor:pointer">🔊 ${esc(w)}</button>`).join('')}</div></div>`).join('')}</div></div>` : ''}
       <div class="grid g2" style="margin-top:1rem">
@@ -111,6 +120,7 @@
       <div class="row between" style="margin-top:1rem">${prev ? `<a class="btn" href="#/pron/${encodeURIComponent(prev.id)}">← ${esc(prev.ipa)}</a>` : '<span></span>'}${next ? `<a class="btn primary" href="#/pron/${encodeURIComponent(next.id)}">${esc(next.ipa)} →</a>` : `<a class="btn primary" href="#/pron">${t('Về thư viện')}</a>`}</div>`;
     if (innerWidth < 700) $('#pHead').style.gridTemplateColumns = '1fr';
     App.bindCommon();
+    mouthFallback(view);
     $$('[data-slow]').forEach(b => b.onclick = () => tts(b.dataset.slow, accent(), 0.55));
     setTimeout(() => speak(x.words[0].w, accent()), 300);
 

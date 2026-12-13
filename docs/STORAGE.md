@@ -38,6 +38,15 @@ Tệp đã đặt không bao giờ dời; Worker dò mọi kho nên URL không �
 - `native/snapshots.lock.json` ghim repo + commit + số ảnh + sha256 danh sách. `node scripts/native/pull-baselines.mjs` tải về đường dẫn cũ (bỏ qua nếu đã khớp; `--check` kiểm cục bộ; `--push` đẩy ảnh mới lên kho + cập nhật lock). native-ios/android/visual gọi nó đầu job.
 - Lịch sử git không viết lại (§3): blob PNG cũ vẫn trong lịch sử.
 
+## 2c0. Bộ kho ngoài theo khoá (01→13/12/2026, size-guard đỏ: cây 616,5 MB > 600)
+- Cây tăng ~9 MB/ngày (516,9 MB 2/12 → 616,5 MB 13/12: extension/app/cpack, web/cinema/bg, content/target/ko…). Dời tệp KHÔNG chạy ở runtime sang `lexkiteapp/lexkite-native-snapshots` (`assets/<bộ>/`): `cinema-bg` (web/cinema/bg, 13,4 MB) · `stitch-v3` (brand/stitch/v3, 12,6 MB).
+- Khoá `infra/offrepo.lock.json` (commit + số tệp + sha256 danh sách tệp). `node scripts/media/offrepo.mjs pull|check|push [bộ]`; thư mục gitignore. Gate `cinema-bg.mjs` và workflow stitch-quality-qc tải trước khi chấm – tải lỗi/lệch sha256 = ĐỎ (không bỏ qua). Kho ngoài là bản sao off-site (docs/BACKUP.md).
+- Lô 2 (13/12): `stitch-v2-png` (brand/stitch/v2/**/*.png, 102 ảnh ~8,7 MB; bộ có `ext` chỉ dời đuôi đó, HTML/JSON giữ ở repo chính); workflow stitch-refs-qc tải trước khi chấm. Ảnh Stitch mới: nhập vào thư mục → `node scripts/media/offrepo.mjs push stitch-v2-png` → commit lock.
+- Đo sau dời: xem số trong PR; nếu cây vẫn > 585 MB → lô kế (review-queue 4,4 MB, teacher nhân đôi ở extension/app ~7 MB, brand/stitch/v2 png 8,3 MB).
+
+## 2c2. Cổng cảnh báo tốc độ tăng (13/12)
+`storage-watch` (hằng tuần) chạy `scripts/ci/tree-growth.mjs`: đo tổng blob HEAD, so mốc ≥ 6 ngày trước trong `infra/tree-size-history.json` (seed 2/12→13/12: 516,9 → 616,5 MB ≈ 9 MB/ngày); > 3 MB/ngày → issue `tree-growth` (tự cập nhật/đóng), KHÔNG đỏ main. Test `scripts/test/tree-growth.mjs`. Trần cứng vẫn do size-guard (585 cảnh báo / 600 đỏ).
+
 ## 2c. Báo cáo lô nội dung nén gzip (05/12, #3122)
 - Cây chạm 599 MB: `content/target/<tl>/core-NN.report.json` (65 MB, 214 tệp) → `.report.json.gz` (17 MB, sha256 giải nén khớp bản gốc). Đọc/ghi qua `readReport`/`writeReport` (`scripts/target/lib.mjs`); xem tay: `gzip -dc <tệp> | less`. Script mới KHÔNG ghi báo cáo thô vào repo.
 
@@ -76,6 +85,11 @@ Thay thế ít rủi ro hơn: repo mới từ ảnh chụp cây (không lịch s
 - GitHub khuyến nghị ≤ 1 GB/kho Pages: **lexkite-media ≈ 1,8 GB, lexkite-media-2 ≈ 2,3 GB** đã vượt (media-4 ≈ 0,2 GB). Chỉ là khuyến nghị; đừng thêm tệp lớn vào m1/m2, mở kho mới trước khi dời.
 - Rà cây tệp m1/m2/m4: không thấy khoá/bí mật; mỗi khoá deploy ghi chỉ thuộc một kho. Nhánh `main` **chưa** chặn force-push/xoá (miễn phí cho repo public, chờ chủ cho phép).
 - Ảnh gốc (release nháp `city-s01-originals`, `city-s02-originals`, `city-s04-originals`, `city-s06-originals`, `vimg-muse-originals`) chép sang Hugging Face private `originals/<tag>/` (`offsite-sync`, không bao giờ xoá; hạn mức private miễn phí 100 GB).
+
+## 2c. Hình khẩu hình 44 âm IPA (13/12/2026)
+- Gốc 1024 px (PNG, ~40 MB) + prompt: `lexkiteapp/lexkite-native-snapshots/pron-mouth/` (ipa-01…44.png; đánh số theo prompt: aʊ=16, əʊ=17, h=35, tʃ=36, dʒ=37 – khác thứ tự `cpack/pron/sounds.js`, tra theo id ở `MOUTH_NN` trong `web/js/pron.js`).
+- Bản nhẹ WebP 480 px (q70, ≤ 17 KB, tổng 674 KB): `lexkite-media-4/pron/mouth/NN.webp` → app tải thẳng Pages `https://lexkiteapp.github.io/lexkite-media-4/pron/mouth/NN.webp` (R2 đang frozen nên media.lexkite.com/m4 chưa có; đẩy bằng `scripts/media/push.mjs --kind img`). KHÔNG vào repo chính.
+- App: `pron.js` tải lười ảnh ở màn bài âm; lỗi/chưa có (CDN chưa chép) → tự về hình SVG vẽ bằng mã (`mouthSvg`).
 
 ## 8. Âm thanh -s3 (giọng tự nhiên, LX-1016 – 13/12/2026; nguồn: docs/TTS-BENCH.md)
 - 71.345 câu × mp3 mono 24 kHz 64 kbps (8 KB/giây): trung bình 2,6–4 giây/câu ≈ 21–32 KB → **ước ≈ 1,5–2,3 GB** (tầng 0 ví dụ 19.540 câu ≈ 0,4–0,6 GB · tầng 1–2 23.605 câu ≈ 0,5–0,75 GB · tầng 3 28.200 câu ≈ 0,6–0,9 GB). Đo lại sau tầng 0 bằng dung lượng thật.

@@ -6,7 +6,7 @@ on:
   schedule:
     - cron: '41 3 * * 1'
 concurrency: { group: storage-watch, cancel-in-progress: false }
-permissions: { contents: write }
+permissions: { contents: write, issues: write }   # issues: cổng cảnh báo tốc độ tăng cây (tree-growth)
 jobs:
   watch:
     runs-on: ubuntu-latest
@@ -31,6 +31,22 @@ jobs:
         if: ${{ steps.lease.outputs.skip != '1' }}
         env: { GITHUB_TOKEN: '${{ github.token }}', LEXKITE_DRIVE_CLI_KEY: '${{ secrets.LEXKITE_DRIVE_CLI_KEY }}' }
         run: node scripts/footage/repo-size.mjs --alert-gb 2
+      # §2c2 (13/12): cổng CẢNH BÁO tốc độ tăng cây repo chính – > 3 MB/ngày (so mốc ≥ 6 ngày trước, infra/tree-size-history.json) → issue `tree-growth`; KHÔNG làm đỏ main (trần 585/600 MB do size-guard giữ)
+      - name: Tốc độ tăng cây repo (cảnh báo > 3 MB/ngày)
+        id: growth
+        if: ${{ always() && steps.lease.outputs.skip != '1' }}
+        env: { GH_TOKEN: '${{ github.token }}', REPO: '${{ github.repository }}', RUN_URL: '${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}' }
+        run: |
+          node scripts/ci/tree-growth.mjs --max-per-day 3
+          gh label create tree-growth --color FBCA04 --description "cây repo chính tăng > 3 MB/ngày (storage-watch)" --repo "$REPO" 2>/dev/null || true
+          n=$(gh issue list --repo "$REPO" --label tree-growth --state open --json number --jq '.[0].number // empty')
+          if [ "$(grep '^over=' "$GITHUB_OUTPUT" | tail -1 | cut -d= -f2)" = 1 ]; then
+            R=$(grep '^rate=' "$GITHUB_OUTPUT" | tail -1 | cut -d= -f2); T=$(grep '^tree_mb=' "$GITHUB_OUTPUT" | tail -1 | cut -d= -f2)
+            title="Cây repo chính tăng ${R} MB/ngày (> 3) – nay ${T} MB"
+            body="Cây repo chính tăng **${R} MB/ngày** (ngưỡng cảnh báo 3), hiện ${T} MB (trần 600 MB, cảnh báo 585 MB). Tìm thư mục tăng nhanh: so \`git ls-tree -r -l\` hai mốc (docs/STORAGE.md §2c2); nhị phân mới → kho ngoài (scripts/media/offrepo.mjs, infra/offrepo.lock.json). Lượt đo: $RUN_URL"
+            if [ -n "$n" ]; then gh issue edit "$n" --repo "$REPO" --title "$title" --body "$body"; else gh issue create --repo "$REPO" --label tree-growth --title "$title" --body "$body"; fi
+          elif [ -n "$n" ]; then gh issue close "$n" --repo "$REPO" --comment "Tốc độ tăng ≤ 3 MB/ngày – tự đóng."; fi
+          bash scripts/ci/push-main.sh "storage-watch: lịch sử kích thước cây repo" infra/tree-size-history.json
       - name: Dự báo lưu trữ kho 20k + đo từng repo/kho media (cảnh báo ≥ 70 %, Quản trị › Lưu trữ – docs/STORAGE.md)
         if: ${{ always() && steps.lease.outputs.skip != '1' }}
         env: { GITHUB_TOKEN: '${{ github.token }}' }
