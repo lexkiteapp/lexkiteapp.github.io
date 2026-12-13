@@ -3,6 +3,9 @@
 # Giấy phép: chỉ engine cho dùng thương mại (docs/TTS-BENCH.md §Giấy phép). Ma trận ≤ 6 job song song → chừa ≥ 16 runner (docs/CI-RUNNERS.md).
 name: TTS bench (giọng tự nhiên)
 on:
+  push:   # TẠM (nhánh thử, gỡ trước khi gộp): workflow chưa có trên main nên chưa dispatch được
+    branches: [tts-bench-1016]
+    paths: ['scripts/tts-bench/**', '.github/workflows/tts-bench.yml']
   workflow_dispatch:
     inputs:
       engines: { description: 'Danh sách engine (cách nhau dấu phẩy)', default: 'kokoro,piper,kitten,styletts2,chatterbox,melo' }
@@ -15,7 +18,7 @@ jobs:
     outputs: { engines: '${{ steps.p.outputs.engines }}' }
     steps:
       - id: p
-        env: { E: '${{ github.event.inputs.engines }}' }
+        env: { E: "${{ github.event.inputs.engines || 'kokoro,piper,kitten,styletts2,chatterbox,melo' }}" }
         run: |
           [[ "$E" =~ ^[a-z0-9,]+$ ]] || { echo "engines không hợp lệ"; exit 1; }
           echo "engines=$(echo "$E" | tr ',' '\n' | grep -v '^$' | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
