@@ -1,13 +1,13 @@
 {
  "tl": "ko",
- "points": 210,
- "migrated": 210,
- "passing": 210,
+ "points": 220,
+ "migrated": 220,
+ "passing": 220,
  "notMigrated": 0,
  "exercises": {
   "rule": "≥ 8 bài, ≥ 7 dạng (chỉ báo cáo – máy bài tập ko mới có dạng cloze)",
   "met": 0,
-  "ofMigrated": 210,
+  "ofMigrated": 220,
   "typesAvailable": [
    "cloze"
   ]
@@ -222,7 +222,17 @@
   "no-sooner-gi-ga-museopge",
   "or-deunji",
   "tell-me-damyeonseo",
-  "whether-eulkka-malkka"
+  "whether-eulkka-malkka",
+  "depends-gi-narumida",
+  "do-then-switch-assda-ga",
+  "even-joecha",
+  "every-time-eul-ttaemada",
+  "if-i-do-jani",
+  "might-eul-su-do-itda",
+  "on-the-way-neun-gire",
+  "rather-than-eul-ba-eneun",
+  "realization-neun-gunyo",
+  "to-the-extent-eul-jeongdoro"
  ],
  "errors": 0
 }

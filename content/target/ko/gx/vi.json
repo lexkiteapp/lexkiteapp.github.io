@@ -4211,5 +4211,295 @@
    "산 말까": "Đây không phải dạng hợp lệ; cấu trúc là -(으)ㄹ까 말까, gồm thân động từ cộng ㄹ까 rồi 말까.",
    "만든 말까": "Đây không phải dạng hợp lệ; cấu trúc là -(으)ㄹ까 말까, gồm thân động từ cộng ㄹ까 rồi 말까."
   }
+ },
+ "depends-gi-narumida": {
+  "t": "-기 나름이다 – tùy cách làm",
+  "x": "Gắn 기 나름이다 vào thân động từ để nói kết quả tùy thuộc vào cách ai đó làm hành động: 생각하다 → 생각하기 나름이에요. Trước 기 không có thì hay ㄴ/는, và động từ bất quy tắc giữ nguyên thân từ điển (만들기, 듣기, 짓기). \"행복은 생각하기 나름이에요.\" (Hạnh phúc tùy vào cách bạn nghĩ.) \"맛은 만들기 나름이에요.\" (Hương vị tùy vào cách bạn làm.) Với yếu tố đơn thuần dùng N에 달려 있다 ('tùy thuộc vào N'), như \"성공은 노력에 달려 있어요.\" (Thành công tùy thuộc vào nỗ lực.) Muốn nói 'đúng như bạn làm' thì dùng -는 대로, không dùng 기 나름이다.",
+  "mw": [
+   "기 gắn vào thân từ trần; 생각하는 나름이다 là sai, nên dùng 생각하기 나름이에요.",
+   "ㄹ vẫn giữ trước 기, nên 만들으기 không hợp lệ; dạng đúng là 만들기 나름이에요.",
+   "Dạng quá khứ như 키운 không đứng trước 나름이다 được; dùng 키우기 나름이에요."
+  ],
+  "ow": {
+   "생각하는": "생각하는 là dạng định ngữ và không đứng trước 나름이다 được; cần 기, thành 생각하기.",
+   "생각한": "생각한 là định ngữ quá khứ và không đứng trước 나름이다 được; dạng đúng là 생각하기.",
+   "생각하면": "생각하면 nghĩa là 'nếu nghĩ'; không điền được vào mẫu 기 나름이다, vốn cần 생각하기.",
+   "키운": "키운 là dạng định ngữ quá khứ và không đứng trước 나름이다 được; cần 키우기.",
+   "키우는": "키우는 là dạng định ngữ và không đứng trước 나름이다 được; mẫu này cần 키우기.",
+   "키워서": "키워서 nghĩa là 'nuôi nên'; không đứng trước 나름이라고 được, vốn cần 키우기.",
+   "만들으기": "만들으기 thêm 으 thừa sau ㄹ; 만들다 chỉ nhận 기, thành 만들기.",
+   "만드기": "만드기 bỏ ㄹ sai trước 기; ㄹ vẫn giữ, thành 만들기.",
+   "만든": "만든 là định ngữ quá khứ và không đứng trước 나름이에요 được; dùng 만들기.",
+   "들기": "들기 đổi ㄷ thành ㄹ sai; sự thay đổi chỉ xảy ra trước nguyên âm, nên dùng 듣기.",
+   "들으기": "들으기 thêm 으 trước 기, nhưng 기 không cần nguyên âm nối; dạng đúng là 듣기.",
+   "들었기": "들었기 thêm dấu quá khứ, nhưng 기 나름이다 nhận thân từ trần 듣기.",
+   "쓰는": "쓰는 là dạng định ngữ và không đứng trước 나름이라서 được; mẫu này cần 쓰기.",
+   "쓴": "쓴 là định ngữ quá khứ và không đứng trước 나름이라서 được; mẫu này cần 쓰기.",
+   "써서": "써서 nghĩa là 'dùng nên'; không điền được vào mẫu 기 나름이다, vốn cần 쓰기.",
+   "지기": "지기 bỏ ㅅ của 짓다 sai; ㅅ chỉ rụng trước nguyên âm, nên dùng 짓기.",
+   "지으기": "지으기 áp dụng biến đổi ㅅ trước 기, nhưng 기 bắt đầu bằng phụ âm, nên dùng 짓기.",
+   "짓는": "짓는 là dạng định ngữ và không đứng trước 나름이라서 được; mẫu này cần 짓기."
+  }
+ },
+ "do-then-switch-assda-ga": {
+  "t": "-았다가/-었다가 – làm rồi (kết quả bị đảo ngược)",
+  "x": "Gắn 았다가 sau thân từ kết thúc bằng ㅏ hoặc ㅗ, và 었다가 sau các thân khác, với chủ ngữ không đổi: 가다 → 갔다가, 사다 → 샀다가, 입다 → 입었다가, 켜다 → 켰다가, 쓰다 → 썼다가. Hành động đầu đã xong, rồi hành động sau đảo ngược, hủy bỏ hoặc trái ngược với nó. \"옷을 샀다가 환불했어요.\" (Tôi mua quần áo, nhưng rồi trả lại.) \"불을 켰다가 껐어요.\" (Tôi bật đèn rồi tắt.) -다가 đơn thuần nghĩa là bị gián đoạn khi hành động đang diễn ra, nên không hợp ở đây.",
+  "mw": [
+   "Hành động đầu đã xong, nên dùng 샀다가 với 았/었 quá khứ, không phải 사다가 đơn thuần.",
+   "켜다 rút gọn với 었 thành 켰, nên 켜었다가 sai; dạng đúng là 켰다가.",
+   "Không đặt 는/ㄴ hiện tại trước 다가 ở đây; dùng 았/었, như 입었다가, cho hành động đã xong."
+  ],
+  "ow": {
+   "사다가": "사다가 thiếu dấu quá khứ; nó nghĩa là 'đang giữa lúc mua', không phải mua xong.",
+   "산다가": "산다가 đặt ㄴ hiện tại trước 다가, điều không bao giờ xảy ra; mua xong là 샀다가.",
+   "살다가": "살다가 đến từ 살다 'sống', nên nghĩa là 'đang sống thì', không phải mua.",
+   "열면서": "열면서 nghĩa là 'vừa mở vừa', diễn tả hành động đồng thời, không phải hành động bị hoàn tác.",
+   "열으다가": "열으다가 thêm 으 thừa vào 열다; thân vẫn là 열, dạng đúng là 열었다가.",
+   "열었어서": "열었어서 không phải đuôi từ hợp lệ; 어서 không bao giờ theo sau 었 quá khứ, nên dùng 열었다가.",
+   "키었다가": "키었다가 là cách viết sai của 켜다; dạng rút gọn đúng là 켰다가.",
+   "켜었다가": "켜었다가 không rút gọn nguyên âm; 켜다 cộng 었 phải thành 켰다가.",
+   "켠다가": "켠다가 đặt ㄴ hiện tại trước 다가, điều không bao giờ xảy ra; dạng đúng là 켰다가.",
+   "쓰었다가": "쓰었다가 bỏ qua việc rụng ㅡ; 쓰다 cộng 었 phải thành 썼다가.",
+   "쓴다가": "쓴다가 đặt ㄴ hiện tại trước 다가, điều không bao giờ xảy ra; dạng đúng là 썼다가.",
+   "쓸다가": "쓸다가 đến từ 쓸다 'quét', không phải 쓰다, nên làm đổi nghĩa.",
+   "가았다가": "가았다가 không gộp 가 và 았; dạng gộp đúng là 갔다가.",
+   "간다가": "간다가 đặt ㄴ hiện tại trước 다가, điều không bao giờ xảy ra; dạng đúng là 갔다가.",
+   "갔는다가": "갔는다가 thêm 는 thừa sau 갔 quá khứ; 다가 gắn trực tiếp, thành 갔다가.",
+   "벗어었다가": "벗어었다가 chèn 어 hai lần; thân nhận 었 trực tiếp, thành 벗었다가.",
+   "벗은다가": "벗은다가 trộn định ngữ quá khứ 은 với 다가, điều không bao giờ xảy ra; dùng 벗었다가.",
+   "벗었다고": "벗었다고 là đuôi trích dẫn, không phải đuôi nối nghĩa 'cởi rồi thì'; dùng 벗었다가."
+  }
+ },
+ "even-joecha": {
+  "t": "조차 – ngay cả (trường hợp cực đoan)",
+  "x": "Gắn 조차 trực tiếp vào danh từ: 이름 → 이름조차, 한 잔 → 한 잔조차. Với động từ, thêm 기 trước: 일어나기조차. Sau 에게 nó đứng cuối: 가족에게조차. Nó bỏ 이/가 và 을/를, và cần vế cuối phủ định hoặc diễn tả sự khó khăn. \"이름조차 몰라요.\" (Tôi không biết ngay cả tên.) \"가족에게조차 말하지 못했어요.\" (Tôi không thể nói ngay cả với gia đình.) \"일어나기조차 힘들어요.\" (Ngay cả việc ngồi dậy cũng khó.) Dùng trang trọng và trong văn viết. Đừng bao giờ dùng trong câu khẳng định thông thường.",
+  "mw": [
+   "조차 cần vế cuối phủ định hoặc khó khăn, nên câu khẳng định là sai; dùng 못 마셨어요.",
+   "조차 thay cho 이/가, nên 이름이조차 sai và 이름조차 mới đúng.",
+   "조차 đứng sau trợ từ 에게, nên thứ tự là 가족에게조차, không phải 가족조차에게."
+  ],
+  "ow": {
+   "이름이조차": "이름이조차 chồng trợ từ chủ ngữ 이 trước 조차; dạng đúng là 이름조차.",
+   "이름마다": "이름마다 nghĩa là 'với mỗi cái tên'; không có nghĩa 'ngay cả tên'.",
+   "이름처럼": "이름처럼 nghĩa là 'như cái tên'; không đánh dấu được ví dụ cực đoan.",
+   "가족조차에게": "가족조차에게 đặt 조차 trước 에게; thứ tự đúng là 가족에게조차.",
+   "가족에게서조차": "가족에게서조차 đánh dấu nguồn ('từ gia đình'), nhưng động từ cần người nhận: 가족에게조차.",
+   "가족에게마다": "가족에게마다 nghĩa là 'với mỗi người trong gia đình'; không có nghĩa 'ngay cả với gia đình'.",
+   "한 잔마다": "한 잔마다 nghĩa là 'với mỗi ly'; không có nghĩa 'không một ly nào'.",
+   "한 잔이조차": "한 잔이조차 chồng trợ từ chủ ngữ 이 trước 조차; dạng đúng là 한 잔조차.",
+   "한 잔처럼": "한 잔처럼 nghĩa là 'như một ly'; không diễn tả được 'không một ly nào'.",
+   "전문가가조차": "전문가가조차 chồng trợ từ chủ ngữ 가 trước 조차; dạng đúng là 전문가조차.",
+   "전문가에게": "전문가에게 nghĩa là 'cho chuyên gia'; không hợp với nghĩa ví dụ cực đoan ở đây.",
+   "전문가끼리": "전문가끼리 nghĩa là 'giữa các chuyên gia'; không có nghĩa 'ngay cả chuyên gia'.",
+   "우산이조차": "우산이조차 chồng trợ từ chủ ngữ 이 trước 조차; dạng đúng là 우산조차.",
+   "우산조차가": "우산조차가 thêm 가 sau 조차; ở đây 조차 đứng một mình, nên dùng 우산조차.",
+   "우산마다": "우산마다 nghĩa là 'mỗi cái ô'; không có nghĩa 'không có nổi một cái ô'.",
+   "일어나조차": "일어나조차 bỏ qua 기; động từ cần 기 trước 조차, thành 일어나기조차.",
+   "일어나서조차": "일어나서조차 dùng đuôi nối 서; 조차 cần danh từ hóa 일어나기조차.",
+   "일어나는조차": "일어나는조차 để định ngữ trần mà không có danh từ; phải là 일어나기조차."
+  }
+ },
+ "every-time-eul-ttaemada": {
+  "t": "-(으)ㄹ 때마다 – mỗi khi",
+  "x": "Gắn ㄹ 때마다 vào thân từ kết thúc bằng nguyên âm và 을 때마다 vào thân có patchim: 보다 → 볼 때마다, 먹다 → 먹을 때마다. Thân ㄹ chỉ giữ ㄹ (만들다 → 만들 때마다), còn động từ bất quy tắc ㄷ thì biến đổi (듣다 → 들을 때마다). Mệnh đề chính nêu kết quả mang tính thói quen ở hiện tại hoặc quá khứ, không phải một sự kiện đơn lẻ. \"볼 때마다 웃어요.\" (Mỗi lần nhìn thấy, tôi đều cười.) \"갈 때마다 비가 왔어요.\" (Lần nào đi cũng mưa.) Dùng được với cả động từ lẫn tính từ (힘들 때마다, mỗi khi vất vả). Đừng nhầm với ㄹ 때 (khi), chỉ một dịp duy nhất.",
+  "mw": [
+   "듣다 là ㄷ bất quy tắc, nên 듣을 때마다 sai; trước nguyên âm nó thành 들을 때마다.",
+   "Động từ thân ㄹ như 만들다 không thêm 을, nên 만들을 때마다 sai; nói 만들 때마다.",
+   "때까지 nghĩa là 'cho đến khi' và không diễn tả sự lặp lại; dùng 때마다 cho 'mỗi khi'."
+  ],
+  "ow": {
+   "보을 때마다": "보을 không phải một dạng; sau thân nguyên âm 보- đuôi là ㄹ, thành 볼 때마다.",
+   "보면 때마다": "보면 때마다 trộn 면 'nếu' với 마다; mẫu này cần 볼 때마다.",
+   "볼 때까지": "볼 때까지 nghĩa là 'cho đến lúc nhìn', không phải 'mỗi lần nhìn'.",
+   "만들을 때마다": "만들을 thêm 을 vào thân ㄹ; động từ thân ㄹ chỉ nhận 때마다 sau khi bỏ 을, nên dùng 만들 때마다.",
+   "만들어서 때마다": "만들어서 때마다 không phải một mẫu; 마다 theo sau 때, thành 만들 때마다.",
+   "만들 때까지": "만들 때까지 nghĩa là 'cho đến khi cô ấy làm', làm mất nghĩa thói quen.",
+   "듣을 때마다": "듣을 bỏ qua biến đổi ㄷ bất quy tắc; trước nguyên âm 듣다 thành 들을 때마다.",
+   "들으면 때마다": "들으면 때마다 trộn 면 'nếu' với 마다; mẫu này cần 들을 때마다.",
+   "들을 때까지": "들을 때까지 nghĩa là 'cho đến khi tôi nghe', không phải 'mỗi lần tôi nghe'.",
+   "가을 때마다": "가을 nghĩa là 'mùa thu'; dạng động từ là 갈 때마다.",
+   "가면 때마다": "가면 때마다 trộn 면 'nếu' với 마다; mẫu này cần 갈 때마다.",
+   "갈 때까지": "갈 때까지 nghĩa là 'cho đến khi tôi đi', không diễn tả thói quen lặp lại.",
+   "만나을 때마다": "만나을 thêm 을 sai vào thân nguyên âm; dùng 만날 때마다.",
+   "만나서 때마다": "만나서 때마다 không phải một mẫu; 마다 theo sau 때, thành 만날 때마다.",
+   "만날 때까지": "만날 때까지 nghĩa là 'cho đến khi gặp', không phải 'mỗi lần gặp'.",
+   "힘드를 때마다": "힘드를 bỏ ㄹ của thân sai; 힘들다 giữ nó, thành 힘들 때마다.",
+   "힘들면 때마다": "힘들면 때마다 trộn 면 'nếu' với 마다; mẫu này cần 힘들 때마다.",
+   "힘들어서 때마다": "힘들어서 때마다 không phải một mẫu; 마다 theo sau 때, thành 힘들 때마다."
+  }
+ },
+ "if-i-do-jani": {
+  "t": "-자니 – làm thì… (thế tiến thoái lưỡng nan)",
+  "x": "Gắn 자니 trực tiếp vào thân động từ và nêu hai lựa chọn, mỗi cái đều có điểm bất lợi: 'làm A thì có vấn đề; không làm (안 V-자니) thì lại có vấn đề khác.' Chủ ngữ ở cả hai vế đều là chính người nói. Động từ bất quy tắc giữ dạng gốc vì 자 bắt đầu bằng phụ âm: 듣자니, 돕자니, còn thân ㄹ giữ ㄹ (만들자니). \"가자니 멀고 안 가자니 섭섭해요.\" (Đi thì xa, không đi thì áy náy.) \"먹자니 살찌고 안 먹자니 배고파요.\" (Ăn thì béo, không ăn thì đói.) Khác với -(으)려니, nó cân nhắc các lựa chọn thực sự.",
+  "mw": [
+   "Lựa chọn thứ hai phản chiếu lựa chọn đầu, nên viết 안 가자니, không phải 안 가려니 làm đổi nghĩa.",
+   "ㄹ được giữ trước 자니, nên thân 만들 giữ nguyên và 만드자니 sai; dùng 만들자니.",
+   "Thân ㄷ bất quy tắc giữ ㄷ trước phụ âm, nên 들자니 sai và 듣자니 đúng."
+  ],
+  "ow": {
+   "가려고": "가려고 nghĩa là 'để đi', nên không dùng để cân nhắc một lựa chọn trong cặp tiến thoái lưỡng nan.",
+   "가자마자": "가자마자 nghĩa là 'ngay khi đi', là liên kết thời gian, không phải thế tiến thoái lưỡng nan.",
+   "가자고": "가자고 là lời rủ hoặc trích dẫn 'đi nào', không phải cách cân nhắc một lựa chọn.",
+   "먹자마자": "먹자마자 nghĩa là 'ngay khi ăn', là liên kết thời gian, không phải thế tiến thoái lưỡng nan.",
+   "먹으려고": "먹으려고 nghĩa là 'để ăn', nên không bày ra được một lựa chọn kèm bất lợi.",
+   "먹자고": "먹자고 là lời rủ hoặc trích dẫn 'ăn nào', không phải cách cân nhắc một lựa chọn.",
+   "듣자마자": "듣자마자 nghĩa là 'ngay khi nghe', là liên kết thời gian, không phải thế tiến thoái lưỡng nan.",
+   "들자니": "들자니 đổi ㄷ thành ㄹ sai; ㄷ chỉ đổi trước nguyên âm, nên dùng 듣자니.",
+   "들으려고": "들으려고 nghĩa là 'để nghe', nên không cân nhắc được lựa chọn trong thế tiến thoái lưỡng nan.",
+   "만드자니": "만드자니 bỏ ㄹ sai; ㄹ vẫn giữ trước 자니, nên dạng đúng là 만들자니.",
+   "만들려고": "만들려고 nghĩa là 'để làm', nên không cân nhắc được lựa chọn trong thế tiến thoái lưỡng nan.",
+   "만들자고": "만들자고 là lời rủ hoặc trích dẫn 'làm nào', không phải cách cân nhắc một lựa chọn.",
+   "쉬자고": "쉬자고 là lời rủ hoặc trích dẫn 'nghỉ nào', không phải cách cân nhắc một lựa chọn.",
+   "쉬려고": "쉬려고 nghĩa là 'để nghỉ', nên không cân nhắc được lựa chọn trong cặp tiến thoái lưỡng nan.",
+   "쉬자마자": "쉬자마자 nghĩa là 'ngay khi nghỉ', là liên kết thời gian, không phải thế tiến thoái lưỡng nan.",
+   "도우자니": "도우자니 áp dụng ㅂ bất quy tắc quá sớm; ㅂ chỉ thành 우 trước nguyên âm.",
+   "돕자마자": "돕자마자 nghĩa là 'ngay khi giúp', là liên kết thời gian, không phải thế tiến thoái lưỡng nan.",
+   "돕자고": "돕자고 là lời rủ hoặc trích dẫn 'giúp nào', không phải cách cân nhắc một lựa chọn."
+  }
+ },
+ "might-eul-su-do-itda": {
+  "t": "-(으)ㄹ 수도 있다 – có thể / biết đâu",
+  "x": "Dùng khi điều gì đó có thể xảy ra nhưng chưa chắc. Thêm -ㄹ vào thân không có patchim và -을 vào thân có patchim: \"올 수도 있어요\" (có thể đến/mưa), \"먹을 수도 있어요\" (có thể tôi sẽ ăn). Thân ㄹ giữ ㄹ (\"만들 수도 있어요\"), còn ㅂ bất quy tắc thì biến đổi: 춥다 thành \"추울 수도 있어요\" (có thể sẽ lạnh). Với phỏng đoán về quá khứ dùng 았/었을: \"도착했을 수도 있어요\" (có thể họ đã đến rồi). Khác với -(으)ㄹ 수 있다, chỉ khả năng hoặc sự cho phép.",
+  "mw": [
+   "Phỏng đoán tương lai dùng ㄹ, không phải ㄴ quá khứ, nên nói 올 수도 있어요, không phải 온 수도 있어요.",
+   "Thân ㄹ như 만들다 không thêm 을; dạng đúng là 만들 수도 있어요, không phải 만들을 수도 있어요.",
+   "Phỏng đoán về việc đã làm cần 았/었을, nên 도착했을 수도 있어요 với 벌써."
+  ],
+  "ow": {
+   "오는 수도 있으니까": "오는 수도 있다 nghĩa là 'đôi khi xảy ra', không phải khả năng ngay lúc này; dùng 올 수도 있으니까.",
+   "온 수도 있으니까": "온 là định ngữ quá khứ và không đứng trước 수도 ở đây được; dạng đúng là 올 수도 있으니까.",
+   "올 것도 있으니까": "올 것도 있으니까 không phải mẫu này; dạng chỉ khả năng là 올 수도 있으니까.",
+   "만들을 수도 있어요": "만들다 vốn đã kết thúc bằng ㄹ, nên thêm 을 là sai; dạng đúng là 만들 수도 있어요.",
+   "만든 수도 있어요": "만든 là định ngữ quá khứ và không hợp trước 수도 cho 'có thể' tương lai; dùng 만들 수도 있어요.",
+   "만들 수도 있었어요": "있었어요 là quá khứ, mâu thuẫn với điều kiện tương lai 시간이 있으면; dùng 있어요.",
+   "도착한 수도 있어요": "도착한 수도 있어요 không phải dạng phỏng đoán hợp lệ; phỏng đoán quá khứ cần 도착했을 수도 있어요.",
+   "도착했는 수도 있어요": "도착했는 trộn quá khứ với định ngữ hiện tại 는; dạng đúng là 도착했을 수도 있어요.",
+   "도착했을 것도 있어요": "도착했을 것도 있어요 không phải mẫu này; dạng đúng là 도착했을 수도 있어요.",
+   "춥을 수도 있으니까": "춥다 là ㅂ bất quy tắc, nên ㅂ thành 우 trước ㄹ, thành 추울 수도 있으니까.",
+   "추운 수도 있으니까": "추운 là định ngữ hiện tại và không đứng trước 수도 được; dạng đúng là 추울 수도 있으니까.",
+   "춥는 수도 있으니까": "춥는 sai vì tính từ không bao giờ nhận 는; dạng đúng là 추울 수도 있으니까.",
+   "들은 수도 있어요": "들은 수도 있어요 không phải dạng phỏng đoán hợp lệ; phỏng đoán quá khứ cần 들었을 수도 있어요.",
+   "듣었을 수도 있어요": "듣었을 bỏ qua biến đổi ㄷ bất quy tắc; 듣다 thành 들었 trước nguyên âm.",
+   "들었는 수도 있어요": "들었는 trộn quá khứ với định ngữ hiện tại 는; dạng đúng là 들었을 수도 있어요.",
+   "잃어버려 수도 있어서": "잃어버려 수도 thiếu đuôi ㄹ; dạng đúng là 잃어버릴 수도 있어서.",
+   "잃어버리을 수도 있어서": "잃어버리을 수도 sai vì thân kết thúc bằng nguyên âm chỉ nhận ㄹ, không phải 을; dạng đúng là 잃어버릴 수도 있어서.",
+   "잃어버린 수도 있어서": "잃어버린 là định ngữ quá khứ và không có nghĩa 'có thể' tương lai; dùng 잃어버릴 수도 있어서."
+  }
+ },
+ "on-the-way-neun-gire": {
+  "t": "-는 길에 – trên đường tới / nhân lúc ra ngoài",
+  "x": "Gắn 는 길에 vào thân động từ chỉ sự di chuyển để nói rằng điều gì khác đã xảy ra hoặc được làm trong chuyến đi đó: 가다 → 가는 길에, 오다 → 오는 길에, 돌아오다 → 돌아오는 길에, 출근하다 → 출근하는 길에. Luôn giữ 는, dù đi đến hay từ một nơi, và không bao giờ dùng dạng quá khứ hay tương lai. Chỉ dùng với động từ di chuyển. \"집에 오는 길에 빵을 샀어요.\" (Trên đường về nhà, tôi đã mua bánh mì.) \"나가는 길에 문 좀 닫아 주세요.\" (Khi ra ngoài, làm ơn đóng cửa giúp.) Với động từ không chỉ di chuyển, hãy dùng -는 김에.",
+  "mw": [
+   "Chuyến đi đang diễn ra, nên dùng 는 hiện tại trước 길에; 간 길에 sai, còn 가는 길에 đúng.",
+   "길에 là trợ từ chỉ nơi chốn gắn vào 길 'con đường', nên 길이 không nối được các mệnh đề; nói 가는 길에.",
+   "청소하다 không phải động từ di chuyển, nên -는 길에 không dùng được; dùng -는 김에 để nói tranh thủ làm."
+  ],
+  "ow": {
+   "간 길에": "간 길에 dùng 은 quá khứ cho chuyến đi đang diễn ra; dạng đúng là 가는 길에.",
+   "가는 길이": "가는 길이 biến 길 thành chủ ngữ; để nối mệnh đề cần trợ từ 에, thành 가는 길에.",
+   "가러 길에": "가러 길에 không phải mẫu hợp lệ; -러 chỉ mục đích không bao giờ nối với 길에, nên dùng 가는 길에.",
+   "돌아온 길에": "돌아온 길에 dùng định ngữ quá khứ; chuyến về đang diễn ra cần 돌아오는 길에.",
+   "돌아오는 길이": "돌아오는 길이 biến 길 thành chủ ngữ; để nối cần trợ từ 에 trong 돌아오는 길에.",
+   "돌아오러 길에": "돌아오러 길에 không phải mẫu hợp lệ; -러 chỉ mục đích không bao giờ nối với 길에, nên dùng 돌아오는 길에.",
+   "출근한 길에": "출근한 길에 dùng định ngữ quá khứ; chuyến đi làm đang diễn ra cần 출근하는 길에.",
+   "출근하는 길이": "출근하는 길이 biến 길 thành chủ ngữ; để nối cần trợ từ 에 trong 출근하는 길에.",
+   "출근하러 길에": "출근하러 길에 không phải mẫu hợp lệ; -러 chỉ mục đích không bao giờ nối với 길에, nên dùng 출근하는 길에.",
+   "나갈 길에": "나갈 길에 dùng định ngữ tương lai; -는 길에 cần hiện tại 나가는 길에.",
+   "나가는 길이": "나가는 길이 biến 길 thành chủ ngữ; để nối cần trợ từ 에 trong 나가는 길에.",
+   "나가러 길에": "나가러 길에 không phải mẫu hợp lệ; -러 chỉ mục đích không bao giờ nối với 길에, nên dùng 나가는 길에.",
+   "내려온 길에": "내려온 길에 dùng định ngữ quá khứ; chuyến xuống đang diễn ra cần 내려오는 길에.",
+   "내려오는 길이": "내려오는 길이 biến 길 thành chủ ngữ; để nối cần trợ từ 에 trong 내려오는 길에.",
+   "내려올 길에": "내려올 길에 dùng định ngữ tương lai; -는 길에 cần hiện tại 내려오는 길에.",
+   "걸어간 길에": "걸어간 길에 dùng định ngữ quá khứ; chuyến đi bộ đang diễn ra cần 걸어가는 길에.",
+   "걸어가는 길이": "걸어가는 길이 biến 길 thành chủ ngữ; để nối cần trợ từ 에 trong 걸어가는 길에.",
+   "걸어갈 길에": "걸어갈 길에 dùng định ngữ tương lai; -는 길에 cần hiện tại 걸어가는 길에."
+  }
+ },
+ "rather-than-eul-ba-eneun": {
+  "t": "-(으)ㄹ 바에는 – thà… còn hơn",
+  "x": "Gắn ㄹ 바에는 vào thân động từ không có patchim hoặc có ㄹ (고생하다 → 고생할 바에는, 살다 → 살 바에는), và 을 바에는 sau các patchim khác (입다 → 입을 바에는). Động từ bất quy tắc biến đổi trước: 돕다 → 도울, 듣다 → 들을. Lựa chọn đầu tệ hơn, nên vế sau thường có 차라리 và -겠어요 hoặc -는 게 낫다. \"이렇게 고생할 바에는 차라리 그만두겠어요.\" (Thà nghỉ còn hơn khổ thế này.) \"들을 바에는 책을 읽겠어요.\" (Thay vì nghe, tôi thà đọc sách.)",
+  "mw": [
+   "Dạng đúng phải là ㄹ, không phải 는; nói 고생할 바에는, đừng nói 고생하는 바에는, vì lựa chọn đầu chỉ là tưởng tượng.",
+   "Thân ㄹ chỉ nhận ㄹ, không thêm 을, nên 살다 thành 살 바에는, không phải 살을 바에는.",
+   "듣다 là ㄷ bất quy tắc, ㄷ thành ㄹ trước nguyên âm, nên dùng 들을 바에는, không phải 듣을 바에는."
+  ],
+  "ow": {
+   "사는 바에는": "사는 바에는 dùng 는 hiện tại, nhưng 바에는 cần đuôi ㄹ; 살다 thành 살 바에는.",
+   "살은 바에는": "살은 바에는 dùng đuôi ㄴ quá khứ, nhưng 바에는 cần đuôi ㄹ; dạng đúng là 살 바에는.",
+   "살을 바에는": "살을 바에는 giữ ㄹ rồi thêm 을; thân ㄹ chỉ nhận ㄹ, thành 살 바에는.",
+   "도을 바에는": "도을 바에는 bỏ ㅂ mà không tạo 우; dạng ㅂ bất quy tắc đúng là 도울 바에는.",
+   "돕을 바에는": "돕을 바에는 bỏ qua ㅂ bất quy tắc; trước nguyên âm ㅂ thành 우, thành 도울 바에는.",
+   "도운 바에는": "도운 바에는 dùng đuôi ㄴ quá khứ, nhưng 바에는 cần đuôi ㄹ: 도울 바에는.",
+   "듣을 바에는": "듣을 바에는 bỏ qua biến đổi ㄷ bất quy tắc; trước nguyên âm ㄷ thành ㄹ: 들을 바에는.",
+   "듣는 바에는": "듣는 바에는 dùng 는 hiện tại, nhưng 바에는 cần đuôi ㄹ: 들을 바에는.",
+   "들은 바에는": "들은 바에는 dùng đuôi ㄴ quá khứ, nhưng 바에는 cần đuôi ㄹ: 들을 바에는.",
+   "고생하는 바에는": "고생하는 바에는 dùng 는 hiện tại, nhưng 바에는 cần đuôi ㄹ: 고생할 바에는.",
+   "고생한 바에는": "고생한 바에는 dùng đuôi ㄴ quá khứ, nhưng 바에는 cần đuôi ㄹ: 고생할 바에는.",
+   "고생할 만큼은": "고생할 만큼은 nghĩa là 'bằng mức bạn khổ'; không diễn tả được việc chọn B hơn A.",
+   "입을 만큼은": "입을 만큼은 nghĩa là 'bằng mức bạn mặc'; không diễn tả được việc chọn B hơn A.",
+   "입는 바에는": "입는 바에는 dùng 는 hiện tại, nhưng 바에는 cần đuôi ㄹ: 입을 바에는.",
+   "입기 전에는": "입기 전에는 nghĩa là 'trước khi mặc'; không có ý ưu tiên B hơn A.",
+   "있는 바에는": "있는 바에는 dùng 는 hiện tại, nhưng 바에는 cần đuôi ㄹ: 있을 바에는.",
+   "있은 바에는": "있은 바에는 dùng đuôi ㄴ quá khứ, nhưng 바에는 cần đuôi ㄹ: 있을 바에는.",
+   "있을 바에서는": "있을 바에서는 đổi trợ từ cố định 는 thành 서는; cụm cố định là 있을 바에는."
+  }
+ },
+ "realization-neun-gunyo": {
+  "t": "-군요 / -는군요 – ra vậy! / thật là…!",
+  "x": "Dùng khi bạn vừa nhận ra hoặc vừa biết điều gì. Động từ dùng 는군요 (오다 → 오는군요, thân ㄹ bỏ ㄹ: 만들다 → 만드는군요), tính từ dùng 군요 (예쁘다 → 예쁘군요), danh từ dùng (이)군요 (형이군요). Quá khứ đặt 았/었 ngay trước 군요 (왔군요), còn suy đoán về tương lai dùng 겠군요. \"눈이 오는군요.\" (A, tuyết đang rơi.) \"정말 예쁘군요.\" (Đẹp thật đấy.) \"벌써 열두 시가 됐군요.\" (Đã mười hai giờ rồi à.) Không bao giờ thêm 는 sau 았/었, và chỉ dùng cho thông tin mới.",
+  "mw": [
+   "오다 là động từ, nên thì hiện tại cần 는: 오는군요; 군요 đơn thuần chỉ dùng cho tính từ và 이다.",
+   "좋다 là tính từ, nên nhận 군요 thuần không có 는; 좋는군요 không hợp lệ.",
+   "Sự việc quá khứ nhận 았/었 ngay trước 군요, nên dùng 왔군요; 았는군요 không bao giờ xuất hiện."
+  ],
+  "ow": {
+   "오군요": "오군요 dùng đuôi tính từ cho động từ; dạng động từ hiện tại là 오는군요.",
+   "온군요": "온군요 là phân từ quá khứ cộng 군요, không phải đuôi hợp lệ; tuyết đang rơi là 오는군요.",
+   "오는건요": "오는건요 nghĩa là 'còn cái đang đến thì' và không phải câu cảm thán nhận ra; dùng 오는군요.",
+   "오는군요": "오는군요 là dạng hiện tại; mưa rơi suốt đêm cần dạng quá khứ 왔군요.",
+   "예쁜군요": "예쁜군요 đặt dạng định ngữ ㄴ trước 군요; tính từ gắn 군요 vào thân: 예쁘군요.",
+   "예쁘는군요": "예쁘는군요 thêm đuôi động từ 는 vào tính từ; tính từ nhận 군요 thuần.",
+   "예뻤는군요": "예뻤는군요 thêm 는 sau 었 quá khứ, điều không bao giờ xảy ra; và chiếc túi đẹp ở hiện tại, nên 예쁘군요.",
+   "형군요": "형군요 bỏ 이 sau danh từ có patchim; danh từ có patchim cần 이: 형이군요.",
+   "형인군요": "형인군요 dùng định ngữ 인 trước 군요; dạng nhận ra là 형이군요.",
+   "형이는군요": "형이는군요 thêm đuôi động từ 는 vào danh từ; dùng 형이군요.",
+   "왔는군요": "왔는군요 thêm 는 sau 았 quá khứ; dạng quá khứ chỉ là 왔군요.",
+   "오겠군요": "오겠군요 là suy đoán về tương lai; việc đã xảy ra, thấy qua đường ướt, cần 왔군요.",
+   "만들으시는군요": "만들으시는군요 giữ ㄹ của 만들다; ㄹ rụng trước 시, nên dùng 만드시는군요.",
+   "만들시는군요": "만들시는군요 giữ ㄹ trước 시, điều không được phép; dạng đúng là 만드시는군요.",
+   "만드신군요": "만드신군요 bỏ đuôi động từ 는 và hiểu nhầm 신 là định ngữ; dùng 만드시는군요.",
+   "도착하군요": "도착하군요 thiếu đuôi động từ 는; và câu nói về ngày mai cần 겠, như 도착하겠군요.",
+   "도착한군요": "도착한군요 không phải đuôi hợp lệ; kết luận về ngày mai cần 도착하겠군요.",
+   "도착했군요": "도착했군요 là thì quá khứ; việc đến vào ngày mai là suy đoán tương lai, nên 도착하겠군요."
+  }
+ },
+ "to-the-extent-eul-jeongdoro": {
+  "t": "-(으)ㄹ 정도로 – đến mức",
+  "x": "Thêm -ㄹ vào thân kết thúc bằng nguyên âm hoặc ㄹ, và -을 vào thân kết thúc bằng patchim khác, rồi thêm 정도로: 울다 → 울 정도로, 믿다 → 믿을 정도로, 막히다 → 막힐 정도로. Vế sau cho thấy mức độ mạnh của sự việc. Danh từ cũng có thể đứng ngay trước 정도로. \"숨이 막힐 정도로 더웠어요.\" (Nóng đến mức khó thở.) \"믿을 수 없을 정도로 맛있어요.\" (Ngon đến mức khó tin.) \"사막 정도로 더워요.\" (Nóng như sa mạc.) Đừng bao giờ viết 울을 정도로 hay 막히을 정도로.",
+  "mw": [
+   "울다 là thân ㄹ, nên chỉ nhận ㄹ: nói 울 정도로, không phải 울을 정도로.",
+   "막히다 kết thúc bằng nguyên âm, nên dùng ㄹ và viết 막힐 정도로, không phải 막히을 정도로.",
+   "없다 kết thúc bằng patchim, nên cần 을 đầy đủ: 없을 정도로, không phải 없으 정도로."
+  ],
+  "ow": {
+   "울을 정도로": "울을 thêm 을 thừa vào thân ㄹ; thân ㄹ chỉ nhận ㄹ, thành 울 정도로.",
+   "울 정도를": "정도를 biến cụm thành tân ngữ, nên không mô tả được mức độ; dùng 울 정도로.",
+   "울 정도도": "정도도 nghĩa là 'ngay cả mức độ' và không nối các mệnh đề; dùng 울 정도로.",
+   "믿을 수 없은 정도로": "없은 không phải định ngữ hợp lệ ở đây; mệnh đề mức độ cần 없을, thành 없을 정도로.",
+   "믿을 수 없을 정도가": "정도가 biến cụm thành chủ ngữ, nên động từ sau không có liên kết; dùng 정도로.",
+   "믿을 수 없을 정도에": "정도에 đánh dấu một điểm hay thời điểm, nên không chỉ mức độ ở đây; dùng 정도로.",
+   "숨이 막히을 정도로": "막히을 sai khi thêm 을 vào thân nguyên âm; thân nguyên âm nhận ㄹ, thành 막힐 정도로.",
+   "숨이 막히 정도로": "막히 là thân trần không bổ nghĩa được cho 정도; dạng đúng phải là 막힐 정도로.",
+   "숨이 막힐 정도를": "정도를 tạo tân ngữ và làm 더웠어요 không có liên kết; dùng 막힐 정도로.",
+   "사막 정도가": "정도가 biến cụm thành chủ ngữ, rồi 덥대요 thiếu liên kết; dùng 사막 정도로.",
+   "사막 정도를": "정도를 tạo tân ngữ, không hợp với tính từ 덥다; dùng 사막 정도로.",
+   "사막 정도에": "정도에 đánh dấu một điểm hay thời điểm và không chỉ mức độ ở đây; dùng 사막 정도로.",
+   "얼을 정도로": "얼을 thêm 을 thừa vào thân ㄹ; thân ㄹ chỉ nhận ㄹ, thành 얼 정도로.",
+   "얼 정도가": "정도가 biến cụm thành chủ ngữ, nên 추웠어요 không liên kết với nó; dùng 정도로.",
+   "얼 정도에": "정도에 đánh dấu một điểm hay thời điểm, nên không chỉ mức độ; dùng 얼 정도로.",
+   "없으 정도로": "없으 là dạng chưa hoàn chỉnh; thân có patchim cần 을 đầy đủ, thành 없을 정도로.",
+   "없을 정도를": "정도를 tạo tân ngữ và làm 바빠요 không có liên kết; dùng 없을 정도로.",
+   "없을 정도에": "정도에 đánh dấu một điểm hay thời điểm, nên không chỉ mức độ; dùng 없을 정도로."
+  }
  }
 }

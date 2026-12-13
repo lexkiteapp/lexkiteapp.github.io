@@ -6911,6 +6911,406 @@
      "en": "I am thinking about whether to meet my friend this weekend."
     }
    ]
+  },
+  {
+   "id": "depends-gi-narumida",
+   "level": "C1",
+   "area": "conn",
+   "name": "-기 나름이다 (it depends on how … do it)",
+   "can_do_en": "Can say that a result depends on how someone does something, such as 'it all depends on how you think about it' or 'it depends on how you raise them'.",
+   "example": "행복은 생각하기 나름이에요.",
+   "example_en": "Happiness depends on how you think about it.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간 + 기 나름이다 (생각하기 나름이에요·하기 나름이에요·쓰기 나름이에요·키우기 나름이에요)",
+   "mistakes": [
+    {
+     "wrong": "행복은 생각하는 나름이에요.",
+     "right": "행복은 생각하기 나름이에요."
+    },
+    {
+     "wrong": "맛은 요리를 만들으기 나름이에요.",
+     "right": "맛은 요리를 만들기 나름이에요."
+    },
+    {
+     "wrong": "아이는 부모가 키운 나름이에요.",
+     "right": "아이는 부모가 키우기 나름이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "회사 생활이 즐거울지 힘들지는 마음먹기 나름이에요.",
+     "en": "Whether work life is enjoyable or hard depends on your mindset."
+    },
+    {
+     "s": "같은 월급이라도 쓰기 나름이라서 저는 계획을 세워요.",
+     "en": "Even the same salary depends on how you spend it, so I make a plan."
+    },
+    {
+     "s": "아이가 어떻게 자랄지는 부모가 키우기 나름이라고들 해요.",
+     "en": "People say how a child grows up depends on how the parents raise them."
+    }
+   ]
+  },
+  {
+   "id": "do-then-switch-assda-ga",
+   "level": "B2",
+   "area": "conn",
+   "name": "-았다가 / -었다가 (did, then (the result reversed))",
+   "can_do_en": "Can describe doing something and then switching to the opposite or undoing it, such as going and coming back, buying and returning, or putting on and taking off.",
+   "example": "백화점에 갔다가 비가 와서 일찍 돌아왔어요.",
+   "example_en": "I went to the department store but came back early because it rained.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간 + 았다가/었다가 + 반대·변화 (갔다가 · 샀다가 · 입었다가 · 켰다가 · 썼다가 · 벗었다가)",
+   "mistakes": [
+    {
+     "wrong": "옷을 사다가 작아서 환불했어요.",
+     "right": "옷을 샀다가 작아서 환불했어요."
+    },
+    {
+     "wrong": "불을 켜었다가 바로 껐어요.",
+     "right": "불을 켰다가 바로 껐어요."
+    },
+    {
+     "wrong": "코트를 입는다가 더워서 벗었어요.",
+     "right": "코트를 입었다가 더워서 벗었어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어제 신발을 샀다가 너무 작아서 오늘 환불했어요.",
+     "en": "I bought shoes yesterday, but they were too small, so I returned them today."
+    },
+    {
+     "s": "추워서 코트를 입었다가 지하철 안이 더워서 벗었어요.",
+     "en": "I put on a coat because it was cold, but then it was hot in the subway, so I took it off."
+    },
+    {
+     "s": "주말에 부산에 갔다가 태풍 때문에 하루 일찍 돌아왔어요.",
+     "en": "I went to Busan on the weekend, but came back a day early because of the typhoon."
+    }
+   ]
+  },
+  {
+   "id": "even-joecha",
+   "level": "B2",
+   "area": "part",
+   "name": "조차 (even)",
+   "can_do_en": "Can name the extreme example that does not even happen or is not even possible, such as 'I can't even remember his name', in a polite sentence.",
+   "example": "너무 피곤해서 밥 먹을 힘조차 없어요.",
+   "example_en": "I am so tired that I don't even have the energy to eat.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "N + 조차 + 부정/불가능 (이름조차·가족에게조차·일어나기조차 · 긍정문 ✗)",
+   "mistakes": [
+    {
+     "wrong": "저는 아침에 커피조차 마셔요.",
+     "right": "저는 아침에 커피조차 못 마셨어요."
+    },
+    {
+     "wrong": "그 사람의 이름이조차 몰라요.",
+     "right": "그 사람의 이름조차 몰라요."
+    },
+    {
+     "wrong": "가족조차에게 말하지 못했어요.",
+     "right": "가족에게조차 말하지 못했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "요즘은 너무 바빠서 밥 먹을 시간조차 없어요.",
+     "en": "I am so busy these days that I don't even have time to eat."
+    },
+    {
+     "s": "이 문제는 선생님조차 풀지 못했어요.",
+     "en": "Even the teacher could not solve this problem."
+    },
+    {
+     "s": "감기가 심해서 침대에서 일어나기조차 힘들어요.",
+     "en": "My cold is so bad that even getting out of bed is hard."
+    }
+   ]
+  },
+  {
+   "id": "every-time-eul-ttaemada",
+   "level": "B1",
+   "area": "conn",
+   "name": "-(으)ㄹ 때마다 (every time)",
+   "can_do_en": "Can describe something that happens every time a situation comes up, such as saying 'every time I see it' or 'every time I go' in daily conversation.",
+   "example": "이 사진을 볼 때마다 고향 생각이 나요.",
+   "example_en": "Every time I look at this photo, I think of my hometown.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V/A 어간 + -(으)ㄹ 때마다 (볼 때마다·갈 때마다·들을 때마다·만들 때마다)",
+   "mistakes": [
+    {
+     "wrong": "듣을 때마다 대학 시절 친구들이 생각나요.",
+     "right": "들을 때마다 대학 시절 친구들이 생각나요."
+    },
+    {
+     "wrong": "엄마가 김치찌개를 만들을 때마다 온 가족이 모여요.",
+     "right": "엄마가 김치찌개를 만들 때마다 온 가족이 모여요."
+    },
+    {
+     "wrong": "저는 집에 갈 때까지 비빔밥을 먹어요.",
+     "right": "저는 집에 갈 때마다 비빔밥을 먹어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 비가 올 때마다 따뜻한 차를 마셔요.",
+     "en": "Every time it rains, I drink warm tea."
+    },
+    {
+     "s": "동생을 만날 때마다 맛있는 걸 사 줘요.",
+     "en": "Every time I meet my younger sibling, I buy something tasty."
+    },
+    {
+     "s": "발표가 있을 때마다 너무 긴장돼요.",
+     "en": "Every time there is a presentation, I get very nervous."
+    }
+   ]
+  },
+  {
+   "id": "if-i-do-jani",
+   "level": "C1",
+   "area": "conn",
+   "name": "-자니 (if I do…, then … / thinking of doing)",
+   "can_do_en": "Can describe a dilemma in which each option has a problem, using 'if I do this, it is a problem, but if I don't, that is a problem too' in natural spoken Korean.",
+   "example": "이직을 하자니 불안하고 안 하자니 답답해서 고민이에요.",
+   "example_en": "If I change jobs I feel anxious, and if I don't I feel stuck, so I am torn.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간 + 자니 A, 안 V 어간 + 자니 B (가자니·먹자니·만들자니·듣자니 · 같은 주어 1인칭)",
+   "mistakes": [
+    {
+     "wrong": "동창회에 가자니 멀고 안 가려니 섭섭해요.",
+     "right": "동창회에 가자니 멀고 안 가자니 섭섭해요."
+    },
+    {
+     "wrong": "김밥을 만드자니 번거롭고 사 먹자니 비싸요.",
+     "right": "김밥을 만들자니 번거롭고 사 먹자니 비싸요."
+    },
+    {
+     "wrong": "그 얘기를 들자니 마음이 아프고 안 들자니 답답해요.",
+     "right": "그 얘기를 듣자니 마음이 아프고 안 듣자니 답답해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 코트를 사자니 비싸고 안 사자니 자꾸 눈에 아른거려요.",
+     "en": "If I buy this coat it is expensive, and if I don't it keeps haunting my mind."
+    },
+    {
+     "s": "친구한테 말하자니 부끄럽고 안 말하자니 혼자 너무 힘들어요.",
+     "en": "Telling my friend is embarrassing, but not telling is too hard to bear alone."
+    },
+    {
+     "s": "비가 오는데 나가자니 귀찮고 집에 있자니 심심해요.",
+     "en": "Going out in the rain is a hassle, but staying home is boring."
+    }
+   ]
+  },
+  {
+   "id": "might-eul-su-do-itda",
+   "level": "B1",
+   "area": "modal",
+   "name": "-(으)ㄹ 수도 있다 (might / it could be)",
+   "can_do_en": "Can say that something is possible but not certain, such as 'it might rain' or 'she may already have left', when making plans or warning someone politely.",
+   "example": "오후에 비가 올 수도 있어요.",
+   "example_en": "It might rain this afternoon.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V/A 어간 + -(으)ㄹ 수도 있다 (받침 있으면 -을 수도 · ㄹ받침은 만들 수도 · 과거 -았/었을 수도 있어요)",
+   "mistakes": [
+    {
+     "wrong": "오후에 비가 온 수도 있어요.",
+     "right": "오후에 비가 올 수도 있어요."
+    },
+    {
+     "wrong": "케이크를 직접 만들을 수도 있어요.",
+     "right": "케이크를 직접 만들 수도 있어요."
+    },
+    {
+     "wrong": "친구가 벌써 도착할 수도 있어요.",
+     "right": "친구가 벌써 도착했을 수도 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "내일은 날씨가 추울 수도 있으니까 두꺼운 옷을 가져가세요.",
+     "en": "It might be cold tomorrow, so bring thick clothes."
+    },
+    {
+     "s": "길이 막혀서 동생이 조금 늦을 수도 있어요.",
+     "en": "The road is jammed, so my younger sibling might be a little late."
+    },
+    {
+     "s": "지하철에서 지갑을 잃어버렸을 수도 있어요.",
+     "en": "I might have lost my wallet on the subway."
+    }
+   ]
+  },
+  {
+   "id": "on-the-way-neun-gire",
+   "level": "B1",
+   "area": "conn",
+   "name": "-는 길에 (on the way to / while out)",
+   "can_do_en": "Can say that you did or noticed something else while on your way somewhere, such as 'on my way home I stopped by the bakery'.",
+   "example": "집에 돌아오는 길에 빵집에 들렀어요.",
+   "example_en": "On my way home, I stopped by the bakery.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "이동 동사 어간 + 는 길에 (가는 길에·오는 길에·돌아오는 길에·나가는 길에·출근하는 길에)",
+   "mistakes": [
+    {
+     "wrong": "회사에 간 길에 빵을 샀어요.",
+     "right": "회사에 가는 길에 빵을 샀어요."
+    },
+    {
+     "wrong": "집에 가는 길이 친구를 만났어요.",
+     "right": "집에 가는 길에 친구를 만났어요."
+    },
+    {
+     "wrong": "청소하는 길에 창문도 닦았어요.",
+     "right": "청소하는 김에 창문도 닦았어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "퇴근하는 길에 마트에서 장을 봤어요.",
+     "en": "On my way home from work, I did some grocery shopping at the supermarket."
+    },
+    {
+     "s": "학교에서 오는 길에 서점에 들러서 책을 한 권 샀어요.",
+     "en": "On my way back from school, I stopped by a bookstore and bought a book."
+    },
+    {
+     "s": "나가는 길에 우편함 좀 확인해 주세요.",
+     "en": "Please check the mailbox on your way out."
+    }
+   ]
+  },
+  {
+   "id": "rather-than-eul-ba-eneun",
+   "level": "B2",
+   "area": "conn",
+   "name": "-(으)ㄹ 바에는 (rather than)",
+   "can_do_en": "Can say that you would choose option B rather than A when A is worse, such as 'rather than suffer like this, I would quit', with a firm, polite tone.",
+   "example": "이렇게 고생할 바에는 차라리 그만두겠어요.",
+   "example_en": "Rather than suffering like this, I would quit.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간 + -(으)ㄹ 바에는 (받침 없음·ㄹ: -ㄹ 바에는 · 받침 있음: -을 바에는) + 차라리 B-겠어요/-는 게 나아요",
+   "mistakes": [
+    {
+     "wrong": "이렇게 고생하는 바에는 차라리 그만두겠어요.",
+     "right": "이렇게 고생할 바에는 차라리 그만두겠어요."
+    },
+    {
+     "wrong": "혼자 살을 바에는 친구와 살겠어요.",
+     "right": "혼자 살 바에는 친구와 살겠어요."
+    },
+    {
+     "wrong": "지루한 강의를 듣을 바에는 집에 가겠어요.",
+     "right": "지루한 강의를 들을 바에는 집에 가겠어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "택시를 오래 기다릴 바에는 차라리 걸어서 가겠어요.",
+     "en": "Rather than waiting a long time for a taxi, I will walk."
+    },
+    {
+     "s": "편의점 도시락을 매일 먹을 바에는 차라리 직접 요리하는 게 나아요.",
+     "en": "Rather than eating convenience store lunch boxes every day, it is better to cook myself."
+    },
+    {
+     "s": "어중간하게 일할 바에는 아예 쉬는 게 좋겠어요.",
+     "en": "Rather than working half-heartedly, it would be better to just rest."
+    }
+   ]
+  },
+  {
+   "id": "realization-neun-gunyo",
+   "level": "B1",
+   "area": "tense",
+   "name": "-군요 / -는군요 (I see! / how…!)",
+   "can_do_en": "Can react to something they have just noticed or learned, such as saying 'I see!' or 'oh, so that's how it is' politely.",
+   "example": "한국어를 정말 잘하시는군요.",
+   "example_en": "I see, you speak Korean really well.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "동사 어간 + 는군요 · 형용사 어간 + 군요 · 명사 + (이)군요 · 과거 았/었군요 · 추측 겠군요 (ㄹ 탈락: 만드는군요)",
+   "mistakes": [
+    {
+     "wrong": "비가 많이 오군요.",
+     "right": "비가 많이 오는군요."
+    },
+    {
+     "wrong": "날씨가 정말 좋는군요.",
+     "right": "날씨가 정말 좋군요."
+    },
+    {
+     "wrong": "어제 비가 왔는군요.",
+     "right": "어제 비가 왔군요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "민수 씨는 매일 아침 운동을 하는군요.",
+     "en": "I see, Minsu exercises every morning."
+    },
+    {
+     "s": "벌써 열두 시가 됐군요.",
+     "en": "Oh, it is already twelve o'clock."
+    },
+    {
+     "s": "아, 이분이 새로 오신 선생님이군요.",
+     "en": "Ah, so this is the new teacher."
+    }
+   ]
+  },
+  {
+   "id": "to-the-extent-eul-jeongdoro",
+   "level": "B2",
+   "area": "conn",
+   "name": "-(으)ㄹ 정도로 (to the extent that)",
+   "can_do_en": "Can describe how strong a feeling or situation is by giving a vivid result, such as saying something was so hot that you could hardly breathe.",
+   "example": "숨이 막힐 정도로 더웠어요.",
+   "example_en": "It was so hot that I could hardly breathe.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V/A 어간 + -(으)ㄹ 정도로 (받침 없음·ㄹ받침: -ㄹ 정도로 울 정도로 · 받침 있음: -을 정도로 믿을 정도로) · N + 정도로",
+   "mistakes": [
+    {
+     "wrong": "친구가 울을 정도로 슬퍼했어요.",
+     "right": "친구가 울 정도로 슬퍼했어요."
+    },
+    {
+     "wrong": "숨이 막히을 정도로 더웠어요.",
+     "right": "숨이 막힐 정도로 더웠어요."
+    },
+    {
+     "wrong": "점심 먹을 시간도 없으 정도로 바빠요.",
+     "right": "점심 먹을 시간도 없을 정도로 바빠요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어제 본 영화가 눈물이 날 정도로 슬펐어요.",
+     "en": "The movie I saw yesterday was so sad that I almost cried."
+    },
+    {
+     "s": "이 집 김치찌개는 믿을 수 없을 정도로 맛있어요.",
+     "en": "This place's kimchi stew is unbelievably delicious."
+    },
+    {
+     "s": "요즘 일이 많아서 점심 먹을 시간도 없을 정도로 바빠요.",
+     "en": "I have so much work lately that I am too busy to even eat lunch."
+    }
+   ]
   }
  ]
 }
