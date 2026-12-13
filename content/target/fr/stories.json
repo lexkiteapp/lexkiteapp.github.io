@@ -34,7 +34,7 @@
      "fr": "Bonjour ! Un café glacé, s'il vous plaît.",
      "tr": {
       "en": "Hello! An iced coffee, please.",
-      "vi": "Chào anh! Cho tôi một ly cà phê đá.",
+      "vi": "Chào anh! Cho tôi một ly cà phê đá ạ.",
       "es": "¡Hola! Un café helado, por favor.",
       "pt": "Olá! Um café gelado, por favor.",
       "de": "Hallo! Einen Eiskaffee, bitte.",
@@ -74,7 +74,7 @@
      "fr": "Oui, un croissant, s'il vous plaît.",
      "tr": {
       "en": "Yes, a croissant, please.",
-      "vi": "Vâng, cho tôi một cái bánh sừng bò.",
+      "vi": "Vâng, cho tôi một cái bánh sừng bò ạ.",
       "es": "Sí, un cruasán, por favor.",
       "pt": "Sim, um croissant, por favor.",
       "de": "Ja, ein Croissant, bitte.",
@@ -154,7 +154,7 @@
      "fr": "Voilà. Il fait chaud aujourd'hui !",
      "tr": {
       "en": "Here you go. It's hot today!",
-      "vi": "Của anh đây. Hôm nay trời nóng quá!",
+      "vi": "Đây ạ. Hôm nay trời nóng quá!",
       "es": "Aquí tiene. ¡Hoy hace calor!",
       "pt": "Aqui está. Está quente hoje!",
       "de": "Bitte schön. Heute ist es heiß!",
@@ -807,7 +807,7 @@
    "lines": [
     {
      "who": "carlos",
-     "fr": "Bonjour madame ! Vous désirez ?",
+     "fr": "Bonjour, madame ! Vous désirez ?",
      "tr": {
       "en": "Hello, madam! What would you like?",
       "vi": "Chào chị! Chị muốn mua gì ạ?",
@@ -910,7 +910,7 @@
      "fr": "Et les fraises ? Elles sont belles !",
      "tr": {
       "en": "And the strawberries? They look lovely!",
-      "vi": "Còn dâu tây thì sao? Đẹp quá!",
+      "vi": "Còn dâu tây thì sao? Trông ngon quá!",
       "es": "¿Y las fresas? ¡Están preciosas!",
       "pt": "E os morangos? Estão lindos!",
       "de": "Und die Erdbeeren? Die sind schön!",
@@ -990,7 +990,7 @@
      "fr": "Voilà dix euros.",
      "tr": {
       "en": "Here's ten euros.",
-      "vi": "Đây là mười euro.",
+      "vi": "Đây ạ, mười euro.",
       "es": "Aquí tiene diez euros.",
       "pt": "Aqui estão dez euros.",
       "de": "Hier sind zehn Euro.",
@@ -1010,7 +1010,7 @@
      "fr": "Merci. Voilà quatre euros. Bonne journée !",
      "tr": {
       "en": "Thank you. Here's four euros. Have a nice day!",
-      "vi": "Cảm ơn chị. Đây là bốn euro. Chúc chị một ngày tốt lành!",
+      "vi": "Cảm ơn chị. Đây là bốn euro tiền thừa ạ. Chúc chị một ngày tốt lành!",
       "es": "Gracias. Aquí tiene cuatro euros. ¡Que tenga un buen día!",
       "pt": "Obrigado. Aqui estão quatro euros. Tenha um bom dia!",
       "de": "Danke. Hier sind vier Euro. Einen schönen Tag noch!",
@@ -1433,29 +1433,29 @@
     {
      "at": 3,
      "type": "q",
-     "q": "Qu'est-ce qu'Ama a comme famille ?",
+     "q": "Ama a combien de frères et de sœurs ?",
      "options": [
       "Un frère et une sœur",
       "Deux frères",
-      "Une sœur"
+      "Deux sœurs"
      ],
      "answer": 0,
      "why": "Ama : « Oui, j'ai un frère et une sœur. » → Un frère et une sœur",
      "qTr": {
-      "en": "What family does Ama have?",
-      "vi": "Ama có những ai trong gia đình?",
-      "es": "¿Qué familia tiene Ama?",
-      "pt": "Que família a Ama tem?",
-      "de": "Was für eine Familie hat Ama?",
-      "id": "Siapa saja keluarga Ama?",
-      "th": "ครอบครัวของ Ama มีใครบ้าง",
-      "zh": "Ama的家里有哪些人?",
-      "ja": "Amaの家族には誰がいますか?",
-      "ko": "Ama의 가족은 누가 있어요?",
-      "hi": "Ama के परिवार में कौन-कौन है?",
-      "ar": "من هم أفراد عائلة Ama؟",
-      "ru": "Какая у Ama семья?",
-      "tr": "Ama'nın ailesinde kimler var?"
+      "en": "How many brothers and sisters does Ama have?",
+      "vi": "Ama có bao nhiêu anh chị em?",
+      "es": "¿Cuántos hermanos y hermanas tiene Ama?",
+      "pt": "Quantos irmãos e irmãs a Ama tem?",
+      "de": "Wie viele Brüder und Schwestern hat Ama?",
+      "id": "Berapa banyak saudara laki-laki dan perempuan yang Ama punya?",
+      "th": "Ama มีพี่น้องกี่คน",
+      "zh": "Ama有几个兄弟姐妹？",
+      "ja": "Amaには兄弟姉妹が何人いますか？",
+      "ko": "Ama는 형제자매가 몇 명이에요?",
+      "hi": "Ama के कितने भाई-बहन हैं?",
+      "ar": "كم أخًا وأختًا لدى Ama؟",
+      "ru": "Сколько у Ama братьев и сестёр?",
+      "tr": "Ama'nın kaç kardeşi var?"
      }
     },
     {
@@ -1623,9 +1623,9 @@
    "lines": [
     {
      "who": "ama",
-     "fr": "Salut Carlos ! Tu as l'heure ?",
+     "fr": "Salut, Carlos ! Tu as l'heure ?",
      "tr": {
-      "en": "Hi Carlos! Do you have the time?",
+      "en": "Hi, Carlos! Do you have the time?",
       "vi": "Chào Carlos! Bạn biết mấy giờ rồi không?",
       "es": "¡Hola, Carlos! ¿Tienes hora?",
       "pt": "Oi, Carlos! Você sabe que horas são?",
@@ -1663,22 +1663,22 @@
     },
     {
      "who": "ama",
-     "fr": "Déjà ? Le cinéma commence à quatre heures.",
+     "fr": "Déjà ? Le film commence à quatre heures.",
      "tr": {
-      "en": "Already? The cinema starts at four o'clock.",
-      "vi": "Đã ba giờ rồi à? Rạp chiếu phim bắt đầu lúc bốn giờ.",
-      "es": "¿Ya? El cine empieza a las cuatro.",
-      "pt": "Já? O cinema começa às quatro horas.",
-      "de": "Schon? Das Kino fängt um vier Uhr an.",
-      "id": "Sudah? Bioskopnya mulai jam empat.",
-      "th": "แล้วเหรอคะ? โรงหนังเริ่มตอนสี่โมงเย็นนะคะ",
-      "zh": "已经三点了？电影院四点开场。",
-      "ja": "もうですか？映画館は四時に始まります。",
-      "ko": "벌써요? 영화관은 네 시에 시작해요.",
-      "hi": "इतनी जल्दी? सिनेमा चार बजे शुरू होता है।",
-      "ar": "هل هي الثالثة بالفعل؟ السينما تبدأ في الساعة الرابعة.",
-      "ru": "Уже? Кино начинается в четыре часа.",
-      "tr": "Şimdiden mi? Sinema saat dörtte başlıyor."
+      "en": "Already? The film starts at four o'clock.",
+      "vi": "Đã ba giờ rồi à? Phim bắt đầu lúc bốn giờ.",
+      "es": "¿Ya? La película empieza a las cuatro.",
+      "pt": "Já? O filme começa às quatro horas.",
+      "de": "Schon? Der Film fängt um vier Uhr an.",
+      "id": "Sudah? Filmnya mulai jam empat.",
+      "th": "แล้วเหรอคะ? หนังเริ่มตอนสี่โมงเย็นนะคะ",
+      "zh": "已经三点了？电影四点开始。",
+      "ja": "もうですか？映画は四時に始まります。",
+      "ko": "벌써요? 영화는 네 시에 시작해요.",
+      "hi": "इतनी जल्दी? फ़िल्म चार बजे शुरू होती है।",
+      "ar": "هل هي الثالثة بالفعل؟ الفيلم يبدأ في الساعة الرابعة.",
+      "ru": "Уже? Фильм начинается в четыре часа.",
+      "tr": "Şimdiden mi? Film saat dörtte başlıyor."
      }
     },
     {
@@ -1855,29 +1855,29 @@
     {
      "at": 3,
      "type": "q",
-     "q": "Le cinéma commence à quelle heure ?",
+     "q": "Le film commence à quelle heure ?",
      "options": [
       "À quatre heures",
       "À trois heures",
       "À cinq heures"
      ],
      "answer": 0,
-     "why": "Ama : « Le cinéma commence à quatre heures. » → À quatre heures",
+     "why": "Ama : « Le film commence à quatre heures. » → À quatre heures",
      "qTr": {
-      "en": "What time does the cinema start?",
-      "vi": "Rạp chiếu phim bắt đầu lúc mấy giờ?",
-      "es": "¿A qué hora empieza el cine?",
-      "pt": "A que horas o cinema começa?",
-      "de": "Um wie viel Uhr fängt das Kino an?",
-      "id": "Bioskopnya mulai jam berapa?",
-      "th": "โรงหนังเริ่มกี่โมง?",
-      "zh": "电影院几点开场？",
-      "ja": "映画館は何時に始まりますか？",
-      "ko": "영화관은 몇 시에 시작해요?",
-      "hi": "सिनेमा कितने बजे शुरू होता है?",
-      "ar": "في أي ساعة تبدأ السينما؟",
-      "ru": "Во сколько начинается кино?",
-      "tr": "Sinema saat kaçta başlıyor?"
+      "en": "What time does the film start?",
+      "vi": "Phim bắt đầu lúc mấy giờ?",
+      "es": "¿A qué hora empieza la película?",
+      "pt": "A que horas o filme começa?",
+      "de": "Um wie viel Uhr fängt der Film an?",
+      "id": "Filmnya mulai jam berapa?",
+      "th": "หนังเริ่มกี่โมง?",
+      "zh": "电影几点开始？",
+      "ja": "映画は何時に始まりますか？",
+      "ko": "영화는 몇 시에 시작해요?",
+      "hi": "फ़िल्म कितने बजे शुरू होती है?",
+      "ar": "في أي ساعة يبدأ الفيلم؟",
+      "ru": "Во сколько начинается фильм?",
+      "tr": "Film saat kaçta başlıyor?"
      }
     },
     {
@@ -2249,7 +2249,7 @@
      "answer": 0,
      "why": "Carlos : « Non, c'est à dix minutes à pied. » → Dix minutes",
      "qTr": {
-      "en": "How many minutes on foot is the station?",
+      "en": "How many minutes does it take to walk to the station?",
       "vi": "Nhà ga cách đây bao nhiêu phút đi bộ?",
       "es": "¿A cuántos minutos a pie está la estación?",
       "pt": "A estação fica a quantos minutos a pé?",
@@ -2474,7 +2474,7 @@
      "fr": "Oui, il est dans mon sac.",
      "tr": {
       "en": "Yes, it's in my bag.",
-      "vi": "Có, nó ở trong túi của mình.",
+      "vi": "Có, ô ở trong túi của mình.",
       "es": "Sí, está en mi bolso.",
       "pt": "Sim, está na minha bolsa.",
       "de": "Ja, er ist in meiner Tasche.",
@@ -2514,7 +2514,7 @@
      "fr": "Tiens, prends mon manteau bleu.",
      "tr": {
       "en": "Here, take my blue coat.",
-      "vi": "Đây, cầm áo khoác xanh của mình đi.",
+      "vi": "Đây, mặc áo khoác xanh dương của mình đi.",
       "es": "Toma, coge mi abrigo azul.",
       "pt": "Aqui, pegue meu casaco azul.",
       "de": "Hier, nimm meinen blauen Mantel.",
@@ -2594,7 +2594,7 @@
      "fr": "Voilà, tu es prête. On sort ?",
      "tr": {
       "en": "There, you're ready. Shall we go out?",
-      "vi": "Xong rồi, bạn sẵn sàng rồi. Mình ra ngoài nhé?",
+      "vi": "Thế là bạn sẵn sàng rồi. Mình ra ngoài nhé?",
       "es": "Ya está, estás lista. ¿Salimos?",
       "pt": "Pronto, você está pronta. Vamos sair?",
       "de": "So, du bist fertig. Gehen wir raus?",
@@ -2825,7 +2825,7 @@
     },
     {
      "who": "ama",
-     "fr": "Merci Carlos ! Tu es gentil.",
+     "fr": "Merci, Carlos ! Tu es gentil.",
      "tr": {
       "en": "Thank you, Carlos! You're so kind.",
       "vi": "Cảm ơn Carlos! Bạn tốt quá.",
@@ -2885,7 +2885,7 @@
     },
     {
      "who": "carlos",
-     "fr": "Ah pardon ! J'ai un cadeau pour toi.",
+     "fr": "Ah, pardon ! J'ai un cadeau pour toi.",
      "tr": {
       "en": "Oh, sorry! I have a gift for you.",
       "vi": "À, xin lỗi! Mình có một món quà cho bạn.",
@@ -2928,7 +2928,7 @@
      "fr": "Voilà. C'est un livre.",
      "tr": {
       "en": "Here you go. It's a book.",
-      "vi": "Đây. Là một cuốn sách.",
+      "vi": "Đây, một cuốn sách.",
       "es": "Aquí tienes. Es un libro.",
       "pt": "Aqui está. É um livro.",
       "de": "Bitte sehr. Es ist ein Buch.",
@@ -3085,7 +3085,7 @@
     {
      "at": 6,
      "type": "q",
-     "q": "Quel est le cadeau de Carlos ?",
+     "q": "Carlos donne quel cadeau à Ama ?",
      "options": [
       "Un livre",
       "Un gâteau",
@@ -3094,20 +3094,20 @@
      "answer": 0,
      "why": "Carlos : « Voilà. C'est un livre. » → Un livre",
      "qTr": {
-      "en": "What is Carlos's gift?",
-      "vi": "Quà của Carlos là gì?",
-      "es": "¿Cuál es el regalo de Carlos?",
-      "pt": "Qual é o presente do Carlos?",
-      "de": "Was ist Carlos' Geschenk?",
-      "id": "Apa hadiah dari Carlos?",
-      "th": "ของขวัญของคาร์ลอสคืออะไร",
-      "zh": "卡洛斯的礼物是什么？",
-      "ja": "カルロスのプレゼントは何ですか？",
-      "ko": "카를로스의 선물은 뭐예요?",
-      "hi": "कार्लोस का तोहफ़ा क्या है?",
-      "ar": "ما هدية كارلوس؟",
-      "ru": "Какой подарок у Карлоса?",
-      "tr": "Carlos'un hediyesi nedir?"
+      "en": "What gift does Carlos give Ama?",
+      "vi": "Carlos tặng Ama món quà gì?",
+      "es": "¿Qué regalo le da Carlos a Ama?",
+      "pt": "Que presente o Carlos dá para a Ama?",
+      "de": "Welches Geschenk gibt Carlos Ama?",
+      "id": "Hadiah apa yang Carlos berikan kepada Ama?",
+      "th": "คาร์ลอสให้ของขวัญอะไรกับ Ama",
+      "zh": "卡洛斯送给Ama什么礼物？",
+      "ja": "カルロスはAmaにどんなプレゼントをあげますか？",
+      "ko": "카를로스는 Ama에게 어떤 선물을 줘요?",
+      "hi": "कार्लोस Ama को कौन-सा तोहफ़ा देता है?",
+      "ar": "أي هدية يعطيها كارلوس لـ Ama؟",
+      "ru": "Какой подарок Карлос дарит Ama?",
+      "tr": "Carlos Ama'ya hangi hediyeyi veriyor?"
      }
     },
     {
