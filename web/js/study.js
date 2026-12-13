@@ -412,6 +412,7 @@
 
   // ================= TRUNG TÂM LUYỆN TẬP =================
   App.shellOn = tl => { try { return [true, 1, '1', 'true'].includes(JSON.parse(localStorage.getItem('lk.cfg')).v[tl + '_shell']); } catch (e) { return false; } }; // cờ cấu hình <tl>_shell: MẶC ĐỊNH TẮT (khung bài ko ẩn hoàn toàn)
+  const espTL = tl => (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), tl)); // zh/fi: một bài điền từ + gx (js/espr.js TLC)
   const MODES = {
     learn: { em: '🧠', get name() { return t('Học thông minh'); }, run: runLearn },
     mcq: { em: '🧩', get name() { return t('Trắc nghiệm'); }, run: src => runQuiz(src, 'mcq') },
@@ -436,8 +437,8 @@
     ptp: { em: '🇧🇷', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'), 'pt')) },
     frx: { em: '🇫🇷', get name() { return t('Luyện định dạng DELF/DALF'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'fr')) },
     ja: { em: '🇯🇵', get name() { return t('Luyện tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'ja')) },
-    zh: { em: '🇨🇳', get name() { return t('Luyện tiếng Trung'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'zh')) },
-    fi: { em: '🇫🇮', get name() { return t('Luyện tiếng Phần Lan'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'fi')) },
+    zh: { em: '🇨🇳', get name() { return t('Luyện tiếng Trung'); }, run: espTL('zh') },
+    fi: { em: '🇫🇮', get name() { return t('Luyện tiếng Phần Lan'); }, run: espTL('fi') },
     jak: { em: '🇯🇵', get name() { return t('Chữ cái tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.need('jakana')).then(() => App.jakana && App.jakana(q.get('sc'), q.get('r'), q.get('m'))) },
     jax: { em: '🇯🇵', get name() { return t('Luyện theo định dạng JLPT'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ja')) },
     kox: { em: '🇰🇷', get name() { return t('Luyện theo định dạng TOPIK'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'ko')) },

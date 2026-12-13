@@ -23,10 +23,17 @@ ok(/\n {4}pt: \{[^\n]*App\.espr\(q\.get\('lv'\), q\.get\('p'\), 'pt'\)/.test(stu
 const appjs = fs.readFileSync(path.join(WEB, 'js/app.js'), 'utf8');
 const loaded = []; App.loadScript = async src => { loaded.push(src); w.eval(fs.readFileSync(path.join(WEB, src), 'utf8')); };
 const spoken = [], accents = [], rewards = []; UI.tts = (t, a) => { spoken.push(t); accents.push(a); }; App.reward = async d => { rewards.push(d); };
+const fullOf = it => it[2].replace('___', it[3]).replace(/\s*\([^)]*\)/, '').trim(), sortT = a => a.slice().sort().join('|');
+const solveBuild = (DR, wrong) => { // xếp câu (fi có khoảng trắng giữa từ; zh thì không có bài xếp)
+  const bub = $('#lsnBub').textContent, tiles = [...w.document.querySelectorAll('#lsnBank [data-i]')], bank = sortT(tiles.map(x => x.textContent.trim()));
+  const it = DR.find(i => i[0] === 'g' && i[5] && bub.includes(i[5]) && sortT(fullOf(i).split(/\s+/)) === bank); if (!it) return null;
+  const used = new Set(), order = wrong ? tiles : fullOf(it).split(/\s+/).map(x => tiles.find(b => !used.has(b) && b.textContent.trim() === x && used.add(b)));
+  order.forEach(b => b && b.click()); $('#lsnCheck').click(); return it;
+};
 for (const [tl, G, Gx] of [['zh', 'ZHX', 'zhGx'], ['fi', 'FIX', 'fiGx']]) {
   ok(L15.every(l => App[Gx][l] === `packs/tl/${tl}/drill/gx-${l}.js` && fs.existsSync(path.join(WEB, App[Gx][l]))), `${tl}: bảng ${Gx} 15 ngôn ngữ trỏ web/packs/tl/${tl}/drill, tệp có thật`);
   ok(new RegExp(`${tl}pr: \\['packs/tl/${tl}/drill/dr\\.js'\\]`).test(bun) && new RegExp(`'${tl}pr'`).test(appjs), `${tl}: bundle ${tl}pr ngoài cpack + add-on (EXT_NO) trả []`);
-  ok(new RegExp(`\\n {4}${tl}: \\{[^\\n]*App\\.espr\\(q\\.get\\('lv'\\), q\\.get\\('p'\\), '${tl}'\\)`).test(study), `${tl}: study.js MODES.${tl} → espr`);
+  ok(new RegExp(`\\n {4}${tl}: \\{[^\\n]*run: espTL\\('${tl}'\\)`).test(study), `${tl}: study.js MODES.${tl} → espr`);
   for (const lv of ['A1', 'B2']) {
     rewards.length = 0; accents.length = 0; loaded.length = 0;
     await App.espr(lv, undefined, tl); await tick(80);
@@ -39,7 +46,10 @@ for (const [tl, G, Gx] of [['zh', 'ZHX', 'zhGx'], ['fi', 'FIX', 'fiGx']]) {
     };
     let wrongSeen = false, whySeen = false;
     for (let q = 0; q < 10; q++) {
-      const wrong = q === 3, it = find(); ok(!!it, `${tl} ${lv} câu ${q + 1}: tìm thấy trong dữ liệu`); if (!it) break;
+      const wrong = q === 3;
+      if ($('#lsnBank')) { const b = solveBuild(DR, wrong); ok(!!b, `${tl} ${lv} câu ${q + 1}: xếp câu tìm thấy trong dữ liệu`); if (!b) break; await tick();
+        const fb = $('#lsnFoot'); ok(!!fb && !!$('#lsnNext'), `${tl} ${lv} câu ${q + 1}: phản hồi + Tiếp tục`); if (wrong) { wrongSeen = /bad/.test(fb.className); whySeen = !!w[G].gx.en[b[1]] && fb.textContent.includes(w[G].gx.en[b[1]][1].slice(0, 20)); } $('#lsnNext').click(); await tick(); continue; }
+      const it = find(); ok(!!it, `${tl} ${lv} câu ${q + 1}: tìm thấy trong dữ liệu`); if (!it) break;
       const opts = $$('#lsnBody .lsn-opt'); ok(opts.length >= 3, `${tl} ${lv} câu ${q + 1}: ≥ 3 phương án`);
       (wrong ? opts.find(o => o.dataset.o !== it[3]) : opts.find(o => o.dataset.o === it[3])).click(); $('#lsnCheck').click(); await tick();
       const fb = $('#lsnFoot'); ok(!!fb && !!$('#lsnNext'), `${tl} ${lv} câu ${q + 1}: phản hồi + Tiếp tục`);
