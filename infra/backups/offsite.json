@@ -5,10 +5,10 @@
   "repo": "mrquyenbkpro/lexkite-backup",
   "files": {
    "d1/lexkite-d1-main.bak.ndjson": {
-    "sha256": "580f76396d09650b6ecbf3399588a1ba99046c9cd38375150862783c9d0da1aa",
-    "size": 5296052,
-    "src": "lexkite-d1-main-20261212.bak.ndjson",
-    "at": "2026-12-12T15:33:06.723Z"
+    "sha256": "18b3f5ca80b8b75b432d3c0d00bc051eee2c2dbe49e27d280d05e8e776db9c76",
+    "size": 5340245,
+    "src": "lexkite-d1-main-20261213.bak.ndjson",
+    "at": "2026-12-13T14:22:07.934Z"
    },
    "code/full.bundle": {
     "sha256": "148d3c2bb4b3a9fa08ae4759511d8ecf06cc058d71877a9ff0f19ac0c6084705",
@@ -1606,12 +1606,6 @@
     "src": "s04-scripts.zip",
     "at": "2026-12-11T09:32:24.300Z"
    },
-   "releases/android-aab/lexkite-1.1.0-2576.aab": {
-    "sha256": "c7a97fd1d1e01260158452682c4bf405f97d5d4c92baffbe86a5f10c2d764d47",
-    "size": 89421835,
-    "src": "lexkite-1.1.0-2576.aab",
-    "at": "2026-12-13T05:45:43.974Z"
-   },
    "originals/city-s06-originals/S06_E01_part1.zip": {
     "sha256": "0c176371b5d0114972abf036cc54e8d5d52eae362207fb462991a0b84c0fa694",
     "size": 76532693,
@@ -1761,8 +1755,164 @@
     "size": 85959,
     "src": "S06_scripts_qa_manifests.zip",
     "at": "2026-12-13T05:56:47.799Z"
+   },
+   "releases/android-aab/lexkite-1.1.0-2593.aab": {
+    "sha256": "e82d20b81d5812d1612548a4ad6598d27b78ffb1bf9de93367c9296a24059689",
+    "size": 90132434,
+    "src": "lexkite-1.1.0-2593.aab",
+    "at": "2026-12-13T14:22:54.791Z"
+   },
+   "originals/city-s07-originals/S07_E01_part1.zip": {
+    "sha256": "f85b908f1abf34acc7f132558e3d709b7437de86e0b4204a82b77e91b37f26ac",
+    "size": 60656707,
+    "src": "S07_E01_part1.zip",
+    "at": "2026-12-13T14:23:15.147Z"
+   },
+   "originals/city-s07-originals/S07_E01_part2.zip": {
+    "sha256": "7e389203c455137f539416e920cc497aaf17903b7e5ad67fbf1dfc269e04ff7d",
+    "size": 63744054,
+    "src": "S07_E01_part2.zip",
+    "at": "2026-12-13T14:23:25.322Z"
+   },
+   "originals/city-s07-originals/S07_E02_part1.zip": {
+    "sha256": "6d68cc4a30a73802a19afcdb3cdd7d582bc670536293e3ffde30161e781dad9c",
+    "size": 82609893,
+    "src": "S07_E02_part1.zip",
+    "at": "2026-12-13T14:23:36.317Z"
+   },
+   "originals/city-s07-originals/S07_E02_part2.zip": {
+    "sha256": "a3f9d198a770e94e4fab47f48ae755d49612efbc11bc874a6c927ff6cfb698c9",
+    "size": 79531840,
+    "src": "S07_E02_part2.zip",
+    "at": "2026-12-13T14:23:44.262Z"
+   },
+   "originals/city-s07-originals/S07_E03_part1.zip": {
+    "sha256": "6e6e5ca090b2d94cf180930472695dc5380762a6e337af421c0eecb2211c1066",
+    "size": 97696385,
+    "src": "S07_E03_part1.zip",
+    "at": "2026-12-13T14:23:52.313Z"
+   },
+   "originals/city-s07-originals/S07_E03_part2.zip": {
+    "sha256": "7e99f1597c3c2efc1d8051178bf2237d9628b5f100b6c9477d39095cafd0e07c",
+    "size": 88337620,
+    "src": "S07_E03_part2.zip",
+    "at": "2026-12-13T14:24:00.357Z"
+   },
+   "originals/city-s07-originals/S07_E04_part1.zip": {
+    "sha256": "8d4965b1a37165ca36f36189ce4b1194f58a2cb4d68d122a0943eebdf2a33147",
+    "size": 71282749,
+    "src": "S07_E04_part1.zip",
+    "at": "2026-12-13T14:24:13.181Z"
+   },
+   "originals/city-s07-originals/S07_E04_part2.zip": {
+    "sha256": "517b4ee4aab26f93e7ce562448fbad423e8bbf4cd2f5e95a367b911a8aed999f",
+    "size": 71661857,
+    "src": "S07_E04_part2.zip",
+    "at": "2026-12-13T14:24:20.309Z"
+   },
+   "originals/city-s07-originals/S07_E05_part1.zip": {
+    "sha256": "1c57b81a4a1f0866c6ddaf4cc6762cfab32d951bb4414667f7b8b5ec3656d062",
+    "size": 77796129,
+    "src": "S07_E05_part1.zip",
+    "at": "2026-12-13T14:24:28.765Z"
+   },
+   "originals/city-s07-originals/S07_E05_part2.zip": {
+    "sha256": "f7a74030f1c8c655af954fae80e8b6d254e92c487332c5344ab9a5bcba3e2400",
+    "size": 78284847,
+    "src": "S07_E05_part2.zip",
+    "at": "2026-12-13T14:24:34.648Z"
+   },
+   "originals/city-s07-originals/S07_E06_part1.zip": {
+    "sha256": "ad89357f20519e28205d90ef5f410f3d1daab489e656345e02eccb65a6696acb",
+    "size": 86723657,
+    "src": "S07_E06_part1.zip",
+    "at": "2026-12-13T14:24:40.340Z"
+   },
+   "originals/city-s07-originals/S07_E06_part2.zip": {
+    "sha256": "4d95202e458ffb077802955626b6249fafb2f267b113b9ffb8e8d491a1f7184e",
+    "size": 83842059,
+    "src": "S07_E06_part2.zip",
+    "at": "2026-12-13T14:24:45.814Z"
+   },
+   "originals/city-s07-originals/S07_E07_part1.zip": {
+    "sha256": "549d68a2fb1d2864437a816dd5b751fdce92d89518d420de63905b29f4ef91ca",
+    "size": 70302214,
+    "src": "S07_E07_part1.zip",
+    "at": "2026-12-13T14:24:50.507Z"
+   },
+   "originals/city-s07-originals/S07_E07_part2.zip": {
+    "sha256": "d842fd1a5d09b00e970fd3464b0c62f1cc7de6d88b0cd4fd5011a880679f0d72",
+    "size": 75896456,
+    "src": "S07_E07_part2.zip",
+    "at": "2026-12-13T14:24:56.171Z"
+   },
+   "originals/city-s07-originals/S07_E08_part1.zip": {
+    "sha256": "2edbaa8b1e6928f386250d79765a535ba29a006f6559be0030fcdb2e7016f31b",
+    "size": 68439671,
+    "src": "S07_E08_part1.zip",
+    "at": "2026-12-13T14:25:02.155Z"
+   },
+   "originals/city-s07-originals/S07_E08_part2.zip": {
+    "sha256": "2e169a8b215a0410dab3a0a0a907ac86a9121e6383ee2d3b32b3b16de5bfa0e6",
+    "size": 66074719,
+    "src": "S07_E08_part2.zip",
+    "at": "2026-12-13T14:25:07.392Z"
+   },
+   "originals/city-s07-originals/S07_E09_part1.zip": {
+    "sha256": "ff1b87b791acdc90ee7a45c259d3907907038e0655729f1f4e5bf92835bf61cc",
+    "size": 84748958,
+    "src": "S07_E09_part1.zip",
+    "at": "2026-12-13T14:25:13.089Z"
+   },
+   "originals/city-s07-originals/S07_E09_part2.zip": {
+    "sha256": "b4ebea542a4e6e40894fc061d1c795e065d57d84d8f193abe0231f5edcf7f393",
+    "size": 88239046,
+    "src": "S07_E09_part2.zip",
+    "at": "2026-12-13T14:25:19.543Z"
+   },
+   "originals/city-s07-originals/S07_E10_part1.zip": {
+    "sha256": "6920fe13e6c7804b301b18c77c755f31fc804a1cd8520af1d598a897a47c50ce",
+    "size": 82127488,
+    "src": "S07_E10_part1.zip",
+    "at": "2026-12-13T14:25:25.333Z"
+   },
+   "originals/city-s07-originals/S07_E10_part2.zip": {
+    "sha256": "7581cea68db07bdf7a0e6b52ed1121cc0265e2a35b0c4dc0c81f25b3ea89b546",
+    "size": 81638218,
+    "src": "S07_E10_part2.zip",
+    "at": "2026-12-13T14:25:31.544Z"
+   },
+   "originals/city-s07-originals/S07_E11_part1.zip": {
+    "sha256": "226112e01c067d921cffea155841e61527c4a694aa551116d2dd6d94a7577d8c",
+    "size": 95635469,
+    "src": "S07_E11_part1.zip",
+    "at": "2026-12-13T14:25:37.027Z"
+   },
+   "originals/city-s07-originals/S07_E11_part2.zip": {
+    "sha256": "51bc447f4896e94f2b2577bd2e3f31fb7cf6d883f54b13769900abddeed0a785",
+    "size": 91717980,
+    "src": "S07_E11_part2.zip",
+    "at": "2026-12-13T14:25:43.059Z"
+   },
+   "originals/city-s07-originals/S07_E12_part1.zip": {
+    "sha256": "b58f15e8d00f04d990a2c09eee87facc08be3375536987aa5f98aac5dcbd0d2d",
+    "size": 87905897,
+    "src": "S07_E12_part1.zip",
+    "at": "2026-12-13T14:25:49.089Z"
+   },
+   "originals/city-s07-originals/S07_E12_part2.zip": {
+    "sha256": "ba672c6f7db541e27fb391831e4eceaf6e4b755db3c2f7ca897287fb8b78c151",
+    "size": 83199450,
+    "src": "S07_E12_part2.zip",
+    "at": "2026-12-13T14:25:55.240Z"
+   },
+   "originals/city-s07-originals/S07_scripts_qa_manifests.zip": {
+    "sha256": "d97bba46b13eecabf715de35a82c881e9a006169429aea113c879bee0f99c749",
+    "size": 83981,
+    "src": "S07_scripts_qa_manifests.zip",
+    "at": "2026-12-13T14:25:58.265Z"
    }
   }
  },
- "updated": "2026-12-13T05:56:53.074Z"
+ "updated": "2026-12-13T14:26:00.001Z"
 }
