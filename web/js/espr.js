@@ -10,6 +10,8 @@
     fr: { G: 'FRX', data: 'frpr', day: 'frday', lv: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], get title() { return t('Luyện tiếng Pháp'); }, acc: a => t('Cẩn thận dấu (é, è, ç…): {a}', { a }), gx: App.frGx },
     ja: { G: 'JAX', data: 'japr', get title() { return t('Luyện tiếng Nhật'); }, acc: () => '', gx: App.jaGx, lv: ['A1', 'A2', 'B1', 'B2', 'C1'] }, // N5→N1 (điểm N2 = B2, N1 = C1); chỉ điền từ (không bài chia)
     ko: { G: 'KOX', data: 'kopr', day: 'koday', get title() { return t('Luyện tiếng Hàn'); }, acc: () => '', gx: App.koGx, lv: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] }, // ko: gói packs/tl/ko/drill; chỉ điền từ (không bài chia, không xếp câu)
+    zh: { G: 'ZHX', data: 'zhpr', get title() { return t('Luyện tiếng Trung'); }, acc: () => '', gx: App.zhGx, lv: ['A1', 'A2', 'B1', 'B2'] }, // zh: gói packs/tl/zh/drill; chỉ điền từ (không bài chia, không xếp câu – chữ không cách từ)
+    fi: { G: 'FIX', data: 'fipr', get title() { return t('Luyện tiếng Phần Lan'); }, acc: () => '', gx: App.fiGx, lv: ['A1', 'A2', 'B1', 'B2'] }, // fi: gói packs/tl/fi/drill; chỉ điền từ
     pt: { G: 'PTX', data: 'ptpr', day: 'ptday', get title() { return t('Luyện tiếng Bồ Đào Nha'); }, acc: a => t('Cẩn thận dấu (ã, ç, é…): {a}', { a }), gx: App.ptGx, lv: ['A1', 'A2', 'B1', 'B2'] }, // pt-BR: gói có thêm B2
   };
   let TL = 'es'; const C = () => TLC[TL], LVS = () => C().lv || LV, GX = () => C().gx, KEY = () => 'lk.' + TL + '.lv';
@@ -24,7 +26,7 @@
   // Xếp câu (b, docs/TARGET-PARITY.md P1): câu điền từ đã điền đáp án → nghe + xếp thẻ; chỉ ngôn ngữ cách chữ bằng dấu cách (es/fr/pt), 4–10 thẻ
   const toks = s => s.split(/\s+/).filter(Boolean);
   const fullOf = it => it[2].replace('___', it[3]).replace(/\s*\([^)]*\)/, '').trim();
-  const canBuild = it => it[0] === 'g' && TL !== 'ja' && TL !== 'ko' && it[5] && (n => n >= 4 && n <= 10)(toks(fullOf(it)).length);
+  const canBuild = it => it[0] === 'g' && !['ja', 'ko', 'zh'].includes(TL) && it[5] && (n => n >= 4 && n <= 10)(toks(fullOf(it)).length);
   const asBuild = (it, rnd) => { const f = fullOf(it), w = toks(f); let order = rnd(w.map((_, i) => i)); if (order.every((v, i) => v === i)) order = order.reverse(); return ['b', it[1], f, f, order.map(i => w[i]), it[5], w]; };
   // Từ mới của ngày (docs/TARGET-PARITY.md P2): wo.words = [{ w, g, ex }] (từ · nghĩa theo ngôn ngữ người học · câu ví dụ) → xen 'm' chọn nghĩa đúng và 'v' điền từ vào câu ví dụ (khi câu chứa đúng từ)
   const reEsc = x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
