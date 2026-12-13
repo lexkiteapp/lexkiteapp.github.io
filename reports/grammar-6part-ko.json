@@ -1,13 +1,13 @@
 {
  "tl": "ko",
- "points": 200,
- "migrated": 200,
- "passing": 200,
+ "points": 210,
+ "migrated": 210,
+ "passing": 210,
  "notMigrated": 0,
  "exercises": {
   "rule": "≥ 8 bài, ≥ 7 dạng (chỉ báo cáo – máy bài tập ko mới có dạng cloze)",
   "met": 0,
-  "ofMigrated": 200,
+  "ofMigrated": 210,
   "typesAvailable": [
    "cloze"
   ]
@@ -212,7 +212,17 @@
   "instead-eun-daesine",
   "since-eun-ji",
   "upon-doing-da-boni",
-  "will-so-eul-teni-kka"
+  "will-so-eul-teni-kka",
+  "although-geonman",
+  "as-you-know-dasipi",
+  "by-doing-eumeuroseo",
+  "due-to-euro-inhae",
+  "even-if-deorado",
+  "half-heartedly-neun-dung",
+  "no-sooner-gi-ga-museopge",
+  "or-deunji",
+  "tell-me-damyeonseo",
+  "whether-eulkka-malkka"
  ],
  "errors": 0
 }
