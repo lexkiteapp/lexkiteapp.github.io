@@ -4639,7 +4639,7 @@
   ],
   "de-b1-word-order-tekamolo": [
    {
-    "s": "(Neutrale Reihenfolge) Ich fahre ___.",
+    "s": "(Neutrale Reihenfolge nach TeKaMoLo) Ich fahre ___.",
     "a": "morgen mit dem Zug nach Berlin",
     "o": [
      "nach Berlin mit dem Zug morgen",
@@ -4647,11 +4647,11 @@
      "mit dem Zug nach Berlin morgen",
      "nach Berlin morgen mit dem Zug"
     ],
-    "en": "(Neutral word order.) I am going to Berlin by train tomorrow.",
+    "en": "(Use neutral TeKaMoLo order.) I am going to Berlin by train tomorrow.",
     "why": "In neutral order adverbials go time, manner, place: morgen, then mit dem Zug, then the destination nach Berlin last."
    },
    {
-    "s": "(Neutrale Reihenfolge) Er hat ___ gearbeitet.",
+    "s": "(Neutrale Reihenfolge nach TeKaMoLo) Er hat ___ gearbeitet.",
     "a": "gestern wegen der Hitze zu Hause",
     "o": [
      "gestern wegen der Hitze zu Hause",
@@ -4659,11 +4659,11 @@
      "wegen der Hitze zu Hause gestern",
      "zu Hause gestern wegen der Hitze"
     ],
-    "en": "(Neutral word order.) He worked at home yesterday because of the heat.",
+    "en": "(Use neutral TeKaMoLo order.) He worked at home yesterday because of the heat.",
     "why": "In neutral order adverbials go time, cause, place: gestern, then wegen der Hitze, then zu Hause before the participle."
    },
    {
-    "s": "(Neutrale Reihenfolge) Die Kinder spielen ___.",
+    "s": "(Neutrale Reihenfolge nach TeKaMoLo) Die Kinder spielen ___.",
     "a": "am Nachmittag fröhlich im Garten",
     "o": [
      "am Nachmittag fröhlich im Garten",
@@ -4671,7 +4671,7 @@
      "fröhlich im Garten am Nachmittag",
      "im Garten am Nachmittag fröhlich"
     ],
-    "en": "(Neutral word order.) The children play happily in the garden in the afternoon.",
+    "en": "(Use neutral TeKaMoLo order.) The children play happily in the garden in the afternoon.",
     "why": "In neutral order adverbials go time, manner, place: am Nachmittag, then fröhlich, then im Garten."
    }
   ],
