@@ -1,0 +1,571 @@
+{
+ "v": 1,
+ "exam": "JLPT",
+ "lv": "N3",
+ "batch": 3,
+ "status": "reviewed",
+ "review": {
+  "ids": [
+   "ja-N3-3-n3-b1-1",
+   "ja-N3-3-n3-b2-1"
+  ],
+  "by": "Claude (AI tự soát: đúng một đáp án, evidence, why khớp nhãn; chưa có người soát)",
+  "date": "2026-12-13"
+ },
+ "passages": [
+  {
+   "pid": "n3-b1",
+   "type": "medium",
+   "text": "のら猫の子に比べてなんという著しい対照だろう。彼は生まれ落ちると同時に人類を敵として見なければならない運命を授けられるのに、これははじめから人間の好意に絶対の信頼をおいている。見ず知らずの家にもらわれて来て、そしてもうそこをわが家として少しも疑わず恐れてもいない。どんなにひどく扱われても、それはすべてよい意味にしか受け取られないように見えるのである。\nそれはそうと、私はうちで猫を飼うという事に承認を与えた覚えはなかったようである。子猫をもらうという事について相談はしばしば受けたようであるが積極的に同意はまだしなかったはずであった。しかし今眼前にこの美しいそして子供子供した小動物を置いて見ているうちにそんな問題は自然に消えてしまった。",
+   "notes": [
+    {
+     "w": "積極的に",
+     "r": "せっきょくてきに"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "ねずみと猫",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2335.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 39–40 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-3-n3-b1-1",
+     "section": "read",
+     "type": "medium",
+     "q": "この子猫は、のら猫の子とちがって、人間をどう思っていますか。",
+     "options": [
+      "人間をてきだと思っている",
+      "人間をしんじている",
+      "人間をこわがっている",
+      "人間にきょうみがない"
+     ],
+     "answer": 1,
+     "evidence": "これははじめから人間の好意に絶対の信頼をおいている",
+     "why": {
+      "en": "(2) The kitten trusts humans from the start: \"はじめから人間の好意に絶対の信頼をおいている\". Unlike a stray's kitten, it does not see people as enemies.",
+      "vi": "(2) Mèo con tin người ngay từ đầu: \"はじめから人間の好意に絶対の信頼をおいている\". Khác mèo hoang con, nó không coi con người là kẻ thù.",
+      "es": "(2) El gatito confía en los humanos desde el principio: \"はじめから人間の好意に絶対の信頼をおいている\". A diferencia del gatito callejero, no ve a las personas como enemigos.",
+      "pt": "(2) O gatinho confia nos humanos desde o início: \"はじめから人間の好意に絶対の信頼をおいている\". Ao contrário do filhote de gato de rua, não vê as pessoas como inimigas.",
+      "fr": "(2) Le chaton fait confiance aux humains dès le début : \"はじめから人間の好意に絶対の信頼をおいている\". Contrairement au chaton errant, il ne voit pas les gens comme des ennemis.",
+      "de": "(2) Das Kätzchen vertraut den Menschen von Anfang an: \"はじめから人間の好意に絶対の信頼をおいている\". Anders als ein Streunerjunges sieht es Menschen nicht als Feinde.",
+      "id": "(2) Anak kucing ini percaya pada manusia sejak awal: \"はじめから人間の好意に絶対の信頼をおいている\". Berbeda dengan anak kucing liar, ia tidak menganggap manusia musuh.",
+      "th": "(2) ลูกแมวเชื่อใจมนุษย์ตั้งแต่แรก: \"はじめから人間の好意に絶対の信頼をおいている\" ต่างจากลูกแมวจรที่มองคนเป็นศัตรู",
+      "zh": "(2) 小猫从一开始就信任人类：\"はじめから人間の好意に絶対の信頼をおいている\"。与野猫的幼崽不同，它不把人当作敌人。",
+      "ja": "(2) この子猫は\"はじめから人間の好意に絶対の信頼をおいている\"とあります。のら猫の子とちがい、人間を敵と見ていません。",
+      "ko": "(2) 새끼 고양이는 처음부터 사람을 믿습니다: \"はじめから人間の好意に絶対の信頼をおいている\". 길고양이 새끼와 달리 사람을 적으로 보지 않습니다.",
+      "hi": "(2) बिल्ली का बच्चा शुरू से इंसानों पर भरोसा करता है: \"はじめから人間の好意に絶対の信頼をおいている\"। आवारा बच्चे की तरह वह इंसानों को दुश्मन नहीं मानता।",
+      "ar": "(2) يثق القط الصغير بالبشر منذ البداية: \"はじめから人間の好意に絶対の信頼をおいている\". وعلى عكس صغير القط الضال لا يرى الناس أعداء.",
+      "ru": "(2) Котёнок доверяет людям с самого начала: \"はじめから人間の好意に絶対の信頼をおいている\". В отличие от бродячего котёнка, он не считает людей врагами.",
+      "tr": "(2) Yavru kedi en baştan insanlara güvenir: \"はじめから人間の好意に絶対の信頼をおいている\". Sokak yavrusunun aksine insanları düşman görmez."
+     }
+    },
+    {
+     "id": "ja-N3-3-n3-b1-2",
+     "section": "read",
+     "type": "medium",
+     "q": "ねこを飼うことについて、書いた人はどうでしたか。",
+     "options": [
+      "さんせいした覚えはない",
+      "さいしょからよろこんでいた",
+      "家族にはんたいしていた",
+      "話を聞こうとしなかった"
+     ],
+     "answer": 0,
+     "evidence": "私はうちで猫を飼うという事に承認を与えた覚えはなかった",
+     "why": {
+      "en": "(1) The writer says \"承認を与えた覚えはなかった\": he does not remember approving keeping a cat, though he was often consulted.",
+      "vi": "(1) Tác giả viết \"承認を与えた覚えはなかった\": ông không nhớ mình đã đồng ý nuôi mèo, dù thường được hỏi ý kiến.",
+      "es": "(1) El autor dice \"承認を与えた覚えはなかった\": no recuerda haber aprobado tener un gato, aunque lo consultaban a menudo.",
+      "pt": "(1) O autor diz \"承認を与えた覚えはなかった\": não se lembra de ter aprovado ter um gato, embora fosse consultado com frequência.",
+      "fr": "(1) L'auteur dit \"承認を与えた覚えはなかった\" : il ne se souvient pas d'avoir approuvé d'avoir un chat, bien qu'on l'ait souvent consulté.",
+      "de": "(1) Der Autor sagt \"承認を与えた覚えはなかった\": Er erinnert sich nicht, der Katzenhaltung zugestimmt zu haben, obwohl man ihn oft fragte.",
+      "id": "(1) Penulis berkata \"承認を与えた覚えはなかった\": ia tidak ingat pernah menyetujui memelihara kucing, meski sering diajak berunding.",
+      "th": "(1) ผู้เขียนบอกว่า \"承認を与えた覚えはなかった\" เขาจำไม่ได้ว่าเคยอนุมัติให้เลี้ยงแมว แม้จะถูกปรึกษาบ่อยๆ",
+      "zh": "(1) 作者写道\"承認を与えた覚えはなかった\"：虽然常被商量，他不记得自己同意过养猫。",
+      "ja": "(1) 筆者は\"承認を与えた覚えはなかった\"と書いています。何度も相談されましたが、猫を飼うことに賛成した覚えはないのです。",
+      "ko": "(1) 필자는 \"承認を与えた覚えはなかった\"라고 씁니다. 자주 상의를 받았지만 고양이를 키우는 데 찬성한 기억은 없습니다.",
+      "hi": "(1) लेखक कहता है \"承認を与えた覚えはなかった\": उससे अक्सर सलाह ली गई, पर उसे बिल्ली पालने की मंज़ूरी देना याद नहीं।",
+      "ar": "(1) يقول الكاتب \"承認を与えた覚えはなかった\": لا يتذكر أنه وافق على تربية قط رغم استشارته مرارًا.",
+      "ru": "(1) Автор пишет \"承認を与えた覚えはなかった\": он не помнит, что соглашался завести кошку, хотя с ним часто советовались.",
+      "tr": "(1) Yazar \"承認を与えた覚えはなかった\" der: sık sık danışılmasına rağmen kedi beslemeyi onayladığını hatırlamıyor."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-b2",
+   "type": "medium",
+   "text": "山道のトロッコにうっかり乗った子供が遠くまではこばれた後に車から降ろされただ一人取り残されて急に心細くなり、夢中になって家路をさしていっさんに駆け出す。泣きだしそうにはなるが一生懸命だから思うようには泣けない、ただ鼻をくうくう鳴らすだけであった。やっとわが家に飛び込むと同時にわっと泣きだして止め度もなく泣きつづけるのである。\n小さな子が道でころんですねや手のひらをすりむいても、人が見ていないと容易には泣かない、だれかが見つけていたわるとはじめて泣きだす、それが母親などだと泣き方がいっそうはげしい。\nおとなでもいろいろなふしあわせを主観して苦しんでいる間はなかなか泣けないが、不幸な自分を客観し哀れむ態度がとれるようになって初めて泣くことが許されるようである。",
+   "notes": [
+    {
+     "w": "駆け出す",
+     "r": "かけだす"
+    }
+   ],
+   "src": {
+    "kind": "aozora",
+    "work": "自由画稿",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2504.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 233–235 của bản Aozora (3 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-3-n3-b2-1",
+     "section": "read",
+     "type": "medium",
+     "q": "子供はひとりになったとき、どんな気持ちになりましたか。",
+     "options": [
+      "とてもうれしい気持ちになった",
+      "だれかにおこりたくなった",
+      "つまらなくてねむくなった",
+      "急に心細くなった"
+     ],
+     "answer": 3,
+     "evidence": "急に心細くなり",
+     "why": {
+      "en": "(4) The child suddenly felt lonely and uneasy: the text says 「急に心細くなり」 after being left alone.",
+      "vi": "(4) Đứa trẻ bỗng thấy cô đơn, lo sợ: văn bản viết 「急に心細くなり」 sau khi bị bỏ lại một mình.",
+      "es": "(4) El niño se sintió de repente solo e inseguro: el texto dice 「急に心細くなり」 al quedarse solo.",
+      "pt": "(4) A criança sentiu-se de repente sozinha e insegura: o texto diz 「急に心細くなり」 ao ficar só.",
+      "fr": "(4) L'enfant se sent soudain seul et inquiet : le texte dit 「急に心細くなり」 après avoir été laissé seul.",
+      "de": "(4) Das Kind fühlt sich plötzlich allein und verunsichert: Im Text steht 「急に心細くなり」, nachdem es allein zurückbleibt.",
+      "id": "(4) Anak itu tiba-tiba merasa sendirian dan cemas: teks menyebut 「急に心細くなり」 setelah ditinggal sendiri.",
+      "th": "(4) เด็กรู้สึกเหงาและไม่มั่นใจขึ้นมาทันที ข้อความเขียนว่า 「急に心細くなり」 หลังถูกทิ้งให้อยู่คนเดียว",
+      "zh": "(4) 孩子突然感到孤单不安：文中写道「急に心細くなり」，因为被独自留下。",
+      "ja": "(4) 一人だけ取り残された子供は、本文に「急に心細くなり」とあるように、急に心細くなりました。",
+      "ko": "(4) 아이는 갑자기 외롭고 불안해졌습니다. 본문에 「急に心細くなり」라고 나옵니다.",
+      "hi": "(4) बच्चा अचानक अकेला और डरा हुआ महसूस करने लगा: पाठ में 「急に心細くなり」 लिखा है।",
+      "ar": "(4) شعر الطفل فجأة بالوحدة والقلق: يقول النص 「急に心細くなり」 بعد أن تُرك وحده.",
+      "ru": "(4) Ребёнок вдруг почувствовал себя одиноким и тревожным: в тексте 「急に心細くなり」 после того, как его оставили одного.",
+      "tr": "(4) Çocuk birden yalnız ve tedirgin hissetti: metinde yalnız bırakıldıktan sonra 「急に心細くなり」 yazıyor."
+     }
+    },
+    {
+     "id": "ja-N3-3-n3-b2-2",
+     "section": "read",
+     "type": "medium",
+     "q": "小さな子がころんで手をすりむいたとき、いつ泣きだしますか。",
+     "options": [
+      "ころんだらすぐ、大きな声で泣く",
+      "だれも見ていなくても、いつも泣く",
+      "だれかが見つけてくれたとき",
+      "家に帰ってから、一人で泣く"
+     ],
+     "answer": 2,
+     "evidence": "だれかが見つけていたわるとはじめて泣きだす",
+     "why": {
+      "en": "(3) The child cries only when someone notices and comforts them: 「だれかが見つけていたわるとはじめて泣きだす」.",
+      "vi": "(3) Đứa trẻ chỉ khóc khi có người phát hiện và dỗ dành: 「だれかが見つけていたわるとはじめて泣きだす」.",
+      "es": "(3) El niño solo llora cuando alguien lo ve y lo consuela: 「だれかが見つけていたわるとはじめて泣きだす」.",
+      "pt": "(3) A criança só chora quando alguém a vê e a conforta: 「だれかが見つけていたわるとはじめて泣きだす」.",
+      "fr": "(3) L'enfant ne pleure que lorsque quelqu'un le remarque et le réconforte : 「だれかが見つけていたわるとはじめて泣きだす」.",
+      "de": "(3) Das Kind weint erst, wenn jemand es bemerkt und tröstet: 「だれかが見つけていたわるとはじめて泣きだす」.",
+      "id": "(3) Anak baru menangis saat seseorang melihat dan menghiburnya: 「だれかが見つけていたわるとはじめて泣きだす」.",
+      "th": "(3) เด็กจะร้องไห้ก็ต่อเมื่อมีคนเห็นและปลอบ: 「だれかが見つけていたわるとはじめて泣きだす」",
+      "zh": "(3) 孩子要等到有人发现并安慰时才哭：「だれかが見つけていたわるとはじめて泣きだす」。",
+      "ja": "(3) 本文に「だれかが見つけていたわるとはじめて泣きだす」とあり、人に見つけられていたわられたときに泣きます。",
+      "ko": "(3) 아이는 누군가 발견하고 달래 줄 때 비로소 웁니다: 「だれかが見つけていたわるとはじめて泣きだす」.",
+      "hi": "(3) बच्चा तभी रोता है जब कोई देखकर उसे सांत्वना देता है: 「だれかが見つけていたわるとはじめて泣きだす」।",
+      "ar": "(3) لا يبكي الطفل إلا عندما يلاحظه أحد ويواسيه: 「だれかが見つけていたわるとはじめて泣きだす」.",
+      "ru": "(3) Ребёнок плачет только когда кто-то заметит и утешит его: 「だれかが見つけていたわるとはじめて泣きだす」.",
+      "tr": "(3) Çocuk ancak biri onu görüp teselli edince ağlar: 「だれかが見つけていたわるとはじめて泣きだす」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-b3",
+   "type": "short",
+   "text": "木精はやはり答えない。\nフランツはじいっとしていつまでもいつまでも待っている。\n木精はいつまでもいつまでも答えない。\nこれまでいつも答えた木精が、どうしても答えないはずはない。もしや木精は答えたのを、自分がどうかして聞かなかったのではないかと思った。\nフランツは前より大きい声をしてハルロオと呼んだ。\nそしてまたじいっとして待っている。",
+   "src": {
+    "kind": "aozora",
+    "work": "木精",
+    "author": "森鷗外",
+    "died": 1922,
+    "url": "https://www.aozora.gr.jp/cards/000129/card2597.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 15–20 của bản Aozora (6 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-3-n3-b3-1",
+     "section": "read",
+     "type": "short",
+     "q": "木精がこたえないとき、フランツはどうしましたか。",
+     "options": [
+      "だまって家へ帰ってしまいました。",
+      "前より大きい声で呼びました。",
+      "木精のまねをしてわらっていました。",
+      "ほかの人をさがしに行った。"
+     ],
+     "answer": 1,
+     "evidence": "フランツは前より大きい声をしてハルロオと呼んだ。",
+     "why": {
+      "en": "(2) Franz called out \"ハルロオ\" in a louder voice than before, because the echo did not answer.",
+      "vi": "(2) Franz gọi \"ハルロオ\" bằng giọng to hơn trước vì tiếng vọng không đáp lại.",
+      "es": "(2) Franz llamó \"ハルロオ\" con una voz más fuerte que antes, porque el eco no respondía.",
+      "pt": "(2) Franz chamou \"ハルロオ\" com voz mais alta que antes, pois o eco não respondia.",
+      "fr": "(2) Franz a appelé \"ハルロオ\" d'une voix plus forte qu'avant, car l'écho ne répondait pas.",
+      "de": "(2) Franz rief \"ハルロオ\" lauter als zuvor, weil das Echo nicht antwortete.",
+      "id": "(2) Franz memanggil \"ハルロオ\" dengan suara lebih keras dari sebelumnya karena gema tidak menjawab.",
+      "th": "(2) ฟรานซ์ตะโกน \"ハルロオ\" เสียงดังกว่าเดิม เพราะเสียงสะท้อนไม่ตอบ",
+      "zh": "(2) 弗朗茨用比之前更大的声音喊了\"ハルロオ\",因为回声没有回答。",
+      "ja": "(2) フランツは「前より大きい声をしてハルロオと呼んだ」とあるので、もっと大きい声で呼びました。",
+      "ko": "(2) 프란츠는 메아리가 대답하지 않자 전보다 큰 목소리로 \"ハルロオ\"라고 불렀다.",
+      "hi": "(2) फ्रांज़ ने \"ハルロオ\" पहले से ऊँची आवाज़ में पुकारा, क्योंकि गूँज जवाब नहीं दे रही थी।",
+      "ar": "(2) نادى فرانز \"ハルロオ\" بصوت أعلى من قبل لأن الصدى لم يجب.",
+      "ru": "(2) Франц крикнул \"ハルロオ\" громче, чем раньше, потому что эхо не отвечало.",
+      "tr": "(2) Franz yankı cevap vermediği için \"ハルロオ\" diye öncekinden daha yüksek sesle seslendi."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-b4",
+   "type": "short",
+   "text": "人間の文化が進むにつれて、文学も進化しなければならないはずである。すべての世間の科学的常識が進んで行く世の中に文学だけが過去の無知を保守しなければならないという理由はどうにも考えられない。人間の文学が人間の進歩に取り残されてはいたし方がないであろう。むしろ文学者は科学者以上にさらにより多く科学者でなければならないはずだと思われるのである。",
+   "src": {
+    "kind": "aozora",
+    "work": "科学と文学",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2358.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 65–65 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-3-n3-b4-1",
+     "section": "read",
+     "type": "short",
+     "q": "書き手は、文学者はどうしなければならないと考えていますか。",
+     "options": [
+      "科学者のようによく学ぶべきだ",
+      "昔のことだけを書いていればよい",
+      "科学とは関係なく自由に書くべきだ",
+      "科学者の仕事は全部やめるべきだ"
+     ],
+     "answer": 0,
+     "evidence": "文学者は科学者以上にさらにより多く科学者でなければならない",
+     "why": {
+      "en": "(1) The writer says writers must be even more scientific than scientists: 「科学者でなければならない」. So writers should learn as scientists do.",
+      "vi": "(1) Tác giả nói nhà văn phải là nhà khoa học hơn cả nhà khoa học: 「科学者でなければならない」. Vì vậy nhà văn nên học như nhà khoa học.",
+      "es": "(1) El autor dice que los escritores deben ser aún más científicos que los científicos: 「科学者でなければならない」. Deben aprender como ellos.",
+      "pt": "(1) O autor diz que os escritores devem ser ainda mais cientistas que os cientistas: 「科学者でなければならない」. Devem aprender como eles.",
+      "fr": "(1) L'auteur dit que les écrivains doivent être encore plus scientifiques que les scientifiques : 「科学者でなければならない」. Ils doivent apprendre comme eux.",
+      "de": "(1) Der Autor sagt, Schriftsteller müssten noch wissenschaftlicher sein als Wissenschaftler: 「科学者でなければならない」. Sie sollen wie Wissenschaftler lernen.",
+      "id": "(1) Penulis mengatakan sastrawan harus lebih ilmiah daripada ilmuwan: 「科学者でなければならない」. Jadi mereka harus belajar seperti ilmuwan.",
+      "th": "(1) ผู้เขียนบอกว่านักเขียนต้องเป็นนักวิทยาศาสตร์ยิ่งกว่านักวิทยาศาสตร์: 「科学者でなければならない」 จึงควรเรียนรู้เหมือนนักวิทยาศาสตร์",
+      "zh": "(1) 作者说文学家必须比科学家更像科学家:「科学者でなければならない」。所以文学家应像科学家那样学习。",
+      "ja": "(1) 筆者は文学者は科学者以上に科学者でなければならないと述べています。「科学者でなければならない」が根拠です。",
+      "ko": "(1) 필자는 문학자가 과학자 이상으로 과학자여야 한다고 말합니다: 「科学者でなければならない」. 그래서 과학자처럼 배워야 합니다.",
+      "hi": "(1) लेखक कहता है कि साहित्यकार को वैज्ञानिक से भी अधिक वैज्ञानिक होना चाहिए: 「科学者でなければならない」। इसलिए उसे वैज्ञानिक की तरह सीखना चाहिए।",
+      "ar": "(1) يقول الكاتب إن على الأدباء أن يكونوا أكثر علمية من العلماء: 「科学者でなければならない」. لذا عليهم أن يتعلموا مثل العلماء.",
+      "ru": "(1) Автор говорит, что писатели должны быть ещё более учёными, чем учёные: 「科学者でなければならない」. Значит, им надо учиться как учёным.",
+      "tr": "(1) Yazar, yazarların bilim insanlarından bile daha bilimsel olması gerektiğini söyler: 「科学者でなければならない」. Bilim insanı gibi öğrenmelidirler."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-b5",
+   "type": "short",
+   "text": "動物が年を取るほど高等になると仮定する。そうして一方ではまた、人間が年をとって後にだんだん猿の子供に似て来るとする。すると、もしかしたら、猿の方が人間よりも高等だということになりはしないか。\n反対に、猿の方が人間より劣等だとすると、猿も人間も年を取るほどだんだん劣等になるのだという事になりはしないか。",
+   "src": {
+    "kind": "aozora",
+    "work": "猿の顔",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card42163.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 2–3 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-3-n3-b5-1",
+     "section": "read",
+     "type": "short",
+     "q": "さるの方が人間よりわるいとしたら、どうなると言っていますか。",
+     "options": [
+      "さるだけが年をとるほどよくなっていく",
+      "人間だけが年をとるほどだんだん悪くなる",
+      "さるも人間も年をとっても変わらない",
+      "さるも人間も年をとるほど悪くなる"
+     ],
+     "answer": 3,
+     "evidence": "猿も人間も年を取るほどだんだん劣等になるのだという事になりはしないか",
+     "why": {
+      "en": "(4) The text says that if monkeys are inferior, both monkeys and humans become worse with age (年を取るほどだんだん劣等になる).",
+      "vi": "(4) Bài viết nói nếu khỉ kém hơn người thì cả khỉ và người đều càng già càng kém đi (年を取るほどだんだん劣等になる).",
+      "es": "(4) El texto dice que si los monos son inferiores, tanto monos como humanos empeoran con la edad (年を取るほどだんだん劣等になる).",
+      "pt": "(4) O texto diz que, se os macacos são inferiores, macacos e humanos pioram com a idade (年を取るほどだんだん劣等になる).",
+      "fr": "(4) Le texte dit que si les singes sont inférieurs, singes et humains déclinent avec l'âge (年を取るほどだんだん劣等になる).",
+      "de": "(4) Der Text sagt: Wären Affen unterlegen, würden Affen und Menschen mit dem Alter schlechter (年を取るほどだんだん劣等になる).",
+      "id": "(4) Teks menyatakan jika monyet lebih rendah, monyet dan manusia sama-sama makin buruk seiring usia (年を取るほどだんだん劣等になる).",
+      "th": "(4) บทความบอกว่าถ้าลิงด้อยกว่า ทั้งลิงและคนจะแย่ลงเรื่อยๆ เมื่ออายุมากขึ้น (年を取るほどだんだん劣等になる)",
+      "zh": "(4) 文中说如果猴子比人差,那么猴子和人都是越老越差(年を取るほどだんだん劣等になる)。",
+      "ja": "(4) 本文に「年を取るほどだんだん劣等になる」とあり、猿も人間も年とともに悪くなると言っている。",
+      "ko": "(4) 본문은 원숭이가 열등하다면 원숭이도 사람도 나이 들수록 점점 나빠진다고 말한다 (年を取るほどだんだん劣等になる).",
+      "hi": "(4) पाठ कहता है कि अगर बंदर कमतर हैं, तो बंदर और इंसान दोनों उम्र के साथ बदतर होते जाते हैं (年を取るほどだんだん劣等になる)।",
+      "ar": "(4) يقول النص إنه لو كان القرد أدنى فإن القرد والإنسان يزدادان سوءًا مع العمر (年を取るほどだんだん劣等になる).",
+      "ru": "(4) В тексте сказано: если обезьяны ниже, то и обезьяны, и люди с возрастом становятся хуже (年を取るほどだんだん劣等になる).",
+      "tr": "(4) Metne göre maymunlar aşağıdaysa, maymunlar da insanlar da yaşlandıkça kötüleşir (年を取るほどだんだん劣等になる)."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-b6",
+   "type": "short",
+   "text": "私は別に何事も深く尋ねてもみなかった。ただ地震当時の模様など聞いたばかりで帰って来た。\nその後また行ってみると、今度はまた男ボーイは居ないで前の女がただ一人で給仕をつとめていた。あの男はまた病気でもしているのかと思って聞いてみると、先日からもう暇を取って、ここには居ないというのである。どうしてかと聞いてみると、よくは分らないが、何か間違いでも仕出かして、一度出されかかったのを、定客か誰かの仲裁で、再び元通りになっていた。しかしやはり工合が悪くて、結局自分でよしてしまったのであるらしい。",
+   "src": {
+    "kind": "aozora",
+    "work": "雑記（Ⅱ）",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card42219.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 38–39 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-3-n3-b6-1",
+     "section": "read",
+     "type": "short",
+     "q": "あの男はどうして店をやめましたか。",
+     "options": [
+      "びょうきが悪くなったから",
+      "お客さんとけんかをして出されたから",
+      "失敗をして店にいにくくなったから",
+      "ほかのいい店で働くことになったから"
+     ],
+     "answer": 2,
+     "evidence": "何か間違いでも仕出かして、一度出されかかったのを、定客か誰かの仲裁で、再び元通りになっていた。しかしやはり工合が悪くて、結局自分でよしてしまった",
+     "why": {
+      "en": "(3) He made a mistake and nearly got dismissed; even after it was settled, \"工合が悪くて、結局自分でよしてしまった\" - he felt awkward and quit on his own.",
+      "vi": "(3) Anh ta mắc lỗi và suýt bị đuổi; dù êm xuôi, \"工合が悪くて、結局自分でよしてしまった\" - thấy khó xử nên tự nghỉ.",
+      "es": "(3) Cometió un error y casi lo despiden; aunque se arregló, \"工合が悪くて、結局自分でよしてしまった\": se sentía incómodo y renunció.",
+      "pt": "(3) Ele cometeu um erro e quase foi demitido; mesmo resolvido, \"工合が悪くて、結局自分でよしてしまった\": ficou sem jeito e saiu por conta própria.",
+      "fr": "(3) Il a fait une erreur et a failli être renvoyé ; même arrangé, \"工合が悪くて、結局自分でよしてしまった\" : mal à l'aise, il est parti de lui-même.",
+      "de": "(3) Er machte einen Fehler und wäre fast entlassen worden; trotz Einigung \"工合が悪くて、結局自分でよしてしまった\": es war ihm unangenehm, er kündigte selbst.",
+      "id": "(3) Ia membuat kesalahan dan hampir dipecat; walau beres, \"工合が悪くて、結局自分でよしてしまった\" - merasa canggung lalu berhenti sendiri.",
+      "th": "(3) เขาทำผิดพลาดและเกือบถูกไล่ออก แม้เรื่องจะจบ \"工合が悪くて、結局自分でよしてしまった\" คืออึดอัดจึงลาออกเอง",
+      "zh": "(3) 他犯了错差点被辞退,虽然平息了,但\"工合が悪くて、結局自分でよしてしまった\",觉得难堪,最后自己辞职了。",
+      "ja": "(3) 間違いをして一度は出されかかり、元通りになっても「工合が悪くて、結局自分でよしてしまった」とあるので、いにくくなって自分でやめたのです。",
+      "ko": "(3) 실수를 해서 쫓겨날 뻔했고, 수습된 뒤에도 \"工合が悪くて、結局自分でよしてしまった\" - 거북해서 스스로 그만두었습니다.",
+      "hi": "(3) उसने गलती की और लगभग निकाल दिया गया; मामला सुलझने पर भी \"工合が悪くて、結局自分でよしてしまった\" - असहज होकर खुद छोड़ दिया।",
+      "ar": "(3) ارتكب خطأً وكاد يُفصل؛ وبعد التسوية \"工合が悪くて、結局自分でよしてしまった\" - شعر بالحرج فاستقال بنفسه.",
+      "ru": "(3) Он допустил ошибку и чуть не был уволен; даже после улаживания \"工合が悪くて、結局自分でよしてしまった\" - ему было неловко, и он ушёл сам.",
+      "tr": "(3) Hata yaptı ve neredeyse kovuluyordu; yoluna girse de \"工合が悪くて、結局自分でよしてしまった\" - rahatsız olup kendisi ayrıldı."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-b7",
+   "type": "short",
+   "text": "この三人の話していることは何であったにせよ、それと全く同じことを同じ三人がいついかなる場所で話し合ってもこの場合と同じように笑えるかどうか。どうもそうとは限らないであろうと思われた。この場合にこの人たちをこんなにたわいなく笑わせているのは談話の内容よりもむしろこれらの人の内的外的な環境条件ではないかという気がした。",
+   "src": {
+    "kind": "aozora",
+    "work": "三斜晶系",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2501.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 45–45 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-3-n3-b7-1",
+     "section": "read",
+     "type": "short",
+     "q": "この人たちをたくさん笑わせているのは、何だと思いましたか。",
+     "options": [
+      "話の中身がとてもおもしろいこと",
+      "その場のまわりの様子や条件",
+      "三人の仲がとてもよいこと",
+      "話している人の話し方のうまさ"
+     ],
+     "answer": 1,
+     "evidence": "談話の内容よりもむしろこれらの人の内的外的な環境条件ではないか",
+     "why": {
+      "en": "(2) The writer feels the laughter comes not from \"談話の内容\" (the content of the talk) but from the people's inner and outer circumstances, i.e. the situation.",
+      "vi": "(2) Tác giả cho rằng tiếng cười không đến từ \"談話の内容\" (nội dung câu chuyện) mà từ hoàn cảnh bên trong và bên ngoài của họ, tức là tình huống lúc đó.",
+      "es": "(2) El autor siente que la risa no viene de \"談話の内容\" (el contenido de la charla) sino de las circunstancias internas y externas de esas personas, es decir, la situación.",
+      "pt": "(2) O autor sente que o riso não vem de \"談話の内容\" (o conteúdo da conversa), mas das circunstâncias internas e externas dessas pessoas, ou seja, da situação.",
+      "fr": "(2) L'auteur sent que le rire ne vient pas de \"談話の内容\" (le contenu de la conversation) mais des conditions intérieures et extérieures de ces gens, c'est-à-dire de la situation.",
+      "de": "(2) Der Autor meint, das Lachen komme nicht von \"談話の内容\" (dem Inhalt des Gesprächs), sondern von den inneren und äußeren Umständen der Leute, also der Situation.",
+      "id": "(2) Penulis merasa tawa itu bukan berasal dari \"談話の内容\" (isi pembicaraan), melainkan dari keadaan batin dan lahir orang-orang itu, yaitu situasinya.",
+      "th": "(2) ผู้เขียนรู้สึกว่าเสียงหัวเราะไม่ได้มาจาก \"談話の内容\" (เนื้อหาของบทสนทนา) แต่มาจากสภาพแวดล้อมภายในและภายนอกของคนเหล่านั้น คือสถานการณ์ตรงนั้น",
+      "zh": "(2) 作者觉得让他们笑的不是\"談話の内容\"(谈话的内容),而是这些人内在和外在的环境条件,也就是当时的情境。",
+      "ja": "(2) 筆者は、笑わせているのは「談話の内容」ではなく、この人たちの内的外的な「環境条件」、つまりその場の様子だと感じています。",
+      "ko": "(2) 필자는 웃음의 원인이 \"談話の内容\"(이야기의 내용)가 아니라 이 사람들의 내적, 외적인 환경 조건, 즉 그 자리의 상황이라고 느꼈습니다.",
+      "hi": "(2) लेखक को लगा कि हँसी \"談話の内容\" (बातचीत की सामग्री) से नहीं, बल्कि इन लोगों की भीतरी और बाहरी परिस्थितियों, यानी उस स्थिति से आ रही है।",
+      "ar": "(2) شعر الكاتب أن الضحك لا ينبع من \"談話の内容\" (محتوى الحديث) بل من الظروف الداخلية والخارجية لهؤلاء الناس، أي من الموقف نفسه.",
+      "ru": "(2) Автор чувствует, что смех вызван не \"談話の内容\" (содержанием разговора), а внутренними и внешними обстоятельствами этих людей, то есть ситуацией.",
+      "tr": "(2) Yazar, kahkahanın \"談話の内容\" (konuşmanın içeriği) yüzünden değil, bu insanların içsel ve dışsal koşulları, yani durum yüzünden olduğunu hissediyor."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-b8",
+   "type": "short",
+   "text": "光が当たって色を生ずるのは光の元子の衝突し方によるもので、そのしかたの差は物質元子の形状によると述べてある。これはある程度まで近代的に翻訳する余地があるかと思われる。\n同様に元子は香も味もなく、声も発せず、また熱くも冷たくもない。そういう変わりやすい無常的なる二次的属性が永遠不変なるべき元子にあるはずがない。",
+   "src": {
+    "kind": "aozora",
+    "work": "ルクレチウスと科学",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2347.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 140–141 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-3-n3-b8-1",
+     "section": "read",
+     "type": "short",
+     "q": "筆者は、元子にはどんな性質がないと言っていますか。",
+     "options": [
+      "においも味もなく、熱くも冷たくもない",
+      "光が当たると、さまざまな色に変わっていく",
+      "形がすぐに変わるので、永遠に残ることはない",
+      "大きな声を出して、ほかの元子とぶつかる"
+     ],
+     "answer": 0,
+     "evidence": "元子は香も味もなく、声も発せず、また熱くも冷たくもない",
+     "why": {
+      "en": "(1) The passage says atoms have no smell or taste and are neither hot nor cold: 「香も味もなく」「熱くも冷たくもない」.",
+      "vi": "(1) Bài viết nói nguyên tử không có mùi vị và không nóng cũng không lạnh: 「香も味もなく」「熱くも冷たくもない」.",
+      "es": "(1) El texto dice que los átomos no tienen olor ni sabor y no son ni calientes ni fríos: 「香も味もなく」「熱くも冷たくもない」.",
+      "pt": "(1) O texto diz que os átomos não têm cheiro nem sabor e não são nem quentes nem frios: 「香も味もなく」「熱くも冷たくもない」.",
+      "fr": "(1) Le texte dit que les atomes n'ont ni odeur ni goût et ne sont ni chauds ni froids : 「香も味もなく」「熱くも冷たくもない」.",
+      "de": "(1) Der Text sagt, Atome haben weder Geruch noch Geschmack und sind weder heiß noch kalt: 「香も味もなく」「熱くも冷たくもない」.",
+      "id": "(1) Teks menyebut atom tidak berbau dan tidak berasa, serta tidak panas maupun dingin: 「香も味もなく」「熱くも冷たくもない」.",
+      "th": "(1) บทความบอกว่าอะตอมไม่มีกลิ่นไม่มีรส และไม่ร้อนไม่เย็น: 「香も味もなく」「熱くも冷たくもない」.",
+      "zh": "(1) 文中说原子没有气味和味道,也不热不冷:「香も味もなく」「熱くも冷たくもない」。",
+      "ja": "(1) 本文に「香も味もなく」「熱くも冷たくもない」とあり、においや味、熱さ冷たさがないとわかります。",
+      "ko": "(1) 본문에 원자는 냄새도 맛도 없고 뜨겁지도 차갑지도 않다고 나옵니다: 「香も味もなく」「熱くも冷たくもない」.",
+      "hi": "(1) लेख कहता है कि परमाणु में न गंध है, न स्वाद, और वह न गर्म है न ठंडा: 「香も味もなく」「熱くも冷たくもない」.",
+      "ar": "(1) يقول النص إن الذرة بلا رائحة ولا طعم وليست ساخنة ولا باردة: 「香も味もなく」「熱くも冷たくもない」.",
+      "ru": "(1) В тексте сказано, что у атомов нет запаха и вкуса, они ни горячие, ни холодные: 「香も味もなく」「熱くも冷たくもない」.",
+      "tr": "(1) Metin, atomların kokusu ve tadı olmadığını, sıcak ya da soğuk olmadığını söyler: 「香も味もなく」「熱くも冷たくもない」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-b9",
+   "type": "short",
+   "text": "どうも自分というものが二人居て、絵を描いている自分のところへ、ひょっくりもう一人の自分が通りかかって、ちょうどさっきの老人のように話をしかけたのだという気がする。そうだとすると、まだ自分の知らない自分がどこかを歩いていていつひょっくり出くわすか分らないような気がする。\nこんな他愛もない事を考えてみたりした。",
+   "src": {
+    "kind": "aozora",
+    "work": "断片（Ⅰ）",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card42222.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 22–23 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-3-n3-b9-1",
+     "section": "read",
+     "type": "short",
+     "q": "この人は、自分についてどんな気がしていますか。",
+     "options": [
+      "絵をかくのがとても下手な自分がいるという気がする",
+      "さっきの老人がもう一人の自分だったという気がする",
+      "自分は一人しかいないので安心できるという気がする",
+      "自分の知らない自分がどこかにいるという気がする"
+     ],
+     "answer": 3,
+     "evidence": "まだ自分の知らない自分がどこかを歩いていていつひょっくり出くわすか分らないような気がする",
+     "why": {
+      "en": "(4) The writer says there may be another self he does not yet know, walking somewhere: 「まだ自分の知らない自分がどこかを歩いて」.",
+      "vi": "(4) Tác giả cảm thấy có một con người khác của mình mà mình chưa biết đang đi đâu đó: 「まだ自分の知らない自分がどこかを歩いて」.",
+      "es": "(4) El autor siente que hay otro yo que aún no conoce, caminando en alguna parte: 「まだ自分の知らない自分がどこかを歩いて」.",
+      "pt": "(4) O autor sente que há outro eu que ainda não conhece, andando por aí: 「まだ自分の知らない自分がどこかを歩いて」.",
+      "fr": "(4) L'auteur sent qu'un autre lui-même qu'il ne connaît pas encore marche quelque part : 「まだ自分の知らない自分がどこかを歩いて」.",
+      "de": "(4) Der Autor spürt, dass irgendwo ein anderes, ihm noch unbekanntes Ich umhergeht: 「まだ自分の知らない自分がどこかを歩いて」.",
+      "id": "(4) Penulis merasa ada dirinya yang lain yang belum ia kenal sedang berjalan di suatu tempat: 「まだ自分の知らない自分がどこかを歩いて」.",
+      "th": "(4) ผู้เขียนรู้สึกว่ามีตัวเองอีกคนที่ยังไม่รู้จักเดินอยู่ที่ไหนสักแห่ง: 「まだ自分の知らない自分がどこかを歩いて」.",
+      "zh": "(4) 作者觉得还有一个自己不认识的自己在某处走着：「まだ自分の知らない自分がどこかを歩いて」。",
+      "ja": "(4) 「まだ自分の知らない自分がどこかを歩いて」とあるので、知らない自分がどこかにいる気がしています。",
+      "ko": "(4) 필자는 아직 모르는 또 다른 자신이 어딘가를 걷고 있는 듯하다고 느낀다: 「まだ自分の知らない自分がどこかを歩いて」.",
+      "hi": "(4) लेखक को लगता है कि कहीं उसका एक और अनजाना रूप घूम रहा है: 「まだ自分の知らない自分がどこかを歩いて」.",
+      "ar": "(4) يشعر الكاتب بأن هناك ذاتاً أخرى لا يعرفها بعد تمشي في مكان ما: 「まだ自分の知らない自分がどこかを歩いて」.",
+      "ru": "(4) Автор чувствует, что где-то ходит ещё один, незнакомый ему он сам: 「まだ自分の知らない自分がどこかを歩いて」.",
+      "tr": "(4) Yazar, henüz tanımadığı başka bir benliğinin bir yerlerde dolaştığını hissediyor: 「まだ自分の知らない自分がどこかを歩いて」."
+     }
+    }
+   ]
+  },
+  {
+   "pid": "n3-b10",
+   "type": "short",
+   "text": "田舎の自然はたしかに美しい。空の色でも木の葉の色でも、都会で見るのとはまるでちがっている。そういう美しさも慣れると美しさを感じなくなるだろうという人もあるが、そうとは限らない。自然の美の奥行きはそう見すかされやすいものではない。長く見ていればいるほどいくらでも新しい美しさを発見する事ができるはずのものである。できなければそれは目が弱いからであろう。一年や二年で見飽きるようなものであったら、自然に関する芸術や科学は数千年前に完結してしまっているはずである。",
+   "src": {
+    "kind": "aozora",
+    "work": "田園雑感",
+    "author": "寺田寅彦",
+    "died": 1935,
+    "url": "https://www.aozora.gr.jp/cards/000042/card2441.html",
+    "license": "public-domain",
+    "date": "2026-12-13",
+    "edit": "trích nguyên văn đoạn 19–19 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+   },
+   "items": [
+    {
+     "id": "ja-N3-3-n3-b10-1",
+     "section": "read",
+     "type": "short",
+     "q": "書いた人は、自然の美しさについてどう言っていますか。",
+     "options": [
+      "慣れてしまうと、だれでも美しさを感じなくなる",
+      "いなかの自然は、都会で見る自然とほとんど同じである",
+      "長く見るほど、新しい美しさを見つけられる",
+      "一年か二年見れば、自然の美しさはすべてわかる"
+     ],
+     "answer": 2,
+     "evidence": "長く見ていればいるほどいくらでも新しい美しさを発見する事ができるはずのものである",
+     "why": {
+      "en": "(3) The text says the longer you look, the more new beauty you can find (長く見ていればいるほど…新しい美しさを発見する). Nature's beauty does not run out.",
+      "vi": "(3) Bài viết nói càng nhìn lâu càng phát hiện được vẻ đẹp mới (長く見ていればいるほど…新しい美しさを発見する). Vẻ đẹp tự nhiên không cạn.",
+      "es": "(3) El texto dice que cuanto más se mira, más belleza nueva se descubre (長く見ていればいるほど…新しい美しさを発見する). La belleza natural no se agota.",
+      "pt": "(3) O texto diz que quanto mais se olha, mais beleza nova se descobre (長く見ていればいるほど…新しい美しさを発見する). A beleza da natureza não se esgota.",
+      "fr": "(3) Le texte dit que plus on regarde longtemps, plus on découvre de beauté nouvelle (長く見ていればいるほど…新しい美しさを発見する). La beauté de la nature ne s'épuise pas.",
+      "de": "(3) Der Text sagt: Je länger man schaut, desto mehr neue Schönheit entdeckt man (長く見ていればいるほど…新しい美しさを発見する). Die Schönheit der Natur erschöpft sich nicht.",
+      "id": "(3) Teks menyatakan makin lama dilihat, makin banyak keindahan baru ditemukan (長く見ていればいるほど…新しい美しさを発見する). Keindahan alam tidak habis.",
+      "th": "(3) บทความบอกว่ายิ่งมองนานก็ยิ่งค้นพบความงามใหม่ (長く見ていればいるほど…新しい美しさを発見する) ความงามของธรรมชาติไม่มีวันหมด",
+      "zh": "(3) 文章说看得越久，越能发现新的美（長く見ていればいるほど…新しい美しさを発見する）。自然之美是不会穷尽的。",
+      "ja": "(3) 本文に「長く見ていればいるほど…新しい美しさを発見する」とある。自然の美しさは見るほど新しく見つかるので、これが正しい。",
+      "ko": "(3) 본문은 오래 볼수록 새로운 아름다움을 발견할 수 있다고 한다 (長く見ていればいるほど…新しい美しさを発見する). 자연의 아름다움은 다함이 없다.",
+      "hi": "(3) पाठ कहता है कि जितना लंबे समय तक देखें, उतनी नई सुंदरता मिलती है (長く見ていればいるほど…新しい美しさを発見する)। प्रकृति की सुंदरता कभी खत्म नहीं होती।",
+      "ar": "(3) يقول النص إنه كلما طال النظر اكتُشف جمال جديد (長く見ていればいるほど…新しい美しさを発見する). جمال الطبيعة لا ينفد.",
+      "ru": "(3) В тексте сказано: чем дольше смотришь, тем больше новой красоты находишь (長く見ていればいるほど…新しい美しさを発見する). Красота природы не иссякает.",
+      "tr": "(3) Metin, ne kadar uzun bakılırsa o kadar yeni güzellik keşfedildiğini söyler (長く見ていればいるほど…新しい美しさを発見する). Doğanın güzelliği tükenmez."
+     }
+    }
+   ]
+  }
+ ]
+}
