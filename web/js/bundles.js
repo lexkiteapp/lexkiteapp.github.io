@@ -155,6 +155,8 @@
     koday: ['packs/tl/ko/drill/dy.js', 'cpack/es-app/day-ui.js'],
     kopr: ['packs/tl/ko/drill/dr.js'],
     callko: ['packs/tl/ko/cl.js'],
+    zhpr: ['packs/tl/zh/drill/dr.js'], // câu điền từ zh (js/espr.js TLC.zh; chinese-course.md), ngoài cpack
+    fipr: ['packs/tl/fi/drill/dr.js'], // câu điền từ fi (js/espr.js TLC.fi; finnish-course.md), ngoài cpack
     lvideo: ['js/i18n/en/lvideo.js', 'js/lib/video-rank.js', 'js/lesson-video.js'], // 🎬 Video bài học (thẻ từ, ngữ pháp, ngày học) – docs/VIDEO-SCALE-PLAN.md §10
     vimg: ['js/vocab-img.js'], // 🖼️ Ảnh minh họa theo nghĩa – CHỈ tải khi cờ vocab_img bật (App.vimgReady), khung app +0
     wordcard: ['js/wordcard.js'], // 🧠 Khối "Hiểu sâu" của thẻ từ (mẹo nhớ · lỗi sai/đúng · dùng khi thi · họ từ)

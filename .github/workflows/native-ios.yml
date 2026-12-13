@@ -63,6 +63,8 @@ jobs:
         with: { node-version: 22 }
       - name: Tải ảnh chuẩn snapshot từ kho ngoài (native/snapshots.lock.json – không nằm trong repo chính)
         run: node scripts/native/pull-baselines.mjs
+      - name: Dựng extension/app + gói dịch (bản sinh không còn trong git từ #4065)
+        run: node scripts/ci/regen-generated.mjs
       - name: Một nguồn – file sinh khớp nguồn web (tokens, chuỗi 15 ngôn ngữ, khung, vector chấm điểm)
         run: node scripts/native/gen.mjs --check
       - name: Test LexkiteKit (chuẩn + snapshot)
