@@ -26,6 +26,7 @@ jobs:
     strategy: { max-parallel: 6, fail-fast: false, matrix: { engine: '${{ fromJSON(needs.plan.outputs.engines) }}' } }
     steps:
       - uses: actions/checkout@v4
+        with: { persist-credentials: false }
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - uses: ./.github/actions/setup-ffmpeg
@@ -67,6 +68,7 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with: { persist-credentials: false }
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - uses: ./.github/actions/setup-ffmpeg
