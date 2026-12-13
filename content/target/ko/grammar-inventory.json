@@ -1353,7 +1353,28 @@
    "example": "저는 한국어를 공부해요.",
    "example_en": "I study Korean.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "받침 → 대표음 7개: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ · ㅅ ㅈ ㅊ ㅌ ㅎ → [ㄷ] · ㅍ → [ㅂ] · ㅋ ㄲ → [ㄱ]",
+   "mistakes": [
+    {
+     "wrong": "옷 → 읽기: 옷",
+     "right": "옷 → 읽기: 옫"
+    },
+    {
+     "wrong": "앞 → 읽기: 아프",
+     "right": "앞 → 읽기: 압"
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 한국어를 공부해요.",
+     "en": "I study Korean."
+    },
+    {
+     "s": "꽃 옆에 앉아요.",
+     "en": "I sit next to the flowers."
+    }
+   ]
   },
   {
    "id": "liaison-yeoneum",
@@ -1364,7 +1385,28 @@
    "example": "'꽃이'는 꼬치라고 읽어요.",
    "example_en": "A noun plus a particle is read with liaison.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "받침 + ㅇ(초성) → 받침이 다음 음절 첫소리로 이동 · 홑받침 연음 · 겹받침/쌍받침: 대표음화 후 연음",
+   "mistakes": [
+    {
+     "wrong": "꽃이 → 읽기: 꼬이",
+     "right": "꽃이 → 읽기: 꼬치"
+    },
+    {
+     "wrong": "옷이 → 읽기: 옫이",
+     "right": "옷이 → 읽기: 오시"
+    }
+   ],
+   "examples": [
+    {
+     "s": "'꽃이'는 꼬치라고 읽어요.",
+     "en": "A noun plus a particle is read with liaison."
+    },
+    {
+     "s": "옷을 입어요.",
+     "en": "I put on clothes."
+    }
+   ]
   },
   {
    "id": "past-negative",
