@@ -2,7 +2,7 @@
  * Gọi từ study.js khi Target.hub(arg, query) ('vocab'); bài luyện chạy ở #/practice/<tl>?go=1 (chế độ tập trung như cũ). Tắt: cấu hình tl_hubs=0. */
 (function () {
   const App = window.App, { state } = App, view = App.view;
-  const SB = { fr: 'storyfr' }, LV = { es: 6, fr: 6, pt: 4, ja: 5 }, CEFR = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+  const SB = { fr: 'storyfr', pt: 'storypt' }, LV = { es: 6, fr: 6, pt: 4, ja: 5 }, CEFR = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   const lvOf = tl => { try { const v = localStorage.getItem('lk.' + tl + '.lv'); return CEFR.includes(v) ? v : 'A1'; } catch (e) { return 'A1'; } };
   App.tlhub = async function (tl) {
     const tok = App.routeToken(); await App.need('vhub'); if (App.routeStale(tok)) return; // đổi tab lúc đang tải → không vẽ đè
