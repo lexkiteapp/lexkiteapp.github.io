@@ -208,6 +208,8 @@ scroll-perf (22/11): ngọn lửa chuỗi (st-fl, runtime.js) lay bằng transfo
 
 ## §50 – `@media (max-width: 1023px)`
 
+13/12: quy tắc `left:0;right:0` cho `nav.fixed.bottom-0.w-full` / `header.fixed.top-0.w-full` KHÔNG còn gắn `body.v2on` – trang 'inner' (vd #/usage) gỡ `v2on` trước khi gỡ khung Stitch của route trước (#/train) → thanh cũ rơi lại vị trí tĩnh (lệch 16 px) và chrome-fit #/usage@768 đỏ chập chờn theo tốc độ tải gói.
+
 rà soát 23/11 (P0): khung Stitch dùng `fixed bottom-0 w-full` KHÔNG kèm left-0 → ở khổ > 390 px (768) thanh tab đứng ở vị trí tĩnh (lệch phải 189 px, mất tab "Tôi"); neo cả hai mép như #bnav. Nút "Học tiếp" của Phát âm chạm sát hai mép + dính thanh tab: lề 16 px, bo, chừa chỗ cuối trang
 
 ## §51 – `.v2s-today-new button.w-full.text-center`
