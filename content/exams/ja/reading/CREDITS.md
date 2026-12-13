@@ -4,6 +4,16 @@
 
 | Đoạn | Cấp | Tác phẩm / bài | Nguồn, giấy phép | URL | Ngày lấy | Sửa đổi |
 |---|---|---|---|---|---|---|
+| n1-anai | N1 | 案内者 | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card2444.html | 2026-12-13 | trích nguyên văn đoạn 1–1 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
+| n1-ginza | N1 | 銀座アルプス | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card2478.html | 2026-12-13 | trích nguyên văn đoạn 1–1 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
+| n1-kairiku | N1 | 海陸風と夕なぎ | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card42147.html | 2026-12-13 | trích nguyên văn đoạn 5–8 của bản Aozora (4 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
+| n1-kanten | N1 | 観点と距離 | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card42695.html | 2026-12-13 | trích nguyên văn đoạn 2–5 của bản Aozora (4 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
+| n1-kyukon | N1 | 球根 | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card2333.html | 2026-12-13 | trích nguyên văn đoạn 1–1 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
+| n1-natsu | N1 | 夏の小半日 | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card43034.html | 2026-12-13 | trích nguyên văn đoạn 6–9 của bản Aozora (4 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
+| n1-nijuyo | N1 | 二十四年前 | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card2451.html | 2026-12-13 | trích nguyên văn đoạn 1–2 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
+| n1-pochi | N1 | 火事とポチ | 有島武郎 (mất 1923), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000025/card212.html | 2026-12-13 | trích nguyên văn đoạn 1–2 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
+| n1-sakotsu | N1 | 鎖骨 | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card2475.html | 2026-12-13 | trích nguyên văn đoạn 1–1 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
+| n1-ukiyoe | N1 | 浮世絵の曲線 | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card2450.html | 2026-12-13 | trích nguyên văn đoạn 2–5 của bản Aozora (4 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby |
 | n2-akatonbo | N2 | 赤とんぼ | 新美南吉 (mất 1943), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000121/card4253.html | 2026-12-06 | trích phần mở đầu truyện, bỏ 3 câu ngắn (cảnh làng núi, "眼玉"), dừng trước câu thoại đầu tiên |
 | n2-atama | N2 | 科学者とあたま | 寺田寅彦 (mất 1935), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000042/card2359.html | 2026-12-06 | trích nguyên văn 1 đoạn + câu đầu đoạn sau (từ "頭のいい学者はまた" đến "科学者にはなれない") |
 | n2-budori | N2 | グスコーブドリの伝記 | 宮沢賢治 (mất 1933), Aozora Bunko, công cộng | https://www.aozora.gr.jp/cards/000081/card1924.html | 2026-12-06 | trích chương "八 秋" (cuộc gặp lại Neri), bỏ lời thoại đầu và 1 câu ("そしてことしは肥料も…"), bỏ ruby |
