@@ -6111,6 +6111,406 @@
      "en": "It's a good thing we left early; we nearly missed the flight."
     }
    ]
+  },
+  {
+   "id": "about-to-euryeoda-ga",
+   "level": "B2",
+   "area": "conn",
+   "name": "-(으)려다가 (was going to … but)",
+   "can_do_en": "Can explain that you started to do or were about to do something but changed your plan or were interrupted, for example when you meant to take a bus but took a taxi.",
+   "example": "버스를 타려다가 택시를 탔어요.",
+   "example_en": "I was going to take the bus, but I took a taxi instead.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간(받침×) + 려다가 · 어간(받침○) + 으려다가 · ㄹ받침은 려다가 · 뒤 절은 다른 행동·결과",
+   "mistakes": [
+    {
+     "wrong": "버스를 타다가 택시를 탔어요.",
+     "right": "버스를 타려다가 택시를 탔어요."
+    },
+    {
+     "wrong": "책을 읽려다가 졸려서 그냥 잤어요.",
+     "right": "책을 읽으려다가 졸려서 그냥 잤어요."
+    },
+    {
+     "wrong": "창문을 열으려다가 너무 추워서 그만뒀어요.",
+     "right": "창문을 열려다가 너무 추워서 그만뒀어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "버스를 타려다가 택시를 탔어요.",
+     "en": "I was going to take the bus, but I took a taxi instead."
+    },
+    {
+     "s": "친구에게 전화하려다가 문자로 보냈어요.",
+     "en": "I was going to call my friend, but I sent a text message instead."
+    },
+    {
+     "s": "라면을 먹으려다가 건강 생각에 샐러드를 먹었어요.",
+     "en": "I was about to eat instant noodles, but I thought of my health and had a salad."
+    }
+   ]
+  },
+  {
+   "id": "amounts-to-eun-saemida",
+   "level": "B2",
+   "area": "guess",
+   "name": "-(으)ㄴ/는 셈이다 (it amounts to / it is as good as)",
+   "can_do_en": "Can say that a situation comes to practically the same thing as another, for example that someone has almost finished their homework.",
+   "example": "숙제를 거의 다 했으니 끝낸 셈이에요.",
+   "example_en": "I have done almost all of my homework, so it amounts to being finished.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V + 는 셈이다 · V 과거 + (으)ㄴ 셈이다 · A + (으)ㄴ 셈이다 · V + (으)ㄹ 셈이다 (의도)",
+   "mistakes": [
+    {
+     "wrong": "숙제를 거의 다 했으니 끝내는 셈이에요.",
+     "right": "숙제를 거의 다 했으니 끝낸 셈이에요."
+    },
+    {
+     "wrong": "학교가 집에서 가깝는 셈이에요.",
+     "right": "학교가 집에서 가까운 셈이에요."
+    },
+    {
+     "wrong": "저는 내년에도 한국어를 공부할 편이에요.",
+     "right": "저는 내년에도 한국어를 공부할 셈이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "하루 종일 걸어서 거의 십 킬로미터를 걸은 셈이에요.",
+     "en": "I walked all day, so it comes to nearly ten kilometres."
+    },
+    {
+     "s": "저는 매일 밤까지 일해서 회사에서 사는 셈이에요.",
+     "en": "I work until night every day, so I practically live at the office."
+    },
+    {
+     "s": "친구 집은 걸어서 3분이라 아주 가까운 셈이에요.",
+     "en": "My friend's place is three minutes on foot, so it is quite close."
+    }
+   ]
+  },
+  {
+   "id": "as-soon-as-jamaja",
+   "level": "B1",
+   "area": "conn",
+   "name": "-자마자 (as soon as)",
+   "can_do_en": "Can say that one action happens immediately after another, such as showering as soon as you get home.",
+   "example": "집에 오자마자 샤워를 했어요.",
+   "example_en": "I took a shower as soon as I got home.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간 + 자마자 (받침 상관없음) · 시제 어미(았/었/겠) 붙이지 않음",
+   "mistakes": [
+    {
+     "wrong": "집에 도착했자마자 전화했어요.",
+     "right": "집에 도착하자마자 전화했어요."
+    },
+    {
+     "wrong": "집에 오는 대로 잠들었어요.",
+     "right": "집에 오자마자 잠들었어요."
+    },
+    {
+     "wrong": "집에 도착할자마자 전화했어요.",
+     "right": "집에 도착하자마자 전화했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "집에 오자마자 샤워를 했어요.",
+     "en": "I took a shower as soon as I got home."
+    },
+    {
+     "s": "수업이 끝나자마자 친구가 전화했어요.",
+     "en": "My friend called as soon as class ended."
+    },
+    {
+     "s": "눈을 뜨자마자 휴대폰부터 봐요.",
+     "en": "I check my phone the moment I open my eyes."
+    }
+   ]
+  },
+  {
+   "id": "busy-with-neurago",
+   "level": "B1",
+   "area": "conn",
+   "name": "-느라(고) (because busy doing)",
+   "can_do_en": "Can explain that time and effort spent on one action caused a problem, such as missing a call or losing sleep.",
+   "example": "시험공부를 하느라고 잠을 못 잤어요.",
+   "example_en": "I couldn't sleep because I was busy studying for the exam.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간 + 느라(고) · ㄹ 어간은 ㄹ 탈락 (놀다→노느라고) · 같은 주어 · 뒤 절 과거/부정 결과",
+   "mistakes": [
+    {
+     "wrong": "시험공부를 했느라고 잠을 못 잤어요.",
+     "right": "시험공부를 하느라고 잠을 못 잤어요."
+    },
+    {
+     "wrong": "요즘 너무 바쁘느라고 친구를 못 만나요.",
+     "right": "요즘 너무 바빠서 친구를 못 만나요."
+    },
+    {
+     "wrong": "비가 오느라고 길이 많이 막혔어요.",
+     "right": "비가 와서 길이 많이 막혔어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "시험공부를 하느라고 잠을 못 잤어요.",
+     "en": "I couldn't sleep because I was busy studying for the exam."
+    },
+    {
+     "s": "아이를 돌보느라 친구를 만나지 못했어요.",
+     "en": "I was busy looking after my child, so I couldn't meet my friend."
+    },
+    {
+     "s": "저녁을 만드느라 전화를 못 받았어요.",
+     "en": "I was busy making dinner, so I missed the call."
+    }
+   ]
+  },
+  {
+   "id": "end-up-go-malda",
+   "level": "B2",
+   "area": "tense",
+   "name": "-고 말다 (end up doing / finally)",
+   "can_do_en": "Can say that something ended up happening, often with regret, or state a firm resolve to see something through no matter what.",
+   "example": "참으려고 했지만 결국 울고 말았어요.",
+   "example_en": "I tried to hold back, but I ended up crying.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간 + 고 말았다 (결국 ~했다) / V 어간 + 고 말겠다 · 고 말 거예요 (다짐)",
+   "mistakes": [
+    {
+     "wrong": "어제 늦게 자서 아침에 늦잠을 자 말았어요.",
+     "right": "어제 늦게 자서 아침에 늦잠을 자고 말았어요."
+    },
+    {
+     "wrong": "내일은 꼭 운동을 하고 말았어요.",
+     "right": "내일은 꼭 운동을 하고 말겠어요."
+    },
+    {
+     "wrong": "공부를 안 해서 시험에 떨어지게 말았어요.",
+     "right": "공부를 안 해서 시험에 떨어지고 말았어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "다이어트 중인데 밤에 라면을 먹고 말았어요.",
+     "en": "I was on a diet, but I ended up eating ramen at night."
+    },
+    {
+     "s": "이번에는 꼭 합격하고 말겠습니다.",
+     "en": "This time I will pass no matter what."
+    },
+    {
+     "s": "아끼던 컵을 깨뜨리고 말았다.",
+     "en": "I ended up breaking my favourite cup."
+    }
+   ]
+  },
+  {
+   "id": "futile-a-bwatja",
+   "level": "B2",
+   "area": "contrast",
+   "name": "-아/어 봤자 (even if one tries, it is no use)",
+   "can_do_en": "Can say that even if someone does something, the outcome will be pointless or minor, for example that complaining now will change nothing.",
+   "example": "지금 가 봤자 가게는 이미 닫았을 거예요.",
+   "example_en": "Even if you go now, the shop will already be closed.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간 + 아/어 봤자 + 부정적·무의미한 결과 (소용없다·안 되다·마찬가지다)",
+   "mistakes": [
+    {
+     "wrong": "지금 가 봤자 가게에서 물건을 살 수 있을 거예요.",
+     "right": "지금 가 봤자 가게는 이미 닫았을 거예요."
+    },
+    {
+     "wrong": "그 사람한테 부탁했자 안 들어줄 거예요.",
+     "right": "그 사람한테 부탁해 봤자 안 들어줄 거예요."
+    },
+    {
+     "wrong": "아무리 설명해 봤는데도 소용없을 거예요.",
+     "right": "아무리 설명해 봤자 소용없을 거예요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "지금 가 봤자 가게는 이미 닫았을 거예요.",
+     "en": "Even if you go now, the shop will already be closed."
+    },
+    {
+     "s": "화를 내 봤자 달라지는 건 없어요.",
+     "en": "Getting angry won't change anything."
+    },
+    {
+     "s": "아무리 공부해 봤자 하루 만에 점수가 오르지는 않아요.",
+     "en": "However much you study, your score won't go up in one day."
+    }
+   ]
+  },
+  {
+   "id": "instead-eun-daesine",
+   "level": "B2",
+   "area": "contrast",
+   "name": "-(으)ㄴ/는 대신(에) (instead of / in exchange)",
+   "can_do_en": "Can say that one thing replaces another or that a benefit comes in return for a cost, for example doing a favour in exchange for lunch.",
+   "example": "주말에 일하는 대신 평일에 하루 쉬어요.",
+   "example_en": "I work on weekends, but in exchange I take one weekday off.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V + 는 대신(에) · A + (으)ㄴ 대신(에) · N + 대신(에)",
+   "mistakes": [
+    {
+     "wrong": "커피를 대신 녹차를 주세요.",
+     "right": "커피 대신 녹차를 주세요."
+    },
+    {
+     "wrong": "이 방은 작는 대신 월세가 싸요.",
+     "right": "이 방은 작은 대신 월세가 싸요."
+    },
+    {
+     "wrong": "주말에 일하은 대신 평일에 쉬어요.",
+     "right": "주말에 일하는 대신 평일에 쉬어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "주말에 일하는 대신 평일에 하루 쉬어요.",
+     "en": "I work on weekends, but in exchange I take one weekday off."
+    },
+    {
+     "s": "이 가방은 좀 무거운 대신 아주 튼튼해요.",
+     "en": "This bag is a bit heavy, but it is very sturdy."
+    },
+    {
+     "s": "오늘은 부장님 대신 제가 회의에 참석해요.",
+     "en": "Today I will attend the meeting in place of the department head."
+    }
+   ]
+  },
+  {
+   "id": "since-eun-ji",
+   "level": "B1",
+   "area": "tense",
+   "name": "-(으)ㄴ 지 … 되다 (it has been … since)",
+   "can_do_en": "Can say how much time has passed since an action began or happened, such as how long ago they moved or started studying.",
+   "example": "한국어를 배운 지 일 년이 됐어요.",
+   "example_en": "It has been a year since I started learning Korean.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄴ 지 · 어간(받침○) + 은 지 · ㄹ 탈락 + ㄴ 지 + 시간 + 되다/지나다/넘다",
+   "mistakes": [
+    {
+     "wrong": "한국어를 배운 적 일 년이 됐어요.",
+     "right": "한국어를 배운 지 일 년이 됐어요."
+    },
+    {
+     "wrong": "이 빵을 만들은 지 한 시간이 됐어요.",
+     "right": "이 빵을 만든 지 한 시간이 됐어요."
+    },
+    {
+     "wrong": "점심을 먹은 후에 두 시간이 됐어요.",
+     "right": "점심을 먹은 지 두 시간이 됐어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "한국어를 배운 지 일 년이 됐어요.",
+     "en": "It has been a year since I started learning Korean."
+    },
+    {
+     "s": "이사한 지 한 달이 지났어요.",
+     "en": "A month has passed since I moved."
+    },
+    {
+     "s": "이 동네에서 산 지 십 년이 넘었어요.",
+     "en": "I have lived in this neighbourhood for more than ten years."
+    }
+   ]
+  },
+  {
+   "id": "upon-doing-da-boni",
+   "level": "B1",
+   "area": "conn",
+   "name": "-다 보니(까) (as I kept doing…)",
+   "can_do_en": "Can explain that a result or realization came about while continuing an action, such as getting better at Korean by watching dramas every day.",
+   "example": "매일 한국 드라마를 보다 보니 한국어가 늘었어요.",
+   "example_en": "As I kept watching Korean dramas every day, my Korean improved.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간 + 다 보니(까) + 결과·발견 (과거/현재 서술)",
+   "mistakes": [
+    {
+     "wrong": "매일 한국 드라마를 봤다 보니 한국어가 늘었어요.",
+     "right": "매일 한국 드라마를 보다 보니 한국어가 늘었어요."
+    },
+    {
+     "wrong": "한국에서 오래 살다 보면 매운 음식에 익숙해졌어요.",
+     "right": "한국에서 오래 살다 보니 매운 음식에 익숙해졌어요."
+    },
+    {
+     "wrong": "친구와 이야기하다 보니 시간이 가세요.",
+     "right": "친구와 이야기하다 보니 시간이 금방 갔어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "매일 한국 드라마를 보다 보니 한국어가 늘었어요.",
+     "en": "As I kept watching Korean dramas every day, my Korean improved."
+    },
+    {
+     "s": "친구와 이야기하다 보니까 어느새 열두 시가 됐어요.",
+     "en": "Talking with my friend, I suddenly noticed it was already twelve."
+    },
+    {
+     "s": "일을 열심히 하다 보니 팀장이 됐어요.",
+     "en": "Working hard, I ended up becoming team leader."
+    }
+   ]
+  },
+  {
+   "id": "will-so-eul-teni-kka",
+   "level": "B1",
+   "area": "conn",
+   "name": "-(으)ㄹ 테니까 (I will…so / since presumably)",
+   "can_do_en": "Can give a reason based on your own intention or a firm guess and follow it with a request, suggestion or command, such as offering to carry bags so someone can go ahead.",
+   "example": "제가 짐을 가져갈 테니까 먼저 가세요.",
+   "example_en": "I'll carry the bags, so please go ahead.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ 테니까 · 어간(받침○) + 을 테니까 + 명령·청유·-(으)ㄹ게요",
+   "mistakes": [
+    {
+     "wrong": "제가 짐을 가져가서 먼저 가세요.",
+     "right": "제가 짐을 가져갈 테니까 먼저 가세요."
+    },
+    {
+     "wrong": "오늘 밤은 춥을 테니까 따뜻하게 입으세요.",
+     "right": "오늘 밤은 추울 테니까 따뜻하게 입으세요."
+    },
+    {
+     "wrong": "내일은 비가 오는 테니까 우산을 가져가세요.",
+     "right": "내일은 비가 올 테니까 우산을 가져가세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "제가 짐을 가져갈 테니까 먼저 가세요.",
+     "en": "I'll carry the bags, so please go ahead."
+    },
+    {
+     "s": "내일은 비가 올 테니까 우산을 가져가세요.",
+     "en": "It will probably rain tomorrow, so take an umbrella."
+    },
+    {
+     "s": "저녁은 제가 만들 테니까 걱정 말고 쉬세요.",
+     "en": "I'll make dinner, so don't worry and rest."
+    }
+   ]
   }
  ]
 }
