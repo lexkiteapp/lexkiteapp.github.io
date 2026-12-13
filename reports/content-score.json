@@ -929,8 +929,8 @@
   },
   "target:fi": {
    "name": "Đích fi",
-   "score": 11.7,
-   "coverage": 11.7,
+   "score": 28.8,
+   "coverage": 28.8,
    "pass": 100,
    "errors": 0,
    "parts": [
@@ -950,7 +950,7 @@
     },
     {
      "k": "câu điền từ (3/điểm)",
-     "have": 0,
+     "have": 840,
      "std": 495,
      "w": 15,
      "future": true
