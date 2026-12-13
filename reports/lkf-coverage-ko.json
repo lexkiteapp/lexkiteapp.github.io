@@ -3,22 +3,22 @@
  "cells": 36,
  "cellsOk": 36,
  "minCell": 16,
- "objectivesUsed": 154,
+ "objectivesUsed": 164,
  "coverage": {
   "grammar": {
-   "items": 210,
-   "tagged": 210,
+   "items": 220,
+   "tagged": 220,
    "pct": 100
   },
   "cando": {
-   "items": 210,
-   "tagged": 210,
+   "items": 220,
+   "tagged": 220,
    "pct": 100
   }
  },
  "total": {
-  "items": 420,
-  "tagged": 420,
+  "items": 440,
+  "tagged": 440,
   "pct": 100
  },
  "errors": 0
