@@ -20,7 +20,8 @@
    "notes": [
     {
      "w": "三四郎",
-     "r": "さんしろう"
+     "r": "さんしろう",
+     "gl": "明治の小説の主人公。ここは登場人物の見方で、人を外見で判断する基準ではない。"
     },
     {
      "w": "京大阪",
@@ -472,12 +473,12 @@
    "text": "私はこういう事でよく先生から失望させられた。先生はそれに気が付いているようでもあり、また全く気が付かないようでもあった。私はまた軽微な失望を繰り返しながら、それがために先生から離れて行く気にはなれなかった。むしろそれとは反対で、不安に揺かされるたびに、もっと前へ進みたくなった。もっと前へ進めば、私の予期するあるものが、いつか眼の前に満足に現われて来るだろうと思った。私は若かった。けれどもすべての人間に対して、若い血がこう素直に働こうとは思わなかった。私はなぜ先生に対してだけこんな心持が起るのか解らなかった。それが先生の亡くなった今日になって、始めて解って来た。先生は始めから私を嫌っていたのではなかったのである。先生が私に示した時々の素気ない挨拶や冷淡に見える動作は、私を遠ざけようとする不快の表現ではなかったのである。傷ましい先生は、自分に近づこうとする人間に、近づくほどの価値のないものだから止せという警告を与えたのである。他の懐かしみに応じない先生は、他を軽蔑する前に、まず自分を軽蔑していたものとみえる。",
    "notes": [
     {
-     "w": "繰り",
-     "r": "くり"
+     "w": "繰り返し",
+     "r": "くりかえし"
     },
     {
-     "w": "挨拶や",
-     "r": "あいさつや"
+     "w": "挨拶",
+     "r": "あいさつ"
     }
    ],
    "src": {
@@ -526,7 +527,7 @@
      "id": "ja-N1-2-n1-kokoro-2",
      "section": "read",
      "type": "medium",
-     "q": "私が先生の失望させる態度にもかかわらず、先生から離れなかったのはなぜか。",
+     "q": "私は先生の態度に失望しながらも、なぜ先生から離れていかなかったのか。",
      "options": [
       "先生に近づけば望むものが現れると思ったから",
       "先生の冷淡な態度に若さゆえの反発を覚えたから",
@@ -567,6 +568,11 @@
     {
      "w": "畢竟",
      "r": "ひっきょう"
+    },
+    {
+     "w": "気違い",
+     "r": "きちがい",
+     "gl": "昔の差別的な言い方。今は使わない。"
     }
    ],
    "src": {
@@ -646,7 +652,7 @@
      "id": "ja-N1-2-n1-zo-3",
      "section": "read",
      "type": "long",
-     "q": "筆者は、人間が象の行動を注目し続ける心理を、結局どのようなものだと述べているか。",
+     "q": "筆者は、人間が象の行動に注目し続ける心理を、結局どのようなものだと述べているか。",
      "options": [
       "象に危害を加えたいという、抑えきれない悪意",
       "自分の信念を確かめたいという、まじめな欲求",
@@ -719,7 +725,7 @@
      "evidence": "おのおのの山には多くの場合に二つ以上の名称がありまた一つの火山系の各峰がそれぞれ別々の名をもっている",
      "why": {
       "en": "(4) The text says each mountain often has \"二つ以上の名称\" and each peak has its own name, so handling them is the problem. Geologists' classification is said to be done.",
-      "vi": "(4) Văn bản nói mỗi ngọn núi thường có \"二つ以上の名称\" và mỗi đỉnh có tên riêng, nên cách xử lý là vấn đề. Việc phân loại của nhà địa chất đã hoàn thành.",
+      "vi": "(4) Văn bản nói mỗi ngọn núi thường có \"二つ以上の名称\" và mỗi đỉnh có tên riêng, nên cách xử lý là vấn đề. Tác giả đặt giả thiết rằng ngay cả khi việc phân loại của các nhà địa chất đã hoàn thành (完成されているとしても), vấn đề nhiều tên gọi vẫn còn.",
       "es": "(4) El texto dice que cada montaña suele tener \"二つ以上の名称\" y cada pico su propio nombre, y el problema es cómo tratarlos. La clasificación de los geólogos ya está hecha.",
       "pt": "(4) O texto diz que cada montanha costuma ter \"二つ以上の名称\" e cada pico tem nome próprio, e o problema é como tratá-los. A classificação dos geólogos já está concluída.",
       "fr": "(4) Le texte dit que chaque montagne a souvent \"二つ以上の名称\" et que chaque pic a son propre nom ; le problème est de les traiter. La classification des géologues est achevée.",

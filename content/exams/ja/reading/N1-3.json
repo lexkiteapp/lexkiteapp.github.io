@@ -49,7 +49,7 @@
      "evidence": "数学というものを習いそこねたかと思われるような人たちの唱える俗説である",
      "why": {
       "en": "(3) The author calls the claim that haiku are finite a vulgar belief held by people who failed to learn mathematics: 「習いそこねた人たちの唱える俗説」.",
-      "vi": "(3) Tác giả gọi quan điểm cho rằng số haiku có hạn là quan niệm thô tục của những người học toán không đến nơi: 「習いそこねた人たちの唱える俗説」.",
+      "vi": "(3) Tác giả gọi quan điểm cho rằng số haiku có hạn là một quan niệm phổ biến nhưng thiếu căn cứ, do những người có lẽ chưa hiểu toán học đầy đủ nêu ra: 「習いそこねた人たちの唱える俗説」.",
       "es": "(3) El autor llama a la idea de que los haiku son limitados una creencia vulgar de quienes no aprendieron bien matemáticas: 「習いそこねた人たちの唱える俗説」.",
       "pt": "(3) O autor chama a ideia de que os haicais são limitados de crença vulgar de quem não aprendeu bem matemática: 「習いそこねた人たちの唱える俗説」.",
       "fr": "(3) L'auteur qualifie l'idée que les haïkus sont en nombre limité de croyance populaire de gens qui n'ont pas bien appris les maths : 「習いそこねた人たちの唱える俗説」.",
@@ -208,7 +208,7 @@
      "id": "ja-N1-3-n1-a4-1",
      "section": "read",
      "type": "medium",
-     "q": "筆者が猫の様子を残酷だと感じ始めたのはなぜか。",
+     "q": "筆者が猫の扱われ方を残酷だと感じ始めたのはなぜか。",
      "options": [
       "猫が子供から逃げて縁の下に隠れてばかりいるから",
       "猫が叱られても全く反応しなくなってしまったから",
@@ -359,8 +359,8 @@
    "text": "街上を往来している人間の数についてある統計を取ってみると、その結果は、個々の人間もあたかも無生のガス分子ででもあると同様な統計的分布を示す事が証明される。もし人間以外のあるものが他の世界からこれら街上の人間についてただこのような統計的分布に関係した事がらのみを観察していたならば、そのものの目には、人間は無生の微分子としか見えないであろう。そうして、その同じ微分子が、一方で有機的な国家社会的の機関を構成しているのを見てその有機体の生命の起原を疑い怪しむに相違ない。\nこのアナロジーから喚起される一つの空想は、もしや生命の究極の種が一つ一つの物質分子の中にすでに備わっているのではないかという事である。物理学者はおそらくただその統計的の現われのみを観察しているのではないだろうか、そうして無生の微粒と思っているものが生物という国家を作り社会を組織しているのに会って驚き怪しんでいるのではないだろうか。\n同一元素の分子の個々のものに個性の可能性を認めようとした人は前にもあった。ついでに原子個々にそれぞれ生命を付与する事によって科学の根本に横たわる生命と物質の二元をひとまとめにする事はできないものだろうか。",
    "notes": [
     {
-     "w": "喚起され",
-     "r": "かんきされ"
+     "w": "喚起される",
+     "r": "かんきされる"
     }
    ],
    "src": {
@@ -542,11 +542,11 @@
      "id": "ja-N1-3-n1-a8-1",
      "section": "read",
      "type": "short",
-     "q": "筆者が一八八〇年まで助手を使わずに実験していたのはなぜか。",
+     "q": "レーリー卿が一八八〇年まで助手を使わずに実験していたのはなぜか。",
      "options": [
       "助手を雇うだけの資金が足りなかったから",
       "実験の内容を弟子に知られたくなかったから",
-      "独立して研究できる人は助手に向かず",
+      "独立して研究できる人は助手に向いていなかったから",
       "以前の実験のことをすっかり忘れていたから"
      ],
      "answer": 2,
@@ -590,7 +590,7 @@
      "id": "ja-N1-3-n1-a9-1",
      "section": "read",
      "type": "short",
-     "q": "筆者はお秀についてどのように述べているか。",
+     "q": "お延はお秀についてどのように考えているか。",
      "options": [
       "育った家の空気にすぐ馴染み、母とも心が通じ合っている人物だ",
       "家庭の空気と最後まで合わず、家の造りに不向きな人物である",
