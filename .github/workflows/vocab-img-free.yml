@@ -65,7 +65,7 @@ jobs:
             install -m 600 /dev/null $RUNNER_TEMP/m4key && printf '%s\n' "$K" > $RUNNER_TEMP/m4key
             MEDIA_KEY_M4=$RUNNER_TEMP/m4key node scripts/media/push.mjs --src .media-out --kind img --msg "vimg: tầng miễn phí ${{ github.run_id }}"
             REGEN="node scripts/vocab-img/publish-free.mjs --result out/free/result.json --stage .media-out >/dev/null"
-            bash scripts/ci/commit-regen.sh "Ảnh từ vựng tầng miễn phí: lượt ${{ github.run_id }} [CF-Pages-Skip]" "$REGEN" content/lexicon/img.json web/js/lexicon-img.json extension/app/js/lexicon-img.json web/js/vimg extension/app/js/vimg
+            bash scripts/ci/commit-regen.sh "Ảnh từ vựng tầng miễn phí: lượt ${{ github.run_id }} [CF-Pages-Skip]" "$REGEN" content/lexicon/img.json web/js/lexicon-img.json web/js/vimg
           else echo "tầng miễn phí: không có ảnh mới để đăng"; fi
       - name: CDN – mỗi mục img phải có file (HEAD mẫu 5 %)
         if: env.MODE == 'publish'

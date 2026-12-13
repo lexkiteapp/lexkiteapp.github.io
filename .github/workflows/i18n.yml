@@ -68,7 +68,7 @@ jobs:
           # 3/11: bot dịch ghi NGUỒN i18n/ui/<lang>; gói chạy web/js/i18n/<lang> (khóa băm) sinh từ đó – đẩy cả hai.
           # 27/10: bản dịch mới ở web/js/i18n phải chép sang add-on cùng commit, nếu không ext-sync (npm test) đỏ trên main và mọi PR
           bash scripts/build-extension.sh >/dev/null
-          bash scripts/ci/push-main.sh "i18n: cập nhật bản dịch giao diện tự động" extension/app content/i18n/strings.json content/i18n/from-en.json web/i18n/content scripts/i18n-fixed.json i18n/ui web/js/i18n functions/api/_report-i18n.js web/i18n/explain web/i18n/backcheck.json content/i18n-backcheck-cache.json web/app/index.html web/*/privacy.html web/*/terms.html web/privacy.html web/terms.html content/legal/cache
+          bash scripts/ci/push-main.sh "i18n: cập nhật bản dịch giao diện tự động" content/i18n/strings.json content/i18n/from-en.json web/i18n/content scripts/i18n-fixed.json i18n/ui web/js/i18n functions/api/_report-i18n.js web/i18n/explain web/i18n/backcheck.json content/i18n-backcheck-cache.json web/app/index.html web/*/privacy.html web/*/terms.html web/privacy.html web/terms.html content/legal/cache
       - if: always() && github.ref != 'refs/heads/main'
         run: bash scripts/build-extension.sh >/dev/null   # như bước lưu: bản dịch web/js/i18n chép sang add-on cùng lúc
       - name: Nhánh khác main – artifact + summary (không đẩy vào nhánh; lấy về bằng bash scripts/ci/bot-output.sh i18n <nhánh>)
@@ -76,4 +76,4 @@ jobs:
         uses: ./.github/actions/bot-output
         with:
           name: i18n
-          paths: extension/app content/i18n/strings.json content/i18n/from-en.json web/i18n/content scripts/i18n-fixed.json i18n/ui web/js/i18n functions/api/_report-i18n.js web/i18n/explain web/i18n/backcheck.json content/i18n-backcheck-cache.json web/app/index.html web/*/privacy.html web/*/terms.html web/privacy.html web/terms.html content/legal/cache
+          paths: content/i18n/strings.json content/i18n/from-en.json web/i18n/content scripts/i18n-fixed.json i18n/ui web/js/i18n functions/api/_report-i18n.js web/i18n/explain web/i18n/backcheck.json content/i18n-backcheck-cache.json web/app/index.html web/*/privacy.html web/*/terms.html web/privacy.html web/terms.html content/legal/cache

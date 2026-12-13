@@ -41,6 +41,7 @@ Tệp đã đặt không bao giờ dời; Worker dò mọi kho nên URL không �
 ## 2c0. Bộ kho ngoài theo khoá (01→13/12/2026, size-guard đỏ: cây 616,5 MB > 600)
 - Cây tăng ~9 MB/ngày (516,9 MB 2/12 → 616,5 MB 13/12: extension/app/cpack, web/cinema/bg, content/target/ko…). Dời tệp KHÔNG chạy ở runtime sang `lexkiteapp/lexkite-native-snapshots` (`assets/<bộ>/`): `cinema-bg` (web/cinema/bg, 13,4 MB) · `stitch-v3` (brand/stitch/v3, 12,6 MB).
 - Khoá `infra/offrepo.lock.json` (commit + số tệp + sha256 danh sách tệp). `node scripts/media/offrepo.mjs pull|check|push [bộ]`; thư mục gitignore. Gate `cinema-bg.mjs` và workflow stitch-quality-qc tải trước khi chấm – tải lỗi/lệch sha256 = ĐỎ (không bỏ qua). Kho ngoài là bản sao off-site (docs/BACKUP.md).
+- Lô 3 – §2c1 (13/12): `extension/app` (3011 tệp, ~60 MB) là BẢN SINH của web/ (build-extension.sh) → gỡ khỏi git (`/extension/app/` gitignore). Bản dựng thử từ main 4199d630: 3011 tệp, 0 khác biệt so với bản đã commit. Dựng lúc dùng: `npm ci` (regen-generated, PR/GEN_REGEN), ext-e2e/cws-publish/cws-media/store-shots tự `bash scripts/build-extension.sh`; local: chạy lệnh đó. Bot gen-sync/audio/i18n/wordlists/vocab-img… thôi commit thư mục này. `ext-sync` (build-extension.sh --check): thư mục không có → chỉ kiểm dựng thử; có (đã dựng) → so từng sha với bản dựng mới. ext-e2e lọc theo nguồn web/js/*.
 - Đo sau dời: xem số trong PR; nếu cây vẫn > 585 MB → lô kế (review-queue 4,4 MB, teacher nhân đôi ở extension/app ~7 MB, brand/stitch/v2 png 8,3 MB).
 
 ## 2c. Báo cáo lô nội dung nén gzip (05/12, #3122)

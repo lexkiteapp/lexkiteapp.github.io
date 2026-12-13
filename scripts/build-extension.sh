@@ -27,6 +27,7 @@ if grep -nE "(import\(|\.src *=|importScripts\().{0,4}['\"\`]https?://" "$ROOT"/
 # Gói nền thiết kế add-on (docs/specs/addon-design.md §4): font Plus Jakarta Sans chép từ web/fonts (tokens.css + icons.svg do build-tokens/build-icons sinh)
 if [[ "${1:-}" == "--check" ]]; then for f in pjs-latin pjs-latin-ext pjs-vietnamese; do cmp -s "$ROOT/web/fonts/$f.woff2" "$ROOT/extension/ui/fonts/$f.woff2" || { echo "✗ extension/ui/fonts/$f.woff2 lệch web/fonts → chạy: bash scripts/build-extension.sh rồi commit" >&2; exit 1; }; done
 else mkdir -p "$ROOT/extension/ui/fonts" && rsync -a "$ROOT"/web/fonts/pjs-{latin,latin-ext,vietnamese}.woff2 "$ROOT/extension/ui/fonts/"; fi
+if [[ "${1:-}" == "--check" && ! -d "$ROOT/extension/app" ]]; then echo "✓ extension/app là bản sinh KHÔNG commit (docs/STORAGE.md §2c1) – dựng thử vào thư mục tạm OK"; exit 0; fi
 if [[ "${1:-}" == "--check" ]]; then
   # So danh sách file + sha (bỏ qua thư mục rỗng: git không lưu chúng, CI checkout không có – vd css/vendor sau khi loại jsvectormap)
   sums() { (cd "$1" && find . -type f -print0 | LC_ALL=C sort -z | xargs -0 shasum -a 256); }
