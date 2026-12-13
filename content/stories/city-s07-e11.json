@@ -1,0 +1,550 @@
+{
+ "id": "city-s07-e11",
+ "kind": "comic",
+ "series": "city-s07",
+ "no": 11,
+ "level": "B1",
+ "title": "The Handmade Token",
+ "summary": "A packet of seeds hides a token, and Victor reveals that the tokens are handmade.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S07 - Case Files: Maple Street"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-c5832d3e",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Nora": "ama",
+  "Emma": "ama",
+  "Maya": "ama",
+  "James": "carlos",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "A Packet of Seeds",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "Victor asked me to bring the coat here before our meeting.",
+     "img": "c1-p01-7940514f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you explain why this seed packet feels so heavy?",
+     "img": "c1-p02-2fcf287c",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "That packet contains a little surprise for you.",
+     "img": "c1-p03-5bf8219b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "If we had a seed this large, imagine the flower!",
+     "img": "c1-p04-b2865053",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let us discover what is inside.",
+     "img": "c1-p05-3c381e4d",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "That is another handmade sunflower token.",
+     "img": "c1-p06-0dfa3e05",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Perhaps this shop is the source of our tokens.",
+     "img": "c1-p07-58dbd0c3",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We sell seed packets, but not wooden tokens.",
+     "img": "c1-p08-7d759f80",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should have checked the source before guessing.",
+     "img": "c1-p09-ddef4cb5",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Someone wants to express gratitude through these little gifts.",
+     "img": "c1-p10-164b8302",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is this a secret garden tradition?",
+     "img": "c1-p11-c4d42f51",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Victor knows more about this craft than I do.",
+     "img": "c1-p12-a8c62100",
+     "h": 810
+    }
+   ],
+   "words": [
+    "seed",
+    "packet",
+    "discover",
+    "source",
+    "secret",
+    "tradition",
+    "craft"
+   ],
+   "quiz": [
+    {
+     "q": "What was inside the packet?",
+     "options": [
+      "A button",
+      "A key",
+      "A wooden token"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A wooden token\"."
+    },
+    {
+     "q": "What does the shop sell?",
+     "options": [
+      "Seeds",
+      "Wooden tokens",
+      "Coats"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Seeds\"."
+    },
+    {
+     "q": "Who knows about the craft?",
+     "options": [
+      "Emma",
+      "Victor",
+      "James"
+     ],
+     "answer": 1,
+     "explain": "Maya says, \"Victor knows more about this craft than I do.\""
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What is emerging from the packet?"
+   },
+   "say": {
+    "q": "Ask about the heavy packet.",
+    "a": [
+     "Could you explain why this seed packet feels so heavy?",
+     "Why is this packet heavy?"
+    ]
+   }
+  },
+  {
+   "title": "The Workshop",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "I can show you the source of that design.",
+     "img": "c2-p01-71a10aeb",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Did you discover this craft during the old festival?",
+     "img": "c2-p02-428f9f15",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Our tradition began with a small handmade gift.",
+     "img": "c2-p03-5447622f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is that a mold beside your tools?",
+     "img": "c2-p04-d306cd35",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, we use this mold to press the pattern.",
+     "img": "c2-p05-5f4627e8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The handmade marks are slightly different from token to token.",
+     "img": "c2-p06-73b122b6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "It turned out that the source was not a factory.",
+     "img": "c2-p07-181a9366",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "We protect this old craft by teaching our neighbors.",
+     "img": "c2-p08-0afcb87f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you explain why the mold has a chipped edge?",
+     "img": "c2-p09-07684a0f",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "That detail appears on every token we make.",
+     "img": "c2-p10-2ccb9725",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should have noticed that detail much earlier.",
+     "img": "c2-p11-4bd14226",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Now we can discover how the tokens were made.",
+     "img": "c2-p12-df8b5981",
+     "h": 810
+    }
+   ],
+   "words": [
+    "source",
+    "craft",
+    "discover",
+    "tradition",
+    "mold",
+    "protect"
+   ],
+   "quiz": [
+    {
+     "q": "What makes the pattern?",
+     "options": [
+      "A mold",
+      "A pen",
+      "A brush"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"Yes, we use this mold to press the pattern.\""
+    },
+    {
+     "q": "What is on the mold edge?",
+     "options": [
+      "A seed",
+      "A notch",
+      "A ribbon"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A notch\"."
+    },
+    {
+     "q": "Are the tokens factory made?",
+     "options": [
+      "Yes",
+      "Unknown",
+      "No"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"No\"."
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What is beside the wooden disc?"
+   },
+   "say": {
+    "q": "Ask about the mold edge.",
+    "a": [
+     "Could you explain why the mold has a chipped edge?",
+     "Why is the edge chipped?"
+    ]
+   }
+  },
+  {
+   "title": "A Quiet Tradition",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "I remember this tradition from our first street fair.",
+     "img": "c3-p01-0d31ad6d",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The craft was a way to celebrate everyday kindness.",
+     "img": "c3-p02-ed0c5009",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Was each handmade token a sign of gratitude?",
+     "img": "c3-p03-42d9c3b5",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Exactly, we wanted to protect that spirit of kindness.",
+     "img": "c3-p04-1c9e65c5",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "If we had a token for every mistake, I would be rich.",
+     "img": "c3-p05-47e9e0b7",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "A seed of kindness can grow into something wonderful.",
+     "img": "c3-p06-d8bdf97a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "But who kept this tradition alive in secret?",
+     "img": "c3-p07-247a61e0",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Some people prefer to express gratitude without attention.",
+     "img": "c3-p08-18cd8a0b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could you explain why you protect their secret?",
+     "img": "c3-p09-80eb26df",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I promised not to reveal their name before the fair.",
+     "img": "c3-p10-6679f304",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I hope we discover the truth without upsetting anyone.",
+     "img": "c3-p11-bf51cade",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can respect the secret and still follow the clues.",
+     "img": "c3-p12-32106e54",
+     "h": 810
+    }
+   ],
+   "words": [
+    "tradition",
+    "craft",
+    "protect",
+    "seed",
+    "secret",
+    "discover"
+   ],
+   "quiz": [
+    {
+     "q": "What did the tokens celebrate?",
+     "options": [
+      "Speed",
+      "Kindness",
+      "Money"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"The craft was a way to celebrate everyday kindness.\""
+    },
+    {
+     "q": "When can Victor reveal more?",
+     "options": [
+      "Yesterday",
+      "Never",
+      "At the fair"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"I promised not to reveal their name before the fair.\""
+    },
+    {
+     "q": "What does Emma respect?",
+     "options": [
+      "The secret",
+      "A price",
+      "A timetable"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"We can respect the secret and still follow the clues.\""
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What does Nora hold in her palm?"
+   },
+   "say": {
+    "q": "Explain why someone might give a token.",
+    "a": [
+     "It is a sign of gratitude.",
+     "It celebrates kindness."
+    ]
+   }
+  },
+  {
+   "title": "One More Impression",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "The fair preparations are nearly finished.",
+     "img": "c4-p01-1670fc58",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Please bring the mold and the coat tomorrow.",
+     "img": "c4-p02-7b8d48fc",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Should we bring the seed packet as evidence too?",
+     "img": "c4-p03-b75fc773",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should protect the tokens in this pouch.",
+     "img": "c4-p04-66f97f02",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "This handmade button reminds me of my sister.",
+     "img": "c4-p05-b975d346",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "She understood the value of kindness and gratitude.",
+     "img": "c4-p06-4ec9e267",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "If we had her photograph, we might recognize her.",
+     "img": "c4-p07-e892de97",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I have not seen her for a very long time.",
+     "img": "c4-p08-999ab29b",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Perhaps tomorrow you will discover something better than evidence.",
+     "img": "c4-p09-7dc2501d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is that another secret, or just a very good guess?",
+     "img": "c4-p10-507e348e",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The final token is ready, but its maker must present it.",
+     "img": "c4-p11-9acb36da",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Then tomorrow we finally meet the person behind the flowers.",
+     "img": "c4-p12-afc24f1f",
+     "h": 810
+    }
+   ],
+   "words": [
+    "mold",
+    "seed",
+    "packet",
+    "protect",
+    "discover",
+    "secret"
+   ],
+   "quiz": [
+    {
+     "q": "What should they bring tomorrow?",
+     "options": [
+      "Bicycle and bell",
+      "Two cups",
+      "Mold and coat"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"Please bring the mold and the coat tomorrow.\""
+    },
+    {
+     "q": "Who does Nora remember?",
+     "options": [
+      "Her sister",
+      "Her teacher",
+      "Her doctor"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Her sister\"."
+    },
+    {
+     "q": "Who must present the final token?",
+     "options": [
+      "James",
+      "Its maker",
+      "A customer"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"The final token is ready, but its maker must present it.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What is Victor holding?"
+   },
+   "say": {
+    "q": "Suggest what to bring as evidence.",
+    "a": [
+     "Should we bring the seed packet as evidence too?",
+     "We should bring the packet."
+    ]
+   }
+  }
+ ]
+}

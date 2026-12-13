@@ -1,0 +1,567 @@
+{
+ "id": "city-s07-e08",
+ "kind": "comic",
+ "series": "city-s07",
+ "no": 8,
+ "level": "A2",
+ "title": "The Missing Chairs",
+ "summary": "The chair count at the community hall is wrong until a volunteer explains the layout.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S07 - Case Files: Maple Street"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-d43f7e75",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Nora": "ama",
+  "Leo": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "Six Empty Spaces",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Could you check the count, James?",
+     "img": "c1-p01-3bbeaad1",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I count six chairs, not twelve.",
+     "img": "c1-p02-b32b54ab",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "We need to prepare for an event.",
+     "img": "c1-p03-10947978",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What happened to the missing chairs?",
+     "img": "c1-p04-8e3955fd",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Perhaps each chair went on holiday.",
+     "img": "c1-p05-12f48e06",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "The schedule says twelve seats.",
+     "img": "c1-p06-b286f231",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can a volunteer explain this?",
+     "img": "c1-p07-d348713e",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I am a volunteer today.",
+     "img": "c1-p08-41c6a2b9",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Did you move the extra chairs?",
+     "img": "c1-p09-6ea0ab8a",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I helped arrange the rehearsal area.",
+     "img": "c1-p10-20bfd836",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "We must prepare the hall before lunch.",
+     "img": "c1-p11-6c59042b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let me check the other room.",
+     "img": "c1-p12-308254a7",
+     "h": 810
+    }
+   ],
+   "words": [
+    "count",
+    "prepare",
+    "event",
+    "chair",
+    "schedule",
+    "volunteer",
+    "explain",
+    "move",
+    "extra",
+    "arrange",
+    "rehearsal"
+   ],
+   "quiz": [
+    {
+     "q": "How many chairs are in the row?",
+     "options": [
+      "Ten",
+      "Twelve",
+      "Six"
+     ],
+     "answer": 2,
+     "explain": "James says, \"I count six chairs, not twelve.\""
+    },
+    {
+     "q": "What is Leo carrying?",
+     "options": [
+      "A folding chair",
+      "A vase",
+      "A parcel"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"A folding chair\"."
+    },
+    {
+     "q": "When must the hall be ready?",
+     "options": [
+      "Tomorrow",
+      "Before lunch",
+      "At midnight"
+     ],
+     "answer": 1,
+     "explain": "Nora says, \"We must prepare the hall before lunch.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What is Leo carrying?"
+   },
+   "say": {
+    "q": "Ask someone to check the number.",
+    "a": [
+     "Could you check the count?",
+     "Could you count the chairs?"
+    ]
+   }
+  },
+  {
+   "title": "Behind the Curtain",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "We had to move chairs for rehearsal.",
+     "img": "c2-p01-9f2653ae",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can count five here.",
+     "img": "c2-p02-1ac88b1a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "One chair is still missing.",
+     "img": "c2-p03-ee450ab5",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Let me explain the new layout.",
+     "img": "c2-p04-eec62fd2",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Did the event schedule change?",
+     "img": "c2-p05-56e38994",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Yes, we needed extra space for dancing.",
+     "img": "c2-p06-c926c832",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I would like to see that dance.",
+     "img": "c2-p07-1b1046f8",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "First, we need to arrange these chairs.",
+     "img": "c2-p08-e48fbbf5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can each volunteer carry one chair?",
+     "img": "c2-p09-a9cee047",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I can prepare the decorations instead.",
+     "img": "c2-p10-3da736ab",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can move the chairs together.",
+     "img": "c2-p11-1bb2308c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, Leo already brought the missing chair!",
+     "img": "c2-p12-29596ab4",
+     "h": 810
+    }
+   ],
+   "words": [
+    "move",
+    "count",
+    "chair",
+    "explain",
+    "event",
+    "schedule",
+    "extra",
+    "arrange",
+    "volunteer",
+    "prepare",
+    "rehearsal",
+    "layout",
+    "decoration"
+   ],
+   "quiz": [
+    {
+     "q": "Why were chairs moved?",
+     "options": [
+      "For dancing",
+      "For a storm",
+      "For painting"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"For dancing\"."
+    },
+    {
+     "q": "How many chairs are behind the curtain?",
+     "options": [
+      "Three",
+      "Five",
+      "Seven"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Five\"."
+    },
+    {
+     "q": "Who brought the other chair?",
+     "options": [
+      "Nora",
+      "Victor",
+      "Leo"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Wait, Leo already brought the missing chair!\""
+    }
+   ],
+   "clue": {
+    "at": 1,
+    "q": "How many chairs are behind the curtain?"
+   },
+   "say": {
+    "q": "Ask why chairs were moved.",
+    "a": [
+     "What happened to the chairs?",
+     "Why did you move the chairs?"
+    ]
+   }
+  },
+  {
+   "title": "Ready for the Event",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Now the count is exactly twelve.",
+     "img": "c3-p01-2b71dd02",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you check the event schedule?",
+     "img": "c3-p02-7c033b23",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "We have time to arrange the tables.",
+     "img": "c3-p03-c79c8f18",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "We need to prepare some flowers.",
+     "img": "c3-p04-b19ea6ca",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is there an extra vase somewhere?",
+     "img": "c3-p05-752b969b",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Try the wooden cupboard beside the stage.",
+     "img": "c3-p06-94f78eb3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I can explain our missing chair mystery.",
+     "img": "c3-p07-6a94412c",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Our volunteer deserves a cup of tea.",
+     "img": "c3-p08-c686acf4",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Can you move this table with me?",
+     "img": "c3-p09-f0bb21dd",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Of course, no extra dancing required.",
+     "img": "c3-p10-7f612865",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Did you receive your parcel safely, Nora?",
+     "img": "c3-p11-eb404e6d",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, Victor helped deliver it yesterday.",
+     "img": "c3-p12-d559278f",
+     "h": 810
+    }
+   ],
+   "words": [
+    "count",
+    "event",
+    "schedule",
+    "arrange",
+    "prepare",
+    "extra",
+    "chair",
+    "explain",
+    "volunteer",
+    "move",
+    "beside",
+    "deserve"
+   ],
+   "quiz": [
+    {
+     "q": "How many chairs are ready?",
+     "options": [
+      "Eleven",
+      "Twelve",
+      "Six"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Twelve\"."
+    },
+    {
+     "q": "Where might a vase be?",
+     "options": [
+      "Outside",
+      "Under the stage",
+      "In the cupboard"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"In the cupboard\"."
+    },
+    {
+     "q": "Who helped deliver the parcel?",
+     "options": [
+      "Victor",
+      "Leo",
+      "James"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"Yes, Victor helped deliver it yesterday.\""
+    }
+   ],
+   "clue": {
+    "at": 0,
+    "q": "How many rows of chairs are visible?"
+   },
+   "say": {
+    "q": "Ask to check the event schedule.",
+    "a": [
+     "Could you check the event schedule?",
+     "Could you check the schedule?"
+    ]
+   }
+  },
+  {
+   "title": "Inside the Cupboard",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Could you open the cupboard, Leo?",
+     "img": "c4-p01-f6540788",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Here is an extra vase.",
+     "img": "c4-p02-8d7f9e12",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Please put it beside the flowers.",
+     "img": "c4-p03-268d5cb5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, something is behind that vase.",
+     "img": "c4-p04-6640e527",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you move the vase carefully?",
+     "img": "c4-p05-0afa668d",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Another wooden sunflower is inside!",
+     "img": "c4-p06-28451fad",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That makes six tokens in our count.",
+     "img": "c4-p07-0b0dd56f",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I remember this cupboard from years ago.",
+     "img": "c4-p08-33495968",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could you explain the sunflower design?",
+     "img": "c4-p09-a5b7ebaf",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Look for old photographs at the market.",
+     "img": "c4-p10-f5a09ba4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Do you know the address of the stall?",
+     "img": "c4-p11-ad5b1caa",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, we can visit after the event.",
+     "img": "c4-p12-97342373",
+     "h": 810
+    }
+   ],
+   "words": [
+    "extra",
+    "move",
+    "count",
+    "explain",
+    "event",
+    "beside",
+    "stall"
+   ],
+   "quiz": [
+    {
+     "q": "What is behind the vase?",
+     "options": [
+      "A bell",
+      "A book",
+      "A token"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A token\"."
+    },
+    {
+     "q": "How many tokens are there now?",
+     "options": [
+      "Six",
+      "Four",
+      "Five"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"That makes six tokens in our count.\""
+    },
+    {
+     "q": "Where will they look next?",
+     "options": [
+      "Library",
+      "Market",
+      "Airport"
+     ],
+     "answer": 1,
+     "explain": "Nora says, \"Look for old photographs at the market.\""
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What is revealed behind the vase?"
+   },
+   "say": {
+    "q": "Ask about the sunflower design.",
+    "a": [
+     "Could you explain the sunflower design?",
+     "Could you explain this design?"
+    ]
+   }
+  }
+ ]
+}
