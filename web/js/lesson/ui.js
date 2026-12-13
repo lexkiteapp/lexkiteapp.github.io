@@ -399,8 +399,8 @@
   }
   function qDuo(it) {
     duoMode(true); L.v2 = true; L.who = it.who || L.who || 'ama';
-    const og = $('#lsnBody'), chk = $('#lsnCheck'); { const qh = $('#lsnBub'); qh.textContent = it.prompt; qh.lang = 'en'; qh.dir = 'auto'; } og.textContent = '';
-    const paint = () => { og.textContent = ''; it.options.forEach((o, i) => { const n = L.tplq[L.pick === o ? 'on' : 'off'].cloneNode(true); n.removeAttribute('id'); n.dataset.o = o; n.lang = 'en'; n.dir = 'auto'; n.classList.add('lsn-opt'); n.setAttribute('aria-checked', String(L.pick === o)); n.tabIndex = 0;
+    const og = $('#lsnBody'), chk = $('#lsnCheck'); { const qh = $('#lsnBub'), sl = (L.story && L.story.tl) || 'en'; qh.textContent = it.prompt; qh.lang = sl; qh.dir = 'auto'; if (it.gl) { const g = document.createElement('small'); g.style.cssText = 'display:block;font-size:.8em;opacity:.7;margin-top:.25rem'; g.textContent = it.gl; qh.appendChild(g); } } og.textContent = '';
+    const paint = () => { og.textContent = ''; it.options.forEach((o, i) => { const n = L.tplq[L.pick === o ? 'on' : 'off'].cloneNode(true); n.removeAttribute('id'); n.dataset.o = o; n.lang = (L.story && L.story.tl) || 'en'; n.dir = 'auto'; n.classList.add('lsn-opt'); n.setAttribute('aria-checked', String(L.pick === o)); n.tabIndex = 0;
       const sp = n.querySelectorAll(':scope > div > span'); sp[0].textContent = LET[i]; sp[1].textContent = o;
       const pickIt = () => { if (L.checked) return; L.pick = o; chk.disabled = false; paint(); const nb = og.children[i]; if (nb) nb.focus({ preventScroll: true }); };
       n.onclick = pickIt; n.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pickIt(); } }; og.appendChild(n); }); };
