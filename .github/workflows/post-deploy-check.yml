@@ -15,7 +15,7 @@ on:
 permissions:
   contents: read
 # 13/12: KHÔNG huỷ lượt đang chạy – main đẩy ~10', deploy xong liên tục; huỷ dồn dập = soát sau deploy gần như không bao giờ xong (4/8 lượt cancelled).
-# Lượt đang chạy chạy hết; lượt CHỜ bị thay bằng lượt mới nhất (GitHub tự làm với cancel-in-progress: false).
+# ci-policy: queue – soát sau deploy không được huỷ giữa chừng; lượt CHỜ vẫn bị thay bằng lượt mới nhất (cancel-in-progress: false)
 concurrency:
   group: post-deploy-check
   cancel-in-progress: false
