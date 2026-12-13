@@ -3693,5 +3693,204 @@
    "더니": "더니 rappelle un changement observé ; la proposition du fait heureux demande 기에.",
    "기만": "기만 signifie 'seulement faire' ; la proposition du fait heureux demande 기에."
   }
+ },
+ "about-to-euryeoda-ga": {
+  "t": "-(으)려다가 – j'allais… mais",
+  "x": "Ajoutez 려다가 à un radical en voyelle ou en ㄹ, et 으려다가 à un radical en consonne. Cela dit qu'on comptait faire A, mais qu'on y a renoncé pour faire autre chose, ou qu'on a été interrompu : \"버스를 타려다가 택시를 탔어요.\" (J'allais prendre le bus, mais j'ai pris un taxi.) \"책을 읽으려다가 졸려서 잤어요.\" (J'allais lire, mais j'avais sommeil et j'ai dormi.) La première action n'est jamais menée à terme. Contrairement à -다가 (changement en cours d'action), il s'agit d'une intention ; il faut aussi une seconde proposition contrastée.",
+  "mw": [
+   "타다가 signifie 'pendant que je roulais', une action réellement en cours ; pour dire qu'on voulait seulement monter, utilisez 타려다가.",
+   "읽다 se termine par une consonne, donc la terminaison demande 으 : 읽으려다가. 려다가 seul ne suit que les radicaux en voyelle ou en ㄹ.",
+   "열다 est un radical en ㄹ, donc on n'ajoute pas 으 : 열려다가. Écrire 열으려다가 le traite comme un radical en consonne."
+  ],
+  "ow": {
+   "으려다가": "으려다가 ne suit que les radicaux terminés par une consonne ; ce radical finit par une voyelle ou ㄹ, donc il ne faut pas ajouter 으.",
+   "려다가": "려다가 seul ne peut pas suivre un radical en consonne comme 읽- ni un radical à reconstruire d'abord ; il faut 으려다가.",
+   "들으려다가": "들으려다가 ajoute 으 au radical en ㄹ 만들- ; un radical en ㄹ prend 려다가 directement, d'où 만들려다가.",
+   "듣으려다가": "듣으려다가 ignore le changement irrégulier en ㄷ ; devant 으 le radical devient 들-, d'où 들으려다가.",
+   "들려다가": "들려다가 supprime le 으 qu'exige un radical irrégulier en ㄷ après le passage à 들- ; la forme est 들으려다가.",
+   "돕으려다가": "돕으려다가 ignore l'irrégularité en ㅂ ; ㅂ devient 우 ici, d'où 도우려다가.",
+   "열으려다가": "열으려다가 ajoute à tort 으 au radical en ㄹ 열- ; un radical en ㄹ prend 려다가 directement, d'où 열려다가."
+  }
+ },
+ "amounts-to-eun-saemida": {
+  "t": "-(으)ㄴ/는 셈이다 – cela revient à / autant dire que",
+  "x": "Ce schéma est le bilan du locuteur : tout bien considéré, une chose revient à peu près à une autre. Employez 는 셈이에요 après un verbe au présent, (으)ㄴ 셈이에요 après un verbe au passé ou un adjectif, et (으)ㄹ 셈이에요 pour un projet. \"하루 종일 걸어서 거의 십 킬로미터를 걸은 셈이에요.\" (Cela fait presque dix kilomètres.) \"저는 내년에도 한국어를 공부할 셈이에요.\" (Je compte continuer à étudier.) À distinguer de 는 편이다 (tendance générale) et 는 척하다 (faire semblant). Des mots comme 거의 et 결국 l'accompagnent souvent.",
+  "mw": [
+   "Pour une action déjà faite, utilisez une forme passée, 끝낸 셈이에요 ; 끝내는 셈이에요 se lit comme une action au présent.",
+   "가깝다 est un adjectif irrégulier en ㅂ, donc il devient 가까운 셈이에요, jamais 가깝는.",
+   "편이다 décrit une tendance générale ; un projet personnel demande (으)ㄹ 셈이에요."
+  ],
+  "ow": {
+   "척해요": "척해요 signifie 'faire semblant' ; il s'agit ici d'un jugement selon lequel une chose revient à une autre.",
+   "는 셈이에요": "는 셈이에요 ne convient qu'à un radical verbal au présent, donc il ne va pas avec ce mot tel quel.",
+   "을 셈이에요": "을 셈이에요 exprime une intention, ce qui ne correspond pas à ce que dit la phrase ici.",
+   "은 셈이에요": "은 셈이에요 ne convient pas à ce radical ; vérifiez s'il s'agit d'un verbe au présent, d'un projet ou d'une forme irrégulière.",
+   "ㄴ 셈이에요": "ㄴ 셈이에요 n'est employé qu'avec les radicaux sans consonne finale ; 걷다 devient d'abord 걸은.",
+   "셈이에요": "셈이에요 ne peut pas suivre l'action 'comme si' ici ; faire semblant demande 척 dans cette phrase.",
+   "편": "편 appartient à 는 편이다 (tendance) et ne peut pas remplacer 척 pour faire semblant.",
+   "뻔": "뻔 appartient à -(으)ㄹ 뻔했다 ('failli arriver') ; il ne peut pas suivre le modificateur ici pour dire 'cela revient à'."
+  }
+ },
+ "as-soon-as-jamaja": {
+  "t": "-자마자 – dès que",
+  "x": "Ajoutez 자마자 directement au radical verbal ; la consonne finale n'y change rien : 오자마자, 먹자마자, 열자마자. La seconde action suit la première sans délai. Ne placez jamais de marque de temps avant ; le temps se met seulement sur le dernier verbe : \"집에 오자마자 샤워를 했어요.\" (J'ai pris une douche dès mon retour.) Les sujets peuvent différer : \"수업이 끝나자마자 친구가 전화했어요.\" (Mon ami a appelé dès la fin du cours.) Uniquement avec des verbes. -는 대로 convient aux projets et demandes ; 자마자 énonce des faits.",
+  "mw": [
+   "자마자 ne prend jamais de marque du passé ; le radical nu 도착하 plus 자마자 est correct, et le temps va sur le verbe final.",
+   "-는 대로 convient aux projets futurs ou aux demandes ; pour un événement passé suivi aussitôt d'un autre, utilisez 자마자.",
+   "자마자 se fixe directement au radical ; il ne prend pas de forme future en ㄹ comme 도착할, donc 도착하자마자."
+  ],
+  "ow": {
+   "았자마자": "았자마자 place une marque du passé avant 자마자, ce qui est interdit ; le radical nu plus 자마자 est correct.",
+   "려고": "려고 signifie 'afin de' ; il exprime une intention, et non qu'une action en a suivi une autre immédiatement.",
+   "느라고": "느라고 donne la raison d'être occupé à quelque chose ; il ne signifie pas qu'une action suit immédiatement une autre.",
+   "여자마자": "여자마자 supprime à tort le ㄹ de 열다 ; les radicaux en ㄹ gardent le ㄹ devant 자마자, d'où 열자마자.",
+   "열려고": "열려고 signifie 'afin d'ouvrir' ; il exprime un but, et non que le chat est entré dès l'ouverture de la porte.",
+   "열었자마자": "열었자마자 place une marque du passé avant 자마자, ce qui est interdit ; la forme correcte est 열자마자.",
+   "들자마자": "들자마자 applique à tort l'irrégularité en ㄷ ; 자 commence par une consonne, donc 듣다 reste 듣자마자.",
+   "들으자마자": "들으자마자 ajoute à tort 으 ; 자마자 se fixe directement au radical 듣, d'où 듣자마자.",
+   "들었자마자": "들었자마자 place une marque du passé avant 자마자, ce qui est interdit ; la forme correcte est 듣자마자."
+  }
+ },
+ "busy-with-neurago": {
+  "t": "-느라(고) – parce que occupé à",
+  "x": "Ajoutez 느라(고) à un radical verbal pour dire que le temps ou l'effort consacré à une action a entraîné un résultat, le plus souvent négatif. Le sujet doit être le même dans les deux propositions, et aucun temps ne s'insère : \"시험공부를 하느라고 잠을 못 잤어요.\" (Je n'ai pas pu dormir, car j'étais occupé à réviser.) \"저녁을 만드느라 전화를 못 받았어요.\" (J'ai manqué l'appel, car je préparais le dîner.) Un radical en ㄹ perd son ㄹ (놀다 → 노느라고). Seulement avec des verbes d'action, et le résultat n'est jamais un ordre ni une suggestion.",
+  "mw": [
+   "느라고 ne prend jamais de passé à l'intérieur ; on emploie le radical seul, comme dans 하느라고.",
+   "느라고 ne se combine qu'avec des verbes d'action, donc un adjectif comme 바쁘다 demande 아서/어서.",
+   "Les sujets diffèrent (la pluie et les routes) et 느라고 exige le même sujet ; 아서/어서 convient donc ici."
+  ],
+  "ow": {
+   "했느라고": "했느라고 place un passé à l'intérieur de la terminaison, ce qui est interdit ; utilisez le radical nu avec 느라고.",
+   "느라서": "느라서 n'existe pas comme terminaison ; la forme est 느라(고), ou 아서/어서 pour un autre schéma.",
+   "는라고": "는라고 est un mélange fautif de terminaisons ; la bonne terminaison est 느라고, fixée directement au radical.",
+   "만들느라": "만들느라 garde le ㄹ de 만들다, mais un radical en ㄹ le perd devant 느라, d'où 만드느라.",
+   "만들었느라": "만들었느라 place un passé à l'intérieur de la terminaison, ce qui est interdit ; la forme est 만드느라.",
+   "만드느라서": "만드느라서 ajoute une terminaison superflue et fautive ; la bonne forme est 만드느라 ou 만드느라고.",
+   "놀느라": "놀느라 garde le ㄹ de 놀다, mais un radical en ㄹ le perd devant 느라, d'où 노느라.",
+   "놀았느라": "놀았느라 place un passé à l'intérieur de la terminaison, ce qui est interdit ; la forme est 노느라.",
+   "노느라서": "노느라서 ajoute une terminaison superflue et fautive ; la bonne forme est 노느라 ou 노느라고.",
+   "오느라고": "오느라고 exige le même sujet dans les deux propositions, mais la pluie et les routes diffèrent ; 와서 convient ici.",
+   "왔느라고": "왔느라고 place un passé à l'intérieur et les sujets diffèrent aussi ; 와서 est la bonne marque de cause.",
+   "오느라서": "오느라서 n'est pas une vraie terminaison, et la pluie et les routes sont des sujets différents ; 와서 est correct."
+  }
+ },
+ "end-up-go-malda": {
+  "t": "-고 말다 – finir par faire / faire enfin",
+  "x": "Ajoutez 고 말다 à un radical verbal, sans changement selon la consonne finale. Au passé, 고 말았다 dit que quelque chose a fini par arriver, souvent contre son gré ou après une lutte : \"참으려고 했지만 결국 울고 말았어요.\" (J'ai essayé de me retenir, mais j'ai fini par pleurer.) Avec 고 말겠다 ou 고 말 거예요, le locuteur exprime une ferme résolution : \"이번에는 꼭 합격하고 말겠습니다.\" (Cette fois, je réussirai coûte que coûte.) C'est plus fort et plus définitif que 아/어 버리다, qui souligne le soulagement ou le regret d'un acte accompli, et différent de 게 되다, qui indique seulement que les choses se sont passées ainsi.",
+  "mw": [
+   "말다 se joint au radical avec 고, pas 아/어 ; écrivez 자고 말았어요 pour un résultat qui a fini par arriver.",
+   "La forme accomplie 고 말았어요 ne peut pas exprimer un projet de demain ; une résolution demande 고 말겠어요 ou 고 말 거예요.",
+   "게 되다 et 고 말다 sont deux schémas distincts ; 게 말다 n'existe pas, donc rater l'examen se dit 떨어지고 말았어요."
+  ],
+  "ow": {
+   "고 말겠어요": "고 말겠어요 énonce une résolution tournée vers l'avenir, donc il ne peut pas décrire un fait déjà arrivé ; utilisez 고 말았어요.",
+   "어 말았어요": "말다 se fixe au radical avec 고, jamais 어/아 ; 어 말았어요 n'est pas un vrai schéma (comparez 어 버리다).",
+   "고 있어요": "고 있어요 est le progressif (est en train de), donc il perd le sens d'un résultat final non voulu ou déterminé.",
+   "고 말았습니다": "고 말았습니다 est au passé, mais cette phrase regarde vers l'avenir et énonce une résolution ; il faut 고 말겠습니다.",
+   "어 말겠습니다": "말다 se fixe au radical avec 고, jamais 어/아 ; 어 말겠습니다 n'est pas un vrai schéma.",
+   "고 있습니다": "고 있습니다 est le progressif et ne peut pas exprimer une ferme résolution d'atteindre un but ; utilisez 고 말겠습니다.",
+   "게 말았어요": "게 말았어요 confond 게 되다 (il en est venu à) avec 고 말다 ; 말다 suit 고, pas 게.",
+   "고 말았어요": "고 말았어요 est au passé, mais cette phrase regarde vers l'avenir et énonce une résolution ; il faut 고 말겠어요 ou 고 말 거예요.",
+   "게 말겠어요": "게 말겠어요 confond 게 되다 avec 고 말다 ; une résolution se forme avec 고 말겠어요.",
+   "어 말 거예요": "말다 se fixe au radical avec 고, jamais 어/아 ; 어 말 거예요 n'est pas un vrai schéma.",
+   "게 말 거예요": "게 말 거예요 confond 게 되다 avec 고 말다 ; une ferme résolution s'exprime avec 고 말 거예요.",
+   "지 말 거예요": "지 말 거예요 met le verbe à la forme négative ('ne … pas'), il ne peut donc pas exprimer un 'j'irai jusqu'au bout' résolu."
+  }
+ },
+ "futile-a-bwatja": {
+  "t": "-아/어 봤자 – même en essayant, c'est inutile",
+  "x": "Ajoutez 아/어 봤자 à un radical verbal pour dire que même si on fait quelque chose, le résultat est inutile ou minime. Employez 아 après ㅏ ou ㅗ et 어 ailleurs ; 하다 devient 해 봤자. La proposition suivante est toujours négative ou pessimiste : \"지금 가 봤자 가게는 이미 닫았을 거예요.\" (Même en y allant maintenant, le magasin sera déjà fermé.) \"화를 내 봤자 달라지는 건 없어요.\" (Se fâcher ne changera rien.) C'est oral et un peu désabusé ; 봤자 reste invariable, donc pas de temps dessus. 아도/어도 est neutre et admet un résultat positif.",
+  "mw": [
+   "봤자 doit être suivi d'un résultat négatif ; un résultat optimiste, comme pouvoir acheter des choses, ne convient pas.",
+   "봤자 est déjà une forme figée, donc le passé 했자 est faux ; le radical prend 아/어 puis 봤자.",
+   "는데도 énonce un fait réel et ne peut pas se fixer à 봐 ici ; l'inutilité hypothétique demande 아/어 봤자."
+  ],
+  "ow": {
+   "보려고": "보려고 signifie afin d'essayer, un but, et ne peut pas exprimer que l'effort est vain.",
+   "보자마자": "보자마자 signifie dès qu'on le fait, donc il ne peut pas exprimer une tentative vaine.",
+   "설명하": "설명하 est un radical incomplet ; devant 봤자, le verbe en 하다 demande la forme 해, donc 설명해 est requis.",
+   "설명한": "설명한 est un modificateur du passé et ne peut pas précéder 봤자 ; la forme de liaison 설명해 est nécessaire.",
+   "설명하면": "설명하면 signifie si vous expliquez, et ne peut pas être suivi de 봤자 ; utilisez 설명해 봤자.",
+   "듣어": "듣어 ignore l'irrégularité en ㄷ, car ㄷ devient ㄹ devant une voyelle ; la forme correcte est 들어.",
+   "들": "들 est un radical nu et ne peut pas être suivi de 봤자 ; la forme de liaison 들어 est nécessaire.",
+   "들은": "들은 est un modificateur du passé et ne peut pas précéder 봤자 ; la forme de liaison 들어 est nécessaire.",
+   "돕어": "돕어 ignore l'irrégularité en ㅂ ; le radical 돕 devient 도와 devant 봤자.",
+   "도우어": "도우어 n'est pas une forme correcte de 돕다 ; 돕다, irrégulier en ㅂ, devient 도와 ici.",
+   "돕아": "돕아 ignore l'irrégularité en ㅂ, car 돕다 devient 도와 devant 아/어."
+  }
+ },
+ "instead-eun-daesine": {
+  "t": "-(으)ㄴ/는 대신(에) – à la place de / en échange",
+  "x": "Trois emplois. Après un nom, 대신(에) signifie « à la place de » : \"커피 대신 녹차를 주세요.\" (Du thé vert plutôt que du café, s'il vous plaît.) Après un verbe, 는 대신(에) signifie « au lieu de faire » ou « en échange de » : \"제가 도와주는 대신 점심을 사 주세요.\" (Je vous aide, offrez-moi le déjeuner.) Après un adjectif, 은/ㄴ 대신(에) marque une contrepartie : \"방이 작은 대신 월세가 싸요.\" (La chambre est petite, mais le loyer est bas.) Adjectifs : 은 après consonne, ㄴ après voyelle, et 운 pour les irréguliers en ㅂ (무거운 대신). Contrairement à 반면에, simple contraste, 대신 implique un échange.",
+  "mw": [
+   "Ne mettez pas 를 avant 대신 ; le nom est suivi directement de 대신, comme dans 커피 대신.",
+   "작다 est un adjectif, donc il prend 은 대신, pas 는 대신 ; 는 est réservé aux verbes.",
+   "Un radical verbal comme 일하다 prend 는 대신, pas 은 대신 ; 은 appartient aux adjectifs."
+  ],
+  "ow": {
+   "반면에": "반면에 ne fait qu'opposer deux faits et ne peut pas remplacer un nom, donc 대신 est nécessaire ici.",
+   "에 대해서": "에 대해서 signifie à propos de ou concernant un sujet, et non à la place de ou en échange.",
+   "는 대신": "는 대신 est la forme verbale ; ce mot demande la forme correspondant à son type de nom ou d'adjectif.",
+   "는 반면에": "는 반면에 exprime un simple contraste, alors qu'ici une chose est donnée en contrepartie ou à la place d'une autre.",
+   "은 대신": "은 대신 est la forme adjectivale après une consonne ; ce radical est un verbe ou une forme irrégulière.",
+   "ㄴ 대신": "ㄴ 대신 ne se fixe qu'aux radicaux d'adjectifs terminés par une voyelle, donc il ne convient pas à ce radical.",
+   "때문에": "때문에 signifie 'à cause de' et donne une cause après un nom ; il ne peut pas dire 'à la place de ce nom'.",
+   "처럼": "처럼 signifie 'comme' et sert à comparer ; il n'exprime pas qu'une chose en remplace une autre."
+  }
+ },
+ "since-eun-ji": {
+  "t": "-(으)ㄴ 지 … 되다 – cela fait… depuis que",
+  "x": "Ajoutez ㄴ 지 à un radical verbal terminé par une voyelle et 은 지 après une consonne ; les radicaux en ㄹ perdent ㄹ (만들다 → 만든 지) et les verbes irréguliers en ㅂ/ㄷ changent comme d'habitude (굽다 → 구운 지, 듣다 → 들은 지). Ajoutez une durée et terminez par 되다, 지나다 ou 넘다. \"한국어를 배운 지 일 년이 됐어요.\" (Cela fait un an que j'apprends le coréen.) \"이사한 지 한 달이 지났어요.\" (Un mois a passé depuis mon déménagement.) Pour une action non faite, utilisez 안 ou 못 : \"안 만난 지 오래됐어요.\" (Cela fait longtemps qu'on ne s'est pas vus.)",
+  "mw": [
+   "-(으)ㄴ 적 signifie 'avoir l'expérience de' ; pour compter le temps écoulé depuis l'action, il faut -(으)ㄴ 지.",
+   "만들다 est un radical en ㄹ, donc le ㄹ tombe devant ㄴ ; 만들은 n'est pas valide, dites 만든 지.",
+   "-(으)ㄴ 후에 signifie 'après avoir fait' et relie deux événements ; le temps écoulé avec 되다 demande -(으)ㄴ 지."
+  ],
+  "ow": {
+   "은 적": "은 적 signifie 'l'avoir déjà fait' ; il ne peut pas compter le temps écoulé, qui demande 은 지.",
+   "은 후에": "은 후에 signifie 'après avoir fait' et relie des événements ; il ne se combine pas avec 되다 pour le temps écoulé.",
+   "는 지": "는 지 est une proposition subordonnée de 'si/que' au présent ; le temps écoulé demande 은 지.",
+   "살은 지": "살은 지 garde le ㄹ de 살다 ; les radicaux en ㄹ le perdent devant ㄴ, donc la forme est 산 지.",
+   "산 적": "산 적 signifie 'avoir vécu à un moment donné' ; compter les années depuis le déménagement demande 산 지.",
+   "사는 지": "사는 지 signifie 'si (quelqu'un) habite' ; le temps écoulé demande la forme passée 산 지.",
+   "만들은 지": "만들은 지 garde le ㄹ de 만들다 ; les radicaux en ㄹ le perdent devant ㄴ, donc la forme est 만든 지.",
+   "만든 적": "만든 적 signifie 'l'avoir déjà fait' ; compter le temps depuis la cuisson demande 만든 지.",
+   "만든 후에": "만든 후에 signifie 'après avoir fait' ; il ne se combine pas avec 되다 pour compter le temps écoulé.",
+   "굽은 지": "굽은 est la forme de 굽다 au sens de 'courbé' ; 굽다 'griller' est irrégulier en ㅂ et donne 구운 지.",
+   "구운 적": "구운 적 signifie 'avoir déjà grillé' ; compter les minutes depuis la cuisson demande 구운 지.",
+   "구운 후에": "구운 후에 signifie 'après avoir grillé' ; il ne se combine pas avec 되다 pour compter le temps écoulé."
+  }
+ },
+ "upon-doing-da-boni": {
+  "t": "-다 보니(까) – à force de faire…",
+  "x": "Ajoutez 다 보니 (ou 다 보니까) directement au radical verbal, sans marque de temps avant. La première proposition est une action répétée ou prolongée, et la seconde énonce un résultat ou une découverte qui en découle, le plus souvent au passé : \"매일 한국 드라마를 보다 보니 한국어가 늘었어요.\" (À force de regarder des dramas, mon coréen a progressé.) \"이야기하다 보니 열두 시가 됐어요.\" (En bavardant, j'ai vu qu'il était minuit.) La seconde proposition est un constat, pas un ordre ni une suggestion. Pour un résultat futur ou général, utilisez 다 보면 (si on continue à faire).",
+  "mw": [
+   "다 보니 se fixe au radical nu ; ajouter le passé 았 avant 다 est faux, donc utilisez 보다 보니.",
+   "다 보면 signifie 'si on continue à faire' et renvoie à l'avenir ; un résultat déjà atteint demande 다 보니.",
+   "La seconde proposition doit énoncer un résultat comme un fait ; l'honorifique poli 세요 est faux, donc utilisez 갔어요."
+  ],
+  "ow": {
+   "다 보면": "다 보면 signifie 'si on continue à faire' et regarde vers l'avenir ; un résultat déjà atteint demande 다 보니.",
+   "았다 보니": "다 보니 ne prend jamais de 았 du passé à l'intérieur ; le radical se fixe directement, comme dans 보다 보니.",
+   "다 봐서": "다 봐서 n'est pas la structure pour 'en continuant à faire, j'ai découvert'; la découverte demande 다 보니(까) avec 보니."
+  }
+ },
+ "will-so-eul-teni-kka": {
+  "t": "-(으)ㄹ 테니까 – je vais… donc / puisque sans doute",
+  "x": "Ajoutez 을 테니까 à un radical à consonne finale et ㄹ 테니까 à un radical en voyelle ; un radical en ㄹ prend simplement 테니까, et les irréguliers en ㅂ/ㄷ changent d'abord (추울, 들을). Cela donne une raison tournée vers l'avenir. Avec 'je' pour sujet, c'est votre intention : \"제가 짐을 가져갈 테니까 먼저 가세요.\" (Je porte les bagages, alors partez devant.) Avec un autre sujet, c'est une supposition ferme : \"내일은 비가 올 테니까 우산을 가져가세요.\" (Il pleuvra sans doute demain, prenez un parapluie.) La suite est souvent un ordre, une suggestion ou une promesse. -(으)니까 simple énonce un fait, et -(으)ㄹ 텐데 laisse la phrase ouverte.",
+  "mw": [
+   "서 ne peut pas être suivi d'un ordre ; pour donner votre intention comme raison avant 가세요, il faut 가져갈 테니까.",
+   "춥다 est irrégulier en ㅂ, donc devant 을 le radical devient 추우 et la forme est 추울 테니까, pas 춥을 테니까.",
+   "Le présent 는 ne peut pas précéder 테니까 ; la supposition sur demain demande la forme future 올 테니까."
+  ],
+  "ow": {
+   "수": "수 apparaît dans -(으)ㄹ 수 있다 (pouvoir) ; il ne peut pas donner une raison avant un ordre, ce qui demande 테니까.",
+   "뿐": "뿐 signifie 'seulement' après -(으)ㄹ ; il ne peut pas donner une raison avant un ordre, ce qui demande 테니까.",
+   "줄": "줄 apparaît dans -(으)ㄹ 줄 알다 (savoir faire) ; il ne peut pas donner une raison, ce qui demande 테니까.",
+   "춥을 테니까": "춥을 테니까 ignore l'irrégularité en ㅂ ; la forme correcte est 추울 테니까.",
+   "추울 뿐": "추울 뿐 signifie 'seulement froid' et ne donne aucune raison ; une raison avant un ordre demande 추울 테니까.",
+   "듣을 테니까": "듣을 테니까 ignore l'irrégularité en ㄷ ; la forme correcte est 들을 테니까.",
+   "들을 뿐": "들을 뿐 signifie 'seulement écouter' et ne donne aucune raison ; énoncer mon intention demande 들을 테니까."
+  }
  }
 }

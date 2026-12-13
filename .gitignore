@@ -104,3 +104,6 @@ brand/stitch/v2q/**/*.png
 
 # bản sinh add-on (build-extension.sh): KHÔNG commit – CI/phát hành dựng lại (docs/STORAGE.md §2c1)
 /extension/app/
+
+/brand/stitch/v2/**/*.png
+/brand/stitch/v2/*.png
