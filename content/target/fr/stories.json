@@ -6903,7 +6903,7 @@
     },
     {
      "who": "ama",
-     "fr": "Quand j'étais petite, je rêvais d'être pilote.",
+     "fr": "Quand j'étais petite, je voulais devenir pilote.",
      "tr": {
       "en": "When I was little, I dreamed of being a pilot.",
       "vi": "Hồi nhỏ, mình mơ ước làm phi công.",
@@ -7023,14 +7023,14 @@
     {
      "at": 8,
      "type": "q",
-     "q": "Que rêvait d'être Ama quand elle était petite ?",
+     "q": "Que voulait devenir Ama quand elle était petite ?",
      "options": [
       "Cuisinière",
       "Nageuse",
       "Pilote"
      ],
      "answer": 2,
-     "why": "Ama : « Quand j'étais petite, je rêvais d'être pilote. » → Pilote",
+     "why": "Ama : « Quand j'étais petite, je voulais devenir pilote. » → Pilote",
      "qTr": {
       "en": "What did Ama dream of being when she was little?",
       "vi": "Hồi nhỏ, Ama mơ ước làm gì?",
@@ -8643,7 +8643,7 @@
     },
     {
      "who": "ama",
-     "fr": "C'est vrai. Je le recommanderais à ma sœur.",
+     "fr": "C'est vrai. Je le conseillerais à ma sœur.",
      "tr": {
       "en": "That's true. I would recommend it to my sister.",
       "vi": "Đúng vậy. Mình sẽ giới thiệu nó cho chị gái mình.",
@@ -8793,12 +8793,12 @@
      "type": "q",
      "q": "Que pense Carlos de l'histoire ?",
      "options": [
-      "Elle était ennuyeuse",
-      "Elle était originale",
-      "Elle était trop longue"
+      "Ennuyeuse",
+      "Originale",
+      "Trop longue"
      ],
      "answer": 1,
-     "why": "Carlos : « Tu as raison, mais l'histoire était originale. » → Elle était originale",
+     "why": "Carlos : « Tu as raison, mais l'histoire était originale. » → Originale",
      "qTr": {
       "en": "What does Carlos think of the story?",
       "vi": "Carlos nghĩ gì về câu chuyện?",
@@ -8878,7 +8878,7 @@
        }
       },
       {
-       "fr": "Je le recommanderais",
+       "fr": "Je le conseillerais",
        "m": {
         "en": "I would recommend it",
         "vi": "Mình sẽ giới thiệu nó",
