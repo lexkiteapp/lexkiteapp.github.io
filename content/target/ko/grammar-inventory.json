@@ -4621,7 +4621,28 @@
    "example": "일찍 올 걸 그랬어요.",
    "example_en": "I should have come early.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V 어간(받침×) + ㄹ 걸 그랬어요 · 어간(받침○) + 을 걸 그랬어요 · V + 지 말 걸 그랬어요",
+   "mistakes": [
+    {
+     "wrong": "일찍 올 껄 그랬어요.",
+     "right": "일찍 올 걸 그랬어요."
+    },
+    {
+     "wrong": "그 말은 하지 않을 걸 그랬어요.",
+     "right": "그 말은 하지 말 걸 그랬어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "일찍 올 걸 그랬어요.",
+     "en": "I should have come early."
+    },
+    {
+     "s": "우산을 가져올 걸 그랬어요.",
+     "en": "I should have brought an umbrella."
+    }
+   ]
   },
   {
    "id": "if-had-eossdeollamyeon",
@@ -4632,7 +4653,28 @@
    "example": "일찍 갔더라면 만났을 거예요.",
    "example_en": "If I had gone early, I would have met him.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 았더라면 · 었더라면 · 했더라면 + (았을 / 었을 거예요 · 았을 / 었을 텐데)",
+   "mistakes": [
+    {
+     "wrong": "일찍 가는데 만났을 거예요.",
+     "right": "일찍 갔더라면 만났을 거예요."
+    },
+    {
+     "wrong": "조금만 더 공부할수록 합격했을 거예요.",
+     "right": "조금만 더 공부했더라면 합격했을 거예요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "일찍 갔더라면 만났을 거예요.",
+     "en": "If I had gone early, I would have met him."
+    },
+    {
+     "s": "조금만 더 공부했더라면 합격했을 텐데.",
+     "en": "Had I studied a bit more, I'd have passed."
+    }
+   ]
   },
   {
    "id": "supposing-neundamyeon",
@@ -4643,7 +4685,28 @@
    "example": "제가 부자라면 집을 살 거예요.",
    "example_en": "If I were rich, I would buy a house.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V + ㄴ다면 · 는다면 · A · 과거 + 다면 · N + (이)라면 · 만약 + ...다면",
+   "mistakes": [
+    {
+     "wrong": "만약 시간이 있다면서 같이 갈게요.",
+     "right": "만약 시간이 있다면 같이 갈게요."
+    },
+    {
+     "wrong": "제가 부자이면서 집을 살 거예요.",
+     "right": "제가 부자라면 집을 살 거예요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "제가 부자라면 집을 살 거예요.",
+     "en": "If I were rich, I would buy a house."
+    },
+    {
+     "s": "시간이 있다면 세계 여행을 하고 싶어요.",
+     "en": "If I had time, I'd want to travel the world."
+    }
+   ]
   },
   {
    "id": "might-eul-jido-moreuda",
@@ -4654,7 +4717,28 @@
    "example": "내일 비가 올지도 몰라요.",
    "example_en": "It might rain tomorrow.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ지도 몰라요 · 어간(받침○) + 을지도 몰라요 · 았을지도 / 었을지도 몰라요",
+   "mistakes": [
+    {
+     "wrong": "내일 비가 올 지도 몰라요.",
+     "right": "내일 비가 올지도 몰라요."
+    },
+    {
+     "wrong": "시험이 어려울지도 모라요.",
+     "right": "시험이 어려울지도 몰라요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "내일 비가 올지도 몰라요.",
+     "en": "It might rain tomorrow."
+    },
+    {
+     "s": "제가 틀렸을지도 몰라요.",
+     "en": "I could be wrong."
+    }
+   ]
   },
   {
    "id": "whether-eun-ji",
@@ -4665,7 +4749,28 @@
    "example": "어디에 가는지 몰라요.",
    "example_en": "I don't know where he is going.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·있다·없다 + 는지 · A + (으)ㄴ지 · N + (이)ㄴ지 · 과거 + 았는지 / 었는지 · 추측 + ㄹ지",
+   "mistakes": [
+    {
+     "wrong": "어디에 가는게 몰라요.",
+     "right": "어디에 가는지 몰라요."
+    },
+    {
+     "wrong": "시험이 얼마나 어렵는지 걱정이에요.",
+     "right": "시험이 얼마나 어려울지 걱정이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "어디에 가는지 몰라요.",
+     "en": "I don't know where they are going."
+    },
+    {
+     "s": "얼마나 비싼지 알아요?",
+     "en": "Do you know how expensive it is?"
+    }
+   ]
   },
   {
    "id": "concession-gineun-hajiman",
@@ -4676,7 +4781,28 @@
    "example": "맛있기는 하지만 비싸요.",
    "example_en": "It is delicious, but expensive.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + 기는 하지만 · 기는 했지만 · 긴 하지만 · 맛있기는 맛있지만",
+   "mistakes": [
+    {
+     "wrong": "맛있기는 하다 비싸요.",
+     "right": "맛있기는 하지만 비싸요."
+    },
+    {
+     "wrong": "어제 시험공부를 하기는 하지만 많이는 못 했어요.",
+     "right": "어제 시험공부를 하기는 했지만 많이는 못 했어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "맛있기는 하지만 비싸요.",
+     "en": "It is tasty, but it is expensive."
+    },
+    {
+     "s": "가고 싶기는 하지만 시간이 없어요.",
+     "en": "I do want to go, but I have no time."
+    }
+   ]
   },
   {
    "id": "whereas-eun-banmyeone",
@@ -4687,7 +4813,28 @@
    "example": "형은 조용한 반면에 동생은 활발해요.",
    "example_en": "My older brother is quiet, whereas my younger sibling is lively.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "A + (으)ㄴ 반면에 · V + 는 반면에 · N + 인 반면에 · 과거 + 은 / 었던 반면에",
+   "mistakes": [
+    {
+     "wrong": "형은 조용하면서 동생은 활발해요.",
+     "right": "형은 조용한 반면에 동생은 활발해요."
+    },
+    {
+     "wrong": "이 가게는 싼 바람에 맛이 없어요.",
+     "right": "이 가게는 싼 반면에 맛이 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "형은 조용한 반면에 동생은 활발해요.",
+     "en": "My older brother is quiet, whereas my younger sibling is lively."
+    },
+    {
+     "s": "월급은 많은 반면에 일이 힘들어요.",
+     "en": "The pay is good, but on the other hand the work is hard."
+    }
+   ]
   },
   {
    "id": "despite-eumedo-bulguhago",
@@ -4698,7 +4845,28 @@
    "example": "비가 많이 왔음에도 불구하고 사람들이 많이 왔어요.",
    "example_en": "Despite the rain, many people came.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A + (으)ㅁ에도 불구하고 · N + 에도 불구하고 · -는데도 불구하고",
+   "mistakes": [
+    {
+     "wrong": "비가 왔음에도 때문에 사람들이 많이 왔어요.",
+     "right": "비가 왔음에도 불구하고 사람들이 많이 왔어요."
+    },
+    {
+     "wrong": "실패했음으로 불구하고 포기하지 않았어요.",
+     "right": "실패했음에도 불구하고 포기하지 않았어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "비가 많이 왔음에도 불구하고 사람들이 많이 왔어요.",
+     "en": "Despite the rain, many people came."
+    },
+    {
+     "s": "바쁜 일정에도 불구하고 참석해 주셔서 감사합니다.",
+     "en": "Thank you for attending despite your busy schedule."
+    }
+   ]
   },
   {
    "id": "as-long-as-neun-han",
@@ -4709,7 +4877,28 @@
    "example": "제가 살아 있는 한 도와줄게요.",
    "example_en": "I will help you as long as I live.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·있다·없다 + 는 한 · A + (으)ㄴ 한 · 지 않는 한 (= unless)",
+   "mistakes": [
+    {
+     "wrong": "제가 살아 있는 때문 도와줄게요.",
+     "right": "제가 살아 있는 한 도와줄게요."
+    },
+    {
+     "wrong": "포기하지 않는 뿐 기회는 있어요.",
+     "right": "포기하지 않는 한 기회는 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "제가 살아 있는 한 도와줄게요.",
+     "en": "I will help you as long as I live."
+    },
+    {
+     "s": "포기하지 않는 한 기회는 있어요.",
+     "en": "As long as you don't give up, there is a chance."
+    }
+   ]
   },
   {
    "id": "in-case-eul-gyeongu",
@@ -4720,7 +4909,28 @@
    "example": "문제가 생길 경우에 연락하세요.",
    "example_en": "Please contact me in case a problem arises.",
    "tenses": [],
-   "lessons": []
+   "lessons": [],
+   "formula": "V·A 어간(받침×) + ㄹ 경우에 · 어간(받침○) + 을 경우에 · 은 경우 · N + 의 경우",
+   "mistakes": [
+    {
+     "wrong": "문제가 생길 때문에 연락하세요.",
+     "right": "문제가 생길 경우에 연락하세요."
+    },
+    {
+     "wrong": "비가 오는 경우에는 행사를 실내에서 해요.",
+     "right": "비가 올 경우에는 행사를 실내에서 해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "문제가 생길 경우에 연락하세요.",
+     "en": "Please contact me in case a problem arises."
+    },
+    {
+     "s": "비가 올 경우에는 행사를 실내에서 해요.",
+     "en": "If it rains, the event is held indoors."
+    }
+   ]
   },
   {
    "id": "need-eul-piryoga-itda",

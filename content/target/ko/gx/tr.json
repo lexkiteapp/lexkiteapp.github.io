@@ -2743,43 +2743,188 @@
  },
  "regret-eul-geol-geuraetda": {
   "t": "-(으)ㄹ 걸 그랬다 – keşke yapsaydım",
-  "x": "Ünlüden sonra ㄹ 걸 그랬어요, ünsüzden sonra 을 걸 그랬어요; ㄹ kökleri 걸. Konuşanın bir şeyi yapmadığına pişmanlığını anlatır: \"일찍 올 걸 그랬어요.\" (Keşke erken gelseydim.) \"우산을 가져올 걸 그랬어요.\" (Keşke şemsiye getirseydim.) Yaptığınıza pişmanlık için -지 말 걸 그랬어요: \"그 말은 하지 말 걸 그랬어요.\" (Keşke onu söylemeseydim.) Yalnız kendiniz içindir; başkasına -지 그랬어요 deyin."
+  "x": "Ünlüden sonra ㄹ 걸 그랬어요, ünsüzden sonra 을 걸 그랬어요 ekleyin; ㄹ ile biten gövdeler 걸 alır. Konuşanın bir şeyi yapmadığı için duyduğu pişmanlığı anlatır: \"일찍 올 걸 그랬어요.\" (Daha erken gelmeliydim.) \"우산을 가져올 걸 그랬어요.\" (Şemsiye getirmeliydim.) Bir şeyi yaptığına pişman olmak için -지 말 걸 그랬어요 denir: \"그 말은 하지 말 걸 그랬어요.\" (Bunu söylememeliydim.) Yalnızca kendiniz için kullanılır; başkalarına öneri vermek için -지 그랬어요 kullanın. İnsanlar gergin telaffuz etse de 껄 değil 걸 yazın.",
+  "mw": [
+   "Yazımı 껄 değil 걸'dir: 올 걸 그랬어요.",
+   "Olumsuz pişmanlık 지 않을 걸 değil 지 말 걸 그랬어요'dır: 하지 말 걸 그랬어요."
+  ],
+  "ow": {
+   "껄": "껄, konuşma dilindeki sesin sık yapılan bir yazım hatasıdır; yazılı biçim 걸'dir.",
+   "수": "수, -(으)ㄹ 수 있다 (-ebilmek) kalıbına aittir; pişmanlık kalıbı 걸 그랬어요 ister.",
+   "줄": "줄, -(으)ㄹ 줄 알다 (nasıl yapılacağını bilmek) kalıbına aittir; pişmanlık kalıbı 걸 그랬어요 ister."
+  }
  },
  "if-had-eossdeollamyeon": {
   "t": "-았/었더라면 – -seydi",
-  "x": "았더라면 veya 었더라면 ekleyin (했더라면). Olandan farklı bir geçmişi hayal eder; ikinci cümlede genellikle -았을 / -었을 거예요 veya -았을 텐데 olur: \"일찍 갔더라면 만났을 거예요.\" (Erken gitseydim karşılaşırdık.) \"조금만 더 공부했더라면 합격했을 텐데.\" (Biraz daha çalışsaydım geçerdim.) -았으면 benzer anlam verir ama 더라면 'olmadı' bilgisini açıkça taşır. Gerçek gelecek koşulları için kullanılmaz."
+  "x": "았더라면 veya 었더라면 (했더라면) ekleyin. Gerçekte olandan farklı bir geçmişi hayal eder; ikinci yan cümlede genellikle -았을 / -었을 거예요 ya da -았을 텐데 bulunur: \"일찍 갔더라면 만났을 거예요.\" (Erken gitseydim onlarla karşılaşırdım.) \"조금만 더 공부했더라면 합격했을 텐데.\" (Biraz daha çalışsaydım geçerdim.) -았으면 benzer şeyler söyleyebilir, ama 더라면 'olmadı' anlamını açıkça belirtir. Gerçek gelecek koşulları için kullanılmaz. 더라면'dan önce geçmiş zaman eki her zaman gereklidir.",
+  "mw": [
+   "Geçmiş koşul şimdiki 는데 değil, 았더라면 / 었더라면 ister: 갔더라면.",
+   "수록 'ne kadar ... o kadar' demektir; gerçeğe aykırı geçmiş koşul 했더라면 ister."
+  ],
+  "ow": {
+   "가는데": "가는데, geçmişte gerçekleşmemiş bir koşulu belirtmez; kalıp 갔더라면 ister.",
+   "가고도": "가고도, geçmişte gerçekleşmemiş bir koşulu belirtmez; kalıp 갔더라면 ister.",
+   "갈수록": "갈수록, geçmişte gerçekleşmemiş bir koşulu belirtmez; kalıp 갔더라면 ister.",
+   "있는데": "있는데, geçmişte gerçekleşmemiş bir koşulu belirtmez; kalıp 있었더라면 ister.",
+   "있고도": "있고도, geçmişte gerçekleşmemiş bir koşulu belirtmez; kalıp 있었더라면 ister.",
+   "있을수록": "있을수록, geçmişte gerçekleşmemiş bir koşulu belirtmez; kalıp 있었더라면 ister.",
+   "오는데": "오는데, geçmişte gerçekleşmemiş bir koşulu belirtmez; kalıp 왔더라면 ister.",
+   "오고도": "오고도, geçmişte gerçekleşmemiş bir koşulu belirtmez; kalıp 왔더라면 ister.",
+   "올수록": "올수록, geçmişte gerçekleşmemiş bir koşulu belirtmez; kalıp 왔더라면 ister.",
+   "공부할수록": "공부할수록, geçmişte gerçekleşmemiş bir koşulu belirtmez; kalıp 공부했더라면 ister.",
+   "공부하는데": "공부하는데, geçmişte gerçekleşmemiş bir koşulu belirtmez; kalıp 공부했더라면 ister.",
+   "공부하고도": "공부하고도, geçmişte gerçekleşmemiş bir koşulu belirtmez; kalıp 공부했더라면 ister.",
+   "챙기는데": "챙기는데, geçmişte gerçekleşmemiş bir koşulu belirtmez; kalıp 챙겼더라면 ister.",
+   "챙기고도": "챙기고도, geçmişte gerçekleşmemiş bir koşulu belirtmez; kalıp 챙겼더라면 ister.",
+   "챙길수록": "챙길수록, geçmişte gerçekleşmemiş bir koşulu belirtmez; kalıp 챙겼더라면 ister."
+  }
  },
  "supposing-neundamyeon": {
   "t": "-(ㄴ/는)다면 – diyelim ki",
-  "x": "Fiillerde ünlüden sonra ㄴ다면 (간다면), ünsüzden sonra 는다면 (먹는다면). Sıfatlar ve geçmiş 다면; isimler (이)라면 alır. Çoğu zaman olasılık dışı veya hayalî bir varsayım kurar: \"제가 부자라면 집을 살 거예요.\" (Zengin olsam ev alırdım.) \"시간이 있다면 세계 여행을 하고 싶어요.\" (Vaktim olsa dünyayı gezmek isterdim.) \"내일 지구가 멈춘다면 뭐 할래요?\" (Yarın dünya dursa ne yapardın?) -(으)면 daha sıradan ve olası gelir."
+  "x": "Fiillerde ünlüden sonra ㄴ다면 (간다면), ünsüzden sonra 는다면 (먹는다면). Sıfatlar ve geçmiş biçimler 다면, isimler (이)라면 alır. Çoğu zaman olası olmayan ya da hayali bir varsayım kurar: \"제가 부자라면 집을 살 거예요.\" (Zengin olsaydım ev alırdım.) \"시간이 있다면 세계 여행을 하고 싶어요.\" (Zamanım olsaydı dünyayı gezmek isterdim.) \"내일 지구가 멈춘다면 뭐 할래요?\" (Yarın dünya dursaydı ne yapardınız?) -(으)면 daha sıradan ve daha olası durumlar için duyulur. Cümleyi çoğunlukla 만약 'diyelim ki' açar.",
+  "mw": [
+   "'Eğer' için 다면 kullanın, 다면서 ('diyorlar ki' ya da 'iken') değil: 있다면 같이 갈게요.",
+   "İsim (이)라면 alır, 이면서 değil: 부자라면."
+  ],
+  "ow": {
+   "부자인데": "부자인데 bir varsayım kurmaz ('olsaydım' gibi); isim (이)라면 alır: 부자라면.",
+   "부자이면서": "부자이면서 bir varsayım kurmaz ('olsaydım' gibi); isim (이)라면 alır: 부자라면.",
+   "부자고": "부자고 bir varsayım kurmaz ('olsaydım' gibi); isim (이)라면 alır: 부자라면.",
+   "있으니까": "있으니까 bir neden ya da arka plan bildirir, varsayım değil; 'varsayalım ki' kalıbı 있다면 ister.",
+   "있고": "있고 bir neden ya da arka plan bildirir, varsayım değil; 'varsayalım ki' kalıbı 있다면 ister.",
+   "있는데": "있는데 bir neden ya da arka plan bildirir, varsayım değil; 'varsayalım ki' kalıbı 있다면 ister.",
+   "오고": "오고 bir neden ya da arka plan bildirir, varsayım değil; 'varsayalım ki' kalıbı 온다면 ister.",
+   "오는데": "오는데 bir neden ya da arka plan bildirir, varsayım değil; 'varsayalım ki' kalıbı 온다면 ister.",
+   "오니까": "오니까 bir neden ya da arka plan bildirir, varsayım değil; 'varsayalım ki' kalıbı 온다면 ister.",
+   "당첨되는데": "당첨되는데 bir neden ya da arka plan bildirir, varsayım değil; 'varsayalım ki' kalıbı 당첨된다면 ister.",
+   "당첨되고": "당첨되고 bir neden ya da arka plan bildirir, varsayım değil; 'varsayalım ki' kalıbı 당첨된다면 ister.",
+   "당첨되니까": "당첨되니까 bir neden ya da arka plan bildirir, varsayım değil; 'varsayalım ki' kalıbı 당첨된다면 ister.",
+   "되는데": "되는데 bir neden ya da arka plan bildirir, varsayım değil; 'varsayalım ki' kalıbı 된다면 ister.",
+   "되니까": "되니까 bir neden ya da arka plan bildirir, varsayım değil; 'varsayalım ki' kalıbı 된다면 ister.",
+   "되고": "되고 bir neden ya da arka plan bildirir, varsayım değil; 'varsayalım ki' kalıbı 된다면 ister.",
+   "나이면서": "나이면서 bir varsayım kurmaz ('ben olsaydım' gibi); isim (이)라면 alır: 나라면.",
+   "나인데": "나인데 bir varsayım kurmaz ('ben olsaydım' gibi); isim (이)라면 alır: 나라면.",
+   "나고": "나고 bir varsayım kurmaz ('ben olsaydım' gibi); isim (이)라면 alır: 나라면."
+  }
  },
  "might-eul-jido-moreuda": {
   "t": "-(으)ㄹ지도 모르다 – olabilir",
-  "x": "Ünlüden sonra ㄹ지도 몰라요, ünsüzden sonra 을지도 몰라요; ㄹ kökleri 지도 (살지도); geçmiş -았을지도 / -었을지도. Belirsiz bir olasılık gösterir: \"내일 비가 올지도 몰라요.\" (Yarın yağmur yağabilir.) \"벌써 도착했을지도 몰라요.\" (Belki çoktan varmışlardır.) \"제가 틀렸을지도 몰라요.\" (Yanılıyor olabilirim.) -(으)ㄹ 것 같아요'dan zayıftır. 모르다 'bilmemek' olsa da konuşanın konudan habersiz olduğunu göstermez."
+  "x": "Ünlüden sonra ㄹ지도 몰라요, ünsüzden sonra 을지도 몰라요 ekleyin; ㄹ ile biten gövdeler 지도 alır (살지도); geçmiş -았을지도 / -었을지도 olur. Belirsiz bir olasılığı gösterir: \"내일 비가 올지도 몰라요.\" (Yarın yağmur yağabilir.) \"벌써 도착했을지도 몰라요.\" (Şimdiye varmış olabilirler.) \"제가 틀렸을지도 몰라요.\" (Yanılıyor olabilirim.) -(으)ㄹ 것 같아요'dan daha zayıftır. 모르다 sözlük anlamıyla 'bilmemek' olsa da konuşanın konudan habersiz olduğunu göstermez. 지도'yu boşluksuz yazın; 몰라요 르 düzensizliğine uyar.",
+  "mw": [
+   "지도 fiil ekine boşluksuz eklenir: 올지도 몰라요.",
+   "모르다 bir 르 düzensiz fiilidir, bu yüzden biçimi 몰라요'dır, 모라요 değil."
+  ],
+  "ow": {
+   "까도": "까도 farklı bir kalıpta '-sam bile ...' anlamına gelir; olasılık kalıbı ㄹ / 을'dan sonra 지도 ister.",
+   "는도": "는도 gerçek bir ek değildir; olasılık kalıbı ㄹ지도 ister.",
+   "을도": "을도 gerçek bir ek değildir; olasılık kalıbı ㄹ지도 ister.",
+   "로": "로 yön ya da araç bildirir; olasılık anlatmaz, olasılık 지도 몰라요 ister.",
+   "와": "와 'ile, ve' anlamına gelir; olasılık anlatmaz, olasılık 지도 몰라요 ister.",
+   "에": "에 zaman ya da yer bildirir; olasılık anlatmaz, olasılık 지도 몰라요 ister.",
+   "니까": "니까 neden bildirir; olasılık anlatmaz, olasılık 지도 몰라요 ister.",
+   "지만": "지만 'ama' demektir; olasılık anlatmaz, olasılık 지도 몰라요 ister.",
+   "모라요": "모라요 gerçek bir biçim değildir; 모르다 bir 르 düzensiz fiilidir ve 몰라요 olur.",
+   "몰아요": "몰아요 gerçek bir biçim değildir; 모르다 bir 르 düzensiz fiilidir ve 몰라요 olur.",
+   "모르어요": "모르어요 르 düzensizliğini yok sayar; 모르다 몰라요 olur."
+  }
  },
  "whether-eun-ji": {
   "t": "-(으)ㄴ / 는지 – -ip -mediğini",
-  "x": "Soruyu 알다, 모르다, 궁금하다 veya 물어보다'dan önce cümle parçasına çevirir. Fiiller ve 있다 / 없다 는지, sıfatlar (으)ㄴ지, isimler 인지, geçmiş -았는지 / -었는지, tahmin -(으)ㄹ지 alır. \"어디에 가는지 몰라요.\" (Nereye gittiklerini bilmiyorum.) \"얼마나 비싼지 알아요?\" (Ne kadar pahalı biliyor musun?) \"밥을 먹었는지 물어보세요.\" (Yemek yiyip yemediklerini sorun.) '-den beri' anlamındaki 지 ile aynı değildir: 온 지 ayrı yazılır."
+  "x": "Bir soruyu 알다, 모르다, 궁금하다 veya 물어보다'dan önce cümlenin parçası yapar. Fiiller ve 있다 / 없다 는지, sıfatlar (으)ㄴ지, isimler 인지, geçmiş -았는지 / -었는지, tahminler -(으)ㄹ지 alır. \"어디에 가는지 몰라요.\" (Nereye gittiklerini bilmiyorum.) \"얼마나 비싼지 알아요?\" (Ne kadar pahalı olduğunu biliyor musunuz?) \"밥을 먹었는지 물어보세요.\" (Yemek yiyip yemediklerini sorun.) '-eli' anlamındaki 지 ile aynı değildir: 온 지 boşluklu yazılır. İsim 인지 alır: 누구인지 알아요? 지'den önceki yan cümle kendi zamanını korur; ana fiil genellikle 알다, 모르다, 궁금하다 veya 물어보다'dır.",
+  "mw": [
+   "Dolaylı soru eki 지'dir, 게 değil: 가는지 몰라요.",
+   "Gelecekle ilgili bir tahmin 는지 değil ㄹ지 alır: 어려울지 걱정이에요."
+  ],
+  "ow": {
+   "게": "게 sıfatı zarfa çevirir; dolaylı soru 지 ister.",
+   "고": "고 'ile, ve' demektir ve yan cümleleri bağlar; dolaylı soru 지 ister.",
+   "서": "서 neden bildirir (-아서); dolaylı soru 지 ister.",
+   "오은지": "오은지 ünlüyle biten gövdeye 은 ekler; fiil 는지 alır: 오는지.",
+   "오는게": "오는게 bir dolaylı soru eki değildir; 지 ister: 오는지.",
+   "오고지": "오고지 gerçek bir biçim değildir; dolaylı soru 오는지 ister.",
+   "어렵을지": "어렵을지 ㅂ düzensizliğini yok sayar; 어렵다 어려울지 olur.",
+   "어렵는지": "어렵는지 sıfata fiil gibi davranır ve ㅂ düzensizliğini yok sayar; tahmin biçimi 어려울지'dir.",
+   "어려워지": "어려워지 tamamlanmış bir biçim değildir; 걱정이에요'dan önce tahmin biçimi 어려울지'dir."
+  }
  },
  "concession-gineun-hajiman": {
   "t": "-기는 하지만 – gerçi, ama",
-  "x": "Köke 기는 하지만 ekleyin; 하다 yerine sözcük yinelenebilir (맛있기는 맛있지만). Bir noktayı kabul edip sınırlarsınız: \"맛있기는 하지만 비싸요.\" (Lezzetli olmasına lezzetli ama pahalı.) \"가고 싶기는 하지만 시간이 없어요.\" (Gitmek istiyorum gerçi ama vaktim yok.) Geçmiş 하다'ya gelir: 좋기는 했지만. Konuşmada -긴 하지만 olur. Yalın -지만 bu kabul tonu olmadan karşıtlık kurar."
+  "x": "Gövdeye 기는 하지만 ekleyin; 하다 yerine sözcük tekrarlanabilir (맛있기는 맛있지만). Bir noktayı kabul edip sonra sınırlarsınız: \"맛있기는 하지만 비싸요.\" (Lezzetli ama pahalı.) \"가고 싶기는 하지만 시간이 없어요.\" (Gitmek istiyorum ama vaktim yok.) Geçmiş zaman 하다'ya eklenir: 좋기는 했지만. Konuşmada -긴 하지만 olarak kısalır. Düz -지만 bu kabul tonu olmadan karşıtlık kurar. İkinci yan cümleye bağ 지만 ya da daha yumuşak 한데'dir; ilk yan cümle noktayı kabul ettiğinizi göstermek için 기는'yi korur.",
+  "mw": [
+   "Kabul eden yan cümle 하다 ile değil 하지만 ile bağlanır: 맛있기는 하지만 비싸요.",
+   "Olay geçmişteyse geçmiş zaman 하다'ya eklenir: 하지만 değil, 했지만."
+  ],
+  "ow": {
+   "하다": "하다 sözlük biçimidir ve iki yan cümleyi bağlayamaz; kalıp 하지만 ister.",
+   "하면": "하면 'eğer' demektir ve koşul bildirir; kabul kalıbı 하지만 ister.",
+   "하게": "하게 하다'yı zarfa çevirir; kabul kalıbı 하지만 ister.",
+   "하러": "하러 '-mek için' demektir; kabul kalıbı 하지만 ister.",
+   "했으면": "했으면 '-saydım' demektir ya da bir dilek bildirir; kabul kalıbı 했지만 veya 하지만 ister.",
+   "해서": "해서 neden bildirir ('bu yüzden'); kabul kalıbı 하지만 ister."
+  }
  },
  "whereas-eun-banmyeone": {
   "t": "-(으)ㄴ / 는 반면에 – buna karşılık",
-  "x": "Sıfatlar ve geçmiş fiiller (으)ㄴ 반면에, şimdiki fiiller 는 반면에, isimler 인 반면에 alır. İki karşıt yanı biraz resmi bir tonla yan yana koyar: \"형은 조용한 반면에 동생은 활발해요.\" (Ağabey sessizken kardeş hareketlidir.) \"월급은 많은 반면에 일이 힘들어요.\" (Maaş iyi, öte yandan iş ağır.) İki yan karşılaştırılabilir olmalı. Yalnızca beklenmedik sonuç için kullanılmaz; o zaman -는데도."
+  "x": "Sıfatlar ve geçmiş fiiller (으)ㄴ 반면에, şimdiki zaman fiilleri 는 반면에, isimler 인 반면에 alır. İki karşıt yanı yan yana koyar ve biraz resmî bir tonu vardır: \"형은 조용한 반면에 동생은 활발해요.\" (Ağabey sakin, buna karşılık kardeş capcanlı.) \"월급은 많은 반면에 일이 힘들어요.\" (Maaş iyi, ama öte yandan iş zor.) İki yan birbiriyle karşılaştırılabilir olmalıdır. Basit beklenmedik bir sonuç için kullanılmaz; o zaman -는데도 kullanın. 반면 bir isimdir, bu yüzden önündeki fiil ㄴ / 는 sıfat-fiil ekini alır.",
+  "mw": [
+   "면서 aynı anda olan iki eylemi anlatır, karşıtlık değil: 조용한 반면에.",
+   "바람에 kötü bir sonucun nedenini verir; karşıtlık 반면에 ister."
+  ],
+  "ow": {
+   "면서": "면서 '-erken' demektir ve eşzamanlı eylemleri bağlar; karşıtlık 반면에 ister.",
+   "동안에": "동안에 bir zaman aralığını belirtir; karşıtlık 반면에 ister.",
+   "바람에": "바람에 kötü bir sonucun beklenmedik nedenini verir; karşıtlık 반면에 ister.",
+   "김에": "김에 'madem ki, bu vesileyle' demektir; karşıtlık 반면에 ister."
+  }
  },
  "despite-eumedo-bulguhago": {
   "t": "-(으)ㅁ에도 / -는데도 불구하고 – rağmen",
-  "x": "Resmi bir '-e rağmen'. Köklerden sonra (으)ㅁ에도 불구하고 (감에도, 있음에도) veya aynı sıklıkta 는데도 / (으)ㄴ데도 불구하고; isimler 에도 불구하고 alır. \"비가 많이 왔음에도 불구하고 사람들이 많이 왔어요.\" (Çok yağmura rağmen pek çok kişi geldi.) \"바쁜 일정에도 불구하고 참석해 주셔서 감사합니다.\" (Yoğun programınıza rağmen katıldığınız için teşekkürler.) 불구하고 atılabilir. Sohbette kaskatı gelir; -는데도 kullanın."
+  "x": "Resmî bir '-e rağmen'. Gövdelerden sonra (으)ㅁ에도 불구하고 (감에도, 있음에도) ya da sık olarak 는데도 / (으)ㄴ데도 불구하고 kullanılır; isimler 에도 불구하고 alır. \"비가 많이 왔음에도 불구하고 사람들이 많이 왔어요.\" (Yağmura rağmen çok kişi geldi.) \"바쁜 일정에도 불구하고 참석해 주셔서 감사합니다.\" (Yoğun programınıza rağmen katıldığınız için teşekkür ederiz.) 불구하고 düşebilir. Gündelik sohbette ağır durur; orada -는데도 kullanın. 불구하고'dan önceki ek her zaman 에도'dur, asla 으로 ya da 에서 değil; konuşmada tüm öbek 에도'ya kısalabilir.",
+  "mw": [
+   "Kalıbı 때문에 değil 불구하고 tamamlar: 왔음에도 불구하고.",
+   "불구하고'dan önceki ek 에도'dur, 으로 değil: 실패했음에도 불구하고."
+  ],
+  "ow": {
+   "덕분에": "덕분에 '-sayesinde' demektir ve iyi bir sonucu över; '-e rağmen' 불구하고 ister.",
+   "때문에": "때문에 neden bildirir; '-e rağmen' 불구하고 ister.",
+   "바람에": "바람에 beklenmedik bir neden bildirir; '-e rağmen' 불구하고 ister.",
+   "에게": "에게 alan kişiyi belirtir; kalıp 불구하고'dan önce 에도 ister.",
+   "에서": "에서 eylemin yapıldığı yeri belirtir; kalıp 불구하고'dan önce 에도 ister.",
+   "으로": "으로 yön ya da araç bildirir; kalıp 불구하고'dan önce 에도 ister."
+  }
  },
  "as-long-as-neun-han": {
   "t": "-(으)ㄴ / 는 한 – -dığı sürece",
-  "x": "Fiiller ve 있다 / 없다 는 한, sıfatlar (으)ㄴ 한 alır. Sonucun geçerli olduğu koşulu bildirir: \"제가 살아 있는 한 도와줄게요.\" (Yaşadığım sürece yardım edeceğim.) \"포기하지 않는 한 기회는 있어요.\" (Vazgeçmediğin sürece şans var.) \"특별한 일이 없는 한 갈게요.\" (Özel bir şey çıkmadıkça geleceğim.) 않는 veya 없는 ile çoğu zaman '-medikçe' diye çevrilir. Buradaki 한'ın 'bir' sayısıyla ilgisi yoktur."
+  "x": "Fiiller ve 있다 / 없다 는 한, sıfatlar (으)ㄴ 한 alır. Sonucun geçerli olduğu koşulu belirtir: \"제가 살아 있는 한 도와줄게요.\" (Yaşadığım sürece size yardım edeceğim.) \"포기하지 않는 한 기회는 있어요.\" (Pes etmediğiniz sürece fırsat vardır.) \"특별한 일이 없는 한 갈게요.\" (Özel bir şey çıkmadıkça gideceğim.) 않는 veya 없는 ile çoğu zaman '-medikçe' diye çevrilir. Buradaki 한, 'bir' sayısıyla ilgisizdir. Kalıp yalnızca 는 sıfat-fiilinden sonra bağımlı isim olarak çalışır ve sonuç çoğunlukla bir söz verir.",
+  "mw": [
+   "Koşul sözcüğü 한'dır, 때문 ('çünkü') değil: 있는 한.",
+   "뿐 'yalnızca' demektir; 'olduğu sürece' kalıbı 한 ister: 않는 한."
+  ],
+  "ow": {
+   "때문": "때문 'çünkü' demektir; 'olduğu sürece' kalıbı 한 ister.",
+   "수밖에": "수밖에 -(으)ㄹ 수밖에 없다 (başka çare yok) kalıbında geçer; 'olduğu sürece' kalıbı 한 ister.",
+   "뿐": "뿐 'yalnızca' demektir; 'olduğu sürece' kalıbı 한 ister.",
+   "수": "수 -(으)ㄹ 수 있다 (-ebilmek) kalıbına aittir; 'olduğu sürece' kalıbı 한 ister.",
+   "채": "채 -(으)ㄴ 채 (o durumda iken) kalıbında kullanılır; 'olduğu sürece' kalıbı 한 ister.",
+   "법": "법 'yasa' ya da 'yol, usul' demektir; 'olduğu sürece' kalıbı 한 ister."
+  }
  },
  "in-case-eul-gyeongu": {
   "t": "-(으)ㄹ 경우에 – durumunda",
-  "x": "Ünlüden sonra ㄹ 경우에, ünsüzden sonra 을 경우에; ㄹ kökleri 경우에; isimler 의 경우 veya 경우. Duyuru, kural ve kılavuzlarda geçen resmi koşul yapısıdır: \"문제가 생길 경우에 연락하세요.\" (Sorun çıkması durumunda bize ulaşın.) \"비가 올 경우에는 행사를 실내에서 해요.\" (Yağmur yağarsa etkinlik içeride yapılır.) Olmuş bir şey için 은 경우 kullanılır. Günlük dilde -(으)면 daha doğaldır."
+  "x": "Ünlüden sonra ㄹ 경우에, ünsüzden sonra 을 경우에 ekleyin; ㄹ ile biten gövdeler 경우에 alır; isimlerde 의 경우 veya 경우 denir. Duyurularda, kurallarda ve kılavuzlarda görülen resmî bir koşul kalıbıdır: \"문제가 생길 경우에 연락하세요.\" (Bir sorun çıkarsa lütfen bizimle iletişime geçin.) \"비가 올 경우에는 행사를 실내에서 해요.\" (Yağmur yağarsa etkinlik içeride yapılır.) Olmuş bir şey için 은 경우 kullanılır. Günlük konuşmada -(으)면 daha doğal gelir. 경우 'durum' anlamlı bir isimdir; bu yüzden ㄹ / 을 sıfat-fiilini ve çoğunlukla 에 ya da 에는 ekini alır.",
+  "mw": [
+   "경우 ('durum') durumu adlandırır; 때문에 neden verir: 생길 경우에.",
+   "Olası bir durum şimdiki 는 değil ㄹ / 을 alır: 올 경우에."
+  ],
+  "ow": {
+   "동안": "동안 'süresince' demektir; 'olması durumunda' kalıbı 경우 ister.",
+   "때문": "때문 'çünkü' demektir; 'olması durumunda' kalıbı 경우 ister.",
+   "채로": "채로 'o durumda iken' demektir; 'olması durumunda' kalıbı 경우 ister.",
+   "때문에": "때문에 '-den dolayı' demektir; 'olması durumunda' kalıbı 경우 ister.",
+   "바람에": "바람에 beklenmedik bir neden bildirir; 'olması durumunda' kalıbı 경우 ister.",
+   "채": "채 -(으)ㄴ 채 (o durumda iken) kalıbında kullanılır; 'olması durumunda' kalıbı 경우 ister.",
+   "바람": "바람 'rüzgâr' ya da 'dilek' demektir; 'olması durumunda' kalıbı 경우 ister."
+  }
  },
  "need-eul-piryoga-itda": {
   "t": "-(으)ㄹ 필요가 있다 – gerek var",

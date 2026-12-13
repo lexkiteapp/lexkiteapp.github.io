@@ -2743,43 +2743,188 @@
  },
  "regret-eul-geol-geuraetda": {
   "t": "-(으)ㄹ 걸 그랬다 – debería haber",
-  "x": "Tras vocal añade ㄹ 걸 그랬어요 y tras consonante 을 걸 그랬어요; las raíces en ㄹ añaden 걸. Expresa el pesar del hablante por no haber hecho algo: \"일찍 올 걸 그랬어요.\" (Debí venir antes.) \"우산을 가져올 걸 그랬어요.\" (Debí traer paraguas.) Para lamentar haber hecho algo, di -지 말 걸 그랬어요: \"그 말은 하지 말 걸 그랬어요.\" (No debí decir eso.) Solo sobre uno mismo; para aconsejar a otros usa -지 그랬어요."
+  "x": "Tras vocal se añade ㄹ 걸 그랬어요; tras consonante, 을 걸 그랬어요; los verbos con base en ㄹ añaden 걸. Expresa el arrepentimiento del hablante por no haber hecho algo: \"일찍 올 걸 그랬어요.\" (Debería haber venido antes.) \"우산을 가져올 걸 그랬어요.\" (Debería haber traído un paraguas.) Para lamentar haber hecho algo, se dice -지 말 걸 그랬어요: \"그 말은 하지 말 걸 그랬어요.\" (No debería haber dicho eso.) Solo se usa para uno mismo; para aconsejar a otros se emplea -지 그랬어요. Se escribe 걸, no 껄, aunque se pronuncie con sonido tenso.",
+  "mw": [
+   "Se escribe 걸, no 껄: 올 걸 그랬어요.",
+   "El arrepentimiento negativo es 지 말 걸 그랬어요, no 지 않을 걸: 하지 말 걸 그랬어요."
+  ],
+  "ow": {
+   "껄": "껄 es una falta de ortografía habitual del sonido hablado; la forma escrita es 걸.",
+   "수": "수 pertenece a -(으)ㄹ 수 있다 (poder); el patrón de arrepentimiento necesita 걸 그랬어요.",
+   "줄": "줄 pertenece a -(으)ㄹ 줄 알다 (saber hacer algo); el patrón de arrepentimiento necesita 걸 그랬어요."
+  }
  },
  "if-had-eossdeollamyeon": {
   "t": "-았/었더라면 – si hubiera",
-  "x": "Añade 았더라면 o 었더라면 (했더라면). Imagina un pasado distinto del real; la segunda cláusula suele llevar -았을 / -었을 거예요 o -았을 텐데: \"일찍 갔더라면 만났을 거예요.\" (Si hubiera ido pronto, lo habría visto.) \"조금만 더 공부했더라면 합격했을 텐데.\" (Si hubiera estudiado un poco más, habría aprobado.) -았으면 puede decir algo parecido, pero 더라면 marca claramente que 'no ocurrió'. No se usa para condiciones futuras reales."
+  "x": "Se añade 았더라면 o 었더라면 (했더라면). Imagina un pasado distinto del real; la segunda oración suele llevar -았을 / -었을 거예요 o -았을 텐데: \"일찍 갔더라면 만났을 거예요.\" (Si hubiera ido temprano, los habría encontrado.) \"조금만 더 공부했더라면 합격했을 텐데.\" (Si hubiera estudiado un poco más, habría aprobado.) -았으면 puede decir algo parecido, pero 더라면 marca claramente que 'no ocurrió'. No se usa para condiciones reales de futuro. La marca de pasado antes de 더라면 es siempre obligatoria.",
+  "mw": [
+   "La condición pasada necesita 았더라면 / 었더라면, no el presente 는데: 갔더라면.",
+   "수록 significa 'cuanto más'; la condición pasada contraria a los hechos necesita 했더라면."
+  ],
+  "ow": {
+   "가는데": "가는데 no marca una condición pasada contraria a los hechos; el patrón necesita 갔더라면.",
+   "가고도": "가고도 no marca una condición pasada contraria a los hechos; el patrón necesita 갔더라면.",
+   "갈수록": "갈수록 no marca una condición pasada contraria a los hechos; el patrón necesita 갔더라면.",
+   "있는데": "있는데 no marca una condición pasada contraria a los hechos; el patrón necesita 있었더라면.",
+   "있고도": "있고도 no marca una condición pasada contraria a los hechos; el patrón necesita 있었더라면.",
+   "있을수록": "있을수록 no marca una condición pasada contraria a los hechos; el patrón necesita 있었더라면.",
+   "오는데": "오는데 no marca una condición pasada contraria a los hechos; el patrón necesita 왔더라면.",
+   "오고도": "오고도 no marca una condición pasada contraria a los hechos; el patrón necesita 왔더라면.",
+   "올수록": "올수록 no marca una condición pasada contraria a los hechos; el patrón necesita 왔더라면.",
+   "공부할수록": "공부할수록 no marca una condición pasada contraria a los hechos; el patrón necesita 공부했더라면.",
+   "공부하는데": "공부하는데 no marca una condición pasada contraria a los hechos; el patrón necesita 공부했더라면.",
+   "공부하고도": "공부하고도 no marca una condición pasada contraria a los hechos; el patrón necesita 공부했더라면.",
+   "챙기는데": "챙기는데 no marca una condición pasada contraria a los hechos; el patrón necesita 챙겼더라면.",
+   "챙기고도": "챙기고도 no marca una condición pasada contraria a los hechos; el patrón necesita 챙겼더라면.",
+   "챙길수록": "챙길수록 no marca una condición pasada contraria a los hechos; el patrón necesita 챙겼더라면."
+  }
  },
  "supposing-neundamyeon": {
   "t": "-(ㄴ/는)다면 – suponiendo que",
-  "x": "Verbos: ㄴ다면 tras vocal (간다면), 는다면 tras consonante (먹는다면). Adjetivos y pasados llevan 다면; sustantivos, (이)라면. Plantea una hipótesis, a menudo improbable o imaginaria: \"제가 부자라면 집을 살 거예요.\" (Si fuera rico, compraría una casa.) \"시간이 있다면 세계 여행을 하고 싶어요.\" (Si tuviera tiempo, querría viajar por el mundo.) \"내일 지구가 멈춘다면 뭐 할래요?\" (Si mañana se parara la Tierra, ¿qué harías?) -(으)면 suena más corriente y probable."
+  "x": "Verbos: ㄴ다면 tras vocal (간다면), 는다면 tras consonante (먹는다면). Los adjetivos y las formas pasadas toman 다면; los sustantivos, (이)라면. Plantea una hipótesis, a menudo improbable o imaginaria: \"제가 부자라면 집을 살 거예요.\" (Si fuera rico, compraría una casa.) \"시간이 있다면 세계 여행을 하고 싶어요.\" (Si tuviera tiempo, querría viajar por el mundo.) \"내일 지구가 멈춘다면 뭐 할래요?\" (Si la Tierra se detuviera mañana, ¿qué harías?) -(으)면 suena más corriente y más probable. A menudo 만약 'suponiendo que' abre la oración.",
+  "mw": [
+   "Usa 다면 para 'si', no 다면서 ('dicen que' o 'mientras'): 있다면 같이 갈게요.",
+   "Un sustantivo toma (이)라면, no 이면서: 부자라면."
+  ],
+  "ow": {
+   "부자인데": "부자인데 no plantea una hipótesis ('si fuera'); un sustantivo toma (이)라면: 부자라면.",
+   "부자이면서": "부자이면서 no plantea una hipótesis ('si fuera'); un sustantivo toma (이)라면: 부자라면.",
+   "부자고": "부자고 no plantea una hipótesis ('si fuera'); un sustantivo toma (이)라면: 부자라면.",
+   "있으니까": "있으니까 da una razón o un contexto, no una hipótesis; el patrón de 'suponiendo que' necesita 있다면.",
+   "있고": "있고 da una razón o un contexto, no una hipótesis; el patrón de 'suponiendo que' necesita 있다면.",
+   "있는데": "있는데 da una razón o un contexto, no una hipótesis; el patrón de 'suponiendo que' necesita 있다면.",
+   "오고": "오고 da una razón o un contexto, no una hipótesis; el patrón de 'suponiendo que' necesita 온다면.",
+   "오는데": "오는데 da una razón o un contexto, no una hipótesis; el patrón de 'suponiendo que' necesita 온다면.",
+   "오니까": "오니까 da una razón o un contexto, no una hipótesis; el patrón de 'suponiendo que' necesita 온다면.",
+   "당첨되는데": "당첨되는데 da una razón o un contexto, no una hipótesis; el patrón de 'suponiendo que' necesita 당첨된다면.",
+   "당첨되고": "당첨되고 da una razón o un contexto, no una hipótesis; el patrón de 'suponiendo que' necesita 당첨된다면.",
+   "당첨되니까": "당첨되니까 da una razón o un contexto, no una hipótesis; el patrón de 'suponiendo que' necesita 당첨된다면.",
+   "되는데": "되는데 da una razón o un contexto, no una hipótesis; el patrón de 'suponiendo que' necesita 된다면.",
+   "되니까": "되니까 da una razón o un contexto, no una hipótesis; el patrón de 'suponiendo que' necesita 된다면.",
+   "되고": "되고 da una razón o un contexto, no una hipótesis; el patrón de 'suponiendo que' necesita 된다면.",
+   "나이면서": "나이면서 no plantea una hipótesis ('si fuera yo'); un sustantivo toma (이)라면: 나라면.",
+   "나인데": "나인데 no plantea una hipótesis ('si fuera yo'); un sustantivo toma (이)라면: 나라면.",
+   "나고": "나고 no plantea una hipótesis ('si fuera yo'); un sustantivo toma (이)라면: 나라면."
+  }
  },
  "might-eul-jido-moreuda": {
   "t": "-(으)ㄹ지도 모르다 – puede que",
-  "x": "Tras vocal añade ㄹ지도 몰라요 y tras consonante 을지도 몰라요; las raíces en ㄹ añaden 지도 (살지도); en pasado -았을지도 / -었을지도. Indica una posibilidad incierta: \"내일 비가 올지도 몰라요.\" (Puede que mañana llueva.) \"벌써 도착했을지도 몰라요.\" (Puede que ya hayan llegado.) \"제가 틀렸을지도 몰라요.\" (Puede que me equivoque.) Es más débil que -(으)ㄹ 것 같아요. Aunque 모르다 es literalmente 'no saber', no significa que el hablante ignore el tema."
+  "x": "Tras vocal se añade ㄹ지도 몰라요; tras consonante, 을지도 몰라요; los verbos con base en ㄹ añaden 지도 (살지도); el pasado es -았을지도 / -었을지도. Muestra una posibilidad incierta: \"내일 비가 올지도 몰라요.\" (Puede que llueva mañana.) \"벌써 도착했을지도 몰라요.\" (Puede que ya hayan llegado.) \"제가 틀렸을지도 몰라요.\" (Podría estar equivocado.) Es más débil que -(으)ㄹ 것 같아요. Aunque 모르다 significa literalmente 'no saber', no quiere decir que el hablante ignore el tema. Se escribe 지도 sin espacio, y 몰라요 sigue el irregular 르.",
+  "mw": [
+   "지도 se une a la terminación verbal sin espacio: 올지도 몰라요.",
+   "모르다 es un irregular 르, así que la forma es 몰라요, no 모라요."
+  ],
+  "ow": {
+   "까도": "까도 significa 'aunque yo ...' en otro patrón; la posibilidad necesita 지도 tras ㄹ / 을.",
+   "는도": "는도 no es una terminación real; la posibilidad necesita ㄹ지도.",
+   "을도": "을도 no es una terminación real; la posibilidad necesita ㄹ지도.",
+   "로": "로 marca dirección o medio; no expresa posibilidad, que necesita 지도 몰라요.",
+   "와": "와 significa 'y, con'; no expresa posibilidad, que necesita 지도 몰라요.",
+   "에": "에 marca un tiempo o un lugar; no expresa posibilidad, que necesita 지도 몰라요.",
+   "니까": "니까 da una razón; no expresa posibilidad, que necesita 지도 몰라요.",
+   "지만": "지만 significa 'pero'; no expresa posibilidad, que necesita 지도 몰라요.",
+   "모라요": "모라요 no es una forma real; 모르다 es un irregular 르 y se convierte en 몰라요.",
+   "몰아요": "몰아요 no es una forma real; 모르다 es un irregular 르 y se convierte en 몰라요.",
+   "모르어요": "모르어요 ignora el irregular 르; 모르다 se convierte en 몰라요."
+  }
  },
  "whether-eun-ji": {
   "t": "-(으)ㄴ / 는지 – si, qué (indirecta)",
-  "x": "Convierte una pregunta en parte de una oración ante 알다, 모르다, 궁금하다 o 물어보다. Verbos y 있다 / 없다 llevan 는지, adjetivos (으)ㄴ지, sustantivos 인지, pasado -았는지 / -었는지, conjeturas -(으)ㄹ지. \"어디에 가는지 몰라요.\" (No sé adónde van.) \"얼마나 비싼지 알아요?\" (¿Sabes lo caro que es?) \"밥을 먹었는지 물어보세요.\" (Pregunte si han comido.) No es el 지 de 'desde que': 온 지 se escribe separado."
+  "x": "Convierte una pregunta en parte de la oración ante 알다, 모르다, 궁금하다 o 물어보다. Los verbos y 있다 / 없다 toman 는지, los adjetivos (으)ㄴ지, los sustantivos 인지, el pasado -았는지 / -었는지 y las suposiciones -(으)ㄹ지. \"어디에 가는지 몰라요.\" (No sé adónde van.) \"얼마나 비싼지 알아요?\" (¿Sabes cuánto cuesta?) \"밥을 먹었는지 물어보세요.\" (Pregunta si ya han comido.) No es lo mismo que 지 con el sentido de 'desde que': 온 지 se escribe con espacio. Un sustantivo usa 인지: 누구인지 알아요? La cláusula antes de 지 conserva su propio tiempo.",
+  "mw": [
+   "La terminación de pregunta indirecta es 지, no 게: 가는지 몰라요.",
+   "Una suposición sobre el futuro toma ㄹ지, no 는지: 어려울지 걱정이에요."
+  ],
+  "ow": {
+   "게": "게 convierte un adjetivo en adverbio; una pregunta indirecta necesita 지.",
+   "고": "고 significa 'y' y enlaza oraciones; una pregunta indirecta necesita 지.",
+   "서": "서 da una razón (-아서); una pregunta indirecta necesita 지.",
+   "오은지": "오은지 añade 은 a una base vocálica; un verbo toma 는지: 오는지.",
+   "오는게": "오는게 no es una terminación de pregunta indirecta; necesita 지: 오는지.",
+   "오고지": "오고지 no es una forma real; una pregunta indirecta necesita 오는지.",
+   "어렵을지": "어렵을지 ignora el irregular ㅂ; 어렵다 se convierte en 어려울지.",
+   "어렵는지": "어렵는지 trata el adjetivo como un verbo e ignora el irregular ㅂ; la forma de suposición es 어려울지.",
+   "어려워지": "어려워지 no es una forma completa; ante 걱정이에요 la forma de suposición es 어려울지."
+  }
  },
  "concession-gineun-hajiman": {
   "t": "-기는 하지만 – es verdad, pero",
-  "x": "Añade 기는 하지만 a la raíz; 하다 puede sustituirse repitiendo la palabra (맛있기는 맛있지만). Admites un punto y luego lo matizas: \"맛있기는 하지만 비싸요.\" (Está rico, sí, pero es caro.) \"가고 싶기는 하지만 시간이 없어요.\" (Querer ir quiero, pero no tengo tiempo.) El pasado va en 하다: 좋기는 했지만. Al hablar se acorta a -긴 하지만. El -지만 simple contrasta sin ese matiz de concesión."
+  "x": "Se añade 기는 하지만 a la base; 하다 puede sustituirse repitiendo la palabra (맛있기는 맛있지만). Se admite un punto y luego se limita: \"맛있기는 하지만 비싸요.\" (Está rico, pero es caro.) \"가고 싶기는 하지만 시간이 없어요.\" (Sí quiero ir, pero no tengo tiempo.) El pasado va en 하다: 좋기는 했지만. En la lengua hablada se acorta a -긴 하지만. El simple -지만 contrasta sin ese matiz de concesión. El enlace con la segunda oración es 지만 o el más suave 한데, y la primera oración conserva 기는 para mostrar que se concede el punto.",
+  "mw": [
+   "La cláusula concesiva se enlaza con 하지만, no con 하다: 맛있기는 하지만 비싸요.",
+   "El pasado va en 하다: 했지만, no 하지만, cuando el hecho es pasado."
+  ],
+  "ow": {
+   "하다": "하다 es la forma de diccionario y no puede enlazar dos oraciones; el patrón necesita 하지만.",
+   "하면": "하면 significa 'si' y expresa una condición; el patrón concesivo necesita 하지만.",
+   "하게": "하게 convierte 하다 en adverbio; el patrón concesivo necesita 하지만.",
+   "하러": "하러 significa 'para (hacer)'; el patrón concesivo necesita 하지만.",
+   "했으면": "했으면 significa 'si hubiera' o expresa un deseo; el patrón concesivo necesita 했지만 o 하지만.",
+   "해서": "해서 da una razón ('así que'); el patrón concesivo necesita 하지만."
+  }
  },
  "whereas-eun-banmyeone": {
   "t": "-(으)ㄴ / 는 반면에 – mientras que",
-  "x": "Adjetivos y verbos en pasado llevan (으)ㄴ 반면에, verbos en presente 는 반면에 y sustantivos 인 반면에. Pone dos lados opuestos juntos, con tono algo formal: \"형은 조용한 반면에 동생은 활발해요.\" (El mayor es callado, mientras que el menor es muy activo.) \"월급은 많은 반면에 일이 힘들어요.\" (El sueldo es bueno, pero en cambio el trabajo es duro.) Los dos lados deben ser comparables. No sirve para un simple resultado inesperado; ahí usa -는데도."
+  "x": "Los adjetivos y los verbos en pasado toman (으)ㄴ 반면에, los verbos en presente 는 반면에 y los sustantivos 인 반면에. Pone dos lados opuestos uno junto al otro, con un tono algo formal: \"형은 조용한 반면에 동생은 활발해요.\" (El hermano mayor es tranquilo, mientras que el menor es activo.) \"월급은 많은 반면에 일이 힘들어요.\" (El sueldo es bueno, pero en cambio el trabajo es duro.) Los dos lados deben ser comparables. No se usa para un simple resultado inesperado; para eso se emplea -는데도. 반면 es un sustantivo, así que el verbo anterior toma el modificador ㄴ / 는.",
+  "mw": [
+   "면서 describe dos acciones simultáneas, no un contraste: 조용한 반면에.",
+   "바람에 da la causa de un mal resultado; un contraste necesita 반면에."
+  ],
+  "ow": {
+   "면서": "면서 significa 'mientras hace' y une acciones simultáneas; un contraste necesita 반면에.",
+   "동안에": "동안에 marca un lapso de tiempo; un contraste necesita 반면에.",
+   "바람에": "바람에 da la causa inesperada de un mal resultado; un contraste necesita 반면에.",
+   "김에": "김에 significa 'aprovechando que'; un contraste necesita 반면에."
+  }
  },
  "despite-eumedo-bulguhago": {
   "t": "-(으)ㅁ에도 / -는데도 불구하고 – pese a",
-  "x": "Un 'a pesar de' formal. Tras raíces usa (으)ㅁ에도 불구하고 (감에도, 있음에도) o, igual de frecuente, 는데도 / (으)ㄴ데도 불구하고; los sustantivos llevan 에도 불구하고. \"비가 많이 왔음에도 불구하고 사람들이 많이 왔어요.\" (Pese a la mucha lluvia, vino mucha gente.) \"바쁜 일정에도 불구하고 참석해 주셔서 감사합니다.\" (Gracias por asistir pese a su apretada agenda.) 불구하고 puede omitirse. En charla informal suena rígido; usa -는데도."
+  "x": "Un 'a pesar de' formal. Tras la base se usa (으)ㅁ에도 불구하고 (감에도, 있음에도) o, con igual frecuencia, 는데도 / (으)ㄴ데도 불구하고; los sustantivos toman 에도 불구하고. \"비가 많이 왔음에도 불구하고 사람들이 많이 왔어요.\" (A pesar de la lluvia, vino mucha gente.) \"바쁜 일정에도 불구하고 참석해 주셔서 감사합니다.\" (Gracias por asistir a pesar de su agenda apretada.) 불구하고 puede omitirse. Suena rígido en una charla informal; ahí se usa -는데도. La partícula antes de 불구하고 es siempre 에도, nunca 으로 ni 에서, y al hablar toda la frase puede reducirse a 에도.",
+  "mw": [
+   "불구하고 completa el patrón, no 때문에: 왔음에도 불구하고.",
+   "La partícula antes de 불구하고 es 에도, no 으로: 실패했음에도 불구하고."
+  ],
+  "ow": {
+   "덕분에": "덕분에 significa 'gracias a' y atribuye un buen resultado; 'a pesar de' necesita 불구하고.",
+   "때문에": "때문에 da una razón; 'a pesar de' necesita 불구하고.",
+   "바람에": "바람에 da una causa inesperada; 'a pesar de' necesita 불구하고.",
+   "에게": "에게 marca a la persona que recibe; el patrón necesita 에도 antes de 불구하고.",
+   "에서": "에서 marca dónde ocurre una acción; el patrón necesita 에도 antes de 불구하고.",
+   "으로": "으로 marca dirección o medio; el patrón necesita 에도 antes de 불구하고."
+  }
  },
  "as-long-as-neun-han": {
   "t": "-(으)ㄴ / 는 한 – mientras, siempre que",
-  "x": "Verbos y 있다 / 없다 llevan 는 한, adjetivos (으)ㄴ 한. Fija una condición bajo la cual el resultado se mantiene: \"제가 살아 있는 한 도와줄게요.\" (Mientras viva, te ayudaré.) \"포기하지 않는 한 기회는 있어요.\" (Mientras no te rindas, habrá oportunidad.) \"특별한 일이 없는 한 갈게요.\" (Salvo que surja algo especial, iré.) Con 않는 o 없는 suele traducirse por 'a menos que'. Este 한 no tiene que ver con el número 'uno'."
+  "x": "Los verbos y 있다 / 없다 toman 는 한, los adjetivos (으)ㄴ 한. Enuncia una condición bajo la cual se cumple el resultado: \"제가 살아 있는 한 도와줄게요.\" (Mientras yo viva, te ayudaré.) \"포기하지 않는 한 기회는 있어요.\" (Mientras no te rindas, hay una oportunidad.) \"특별한 일이 없는 한 갈게요.\" (A menos que surja algo especial, iré.) Con 않는 o 없는 suele traducirse como 'a menos que'. 한 aquí no tiene relación con el número 'uno'. El patrón funciona solo como sustantivo dependiente tras el modificador 는, y el resultado suele expresar una promesa.",
+  "mw": [
+   "La palabra de condición es 한, no 때문 ('porque'): 있는 한.",
+   "뿐 significa 'solo'; el patrón 'mientras' necesita 한: 않는 한."
+  ],
+  "ow": {
+   "때문": "때문 significa 'porque'; el patrón 'mientras' necesita 한.",
+   "수밖에": "수밖에 aparece en -(으)ㄹ 수밖에 없다 (no hay más remedio que); el patrón 'mientras' necesita 한.",
+   "뿐": "뿐 significa 'solo'; el patrón 'mientras' necesita 한.",
+   "수": "수 pertenece a -(으)ㄹ 수 있다 (poder); el patrón 'mientras' necesita 한.",
+   "채": "채 se usa en -(으)ㄴ 채 (en ese estado); el patrón 'mientras' necesita 한.",
+   "법": "법 significa 'ley' o 'manera'; el patrón 'mientras' necesita 한."
+  }
  },
  "in-case-eul-gyeongu": {
   "t": "-(으)ㄹ 경우에 – en caso de",
-  "x": "Tras vocal añade ㄹ 경우에 y tras consonante 을 경우에; las raíces en ㄹ añaden 경우에; con sustantivos se dice 의 경우 o 경우. Es un condicional formal de avisos, normas y manuales: \"문제가 생길 경우에 연락하세요.\" (Si surge algún problema, contáctenos.) \"비가 올 경우에는 행사를 실내에서 해요.\" (En caso de lluvia, el acto será en interior.) Para algo ya ocurrido se usa 은 경우. En la charla diaria -(으)면 suena más natural."
+  "x": "Tras vocal se añade ㄹ 경우에; tras consonante, 을 경우에; los verbos con base en ㄹ añaden 경우에; los sustantivos dicen 의 경우 o 경우. Es un condicional formal propio de avisos, normas y manuales: \"문제가 생길 경우에 연락하세요.\" (En caso de que surja un problema, póngase en contacto con nosotros.) \"비가 올 경우에는 행사를 실내에서 해요.\" (Si llueve, el evento se celebra en el interior.) Para algo que ya ocurrió se usa 은 경우. En la conversación diaria suena más natural -(으)면. 경우 es un sustantivo que significa 'caso', así que toma el modificador ㄹ / 을 y a menudo las partículas 에 o 에는.",
+  "mw": [
+   "경우 ('caso') nombra la situación; 때문에 da una razón: 생길 경우에.",
+   "Un caso posible toma el modificador ㄹ / 을, no el presente 는: 올 경우에."
+  ],
+  "ow": {
+   "동안": "동안 significa 'durante'; el patrón 'en caso de' necesita 경우.",
+   "때문": "때문 significa 'porque'; el patrón 'en caso de' necesita 경우.",
+   "채로": "채로 significa 'en ese estado'; el patrón 'en caso de' necesita 경우.",
+   "때문에": "때문에 significa 'a causa de'; el patrón 'en caso de' necesita 경우.",
+   "바람에": "바람에 da una causa inesperada; el patrón 'en caso de' necesita 경우.",
+   "채": "채 se usa en -(으)ㄴ 채 (en ese estado); el patrón 'en caso de' necesita 경우.",
+   "바람": "바람 significa 'viento' o 'deseo'; el patrón 'en caso de' necesita 경우."
+  }
  },
  "need-eul-piryoga-itda": {
   "t": "-(으)ㄹ 필요가 있다 – hacer falta",
