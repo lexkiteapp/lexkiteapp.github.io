@@ -3040,35 +3040,157 @@
  },
  "need-eul-piryoga-itda": {
   "t": "-(으)ㄹ 필요가 있다 – gerek var",
-  "x": "Ünlüden sonra ㄹ 필요가 있어요, ünsüzden sonra 을 필요가 있어요; ㄹ kökleri 필요가. Bir şeyi -아야 해요'dan daha nesnel biçimde gerekli diye önerir: \"이 일은 다시 확인할 필요가 있어요.\" (Bu işin yeniden kontrol edilmesi gerek.) \"충분히 쉴 필요가 있어요.\" (Yeterince dinlenmen gerek.) Olumsuz -(으)ㄹ 필요가 없어요 'gerek yok' demektir: \"걱정할 필요 없어요.\" (Endişeye gerek yok.) Yasaklayan -(으)면 안 돼요'dan farklıdır."
+  "x": "Ünlüden sonra ㄹ 필요가 있어요, ünsüzden sonra 을 필요가 있어요; ㄹ ile biten köklere 필요가 gelir. Bir şeyi gerekli olarak önerir, -아야 해요'dan daha nesneldir: \"이 일은 다시 확인할 필요가 있어요.\" (Bunun yeniden kontrol edilmesi gerekiyor.) \"충분히 쉴 필요가 있어요.\" (Düzgünce dinlenmen gerekiyor.) Olumsuz -(으)ㄹ 필요가 없어요 'gerek yok' anlamına gelir: \"걱정할 필요 없어요.\" (Endişelenmeye gerek yok.) Bu, yasaklayan -(으)면 안 돼요'dan farklıdır. 필요 bir addır, bu yüzden 있다 veya 없다 ile 가 eki kalır.",
+  "mw": [
+   "있다 / 없다 öznesi 를 değil 가 alır: 필요가 있어요.",
+   "필요 sonrasında 에 değil 가 kullanılır: 필요가 없어요."
+  ],
+  "ow": {
+   "필요를": "필요를 ada nesne eki ekler; 있다 ve 없다 özne eki alır, yani 필요가.",
+   "필요에": "필요에 amaç ya da yer belirtir; 있다 ve 없다 özne eki alır, yani 필요가.",
+   "필요로": "필요로 araç ya da neden belirtir; 있다 ve 없다 özne eki alır, yani 필요가."
+  }
  },
  "causative-ge-hada": {
   "t": "-게 하다 – yaptırmak, izin vermek",
-  "x": "Köke 게 하다 ekleyin; son ünsüz değişiklik yaratmaz. Biri başkasının bir şey yapmasına neden olur veya izin verir. O kişi 이 / 가, 에게 veya 을 / 를 alır: \"선생님이 학생들에게 책을 읽게 하셨어요.\" (Öğretmen öğrencilere kitap okuttu.) \"엄마가 아이를 일찍 자게 해요.\" (Anne çocuğu erken yatırır.) \"그 소식이 저를 기쁘게 했어요.\" (Haber beni sevindirdi.) -지 못하게 하다 'yasaklamak' demektir. 먹이다 gibi sonekli ettirgenler doğrudan yapmayı sezdirir."
+  "x": "Köke 게 하다 ekleyin; son ünsüz için değişiklik yoktur. Biri, başkasının bir şey yapmasına neden olur ya da izin verir. Kişi 이 / 가, 에게 veya 을 / 를 alır: \"선생님이 학생들에게 책을 읽게 하셨어요.\" (Öğretmen öğrencilere kitap okuttu.) \"엄마가 아이를 일찍 자게 해요.\" (Anne çocuğu erken yatırır.) \"그 소식이 저를 기쁘게 했어요.\" (Haber beni sevindirdi.) Olumsuz -지 못하게 하다 'yasaklamak' demektir. 먹이다 gibi ek almış ettirgenler işin doğrudan yapıldığını düşündürür. Ettiren özne olur; yaptırılan kişi 에게 veya 을 / 를 alır.",
+  "mw": [
+   "려고 kendi niyetinizi anlatır; başkasına bir şey yaptırmak için 게 하다 gerekir: 읽게 하셨어요.",
+   "러 'amacıyla' demektir ve hareket fiili ister; birine bir şey yaptırmak için 게 했어요 gerekir."
+  ],
+  "ow": {
+   "려고": "려고 konuşanın kendi niyetini anlatır; başka birine bir şey yaptırmak için 게 하다 gerekir.",
+   "면서": "면서 aynı anda olan iki eylemi bağlar; başka birine bir şey yaptırmak için 게 하다 gerekir.",
+   "러": "러 gitmek ya da gelmek fiilinden önce 'amacıyla' demektir; başka birine bir şey yaptırmak için 게 하다 gerekir."
+  }
  },
  "taking-eo-gajigo": {
   "t": "-아 / -어 가지고 – -ip de",
-  "x": "-아 / -어 biçimine 가지고 ekleyin. -아서 / -어서'nun konuşma dilindeki karşılığıdır; neden bildirir veya bir şeyi yapıp sonucunu kullanmayı anlatır: \"너무 피곤해 가지고 쓰러졌어요.\" (Öyle yorgundum ki yığılıp kaldım.) \"돈을 모아 가지고 여행 갈 거예요.\" (Para biriktirip onunla geziye gideceğim.) \"늦게 일어나 가지고 지각했어요.\" (Geç kalkınca geciktim.) Sohbette kullanın, yazı veya resmi konuşmada değil. Öncesinde geçmiş eki olmaz."
+  "x": "-아 / -어 biçimini alıp 가지고 ekleyin. -아서 / -어서'nın günlük konuşmadaki karşılığıdır; neden bildirir ya da bir işi yapıp sonucunu kullanmayı anlatır: \"너무 피곤해 가지고 쓰러졌어요.\" (O kadar yorgundum ki yığıldım.) \"돈을 모아 가지고 여행 갈 거예요.\" (Para biriktirip onunla seyahate çıkacağım.) \"늦게 일어나 가지고 지각했어요.\" (Geç kalktığım için geciktim.) Konuşma için kullanın; kompozisyonda ya da resmî konuşmada kullanmayın. Öncesine geçmiş zaman eki gelmez. 가지고, 'tutmak' anlamındaki 가지다'dan gelir ve fiilden ayrı yazılır.",
+  "mw": [
+   "Yazılışı 가지고'dur; 가저고 diye bir biçim yoktur.",
+   "가지고'dan önce geçmiş zaman eki gelmez: 막혀 가지고, 막혔어 가지고 değil."
+  ],
+  "ow": {
+   "갖고서요": "갖고서요 farklı bir kalıptır ('elinde tutarak') ve nazik sonla gelir; günlük neden kalıbı 아 / 어 가지고'dur.",
+   "가저고": "가저고 bir yazım hatasıdır; doğru biçim 가지고'dur.",
+   "가지서": "가지서 가지고 ile -아서'yı karıştırır; günlük kalıp 가지고'dur.",
+   "가지니": "가지니 'tuttuğum için' demektir ve neden kalıbı değildir; 가지고 kullanın.",
+   "가지면": "가지면 'sahipsen' demektir; günlük neden kalıbı 가지고'dur.",
+   "가져서": "가져서 가지다 fiiliyle 'tuttuğum için' demektir; günlük neden kalıbı 가지고'dur."
+  }
  },
  "looks-as-if-eun-deushada": {
   "t": "-(으)ㄴ / 는 듯하다 – gibi görünüyor",
-  "x": "Sıfatlar ve geçmiş fiiller (으)ㄴ 듯해요, şimdiki fiiller 는 듯해요, tahminler (으)ㄹ 듯해요 alır. Görünüşten tahmindir, -것 같아요'dan biraz daha resmi ve edebîdir: \"그 사람은 화가 난 듯해요.\" (Kızgın gibi görünüyor.) \"밖에 비가 오는 듯해요.\" (Dışarıda yağmur yağıyor gibi.) \"내일은 좀 추울 듯해요.\" (Yarın biraz soğuk olacağa benziyor.) -듯이 'gibi, nasıl ki' demektir, ayrı bir kullanımdır."
+  "x": "Sıfatlar ve geçmiş fiiller (으)ㄴ 듯해요, şimdiki fiiller 는 듯해요, tahminler (으)ㄹ 듯해요 alır. Görünüşe dayalı bir tahmindir; -것 같아요'dan biraz daha resmî ve yazınsaldır: \"그 사람은 화가 난 듯해요.\" (Kızgın görünüyor.) \"밖에 비가 오는 듯해요.\" (Dışarıda yağmur yağıyor gibi.) \"내일은 좀 추울 듯해요.\" (Yarın biraz soğuk olacak gibi.) -듯이 'tıpkı, gibi' demektir ve farklı bir kullanımdır. 듯 kısa biçimde 하다'dan önce tek başına da gelebilir: 서로 아는 듯 해요.",
+  "mw": [
+   "Son 듯해요'dur, 듯이요 değil: 화가 난 듯해요.",
+   "듯하다'ya 다요 eklemeyin; nazik biçim 듯해요'dur."
+  ],
+  "ow": {
+   "듯에요": "듯에요 doğru bir nazik son değildir; tahmin kalıbı 듯해요 ile biter.",
+   "듯이요": "듯이요 doğru bir nazik son değildir; tahmin kalıbı 듯해요 ile biter.",
+   "듯하다요": "듯하다요 doğru bir nazik son değildir; tahmin kalıbı 듯해요 ile biter.",
+   "듯한": "듯한 bir addan önce gelmesi gereken sıfat biçimidir; cümle 듯해요 ile biter.",
+   "듯하고": "듯하고 cümleleri bağlar ve cümleyi bitiremez; cümle 듯해요 ister.",
+   "듯이": "듯이 'tıpkı' anlamına gelir ve farklı bir kullanımdır; tahmin için 듯해요 gerekir.",
+   "김": "김 -(으)ㄴ 김에 (fırsattan yararlanıp) kalıbında geçer; tahmin için 듯해요 gerekir.",
+   "채": "채 -(으)ㄴ 채 (o halde iken) kalıbında geçer; tahmin için 듯해요 gerekir.",
+   "뿐": "뿐 'yalnızca' demektir; tahmin için 듯해요 gerekir.",
+   "피곤하게": "피곤하게 bir zarftır; 듯해요'dan önce sıfat ㄴ ekini almalıdır: 피곤한.",
+   "피곤하는": "피곤하는 sıfata fiil eki 는'yı ekler; sıfat ㄴ alır: 피곤한.",
+   "피곤해": "피곤해 düz bir 해 biçimidir; 듯해요'dan önce sıfat ㄴ ekini almalıdır: 피곤한."
+  }
  },
  "plain-form-handa": {
   "t": "-ㄴ다 / -는다 – yazı dili düz biçim",
-  "x": "Günlük, makale, deneme ve tabelalarda kullanılır. Fiillerde ünlüden sonra ㄴ다 (간다), ünsüzden sonra 는다 (먹는다); ㄹ kökleri ㄹ'yi düşürür (산다). Sıfatlar, 있다 ve 없다 sözlük biçiminde kalır (작다); isimler (이)다 alır. \"나는 매일 아침 운동한다.\" (Her sabah spor yaparım.) \"겨울은 춥다.\" (Kış soğuktur.) \"오늘은 월요일이다.\" (Bugün pazartesidir.) 예쁜다 yazmayın. İnsanlara söylenince sert veya kendi kendine konuşur gibi gelir."
+  "x": "Günlüklerde, makalelerde, kompozisyonlarda ve tabelalarda kullanılır. Fiiller: ünlüden sonra ㄴ다 (간다), ünsüzden sonra 는다 (먹는다); ㄹ ile biten köklerde ㄹ düşer (산다). Sıfatlar, 있다 ve 없다 sözlük biçimini korur (작다); adlar (이)다 alır. \"나는 매일 아침 운동한다.\" (Her sabah egzersiz yaparım.) \"겨울은 춥다.\" (Kış soğuktur.) \"오늘은 월요일이다.\" (Bugün pazartesi.) 예쁜다 yazmayın. İnsanlara konuşurken kaba ya da kendi kendine konuşma gibi durur. Aynı metinde 요 veya 습니다 sonlarıyla karıştırmayın.",
+  "mw": [
+   "Günlük sade 한다 kullanır, nazik 합니다 değil.",
+   "Sıfat sözlük biçimini korur: 춥다, 춥는다 değil."
+  ],
+  "ow": {
+   "해요": "해요 konuşma dilindeki nazik bir sondur ya da gerçek bir biçim değildir; günlük sade 한다 kullanır.",
+   "합니다": "합니다 konuşma dilindeki resmî bir sondur ya da gerçek bir biçim değildir; günlük sade 한다 kullanır.",
+   "하다요": "하다요 konuşma dilindeki nazik bir sondur ya da gerçek bir biçim değildir; günlük sade 한다 kullanır.",
+   "가요": "가요 konuşma dilindeki nazik bir sondur ya da gerçek bir biçim değildir; günlük sade 간다 kullanır.",
+   "가다요": "가다요 konuşma dilindeki nazik bir sondur ya da gerçek bir biçim değildir; günlük sade 간다 kullanır.",
+   "갑니다": "갑니다 konuşma dilindeki resmî bir sondur ya da gerçek bir biçim değildir; günlük sade 간다 kullanır.",
+   "읽습니다": "읽습니다 konuşma dilindeki resmî bir sondur ya da gerçek bir biçim değildir; günlük sade 읽는다 kullanır.",
+   "읽다요": "읽다요 konuşma dilindeki nazik bir sondur ya da gerçek bir biçim değildir; günlük sade 읽는다 kullanır.",
+   "읽어요": "읽어요 konuşma dilindeki nazik bir sondur ya da gerçek bir biçim değildir; günlük sade 읽는다 kullanır.",
+   "써요": "써요 konuşma dilindeki nazik bir sondur; günlük sade 쓴다 kullanır.",
+   "씁니다": "씁니다 konuşma dilindeki resmî bir sondur; günlük sade 쓴다 kullanır.",
+   "쓰는다": "쓰는다 ㅡ ile biten fiillerin ünlüden sonra ㄴ다 aldığını unutur; sade biçim 쓴다'tür.",
+   "좋는다": "좋는다 sıfata fiil gibi davranır; sıfat 좋다 sözlük biçimini korur.",
+   "좋습니다": "좋습니다 resmî bir konuşma sonudur; günlük sade 좋다 kullanır.",
+   "좋아요": "좋아요 nazik bir konuşma sonudur; günlük sade 좋다 kullanır.",
+   "먹음니다": "먹음니다 resmî bir sonun yazım hatasıdır; sade biçim 먹는다'tür.",
+   "먹은다": "먹은다 는 yerine 은 kullanır; son ünsüzlü fiil 는다 alır: 먹는다.",
+   "먹겁니다": "먹겁니다 gerçek bir biçim değildir; sade şimdiki zaman 먹는다'tür."
+  }
  },
  "plain-past-eossda": {
   "t": "-았다 / -었다 – yazı dili geçmiş",
-  "x": "Düz yazı üslubunun geçmişidir: ㅏ veya ㅗ'dan sonra 았다, değilse 었다, 하다 için 했다; isimler 이었다 / 였다. Fiil ve sıfat burada aynı davranır. \"나는 어제 영화를 봤다.\" (Dün film izledim.) \"날씨가 정말 좋았다.\" (Hava gerçekten güzeldi.) \"그곳은 작은 마을이었다.\" (Orası küçük bir köydü.) Gelecek veya tahmin -(으)ㄹ 것이다'dır. Bir metinde tek üslup koruyun; araya -어요 ekleri sokmayın."
+  "x": "Yazı dilindeki sade biçimin geçmişi: ㅏ veya ㅗ sonrası 았다, aksi halde 었다, 하다 için 했다; adlar 이었다 / 였다 alır. Burada fiiller ve sıfatlar aynı davranır. \"나는 어제 영화를 봤다.\" (Dün bir film izledim.) \"날씨가 정말 좋았다.\" (Hava gerçekten güzeldi.) \"그곳은 작은 마을이었다.\" (Orası küçük bir köydü.) Gelecek ya da tahmin -(으)ㄹ 것이다'dır. Yazı boyunca tek üslup kullanın; -어요 sonlarını karıştırmayın. 보았다 → 봤다 ve 오았다 → 왔다 gibi kısaltmalar normaldir.",
+  "mw": [
+   "Günlük sade geçmiş 봤다 kullanır, nazik 봤어요 değil.",
+   "오 + 았다 kısalarak 왔다 olur; 오았다 yazılmaz."
+  ],
+  "ow": {
+   "보았다요": "보았다요 nazik, resmî ya da standart dışı bir biçimdir; günlük sade geçmiş 봤다 kullanır.",
+   "봤습니다": "봤습니다 nazik, resmî ya da standart dışı bir biçimdir; günlük sade geçmiş 봤다 kullanır.",
+   "봤어요": "봤어요 nazik, resmî ya da standart dışı bir biçimdir; günlük sade geçmiş 봤다 kullanır.",
+   "오았다요": "오았다요 nazik, resmî ya da standart dışı bir biçimdir; günlük sade geçmiş 왔다 kullanır.",
+   "왔습니다": "왔습니다 nazik, resmî ya da standart dışı bir biçimdir; günlük sade geçmiş 왔다 kullanır.",
+   "왔어요": "왔어요 nazik, resmî ya da standart dışı bir biçimdir; günlük sade geçmiş 왔다 kullanır.",
+   "먹았다요": "먹았다요 nazik, resmî ya da standart dışı bir biçimdir; günlük sade geçmiş 먹었다 kullanır.",
+   "먹었어요": "먹었어요 nazik, resmî ya da standart dışı bir biçimdir; günlük sade geçmiş 먹었다 kullanır.",
+   "먹었습니다": "먹었습니다 nazik, resmî ya da standart dışı bir biçimdir; günlük sade geçmiş 먹었다 kullanır.",
+   "내린다": "내린다 şimdiki zamandır ya da nazik veya resmî bir biçimdir; geçmiş günlük kaydı 내렸다 kullanır.",
+   "내렸어요": "내렸어요 şimdiki zamandır ya da nazik veya resmî bir biçimdir; geçmiş günlük kaydı 내렸다 kullanır.",
+   "내렸습니다": "내렸습니다 şimdiki zamandır ya da nazik veya resmî bir biçimdir; geçmiş günlük kaydı 내렸다 kullanır.",
+   "갔어요": "갔어요 şimdiki zamandır ya da nazik veya resmî bir biçimdir; geçmiş günlük kaydı 갔다 kullanır.",
+   "간다": "간다 şimdiki zamandır ya da nazik veya resmî bir biçimdir; geçmiş günlük kaydı 갔다 kullanır.",
+   "갔습니다": "갔습니다 şimdiki zamandır ya da nazik veya resmî bir biçimdir; geçmiş günlük kaydı 갔다 kullanır.",
+   "읽었어요": "읽었어요 nazik bir biçimdir, yanlış ünlüdür ya da şimdiki zamandır; geçmiş günlük kaydı 읽었다 kullanır.",
+   "읽았다": "읽았다 nazik bir biçimdir, yanlış ünlüdür ya da şimdiki zamandır; geçmiş günlük kaydı 읽었다 kullanır.",
+   "읽는다": "읽는다 nazik bir biçimdir, yanlış ünlüdür ya da şimdiki zamandır; geçmiş günlük kaydı 읽었다 kullanır."
+  }
  },
  "as-euroseo": {
   "t": "(으)로서 / (으)로써 – olarak; ile",
-  "x": "ㄹ dışındaki ünsüzden sonra 으로, ünlü veya ㄹ'den sonra 로. 로서 rol veya statüyü; 로써 yol veya aracı gösterir, çoğunlukla soyut şeylerle veya -(으)ㅁ ile: \"저는 학생으로서 최선을 다해요.\" (Öğrenci olarak elimden geleni yaparım.) \"부모로서 걱정이 돼요.\" (Anne baba olarak kaygılanıyorum.) \"대화로써 문제를 해결해요.\" (Sorunları diyalogla çözeriz.) Klasik yazım hatası 서 ile 써'yi karıştırmaktır; 'kullanarak' denebiliyorsa 써."
+  "x": "ㄹ dışındaki ünsüzden sonra 으로, ünlü ya da ㄹ sonrası 로 kullanın. 로서 rol veya statü bildirir; 로써 araç veya yöntem bildirir, çoğunlukla soyut şeylerle ya da -(으)ㅁ ile: \"저는 학생으로서 최선을 다해요.\" (Öğrenci olarak elimden geleni yaparım.) \"부모로서 걱정이 돼요.\" (Ebeveyn olarak endişeleniyorum.) \"대화로써 문제를 해결해요.\" (Sorunları diyalogla çözeriz.) Klasik yazım hatası 서 ile 써'yı karıştırmaktır; 'kullanarak' diyebiliyorsanız 써'yı seçin. Konuşmada ikisi de çoğunlukla 로'ya kısalır.",
+  "mw": [
+   "Araç ya da yöntem 로써 ('kullanarak') alır, 로서 değil: 칼로써.",
+   "Rol ya da statü 으로서 ('olarak') alır, 으로써 değil: 학생으로서."
+  ],
+  "ow": {
+   "에서": "에서 bir şeyin nerede olduğunu belirtir; 'olarak' ya da 'aracılığıyla' anlamı (으)로서 veya (으)로써 ister.",
+   "에게서": "에게서 kaynak kişiyi (-den) belirtir; 'olarak' ya da 'aracılığıyla' anlamı (으)로서 veya (으)로써 ister.",
+   "으로써": "으로써 'aracılığıyla' demektir, 'rolünde' değil; rol ya da statü (으)로서 ister.",
+   "으로서": "으로서 'rolünde' demektir, 'aracılığıyla' değil; araç ya da yöntem (으)로써 ister.",
+   "로써": "로써 'aracılığıyla' demektir, 'rolünde' değil; rol ya da statü (으)로서 ister.",
+   "에게": "에게 alan kişiyi belirtir; 'olarak' ya da 'aracılığıyla' anlamı (으)로서 veya (으)로써 ister.",
+   "의": "의 sahipliği belirtir; 'olarak' ya da 'aracılığıyla' anlamı (으)로서 veya (으)로써 ister.",
+   "로서": "로서 'rolünde' demektir, 'aracılığıyla' değil; araç ya da yöntem (으)로써 ister."
+  }
  },
  "about-e-daehaeseo": {
   "t": "에 대해서 / 에 관해서 – hakkında",
-  "x": "İsme eklenir, biçimi değişmez. Konuşma, düşünme veya çalışmanın konusunu belirtir: \"한국 문화에 대해서 이야기했어요.\" (Kore kültürü hakkında konuştuk.) \"환경 문제에 관해서 발표해요.\" (Çevre sorunları üzerine sunum yapıyorum.) \"그 사람에 대해 잘 몰라요.\" (Onun hakkında pek bir şey bilmiyorum.) 서 atılabilir. 관해서 daha resmidir. İsimden önce 에 대한 veya 에 관한: 역사에 대한 책, 대해서 책 değil."
+  "x": "Bir ada eklenir; biçim hiç değişmez. Konuşma, düşünme veya çalışma konusunu bildirir: \"한국 문화에 대해서 이야기했어요.\" (Kore kültürü hakkında konuştuk.) \"환경 문제에 관해서 발표해요.\" (Çevre sorunları üzerine sunum yaparım.) \"그 사람에 대해 잘 몰라요.\" (O kişi hakkında pek bir şey bilmiyorum.) 서 düşebilir. 관해서 daha resmîdir. Addan önce 에 대한 veya 에 관한 kullanın: 역사에 대한 책, 대해서 책 değil. 대해서'dan önceki ek her zaman 에'dir, 에게 veya 를 asla.",
+  "mw": [
+   "Konu eki 에'dir, 에게 değil: 문화에 대해서.",
+   "Addan önce 에 대한 sıfat biçimi kullanılır: 역사에 대한 책."
+  ],
+  "ow": {
+   "에게 대해서": "에게 alan kişiyi belirtir; konuşma konusu 에 alır: 에 대해서.",
+   "로 대해서": "로 yön ya da araç belirtir; konuşma konusu 에 alır: 에 대해서.",
+   "를 대해서": "를 doğrudan nesneyi belirtir; konuşma konusu 에 alır: 에 대해서.",
+   "로 관해서": "로 yön ya da araç belirtir; resmî konuşmanın konusu 에 alır: 에 관해서.",
+   "를 관해서": "를 doğrudan nesneyi belirtir; resmî konuşmanın konusu 에 alır: 에 관해서.",
+   "에게 관해서": "에게 alan kişiyi belirtir; resmî konuşmanın konusu 에 alır: 에 관해서."
+  }
  },
  "negation-ani": {
   "t": "N이 / 가 아니에요 – değil",
@@ -3089,11 +3211,51 @@
  },
  "not-only-eul-ppundeoreo": {
   "t": "-(으)ㄹ뿐더러 – yalnız… değil, aynı zamanda",
-  "x": "Son ünsüzden sonra 을뿐더러, ünlüden sonra ㄹ뿐더러 gelir; ㄹ ile biten kök yalnız 뿐더러 alır. Bitişik yazılır. Aynı yönde ikinci bir bilgi ekler, çoğu kez 도 ile: \"이 식당은 음식이 맛있을뿐더러 값도 싸요.\" (Yemek hem lezzetli hem ucuz.) \"그는 영어를 잘할뿐더러 중국어도 잘해요.\" (İngilizcenin yanında Çinceyi de iyi konuşuyor.) İki bilgi de olumlu ya da olumsuz olmalı; ardından genelde emir gelmez."
+  "x": "Son ünsüzden sonra 을뿐더러, ünlüden sonra ㄹ뿐더러 ekleyin; ㄹ ile biten köke sadece 뿐더러 gelir. Tek sözcük olarak yazılır. Aynı yönde ikinci bir olgu, çoğunlukla 도 ile eklenir: \"이 식당은 음식이 맛있을뿐더러 값도 싸요.\" (Yemekler sadece lezzetli değil, ucuz da.) \"그는 영어를 잘할뿐더러 중국어도 잘해요.\" (O sadece İngilizceyi değil, Çinceyi de iyi konuşur.) İki olgu da iyi ya da ikisi de kötü olmalı; ikinci cümle genellikle emir ya da öneri olmaz. Yazıda ve konuşmalarda yaygındır.",
+  "mw": [
+   "Kalıp 'sadece … değil, aynı zamanda' demektir; 기는커녕 'şöyle dursun' demektir ve anlamı tersine çevirir.",
+   "지언정 bir ödündür ('-se bile'); ek bir olgu eklemek için 을뿐더러 gerekir."
+  ],
+  "ow": {
+   "을지언정": "을지언정 bir ödündür ('-se bile'); aynı türden ek bir olgu eklemek için 을뿐더러 gerekir.",
+   "지언정": "지언정 bir ödündür ('-se bile'); aynı türden ek bir olgu eklemek için 뿐더러 gerekir.",
+   "을망정": "을망정 bir ödündür ('-se bile'); aynı türden ek bir olgu eklemek için 을뿐더러 gerekir.",
+   "기는커녕": "기는커녕 'şöyle dursun' demektir ve beklentiyi tersine çevirir; ek bir olgu eklemek için 뿐더러 gerekir.",
+   "편리하기는커녕": "편리하기는커녕 'şöyle dursun' demektir ve beklentiyi tersine çevirir; ek bir olgu için 편리할뿐더러 gerekir.",
+   "해롭기는커녕": "해롭기는커녕 'şöyle dursun' demektir ve beklentiyi tersine çevirir; ek bir olgu için 해로울뿐더러 gerekir.",
+   "가볍기는커녕": "가볍기는커녕 'şöyle dursun' demektir ve beklentiyi tersine çevirir; ek bir olgu için 가벼울뿐더러 gerekir.",
+   "드는커녕": "드는커녕 'şöyle dursun' demektir ve beklentiyi tersine çevirir; ek bir olgu için 들뿐더러 gerekir.",
+   "편리할지언정": "편리할지언정 bir ödündür ('-se bile'); aynı türden ek bir olgu için 편리할뿐더러 gerekir.",
+   "편리할망정": "편리할망정 bir ödündür ('-se bile'); aynı türden ek bir olgu için 편리할뿐더러 gerekir.",
+   "해로울지언정": "해로울지언정 bir ödündür ('-se bile'); aynı türden ek bir olgu için 해로울뿐더러 gerekir.",
+   "가벼울지언정": "가벼울지언정 bir ödündür ('-se bile'); aynı türden ek bir olgu için 가벼울뿐더러 gerekir.",
+   "들지언정": "들지언정 bir ödündür ('-se bile'); aynı türden ek bir olgu için 들뿐더러 gerekir.",
+   "해롭을뿐더러": "해롭을뿐더러 ㅂ düzensizliğini yok sayar; doğru biçim 해로울뿐더러'dür.",
+   "가볍을뿐더러": "가볍을뿐더러 ㅂ düzensizliğini yok sayar; doğru biçim 가벼울뿐더러'dür.",
+   "뻔": "뻔 -(으)ㄹ 뻔하다 (neredeyse yapacaktı) kalıbında geçer; ek bir olgu için 뿐더러 gerekir.",
+   "줄": "줄 -(으)ㄹ 줄 알다 (nasıl yapılacağını bilmek) kalıbında geçer; ek bir olgu için 뿐더러 gerekir.",
+   "들을뿐더러": "들을뿐더러 ㄹ ile biten köke yanlışlıkla 을 ekler; doğru biçim 들뿐더러'dür."
+  }
  },
  "far-from-gineun-keonyeong": {
   "t": "은/는커녕 · -기는커녕 – bırak… bile",
-  "x": "İsimden sonra 은커녕 / 는커녕, fiilden sonra 기는커녕. İlk öğe daha büyük beklentidir, ondan küçüğü bile olmamıştır: \"바빠서 여행은커녕 산책도 못 해요.\" (Bırak seyahati, yürüyüş bile yapamıyorum.) \"도와주기는커녕 방해만 했어요.\" (Yardım etmek şöyle dursun, engel oldu.) İkinci kısım genelde olumsuz ya da beklentinin tersidir; 도, 조차, 오히려 ile kullanılır."
+  "x": "Addan sonra 은커녕 / 는커녕, fiilden sonra 기는커녕 kullanın. İlk öğe daha yüksek beklentiydi ve daha küçük bir şey bile olmadı: \"바빠서 여행은커녕 산책도 못 해요.\" (Seyahati bırak, yürüyüşe bile çıkamıyorum.) \"도와주기는커녕 방해만 했어요.\" (Yardım etmek şöyle dursun, sadece engel oldular.) İkinci cümle genellikle olumsuzdur ya da umulanın tersidir; çoğunlukla 도, 조차 veya 오히려 ile gelir. 커녕'i ekin yanına, aralarında boşluk bırakmadan, tek sözcük gibi yazın.",
+  "mw": [
+   "커녕, 은 / 는'ya boşluksuz bitişir: 여행은커녕.",
+   "Fiil kökünden sonra 기는커녕 kullanılır; 조차 onun yerini tutmaz: 도와주기는커녕."
+  ],
+  "ow": {
+   "마저": "마저 'bile' (sonuncusu) demektir ve 'şöyle dursun' anlamını taşıyamaz; kalıp 커녕 ister.",
+   "조차": "조차 olumsuz cümlede 'bile' demektir ama 'şöyle dursun' anlamını taşıyamaz; kalıp 커녕 ister.",
+   "부터": "부터 'den itibaren, ile başlayarak' demektir; 'şöyle dursun' kalıbı 커녕 ister.",
+   "기에는": "기에는 'amacıyla' ya da 'göz önüne alınca' demektir; 'şöyle dursun' kalıbı 기는커녕 ister.",
+   "기만큼": "기만큼 gerçek bir kalıp değildir; 'şöyle dursun' kalıbı 기는커녕 ister.",
+   "기에서": "기에서 gerçek bir kalıp değildir; 'şöyle dursun' kalıbı 기는커녕 ister.",
+   "는커녕": "는커녕 ünlüyle biten bir ada gelir; bu ad ünsüzle bittiği için 은커녕 alır (fiilden sonra 기는커녕).",
+   "을커녕": "을커녕 gerçek bir biçim değildir; addan sonra kalıp 은커녕 ya da 는커녕'dir.",
+   "이커녕": "이커녕 gerçek bir biçim değildir; addan sonra kalıp 은커녕 ya da 는커녕'dir.",
+   "은커녕": "은커녕 ünsüzle biten bir ada gelir; bu ad ünlüyle bittiği için 는커녕 alır."
+  }
  },
  "even-though-eul-jieonjeong": {
   "t": "-(으)ㄹ지언정 – …se bile; …yerine yeğ",
