@@ -68,6 +68,12 @@ expect('zh: bản thật xanh', run(ZH, TGT, 'zh'), true);
 { const i = clone(ZH); i.points[0].example = '我是 Tom。'; expect('zh: ví dụ lẫn chữ Latinh', run(i, TGT, 'zh'), false, /lệch chuẩn zh/); }
 { const i = clone(ZH); delete i.points[2].example_en; expect('zh: thiếu example_en', run(i, TGT, 'zh'), false, /thiếu example_en/); }
 { const i = clone(ZH); i.points = i.points.slice(0, 150); expect('zh: cắt dưới 165 điểm', run(i, TGT, 'zh'), false, /< 165/); }
+// --tl fi (finnish-course.md W2a): kho fi xanh; ví dụ rỗng/tiếng Việt, thiếu example_en, cắt dưới 165 điểm → đỏ
+const FI = JSON.parse(fs.readFileSync('content/target/fi/grammar-inventory.json', 'utf8'));
+expect('fi: bản thật xanh', run(FI, TGT, 'fi'), true);
+{ const i = clone(FI); i.points[0].example = 'Đây là bạn của tôi, người Việt.'; expect('fi: ví dụ tiếng Việt', run(i, TGT, 'fi'), false, /ví dụ phải là câu fi/); }
+{ const i = clone(FI); delete i.points[2].example_en; expect('fi: thiếu example_en', run(i, TGT, 'fi'), false, /thiếu example_en/); }
+{ const i = clone(FI); i.points = i.points.slice(0, 150); expect('fi: cắt dưới 165 điểm', run(i, TGT, 'fi'), false, /< 165/); }
 fs.rmSync(dir, { recursive: true, force: true });
 if (bad) { console.log(`✗ grammar-inventory test: ${bad} ca sai`); process.exit(1); }
 console.log(`✓ grammar-inventory test: cổng bắt đủ ${n} kiểu hỏng`);

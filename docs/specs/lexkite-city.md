@@ -8,6 +8,7 @@
 | S02 | First Week at Work | 9/12 tập – tập 2, 4, 6 chờ ảnh đúng (`WAIT` trong `stories-city.mjs`), chưa được bật; công tắc riêng `city_s02`, mặc định TẮT |
 | S04 | The Midnight Café | **bật 100%** (coordinator duyệt ảnh chụp 11/12/2026); tắt riêng: `city_s04='0'` |
 | S06 | The Neighbour’s Dog | đủ 12 tập, **bật 100%** (coordinator tự duyệt 13/12/2026, memory self-approve-all-1112); tắt riêng: `city_s06='0'` |
+| S07 | Case Files: Maple Street | đủ 12 tập, **bật 100%** (coordinator tự duyệt 13/12/2026, memory self-approve-all-1112); tắt riêng: `city_s07='0'` |
 
 Mỗi seri 12 tập A1→B1, mỗi tập 4 chương × 12 khung + 1 bìa. Thêm seri: nội dung `city-sNN-*` → một dòng trong `CITY` (`stories/ui.js`, có `key` tới khi owner duyệt) → một gói trong `bundles.js` → khoá trong `config.js` + `admin.js` → một dòng `PACK` ở test.
 
@@ -19,7 +20,7 @@ Mỗi seri 12 tập A1→B1, mỗi tập 4 chương × 12 khung + 1 bìa. Thêm 
 
 ## Dữ liệu
 - Nguồn: `content/stories/city-sNN-eNN.json`, `kind: "comic"` – đi qua cùng cổng với Stories (cấp từ, ngữ pháp, quiz, giọng ≤ 150 wpm). Thêm `sentences[].img/h`, `clue`, `say`.
-- `build-lib.mjs` tách mỗi seri một gói lười (`city1` = `city.js`, `city2` = `city-s02.js`, `city4` = `city-s04.js`, `city6` = `city-s06.js`); mã đọc chung ở gói `city`. Người không mở không tải byte nào; mở seri nào chỉ tải dữ liệu seri đó.
+- `build-lib.mjs` tách mỗi seri một gói lười (`city1` = `city.js`, `city2` = `city-s02.js`, `city4` = `city-s04.js`, `city6` = `city-s06.js`, `city7` = `city-s07.js`); mã đọc chung ở gói `city`. Người không mở không tải byte nào; mở seri nào chỉ tải dữ liệu seri đó.
 - Tiến độ chương: `game.story` (đồng bộ như Stories). Khung đang đọc: `lk.st.cp` (trên máy).
 
 ## Ảnh
@@ -38,6 +39,7 @@ Mỗi seri 12 tập A1→B1, mỗi tập 4 chương × 12 khung + 1 bìa. Thêm 
 | `city_s02` | `1` mở seri 02; trống hoặc `0` = ẩn (mặc định). Thử một máy: `?city_s02=1` |
 | `city_s04` | trống hoặc `1` = mở seri 04 (mặc định); `0` = ẩn (không nút chọn, link sâu không mở). Thử một máy: `?city_s04=0` |
 | `city_s06` | trống hoặc `1` = mở seri 06 (mặc định); `0` = ẩn (không nút chọn, link sâu không mở). Thử một máy: `?city_s06=0` |
+| `city_s07` | trống hoặc `1` = mở seri 07 (mặc định); `0` = ẩn (không nút chọn, link sâu không mở). Thử một máy: `?city_s07=0` |
 
 Thử trên một máy: `?city=1` (bỏ ghim: `?city=0`).
 

@@ -1,0 +1,567 @@
+{
+ "id": "city-s07-e10",
+ "kind": "comic",
+ "series": "city-s07",
+ "no": 10,
+ "level": "B1",
+ "title": "The Sunflower Button",
+ "summary": "A coat comes back with a different button, and the tailor finds the spare that matches.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S07 - Case Files: Maple Street"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-a9561757",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Nora": "ama",
+  "Emma": "ama",
+  "James": "carlos",
+  "Maya": "ama",
+  "Victor": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Different Button",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "The tailor kept my old coat for a repair.",
+     "img": "c1-p01-d6dd26da",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you explain why this button looks different?",
+     "img": "c1-p02-b113f695",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "The original button had a sunflower pattern.",
+     "img": "c1-p03-77e651dd",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The fabric looks fine, apart from that loose thread.",
+     "img": "c1-p04-a69b3145",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I help the tailor here on market days.",
+     "img": "c1-p05-94b8fa14",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The repair was necessary because the old thread broke.",
+     "img": "c1-p06-804a5831",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Did someone replace the original button without asking?",
+     "img": "c1-p07-50a8c7e6",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We used a temporary button to protect the fabric.",
+     "img": "c1-p08-5dac8969",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should have checked the stitch before blaming anyone.",
+     "img": "c1-p09-3ae876e9",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Can you identify the original from this photograph?",
+     "img": "c1-p10-b6fee9c8",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "I recognize the pattern, but let me check our drawer.",
+     "img": "c1-p11-b0c14414",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That tiny detail might solve our bigger mystery.",
+     "img": "c1-p12-ff7ae8ee",
+     "h": 810
+    }
+   ],
+   "words": [
+    "tailor",
+    "repair",
+    "button",
+    "pattern",
+    "original",
+    "fabric",
+    "replace",
+    "identify",
+    "recognize",
+    "detail",
+    "thread"
+   ],
+   "quiz": [
+    {
+     "q": "What is different?",
+     "options": [
+      "A pocket",
+      "A button",
+      "A sleeve"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Could you explain why this button looks different?\""
+    },
+    {
+     "q": "Why was it changed?",
+     "options": [
+      "The coat was stolen",
+      "The coat was wet",
+      "The thread broke"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"The repair was necessary because the old thread broke.\""
+    },
+    {
+     "q": "What shows the original?",
+     "options": [
+      "A photograph",
+      "A receipt",
+      "A bicycle"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"Can you identify the original from this photograph?\""
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "What motif is visible in the photograph?"
+   },
+   "say": {
+    "q": "Ask why the button is different.",
+    "a": [
+     "Could you explain why this button looks different?",
+     "Why does this button look different?"
+    ]
+   }
+  },
+  {
+   "title": "The Button Drawer",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "The tailor sorts spare buttons by shape and material.",
+     "img": "c2-p01-60ef1708",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can we match this wooden button to the photograph?",
+     "img": "c2-p02-1cf5cc9a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The pattern is close, but the center is different.",
+     "img": "c2-p03-3ededefc",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I recognize that one from a different coat.",
+     "img": "c2-p04-62f9ae57",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Look at this detail on the brass button.",
+     "img": "c2-p05-b1d70d8e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "If we had a magnifying glass, we could identify it.",
+     "img": "c2-p06-4efabf9a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That leaf cannot match our sunflower.",
+     "img": "c2-p07-ee4fc42d",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The fabric samples are beside the sewing machine.",
+     "img": "c2-p08-8354438e",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "The original was wood, not brass.",
+     "img": "c2-p09-a75a9b0a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "My detective skills need a repair too.",
+     "img": "c2-p10-4dfbe2f1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should have asked about the material first.",
+     "img": "c2-p11-cccd0987",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Here is another compartment with the same pattern.",
+     "img": "c2-p12-dacf52a8",
+     "h": 810
+    }
+   ],
+   "words": [
+    "tailor",
+    "button",
+    "match",
+    "pattern",
+    "recognize",
+    "detail",
+    "identify",
+    "fabric",
+    "original",
+    "repair"
+   ],
+   "quiz": [
+    {
+     "q": "What is on the brass button?",
+     "options": [
+      "A sunflower",
+      "A star",
+      "A leaf"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A leaf\"."
+    },
+    {
+     "q": "What material was the original?",
+     "options": [
+      "Wood",
+      "Glass",
+      "Brass"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"The original was wood, not brass.\""
+    },
+    {
+     "q": "Where is another compartment?",
+     "options": [
+      "Coat pocket",
+      "Lower drawer",
+      "Window"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Lower drawer\"."
+    }
+   ],
+   "clue": {
+    "at": 4,
+    "q": "What motif is on the brass button?"
+   },
+   "say": {
+    "q": "Suggest how to identify a small object.",
+    "a": [
+     "If we had a magnifying glass, we could identify it.",
+     "We could use a magnifying glass."
+    ]
+   }
+  },
+  {
+   "title": "A Careful Repair",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "This spare button has the correct sunflower pattern.",
+     "img": "c3-p01-01aa60f3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The carved detail seems to match our six tokens.",
+     "img": "c3-p02-57e710fd",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I recognize the two holes in the center.",
+     "img": "c3-p03-e6bc7879",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That helps us identify a button rather than a token.",
+     "img": "c3-p04-fb8858db",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "May I replace the temporary one now?",
+     "img": "c3-p05-d356ce18",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, please use thread that suits the fabric.",
+     "img": "c3-p06-d2192ecc",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "A strong stitch will hold it securely.",
+     "img": "c3-p07-04c11e87",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "It turned out that the repair protected your coat.",
+     "img": "c3-p08-6893df92",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Each stitch looks remarkably neat.",
+     "img": "c3-p09-15b4783b",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We can replace the loose thread as well.",
+     "img": "c3-p10-9f7cc058",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "The coat looks just like the original again.",
+     "img": "c3-p11-800c92ab",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Now we have evidence of the same design.",
+     "img": "c3-p12-e779d632",
+     "h": 810
+    }
+   ],
+   "words": [
+    "button",
+    "pattern",
+    "match",
+    "detail",
+    "recognize",
+    "identify",
+    "replace",
+    "fabric",
+    "repair",
+    "original",
+    "thread"
+   ],
+   "quiz": [
+    {
+     "q": "How many holes are in the button?",
+     "options": [
+      "Two",
+      "Four",
+      "None"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"I recognize the two holes in the center.\""
+    },
+    {
+     "q": "What does Maya replace?",
+     "options": [
+      "Sewing machine",
+      "Temporary button",
+      "Whole coat"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Temporary button\"."
+    },
+    {
+     "q": "What holds the button securely?",
+     "options": [
+      "Glue",
+      "Ribbon",
+      "A strong stitch"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"A strong stitch will hold it securely.\""
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "How many holes are in the spare button?"
+   },
+   "say": {
+    "q": "Explain what the repair achieved.",
+    "a": [
+     "It turned out that the repair protected your coat.",
+     "The repair protected the coat."
+    ]
+   }
+  },
+  {
+   "title": "Victor Knows",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "I came to collect some fabric for the hall.",
+     "img": "c4-p01-3a425ddf",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Victor, do you recognize this sunflower design?",
+     "img": "c4-p02-bbd97f63",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Of course, that pattern brings back many memories.",
+     "img": "c4-p03-1e1f34eb",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you explain why the tokens match this button?",
+     "img": "c4-p04-ef8b9213",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The original design belonged to a neighborhood project.",
+     "img": "c4-p05-5a653db6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you identify who made the wooden tokens?",
+     "img": "c4-p06-d436e3d4",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The tailor helped us choose that little detail.",
+     "img": "c4-p07-baf72003",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "We used to stitch these buttons onto our festival coats.",
+     "img": "c4-p08-19523650",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Was the vendor at the market part of it too?",
+     "img": "c4-p09-f6335df3",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, but there is something I cannot explain yet.",
+     "img": "c4-p10-3db02b45",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Should we bring this evidence to the next meeting?",
+     "img": "c4-p11-3305bd04",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Bring the coat. Someone there will recognize it immediately.",
+     "img": "c4-p12-5c94dcb7",
+     "h": 810
+    }
+   ],
+   "words": [
+    "fabric",
+    "recognize",
+    "pattern",
+    "button",
+    "match",
+    "original",
+    "identify",
+    "tailor",
+    "detail",
+    "vendor"
+   ],
+   "quiz": [
+    {
+     "q": "Who recognizes the design?",
+     "options": [
+      "A customer",
+      "Victor",
+      "Leo"
+     ],
+     "answer": 1,
+     "explain": "Nora says, \"Victor, do you recognize this sunflower design?\""
+    },
+    {
+     "q": "What project used the design?",
+     "options": [
+      "Airport project",
+      "School exam",
+      "Neighborhood project"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"The original design belonged to a neighborhood project.\""
+    },
+    {
+     "q": "What should Nora bring?",
+     "options": [
+      "The coat",
+      "A bicycle",
+      "A cup"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"Bring the coat. Someone there will recognize it immediately.\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What motif is on the repaired coat?"
+   },
+   "say": {
+    "q": "Ask why two objects match.",
+    "a": [
+     "Could you explain why the tokens match this button?",
+     "Why do these objects match?"
+    ]
+   }
+  }
+ ]
+}

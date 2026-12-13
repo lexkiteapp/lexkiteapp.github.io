@@ -1,0 +1,5379 @@
+{
+ "_doc": "Kho điểm ngữ pháp tiếng Phần Lan A1–B2 (finnish-course.md W2a): ví dụ = câu fi chuẩn (kirjakieli) + example_en; lessons rỗng tới khi có bài fi; kiểm bởi scripts/content-qa/grammar-map-check.mjs --tl fi",
+ "version": 1,
+ "areas": {
+  "noun": "Nouns & noun stems",
+  "case": "Cases: forms & uses",
+  "partitive": "Partitive",
+  "local-case": "Local cases",
+  "pronoun": "Pronouns",
+  "number": "Numbers & quantity",
+  "verb-type": "Verb types & conjugation",
+  "present": "Present tense",
+  "past": "Past tense",
+  "perfect": "Perfect & pluperfect",
+  "conditional": "Conditional",
+  "imperative": "Imperative",
+  "passive": "Passive",
+  "negation": "Negation",
+  "question": "Questions",
+  "adjective": "Adjectives",
+  "comparison": "Comparison",
+  "adverb": "Adverbs",
+  "postposition": "Postpositions & prepositions",
+  "word-order": "Word order",
+  "conjunction": "Conjunctions",
+  "subordinate": "Subordinate clauses",
+  "infinitive": "Infinitives",
+  "participle": "Participles",
+  "possessive": "Possessive suffixes",
+  "existential": "Existential & possession",
+  "register": "Register & style"
+ },
+ "points": [
+  {
+   "id": "personal-pronouns-olla",
+   "level": "A1",
+   "area": "pronoun",
+   "name": "Personal pronouns and olla (to be)",
+   "can_do_en": "Can say who I am and who others are with the right form of olla.",
+   "example": "Minä olen opiskelija.",
+   "example_en": "I am a student.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "minä olen, sinä olet, hän on, me olemme, te olette, he ovat",
+   "mistakes": [
+    {
+     "wrong": "Minä on väsynyt.",
+     "right": "Minä olen väsynyt."
+    },
+    {
+     "wrong": "Me ovat kotona.",
+     "right": "Me olemme kotona."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sinä olet ystävällinen.",
+     "en": "You are friendly."
+    },
+    {
+     "s": "He ovat kotona.",
+     "en": "They are at home."
+    }
+   ]
+  },
+  {
+   "id": "olla-negative",
+   "level": "A1",
+   "area": "negation",
+   "name": "Negative of olla",
+   "can_do_en": "Can deny a state or description using en, et, ei, emme, ette, eivät with ole.",
+   "example": "Minä en ole väsynyt.",
+   "example_en": "I am not tired.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "negative verb (en/et/ei/emme/ette/eivät) + ole",
+   "mistakes": [
+    {
+     "wrong": "Minä ei ole kotona.",
+     "right": "Minä en ole kotona."
+    },
+    {
+     "wrong": "Te en ole myöhässä.",
+     "right": "Te ette ole myöhässä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hän ei ole kotona.",
+     "en": "He is not at home."
+    },
+    {
+     "s": "Me emme ole myöhässä.",
+     "en": "We are not late."
+    }
+   ]
+  },
+  {
+   "id": "verb-type-1-present",
+   "level": "A1",
+   "area": "verb-type",
+   "name": "Verb type 1 in the present (puhua)",
+   "can_do_en": "Can conjugate simple verbs like puhua and asua in the present.",
+   "example": "Minä puhun suomea.",
+   "example_en": "I speak Finnish.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb stem (puhu-) + -n/-t/vowel doubling/-mme/-tte/-vat",
+   "mistakes": [
+    {
+     "wrong": "Hän puhua suomea.",
+     "right": "Hän puhuu suomea."
+    },
+    {
+     "wrong": "He puhuu suomea.",
+     "right": "He puhuvat suomea."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Me asumme Helsingissä.",
+     "en": "We live in Helsinki."
+    },
+    {
+     "s": "Te katsotte televisiota.",
+     "en": "You watch television."
+    }
+   ]
+  },
+  {
+   "id": "verb-type-2-present",
+   "level": "A1",
+   "area": "verb-type",
+   "name": "Verb type 2 in the present (syödä)",
+   "can_do_en": "Can use verbs ending in -da/-dä, such as syödä and juoda, in the present.",
+   "example": "Minä syön leipää.",
+   "example_en": "I eat bread.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Infinitive minus -da/-dä + -n/-t/-Ø/-mme/-tte/-vät",
+   "mistakes": [
+    {
+     "wrong": "Hän syödä leipää.",
+     "right": "Hän syö leipää."
+    },
+    {
+     "wrong": "He syö leipää.",
+     "right": "He syövät leipää."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sinä juot kahvia.",
+     "en": "You drink coffee."
+    },
+    {
+     "s": "Me käymme kaupassa.",
+     "en": "We go to the shop."
+    }
+   ]
+  },
+  {
+   "id": "verb-type-3-present",
+   "level": "A1",
+   "area": "verb-type",
+   "name": "Verb type 3 in the present (mennä)",
+   "can_do_en": "Can conjugate verbs like mennä, tulla and opiskella in the present tense.",
+   "example": "Minä menen kouluun.",
+   "example_en": "I go to school.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Stem (mene-) + -n/-t/-e/-mme/-tte/-vät",
+   "mistakes": [
+    {
+     "wrong": "Minä mennän kotiin.",
+     "right": "Minä menen kotiin."
+    },
+    {
+     "wrong": "He menee kouluun.",
+     "right": "He menevät kouluun."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Me tulemme kotiin.",
+     "en": "We come home."
+    },
+    {
+     "s": "Sinä opiskelet suomea.",
+     "en": "You study Finnish."
+    }
+   ]
+  },
+  {
+   "id": "verb-type-4-present",
+   "level": "A1",
+   "area": "verb-type",
+   "name": "Verb type 4 in the present (haluta)",
+   "can_do_en": "Can use verbs like haluta, osata and pelata correctly when speaking now.",
+   "example": "Minä haluan kahvia.",
+   "example_en": "I want coffee.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Stem (halua-) + -n/-t/vowel doubling/-mme/-tte/-vat",
+   "mistakes": [
+    {
+     "wrong": "Minä halutan teetä.",
+     "right": "Minä haluan teetä."
+    },
+    {
+     "wrong": "He haluaa kahvia.",
+     "right": "He haluavat kahvia."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hän osaa uida.",
+     "en": "He can swim."
+    },
+    {
+     "s": "Sinä pelaat jalkapalloa.",
+     "en": "You play football."
+    }
+   ]
+  },
+  {
+   "id": "negation-ei-present",
+   "level": "A1",
+   "area": "negation",
+   "name": "Negative verb ei in the present tense",
+   "can_do_en": "Can make any present-tense sentence negative with the negative verb and the bare verb stem.",
+   "example": "Minä en puhu ranskaa.",
+   "example_en": "I do not speak French.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "en/et/ei/emme/ette/eivät + verb stem (no personal ending)",
+   "mistakes": [
+    {
+     "wrong": "Hän ei puhuu suomea.",
+     "right": "Hän ei puhu suomea."
+    },
+    {
+     "wrong": "Me emme asumme täällä.",
+     "right": "Me emme asu täällä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "He eivät syö lihaa.",
+     "en": "They do not eat meat."
+    },
+    {
+     "s": "Sinä et juo kahvia.",
+     "en": "You do not drink coffee."
+    }
+   ]
+  },
+  {
+   "id": "genitive-possession",
+   "level": "A1",
+   "area": "case",
+   "name": "Genitive for owner (Annan kirja)",
+   "can_do_en": "Can show who something belongs to by putting the owner in the genitive.",
+   "example": "Tämä on Annan kirja.",
+   "example_en": "This is Anna's book.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "owner + -n (genitive) + thing",
+   "mistakes": [
+    {
+     "wrong": "Tämä on Liisa puhelin.",
+     "right": "Tämä on Liisan puhelin."
+    },
+    {
+     "wrong": "Isä auto on uusi.",
+     "right": "Isän auto on uusi."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Veljen koira on iso.",
+     "en": "The brother's dog is big."
+    },
+    {
+     "s": "Opettajan huone on tuolla.",
+     "en": "The teacher's room is over there."
+    }
+   ]
+  },
+  {
+   "id": "genitive-total-object",
+   "level": "A1",
+   "area": "case",
+   "name": "Total object in the genitive",
+   "can_do_en": "Can use a whole, completed object in the genitive form after verbs like ostaa and avata.",
+   "example": "Ostan uuden kirjan.",
+   "example_en": "I buy a new book.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "object stem + -n (genitive-accusative) for a complete action",
+   "mistakes": [
+    {
+     "wrong": "Ostan uusi takki.",
+     "right": "Ostan uuden takin."
+    },
+    {
+     "wrong": "Hän avaa ovi.",
+     "right": "Hän avaa oven."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Me ostamme leivän.",
+     "en": "We buy the loaf of bread."
+    },
+    {
+     "s": "Sinä suljet ikkunan.",
+     "en": "You close the window."
+    }
+   ]
+  },
+  {
+   "id": "partitive-mass-nouns",
+   "level": "A1",
+   "area": "partitive",
+   "name": "Partitive with mass nouns",
+   "can_do_en": "Can talk about an unspecified amount of food or drink using the partitive.",
+   "example": "Juon kahvia.",
+   "example_en": "I drink coffee.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "noun stem + -a/-ä/-ta/-tä",
+   "mistakes": [
+    {
+     "wrong": "Juon tee.",
+     "right": "Juon teetä."
+    },
+    {
+     "wrong": "Syön leipä.",
+     "right": "Syön leipää."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Haluan vettä.",
+     "en": "I want water."
+    },
+    {
+     "s": "Hän syö kalaa.",
+     "en": "He eats fish."
+    }
+   ]
+  },
+  {
+   "id": "partitive-negative-object",
+   "level": "A1",
+   "area": "partitive",
+   "name": "Partitive object in negative sentences",
+   "can_do_en": "Can keep the object in the partitive whenever the sentence is negative.",
+   "example": "En osta kirjaa.",
+   "example_en": "I do not buy a book.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "en/et/ei... + verb stem + object in partitive (-a/-ä/-ta/-tä)",
+   "mistakes": [
+    {
+     "wrong": "En osta auton.",
+     "right": "En osta autoa."
+    },
+    {
+     "wrong": "Hän ei juo kahvi.",
+     "right": "Hän ei juo kahvia."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hän ei lue lehteä.",
+     "en": "He does not read the newspaper."
+    },
+    {
+     "s": "Emme syö lihaa.",
+     "en": "We do not eat meat."
+    }
+   ]
+  },
+  {
+   "id": "partitive-after-numbers",
+   "level": "A1",
+   "area": "number",
+   "name": "Partitive after numbers",
+   "can_do_en": "Can count things by putting the noun after kaksi, kolme and higher numbers in the partitive singular.",
+   "example": "Minulla on kolme kissaa.",
+   "example_en": "I have three cats.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "number (2+) + noun in partitive singular",
+   "mistakes": [
+    {
+     "wrong": "Minulla on kolme koirat.",
+     "right": "Minulla on kolme koiraa."
+    },
+    {
+     "wrong": "Pöydällä on kaksi kirja.",
+     "right": "Pöydällä on kaksi kirjaa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Pöydällä on viisi lasia.",
+     "en": "There are five glasses on the table."
+    },
+    {
+     "s": "Meillä on neljä lasta.",
+     "en": "We have four children."
+    }
+   ]
+  },
+  {
+   "id": "inessive-location",
+   "level": "A1",
+   "area": "local-case",
+   "name": "Inessive: in (-ssa/-ssä)",
+   "can_do_en": "Can say where something is inside a place or city with -ssa/-ssä.",
+   "example": "Asun Helsingissä.",
+   "example_en": "I live in Helsinki.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "stem + -ssa/-ssä",
+   "mistakes": [
+    {
+     "wrong": "Asun Turku.",
+     "right": "Asun Turussa."
+    },
+    {
+     "wrong": "Hän on koulu.",
+     "right": "Hän on koulussa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kahvi on kupissa.",
+     "en": "The coffee is in the cup."
+    },
+    {
+     "s": "Olemme kaupassa.",
+     "en": "We are in the shop."
+    }
+   ]
+  },
+  {
+   "id": "elative-from",
+   "level": "A1",
+   "area": "local-case",
+   "name": "Elative: out of, from (-sta/-stä)",
+   "can_do_en": "Can say where I come from or what I take out of with -sta/-stä.",
+   "example": "Tulen kaupasta.",
+   "example_en": "I come from the shop.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "stem + -sta/-stä",
+   "mistakes": [
+    {
+     "wrong": "Tulen koulussa.",
+     "right": "Tulen koulusta."
+    },
+    {
+     "wrong": "Hän on kotoisin Suomi.",
+     "right": "Hän on kotoisin Suomesta."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hän on kotoisin Italiasta.",
+     "en": "She is from Italy."
+    },
+    {
+     "s": "Otan avaimen laukusta.",
+     "en": "I take the key out of the bag."
+    }
+   ]
+  },
+  {
+   "id": "illative-into",
+   "level": "A1",
+   "area": "local-case",
+   "name": "Illative: into, to (-Vn, -hVn, -seen)",
+   "can_do_en": "Can say where I am going into with the illative, such as kauppaan and kouluun.",
+   "example": "Menen kauppaan.",
+   "example_en": "I go to the shop.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "stem + long vowel + -n (talo → taloon) or -hVn/-seen",
+   "mistakes": [
+    {
+     "wrong": "Menen talo.",
+     "right": "Menen taloon."
+    },
+    {
+     "wrong": "Hän menee koulu.",
+     "right": "Hän menee kouluun."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Laitan maidon jääkaappiin.",
+     "en": "I put the milk in the fridge."
+    },
+    {
+     "s": "Lapsi menee huoneeseen.",
+     "en": "The child goes into the room."
+    }
+   ]
+  },
+  {
+   "id": "adessive-location",
+   "level": "A1",
+   "area": "local-case",
+   "name": "Adessive: on, at (-lla/-llä)",
+   "can_do_en": "Can say where something is on a surface or at an open place with -lla/-llä.",
+   "example": "Olen torilla.",
+   "example_en": "I am at the market.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "stem + -lla/-llä",
+   "mistakes": [
+    {
+     "wrong": "Olen asema.",
+     "right": "Olen asemalla."
+    },
+    {
+     "wrong": "Kirja on pöydässä.",
+     "right": "Kirja on pöydällä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Auto on pihalla.",
+     "en": "The car is in the yard."
+    },
+    {
+     "s": "Lapset ovat koulun pihalla.",
+     "en": "The children are in the school yard."
+    }
+   ]
+  },
+  {
+   "id": "adessive-means-transport",
+   "level": "A1",
+   "area": "local-case",
+   "name": "Adessive for means of transport",
+   "can_do_en": "Can say how I travel by putting the vehicle in the adessive.",
+   "example": "Menen töihin bussilla.",
+   "example_en": "I go to work by bus.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "vehicle stem + -lla/-llä",
+   "mistakes": [
+    {
+     "wrong": "Menen kouluun bussissa.",
+     "right": "Menen kouluun bussilla."
+    },
+    {
+     "wrong": "Hän tulee kotiin junassa.",
+     "right": "Hän tulee kotiin junalla."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Isä matkustaa junalla.",
+     "en": "Dad travels by train."
+    },
+    {
+     "s": "Me tulemme kouluun pyörällä.",
+     "en": "We come to school by bike."
+    }
+   ]
+  },
+  {
+   "id": "ablative-from-surface",
+   "level": "A1",
+   "area": "local-case",
+   "name": "Ablative: from (-lta/-ltä)",
+   "can_do_en": "Can say where something comes from using -lta/-ltä, including receiving from a person.",
+   "example": "Tulen torilta.",
+   "example_en": "I come from the market.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "stem + -lta/-ltä",
+   "mistakes": [
+    {
+     "wrong": "Tulen asemalla.",
+     "right": "Tulen asemalta."
+    },
+    {
+     "wrong": "Saan viestin Anna.",
+     "right": "Saan viestin Annalta."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Lapsi tulee pihalta.",
+     "en": "The child comes from the yard."
+    },
+    {
+     "s": "Saan kirjeen ystävältä.",
+     "en": "I get a letter from a friend."
+    }
+   ]
+  },
+  {
+   "id": "allative-to",
+   "level": "A1",
+   "area": "local-case",
+   "name": "Allative: onto, to someone (-lle)",
+   "can_do_en": "Can say where I am heading onto or who I give something to with -lle.",
+   "example": "Menen torille.",
+   "example_en": "I go to the market.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "stem + -lle",
+   "mistakes": [
+    {
+     "wrong": "Menen asema.",
+     "right": "Menen asemalle."
+    },
+    {
+     "wrong": "Annan kirjan opettaja.",
+     "right": "Annan kirjan opettajalle."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Annan kukat äidille.",
+     "en": "I give the flowers to mother."
+    },
+    {
+     "s": "Lapset menevät pihalle.",
+     "en": "The children go out into the yard."
+    }
+   ]
+  },
+  {
+   "id": "yes-no-question-ko",
+   "level": "A1",
+   "area": "question",
+   "name": "Yes/no questions with -ko/-kö",
+   "can_do_en": "Can ask a yes/no question by adding -ko/-kö to the verb and putting it first.",
+   "example": "Puhutko suomea?",
+   "example_en": "Do you speak Finnish?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb + -ko/-kö at the start of the sentence",
+   "mistakes": [
+    {
+     "wrong": "Puhuko sinä suomea?",
+     "right": "Puhutko sinä suomea?"
+    },
+    {
+     "wrong": "Asuuko sinä täällä?",
+     "right": "Asutko sinä täällä?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Onko hän kotona?",
+     "en": "Is he at home?"
+    },
+    {
+     "s": "Tuletteko huomenna?",
+     "en": "Are you coming tomorrow?"
+    }
+   ]
+  },
+  {
+   "id": "question-words",
+   "level": "A1",
+   "area": "question",
+   "name": "Question words (mikä, kuka, missä, mihin)",
+   "can_do_en": "Can ask who, what, where, from where and when with the common question words.",
+   "example": "Missä sinä asut?",
+   "example_en": "Where do you live?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "question word (kuka, mikä, missä, mistä, mihin, milloin) + verb",
+   "mistakes": [
+    {
+     "wrong": "Missä sinä menet?",
+     "right": "Mihin sinä menet?"
+    },
+    {
+     "wrong": "Kuka sinun nimesi on?",
+     "right": "Mikä sinun nimesi on?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Mistä sinä tulet?",
+     "en": "Where do you come from?"
+    },
+    {
+     "s": "Milloin sinä tulet kotiin?",
+     "en": "When do you come home?"
+    }
+   ]
+  },
+  {
+   "id": "telling-time-kello",
+   "level": "A1",
+   "area": "number",
+   "name": "Telling time with kello",
+   "can_do_en": "Can state and ask the time using kello and the nominative number.",
+   "example": "Kello on kahdeksan.",
+   "example_en": "It is eight o'clock.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "kello on + number (nominative); kello + number for 'at'",
+   "mistakes": [
+    {
+     "wrong": "Kello on viittä.",
+     "right": "Kello on viisi."
+    },
+    {
+     "wrong": "Elokuva alkaa kello seitsemässä.",
+     "right": "Elokuva alkaa kello seitsemän."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Tulen kotiin kello kuusi.",
+     "en": "I come home at six o'clock."
+    },
+    {
+     "s": "Koulu alkaa kello yhdeksän.",
+     "en": "School starts at nine o'clock."
+    }
+   ]
+  },
+  {
+   "id": "minulla-on-possession",
+   "level": "A1",
+   "area": "possessive",
+   "name": "Possession with minulla on",
+   "can_do_en": "Can say what I or others have with the adessive plus on.",
+   "example": "Minulla on kaksi veljeä.",
+   "example_en": "I have two brothers.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "owner in adessive (minulla, sinulla, hänellä, meillä, teillä, heillä) + on",
+   "mistakes": [
+    {
+     "wrong": "Minä on kaksi siskoa.",
+     "right": "Minulla on kaksi siskoa."
+    },
+    {
+     "wrong": "Sinä on koira.",
+     "right": "Sinulla on koira."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hänellä on punainen auto.",
+     "en": "She has a red car."
+    },
+    {
+     "s": "Meillä on iso koti.",
+     "en": "We have a big home."
+    }
+   ]
+  },
+  {
+   "id": "minulla-ei-ole",
+   "level": "A1",
+   "area": "negation",
+   "name": "Negative possession with ei ole",
+   "can_do_en": "Can say what I do not have using ei ole and a partitive object.",
+   "example": "Minulla ei ole autoa.",
+   "example_en": "I do not have a car.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "owner (adessive) + ei ole + partitive",
+   "mistakes": [
+    {
+     "wrong": "Minulla en ole rahaa.",
+     "right": "Minulla ei ole rahaa."
+    },
+    {
+     "wrong": "Hänellä ei ole aika.",
+     "right": "Hänellä ei ole aikaa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Meillä ei ole koiraa.",
+     "en": "We do not have a dog."
+    },
+    {
+     "s": "Teillä ei ole lippuja.",
+     "en": "You do not have tickets."
+    }
+   ]
+  },
+  {
+   "id": "existential-sentence",
+   "level": "A1",
+   "area": "existential",
+   "name": "Existential sentences (Huoneessa on pöytä)",
+   "can_do_en": "Can describe what exists in a place with the place first and a singular on.",
+   "example": "Huoneessa on pöytä.",
+   "example_en": "There is a table in the room.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "place (local case) + on + thing",
+   "mistakes": [
+    {
+     "wrong": "Kadulla ovat kolme autoa.",
+     "right": "Kadulla on kolme autoa."
+    },
+    {
+     "wrong": "Pihalla ovat lapsia.",
+     "right": "Pihalla on lapsia."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Pöydällä on kirja.",
+     "en": "There is a book on the table."
+    },
+    {
+     "s": "Kaupassa on paljon ihmisiä.",
+     "en": "There are many people in the shop."
+    }
+   ]
+  },
+  {
+   "id": "adjective-attributive-agreement",
+   "level": "A1",
+   "area": "adjective",
+   "name": "Adjective agreement before a noun",
+   "can_do_en": "Can match an adjective with its noun in number when it stands before the noun.",
+   "example": "Punainen auto on kallis.",
+   "example_en": "The red car is expensive.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "adjective + noun, both in the same number and case (punainen auto, punaiset autot)",
+   "mistakes": [
+    {
+     "wrong": "Punainen autot ovat kalliita.",
+     "right": "Punaiset autot ovat kalliita."
+    },
+    {
+     "wrong": "Hyvä ystävät tulevat.",
+     "right": "Hyvät ystävät tulevat."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Iso talo on vanha.",
+     "en": "The big house is old."
+    },
+    {
+     "s": "Pienet lapset leikkivät.",
+     "en": "The small children play."
+    }
+   ]
+  },
+  {
+   "id": "adjective-predicate-plural-partitive",
+   "level": "A1",
+   "area": "adjective",
+   "name": "Plural predicate adjective in the partitive",
+   "can_do_en": "Can describe several things with olla and an adjective in the partitive plural.",
+   "example": "Talot ovat vanhoja.",
+   "example_en": "The houses are old.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "plural subject + ovat + adjective stem + -ia/-iä/-oja/-öjä",
+   "mistakes": [
+    {
+     "wrong": "Kengät ovat uusi.",
+     "right": "Kengät ovat uusia."
+    },
+    {
+     "wrong": "Lapset ovat iloinen.",
+     "right": "Lapset ovat iloisia."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kirjat ovat uusia.",
+     "en": "The books are new."
+    },
+    {
+     "s": "Omenat ovat makeita.",
+     "en": "The apples are sweet."
+    }
+   ]
+  },
+  {
+   "id": "time-of-day-adessive",
+   "level": "A1",
+   "area": "adverb",
+   "name": "Parts of the day (aamulla, illalla)",
+   "can_do_en": "Can say when in the day something happens with aamulla, päivällä, illalla and yöllä.",
+   "example": "Aamulla juon kahvia.",
+   "example_en": "In the morning I drink coffee.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "aamu/ilta/yö + -lla/-llä",
+   "mistakes": [
+    {
+     "wrong": "Aamussa luen lehteä.",
+     "right": "Aamulla luen lehteä."
+    },
+    {
+     "wrong": "Illassa menen kotiin.",
+     "right": "Illalla menen kotiin."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Yöllä minä nukun.",
+     "en": "At night I sleep."
+    },
+    {
+     "s": "Päivällä olen töissä.",
+     "en": "During the day I am at work."
+    }
+   ]
+  },
+  {
+   "id": "imperative-singular",
+   "level": "A1",
+   "area": "imperative",
+   "name": "Imperative (singular, you)",
+   "can_do_en": "Can give a simple instruction to one person with the imperative stem.",
+   "example": "Puhu hitaasti!",
+   "example_en": "Speak slowly!",
+   "tenses": [],
+   "lessons": [],
+   "formula": "verb stem without personal ending (puhu, tule, ota)",
+   "mistakes": [
+    {
+     "wrong": "Tulla tänne!",
+     "right": "Tule tänne!"
+    },
+    {
+     "wrong": "Puhua kovempaa!",
+     "right": "Puhu kovempaa!"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Istu tässä.",
+     "en": "Sit here."
+    },
+    {
+     "s": "Ota kahvia.",
+     "en": "Have some coffee."
+    }
+   ]
+  },
+  {
+   "id": "imperative-negative-ala",
+   "level": "A1",
+   "area": "imperative",
+   "name": "Negative imperative with älä",
+   "can_do_en": "Can tell someone not to do something with älä and the bare stem.",
+   "example": "Älä mene sinne!",
+   "example_en": "Do not go there!",
+   "tenses": [],
+   "lessons": [],
+   "formula": "älä + verb stem",
+   "mistakes": [
+    {
+     "wrong": "Ei tule tänne!",
+     "right": "Älä tule tänne!"
+    },
+    {
+     "wrong": "Älä syöt kakkua.",
+     "right": "Älä syö kakkua."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Älä unohda avainta.",
+     "en": "Do not forget the key."
+    },
+    {
+     "s": "Älä puhu nyt.",
+     "en": "Do not talk now."
+    }
+   ]
+  },
+  {
+   "id": "imperative-plural",
+   "level": "A1",
+   "area": "imperative",
+   "name": "Imperative (plural, you all)",
+   "can_do_en": "Can give an instruction to several people with -kaa/-kää.",
+   "example": "Tulkaa tänne!",
+   "example_en": "Come here!",
+   "tenses": [],
+   "lessons": [],
+   "formula": "verb stem + -kaa/-kää",
+   "mistakes": [
+    {
+     "wrong": "Tule tänne, lapset!",
+     "right": "Tulkaa tänne, lapset!"
+    },
+    {
+     "wrong": "Istuu tähän, lapset!",
+     "right": "Istukaa tähän, lapset!"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Istukaa tähän.",
+     "en": "Sit down here, everyone."
+    },
+    {
+     "s": "Odottakaa hetki.",
+     "en": "Wait a moment, everyone."
+    }
+   ]
+  },
+  {
+   "id": "polite-request-saisinko",
+   "level": "A1",
+   "area": "register",
+   "name": "Polite requests with saisinko and voisitko",
+   "can_do_en": "Can ask politely for something or for help with fixed polite forms.",
+   "example": "Saisinko vettä, kiitos?",
+   "example_en": "May I have some water, please?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Saisinko + partitive; Voisitko/Voitteko + infinitive",
+   "mistakes": [
+    {
+     "wrong": "Saisin kahvia, kiitos?",
+     "right": "Saisinko kahvia, kiitos?"
+    },
+    {
+     "wrong": "Saisinko lasku, kiitos?",
+     "right": "Saisinko laskun, kiitos?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Voisitko avata oven, kiitos?",
+     "en": "Could you open the door, please?"
+    },
+    {
+     "s": "Anteeksi, voitteko auttaa minua?",
+     "en": "Excuse me, could you help me?"
+    }
+   ]
+  },
+  {
+   "id": "adjective-before-noun-order",
+   "level": "A1",
+   "area": "word-order",
+   "name": "Adjective before the noun",
+   "can_do_en": "Can place the adjective in front of the noun it describes.",
+   "example": "Minulla on uusi auto.",
+   "example_en": "I have a new car.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "adjective + noun (never noun + adjective)",
+   "mistakes": [
+    {
+     "wrong": "Minulla on koira pieni.",
+     "right": "Minulla on pieni koira."
+    },
+    {
+     "wrong": "Hän asuu talossa isossa.",
+     "right": "Hän asuu isossa talossa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Näen vanhan talon.",
+     "en": "I see an old house."
+    },
+    {
+     "s": "Hän asuu pienessä kaupungissa.",
+     "en": "She lives in a small town."
+    }
+   ]
+  },
+  {
+   "id": "gradation-nouns",
+   "level": "A1",
+   "area": "noun",
+   "name": "Consonant gradation in nouns",
+   "can_do_en": "Can change strong stems to weak ones in nouns before case endings such as kauppa to kaupassa.",
+   "example": "Olen kaupassa.",
+   "example_en": "I am in the shop.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "pp>p, kk>k, tt>t, t>d, nk>ng before a closed syllable",
+   "mistakes": [
+    {
+     "wrong": "Olen nyt kauppassa.",
+     "right": "Olen nyt kaupassa."
+    },
+    {
+     "wrong": "Kirjat ovat laukkussa.",
+     "right": "Kirjat ovat laukussa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Lapset ovat kadulla.",
+     "en": "The children are on the street."
+    },
+    {
+     "s": "Keitto on padassa.",
+     "en": "The soup is in the pot."
+    }
+   ]
+  },
+  {
+   "id": "gradation-verbs",
+   "level": "A1",
+   "area": "verb-type",
+   "name": "Consonant gradation in verbs",
+   "can_do_en": "Can use the right strong or weak consonant in verbs like ottaa, pitää and tavata.",
+   "example": "Minä otan kahvia.",
+   "example_en": "I take coffee.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "ottaa → otan, pitää → pidän, tavata → tapaan",
+   "mistakes": [
+    {
+     "wrong": "Minä ottan teetä.",
+     "right": "Minä otan teetä."
+    },
+    {
+     "wrong": "Minä tavaan ystävän.",
+     "right": "Minä tapaan ystävän."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Me luemme kirjaa.",
+     "en": "We read a book."
+    },
+    {
+     "s": "Pidän kahvista.",
+     "en": "I like coffee."
+    }
+   ]
+  },
+  {
+   "id": "nominative-plural-t",
+   "level": "A1",
+   "area": "noun",
+   "name": "Nominative plural in -t",
+   "can_do_en": "Can form the plural of simple nouns and use it as a subject with a plural verb.",
+   "example": "Kirjat ovat pöydällä.",
+   "example_en": "The books are on the table.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "noun stem + -t (kirja → kirjat, lapsi → lapset)",
+   "mistakes": [
+    {
+     "wrong": "Lapsi ovat kotona.",
+     "right": "Lapset ovat kotona."
+    },
+    {
+     "wrong": "Kissa juovat maitoa.",
+     "right": "Kissat juovat maitoa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Lapset leikkivät pihalla.",
+     "en": "The children play in the yard."
+    },
+    {
+     "s": "Ystävät tulevat huomenna.",
+     "en": "The friends come tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "possessive-suffixes-pronouns",
+   "level": "A1",
+   "area": "possessive",
+   "name": "Possessive pronouns with suffixes",
+   "can_do_en": "Can say my, your and his or her with the genitive pronoun plus a possessive suffix.",
+   "example": "Tämä on minun kirjani.",
+   "example_en": "This is my book.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "minun + noun-ni, sinun + noun-si, hänen + noun-nsa/-nsä, meidän + noun-mme, teidän + noun-nne",
+   "mistakes": [
+    {
+     "wrong": "Tämä on minun puhelin.",
+     "right": "Tämä on minun puhelimeni."
+    },
+    {
+     "wrong": "Sinun äiti on kotona.",
+     "right": "Sinun äitisi on kotona."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hänen veljensä asuu Turussa.",
+     "en": "His brother lives in Turku."
+    },
+    {
+     "s": "Meidän koulumme on iso.",
+     "en": "Our school is big."
+    }
+   ]
+  },
+  {
+   "id": "demonstratives-tama-se",
+   "level": "A1",
+   "area": "pronoun",
+   "name": "Demonstratives tämä, tuo, se",
+   "can_do_en": "Can point out near and far things with tämä, tuo, se and their plurals.",
+   "example": "Tämä on koira.",
+   "example_en": "This is a dog.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "tämä/nämä (near), tuo/nuo (far), se/ne (it/they)",
+   "mistakes": [
+    {
+     "wrong": "Tämä ovat kirjat.",
+     "right": "Nämä ovat kirjat."
+    },
+    {
+     "wrong": "Nuo on auto.",
+     "right": "Tuo on auto."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Tuo talo on vanha.",
+     "en": "That house is old."
+    },
+    {
+     "s": "Nämä lapset ovat iloisia.",
+     "en": "These children are happy."
+    }
+   ]
+  },
+  {
+   "id": "conjunctions-ja-mutta-koska",
+   "level": "A1",
+   "area": "conjunction",
+   "name": "Conjunctions ja, mutta, vai, koska",
+   "can_do_en": "Can link two simple clauses with ja, mutta, vai and koska.",
+   "example": "Juon kahvia, mutta en syö leipää.",
+   "example_en": "I drink coffee, but I do not eat bread.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "clause + ja/mutta/vai/koska + clause (with its own verb)",
+   "mistakes": [
+    {
+     "wrong": "Juon kahvia, mutta minä ei juo teetä.",
+     "right": "Juon kahvia, mutta en juo teetä."
+    },
+    {
+     "wrong": "Menen kotiin, koska väsynyt.",
+     "right": "Menen kotiin, koska olen väsynyt."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Minä asun Turussa ja sinä asut Tampereella.",
+     "en": "I live in Turku and you live in Tampere."
+    },
+    {
+     "s": "Haluatko kahvia vai teetä?",
+     "en": "Do you want coffee or tea?"
+    }
+   ]
+  },
+  {
+   "id": "object-pronouns-partitive",
+   "level": "A1",
+   "area": "pronoun",
+   "name": "Pronoun objects in the partitive",
+   "can_do_en": "Can use minua, sinua, häntä, meitä as objects with verbs like rakastaa and auttaa.",
+   "example": "Rakastan sinua.",
+   "example_en": "I love you.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "minua, sinua, häntä, meitä, teitä, heitä",
+   "mistakes": [
+    {
+     "wrong": "Kaipaan sinu.",
+     "right": "Kaipaan sinua."
+    },
+    {
+     "wrong": "Hän auttaa minä.",
+     "right": "Hän auttaa minua."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Opettaja auttaa meitä.",
+     "en": "The teacher helps us."
+    },
+    {
+     "s": "Ystäväni kutsuu minua.",
+     "en": "My friend calls me."
+    }
+   ]
+  },
+  {
+   "id": "past-type1-puhua",
+   "level": "A2",
+   "area": "past",
+   "name": "Past tense of type 1 verbs (puhua, puhui)",
+   "can_do_en": "Can say what happened yesterday using type 1 verbs in the past tense.",
+   "example": "Eilen puhuin pitkään puhelimessa.",
+   "example_en": "Yesterday I talked for a long time on the phone.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Present stem + -i- + personal ending: puhu-i-n, puhu-i-t, puhu-i, puhu-i-mme, puhu-i-tte, puhu-i-vat; a stem-final -a/-ä/-e usually drops before -i- (osta- > ostin)",
+   "mistakes": [
+    {
+     "wrong": "Eilen me puhui puhelimessa.",
+     "right": "Eilen me puhuimme puhelimessa."
+    },
+    {
+     "wrong": "Hän puhuin suomea.",
+     "right": "Hän puhui suomea."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Isä osti kaupasta leipää ja maitoa.",
+     "en": "Dad bought bread and milk from the shop."
+    },
+    {
+     "s": "Opettaja kysyi minulta jotain.",
+     "en": "The teacher asked me something."
+    }
+   ]
+  },
+  {
+   "id": "past-type2-syoda",
+   "level": "A2",
+   "area": "past",
+   "name": "Past tense of type 2 verbs (syödä, söi)",
+   "can_do_en": "Can use the past forms of syödä, juoda and tuoda correctly.",
+   "example": "Söimme illallista kello kuusi.",
+   "example_en": "We ate dinner at six o'clock.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Drop -da/-dä, shorten the vowel (yö > ö, uo > o), add -i-: syödä > söin, juoda > join, tuoda > toin",
+   "mistakes": [
+    {
+     "wrong": "Minä syöin leipää.",
+     "right": "Minä söin leipää."
+    },
+    {
+     "wrong": "He juoivat kahvia.",
+     "right": "He joivat kahvia."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Join aamulla kupin teetä.",
+     "en": "In the morning I drank a cup of tea."
+    },
+    {
+     "s": "Hän toi kukkia kotiin.",
+     "en": "She brought flowers home."
+    }
+   ]
+  },
+  {
+   "id": "past-type3-menna",
+   "level": "A2",
+   "area": "past",
+   "name": "Past tense of type 3 verbs (mennä, meni)",
+   "can_do_en": "Can describe movement in the past with verbs such as mennä, tulla and juosta.",
+   "example": "Menin eilen töihin bussilla.",
+   "example_en": "Yesterday I went to work by bus.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb stem (mene-, tule-, juokse-) + -i- + ending: menin, tulin, juoksin",
+   "mistakes": [
+    {
+     "wrong": "Hän tulli myöhään kotiin.",
+     "right": "Hän tuli myöhään kotiin."
+    },
+    {
+     "wrong": "Minä menni kauppaan.",
+     "right": "Minä menin kauppaan."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Juoksin puistossa melkein tunnin.",
+     "en": "I ran in the park for almost an hour."
+    },
+    {
+     "s": "Bussi tuli viisi minuuttia myöhässä.",
+     "en": "The bus came five minutes late."
+    }
+   ]
+  },
+  {
+   "id": "past-type4-6-haluta",
+   "level": "A2",
+   "area": "past",
+   "name": "Past tense of types 4-6 (haluta, tarvita, vanheta)",
+   "can_do_en": "Can form the past tense of verbs like haluta, tarvita and vanheta.",
+   "example": "Halusin ostaa uuden puhelimen.",
+   "example_en": "I wanted to buy a new phone.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Type 4 -ta/-tä > -si- (halusin, tapasin); type 5 -ita > -itsi- (tarvitsin); type 6 -eta > -eni- (vanhenin, lämpeni)",
+   "mistakes": [
+    {
+     "wrong": "Tarvitin apua.",
+     "right": "Tarvitsin apua."
+    },
+    {
+     "wrong": "Hän haluti kahvia.",
+     "right": "Hän halusi kahvia."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ilma lämpeni nopeasti iltapäivällä.",
+     "en": "The weather got warmer quickly in the afternoon."
+    },
+    {
+     "s": "Tapasimme ystäviä kaupungilla.",
+     "en": "We met friends in town."
+    }
+   ]
+  },
+  {
+   "id": "past-olla-olin",
+   "level": "A2",
+   "area": "past",
+   "name": "Past tense of olla (olin, oli, olivat)",
+   "can_do_en": "Can say where you were or what there was with olin, oli and olivat.",
+   "example": "Eilen olin kotona koko päivän.",
+   "example_en": "Yesterday I was at home all day.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "olla > oli- + ending: olin, olit, oli, olimme, olitte, olivat; minulla oli = I had",
+   "mistakes": [
+    {
+     "wrong": "Eilen minä oli kotona.",
+     "right": "Eilen minä olin kotona."
+    },
+    {
+     "wrong": "Lapset oli koulussa.",
+     "right": "Lapset olivat koulussa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Meillä oli viime kesänä kaunis loma.",
+     "en": "We had a lovely holiday last summer."
+    },
+    {
+     "s": "Missä sinä olit eilen illalla?",
+     "en": "Where were you yesterday evening?"
+    }
+   ]
+  },
+  {
+   "id": "past-negative-participle",
+   "level": "A2",
+   "area": "negation",
+   "name": "Negative past (en puhunut)",
+   "can_do_en": "Can say what did not happen with the negative verb and the past participle.",
+   "example": "En nähnyt sinua eilen.",
+   "example_en": "I did not see you yesterday.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Negative verb (en/et/ei/emme/ette/eivät) + past participle -nut/-nyt (plural -neet): puhunut, mennyt, tullut",
+   "mistakes": [
+    {
+     "wrong": "En näin häntä eilen.",
+     "right": "En nähnyt häntä eilen."
+    },
+    {
+     "wrong": "Me emme menivät kouluun.",
+     "right": "Me emme menneet kouluun."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hän ei soittanut minulle.",
+     "en": "He did not call me."
+    },
+    {
+     "s": "Emme ostaneet mitään kaupasta.",
+     "en": "We did not buy anything from the shop."
+    }
+   ]
+  },
+  {
+   "id": "perfect-olen-puhunut",
+   "level": "A2",
+   "area": "perfect",
+   "name": "Perfect tense (olen puhunut)",
+   "can_do_en": "Can talk about experiences and results so far with the perfect tense.",
+   "example": "Olen asunut Suomessa kaksi vuotta.",
+   "example_en": "I have lived in Finland for two years.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "olla (present) + past participle: olen/olet/on/olemme/olette/ovat + -nut/-nyt (plural -neet)",
+   "mistakes": [
+    {
+     "wrong": "Olen asuin Turussa kolme vuotta.",
+     "right": "Olen asunut Turussa kolme vuotta."
+    },
+    {
+     "wrong": "He ovat ostanut uuden auton.",
+     "right": "He ovat ostaneet uuden auton."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Oletko koskaan käynyt Lapissa?",
+     "en": "Have you ever been to Lapland?"
+    },
+    {
+     "s": "Olemme jo syöneet.",
+     "en": "We have already eaten."
+    }
+   ]
+  },
+  {
+   "id": "translative-ksi",
+   "level": "A2",
+   "area": "case",
+   "name": "Translative -ksi (becoming)",
+   "can_do_en": "Can say what something becomes or is turned into with the translative.",
+   "example": "Vesi muuttui jääksi yöllä.",
+   "example_en": "The water turned into ice during the night.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Stem + -ksi: opettaja > opettajaksi, sininen > siniseksi, jää > jääksi",
+   "mistakes": [
+    {
+     "wrong": "Hän haluaa tulla lääkäri.",
+     "right": "Hän haluaa tulla lääkäriksi."
+    },
+    {
+     "wrong": "Maalasimme seinän sininen.",
+     "right": "Maalasimme seinän siniseksi."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hän valmistui opettajaksi viime keväänä.",
+     "en": "She qualified as a teacher last spring."
+    },
+    {
+     "s": "Lapsi kasvoi isoksi nopeasti.",
+     "en": "The child grew big quickly."
+    }
+   ]
+  },
+  {
+   "id": "essive-na",
+   "level": "A2",
+   "area": "case",
+   "name": "Essive -na/-nä (as, in the role of)",
+   "can_do_en": "Can say in what role someone acts, or on which weekday, with the essive.",
+   "example": "Työskentelen sairaanhoitajana sairaalassa.",
+   "example_en": "I work as a nurse in a hospital.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Stem + -na/-nä: opettaja > opettajana, lapsi > lapsena, maanantai > maanantaina",
+   "mistakes": [
+    {
+     "wrong": "Hän työskentelee opettaja koulussa.",
+     "right": "Hän työskentelee opettajana koulussa."
+    },
+    {
+     "wrong": "Tapaamme maanantai.",
+     "right": "Tapaamme maanantaina."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Lapsena asuin maalla.",
+     "en": "As a child I lived in the countryside."
+    },
+    {
+     "s": "Hän toimi oppaana kesällä.",
+     "en": "He worked as a guide in the summer."
+    }
+   ]
+  },
+  {
+   "id": "kanssa-genitive",
+   "level": "A2",
+   "area": "postposition",
+   "name": "Kanssa (with) after the genitive",
+   "can_do_en": "Can say who you do things with using the genitive plus kanssa.",
+   "example": "Menen elokuviin ystäväni kanssa.",
+   "example_en": "I am going to the cinema with my friend.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Genitive + kanssa: ystävän kanssa, opettajan kanssa; pronouns: kanssani, kanssasi, kanssamme",
+   "mistakes": [
+    {
+     "wrong": "Menen elokuviin ystävä kanssa.",
+     "right": "Menen elokuviin ystävän kanssa."
+    },
+    {
+     "wrong": "Tule minun kanssa kahville.",
+     "right": "Tule kanssani kahville."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Puhuin opettajan kanssa eilen.",
+     "en": "I spoke with the teacher yesterday."
+    },
+    {
+     "s": "Lapset leikkivät koirien kanssa pihalla.",
+     "en": "The children play with the dogs in the yard."
+    }
+   ]
+  },
+  {
+   "id": "object-total-partial",
+   "level": "A2",
+   "area": "case",
+   "name": "Total object vs partial object",
+   "can_do_en": "Can choose between a finished action and an unfinished one with total and partial objects.",
+   "example": "Luin kirjan loppuun eilen.",
+   "example_en": "I read the book to the end yesterday.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Finished result: object in genitive -n (singular) or nominative -t (plural); ongoing or unfinished action, or feelings: partitive",
+   "mistakes": [
+    {
+     "wrong": "Join eilen kahvi.",
+     "right": "Join eilen kahvin."
+    },
+    {
+     "wrong": "Hän rakastaa lapsen.",
+     "right": "Hän rakastaa lasta."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Rakensimme talon yhdessä kesässä.",
+     "en": "We built a house in one summer."
+    },
+    {
+     "s": "Rakennamme taloa vielä.",
+     "en": "We are still building the house."
+    }
+   ]
+  },
+  {
+   "id": "object-pronoun-accusative",
+   "level": "A2",
+   "area": "pronoun",
+   "name": "Personal pronoun objects (minut, sinut, hänet)",
+   "can_do_en": "Can use minut, sinut, hänet, meidät, teidät and heidät as whole objects.",
+   "example": "Näin hänet eilen kaupassa.",
+   "example_en": "I saw him yesterday in the shop.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "minä > minut, sinä > sinut, hän > hänet, me > meidät, te > teidät, he > heidät; partial: minua, sinua, häntä, meitä, teitä, heitä",
+   "mistakes": [
+    {
+     "wrong": "Näin hän eilen bussissa.",
+     "right": "Näin hänet eilen bussissa."
+    },
+    {
+     "wrong": "Kutsun sinun juhliin.",
+     "right": "Kutsun sinut juhliin."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Opettaja tuntee meidät hyvin.",
+     "en": "The teacher knows us well."
+    },
+    {
+     "s": "Odotan sinua asemalla.",
+     "en": "I am waiting for you at the station."
+    }
+   ]
+  },
+  {
+   "id": "object-nominative-imperative",
+   "level": "A2",
+   "area": "case",
+   "name": "Nominative object after imperatives and necessity",
+   "can_do_en": "Can give commands and say what has to be done with a nominative object.",
+   "example": "Osta leipä ja maito kaupasta!",
+   "example_en": "Buy bread and milk from the shop!",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Imperative or genitive + täytyy/pitää + infinitive: total object stays nominative: osta leipä, minun täytyy ostaa leipä",
+   "mistakes": [
+    {
+     "wrong": "Osta leivän kaupasta!",
+     "right": "Osta leipä kaupasta!"
+    },
+    {
+     "wrong": "Minun täytyy maksaa laskun.",
+     "right": "Minun täytyy maksaa lasku."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sulje ovi, kiitos.",
+     "en": "Close the door, please."
+    },
+    {
+     "s": "Meidän pitää siivota huone.",
+     "en": "We have to clean the room."
+    }
+   ]
+  },
+  {
+   "id": "partitive-plural",
+   "level": "A2",
+   "area": "partitive",
+   "name": "Partitive plural (omenoita, kenkiä)",
+   "can_do_en": "Can name several unspecified things with the partitive plural.",
+   "example": "Ostin kaupasta omenoita ja banaaneja.",
+   "example_en": "I bought apples and bananas from the shop.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Plural stem + -a/-ä/-ta/-tä: omena > omenoita, kenkä > kenkiä, lapsi > lapsia, kala > kaloja",
+   "mistakes": [
+    {
+     "wrong": "Syön omenaita joka päivä.",
+     "right": "Syön omenoita joka päivä."
+    },
+    {
+     "wrong": "Hän rakastaa koiriä.",
+     "right": "Hän rakastaa koiria."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Meillä on ystäviä kaikkialla.",
+     "en": "We have friends everywhere."
+    },
+    {
+     "s": "Kaupassa on halpoja kenkiä.",
+     "en": "There are cheap shoes in the shop."
+    }
+   ]
+  },
+  {
+   "id": "plural-nominative-t",
+   "level": "A2",
+   "area": "noun",
+   "name": "Nominative plural -t",
+   "can_do_en": "Can form the nominative plural, including words ending in -nen and -i.",
+   "example": "Naiset odottavat bussia pysäkillä.",
+   "example_en": "The women are waiting for the bus at the stop.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Stem + -t: kirja > kirjat; -nen > -set: nainen > naiset; -i > -et: kieli > kielet",
+   "mistakes": [
+    {
+     "wrong": "Nainet odottavat bussia.",
+     "right": "Naiset odottavat bussia."
+    },
+    {
+     "wrong": "Suomalainet puhuvat hiljaa.",
+     "right": "Suomalaiset puhuvat hiljaa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kirjat ovat pöydällä.",
+     "en": "The books are on the table."
+    },
+    {
+     "s": "Kielet ovat kiinnostavia.",
+     "en": "Languages are interesting."
+    }
+   ]
+  },
+  {
+   "id": "plural-oblique-stem",
+   "level": "A2",
+   "area": "noun",
+   "name": "Plural stem in -i- (taloissa, kaduilla)",
+   "can_do_en": "Can use inessive, adessive and allative forms in the plural.",
+   "example": "Kaduilla kävelee paljon ihmisiä.",
+   "example_en": "Many people walk on the streets.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Plural stem with -i-/-oi-/-ei- before case endings: talo > taloissa, katu > kaduilla, lapsi > lapsille, kauppa > kaupoissa",
+   "mistakes": [
+    {
+     "wrong": "Katuilla on paljon ihmisiä.",
+     "right": "Kaduilla on paljon ihmisiä."
+    },
+    {
+     "wrong": "Talosissa asuu paljon ihmisiä.",
+     "right": "Taloissa asuu paljon ihmisiä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Pöydillä on kynttilöitä.",
+     "en": "There are candles on the tables."
+    },
+    {
+     "s": "Huoneissa on isoja ikkunoita.",
+     "en": "There are large windows in the rooms."
+    }
+   ]
+  },
+  {
+   "id": "adjective-agreement",
+   "level": "A2",
+   "area": "adjective",
+   "name": "Adjective agreement in case and number",
+   "can_do_en": "Can match adjectives to their nouns in case and number.",
+   "example": "Asumme pienessä mutta kauniissa kodissa.",
+   "example_en": "We live in a small but beautiful home.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Adjective takes the same case and number as its noun: pieni talo, pienessä talossa, pienissä taloissa",
+   "mistakes": [
+    {
+     "wrong": "Asumme pieni kodissa.",
+     "right": "Asumme pienessä kodissa."
+    },
+    {
+     "wrong": "Ostin uusi auton.",
+     "right": "Ostin uuden auton."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Isoissa kaupungeissa on paljon ihmisiä.",
+     "en": "In big cities there are many people."
+    },
+    {
+     "s": "Vanhat talot ovat kauniita.",
+     "en": "The old houses are beautiful."
+    }
+   ]
+  },
+  {
+   "id": "adverb-sti",
+   "level": "A2",
+   "area": "adverb",
+   "name": "Adverbs in -sti",
+   "can_do_en": "Can describe how something is done with adverbs formed with -sti.",
+   "example": "Hän puhuu suomea hitaasti ja selvästi.",
+   "example_en": "She speaks Finnish slowly and clearly.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Genitive stem of the adjective + -sti: hidas > hitaasti, nopea > nopeasti, kaunis > kauniisti; hyvä > hyvin",
+   "mistakes": [
+    {
+     "wrong": "Hän puhuu hidas.",
+     "right": "Hän puhuu hitaasti."
+    },
+    {
+     "wrong": "Hän laulaa kaunis.",
+     "right": "Hän laulaa kauniisti."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ajat liian nopeasti.",
+     "en": "You drive too fast."
+    },
+    {
+     "s": "Puhu rauhallisesti, kiitos.",
+     "en": "Please speak calmly."
+    }
+   ]
+  },
+  {
+   "id": "comparative-mpi",
+   "level": "A2",
+   "area": "comparison",
+   "name": "Comparative -mpi + kuin",
+   "can_do_en": "Can compare two things with the -mpi form and kuin.",
+   "example": "Tämä talo on isompi kuin tuo.",
+   "example_en": "This house is bigger than that one.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Genitive stem + -mpi: iso > isompi, pieni > pienempi, kylmä > kylmempi; irregular: hyvä > parempi, pitkä > pidempi",
+   "mistakes": [
+    {
+     "wrong": "Tämä auto on isomi kuin tuo.",
+     "right": "Tämä auto on isompi kuin tuo."
+    },
+    {
+     "wrong": "Sinä olet pitkä kuin minä.",
+     "right": "Sinä olet pidempi kuin minä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Helsinki on pienempi kuin Lontoo.",
+     "en": "Helsinki is smaller than London."
+    },
+    {
+     "s": "Tänään on lämpimämpää kuin eilen.",
+     "en": "It is warmer today than yesterday."
+    }
+   ]
+  },
+  {
+   "id": "comparative-partitive",
+   "level": "A2",
+   "area": "comparison",
+   "name": "Comparison with the partitive",
+   "can_do_en": "Can compare things using the partitive instead of kuin.",
+   "example": "Veljeni on minua pidempi.",
+   "example_en": "My brother is taller than me.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Partitive of the thing compared + comparative: minua pidempi = pidempi kuin minä",
+   "mistakes": [
+    {
+     "wrong": "Siskoni on minä pidempi.",
+     "right": "Siskoni on minua pidempi."
+    },
+    {
+     "wrong": "Hän on sisko nuorempi.",
+     "right": "Hän on siskoa nuorempi."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Äiti on isää nuorempi.",
+     "en": "Mother is younger than father."
+    },
+    {
+     "s": "Kirja on elokuvaa parempi.",
+     "en": "The book is better than the film."
+    }
+   ]
+  },
+  {
+   "id": "superlative-in",
+   "level": "A2",
+   "area": "comparison",
+   "name": "Superlative -in",
+   "can_do_en": "Can say what is the biggest, best or fastest with the superlative.",
+   "example": "Tämä on kaupungin paras ravintola.",
+   "example_en": "This is the best restaurant in the city.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Genitive stem + -in: nopea > nopein, suuri > suurin, lämmin > lämpimin; hyvä > paras",
+   "mistakes": [
+    {
+     "wrong": "Hän on luokan nopeinen juoksija.",
+     "right": "Hän on luokan nopein juoksija."
+    },
+    {
+     "wrong": "Tämä on kaikkein hyvä kahvila.",
+     "right": "Tämä on kaikkein paras kahvila."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Suomen suurin kaupunki on Helsinki.",
+     "en": "Finland's biggest city is Helsinki."
+    },
+    {
+     "s": "Kesä on vuoden lämpimin aika.",
+     "en": "Summer is the warmest time of the year."
+    }
+   ]
+  },
+  {
+   "id": "possessive-suffix-intro",
+   "level": "A2",
+   "area": "possessive",
+   "name": "Possessive suffixes (kirjani, kirjasi)",
+   "can_do_en": "Can say my, your and his or her things by adding possessive suffixes.",
+   "example": "Minun veljeni asuu Turussa.",
+   "example_en": "My brother lives in Turku.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Noun stem + -ni/-si/-nsa/-mme/-nne/-nsa after minun/sinun/hänen/meidän/teidän/heidän: kirjani, kirjasi, kirjansa",
+   "mistakes": [
+    {
+     "wrong": "Tämä on sinun kirjani.",
+     "right": "Tämä on sinun kirjasi."
+    },
+    {
+     "wrong": "Meidän kotini on pieni.",
+     "right": "Meidän kotimme on pieni."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Missä on sinun puhelimesi?",
+     "en": "Where is your phone?"
+    },
+    {
+     "s": "Heidän talonsa on vanha.",
+     "en": "Their house is old."
+    }
+   ]
+  },
+  {
+   "id": "postposition-place-genitive",
+   "level": "A2",
+   "area": "postposition",
+   "name": "Place postpositions with the genitive",
+   "can_do_en": "Can say where something is relative to another thing with postpositions such as alla and takana.",
+   "example": "Kissa nukkuu sängyn alla.",
+   "example_en": "The cat sleeps under the bed.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Genitive + alla/päällä/edessä/takana/vieressä/sisällä/välissä",
+   "mistakes": [
+    {
+     "wrong": "Koira nukkuu pöytä alla.",
+     "right": "Koira nukkuu pöydän alla."
+    },
+    {
+     "wrong": "Auto on talo edessä.",
+     "right": "Auto on talon edessä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kauppa on koulun vieressä.",
+     "en": "The shop is next to the school."
+    },
+    {
+     "s": "Puhelin on laukun sisällä.",
+     "en": "The phone is inside the bag."
+    }
+   ]
+  },
+  {
+   "id": "postposition-three-way",
+   "level": "A2",
+   "area": "postposition",
+   "name": "Rest, to and from: alla, alle, alta",
+   "can_do_en": "Can express rest, motion towards and motion away with alla, alle and alta.",
+   "example": "Kissa meni sängyn alle.",
+   "example_en": "The cat went under the bed.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Genitive + alla/päällä (where) - alle/päälle (to where) - alta/päältä (from where)",
+   "mistakes": [
+    {
+     "wrong": "Pallo meni sohvan alla.",
+     "right": "Pallo meni sohvan alle."
+    },
+    {
+     "wrong": "Löysin avaimen sohvan alla.",
+     "right": "Löysin avaimen sohvan alta."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Lapset istuvat puun alla.",
+     "en": "The children are sitting under the tree."
+    },
+    {
+     "s": "Kissa tuli sängyn alta.",
+     "en": "The cat came out from under the bed."
+    }
+   ]
+  },
+  {
+   "id": "conditional-polite-request",
+   "level": "A2",
+   "area": "conditional",
+   "name": "Polite requests (haluaisin, voisitko)",
+   "can_do_en": "Can make polite requests in shops and cafes with the conditional.",
+   "example": "Haluaisin kupin kahvia ja korvapuustin.",
+   "example_en": "I would like a cup of coffee and a cinnamon bun.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb stem + -isi- + ending: haluaisin, voisin, saisin; questions: voisitko, saisinko",
+   "mistakes": [
+    {
+     "wrong": "Haluisin kupin kahvia.",
+     "right": "Haluaisin kupin kahvia."
+    },
+    {
+     "wrong": "Voisitko auta minua?",
+     "right": "Voisitko auttaa minua?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Voisitko sulkea ikkunan?",
+     "en": "Could you close the window?"
+    },
+    {
+     "s": "Saisinko laskun?",
+     "en": "Could I have the bill?"
+    }
+   ]
+  },
+  {
+   "id": "conditional-jos",
+   "level": "A2",
+   "area": "conditional",
+   "name": "Jos + conditional (if I had)",
+   "can_do_en": "Can say what you would do if things were different with jos and the conditional.",
+   "example": "Jos minulla olisi aikaa, matkustaisin Italiaan.",
+   "example_en": "If I had time, I would travel to Italy.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Jos + clause in conditional (-isi-), comma, main clause in conditional",
+   "mistakes": [
+    {
+     "wrong": "Jos minulla on rahaa, ostaisin auton.",
+     "right": "Jos minulla olisi rahaa, ostaisin auton."
+    },
+    {
+     "wrong": "Jos olisin rikas ostan talon.",
+     "right": "Jos olisin rikas, ostaisin talon."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Jos sataisi, jäisimme kotiin.",
+     "en": "If it rained, we would stay at home."
+    },
+    {
+     "s": "Jos osaisin soittaa, ostaisin kitaran.",
+     "en": "If I could play, I would buy a guitar."
+    }
+   ]
+  },
+  {
+   "id": "modal-voida-osata",
+   "level": "A2",
+   "area": "infinitive",
+   "name": "Can: voida and osata + infinitive",
+   "can_do_en": "Can say what you are able to do or know how to do with voida and osata.",
+   "example": "Osaan puhua vähän suomea.",
+   "example_en": "I can speak a little Finnish.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "voida (possibility) / osata (skill) + first infinitive: osata puhua, voida tulla",
+   "mistakes": [
+    {
+     "wrong": "Osaan puhun suomea.",
+     "right": "Osaan puhua suomea."
+    },
+    {
+     "wrong": "Voitko tulet huomenna?",
+     "right": "Voitko tulla huomenna?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Voimme tavata torstaina.",
+     "en": "We can meet on Thursday."
+    },
+    {
+     "s": "Hän osaa soittaa kitaraa.",
+     "en": "He can play the guitar."
+    }
+   ]
+  },
+  {
+   "id": "modal-taytyy-pitaa",
+   "level": "A2",
+   "area": "infinitive",
+   "name": "Must: minun täytyy, minun pitää",
+   "can_do_en": "Can say what you have to do with täytyy and pitää plus a genitive subject.",
+   "example": "Minun täytyy herätä aikaisin huomenna.",
+   "example_en": "I have to get up early tomorrow.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Genitive subject + täytyy/pitää (always 3rd person) + infinitive: minun täytyy mennä, hänen pitää odottaa",
+   "mistakes": [
+    {
+     "wrong": "Minä täytyy mennä kotiin.",
+     "right": "Minun täytyy mennä kotiin."
+    },
+    {
+     "wrong": "Hän pitää odottaa.",
+     "right": "Hänen pitää odottaa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sinun pitää odottaa vähän.",
+     "en": "You have to wait a little."
+    },
+    {
+     "s": "Meidän täytyy ostaa leipää.",
+     "en": "We have to buy some bread."
+    }
+   ]
+  },
+  {
+   "id": "modal-ei-tarvitse",
+   "level": "A2",
+   "area": "negation",
+   "name": "Not necessary: ei tarvitse",
+   "can_do_en": "Can say that something is not necessary with ei tarvitse.",
+   "example": "Sinun ei tarvitse tulla huomenna.",
+   "example_en": "You do not have to come tomorrow.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Genitive subject + ei tarvitse + infinitive; tarvitse never changes: teidän ei tarvitse odottaa",
+   "mistakes": [
+    {
+     "wrong": "Sinä ei tarvitse tulla.",
+     "right": "Sinun ei tarvitse tulla."
+    },
+    {
+     "wrong": "Teidän ei tarvitsee odottaa.",
+     "right": "Teidän ei tarvitse odottaa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Minun ei tarvitse maksaa mitään.",
+     "en": "I do not have to pay anything."
+    },
+    {
+     "s": "Meidän ei tarvitse kiirehtiä.",
+     "en": "We do not have to hurry."
+    }
+   ]
+  },
+  {
+   "id": "modal-haluta-aikoa",
+   "level": "A2",
+   "area": "infinitive",
+   "name": "Wanting and planning: haluta, aikoa, yrittää",
+   "can_do_en": "Can talk about wishes and plans with haluta, aikoa and yrittää.",
+   "example": "Aion matkustaa Suomeen ensi kesänä.",
+   "example_en": "I intend to travel to Finland next summer.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "haluta/aikoa/yrittää/toivoa + first infinitive; the finite verb agrees with the subject, the infinitive never changes",
+   "mistakes": [
+    {
+     "wrong": "Haluan opin suomea.",
+     "right": "Haluan oppia suomea."
+    },
+    {
+     "wrong": "Hän yrittää tulee ajoissa.",
+     "right": "Hän yrittää tulla ajoissa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Haluamme asua kaupungissa.",
+     "en": "We want to live in the city."
+    },
+    {
+     "s": "Yritän nukkua aikaisin.",
+     "en": "I try to sleep early."
+    }
+   ]
+  },
+  {
+   "id": "government-elative-pitaa",
+   "level": "A2",
+   "area": "case",
+   "name": "Verbs with the elative (pitää, puhua)",
+   "can_do_en": "Can say what you like or talk about with verbs that need the elative.",
+   "example": "Pidän kovasti musiikista.",
+   "example_en": "I like music a lot.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "pitää / haaveilla / puhua + elative -sta/-stä: pidän kahvista, puhumme työstä",
+   "mistakes": [
+    {
+     "wrong": "Pidän musiikki.",
+     "right": "Pidän musiikista."
+    },
+    {
+     "wrong": "Hän pitää kahvia.",
+     "right": "Hän pitää kahvista."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Lapset pitävät jäätelöstä.",
+     "en": "The children like ice cream."
+    },
+    {
+     "s": "Puhuimme eilen koulusta.",
+     "en": "We talked about school yesterday."
+    }
+   ]
+  },
+  {
+   "id": "government-partitive-verbs",
+   "level": "A2",
+   "area": "partitive",
+   "name": "Verbs with the partitive (odottaa, auttaa)",
+   "can_do_en": "Can use verbs such as odottaa and auttaa with a partitive object.",
+   "example": "Autan äitiä kotitöissä.",
+   "example_en": "I help my mother with the housework.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "odottaa / auttaa / rakastaa / kiittää + partitive: odotan bussia, autan sinua",
+   "mistakes": [
+    {
+     "wrong": "Autan isä keittiössä.",
+     "right": "Autan isää keittiössä."
+    },
+    {
+     "wrong": "Odotan bussi pysäkillä.",
+     "right": "Odotan bussia pysäkillä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Odotamme ystäviä asemalla.",
+     "en": "We are waiting for friends at the station."
+    },
+    {
+     "s": "Kiitän sinua avusta.",
+     "en": "I thank you for the help."
+    }
+   ]
+  },
+  {
+   "id": "government-allative-ablative",
+   "level": "A2",
+   "area": "local-case",
+   "name": "Giving and asking: allative and ablative",
+   "can_do_en": "Can say to whom you give and from whom you ask or receive.",
+   "example": "Annan lahjan veljelleni.",
+   "example_en": "I give a present to my brother.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "antaa / ostaa / kertoa + allative -lle (to whom); kysyä / pyytää / saada + ablative -lta (from whom)",
+   "mistakes": [
+    {
+     "wrong": "Annan kukat siskoni.",
+     "right": "Annan kukat siskolleni."
+    },
+    {
+     "wrong": "Kysyin opettaja neuvoa.",
+     "right": "Kysyin opettajalta neuvoa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ostin kukkia äidille.",
+     "en": "I bought flowers for mother."
+    },
+    {
+     "s": "Pyysin apua naapurilta.",
+     "en": "I asked the neighbour for help."
+    }
+   ]
+  },
+  {
+   "id": "government-illative-verbs",
+   "level": "A2",
+   "area": "local-case",
+   "name": "Verbs with the illative (tutustua, luottaa)",
+   "can_do_en": "Can use verbs such as tutustua and luottaa with an illative object.",
+   "example": "Tutustuin uuteen naapuriin viime viikolla.",
+   "example_en": "I got to know the new neighbour last week.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "tutustua / luottaa / uskoa / ihastua + illative: luotan sinuun, tutustun kaupunkiin",
+   "mistakes": [
+    {
+     "wrong": "Tutustuin uusi naapuri.",
+     "right": "Tutustuin uuteen naapuriin."
+    },
+    {
+     "wrong": "Luotan sinua.",
+     "right": "Luotan sinuun."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Uskon sinuun.",
+     "en": "I believe in you."
+    },
+    {
+     "s": "Olen ihastunut tähän kaupunkiin.",
+     "en": "I have fallen for this city."
+    }
+   ]
+  },
+  {
+   "id": "passive-present",
+   "level": "A2",
+   "area": "passive",
+   "name": "Present passive (puhutaan)",
+   "can_do_en": "Can say what people generally do, or suggest a shared action, with the passive.",
+   "example": "Suomessa puhutaan suomea ja ruotsia.",
+   "example_en": "Finnish and Swedish are spoken in Finland.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Passive stem + -taan/-tään: puhua > puhutaan, ostaa > ostetaan, syödä > syödään, mennä > mennään; negative: ei puhuta",
+   "mistakes": [
+    {
+     "wrong": "Suomessa puhuu suomea.",
+     "right": "Suomessa puhutaan suomea."
+    },
+    {
+     "wrong": "Täällä ei puhutaan englantia.",
+     "right": "Täällä ei puhuta englantia."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kaupassa myydään tuoretta leipää.",
+     "en": "Fresh bread is sold in the shop."
+    },
+    {
+     "s": "Suomessa juodaan paljon kahvia.",
+     "en": "A lot of coffee is drunk in Finland."
+    }
+   ]
+  },
+  {
+   "id": "passive-past",
+   "level": "A2",
+   "area": "passive",
+   "name": "Past passive (puhuttiin)",
+   "can_do_en": "Can report what was done by unnamed people in the past with the passive.",
+   "example": "Kotona syötiin aina yhdessä.",
+   "example_en": "At home, meals were always eaten together.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Passive stem + -ttiin/-tiin: puhuttiin, ostettiin, syötiin, mentiin, tultiin; negative: ei puhuttu",
+   "mistakes": [
+    {
+     "wrong": "Illalla syöttiin kalaa.",
+     "right": "Illalla syötiin kalaa."
+    },
+    {
+     "wrong": "Eilen ei puhuttiin siitä.",
+     "right": "Eilen ei puhuttu siitä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Talo rakennettiin kolme vuotta sitten.",
+     "en": "The house was built three years ago."
+    },
+    {
+     "s": "Kokouksessa puhuttiin uudesta koulusta.",
+     "en": "The new school was discussed at the meeting."
+    }
+   ]
+  },
+  {
+   "id": "time-day-and-season",
+   "level": "A2",
+   "area": "adverb",
+   "name": "Times of day and seasons (illalla, kesällä)",
+   "can_do_en": "Can say when something happens during the day or the year.",
+   "example": "Kesällä aurinko paistaa myös yöllä.",
+   "example_en": "In summer the sun shines even at night.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Adessive -lla/-llä: aamulla, illalla, yöllä, keväällä, kesällä, syksyllä, talvella",
+   "mistakes": [
+    {
+     "wrong": "Talvi sataa lunta.",
+     "right": "Talvella sataa lunta."
+    },
+    {
+     "wrong": "Herään aamussa kello kuusi.",
+     "right": "Herään aamulla kello kuusi."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Illalla luen kirjaa.",
+     "en": "In the evening I read a book."
+    },
+    {
+     "s": "Keväällä lumi sulaa.",
+     "en": "In spring the snow melts."
+    }
+   ]
+  },
+  {
+   "id": "time-ago-and-in",
+   "level": "A2",
+   "area": "adverb",
+   "name": "Ago and in: sitten, kuluttua, päästä",
+   "can_do_en": "Can say how long ago something happened and when it will happen from now.",
+   "example": "Muutin tänne kaksi vuotta sitten.",
+   "example_en": "I moved here two years ago.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Time in partitive + sitten (ago): kaksi vuotta sitten; genitive + kuluttua/päästä (in): tunnin kuluttua",
+   "mistakes": [
+    {
+     "wrong": "Muutin Suomeen sitten kolme vuotta.",
+     "right": "Muutin Suomeen kolme vuotta sitten."
+    },
+    {
+     "wrong": "Tulen takaisin tunti kuluttua.",
+     "right": "Tulen takaisin tunnin kuluttua."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Näemme viikon päästä.",
+     "en": "We will see each other in a week."
+    },
+    {
+     "s": "Kolme päivää sitten satoi lunta.",
+     "en": "Three days ago it snowed."
+    }
+   ]
+  },
+  {
+   "id": "conjunction-etta",
+   "level": "A2",
+   "area": "subordinate",
+   "name": "That-clauses with että",
+   "can_do_en": "Can report what you think, know or say with a clause that begins with että.",
+   "example": "Tiedän, että olet väsynyt.",
+   "example_en": "I know that you are tired.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Main clause + comma + että + clause in normal word order: luulen, että hän tulee",
+   "mistakes": [
+    {
+     "wrong": "Luulen hän tulee myöhään.",
+     "right": "Luulen, että hän tulee myöhään."
+    },
+    {
+     "wrong": "Hän sanoi että tulee myöhemmin.",
+     "right": "Hän sanoi, että tulee myöhemmin."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hän kertoi, että muuttaa Ouluun.",
+     "en": "He said that he is moving to Oulu."
+    },
+    {
+     "s": "Toivon, että sää on huomenna kaunis.",
+     "en": "I hope the weather is nice tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "conjunction-koska-vaikka-mutta",
+   "level": "A2",
+   "area": "conjunction",
+   "name": "Because, although, but: koska, vaikka, mutta",
+   "can_do_en": "Can give reasons and contrasts with koska, vaikka and mutta.",
+   "example": "Jään kotiin, koska olen sairas.",
+   "example_en": "I am staying at home because I am ill.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Clause + comma + koska/vaikka + clause with the verb in its normal place; mutta joins two clauses after a comma",
+   "mistakes": [
+    {
+     "wrong": "Jään kotiin, koska väsynyt olen.",
+     "right": "Jään kotiin, koska olen väsynyt."
+    },
+    {
+     "wrong": "Vaikka sataa mutta lähden ulos.",
+     "right": "Vaikka sataa, lähden ulos."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Olen väsynyt, mutta lähden silti ulos.",
+     "en": "I am tired, but I am going out anyway."
+    },
+    {
+     "s": "Vaikka olen väsynyt, menen kuntosalille.",
+     "en": "Although I am tired, I will go to the gym."
+    }
+   ]
+  },
+  {
+   "id": "conjunction-kun-ennen-kuin",
+   "level": "A2",
+   "area": "subordinate",
+   "name": "Time clauses: kun, ennen kuin, sen jälkeen kun",
+   "can_do_en": "Can link events in time with kun, ennen kuin and sen jälkeen kun.",
+   "example": "Pese kädet, ennen kuin syöt.",
+   "example_en": "Wash your hands before you eat.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Clause + comma + kun / ennen kuin / sen jälkeen kun + clause; tenses match: kun tulin, söin",
+   "mistakes": [
+    {
+     "wrong": "Riisu kengät ennen kun tulet sisään.",
+     "right": "Riisu kengät, ennen kuin tulet sisään."
+    },
+    {
+     "wrong": "Kun tulen kotiin, söin illallista.",
+     "right": "Kun tulin kotiin, söin illallista."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kun sataa, otan sateenvarjon.",
+     "en": "When it rains, I take an umbrella."
+    },
+    {
+     "s": "Soitan sinulle, kun tulen kotiin.",
+     "en": "I will call you when I get home."
+    }
+   ]
+  },
+  {
+   "id": "reflexive-utua",
+   "level": "A2",
+   "area": "verb-type",
+   "name": "Reflexive verbs in -utua/-ytyä",
+   "can_do_en": "Can talk about getting dressed or ready with reflexive verbs ending in -utua or -ytyä.",
+   "example": "Pukeudun nopeasti aamulla.",
+   "example_en": "I get dressed quickly in the morning.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb stem + -utua/-ytyä: pukea > pukeutua (pukeudun), pestä > peseytyä (peseydyn), valmistaa > valmistautua",
+   "mistakes": [
+    {
+     "wrong": "Hän peseydy joka aamu.",
+     "right": "Hän peseytyy joka aamu."
+    },
+    {
+     "wrong": "Pukeutan nopeasti ennen töitä.",
+     "right": "Pukeudun nopeasti ennen töitä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Lapsi pukeutuu itse.",
+     "en": "The child gets dressed by himself."
+    },
+    {
+     "s": "Valmistaudumme matkaan huolellisesti.",
+     "en": "We are preparing for the trip carefully."
+    }
+   ]
+  },
+  {
+   "id": "question-words-case",
+   "level": "A2",
+   "area": "question",
+   "name": "Question words in case forms (kenelle, mistä, millä)",
+   "can_do_en": "Can ask who, where, from where and by what with question words in the right case.",
+   "example": "Millä bussilla menet töihin?",
+   "example_en": "By which bus do you go to work?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "kuka > kenen / kenelle / keneltä / kenen kanssa; mikä > mistä / mihin / missä / millä + matching noun case",
+   "mistakes": [
+    {
+     "wrong": "Kenelle kanssa puhuit?",
+     "right": "Kenen kanssa puhuit?"
+    },
+    {
+     "wrong": "Mikä kaupungista sinä tulet?",
+     "right": "Mistä kaupungista sinä tulet?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kenelle soitit eilen?",
+     "en": "Who did you call yesterday?"
+    },
+    {
+     "s": "Mihin aikaan juna lähtee?",
+     "en": "At what time does the train leave?"
+    }
+   ]
+  },
+  {
+   "id": "question-kuinka-monta-paljon",
+   "level": "A2",
+   "area": "question",
+   "name": "How many and how much: kuinka monta, kuinka paljon",
+   "can_do_en": "Can ask about amounts with kuinka monta and kuinka paljon plus the partitive.",
+   "example": "Kuinka monta tuntia opiskelet päivässä?",
+   "example_en": "How many hours do you study a day?",
+   "tenses": [],
+   "lessons": [],
+   "formula": "kuinka monta + partitive singular; kuinka paljon / paljon / vähän + partitive: kuinka paljon rahaa",
+   "mistakes": [
+    {
+     "wrong": "Kuinka monta tunti opiskelet?",
+     "right": "Kuinka monta tuntia opiskelet?"
+    },
+    {
+     "wrong": "Kuinka paljon raha sinulla on?",
+     "right": "Kuinka paljon rahaa sinulla on?"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kuinka monta lasta sinulla on?",
+     "en": "How many children do you have?"
+    },
+    {
+     "s": "Juon vähän kahvia ja paljon vettä.",
+     "en": "I drink a little coffee and a lot of water."
+    }
+   ]
+  },
+  {
+   "id": "conditional-hypothetical-jos",
+   "level": "B1",
+   "area": "conditional",
+   "name": "Hypothetical jos + conditional",
+   "can_do_en": "Can describe an unreal or unlikely situation with jos and the conditional in both clauses.",
+   "example": "Jos minulla olisi enemmän aikaa, opiskelisin joka päivä.",
+   "example_en": "If I had more time, I would study every day.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "jos + conditional (-isi-), main clause conditional (-isi-)",
+   "mistakes": [
+    {
+     "wrong": "Jos minulla olisi rahaa, ostan uuden auton.",
+     "right": "Jos minulla olisi rahaa, ostaisin uuden auton."
+    },
+    {
+     "wrong": "Opiskelisin enemmän, jos minulla olisin aikaa.",
+     "right": "Opiskelisin enemmän, jos minulla olisi aikaa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Jos asuisin meren lähellä, uisin joka aamu.",
+     "en": "If I lived near the sea, I would swim every morning."
+    },
+    {
+     "s": "Matkustaisimme Italiaan, jos meillä olisi rahaa.",
+     "en": "We would travel to Italy if we had money."
+    }
+   ]
+  },
+  {
+   "id": "conditional-perfect-unreal-past",
+   "level": "B1",
+   "area": "conditional",
+   "name": "Perfect conditional (olisi + participle)",
+   "can_do_en": "Can talk about unreal past situations and regrets with olisi plus the past participle.",
+   "example": "Jos olisin tiennyt asiasta, olisin tullut aikaisemmin.",
+   "example_en": "If I had known about it, I would have come earlier.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "olisin/olisit/olisi/olisimme/olisitte/olisivat + -nut/-nyt/-neet",
+   "mistakes": [
+    {
+     "wrong": "Jos tiesin asiasta, olisin tullut aikaisemmin.",
+     "right": "Jos olisin tiennyt asiasta, olisin tullut aikaisemmin."
+    },
+    {
+     "wrong": "Jos olisin tiennyt, olisin tulla aikaisemmin.",
+     "right": "Jos olisin tiennyt, olisin tullut aikaisemmin."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Olisimme voittaneet pelin, jos olisimme harjoitelleet enemmän.",
+     "en": "We would have won the game if we had practised more."
+    },
+    {
+     "s": "Hän ei olisi myöhästynyt, jos hän olisi lähtenyt ajoissa.",
+     "en": "She would not have been late if she had left on time."
+    }
+   ]
+  },
+  {
+   "id": "pluperfect-oli-participle",
+   "level": "B1",
+   "area": "past",
+   "name": "Pluperfect (oli lähtenyt)",
+   "can_do_en": "Can tell what had already happened before another moment in the past.",
+   "example": "Kun saavuin asemalle, juna oli jo lähtenyt.",
+   "example_en": "When I arrived at the station, the train had already left.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "olin/olit/oli/olimme/olitte/olivat + -nut/-nyt/-neet; negative: en ollut + -nut",
+   "mistakes": [
+    {
+     "wrong": "Kun saavuin asemalle, juna oli jo lähti.",
+     "right": "Kun saavuin asemalle, juna oli jo lähtenyt."
+    },
+    {
+     "wrong": "Emme oli tavanneet aiemmin.",
+     "right": "Emme olleet tavanneet aiemmin."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Olimme jo syöneet, kun vieraat saapuivat.",
+     "en": "We had already eaten when the guests arrived."
+    },
+    {
+     "s": "Hän ei ollut koskaan nähnyt merta ennen sitä matkaa.",
+     "en": "He had never seen the sea before that trip."
+    }
+   ]
+  },
+  {
+   "id": "passive-past-tense",
+   "level": "B1",
+   "area": "passive",
+   "name": "Past passive (rakennettiin)",
+   "can_do_en": "Can report what was done in the past without naming who did it.",
+   "example": "Silta rakennettiin kaksi vuotta sitten.",
+   "example_en": "The bridge was built two years ago.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "passive stem + -tiin/-ttiin; negative: ei + passive participle (-tu/-ttu)",
+   "mistakes": [
+    {
+     "wrong": "Silta rakennetaan kaksi vuotta sitten.",
+     "right": "Silta rakennettiin kaksi vuotta sitten."
+    },
+    {
+     "wrong": "Ovi suljetiin illalla.",
+     "right": "Ovi suljettiin illalla."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kirje lähetettiin eilen.",
+     "en": "The letter was sent yesterday."
+    },
+    {
+     "s": "Koulussa opiskeltiin ennen paljon latinaa.",
+     "en": "Latin used to be studied a lot at school."
+    }
+   ]
+  },
+  {
+   "id": "passive-perfect-on-tehty",
+   "level": "B1",
+   "area": "passive",
+   "name": "Passive perfect (on tehty)",
+   "can_do_en": "Can say what has been done, or had been done, using on or oli plus the passive participle.",
+   "example": "Kaikki tehtävät on jo tehty.",
+   "example_en": "All the exercises have already been done.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "on/oli + passive participle (-tu/-ty/-ttu/-tty); negative: ei ole/ei ollut + -ttu",
+   "mistakes": [
+    {
+     "wrong": "Kaikki tehtävät ovat jo tehty.",
+     "right": "Kaikki tehtävät on jo tehty."
+    },
+    {
+     "wrong": "Tehtävää ei ole tehnyt.",
+     "right": "Tehtävää ei ole tehty."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ikkuna on avattu.",
+     "en": "The window has been opened."
+    },
+    {
+     "s": "Huoneessa oli siivottu ennen vieraiden tuloa.",
+     "en": "The room had been cleaned before the guests' arrival."
+    }
+   ]
+  },
+  {
+   "id": "adjective-infinitive-impersonal",
+   "level": "B1",
+   "area": "infinitive",
+   "name": "Adjective + infinitive (On vaikea nukkua)",
+   "can_do_en": "Can give an opinion about an action with an adjective, an infinitive and a genitive person.",
+   "example": "Minun on vaikea nukkua kuumalla säällä.",
+   "example_en": "It is hard for me to sleep in hot weather.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "(genitive) + on + adjective + A-infinitive; without a person the adjective is often partitive: on tärkeää oppia",
+   "mistakes": [
+    {
+     "wrong": "Minä on vaikea nukkua kuumalla säällä.",
+     "right": "Minun on vaikea nukkua kuumalla säällä."
+    },
+    {
+     "wrong": "Sinun on helppo oppimaan suomea.",
+     "right": "Sinun on helppo oppia suomea."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Meidän on helppo löytää tie.",
+     "en": "It is easy for us to find the way."
+    },
+    {
+     "s": "On hauskaa matkustaa ystävien kanssa.",
+     "en": "It is fun to travel with friends."
+    }
+   ]
+  },
+  {
+   "id": "infinitive-essa-while",
+   "level": "B1",
+   "area": "infinitive",
+   "name": "Simultaneous action with -essa/-essä",
+   "can_do_en": "Can say that one action happens during another with the second infinitive in the inessive.",
+   "example": "Kävellessäni kotiin kuuntelin musiikkia.",
+   "example_en": "While walking home I listened to music.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "A-infinitive stem + -e- + -ssa/-ssä + possessive suffix: kävellä → kävellessäni",
+   "mistakes": [
+    {
+     "wrong": "Kävellessa kotiin kuuntelin musiikkia.",
+     "right": "Kävellessäni kotiin kuuntelin musiikkia."
+    },
+    {
+     "wrong": "Syödessä hän luki lehteä.",
+     "right": "Syödessään hän luki lehteä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Matkustaessaan Suomessa hän oppi uusia sanoja.",
+     "en": "While travelling in Finland he learned new words."
+    },
+    {
+     "s": "Odottaessamme bussia keskustelimme koulusta.",
+     "en": "While waiting for the bus we talked about school."
+    }
+   ]
+  },
+  {
+   "id": "infinitive-instructive-en",
+   "level": "B1",
+   "area": "infinitive",
+   "name": "Manner with -en (instructive)",
+   "can_do_en": "Can describe the manner of an action with the short -en form of the verb.",
+   "example": "Tyttö tuli sisään nauraen.",
+   "example_en": "The girl came in laughing.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "verb stem + -en: nauraa → nauraen, itkeä → itkien",
+   "mistakes": [
+    {
+     "wrong": "Tyttö tuli sisään nauren.",
+     "right": "Tyttö tuli sisään nauraen."
+    },
+    {
+     "wrong": "Poika meni ulos itkeen.",
+     "right": "Poika meni ulos itkien."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hän tuli kotiin juosten.",
+     "en": "He came home running."
+    },
+    {
+     "s": "Lapset istuivat hiljaa odottaen opettajaa.",
+     "en": "The children sat quietly waiting for the teacher."
+    }
+   ]
+  },
+  {
+   "id": "ma-infinitive-massa-masta",
+   "level": "B1",
+   "area": "infinitive",
+   "name": "MA-infinitive: -massa/-masta",
+   "can_do_en": "Can say that someone is in the middle of doing something or has just come from doing it.",
+   "example": "Isä on keittämässä kahvia.",
+   "example_en": "Dad is making coffee at the moment.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "MA-stem + -ssa/-ssä (in the middle of doing); + -sta/-stä (from doing)",
+   "mistakes": [
+    {
+     "wrong": "Isä on keittää kahvia.",
+     "right": "Isä on keittämässä kahvia."
+    },
+    {
+     "wrong": "Tulen juuri uimassa.",
+     "right": "Tulen juuri uimasta."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Lapset ovat leikkimässä pihalla.",
+     "en": "The children are playing in the yard."
+    },
+    {
+     "s": "Palasimme juuri syömästä lounasta.",
+     "en": "We just returned from having lunch."
+    }
+   ]
+  },
+  {
+   "id": "ma-infinitive-maan-malla-matta",
+   "level": "B1",
+   "area": "infinitive",
+   "name": "MA-infinitive: -maan, -malla, -matta",
+   "can_do_en": "Can use the MA-infinitive to say where to, by what means, or without doing something.",
+   "example": "Menemme huomenna uimaan järvelle.",
+   "example_en": "We are going swimming at the lake tomorrow.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "MA-stem + -maan/-mään (to do); -malla/-mällä (by doing); -matta/-mättä (without doing)",
+   "mistakes": [
+    {
+     "wrong": "Menen uimassa.",
+     "right": "Menen uimaan."
+    },
+    {
+     "wrong": "Hän lähti ulos sanomalla mitään.",
+     "right": "Hän lähti ulos sanomatta mitään."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Opin suomea katsomalla elokuvia.",
+     "en": "I learn Finnish by watching films."
+    },
+    {
+     "s": "Hän vastasi kysymykseen miettimättä kauan.",
+     "en": "He answered the question without thinking for long."
+    }
+   ]
+  },
+  {
+   "id": "minen-verbal-noun",
+   "level": "B1",
+   "area": "infinitive",
+   "name": "Verbal noun -minen",
+   "can_do_en": "Can talk about an activity as a thing with the -minen noun, including in other cases.",
+   "example": "Uiminen on terveellistä.",
+   "example_en": "Swimming is healthy.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "verb MA-stem + -minen: uida → uiminen; stem -mis- before case endings: lukemisesta",
+   "mistakes": [
+    {
+     "wrong": "Pidän lukeminen.",
+     "right": "Pidän lukemisesta."
+    },
+    {
+     "wrong": "Uidaminen on terveellistä.",
+     "right": "Uiminen on terveellistä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Pidän matkustamisesta.",
+     "en": "I like travelling."
+    },
+    {
+     "s": "Laulaminen auttaa minua rentoutumaan.",
+     "en": "Singing helps me relax."
+    }
+   ]
+  },
+  {
+   "id": "participle-va-active-present",
+   "level": "B1",
+   "area": "participle",
+   "name": "Present participle -va/-vä",
+   "can_do_en": "Can describe a person or thing by what it is doing right now with the -va/-vä participle.",
+   "example": "Kadulla kävelevä mies hymyili meille.",
+   "example_en": "The man walking on the street smiled at us.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "3rd person plural stem + -va/-vä: kävelevät → kävelevä; agrees in case and number",
+   "mistakes": [
+    {
+     "wrong": "Tuolla nukkuvä lapsi on pieni.",
+     "right": "Tuolla nukkuva lapsi on pieni."
+    },
+    {
+     "wrong": "Kahvia juovan mies istui ikkunalla.",
+     "right": "Kahvia juova mies istui ikkunalla."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ikkunan vieressä istuva nainen lukee lehteä.",
+     "en": "The woman sitting by the window is reading a newspaper."
+    },
+    {
+     "s": "Pihalla leikkivät lapset ovat naapurin lapsia.",
+     "en": "The children playing in the yard are the neighbour's children."
+    }
+   ]
+  },
+  {
+   "id": "participle-nut-active-past",
+   "level": "B1",
+   "area": "participle",
+   "name": "Past participle -nut/-nyt",
+   "can_do_en": "Can describe someone or something by a completed action with the -nut/-nyt participle.",
+   "example": "Eilen saapunut vieras nukkuu vielä.",
+   "example_en": "The guest who arrived yesterday is still sleeping.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "verb stem + -nut/-nyt (singular), -neet (plural): jäädä → jäänyt",
+   "mistakes": [
+    {
+     "wrong": "Eilen saapunnut vieras nukkuu vielä.",
+     "right": "Eilen saapunut vieras nukkuu vielä."
+    },
+    {
+     "wrong": "Kotiin jääneet lapsi on sairas.",
+     "right": "Kotiin jäänyt lapsi on sairas."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kauan odottanut yleisö taputti.",
+     "en": "The audience, which had waited a long time, applauded."
+    },
+    {
+     "s": "Juuri herännyt vauva alkoi itkeä.",
+     "en": "The baby who had just woken up began to cry."
+    }
+   ]
+  },
+  {
+   "id": "participle-tu-passive-past",
+   "level": "B1",
+   "area": "participle",
+   "name": "Passive past participle -tu/-ty",
+   "can_do_en": "Can describe a thing by what has been done to it with the passive participle.",
+   "example": "Hyvin keitetty kala maistuu herkulliselta.",
+   "example_en": "Well-cooked fish tastes delicious.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "passive stem + -tu/-ty/-ttu/-tty: kirjoittaa → kirjoitettu; plural -tut/-tyt",
+   "mistakes": [
+    {
+     "wrong": "Keitetty kalat ovat hyviä.",
+     "right": "Keitetyt kalat ovat hyviä."
+    },
+    {
+     "wrong": "Avatu ikkuna päästää kylmää ilmaa sisään.",
+     "right": "Avattu ikkuna päästää kylmää ilmaa sisään."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kirjoitettu kirje oli pöydällä.",
+     "en": "The written letter was on the table."
+    },
+    {
+     "s": "Suomessa tehtyjä tuotteita myydään kaikkialla.",
+     "en": "Products made in Finland are sold everywhere."
+    }
+   ]
+  },
+  {
+   "id": "participle-agent-ma",
+   "level": "B1",
+   "area": "participle",
+   "name": "Agent participle (äidin leipoma kakku)",
+   "can_do_en": "Can say who did something to an object with a genitive agent and the -ma/-mä participle.",
+   "example": "Äidin leipoma kakku oli todella hyvä.",
+   "example_en": "The cake baked by mum was really good.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "genitive agent (or possessive suffix) + MA-stem + -ma/-mä + noun",
+   "mistakes": [
+    {
+     "wrong": "Äiti leipoma kakku oli todella hyvä.",
+     "right": "Äidin leipoma kakku oli todella hyvä."
+    },
+    {
+     "wrong": "Opettajan kirjoitama kirje oli pitkä.",
+     "right": "Opettajan kirjoittama kirje oli pitkä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Veljeni maalaama kuva roikkuu seinällä.",
+     "en": "The picture painted by my brother hangs on the wall."
+    },
+    {
+     "s": "Ystävän ostama lippu maksoi kaksikymmentä euroa.",
+     "en": "The ticket bought by a friend cost twenty euros."
+    }
+   ]
+  },
+  {
+   "id": "kun-clause-when",
+   "level": "B1",
+   "area": "subordinate",
+   "name": "Time clauses with kun",
+   "can_do_en": "Can link two events in time with kun, matching the person and tense of the verb.",
+   "example": "Kun tulin kotiin, lämmitin ruoan.",
+   "example_en": "When I got home, I heated the food.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "kun + finite verb (agrees with subject) + comma + main clause",
+   "mistakes": [
+    {
+     "wrong": "Kun olin lapsi, asun maalla.",
+     "right": "Kun olin lapsi, asuin maalla."
+    },
+    {
+     "wrong": "Kun oli lapsi, asuin maalla.",
+     "right": "Kun olin lapsi, asuin maalla."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kun sataa, otan sateenvarjon mukaan.",
+     "en": "When it rains, I take an umbrella with me."
+    },
+    {
+     "s": "Kun hän soitti, olimme jo lähteneet.",
+     "en": "When she called, we had already left."
+    }
+   ]
+  },
+  {
+   "id": "jos-real-condition",
+   "level": "B1",
+   "area": "subordinate",
+   "name": "Real conditions with jos",
+   "can_do_en": "Can state a real and possible condition with jos and the present tense.",
+   "example": "Jos et tule, soitan sinulle.",
+   "example_en": "If you do not come, I will call you.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "jos + present (possible), main clause present or imperative",
+   "mistakes": [
+    {
+     "wrong": "Jos sinä et tulet, soitan sinulle.",
+     "right": "Jos et tule, soitan sinulle."
+    },
+    {
+     "wrong": "Jos sataa, en mennä ulos.",
+     "right": "Jos sataa, en mene ulos."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Jos sataa huomenna, jäämme kotiin.",
+     "en": "If it rains tomorrow, we will stay at home."
+    },
+    {
+     "s": "Jos haluat, voit ottaa lisää kahvia.",
+     "en": "If you want, you can take more coffee."
+    }
+   ]
+  },
+  {
+   "id": "vaikka-concession",
+   "level": "B1",
+   "area": "subordinate",
+   "name": "Contrast with vaikka",
+   "can_do_en": "Can express contrast with vaikka without adding mutta in the main clause.",
+   "example": "Vaikka oli kylmä, kävelimme puistossa.",
+   "example_en": "Even though it was cold, we walked in the park.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "vaikka + clause, main clause (no mutta)",
+   "mistakes": [
+    {
+     "wrong": "Vaikka olin väsynyt, mutta työskentelin.",
+     "right": "Vaikka olin väsynyt, työskentelin."
+    },
+    {
+     "wrong": "Vaikka en olla väsynyt, menen nukkumaan.",
+     "right": "Vaikka en ole väsynyt, menen nukkumaan."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Vaikka hän on sairas, hän menee töihin.",
+     "en": "Even though he is ill, he goes to work."
+    },
+    {
+     "s": "Vaikka sataa kovaa, lapset leikkivät ulkona.",
+     "en": "Even though it is raining hard, the children play outside."
+    }
+   ]
+  },
+  {
+   "id": "ennen-kuin-before",
+   "level": "B1",
+   "area": "subordinate",
+   "name": "Before: ennen kuin",
+   "can_do_en": "Can say what happens before another event with ennen kuin, without a negative verb after it.",
+   "example": "Soitan sinulle, ennen kuin lähden töihin.",
+   "example_en": "I will call you before I leave for work.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "ennen kuin + positive verb (not negated)",
+   "mistakes": [
+    {
+     "wrong": "Soitan sinulle ennen kun lähden töihin.",
+     "right": "Soitan sinulle ennen kuin lähden töihin."
+    },
+    {
+     "wrong": "Älä lähde, ennen kuin et ole syönyt.",
+     "right": "Älä lähde, ennen kuin olet syönyt."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Tarkista osoite, ennen kuin lähetät viestin.",
+     "en": "Check the address before you send the message."
+    },
+    {
+     "s": "Ennen kuin menin nukkumaan, luin vähän.",
+     "en": "Before I went to bed, I read a little."
+    }
+   ]
+  },
+  {
+   "id": "indirect-statement-etta",
+   "level": "B1",
+   "area": "subordinate",
+   "name": "Reported statements with että",
+   "can_do_en": "Can report what someone said, using että and the negative form ettei.",
+   "example": "Hän sanoi, että hän tulee myöhemmin.",
+   "example_en": "He said that he is coming later.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "että + clause; negative: ettei/etten/ettet/ettemme/ettette/etteivät + connegative",
+   "mistakes": [
+    {
+     "wrong": "Hän sanoi, jotta hän tulee myöhemmin.",
+     "right": "Hän sanoi, että hän tulee myöhemmin."
+    },
+    {
+     "wrong": "Hän sanoi, ettei tulee myöhemmin.",
+     "right": "Hän sanoi, ettei tule myöhemmin."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Opettaja kertoi, että koe on perjantaina.",
+     "en": "The teacher said that the test is on Friday."
+    },
+    {
+     "s": "Sanoin, etten ymmärrä kysymystä.",
+     "en": "I said that I do not understand the question."
+    }
+   ]
+  },
+  {
+   "id": "indirect-question-ko",
+   "level": "B1",
+   "area": "question",
+   "name": "Reported questions with -ko/-kö",
+   "can_do_en": "Can report a question by placing a -ko/-kö verb inside the clause with a question word.",
+   "example": "Hän kysyi, tuletko sinä juhliin.",
+   "example_en": "He asked whether you are coming to the party.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "yes/no: verb + -ko/-kö (+ vai); wh-question: question word + clause",
+   "mistakes": [
+    {
+     "wrong": "Hän kysyi, että tuletko sinä juhliin.",
+     "right": "Hän kysyi, tuletko sinä juhliin."
+    },
+    {
+     "wrong": "En tiedä, menetkö sinä vai ei.",
+     "right": "En tiedä, menetkö sinä vai et."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kysyin, onko ravintola auki.",
+     "en": "I asked whether the restaurant is open."
+    },
+    {
+     "s": "En tiedä, missä hän asuu.",
+     "en": "I do not know where he lives."
+    }
+   ]
+  },
+  {
+   "id": "relative-joka-subject-object",
+   "level": "B1",
+   "area": "subordinate",
+   "name": "Relative clauses with joka/jonka",
+   "can_do_en": "Can add information about a person or thing with joka as subject or jonka as object.",
+   "example": "Mies, joka asuu vieressä, on lääkäri.",
+   "example_en": "The man who lives next door is a doctor.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "joka (subject), jonka (object), jota (partitive); plural jotka, joita",
+   "mistakes": [
+    {
+     "wrong": "Mies, kuka asuu vieressä, on lääkäri.",
+     "right": "Mies, joka asuu vieressä, on lääkäri."
+    },
+    {
+     "wrong": "Kirja, joka minä luin, oli hyvä.",
+     "right": "Kirja, jonka luin, oli hyvä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Nainen, jonka tapasin eilen, on opettaja.",
+     "en": "The woman whom I met yesterday is a teacher."
+    },
+    {
+     "s": "Ne kirjat, jotka ostin, ovat vanhoja.",
+     "en": "The books that I bought are old."
+    }
+   ]
+  },
+  {
+   "id": "relative-joka-local-cases",
+   "level": "B1",
+   "area": "subordinate",
+   "name": "Relative joka in local cases",
+   "can_do_en": "Can say where, to whom or from whom with joka in cases such as jossa, jolle and jolta.",
+   "example": "Ystävä, jolle kirjoitin, asuu Oulussa.",
+   "example_en": "The friend to whom I wrote lives in Oulu.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "joka declines like a pronoun: jossa, josta, johon, jolla, jolta, jolle, jonka kanssa",
+   "mistakes": [
+    {
+     "wrong": "Ystävä, joka kirjoitin, asuu Oulussa.",
+     "right": "Ystävä, jolle kirjoitin, asuu Oulussa."
+    },
+    {
+     "wrong": "Talo, jonka asun, on vanha.",
+     "right": "Talo, jossa asun, on vanha."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kaupunki, jossa synnyin, on pieni.",
+     "en": "The city where I was born is small."
+    },
+    {
+     "s": "Tyttö, jolta sain kirjan, on naapurini.",
+     "en": "The girl from whom I got the book is my neighbour."
+    }
+   ]
+  },
+  {
+   "id": "relative-mika-kaikki-se",
+   "level": "B1",
+   "area": "subordinate",
+   "name": "Relative mikä/mitä after kaikki, se",
+   "can_do_en": "Can refer back to kaikki, se, jotain or a whole clause with mikä or mitä.",
+   "example": "Kaikki, mitä sanoit, oli totta.",
+   "example_en": "Everything you said was true.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "kaikki/se/jotain + mikä (subject) or mitä (object); whole clause: mikä",
+   "mistakes": [
+    {
+     "wrong": "Kaikki, jotka sanoit, oli totta.",
+     "right": "Kaikki, mitä sanoit, oli totta."
+    },
+    {
+     "wrong": "Hän sanoi jotain, joka oli väärin.",
+     "right": "Hän sanoi jotain, mikä oli väärin."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Se, mitä tarvitset, löytyy kaapista.",
+     "en": "What you need is in the cupboard."
+    },
+    {
+     "s": "Hän voitti, mikä yllätti kaikki.",
+     "en": "He won, which surprised everyone."
+    }
+   ]
+  },
+  {
+   "id": "possessive-suffixes-all-persons",
+   "level": "B1",
+   "area": "possessive",
+   "name": "Possessive suffixes, all persons",
+   "can_do_en": "Can express possession with the possessive suffixes for every person, as the written standard requires.",
+   "example": "Opettajamme antoi meille kotitehtävän.",
+   "example_en": "Our teacher gave us homework.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "noun + -ni, -si, -nsa/-nsä (-Vn), -mme, -nne; heidän talonsa; reflexive: avaimemme",
+   "mistakes": [
+    {
+     "wrong": "Heidän talo on iso.",
+     "right": "Heidän talonsa on iso."
+    },
+    {
+     "wrong": "Unohdimme meidän avaimet.",
+     "right": "Unohdimme avaimemme."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Otitko avaimesi mukaan?",
+     "en": "Did you take your keys with you?"
+    },
+    {
+     "s": "Hän tapasi veljensä kaupungilla.",
+     "en": "He met his brother in town."
+    }
+   ]
+  },
+  {
+   "id": "comparative-partitive-kuin",
+   "level": "B1",
+   "area": "comparison",
+   "name": "Comparative + partitive or kuin",
+   "can_do_en": "Can compare two things with a comparative followed by the partitive or by kuin.",
+   "example": "Veljeni on minua pitempi.",
+   "example_en": "My brother is taller than me.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "comparative -mpi + partitive (minua) or kuin + same case (kuin minä)",
+   "mistakes": [
+    {
+     "wrong": "Veljeni on minä pitempi.",
+     "right": "Veljeni on minua pitempi."
+    },
+    {
+     "wrong": "Tämä auto on nopeampi kuin tuota.",
+     "right": "Tämä auto on nopeampi kuin tuo."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Tämä kirja on kiinnostavampi kuin tuo.",
+     "en": "This book is more interesting than that one."
+    },
+    {
+     "s": "Helsinki on Tamperetta suurempi.",
+     "en": "Helsinki is bigger than Tampere."
+    }
+   ]
+  },
+  {
+   "id": "equal-comparison-yhta-kuin",
+   "level": "B1",
+   "area": "comparison",
+   "name": "Equality: yhtä ... kuin, sama ... kuin",
+   "can_do_en": "Can say two things are equal or the same using yhtä and sama with kuin.",
+   "example": "Hän on yhtä nopea kuin sinä.",
+   "example_en": "He is as fast as you.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "yhtä + adjective + kuin; sama + noun + kuin; yhtä paljon kuin",
+   "mistakes": [
+    {
+     "wrong": "Hän on yhtä nopea kuin sinua.",
+     "right": "Hän on yhtä nopea kuin sinä."
+    },
+    {
+     "wrong": "Minulla on sama auto kun sinulla.",
+     "right": "Minulla on sama auto kuin sinulla."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Tämä huone on yhtä suuri kuin tuo.",
+     "en": "This room is as big as that one."
+    },
+    {
+     "s": "Meillä on sama opettaja kuin teillä.",
+     "en": "We have the same teacher as you."
+    }
+   ]
+  },
+  {
+   "id": "mita-sita-and-superlative",
+   "level": "B1",
+   "area": "comparison",
+   "name": "Mitä ... sitä and superlatives",
+   "can_do_en": "Can express proportional change with mitä ... sitä and name the top of a group with kaikkein.",
+   "example": "Mitä enemmän harjoittelet, sitä paremmin puhut.",
+   "example_en": "The more you practise, the better you speak.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "mitä + comparative, sitä + comparative; superlative -in, kaikkein + -in",
+   "mistakes": [
+    {
+     "wrong": "Mitä enemmän harjoittelet, sitten paremmin puhut.",
+     "right": "Mitä enemmän harjoittelet, sitä paremmin puhut."
+    },
+    {
+     "wrong": "Hän on luokan kaikkein nopeampi.",
+     "right": "Hän on luokan kaikkein nopein."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Mitä aikaisemmin lähdemme, sitä vähemmän on liikennettä.",
+     "en": "The earlier we leave, the less traffic there is."
+    },
+    {
+     "s": "Tämä on kaupungin kaikkein vanhin kirkko.",
+     "en": "This is the oldest church in the city."
+    }
+   ]
+  },
+  {
+   "id": "causative-verbs-ttaa",
+   "level": "B1",
+   "area": "verb-type",
+   "name": "Causative verbs (teettää, naurattaa)",
+   "can_do_en": "Can say that you have something done by someone else, or make someone feel something, with a causative verb.",
+   "example": "Haluan teettää uuden puvun räätälillä.",
+   "example_en": "I want to have a new suit made by a tailor.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "verb + -ttaa/-ttää/-uttaa (teettää, korjauttaa); doer in adessive, causee in partitive",
+   "mistakes": [
+    {
+     "wrong": "Haluan teettää uuden puvun räätäli.",
+     "right": "Haluan teettää uuden puvun räätälillä."
+    },
+    {
+     "wrong": "Elokuva itketti minut.",
+     "right": "Elokuva itketti minua."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Korjautin pyöräni huoltoliikkeessä.",
+     "en": "I had my bike repaired at a service shop."
+    },
+    {
+     "s": "Äiti nauratti meitä vitseillään.",
+     "en": "Mum made us laugh with her jokes."
+    }
+   ]
+  },
+  {
+   "id": "becoming-tulla-translative",
+   "level": "B1",
+   "area": "case",
+   "name": "Becoming: tulla and muuttua",
+   "can_do_en": "Can say that someone or something becomes or turns into something else.",
+   "example": "Pienestä pojasta tuli lääkäri.",
+   "example_en": "The little boy became a doctor.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "X-sta/-stä + tulla + nominative; muuttua + translative -ksi",
+   "mistakes": [
+    {
+     "wrong": "Pieni poika tuli lääkäri.",
+     "right": "Pienestä pojasta tuli lääkäri."
+    },
+    {
+     "wrong": "Vesi muuttui jää.",
+     "right": "Vesi muuttui jääksi."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Lumi muuttui vedeksi.",
+     "en": "The snow turned into water."
+    },
+    {
+     "s": "Hänestä tulee hyvä kokki.",
+     "en": "He will become a good cook."
+    }
+   ]
+  },
+  {
+   "id": "translative-results-time-roles",
+   "level": "B1",
+   "area": "case",
+   "name": "Translative: results, periods, roles",
+   "can_do_en": "Can use the translative -ksi for results, limited periods of time and roles.",
+   "example": "Hän jäi kotiin kahdeksi viikoksi.",
+   "example_en": "He stayed at home for two weeks.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "stem + -ksi: sininen → siniseksi; time: kahdeksi viikoksi (both words take -ksi)",
+   "mistakes": [
+    {
+     "wrong": "Hän jäi kotiin kaksi viikoksi.",
+     "right": "Hän jäi kotiin kahdeksi viikoksi."
+    },
+    {
+     "wrong": "Valitsimme hänet puheenjohtaja.",
+     "right": "Valitsimme hänet puheenjohtajaksi."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Maalasin seinän siniseksi.",
+     "en": "I painted the wall blue."
+    },
+    {
+     "s": "Tulen kylään kolmeksi päiväksi.",
+     "en": "I will visit for three days."
+    }
+   ]
+  },
+  {
+   "id": "particle-kin-also",
+   "level": "B1",
+   "area": "adverb",
+   "name": "Particle -kin (also, even)",
+   "can_do_en": "Can add the meaning of also or even by attaching -kin to the word in focus.",
+   "example": "Minäkin tulen mukaan.",
+   "example_en": "I am coming along too.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "word + -kin (no vowel harmony, attached): minäkin, kirjankin",
+   "mistakes": [
+    {
+     "wrong": "Minä kin tulen mukaan.",
+     "right": "Minäkin tulen mukaan."
+    },
+    {
+     "wrong": "Hänkään tulee mukaan.",
+     "right": "Hänkin tulee mukaan."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Maria ostaa kirjankin.",
+     "en": "Maria buys the book too."
+    },
+    {
+     "s": "Sinäkin voisit tulla elokuviin.",
+     "en": "You could come to the cinema too."
+    }
+   ]
+  },
+  {
+   "id": "particle-kaan-negative",
+   "level": "B1",
+   "area": "adverb",
+   "name": "Particle -kaan/-kään (neither, not even)",
+   "can_do_en": "Can express either or not even in negative sentences with -kaan/-kään.",
+   "example": "Hänkään ei tiedä sitä.",
+   "example_en": "He does not know it either.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "negative clause + word + -kaan/-kään (harmony): hänkään, kukaan, mitään, ketään",
+   "mistakes": [
+    {
+     "wrong": "Hänkin ei tiedä sitä.",
+     "right": "Hänkään ei tiedä sitä."
+    },
+    {
+     "wrong": "En ole nähnyt ketäkin.",
+     "right": "En ole nähnyt ketään."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Emme ole käyneet Norjassakaan.",
+     "en": "We have not been to Norway either."
+    },
+    {
+     "s": "Kukaan ei vastannut puhelimeen.",
+     "en": "Nobody answered the phone."
+    }
+   ]
+  },
+  {
+   "id": "particle-han-reminder",
+   "level": "B1",
+   "area": "adverb",
+   "name": "Particle -han/-hän",
+   "can_do_en": "Can mark something as known or as a friendly reminder with the particle -han/-hän.",
+   "example": "Sehän on erinomainen idea!",
+   "example_en": "That is surely an excellent idea!",
+   "tenses": [],
+   "lessons": [],
+   "formula": "word + -han/-hän (harmony): se → sehän, tiedät → tiedäthän",
+   "mistakes": [
+    {
+     "wrong": "Se han on erinomainen idea!",
+     "right": "Sehän on erinomainen idea!"
+    },
+    {
+     "wrong": "Tiedät han, että myöhästyn.",
+     "right": "Tiedäthän, että myöhästyn."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Tiedäthän, että kauppa on kiinni sunnuntaisin.",
+     "en": "You do know that the shop is closed on Sundays."
+    },
+    {
+     "s": "Tulethan huomenna kokoukseen?",
+     "en": "You will come to the meeting tomorrow, won't you?"
+    }
+   ]
+  },
+  {
+   "id": "particle-pa-emphasis",
+   "level": "B1",
+   "area": "adverb",
+   "name": "Particle -pa/-pä",
+   "can_do_en": "Can add emphasis or friendly urging with -pa/-pä, as in onpa and katsopa.",
+   "example": "Onpa kylmä sää tänään!",
+   "example_en": "What cold weather it is today!",
+   "tenses": [],
+   "lessons": [],
+   "formula": "word + -pa/-pä (harmony): on → onpa, kylläpä, katsopa",
+   "mistakes": [
+    {
+     "wrong": "Onpä kylmä sää tänään!",
+     "right": "Onpa kylmä sää tänään!"
+    },
+    {
+     "wrong": "On pa hauska peli!",
+     "right": "Onpa hauska peli!"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Katsopa tätä kuvaa!",
+     "en": "Just look at this picture!"
+    },
+    {
+     "s": "Oletpa sinä pitkä!",
+     "en": "How tall you are!"
+    }
+   ]
+  },
+  {
+   "id": "impersonal-feeling-verbs",
+   "level": "B1",
+   "area": "verb-type",
+   "name": "Feeling verbs: Minua väsyttää",
+   "can_do_en": "Can talk about feelings and body states with verbs like väsyttää, naurattaa and pelottaa.",
+   "example": "Minua väsyttää tänä iltana.",
+   "example_en": "I feel tired this evening.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "person in partitive (minua, sinua, häntä, meitä, teitä, heitä) + 3rd person verb -ttaa/-ttää",
+   "mistakes": [
+    {
+     "wrong": "Minä väsyttää tänä iltana.",
+     "right": "Minua väsyttää tänä iltana."
+    },
+    {
+     "wrong": "Minun naurattaa.",
+     "right": "Minua naurattaa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Lasta pelottaa pimeä.",
+     "en": "The child is afraid of the dark."
+    },
+    {
+     "s": "Häntä itkettää, kun hän kuuntelee tätä laulua.",
+     "en": "He feels like crying when he listens to this song."
+    }
+   ]
+  },
+  {
+   "id": "zero-person-generic",
+   "level": "B1",
+   "area": "present",
+   "name": "Zero person: general statements",
+   "can_do_en": "Can make general statements about people in general using a third-person verb without a subject.",
+   "example": "Jos haluaa oppia kieltä, pitää puhua paljon.",
+   "example_en": "If you want to learn a language, you have to speak a lot.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "3rd person singular verb with no subject + A-infinitive: voi ostaa, kuulee",
+   "mistakes": [
+    {
+     "wrong": "Jos haluaa oppia kieltä, pitää puhuu paljon.",
+     "right": "Jos haluaa oppia kieltä, pitää puhua paljon."
+    },
+    {
+     "wrong": "Täällä ei voi uimaan.",
+     "right": "Täällä ei voi uida."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Täällä voi ostaa lippuja automaatista.",
+     "en": "Here one can buy tickets from the machine."
+    },
+    {
+     "s": "Metsässä kuulee linnun laulua.",
+     "en": "In the forest you hear birdsong."
+    }
+   ]
+  },
+  {
+   "id": "object-nominative-imperative-passive",
+   "level": "B1",
+   "area": "case",
+   "name": "Nominative object: imperative, passive, necessity",
+   "can_do_en": "Can use the nominative object in commands, passive sentences and necessity sentences.",
+   "example": "Osta maito kaupasta.",
+   "example_en": "Buy milk from the shop.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "imperative / passive / genitive + täytyy-pitää: object in nominative (plural -t; pronouns minut, sinut)",
+   "mistakes": [
+    {
+     "wrong": "Osta maidon kaupasta.",
+     "right": "Osta maito kaupasta."
+    },
+    {
+     "wrong": "Minun pitää lukea kirjan.",
+     "right": "Minun pitää lukea kirja."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Avaa ovi, kiitos.",
+     "en": "Open the door, please."
+    },
+    {
+     "s": "Kirje pitää lähettää tänään.",
+     "en": "The letter must be sent today."
+    }
+   ]
+  },
+  {
+   "id": "object-total-vs-partial",
+   "level": "B1",
+   "area": "case",
+   "name": "Total or partial object",
+   "can_do_en": "Can choose between a total object for a finished action and the partitive for an ongoing or unfinished one.",
+   "example": "Join kahvin ja söin leivän.",
+   "example_en": "I drank the coffee and ate the bread.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "total: genitive -n / nominative / -t (finished); partial: -a/-ä/-ta/-tä (unfinished)",
+   "mistakes": [
+    {
+     "wrong": "Join kahvia loppuun.",
+     "right": "Join kahvin loppuun."
+    },
+    {
+     "wrong": "Odotin bussin koko aamun.",
+     "right": "Odotin bussia koko aamun."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Luin kirjaa tunnin, mutta en lukenut sitä loppuun.",
+     "en": "I read the book for an hour but did not finish it."
+    },
+    {
+     "s": "Rakensimme talon yhdessä kesässä.",
+     "en": "We built the house in one summer."
+    }
+   ]
+  },
+  {
+   "id": "ordinal-numbers",
+   "level": "B1",
+   "area": "number",
+   "name": "Ordinal numbers",
+   "can_do_en": "Can use ordinal numbers for order, floors and dates in the right case.",
+   "example": "Hän asuu viidennessä kerroksessa.",
+   "example_en": "She lives on the fifth floor.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "cardinal + -s/-nnes: kolme → kolmas, viisi → viides, kahdeksan → kahdeksas; declines: viidennessä",
+   "mistakes": [
+    {
+     "wrong": "Hän asuu viides kerroksessa.",
+     "right": "Hän asuu viidennessä kerroksessa."
+    },
+    {
+     "wrong": "Olen ensimmäinen kerran täällä.",
+     "right": "Olen ensimmäistä kertaa täällä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Tämä on minun kolmas matkani Suomeen.",
+     "en": "This is my third trip to Finland."
+    },
+    {
+     "s": "Syntymäpäiväni on kesäkuun kahdeksas päivä.",
+     "en": "My birthday is on the eighth of June."
+    }
+   ]
+  },
+  {
+   "id": "time-essive-adessive",
+   "level": "B1",
+   "area": "case",
+   "name": "Time: maanantaina, keväällä, viime viikolla",
+   "can_do_en": "Can place events in time with the essive for days and the adessive for seasons and weeks.",
+   "example": "Maanantaina menen töihin, ja kesällä lähden lomalle.",
+   "example_en": "On Monday I go to work, and in summer I leave on holiday.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "weekday + -na/-nä (maanantaina); season / period + -lla/-llä (kesällä, viime viikolla)",
+   "mistakes": [
+    {
+     "wrong": "Maanantailla menen töihin.",
+     "right": "Maanantaina menen töihin."
+    },
+    {
+     "wrong": "Viime viikko olin sairas.",
+     "right": "Viime viikolla olin sairas."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Keväällä lumi sulaa nopeasti.",
+     "en": "In spring the snow melts quickly."
+    },
+    {
+     "s": "Ensi viikolla meillä on loma.",
+     "en": "Next week we have a holiday."
+    }
+   ]
+  },
+  {
+   "id": "time-duration-kuluttua-sitten",
+   "level": "B1",
+   "area": "adverb",
+   "name": "Duration, kuluttua, sitten",
+   "can_do_en": "Can say how long something lasts, when it will happen, and how long ago it was.",
+   "example": "Odotin bussia kaksi tuntia.",
+   "example_en": "I waited for the bus for two hours.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "duration: number + partitive (kolme vuotta); in X time: genitive + kuluttua/päästä; ago: partitive + sitten",
+   "mistakes": [
+    {
+     "wrong": "Palaan kolme päivää kuluttua.",
+     "right": "Palaan kolmen päivän kuluttua."
+    },
+    {
+     "wrong": "Asuin Turussa kolme vuoden.",
+     "right": "Asuin Turussa kolme vuotta."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hän muutti tänne viisi vuotta sitten.",
+     "en": "She moved here five years ago."
+    },
+    {
+     "s": "Kokous alkaa tunnin kuluttua.",
+     "en": "The meeting starts in an hour."
+    }
+   ]
+  },
+  {
+   "id": "genitive-subject-va-participle",
+   "level": "B2",
+   "area": "participle",
+   "name": "Genitive subject + -vA participle",
+   "can_do_en": "Can report what someone said or believes with a participle clause instead of an että clause.",
+   "example": "Hän sanoi tulevansa huomenna.",
+   "example_en": "He said that he would come tomorrow.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb of saying/thinking + genitive (or possessive suffix) + -vA participle: sanoi tulevansa",
+   "mistakes": [
+    {
+     "wrong": "Hän sanoi että tulevansa huomenna.",
+     "right": "Hän sanoi tulevansa huomenna."
+    },
+    {
+     "wrong": "Opettaja sanoi oppilaat oppivan nopeasti.",
+     "right": "Opettaja sanoi oppilaiden oppivan nopeasti."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Uskon hänen ymmärtävän asian.",
+     "en": "I believe he understands the matter."
+    },
+    {
+     "s": "Kerroimme lähtevämme aikaisin.",
+     "en": "We said we would leave early."
+    }
+   ]
+  },
+  {
+   "id": "genitive-subject-nut-participle",
+   "level": "B2",
+   "area": "participle",
+   "name": "Reference to the past with -nUt participle",
+   "can_do_en": "Can refer to an earlier event inside a participle clause with the -neen form.",
+   "example": "Hän väitti nähneensä vieraan miehen pihalla.",
+   "example_en": "He claimed to have seen a strange man in the yard.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "-nUt participle genitive (-neen) + possessive suffix: nähneensä, olleensa",
+   "mistakes": [
+    {
+     "wrong": "Hän väitti nähnyt vieraan miehen.",
+     "right": "Hän väitti nähneensä vieraan miehen."
+    },
+    {
+     "wrong": "Hän kertoi olleen sairas.",
+     "right": "Hän kertoi olleensa sairas."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Muistan tavanneeni hänet jo aiemmin.",
+     "en": "I remember having met him earlier."
+    },
+    {
+     "s": "Hän myönsi unohtaneensa avaimet.",
+     "en": "He admitted having forgotten the keys."
+    }
+   ]
+  },
+  {
+   "id": "temporal-participle-ttuaan",
+   "level": "B2",
+   "area": "participle",
+   "name": "Temporal clause with -ttuaan",
+   "can_do_en": "Can say what happened after an action with a compact -ttuaan clause.",
+   "example": "Luettuaan kirjeen hän istui hiljaa.",
+   "example_en": "After reading the letter he sat quietly.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Passive past participle partitive (-ttua/-tyä) + possessive suffix: luettuaan",
+   "mistakes": [
+    {
+     "wrong": "Syötyä hän lähti.",
+     "right": "Syötyään hän lähti."
+    },
+    {
+     "wrong": "Kirjeen lukuttuaan hän itki.",
+     "right": "Kirjeen luettuaan hän itki."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ruokailtuaan perhe lähti kävelylle.",
+     "en": "After eating, the family went for a walk."
+    },
+    {
+     "s": "Töistä palattuaan isä laittoi ruokaa.",
+     "en": "After returning from work, dad cooked food."
+    }
+   ]
+  },
+  {
+   "id": "temporal-infinitive-essaan",
+   "level": "B2",
+   "area": "infinitive",
+   "name": "Simultaneous action with -essaan",
+   "can_do_en": "Can describe two simultaneous actions of one subject using the -essA form.",
+   "example": "Kävellessään kotiin hän kuuli outoa ääntä.",
+   "example_en": "While walking home he heard a strange sound.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "2nd infinitive inessive -(e)ssA + possessive suffix: kävellessään",
+   "mistakes": [
+    {
+     "wrong": "Kävellessä kotiin hän kuuli outoa ääntä.",
+     "right": "Kävellessään kotiin hän kuuli outoa ääntä."
+    },
+    {
+     "wrong": "Kävellessään kotiin minä kuulin outoa ääntä.",
+     "right": "Kävellessäni kotiin kuulin outoa ääntä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Autoa ajaessaan ei saa puhua puhelimeen.",
+     "en": "One must not talk on the phone while driving."
+    },
+    {
+     "s": "Matkustaessani Lapissa näin revontulia.",
+     "en": "While travelling in Lapland I saw the northern lights."
+    }
+   ]
+  },
+  {
+   "id": "abessive-infinitive-matta",
+   "level": "B2",
+   "area": "infinitive",
+   "name": "Doing without: -mAttA",
+   "can_do_en": "Can say that something was done without doing something else.",
+   "example": "Hän lähti sanomatta mitään.",
+   "example_en": "He left without saying anything.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "3rd infinitive stem + -mAttA; object in partitive",
+   "mistakes": [
+    {
+     "wrong": "Hän lähti ei sanoen mitään.",
+     "right": "Hän lähti sanomatta mitään."
+    },
+    {
+     "wrong": "Poistuin ovi sulkematta.",
+     "right": "Poistuin ovea sulkematta."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hän vastasi empimättä.",
+     "en": "He answered without hesitating."
+    },
+    {
+     "s": "Älä lähde kertomatta minulle.",
+     "en": "Do not leave without telling me."
+    }
+   ]
+  },
+  {
+   "id": "instructive-infinitive-malla",
+   "level": "B2",
+   "area": "infinitive",
+   "name": "Means with -mAllA",
+   "can_do_en": "Can explain how something is achieved by doing something else.",
+   "example": "Opin suomea lukemalla uutisia.",
+   "example_en": "I learn Finnish by reading the news.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "3rd infinitive stem + -mAllA (adessive)",
+   "mistakes": [
+    {
+     "wrong": "Opin suomea lukea uutisia.",
+     "right": "Opin suomea lukemalla uutisia."
+    },
+    {
+     "wrong": "Voit oppia sanoja kirjoitamalla niitä.",
+     "right": "Voit oppia sanoja kirjoittamalla niitä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hän rentoutuu kuuntelemalla musiikkia.",
+     "en": "He relaxes by listening to music."
+    },
+    {
+     "s": "Ongelma ratkesi kysymällä neuvoa.",
+     "en": "The problem was solved by asking for advice."
+    }
+   ]
+  },
+  {
+   "id": "elative-infinitive-masta",
+   "level": "B2",
+   "area": "infinitive",
+   "name": "Refusing and avoiding with -mAstA",
+   "can_do_en": "Can use the elative infinitive after verbs of refusing, avoiding and forbidding.",
+   "example": "Hän kieltäytyi tulemasta kokoukseen.",
+   "example_en": "He refused to come to the meeting.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb of refusing/avoiding + 3rd infinitive elative -mAstA",
+   "mistakes": [
+    {
+     "wrong": "Hän kieltäytyi tulla kokoukseen.",
+     "right": "Hän kieltäytyi tulemasta kokoukseen."
+    },
+    {
+     "wrong": "Vältä puhumassa liikaa.",
+     "right": "Vältä puhumasta liikaa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hän pidättäytyi kommentoimasta asiaa.",
+     "en": "He refrained from commenting on the matter."
+    },
+    {
+     "s": "Lääkäri kielsi minua syömästä sokeria.",
+     "en": "The doctor forbade me to eat sugar."
+    }
+   ]
+  },
+  {
+   "id": "agent-participle-ma",
+   "level": "B2",
+   "area": "participle",
+   "name": "Agent participle -mA",
+   "can_do_en": "Can name the doer of an action inside a noun phrase.",
+   "example": "Opettajan kirjoittama kirje oli pitkä.",
+   "example_en": "The letter written by the teacher was long.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Genitive agent + verb stem + -mA/-mä + noun",
+   "mistakes": [
+    {
+     "wrong": "Opettaja kirjoittama kirje oli pitkä.",
+     "right": "Opettajan kirjoittama kirje oli pitkä."
+    },
+    {
+     "wrong": "Isä rakentanut talo on vanha.",
+     "right": "Isän rakentama talo on vanha."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Lapsen piirtämä kuva on seinällä.",
+     "en": "The picture drawn by the child is on the wall."
+    },
+    {
+     "s": "Ystäväni keittämä kahvi oli vahvaa.",
+     "en": "The coffee my friend brewed was strong."
+    }
+   ]
+  },
+  {
+   "id": "agent-participle-possessive",
+   "level": "B2",
+   "area": "participle",
+   "name": "Agent participle with possessive suffix",
+   "can_do_en": "Can say who did something by adding a possessive suffix to the -mA form.",
+   "example": "Eilen ostamani kirja on erinomainen.",
+   "example_en": "The book I bought yesterday is excellent.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Pronoun genitive + -mA + possessive suffix: ostamani, kirjoittamasi",
+   "mistakes": [
+    {
+     "wrong": "Eilen ostanut minun kirja on erinomainen.",
+     "right": "Eilen ostamani kirja on erinomainen."
+    },
+    {
+     "wrong": "Sinun kirjoittama kirje tuli perille.",
+     "right": "Sinun kirjoittamasi kirje tuli perille."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hänen kertomansa tarina oli surullinen.",
+     "en": "The story he told was sad."
+    },
+    {
+     "s": "Meidän valitsemamme reitti oli lyhyt.",
+     "en": "The route we chose was short."
+    }
+   ]
+  },
+  {
+   "id": "passive-past-participle-attribute",
+   "level": "B2",
+   "area": "participle",
+   "name": "Passive past participle as adjective",
+   "can_do_en": "Can describe a noun by what has been done to it using -ttu/-tty.",
+   "example": "Eilen ostettu leipä on jo syöty.",
+   "example_en": "The bread bought yesterday has already been eaten.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Passive stem + -ttu/-tty (inflects like an adjective)",
+   "mistakes": [
+    {
+     "wrong": "Kirje on kirjoittu eilen.",
+     "right": "Kirje on kirjoitettu eilen."
+    },
+    {
+     "wrong": "Talo on rakennetu kauan sitten.",
+     "right": "Talo on rakennettu kauan sitten."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ovi on suljettu.",
+     "en": "The door is closed."
+    },
+    {
+     "s": "Maalattu seinä kuivui nopeasti.",
+     "en": "The painted wall dried quickly."
+    }
+   ]
+  },
+  {
+   "id": "passive-present-participle-ttava",
+   "level": "B2",
+   "area": "participle",
+   "name": "Passive present participle -ttava",
+   "can_do_en": "Can say what must or can be done to something with a -ttava word.",
+   "example": "Tämä on helposti ymmärrettävä ohje.",
+   "example_en": "This is an easily understandable instruction.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Passive stem + -ttava/-ttävä (agrees with noun)",
+   "mistakes": [
+    {
+     "wrong": "Tämä ohje on helposti ymmärtävä.",
+     "right": "Tämä ohje on helposti ymmärrettävä."
+    },
+    {
+     "wrong": "Hoidettava asiat ovat pöydällä.",
+     "right": "Hoidettavat asiat ovat pöydällä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Tämä on tarkasti noudatettava sääntö.",
+     "en": "This is a rule that must be followed carefully."
+    },
+    {
+     "s": "Meillä on monta hoidettavaa asiaa.",
+     "en": "We have many matters to take care of."
+    }
+   ]
+  },
+  {
+   "id": "potential-mood",
+   "level": "B2",
+   "area": "verb-type",
+   "name": "Potential mood -ne-",
+   "can_do_en": "Can express probability with the potential verb form in formal writing.",
+   "example": "Hän lienee jo kotona.",
+   "example_en": "He is probably already at home.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb stem + -ne- + personal ending: lienee, tullee, saapunee",
+   "mistakes": [
+    {
+     "wrong": "He lienee kotona.",
+     "right": "He lienevät kotona."
+    },
+    {
+     "wrong": "Hän tulle huomenna.",
+     "right": "Hän tullee huomenna."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Juna saapunee puoli tuntia myöhässä.",
+     "en": "The train will probably arrive half an hour late."
+    },
+    {
+     "s": "Lienet väsynyt matkan jälkeen.",
+     "en": "You are probably tired after the trip."
+    }
+   ]
+  },
+  {
+   "id": "potential-perfect",
+   "level": "B2",
+   "area": "perfect",
+   "name": "Potential perfect",
+   "can_do_en": "Can speculate about a completed event with lienee plus a participle.",
+   "example": "Hän lienee jo lähtenyt.",
+   "example_en": "He has probably already left.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "lienee/lienevät + -nUt/-neet participle",
+   "mistakes": [
+    {
+     "wrong": "Hän lienee lähti.",
+     "right": "Hän lienee lähtenyt."
+    },
+    {
+     "wrong": "He lienevät lähtenyt.",
+     "right": "He lienevät lähteneet."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kirje lienee jo saapunut perille.",
+     "en": "The letter has probably already arrived."
+    },
+    {
+     "s": "He lienevät unohtaneet kokouksen.",
+     "en": "They have probably forgotten the meeting."
+    }
+   ]
+  },
+  {
+   "id": "conditional-perfect",
+   "level": "B2",
+   "area": "conditional",
+   "name": "Conditional perfect",
+   "can_do_en": "Can talk about unreal past situations and their imagined results.",
+   "example": "Jos olisin tiennyt, olisin soittanut.",
+   "example_en": "If I had known, I would have called.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "olisi- + personal ending + -nUt participle",
+   "mistakes": [
+    {
+     "wrong": "Jos olisin tiesin, olisin soittanut.",
+     "right": "Jos olisin tiennyt, olisin soittanut."
+    },
+    {
+     "wrong": "Jos he olisi tulleet, olisimme nähneet heidät.",
+     "right": "Jos he olisivat tulleet, olisimme nähneet heidät."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Olisimme tulleet, jos olisimme saaneet kutsun.",
+     "en": "We would have come if we had received an invitation."
+    },
+    {
+     "s": "Mitä olisit tehnyt minun tilanteessani?",
+     "en": "What would you have done in my situation?"
+    }
+   ]
+  },
+  {
+   "id": "nominative-object-exceptions",
+   "level": "B2",
+   "area": "case",
+   "name": "Nominative object exceptions",
+   "can_do_en": "Can choose the nominative for a whole object after necessity, imperative and passive.",
+   "example": "Minun täytyy lukea tämä kirja.",
+   "example_en": "I have to read this book.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Total object: nominative with imperative, passive and necessity (genitive subject)",
+   "mistakes": [
+    {
+     "wrong": "Minun täytyy lukea tämän kirjan.",
+     "right": "Minun täytyy lukea tämä kirja."
+    },
+    {
+     "wrong": "Kirjan luettiin eilen.",
+     "right": "Kirja luettiin eilen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ota kirja mukaasi.",
+     "en": "Take the book with you."
+    },
+    {
+     "s": "Uusi silta rakennettiin kaupunkiin.",
+     "en": "A new bridge was built in the town."
+    }
+   ]
+  },
+  {
+   "id": "quantifier-monta-monet",
+   "level": "B2",
+   "area": "number",
+   "name": "Monta versus monet",
+   "can_do_en": "Can distinguish monta plus partitive from monet in the plural.",
+   "example": "Monta kirjaa oli hyllyssä.",
+   "example_en": "Many books were on the shelf.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "monta + partitive singular; monet + nominative plural",
+   "mistakes": [
+    {
+     "wrong": "Monta kirja oli hyllyssä.",
+     "right": "Monta kirjaa oli hyllyssä."
+    },
+    {
+     "wrong": "Monet ihmistä tuli juhlaan.",
+     "right": "Monet ihmiset tulivat juhlaan."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Monet kirjat ovat vanhoja.",
+     "en": "Many books are old."
+    },
+    {
+     "s": "Pöydällä oli monta lasia.",
+     "en": "There were many glasses on the table."
+    }
+   ]
+  },
+  {
+   "id": "numeral-oblique-agreement",
+   "level": "B2",
+   "area": "number",
+   "name": "Numerals in other cases",
+   "can_do_en": "Can make a numeral and its noun agree in a local or other case.",
+   "example": "Kolmella lapsella on oma huone.",
+   "example_en": "Three children have their own room.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Numeral and noun in the same case (singular noun): kolmella lapsella",
+   "mistakes": [
+    {
+     "wrong": "Kolmella lasta on oma huone.",
+     "right": "Kolmella lapsella on oma huone."
+    },
+    {
+     "wrong": "Menin kolme ystävän kanssa elokuviin.",
+     "right": "Menin kolmen ystävän kanssa elokuviin."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Asuimme viidessä eri kaupungissa.",
+     "en": "We lived in five different cities."
+    },
+    {
+     "s": "Kirjoitin kirjeen neljälle ystävälle.",
+     "en": "I wrote a letter to four friends."
+    }
+   ]
+  },
+  {
+   "id": "instructive-case",
+   "level": "B2",
+   "area": "case",
+   "name": "Instructive case -in",
+   "can_do_en": "Can use frozen instructive phrases such as omin silmin.",
+   "example": "Näin tapahtuman omin silmin.",
+   "example_en": "I saw the event with my own eyes.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Plural stem + -in: silmin, käsin, jaloin",
+   "mistakes": [
+    {
+     "wrong": "Hän näki sen omalla silmin.",
+     "right": "Hän näki sen omin silmin."
+    },
+    {
+     "wrong": "Lapsi käveli paljain jaloilla lumessa.",
+     "right": "Lapsi käveli paljain jaloin lumessa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Teimme työn omin käsin.",
+     "en": "We did the work with our own hands."
+    },
+    {
+     "s": "Vieraat otettiin vastaan avoimin sylin.",
+     "en": "The guests were received with open arms."
+    }
+   ]
+  },
+  {
+   "id": "comitative-ine",
+   "level": "B2",
+   "area": "case",
+   "name": "Comitative -ine-",
+   "can_do_en": "Can say who or what accompanies the subject using the comitative.",
+   "example": "Perhe muutti koirineen uuteen taloon.",
+   "example_en": "The family moved with their dog into the new house.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Plural stem + -ine- + possessive suffix: koirineen",
+   "mistakes": [
+    {
+     "wrong": "Perhe muutti koirineen kanssa uuteen taloon.",
+     "right": "Perhe muutti koirineen uuteen taloon."
+    },
+    {
+     "wrong": "Tulin lapsinensa juhliin.",
+     "right": "Tulin lapsineni juhliin."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Opettaja saapui oppilaineen museoon.",
+     "en": "The teacher arrived at the museum with his pupils."
+    },
+    {
+     "s": "Hän osti talon kaikkine huonekaluineen.",
+     "en": "He bought the house with all its furniture."
+    }
+   ]
+  },
+  {
+   "id": "abessive-case-tta",
+   "level": "B2",
+   "area": "case",
+   "name": "Abessive case -ttA",
+   "can_do_en": "Can express lacking something with the abessive case.",
+   "example": "Hän lähti matkalle rahatta.",
+   "example_en": "He set off on a trip without money.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Noun stem + -ttA: rahatta, työttä, vaivatta",
+   "mistakes": [
+    {
+     "wrong": "Hän jäi työtta.",
+     "right": "Hän jäi työttä."
+    },
+    {
+     "wrong": "Se onnistui vaivaatta.",
+     "right": "Se onnistui vaivatta."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kahvi on hyvää myös sokeritta.",
+     "en": "Coffee is good even without sugar."
+    },
+    {
+     "s": "Hän selvisi tehtävästä avutta.",
+     "en": "He managed the task without help."
+    }
+   ]
+  },
+  {
+   "id": "derivation-llinen-ton",
+   "level": "B2",
+   "area": "adjective",
+   "name": "Adjectives with -llinen and -ton",
+   "can_do_en": "Can build adjectives meaning having or lacking something with suffixes.",
+   "example": "Se oli vaaraton mutta vaivalloinen työ.",
+   "example_en": "It was a harmless but laborious job.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Noun stem + -llinen (having) / -ton/-tön (lacking)",
+   "mistakes": [
+    {
+     "wrong": "Vaaratton ihmiset auttoivat meitä.",
+     "right": "Vaarattomat ihmiset auttoivat meitä."
+    },
+    {
+     "wrong": "Hän on tunnellinen ihminen.",
+     "right": "Hän on tunteellinen ihminen."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hän oli työtön mutta toiveikas.",
+     "en": "He was unemployed but hopeful."
+    },
+    {
+     "s": "Tämä on hyödyllinen ja käytännöllinen työkalu.",
+     "en": "This is a useful and practical tool."
+    }
+   ]
+  },
+  {
+   "id": "derivation-sto",
+   "level": "B2",
+   "area": "noun",
+   "name": "Collective nouns in -sto",
+   "can_do_en": "Can recognise and form collective and place nouns ending in -sto.",
+   "example": "Opiston kirjasto on avoinna iltaisin.",
+   "example_en": "The college library is open in the evenings.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Noun/verb stem + -sto/-stö: kirjasto, sanasto, opisto",
+   "mistakes": [
+    {
+     "wrong": "Hän työskentelee kirjastolla.",
+     "right": "Hän työskentelee kirjastossa."
+    },
+    {
+     "wrong": "Kirjastö on iso.",
+     "right": "Kirjasto on iso."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Tämä sanasto kuuluu kielikurssille.",
+     "en": "This vocabulary belongs to the language course."
+    },
+    {
+     "s": "Kasvisto on täällä hyvin rikas.",
+     "en": "The flora is very rich here."
+    }
+   ]
+  },
+  {
+   "id": "derivation-ja-agent",
+   "level": "B2",
+   "area": "noun",
+   "name": "Agent nouns in -ja",
+   "can_do_en": "Can form a noun for a person who does an action.",
+   "example": "Hän on hyvä kuuntelija.",
+   "example_en": "He is a good listener.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Verb stem + -ja/-jä: kuuntelija, kirjoittaja (gradation strong)",
+   "mistakes": [
+    {
+     "wrong": "Hän on hyvä kuuntelia.",
+     "right": "Hän on hyvä kuuntelija."
+    },
+    {
+     "wrong": "Kirja kertoo kirjoitajasta.",
+     "right": "Kirja kertoo kirjoittajasta."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ohjelman juontaja oli tuttu.",
+     "en": "The presenter of the programme was familiar."
+    },
+    {
+     "s": "Jokainen lukija ymmärtää tekstin.",
+     "en": "Every reader understands the text."
+    }
+   ]
+  },
+  {
+   "id": "concessive-vaikka",
+   "level": "B2",
+   "area": "conjunction",
+   "name": "Concession with vaikka",
+   "can_do_en": "Can state a contrast between facts without adding an extra mutta.",
+   "example": "Vaikka satoi, lähdimme ulos.",
+   "example_en": "Although it was raining, we went out.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "vaikka + clause, main clause without mutta",
+   "mistakes": [
+    {
+     "wrong": "Vaikka satoi, mutta lähdimme ulos.",
+     "right": "Vaikka satoi, lähdimme ulos."
+    },
+    {
+     "wrong": "Vaikka hän oli sairas, mutta hän tuli töihin.",
+     "right": "Vaikka hän oli sairas, hän tuli töihin."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Vaikka olin väsynyt, en mennyt nukkumaan.",
+     "en": "Although I was tired, I did not go to sleep."
+    },
+    {
+     "s": "Hän jatkoi työtä, vaikka kukaan ei kiittänyt.",
+     "en": "He continued working although nobody thanked him."
+    }
+   ]
+  },
+  {
+   "id": "concessive-huolimatta",
+   "level": "B2",
+   "area": "postposition",
+   "name": "Concession with huolimatta",
+   "can_do_en": "Can express disregard of an obstacle using huolimatta.",
+   "example": "Huolimatta sateesta lähdimme ulos.",
+   "example_en": "Despite the rain we went out.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "huolimatta + elative; huolimatta siitä, että + clause",
+   "mistakes": [
+    {
+     "wrong": "Huolimatta sade lähdimme ulos.",
+     "right": "Huolimatta sateesta lähdimme ulos."
+    },
+    {
+     "wrong": "Huolimatta että satoi, lähdimme ulos.",
+     "right": "Huolimatta siitä, että satoi, lähdimme ulos."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hän voitti vaikeuksista huolimatta.",
+     "en": "He won in spite of difficulties."
+    },
+    {
+     "s": "Siitä huolimatta hän jatkoi opiskelua.",
+     "en": "Nevertheless he continued studying."
+    }
+   ]
+  },
+  {
+   "id": "formal-nominal-style",
+   "level": "B2",
+   "area": "register",
+   "name": "Nominal style in formal writing",
+   "can_do_en": "Can turn verbs into -minen nouns to write in a formal register.",
+   "example": "Kokouksessa päätettiin hankkeen jatkamisesta.",
+   "example_en": "In the meeting it was decided to continue the project.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Genitive + -minen noun in a case: hankkeen jatkamisesta",
+   "mistakes": [
+    {
+     "wrong": "Kokouksessa päätettiin hanke jatkaminen.",
+     "right": "Kokouksessa päätettiin hankkeen jatkamisesta."
+    },
+    {
+     "wrong": "Hakemus jättäminen vie aikaa.",
+     "right": "Hakemuksen jättäminen vie aikaa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sopimuksen allekirjoittaminen siirtyi ensi viikkoon.",
+     "en": "Signing the agreement was postponed to next week."
+    },
+    {
+     "s": "Tutkimuksen valmistumista odotetaan kevääseen mennessä.",
+     "en": "The completion of the study is expected by spring."
+    }
+   ]
+  },
+  {
+   "id": "idiom-tapana",
+   "level": "B2",
+   "area": "possessive",
+   "name": "Habit with tapana",
+   "can_do_en": "Can describe a habitual action with the construction on tapana.",
+   "example": "Hänellä on tapana nousta aikaisin.",
+   "example_en": "He has a habit of getting up early.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Adessive + on tapana + 1st infinitive",
+   "mistakes": [
+    {
+     "wrong": "Hän on tapana nousta aikaisin.",
+     "right": "Hänellä on tapana nousta aikaisin."
+    },
+    {
+     "wrong": "Meillä on tapaan juoda kahvia.",
+     "right": "Meillä on tapana juoda kahvia."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Isoäidilläni oli tapana kertoa tarinoita.",
+     "en": "My grandmother used to tell stories."
+    },
+    {
+     "s": "Minulla ei ole tapana myöhästyä.",
+     "en": "I am not in the habit of being late."
+    }
+   ]
+  },
+  {
+   "id": "government-kuulua-allative",
+   "level": "B2",
+   "area": "case",
+   "name": "Government of kuulua",
+   "can_do_en": "Can express belonging or responsibility with kuulua and the allative.",
+   "example": "Tämä auto kuuluu naapurilleni.",
+   "example_en": "This car belongs to my neighbour.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "kuulua + allative (-lle)",
+   "mistakes": [
+    {
+     "wrong": "Tämä auto kuuluu naapurini.",
+     "right": "Tämä auto kuuluu naapurilleni."
+    },
+    {
+     "wrong": "Kirjasto kuuluu kaupungin.",
+     "right": "Kirjasto kuuluu kaupungille."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Tämä kunnia kuuluu koko ryhmälle.",
+     "en": "This credit belongs to the whole group."
+    },
+    {
+     "s": "Pihan vieressä oleva maa kuuluu seurakunnalle.",
+     "en": "The land next to the yard belongs to the parish."
+    }
+   ]
+  },
+  {
+   "id": "government-pyytaa-object-infinitive",
+   "level": "B2",
+   "area": "infinitive",
+   "name": "Asking and ordering with -mAAn",
+   "can_do_en": "Can ask or tell someone to do something using a partitive object and -maan.",
+   "example": "Pyysin häntä tulemaan mukaan.",
+   "example_en": "I asked him to come along.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "pyytää/käskeä + partitive object + 3rd infinitive illative -mAAn",
+   "mistakes": [
+    {
+     "wrong": "Pyysin hänelle tulla mukaan.",
+     "right": "Pyysin häntä tulemaan mukaan."
+    },
+    {
+     "wrong": "Käskin lapset menemään nukkumaan.",
+     "right": "Käskin lapsia menemään nukkumaan."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Opettaja kehotti oppilaita lukemaan tekstin.",
+     "en": "The teacher urged the pupils to read the text."
+    },
+    {
+     "s": "Äiti käski meitä siivoamaan huoneen.",
+     "en": "Mother told us to clean the room."
+    }
+   ]
+  },
+  {
+   "id": "cleft-sentence",
+   "level": "B2",
+   "area": "word-order",
+   "name": "Cleft sentences",
+   "can_do_en": "Can put one part of a sentence in focus with a Se oli X, joka construction.",
+   "example": "Se oli Matti, joka soitti minulle.",
+   "example_en": "It was Matti who called me.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Se on/oli + focus + joka/jota/jonka + clause",
+   "mistakes": [
+    {
+     "wrong": "Se oli Matti, mikä soitti minulle.",
+     "right": "Se oli Matti, joka soitti minulle."
+    },
+    {
+     "wrong": "Se oli Liisa, joka me odotimme.",
+     "right": "Se oli Liisa, jota me odotimme."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Se oli sinun veljesi, joka auttoi minua.",
+     "en": "It was your brother who helped me."
+    },
+    {
+     "s": "Se oli juuri tämä kirja, jota etsin.",
+     "en": "It was this very book that I was looking for."
+    }
+   ]
+  },
+  {
+   "id": "discourse-particles-han-pa",
+   "level": "B2",
+   "area": "register",
+   "name": "Particles -hAn and -pA",
+   "can_do_en": "Can add emphasis or shared knowledge with the clitic particles -hAn and -pA.",
+   "example": "Sehän on aivan totta!",
+   "example_en": "But that is quite true!",
+   "tenses": [],
+   "lessons": [],
+   "formula": "First word + -hAn/-pA (vowel harmony): sehän, täälläpä",
+   "mistakes": [
+    {
+     "wrong": "Minä tiedänhän sen.",
+     "right": "Minähän tiedän sen."
+    },
+    {
+     "wrong": "Täälläpa on kylmä!",
+     "right": "Täälläpä on kylmä!"
+    }
+   ],
+   "examples": [
+    {
+     "s": "Tämähän on mahtavaa!",
+     "en": "But this is wonderful!"
+    },
+    {
+     "s": "Täälläpä on kaunista!",
+     "en": "How beautiful it is here!"
+    }
+   ]
+  },
+  {
+   "id": "relative-clause-mika",
+   "level": "B2",
+   "area": "subordinate",
+   "name": "Relative mikä referring to a clause",
+   "can_do_en": "Can comment on a whole previous clause using mikä or mitä.",
+   "example": "Hän myöhästyi, mikä harmitti meitä.",
+   "example_en": "He was late, which annoyed us.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Clause, mikä + verb; kaikki/se + mitä",
+   "mistakes": [
+    {
+     "wrong": "Hän myöhästyi, joka harmitti meitä.",
+     "right": "Hän myöhästyi, mikä harmitti meitä."
+    },
+    {
+     "wrong": "Kaikki, joka hän sanoi, oli totta.",
+     "right": "Kaikki, mitä hän sanoi, oli totta."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kaikki, mitä lupasit, on tehty.",
+     "en": "Everything you promised has been done."
+    },
+    {
+     "s": "Hän voitti kilpailun, mikä yllätti kaikki.",
+     "en": "He won the competition, which surprised everyone."
+    }
+   ]
+  },
+  {
+   "id": "correlative-mita-sita",
+   "level": "B2",
+   "area": "comparison",
+   "name": "Mitä ... sitä correlation",
+   "can_do_en": "Can link two growing quantities with mitä ... sitä.",
+   "example": "Mitä enemmän luen, sitä paremmin ymmärrän.",
+   "example_en": "The more I read, the better I understand.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Mitä + comparative + clause, sitä + comparative + clause",
+   "mistakes": [
+    {
+     "wrong": "Mitä enemmän luen, sitten paremmin ymmärrän.",
+     "right": "Mitä enemmän luen, sitä paremmin ymmärrän."
+    },
+    {
+     "wrong": "Mitä enemmän harjoittelet, se parempi tulet.",
+     "right": "Mitä enemmän harjoittelet, sitä paremmaksi tulet."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Mitä aikaisemmin lähdemme, sitä vähemmän on liikennettä.",
+     "en": "The earlier we leave, the less traffic there is."
+    },
+    {
+     "s": "Mitä vanhemmaksi tulen, sitä rauhallisemmaksi muutun.",
+     "en": "The older I get, the calmer I become."
+    }
+   ]
+  },
+  {
+   "id": "purpose-jotta-ettei",
+   "level": "B2",
+   "area": "conjunction",
+   "name": "Purpose with jotta and ettei",
+   "can_do_en": "Can state a purpose using jotta or ettei with the conditional.",
+   "example": "Hän puhui hitaasti, jotta kaikki ymmärtäisivät.",
+   "example_en": "He spoke slowly so that everyone would understand.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "jotta + conditional; ettei + conditional (negative purpose)",
+   "mistakes": [
+    {
+     "wrong": "Hän puhui hitaasti, jotta kaikki ymmärtää.",
+     "right": "Hän puhui hitaasti, jotta kaikki ymmärtäisivät."
+    },
+    {
+     "wrong": "Puhuin selvästi, jotta he ymmärtäisin.",
+     "right": "Puhuin selvästi, jotta he ymmärtäisivät."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Lähdin ajoissa, jotta ehtisin junaan.",
+     "en": "I left early so that I would catch the train."
+    },
+    {
+     "s": "Hän puhui hiljaa, ettei lapsi heräisi.",
+     "en": "He spoke quietly so that the child would not wake up."
+    }
+   ]
+  },
+  {
+   "id": "formal-conditional-mikali-kunhan",
+   "level": "B2",
+   "area": "conjunction",
+   "name": "Conditions with mikäli and kunhan",
+   "can_do_en": "Can state a formal condition with mikäli or a proviso with kunhan.",
+   "example": "Mikäli kysymyksiä ilmenee, ottakaa yhteyttä.",
+   "example_en": "If any questions arise, please get in touch.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "mikäli + indicative; kunhan + indicative (provided that)",
+   "mistakes": [
+    {
+     "wrong": "Mikäli kysymyksiä ilmenevät, ottakaa yhteyttä.",
+     "right": "Mikäli kysymyksiä ilmenee, ottakaa yhteyttä."
+    },
+    {
+     "wrong": "Mikäli sinä tulee, soita ensin.",
+     "right": "Mikäli tulet, soita ensin."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Voit tulla mukaan, kunhan olet hiljaa.",
+     "en": "You may come along as long as you are quiet."
+    },
+    {
+     "s": "Mikäli aikataulu muuttuu, ilmoitamme siitä.",
+     "en": "If the schedule changes, we will let you know."
+    }
+   ]
+  },
+  {
+   "id": "existential-action-verb",
+   "level": "B2",
+   "area": "existential",
+   "name": "Existential sentences with action verbs",
+   "can_do_en": "Can introduce new people or things with an action verb and a partitive subject.",
+   "example": "Pihalla leikkii lapsia.",
+   "example_en": "Children are playing in the yard.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Place + 3rd person singular verb + partitive subject",
+   "mistakes": [
+    {
+     "wrong": "Pihalla leikkivät lapsia.",
+     "right": "Pihalla leikkii lapsia."
+    },
+    {
+     "wrong": "Kadulla kävelevät ihmisiä.",
+     "right": "Kadulla kävelee ihmisiä."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Taivaalla lentää lintuja.",
+     "en": "Birds are flying in the sky."
+    },
+    {
+     "s": "Ikkunan takana kasvaa vanhoja puita.",
+     "en": "Old trees grow behind the window."
+    }
+   ]
+  },
+  {
+   "id": "passive-second-infinitive-ttaessa",
+   "level": "B2",
+   "area": "passive",
+   "name": "Passive -ttAessA clauses",
+   "can_do_en": "Can state general conditions of an activity with the passive temporal form.",
+   "example": "Autoa ajettaessa on käytettävä turvavyötä.",
+   "example_en": "When driving a car one must use a seatbelt.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Passive stem + -ttAessA (no possessive suffix)",
+   "mistakes": [
+    {
+     "wrong": "Taloa rakennetaessa sattui onnettomuus.",
+     "right": "Taloa rakennettaessa sattui onnettomuus."
+    },
+    {
+     "wrong": "Kokousta pidettäessään puhelimet suljettiin.",
+     "right": "Kokousta pidettäessä puhelimet suljettiin."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Ruokaa valmistettaessa on pestävä kädet.",
+     "en": "When preparing food one must wash one's hands."
+    },
+    {
+     "s": "Päätöstä tehtäessä kaikkia kuunneltiin.",
+     "en": "When the decision was made, everyone was heard."
+    }
+   ]
+  },
+  {
+   "id": "temporal-ennen-kuin",
+   "level": "B2",
+   "area": "subordinate",
+   "name": "Ennen kuin clauses",
+   "can_do_en": "Can express that one thing happens before another with a positive verb.",
+   "example": "Älä lähde, ennen kuin olet syönyt.",
+   "example_en": "Do not leave before you have eaten.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "ennen kuin + positive verb (no negation)",
+   "mistakes": [
+    {
+     "wrong": "Pese kädet, ennen kuin et syö.",
+     "right": "Pese kädet, ennen kuin syöt."
+    },
+    {
+     "wrong": "Ennen kuin mene töihin, juo kahvi.",
+     "right": "Ennen kuin menet töihin, juo kahvi."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Hän ehti pois, ennen kuin sade alkoi.",
+     "en": "He got away before the rain began."
+    },
+    {
+     "s": "Ennen kuin vastaat, mieti hetki.",
+     "en": "Before you answer, think for a moment."
+    }
+   ]
+  },
+  {
+   "id": "indefinite-tahansa",
+   "level": "B2",
+   "area": "pronoun",
+   "name": "Free-choice pronouns with tahansa",
+   "can_do_en": "Can say that any one of a group will do using a declined pronoun plus tahansa.",
+   "example": "Voit ottaa minkä tahansa kirjan.",
+   "example_en": "You may take any book.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Pronoun declined + tahansa (kuka tahansa, minkä tahansa)",
+   "mistakes": [
+    {
+     "wrong": "Voit ottaa mikä tahansa kirjan.",
+     "right": "Voit ottaa minkä tahansa kirjan."
+    },
+    {
+     "wrong": "Voit kysyä kuka tahansa.",
+     "right": "Voit kysyä keneltä tahansa."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kuka tahansa voi osallistua.",
+     "en": "Anyone can take part."
+    },
+    {
+     "s": "Soita minulle milloin tahansa.",
+     "en": "Call me at any time."
+    }
+   ]
+  },
+  {
+   "id": "time-postpositions-kuluessa",
+   "level": "B2",
+   "area": "postposition",
+   "name": "Time postpositions kuluessa and kuluttua",
+   "can_do_en": "Can give deadlines and future points in time with a genitive plus postposition.",
+   "example": "Vastaus tulee viikon kuluessa.",
+   "example_en": "The answer will come within a week.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Genitive + kuluessa/kuluttua/sisällä (singular noun)",
+   "mistakes": [
+    {
+     "wrong": "Vastaus tulee viikko kuluessa.",
+     "right": "Vastaus tulee viikon kuluessa."
+    },
+    {
+     "wrong": "Kolme vuotta kuluttua muutan.",
+     "right": "Kolmen vuoden kuluttua muutan."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Kahden päivän kuluttua lähdemme matkalle.",
+     "en": "In two days we set off on a trip."
+    },
+    {
+     "s": "Ilmoitus on tehtävä kuukauden sisällä.",
+     "en": "The notice must be made within a month."
+    }
+   ]
+  },
+  {
+   "id": "cause-vuoksi-ansiosta",
+   "level": "B2",
+   "area": "postposition",
+   "name": "Cause with vuoksi and ansiosta",
+   "can_do_en": "Can give reasons in written style with postpositions that follow the genitive.",
+   "example": "Hyvän suunnittelun ansiosta hanke onnistui.",
+   "example_en": "Thanks to good planning the project succeeded.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "Genitive + vuoksi/takia/ansiosta/johdosta",
+   "mistakes": [
+    {
+     "wrong": "Hyvä suunnittelu ansiosta hanke onnistui.",
+     "right": "Hyvän suunnittelun ansiosta hanke onnistui."
+    },
+    {
+     "wrong": "Sade vuoksi peruttiin kokous.",
+     "right": "Sateen vuoksi kokous peruttiin."
+    }
+   ],
+   "examples": [
+    {
+     "s": "Sairauden vuoksi hän jäi kotiin.",
+     "en": "Because of illness he stayed at home."
+    },
+    {
+     "s": "Liikenneongelmien johdosta juna myöhästyi.",
+     "en": "Due to traffic problems the train was late."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,561 @@
+{
+ "id": "city-s07-e06",
+ "kind": "comic",
+ "series": "city-s07",
+ "no": 6,
+ "level": "A2",
+ "title": "The Missing Bicycle Bell",
+ "summary": "A bicycle bell goes missing, and a mechanic recognizes its round shape.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S07 - Case Files: Maple Street"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-69fc573a",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Leo": "carlos",
+  "Victor": "carlos",
+  "Emma": "ama",
+  "James": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Silent Bicycle",
+   "sentences": [
+    {
+     "who": "Leo",
+     "text": "I came to collect my bicycle.",
+     "img": "c1-p01-ff683d32",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The repair is finished, except for one thing.",
+     "img": "c1-p02-92218f33",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "What happened to my bell?",
+     "img": "c1-p03-837452ba",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I removed it to fix the handle.",
+     "img": "c1-p04-bec0f73e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you check the repair tray?",
+     "img": "c1-p05-ab1fbd89",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is a spare wheel here.",
+     "img": "c1-p06-afbfe69a",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "That wheel belongs to another owner.",
+     "img": "c1-p07-30cb2872",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I would like my old bell back.",
+     "img": "c1-p08-f73e7dc2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We need to check both trays.",
+     "img": "c1-p09-3a0c1308",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is this little tool yours?",
+     "img": "c1-p10-c9bc6e69",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, I use it to fix clamps.",
+     "img": "c1-p11-980361fe",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "My bicycle sounds very quiet today.",
+     "img": "c1-p12-5b7410ca",
+     "h": 810
+    }
+   ],
+   "words": [
+    "bicycle",
+    "collect",
+    "repair",
+    "bell",
+    "handle",
+    "fix",
+    "check",
+    "wheel",
+    "spare",
+    "owner",
+    "tool"
+   ],
+   "quiz": [
+    {
+     "q": "What is missing?",
+     "options": [
+      "Bell",
+      "Wheel",
+      "Seat"
+     ],
+     "answer": 0,
+     "explain": "Leo says, \"What happened to my bell?\""
+    },
+    {
+     "q": "What color is Leo’s bicycle?",
+     "options": [
+      "Blue",
+      "Orange",
+      "Pink"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Orange\"."
+    },
+    {
+     "q": "What does James find?",
+     "options": [
+      "A cup",
+      "A book",
+      "A wrench"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A wrench\"."
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "What is empty on the handlebar?"
+   },
+   "say": {
+    "q": "Ask about a missing bell.",
+    "a": [
+     "What happened to my bell?",
+     "Could you check my bell?"
+    ]
+   }
+  },
+  {
+   "title": "Two Repair Trays",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "Each repair has its own tray.",
+     "img": "c2-p01-65445622",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you check the other tray?",
+     "img": "c2-p02-8d08661b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "This tool was in the cream tray.",
+     "img": "c2-p03-1cd72d92",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I need that tool to fix the clamp.",
+     "img": "c2-p04-89d03501",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Should we replace the missing part?",
+     "img": "c2-p05-91f86c06",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Not until we find the owner.",
+     "img": "c2-p06-3f558450",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is a spare bell here.",
+     "img": "c2-p07-96b27749",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "That square one is a spare.",
+     "img": "c2-p08-66388380",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Mine is round, like a little moon.",
+     "img": "c2-p09-7cee479b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could another customer collect the wrong tray?",
+     "img": "c2-p10-65d67d46",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Nobody has taken a tray today.",
+     "img": "c2-p11-c43c4e52",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Then we should check beneath the wheel.",
+     "img": "c2-p12-bea01265",
+     "h": 810
+    }
+   ],
+   "words": [
+    "repair",
+    "check",
+    "tool",
+    "fix",
+    "replace",
+    "owner",
+    "bell",
+    "spare",
+    "collect",
+    "wheel",
+    "beneath"
+   ],
+   "quiz": [
+    {
+     "q": "What shape is Leo’s bell?",
+     "options": [
+      "Square",
+      "Round",
+      "Triangle"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Round\"."
+    },
+    {
+     "q": "What shape is the spare bell?",
+     "options": [
+      "Square",
+      "Round",
+      "Oval"
+     ],
+     "answer": 0,
+     "explain": "Victor says, \"That square one is a spare.\""
+    },
+    {
+     "q": "Where will they look next?",
+     "options": [
+      "Outside",
+      "In a book",
+      "Beneath the wheel"
+     ],
+     "answer": 2,
+     "explain": "James says, \"Then we should check beneath the wheel.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What shape is the spare bell?"
+   },
+   "say": {
+    "q": "Ask to check another tray.",
+    "a": [
+     "Could you check the other tray?",
+     "Could you check this tray?"
+    ]
+   }
+  },
+  {
+   "title": "The Round Bell",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "Let me move this spare wheel.",
+     "img": "c3-p01-227b9585",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is something behind it.",
+     "img": "c3-p02-86885d5a",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "A round bell is in that tray.",
+     "img": "c3-p03-1652334e",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I remember this shape from the repair.",
+     "img": "c3-p04-01a9db5f",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "That is my bell, I think.",
+     "img": "c3-p05-39742063",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "How can we identify its owner?",
+     "img": "c3-p06-b53edf87",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The handle clamp has a small scratch.",
+     "img": "c3-p07-bf23af10",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "My old clamp has that scratch.",
+     "img": "c3-p08-962c5be6",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We need to check the fit.",
+     "img": "c3-p09-384f0d55",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "I can replace the worn screw.",
+     "img": "c3-p10-c6adf1f6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Will you replace the whole clamp?",
+     "img": "c3-p11-cbbaf6fd",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "No, the handle clamp is still strong.",
+     "img": "c3-p12-82a87ad6",
+     "h": 810
+    }
+   ],
+   "words": [
+    "wheel",
+    "spare",
+    "bell",
+    "repair",
+    "owner",
+    "handle",
+    "check",
+    "replace"
+   ],
+   "quiz": [
+    {
+     "q": "Where was the bell?",
+     "options": [
+      "In a tray behind the wheel",
+      "Outside",
+      "In a bag"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"In a tray behind the wheel\"."
+    },
+    {
+     "q": "What identifies the clamp?",
+     "options": [
+      "A ribbon",
+      "A scratch",
+      "A sticker"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"The handle clamp has a small scratch.\""
+    },
+    {
+     "q": "What will Victor replace?",
+     "options": [
+      "The wheel",
+      "The bicycle",
+      "The screw"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"I can replace the worn screw.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What mark is on the clamp?"
+   },
+   "say": {
+    "q": "Explain what needs checking.",
+    "a": [
+     "We need to check the fit.",
+     "We need to check the clamp."
+    ]
+   }
+  },
+  {
+   "title": "A Flower on the Bell",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "Before you collect it, look underneath.",
+     "img": "c4-p01-ec4caebb",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "That flower looks very familiar.",
+     "img": "c4-p02-6edb68fd",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "It matches our four wooden tokens.",
+     "img": "c4-p03-7fede862",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I never noticed that flower before.",
+     "img": "c4-p04-f41e9e6f",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The previous owner may know its story.",
+     "img": "c4-p05-2be8b663",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we collect more clues tomorrow?",
+     "img": "c4-p06-61477a2e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I would like to meet that owner.",
+     "img": "c4-p07-ce56cad1",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "First, let me finish your bicycle.",
+     "img": "c4-p08-e5e4d8bf",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The wheel turns smoothly now.",
+     "img": "c4-p09-065ab771",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The repair is complete. Try the bell.",
+     "img": "c4-p10-bac7b678",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Now everyone can hear me coming!",
+     "img": "c4-p11-f0dfe207",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Who made all these little sunflowers?",
+     "img": "c4-p12-fbcd0ff5",
+     "h": 810
+    }
+   ],
+   "words": [
+    "collect",
+    "owner",
+    "bicycle",
+    "wheel",
+    "repair",
+    "bell",
+    "underneath"
+   ],
+   "quiz": [
+    {
+     "q": "What is engraved on the bell?",
+     "options": [
+      "A star",
+      "A sunflower",
+      "A moon"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A sunflower\"."
+    },
+    {
+     "q": "How many wooden tokens are shown?",
+     "options": [
+      "Four",
+      "Two",
+      "Six"
+     ],
+     "answer": 0,
+     "explain": "James says, \"It matches our four wooden tokens.\""
+    },
+    {
+     "q": "Who may know the story?",
+     "options": [
+      "A new customer",
+      "A driver",
+      "The previous owner"
+     ],
+     "answer": 2,
+     "explain": "Victor says, \"The previous owner may know its story.\""
+    }
+   ],
+   "clue": {
+    "at": 1,
+    "q": "What is engraved underneath the bell?"
+   },
+   "say": {
+    "q": "Ask to meet the previous owner.",
+    "a": [
+     "I would like to meet that owner.",
+     "I would like to meet the previous owner."
+    ]
+   }
+  }
+ ]
+}
