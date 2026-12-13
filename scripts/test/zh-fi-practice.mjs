@@ -1,26 +1,22 @@
 // Test luyện ngữ pháp zh/fi (chinese-course.md, finnish-course.md; CÙNG js/espr.js bảng TLC.zh/fi, gói thật web/packs/tl/zh|fi/drill): bảng App.zhGx/fiGx 15 ngôn ngữ, bundle zhpr/fipr (add-on EXT_NO), route, phiên A1 + B2 đúng/sai → giải thích sâu gx.
 import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module'; import jsdom from 'jsdom';
-const require = createRequire(import.meta.url), WEB = 'web', L15 = ['en', 'vi', 'es', 'pt', 'fr', 'de', 'id', 'th', 'zh', 'ja', 'ko', 'hi', 'ar', 'ru', 'tr'];
+const WEB = 'web', L15 = 'en vi es pt fr de id th zh ja ko hi ar ru tr'.split(' '), rd = f => fs.readFileSync(path.join(WEB, f), 'utf8');
 let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.error('✗', m); } else console.log('✓', m); };
-const html = fs.readFileSync(path.join(WEB, 'app', 'index.html'), 'utf8'), scripts = [...html.matchAll(/<script(?: defer)? src="([^"]+)"><\/script>/g)].map(m => m[1]);
-const vc = new jsdom.VirtualConsole(), errors = []; vc.on('jsdomError', e => { if (!/Not implemented|Could not parse CSS/.test(e.message)) errors.push(e.message); });
-const dom = new jsdom.JSDOM(html.replace(/<!--hero-->[\s\S]*?<!--\/hero-->/, '').replace(/<script(?: defer)? src="[^"]+"><\/script>/g, '').replace(/<link[^>]+>/g, ''), { url: 'http://localhost/app/#/practice', runScripts: 'outside-only', pretendToBeVisual: true, virtualConsole: vc });
-const w = dom.window; w.scrollTo = () => {}; w.HTMLElement.prototype.scrollIntoView = () => {}; w.matchMedia = () => ({ matches: false, addEventListener() {}, addListener() {} }); w.CSS = { escape: s => s };
-w.fetch = async () => ({ ok: false, status: 404, json: async () => ({}), text: async () => '' });
-for (const f of scripts) { try { w.eval(fs.readFileSync(path.join(WEB, f), 'utf8')); } catch (e) { errors.push(f + ': ' + e.message); } }
-require('./lazyfix.js')(w, fs, path, WEB, errors);
-const tick = (ms = 20) => new Promise(r => setTimeout(r, ms)); for (let k = 0; k < 100 && !w.document.querySelector('#modeGrid'); k++) await tick(100);
+// Dựng app trong jsdom: nạp từng script của app/index.html, các gói tải lười đọc thẳng từ đĩa (lazyfix.js).
+const errors = [], vc = new jsdom.VirtualConsole(), SCRIPT = /<script(?: defer)? src="([^"]+)"><\/script>/g;
+vc.on('jsdomError', e => /Not implemented|Could not parse CSS/.test(e.message) || errors.push(e.message));
+const page = rd('app/index.html'), w = new jsdom.JSDOM(page.replace(/<!--hero-->[\s\S]*?<!--\/hero-->/, '').replace(SCRIPT, '').replace(/<link[^>]+>/g, ''),
+  { url: 'http://localhost/app/#/practice', runScripts: 'outside-only', pretendToBeVisual: true, virtualConsole: vc }).window;
+Object.assign(w, { scrollTo() {}, CSS: { escape: s => s }, matchMedia: () => ({ matches: false, addEventListener() {}, addListener() {} }), fetch: async () => ({ ok: false, status: 404, json: async () => ({}), text: async () => '' }) });
+w.HTMLElement.prototype.scrollIntoView = () => {};
+for (const m of page.matchAll(SCRIPT)) { try { w.eval(rd(m[1])); } catch (e) { errors.push(m[1] + ': ' + e.message); } }
+createRequire(import.meta.url)('./lazyfix.js')(w, fs, path, WEB, errors);
+const tick = (ms = 20) => new Promise(r => setTimeout(r, ms));
+for (let k = 0; k < 100 && !w.document.querySelector('#modeGrid'); k++) await tick(100);
 ok(!errors.length, 'nạp mã + bundle không lỗi' + (errors.length ? ': ' + errors.join(' | ') : ''));
 const { App, UI } = w, $ = s => w.document.querySelector(s), $$ = s => [...w.document.querySelectorAll(s)];
-
-// (a) bảng + bundle + route
-ok(L15.every(l => App.ptGx[l] === `packs/tl/pt/drill/gx-${l}.js` && App.ptPx[l] === `packs/tl/pt/px-${l}.js` && fs.existsSync(path.join(WEB, App.ptGx[l])) && fs.existsSync(path.join(WEB, App.ptPx[l]))) && Object.keys(App.ptGx).length === 15 && Object.keys(App.ptPx).length === 15, 'App.ptGx/ptPx: 15 ngôn ngữ, gói có thật trong web/packs/tl/pt');
-const bun = fs.readFileSync(path.join(WEB, 'js/bundles.js'), 'utf8'), study = fs.readFileSync(path.join(WEB, 'js/study.js'), 'utf8');
-ok(/ptpr: \['packs\/tl\/pt\/drill\/dr\.js'\]/.test(bun) && /ptpx: \['packs\/tl\/pt\/px\.js'\]/.test(bun), 'bundle ptpr/ptpx trỏ web/packs (không thêm byte cpack)');
-ok(/\n {4}pt: \{[^\n]*App\.espr\(q\.get\('lv'\), q\.get\('p'\), 'pt'\)/.test(study) && /\n {4}ptp: \{[^\n]*App\.espron\(q\.get\('tp'\), q\.get\('m'\), 'pt'\)/.test(study), 'study.js: MODES.pt → espr(…, pt), MODES.ptp → espron(…, pt)');
-
-
-const appjs = fs.readFileSync(path.join(WEB, 'js/app.js'), 'utf8');
+const bun = rd('js/bundles.js'), study = rd('js/study.js');
+const appjs = rd('js/app.js');
 const loaded = []; App.loadScript = async src => { loaded.push(src); w.eval(fs.readFileSync(path.join(WEB, src), 'utf8')); };
 const spoken = [], accents = [], rewards = []; UI.tts = (t, a) => { spoken.push(t); accents.push(a); }; App.reward = async d => { rewards.push(d); };
 const fullOf = it => it[2].replace('___', it[3]).replace(/\s*\([^)]*\)/, '').trim(), sortT = a => a.slice().sort().join('|');
