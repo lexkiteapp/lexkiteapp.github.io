@@ -1,6 +1,6 @@
 # Truyện ngắn cho ngôn ngữ đích (fr/pt, sau đó es) – spec 1 trang
 
-> Mục tiêu: trục `parity:<tl>` đòi `stories: 30` (TARGET-PARITY §3 P7). Hiện `content/target/<tl>/stories.json` chưa có ở ngôn ngữ nào và **không có mã nào đọc nó** (truyện hiện chỉ có tiếng Anh: `content/lesson/stories.json` → `build-stories.mjs` → `web/cpack/lesson/stories.js`, mọi dòng là `en`). Cần quyết định trước khi viết 30 truyện × 2 ngôn ngữ.
+> TL;DR: trục `parity:<tl>` đòi `stories: 30` (TARGET-PARITY §3 P7). Hiện `content/target/<tl>/stories.json` chưa có ở ngôn ngữ nào và **không có mã nào đọc nó** (truyện hiện chỉ có tiếng Anh: `content/lesson/stories.json` → `build-stories.mjs` → `web/cpack/lesson/stories.js`, mọi dòng là `en`). Cần quyết định trước khi viết 30 truyện × 2 ngôn ngữ.
 
 ## Đề xuất (rẻ nhất, không viết engine mới)
 - **Nguồn**: `content/target/<tl>/stories.json` = `{v:1, tl, items:[…]}`, mỗi truyện **cùng lược đồ** `content/lesson/stories.json` (id `<tl>-…`, `kind:"story"`, `cefr` A1–B2, `em`, `title`, `lines:[{who:ama|carlos, <tl>:"…", en:"…"}]`, `checks` q/tap/match) nhưng câu chính ở khoá `<tl>`; mỗi dòng còn có `tr:{vi,es,…}` 15 ngôn ngữ (nhãn bấm-xem-nghĩa, dùng chung cơ chế `exTr`).

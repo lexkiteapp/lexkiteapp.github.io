@@ -27,6 +27,7 @@
 - [samples-visual](specs/samples-visual.md) — thư viện công khai lướt bằng mắt (huy hiệu, bento, thẻ, cổng SEO); đọc khi sửa /samples/ và các tab cùng họ
 - [byte-diet](specs/byte-diet.md) — đo khung app/web/js theo tệp + 4 PR gọt byte (dữ liệu ra gói lười, CSS gói, sync nạp lúc rảnh, dọn chết); đọc khi PR đỏ size-budget
 - [toeic-learn-first](specs/toeic-learn-first.md) — spec "học cách làm trước, luyện sau" cho TOEIC; đọc khi làm bài giảng/UX luyện đề TOEIC
+- [target-stories](specs/target-stories.md) — truyện ngắn A1–B2 cho ngôn ngữ đích fr/pt (lược đồ 15 ngôn ngữ, cổng stories-check); đọc khi viết/sửa truyện fr/pt hoặc nối truyện vào app
 - [muse-intake](specs/muse-intake.md) — clip Meta Muse thả inbox → QC → autopilot
 - [retention-1211](specs/retention-1211.md) — baseline giữ chân 12/11 (D1/D7, 5 điểm rơi) + cách đo ở Quản trị; đọc khi: làm vòng thói quen/nhắc/quay lại
 - [backlog-1211](specs/backlog-1211.md) — đối chiếu spec ↔ main 12/11: hạng mục #1–#12 xong/dở/chưa; đọc khi: chọn việc tiếp theo trong backlog nâng cấp
