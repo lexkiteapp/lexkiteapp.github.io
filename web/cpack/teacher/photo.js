@@ -1,7 +1,7 @@
 /* TPhoto – giáo viên ẢNH (hình minh họa do AI tạo: Emma Carter, James Miller) thay giáo viên 2D ở MỌI màn (docs/CHARACTERS.md §Giáo viên ảnh).
  * MẶC ĐỊNH NẰM Ở ĐÂY: nạp xong là Chars.slot/img/still/poster/avatar/name trả ảnh + tên Emma/James, nơi gọi không phải xin. Cờ tắt → nguyên bản 2D.
  * Gói lười: web/js/bundles.js (danh sách TEACH) đặt tệp này ĐẦU mọi gói có giáo viên; cổng scripts/test/tphoto.mjs đỏ khi màn gọi Chars.* mà gói thiếu nó. Bài học + Call: thêm cpack/teacher/live.js.
- * Ảnh WebP 320/640 w, nền trong suốt, 9 biểu cảm/người (scripts/teach/photo-build.sh) + avatar 192/384 vuông (photo-avatar.sh).
+ * Ảnh WebP 320/640 w, nền trong suốt, 13 biểu cảm/người (scripts/teach/photo-build.sh) + avatar 192/384 vuông (photo-avatar.sh).
  * Cờ: cfg tphoto='0' tắt khẩn (về 2D ngay) · '1' mọi người · trống = nhóm thử 50/50 (lk.tphotob, tphoto_pct) · lk.tphoto / ?tphoto=0|1 ép tay. Demo / sandbox / trình duyệt tự động = 2D trừ khi ép.
  * Người: vai cố định ama = Emma, carlos = James (Call, thẻ nói: lời + giọng thu sẵn theo vai). Giáo viên DẪN (Chars.slot, bài học) theo lựa chọn ở Cài đặt (lk.tpw). */
 (function (g) {
@@ -19,10 +19,10 @@
   const role = w => ((g.Chars ? g.Chars.id(w) : w) === 'carlos' ? 'james' : 'emma'); // vai cố định (không theo lựa chọn)
   const voiceOf = p => (p === 'james' ? 'carlos' : 'ama');
   const NAME = { emma: 'Emma Carter', james: 'James Miller' }, SIZE = { emma: [1080, 1397], james: [1122, 1397] }; // cỡ gốc (cắt chung mỗi người – photo-build.sh)
-  const FALLBACK = { james: { thumbs: 'fist' } }; // James không có ảnh ngón cái → nắm tay vui
-  const EXPR = ['neutral', 'attentive', 'speak', 'warm', 'radiant', 'think', 'surprise', 'thumbs', 'fist'];
-  // tư thế 2D cũ → biểu cảm ảnh. Đang học = neutral/attentive · chào/đúng = warm · đúng liên tiếp/hoàn thành = thumbs/fist · kỷ lục = surprise · sai/giải thích = think
-  const POSE = { talk: 'warm', wave: 'warm', happy: 'warm', listen: 'attentive', point: 'attentive', explain: 'speak', encourage: 'radiant', laugh: 'radiant', cheer: 'warm', clap: 'thumbs', thumbs_up: 'thumbs', concern: 'think', thinking: 'think', empathy: 'attentive', surprise: 'surprise', hold_card: 'neutral', count: 'neutral' };
+  const FALLBACK = {}; // chỗ cho biểu cảm một người chưa có ảnh (hiện đủ 13/13 cả hai)
+  const EXPR = ['neutral', 'attentive', 'speak', 'warm', 'radiant', 'think', 'surprise', 'thumbs', 'fist', 'concern', 'clap', 'laugh'];
+  // tư thế 2D cũ → biểu cảm ảnh. Đang học = neutral/attentive · chào/đúng = warm · đúng liên tiếp/hoàn thành = thumbs/fist · kỷ lục = surprise · sai/giải thích = think · đồng cảm = concern · vỗ tay = clap · cười vui = laugh
+  const POSE = { talk: 'warm', wave: 'warm', happy: 'warm', listen: 'attentive', point: 'attentive', explain: 'speak', encourage: 'radiant', laugh: 'laugh', cheer: 'warm', clap: 'clap', thumbs_up: 'thumbs', concern: 'concern', thinking: 'think', empathy: 'concern', surprise: 'surprise', hold_card: 'neutral', count: 'neutral' };
   const ex = (p, e) => { e = (FALLBACK[p] && FALLBACK[p][e]) || e; return EXPR.includes(e) ? e : 'neutral'; };
   const url = (p, e, w) => `cpack/teacher/${p}/${ex(p, e)}-${w}.webp`;
   const alt = p => { try { return g.t('{n}, giáo viên tiếng Anh (hình minh họa do AI tạo)', { n: NAME[p] }); } catch (e) { return NAME[p]; } };

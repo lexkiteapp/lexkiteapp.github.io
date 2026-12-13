@@ -2,13 +2,14 @@
 // Chạy trong npm test: node scripts/test/tphoto.mjs (không trình duyệt: vm với DOM tối thiểu).
 import fs from 'node:fs'; import vm from 'node:vm'; import path from 'node:path'; import { readBundles } from '../lib/bundles.mjs';
 const errs = [], ok = (c, m) => { if (!c) errs.push(m); };
-const EXPR = ['neutral', 'attentive', 'speak', 'warm', 'radiant', 'think', 'surprise', 'thumbs', 'fist'], PEOPLE = { emma: EXPR, james: EXPR.filter(e => e !== 'thumbs') };
+const EXPR = ['neutral', 'attentive', 'speak', 'warm', 'radiant', 'think', 'surprise', 'thumbs', 'fist', 'concern', 'clap', 'laugh'], PEOPLE = { emma: EXPR, james: EXPR };
 // 1) tài sản: đủ biểu cảm × 2 khổ, WebP có alpha, khổ nhỏ ≤ 40 KB, khổ lớn ≤ 150 KB, không PNG gốc
 for (const [p, ex] of Object.entries(PEOPLE)) {
   for (const e of ex) for (const [w, max] of [[320, 40e3], [640, 150e3]]) {
     const f = `web/cpack/teacher/${p}/${e}-${w}.webp`; if (!fs.existsSync(f)) { errs.push(`thiếu ${f}`); continue; }
     const b = fs.readFileSync(f), s = fs.statSync(f).size;
     ok(b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP', `${f} không phải WebP`);
+    if (w === 320 && ['concern', 'clap', 'laugh', 'thumbs'].includes(e)) ok(s <= 29696, `${f} ${s} B > 29 KB (khổ nhỏ pose mới; scripts/teach/photo-build.sh hạ q tự động)`);
     ok(/ALPH|VP8X/.test(b.toString('latin1', 12, 40)), `${f} mất kênh alpha (nền phải trong suốt)`);
     ok(s <= max, `${f} ${s} B > ${max} B`);
   }
@@ -63,7 +64,7 @@ const mk = (cfgv, hash = '#/', store = {}) => {
   ok(/cpack\/teacher\/james\/neutral/.test(C.slot('carlos', { pose: 'hold_card', size: 'xs' })) && /alt=""/.test(C.slot('ama', { size: 'xs' })), 'carlos → James; cỡ xs trang trí alt rỗng');
   vm.runInContext(fs.readFileSync('web/js/characters.js', 'utf8'), a); ok(/emma/.test(a.Chars.img('ama')) && /emma/.test(a.Chars.slot('ama', {})), "gói 'pas' nạp lại characters.js → vẫn là ảnh");
   a.TPhoto.setWho('james'); ok(a.TPhoto.person('ama') === 'james' && a.TPhoto.person('carlos') === 'emma' && C.name('ama', 1) === 'James' && C.name('ama') === 'Emma' && /emma/.test(C.img('ama')), 'chọn James → giáo viên dẫn đổi; vai cố định (Call, thẻ nói) giữ Emma = ama');
-  ok(/james\/fist-320/.test(C.slot('ama', { pose: 'clap', size: 'l' })), 'James không có ngón cái → nắm tay');
+  ok(/james\/clap-320/.test(C.slot('ama', { pose: 'clap', size: 'l' })) && /james\/thumbs-320/.test(C.slot('ama', { pose: 'thumbs_up', size: 'l' })) && /james\/concern-320/.test(C.slot('ama', { pose: 'concern', size: 'l' })) && /james\/laugh-320/.test(C.slot('ama', { pose: 'laugh', size: 'l' })), 'James đủ thumbs/clap/concern/laugh (không còn thay bằng fist)');
   { const o = mk({ tphoto: '0' }).g.Chars; ok(/src="teach\/ama\/still-happy/.test(o.slot('ama', { pose: 'happy', size: 'm' })) && /data-clip="teach\/ama/.test(o.slot('ama', { idle: true })) && o.poster('ama') === 'teach/ama/poster.webp' && o.name('carlos') === 'Carlos' && o.clip('ama', 'talk') === 'teach/ama/talk.mp4', 'tắt khẩn → nguyên bộ 2D (ảnh, clip, tên)'); }
   // LessonTeacher: bọc dù nạp trước hay sau gói; bài học lẫn Call = ảnh; tắt cờ → 2D
   for (const [v, want] of [['1', 'photo'], ['0', '2d']]) {
