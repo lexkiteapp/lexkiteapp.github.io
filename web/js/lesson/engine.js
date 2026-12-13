@@ -368,7 +368,7 @@
     const r = rng(seed || 1), out = []; let id = 0;
     const words = [...new Set(st.lines.flatMap(l => toks(l.en)).map(w => w.toLowerCase()))];
     st.lines.forEach((l, i) => {
-      out.push({ id: ++id, type: 'line', free: true, word: '#story', card: null, retry: 0, who: l.who, sent: l.en, radio: st.kind === 'radio' });
+      out.push({ id: ++id, type: 'line', free: true, word: '#story', card: null, retry: 0, who: l.who, sent: l.en, radio: st.kind === 'radio', gl: l.gl ? (l.gl[lang] || l.gl.en || '') : '' });
       (st.checks || []).filter(c => c.at === i).forEach(c => {
         const base = { id: ++id, word: '#story', card: null, retry: 0 };
         if (c.type === 'tap') { const T = toks(st.lines[c.line].en), extra = c.extra || shuffle(words.filter(w => !T.some(x => x.toLowerCase() === w)), r).slice(0, 2); out.push(Object.assign(base, { type: 'build', sent: st.lines[c.line].en, who: st.lines[c.line].who, answer: T.join(' '), tiles: shuffle(T.concat(extra), r) })); }
