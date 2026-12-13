@@ -1,0 +1,670 @@
+{
+ "personal-pronouns-olla": {
+  "t": "minä olen, sinä olet, hän on – je suis, tu es, il/elle est",
+  "x": "Le verbe olla (être) est le verbe le plus courant du finnois et change à chaque personne : minä olen, sinä olet, hän on, me olemme, te olette, he ovat. Notez que hän signifie à la fois « il » et « elle ». \"Sinä olet ystävällinen.\" (Tu es sympathique.) \"He ovat kotona.\" (Ils sont à la maison.) \"Me olemme täällä.\" (Nous sommes ici.) Erreur : employer on pour toutes les personnes, comme dans 'Minä on väsynyt' ; dites \"Minä olen väsynyt.\" (Je suis fatigué.) Astuce : apprenez les six formes comme une chaîne, car la terminaison indique la personne."
+ },
+ "olla-negative": {
+  "t": "en ole, et ole, ei ole – négation de olla",
+  "x": "Pour dire « ne suis pas, n'est pas », le finnois utilise un verbe négatif qui varie selon la personne, suivi de ole : en ole, et ole, ei ole, emme ole, ette ole, eivät ole. Le mot ole ne change jamais. \"Hän ei ole kotona.\" (Il n'est pas à la maison.) \"Me emme ole myöhässä.\" (Nous ne sommes pas en retard.) \"Minä en ole väsynyt.\" (Je ne suis pas fatigué.) Erreur : utiliser ei avec toutes les personnes, comme dans 'Minä ei ole kotona' ; dites \"Minä en ole kotona.\" (Je ne suis pas à la maison.) Astuce : le verbe négatif porte la personne, donc ole reste identique."
+ },
+ "verb-type-1-present": {
+  "t": "puhua – présent des verbes du type 1",
+  "x": "Les verbes du type 1 se terminent par deux voyelles à l'infinitif, comme puhua, asua et katsoa. Retirez la dernière voyelle pour obtenir le radical (puhu-) et ajoutez les terminaisons : -n, -t, la voyelle du radical doublée, -mme, -tte, -vat. \"Me asumme Helsingissä.\" (Nous habitons à Helsinki.) \"Te katsotte televisiota.\" (Vous regardez la télévision.) \"Hän puhuu suomea.\" (Il parle finnois.) Erreur : laisser l'infinitif après hän, comme dans 'Hän puhua suomea' ; dites \"Hän puhuu suomea.\" Autre erreur : puhuu avec he ; dites \"He puhuvat suomea.\" Astuce : he se termine toujours par -vat."
+ },
+ "verb-type-2-present": {
+  "t": "syödä – présent des verbes du type 2",
+  "x": "Les verbes du type 2 se terminent en -da ou -dä, comme syödä, juoda et käydä. Retirez -da/-dä pour obtenir le radical (syö-) et ajoutez -n, -t, rien à la 3e personne du singulier, -mme, -tte, -vät. \"Sinä juot kahvia.\" (Tu bois du café.) \"Me käymme kaupassa.\" (Nous allons au magasin.) \"Hän syö leipää.\" (Il mange du pain.) Erreur : garder l'infinitif, comme dans 'Hän syödä leipää' ; dites \"Hän syö leipää.\" Autre erreur : utiliser le singulier après he ; dites \"He syövät leipää.\" (Ils mangent du pain.) Astuce : hän n'a aucune terminaison, seulement le radical nu."
+ },
+ "verb-type-3-present": {
+  "t": "mennä – présent des verbes du type 3",
+  "x": "Les verbes du type 3 se terminent en -la, -na, -ra ou -sta (-lä, -nä, -rä, -stä), comme mennä, tulla et opiskella. Retirez la terminaison, ajoutez -e- (radical mene-), puis -n, -t, une voyelle doublée, -mme, -tte, -vät. \"Me tulemme kotiin.\" (Nous rentrons à la maison.) \"Sinä opiskelet suomea.\" (Tu étudies le finnois.) \"Minä menen kotiin.\" (Je rentre à la maison.) Erreur : recopier la terminaison de l'infinitif, comme dans 'Minä mennän kotiin' ; dites \"Minä menen kotiin.\" Autre erreur : 'He menee' ; dites \"He menevät kouluun.\" (Ils vont à l'école.) Astuce : repérez le -e-."
+ },
+ "verb-type-4-present": {
+  "t": "haluta – présent des verbes du type 4",
+  "x": "Les verbes du type 4 se terminent en -ta ou -tä après une voyelle, comme haluta, osata et pelata. Retirez -ta/-tä, ajoutez -a/-ä pour obtenir le radical (halua-), puis ajoutez -n, -t, une voyelle doublée, -mme, -tte, -vat/-vät. \"Hän osaa uida.\" (Il sait nager.) \"Sinä pelaat jalkapalloa.\" (Tu joues au football.) \"Minä haluan teetä.\" (Je veux du thé.) Erreur : garder le t, comme dans 'Minä halutan teetä' ; dites \"Minä haluan teetä.\" Autre erreur : haluaa avec he ; dites \"He haluavat kahvia.\" (Ils veulent du café.) Astuce : le t de l'infinitif disparaît."
+ },
+ "negation-ei-present": {
+  "t": "en puhu, et puhu, ei puhu – négation au présent",
+  "x": "Pour nier un verbe, placez d'abord le verbe négatif (en, et, ei, emme, ette, eivät) puis le radical nu du verbe. Le radical n'a ni terminaison personnelle ni voyelle doublée. \"He eivät syö lihaa.\" (Ils ne mangent pas de viande.) \"Sinä et juo kahvia.\" (Tu ne bois pas de café.) \"Hän ei puhu suomea.\" (Il ne parle pas finnois.) Erreur : garder la terminaison du verbe, comme dans 'Hän ei puhuu suomea' ; dites \"Hän ei puhu suomea.\" Autre erreur : 'Me emme asumme täällä' ; dites \"Me emme asu täällä.\" (Nous n'habitons pas ici.) Astuce : la terminaison passe sur le verbe négatif."
+ },
+ "genitive-possession": {
+  "t": "Annan kirja – le génitif pour le possesseur",
+  "x": "Le génitif indique à qui appartient quelque chose. Ajoutez -n au possesseur et placez-le avant la chose : Annan kirja (le livre d'Anna). La terminaison du génitif ne change jamais selon la chose possédée. \"Veljen koira on iso.\" (Le chien du frère est grand.) \"Opettajan huone on tuolla.\" (La salle du professeur est là-bas.) \"Tämä on Liisan puhelin.\" (Voici le téléphone de Liisa.) Erreur : laisser le possesseur sans -n, comme dans 'Isä auto on uusi' ; dites \"Isän auto on uusi.\" (La voiture de papa est neuve.) Astuce : même ordre que le 's anglais."
+ },
+ "genitive-total-object": {
+  "t": "ostan uuden takin – objet total (génitif)",
+  "x": "Quand l'action est achevée et que l'objet est une chose entière et dénombrable, l'objet se met au génitif (terminaison -n) au singulier, et non à la forme de base. On l'appelle l'objet total. \"Me ostamme leivän.\" (Nous achetons le pain.) \"Sinä suljet ikkunan.\" (Tu fermes la fenêtre.) \"Ostan uuden takin.\" (J'achète un nouveau manteau.) Erreur : laisser l'objet à la forme de base, comme dans 'Hän avaa ovi' ; dites \"Hän avaa oven.\" (Il ouvre la porte.) L'adjectif prend aussi -n : uusi devient uuden. Astuce : si l'on achète, ouvre ou ferme la chose entière, utilisez -n."
+ },
+ "partitive-mass-nouns": {
+  "t": "vettä, teetä, leipää – partitif des noms de matière",
+  "x": "Le partitif signifie « un peu de » quelque chose. On l'emploie pour les substances et les choses non dénombrées, comme l'eau, le thé, le pain et le poisson. Ajoutez -a/-ä à un radical en consonne (leipä donne leipää) ou -ta/-tä à un radical en voyelle (tee donne teetä) ; vesi donne vettä. \"Haluan vettä.\" (Je veux de l'eau.) \"Hän syö kalaa.\" (Il mange du poisson.) \"Juon teetä.\" (Je bois du thé.) Erreur : utiliser la forme de base, comme dans 'Syön leipä' ; dites \"Syön leipää.\" (Je mange du pain.) Astuce : après vouloir, manger et boire, un nom de matière est presque toujours au partitif."
+ },
+ "partitive-negative-object": {
+  "t": "en osta autoa – partitif après la négation",
+  "x": "Dans une phrase négative, l'objet est toujours au partitif : l'objet total au génitif (-n) est donc impossible. Après en/et/ei, etc., utilisez la terminaison du partitif -a/-ä ou -ta/-tä. \"Hän ei lue lehteä.\" (Il ne lit pas le journal.) \"Emme syö lihaa.\" (Nous ne mangeons pas de viande.) \"En osta autoa.\" (Je n'achète pas de voiture.) Erreur : garder l'objet en -n de la phrase affirmative, comme dans 'En osta auton' ; dites \"En osta autoa.\" Autre erreur : 'Hän ei juo kahvi' ; dites \"Hän ei juo kahvia.\" Astuce : négation égale partitif."
+ },
+ "partitive-after-numbers": {
+  "t": "kaksi kirjaa – partitif après les nombres",
+  "x": "Après tout nombre supérieur à un, le nom compté reste au partitif singulier, et non au pluriel. Ajoutez -a/-ä (ou -ta/-tä) au radical. \"Pöydällä on viisi lasia.\" (Il y a cinq verres sur la table.) \"Meillä on neljä lasta.\" (Nous avons quatre enfants.) \"Minulla on kolme koiraa.\" (J'ai trois chiens.) Erreur : mettre le pluriel après le nombre, comme dans 'kolme koirat' ; dites \"Minulla on kolme koiraa.\" Autre erreur : 'kaksi kirja' ; dites \"Pöydällä on kaksi kirjaa.\" (Il y a deux livres sur la table.) Astuce : le nom après un nombre est toujours au partitif."
+ },
+ "inessive-location": {
+  "t": "talossa – inessif (dans)",
+  "x": "L'inessif répond à la question « où, à l'intérieur de quoi ? ». Ajoutez -ssa ou -ssä au radical : koulu donne koulussa, kauppa donne kaupassa (avec alternance consonantique). Utilisez -ssä avec les voyelles antérieures (ä, ö, y). \"Kahvi on kupissa.\" (Le café est dans la tasse.) \"Olemme kaupassa.\" (Nous sommes au magasin.) \"Asun Turussa.\" (J'habite à Turku.) Erreur : laisser la forme de base après un lieu, comme dans 'Asun Turku' ; dites \"Asun Turussa.\" Autre erreur : 'Hän on koulu' ; dites \"Hän on koulussa.\" (Il est à l'école.) Astuce : les noms de villes et de pays prennent aussi -ssa/-ssä."
+ },
+ "elative-from": {
+  "t": "koulusta – élatif (hors de, de)",
+  "x": "L'élatif indique un mouvement hors de quelque chose, ou l'origine. Ajoutez -sta ou -stä au radical ; l'harmonie vocalique choisit a ou ä. \"Hän on kotoisin Italiasta.\" (Elle vient d'Italie.) \"Otan avaimen laukusta.\" (Je sors la clé du sac.) \"Tulen koulusta.\" (Je viens de l'école.) Erreur : employer l'inessif pour le point de départ, comme dans 'Tulen koulussa' ; dites \"Tulen koulusta.\" Autre erreur : 'kotoisin Suomi' ; dites \"Hän on kotoisin Suomesta.\" (Il vient de Finlande.) Astuce : -ssa indique où l'on est, -sta d'où l'on part."
+ },
+ "illative-into": {
+  "t": "taloon, kouluun – illatif (dans, vers)",
+  "x": "L'illatif indique un mouvement vers l'intérieur de quelque chose. Pour la plupart des mots, doublez la dernière voyelle et ajoutez -n : talo donne taloon, koulu donne kouluun. Les mots en -e prennent -seen (huone donne huoneeseen), et certains -hVn, comme maa donne maahan. \"Laitan maidon jääkaappiin.\" (Je mets le lait dans le frigo.) \"Lapsi menee huoneeseen.\" (L'enfant entre dans la pièce.) \"Menen taloon.\" (J'entre dans la maison.) Erreur : laisser la forme de base, comme dans 'Menen talo' ; dites \"Menen taloon.\" Astuce : -ssa indique où l'on est, l'illatif où l'on entre."
+ },
+ "adessive-location": {
+  "t": "pöydällä – adessif (sur, à)",
+  "x": "L'adessif répond à « où ? » pour les surfaces et les lieux ouverts, comme la table, la cour, la gare et la rue. Ajoutez -lla ou -llä au radical, selon l'harmonie vocalique. \"Auto on pihalla.\" (La voiture est dans la cour.) \"Lapset ovat koulun pihalla.\" (Les enfants sont dans la cour de l'école.) \"Olen asemalla.\" (Je suis à la gare.) Erreur : employer l'inessif pour une surface, comme dans 'Kirja on pöydässä' ; dites \"Kirja on pöydällä.\" (Le livre est sur la table.) Autre erreur : 'Olen asema' ; dites \"Olen asemalla.\" Astuce : surfaces et lieux ouverts prennent -lla/-llä."
+ },
+ "adessive-means-transport": {
+  "t": "bussilla, junalla – adessif pour le transport",
+  "x": "L'adessif (-lla/-llä) indique aussi comment on voyage : en bus, en train, à vélo. Ajoutez la terminaison au nom du véhicule ; -ssa/-ssä signifierait que l'on est à l'intérieur. \"Isä matkustaa junalla.\" (Papa voyage en train.) \"Me tulemme kouluun pyörällä.\" (Nous venons à l'école à vélo.) \"Menen kouluun bussilla.\" (Je vais à l'école en bus.) Erreur : utiliser -ssa, comme dans 'Menen kouluun bussissa' ; dites \"Menen kouluun bussilla.\" Autre erreur : 'junassa' ; dites \"Hän tulee kotiin junalla.\" (Il rentre en train.) Astuce : le moyen de transport prend -lla/-llä."
+ },
+ "ablative-from-surface": {
+  "t": "asemalta – ablatif (de)",
+  "x": "L'ablatif indique un mouvement qui s'éloigne d'une surface, d'un lieu ouvert ou d'une personne. Ajoutez -lta ou -ltä au radical. C'est l'opposé de l'allatif -lle. \"Lapsi tulee pihalta.\" (L'enfant vient de la cour.) \"Saan kirjeen ystävältä.\" (Je reçois une lettre d'un ami.) \"Tulen asemalta.\" (Je viens de la gare.) Erreur : employer l'adessif pour le point de départ, comme dans 'Tulen asemalla' ; dites \"Tulen asemalta.\" Autre erreur : un nom nu, comme dans 'viestin Anna' ; dites \"Saan viestin Annalta.\" (Je reçois un message d'Anna.) Astuce : « de la part d'une personne » se dit -lta."
+ },
+ "allative-to": {
+  "t": "asemalle – allatif (sur, vers quelqu'un)",
+  "x": "L'allatif indique un mouvement vers une surface ou une personne. Ajoutez -lle au radical : asema donne asemalle, opettaja donne opettajalle. Il marque aussi celui qui reçoit quelque chose. \"Annan kukat äidille.\" (Je donne les fleurs à maman.) \"Lapset menevät pihalle.\" (Les enfants sortent dans la cour.) \"Menen asemalle.\" (Je vais à la gare.) Erreur : laisser la forme de base, comme dans 'Menen asema' ; dites \"Menen asemalle.\" Autre erreur : 'kirjan opettaja' ; dites \"Annan kirjan opettajalle.\" (Je donne le livre au professeur.) Astuce : -lle est toujours identique."
+ },
+ "yes-no-question-ko": {
+  "t": "Puhutko? – questions oui/non avec -ko/-kö",
+  "x": "Pour poser une question oui/non, placez le verbe en premier et ajoutez-lui -ko ou -kö, selon l'harmonie vocalique. Le verbe doit déjà avoir sa bonne terminaison personnelle, car -ko s'ajoute après. \"Onko hän kotona?\" (Est-il à la maison ?) \"Tuletteko huomenna?\" (Venez-vous demain ?) \"Puhutko sinä suomea?\" (Parles-tu finnois ?) Erreur : ajouter -ko au radical nu, comme dans 'Puhuko sinä suomea' ; dites \"Puhutko sinä suomea?\" Autre erreur : 'Asuuko sinä täällä' ; dites \"Asutko sinä täällä?\" (Habites-tu ici ?) Astuce : accordez la terminaison au sujet, puis ajoutez -ko/-kö."
+ },
+ "question-words": {
+  "t": "mikä, kuka, missä, mihin – mots interrogatifs",
+  "x": "Les mots interrogatifs ouvrent la phrase. Utilisez kuka pour les personnes, mikä pour les choses, missä pour « où », mistä pour « d'où », mihin pour « vers où » et milloin pour « quand ». \"Mistä sinä tulet?\" (D'où viens-tu ?) \"Milloin sinä tulet kotiin?\" (Quand rentres-tu ?) \"Mihin sinä menet?\" (Où vas-tu ?) Erreur : missä avec un verbe de mouvement, comme dans 'Missä sinä menet' ; dites \"Mihin sinä menet?\" Autre erreur : kuka pour un nom ; dites \"Mikä sinun nimesi on?\" (Comment t'appelles-tu ?) Astuce : choisissez le mot d'après le cas attendu dans la réponse."
+ },
+ "telling-time-kello": {
+  "t": "kello on viisi – dire l'heure",
+  "x": "Pour dire l'heure, utilisez kello on et un nombre à la forme de base. Pour dire « à » une certaine heure, utilisez kello et le nombre, toujours sans terminaison de cas. \"Tulen kotiin kello kuusi.\" (Je rentre à six heures.) \"Koulu alkaa kello yhdeksän.\" (L'école commence à neuf heures.) \"Kello on viisi.\" (Il est cinq heures.) Erreur : mettre le nombre à un cas, comme dans 'Kello on viittä' ; dites \"Kello on viisi.\" Autre erreur : 'kello seitsemässä' ; dites \"Elokuva alkaa kello seitsemän.\" (Le film commence à sept heures.) Astuce : le nombre ne prend jamais de terminaison après kello."
+ },
+ "minulla-on-possession": {
+  "t": "minulla on – avoir quelque chose",
+  "x": "Le finnois n'a pas de verbe « avoir ». Mettez le possesseur à l'adessif (-lla/-llä) et utilisez on : minulla, sinulla, hänellä, meillä, teillä, heillä. La chose possédée est le sujet, donc le verbe est on pour une seule chose. \"Hänellä on punainen auto.\" (Elle a une voiture rouge.) \"Meillä on iso koti.\" (Nous avons une grande maison.) \"Minulla on kaksi siskoa.\" (J'ai deux sœurs.) Erreur : employer le pronom sujet, comme dans 'Minä on kaksi siskoa' ; dites \"Minulla on kaksi siskoa.\" Autre erreur : 'Sinä on koira' ; dites \"Sinulla on koira.\" (Tu as un chien.) Astuce : pensez « chez moi il y a »."
+ },
+ "minulla-ei-ole": {
+  "t": "minulla ei ole – ne pas avoir quelque chose",
+  "x": "Pour dire que l'on n'a pas quelque chose, gardez le possesseur à l'adessif, utilisez ei ole et mettez la chose au partitif. Le verbe est toujours ei ole, car le possesseur n'est pas le sujet. \"Meillä ei ole koiraa.\" (Nous n'avons pas de chien.) \"Teillä ei ole lippuja.\" (Vous n'avez pas de billets.) \"Minulla ei ole rahaa.\" (Je n'ai pas d'argent.) Erreur : utiliser en/et avec le possesseur, comme dans 'Minulla en ole rahaa' ; dites \"Minulla ei ole rahaa.\" Autre erreur : 'ei ole aika' ; dites \"Hänellä ei ole aikaa.\" (Il n'a pas de temps.) Astuce : ei ole, puis partitif."
+ },
+ "existential-sentence": {
+  "t": "Pöydällä on kirja – phrases d'existence",
+  "x": "Pour dire que quelque chose existe quelque part, placez d'abord le lieu à un cas local (-ssa, -lla, etc.), puis on, puis la chose. Le verbe reste on même pour un pluriel ; pluriels et choses non dénombrées sont souvent au partitif. \"Pöydällä on kirja.\" (Il y a un livre sur la table.) \"Kaupassa on paljon ihmisiä.\" (Il y a beaucoup de monde dans le magasin.) \"Pihalla on lapsia.\" (Il y a des enfants dans la cour.) Erreur : employer ovat, comme dans 'Kadulla ovat kolme autoa' ; dites \"Kadulla on kolme autoa.\" (Il y a trois voitures dans la rue.) Astuce : pas de mot pour « il y a »."
+ },
+ "adjective-attributive-agreement": {
+  "t": "punainen auto, punaiset autot – accord de l'adjectif",
+  "x": "Un adjectif placé devant un nom s'accorde avec lui en nombre et en cas : punainen auto, punaiset autot, punaisessa autossa. \"Iso talo on vanha.\" (La grande maison est vieille.) \"Pienet lapset leikkivät.\" (Les petits enfants jouent.) \"Punaiset autot ovat kalliita.\" (Les voitures rouges sont chères.) Erreur : un adjectif au singulier devant un nom au pluriel, comme dans 'Punainen autot' ; dites \"Punaiset autot ovat kalliita.\" Autre erreur : 'Hyvä ystävät' ; dites \"Hyvät ystävät tulevat.\" (Les bons amis viennent.) Astuce : changez les deux mots ensemble, avec le t du pluriel sur les deux."
+ },
+ "adjective-predicate-plural-partitive": {
+  "t": "Kengät ovat uusia – adjectif attribut au pluriel",
+  "x": "Après ovat, un adjectif qui décrit un sujet pluriel se met au partitif pluriel : ajoutez -ia/-iä (ou -oja/-öjä pour certains mots) au radical. Les adjectifs en -nen font -sia : iloinen donne iloisia. \"Kirjat ovat uusia.\" (Les livres sont neufs.) \"Omenat ovat makeita.\" (Les pommes sont sucrées.) \"Lapset ovat iloisia.\" (Les enfants sont contents.) Erreur : un adjectif au singulier après un sujet pluriel, comme dans 'Kengät ovat uusi' ; dites \"Kengät ovat uusia.\" (Les chaussures sont neuves.) Autre erreur : 'ovat iloinen' ; dites \"Lapset ovat iloisia.\" Astuce : partitif pluriel, pas d'accord."
+ },
+ "time-of-day-adessive": {
+  "t": "aamulla, illalla – les moments de la journée",
+  "x": "Pour dire quand quelque chose a lieu à un moment de la journée, ajoutez -lla/-llä au nom : aamulla (le matin), päivällä (en journée), illalla (le soir), yöllä (la nuit). L'alternance consonantique s'applique : ilta donne illalla. \"Yöllä minä nukun.\" (La nuit, je dors.) \"Päivällä olen töissä.\" (En journée, je suis au travail.) \"Aamulla luen lehteä.\" (Le matin, je lis le journal.) Erreur : utiliser -ssa, comme dans 'Aamussa luen lehteä' ; dites \"Aamulla luen lehteä.\" Astuce : les moments de la journée prennent -lla/-llä."
+ },
+ "imperative-singular": {
+  "t": "Tule! Ota! – impératif singulier (tu)",
+  "x": "Il donne un ordre ou une invitation directe à une personne. Prenez le radical du verbe au présent sans aucune terminaison personnelle : puhua > puhu, tulla > tule, ottaa > ota. \"Istu tässä.\" (Assieds-toi ici.) \"Ota kahvia.\" (Prends du café.) \"Tule tänne!\" (Viens ici !) Erreur : employer la forme du dictionnaire, comme dans 'Tulla tänne!', qui est un infinitif et non un ordre. Dites \"Puhu kovempaa!\" (Parle plus fort !) Astuce : ajoutez kiitos ou ole hyvä pour rester poli."
+ },
+ "imperative-negative-ala": {
+  "t": "Älä tule! – impératif négatif avec älä",
+  "x": "Il dit à une personne de ne pas faire quelque chose. Placez älä devant le radical nu du verbe, identique à l'ordre affirmatif : tule > älä tule, syö > älä syö. \"Älä unohda avainta.\" (N'oublie pas la clé.) \"Älä puhu nyt.\" (Ne parle pas maintenant.) \"Älä syö kakkua.\" (Ne mange pas le gâteau.) Erreur : ei, comme dans 'Ei tule tänne!' Ei sert aux affirmations, donc dites \"Älä tule tänne!\" (Ne viens pas ici !) Astuce : älä ne change jamais ; pour un groupe, utilisez älkää plus le radical du pluriel."
+ },
+ "imperative-plural": {
+  "t": "Tulkaa! Istukaa! – impératif pluriel (vous)",
+  "x": "Il donne un ordre à plusieurs personnes, ou poliment à une personne que l'on vouvoie (te). Ajoutez -kaa/-kää au radical du verbe, selon l'harmonie vocalique : istua > istukaa, tulla > tulkaa, odottaa > odottakaa. \"Istukaa tähän.\" (Asseyez-vous ici, tous.) \"Odottakaa hetki.\" (Attendez un instant, tous.) Erreur : employer le singulier, comme dans 'Tule tänne, lapset!' Pour plusieurs enfants, dites \"Tulkaa tänne, lapset!\" (Venez ici, les enfants !) Astuce : le radical est le même que pour te au présent."
+ },
+ "polite-request-saisinko": {
+  "t": "Saisinko, voisitko – demandes polies",
+  "x": "Ces formes adoucissent les demandes et les rendent polies. Saisinko (puis-je avoir) est suivi d'un partitif ou d'un objet : \"Saisinko kahvia, kiitos?\" (Puis-je avoir du café, s'il vous plaît ?) Voisitko (pourrais-tu) et voitteko (pourriez-vous) se construisent avec un infinitif : \"Voisitko avata oven, kiitos?\" (Pourrais-tu ouvrir la porte, s'il te plaît ?) \"Anteeksi, voitteko auttaa minua?\" (Excusez-moi, pourriez-vous m'aider ?) Erreur : 'Saisin kahvia?' manque de -ko. Dites \"Saisinko laskun, kiitos?\" (Puis-je avoir l'addition, s'il vous plaît ?) Astuce : employez voitteko avec les inconnus."
+ },
+ "adjective-before-noun-order": {
+  "t": "Pieni koira – l'adjectif devant le nom",
+  "x": "En finnois, l'adjectif se place devant son nom et s'accorde avec lui en cas et en nombre. Il prend donc la même terminaison que le nom : iso talo, isossa talossa. \"Näen vanhan talon.\" (Je vois une vieille maison.) \"Hän asuu pienessä kaupungissa.\" (Elle habite dans une petite ville.) Erreur : placer l'adjectif après le nom, comme dans 'koira pieni' ou 'talossa isossa'. Dites \"Minulla on pieni koira.\" (J'ai un petit chien.) Astuce : quand vous ajoutez une terminaison de cas, mettez-la sur les deux mots, ce que le français ne fait jamais."
+ },
+ "gradation-nouns": {
+  "t": "Kauppa > kaupassa – alternance consonantique des noms",
+  "x": "De nombreux radicaux ont une forme forte et une forme faible. Le degré fort s'emploie devant une syllabe ouverte et le degré faible devant une syllabe fermée : pp > p, kk > k, tt > t, k > rien, t > d, nk > ng. Ainsi katu donne kadulla, kauppa donne kaupassa. \"Lapset ovat kadulla.\" (Les enfants sont dans la rue.) \"Keitto on padassa.\" (La soupe est dans la marmite.) Erreur : garder la forme forte, comme dans 'kauppassa'. Dites \"Olen nyt kaupassa.\" (Je suis au magasin maintenant.) Astuce : -ssa et -lla ferment la syllabe."
+ },
+ "gradation-verbs": {
+  "t": "Ottaa > otan – alternance consonantique des verbes",
+  "x": "Les verbes changent la consonne de leur radical comme les noms. L'infinitif a souvent le degré fort, tandis que le degré faible apparaît devant la syllabe fermée d'une terminaison personnelle : ottaa > otan, pitää > pidän, tavata > tapaan, lukea > luemme. \"Me luemme kirjaa.\" (Nous lisons un livre.) \"Pidän kahvista.\" (J'aime le café.) Erreur : garder la consonne forte, comme dans 'ottan' ou 'tavaan'. Dites \"Minä otan teetä.\" (Je prends du thé.) Astuce : apprenez la forme de la 1re personne avec chaque nouveau verbe."
+ },
+ "nominative-plural-t": {
+  "t": "Kirjat, lapset – nominatif pluriel en -t",
+  "x": "Le nominatif pluriel marque plus d'une chose comme sujet. Ajoutez -t au radical du nom : kirja > kirjat, kissa > kissat, ystävä > ystävät. Un radical en -i devient -e : lapsi > lapset. \"Lapset leikkivät pihalla.\" (Les enfants jouent dans la cour.) \"Ystävät tulevat huomenna.\" (Les amis viennent demain.) Erreur : employer le singulier avec un verbe pluriel, comme dans 'Kissa juovat maitoa.' Dites \"Kissat juovat maitoa.\" (Les chats boivent du lait.) Astuce : le verbe prend lui aussi une terminaison de pluriel."
+ },
+ "possessive-suffixes-pronouns": {
+  "t": "Minun kirjani – suffixes possessifs",
+  "x": "Le finnois exprime la possession par un pronom possessif plus un suffixe sur le nom : minun -ni, sinun -si, hänen -nsa/-nsä, meidän -mme, teidän -nne. \"Hänen veljensä asuu Turussa.\" (Son frère habite à Turku.) \"Meidän koulumme on iso.\" (Notre école est grande.) \"Sinun äitisi on kotona.\" (Ta mère est à la maison.) Erreur : omettre le suffixe, comme dans 'minun puhelin'. Dites \"Tämä on minun puhelimeni.\" (C'est mon téléphone.) Astuce : à l'oral, on supprime souvent le pronom quand le suffixe est clair."
+ },
+ "demonstratives-tama-se": {
+  "t": "Tämä, tuo, se – démonstratifs",
+  "x": "Ces mots désignent des choses. Tämä (ce, celui-ci) est proche du locuteur, tuo (celui-là) est plus loin, et se (il, cela) renvoie à quelque chose de déjà connu. Les pluriels sont nämä, nuo et ne. Ils s'accordent avec le nom en nombre : \"Tuo talo on vanha.\" (Cette maison-là est vieille.) \"Nämä lapset ovat iloisia.\" (Ces enfants sont contents.) Erreur : le singulier avec un nom pluriel, comme dans 'Tämä ovat kirjat.' Dites \"Nämä ovat kirjat.\" (Ce sont les livres.) Astuce : le verbe s'accorde aussi : \"Tuo on auto.\" (C'est une voiture.)"
+ },
+ "conjunctions-ja-mutta-koska": {
+  "t": "Ja, mutta, vai, koska – conjonctions de base",
+  "x": "Ces mots relient des propositions : ja (et), mutta (mais), vai (ou, dans les questions) et koska (parce que). Chaque nouvelle proposition a besoin de son propre verbe, même si le sujet est le même. \"Minä asun Turussa ja sinä asut Tampereella.\" (J'habite à Turku et tu habites à Tampere.) \"Haluatko kahvia vai teetä?\" (Veux-tu du café ou du thé ?) Erreur : omettre le verbe après koska, comme dans 'koska väsynyt'. Dites \"Menen kotiin, koska olen väsynyt.\" (Je rentre parce que je suis fatigué.) Astuce : mettez une virgule avant mutta et koska."
+ },
+ "object-pronouns-partitive": {
+  "t": "Minua, sinua, häntä – pronoms objets (partitif)",
+  "x": "Après de nombreux verbes, comme auttaa, rakastaa, kaivata et kutsua au sens d'appeler, le pronom objet est au partitif. Formes : minua, sinua, häntä, meitä, teitä, heitä. \"Opettaja auttaa meitä.\" (Le professeur nous aide.) \"Ystäväni kutsuu minua.\" (Mon ami m'appelle.) Erreur : employer le pronom de base ou une forme tronquée, comme dans 'Hän auttaa minä' ou 'Kaipaan sinu'. Dites \"Hän auttaa minua.\" (Il m'aide.) Astuce : les pronoms au partitif finissent par -a/-ä, sauf häntä."
+ },
+ "past-type1-puhua": {
+  "t": "Puhui, osti – passé des verbes du type 1",
+  "x": "Les verbes du type 1 se terminent par une voyelle, comme -a/-ä, et forment le passé avec -i-. Ajoutez -i- au radical, puis la terminaison personnelle : puhua > puhuin, puhui, puhuimme. Un -a/-ä/-e final tombe en général devant -i- : osta- > ostin. \"Isä osti kaupasta leipää ja maitoa.\" (Papa a acheté du pain et du lait au magasin.) \"Opettaja kysyi minulta jotain.\" (Le professeur m'a demandé quelque chose.) Erreur : le présent, comme dans 'me puhui'. Dites \"Eilen me puhuimme puhelimessa.\" (Hier, nous avons parlé au téléphone.) Astuce : à la 3e personne : radical + i."
+ },
+ "past-type2-syoda": {
+  "t": "Söi, joi – passé des verbes du type 2",
+  "x": "Les verbes du type 2 se terminent en -da/-dä. Pour le passé, retirez -da/-dä, réduisez la paire de voyelles (yö > ö, uo > o, ie > e) et ajoutez -i- : syödä > söin, juoda > join, tuoda > toin. \"Join aamulla kupin teetä.\" (Le matin, j'ai bu une tasse de thé.) \"Hän toi kukkia kotiin.\" (Elle a apporté des fleurs à la maison.) Erreur : garder la voyelle longue, comme dans 'syöin' ou 'juoivat'. Dites \"Minä söin leipää.\" (J'ai mangé du pain.) Astuce : la 3e personne est söi, joi, toi, sans terminaison."
+ },
+ "past-type3-menna": {
+  "t": "Meni, tuli – passé des verbes du type 3",
+  "x": "Les verbes du type 3 se terminent en -la/-na/-ra/-sta et leur radical finit en -e. Prenez ce radical et ajoutez -i- plus la terminaison personnelle : mennä > menin, tulla > tulin, juosta > juoksin. À la 3e personne, le verbe finit simplement en -i : meni, tuli. \"Juoksin puistossa melkein tunnin.\" (J'ai couru dans le parc pendant presque une heure.) \"Bussi tuli viisi minuuttia myöhässä.\" (Le bus est arrivé avec cinq minutes de retard.) Erreur : 'tulli' ou 'menni'. Dites \"Hän tuli myöhään kotiin.\" (Il est rentré tard.) Astuce : le e du radical est remplacé par i."
+ },
+ "past-type4-6-haluta": {
+  "t": "Halusi, tarvitsi – passé des types 4 à 6",
+  "x": "Ces verbes ajoutent un élément de liaison avant le -i- du passé. Le type 4 (-ta/-tä) donne -si- : haluta > halusin, tavata > tapasin. Le type 5 (-ita) donne -itsi- : tarvita > tarvitsin. Le type 6 (-eta) donne -eni- : vanheta > vanhenin. \"Ilma lämpeni nopeasti iltapäivällä.\" (Le temps s'est vite réchauffé l'après-midi.) \"Tapasimme ystäviä kaupungilla.\" (Nous avons retrouvé des amis en ville.) Erreur : 'tarvitin' ou 'haluti'. Dites \"Hän halusi kahvia.\" (Il voulait du café.) Astuce : retenez la liaison -si- comme marque du passé."
+ },
+ "past-olla-olin": {
+  "t": "Olin, oli – passé de olla",
+  "x": "Olla (être) forme son passé avec oli- : olin, olit, oli, olimme, olitte, olivat. Il exprime aussi la possession au passé : minulla oli signifie « j'avais ». \"Meillä oli viime kesänä kaunis loma.\" (Nous avons passé de belles vacances l'été dernier.) \"Missä sinä olit eilen illalla?\" (Où étais-tu hier soir ?) Erreur : employer la 3e personne pour toutes les personnes, comme dans 'minä oli'. Dites \"Eilen minä olin kotona.\" (Hier, j'étais à la maison.) Astuce : avec un sujet pluriel, employez olivat : \"Lapset olivat koulussa.\" (Les enfants étaient à l'école.)"
+ },
+ "past-negative-participle": {
+  "t": "En puhunut – passé négatif",
+  "x": "Pour dire que quelque chose n'a pas eu lieu, utilisez le verbe négatif (en, et, ei, emme, ette, eivät) plus la terminaison du participe passé -nut/-nyt, pluriel -neet : puhunut, mennyt, tullut. Le verbe ei n'indique pas le temps. \"Hän ei soittanut minulle.\" (Il ne m'a pas appelé.) \"Emme ostaneet mitään kaupasta.\" (Nous n'avons rien acheté au magasin.) Erreur : 'En näin häntä' met le passé après en. Dites \"En nähnyt häntä eilen.\" (Je ne l'ai pas vu hier.) Astuce : le participe s'accorde avec le sujet : \"Me emme menneet kouluun.\" (Nous ne sommes pas allés à l'école.)"
+ },
+ "perfect-olen-puhunut": {
+  "t": "Olen puhunut – le parfait",
+  "x": "Le parfait relie le passé au présent. Utilisez olla au présent plus le participe passé : olen, olet, on, olemme, olette, ovat + -nut/-nyt, pluriel -neet. \"Oletko koskaan käynyt Lapissa?\" (Es-tu déjà allé en Laponie ?) \"Olemme jo syöneet.\" (Nous avons déjà mangé.) Erreur : employer la forme du passé au lieu du participe, comme dans 'Olen asuin Turussa', ou un participe singulier avec un sujet pluriel. Dites \"Olen asunut Turussa kolme vuotta.\" (J'habite à Turku depuis trois ans.) Astuce : le participe s'accorde en nombre : He ovat ostaneet."
+ },
+ "translative-ksi": {
+  "t": "Opettajaksi – translatif -ksi (devenir)",
+  "x": "Le translatif indique un changement vers un nouvel état ou un nouveau rôle. Ajoutez -ksi au radical ; -nen devient -se- devant lui : opettaja > opettajaksi, sininen > siniseksi, jää > jääksi. Il suit des verbes comme tulla (devenir), tehdä (faire) et maalata (peindre). \"Hän valmistui opettajaksi viime keväänä.\" (Elle a obtenu son diplôme d'enseignante au printemps dernier.) \"Lapsi kasvoi isoksi nopeasti.\" (L'enfant a vite grandi.) Erreur : la forme de base, comme dans 'tulla lääkäri'. Dites \"Hän haluaa tulla lääkäriksi.\" (Elle veut devenir médecin.) Astuce : demandez-vous « en quoi ? »."
+ },
+ "essive-na": {
+  "t": "Opettajana – essif -na/-nä (en tant que)",
+  "x": "L'essif indique un rôle, un état ou un moment. Ajoutez -na/-nä au radical : opettaja > opettajana, lapsi > lapsena, maanantai > maanantaina. Il signifie en tant que professeur, enfant, ou le lundi. \"Lapsena asuin maalla.\" (Enfant, j'habitais à la campagne.) \"Hän toimi oppaana kesällä.\" (Il a travaillé comme guide pendant l'été.) Erreur : laisser le nom nu, comme dans 'työskentelee opettaja'. Dites \"Hän työskentelee opettajana koulussa.\" (Elle travaille comme enseignante dans une école.) Astuce : pour un changement vers un rôle, utilisez -ksi, pas -na."
+ },
+ "kanssa-genitive": {
+  "t": "Ystävän kanssa – kanssa (avec) après le génitif",
+  "x": "Kanssa signifie « avec », et le nom qui le précède est au génitif : ystävän kanssa, opettajan kanssa, koirien kanssa. Pour les pronoms, le suffixe possessif s'ajoute à kanssa : kanssani, kanssasi, kanssamme. \"Puhuin opettajan kanssa eilen.\" (J'ai parlé avec le professeur hier.) \"Lapset leikkivät koirien kanssa pihalla.\" (Les enfants jouent avec les chiens dans la cour.) Erreur : le nominatif, comme dans 'ystävä kanssa', ou minun kanssa. Dites \"Tule kanssani kahville.\" (Viens prendre un café avec moi.) Astuce : le génitif se termine par -n."
+ },
+ "object-total-partial": {
+  "t": "Join kahvin / join kahvia – objet total et partiel",
+  "x": "L'objet prend le génitif -n (singulier) ou le nominatif -t (pluriel) quand l'action est terminée et a un résultat clair. Il prend le partitif quand l'action est en cours, inachevée, niée, ou exprime des sentiments. \"Rakensimme talon yhdessä kesässä.\" (Nous avons construit une maison en un été.) \"Rakennamme taloa vielä.\" (Nous construisons encore la maison.) Erreur : le cas total avec les émotions, comme dans 'Hän rakastaa lapsen.' Dites \"Hän rakastaa lasta.\" (Il aime l'enfant.) Astuce : demandez-vous si c'est fini. Et \"Join eilen kahvin.\" (J'ai bu le café hier.)"
+ },
+ "object-pronoun-accusative": {
+  "t": "Minut, sinut, hänet – pronoms personnels objets",
+  "x": "Pour une action achevée, un pronom personnel objet prend un accusatif spécial en -t : minä > minut, sinä > sinut, hän > hänet, me > meidät, te > teidät, he > heidät. Pour une action en cours, utilisez le partitif : minua, sinua, häntä. \"Opettaja tuntee meidät hyvin.\" (Le professeur nous connaît bien.) \"Odotan sinua asemalla.\" (Je t'attends à la gare.) Erreur : le nominatif ou le génitif, comme dans 'Näin hän' ou 'Kutsun sinun juhliin'. Dites \"Näin hänet eilen bussissa.\" (Je l'ai vu hier dans le bus.) Astuce : -t marque une personne entière."
+ },
+ "object-nominative-imperative": {
+  "t": "Osta leipä! – objet au nominatif après l'impératif",
+  "x": "Après un impératif, ou avec une tournure de nécessité comme minun täytyy et meidän pitää, un objet total singulier reste au nominatif, et non au génitif -n. \"Sulje ovi, kiitos.\" (Ferme la porte, s'il te plaît.) \"Meidän pitää siivota huone.\" (Nous devons ranger la pièce.) Erreur : ajouter -n par habitude, comme dans 'Osta leivän kaupasta!' Dites \"Osta leipä kaupasta!\" (Achète du pain au magasin !) ou \"Minun täytyy maksaa lasku.\" (Je dois payer la facture.) Astuce : la même règle vaut au pluriel, où le nominatif finit en -t."
+ },
+ "partitive-plural": {
+  "t": "Omenoita, kenkiä – partitif pluriel",
+  "x": "Le partitif pluriel s'emploie pour une quantité indéterminée, après les nombres supérieurs à un dans les négations, et avec de nombreux verbes. Il se forme à partir du radical du pluriel plus -a/-ä ou -ta/-tä : omena > omenoita, kenkä > kenkiä, lapsi > lapsia, kala > kaloja. \"Meillä on ystäviä kaikkialla.\" (Nous avons des amis partout.) \"Kaupassa on halpoja kenkiä.\" (Il y a des chaussures bon marché au magasin.) Erreur : 'omenaita' ou 'koiriä'. Dites \"Syön omenoita joka päivä.\" (Je mange des pommes tous les jours.) Astuce : l'harmonie vocalique décide de -a ou -ä : koiria."
+ },
+ "plural-nominative-t": {
+  "t": "Naiset, kielet – modèles du nominatif pluriel",
+  "x": "Le nominatif pluriel est en général radical + -t : kirja > kirjat. Les mots en -nen font -set : nainen > naiset, suomalainen > suomalaiset. Les mots en -i font -et : kieli > kielet. \"Kirjat ovat pöydällä.\" (Les livres sont sur la table.) \"Kielet ovat kiinnostavia.\" (Les langues sont intéressantes.) Erreur : 'nainet' ou 'suomalainet'. Dites \"Naiset odottavat bussia.\" (Les femmes attendent le bus.) Astuce : -nen devient -se- dans toutes les autres formes, donc -set au pluriel."
+ },
+ "plural-oblique-stem": {
+  "t": "Taloissa, kaduilla – radical du pluriel en -i-",
+  "x": "Les terminaisons de cas du pluriel s'attachent à un radical de pluriel en -i-, -oi- ou -ei- : talo > taloissa, huone > huoneissa, katu > kaduilla, lapsi > lapsille, kauppa > kaupoissa. La voyelle finale change souvent, et l'alternance consonantique peut s'appliquer. \"Pöydillä on kynttilöitä.\" (Il y a des bougies sur les tables.) \"Huoneissa on isoja ikkunoita.\" (Il y a de grandes fenêtres dans les pièces.) Erreur : ajouter -i- au mauvais radical, comme dans 'Katuilla' ou 'talosissa'. Dites \"Kaduilla on paljon ihmisiä.\" (Il y a beaucoup de monde dans les rues.) Astuce : -ssa/-lla suivent -i-."
+ },
+ "adjective-agreement": {
+  "t": "pieni talo, pienessä talossa – accord de l'adjectif",
+  "x": "Les adjectifs reprennent le cas et le nombre du nom qu'ils décrivent, donc les deux mots prennent la même terminaison : pieni talo, pienessä talossa, pienissä taloissa. Exemples : \"Isoissa kaupungeissa on paljon ihmisiä.\" (Dans les grandes villes, il y a beaucoup de monde.) \"Vanhat talot ovat kauniita.\" (Les vieilles maisons sont belles.) Erreur : 'Ostin uusi auton.' L'adjectif doit s'accorder avec l'objet : \"Ostin uuden auton.\" (J'ai acheté une nouvelle voiture.) Astuce : même terminaison sur l'adjectif et le nom."
+ },
+ "adverb-sti": {
+  "t": "hitaasti, nopeasti – adverbes en -sti",
+  "x": "Les adverbes de manière répondent à « comment ? ». Prenez le radical du génitif de l'adjectif et ajoutez -sti : hidas, hitaan, hitaasti ; nopea, nopeasti ; kaunis, kauniisti. La voyelle avant -sti est souvent longue. L'adverbe de hyvä est irrégulier : hyvin. Exemples : \"Ajat liian nopeasti.\" (Tu conduis trop vite.) \"Puhu rauhallisesti, kiitos.\" (Parle calmement, s'il te plaît.) Erreur : employer l'adjectif nu, comme dans 'Hän laulaa kaunis.' Correct : \"Hän laulaa kauniisti.\" (Elle chante magnifiquement.) Astuce : regardez le génitif, qui montre tout changement de consonne, comme dans hitaan."
+ },
+ "comparative-mpi": {
+  "t": "isompi, pienempi – comparatif -mpi + kuin",
+  "x": "Le comparatif dit « plus X ». Ajoutez -mpi au radical du génitif de l'adjectif : iso, isompi ; pieni, pienempi ; kylmä, kylmempi. Le terme de comparaison suit kuin. Quelques-uns sont irréguliers : hyvä, parempi ; pitkä, pidempi. Exemples : \"Helsinki on pienempi kuin Lontoo.\" (Helsinki est plus petite que Londres.) \"Tänään on lämpimämpää kuin eilen.\" (Il fait plus chaud aujourd'hui qu'hier.) Erreur : 'isomi kuin tuo'. Correct : \"Tämä auto on isompi kuin tuo.\" (Cette voiture est plus grande que celle-là.) Astuce : la terminaison est -mpi, jamais -mi."
+ },
+ "comparative-partitive": {
+  "t": "minua pidempi – comparaison avec le partitif",
+  "x": "Le finnois a une seconde façon de comparer : mettez l'élément comparé au partitif et supprimez kuin. Ainsi pidempi kuin minä devient minua pidempi. L'adjectif comparatif ne change pas. Exemples : \"Äiti on isää nuorempi.\" (Maman est plus jeune que papa.) \"Kirja on elokuvaa parempi.\" (Le livre est meilleur que le film.) Erreur : laisser le nom à la forme de base, comme dans 'Hän on sisko nuorempi.' Correct : \"Hän on siskoa nuorempi.\" (Il est plus jeune que sa sœur.) Astuce : n'employez ce schéma que pour une comparaison courte, et kuin pour les propositions entières."
+ },
+ "superlative-in": {
+  "t": "nopein, suurin – superlatif -in",
+  "x": "Le superlatif dit « le plus X ». Ajoutez -in au radical du génitif de l'adjectif : nopea, nopein ; suuri, suurin ; lämmin, lämpimin. Il prend ensuite les terminaisons de cas comme tout adjectif. Hyvä est irrégulier : paras. Exemples : \"Suomen suurin kaupunki on Helsinki.\" (La plus grande ville de Finlande est Helsinki.) \"Kesä on vuoden lämpimin aika.\" (L'été est la saison la plus chaude de l'année.) Erreur : 'nopeinen juoksija'. Correct : \"Hän on luokan nopein juoksija.\" (Il est le coureur le plus rapide de la classe.) Astuce : kaikkein renforce : kaikkein paras kahvila."
+ },
+ "possessive-suffix-intro": {
+  "t": "kirjani, kirjasi – suffixes possessifs",
+  "x": "Les suffixes possessifs montrent à qui appartient quelque chose. Ajoutez-les au radical du nom : -ni (mon), -si (ton), -mme (notre), -nne (votre), -nsa (son, leur). Dans un style soigné, ils apparaissent souvent avec minun, sinun, hänen, etc. Exemples : \"Missä on sinun puhelimesi?\" (Où est ton téléphone ?) \"Heidän talonsa on vanha.\" (Leur maison est vieille.) Erreur : 'Meidän kotini on pieni.' Le suffixe doit correspondre au possesseur : \"Meidän kotimme on pieni.\" (Notre maison est petite.) Astuce : le suffixe après sinun est toujours -si."
+ },
+ "postposition-place-genitive": {
+  "t": "pöydän alla – postpositions de lieu avec le génitif",
+  "x": "Le finnois emploie souvent des postpositions, placées après le nom, à la place des prépositions. Le nom se met au génitif, puis vient alla (sous), päällä (sur), edessä (devant), takana (derrière), vieressä (à côté de), sisällä (à l'intérieur de) ou välissä (entre). Exemples : \"Kauppa on koulun vieressä.\" (Le magasin est à côté de l'école.) \"Puhelin on laukun sisällä.\" (Le téléphone est dans le sac.) Erreur : laisser le nom nu, comme dans 'Auto on talo edessä.' Correct : \"Auto on talon edessä.\" (La voiture est devant la maison.) Astuce : le génitif se termine par -n."
+ },
+ "postposition-three-way": {
+  "t": "alla, alle, alta – repos, vers et depuis",
+  "x": "De nombreuses postpositions ont trois formes, selon la question « où ? », « vers où ? » ou « d'où ? ». Après un nom au génitif, on emploie : alla, päällä (où) ; alle, päälle (vers où) ; alta, päältä (d'où). Exemples : \"Lapset istuvat puun alla.\" (Les enfants sont assis sous l'arbre.) \"Kissa tuli sängyn alta.\" (Le chat est sorti de dessous le lit.) Erreur : 'Pallo meni sohvan alla.' Le mouvement exige la forme « vers » : \"Pallo meni sohvan alle.\" (La balle est passée sous le canapé.) Astuce : demandez-vous si quelque chose bouge."
+ },
+ "conditional-polite-request": {
+  "t": "haluaisin, voisitko – demandes polies",
+  "x": "Le conditionnel adoucit une demande et la rend polie. Prenez le radical du verbe et ajoutez -isi- plus la terminaison personnelle : haluaisin, voisin, saisin. Dans les questions, ajoutez -ko/-kö : voisitko, saisinko. Le verbe suivant reste à l'infinitif de base. Exemples : \"Voisitko sulkea ikkunan?\" (Pourrais-tu fermer la fenêtre ?) \"Saisinko laskun?\" (Puis-je avoir l'addition ?) Erreur : 'Haluisin kupin kahvia.' Correct : \"Haluaisin kupin kahvia.\" (Je voudrais une tasse de café.) Astuce : saisinko est une expression très utile pour commander au café ou en magasin."
+ },
+ "conditional-jos": {
+  "t": "jos olisi, ostaisin – jos + conditionnel",
+  "x": "Pour les situations irréelles ou improbables, le finnois emploie le conditionnel dans les deux parties de la phrase : jos + conditionnel, conditionnel. Le conditionnel se forme avec -isi-, comme dans olisi, sataisi, ostaisin. Une virgule sépare les propositions. Exemples : \"Jos sataisi, jäisimme kotiin.\" (S'il pleuvait, nous resterions à la maison.) \"Jos osaisin soittaa, ostaisin kitaran.\" (Si je savais jouer, j'achèterais une guitare.) Erreur : 'Jos minulla on rahaa, ostaisin auton.' Correct : \"Jos minulla olisi rahaa, ostaisin auton.\" (Si j'avais de l'argent, j'achèterais une voiture.)"
+ },
+ "modal-voida-osata": {
+  "t": "voida, osata – pouvoir + infinitif",
+  "x": "Deux verbes expriment « pouvoir ». Voida signifie possibilité ou permission, et osata un savoir-faire appris. Tous deux sont suivis du premier infinitif, qui finit en -a/-ä (ou -da, -la, -ra, -ta) : osata puhua, voida tulla. Seul le premier verbe prend une terminaison personnelle. Exemples : \"Voimme tavata torstaina.\" (Nous pouvons nous voir jeudi.) \"Hän osaa soittaa kitaraa.\" (Il sait jouer de la guitare.) Erreur : 'Osaan puhun suomea.' Le second verbe reste à l'infinitif : \"Osaan puhua suomea.\" (Je sais parler finnois.) Astuce : pour « savoir faire », choisissez osata."
+ },
+ "modal-taytyy-pitaa": {
+  "t": "minun täytyy, minun pitää – devoir",
+  "x": "Pour dire « devoir » ou « falloir », le finnois emploie täytyy ou pitää, toujours à la 3e personne du singulier. La personne se met au génitif : minun, sinun, hänen, meidän, teidän, heidän. Vient ensuite le premier infinitif. Exemples : \"Sinun pitää odottaa vähän.\" (Tu dois attendre un peu.) \"Meidän täytyy ostaa leipää.\" (Nous devons acheter du pain.) Erreur : employer la forme sujet, comme dans 'Minä täytyy mennä kotiin.' Correct : \"Minun täytyy mennä kotiin.\" (Je dois rentrer.) Astuce : ne conjuguez pas täytyy ni pitää, seul le génitif change."
+ },
+ "modal-ei-tarvitse": {
+  "t": "ei tarvitse – pas nécessaire",
+  "x": "Pour dire que quelque chose n'est pas nécessaire, employez ei tarvitse suivi du premier infinitif. La personne est au génitif, et tarvitse ne change jamais selon la personne ou le nombre. Exemples : \"Minun ei tarvitse maksaa mitään.\" (Je n'ai rien à payer.) \"Meidän ei tarvitse kiirehtiä.\" (Nous n'avons pas besoin de nous presser.) Erreur : 'Sinä ei tarvitse tulla.' Le sujet exige le génitif : \"Sinun ei tarvitse tulla.\" (Tu n'as pas besoin de venir.) Astuce : n'écrivez jamais 'ei tarvitsee' ; dites \"Teidän ei tarvitse odottaa.\" (Vous n'avez pas besoin d'attendre.)"
+ },
+ "modal-haluta-aikoa": {
+  "t": "haluta, aikoa, yrittää – vouloir et projeter",
+  "x": "Les verbes de volonté et de projet, comme haluta, aikoa, yrittää et toivoa, sont suivis d'un second verbe au premier infinitif. Le premier verbe s'accorde avec le sujet et l'infinitif ne change jamais. Exemples : \"Haluamme asua kaupungissa.\" (Nous voulons habiter en ville.) \"Yritän nukkua aikaisin.\" (J'essaie de dormir tôt.) Erreur : 'Haluan opin suomea.' Les deux verbes ne doivent pas être conjugués. Correct : \"Haluan oppia suomea.\" (Je veux apprendre le finnois.) Astuce : l'infinitif finit en -a/-ä après un radical court, comme oppia et tulla."
+ },
+ "government-elative-pitaa": {
+  "t": "pitää + élatif – verbes avec -sta/-stä",
+  "x": "Certains verbes exigent un objet à l'élatif, qui finit en -sta/-stä et signifie « hors de ». Exemples : pitää (aimer), haaveilla (rêver de) et puhua (parler de) : pidän kahvista, puhumme työstä. N'utilisez pas la forme d'objet simple. Exemples : \"Lapset pitävät jäätelöstä.\" (Les enfants aiment la glace.) \"Puhuimme eilen koulusta.\" (Nous avons parlé de l'école hier.) Erreur : 'Pidän musiikki.' Correct : \"Pidän musiikista.\" (J'aime la musique.) Astuce : pitää avec un objet au partitif signifie « tenir », pas « aimer »."
+ },
+ "government-partitive-verbs": {
+  "t": "odottaa, auttaa + partitif",
+  "x": "Des verbes comme odottaa (attendre), auttaa (aider), rakastaa (aimer) et kiittää (remercier) prennent l'objet au partitif, qui finit en -a/-ä ou -ta/-tä. L'objet reste au partitif même quand l'action est achevée : odotan bussia, autan sinua. \"Odotamme ystäviä asemalla.\" (Nous attendons des amis à la gare.) \"Kiitän sinua avusta.\" (Je te remercie de ton aide.) Erreur : 'Autan isä keittiössä.' Correct : \"Autan isää keittiössä.\" (J'aide mon père dans la cuisine.) Astuce : apprenez ces verbes avec leur objet au partitif, comme bussia."
+ },
+ "government-allative-ablative": {
+  "t": "lle / lta – donner et demander",
+  "x": "Les verbes de don emploient l'allatif -lle pour le destinataire : antaa, ostaa, kertoa, comme dans annan sinulle. Les verbes de demande ou d'obtention emploient l'ablatif -lta/-ltä pour la source : kysyä, pyytää, saada. \"Ostin kukkia äidille.\" (J'ai acheté des fleurs pour maman.) \"Pyysin apua naapurilta.\" (J'ai demandé de l'aide au voisin.) Erreur : 'Kysyin opettaja neuvoa.' Correct : \"Kysyin opettajalta neuvoa.\" (J'ai demandé conseil au professeur.) Autre erreur : une terminaison manquante, comme dans 'Annan kukat siskoni' ; écrivez \"Annan kukat siskolleni.\" (Je donne les fleurs à ma sœur.)"
+ },
+ "government-illative-verbs": {
+  "t": "tutustua, luottaa + illatif",
+  "x": "Certains verbes exigent l'illatif, qui signifie « dans » et finit en -Vn, -hVn ou -seen. Exemples : tutustua (faire connaissance), luottaa (faire confiance), uskoa (croire en) et ihastua (s'enticher de) : luotan sinuun, tutustun kaupunkiin. \"Uskon sinuun.\" (Je crois en toi.) \"Olen ihastunut tähän kaupunkiin.\" (Je suis tombé amoureux de cette ville.) Erreur : 'Luotan sinua.' Correct : \"Luotan sinuun.\" (Je te fais confiance.) Autre erreur : 'Tutustuin uusi naapuri' ; écrivez \"Tutustuin uuteen naapuriin.\" (J'ai fait la connaissance du nouveau voisin.)"
+ },
+ "passive-present": {
+  "t": "puhutaan – passif présent",
+  "x": "Le passif dit que des gens en général font quelque chose, sans nommer qui. Employez le radical du passif et ajoutez -taan/-tään : puhua, puhutaan ; ostaa, ostetaan ; syödä, syödään ; mennä, mennään. La forme négative est ei + le radical nu du passif : ei puhuta. \"Kaupassa myydään tuoretta leipää.\" (On vend du pain frais au magasin.) \"Suomessa juodaan paljon kahvia.\" (En Finlande, on boit beaucoup de café.) Erreur : 'Suomessa puhuu suomea.' Correct : \"Suomessa puhutaan suomea.\" (On parle finnois en Finlande.) Astuce : l'objet reste au partitif ou à la forme de base."
+ },
+ "passive-past": {
+  "t": "puhuttiin – passif passé",
+  "x": "Le passif passé dit ce qui a été fait en général, sans personne nommée. Employez le radical du passif et ajoutez -ttiin ou -tiin : puhuttiin, ostettiin, syötiin, mentiin, tultiin. La forme négative est ei + une forme en -ttu/-tty, comme ei puhuttu. \"Talo rakennettiin kolme vuotta sitten.\" (La maison a été construite il y a trois ans.) \"Kokouksessa puhuttiin uudesta koulusta.\" (On a parlé de la nouvelle école à la réunion.) Erreur : 'Illalla syöttiin kalaa.' Correct : \"Illalla syötiin kalaa.\" (Le soir, on a mangé du poisson.)"
+ },
+ "time-day-and-season": {
+  "t": "illalla, kesällä – moments de la journée et saisons",
+  "x": "Pour dire quand quelque chose a lieu à un moment de la journée ou en une saison, le finnois emploie la terminaison de l'adessif -lla/-llä : aamulla (le matin), illalla, yöllä, keväällä, kesällä, syksyllä, talvella. Aucune préposition n'est nécessaire. \"Illalla luen kirjaa.\" (Le soir, je lis un livre.) \"Keväällä lumi sulaa.\" (Au printemps, la neige fond.) Erreur : 'Talvi sataa lunta.' Correct : \"Talvella sataa lunta.\" (Il neige en hiver.) Autre erreur : 'aamussa' ; écrivez \"Herään aamulla kello kuusi.\" (Je me réveille à six heures du matin.) Astuce : päivällä signifie « en journée »."
+ },
+ "time-ago-and-in": {
+  "t": "sitten, kuluttua, päästä – il y a et dans",
+  "x": "Pour dire il y a combien de temps quelque chose s'est passé, mettez la durée au partitif et ajoutez sitten après : kaksi vuotta sitten. Pour dire dans combien de temps quelque chose aura lieu, utilisez le génitif et kuluttua ou päästä : tunnin kuluttua. \"Näemme viikon päästä.\" (Nous nous verrons dans une semaine.) \"Kolme päivää sitten satoi lunta.\" (Il y a trois jours, il a neigé.) Erreur : 'Muutin Suomeen sitten kolme vuotta.' Correct : \"Muutin Suomeen kolme vuotta sitten.\" (J'ai déménagé en Finlande il y a trois ans.) Astuce : sitten suit le mot de durée, comme kuluttua."
+ },
+ "conjunction-etta": {
+  "t": "että – propositions en « que »",
+  "x": "La conjonction että relie une proposition principale à une proposition qui dit ce que quelqu'un pense, dit ou espère. Une virgule précède toujours että, et la proposition qui suit garde l'ordre normal des mots. \"Hän kertoi, että muuttaa Ouluun.\" (Il a dit qu'il déménageait à Oulu.) \"Toivon, että sää on huomenna kaunis.\" (J'espère qu'il fera beau demain.) Erreur : omettre että, comme dans 'Luulen hän tulee myöhään.' Correct : \"Luulen, että hän tulee myöhään.\" (Je pense qu'il viendra tard.) Astuce : contrairement à l'anglais, le finnois n'omet jamais että."
+ },
+ "conjunction-koska-vaikka-mutta": {
+  "t": "koska, vaikka, mutta – parce que, bien que, mais",
+  "x": "Koska signifie « parce que », vaikka « bien que » et mutta « mais ». Chacun relie deux propositions, avec une virgule devant (ou devant la principale après vaikka). Le verbe garde sa place normale dans la seconde proposition. \"Olen väsynyt, mutta lähden silti ulos.\" (Je suis fatigué, mais je sors quand même.) \"Vaikka olen väsynyt, menen kuntosalille.\" (Bien que je sois fatigué, je vais à la salle de sport.) Erreur : 'Jään kotiin, koska väsynyt olen.' Correct : \"Jään kotiin, koska olen väsynyt.\" (Je reste à la maison parce que je suis fatigué.) Astuce : n'employez jamais mutta après vaikka."
+ },
+ "conjunction-kun-ennen-kuin": {
+  "t": "kun, ennen kuin – propositions de temps",
+  "x": "Kun signifie « quand », ennen kuin « avant que » et sen jälkeen kun « après que ». Une virgule sépare les deux propositions, et les temps concordent en général : kun tulin, söin. \"Kun sataa, otan sateenvarjon.\" (Quand il pleut, je prends un parapluie.) \"Soitan sinulle, kun tulen kotiin.\" (Je t'appellerai quand je rentrerai.) Erreur : 'ennen kun'. Le mot est kuin : \"Riisu kengät, ennen kuin tulet sisään.\" (Enlève tes chaussures avant d'entrer.) Autre erreur : une discordance de temps, comme dans 'Kun tulen kotiin, söin' ; écrivez \"Kun tulin kotiin, söin illallista.\""
+ },
+ "reflexive-utua": {
+  "t": "pukeutua, peseytyä – verbes réfléchis",
+  "x": "Les verbes en -utua/-ytyä décrivent une action que l'on fait à soi-même. Ils se forment à partir d'un radical verbal : pukea, pukeutua (pukeudun) ; pestä, peseytyä (peseydyn) ; valmistaa, valmistautua. Le t devient d au degré faible, comme dans pukeudun. \"Lapsi pukeutuu itse.\" (L'enfant s'habille tout seul.) \"Valmistaudumme matkaan huolellisesti.\" (Nous préparons soigneusement le voyage.) Erreur : 'Pukeutan nopeasti.' Correct : \"Pukeudun nopeasti ennen töitä.\" (Je m'habille vite avant le travail.) Autre erreur : 'peseydy' ; écrivez \"Hän peseytyy joka aamu.\""
+ },
+ "question-words-case": {
+  "t": "kenelle, mistä, millä – mots interrogatifs aux différents cas",
+  "x": "Les mots interrogatifs se déclinent comme les noms. Kuka devient kenen (de qui), kenelle (à qui), keneltä (de la part de qui) ; mikä devient mistä, mihin, missä, millä. Utilisez le cas que la phrase demande. \"Kenelle soitit eilen?\" (À qui as-tu téléphoné hier ?) \"Mihin aikaan juna lähtee?\" (À quelle heure part le train ?) Erreur : 'Kenelle kanssa puhuit?' Le mot kanssa exige le génitif : \"Kenen kanssa puhuit?\" (Avec qui as-tu parlé ?) Autre erreur : 'Mikä kaupungista' ; écrivez \"Mistä kaupungista sinä tulet?\" (De quelle ville viens-tu ?)"
+ },
+ "question-kuinka-monta-paljon": {
+  "t": "kuinka monta, kuinka paljon – combien",
+  "x": "Employez kuinka monta pour ce qui se compte, et kuinka paljon pour les quantités. Les deux sont suivis du partitif. Pour les choses dénombrables, utilisez le singulier : kuinka monta tuntia. Paljon (beaucoup) et vähän (un peu) fonctionnent de la même façon. \"Kuinka monta lasta sinulla on?\" (Combien d'enfants as-tu ?) \"Juon vähän kahvia ja paljon vettä.\" (Je bois un peu de café et beaucoup d'eau.) Erreur : 'Kuinka monta tunti opiskelet?' Correct : \"Kuinka monta tuntia opiskelet?\" (Combien d'heures étudies-tu ?) Astuce : aussi \"Kuinka paljon rahaa sinulla on?\""
+ },
+ "conditional-hypothetical-jos": {
+  "t": "jos + -isi- – Conditionnel hypothétique",
+  "x": "Il parle de situations irréelles ou peu probables. Les deux propositions se mettent au conditionnel : radical du verbe + -isi- + terminaison personnelle (asua → asuisin, olla → olisi). Exemples : \"Jos asuisin meren lähellä, uisin joka aamu.\" (Si j'habitais près de la mer, je nagerais tous les matins.) \"Matkustaisimme Italiaan, jos meillä olisi rahaa.\" (Nous voyagerions en Italie si nous avions de l'argent.) Erreur fréquente : Jos minulla olisi rahaa, ostan auton. Correct : \"Jos minulla olisi rahaa, ostaisin auton.\" Astuce : mettez -isi- dans les deux moitiés."
+ },
+ "conditional-perfect-unreal-past": {
+  "t": "olisi + participe – Conditionnel passé",
+  "x": "Il exprime ce qui aurait eu lieu mais n'a pas eu lieu. On emploie le conditionnel de olla (olisin, olisit, olisi, olisimme, olisitte, olisivat) + le participe passé -nut/-nyt (pluriel -neet). La proposition en jos prend la même forme. Exemples : \"Olisimme voittaneet pelin, jos olisimme harjoitelleet enemmän.\" (Nous aurions gagné le match si nous nous étions plus entraînés.) Erreur fréquente : Jos tiesin asiasta, olisin tullut aikaisemmin. Correct : \"Jos olisin tiennyt asiasta, olisin tullut aikaisemmin.\" Astuce : les deux propositions exigent olisi + participe."
+ },
+ "pluperfect-oli-participle": {
+  "t": "oli + -nut – Plus-que-parfait (avait fait)",
+  "x": "Le plus-que-parfait décrit une action terminée avant un autre moment du passé. Forme : le passé de olla (olin, olit, oli, olimme, olitte, olivat) + le participe passé -nut/-nyt (pluriel -neet). Négation : en ollut + participe. Exemples : \"Olimme jo syöneet, kun vieraat saapuivat.\" (Nous avions déjà mangé quand les invités sont arrivés.) \"Hän ei ollut koskaan nähnyt merta.\" (Il n'avait jamais vu la mer.) Erreur fréquente : Emme oli tavanneet. Correct : \"Emme olleet tavanneet aiemmin.\" Astuce : à la négation du pluriel, ollut devient olleet."
+ },
+ "passive-past-tense": {
+  "t": "-ttiin – Passif au passé (rakennettiin)",
+  "x": "Le passif dit ce qui a été fait sans nommer l'auteur. Le passif passé ajoute -tiin/-ttiin au radical passif, souvent avec une consonne forte (sulkea → suljettiin). Négation : ei + -tu/-ttu. Exemples : \"Kirje lähetettiin eilen.\" (La lettre a été envoyée hier.) \"Silta rakennettiin kaksi vuotta sitten.\" (Le pont a été construit il y a deux ans.) Erreur fréquente : Ovi suljetiin illalla. Correct : \"Ovi suljettiin illalla.\" Astuce : ne confondez pas -ttiin (passé) et -taan/-tään (présent) : rakennetaan, c'est maintenant."
+ },
+ "passive-perfect-on-tehty": {
+  "t": "on tehty – Passif parfait",
+  "x": "Il indique ce qui a été ou avait été fait, sans agent. Forme : on (présent) ou oli (passé) + le participe passif -tu/-ty/-ttu/-tty ; le verbe reste au singulier même avec un objet pluriel. Négation : ei ole/ei ollut + participe. Exemples : \"Ikkuna on avattu.\" (La fenêtre a été ouverte.) \"Kaikki tehtävät on jo tehty.\" (Tous les devoirs ont déjà été faits.) Erreur fréquente : Tehtävää ei ole tehnyt. Correct : \"Tehtävää ei ole tehty.\" Astuce : au passif parfait, utilisez on, jamais ovat ; tehnyt est la forme active."
+ },
+ "adjective-infinitive-impersonal": {
+  "t": "On vaikea nukkua – Adjectif + infinitif",
+  "x": "Il dit que faire quelque chose est facile, difficile, important, etc. Schéma : (personne au génitif) + on + adjectif + infinitif de base. Sans personne, l'adjectif est souvent au partitif : on tärkeää oppia. Exemples : \"Meidän on helppo löytää tie.\" (Il est facile pour nous de trouver le chemin.) \"On hauskaa matkustaa ystävien kanssa.\" (C'est amusant de voyager entre amis.) Erreur fréquente : Minä on vaikea nukkua. Correct : \"Minun on vaikea nukkua kuumalla säällä.\" Astuce : la personne est au génitif (minun), jamais au nominatif."
+ },
+ "infinitive-essa-while": {
+  "t": "-essa/-essä – En faisant, pendant que",
+  "x": "Il signifie « pendant que » et relie deux actions simultanées. Prenez le radical de l'infinitif, ajoutez -e- + -ssa/-ssä, puis un suffixe possessif quand le sujet est le même que dans la principale : kävellä → kävellessäni. Exemples : \"Kävellessäni kotiin kuuntelin musiikkia.\" (En rentrant à pied, j'écoutais de la musique.) \"Odottaessamme bussia keskustelimme koulusta.\" (En attendant le bus, nous avons parlé de l'école.) Erreur fréquente : Syödessä hän luki lehteä. Correct : \"Syödessään hän luki lehteä.\" Astuce : n'oubliez ni le suffixe ni le ä de -essä."
+ },
+ "infinitive-instructive-en": {
+  "t": "-en – Manière (instructif)",
+  "x": "Il décrit la manière dont une action se fait, comme le gérondif français « en riant » ou « en courant ». Ajoutez -en au radical du verbe ; la voyelle finale du radical est conservée ou change comme au radical du pluriel (nauraa → nauraen, itkeä → itkien, juosta → juosten). Exemples : \"Hän tuli kotiin juosten.\" (Il est rentré en courant.) \"Lapset istuivat hiljaa odottaen opettajaa.\" (Les enfants étaient assis en silence, attendant le professeur.) Erreur fréquente : Tyttö tuli sisään nauren. Correct : \"Tyttö tuli sisään nauraen.\" Astuce : apprenez-le comme une forme figée."
+ },
+ "ma-infinitive-massa-masta": {
+  "t": "-massa/-masta – En train de faire",
+  "x": "L'infinitif en MA avec -ssa/-sta indique où en est quelqu'un dans une activité. Prenez le radical en MA et ajoutez -ssa/-ssä pour être en train de faire quelque chose (inessif), ou -sta/-stä pour revenir de l'avoir fait (élatif). Exemples : \"Lapset ovat leikkimässä pihalla.\" (Les enfants sont en train de jouer dans la cour.) \"Palasimme juuri syömästä lounasta.\" (Nous revenons tout juste de déjeuner.) Erreur fréquente : Isä on keittää kahvia. Correct : \"Isä on keittämässä kahvia.\" Astuce : utilisez olla + -massa pour ce qui se passe maintenant."
+ },
+ "ma-infinitive-maan-malla-matta": {
+  "t": "-maan, -malla, -matta – Infinitif en MA",
+  "x": "Trois formes de l'infinitif en MA expriment le but, le moyen et l'absence. Ajoutez -maan/-mään pour aller faire quelque chose, -malla/-mällä pour « en faisant », et -matta/-mättä pour « sans faire ». Exemples : \"Opin suomea katsomalla elokuvia.\" (J'apprends le finnois en regardant des films.) \"Hän vastasi kysymykseen miettimättä kauan.\" (Il a répondu à la question sans réfléchir longtemps.) Erreur fréquente : Menen uimassa. Correct : \"Menen uimaan.\" Astuce : -matta est déjà négatif, donc Hän lähti sanomatta mitään n'a pas de ei."
+ },
+ "minen-verbal-noun": {
+  "t": "-minen – Nom verbal",
+  "x": "Il transforme un verbe en nom, comme « -ement » ou l'infinitif substantivé en français : uida → uiminen (la nage). Prenez le radical en MA et ajoutez -minen ; devant les terminaisons de cas il devient -mis- : lukeminen → lukemisesta. Exemples : \"Pidän matkustamisesta.\" (J'aime voyager.) \"Laulaminen auttaa minua rentoutumaan.\" (Chanter m'aide à me détendre.) Erreur fréquente : Pidän lukeminen. Correct : \"Pidän lukemisesta.\" (pitää se construit avec l'élatif, donc -minen devient -misesta.) Astuce : uida a le radical uim-, le nom est donc uiminen, pas uidaminen."
+ },
+ "participle-va-active-present": {
+  "t": "-va/-vä – Participe présent",
+  "x": "Il fonctionne comme un adjectif signifiant « qui fait ». Prenez la 3e personne du pluriel, retirez -t et vous obtenez -va/-vä : kävelevät → kävelevä. Il s'accorde en cas et en nombre avec son nom. Exemples : \"Ikkunan vieressä istuva nainen lukee lehteä.\" (La femme assise près de la fenêtre lit un journal.) \"Pihalla leikkivät lapset ovat naapurin lapsia.\" (Les enfants qui jouent dans la cour sont ceux du voisin.) Erreur fréquente : nukkuvä lapsi. Correct : \"Tuolla nukkuva lapsi on pieni.\" Astuce : l'harmonie vocalique décide entre -va et -vä."
+ },
+ "participle-nut-active-past": {
+  "t": "-nut/-nyt – Participe passé",
+  "x": "Il décrit quelqu'un qui a fait quelque chose, comme un adjectif. Singulier : radical + -nut/-nyt ; pluriel : -neet (jäädä → jäänyt, jääneet). Il s'accorde en nombre avec son nom. Exemples : \"Kauan odottanut yleisö taputti.\" (Le public, qui avait longtemps attendu, a applaudi.) \"Juuri herännyt vauva alkoi itkeä.\" (Le bébé qui venait de se réveiller s'est mis à pleurer.) Erreur fréquente : Kotiin jääneet lapsi on sairas. Correct : \"Kotiin jäänyt lapsi on sairas.\" Astuce : saapua donne saapunut, pas saapunnut."
+ },
+ "participle-tu-passive-past": {
+  "t": "-tu/-ty – Participe passé passif",
+  "x": "Il décrit une chose sur laquelle l'action a été faite, comme « écrit » ou « bouilli ». Ajoutez -tu/-ty (ou -ttu/-tty) au radical passif : kirjoittaa → kirjoitettu. Il s'accorde avec son nom, le pluriel est donc -tut/-tyt. Exemples : \"Kirjoitettu kirje oli pöydällä.\" (La lettre écrite était sur la table.) \"Suomessa tehtyjä tuotteita myydään kaikkialla.\" (Les produits fabriqués en Finlande se vendent partout.) Erreur fréquente : Keitetty kalat ovat hyviä. Correct : \"Keitetyt kalat ovat hyviä.\" Astuce : avata donne avattu, pas avatu."
+ },
+ "participle-agent-ma": {
+  "t": "-ma/-mä – Participe d'agent",
+  "x": "Il nomme celui qui a fait l'action : un génitif (ou un suffixe possessif) devant un participe en MA et un nom. Prenez le radical en MA + -ma/-mä : äidin leipoma kakku est le gâteau fait par maman. Exemples : \"Veljeni maalaama kuva roikkuu seinällä.\" (Le tableau peint par mon frère est accroché au mur.) \"Ystävän ostama lippu maksoi kaksikymmentä euroa.\" (Le billet acheté par un ami a coûté vingt euros.) Erreur fréquente : Äiti leipoma kakku. Correct : \"Äidin leipoma kakku oli todella hyvä.\" Astuce : l'auteur est au génitif, et la gémination reste : kirjoittama."
+ },
+ "kun-clause-when": {
+  "t": "kun – Quand",
+  "x": "Kun signifie « quand » et introduit une proposition de temps. Le verbe s'accorde avec son sujet et une virgule sépare les deux propositions. On peut employer n'importe quel temps selon le sens. Exemples : \"Kun sataa, otan sateenvarjon mukaan.\" (Quand il pleut, j'emporte un parapluie.) \"Kun hän soitti, olimme jo lähteneet.\" (Quand elle a appelé, nous étions déjà partis.) Erreur fréquente : Kun oli lapsi, asuin maalla. Correct : \"Kun olin lapsi, asuin maalla.\" Astuce : accordez la personne et le temps dans les deux moitiés."
+ },
+ "jos-real-condition": {
+  "t": "jos – Conditions réelles",
+  "x": "Jos signifie « si » pour quelque chose qui peut très bien être vrai. Employez le présent dans la proposition en jos et dans la principale, ou un impératif. À la négation, utilisez le verbe négatif normal : et tule. Exemples : \"Jos sataa huomenna, jäämme kotiin.\" (S'il pleut demain, nous resterons à la maison.) \"Jos haluat, voit ottaa lisää kahvia.\" (Si tu veux, tu peux reprendre du café.) Erreur fréquente : Jos sataa, en mennä ulos. Correct : \"Jos sataa, en mene ulos.\" Astuce : après en, employez le radical nu, jamais l'infinitif."
+ },
+ "vaikka-concession": {
+  "t": "vaikka – Bien que",
+  "x": "Vaikka signifie « bien que » ou « même si » et marque le contraste. La proposition en vaikka a un verbe fini normal, et la principale suit sans « mais » supplémentaire. Exemples : \"Vaikka hän on sairas, hän menee töihin.\" (Bien qu'il soit malade, il va travailler.) \"Vaikka sataa kovaa, lapset leikkivät ulkona.\" (Même s'il pleut fort, les enfants jouent dehors.) Erreur fréquente : Vaikka olin väsynyt, mutta työskentelin. Correct : \"Vaikka olin väsynyt, työskentelin.\" Astuce : ne mettez jamais mutta après une proposition en vaikka."
+ },
+ "ennen-kuin-before": {
+  "t": "ennen kuin – Avant que",
+  "x": "Ennen kuin signifie « avant que » et relie deux événements. Le verbe après kuin est affirmatif, même si le français emploie parfois une négation (« avant qu'il ne... »). Exemples : \"Tarkista osoite, ennen kuin lähetät viestin.\" (Vérifie l'adresse avant d'envoyer le message.) \"Ennen kuin menin nukkumaan, luin vähän.\" (Avant d'aller me coucher, j'ai un peu lu.) Erreur fréquente : Älä lähde, ennen kuin et ole syönyt. Correct : \"Älä lähde, ennen kuin olet syönyt.\" Astuce : écrivez kuin avec n, et non kun, qui signifie « quand »."
+ },
+ "indirect-statement-etta": {
+  "t": "että – Discours rapporté",
+  "x": "Että signifie « que » et rattache un propos à ce qui a été dit ou pensé. La proposition garde son ordre normal. Négation : ettei, etten, ettet, ettemme, ettette, etteivät + le radical nu du verbe. Exemples : \"Opettaja kertoi, että koe on perjantaina.\" (Le professeur a dit que le contrôle a lieu vendredi.) \"Sanoin, etten ymmärrä kysymystä.\" (J'ai dit que je ne comprenais pas la question.) Erreur fréquente : Hän sanoi, jotta hän tulee. Correct : \"Hän sanoi, että hän tulee myöhemmin.\" Astuce : jotta signifie « afin que »."
+ },
+ "indirect-question-ko": {
+  "t": "-ko/-kö – Questions indirectes",
+  "x": "Une question indirecte n'emploie pas että. Pour les questions oui/non, placez -ko/-kö sur le verbe : tuletko sinä. Les questions avec mot interrogatif gardent ce mot : missä hän asuu. Ajoutez vai pour les alternatives : menetkö vai et. Exemples : \"Kysyin, onko ravintola auki.\" (J'ai demandé si le restaurant était ouvert.) \"En tiedä, missä hän asuu.\" (Je ne sais pas où il habite.) Erreur fréquente : Hän kysyi, että tuletko sinä juhliin. Correct : \"Hän kysyi, tuletko sinä juhliin.\" Astuce : avec vai, répétez la forme verbale : vai et."
+ },
+ "relative-joka-subject-object": {
+  "t": "joka/jonka – Propositions relatives",
+  "x": "Les pronoms relatifs rattachent une proposition à un nom. Employez joka pour le sujet, jonka pour l'objet et jota pour le partitif ; pluriel jotka et joita. Ils s'accordent en nombre, pas en cas. Exemples : \"Nainen, jonka tapasin eilen, on opettaja.\" (La femme que j'ai rencontrée hier est enseignante.) \"Ne kirjat, jotka ostin, ovat vanhoja.\" (Les livres que j'ai achetés sont vieux.) Erreur fréquente : Mies, kuka asuu vieressä, on lääkäri. Correct : \"Mies, joka asuu vieressä, on lääkäri.\" Astuce : kuka ne sert qu'à poser des questions."
+ },
+ "relative-joka-local-cases": {
+  "t": "jossa, jolta, jolle – Cas locaux du relatif",
+  "x": "Joka se décline comme un nom et prend le cas que son rôle exige dans la proposition : jossa (dans lequel), josta, johon, jolla, jolta, jolle, jonka kanssa. Exemples : \"Kaupunki, jossa synnyin, on pieni.\" (La ville où je suis né est petite.) \"Tyttö, jolta sain kirjan, on naapurini.\" (La fille de qui j'ai reçu le livre est ma voisine.) Erreur fréquente : Talo, jonka asun, on vanha. Correct : \"Talo, jossa asun, on vanha.\" Astuce : demandez-vous quel cas le verbe exige : asua prend -ssa, kirjoittaa prend -lle."
+ },
+ "relative-mika-kaikki-se": {
+  "t": "mikä/mitä – Relatif après kaikki, se",
+  "x": "Après kaikki, se ou jotain, employez mikä pour le sujet et mitä pour l'objet. Employez aussi mikä quand il renvoie à toute une proposition. N'utilisez pas joka ici. Exemples : \"Se, mitä tarvitset, löytyy kaapista.\" (Ce dont tu as besoin est dans le placard.) \"Hän voitti, mikä yllätti kaikki.\" (Il a gagné, ce qui a surpris tout le monde.) Erreur fréquente : Kaikki, jotka sanoit, oli totta. Correct : \"Kaikki, mitä sanoit, oli totta.\" Astuce : après kaikki, le verbe est au singulier : oli, pas olivat."
+ },
+ "possessive-suffixes-all-persons": {
+  "t": "-ni, -si, -nsa – Suffixes possessifs",
+  "x": "Ces terminaisons indiquent à qui appartient quelque chose. Ajoutez -ni (mon), -si (ton), -nsa/-nsä ou -Vn (son), -mme (notre), -nne (votre) au nom ; pour « leur », employez heidän + -nsa. Exemples : \"Otitko avaimesi mukaan?\" (As-tu pris tes clés ?) \"Hän tapasi veljensä kaupungilla.\" (Il a rencontré son frère en ville.) Erreur fréquente : Heidän talo on iso. Correct : \"Heidän talonsa on iso.\" Astuce : quand le possesseur est le sujet, écrivez avaimemme plutôt que meidän avaimet."
+ },
+ "comparative-partitive-kuin": {
+  "t": "-mpi + partitif/kuin – Comparatifs",
+  "x": "Le comparatif ajoute -mpi au radical de l'adjectif (suuri → suurempi). On compare ensuite avec le partitif de l'autre élément, ou avec kuin + le même cas. Exemples : \"Helsinki on Tamperetta suurempi.\" (Helsinki est plus grande que Tampere.) \"Tämä kirja on kiinnostavampi kuin tuo.\" (Ce livre est plus intéressant que celui-là.) Erreur fréquente : Veljeni on minä pitempi. Correct : \"Veljeni on minua pitempi.\" Astuce : après kuin, le second terme prend le même cas que le premier : Tämä auto on nopeampi kuin tuo."
+ },
+ "equal-comparison-yhta-kuin": {
+  "t": "yhtä ... kuin – Égalité",
+  "x": "Pour dire que deux choses sont égales, employez yhtä + adjectif + kuin, sama + nom + kuin, ou yhtä paljon kuin. Ce qui suit kuin a le même cas que l'élément comparé. Exemples : \"Tämä huone on yhtä suuri kuin tuo.\" (Cette pièce est aussi grande que celle-là.) \"Meillä on sama opettaja kuin teillä.\" (Nous avons le même professeur que vous.) Erreur fréquente : Hän on yhtä nopea kuin sinua. Correct : \"Hän on yhtä nopea kuin sinä.\" Astuce : après yhtä ... kuin, pas de partitif ; écrivez kuin, pas kun."
+ },
+ "mita-sita-and-superlative": {
+  "t": "mitä ... sitä, -in – Superlatifs",
+  "x": "Employez mitä + comparatif, sitä + comparatif pour « plus... plus... ». Le superlatif ajoute -in (nopea → nopein), et kaikkein le renforce. Exemples : \"Mitä aikaisemmin lähdemme, sitä vähemmän on liikennettä.\" (Plus nous partons tôt, moins il y a de circulation.) \"Tämä on kaupungin kaikkein vanhin kirkko.\" (C'est la plus ancienne église de la ville.) Erreur fréquente : Mitä enemmän harjoittelet, sitten paremmin puhut. Correct : \"Mitä enemmän harjoittelet, sitä paremmin puhut.\" Astuce : kaikkein va avec -in, pas avec -mpi."
+ },
+ "causative-verbs-ttaa": {
+  "t": "-ttaa/-ttää – verbes causatifs",
+  "x": "Les verbes causatifs disent que quelqu'un fait faire ou ressentir quelque chose à une autre personne, ou fait exécuter un travail. Ajoutez -ttaa/-ttää (ou -uttaa/-yttää) au radical : nauraa devient naurattaa. La personne concernée prend le partitif. \"Äiti nauratti meitä vitseillään.\" (Maman nous a fait rire avec ses blagues.) \"Korjautin pyöräni huoltoliikkeessä.\" (J'ai fait réparer mon vélo chez un réparateur.) Erreur fréquente : 'Elokuva itketti minut'. Dites \"Elokuva itketti minua.\" (Le film m'a fait pleurer.) Astuce : apprenez teettää et korjauttaa comme des paires toutes faites."
+ },
+ "becoming-tulla-translative": {
+  "t": "tulla / muuttua – devenir",
+  "x": "Le finnois exprime le devenir avec tulla et muuttua. Avec tulla, l'origine prend l'élatif (-sta/-stä) et le résultat reste au nominatif. Avec muuttua, le résultat prend le translatif -ksi. \"Hänestä tulee hyvä kokki.\" (Il deviendra un bon cuisinier.) \"Lumi muuttui vedeksi.\" (La neige s'est transformée en eau.) Erreur fréquente : 'Vesi muuttui jää' : il manque la terminaison. Dites \"Vesi muuttui jääksi.\" (L'eau s'est transformée en glace.) Astuce : tulla va avec le nominatif, muuttua avec -ksi."
+ },
+ "translative-results-time-roles": {
+  "t": "-ksi – translatif : résultats, durées, rôles",
+  "x": "Le translatif -ksi indique un résultat, une durée à venir ou un rôle. Ajoutez -ksi au radical ; les adjectifs en -nen changent : sininen devient siniseksi. Dans les expressions de temps, les deux mots prennent -ksi. \"Maalasin seinän siniseksi.\" (J'ai peint le mur en bleu.) \"Tulen kylään kolmeksi päiväksi.\" (Je viendrai en visite pour trois jours.) Erreur fréquente : 'kaksi viikoksi'. Dites \"Hän jäi kotiin kahdeksi viikoksi.\" (Elle est restée à la maison pendant deux semaines.) Astuce : demandez « en quoi ? » ou « pour combien de temps ? »."
+ },
+ "particle-kin-also": {
+  "t": "-kin – aussi, même",
+  "x": "La particule -kin signifie « aussi », « également » ou « même ». Collez-la directement à la fin du mot. Elle ne change jamais avec l'harmonie vocalique et elle met en relief le mot qu'elle suit. \"Maria ostaa kirjankin.\" (Maria achète aussi le livre.) \"Sinäkin voisit tulla elokuviin.\" (Toi aussi, tu pourrais venir au cinéma.) Erreur fréquente : l'écrire séparément, 'Minä kin tulen mukaan', ou employer -kaan dans une phrase affirmative, 'Hänkään tulee mukaan'. Dites \"Minäkin tulen mukaan.\" (Je viens aussi.) Astuce : -kin est pour les phrases affirmatives."
+ },
+ "particle-kaan-negative": {
+  "t": "-kaan/-kään – non plus, même pas",
+  "x": "Dans une proposition négative, -kaan/-kään signifie « non plus », « ni » ou « même pas ». Collez-le au mot en respectant l'harmonie vocalique : hän devient hänkään, kuka devient kukaan, mitä devient mitään. \"Kukaan ei vastannut puhelimeen.\" (Personne n'a répondu au téléphone.) \"Emme ole käyneet Norjassakaan.\" (Nous ne sommes pas non plus allés en Norvège.) Erreur fréquente : 'Hänkin ei tiedä sitä'. Dites \"Hänkään ei tiedä sitä.\" (Lui non plus ne le sait pas.) Astuce : pas de verbe négatif, pas de -kaan."
+ },
+ "particle-han-reminder": {
+  "t": "-han/-hän – rappel amical",
+  "x": "La particule -han/-hän rappelle gentiment à l'interlocuteur quelque chose qu'il sait déjà, ou adoucit une question. Collez-la au mot en respectant l'harmonie vocalique : se devient sehän, tiedät devient tiedäthän. \"Tiedäthän, että kauppa on kiinni sunnuntaisin.\" (Tu sais bien que le magasin est fermé le dimanche.) \"Tulethan huomenna kokoukseen?\" (Tu viendras demain à la réunion, n'est-ce pas ?) Erreur fréquente : 'Se han on erinomainen idea'. Écrivez \"Sehän on erinomainen idea!\" (Voilà bien une excellente idée !) Astuce : n'ajoutez jamais d'espace."
+ },
+ "particle-pa-emphasis": {
+  "t": "-pa/-pä – emphase, exclamation",
+  "x": "La particule -pa/-pä ajoute de l'émotion : la surprise dans les exclamations ou la cordialité dans les suggestions. Collez-la au mot en respectant l'harmonie vocalique : on devient onpa, katso devient katsopa, olet devient oletpa. Elle se place normalement sur le premier mot. \"Katsopa tätä kuvaa!\" (Regarde donc cette image !) \"Oletpa sinä pitkä!\" (Qu'est-ce que tu es grand !) Erreur fréquente : 'Onpä kylmä sää tänään!' enfreint l'harmonie. Dites \"Onpa kylmä sää tänään!\" (Qu'il fait froid aujourd'hui !) Astuce : vérifiez les voyelles du mot de base."
+ },
+ "impersonal-feeling-verbs": {
+  "t": "Minua väsyttää – verbes de sentiment",
+  "x": "Certains verbes décrivent un sentiment qui vient à quelqu'un : väsyttää (se sentir fatigué), pelottaa (avoir peur), naurattaa (avoir envie de rire). La personne se met au partitif et le verbe reste à la 3e personne du singulier. \"Lasta pelottaa pimeä.\" (L'enfant a peur du noir.) \"Häntä itkettää, kun hän kuuntelee tätä laulua.\" (Il a envie de pleurer quand il écoute cette chanson.) Erreur fréquente : 'Minä väsyttää' ou 'Minun naurattaa'. Dites \"Minua väsyttää tänä iltana.\" (Je me sens fatigué ce soir.) Astuce : pensez « cela me fatigue »."
+ },
+ "zero-person-generic": {
+  "t": "Personne zéro – énoncés généraux",
+  "x": "Pour dire ce qu'« on » ou « tu » peut faire, le finnois emploie la 3e personne du singulier sans sujet. Un verbe modal est suivi de l'infinitif de base, et la phrase prend un sens général. \"Täällä voi ostaa lippuja automaatista.\" (Ici, on peut acheter des billets au distributeur.) \"Metsässä kuulee linnun laulua.\" (Dans la forêt, on entend le chant des oiseaux.) Erreur fréquente : 'Täällä ei voi uimaan'. Dites \"Täällä ei voi uida.\" (On ne peut pas nager ici.) Astuce : après voi, pitää et täytyy, employez toujours l'infinitif en A."
+ },
+ "object-nominative-imperative-passive": {
+  "t": "Objet au nominatif – impératif, passif",
+  "x": "Un objet total prend normalement le génitif -n, mais après un impératif, dans une phrase passive ou après minun pitää, il reste au nominatif. Les objets pluriels finissent en -t ; les pronoms sont minut, sinut, hänet. \"Avaa ovi, kiitos.\" (Ouvre la porte, s'il te plaît.) \"Kirje pitää lähettää tänään.\" (La lettre doit être envoyée aujourd'hui.) Erreur fréquente : ajouter quand même -n, 'Osta maidon kaupasta'. Dites \"Osta maito kaupasta.\" (Achète du lait au magasin.) Astuce : sans sujet nominatif qui agit, l'objet reste simple."
+ },
+ "object-total-vs-partial": {
+  "t": "Objet total ou partiel",
+  "x": "Un objet total (génitif -n, nominatif, ou -t au pluriel) indique une action achevée ou une chose entière. Un objet partiel (-a/-ä/-ta/-tä) indique une action inachevée ou en cours. \"Luin kirjaa tunnin, mutta en lukenut sitä loppuun.\" (J'ai lu le livre pendant une heure, mais je ne l'ai pas fini.) \"Rakensimme talon yhdessä kesässä.\" (Nous avons construit la maison en un été.) Erreur fréquente : 'Join kahvia loppuun' mêle objet partiel et résultat achevé. Dites \"Join kahvin loppuun.\" (J'ai bu le café jusqu'au bout.) Astuce : résultat veut dire objet total."
+ },
+ "ordinal-numbers": {
+  "t": "Nombres ordinaux – kolmas, viides",
+  "x": "Les ordinaux donnent l'ordre : ensimmäinen, toinen, kolmas, neljäs, viides, kahdeksas. La plupart finissent en -s, mais aux autres cas le radical a -nne- : kolmannessa, viidennessä. Ils s'accordent avec leur nom. \"Tämä on minun kolmas matkani Suomeen.\" (C'est mon troisième voyage en Finlande.) \"Syntymäpäiväni on kesäkuun kahdeksas päivä.\" (Mon anniversaire est le huit juin.) Erreur fréquente : 'Hän asuu viides kerroksessa'. Dites \"Hän asuu viidennessä kerroksessa.\" (Il habite au cinquième étage.) Astuce : reprenez le cas du nom."
+ },
+ "time-essive-adessive": {
+  "t": "maanantaina, keväällä – expressions de temps",
+  "x": "Employez l'essif -na/-nä pour les jours de la semaine et l'adessif -lla/-llä pour les saisons et autres périodes. Maanantai devient maanantaina ; kevät devient keväällä ; viikko devient viikolla, avec alternance consonantique (kk en k). \"Keväällä lumi sulaa nopeasti.\" (Au printemps, la neige fond vite.) \"Ensi viikolla meillä on loma.\" (La semaine prochaine, nous sommes en congé.) Erreur fréquente : 'Maanantailla menen töihin'. Dites \"Maanantaina menen töihin.\" (Le lundi, je vais travailler.) Astuce : les jours prennent -na, les périodes -lla."
+ },
+ "time-duration-kuluttua-sitten": {
+  "t": "Durée, kuluttua, sitten",
+  "x": "Pour la durée, employez le partitif : kolme vuotta. Pour « dans X temps », employez le génitif + kuluttua : tunnin kuluttua. Pour « il y a », employez le partitif + sitten : viisi vuotta sitten. \"Hän muutti tänne viisi vuotta sitten.\" (Elle a emménagé ici il y a cinq ans.) \"Kokous alkaa tunnin kuluttua.\" (La réunion commence dans une heure.) Erreur fréquente : 'Palaan kolme päivää kuluttua'. Dites \"Palaan kolmen päivän kuluttua.\" (Je serai de retour dans trois jours.) Astuce : kuluttua regarde vers l'avenir, sitten vers le passé."
+ },
+ "genitive-subject-va-participle": {
+  "t": "Génitif + participe -vA – discours rapporté",
+  "x": "Après les verbes de parole ou de pensée, le finnois peut remplacer une proposition en « que » par le participe -vA. Le sujet se met au génitif, ou devient un suffixe possessif quand il est le même que celui de la principale. \"Uskon hänen ymmärtävän asian.\" (Je crois qu'il comprend la chose.) \"Kerroimme lähtevämme aikaisin.\" (Nous avons dit que nous partirions tôt.) Erreur fréquente : 'Hän sanoi että tulevansa huomenna'. Dites \"Hän sanoi tulevansa huomenna.\" (Il a dit qu'il viendrait demain.) Astuce : pas de että avec cette structure."
+ },
+ "genitive-subject-nut-participle": {
+  "t": "Participe -nUt – référence au passé",
+  "x": "Pour renvoyer à une action antérieure après des verbes comme muistaa ou myöntää, employez le participe -nUt sous la forme -neen + un suffixe possessif quand le sujet est le même : nähnyt devient nähneensä, ollut devient olleensa. \"Muistan tavanneeni hänet jo aiemmin.\" (Je me souviens de l'avoir déjà rencontré.) \"Hän myönsi unohtaneensa avaimet.\" (Il a avoué avoir oublié les clés.) Erreur fréquente : 'Hän väitti nähnyt vieraan miehen'. Dites \"Hän väitti nähneensä vieraan miehen.\" (Il a prétendu avoir vu un inconnu.) Astuce : -neen- + suffixe."
+ },
+ "temporal-participle-ttuaan": {
+  "t": "-ttuaan – après avoir fait",
+  "x": "La terminaison -ttuaan signifie « après avoir fait ». Prenez le participe passé passif (luettu, syöty), mettez-le au partitif (-ttua/-tyä) et ajoutez un suffixe possessif pour le sujet : luettuaan, syötyään. Le sujet est le même que dans la principale. \"Ruokailtuaan perhe lähti kävelylle.\" (Après avoir mangé, la famille est partie se promener.) \"Töistä palattuaan isä laittoi ruokaa.\" (En rentrant du travail, papa a préparé le repas.) Erreur fréquente : 'Syötyä hän lähti'. Dites \"Syötyään hän lähti.\" (Après avoir mangé, il est parti.) Astuce : employez le radical passif."
+ },
+ "temporal-infinitive-essaan": {
+  "t": "-essaan – pendant que l'on fait",
+  "x": "La terminaison -essA + un suffixe possessif signifie « en faisant ». Ajoutez -essa/-essä au radical (kävellä devient kävellessä), puis le suffixe du sujet : kävellessään (il), kävellessäni (je). Le sujet doit être celui de la principale. \"Autoa ajaessaan ei saa puhua puhelimeen.\" (On ne doit pas téléphoner en conduisant.) \"Matkustaessani Lapissa näin revontulia.\" (En voyageant en Laponie, j'ai vu des aurores boréales.) Erreur fréquente : 'Kävellessä kotiin hän kuuli outoa ääntä'. Dites \"Kävellessään kotiin hän kuuli outoa ääntä.\" (En rentrant à pied, il a entendu un bruit étrange.)"
+ },
+ "abessive-infinitive-matta": {
+  "t": "-mattA – sans faire",
+  "x": "La terminaison -mattA signifie « sans faire ». Prenez le radical du 3e infinitif et ajoutez -matta/-mättä : sanoa devient sanomatta, empiä devient empimättä. L'objet se met au partitif. \"Hän vastasi empimättä.\" (Il a répondu sans hésiter.) \"Älä lähde kertomatta minulle.\" (Ne pars pas sans me le dire.) Erreur fréquente : 'Hän lähti ei sanoen mitään'. Dites \"Hän lähti sanomatta mitään.\" (Il est parti sans rien dire.) Astuce : -mattA signifie déjà « ne pas », donc aucun verbe négatif de plus n'est nécessaire."
+ },
+ "instructive-infinitive-malla": {
+  "t": "-mAllA – en faisant quelque chose",
+  "x": "La terminaison -mAllA dit comment on y parvient : « en faisant ». Prenez le radical du 3e infinitif et ajoutez -malla/-mällä : kuunnella devient kuuntelemalla, kysyä devient kysymällä. \"Hän rentoutuu kuuntelemalla musiikkia.\" (Il se détend en écoutant de la musique.) \"Ongelma ratkesi kysymällä neuvoa.\" (Le problème s'est résolu en demandant conseil.) Erreur fréquente : 'Opin suomea lukea uutisia'. Dites \"Opin suomea lukemalla uutisia.\" (J'apprends le finnois en lisant les actualités.) Astuce : demandez « comment ? »."
+ },
+ "elative-infinitive-masta": {
+  "t": "-mAstA – refuser, éviter, interdire",
+  "x": "Les verbes de refus, d'évitement, d'interdiction ou d'abstention prennent le 3e infinitif à l'élatif : -masta/-mästä. Ajoutez-le au radical : tulla devient tulemasta, puhua devient puhumasta. \"Hän pidättäytyi kommentoimasta asiaa.\" (Il s'est abstenu de commenter l'affaire.) \"Lääkäri kielsi minua syömästä sokeria.\" (Le médecin m'a interdit de manger du sucre.) Erreur fréquente : 'Hän kieltäytyi tulla kokoukseen'. Dites \"Hän kieltäytyi tulemasta kokoukseen.\" (Il a refusé de venir à la réunion.) Astuce : l'élatif signifie « loin de »."
+ },
+ "agent-participle-ma": {
+  "t": "-mA – participe d'agent",
+  "x": "Le participe d'agent décrit un nom par celui qui l'a fait ou accompli. Mettez l'auteur au génitif, puis le radical du verbe + -ma/-mä, puis le nom. Il fonctionne comme une courte relative. \"Lapsen piirtämä kuva on seinällä.\" (Le dessin fait par l'enfant est au mur.) \"Ystäväni keittämä kahvi oli vahvaa.\" (Le café que mon ami a préparé était fort.) Erreur fréquente : 'Opettaja kirjoittama kirje'. Dites \"Opettajan kirjoittama kirje oli pitkä.\" (La lettre écrite par le professeur était longue.) Astuce : génitif + -ma/-mä."
+ },
+ "agent-participle-possessive": {
+  "t": "-mA + suffixe possessif – ostamani",
+  "x": "Quand l'auteur est un pronom, mettez-le au génitif et ajoutez un suffixe possessif au participe en -mA : minun ostamani, sinun kirjoittamasi, hänen kertomansa. Le pronom peut être omis pour « je » et « tu ». \"Hänen kertomansa tarina oli surullinen.\" (L'histoire qu'il a racontée était triste.) \"Meidän valitsemamme reitti oli lyhyt.\" (L'itinéraire que nous avons choisi était court.) Erreur fréquente : 'Sinun kirjoittama kirje'. Dites \"Sinun kirjoittamasi kirje tuli perille.\" (La lettre que tu as écrite est arrivée.) Astuce : le pronom et le suffixe doivent s'accorder."
+ },
+ "passive-past-participle-attribute": {
+  "t": "-ttu/-tty – participe passé passif",
+  "x": "Le participe passé passif indique un état achevé ou une action subie par quelque chose. Prenez le radical passif et ajoutez -ttu/-tty : kirjoittaa devient kirjoitettu, sulkea devient suljettu. Il se décline comme un adjectif et peut précéder un nom. \"Ovi on suljettu.\" (La porte est fermée.) \"Maalattu seinä kuivui nopeasti.\" (Le mur peint a séché vite.) Erreur fréquente : 'Kirje on kirjoittu eilen'. Dites \"Kirje on kirjoitettu eilen.\" (La lettre a été écrite hier.) Astuce : la terminaison a un double tt."
+ },
+ "passive-present-participle-ttava": {
+  "t": "-ttava/-ttävä – à faire, devant être fait",
+  "x": "Ce participe signifie « qui doit être fait » ou « qui peut être fait ». Prenez le radical passif et ajoutez -ttava/-ttävä : noudattaa devient noudatettava, ymmärtää devient ymmärrettävä. Il s'accorde avec son nom. \"Tämä on tarkasti noudatettava sääntö.\" (C'est une règle qui doit être suivie à la lettre.) \"Meillä on monta hoidettavaa asiaa.\" (Nous avons beaucoup d'affaires à régler.) Erreur fréquente : 'Tämä ohje on helposti ymmärtävä'. Dites \"Tämä ohje on helposti ymmärrettävä.\" (Cette consigne est facile à comprendre.)"
+ },
+ "potential-mood": {
+  "t": "-ne- – mode potentiel",
+  "x": "Le potentiel dit que quelque chose est probablement vrai. Ajoutez -ne- au radical du verbe avant la terminaison personnelle : saapua devient saapunee, tulla devient tullee. Le verbe lienee, de olla, est le plus courant. Il est formel et surtout écrit. \"Juna saapunee puoli tuntia myöhässä.\" (Le train arrivera probablement avec une demi-heure de retard.) \"Lienet väsynyt matkan jälkeen.\" (Tu es probablement fatigué après le voyage.) Erreur fréquente : 'Hän tulle huomenna'. Dites \"Hän tullee huomenna.\" (Il viendra probablement demain.)"
+ },
+ "potential-perfect": {
+  "t": "lienee + -nUt – potentiel parfait",
+  "x": "Employez le potentiel de olla (lienen, lienet, lienee, lienevät) + le participe passé pour dire que quelque chose s'est probablement produit. Le participe s'accorde en nombre : -nut/-nyt au singulier, -neet au pluriel. C'est formel. \"Kirje lienee jo saapunut perille.\" (La lettre est probablement déjà arrivée.) \"He lienevät unohtaneet kokouksen.\" (Ils ont probablement oublié la réunion.) Erreur fréquente : 'Hän lienee lähti'. Dites \"Hän lienee lähtenyt.\" (Il est probablement parti.)"
+ },
+ "conditional-perfect": {
+  "t": "olisi- + -nUt – conditionnel passé",
+  "x": "Le conditionnel passé dit ce qui aurait eu lieu. Employez le conditionnel de olla (olisin, olisit, olisi, olisivat) + le participe passé -nut/-nyt, pluriel -neet. Il décrit des situations passées irréelles, souvent dans les deux propositions d'une phrase en jos. \"Olisimme tulleet, jos olisimme saaneet kutsun.\" (Nous serions venus si nous avions reçu une invitation.) \"Mitä olisit tehnyt minun tilanteessani?\" (Qu'aurais-tu fait à ma place ?) Erreur fréquente : 'Jos olisin tiesin'. Dites \"Jos olisin tiennyt, olisin soittanut.\" (Si j'avais su, j'aurais appelé.)"
+ },
+ "nominative-object-exceptions": {
+  "t": "Kirja (objet au nominatif) – exceptions de l'objet total",
+  "x": "Un objet complet est normalement au génitif, mais il reste au nominatif avec un impératif, dans une phrase passive et dans une construction de nécessité dont le sujet est au génitif. Exemples : \"Ota kirja mukaasi.\" (Prends le livre avec toi.) \"Uusi silta rakennettiin kaupunkiin.\" (Un nouveau pont a été construit dans la ville.) \"Minun täytyy lukea tämä kirja.\" (Je dois lire ce livre.) Erreur fréquente : 'Kirjan luettiin eilen' ; correct : \"Kirja luettiin eilen.\" (Le livre a été lu hier.) Astuce : sans sujet personnel qui agit, pas de -n sur l'objet."
+ },
+ "quantifier-monta-monet": {
+  "t": "monta / monet – « beaucoup » avec deux schémas",
+  "x": "Les deux mots signifient « beaucoup », mais ils prennent des formes différentes. Monta est suivi d'un nom au partitif singulier, tandis que monet est suivi d'un nom au nominatif pluriel et s'accorde avec lui. Exemples : \"Pöydällä oli monta lasia.\" (Il y avait beaucoup de verres sur la table.) \"Monet kirjat ovat vanhoja.\" (Beaucoup de livres sont anciens.) Erreur fréquente : 'Monta kirja oli hyllyssä' ; correct : \"Monta kirjaa oli hyllyssä.\" (Beaucoup de livres étaient sur l'étagère.) Astuce : monta prend un nom singulier, monet un nom pluriel."
+ },
+ "numeral-oblique-agreement": {
+  "t": "Kolmella lapsella – numéraux aux autres cas",
+  "x": "Hors du nominatif et de l'accusatif, un numéral s'accorde avec son nom : les deux prennent le même cas, et le nom reste au singulier. Exemples : \"Asuimme viidessä eri kaupungissa.\" (Nous avons vécu dans cinq villes différentes.) \"Kirjoitin kirjeen neljälle ystävälle.\" (J'ai écrit une lettre à quatre amis.) Erreur fréquente : 'Kolmella lasta on oma huone' ; correct : \"Kolmella lapsella on oma huone.\" (Trois enfants ont leur propre chambre.) De même, 'kolme ystävän kanssa' doit être \"kolmen ystävän kanssa.\" Astuce : mettez la terminaison de cas sur les deux mots."
+ },
+ "instructive-case": {
+  "t": "-in – cas instructif",
+  "x": "Le cas instructif se termine en -in et s'emploie surtout au pluriel, pour la manière ou le moyen d'une action : omin silmin (de ses propres yeux), käsin (à la main), jaloin (à pied). Il n'a pas de singulier, et tout adjectif placé devant finit aussi en -in. Exemples : \"Teimme työn omin käsin.\" (Nous avons fait le travail de nos propres mains.) \"Vieraat otettiin vastaan avoimin sylin.\" (Les invités ont été accueillis à bras ouverts.) Erreur fréquente : 'omalla silmin' ; correct : \"Hän näki sen omin silmin.\" (Il l'a vu de ses propres yeux.) Astuce : apprenez les expressions courantes."
+ },
+ "comitative-ine": {
+  "t": "-ine- – comitatif « avec »",
+  "x": "Le comitatif signifie « avec ». On le forme avec le radical du pluriel + -ine- + un suffixe possessif, obligatoire. Il ne prend jamais kanssa. Exemples : \"Perhe muutti koirineen uuteen taloon.\" (La famille a emménagé avec son chien dans une nouvelle maison.) \"Opettaja saapui oppilaineen museoon.\" (Le professeur est arrivé au musée avec ses élèves.) Erreur fréquente : 'koirineen kanssa' double le sens, et 'lapsinensa' pour « je » est faux ; correct : \"Tulin lapsineni juhliin.\" (Je suis venu à la fête avec mes enfants.) Astuce : le suffixe s'accorde avec le sujet."
+ },
+ "abessive-case-tta": {
+  "t": "-ttA – abessif « sans »",
+  "x": "L'abessif signifie « sans ». Ajoutez -ttA au radical du génitif sans -n : raha donne rahatta, työ donne työttä, vaiva donne vaivatta. Choisissez -tta ou -ttä selon l'harmonie vocalique. Exemples : \"Kahvi on hyvää myös sokeritta.\" (Le café est bon aussi sans sucre.) \"Hän selvisi tehtävästä avutta.\" (Il s'est tiré de la tâche sans aide.) Erreur fréquente : 'Hän jäi työtta' ignore l'harmonie, et 'vaivaatta' garde le mauvais radical ; correct : \"Se onnistui vaivatta.\" (Cela a réussi sans peine.) Astuce : à l'oral, on dit plutôt ilman."
+ },
+ "derivation-llinen-ton": {
+  "t": "-llinen / -ton – « ayant » et « manquant de »",
+  "x": "Deux suffixes forment des adjectifs à partir de noms : -llinen signifie avoir quelque chose, et -ton/-tön signifie en manquer. Ajoutez-les au radical du nom : hyöty donne hyödyllinen (utile), työ donne työtön (au chômage). Exemples : \"Hän oli työtön mutta toiveikas.\" (Il était au chômage mais plein d'espoir.) \"Tämä on hyödyllinen ja käytännöllinen työkalu.\" (C'est un outil utile et pratique.) Erreur fréquente : 'Vaaratton ihmiset' ; correct : \"Vaarattomat ihmiset auttoivat meitä.\" (Des gens inoffensifs nous ont aidés.) Astuce : tunne donne tunteellinen, pas 'tunnellinen'."
+ },
+ "derivation-sto": {
+  "t": "-sto / -stö – noms collectifs",
+  "x": "Le suffixe -sto/-stö forme un nom collectif (groupe ou institution) à partir d'un radical : kirja donne kirjasto (bibliothèque), sana donne sanasto (vocabulaire), kasvi donne kasvisto (flore). Choisissez -sto ou -stö selon l'harmonie vocalique. Exemples : \"Tämä sanasto kuuluu kielikurssille.\" (Ce vocabulaire appartient au cours de langue.) \"Kasvisto on täällä hyvin rikas.\" (La flore est très riche ici.) Erreur fréquente : 'Kirjastö on iso' enfreint l'harmonie ; correct : \"Kirjasto on iso.\" (La bibliothèque est grande.) Astuce : « à la bibliothèque » se dit \"kirjastossa\"."
+ },
+ "derivation-ja-agent": {
+  "t": "-ja / -jä – noms d'agent",
+  "x": "Le suffixe -ja/-jä transforme un verbe en nom désignant la personne qui fait l'action : kuunnella donne kuuntelija (auditeur), kirjoittaa donne kirjoittaja (écrivain). Retirez la terminaison de l'infinitif et ajoutez -ja ou -jä selon l'harmonie vocalique ; le radical garde son degré fort. Exemples : \"Ohjelman juontaja oli tuttu.\" (Le présentateur de l'émission était connu.) \"Jokainen lukija ymmärtää tekstin.\" (Chaque lecteur comprend le texte.) Erreur fréquente : 'kirjoitajasta' perd un t ; correct : \"Kirja kertoo kirjoittajasta.\" (Le livre parle de l'écrivain.)"
+ },
+ "concessive-vaikka": {
+  "t": "vaikka – « bien que »",
+  "x": "Vaikka introduit une concession et signifie « bien que » ou « même si ». La principale ne doit pas commencer par mutta, car vaikka marque déjà le contraste. Exemples : \"Vaikka olin väsynyt, en mennyt nukkumaan.\" (Bien que fatigué, je ne suis pas allé dormir.) \"Hän jatkoi työtä, vaikka kukaan ei kiittänyt.\" (Il a continué à travailler bien que personne ne l'ait remercié.) Erreur fréquente : 'Vaikka satoi, mutta lähdimme ulos' ; correct : \"Vaikka satoi, lähdimme ulos.\" (Bien qu'il ait plu, nous sommes sortis.) Astuce : employez soit vaikka, soit mutta, jamais les deux."
+ },
+ "concessive-huolimatta": {
+  "t": "huolimatta – « malgré »",
+  "x": "Huolimatta signifie « malgré ». Mettez le nom à l'élatif (-sta/-stä) avant ou après ; devant une proposition entière, employez siitä, että. Exemples : \"Hän voitti vaikeuksista huolimatta.\" (Il a gagné malgré les difficultés.) \"Huolimatta sateesta lähdimme ulos.\" (Malgré la pluie, nous sommes sortis.) Erreurs fréquentes : 'huolimatta sade' sans élatif, et 'huolimatta että' sans siitä ; correct : \"Huolimatta siitä, että satoi, lähdimme ulos.\" (Bien qu'il ait plu, nous sommes sortis.) Astuce : siitä huolimatta seul signifie « néanmoins »."
+ },
+ "formal-nominal-style": {
+  "t": "hankkeen jatkaminen – style nominal",
+  "x": "L'écrit formel préfère les groupes nominaux. Prenez le nom en -minen d'un verbe, placez son objet au génitif devant, et déclinez l'ensemble : hankkeen jatkamisesta (au sujet de la poursuite du projet). Exemples : \"Sopimuksen allekirjoittaminen siirtyi ensi viikkoon.\" (La signature de l'accord a été reportée à la semaine prochaine.) \"Hakemuksen jättäminen vie aikaa.\" (Déposer la demande prend du temps.) Erreur fréquente : 'hanke jatkaminen' n'a pas de génitif ; correct : \"Kokouksessa päätettiin hankkeen jatkamisesta.\" (La réunion a décidé de poursuivre le projet.)"
+ },
+ "idiom-tapana": {
+  "t": "Minulla on tapana – « j'ai l'habitude de »",
+  "x": "Pour dire que quelqu'un a une habitude, employez l'adessif de la personne + on tapana + le premier infinitif. La personne est au cas -llA, et tapana ne change jamais. Pour la négation, employez ei ole tapana. Exemples : \"Isoäidilläni oli tapana kertoa tarinoita.\" (Ma grand-mère avait l'habitude de raconter des histoires.) \"Minulla ei ole tapana myöhästyä.\" (Je n'ai pas l'habitude d'être en retard.) Erreurs fréquentes : 'Hän on tapana nousta' sans adessif, et 'tapaan' est la mauvaise forme ; correct : \"Hänellä on tapana nousta aikaisin.\" (Il a l'habitude de se lever tôt.)"
+ },
+ "government-kuulua-allative": {
+  "t": "kuulua + -lle – « appartenir à »",
+  "x": "Le verbe kuulua signifie « appartenir », et le possesseur prend l'allatif (-lle), pas le génitif. Le possesseur peut porter un suffixe possessif, comme dans naapurilleni. Exemples : \"Tämä kunnia kuuluu koko ryhmälle.\" (Ce mérite revient à tout le groupe.) \"Pihan vieressä oleva maa kuuluu seurakunnalle.\" (Le terrain à côté de la cour appartient à la paroisse.) Erreur fréquente : 'Kirjasto kuuluu kaupungin' ; correct : \"Kirjasto kuuluu kaupungille.\" (La bibliothèque appartient à la ville.) De même \"Tämä auto kuuluu naapurilleni.\" Astuce : pensez « cela va à quelqu'un », donc -lle."
+ },
+ "government-pyytaa-object-infinitive": {
+  "t": "pyytää / käskeä + -mAAn",
+  "x": "Les verbes de demande et d'ordre prennent une personne au partitif comme objet, puis le 3e infinitif à l'illatif (-mAAn). Cette personne fait l'action, donc aucun infinitif simple ne suit le verbe. Exemples : \"Opettaja kehotti oppilaita lukemaan tekstin.\" (Le professeur a invité les élèves à lire le texte.) \"Äiti käski meitä siivoamaan huoneen.\" (Maman nous a dit de ranger la chambre.) Erreurs fréquentes : 'Pyysin hänelle tulla mukaan' et 'Käskin lapset' ; correct : \"Pyysin häntä tulemaan mukaan.\" (Je lui ai demandé de venir avec nous.) Astuce : objet au partitif, verbe en -mAAn."
+ },
+ "cleft-sentence": {
+  "t": "Se on ..., joka – phrases clivées",
+  "x": "Une phrase clivée met un mot en relief : Se on/oli + élément focalisé + une relative. Employez joka quand l'élément est le sujet, et jota ou jonka quand c'est un objet ou un possesseur. Exemples : \"Se oli sinun veljesi, joka auttoi minua.\" (C'est ton frère qui m'a aidé.) \"Se oli juuri tämä kirja, jota etsin.\" (C'est justement ce livre que je cherchais.) Erreurs fréquentes : 'Se oli Matti, mikä soitti' (mikä est pour les choses), et 'Liisa, joka me odotimme' ; correct : \"Se oli Liisa, jota me odotimme.\" (C'est Liisa que nous attendions.)"
+ },
+ "discourse-particles-han-pa": {
+  "t": "-hAn / -pA – particules de discours",
+  "x": "Ces clitiques se fixent au premier mot d'une proposition. -hAn suggère quelque chose de connu ou d'évident ; -pA ajoute de l'emphase ou de l'exclamation. Choisissez la voyelle selon l'harmonie : -han/-pa après les voyelles postérieures, -hän/-pä sinon. Exemples : \"Tämähän on mahtavaa!\" (Mais c'est magnifique !) \"Täälläpä on kaunista!\" (Que c'est beau ici !) Erreurs fréquentes : 'Minä tiedänhän sen' la place sur le verbe, et 'Täälläpa' ignore l'harmonie ; correct : \"Minähän tiedän sen.\" (Mais je le sais bien.) Astuce : fixez-la au mot que vous accentuez."
+ },
+ "relative-clause-mika": {
+  "t": "mikä / mitä – relatif renvoyant à toute une proposition",
+  "x": "Quand une relative renvoie à toute la proposition précédente, et non à un seul nom, employez mikä, pas joka. Après kaikki, se ou un mot semblable, employez mitä. Exemples : \"Hän voitti kilpailun, mikä yllätti kaikki.\" (Il a gagné la compétition, ce qui a surpris tout le monde.) \"Kaikki, mitä lupasit, on tehty.\" (Tout ce que tu as promis a été fait.) Erreurs fréquentes : 'Hän myöhästyi, joka harmitti' et 'Kaikki, joka hän sanoi' ; correct : \"Kaikki, mitä hän sanoi, oli totta.\" (Tout ce qu'il a dit était vrai.) Astuce : joka a besoin d'un nom auquel renvoyer."
+ },
+ "correlative-mita-sita": {
+  "t": "Mitä ... sitä – « plus ... plus »",
+  "x": "Ce schéma relie deux comparatifs : mitä + comparatif dans la première proposition, sitä + comparatif dans la seconde. Le mot sitä ne change jamais. Exemples : \"Mitä aikaisemmin lähdemme, sitä vähemmän on liikennettä.\" (Plus nous partons tôt, moins il y a de circulation.) \"Mitä vanhemmaksi tulen, sitä rauhallisemmaksi muutun.\" (Plus je vieillis, plus je deviens calme.) Erreur fréquente : 'sitten paremmin' ou 'se parempi' ; correct : \"Mitä enemmän luen, sitä paremmin ymmärrän.\" (Plus je lis, mieux je comprends.) Astuce : sitä n'est ni se ni sitten."
+ },
+ "purpose-jotta-ettei": {
+  "t": "jotta / ettei – but",
+  "x": "Pour exprimer le but, employez jotta + un verbe au conditionnel ; pour un but négatif, ettei + conditionnel. Le conditionnel s'accorde avec le sujet, donc un sujet pluriel prend -isivat. Exemples : \"Lähdin ajoissa, jotta ehtisin junaan.\" (Je suis parti tôt pour attraper le train.) \"Hän puhui hiljaa, ettei lapsi heräisi.\" (Il parlait doucement pour que l'enfant ne se réveille pas.) Erreur fréquente : 'jotta kaikki ymmärtää' ; correct : \"Hän puhui hitaasti, jotta kaikki ymmärtäisivät.\" (Il parlait lentement pour que tout le monde comprenne.)"
+ },
+ "formal-conditional-mikali-kunhan": {
+  "t": "mikäli / kunhan – conditions formelles",
+  "x": "Mikäli signifie « si » en langue formelle, et kunhan signifie « pourvu que ». Les deux prennent l'indicatif, pas le conditionnel. Après un objet indéfini comme kysymyksiä, le verbe reste au singulier. Exemples : \"Mikäli aikataulu muuttuu, ilmoitamme siitä.\" (Si l'horaire change, nous vous en informerons.) \"Voit tulla mukaan, kunhan olet hiljaa.\" (Tu peux venir pourvu que tu restes silencieux.) Erreurs fréquentes : 'Mikäli kysymyksiä ilmenevät' et 'Mikäli sinä tulee' ; correct : \"Mikäli kysymyksiä ilmenee, ottakaa yhteyttä.\" (Si des questions se posent, merci de nous contacter.)"
+ },
+ "existential-action-verb": {
+  "t": "Phrases existentielles avec verbes d'action",
+  "x": "Les phrases existentielles peuvent employer des verbes d'action, pas seulement olla. Placez d'abord le lieu, puis un verbe à la 3e personne du singulier, puis un sujet au partitif. Le verbe reste au singulier même avec un nom pluriel, car le partitif n'est pas un vrai sujet. Exemples : \"Taivaalla lentää lintuja.\" (Des oiseaux volent dans le ciel.) \"Ikkunan takana kasvaa vanhoja puita.\" (De vieux arbres poussent derrière la fenêtre.) Erreur fréquente : 'Pihalla leikkivät lapsia' ; correct : \"Pihalla leikkii lapsia.\" (Des enfants jouent dans la cour.) Astuce : verbe singulier + partitif."
+ },
+ "passive-second-infinitive-ttaessa": {
+  "t": "-ttAessA – « quand » au passif",
+  "x": "Ajoutez -ttAessA au radical passif pour dire « quand quelque chose est fait » par un auteur non précisé. La terminaison est figée et ne prend aucun suffixe possessif. Exemples : \"Ruokaa valmistettaessa on pestävä kädet.\" (Quand on prépare un repas, il faut se laver les mains.) \"Päätöstä tehtäessä kaikkia kuunneltiin.\" (Lors de la décision, tout le monde a été écouté.) Erreurs fréquentes : 'rakennetaessa' avec un seul t, et 'pidettäessään' avec un suffixe ; correct : \"Kokousta pidettäessä puhelimet suljettiin.\" (Pendant la réunion, les téléphones étaient éteints.)"
+ },
+ "temporal-ennen-kuin": {
+  "t": "ennen kuin – « avant que »",
+  "x": "Ennen kuin introduit une proposition sur quelque chose qui ne s'est pas encore produit. Le verbe reste affirmatif, même si le sens est « pas encore » ; le finnois n'emploie pas ei après. Exemples : \"Hän ehti pois, ennen kuin sade alkoi.\" (Il est parti avant que la pluie ne commence.) \"Ennen kuin vastaat, mieti hetki.\" (Avant de répondre, réfléchis un moment.) Erreurs fréquentes : 'ennen kuin et syö' ajoute une négation inutile, et 'ennen kuin mene' n'a pas de terminaison personnelle ; correct : \"Pese kädet, ennen kuin syöt.\" (Lave-toi les mains avant de manger.)"
+ },
+ "indefinite-tahansa": {
+  "t": "kuka tahansa – libre choix",
+  "x": "Ajoutez tahansa après un mot interrogatif pour exprimer le libre choix, « n'importe ... » : kuka tahansa (n'importe qui), milloin tahansa (n'importe quand). Seul le premier mot se décline, et tahansa ne change jamais : minkä tahansa, keneltä tahansa. Exemples : \"Kuka tahansa voi osallistua.\" (N'importe qui peut participer.) \"Soita minulle milloin tahansa.\" (Appelle-moi à n'importe quel moment.) Erreur fréquente : 'mikä tahansa kirjan' et 'kysyä kuka tahansa' ; correct : \"Voit kysyä keneltä tahansa.\" (Tu peux demander à n'importe qui.) Astuce : déclinez le pronom comme la phrase l'exige."
+ },
+ "time-postpositions-kuluessa": {
+  "t": "kuluessa / kuluttua / sisällä – délais",
+  "x": "Ces postpositions suivent un génitif singulier, même après un nombre : kuluessa signifie « au cours de », kuluttua signifie « dans (un délai à partir de maintenant) », et sisällä signifie « dans un délai de ». Exemples : \"Kahden päivän kuluttua lähdemme matkalle.\" (Dans deux jours, nous partons en voyage.) \"Ilmoitus on tehtävä kuukauden sisällä.\" (La déclaration doit être faite dans un délai d'un mois.) Erreurs fréquentes : 'viikko kuluessa' et 'Kolme vuotta kuluttua' sans génitif ; correct : \"Kolmen vuoden kuluttua muutan.\" (Dans trois ans, je déménagerai.)"
+ },
+ "cause-vuoksi-ansiosta": {
+  "t": "vuoksi / ansiosta / johdosta – cause",
+  "x": "Ces postpositions suivent un nom au génitif et expriment la cause. Vuoksi, takia et johdosta donnent une raison neutre ou négative, tandis que ansiosta signifie « grâce à » et est positif. Exemples : \"Sairauden vuoksi hän jäi kotiin.\" (À cause de la maladie, il est resté à la maison.) \"Liikenneongelmien johdosta juna myöhästyi.\" (En raison de problèmes de circulation, le train a eu du retard.) Erreur fréquente : 'Hyvä suunnittelu ansiosta' ; correct : \"Hyvän suunnittelun ansiosta hanke onnistui.\" (Grâce à une bonne planification, le projet a réussi.)"
+ }
+}
