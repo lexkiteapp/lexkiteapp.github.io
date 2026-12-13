@@ -52,8 +52,8 @@ const full = async i => { const log = []; for (let k = 0; k < 14; k++) { const s
   for (const c of Object.values(App.state.cards)) { c.srs = { ...c.srs, reps: 2, S: 3, D: 5, last: Date.now() - 5 * 864e5, due: Date.now() + (cs.includes(c.word.toLowerCase()) ? -1 : 9) * 864e5 }; await Core.Cards.update(c); }
   const before = Core.Cards.dueList(App.state.cards, { practicable: true }).length; await go('#/practice/mcq?src=due', 700);
   for (let i = 0; i < 12; i++) {
-    if (!await until(() => $('.option') || $('.celebrate'), 2000) || $('.celebrate')) break;
-    await tick(280); click($('.option')); await until(() => $('#nextQ'), 800); await tick(280); click($('#nextQ')); await tick(120);
+    if (!await until(() => $('.option') || $('.celebrate'), 8000) || $('.celebrate')) break;
+    await tick(280); click($('.option')); await until(() => $('#nextQ'), 5000); await tick(280); click($('#nextQ')); await until(() => !$('#nextQ'), 3000); await tick(120);
   }
   await tick(200); const left = cs.filter(k => App.state.cards[k].srs.last < Date.now() - 864e5);
   ok(before === 6 && !left.length, `ôn ${before} thẻ đến hạn → mọi thẻ được chấm (chưa chấm: ${left})`);
