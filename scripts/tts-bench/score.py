@@ -52,7 +52,7 @@ for cfg in sorted(os.listdir(a.audio)):
                 if run > 10: gaps.append(run / 100)
                 run = 0
         rows.append(dict(cfg=cfg, id=iid, cat=it['cat'], mos=round(mos, 3), wer=round(w, 3), heard=heard, dur=round(len(x16) / 16000, 2), lead=round(lead, 2), tail=round(tail, 2),
-                         max_gap=max(gaps) if gaps else 0, n_gaps=len(gaps), lufs=lufs(f), clip=int((np.abs(pcm(f, 24000)) >= 0.999).sum()), rtf=meta.get('rtf'), **prosody(x16, it.get('yn'))))
+                         max_gap=max(gaps) if gaps else 0, n_gaps=len(gaps), lufs=lufs(f), clip=int((np.abs(pcm(f, 24000)) >= 0.999).sum()), rtf=meta.get('rtf'), **prosody(x16[int(max(0, on[0] - 5) * 160): int((on[-1] + 5) * 160)] if len(on) else x16, it.get('yn'))))
         print(f"{cfg:<26} {iid} MOS {mos:.2f} WER {w:.2f} range {rows[-1]['f0_range_st']} rise {rows[-1]['rise_st']} gap {rows[-1]['max_gap']}")
 def agg(rs):
     m = lambda k: round(st.mean(v), 3) if (v := [r[k] for r in rs if r.get(k) is not None]) else None

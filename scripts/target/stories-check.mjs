@@ -9,12 +9,12 @@ if (!/^[a-z]{2}$/.test(TL)) { console.error('✗ --tl phải là mã 2 chữ cá
 const F = path.join(ROOT, `content/target/${TL}/stories.json`);
 if (!fs.existsSync(F)) { console.error(`✗ thiếu ${path.relative(ROOT, F)}`); process.exit(1); }
 const J = JSON.parse(fs.readFileSync(F, 'utf8')), bad = [], R = TL_RULES[TL] || {}, ids = new Set();
-const NON = MEAN_LANGS.filter(l => l !== TL), CEFR = ['A1', 'A2', 'B1', 'B2'], words = s => (String(s).match(/[\p{L}\p{N}’']+/gu) || []).length;
+const NON = MEAN_LANGS.filter(l => l !== TL), CEFR = ['A1', 'A2', 'B1', 'B2'], words = s => TL === 'zh' ? (String(s).match(/[\p{Script=Han}\p{N}]/gu) || []).length : (String(s).match(/[\p{L}\p{N}’']+/gu) || []).length; // zh: đếm chữ (không có khoảng trắng giữa từ)
 if (J.v !== 1 || J.tl !== TL || !Array.isArray(J.items)) bad.push('v=1, tl, items[] bắt buộc');
 const SCRIPT = { th: /\p{Script=Thai}/u, zh: /\p{Script=Han}/u, ja: /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u, ko: /\p{Script=Hangul}/u, hi: /\p{Script=Devanagari}/u, ar: /\p{Script=Arabic}/u, ru: /\p{Script=Cyrillic}/u };
 const trOk = (e, T, what) => { // bản dịch đủ ngôn ngữ, đúng chữ viết, không rỗng/cắt
   if (!T || typeof T !== 'object') return e(what + ': thiếu bản dịch');
-  for (const l of NON) { const v = T[l]; if (typeof v !== 'string' || !v.trim()) { e(`${what}: thiếu ${l}`); continue; } if (SCRIPT[l] && !SCRIPT[l].test(v)) e(`${what}: ${l} sai chữ viết: ${v}`); if (/[\s,;:…(«“]$/.test(v) || /\.\.\.$/.test(v)) e(`${what}: ${l} có vẻ bị cắt: ${v}`); }
+  for (const l of NON) { const v = T[l]; if (typeof v !== 'string' || !v.trim()) { e(`${what}: thiếu ${l}`); continue; } if (SCRIPT[l] && !SCRIPT[l].test(v)) e(`${what}: ${l} sai chữ viết: ${v}`); if ((l === 'ja' || l === 'zh') && /[\u3040-\u30ff\u4e00-\u9fff]/.test(v) && /[?!,]/.test(v)) e(`${what}: ${l} dùng dấu nửa-rộng (? ! ,) – dùng ？ ！ ${l === 'zh' ? '，' : '、'}: ${v}`); if (/[\s,;:…(«“]$/.test(v) || /\.\.\.$/.test(v)) e(`${what}: ${l} có vẻ bị cắt: ${v}`); }
   for (const l of Object.keys(T)) if (!NON.includes(l)) e(`${what}: ngôn ngữ lạ ${l}`);
 };
 const texts = [];
@@ -27,7 +27,7 @@ for (const s of J.items || []) {
   if (L.length < 8 || L.length > 14) e(`cần 8–14 dòng, có ${L.length}`);
   L.forEach((l, i) => {
     if (!['ama', 'carlos'].includes(l.who)) e(`dòng ${i}: who`);
-    if (!l[TL] || /\s{2}|^\s|\s$/.test(l[TL])) e(`dòng ${i}: thiếu/thừa khoảng trắng`); else { if (words(l[TL]) > 10) e(`dòng ${i}: > 10 từ`); texts.push(l[TL]); if ((R.lint || []).some(r => r.test(l[TL]))) e(`dòng ${i}: lệch chuẩn ${TL}`); if (/\p{Script=Latin}/u.test(l[TL]) && /\b(the|and|you|is)\b/i.test(l[TL])) e(`dòng ${i}: lẫn tiếng Anh`); }
+    if (!l[TL] || /\s{2}|^\s|\s$/.test(l[TL])) e(`dòng ${i}: thiếu/thừa khoảng trắng`); else { if (words(l[TL]) > (TL === 'zh' ? 14 : 10)) e(`dòng ${i}: quá dài`); texts.push(l[TL]); if ((R.lint || []).some(r => r.test(l[TL]))) e(`dòng ${i}: lệch chuẩn ${TL}`); if (/\p{Script=Latin}/u.test(l[TL]) && /(?<!\p{L})(the|and|you|is)(?!\p{L})/iu.test(l[TL])) e(`dòng ${i}: lẫn tiếng Anh`); }
     trOk(e, l.tr, `dòng ${i}`);
     if (i && L[i - 1].who === l.who && L.length > 10 && i > 2 && L[i - 2].who === l.who) e(`dòng ${i}: 3 dòng liền cùng người nói`);
   });
@@ -49,7 +49,7 @@ if ((J.items || []).length < MIN) bad.push(`cần ≥ ${MIN} truyện, có ${(J.
 if (process.env.LT_URL || process.argv.includes('--lt')) {
   if (!process.env.LT_URL) bad.push('thiếu LT_URL – cổng LanguageTool bắt buộc cho truyện ' + TL);
   else { // tên riêng nhân vật (Ama) không có trong từ điển LT → FR_SPELLING_RULE; hỏi LT với tên thay thế CÙNG giới (Emma) – ngữ pháp/chính tả phần còn lại vẫn kiểm đủ, không tắt luật, không bỏ câu
-    const NAME = { fr: [[/\bAma\b/g, 'Emma']] }[TL] || [], ask = x => NAME.reduce((t, [re, to]) => t.replace(re, to), x);
+    const NAME = { fr: [[/\bAma\b/g, 'Emma']], pt: [[/\bAma\b/g, 'Ana']] }[TL] || [], ask = x => NAME.reduce((t, [re, to]) => t.replace(re, to), x);
     const u = [...new Set(texts.filter(Boolean))]; await ltPrefetch(process.env.LT_URL, TL_GEN[TL].lt, u.map(ask));
     for (const x of u) for (const m of await ltErrors(process.env.LT_URL, TL_GEN[TL].lt, ask(x))) bad.push(`LanguageTool – ${m}: ${x}`); console.log(`LanguageTool: ${u.length} câu của truyện ${TL}`); }
 } else console.log('(bỏ qua LanguageTool – chưa có LT_URL; CI chạy đủ)');

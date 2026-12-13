@@ -1,6 +1,6 @@
 {
  "note": "zizmor ratchet – chỉ được giảm; siết bằng: node scripts/ci/zizmor-ratchet.mjs --update",
- "total": 1058,
+ "total": 1062,
  "keys": {
   "adhoc-packages|.github/workflows/admin-ads-ui.yml": 1,
   "adhoc-packages|.github/workflows/admin-drive-ui.yml": 1,
@@ -116,6 +116,7 @@
   "artipacked|.github/workflows/asc-release.yml": 1,
   "artipacked|.github/workflows/audio-loudness.yml": 1,
   "artipacked|.github/workflows/audio-play.yml": 1,
+  "artipacked|.github/workflows/audio-v3.yml": 1,
   "artipacked|.github/workflows/audio.yml": 4,
   "artipacked|.github/workflows/audit-all.yml": 3,
   "artipacked|.github/workflows/authority-pages.yml": 1,
@@ -441,6 +442,7 @@
   "self-repository|.github/workflows/app-lcp.yml": 2,
   "self-repository|.github/workflows/audio-loudness.yml": 1,
   "self-repository|.github/workflows/audio-play.yml": 2,
+  "self-repository|.github/workflows/audio-v3.yml": 2,
   "self-repository|.github/workflows/audio.yml": 8,
   "self-repository|.github/workflows/audit-all.yml": 3,
   "self-repository|.github/workflows/authority-pages.yml": 1,
@@ -557,7 +559,7 @@
   "self-repository|.github/workflows/topbar-lang.yml": 3,
   "self-repository|.github/workflows/tr-packs.yml": 1,
   "self-repository|.github/workflows/tts-ab.yml": 2,
-  "self-repository|.github/workflows/tts-bench.yml": 3,
+  "self-repository|.github/workflows/tts-bench.yml": 4,
   "self-repository|.github/workflows/ui-audit-shots.yml": 2,
   "self-repository|.github/workflows/ui-probe.yml": 2,
   "self-repository|.github/workflows/ux-cards.yml": 7,

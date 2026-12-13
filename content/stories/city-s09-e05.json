@@ -1,0 +1,555 @@
+{
+ "id": "city-s09-e05",
+ "kind": "comic",
+ "series": "city-s09",
+ "no": 5,
+ "level": "A2",
+ "title": "The Garden of Directions",
+ "summary": "In a garden of signs, Emma and James give clear directions to find the path through the flowers and the pond.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S09 - Island of Seven Words"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-d507a1b0",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "Three Paths",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Which direction should we take?",
+     "img": "c1-p01-7b294800",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The entrance has three signs.",
+     "img": "c1-p02-444314cd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This sign shows a flower.",
+     "img": "c1-p03-2b5c94c1",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That sign shows a lantern.",
+     "img": "c1-p04-c0629a55",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The third sign shows a leaf.",
+     "img": "c1-p05-ec97ba19",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's follow the lantern route.",
+     "img": "c1-p06-8b9f698d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Wait, the hedge blocks it.",
+     "img": "c1-p07-7d63cfa4",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We cannot go straight through that.",
+     "img": "c1-p08-ce1e547d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The map shows another route from the entrance.",
+     "img": "c1-p09-c76b9c72",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The exit is beyond the garden.",
+     "img": "c1-p10-9a0a9577",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look between these two flowers.",
+     "img": "c1-p11-21043a2f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That direction takes us left.",
+     "img": "c1-p12-d77dbc0f",
+     "h": 810
+    }
+   ],
+   "words": [
+    "direction",
+    "entrance",
+    "sign",
+    "follow",
+    "route",
+    "hedge",
+    "straight",
+    "exit",
+    "between",
+    "beyond"
+   ],
+   "quiz": [
+    {
+     "q": "How many paths are there?",
+     "options": [
+      "Three",
+      "Two",
+      "Four"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Three\"."
+    },
+    {
+     "q": "What blocks the middle path?",
+     "options": [
+      "A wall",
+      "A hedge",
+      "A boat"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"Wait, the hedge blocks it.\""
+    },
+    {
+     "q": "Which way does the small arrow point?",
+     "options": [
+      "Right",
+      "Back",
+      "Left"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Left\"."
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What is between the flower pots?"
+   },
+   "say": {
+    "q": "Ask which direction to take.",
+    "a": [
+     "Which direction should we take?"
+    ]
+   }
+  },
+  {
+   "title": "The Wrong Turn",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Follow me towards the flowers.",
+     "img": "c2-p01-88406d58",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Go straight to the corner.",
+     "img": "c2-p02-d80c8616",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Should we turn right here?",
+     "img": "c2-p03-775fff5e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The hedge is on our right.",
+     "img": "c2-p04-3d0418ad",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is a sign ahead.",
+     "img": "c2-p05-f00ce229",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "It points towards the bench.",
+     "img": "c2-p06-4aa895c8",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "This route looks very short.",
+     "img": "c2-p07-4daeaae0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "But the bench is a dead end.",
+     "img": "c2-p08-9cf1ccb2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "At least my sandwich has a seat.",
+     "img": "c2-p09-0b98480a",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "We need to turn back.",
+     "img": "c2-p10-62013b6a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's return to the corner.",
+     "img": "c2-p11-b2cedf3a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The other direction may work.",
+     "img": "c2-p12-0dc353d8",
+     "h": 810
+    }
+   ],
+   "words": [
+    "follow",
+    "straight",
+    "corner",
+    "turn",
+    "hedge",
+    "sign",
+    "route",
+    "direction",
+    "bench"
+   ],
+   "quiz": [
+    {
+     "q": "What is at the dead end?",
+     "options": [
+      "A lantern",
+      "A bench",
+      "A fountain"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"But the bench is a dead end.\""
+    },
+    {
+     "q": "What does James hold?",
+     "options": [
+      "A compass",
+      "A cup",
+      "A sandwich"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A sandwich\"."
+    },
+    {
+     "q": "Where do they return?",
+     "options": [
+      "The corner",
+      "The pier",
+      "The hut"
+     ],
+     "answer": 0,
+     "explain": "James says, \"Let's return to the corner.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What blocks the way behind the bench?"
+   },
+   "say": {
+    "q": "Tell someone to walk to the corner.",
+    "a": [
+     "Go straight to the corner."
+    ]
+   }
+  },
+  {
+   "title": "A Better Route",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Turn left at the corner.",
+     "img": "c3-p01-2f3f3721",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I can see two stone birds.",
+     "img": "c3-p02-e5ab8d77",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Go straight between the birds.",
+     "img": "c3-p03-7d4d0480",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The path leads towards a pond.",
+     "img": "c3-p04-79764a6d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Follow the path around the pond.",
+     "img": "c3-p05-6dde9be5",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The exit must be near here.",
+     "img": "c3-p06-710c35f4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look, another arrow by the hedge.",
+     "img": "c3-p07-8d3134b3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "It points towards the wooden arch.",
+     "img": "c3-p08-8406b148",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The arch is between two trees.",
+     "img": "c3-p09-9ba07ac1",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is that the garden exit?",
+     "img": "c3-p10-dc4b41c0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is a lantern picture here.",
+     "img": "c3-p11-9fcf2fe3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We found the right route.",
+     "img": "c3-p12-d535482b",
+     "h": 810
+    }
+   ],
+   "words": [
+    "turn",
+    "corner",
+    "straight",
+    "between",
+    "follow",
+    "exit",
+    "hedge",
+    "route",
+    "arrow"
+   ],
+   "quiz": [
+    {
+     "q": "What stands beside the path?",
+     "options": [
+      "Two lamps",
+      "Two cups",
+      "Two stone birds"
+     ],
+     "answer": 2,
+     "explain": "James says, \"I can see two stone birds.\""
+    },
+    {
+     "q": "What is between the trees?",
+     "options": [
+      "An arch",
+      "A bench",
+      "A boat"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"The arch is between two trees.\""
+    },
+    {
+     "q": "What picture is beside the gate?",
+     "options": [
+      "A flower",
+      "A lantern",
+      "A compass"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"There is a lantern picture here.\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What is between the two trees?"
+   },
+   "say": {
+    "q": "Give directions between the statues.",
+    "a": [
+     "Go straight between the birds."
+    ]
+   }
+  },
+  {
+   "title": "The Lantern Gate",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "This gate has a small speaker.",
+     "img": "c4-p01-592adbf3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Perhaps it needs directions again.",
+     "img": "c4-p02-90b84d15",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Start at the garden entrance.",
+     "img": "c4-p03-30275719",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Follow the flower path first.",
+     "img": "c4-p04-ad5d36f6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Turn left at the corner.",
+     "img": "c4-p05-c72207cd",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Go straight between the stone birds.",
+     "img": "c4-p06-ab902ca2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Follow the path around the pond.",
+     "img": "c4-p07-2e9976e1",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The lantern sign shows our exit.",
+     "img": "c4-p08-5aa668cb",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look, the gate is opening!",
+     "img": "c4-p09-237b1b69",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can finally leave the garden.",
+     "img": "c4-p10-c6948d52",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is a shelter ahead.",
+     "img": "c4-p11-f9320de7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Why are all the lanterns locked?",
+     "img": "c4-p12-6389eff1",
+     "h": 810
+    }
+   ],
+   "words": [
+    "entrance",
+    "follow",
+    "turn",
+    "corner",
+    "straight",
+    "between",
+    "sign",
+    "exit",
+    "shelter"
+   ],
+   "quiz": [
+    {
+     "q": "What opens after the directions?",
+     "options": [
+      "The garden gate",
+      "The compass box",
+      "The fountain"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"The garden gate\"."
+    },
+    {
+     "q": "What is ahead?",
+     "options": [
+      "A boat",
+      "A shelter",
+      "A shop"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"There is a shelter ahead.\""
+    },
+    {
+     "q": "Where are the lanterns?",
+     "options": [
+      "On the pond",
+      "In a bag",
+      "In a locked cabinet"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"In a locked cabinet\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is inside the locked cabinet?"
+   },
+   "say": {
+    "q": "Give the direction at the bend.",
+    "a": [
+     "Turn left at the corner."
+    ]
+   }
+  }
+ ]
+}

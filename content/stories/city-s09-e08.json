@@ -1,0 +1,555 @@
+{
+ "id": "city-s09-e08",
+ "kind": "comic",
+ "series": "city-s09",
+ "no": 8,
+ "level": "A2",
+ "title": "The Hidden Harbour",
+ "summary": "A plan explained step by step opens the way down the cliff to a hidden harbour.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S09 - Island of Seven Words"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-5bc2ec7d",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Closed Barrier",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The harbour is just below us.",
+     "img": "c1-p01-7fbdd58b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "This barrier blocks the path.",
+     "img": "c1-p02-eaa47e00",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We need a plan.",
+     "img": "c1-p03-4d564a59",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The tide looks high.",
+     "img": "c1-p04-3593e226",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we check the schedule?",
+     "img": "c1-p05-d8740b06",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The ferry comes later.",
+     "img": "c1-p06-ca2dba5b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is a ramp beside the steps.",
+     "img": "c1-p07-3a43daf9",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The steps are wet.",
+     "img": "c1-p08-263a002a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should avoid the wet steps.",
+     "img": "c1-p09-b0bc996f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's wait here for a moment.",
+     "img": "c1-p10-c581a46c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can reach the harbour safely.",
+     "img": "c1-p11-c21515fd",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "First, let's explain our plan.",
+     "img": "c1-p12-68d1ca72",
+     "h": 810
+    }
+   ],
+   "words": [
+    "harbour",
+    "barrier",
+    "plan",
+    "tide",
+    "schedule",
+    "ferry",
+    "avoid",
+    "wait",
+    "reach",
+    "beside"
+   ],
+   "quiz": [
+    {
+     "q": "What blocks the path?",
+     "options": [
+      "Barrier",
+      "Boat",
+      "Tree"
+     ],
+     "answer": 0,
+     "explain": "James says, \"This barrier blocks the path.\""
+    },
+    {
+     "q": "What is wet?",
+     "options": [
+      "Map",
+      "Steps",
+      "Flag"
+     ],
+     "answer": 1,
+     "explain": "James says, \"The steps are wet.\""
+    },
+    {
+     "q": "What comes later?",
+     "options": [
+      "Bus",
+      "Train",
+      "Ferry"
+     ],
+     "answer": 2,
+     "explain": "James says, \"The ferry comes later.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What is beside the steps?"
+   },
+   "say": {
+    "q": "Explain what to avoid.",
+    "a": [
+     "We should avoid the wet steps."
+    ]
+   }
+  },
+  {
+   "title": "A Plan Together",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "We should check the tide first.",
+     "img": "c2-p01-111ee47a",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The ramp is above the water.",
+     "img": "c2-p02-2f555e84",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We can avoid the slippery steps.",
+     "img": "c2-p03-68ea4f44",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Then we can reach the quay.",
+     "img": "c2-p04-6d967fda",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Should we wait for the ferry there?",
+     "img": "c2-p05-5b2c14f1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, let's check the schedule again.",
+     "img": "c2-p06-278c0c6e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "My sandwich has a busy schedule too.",
+     "img": "c2-p07-efc89281",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Lunch can wait until we arrive.",
+     "img": "c2-p08-f7622c53",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We have a clear plan now.",
+     "img": "c2-p09-75d73803",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Let's use the speaker beside the barrier.",
+     "img": "c2-p10-d8c5a036",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We will follow the ramp to the quay.",
+     "img": "c2-p11-dd3174c5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We will avoid the steps because they're wet.",
+     "img": "c2-p12-6e55a276",
+     "h": 810
+    }
+   ],
+   "words": [
+    "tide",
+    "avoid",
+    "reach",
+    "ferry",
+    "wait",
+    "schedule",
+    "plan",
+    "barrier",
+    "beside"
+   ],
+   "quiz": [
+    {
+     "q": "Which route do they choose?",
+     "options": [
+      "Steps",
+      "Ramp",
+      "Water"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Ramp\"."
+    },
+    {
+     "q": "What does James hold?",
+     "options": [
+      "Compass",
+      "Lantern",
+      "Sandwich"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Sandwich\"."
+    },
+    {
+     "q": "Why avoid the steps?",
+     "options": [
+      "They are wet",
+      "They are closed forever",
+      "They are missing"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"We will avoid the steps because they're wet.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What is in James’s hand?"
+   },
+   "say": {
+    "q": "Describe your plan.",
+    "a": [
+     "We will follow the ramp to the quay."
+    ]
+   }
+  },
+  {
+   "title": "Down to the Quay",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The barrier is opening!",
+     "img": "c3-p01-f79a72f2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Now we can reach the harbour.",
+     "img": "c3-p02-d7b5d37e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The tide is still high.",
+     "img": "c3-p03-7f1bde60",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should stay on the marked route.",
+     "img": "c3-p04-16c5928e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There is a rope on the quay.",
+     "img": "c3-p05-566fbbbf",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The rope holds the boat in place.",
+     "img": "c3-p06-169cba18",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We must leave that rope alone.",
+     "img": "c3-p07-a91fb88e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The ferry is not here yet.",
+     "img": "c3-p08-f3f188e6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can wait in that shelter.",
+     "img": "c3-p09-1bf93f3e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is a maintenance panel here.",
+     "img": "c3-p10-e8bfc3cf",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look at the two leaves on it.",
+     "img": "c3-p11-5036889b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That matches our compass!",
+     "img": "c3-p12-2cd66528",
+     "h": 810
+    }
+   ],
+   "words": [
+    "barrier",
+    "harbour",
+    "reach",
+    "tide",
+    "rope",
+    "ferry",
+    "wait",
+    "shelter",
+    "maintenance",
+    "panel"
+   ],
+   "quiz": [
+    {
+     "q": "What opens?",
+     "options": [
+      "Barrier",
+      "Boat",
+      "Compass"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Barrier\"."
+    },
+    {
+     "q": "What holds the boat?",
+     "options": [
+      "Flag",
+      "Rope",
+      "Map"
+     ],
+     "answer": 1,
+     "explain": "James says, \"The rope holds the boat in place.\""
+    },
+    {
+     "q": "What matches the compass?",
+     "options": [
+      "Clock",
+      "Cup",
+      "Leaf emblem"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Leaf emblem\"."
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What symbol is on the panel?"
+   },
+   "say": {
+    "q": "Explain how to stay on the route.",
+    "a": [
+     "We should stay on the marked route."
+    ]
+   }
+  },
+  {
+   "title": "The Empty Shelter",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The maintenance panel is locked.",
+     "img": "c4-p01-5fa6d539",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should leave it closed.",
+     "img": "c4-p02-31c0d40d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The shelter has a clock.",
+     "img": "c4-p03-ea2ad8ab",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The ferry schedule is here too.",
+     "img": "c4-p04-20dd7284",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can wait on this bench.",
+     "img": "c4-p05-e5028597",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I promised to meet Leo here.",
+     "img": "c4-p06-318c7a4e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "When did you make that promise?",
+     "img": "c4-p07-e022631b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Before we left the mainland.",
+     "img": "c4-p08-be311dbd",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is he coming on the ferry?",
+     "img": "c4-p09-67038a86",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "He should be here already.",
+     "img": "c4-p10-030f4ae5",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Perhaps there is a misunderstanding.",
+     "img": "c4-p11-aa93d453",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I hope he isn't upset.",
+     "img": "c4-p12-fb9514b1",
+     "h": 810
+    }
+   ],
+   "words": [
+    "schedule",
+    "ferry",
+    "wait",
+    "shelter",
+    "bench",
+    "mainland",
+    "maintenance",
+    "panel"
+   ],
+   "quiz": [
+    {
+     "q": "What is locked?",
+     "options": [
+      "Boat",
+      "Panel",
+      "Bench"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"The maintenance panel is locked.\""
+    },
+    {
+     "q": "Who did James promise to meet?",
+     "options": [
+      "Victor",
+      "Nora",
+      "Leo"
+     ],
+     "answer": 2,
+     "explain": "James says, \"I promised to meet Leo here.\""
+    },
+    {
+     "q": "Where do they wait?",
+     "options": [
+      "Shelter",
+      "Tower",
+      "Garden"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Shelter\"."
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "What is inside the shelter?"
+   },
+   "say": {
+    "q": "Suggest why someone is late.",
+    "a": [
+     "Perhaps there is a misunderstanding."
+    ]
+   }
+  }
+ ]
+}
