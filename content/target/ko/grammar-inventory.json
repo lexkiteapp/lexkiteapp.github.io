@@ -7311,6 +7311,406 @@
      "en": "I have so much work lately that I am too busy to even eat lunch."
     }
    ]
+  },
+  {
+   "id": "advice-neun-ge-johda",
+   "level": "B1",
+   "area": "modal",
+   "name": "-는 게 좋다 / -(으)ㄴ 게 좋겠다 (it's better to)",
+   "can_do_en": "Can give friendly advice such as 'it's better to go to bed early' or 'it's better not to go' in a polite sentence.",
+   "example": "감기에 걸렸으니까 일찍 자는 게 좋아요.",
+   "example_en": "You caught a cold, so it's better to go to bed early.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V + -는 게 좋다/좋겠다 · 부정: V-지 않는 게 좋다 (자는 게 좋아요·가지 않는 게 좋겠어요)",
+   "mistakes": [
+    {
+     "wrong": "일찍 잔 게 좋아요.",
+     "right": "일찍 자는 게 좋아요."
+    },
+    {
+     "wrong": "너무 많이 놀는 게 좋지 않아요.",
+     "right": "너무 많이 노는 게 좋지 않아요."
+    },
+    {
+     "wrong": "병원에 가는 게 좋아해요.",
+     "right": "병원에 가는 게 좋아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "감기에 걸렸으면 집에서 푹 쉬는 게 좋아요.",
+     "en": "If you have a cold, it is better to rest well at home."
+    },
+    {
+     "s": "밤에는 커피를 마시지 않는 게 좋겠어요.",
+     "en": "It would be better not to drink coffee at night."
+    },
+    {
+     "s": "길이 많이 막히니까 지하철을 타는 게 좋겠어요.",
+     "en": "The roads are jammed, so it would be better to take the subway."
+    }
+   ]
+  },
+  {
+   "id": "compared-ye-bihaeseo",
+   "level": "C1",
+   "area": "conn",
+   "name": "-에 비해(서) / -는 데 비해(서) (compared to)",
+   "can_do_en": "Can judge a result against a standard, such as 'compared to last year, prices have risen', using a noun or a verb or adjective clause.",
+   "example": "이 집은 크기에 비해 월세가 싸요.",
+   "example_en": "Compared with its size, the rent of this house is cheap.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "N + 에 비해(서) · V 어간 + 는 데 비해(서) · A 어간 + (으)ㄴ 데 비해(서) · 에 비하면",
+   "mistakes": [
+    {
+     "wrong": "작년보다 비해 물가가 올랐어요.",
+     "right": "작년에 비해 물가가 올랐어요."
+    },
+    {
+     "wrong": "열심히 공부하는 비해 점수가 낮아요.",
+     "right": "열심히 공부하는 데 비해 점수가 낮아요."
+    },
+    {
+     "wrong": "서울을 비해 부산은 덜 복잡해요.",
+     "right": "서울에 비해 부산은 덜 복잡해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "작년에 비해 올해는 물가가 많이 올랐어요.",
+     "en": "Compared to last year, prices have risen a lot this year."
+    },
+    {
+     "s": "서울에 비해 부산은 덜 복잡해요.",
+     "en": "Compared to Seoul, Busan is less crowded."
+    },
+    {
+     "s": "노력하는 데 비해 결과가 좋지 않아서 속상해요.",
+     "en": "Compared to how hard I try, the results are poor, so I am upset."
+    }
+   ]
+  },
+  {
+   "id": "continue-eo-gada-oda",
+   "level": "B2",
+   "area": "conn",
+   "name": "-아/어 가다 / -아/어 오다 (gradually moving toward / since)",
+   "can_do_en": "Can describe a change that is gradually moving forward or a situation that has continued up to now, such as 'I have lived here for ten years', in a polite sentence.",
+   "example": "요즘 한국어 실력이 점점 늘어 가요.",
+   "example_en": "My Korean is gradually getting better these days.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V + -아/어 가다 (끝나 가요·좋아져 가요 · 앞으로) / V + -아/어 오다 (살아 왔어요·해 온 · 지금까지)",
+   "mistakes": [
+    {
+     "wrong": "저는 십 년 동안 이 일을 해 가요.",
+     "right": "저는 십 년 동안 이 일을 해 왔어요."
+    },
+    {
+     "wrong": "숙제가 거의 끝나 와요.",
+     "right": "숙제가 거의 끝나 가요."
+    },
+    {
+     "wrong": "앞으로도 열심히 해 왔어요.",
+     "right": "앞으로도 열심히 해 갈게요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 이 동네에서 십 년째 살아 왔어요.",
+     "en": "I have lived in this neighborhood for ten years now."
+    },
+    {
+     "s": "밥이 다 되어 가니까 조금만 기다리세요.",
+     "en": "The rice is almost done, so please wait a little."
+    },
+    {
+     "s": "날씨가 점점 따뜻해져 가요.",
+     "en": "The weather is gradually getting warmer."
+    }
+   ]
+  },
+  {
+   "id": "easy-hard-gi-swipda",
+   "level": "B1",
+   "area": "verb",
+   "name": "-기 쉽다 / -기 어렵다 (easy / hard to)",
+   "can_do_en": "Can say that an action is easy, hard, comfortable or convenient to do, such as 'This book is easy to read', in a polite sentence.",
+   "example": "이 책은 글씨가 커서 읽기 쉬워요.",
+   "example_en": "This book has large print, so it is easy to read.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간 + -기 + 쉽다/어렵다/힘들다/편하다/불편하다/좋다 (읽기 쉬워요·쉬워요←쉽다·어려워요←어렵다)",
+   "mistakes": [
+    {
+     "wrong": "이 책은 읽는 쉬워요.",
+     "right": "이 책은 읽기 쉬워요."
+    },
+    {
+     "wrong": "한국어 발음이 어렵아요.",
+     "right": "한국어 발음이 어려워요."
+    },
+    {
+     "wrong": "이 신발은 걷기 때문에 편해요.",
+     "right": "이 신발은 걷기 편해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "한국어는 발음하기 어렵지만 문법은 배우기 쉬워요.",
+     "en": "Korean is hard to pronounce, but the grammar is easy to learn."
+    },
+    {
+     "s": "이 신발은 가벼워서 오래 걷기 편해요.",
+     "en": "These shoes are light, so they are comfortable to walk in for a long time."
+    },
+    {
+     "s": "비가 오는 날에는 운전하기 힘들어요.",
+     "en": "It is hard to drive on rainy days."
+    }
+   ]
+  },
+  {
+   "id": "even-while-eumyeonseodo",
+   "level": "B2",
+   "area": "conn",
+   "name": "-(으)면서도 (while still / even though)",
+   "can_do_en": "Can contrast two states or actions of the same person, such as 'he knows it, yet he pretends not to', in a polite sentence.",
+   "example": "피곤하면서도 아이들과 끝까지 놀아 줬어요.",
+   "example_en": "Although he was tired, he played with the children until the end.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V/A 어간 + -(으)면서도 + 대조 (알면서도·힘들면서도·어려우면서도 · 같은 주어)",
+   "mistakes": [
+    {
+     "wrong": "저는 힘들으면서도 웃었어요.",
+     "right": "저는 힘들면서도 웃었어요."
+    },
+    {
+     "wrong": "비가 오면서도 저는 나갔어요.",
+     "right": "비가 오는데도 저는 나갔어요."
+    },
+    {
+     "wrong": "그 사실을 알다면서도 모른 척해요.",
+     "right": "그 사실을 알면서도 모른 척해요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그 사람은 돈이 많으면서도 항상 검소하게 살아요.",
+     "en": "He has a lot of money, yet he always lives frugally."
+    },
+    {
+     "s": "아버지는 몸이 아프시면서도 출근하셨어요.",
+     "en": "My father went to work even though he was sick."
+    },
+    {
+     "s": "저는 김치가 맵다는 걸 알면서도 자꾸 먹게 돼요.",
+     "en": "I know kimchi is spicy, yet I keep eating it."
+    }
+   ]
+  },
+  {
+   "id": "in-the-middle-neun-dojung",
+   "level": "B2",
+   "area": "conn",
+   "name": "-는 도중에 (in the middle of)",
+   "can_do_en": "Can say that something unexpected happened in the middle of an ongoing action, such as 'The phone rang in the middle of the meeting', in a polite sentence.",
+   "example": "회의하는 도중에 갑자기 전화가 왔어요.",
+   "example_en": "In the middle of the meeting, a phone call suddenly came in.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V-는 도중에 / N 도중에 + 갑작스러운 일 (가는 도중에·수업 도중에 · 상태 동사 ✗)",
+   "mistakes": [
+    {
+     "wrong": "회의한 도중에 전화가 왔어요.",
+     "right": "회의하는 도중에 전화가 왔어요."
+    },
+    {
+     "wrong": "집에 가는 도중에 예뻐요.",
+     "right": "집에 가는 도중에 비가 왔어요."
+    },
+    {
+     "wrong": "음악을 들는 도중에 친구가 왔어요.",
+     "right": "음악을 듣는 도중에 친구가 왔어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "회사에 가는 도중에 지갑을 잃어버렸어요.",
+     "en": "I lost my wallet on my way to the office."
+    },
+    {
+     "s": "수업 도중에 갑자기 휴대폰이 울렸어요.",
+     "en": "In the middle of class, my phone suddenly rang."
+    },
+    {
+     "s": "저녁을 만드는 도중에 소금이 떨어졌다는 걸 알았어요.",
+     "en": "While cooking dinner, I realized we had run out of salt."
+    }
+   ]
+  },
+  {
+   "id": "only-after-go-seoya",
+   "level": "C1",
+   "area": "conn",
+   "name": "-고서야 / -아서야 (only after / not until)",
+   "can_do_en": "Can say that a result came only after a long wait or a late realization, such as 'I believed it only after seeing it myself', in a polite sentence.",
+   "example": "직접 보고서야 그 말을 믿었어요.",
+   "example_en": "I believed those words only after seeing them myself.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V + -고서야 / -아·어서야 + 늦은 결과 (되고서야·보고서야·알아서야 · 같은 주어 · 과거형 ✗)",
+   "mistakes": [
+    {
+     "wrong": "밤이 됐고서야 집에 돌아왔어요.",
+     "right": "밤이 되고서야 집에 돌아왔어요."
+    },
+    {
+     "wrong": "직접 보면서야 그 말을 믿었어요.",
+     "right": "직접 보고서야 그 말을 믿었어요."
+    },
+    {
+     "wrong": "한참 이야기를 듣어서야 이유를 알았어요.",
+     "right": "한참 이야기를 들어서야 이유를 알았어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "해가 지고서야 아이들이 집에 돌아왔어요.",
+     "en": "The children came home only after the sun had set."
+    },
+    {
+     "s": "병원에 가서 검사를 받고서야 마음이 놓였어요.",
+     "en": "I felt relieved only after I went to the hospital and had the test."
+    },
+    {
+     "s": "한참 뒤에 연락이 와서야 사고가 난 걸 알았어요.",
+     "en": "I learned about the accident only when the call came a long while later."
+    }
+   ]
+  },
+  {
+   "id": "or-geona",
+   "level": "B1",
+   "area": "conn",
+   "name": "-거나 (or)",
+   "can_do_en": "Can offer a choice between two actions or states in one sentence, such as 'I watch a movie or read a book on weekends', in a polite sentence.",
+   "example": "주말에는 영화를 보거나 책을 읽어요.",
+   "example_en": "On weekends I watch a movie or read a book.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V/A 어간 + 거나 (받침 상관없음 · ㄹ·ㅂ 그대로: 놀거나·덥거나) + V/A · 시제는 마지막 서술어에만",
+   "mistakes": [
+    {
+     "wrong": "휴일에는 공원에서 노거나 낮잠을 자요.",
+     "right": "휴일에는 공원에서 놀거나 낮잠을 자요."
+    },
+    {
+     "wrong": "어제는 영화를 봤거나 책을 읽었어요.",
+     "right": "어제는 영화를 보거나 책을 읽었어요."
+    },
+    {
+     "wrong": "날씨가 더우거나 추우면 집에 있어요.",
+     "right": "날씨가 덥거나 추우면 집에 있어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "주말에는 친구를 만나거나 집에서 쉬어요.",
+     "en": "On weekends I meet a friend or rest at home."
+    },
+    {
+     "s": "머리가 아프면 약을 먹거나 일찍 자요.",
+     "en": "When I have a headache, I take medicine or go to bed early."
+    },
+    {
+     "s": "이 옷은 크거나 작아서 저한테 안 맞아요.",
+     "en": "This outfit is too big or too small, so it doesn't fit me."
+    }
+   ]
+  },
+  {
+   "id": "until-eul-ttaekkaji",
+   "level": "B1",
+   "area": "conn",
+   "name": "-(으)ㄹ 때까지 (until)",
+   "can_do_en": "Can say the point where a continuing action or state ends, such as 'I will wait until the rain stops', in a polite sentence.",
+   "example": "비가 그칠 때까지 여기서 기다릴게요.",
+   "example_en": "I will wait here until the rain stops.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V + -(으)ㄹ 때까지 + 계속되는 동작 (기다릴 때까지·만들 때까지·나을 때까지 · ㄹ 받침은 그대로)",
+   "mistakes": [
+    {
+     "wrong": "비가 그치기 때까지 기다릴게요.",
+     "right": "비가 그칠 때까지 기다릴게요."
+    },
+    {
+     "wrong": "음식을 만들을 때까지 기다리세요.",
+     "right": "음식을 만들 때까지 기다리세요."
+    },
+    {
+     "wrong": "감기가 나은 때까지 쉬세요.",
+     "right": "감기가 나을 때까지 쉬세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "친구가 올 때까지 카페에서 책을 읽을게요.",
+     "en": "I will read a book at the cafe until my friend comes."
+    },
+    {
+     "s": "한국어를 잘할 때까지 열심히 공부할 거예요.",
+     "en": "I will study hard until I am good at Korean."
+    },
+    {
+     "s": "아이가 잠들 때까지 옆에 있었어요.",
+     "en": "I stayed beside the child until he fell asleep."
+    }
+   ]
+  },
+  {
+   "id": "warning-daga-neun",
+   "level": "B2",
+   "area": "conn",
+   "name": "-다가는 (if you keep doing, (bad result))",
+   "can_do_en": "Can warn someone that if they keep doing something, a bad result will follow, such as 'If you keep eating late at night, you will gain weight', in a polite sentence.",
+   "example": "이러다가는 약속 시간에 늦겠어요.",
+   "example_en": "If this keeps up, we will be late for our appointment.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V + -다가는 + 나쁜 결과 (-(으)ㄹ 거예요/-겠어요/-(으)ㄹ 수 있어요 · 먹다가는·놀다가는·걷다가는 · 좋은 결과 ✗)",
+   "mistakes": [
+    {
+     "wrong": "매일 운동하다가는 건강해질 거예요.",
+     "right": "매일 운동하다가는 무릎을 다칠 수 있어요."
+    },
+    {
+     "wrong": "계속 놀으다가는 시험에 떨어질 거예요.",
+     "right": "계속 놀다가는 시험에 떨어질 거예요."
+    },
+    {
+     "wrong": "그렇게 먹다가는 살이 쪘어요.",
+     "right": "그렇게 먹다가는 살이 찔 거예요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그렇게 밤새 게임을 하다가는 몸이 상할 거예요.",
+     "en": "If you keep playing games all night like that, your health will suffer."
+    },
+    {
+     "s": "계속 이렇게 돈을 쓰다가는 월급이 남지 않겠어요.",
+     "en": "If you keep spending money like this, you won't have any salary left."
+    },
+    {
+     "s": "하이힐을 신고 오래 걷다가는 발이 아플 수 있어요.",
+     "en": "If you walk for a long time in high heels, your feet may hurt."
+    }
+   ]
   }
  ]
 }
