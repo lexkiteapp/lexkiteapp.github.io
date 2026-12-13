@@ -1,0 +1,549 @@
+{
+ "id": "city-s09-e06",
+ "kind": "comic",
+ "series": "city-s09",
+ "no": 6,
+ "level": "A2",
+ "title": "The Lantern Path",
+ "summary": "At the lantern shelter, polite requests to borrow lanterns light the way along a darkening forest path.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S09 - Island of Seven Words"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-dd9b7710",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "The Locked Cabinet",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The lantern cabinet is locked.",
+     "img": "c1-p01-b2476348",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Maybe we need permission.",
+     "img": "c1-p02-01e07038",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "May I borrow a lantern?",
+     "img": "c1-p03-00616ece",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look, the light is green!",
+     "img": "c1-p04-298ed27e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The handle is moving.",
+     "img": "c1-p05-aa4c65d7",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should be careful with the handle.",
+     "img": "c1-p06-c092794f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we borrow two?",
+     "img": "c1-p07-ca6288bb",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Let's ask permission for both.",
+     "img": "c1-p08-0e7cec10",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "May we borrow two lanterns, please?",
+     "img": "c1-p09-9ef1ad69",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The second light is green too.",
+     "img": "c1-p10-2feed86c",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We must return them later.",
+     "img": "c1-p11-68cb9224",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I promise to return mine.",
+     "img": "c1-p12-7043032e",
+     "h": 810
+    }
+   ],
+   "words": [
+    "permission",
+    "borrow",
+    "light",
+    "handle",
+    "careful",
+    "return",
+    "promise",
+    "cabinet"
+   ],
+   "quiz": [
+    {
+     "q": "What is locked?",
+     "options": [
+      "A cabinet",
+      "A boat",
+      "A gate"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"The lantern cabinet is locked.\""
+    },
+    {
+     "q": "What colour is the indicator?",
+     "options": [
+      "Red",
+      "Green",
+      "Blue"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Green\"."
+    },
+    {
+     "q": "How many lanterns do they borrow?",
+     "options": [
+      "One",
+      "Three",
+      "Two"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Can we borrow two?\""
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What is James holding?"
+   },
+   "say": {
+    "q": "Ask permission to borrow a lantern.",
+    "a": [
+     "May I borrow a lantern?"
+    ]
+   }
+  },
+  {
+   "title": "A Small Problem",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Where is the switch?",
+     "img": "c2-p01-3fc4670b",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The switch is under the handle.",
+     "img": "c2-p02-0e36a1e2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "My lantern has no light.",
+     "img": "c2-p03-f4df34bd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Maybe the battery is empty.",
+     "img": "c2-p04-23f62b50",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can we borrow a spare battery?",
+     "img": "c2-p05-42b37341",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Ask permission before taking it.",
+     "img": "c2-p06-45ae7ce3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "May I borrow this battery, please?",
+     "img": "c2-p07-269e4e10",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Be careful with the battery cover.",
+     "img": "c2-p08-6d29e713",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Now I can switch it on.",
+     "img": "c2-p09-d5999f87",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Great, the light is bright now.",
+     "img": "c2-p10-08091c10",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Is the path safe after dark?",
+     "img": "c2-p11-fcbbf9c2",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We should stay together to be safe.",
+     "img": "c2-p12-1109f23f",
+     "h": 810
+    }
+   ],
+   "words": [
+    "switch",
+    "handle",
+    "light",
+    "battery",
+    "borrow",
+    "permission",
+    "careful",
+    "dark",
+    "safe",
+    "spare"
+   ],
+   "quiz": [
+    {
+     "q": "Why does James need a battery?",
+     "options": [
+      "His lantern is not working",
+      "His map is wet",
+      "His bag is lost"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"His lantern is not working\"."
+    },
+    {
+     "q": "Where is the switch?",
+     "options": [
+      "On the roof",
+      "Under the handle",
+      "On the map"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"The switch is under the handle.\""
+    },
+    {
+     "q": "How will they stay safe?",
+     "options": [
+      "Run alone",
+      "Hide the lanterns",
+      "Stay together"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"We should stay together to be safe.\""
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "Is the lantern glowing now?"
+   },
+   "say": {
+    "q": "Ask permission to borrow a battery.",
+    "a": [
+     "May I borrow this battery, please?"
+    ]
+   }
+  },
+  {
+   "title": "Along the Shaded Path",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "It is quite dark under these trees.",
+     "img": "c3-p01-b72c7eb9",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Keep your lantern low near the path.",
+     "img": "c3-p02-253b8702",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Be careful, there is a root.",
+     "img": "c3-p03-83a0a913",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Thanks, that light helps me see.",
+     "img": "c3-p04-123a6397",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "This route looks safe now.",
+     "img": "c3-p05-a3900ff3",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could we stop for a minute?",
+     "img": "c3-p06-9ec061c9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Of course, rest your hand.",
+     "img": "c3-p07-2e0ef890",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "My sandwich can finally see the world.",
+     "img": "c3-p08-0fd9e508",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Don't let it borrow your lantern!",
+     "img": "c3-p09-9440e476",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I promise to keep it safe.",
+     "img": "c3-p10-5e817fb4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The path is less dark ahead.",
+     "img": "c3-p11-2a62806c",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "There is a return station over there.",
+     "img": "c3-p12-39d98d7c",
+     "h": 810
+    }
+   ],
+   "words": [
+    "dark",
+    "careful",
+    "light",
+    "safe",
+    "borrow",
+    "promise",
+    "return",
+    "root"
+   ],
+   "quiz": [
+    {
+     "q": "What crosses the path?",
+     "options": [
+      "A rope",
+      "A root",
+      "A bridge"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A root\"."
+    },
+    {
+     "q": "What does James take from his bag?",
+     "options": [
+      "A compass",
+      "A cup",
+      "A sandwich"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A sandwich\"."
+    },
+    {
+     "q": "What is in the clearing?",
+     "options": [
+      "A return station",
+      "A fountain",
+      "A boat"
+     ],
+     "answer": 0,
+     "explain": "James says, \"There is a return station over there.\""
+    }
+   ],
+   "clue": {
+    "at": 2,
+    "q": "What is across the path?"
+   },
+   "say": {
+    "q": "Ask politely for a short break.",
+    "a": [
+     "Could we stop for a minute?"
+    ]
+   }
+  },
+  {
+   "title": "The Wind Beyond",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "We should return both lanterns here.",
+     "img": "c4-p01-cc739af9",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look, the slots match their shape.",
+     "img": "c4-p02-75ac5249",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Switch yours off before returning it.",
+     "img": "c4-p03-4d9a784a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I promise to leave it ready.",
+     "img": "c4-p04-0a82a3a6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The first slot has a green light.",
+     "img": "c4-p05-2af890c2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Mine fits the second slot perfectly.",
+     "img": "c4-p06-4d6059fc",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "The gate is opening behind us.",
+     "img": "c4-p07-bb52515b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We kept our promise to return everything.",
+     "img": "c4-p08-27b1ede9",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look at that tall tower!",
+     "img": "c4-p09-e04f0825",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Its orange flags are moving fast.",
+     "img": "c4-p10-3d9e91ae",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "There are two paths around it.",
+     "img": "c4-p11-795c0f85",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Which route will be better in this wind?",
+     "img": "c4-p12-d98c49f7",
+     "h": 810
+    }
+   ],
+   "words": [
+    "return",
+    "switch",
+    "promise",
+    "light",
+    "slot"
+   ],
+   "quiz": [
+    {
+     "q": "What do they return?",
+     "options": [
+      "Two lanterns",
+      "Two maps",
+      "Two cups"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Two lanterns\"."
+    },
+    {
+     "q": "What opens after the return?",
+     "options": [
+      "A box",
+      "A gate",
+      "A cabinet"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"A gate\"."
+    },
+    {
+     "q": "What is beyond the gate?",
+     "options": [
+      "A garden",
+      "A fountain",
+      "A wind tower"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A wind tower\"."
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What colour are the flags?"
+   },
+   "say": {
+    "q": "Promise to return your lantern.",
+    "a": [
+     "I promise to return mine."
+    ]
+   }
+  }
+ ]
+}
