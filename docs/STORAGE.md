@@ -85,6 +85,6 @@ Thay thế ít rủi ro hơn: repo mới từ ảnh chụp cây (không lịch s
 
 ## 2c. Hình khẩu hình 44 âm IPA (13/12/2026)
 - Gốc 1024 px (PNG, ~40 MB) + prompt: `lexkiteapp/lexkite-native-snapshots/pron-mouth/` (ipa-01…44.png; đánh số theo prompt: aʊ=16, əʊ=17, h=35, tʃ=36, dʒ=37 – khác thứ tự `cpack/pron/sounds.js`, tra theo id ở `MOUTH_NN` trong `web/js/pron.js`).
-- Bản nhẹ WebP 480 px (q70, ≤ 17 KB, tổng 674 KB): `lexkite-media-4/pron/mouth/NN.webp` → `https://media.lexkite.com/m4/pron/mouth/NN.webp` (đẩy bằng `scripts/media/push.mjs --kind img`; CDN chép từ Pages mỗi giờ). KHÔNG vào repo chính.
+- Bản nhẹ WebP 480 px (q70, ≤ 17 KB, tổng 674 KB): `lexkite-media-4/pron/mouth/NN.webp` → app tải thẳng Pages `https://lexkiteapp.github.io/lexkite-media-4/pron/mouth/NN.webp` (R2 đang frozen nên media.lexkite.com/m4 chưa có; đẩy bằng `scripts/media/push.mjs --kind img`). KHÔNG vào repo chính.
 - App: `pron.js` tải lười ảnh ở màn bài âm; lỗi/chưa có (CDN chưa chép) → tự về hình SVG vẽ bằng mã (`mouthSvg`).
 
