@@ -136,17 +136,7 @@
   {
    "pid": "n3-pochi-m",
    "type": "medium",
-   "text": "ポチの鳴き声でぼくは目がさめた。\nねむたくてたまらなかったから、うるさいなとその鳴き声をおこっているまもなく、真赤な火が目に映ったので、おどろいて両方の目をしっかり開いて見たら、戸だなの中じゅうが火になっているので、二度おどろいて飛び起きた。そうしたらぼくのそばに寝ているはずのおばあさまが何か黒い布のようなもので、夢中になって戸だなの火をたたいていた。なんだか知れないけれどもぼくはおばあさまの様子がこっけいにも見え、おそろしくも見えて、思わずその方に駆けよった。そうしたらおばあさまはだまったままでうるさそうにぼくをはらいのけておいてその布のようなものをめったやたらにふり回した。それがぼくの手にさわったらぐしょぐしょにぬれているのが知れた。",
-   "notes": [
-    {
-     "w": "駆けよ",
-     "r": "かけよ"
-    },
-    {
-     "w": "ふり回した",
-     "r": "ふりまわした"
-    }
-   ],
+   "text": "そこにおとうさんも走って来た。ぼくはおとうさんにはなんにもいわないで、すぐ上がり口に行った。そこは真暗だった。はだしで土間に飛びおりて、かけがねをはずして戸をあけることができた。すぐ飛び出そうとしたけれども、はだしだと足をけがしておそろしい病気になるとおかあさんから聞いていたから、暗やみの中で手さぐりにさぐったら大きなぞうりがあったから、だれのだか知らないけれどもそれをはいて戸外に飛び出した。戸外も真暗で寒かった。ふだんなら気味が悪くって、とても夜中にひとりで歩くことなんかできないのだけれども、その晩だけはなんともなかった。ただ何かにつまずいてころびそうなので、思いきり足を高く上げながら走った。ぼくを悪者とでも思ったのか、いきなりポチが走って来て、ほえながら飛びつこうとしたが、すぐぼくだと知れると、ぼくの前になったりあとになったりして、門の所まで追っかけて来た。そしてぼくが門を出たら、しばらくぼくを見ていたが、すぐ変な鳴き声を立てながら家の方に帰っていってしまった。",
    "src": {
     "kind": "aozora",
     "work": "火事とポチ",
@@ -155,69 +145,69 @@
     "url": "https://www.aozora.gr.jp/cards/000025/card212.html",
     "license": "public-domain",
     "date": "2026-12-13",
-    "edit": "trích nguyên văn đoạn 1–2 của bản Aozora (2 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
+    "edit": "trích nguyên văn đoạn 19–19 của bản Aozora (1 đoạn liền), xuống dòng theo đoạn gốc, bỏ ruby"
    },
    "items": [
     {
      "id": "ja-N3-1-n3-pochi-m-1",
      "section": "read",
      "type": "medium",
-     "q": "ぼくが目をさましたのは、なぜですか。",
+     "q": "ぼくは外に出るとき、足に何をはきましたか。",
      "options": [
-      "おばあさまが大きな声でよんだから",
-      "戸だなの火の音がうるさかったから",
-      "外で雨の音が聞こえてきたから",
-      "ポチがほえる声が聞こえたから"
+      "自分のよいくつ",
+      "おとうさんのくつ",
+      "おかあさんの小さいくつ",
+      "大きなぞうり"
      ],
      "answer": 3,
-     "evidence": "ポチの鳴き声でぼくは目がさめた",
+     "evidence": "大きなぞうりがあったから",
      "why": {
-      "en": "(4) The text says \"ポチの鳴き声でぼくは目がさめた\": he woke because Pochi barked.",
-      "vi": "(4) Văn bản viết \"ポチの鳴き声でぼくは目がさめた\": cậu bé tỉnh dậy vì tiếng sủa của Pochi.",
-      "es": "(4) El texto dice \"ポチの鳴き声でぼくは目がさめた\": se despertó por los ladridos de Pochi.",
-      "pt": "(4) O texto diz \"ポチの鳴き声でぼくは目がさめた\": ele acordou por causa do latido de Pochi.",
-      "fr": "(4) Le texte dit \"ポチの鳴き声でぼくは目がさめた\" : il s'est réveillé à cause des aboiements de Pochi.",
-      "de": "(4) Im Text steht \"ポチの鳴き声でぼくは目がさめた\": Er wachte vom Bellen von Pochi auf.",
-      "id": "(4) Teks menyebut \"ポチの鳴き声でぼくは目がさめた\": ia terbangun karena gonggongan Pochi.",
-      "th": "(4) ในข้อความเขียนว่า \"ポチの鳴き声でぼくは目がさめた\" เขาตื่นเพราะเสียงเห่าของโปจิ",
-      "zh": "(4) 文中写道\"ポチの鳴き声でぼくは目がさめた\"，他是被波奇的叫声吵醒的。",
-      "ja": "(4) 本文に「ポチの鳴き声でぼくは目がさめた」とあり、ポチのなき声で目がさめたとわかります。",
-      "ko": "(4) 본문에 \"ポチの鳴き声でぼくは目がさめた\"라고 하여, 포치가 짖는 소리에 잠에서 깼습니다.",
-      "hi": "(4) पाठ में \"ポチの鳴き声でぼくは目がさめた\" लिखा है: वह पोची के भौंकने से जागा।",
-      "ar": "(4) يقول النص \"ポチの鳴き声でぼくは目がさめた\": استيقظ بسبب نباح بوتشي.",
-      "ru": "(4) В тексте сказано \"ポチの鳴き声でぼくは目がさめた\": он проснулся от лая Почи.",
-      "tr": "(4) Metinde \"ポチの鳴き声でぼくは目がさめた\" yazıyor: Pochi'nin havlamasıyla uyandı."
+      "en": "(4) In the dark he felt around and found 大きなぞうり, and wore it to go outside.",
+      "vi": "(4) Trong bóng tối anh dò tìm và thấy 大きなぞうり (đôi dép lớn), rồi xỏ nó ra ngoài.",
+      "es": "(4) En la oscuridad buscó a tientas y encontró 大きなぞうり (unas sandalias grandes) y se las puso.",
+      "pt": "(4) No escuro ele apalpou e achou 大きなぞうり (sandálias grandes) e as calçou para sair.",
+      "fr": "(4) Dans le noir, il a tâtonné et trouvé 大きなぞうり (de grandes sandales) et les a mises.",
+      "de": "(4) Im Dunkeln tastete er und fand 大きなぞうり (große Sandalen) und zog sie an.",
+      "id": "(4) Dalam gelap ia meraba dan menemukan 大きなぞうり (sandal besar), lalu memakainya keluar.",
+      "th": "(4) ในความมืดเขาคลำหาและเจอ 大きなぞうり (รองเท้าแตะอันใหญ่) แล้วสวมออกไป",
+      "zh": "(4) 他在黑暗中摸索,找到了「大きなぞうり」(大草鞋),穿上后跑了出去。",
+      "ja": "(4) 暗やみで手さぐりして「大きなぞうりがあった」ので、それをはいて出ました。",
+      "ko": "(4) 어둠 속에서 더듬어 大きなぞうり(큰 짚신)를 찾아 신고 밖으로 나갔다.",
+      "hi": "(4) अंधेरे में टटोलकर उसे 大きなぞうり (बड़ी चप्पल) मिली और उसे पहनकर वह बाहर निकला।",
+      "ar": "(4) تلمّس في الظلام ووجد 大きなぞうり (صندلاً كبيراً) فانتعله وخرج.",
+      "ru": "(4) В темноте он нащупал 大きなぞうり (большие сандалии) и надел их, чтобы выйти.",
+      "tr": "(4) Karanlıkta el yordamıyla 大きなぞうり (büyük sandalet) buldu ve onu giyip dışarı çıktı."
      }
     },
     {
      "id": "ja-N3-1-n3-pochi-m-2",
      "section": "read",
      "type": "medium",
-     "q": "おばあさまがふり回していたものは、どんなものでしたか。",
+     "q": "ぼくが門を出たあと、ポチはどうしましたか。",
      "options": [
-      "水でぐっしょりぬれていた",
-      "まっ白でとてもかるいものだった",
-      "火がついて、とてもあつくなっていた",
-      "ぼくの手でかわかしたばかりだった"
+      "変な声を出して家に帰った",
+      "ずっとぼくについて来た",
+      "門の前でいつまでもぼくを見ていた",
+      "ほえながらぼくにまた飛びついて来た"
      ],
      "answer": 0,
-     "evidence": "ぐしょぐしょにぬれているのが知れた",
+     "evidence": "家の方に帰っていってしまった",
      "why": {
-      "en": "(1) The text says \"ぐしょぐしょにぬれているのが知れた\": the cloth was soaking wet when he touched it.",
-      "vi": "(1) Văn bản viết \"ぐしょぐしょにぬれているのが知れた\": miếng vải ướt sũng khi cậu chạm vào.",
-      "es": "(1) El texto dice \"ぐしょぐしょにぬれているのが知れた\": la tela estaba empapada al tocarla.",
-      "pt": "(1) O texto diz \"ぐしょぐしょにぬれているのが知れた\": o pano estava encharcado ao ser tocado.",
-      "fr": "(1) Le texte dit \"ぐしょぐしょにぬれているのが知れた\" : le tissu était trempé quand il l'a touché.",
-      "de": "(1) Im Text steht \"ぐしょぐしょにぬれているのが知れた\": Der Stoff war beim Anfassen klatschnass.",
-      "id": "(1) Teks menyebut \"ぐしょぐしょにぬれているのが知れた\": kain itu basah kuyup saat disentuh.",
-      "th": "(1) ในข้อความเขียนว่า \"ぐしょぐしょにぬれているのが知れた\" ผ้านั้นเปียกโชกเมื่อเขาแตะ",
-      "zh": "(1) 文中写道\"ぐしょぐしょにぬれているのが知れた\"，他一碰就知道布是湿透的。",
-      "ja": "(1) 本文に「ぐしょぐしょにぬれているのが知れた」とあり、布が水でぬれていたとわかります。",
-      "ko": "(1) 본문에 \"ぐしょぐしょにぬれているのが知れた\"라고 하여, 천이 흠뻑 젖어 있었습니다.",
-      "hi": "(1) पाठ में \"ぐしょぐしょにぬれているのが知れた\" लिखा है: छूने पर कपड़ा पूरी तरह भीगा हुआ था।",
-      "ar": "(1) يقول النص \"ぐしょぐしょにぬれているのが知れた\": كان القماش مبللا تماما عندما لمسه.",
-      "ru": "(1) В тексте сказано \"ぐしょぐしょにぬれているのが知れた\": ткань была насквозь мокрой.",
-      "tr": "(1) Metinde \"ぐしょぐしょにぬれているのが知れた\" yazıyor: bez dokununca sırılsıklam çıktı."
+      "en": "(1) After watching him a while, Pochi made a strange cry and 家の方に帰っていってしまった.",
+      "vi": "(1) Pochi nhìn một lúc rồi kêu lên tiếng lạ và 家の方に帰っていってしまった (quay về nhà).",
+      "es": "(1) Tras mirarlo un rato, Pochi emitió un sonido raro y 家の方に帰っていってしまった (volvió a casa).",
+      "pt": "(1) Depois de observá-lo um pouco, Pochi fez um som estranho e 家の方に帰っていってしまった (voltou para casa).",
+      "fr": "(1) Après l'avoir regardé un moment, Pochi a poussé un cri étrange et 家の方に帰っていってしまった (est rentré).",
+      "de": "(1) Nach einem Blick jaulte Pochi seltsam und 家の方に帰っていってしまった (ging heim).",
+      "id": "(1) Setelah menatapnya sebentar, Pochi bersuara aneh dan 家の方に帰っていってしまった (pulang ke rumah).",
+      "th": "(1) โปจิมองอยู่พักหนึ่ง ร้องเสียงแปลกๆ แล้ว 家の方に帰っていってしまった (กลับบ้านไป)",
+      "zh": "(1) 波奇看了他一会儿,发出奇怪的叫声,然后「家の方に帰っていってしまった」(回家去了)。",
+      "ja": "(1) ポチはしばらく見たあと、変な鳴き声を立てて「家の方に帰っていってしまった」のです。",
+      "ko": "(1) 포치는 잠시 보다가 이상한 소리를 내며 家の方に帰っていってしまった(집으로 돌아가 버렸다).",
+      "hi": "(1) पोची कुछ देर देखता रहा, अजीब आवाज़ निकाली और 家の方に帰っていってしまった (घर लौट गया)।",
+      "ar": "(1) نظر بوتشي إليه قليلاً وأصدر صوتاً غريباً ثم 家の方に帰っていってしまった (عاد إلى البيت).",
+      "ru": "(1) Немного посмотрев, Почи странно взвизгнул и 家の方に帰っていってしまった (ушёл домой).",
+      "tr": "(1) Pochi onu bir süre izledi, garip bir ses çıkardı ve 家の方に帰っていってしまった (eve döndü)."
      }
     }
    ]
@@ -613,6 +603,12 @@
    "pid": "n3-pochi-t",
    "type": "short",
    "text": "ぼくたちはその家の窓から、ぶるぶるふるえながら、自分の家の焼けるのを見て夜を明かした。ぼくたちをおくとすぐまた出かけて行った橋本のおじさんが、びっしょりぬれてどろだらけになって、人ちがいするほど顔がよごれて帰って来たころには、夜がすっかり明けはなれて、ぼくの家の所からは黒いけむりと白いけむりとが別々になって、よじれ合いながらもくもくと立ち上っていた。",
+   "notes": [
+    {
+     "w": "別々",
+     "r": "べつべつ"
+    }
+   ],
    "src": {
     "kind": "aozora",
     "work": "火事とポチ",
@@ -654,12 +650,6 @@
       "ru": "(2) В тексте: 黒いけむりと白いけむり ... 立ち上っていた. Чёрный и белый дым всё ещё поднимался над домом.",
       "tr": "(2) Metinde 黒いけむりと白いけむり ... 立ち上っていた yazıyor: evin yerinden siyah ve beyaz duman yükseliyordu."
      }
-    }
-   ],
-   "notes": [
-    {
-     "w": "別々",
-     "r": "べつべつ"
     }
    ]
   },
