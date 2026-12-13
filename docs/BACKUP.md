@@ -28,7 +28,7 @@ RPO = tối đa bao nhiêu dữ liệu mới nhất có thể mất. RTO = thờ
 | **Bí mật** (55 tên secret GitHub + secret Pages/Workers) | GitHub Secrets, Cloudflare dashboard | Danh sách TÊN: `docs/ACCOUNTS-LEDGER.md` (test `accounts.mjs` gác) | – | – | Giá trị chỉ chủ giữ (két mật khẩu) – **bắt buộc** có `DRIVE_ENC_KEY`, `KEYS_ENC_KEY` ngoài Cloudflare (§4) |
 | **Cấu hình Cloudflare** | `wrangler.toml` + `workers/*/wrangler.toml` (trong git) · dashboard: DNS, biến môi trường Pages, Cache/Origin Rules | phần trong git theo bundle; dashboard **không** | – | – | **PR-5**: xuất hằng tuần DNS + tên biến Pages + rules (không giá trị) vào `infra/cloudflare/` |
 
-**Bộ kho ngoài (13/12)**: `web/cinema/bg` + `brand/stitch/v3` chỉ còn ở `lexkiteapp/lexkite-native-snapshots` (`assets/cinema-bg`, `assets/stitch-v3`), ghim commit + sha256 ở `infra/offrepo.lock.json`; kho ngoài VỪA là nguồn VỪA là bản sao off-site (đã rời cây repo chính, vẫn còn trong lịch sử git repo chính). Khôi phục: `node scripts/media/offrepo.mjs pull`. Diễn tập: gate cinema-bg + stitch-quality-qc tải & kiểm sha256 mỗi lượt CI.
+**Bộ kho ngoài (13/12)**: `web/cinema/bg` + `brand/stitch/v3` + `brand/stitch/v2/**/*.png` chỉ còn ở `lexkiteapp/lexkite-native-snapshots` (`assets/cinema-bg`, `assets/stitch-v3`), ghim commit + sha256 ở `infra/offrepo.lock.json`; kho ngoài VỪA là nguồn VỪA là bản sao off-site (đã rời cây repo chính, vẫn còn trong lịch sử git repo chính). Khôi phục: `node scripts/media/offrepo.mjs pull`. Diễn tập: gate cinema-bg + stitch-quality-qc tải & kiểm sha256 mỗi lượt CI.
 
 ## 2. Giám sát "bản sao lưu cũ" + diễn tập khôi phục hằng tháng
 
