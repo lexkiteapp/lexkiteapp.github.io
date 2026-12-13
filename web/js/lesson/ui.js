@@ -411,7 +411,7 @@
     const chat = $('#lsnChat'), s = it.who === 'carlos' ? 'carlos' : 'ama', name = TNAME(it.who);
     if (L.log.indexOf(it) < 0) L.log.push(it); duoMode(false);
     const n = L.tl[s].cloneNode(true), p = n.querySelector('p'), b = n.querySelector('button');
-    n.querySelector(':scope > div:nth-child(1) > span').textContent = name; p.textContent = it.radio ? RADIO : it.sent; p.dir = 'auto'; if (L.story && L.story.tl) p.lang = L.story.tl; if (it.gl && !it.radio) { const g = document.createElement('p'); g.className = 'lsn-gl'; g.textContent = it.gl; g.style.cssText = 'font-size:.85em;opacity:.7;margin:.25rem 0 0'; p.after(g); } // nghĩa dòng theo ngôn ngữ mẹ đẻ (truyện ngôn ngữ đích) b.setAttribute('aria-label', t('Nghe lại') + ' · ' + name);
+    n.querySelector(':scope > div:nth-child(1) > span').textContent = name; p.textContent = it.radio ? RADIO : it.sent; p.dir = 'auto'; if (L.story && L.story.tl) p.lang = L.story.tl; if (it.gl && !it.radio) { const g = document.createElement('p'); g.className = 'lsn-gl'; g.textContent = it.gl; g.style.cssText = 'font-size:.85em;opacity:.7;margin:.25rem 0 0'; p.after(g); } b.setAttribute('aria-label', t('Nghe lại') + ' · ' + name); // nghĩa dòng theo ngôn ngữ mẹ đẻ (truyện ngôn ngữ đích)
     chat.querySelectorAll('#lsnPlay').forEach(x => x.removeAttribute('id')); b.id = 'lsnPlay'; b.onclick = () => say(it.sent, false, it.who);
     chat.appendChild(n);
     const go = $('#lsnGo'); go.onclick = () => { L.tapped = true; if (L.teacher) L.teacher.stop(); if (L.teachers) L.teachers.carlos.stop(); L.sess.answer(true); next(); };
