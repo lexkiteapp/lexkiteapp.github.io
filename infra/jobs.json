@@ -1708,6 +1708,20 @@
    "_note": "16/11: native-qa --online đủ mọi hàng L1 mỗi đêm (PR chỉ dịch ngược hàng đổi); gtx miễn phí, chỉ đọc"
   },
   {
+   "id": "native-ios-nightly",
+   "workflow": "native-ios.yml",
+   "cron": [
+    "20 21 * * *"
+   ],
+   "priority": "reports",
+   "resources": [
+    "gh_minutes"
+   ],
+   "minutes": 45,
+   "lease": false,
+   "_note": "13/12: bắt lệch iOS do commit máy [skip ci] (gen-sync, Xưởng nội dung đêm)"
+  },
+  {
    "id": "social-metrics",
    "workflow": "social-metrics.yml",
    "cron": [

@@ -95,6 +95,8 @@ public struct LessonItem: Encodable, Equatable, Sendable {
     /// lpic: part of speech per option (UI looks up the image word#pos) · match: pics = right column shows images (mpic)
     public var ipos: [String: String]?, pics: Bool?
     public var free: Bool?, who: String?, radio: Bool?
+    /// story line / question gloss in the learner's language ('' when the story has none) – web engine.storyItems `gl`
+    public var gl: String?
 
     public init(id: Int, type: String, word: String, card: LessonCard? = nil, retry: Int = 0, hints: [String] = []) {
         self.id = id; self.type = type; self.word = word; self.card = card; self.retry = retry; self.hints = hints
@@ -102,7 +104,7 @@ public struct LessonItem: Encodable, Equatable, Sendable {
 
     private enum K: String, CodingKey {
         case id, type, word, card, why, ipa, retry, hints, mean, noAudio, sent, own, blank, answer, options, tiles, prompt, tr, def, len, first, bank
-        case alt, choice, spoke, pairs, free, who, radio, ipos, pics
+        case alt, choice, spoke, pairs, free, who, radio, ipos, pics, gl
     }
     private struct PairOut: Encodable { let word: String, mean: String }
     public func encode(to e: Encoder) throws {
@@ -122,7 +124,7 @@ public struct LessonItem: Encodable, Equatable, Sendable {
             else { try c.encode(pairs.map { PairOut(word: $0.word ?? "", mean: $0.mean ?? "") }, forKey: .pairs) }
         }
         try c.encodeIfPresent(ipos, forKey: .ipos); try c.encodeIfPresent(pics, forKey: .pics)
-        try c.encodeIfPresent(free, forKey: .free); try c.encodeIfPresent(who, forKey: .who); try c.encodeIfPresent(radio, forKey: .radio)
+        try c.encodeIfPresent(free, forKey: .free); try c.encodeIfPresent(who, forKey: .who); try c.encodeIfPresent(radio, forKey: .radio); try c.encodeIfPresent(gl, forKey: .gl)
     }
 }
 
@@ -134,11 +136,11 @@ public struct LessonOff: Equatable, Sendable {
 
 /// Story / radio document (cpack/lesson/stories.js).
 public struct LessonStory: Decodable, Equatable, Sendable {
-    public struct Line: Decodable, Equatable, Sendable { public var who: String, en: String }
+    public struct Line: Decodable, Equatable, Sendable { public var who: String, en: String, gl: [String: String]? }
     public struct Pair: Decodable, Equatable, Sendable { public var en: String, m: [String: String] }
     public struct Check: Decodable, Equatable, Sendable {
         public var at: Int, type: String
-        public var line: Int?, q: String?, options: [String]?, answer: Int?, keep: Bool?, why: String?, pairs: [Pair]?, extra: [String]?
+        public var line: Int?, q: String?, options: [String]?, answer: Int?, keep: Bool?, why: String?, pairs: [Pair]?, extra: [String]?, qGl: [String: String]?
     }
     public var id: String, kind: String
     public var title: String?, cefr: String?
