@@ -1,0 +1,545 @@
+{
+ "id": "city-s08-e09",
+ "kind": "comic",
+ "series": "city-s08",
+ "no": 9,
+ "level": "B1",
+ "title": "The Second Interview",
+ "summary": "Emma returns for a second interview and meets the whole team.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S08 - The Job Interview"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-ad931ad7",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 130,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "Helen": "ama",
+  "Ben": "carlos",
+  "Ruth": "ama"
+ },
+ "chapters": [
+  {
+   "title": "A Second Welcome",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "Thank you for inviting me to this second interview.",
+     "img": "c1-p01-a27a47ae",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Today we will discuss your approach to teamwork.",
+     "img": "c1-p02-8f89b634",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I appreciate the opportunity to meet everyone.",
+     "img": "c1-p03-a3a9f01a",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Let me introduce Ben and Ruth.",
+     "img": "c1-p04-c4175b18",
+     "h": 720
+    },
+    {
+     "who": "Ben",
+     "text": "My role is to support our office systems.",
+     "img": "c1-p05-53023f60",
+     "h": 720
+    },
+    {
+     "who": "Ruth",
+     "text": "My role involves helping clients feel comfortable.",
+     "img": "c1-p06-5cce3205",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "What would my main responsibility be?",
+     "img": "c1-p07-5a2ebfd4",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "We will discuss that responsibility during this interview.",
+     "img": "c1-p08-24d00916",
+     "h": 720
+    },
+    {
+     "who": "Ben",
+     "text": "Could you describe your approach to a difficult request?",
+     "img": "c1-p09-e35d3a58",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I would clarify the request before taking action.",
+     "img": "c1-p10-18feb59d",
+     "h": 810
+    },
+    {
+     "who": "Ruth",
+     "text": "That approach can build trust with a client.",
+     "img": "c1-p11-69865071",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Let's consider a realistic situation.",
+     "img": "c1-p12-2e952b37",
+     "h": 720
+    }
+   ],
+   "words": [
+    "approach",
+    "opportunity",
+    "role",
+    "support",
+    "responsibility",
+    "clarify",
+    "consider"
+   ],
+   "quiz": [
+    {
+     "q": "Who joins the interview?",
+     "options": [
+      "James and Leo",
+      "Ben and Ruth",
+      "Maya and James"
+     ],
+     "answer": 1,
+     "explain": "Helen says, \"Let me introduce Ben and Ruth.\""
+    },
+    {
+     "q": "What does Ben support?",
+     "options": [
+      "Office systems",
+      "Lunch orders",
+      "Travel plans"
+     ],
+     "answer": 0,
+     "explain": "Ben says, \"My role is to support our office systems.\""
+    },
+    {
+     "q": "What is on the final card?",
+     "options": [
+      "A mug",
+      "A sandwich",
+      "A clock"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A clock\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "What symbol is on the card?"
+   },
+   "say": {
+    "q": "Say this in English: That approach can build trust with a client.",
+    "a": [
+     "That approach can build trust with a client."
+    ]
+   }
+  },
+  {
+   "title": "The Unexpected Request",
+   "sentences": [
+    {
+     "who": "Ruth",
+     "text": "Imagine a client needs a document before lunch.",
+     "img": "c2-p01-77c48451",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I would clarify the deadline with the client.",
+     "img": "c2-p02-cce89270",
+     "h": 720
+    },
+    {
+     "who": "Ben",
+     "text": "What if the printer fails again?",
+     "img": "c2-p03-7631c4c7",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I would consider another way to deliver it.",
+     "img": "c2-p04-142645d4",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "An alternative might be a secure digital copy.",
+     "img": "c2-p05-99dfb998",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could we discuss that alternative with the client?",
+     "img": "c2-p06-dfd76d89",
+     "h": 720
+    },
+    {
+     "who": "Ruth",
+     "text": "Yes, we should respect the client's preference.",
+     "img": "c2-p07-14df7b9d",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I would confirm their preference before sending anything.",
+     "img": "c2-p08-bdcd0a93",
+     "h": 810
+    },
+    {
+     "who": "Ben",
+     "text": "My preference is a printer that actually prints.",
+     "img": "c2-p09-494a524c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can support that ambitious dream.",
+     "img": "c2-p10-1bb52c80",
+     "h": 720
+    },
+    {
+     "who": "Ruth",
+     "text": "Your response shows consideration for the client.",
+     "img": "c2-p11-c8dfd9fa",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I would take responsibility for checking the delivery.",
+     "img": "c2-p12-323ba46c",
+     "h": 720
+    }
+   ],
+   "words": [
+    "clarify",
+    "consider",
+    "alternative",
+    "preference",
+    "support",
+    "response",
+    "responsibility"
+   ],
+   "quiz": [
+    {
+     "q": "What fails in the imagined situation?",
+     "options": [
+      "A phone",
+      "A printer",
+      "A door"
+     ],
+     "answer": 1,
+     "explain": "Ben says, \"What if the printer fails again?\""
+    },
+    {
+     "q": "What alternative does Ben suggest?",
+     "options": [
+      "A secure digital copy",
+      "A new chair",
+      "A paper bag"
+     ],
+     "answer": 0,
+     "explain": "Ben says, \"An alternative might be a secure digital copy.\""
+    },
+    {
+     "q": "Whose preference matters?",
+     "options": [
+      "Ben’s",
+      "Emma’s",
+      "The client’s"
+     ],
+     "answer": 2,
+     "explain": "Ruth says, \"Yes, we should respect the client's preference.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What two options are pictured?"
+   },
+   "say": {
+    "q": "Say this in English: I can support that ambitious dream.",
+    "a": [
+     "I can support that ambitious dream."
+    ]
+   }
+  },
+  {
+   "title": "A Different Perspective",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "How would you respond to feedback from a colleague?",
+     "img": "c3-p01-dabb596b",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I would listen carefully and clarify any concerns.",
+     "img": "c3-p02-53736cb4",
+     "h": 720
+    },
+    {
+     "who": "Ruth",
+     "text": "Suppose your colleague suggests a different approach.",
+     "img": "c3-p03-c653d922",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I would consider the suggestion before deciding.",
+     "img": "c3-p04-0834dadd",
+     "h": 720
+    },
+    {
+     "who": "Ben",
+     "text": "What if their alternative is better than yours?",
+     "img": "c3-p05-9148dc74",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I would appreciate their feedback and use it.",
+     "img": "c3-p06-48290b37",
+     "h": 720
+    },
+    {
+     "who": "Ruth",
+     "text": "That response shows you value teamwork.",
+     "img": "c3-p07-abe9a2e3",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Can you give an example of useful feedback?",
+     "img": "c3-p08-f22eb1ca",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "James helped me check an attachment before sending it.",
+     "img": "c3-p09-9b0999cb",
+     "h": 720
+    },
+    {
+     "who": "Ben",
+     "text": "Was it a sandwich by any chance?",
+     "img": "c3-p10-3f318bca",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, my lunch has quite a professional reputation.",
+     "img": "c3-p11-df5714e2",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Your example helps us understand your response.",
+     "img": "c3-p12-1ee8b185",
+     "h": 720
+    }
+   ],
+   "words": [
+    "feedback",
+    "clarify",
+    "approach",
+    "consider",
+    "alternative",
+    "response"
+   ],
+   "quiz": [
+    {
+     "q": "What does Emma do with a better suggestion?",
+     "options": [
+      "Rejects it",
+      "Uses it",
+      "Hides it"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Uses it\"."
+    },
+    {
+     "q": "Who helped Emma check an attachment?",
+     "options": [
+      "James",
+      "Ruth",
+      "Ben"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"James helped me check an attachment before sending it.\""
+    },
+    {
+     "q": "What is sketched in her notebook?",
+     "options": [
+      "A clock",
+      "A printer",
+      "A sandwich"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A sandwich\"."
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What is sketched in the notebook?"
+   },
+   "say": {
+    "q": "Say this in English: Can you give an example of useful feedback?",
+    "a": [
+     "Can you give an example of useful feedback?"
+    ]
+   }
+  },
+  {
+   "title": "The Closed Folder",
+   "sentences": [
+    {
+     "who": "Helen",
+     "text": "We appreciate your preparation for this interview.",
+     "img": "c4-p01-2995fd29",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I appreciate the opportunity to learn about this role.",
+     "img": "c4-p02-32ba3c9f",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "There is one more opportunity to demonstrate your skills.",
+     "img": "c4-p03-33f5d878",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is it another individual task?",
+     "img": "c4-p04-7ec5f5d8",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "You will have support from the team.",
+     "img": "c4-p05-6a5e152c",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Could you clarify what I should prepare?",
+     "img": "c4-p06-87268e44",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Bring your notebook and consider what makes teamwork effective.",
+     "img": "c4-p07-175800b4",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I will confirm the time before I leave.",
+     "img": "c4-p08-84993cef",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Please confirm it with me tomorrow morning.",
+     "img": "c4-p09-3f6c96ca",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I look forward to the next challenge.",
+     "img": "c4-p10-ed923bba",
+     "h": 720
+    },
+    {
+     "who": "Helen",
+     "text": "Tomorrow we can finally open this folder.",
+     "img": "c4-p11-2fc2e2a9",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Now that is an invitation I cannot refuse.",
+     "img": "c4-p12-ef00958a",
+     "h": 720
+    }
+   ],
+   "words": [
+    "opportunity",
+    "role",
+    "support",
+    "clarify",
+    "consider"
+   ],
+   "quiz": [
+    {
+     "q": "What should Emma bring?",
+     "options": [
+      "A mug",
+      "Her notebook",
+      "A printer"
+     ],
+     "answer": 1,
+     "explain": "Helen says, \"Bring your notebook and consider what makes teamwork effective.\""
+    },
+    {
+     "q": "Who will support her?",
+     "options": [
+      "The team",
+      "Nobody",
+      "A customer"
+     ],
+     "answer": 0,
+     "explain": "Helen says, \"You will have support from the team.\""
+    },
+    {
+     "q": "When will Helen open the folder?",
+     "options": [
+      "Next month",
+      "Yesterday",
+      "Tomorrow"
+     ],
+     "answer": 2,
+     "explain": "Helen says, \"Tomorrow we can finally open this folder.\""
+    }
+   ],
+   "clue": {
+    "at": 10,
+    "q": "What color is the closed folder?"
+   },
+   "say": {
+    "q": "Say this in English: I will confirm the time before I leave.",
+    "a": [
+     "I will confirm the time before I leave."
+    ]
+   }
+  }
+ ]
+}

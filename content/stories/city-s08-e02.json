@@ -1,0 +1,556 @@
+{
+ "id": "city-s08-e02",
+ "kind": "comic",
+ "series": "city-s08",
+ "no": 2,
+ "level": "A1",
+ "title": "The Practice Interview",
+ "summary": "James asks unexpected questions at a cafe so Emma can practise her first interview answers.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S08 - The Job Interview"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-06ec9619",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 110,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Maya": "ama"
+ },
+ "chapters": [
+  {
+   "title": "Ready for Practice",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I am ready. Look at my shoes!",
+     "img": "c1-p01-64bd86fb",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Good. Time for our practice.",
+     "img": "c1-p02-9df7cb65",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I feel nervous.",
+     "img": "c1-p03-aba8752a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Take a chair and smile.",
+     "img": "c1-p04-3fe33b25",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Can you ask a question?",
+     "img": "c1-p05-a1b2e3f0",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Can you listen first?",
+     "img": "c1-p06-bd233ea6",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can listen.",
+     "img": "c1-p07-77cda1a1",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "What time can you arrive?",
+     "img": "c1-p08-c72645cd",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I can arrive early.",
+     "img": "c1-p09-9f5f1a57",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Good answer. You are ready.",
+     "img": "c1-p10-f2a660a2",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is that the last question?",
+     "img": "c1-p11-3d01bb08",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "No. Your chair is still warm.",
+     "img": "c1-p12-3777db8d",
+     "h": 720
+    }
+   ],
+   "words": [
+    "ready",
+    "practice",
+    "time",
+    "nervous",
+    "chair",
+    "smile",
+    "question",
+    "listen",
+    "arrive",
+    "early",
+    "answer"
+   ],
+   "quiz": [
+    {
+     "q": "What matches now?",
+     "options": [
+      "Her shoes",
+      "Her cups",
+      "Her bags"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Her shoes\"."
+    },
+    {
+     "q": "How does Emma feel?",
+     "options": [
+      "Sleepy",
+      "Nervous",
+      "Angry"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"I feel nervous.\""
+    },
+    {
+     "q": "When can Emma arrive?",
+     "options": [
+      "Late",
+      "Never",
+      "Early"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"I can arrive early.\""
+    }
+   ],
+   "clue": {
+    "at": 0,
+    "q": "What matches?"
+   },
+   "say": {
+    "q": "Say this in English: I can arrive early.",
+    "a": [
+     "I can arrive early."
+    ]
+   }
+  },
+  {
+   "title": "A Surprise Customer",
+   "sentences": [
+    {
+     "who": "James",
+     "text": "Next question. Can you make tea?",
+     "img": "c2-p01-8ec67c6e",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Is that part of our practice?",
+     "img": "c2-p02-f16093fc",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Yes. Listen to the whole question.",
+     "img": "c2-p03-8153ea5f",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can make tea and coffee.",
+     "img": "c2-p04-9f112cf3",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Can you help a nervous customer?",
+     "img": "c2-p05-bdae96f7",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can smile and help.",
+     "img": "c2-p06-09f27bfe",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Is this chair free?",
+     "img": "c2-p07-0325f64f",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes. Please take the chair.",
+     "img": "c2-p08-96ed4fc8",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Sorry, am I late?",
+     "img": "c2-p09-ddec1cd6",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "No, you are early for our practice.",
+     "img": "c2-p10-a25836a6",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Can I ask a question?",
+     "img": "c2-p11-7be20ddc",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I am ready for your question.",
+     "img": "c2-p12-ec9abb4f",
+     "h": 720
+    }
+   ],
+   "words": [
+    "question",
+    "practice",
+    "listen",
+    "nervous",
+    "smile",
+    "chair",
+    "late",
+    "early",
+    "ready"
+   ],
+   "quiz": [
+    {
+     "q": "What can Emma make?",
+     "options": [
+      "Tea and coffee",
+      "A chair",
+      "A phone"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"I can make tea and coffee.\""
+    },
+    {
+     "q": "Who joins them?",
+     "options": [
+      "Ben",
+      "Maya",
+      "Helen"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Maya\"."
+    },
+    {
+     "q": "What does Maya ask for?",
+     "options": [
+      "A CV",
+      "A map",
+      "A chair"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A chair\"."
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What does Maya stand beside?"
+   },
+   "say": {
+    "q": "Say this in English: I can smile and help.",
+    "a": [
+     "I can smile and help."
+    ]
+   }
+  },
+  {
+   "title": "A Simple Answer",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "What time do you start work?",
+     "img": "c3-p01-bfdbbe70",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can arrive at eight.",
+     "img": "c3-p02-c8e00fa6",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "What if your bus is late?",
+     "img": "c3-p03-f8bf57fb",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can call the office.",
+     "img": "c3-p04-4bc90dc2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Good answer. Always call early.",
+     "img": "c3-p05-12bdd355",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Now listen. Where is your CV?",
+     "img": "c3-p06-5531bd86",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Oh! My bag is under your chair.",
+     "img": "c3-p07-2337be23",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "I am not your bag!",
+     "img": "c3-p08-6ac6d835",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Sorry! I get nervous sometimes.",
+     "img": "c3-p09-21b55a50",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "Your answer can be simple.",
+     "img": "c3-p10-3a62ba14",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can answer that again.",
+     "img": "c3-p11-55aa259c",
+     "h": 720
+    },
+    {
+     "who": "James",
+     "text": "Good practice. Keep that smile.",
+     "img": "c3-p12-6fccb8fb",
+     "h": 720
+    }
+   ],
+   "words": [
+    "time",
+    "arrive",
+    "late",
+    "answer",
+    "early",
+    "listen",
+    "chair",
+    "nervous",
+    "practice",
+    "smile"
+   ],
+   "quiz": [
+    {
+     "q": "What if the bus is late?",
+     "options": [
+      "Call the office",
+      "Go home",
+      "Buy tea"
+     ],
+     "answer": 0,
+     "explain": "Emma says, \"I can call the office.\""
+    },
+    {
+     "q": "Where is the bag?",
+     "options": [
+      "On the counter",
+      "Under James’s chair",
+      "Outside"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Under James’s chair\"."
+    },
+    {
+     "q": "How can an answer be?",
+     "options": [
+      "Very long",
+      "Silent",
+      "Simple"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"Your answer can be simple.\""
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "Where is the bag?"
+   },
+   "say": {
+    "q": "Say this in English: I can call the office.",
+    "a": [
+     "I can call the office."
+    ]
+   }
+  },
+  {
+   "title": "Two Doors",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "What time is my interview?",
+     "img": "c4-p01-e74f530b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Look. You must arrive at ten.",
+     "img": "c4-p02-0983c246",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Leave early. The bus can be late.",
+     "img": "c4-p03-6cffdc41",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "I can leave at nine.",
+     "img": "c4-p04-bc45ec9d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Are you ready for tomorrow?",
+     "img": "c4-p05-bff3d427",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Yes. I am less nervous now.",
+     "img": "c4-p06-ca9a3e28",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Here is a map of the office.",
+     "img": "c4-p07-aaacfb13",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "There are two doors!",
+     "img": "c4-p08-a3ec548e",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "One door has a blue circle.",
+     "img": "c4-p09-9052b40e",
+     "h": 720
+    },
+    {
+     "who": "Maya",
+     "text": "The other has a yellow square.",
+     "img": "c4-p10-aeb1ff03",
+     "h": 720
+    },
+    {
+     "who": "Emma",
+     "text": "Which door is right?",
+     "img": "c4-p11-84321ded",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Good question. Let's check tomorrow.",
+     "img": "c4-p12-08ded4d2",
+     "h": 810
+    }
+   ],
+   "words": [
+    "time",
+    "arrive",
+    "early",
+    "late",
+    "ready",
+    "nervous",
+    "question"
+   ],
+   "quiz": [
+    {
+     "q": "When is the interview?",
+     "options": [
+      "Ten",
+      "Nine",
+      "Eight"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Ten\"."
+    },
+    {
+     "q": "When can Emma leave?",
+     "options": [
+      "Eleven",
+      "Nine",
+      "Ten"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"I can leave at nine.\""
+    },
+    {
+     "q": "How many doors are on the map?",
+     "options": [
+      "One",
+      "Three",
+      "Two"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"There are two doors!\""
+    }
+   ],
+   "clue": {
+    "at": 9,
+    "q": "What shape is above the other door?"
+   },
+   "say": {
+    "q": "Say this in English: I can leave at nine.",
+    "a": [
+     "I can leave at nine."
+    ]
+   }
+  }
+ ]
+}

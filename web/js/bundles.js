@@ -40,6 +40,7 @@
     city4: ['cpack/stories/city-s04.js'],
     city6: ['cpack/stories/city-s06.js'],
     city7: ['cpack/stories/city-s07.js'],
+    city8: ['cpack/stories/city-s08.js'],
     city9: ['cpack/stories/city-s09.js'],
     handoff: ['js/lib/qr.js', 'js/handoff.js'], // 📲 chuyển dữ liệu bằng mã QR, không cần đăng nhập (mã hóa trên máy)
     roleplay: ['js/i18n/en/rpbasic.js', 'js/roleplay/data-everyday.js', 'js/roleplay/data-a.js', 'js/roleplay/data-b.js', 'cpack/roleplay/data-lot1.js', 'cpack/roleplay/data-lot2.js', 'js/roleplay.js'], // Roleplay: 6 tình huống hằng ngày A1–A2 + 10 kịch bản công sở
