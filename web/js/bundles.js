@@ -6,7 +6,6 @@
   g.LK_GX2 = { fr: 'packs/fr/gx2-' };
   // 🧩 Màn học → Stitch lô A2 (#/usage · #/letters · #/path ·
   g.LK_LV2 = () => { try { return !!(g.App && App.ux1On && App.ux1On()) && String((JSON.parse(localStorage.getItem('lk.cfg') || '{}').v || {}).lv2_kill) !== '1'; } catch (e) { return false; } };
-  const AIX = ['audio-index', 'audio-index-1', 'audio-index-2', 'audio-index-3', 's3-index', 's3-index-1', 's3-index-2', 's3-index-3'].map(f => `cpack/audio/${f}.js`); // chỉ mục giọng Kokoro (+ -s3 giọng tự nhiên)
   g.LK_BUNDLES = {
     demo: ['js/app-demo.js'],
     cxfb: ['js/cx-fallback.js'], // dịch nội dung hỏng ở ngôn ngữ ≠ vi/en → rơi về en, không về vi (contentTranslate, app.js)
@@ -26,7 +25,7 @@
     l1: ['cpack/grammar-l1/ar.js', 'cpack/grammar-l1/de.js', 'cpack/grammar-l1/es.js', 'cpack/grammar-l1/fr.js', 'cpack/grammar-l1/hi.js', 'cpack/grammar-l1/id.js', 'cpack/grammar-l1/ja.js', 'cpack/grammar-l1/ko.js', 'cpack/grammar-l1/pt.js', 'cpack/grammar-l1/ru.js', 'cpack/grammar-l1/th.js', 'cpack/grammar-l1/tr.js', 'cpack/grammar-l1/vi.js', 'cpack/grammar-l1/zh.js'], // ghi chú "vì sao sai" theo tiếng mẹ đẻ – grammar.js nạp đúng 1 gói theo ngôn ngữ giao diện (L1_PACK), KHÔNG prefetch cả 14
     micdiag: ['cpack/lesson/micdiag.js'], // chẩn đoán lỗi micro (micro câm / nhận dạng hỏng) – chỉ nạp khi nhận dạng kết thúc không kết quả
     klocal: ['js/klocal.js'], // Kokoro trên máy cho chữ chưa có file dựng sẵn (docs/specs/kokoro-on-device.md) – tự quyết có nạp mô hình hay không
-    voice: ['js/listen/kvoice.js', ...AIX], // danh mục giọng Kokoro: mọi lần phát âm từ/câu dùng giọng chất lượng cao nếu có
+    voice: ['js/listen/kvoice.js', 'cpack/audio/audio-index.js', 'cpack/audio/audio-index-1.js', 'cpack/audio/audio-index-2.js', 'cpack/audio/audio-index-3.js', 'cpack/audio/s3-index.js', 'cpack/audio/s3-index-1.js', 'cpack/audio/s3-index-2.js', 'cpack/audio/s3-index-3.js'], // danh mục giọng Kokoro: mọi lần phát âm từ/câu dùng giọng chất lượng cao nếu có
     handsfree: ['js/handsfree.js'],
     selpop: ['js/sel-pop.js'], // bảng bôi đen: tra nghĩa / dịch
     mepage: ['js/me-page.js'], // trang Tôi
@@ -34,7 +33,7 @@
     assist: ['js/assist.js'], // trợ lý viết: ngoài khung app; gói 'writing' mang kèm, AI chấm bài nạp khi cần
     reflex: ['js/reflex.js'],
     watch: ['js/i18n/en/watch.js', 'js/watch-topics.js', 'js/watch.js'], // 🎬 Học qua video (#/watch) – docs/specs/video-learn.md
-    stories: ['js/i18n/en/stories.js', 'js/characters.js', 'js/listen/kvoice.js', ...AIX, 'cpack/stories/core.js', 'cpack/stories/lib.js', 'cpack/stories/ui.js'], // 📚 Truyện & podcast theo cấp (#/stories, #/story/<id>/<ch>) – docs/STORIES.md
+    stories: ['js/i18n/en/stories.js', 'js/characters.js', 'js/listen/kvoice.js', 'cpack/audio/audio-index.js', 'cpack/audio/audio-index-1.js', 'cpack/audio/audio-index-2.js', 'cpack/audio/audio-index-3.js', 'cpack/audio/s3-index.js', 'cpack/audio/s3-index-1.js', 'cpack/audio/s3-index-2.js', 'cpack/audio/s3-index-3.js', 'cpack/stories/core.js', 'cpack/stories/lib.js', 'cpack/stories/ui.js'], // 📚 Truyện & podcast theo cấp (#/stories, #/story/<id>/<ch>) – docs/STORIES.md
     city: ['cpack/stories/comic.js'], // 🏙️ truyện tranh LexKite City – nạp trong stories/ui.js khi cờ city bật (docs/specs/lexkite-city.md)
     city1: ['cpack/stories/city.js'], // dữ liệu từng seri, chỉ tải seri đang mở
     city2: ['cpack/stories/city-s02.js'],
@@ -51,16 +50,16 @@
     courses: ['js/courses.js'],
     goal: ['js/i18n/en/goal.js', 'js/st/common.js', 'js/st/goal.js', 'js/goal.js'],
     paraphrase: ['cpack/lib/paraphrase-data.js', 'js/paraphrase.js'],
-    listening: ['js/lexis.js', 'js/choice-kit.js', 'js/qengine.js', 'js/i18n/en/qtips.js', 'js/qtips.js', ...[1, 2, 3, 4, 5, 6, 7, 8].map(n => `js/listen/test${n}.js`), 'cpack/listen/test9.js', 'cpack/listen/test10.js', 'cpack/listen/test11.js', 'js/listen/kvoice.js', ...AIX, 'js/exam-clock.js', 'js/listening.js'],
+    listening: ['js/lexis.js', 'js/choice-kit.js', 'js/qengine.js', 'js/i18n/en/qtips.js', 'js/qtips.js', ...[1, 2, 3, 4, 5, 6, 7, 8].map(n => `js/listen/test${n}.js`), 'cpack/listen/test9.js', 'cpack/listen/test10.js', 'cpack/listen/test11.js', 'js/listen/kvoice.js', 'cpack/audio/audio-index.js', 'cpack/audio/audio-index-1.js', 'cpack/audio/audio-index-2.js', 'cpack/audio/audio-index-3.js', 'cpack/audio/s3-index.js', 'cpack/audio/s3-index-1.js', 'cpack/audio/s3-index-2.js', 'cpack/audio/s3-index-3.js', 'js/exam-clock.js', 'js/listening.js'],
     writing: ['js/lexis.js', 'js/i18n/en/ideast.js', 'cpack/write/task2-more.js', 'cpack/write/task2-more4.js', 'cpack/write/task2-more5.js', 'cpack/write/task2-more6.js', 'cpack/write/task2-more7.js', 'cpack/write/task2-more8.js', 'cpack/write/task2-more9.js', 'cpack/write/task2-more10.js', 'cpack/write/task1-more.js', 'cpack/write/task1-more2.js', 'cpack/write/task1-more3.js', 'cpack/write/task1-more4.js', 'cpack/write/task1-more5.js', 'cpack/write/task1-more6.js', 'cpack/write/ideas.js', 'js/assist.js', 'js/write.js', 'js/task1.js', 'cpack/write/models.js', 'cpack/write/models2.js', 'cpack/write/models3.js', 'cpack/write/models4.js', 'cpack/write/models5.js', 'cpack/write/models8.js', 'cpack/write/models9.js', 'cpack/write/models10.js', 'cpack/write/models11.js', 'cpack/write/models12.js', 'cpack/write/models13.js', 'cpack/write/models14.js', 'cpack/write/models15.js', 'cpack/write/models16.js', 'cpack/write/models17.js', 'cpack/write/models18.js', 'cpack/write/models19.js', 'cpack/write/models20.js', 'cpack/write/gt-letters.js', 'cpack/write/gt-bands.js', 'js/letters.js', 'js/ideas.js', 'js/phrases-model.js'],
     mock: ['js/lexis.js', 'js/choice-kit.js', 'js/qengine.js', 'js/i18n/en/qtips.js', 'js/qtips.js', 'cpack/readtest/_i.js', 'cpack/readtest/test1.js', 'cpack/readtest/test2.js', 'cpack/readtest/test3.js', 'cpack/readtest/test4.js', 'cpack/readtest/test5.js', 'cpack/readtest/test6.js', 'cpack/readtest/test7.js', 'cpack/readtest/test8.js', 'cpack/readtest/test9.js', 'cpack/readtest/test10.js', 'cpack/readtest/explain-a.js', 'cpack/readtest/explain-b.js', 'cpack/readtest/explain-c.js', 'cpack/readtest/explain-d.js', 'cpack/readtest/explain-e.js', 'cpack/readtest/explain-f.js', 'cpack/readtest/explain-g.js', 'cpack/readtest/gt1.js', 'cpack/readtest/gt2.js', 'cpack/readtest/explain-gt.js', 'cpack/readtest/gt3.js', 'cpack/readtest/gt6.js', 'cpack/readtest/rt11.js', 'cpack/readtest/rt12.js', 'cpack/readtest/rt13.js', 'cpack/readtest/rt14.js', 'cpack/readtest/rt15.js', 'cpack/readtest/rt16.js', 'cpack/readtest/rt17.js', 'cpack/readtest/rt18.js', 'cpack/readtest/rt19.js', 'cpack/readtest/rt20.js', 'cpack/readtest/gt8.js', 'cpack/readtest/gt9.js', 'cpack/readtest/gt10.js', 'js/mock.js', 'js/rtype.js', 'js/speech-session.js'],
     dist: ['js/distract.js'],
     lcard: ['js/i18n/en/lcardui.js', 'cpack/lesson/why.js', 'cpack/lesson/card.js'],
     tsl: ['js/i18n/en/topics.js', 'cpack/lib/tsl-a.js', 'cpack/lib/tsl-b.js', 'cpack/lib/domain-a.js', 'cpack/lib/domain-b.js', 'cpack/lib/exam-vocab.js', 'cpack/lib/exam-vocab2.js', 'cpack/lib/exam-vocab3.js', 'cpack/lib/exam-vocab4.js', 'cpack/lib/nawl.js', 'cpack/lib/bsl.js'],
-    speak: ['js/lexis.js', 'js/i18n/en/speakt.js', 'js/listen/kvoice.js', ...AIX, 'cpack/speak/samples.js', 'cpack/speak/samples2.js', 'cpack/speak/more2.js', 'cpack/speak/more3.js', 'cpack/speak/more4.js', 'js/speak/more.js', 'js/speech-session.js', 'js/speaking.js'],
+    speak: ['js/lexis.js', 'js/i18n/en/speakt.js', 'js/listen/kvoice.js', 'cpack/audio/audio-index.js', 'cpack/audio/audio-index-1.js', 'cpack/audio/audio-index-2.js', 'cpack/audio/audio-index-3.js', 'cpack/audio/s3-index.js', 'cpack/audio/s3-index-1.js', 'cpack/audio/s3-index-2.js', 'cpack/audio/s3-index-3.js', 'cpack/speak/samples.js', 'cpack/speak/samples2.js', 'cpack/speak/more2.js', 'cpack/speak/more3.js', 'cpack/speak/more4.js', 'js/speak/more.js', 'js/speech-session.js', 'js/speaking.js'],
     qstats: ['js/qengine.js', 'js/i18n/en/qtips.js', 'js/qtips.js', 'cpack/qstats/week.js'],
     pbook: ['cpack/framework/functions.js', 'cpack/framework/phrase-book.js'], // 🗣️ Sổ mẫu câu theo chức năng: nạp khi mở mục trong #/phrases lần đầu (scripts/framework/build-functions.mjs)
-    mediate: ['js/i18n/en/mediate.js', 'js/characters.js', 'js/listen/kvoice.js', ...AIX, 'js/mediate-core.js', 'cpack/mediation/index.js', 'js/mediate.js'], // 🤝 Trung gian (docs/specs/mediation.md §2): bài mở thêm cpack/mediation/<id>.js lúc vào
+    mediate: ['js/i18n/en/mediate.js', 'js/characters.js', 'js/listen/kvoice.js', 'cpack/audio/audio-index.js', 'cpack/audio/audio-index-1.js', 'cpack/audio/audio-index-2.js', 'cpack/audio/audio-index-3.js', 'cpack/audio/s3-index.js', 'cpack/audio/s3-index-1.js', 'cpack/audio/s3-index-2.js', 'cpack/audio/s3-index-3.js', 'js/mediate-core.js', 'cpack/mediation/index.js', 'js/mediate.js'], // 🤝 Trung gian (docs/specs/mediation.md §2): bài mở thêm cpack/mediation/<id>.js lúc vào
     // chủ đề sâu (docs/specs/topic-depth.md): giao diện + 1 gói dữ liệu/chủ đề (scripts/build-topic-depth.mjs)
     topicx: ['cpack/topic/ui.js'],
     'topicx-work': ['cpack/topic/work.js'],
