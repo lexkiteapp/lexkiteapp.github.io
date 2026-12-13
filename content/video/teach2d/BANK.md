@@ -1899,7 +1899,7 @@
 | t2s_unpopularopinion | 100.0 | 100.0 | banked | 47217604216 |
 | t2s_upintheair | 100.0 | 100.0 | banked | 48232216175 |
 | t2s_vi_basic | 100.0 | 100.0 | banked | 49043540556 |
-| t2s_vi_beef | – | 100.0 | red ×1: short: no render | 49043540556 |
+| t2s_vi_beef | – | 100.0 | red ×2: short: no render | 49043540556 |
 | t2s_vi_bet | 100.0 | 100.0 | banked | 49043540556 |
 | t2s_vi_imdead | 100.0 | 100.0 | banked | 49043540556 |
 | t2s_vi_nocap | 100.0 | 100.0 | banked | 49043540556 |
@@ -1914,7 +1914,7 @@
 | t2s_worksforme | 100.0 | 100.0 | banked | 48232216175 |
 | t2s_worthit | 100.0 | 100.0 | banked | 48213776016 |
 | t2s_wrapup | 100.0 | 100.0 | banked | 46882152201 |
-| t2s_yeet | – | – | red ×1: short: no render; wide: no render | 49043540556 |
+| t2s_yeet | – | – | red ×2: short: no render; wide: no render | 49043540556 |
 | t2s_youbet | 100.0 | 100.0 | banked | 48238802804 |
 | t2s_youvegotthis | 100.0 | 100.0 | banked | 48699377442 |
 | t2s_zonked | 100.0 | 100.0 | banked | 48232216175 |
