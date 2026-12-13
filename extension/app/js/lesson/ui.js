@@ -96,7 +96,7 @@
   const againGo = (xs, demo) => () => { if (xs) location.hash = '#/lesson/go' + Q(demo); else routes.lesson('go'); }; // truyện mở từ Hôm nay: bỏ ?story= để sang bài kế, không học lại đúng truyện vừa xong
   const KICON = { lesson: 'star', listen: 'headphones', speak: 'mic', review: 'repeat', story: 'book-open', radio: 'audio-lines' };
   const KNAME = k => ({ lesson: t('Bài học'), listen: t('Nghe'), speak: t('Nói'), review: t('Ôn lỗi'), story: t('Truyện'), radio: 'Radio' }[k]);
-  const STORIES = kind => (window.LESSON_STORIES || []).filter(s => s.kind === kind);
+  const STORIES = kind => (window.LESSON_STORIES || []).filter(s => s.kind === kind && !s.tl); // truyện ngôn ngữ đích (s.tl, gói storyfr…) chỉ mở theo #/lesson/go?story=<id>, không lẫn vào vòng trộn tiếng Anh
   const meanLang = () => { try { return (I18N.meanLang && I18N.meanLang()) || I18N.lang() || 'en'; } catch (e) { return 'en'; } };
   // 🌐 Ngôn ngữ mẹ đẻ của người học cho đề bài
   const nativeLang = () => { try { return I18N.meanLang && I18N.meanLang() === 'vi' ? 'vi' : (I18N.lang() === 'en' ? '' : I18N.lang()); } catch (e) { return ''; } };
@@ -129,6 +129,7 @@
     if (arg === 'go' && !demo && !/[?&]story=/.test(location.hash) && window.Ux1 && Ux1.needLevel && Ux1.needLevel() && !((state.game || {}).xp)) { location.hash = '#/home'; Ux1.levelInvite(() => { location.hash = '#/lesson/go'; }); return; } // bài đầu của người chọn kỳ thi: mời kiểm tra trình độ, Bỏ qua thì vào học ngay
     const cards = demo ? DEMO() : Object.values(state.cards || {});
     const ux = !!(window.Ux1 && App.ux1On && App.ux1On()), has = { story: STORIES('story').length, radio: STORIES('radio').length }; let n = pathN(demo); if (ux && window.PathTrail && !(arg === 'go' && /[?&]story=/.test(location.hash))) { const h0 = location.hash, sq = ++pnSeq; await App.need('pnodes').catch(() => {}); if (sq !== pnSeq || location.hash !== h0) return; /* có lượt vẽ mới hơn trong lúc tải: đừng vẽ đè */ const m = PathTrail.skip(n, Ux1.unitAt); if (m !== n) { ls.set(PKEY(demo), String(m)); n = m; } } // 🧭 cờ ux1: chặng theo mục tiêu + trình độ
+    { const sm = arg === 'go' && /[?&]story=([a-z]{2})-/.exec(location.hash), SB = { fr: 'storyfr' }; if (sm && SB[sm[1]] && App.need) await App.need(SB[sm[1]]).catch(() => {}); } // truyện ngôn ngữ đích: nạp gói theo tiền tố id (fr-…)
     const redo = arg === 'go' && /[?&]redo=(\d+)/.test(location.hash) ? +RegExp.$1 : -1, xs = arg === 'go' && ((location.hash.match(/[?&]story=([\w-]+)/) || [])[1]), XS = xs ? (self.LESSON_STORIES || []).find(x => x.id === xs) : null; // Hôm nay v2: chạm thẻ truyện → mở đúng truyện đó
     const plan = ux ? Ux1.plan(E, cards, has, n) : E.pathPlan(cards, Date.now(), has), node = XS ? { kind: XS.kind } : redo >= 0 ? { kind: PathTrail.SLOTS[redo % plan.length] } : plan[n % plan.length], wn = redo >= 0 ? redo : n; // Ôn lại nút đã xong: đúng từ của nút đó, không đẩy tiến độ
     if (arg !== 'go') return ux ? Ux1.map({ demo, plan, n }) : map(demo, plan, n);
@@ -244,7 +245,8 @@
     if (L.teachers) { ['ama', 'carlos'].forEach(k => { const el = $(k === 'ama' ? '#lsnTch' : '#lsnTch2'); if (el) el.classList.toggle('talk', k === who); }); }
     const done = onEnd; if (L.ss) { L.ss.speaker(who); onEnd = () => { if (L && L.ss) L.ss.speaker(''); if (done) done(); }; }
     // show:false → bong bóng giữ nguyên lời hiện có (đề bài), KHÔNG lộ đáp án và không bao giờ để '🔊 · · ·' trống
-    if (T) T.say(text, { rate, voice: VOICE(who), onEnd, caption: cap, show: false }); else { if (cap) cap.clock(cap.est * 70); UI.tts(text, 'en-US', rate, { voice: VOICE(who), onEnd }); }
+    const tl = L.story && L.story.tl, vo = tl && window.Target && Target.teacherVoice(who, tl) || VOICE(who), ac = tl && window.Target ? Target.accent('en-US', tl) : 'en-US'; // truyện ngôn ngữ đích: giọng + accent của ngôn ngữ đó (Target.table), tiếng Anh giữ nguyên
+    if (T) T.say(text, { rate, voice: vo, accent: tl ? ac : undefined, onEnd, caption: cap, show: false }); else { if (cap) cap.clock(cap.est * 70); UI.tts(text, ac, rate, { voice: vo, onEnd }); }
   };
   // Chip kỳ thi trên thẻ câu hỏi (Tactile): "IELTS · Mục tiêu 7.5" – lấy từ mục tiêu đã chọn, không có thì ẩn
   const examChip = () => { const s = state.settings || {}, X = (App.EXAMS || {})[App.exam ? App.exam() : ''], tg = s.examTarget; return X ? `<div class="lsn-ex"><span class="tk-chip gold">${esc(X.short)}${tg ? ' · ' + esc(t('Mục tiêu {s}', { s: tg })) : ''}</span></div>` : ''; };
@@ -397,8 +399,8 @@
   }
   function qDuo(it) {
     duoMode(true); L.v2 = true; L.who = it.who || L.who || 'ama';
-    const og = $('#lsnBody'), chk = $('#lsnCheck'); { const qh = $('#lsnBub'); qh.textContent = it.prompt; qh.lang = 'en'; qh.dir = 'auto'; } og.textContent = '';
-    const paint = () => { og.textContent = ''; it.options.forEach((o, i) => { const n = L.tplq[L.pick === o ? 'on' : 'off'].cloneNode(true); n.removeAttribute('id'); n.dataset.o = o; n.lang = 'en'; n.dir = 'auto'; n.classList.add('lsn-opt'); n.setAttribute('aria-checked', String(L.pick === o)); n.tabIndex = 0;
+    const og = $('#lsnBody'), chk = $('#lsnCheck'); { const qh = $('#lsnBub'), sl = (L.story && L.story.tl) || 'en'; qh.textContent = it.prompt; qh.lang = sl; qh.dir = 'auto'; if (it.gl) { const g = document.createElement('small'); g.style.cssText = 'display:block;font-size:.8em;opacity:.7;margin-top:.25rem'; g.textContent = it.gl; qh.appendChild(g); } } og.textContent = '';
+    const paint = () => { og.textContent = ''; it.options.forEach((o, i) => { const n = L.tplq[L.pick === o ? 'on' : 'off'].cloneNode(true); n.removeAttribute('id'); n.dataset.o = o; n.lang = (L.story && L.story.tl) || 'en'; n.dir = 'auto'; n.classList.add('lsn-opt'); n.setAttribute('aria-checked', String(L.pick === o)); n.tabIndex = 0;
       const sp = n.querySelectorAll(':scope > div > span'); sp[0].textContent = LET[i]; sp[1].textContent = o;
       const pickIt = () => { if (L.checked) return; L.pick = o; chk.disabled = false; paint(); const nb = og.children[i]; if (nb) nb.focus({ preventScroll: true }); };
       n.onclick = pickIt; n.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pickIt(); } }; og.appendChild(n); }); };
@@ -409,7 +411,7 @@
     const chat = $('#lsnChat'), s = it.who === 'carlos' ? 'carlos' : 'ama', name = TNAME(it.who);
     if (L.log.indexOf(it) < 0) L.log.push(it); duoMode(false);
     const n = L.tl[s].cloneNode(true), p = n.querySelector('p'), b = n.querySelector('button');
-    n.querySelector(':scope > div:nth-child(1) > span').textContent = name; p.textContent = it.radio ? RADIO : it.sent; p.dir = 'auto'; b.setAttribute('aria-label', t('Nghe lại') + ' · ' + name);
+    n.querySelector(':scope > div:nth-child(1) > span').textContent = name; p.textContent = it.radio ? RADIO : it.sent; p.dir = 'auto'; if (L.story && L.story.tl) p.lang = L.story.tl; if (it.gl && !it.radio) { const g = document.createElement('p'); g.className = 'lsn-gl'; g.textContent = it.gl; g.style.cssText = 'font-size:.85em;opacity:.7;margin:.25rem 0 0'; p.after(g); } b.setAttribute('aria-label', t('Nghe lại') + ' · ' + name); // nghĩa dòng theo ngôn ngữ mẹ đẻ (truyện ngôn ngữ đích)
     chat.querySelectorAll('#lsnPlay').forEach(x => x.removeAttribute('id')); b.id = 'lsnPlay'; b.onclick = () => say(it.sent, false, it.who);
     chat.appendChild(n);
     const go = $('#lsnGo'); go.onclick = () => { L.tapped = true; if (L.teacher) L.teacher.stop(); if (L.teachers) L.teachers.carlos.stop(); L.sess.answer(true); next(); };
@@ -422,7 +424,7 @@
     const name = TNAME(it.who);
     $('#lsnBub').innerHTML = `<b>${name}</b>` + (it.radio ? ` <span aria-hidden="true">🔊 · · ·</span>` : ST.lsnSub(it.sent, 'en'));
     const log = $('#lsnChat'); $('#lsnBody').innerHTML = ''; log.hidden = false;
-    if (!it.radio) { const li = document.createElement('li'); li.className = 'lsn-ln ' + it.who; li.lang = 'en'; li.innerHTML = `<b>${name}</b> ${esc(it.sent)}`; log.appendChild(li); li.scrollIntoView({ block: 'nearest' }); }
+    if (!it.radio) { const li = document.createElement('li'); li.className = 'lsn-ln ' + it.who; li.lang = (L.story && L.story.tl) || 'en'; li.innerHTML = `<b>${name}</b> ${esc(it.sent)}` + (it.gl ? `<br><small style="opacity:.7">${esc(it.gl)}</small>` : ''); log.appendChild(li); li.scrollIntoView({ block: 'nearest' }); }
     const foot = $('#lsnFoot'); foot.className = ST.FOOT;
     foot.innerHTML = ST.lsnGo(t('Nghe lại'), t('Tiếp tục'));
     $('#lsnPlay').onclick = () => say(it.sent, false, it.who);

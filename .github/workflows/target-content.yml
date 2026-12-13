@@ -115,7 +115,7 @@ jobs:
         run: node scripts/target/calls-check.mjs --tl fr --lt
       - name: Truyện ngắn fr – lược đồ + 15 ngôn ngữ + người nói khớp câu hỏi, LanguageTool 0 lỗi (docs/specs/target-stories.md)
         if: ${{ matrix.tl == 'fr' }}
-        run: node scripts/target/stories-check.mjs --tl fr --lt --min 8
+        run: node scripts/target/stories-check.mjs --tl fr --lt --min 8 && node scripts/target/stories-pack.mjs fr --check
       - uses: actions/cache/save@v4
         if: ${{ always() && hashFiles('.lt-cache/clean.txt') != '' }}
         with: { path: .lt-cache, key: 'lt-${{ matrix.tl }}-${{ github.run_id }}-${{ github.run_attempt }}' }

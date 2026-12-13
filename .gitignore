@@ -101,3 +101,5 @@ brand/stitch/v2q/**/*.png
 # kho ngoài (infra/offrepo.lock.json, docs/STORAGE.md §2c): tải bằng node scripts/media/offrepo.mjs pull
 /web/cinema/bg/
 /brand/stitch/v3/
+/brand/stitch/v2/**/*.png
+/brand/stitch/v2/*.png
