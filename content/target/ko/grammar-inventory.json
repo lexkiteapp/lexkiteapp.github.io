@@ -7711,6 +7711,406 @@
      "en": "If you walk for a long time in high heels, your feet may hurt."
     }
    ]
+  },
+  {
+   "id": "also-gido-hada",
+   "level": "B2",
+   "area": "conn",
+   "name": "-기도 하다 (also / sometimes / indeed)",
+   "can_do_en": "Can add a second quality or say that something happens sometimes, such as 'I sometimes sleep in and sometimes exercise on weekends', in a polite sentence.",
+   "example": "주말에는 늦잠을 자기도 하고 운동을 하기도 해요.",
+   "example_en": "On weekends I sometimes sleep in and sometimes exercise.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V/A 어간 + 기도 하다 (받침 상관없음 · ㄹ·ㅂ·르 그대로: 놀기도·덥기도·모르기도) · 시제는 하다에만: -기도 했어요",
+   "mistakes": [
+    {
+     "wrong": "오늘은 날씨가 더우기도 하고 습해요.",
+     "right": "오늘은 날씨가 덥기도 하고 습해요."
+    },
+    {
+     "wrong": "어제는 비가 왔기도 했어요.",
+     "right": "어제는 비가 오기도 했어요."
+    },
+    {
+     "wrong": "이 가게는 싸기도 있고 맛도 좋아요.",
+     "right": "이 가게는 싸기도 하고 맛도 좋아요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 책은 재미있기도 하고 도움이 되기도 해요.",
+     "en": "This book is fun and also useful."
+    },
+    {
+     "s": "저는 퇴근 후에 친구를 만나기도 하고 혼자 쉬기도 해요.",
+     "en": "After work I sometimes meet a friend and sometimes rest alone."
+    },
+    {
+     "s": "어제는 시험이 끝나서 기쁘기도 하고 섭섭하기도 했어요.",
+     "en": "Yesterday I felt both happy and a little sad that the exam was over."
+    }
+   ]
+  },
+  {
+   "id": "amid-neun-gaunde",
+   "level": "C1",
+   "area": "conn",
+   "name": "-는 가운데 (amid / while, formal)",
+   "can_do_en": "Can set the background circumstance of a formal event or report with 'amid / while', such as 'The ceremony was held while it was raining', in a polite sentence.",
+   "example": "비가 오는 가운데 행사가 열렸어요.",
+   "example_en": "The event was held amid the rain.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간 + 는 가운데 · A 어간 + (으)ㄴ 가운데 · N + 가운데 · ㄹ 탈락(사는)·ㅂ→우(추운) + 사건",
+   "mistakes": [
+    {
+     "wrong": "모두가 힘들게 살는 가운데도 그는 웃었어요.",
+     "right": "모두가 힘들게 사는 가운데도 그는 웃었어요."
+    },
+    {
+     "wrong": "날씨가 추우는 가운데 구조대가 수색을 했어요.",
+     "right": "날씨가 추운 가운데 구조대가 수색을 했어요."
+    },
+    {
+     "wrong": "많은 시민이 지켜보고 가운데 연설이 시작됐어요.",
+     "right": "많은 시민이 지켜보는 가운데 연설이 시작됐어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "모두가 긴장하는 가운데 결과 발표가 시작됐어요.",
+     "en": "The announcement of the results began while everyone was nervous."
+    },
+    {
+     "s": "어려운 상황 가운데에서도 팀은 최선을 다했어요.",
+     "en": "Even amid a difficult situation, the team did its best."
+    },
+    {
+     "s": "관객이 숨을 죽이는 가운데 연주가 시작됐어요.",
+     "en": "The performance began while the audience held its breath."
+    }
+   ]
+  },
+  {
+   "id": "because-ilaseo",
+   "level": "B1",
+   "area": "copula",
+   "name": "-(이)라서 (because it is N)",
+   "can_do_en": "Can give a reason based on what someone or something is, such as 'Because I am a student, I get a discount', in a polite sentence.",
+   "example": "저는 학생이라서 할인을 받아요.",
+   "example_en": "Because I am a student, I get a discount.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "명사(받침○) + 이라서 · 명사(받침×) + 라서 · 시제 없음 · 뒤에는 서술문 (명령·청유 ✗)",
+   "mistakes": [
+    {
+     "wrong": "저는 의사이라서 바빠요.",
+     "right": "저는 의사라서 바빠요."
+    },
+    {
+     "wrong": "오늘은 일요일라서 학교에 안 가요.",
+     "right": "오늘은 일요일이라서 학교에 안 가요."
+    },
+    {
+     "wrong": "휴일이라서 같이 영화를 봅시다.",
+     "right": "휴일이니까 같이 영화를 봅시다."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 학생이라서 할인을 받아요.",
+     "en": "Because I am a student, I get a discount."
+    },
+    {
+     "s": "주말이라서 길이 많이 막혀요.",
+     "en": "Because it is the weekend, the roads are very congested."
+    },
+    {
+     "s": "동생이 아직 아이라서 혼자 못 가요.",
+     "en": "My younger sibling is still a child, so he cannot go alone."
+    }
+   ]
+  },
+  {
+   "id": "depends-neun-de",
+   "level": "B2",
+   "area": "modal",
+   "name": "-는 데 (in doing / for doing)",
+   "can_do_en": "Can say what is needed, how long or how much it takes, or what helps in doing something, such as 'It took two days to finish this work'.",
+   "example": "이 일을 끝내는 데 이틀이 걸렸어요.",
+   "example_en": "It took two days to finish this work.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간 + 는 데 (받침 상관없음 · ㄹ 탈락: 만들다→만드는 데) + 시간이 걸리다/돈이 들다/도움이 되다/필요하다/익숙하다",
+   "mistakes": [
+    {
+     "wrong": "한국어를 배우는데 도움이 돼요.",
+     "right": "한국어를 배우는 데 도움이 돼요."
+    },
+    {
+     "wrong": "김치를 만들는 데 한 시간이 걸려요.",
+     "right": "김치를 만드는 데 한 시간이 걸려요."
+    },
+    {
+     "wrong": "이 일을 끝내기 위해 이틀이 걸렸어요.",
+     "right": "이 일을 끝내는 데 이틀이 걸렸어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이 일을 끝내는 데 이틀이 걸렸어요.",
+     "en": "It took two days to finish this work."
+    },
+    {
+     "s": "새 휴대폰을 사는 데 돈이 많이 들었어요.",
+     "en": "It cost a lot of money to buy a new phone."
+    },
+    {
+     "s": "이 앱은 한국어를 공부하는 데 도움이 돼요.",
+     "en": "This app is helpful for studying Korean."
+    }
+   ]
+  },
+  {
+   "id": "dont-ji-malda",
+   "level": "B1",
+   "area": "neg",
+   "name": "-지 마세요 / -지 말아요 (don't)",
+   "can_do_en": "Can politely ask someone not to do something, such as 'Please don't sit here' or 'Don't worry', using a negative request.",
+   "example": "여기에 앉지 마세요.",
+   "example_en": "Please don't sit here.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간 + 지 마세요 (받침 상관없음) · 친근 -지 말아요 · 권유 -지 말자 / -지 맙시다 · 동사만 (형용사는 -어하다)",
+   "mistakes": [
+    {
+     "wrong": "여기에 앉지 않으세요.",
+     "right": "여기에 앉지 마세요."
+    },
+    {
+     "wrong": "너무 슬프지 마세요.",
+     "right": "너무 슬퍼하지 마세요."
+    },
+    {
+     "wrong": "여기에서 사진을 찍으지 마세요.",
+     "right": "여기에서 사진을 찍지 마세요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "아이가 자고 있으니까 문을 세게 닫지 마세요.",
+     "en": "The child is sleeping, so please don't slam the door."
+    },
+    {
+     "s": "요즘 많이 바쁘니까 무리하지 말아요.",
+     "en": "You are very busy these days, so don't overdo it."
+    },
+    {
+     "s": "오늘은 지하철에서 졸지 맙시다.",
+     "en": "Let's not doze off on the subway today."
+    }
+   ]
+  },
+  {
+   "id": "from-egeseo-hanteseo",
+   "level": "B1",
+   "area": "part",
+   "name": "에게서 / 한테서 (from a person)",
+   "can_do_en": "Can say who something comes from, such as 'I got a call from a friend', using a person or animal as the source in a polite sentence.",
+   "example": "어제 고향 친구한테서 전화가 왔어요.",
+   "example_en": "Yesterday I got a phone call from a friend from my hometown.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "사람·동물 + 에게서 / 한테서(더 구어체) + 받다·듣다·배우다·빌리다·오다 · 장소는 에서",
+   "mistakes": [
+    {
+     "wrong": "동생에서 편지가 왔어요.",
+     "right": "동생에게서 편지가 왔어요."
+    },
+    {
+     "wrong": "이 책은 도서관한테서 빌렸어요.",
+     "right": "이 책은 도서관에서 빌렸어요."
+    },
+    {
+     "wrong": "선생님한테서 칭찬을 들었어요.",
+     "right": "선생님께 칭찬을 들었어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "저는 할머니에게서 김장하는 법을 배웠어요.",
+     "en": "I learned how to make kimchi from my grandmother."
+    },
+    {
+     "s": "회사 선배한테서 좋은 소식을 들었어요.",
+     "en": "I heard good news from a senior colleague at work."
+    },
+    {
+     "s": "친구한테서 빌린 우산을 아직 못 돌려줬어요.",
+     "en": "I still haven't returned the umbrella I borrowed from my friend."
+    }
+   ]
+  },
+  {
+   "id": "likely-gi-sipsangida",
+   "level": "C1",
+   "area": "conn",
+   "name": "-기 십상이다 (very likely to / easy to end up)",
+   "can_do_en": "Can warn that a bad outcome is very likely if something is done or left undone, such as 'If you are careless, you will easily get hurt'.",
+   "example": "조심하지 않으면 다치기 십상이에요.",
+   "example_en": "If you are not careful, you are very likely to get hurt.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간 + 기 십상이다 (받침 상관없음 · ㄹ·ㅂ·ㄷ 그대로: 졸기·눕기·걷기) · 십상이에요/십상입니다 · 주로 나쁜 결과",
+   "mistakes": [
+    {
+     "wrong": "조심하지 않으면 다치는 십상이에요.",
+     "right": "조심하지 않으면 다치기 십상이에요."
+    },
+    {
+     "wrong": "그렇게 말하면 오해받았기 십상이에요.",
+     "right": "그렇게 말하면 오해받기 십상이에요."
+    },
+    {
+     "wrong": "열심히 연습하면 대회에서 우승하기 십상이에요.",
+     "right": "연습 없이 나가면 대회에서 실수하기 십상이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "급하게 먹으면 체하기 십상이에요.",
+     "en": "If you eat in a hurry, you are very likely to get indigestion."
+    },
+    {
+     "s": "이어폰을 크게 끼고 걸으면 위험하기 십상입니다.",
+     "en": "Walking with earphones turned up loud easily ends in danger."
+    },
+    {
+     "s": "계획 없이 쇼핑하면 돈을 낭비하기 십상이에요.",
+     "en": "If you shop without a plan, you are very likely to waste money."
+    }
+   ]
+  },
+  {
+   "id": "plan-eul-yejeongida",
+   "level": "B1",
+   "area": "plan",
+   "name": "-(으)ㄹ 예정이다 (is scheduled to)",
+   "can_do_en": "Can talk about a planned or scheduled future event, such as 'I plan to move next month', in a polite sentence.",
+   "example": "다음 달에 새 집으로 이사할 예정이에요.",
+   "example_en": "I am planning to move to a new house next month.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간 + -(으)ㄹ 예정이다 (받침 없음·ㄹ받침: -ㄹ 예정 · 받침 있음: -을 예정) · N + 예정이다 · 과거: 예정이었다",
+   "mistakes": [
+    {
+     "wrong": "내일 친구를 만나는 예정이에요.",
+     "right": "내일 친구를 만날 예정이에요."
+    },
+    {
+     "wrong": "저녁에 카레를 만들을 예정이에요.",
+     "right": "저녁에 카레를 만들 예정이에요."
+    },
+    {
+     "wrong": "다음 주에 부산으로 출장을 간 예정이에요.",
+     "right": "다음 주에 부산으로 출장을 갈 예정이에요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "이번 주말에는 가족과 같이 여행을 갈 예정이에요.",
+     "en": "This weekend I am scheduled to go on a trip with my family."
+    },
+    {
+     "s": "회의는 오후 세 시에 끝날 예정입니다.",
+     "en": "The meeting is scheduled to end at three in the afternoon."
+    },
+    {
+     "s": "내년에 한국에서 일할 예정이라서 한국어를 공부해요.",
+     "en": "I plan to work in Korea next year, so I study Korean."
+    }
+   ]
+  },
+  {
+   "id": "rather-boda-neun",
+   "level": "B2",
+   "area": "compare",
+   "name": "보다는 (rather than / compared to)",
+   "can_do_en": "Can say what you prefer by setting one choice against another, such as 'I drink tea rather than coffee', in a polite sentence.",
+   "example": "저는 커피보다는 차를 자주 마셔요.",
+   "example_en": "I drink tea more often than coffee.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "명사 + 보다는 + B / 동사·형용사 어간 + 기보다는 + B (받침 상관없음 · ㄹ 그대로: 만들기보다는)",
+   "mistakes": [
+    {
+     "wrong": "저는 운동하는보다는 책을 읽어요.",
+     "right": "저는 운동하기보다는 책을 읽어요."
+    },
+    {
+     "wrong": "케이크를 만드기보다는 사는 게 쉬워요.",
+     "right": "케이크를 만들기보다는 사는 게 쉬워요."
+    },
+    {
+     "wrong": "저는 커피를보다는 차를 마셔요.",
+     "right": "저는 커피보다는 차를 마셔요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "주말에는 밖에 나가기보다는 집에서 쉬는 게 좋아요.",
+     "en": "On weekends I would rather rest at home than go out."
+    },
+    {
+     "s": "이 가게는 값보다는 맛이 더 중요해요.",
+     "en": "At this shop, taste matters more than price."
+    },
+    {
+     "s": "버스보다는 지하철이 훨씬 빨라요.",
+     "en": "Compared to the bus, the subway is much faster."
+    }
+   ]
+  },
+  {
+   "id": "surprise-dani",
+   "level": "B2",
+   "area": "disc",
+   "name": "-다니(요)? (what, really? / how can…)",
+   "can_do_en": "Can react with surprise or disbelief to what was just said or seen, such as 'You're leaving already?!', in a polite sentence.",
+   "example": "벌써 간다니요? 이제 막 시작했는데요.",
+   "example_en": "You're leaving already? We've only just started.",
+   "tenses": [],
+   "lessons": [],
+   "formula": "V 어간 + ㄴ/는다니(요)? · A 어간 + 다니(요)? · N + (이)라니(요)? · 과거 -았/었다니(요)?",
+   "mistakes": [
+    {
+     "wrong": "그 사람이 선생님라니요? 학생인 줄 알았어요.",
+     "right": "그 사람이 선생님이라니요? 학생인 줄 알았어요."
+    },
+    {
+     "wrong": "벌써 방학이 끝난다니요? 어제까지 방학이었잖아요.",
+     "right": "벌써 방학이 끝났다니요? 어제까지 방학이었잖아요."
+    },
+    {
+     "wrong": "한겨울에 이렇게 더운다니 믿을 수가 없어요.",
+     "right": "한겨울에 이렇게 덥다니 믿을 수가 없어요."
+    }
+   ],
+   "examples": [
+    {
+     "s": "그 사람이 의사라니요? 저는 요리사인 줄 알았어요.",
+     "en": "He's a doctor? I thought he was a cook."
+    },
+    {
+     "s": "이 큰 가방이 오천 원이라니요! 너무 싸네요.",
+     "en": "This big bag is only five thousand won? That's so cheap."
+    },
+    {
+     "s": "동생이 벌써 대학생이 됐다니 시간이 정말 빠르네요.",
+     "en": "To think my little brother is already a college student; time really flies."
+    }
+   ]
   }
  ]
 }

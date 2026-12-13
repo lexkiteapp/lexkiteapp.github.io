@@ -4791,5 +4791,271 @@
    "한다가는": "한다가는 ajoute un ㄴ/는 du présent avant 다가는, ce qui n'est pas permis.",
    "하는다가는": "하는다가는 ajoute un marqueur du présent 는 avant 다가는, ce qui n'est pas permis."
   }
+ },
+ "also-gido-hada": {
+  "t": "-기도 하다 – aussi / parfois",
+  "x": "Ajoutez 기도 au radical nu d'un verbe ou d'un adjectif, puis utilisez 하다 : 오다 → 오기도 해요, 덥다 → 덥기도 해요. Les radicaux ne changent pas : 놀기도, 덥기도, 모르기도. Le temps se met uniquement sur 하다. Deux sens : « aussi » et « parfois ». \"맛있기도 하고 싸기도 해요.\" (C'est bon et aussi pas cher.) \"4월에도 눈이 오기도 해요.\" (Il neige parfois même en avril.) \"어제는 기쁘기도 했어요.\" (Hier, j'étais content aussi.) Ne le confondez pas avec 도 après un nom, ni avec 기는 하지만 « c'est vrai que..., mais ».",
+  "mw": [
+   "Les radicaux irréguliers en ㅂ gardent ㅂ devant 기도 : 덥다 donne 덥기도, pas 더우기도.",
+   "Le temps se place seulement sur 하다 : dites 오기도 했어요, pas 왔기도 했어요.",
+   "Après 기도, le verbe doit être 하다, comme dans 싸기도 하고, et non 있다."
+  ],
+  "ow": {
+   "맛있게도": "맛있게도 emploie la terminaison adverbiale 게 ; le modèle « aussi » demande 기도, donc 맛있기도.",
+   "맛있기를": "맛있기를 nominalise le radical avec la particule d'objet 를 ; le modèle demande 기도.",
+   "맛있어도": "맛있어도 signifie « même si c'est bon » et n'ajoute pas une seconde qualité ; employez 맛있기도.",
+   "와도": "와도 signifie « même s'il vient » et n'est pas suivi de 해요 ici ; le modèle est 오기도 해요.",
+   "오는도": "오는도 mélange le modificateur 는 et 도 ; 기도 se fixe au radical nu 오.",
+   "와기도": "와기도 ajoute la forme 아/어 와 ; 기도 se fixe au radical nu, donc 오기도.",
+   "더우기도": "더우기도 change ㅂ en 우 devant 기도 ; 기도 commence par une consonne, donc on garde 덥기도.",
+   "더워기도": "더워기도 ajoute la forme 아/어 더워 ; 기도 se fixe au radical nu 덥.",
+   "덥고도": "덥고도 signifie « bien que chaud et » avec 고 ; le modèle demande 기도, donc 덥기도.",
+   "해요.": "해요 est au présent, mais 어렸을 때 renvoie au passé ; la terminaison doit être 했어요.",
+   "하았어요.": "하았어요 n'est pas une forme valide ; 하다 se contracte avec la terminaison du passé en 했어요.",
+   "하기어요.": "하기어요 ajoute à tort 기 à 하다 une seconde fois ; le passé de 하다 est simplement 했어요.",
+   "웃기도도": "웃기도도 a un 도 doublé et il manque le radical 웃기 ; la forme est 웃기기도.",
+   "웃겨기도": "웃겨기도 ajoute la forme 아/어 웃겨 ; 기도 se fixe au radical nu 웃기.",
+   "웃기는도": "웃기는도 mélange le modificateur 는 et 도 ; 기도 se fixe au radical nu 웃기.",
+   "몰르기도": "몰르기도 applique le changement de 르 devant une consonne ; 르 ne change que devant une voyelle, donc 모르기도.",
+   "몰라기도": "몰라기도 ajoute la forme 아/어 몰라 ; 기도 se fixe au radical nu 모르.",
+   "모르도": "모르도 supprime 기 et signifie « même si on ne sait pas » ; le modèle demande 모르기도."
+  }
+ },
+ "amid-neun-gaunde": {
+  "t": "-는 가운데 – dans un contexte de / alors que (circonstance formelle)",
+  "x": "Employez -는 가운데 pour une situation de fond dans laquelle se déroule l'événement principal, surtout dans les journaux, discours et textes formels. Les verbes et 있다/없다 prennent 는 : 오다 → 오는 가운데. Un ㄹ final tombe : 살다 → 사는 가운데. Les adjectifs prennent (으)ㄴ : 춥다 → 추운 가운데. Les noms reçoivent directement 가운데, au sens de « parmi » : 그 가운데. \"비가 오는 가운데 행사가 열렸어요.\" (L'événement a eu lieu sous la pluie.) \"어려운 상황 가운데에서도 최선을 다했어요.\" (Même dans la difficulté, j'ai fait de mon mieux.) Contrairement à 는 동안, qui mesure la durée, 가운데 souligne la circonstance.",
+  "mw": [
+   "Le ㄹ de 살다 tombe devant le modificateur ㄴ, donc la forme est 사는, pas 살는.",
+   "Les adjectifs irréguliers en ㅂ changent ㅂ en 우 devant ㄴ : 춥다 donne 추운 가운데.",
+   "가운데 est un nom et exige un modificateur devant lui, donc dites 지켜보는 가운데, pas 지켜보고 가운데."
+  ],
+  "ow": {
+   "오는데": "오는데 est une terminaison de liaison, pas un modificateur, donc elle ne peut pas précéder directement le nom 가운데.",
+   "오기": "오기 est la forme nominale de 오다 et ne donne pas la circonstance « pendant qu'il pleut » devant 가운데.",
+   "오고": "오고 est une terminaison de liaison « et » et ne peut pas précéder directement le nom 가운데.",
+   "산는": "산는 n'est pas une forme réelle ; 살다 perd son ㄹ devant ㄴ, donc le modificateur est 사는.",
+   "살는": "살는 garde le ㄹ devant 는 ; un radical en ㄹ le perd, ce qui donne 사는.",
+   "살은": "살은 ajoute la mauvaise terminaison à un radical en ㄹ ; le modificateur présent de 살다 est 사는.",
+   "춥는": "춥는 attache le modificateur verbal 는 à un adjectif ; employez la forme adjectivale 추운.",
+   "추우는": "추우는 mêle le changement irrégulier de ㅂ et le modificateur verbal 는 ; la forme est 추운.",
+   "춥은": "춥은 oublie le changement irrégulier de ㅂ ; 춥다 devient 추운 devant un nom.",
+   "있은": "있은 n'est pas le modificateur présent de 있다 ; la forme correcte devant 가운데 est 있는.",
+   "있는데": "있는데 est une terminaison de liaison, donc elle ne peut pas précéder directement le nom 가운데.",
+   "있어서": "있어서 est une terminaison de « parce que / et donc » et ne peut pas précéder directement le nom 가운데.",
+   "동안": "동안 désigne une période de temps et ne signifie pas « parmi eux » quand on choisit dans un groupe.",
+   "때문": "때문 signifie « à cause de » et ne peut pas exprimer le choix d'un élément dans un groupe d'avis.",
+   "정도": "정도 signifie « degré » ou « environ » ; il n'a pas le sens de « parmi eux » dans cette phrase.",
+   "없는데": "없는데 est une terminaison de liaison, donc elle ne peut pas précéder directement le nom 가운데.",
+   "없고": "없고 est une terminaison de liaison « et » et ne peut pas précéder directement le nom 가운데.",
+   "없은": "없은 n'est pas un vrai modificateur ; 없다 prend 는 devant un nom, ce qui donne 없는."
+  }
+ },
+ "because-ilaseo": {
+  "t": "-(이)라서 – parce que c'est (un nom)",
+  "x": "Ajoutez 이라서 à un nom terminé par une consonne et 라서 à un nom terminé par une voyelle : 학생 → 학생이라서, 의사 → 의사라서. Il donne une raison fondée sur ce qu'est quelque chose et ne prend pas de temps. \"학생이라서 할인을 받아요.\" (Comme je suis étudiant, j'ai une réduction.) \"휴가라서 천천히 일어났어요.\" (C'était un jour de congé, donc je me suis levé tranquillement.) La proposition suivante doit être une affirmation ; pour une suggestion ou un ordre, employez plutôt 이니까 : \"휴일이니까 쉬어요.\" (C'est férié, alors reposons-nous.) Pour les verbes et adjectifs, utilisez 아서/어서.",
+  "mw": [
+   "Après un nom terminé par une voyelle, 이 tombe : 의사 prend 라서, pas 이라서.",
+   "일요일 se termine par une consonne, donc il faut 이라서 ; 라서 seul est réservé aux finales vocaliques.",
+   "-(이)라서 ne peut pas être suivi d'une suggestion ou d'un ordre ; employez 이니까 pour cela."
+  ],
+  "ow": {
+   "라는": "라는 est un modificateur signifiant « appelé », pas une terminaison de cause ; la forme causale est -(이)라서.",
+   "이라는": "이라는 est un modificateur signifiant « appelé », pas une terminaison de cause ; la forme causale est -(이)라서.",
+   "라서": "라서 ne se fixe qu'aux noms terminés par une voyelle ; un nom terminé par une consonne prend 이라서.",
+   "이라서": "이라서 ne se fixe qu'aux noms terminés par une consonne ; après une voyelle, il devient 라서."
+  }
+ },
+ "depends-neun-de": {
+  "t": "-는 데 – pour faire / à faire",
+  "x": "Ajoutez 는 데 au radical nu d'un verbe, avec ou sans consonne finale : 쓰다 → 쓰는 데, 먹다 → 먹는 데. Les radicaux en ㄹ perdent ㄹ : 만들다 → 만드는 데. On obtient une proposition nominale au sens de « le fait de faire », qui s'emploie avec 걸리다, 들다, 필요하다, 도움이 되다 ou 익숙하다. \"이 일을 끝내는 데 이틀이 걸렸어요.\" (Il a fallu deux jours pour finir ce travail.) \"한국어를 배우는 데 도움이 돼요.\" (Cela aide à apprendre le coréen.) Écrivez 데 comme un mot séparé, contrairement à la terminaison de contexte 는데. Ne le remplacez pas par 기 위해 devant 걸리다 ou 들다.",
+  "mw": [
+   "Écrivez 는 데 avec une espace : 는데 en un seul mot est la terminaison de contexte, pas « pour faire ».",
+   "Les radicaux en ㄹ perdent ㄹ devant 는, donc 만들다 donne 만드는 데, jamais 만들는 데.",
+   "기 위해 exprime un but et ne peut pas être suivi de 걸리다 ; employez 는 데 pour le temps ou le coût."
+  ],
+  "ow": {
+   "쓰는 곳": "쓰는 곳 signifie « l'endroit où l'on écrit » et ne peut pas prendre 어려움이 directement ; employez 쓰는 데.",
+   "쓰기 위해": "쓰기 위해 exprime un but, donc il ne peut pas être suivi de 어려움이 있어요 ; employez 쓰는 데.",
+   "쓰는 후에": "쓰는 후에 mêle un modificateur présent et 후에 ; « après » demanderait 쓴 후에, et cela ne convient pas ici.",
+   "담그는 지": "담그는 지 est une proposition en « si » et ne peut pas introduire 필요해요 ; la proposition nominale est 담그는 데.",
+   "담가는 데": "담가는 데 place la forme 아/어 devant 는 ; 는 se fixe au radical nu 담그, donc 담그는 데.",
+   "담그은 데": "담그은 데 ajoute à tort 은 à un radical terminé par une voyelle ; il faut le présent 는 데 : 담그는 데.",
+   "만들는 데": "만들는 데 garde le ㄹ de 만들다 ; ㄹ tombe devant 는, donc la forme est 만드는 데.",
+   "만들은 데": "만들은 데 garde le ㄹ et emploie le 은 du passé ; la forme correcte est 만드는 데.",
+   "만드는 지": "만드는 지 est une proposition en « si » ; avec 일주일이 걸렸어요 il faut la proposition nominale 만드는 데.",
+   "듣는 지": "듣는 지 signifie « si (quelqu'un) écoute » ; avec 도움이 돼요 il faut 듣는 데.",
+   "들는 데": "들는 데 change ㄷ en ㄹ à tort ; ㄷ ne change que devant une voyelle, donc 듣는 데 reste.",
+   "듣는 곳": "듣는 곳 signifie « l'endroit pour écouter » et ne peut pas prendre 도움이 directement ; employez 듣는 데.",
+   "먹는 지": "먹는 지 est une proposition en « si » et ne va pas avec 익숙하지 않아요 ; employez 먹는 데.",
+   "먹기 위해": "먹기 위해 exprime un but ; il ne se lie pas à 익숙하지 않아요, donc employez 먹는 데.",
+   "먹는 걸": "먹는 걸 est une forme d'objet, mais 익숙하다 demande 에 ou 데 pour « être habitué à » ; employez 먹는 데.",
+   "살은 데": "살은 데 garde le ㄹ de 살다 et emploie le 은 du passé ; ㄹ tombe devant 는, donc 사는 데.",
+   "살는 데": "살는 데 garde le ㄹ de 살다 ; ㄹ tombe devant 는, donc la forme est 사는 데.",
+   "사는 지": "사는 지 signifie « si (quelqu'un) habite » ; avec 돈이 들어요 il faut la proposition nominale 사는 데."
+  }
+ },
+ "dont-ji-malda": {
+  "t": "-지 마세요 – ne ... pas, s'il vous plaît (demande négative)",
+  "x": "Ajoutez 지 마세요 au radical nu d'un verbe pour dire « ne faites pas, s'il vous plaît » : 앉다 → 앉지 마세요, 걱정하다 → 걱정하지 마세요. La consonne finale n'importe pas et on n'ajoute pas 으. La forme familière est 말아요, et « ne le faisons pas » se dit 말자 ou 맙시다. 말다 est un verbe en ㄹ : ㄹ tombe devant 세 et ㅂ, mais reste devant 아 et 고. \"여기에 앉지 마세요.\" (Ne vous asseyez pas ici, s'il vous plaît.) \"걱정하지 말아요.\" (Ne t'inquiète pas.) \"오늘은 싸우지 맙시다.\" (Ne nous disputons pas aujourd'hui.) Il ne s'emploie qu'avec des verbes ; pour un adjectif, utilisez un verbe en 하다, comme 슬퍼하지 마세요.",
+  "mw": [
+   "지 않으세요 est une simple phrase déclarative ou interrogative, donc une demande exige 지 마세요.",
+   "Les adjectifs comme 슬프다 ne prennent pas 지 마세요 ; employez le verbe 슬퍼하다.",
+   "N'ajoutez pas 으 devant 지 ; le radical 찍 prend directement 지 마세요, ce qui donne 찍지 마세요."
+  ],
+  "ow": {
+   "이야기하지 말세요.": "말세요 garde ㄹ devant 세 ; 말다 le perd ici, donc la demande est 마세요.",
+   "이야기하지 말아세요.": "말아세요 mêle la terminaison 아 et 세 ; la forme polie est simplement 마세요.",
+   "이야기하는 마세요.": "하는 est une terminaison de modificateur ; la demande exige le radical nu 하 devant 지 마세요.",
+   "마아요.": "마아요 supprime à tort le ㄹ de 말다 ; devant la terminaison 아, il reste : 말아요.",
+   "말어요.": "말어요 emploie 어 après 말 ; la voyelle ㅏ du radical prend 아, donc la forme est 말아요.",
+   "말해요.": "말해요 signifie « parle » et c'est un autre verbe ; la demande négative est 말아요.",
+   "말읍시다.": "말읍시다 insère 으 et garde ㄹ ; devant ㅂ le ㄹ tombe, donc employez 맙시다.",
+   "말시다.": "말시다 garde ㄹ devant ㅅ ; la terminaison propositive exige la chute du ㄹ : 맙시다.",
+   "마십시다.": "마십시다 n'est pas une forme réelle ; 말다 donne 맙시다 pour « ne le faisons pas ».",
+   "말세요.": "말세요 garde ㄹ devant 세 ; 말다 le perd, donc la demande polie est 마세요.",
+   "말셔요.": "말셔요 n'est pas une forme réelle ; la demande polie construite sur 말다 est 마세요.",
+   "말아세요.": "말아세요 mêle la terminaison 아 et 세 ; la demande polie est simplement 마세요.",
+   "버리지 마고": "마고 supprime ㄹ devant 고 ; ㄹ ne tombe que devant ㄴ, ㅂ, ㅅ, donc gardez 말고.",
+   "버리지 맙고": "맙고 emploie la forme en ㅂ devant 고 ; 고 demande le radical simple 말, ce qui donne 말고.",
+   "버리지 말하고": "말하고 traite 말 comme le nom « parole » plus 하다 ; la liaison exige 말고.",
+   "슬프지": "슬프지 마세요 emploie un adjectif ; 지 마세요 exige un verbe, donc employez 슬퍼하다.",
+   "슬퍼지": "슬퍼지 n'est pas une forme complète ; le verbe 슬퍼하다 est nécessaire devant 지 마세요.",
+   "슬퍼하는": "슬퍼하는 est une forme de modificateur ; 지 마세요 exige le radical nu 슬퍼하 plus 지."
+  }
+ },
+ "from-egeseo-hanteseo": {
+  "t": "에게서 / 한테서 – de la part d'une personne",
+  "x": "Ajoutez 에게서 ou 한테서 à une personne ou un animal pour indiquer d'où vient quelque chose : un appel, une nouvelle, un cadeau, un cours, un prêt. 한테서 est plus familier et oral. Pour les lieux, employez 에서. \"친구한테서 전화가 왔어요.\" (J'ai reçu un appel d'un ami.) \"할머니에게서 요리를 배웠어요.\" (J'ai appris à cuisiner avec ma grand-mère.) \"도서관에서 책을 빌렸어요.\" (J'ai emprunté un livre à la bibliothèque.) Avec un professeur ou une personne âgée, passez à 께 ou 께로부터. Pour « à » une personne, employez 에게 ou 한테.",
+  "mw": [
+   "에서 ne sert que pour les lieux ; un frère ou une sœur est une personne, donc la lettre vient de 동생에게서.",
+   "Une bibliothèque est un lieu, donc employez 에서 et non 한테서, réservé aux personnes et aux animaux.",
+   "Pour une personne à honorer, comme un professeur, employez l'honorifique 께 au lieu de 한테서."
+  ],
+  "ow": {
+   "에서": "에서 marque un lieu où quelque chose se passe ou commence ; pour une personne comme origine, employez 에게서 ou 한테서.",
+   "를": "를 marque un objet direct, mais la personne est ici l'origine et demande 에게서 ou 한테서.",
+   "에": "에 marque un lieu ou un moment, pas la personne dont vient quelque chose, donc il ne convient pas à cette phrase.",
+   "로": "로 marque un moyen ou une direction, donc il ne peut pas nommer la personne auprès de qui on apprend.",
+   "와": "와 signifie « avec » ou « et », donc il ne peut pas marquer la personne dont vient une lettre.",
+   "한테서": "한테서 ne s'emploie que pour les personnes et les animaux ; une bibliothèque est un lieu, donc employez 에서.",
+   "에게서": "에게서 ne s'emploie que pour les personnes et les animaux ; une bibliothèque est un lieu, donc employez 에서.",
+   "과": "과 signifie « avec » ou « et », donc il ne peut pas dire qu'un livre a été emprunté à une bibliothèque."
+  }
+ },
+ "likely-gi-sipsangida": {
+  "t": "-기 십상이다 – très probable (mauvais résultat)",
+  "x": "Ajoutez 기 au radical nu du verbe, avec ou sans consonne finale, puis 십상이다 : 다치다 → 다치기 십상이다. Les radicaux irréguliers restent tels quels devant 기 : 졸기, 눕기, 걷기. Employez 십상이에요 ou 십상입니다, sans temps dans la proposition. Cela annonce presque toujours un mauvais résultat. \"조심하지 않으면 다치기 십상이에요.\" (Si vous n'êtes pas prudent, vous risquez fort de vous blesser.) \"급하게 먹으면 체하기 십상이에요.\" (Si vous mangez trop vite, vous aurez facilement une indigestion.) C'est plus fort que « facile à » (-기 쉽다) et plus négatif que « il se peut que » (-(으)ㄹ 수도 있다).",
+  "mw": [
+   "Employez -기, pas le modificateur -는, devant 십상이다 ; la forme correcte est 다치기 십상이에요.",
+   "Aucun temps ne précède 십상이다 ; gardez le radical nu et dites 오해받기 십상이에요.",
+   "십상이다 décrit un mauvais résultat, donc une issue favorable comme gagner ne convient pas ; dites 실수하기 십상이에요."
+  ],
+  "ow": {
+   "십상이었어요.": "십상이었어요 est au passé ; une prédiction après une condition comme 운전하면 exige le présent 십상이에요.",
+   "십상했어요.": "십상했어요 traite 십상 comme un verbe en 하다 ; c'est un nom employé avec 이다, donc 십상이에요.",
+   "십상이는데요.": "십상이는데요 attache à tort la terminaison verbale 는데 à 이다 ; la forme correcte est 십상이에요.",
+   "나는": "나는 est la forme modificatrice ; devant 십상이다, le radical demande -기, donc 나기 십상이에요.",
+   "난": "난 est le modificateur du passé 난 ; 십상이다 demande le radical plus -기, donc 나기.",
+   "나고": "나고 relie deux propositions avec 고 ; il ne peut pas précéder directement 십상이다, qui demande 나기.",
+   "누우기": "누우기 change ㅂ en 우, mais ㅂ ne devient 우 que devant une voyelle ; devant -기, gardez 눕기.",
+   "누운": "누운 est un modificateur du passé ; 십상이다 demande le radical plus -기, donc 눕기.",
+   "눕는": "눕는 est le modificateur du présent ; 십상이다 demande -기 sur le radical, ce qui donne 눕기.",
+   "졸았기": "졸았기 place le temps du passé devant -기 ; gardez le radical nu et dites 졸기 십상이에요.",
+   "졸겠기": "졸겠기 ajoute le futur 겠 dans le modèle ; aucun temps ne précède -기, donc employez 졸기.",
+   "조기": "조기 supprime à tort le ㄹ ; ㄹ ne tombe que devant ㄴ, ㅂ, ㅅ, donc 졸다 donne 졸기.",
+   "멀어지기 십상합니다.": "십상합니다 traite 십상 comme un verbe en 하다 ; il s'emploie avec 이다, donc 십상입니다.",
+   "멀어지는 십상입니다.": "멀어지는 십상입니다 emploie le modificateur 는 ; le modèle demande -기, donc 멀어지기 십상입니다.",
+   "멀어지기 십상였습니다.": "십상였습니다 est une forme du passé erronée ; le présent formel est 십상입니다.",
+   "걷다가 넘어지는": "넘어지는 십상이에요 emploie le modificateur 는 ; le modèle demande -기, donc 넘어지기.",
+   "걸다가 넘어지기": "걸다가 change ㄷ en ㄹ devant une consonne ; 걷다 garde ㄷ devant 다가, donc 걷다가.",
+   "걷다가 넘어졌기": "넘어졌기 place le passé devant -기 ; employez le radical nu, donc 넘어지기 십상이에요."
+  }
+ },
+ "plan-eul-yejeongida": {
+  "t": "-(으)ㄹ 예정이다 – est prévu / compte faire",
+  "x": "Ajoutez -ㄹ à un radical verbal sans consonne finale (가다 → 갈 예정) et -을 à un radical avec consonne finale (먹다 → 먹을 예정). Les radicaux en ㄹ reçoivent seulement -ㄹ (만들다 → 만들 예정), et les irréguliers en ㄷ changent d'abord (듣다 → 들을 예정). Ajoutez ensuite 이다 : 예정이에요 (poli), 예정입니다 (formel), 예정이었어요 (passé). Il convient à un projet ou un calendrier fixe, donc plus ferme que -(으)ㄹ 거예요. \"내일 이사할 예정이에요.\" (Je déménage demain, c'est prévu.) \"회의는 세 시에 시작될 예정입니다.\" (La réunion doit commencer à trois heures.) Un nom peut aussi précéder : \"출장 예정이에요.\" (Un voyage d'affaires est prévu.)",
+  "mw": [
+   "Le modificateur futur d'un projet est -ㄹ/을, pas -는 ; la forme correcte est 만날 예정이에요.",
+   "Un radical déjà terminé par ㄹ prend seulement -ㄹ, donc 만들다 donne 만들 예정이에요, pas 만들을.",
+   "Le modificateur du passé -ㄴ indique une chose achevée ; un projet à venir demande -ㄹ, donc 갈 예정이에요."
+  ],
+  "ow": {
+   "이사한 예정이에요.": "이사한 예정이에요 emploie le modificateur du passé -ㄴ ; un projet futur demande -ㄹ, donc 이사할 예정이에요.",
+   "이사하을 예정이에요.": "이사하을 예정이에요 ajoute 을 à un radical sans consonne finale ; employez seulement -ㄹ : 이사할.",
+   "이사하는 예정이에요.": "이사하는 예정이에요 emploie le modificateur du présent -는 ; 예정 demande la forme future -ㄹ 이사할.",
+   "먹는 예정이에요.": "먹는 예정이에요 emploie le modificateur du présent -는 ; un projet demande la forme future 먹을 예정이에요.",
+   "먹은 예정이에요.": "먹은 예정이에요 emploie le modificateur du passé -은, qui ne convient pas à un projet à venir ; employez 먹을.",
+   "먹 예정이에요.": "먹 예정이에요 laisse le radical nu ; un radical avec consonne finale demande -을 devant 예정.",
+   "만들을 예정이에요.": "만들을 예정이에요 ajoute 을 à un radical en ㄹ ; après ㄹ, seul -ㄹ suffit, donc 만들 예정이에요.",
+   "만든 예정이에요.": "만든 예정이에요 emploie le modificateur du passé 만든 ; un projet à venir demande 만들 예정이에요.",
+   "만드는 예정이에요.": "만드는 예정이에요 emploie le modificateur du présent ; 예정 demande ici la forme future 만들.",
+   "시작되는 예정입니다.": "시작되는 예정입니다 emploie le modificateur du présent -는 ; employez la forme future -ㄹ 시작될.",
+   "시작된 예정입니다.": "시작된 예정입니다 emploie le modificateur du passé -ㄴ, mais la réunion n'a pas commencé ; employez 시작될.",
+   "시작되을 예정입니다.": "시작되을 예정입니다 ajoute 을 après une voyelle ; un radical sans consonne finale prend seulement -ㄹ.",
+   "예정이는데": "예정이는데 omet la terminaison du passé ; le projet appartenait au passé, donc il faut 예정이었는데.",
+   "예정이어는데": "예정이어는데 n'est pas une forme réelle ; le passé de 이다 ici est 이었, ce qui donne 예정이었는데.",
+   "예정이었든데": "예정이었든데 est une faute d'orthographe pour -는데 ; la terminaison d'opposition est 예정이었는데.",
+   "듣을 예정이에요.": "듣을 예정이에요 garde ㄷ devant une voyelle ; 듣다 est irrégulier en ㄷ, donc employez 들을 예정이에요.",
+   "들은 예정이에요.": "들은 예정이에요 emploie le modificateur du passé 들은 ; un cours à venir demande 들을 예정이에요.",
+   "듣는 예정이에요.": "듣는 예정이에요 emploie le modificateur du présent -는 et garde ㄷ ; employez 들을 예정이에요."
+  }
+ },
+ "rather-boda-neun": {
+  "t": "보다는 – plutôt que / par rapport à",
+  "x": "Placez 보다는 après un nom, ou 기보다는 après le radical d'un verbe ou d'un adjectif, pour dire « plutôt que A, B ». Le 는 ajoute un contraste et montre votre choix : \"커피보다는 차를 마셔요.\" (Je bois du thé plutôt que du café.) \"나가기보다는 집에서 쉬어요.\" (Je me repose à la maison plutôt que de sortir.) Les radicaux en ㄹ le gardent : \"만들기보다는 사 먹어요.\" (J'achète plutôt que de cuisiner.) Le simple 보다 ne fait que comparer et est d'un niveau plus bas, alors que 차라리 et -(으)ㄹ 바에는 signifient « plutôt cela que cette mauvaise option ».",
+  "mw": [
+   "Employez la forme nominale 기 devant 보다는, donc 운동하기보다는, pas 운동하는보다는.",
+   "Le ㄹ de 만들다 reste devant 기, donc la forme est 만들기보다는.",
+   "보다는 se fixe directement à un nom, donc 커피보다는 ne prend pas la particule d'objet 를."
+  ],
+  "ow": {
+   "여름보다가는": "여름보다가는 mêle le 가는 de 보다가, une autre terminaison verbale ; la forme de contraste est 여름보다는.",
+   "여름보다서는": "여름보다서는 ajoute à tort 서는 ; la particule de comparaison est simplement 보다는.",
+   "여름을보다는": "여름을보다는 place la particule d'objet 을 devant 보다는 ; un nom prend 보다는 directement.",
+   "를": "를 marque un objet, mais 어렵다 ne prend pas d'objet, donc 듣기 demande 가.",
+   "에게": "에게 marque une personne qui reçoit quelque chose et ne peut pas suivre 듣기 ici ; employez 가.",
+   "으로": "으로 marque un moyen ou une direction, ce qui ne convient pas au sujet de 어렵다 ; employez 가.",
+   "추워요.": "추워요 est au présent, mais 어제 exige le passé 추웠어요.",
+   "춥었어요.": "춥었어요 garde ㅂ devant une voyelle ; les radicaux irréguliers en ㅂ passent à 우, ce qui donne 추웠어요.",
+   "추우었어요.": "추우었어요 laisse 우 et 었 sans contraction ; la forme correcte est 추웠어요.",
+   "맵은": "맵은 garde ㅂ et ajoute 은 ; les radicaux irréguliers en ㅂ passent à 운 devant un nom, donc 매운.",
+   "매워": "매워 est la forme 아/어 et ne peut pas modifier un nom ; devant 떡볶이 il faut 매운.",
+   "맵는": "맵는 attache le modificateur verbal 는 à un adjectif ; le modificateur adjectival est 매운.",
+   "만드기보다는": "만드기보다는 supprime le ㄹ de 만들다 ; ㄹ reste devant 기, donc 만들기보다는.",
+   "만든기보다는": "만든기보다는 emploie la forme de modificateur 든 devant 기 ; 기 se fixe au radical nu 만들.",
+   "만들기보다가": "만들기보다가 se termine par 가, qui n'est pas un marqueur de contraste ; la forme est 만들기보다는.",
+   "걸고 싶어요.": "걸고 싶어요 change ㄷ en ㄹ devant 고 ; les irréguliers en ㄷ ne changent que devant une voyelle, donc 걷고.",
+   "걷어 싶어요.": "걷어 싶어요 emploie la forme 아/어 devant 싶다 ; le souhait s'exprime avec 고 싶어요.",
+   "걷는 싶어요.": "걷는 싶어요 emploie le modificateur 는 devant 싶다 ; le modèle demande 걷고 싶어요."
+  }
+ },
+ "surprise-dani": {
+  "t": "-다니(요)? – quoi, vraiment ?! (surprise)",
+  "x": "Répétez ce que vous venez d'entendre ou de voir en y ajoutant de la surprise. Verbes : radical + ㄴ다니요 ou 는다니요, comme \"간다니요?\" (Tu pars ?!) et \"먹는다니요?\" (Tu manges ça ?!). Adjectifs : radical + 다니요, comme \"덥다니요?\" (Il fait chaud ?!). Noms : (이)라니요, comme \"선생님이라니요?\" (Un professeur ?!). Au passé, placez d'abord 았/었 : \"끝났다니요?\" (C'est déjà fini ?!). Sans 요, c'est familier. En milieu de phrase, -다니 signifie aussi « je n'arrive pas à croire que », comme dans \"이렇게 덥다니 믿을 수 없어요.\" Ne l'employez pas pour simplement confirmer ; pour cela, utilisez -다고요.",
+  "mw": [
+   "Après un nom terminé par une consonne, employez 이라니요, pas 라니요, donc 선생님이라니요.",
+   "Pour une chose déjà finie, placez le passé 았/었 devant -다니요 : 끝났다니요.",
+   "Les adjectifs ne prennent pas ㄴ/는, donc 덥다 donne 덥다니, jamais 더운다니."
+  ],
+  "ow": {
+   "먹은다니요": "먹은다니요 ajoute ㄴ après une consonne ; un radical à consonne finale prend 는, donc 먹는다니요.",
+   "먹습니다니요": "먹습니다니요 place la terminaison formelle 습니다 dans le modèle ; employez 먹는다니요.",
+   "먹는단니요": "먹는단니요 est une contraction déformée ; la forme complète de surprise est 먹는다니요.",
+   "라니요": "라니요 ne vaut que pour les noms sans consonne finale ; 선생님 se termine par ㅁ, donc employez 이라니요.",
+   "인다니요": "인다니요 traite le nom comme un verbe ; pour un nom, la forme est 이라니요.",
+   "이란다니요": "이란다니요 ajoute une seconde terminaison de discours rapporté ; la réaction simple avec un nom est 이라니요.",
+   "끝난다니요": "끝난다니요 est au présent, mais la réunion a fini hier, donc employez 끝났다니요.",
+   "끝나았다니요": "끝나았다니요 double la voyelle du passé ; 끝나다 se contracte en 끝났다니요.",
+   "끝났는다니요": "끝났는다니요 mêle le passé 았 et le présent 는다 ; employez 끝났다니요.",
+   "더운다니": "더운다니 ajoute ㄴ à un adjectif ; les adjectifs prennent 다니 simple, donc 덥다니.",
+   "더우다니": "더우다니 change ㅂ en 우 devant 다니 ; devant une consonne, ㅂ reste, donc 덥다니.",
+   "덥는다니": "덥는다니 emploie la terminaison verbale 는다니 ; un adjectif demande 덥다니 simple.",
+   "사는다니요": "사는다니요 supprime ㄹ mais ajoute encore 는 ; une fois ㄹ tombé, la terminaison est ㄴ, donc 산다니요.",
+   "살는다니요": "살는다니요 garde ㄹ devant ㄴ ; ㄹ tombe devant ㄴ, donc la forme est 산다니요.",
+   "삽다니요": "삽다니요 est une forme formelle déformée ; la réaction de surprise est 산다니요.",
+   "몰른다니요": "몰른다니요 double le ㄹ ; 모르다 est ici un radical simple, donc 모른다니요.",
+   "모릅다니요": "모릅다니요 mêle le style formel 습니다 au modèle ; employez 모른다니요.",
+   "모르는다니요": "모르는다니요 ajoute 는 à un radical sans consonne finale ; il faut ㄴ, donc 모른다니요."
+  }
  }
 }
