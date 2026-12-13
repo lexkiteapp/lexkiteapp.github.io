@@ -21,7 +21,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 | Đích ko | **99** | 99 | 99% | 100% | 0 |
 | Đích de | **40.1** | 40.1 | 40.1% | 100% | 0 |
 | Đích zh | **28.8** | 0.3 | 28.8% | 100% | 0 |
-| Đích fi | **11.7** | 0.3 | 11.7% | 100% | 0 |
+| Đích fi | **28.8** | 0.3 | 28.8% | 100% | 0 |
 | Đích pt | **100** | 100 | 100% | 100% | 0 |
 | Ngang EN es | **51.8** | 51.8 | 51.8% | 100% | 0 |
 | Ngang EN fr | **72** | 53.8 | 72% | 100% | 0 |
@@ -225,7 +225,7 @@ Cách tính, chuẩn đích, sàn: `scripts/content-score.mjs` · `content/pipel
 |---|---|---|---|
 | từ qua cổng (đủ 15 nghĩa·IPA·ví dụ·điểm ≥ 4) (chưa làm) | 30 / 3000 | 1% | 30 |
 | điểm ngữ pháp A1–B2 (chưa làm) | 167 / 165 | 100% | 10 |
-| câu điền từ (3/điểm) (chưa làm) | 0 / 495 | 0% | 15 |
+| câu điền từ (3/điểm) (chưa làm) | 840 / 495 | 100% | 15 |
 | mục Can-do (15 ngôn ngữ) (chưa làm) | 0 / 150 | 0% | 10 |
 | cuộc gọi AI A1→B2+ (chưa làm) | 0 / 24 | 0% | 10 |
 | chủ đề phát âm (chưa làm) | 0 / 8 | 0% | 5 |
