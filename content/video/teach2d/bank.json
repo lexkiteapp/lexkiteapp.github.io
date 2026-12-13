@@ -28151,6 +28151,114 @@
    "state": "banked",
    "tries": 0
   },
+  "t2s_vi_basic": {
+   "run": "49043540556",
+   "at": "2026-12-13T00:45Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "71cfa8f6cc184da7",
+    "wide": "3d22376a367c0529"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_vi_beef": {
+   "run": "49043540556",
+   "at": "2026-12-13T00:45Z",
+   "score": {
+    "wide": 100.0
+   },
+   "sha": {
+    "wide": "392381d704565a3b"
+   },
+   "why": [
+    "short: no render"
+   ],
+   "state": "failed",
+   "tries": 1
+  },
+  "t2s_vi_bet": {
+   "run": "49043540556",
+   "at": "2026-12-13T00:45Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "72250f748bf95a13",
+    "wide": "8805ed27eb5d9d56"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_vi_imdead": {
+   "run": "49043540556",
+   "at": "2026-12-13T00:45Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "9c65eeccca379a20",
+    "wide": "c68b9a9607ad9345"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_vi_nocap": {
+   "run": "49043540556",
+   "at": "2026-12-13T00:45Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "245c066d940b20d1",
+    "wide": "04eb131658fa0e20"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_vi_pigout": {
+   "run": "49043540556",
+   "at": "2026-12-13T00:45Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "de2dc58e9245a289",
+    "wide": "480c5bd66166781e"
+   },
+   "why": [],
+   "state": "banked",
+   "tries": 0
+  },
+  "t2s_vi_salty": {
+   "run": "49043540556",
+   "at": "2026-12-13T00:45Z",
+   "score": {
+    "short": 100.0,
+    "wide": 100.0
+   },
+   "sha": {
+    "short": "cd3aae2d415a7294",
+    "wide": "286a6bba0b732768"
+   },
+   "why": [],
+   "state": "banked",
+   "publish_block": [
+    "cefr"
+   ],
+   "tries": 0
+  },
   "t2s_vibe": {
    "run": "48909434545",
    "at": "2026-12-12T01:45Z",
@@ -28288,6 +28396,18 @@
    "why": [],
    "state": "banked",
    "tries": 0
+  },
+  "t2s_yeet": {
+   "run": "49043540556",
+   "at": "2026-12-13T00:45Z",
+   "score": {},
+   "sha": {},
+   "why": [
+    "short: no render",
+    "wide: no render"
+   ],
+   "state": "failed",
+   "tries": 1
   },
   "t2s_youbet": {
    "run": "48238802804",
