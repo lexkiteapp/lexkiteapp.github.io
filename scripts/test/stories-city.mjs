@@ -7,8 +7,24 @@ let n = 0; const ok = (c, m) => { n++; if (!c) { console.error('✗', m); proces
 const tick = (ms = 20) => new Promise(r => setTimeout(r, ms));
 
 // ---- 1) Nội dung ----
-const PACK = { 'city-s01': 'city', 'city-s02': 'city-s02', 'city-s04': 'city-s04', 'city-s06': 'city-s06', 'city-s07': 'city-s07', 'city-s09': 'city-s09' }, KEYS = { city_s02: undefined, city_s04: '1', city_s06: '1', city_s07: '1', city_s09: undefined }; // seri → tệp gói; công tắc riêng → mặc định ('1' đã mở cho mọi người, undefined chưa mở)
-const WAIT = { 'city-s02': [2, 4, 6], 'city-s09': [4, 5, 6, 7, 8, 9, 10, 11, 12] }; // tập còn chờ ảnh đúng – seri đó PHẢI tắt; đủ 12 tập mới được xoá khỏi đây
+const PACK = {
+  'city-s01': 'city',
+  'city-s02': 'city-s02',
+  'city-s04': 'city-s04',
+  'city-s06': 'city-s06',
+  'city-s07': 'city-s07',
+  'city-s09': 'city-s09',
+}, KEYS = {
+  city_s02: undefined,
+  city_s04: '1',
+  city_s06: '1',
+  city_s07: '1',
+  city_s09: undefined,
+}; // seri → tệp gói; công tắc riêng → mặc định ('1' đã mở cho mọi người, undefined chưa mở)
+const WAIT = {
+  'city-s02': [2, 4, 6],
+  'city-s09': [4, 5, 6, 7, 8, 9, 10, 11, 12],
+}; // tập còn chờ ảnh đúng – seri đó PHẢI tắt; đủ 12 tập mới được xoá khỏi đây
 const all = fs.readdirSync(new URL('../../content/stories/', import.meta.url)).filter(f => /^city-/.test(f)).map(f => JSON.parse(rd('content/stories/' + f)));
 ok([...new Set(all.map(x => x.series))].sort().join() === Object.keys(PACK).join() && all.every(x => x.id.startsWith(x.series + '-e')), 'mỗi seri có gói riêng đã khai');
 const c = {}; c.self = c; vm.createContext(c); vm.runInContext(rd('web/cpack/stories/lib.js'), c);
