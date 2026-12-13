@@ -125,7 +125,7 @@
       "A ball"
      ],
      "answer": 0,
-     "explain": "The answer is \"A brass tag\"."
+     "explain": "James says, \"This tag looks like Buddy's tag.\" What James found is a brass tag."
     },
     {
      "q": "What is broken?",
@@ -135,7 +135,7 @@
       "The bowl"
      ],
      "answer": 1,
-     "explain": "The answer is \"The ring\"."
+     "explain": "James says, \"Perhaps the ring broke when he ran.\" The ring that holds the tag is the broken part."
     },
     {
      "q": "What is inside?",
@@ -256,7 +256,7 @@
       "Nora"
      ],
      "answer": 1,
-     "explain": "The answer is \"Maya\"."
+     "explain": "Maya says, \"Welcome! Are you here to report something?\" She is the person working at reception."
     },
     {
      "q": "What is beside the keys?",
@@ -276,7 +276,7 @@
       "A lead"
      ],
      "answer": 0,
-     "explain": "The answer is \"A paper cup\"."
+     "explain": "James says, \"That bowl is much bigger than my cup.\" He is holding a paper cup."
     }
    ],
    "clue": {
@@ -386,7 +386,7 @@
       "Golden"
      ],
      "answer": 2,
-     "explain": "The answer is \"Golden\"."
+     "explain": "Maya says, \"She said he had a golden coat.\" The visitor described a golden dog."
     },
     {
      "q": "Where was the collar caught?",
@@ -406,7 +406,7 @@
       "A ball"
      ],
      "answer": 1,
-     "explain": "The answer is \"A teal collar\"."
+     "explain": "James asks, \"Is that Buddy's collar in the bag?\" The bag holds Buddy's teal collar."
     }
    ],
    "clue": {
@@ -535,7 +535,7 @@
       "Kitchen"
      ],
      "answer": 0,
-     "explain": "The answer is \"Garden path\"."
+     "explain": "Maya says, \"The visitor heard a bell near the garden,\" and Emma says, \"We should follow the sound.\" They look next along the garden path."
     }
    ],
    "clue": {

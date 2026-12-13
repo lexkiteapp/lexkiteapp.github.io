@@ -1,0 +1,566 @@
+{
+ "id": "city-s07-e05",
+ "kind": "comic",
+ "series": "city-s07",
+ "no": 5,
+ "level": "A2",
+ "title": "The Striped Saucer",
+ "summary": "A regular coffee order lands at the wrong table until a striped saucer points to the right customer.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S07 - Case Files: Maple Street"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-bfee80dd",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Emma": "ama",
+  "James": "carlos",
+  "Maya": "ama",
+  "Nora": "ama",
+  "Leo": "carlos"
+ },
+ "chapters": [
+  {
+   "title": "Two Identical Cups",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "I would like coffee, please.",
+     "img": "c1-p01-a10c47fe",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I would like tea today.",
+     "img": "c1-p02-a99f1724",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Could you check your order?",
+     "img": "c1-p03-ce9af359",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can choose from this menu.",
+     "img": "c1-p04-cccf7d95",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Our regular customer wants tea too.",
+     "img": "c1-p05-99d56120",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I always choose the same tea.",
+     "img": "c1-p06-ce213f04",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I can serve the drinks now.",
+     "img": "c1-p07-7503c59b",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Wait, that smells like coffee.",
+     "img": "c1-p08-dd66c713",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Is my order at the wrong table?",
+     "img": "c1-p09-da901046",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "This coffee is not my usual drink.",
+     "img": "c1-p10-36b7d3f9",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We need to check the receipt.",
+     "img": "c1-p11-1cfd41a2",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Did I serve the wrong drink?",
+     "img": "c1-p12-fd2dd0eb",
+     "h": 810
+    }
+   ],
+   "words": [
+    "coffee",
+    "tea",
+    "order",
+    "menu",
+    "choose",
+    "customer",
+    "serve",
+    "wait",
+    "wrong",
+    "receipt"
+   ],
+   "quiz": [
+    {
+     "q": "What does Nora usually drink?",
+     "options": [
+      "Tea",
+      "Coffee",
+      "Water"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Tea\"."
+    },
+    {
+     "q": "What looks identical?",
+     "options": [
+      "Tables",
+      "Cups",
+      "Books"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Cups\"."
+    },
+    {
+     "q": "What does Nora receive?",
+     "options": [
+      "Water",
+      "Tea",
+      "Coffee"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Coffee\"."
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What pattern is on Nora’s saucer?"
+   },
+   "say": {
+    "q": "Politely order coffee.",
+    "a": [
+     "I would like coffee, please.",
+     "I would like a coffee."
+    ]
+   }
+  },
+  {
+   "title": "Check the Order",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "Could you check this receipt, Leo?",
+     "img": "c2-p01-fb16af9c",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "The customer by the window ordered tea.",
+     "img": "c2-p02-197a8907",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What happened to my coffee?",
+     "img": "c2-p03-28cf23b4",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I can wait for my tea.",
+     "img": "c2-p04-6b3b103b",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We need to serve fresh drinks.",
+     "img": "c2-p05-bb224a7c",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Should I change the cups as well?",
+     "img": "c2-p06-ac9ec099",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, we must correct the mistake.",
+     "img": "c2-p07-3d7e75cb",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can we read the menu again?",
+     "img": "c2-p08-2cb7d008",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I might choose cake while we wait.",
+     "img": "c2-p09-aab099b4",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I will change the order on the tray.",
+     "img": "c2-p10-eced3159",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Each customer needs the correct drink.",
+     "img": "c2-p11-507ed8b8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Look at the saucers, not the cups.",
+     "img": "c2-p12-af284c25",
+     "h": 810
+    }
+   ],
+   "words": [
+    "receipt",
+    "customer",
+    "tea",
+    "coffee",
+    "wait",
+    "serve",
+    "change",
+    "correct",
+    "menu",
+    "choose",
+    "order"
+   ],
+   "quiz": [
+    {
+     "q": "What will Maya serve?",
+     "options": [
+      "Fresh drinks",
+      "Used drinks",
+      "Only cake"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"We need to serve fresh drinks.\""
+    },
+    {
+     "q": "What does James consider ordering?",
+     "options": [
+      "Soup",
+      "Cake",
+      "Bread"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Cake\"."
+    },
+    {
+     "q": "What does Emma notice?",
+     "options": [
+      "Windows",
+      "Chairs",
+      "Saucers"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"Saucers\"."
+    }
+   ],
+   "clue": {
+    "at": 11,
+    "q": "Which objects have different patterns?"
+   },
+   "say": {
+    "q": "Ask someone to check a receipt.",
+    "a": [
+     "Could you check this receipt?",
+     "Could you check my receipt?"
+    ]
+   }
+  },
+  {
+   "title": "The Striped Saucer",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "I always choose the striped saucer.",
+     "img": "c3-p01-fc6ecac1",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Does that help identify the correct order?",
+     "img": "c3-p02-838aeb5e",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, my tea comes on that saucer.",
+     "img": "c3-p03-452480cc",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I used the wrong cups earlier.",
+     "img": "c3-p04-ceefab95",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Could you check the menu once more?",
+     "img": "c3-p05-722586b8",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I can serve tea on a striped saucer.",
+     "img": "c3-p06-4fe9bbf4",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "And coffee goes on the plain one.",
+     "img": "c3-p07-5858babd",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We need to correct James’s order too.",
+     "img": "c3-p08-62020170",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "I would like tea, not another coffee.",
+     "img": "c3-p09-b0e132f6",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What happened to the old receipt?",
+     "img": "c3-p10-76a4343d",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I will change it before you pay.",
+     "img": "c3-p11-f105455c",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Thank you for helping a regular customer.",
+     "img": "c3-p12-c15b6a17",
+     "h": 810
+    }
+   ],
+   "words": [
+    "choose",
+    "order",
+    "correct",
+    "tea",
+    "wrong",
+    "menu",
+    "serve",
+    "coffee",
+    "receipt",
+    "change",
+    "customer",
+    "plain"
+   ],
+   "quiz": [
+    {
+     "q": "Which saucer identifies Nora’s order?",
+     "options": [
+      "Striped",
+      "Plain",
+      "Red"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"I always choose the striped saucer.\""
+    },
+    {
+     "q": "What does James want?",
+     "options": [
+      "Coffee",
+      "Tea",
+      "Juice"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Tea\"."
+    },
+    {
+     "q": "What will Leo change before payment?",
+     "options": [
+      "The table",
+      "The book",
+      "The receipt"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"What happened to the old receipt?\""
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "Which saucer holds Nora’s fresh tea?"
+   },
+   "say": {
+    "q": "Ask what happened to your drink.",
+    "a": [
+     "What happened to my coffee?",
+     "What happened to my tea?"
+    ]
+   }
+  },
+  {
+   "title": "Under the Saucer",
+   "sentences": [
+    {
+     "who": "Emma",
+     "text": "The correct drinks are here at last.",
+     "img": "c4-p01-5a4e6723",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "That was worth the wait.",
+     "img": "c4-p02-d990cb0a",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Every customer deserves the correct order.",
+     "img": "c4-p03-d196a994",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "I will check each receipt next time.",
+     "img": "c4-p04-69418218",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "May I help clear this empty table?",
+     "img": "c4-p05-d3e3c24d",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Please wait, I can clear it.",
+     "img": "c4-p06-dc025e57",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Look, something is under this saucer.",
+     "img": "c4-p07-9d071080",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Another flower, just like our bookmark.",
+     "img": "c4-p08-40763191",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We need to compare it with our others.",
+     "img": "c4-p09-f8b04ee4",
+     "h": 810
+    },
+    {
+     "who": "Leo",
+     "text": "Should we change our detective name?",
+     "img": "c4-p10-c1b94c5e",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We can read our notes after coffee.",
+     "img": "c4-p11-0a327760",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Who keeps leaving these little flowers?",
+     "img": "c4-p12-0158fd56",
+     "h": 810
+    }
+   ],
+   "words": [
+    "correct",
+    "wait",
+    "order",
+    "customer",
+    "receipt",
+    "change",
+    "coffee",
+    "deserve"
+   ],
+   "quiz": [
+    {
+     "q": "Where is the new token?",
+     "options": [
+      "Under a saucer",
+      "Inside a cup",
+      "Under a chair"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"Look, something is under this saucer.\""
+    },
+    {
+     "q": "How many wooden tokens are together?",
+     "options": [
+      "Three",
+      "Four",
+      "Five"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Four\"."
+    },
+    {
+     "q": "What links the token and bookmark?",
+     "options": [
+      "A stripe",
+      "A moon",
+      "A sunflower"
+     ],
+     "answer": 2,
+     "explain": "The answer is \"A sunflower\"."
+    }
+   ],
+   "clue": {
+    "at": 6,
+    "q": "What is under the striped saucer?"
+   },
+   "say": {
+    "q": "Say what you need to do next.",
+    "a": [
+     "We need to compare the tokens.",
+     "We need to check our notes."
+    ]
+   }
+  }
+ ]
+}

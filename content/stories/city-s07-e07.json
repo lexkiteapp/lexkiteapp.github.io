@@ -1,0 +1,564 @@
+{
+ "id": "city-s07-e07",
+ "kind": "comic",
+ "series": "city-s07",
+ "no": 7,
+ "level": "A2",
+ "title": "The Yellow Ribbon",
+ "summary": "A parcel is sent to the wrong address, and a yellow ribbon identifies the sender.",
+ "source": {
+  "type": "original",
+  "author": "Lexkite",
+  "note": "LexKite City S07 - Case Files: Maple Street"
+ },
+ "license": "© Lexkite",
+ "cover": {
+  "style": "2d",
+  "cast": [],
+  "scene": "Season 7 cover art",
+  "img": "cover-46b5abb7",
+  "h": 853
+ },
+ "audio": {
+  "wpm": 120,
+  "voice": "kokoro",
+  "file": null,
+  "marks": null
+ },
+ "speakers": {
+  "Maya": "ama",
+  "Emma": "ama",
+  "James": "carlos",
+  "Victor": "carlos",
+  "Nora": "ama"
+ },
+ "chapters": [
+  {
+   "title": "The Wrong Parcel",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "Did you receive a parcel this morning?",
+     "img": "c1-p01-94cc3312",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Yes, but the address is not mine.",
+     "img": "c1-p02-dc6dec7d",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Could you check the label again?",
+     "img": "c1-p03-79c17fca",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The recipient lives near the park.",
+     "img": "c1-p04-c4749070",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "What happened to my package?",
+     "img": "c1-p05-32cbfc1a",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We deliver many boxes every morning.",
+     "img": "c1-p06-c6c666a2",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Did the sender use this stamp?",
+     "img": "c1-p07-19b8d50f",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Both boxes have the same stamp.",
+     "img": "c1-p08-c9b986d0",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "I would like to return this parcel.",
+     "img": "c1-p09-91d436e4",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We need to find the correct recipient.",
+     "img": "c1-p10-bac8225e",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Someone will collect the other package today.",
+     "img": "c1-p11-9eb21447",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "At least my bicycle cannot fit inside!",
+     "img": "c1-p12-5a5d7e38",
+     "h": 810
+    }
+   ],
+   "words": [
+    "parcel",
+    "receive",
+    "address",
+    "label",
+    "recipient",
+    "package",
+    "deliver",
+    "stamp",
+    "sender",
+    "return",
+    "collect"
+   ],
+   "quiz": [
+    {
+     "q": "What is wrong?",
+     "options": [
+      "The counter",
+      "The address",
+      "The bicycle"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"The address\"."
+    },
+    {
+     "q": "What matches on both boxes?",
+     "options": [
+      "The handle",
+      "The size of the wheel",
+      "The stamp"
+     ],
+     "answer": 2,
+     "explain": "Maya says, \"Both boxes have the same stamp.\""
+    },
+    {
+     "q": "Where does the recipient live?",
+     "options": [
+      "Near the park",
+      "At the beach",
+      "At the airport"
+     ],
+     "answer": 0,
+     "explain": "Maya says, \"The recipient lives near the park.\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What is on both boxes?"
+   },
+   "say": {
+    "q": "Ask to check a label.",
+    "a": [
+     "Could you check the label again?",
+     "Could you check the label?"
+    ]
+   }
+  },
+  {
+   "title": "Two Identical Boxes",
+   "sentences": [
+    {
+     "who": "Maya",
+     "text": "Who promised to send you something?",
+     "img": "c2-p01-efc2ea98",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Victor promised to send a repair part.",
+     "img": "c2-p02-07af6969",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Did he send the bicycle bell too?",
+     "img": "c2-p03-c5a5e2d8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "No, Leo already has his bell.",
+     "img": "c2-p04-8b3d31e2",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "This package has a blue ribbon.",
+     "img": "c2-p05-6d7f0519",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "The other parcel has a yellow ribbon.",
+     "img": "c2-p06-dae1d2b3",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could you check the sender details?",
+     "img": "c2-p07-37e9fc3d",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "The address on this label is clear.",
+     "img": "c2-p08-a1c058b4",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Who should receive the yellow one?",
+     "img": "c2-p09-82efdb79",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Nora is the recipient of that box.",
+     "img": "c2-p10-fb8cdf64",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Then we should return it to Nora.",
+     "img": "c2-p11-1113e083",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Let me call before we deliver it.",
+     "img": "c2-p12-b1bb4bd4",
+     "h": 810
+    }
+   ],
+   "words": [
+    "send",
+    "package",
+    "parcel",
+    "sender",
+    "address",
+    "label",
+    "receive",
+    "recipient",
+    "return",
+    "deliver"
+   ],
+   "quiz": [
+    {
+     "q": "What did Victor promise?",
+     "options": [
+      "A cake",
+      "A chair",
+      "A repair part"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Victor promised to send a repair part.\""
+    },
+    {
+     "q": "Which ribbon is on Nora’s box?",
+     "options": [
+      "Yellow",
+      "Blue",
+      "Red"
+     ],
+     "answer": 0,
+     "explain": "James says, \"The other parcel has a yellow ribbon.\""
+    },
+    {
+     "q": "Who will Maya call?",
+     "options": [
+      "James",
+      "Nora",
+      "Leo"
+     ],
+     "answer": 1,
+     "explain": "The answer is \"Nora\"."
+    }
+   ],
+   "clue": {
+    "at": 5,
+    "q": "What color is Nora’s ribbon?"
+   },
+   "say": {
+    "q": "Ask about the sender.",
+    "a": [
+     "Could you check the sender details?",
+     "Could you check the sender?"
+    ]
+   }
+  },
+  {
+   "title": "The Sender Arrives",
+   "sentences": [
+    {
+     "who": "Victor",
+     "text": "I came to collect a receipt.",
+     "img": "c3-p01-46e2cda8",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Did you send this blue ribbon box?",
+     "img": "c3-p02-b47b7e60",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Yes, Emma should receive that one.",
+     "img": "c3-p03-4000a0a8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Did you also send the yellow package?",
+     "img": "c3-p04-59b9f6ba",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "No, her friend asked me to deliver it.",
+     "img": "c3-p05-4941d12a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Who is the sender of that parcel?",
+     "img": "c3-p06-ec2b94f5",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "An old friend gave it to me.",
+     "img": "c3-p07-d7c01744",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "We can correct the address on this label.",
+     "img": "c3-p08-21a30431",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "The stamp is from her old collection.",
+     "img": "c3-p09-83c10ab8",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Can Nora collect her box now?",
+     "img": "c3-p10-61b27cd8",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Yes, she can collect it herself.",
+     "img": "c3-p11-cf158890",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "We should return the boxes to their owners.",
+     "img": "c3-p12-d3d939fc",
+     "h": 810
+    }
+   ],
+   "words": [
+    "collect",
+    "send",
+    "receive",
+    "package",
+    "deliver",
+    "parcel",
+    "sender",
+    "address",
+    "label",
+    "stamp",
+    "return"
+   ],
+   "quiz": [
+    {
+     "q": "Who sent the blue box?",
+     "options": [
+      "Victor",
+      "Nora",
+      "Leo"
+     ],
+     "answer": 0,
+     "explain": "The answer is \"Victor\"."
+    },
+    {
+     "q": "Who gave Victor the yellow box?",
+     "options": [
+      "A driver",
+      "An old friend",
+      "Emma"
+     ],
+     "answer": 1,
+     "explain": "Victor says, \"An old friend gave it to me.\""
+    },
+    {
+     "q": "Who can collect the yellow box?",
+     "options": [
+      "Leo",
+      "James",
+      "Nora"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Can Nora collect her box now?\""
+    }
+   ],
+   "clue": {
+    "at": 8,
+    "q": "What is on the stamp?"
+   },
+   "say": {
+    "q": "Ask who sent a parcel.",
+    "a": [
+     "Who is the sender of that parcel?",
+     "Who is the sender?"
+    ]
+   }
+  },
+  {
+   "title": "A Familiar Flower",
+   "sentences": [
+    {
+     "who": "Nora",
+     "text": "I came to collect my package.",
+     "img": "c4-p01-2b715f44",
+     "h": 810
+    },
+    {
+     "who": "Maya",
+     "text": "Please check the address before you leave.",
+     "img": "c4-p02-c0724e90",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, I am the correct recipient.",
+     "img": "c4-p03-41117079",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "May I receive my blue box now?",
+     "img": "c4-p04-8d77734f",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Will you keep the yellow ribbon?",
+     "img": "c4-p05-e8d17040",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "I always keep these ribbons.",
+     "img": "c4-p06-c82a0c7c",
+     "h": 810
+    },
+    {
+     "who": "Victor",
+     "text": "Look inside before you return home.",
+     "img": "c4-p07-7cf79064",
+     "h": 720
+    },
+    {
+     "who": "Nora",
+     "text": "Oh, another little wooden sunflower!",
+     "img": "c4-p08-4b34826d",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "We have four tokens just like that.",
+     "img": "c4-p09-b7e0901a",
+     "h": 810
+    },
+    {
+     "who": "James",
+     "text": "Does the sender know about our tokens?",
+     "img": "c4-p10-4febfa10",
+     "h": 810
+    },
+    {
+     "who": "Nora",
+     "text": "Yes, she helped make them years ago.",
+     "img": "c4-p11-18e80919",
+     "h": 810
+    },
+    {
+     "who": "Emma",
+     "text": "Could we meet her at the community hall?",
+     "img": "c4-p12-eb15d1a0",
+     "h": 810
+    }
+   ],
+   "words": [
+    "package",
+    "collect",
+    "address",
+    "recipient",
+    "receive",
+    "return",
+    "sender"
+   ],
+   "quiz": [
+    {
+     "q": "What is inside Nora’s box?",
+     "options": [
+      "A wooden sunflower",
+      "A bell",
+      "A book"
+     ],
+     "answer": 0,
+     "explain": "Nora says, \"Oh, another little wooden sunflower!\""
+    },
+    {
+     "q": "How many tokens does Emma show?",
+     "options": [
+      "Two",
+      "Four",
+      "Six"
+     ],
+     "answer": 1,
+     "explain": "Emma says, \"We have four tokens just like that.\""
+    },
+    {
+     "q": "Where might they meet the sender?",
+     "options": [
+      "Bike shop",
+      "Airport",
+      "Community hall"
+     ],
+     "answer": 2,
+     "explain": "Emma says, \"Could we meet her at the community hall?\""
+    }
+   ],
+   "clue": {
+    "at": 7,
+    "q": "What does Nora lift from the box?"
+   },
+   "say": {
+    "q": "Ask to meet the sender.",
+    "a": [
+     "Could we meet her at the community hall?",
+     "I would like to meet the sender."
+    ]
+   }
+  }
+ ]
+}
