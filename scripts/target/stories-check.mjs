@@ -14,7 +14,7 @@ if (J.v !== 1 || J.tl !== TL || !Array.isArray(J.items)) bad.push('v=1, tl, item
 const SCRIPT = { th: /\p{Script=Thai}/u, zh: /\p{Script=Han}/u, ja: /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u, ko: /\p{Script=Hangul}/u, hi: /\p{Script=Devanagari}/u, ar: /\p{Script=Arabic}/u, ru: /\p{Script=Cyrillic}/u };
 const trOk = (e, T, what) => { // bản dịch đủ ngôn ngữ, đúng chữ viết, không rỗng/cắt
   if (!T || typeof T !== 'object') return e(what + ': thiếu bản dịch');
-  for (const l of NON) { const v = T[l]; if (typeof v !== 'string' || !v.trim()) { e(`${what}: thiếu ${l}`); continue; } if (SCRIPT[l] && !SCRIPT[l].test(v)) e(`${what}: ${l} sai chữ viết: ${v}`); if (/[\s,;:…(«“]$/.test(v) || /\.\.\.$/.test(v)) e(`${what}: ${l} có vẻ bị cắt: ${v}`); }
+  for (const l of NON) { const v = T[l]; if (typeof v !== 'string' || !v.trim()) { e(`${what}: thiếu ${l}`); continue; } if (SCRIPT[l] && !SCRIPT[l].test(v)) e(`${what}: ${l} sai chữ viết: ${v}`); if ((l === 'ja' || l === 'zh') && /[\u3040-\u30ff\u4e00-\u9fff]/.test(v) && /[?!,]/.test(v)) e(`${what}: ${l} dùng dấu nửa-rộng (? ! ,) – dùng ？ ！ ${l === 'zh' ? '，' : '、'}: ${v}`); if (/[\s,;:…(«“]$/.test(v) || /\.\.\.$/.test(v)) e(`${what}: ${l} có vẻ bị cắt: ${v}`); }
   for (const l of Object.keys(T)) if (!NON.includes(l)) e(`${what}: ngôn ngữ lạ ${l}`);
 };
 const texts = [];
