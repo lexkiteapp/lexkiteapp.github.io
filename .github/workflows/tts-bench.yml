@@ -42,7 +42,7 @@ jobs:
           pip install -q numpy num2words soundfile
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           case "$ENGINE" in
-            kokoro) pip install -q 'kokoro>=0.9.4' ;;
+            kokoro) pip install -q 'kokoro>=0.9.4' pyworld ;;
             piper)
               pip install -q 'piper-tts==1.3.0'; mkdir -p /tmp/piper
               for v in en/en_US/lessac/high/en_US-lessac-high en/en_US/ryan/high/en_US-ryan-high; do for e in onnx onnx.json; do curl -fsSL --retry 5 --retry-all-errors -o "/tmp/piper/$(basename $v).$e" "https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/$v.$e"; done; done ;;

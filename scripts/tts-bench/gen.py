@@ -5,7 +5,7 @@
 import argparse, json, os, subprocess, sys, time, wave
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from prosody import normalize, chunks, assemble
+from prosody import normalize, chunks, assemble, is_yn, rise, trim as trim_
 ap = argparse.ArgumentParser(); ap.add_argument('--engine', required=True); ap.add_argument('--out', default='.tts-bench/audio')
 ap.add_argument('--modes', default='plain,prosody'); ap.add_argument('--models', default='/tmp/piper')
 a = ap.parse_args(); HERE = os.path.dirname(os.path.abspath(__file__))
@@ -20,7 +20,7 @@ def to_np(x):
     return np.asarray(x, np.float32).reshape(-1)
 
 # ---- engine: (who) → synth(text, speed) → (pcm, sr). CFG: tên → (hàm dựng synth theo who, speed cơ sở)
-CFGS = {}
+CFGS = {}; RISE = {'kokoro-r4': 4, 'kokoro-r7': 7, 'kokoro-r10': 10}   # cấu hình có nâng giọng cuối câu hỏi có/không (chỉ chế độ prosody)
 if a.engine == 'kokoro':
     from kokoro import KPipeline
     P = {'a': KPipeline(lang_code='a', repo_id='hexgrad/Kokoro-82M')}
@@ -31,7 +31,7 @@ if a.engine == 'kokoro':
         return f
     APP = {'ama': 'af_heart', 'carlos': 'am_michael'}
     CFGS = {'kokoro': mk(APP), 'kokoro-blend': mk({'ama': 'af_heart,af_bella', 'carlos': 'am_michael,am_fenrir'}),
-            'kokoro-s092': mk(APP, 0.92), 'kokoro-nicole': mk({'ama': 'af_nicole', 'carlos': 'am_adam'})}
+            'kokoro-r4': mk(APP), 'kokoro-r7': mk(APP), 'kokoro-r10': mk(APP)}
 elif a.engine == 'piper':
     from piper import PiperVoice
     V = {'ama': 'en_US-lessac-high', 'carlos': 'en_US-ryan-high'}; vs = {}
@@ -74,6 +74,7 @@ else: sys.exit(f'engine lạ: {a.engine}')
 
 for name, build in CFGS.items():
     for mode in a.modes.split(','):
+        if name in RISE and mode != 'prosody': continue
         cfg = f'{name}-{mode}'; d = f'{a.out}/{cfg}'; os.makedirs(d, exist_ok=True); ok = 0
         for it in S:
             try:
@@ -82,7 +83,9 @@ for name, build in CFGS.items():
                 else:
                     ps = []; sr = 24000
                     for txt, kind, gap in chunks(normalize(it['text'])):
-                        pc, sr = syn(txt, 0.97 if kind == 'q' else 1.0); ps.append((pc, gap))
+                        pc, sr = syn(txt, 0.97 if kind == 'q' else 1.0)
+                        if name in RISE and is_yn(txt): pc = rise(trim_(pc, sr), sr, st=RISE[name])
+                        ps.append((pc, gap))
                     pcm = assemble(ps, sr)
                 ms = (time.time() - t0) * 1000; encode(pcm, sr, f'{d}/{it["id"]}.mp3')
                 json.dump(dict(text=it['text'], who=it['who'], ms=round(ms), rtf=round(ms / 1000 / max(0.1, len(pcm) / sr), 3), sr=sr, engine=a.engine), open(f'{d}/{it["id"]}.json', 'w')); ok += 1
