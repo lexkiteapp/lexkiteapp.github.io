@@ -29,6 +29,8 @@ broken('4 why thiếu ngôn ngữ (--all-langs)', B => { delete I(B).why.tr; }, 
 broken('4 why không mở đầu bằng nhãn đáp án đúng', B => { const i = I(B); i.why.vi = `(${((i.answer + 1) % 4) + 1}) sai nhãn`; }, /nhãn đáp án/);
 broken('4 why > 300 ký tự', B => { I(B).why.en = `(${I(B).answer + 1}) ` + 'x'.repeat(300); }, /300/);
 broken('5 chữ Hán vượt cấp không có notes', B => { P(B, short).text = P(B, short).text.replace('。', '鬱。'); }, /chữ Hán vượt/);
+broken('5 chú thích cắt giữa từ (trợ từ + kana nối tiếp)', B => { for (const p of B.passages) { const m = p.text.match(/[一-鿿][がをはも][ぁ-ゖ]/); if (m) { p.notes = [{ w: m[0], r: 'あ' }]; return; } } }, /chú thích cắt/);
+broken('5 chú thích kết thúc bằng trợ từ', B => { for (const p of B.passages) { const m = p.text.match(/[一-鿿]{2}の/); if (m) { p.notes = [{ w: m[0], r: 'あ' }]; return; } } }, /chú thích cắt/);
 broken('5 notes > 3 mục', B => { P(B).notes = ['あ', 'い', 'う', 'え'].map(r => ({ w: P(B).text.slice(0, 1), r })); }, /notes/);
 { const n1 = [...new Set(deck().filter(w => w.jlpt === 1 && /^[ぁ-ゖァ-ヺー]{3,}$/.test(w.word)).map(w => w.word))].slice(0, 40).join('、');
   broken('5 từ vượt cấp > 5%', B => { P(B, long).text += '\n' + n1 + '。'; }, /từ vượt cấp/);
