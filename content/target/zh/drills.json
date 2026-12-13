@@ -1,5 +1,5 @@
 {
- "_doc": "Câu điền từ A1–A2 (zh) – gắn id điểm ngữ pháp; dựng gói bởi scripts/target/drill-pack.mjs",
+ "_doc": "Câu điền từ A1–B2 (zh) – gắn id điểm ngữ pháp; dựng gói bởi scripts/target/drill-pack.mjs",
  "cloze": {
   "copula-shi-basic": [
    {
@@ -10247,6 +10247,5130 @@
     ],
     "en": "It is very convenient near my home and you can buy anything.",
     "why": "Use 什么都 plus a verb to say anything is possible."
+   }
+  ],
+  "ba-result-complement": [
+   {
+    "s": "他把那本小说看___了，现在想借别的。",
+    "a": "完",
+    "o": [
+     "完",
+     "着",
+     "得",
+     "地"
+    ],
+    "en": "He has finished reading that novel and now wants to borrow another one.",
+    "why": "Put 把 before the object, then a verb with a result complement; the complement shows the outcome. Here the blank takes 完 to fit the sentence."
+   },
+   {
+    "s": "请你把窗户关___，外面太吵了。",
+    "a": "上",
+    "o": [
+     "得",
+     "地",
+     "上",
+     "的"
+    ],
+    "en": "Please close the window, because it is too noisy outside.",
+    "why": "Put 把 before the object, then a verb with a result complement; the complement shows the outcome. Here the blank takes 上 to fit the sentence."
+   },
+   {
+    "s": "妈妈把脏衣服都洗___了。",
+    "a": "干净",
+    "o": [
+     "过去",
+     "干净",
+     "起来",
+     "下去"
+    ],
+    "en": "Mom got all the dirty clothes washed clean.",
+    "why": "Put 把 before the object, then a verb with a result complement; the complement shows the outcome. Here the blank takes 干净 to fit the sentence."
+   },
+   {
+    "s": "我把这个故事讲___了，大家都听懂了。",
+    "a": "清楚",
+    "o": [
+     "高兴",
+     "容易",
+     "着急",
+     "清楚"
+    ],
+    "en": "I told the story clearly, and everyone understood it.",
+    "why": "Put 把 before the object, then a verb with a result complement; the complement shows the outcome. Here the blank takes 清楚 to fit the sentence."
+   },
+   {
+    "s": "他不小心把杯子打___了。",
+    "a": "破",
+    "o": [
+     "卖",
+     "笑",
+     "破",
+     "洗"
+    ],
+    "en": "He accidentally broke the cup.",
+    "why": "Put 把 before the object, then a verb with a result complement; the complement shows the outcome. Here the blank takes 破 to fit the sentence."
+   },
+   {
+    "s": "老师把我的名字写___了。",
+    "a": "错",
+    "o": [
+     "错",
+     "洗",
+     "住",
+     "卖"
+    ],
+    "en": "The teacher wrote my name wrongly.",
+    "why": "Put 把 before the object, then a verb with a result complement; the complement shows the outcome. Here the blank takes 错 to fit the sentence."
+   },
+   {
+    "s": "我把这些菜都吃___了，一点没剩。",
+    "a": "光",
+    "o": [
+     "高",
+     "懂",
+     "会",
+     "光"
+    ],
+    "en": "I ate up all these dishes, and nothing is left.",
+    "why": "Put 把 before the object, then a verb with a result complement; the complement shows the outcome. Here the blank takes 光 to fit the sentence."
+   },
+   {
+    "s": "你把这道题看___了吗？",
+    "a": "懂",
+    "o": [
+     "高",
+     "懂",
+     "红",
+     "胖"
+    ],
+    "en": "Did you understand this question after reading it?",
+    "why": "Put 把 before the object, then a verb with a result complement; the complement shows the outcome. Here the blank takes 懂 to fit the sentence."
+   },
+   {
+    "s": "她把头发剪___了，现在很短。",
+    "a": "短",
+    "o": [
+     "红",
+     "胖",
+     "短",
+     "饿"
+    ],
+    "en": "She cut her hair short, and it is very short now.",
+    "why": "Put 把 before the object, then a verb with a result complement; the complement shows the outcome. Here the blank takes 短 to fit the sentence."
+   },
+   {
+    "s": "他把电脑修___了，现在可以用了。",
+    "a": "好",
+    "o": [
+     "过",
+     "着",
+     "得",
+     "好"
+    ],
+    "en": "He fixed the computer, and it can be used now.",
+    "why": "Put 把 before the object, then a verb with a result complement; the complement shows the outcome. Here the blank takes 好 to fit the sentence."
+   }
+  ],
+  "ba-place-destination": [
+   {
+    "s": "我把钥匙放___书包里了。",
+    "a": "在",
+    "o": [
+     "给",
+     "跟",
+     "在",
+     "对"
+    ],
+    "en": "I put the keys in my bag.",
+    "why": "After 把 plus the object, the verb needs 在 or 到 and a place to show where the object ends up. Here the blank takes 在 to fit the sentence."
+   },
+   {
+    "s": "请把这些书带___学校去。",
+    "a": "到",
+    "o": [
+     "给",
+     "到",
+     "跟",
+     "对"
+    ],
+    "en": "Please take these books to school.",
+    "why": "After 把 plus the object, the verb needs 在 or 到 and a place to show where the object ends up. Here the blank takes 到 to fit the sentence."
+   },
+   {
+    "s": "他把车停___门口了。",
+    "a": "在",
+    "o": [
+     "给",
+     "向",
+     "从",
+     "在"
+    ],
+    "en": "He parked the car at the entrance.",
+    "why": "After 把 plus the object, the verb needs 在 or 到 and a place to show where the object ends up. Here the blank takes 在 to fit the sentence."
+   },
+   {
+    "s": "妈妈把孩子送___学校门口。",
+    "a": "到",
+    "o": [
+     "跟",
+     "对",
+     "到",
+     "和"
+    ],
+    "en": "Mom took the child to the school gate.",
+    "why": "After 把 plus the object, the verb needs 在 or 到 and a place to show where the object ends up. Here the blank takes 到 to fit the sentence."
+   },
+   {
+    "s": "服务员把菜端___桌子上。",
+    "a": "在",
+    "o": [
+     "在",
+     "和",
+     "对",
+     "向"
+    ],
+    "en": "The waiter set the dishes on the table.",
+    "why": "After 把 plus the object, the verb needs 在 or 到 and a place to show where the object ends up. Here the blank takes 在 to fit the sentence."
+   },
+   {
+    "s": "请你把行李___到三楼去。",
+    "a": "搬",
+    "o": [
+     "问",
+     "笑",
+     "想",
+     "搬"
+    ],
+    "en": "Please carry the luggage up to the third floor.",
+    "why": "After 把 plus the object, the verb needs 在 or 到 and a place to show where the object ends up. Here the blank takes 搬 to fit the sentence."
+   },
+   {
+    "s": "他把画挂___墙上了，很好看。",
+    "a": "在",
+    "o": [
+     "往",
+     "在",
+     "对",
+     "和"
+    ],
+    "en": "He hung the painting on the wall, and it looks nice.",
+    "why": "After 把 plus the object, the verb needs 在 or 到 and a place to show where the object ends up. Here the blank takes 在 to fit the sentence."
+   },
+   {
+    "s": "我想把这些东西寄___国外。",
+    "a": "到",
+    "o": [
+     "给",
+     "对",
+     "到",
+     "跟"
+    ],
+    "en": "I want to send these things abroad.",
+    "why": "After 把 plus the object, the verb needs 在 or 到 and a place to show where the object ends up. Here the blank takes 到 to fit the sentence."
+   },
+   {
+    "s": "她把花___在桌子上，房间更漂亮了。",
+    "a": "放",
+    "o": [
+     "说",
+     "想",
+     "去",
+     "放"
+    ],
+    "en": "She put the flowers on the table, and the room looks prettier.",
+    "why": "After 把 plus the object, the verb needs 在 or 到 and a place to show where the object ends up. Here the blank takes 放 to fit the sentence."
+   },
+   {
+    "s": "老师把我们带___公园去玩。",
+    "a": "到",
+    "o": [
+     "到",
+     "给",
+     "跟",
+     "对"
+    ],
+    "en": "The teacher took us to the park to play.",
+    "why": "After 把 plus the object, the verb needs 在 or 到 and a place to show where the object ends up. Here the blank takes 到 to fit the sentence."
+   }
+  ],
+  "ba-give-transfer": [
+   {
+    "s": "请把这封信交___王老师。",
+    "a": "给",
+    "o": [
+     "在",
+     "给",
+     "跟",
+     "和"
+    ],
+    "en": "Please hand this letter to Teacher Wang.",
+    "why": "Use 把 with the object, then a verb of giving plus 给 and the receiver to show who gets the thing. Here the blank takes 给 to fit the sentence."
+   },
+   {
+    "s": "他把自行车借___我了。",
+    "a": "给",
+    "o": [
+     "在",
+     "和",
+     "对",
+     "给"
+    ],
+    "en": "He lent his bicycle to me.",
+    "why": "Use 把 with the object, then a verb of giving plus 给 and the receiver to show who gets the thing. Here the blank takes 给 to fit the sentence."
+   },
+   {
+    "s": "她把生日礼物送___妈妈了。",
+    "a": "给",
+    "o": [
+     "对",
+     "向",
+     "给",
+     "往"
+    ],
+    "en": "She gave the birthday present to her mother.",
+    "why": "Use 把 with the object, then a verb of giving plus 给 and the receiver to show who gets the thing. Here the blank takes 给 to fit the sentence."
+   },
+   {
+    "s": "妈妈___做好的饭菜端给了客人。",
+    "a": "把",
+    "o": [
+     "把",
+     "被",
+     "让",
+     "对"
+    ],
+    "en": "Mom served the dishes she had cooked to the guests.",
+    "why": "Use 把 with the object, then a verb of giving plus 给 and the receiver to show who gets the thing. Here the blank takes 把 to fit the sentence."
+   },
+   {
+    "s": "老板把钱还___了那位老人。",
+    "a": "给",
+    "o": [
+     "在",
+     "到",
+     "和",
+     "给"
+    ],
+    "en": "The boss returned the money to that old man.",
+    "why": "Use 把 with the object, then a verb of giving plus 给 and the receiver to show who gets the thing. Here the blank takes 给 to fit the sentence."
+   },
+   {
+    "s": "他把那张照片发___了我。",
+    "a": "给",
+    "o": [
+     "在",
+     "给",
+     "和",
+     "对"
+    ],
+    "en": "He sent that photo to me.",
+    "why": "Use 把 with the object, then a verb of giving plus 给 and the receiver to show who gets the thing. Here the blank takes 给 to fit the sentence."
+   },
+   {
+    "s": "我已经把包裹___给奶奶了。",
+    "a": "寄",
+    "o": [
+     "洗",
+     "笑",
+     "寄",
+     "哭"
+    ],
+    "en": "I have already mailed the package to grandma.",
+    "why": "Use 把 with the object, then a verb of giving plus 给 and the receiver to show who gets the thing. Here the blank takes 寄 to fit the sentence."
+   },
+   {
+    "s": "小王___那台旧手机卖给了同学。",
+    "a": "把",
+    "o": [
+     "被",
+     "让",
+     "对",
+     "把"
+    ],
+    "en": "Xiao Wang sold that old phone to a classmate.",
+    "why": "Use 把 with the object, then a verb of giving plus 给 and the receiver to show who gets the thing. Here the blank takes 把 to fit the sentence."
+   },
+   {
+    "s": "请你把这个消息转告___他。",
+    "a": "给",
+    "o": [
+     "给",
+     "在",
+     "和",
+     "对"
+    ],
+    "en": "Please pass this news on to him.",
+    "why": "Use 把 with the object, then a verb of giving plus 给 and the receiver to show who gets the thing. Here the blank takes 给 to fit the sentence."
+   },
+   {
+    "s": "请把盐___给我，谢谢。",
+    "a": "递",
+    "o": [
+     "洗",
+     "笑",
+     "递",
+     "睡"
+    ],
+    "en": "Please pass me the salt, thank you.",
+    "why": "Use 把 with the object, then a verb of giving plus 给 and the receiver to show who gets the thing. Here the blank takes 递 to fit the sentence."
+   }
+  ],
+  "ba-negation-position": [
+   {
+    "s": "昨天我___把手机带来，所以没法给你拍照。",
+    "a": "没",
+    "o": [
+     "别",
+     "很",
+     "太",
+     "没"
+    ],
+    "en": "I did not bring my phone yesterday, so I could not take photos for you.",
+    "why": "Put the negative word before 把, not before the verb, so the whole 把 phrase is negated. Here the blank takes 没 to fit the sentence."
+   },
+   {
+    "s": "请你千万___把这件事告诉别人。",
+    "a": "别",
+    "o": [
+     "没",
+     "很",
+     "别",
+     "太"
+    ],
+    "en": "Please do not tell anyone about this, whatever you do.",
+    "why": "Put the negative word before 把, not before the verb, so the whole 把 phrase is negated. Here the blank takes 别 to fit the sentence."
+   },
+   {
+    "s": "我保证___把秘密告诉别人。",
+    "a": "不",
+    "o": [
+     "不",
+     "没",
+     "别",
+     "很"
+    ],
+    "en": "I promise I will not tell the secret to anyone.",
+    "why": "Put the negative word before 把, not before the verb, so the whole 把 phrase is negated. Here the blank takes 不 to fit the sentence."
+   },
+   {
+    "s": "我从来___把别人的东西弄丢过。",
+    "a": "没",
+    "o": [
+     "不",
+     "别",
+     "很",
+     "没"
+    ],
+    "en": "I have never lost other people's things.",
+    "why": "Put the negative word before 把, not before the verb, so the whole 把 phrase is negated. Here the blank takes 没 to fit the sentence."
+   },
+   {
+    "s": "请___把窗户打开，我怕冷。",
+    "a": "别",
+    "o": [
+     "没",
+     "别",
+     "很",
+     "太"
+    ],
+    "en": "Please do not open the window, because I feel cold easily.",
+    "why": "Put the negative word before 把, not before the verb, so the whole 把 phrase is negated. Here the blank takes 别 to fit the sentence."
+   },
+   {
+    "s": "他生病了，今天___把作业交上来。",
+    "a": "没",
+    "o": [
+     "别",
+     "很",
+     "没",
+     "太"
+    ],
+    "en": "He is sick and did not hand in his homework today.",
+    "why": "Put the negative word before 把, not before the verb, so the whole 把 phrase is negated. Here the blank takes 没 to fit the sentence."
+   },
+   {
+    "s": "路上堵车，所以她___把东西送到。",
+    "a": "没",
+    "o": [
+     "别",
+     "很",
+     "太",
+     "没"
+    ],
+    "en": "There was a traffic jam, so she did not deliver the things.",
+    "why": "Put the negative word before 把, not before the verb, so the whole 把 phrase is negated. Here the blank takes 没 to fit the sentence."
+   },
+   {
+    "s": "昨天的会上，大家都___把这个问题放在心上。",
+    "a": "没",
+    "o": [
+     "没",
+     "别",
+     "很",
+     "太"
+    ],
+    "en": "At yesterday's meeting, nobody took this problem to heart.",
+    "why": "Put the negative word before 把, not before the verb, so the whole 把 phrase is negated. Here the blank takes 没 to fit the sentence."
+   },
+   {
+    "s": "孩子们，___把房间弄乱了！",
+    "a": "别",
+    "o": [
+     "没",
+     "很",
+     "别",
+     "太"
+    ],
+    "en": "Children, do not make the room messy!",
+    "why": "Put the negative word before 把, not before the verb, so the whole 把 phrase is negated. Here the blank takes 别 to fit the sentence."
+   },
+   {
+    "s": "请你们___把垃圾扔在地上。",
+    "a": "别",
+    "o": [
+     "没",
+     "别",
+     "很",
+     "太"
+    ],
+    "en": "Please do not throw rubbish on the ground.",
+    "why": "Put the negative word before 把, not before the verb, so the whole 把 phrase is negated. Here the blank takes 别 to fit the sentence."
+   }
+  ],
+  "bei-passive-agent": [
+   {
+    "s": "我的蛋糕___妹妹吃了。",
+    "a": "被",
+    "o": [
+     "把",
+     "对",
+     "被",
+     "和"
+    ],
+    "en": "My cake was eaten by my younger sister.",
+    "why": "被 comes before the doer and marks the receiver as the one affected; the verb then needs a result. Here the blank takes 被 to fit the sentence."
+   },
+   {
+    "s": "小狗被邻居___走了。",
+    "a": "带",
+    "o": [
+     "带",
+     "想",
+     "吃",
+     "笑"
+    ],
+    "en": "The puppy was taken away by the neighbor.",
+    "why": "被 comes before the doer and marks the receiver as the one affected; the verb then needs a result. Here the blank takes 带 to fit the sentence."
+   },
+   {
+    "s": "那个花瓶___孩子打碎了。",
+    "a": "被",
+    "o": [
+     "把",
+     "向",
+     "对",
+     "被"
+    ],
+    "en": "That vase was broken by the child.",
+    "why": "被 comes before the doer and marks the receiver as the one affected; the verb then needs a result. Here the blank takes 被 to fit the sentence."
+   },
+   {
+    "s": "他的手机被小偷___了。",
+    "a": "偷走",
+    "o": [
+     "想念",
+     "偷走",
+     "喜欢",
+     "学会"
+    ],
+    "en": "His phone was stolen by a thief.",
+    "why": "被 comes before the doer and marks the receiver as the one affected; the verb then needs a result. Here the blank takes 偷走 to fit the sentence."
+   },
+   {
+    "s": "我们的计划被老板___了。",
+    "a": "否定",
+    "o": [
+     "出发",
+     "睡觉",
+     "否定",
+     "学习"
+    ],
+    "en": "Our plan was rejected by the boss.",
+    "why": "被 comes before the doer and marks the receiver as the one affected; the verb then needs a result. Here the blank takes 否定 to fit the sentence."
+   },
+   {
+    "s": "这本书被很多人___过。",
+    "a": "看",
+    "o": [
+     "睡",
+     "跑",
+     "笑",
+     "看"
+    ],
+    "en": "This book has been read by many people.",
+    "why": "被 comes before the doer and marks the receiver as the one affected; the verb then needs a result. Here the blank takes 看 to fit the sentence."
+   },
+   {
+    "s": "小鸟被孩子们___跑了。",
+    "a": "吓",
+    "o": [
+     "吓",
+     "请",
+     "爱",
+     "买"
+    ],
+    "en": "The bird was scared away by the children.",
+    "why": "被 comes before the doer and marks the receiver as the one affected; the verb then needs a result. Here the blank takes 吓 to fit the sentence."
+   },
+   {
+    "s": "他的自行车___小李骑走了。",
+    "a": "被",
+    "o": [
+     "把",
+     "往",
+     "被",
+     "向"
+    ],
+    "en": "His bicycle was ridden away by Xiao Li.",
+    "why": "被 comes before the doer and marks the receiver as the one affected; the verb then needs a result. Here the blank takes 被 to fit the sentence."
+   },
+   {
+    "s": "窗户是被风___开的。",
+    "a": "吹",
+    "o": [
+     "看",
+     "吹",
+     "写",
+     "买"
+    ],
+    "en": "The window was blown open by the wind.",
+    "why": "被 comes before the doer and marks the receiver as the one affected; the verb then needs a result. Here the blank takes 吹 to fit the sentence."
+   },
+   {
+    "s": "我的作业被老师___了。",
+    "a": "表扬",
+    "o": [
+     "喝",
+     "洗",
+     "坐",
+     "表扬"
+    ],
+    "en": "My homework was praised by the teacher.",
+    "why": "被 comes before the doer and marks the receiver as the one affected; the verb then needs a result. Here the blank takes 表扬 to fit the sentence."
+   }
+  ],
+  "bei-passive-no-agent": [
+   {
+    "s": "他的自行车___偷了。",
+    "a": "被",
+    "o": [
+     "被",
+     "把",
+     "对",
+     "向"
+    ],
+    "en": "His bicycle was stolen.",
+    "why": "被 can go straight before the verb when the doer is unknown or unimportant; add a result or 了. Here the blank takes 被 to fit the sentence."
+   },
+   {
+    "s": "门口的树被___了。",
+    "a": "砍",
+    "o": [
+     "去",
+     "爱",
+     "等",
+     "砍"
+    ],
+    "en": "The tree at the door was cut down.",
+    "why": "被 can go straight before the verb when the doer is unknown or unimportant; add a result or 了. Here the blank takes 砍 to fit the sentence."
+   },
+   {
+    "s": "我的电脑被___坏了，得送去修。",
+    "a": "弄",
+    "o": [
+     "说",
+     "弄",
+     "想",
+     "看"
+    ],
+    "en": "My computer got broken and has to be sent for repair.",
+    "why": "被 can go straight before the verb when the doer is unknown or unimportant; add a result or 了. Here the blank takes 弄 to fit the sentence."
+   },
+   {
+    "s": "昨天的会议被___了。",
+    "a": "取消",
+    "o": [
+     "喜欢",
+     "认识",
+     "取消",
+     "散步"
+    ],
+    "en": "Yesterday's meeting was cancelled.",
+    "why": "被 can go straight before the verb when the doer is unknown or unimportant; add a result or 了. Here the blank takes 取消 to fit the sentence."
+   },
+   {
+    "s": "那条新裙子被___了一个洞。",
+    "a": "烧",
+    "o": [
+     "想",
+     "喝",
+     "住",
+     "烧"
+    ],
+    "en": "A hole was burned in that new skirt.",
+    "why": "被 can go straight before the verb when the doer is unknown or unimportant; add a result or 了. Here the blank takes 烧 to fit the sentence."
+   },
+   {
+    "s": "他___骗了，损失了不少钱。",
+    "a": "被",
+    "o": [
+     "被",
+     "把",
+     "对",
+     "跟"
+    ],
+    "en": "He was cheated and lost quite a lot of money.",
+    "why": "被 can go straight before the verb when the doer is unknown or unimportant; add a result or 了. Here the blank takes 被 to fit the sentence."
+   },
+   {
+    "s": "灯被___了，房间一下子黑了。",
+    "a": "关",
+    "o": [
+     "穿",
+     "写",
+     "关",
+     "买"
+    ],
+    "en": "The light was turned off, and the room suddenly went dark.",
+    "why": "被 can go straight before the verb when the doer is unknown or unimportant; add a result or 了. Here the blank takes 关 to fit the sentence."
+   },
+   {
+    "s": "我的书包被人拿___了。",
+    "a": "走",
+    "o": [
+     "住",
+     "走",
+     "睡",
+     "笑"
+    ],
+    "en": "My schoolbag was taken away by someone.",
+    "why": "被 can go straight before the verb when the doer is unknown or unimportant; add a result or 了. Here the blank takes 走 to fit the sentence."
+   },
+   {
+    "s": "这个秘密终于被___了。",
+    "a": "发现",
+    "o": [
+     "发明",
+     "发展",
+     "发烧",
+     "发现"
+    ],
+    "en": "This secret was finally discovered.",
+    "why": "被 can go straight before the verb when the doer is unknown or unimportant; add a result or 了. Here the blank takes 发现 to fit the sentence."
+   },
+   {
+    "s": "她的话被大家___了。",
+    "a": "误会",
+    "o": [
+     "出发",
+     "洗澡",
+     "误会",
+     "跑步"
+    ],
+    "en": "Her words were misunderstood by everyone.",
+    "why": "被 can go straight before the verb when the doer is unknown or unimportant; add a result or 了. Here the blank takes 误会 to fit the sentence."
+   }
+  ],
+  "bei-negation": [
+   {
+    "s": "这个问题还___被解决。",
+    "a": "没",
+    "o": [
+     "别",
+     "很",
+     "太",
+     "没"
+    ],
+    "en": "This problem has not been solved yet.",
+    "why": "Put 没 or 不 before 被, not after it, to say the thing was not affected. Here the blank takes 没 to fit the sentence."
+   },
+   {
+    "s": "他从来没被困难吓倒___。",
+    "a": "过",
+    "o": [
+     "着",
+     "过",
+     "起",
+     "的"
+    ],
+    "en": "He has never been frightened by difficulties.",
+    "why": "Put 没 or 不 before 被, not after it, to say the thing was not affected. Here the blank takes 过 to fit the sentence."
+   },
+   {
+    "s": "孩子们___被雨淋湿，因为他们带了伞。",
+    "a": "没",
+    "o": [
+     "别",
+     "很",
+     "没",
+     "都"
+    ],
+    "en": "The children did not get wet in the rain because they had umbrellas.",
+    "why": "Put 没 or 不 before 被, not after it, to say the thing was not affected. Here the blank takes 没 to fit the sentence."
+   },
+   {
+    "s": "千万___被他骗了。",
+    "a": "别",
+    "o": [
+     "没",
+     "很",
+     "太",
+     "别"
+    ],
+    "en": "Whatever you do, do not be fooled by him.",
+    "why": "Put 没 or 不 before 被, not after it, to say the thing was not affected. Here the blank takes 别 to fit the sentence."
+   },
+   {
+    "s": "他的建议___被老板接受。",
+    "a": "没",
+    "o": [
+     "没",
+     "别",
+     "很",
+     "太"
+    ],
+    "en": "His suggestion was not accepted by the boss.",
+    "why": "Put 没 or 不 before 被, not after it, to say the thing was not affected. Here the blank takes 没 to fit the sentence."
+   },
+   {
+    "s": "衣服___被雨淋湿，还是干的。",
+    "a": "没",
+    "o": [
+     "别",
+     "很",
+     "没",
+     "真"
+    ],
+    "en": "The clothes did not get wet in the rain and are still dry.",
+    "why": "Put 没 or 不 before 被, not after it, to say the thing was not affected. Here the blank takes 没 to fit the sentence."
+   },
+   {
+    "s": "这个房间好像一直___被打扫过。",
+    "a": "没",
+    "o": [
+     "别",
+     "没",
+     "很",
+     "真"
+    ],
+    "en": "This room seems never to have been cleaned.",
+    "why": "Put 没 or 不 before 被, not after it, to say the thing was not affected. Here the blank takes 没 to fit the sentence."
+   },
+   {
+    "s": "小心点，___被他发现了。",
+    "a": "别",
+    "o": [
+     "没",
+     "很",
+     "真",
+     "别"
+    ],
+    "en": "Be careful, and do not let him find out.",
+    "why": "Put 没 or 不 before 被, not after it, to say the thing was not affected. Here the blank takes 别 to fit the sentence."
+   },
+   {
+    "s": "比赛的结果没___被公布。",
+    "a": "有",
+    "o": [
+     "过",
+     "着",
+     "有",
+     "的"
+    ],
+    "en": "The result of the competition has not been announced.",
+    "why": "Put 没 or 不 before 被, not after it, to say the thing was not affected. Here the blank takes 有 to fit the sentence."
+   },
+   {
+    "s": "你的错误没被老师发现，真___运。",
+    "a": "幸",
+    "o": [
+     "幸",
+     "难",
+     "坏",
+     "累"
+    ],
+    "en": "Your mistake was not noticed by the teacher, which is really lucky.",
+    "why": "Put 没 or 不 before 被, not after it, to say the thing was not affected. Here the blank takes 幸 to fit the sentence."
+   }
+  ],
+  "rang-jiao-passive": [
+   {
+    "s": "我的雨伞___人拿走了。",
+    "a": "让",
+    "o": [
+     "把",
+     "让",
+     "往",
+     "向"
+    ],
+    "en": "Someone took my umbrella away.",
+    "why": "In spoken Chinese, 让 or 叫 can replace 被, but the doer must always be named right after it. Here the blank takes 让 to fit the sentence."
+   },
+   {
+    "s": "他的手机___小偷偷走了。",
+    "a": "叫",
+    "o": [
+     "把",
+     "往",
+     "叫",
+     "向"
+    ],
+    "en": "His phone was stolen by a thief.",
+    "why": "In spoken Chinese, 让 or 叫 can replace 被, but the doer must always be named right after it. Here the blank takes 叫 to fit the sentence."
+   },
+   {
+    "s": "蛋糕让弟弟___光了。",
+    "a": "吃",
+    "o": [
+     "睡",
+     "看",
+     "笑",
+     "吃"
+    ],
+    "en": "My younger brother ate up the cake.",
+    "why": "In spoken Chinese, 让 or 叫 can replace 被, but the doer must always be named right after it. Here the blank takes 吃 to fit the sentence."
+   },
+   {
+    "s": "我的作业___风吹走了。",
+    "a": "让",
+    "o": [
+     "让",
+     "把",
+     "对",
+     "向"
+    ],
+    "en": "My homework was blown away by the wind.",
+    "why": "In spoken Chinese, 让 or 叫 can replace 被, but the doer must always be named right after it. Here the blank takes 让 to fit the sentence."
+   },
+   {
+    "s": "衣服___雨淋湿了。",
+    "a": "叫",
+    "o": [
+     "把",
+     "对",
+     "叫",
+     "向"
+    ],
+    "en": "The clothes got soaked by the rain.",
+    "why": "In spoken Chinese, 让 or 叫 can replace 被, but the doer must always be named right after it. Here the blank takes 叫 to fit the sentence."
+   },
+   {
+    "s": "他叫老师___了一顿。",
+    "a": "批评",
+    "o": [
+     "吃饭",
+     "批评",
+     "回答",
+     "参加"
+    ],
+    "en": "He got a scolding from the teacher.",
+    "why": "In spoken Chinese, 让 or 叫 can replace 被, but the doer must always be named right after it. Here the blank takes 批评 to fit the sentence."
+   },
+   {
+    "s": "我的座位___别人占了。",
+    "a": "让",
+    "o": [
+     "把",
+     "往",
+     "向",
+     "让"
+    ],
+    "en": "My seat was taken by someone else.",
+    "why": "In spoken Chinese, 让 or 叫 can replace 被, but the doer must always be named right after it. Here the blank takes 让 to fit the sentence."
+   },
+   {
+    "s": "窗户让大风___开了。",
+    "a": "吹",
+    "o": [
+     "看",
+     "说",
+     "吹",
+     "想"
+    ],
+    "en": "The window was blown open by the strong wind.",
+    "why": "In spoken Chinese, 让 or 叫 can replace 被, but the doer must always be named right after it. Here the blank takes 吹 to fit the sentence."
+   },
+   {
+    "s": "那只猫叫车___了。",
+    "a": "撞",
+    "o": [
+     "撞",
+     "爱",
+     "问",
+     "写"
+    ],
+    "en": "That cat was hit by a car.",
+    "why": "In spoken Chinese, 让 or 叫 can replace 被, but the doer must always be named right after it. Here the blank takes 撞 to fit the sentence."
+   },
+   {
+    "s": "我的杯子叫孩子___碎了。",
+    "a": "摔",
+    "o": [
+     "想",
+     "等",
+     "看",
+     "摔"
+    ],
+    "en": "My cup was dropped and smashed by the child.",
+    "why": "In spoken Chinese, 让 or 叫 can replace 被, but the doer must always be named right after it. Here the blank takes 摔 to fit the sentence."
+   }
+  ],
+  "directional-chu-lai": [
+   {
+    "s": "他从抽屉里拿___一支笔来。",
+    "a": "出",
+    "o": [
+     "上",
+     "下",
+     "出",
+     "进"
+    ],
+    "en": "He took a pen out of the drawer.",
+    "why": "Add 出 after the verb for moving out of a place, and use 来 or 去 for the direction toward or away from the speaker. Here the blank takes 出 to fit the sentence."
+   },
+   {
+    "s": "你的手机响了，快从包里拿___来。",
+    "a": "出",
+    "o": [
+     "进",
+     "上",
+     "下",
+     "出"
+    ],
+    "en": "Your phone is ringing, so quickly take it out of your bag.",
+    "why": "Add 出 after the verb for moving out of a place, and use 来 or 去 for the direction toward or away from the speaker. Here the blank takes 出 to fit the sentence."
+   },
+   {
+    "s": "他想了很久，终于想___了办法。",
+    "a": "出",
+    "o": [
+     "出",
+     "上",
+     "下",
+     "进"
+    ],
+    "en": "He thought for a long time and finally came up with a solution.",
+    "why": "Add 出 after the verb for moving out of a place, and use 来 or 去 for the direction toward or away from the speaker. Here the blank takes 出 to fit the sentence."
+   },
+   {
+    "s": "我听___来了，那是我姐姐的声音。",
+    "a": "出",
+    "o": [
+     "进",
+     "上",
+     "出",
+     "下"
+    ],
+    "en": "I can tell that it is my older sister's voice.",
+    "why": "Add 出 after the verb for moving out of a place, and use 来 or 去 for the direction toward or away from the speaker. Here the blank takes 出 to fit the sentence."
+   },
+   {
+    "s": "他从包里拿出一本书___，放在我面前。",
+    "a": "来",
+    "o": [
+     "去",
+     "来",
+     "着",
+     "过"
+    ],
+    "en": "He took a book out of his bag and put it in front of me.",
+    "why": "Add 出 after the verb for moving out of a place, and use 来 or 去 for the direction toward or away from the speaker. Here the blank takes 来 to fit the sentence."
+   },
+   {
+    "s": "垃圾太多了，快把它们扔___吧。",
+    "a": "出去",
+    "o": [
+     "出来",
+     "进来",
+     "回来",
+     "出去"
+    ],
+    "en": "There is too much rubbish, so quickly throw it out.",
+    "why": "Add 出 after the verb for moving out of a place, and use 来 or 去 for the direction toward or away from the speaker. Here the blank takes 出去 to fit the sentence."
+   },
+   {
+    "s": "妈妈从厨房里端___一盘菜来。",
+    "a": "出",
+    "o": [
+     "进",
+     "开",
+     "出",
+     "住"
+    ],
+    "en": "Mom brought a plate of food out from the kitchen.",
+    "why": "Add 出 after the verb for moving out of a place, and use 来 or 去 for the direction toward or away from the speaker. Here the blank takes 出 to fit the sentence."
+   },
+   {
+    "s": "他笑得说不___话来。",
+    "a": "出",
+    "o": [
+     "出",
+     "上",
+     "下",
+     "进"
+    ],
+    "en": "He laughed so hard that he could not speak.",
+    "why": "Add 出 after the verb for moving out of a place, and use 来 or 去 for the direction toward or away from the speaker. Here the blank takes 出 to fit the sentence."
+   },
+   {
+    "s": "我一眼就认___他来了。",
+    "a": "出",
+    "o": [
+     "上",
+     "下",
+     "进",
+     "出"
+    ],
+    "en": "I recognized him at a glance.",
+    "why": "Add 出 after the verb for moving out of a place, and use 来 or 去 for the direction toward or away from the speaker. Here the blank takes 出 to fit the sentence."
+   },
+   {
+    "s": "笼子打开了，小鸟一下子飞___去了。",
+    "a": "出",
+    "o": [
+     "进",
+     "出",
+     "到",
+     "开"
+    ],
+    "en": "The cage was opened, and the bird suddenly flew out.",
+    "why": "Add 出 after the verb for moving out of a place, and use 来 or 去 for the direction toward or away from the speaker. Here the blank takes 出 to fit the sentence."
+   }
+  ],
+  "directional-shang-qu": [
+   {
+    "s": "我在一楼等他，他从二楼走___楼来了。",
+    "a": "下",
+    "o": [
+     "上",
+     "过",
+     "开",
+     "下"
+    ],
+    "en": "I was waiting for him on the first floor, and he came down from the second floor.",
+    "why": "Put 上 or 下 after the verb, then the place, then 来 or 去 to show climbing or descending toward or away from the speaker. Here the blank takes 下 to fit the sentence."
+   },
+   {
+    "s": "山顶的风景真美，我们慢慢爬___山顶去吧。",
+    "a": "上",
+    "o": [
+     "上",
+     "下",
+     "进",
+     "出"
+    ],
+    "en": "The view from the mountaintop is beautiful, so let us slowly climb up there.",
+    "why": "Put 上 or 下 after the verb, then the place, then 来 or 去 to show climbing or descending toward or away from the speaker. Here the blank takes 上 to fit the sentence."
+   },
+   {
+    "s": "小猫从树上跳___来了。",
+    "a": "下",
+    "o": [
+     "上",
+     "进",
+     "下",
+     "开"
+    ],
+    "en": "The kitten jumped down from the tree.",
+    "why": "Put 上 or 下 after the verb, then the place, then 来 or 去 to show climbing or descending toward or away from the speaker. Here the blank takes 下 to fit the sentence."
+   },
+   {
+    "s": "请你们走___楼去，二楼有一个会议室。",
+    "a": "上",
+    "o": [
+     "下",
+     "上",
+     "出",
+     "进"
+    ],
+    "en": "Please go up the stairs, because there is a meeting room on the second floor.",
+    "why": "Put 上 or 下 after the verb, then the place, then 来 or 去 to show climbing or descending toward or away from the speaker. Here the blank takes 上 to fit the sentence."
+   },
+   {
+    "s": "他把箱子搬___三楼去了。",
+    "a": "上",
+    "o": [
+     "下",
+     "开",
+     "过",
+     "上"
+    ],
+    "en": "He carried the box up to the third floor.",
+    "why": "Put 上 or 下 after the verb, then the place, then 来 or 去 to show climbing or descending toward or away from the speaker. Here the blank takes 上 to fit the sentence."
+   },
+   {
+    "s": "吃完早饭，孩子们从房间里跑___楼去院子里玩了。",
+    "a": "下",
+    "o": [
+     "上",
+     "过",
+     "下",
+     "开"
+    ],
+    "en": "After breakfast, the children ran downstairs from their room to play in the yard.",
+    "why": "Put 上 or 下 after the verb, then the place, then 来 or 去 to show climbing or descending toward or away from the speaker. Here the blank takes 下 to fit the sentence."
+   },
+   {
+    "s": "飞机慢慢地飞___天空去了。",
+    "a": "上",
+    "o": [
+     "上",
+     "下",
+     "回",
+     "出"
+    ],
+    "en": "The plane slowly flew up into the sky.",
+    "why": "Put 上 or 下 after the verb, then the place, then 来 or 去 to show climbing or descending toward or away from the speaker. Here the blank takes 上 to fit the sentence."
+   },
+   {
+    "s": "大家鼓掌欢迎，他慢慢走___台去，开始讲话。",
+    "a": "上",
+    "o": [
+     "下",
+     "进",
+     "回",
+     "上"
+    ],
+    "en": "Everyone applauded to welcome him, and he slowly walked onto the stage and began to speak.",
+    "why": "Put 上 or 下 after the verb, then the place, then 来 or 去 to show climbing or descending toward or away from the speaker. Here the blank takes 上 to fit the sentence."
+   },
+   {
+    "s": "太阳落山了，我们快点走___山来吧。",
+    "a": "下",
+    "o": [
+     "上",
+     "下",
+     "出",
+     "进"
+    ],
+    "en": "The sun is setting, so let us hurry down the mountain.",
+    "why": "Put 上 or 下 after the verb, then the place, then 来 or 去 to show climbing or descending toward or away from the speaker. Here the blank takes 下 to fit the sentence."
+   },
+   {
+    "s": "汽车慢慢地开___山来，停在了村口。",
+    "a": "下",
+    "o": [
+     "上",
+     "进",
+     "下",
+     "出"
+    ],
+    "en": "The car slowly drove down the mountain and stopped at the village entrance.",
+    "why": "Put 上 or 下 after the verb, then the place, then 来 or 去 to show climbing or descending toward or away from the speaker. Here the blank takes 下 to fit the sentence."
+   }
+  ],
+  "qilai-start": [
+   {
+    "s": "听到这个好消息，她高兴得跳___了。",
+    "a": "起来",
+    "o": [
+     "起来",
+     "下去",
+     "出来",
+     "过去"
+    ],
+    "en": "Hearing the good news, she was so happy that she began to jump around.",
+    "why": "起来 after a verb or adjective shows that an action or state has just begun. Here the blank takes 起来 to fit the sentence."
+   },
+   {
+    "s": "天气一冷，我就咳嗽___了。",
+    "a": "起来",
+    "o": [
+     "下去",
+     "出来",
+     "起来",
+     "过去"
+    ],
+    "en": "As soon as the weather turned cold, I started to cough.",
+    "why": "起来 after a verb or adjective shows that an action or state has just begun. Here the blank takes 起来 to fit the sentence."
+   },
+   {
+    "s": "雨突然下___了，我们赶紧回家。",
+    "a": "起来",
+    "o": [
+     "下去",
+     "起来",
+     "出来",
+     "过去"
+    ],
+    "en": "It suddenly started to rain, so we hurried home.",
+    "why": "起来 after a verb or adjective shows that an action or state has just begun. Here the blank takes 起来 to fit the sentence."
+   },
+   {
+    "s": "他们两个人一见面就吵___了。",
+    "a": "起来",
+    "o": [
+     "下去",
+     "出来",
+     "过去",
+     "起来"
+    ],
+    "en": "As soon as the two of them met, they began to quarrel.",
+    "why": "起来 after a verb or adjective shows that an action or state has just begun. Here the blank takes 起来 to fit the sentence."
+   },
+   {
+    "s": "大家听了这个笑话，都笑___来了。",
+    "a": "起",
+    "o": [
+     "下",
+     "上",
+     "起",
+     "进"
+    ],
+    "en": "After hearing this joke, everyone started to laugh.",
+    "why": "起来 after a verb or adjective shows that an action or state has just begun. Here the blank takes 起 to fit the sentence."
+   },
+   {
+    "s": "他一看到我，就哭___了。",
+    "a": "起来",
+    "o": [
+     "起来",
+     "出去",
+     "下来",
+     "上去"
+    ],
+    "en": "As soon as he saw me, he began to cry.",
+    "why": "起来 after a verb or adjective shows that an action or state has just begun. Here the blank takes 起来 to fit the sentence."
+   },
+   {
+    "s": "春天到了，天气暖和___了。",
+    "a": "起来",
+    "o": [
+     "出去",
+     "下去",
+     "过去",
+     "起来"
+    ],
+    "en": "Spring has come, and the weather is getting warmer.",
+    "why": "起来 after a verb or adjective shows that an action or state has just begun. Here the blank takes 起来 to fit the sentence."
+   },
+   {
+    "s": "他一听这个问题就激动___了。",
+    "a": "起来",
+    "o": [
+     "出去",
+     "起来",
+     "下去",
+     "过去"
+    ],
+    "en": "As soon as he heard this question, he became excited.",
+    "why": "起来 after a verb or adjective shows that an action or state has just begun. Here the blank takes 起来 to fit the sentence."
+   },
+   {
+    "s": "他一进门，大家就唱___歌来。",
+    "a": "起",
+    "o": [
+     "下",
+     "进",
+     "起",
+     "去"
+    ],
+    "en": "As soon as he came in, everyone began to sing.",
+    "why": "起来 after a verb or adjective shows that an action or state has just begun. Here the blank takes 起 to fit the sentence."
+   },
+   {
+    "s": "房间里的灯突然亮___了。",
+    "a": "起来",
+    "o": [
+     "出来",
+     "下去",
+     "过去",
+     "起来"
+    ],
+    "en": "The lights in the room suddenly came on.",
+    "why": "起来 after a verb or adjective shows that an action or state has just begun. Here the blank takes 起来 to fit the sentence."
+   }
+  ],
+  "kanqilai-judgment": [
+   {
+    "s": "这首歌___起来很轻松，我很喜欢。",
+    "a": "听",
+    "o": [
+     "听",
+     "看",
+     "吃",
+     "闻"
+    ],
+    "en": "This song sounds relaxed, and I like it.",
+    "why": "Use 听 before 起来 to give an impression of how a song sounds to the ear."
+   },
+   {
+    "s": "这件衣服看___很贵，其实不贵。",
+    "a": "起来",
+    "o": [
+     "下去",
+     "起来",
+     "过去",
+     "回来"
+    ],
+    "en": "This piece of clothing looks expensive, but it actually is not.",
+    "why": "Put the sense verb before 起来 and then an adjective to give an impression."
+   },
+   {
+    "s": "妈妈做的汤___起来很香。",
+    "a": "闻",
+    "o": [
+     "听",
+     "写",
+     "闻",
+     "走"
+    ],
+    "en": "Mom's soup smells very fragrant.",
+    "why": "Use 闻 before 起来 to give an impression of a smell."
+   },
+   {
+    "s": "这个苹果吃___很甜。",
+    "a": "起来",
+    "o": [
+     "进去",
+     "下去",
+     "过来",
+     "起来"
+    ],
+    "en": "This apple tastes very sweet.",
+    "why": "Verb plus 起来 and an adjective gives an impression, here from tasting."
+   },
+   {
+    "s": "他的声音___起来很累，是不是病了？",
+    "a": "听",
+    "o": [
+     "吃",
+     "闻",
+     "听",
+     "摸"
+    ],
+    "en": "His voice sounds very tired. Is he sick?",
+    "why": "Use 听 before 起来 for how a voice sounds."
+   },
+   {
+    "s": "天空很黑，看___要下雨了。",
+    "a": "起来",
+    "o": [
+     "起来",
+     "出去",
+     "下去",
+     "过去"
+    ],
+    "en": "The sky is very dark, and it looks like it is going to rain.",
+    "why": "看起来 gives a judgment based on how things look."
+   },
+   {
+    "s": "这个房间看起来很小，住___很舒服。",
+    "a": "起来",
+    "o": [
+     "出来",
+     "下去",
+     "过去",
+     "起来"
+    ],
+    "en": "This room looks small, but it is very comfortable to live in.",
+    "why": "Verb plus 起来 describes the experience of doing the action, here living there."
+   },
+   {
+    "s": "这个问题___起来简单，做起来很难。",
+    "a": "说",
+    "o": [
+     "哭",
+     "说",
+     "跳",
+     "笑"
+    ],
+    "en": "This problem sounds simple when you say it, but it is hard to do.",
+    "why": "说起来 and 做起来 contrast how something sounds with how it really is."
+   },
+   {
+    "s": "你的主意___起来不错，我们试试吧。",
+    "a": "听",
+    "o": [
+     "吃",
+     "听",
+     "闻",
+     "穿"
+    ],
+    "en": "Your idea sounds good, so let us try it.",
+    "why": "Use 听 before 起来 to give an impression of an idea you hear."
+   },
+   {
+    "s": "他今天___很高兴，有什么好事吗？",
+    "a": "看起来",
+    "o": [
+     "看见",
+     "看完",
+     "看起来",
+     "看过"
+    ],
+    "en": "He looks very happy today. Is there any good news?",
+    "why": "Use 看起来 plus an adjective to say how someone seems."
+   }
+  ],
+  "potential-de-bu": [
+   {
+    "s": "字太小了，我看___清楚。",
+    "a": "不",
+    "o": [
+     "不",
+     "没",
+     "别",
+     "被"
+    ],
+    "en": "The characters are too small, so I cannot see them clearly.",
+    "why": "Insert 得 for can or 不 for cannot between the verb and its complement."
+   },
+   {
+    "s": "门太小，这张大桌子搬___进去。",
+    "a": "不",
+    "o": [
+     "没",
+     "不",
+     "别",
+     "把"
+    ],
+    "en": "The door is too small, so this big table cannot be carried in.",
+    "why": "Insert 得 for can or 不 for cannot between the verb and its complement."
+   },
+   {
+    "s": "你听___懂他说的话吗？",
+    "a": "得",
+    "o": [
+     "了",
+     "的",
+     "得",
+     "地"
+    ],
+    "en": "Can you understand what he says?",
+    "why": "Put 得 between 听 and 懂 to ask whether the result can be reached."
+   },
+   {
+    "s": "作业不多，一个小时就做___完。",
+    "a": "得",
+    "o": [
+     "的",
+     "地",
+     "着",
+     "得"
+    ],
+    "en": "There is not much homework, so I can finish it in an hour.",
+    "why": "Insert 得 for can or 不 for cannot between the verb and its complement."
+   },
+   {
+    "s": "山太高了，我爬___上去。",
+    "a": "不",
+    "o": [
+     "没",
+     "别",
+     "不",
+     "被"
+    ],
+    "en": "The mountain is too high, so I cannot climb up it.",
+    "why": "Insert 得 for can or 不 for cannot between the verb and its complement."
+   },
+   {
+    "s": "他的声音很大，我在楼下都听___见。",
+    "a": "得",
+    "o": [
+     "得",
+     "的",
+     "地",
+     "把"
+    ],
+    "en": "His voice is loud, and I can hear it even downstairs.",
+    "why": "Insert 得 for can or 不 for cannot between the verb and its complement."
+   },
+   {
+    "s": "这个字我不认识，所以读___出来。",
+    "a": "不",
+    "o": [
+     "没",
+     "别",
+     "被",
+     "不"
+    ],
+    "en": "I do not know this character, so I cannot read it out.",
+    "why": "Insert 得 for can or 不 for cannot between the verb and its complement."
+   },
+   {
+    "s": "手机没电了，我打___通电话。",
+    "a": "不",
+    "o": [
+     "没",
+     "不",
+     "别",
+     "被"
+    ],
+    "en": "My phone is out of battery, so I cannot make a call.",
+    "why": "Insert 得 for can or 不 for cannot between the verb and its complement."
+   },
+   {
+    "s": "老师说得很慢，大家都听___明白。",
+    "a": "得",
+    "o": [
+     "的",
+     "得",
+     "地",
+     "着"
+    ],
+    "en": "The teacher spoke slowly, so everyone could understand.",
+    "why": "Insert 得 for can or 不 for cannot between the verb and its complement."
+   },
+   {
+    "s": "这么贵的车，我们买___起吗？",
+    "a": "得",
+    "o": [
+     "的",
+     "地",
+     "得",
+     "着"
+    ],
+    "en": "Can we afford such an expensive car?",
+    "why": "得 between 买 and 起 asks whether buying it is within our means."
+   }
+  ],
+  "potential-de-liao": [
+   {
+    "s": "明天有雨，我们可能去___了。",
+    "a": "不",
+    "o": [
+     "不",
+     "没",
+     "别",
+     "未"
+    ],
+    "en": "It will rain tomorrow, so we may not be able to go.",
+    "why": "Add 得了 after a verb for able to, or 不了 for unable to."
+   },
+   {
+    "s": "这个箱子不重，我一个人拿___。",
+    "a": "得了",
+    "o": [
+     "不了",
+     "得了",
+     "不起",
+     "不到"
+    ],
+    "en": "This box is not heavy, so I can carry it by myself.",
+    "why": "Add 得了 after a verb for able to, or 不了 for unable to."
+   },
+   {
+    "s": "太多了，我一个人吃___。",
+    "a": "不了",
+    "o": [
+     "得了",
+     "得到",
+     "不了",
+     "好了"
+    ],
+    "en": "There is too much, so I cannot eat it all alone.",
+    "why": "Add 得了 after a verb for able to, or 不了 for unable to."
+   },
+   {
+    "s": "他一个人开___这么远的车，别担心。",
+    "a": "得了",
+    "o": [
+     "不了",
+     "不到",
+     "不上",
+     "得了"
+    ],
+    "en": "He can drive such a long way by himself, so do not worry.",
+    "why": "Add 得了 after a verb for able to, or 不了 for unable to."
+   },
+   {
+    "s": "我明天有会，参加___你的生日聚会了。",
+    "a": "不了",
+    "o": [
+     "得了",
+     "不上",
+     "不了",
+     "到了"
+    ],
+    "en": "I have a meeting tomorrow, so I cannot attend your birthday party.",
+    "why": "Add 得了 after a verb for able to, or 不了 for unable to."
+   },
+   {
+    "s": "这点小事，我一个人办___，不用帮忙。",
+    "a": "得了",
+    "o": [
+     "得了",
+     "不了",
+     "不到",
+     "不起"
+    ],
+    "en": "This is a small matter, and I can handle it alone, so no help is needed.",
+    "why": "Add 得了 after a verb for able to, or 不了 for unable to."
+   },
+   {
+    "s": "他今天发烧，上___班了。",
+    "a": "不了",
+    "o": [
+     "得了",
+     "不到",
+     "得到",
+     "不了"
+    ],
+    "en": "He has a fever today and cannot go to work.",
+    "why": "Add 得了 after a verb for able to, or 不了 for unable to."
+   },
+   {
+    "s": "这么重的包，小孩子肯定拿___。",
+    "a": "不了",
+    "o": [
+     "得了",
+     "不了",
+     "得到",
+     "得着"
+    ],
+    "en": "With such a heavy bag, a child surely cannot carry it.",
+    "why": "Add 得了 after a verb for able to, or 不了 for unable to."
+   },
+   {
+    "s": "别担心，这点酒我喝___。",
+    "a": "得了",
+    "o": [
+     "不了",
+     "得了",
+     "不到",
+     "不起"
+    ],
+    "en": "Do not worry, I can handle this little bit of alcohol.",
+    "why": "Add 得了 after a verb for able to, or 不了 for unable to."
+   },
+   {
+    "s": "这座山不高，老人也爬___。",
+    "a": "得了",
+    "o": [
+     "不了",
+     "不起",
+     "得了",
+     "不到"
+    ],
+    "en": "This mountain is not high, so even old people can climb it.",
+    "why": "Add 得了 after a verb for able to, or 不了 for unable to."
+   }
+  ],
+  "lian-dou-emphasis": [
+   {
+    "s": "他太忙了，___吃饭的时间都没有。",
+    "a": "连",
+    "o": [
+     "连",
+     "把",
+     "被",
+     "从"
+    ],
+    "en": "He is so busy that he does not even have time to eat.",
+    "why": "Put 连 before the extreme example and 都 or 也 before the verb for emphasis."
+   },
+   {
+    "s": "这个字太简单，___小孩子都认识。",
+    "a": "连",
+    "o": [
+     "把",
+     "连",
+     "被",
+     "从"
+    ],
+    "en": "This character is so easy that even children know it.",
+    "why": "Put 连 before the extreme example and 都 or 也 before the verb for emphasis."
+   },
+   {
+    "s": "他累得连饭___不想吃。",
+    "a": "都",
+    "o": [
+     "才",
+     "就",
+     "都",
+     "再"
+    ],
+    "en": "He is so tired that he does not even want to eat.",
+    "why": "Put 连 before the extreme example and 都 or 也 before the verb for emphasis."
+   },
+   {
+    "s": "天太黑了，我连自己的手___看不见。",
+    "a": "都",
+    "o": [
+     "才",
+     "就",
+     "又",
+     "都"
+    ],
+    "en": "It is so dark that I cannot even see my own hand.",
+    "why": "Put 连 before the extreme example and 都 or 也 before the verb for emphasis."
+   },
+   {
+    "s": "她连一句话也___说。",
+    "a": "没",
+    "o": [
+     "把",
+     "被",
+     "没",
+     "从"
+    ],
+    "en": "She did not even say a single word.",
+    "why": "Put 连 before the extreme example and 都 or 也 before the verb for emphasis."
+   },
+   {
+    "s": "这件事很简单，连三岁的孩子___会做。",
+    "a": "也",
+    "o": [
+     "也",
+     "才",
+     "再",
+     "更"
+    ],
+    "en": "This matter is so simple that even a three-year-old can do it.",
+    "why": "Put 连 before the extreme example and 都 or 也 before the verb for emphasis."
+   },
+   {
+    "s": "他连___都不会写，怎么当老师？",
+    "a": "名字",
+    "o": [
+     "饭",
+     "路",
+     "雨",
+     "名字"
+    ],
+    "en": "He cannot even write his name, so how can he be a teacher?",
+    "why": "Put 连 before the extreme example and 都 or 也 before the verb for emphasis."
+   },
+   {
+    "s": "今天太热了，连风___没有。",
+    "a": "都",
+    "o": [
+     "才",
+     "都",
+     "就",
+     "还"
+    ],
+    "en": "It is so hot today that there is not even any wind.",
+    "why": "Put 连 before the extreme example and 都 or 也 before the verb for emphasis."
+   },
+   {
+    "s": "他连___都没吃就去上班了。",
+    "a": "早饭",
+    "o": [
+     "衣服",
+     "早饭",
+     "电脑",
+     "汽车"
+    ],
+    "en": "He went to work without even eating breakfast.",
+    "why": "Put 连 before the extreme example and 都 or 也 before the verb for emphasis."
+   },
+   {
+    "s": "我连老师的电话号码___忘了。",
+    "a": "都",
+    "o": [
+     "才",
+     "就",
+     "都",
+     "又"
+    ],
+    "en": "I even forgot the teacher's phone number.",
+    "why": "Put 连 before the extreme example and 都 or 也 before the verb for emphasis."
+   }
+  ],
+  "chule-yiwai-exclusion": [
+   {
+    "s": "___了周日以外，我每天都上班。",
+    "a": "除",
+    "o": [
+     "除",
+     "对",
+     "从",
+     "被"
+    ],
+    "en": "Except for Sunday, I go to work every day.",
+    "why": "Name the exception after 除了 and let 都 cover everyone else."
+   },
+   {
+    "s": "除了苹果以外，别的水果我___爱吃。",
+    "a": "都",
+    "o": [
+     "才",
+     "都",
+     "再",
+     "却"
+    ],
+    "en": "Except for apples, I like all other fruits.",
+    "why": "Name the exception after 除了 and let 都 cover everyone else."
+   },
+   {
+    "s": "除了他___，大家都同意。",
+    "a": "以外",
+    "o": [
+     "以前",
+     "以后",
+     "以外",
+     "以上"
+    ],
+    "en": "Everyone agrees except him.",
+    "why": "Name the exception after 除了 and let 都 cover everyone else."
+   },
+   {
+    "s": "除了数学，我的功课___很好。",
+    "a": "都",
+    "o": [
+     "才",
+     "更",
+     "再",
+     "都"
+    ],
+    "en": "Except for math, my schoolwork is all good.",
+    "why": "Name the exception after 除了 and let 都 cover everyone else."
+   },
+   {
+    "s": "除了小李以外，我们班的同学___去过长城。",
+    "a": "都",
+    "o": [
+     "才",
+     "再",
+     "都",
+     "又"
+    ],
+    "en": "Except for Xiao Li, all my classmates have been to the Great Wall.",
+    "why": "Name the exception after 除了 and let 都 cover everyone else."
+   },
+   {
+    "s": "这个周末，除了星期六___，我都有空。",
+    "a": "以外",
+    "o": [
+     "以外",
+     "以前",
+     "以后",
+     "以内"
+    ],
+    "en": "This weekend, I am free except for Saturday.",
+    "why": "Name the exception after 除了 and let 都 cover everyone else."
+   },
+   {
+    "s": "除了白酒以外，什么酒我___能喝。",
+    "a": "都",
+    "o": [
+     "才",
+     "又",
+     "再",
+     "都"
+    ],
+    "en": "Except for liquor, I can drink any kind of alcohol.",
+    "why": "Name the exception after 除了 and let 都 cover everyone else."
+   },
+   {
+    "s": "除了这本书以外，其他的书我___看过。",
+    "a": "都",
+    "o": [
+     "才",
+     "都",
+     "再",
+     "又"
+    ],
+    "en": "Except for this book, I have read all the other books.",
+    "why": "Name the exception after 除了 and let 都 cover everyone else."
+   },
+   {
+    "s": "除了下雨天，他每天___骑自行车上班。",
+    "a": "都",
+    "o": [
+     "才",
+     "都",
+     "又",
+     "还"
+    ],
+    "en": "Except on rainy days, he rides a bike to work every day.",
+    "why": "Name the exception after 除了 and let 都 cover everyone else."
+   },
+   {
+    "s": "除了我以外，其他人___会游泳。",
+    "a": "都",
+    "o": [
+     "才",
+     "再",
+     "都",
+     "又"
+    ],
+    "en": "Except for me, everyone else can swim.",
+    "why": "Name the exception after 除了 and let 都 cover everyone else."
+   }
+  ],
+  "chule-yiwai-addition": [
+   {
+    "s": "除了中文以外，她___会说日语。",
+    "a": "还",
+    "o": [
+     "还",
+     "都",
+     "就",
+     "才"
+    ],
+    "en": "Besides Chinese, she can also speak Japanese.",
+    "why": "After 除了 add more with 还 or 也 to say there is something extra."
+   },
+   {
+    "s": "除了咖啡，我___喜欢喝茶。",
+    "a": "也",
+    "o": [
+     "都",
+     "也",
+     "才",
+     "就"
+    ],
+    "en": "Besides coffee, I also like drinking tea.",
+    "why": "After 除了 add more with 还 or 也 to say there is something extra."
+   },
+   {
+    "s": "除了篮球以外，他___喜欢踢足球。",
+    "a": "还",
+    "o": [
+     "都",
+     "才",
+     "还",
+     "就"
+    ],
+    "en": "Besides basketball, he also likes playing soccer.",
+    "why": "After 除了 add more with 还 or 也 to say there is something extra."
+   },
+   {
+    "s": "___了学习，他还要打工。",
+    "a": "除",
+    "o": [
+     "对",
+     "从",
+     "被",
+     "除"
+    ],
+    "en": "Besides studying, he also has to work part-time.",
+    "why": "After 除了 add more with 还 or 也 to say there is something extra."
+   },
+   {
+    "s": "除了买衣服，我们___想去逛书店。",
+    "a": "还",
+    "o": [
+     "都",
+     "才",
+     "还",
+     "就"
+    ],
+    "en": "Besides buying clothes, we also want to visit a bookstore.",
+    "why": "After 除了 add more with 还 or 也 to say there is something extra."
+   },
+   {
+    "s": "除了他以外，小红___去北京。",
+    "a": "也",
+    "o": [
+     "也",
+     "都",
+     "才",
+     "就"
+    ],
+    "en": "Besides him, Xiao Hong is also going to Beijing.",
+    "why": "After 除了 add more with 还 or 也 to say there is something extra."
+   },
+   {
+    "s": "除了这个房间以外，___有一个小房间。",
+    "a": "还",
+    "o": [
+     "都",
+     "才",
+     "就",
+     "还"
+    ],
+    "en": "Besides this room, there is also a small room.",
+    "why": "After 除了 add more with 还 or 也 to say there is something extra."
+   },
+   {
+    "s": "我除了喜欢音乐___，也喜欢画画。",
+    "a": "以外",
+    "o": [
+     "以前",
+     "以外",
+     "以后",
+     "以来"
+    ],
+    "en": "Besides music, I also like drawing.",
+    "why": "After 除了 add more with 还 or 也 to say there is something extra."
+   },
+   {
+    "s": "除了去过上海，我___去过杭州和苏州。",
+    "a": "还",
+    "o": [
+     "都",
+     "还",
+     "才",
+     "就"
+    ],
+    "en": "Besides Shanghai, I have also been to Hangzhou and Suzhou.",
+    "why": "After 除了 add more with 还 or 也 to say there is something extra."
+   },
+   {
+    "s": "他除了会写汉字，___会画画。",
+    "a": "还",
+    "o": [
+     "都",
+     "才",
+     "还",
+     "就"
+    ],
+    "en": "Besides being able to write Chinese characters, he can also paint.",
+    "why": "After 除了 add more with 还 or 也 to say there is something extra."
+   }
+  ],
+  "budan-erqie": [
+   {
+    "s": "她不但聪明，___很努力。",
+    "a": "而且",
+    "o": [
+     "而且",
+     "但是",
+     "所以",
+     "如果"
+    ],
+    "en": "She is not only smart but also hardworking.",
+    "why": "Pair 不但 with 而且 so the second part adds something stronger to the first."
+   },
+   {
+    "s": "这家店的衣服不___便宜，而且质量也好。",
+    "a": "但",
+    "o": [
+     "管",
+     "但",
+     "过",
+     "用"
+    ],
+    "en": "The clothes in this shop are not only cheap, but also of good quality.",
+    "why": "Pair 不但 with 而且 so the second part adds something stronger to the first."
+   },
+   {
+    "s": "他不但会开车，___会修车。",
+    "a": "而且",
+    "o": [
+     "因为",
+     "所以",
+     "而且",
+     "不过"
+    ],
+    "en": "He can not only drive but also repair cars.",
+    "why": "Pair 不但 with 而且 so the second part adds something stronger to the first."
+   },
+   {
+    "s": "这里的风景不但美，空气___好。",
+    "a": "也",
+    "o": [
+     "却",
+     "才",
+     "再",
+     "也"
+    ],
+    "en": "The scenery here is not only beautiful, but the air is also good.",
+    "why": "Pair 不但 with 而且 so the second part adds something stronger to the first."
+   },
+   {
+    "s": "___但会做饭，他还会洗碗。",
+    "a": "不",
+    "o": [
+     "没",
+     "别",
+     "不",
+     "未"
+    ],
+    "en": "He can not only cook but also wash the dishes.",
+    "why": "Pair 不但 with 而且 so the second part adds something stronger to the first."
+   },
+   {
+    "s": "这本书不但有意思，___很有用。",
+    "a": "而且",
+    "o": [
+     "而且",
+     "可是",
+     "因此",
+     "于是"
+    ],
+    "en": "This book is not only interesting but also very useful.",
+    "why": "Pair 不但 with 而且 so the second part adds something stronger to the first."
+   },
+   {
+    "s": "小明不但学习好，___爱帮助别人。",
+    "a": "而且",
+    "o": [
+     "但是",
+     "所以",
+     "虽然",
+     "而且"
+    ],
+    "en": "Xiao Ming not only studies well but also likes helping others.",
+    "why": "Pair 不但 with 而且 so the second part adds something stronger to the first."
+   },
+   {
+    "s": "这种药不但___苦，而且还有点甜。",
+    "a": "不",
+    "o": [
+     "很",
+     "不",
+     "太",
+     "更"
+    ],
+    "en": "This medicine is not only not bitter, it is even a little sweet.",
+    "why": "Pair 不但 with 而且 so the second part adds something stronger to the first."
+   },
+   {
+    "s": "他不但自己来了，而且___带来了朋友。",
+    "a": "还",
+    "o": [
+     "却",
+     "还",
+     "才",
+     "再"
+    ],
+    "en": "He not only came himself but also brought friends.",
+    "why": "Pair 不但 with 而且 so the second part adds something stronger to the first."
+   },
+   {
+    "s": "这个手机不但好看，___不贵。",
+    "a": "而且",
+    "o": [
+     "但是",
+     "不过",
+     "而且",
+     "所以"
+    ],
+    "en": "This phone is not only good-looking but also not expensive.",
+    "why": "Pair 不但 with 而且 so the second part adds something stronger to the first."
+   }
+  ],
+  "zhiyou-cai": [
+   {
+    "s": "___有认真复习，你才能通过考试。",
+    "a": "只",
+    "o": [
+     "只",
+     "就",
+     "还",
+     "又"
+    ],
+    "en": "Only by studying seriously can you pass the exam.",
+    "why": "Use 只有 to name the one condition and 才 to show the result happens only then."
+   },
+   {
+    "s": "只有坐飞机，我们___能按时到。",
+    "a": "才",
+    "o": [
+     "就",
+     "才",
+     "都",
+     "也"
+    ],
+    "en": "Only by flying can we arrive on time.",
+    "why": "Use 只有 to name the one condition and 才 to show the result happens only then."
+   },
+   {
+    "s": "只有住在学校附近，他___不会迟到。",
+    "a": "才",
+    "o": [
+     "就",
+     "都",
+     "才",
+     "还"
+    ],
+    "en": "Only if he lives near the school will he not be late.",
+    "why": "Use 只有 to name the one condition and 才 to show the result happens only then."
+   },
+   {
+    "s": "只有一直努力，你___能学好汉语。",
+    "a": "才",
+    "o": [
+     "就",
+     "还",
+     "也",
+     "才"
+    ],
+    "en": "Only by working hard all the time can you learn Chinese well.",
+    "why": "Use 只有 to name the one condition and 才 to show the result happens only then."
+   },
+   {
+    "s": "只有会员___可以进去。",
+    "a": "才",
+    "o": [
+     "就",
+     "都",
+     "才",
+     "又"
+    ],
+    "en": "Only members can go in.",
+    "why": "Use 只有 to name the one condition and 才 to show the result happens only then."
+   },
+   {
+    "s": "只有天气好，我们___去爬山。",
+    "a": "才",
+    "o": [
+     "才",
+     "就",
+     "都",
+     "还"
+    ],
+    "en": "We will go hiking only if the weather is good.",
+    "why": "Use 只有 to name the one condition and 才 to show the result happens only then."
+   },
+   {
+    "s": "只有你亲自去，他___会同意。",
+    "a": "才",
+    "o": [
+     "就",
+     "都",
+     "也",
+     "才"
+    ],
+    "en": "Only if you go in person will he agree.",
+    "why": "Use 只有 to name the one condition and 才 to show the result happens only then."
+   },
+   {
+    "s": "只___你说对不起，她才会原谅你。",
+    "a": "有",
+    "o": [
+     "要",
+     "有",
+     "是",
+     "用"
+    ],
+    "en": "Only if you say sorry will she forgive you.",
+    "why": "Pair 只有 with 才 for the single necessary condition."
+   },
+   {
+    "s": "只有多听多说，___能说好外语。",
+    "a": "才",
+    "o": [
+     "就",
+     "才",
+     "都",
+     "也"
+    ],
+    "en": "Only by listening and speaking a lot can you speak a foreign language well.",
+    "why": "Use 只有 to name the one condition and 才 to show the result happens only then."
+   },
+   {
+    "s": "只有睡够八个小时，我白天___有精神。",
+    "a": "才",
+    "o": [
+     "就",
+     "都",
+     "才",
+     "还"
+    ],
+    "en": "Only if I sleep a full eight hours do I have energy during the day.",
+    "why": "Use 只有 to name the one condition and 才 to show the result happens only then."
+   }
+  ],
+  "zhiyao-jiu": [
+   {
+    "s": "只要你有时间，我们___去看电影。",
+    "a": "就",
+    "o": [
+     "就",
+     "才",
+     "却",
+     "还"
+    ],
+    "en": "As long as you have time, we will go see a movie.",
+    "why": "Use 只要 for a condition that is enough, and 就 for the result that follows."
+   },
+   {
+    "s": "只___天气好，我就骑车去上班。",
+    "a": "要",
+    "o": [
+     "有",
+     "要",
+     "是",
+     "用"
+    ],
+    "en": "As long as the weather is good, I ride my bike to work.",
+    "why": "Use 只要 for a condition that is enough, and 就 for the result that follows."
+   },
+   {
+    "s": "只要多喝水，感冒___会好的。",
+    "a": "就",
+    "o": [
+     "才",
+     "却",
+     "就",
+     "又"
+    ],
+    "en": "As long as you drink more water, your cold will get better.",
+    "why": "Use 只要 for a condition that is enough, and 就 for the result that follows."
+   },
+   {
+    "s": "只要你来，我___高兴。",
+    "a": "就",
+    "o": [
+     "才",
+     "却",
+     "还",
+     "就"
+    ],
+    "en": "As long as you come, I will be happy.",
+    "why": "Use 只要 for a condition that is enough, and 就 for the result that follows."
+   },
+   {
+    "s": "只要有网络，在哪儿___能工作。",
+    "a": "就",
+    "o": [
+     "才",
+     "却",
+     "就",
+     "又"
+    ],
+    "en": "As long as there is internet, I can work anywhere.",
+    "why": "Use 只要 for a condition that is enough, and 就 for the result that follows."
+   },
+   {
+    "s": "只要明天不下雨，比赛___照常进行。",
+    "a": "就",
+    "o": [
+     "就",
+     "才",
+     "却",
+     "又"
+    ],
+    "en": "As long as it does not rain tomorrow, the match will go on as usual.",
+    "why": "Use 只要 for a condition that is enough, and 就 for the result that follows."
+   },
+   {
+    "s": "只要你说一声，我___马上来帮你。",
+    "a": "就",
+    "o": [
+     "才",
+     "却",
+     "还",
+     "就"
+    ],
+    "en": "As long as you say the word, I will come to help you right away.",
+    "why": "Use 只要 for a condition that is enough, and 就 for the result that follows."
+   },
+   {
+    "s": "只要坚持锻炼，身体___会越来越好。",
+    "a": "就",
+    "o": [
+     "才",
+     "就",
+     "却",
+     "又"
+    ],
+    "en": "As long as you keep exercising, your health will get better and better.",
+    "why": "Use 只要 for a condition that is enough, and 就 for the result that follows."
+   },
+   {
+    "s": "只要你喜欢，这件衣服___送给你。",
+    "a": "就",
+    "o": [
+     "才",
+     "就",
+     "却",
+     "还"
+    ],
+    "en": "As long as you like it, I will give you this piece of clothing.",
+    "why": "Use 只要 for a condition that is enough, and 就 for the result that follows."
+   },
+   {
+    "s": "___要你给她打个电话，她就会来的。",
+    "a": "只",
+    "o": [
+     "除",
+     "不",
+     "只",
+     "没"
+    ],
+    "en": "As long as you give her a call, she will come.",
+    "why": "Use 只要 for a condition that is enough, and 就 for the result that follows."
+   }
+  ],
+  "wulun-dou": [
+   {
+    "s": "无论多忙，他___会陪孩子吃饭。",
+    "a": "都",
+    "o": [
+     "都",
+     "才",
+     "又",
+     "却"
+    ],
+    "en": "No matter how busy he is, he will have dinner with his child.",
+    "why": "After 无论 name any situation, then 都 shows the result stays the same."
+   },
+   {
+    "s": "___论刮风还是下雨，他都去跑步。",
+    "a": "无",
+    "o": [
+     "有",
+     "无",
+     "没",
+     "非"
+    ],
+    "en": "Whether it is windy or rainy, he goes running.",
+    "why": "After 无论 name any situation, then 都 shows the result stays the same."
+   },
+   {
+    "s": "无论你去哪儿，我___跟着你。",
+    "a": "都",
+    "o": [
+     "才",
+     "却",
+     "都",
+     "又"
+    ],
+    "en": "No matter where you go, I will follow you.",
+    "why": "After 无论 name any situation, then 都 shows the result stays the same."
+   },
+   {
+    "s": "无论天气好不好，我们___要出发。",
+    "a": "都",
+    "o": [
+     "才",
+     "却",
+     "再",
+     "都"
+    ],
+    "en": "Whether the weather is good or not, we have to set off.",
+    "why": "After 无论 name any situation, then 都 shows the result stays the same."
+   },
+   {
+    "s": "无论___来，我们都欢迎。",
+    "a": "谁",
+    "o": [
+     "吗",
+     "的",
+     "谁",
+     "了"
+    ],
+    "en": "No matter who comes, we welcome them.",
+    "why": "After 无论 name any situation, then 都 shows the result stays the same."
+   },
+   {
+    "s": "无论多难，我___不会放弃。",
+    "a": "也",
+    "o": [
+     "也",
+     "才",
+     "却",
+     "又"
+    ],
+    "en": "No matter how hard it is, I will not give up.",
+    "why": "After 无论 name any situation, then 都 shows the result stays the same."
+   },
+   {
+    "s": "无论你喜欢___喜欢，都要吃一点。",
+    "a": "不",
+    "o": [
+     "没",
+     "别",
+     "非",
+     "不"
+    ],
+    "en": "Whether you like it or not, you have to eat a little.",
+    "why": "After 无论 name any situation, then 都 shows the result stays the same."
+   },
+   {
+    "s": "无论坐火车还是坐飞机，票价___差不多。",
+    "a": "都",
+    "o": [
+     "才",
+     "都",
+     "又",
+     "却"
+    ],
+    "en": "Whether you take the train or the plane, the ticket prices are about the same.",
+    "why": "After 无论 name any situation, then 都 shows the result stays the same."
+   },
+   {
+    "s": "无论怎么___，他都不同意。",
+    "a": "劝",
+    "o": [
+     "吃",
+     "劝",
+     "跑",
+     "买"
+    ],
+    "en": "No matter how you persuade him, he does not agree.",
+    "why": "After 无论 name any situation, then 都 shows the result stays the same."
+   },
+   {
+    "s": "无论什么时候，我___欢迎你来。",
+    "a": "都",
+    "o": [
+     "才",
+     "又",
+     "都",
+     "却"
+    ],
+    "en": "No matter when, I welcome you to come.",
+    "why": "After 无论 name any situation, then 都 shows the result stays the same."
+   }
+  ],
+  "ji-you-both": [
+   {
+    "s": "这件衣服既好看___便宜。",
+    "a": "又",
+    "o": [
+     "又",
+     "就",
+     "才",
+     "却"
+    ],
+    "en": "This piece of clothing is both good-looking and cheap.",
+    "why": "Use 既 before one quality and 又 or 也 before the second to list both."
+   },
+   {
+    "s": "他既是我的老师，___是我的朋友。",
+    "a": "也",
+    "o": [
+     "就",
+     "也",
+     "才",
+     "却"
+    ],
+    "en": "He is both my teacher and my friend.",
+    "why": "Use 既 before one quality and 又 or 也 before the second to list both."
+   },
+   {
+    "s": "这个地方___安静又干净。",
+    "a": "既",
+    "o": [
+     "都",
+     "才",
+     "既",
+     "却"
+    ],
+    "en": "This place is both quiet and clean.",
+    "why": "Use 既 before one quality and 又 or 也 before the second to list both."
+   },
+   {
+    "s": "她既会唱歌，___会跳舞。",
+    "a": "又",
+    "o": [
+     "却",
+     "才",
+     "就",
+     "又"
+    ],
+    "en": "She can both sing and dance.",
+    "why": "Use 既 before one quality and 又 or 也 before the second to list both."
+   },
+   {
+    "s": "这个办法既简单___有用。",
+    "a": "又",
+    "o": [
+     "才",
+     "却",
+     "又",
+     "就"
+    ],
+    "en": "This method is both simple and useful.",
+    "why": "Use 既 before one quality and 又 or 也 before the second to list both."
+   },
+   {
+    "s": "他既不抽烟，也不___酒。",
+    "a": "喝",
+    "o": [
+     "喝",
+     "看",
+     "写",
+     "穿"
+    ],
+    "en": "He neither smokes nor drinks alcohol.",
+    "why": "Use 既 before one quality and 又 or 也 before the second to list both."
+   },
+   {
+    "s": "我们既要学习，___要休息。",
+    "a": "也",
+    "o": [
+     "就",
+     "才",
+     "却",
+     "也"
+    ],
+    "en": "We need to both study and rest.",
+    "why": "Use 既 before one quality and 又 or 也 before the second to list both."
+   },
+   {
+    "s": "这条路既长___难走，我们换一条吧。",
+    "a": "又",
+    "o": [
+     "就",
+     "又",
+     "才",
+     "却"
+    ],
+    "en": "This road is both long and hard to walk, so let us take a different one.",
+    "why": "Use 既 before one quality and 又 or 也 before the second to list both."
+   },
+   {
+    "s": "这个孩子___聪明又可爱。",
+    "a": "既",
+    "o": [
+     "就",
+     "既",
+     "才",
+     "却"
+    ],
+    "en": "This child is both smart and lovely.",
+    "why": "Use 既 before one quality and 又 or 也 before the second to list both."
+   },
+   {
+    "s": "他既没钱，___没时间，不能去旅行。",
+    "a": "也",
+    "o": [
+     "就",
+     "才",
+     "也",
+     "却"
+    ],
+    "en": "He has neither money nor time, so he cannot travel.",
+    "why": "Use 既 before one quality and 又 or 也 before the second to list both."
+   }
+  ],
+  "yue-yue-progressive": [
+   {
+    "s": "这首歌我越听___喜欢。",
+    "a": "越",
+    "o": [
+     "越",
+     "更",
+     "太",
+     "很"
+    ],
+    "en": "The more I listen to this song, the more I like it.",
+    "why": "Use 越 twice, once before each verb, to show the degree rising together."
+   },
+   {
+    "s": "天气越来___热，大家都不想出门。",
+    "a": "越",
+    "o": [
+     "更",
+     "越",
+     "太",
+     "最"
+    ],
+    "en": "The weather is getting hotter and hotter, so nobody wants to go out.",
+    "why": "The fixed pattern 越来越 shows a steady increase, so the second 越 completes it."
+   },
+   {
+    "s": "你___紧张，越容易出错。",
+    "a": "越",
+    "o": [
+     "很",
+     "太",
+     "越",
+     "最"
+    ],
+    "en": "The more nervous you are, the easier it is to make mistakes.",
+    "why": "The first clause needs 越 to pair with the 越 in the second clause."
+   },
+   {
+    "s": "孩子们越长___大，也越不爱说话了。",
+    "a": "越",
+    "o": [
+     "更",
+     "都",
+     "又",
+     "越"
+    ],
+    "en": "The older the children grow, the less they like to talk.",
+    "why": "Put 越 again before 大 so that both changes rise step by step."
+   },
+   {
+    "s": "汉语我___学越觉得有意思。",
+    "a": "越",
+    "o": [
+     "越",
+     "又",
+     "才",
+     "再"
+    ],
+    "en": "The more I study Chinese, the more interesting I find it.",
+    "why": "The first 越 comes before the verb 学 and pairs with the later 越."
+   },
+   {
+    "s": "水果放得___久，味道越差。",
+    "a": "越",
+    "o": [
+     "才",
+     "越",
+     "又",
+     "都"
+    ],
+    "en": "The longer fruit is left out, the worse it tastes.",
+    "why": "Pair 越久 with 越差 to show one thing getting worse as the other grows."
+   },
+   {
+    "s": "路越走___窄，我们开始害怕了。",
+    "a": "越",
+    "o": [
+     "更",
+     "太",
+     "越",
+     "又"
+    ],
+    "en": "The road got narrower the further we walked, and we began to feel afraid.",
+    "why": "The second 越 must follow 越走 to show the road narrowing as we move on."
+   },
+   {
+    "s": "她越紧张，笑得___灿烂。",
+    "a": "越",
+    "o": [
+     "又",
+     "才",
+     "都",
+     "越"
+    ],
+    "en": "The more nervous she gets, the more brightly she smiles.",
+    "why": "After 越紧张 the result clause needs another 越 to complete the pattern."
+   },
+   {
+    "s": "我们___聊越开心，连时间都忘了。",
+    "a": "越",
+    "o": [
+     "越",
+     "又",
+     "才",
+     "都"
+    ],
+    "en": "The more we chatted, the happier we got, and we even forgot the time.",
+    "why": "Start the pattern with 越 before 聊 and finish it with 越 before 开心."
+   },
+   {
+    "s": "年纪___大，他越爱回忆过去。",
+    "a": "越",
+    "o": [
+     "才",
+     "越",
+     "又",
+     "都"
+    ],
+    "en": "The older he gets, the more he likes to recall the past.",
+    "why": "The first clause needs 越 before 大 to match the second 越 and show both increase."
+   }
+  ],
+  "yifangmian-lingyifangmian": [
+   {
+    "s": "她想出国读书，一方面想学英语，___方面想看看世界。",
+    "a": "另一",
+    "o": [
+     "下一",
+     "另一",
+     "前一",
+     "同一"
+    ],
+    "en": "She wants to study abroad: on the one hand she wants to learn English, on the other she wants to see the world.",
+    "why": "The second half of the pair is 另一方面, which introduces the other side."
+   },
+   {
+    "s": "___方面要学习，另一方面也要锻炼身体。",
+    "a": "一",
+    "o": [
+     "每",
+     "各",
+     "一",
+     "两"
+    ],
+    "en": "On the one hand we must study, and on the other we must exercise.",
+    "why": "The first half of the pair is 一方面, so the blank takes 一."
+   },
+   {
+    "s": "他不想搬家，一方面房租便宜，另一___是离公司近。",
+    "a": "方面",
+    "o": [
+     "时间",
+     "问题",
+     "办法",
+     "方面"
+    ],
+    "en": "He does not want to move: for one thing the rent is cheap, and for another it is close to the office.",
+    "why": "Complete 另一方面 with 方面 to give the second reason."
+   },
+   {
+    "s": "网上购物___很方便，另一方面也容易买到不合适的东西。",
+    "a": "一方面",
+    "o": [
+     "一方面",
+     "一边",
+     "一起",
+     "一样"
+    ],
+    "en": "Online shopping is convenient on the one hand, but on the other it is easy to buy things that do not suit you.",
+    "why": "Open the contrast with 一方面 to match the later 另一方面."
+   },
+   {
+    "s": "老师一方面鼓励学生，___也提醒他们要认真。",
+    "a": "另一方面",
+    "o": [
+     "另一边",
+     "另一方面",
+     "另一件",
+     "另一天"
+    ],
+    "en": "The teacher encourages the students on the one hand, and on the other also reminds them to be careful.",
+    "why": "After 一方面 the second side starts with 另一方面."
+   },
+   {
+    "s": "他们没去旅行，一___是天气不好，另一方面是时间不够。",
+    "a": "方面",
+    "o": [
+     "方向",
+     "地方",
+     "方面",
+     "办法"
+    ],
+    "en": "They did not go traveling: partly because the weather was bad, and partly because they did not have enough time.",
+    "why": "The fixed phrase 一方面 needs 方面 to list the first of two reasons."
+   },
+   {
+    "s": "他不想辞职，___是怕找不到新工作，另一方面是喜欢现在的同事。",
+    "a": "一方面",
+    "o": [
+     "另一方面",
+     "每一方面",
+     "哪一方面",
+     "一方面"
+    ],
+    "en": "He does not want to quit: on the one hand he fears not finding a new job, and on the other he likes his current colleagues.",
+    "why": "The first reason begins with 一方面 and the second with 另一方面."
+   },
+   {
+    "s": "他一方面很想去旅行，___一方面又担心花钱太多。",
+    "a": "另",
+    "o": [
+     "另",
+     "前",
+     "上",
+     "每"
+    ],
+    "en": "On the one hand he really wants to travel, but on the other he worries about spending too much.",
+    "why": "Put 另 before 一方面 to introduce the contrasting second side."
+   },
+   {
+    "s": "一方面我想帮他，另___方面我又怕给他添麻烦。",
+    "a": "一",
+    "o": [
+     "二",
+     "一",
+     "三",
+     "每"
+    ],
+    "en": "On the one hand I want to help him, but on the other I fear causing him trouble.",
+    "why": "The set phrase is 另一方面, so only 一 fits in the blank."
+   },
+   {
+    "s": "学校___要提高成绩，另一方面要让学生开心。",
+    "a": "一方面",
+    "o": [
+     "一边",
+     "一直",
+     "一方面",
+     "一共"
+    ],
+    "en": "The school wants to raise grades on the one hand, and on the other to keep students happy.",
+    "why": "The pair 一方面 and 另一方面 presents two sides of one situation."
+   }
+  ],
+  "duilaishuo-viewpoint": [
+   {
+    "s": "___老人来说，手机上的字太小了。",
+    "a": "对",
+    "o": [
+     "给",
+     "被",
+     "对",
+     "把"
+    ],
+    "en": "For older people, the words on a phone are too small.",
+    "why": "Open the phrase 对…来说 with 对 before the person whose view is given."
+   },
+   {
+    "s": "对孩子___，这个游戏有点难。",
+    "a": "来说",
+    "o": [
+     "而且",
+     "以前",
+     "以后",
+     "来说"
+    ],
+    "en": "For children, this game is a bit hard.",
+    "why": "Close the frame with 来说 after the person to give that person's viewpoint."
+   },
+   {
+    "s": "对大城市里的上班族___，时间比钱更宝贵。",
+    "a": "来说",
+    "o": [
+     "来说",
+     "说起",
+     "来到",
+     "出来"
+    ],
+    "en": "For office workers in big cities, time is more precious than money.",
+    "why": "The frame 对…来说 needs 来说 after the person to state a viewpoint."
+   },
+   {
+    "s": "___他来说，这点小事不算什么。",
+    "a": "对",
+    "o": [
+     "把",
+     "对",
+     "被",
+     "比"
+    ],
+    "en": "For him, this small matter is nothing.",
+    "why": "Put 对 before the person so the sentence gives his point of view."
+   },
+   {
+    "s": "对外国人___，汉字比说话难得多。",
+    "a": "来说",
+    "o": [
+     "看见",
+     "以后",
+     "来说",
+     "起来"
+    ],
+    "en": "For foreigners, Chinese characters are much harder than speaking.",
+    "why": "Use 来说 after 对外国人 to give that group's viewpoint."
+   },
+   {
+    "s": "___老师来说，学生的进步就是最大的快乐。",
+    "a": "对",
+    "o": [
+     "往",
+     "被",
+     "把",
+     "对"
+    ],
+    "en": "For teachers, students' progress is the greatest joy.",
+    "why": "Place 对 before 老师 to show whose point of view is being given."
+   },
+   {
+    "s": "对忙碌的人___，一个安静的周末很难得。",
+    "a": "来说",
+    "o": [
+     "来说",
+     "来了",
+     "看见",
+     "出去"
+    ],
+    "en": "For busy people, a quiet weekend is rare.",
+    "why": "The frame needs 来说 to complete 对…来说 and give a viewpoint."
+   },
+   {
+    "s": "___我来说，吃辣的东西没有任何问题。",
+    "a": "对",
+    "o": [
+     "把",
+     "对",
+     "被",
+     "往"
+    ],
+    "en": "For me, eating spicy food is no problem at all.",
+    "why": "Use 对 to start the frame that states how this matter looks to me."
+   },
+   {
+    "s": "对一个旅行者___，地图比手机更可靠。",
+    "a": "来说",
+    "o": [
+     "来往",
+     "来自",
+     "来说",
+     "来回"
+    ],
+    "en": "For a traveler, a map is more reliable than a phone.",
+    "why": "Finish the frame with 来说 to give the traveler's point of view."
+   },
+   {
+    "s": "___我们公司来说，今年是最困难的一年。",
+    "a": "对",
+    "o": [
+     "和",
+     "把",
+     "被",
+     "对"
+    ],
+    "en": "For our company, this year is the hardest year.",
+    "why": "Begin with 对 so 对…来说 marks whose perspective the statement reflects."
+   }
+  ],
+  "guanyu-duiyu": [
+   {
+    "s": "我看了一本___中国历史的书。",
+    "a": "关于",
+    "o": [
+     "由于",
+     "为了",
+     "至于",
+     "关于"
+    ],
+    "en": "I read a book about Chinese history.",
+    "why": "Use 关于 to name the topic that a book is about."
+   },
+   {
+    "s": "他___这个决定很不满意。",
+    "a": "对于",
+    "o": [
+     "对于",
+     "由于",
+     "除了",
+     "至于"
+    ],
+    "en": "He is very dissatisfied with this decision.",
+    "why": "Use 对于 before the thing a person feels something toward."
+   },
+   {
+    "s": "老师给我们讲了___健康饮食的故事。",
+    "a": "关于",
+    "o": [
+     "由于",
+     "关于",
+     "除了",
+     "为了"
+    ],
+    "en": "The teacher told us stories about healthy eating.",
+    "why": "关于 introduces the subject matter of the stories."
+   },
+   {
+    "s": "孩子___玩游戏非常着迷。",
+    "a": "对于",
+    "o": [
+     "关于",
+     "至于",
+     "对于",
+     "按照"
+    ],
+    "en": "The child is obsessed with playing games.",
+    "why": "对于 marks the target of the child's attitude, here being fascinated."
+   },
+   {
+    "s": "妈妈___我的健康一直很关心。",
+    "a": "对于",
+    "o": [
+     "关于",
+     "由于",
+     "至于",
+     "对于"
+    ],
+    "en": "Mom has always cared a lot about my health.",
+    "why": "对于 points to the target of her concern, my health."
+   },
+   {
+    "s": "网上有很多___学习方法的文章。",
+    "a": "关于",
+    "o": [
+     "关于",
+     "由于",
+     "至于",
+     "为了"
+    ],
+    "en": "There are many articles online about study methods.",
+    "why": "关于 names the topic of the articles."
+   },
+   {
+    "s": "大家___这次旅行都很期待。",
+    "a": "对于",
+    "o": [
+     "关于",
+     "对于",
+     "由于",
+     "至于"
+    ],
+    "en": "Everyone is looking forward to this trip.",
+    "why": "对于 shows the attitude of anticipation toward this trip."
+   },
+   {
+    "s": "请告诉我一些___这个城市的信息。",
+    "a": "关于",
+    "o": [
+     "由于",
+     "为了",
+     "关于",
+     "至于"
+    ],
+    "en": "Please tell me some information about this city.",
+    "why": "关于 states what the information is about."
+   },
+   {
+    "s": "他___自己的缺点看得很清楚。",
+    "a": "对于",
+    "o": [
+     "关于",
+     "由于",
+     "为了",
+     "对于"
+    ],
+    "en": "He sees his own shortcomings very clearly.",
+    "why": "对于 introduces the thing he has a clear view of, his own faults."
+   },
+   {
+    "s": "我读了一篇___大熊猫的报道。",
+    "a": "关于",
+    "o": [
+     "关于",
+     "由于",
+     "至于",
+     "按照"
+    ],
+    "en": "I read a report about giant pandas.",
+    "why": "关于 marks the topic of a report."
+   }
+  ],
+  "zhiyu-topic-shift": [
+   {
+    "s": "我今天可以来，___明天能不能来，还要问问老板。",
+    "a": "至于",
+    "o": [
+     "至于",
+     "所以",
+     "虽然",
+     "因为"
+    ],
+    "en": "I can come today, but as for whether I can come tomorrow, I need to ask the boss.",
+    "why": "Use 至于 to move on to a second, related topic."
+   },
+   {
+    "s": "我们先把票买好，___住在哪儿，到了再说。",
+    "a": "至于",
+    "o": [
+     "所以",
+     "至于",
+     "如果",
+     "因为"
+    ],
+    "en": "We will buy the tickets first; as for where to stay, we will decide when we arrive.",
+    "why": "至于 turns the talk to another point after the first matter is settled."
+   },
+   {
+    "s": "他的汉语说得很好，___写汉字，还差一点。",
+    "a": "至于",
+    "o": [
+     "因为",
+     "所以",
+     "至于",
+     "而且"
+    ],
+    "en": "His Chinese is very good; as for writing characters, he still has a way to go.",
+    "why": "至于 introduces a new topic that gets its own comment."
+   },
+   {
+    "s": "这件事我来负责，___费用，公司会处理。",
+    "a": "至于",
+    "o": [
+     "因为",
+     "所以",
+     "如果",
+     "至于"
+    ],
+    "en": "I will handle this matter; as for the cost, the company will take care of it.",
+    "why": "Use 至于 to bring up the cost as a separate related topic."
+   },
+   {
+    "s": "我只知道他搬走了，___他搬到哪里，我完全不清楚。",
+    "a": "至于",
+    "o": [
+     "至于",
+     "由于",
+     "虽然",
+     "除非"
+    ],
+    "en": "I only know that he moved away; as for where he moved to, I have no idea.",
+    "why": "至于 shifts to a further topic, where he moved, and comments on it."
+   },
+   {
+    "s": "先把作业做完，___看电视，等一下再说吧。",
+    "a": "至于",
+    "o": [
+     "因为",
+     "至于",
+     "所以",
+     "而是"
+    ],
+    "en": "Finish your homework first; as for watching TV, we can talk about it later.",
+    "why": "至于 sets aside a second topic to deal with afterward."
+   },
+   {
+    "s": "这家餐馆的菜很好吃，___价格，也不算太贵。",
+    "a": "至于",
+    "o": [
+     "所以",
+     "既然",
+     "至于",
+     "因此"
+    ],
+    "en": "The food at this restaurant is great; as for the price, it is not too expensive either.",
+    "why": "至于 moves to a new topic, the price, and adds a comment."
+   },
+   {
+    "s": "机票我已经订好了，___酒店，你自己选吧。",
+    "a": "至于",
+    "o": [
+     "因为",
+     "所以",
+     "如果",
+     "至于"
+    ],
+    "en": "I have already booked the plane ticket; as for the hotel, choose it yourself.",
+    "why": "至于 hands over the next related topic, the hotel."
+   },
+   {
+    "s": "我只负责教课，___考试怎么安排，那是学校的事。",
+    "a": "至于",
+    "o": [
+     "至于",
+     "所以",
+     "因为",
+     "如果"
+    ],
+    "en": "I only teach the class; as for how exams are arranged, that is the school's business.",
+    "why": "至于 marks the shift from my duty to a related matter outside it."
+   },
+   {
+    "s": "他答应帮我们，___能帮多少，现在还不知道。",
+    "a": "至于",
+    "o": [
+     "所以",
+     "至于",
+     "因为",
+     "虽然"
+    ],
+    "en": "He promised to help us; as for how much he can help, we do not know yet.",
+    "why": "至于 opens the second topic, the extent of help, with its own comment."
+   }
+  ],
+  "shi-rang-causative": [
+   {
+    "s": "他的话___我很感动。",
+    "a": "让",
+    "o": [
+     "把",
+     "让",
+     "被",
+     "对"
+    ],
+    "en": "His words moved me deeply.",
+    "why": "Use 让 so the cause, his words, leads to a feeling in me."
+   },
+   {
+    "s": "长时间看手机会___眼睛很累。",
+    "a": "使",
+    "o": [
+     "把",
+     "被",
+     "使",
+     "对"
+    ],
+    "en": "Looking at a phone for a long time will make your eyes very tired.",
+    "why": "使 links the cause to the resulting state of the eyes."
+   },
+   {
+    "s": "老师的鼓励___他有了信心。",
+    "a": "使",
+    "o": [
+     "被",
+     "把",
+     "向",
+     "使"
+    ],
+    "en": "The teacher's encouragement gave him confidence.",
+    "why": "使 shows that the encouragement caused a change in him."
+   },
+   {
+    "s": "他迟到的消息___妈妈非常生气。",
+    "a": "让",
+    "o": [
+     "让",
+     "把",
+     "被",
+     "从"
+    ],
+    "en": "The news that he was late made Mom very angry.",
+    "why": "让 connects the news to the feeling it causes in Mom."
+   },
+   {
+    "s": "这场大雨___我们的计划改变了。",
+    "a": "使",
+    "o": [
+     "被",
+     "使",
+     "对",
+     "往"
+    ],
+    "en": "This heavy rain made our plan change.",
+    "why": "使 connects the rain, the cause, to the change in the plan."
+   },
+   {
+    "s": "好的环境能___人心情愉快。",
+    "a": "使",
+    "o": [
+     "把",
+     "被",
+     "使",
+     "给"
+    ],
+    "en": "A good environment can make people feel happy.",
+    "why": "使 follows the cause and is followed by the person and the resulting feeling."
+   },
+   {
+    "s": "孩子的笑声___整个房间都热闹起来。",
+    "a": "让",
+    "o": [
+     "把",
+     "被",
+     "对",
+     "让"
+    ],
+    "en": "The children's laughter made the whole room lively.",
+    "why": "让 shows the laughter causing the room to liven up."
+   },
+   {
+    "s": "这次失败___他明白了很多道理。",
+    "a": "使",
+    "o": [
+     "使",
+     "被",
+     "从",
+     "对"
+    ],
+    "en": "This failure made him understand many truths.",
+    "why": "使 introduces the person affected by the failure and what he came to see."
+   },
+   {
+    "s": "她的歌声___听的人都忘了烦恼。",
+    "a": "让",
+    "o": [
+     "把",
+     "让",
+     "被",
+     "向"
+    ],
+    "en": "Her singing made the listeners forget their worries.",
+    "why": "让 links the singing to the effect on the listeners."
+   },
+   {
+    "s": "突然的停电___我们不得不早点睡觉。",
+    "a": "使",
+    "o": [
+     "被",
+     "把",
+     "使",
+     "往"
+    ],
+    "en": "The sudden power cut made us have to go to bed early.",
+    "why": "使 shows that the power cut forced a result on us."
+   }
+  ],
+  "de-adverbial-marker": [
+   {
+    "s": "学生们认真___听老师讲课。",
+    "a": "地",
+    "o": [
+     "的",
+     "得",
+     "地",
+     "把"
+    ],
+    "en": "The students listen to the teacher's lesson attentively.",
+    "why": "Attach 地 after the describing word 认真 to link it to the verb 听."
+   },
+   {
+    "s": "她轻轻___关上了门。",
+    "a": "地",
+    "o": [
+     "的",
+     "得",
+     "着",
+     "地"
+    ],
+    "en": "She gently closed the door.",
+    "why": "地 ties the manner word 轻轻 to the action 关上."
+   },
+   {
+    "s": "请你仔细___看看这张照片。",
+    "a": "地",
+    "o": [
+     "地",
+     "的",
+     "得",
+     "吗"
+    ],
+    "en": "Please look carefully at this photo.",
+    "why": "地 follows 仔细 to show how the looking is done."
+   },
+   {
+    "s": "他慢慢___走到我面前。",
+    "a": "地",
+    "o": [
+     "的",
+     "地",
+     "得",
+     "了"
+    ],
+    "en": "He slowly walked up to me.",
+    "why": "Use 地 after 慢慢 to join the manner to the verb."
+   },
+   {
+    "s": "小狗高兴___摇着尾巴。",
+    "a": "地",
+    "o": [
+     "的",
+     "把",
+     "地",
+     "被"
+    ],
+    "en": "The puppy wagged its tail happily.",
+    "why": "地 shows the way the tail was wagged, happily."
+   },
+   {
+    "s": "大家热情___欢迎了新同学。",
+    "a": "地",
+    "o": [
+     "的",
+     "得",
+     "把",
+     "地"
+    ],
+    "en": "Everyone warmly welcomed the new classmate.",
+    "why": "地 links 热情 to the verb 欢迎 to say how it was done."
+   },
+   {
+    "s": "他安静___坐在窗边看书。",
+    "a": "地",
+    "o": [
+     "地",
+     "的",
+     "得",
+     "着"
+    ],
+    "en": "He sat quietly by the window reading.",
+    "why": "地 follows 安静 so the word describes the verb 坐."
+   },
+   {
+    "s": "老师耐心___回答了每一个问题。",
+    "a": "地",
+    "o": [
+     "的",
+     "地",
+     "得",
+     "过"
+    ],
+    "en": "The teacher patiently answered every question.",
+    "why": "地 after 耐心 shows the manner of answering."
+   },
+   {
+    "s": "她甜蜜___笑着说了一声谢谢。",
+    "a": "地",
+    "o": [
+     "的",
+     "把",
+     "地",
+     "吗"
+    ],
+    "en": "She smiled sweetly and said thank you.",
+    "why": "地 attaches the manner 甜蜜 to the verb that follows."
+   },
+   {
+    "s": "我们要努力___工作，不能偷懒。",
+    "a": "地",
+    "o": [
+     "的",
+     "得",
+     "吗",
+     "地"
+    ],
+    "en": "We must work hard and not slack off.",
+    "why": "地 joins 努力 to the verb 工作 to describe how we work."
+   }
+  ],
+  "de-long-modifier": [
+   {
+    "s": "坐在窗边看书___那个女孩是我的同学。",
+    "a": "的",
+    "o": [
+     "地",
+     "得",
+     "所",
+     "的"
+    ],
+    "en": "The girl sitting by the window reading is my classmate.",
+    "why": "Put 的 after the whole description and before the noun it modifies."
+   },
+   {
+    "s": "妈妈昨天做___那道菜，我很喜欢。",
+    "a": "的",
+    "o": [
+     "的",
+     "地",
+     "得",
+     "所"
+    ],
+    "en": "I like the dish Mom made yesterday.",
+    "why": "的 links the phrase 妈妈昨天做 to the noun 菜."
+   },
+   {
+    "s": "住在楼上___那位老人每天早上都去公园。",
+    "a": "的",
+    "o": [
+     "地",
+     "的",
+     "得",
+     "把"
+    ],
+    "en": "The old man who lives upstairs goes to the park every morning.",
+    "why": "的 closes the long description before 老人."
+   },
+   {
+    "s": "我们刚买___那辆车很便宜。",
+    "a": "的",
+    "o": [
+     "地",
+     "得",
+     "的",
+     "把"
+    ],
+    "en": "The car we just bought is very cheap.",
+    "why": "的 connects the verb phrase to the noun 车."
+   },
+   {
+    "s": "在北京学汉语___留学生越来越多。",
+    "a": "的",
+    "o": [
+     "地",
+     "得",
+     "过",
+     "的"
+    ],
+    "en": "There are more and more international students studying Chinese in Beijing.",
+    "why": "的 follows the description of the students to link it to the noun."
+   },
+   {
+    "s": "他送给我___生日礼物是一本词典。",
+    "a": "的",
+    "o": [
+     "的",
+     "地",
+     "得",
+     "把"
+    ],
+    "en": "The birthday gift he gave me is a dictionary.",
+    "why": "的 comes after 他送给我 to describe 礼物."
+   },
+   {
+    "s": "昨天晚上给我打电话___人是我的老同学。",
+    "a": "的",
+    "o": [
+     "地",
+     "的",
+     "得",
+     "吗"
+    ],
+    "en": "The person who called me last night is my old classmate.",
+    "why": "的 marks the whole phrase as a modifier of 人."
+   },
+   {
+    "s": "这是我在旅行时拍___照片。",
+    "a": "的",
+    "o": [
+     "地",
+     "得",
+     "的",
+     "吧"
+    ],
+    "en": "This is the photo I took while traveling.",
+    "why": "的 links the clause 我在旅行时拍 to 照片."
+   },
+   {
+    "s": "爸爸正在看___那本杂志是上个月出的。",
+    "a": "的",
+    "o": [
+     "地",
+     "得",
+     "把",
+     "的"
+    ],
+    "en": "The magazine Dad is reading came out last month.",
+    "why": "的 follows the verb phrase and introduces the noun it describes."
+   },
+   {
+    "s": "你刚才说___那件事，我已经知道了。",
+    "a": "的",
+    "o": [
+     "的",
+     "地",
+     "得",
+     "把"
+    ],
+    "en": "I already know about the matter you just mentioned.",
+    "why": "的 turns 你刚才说 into a description of 那件事."
+   }
+  ],
+  "reduplication-adjective": [
+   {
+    "s": "孩子的脸洗得___，像个小苹果。",
+    "a": "干干净净",
+    "o": [
+     "干干净净",
+     "冷冷清清",
+     "慌慌张张",
+     "吞吞吐吐"
+    ],
+    "en": "The child's face was washed spotless, like a little apple.",
+    "why": "The doubled form 干干净净 makes the description vivid and fits a clean face."
+   },
+   {
+    "s": "她有一双大___的眼睛，非常可爱。",
+    "a": "大",
+    "o": [
+     "高",
+     "大",
+     "厚",
+     "慢"
+    ],
+    "en": "She has a pair of big eyes, and they are very cute.",
+    "why": "Doubling 大 gives 大大的, a vivid description of eyes."
+   },
+   {
+    "s": "这几天你要___休息，别太累了。",
+    "a": "好好",
+    "o": [
+     "高高",
+     "长长",
+     "好好",
+     "红红"
+    ],
+    "en": "Rest well these few days and do not get too tired.",
+    "why": "The doubled form 好好 adds the sense of doing something properly."
+   },
+   {
+    "s": "他把衣服叠得___，放进了箱子。",
+    "a": "整整齐齐",
+    "o": [
+     "迷迷糊糊",
+     "吞吞吐吐",
+     "断断续续",
+     "整整齐齐"
+    ],
+    "en": "He folded the clothes neatly and put them in the suitcase.",
+    "why": "The AABB form 整整齐齐 describes the tidy result vividly."
+   },
+   {
+    "s": "孩子们___地走在回家的路上，一路上又说又笑。",
+    "a": "高高兴兴",
+    "o": [
+     "高高兴兴",
+     "冷冷清清",
+     "战战兢兢",
+     "吞吞吐吐"
+    ],
+    "en": "The children walked home happily, chatting and laughing all the way.",
+    "why": "高高兴兴 doubles 高兴 and fits the cheerful scene."
+   },
+   {
+    "s": "老师把这个问题讲得___，大家都听懂了。",
+    "a": "清清楚楚",
+    "o": [
+     "糊糊涂涂",
+     "清清楚楚",
+     "冷冷清清",
+     "吞吞吐吐"
+    ],
+    "en": "The teacher explained this question so clearly that everyone understood.",
+    "why": "清清楚楚 doubles 清楚 and matches the idea that everyone understood."
+   },
+   {
+    "s": "外面下着雨，我们坐在家里，觉得暖___的。",
+    "a": "暖",
+    "o": [
+     "高",
+     "长",
+     "暖",
+     "厚"
+    ],
+    "en": "It was raining outside, and sitting at home we felt snug and warm.",
+    "why": "Doubling 暖 gives 暖暖的, a cozy feeling."
+   },
+   {
+    "s": "他家离学校很近，不像我家___的。",
+    "a": "远远",
+    "o": [
+     "慢慢",
+     "轻轻",
+     "高高",
+     "远远"
+    ],
+    "en": "His home is close to school, unlike mine, which is far away.",
+    "why": "远远 doubles 远 and fits the contrast with 很近."
+   },
+   {
+    "s": "他在沙发上躺得___，一动也不想动。",
+    "a": "舒舒服服",
+    "o": [
+     "舒舒服服",
+     "匆匆忙忙",
+     "战战兢兢",
+     "慌慌张张"
+    ],
+    "en": "He lay on the sofa so comfortably that he did not want to move at all.",
+    "why": "舒舒服服 doubles 舒服 and fits not wanting to move."
+   },
+   {
+    "s": "她穿得___，准备去参加朋友的婚礼。",
+    "a": "漂漂亮亮",
+    "o": [
+     "糊糊涂涂",
+     "漂漂亮亮",
+     "吞吞吐吐",
+     "冷冷清清"
+    ],
+    "en": "She dressed beautifully, ready to attend her friend's wedding.",
+    "why": "漂漂亮亮 doubles 漂亮 and suits dressing up for a wedding."
+   }
+  ],
+  "reduplication-verb": [
+   {
+    "s": "周末天气好，我们一起去公园___吧。",
+    "a": "走走",
+    "o": [
+     "走了",
+     "走走",
+     "走得",
+     "走过"
+    ],
+    "en": "The weather is nice this weekend; let us go for a walk in the park.",
+    "why": "Doubling the verb gives 走走, a light and casual suggestion."
+   },
+   {
+    "s": "这个问题我不太懂，你能帮我___吗？",
+    "a": "看看",
+    "o": [
+     "看了",
+     "看过",
+     "看看",
+     "看得"
+    ],
+    "en": "I do not understand this question well; can you take a look at it for me?",
+    "why": "看看 softens the request into a quick look."
+   },
+   {
+    "s": "衣服买之前最好先___，看合不合适。",
+    "a": "试试",
+    "o": [
+     "试成",
+     "试得",
+     "试出",
+     "试试"
+    ],
+    "en": "Before buying clothes, you had better try them on first to see if they fit.",
+    "why": "试试 shows a short try without much effort."
+   },
+   {
+    "s": "你累了就先___，等会儿再继续工作。",
+    "a": "休息休息",
+    "o": [
+     "休息休息",
+     "休息成",
+     "休息得",
+     "休息起"
+    ],
+    "en": "If you are tired, take a rest first and continue working later.",
+    "why": "Doubling 休息 suggests a short, relaxed break."
+   },
+   {
+    "s": "你去超市前先___价格，不要买贵了。",
+    "a": "问问",
+    "o": [
+     "问得",
+     "问问",
+     "问成",
+     "问住"
+    ],
+    "en": "Before going to the supermarket, ask about the price first so you do not buy something expensive.",
+    "why": "问问 suggests a quick inquiry."
+   },
+   {
+    "s": "屋子太乱了，我想花一个小时___。",
+    "a": "收拾收拾",
+    "o": [
+     "收拾得",
+     "收拾成",
+     "收拾收拾",
+     "收拾起"
+    ],
+    "en": "The room is too messy; I want to spend an hour tidying up.",
+    "why": "Doubling 收拾 gives a casual feel of tidying a bit."
+   },
+   {
+    "s": "周末我想到处___，不想在家待着。",
+    "a": "逛逛",
+    "o": [
+     "逛得",
+     "逛成",
+     "逛完",
+     "逛逛"
+    ],
+    "en": "I want to wander around this weekend and do not want to stay at home.",
+    "why": "逛逛 describes a relaxed stroll."
+   },
+   {
+    "s": "我给你介绍一下，你先___这位朋友。",
+    "a": "认识认识",
+    "o": [
+     "认识认识",
+     "认识得",
+     "认识成",
+     "认识不"
+    ],
+    "en": "Let me introduce you; get to know this friend first.",
+    "why": "认识认识 is a friendly, light way to suggest getting acquainted."
+   },
+   {
+    "s": "他在商店里转了___，什么也没买就走了。",
+    "a": "转",
+    "o": [
+     "三",
+     "转",
+     "不",
+     "没"
+    ],
+    "en": "He wandered around the shop for a bit and left without buying anything.",
+    "why": "The 了 form 转了转 repeats the verb to describe a brief action."
+   },
+   {
+    "s": "听说那家店的蛋糕不错，我们去___怎么样？",
+    "a": "尝尝",
+    "o": [
+     "尝得",
+     "尝成",
+     "尝尝",
+     "尝出"
+    ],
+    "en": "I heard the cakes at that shop are good; how about we go and try them?",
+    "why": "尝尝 suggests a short taste as a casual proposal."
+   }
+  ],
+  "nandao-rhetorical": [
+   {
+    "s": "___你忘了今天是我的生日吗？",
+    "a": "难道",
+    "o": [
+     "难怪",
+     "难免",
+     "难道",
+     "难得"
+    ],
+    "en": "Don't tell me you forgot today is my birthday?",
+    "why": "难道 turns the question into a challenge that shows surprise."
+   },
+   {
+    "s": "这么简单的题，你___还不会做吗？",
+    "a": "难道",
+    "o": [
+     "难怪",
+     "难免",
+     "难得",
+     "难道"
+    ],
+    "en": "Such a simple problem; can it be that you still cannot do it?",
+    "why": "难道 adds a tone of disbelief to the question ending in 吗."
+   },
+   {
+    "s": "他每天都这么努力，___还不能成功吗？",
+    "a": "难道",
+    "o": [
+     "难道",
+     "难怪",
+     "难免",
+     "难得"
+    ],
+    "en": "He works so hard every day; could he still fail to succeed?",
+    "why": "难道 makes the question rhetorical, expecting a negative answer."
+   },
+   {
+    "s": "___你想一个人去那么远的地方吗？",
+    "a": "难道",
+    "o": [
+     "难怪",
+     "难道",
+     "可是",
+     "终于"
+    ],
+    "en": "Do you really want to go to such a faraway place alone?",
+    "why": "难道 expresses surprise or doubt at the idea."
+   },
+   {
+    "s": "都十二点了，你___还不想睡觉吗？",
+    "a": "难道",
+    "o": [
+     "终于",
+     "不过",
+     "难道",
+     "难得"
+    ],
+    "en": "It is already twelve o'clock; do you really not want to sleep yet?",
+    "why": "难道 conveys disbelief in a question."
+   },
+   {
+    "s": "这件事大家都知道了，___只有你不知道吗？",
+    "a": "难道",
+    "o": [
+     "难怪",
+     "难免",
+     "难得",
+     "难道"
+    ],
+    "en": "Everyone knows about this; could you really be the only one who does not?",
+    "why": "难道 turns the question into a pointed challenge."
+   },
+   {
+    "s": "他一直不回信息，___出了什么事吗？",
+    "a": "难道",
+    "o": [
+     "难道",
+     "难怪",
+     "难免",
+     "难得"
+    ],
+    "en": "He never replies to messages; could something have happened to him?",
+    "why": "难道 carries a worried tone of suspicion."
+   },
+   {
+    "s": "你___连一句简单的英语都听不懂吗？",
+    "a": "难道",
+    "o": [
+     "不过",
+     "难道",
+     "可是",
+     "终于"
+    ],
+    "en": "Do you really not understand even a simple English sentence?",
+    "why": "难道 adds disbelief to the question."
+   },
+   {
+    "s": "这么冷的天，你___想穿短袖出门吗？",
+    "a": "难道",
+    "o": [
+     "难怪",
+     "难免",
+     "难道",
+     "难得"
+    ],
+    "en": "It is so cold; surely you do not plan to go out in short sleeves?",
+    "why": "难道 shows surprise at the idea."
+   },
+   {
+    "s": "___我说的话你还不相信吗？",
+    "a": "难道",
+    "o": [
+     "不过",
+     "终于",
+     "难怪",
+     "难道"
+    ],
+    "en": "Do you still not believe what I say?",
+    "why": "难道 starts a rhetorical question that shows impatience."
+   }
+  ],
+  "shibushi-question": [
+   {
+    "s": "你今天没吃饭，___饿了？",
+    "a": "是不是",
+    "o": [
+     "是不是",
+     "好不好",
+     "能不能",
+     "对不对"
+    ],
+    "en": "You haven't eaten today. Are you hungry by any chance?",
+    "why": "Put 是不是 before the predicate to check a guess that the other person is hungry."
+   },
+   {
+    "s": "他的手机一直关机，___出什么事了？",
+    "a": "是不是",
+    "o": [
+     "有没有",
+     "是不是",
+     "可不可以",
+     "要不要"
+    ],
+    "en": "His phone has been off all the time. Has something happened, perhaps?",
+    "why": "是不是 placed before the verb phrase asks the listener to confirm a guess."
+   },
+   {
+    "s": "你昨天晚上___没睡好？",
+    "a": "是不是",
+    "o": [
+     "有没有",
+     "能不能",
+     "是不是",
+     "行不行"
+    ],
+    "en": "Is it that you did not sleep well last night?",
+    "why": "是不是 goes before the predicate when the speaker guesses and wants confirmation."
+   },
+   {
+    "s": "这家饭馆的菜很好吃，___？",
+    "a": "是不是",
+    "o": [
+     "会不会",
+     "有没有",
+     "想不想",
+     "是不是"
+    ],
+    "en": "The food in this restaurant is delicious, isn't it?",
+    "why": "Added at the end of a statement, 是不是 turns it into a tag question seeking agreement."
+   },
+   {
+    "s": "您___认识我哥哥？",
+    "a": "是不是",
+    "o": [
+     "是不是",
+     "要不要",
+     "好不好",
+     "应不应该"
+    ],
+    "en": "Do you perhaps know my older brother?",
+    "why": "是不是 before the verb checks a guess politely; the other choices do not fit the sentence."
+   },
+   {
+    "s": "天这么黑了，___要下雨了？",
+    "a": "是不是",
+    "o": [
+     "好不好",
+     "是不是",
+     "有没有",
+     "对不对"
+    ],
+    "en": "It has become so dark. Is it going to rain?",
+    "why": "是不是 sits before the predicate to test a guess based on what the speaker sees."
+   },
+   {
+    "s": "你___觉得这个办法不太好？",
+    "a": "是不是",
+    "o": [
+     "能不能",
+     "要不要",
+     "是不是",
+     "可不可以"
+    ],
+    "en": "Is it that you feel this method is not very good?",
+    "why": "是不是 before 觉得 asks whether the speaker's reading of the listener's view is right."
+   },
+   {
+    "s": "孩子一直在哭，___肚子疼？",
+    "a": "是不是",
+    "o": [
+     "好不好",
+     "行不行",
+     "有没有",
+     "是不是"
+    ],
+    "en": "The child keeps crying. Is his stomach hurting?",
+    "why": "是不是 comes before the predicate to confirm a guess about the cause."
+   },
+   {
+    "s": "你的汉语进步这么快，___每天都练习？",
+    "a": "是不是",
+    "o": [
+     "要不要",
+     "是不是",
+     "好不好",
+     "行不行"
+    ],
+    "en": "Your Chinese has improved so fast. Do you practice every day?",
+    "why": "是不是 before the verb phrase checks a guessed explanation for the fast progress."
+   },
+   {
+    "s": "这个周末你不在家，___去旅游了？",
+    "a": "是不是",
+    "o": [
+     "要不要",
+     "好不好",
+     "是不是",
+     "行不行"
+    ],
+    "en": "You are not at home this weekend. Did you go traveling?",
+    "why": "是不是 placed before the verb confirms the speaker's assumption about what happened."
+   }
+  ],
+  "zenme-vs-weishenme": [
+   {
+    "s": "请问，去火车站___走？",
+    "a": "怎么",
+    "o": [
+     "怎么",
+     "什么",
+     "为什么",
+     "几"
+    ],
+    "en": "Excuse me, how do I get to the train station?",
+    "why": "怎么 before a verb asks about the way or manner of doing something."
+   },
+   {
+    "s": "你___还没睡？已经很晚了。",
+    "a": "怎么",
+    "o": [
+     "什么",
+     "怎么",
+     "哪儿",
+     "谁"
+    ],
+    "en": "How come you are still not asleep? It is already late.",
+    "why": "怎么 with a verb can express surprise that a situation is not as expected."
+   },
+   {
+    "s": "我不明白，他___不愿意跟我说话？",
+    "a": "为什么",
+    "o": [
+     "什么",
+     "哪儿",
+     "为什么",
+     "多少"
+    ],
+    "en": "I do not understand why he is unwilling to talk to me.",
+    "why": "为什么 asks for the reason behind a situation."
+   },
+   {
+    "s": "这个菜___做？我想在家试试。",
+    "a": "怎么",
+    "o": [
+     "哪里",
+     "谁",
+     "多少",
+     "怎么"
+    ],
+    "en": "How do you cook this dish? I want to try it at home.",
+    "why": "怎么 asks about the method of an action, here how to cook."
+   },
+   {
+    "s": "昨天还好好的，今天电脑___坏了？",
+    "a": "怎么",
+    "o": [
+     "怎么",
+     "什么",
+     "哪儿",
+     "几"
+    ],
+    "en": "It was fine yesterday. How did the computer break today?",
+    "why": "怎么 shows surprise at an unexpected result and asks how it happened."
+   },
+   {
+    "s": "你___每天都坐公共汽车上班？",
+    "a": "为什么",
+    "o": [
+     "什么",
+     "为什么",
+     "哪儿",
+     "谁"
+    ],
+    "en": "Why do you take the bus to work every day?",
+    "why": "为什么 asks for the reason that someone does something."
+   },
+   {
+    "s": "这个词用汉语___说？",
+    "a": "怎么",
+    "o": [
+     "什么",
+     "哪个",
+     "怎么",
+     "多少"
+    ],
+    "en": "How do you say this word in Chinese?",
+    "why": "怎么 before 说 asks about the way to say something."
+   },
+   {
+    "s": "他___没来参加会议？大家都在等他。",
+    "a": "为什么",
+    "o": [
+     "什么",
+     "哪儿",
+     "几",
+     "为什么"
+    ],
+    "en": "Why didn't he come to the meeting? Everyone is waiting for him.",
+    "why": "为什么 asks for the reason behind his absence."
+   },
+   {
+    "s": "你___一个人站在这里？不冷吗？",
+    "a": "怎么",
+    "o": [
+     "什么",
+     "怎么",
+     "谁",
+     "几"
+    ],
+    "en": "How come you are standing here alone? Aren't you cold?",
+    "why": "怎么 voices surprise at an unexpected scene and invites an explanation."
+   },
+   {
+    "s": "爸爸，天___是蓝色的？",
+    "a": "为什么",
+    "o": [
+     "什么",
+     "哪儿",
+     "为什么",
+     "几"
+    ],
+    "en": "Dad, why is the sky blue?",
+    "why": "为什么 asks about the cause of a fact."
+   }
+  ],
+  "bi-degree-difference": [
+   {
+    "s": "弟弟比我高___，我们差不多。",
+    "a": "一点儿",
+    "o": [
+     "一点儿",
+     "很",
+     "非常",
+     "最"
+    ],
+    "en": "My younger brother is a little taller than me, so we are about the same.",
+    "why": "After 比 and an adjective, 一点儿 says the gap is small."
+   },
+   {
+    "s": "北京的冬天比广州冷___。",
+    "a": "得多",
+    "o": [
+     "非常",
+     "得多",
+     "太",
+     "最"
+    ],
+    "en": "Beijing's winter is much colder than Guangzhou's.",
+    "why": "得多 after the adjective in a 比 sentence says the gap is large."
+   },
+   {
+    "s": "我的汉语比去年好___了。",
+    "a": "得多",
+    "o": [
+     "很",
+     "非常",
+     "得多",
+     "最"
+    ],
+    "en": "My Chinese is much better than last year.",
+    "why": "A 比 sentence cannot take 很 before the adjective, so 得多 shows a big gap."
+   },
+   {
+    "s": "他比我大___岁。",
+    "a": "三",
+    "o": [
+     "很",
+     "太",
+     "特别",
+     "三"
+    ],
+    "en": "He is three years older than me.",
+    "why": "A number after the adjective in a 比 sentence states the exact size of the gap."
+   },
+   {
+    "s": "今天的风比昨天大___，出门要小心。",
+    "a": "得多",
+    "o": [
+     "得多",
+     "很",
+     "非常",
+     "特别"
+    ],
+    "en": "The wind today is much stronger than yesterday, so be careful going out.",
+    "why": "得多 follows the adjective to show a big difference after 比."
+   },
+   {
+    "s": "这本书比那本贵___，你再看看。",
+    "a": "一点儿",
+    "o": [
+     "很",
+     "一点儿",
+     "非常",
+     "太"
+    ],
+    "en": "This book is a little more expensive than that one, so take another look.",
+    "why": "一点儿 after the adjective shows a slight difference in a 比 sentence."
+   },
+   {
+    "s": "哥哥比我重二十___。",
+    "a": "公斤",
+    "o": [
+     "个",
+     "本",
+     "公斤",
+     "张"
+    ],
+    "en": "My older brother is twenty kilograms heavier than me.",
+    "why": "A number plus the right measure word states the exact gap after 比."
+   },
+   {
+    "s": "她的房间比我的干净___。",
+    "a": "得多",
+    "o": [
+     "很",
+     "非常",
+     "真",
+     "得多"
+    ],
+    "en": "Her room is much cleaner than mine.",
+    "why": "得多 attaches to the adjective to mark a large gap in a 比 comparison."
+   },
+   {
+    "s": "这个西瓜比那个甜___，买这个吧。",
+    "a": "一点儿",
+    "o": [
+     "很",
+     "一点儿",
+     "非常",
+     "更"
+    ],
+    "en": "This watermelon is a bit sweeter than that one, so let us buy this one.",
+    "why": "一点儿 follows the adjective to show a small difference in a 比 sentence."
+   },
+   {
+    "s": "这个城市比我的家乡大___了。",
+    "a": "多",
+    "o": [
+     "很",
+     "更",
+     "多",
+     "最"
+    ],
+    "en": "This city is much bigger than my hometown.",
+    "why": "The pattern adjective plus 多了 shows a big gap after 比."
+   }
+  ],
+  "buru-meiyou-comparison": [
+   {
+    "s": "城市里太吵了，住在城市里___住在乡下安静。",
+    "a": "没有",
+    "o": [
+     "没有",
+     "比",
+     "往",
+     "把"
+    ],
+    "en": "The city is too noisy. Living in the city is not as quiet as living in the countryside.",
+    "why": "没有 before the second item and an adjective says the first is less than the second."
+   },
+   {
+    "s": "这家店的衣服___那家店的好看，所以我们去那家吧。",
+    "a": "不如",
+    "o": [
+     "比",
+     "不如",
+     "把",
+     "往"
+    ],
+    "en": "The clothes in this shop are not as nice as those in that shop, so let us go to that one.",
+    "why": "不如 puts the first thing below the second, which explains the choice."
+   },
+   {
+    "s": "我的汉语___他那么流利。",
+    "a": "没有",
+    "o": [
+     "比",
+     "把",
+     "没有",
+     "往"
+    ],
+    "en": "My Chinese is not as fluent as his.",
+    "why": "没有 plus 那么 and an adjective compares two things where the first falls short."
+   },
+   {
+    "s": "今天___昨天冷，可以少穿一件。",
+    "a": "没有",
+    "o": [
+     "把",
+     "从",
+     "往",
+     "没有"
+    ],
+    "en": "Today is not as cold as yesterday, so you can wear one layer less.",
+    "why": "没有 followed by the second item and an adjective shows the first is less."
+   },
+   {
+    "s": "坐公共汽车___骑自行车快，我们还是骑车去吧。",
+    "a": "不如",
+    "o": [
+     "不如",
+     "比",
+     "把",
+     "往"
+    ],
+    "en": "Taking the bus is not as fast as cycling, so let us still go by bike.",
+    "why": "不如 says the first option is worse than the second, which supports the suggestion."
+   },
+   {
+    "s": "他跑得___我快，但是他很努力。",
+    "a": "没有",
+    "o": [
+     "给",
+     "没有",
+     "被",
+     "把"
+    ],
+    "en": "He does not run as fast as I do, but he works hard.",
+    "why": "没有 compares two people and says the first falls short of the second."
+   },
+   {
+    "s": "看电影___在家看电视舒服，我想在家休息。",
+    "a": "不如",
+    "o": [
+     "比",
+     "把",
+     "不如",
+     "往"
+    ],
+    "en": "Watching a movie out is not as comfortable as watching TV at home, so I want to rest at home.",
+    "why": "不如 ranks the first activity below the second."
+   },
+   {
+    "s": "这个手机的功能___那个多。",
+    "a": "没有",
+    "o": [
+     "把",
+     "被",
+     "往",
+     "没有"
+    ],
+    "en": "This phone has fewer functions than that one.",
+    "why": "没有 before the second item and an adjective says the first has less."
+   },
+   {
+    "s": "说得好___做得好。",
+    "a": "不如",
+    "o": [
+     "把",
+     "不如",
+     "被",
+     "往"
+    ],
+    "en": "Speaking well is not as good as doing well.",
+    "why": "不如 can stand alone with a second item to say that one thing is not as good as the other."
+   },
+   {
+    "s": "北方的夏天___南方那么热。",
+    "a": "没有",
+    "o": [
+     "比",
+     "把",
+     "没有",
+     "被"
+    ],
+    "en": "Summer in the north is not as hot as in the south.",
+    "why": "没有 together with 那么 and an adjective shows the first is less hot."
+   }
+  ],
+  "beishu-multiples": [
+   {
+    "s": "我家的人口是他家的两___。",
+    "a": "倍",
+    "o": [
+     "倍",
+     "次",
+     "遍",
+     "年"
+    ],
+    "en": "My family has twice as many people as his family.",
+    "why": "倍 follows a number to say one amount is that many times the other."
+   },
+   {
+    "s": "这个房间的面积___那个的三倍。",
+    "a": "是",
+    "o": [
+     "比",
+     "是",
+     "把",
+     "往"
+    ],
+    "en": "The area of this room is three times that of the other one.",
+    "why": "The pattern A 是 B 的 number 倍 states how many times larger A is."
+   },
+   {
+    "s": "这本书三十块，那本十块，这本是那本的___倍。",
+    "a": "三",
+    "o": [
+     "二",
+     "四",
+     "三",
+     "五"
+    ],
+    "en": "This book costs thirty yuan and that one ten, so this one is three times that one.",
+    "why": "Thirty divided by ten gives three, so the number before 倍 is three."
+   },
+   {
+    "s": "去年产量是一百吨，今年是三百吨，今年的产量是去年___三倍。",
+    "a": "的",
+    "o": [
+     "比",
+     "把",
+     "往",
+     "的"
+    ],
+    "en": "Last year output was one hundred tons and this year three hundred, so this year's output is three times last year's.",
+    "why": "的 links the compared item to the number of times in the pattern A 是 B 的 number 倍."
+   },
+   {
+    "s": "八是二的___倍。",
+    "a": "四",
+    "o": [
+     "四",
+     "二",
+     "三",
+     "六"
+    ],
+    "en": "Eight is four times two.",
+    "why": "Eight divided by two gives four, so four fills the slot before 倍."
+   },
+   {
+    "s": "这家工厂的工人是那家的五___。",
+    "a": "倍",
+    "o": [
+     "次",
+     "倍",
+     "遍",
+     "年"
+    ],
+    "en": "This factory has five times as many workers as that one.",
+    "why": "倍 is the word after the number that expresses multiples."
+   },
+   {
+    "s": "去年卖了一百辆车，今年卖了四百辆，今年是去年的___倍。",
+    "a": "四",
+    "o": [
+     "二",
+     "三",
+     "四",
+     "五"
+    ],
+    "en": "They sold one hundred cars last year and four hundred this year, so this year is four times last year.",
+    "why": "Four hundred over one hundred gives four, which goes before 倍."
+   },
+   {
+    "s": "今年夏天的雨量是去年的三___。",
+    "a": "倍",
+    "o": [
+     "次",
+     "件",
+     "岁",
+     "倍"
+    ],
+    "en": "This summer's rainfall is three times last year's.",
+    "why": "倍 completes the multiple after the number."
+   },
+   {
+    "s": "他有十本，我有二十本，我的书是他的___。",
+    "a": "两倍",
+    "o": [
+     "一半",
+     "两倍",
+     "三倍",
+     "两次"
+    ],
+    "en": "He has ten books and I have twenty, so I have twice as many as he does.",
+    "why": "Twenty is two times ten, so 两倍 gives the right multiple."
+   },
+   {
+    "s": "北京的人口是我们县的十___。",
+    "a": "倍",
+    "o": [
+     "次",
+     "遍",
+     "倍",
+     "年"
+    ],
+    "en": "Beijing's population is ten times that of our county.",
+    "why": "倍 follows the number to show how many times bigger one is."
+   }
+  ],
+  "fenshu-fractions": [
+   {
+    "s": "我们公司三___一的员工是外国人。",
+    "a": "分之",
+    "o": [
+     "分之",
+     "之分",
+     "分为",
+     "之间"
+    ],
+    "en": "One third of the employees in our company are foreigners.",
+    "why": "分之 sits between the denominator and the numerator in a Chinese fraction."
+   },
+   {
+    "s": "一年有十二个月，四个月是一年的三___一。",
+    "a": "分之",
+    "o": [
+     "之分",
+     "分之",
+     "分为",
+     "份之"
+    ],
+    "en": "A year has twelve months, and four months is one third of a year.",
+    "why": "分之 joins the denominator three and the numerator one."
+   },
+   {
+    "s": "一共有四个人，三个人同意，就是四分之___的人同意。",
+    "a": "三",
+    "o": [
+     "一",
+     "二",
+     "三",
+     "四"
+    ],
+    "en": "There are four people in all and three agree, so three quarters of the people agree.",
+    "why": "The numerator follows 分之, and three out of four gives three."
+   },
+   {
+    "s": "他喝了这杯水的二___之一。",
+    "a": "分",
+    "o": [
+     "倍",
+     "次",
+     "成",
+     "分"
+    ],
+    "en": "He drank one half of this glass of water.",
+    "why": "The fraction pattern is denominator plus 分之 plus numerator, so 分 completes 二分之一."
+   },
+   {
+    "s": "全班二十个人，十个是男生，男生占全班的二分之___。",
+    "a": "一",
+    "o": [
+     "一",
+     "二",
+     "十",
+     "三"
+    ],
+    "en": "There are twenty people in the class and ten are boys, so boys make up one half of the class.",
+    "why": "Ten out of twenty is one half, so the numerator after 分之 is one."
+   },
+   {
+    "s": "地球表面大约百___之七十是水。",
+    "a": "分",
+    "o": [
+     "倍",
+     "分",
+     "次",
+     "个"
+    ],
+    "en": "About seventy percent of the Earth's surface is water.",
+    "why": "百分之 plus a number states a percentage with the same 分之 pattern."
+   },
+   {
+    "s": "九的三分之二是___。",
+    "a": "六",
+    "o": [
+     "三",
+     "四",
+     "六",
+     "五"
+    ],
+    "en": "Two thirds of nine is six.",
+    "why": "Nine divided by three is three, times two gives six."
+   },
+   {
+    "s": "一共四章，我看了三章，也就是看了这本书的___分之三。",
+    "a": "四",
+    "o": [
+     "二",
+     "六",
+     "八",
+     "四"
+    ],
+    "en": "The book has four chapters in all and I read three, so I read three quarters of it.",
+    "why": "The denominator comes before 分之, and the whole is four chapters."
+   },
+   {
+    "s": "这个班一半的人是女生，也就是___分之一的人是女生。",
+    "a": "二",
+    "o": [
+     "三",
+     "二",
+     "四",
+     "五"
+    ],
+    "en": "Half of this class are girls, that is, one half of the people are girls.",
+    "why": "One half is written 二分之一, with the denominator first."
+   },
+   {
+    "s": "大约五___之一的人会说两种语言。",
+    "a": "分",
+    "o": [
+     "倍",
+     "次",
+     "分",
+     "个"
+    ],
+    "en": "About one fifth of the people can speak two languages.",
+    "why": "分之 expresses the part of a whole, so 分 completes 五分之一."
+   }
+  ],
+  "chadianr-nearly": [
+   {
+    "s": "路上太滑，我___摔倒了。",
+    "a": "差点儿",
+    "o": [
+     "差点儿",
+     "有点儿",
+     "一点儿",
+     "多点儿"
+    ],
+    "en": "The road was so slippery that I almost fell down.",
+    "why": "差点儿 before a verb plus 了 says something nearly happened but did not."
+   },
+   {
+    "s": "他太紧张了，___忘了自己的名字。",
+    "a": "差点儿",
+    "o": [
+     "一点儿",
+     "差点儿",
+     "多点儿",
+     "少点儿"
+    ],
+    "en": "He was so nervous that he almost forgot his own name.",
+    "why": "差点儿 shows a near miss: the forgetting nearly happened."
+   },
+   {
+    "s": "车来得太快了，我___被撞到。",
+    "a": "差点儿",
+    "o": [
+     "一点儿",
+     "多点儿",
+     "差点儿",
+     "慢点儿"
+    ],
+    "en": "The car came so fast that I was almost hit.",
+    "why": "差点儿 marks an unwanted event that nearly happened."
+   },
+   {
+    "s": "我___把手机丢了，幸好朋友帮我找到了。",
+    "a": "差点儿",
+    "o": [
+     "一点儿",
+     "有点儿",
+     "慢点儿",
+     "差点儿"
+    ],
+    "en": "I almost lost my phone, but luckily my friend helped me find it.",
+    "why": "差点儿 says the loss nearly happened, which fits the relief that follows."
+   },
+   {
+    "s": "听到这个消息，我___哭了。",
+    "a": "差点儿",
+    "o": [
+     "差点儿",
+     "一点儿",
+     "多点儿",
+     "快点儿"
+    ],
+    "en": "When I heard the news, I almost cried.",
+    "why": "差点儿 before a verb tells us the action came close but did not occur."
+   },
+   {
+    "s": "我___错过了最后一班地铁。",
+    "a": "差点儿",
+    "o": [
+     "一点儿",
+     "差点儿",
+     "多点儿",
+     "早点儿"
+    ],
+    "en": "I almost missed the last subway train.",
+    "why": "差点儿 expresses that missing the train nearly happened."
+   },
+   {
+    "s": "他走得太急，___撞到了路边的树。",
+    "a": "差点儿",
+    "o": [
+     "一点儿",
+     "多点儿",
+     "差点儿",
+     "慢点儿"
+    ],
+    "en": "He walked so fast that he almost hit the tree by the road.",
+    "why": "差点儿 describes a near collision that did not quite happen."
+   },
+   {
+    "s": "比赛结束前一分钟，我们___输了。",
+    "a": "差点儿",
+    "o": [
+     "一点儿",
+     "多点儿",
+     "快点儿",
+     "差点儿"
+    ],
+    "en": "One minute before the match ended, we almost lost.",
+    "why": "差点儿 says losing came very close but did not happen."
+   },
+   {
+    "s": "汤太烫了，我___烫到舌头。",
+    "a": "差点儿",
+    "o": [
+     "一点儿",
+     "差点儿",
+     "多点儿",
+     "少点儿"
+    ],
+    "en": "The soup was so hot that I almost burned my tongue.",
+    "why": "差点儿 shows a near accident with the verb that follows."
+   },
+   {
+    "s": "看到那只大狗，孩子___吓哭了。",
+    "a": "差点儿",
+    "o": [
+     "一点儿",
+     "多点儿",
+     "差点儿",
+     "慢点儿"
+    ],
+    "en": "Seeing the big dog, the child was almost frightened into tears.",
+    "why": "差点儿 before the verb says the child came close to crying."
+   }
+  ],
+  "lai-qu-purpose": [
+   {
+    "s": "周末我想___超市买一些水果。",
+    "a": "去",
+    "o": [
+     "去",
+     "从",
+     "往",
+     "给"
+    ],
+    "en": "This weekend I want to go to the supermarket to buy some fruit.",
+    "why": "The pattern 去 plus a place plus a verb gives the purpose of going."
+   },
+   {
+    "s": "我今天在家，你___我家吃饭吧。",
+    "a": "来",
+    "o": [
+     "从",
+     "来",
+     "往",
+     "给"
+    ],
+    "en": "I am at home today, so come to my place to eat.",
+    "why": "来 shows movement toward the speaker's location, followed by the purpose."
+   },
+   {
+    "s": "弟弟去商店___了一瓶牛奶。",
+    "a": "买",
+    "o": [
+     "睡",
+     "跑",
+     "买",
+     "唱"
+    ],
+    "en": "My younger brother went to the shop and bought a bottle of milk.",
+    "why": "After 去 and a place, the verb names what the person does there."
+   },
+   {
+    "s": "我下午要去银行___钱。",
+    "a": "存",
+    "o": [
+     "吃",
+     "睡",
+     "唱",
+     "存"
+    ],
+    "en": "This afternoon I am going to the bank to deposit money.",
+    "why": "The verb after 去 and the place states the purpose, and only 存 suits money at a bank."
+   },
+   {
+    "s": "她到北京来___汉语。",
+    "a": "学",
+    "o": [
+     "学",
+     "睡",
+     "唱",
+     "哭"
+    ],
+    "en": "She came to Beijing to study Chinese.",
+    "why": "来 plus a place plus a verb says what she came to do."
+   },
+   {
+    "s": "我们一起去图书馆___书吧。",
+    "a": "借",
+    "o": [
+     "洗",
+     "借",
+     "睡",
+     "跑"
+    ],
+    "en": "Let us go to the library together to borrow books.",
+    "why": "The verb after the place gives the purpose of going to the library."
+   },
+   {
+    "s": "你去楼下___一下快递吧。",
+    "a": "取",
+    "o": [
+     "睡",
+     "跑",
+     "取",
+     "唱"
+    ],
+    "en": "Go downstairs and pick up the parcel.",
+    "why": "去 plus a place plus a verb states the errand, and 取 fits a parcel."
+   },
+   {
+    "s": "明天你___我这儿玩吧。",
+    "a": "来",
+    "o": [
+     "去",
+     "从",
+     "往",
+     "来"
+    ],
+    "en": "Come and play at my place tomorrow.",
+    "why": "来 is right because the destination is where the speaker is."
+   },
+   {
+    "s": "爸爸去机场___朋友了。",
+    "a": "接",
+    "o": [
+     "洗",
+     "接",
+     "睡",
+     "唱"
+    ],
+    "en": "Dad went to the airport to pick up a friend.",
+    "why": "The verb 接 after the place gives the purpose of going to the airport."
+   },
+   {
+    "s": "我们去电影院___电影吧。",
+    "a": "看",
+    "o": [
+     "洗",
+     "睡",
+     "看",
+     "吃"
+    ],
+    "en": "Let us go to the cinema to watch a movie.",
+    "why": "去 plus a place plus 看 states the purpose of going to the cinema."
+   }
+  ],
+  "jiushi-zhishi-but": [
+   {
+    "s": "这家饭馆的菜很好吃，___有点儿远。",
+    "a": "就是",
+    "o": [
+     "就是",
+     "所以",
+     "因为",
+     "如果"
+    ],
+    "en": "The food at this restaurant is delicious, it is just a bit far.",
+    "why": "就是 introduces a small downside after praise."
+   },
+   {
+    "s": "这个手机用起来很方便，___电池不太耐用。",
+    "a": "只是",
+    "o": [
+     "所以",
+     "只是",
+     "因为",
+     "如果"
+    ],
+    "en": "This phone is convenient to use, it is just that the battery does not last long.",
+    "why": "只是 adds a minor drawback after a positive statement."
+   },
+   {
+    "s": "他人很好，工作也认真，___有时候太着急。",
+    "a": "就是",
+    "o": [
+     "所以",
+     "因为",
+     "就是",
+     "如果"
+    ],
+    "en": "He is a nice person and works carefully, he is just sometimes too hasty.",
+    "why": "就是 brings in a small flaw after a positive description."
+   },
+   {
+    "s": "这个房子很大很亮，___离地铁站远了一点儿。",
+    "a": "只是",
+    "o": [
+     "虽然",
+     "或者",
+     "然后",
+     "只是"
+    ],
+    "en": "This house is big and bright, it is only a little far from the subway station.",
+    "why": "只是 points to a small catch after praise."
+   },
+   {
+    "s": "她唱歌唱得不错，___声音小了点儿。",
+    "a": "就是",
+    "o": [
+     "就是",
+     "或者",
+     "所以",
+     "然后"
+    ],
+    "en": "She sings quite well, it is just that her voice is a bit quiet.",
+    "why": "就是 introduces a small shortcoming after a compliment."
+   },
+   {
+    "s": "这件外套很暖和，___颜色我不太喜欢。",
+    "a": "只是",
+    "o": [
+     "因为",
+     "只是",
+     "所以",
+     "如果"
+    ],
+    "en": "This coat is very warm, it is just that I do not like the color much.",
+    "why": "只是 introduces a minor point against an otherwise good thing."
+   },
+   {
+    "s": "北京的秋天真漂亮，___风有点儿大。",
+    "a": "就是",
+    "o": [
+     "所以",
+     "然后",
+     "就是",
+     "虽然"
+    ],
+    "en": "Autumn in Beijing is beautiful, it is just a bit windy.",
+    "why": "就是 follows praise and flags a small downside."
+   },
+   {
+    "s": "我的新同事很友好，___我们还不太熟。",
+    "a": "只是",
+    "o": [
+     "所以",
+     "因为",
+     "如果",
+     "只是"
+    ],
+    "en": "My new colleague is friendly, it is just that we do not know each other well yet.",
+    "why": "只是 adds a small caveat after a positive remark."
+   },
+   {
+    "s": "这道题不难，___我今天有点儿累，看不进去。",
+    "a": "只是",
+    "o": [
+     "所以",
+     "只是",
+     "或者",
+     "如果"
+    ],
+    "en": "This problem is not hard, it is just that I am a bit tired today and cannot focus.",
+    "why": "只是 gives a small catch that explains why things are not going well."
+   },
+   {
+    "s": "这个电影演员演得很好，___故事有点儿长。",
+    "a": "就是",
+    "o": [
+     "所以",
+     "因为",
+     "就是",
+     "或者"
+    ],
+    "en": "The actors in this movie perform very well, it is just that the story is a bit long.",
+    "why": "就是 raises a small complaint after praising the actors."
    }
   ]
  }
