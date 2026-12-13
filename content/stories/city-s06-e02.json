@@ -141,7 +141,7 @@
       "The street"
      ],
      "answer": 1,
-     "explain": "The answer is \"The back door\"."
+     "explain": "Emma says, \"Put the ball near the door.\" The back door of the garden is where the red ball goes now."
     },
     {
      "q": "What is loose?",
@@ -261,7 +261,7 @@
       "A bird"
      ],
      "answer": 1,
-     "explain": "The answer is \"A cat\"."
+     "explain": "James asks, \"Is he behind that tree?\" and Emma answers, \"No, just a little cat.\" The animal behind the tree is a cat, not Buddy."
     },
     {
      "q": "Who opens the blue door?",
@@ -271,7 +271,7 @@
       "Maya"
      ],
      "answer": 2,
-     "explain": "The answer is \"Maya\"."
+     "explain": "Maya greets them, \"Hello! Why are you here?\" She is the person who answers the blue door and offers to help."
     },
     {
      "q": "Where does Maya point?",
@@ -281,7 +281,7 @@
       "The kitchen"
      ],
      "answer": 0,
-     "explain": "The answer is \"The hedge\"."
+     "explain": "Maya tells them, \"Look near the park\" and points them to the hedge in the panel, which is where she saw a dog."
     }
    ],
    "clue": {
@@ -528,7 +528,7 @@
       "Yellow"
      ],
      "answer": 0,
-     "explain": "The answer is \"Blue\"."
+     "explain": "Emma says, \"The bell is near the park.\" In the picture the bell is blue, the same blue bell that Buddy likes."
     },
     {
      "q": "What do they follow?",
@@ -538,7 +538,7 @@
       "Paw prints"
      ],
      "answer": 2,
-     "explain": "The answer is \"Paw prints\"."
+     "explain": "James says, \"Look! Another print by the door,\" and Emma asks, \"Can we follow this paw print?\" They follow Buddy's paw prints."
     },
     {
      "q": "What color is the last door?",
