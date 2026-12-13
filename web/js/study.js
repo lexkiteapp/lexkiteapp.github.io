@@ -123,7 +123,7 @@
     // Từ thông báo "sắp quên" (checkReminder): ôn đúng nhóm từ sắp quên bằng chế độ học nhanh (nguồn 'forgetting')
     if (query && query.get && query.get('src') === 'forgetting' && App.forgetting().length) { location.hash = '#/practice/learn?src=forgetting'; return; }
     const ahead = Math.min(7, Math.max(0, +((query && query.get && query.get('ahead')) || 0)));
-    // 🎨 Stitch v2 (cờ ux1): vào bằng thanh tab (#/review?hub=1) → màn "Ôn" của Stitch (Ux1.reviewHub); nút Bắt đầu mở phiên ôn này (#/review). Mọi lối cũ (?ahead= ?src= ?w=, #/review trần) vẫn vào thẳng phiên ôn.
+    // Stitch v2 (cờ ux1): #/review?hub=1 → màn Ôn (Ux1.reviewHub); lối cũ vẫn vào thẳng phiên ôn.
     if (query && query.get && query.get('hub') === '1' && window.Ux1 && Ux1.reviewHub && self.ST2 && ST2.review && App.ux1On && App.ux1On()) { Ux1.reviewHub(); return; }
     if (!Object.keys(state.cards).length) {
       document.body.classList.remove('focus'); // chưa có thẻ → không có phiên ôn: giữ thanh tab để người dùng đi tiếp (không kẹt)
@@ -412,7 +412,7 @@
 
   // ================= TRUNG TÂM LUYỆN TẬP =================
   App.shellOn = tl => { try { return [true, 1, '1', 'true'].includes(JSON.parse(localStorage.getItem('lk.cfg')).v[tl + '_shell']); } catch (e) { return false; } }; // cờ cấu hình <tl>_shell: MẶC ĐỊNH TẮT (khung bài ko ẩn hoàn toàn)
-  const espTL = tl => (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), tl)); // zh/fi: một bài điền từ + gx (js/espr.js TLC)
+  const espTL = tl => (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), tl));
   const MODES = {
     learn: { em: '🧠', get name() { return t('Học thông minh'); }, run: runLearn },
     mcq: { em: '🧩', get name() { return t('Trắc nghiệm'); }, run: src => runQuiz(src, 'mcq') },
@@ -425,18 +425,18 @@
     crossword: { em: '🧩', get name() { return t('Ô chữ mỗi ngày'); }, run: runCrossword },
     match: { em: '⚡', get name() { return t('Ghép thẻ'); }, run: runMatch },
     speak: { em: '🎙️', get name() { return t('Luyện phát âm'); }, run: runSpeak },
-    // ngôn ngữ đích (<tl> = es|fr|pt|ja…): <tl> luyện (js/espr.js, bảng TLC), <tl>d lộ trình ngày (cpack/es-app/day-ui.js), <tl>p phát âm (pron-ui.js, TLX), <tl>x định dạng thi (exam-ui.js, TX), <tl>l xếp lớp (tlpl.js)
+    // <tl> = es|fr|pt|ja|zh|fi…: <tl> luyện (espr.js TLC), <tl>d ngày, <tl>p phát âm, <tl>x thi, <tl>l xếp lớp
     esp: { em: '🇪🇸', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'))) },
     esx: { em: '🇪🇸', get name() { return t('Luyện định dạng DELE/SIELE'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'))) },
     esd: { em: '📅', get name() { return t('Luyện tiếng Tây Ban Nha'); }, run: (src, q) => App.need('esday').then(() => App.esday && App.esday(q.get('d'))) }, esl: { em: '🧭', get name() { return t('Kiểm tra trình độ (5 phút)'); }, run: () => App.need('esl').then(() => App.tlpl && App.tlpl('es')) }, frl: { em: '🧭', get name() { return t('Kiểm tra trình độ (5 phút)'); }, run: () => App.need('frl').then(() => App.tlpl && App.tlpl('fr')) }, ptl: { em: '🧭', get name() { return t('Kiểm tra trình độ (5 phút)'); }, run: () => App.need('ptl').then(() => App.tlpl && App.tlpl('pt')) }, es: { em: '🇪🇸', get name() { return t('Luyện tiếng Tây Ban Nha'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'))) },
     frp: { em: '🇫🇷', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'), 'fr')) },
     frd: { em: '📅', get name() { return t('Luyện tiếng Pháp'); }, run: (src, q) => App.need('frday').then(() => App.frday && App.frday(q.get('d'))) },
-    fr: { em: '🇫🇷', get name() { return t('Luyện tiếng Pháp'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'fr')) },
+    fr: { em: '🇫🇷', get name() { return t('Luyện tiếng Pháp'); }, run: espTL('fr') },
     ptd: { em: '📅', get name() { return t('Luyện tiếng Bồ Đào Nha'); }, run: (src, q) => App.need('ptday').then(() => App.ptday && App.ptday(q.get('d'))) },
-    pt: { em: '🇧🇷', get name() { return t('Luyện tiếng Bồ Đào Nha'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'pt')) },
+    pt: { em: '🇧🇷', get name() { return t('Luyện tiếng Bồ Đào Nha'); }, run: espTL('pt') },
     ptp: { em: '🇧🇷', get name() { return t('Luyện phát âm'); }, run: (src, q) => App.need('espr').then(() => App.espron && App.espron(q.get('tp'), q.get('m'), 'pt')) },
     frx: { em: '🇫🇷', get name() { return t('Luyện định dạng DELF/DALF'); }, run: (src, q) => App.need('esx').then(() => App.esexam && App.esexam(q.get('lv'), q.get('e'), q.get('p'), 'fr')) },
-    ja: { em: '🇯🇵', get name() { return t('Luyện tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.espr && App.espr(q.get('lv'), q.get('p'), 'ja')) },
+    ja: { em: '🇯🇵', get name() { return t('Luyện tiếng Nhật'); }, run: espTL('ja') },
     zh: { em: '🇨🇳', get name() { return t('Luyện tiếng Trung'); }, run: espTL('zh') },
     fi: { em: '🇫🇮', get name() { return t('Luyện tiếng Phần Lan'); }, run: espTL('fi') },
     jak: { em: '🇯🇵', get name() { return t('Chữ cái tiếng Nhật'); }, run: (src, q) => App.need('espr').then(() => App.need('jakana')).then(() => App.jakana && App.jakana(q.get('sc'), q.get('r'), q.get('m'))) },
@@ -487,7 +487,7 @@
         <button class="btn lg block sheet-next" id="nextQ">${t('Tiếp tục')}<span class="kbd-hint" aria-hidden="true"> ↵</span></button></div></div>`;
       // chừa đáy đúng chiều cao bảng phản hồi
       const fit = () => { const sh = $('.sheet', fb), wrap = box.closest('.study-wrap'); if (sh && wrap) wrap.style.setProperty('--sheet-h', (sh.offsetHeight || 280) + 'px'); };
-      // INP (mqa 14/11: 200 ms @4×, style 39 + layout 46 ms ép đồng bộ): chèn .sheet (cố định đáy) KHÔNG đổi bố cục trang; chừa đáy (.sheet-up → luật :has trong style.css), đo chiều cao, cuộn, focus đều chạy SAU lần vẽ
+      // INP (mqa 14/11): chèn .sheet không đổi bố cục; chừa đáy, đo, cuộn, focus chạy SAU lần vẽ
       later(() => { const s0 = $('.sheet', fb); if (s0) s0.classList.add('sheet-up'); fit(); $('#nextQ') && $('#nextQ').focus({ preventScroll: true }); const sh = $('.sheet', fb), tg = $('.option.right', box) || $('.q-card', box) || box; if (!sh || !tg) return; const top = sh.getBoundingClientRect().top, r = tg.getBoundingClientRect(); if (r.bottom > top - 12) scrollBy({ top: Math.min(r.bottom - top + 16, Math.max(0, r.top - 72)), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }); // đáp án đúng không bị khung kết quả che
       if (FX && (!ok || (ty && ty.typo))) later(() => FX.explain(fb, w.word, fit)); // 💡 Giải thích: chỉ khi từ có ghi chú "Hiểu sâu"
       const tr = $('[data-tr]', fb); if (tr) tr.onclick = async () => { const t = $('.sheet-tr', fb); if (!t.hidden) { t.hidden = true; return; } t.hidden = false; t.textContent = '…'; const L = I18N.learnLang(); t.textContent = L === 'vi' ? await Dict.translateVi(w.ex) : await Dict.translateTo(w.ex, L); };
