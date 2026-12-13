@@ -2703,43 +2703,155 @@
  },
  "pretend-neun-cheokhada": {
   "t": "-(으)ㄴ / 는 척하다 – so tun als ob",
-  "x": "Verben im Präsens 는 척해요, Vergangenheit und Adjektive (으)ㄴ 척해요, Nomen 인 척해요. Man verhält sich, wie es nicht stimmt: \"저는 자는 척했어요.\" (Ich tat, als schliefe ich.) \"알면서 모르는 척하지 마세요.\" (Tun Sie nicht so, als wüssten Sie es nicht.) \"괜찮은 척 웃었어요.\" (Ich lächelte und tat, als ginge es mir gut.) 체하다 bedeutet dasselbe. Für bloßen Anschein, der wahr sein kann, -(으)ㄴ / 는 것 같아요."
+  "x": "Bei Verben im Präsens steht 는 척해요, bei Vergangenheitsverben und Adjektiven (으)ㄴ 척해요, bei Nomen 인 척해요. Es bedeutet, so zu tun, als ob etwas wäre, was nicht stimmt: \"저는 자는 척했어요.\" (Ich habe so getan, als würde ich schlafen.) \"알면서 모르는 척하지 마세요.\" (Tu nicht so, als wüsstest du es nicht.) \"괜찮은 척 웃었어요.\" (Ich lächelte und tat so, als wäre alles in Ordnung.) 체하다 bedeutet dasselbe. Für einen bloßen Anschein, der durchaus zutreffen kann, nimmt man stattdessen -(으)ㄴ / 는 것 같아요. 척 ist ein Nomen, also muss das Verb 하다 folgen: 했어요 oder 해요.",
+  "mw": [
+   "척 braucht das Verb 하다: 척했어요, nicht 척한다요.",
+   "Das Muster endet auf ein Verb, nicht auf die Partikel 에요: 모르는 척했어요."
+  ],
+  "ow": {
+   "척에요": "척에요 hängt eine Kopula-artige Endung an das Nomen 척; das Muster braucht das Verb 하다: 척해요 / 척했어요.",
+   "척이요": "척이요 ist keine echte Endung; das Muster braucht das Verb 하다: 척해요 / 척했어요.",
+   "척한다요": "척한다요 ist keine echte Endung; die höflichen Formen sind 척해요 und 척했어요."
+  }
  },
  "no-way-eul-riga-eopda": {
   "t": "-(으)ㄹ 리가 없다 – unmöglich",
-  "x": "Nach Vokal ㄹ 리가 없어요, nach Konsonant 을 리가 없어요; ㄹ-Stämme 리가 없어요; Vergangenheit -았을 / -었을 리가 없어요. Weist etwas aufgrund des Wissens als unmöglich zurück: \"그 사람이 거짓말을 할 리가 없어요.\" (Er würde niemals lügen.) \"벌써 끝났을 리가 없어요.\" (Es kann noch nicht vorbei sein.) Die Frage -(으)ㄹ 리가 있어요? verneint ebenso. Es geht um Wahrscheinlichkeit, nicht Fähigkeit (-(으)ㄹ 수 없다)."
+  "x": "Nach einem Vokal steht ㄹ 리가 없어요, nach einem Konsonanten 을 리가 없어요; ㄹ-Stämme nehmen 리가 없어요; die Vergangenheit lautet -았을 / -었을 리가 없어요. Man weist etwas aufgrund seines Wissens als unmöglich zurück: \"그 사람이 거짓말을 할 리가 없어요.\" (Auf keinen Fall würde er lügen.) \"벌써 끝났을 리가 없어요.\" (Es kann unmöglich schon vorbei sein.) Die Frage -(으)ㄹ 리가 있어요? drückt dieselbe Verneinung aus. Es beurteilt Wahrscheinlichkeit, nicht Fähigkeit; dafür gilt -(으)ㄹ 수 없다. Nach 리 steht immer die Partikel 가, nie 를 oder 에.",
+  "mw": [
+   "Die Partikel nach 리 ist 가, nicht 를: 할 리가 없어요.",
+   "Eine Vermutung in der Vergangenheit braucht 았을 / 었을 vor 리: 도착했을 리가 없어요."
+  ],
+  "ow": {
+   "리를": "리를 markiert 리 als Objekt; das Muster braucht die Subjektpartikel 가: 리가 없다.",
+   "리에": "리에 markiert Ort oder Zeit; das Muster braucht die Subjektpartikel 가: 리가 없다.",
+   "리로": "리로 markiert Richtung oder Mittel; das Muster braucht die Subjektpartikel 가: 리가 없다."
+  }
  },
  "no-choice-eul-subakke-eopda": {
   "t": "-(으)ㄹ 수밖에 없다 – keine Wahl",
-  "x": "Nach Vokal ㄹ 수밖에 없어요, nach Konsonant 을 수밖에 없어요; ㄹ-Stämme 수밖에. Es gibt nur eine mögliche Handlung oder Folge: \"비가 와서 취소할 수밖에 없어요.\" (Es regnet, wir müssen absagen.) \"막차가 끊겨서 걸을 수밖에 없었어요.\" (Der letzte Bus war weg, ich musste laufen.) \"그렇게 연습하니 잘할 수밖에 없어요.\" (Bei so viel Übung muss man ja gut sein.) Nicht mit -(으)ㄹ 수 없다 'nicht können' verwechseln."
+  "x": "Nach einem Vokal steht ㄹ 수밖에 없어요, nach einem Konsonanten 을 수밖에 없어요; ㄹ-Stämme nehmen 수밖에. Es sagt, dass es nur eine mögliche Handlung oder ein natürliches Ergebnis gibt: \"비가 와서 취소할 수밖에 없어요.\" (Es regnet, also müssen wir absagen.) \"막차가 끊겨서 걸을 수밖에 없었어요.\" (Der letzte Bus war weg, also musste ich laufen.) \"그렇게 연습하니 잘할 수밖에 없어요.\" (Bei so viel Üben bist du natürlich gut.) Nicht mit -(으)ㄹ 수 없다, 'nicht können', verwechseln. 밖에 verlangt ein verneintes Verb, hier 없다; 있어요 steht nie.",
+  "mw": [
+   "Die Partikel ist 밖에, direkt an 수 gefügt: 수밖에 없어요, nicht 수를 없어요.",
+   "밖에 braucht immer ein verneintes Verb: 없어요, nicht 있어요."
+  ],
+  "ow": {
+   "수를": "수를 markiert 수 als Objekt; das Muster 'keine Wahl' braucht 수밖에 mit einem verneinten Verb.",
+   "수에": "수에 markiert 수 mit einer Ortspartikel; das Muster 'keine Wahl' braucht 수밖에 mit einem verneinten Verb.",
+   "수로": "수로 markiert 수 mit einer Mittelpartikel; das Muster 'keine Wahl' braucht 수밖에 mit einem verneinten Verb."
+  }
  },
  "cannot-help-ji-aneul-su-eopda": {
   "t": "-지 않을 수 없다 – nicht umhinkönnen",
-  "x": "지 않을 수 없다 an den Stamm, ohne Änderung bei Endkonsonanten. Die doppelte Verneinung bedeutet 'nicht anders können', häufig in Schrift und förmlicher Rede: \"그 소식에 놀라지 않을 수 없었어요.\" (Ich konnte nicht anders, als überrascht zu sein.) \"그의 노력을 칭찬하지 않을 수 없어요.\" (Man muss seinen Einsatz loben.) \"다시 생각하지 않을 수 없었어요.\" (Ich musste noch einmal nachdenken.) Alltags eher -(으)ㄹ 수밖에 없다. Zeitform an 없다."
+  "x": "Man hängt 지 않을 수 없다 an den Stamm, ohne Änderung bei Endkonsonanten. Die doppelte Verneinung drückt stark 'nicht anders können als' aus und ist in Schrift und formaler Rede üblich: \"그 소식에 놀라지 않을 수 없었어요.\" (Ich musste über die Nachricht staunen.) \"그의 노력을 칭찬하지 않을 수 없어요.\" (Man muss seine Mühe loben.) \"다시 생각하지 않을 수 없었어요.\" (Ich musste noch einmal nachdenken.) Im Alltag bevorzugt man -(으)ㄹ 수밖에 없다. Die Zeit steht an 없다. Das erste 않을 ist die Attributform von 않다, also nicht 않는 oder 않은.",
+  "mw": [
+   "Die Attributform vor 수 ist 을, nicht 는: 않을 수 없었어요.",
+   "Füge kein 서 in das Muster ein: 웃지 않을 수 없었어요."
+  ],
+  "ow": {
+   "않아서": "않아서 bedeutet 'weil (es) nicht ist'; die doppelte Verneinung braucht die Attributform 않을 vor 수.",
+   "않는": "않는 ist die Präsens-Attributform; vor 수 braucht das Muster 않을.",
+   "않은": "않은 ist die Vergangenheits-Attributform; vor 수 braucht das Muster 않을.",
+   "은": "은 ist eine Themapartikel oder Attributform; das Muster braucht die Attributform 을 nach 않.",
+   "는": "는 ist eine Themapartikel oder Attributform; das Muster braucht 지 않을 수 없다.",
+   "고": "고 bedeutet 'und' und verbindet Sätze; die doppelte Verneinung braucht 지 않을 수 없다.",
+   "게": "게 macht ein Adjektiv zum Adverb; die doppelte Verneinung braucht 지 않을 수 없다.",
+   "기": "기 macht ein Verb zum Nomen; die doppelte Verneinung braucht 지 않을 수 없다.",
+   "적": "적 steht in -(으)ㄴ 적이 있다 (schon einmal getan haben); die doppelte Verneinung braucht 지 않을 수 없다.",
+   "데": "데 bedeutet 'Ort oder Situation'; die doppelte Verneinung braucht 지 않을 수 없다.",
+   "줄": "줄 steht in -(으)ㄹ 줄 알다 (wissen, wie man etwas tut); die doppelte Verneinung braucht 수 없다."
+  }
  },
  "as-eun-daero": {
   "t": "-(으)ㄴ / 는 대로 – wie; sobald",
-  "x": "Mit Vergangenheit (으)ㄴ 대로 oder Präsens 는 대로 heißt es 'so wie': \"제가 말한 대로 하세요.\" (Tun Sie, wie ich sagte.) \"보는 대로 그려 보세요.\" (Zeichnen Sie es, wie Sie es sehen.) 는 대로 kann auch 'sobald' heißen, bezogen auf die Zukunft: \"도착하는 대로 전화할게요.\" (Ich rufe an, sobald ich ankomme.) Nomen direkt: 계획대로, 'planmäßig'. Im Sinn 'sobald' kein 았 / 었 vor 는 대로."
+  "x": "Mit 은 대로 (Vergangenheit) oder 는 대로 (Präsens) bedeutet es 'so, wie': \"제가 말한 대로 하세요.\" (Machen Sie es so, wie ich gesagt habe.) \"보는 대로 그려 보세요.\" (Zeichne es genau so, wie du es siehst.) 는 대로 kann auch 'sobald' heißen, mit Zukunftsbezug: \"도착하는 대로 전화할게요.\" (Ich rufe an, sobald ich ankomme.) Nomen schließen direkt an: 계획대로, 'nach Plan'. Setze in der Bedeutung 'sobald' kein 았 / 었 vor 는 대로. Nach einem Verb ist 대로 ein abhängiges Nomen und wird getrennt geschrieben: 말한 대로, nach einem Nomen dagegen angehängt.",
+  "mw": [
+   "Das Wort ist 대로, nicht 때로 ('manchmal'): 말한 대로 하세요.",
+   "Kein Vergangenheitszeichen vor 는 대로: 도착하는 대로, nicht 도착했는 대로."
+  ],
+  "ow": {
+   "때로": "때로 bedeutet 'manchmal'; 'so, wie' braucht 대로.",
+   "채로": "채로 bedeutet 'in diesem Zustand'; 'so, wie' braucht 대로.",
+   "만큼로": "만큼로 ist keine echte Form; 'so, wie' braucht 대로.",
+   "만큼": "만큼 bedeutet 'in dem Maße, wie'; 'so, wie' braucht 대로.",
+   "동안": "동안 bedeutet 'während'; 'so, wie' braucht 대로.",
+   "나오던": "나오던 ist die retrospektive Attributform (kam früher heraus); 'sobald' braucht das Präsens 나오는.",
+   "나와": "나와 ist die -아 / -어-Form von 나오다; vor 대로 nimmt das Verb die Attributform 는: 나오는.",
+   "나오고": "나오고 bedeutet 'kommt heraus und ...'; vor 대로 nimmt das Verb die Attributform 는: 나오는."
+  }
  },
  "as-much-as-eun-mankeum": {
   "t": "-(으)ㄴ / 는 만큼 – so viel wie",
-  "x": "Vergangenheit und Adjektive (으)ㄴ 만큼, Verben im Präsens 는 만큼, Nomen 만큼. Das Ergebnis entspricht dem Maß des ersten Teils: \"노력한 만큼 결과가 나와요.\" (Das Ergebnis entspricht dem Einsatz.) \"먹는 만큼 운동해야 해요.\" (Man sollte so viel Sport treiben, wie man isst.) Auch 'da', als Begründung: \"비싼 만큼 품질이 좋아요.\" (Teuer, dafür entsprechend gut.) Nach Nomen zusammen: 너만큼, 'so wie du'."
+  "x": "Vergangenheitsverben und Adjektive nehmen (으)ㄴ 만큼, Präsensverben 는 만큼, Nomen 만큼. Das Ergebnis entspricht dem Grad des ersten Teils: \"노력한 만큼 결과가 나와요.\" (Man erzielt Ergebnisse im Verhältnis zur Mühe.) \"먹는 만큼 운동해야 해요.\" (Du solltest so viel Sport treiben, wie du isst.) Es kann auch 'da' bedeuten und einen Grund nennen: \"비싼 만큼 품질이 좋아요.\" (Weil es teuer ist, ist es entsprechend gut.) Nach einem Nomen schreibt man es angehängt: 너만큼, 'so viel wie du'. Für das Präsens gilt die Attributform 는, nicht das Futur 을, das zu -(으)ㄹ 만큼 gehört.",
+  "mw": [
+   "'Im Verhältnis zu' braucht 만큼, nicht 동안 ('während'): 노력한 만큼.",
+   "Füge hier keine Partikel nach 만큼 an: 드세요 folgt direkt."
+  ],
+  "ow": {
+   "동안": "동안 bedeutet 'während'; 'so viel wie, im Verhältnis zu' braucht 만큼.",
+   "때문": "때문 bedeutet 'wegen'; 'so viel wie, im Verhältnis zu' braucht 만큼.",
+   "채로": "채로 bedeutet 'in diesem Zustand'; 'so viel wie, im Verhältnis zu' braucht 만큼.",
+   "김에": "김에 bedeutet 'bei der Gelegenheit'; 'so viel wie, im Verhältnis zu' braucht 만큼."
+  }
  },
  "enough-to-eul-mankeum": {
   "t": "-(으)ㄹ 만큼 – so sehr, dass",
-  "x": "Nach Vokal ㄹ 만큼, nach Konsonant 을 만큼; ㄹ-Stämme 만큼. Beschreibt das Ausmaß durch die mögliche Wirkung: \"눈물이 날 만큼 웃었어요.\" (Ich lachte, bis mir die Tränen kamen.) \"혼자 살 수 있을 만큼 벌어요.\" (Ich verdiene genug, um allein zu leben.) \"놀랄 만큼 조용했어요.\" (Es war überraschend still.) -(으)ㄹ 정도로 ist ähnlich. Vergleiche -(으)ㄴ 만큼, das an tatsächlich Geschehenem misst."
+  "x": "Nach einem Vokal steht ㄹ 만큼, nach einem Konsonanten 을 만큼; ㄹ-Stämme nehmen 만큼. Es beschreibt, wie groß etwas ist, anhand der möglichen Wirkung: \"눈물이 날 만큼 웃었어요.\" (Ich habe so gelacht, dass mir die Tränen kamen.) \"혼자 살 수 있을 만큼 벌어요.\" (Ich verdiene genug, um allein zu leben.) \"놀랄 만큼 조용했어요.\" (Es war erstaunlich still.) -(으)ㄹ 정도로 ist bedeutungsähnlich. Vergleiche -(으)ㄴ 만큼, das an etwas tatsächlich Geschehenem misst. Die Attributform ist immer ㄹ / 을 (Futurtyp), da sie eine mögliche, keine wirkliche Wirkung misst.",
+  "mw": [
+   "Das Gradwort ist 만큼, nicht 때문 ('weil'): 날 만큼.",
+   "채로 bedeutet 'in diesem Zustand' und ist kein Gradwort: 아플 만큼."
+  ],
+  "ow": {
+   "동안": "동안 bedeutet 'während'; das Muster 'in dem Maße, dass' braucht 만큼.",
+   "때문": "때문 bedeutet 'wegen'; das Muster 'in dem Maße, dass' braucht 만큼.",
+   "채로": "채로 bedeutet 'in diesem Zustand'; das Muster 'in dem Maße, dass' braucht 만큼.",
+   "때문에": "때문에 bedeutet 'wegen'; das Muster 'in dem Maße, dass' braucht 만큼."
+  }
  },
  "retrospective-deora": {
   "t": "-더라 – ich habe gesehen",
-  "x": "더라 an den Stamm; Nomen (이)더라. Lockere Sprache (반말), die selbst Erlebtes oder Entdecktes berichtet, oft mit frischem Staunen: \"어제 보니까 그 사람이 참 친절하더라.\" (Gestern sah ich, er ist echt nett.) \"그 영화 정말 재미있더라.\" (Der Film war echt gut.) \"밖에 눈이 오더라.\" (Draußen hat es geschneit, hab ich gesehen.) Meist nicht für eigene absichtliche Handlungen. Höflich: -더라고요."
+  "x": "Man hängt 더라 an den Stamm; Nomen nehmen (이)더라. Es ist Umgangssprache (반말) und berichtet, was man selbst erlebt oder entdeckt hat, oft mit frischer Überraschung: \"어제 보니까 그 사람이 참 친절하더라.\" (Ich habe gestern gesehen, dass er wirklich freundlich ist.) \"그 영화 정말 재미있더라.\" (Der Film war wirklich lustig, wie ich feststellte.) \"밖에 눈이 오더라.\" (Ich sah, dass es draußen schneite.) Meist wird es nicht für eigene bewusste Handlungen benutzt. Die höfliche Form ist -더라고요. Schreibe 더라, nicht 드라, auch wenn manche es so aussprechen.",
+  "mw": [
+   "Die Endung ist 더라, nicht 다라: 재미있더라.",
+   "Schreibe 더라, nicht 드라: 많더라."
+  ],
+  "ow": {
+   "다라": "다라 ist keine echte Endung; die Endung für Selbstbeobachtetes ist 더라.",
+   "드라": "드라 ist eine häufige Falschschreibung; die richtige Endung ist 더라.",
+   "더야": "더야 ist keine echte Endung; die Endung für Selbstbeobachtetes ist 더라.",
+   "던": "던 ist die retrospektive Attributform vor einem Nomen; am Satzende lautet die Endung 더라.",
+   "더러": "더러 bedeutet 'zu, gegenüber (einer Person)' (나더러); am Satzende lautet die Endung 더라."
+  }
  },
  "retrospective-deon": {
   "t": "-던 – früher; war dabei",
-  "x": "던 an den Stamm vor einem Nomen. Erinnert an eine wiederholte oder unvollendete vergangene Handlung: \"제가 어릴 때 살던 집이에요.\" (In diesem Haus wohnte ich als Kind.) \"아까 마시던 커피가 어디 있어요?\" (Wo ist der Kaffee, den ich vorhin trank?) \"자주 가던 식당이 없어졌어요.\" (Das Stammrestaurant gibt es nicht mehr.) Dagegen -(으)ㄴ: abgeschlossen, 마신 커피 ist ausgetrunken. -았던 / -었던 erinnert an Vergangenes, das nicht mehr so ist."
+  "x": "Man hängt 던 an den Stamm vor einem Nomen. Es erinnert an eine vergangene Handlung, die sich wiederholte oder unvollendet blieb: \"제가 어릴 때 살던 집이에요.\" (Das ist das Haus, in dem ich als Kind gewohnt habe.) \"아까 마시던 커피가 어디 있어요?\" (Wo ist der Kaffee, den ich eben getrunken habe?) \"자주 가던 식당이 없어졌어요.\" (Das Restaurant, in das ich oft ging, ist verschwunden.) Vergleiche -(으)ㄴ für eine abgeschlossene Handlung: 마신 커피 wurde ausgetrunken. -았던 / -었던 erinnert an Vergangenes, das nicht mehr gilt. Der Sprecher erinnert sich aus eigener Erfahrung.",
+  "mw": [
+   "Eine vergangene Gewohnheit oder erinnerter Zustand braucht 던, nicht das Präsens 는: 살던 집.",
+   "Eine vergangene unvollendete Handlung braucht 던, nicht das Präsens 는: 마시던 커피."
+  ],
+  "ow": {
+   "는": "는 ist die Präsens-Attributform; eine erinnerte vergangene Gewohnheit oder ein Zustand braucht 던.",
+   "은": "은 ist die Vergangenheits-Attributform einer abgeschlossenen Handlung; eine erinnerte oder unvollendete Handlung braucht 던.",
+   "을": "을 ist die Futur-Attributform; eine erinnerte vergangene Handlung braucht 던.",
+   "으면": "으면 bedeutet 'wenn'; vor einem Nomen braucht man die Attributform der Erinnerung 던.",
+   "고": "고 bedeutet 'und' und verbindet Sätze; vor einem Nomen braucht man die Attributform der Erinnerung 던.",
+   "면": "면 bedeutet 'wenn'; vor einem Nomen braucht man die Attributform der Erinnerung 던.",
+   "서": "서 nennt einen Grund (-아서); vor einem Nomen braucht man die Attributform der Erinnerung 던.",
+   "지": "지 steht in -지 않다 und -지만; vor einem Nomen braucht man die Attributform der Erinnerung 던."
+  }
  },
  "found-out-eossdeoni": {
   "t": "-았/었더니 – tat es und merkte",
-  "x": "았더니 oder 었더니 (했더니). Der Sprecher tat etwas und entdeckte dann ein Ergebnis oder bekam eine Reaktion; das erste Subjekt ist meist 'ich', das zweite jemand oder etwas anderes: \"집에 왔더니 아무도 없었어요.\" (Als ich heimkam, war niemand da.) \"창문을 열었더니 바람이 들어왔어요.\" (Ich öffnete das Fenster, und Wind kam herein.) \"물어봤더니 모른다고 했어요.\" (Ich fragte und hörte, sie wüssten es nicht.) Das Ergebnis darf kein Plan oder Befehl sein."
+  "x": "Man hängt 았더니 oder 었더니 (했더니) an. Der Sprecher tat etwas und entdeckte dann ein Ergebnis oder bekam eine Reaktion; das erste Subjekt ist meist 'ich', das zweite jemand oder etwas anderes: \"집에 왔더니 아무도 없었어요.\" (Als ich nach Hause kam, war niemand da.) \"창문을 열었더니 바람이 들어왔어요.\" (Ich öffnete das Fenster, und eine Brise kam herein.) \"물어봤더니 모른다고 했어요.\" (Ich fragte, und man sagte, man wisse es nicht.) Das Ergebnis darf kein Zukunftsplan oder Befehl sein. 더니 ist das Verbindungselement, 더라 beendet dagegen einen Satz.",
+  "mw": [
+   "Verbinde die Sätze mit 더니, nicht mit der Satzendung 더라: 왔더니.",
+   "Füge kein 으러 (Zweck) ein; 더니 zeigt das Ergebnis: 먹었더니 나았어요."
+  ],
+  "ow": {
+   "으러": "으러 bedeutet 'um zu' bei Bewegungsverben; das Muster der Entdeckung braucht 더니.",
+   "더라": "더라 beendet einen Satz mit persönlicher Beobachtung; um zwei Sätze zu verbinden, braucht man das Bindeglied 더니.",
+   "고서": "고서 bedeutet 'nachdem man etwas getan hat'; die Entdeckung eines Ergebnisses braucht 더니."
+  }
  },
  "regret-eul-geol-geuraetda": {
   "t": "-(으)ㄹ 걸 그랬다 – hätte ich nur",
